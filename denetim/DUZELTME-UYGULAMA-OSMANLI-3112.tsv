@@ -90,7 +90,7 @@ satir	tur	kimlik	dosya	alan	sonuc	eski	yeni	dayanak	neden
 90	METIN	m-009612	olaylar_ek.js	d	uygulandı	— haritada Varna zaferi civarında görülen kuzeybatı toprak kaybının kaynağı budur		Harita notu silindi.	
 91	METIN	m-009615	olaylar.js	d	uygulandı	Szeged antlaşmasını	Segedin antlaşmasını	Yazım tutarlılığı.	
 92	METIN	m-009724	olaylar.js	d	uygulandı	TDV'ye göre Silivri ile Vize ancak 1453'te kesin olarak fethedilmiştir; TDV Limni maddesine göre ada fethin hemen ardından Osmanlı idaresine girdi ve haraç şartıyla Gattilusio ailesine bırakıldı.	Silivri ile Vize de ancak 1453'te kesin olarak fethedildi; Limni adası ise fethin hemen ardından Osmanlı idaresine girdi ve haraç şartıyla Gattilusio ailesine bırakıldı.	Kaynak dökümü okur cümlesine çevrildi.	
-93	KARAR	m-009756	olaylar_ek5.js	d	uygulandı	Bozcaada ile İmroz Bizans'tan, Taşoz ise	eski Bizans adaları Bozcaada ile İmroz alındı; Taşoz ise	Kayıt içi: #465 (29 Mayıs 1453)	
+93	KARAR	m-009756	olaylar_ek5.js	d	geri alındı (denetim)	Bozcaada ile İmroz Bizans'tan, Taşoz ise	eski Bizans adaları Bozcaada ile İmroz alındı; Taşoz ise	Kayıt içi: #465 (29 Mayıs 1453)	denetim sonrası çıkarıldı ya da TDV'ye göre yeniden yazıldı; dayanağı kaydın ic_not_osmanli3112 alanında
 94	METIN	m-009759	olaylar_ek5.js	d	uygulandı	Raşka bölgesinin merkezi Yenipazar'ı ele geçirdi	Raşka bölgesini (sonradan Yenipazar'ın kurulacağı yöre) ele geçirdi	Yenipazar 1460'ların başında kuruldu.	
 95	METIN	m-009759	olaylar_ek5.js	b	uygulandı	Priştine ve Yenipazar'ın alınması	Kosova'nın fethi: Priştine'nin ve Yenipazar yöresinin alınması	Anakronik kasaba adı yöre olarak nitelendi.	
 96	KARAR	m-009769	olaylar_p0043a.js	d	uygulandı	Despotluk'un ömrü ancak Brankoviç'in hayatı kadar sürdü	buradaki Sırp hâkimiyeti ancak Brankoviç'in hayatı kadar sürdü	Kayıt içi: #494-#495 (20 Haziran 1459)	
@@ -677,4 +677,6 @@ kirilma-107	KIRILMA		Bargiri (Muradiye)	dönem ucu	uygulandı	1467-01-01	1467-11
 kirilma-107	KIRILMA		Hoşap (Mahmudi)	dönem ucu	uygulandı	1467-01-01	1467-11-10	satır 107	Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.
 kirilma-107	KIRILMA		Çölemerik (Hakkâri)	dönem ucu	uygulandı	1467-01-01	1467-11-10	satır 107	Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.
 kirilma-107	KIRILMA		Pasinler (Hasankale)	dönem ucu	uygulandı	1467-01-01	1467-11-10	satır 107	Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.
+kirilma-93	KIRILMA		İmroz	dönem ucu	uygulandı	1455-01-01	1456-01-01	satır 93	Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.
+kirilma-93	KIRILMA		Taşoz	dönem ucu	uygulandı	1455-01-01	1456-01-01	satır 93	Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.
 kirilma-ikiz	KIRILMA	m-009044	Pisa	dönem ucu	uygulandı	1399-01-01	1399-02-19	Banti, DBI 3 (1961): anlaşma 13 Şubat 1399; teslim günü Elba ve Piombino ile aynı	Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.

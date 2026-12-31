@@ -3029,3 +3029,6 @@ TDV «Van»: 1467 · Şen-Tekin (Van YYÜ SBE Dergisi 50, 2020) ve Kılıç (ayn
 
 ## Ç-BITLIS-1473 — Bitlis'in Akkoyunlu'ya tâbi oluşu (31 Aralık 2026, DUZELT-OSMANLI-3112)
 TDV «Bitlis», «Uzun Hasan»: 1473, on yedi aylık kuşatmanın sonunda · TDV «Ahlat»: 873 (1468-69) barışı · Taşkıran, Tarih ve Gelecek Dergisi 6/4 (2020), s. 1151-1152: 1469/70 dolayında kuşatma, II. İbrâhim Bey barışla tâbi oldu; dn. 103: Şerefnâme 1466, Tihrânî ve Hasan-ı Rumlu 1469, yazarın tercihi 1467/68. Tihrânî ve Rumlu bu çalışmada okunmadı. KARAR: TDV günü (1473) kaldı (m-991324). DURUM: AÇIK.
+
+## Ç-TASOZ-1456 — Taşoz'un Osmanlı'ya geçiş yılı (31 Aralık 2026, DUZELT-OSMANLI-3112)
+TDV «Taşoz»: Enez'in ardından alındıysa 860 (1456) olmalı, «1456 yılı içinde» Osmanlı idaresine girdiği anlaşılır, kesin tarih tesbit edilemez, Dukas Taşoz'dan söz etmez; TDV «Limni»: 860 (1456) · W. Miller, Essays on the Latin Orient (1921), s. 336, 353: Domenico Gattilusio 1455'te (30 Haziran - Ekim) adayı II. Mehmed'e devretti; anlatının dayanağı Dukas'tır. Dukas ve Vakalopoulos (1953) okunmadı. KARAR: TDV yılı (1456) seçildi (m-009756); 1455'i veren tek bağımsız kaynak var. DURUM: AÇIK.

@@ -1811,11 +1811,20 @@
   {
    "kimlik": "m-009756",
    "dosya": "data/olaylar_ek5.js",
-   "t": "1455-01-01",
+   "t": "1456-01-01",
+   "eski_t": "1455-01-01",
+   "eski_b": "Kuzey Ege adalarının alınışı: Bozcaada, İmroz ve Taşoz",
    "alanlar": [
-    "d"
+    "t",
+    "gun",
+    "b",
+    "d",
+    "yer"
    ],
-   "d": "İstanbul'un fethinden hemen sonra Fatih Sultan Mehmed, yeni başkentin deniz yolunu güvenceye almak için Çanakkale Boğazı'nın Ege ağzındaki adalara yöneldi; eski Bizans adaları Bozcaada ile İmroz alındı; Taşoz ise Ceneviz asıllı Gattilusio ailesinden alındı. Boğazın iki yakasını kilitleyen bu adalar, bundan sonra İstanbul'un iaşe ve savunma hattının ilk halkası oldu. Papalık ve Venedik donanmalarının müdahaleleriyle hâkimiyet bir süre gidip geldi ve ancak 1459'da kesinleşti."
+   "gun": "1456",
+   "b": "Kuzey Ege adalarının alınışı: İmroz ve Taşoz",
+   "d": "Fatih Sultan Mehmed, İstanbul'un deniz yolunu güvenceye almak için Çanakkale Boğazı'nın Ege ağzındaki adalara yöneldi. 1453'ten beri vergi karşılığında Gattilusio ailesine bırakılmış olan İmroz doğrudan Osmanlı idaresine girdi; adanın yönetimi, tarihçi Kritovulos'a verildi. Taşoz da aynı aileden alındı. Hâkimiyet hemen yerleşmedi: Taşoz 1456 sonbaharında papalık donanmasının, 1466'da iki ada birden Venedik'in eline geçti. İmroz 1470'te, Taşoz 1479 antlaşmasıyla Osmanlı idaresine döndü.",
+   "yer": "İmroz (Gökçeada), Taşoz"
   },
   {
    "kimlik": "m-009759",
