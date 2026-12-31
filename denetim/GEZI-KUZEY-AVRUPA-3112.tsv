@@ -8,3 +8,20 @@ isvec-birlik-oncesi	1520-11-04#1	1520-11-04	d: "8 Kasım'daki Kanlı Düğün'e 
 isvec-birlik-oncesi	1520-11-08#2	1520-11-08	başlık "Stockholm Kanlı Düğünü" (aynı gün #1 "Stockholm Kan Banyosu" diyor)	"Stockholm Kanlı Düğünü"	metin	data\kronoloji_cok_isvec.js:49
 isvec-birlik-oncesi	1520-11-08#2	1520-11-08	Kan Banyosu ikinci kart, #1 ile aynı olay	m-010709 + m-025009	mükerrer	data\kronoloji_cok_isvec.js:49 ; data\devletler.js:1014
 isvec-birlik-oncesi	1523-06-06#2	1523-06-06	"Gustav Vasa İsveç kralı seçilir" kartı, #1 ile aynı olay (isvec 1523-06-06#1 de aynı olay, ayrı devlet)	m-010771 + m-025048	mükerrer	data\kronoloji_cok_senkron_0930.js:34 ; data\devletler.js:1015
+isvec	1537-08-28#1	1537-08-28	Sveg (Härjedalen) İsveç yeşili	Sveg 1536-10-30..1645-08-23 danimarka (1630-05-29#1 karesinde de yeşil)	eski koşu	yerlesimler_ek7.js:128
+isvec	1537-08-28#1	1537-08-28	Okura görünen metinde açıklanmamış "EB'ye göre" kısaltması (1675-06-28#1 ve 1679-06-29#1'de de)	d alanı	metin	kronoloji_isvec_a.js:59
+isvec	1570-12-13#1	1570-12-13	Metin "Aynı kaynak barışı savaş öncesi sınıra dönüş..." — okura görünen metinde kaynak adı geçmiyor	d alanı	metin	kronoloji_sinir_avrupa_bati.js:106
+isvec	1570-12-13#1	1570-12-13	İsveç-Norveç sınırında boyasız açık şerit (Jämtland/Härjedalen; 1658-03-08#1 ve 1658-12-21#1'de de)	Frösön (Jämtland) 1645'e dek danimarka	eski koşu	yerlesimler_ek7.js:109
+isvec	1611-07-26#1	1611-07-26	Novgorod'un İsveç işgali/alınışı 26 Temmuz kartı	Aynı olay 1611-07-16 m-012112 olarak da var; sahiplik 07-16'da başlıyor	mükerrer	olaylar_ek16.js:672
+isvec	1621-08-23#1	1621-08-23	Metinde iç not: "(atlasta 1621-09-25 maddesi var)"	d alanı	metin	kronoloji_isvec_a.js:71
+isvec	1621-09-25#1	1621-09-25	Saaremaa (Ösel) İsveç yeşili	Ösel 1559-09-26..1645-08-23 danimarka	eski koşu	yerlesimler_ek11.js:77
+isvec	1621-09-25#1	1621-09-25	Cēsis (Wenden) Riga ile aynı gün İsveç	Veri 1621-09-25 isvec; kaynağı 1721 Nystad maddesinden devralma, Cēsis'in kendi alınış günü yok	şüpheli	yerlesimler_ek7.js:175
+isvec	1633-01-01#1	1633-01-01	Başlık ve metinde bozuk kelime "stândlar"	b ve d alanı	metin	kronoloji_alman_1517_1648.js:93
+isvec	1645-01-01#1	1645-01-01	Kamera Polonya ortasında; Jankau (Bohemya) sol altta lejant kutusunun altında kalıyor	yer_kon 49.65,14.73	kamera	kronoloji_alman_1517_1648.js:97
+isvec	1645-01-01#2	1645-01-01	Stade/Bremen-Verden'de İsveç işgal taraması yok	Stade isg isvec 1645-01-01..1648-10-24	eski koşu	yerlesimler_avrupa.js:983
+isvec	1645-01-01#2	1645-01-01	Kamera Danimarka/Güney İsveç'e bakıyor; Bremen ve Stade sol alt köşede	-	kamera	-
+isvec	1645-08-23#2	1645-08-23	Gotland devri ayrı kart; #1 başlığı Gotland'ın İsveç'e geçişini zaten veriyor (aynı gün, aynı antlaşma)	iki ayrı madde	mükerrer	kronoloji_sinir_sehir_kuzey_avrupa_1116.js:17
+isvec	1658-03-08#1	1658-03-08	Trondheim bölgesi Danimarka moru	Trondheim 1658-03-08..12-21 isvec	eski koşu	yerlesimler_avrupa.js:474
+isvec	1679-10-04#1	1679-10-04	Gotland boyasız (yalnız kıyı çizgisi, "İSVEÇ" etiketi); 1682-12-19#1'de de, 1621-09-25#1'de Danimarka etiketiyle boyasız. z4.1-4.8 karelerde (1645-08-23) boyalı: yakın ölçekte çizim sorunu olabilir	Visby 1645-08-23'ten isvec	şüpheli	yerlesimler_avrupa.js:457
+isvec	1709-07-08#1	1709-07-08	Poltava günü kartı "Osmanlı'ya sığındı" diyor; sığınma muharebeden haftalar sonra	tek madde, gün muharebe günü	şüpheli	kronoloji_isvec.js:306
+isvec	1709-07-08#1	1709-07-08	Lejantta "Hollanda (Birleşik Eyaletler Cumhuriyeti → 1815 Krallık)" (1709-08-08#1'de de)	künye ad alanı	metin	devletler.js:1873
