@@ -5418,3 +5418,21 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-FRANSA-0101-14 (eksik noktalar): Nice'in art ülkesinde (Sospel, Puget-Théniers) nokta yok, alan Monako rengine giriyor; Treccani sayfası boş geldi (AÇILAMADI), başka kaynak DENENMEDİ · Cuneo'nun batısındaki şerit ve Fransız Guyanası'nın iç kesimi DENENMEDİ.
 - [ ] B-FRANSA-0101-15 (geometri ve kamera): Haiti'deki boyasız parçalar, Cenevre çevresindeki sınır halkaları ve altı maddenin kamerası veriden açıklanamadı; tam koşudan ve kamera düzeltmesinden sonra yeniden bakılmalı. Sevilla (m-952037) da aynı turda.
 - [ ] B-FRANSA-0101-16 (Cezayir Sahrası): 1830'dan sonra Ağvât, Tuggurt, Vargla ve Sûf'un Osmanlı'ya tâbi gösterilmesinin dayanağı DENENMEDİ.
+
+### B-IRAN-0101 (1 Ocak 2027, DUZELT-IRAN-0101; dal `duzelt-iran-0101`)
+- [ ] B-IRAN-0101-1 (boyasız ince dilimler, kutlughanli 1291 ve musasa 1461 kareleri): Kirman'ın kuzeyindeki üçgen ve Müşa'şa' gövdesinin batı kaması veriden açıklanamadı; geometri ölçümü DENENMEDİ, tam koşudan sonra yeniden bakılmalı (denetim/MOTOR-LISTE-IRAN-0101.tsv).
+- [ ] B-IRAN-0101-2 (Çobanlı 1342, m-023881): «Safer 743 / Ağustos 1342» içindeki ay karşılığı tutmuyor (Safer 743 = 6 Temmuz-3 Ağustos 1342); dayanağı Iranica «Chobanids» AÇILAMADI (403). Yıl düzeyinde kaldı.
+- [ ] B-IRAN-0101-3 (Kucur ve Nur): Nur kolu için nokta açılmadı; Nur Kalesi'nin yeri BULUNAMADI (GeoNames Baladeh 36.2006, 51.8082 aday). Kucur'un kuruluş yılı ve 1392-1405 Timurlu doğrudan idaresi için Iranica «Baduspanids» AÇILAMADI (403), Madelung (CHIr IV) DENENMEDİ.
+- [ ] B-IRAN-0101-4 (Sîstan 1281-1335 ve 1507-1509): İlhanlı döneminde melikler tâbi hânedandı, harita Zerenc'i İlhanlı gösterir; 1507-1509 Özbek dilimi yalnız HCCA V'in Horasan cümlesine dayanır. Iranica «Sistan ii» AÇILAMADI (403); Bosworth 1994 (Nîmrûz melikleri) DENENMEDİ. Nehbandân Bîrcend'e bağlı kaldı.
+- [ ] B-IRAN-0101-5 (Huzistan 1727-1730): Ahvaz, Şüşter, Dizfûl ve Râmhürmüz için Osmanlı idaresine dair yere özgü tanık BULUNAMADI, Safevî kaldı. Nâdir'in Havîza'yı geri aldığı gün BULUNAMADI (1142); 1730-01-01 beyanlı yaklaşıklıktır.
+- [ ] B-IRAN-0101-6 (Atlit): Hayfa'ya bağ gerekçedir, Atlit'i adıyla sayan idarî kaynak BULUNAMADI; 1516-1923 günleri Hayfa'dan devralındı. Hayfa'nın 1291-05-18 günü de Akkâ'dan devralınmıştır.
+- [ ] B-IRAN-0101-7 (Zâhir el-Ömer'in öteki yerleri): Sayda (1771/72-1775), Yafa, Remle ve Safed için el değiştirme günleri yazılmadı; TDV günleri kısmen verir, dilimleme DENENMEDİ. Safed'in noktası yok. Nâsıra'nın 1746-1775 dilimi Akkâ'dan devralındı, yere özgü tanık BULUNAMADI.
+- [ ] B-IRAN-0101-8 (Zâhir 1771 Hula baskını): Volney II (1787) s. 105-114 anlatır, gün vermez; ikinci kaynak AÇILAMADI (Joudah, Jerusalem Quarterly 63: 403). Madde yazılmadı.
+- [ ] B-IRAN-0101-9 (Süleymaniye 1842 İran işgali, m-027435): günleri BULUNAMADI (TDV yalnız yıl); işgal katmanı yazılmadı, Şehrizor doğrudan Osmanlı. 1821 işgalinin bitiş günü DENENMEDİ.
+- [ ] B-IRAN-0101-10 (Cizre beyliği 1627-1821, m-025574): «Son Cizre beyi» sözü kaldırıldı; 1627 ile 1821 arasında emirliğin sürüp sürmediği DENENMEDİ.
+- [ ] B-IRAN-0101-11 (Afrâsiyâblar, Basra 1612-1668): ocaklık statüsü Basra'yı Osmanlı içinde ayrı renkle göstermeyi gerektirir mi, karar bekliyor; seçilen varsayılan: doğrudan Osmanlı (hutbe padişah adına; Baban kararıyla aynı mantık).
+- [ ] B-IRAN-0101-12 (Zufâr 1396 ve Medine Emirliği 1261-1517): Kesîrî geçişi ve emirliğin Memlûk tâbisi olarak gösterimi için depoda okunmuş kaynak BULUNAMADI; harita değişmedi.
+- [ ] B-IRAN-0101-13 (Soba): Func'un Soba'yı aldığı yıl BULUNAMADI (LoC 1504'ü sultanlığın kuruluşu sayar); 1504 sonrası zincir Hartum'dan devralındı. Alve'nin ayrı künyesi yok, nube altında. PCMA kazı sayfası AÇILAMADI (robot doğrulaması).
+- [ ] B-IRAN-0101-14 (Resûlîler, m-024281): kaynakta Vikipedi var; en-Nâsır Ahmed'in cülûsu 1400 mü 1401 mi TDV önbelleğinde BULUNAMADI, EI2 DENENMEDİ.
+- [ ] B-IRAN-0101-15 (Dâvud Paşa 1817, m-027055): ay TDV'den (Şubat), gün BULUNAMADI. Bağdat 1831 girişinin günü de teyitsiz (yalnız Eylül).
+- [ ] B-IRAN-0101-16 (çeviri ve paket): `duzelt-iran-0101` paketle/damga/denetle/push_kapisi koşturulmadı; kronoloji_sira.json yenilenmeli; çeviri kuyruğu denetim/CEVIRI-KUYRUK-IRAN-0101.json.
