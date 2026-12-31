@@ -361,7 +361,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"İlk onay tutanağının imzalanmasıyla Versay Antlaşması yürürlüğe girdi. Antlaşmanın 27. maddesi Fransa–Almanya sınırını 18 Temmuz 1870 sınırı olarak belirledi; 51. madde 1871 öncesi sınır antlaşmalarını yeniden yürürlüğe koydu. Saar Havzası aynı antlaşmanın 45-50. maddeleriyle Milletler Cemiyeti idaresine bırakıldığından, sınırın Saar kesimi Fransa ile Saar Bölgesi arasında kaldı. Ayrıntılı delimitasyon antlaşması 14 Ağustos 1925'te imzalandı.",
   kaynak:"FRUS 1919 Paris Peace Conference c. XIII ch1 (yürürlük) · Versay md. 27, 45-50, 51 (Avalon) · Fransız Senatosu raporu l01-276" },
 
-{ kimlik:"m-017526","toprak":true,  odak_yer:["Berlin"], t:"1920-01-10", devlet:"belcika", devletler:["belcika","almanya"], sinir_id:"d1923-be-de",
+{ kimlik:"m-017526","toprak":true,  odak_yer:["Eupen","Malmedy"], ic_not_odak:"ODAK-3112: bırakılan bölgeler", t:"1920-01-10", devlet:"belcika", devletler:["belcika","almanya"], sinir_id:"d1923-be-de",
   b:"Versay Antlaşması ile Eupen-Malmedy ve Tarafsız Moresnet Belçika'ya geçti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","belcika","almanya"],
   d:"Versay Antlaşması'nın 32-34. maddeleri 1816'dan beri ortak yönetilen Tarafsız Moresnet'i ve Eupen ile Malmedy bölgelerini Belçika'ya bıraktı. 35. madde yedi üyeli bir komisyonu yeni hattı yerinde belirlemekle görevlendirdi. Komisyon raporunu 6 Kasım 1922'de Aachen'de tamamladı; Raeren–Kalterherberg demiryolu hattı Belçika'ya bırakıldı. Eupen-Malmedy'nin kesin devrine ilişkin Milletler Cemiyeti kararının günü okunabilir bir kaynakta bulunamadı. Bu antlaşmayla St. Vith (Malmedy Kreis'ı) Belçika'ya geçti.",

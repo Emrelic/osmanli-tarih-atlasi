@@ -114,7 +114,7 @@ window.KRONOLOJI_ALMAN_NAZI = [
   kaynak:"USHMM, '1944: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1944-key-dates (OKUNDU): \"German Colonel Claus von Stauffenberg and other conspirators attempt to assassinate Adolf Hitler\" (July 20).",
   ic_not:"Gün açılan sayfadan okundu; tek kaynak." },
 
-{ kimlik:"m-034486","toprak":true,  odak_yer:["Krakov"], t:"1945-01-27", devlet:"almanya", b:"Sovyet birlikleri Auschwitz'i kurtardı", tur:"savas", onem:4, dunya:5, kapsam:"ic", yer_id:"",
+{ kimlik:"m-034486","toprak":true,  yer_kon:[50.03437,19.21037], ic_not_odak:"ODAK-3112: Auschwitz = Oświęcim · konum: GeoNames #3089658", t:"1945-01-27", devlet:"almanya", b:"Sovyet birlikleri Auschwitz'i kurtardı", tur:"savas", onem:4, dunya:5, kapsam:"ic", yer_id:"",
   etiket:["savas","nazi-almanyasi","konu-askeri","toprak-kayip"],
   d:"Sovyet birlikleri Auschwitz'i kurtardı; ana kamp ve alt kamplarda geride bırakılmış yaklaşık 7.000 tutuklu buldu.",
   kaynak:"USHMM, '1945: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1945-key-dates (OKUNDU): \"January 27 Soviet troops liberate Auschwitz, finding approximately 7,000 prisoners left behind in the main camp and its subcamps.\"",
