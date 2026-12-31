@@ -21,7 +21,7 @@ Nokta eklendiğinde etkisi koşu 1231'den sonraki ilk tam koşuda görünür. Al
 **Weimar ve Wiesbaden** da veride yok (ad araması, 31.12.2026). Bu yüzden Saksonya-Weimar ve Nassau haritada hiç görünmüyor;
 nokta eklenirken iki künyenin `d:` dönemleri de yazılmalı.
 
-## 3. Hilal biçimli dilimler: KALICI BOZUKLUK (31.12.2026)
+## 3. Hilal biçimli dilimler: 1923-01-24'ten ÖNCE kalıcı, o gün düzeliyor (31.12.2026)
 
 | Gün | Yer | Görüntü |
 |---|---|---|
@@ -32,7 +32,9 @@ Bulgu dosyasında "kesin" yazıyor, ama **kalıcı bozukluk olduğu kanıtlanmad
 yazısı açık. `js/d_katman.js` bu sürede ekranda ham gövdenin durduğunu ve hesap bitince düzeldiğini söylüyor (1923-09-01'de 47,4 sn ölçülmüş).
 Hilaller bu geçici ham görüntü olabilir. Yaslama bitene kadar beklenerek yeniden çekilecek; sonuç buraya yazılacak.
 
-**Sonuç: hilaller kalıcıdır.** Yaslama gerçekten bittikten sonra (1922-06-20, z5: hesap 76 sn sürdü, 287 kayıt yaslandı, 51 yama atlandı,
+**Sonuç: 1922-06-20'de hilaller kalıcıdır.** Yaslama gerçekten bittikten sonra (1922-06-20, z5: hesap 76 sn sürdü, 287 kayıt yaslandı, 51 yama atlandı,
 zaman aşımına düşen kesim 0) Zittau-Bautzen ve Jeseník-Opava hilalleri yerinde. Yaslamadan önceki ham karede de aynı biçimdeler.
-Yani yaslama onları üretmiyor, düzeltmiyor da; biçim koşu 1228'in ham gövdesinde. Motorda hangi adımın ürettiği ÖLÇÜLMEDİ.
+Yani hilaller koşu 1228'in ham gövdesinde; yaslama onları üretmiyor. Motorda hangi adımın ürettiği ÖLÇÜLMEDİ.
+1923-01-24'te ise yaslama hilalleri siliyor; Zittau ve Jeseník yanında küçük kırmızı kırıntılar kalıyor (hilal-1923-01-24-oturmus.jpg).
+O gün hattın son parçası d1923-de-cs-4 yürürlüğe giriyor (de-cs-1, 2, 3: 1920-01-10'dan beri). Bağ şüphesi: hat eksikken yaslama bu kesimi atlıyor; ölçülüyor.
 Görüntü: hilal-1922-06-20-ham.jpg, hilal-1922-06-20-oturmus.jpg. Veride bu şeritlerin sahibi yok: Jeseník ve Opava 1918-1938'de cekoslovakya, Zittau ve Bautzen almanya.
