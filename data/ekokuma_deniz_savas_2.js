@@ -5,7 +5,7 @@ window.EKOKUMA_DENIZ_SAVAS_2 = [
 
 { id:"deniz-savasi-zonchio-1499", tur:"deniz-savasi",
   baslik:"Zonchio (Sapienza) Deniz Savaşı (1499)",
-  olay:["1499-08-28|Sapienza (Zonchio) Deniz Zaferi — Akdeniz'de ilk büyük donanma başarısı"],
+  olay:["1499-08-12|Sapienza (Zonchio) Deniz Zaferi — Akdeniz'de ilk büyük donanma başarısı"],
   kisa:"Kâtib Çelebi'ye göre 1499'da İnebahtı'ya yönelen Osmanlı donanması Mora açıklarında Barak adası önünde Venedik gemileriyle çarpıştı; Barak Reis'in gemisi yanıp battı.",
   metin:"II. Bayezid, İnebahtı'nı almak için Davud Paşa'yı serasker yaptı; Kemal Reis ve Barak Reis'e iki büyük göke emanet edildi ve 300 gemi daha hazırlandı. Rüzgâr yüzünden donanma deniz üzerinde yaklaşık üç ay kaldı, Moton karşısındaki bir adada yirmi gün bekledi. Barak adası önünde düşman donanmasıyla çarpışıldı: Barak Reis'in gemisi iki düşman gökesine kenetlenince Barak Reis düşman gemilerini yaktı, kendi gemisi de yandı; Kemal Beğ, Barak Reis ve Kara Hasan şehit oldu. Ardından donanma İnebahtı körfezine girdi.",
   kesinlik:"tartismali",

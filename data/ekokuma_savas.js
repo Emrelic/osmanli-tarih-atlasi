@@ -115,7 +115,7 @@ window.EKOKUMA_SAVAS = [
   sonuc:"Sefer rûznâmesine göre gömülen Macar ölüleri sayılırken 20.000 piyade ve 4000 süvari cesedi bulundu, esirlerin sayısı 10.000'e ulaştı. Kanûnî 11 Eylül'de direnişle karşılaşmadan Budin'e girdi, iki hafta sonra geri döndü. Kralın ölümü taht meselesini doğurdu: Osmanlılar Szapolyai'yi kendilerine bağlı kral olarak kabul ederken V. Karl'ın kardeşi Ferdinand da tahtta hak iddia etti. Ortaçağ Macar toprakları üçe bölündü ve Osmanlılarla Habsburglar arasında 150 yıl sürecek mücadele başladı.",
   tartisma:"Osmanlı kaybı sefer rûznâmesinde elli-altmış, Celâlzâde'de 150 kişi olarak geçer; TDV gerçek sayının bunların epeyce üstünde olduğunu belirtir. Hicrî tarihin karşılığı 28 Ağustos görünse de savaşın çarşamba günü yapılmış olması 29 Ağustos'a denk düşer.",
   kesinlik:"kesin",
-  olay:["1526-08-29","1526-09-01"],
+  olay:["1526-08-29","1526-09-11"],
   kaynak:"TDV: mohac-muharebesi (DİA 30, 2020, s. 232-235)",
   gorsel:null, gorsel_kaynak:"aranmadı" },
 
@@ -394,7 +394,7 @@ window.EKOKUMA_SAVAS = [
   "tartisma": "① Günler: TDV `prut-antlasmasi` kuşatmayı 19, imzayı 21, çarın onayını 22, teatiyi 23 Temmuz olarak veriyor; TDV `baltaci-mehmed-pasa` ise iki ordunun karşılaşmasını 18 Temmuz'a, antlaşmayı 22 Temmuz 1711'e koyuyor. ② Hediyeler: Rus ordugâhından toplanıp sadrazama gönderilen para, kürk ve mücevherin altı araba tuttuğu ve değerinin en az 200.000 duka altın kabul edildiği aktarılır; TDV, bu anlatının ve özellikle Katerina'nın rolünün zamanla abartılıp bir efsaneye dönüştüğünü vurgular, bununla birlikte hediyelerin barışın beklenmedik hızında önemli bir etken olduğunu da açık sayar. ③ 'Kaçırılan fırsat' mı, 'hesaplı siyaset' mi: bir görüşe göre çar esir alınabilir, ordusu silahsızlandırılabilirdi; öteki görüşe göre Rusya'yı tümden ezmek İsveç'i güçlendirecek ve Osmanlı çıkarına olmayacaktı. TDV iki tezi de aktarıyor. ④ Sürgün: `prut-antlasmasi` yalnız Limni diyor; `baltaci-mehmed-pasa` önce Midilli (Aralık 1711), sonra Limni (Temmuz 1712) sırasını veriyor.",
   "kesinlik": "kesin",
   "olay": [
-    "1711-07-19",
+    "1711-07-21",
     "1711-07-21|Prut Antlaşması — Azak",
     "1713-06-24|Rusya ile Edirne"
   ],

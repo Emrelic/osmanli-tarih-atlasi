@@ -93,7 +93,7 @@ window.EKOKUMA_TOPLUM = [
   metin:"Osmanlı şehir idaresi merkezî bir polis/belediye teşkilatına dayanmıyordu; günlük düzen mahalle ölçeğinde, sultan fermanıyla atanan imamın sorumluluğundaydı — imam doğum/ölüm/evlilik kaydı tutar, vergiyi dağıtıp toplar, ikamet izni verirdi. Sistemin en çarpıcı yanı kollektif kefaletti: TDV'nin ifadesiyle mahalle halkı birbirine 'müteselsilen kefil'di, bir olayın zararı bütün mahalleye paylaştırılırdı — bu, devlet gözetimi yerine mahalle içi dayanışmayı güçlendiren bir mekanizmaydı. Bu yapı 1820'lere kadar sürdü; nüfus sayımı ve askere alma kontrolünün sıkılaştığı 1827 sonrasında ikili muhtarlık (biri Müslüman, biri gayrimüslim mahalleler için) uygulaması başladı, muhtarlar zamanla güvenlik/belediye konularında imamın önüne geçti ve 1864 Vilâyet Nizamnâmesi mahalleleri en az elli haneli resmî birimler olarak tanımladı.",
   not:"Bu kurumun kesin kuruluş tarihi TDV'de verilmiyor — İslam/Osmanlı şehirlerinde uzun süredir yerleşik bir gelenek olarak anlatılıyor, tek bir kuruluş ânı yok. `olay:` bu yüzden yalnız dönüşüm maddesine bağlandı: 1864 Vilâyet Nizamnâmesi ile muhtarlık ve ihtiyar meclisi düzeni (kronolojide 1864 maddesi). Önceki bağ (1827-02-01) o gündeki 'Tımar sisteminin tasfiyesi' maddesine düşüyordu; mahalleyle ilgisi yoktu.",
   kesinlik:"kesin",
-  olay:["1864-06-01|muhtarlık"],
+  olay:["1864-11-07|muhtarlık"],
   kaynak:"TDV: mahalle",
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV mahalle + Onur Aydoğdu ve Aziz Tuncer, Tanzimat Sürecinin Dönüştürücü Etkisi ve Mahalle Muhtarlıklarının Kurulması (DergiPark article-file/473750): imam mahalleye yerleşenlerin müteselsil sorumluluğunda mahalleye kefil olurdu; muhtarlık 1829'da İstanbul'da kuruldu, gayrimüslim mahallelerde 1864 Vilayet Nizamnamesi'ne kadar eski yöneticiler görevde kaldı." },
 
@@ -227,7 +227,7 @@ window.EKOKUMA_TOPLUM = [
 { id:"hat-sanati-sheyh-hamdullah-hafiz-osman", tur:"sebep-sonuc",
   kisa:"İki hattat, iki yüzyıl arayla, Osmanlı yazısının nasıl görüneceğine karar verdi.",
   sebep:{ b:"XIII. yüzyılda Yâkūt el-Müsta'sımî'nin altı ana hattı (sülüs, nesih, muhakkak, reyhânî, tevkī', rikā' — 'aklâm-ı sitte') kurallara bağlamasının ardından, Şeyh Hamdullah'ın bu Yâkūt üslûbunu geliştirip kendi adıyla anılan bir Osmanlı-Türk hat üslûbu yaratması ve bu üslûbun bir devri kapatması", t:"1520-01-01" },
-  sonuc:{ b:"XVII. yüzyılın ikinci yarısında Hâfız Osman'ın kendine özgü bir üslûp geliştirip Şeyh Hamdullah üslûbunun yerini alması ve II. Mustafa'ya hat hocası tayin edilerek bu üslûbu sarayda resmîleştirmesi", t:"1695-01-01" },
+  sonuc:{ b:"XVII. yüzyılın ikinci yarısında Hâfız Osman'ın kendine özgü bir üslûp geliştirip Şeyh Hamdullah üslûbunun yerini alması ve II. Mustafa'ya hat hocası tayin edilerek bu üslûbu sarayda resmîleştirmesi", t:"1695-02-06" },
   bag:"Hattatlık usta-çırak esasıyla aktarıldı; harfler kamış kalemle yazılıp 'nokta' birimiyle ölçülendirildi. Bu geleneğin bir sonraki büyük dönüm noktası (Mustafa Râkım, ö. 1826) — celî sülüsü 'Râkım öncesi/sonrası' diye ikiye ayıran reform — ayrı bir kartta işlenmedi.",
   metin:"Hat sanatının Osmanlı'daki gelişimi, tek bir 'en iyi' üslûbun değil, birbirini aşan ustaların zincirinin tarihidir — her büyük hattat bir öncekinin üslûbunu öğrenip aşarak kendi ekolünü kurdu.",
   kesinlik:"kesin",

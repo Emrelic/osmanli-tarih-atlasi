@@ -6,8 +6,8 @@ window.OLAYLAR_DEVLETSIZ_1217 = [
 
 { taraflar: ["osmanli"], kimlik:"m-010555","toprak":true,  t:"1514-01-01", b:"İskender Bey yönetiminde Karadağ ayrı bir sancak olarak kuruldu — Zeta'nın sonu", tur:"son",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","idari","konu-siyasi","konu-idari"], yer_id:"", kapsam_genis:true,
-  d:"Crnojevići soyundan gelen ve daha önce İstanbul'da İslam'a girip İskender adını almış olan Stanko Crnojević, Zeta'dan daha küçük bir alanı kapsayan Karadağ Sancağı'nın ilk sancakbeyi oldu. Böylece hem Zeta'nın siyasi varlığı hem Crnojević hanedanının bağımsız hükümdarlığı sona erdi.",
-  kaynak:"TDV `karadag`: '1514'te Crnojevići'nin soyundan gelen ve Osmanlı eğitimi almış olan İskender Bey'in idaresinde Zeta'dan daha küçük olan Karadağ kesimi ayrı bir sancak şeklinde teşkil edildi.'" },
+  d:"Crnojevići soyundan gelen ve daha önce İstanbul'da İslam'a girip İskender adını almış olan Stanko Crnojević, Zeta'dan daha küçük bir alanı kapsayan Karadağ Sancağı'nın ilk sancakbeyi oldu. Bölge, Crnojević ailesinin direnme gücü tükenince daha önce İşkodra sancağının bir parçası hâline getirilmişti.",
+  kaynak:"TDV `karadag`: '1514'te Crnojevići'nin soyundan gelen ve Osmanlı eğitimi almış olan İskender Bey'in idaresinde Zeta'dan daha küçük olan Karadağ kesimi ayrı bir sancak şeklinde teşkil edildi.'", ic_not_osmanli3112:"d değişti; dayanak: TDV karadag (İşkodra sancağının parçası, 1514'te ayrı sancak). Hanedanın sona erdiği yıl (1496 / 1499) yazılmadı: akademik kaynak bulunamadı, borçta." },
 { taraflar: ["osmanli"], kimlik:"m-011683","toprak":false,  t:"1580-01-01", b:"Seyfi Çelebi Kırgızları Osmanlı okuruna tanıttı", tur:"kultur", onem:2, dunya:1, kapsam:"ic",
   etiket:["kultur","edebiyat","sosyal","konu-kultur","konu-sosyal"],
   yer_id:"Kaşgar",

@@ -210,7 +210,7 @@ window.EKOKUMA_P75A = [
     +"• Fransa: assignat, Aralık 1789'da kilisenin müsadere edilen arazilerine dayanan 400 milyon livrelik ilk ihraçla çıktı; her yeni ihraç değer kaybını artırdı, 1793'te neredeyse geçmez oldu, Şubat 1796'da basım klişeleri halkın önünde imha edildi (New York Fed, Liberty Street Economics).\n"
     +"Çin ve Fransa örneklerinde kaynaklar aşırı basımın değer kaybına yol açtığını yazıyor; Osmanlı kāimesinde de TDV 1861 ve 1877 düşüşlerini anlatıyor. Bu üç durumu birbirine bağlayan bir çıkarım — karşılıksız ve gizlice artırılan basım güveni bitirir — sayfanın yorumlamasıdır; okunan kaynakların hiçbiri bu karşılaştırmayı Osmanlı için yapmıyor.",
   kesinlik:"kesin",
-  olay:["1840-01-01|kâime"],
+  olay:["1840-06-01|kâime"],
   kaynak:"TDV: kaime (Ali Akyıldız) · esham (Mehmet Genç) · Richard von Glahn, “The Rise and Demise of Paper Money in Imperial China”, Hoover Institution (hoover.org/research/rise-and-demise-paper-money-imperial-china) · NBB Museum (Belçika Ulusal Bankası): “The first notes from a European bank, a Swedish product” (museum.nbb.be) · Bank of England: About > History (bankofengland.co.uk/about/history) · New York Fed Liberty Street Economics, “Crisis Chronicles: The Collapse of the French Assignat…” (2014)",
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, 1840'ta el yazması kâime, 8 yıl tedavül, %12,5 faiz, 32 bin kese): TDV kaime (Akyıldız) + Açıkgöz, ZKÜ Sosyal Bilimler Dergisi 6/12 (2010), s. 371-392. Gün/ay düzeyi teyit edilmedi (Açıkgöz Ağustos 1840 der; kart muhtemelen Haziran 1840)." },
 

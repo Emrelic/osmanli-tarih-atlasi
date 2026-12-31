@@ -30,7 +30,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "İzladi 1443: Kar, kütük ve kaya yağmuru Hunyadi'nin Balkan geçidini kapattı",
   "olay": [
-   "1443-12-12|İzladi bozgunu — 'Uzun Sefer'"
+   "1443-12-12|İzladi Geçidi savunması — 'Uzun Sefer'"
   ],
   "kisa": "Uzun Sefer'de Hıristiyan ordusu Aralık 1443'te Zlatitsa (İzladi) geçidini Osmanlı direnişi ve kış yüzünden aşamadı, geri döndü.",
   "metin": "1443'te Macar kralı Vladislav, Hunyadi ve Sırp despotu Brankoviç Tuna'yı geçip Sofya'yı yaktıktan sonra Edirne'ye giden yolu zorlamak istedi. Sofya'dan Filibe'ye üç geçit vardı: İhtiman (Trayan Kapısı), Marica vadisi ve Zlatitsa-Topolnitsa vadileri. Murad orduyu hazırlamıştı, ancak kuvvetleri yalnız geçitleri tutmaya yetiyordu. Babinger'in (Ercan çevirisi) anlatımına göre Hıristiyan ordusu 12 Aralık 1443'te Zlatitsa (kroniklerin İzlâdi'si) yakınındaki havzaya ulaştı; burada toplanan Osmanlı kuvvetlerinin yoğun direnişiyle karşılaştı. Held'e göre Aralık ortasında İhtiman geçidi denendi, püskürtüldü; Hunyadi Zlatitsa'ya yöneldi ama geçemedi; Osmanlılar yolu bariyerle kapadı, ağaç devirdi, kaya yuvarladı. Ordu geri çekilirken Rumeli beylerbeyi Kasım Paşa'nın takibini Slivnitsa yakınında tuzağa düşürüp Kasım Paşa ve Mahmud Çelebi'yi esir aldı.",
@@ -55,7 +55,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Uzun Sefer'in orduları: 14.000'den 40.000'e uzanan rakamlar, İzladi'de ise zayiat yok",
   "olay": [
-   "1443-12-12|İzladi bozgunu — 'Uzun Sefer'"
+   "1443-12-12|İzladi Geçidi savunması — 'Uzun Sefer'"
   ],
   "kisa": "Hıristiyan ordusu için kaynaklar 14.000 ile 40.000 arasında değişen rakamlar verir; İzladi geçidinin kendi zayiatı kaynakta yok.",
   "metin": "Held'e göre kral Vladislav'ın bayrağı altında toplam yaklaşık 38.000 asker yürüdü; bunun yaklaşık 12.000'i Hunyadi'nin bandériumuydu (Brankoviç'in 8.000 askeri de katılmıştı). Held dipnotta çelişen rakamları sayar: Teleki 25.000, Bonfini 15.000, Fraknói 40.000; Beheim'e göre kralın ordusu 14.000 iyi silahlı askerdi, bir Çek paralı askere göre Hunyadi'nin 600 savaş arabası vardı. Babinger ise yaklaşık 25.000 kişilik bir ordudan söz eder. Osmanlı ordusu için Beheim 200.000 verir; Held bunu abartı sayar. 3 Kasım 1443'te Niş yakınındaki ayrı çatışmada Hunyadi'nin tahminine göre Osmanlılar 30.000 kişiydi, 2.000 ölü ve 4.000 esir verdi; bu İzladi değil, öncesindeki çatışmadır. İzladi geçidindeki zayiat, top ve tüfek sayısı kaynakta yoktur.",

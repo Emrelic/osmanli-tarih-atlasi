@@ -42,7 +42,7 @@ window.EKOKUMA_TARTISMA_1215 = [
 {
   id: "tartisma-sehzade-mustafa-1553", tur: "tartisma-meselesi", yayin_adayi: false,
   baslik: "Şehzade Mustafa neden öldürüldü? Üç okuma",
-  olay: ["1553-10-05|Şehzade Mustafa'nın Konya Ereğlisi'nde idamı"],
+  olay: ["1553-10-06|Şehzade Mustafa'nın Konya Ereğlisi'nde idamı"],
   kisa: "Kanuni'nin oğlu Şehzade Mustafa'yı 1553'te idam ettirmesinin nedeni, Hürrem-Rüstem entrikası ile devlet güvenliği arasında tartışılır.",
   metin: "Hâkim anlatı, Hürrem Sultan ile damadı Rüstem Paşa'nın kendi oğullarını korumak için Mustafa'yı babasına karşı gözden düşürdüğüdür; sahte mühürlü Safevî mektubu hikâyesi bu anlatıya bağlanır ve Uzunçarşılı (1967) aktarımında 'imiş' kipiyle kalır. Atçıl (2016) ise sultanın orduda otoritesini kaybettiğini, Mustafa'nın ordu ve yeniçeri desteğiyle potansiyel bir tehdit olduğunu ve idamın otoriteyi yeniden kurmak için verilmiş bir karar olduğunu savunur; Rüstem ve Hürrem'in rolünü ikincil görür. Başka okumalar açık veraset politikasına ve Anadolu'daki hoşnutsuz gruplara dikkat çeker (Peirce, Turan; Atçıl'ın aktarımıyla). Hürrem-Rüstem anlatısı popüler kültürde yaygınlaşmıştır.",
   kesinlik: "tartismali",

@@ -78,7 +78,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_B_1223 = [
 
 { id:"sa-harsan-1687-seyir", tur:"savas-hikayesi",
   baslik:"Harşan 1687: iyi giden muharebe, çadır sıkıştırıp mevzi değiştirmekle bozguna döndü",
-  olay:["1687-08-12|İkinci Mohaç (Harşan) bozgunu — Erdel'in ve Mohaç'ın kaybı"],
+  olay:["1687-08-12|İkinci Mohaç (Harşan) bozgunu"],
   kisa:"Sarı Süleyman Paşa Harşan Dağı önünde 11 Ağustos'ta çarpışmayı iyi götürdü; 12 Ağustos'ta ordusunu elverişsiz ormanlık yere kaydırırken Lorraine'in ani hücumuyla ordu dağıldı.",
   metin:"Katgı'ya göre Sarı Süleyman Paşa ordunun büyük kısmını Drava çevresine yerleştirirken öncü kuvvetleri Çiklo önünde, Çatalköprü civarında, Mohaç Ovası yakınında Harşan Dağı'nın eteğinde düşmanla çarpıştı (11 Ağustos 1687). Başlangıçta savaş iyi gitti. Düşman ordusu Mohaç Ovası ağzında yığınak yapınca paşa, komutanların telaş çıkaracağı uyarısına rağmen çadırları sıkıştırıp mevzi değiştirdi ve kuvvetlerinin büyük kısmını elverişsiz ormanlık araziye yerleştirdi. Yeni mevzilere yerleşme sırasında doğan boşluğu fırsat bilen düşmanın ani hücumuyla (12 Ağustos 1687) bozgun başladı; Silahdar'a göre sabahtan ikindiye kadar ormanda savaşıldı, Anadolu kolu bozulunca bozgun bütün orduya yayıldı. Ordu çadırları, topları, hazineyi ve cebehaneyi bırakarak Ösek Köprüsü'ne kaçtı. Çağdaşlar suçu Sarı Süleyman'a yükler.",
   kesinlik:"kesin",
@@ -88,7 +88,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_B_1223 = [
 
 { id:"sa-harsan-1687-rakam", tur:"savas-hikayesi",
   baslik:"Harşan 1687: Osmanlı kaybı kaynağa göre 2.000 ile 20.000 arasında; ordu 60 bin, 78 top",
-  olay:["1687-08-12|İkinci Mohaç (Harşan) bozgunu — Erdel'in ve Mohaç'ın kaybı"],
+  olay:["1687-08-12|İkinci Mohaç (Harşan) bozgunu"],
   kisa:"Katgı, kayıp için birbirini tutmayan sayıları sıralar: Silahdar 2 bin ölü ve 3 bin esir; İnalcık'ın aktardığı Lefaivre 8 bin ölü ve 2 bin esir; Zinkeisen 10 bin; Hammer ve Danimend 20 bin.",
   metin:"Katgı, kayıp sayısı için kaynakları yan yana koyar. İnalcık'ın (2021) Lefaivre'den aktardığına göre 60 bin kişilik Osmanlı ordusu 8 bin ölü ve 2 bin esir verdi, 78 top düşman eline geçti. Zinkeisen kaybı 10 bin, Hammer ve Danimend 20 bin yazar. Raşid sayı vermez. Silahdar Mehmed Ağa, çekilme kargaşasında 2 bin askerin telef olduğunu, 3 bin kadarının da esir düştüğünü yazar. İsazade 18 bin esirden 12 bin kadarının kurtarıldığını söyler. Hasan Esîrî Ösek yakınındaki ilk muharebede düşmandan 10 bin kadar ölü verdirildiğini yazar; aynı tanık ordunun düzeninin sonradan bozulduğunu belirtir. Bu sayılar birbirini tutmaz; hangisinin doğru olduğuna karar verecek bağımsız hakem kaynak okunmadı. Düşman tarafı kaybı için Katgı'da sayı yok: kaynakta yok.",
   kesinlik:"belirsiz",

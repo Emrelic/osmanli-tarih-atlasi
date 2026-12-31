@@ -31,9 +31,9 @@ window.OLAYLAR_P0058 = [
   yer:"Zamantı (Pınarbaşı), Kayseri'nin doğusu",
   yer_id:"Zamantı (Pınarbaşı)",
   kisiler:"Halil Bey (Dulkadiroğlu), Ömer Bey",
-  d:"Eretna Beyliği'nin başına küçük yaşta Mehmed Bey'in geçmesiyle zayıflayan Eretna topraklarına güneyden Türkmen akınları arttı. 1360'ta Türkmen reislerinden Ömer Bey Malatya'yı alırken Dulkadiroğlu Halil Bey de beyliğinin sınırlarını Kayseri'nin doğusundaki Zamantı'ya kadar genişletti. Böylece Elbistan ile Kayseri arasındaki Zamantı yöresi Dulkadiroğulları'nın eline geçti ve beylik 1515'teki Osmanlı ilhakına kadar bu bölgeyi elinde tuttu.",
+  d:"Eretna Beyliği'nin başına küçük yaşta Mehmed Bey'in geçmesiyle zayıflayan Eretna topraklarına güneyden Türkmen akınları arttı. 1360'ta Türkmen reislerinden Ömer Bey Malatya'yı alırken Dulkadiroğlu Halil Bey de beyliğinin sınırlarını Kayseri'nin doğusundaki Zamantı'ya kadar genişletti. Böylece Elbistan ile Kayseri arasındaki Zamantı yöresi Dulkadiroğulları'nın eline geçti ve beylik 1515'te Osmanlı'ya bağlandıktan sonra da 1522'de son buluncaya kadar bu bölgeyi elinde tuttu.",
   ic_not_d:"TDV `dulkadirogullari` (gövde okundu): '1360'ta Türkmen reislerinden Ömer Bey Eretnaoğulları'ndan Malatya'yı alırken Halil Bey de ülkesinin sınırlarını Zamantı'ya kadar genişletti.' Kaya 2014 s.12 aynı yılı veriyor. 'Zamantı (Pınarbaşı)' eşlemesi Kaya 2014 s.10. 1515'e kadar kesintisizlik bir ÇIKARIMDIR (1381 sonrası Kadı Burhâneddin devri Zamantı için ölçülmedi).",
-  kaynak:"dulkadirogullari · Kaya 2014 (MKÜ SBE Dergisi 11/25), s. 90, 92" },
+  kaynak:"dulkadirogullari · Kaya 2014 (MKÜ SBE Dergisi 11/25), s. 90, 92", ic_not_osmanli3112:"TEK KAYNAK, d değişti; dayanak: TDV dulkadirogullari: '(13 Haziran 1515)' ve 'çocuklarıyla birlikte katlettirdi (1522).' (önbellek)" },
 
 // ── 1394 · İstanbul'un sıkı kuşatması — Bizans tâbiiyeti kopuyor ────────
 { taraflar: ["osmanli"], kimlik:"m-008978","toprak":false,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"savas", t:"1394-01-01", kesinlik:"yil", k:"savas", kapsam:"ic", etiket:["savas","konu-askeri"],

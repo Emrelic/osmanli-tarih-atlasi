@@ -46,8 +46,8 @@ window.OLAYLAR_P0057 = [
   gun:"5-13 Mayıs 1919",
   ic_not_gun:"Madde günü Bodrum'un işgal günüdür (TDV bodrum: 11 Mayıs 1919). Marmaris 5 Mayıs ve Kuşadası 13 Mayıs günleri TDV sevr-antlasmasi. Üç yerin İtalyan tahliye günü bu kaynaklarda YOK — yerleşim isg dönemleri yazılmadı (YAMA-ISGAL1919 KARAR kovası).",
   yer:"Bodrum, Marmaris, Kuşadası, Fethiye", yer_id:"Bodrum", kisiler:"",
-  d:"Paris Barış Konferansı'nda müttefiklerinin Yunan yanlısı tutumunu protesto ederek konferanstan çekilen İtalya, Antalya'dan sonra güneybatı kıyılarına asker çıkardı. TDV'ye göre 5 Mayıs'ta Marmaris, 11 Mayıs'ta Bodrum, 13 Mayıs'ta Kuşadası İtalyan işgaline uğradı. Aynı günlerde Yunanlılar da Fethiye'ye çıktı; iki devletin Batı Anadolu üzerindeki rekabeti İzmir'in işgaline giden yolu hazırladı.",
-  kaynak:"bodrum · sevr-antlasmasi" },
+  d:"Paris Barış Konferansı'nda müttefiklerinin Yunan yanlısı tutumunu protesto ederek konferanstan çekilen İtalya, Antalya'dan sonra güneybatı kıyılarına asker çıkardı. TDV'ye göre 5 Mayıs'ta Marmaris, 11 Mayıs'ta Bodrum, 13 Mayıs'ta Kuşadası İtalyan işgaline uğradı. İtalyanlar 11 Mayıs'ta Fethiye'ye de çıktı; iki devletin Batı Anadolu üzerindeki rekabeti İzmir'in işgaline giden yolu hazırladı.",
+  kaynak:"bodrum · sevr-antlasmasi", ic_not_osmanli3112:"TEK KAYNAK, d değişti; dayanak: dergipark 217285: 'işgal ettikleri ilk Menteşe sahili Fethiye’dir' (İtalyanlar, 11 Mayıs 1919)" },
 
 { taraflar: ["osmanli"], kimlik:"m-017465","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1919-05-26", k:"kayip", etiket:["isgal","konu-askeri"],
   b:"Yunan kuvvetlerinin Manisa'ya girişi",
@@ -177,7 +177,7 @@ window.OLAYLAR_P0057 = [
   b:"Afyon'un geri alınışı — Aslıhanlar muharebeleri",
   gun:"7 Nisan 1921",
   yer:"Afyon, Aslıhanlar", yer_id:"Karahisâr-ı Sâhib (Afyon)", kisiler:"",
-  ic_not_ham_d:"İkinci İnönü'de 1 Nisan'da durdurulan Yunan taarruzunun ardından güney cephesinde Afyon 7 Nisan'da geri alındı. TDV'nin Millî Mücadele maddesi bunu 'Aslıhanlar’da ağır yenilgiye uğratılarak 7 Nisan’da Afyon geri alındı' diye özetler; ancak askerî tarih çalışmaları Aslıhanlar-Dumlupınar çarpışmalarını Afyon'un boşaltılmasından sonra, 8-15 Nisan arasına koyar ve taktik üstünlüğün Yunan tarafında kaldığını yazar — iki anlatım birbirini tutmaz, ikisi de verildi. İnönü zaferi başta İstanbul olmak üzere bütün ülkede mitinglerle kutlandı.", d:"İkinci İnönü'de 1 Nisan'da durdurulan Yunan taarruzunun ardından güney cephesinde Afyon 7 Nisan'da geri alındı. TDV'nin Millî Mücadele maddesi bunu 'Aslıhanlar’da ağır yenilgiye uğratılarak 7 Nisan’da Afyon geri alındı' diye özetler; ancak askerî tarih çalışmaları Aslıhanlar-Dumlupınar çarpışmalarını Afyon'un boşaltılmasından sonra, 8-15 Nisan arasına koyar ve taktik üstünlüğün Yunan tarafında kaldığını yazar — iki anlatım birbirini tutmuyor. İnönü zaferi başta İstanbul olmak üzere bütün ülkede mitinglerle kutlandı.",
+  ic_not_ham_d:"İkinci İnönü'de 1 Nisan'da durdurulan Yunan taarruzunun ardından güney cephesinde Afyon 7 Nisan'da geri alındı. TDV'nin Millî Mücadele maddesi bunu 'Aslıhanlar’da ağır yenilgiye uğratılarak 7 Nisan’da Afyon geri alındı' diye özetler; ancak askerî tarih çalışmaları Aslıhanlar-Dumlupınar çarpışmalarını Afyon'un boşaltılmasından sonra, 8-15 Nisan arasına koyar ve taktik üstünlüğün Yunan tarafında kaldığını yazar — iki anlatım birbirini tutmaz, ikisi de verildi. İnönü zaferi başta İstanbul olmak üzere bütün ülkede mitinglerle kutlandı.", d:"İkinci İnönü'de 1 Nisan'da durdurulan Yunan taarruzunun ardından güney cephesinde Afyon 7 Nisan'da geri alındı. Bir anlatıma göre Aslıhanlar'da ağır yenilgiye uğratılan Yunan kuvvetlerinden Afyon 7 Nisan'da geri alındı; askerî tarih çalışmaları ise Aslıhanlar-Dumlupınar çarpışmalarını Afyon'un boşaltılmasından sonra, 8-15 Nisan arasına koyar ve taktik üstünlüğün Yunan tarafında kaldığını yazar. İnönü zaferi başta İstanbul olmak üzere bütün ülkede mitinglerle kutlandı.",
   kaynak:"milli-mucadele (TDV) · Uca (DergiPark article-file/1677265; Türk İstiklal Harbi 1966 s. 534, 574'e dayanarak Aslıhanlar 8-12, Dumlupınar 13-15 Nisan) · Kaya (DergiPark article-file/403536; Afyon tahliyesi, ATASE 1999)", ic_not_d:"KUTU-H1-1015: eski başlık 'Aslıhanlar'da Yunan yenilgisi' TDV'nin nedensellik cümlesini izliyordu; akademik kaynaklarla çelişki (KUTU-G2 tespiti) başlık ve metinde beyan edildi. Gün (7 Nisan, Afyon) TDV ile aynı, değişmedi." },
 
 { taraflar: ["osmanli"], kimlik:"m-017645","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1921-06-28", k:"kazanc", etiket:["savas","kurtulus","konu-askeri"],
@@ -212,7 +212,7 @@ window.OLAYLAR_P0057 = [
   d:"Sakarya'dan sonra bir yıl süren hazırlığın ardından Türk ordusu Afyon cephesinde genel taarruza geçti. TDV'nin Millî Mücadele ve Kütahya maddelerine göre Büyük Taarruz 26 Ağustos 1922 sabahı Afyon'dan başladı ve Yunan ordusunun direnişi kısa sürede kırıldı.",
   kaynak:"milli-mucadele · kutahya · usak" },
 
-{"taraflar":["osmanli"],"kimlik":"m-017704","toprak":true,"onem":3,"dunya":1,"bolge_onem":2,"puan_s":"v2","kapsam":"ic","t":"1922-08-27","k":"kazanc","etiket":["savas","kurtulus","konu-askeri"],"b":"Afyon'un kurtuluşu","gun":"27 Ağustos 1922","yer":"Afyon","yer_id":"Karahisâr-ı Sâhib (Afyon)","kisiler":"Mustafa Kemal Paşa","d":"Taarruzun ikinci gününde Yunan cephesi Afyon önlerinde yarıldı. TDV'nin Afyonkarahisar maddesine göre bizzat Atatürk'ün kumanda ettiği Büyük Taarruz sonunda Yunan kuvvetleri bozguna uğratıldı ve şehir 27 Ağustos 1922'de kurtarıldı. Bu gün Afyon'un kurtuluş günü olarak kutlanır.","kaynak":"afyonkarahisar","odak_yer":["Karahisâr-ı Sâhib (Afyon)"],"ic_not":"KASA bulgusu 172 · duzelt-leh-3112"},
+{"taraflar":["osmanli"],"kimlik":"m-017704","toprak":true,"onem":3,"dunya":1,"bolge_onem":2,"puan_s":"v2","kapsam":"ic","t":"1922-08-27","k":"kazanc","etiket":["savas","kurtulus","konu-askeri"],"b":"Afyon'un kurtuluşu","gun":"27 Ağustos 1922","yer":"Afyon","yer_id":"Karahisâr-ı Sâhib (Afyon)","kisiler":"Mustafa Kemal Paşa","d":"Taarruzun ikinci gününde Yunan cephesi Afyon önlerinde yarıldı. TDV'nin Afyonkarahisar maddesine göre bizzat Mustafa Kemal Paşa'nın kumanda ettiği Büyük Taarruz sonunda Yunan kuvvetleri bozguna uğratıldı ve şehir 27 Ağustos 1922'de kurtarıldı. Bu gün Afyon'un kurtuluş günü olarak kutlanır.","kaynak":"afyonkarahisar","odak_yer":["Karahisâr-ı Sâhib (Afyon)"],"ic_not":"KASA bulgusu 172 · duzelt-leh-3112"},
 
 { taraflar: ["osmanli"], kimlik:"m-017705","toprak":true,  onem:5, dunya:2, bolge_onem:4, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1922-08-30", k:"savas", etiket:["savas","kurtulus","konu-askeri"],
   b:"Başkumandanlık Meydan Muharebesi — Kütahya'nın kurtuluşu",
@@ -270,7 +270,7 @@ window.OLAYLAR_P0057 = [
   gun:"1921 (gün bilinmiyor)",
   ic_not_gun:"TDV burdur işgali yalnız '1919-1921' diye yıl aralığıyla veriyor; tahliye günü kaynakta yok ⇒ 1921-01-01 YIL temsilidir (CLAUDE.md: kaynak yıl der ⇒ yıl yazılır). İtalyan çekilmesinin genel akışı 1921 yazıdır (Antalya 1 Haziran, Muğla 5 Temmuz). KUTU-C-1014.",
   yer:"Burdur", yer_id:"Burdur", kisiler:"",
-  d:"28 Haziran 1919'da İtalyanlarca işgal edilen Burdur, TDV'nin Burdur maddesine göre 1919-1921 yılları arasında kısa süreli bir İtalyan işgali yaşadı. Kaynak tahliyenin gününü vermiyor; haritada işgal 1921 yılının başında biter. İtalya Anadolu'daki işgal bölgesinden 1921 yazında tümüyle çekildi.",
+  d:"28 Haziran 1919'da İtalyanlarca işgal edilen Burdur, TDV'nin Burdur maddesine göre 1919-1921 yılları arasında kısa süreli bir İtalyan işgali yaşadı. Tahliyenin günü kesin bilinmiyor; burada 1921 yılının başı kabul edilir. İtalya Anadolu'daki işgal bölgesinden 1921 yazında tümüyle çekildi.",
   kaynak:"burdur · isparta" },
 
 { taraflar: ["osmanli"], kimlik:"m-011323","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1557-04-02", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
@@ -302,7 +302,7 @@ window.OLAYLAR_P0057 = [
   gun:"4 Ramazan 845 / 16 Ocak 1442",
   ic_not_gun:"TDV musasalar kendi mîlâdî karşılığını veriyor (çevirme yapılmadı). Yerleşim: Havîza s:musasa. KUTU-F2-1014 (0088/H-0013).",
   yer:"Havîza", yer_id:"Havîza", kisiler:"Muhammed b. Felâh",
-  d:"Mehdîlik iddiasıyla ortaya çıkan Muhammed b. Felâh, Meâdî aşiretleri arasında tutunduktan sonra ertesi yıl Timurlular'ın denetimindeki Havîza'ya yerleşmeyi başardı. Şehir, Huzistan'da hüküm sürecek Müşa'şa'î hânedanının merkezi oldu.",
+  d:"Mehdîlik iddiasıyla ortaya çıkan Muhammed b. Felâh, Meâdî aşiretleri arasında tutunduktan sonra Timurlular'ın denetimindeki Havîza'ya yerleşmeyi başardı. Şehir, Huzistan'da hüküm sürecek Müşa'şa'î hânedanının merkezi oldu.",
   kaynak:"musasalar" },
 
 { kimlik:"m-010468","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:3, t:"1508-05-02", k:"siyaset", etiket:["siyaset","konu-siyasi"],

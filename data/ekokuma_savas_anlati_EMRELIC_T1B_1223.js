@@ -265,7 +265,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T1B_1223 = [
 // ---- Oltenitsa (1853) ----
 { id:"sa-oltenitsa-1853-seyir", tur:"savas-hikayesi",
   baslik:"Olteniçe: karantina binasında dört saat",
-  olay:["1853-11-11|Oltenitsa Zaferi: Tuna cephesinde ilk Osmanlı başarısı"],
+  olay:["1853-11-05|Oltenitsa Zaferi: Tuna cephesinde ilk Osmanlı başarısı"],
   kisa:"Osmanlılar Tuna'yı geçip taş karantina binasını aldı; üç Rus hücumu püskürtüldü.",
   metin:"Kalafat'ın saldırıya uğrayacağını öğrenen Ömer Lütfi Paşa, Rus karargâhını yanıltmak için Olteniçe'ye yöneldi. 2 Kasım'da topçu desteğiyle Kütahyalı Hüseyin Bey iki piyade taburu, üç top ve 100 atlı zaptiyeyle taş karantina binasını aldı; bina güçlendirilip yaklaşık 8.000 asker yerleştirildi. 4 Kasım sabahı General Pavlov komutasındaki Ruslar saldırdı. Muharebe dört saat sürdü; nehrin öte yakasından ve adadan gelen topçu ateşi altında Ruslar üç kez hücum edip çekildi. Ömer Lütfi Paşa hedefe ulaşıldığını düşünüp 12 Kasım'da birlikleri geri aldı. Rus komutan Gorçakov ise bunun bir aldatma hamlesi olduğuna inanmıyordu.",
   kesinlik:"kesin",
@@ -275,7 +275,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T1B_1223 = [
 
 { id:"sa-oltenitsa-1853-rakam", tur:"savas-hikayesi",
   baslik:"Olteniçe'de kayıp: rapor ile kayıt",
-  olay:["1853-11-11|Oltenitsa Zaferi: Tuna cephesinde ilk Osmanlı başarısı"],
+  olay:["1853-11-05|Oltenitsa Zaferi: Tuna cephesinde ilk Osmanlı başarısı"],
   kisa:"Ömer Paşa Rus kaybını bin ölü diye bildirdi; kayıt 236 ölü gösterir.",
   metin:"Ömer Lütfi Paşa'ya göre Ruslar bin ölü ve 2 bin yaralı verdi, Osmanlı kaybı ise yalnız 106 kişiydi. Rus tarihçi Bogdanoviç'e dayanan sayım Rus kaybını 5'i subay 236 ölü ve 39'u subay 734 yaralı olarak verir; makale bunu gerçek rakam sayar. Kuvvetler için: karantina çevresine yaklaşık 8.000 Osmanlı askeri yerleştirildi; Gorçakov Rusçuk-Tutrakan arasındaki Osmanlı gücünü 40 bin sanıyordu. Rus saldırı kuvvetinin mevcudu okunan bölümde verilmez (kaynakta yok).",
   kesinlik:"kesin",

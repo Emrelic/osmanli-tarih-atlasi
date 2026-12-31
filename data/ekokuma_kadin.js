@@ -60,7 +60,7 @@ window.EKOKUMA_KADIN = [
   metin:"Kanûnî Sultan Süleyman'ın cariyesiyken 1533-34 dolayında onunla resmen nikâhlanarak önceki hiçbir padişahta görülmemiş bir kırılma yarattı ve fiilen \"Haseki Sultan\" kurumunu başlattı. Oğlu Şehzade Selim'in (sonradan II. Selim) tahta geçmesi için sarayda uzun soluklu bir siyaset yürüttü: Sadrazam İbrahim Paşa'nın 1536'daki düşüşünde ve rakip veliaht Şehzade Mustafa'nın 1553'teki idamında etkili olduğu TDV'de aktarılır — bu son iddianın tam boyutu tarihçiler arasında tartışmalıdır. Kızı Mihrimah'ı damat Rüstem Paşa ile evlendirerek (1539) sarayda geniş bir ittifak kurdu; Rüstem'in 1555'te ikinci kez sadrazamlığa dönüşünde de bu ittifakın payı vardı. İstanbul'daki Haseki Külliyesi'nin yanı sıra Mekke, Medine ve Kudüs'te vakıflar kurarak hayır faaliyetleriyle de tanınır. 15 Nisan 1558'de öldü, Süleymaniye Külliyesi'nde gömülüdür.",
   not:"Şehzade Mustafa'nın idamındaki payının büyüklüğü tartışmalı; evlilik/vakıf/ölüm tarihleri kesindir.",
   kesinlik:"tartismali",
-  olay:["1534-01-01|Hürrem","1536-03-15","1553-10-05|Mustafa","1555-09-29","1558-04-15"],
+  olay:["1534-01-01|Hürrem","1536-03-15","1553-10-06|Mustafa","1555-09-29","1558-04-15"],
   kaynak:"TDV: hurrem-sultan",
   ic_not:"ÇİFT TEYİT (LAB 16.12.2026, yalnız ölüm günü: 15 Nisan 1558): TDV hurrem-sultan + Edebiyat Kuramları ve Eleştiri, Özel Sayı, Ekim 2024, 296-316. Nikâh (1533-34) yalnız yıl düzeyinde; 1536/1553/1555 olay günleri okunmadı. TDV ayağı kartın kendi gövde-okundu kaydıdır (16.12 TDV WebFetch 403 verdi, yeniden açılamadı)." },
 

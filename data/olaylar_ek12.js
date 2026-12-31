@@ -87,12 +87,12 @@ window.OLAYLAR_EK12 = [
 // kaynaklı maddeler. Her maddede kaynak cümlesi AYNEN; gün kaynaktan değilse
 // açıkça yazıldı.
 // ---------------------------------------------------------------------------
-{ kimlik:"m-010843","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:5, t:"1527-09-23", k:"kayip", etiket:["toprak-kaybi","konu-askeri"],
+{ kimlik:"m-010843","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:5, t:"1527-08-20", k:"kayip", etiket:["toprak-kaybi","konu-askeri"],
   b:"Ferdinand Budin'i ele geçirdi — Szapolyai başşehirden çıkarıldı",
-  gun:"23 Eylül 1527", ic_not_gun:"TDV kendi içinde çelişiyor: suleyman-i '23 Eylül 1527', budin '1527 Ağustosu'. Günü veren tek cümle suleyman-i'deki olduğu için o alındı.",
-  yer:"Budin (Buda), Peşte", yer_id:"Aquincum-Óbuda-Pest", kisiler:"I. Ferdinand, János Szapolyai, Kanûnî Sultan Süleyman",
-  d:"Mohaç'tan sonra Macar tahtında iki kral çıkmıştı: soyluların bir kısmı János Szapolyai'yi, bir kısmı Habsburg Ferdinand'ı seçmişti. Ferdinand 1527'de Budin'i ele geçirip Szapolyai'yi başşehirden çıkardı; Szapolyai Sultan Süleyman'dan yardım istedi. Bu, 1529 Viyana seferinin ilk hedefinin Budin olmasının sebebidir.",
-  kaynak:"TDV suleyman-i AYNEN: '23 Eylül 1527'de Ferdinand, Szapolyai'yi Budin'den çıkarınca içerideki ağır krize rağmen Kanûnî Sultan Süleyman ve İbrâhim Paşa bütün dikkatlerini buraya yöneltti.' · TDV budin AYNEN: '1527 Ağustosunda Buda'yı ele geçiren Ferdinand'a karşı János Szapolyai Sultan Süleyman'dan yardım istedi.'" },
+  gun:"20 Ağustos 1527", ic_not_gun:"HAKEMLİ KARAR (OSMANLI-3112, 31.12.2026): TDV suleyman-i '23 Eylül 1527', TDV budin '1527 Ağustosu'. İki bağımsız kaynak 20 Ağustos'u veriyor: J. Bánlaky, A magyar nemzet hadtörténelme XIII ('augusztus 20.-án kaput tört … Buda is', mek.oszk.hu/09400/09477/html/0013/954.html, okundu) ve K. Magyar, Budapesti Történeti Múzeum / HTK ('Ferdinand marched into Buda on the 20th of August', budavar.abtk.hu, okundu). TDV budin'in ayı da bunu destekler; 23 Eylül bırakıldı.",
+  yer:"Budin (Buda), Peşte, Subotica, Zenta", yer_id:"Aquincum-Óbuda-Pest", kisiler:"I. Ferdinand, János Szapolyai, Kanûnî Sultan Süleyman",
+  d:"Mohaç'tan sonra Macar tahtında iki kral çıkmıştı: soyluların bir kısmı János Szapolyai'yi, bir kısmı Habsburg Ferdinand'ı seçmişti. Ferdinand 20 Ağustos 1527'de Budin'i ele geçirip Szapolyai'yi başşehirden çıkardı; Szapolyai Sultan Süleyman'dan yardım istedi. Bu, 1529 Viyana seferinin ilk hedefinin Budin olmasının sebebidir.",
+  kaynak:"TDV suleyman-i AYNEN: '23 Eylül 1527'de Ferdinand, Szapolyai'yi Budin'den çıkarınca içerideki ağır krize rağmen Kanûnî Sultan Süleyman ve İbrâhim Paşa bütün dikkatlerini buraya yöneltti.' · TDV budin AYNEN: '1527 Ağustosunda Buda'yı ele geçiren Ferdinand'a karşı János Szapolyai Sultan Süleyman'dan yardım istedi.'", ic_not_osmanli3112:"t 1527-09-23 → 1527-08-20; gerekçe ic_not_gun'da. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür." },
 
 { taraflar: ["osmanli"], kimlik:"m-010988","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal", kapsam:"ic", t:"1537-11-11", k:"vassal", etiket:["toprak-kazanc","siyaset","konu-askeri","konu-siyasi"],
   b:"Barbaros'un Ege adaları seferi — Nakşa Dükalığı Osmanlı kontrolüne girdi",

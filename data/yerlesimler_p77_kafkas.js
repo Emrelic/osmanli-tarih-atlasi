@@ -36,11 +36,6 @@ window.YERLESIMLER_P77_KAFKAS = [
 // 1281-1467: TDV "Ardından Kadı Burhâneddin, Akkoyunlular, Karakoyunlular arasında el değiştirdi;
 //   zaman zaman da Trabzon Rum Devleti'nin idaresine girdi." — dönem uçları YOK ⇒ __BOSLUK__ BEYANI
 //   (M-4623 kuralı: çıkarım tarih yazılmaz, komşuya itilmez).
-{ ad:"Gümüşhane", tur:"sehir", lat:40.460, lon:39.481, g:1, k:2, m:"Trabzon",
-  s:[{f:"1281-01-01",t:"1467-01-01",d:"__BOSLUK__",kaynak:"BEYAN (M-4623) — TDV gumushane: 'el değiştirdi', dönem uçları yok"},
-     {f:"1467-01-01",t:"1473-08-11",d:"akkoyunlu",kaynak:"TDV gumushane (1467 yıl; 1473 Otlukbeli)"},
-     {f:"1920-04-23",t:"1923-10-29",d:"tbmm-turkiye"}],
-  d:[{f:"1473-08-11",t:"1916-07-19",y:"savas"},{f:"1916-07-19",t:"1918-02-28",kaynak:"TEK KURAL (savaş işgali isg:, s: değil; Rize ile aynı, 29.12.2026)"},{f:"1918-02-28",t:"1920-04-23"}],
-  isg:[{f:"1916-07-19",t:"1917-03-15",d:"rusya",kaynak:"TEK KURAL (savaş işgali isg:, s: değil; Rize ile aynı, 29.12.2026) · TDV gumushane · Çaykıran 2021"},{f:"1917-03-15",t:"1917-11-07",d:"rusya-gecici-hukumet",kaynak:"TEK KURAL (savaş işgali isg:, s: değil; Rize ile aynı, 29.12.2026) · künye rusya-gecici-hukumet (Mart-Kasım 1917), işgal sürüyor"},{f:"1917-11-07",t:"1918-02-28",d:"transkafkasya",kaynak:"TEK KURAL (savaş işgali isg:, s: değil; Rize ile aynı, 29.12.2026) · TDV gumushane (28 Şubat 1918)"}], v:[] },
+// OSMANLI-3112 (31.12.2026): Gümüşhane kaydı mükerrerdi, data/yerlesimler.js'teki dolu kayıtla birleşti ve buradan silindi.
 
 ];

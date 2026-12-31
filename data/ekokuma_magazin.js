@@ -163,9 +163,9 @@ window.EKOKUMA_MAGAZIN = [
   "kisi": [
     "suleyman1"
   ],
-  "t": "1553-10-05",
+  "t": "1553-10-06",
   "olay": [
-    "1553-10-05|Mustafa"
+    "1553-10-06|Mustafa"
   ],
   "soru": "Mustafa'nın katlinde Hürrem'in payı ne?",
   "baslik": "Şehzade Mustafa'nın katli: bir saray entrikası mı?",
@@ -173,7 +173,7 @@ window.EKOKUMA_MAGAZIN = [
   "not": "İdamın kendisi kesindir; tartışmalı olan Hürrem'in payıdır. Kaynaklar idam gününü 5 ya da 6 Ekim 1553 olarak verir.",
   "kesinlik": "tartismali",
   "kaynak": "TDV: hurrem-sultan · mustafa-celebi · suleyman-i",
-  "ic_not": "(PAKET-EK-B) Gün ayrışması: TDV suleyman-i 5 Ekim, TDV mustafa-celebi 6 Ekim 1553 Cuma. ekokuma_hanedan.js liste-hanedan-ici-katl-1 '6 Ekim 1553' kullanır; kronoloji maddesi 1553-10-05. | kısmi teyit (MAC 16.12; Nahçıvan seferi yolunda Ereğli ordugâhında idam, yaygın Hürrem-Rüstem anlatısı ve ona yöneltilen yapısal eleştiri): TDV mustafa-celebi + Zahit Atçıl, 'Why Did Süleyman the Magnificent Execute His Son Şehzade Mustafa in 1553?', Osmanlı Araştırmaları 48 (2016), s. 67-103, https://dergipark.org.tr/tr/download/article-file/752469 (idam günü 6 Ekim 1553)."
+  "ic_not": "(PAKET-EK-B) Gün ayrışması: TDV suleyman-i 5 Ekim, TDV mustafa-celebi 6 Ekim 1553 Cuma. ekokuma_hanedan.js liste-hanedan-ici-katl-1 '6 Ekim 1553' kullanır; kronoloji maddesi 1553-10-06. | kısmi teyit (MAC 16.12; Nahçıvan seferi yolunda Ereğli ordugâhında idam, yaygın Hürrem-Rüstem anlatısı ve ona yöneltilen yapısal eleştiri): TDV mustafa-celebi + Zahit Atçıl, 'Why Did Süleyman the Magnificent Execute His Son Şehzade Mustafa in 1553?', Osmanlı Araştırmaları 48 (2016), s. 67-103, https://dergipark.org.tr/tr/download/article-file/752469 (idam günü 6 Ekim 1553)."
 },
 
 {
