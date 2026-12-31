@@ -865,10 +865,9 @@ window.SAVAS_KUNYE_3 = [
   ],
   kaynak:"TDV: kavalali-mehmed-ali-pasa (DİA 25, 2022, s. 62-65) · TDV: akka (DİA 2, 1989, s. 265-267) · TDV: ibrahim-pasa-kavalali (DİA 21, 2000, s. 330-333)" },
 
-{ id:"kunye-oltenitsa-1853", savas_ad:"Oltenitsa", savas_t:"1853-11-11", tur:"meydan",
+{ id:"kunye-oltenitsa-1853", savas_ad:"Oltenitsa", savas_t:"1853-11-05", tur:"meydan",
   baslik:"Oltenitsa Muharebesi (5 Kasım 1853)",
   tarih_metin:"Ruslar'ı önce Oltenita'da (5 Kasım 1853), ardından ... Çatana'da (5 Ocak 1854) yenince (TDV omer-lutfi-pasa)",
-  celiski:"TDV omer-lutfi-pasa: 5 Kasım 1853; atlas kronolojisi: 1853-11-11.",
   taraflar:[
     { ad:"Osmanlı Rumeli (Tuna) ordusu", devlet_id:"osmanli", komutan:"Ömer Lutfi Paşa", mevcut_toplam:"bilinmiyor", piyade:"bilinmiyor", suvari:"bilinmiyor", top:"bilinmiyor", tufek:"bilinmiyor", gemi:"yok", notlar:"TDV: Tuna'yı geçip kuvvetlerinin azlığına rağmen Ruslar'ı yendi; sayı vermez. Zaferden sonra 'serdâr-ı ekrem' unvanı verildi." },
     { ad:"Rus ordusu", devlet_id:"rusya", komutan:"bulunamadı (TDV omer-lutfi-pasa anmıyor)", mevcut_toplam:"bilinmiyor", piyade:"bilinmiyor", suvari:"bilinmiyor", top:"bilinmiyor", tufek:"bilinmiyor", gemi:"yok" }

@@ -46,8 +46,8 @@ window.OLAYLAR_P0057 = [
   gun:"5-13 Mayıs 1919",
   ic_not_gun:"Madde günü Bodrum'un işgal günüdür (TDV bodrum: 11 Mayıs 1919). Marmaris 5 Mayıs ve Kuşadası 13 Mayıs günleri TDV sevr-antlasmasi. Üç yerin İtalyan tahliye günü bu kaynaklarda YOK — yerleşim isg dönemleri yazılmadı (YAMA-ISGAL1919 KARAR kovası).",
   yer:"Bodrum, Marmaris, Kuşadası, Fethiye", yer_id:"Bodrum", kisiler:"",
-  d:"Paris Barış Konferansı'nda müttefiklerinin Yunan yanlısı tutumunu protesto ederek konferanstan çekilen İtalya, Antalya'dan sonra güneybatı kıyılarına asker çıkardı. TDV'ye göre 5 Mayıs'ta Marmaris, 11 Mayıs'ta Bodrum, 13 Mayıs'ta Kuşadası İtalyan işgaline uğradı. Aynı günlerde Yunanlılar da Fethiye'ye çıktı; iki devletin Batı Anadolu üzerindeki rekabeti İzmir'in işgaline giden yolu hazırladı.",
-  kaynak:"bodrum · sevr-antlasmasi" },
+  d:"Paris Barış Konferansı'nda müttefiklerinin Yunan yanlısı tutumunu protesto ederek konferanstan çekilen İtalya, Antalya'dan sonra güneybatı kıyılarına asker çıkardı. TDV'ye göre 5 Mayıs'ta Marmaris, 11 Mayıs'ta Bodrum, 13 Mayıs'ta Kuşadası İtalyan işgaline uğradı. İtalyanlar 11 Mayıs'ta Fethiye'ye de çıktı; iki devletin Batı Anadolu üzerindeki rekabeti İzmir'in işgaline giden yolu hazırladı.",
+  kaynak:"bodrum · sevr-antlasmasi", ic_not_osmanli3112:"TEK KAYNAK, d değişti; dayanak: dergipark 217285: 'işgal ettikleri ilk Menteşe sahili Fethiye’dir' (İtalyanlar, 11 Mayıs 1919)" },
 
 { taraflar: ["osmanli"], kimlik:"m-017465","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1919-05-26", k:"kayip", etiket:["isgal","konu-askeri"],
   b:"Yunan kuvvetlerinin Manisa'ya girişi",

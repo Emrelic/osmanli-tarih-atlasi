@@ -301,7 +301,7 @@ window.SAVASLAR = [
 { t:"1839-06-24", tur:"meydan", ad:"Nizip",                     taraf_metin:"Mısır (İbrâhim Paşa)",sonuc:"yenilgi",seri:"misir",  lat:37.01, lon:37.79, taraf:["osmanli","misir-kavalali"], galip:"misir-kavalali" },
 { t:"1840-11-03", tur:"kusatma", ad:"Akkâ bombardımanı",         taraf_metin:"Mısır (İbrâhim Paşa)",sonuc:"zafer",   seri:"misir",  lat:32.93, lon:35.08, taraf:["osmanli","misir-kavalali","ingiltere","habsburg"], galip:"ingiltere" },
 { t:"1853-10-04", tur:"meydan", ad:"Kırım Savaşı",              taraf_metin:"Rusya",             sonuc:"zafer",   seri:"rus",     lat:44.60, lon:33.53, taraf:["osmanli","rusya","ingiltere","sardinya-piyemonte"], galip:"osmanli" },
-{ t:"1853-11-11", tur:"meydan", ad:"Oltenitsa",                 taraf_metin:"Rusya",             sonuc:"zafer",   seri:"rus",     lat:44.09, lon:26.64, taraf:["osmanli","rusya"], galip:"osmanli" },
+{ t:"1853-11-05", tur:"meydan", ad:"Oltenitsa",                 taraf_metin:"Rusya",             sonuc:"zafer",   seri:"rus",     lat:44.09, lon:26.64, taraf:["osmanli","rusya"], galip:"osmanli" },
 { t:"1877-04-24", tur:"kusatma", ad:"93 Harbi (Plevne)",         taraf_metin:"Rusya",             sonuc:"yenilgi", seri:"rus",     lat:43.41, lon:24.62, taraf:["osmanli","rusya","romanya"], galip:"rusya" },
 { t:"1897-05-17", tur:"meydan", ad:"Dömeke",                    taraf_metin:"Yunanistan",        sonuc:"zafer",   seri:"yunan",   lat:39.05, lon:22.55, taraf:["osmanli","yunanistan"], galip:"osmanli" },
 { t:"1911-09-29", tur:"meydan", ad:"Trablusgarp Savaşı",        taraf_metin:"İtalya",            sonuc:"yenilgi", seri:"italya",  lat:32.90, lon:13.19, taraf:["osmanli","italya"], galip:"italya" },
@@ -1222,11 +1222,11 @@ window.SEFERLER = [
 // Olaylar.js: "İsyan Osmanlı kuvvetlerince mayısta bastırıldı" — bu harekâtın
 // kendisi (Prut'un geçilmesi) bastırıldığı için sonuc Osmanlı açısından zafer;
 // isyan ateşinin Mora'ya sıçraması ayrı maddededir (Mora'da ilk silahlı ayaklanma, 1821-04-02).
-// ⚠️ Ad, kronoloji maddesinin (olaylar_ek5.js, t:1821-02-22) kendi başlığıyla
+// ⚠️ Ad, kronoloji maddesinin (olaylar_ek5.js, t:1821-03-06) kendi başlığıyla
 // birebir eşleşecek şekilde "Eflak İsyanı" ile başlıyor — hatalar 16 md.10'da
 // kullanıcı bu adı arıyordu, eski ad ("İpsilanti'nin...") onu karşılamıyordu.
 { ad:"Eflak İsyanı — İpsilanti'nin Boğdan'a geçişi (1821)", tur:"isyan", sonuc:"zafer", renk:"#6b2d8a",
-  f:"1821-02-22", t:"1821-02-22", yol:[[27.59,47.16],[26.10,44.43]] },
+  f:"1821-03-06", t:"1821-03-06", yol:[[27.59,47.16],[26.10,44.43]] },
 { ad:"Müttefik donanmasının Navarin'e gelişi (1827)", tur:"deniz", sonuc:"yenilgi", taraf:"dusman", renk:"#1f5fa8",
   f:"1827-10-20", t:"1827-10-20", yol:[[21.30,36.65],[21.70,36.82]] },
 // Güzergâh iyileştirmesi (Koordinatör, OTURUM-10 turu — ARAYÜZ ölçümü %42,2 kara):

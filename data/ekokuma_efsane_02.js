@@ -57,7 +57,7 @@ window.EKOKUMA_EFSANE_02 = [
 { id:"efsane-sehzade-mustafa-katli-hurrem-tuzagi",
   tur:"efsane-soylenti", alt_tur:"rivayet", bilimsel_durum:"kismen",
   baslik:"Şehzade Mustafa'nın katli yalnızca Hürrem ve Rüstem Paşa'nın tuzağı mıydı?",
-  olay:["1553-10-05|Şehzade Mustafa'nın Konya Ereğlisi'nde idamı"],
+  olay:["1553-10-06|Şehzade Mustafa'nın Konya Ereğlisi'nde idamı"],
   iddia:"Şehzade Mustafa'nın, Hürrem Sultan ile Rüstem Paşa'nın kurduğu tuzakla babasına isyancı gösterilip boğdurulduğu söylenir.",
   kisa:"Tuzak anlatısı kaynaklarda ve literatürde egemen; Atçıl bunu kesin açıklama saymaz ve sultanın otorite kaybını öne çıkarır.",
   metin:"Şöyle bir anlatı yaygındır: Şehzade Mustafa'yı Hürrem Sultan ile damadı Rüstem Paşa kurdukları bir tuzakla babasına isyancı gösterdi ve Kanuni onu boğdurdu. Akademik kaynakta Atçıl (2016), bunun hem Osmanlı kaynaklarında hem modern literatürde egemen görüş olduğunu belirtir; ancak kaynaklarda asimetri bulunduğunu da yazar: Hürrem ve Rüstem'in İstanbul'daki her işi arşivde izlenebilirken, taşrada yaşayan Mustafa ile annesi Mahidevran'ın faaliyetleri kayıt dışı kalmıştır; Venedik arşivinde Mustafa'nın da boş durmadığını gösteren belgeler bulduğunu aktarır. Atçıl, olayı ordunun sultanın denetiminden çıkması ve Mustafa'ya yönelen askerî destek bağlamında açıklar. Bu nedenle tuzak anlatısı tek ve kesin açıklama olarak desteklenemiyor; Hürrem ve Rüstem'in rolü tartışmasız değildir.",

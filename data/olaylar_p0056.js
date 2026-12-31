@@ -40,15 +40,15 @@ window.OLAYLAR_P0056 = [
   duygu:["⚔️"] },
 
 // ── 1769 · Golitsin Dinyester'i geçiyor ──────────────────────────────
-{ taraflar: ["osmanli"], kimlik:"m-013810","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", tur:"savas", t:"1769-01-01", ic_not_takvim:"TAKVİM-1015 (Emre #10: atlas günleri Gregoryen, Jülyen gün çevrildi): Jülyen 1769-04-15 (Dinyester geçişi; ESBE «Турецкие войны России» '15 апреля он перешел Днестр', eski takvim) = Gregoryen 1769-04-26", k:"savas", kapsam:"ic", etiket:["savas","konu-askeri"],
+{ taraflar: ["osmanli"], kimlik:"m-013810","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", tur:"savas", t:"1769-04-26", ic_not_takvim:"TAKVİM-1015 (Emre #10: atlas günleri Gregoryen, Jülyen gün çevrildi): Jülyen 1769-04-15 (Dinyester geçişi; ESBE «Турецкие войны России» '15 апреля он перешел Днестр', eski takvim) = Gregoryen 1769-04-26", k:"savas", kapsam:"ic", etiket:["savas","konu-askeri"],
   b:"Rus ordusunun Dinyester'i geçerek Boğdan'a girmesi (1768-1774 Osmanlı-Rus Savaşı)",
-  gun:"1769", ic_not_b:"KUTU-H6-1015: t 1769-04-26 (Gregoryen karşılık) → 1769-04-15, kaynağın Jülyen günü (m.28). Aşağıdaki ic_not_gun ESKİ çeviri gerekçesidir — TAKVİM-1015 (Emre #10) ile bu dönüş geri alındı, ic_not_gun'daki çeviri yeniden GEÇERLİ.",
+  gun:"26 Nisan 1769 (15 Nisan Jülyen)", ic_not_b:"KUTU-H6-1015: t 1769-04-26 (Gregoryen karşılık) → 1769-04-15, kaynağın Jülyen günü (m.28). Aşağıdaki ic_not_gun ESKİ çeviri gerekçesidir — TAKVİM-1015 (Emre #10) ile bu dönüş geri alındı, ic_not_gun'daki çeviri yeniden GEÇERLİ.",
   yer:"Dinyester, Hotin önleri — Boğdan",
   yer_id:"Hotin",
   kisiler:"Prens A. M. Golitsin",
   d:"Savaş ilanından yaklaşık altı ay sonra Rus ana ordusu Prens Golitsin komutasında Podolya'da toplandı. Boğdan metropoliti Dositey'in Moldova'yı Rus himayesine alma çağrısı üzerine Golitsin Dinyester'i geçti ve Yaş'a yürümeden önce Hotin'i almayı denedi. Bu ilk deneme başarısız oldu, ordu erzak sıkıntısı yüzünden Podolya'ya geri döndü; Hotin ancak Eylül 1769'da düştü.",
   ic_not_gun:"ESBE-TV '15 апреля он перешел Днестр' — Jülyen, +11 gün ⇒ 26 Nisan 1769 G. PAKET-RUS SEFERLER rus-golitsyn-hotin-1769 f:1769-04-25 yazıyor (kaynağı bu oturumca okunmadı) — 1 günlük fark bildirildi, bu madde ESBE-TV çevirisini taşır.",
-  kaynak:"TDV İslâm Ansiklopedisi, «HOTİN» https://islamansiklopedisi.org.tr/hotin — «1769’da Osmanlı-Rus savaşları sırasında Prens Aleksandr Mihayloviç Golitsın tarafından zaptedildi» ; ESBE «Турецкие войны России» (ru.wikisource): '15 апреля он перешел Днестр, но перед движением в Яссы попытался овладеть Хотиным'",
+  kaynak:"TDV İslâm Ansiklopedisi, «HOTİN» https://islamansiklopedisi.org.tr/hotin — «1769’da Osmanlı-Rus savaşları sırasında Prens Aleksandr Mihayloviç Golitsın tarafından zaptedildi» ; ESBE «Турецкие войны России» (ru.wikisource): '15 апреля он перешел Днестр, но перед движением в Яссы попытался овладеть Хотиным'", ic_not_osmanli3112:"t 1769-01-01 → 1769-04-26, TEK CİDDÎ KAYNAK: ESBE '15 апреля он перешел Днестр' (kaydın alıntısı); 15 Nisan Jülyen = 26 Nisan Gregoryen.",
   duygu:["⚔️"], ic_not_t:"gün yalnız güvensiz kaynakta: 1769-04-26 (gun: «26 Nisan 1769 (Jülyen 15 Nisan)»); güvenilir kaynağın tarihi: 1769; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
 // ── 1788 · Rumyantsev Mogilev'de Dinyester'i geçiyor ─────────────────

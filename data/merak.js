@@ -98,7 +98,7 @@ window.MERAK = [
     { tez:"İlhak biçimi de farklıydı",
       dayanak:"Batıda ilhaklar çoğu zaman savaşsız oldu: Germiyan toprakları 1381'de çeyiz olarak geldi, Hamîd ili satın alındı, bazıları antlaşmayla katıldı. Karaman'da ise her seferinde savaş gerekti ve ilhak 1397'den 1473'e kadar üç kuşak sürdü." }
   ],
-  baglanti:["1381-01-01|Germiyan","1381-06-01|Hamîd","1386-06-01","1397-07-01","1415-03-01","1468-01-01|Karaman","1473-01-01|Silifke"],
+  baglanti:["1381-01-01|Germiyan","1381-06-01|Hamîd","1386-06-01","1397-07-01","1415-03-01","1468-01-01|Karaman","1473-08-11|Silifke"],
   kesinlik:"tartismali",
   kaynak:"TDV: KARAMANOĞULLARI · GERMİYANOĞULLARI" },
 
@@ -128,7 +128,7 @@ window.MERAK = [
     { tez:"Bitişi de kurumsaldı",
       dayanak:"1603'ten sonra yerini ekberiyet ve kafes usulü aldı. Şehzadelerin sancağa çıkarılmaması taht kavgasını fiilen bitirdi; yani uygulamayı sona erdiren ahlâkî bir dönüşüm değil, veraset düzeninin değişmesiydi." }
   ],
-  baglanti:["1477-01-01|Kanunnâme","1513-04-24","1553-10-05|Mustafa","1562-07-23","1595-01-27","1603-12-23"],
+  baglanti:["1477-01-01|Kanunnâme","1513-04-15","1553-10-06|Mustafa","1562-07-23","1595-01-27","1603-12-23"],
   kesinlik:"tartismali",
   kaynak:"TDV: KANUNNÂME · SANCAĞA ÇIKMA · AHMED I" },
 

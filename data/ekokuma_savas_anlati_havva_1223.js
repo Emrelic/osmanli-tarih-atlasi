@@ -144,7 +144,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-pelekanon-1329-seyir", tur:"savas-hikayesi",
   baslik:"Pelekanon 1329: Orhan Bey'in pususu ve yaralanan imparatorun gemiyle kaçışı",
-  olay:["1329-06-01|Pelekanon (Maltepe) Savaşı ve Kocaeli'nin tamamının alınması"],
+  olay:["1329-06-01|Pelekanon (Maltepe) Savaşı ve Kocaeli kıyılarının alınması"],
   kisa:"İnalcık'a göre III. Andronikos'un ordusu iki günlük çatışmada Orhan Bey'in pusu planı karşısında dağıldı; imparator bacağından yaralanıp gemiyle İstanbul'a döndü.",
   metin:"İnalcık (Belleten 2009), savaşın ilk gününü 1 Haziran 1329 verir; çatışma iki gün sürdü. Bizans meclisi Osmanlıların tepelerden düzlüğe çekilmesine ve savaşın düzlükte yapılmasına karar verdi. Orhan, Bizans ordusunu engebeli araziye çekmek için bir vadiye pusu kurdu; ilk gün 300 kişilik akıncı kolu sahte kaçışla Bizans'ı tepelerden uzaklaştırmaya çalıştı. İkinci gün imparator bu küçük birliği yok etmeye yönelince Pazarlu'nun birlikleri düzlüğe indi ve genel savaş başladı. İmparator okla bacağından yaralandı, ölüm haberi yayıldı, ordu paniğe kapıldı; kaçanlar sahil kalelerine ve Filokren'e sığındı, imparator gemiyle İstanbul'a kaçtı. Sonuçta Hereke ve sahil kasabaları Orhan'a geçti, İznik 1331'de teslim alındı.",
   kesinlik:"kesin",
@@ -154,7 +154,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-pelekanon-1329-rakam", tur:"savas-hikayesi",
   baslik:"Pelekanon 1329: yaklaşık 2.000 Bizans askeri ve 300 kişilik Osmanlı öncü kolu",
-  olay:["1329-06-01|Pelekanon (Maltepe) Savaşı ve Kocaeli'nin tamamının alınması"],
+  olay:["1329-06-01|Pelekanon (Maltepe) Savaşı ve Kocaeli kıyılarının alınması"],
   kisa:"İnalcık'ta imparatorun ordusu yaklaşık 2.000 düzenli asker, Osmanlı için yalnızca 300 kişilik öncü akıncı kolu anılır; kayıp sayısı yoktur.",
   metin:"İnalcık (Belleten 2009): Bizans imparatorunun ordusu yaklaşık 2.000 düzenli asker. Osmanlı toplam kuvveti için sayı yoktur; yalnızca ilk gün Bizans'ı tepelerden uzaklaştırmaya çalışan akıncı kolu 300 kişi olarak verilir. Pazarlu'nun komuta ettiği birliklerin büyüklüğü, atlı/piyade/okçu dağılımı, top ve tüfek (dönem gereği ateşli silah yok) ve ölü/yaralı sayıları kaynakta yoktur; yalnız imparatorun bacağından yaralandığı bilinir.",
   kesinlik:"iddia",

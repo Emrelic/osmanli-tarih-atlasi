@@ -2207,7 +2207,7 @@ window.ETIKET_YAMA = {
    "guven": "KESIN"
   },
   {
-   "t": "1864-06-01",
+   "t": "1864-11-08",
    "b": "1864 Vilâyet Nizamnâmesi ile muhtarlık ve ihtiyar meclisi sisteminin düzenlenmesi",
    "kume": "ANA",
    "mevcut_k": "sosyoloji",
@@ -5877,7 +5877,7 @@ window.ETIKET_YAMA = {
     "1896-05-30|Hodınka faciası",
     "1722-07-01|İsfahan kuşatması sırasında büyük açlık",
     "1919-05-19|Mustafa Kemal Samsun'da — Millî Mücadele",
-    "1526-09-01|Mohaç sonrası Budin'in teslimi — Macar tahtına iki kral",
+    "1526-09-11|Mohaç sonrası Budin'in teslimi — Macar tahtına iki kral",
     "1395-08-01|Anadolu Hisarı'nın yapımı",
     "1423-09-14|Selanik'in Venedik'e devri",
     "1452-08-31|Rumeli Hisarı tamamlandı — 'Boğazkesen'",

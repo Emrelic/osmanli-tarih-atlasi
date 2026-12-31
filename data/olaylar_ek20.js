@@ -50,8 +50,8 @@ window.OLAYLAR_EK20 = [
   yer:"İzmir",
   yer_id:"İzmir",
   kisiler:"Aydınoğlu Umur Bey, Papa VI. Clement",
-  d:"Papa VI. Clement'in teşvikiyle Venedik, Cenova, Kıbrıs Krallığı, Rodos şövalyeleri ve Naksos düküne ait gemilerden kurulu Haçlı donanması, İzmir Limanı'nı Aydınoğulları'nın elinden aldı (28 Ekim 1344). Liman, Umur Bey'in babası Mehmed Bey tarafından Cenovalı Martino Zaccaria'dan 1328-1329'da alınmıştı ve Ege'de Aydınoğlu deniz gücünün üssüydü. 1334 Eylülünde aynı amaçla gelen bir Haçlı filosu geri çekilmek zorunda kalmıştı; bu ikinci sefer başarılı oldu. Umur Bey direnişi sürdürdü ve öteki Türk beylikleriyle birleşerek Haçlı donanmasını 17 Ocak 1345'te mağlûp ettiyse de liman geri alınamadı. Şövalyeler kaleyi 1402'ye kadar elinde tuttu; burası onların Rodos dışındaki ilk kalıcı Anadolu köprübaşıydı. Umur Bey 1348'de kaleyi geri almaya çalışırken öldü.",
-  kaynak:"aydinogullari · Kenneth M. Setton, The Papacy and the Levant 1204-1571, c. I (American Philosophical Society, 1976)", ic_not_ikiz:"IKIZ-3112: kronoloji_rodos_sovalyeleri.js 1344-10-28 «İzmir Limanı Kalesi'nin Haçlı birliğince alınması» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
+  d:"Papa VI. Clement'in teşvikiyle Venedik, Cenova, Kıbrıs Krallığı, Rodos şövalyeleri ve Naksos düküne ait gemilerden kurulu Haçlı donanması, İzmir Limanı'nı Aydınoğulları'nın elinden aldı (28 Ekim 1344). Liman, Mehmed Bey zamanında oğlu Umur Bey tarafından Cenovalı Martino Zaccaria'dan 1328-1329'da alınmıştı ve Ege'de Aydınoğlu deniz gücünün üssüydü. 1334 Eylülünde aynı amaçla gelen bir Haçlı filosu geri çekilmek zorunda kalmıştı; bu ikinci sefer başarılı oldu. Umur Bey direnişi sürdürdü ve öteki Türk beylikleriyle birleşerek Haçlı donanmasını 17 Ocak 1345'te mağlûp ettiyse de liman geri alınamadı. Şövalyeler kaleyi 1402'ye kadar elinde tuttu; burası onların Rodos dışındaki ilk kalıcı Anadolu köprübaşıydı. Umur Bey 1348'de kaleyi geri almaya çalışırken öldü.",
+  kaynak:"aydinogullari · Kenneth M. Setton, The Papacy and the Levant 1204-1571, c. I (American Philosophical Society, 1976)", ic_not_osmanli3112:"TEK KAYNAK, d değişti; dayanak: TDV umur-bey: 'İzmir’in Latinler’in elinde kalan kıyı/liman kesimini kuşatma altına aldı.' ve 'kalenin Cenovalı idarecisi Martino Zaccaria burayı teslim edip Sakız’a gitti (1329 başı).'", ic_not_ikiz:"IKIZ-3112: kronoloji_rodos_sovalyeleri.js 1344-10-28 «İzmir Limanı Kalesi'nin Haçlı birliğince alınması» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 // ③ 1366-01-01 — veri: Konya · Aksaray · Niğde · Ilgın · Ulukışla  → karaman
 //    TDV `karamanogullari` YILI VERİYOR, GÜNÜ VERMİYOR ⇒ `YYYY-01-01`
@@ -64,21 +64,21 @@ window.OLAYLAR_EK20 = [
   yer:"Konya",
   yer_id:"Konya",
   kisiler:"Karamanoğlu Alâeddin Bey",
-  d:"Memlük Sultanlığı'nın Ermeni Krallığı'na son vererek bütün Çukurova'yı kendi topraklarına katmasından ve Orta Anadolu'daki Eretna Devleti'nde çıkan karışıklıklardan faydalanmak isteyen Karamanoğlu Alâeddin Bey, başta Konya (1366-1367) olmak üzere Niğde Karahisarı (Yeşilhisar), Aksaray, Akşehir, Ilgın, İshaklı ve Kayseri'yi Karamanlı topraklarına kattı. Konya, Selçuklu başşehri olarak taşıdığı ağırlık sebebiyle Karamanoğulları için yalnız bir şehir değil bir meşruiyet iddiasıydı.", ic_not_d:"TDV maddesi yılı 1366-1367 diye veriyor, günü vermiyor.",
-  kaynak:"karamanogullari" },
+  d:"Orta Anadolu'daki Eretna Devleti'nde çıkan karışıklıklardan, sonraki yıllarda da Memlüklerin Ermeni Krallığı'na son vermesinden (1375) faydalanan Karamanoğlu Alâeddin Bey, başta Konya (1366-1367) olmak üzere Niğde Karahisarı (Yeşilhisar), Aksaray'ı Karamanlı topraklarına kattı; sonraki yıllarda Akşehir, Ilgın, İshaklı ve Kayseri'ye de yöneldi. Konya, Selçuklu başşehri olarak taşıdığı ağırlık sebebiyle Karamanoğulları için yalnız bir şehir değil bir meşruiyet iddiasıydı.", ic_not_d:"TDV maddesi yılı 1366-1367 diye veriyor, günü vermiyor.",
+  kaynak:"karamanogullari", ic_not_osmanli3112:"TEK KAYNAK, d değişti; dayanak: TDV karamanogullari: 'başta Konya (1366-1367) olmak üzere ... Akşehir, Ilgın, İshaklı ve Kayseri’yi Karamanlı topraklarına kattı.' · TDV aksehir: '1381’de Hamîdoğulları beyi ... Osmanlılar’a satıldı.' · d değişti; dayanak: kayit ici (tarih aritmetiği; TDV karamanogullari '(777/1375)')" },
 
 // ④ 1467-01-01 — veri: Van · Bitlis · Bargiri · Hoşap · Kotur  karakoyunlu → akkoyunlu
 //    TDV `akkoyunlular` YILI VERİYOR, GÜNÜ VERMİYOR ⇒ `YYYY-01-01`
-{ kimlik:"m-009891", "sonra":["m-009902"], "sira_dayanak":"mantıksal (kaynaksız): maddenin kendi anlatımında havza Cihan Şah'ın ortadan kalkması üzerine el değiştirir (#577)","toprak":true,  bolge:4, t:"1467-01-01",
-  b:"Van gölü havzası Akkoyunlu idaresine geçti",
+{ kimlik:"m-009891", "sonra":["m-009902"], "sira_dayanak":"mantıksal (kaynaksız): maddenin kendi anlatımında havza Cihan Şah'ın ortadan kalkması üzerine el değiştirir (#577)","toprak":true,  bolge:4, t:"1467-11-10",
+  b:"Van gölü havzası Akkoyunlu idaresine geçti", gun:"10 Kasım 1467'den sonra (yerlerin günü bilinmiyor)",
   tur:"savas",
   onem:4, dunya:2, kapsam:"dis",
   etiket:["toprak-kazanc","savas","konu-askeri"],
-  yer:"Van",
+  yer:"Van, Bitlis, Muradiye (Bargiri), Hoşap, Kotur, Erciş, Çaldıran, Özalp, Muş, Malazgirt, Erzurum, Pasinler, Aşkale, Kars, Sarıkamış, Çölemerik, Kilise, Gümüşhane, Ardahan",
   yer_id:"Eski Van (Tuşpa)",
   kisiler:"Uzun Hasan, Karakoyunlu Cihan Şah",
-  d:"Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasıyla Van gölü havzası — Van, Bitlis, Bargiri (Muradiye), Hoşap ve Kotur — Karakoyunlu'dan Akkoyunlu idaresine geçti. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı bir nesil sonra Osmanlı ile karşı karşıya getirecek yola soktu.", ic_not_d:"TDV maddesi yılı veriyor, günü vermiyor.",
-  kaynak:"akkoyunlular" },
+  d:"Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasıyla Van gölü havzası — Van, Bitlis, Bargiri (Muradiye), Hoşap ve Kotur — Karakoyunlu'dan Akkoyunlu idaresine geçti. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı bir nesil sonra Osmanlı ile karşı karşıya getirecek yola soktu. Aynı değişimle Erciş, Çaldıran, Özalp, Muş, Malazgirt, Erzurum, Pasinler, Aşkale, Kars, Sarıkamış, Çölemerik, Kilise ve Gümüşhane de Akkoyunlu idaresine girdi; Ardahan Samtshe atabeglerine kaldı. Bu yerlerin tek tek alınış günleri bilinmiyor; Cihan Şah'ın ölüm günü en erken gündür.", ic_not_d:"TDV maddesi yılı veriyor, günü vermiyor.",
+  kaynak:"akkoyunlular", ic_not_osmanli3112:"t 1467-01-01 → 1467-11-10: Cihan Şah 12 Rebîülâhir 872 / 10 Kasım 1467'de öldürüldü (TDV karakoyunlular, cihan-sah); havza ondan önce geçmiş olamaz. TDV akkoyunlular Muş, Bitlis ve Ahlat'ın sonra alındığını yazar: gün ALT SINIRDIR, BEYANLI YAKLAŞIKLIK. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür." },
 
 // ⑤ 1490-01-01 — veri: Kutaisi `s:` 1490-01-01 · en yakın madde 309 GÜN ötede
 //    Bu gün iki ayrı ölçümde bağımsız olarak çıktı: benim 17-gün taramamda
@@ -206,8 +206,8 @@ window.OLAYLAR_EK20 = [
   yer:"Ayacyo (Ajaccio)",
   yer_id:"Ayacyo (Ajaccio)",
   kisiler:"",
-  ic_not_ham_d:"Ceneviz Cumhuriyeti, yüzyıllardır elinde tuttuğu ama isyanlar yüzünden fiilen denetleyemediği Korsika'yı Fransa'ya devretti. TDV'nin Korsika maddesi olayı tek cümleyle veriyor: Ceneviz pek fazla sahiplenemediği bu adayı 1768'de Fransa'ya sattı. Devir, Cenova'nın Akdeniz'deki son büyük toprak varlığından çekilişini işaretler; ada 1796'da bir süre İngiliz eline geçecek, sonra yeniden Fransa'ya iade edilecektir. Adanın Fransız toprağı olması, bir yıl sonra Ajaccio'da doğacak Napolyon Bonapart'ı Fransız tebaası yapmıştır. Bu yıl (1768) Korsika, Bastia dahil, Ceneviz'den Fransa'ya satıldı (TDV Korsika; gün teyitsiz).", d:"Ceneviz Cumhuriyeti, yüzyıllardır elinde tuttuğu ama isyanlar yüzünden fiilen denetleyemediği Korsika'yı Fransa'ya devretti. Devir, Cenova'nın Akdeniz'deki son büyük toprak varlığından çekilişini işaretler; ada 1796'da bir süre İngiliz eline geçecek, sonra yeniden Fransa'ya iade edilecektir. Adanın Fransız toprağı olması, bir yıl sonra Ajaccio'da doğacak Napolyon Bonapart'ı Fransız tebaası yapmıştır. Devir Bastia'yı da kapsıyordu; verilen gün kesin değildir.", ic_not_d:"TDV yılı veriyor, günü vermiyor.",
-  kaynak:"korsika | Yer teyidi (DUNYA-1102 D(b) hücre 5): TDV İslâm Ansiklopedisi, islamansiklopedisi.org.tr/korsika (1768)" },
+  ic_not_ham_d:"Ceneviz Cumhuriyeti, yüzyıllardır elinde tuttuğu ama isyanlar yüzünden fiilen denetleyemediği Korsika'yı Fransa'ya devretti. TDV'nin Korsika maddesi olayı tek cümleyle veriyor: Ceneviz pek fazla sahiplenemediği bu adayı 1768'de Fransa'ya sattı. Devir, Cenova'nın Akdeniz'deki son büyük toprak varlığından çekilişini işaretler; ada 1796'da bir süre İngiliz eline geçecek, sonra yeniden Fransa'ya iade edilecektir. Adanın Fransız toprağı olması, bir yıl sonra Ajaccio'da doğacak Napolyon Bonapart'ı Fransız tebaası yapmıştır. Bu yıl (1768) Korsika, Bastia dahil, Ceneviz'den Fransa'ya satıldı (TDV Korsika; gün teyitsiz).", d:"Ceneviz Cumhuriyeti, yüzyıllardır elinde tuttuğu ama isyanlar yüzünden fiilen denetleyemediği Korsika'yı Fransa'ya devretti. Devir, Cenova'nın Akdeniz'deki son büyük toprak varlığından çekilişini işaretler; ada 1794-1796 arasında bir süre İngiliz eline geçecek, sonra yeniden Fransa'ya iade edilecektir. Adanın Fransız toprağı olması, bir yıl sonra Ajaccio'da doğacak Napolyon Bonapart'ı Fransız tebaası yapmıştır. Devir Bastia'yı da kapsıyordu; verilen gün kesin değildir.", ic_not_d:"TDV yılı veriyor, günü vermiyor.",
+  kaynak:"korsika | Yer teyidi (DUNYA-1102 D(b) hücre 5): TDV İslâm Ansiklopedisi, islamansiklopedisi.org.tr/korsika (1768)", ic_not_osmanli3112:"TEK KAYNAK, d değişti; dayanak: napoleon.org Paoli biyografisi: 'lasted from June 1794 to October 1796.'" },
 
 // ⑫ 1870-09-20 — veri: Roma  papalik → italya
 //    TDV `italya` OLAYI ve YILI veriyor, GÜNÜ VERMİYOR:
@@ -305,8 +305,8 @@ window.OLAYLAR_EK20 = [
   yer:"Roma",
   yer_id:"Roma",
   kisiler:"Cem Sultan, II. Bayezid, Papa VIII. Innocent, Pierre d'Aubusson",
-  d:"Papa VIII. Innocent, Rodos şövalyelerinin reisi Pierre d'Aubusson ile anlaşarak Cem Sultan'ı Roma'ya getirtti (4 Mart 1489). Cem 29 Temmuz 1482'de Rodos'a sığınmış, oradan Savoie topraklarına, sonunda papalık gözetimine geçmişti. II. Bayezid, kardeşini gözaltında tutmaları karşılığında şövalyelere yıllık 40.000 duka ödemeyi ve onlara Osmanlı topraklarında serbest ticaret hakkı tanımayı kabul etmişti. Bu ödeme bir haraç değil, tahtın meşrû rakibini Avrupa'da hareketsiz tutmanın bedeliydi: Cem serbest kalsaydı Anadolu'da ordu toplayabilir, üstelik bir Haçlı seferinin meşrûiyet kaynağı olabilirdi. Böylece bir hânedan meselesi, otuz yıl boyunca Osmanlı dış siyasetinin ana kısıtı hâline geldi — Bayezid'in Batı'da ihtiyatlı davranmasının sebebi budur. Cem'in 1495'teki ölümüyle bu kısıt kalktı.",
-  kaynak:"cem-sultan" },
+  d:"Papa VIII. Innocent, Rodos şövalyelerinin reisi Pierre d'Aubusson ile anlaşarak Cem Sultan'ı Roma'ya getirtti (4 Mart 1489). Cem 29 Temmuz 1482'de Rodos'a sığınmış, oradan Savoie topraklarına, sonunda papalık gözetimine geçmişti. II. Bayezid, kardeşini gözaltında tutmaları karşılığında şövalyelere yıllık 40.000 duka ödemeyi ve onlara Osmanlı topraklarında serbest ticaret hakkı tanımayı kabul etmişti. Bu ödeme bir haraç değil, tahtın meşrû rakibini Avrupa'da hareketsiz tutmanın bedeliydi: Cem serbest kalsaydı Anadolu'da ordu toplayabilir, üstelik bir Haçlı seferinin meşrûiyet kaynağı olabilirdi. Böylece bir hânedan meselesi, on üç yıl boyunca Osmanlı dış siyasetinin ana kısıtı hâline geldi — Bayezid'in Batı'da ihtiyatlı davranmasının sebebi budur. Cem'in 1495'teki ölümüyle bu kısıt kalktı.",
+  kaynak:"cem-sultan", ic_not_osmanli3112:"d değişti; dayanak: Kayıt içi aritmetik (1482 sığınma, 1495 ölüm)" },
 
 
 { kimlik:"m-013083","toprak":true,  bolge:2, t:"1701-01-18",
@@ -419,8 +419,8 @@ window.OLAYLAR_EK20 = [
 
 { kimlik:"m-624005","toprak":true,  bolge:3, t:"1310-10-03", taraflar:["memluk","eyyubi-hama"],
   tur:"kurulus",
-  onem:2, dunya:1, kapsam:"dis",
-  etiket:["beylik","konu-siyasi","konu-hanedan"],
+  onem:2, dunya:2, kapsam:"dis",
+  etiket:["beylik","konu-siyasi","konu-hanedan","siyaset"],
   yer:"Hama",
   yer_id:"Hama",
   gun:"3 Ekim 1310",
@@ -428,19 +428,19 @@ window.OLAYLAR_EK20 = [
   b:"Memlüklere tâbi Hama Eyyûbî emirliği yeniden kuruldu",
   d:"Memlük sultanı tarihçi Ebü'l-Fidâ'yı Hama'ya nâib tayin etti (8 Cemâziyelevvel 710). Ebü'l-Fidâ 1312'de melik unvanını aldı; emirlik Memlük Sultanlığı'na bağlıydı.",
   ic_not_d:"Harita dilimi atama gününden başlar (o gün nâib; meliklik 30.08.1312). TDV ebul-fida, hama.",
-  kaynak:"ebul-fida · hama" },
+  kaynak:"ebul-fida · hama", ic_not_osmanli3112:"IKIZ-OSMANLI-3112: m-007990 «Tarihçi Ebü'l-Fidâ Memlük sultanı tarafından Hama nâibi tayin edildi (8 Cemâziyelevvel 710).» (1310-10-03, olaylar_ortacag_ortadogu.js) aynı olaydı, buraya birleştirildi; kaynağı: TDV İslâm Ansiklopedisi, 'Hama' maddesi (3 Ekim 1310)" },
 
 { kimlik:"m-624006","toprak":true,  bolge:3, t:"1342-01-01", gun:"1342", kesinlik:"yil", taraflar:["memluk","eyyubi-hama"],
   tur:"son",
-  onem:2, dunya:1, kapsam:"dis",
-  etiket:["konu-siyasi","konu-hanedan"],
+  onem:3, dunya:2, kapsam:"dis",
+  etiket:["konu-siyasi","konu-hanedan","siyaset"],
   yer:"Hama",
   yer_id:"Hama",
   kisiler:"el-Efdal Muhammed",
   b:"Hama Eyyûbî emirliği sona erdi, şehir doğrudan Memlük valilerine geçti",
   d:"Ebü'l-Fidâ'nın oğlu el-Efdal Muhammed Memlük sultanıyla anlaşmazlığa düşüp Dımaşk'a gönderildi; Hama bundan sonra doğrudan Memlük valilerince yönetildi.",
   ic_not_d:"Yıl: TDV eyyubiler 1342 (TDV hama yıl vermez). Çelişki: T. Bauer, Mamlūk Studies Review 12.1 (2008) s.26 azli 742 Rebîülâhir (yaklaşık Eylül-Ekim 1341) verir; TDV’ye karşı ikinci bağımsız kaynak bulunamadı, TDV yılı kaldı.",
-  kaynak:"eyyubiler · hama · Bauer 2008, MSR 12.1 s.26" },
+  kaynak:"eyyubiler · hama · Bauer 2008, MSR 12.1 s.26", ic_not_osmanli3112:"IKIZ-OSMANLI-3112: m-008333 «Hama Eyyûbî beyliği sona erdi» (1342-01-01, olaylar_ortacag_ortadogu.js) aynı olaydı, buraya birleştirildi; kaynağı: TDV: eyyubiler" },
 
 { kimlik:"m-635001","toprak":true,  bolge:3, t:"1388-01-01", gun:"1388", kesinlik:"yil", taraflar:["atina-dukaligi","mora-despotlugu","venedik"],
   tur:"fetih",

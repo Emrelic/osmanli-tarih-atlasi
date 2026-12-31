@@ -52,11 +52,11 @@ window.OLAYLAR_EK9 = [
 // kırılmalarına yuvarlamıştı. Aşağıdaki maddeler yazıldıktan sonra
 // yerlesimler_afrika.js'te gerçek tarihlerine çekildiler.
 
-{ kimlik:"m-015358","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:2, t:"1843-01-01", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ kimlik:"m-015358","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:2, t:"1843-04-01", kesinlik:"ay", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   b:"Şelif vadisi ve Tenes'in işgali — Orléansville'in kurulması",
-  gun:"1843 (Nisan)", yer:"Şelif vadisi, Tenes, Dahra", kisiler:"Mareşal Bugeaud",
+  gun:"Nisan 1843", yer:"Şelif vadisi, Tenes, Dahra", kisiler:"Mareşal Bugeaud",
   d:"Abdülkādir'i takip edebilmek için Fransızlar 1843 Nisanında Şelif vadisinin ortasında Orléansville adlı yeni bir şehir kurdular; aynı yıl kıyıdaki Tenes limanı da işgal edildi. Böylece Cezayir ile Vehrân arasındaki iç koridor Fransız denetimine girdi ve Dahra dağlarındaki direniş kuşatıldı. Aynı yılın 16 Mayısında Abdülkādir'in göçer kampı 'smala' tesadüfen bulunup dağıtıldı.", ic_not_d:"Ayı bilinmekle birlikte günü doğrulanamadığı için yıl hassasiyetinde yazılmıştır.",
-  kaynak:"cezayir", duygu:["😔"], yer_id:"Şelif" },
+  kaynak:"cezayir", ic_not_osmanli3112:"t 1843-01-01 → 1843-04-01: TDV cezayir Orléansville'in kuruluşunu 1843 Nisanına koyar; Tenes'in günü yok ('aynı yıl'), Şelif günüyle birlikte BEYANLI YAKLAŞIKLIK. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", duygu:["😔"], yer_id:"Şelif" },
 
 { kimlik:"m-015365","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:2, t:"1843-06-12", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   b:"Sîdî Bel Abbès müstahkem kampının kurulması",
@@ -76,11 +76,11 @@ window.OLAYLAR_EK9 = [
   d:"General Pélissier altı bin kişilik bir kuvvetle 21 Kasım 1852'de Ağvât'ı kuşattı ve 4 Aralıkta şehir kanlı bir hücumla düştü. Ağvât, Tell ile Sahra arasındaki geçişi tutan vaha şehriydi; düşmesi Fransız ilerleyişini çöl kervan yollarına açtı ve Mîzâb konfederasyonunun bir yıl içinde vergiye bağlanmasının önünü hazırladı.", ic_not_d:"Oturum 14 bu tarihi 1854-12-02'ye (Tuggurt) yuvarlamak zorunda kalmıştı.",
   kaynak:"cezayir", duygu:["😔"], yer_id:"Ağvât" },
 
-{ kimlik:"m-016239","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:2, t:"1882-01-01", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
+{ kimlik:"m-016239","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:2, t:"1882-11-30", k:"kayip", etiket:["toprak-kayip","konu-askeri"],
   b:"Mîzâb vahalarının (Gardâye) ilhakı",
-  gun:"1882 (Kasım)", yer:"Gardâye, Mîzâb vahaları", kisiler:"—",
+  gun:"30 Kasım 1882", yer:"Gardâye, Mîzâb vahaları", kisiler:"—",
   d:"Mîzâb'ın İbâzî şehirleri 1852'de Fransa'ya vergi ödemeyi kabul etmiş ama iç idarelerini korumuştu; otuz yıl sonra, 1882'de bölge doğrudan Fransız topraklarına katıldı ve Gardâye askerî idareye bağlandı. Böylece kuzey Sahra'nın son özerk kuşağı da hukuken sona erdi.", ic_not_d:"Ayı bilinmekle birlikte günü doğrulanamadığı için yıl hassasiyetinde yazılmıştır.",
-  kaynak:"cezayir", duygu:["😔"], yer_id:"Gardâye" },
+  kaynak:"cezayir", ic_not_osmanli3112:"t 1882-01-01 → 1882-11-30: ilhak bildirisi 30 Kasım 1882 (Rouard de Card 1906, s. 94; m-301213 kaydının kaynağı); öneri 1 Kasım'dı. m-301213 ile aynı olay: ikiz adayı, borç defterinde.", duygu:["😔"], yer_id:"Gardâye" },
 
 // ---------------------------------------------------------------------------
 // B) DARFUR — sultanlığın Mısır'a ilhakı ve Mehdî'ye geçişi
@@ -295,8 +295,8 @@ window.OLAYLAR_EK9 = [
 { taraflar: ["osmanli"], kimlik:"m-016274","toprak":false,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", tur:"savas", kapsam:"ic", t:"1883-11-05", k:"kayip", etiket:["toprak-kayip","savas","isyan","konu-askeri","konu-isyan"],
   b:"Şeykan bozgunu — Hicks Paşa ordusunun yok edilişi",
   gun:"5 Kasım 1883", yer:"Şeykan, Kordofan", kisiler:"William Hicks Paşa, Muhammed Ahmed el-Mehdî",
-  d:"Kahire'den gönderilen ve yaklaşık on bin kişilik Mısır kuvvetine kumanda eden emekli İngiliz subayı Hicks Paşa, Kordofan çölünde susuz ve kılavuzsuz ilerlerken 5 Kasım 1883'te Şeykan'da Mehdî kuvvetlerince kuşatıldı ve ordu neredeyse tamamen imha edildi. Bu bozgun Sudan'daki Mısır idaresinin belkemiğini kırdı: bir ay içinde Darfur ve Bahrülgazâl teslim oldu, Kordofan'ın tamamı Mehdî'ye geçti. Hartum'un düşüşüne giden yol buradan başlar.",
-  kaynak:"muhammed-ahmed-el-mehdi", duygu:["😔"], yer_id:"Kordofan (Ubeyyid)" },
+  d:"Kahire'den gönderilen ve yaklaşık on bin kişilik Mısır kuvvetine kumanda eden emekli İngiliz subayı Hicks Paşa, Kordofan çölünde susuz ve kılavuzsuz ilerlerken 5 Kasım 1883'te Şeykan'da Mehdî kuvvetlerince kuşatıldı ve ordu neredeyse tamamen imha edildi. Bu bozgun Sudan'daki Mısır idaresinin belkemiğini kırdı: aralık ayından itibaren Darfur ve Bahrülgazâl teslim oldu, Kordofan'ın tamamı Mehdî'ye geçti. Hartum'un düşüşüne giden yol buradan başlar.",
+  kaynak:"muhammed-ahmed-el-mehdi", ic_not_osmanli3112:"d değişti; dayanak: Kayıt içi: madde sırası 2443 (23 Aralık 1883), madde sırası 2447", duygu:["😔"], yer_id:"Kordofan (Ubeyyid)" },
 
 { taraflar: ["osmanli"], kimlik:"m-016527","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1896-09-23", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Dongola'nın geri alınışı — Nil boyu seferinin başlaması",
@@ -318,8 +318,8 @@ window.OLAYLAR_EK9 = [
 { taraflar: ["osmanli"], kimlik:"m-016279","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1884-01-01", k:"kayip", etiket:["toprak-kayip","diplomasi","konu-askeri","konu-diplomasi"],
   b:"Zeyla ve Somali sahilinin İngiliz idaresine geçişi",
   gun:"1884", yer:"Zeyla, Berbera, Bulhar, Somali sahili", kisiler:"Hidiv Tevfik, Aden siyasî mukimi",
-  d:"Mehdî ayaklanması Mısır'ın Sudan ve Kızıldeniz garnizonlarını çökertince Kahire, Habeş kıyısındaki uzak karakollarını boşaltmak zorunda kaldı. Aden'deki İngiliz idaresi 1884'te Zeyla ve Berbera'ya asker çıkardı; ertesi yıl Somali kabile reisleriyle himaye antlaşmaları imzalanarak İngiliz Somalilandı kuruldu. 1559'dan beri Habeş eyaletine bağlı olan Zeyla böylece elden çıktı.", ic_not_d:"Denetim bu kırılmayı aynı güne düşen 'Reji İdaresi' maddesiyle eşleştiriyordu; bu madde o eşleşmeyi düzeltir. Günü doğrulanamadığı için yıl hassasiyetinde yazılmıştır.",
-  kaynak:"aden", duygu:["😔"], yer_id:"Zeyla", odak_yer:["Zeyla","Bulhar"] },
+  d:"Mehdî ayaklanması Mısır'ın Sudan ve Kızıldeniz garnizonlarını çökertince Kahire, Habeş kıyısındaki uzak karakollarını boşaltmak zorunda kaldı. Aden'deki İngiliz idaresi 1884'te Zeyla ve Berbera'ya asker çıkardı; 1884-1886 arasında Somali kabile reisleriyle himaye antlaşmaları imzalanarak İngiliz Somalilandı kuruldu. 1559'dan beri Habeş eyaletine bağlı olan Zeyla böylece elden çıktı.", ic_not_d:"Denetim bu kırılmayı aynı güne düşen 'Reji İdaresi' maddesiyle eşleştiriyordu; bu madde o eşleşmeyi düzeltir. Günü doğrulanamadığı için yıl hassasiyetinde yazılmıştır.",
+  kaynak:"aden", ic_not_osmanli3112:"TEK KAYNAK, d değişti; dayanak: madde sırası 2455 kaynak: Hertslet c.I No.93 (bu oturumda okunmadı)", duygu:["😔"], yer_id:"Zeyla", odak_yer:["Zeyla","Bulhar"] },
 
 // ---------------------------------------------------------------------------
 // L) TUNUS — md.51, işgalin ikinci adımı

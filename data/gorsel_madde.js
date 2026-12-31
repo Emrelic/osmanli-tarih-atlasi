@@ -715,7 +715,7 @@ window.GORSEL_MADDE = [
   "tur": "madde",
   "olay": [
     "1679-01-01|Hâfız Osman",
-    "1695-01-01|Hâfız Osman"
+    "1695-02-06|Hâfız Osman"
   ],
   "url": "assets/gorseller/1695-01-01-hafiz-osman-hilye-1691.jpg",
   "baslik": "Hâfız Osman'ın hilye-i şerîfi (1103 / 1691-92)",

@@ -24,7 +24,7 @@ window.EKOKUMA_OSMANLI_G2 = [
 
 { id:"temesvar-1552-dusus-gunu-26-27-temmuz", tur:"tartisma", yayin_adayi:false,
   baslik:"Temeşvar ne zaman düştü: 26 mı, 27 Temmuz mu? (1552)",
-  olay:["1552-07-27|Temeşvar'ın fethi"],
+  olay:["1552-07-26|Temeşvar'ın fethi"],
   kisa:"Okunan hakemli kaynaklar Temeşvar garnizonunun 26 Temmuz 1552'de teslim olduğunu yazar; atlas 27 Temmuz'u kullanıyor (kaleden çıkış günü).",
   metin:"1551'de Sokullu Mehmed Paşa'nın yağmur ve kış yüzünden alamadığı Temeşvar, ikinci vezir Damad Kara Ahmed Paşa'ya verildi. Gökpınar'a göre Kara Ahmed Paşa kaleyi yaklaşık bir aylık kuşatmadan sonra 26 Temmuz 1552'de teslim aldı ve bütün Banat Osmanlı egemenliğine girdi. Bilge de Temeşvar'ı Kara Ahmed Paşa'nın 26 Temmuz 1552'de fethettiğini yazar; ona göre Rumeli Beylerbeyi Sakallı Mehmed Paşa ile Kara Ahmed Paşa'nın 10 Temmuz 1551'de başlayıp 19 Ekim 1552'de biten Erdel Seferi sırasında Temeşvar fethedildi ve Temeşvar Beylerbeyliği kuruldu; ilk beylerbeyi Bekelek sancakbeyi Kasım Paşa oldu. Kuşatmanın süresi kaynaklarda üç hafta ile bir ay arasında değişir, 26 Temmuz ise ortaktır. Atlastaki 27 Temmuz, Macar tarafının verdiği kaleden çıkış gününe dayanıyor; teslim ile çıkış arasında bir günlük fark olabilir.",
   kesinlik:"tartismali",
