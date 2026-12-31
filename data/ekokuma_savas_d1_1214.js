@@ -439,7 +439,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "yayin_adayi": false,
  "baslik": "Balkan Savaşları: dört küçük devlet Osmanlı'yı Rumeli'den nasıl çıkardı, sonra neden birbirine düştü?",
  "olay": [
-  "1912-10-08|Balkan Savaşları'na giriş",
+  "1912-10-18|Balkan Savaşları'na giriş",
   "1912-10-08|I. Balkan Savaşı'nın başlaması",
   "1912-10-08|ilk Balkan devleti"
  ],

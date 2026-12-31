@@ -4038,9 +4038,9 @@ BILINEN_AYRI = {
     # Başlık değiştirilmedi (ölçütü atlatmak sayacı kör eder); aynı olayın parçaları AYRI satırda kaldığı yerde burada beyan.
     ("Habeşistan toprakları İtalyan Doğu Afrikası'na katıldı (Addis Ababa, Gondar, Harar, Aksum, Adua vd.)",
      "İtalya'nın Eritre ve Somali sömürgeleri İtalyan Doğu Afrikası'na katıldı (Masavva, Mogadişu, Asmara, Dahlak vd.)"),
-    ("Litvanya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Vilnius, Kaunas, Šiauliai, Klaipėda)",
+    ("Litvanya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Vilnius, Kaunas, Šiauliai)",
      "Letonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Riga, Daugavpils, Cēsis, Rēzekne)"),
-    ("Litvanya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Vilnius, Kaunas, Šiauliai, Klaipėda)",
+    ("Litvanya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Vilnius, Kaunas, Šiauliai)",
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
     ("Letonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Riga, Daugavpils, Cēsis, Rēzekne)",
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
