@@ -41,7 +41,7 @@ Sınama öbek metni (başlık, detay, gün alanı, kaynak alanı) ve eş maddeyl
 `?` satırları sınanmadı.
 
 ## Sınırlar
-- 5 maddenin detayı öbekte 900 karakterde kesildi (balkanlar #1252, #1668; doğu-avrupa #183 ve iki öbek tekrarı).
+- Uzun detaylar öbekte 900 karakterde kesildi: satır sayımı 5, madde eşlemeli sayım 3 verdi (balkanlar #1252, #1668; doğu-avrupa #183).
 - `cift` yalnız ajanların gördüğü eşlerdir; LAB'ın bütün künyelerde benzerlik taraması yapılmadı.
 - `bilgi-suphesi` = metinden değil ajanın genel bilgisinden gelen şüphe; balkanlarda `celiski?` içinde karışık.
 - Bazı maddelerde dosya:satır bulunamadı (`?`).
