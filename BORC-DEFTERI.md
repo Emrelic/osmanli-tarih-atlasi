@@ -4963,3 +4963,39 @@ Satır numaraları denetim/DUZELTME-ORTAAVRUPA-3112.tsv'dekilerdir. Harita deği
 - [ ] B-DUZELT-TOPRAKSIZ-0101-31 (1.01.2027): topraksiz — Baban başlangıcı 1649/1669, bitişi 1850/1851 çelişkili
 - [ ] B-DUZELT-TOPRAKSIZ-0101-32 (1.01.2027): topraksiz — Macaristan 1919-08 — 1920-03 ara rejimi noktalarda «naiplik» görünüyor
 - [ ] B-DUZELT-TOPRAKSIZ-0101-33 (1.01.2027): topraksiz — __BOSLUK__ notu «BOYALAR'da yok» diyen 49 dönemin (24 kimlik) boyası artık tanımlı; taranıp boyanabilir (ajan sayımı, doğrulanmadı)
+
+## EMRELIC veri isleme: zayif kaynakli maddeler (1 Ocak 2027)
+
+- [ ] B-DUZELT-ZAYIF-0101-1 (1.01.2027): m-029065 — teyitsiz — LC Latvia ve FRUS taraması boş; arama yalnız Wiki/blog verdi
+- [ ] B-DUZELT-ZAYIF-0101-2 (1.01.2027): m-030365 — gün çelişkisi (hakem gerekli): sahistory yetersiz; 10 Nisan teyit edilmedi, MJP 1 Nisan diyor (ÇELİŞKİ, ic_not ile uyumlu)
+- [ ] B-DUZELT-ZAYIF-0101-3 (1.01.2027): m-030295 — teyitsiz — MJP/LC/umn anayasa metninde 8 Nisan 1956 bulunmadı; arama yalnız Wiki/GlobalSecurity/haber verdi
+- [ ] B-DUZELT-ZAYIF-0101-4 (1.01.2027): m-030701 — teyitsiz — Hansard HL 25.5.1966 okundu, saray baskını geçmiyor. 24 Mayıs yalnız gazete/popüler sonuçlarda; mru.ac.ug 403.
+- [ ] B-DUZELT-ZAYIF-0101-5 (1.01.2027): m-031093 — teyitsiz — 13 Mayıs 1978 yalnız popüler sitelerde (arama özeti); akademik metin okunmadı.
+- [ ] B-DUZELT-ZAYIF-0101-6 (1.01.2027): m-030670 — teyitsiz — CIA FOIA belgesi sayfası boş geldi, UFS dergi makalesinde 12 Şubat bulunmadı; yanındaki gazete
+- [ ] B-DUZELT-ZAYIF-0101-7 (1.01.2027): m-031513 — teyitsiz — 4 Aralık 1990 okunan metinde bulunamadı; Md.4'ün kaldırılması yalnız arama özetinde.
+- [ ] B-DUZELT-ZAYIF-0101-8 (1.01.2027): m-031986 — teyitsiz — namiblii zaman aşımı, saflii 403, juta sayfa yok; arama özetleri 2 Ağustos 1999 diyor ama metin okunmadı. Borç.
+- [ ] B-DUZELT-ZAYIF-0101-9 (1.01.2027): m-031020 — teyitsiz — Hansard HL 9.5.1978: Tuvalu 1 Ekim 1975'te ayrı koloni; 1 Ocak 1976'da 'koloni kapatıldı' okunan metinde yok.
+- [ ] B-DUZELT-ZAYIF-0101-10 (1.01.2027): m-031947 — teyitsiz — osce.org 403; arama özeti denetimi 3 Eylül, basın açıklamasını 4 Eylül 1998 veriyor (okunmadı). Borç.
+- [ ] B-DUZELT-ZAYIF-0101-11 (1.01.2027): m-031557 — gün çelişkisi (hakem gerekli): ÇELİŞKİ: LC 30 Ağustos; BM sayfası 403, okunmadı
+- [ ] B-DUZELT-ZAYIF-0101-12 (1.01.2027): m-026463 — teyitsiz — 1783 antlaşmasıyla iade yalnız ansiklopedik/popüler arama sonuçlarında; akademik metin okunmadı.
+- [ ] B-DUZELT-ZAYIF-0101-13 (1.01.2027): m-031332 — teyitsiz — IPU arşiv PDF'i (archive.ipu.org/parline-e/reports/arc/GRENADA_1984_E.PDF) zaman aşımı; arama özeti 3.12.1984, 14/15 diyor. Borç: yeniden denenebilir.
+- [ ] B-DUZELT-ZAYIF-0101-14 (1.01.2027): m-031145 — gün çelişkisi (hakem gerekli): 20 Haziran günü doğrudan yok (21 Haziran telgrafı)
+- [ ] B-DUZELT-ZAYIF-0101-15 (1.01.2027): m-031219 — teyitsiz — Akademik metin bulunamadı; popüler sonuçlar Honychurch'ün Şubat 1981'de öldürüldüğünü söylüyor.
+- [ ] B-DUZELT-ZAYIF-0101-16 (1.01.2027): m-031743 — teyitsiz — refworld 403 (okunmadı); Commonwealth raporu sayfası içerik vermedi
+- [ ] B-DUZELT-ZAYIF-0101-17 (1.01.2027): m-031827 — gün çelişkisi: atlas 1995-07-06 / okunan 1995-07-04 — ikinci bağımsız kaynak gerekli
+- [ ] B-DUZELT-ZAYIF-0101-18 (1.01.2027): m-025609 — teyitsiz — PUR monografisi (books.openedition.org/pur/157937) L'Olive/du Plessis'i anlatıyor; Haziran 1635 taraması boş
+- [ ] B-DUZELT-ZAYIF-0101-19 (1.01.2027): m-028728 — gün çelişkisi: atlas 1905-10-31 / okunan 1905-10-29 — ikinci bağımsız kaynak gerekli
+- [ ] B-DUZELT-ZAYIF-0101-20 (1.01.2027): m-028209 — teyitsiz — MJP yalnız 18.6.1884 kararnamesini anıyor (işgal/himaye değil); LC Somalia taraması boş
+- [ ] B-DUZELT-ZAYIF-0101-21 (1.01.2027): m-028390 — gün çelişkisi: atlas 1892-01-01 / okunan 1894-01-01 — ikinci bağımsız kaynak gerekli
+- [ ] B-DUZELT-ZAYIF-0101-22 (1.01.2027): m-029850 — teyitsiz — 1946 statüsü yalnız arama özetinde (ANOM); okunan MJP sayfasında yok.
+- [ ] B-DUZELT-ZAYIF-0101-23 (1.01.2027): m-019007 — teyitsiz — Akademik metin okunamadı (eBL sayfası boş döndü).
+- [ ] B-DUZELT-ZAYIF-0101-24 (1.01.2027): m-019010 — teyitsiz — akademik metin okunmadı; arama yalnız Wiki aynaları verdi
+- [ ] B-DUZELT-ZAYIF-0101-25 (1.01.2027): m-021551 — teyitsiz — 970 yalnız popüler/ansiklopedik arama sonuçlarında.
+- [ ] B-DUZELT-ZAYIF-0101-26 (1.01.2027): m-030879 — teyitsiz — Larousse «Journaux de l'année» 26 septembre 1972 diyor ama yazarsız genel ansiklopedi (akademik sayılmadı): https://www.larousse.fr/archives/journaux_annee/1973/199/asie
+- [ ] B-DUZELT-ZAYIF-0101-27 (1.01.2027): m-031337 — teyitsiz — CIA Factbook sayfası kaldırılmış, dtic 403; 14.1.1985 yalnız arama özeti/haber.
+- [ ] B-DUZELT-ZAYIF-0101-28 (1.01.2027): m-031438 — teyitsiz — USIP PDF 404, seasite bağlanılamadı; umn anayasa sayfasında 1989 pasajı bulunmadı
+- [ ] B-DUZELT-ZAYIF-0101-29 (1.01.2027): m-030878 — teyitsiz — Larousse «Journaux de l'année» 26 septembre 1972 diyor ama yazarsız genel ansiklopedi (akademik sayılmadı): https://www.larousse.fr/archives/journaux_annee/1973/199/asie
+- [ ] B-DUZELT-ZAYIF-0101-30 (1.01.2027): m-018715 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
+- [ ] B-DUZELT-ZAYIF-0101-31 (1.01.2027): m-018716 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
+- [ ] B-DUZELT-ZAYIF-0101-32 (1.01.2027): m-018717 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
+- [ ] B-DUZELT-ZAYIF-0101-33 (1.01.2027): m-018557 — teyitsiz — akademik metin bulunamadı (Dawn/Wiki); LC Pakistan yalnız 1958 olayını anıyor
