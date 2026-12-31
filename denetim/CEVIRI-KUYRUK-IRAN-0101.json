@@ -1,5 +1,5 @@
 {
- "not": "Türkçe metni değişen ve yeni maddeler; çeviri yapılmadı. kunyeler: özeti değişenler. yerler: yeni yer adları. silinen: birleştirilen ikizler.",
+ "not": "Türkçe metni değişen ve yeni maddeler; çeviri yapılmadı. kunyeler: özeti değişenler. silinen: birleştirilen ikizler.",
  "maddeler": [
   {
    "kimlik": "m-024627",
@@ -196,7 +196,7 @@
     "d",
     "gun"
    ],
-   "b": "Nâdir Havîza'yı ve Huzistan'ı geri aldı",
+   "b": "Nâdir Havîza'yı geri aldı",
    "d": "İsfahan'ı Afganlardan kurtaran Nâdir, Şah Tahmasb adına Huzistan'ı da yeniden Safevî idaresine bağladı. Osmanlı Havîza'dan vazgeçtiğini 1732 antlaşmasıyla kabul etti.",
    "gun": "1142 (1729-1730)"
   },
@@ -234,6 +234,15 @@
     "d"
    ],
    "d": "Altı ay süren kuşatmanın ardından Dir'iye teslim oldu ve yıkıldı. Emîr Abdullah b. Suûd İstanbul'a gönderilerek idam edildi. Osmanlı bayrağı Arabistan'ın içlerinde ilk defa bu kadar derine ulaştı; Necid garnizonu 1824'e kadar kaldı. Cebelişemmer de Suûdî hâkimiyetinden çıktı; Hâil’i İbn Ali ailesi yönetti."
+  },
+  {
+   "kimlik": "m-010664",
+   "dosya": "olaylar_ek5.js",
+   "t": "1517-07-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Yavuz Sultan Selim önce Mekke ve çevresinin zaptı için asker sevketmeyi düşünmüş, fakat Mekke Emîri Şerîf Berekât'ın itaatini bildirmesi üzerine bundan vazgeçmişti. Berekât'ın on iki yaşındaki oğlu Ebû Nümeyy, babasının hediyeleri ve Mekke'nin anahtarlarıyla Kahire'ye gelerek padişahın huzuruna kabul edildi. Böylece Hicaz, Ridâniye'nin otomatik bir sonucu olarak değil, beş buçuk ay sonra ve tek kurşun atılmadan, sulhen ve bîat yoluyla Osmanlı'ya katılmış oldu. Aynı tarihte katılan öteki yerler: Medine, Tâif, Hurma (Tâif doğusu), Râbiğ, Bedir."
   },
   {
    "kimlik": "m-015272",
@@ -297,6 +306,7 @@
   "m-023555",
   "m-023710",
   "m-023884",
+  "m-024591",
   "m-024986",
   "m-027118",
   "m-027499",

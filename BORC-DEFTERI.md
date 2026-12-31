@@ -5433,6 +5433,6 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-IRAN-0101-11 (Afrâsiyâblar, Basra 1612-1668): ocaklık statüsü Basra'yı Osmanlı içinde ayrı renkle göstermeyi gerektirir mi, karar bekliyor; seçilen varsayılan: doğrudan Osmanlı (hutbe padişah adına; Baban kararıyla aynı mantık).
 - [ ] B-IRAN-0101-12 (Zufâr 1396 ve Medine Emirliği 1261-1517): Kesîrî geçişi ve emirliğin Memlûk tâbisi olarak gösterimi için depoda okunmuş kaynak BULUNAMADI; harita değişmedi.
 - [ ] B-IRAN-0101-13 (Soba): Func'un Soba'yı aldığı yıl BULUNAMADI (LoC 1504'ü sultanlığın kuruluşu sayar); 1504 sonrası zincir Hartum'dan devralındı. Alve'nin ayrı künyesi yok, nube altında. PCMA kazı sayfası AÇILAMADI (robot doğrulaması).
-- [ ] B-IRAN-0101-14 (Resûlîler, m-024281): kaynakta Vikipedi var; en-Nâsır Ahmed'in cülûsu 1400 mü 1401 mi TDV önbelleğinde BULUNAMADI, EI2 DENENMEDİ.
+- [ ] B-IRAN-0101-14 (Resûlîler, m-024281, m-023619): Vikipedi atıfları çıkarıldı. en-Nâsır Ahmed'in yılı 1400 (babası 6 Kasım 1400'de öldü, el-Hazrecî, Redhouse çevirisi); cülûs günü BULUNAMADI. m-023619 (1296, el-Müeyyed Davud) TEYİTSİZ: EI2 «Rasulids» DENENMEDİ. Tiberya'nın Zâhir'e geçiş günü BULUNAMADI (Eylül 1742'den önce).
 - [ ] B-IRAN-0101-15 (Dâvud Paşa 1817, m-027055): ay TDV'den (Şubat), gün BULUNAMADI. Bağdat 1831 girişinin günü de teyitsiz (yalnız Eylül).
 - [ ] B-IRAN-0101-16 (çeviri ve paket): `duzelt-iran-0101` paketle/damga/denetle/push_kapisi koşturulmadı; kronoloji_sira.json yenilenmeli; çeviri kuyruğu denetim/CEVIRI-KUYRUK-IRAN-0101.json.

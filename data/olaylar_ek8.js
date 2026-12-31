@@ -228,7 +228,7 @@ window.OLAYLAR_EK8 = [
   "t": "1835-01-01",
   "b": "Abdullah b. Reşîd Hâil emirliğini ele geçirdi — Şammar (Reşîdî) hânedanının kuruluşu",
   "tur": "kurulus",
-  "onem": 2,
+  "onem": 5,
   "dunya": 1,
   "kapsam": "dis",
   "etiket": [
