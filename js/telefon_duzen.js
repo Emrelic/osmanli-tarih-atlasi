@@ -132,6 +132,29 @@
   // Dikeyde harita büyükken görünen sekme satırına dokununca panel açılır.
   el("sekme-bar").addEventListener("click", function () { if (durak === "harita") durakUygula(acikDurak, true); });
 
+  // Seçili madde görünür kalsın (1 Ocak 2027): gizli listenin yüksekliği 0'dır, app.js'in kaydırması ölçemez.
+  // Liste görünür OLUNCA (döndürme, çizgiyle açma, sekme) başa hizalanır; zaten açıkken yalnız boyu değişip
+  // madde dışarıda kaldıysa hizalanır, kullanıcı listeyi elle kaydırdıysa dokunulmaz.
+  var liste = el("olay-listesi"), oncekiBoy = 0, elleSatir = null;
+  function seciliSatir() { return liste.querySelector(".simdiki"); }
+  function elleKaydi() { elleSatir = seciliSatir(); }      // seçim değişince geçersizleşir
+  liste.addEventListener("touchmove", elleKaydi, { passive: true });
+  liste.addEventListener("wheel", elleKaydi, { passive: true });
+  if (typeof ResizeObserver !== "undefined") new ResizeObserver(function () {
+    var boy = liste.clientHeight, once = oncekiBoy;
+    oncekiBoy = boy;
+    if (!boy || boy === once) return;
+    var s = seciliSatir();
+    if (!s) return;
+    if (once) {
+      if (s === elleSatir) return;
+      var k = liste.getBoundingClientRect(), r = s.getBoundingClientRect();
+      if (r.top >= k.top - 1 && r.bottom <= k.bottom + 1) return;
+    }
+    elleSatir = null;
+    _listeBasaHizala(liste, s);                            // js/app.js
+  }).observe(liste);
+
   // ---- ③ Tarih / şehir kutusu --------------------------------------------
   var giris = el("yer-ara-giris"), durum = el("tarihe-git-durum"), kapanma = null, sonBlur = 0;
   function aramaAcik() { return kutu.classList.contains("acik"); }
