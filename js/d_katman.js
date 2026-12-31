@@ -1606,7 +1606,8 @@ function _dIsciIste(is, kol, istek) {
 // kütüphane index.html'in yüklediği aynı adresten gelir. İşçi kurulamazsa
 // renkler ham kalır: ana iş parçacığında kesmek donmayı geri getirirdi.
 var _D_ISCI_SINIR_MS = 10000, _D_SONDA_MS = 1000, _D_CAKISMA_BEKLE_MS = 20000;
-var _D_ISCI_SAYISI = Math.max(1, Math.min(navigator.deviceMemory <= 4 ? 3 : 6, (navigator.hardwareConcurrency || 4) - 2));
+var _dTelefon = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);   // bellek dar: işçi başına gövde kopyası
+var _D_ISCI_SAYISI = Math.max(1, Math.min(_dTelefon ? 2 : navigator.deviceMemory <= 4 ? 3 : 6, (navigator.hardwareConcurrency || 4) - 2));
 var _dIsciler = [], _dIsciSira = [], _dIsciNo = 0, _dIsciBosZaman = 0;   // işçi: {w, kosan}
 function _dIsciBosalt() {                      // boşta kalan işçiler belleği tutmasın (biri kalır)
   if (_dYaslaIsi) return;
@@ -2040,7 +2041,8 @@ function* _dKopukDuzeltAdim(yeni, govde, kabul, gun) {
       });
     });
     var kutular = mp.map(function (p) { return _dKutu([p]); });
-    mp.forEach(function (c, i) {
+    yield;
+    var adaBak = function (c, i) {
       if (!c.length) return;
       var ic = gelen.filter(function (q) {
         return q.n[0] >= kutular[i][0] && q.n[0] <= kutular[i][2] && q.n[1] >= kutular[i][1] && q.n[1] <= kutular[i][3] && _dNoktaPolide(q.n[0], q.n[1], [c]);
@@ -2053,11 +2055,11 @@ function* _dKopukDuzeltAdim(yeni, govde, kabul, gun) {
       if (!yeni[y.kimden] || c[0].some(function (n) { return ic.some(function (q) { return _dHattaUzaklik(n[0], n[1], q.y.hat).km < _D_KOPUK_HAT_KM; }); })) return;
       if (tanik(c, hk)) return;
       atilan[i] = 1; tasi.push({ p: c, kime: y.kimden });
-    });
-    yield;
+    };
+    for (var ci = 0; ci < mp.length; ci++) { adaBak(mp[ci], ci); yield; }
     // b) kendi gövdesinden kopup öbür yanda kalan dilim → o yanın sahibine geçer
     var ham = govde[hk].poli, hamKt = ham.map(function (p) { return _dKutu([p]); }), aile = {};
-    if (kabul.some(function (y) { return y.kimden === hk; })) mp.forEach(function (c, i) {
+    var aileBul = function (c, i) {
       if (atilan[i] || !c.length) return;
       var n = _dIcNokta(c);
       for (var j = 0; j < ham.length; j++) {
@@ -2066,10 +2068,9 @@ function* _dKopukDuzeltAdim(yeni, govde, kabul, gun) {
           (aile[j] = aile[j] || []).push({ i: i, n: n, a: _dDuzAlan([c]) }); break;
         }
       }
-    });
-    Object.keys(aile).forEach(function (j) {
-      if (aile[j].length < 2) return;
-      aile[j].sort(function (p, q) { return q.a - p.a; }).slice(1).forEach(function (o) {
+    };
+    if (kabul.some(function (y) { return y.kimden === hk; })) for (ci = 0; ci < mp.length; ci++) { aileBul(mp[ci], ci); yield; }
+    var dilimBak = function (o) {
         if (o.a > _D_KOPUK_AZAMI_KM2) return;
         var kose = {}, en = 0, sec = null;
         mp[o.i][0].forEach(function (c) { kose[c[0].toFixed(5) + "," + c[1].toFixed(5)] = 1; });
@@ -2081,8 +2082,12 @@ function* _dKopukDuzeltAdim(yeni, govde, kabul, gun) {
         });
         if (!sec || tanik(mp[o.i], hk)) return;
         atilan[o.i] = 1; tasi.push({ p: mp[o.i], kime: sec.kime });
-      });
-    });
+    };
+    for (var ai = 0, aj = Object.keys(aile); ai < aj.length; ai++) {
+      if (aile[aj[ai]].length < 2) continue;
+      var kucuk = aile[aj[ai]].sort(function (p, q) { return q.a - p.a; }).slice(1);
+      for (var oi = 0; oi < kucuk.length; oi++) { dilimBak(kucuk[oi]); yield; }
+    }
     if (Object.keys(atilan).length) yeni[hk] = mp.filter(function (p, i) { return !atilan[i]; });
     yield;
   }
