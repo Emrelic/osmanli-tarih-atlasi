@@ -2264,6 +2264,8 @@ UNESCO HCCA V: Haknazar Han Yayık'ın sol yakasına dek uzandı · Trepavlov 20
 
 5 Ocak 1771 Jülyen = 16 Ocak 1771 Gregoryen. Çelişki takvim farkıdır; atlas günü 1771-01-16. KAPANDI.
 
+Göçenlerin sayısı (31 Aralık 2026, birlesik15-3112): UNESCO, History of Civilizations of Central Asia V 33.360 aile, 168.080'den çok kişi, varan 15.793 (birim metinde belirsiz); aynı cildin başka bölümü 170.000 kadar kişi, 100.000 kadar kayıp · TDV `kalmuklar` yaklaşık 300.000 kişi, varan 70.000. m-946009 iki sayıyı kaynağıyla ayrı söyler; hakem kaynak okunmadı. AÇIK.
+
 ## Ç-TEREK-1567 — Terek kalesinin kuruluşu (30 Aralık 2026, gezi-altinorda)
 
 Gelayeva-Kindarova-Burzakanov 2022: 1567'de Sunja ağzında, 1572'de bırakıldı, 1578-1580 yeniden, 1589'da kalıcı · Baddeley 1908: 1588 · TDV (atlastaki madde): 1563 ve 1574. İlki seçildi: dört aşamayı ayrı ayrı tarihler, Baddeley yalnız sonuncuyu anlatır. TDV günlü iki madde (cerkez, 1563 ve 1574) yerinde kaldı. AÇIK.
