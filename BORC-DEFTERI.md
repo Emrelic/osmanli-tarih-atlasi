@@ -4374,3 +4374,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-175 (01.01.2027, HAVVA, harita gezisi): m-027498 ve m-027501 (Bohtan, 1847): Bedirhan'ın teslimi 29 Haziran mı (Saydam; Doğan 30 Haziran), 29 Temmuz mu (TDV)? Hangi madde kalacak belirsiz. Bu turda yeni kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-176 (01.01.2027, HAVVA, harita gezisi): m-025504 (Afrâsiyâbîler, 1612): künye boya istiyor, Basra'da Afrâsiyâb dönemi haritada görünmüyor; ocaklık ayrı gösterilmeli mi? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-177 (01.01.2027, HAVVA, harita gezisi): m-015204 (Cebel Şemmer, 1835): Nefûd çölü veride 1836-01-01'de, bir yıl sonra geçiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-178 (01.01.2027, HAVVA, harita gezisi): m-943704 (Zufâr): madde Kesîrîlerin 1396'da aldığını söylüyor, Kesîrî künyesi 1450'de başlıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-179 (01.01.2027, HAVVA, harita gezisi): m-024763 (Medine Emirliği): künye boya istiyor, hiçbir yerleşimde dönemi yok, Medine Memlük görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-180 (01.01.2027, HAVVA, harita gezisi): m-026122: tek kaynağı Britannica, dayanak sayılmaz; 1729 akademik teyit ister. Sokotra'nın 1511 dilimi de (data/yerlesimler.js:1968) Britannica'ya dayanıyor. Akademik kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-181 (01.01.2027, HAVVA, harita gezisi): m-027386 (Aden, 1839): madde 1 Ocak, veri ve m-015272 19 Ocak diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-182 (01.01.2027, HAVVA, harita gezisi): m-013723 (Abu Dabi): ada karede boyasız, petek ya da ada kırpması olabilir. Nedeni ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-183 (01.01.2027, HAVVA, harita gezisi): m-027102 (Abu Dabi, 1820): madde 1 Ocak, veri ve m-027099 8 Ocak diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-184 (01.01.2027, HAVVA, harita gezisi): Soba (Nûbe): yerleşim noktası veride yok. Eklenmedi.
