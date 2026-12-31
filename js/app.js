@@ -3280,37 +3280,37 @@ var ISARETCI_KUTUK = [];
   };
 })();
 
+// ACILIS-TAM-3112: Esri zemini stilin içinde DEĞİL, `load`da eklenir. MapLibre `load`u ilk karolar
+// inene dek vermez; stildeyken bütün harita kurulumu dış sunucunun karosunu bekliyordu.
+var ALTLIK_ESRI = {
+  type: "raster",
+  tiles: ["https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}"],
+  tileSize: 256,
+  maxzoom: 8,
+  // ⚠️ Bu satır 31 Temmuz'a kadar YANLIŞTI: kullanmadığımız
+  // `historical-basemaps`e atıf veriyor, kullandığımız Natural Earth'e
+  // vermiyordu. Motorun nehir/dağ/göl/kara vektörlerinin tamamı NE'den
+  // geliyor (`veri-kaynak/`). Kaynak değişirse BURASI da değişmeli.
+  // 🔴 ATIF ZORUNLU — OWTRAD'ın lisansı bunu ŞART koşuyor (CC BY-NC 2.5).
+  // Ve üç atıf var, iki değil: OPUS HAZIR KITA 82 kenarların `SRC`
+  // alanını SAYARAK üçüncüsünü buldu (İnalcık & Quartet 1997, 60
+  // kenarda). Kaynağın kendi verisi, kendi künyesini taşıyormuş.
+  // ⚠️ KISALTILIRSA atılmaması gereken parça "OWTRAD" ve "CC BY-NC 2.5";
+  //    İnalcık künyesi `denetim/BULGU-OWTRAD-GOC.md`de tam hâliyle var.
+  // ⚠️ VE BİR BORÇ: NC = ticarî olmayan. Atlas bağış/reklam/kurumsal
+  //    kullanıma geçerse BU VERİ ÇIKARILMALI. Kaynak İKİ FARKLI lisans
+  //    beyan ediyor (HTML: CC BY-NC · ZIP: Open Publication License) ve
+  //    aralarında seçim YAPILMADI — daha DAR olana uyuluyor, böylece
+  //    hangisi geçerli olursa olsun ihlal doğmuyor.
+  attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi | Bazı sınır çizgileri: geoBoundaries — ISTAT (CC BY 3.0); © OpenStreetMap katkıcıları (ODbL 1.0, CC BY-SA 2.0)"
+};
 var harita = new maplibregl.Map({
   container: "harita",
   style: {
     version: 8,
-    sources: {
-      altlik: {
-        type: "raster",
-        tiles: ["https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}"],
-        tileSize: 256,
-        maxzoom: 8,
-        // ⚠️ Bu satır 31 Temmuz'a kadar YANLIŞTI: kullanmadığımız
-        // `historical-basemaps`e atıf veriyor, kullandığımız Natural Earth'e
-        // vermiyordu. Motorun nehir/dağ/göl/kara vektörlerinin tamamı NE'den
-        // geliyor (`veri-kaynak/`). Kaynak değişirse BURASI da değişmeli.
-        // 🔴 ATIF ZORUNLU — OWTRAD'ın lisansı bunu ŞART koşuyor (CC BY-NC 2.5).
-        // Ve üç atıf var, iki değil: OPUS HAZIR KITA 82 kenarların `SRC`
-        // alanını SAYARAK üçüncüsünü buldu (İnalcık & Quartet 1997, 60
-        // kenarda). Kaynağın kendi verisi, kendi künyesini taşıyormuş.
-        // ⚠️ KISALTILIRSA atılmaması gereken parça "OWTRAD" ve "CC BY-NC 2.5";
-        //    İnalcık künyesi `denetim/BULGU-OWTRAD-GOC.md`de tam hâliyle var.
-        // ⚠️ VE BİR BORÇ: NC = ticarî olmayan. Atlas bağış/reklam/kurumsal
-        //    kullanıma geçerse BU VERİ ÇIKARILMALI. Kaynak İKİ FARKLI lisans
-        //    beyan ediyor (HTML: CC BY-NC · ZIP: Open Publication License) ve
-        //    aralarında seçim YAPILMADI — daha DAR olana uyuluyor, böylece
-        //    hangisi geçerli olursa olsun ihlal doğmuyor.
-        attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi | Bazı sınır çizgileri: geoBoundaries — ISTAT (CC BY 3.0); © OpenStreetMap katkıcıları (ODbL 1.0, CC BY-SA 2.0)"
-      }
-    },
+    sources: {},
     layers: [
-      { id: "zemin", type: "background", paint: { "background-color": SU_RENGI } },
-      { id: "altlik", type: "raster", source: "altlik" }
+      { id: "zemin", type: "background", paint: { "background-color": SU_RENGI } }
     ]
   },
   center: [30, 40],
@@ -3320,6 +3320,23 @@ var harita = new maplibregl.Map({
   // ARAYUZ-0082 / H-0086 — atıf denetimi aşağıda ELLE ekleniyor (örneği
   // `atifKontrol`de tutulsun diye; davranışı orada anlatılıyor).
   attributionControl: false
+});
+// Karo beklemeyen `load`, bu dosyadan SONRAKİ betikler (d_katman, kiyi, antlasma_harita…) kendi
+// dinleyicisini kaydetmeden gelebilir ve katmanları hiç kurulmazdı: sayfa ayrıştırılana dek tutulur.
+(function () {
+  if (document.readyState !== "loading") return;
+  var asil = harita.fire;
+  harita.fire = function (olay) {
+    if (!olay || olay.type !== "load" || document.readyState !== "loading") return asil.apply(this, arguments);
+    var ben = this, arg = arguments;
+    document.addEventListener("DOMContentLoaded", function () { asil.apply(ben, arg); });
+    return this;
+  };
+  document.addEventListener("DOMContentLoaded", function () { harita.fire = asil; });
+})();
+harita.on("load", function () {              // İLK `load` dinleyicisi: ötekiler "altlik"ı hazır bulur
+  harita.addSource("altlik", ALTLIK_ESRI);
+  harita.addLayer({ id: "altlik", type: "raster", source: "altlik" });
 });
 if (window.kiyiKur) window.kiyiKur();        // KIYI-1227 — js/kiyi.js
 
