@@ -299,3 +299,49 @@ U294	m-012986	data/kronoloji_sinir_benelux.js	1692-06-30	d	 Bu olayda ilgili yer
 U295	m-013013	data/kronoloji_sinir_benelux.js	1695-09-05	d	 Bu olayda ilgili yerleşimler: Namur.		uygula		
 U296	m-013035	data/kronoloji_sinir_benelux.js	1697-09-20	d	 Bu olayda ilgili yerleşimler: Lüksemburg, Arlon, Bastogne, Neufchâteau (Belçika), Virton, Wiltz, Clervaux, Mons, Charleroi.		uygula		
 U297	m-013161	data/kronoloji_sinir_benelux.js	1709-09-03	d	 Bu olayda ilgili yerleşimler: Tournai.		uygula		
+U301	m-007831	data/kronoloji_sinir_dogu_500_1281.js	1297-01-01	d	Halin yerleşiminin sahibi boşluk (sahipsiz) iken Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı) oldu.	Halin, Yukarı Birmanya egemenliğine geçti.	degistir	U43 ile tutarlı: 1297'de Pinya/Sagaing/Ava anakronik	
+U302	m-007831	data/kronoloji_sinir_dogu_500_1281.js	1297-01-01	d	 Tarih yıl hassasiyetindedir.		uygula		
+U303	m-008468	data/kronoloji_sinir_dogu_500_1281.js	1351-01-01	d	Nakhon Pathom yerleşiminin sahibi boşluk (sahipsiz) iken Ayutthaya Krallığı (Siyam) oldu.	Nakhon Pathom, Ayutthaya Krallığı (Siyam) egemenliğine geçti.	uygula		
+U304	m-008468	data/kronoloji_sinir_dogu_500_1281.js	1351-01-01	d	 Tarih yıl hassasiyetindedir.		uygula		
+U317	m-008275	data/kronoloji_sinir_dogu_500_1281.js	1338-01-01	d	Phayao yerleşiminin sahibi Phayao iken Lan Na oldu.	Phayao, Lan Na egemenliğine geçti.	uygula		
+U318	m-008275	data/kronoloji_sinir_dogu_500_1281.js	1338-01-01	d	 Tarih yüzyıl hassasiyetindedir.		uygula		
+U323	m-014003	data/kronoloji_sinir_dogu_500_1281.js	1782-04-06	d	Phayao yerleşiminin sahibi Thonburi iken Siyam (Chakri) oldu.	Phayao, Thonburi'den Siyam'a (Chakri) geçti.	uygula		
+U324	m-014003	data/kronoloji_sinir_dogu_500_1281.js	1782-04-06	d	 Tarih yıl hassasiyetindedir.		uygula		
+U329	m-011274	data/kronoloji_sinir_dogu_500_1281.js	1555-01-01	d	Halin yerleşiminin sahibi Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı) iken Toungoo Hanedanı (Birmanya) oldu.	Halin, Yukarı Birmanya'dan (Pinya, Sagaing, Ava Krallığı) Toungoo Hanedanı'na geçti.	uygula		
+U330	m-011274	data/kronoloji_sinir_dogu_500_1281.js	1555-01-01	d	 Tarih yıl hassasiyetindedir.		uygula		
+U332	m-013649	data/kronoloji_sinir_dogu_500_1281.js	1752-04-23	d	Halin yerleşiminin sahibi Toungoo Hanedanı (Birmanya) iken Konbaung Hanedanı (Birmanya) oldu.	Halin, Toungoo Hanedanı'ndan Konbaung Hanedanı'na (Birmanya) geçti.	uygula		
+U333	m-013649	data/kronoloji_sinir_dogu_500_1281.js	1752-04-23	d	 Tarih yıl hassasiyetindedir.		uygula		
+U305	m-015333	data/olaylar_gezginler.js	1841-01-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U309	m-015615	data/olaylar_gezginler.js	1856-06-13	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U310	m-015634	data/olaylar_gezginler.js	1857-12-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U311	m-015747	data/olaylar_gezginler.js	1861-11-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U312	m-011532	data/olaylar_gezginler.js	1571-05-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U314	m-015585	data/olaylar_gezginler.js	1855-01-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U315	m-015593	data/olaylar_gezginler.js	1855-08-11	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U319	m-014821	data/olaylar_gezginler.js	1818-01-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U325	m-015686	data/olaylar_gezginler.js	1860-03-05	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U326	m-015711	data/olaylar_gezginler.js	1860-10-20	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U327	m-015737	data/olaylar_gezginler.js	1861-04-10	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U328	m-015848	data/olaylar_gezginler.js	1866-06-05	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U331	m-011759	data/olaylar_gezginler.js	1586-01-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U334	m-015336	data/olaylar_gezginler.js	1841-02-25	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U335	m-015382	data/olaylar_gezginler.js	1844-08-10	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U336	m-015746	data/olaylar_gezginler.js	1861-10-26	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U337	m-015705	data/olaylar_gezginler.js	1860-08-20	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U338	m-014696	data/olaylar_gezginler.js	1813-05-11	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U339	m-014716	data/olaylar_gezginler.js	1814-01-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U340	m-014826	data/olaylar_gezginler.js	1818-05-28	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U341	m-014946	data/olaylar_gezginler.js	1824-10-02	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U342	m-015006	data/olaylar_gezginler.js	1827-04-30	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U343	m-015068	data/olaylar_gezginler.js	1829-11-03	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		atla	U93 birleşik metnine alındı	
+U344	m-015385	data/olaylar_gezginler.js	1844-10-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U345	m-015401	data/olaylar_gezginler.js	1846-01-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U346	m-015402	data/olaylar_gezginler.js	1846-01-01	d	 Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir.		uygula		
+U306	m-017948	data/kronoloji_sinir_nokta2.js	1935-11-15	d	 Bu olayda ilgili yerleşimler: Malolos.		uygula		
+U307	m-016580	data/kronoloji_sinir_nokta2.js	1899-03-31	d	 Bu olayda ilgili yerleşimler: Malolos.		uygula		
+U313	m-013742	data/kronoloji_sinir_nokta2.js	1763-01-01	d	 Bu olayda ilgili yerleşimler: Lamphun (Haripuñjaya).		uygula		
+U308	m-013569	data/kronoloji_guney_asya.js	1741-08-10	d	[Travankur] 		uygula		
+U316	m-018523	data/kronoloji_sinir_halef_1923_2000.js	1946-07-15	d	 Bu olayda ilgili yerleşimler: Keningau.		uygula		
+U320	m-018554	data/kronoloji_sinir_halef_1923_2000.js	1948-02-26	d	 Bu olayda ilgili yerleşimler: Bandung, Sukabumi, Tasikmalaya.		uygula		
+U321	m-018590	data/kronoloji_sinir_halef_1923_2000.js	1950-03-11	d	 Bu olayda ilgili yerleşimler: Bandung, Sukabumi, Tasikmalaya.		uygula		
+U322	m-018594	data/kronoloji_sinir_halef_1923_2000.js	1950-08-13	d	 Bu olayda ilgili yerleşimler: Phongsali, Vieng Xai, Xam Nua (Sam Neua).		uygula		

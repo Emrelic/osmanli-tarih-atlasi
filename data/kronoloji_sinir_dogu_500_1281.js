@@ -9012,7 +9012,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Nakhon Pathom yerleşiminin sahibi boşluk (sahipsiz) iken Ayutthaya Krallığı (Siyam) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Nakhon Pathom, Ayutthaya Krallığı (Siyam) egemenliğine geçti.",
   "kaynak": "G. Coedès, The Indianized States of Southeast Asia (East-West Center Press, Honolulu 1968; archive.org george-coedes-the-indianized-states-of-southeast-asia-east-west-center-press-1968; açıldı, okundu): «Ayutthaya … founded in 1350, and Bangkok, founded in 1782. We will see later that Ayutthaya was founded following the abandonment of a town situated in the region of Suphan»; W. A. R. Wood, A History of Siam (1924; archive.org in.ernet.dli.2015.505353; açıldı, okundu; OCR gürültüsü alıntıda düzeltildi), Ayutthaya’nın düşüşü: «on Tuesday, April 7th, 1767, a tremendous effort was made by the besiegers … the Burmese fought their way in, and the city fell into their hands» | BEYANLI YAKLAŞIKLIK: Nakhon Pathom için 1350–1767 yer-özgü tanık yok; Coedès’deki gelenek Phra Pathom’u U Thong/Ayutthaya kurucusunun akrabalık çevresine bağlar; Ayutthaya çekirdek bölgesi sayıldı.",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9135,7 +9135,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi boşluk (sahipsiz) iken Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Halin, Yukarı Birmanya egemenliğine geçti.",
   "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu): «in 1297 sent his eldest son to receive investiture from the Emperor himself, not as king of Burma … but as prince of the Upper Burma state. This state lasted till 1555 and ran from Myedu in Shwebo district and Bangyi in Monyua district to below Prome»; Halin: «Halin [in Shwebo district]» | BEYANLI YAKLAŞIKLIK: «sometimes its authority was real in this area, but sometimes it was not» (Harvey); Pinya (1312) / Sagaing (1315) / Ava (1364) kolları ve 1527 Mohnyin Shan egemenliği hanedan düzeyi içinde yazıldı.", "ic_not_kaynak":"(künye ava)",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9186,7 +9186,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı) iken Toungoo Hanedanı (Birmanya) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Halin, Yukarı Birmanya'dan (Pinya, Sagaing, Ava Krallığı) Toungoo Hanedanı'na geçti.",
   "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu): «In 1555 Bayinnaung advanced on Ava. … Ava fell at the first blow»; kronoloji: «Bayinnaung annexes Upper Burma and the Shan states»; Toungoo dönemi: «VI. THE TOUNGOO DYNASTY 1531–1752»",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9211,7 +9211,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi Toungoo Hanedanı (Birmanya) iken Konbaung Hanedanı (Birmanya) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Halin, Toungoo Hanedanı'ndan Konbaung Hanedanı'na (Birmanya) geçti.",
   "kaynak": "G. E. Harvey, History of Burma (Longmans, London 1925; archive.org historyofburmafr00harv; açıldı, okundu), «VII. THE ALAUNGPAYA DYNASTY 1752–1824»; Alaungpaya Halin çevresinde: «He went out and met those Talaings in the scrub jungle south of Halin in Shwebo district.»; son: D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «Operations began on 14 November, and a fortnight later, after an almost bloodless campaign, Mandalay was occupied and Thibaw surrendered.»; «Hence on 1 January 1886 a proclamation was issued annexing the territories formerly governed by King Thibaw to the British dominions» | BEYANLI YAKLAŞIKLIK: 1752 yılı içinde gün bulunamadı.",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10176,7 +10176,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Phayao yerleşiminin sahibi Phayao iken Lan Na oldu. Tarih yüzyıl hassasiyetindedir.",
+  "d": "Phayao, Lan Na egemenliğine geçti.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): Siyam kuvveti 1411'de “attacked the city of P’ayao, once an independent T’ai state, away to the north-west” (Chiengmai veraset savaşı sırasında) ; G. E. Harvey, History of Burma, London 1925 (archive.org historyofburmafr00harv): “In three campaigns, 1556-9, he reduced the Shan states ... and some which are now in Siam—Chiengmai and Linzin (Viengchang).” | BEYANLI YAKLAŞIKLIK: başlangıç 1338 doğrulanamadı (kesinlik yüzyıl düşürüldü): Hall'a göre Phayao 1411'de artık bağımsız değildir; Chiengmai krallığı içinde sayıldı",
   "kesinlik": "yuzyil",
   "sinir_id": [],
@@ -10304,7 +10304,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Phayao yerleşiminin sahibi Thonburi iken Siyam (Chakri) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Phayao, Thonburi'den Siyam'a (Chakri) geçti.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): “Chakri was at once hailed with joy by the populace ... Chakri was elevated to the throne with the title of Rama T’ibodi. King Rama I (1782-1809) was the founder of the present reigning dynasty at Bangkok.” | BEYANLI YAKLAŞIKLIK: gün (6 Nisan) açılan akademik kaynakta yok, Hall 'April 1782' der; gün tonburi künyesi t=1782-04-06'dan alındı (gün komşudan); Phayao'nun 1782-2000 arası Siyam/Tayland egemenliği Lan Na prensliği üzerinden yazıldı",
   "kesinlik": "yil",
   "sinir_id": [],
