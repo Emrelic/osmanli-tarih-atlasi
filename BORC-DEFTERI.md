@@ -4729,3 +4729,165 @@ Satır numaraları denetim/DUZELTME-ORTAAVRUPA-3112.tsv'dekilerdir. Harita deği
 - [ ] B-ORTAAVRUPA-3112-17 (işgal günü abi merkezden ya da alt/üst sınır): Hoogstraten 10 Ekim 1914 (Anvers'in günü, kent günü DENENMEDİ) · Čakovec Nisan 1941: KAPANDI (16 Nisan 1941, D. Kovačić, Polemos 13/2, 2010, PDF s. 3; m-959171 ve isg düzeltildi) · Worms 9 Aralık 1918 (Mainz'ın günü; Fransız garnizonu Landesarchivverwaltung Rheinland-Pfalz panolarıyla teyitli, giriş günü BULUNAMADI) ve 9-10 Temmuz 1945 (DENENMEDİ) · Kaiserslautern ve Speyer Kasım 1918 sonu (HLB yalnız ay verir) · Kaiserslautern ve Speyer'in Fransızlara devri Temmuz 1945 (gün Mainz'dan, DENENMEDİ).
 - [ ] B-ORTAAVRUPA-3112-18: Bavyera Konsey Cumhuriyeti künyesinin sonu ve m-029115 3 Mayıs 1919'dadır, kaynağı Vikipedi'dir; Münih noktası 2 Mayıs'a (LeMO) alındı. Künye günü Ç-MUNIH-1919 kapanınca düzeltilecek (Historisches Lexikon Bayerns «Räterepublik Baiern» DENENMEDİ).
 - [ ] B-ORTAAVRUPA-3112-19 (denetçi, 31.12.2026): m-959170 (Kumba, 1916) kaynağındaki Larousse, «Cameroun» maddesi doğrulanamadı (AÇILAMADI). Olgu Versay md. 119 ile ayakta, işgal günü üst sınır (bkz. B-ORTAAVRUPA-3112-12); akademik ikinci kaynak DENENMEDİ.
+
+## EMRELIC veri isleme: Balkan / Dogu Avrupa (1 Ocak 2027)
+
+- [ ] B-DUZELT-BALKAN-0101-1 (1.01.2027): m-018404 (data/kronoloji_cok_1923_1945.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-2 (1.01.2027): m-030478 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-3 (1.01.2027): m-031473 (data/devletler.js) — Demokrat Parti kuruluşu 1990 Aralık olabilir, t 1990-01-01 yanlış olabilir — kaynak alıntısı — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-4 (1.01.2027): m-031526 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-5 (1.01.2027): m-016214 (data/kronoloji_cok_arnavut.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-6 (1.01.2027): m-016728 (data/kronoloji_cok_arnavut.js) — Temmuz 1908 için okunmuş kaynak yok, t yıl başı — kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-7 (1.01.2027): m-025146 (data/devletler.js) — 1537-08-25 kaynaksız — devletler.js — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-8 (1.01.2027): m-009773 (data/kronoloji_atina_dukaligi.js) — 4 Haziran 1456 ile TDV 'Mayıs 1456' çelişkisi; Turahanoğlu Ömer mi Turahan Bey mi — kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-9 (1.01.2027): m-008151 (data/kronoloji_bizans.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-10 (1.01.2027): m-008180 (data/kronoloji_sinir_komsu.js) — İştip/Köprülü t 1330-01-01, başlıktaki 'Velbujd'un ardından' ile çelişir; savaş sonrasına taşınmalı — TDV alıntıları — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-11 (1.01.2027): m-008363 (data/kronoloji_sinir_komsu.js) — Berat 1345 mi 1343 mü — başka kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-12 (1.01.2027): m-008372 (data/kronoloji_bizans.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-13 (1.01.2027): m-008621 (data/kronoloji_bizans.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-14 (1.01.2027): m-009037 (data/kronoloji_bizans.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-15 (1.01.2027): m-009541 (data/kronoloji_bizans.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-16 (1.01.2027): m-009683 (data/kronoloji_bizans.js) — Tehdit II. Mehmed'in tahta çıkışından (18 Şubat 1451) sonra olmalı; t 1451-01-01 — TDV mehmed-ii alıntısı — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-17 (1.01.2027): m-015824 (data/kronoloji_cok_bosna.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-18 (1.01.2027): m-009650 (data/kronoloji_balkan.js) — 'Herceg' unvanını III. Friedrich mi verdi, kendisi mi aldı — kayıt kaynakları — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-19 (1.01.2027): m-028824 (data/devletler.js) — Öteki kayıtta 8 Ekim (Karadağ ilanı) — ic_not — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-20 (1.01.2027): m-961013 (data/olaylar_ek10.js) — Tekirdağ çıkarması 13 mü 14 Temmuz mu — Humanitas makaleleri (kayıttaki URL) — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-21 (1.01.2027): m-016919 (data/kronoloji_balkan.js) — 21 Temmuz diyen öteki kayıt düzeltilmeli — bulgu — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-22 (1.01.2027): m-016202 (data/kronoloji_sinir_komsu.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-23 (1.01.2027): m-028261 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-24 (1.01.2027): m-009588 (data/kronoloji_cok_ince_avrupa_amerika.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-25 (1.01.2027): m-038765 (data/kronoloji_romanya_a.js) — Erdel 1601 Ağustos: Báthory dönüşü / Habsburg idaresi çelişkisi — bulgu — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-26 (1.01.2027): m-024146 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-27 (1.01.2027): m-009248 (data/kronoloji_cok_yunanistan.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-28 (1.01.2027): m-024459 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-29 (1.01.2027): m-028730 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-30 (1.01.2027): m-024037 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-31 (1.01.2027): m-025695 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-32 (1.01.2027): m-038844 (data/kronoloji_venedik_girit_1645_1669.js) — ic_not künye çelişkisi (6 / 27 Eylül 1669) — ic_not — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-33 (1.01.2027): m-024656 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-34 (1.01.2027): m-016097 (data/kronoloji_balkan.js) — Vučji Do: Osman Paşa esir, Selim Paşa öldü mü — kayıt kaynağı (EB1911) — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-35 (1.01.2027): m-024398 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-36 (1.01.2027): m-024531 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-37 (1.01.2027): m-010087 (data/kronoloji_rodos_sovalyeleri.js) — 28 Temmuz 1480 hücumunun yeri yalnız d'ye dayanıyor — Vatin/Setton — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-38 (1.01.2027): m-012062 (data/kronoloji_rodos_sovalyeleri.js) — Caravaggio şövalyeliğe kabulü 14 Temmuz 1608 olmalı (t 1607) — kayıt kaynakları — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-39 (1.01.2027): m-015753 (data/kronoloji_cok_romanya.js) — Tam birleşmeyi onaylayan padişah (Abdülaziz, 1861 fermanı) — kayıt kaynakları — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-40 (1.01.2027): m-017652 (data/kronoloji_sinir_avrupa_orta.js) — Trianon 26 Temmuz 1921 yürürlüğe giriş günü olarak metinde belirtilmeli (imza 4 Haziran 1920) — kayıt kaynakları — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-41 (1.01.2027): m-018347 (data/kronoloji_sinir_lehistan_ukrayna_1028.js) — Akkirman Sovyet dönüşü 22 mi 25 Ağustos mu — öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-42 (1.01.2027): m-014459 (data/kronoloji_cok_sirbistan.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-43 (1.01.2027): m-940113 (data/kronoloji_sinir_balkan2_3012.js) — Niş 10 mu 12 Ekim 1918 mi — Falls c.2 s.274 / öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-44 (1.01.2027): m-028891 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-45 (1.01.2027): m-014513 (data/kronoloji_sirbistan.js) — Belgrad'ın alınışı 1806 sonu mu 1807 mi — öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-46 (1.01.2027): m-015249 (data/kronoloji_cok_sirbistan.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-47 (1.01.2027): m-015346 (data/kronoloji_cok_sirbistan.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-48 (1.01.2027): m-015638 (data/kronoloji_cok_sirbistan.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-49 (1.01.2027): m-015924 (data/kronoloji_cok_sirbistan.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-50 (1.01.2027): m-009092 (data/kronoloji_sirbistan.js) — Belgrad'ın despotluk başkenti oluş yılı — Fine / TDV sirbistan — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-51 (1.01.2027): m-024441 (data/devletler.js) — Semendire / Kruşevac 1428 çelişkisi — TDV semendire ve öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-52 (1.01.2027): m-029149 (data/devletler.js) — Hırvatistan'ın Saint-Germain mi Trianon mu ile resmileştiği; kayıt kaynaksız (bulunamadı) — antlaşma metinleri — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-53 (1.01.2027): m-017653 (data/kronoloji_sinir_avrupa_orta.js) — Trianon 26 Temmuz 1921 yürürlük günü olarak belirtilmeli — kayıt kaynakları — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-54 (1.01.2027): m-018146 (data/kronoloji_cok_1923_1945.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-55 (1.01.2027): m-018406 (data/kronoloji_cok_1923_1945.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-56 (1.01.2027): m-031610 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-57 (1.01.2027): m-031887 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-58 (1.01.2027): m-016922 (data/kronoloji_sinir_komsu.js) — Komisyon 27 Aralıka dek işaretlerken protokol 7 Aralıkta imzalı görünüyor — IBS 79 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-59 (1.01.2027): m-017510 (data/kronoloji_sinir_turkiye.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-60 (1.01.2027): m-018144 (data/kronoloji_cok_1923_1945.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-61 (1.01.2027): m-030048 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-62 (1.01.2027): m-017386 (data/kronoloji_sinir_once1281_geriye.js) — 1 Kasım iktidar / 9 Kasım ilan — öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-63 (1.01.2027): m-029069 (data/devletler.js) — BSSC 1 Ocak 1919'da Minsk yerine Smolensk'te ilan edilmiş olmalı — kayıt kaynakları — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-64 (1.01.2027): m-029262 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-65 (1.01.2027): m-029239 (data/devletler.js) — Kırım tahliyesinin 16 Kasımda bitmesi ile 7-17 Kasım aralığı — öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-66 (1.01.2027): m-026015 (data/devletler.js) — Mazepa'nın İsveç'e katılışı 1708 güzü olmalı (b ittifakı 1709'a koyuyor; alıntı 28 Mart 1709 antlaşması) — EoU Mazepa — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-67 (1.01.2027): m-026324 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-68 (1.01.2027): m-024254 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-69 (1.01.2027): m-015398 (data/kronoloji_cok_ince_avrupa_amerika.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-70 (1.01.2027): m-025736 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-71 (1.01.2027): m-025764 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-72 (1.01.2027): m-025887 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-73 (1.01.2027): m-026165 (data/devletler.js) — Seçim Ferdinand'ın ölümünden (4 Mayıs 1737) sonra; t 1737-01-01 — VLE Biron — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-74 (1.01.2027): m-011646 (data/kronoloji_lehistan.js) — İlk temsil Ocak 1578 olmalı (t 1578-06-01) — kayıt kaynağı Davies — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-75 (1.01.2027): m-011882 (data/kronoloji_lehistan.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-76 (1.01.2027): m-012311 (data/kronoloji_lehistan.js) — IV. Władysław'ın seçimi Kasım 1632 olmalı (t ölüm günü 30 Nisan) — VLE — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-77 (1.01.2027): m-012486 (data/kronoloji_lehistan.js) — Seçim Kasım 1648 (t 1648-01-01) — PWN Jan II Kazimierz — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-78 (1.01.2027): m-012566 (data/kronoloji_lehistan.js) — Jasna Góra kuşatması Kasım-Aralık 1655 olmalı (t 1 Ocak, istiladan önce) — PWN — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-79 (1.01.2027): m-012772 (data/kronoloji_lehistan.js) — Żurawno 17 Ekim 1676 olmalı (t 10-27) — kayıt kaynağı "polonya" — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-80 (1.01.2027): m-012838 (data/kronoloji_lehistan.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-81 (1.01.2027): m-013025 (data/kronoloji_lehistan.js) — II. August taç giyme Eylül 1697 (t 1 Ocak) — PWN — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-82 (1.01.2027): m-029070 (data/devletler.js) — Savaş Aralık 1918de başladı; t 1919-01-01 — aynı künyedeki 17 Aralık 1918 girişi — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-83 (1.01.2027): m-029071 (data/devletler.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-84 (1.01.2027): m-010225 (data/kronoloji_cok_rusya.js) — Seçim t 7 Haziran (ölüm günü) yerine Temmuz 1492 olmalı — VLE — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-85 (1.01.2027): m-025275 (data/devletler.js) — Schall von Bell büyük üstat değil landmarşal olmalı — historyofwar / spbu sayfaları — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-86 (1.01.2027): m-029170 (data/devletler.js) — Memel Fransız idaresi 10 Şubat mı Ocak 1920 mi — Versay md.99 ve öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-87 (1.01.2027): m-038521 (data/kronoloji_rusya_knez.js) — Mozhaysk 1303 mü 1304 mü — öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-88 (1.01.2027): m-007886 (data/olaylar_ek16.js) — Serpuhov'un 1301'de Ryazan'dan alındığı şüpheli; kaynak yalnız arama özeti — UW Waugh — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-89 (1.01.2027): m-009701 (data/kronoloji_sinir_zincir_1281sonra_1024.js) — Uluğ Muhammed 1445'te öldüyse 1452'deki 'istek' cümlesi yanlış — TDV kasim-hanligi alıntısı — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-90 (1.01.2027): m-024017 (data/devletler.js) — 1360'ta yarlığı Han verdi; Donskoy ilişkisi — BSE — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-91 (1.01.2027): m-039250 (data/kronoloji_polonya.js) — Paylaşım antlaşması 28 Eylül 1939 olmalı; USHMM 29 der — USHMM German-Soviet Pact — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-92 (1.01.2027): m-039379 (data/kronoloji_polonya.js) — Dayanışma 1981'de askıya alındı, resmen yasak Ekim 1982 — EBSCO / LoC — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-93 (1.01.2027): m-011342 (data/olaylar_2s_0919.js) — Narva 11 Mayıs, Dorpat 19 Temmuz 1558; t 1558-01-01 — kayıttaki encyclopedia.com alıntısı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-94 (1.01.2027): m-011409 (data/olaylar_p0068.js) — 1563 kalesi (yıkılışı 1574) ile 1567 kalesi ilişkisi — öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-95 (1.01.2027): m-946026 (data/kronoloji_sinir_asya.js) — Ufa garnizonu 1574 / Ufa'nın kuruluşu 1586 — Trepavlov s.329-330 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-96 (1.01.2027): m-011690 (data/olaylar_gezginler.js) — Yermak seferi 1580 mi 1581 mi — öteki kayıt — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-97 (1.01.2027): m-011887 (data/olaylar_p0051.js) — Belgorod hattının uzunluğu (yaklaşık 800 km) — EoU — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-98 (1.01.2027): m-011902 (data/kronoloji_rusya.js) — 'Yasak Yıllar' 1580'ler uygulaması; 1597 kararnamesi beş yıllık arama süresi — Cambridge History of Russia c.1 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-99 (1.01.2027): m-011914 (data/kronoloji_rusya.js) — Godunov seçimi Şubat 1598; t 17 Ocak ölüm günü — Riasanovsky — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-100 (1.01.2027): m-012650 (data/olaylar_2s_0919.js) — Penza kuruluşu 1663 mü 1666 mı (kayıttaki alıntı 1666) — encyclopedia.com Penza — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-101 (1.01.2027): m-012700 (data/kronoloji_cok_rusya.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-102 (1.01.2027): m-038877 (data/kronoloji_romanya_a.js) — 11 Temmuz 1711 Jülyen ise Gregoryen 22 Temmuz; 19/21 Temmuz kayıtlarıyla çelişki — TDV bogdan alıntısı — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-103 (1.01.2027): m-013348 (data/olaylar_p0060.js) — Çıkarma Kasım-Aralık 1722 iken t 1723-01-01 — kayıt kaynakları (Iranica, BRE) — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-104 (1.01.2027): m-013385 (data/olaylar_ek7.js) — t yıl başında; olayın ayına/gününe taşınmalı — kayıttaki alıntı/gün alanı — denenmedi (t değiştirilmez)
+- [ ] B-DUZELT-BALKAN-0101-105 (1.01.2027): m-013433 (data/kronoloji_sinir_komsu.js) — Derbend/Bakü iadesi hangi antlaşmada — TDV dagistan ile derbend--dagistan çelişiyor — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-106 (1.01.2027): m-013466 (data/kronoloji_rusya.js) — savaşın açılışı 1736 / 1735 sonbaharı; t 1735-06-01 şüpheli — belgrad-antlasmalari TDV — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-107 (1.01.2027): m-013680 (data/kronoloji_rusya.js) — Rusya'nın savaşa giriş günü (29 Ağustos 1756 Prusya'nın Saksonya'ya girişi) — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-108 (1.01.2027): m-013732 (data/kronoloji_rusya.js) — t 1762-01-05 Elizaveta'nın ölümü; III. Petro'nun Prusya barışı Mayıs 1762 — Riasanovsky okunmadı — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-109 (1.01.2027): m-014035 (data/kronoloji_cok_rusya.js) — t 1784-01-01, kaynak Ağustos 1784 — t/kesinlik ayrıca düzeltilmeli — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-110 (1.01.2027): m-014257 (data/olaylar_ek16.js) — Kurland katılım günü 28 Mart / 24 Ekim 1795 — kaynak arama özeti — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-111 (1.01.2027): m-014275 (data/kronoloji_cok_rusya.js) — t 1796-01-01, kaynak Haziran 1796 — t/kesinlik — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-112 (1.01.2027): m-014285 (data/kronoloji_sinir_komsu.js) — Derbend'in alınış günü 21 Mayıs 1796 — yalnız Vikipedi ipucu — bulunamadı
+- [ ] B-DUZELT-BALKAN-0101-113 (1.01.2027): m-014498 (data/kronoloji_rusya.js) — Austerlitz Gregoryen 2 Aralık 1805, t 1805-11-20 Jülyen — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-114 (1.01.2027): m-014849 (data/olaylar_gezginler.js) — güzergâhın ayı/günü — Cochrane c.I ch.VI — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-115 (1.01.2027): m-014871 (data/olaylar_gezginler.js) — güzergâhın başlangıç günü — Cochrane c.I ch.VIII-IX — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-116 (1.01.2027): m-015295 (data/kronoloji_cok_ince_misir_orta_asya.js) — Perovski seferinin dönüş sebebi (kış) ve 5 Aralık 'savaş' anlatımı — TDV hive-hanligi dışında kaynak — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-117 (1.01.2027): m-015504 (data/kronoloji_orta_asya.js) — t 1850-01-01, kaynak '1850'li yılların sonu' — nogaylar TDV — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-118 (1.01.2027): m-016112 (data/kronoloji_rusya.js) — Kuğu Gölü prömiyeri 4 Mart 1877 (Jülyen 20 Şubat), t 1877-02-27 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-119 (1.01.2027): m-016436 (data/kronoloji_rusya.js) — Trans-Sibirya başlangıcı 19 Mayıs Jülyen ise Gregoryen 31 Mayıs 1891 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-120 (1.01.2027): m-016801 (data/kronoloji_rusya.js) — Stolıpin'in ölüm günü 18 Eylül 1911 — kaynak okunmadı — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-121 (1.01.2027): m-028944 (data/devletler.js) — Rus Cumhuriyeti ilanı Jülyen 1 = Gregoryen 14 Eylül 1917; t 1917-09-01 — kaynak kaydında bulunamadı
+- [ ] B-DUZELT-BALKAN-0101-122 (1.01.2027): m-017298 (data/kronoloji_sinir_avrupa_orta.js) — Besarabya birleşme günü 8/9 Nisan 1918 — IBS 43 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-123 (1.01.2027): m-017431 (data/kronoloji_orta_asya.js) — Alaş Orda'nın dağıtılışı 1920 olabilir; t 1919-01-01 ve başlık — kazakistan TDV — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-124 (1.01.2027): m-017452 (data/olaylar_ek16.js) — Vilnius günü 19 (başka kayıt) / 21 Nisan 1919 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-125 (1.01.2027): m-017485 (data/kronoloji_sinir_lehistan_ukrayna_1028.js) — Galiçya Ordusu artçısına dair cümlenin aslı — ESU article-75184 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-126 (1.01.2027): m-232974 (data/kronoloji_sinir_lehistan_ukrayna_1028.js) — Kuzey Sahalin işgali 22 Nisan / Temmuz 1920 ilişkisi — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-127 (1.01.2027): m-017627 (data/kronoloji_cok_1dunya_B.js) — Tebriz'in bu antlaşmayla ilişkisi (şehir zaten İran'daydı) — depodaki TDV tebriz kopyası dışında — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-128 (1.01.2027): m-232871 (data/olaylar_p0057.js) — Güney Osetya kararnamesi 20/24 Nisan 1922 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-129 (1.01.2027): m-232838 (data/olaylar_ek8.js) — VTsİK onayı 14 / 27 Ekim 1924 — Hatunoğlu 2016 s.124 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-130 (1.01.2027): m-017767 (data/kronoloji_sinir_zincir_1281sonra_1024.js) — Hârizm'e son veriliş 27 Ekim (onay) / 30 Kasım (fiilen) 1924 — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-131 (1.01.2027): m-018440 (data/kronoloji_sinir_halef_1923_2000.js) — Prešov'un el değiştirme ayı (Ocak 1945 olabilir) — britannica/enwiki — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-132 (1.01.2027): m-018489 (data/kronoloji_sinir_nokta2.js) — Changchun'a giriş günü (~20 Ağustos 1945) kayıt kaynağında yok — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-133 (1.01.2027): m-010013 (data/kronoloji_sinir_lehistan_ukrayna_1028.js) — Mankup'un düşüş ayı (Aralık) — TDV gedik-ahmed-pasa yalnız yıl (kayıt ic_not) — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-134 (1.01.2027): m-031507 (data/devletler.js) — Dubăsari ilk silahlı çatışma 2 / 3 Kasım 1990 — UCA DADM — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-135 (1.01.2027): m-018827 (data/kronoloji_sinir_once1281_geriye.js) — Haliç'in 1991 öncesi sahipliği (Ukrayna SSC) zincirde yok — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-136 (1.01.2027): C3 m-007997+m-023716 — U1 t/gün: yalnız yıl teyitli, U2 15 Mart 1311 veriyor
+- [ ] B-DUZELT-BALKAN-0101-137 (1.01.2027): C4 m-008056+m-008066 — gerçek çift (m-008056 / m-008066): toprak bayrağı kararı gerekir
+- [ ] B-DUZELT-BALKAN-0101-138 (1.01.2027): C7 m-028111+m-028112+m-016177 — U2 (m-028112) çift ama sekme kaybı yüzünden bırakıldı
+- [ ] B-DUZELT-BALKAN-0101-139 (1.01.2027): C11 m-008962+m-024225+m-008963 — U2 (m-024225) ile U3 (m-008963) gerçek çift; app.js:20624 balkan dosyasını taraflar yoluyla indiriyor
+- [ ] B-DUZELT-BALKAN-0101-140 (1.01.2027): C15 m-015528+m-027598 — m-015528 / m-027598 gerçek çift; app.js:20624 balkan dosyasını taraflar yoluyla indiriyor
+- [ ] B-DUZELT-BALKAN-0101-141 (1.01.2027): C16 m-016776+m-028786 — m-016776 / m-028786 gerçek çift; aynı gerekçe
+- [ ] B-DUZELT-BALKAN-0101-142 (1.01.2027): C22 m-014466+m-026778 — m-026778 yıl kaydı, m-014466 ile aynı olay
+- [ ] B-DUZELT-BALKAN-0101-143 (1.01.2027): C23 m-009812+m-024616 — m-009812 / m-024616 aynı olay
+- [ ] B-DUZELT-BALKAN-0101-144 (1.01.2027): C26 m-009368+m-943203 — m-009368 / m-943203 çift; m-009368 t 1421-01-01 yer tutucu
+- [ ] B-DUZELT-BALKAN-0101-145 (1.01.2027): C32 m-029262+m-029293 — m-029262 günü 01-01 yer tutucu; kaynak Eylül 1921 diyor
+- [ ] B-DUZELT-BALKAN-0101-146 (1.01.2027): C34 m-017270+m-017272 — gerçek çift (m-017270 / m-017272): toprak bayrağı kararı gerekir
+- [ ] B-DUZELT-BALKAN-0101-147 (1.01.2027): C35 m-009956+m-024697 — eklenen kaynak yalnız Vikipedi; kaynak alanında tek dayanak sayılmaz
+- [ ] B-DUZELT-BALKAN-0101-148 (1.01.2027): C38 m-007886+m-038521 — m-007886 / m-038521 çift; m-007886 kaynağı zayıf (arama özeti, Vikipedi)
+- [ ] B-DUZELT-BALKAN-0101-149 (1.01.2027): C39 m-008939+m-024212 — Nijni Novgorod ilhakı 1392 / 1393
+- [ ] B-DUZELT-BALKAN-0101-150 (1.01.2027): C49 m-031437+m-039386 — Yuvarlak Masa 5 / 6 Nisan 1989
+- [ ] B-DUZELT-BALKAN-0101-151 (1.01.2027): C52 m-011230+m-011231 — m-011230 / m-011231 çift; m-011231 kaynağı 15 Ekim 1552 diye alıntılıyor, t 2 Ekim: çelişki, TDV kazan-hanligi denenmedi
+- [ ] B-DUZELT-BALKAN-0101-152 (1.01.2027): C53 m-017196+m-017197 — m-017196 / m-017197 çift: toprak bayrağı kararı gerekir
+- [ ] B-DUZELT-BALKAN-0101-153 (1.01.2027): C54 m-017275+m-017276 — m-017275 / m-017276 çift
+- [ ] B-DUZELT-BALKAN-0101-154 (1.01.2027): C55 m-017531+m-017533 — m-017531 / m-017533 çift
+- [ ] B-DUZELT-BALKAN-0101-155 (1.01.2027): C56 m-017587+m-017588 — m-017587 / m-017588 çift
+- [ ] B-DUZELT-BALKAN-0101-156 (1.01.2027): C57 m-018114+m-018115 — m-018114 / m-018115 çift
+- [ ] B-DUZELT-BALKAN-0101-157 (1.01.2027): C58 m-018847+m-031604 — m-018847: C58 yeni_d uygulanırsa M380'in d değişikliği ayrıca uygulanmamalı
+- [ ] B-DUZELT-BALKAN-0101-158 (1.01.2027): C4, C26, C34, C38, C52-C57 (denetim/DUZELTME-UYGULAMA-BALKAN-DOGU-0101.tsv) — gerçek çift adayı ama silinecek kayıt toprak:true, birleştirilmedi; C52'de 2/15 Ekim 1552 çelişkisi — karar gerekir — denenmedi
+- [ ] B-DUZELT-BALKAN-0101-159 (1.01.2027): C11, C15, C16, C22, C23 — çift adayı; sekme kaybı kuralı yüzünden birleştirilmedi (balkan/sirbistan dosyaları taraflar ile yayılabiliyorsa birleştirilebilir) — denenmedi
