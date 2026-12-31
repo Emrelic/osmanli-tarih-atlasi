@@ -97,13 +97,6 @@ window.KRONOLOJI_COK_ARNAVUT = [
   d:"Roma ve Napoli'den yardım toplamak için İtalya'ya giden İskender Bey Nisan 1467'de döndü; Haziran'da padişah yeniden büyük bir orduyla Arnavutluk'a girdi. Mahmud Paşa İşkodra çevresini yağmalayıp yaktı. Ülke ağır tahribat gördü ama Kruya (Akçahisar) teslim olmadı; İskender Bey birkaç ay sonra ölecektir.",
   kaynak:"TDV `iskender-bey`: 'II. Mehmed Haziran 1467'de büyük bir orduyla Arnavutluk'a girdi.' · TDV `kruya`: Kruya'nın 1466'da da alınamadığı. · TDV İslâm Ansiklopedisi, İSKENDER BEY maddesi, https://islamansiklopedisi.org.tr/iskender-bey", ic_not_ikiz:"IKIZ-3112: devletler.js 1467-01-01 «II. Mehmed Haziran 1467'de büyük orduyla yeniden Arnavutluk'a girdi; bu seferde Mahmud Paşa İşkodra çevresini yağmalayıp yaktı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_b: (gün bilinmiyor)" },
 
-{ kimlik:"m-010055","toprak":true,  t:"1478-06-16", b:"Kruya (Akçahisar) teslim oldu — direnişin kalesi düştü", tur:"son",
-  onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip","son","kusatma","konu-askeri"],
-  yer_id:"Akçahisar (Kruja)", devletler:["arnavutluk-iskenderbey","venedik"],
-  ic_not_ham_gun:"16 Haziran 1478 (15 Rebîülevvel 883, TDV `kruya`) — çekirdek 15 Haziran diyor", gun:"16 Haziran 1478",
-  d:"İskender Bey'in ölümünden sonra Venedik garnizonuna kalan Kruya, uzun abluka sonucu açlıkla teslim oldu. Aynı yıl Drivasto ve Leş, bir yıl sonra İşkodra'nın da düşmesiyle Arnavut direnişi fiilen sona erdi.",
-  ic_not_d:"Olay çekirdekte olaylar_ek5.js 1478-06-15 olarak da var (Osmanlı gözü). TDV hicrî tarihi 16 Haziran'a denk getiriyor.",
-  kaynak:"TDV `kruya`: 'İskender Bey'in 872'de (1468) ölümünden çok sonra 15 Rebîülevvel 883'te (16 Haziran 1478) fethedildi.' · TDV `arnavutluk`: 1478'de Akçahisar, Drivasto, Leş.", "ic_not_ikiz":"IKIZ-BALKAN-HARITA-0101: devletler.js 1478-01-01 «Akçahisar (Kruje), Drivasto, Leş ve Jabyak Osmanlılarca alındı.» (m-024740) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, ARNAVUTLUK maddesi, https://islamansiklopedisi.org.tr/arnavutluk" },
 
 // ───────────────────────── ARVANİD SANCAĞI (fetihten sonra)
 

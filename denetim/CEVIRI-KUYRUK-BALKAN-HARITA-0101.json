@@ -65,14 +65,6 @@
   "alan": "b"
  },
  {
-  "kimlik": "m-025140",
-  "dosya": "data/devletler.js",
-  "t": "1537-08-25",
-  "b": "Kanunî'nin Korfu (Pulya) seferi sırasında Ayas Paşa bölgedeki Arnavut isyanını bastırdı, Delvine alındı ve sancak merkezi yapıldı; Osmanlı egemenliği kesinleşti.",
-  "alan": "b",
-  "not": "yalnız t taşındı, eski t 1537-01-01"
- },
- {
   "kimlik": "m-024146",
   "dosya": "data/devletler.js",
   "t": "1384-12-01",
@@ -154,21 +146,6 @@
   "alan": "b"
  },
  {
-  "kimlik": "m-009124",
-  "dosya": "data/kronoloji_bizans.js",
-  "t": "1403-02-01",
-  "b": "Gelibolu Antlaşması — Selanik geri alındı, haraç kalktı",
-  "alan": "gun"
- },
- {
-  "kimlik": "m-009124",
-  "dosya": "data/kronoloji_bizans.js",
-  "t": "1403-02-01",
-  "b": "Gelibolu Antlaşması — Selanik geri alındı, haraç kalktı",
-  "alan": "b",
-  "not": "yalnız t taşındı, eski t 1403-01-01"
- },
- {
   "kimlik": "m-032554",
   "dosya": "data/kronoloji_cok_roma_r5_epir.js",
   "t": "1416-10-01",
@@ -205,14 +182,6 @@
   "alan": "yer"
  },
  {
-  "kimlik": "m-009248",
-  "dosya": "data/kronoloji_cok_yunanistan.js",
-  "t": "1411-02-01",
-  "b": "Yanya, Kefalonya lordu Carlo Tocco'nun yönetimine geçti",
-  "alan": "b",
-  "not": "yalnız t taşındı, eski t 1411-01-01"
- },
- {
   "kimlik": "m-009727",
   "dosya": "data/kronoloji_italya.js",
   "t": "1453-06-01",
@@ -233,13 +202,6 @@
   "b": "Kuşatmanın kaldırılması — Fâtih'in en dikkat çekici başarısız büyük kuşatması",
   "alan": "b",
   "not": "yalnız t taşındı, eski t 1480-08-17"
- },
- {
-  "kimlik": "m-010759",
-  "dosya": "data/kronoloji_rodos_sovalyeleri.js",
-  "t": "1522-12-21",
-  "b": "Rodos'un teslim şartlarının kabulü — 212 yıllık devletin sonu",
-  "alan": "d"
  },
  {
   "kimlik": "m-613033",
@@ -310,20 +272,6 @@
   "t": "1378-01-01",
   "b": "Navarra Kumpanyası İstefe (Tebai) ve Livadya'yı Katalanlardan aldı",
   "alan": "yer"
- },
- {
-  "kimlik": "m-970152",
-  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
-  "t": "1478-09-01",
-  "b": "Osmanlılar Drivasto'yu Venedik'ten aldı",
-  "alan": "b"
- },
- {
-  "kimlik": "m-970152",
-  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
-  "t": "1478-09-01",
-  "b": "Osmanlılar Drivasto'yu Venedik'ten aldı",
-  "alan": "d"
  },
  {
   "kimlik": "m-970152",
@@ -473,5 +421,215 @@
   "t": "1204-04-13",
   "b": "Epir (Yanya) Despotluğu künyesi",
   "alan": "ozet"
+ },
+ {
+  "kimlik": "m-970155",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1431-09-09",
+  "b": "Akçahisar (Kruja) Osmanlı tahririnde: kasabada kadı ve kale görevlileri var",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-970155",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1431-09-09",
+  "b": "Akçahisar (Kruja) Osmanlı tahririnde: kasabada kadı ve kale görevlileri var",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-023880",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1348-01-01",
+  "b": "Sırp Kralı Stefan Duşan Yanya'yı aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023880",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1348-01-01",
+  "b": "Sırp Kralı Stefan Duşan Yanya'yı aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-970152",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1478-09-01",
+  "b": "Osmanlılar Drivasto'yu ve dört gün sonra Leş'i Venedik'ten aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-970152",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1478-09-01",
+  "b": "Osmanlılar Drivasto'yu ve dört gün sonra Leş'i Venedik'ten aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010054",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1478-06-16",
+  "b": "Akçahisar'ın (Kruja) fethi ve Arnavutluk'un tamamlanması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-025140",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1537-01-01",
+  "b": "Delvine doğrudan Osmanlı idaresine girdi ve sancak merkezi oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025140",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1537-01-01",
+  "b": "Delvine doğrudan Osmanlı idaresine girdi ve sancak merkezi oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-970156",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1571-01-01",
+  "b": "Gozzadini ailesi Sifnos'a döndü; Osmanlı'ya haraç ödeyen son Latin beyliği",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-970156",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1571-01-01",
+  "b": "Gozzadini ailesi Sifnos'a döndü; Osmanlı'ya haraç ödeyen son Latin beyliği",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-970157",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1617-01-01",
+  "b": "Gozzadini ailesinin Kiklad adaları Osmanlı yönetimine alındı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-970157",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1617-01-01",
+  "b": "Gozzadini ailesinin Kiklad adaları Osmanlı yönetimine alındı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-025822",
+  "dosya": "data/devletler.js",
+  "t": "1669-09-06",
+  "b": "Kandiye'nin düşüşüyle Girit kaybedildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-012719",
+  "dosya": "data/olaylar.js",
+  "t": "1669-09-06",
+  "b": "Girit'in fethi tamamlandı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009248",
+  "dosya": "data/kronoloji_cok_yunanistan.js",
+  "t": "1411-04-01",
+  "b": "Yanya, Kefalonya lordu Carlo Tocco'nun yönetimine geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009248",
+  "dosya": "data/kronoloji_cok_yunanistan.js",
+  "t": "1411-04-01",
+  "b": "Yanya, Kefalonya lordu Carlo Tocco'nun yönetimine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-940502",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1392-11-21",
+  "b": "Vuk Branković Sultan Bayezid'e boyun eğdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-940502",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1392-11-21",
+  "b": "Vuk Branković Sultan Bayezid'e boyun eğdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-026604",
+  "dosya": "data/devletler.js",
+  "t": "1775-01-01",
+  "b": "Buşatlı Mehmed Paşa'nın İşkodra valiliği sona erdi; idare oğlu Kara Mahmud Paşa'ya geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-010070",
+  "dosya": "data/olaylar_ek.js",
+  "t": "1479-01-25",
+  "b": "İstanbul Antlaşması — Arnavutluk ve İşkodra",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014250",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1796-10-03",
+  "b": "Kara Mahmud Paşa Kruse Savaşı'nda öldü, doğu Zeta kabileleri Karadağ'a katıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014250",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1796-10-03",
+  "b": "Kara Mahmud Paşa Kruse Savaşı'nda öldü, doğu Zeta kabileleri Karadağ'a katıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008984",
+  "dosya": "data/olaylar_ek.js",
+  "t": "1395-05-17",
+  "b": "Rovine Savaşı — Eflak seferi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-008984",
+  "dosya": "data/olaylar_ek.js",
+  "t": "1395-05-17",
+  "b": "Rovine Savaşı — Eflak seferi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014355",
+  "dosya": "data/kronoloji_cok_fransa.js",
+  "t": "1798-10-23",
+  "b": "Fransa'nın Epir kıyısındaki eski Venedik mülklerini Tepedelenli Ali Paşa'ya kaybetmesi — Nikopolis yenilgisi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014354",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1798-10-23",
+  "b": "Preveze'nin Fransızlardan alınışı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014392",
+  "dosya": "data/olaylar_ek17.js",
+  "t": "1800-04-02",
+  "b": "Yedi Ada Cumhuriyeti kuruldu — Rus-Osmanlı himayesinde İyon adaları",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014554",
+  "dosya": "data/olaylar_ek17.js",
+  "t": "1807-07-07",
+  "b": "Tilsit — Yedi Ada Cumhuriyeti'nin üzerindeki Rus hakları Fransa'ya devredildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-024312",
+  "dosya": "data/devletler.js",
+  "t": "1402-12-02",
+  "b": "Timur, İzmir kuşatması sırasında (2 Aralık 1402-5 Ocak 1403) Süleyman'a Boğaz'ın karşı yakasındaki toprakları kapsayan hâkimiyet yarlığı verdi.",
+  "alan": "b"
  }
 ]
