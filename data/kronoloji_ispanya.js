@@ -172,7 +172,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-010375","toprak":false,  t:"1502-01-01", b:"Kastilya'daki müslümanlara zorla vaftiz ya da sürgün dayatıldı", tur:"din", onem:4, dunya:3, kapsam:"ic", yer_id:"Granada",
   etiket:["din","sosyal","kriz","konu-siyasi","konu-din","konu-sosyal","konu-demografi"],
-  d:"Gırnata'nın düşüşünden on yıl sonra Kastilya krallığı müslüman halka hıristiyanlığa geçme ya da ülkeyi terk etme seçeneğini dayattı; TDV'nin kaydına göre bu baskı üzerine müslümanlar II. Bayezid'e elçi göndererek yardım istedi. Karar, sonradan \"Morisko\" diye anılacak zorla din değiştirmiş nüfusun hukukî temelini oluşturdu.",
+  d:"Gırnata'nın düşüşünden on yıl sonra Kastilya krallığı müslüman halka hıristiyanlığa geçme ya da ülkeyi terk etme seçeneğini dayattı; bu baskı üzerine müslümanlar II. Bayezid'e elçi göndererek yardım istedi. Karar, sonradan \"Morisko\" diye anılacak zorla din değiştirmiş nüfusun hukukî temelini oluşturdu.",
   kaynak:"TDV `endulus`: \"Gırnata'nın düşmesinden on yıl sonra 1502'de... müslümanlar II. Bayezid'e elçi gönderdiler\" (gövdesi OKUNDU)" },
 
 { kimlik:"m-010397","toprak":false,  t:"1503-01-20", b:"Sevilla'da Casa de Contratación (Ticaret Evi) kuruldu", tur:"ekonomi", onem:4, dunya:3, kapsam:"ic", yer_id:"Sevilla",
@@ -257,7 +257,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-010944","toprak":true,  t:"1534-09-22", b:"Barbaros Hayreddin Paşa Tunus'u ele geçirdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Osmanlı donanmasının komutanı Barbaros Hayreddin Paşa, Hafsî hükümdarını tahttan indirip Tunus'u ele geçirdi; bu, Şarlken için İspanya'nın Kuzey Afrika kıyısındaki nüfuz alanına doğrudan bir tehditti. TDV'nin kaydına göre sefer İtalyan kıyılarını vurarak Ağustos 1534'te İstanbul'dan yola çıkmıştı.",
+  d:"Osmanlı donanmasının komutanı Barbaros Hayreddin Paşa, Hafsî hükümdarını tahttan indirip Tunus'u ele geçirdi; bu, Şarlken için İspanya'nın Kuzey Afrika kıyısındaki nüfuz alanına doğrudan bir tehditti. Sefer İtalyan kıyılarını vurarak Ağustos 1534'te İstanbul'dan yola çıkmıştı.",
   kaynak:"TDV `barbaros-hayreddin-pasa`: \"1534 Ağustosunda seksen gemiyle İstanbul'dan ayrıldı... ele geçirdi (22 Eylül)\" (gövdesi OKUNDU)" },
 
 
@@ -310,7 +310,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-011384","toprak":false,  t:"1561-01-01", b:"Madrid, kalıcı başkent ilan edildi", tur:"idari", onem:4, dunya:1, kapsam:"ic", yer_id:"Madrid",
   etiket:["idari","konu-idari"],
-  d:"II. Felipe, gezici sarayı yerine sabit bir yönetim merkezi kurma kararıyla Madrid'i başkent seçti; o güne dek mütevazı bir Kastilya kasabası olan şehir, hızla İmparatorluğun idarî kalbi hâline geldi. Kesin gün kaynaklarda geçmiyor, karar 1561 yılına tarihlenir.",
+  d:"II. Felipe, gezici sarayı yerine sabit bir yönetim merkezi kurma kararıyla Madrid'i başkent seçti; o güne dek mütevazı bir Kastilya kasabası olan şehir, hızla İmparatorluğun idarî kalbi hâline geldi. Karar 1561 yılına tarihlenir.",
   kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)" },
 
 { kimlik:"m-011411","toprak":false,  t:"1563-04-23", b:"El Escorial'in inşaatına başlandı", tur:"kultur", onem:4, dunya:2, kapsam:"ic", yer_id:"Madrid",
@@ -335,7 +335,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-011543","toprak":false,  t:"1571-10-07", b:"İnebahtı Deniz Savaşı — Kutsal İttifak donanmasının zaferi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"İnebahtı",
   etiket:["askeri","kusatma","konu-askeri"],
-  d:"İspanya, Venedik ve Papalık'ın oluşturduğu Kutsal İttifak donanması, Don Juan de Austria komutasında Osmanlı filosunu İnebahtı'da imha etti; İspanyol gemileri filonun en büyük tek unsuruydu. TDV'nin kaydına göre savaş 7 Ekim 1571'de İnebahtı körfezinde gerçekleşti; zafer sembolik önemine rağmen Kıbrıs'ı geri kazandırmadı ve Osmanlı donanması bir yıl içinde yeniden inşa edildi.",
+  d:"İspanya, Venedik ve Papalık'ın oluşturduğu Kutsal İttifak donanması, Don Juan de Austria komutasında Osmanlı filosunu İnebahtı'da imha etti; İspanyol gemileri filonun en büyük tek unsuruydu. Savaş 7 Ekim 1571'de İnebahtı körfezinde gerçekleşti; zafer sembolik önemine rağmen Kıbrıs'ı geri kazandırmadı ve Osmanlı donanması bir yıl içinde yeniden inşa edildi.",
   kaynak:"TDV `inebahti-deniz-savasi` (eski slug `inebahti-savasi` ölü, HTTP 302; canlı karşılık başlık aramasıyla bulundu — UMIT-W49 6 Ekim 2026): 1571 yılının 7 Ekim günü İnebahtı körfezinde Osmanlı donanması ile müttefik Hıristiyan filoları arasında gerçekleşen deniz savaşı — Dikkat: TIRNAK KALDIRILDI (tırnak yalnız TDV gövdesinden birebir alıntıyı gösterir): bu ifade canlı gövdede BİREBİR YOK. Gövdenin tarih cümlesi: 'İki donanma 17 Cemâziyelevvel 979’da (7 Ekim 1571) İnebahtı körfezinde karşı karşıya geldi'. Eski 'gövdesi OKUNDU' ibaresi ölü slug için geçersizdi, kaldırıldı", ic_not_kaynak:"`data/kronoloji_venedik.js` ile BİREBİR hizalı (t ve dunya aynı)" },
 
 { kimlik:"m-011578","toprak":true,  t:"1573-10-10", b:"İspanya Tunus'u yeniden ele geçirdi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Tunus",
@@ -400,7 +400,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-012082","toprak":false,  odak_yer:["Valensiya"], t:"1609-04-04", b:"Moriskoların sürgün fermanının uygulanmaya başlaması", tur:"din", onem:5, dunya:4, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["din","sosyal","kriz","konu-siyasi","konu-din","konu-sosyal","konu-demografi"],
-  d:"III. Felipe hükümeti, hâlâ gizlice müslüman kalan Morisko nüfusunu sınır dışı etmeye karar verdi; sürgün 1609'dan 1614'e dek sürdü ve 300 bini aşkın kişi ülkeden çıkarıldı. TDV'ye göre çoğunluk Fas, Cezayir ve Tunus'a, bir kısmı da Selanik, Belgrad, İzmir, İstanbul, Şam ve Trablusgarp gibi Osmanlı şehirlerine yerleşti; Sultan I. Ahmed, Cezayir ve Tunus beylerbeyilerine himaye fermanları gönderdi ve göçmenlere beş yıl vergi muafiyeti tanındı.",
+  d:"III. Felipe hükümeti, hâlâ gizlice müslüman kalan Morisko nüfusunu sınır dışı etmeye karar verdi; sürgün 1609'dan 1614'e dek sürdü ve 300 bini aşkın kişi ülkeden çıkarıldı. Çoğunluk Fas, Cezayir ve Tunus'a, bir kısmı da Selanik, Belgrad, İzmir, İstanbul, Şam ve Trablusgarp gibi Osmanlı şehirlerine yerleşti; Sultan I. Ahmed, Cezayir ve Tunus beylerbeyilerine himaye fermanları gönderdi ve göçmenlere beş yıl vergi muafiyeti tanındı.",
   kaynak:"TDV `moriskolar`: \"1609-1614 yılları arasında... 300.000'i aşmıştır... I. Ahmed... himaye fermanları gönderdi\" (gövdesi OKUNDU)" },
 
 { kimlik:"m-012138","toprak":false,  t:"1615-01-01", b:"Don Kişot'un ikinci cildinin yayımlanması", tur:"kultur", onem:3, dunya:3, kapsam:"ic", yer_id:"Madrid",
@@ -748,7 +748,7 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-017751","toprak":false,  t:"1923-09-13", b:"Primo de Rivera Darbesi — parlamenter rejimin askıya alınması", tur:"isyan", onem:5, dunya:2, kapsam:"ic", yer_id:"Madrid",
   etiket:["isyan","anayasa","kriz","darbe-askeri","konu-siyasi","konu-isyan","konu-darbe","konu-islahat","konu-hukuk"],
-  d:"Barselona garnizon komutanı General Miguel Primo de Rivera, Rif felaketinin siyasî sorumluluğunu araştıran soruşturmanın gölgesinde kansız bir darbeyle iktidarı ele geçirdi; XIII. Alfonso darbeyi onayladı ve 1876 Anayasası'nı fiilen askıya aldırdı. Bu tarih, projenin dünya ölçeğindeki 29 Ekim 1923 sınırına en yakın büyük İspanyol dönüm noktasıdır.",
+  d:"Barselona garnizon komutanı General Miguel Primo de Rivera, Rif felaketinin siyasî sorumluluğunu araştıran soruşturmanın gölgesinde kansız bir darbeyle iktidarı ele geçirdi; XIII. Alfonso darbeyi onayladı ve 1876 Anayasası'nı fiilen askıya aldırdı.",
   kaynak:"standart akademik kaynak (Payne, A History of Spain and Portugal)" },
 
 // ───────────────────────────────────────────────────────────────────

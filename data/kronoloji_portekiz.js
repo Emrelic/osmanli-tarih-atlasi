@@ -70,7 +70,7 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-007640","toprak":false,  odak_yer:["Lizbon","Porto","Faro"], t:"1281-01-01", b:"XIII. yüzyıl sonunda Portekiz — Burgonya hanedanı ve Reconquista'nın mirası", ic_not_b:"eski b: Atlasın açılışında Portekiz — Burgonya hanedanı ve Reconquista'nın mirası", tur:"kurulus", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["hanedan","konu-siyasi","konu-hanedan"],
-  d:"Atlas penceresi açıldığında Portekiz Krallığı 1139'dan beri bağımsız, sınırları 1249'da Algarve'nin fethiyle bugünkü hâline kavuşmuş bir Burgonya hanedanı krallığıdır — Avrupa'nın Reconquista'yı en erken tamamlayan devletidir. Bu erken bitiş, Kastilya ve Aragon henüz Endülüs'le uğraşırken Portekiz'i Atlantik'e yönelmeye hazırlayan yapısal bir avantaj olarak okunur.",
+  d:"XIII. yüzyıl sonunda Portekiz Krallığı 1139'dan beri bağımsız, sınırları 1249'da Algarve'nin fethiyle bugünkü hâline kavuşmuş bir Burgonya hanedanı krallığıdır — Avrupa'nın Reconquista'yı en erken tamamlayan devletidir. Bu erken bitiş, Kastilya ve Aragon henüz Endülüs'le uğraşırken Portekiz'i Atlantik'e yönelmeye hazırlayan yapısal bir avantaj olarak okunur.",
   kaynak:"TDV `portekiz`: 1095'te bağımsız devlet kurulması başladı · standart akademik kronoloji (Algarve fethi 1249)" },
 
 { kimlik:"m-007757","toprak":false,  t:"1290-03-01", b:"Coimbra (Lizbon) Üniversitesi kuruldu", tur:"bilim", onem:3, dunya:1, kapsam:"ic", yer_id:"Lizbon",
@@ -514,7 +514,7 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-017726","toprak":false,  t:"1923-01-01", gun:"yıl özeti", ic_not_gun:"yıl özeti — olay değil; 29 Ekim 1923 atlas penceresinin sınır işaretidir, Portekiz'de o gün bir olay yoktur", b:"1923'te Portekiz — istikrarsız Birinci Cumhuriyet", ic_not_b:"eski b: Atlas penceresinin kapanışında Portekiz — istikrarsız Birinci Cumhuriyet", tur:"diger", onem:2, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["anayasa","konu-islahat","konu-hukuk"],
-  d:"Atlas penceresi kapandığında Portekiz, on üç yılda kırktan fazla hükümet değişikliği yaşamış istikrarsız bir cumhuriyettir; ekonomik kriz ve siyasî kutuplaşma üç yıl sonra (1926) bir askerî darbeyle sonuçlanacak, bu da nihayetinde Salazar'ın otuz altı yıllık Estado Novo rejimine yol açacaktır.",
+  d:"1923'te Portekiz, on üç yılda kırktan fazla hükümet değişikliği yaşamış istikrarsız bir cumhuriyettir; ekonomik kriz ve siyasî kutuplaşma üç yıl sonra (1926) bir askerî darbeyle sonuçlanacak, bu da nihayetinde Salazar'ın otuz altı yıllık Estado Novo rejimine yol açacaktır.",
   kaynak:"TDV `portekiz`: \"Devam eden siyasî istikrarsızlık ve toplumsal kargaşa nihayet İspanya’da olduğu gibi askerî bir darbeyle son buldu ve General Gomes da Costa idareyi ele geçirdi (Mayıs 1926).\" — bu madde atlas penceresinin kapanışında durumu özetler, olayın kendisi pencere dışındadır" }
 
 ];

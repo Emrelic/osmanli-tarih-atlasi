@@ -7704,7 +7704,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "campa"
   ],
   "yer": "Champa",
-  "d": "Coedès: 1278 ve 1280'de Pekin'e çağrılan Indravarman V elçiliklerle bundan kaçındı; 1281'de Sogatu ve Liu Shen Champa'da Moğol idaresi kurmakla görevlendirildi, halk Prens Harijit'in önderliğinde direndi; 1283-85 sefer (bu pencerenin dışı).",
+  "d": "1278 ve 1280'de Pekin'e çağrılan Indravarman V elçiliklerle bundan kaçındı; 1281'de Sogatu ve Liu Shen Champa'da Moğol idaresi kurmakla görevlendirildi, halk Prens Harijit'in önderliğinde direndi; 1283-85'te sefer yapıldı.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-3: «But in 1281 Sogatu and Liu Shen were ordered to establish a Mongol administration in Champa.»",
   "gun": "1281 (yıl)",
   "kesinlik": "yil"
@@ -8220,7 +8220,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "cebu-racaligi"
   ],
   "yer": "Cebu",
-  "d": "Hall: takımadayı 1521'de Magellan keşfetti ve San Lazaro adını verdi. Cebu'ya çıkış günü Hall'da yoktur.",
+  "d": "Magellan 1521'de takımadayı keşfetti ve San Lazaro adını verdi.",
   "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm İspanyollar Filipinler'de: «discovered by Magellan in 1521»",
   "gun": "1521 (yıl)",
   "kesinlik": "yil",
@@ -8242,7 +8242,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "cebu-racaligi"
   ],
   "yer": "Cebu",
-  "d": "Hall: Miguel Lopez de Legaspi 1564 sonunda Meksika'dan yola çıktı ve izleyen Nisan'da Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu; 1572'deki ölümünden önce Cebu, Leyte, Panay, Mindoro ve Luzon ovasında İspanyol denetimini yaydı.",
+  "d": "Miguel Lopez de Legaspi 1564 sonunda Meksika'dan yola çıktı ve izleyen Nisan'da Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu; 1572'deki ölümünden önce Cebu, Leyte, Panay, Mindoro ve Luzon ovasında İspanyol denetimini yaydı.",
   "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm İspanyollar Filipinler'de: «late in 1564, Miguel Lopez de Legaspi» · «landed on Cebu and planted the first Spanish settlement there»",
   "gun": "1565-04-27 (Cuma)",
   "kesinlik": "gun",

@@ -256,7 +256,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"hollanda", devletler:["hollanda","ispanya"], 
   gun:"3 Ekim 1574",
-  d:"Dikleri yarıp araziyi sular altında bırakan Su Dilencileri 3 Ekim 1574'te Leiden'e ulaştı ve aylardır süren İspanyol kuşatmasını kaldırttı. Şehir ödül olarak Leiden Üniversitesi'ni aldı (8 Şubat 1575 maddesine bkz.).",
+  d:"Dikleri yarıp araziyi sular altında bırakan Su Dilencileri 3 Ekim 1574'te Leiden'e ulaştı ve aylardır süren İspanyol kuşatmasını kaldırttı. Şehir ödül olarak Leiden Üniversitesi'ni aldı.",
   kaynak:"Britannica «Siege of Leiden»; Wikipedia «Siege of Leiden» · ikincil kaynak; Leiden yerleşim listesinde YOK — yer_id boş" },
 
 { kimlik:"m-011664", odak_yer:["Arras"],"toprak":false,  t:"1579-01-06", b:"Arras Birliği — Katolik güney eyaletleri İspanya'ya sadık kaldı", tur:"antlasma",

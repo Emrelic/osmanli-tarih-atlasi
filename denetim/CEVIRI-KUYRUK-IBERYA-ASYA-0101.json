@@ -649,5 +649,656 @@
   "t": "1497-09-17",
   "b": "Melilla'nın alınması",
   "alan": "d"
+ },
+ {
+  "kimlik": "m-038650",
+  "dosya": "data/kronoloji_ispanya_a.js",
+  "t": "1498-08-23",
+  "b": "Portekiz Kraliçesi Isabel, doğumun ardından anne babasının kollarında öldü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038661",
+  "dosya": "data/kronoloji_ispanya_a.js",
+  "t": "1502-02-12",
+  "b": "Kastilya'da Müslümanlara vaftiz ya da sürgün emri",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038664",
+  "dosya": "data/kronoloji_ispanya_a.js",
+  "t": "1505-11-24",
+  "b": "Salamanca Uzlaşması: Kastilya Fernando, Felipe ve Juana adına birlikte yönetilecek",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038627",
+  "dosya": "data/kronoloji_ispanya_a.js",
+  "t": "1468-07-05",
+  "b": "IV. Enrique'ye karşı soyluların lideri genç Alfonso Cardeñosa'da ölü bulundu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010375",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1502-01-01",
+  "b": "Kastilya'daki müslümanlara zorla vaftiz ya da sürgün dayatıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010944",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1534-09-22",
+  "b": "Barbaros Hayreddin Paşa Tunus'u ele geçirdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011384",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1561-01-01",
+  "b": "Madrid, kalıcı başkent ilan edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011543",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1571-10-07",
+  "b": "İnebahtı Deniz Savaşı — Kutsal İttifak donanmasının zaferi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012082",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1609-04-04",
+  "b": "Moriskoların sürgün fermanının uygulanmaya başlaması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017751",
+  "dosya": "data/kronoloji_ispanya.js",
+  "t": "1923-09-13",
+  "b": "Primo de Rivera Darbesi — parlamenter rejimin askıya alınması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010754",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1522-09-06",
+  "b": "Victoria dünyayı dolaşıp Sanlúcar'a dönüyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010165",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1487-07-01",
+  "b": "Dias, Afrika'nın ucunu aramak için Lizbon'dan çıkıyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010177",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1488-02-03",
+  "b": "Mürettebat ilerlemeyi reddediyor; Dias geri dönüyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010846",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1528-01-01",
+  "b": "Utrecht piskoposu Overijssel'i (Twente, Enschede) V. Karl'a devretti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011272",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1555-01-01",
+  "b": "İspanyollar Orbetello'yu aldı — Presidi Devleti'nin başkenti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011897",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1597-01-01",
+  "b": "Maurits'in seferi Twente'yi (Enschede) Birleşik Eyaletler'e kattı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011920",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1598-05-02",
+  "b": "Vervins Barışı — İspanya Pikardiya'daki kaleleri Fransa'ya geri verdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012706",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1668-05-02",
+  "b": "Aachen Barışı — Fransa ile İspanya arasında İspanyol Hollandası sınırının değişmesi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013127",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1707-01-01",
+  "b": "Presidi Devleti Napoli genel valiliğiyle Avusturya'ya geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015693",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1860-04-26",
+  "b": "Wad-Ras Antlaşması — Ceuta'nın sınırı genişletildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015766",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1862-06-21",
+  "b": "Tanca demarkasyon akdi — Melilla sınırı işaretlendi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016473",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1894-03-05",
+  "b": "Merakeş Sözleşmesi — Melilla sınırı ve tarafsız bölge",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007839",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1297-09-12",
+  "b": "Alcañices Antlaşması — Portekiz–Kastilya sınırının temeli",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010857",
+  "dosya": "data/kronoloji_sinir_benelux.js",
+  "t": "1528-10-20",
+  "b": "Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devretti (Utrecht)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011861",
+  "dosya": "data/kronoloji_sinir_benelux.js",
+  "t": "1594-07-22",
+  "b": "Groningen'in teslimi: Maurits şehri İspanyollardan alıp Birleşik Eyaletler'e kattı (Reductie van Groningen)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038718",
+  "dosya": "data/kronoloji_ispanya_b.js",
+  "t": "1542-09-16",
+  "b": "Chupas Savaşı: Vaca de Castro Almagro'nun oğlunu yendi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-200191",
+  "dosya": "data/kronoloji_ispanya_b.js",
+  "t": "1898-10-18",
+  "b": "İspanyol kuvvetleri Porto Riko'yu boşalttı, ABD askerî yönetimi başladı (askerî denetim; egemenlik devri ayrı)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-200191",
+  "dosya": "data/kronoloji_ispanya_b.js",
+  "t": "1898-10-18",
+  "b": "İspanyol kuvvetleri Porto Riko'yu boşalttı, ABD askerî yönetimi başladı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-943178",
+  "dosya": "data/kronoloji_cok_tunus.js",
+  "t": "1554-01-01",
+  "b": "İspanyollar Mehdiye'yi tahkimatını yıkıp Osmanlılara bıraktı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-011416",
+  "dosya": "data/olaylar_ek15.js",
+  "t": "1564-01-01",
+  "b": "İspanya'nın Bâdis (Peñón de Vélez) kayalığını geri alışı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012087",
+  "dosya": "data/olaylar_ek15.js",
+  "t": "1610-01-01",
+  "b": "el-Arâiş'in (Larache) İspanya'ya terki",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012131",
+  "dosya": "data/olaylar_ek15.js",
+  "t": "1614-01-01",
+  "b": "Mamûra'nın (Mehdiye) İspanyolların eline geçişi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012927",
+  "dosya": "data/olaylar_ek15.js",
+  "t": "1689-01-01",
+  "b": "Mevlây İsmâil'in el-Arâiş'i İspanyollardan geri alışı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011438",
+  "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+  "t": "1565-04-27",
+  "b": "Legazpi Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007648",
+  "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+  "t": "1281-01-01",
+  "b": "Moğollar Champa'da yönetim kurmaya karar verdi; Sogatu ve Liu Shen görevlendirildi (1281)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010722",
+  "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+  "t": "1521-01-01",
+  "b": "Magellan seferi Filipinler'e ulaştı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011535",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1571-06-24",
+  "b": "Legazpi Manila'yı aldı, Luzon racalıkları İspanyol hâkimiyetine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010716",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1521-01-01",
+  "b": "Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010717",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1521-01-01",
+  "b": "Portekizliler Pasai'yi aldı, Samudra-Pasai Sultanlığı sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015703",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1860-08-23",
+  "b": "Lizbon Antlaşması yürürlükte — Timor'da ilk Hollanda–Portekiz sınırı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017154",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1916-08-17",
+  "b": "Timor sınırını düzenleyen protokol — Maucatar ve Noimuti değişimi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008466",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1351-01-01",
+  "b": "Ayutthaya Krallığı kuruldu, Sukhothai'nin bölgesel üstünlüğü sarsıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009477",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1431-01-01",
+  "b": "Ayutthaya ordusu Angkor'u yağmaladı, Kmer İmparatorluğu'nun Angkor devri kapandı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009545",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1438-01-01",
+  "b": "Zayıflayan Sukhothai, Ayutthaya Krallığı'nın bir eyaletine dönüştürüldü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010877",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1530-01-01",
+  "b": "Alâeddin Riâyet Şah Johor nehri kıyısında Cohor Sultanlığı'nı kurdu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010746",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1522-01-01",
+  "b": "Sunan Gunung Jati Bentem'i Pajajaran'dan alarak Demak'a bağladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011209",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1552-01-01",
+  "b": "Hasanüddin Demak'tan ayrıldı, Bentem bağımsız sultanlık oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011635",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1578-01-01",
+  "b": "Parçalanan Demak, bölgedeki yeni güçlerin hâkimiyetine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011593",
+  "dosya": "data/kronoloji_cok_hollanda.js",
+  "t": "1574-10-03",
+  "b": "Leiden kuşatması kaldırıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011691",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1580-08-25",
+  "b": "Alcántara Savaşı — II. Felipe'nin ordusu Lizbon yolunu açtı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038788",
+  "dosya": "data/kronoloji_hollanda_c.js",
+  "t": "1628-09-08",
+  "b": "Matanzas Körfezi: Piet Heyn İspanyol gümüş filosunu ele geçirdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012404",
+  "dosya": "data/olaylar_ek11.js",
+  "t": "1640-12-01",
+  "b": "Restauração: Portekiz bağımsızlığını geri aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012617",
+  "dosya": "data/olaylar_fransa_kontrol_1027.js",
+  "t": "1659-11-07",
+  "b": "Pireneler Antlaşması: Roussillon ve Artois Fransa'ya geçti: Perpignan, Arras",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012728",
+  "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+  "t": "1670-07-18",
+  "b": "Madrid (Godolphin) Antlaşması: İspanya Jamaika ve Cayman'ın İngiliz sahipliğini tanır",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013632",
+  "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+  "t": "1750-01-01",
+  "b": "İspanya Juan Fernández Adaları'nda kalıcı yerleşim kurar",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013750",
+  "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+  "t": "1763-02-10",
+  "b": "Paris Antlaşması: Dominika, Grenada ve Saint Vincent İngiltere'ye bırakılır",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014975",
+  "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+  "t": "1826-01-14",
+  "b": "Tantauco Antlaşması: Chiloé, İspanyol Realistlerden Şili'ye geçer",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038889",
+  "dosya": "data/kronoloji_ingiltere_cukur.js",
+  "t": "1729-11-09",
+  "b": "Sevilla Antlaşması — İngiltere, Fransa ve İspanya Habsburg'a karşı sulh yaptı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017861",
+  "dosya": "data/kronoloji_sinir_iberya_1115c.js",
+  "t": "1931-04-14",
+  "b": "Madrid: II. Cumhuriyet ilan edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007640",
+  "dosya": "data/kronoloji_portekiz.js",
+  "t": "1281-01-01",
+  "b": "XIII. yüzyıl sonunda Portekiz — Burgonya hanedanı ve Reconquista'nın mirası",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017726",
+  "dosya": "data/kronoloji_portekiz.js",
+  "t": "1923-01-01",
+  "b": "1923'te Portekiz — istikrarsız Birinci Cumhuriyet",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038547",
+  "dosya": "data/kronoloji_portekiz_a.js",
+  "t": "1361-04-24",
+  "b": "I. Pedro, Inês de Castro'nun cesedini mezardan çıkartıp onurlandırdı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038707",
+  "dosya": "data/kronoloji_portekiz_a.js",
+  "t": "1535-10-25",
+  "b": "Bahadır Şah, Portekiz'e Diu'da kale yapma izni verdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038755",
+  "dosya": "data/kronoloji_portekiz_a.js",
+  "t": "1578-06-24",
+  "b": "Kral Sebastião Lizbon'dan Fas seferine çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009964",
+  "dosya": "data/olaylar_ek13.js",
+  "t": "1471-08-24",
+  "b": "Arzila'nın Portekiz tarafından alınışı — Fas kıyısında ikinci köprübaşı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010170",
+  "dosya": "data/olaylar_ek13.js",
+  "t": "1488-01-01",
+  "b": "Safi'nin Portekiz nüfuzuna girmesi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011978",
+  "dosya": "data/olaylar_ek13.js",
+  "t": "1602-01-01",
+  "b": "Safevîler'in Bahreyn'i Portekiz'den alması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038829",
+  "dosya": "data/kronoloji_portekiz_b.js",
+  "t": "1663-01-01",
+  "b": "Hollanda-Portekiz barışı — Altın Sahili kaleleri Hollanda'da, Angola Portekiz'de kaldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039000",
+  "dosya": "data/kronoloji_portekiz_b.js",
+  "t": "1822-10-12",
+  "b": "Pedro Brezilya İmparatoru ilan edildi (12 Ekim 1822)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039184",
+  "dosya": "data/kronoloji_portekiz_b.js",
+  "t": "1910-10-04",
+  "b": "Savaş gemileri Necessidades Sarayı'nı bombaladı — Lizbon sokak çatışmaları",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039235",
+  "dosya": "data/kronoloji_portekiz_b.js",
+  "t": "1926-05-26",
+  "b": "Gomes da Costa Braga'dan Lizbon'a yürüyüşünü duyurdu — 28 Mayıs Hareketi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039239",
+  "dosya": "data/kronoloji_portekiz_b.js",
+  "t": "1928-03-25",
+  "b": "General Carmona cumhurbaşkanı seçildi — askerî diktatörlük sürerken monarşi dönüşü ihtimali kapandı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-232302",
+  "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+  "t": "1887-12-01",
+  "b": "Pekin Antlaşması (Çin–Portekiz): Çin, Portekiz'in Makao'yu ve bağlı yerleri 'kalıcı işgal ve idaresini' onayladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007643",
+  "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+  "t": "1281-01-01",
+  "b": "Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-007643",
+  "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+  "t": "1281-01-01",
+  "b": "Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu); haritada 1281'de Sukhothai",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009469",
+  "dosya": "data/olaylar_cinhindi_1115b.js",
+  "t": "1430-01-01",
+  "b": "Narameikhla Gaur (Bengal) sultanlığının verdiği birlikle Arakan tahtına döndü; krallar Müslüman unvanlarını kullanmaya başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009494",
+  "dosya": "data/olaylar_cinhindi_1115b.js",
+  "t": "1433-01-01",
+  "b": "Narameikhla başkenti Launggyet'ten Mrohaung'a (Mrauk U) taşıdı; bu şehir dört yüzyıl başkent kaldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009806",
+  "dosya": "data/olaylar_cinhindi_1115b.js",
+  "t": "1459-01-01",
+  "b": "Arakan Kralı Basawpyu Çittagong'u (Chittagong) aldı; şehir 1666'ya dek çoğunlukla Arakan elinde kaldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011842",
+  "dosya": "data/olaylar_cinhindi_1115b.js",
+  "t": "1593-02-01",
+  "b": "Siyam Kralı Naresuan Birmanya veliahtını yendi; Siyam bağımsızlığı kesinleşti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011860",
+  "dosya": "data/olaylar_cinhindi_1115b.js",
+  "t": "1594-07-01",
+  "b": "Siyam ordusu Kamboçya'nın başkenti Lovek'i aldı; Kral Satha Luang Prabang'a kaçtı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-024946",
+  "dosya": "data/devletler.js",
+  "t": "1512-01-01",
+  "b": "Malacca fethinden bir yıl sonra Afonso de Albuquerque'nin gönderdiği filo (António de Abreu/Francisco Serrão) Banda'ya ulaşan ilk Avrupalılar oldu; yerel orangkayalarla ticarî anlaşma yapıp sembolik padrão diktiler, kalıcı garnizon kurmadılar",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-030729",
+  "dosya": "data/devletler.js",
+  "t": "1967-01-01",
+  "b": "Sultan Omar Ali Saifuddien oğlu Hassanal Bolkiah lehine tahttan çekildi.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-031116",
+  "dosya": "data/devletler.js",
+  "t": "1979-01-01",
+  "b": "İngiltere ile 1984'te tam bağımsızlık öngören antlaşma imzalandı.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025779",
+  "dosya": "data/devletler.js",
+  "t": "1660-01-01",
+  "b": "Bone prensi Arung Palakka, Gova'ya karşı ayaklanma başlattı; bastırılınca 1663'te Hollanda kontrolündeki Batavia'ya sığındı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025802",
+  "dosya": "data/devletler.js",
+  "t": "1666-01-01",
+  "b": "VOC, Bone beyi Arung Palakka ile ittifak kurup Amiral Cornelis Speelman komutasında Gova'ya karşı büyük saldırı başlattı — Makassar Savaşı'nın (1666-1669) başlangıcı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-200212",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1963-05-01",
+  "b": "Batı Yeni Gine'nin iç kesimi de Endonezya idaresine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-200215",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1969-01-01",
+  "b": "BM Genel Kurulu Batı Yeni Gine oylamasını not etti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-200215",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1969-01-01",
+  "b": "BM Genel Kurulu Batı Yeni Gine oylamasını not etti (teyitsiz gün)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018609",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1954-07-21",
+  "b": "Cenevre Anlaşmaları: Fransa Çinhindi'nde ateşkes, Vietnam 17. enlemden bölünür; güney kesim (Saygon, Huế, Đà Nẵng) Vietnam Devleti/Güney Vietnam'a kalır",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039068",
+  "dosya": "data/kronoloji_cok_fransa_c.js",
+  "t": "1862-06-05",
+  "b": "Saygon Antlaşması (Amiral Bonard): Annam Cochinchine'i Fransa'ya bıraktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039296",
+  "dosya": "data/kronoloji_cok_fransa_c.js",
+  "t": "1946-12-19",
+  "b": "Hanoi ayaklanması: Hindiçini Savaşı başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039318",
+  "dosya": "data/kronoloji_cok_fransa_c.js",
+  "t": "1954-05-07",
+  "b": "Dien Bien Phu düştü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-232868",
+  "dosya": "data/olaylar_p0057.js",
+  "t": "1945-08-30",
+  "b": "Bảo Đại Huế'de törenle tahttan feragat etti",
+  "alan": "d"
  }
 ]

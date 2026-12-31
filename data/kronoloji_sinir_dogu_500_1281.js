@@ -2972,7 +2972,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "sukhothai",
    "angkor-kmer"
   ],
-  "ic_not_ham_b":"Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu); mevcut atlas zinciri 1281'de 'sukhothai'", "b": "Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu); haritada 1281'de Sukhothai",
+  "ic_not_ham_b":"Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu); mevcut atlas zinciri 1281'de 'sukhothai'", "b": "Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu)",
   "tur": "siyaset",
   "onem": 2,
   "dunya": 1,
@@ -2984,7 +2984,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "ic_not_ham_d":"Coedès: Lavo'nun Kamboçya'dan kopuşu 13. yy sonunda görülür (1289-1299 Çin elçilikleri); Rama Khamhaeng'in alanından 'Lavo hariç' tutulur — mevcut atlas zinciri Lopburi'yi 1281'de Sukhothai'ye bağlar, bu Coedès ile çelişir (öneri: 'lavo').", "d": "Coedès: Lavo'nun Kamboçya'dan kopuşu 13. yy sonunda görülür (1289-1299 Çin elçilikleri); Rama Khamhaeng'in alanından 'Lavo hariç' tutulur — haritada Lopburi 1281'de Sukhothai'ye bağlı gösterilir, bu Coedès ile çelişir.",
+  "ic_not_ham_d":"Coedès: Lavo'nun Kamboçya'dan kopuşu 13. yy sonunda görülür (1289-1299 Çin elçilikleri); Rama Khamhaeng'in alanından 'Lavo hariç' tutulur — mevcut atlas zinciri Lopburi'yi 1281'de Sukhothai'ye bağlar, bu Coedès ile çelişir (öneri: 'lavo').", "d": "Lavo'nun Kamboçya'dan kopuşu 13. yy sonunda görülür (1289-1299 Çin elçilikleri); Rama Khamhaeng'in alanından 'Lavo hariç' tutulur.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-8: «Later, the country of Lavo seems also to have become detached from Cambodia, for from 1289 to 1299 we see it sending embassies to China.» · «with the exception of Lavo (Lopburi), which was not named in the inscription and which sent a series of embassies to China from 1289 to 1299»",
   "gun": "13. yy sonu; 1281 epok sınırı",
   "kesinlik": "yuzyil",

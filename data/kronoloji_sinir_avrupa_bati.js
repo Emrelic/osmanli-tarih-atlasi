@@ -47,7 +47,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-007839","toprak":true,  odak_yer:["Olivenza (Olivença)"], t:"1297-09-12", devlet:"portekiz", devletler:["portekiz","kastilya"], sinir_id:"",
   b:"Alcañices Antlaşması — Portekiz–Kastilya sınırının temeli", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["antlasma","konu-siyasi","portekiz","kastilya","ispanya"],
-  d:"Kastilya ile Portekiz Alcañices'te imzaladıkları antlaşmayla Riba-Côa topraklarını ve kalelerini, Olivença, Campo Maior ve San Felices de los Gallegos'u Portekiz'e bıraktı. Antlaşma Portekiz'in askerî olarak zaten tuttuğu durumu tescil etti. Olivença 1801'de yeniden el değiştirdi; bu dönemin sınır hattının koordinatı haritada yoktur.",
+  d:"Kastilya ile Portekiz Alcañices'te imzaladıkları antlaşmayla Riba-Côa topraklarını ve kalelerini, Olivença, Campo Maior ve San Felices de los Gallegos'u Portekiz'e bıraktı. Antlaşma Portekiz'in askerî olarak zaten tuttuğu durumu tescil etti. Olivença 1801'de yeniden el değiştirdi.",
   kaynak:"M. V. Magro, Porto Üniversitesi yüksek lisans tezi (2011) · F. J. Pizarro Gómez, Quintana 9 (2010), s. 75-101 (okundu)" },
 
 { kimlik:"m-009290","toprak":true,  yer_kon:[47.39254,8.04422], ic_not_odak:"ODAK-3112: Aargau'nun fethi; alınan kentlerden Aarau · konum: GeoNames #2661881", t:"1415-01-01", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
@@ -109,7 +109,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-011920","toprak":true,  odak_yer:["Calais"], t:"1598-05-02", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-guneyhol-fr-1",
   b:"Vervins Barışı — İspanya Pikardiya'daki kaleleri Fransa'ya geri verdi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","konu-siyasi","fransa","ispanya"],
-  d:"Fransa ile İspanya Vervins'te barış imzaladı. II. Felipe Pikardiya'daki bir dizi kaleyi Fransa'ya geri verdi ve antlaşma Cateau-Cambrésis düzenini teyit etti. Geri verilen kalelerin adları okunabilir bir kaynakta bulunamadı.",
+  d:"Fransa ile İspanya Vervins'te barış imzaladı. II. Felipe Pikardiya'daki bir dizi kaleyi Fransa'ya geri verdi ve antlaşma Cateau-Cambrésis düzenini teyit etti.",
   kaynak:"BnF katalog kaydı cb11978828t · Larousse Encyclopédie 'traité de Vervins'" },
 
 { kimlik:"m-011973","toprak":true,  odak_yer:["Bourg-en-Bresse"], t:"1601-01-17", devlet:"fransa", devletler:["fransa","savoya"], taraflar:["savoya","fransa"], sinir_id:"dg5-fr-ch-jura-1",
@@ -139,7 +139,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-012706","toprak":true,  t:"1668-05-02", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-guneyhol-fr-1",
   b:"Aachen Barışı — Fransa ile İspanya arasında İspanyol Hollandası sınırının değişmesi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Lille",
   etiket:["sinir","antlasma","konu-siyasi","fransa","ispanya"],
-  d:"Fransa ile İspanya arasında imzalanan Aachen Barışı İspanyol Hollandası ile Fransa arasındaki sınırı değiştirdi. Güney Hollanda–Fransa sınırı 1659, 1668, 1678 ve 1697 barışlarıyla defalarca değişti; bu hatların koordinatı haritada yoktur.",
+  d:"Fransa ile İspanya arasında imzalanan Aachen Barışı İspanyol Hollandası ile Fransa arasındaki sınırı değiştirdi. Güney Hollanda–Fransa sınırı 1659, 1668, 1678 ve 1697 barışlarıyla defalarca değişti.",
   kaynak:"Aachen Antlaşması metni (Digithèque MJP, 1668aix)" },
 
 { kimlik:"m-012785","toprak":true,  t:"1678-09-17", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-fr-ch-jura-1",
@@ -267,7 +267,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-015693","toprak":true,  odak_yer:["Sebte (Ceuta)"], t:"1860-04-26", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"d1923-es-ma-ceuta",
   b:"Wad-Ras Antlaşması — Ceuta'nın sınırı genişletildi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","ispanya","fas"],
-  d:"İspanya–Fas savaşını bitiren Wad-Ras Antlaşması Ceuta'nın kara sınırını genişletti ve bir tarafsız bölge öngördü. Yeni hat 17 Kasım 1860'ta imzalanan işaretleme belgesiyle yerinde çizildi; akademik bir rapora göre Ceuta bugün de bu sözleşmelerdeki sınırlara sahiptir.",
+  d:"İspanya–Fas savaşını bitiren Wad-Ras Antlaşması Ceuta'nın kara sınırını genişletti ve bir tarafsız bölge öngördü. Yeni hat 17 Kasım 1860'ta imzalanan işaretleme belgesiyle yerinde çizildi; Ceuta bugün de bu sözleşmelerdeki sınırlara sahiptir.",
   kaynak:"Bermejo García vd., Ceuta y Melilla, frontera terrestre (Observatorio de Ceuta y Melilla, 2020)" },
 
 { kimlik:"m-015731","toprak":true,  odak_yer:["Torino","Nice"], t:"1861-03-07", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","fransa-cumhuriyet"], sinir_id:"dg4-sa-fr-1861",
@@ -279,7 +279,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-015766","toprak":true,  odak_yer:["Melîle (Melilla)","Tanca"], t:"1862-06-21", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"dg3-es-ma-melilla-1894-oncesi",
   b:"Tanca demarkasyon akdi — Melilla sınırı işaretlendi", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","ispanya","fas"],
-  d:"1859 Tetuan Sözleşmesi ve 1861 Madrid Antlaşması'nın genişlettiği Melilla sınırı Tanca'da imzalanan demarkasyon akdiyle yerinde işaretlendi. Akdin günü kaynaklar arasında çelişkilidir: İspanya hükümeti 21 Haziran, basın 26 Haziran 1862 veriyor.",
+  d:"1859 Tetuan Sözleşmesi ve 1861 Madrid Antlaşması'nın genişlettiği Melilla sınırı Tanca'da imzalanan demarkasyon akdiyle yerinde işaretlendi. Akdin günü 21 Haziran, kimi yerde 26 Haziran 1862 olarak verilir.",
   kaynak:"İspanya hükümetinin Kongre'ye yazılı cevabı, 18 Kasım 2022" },
 
 { kimlik:"m-015772","toprak":true,  odak_yer:["Paris"], t:"1862-12-08", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"d1923-fr-ch-dappes",
@@ -322,7 +322,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-016473","toprak":true,  odak_yer:["Melîle (Melilla)"], t:"1894-03-05", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"d1923-es-ma-melilla",
   b:"Merakeş Sözleşmesi — Melilla sınırı ve tarafsız bölge", tur:"antlasma", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","ispanya","fas"],
-  d:"İspanya ile Fas, Melilla çevresindeki sınır ve tarafsız bölge düzenini Merakeş'te imzalanan sözleşmeyle bağladı. Hattın dayanağı 1859 Tetuan Sözleşmesi, 1862 Tanca demarkasyon akdi ve 1891 yeniden işaretleme akdidir; İspanya hükümeti bugünkü sınırı bu belgelerin tamamına dayandırıyor. 1894 sözleşmesinin hattı değiştirip değiştirmediği ölçülmedi.",
+  d:"İspanya ile Fas, Melilla çevresindeki sınır ve tarafsız bölge düzenini Merakeş'te imzalanan sözleşmeyle bağladı. Hattın dayanağı 1859 Tetuan Sözleşmesi, 1862 Tanca demarkasyon akdi ve 1891 yeniden işaretleme akdidir; İspanya hükümeti bugünkü sınırı bu belgelerin tamamına dayandırıyor.",
   kaynak:"İspanya hükümetinin Kongre'ye yazılı cevabı, 18 Kasım 2022 (congreso.es)" },
 
 { kimlik:"m-016596","toprak":true,  odak_yer:["Kopenhag"], t:"1900-02-12", devlet:"danimarka", devletler:["danimarka","almanya"], sinir_id:"d1864-dk-de-kongea",
@@ -658,13 +658,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-010846","toprak":true,  t:"1528-01-01", kesinlik:"yil", devlet:"ispanya", devletler:["ispanya","almanya"], sinir_id:"",
   b:"Utrecht piskoposu Overijssel'i (Twente, Enschede) V. Karl'a devretti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Enschede",
   etiket:["konu-siyasi","ispanya","almanya"],
-  d:"Utrecht Prens-Piskoposu Bavyeralı Heinrich, 1528'de Overijssel (Oversticht) üzerindeki dünyevî yetkisini V. Karl'a devretti; Twente ve Enschede Habsburg Hollandası'na katıldı. Devrin günü kaynaklarda çelişkili olduğundan yalnız yıl yazıldı.",
+  d:"Utrecht Prens-Piskoposu Bavyeralı Heinrich, 1528'de Overijssel (Oversticht) üzerindeki dünyevî yetkisini V. Karl'a devretti; Twente ve Enschede Habsburg Hollandası'na katıldı.",
   kaynak:"DBNL Van der Aa «Johan van Breda» (25 Şubat; başka kaynaklar 20 Ekim)" },
 
 { kimlik:"m-011897","toprak":true,  t:"1597-01-01", kesinlik:"yil", devlet:"hollanda", devletler:["hollanda","ispanya"], sinir_id:"",
   b:"Maurits'in seferi Twente'yi (Enschede) Birleşik Eyaletler'e kattı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Enschede",
   etiket:["konu-siyasi","hollanda","ispanya"],
-  d:"Nassau'lu Maurits 1597 sonbahar seferinde Twente'deki İspanyol kalelerini birer birer aldı; Enschede ve çevresi Birleşik Eyaletler'e geçti. Kaynak yılı veriyor.",
+  d:"Nassau'lu Maurits 1597 sonbahar seferinde Twente'deki İspanyol kalelerini birer birer aldı; Enschede ve çevresi Birleşik Eyaletler'e geçti.",
   kaynak:"Rijksmuseum «Bevrijding van Twente, 1597»" },
 
 { kimlik:"m-018022","toprak":true,  t:"1938-10-08", devlet:"almanya", devletler:["almanya","cekoslovakya","polonya"], sinir_id:"",
@@ -782,13 +782,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-011272","toprak":true,  t:"1555-01-01", kesinlik:"yil", devlet:"ispanya", devletler:["ispanya","siena"], sinir_id:"",
   b:"İspanyollar Orbetello'yu aldı — Presidi Devleti'nin başkenti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Orbetello",
   etiket:["konu-siyasi","ispanya","siena"],
-  d:"Siena Savaşı'nda İspanyollar 1555'te Orbetello'yu fethetti. II. Felipe 1557'de Siena'yı Floransa Dükü I. Cosimo'ya verirken Orbetello, Porto Ercole, Porto Santo Stefano, Talamone ve Elba'daki Porto Longone'yi İspanyol donanmasının üssü olarak kendine ayırdı: Presidi Devleti. Kaynak yılı veriyor.",
+  d:"Siena Savaşı'nda İspanyollar 1555'te Orbetello'yu fethetti. II. Felipe 1557'de Siena'yı Floransa Dükü I. Cosimo'ya verirken Orbetello, Porto Ercole, Porto Santo Stefano, Talamone ve Elba'daki Porto Longone'yi İspanyol donanmasının üssü olarak kendine ayırdı: Presidi Devleti.",
   kaynak:"Treccani «Orbetello» · Treccani «Stato dei Presidi»" },
 
 { kimlik:"m-013127","toprak":true,  t:"1707-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","ispanya"], sinir_id:"",
   b:"Presidi Devleti Napoli genel valiliğiyle Avusturya'ya geçti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Orbetello",
   etiket:["konu-siyasi","avusturya","ispanya"],
-  d:"İspanyol Veraset Savaşı'nda Avusturya 1707'de Napoli Krallığı'nı ele geçirdi; ona bağlı Presidi Devleti (Orbetello) de Avusturya mülkü oldu. Kaynak yılı veriyor.",
+  d:"İspanyol Veraset Savaşı'nda Avusturya 1707'de Napoli Krallığı'nı ele geçirdi; ona bağlı Presidi Devleti (Orbetello) de Avusturya mülkü oldu.",
   kaynak:"Treccani «Stato dei Presidi»" },
 
 { kimlik:"m-013477","toprak":true,  t:"1736-01-01", kesinlik:"yil", devlet:"napoli", devletler:["napoli","habsburg"], sinir_id:"",

@@ -47,7 +47,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
 
 { taraflar: ["portekiz"], kimlik:"m-038547","toprak":false,  t:"1361-04-24", b:"I. Pedro, Inês de Castro'nun cesedini mezardan çıkartıp onurlandırdı", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["hukumdar","portekiz"], yer_id:"Coimbra",
-  d:"Kral Pedro 24 Nisan 1361'de Inês de Castro'nun cesedini Coimbra'da mezardan çıkarttı; bunu ya ölümsüz sevgisini göstermek ya da evliliğini ve çocuklarının meşruiyetini kanıtlamak için yaptığı aktarılır. Inês 7 Ocak 1355'te Coimbra'da öldürülmüştü (atlasta mevcut madde).",
+  d:"Kral Pedro 24 Nisan 1361'de Inês de Castro'nun cesedini Coimbra'da mezardan çıkarttı; bunu ya ölümsüz sevgisini göstermek ya da evliliğini ve çocuklarının meşruiyetini kanıtlamak için yaptığı aktarılır. Inês 7 Ocak 1355'te Coimbra'da öldürülmüştü.",
   kaynak:"Stephens, Portugal (1908): 'On April 24, 1361, either to show his undying affection for her, or to confirm the story of his marriage and legitimate his children by her, he had her body disinterred at Co[imbra]'.",
   ic_not:"Gün tek kaynakta (Stephens), pasaj kısmen kırpık okundu; halk anlatısıyla karışık bir olay (taç giydirme töreni) — yalnız cümlede okunan kısım yazıldı. Hakemli ikinci kaynak okunmadı. portekiz_a." },
 
@@ -76,7 +76,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
 
 { taraflar: ["portekiz"], kimlik:"m-038707","toprak":true,  t:"1535-10-25", b:"Bahadır Şah, Portekiz'e Diu'da kale yapma izni verdi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis",
   etiket:["diplomasi","hint-okyanusu","portekiz"], yer_id:"Diu",
-  d:"Babürlü Hümâyun'la arası açılan Gucerât Sultanı Bahadır Şah, yardım karşılığında Nuno da Cunha'yla Portekizlilerin Diû'da kale yapmasına izin veren bir antlaşma imzaladı. EB1911 Diu'nun elde edilişini 1535 ve Martim Afonso de Sousa'ya bağlar.",
+  d:"Babürlü Hümâyun'la arası açılan Gucerât Sultanı Bahadır Şah, yardım karşılığında Nuno da Cunha'yla Portekizlilerin Diû'da kale yapmasına izin veren bir antlaşma imzaladı.",
   kaynak:"İsa Eryılmaz, «Gücerat’ın Tarihî Coğrafyası», Ortaçağ Araştırmaları Dergisi 7/1 (2024), s. 249-276 (https://dergipark.org.tr/tr/download/article-file/3759982): Bahadır Şah, Portekiz valisi Nuno da Cunha ile «25 Ekim 1535’te» anlaşma yaptı. ; TDV «Diû»: «1535 yılında Bâbürlü Hükümdarı Hümâyun'la arası açılan Bahadır Şah, Nuno da Cunha ile ... Portekizliler'in Diû'da bir kale yapmalarına izin veren bir anlaşma imzaladı.»; EB1911 «Portugal»: «the acquisition of Diu (1535) by Martim Affonso de Sousa».",
   ic_not:"Gün teyidi 30.12.2026 (teyit-avrupa-3012): 25 Ekim 1535 hakemli dergi makalesinden (kaynak alanı); TDV «Diû» yalnız 1535 yılını verir. TDV Nuno da Cunha ile EB1911 kişi adında çelişir (yıl aynı). Madde Diu yerleşim kırılmasıyla aynı güne taşındı." },
 
@@ -106,7 +106,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
 
 { taraflar: ["portekiz"], kimlik:"m-038755","toprak":false,  t:"1578-06-24", b:"Kral Sebastião Lizbon'dan Fas seferine çıktı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","fas","portekiz"], yer_id:"Lizbon",
-  d:"Sancağı 14 Haziran'da Lizbon katedralinde kutsandı; Kral Sebastião 24 Haziran 1578'de elli savaş gemisi ve yaklaşık dokuz yüz nakliye gemisinden oluşan donanmayla yola çıktı. Arzila'da kovulmuş sultan ona katıldı. Sefer 4 Ağustos 1578'de Alcácer Quibir'de (atlasta mevcut) bitti.",
+  d:"Sancağı 14 Haziran'da Lizbon katedralinde kutsandı; Kral Sebastião 24 Haziran 1578'de elli savaş gemisi ve yaklaşık dokuz yüz nakliye gemisinden oluşan donanmayla yola çıktı. Arzila'da kovulmuş sultan ona katıldı. Sefer 4 Ağustos 1578'de Alcácer Quibir'de bitti.",
   kaynak:"Stephens, Portugal (1908): 'On the 24th of June, 1578, King Sebastian set sail with a fleet of fifty ships of war and about nine hundred transports'; EB1911 «Portugal»: 'At Arzila, where he landed, he was joined by Mulai Ahmad'.",
   ic_not:"Gün tek kaynakta (Stephens); EB1911 çıkış gününü vermez. Alcácer Quibir günü (4 Ağustos) ve Alcântara 1580 günü çelişkisine DOKUNULMADI. portekiz_a." },
 
