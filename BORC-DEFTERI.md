@@ -4197,3 +4197,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-NAMUR-3112-2: Namur şehrinin 5 Haziran 1692 günü tek kaynaktan (Dangeau, IV, s. 97-98). M. Virol, «Le siège de Namur de 1692», XVIIe siècle 2005/3 Cairn’de 403 verdi, okunmadı. Mons’un 1697’de boşaltıldığı gün de okunmadı; dilim Ryswick imzasında (20 Eylül 1697) bitiyor.
 - [ ] B-DUZELT-NAMUR-3112-3: B-KASA-1223-2’nin m-012967 ve m-012986 satırları çözüldü (akademik kaynak yazıldı); o borçta kalanlar m-012264, m-012707, m-012786, m-012851.
 - [ ] B-KAMERA-LEJANT-3112-DIL (31.12.2026, js): yabancı dilde lejant yüksekliği Türkçe metinle ölçülüyor; çeviride satır kırılırsa kamera kaçışı yaklaşık 15 px eksik kalır.
+- [ ] B-GEZI-HAVVA-3112-1 (31.12.2026, HAVVA, harita gezisi): m-027147 (Liberya, 1822-04-25): Liberya 1822'de iç bölgeleri tutuyor muydu, "Cumhuriyet" adı o yıl için erken mi? Aranan yer: yalnız atlas verisi; dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-2 (31.12.2026, HAVVA, harita gezisi): Kananeji / Zazzau 1390 maddesi: Zaria noktası 1536'da başlıyor ve dayanağı Britannica (kaynak sayılmaz); nokta daha erken mi başlamalı? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-3 (31.12.2026, HAVVA, harita gezisi): m-027063 (Massina, 1818): Hamdullahi 1818'de mi başkent oldu (veride 1820'den başlıyor); aynı dönemde Mopti gerçekten Bambara'da mıydı? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-4 (31.12.2026, HAVVA, harita gezisi): m-015029 ve m-015033 (Caillié, 1828): seyahat çizgisi karede görünmüyor; nedeni ölçülmedi (site davranışı mı, veri eksiği mi belli değil).
+- [ ] B-GEZI-HAVVA-3112-5 (31.12.2026, HAVVA, harita gezisi): m-026229 (Arma, 1750): metindeki Ebü'l-Mahallî adı 1750 tarihiyle uyuşuyor mu? İkinci kaynak gerek; denenmedi.
