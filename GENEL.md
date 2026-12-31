@@ -1,3 +1,14 @@
+## 31.12.2026 21:15 eki (MACAIR 27 ARALIK-B) — GÜNCEL
+- (Alttaki 20:40 notu yanlışlıkla iki kez basıldı; ikisi aynı.)
+- DEVİR: Emre'ye öneri: 1231b inip yayına çıkınca `/devir tam`; bağlam önce dolarsa beklemeden devir.
+- KOŞU 1231b: eskiden takılan ön geçişi 20:46'da geçti (1s 16dk), Yabancı devlet gövdelerinde. Mac fişte.
+- "11 Emre kararı" YANLIŞTI: 11 karar:emre notunun hiçbiri Emre'yi beklemiyor (etiket bayat). #350/#351 MOTOR_DOLGU_KBK sonraki koşuda 1 (Emre kuralı 21.12).
+- KIRIM: duzelt-kirim-cerkez-3112 60df230be (~/atlas-kirim-3112), denetim GİRER ŞARTLI. TDV «Çerkezler»in 1480/1484 cümlesi birebir okunmadı (403), borçta.
+- İKİZ: duzelt-listeler-3112 086ff9464, 333 madde silindi, bağımsız denetimde. LAB duzelt-lab-3112, Amerika+İberya+Mainz/Cenevre/Banská duzelt-amerika-3112, Afrika duzelt-afrika-3112 işleniyor (Mac'te ~/atlas-<ad>-3112, itilmedi). Sonra birleştir, ayrı denetim, çeviri.
+- ŞEHİR/İL: gizlilik metnini Emre bu ekranda onayladı. Cihaz-tanıma oturumu yayına hazırlıyor; YAYIN onayı ayrıca istenecek. Yayında izin herkese yeniden sorulur.
+- KASA: Kuzey Avrupa öbek 1 bitti; Norveç 19.02.1814 beyanlı istisna kalır; Læsø, Anholt noktası ve Jutland 1627-29 isg yazılacak. LAB 181 kaynak satırı · EMRELIC Osmanlı 2962 madde metin · HAVVA Afrika baştan, UMIT sondan (08:30'da durur).
+- Kullanım %14 (21:00; tavan Per 25, Cum 46).
+
 ## 31.12.2026 20:40 durumu (MACAIR 27 ARALIK-B) — GÜNCEL
 - YAYIN: main 3b285879a (323 olay yeri odağı, 18:15 canlı).
 - KOŞU: 1231 durduruldu (MOTOR_BIT_DEVIR gün başı ~20-40 sn). **1231b 19:09:49'da başladı**: ~/atlas-kosu-1231b.noindex, taban 882b728a1 (birlesik14-3112), beklenen bitiş 01.01 21:00-23:00. Bitince KOSU-YAYIN inişi hemen; 1947 hatları (Değişmez 8k) yeniden ölçülür. Motor dosyaları main'de DEĞİL: paket main'e ancak koşu bitince girer.
