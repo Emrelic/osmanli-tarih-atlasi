@@ -31,3 +31,5 @@ S-18	moritanya-emirlikleri	1650-01-01#1	kuşku	Künye adı Adrar'ı da sayıyor 
 S-18	moritanya-emirlikleri	1825-01-01#1	kamera	Olay Oualo (Valo) üzerinde; kamera Tagant'ta, Oualo kare dışında (eski çekim sürümü).
 S-18	moritanya-emirlikleri	1904-01-01#1	kuşku	Madde Moritanya'nın 1904'te Fransız sivil toprağı olduğunu söylüyor; harita emirlikleri 1909'a dek himaye/tâbilik işareti olmadan bağımsız gösteriyor (veri: Butilimit, Tagant s: moritanya-emirlikleri 1640-1909). 1856 ve 1903 himaye maddelerinde de aynı.
 S-19	massina	1818-01-01#1	kuşku	Madde Hamdullahi'nin başşehir yapılışını 1818'e koyuyor, haritada Hamdullahi yok (veri: Hamdullahi s: massina 1820'den; TDV 1815 çelişkisi ic_not_f'te beyanlı); Mopti de Bambara boyalı (veri: bambara 1650-1861, kaynakla sınanmadı).
+S-20	massina	1845-01-01#1	kuşku	Mopti çevresi Masina'nın ortasında "Bambara Krallıkları" adası olarak duruyor (veri: Mopti bambara 1650-1861, kaynak alanı beyanlı 'okunmadı').
+S-20	massina	1862-05-16#1	kuşku	Harita Mopti çevresini 1862'de "Fransa İmparatorluğu" boyuyor; veri __BOSLUK__/tekrur (98cdc67e9d, 29.12; koşu 1228'den sonra, sonraki koşuda düzelmeli). 1862#2 aynı.
