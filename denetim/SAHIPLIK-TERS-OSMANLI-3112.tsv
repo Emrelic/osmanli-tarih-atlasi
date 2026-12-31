@@ -1,0 +1,59 @@
+no	gun	dosya_satir	kimlik	yer	haritada	metin	hukum	supheli_taraf
+170	1354-03-02	data/olaylar_ek5.js:116	m-008508	Kilitbahir	OSM 1463-01-01'de (kur 1463); 1354'te değişim yok	Gelibolu ile aynı tarihte katıldı (1354)	uyusmazlik	metin
+174	1356-01-05	data/olaylar_ek5.js:709	m-957011	Sivrihisar	germiyan>OSM (1356-01-05)	Karamanoğulları'nın elindeki Sivrihisar geçti (no 199 'altı yıl önce kaybettikleri' diye sürdürüyor)	uyusmazlik	bilinmiyor
+218	1371-09-26	data/olaylar_p0055.js:32	m-008689	Köstendil	bulgar-carligi>OSM-tabi (1371-09-26)	Prenslik Sırp devletinin parçalanmasıyla kuruldu; merkezi Velbujd	supheli	veri
+222	1372-06-01	data/olaylar_ek.js:24	m-008695	Hasköy / Klokotnitsa	bulgar-carligi>OSM (1372-06-01)	'Aynı tarihte elden çıkan' (harita kazanç gösteriyor)	uyusmazlik	metin
+223	1373-01-01	data/olaylar_ek5.js:72	m-008697	Tatarpazarcığı	1373'te değişim yok; BOS>OSM 1472-06-08 (kur 1472)	1373'te Osmanlı idaresine bağlandı (no 320 1402'de elden çıkanlarda da sayıyor)	uyusmazlik	veri
+223	1373-01-01	data/olaylar_ek5.js:72	m-008697	Sofya	OSM 1383-03-06	1373'ten 'on iki yıl sonra Sofya'nın fethi' (=1385)	supheli	metin
+234	1381-01-01	data/olaylar_ek.js:31	m-008773	Karahisâr-ı Sâhib (Afyon)	1381'de değişim yok; OSM 1390-01-01	Germiyan çeyizi ile aynı tarihte katıldı (1381)	uyusmazlik	metin
+255	1387-04-09	data/olaylar_ek.js:29	m-008874	Lanzaka / Praviște	OSM-tabi>OSM (1387-04-09)	'Aynı tarihte elden çıkan' (harita kazanç gösteriyor)	uyusmazlik	metin
+279	1393-06-01	data/olaylar_ek5.js:123	m-008959	Ladik / Merzifon / Osmancık / Çorum	burhaneddin>OSM (1393-06-01)	'Aynı tarihte elden çıkan' (harita kazanç gösteriyor)	uyusmazlik	metin
+300	1398-07-15	data/olaylar_ek5.js:106	m-009034	Niksar	burhaneddin>OSM-tabi Tâceddinoğulları (1398-07-01); OSM 1427	Sivas, Tokat, Kayseri ile birlikte Osmanlı topraklarına katıldı	uyusmazlik	metin
+320	1402-07-28	data/olaylar.js:29	m-009096	Kilitbahir	kur 1463; 1402'de yok	1402'de elden çıkan yerleşimler arasında	uyusmazlik	metin
+320	1402-07-28	data/olaylar.js:29	m-009096	Antalya	1402-07-28'de OSM kalıyor (d: 1402-07-28..1423-02-09)	1402'de elden çıkan yerleşimler arasında	uyusmazlik	bilinmiyor
+320	1402-07-28	data/olaylar.js:29	m-009096	Tatarpazarcığı	1402'de henüz yok (kur 1472)	1402'de elden çıkan yerleşimler arasında	uyusmazlik	veri
+320	1402-07-28	data/olaylar.js:29	m-009096	Bursa / İnegöl / İzmit / Balıkesir / Söğüt / Bilecik / Geyve vb.	1402-07-28'de OSM kalıyor; 1402-11-01 ya da 12-20'de İsa Çelebi	Ankara Savaşı tarihinde (07-28) elden çıktı	supheli	metin
+379	1417-02-18	data/olaylar_2s_1019.js:154	m-009323	Çankırı	candar>OSM (1417-02-18)	Osmanlı himayesindeki Candaroğlu Kasım Bey'e verildi (tâbilik)	supheli	bilinmiyor
+498	1461-06-01	data/olaylar_ek.js:53	m-009831	Bolu	1461'de değişim yok; OSM 1417-01-01'den beri	Haritada bu günde Candaroğlu'ndan Osmanlı'ya geçer	uyusmazlik	metin
+498	1461-06-01	data/olaylar_ek.js:53	m-009831	Karadeniz Ereğli / Devrek / Akçakoca	1461'de değişim yok; OSM 1417'den beri	Aynı tarihte elden çıkan (Candaroğlu toprağı)	uyusmazlik	metin
+506	1463-06-01	data/olaylar_ek.js:54	m-009854	Yayça	bosna-kralligi>OSM (1463-06-01), macaristan 1463-12-16	Bu tarihte Osmanlı'ya değil Macaristan'a geçmiştir	uyusmazlik	metin
+506	1463-06-01	data/olaylar_ek.js:54	m-009854	Hodidjed	OSM>BOS (1463-06-01)	Hodidjed ve Saray ovası 1448'den beri Osmanlı; fetihte el değiştirmiyor	supheli	veri
+519	1468-01-01	data/olaylar_ek.js:55	m-009908	Mostar	1468'de değişim yok; OSM 1466-01-01	Karaman ilhakı ile aynı tarihte katıldı	uyusmazlik	metin
+519	1468-01-01	data/olaylar_ek.js:55	m-009908	Beyşehir	1468'de değişim yok; OSM 1415-03-01'den beri	Karaman ilhakı ile aynı tarihte katıldı	uyusmazlik	metin
+527	1471-01-01	data/olaylar_ek.js:56	m-009951	Silifke	1471'de değişim yok; karaman>OSM 1473-01-01	Başlık: Alanya, Anamur ve Silifke'nin ilhakı (1471); no 532 kesin fethi 1473'e koyuyor	supheli	metin
+541	1475-06-06	data/olaylar.js:62	m-010005	Bahçesaray	1475'te yok; BOS>OSM-tabi 1503-01-01 (kur 1503)	Aynı tarihte (1475) katıldı; no 643 kuruluşu 1503'e koyuyor	uyusmazlik	metin
+716	1517-01-22	data/olaylar.js:70	m-010641	Akkâ / Sayda	memluk>OSM 1516-09-27	Ridaniye ile aynı tarihte (1517-01) katıldı; no 713 '1516 sonbaharında' diyor	uyusmazlik	metin
+728	1517-07-06	data/olaylar_ek5.js:185	m-010664	Bedir / Râbiğ / Hurma	memluk>OSM (Bedir, Râbiğ), memluk>OSM-tabi (Hurma) 1517-07-06	'Aynı tarihte elden çıkan' (harita kazanç gösteriyor)	uyusmazlik	metin
+749	1521-01-01	data/olaylar_ek5.js:552	m-010710	Nikarya	rodos-sovalyeleri>OSM (1521-01-01)	Şövalyeler 1521'e kadar; ilk Osmanlı dönemi 1522'de başladı	supheli	bilinmiyor
+778	1526-09-01	data/olaylar_ek.js:65	m-010817	Mohaç	macaristan>OSM (1526-09-01)	Yalnız zafer yeri olarak anılıyor; ordu geri çekildi, iki Macar kralı	supheli	veri
+839	1537-10-01	data/olaylar_ek5.js:556	m-011003	Batnoz	OSM-tabi>OSM (1537-10-01)	Manastır idaresi Osmanlı himayesini kabul etti (tâbilik)	uyusmazlik	bilinmiyor
+897	1552-01-01	data/olaylar_ek17.js:174	m-011206	Tilimsan	zeyyani>OSM (1552-01-01)	960/1553'te kesin ele geçirildi	supheli	veri
+897	1552-01-01	data/olaylar_ek17.js:174	m-011206	Tuggurt / Vargla	OSM (doğrudan) 1552-01-01	Haraca bağlandı (tâbilik)	uyusmazlik	veri
+897	1552-01-01	data/olaylar_ek17.js:174	m-011206	Mustagānim	zeyyani>OSM (1552-01-01)	Yalnız 1558 muharebesinin yeri olarak anılıyor; fetih anlatılmıyor	supheli	bilinmiyor
+972	1566-04-15	data/olaylar_ek5.js:573	m-011458	Nakşa	OSM-tabi>OSM (1566-04-15)	Dukalık Yasef Nasi'ye verildi; doğrudan sancak idaresi 1579'dan sonra	uyusmazlik	veri
+1017	1577-01-01	data/olaylar_ek8.js:105	m-011617	Murzuk	fezzan>OSM doğrudan (1577-01-01)	Tâbiiyet; vergi karşılığı iç işlerinde serbest, dolaylı idare	uyusmazlik	veri
+1100	1595-10-22	data/olaylar_p0036.js:50	m-011881	Yanova	OSM>OSM-tabi Erdel (1595-10-22)	Habsburg müttefiki Erdel birlikleri işgal etti; kale Osmanlı elinden çıktı	uyusmazlik	veri
+1215	1639-05-17	data/olaylar.js:106	m-012393	Kotur	OSM>safevi (1639-05-17)	Kotur, Mâkû, Mağazberd kaleleri iki tarafça yıkılacaktı; kime kaldığı söylenmiyor	supheli	bilinmiyor
+1240	1646-11-13	data/olaylar_ek5.js:581	m-012474	Girit	venedik>OSM (1646-11-13)	Resmo düştü, yalnız batı yarı Osmanlı; Kandiye ve doğu Venedik'te	supheli	bilinmiyor
+1362	1687-09-06	data/olaylar_2s_1019.js:298	m-012899	Karlofça	OSM>macaristan-habsburg (1687-09-06)	Yalnız antlaşma adı olarak anılıyor (olay Varadin ve Baç)	supheli	bilinmiyor
+1408	1691-08-19	data/olaylar_ek3.js:54	m-012973	Salankamen	OSM>macaristan-habsburg (1691-08-19)	Yalnız bozgun yeri; kalenin/kasabanın el değiştirdiği söylenmiyor	supheli	veri
+1433	1697-09-11	data/olaylar_ek3.js:61	m-013032	Zenta	habsburg>OSM 1697-09-08, OSM>habsburg 09-11	Tisa geçişinde baskın bozgunu; kasabanın alınıp kaybedildiği anlatılmıyor	supheli	veri
+1601	1738-08-01	data/olaylar_ek17.js:214	m-013517	Pasarofça	macaristan-habsburg>OSM (1738-08-01)	Yalnız 1718 antlaşmasının adı olarak anılıyor (olay Semendire)	supheli	bilinmiyor
+1607	1739-09-18	data/olaylar.js:130	m-013536	Azak	OSM>BOS (1739-09-18)	Rusya Azak'ı silahsızlandırmayı kabul etti	supheli	veri
+1803	1795-04-01	data/olaylar_ek6.js:96	m-014258	Kuveyt	benihalid>OSM-tabi (1795-04-01)	17. yy'dan beri Basra beylerbeyiliğine katılmış; kaymakamlar 18. yy sonundan itibaren Sabah'tan	supheli	bilinmiyor
+2017	1821-04-02	data/olaylar.js:149	m-014881	Atina	1821-04-02'de değişim yok; OSM>yunanistan 1822-06-21	Aynı tarihte (1821-04-02) elden çıktı; no 2036 şehrin 1821 baharında isyancılara geçtiğini söylüyor	supheli	bilinmiyor
+2017	1821-04-02	data/olaylar.js:149	m-014881	Balyabadra	1821'de değişim yok; OSM 1828-10-01'e dek	1821-04-02'de elden çıktı	uyusmazlik	bilinmiyor
+2017	1821-04-02	data/olaylar.js:149	m-014881	İstefe / Livadya	OSM>yunanistan 04-13 / 04-25 (no 2018 ile uyumlu)	04-02'de elden çıktı	uyusmazlik	metin
+2099	1829-09-14	data/olaylar_ek.js:83	m-015059	İbrail	OSM>OSM-tabi (1829-09-14)	Elden çıkan yerleşimler arasında	supheli	metin
+2106	1830-07-05	data/olaylar_ek6.js:113	m-015087	Şerşel / Medea	1830'da OSM-tabi kalıyor ('hükümranlık iddiası' 1832-11-22'ye dek)	1830 yazında elden çıktı	uyusmazlik	bilinmiyor
+2187	1841-05-24	data/olaylar_ek4.js:324	m-015337	Mekke / Medine	1841-05-24'te OSM-tabi kalıyor (v: Mekke Şerifliği)	Tâbi katmandan doğrudan katmana dönen yerleşimler	uyusmazlik	metin
+2428	1881-07-02	data/olaylar_ek.js:86	m-016228	İzdin (Lamia)	1881'de değişim yok; yunanistan 1832-01-01'den beri	1881'de elden çıktı (no 2119 1832 diyor)	uyusmazlik	metin
+2443	1883-12-23	data/olaylar_ek9.js:98	m-016277	Cebel Merre	OSM-tabi>darfur (1883-12-23); mehdi 1884-09-01	Mehdî devleti idaresine geçti	uyusmazlik	bilinmiyor
+2457	1885-02-05	data/olaylar_ek6.js:134	m-016322	Sevâkin	1885'te değişim yok (OSM-tabi Mısır 1899'a dek)	Masavva süreciyle elden çıktı	uyusmazlik	metin
+2750	1918-11-03	data/olaylar_p0057.js:343	m-232842	Nahçıvan / Şerur	OSM>BOS (1918-11-03)	Araz Türk Hükûmeti kuruldu (yerel hükûmet var, sahipsizlik yok)	supheli	veri
+2948	1922-11-10	data/olaylar.js:228	m-943283	Lüleburgaz / Babaeski / Kırklareli / Kofçaz / Dereköy	OSM>tbmm 1922-11-01	Devir 8 / 9 / 10 Kasım	uyusmazlik	veri
+2949	1922-11-13	data/olaylar.js:229	m-943284	Tekirdağ / Malkara / Şarköy	OSM>tbmm 1922-11-01	Devir 13 / 14 / 17 Kasım	uyusmazlik	veri
+2951	1922-11-18	data/olaylar.js:230	m-943285	Uzunköprü / Keşan / İpsala / Enez	OSM>tbmm 1922-11-01	Devir 18 / 18 / 20 / 23 Kasım	uyusmazlik	veri
+2952	1922-11-25	data/olaylar.js:231	m-943286	Edirne / Havsa / Lalapaşa	OSM>tbmm 1922-11-01	Devir protokolü 25 Kasım	uyusmazlik	veri
+2953	1922-11-26	data/olaylar.js:232	m-943287	Gelibolu / Bolayır / Kilitbahir	OSM>tbmm 1922-11-01	Devir 26 Kasım	uyusmazlik	veri
+2957	1923-07-24	data/olaylar_ek22.js:43	m-017741	Musul	OSM>irak-kralligi (1923-07-24)	Lozan'da Musul sınırı ertelendi	supheli	bilinmiyor
