@@ -54,7 +54,14 @@ const ac = async () => {
   await c("Page.navigate", { url: SITE });
   // Başka devlette ODAK_AYARLA da beklenir: yavaş makinede (LAB, 30.12) harita hazır olup app.js'in sonu yetişmeyince bütün maddeler HATA verdi.
   const hazir = "typeof olayaGit==='function'&&typeof harita!=='undefined'&&harita.loaded&&harita.loaded()&&!!window.KOSU_DAMGA" + (DEVLET === "osmanli" ? "" : "&&typeof ODAK_AYARLA==='function'&&!!window.ODAK_GEZINTI");
-  for (let i = 0; i < 150; i++) { await bekle(1000); if (await js(hazir) === true) break; }
+  // Site hazır olmadan çekilen kareler yalnız açılış ekranını gösterir (31.12.2026, KASA: iki künyenin 33 karesi). Sayfa en çok
+  // iki kez yeniden yüklenir; yine olmazsa araç ÖLÇÜLEMEDİ der ve durur, geçersiz kare üretmez.
+  let acildi = false;
+  for (let d = 0; d < 3 && !acildi; d++) {
+    if (d) { console.error(`site 150 sn'de hazır olmadı, yeniden yükleniyor (${d}/2)`); await c("Page.navigate", { url: SITE }); }
+    for (let i = 0; i < 150 && !acildi; i++) { await bekle(1000); acildi = await js(hazir) === true; }
+  }
+  if (!acildi) { console.error("ÖLÇÜLEMEDİ: site hazır olmadı"); await bitir(2); }
   await bekle(6000);
   if (nesil === 1) console.log("koşu", await js("KOSU_DAMGA.no"), "· madde", L.length);
   await js(`(()=>{const e=document.createElement('div');e.id='gz-yazi';e.style.cssText='position:fixed;left:0;top:0;z-index:2147483647;background:#fff;color:#000;font:bold 15px sans-serif;padding:3px 6px;max-width:760px';document.body.appendChild(e);})()`);
@@ -81,8 +88,13 @@ for (let i = 0; i < L.length; i++) {
     const once=harita.getCenter().toArray()+'';ODAK_GEZINTI.git(ODAK_GEZINTI.liste().find(x=>x.m===o.m)||o);`;
   const ifade = `(async()=>{const DEVLET=${JSON.stringify(DEVLET)};let topraksiz='';${git}await new Promise(r=>setTimeout(r,1500));
     for(let k=0;k<24&&(harita.isMoving()||!harita.areTilesLoaded());k++)await new Promise(r=>setTimeout(r,300));await new Promise(r=>setTimeout(r,900));
-    document.getElementById('gz-yazi').textContent=${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
-    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz);})()`;
+    // YASLAMA (31.12.2026): renkler belgeli sınır hattına oturana dek ekranda HAM gövde durur (sahte dilim, kama). Hesap 1,2 sn
+    // boyunca boşta görülene kadar beklenir, en çok 90 sn; dolarsa kare HAM sayılır ve sınır biçimi bulgusuna dayanak olamaz.
+    const surer=()=>(typeof _atlama!=='undefined'&&!!_atlama)||(typeof _dYaslaIsi!=='undefined'&&!!_dYaslaIsi);
+    const yb=Date.now();let bos=Date.now();while(Date.now()-bos<1200&&Date.now()-yb<90000){await new Promise(r=>setTimeout(r,150));if(surer())bos=Date.now();}
+    const ham=surer(),yas=' · '+(ham?'HAM (yaslama 90 sn içinde bitmedi)':'yaslandı '+Math.round((Date.now()-yb)/1000)+' sn');if(!ham)await new Promise(r=>setTimeout(r,700));
+    document.getElementById('gz-yazi').textContent=(ham?'HAM · ':'')+${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
+    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz)+yas;})()`;
   // Yeni Chrome'un ilk karesi açılıştaki boyayla çıkıyordu (30.12.2026): madde bir kez kurulur, başka güne gidilip geri dönülür.
   if (i % TAZELE === 0) { await js(ifade); await js("(async()=>{tarihAyarla(gunIdx('1700-01-01'));await new Promise(r=>setTimeout(r,3500));return 1})()"); }
   const z = await js(ifade);

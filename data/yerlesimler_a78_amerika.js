@@ -2054,5 +2054,13 @@ window.YERLESIMLER_A78_AMERIKA = [
 { ad:"San Javier (Misiones)", tur:"sehir", lat:-27.8720, lon:-55.1360, g:0, kur:"1862-01-01",
   s:[{f:"1862-01-01",t:"2000-12-31",d:"arjantin-cumhuriyeti"}],
   kaynak:"A. D. Alcaraz, La construccion del Estado argentino en la... (UNaM, 2020, rid.unam.edu.ar 20.500.12219/3487): 1862 de San Javier yargici Corrientes adina Misiones askeri amiri. İkinci tanık: A. Montenegro, Folia Histórica del Nordeste (revistas.unne.edu.ar/index.php/fhn/article/view/6007; okundu): San Javier departmanı sonradan ulusal toprağa dahil edildi.",
-  ic_not:"Yil hassasiyeti; 1862 idari varligin ilk okunan tanigi, kurulus gunu degil." }
+  ic_not:"Yil hassasiyeti; 1862 idari varligin ilk okunan tanigi, kurulus gunu degil." },
+{ ad:"Eldorado (Misiones)", tur:"sehir", lat:-26.409, lon:-54.607, g:0, k:3, kur:"1919-09-29",
+  s:[{f:"1919-09-29",t:"2000-12-31",d:"arjantin-cumhuriyeti",kaynak:"3 Şubat 1876 Arjantin-Paraguay sınır antlaşması md. I (Ley 12600 eki, argentina.gob.ar, okundu): sınır Paraná ana kanalının ortası, sol yaka Arjantin"}],
+  d:[], kaynak:"ÇİFT TEYİT: M. C. Gallero, Folia Histórica del Nordeste 17 (2008), s. 63-84 (okundu): Eldorado kolonisi 29 Eylül'de kuruldu · L. M. Zang, Erasmus (UNRC, 2022, okundu): «El 29 de septiembre de 1919, Adolfo Schwelm arribó a Eldorado». Koordinat: Arjantin Georef servisi.",
+  ic_not:"Post-it #709. Koşu 1231'e yetişmedi; 1231'den sonraki ilk tam koşuda görünür. · postit-kasa-3112" },
+{ ad:"Puerto Esperanza (Misiones)", tur:"kasaba", lat:-26.021, lon:-54.615, g:0, k:4, kur:"1926-01-01", kesinlik:"yil",
+  s:[{f:"1926-01-01",t:"2000-12-31",d:"arjantin-cumhuriyeti",kesinlik:{f:"yil",t:"gun"},kaynak:"Eldorado ile aynı dayanak: 3 Şubat 1876 antlaşması md. I (okundu)"}],
+  d:[], kaynak:"L. M. Zang, Erasmus (UNRC, 2022, okundu): «Puerto Esperanza (1926) en el departamento Iguazú». Koordinat: Arjantin Georef servisi.",
+  ic_not:"Post-it #709. Yalnız yıl; tek kaynak. Koşu 1231'e yetişmedi; 1231'den sonraki ilk tam koşuda görünür. · postit-kasa-3112" }
 ];

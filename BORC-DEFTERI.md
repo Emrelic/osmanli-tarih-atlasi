@@ -4211,3 +4211,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-VIKI-MADDE-3112-3 (1231 KOŞUSUNDAN SONRAKİ İLK KOŞU GİRDİSİ; künye ve dilim birlikte): Künye uçları maddeyle uyuşmuyor, dilim kuralı gereği dokunulmadı: cizre-botan t 1847-07-29 → 1847-06-30 önerilir (tek kaynak Doğan 2010; önce ikinci bağımsız kaynak ya da TDV «Kürtler» cümlesi okunmalı) · idrisi-asir t 1934-06-14 → 1934-05-20 (Bostancı 2024, s. 67). Bakılacak dilimler: idrisi-asir d: dilimlerinin 1930-11-20 ucu teyitsiz maddeye bağlı; 21.10.1926 Suûdî himayesi bu dilimlerde gösterilmiyor.
 - [ ] B-VIKI-MADDE-3112-4: Metni değişen, çevirisi yenilenecek maddeler: m-022271, m-022373, m-023066, m-023333, m-023909, m-025153, m-025689, m-025723, m-026062, m-026769, m-027499, m-029141, m-029187, m-029206, m-029211, m-029320, m-029416, m-029489, m-029698, m-030230. denetle, paketle, surum_damgala koşturulmadı.
 - [ ] B-VIKI-MADDE-3112-5: Kapsam ölçümü: betik ana dosyalarda 709'un 685'ini buldu; Osmanlı ve komşularıyla ilgili alt küme yaklaşık 40 madde (60 değil), 41'i işlendi. Kalan yaklaşık 645 madde başka bölgelerindir (Afrika, Almanya, Çin, Hindistan…), taranmadı; Ryazan m-024076 ve m-024864 de açık.
+
+## KASA 31.12.2026 — post-it #709 #726 #738 #674 #663 #744 (dal gezi-kafkas-3112)
+
+- [ ] B-POSTIT-KASA-3112-1 (#738 Zemâr): 1338-1389 sahibi ve 1454-1517 Tâhirî dönemi için Zemâr'ı adıyla anan kaynak BULUNAMADI; 1547 sonrası günler San'a'dan devralındı (beyanlı). TDV «Zemâr», «Tâhirîler», «Resûlîler» OKUNMADI (KASA'da 403).
+- [ ] B-POSTIT-KASA-3112-2 (#709 Misiones): 1876-1919 arası kuzeydoğuda kaynaklı yerleşim BULUNAMADI. San Pedro, Bernardo de Irigoyen (11.07.1921) ve Puerto Iguazú (1901/1902) teyitsiz aday: yalnız haber ve turizm siteleri.
+- [ ] B-POSTIT-KASA-3112-3 (#726 Trat): 1907 fiilî teslim günü (6 Temmuz adayı, yalnız popüler kaynak) ve 1822 öncesi varlık için akademik kaynak BULUNAMADI. Kasetsart J. Soc. Sci. 6/1 (1985) taranmış görüntü, OKUNAMADI.
+- [ ] B-POSTIT-KASA-3112-4 (#674): Marijampolė işgalinin bitiş günü ve 1914 sonbaharındaki ilk işgal (aday 16.09-3.10.1914, kişisel site) hakemli kaynakta BULUNAMADI.
+- [ ] B-POSTIT-KASA-3112-5 (MOTOR LİSTESİ, genel koordinatörde): Menorka emirliği (#663) · Tokat, Şeyh Necib 1381-1385 ve Kayseri, Ömeroğlu Cüneyd 1381-1384 (#744) · Lübeck'in 1806 sonrası adı.
+- [ ] B-POSTIT-KASA-3112-6: bu altı notun verisi için `denetle` KOŞTURULMADI (kapı bekletiliyor, bellek çekimde); KASA kapısında ölçülecek.
