@@ -178,3 +178,18 @@ taceddin	1348-01-01#1	1348-01-01	Beylik kuruldu deniyor (öznesiz başlık), har
 taceddin	1386-10-24#1	1386-10-24	Niksar Tâceddinoğulları renginde	Niksar 1386-10-24'ten 1398-07-01'e burhaneddin	eski koşu	yerlesimler.js:1739
 taceddin	1392-01-01#1	1392-01-01	Niksar Tâceddinoğulları renginde	Niksar 1386-10-24 - 1398-07-01 burhaneddin	eski koşu	yerlesimler.js:1739
 taceddin	1392-01-01#1	1392-01-01	Açıklama: Bayezid'in Osmancık ve Samsun'u ele geçirmesi üzerine bağlılık; haritada ikisi de Kadı Burhâneddin	Samsun burhaneddin 1381-02-09 - 1398-07-01; Osmancık burhaneddin 1393-06-01'e kadar	hata	yerlesimler.js:323
+alaiye	1361-01-01#1	1361-01-01	Kart "Pierre Antalya'yı aldı" der, haritada Antalya Tekeoğulları	Antalya kibris-krallik 1361-08-24'te başlar; aynı olay teke 1361-08-24 kartında gün ile var; 01-01 yer tutucu	mükerrer	devletler.js:2373
+alaiye	1427-01-01#1	1427-01-01	Kart Alâiye'nin Memlûk sultanına satıldığını söyler; haritada "Alâiye Beyliği", tâbilik/değişim yok	Alanya s: alaiye 1293-1471 kesintisiz, Memlûk v: kaydı yok (künye ozet: 1427'den itibaren Memlûk hâkimiyeti)	şüpheli	yerlesimler.js:219
+teke	1361-08-24#1	1361-08-24	Antalya Tekeoğulları renginde	Antalya kibris-krallik 1361-08-24..1373-05-14	eski koşu	yerlesimler.js:181
+teke	1362-04-13#1	1362-04-13	Antalya Tekeoğulları renginde	Antalya kibris-krallik 1361-08-24..1373-05-14	eski koşu	yerlesimler.js:181
+teke	1363-01-01#1	1363-01-01	Antalya Tekeoğulları renginde	Antalya kibris-krallik 1361-08-24..1373-05-14	eski koşu	yerlesimler.js:181
+teke	1370-01-01#1	1370-01-01	Antalya Tekeoğulları renginde (kart: şehri alamadı)	Antalya kibris-krallik 1361-08-24..1373-05-14	eski koşu	yerlesimler.js:181
+haciemir	1350-01-01#2	1350-01-01	1350-01-01#1 ile aynı genişleme ikinci kart olarak	künye m-023947 ile yer maddesi aynı gün, aynı olay	mükerrer	kronoloji_cok_anadolu2.js:47
+haciemir	1386-01-01#1	1386-01-01	Tâceddin Bey'in yenilip öldürülmesi 01-01 günlü kart	Aynı olay taceddin künyesinde 1386-10-24 (m-024164); Niksar dönemi de 1386-10-24'te değişir	mükerrer	devletler.js:2403
+haciemir	1397-01-01#1	1397-01-01	Giresun Trabzon Rum renginde; Niksar Tâceddin renginde	Giresun haciemir 1397-01-01..1427-06-01; Niksar burhaneddin 1386-10-24..1398-07-01	eski koşu	yerlesimler.js:328
+haciemir	1398-01-01#1	1398-01-01	Giresun Trabzon Rum renginde; Niksar Tâceddin renginde	Giresun haciemir; Niksar burhaneddin 1398-07-01'e kadar	eski koşu	yerlesimler.js:328
+haciemir	1398-01-01#1	1398-01-01	"Yıldırım Bayezid'e tâbi oldu" 01-01 günlü ayrı kart; o gün haritada tâbilik yok	Aynı olay 1398-06-01 (m-009031, bahar); v: tâbilik 1398-06-01'de başlar	mükerrer	devletler.js:2404
+haciemir	1398-06-01#1	1398-06-01	Okur metninde harita notu: "(haritada Ordu, Ünye, ... bu dönemde 'Osmanlı tâbiî')"; yazım "tâbiî"	d alanında iç not niteliğinde parantez (ic_not_d Ünye'nin kaynak cümlesinde geçmediğini de söyler)	metin	kronoloji_cok_anadolu2.js:54
+haciemir	1398-06-01#1	1398-06-01	Kamera z5.2 (Kırım'dan Suriye'ye); Ordu yöresi çok küçük, değişim seçilmiyor	yer_id Ordu (Bayramlı)	kamera	kronoloji_cok_anadolu2.js:54
+sebinkarahisar-emirligi	1403-01-01#1	1403-01-01	Giresun Trabzon Rum renginde	Giresun haciemir 1397-01-01..1427-06-01	eski koşu	yerlesimler.js:328
+gozleroglu	1408-01-01#1	1408-01-01	Giresun Trabzon Rum renginde	Giresun haciemir 1397-01-01..1427-06-01	eski koşu	yerlesimler.js:328
