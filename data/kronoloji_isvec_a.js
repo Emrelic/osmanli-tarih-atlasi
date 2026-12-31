@@ -188,9 +188,9 @@ window.KRONOLOJI_ISVEC_A = [
 { taraflar: ["isvec"], kimlik:"m-038978","toprak":true,  t:"1813-03-03", b:"Stockholm Antlaşması — İngiltere İsveç-Norveç birliğine razı oldu", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","napolyon","norvec"],
   yer_id:"Stokholm",
-  d:"İngiltere, isteksizce de olsa Norveç ile İsveç'in tek kral altında birleşmesine göz yummayı söz verdi; Rusya aynı güvenceyi 23 Nisan'da verdi. Bunun karşılığında Bernadotte'un İsveç ordusu Napolyon'a karşı Almanya'ya yöneldi (Kiel 1814-01-14 atlasta var).",
-  kaynak:"Encyclopaedia Britannica, 11. basım (1911), 'Sweden' (history): \"Great Britian also promise to countenance the union of Norway and Sweden (treaty of Stockholm, March 3, 1813); and, on the 23rd of April, Russia gave her guarantee to the same effect\"",
-  ic_not:"Gregoryen. EB'deki ifade 'Great Britian' yazım hatalıdır, 'Great Britain' okundu. Rusya'nın 23 Nisan güvencesi ayrıca okundu, ayrı madde yapılmadı." },
+  d:"İngiltere, isteksizce de olsa Norveç ile İsveç'in tek kral altında birleşmesine göz yummayı söz verdi; Rusya aynı güvenceyi 23 Nisan'da verdi. Bunun karşılığında Bernadotte'un İsveç ordusu Napolyon'a karşı Almanya'ya yöneldi. Danimarka ertesi yıl Kiel Antlaşması'yla Norveç'i bıraktı.",
+  kaynak:"Store norske leksikon, «Sveriges historie» (snl.no/Sveriges_historie): Karl Johan Mart 1813'te Büyük Britanya'yla antlaşma imzaladı, İsveç'e Norveç söz verildi · Store norske leksikon, «Kieltraktaten»",
+  ic_not:"KUZEY-0101: ay teyitli (Mart 1813, SNL); 3 Mart ve 23 Nisan günleri yalnız Britannica 1911'de okundu, akademik teyit aranacak (borç).", kesinlik:"ay" },
 
 // === F) PARLAMENTER MONARŞİ ve BİRLİĞİN SONU: 1844 – 1907 ===================================
 { taraflar: ["isvec"], kimlik:"m-039027","toprak":false,  t:"1844-03-04", b:"I. Oscar tahta çıktı — reform dönemi başladı", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",

@@ -3107,3 +3107,12 @@ Admiralty, Western Arabia and the Red Sea (1946), s. 293: Eylül 1916'dan önce 
 
 ## Ç-LAB2-HORASAN-1507 — Horasan şehirleri Özbeklere ne zaman geçti (m-010444) (31 Aralık 2026, LAB2-3112 denetimi)
 Encyclopaedia Iranica «Khorasan x»: Herat 20 Mayıs 1507 · Howorth, History of the Mongols II/2 (1880), s. 705 (okundu): Meşhed, Nîşâbur, Esterâbâd ve Turşiz'de 1507 yazında savaşıldı, yer günü yok. Madde ay kesinliğine indi; yirmi yerin kırılması Herat gününde, beyanlı yaklaşıklık. AÇIK.
+
+## Ç-IZLANDA-SERBEST-1854 — İzlanda ticareti bütün uluslara ne zaman açıldı (31 Aralık 2026, DUZELT-KUZEY-0101)
+Treccani, Enciclopedia Italiana «Islanda» (okundu): tekel 1854'te bütünüyle kaldırıldı · nordics.info (Aarhus Universitet, okundu): 1855. Yasa ile yürürlük farkı olabilir; üçüncü kaynak okunmadı. KARAR: 1854, yıl hassasiyeti (m-039729). DURUM: AÇIK.
+
+## Ç-IZLANDA-TEKEL-1786 — Danimarka tekeli ne zaman bitti (31 Aralık 2026, DUZELT-KUZEY-0101)
+M. Gunnarsdóttir (doktora tezi 2023, özet okundu): ilan 18 Ağustos 1786, kararname 13 Haziran 1787 · nordics.info: 1786 · Treccani: 1787 · Store norske leksikon: 1783. KARAR: 1786 ilan, 1787 yürürlük; 1783 yalnız SNL'de. DURUM: KAPALI.
+
+## Ç-KOLDING-1864 — Kolding hangi gün işgal edildi (31 Aralık 2026, DUZELT-KUZEY-0101)
+lex.dk «2. Slesvigske Krig 1864» (okundu): 17 Şubat · Jørgensen, «1864 – Menschen zwischen den Mächten» içinde (Hamburg University Press, okundu): 18 Şubat. KARAR: 18 Şubat; yerel tarih çalışması. Üçüncü kaynak okunmadı. DURUM: AÇIK.

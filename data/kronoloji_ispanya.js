@@ -478,10 +478,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Fransa, İspanya ve Bavyera'ya karşı İngiltere, Hollanda ve Kutsal Roma İmparatorluğu'nun oluşturduğu Büyük İttifak, V. Felipe'nin (Anjou Dükü) İspanya tahtına çıkmasını Avrupa güçler dengesine tehdit sayarak savaş ilan etti. Savaş, Avrupa'nın yanı sıra Kuzey Amerika (Kraliçe Anne Savaşı) ve İtalya'da da yürütülen ilk küresel çaplı çatışmalardan biriydi.",
   kaynak:"Encyclopaedia Britannica, 'War of the Spanish Succession': Büyük İttifak 15 Mayıs 1702'de savaş ilan etti · H. Kamen, The War of Succession in Spain 1700-15 (1969) · (1 Mayıs 1701 için dayanak bulunamadı)", kapsam_genis:true },
 
-{ kimlik:"m-013118","toprak":true,  t:"1704-08-04", b:"Cebelitarık'ın İngilizler tarafından ele geçirilmesi", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Cebelitarık (Gibraltar)",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Veraset Savaşı sırasında bir İngiliz-Hollanda filosu Cebelitarık kayasını ele geçirdi; kale hiçbir zaman İspanya'ya geri verilmedi ve 1713 Utrecht Antlaşması'yla resmen İngiltere'ye bırakıldı. Cebelitarık, üç asırdır süren İspanya-İngiltere anlaşmazlığının simgesi olarak kaldı.",
-  kaynak:"standart akademik kaynak (Kamen)" },
 
 { kimlik:"m-013134","toprak":false,  t:"1707-04-25", b:"Almansa Savaşı — Bourbon zaferi", tur:"savas", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["askeri","konu-askeri"],
