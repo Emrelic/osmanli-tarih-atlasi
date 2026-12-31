@@ -4293,3 +4293,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-94 (31.12.2026, HAVVA, harita gezisi): m-025972 (Ovimbundu): boyanın Lubango, Mavinga, Kuito Kuanavale ve Luena'ya yayılması şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-95 (31.12.2026, HAVVA, harita gezisi): m-026197 (Matamba, 1744): madde "nominal vasallık" diyor, veride doğrudan Portekiz Angolası; vasallık mı ilhak mı, hangisi düzelecek? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-96 (31.12.2026, HAVVA, harita gezisi): m-027423 ve m-027508 (Adamava ve çevresi): kaynak yalnız Vikipedi/Britannica, teyitsiz kaynak kuralına aykırı. Akademik kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-97 (31.12.2026, HAVVA, harita gezisi): m-026680 (Luba, 1800): Tanganyika'ya genişleme haritada ve sahiplik dönemlerinde yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-98 (31.12.2026, HAVVA, harita gezisi): m-026236 (Lunda çevresi): türü "toprak-kazanc" ama metin yalnız ticaret ağını anlatıyor, kaynak alanı da yok. Dış kaynak denenmedi.
