@@ -17,7 +17,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "İkinci Schleswig Savaşı'nı bitiren Viyana Antlaşması'yla Danimarka üç düklük üzerindeki bütün haklarını Prusya ile Avusturya'ya bıraktı. Danimarka–Alman sınırı Elbe'den kuzeye, Ribe'nin kuzeyindeki Kongeå nehrine taşındı. Bu hat 1920'deki halk oylamalarına kadar sürdü. Savaşta işgal edilen Kiel, Flensburg, Niebüll, Tønder, Aabenraa, Haderslev ve Sønderborg, güneyde de Lauenburg ile Ratzeburg böylece Danimarka tacından ayrıldı. Jutland'daki işgal ise sona erdi: Kolding, Ribe, Esbjerg, Varde, Nymindegab, Hvide Sande, Skjern, Tarm, Videbæk, Ulfborg, Holstebro, Viborg, Aarhus ve Aalborg Danimarka'da kaldı."
+   "d": "İkinci Schleswig Savaşı'nı bitiren Viyana Antlaşması'yla Danimarka üç düklük üzerindeki bütün haklarını Prusya ile Avusturya'ya bıraktı. Danimarka–Alman sınırı Elbe'den kuzeye, Ribe'nin kuzeyindeki Kongeå nehrine taşındı. Bu hat 1920'deki halk oylamalarına kadar sürdü. Savaşta işgal edilen Flensburg, Niebüll, Tønder, Aabenraa, Haderslev ve Sønderborg, güneyde de Kiel, Lauenburg ve Ratzeburg böylece Danimarka tacından ayrıldı. Jutland'daki işgal ise sona erdi: Kolding, Ribe, Esbjerg, Varde, Nymindegab, Hvide Sande, Skjern, Tarm, Videbæk, Ulfborg, Holstebro, Viborg, Aarhus ve Aalborg Danimarka'da kaldı."
   },
   {
    "kimlik": "m-018471",
@@ -372,7 +372,7 @@
     "d"
    ],
    "b": "Rus birlikleri Helsinki'ye girdi",
-   "d": "Şubatta sınırı geçen Rus ordusunun öncüleri kente girdi, körfezdeki Sveaborg (Suomenlinna) kalesi kuşatıldı. 7 Mart'ta Hämeenlinna, ayın ikinci yarısında Turku da Rusların eline geçti.",
+   "d": "Şubatta sınırı geçen Rus ordusunun öncüleri kente girdi, körfezdeki Sveaborg (Suomenlinna) kalesi kuşatıldı. 7 Mart'ta Hämeenlinna, 15 Mart'ta Kuopio, ayın ikinci yarısında Turku, 26 Mart'ta da Vaasa Rusların eline geçti.",
    "yeni": true
   },
   {
@@ -592,8 +592,8 @@
     "b",
     "d"
    ],
-   "b": "Sorsele'de kilise kuruldu",
-   "d": "Vindel nehrinin yukarı kesimindeki Jillesnåle'de yapılan kilise, Lycksele'nin kuzeybatısındaki dağ köylerini kilise ve vergi düzenine bağladı.",
+   "b": "Sorsele cemaati kuruldu",
+   "d": "Vindel nehrinin yukarı kesimindeki Jillesnåle'de kurulan cemaat, Lycksele'nin kuzeybatısındaki dağ köylerini kilise düzenine bağladı.",
    "yeni": true
   },
   {
@@ -620,6 +620,58 @@
    ],
    "b": "Fransa Tournai'yi aldı",
    "d": "XIV. Louis, karısının miras hakkını öne sürerek İspanyol Hollandası'na girdi. Kral 21 Haziran'da kent önüne geldi, kent dört gün sonra teslim oldu ve 1668'deki Aachen Barışı'yla Fransa'da kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959326",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1919-01-06",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Polonyalı ayaklanmacılar Inowrocław'ı aldı",
+   "d": "2 Ocak'taki ilk girişim silah yokluğundan sonuçsuz kalmıştı. 5 Ocak'ta 900 kadar ayaklanmacı ile Radziejów'dan gelen Polonya askerleri istasyonları ve kışlaları kuşattı, sokak çarpışmalarının ardından Alman garnizonu teslim oldu. Versay Antlaşması kenti Polonya'ya bıraktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959327",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1808-05-12",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İsveç birlikleri Kuopio'yu geri aldı",
+   "d": "Yüzbaşı Malm, ayaklanan köylülerin de desteğiyle kente girdi, 300 esirle büyük bir erzak deposu ele geçirdi. Sandels'in tugayı ay sonuna kadar Savo'nun büyük bölümünü geri aldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959328",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1808-07-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lapua Savaşı: Rus ordusu Pohjanmaa'dan geri çekildi",
+   "d": "İsveç ordusunun yaz ilerleyişinde Rus ana gücü Lapua'da yenilip güneye sürüldü. Vaasa kıyısı iki ay kadar yeniden İsveç elinde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959329",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1808-09-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Oravais Savaşı: İsveç ordusu Finlandiya'yı yitirdi",
+   "d": "Vaasa'nın kuzeyindeki Oravais'te yenilen İsveç ordusu kıyı boyunca kuzeye çekildi, kent yeniden Rusların eline geçti. Doğuda da Sandels 30 Eylül'de Toivola geçidini bıraktı; Kuopio ve Savo Rus denetiminde kaldı.",
    "yeni": true
   }
  ]
