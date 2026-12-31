@@ -1,8 +1,8 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15'in dondurulan ucuna (33d65c0b80) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 499,
-  "silinen": 57,
+  "madde": 532,
+  "silinen": 65,
   "kunye": 20
  },
  "maddeler": [
@@ -101,6 +101,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Saint Jean şövalyeleri Rodos'a yerleştikten sonra İstanköy'ü de alarak (1315) yeni kaleler yaptı. Ada böylece 1523'e kadar süren şövalye hâkimiyetine girdi. 1310'da Rodos şehrinin düşmesinden sonra Kos'u kimin yönettiği ise ayrıntılı bilinmiyor."
+  },
+  {
+   "kimlik": "m-008066",
+   "dosya": "data/olaylar_t5_1000b.js",
+   "t": "1318-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "d": "XIII. yüzyılın ikinci yarısında pek çok defa el değiştiren Yanya 1318'de yeniden Bizans'a katıldı, ancak bir dereceye kadar özerkliğini korudu; Epir Despotluğu'nun merkezi Arta'ya kaydı. Şehir, 1204'ten sonra Mikael Angelos'un kurduğu Epir Despotluğu'nun elinde bulunmuştu."
   },
   {
    "kimlik": "m-008151",
@@ -572,6 +584,21 @@
    "b": "Kayor Jolof’tan ayrılıp bağımsız krallık oldu",
    "d": "Atlantik kıyısındaki eyalet, damel unvanlı kendi hükümdarlarının yönetimine geçti ve bölgenin güçlü krallıklarından biri oldu.",
    "yer": "Kayor"
+  },
+  {
+   "kimlik": "m-011230",
+   "dosya": "data/olaylar_dunya_bolge_1109.js",
+   "t": "1552-10-02",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "eski_dosya": "data/kronoloji_rusya.js",
+   "d": "IV. İvan'ın bizzat yönettiği uzun kuşatmanın ardından Kazan Hanlığı'nın başşehri düştü; Moğol-Tatar devletlerinden birinin ilk kez tamamen ilhakıydı. Rus tarihyazımı bunu Rusya'nın Avrupa devletinden Avrasya imparatorluğuna dönüşümünün başlangıcı sayar — İdil-Ural bölgesinin kapıları açıldı. Kuşatma iki ay kadar sürdü; TDV'ye göre Kazan'ın düşüşüyle Orta İdil sahasında VI. yüzyıldan beri süren Türk hâkimiyeti sona erdi, şehrin sanat, hat ve yapı eserleri yağma edildi ve çoğunun izi bile kalmadı.",
+   "gun": "2 Ekim 1552"
   },
   {
    "kimlik": "m-011301",
@@ -1992,9 +2019,22 @@
     "d"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "TOPRAKSIZ-0101"
    ],
-   "d": "1915'ten beri Alman işgali altındaki Litvanya'da, Alman askerî denetiminde çalışan Litvanya Konseyi Vilnius'ta bağımsızlık senedini imzaladı. Almanya Brest-Litovsk görüşmeleri sırasında bu adımı teşvik etmişti; gerçek egemenlik Kasım 1918'deki Alman çekilişine kadar gelmedi. Kaunas ve Šiauliai de aynı tarihte yeni devletin parçası sayıldı."
+   "d": "1915'ten beri Alman işgali altındaki Litvanya'da, Alman askerî denetiminde çalışan Litvanya Konseyi Vilnius'ta «16 Şubat Bildirgesi» diye anılan bağımsızlık senedini imzaladı. Almanya Brest-Litovsk görüşmeleri sırasında bu adımı teşvik etmişti; gerçek egemenlik Kasım 1918'deki Alman çekilişine kadar gelmedi. Kaunas ve Šiauliai de aynı tarihte yeni devletin parçası sayıldı."
+  },
+  {
+   "kimlik": "m-017276",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1918-02-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "d": "Bolşeviklerin çekildiği ve Alman ordusunun henüz girmediği arada Estonya Kurtuluş Komitesi Tallinn'de bağımsızlık bildirisini yayımladı. Manifesto 23 Şubat akşamı Pärnu'da, 24 Şubat'ta Tallinn'de okundu. Ertesi gün Alman kuvvetleri Tallinn'e girdi; Almanya yeni cumhuriyeti tanımadı ve ülke Kasım 1918'e kadar Alman işgalinde kaldı."
   },
   {
    "kimlik": "m-017281",
@@ -2240,6 +2280,18 @@
    "d": "Şubat 1920'de Bolşevikler Odessa'da iktidarı kurdu ve şehir gubernia merkezi oldu."
   },
   {
+   "kimlik": "m-017533",
+   "dosya": "data/olaylar_lab19_2s.js",
+   "t": "1920-02-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "d": "Estonya Kurtuluş Savaşı'nı bitiren antlaşmayla Sovyet Rusya Estonya'nın bağımsızlığını tanıdı. Çizilen sınır bugünkü sınırın bir miktar doğusundan geçti ve güneydoğuda Petseri'yi (Pechory) Estonya'da bıraktı. Sınır Narva'nın doğusundan geçirildi."
+  },
+  {
    "kimlik": "m-017537",
    "dosya": "data/kronoloji_sinir_avrupa_orta.js",
    "t": "1920-03-30",
@@ -2310,6 +2362,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Letonya ile Sovyet Rusya arasında Riga'da imzalanan barış antlaşması iki devlet arasındaki sınırı belirledi ve Abrene (Pıtalovo) bölgesini Letonya'ya bıraktı. Antlaşma 11 Ağustos 1920'de imzalandı."
+  },
+  {
+   "kimlik": "m-017587",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1920-09-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "d": "Kızıl Ordu 2 Eylül 1920'de Buhara şehrine girdi ve son Mangıt emiri Âlim Han tahttan uzaklaştırıldı. Emir ülkenin doğusuna, Düşenbe'ye çekildi ve yarım yıl oradan Sovyetlerle mücadeleyi yönetti; Kızıl Ordu Düşenbe'yi 21 Şubat 1921'de aldı, emir daha doğuya ve oradan Afganistan'a geçti. Hanlık resmen 6 Ekim 1920'de ilga edildi ve yerine Buhara Halk Sovyet Cumhuriyeti kuruldu."
   },
   {
    "kimlik": "m-017592",
@@ -2568,12 +2632,15 @@
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1940-06-28",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "TOPRAKSIZ-0101"
    ],
-   "d": "Molotov'un 26 Haziran 1940 ültimatomunu Romanya 28 Haziran'da kabul etti; Kızıl Ordu aynı gün Besarabya'yı, Kuzey Bukovina'yı ve Hertsa bölgesini işgal etti, tahliye 3 Temmuz'a kadar sürdü. Bu devirle Besarabya'nın tamamı (Kişinev, Bălți, Soroka, Orhei, Kahul, Bolgrad, Kili) SSCB'ye geçti. Ağustos 1940'ta Moldova Sovyet Sosyalist Cumhuriyeti kuruldu."
+   "d": "Molotov'un 26 Haziran 1940 ültimatomunu Romanya 28 Haziran'da kabul etti; Kızıl Ordu aynı gün Besarabya'yı, Kuzey Bukovina'yı ve Hertsa bölgesini işgal etti, tahliye 3 Temmuz'a kadar sürdü. Bu devirle Besarabya'nın tamamı (Kişinev, Bălți, Soroka, Orhei, Kahul, Bolgrad, Kili) SSCB'ye geçti. Ağustos 1940'ta Moldova Sovyet Sosyalist Cumhuriyeti kuruldu. Molotov-Ribbentrop gizli protokolünde Sovyet ilgi alanı sayılan Besarabya böylece Sovyet haritasına katıldı.",
+   "yer": "Kişinev"
   },
   {
    "kimlik": "m-018125",
@@ -5160,6 +5227,26 @@
    "b": "12 Mayıs 1894 Anglo-Kongo Antlaşması, Bahrülgazal havzasını (Zande sultanlıklarının bulunduğu bölge) sömürge güçleri arasında paylaştırma sürecini başlattı; Zande sultanlıkları İngiliz Sudanı, Belçika Kongosu ve Fransız Ekvatoral Afrikası arasında bölündü."
   },
   {
+   "kimlik": "m-028498",
+   "dosya": "data/devletler.js",
+   "t": "1896-05-20",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1896-01-01"
+  },
+  {
+   "kimlik": "m-028508",
+   "dosya": "data/devletler.js",
+   "t": "1897-03-20",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1897-01-01"
+  },
+  {
    "kimlik": "m-028512",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1897-01-01",
@@ -5346,6 +5433,16 @@
    "gun": "Eylül 1921"
   },
   {
+   "kimlik": "m-029293",
+   "dosya": "data/devletler.js",
+   "t": "1921-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1921-09-22"
+  },
+  {
    "kimlik": "m-029384",
    "dosya": "data/devletler.js",
    "t": "1924-05-14",
@@ -5412,6 +5509,19 @@
    "gun": "Ağustos 1949"
   },
   {
+   "kimlik": "m-030303",
+   "dosya": "data/devletler.js",
+   "t": "1956-01-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1956-07-05",
+   "gun": "1956 (Haziran 1956 sonrası)"
+  },
+  {
    "kimlik": "m-030316",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1956-10-29",
@@ -5444,6 +5554,102 @@
    "gun": "Aralık 1961"
   },
   {
+   "kimlik": "m-030505",
+   "dosya": "data/devletler.js",
+   "t": "1961-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1961-09-19"
+  },
+  {
+   "kimlik": "m-030809",
+   "dosya": "data/devletler.js",
+   "t": "1970-04-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1970-04-22",
+   "gun": "Nisan 1970"
+  },
+  {
+   "kimlik": "m-030882",
+   "dosya": "data/devletler.js",
+   "t": "1972-12-13",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1972-12-08"
+  },
+  {
+   "kimlik": "m-031057",
+   "dosya": "data/devletler.js",
+   "t": "1976-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1976-12-15"
+  },
+  {
+   "kimlik": "m-031073",
+   "dosya": "data/devletler.js",
+   "t": "1977-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1977-05-30"
+  },
+  {
+   "kimlik": "m-031225",
+   "dosya": "data/devletler.js",
+   "t": "1981-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1981-05-04"
+  },
+  {
+   "kimlik": "m-031312",
+   "dosya": "data/devletler.js",
+   "t": "1983-01-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1983-12-09",
+   "gun": "1983 (Ekim 1983 sonrası)"
+  },
+  {
+   "kimlik": "m-031327",
+   "dosya": "data/devletler.js",
+   "t": "1984-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1984-10-10"
+  },
+  {
+   "kimlik": "m-031373",
+   "dosya": "data/devletler.js",
+   "t": "1986-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1986-05-28"
+  },
+  {
    "kimlik": "m-031526",
    "dosya": "data/devletler.js",
    "t": "1991-01-01",
@@ -5468,6 +5674,46 @@
    "gun": "Mart 1992"
   },
   {
+   "kimlik": "m-031641",
+   "dosya": "data/devletler.js",
+   "t": "1992-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1992-03-30"
+  },
+  {
+   "kimlik": "m-031826",
+   "dosya": "data/devletler.js",
+   "t": "1995-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1995-07-03"
+  },
+  {
+   "kimlik": "m-031862",
+   "dosya": "data/devletler.js",
+   "t": "1996-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1996-02-20"
+  },
+  {
+   "kimlik": "m-031866",
+   "dosya": "data/devletler.js",
+   "t": "1996-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1996-04-02"
+  },
+  {
    "kimlik": "m-031881",
    "dosya": "data/devletler.js",
    "t": "1996-11-24",
@@ -5479,6 +5725,66 @@
    ],
    "eski_b": "Anayasa referandumu cumhurbaşkanının yetkilerini genişletti; sonuçlar AB ve ABD'since tanınmadı.",
    "b": "Anayasa referandumu cumhurbaşkanının yetkilerini genişletti; sonuçlar AB ile ABD tarafından tanınmadı."
+  },
+  {
+   "kimlik": "m-031917",
+   "dosya": "data/devletler.js",
+   "t": "1997-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1997-10-13"
+  },
+  {
+   "kimlik": "m-031931",
+   "dosya": "data/devletler.js",
+   "t": "1998-05-12",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "1998-05-06",
+   "eski_b": "Eritre ile sınır savaşı başladı.",
+   "b": "Eritre kuvvetleri Badme'ye silahlı saldırı başlattı; Eritre-Etiyopya sınır savaşı patlak verdi."
+  },
+  {
+   "kimlik": "m-031933",
+   "dosya": "data/devletler.js",
+   "t": "1998-05-06",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_b": "Badme'de çatışmayla Eritre-Etiyopya Savaşı başladı.",
+   "b": "Badme'de sınırlı silahlı çatışma: Eritre-Etiyopya sınır gerginliği kan dökülmesine yol açtı."
+  },
+  {
+   "kimlik": "m-032057",
+   "dosya": "data/devletler.js",
+   "t": "2001-02-17",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_b": "Fomboni Çerçeve Anlaşması: Anjuan özerk federal yapı içinde kalmayı kabul etti.",
+   "b": "Fomboni Çerçeve Anlaşması: Komorlar'da taraflar ulusal uzlaşma için anlaşmaya vardı."
+  },
+  {
+   "kimlik": "m-032203",
+   "dosya": "data/devletler.js",
+   "t": "2010-01-01",
+   "alanlar": [],
+   "dal": [
+    "ZAYIF-KAYNAK-0101"
+   ],
+   "eski_t": "2010-05-24"
   },
   {
    "kimlik": "m-032549",
@@ -5783,6 +6089,18 @@
    "b": "Kanem'in Fizan'daki denetimine ilişkin son tanıklık"
   },
   {
+   "kimlik": "m-943203",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1421-04-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "d": "Zeta'nın son Balšić hükümdarı III. Balša, 28 Nisan 1421'de dayısı Despot Stefan Lazarević'in Belgrad'daki sarayında vârissiz öldü; Despot mirasçı olarak davrandı. TDV'ye göre Balšić ailesinin son idarecisi Zeta'yı miras olarak Sırp despotuna bırakmıştı. Venedik Mayıs'ta Balša'nın şehirlerini aldı, Despot Ağustos'ta orduyla Zeta'ya geldi. Balšić hâkimiyeti böylece sona erdi ve Crnojević ailesinin yükselişine kadar süren ara dönem başladı."
+  },
+  {
    "kimlik": "m-943240",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1940-09-21",
@@ -5805,6 +6123,81 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Mistra'daki Bizans valisi Andronikos Asan, Frank kumandanlarından Karytaina, Akova ve St George kalelerini satın aldı. Ahaya Prinkepsliği Mora'nın iç dağlarını kaybetti. Satışın yılı kesin değildir; Asan'ın 1316'da başlayan valiliği altı yıl sürmüştü."
+  },
+  {
+   "kimlik": "m-949901",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1649-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "yeni": true,
+   "b": "Baban emirliği Şehrizor yöresinde Osmanlı'ya bağlı özerk idare kurdu",
+   "d": "Baban Kürt emirleri Şehrizor yöresini Osmanlı'ya bağlı bir emirlik olarak yönetmeye başladı."
+  },
+  {
+   "kimlik": "m-949902",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1850-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "yeni": true,
+   "b": "Baban emirliğine son verildi",
+   "d": "Baban emirliği sona erdi; yöre doğrudan Osmanlı idaresine bağlandı."
+  },
+  {
+   "kimlik": "m-949903",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1843-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "yeni": true,
+   "b": "Cebel-i Lübnan iki kaymakamlığa bölündü",
+   "d": "Osmanlı idaresi Cebel-i Lübnan'ı kuzeyde Mârûnî, güneyde Dürzî kaymakamın yönettiği iki bölgeye ayırdı."
+  },
+  {
+   "kimlik": "m-949904",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1943-09-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "yeni": true,
+   "b": "İtalya'nın teslimiyle Almanya Karadağ'da idare kurdu",
+   "d": "İtalya teslim olunca Alman kuvvetleri Karadağ'ın kalan bölümünde kendi denetimlerinde bir idare kurdu."
+  },
+  {
+   "kimlik": "m-949905",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1945-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "TOPRAKSIZ-0101"
+   ],
+   "yeni": true,
+   "b": "Karadağ'da Alman işgali sona erdi",
+   "d": "Karadağ'daki çarpışmalar Ocak 1945'te bitti ve Alman işgali sona erdi."
   },
   {
    "kimlik": "m-952125",
@@ -7217,6 +7610,24 @@
  ],
  "silinenler": [
   {
+   "kimlik": "m-008056",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1318-01-01",
+   "b": "Yanya yeniden Bizans'a bağlandı, özerkliğini korudu",
+   "kalan": "m-008066"
+  },
+  {
+   "kimlik": "m-009368",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1421-01-01",
+   "b": "Son Balšić hükümdarı Zeta'yı Sırp despotuna miras bıraktı",
+   "kalan": "m-943203"
+  },
+  {
    "kimlik": "m-010424",
    "dal": [
     "AFRIKA2-0101"
@@ -7224,6 +7635,15 @@
    "t": "1505-07-24",
    "b": "Francisco d'Almeida'nın Kilve'yi işgali ve yağmalaması",
    "kalan": "m-952129"
+  },
+  {
+   "kimlik": "m-011231",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1552-10-02",
+   "b": "Kazan'ın düşüşü — Orta İdil'de dokuz asırlık Türk hâkimiyeti bitti",
+   "kalan": "m-011230"
   },
   {
    "kimlik": "m-013044",
@@ -7269,6 +7689,51 @@
    "t": "1895-01-01",
    "b": "Kong şehri Fransızlarca ele geçirilip tamamen yakıldı",
    "kalan": "m-028539"
+  },
+  {
+   "kimlik": "m-017270",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1918-02-16",
+   "b": "Litvanya Konseyi (Taryba) bağımsızlık ilan etti",
+   "kalan": "m-017272"
+  },
+  {
+   "kimlik": "m-017275",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1918-02-24",
+   "b": "Estonya bağımsızlığını ilan etti — Bolşevik çekilişiyle Alman girişi arasında",
+   "kalan": "m-017276"
+  },
+  {
+   "kimlik": "m-017531",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1920-02-02",
+   "b": "Tartu Antlaşması: Sovyet Rusya Estonya'nın bağımsızlığını tanır",
+   "kalan": "m-017533"
+  },
+  {
+   "kimlik": "m-017588",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1920-09-02",
+   "b": "Kızıl Ordu Buhara şehrine girdi, son emir tahttan uzaklaştırıldı",
+   "kalan": "m-017587"
+  },
+  {
+   "kimlik": "m-018115",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1940-06-28",
+   "b": "Romanya Besarabya ve Kuzey Bukovina'yı Sovyetlere bıraktı",
+   "kalan": "m-018114"
   },
   {
    "kimlik": "m-023751",

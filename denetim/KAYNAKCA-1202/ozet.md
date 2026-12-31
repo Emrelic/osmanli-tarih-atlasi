@@ -2,22 +2,22 @@
 
 ```
 {
- "toplam": 22408,
+ "toplam": 22405,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 87,
  "guvensiz": 51,
- "taninmayan": 3628,
+ "taninmayan": 3625,
  "guvenli": 14234,
  "ikincil": 4406,
  "kaynakliMadde": 0,
- "madde": 21964,
- "kaynak": 16768,
+ "madde": 21961,
+ "kaynak": 16770,
  "hashCarpisma": 1,
  "cipak": 894,
  "tdv": 1524,
- "okunmadi": 225,
+ "okunmadi": 226,
  "kaynaksizBorc": 342
 }
 ```
@@ -44,8 +44,8 @@ En çok geçen 25 kaynak:
 18. 1914-1918-online. International Encyclopedia of the First World War (Freie Universität Berlin), WW1 Timeline — 63 parça
 19. TDV İslâm Ansiklopedisi, «akkoyunlular» — 63 parça
 20. The Cambridge Medieval History, IV: The Eastern Roman Empire (717-1453), Cambridge 1923, Chronological Table, s. 899-907 (archive.org/details/cambridgemedieva04buryuoft) — 62 parça
-21. Encyclopaedia Britannica — 60 parça
-22. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 — 60 parça
-23. Britannica, «History of China: The Sui dynasty» — 59 parça
+21. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 — 60 parça
+22. Britannica, «History of China: The Sui dynasty» — 59 parça
+23. Encyclopaedia Britannica — 58 parça
 24. TDV İslâm Ansiklopedisi, «yemen» — 57 parça
 25. TDV İslâm Ansiklopedisi, «eyyubiler» — 55 parça
