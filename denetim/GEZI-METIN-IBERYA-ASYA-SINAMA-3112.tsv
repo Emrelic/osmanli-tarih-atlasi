@@ -1,0 +1,142 @@
+bulgu_no	hukum	gerekce	dosya_satir
+S1	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/kronoloji_cok_ispanya.js:26
+S2	yanlis-alarm	Teslim ile Pisa'nın kaleyi kral tımarı olarak tutması çelişmez; kaydın kaynak notu ikisini birlikte veriyor.	data/kronoloji_cok_ispanya.js:43
+S3	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/kronoloji_cok_ispanya.js:73
+S4	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/kronoloji_cok_ispanya.js:104
+S5	dogru	t (1479-01-19) II. Juan'ın ölümüdür; evlilik gerekçesi bu güne uymuyor.	data/devletler.js:7078
+S6	dogru	Tarîf 1292'de alınmış, Cezîretülhadrâ 1344'te düşmüş; 1340 muharebesinde ikisi de kaybedilmedi.	data/devletler.js:1827
+S7	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/devletler.js:1829
+S8	dogru	1369'da Merînî donanma desteği veriyi kendi içinde yalanlıyor.	data/kronoloji_ispanya.js:87
+S9	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/kronoloji_cok_ispanya.js:121
+S10	dogru	Kolomb Española'dan değil Kastilya'dan uzak kalmıştı (aynı cümle Española'dan Kastilya'ya hareketi anlatıyor).	data/olaylar_gezginler.js:61
+S11	dogru	1512 işgaldir; Kastilya tacına katılış ayrı maddede 1515'tir.	data/kronoloji_ispanya.js:188
+S12	kaynak-gerekir	Kaynakta 27 Temmuz (acta) ve "25 ó 27" ayrışıyor; 25 seçimi gerekçelendirilmemiş.	data/kronoloji_sinir_maddesiz3012.js:22
+S13	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/kronoloji_cok_ispanya.js:125
+S14	dogru	Alçak Ülkeler 25 Ekim 1555'te, İspanya tacı 16 Ocak 1556'da devredildi.	data/kronoloji_ispanya.js:284
+S15	yanlis-alarm	d farkı okura açıkça beyan ediyor: 24 Haziran şehir örgütlenmesi, ele geçiriliş Mayıs 1571.	data/kronoloji_sinir_asya.js:63
+S16	kaynak-gerekir	Madde 10, OTAM 11 Ekim; çelişki CELISKI-DEFTERI'nde beyanlı, hakem kaynak gerek.	data/kronoloji_ispanya.js:341
+S17	yanlis-alarm	6 günlük kuşatmanın 24 Ağustos'un hemen ertesinde başladığı yazılmıyor; 12 Eylül ile zorunlu çelişki yok.	data/kronoloji_ispanya.js:346
+S18	kaynak-gerekir	m-011702 (1581-04-15, Kortes ilanı) ile m-011703 (16 Nisan, yalnız yıl teyitli) ayrışıyor; hangisi doğru veriden belli değil.	data/olaylar_ek11.js:163
+S19	yanlis-alarm	Gregoryen 20 Mayıs = Jülyen 10 Mayıs çıkarma günüdür; teslimin bir hafta sonra oluşu d'de açık.	data/kronoloji_sinir_karayip_adalar.js:10
+S20	dogru	1697'den 1700'e üç yıl.	data/kronoloji_ispanya_b.js:53
+S21	yanlis-alarm	Veride İspanya Sardinya'yı 1717'de geri alıyor (isg 1717-09-01 / 1720-09-02); 1720'de İspanya'dan alınması tutarlı.	data/olaylar_ek20.js:230
+S22	dogru	Sevilla ve Palma 1936'da, Barselona 26 Ocak 1939'da el değiştirmiş; ek cümle yanlış ve iç not niteliğinde.	data/kronoloji_sinir_iberya_1115c.js:12
+S23	kaynak-gerekir	m-029524 (1936-10-01 Burgos'ta hükûmet) ile çelişir görünüyor; "ilk hükûmet" ayrımı (cunta/bakanlar kurulu) kaynak ister.	data/devletler.js:11399
+S24	dogru	Barselona 26 Ocak'ta alındı; Katalonya seferi 19 Ocak'ta bitmiş olamaz.	data/devletler.js:11405
+S25	yanlis-alarm	Kasım 1368 Toledo paktının tarihidir, muharebenin değil; 1372 yalnız yıl.	data/kronoloji_cok_ispanya.js:69
+S26	dogru	İade 1298'de gerçekleşti; 1295 Anagni yalnız öngördü.	data/devletler.js:11145
+S27	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/kronoloji_cok_ispanya.js:115
+S28	yanlis-alarm	3 Şubat sıralama için Mossel Bay gününe konmuş; gün alanı "yalnız yıl" ve d "kesin gün yoktur" diye beyan ediyor.	data/olaylar_gezginler.js:51
+S29	dogru	1495-1521 arası 26 yıl.	data/kronoloji_portekiz.js:142
+S30	dogru	Kalküta (Calcutta) ile Kalikut ayrı şehir; d Calicut anlatıyor.	data/olaylar_gezginler.js:64
+S31	dogru	24 Nisan + 23 gün = 17 Mayıs; 20 Mayıs ile tutmuyor.	data/olaylar_gezginler.js:64
+S32	yanlis-alarm	Kaynak 1501 ya da 1502 diyor; 6 Ocak yılı kesin olmadığından gün yazılmaz.	data/kronoloji_portekiz.js:171
+S33	dogru	ic_not: 18 Ekim valinin yola çıkış günü, temelin günü kaynakta yok; yalnız ay teyitli.	data/kronoloji_sinir_iberya3012.js:55
+S34	kaynak-gerekir	Sokotra kalesinin yıkılışı (1511) da Kilve boşaltması (1512) da yalnız yıl; "askerler Sokotra'ya" Theal'den, hakem gerek.	data/kronoloji_sinir_iberya3012.js:56
+S35	yanlis-alarm	18 Nisan 1517 Selman Reis'in rapor günüdür, muharebe günü değil.	data/kronoloji_portekiz.js:227
+S36	kaynak-gerekir	Memlük devletinin sonu ile Cidde'deki filonun bağlılığı veriden kanıtlanamıyor.	data/kronoloji_portekiz.js:227
+S37	dogru	Malaka (1511-1641 Portekiz) Seylan'dan doğuda.	data/kronoloji_portekiz.js:232
+S38	yanlis-alarm	Mayıs 1552 Süveyş'ten hareket günüdür, kuşatma günü kaynakta yok.	data/kronoloji_portekiz.js:307
+S39	dogru	Ahmed (el-Mansûr) Abdülmelik'in yanındaydı; devrik sultan Muhammed el-Mütevekkil.	data/kronoloji_portekiz_a.js:107
+S40	kaynak-gerekir	1661 Lahey (m-038828) ile 1663 ayrışıyor; ic_not hakem beklediğini söylüyor.	data/kronoloji_portekiz_b.js:24
+S41	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/kronoloji_portekiz_b.js:32
+S42	dogru	Ayrılış 29 Kasım, Junot'nun girişi 30 Kasım.	data/kronoloji_portekiz.js:416
+S43	dogru	1 Ekim, 3 Ekim'den iki gün önce.	data/kronoloji_portekiz_b.js:84
+S44	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/kronoloji_portekiz_c.js:73
+S45	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/kronoloji_portekiz_c.js:79
+S46	kaynak-gerekir	b (30 Mayıs), d (29 Mayıs) ve künye (28 Mayıs) ayrışıyor; "cumhuriyet bitti" günü hakem ister.	data/kronoloji_portekiz_b.js:108
+S47	dogru	Nueva Planta kararnamesi 29 Haziran 1707 (Almansa'dan sonra).	data/devletler.js:22612
+S48	yanlis-alarm	2 Kasım 1871 Lahey Sözleşmesi'nin günü; savaşın günü değil, ay da iki kaynakta ayrışıyor.	data/kronoloji_hollanda_b.js:51
+S49	yanlis-alarm	4 Mart tek kaynaklı; hakem kararı (devletler.js ic_not) künyeyi yıl hassasiyetinde 1351-01-01 tutuyor.	data/kronoloji_sinir_asya.js:38
+S50	dogru	1888 himayesi 1890 ilhakından önce; "ardından" sırayı bozuyor.	data/kronoloji_cok_dogu_asya.js:82
+S51	kaynak-gerekir	1528/1530 çelişkisi künye ic_not'unda beyanlı ve kararsız.	data/kronoloji_sinir_asya.js:55
+S52	yanlis-alarm	t yıl yer tutucusudur (kesinlik yil). b'deki "(teyitsiz gün)" ise iç not olarak ayrıca silinmeli.	data/kronoloji_sinir_halef_1923_2000.js:364
+S53	kaynak-gerekir	Veride 12 Mayıs 1942'de Palawan'da direniş sürüyor (yerlesimler_gdasya.js:417); doğru ifade ve bitiş günü kaynak ister.	data/kronoloji_cok_1923_1945.js:5416
+S54	yanlis-alarm	S15 ile aynı kayıt: ayrım d'de açıkça beyanlı.	data/kronoloji_sinir_asya.js:63
+S55	kaynak-gerekir	1603 (Hall, TDV) / 1605 (Andaya) çelişkisi m-025477 ic_not'unda beyanlı.	data/devletler.js:7941
+S56	dogru	Kaynaklı eş madde 16 Haziran (Mingshi 甲子); 17'nin kaynağı yok.	data/devletler.js:8523
+S57	yanlis-alarm	Kaynak "muhtemelen Mart" diyor; yıl yazılması doğru.	data/kronoloji_cok_okyanusya.js:90
+S58	kaynak-gerekir	17 (Hall) / 18 Eylül (Ricklefs) iki akademik kaynak; ic_not beyanlı, hakem gerek.	data/kronoloji_cok_ince_gd_asya.js:322
+S59	yanlis-alarm	6 Kasım 1862 ölüm günüdür; sürgün yalnız Aralık 1858.	data/kronoloji_hindistan.js:789
+S60	dogru	Kaynaklı eş madde Mandalay için 28 Kasım diyor; 29'un kaynağı yok.	data/devletler.js:6162
+S61	dogru	Kaydın kendi kaynağı Champasak'ı 1713'e koyuyor.	data/devletler.js:7817
+S62	dogru	Proje hakem kararı Ayutthaya için 1351; 1350 yalnız Coedès.	data/devletler.js:24810
+S63	dogru	Majapahit 1293'te kuruldu; XI. yüzyıldan beri hükümdarı olamaz.	data/olaylar_ek16.js:205
+S64	kaynak-gerekir	1396 (TDV, künye f) / 1400 (Hall, LoC "dolayları") ayrışıyor.	data/devletler.js:6043
+S65	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/devletler.js:18931
+S66	dogru	Kaydın kaynağında 1773 Quy Nhơn'un alınışı, ayaklanma 1771.	data/devletler.js:8465
+S67	yanlis-alarm	25 Ağustos feragat, 30 Ağustos Huế töreni; kaynak alanı ayrımı veriyor.	data/devletler.js:18947
+S68	kaynak-gerekir	20 Temmuz (Carey) / 21 Temmuz (m-039004) ayrışıyor; iki olay aynı mı kaynak ister.	data/devletler.js:7532
+S69	yanlis-alarm	Kaynak yalnız "Temmuz 1671 sonrası" veriyor; kuşatmanın günü yok.	data/devletler.js:19821
+S70	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/devletler.js:19827
+S71	yanlis-alarm	1975-01-01 (m-030955) yıl yer tutucusu; 1 Ekim günü ic_not'ta beyanlı.	data/devletler.js:16325
+S72	kaynak-gerekir	b "gün bulunamadı" derken t ve s: 15 Ekim; günün kaynağı doğrulanmalı. "(gün bulunamadı)" iç nottur.	data/devletler.js:30651
+S73	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/devletler.js:16301
+S74	yanlis-alarm	Kaynak yalnız ay veriyor, gün yok; YYYY-01-01 proje kuralıdır.	data/devletler.js:13129
+S75	dogru	Veride II. Pomare 1821'de ölüyor.	data/kronoloji_cok_once1281_hint_amerika.js:137
+S76	dogru	Dostluk Antlaşması 1 Ağustos 1962'de imzalandı; 1 Ocak'taki bağımsızlık onunla olamaz.	data/kronoloji_sinir_halef_1923_2000.js:179
+B1	dogru	Medînetüsselâm Bağdat'ın adıdır.	data/kronoloji_sinir_nokta2.js:25
+B2	yanlis-alarm	Veriye göre hattı II. Julius 1506'da onayladı; "Papa'nın onayladığı" yanlış değil (ekokuma_antlasma10.js:84).	data/kronoloji_ispanya.js:158
+B3	kaynak-gerekir	Magellan'dan sonraki komuta sırası veride yok.	data/olaylar_gezginler.js:85
+B4	kaynak-gerekir	İdam günü 26 Temmuz / 29 Ağustos 1533 ayrışıyor (m-025117); "dokuz ay" ikincisiyle tutar.	data/kronoloji_ispanya.js:252
+B5	dogru	Kaydın kendi kaynak alıntısı "Manco Cápac II" diyor; "II." düşmüş.	data/kronoloji_sinir_maddesiz3012.js:23
+B6	yanlis-alarm	Kaydın TDV alıntısı 22 Eylül diyor; Ağustos yola çıkış.	data/kronoloji_ispanya.js:258
+B7	kaynak-gerekir	Üç kolun karşılaşma günü veride yok.	data/olaylar_amerika_0920.js:209
+B8	dogru	1618-1648 savaşının adı gereği 1621 başıdır, ortası değil.	data/kronoloji_ispanya.js:411
+B9	kaynak-gerekir	Isidore'un yaşadığı yüzyıl kayıtta ve veride sınanamadı.	data/kronoloji_ispanya.js:800
+B10	kaynak-gerekir	1557, 1575, 1596 sayımıyla 1627 dördüncüdür; 1607 iflası veride yok.	data/kronoloji_ispanya.js:805
+B11	kaynak-gerekir	Nüfus ve ölü sayısı için kaynak gerek.	data/kronoloji_ispanya.js:810
+B12	dogru	Veride İngilizler Tanca'yı Şubat 1684'te boşaltıyor.	data/olaylar_ek15.js:38
+B13	dogru	1708'de Karl henüz VI. Karl değildi (imparatorluk 1711).	data/olaylar_ek16.js:402
+B14	dogru	Sicilya Utrecht sisteminde Savoya'ya verildi.	data/kronoloji_ispanya.js:496
+B15	kaynak-gerekir	1785 / 1783 veride sınanamadı.	data/kronoloji_ispanya.js:567
+B16	dogru	Joseph İspanya kralı ilan edilmişti, Fransız kralı değil.	data/kronoloji_ispanya_b.js:103
+B17	kaynak-gerekir	ic_not sunuş iddiasının teyit edilmediğini söylüyor; kaynak bulunana dek ifade askıda.	data/kronoloji_ispanya.js:664
+B18	dogru	Iturbide 1822 Temmuzunda imparator oldu; 1821 Ağustosunda imparatorluk yoktu.	data/kronoloji_ispanya_b.js:117
+B19	kaynak-gerekir	14 Ocak yalnız yıl teyitli (kaynak alanı); 18-19 Ocak veride yok.	data/kronoloji_sinir_karayip_adalar.js:21
+B20	dogru	Marshall Adaları 1885'ten beri Almanya'daydı.	data/kronoloji_cok_okyanusya.js:292
+B21	kaynak-gerekir	Echegaray 1904 ödülü veride yok.	data/kronoloji_ispanya.js:870
+B22	kaynak-gerekir	II. Juan'ın doğum günü veride yok.	data/kronoloji_cok_ispanya.js:87
+B23	kaynak-gerekir	Blanca'nın ölüm günü için eş kayıt yok.	data/kronoloji_cok_ispanya.js:97
+B24	kaynak-gerekir	Henrique'nin muharebede bulunuşu veride sınanamadı.	data/kronoloji_portekiz.js:107
+B25	kaynak-gerekir	İlan yeri için eş kayıt yok.	data/kronoloji_cok_ispanya.js:110
+B26	kaynak-gerekir	Erzak gemisinin akıbeti veride yok (yola çıkışta dört gemi).	data/kronoloji_portekiz.js:156
+B27	dogru	1500 Paskalyası (Jülyen hesabı) 19 Nisan; 26 Nisan sonraki pazar (Pascoela).	data/olaylar_gezginler.js:74
+B28	dogru	Tanca veride 1661'e dek Portekiz'de; "bütün mevzileri" yanlış.	data/olaylar_ek13.js:159
+B29	kaynak-gerekir	Buraymî'nin 1515'te Portekiz'e geçişi veride sınanamadı.	data/olaylar_2s_0918.js:64
+B30	dogru	III. João döneminde Fas'ta genişleme değil mevzi boşaltma var.	data/kronoloji_portekiz.js:237
+B31	kaynak-gerekir	Hugli yerleşiminin tarihi için ikinci kaynak yok (ic_not tek kaynak).	data/kronoloji_portekiz_c.js:11
+B32	kaynak-gerekir	1529 / 1547 ataması veride sınanamadı.	data/kronoloji_portekiz.js:266
+B33	dogru	Markilik Távora olayından (1759) sonra verildi; 1755'te unvan yoktu.	data/kronoloji_portekiz.js:387
+B34	kaynak-gerekir	1823 Vilafrancada veride yok.	data/kronoloji_portekiz_b.js:46
+B35	kaynak-gerekir	Kaydın LoC alıntısı metni destekliyor; aksi veride yok.	data/kronoloji_portekiz_b.js:70
+B36	kaynak-gerekir	EB1911 30 Ocak diyor; 31 için okunmuş kaynak yok (ic_not beyanlı).	data/kronoloji_portekiz_c.js:67
+B37	kaynak-gerekir	La Lys (1918-04-09) veride var ama 1917 öncesi Flandre kaybı olup olmadığı sınanamıyor; d'de La Lys anılmıyor.	data/kronoloji_portekiz_c.js:73
+B38	kaynak-gerekir	Darbe birliklerinin Lizbon'a giriş günü veride yok.	data/kronoloji_portekiz_b.js:102
+B39	kaynak-gerekir	1931 sınırlı oy hakkı veride yok.	data/kronoloji_portekiz_c.js:97
+B40	dogru	Mozambik 25 Haziran 1975'te bağımsız oldu.	data/kronoloji_portekiz_b.js:140
+B41	kaynak-gerekir	Veride 1314 vârisli devir (Teresa d'Entença) ile "Aragon Tacı'na katıldı" iki ayrı anlatım var; 1413 yok.	data/devletler.js:24237
+B42	kaynak-gerekir	ic_not rakamın güçlü kaynakla teyit edilmediğini söylüyor.	data/kronoloji_bosluk1219_d.js:37
+B43	dogru	Kaydın ic_not'una göre Pinya 1312, Sagaing 1315, Ava 1364; 1297'de yoktular.	data/kronoloji_sinir_dogu_500_1281.js:9120
+B43	dogru	b ile aynı anakronizm.	data/kronoloji_sinir_dogu_500_1281.js:9120
+B44	dogru	Maynila 1571'de alındı.	data/devletler.js:6226
+B45	kaynak-gerekir	B3 ile aynı: ara komutanlar veride yok.	data/olaylar_gezginler.js:85
+B46	kaynak-gerekir	Ölüm yılı TDV bentem alıntısında 1552; 1568 veride yok.	data/kronoloji_sinir_asya.js:56
+B47	kaynak-gerekir	25 Aralık veride yok.	data/devletler.js:16200
+B48	kaynak-gerekir	Ad kullanımının başlangıcı veride sınanamadı (künye notu da 1858 diyor).	data/devletler.js:8820
+B49	kaynak-gerekir	ic_not: yalnız yıl; ay-gün teyitsiz.	data/devletler.js:16220
+B50	kaynak-gerekir	14 Ekim veride yok; FRUS alıntısı 15 diyor.	data/kronoloji_cok_1923_1945.js:5902
+B51	kaynak-gerekir	Kaydın LoC alıntısı "52 to 27"; 57-27 için veride dayanak yok.	data/devletler.js:18919
+B52	kaynak-gerekir	İmza/yürürlük ayrımı için okunan kaynak yalnız ay veriyor.	data/devletler.js:22694
+B53	kaynak-gerekir	Sur yapım tarihi veride yok.	data/devletler.js:18909
+B54	kaynak-gerekir	Ái Tử veride yok.	data/kronoloji_sinir_asya.js:59
+B55	dogru	Banten 1813'e dek ayrı sultanlık.	data/kronoloji_sinir_asya.js:67
+B56	kaynak-gerekir	1286 heykel armağanı veride var; 1347 yazıtının adı/yeri kaynak ister.	data/kronoloji_cok_derin_asya_afrika_1024.js:163
+B57	kaynak-gerekir	Kaynaklı madde (CHC 7 s. 230) Eylül 1408 diyor.	data/devletler.js:18932
+B58	yanlis-alarm	1424-01-01 yıl yer tutucusu; kesinlik "yil" alanı eksik, eklenebilir (Yongle ölümü 12.8.1424, m-009410).	data/devletler.js:18937
+B59	kaynak-gerekir	Barton'ın 1.1.1901'den beri başbakan olduğu veride yok.	data/devletler.js:6835
+B60	kaynak-gerekir	DeRoburt'ün görevden ayrılışı ve ölüm günü veride yok.	data/devletler.js:22911
+B61	yanlis-alarm	2001-01-01 yıl yer tutucusu (kurala uygun).	data/devletler.js:22915
+B62	dogru	Kuzey Mariana ABD'ye bağlı Commonwealth oldu; ABD idaresi sona ermedi.	data/devletler.js:16389
+B63	kaynak-gerekir	Oylama dökümü veride yok.	data/devletler.js:16390
+B64	dogru	Kaynak "a son's daughter's son" diyor: torununun oğlu.	data/olaylar_ek8.js:273
