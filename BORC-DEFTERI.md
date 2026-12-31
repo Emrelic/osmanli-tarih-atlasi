@@ -4381,3 +4381,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-182 (01.01.2027, HAVVA, harita gezisi): m-013723 (Abu Dabi): ada karede boyasız, petek ya da ada kırpması olabilir. Nedeni ölçülmedi.
 - [ ] B-GEZI-HAVVA-3112-183 (01.01.2027, HAVVA, harita gezisi): m-027102 (Abu Dabi, 1820): madde 1 Ocak, veri ve m-027099 8 Ocak diyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-184 (01.01.2027, HAVVA, harita gezisi): Soba (Nûbe): yerleşim noktası veride yok. Eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-185 (01.01.2027, HAVVA, harita gezisi): m-023632, m-007830 ve m-007856 (Gucerât'ın Delhi'ye geçişi): 1297 mi 1299 mu; Patan veride 1304'e dek Racput, Wadhwan'ın devri de uyuşmuyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-186 (01.01.2027, HAVVA, harita gezisi): m-008111 (Tirhut): 1324'ten sonra Simraungarh kimin? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-187 (01.01.2027, HAVVA, harita gezisi): m-008664 ve m-008792 (Fârûkîler): bağımsızlık 1370 mi 1382 mi? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-188 (01.01.2027, HAVVA, harita gezisi): m-008274 (Sonargaon'un bağımsızlığı): madde 1338, veride Bengal'e geçiş 1340. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-189 (01.01.2027, HAVVA, harita gezisi): m-008225 (Madurai): 1334 mü 1335 mi? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-190 (01.01.2027, HAVVA, harita gezisi): Ranthambhor: madde Delhi'nin aldığını söylüyor, kalenin 11 Temmuz 1301'den sonra veride sahibi yok (haritada delik). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-191 (01.01.2027, HAVVA, harita gezisi): m-953004 (Dhâr, 1392): Delhi valiliği mi, Mâlvâ mı? Dış kaynak denenmedi.
