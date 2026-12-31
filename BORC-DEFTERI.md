@@ -4347,3 +4347,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-148 (01.01.2027, HAVVA, harita gezisi): m-024398 ve m-032554 (Arta'nın alınışı): kaynak alıntısı "Ekim 1416", madde 1416-01-01; iki madde aynı olay olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-149 (01.01.2027, HAVVA, harita gezisi): m-009856, m-024638 ve m-009849 (Osmanlı-Venedik savaşının başlaması, 1463): biri 28 Temmuz, ikisi 1 Ocak. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-150 (01.01.2027, HAVVA, harita gezisi): Mora (Tripoliçe), data/yerlesimler.js:478: 1281-1349 Bizans kaydı, Ahaya Prinkepsliği'nin iç bölgesini Bizans gösteriyor olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-151 (01.01.2027, HAVVA, harita gezisi): m-024596 (Limni): 1453-1456 Gattilusio idaresi haritada yok, yalnız Osmanlı'ya bağlı görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-152 (01.01.2027, HAVVA, harita gezisi): m-024409: İzmir kuşatmasındaki haraç anlaşmasının yılı 1418 olmayabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-153 (01.01.2027, HAVVA, harita gezisi): m-024037: metin 7/9 Mayıs diyor, madde günü 1364-01-01. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-154 (01.01.2027, HAVVA, harita gezisi): m-024586, m-009731 ve m-009727 (Galata'nın teslimi, 1453): 29 Mayıs mı, haziran başı mı; maddeler arasında 3 gün fark var. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-155 (01.01.2027, HAVVA, harita gezisi): m-012474 ve m-025695 (Resmo, 1646): biri 13 Kasım, ötekinin kaynak alıntısı 15 Kasım diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-156 (01.01.2027, HAVVA, harita gezisi): Galata/Pera: Ceneviz kolonisinin yerleşim noktası veride yok, toprağı haritada görünmüyor. Eklenmedi.
