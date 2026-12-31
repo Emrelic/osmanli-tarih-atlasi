@@ -242,11 +242,6 @@ window.KRONOLOJI_GURCISTAN = [
   kaynak:"osmanlilar (TDV, zaten doğrulanmış — bkz. data/olaylar_ek5.js)" },
 
 // === D) NADİR ŞAH DÖNEMİ VE KARTLİ-KAHETİ BİRLEŞMESİ (1744-1801) =============
-{ kimlik:"m-013589","toprak":false,  t:"1744-01-01", b:"Teimuraz II Kaheti, oğlu Erekle (II. Herakli) Kartli kralı oldu", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
-  etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"],
-  yer_id:"Zagem (Kaheti)",
-  d:"Nadir Şah'ın onayıyla Teimuraz II Kaheti tahtına, oğlu Erekle (II. Herakli) ise Kartli tahtına oturdu; baba-oğul bu ortak hâkimiyet, on sekiz yıl sonraki Kartli-Kaheti birleşmesinin siyasi temelini attı.",
-  kaynak:"TDV İslâm Ansiklopedisi, 'Gürcistan' maddesi, https://islamansiklopedisi.org.tr/gurcistan — 1735-1744 isyanlarından sonra Nâdir Şah II. Teymuraz'ı Kartli'nin, oğlu Irakli'yi Kahet'in çarı tanıdı" },
 
 
 { kimlik:"m-014025","toprak":true,  t:"1783-08-04", b:"Georgievsk Antlaşması — Kartli-Kaheti Rusya himayesine girdi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",

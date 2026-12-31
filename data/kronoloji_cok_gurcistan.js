@@ -60,7 +60,7 @@ window.KRONOLOJI_COK_GURCISTAN = [
   yer_id:"Kutaisi", gun:"1508 (TDV gün vermez)",
   d:"Trabzon sancakbeyi olan şehzade Selim, Batı Gürcistan'daki Güryel beyliğini ve İmereti (Osmanlı kaynaklarında Açıkbaş) krallığını Osmanlı'ya itaat ettirip haraca bağladı. Böylece Osmanlı nüfuzu Karadeniz kıyısını aşıp Batı Gürcistan içlerine ulaştı.",
   ic_not_d:"Haritada Kutaisi'nin tâbilik (v:) penceresi 1555-05-29'da başlıyor; 1508 haraç bağı haritaya yansımıyor — öneri: denetim/KRONO-KAFKAS-0929-YERLESIM-ONERI.md.",
-  kaynak:"TDV gurcistan 3. bölüm ('Yavuz Sultan Selim Trabzon valisi iken 1508'de Güryel ve İmeret (Açıkbaş) Krallığı'nı Osmanlılar'a itaat ettirip haraca bağlamıştı') + TDV acara" },
+  kaynak:"TDV gurcistan 3. bölüm ('Yavuz Sultan Selim Trabzon valisi iken 1508'de Güryel ve İmeret (Açıkbaş) Krallığı'nı Osmanlılar'a itaat ettirip haraca bağlamıştı') + TDV acara", taraflar:["imereti","guria-prensligi"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-024915 1508-01-01 «Trabzon valisi Yavuz Selim Güryel ve İmereti'yi Osmanlılara itaat ettirip haraca bağladı.» (devletler.js)" },
 
 {"kimlik":"m-010721","toprak":true,"t":"1521-01-01","devlet":"kartli-kralligi","devletler":["kartli-kralligi","gurcistan","safevi"],"b":"Şah İsmail Tiflis'i ele geçirdi","tur":"savas","onem":3,"dunya":1,"kapsam":"dis","etiket":["askeri","savas","konu-askeri"],"yer_id":"Tiflis","gun":"1521 (TDV gün vermez)","d":"Gürcistan’a sefer düzenleyen Safevî hükümdarı Şah İsmail aynı yıl Tiflis’i aldı, burada bir cami yaptırdı ve şehri güçlendirdi. Şehir, şahın ölümüne kadar Safevî askerinin elinde kaldı.","kaynak":"TDV tiflis ('1521'de Gürcistan'a karşı sefer düzenleyen Şah İsmâil aynı yıl Tiflis'i ele geçirdi') · Safevî askerinin çıkarılışı: TDV tiflis (depodaki önbellek)","kesinlik":"yil"},
   {"kimlik":"m-972001","toprak":true,"taraflar":["kartli-kralligi","safevi"],"t":"1524-05-23","kesinlik":"yil","yer_id":"Tiflis","b":"Gürcüler Safevî askerini Tiflis’ten çıkardı","tur":"savas","onem":2,"dunya":1,"kapsam":"dis","etiket":["askeri","toprak-kazanc","konu-askeri"],"d":"Şah İsmail’in 1521’de aldığı Tiflis’te Safevî askeri bulunuyordu. Şahın ölümünden sonra Gürcüler bu askeri şehirden çıkardı.","gun":"1524 (Şah İsmail’in ölümünden sonra; günü bilinmiyor)","ic_not_gun":"BEYANLI YAKLAŞIKLIK: TDV yalnız «ölümünden sonra» der; 23 Mayıs 1524 şahın ölüm günüdür ve en erken sınırdır","kaynak":"TDV «Tiflis» (depodaki önbellek): «Ölümünden sonra Gürcüler Safevî askerlerini şehirden çıkardılar»"},
@@ -74,11 +74,11 @@ window.KRONOLOJI_COK_GURCISTAN = [
   kaynak:"Z. Shashikadze, Herald of Oriental Studies 6/2 (2023), s. 36 ve s. 48 dipnot 24 · TDV acara (karşı tanık)" },
 
 { kimlik:"m-010976","toprak":false,  t:"1536-01-01", devlet:"imereti", devletler:["imereti","samtshe-atabegligi","safevi"],
-  b:"İmereti Kralı II. Bagrat Safevî ittifakıyla Samçhe atabekliğini çiğnedi", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+  b:"İmereti Kralı III. Bagrat Safevî ittifakıyla Samçhe atabekliğini çiğnedi", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"],
   yer_id:"Ahıska", gun:"1536 (TDV gün vermez)",
-  d:"Açıkbaş (İmereti) Kralı II. Bagrat, Şah Tahmasb ile ittifak yapıp Çıldır yöresini de kapsayan Samçhe atabeklik topraklarını zaptetti ve atabeği öldürdü. Atabeğin oğlu II. Keyhusrev Osmanlı'dan yardım istedi; aynı yıl Erzurum Beylerbeyi Oltu ve Penek kalelerini alarak bölgeye ilk kez yerleşti. Gürcü beylikleri arasındaki bu kavga, Osmanlı-Safevî rekabetini doğrudan Güney Gürcistan'a taşıdı.",
-  kaynak:"TDV cildir-eyaleti ('1536'da Açıkbaş (İmereti) Meliki II. Bagrat'ın I. Şah Tahmasb ile ittifak yaparak … Atabeglik arazisini zaptetmesi ve Atabeglik melikini öldürmesi üzerine melikin oğlu II. Keyhusrev Osmanlılar'dan yardım istedi')" },
+  d:"Açıkbaş (İmereti) Kralı III. Bagrat, Şah Tahmasb ile ittifak yapıp Çıldır yöresini de kapsayan Samçhe atabeklik topraklarını zaptetti ve atabeği öldürdü. Atabeğin oğlu II. Keyhusrev Osmanlı'dan yardım istedi; aynı yıl Erzurum Beylerbeyi Oltu ve Penek kalelerini alarak bölgeye ilk kez yerleşti. Gürcü beylikleri arasındaki bu kavga, Osmanlı-Safevî rekabetini doğrudan Güney Gürcistan'a taşıdı.",
+  kaynak:"TDV cildir-eyaleti ('1536'da Açıkbaş (İmereti) Meliki II. Bagrat'ın I. Şah Tahmasb ile ittifak yaparak … Atabeglik arazisini zaptetmesi ve Atabeglik melikini öldürmesi üzerine melikin oğlu II. Keyhusrev Osmanlılar'dan yardım istedi')", ic_not_ad:"GEZI-KAFKAS-3112: TDV «Çıldır Eyaleti» bu kralı II. Bagrat diye numaralar; Z. Shashikadze (Herald of Oriental Studies 6/2, 2023, s.36) III. Bagrat der. Aynı kişidir; bütün maddelerde III yazıldı" },
 
 { kimlik:"m-011062","toprak":false,  t:"1541-01-01", devlet:"kartli-kralligi", devletler:["kartli-kralligi","gurcistan","safevi"],
   b:"Şah Tahmasb'ın Kartli seferleri başladı (1541-1554)", tur:"savas", onem:4, dunya:2, kapsam:"dis",
@@ -134,14 +134,6 @@ window.KRONOLOJI_COK_GURCISTAN = [
   kaynak:"TDV revan ('Gürcü ordusu Mîr Mehdî Han'ı 1751'de yenince Revan hanları Gürcüler'e bağımlı hale geldi … Irakli 1756 ve 1769'da hanlığa saldırdı, buradaki hanları kendine bağladı')" },
 
 // === 19. YÜZYIL — RUS İDARESİ ==============================================
-{ kimlik:"m-014434","toprak":true,  t:"1803-01-01", devlet:"rusya", devletler:["rusya","megrelya-prensligi"],
-  b:"Megrelya (Dadyan beyliği) Rusya ile birleşti", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
-  etiket:["siyaset","toprak-kazanc","konu-siyasi"],
-  yer_id:"", odak_yer:"Kutaisi", ic_not_odak:"Megrelya için atlas yerleşimi yok; kamera Kutaisi'ye bakar — olay yeri iddiası DEĞİL",
-  gun:"1803 (TDV gün vermez)",
-  d:"Kartli-Kaheti'nin 1801 ilhakından iki yıl sonra Batı Gürcistan'daki Megrelya beyliği Rusya ile birleşti. Bunu 1804'te İmereti ve Guria, 1810'da Abhazya, 1856'da Svaneti izledi; Gürcü beylikleri tek tek Rus egemenliğine girdi.",
-  ic_not_d:"Megrelya künyesi bugün YOK ⇒ ilhak eden rusya + önerilen id megrelya-prensligi. İmereti-Guria (1804) data/kronoloji_gurcistan.js'te ayrı madde.",
-  kaynak:"TDV gurcistan 3. bölüm ('Birkaç yıl içinde Megreliya (1803), İmeretiya ve Guriya (1804), Abhaz Knezliği (1810), Svanetiya (1856) Rusya ile birleşti')" },
 
 { kimlik:"m-014612","toprak":true,  t:"1810-02-17", devlet:"rusya", devletler:["rusya","abhazya-prensligi"],
   b:"Rusya Abhazya'nın kendisine bağlandığını ilan etti", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
@@ -149,7 +141,7 @@ window.KRONOLOJI_COK_GURCISTAN = [
   yer_id:"Sohum", gun:"17 Şubat 1810 (TDV sohum, Beygua'dan) — takvim belirtilmemiş; Rus kaynaklı gün, muhtemelen Jülyen",
   d:"1806-1812 Osmanlı-Rus savaşı sürerken Rusya, Hıristiyanlığı seçip çara tâbiiyet dileyen Abhaz beyi Sefer Bey'in (Georgi Şirvaşidze) başvurusuna dayanarak Abhazya'nın Rusya'ya bağlandığını ilan etti. Osmanlı garnizonunun tuttuğu Sohum Kalesi beş ay sonra (11 Temmuz 1810) düşecekti.",
   ic_not_d:"Sohum'un düşüşü (1810-07-11) data/olaylar_ek6.js'te ayrı madde. Abhazya künyesi bugün YOK ⇒ rusya + önerilen id abhazya-prensligi.",
-  kaynak:"TDV sohum ('Ruslar 17 Şubat 1810'da Abhazya'nın Rusya'ya bağlandığını ilân etti (Beygua)'; Sefer Bey'in 1808-1809 mektupları)" },
+  kaynak:"TDV sohum ('Ruslar 17 Şubat 1810'da Abhazya'nın Rusya'ya bağlandığını ilân etti (Beygua)'; Sefer Bey'in 1808-1809 mektupları)", taraflar:["rusya","abhazya-prensligi"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-026908 1810-02-17 «Rusya Abhazya'nın Rusya'ya katıldığını ilan etti (Rus himayesi).» (devletler.js)" },
 
 { kimlik:"m-015301","toprak":true,  t:"1840-01-01", devlet:"rusya", devletler:["rusya"],
   b:"Gürcistan-İmeretiya guberniyası kuruldu", tur:"idari", onem:3, dunya:1, kapsam:"ic",
@@ -165,13 +157,6 @@ window.KRONOLOJI_COK_GURCISTAN = [
   d:"Gürcistan-İmeretiya guberniyası Tiflis (doğu) ve Kutais (batı) guberniyaları olarak ikiye bölündü. Bu ayrım, eski Kartli-Kaheti ile İmereti'nin tarihî sınırını Rus idari haritasında yeniden üretti.",
   kaynak:"TDV gurcistan 3. bölüm ('1846'da ise Tiflis ve Kutais olmak üzere iki guberniyaya bölündü')" },
 
-{ kimlik:"m-015569","toprak":true,  t:"1854-05-01", devlet:"rusya", devletler:["rusya","abhazya-prensligi"],
-  b:"Kırım Savaşı — Osmanlı birlikleri Sohum'a girdi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","savas","konu-askeri"],
-  yer_id:"Sohum", gun:"Mayıs 1854 (TDV sohum gün vermez)",
-  d:"Kırım Savaşı başlayınca Ruslar Sohum Kalesi'ni 1854 başında boşaltıp askerî malzemeyi Kutais'e taşıdı. Osmanlı Mayıs 1854'te Sohum'a asker çıkardı ve Kafkasya'yı iyi tanıyan Çerkez asıllı Sefer Bey'i Şeyh Şâmil'in elçisiyle birlikte bölgeye gönderdi; ancak birlikler yetersizdi ve Sohum'u kalıcı bir üsse dönüştürme çabası geçici kaldı.",
-  ic_not_d:"Harita Sohum'u 1810-07-11'den 1923'e kesintisiz rusya boyuyor; 1854-1856 Osmanlı varlığı yok — öneri dosyasında.",
-  kaynak:"TDV sohum ('Ruslar, Sohum Kalesi'ni 1854 yılı başlarında terketti … Osmanlı birlikleri Mayıs 1854'te Sohum'a girdi. Ancak birliklerin sayısı yetersizdi')" },
 
 { kimlik:"m-015600","toprak":true,  t:"1856-01-01", devlet:"rusya", devletler:["rusya"],
   b:"Svaneti Rusya ile birleşti", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
@@ -182,19 +167,13 @@ window.KRONOLOJI_COK_GURCISTAN = [
   ic_not_d:"Svaneti künyesi ve atlas yerleşimi YOK ⇒ rusya künyesi, yer_id boş.",
   kaynak:"TDV gurcistan 3. bölüm ('Svanetiya (1856) Rusya ile birleşti … Kırım Harbi'nden sonra Megreliya, Svanetiya ve Abhaz knezlikleri feshedildi')" },
 
-{ kimlik:"m-015616","toprak":true,  t:"1856-07-10", devlet:"rusya", devletler:["rusya","abhazya-prensligi"],
-  b:"Ruslar Sohum'u yeniden işgal etti", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Sohum", gun:"10 Temmuz 1856 (TDV sohum)",
-  d:"Kırım Savaşı'nın bitmesinin ardından Rus kuvvetleri 10 Temmuz 1856'da Sohum'a yeniden girdi. Şehir sekiz yıl sonra, Abhaz knezliğinin feshiyle doğrudan Rus idaresine bağlanacaktı.",
-  kaynak:"TDV sohum ('10 Temmuz 1856'da Ruslar, Sohum'u tekrar işgal etti ve şehir 1864'te doğrudan Rusya'ya bağlandı')" },
 
 { kimlik:"m-015794","toprak":true,  t:"1864-01-01", devlet:"rusya", devletler:["rusya","abhazya-prensligi"],
   b:"Abhaz knezliği feshedildi — Sohum doğrudan Rus idaresine bağlandı", tur:"idari", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","konu-idari"],
   yer_id:"Sohum", gun:"1864 (TDV sohum gün vermez)",
   d:"Kırım Savaşı'ndan sonra Rusya Batı Gürcistan'daki yarı özerk knezlikleri kaldırdı; Abhazya'nın merkezi Sohum 1864'te doğrudan Rus idaresine bağlandı. Aynı yıl Kuzey Kafkasya'daki savaşın bitişi ve ardından gelen göçler bölgenin nüfus yapısını köklü biçimde değiştirecekti.",
-  kaynak:"TDV sohum ('şehir 1864'te doğrudan Rusya'ya bağlandı') + TDV gurcistan 3. bölüm ('Kırım Harbi'nden sonra Megreliya, Svanetiya ve Abhaz knezlikleri feshedildi')" },
+  kaynak:"TDV sohum ('şehir 1864'te doğrudan Rusya'ya bağlandı') + TDV gurcistan 3. bölüm ('Kırım Harbi'nden sonra Megreliya, Svanetiya ve Abhaz knezlikleri feshedildi')", taraflar:["rusya","abhazya-prensligi"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-027808 1864-01-01 «Abhazya prensliği ilga edilip doğrudan Rusya'ya bağlandı.» (devletler.js)" },
 
 { kimlik:"m-015795","toprak":false,  t:"1864-01-01", devlet:"rusya", devletler:["rusya"],
   b:"Kartli ve Kaheti'de toprak köleliği (servaj) kaldırıldı", tur:"reform", onem:4, dunya:1, kapsam:"ic",
