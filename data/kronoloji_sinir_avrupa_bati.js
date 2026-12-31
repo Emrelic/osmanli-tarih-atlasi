@@ -715,7 +715,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Macar birlikleri Subotica'ya girdi — Bačka işgali", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Subotica (Szabadka)",
   etiket:["konu-siyasi","macaristan-naiplik","yugoslavya"],
   d:"Yugoslavya'nın işgalinde Macar ordusu 11 Nisan 1941'de Subotica'ya girdi; Bačka 1944'e dek Macar işgalinde kaldı. Şehir 10 Ekim 1944'te Kızıl Ordu ve partizanlarca alındı.",
-  kaynak:"Encyclopaedia Judaica «Subotica» (encyclopedia.com) · Hrvatska enciklopedija «Subotica» · Sırbistan Savunma Bakanlığı (mod.gov.rs/eng/3280)", yer:"Čakovec (Csáktornya)" },
+  kaynak:"Encyclopaedia Judaica «Subotica» (encyclopedia.com) · Hrvatska enciklopedija «Subotica» · Sırbistan Savunma Bakanlığı (mod.gov.rs/eng/3280)", yer:"Subotica" },
 
 { kimlik:"m-018382","toprak":true,  t:"1944-10-10", devlet:"macaristan-naiplik", devletler:["macaristan-naiplik","yugoslavya"], sinir_id:"",
   b:"Subotica Kızıl Ordu ve partizanlarca alındı — Macar işgalinin sonu", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Subotica (Szabadka)",

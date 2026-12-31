@@ -2985,3 +2985,15 @@ Treccani «Bonn»: 1792'den beri · Köln Başpiskoposluğu, «Aufbruch in die N
 
 ## Ç-KARTUZY-1380 — Kartuzy manastırının kuruluşu (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
 K. Nierzwicki (UMK, okundu): keşişler 1380'de geldi, genel meclis iki yıl sonra onayladı · 1381: başka anlatılar (okunmadı). KARAR: 1380, yıl hassasiyeti. DURUM: AÇIK.
+
+## Ç-MUNIH-1919 — Münih Konsey Cumhuriyeti ne zaman sona erdi (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
+DHM/HdG LeMO, Chronik 1919 (okundu): 2 Mayıs 1919'da kentin işgaliyle sona erdi · bpb, «100 Jahre Münchner Räterepublik» ve atlas künyesi: 3 Mayıs (bpb yalnız arama özetinde görüldü, okunmadı). KARAR: 2 Mayıs (m-959150 ve Münih isg); künye ve m-029115 3 Mayıs'ta kaldı. DURUM: AÇIK.
+
+## Ç-BUDAPESTE-1945 — Budapeşte ne zaman teslim oldu (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
+DHM/HdG LeMO, Chronik 1945 (okundu): 10 Şubat · USHMM, 1945 Key Dates: 13 Şubat · M. Somlyai - E. Karsai, A felszabadulás krónikája (1970, okundu): Buda 13 Şubat'ta kurtuldu. KARAR: 13 Şubat (iki bağımsız kaynak); m-018417 ile Aquincum-Óbuda-Pest isg aynı günde, Peşte yakası 18 Ocak. DURUM: KAPALI.
+
+## Ç-MACAR-SINIRI-1944 — Kızıl Ordu Macaristan'a ne zaman girdi (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
+LeMO, Chronik 1944: 6 Ekim · Somlyai - Karsai (1970): 23 Eylül, Battonya · Macar askerî tarih levhası (iivh-katonahoseink.militaria.hu, okundu): 24 Eylül, Csanádpalota. KARAR: sınır Eylül sonunda geçildi (m-018395 doğru), 6 Ekim büyük saldırının günü (m-959152 düzeltildi). DURUM: KAPALI.
+
+## Ç-MACAR-KENTLERI-1944 — Peçuy, Mohaç, Košice ve Uyvar hangi gün alındı (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
+Peçuy: 28 Kasım (Somlyai - Karsai) / 29 Kasım (Magyarország a XX. században) · Mohaç: 28 / 27 Kasım (aynı kaynaklar) · Košice: 19 Ocak (Nesvadba 1970; Magyarország a XX. században) / 20 Ocak (Rýzner 1955) · Uyvar: 29 Mart (Nesvadba) / 30 Mart (Rýzner). KARAR: 28 Kasım, 28 Kasım, 19 Ocak, 29 Mart. DURUM: Košice KAPALI (iki kaynak), ötekiler AÇIK.

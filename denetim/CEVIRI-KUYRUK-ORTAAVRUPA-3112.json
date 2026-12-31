@@ -29,6 +29,15 @@
    "d": "Chur prens-piskoposluğu Kutsal Roma İmparatorluğu'nun bir parçasıydı. Tanrı Evi Ligi 1367'de kuruldu; 1471'de liglerin ittifakıyla Üç Lig yapısı belirdi. 1471 geleneksel kuruluş yılıdır: 1881'de Chur'da dikilen anıt da bu yılı verir."
   },
   {
+   "kimlik": "m-010061",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1479-07-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1478 sonbaharında belirlenen ve 21 Temmuz 1479'da Olmütz'de iki kralın onayladığı antlaşmalarla Bohemya tacına bağlı Moravya, Silezya ve iki Lusatya (Zittau ve Lübben dahil), Macar kralı Matthias Corvinus'ta kaldı; II. Wladislaw bunları Matthias'ın ölümünden sonra 400.000 duka karşılığında geri alabilecekti. Aynı sırada Polonya ile kalıcı barış yapıldı."
+  },
+  {
    "kimlik": "m-010290",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1498-01-01",
@@ -108,6 +117,15 @@
     "d"
    ],
    "d": "İmparator III. Ferdinand 1 Haziran 1646'da Linz'de verdiği diplomayla Bremen'e özgür imparatorluk şehri imtiyazlarını tanıdı; İsveç buna karşı çıktı ve 1666'da şehre silahla boyun eğdirmeye çalışıp başarısız oldu. Hannover seçmeni başpiskoposluğu alınca (1720) Bremen'i özgür şehir olarak tanıdı."
+  },
+  {
+   "kimlik": "m-012510",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1648-10-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Otuzyıl savaşlarını (1618-1648) bitiren antlaşmalar Münster ve Osnabrück'te aynı gün imzalandı (24 Ekim 1648). Kutsal Roma İmparatorluğu'nun üç yüz kadar prensliği kendi dış siyasetini yürütme hakkı kazandı; imparatorluk bir devlet olmaktan çıkıp bir çatıya dönüştü. İsveç Batı Pomeranya'yı ve Stettin'i aldı, Brandenburg Doğu Pomeranya ile Magdeburg başpiskoposluğunun beklentisini kazandı — Hohenzollern'in 1701'de krallığa yürüyecek toprak birikimi burada başlar. Hollanda ve İsviçre'nin bağımsızlığı resmen tanındı. Osmanlı açısından önemi dolaylı ama büyüktür: Habsburglar batı cephesinden çekilince Orta Avrupa'da yeniden doğuya dönebilecek bir güç doğdu. Halberstadt, Minden ve Köslin Brandenburg'a, Wismar İsveç'e geçti; Heidelberg ile Mannheim Pfalz elektörüne döndü, Marburg Hessen-Kassel'de kaldı."
   },
   {
    "kimlik": "m-012915",
@@ -274,6 +292,15 @@
    "eski_t": "1915-01-01"
   },
   {
+   "kimlik": "m-017071",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1915-07-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güney Afrika Birliği kuvvetleri 9 Temmuz 1915'te Alman Güneybatı Afrikası'nın (Caprivi Şeridi dahil) tesliminı aldı. Bechuanaland, Angola ve Kuzey Rodezya ile sınırlar (1890/1886 Anglo-Alman ve Alman-Portekiz antlaşmaları) DEĞİŞMEDİ — yalnız egemen taraf Almanya'dan Güney Afrika Birliği'nin askerî işgaline geçti; nihai mandate statüsü ancak 1920'de geldi. Khorab barışıyla Alman Güneybatı Afrikası’nın şehirleri (Vindhuk, Rehoboth, Keetmanshoop, Lüderitz, Tsumeb vd.) Güney Afrika/İngiliz yönetimine geçti. Teslim, Tsumeb ve Grutfontein'den güneydeki Bethanie, Koes, Aroab ve Grunau'ya; Outjo, Gobabis, Epukiro, Mariental, Maltahohe, Aranos ve Aminuis'ten kuzeydeki Rundu, Nyangana, Opuwo, Sesfontein ve Tsumkwe'ye dek bütün ülkeyi kapsıyordu."
+  },
+  {
    "kimlik": "m-017211",
    "dosya": "data/kronoloji_cok_1dunya_A.js",
    "t": "1917-04-17",
@@ -337,6 +364,42 @@
     "d"
    ],
    "d": "20 Mart 1921 plebisitinin ardından Milletler Cemiyeti Konseyi'nin önerisini Büyükelçiler Konferansı Ekim 1921'de kabul etti. 15 Mayıs 1922'de imzalanan Cenevre Sözleşmesi 3 Haziran 1922'de yürürlüğe girdi ve Yukarı Silezya Almanya ile Polonya arasında bölündü."
+  },
+  {
+   "kimlik": "m-018471",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-06-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "ABD, Ingiltere, SSCB ve Fransa temsilcileri 5 Haziran 1945'te Berlin Bildirgesi ile Alman hukumetinin yerine gecerek Almanya'da en yuksek otoriteyi ustlendi; ulke dort isgal bolgesi ve Berlin'in dort sektore bolunmesi kararlastirildi. Bu bildirgeyle 31 Aralık 1937 sınırları içindeki bütün Almanya (Hamburg, Münih, Dresden gibi Batı ve Doğu Alman şehirleri dahil) Müttefik işgal yönetimine geçti. Kapsam içindeki yerler arasında batıda Bielefeld, Braunschweig, Darmstadt, Hamm, Ingolstadt, Landshut, Marburg, Minden, Straubing, Wiesbaden ve Xanten; doğuda Görlitz, Halberstadt, Salzwedel, Stendal, Wartburg, Weimar, Wismar ve Köslin (Koszalin) vardı."
+  },
+  {
+   "kimlik": "m-018474",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1945-07-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Dört güç Londra'da Avusturya'daki denetim mekanizması antlaşmasını imzaladı: Müttefik Konseyi, Yürütme Komitesi ve Viyana'yı yönetecek dörtlü Komendatura kuruldu. Her askerî komiser kendi işgal bölgesinde en yüksek yetkiyi aldı; bölge sınırları Temmuz başında kesinleşti. Tuna'nın güneyindeki Yukarı Avusturya, bu arada Ried im Innkreis, Amerikan bölgesinde kaldı."
+  },
+  {
+   "kimlik": "m-018576",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-05-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Parlamenter Konsey, Temel Yasa'yı (Grundgesetz) 23 Mayıs 1949'da Bonn'da ilan etti ve ABD, Britanya, Fransa işgal bölgeleri üzerinde Federal Almanya Cumhuriyeti doğdu; Occupation Statute ile yetkiler kademeli devredildi. Sovyet bölgesindeki Dresden, Leipzig, Magdeburg, Rostock gibi yerler (7 Ekim 1949'da DDR) bu devre dahil değildir. Temel Yasa'nın ilanıyla Hamburg, Bremen, Kiel, Hannover, Düsseldorf, Mainz, Nürnberg, Stuttgart ve öteki Batı işgal bölgesi şehirleri Federal Almanya Cumhuriyeti'ne geçti. Bielefeld, Braunschweig, Darmstadt, Hamm, Ingolstadt, Kaiserslautern, Landshut, Marburg, Minden, Speyer, Straubing, Wiesbaden ve Xanten de bunların arasındaydı."
+  },
+  {
+   "kimlik": "m-018584",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-10-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sovyet işgal bölgesinde Halk Konseyi 7 Ekim 1949'da anayasayı yürürlüğe koyup GDR'yi ilan etti. Yerler: Schwerin, Cottbus, Karl-Marx-Stadt (Chemnitz), Frankfurt (Oder). Bu olayda ilgili yerleşimler: Cottbus, Frankfurt (Oder), Karl-Marx-Stadt (Chemnitz), Schwerin. Bu kuruluşla Sovyet işgal bölgesi (Dresden, Leipzig, Magdeburg, Erfurt, Rostock, Stralsund, Meissen ve Doğu Berlin) Alman Demokratik Cumhuriyeti oldu. Görlitz, Halberstadt, Salzwedel, Stendal, Wartburg, Weimar ve Wismar da yeni devletteydi."
   },
   {
    "kimlik": "m-023939",
@@ -653,6 +716,24 @@
     "t"
    ],
    "eski_t": "1551-01-01"
+  },
+  {
+   "kimlik": "m-200196",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1918-11-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya'nın mütarekesinden sonra Konstantin Päts başkanlığındaki Geçici Hükûmet ülkede idareyi eline aldı; Alman temsilcisi 19 Kasım 1918'de Riga'da imzalanan anlaşmayla yetkiyi resmen devretti. Şubat 1918'den beri süren Alman işgali sona erdi. Saaremaa ve Kärdla'nın bulunduğu adalar da Estonya yönetimine geçti."
+  },
+  {
+   "kimlik": "m-232301",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1919-06-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "28 Haziran 1919'da imzalanan Versay Antlaşması'nın 119. maddesiyle Almanya denizaşırı bütün hak ve unvanlarından Başlıca Müttefik ve Ortak Devletler lehine, 156. maddesiyle Kiaochow ve Shantung ayrıcalıklarından Japonya lehine feragat etti. Ekim–Kasım 1914'te Japonya'nın askerî işgal ettiği Mikronezya adaları (Saipan, Pohnpei, Jaluit, Palau) ve Qingdao bu tarihe kadar Alman egemenliğinde (Japon askerî işgali isg:) sayılır; sonrası Japon idaresi. 119. maddenin kapsadığı yerler: House of Taga (Tinian, Marianalar), Aitape (Eitape), Apia, Finschhafen, Herbertshöhe — Rabaul, Kavieng (Käwieng), Kieta, Lorengau (Manus), Madang, Nauru (Yaren), Vanimo."
   },
   {
    "kimlik": "m-613014",
@@ -1180,7 +1261,7 @@
     "b",
     "d"
    ],
-   "b": "Saaremaa ve Hiiumaa bağımsız Estonya'nın sayıldı, Alman işgali sürdü",
+   "b": "Saaremaa ve Hiiumaa Estonya'ya ait sayıldı, Alman işgali sürdü",
    "d": "Tallinn'de ilan edilen cumhuriyet adaları da kapsıyordu. Adalar Ekim 1917'den beri Alman denetimindeydi ve yetki ancak Kasım 1918'de Estonya'ya geçti.",
    "yeni": true
   },
@@ -1343,14 +1424,14 @@
   {
    "kimlik": "m-959150",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
-   "t": "1919-05-03",
+   "t": "1919-05-02",
    "alanlar": [
     "t",
     "b",
     "d"
    ],
    "b": "Hükûmet birlikleri Münih'i geri aldı",
-   "d": "Freikorps ve Reichswehr kuvvetleri kente girdi ve Konsey Cumhuriyeti dağıldı.",
+   "d": "Hükûmete bağlı birlikler kanlı sokak çatışmalarından sonra kenti ele geçirdi ve Konsey Cumhuriyeti sona erdi.",
    "yeni": true
   },
   {
@@ -1375,8 +1456,8 @@
     "b",
     "d"
    ],
-   "b": "Kızıl Ordu Macaristan'a girdi",
-   "d": "Mart ayından beri Alman işgalindeki ülke cephe oldu. Budapeşte'deki Alman birlikleri ancak Şubat 1945'te teslim oldu.",
+   "b": "Kızıl Ordu Macar ovasında büyük saldırıya geçti, Gyula düştü",
+   "d": "İlk Sovyet birlikleri sınırı eylülün son haftasında Battonya ve Csanádpalota'da geçmişti. 6 Ekim saldırısı ise iki günde Tisza'ya ulaştı ve Debrecen çevresindeki tank savaşını başlattı.",
    "yeni": true
   },
   {
@@ -1416,6 +1497,253 @@
    ],
    "b": "Bavyera, Fransız ve Sakson birlikleri Prag'ı aldı",
    "d": "Kent 25 Kasım gecesi hücumla düştü ve Bohemya tacının yolu Bavyera elektörüne açıldı. Fransız garnizonu ertesi yılın sonunda kenti boşalttı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959156",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-10-11",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Szeged ve Kolozsvár'ı aldı",
+   "d": "Alman ve Macar orduları kuşatılmamak için Kuzey Erdel'i boşaltıyordu. Ertesi gün Varad da düştü; Zilah aynı çekilmenin içinde elden çıktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959157",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-10-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Debrecen'i aldı",
+   "d": "Kent, Tisza'nın doğusunda günlerce süren tank savaşının hedefiydi. Aynı haftalarda Szatmár, Kalocsa ve Tuna ile Tisza arasındaki öteki kentler de düştü. Aralıkta geçici ulusal meclis Debrecen'de toplandı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959158",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-10-26",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Karpat Rutenyası'nın kentlerini aldı",
+   "d": "Karpat geçitlerini aşan 4. Ukrayna Cephesi 24 Ekim'de Hust'a, 26 Ekim'de Munkács'a, ertesi gün Ungvár'a girdi. Bölge 1945 yazında Sovyetler Birliği'ne bırakıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959159",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-11-04",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Szolnok'u aldı",
+   "d": "Tisza geçişinin alınması kuzeydoğu Macaristan'ın yolunu açtı. Ay sonuna dek Tokaj (23 Kasım), Hatvan (25 Kasım) ve Eğri (30 Kasım) de düştü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959160",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-11-28",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Tuna'yı güneyde aşıp Peçuy ve Mohaç'ı aldı",
+   "d": "Peçuy'u savunmaya gönderilen Alman tümeninin ağır silahları, bir demiryolu görevlisinin geciktirmesi yüzünden yetişemedi. Cephe hızla ilerledi: Zigetvar 5, Barcs 7 Aralık'ta alındı, Şimontorna da aynı günlerde el değiştirdi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959161",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-12-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Budapeşte'nin kuzeyinde Tuna'ya ulaştı",
+   "d": "5 Aralık'ta başlayan saldırı başkenti kuzeyden sarmayı amaçlıyordu. Vaç, Nógrád ve Balassagyarmat aynı bildiride duyuruldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959162",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-12-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu İstolni Belgrad'ı aldı, Budapeşte çemberi kapanıyor",
+   "d": "Birlikler üç gün sonra Estergon'da Tuna'ya vardı ve başkent kuşatıldı. Kuşatmayı yarmak isteyen Almanlar 6 Ocak'ta Estergon'u, 22 Ocak'ta İstolni Belgrad'ı geri aldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959163",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-12-20",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Macar yönetimindeki güney Slovakya'ya girdi",
+   "d": "Šahy 14, Léva 20, Rimavská Sobota 21, Fülek 30 Aralık'ta alındı. Kentler 1938'den beri Macaristan'daydı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959164",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1945-01-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Košice'yi aldı",
+   "d": "Aynı gün Prešov da alındı. Sovyet saldırısı dört gün içinde Rožňava'ya, ay sonunda Yukarı Hron vadisine ulaştı. Çekoslovak hükûmeti nisanda programını bu kentte ilan etti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959165",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1945-03-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Almanlar İstolni Belgrad'ı son kez bıraktı",
+   "d": "Viyana yönündeki Sovyet saldırısı 16 Mart'ta başlamıştı. Estergon ile Komárom arasında kuşatılan Macar ordusu Tuna'nın kuzeyine çekildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959166",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1945-03-28",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Batı Macaristan'ı aldı",
+   "d": "Győr 28, Szombathely 29 Mart'ta, Kanije 2 Nisan'da düştü. Vasvár, Sopron ve Sen Gotar ülkenin bu son batı şeridindeydi. Macaristan'da Alman denetimindeki son köy 4 Nisan'da alındı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959167",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1945-03-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Tuna'nın kuzeyinde Uyvar ve Komárno'yu aldı",
+   "d": "Tuna'nın kuzeyindeki bu kentler 1938'den beri Macaristan'daydı. Uyvar bir gün önce alınmıştı; Bratislava yönündeki ilerleyiş Somorja'nın bulunduğu ovadan geçti ve 4 Nisan'da kente ulaştı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959168",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1918-11-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransız birlikleri Pfalz'ı işgal etti",
+   "d": "Bavyera'nın Ren'in batısındaki bölgesi kasım sonunda Fransızların eline geçti. İşgal 1930'a dek sürdü, bölge Bavyera'nın parçası kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959169",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1918-12-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Ren'in batısındaki Hessen'i işgal etti",
+   "d": "Mainz 9 Aralık'ta işgal edildi; güneyindeki Worms aynı Fransız kesimindeydi. Son Fransız birlikleri 30 Haziran 1930'da ayrıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959170",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1916-02-18",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kumba İngiliz işgaline girdi",
+   "d": "Alman Kamerunu'nun batısı seferin sonunda İngiliz denetiminde kaldı. Almanya 1919'da Versay Antlaşması'yla bütün haklarından vazgeçti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959171",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1941-04-11",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Macar birlikleri Međimurje'yi işgal etti",
+   "d": "Drava ile Mura arasındaki bölge savaş boyunca Macaristan'da kaldı. 1945 nisanında partizanlar bölgeyi kurtardı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959172",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1914-10-10",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Hoogstraten Alman işgaline girdi",
+   "d": "Kasaba, teslim olan Anvers'in kuzeydoğusunda, Hollanda sınırındaydı. Alman işgali Kasım 1918'e dek sürdü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959173",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-01-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizlerin Anholt işgali sona erdi",
+   "d": "Kattegat'taki küçük ada 1809'dan beri İngilizlerin elindeydi. Danimarka savaştan 1814'te Kiel Antlaşması'yla çekildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959174",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1945-01-18",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu Peşte yakasını aldı",
+   "d": "Kuşatılan başkentin Tuna'nın doğusundaki yarısı düştü. Alman ve Macar birlikleri Buda'da yirmi altı gün daha direndi.",
    "yeni": true
   }
  ]
