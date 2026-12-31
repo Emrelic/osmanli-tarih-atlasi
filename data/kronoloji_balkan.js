@@ -80,9 +80,9 @@ window.KRONOLOJI_BALKAN = [
 // ZETA PRENSLİĞİ (1356-1514)
 // ═══════════════════════════════════════════════════════════════════
 
-{ taraflar: ["zeta", "sirbistan-nemanjic"], kimlik:"m-008528","toprak":true,  t:"1356-01-01", b:"Balšić ailesi Sırp Krallığı'nın dağılmasında bağımsızlaştı", tur:"kurulus",
+{ "ic_not": "TDV `karadag` Balšić hanedanı hakkında ayrıntı vermez; hanedanın kuruluşu Fine (1994)'e dayanır.", taraflar: ["zeta", "sirbistan-nemanjic"], kimlik:"m-008528","toprak":true,  t:"1356-01-01", b:"Balšić ailesi Sırp Krallığı'nın dağılmasında bağımsızlaştı", tur:"kurulus",
   onem:5, dunya:1, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"], yer_id:"", kapsam_genis:true,
-  d:"Sırp Krallığı'nın 1355'te Stefan Duşan'ın ölümüyle çözülmeye başlamasından yararlanan Balšić ailesi, Zeta bölgesinde bağımsız bir hâkimiyet kurdu. TDV'nin karadag maddesi bu süreci XI. yüzyıldan (Zeta adının doğuşu, 1077 krallık, 1189 Sırp hâkimiyeti ve 'Crna Gora' adının ilk kullanımı) başlatıyor ama Balšić hanedanının kendisi hakkında ayrıntı vermiyor; hanedanın kuruluşu standart akademik kaynağa dayanıyor.",
+  d:"Sırp Krallığı'nın 1355'te Stefan Duşan'ın ölümüyle çözülmeye başlamasından yararlanan Balšić ailesi, Zeta bölgesinde bağımsız bir hâkimiyet kurdu.",
   kaynak:"TDV `karadag`: '1189 yılında Sırbistan hâkimiyetini sağlamlaştırdı... Sırbistan XIII. yüzyılın ikinci yarısında çözülmeye başladığında Zeta büyük oranda bağımsızlığını elde etti.' Balšić hanedanının kuruluş tarihi: J.V.A. Fine, The Late Medieval Balkans, University of Michigan Press, 1994.", odak_yer:["Cetinje"], ic_not_ikiz:"IKIZ-3112: devletler.js 1356-01-01 «Balšić ailesi Sırp Krallığı'nın çözülüşünde Zeta'da bağımsızlaştı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: balsici, https://www.enciklopedija.hr/clanak/balsici (19.12.2026 okundu). Kaynağın verdiği: 1360 (Balšić kardeşler Zeta'nın efendileri olarak 1360'ta anılıyor; 1356 doğrulanmadı) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { taraflar: ["zeta", "osmanli"], kimlik:"m-008835","toprak":false,  t:"1385-01-01", b:"Osmanlı ile ilk çarpışma", tur:"savas",
@@ -158,8 +158,8 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-010847", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026): Imamović yalnız 1528. DergiPark arandı: İğci 2019 (8/1) yalnız '1528'e dek'.", odak_yer:["İşkodra","Cetinje"], taraflar:["karadag"], t:"1528-01-01", b:"İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu", tur:"bolunme",
   onem:4, dunya:1, kapsam:"ic", etiket:["idari","siyaset","konu-siyasi","konu-idari","konu-kisiler"], yer_id:"", kapsam_genis:true,
-  d:"Karadağ Sancağı'nın ilk ve tek ayrı sancakbeyi İskender Bey'in ölümüyle sancak, ayrı bir Crnojević-soylu bey atanmadan İşkodra Sancağı'na bağlı, kendine özgü statüsü olan bir birim hâline geldi. TDV'nin tasvir ettiği yönetim biçimi ('idareciler mahallî işlere fazlaca müdahale etmediler', 'Cetinje vladikası tedricen en yüksek otorite hâline geldi') tam bu dönemden itibaren gelişti.",
-  kaynak:"Mustafa Imamović, Historija Bošnjaka (1996), archive.org/details/1.-historija-bosnjaka-mustafa-imamovic (FTS): 'Od 1514. do 1528. godine postojao je i crnogorski sandžak' — okunan: 1528 (yıl; sancak sonu) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
+  d:"Karadağ Sancağı'nın ilk ve tek ayrı sancakbeyi İskender Bey'in ölümüyle sancak, ayrı bir Crnojević-soylu bey atanmadan İşkodra Sancağı'na bağlı, kendine özgü statüsü olan bir birim hâline geldi. İdarecilerin mahallî işlere pek karışmadığı, Çetine vladikasının zamanla en yüksek otorite hâline geldiği yönetim biçimi bu dönemden itibaren gelişti.",
+  kaynak:"Mustafa Imamović, Historija Bošnjaka (1996), archive.org/details/1.-historija-bosnjaka-mustafa-imamovic (FTS): 'Od 1514. do 1528. godine postojao je i crnogorski sandžak' — okunan: 1528 (yıl; sancak sonu) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz] · TDV İslâm Ansiklopedisi, «Karadağ»" },
 
 { kimlik:"m-010880","toprak":false,  odak_yer:["Cetinje"], taraflar:["karadag"], t:"1530-01-01", b:"Karadağ'ın vergi düzeni: maktû sistem ve tuz madenlerinde angarya", tur:"siyaset",
   onem:2, dunya:1, kapsam:"ic", etiket:["ekonomi","idari","konu-siyasi","konu-idari","konu-ekonomi","konu-sanayi"], yer_id:"", kapsam_genis:true,
@@ -264,7 +264,7 @@ window.KRONOLOJI_BALKAN = [
 
 { taraflar: ["karadag", "osmanli"], kimlik:"m-015643","toprak":false,  t:"1858-05-13", b:"Grahova Savaşı — Osmanlı kuvvetleri yenildi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"], yer_id:"", kapsam_genis:true,
-  d:"Karadağ Prensi Danilo'nun kardeşi Voyvoda Mirko Petrović-Njegoš komutasındaki kuvvetler, Hüseyin Paşa'nın ordusunu Grahova'da ağır yenilgiye uğrattı; Karadağ bu zaferle fiilî sınırlarını genişletti. Gün kaynaklar arasında tartışmalı (28 Nisan-1 Mayıs ya da 11-13 Mayıs); mevcut gömülü veri korundu.",
+  d:"Karadağ Prensi Danilo'nun kardeşi Voyvoda Mirko Petrović-Njegoš komutasındaki kuvvetler, Hüseyin Paşa'nın ordusunu Grahova'da ağır yenilgiye uğrattı; Karadağ bu zaferle fiilî sınırlarını genişletti. Savaşın günü tartışmalıdır (28 Nisan-1 Mayıs ya da 11-13 Mayıs).",
   kaynak:"TDV `karadag`: 'Hüseyin Paşa kuvvetleri Grahova'da Karadağlılar'a mağlûp oldu.' Komutan adı: standart akademik kaynak, GÜN KESİN DEĞİL. · W. Miller, The Ottoman Empire and its Successors 1801-1922 (1923), https://archive.org/stream/ottomanempireitsmill/ottomanempireitsmill_djvu.txt (19.12.2026 okundu). Kaynağın verdiği: 12 ve 13 Mayıs (1858; Mirko Grahovo'da Türk kuvvetini yendi; yıl bölüm başlığından)", ic_not_ikiz:"IKIZ-3112: devletler.js 1858-05-13 «Grahovo'da Osmanlı ordusunu yenerek fiilî sınırlarını genişletti» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_odak: ODAK-3112: Grahovac savaş alanı · konum: GeoNames #3199671" },
 
 { kimlik:"m-015654","toprak":true,  odak_yer:["Herseknovi (Herceg Novi)","Trebinye","Cetinje"], taraflar:["karadag"], t:"1859-01-01", b:"İstanbul'da Grahova'nın Karadağ'a bırakılması kabul edildi", tur:"toprak-kazanc",
@@ -272,9 +272,9 @@ window.KRONOLOJI_BALKAN = [
   d:"Grahova zaferinin ardından İstanbul'da toplanan büyük devlet elçileri, tarafsız Grahova'nın Karadağ'a verilmesini kabul etti.",
   kaynak:"TDV `karadag`: '1859'da İstanbul'da toplanan elçiler... Grahova'nın... Karadağ prensliğine verilmesini kabul etti.'" },
 
-{ kimlik:"m-015760","toprak":false,  odak_yer:["Cetinje","İşkodra","Mostar"], taraflar:["karadag"], t:"1862-04-01", b:"Hersek isyanını destekleyen Karadağ'a Osmanlı iki koldan girdi", tur:"savas",
+{ "ic_not": "TDV `karadag` bu hükümdarı 'II. Nikola' diye anar; akademik kullanım 'I. Nikola'dır.", kimlik:"m-015760","toprak":false,  odak_yer:["Cetinje","İşkodra","Mostar"], taraflar:["karadag"], t:"1862-04-01", b:"Hersek isyanını destekleyen Karadağ'a Osmanlı iki koldan girdi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","diplomasi","konu-askeri","konu-diplomasi","konu-isyan"], yer_id:"", kapsam_genis:true,
-  d:"1861 Hersek isyanını Karadağlılar destekleyince Osmanlı kuvvetleri 1862 baharında iki kol hâlinde Karadağ'a girdi; Prens Nikola anlaşmak zorunda kaldı, ama arkasından Rusya'yı harekete geçirerek İşkodra-Hersek yolundaki Osmanlı kulelerini yıktırdı. TDV bu hükümdarı 'II. Nikola' diye anıyor; yerel veri ve akademik konsensüs 'I. Nikola' der — Karadağ'da bu isimde ikinci bir hükümdar hiç olmadı, TDV'nin adlandırma tutarsızlığı not edilir, düzeltilmeden bırakılmadı.",
+  d:"1861 Hersek isyanını Karadağlılar destekleyince Osmanlı kuvvetleri 1862 baharında iki kol hâlinde Karadağ'a girdi; Prens Nikola anlaşmak zorunda kaldı, ama arkasından Rusya'yı harekete geçirerek İşkodra-Hersek yolundaki Osmanlı kulelerini yıktırdı.",
   kaynak:"TDV `karadag`: '1862 baharında iki kol halinde Karadağ'a girdi... Rusya'yı harekete geçirerek... kuleleri yıktırttı.'" },
 
 { kimlik:"m-016095","toprak":false,  odak_yer:["Cetinje","Belgrad"], taraflar:["karadag"], t:"1876-07-02", b:"Sırbistan'ın müttefiki olarak Osmanlı'ya savaş ilan etti", tur:"savas",
@@ -306,7 +306,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-016171","toprak":true,  odak_yer:["Podgorica","Bar (Antivari)","Cetinje"], taraflar:["karadag"], t:"1878-08-01", b:"Bağımsızlık sonrası Müslüman göçü hızlandı", tur:"toprak-kayip",
   onem:2, dunya:2, kapsam:"ic", etiket:["sosyal","konu-askeri","konu-sosyal","konu-demografi"], yer_id:"", odak_kimlik:["karadag"], kapsam_genis:true,
-  d:"Karadağ'a bırakılan, daha önce yerleşik ve verimli bölgelerin ilhakı, şehirli Müslüman nüfusun sürülmesi ve göçüyle birlikte yürüdü; TDV bu süreci 1912'ye kadar süren bir dizi olarak tarif ediyor.",
+  d:"Karadağ'a bırakılan, daha önce yerleşik ve verimli bölgelerin ilhakı, şehirli Müslüman nüfusun sürülmesi ve göçüyle birlikte yürüdü; bu süreç 1912'ye kadar sürdü.",
   kaynak:"TDV `karadag`: 'Coğrafî genişlemeye daha çok şehir ahalisinden oluşan müslüman nüfusun kovulması ve imhası eşlik etti.'" },
 
 { kimlik:"m-016697","toprak":false,  taraflar:["karadag"], t:"1905-12-19", b:"İlk anayasa (Ustav) ilan edildi — meşruti prenslik", tur:"siyaset",
@@ -668,7 +668,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-009805","toprak":false,  odak_yer:["Visoko","Yayça (Jajce)"], taraflar:["bosna-kralligi"], t:"1459-01-01", b:"Bosna Kilisesi'nin tasfiyesi — Papalık baskısıyla zorunlu ihtida", tur:"din",
   onem:4, dunya:2, kapsam:"ic", etiket:["din","sosyal","konu-din","konu-sosyal"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
-  d:"Papa II. Pius, Osmanlı'ya karşı Batı desteği istiyorsa heretik saydığı Bosna Kilisesi'ni ('krstjani') ortadan kaldırmasını şart koşunca, Kral Tomaš mensuplarını vaftiz olmaya ya da krallığı terk etmeye zorladı; kaynaklara göre binlerce kişi ihtida etti. TDV, heretik Bosna Kilisesi mensuplarının sonraki fetihte toplu hâlde Osmanlı safına geçtiğine dair bir kayıt bulunmadığını özellikle belirtir.",
+  d:"Papa II. Pius, Osmanlı'ya karşı Batı desteği istiyorsa heretik saydığı Bosna Kilisesi'ni ('krstjani') ortadan kaldırmasını şart koşunca, Kral Tomaš mensuplarını vaftiz olmaya ya da krallığı terk etmeye zorladı; kaynaklara göre binlerce kişi ihtida etti. Heretik Bosna Kilisesi mensuplarının sonraki fetihte toplu hâlde Osmanlı safına geçtiğini gösteren bir kayda ise rastlanmaz.",
   kaynak:"TDV `bosna-hersek`: '...heretik diye nitelendirdiği yeni Bogomil mezhebi mensuplarının ortadan kaldırılmasını istedi...' ve '...heretik Bosna kilisesi mensuplarının toplu halde fetihlere katıldığını gösterir kayıtlara da rastlanmaz.' · standart akademik kaynak (Paweł Cholewicki, akademik makale, 1459 Purge)." },
 
 { taraflar: ["bosna-kralligi", "papalik", "osmanli"], kimlik:"m-009835","toprak":false,  t:"1461-11-01", b:"Stjepan Tomašević'in tahta çıkışı — haracı reddedip Papalık'tan yardım istemesi", tur:"hukumdar",
@@ -710,7 +710,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-014986","toprak":true,  odak_yer:["Missolonghi"], ic_not_odak:"ODAK-3112: Missolonghi düştü", taraflar:["yunanistan"], t:"1826-04-22", b:"Missolonghi'nin düşüşü", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","kayip","konu-askeri"], yer_id:"",
-  d:"Yunan direnişinin sembol kalelerinden Missolonghi, uzun bir kuşatmanın ardından Osmanlı-Mısır kuvvetlerinin eline geçti; halkın büyük bölümü açlıktan öldü ya da bir çıkış harekâtı sırasında kırıldı. Lord Byron'ın bir yıl önce burada ölmüş olması olayın Avrupa'daki sempatiyi artırmasında etkili oldu.",
+  d:"Yunan direnişinin sembol kalelerinden Missolonghi, uzun bir kuşatmanın ardından Osmanlı-Mısır kuvvetlerinin eline geçti; halkın büyük bölümü açlıktan öldü ya da bir çıkış harekâtı sırasında kırıldı. Lord Byron'ın daha önce burada ölmüş olması olayın Avrupa'daki sempatiyi artırmasında etkili oldu.",
   kaynak:"Akyay, 'Georgios Zalokostas ve 1826 Mesolongi Kuşatması', Trakya Üniv. Balkan Araştırma Enstitüsü Dergisi 11(2) (Aralık 2022), https://dergipark.org.tr/tr/download/issue-full-file/74861 (19.12.2026 okundu). Kaynağın verdiği: 10/22 Nisan 1826 gecesi (Jülyen/Gregoryen) çıkış ve düşüş" },
 
 { kimlik:"m-015010","toprak":false,  odak_yer:["Anabolu (Nauplion)","Atina"], taraflar:["yunanistan"], t:"1827-07-06", b:"Londra Protokolü imzalandı", tur:"diplomasi",
@@ -754,9 +754,9 @@ window.KRONOLOJI_BALKAN = [
   d:"Otto yönetimindeki Yunan hükümeti, ülkedeki piskoposları bir araya getirerek Yunan Kilisesi'ni İstanbul'daki Fener Rum Ortodoks Patrikhânesi'nden bağımsız (otosefal) ilan etti — Balkanlar'da bu şekilde ayrılan ilk kiliselerden biriydi. Patrikhâne bu durumu ancak on yedi yıl sonra, 1850'de tanıyacaktı.",
   kaynak:"TDV `yunanistan`: 'Yunan kilisesi, İstanbul'daki Fener Rum Ortodoks Patrikhânesi'nden ilk ayrılan (otosefal) Balkan kiliselerinden biri oldu. Patrikhâne bu durumu ancak 1850'de tanıdı.' Tam ilan tarihi TDV'de yok; dayanak: standart akademik kaynak." },
 
-{ kimlik:"m-015201","toprak":false,  taraflar:["yunanistan"], t:"1834-09-18", b:"Atina'nın başkent ilan edilmesi", tur:"idari",
+{ "ic_not": "TDV yıl olarak 1833 verir; akademik gün 18 Eylül 1834 kullanıldı.", kimlik:"m-015201","toprak":false,  taraflar:["yunanistan"], t:"1834-09-18", b:"Atina'nın başkent ilan edilmesi", tur:"idari",
   onem:4, dunya:2, kapsam:"ic", etiket:["idari","konu-idari"], yer_id:"Atina",
-  d:"Naiblik konseyi, o güne kadar 7000 nüfuslu küçük bir kasaba olan Atina'yı yeni krallığın 'Kraliyet Makamı ve Başkenti' ilan etti. Antik Yunan mirasına doğrudan atıf yapan bu seçim, devletin kendini 'Hellas' olarak yeniden tanımlama siyasetinin bir parçasıydı. TDV yıl olarak 1833 veriyor; standart akademik kaynaklar 18 Eylül 1834'ü veriyor — bir yıllık fark not edilir, akademik gün kullanıldı.",
+  d:"Naiblik konseyi, o güne kadar 7000 nüfuslu küçük bir kasaba olan Atina'yı yeni krallığın 'Kraliyet Makamı ve Başkenti' ilan etti. Antik Yunan mirasına doğrudan atıf yapan bu seçim, devletin kendini 'Hellas' olarak yeniden tanımlama siyasetinin bir parçasıydı. Taşınma yılı 1833 olarak da verilir.",
   kaynak:"TDV `yunanistan`: 'Merkezi 1833 yılına kadar Anabolu olup bu tarihte Atina'ya taşınan Yunan Devleti eski Yunanistan'a referansla Hellas adını aldı.' Gün: standart akademik kaynak (GreekReporter, Greek City Times — resmî ilan belgesine dayanan tarih)." },
 
 { kimlik:"m-015235", ic_not_umit_3012:"30.12.2026: açılış töreni 3 Mayıs 1837 — Atina Üniversitesi «Establishment» (estories.uoa.gr/en/establishment), «NKUA 1837-2017» (en.uoa.gr). Kaynak takvim belirtmiyor; VARSAYIM: Yunanistan 1923'e dek Jülyen kullandığından 3 Mayıs Jülyendir = 15 Mayıs 1837 Gregoryen. Uyarı: aynı sayfadaki Ross alıntısında '22 April/May 10' çifte tarihi bu varsayımla tam uyuşmuyor (ikinci teyit bekler).", gun:"15 Mayıs 1837 (Jülyen 3 Mayıs)","toprak":false,  taraflar:["yunanistan"], t:"1837-05-15", b:"Atina Üniversitesi'nin kuruluşu", tur:"bilim",

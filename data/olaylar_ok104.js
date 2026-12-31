@@ -48,8 +48,8 @@ window.OLAYLAR_OK104 = [
   b:"Bizans, Anjou'dan Kruja'yı (Akçahisar), Draç'ı ve Avlonya'yı geri aldı",
   gun:"1284", yer:"Akçahisar (Kruja)", yer_id:"Akçahisar (Kruja)",
   kisiler:"II. Andronikos",
-  d:"1271-1272'de Anjou'lu Charles'ın aldığı Draç ve Kruja, Bizans İmparatoru II. Andronikos tarafından yeniden alındı (TDV Kruya: 'Avlonya, Draç ve Kruya'yı yeniden aldı'). Yalnız yılı biliniyor.",
-  kaynak:"kruya", ic_not_osmanli3112:"d değişti; dayanak: Kayıt içi kronoloji; madde sırası 8 kaynak: Kiesewetter 2015 (Draç, Avlonya, Kanina 1285 başında Bizans'a)", duygu:["😐"] },
+  d:"1271-1272'de Anjou'lu Charles'ın aldığı Draç ve Kruja, Bizans İmparatoru II. Andronikos tarafından yeniden alındı.",
+  kaynak:"kruya — TDV Kruya: 'Avlonya, Draç ve Kruya'yı yeniden aldı'", ic_not_osmanli3112:"d değişti; dayanak: Kayıt içi kronoloji; madde sırası 8 kaynak: Kiesewetter 2015 (Draç, Avlonya, Kanina 1285 başında Bizans'a)", duygu:["😐"] },
 { kimlik:"m-008355","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:2, t:"1344-01-01", k:"siyaset", etiket:["toprak-kazanc","savas","konu-askeri","konu-siyasi"],
   b:"Sırplar Kruja'yı (Akçahisar) ele geçirdi",
   gun:"1344", yer:"Akçahisar (Kruja)", yer_id:"Akçahisar (Kruja)",
@@ -67,7 +67,7 @@ window.OLAYLAR_OK104 = [
   b:"Taranto'lu Philip Draç'ı (Durrës) yeniden Anjou yönetimine aldı",
   gun:"1304", yer:"Draç", yer_id:"Draç",
   kisiler:"Taranto'lu Philip (I. Philippe d'Anjou-Tarente)",
-  d:"1284'te Bizans'a geçen Draç'ta Napoli Kralı II. Charles'ın oğlu Taranto Prensi Philip 1304'te Anjou yönetimini geri kurdu; Arnavutluk Krallığı (Regnum Albaniae) yeniden ilan edildi, ama Philip'in sağlığında bu şehirle sınırlı kaldı (Europange: 'The kingdom of Albania was re-established in 1304, when Philip of Taranto was able to restore the Angevin regime in Durazzo'). 1332'de oğlu Robert Draç'ı Akhaya Prensliği karşılığında Gravina'lı John'a verdi; Durazzo dükalığı 1368'de Charles Thopia şehri alana kadar Anjou elinde kaldı. Yalnız yılı biliniyor.",
+  d:"1284'te Bizans'a geçen Draç'ta Napoli Kralı II. Charles'ın oğlu Taranto Prensi Philip 1304'te Anjou yönetimini geri kurdu; Arnavutluk Krallığı (Regnum Albaniae) yeniden ilan edildi, ama Philip'in sağlığında bu şehirle sınırlı kaldı. 1332'de oğlu Robert Draç'ı Akhaya Prensliği karşılığında Gravina'lı John'a verdi; Durazzo dükalığı 1368'de Charles Thopia şehri alana kadar Anjou elinde kaldı.",
   kaynak:"Europange / Angevin Studies, 'Albania presentation' (angevine-europe.huma-num.fr/ea/en/albania-presentation) · A. Kiesewetter, Palaver 4 n.s. (2015) 255-298, n. 99 (Draç 1288'de kesin Bizans elinde)", duygu:["😐"] },
 
 ];

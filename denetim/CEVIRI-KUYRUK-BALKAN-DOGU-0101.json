@@ -1,0 +1,737 @@
+[
+ {
+  "kimlik": "m-030478",
+  "dosya": "data/devletler.js",
+  "t": "1961-01-01",
+  "b": "Aralık 1961'de SSCB Arnavutluk'la diplomatik ilişkileri kesti; Tiran Çin'e yöneldi.",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-031526",
+  "dosya": "data/devletler.js",
+  "t": "1991-01-01",
+  "b": "İlk çok partili seçim yapıldı.",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-025146",
+  "dosya": "data/devletler.js",
+  "t": "1537-08-25",
+  "b": "Arvanid (Arnavut-ili) Sancağı'nın sonu (tarih kesin değil)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-007668",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1282-01-01",
+  "b": "Sırp Kralı II. Milutin Üsküp'ü Bizans'tan aldı ve devletinin merkezi yaptı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007706",
+  "dosya": "data/olaylar_ok104.js",
+  "t": "1284-01-01",
+  "b": "Bizans, Anjou'dan Kruja'yı (Akçahisar), Draç'ı ve Avlonya'yı geri aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007919",
+  "dosya": "data/olaylar_p0049.js",
+  "t": "1303-09-01",
+  "b": "Katalan Kumpanyası Bizans hizmetine girdi — Anadolu seferinin başlangıcı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007923",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1304-01-01",
+  "b": "Sakız, Cenevizli Zaccaria ailesinin kontrolüne geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007927",
+  "dosya": "data/olaylar_ok104.js",
+  "t": "1304-01-01",
+  "b": "Taranto'lu Philip Draç'ı (Durrës) yeniden Anjou yönetimine aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007960",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1308-01-01",
+  "b": "Aydınoğulları Beyliği'nin kuruluşu — İzmir, Ayasuluk, Tire'nin alınışı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-949002",
+  "dosya": "data/kronoloji_sinir_beylik3012.js",
+  "t": "1322-01-01",
+  "b": "Karytaina ve Akova kaleleri Bizans valisine satıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008151",
+  "dosya": "data/kronoloji_bizans.js",
+  "t": "1328-01-01",
+  "b": "III. Andronikos tahta çıktı — iç savaş sona erdi",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-008180",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1330-01-01",
+  "b": "Velbujd'un ardından İştip ve Köprülü (Veles) Bizans'tan Sırp Krallığı'na geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008223",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1334-01-01",
+  "b": "Sırplar Prilep'i aldı; Pelagonia'da Manastır da Sırp idaresine geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-008223",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1334-01-01",
+  "b": "Sırplar Prilep'i aldı; Pelagonia'da Manastır da Sırp idaresine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008363",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1345-01-01",
+  "b": "Stefan Duşan Berat, Avlonya ve Kanina'yı Bizans'tan aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008372",
+  "dosya": "data/kronoloji_bizans.js",
+  "t": "1346-01-01",
+  "b": "Stefan Dušan 'Sırpların ve Rumların imparatoru' ilan edildi",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-008482",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1352-01-01",
+  "b": "Orhan Bey’in atlı birlikleri Kadıköy ve Üsküdar’da",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008621",
+  "dosya": "data/kronoloji_bizans.js",
+  "t": "1366-01-01",
+  "b": "Savoy'lu Amadeo Gelibolu'yu geri aldı — tek Batı yardımı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-009037",
+  "dosya": "data/kronoloji_bizans.js",
+  "t": "1399-01-01",
+  "b": "II. Manuel yardım aramak için Batı'ya gitti",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-009100",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1402-07-28",
+  "b": "Kadıköy'de Osmanlı hâkimiyeti sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009100",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1402-07-28",
+  "b": "Kadıköy'de Osmanlı hâkimiyeti sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009541",
+  "dosya": "data/kronoloji_bizans.js",
+  "t": "1438-01-01",
+  "b": "Plethon ve Bessarion İtalya'da — Bizans bilgisinin Batı'ya geçişi",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-009706",
+  "dosya": "data/kronoloji_sinir_ortadogu.js",
+  "t": "1452-07-17",
+  "b": "Rumeli Hisarı'nın kitâbe tarihi: yapı Receb 856'da tamamlandı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009728",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1453-05-29",
+  "b": "Kadıköy Osmanlı Devleti'nin hâkimiyetine girdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009728",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1453-05-29",
+  "b": "Kadıköy Osmanlı Devleti'nin hâkimiyetine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018869",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1996-08-31",
+  "b": "Herzeg-Bosna'nın HVO idaresi sona erdi; işlevleri Federasyona devredildi (Čapljina, Posušje, Vitez, Orašje)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009805",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1459-01-01",
+  "b": "Bosna Kilisesi'nin tasfiyesi — Papalık baskısıyla zorunlu ihtida",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009004",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1396-01-01",
+  "b": "Preslav'da İkinci Bulgar İmparatorluğu hâkimiyeti sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009004",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1396-01-01",
+  "b": "Preslav'da İkinci Bulgar İmparatorluğu hâkimiyeti sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016921",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1913-08-10",
+  "b": "Bükreş Antlaşması: Güney Dobruca Romanya'ya geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017083",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1915-09-06",
+  "b": "Bulgaristan Merkezî Devletler'le gizli ittifak anlaşması imzaladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017092",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1915-10-14",
+  "b": "Bulgaristan Sırbistan'a savaş ilan ederek Merkezî Devletler yanında savaşa girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017096",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1915-11-26",
+  "b": "Sırbistan seferi sona erdi — Sırbistan işgal altına girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017257",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1917-12-15",
+  "b": "Brest-Litovsk Mütarekesi — Rusya ile Merkezî Devletler savaşı durdurdu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017511",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1920-01-01",
+  "b": "Neuilly Antlaşması'nın Bulgaristan–SHS sınırı: Çariçin, Bosilegrad ve Ustrumca SHS'ye",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018131",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1940-09-07",
+  "b": "Craiova Antlaşması ile Romanya Güney Dobruca'yı (Silistre, Hacıoğlupazarcığı) Bulgaristan'a devretti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-943240",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1940-09-21",
+  "b": "Bulgar ordusu Güney Dobruca’ya girmeye başladı: Balçık ve Tutrakan devralındı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018525",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-09-15",
+  "b": "Bulgaristan Krallık'tan Halk Cumhuriyeti'ne geçti: Büyük Millet Meclisi cumhuriyeti ilan etti (Eski Zağra, Silistre, Kırcaali, Petriç)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018525",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-09-15",
+  "b": "Bulgaristan Krallık'tan Halk Cumhuriyeti'ne geçti: Büyük Millet Meclisi cumhuriyeti ilan etti (Eski Zağra, Silistre, Kırcaali, Petriç)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016165",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1878-07-13",
+  "b": "Preslav Bulgaristan Prensliği'nin yönetimine girdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-016165",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1878-07-13",
+  "b": "Preslav Bulgaristan Prensliği'nin yönetimine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016202",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1880-01-01",
+  "b": "Silistre yakınında (Arap Tabya) Romanya–Bulgaristan sınırı Bulgaristan lehine düzeltildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016202",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1880-01-01",
+  "b": "Silistre yakınında (Arap Tabya) Romanya–Bulgaristan sınırı Bulgaristan lehine düzeltildi",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-028261",
+  "dosya": "data/devletler.js",
+  "t": "1886-01-01",
+  "b": "Ağustos 1886'da Rus eğitimli Bulgar subaylar Prens Alexander'ı tahttan indirdi.",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-013217",
+  "dosya": "data/kronoloji_cok_romanya.js",
+  "t": "1714-01-01",
+  "b": "Brâncoveanu İstanbul'da dört oğluyla birlikte idam edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015428",
+  "dosya": "data/kronoloji_cok_romanya.js",
+  "t": "1848-01-01",
+  "b": "1848 ihtilali — Memleketeyn'de Rus hegemonyasına karşı ayaklanma",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-024146",
+  "dosya": "data/devletler.js",
+  "t": "1384-01-01",
+  "b": "Aralık 1384'te saray entrikasıyla Tomas öldü; dul eşi Maria Angelina, Esau Buondelmonti ile evlendi",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-024459",
+  "dosya": "data/devletler.js",
+  "t": "1429-01-01",
+  "b": "Temmuz 1429'da I. Carlo öldü, yeğeni II. Carlo geçti",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-028730",
+  "dosya": "data/devletler.js",
+  "t": "1906-01-01",
+  "b": "Prens Yorgi istifa edince Ekim 1906'da Zaimis yüksek komiser atandı.",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-018841",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-11-18",
+  "b": "Hırvat Herzeg-Bosna Topluluğu ilan edildi (Čapljina, Posušje, Vitez, Orašje)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010847",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1528-01-01",
+  "b": "İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015643",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1858-05-13",
+  "b": "Grahova Savaşı — Osmanlı kuvvetleri yenildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015760",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1862-04-01",
+  "b": "Hersek isyanını destekleyen Karadağ'a Osmanlı iki koldan girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016171",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1878-08-01",
+  "b": "Bağımsızlık sonrası Müslüman göçü hızlandı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016747",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1908-10-07",
+  "b": "Avusturya-Macaristan Bosna-Hersek'i ilhak etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016909",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1913-05-30",
+  "b": "Londra Antlaşması: Arnavutluk'un sınırları büyük devletlere bırakıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016934",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1913-11-12",
+  "b": "Sırbistan–Karadağ sınır anlaşması: Yenipazar sancağı bölündü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017101",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1916-01-11",
+  "b": "Lovćen düştü, Avusturya-Macaristan Karadağ'ı işgal etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-940114",
+  "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+  "t": "1918-10-31",
+  "b": "İtalyanlar İşkodra'yı işgal etti; Avusturya-Macaristan'ın Arnavutluk işgali sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017409",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1918-11-26",
+  "b": "Karadağ Sırbistan'la birleşti: 1913 sınırı devletlerarası olmaktan çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-024398",
+  "dosya": "data/devletler.js",
+  "t": "1416-01-01",
+  "b": "I. Carlo Tocco Arta'yı fethetti.",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-029689",
+  "dosya": "data/devletler.js",
+  "t": "1942-02-23",
+  "b": "Ljubljana kenti dikenli telle çevrildi; tel halka 23 Şubat'ta saat 14'te kapandı ve giriş-çıkış kararnameyle sınırlandı (Yüksek Komiser Grazioli ve Gen. Robotti emriyle).",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-954006",
+  "dosya": "data/olaylar_ek20.js",
+  "t": "1391-01-01",
+  "b": "Damala baronluğu Ahaya'nın elinden çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-032549",
+  "dosya": "data/kronoloji_cok_roma_r5_mora.js",
+  "t": "1402-01-01",
+  "b": "Osmanlı-Rum barışı: Mora yirmi yıllık bir soluk aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-024531",
+  "dosya": "data/devletler.js",
+  "t": "1446-01-01",
+  "b": "II. Murad, Hexamilion Suru'nu yararak Mora'yı yağmaladı (Aralık 1446); despotluk Osmanlı'ya haraca bağlandı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-029792",
+  "dosya": "data/devletler.js",
+  "t": "1945-05-09",
+  "b": "Slovenya Partizanları Ljubljana bölgesini kurtardı; il kaldırıldı.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-008028",
+  "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+  "t": "1314-01-01",
+  "b": "Rodos'ta tarikat parasının basılmaya başlanması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008036",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1315-01-01",
+  "b": "İstanköy'ün (Kos) Saint Jean şövalyelerince alınması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010087",
+  "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+  "t": "1480-07-28",
+  "b": "Yahudi mahallesi kesimine yapılan büyük hücumun kırılması",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-010784",
+  "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+  "t": "1524-01-01",
+  "b": "Rodos'a 1343 kişilik Osmanlı muhafız kuvvetinin yerleştirilmesi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015753",
+  "dosya": "data/kronoloji_cok_romanya.js",
+  "t": "1862-01-01",
+  "b": "Birleşik Prenslikler tek hükümete geçti — Bükreş başkent oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-200199",
+  "dosya": "data/olaylar_ok109.js",
+  "t": "1918-12-24",
+  "b": "Romen ordusu Kolozsvár'a (Cluj) girdi — Erdel Romen denetiminde",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017493",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1919-08-27",
+  "b": "Romanya Pokutya'yı boşalttı: Polonya ile temas eski Galiçya–Bukovina hattında",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018114",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1940-06-28",
+  "b": "SSCB ültimatomu üzerine Romanya Besarabya ve Kuzey Bukovina'yı bıraktı (Akkirman, Çernovitz, Hotin, Bender, İsmail vd.)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018188",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1941-07-05",
+  "b": "Romen ordusu Çernovitz'e girdi — Kuzey Bukovina yeniden Romanya idaresinde",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018193",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1941-07-16",
+  "b": "Romen 1. Zırhlı Tümeni Kişinev'i ele geçirdi — Besarabya Romanya idaresine döndü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018316",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1944-03-29",
+  "b": "Kızıl Ordu Çernovitz'i geri aldı — Kuzey Bukovina ve Kuzey Besarabya Sovyet idaresine döndü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018351",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1944-08-24",
+  "b": "Kızıl Ordu Kişinev'i aldı — İaşi–Kişinev harekâtıyla Besarabya Sovyet idaresine döndü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018347",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1944-08-25",
+  "b": "Sovyet idaresi Kili ve Akkirman'a (Güney Besarabya) döndü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018547",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1947-12-30",
+  "b": "Romanya Kralı Mihail tahttan feragat etti, Romanya Halk Cumhuriyeti ilan edildi (Temeşvar, Varad, Köstence, Suçava)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018547",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1947-12-30",
+  "b": "Romanya Kralı Mihail tahttan feragat etti, Romanya Halk Cumhuriyeti ilan edildi (Temeşvar, Varad, Köstence, Suçava)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008381",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1346-06-15",
+  "b": "Sisam, Sakız Maona'sının mülkiyetine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010000",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1475-01-01",
+  "b": "Sisam terk edildi: Ceneviz (Maona) mülkiyeti sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016947",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1914-06-28",
+  "b": "Saraybosna suikastı — Avusturya-Macaristan veliahdı Franz Ferdinand öldürüldü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017091",
+  "dosya": "data/kronoloji_cok_1dunya_A.js",
+  "t": "1915-10-06",
+  "b": "Alman ve Avusturya-Macaristan orduları Sırbistan'a saldırdı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-940113",
+  "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+  "t": "1918-10-10",
+  "b": "Sırp ordusu Niş'i geri aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-200195",
+  "dosya": "data/olaylar_ok109.js",
+  "t": "1918-11-17",
+  "b": "Sırp ordusu Becskerek'e girdi — Orta Banat Sırp askerî idaresine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008528",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1356-01-01",
+  "b": "Balšić ailesi Sırp Krallığı'nın dağılmasında bağımsızlaştı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-028891",
+  "dosya": "data/devletler.js",
+  "t": "1915-01-01",
+  "b": "Almanya ve Bulgaristan'ın Ekim 1915 taarruzu üzerine zayıflamış Sırp ordusu iki cephede dayanamayıp Arnavutluk üzerinden Adriyatik kıyısına çekildi.",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-008735",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1378-01-01",
+  "b": "Avlonya, Kanina, Berat ve Hımara İşkodralı Balşa beylerinin eline geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014513",
+  "dosya": "data/kronoloji_sirbistan.js",
+  "t": "1807-01-01",
+  "b": "Belgrad'ın Sırp isyancılarca ele geçirilmesi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016143",
+  "dosya": "data/kronoloji_cok_sirbistan.js",
+  "t": "1878-01-10",
+  "b": "Sırp ordusu yedi haftalık kuşatmadan sonra Niş'i aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009092",
+  "dosya": "data/kronoloji_sirbistan.js",
+  "t": "1402-01-01",
+  "b": "Sırp Despotluğu'nun kuruluşu (Stefan Lazareviç)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009427",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1427-01-01",
+  "b": "Belgrad'ın Macaristan'a bırakılması — Tata Antlaşması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009788",
+  "dosya": "data/kronoloji_cok_sirbistan.js",
+  "t": "1458-01-01",
+  "b": "Resava, Bela Stena ve Avala kaleleri Osmanlılara geçti — despotluk ikiye bölündü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017592",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1920-10-10",
+  "b": "Karintiya plebisiti: 1. bölge Avusturya'da kaldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018303",
+  "dosya": "data/kronoloji_cok_1923_1945.js",
+  "t": "1943-11-29",
+  "b": "Avnoj ikinci toplantısı: Tito yönetimi yeni Yugoslavya'nın temelini attı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018503",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1945-11-29",
+  "b": "Yugoslavya Federal Halk Cumhuriyeti ilan edildi (Belgrad, Saraybosna, Zagreb, Ljubljana)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018821",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-06-25",
+  "b": "Hırvatistan Sabor'u bağımsızlık bildirisini kabul etti; Zagreb, Split, Dubrovnik, Zadar ve Adriyatik adaları Hırvatistan Cumhuriyeti adına Yugoslavya'dan ayrıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-031610",
+  "dosya": "data/devletler.js",
+  "t": "1992-01-01",
+  "b": "Bosna-Hersek bağımsızlık ilan etti",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-018851",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1992-04-27",
+  "b": "Sırbistan ve Karadağ Yugoslavya Federal Cumhuriyeti'ni ilan etti; Belgrad, Priştine, Podgorica, Cetinje, Yenipazar ve Prizren yeni federasyonun toprağı oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014986",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1826-04-22",
+  "b": "Missolonghi'nin düşüşü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015201",
+  "dosya": "data/kronoloji_balkan.js",
+  "t": "1834-09-18",
+  "b": "Atina'nın başkent ilan edilmesi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016869",
+  "dosya": "data/kronoloji_cok_yunanistan.js",
+  "t": "1912-10-30",
+  "b": "Yunan donanması Taşoz'u işgal etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-940101",
+  "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+  "t": "1912-11-20",
+  "b": "Yunan ordusu Florina'ya girdi",
+  "alan": "d"
+ }
+]

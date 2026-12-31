@@ -5834,7 +5834,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Kolombiya yelkenlisi Ruby'nin bir Alman denizaltısınca batırılması üzerine Kolombiya hükûmeti resmî bildiriyle Almanya'nın bir dizi kışkırtmasız savaş eylemiyle kendisini Kolombiya'ya karşı 'savaş hâli'ne soktuğunu açıkladı. Senato ve Temsilciler Meclisi bu tutumu onayladı.",
   kaynak:"FRUS 1943 v06, belge 15 (Kolombiya Maslahatgüzarı Vargas Nariño'dan, 11 Aralık 1943) https://history.state.gov/historicaldocuments/frus1943v06/d15 (özet) · LoC Country Studies http://countrystudies.us/colombia/20.htm (özet)" },
 
-{ kimlik:"m-018303","toprak":true,  t:"1943-11-29",
+{ "ic_not": "TDV 'Yugoslavya' 29 Kasım 1943'te krallığa son verildiğini yazar; resmî kaldırılış 29 Kasım 1945.", kimlik:"m-018303","toprak":true,  t:"1943-11-29",
   b:"Avnoj ikinci toplantısı: Tito yönetimi yeni Yugoslavya'nın temelini attı",
   tur:"rejim",
   onem:4,
@@ -5845,7 +5845,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"29 Kasım 1943 (TDV Yugoslavya)",
   yer:"Jajce",
   yer_kon:[44.34, 17.27],
-  d:"Tito önderliğindeki komünist direniş hareketi 29 Kasım 1943'te krallığa son verdiğini ve federatif bir Yugoslavya kurulduğunu ilân etti. Londra'daki sürgün kraliyet hükümeti Müttefiklerce tanınmaya devam etti; iki yönetim 1945'e kadar yan yana var oldu.",
+  d:"Tito önderliğindeki komünist direniş hareketi 29 Kasım 1943'te federatif Yugoslavya'nın temelini attı; monarşi resmen 29 Kasım 1945'te kaldırıldı. Londra'daki sürgün kraliyet hükümeti Müttefiklerce tanınmaya devam etti; iki yönetim 1945'e kadar yan yana var oldu.",
   kaynak:"TDV İA 'Yugoslavya': \"29 Kasım 1943’te krallığa son verilerek Federatif Yugoslavya Halk Cumhuriyeti ... ilân edildi\"",
   ic_not_d:"ÇELİŞKİ (künyede zaten bildirildi): TDV bu tarihte 'krallığa son verildi' der; Columbia Tito maddesi (encyclopedia.com) 'November 1945' der ('Tito proclaimed the area as the Federal People's Republic of Yugoslavia in November 1945'). Toplantı yeri Jajce açılan kaynakta YOK — yer_kon temsilî; kaynak bulunursa doğrulanmalı. Harita kimliği değiştirilmemeli; madde rejim beyanıdır." },
 

@@ -383,7 +383,7 @@ window.OLAYLAR_OK109 = [
     kapsam:"dis", b: "Sırp ordusu Becskerek'e girdi — Orta Banat Sırp askerî idaresine geçti", yer_id:"Becskerek (Zrenjanin)",
     gun: "17 Kasım 1918",
     yer: "Becskerek (Zrenjanin), Banat",
-    d: "Son Alman birlikleri Becskerek'ten ayrıldıktan sonra Dragomir Ristić komutasındaki Sırp birlikleri 17 Kasım 1918'de şehre girdi. Haritada Orta Banat'ın yerleşimlerinde bu günden itibaren Sırp işgal taraması görünür; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Bu bir bölge günüdür, köy ve kasabalarda birkaç gün fark olabilir.",
+    d: "Son Alman birlikleri Becskerek'ten ayrıldıktan sonra Dragomir Ristić komutasındaki Sırp birlikleri 17 Kasım 1918'de şehre girdi. Orta Banat'ın yerleşimleri bu günden itibaren Sırp işgali altındaydı; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Tarih bölgenin bütünü içindir; köy ve kasabalarda birkaç gün fark olabilir.",
     kaynak: "M. Milin - D. Njegovan, 'Consiliile naționale și eliberarea Voivodinei', Analele Banatului XXII (2014), s.405 vd. (mnab.ro) · V. Neumann (haz.), Das Temeswarer Banat (De Gruyter 2023), Banat'ın 1918'de Sırp birliklerince denetime alınışı bölümü"
   },
 
@@ -410,7 +410,7 @@ window.OLAYLAR_OK109 = [
     kapsam:"dis", b: "Romen ordusu Kolozsvár'a (Cluj) girdi — Erdel Romen denetiminde", yer_id:"Erdel (Kaloşvar)",
     gun: "24 Aralık 1918",
     yer: "Kolozsvár (Cluj), Erdel",
-    d: "Demarkasyon hattını aşan Romen ordusu Aralık ortasında Maros boyunu tuttu ve 24 Aralık 1918'de Erdel'in merkezi Kolozsvár'a girdi. Haritada Erdel yerleşimlerinde bu günden itibaren Romen işgal taraması görünür; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Güneydeki kasabalarda denetim daha erkendir.",
+    d: "Demarkasyon hattını aşan Romen ordusu Aralık ortasında Maros boyunu tuttu ve 24 Aralık 1918'de Erdel'in merkezi Kolozsvár'a girdi. Erdel yerleşimleri bu günden itibaren Romen işgali altındaydı; hukuken devir 4 Haziran 1920 Trianon Antlaşması'yladır. Güneydeki kasabalarda denetim daha erkendir.",
     kaynak: "L. Balogh Béni, 'Erdély 1918 őszén', 2025, s.22-23 (real.mtak.hu/231117) · A. Irimieș, 'Romanian Cluj heroes of the Great War (1914-1919)', Journal of Romanian Literary Studies 42/2025"
   },
 

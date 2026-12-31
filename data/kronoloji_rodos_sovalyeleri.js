@@ -177,7 +177,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Mesih Paşa kumandasındaki Osmanlı donanması Rodos önüne geldi ve şehir kuşatıldı; kaynaklara göre filo yüz altmış parçaydı. Kuşatma üç ay sürdü ve surlarda büyük gedikler açıldı. Şövalyeler için bu, kuruluşlarından beri karşılaştıkları en ağır sınavdı.",
   kaynak:"TDV 'rodos' md.: \"Osmanlılar 885 (1480) ilkbaharında Rodos'a yönelik ilk ciddi seferi icra ettiler\" · Vatin (1994)", ic_not_kaynak:"devletler.js dizin kaydıyla uyumlu" },
 
-{ kimlik:"m-010087","toprak":false,  t:"1480-07-28", b:"Saint Nicholas burcuna yapılan büyük hücumun kırılması", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Rodos",
+{ kimlik:"m-010087","toprak":false,  t:"1480-07-28", b:"Yahudi mahallesi kesimine yapılan büyük hücumun kırılması", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Rodos",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Osmanlı kuvvetleri Yahudi mahallesi kesiminden açılan gedikten genel hücuma kalktı; d'Aubusson gedikte yaralanarak savunmayı sürdürdü ve hücum püskürtüldü. Şövalye tarihyazımı bu günü tarikatın en büyük askerî başarısı sayar. Kuşatma bundan sonra çözülmeye başladı.",
   kaynak:"Vatin, L'Ordre de Saint-Jean-de-Jérusalem... 1480-1522 · Setton, The Papacy and the Levant, c. II" },
@@ -253,7 +253,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
 
 { kimlik:"m-010784","toprak":true,  t:"1524-01-01", b:"Rodos'a 1343 kişilik Osmanlı muhafız kuvvetinin yerleştirilmesi", tur:"idari", onem:2, dunya:1, kapsam:"dis", yer_id:"Rodos",
   etiket:["idari","konu-idari"],
-  d:"Ada Osmanlı idaresine bağlandı ve kalıcı bir muhafız kuvveti yerleştirildi; Süleymaniye Külliyesi ile şehrin yeniden canlandırılmasına girişildi. Şövalye dönemi kapanmış, adanın dört yüz yıl sürecek Osmanlı dönemi başlamıştır. Bu madde, tarikatın dosyasında bir 'sonrası' kaydıdır.",
+  d:"Ada Osmanlı idaresine bağlandı ve kalıcı bir muhafız kuvveti yerleştirildi; Süleymaniye Külliyesi ile şehrin yeniden canlandırılmasına girişildi. Şövalye dönemi kapanmış, adanın dört yüz yıl sürecek Osmanlı dönemi başlamıştır.",
   kaynak:"TDV 'rodos' md.: Ottoman garrison of 1343 installed (1524), Süleymaniye Külliyesi ile imar · gün bilinmiyor" },
 
 
@@ -423,7 +423,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
 //    hatanın aynısı. Bu parti onu düzeltmek için yazıldı.
 { kimlik:"m-008028","toprak":false,  t:"1314-01-01", b:"Rodos'ta tarikat parasının basılmaya başlanması", tur:"ekonomi", onem:4, dunya:2, kapsam:"ic", yer_id:"Rodos",
   etiket:["ekonomi","idari","konu-idari","konu-ekonomi","konu-din"],
-  d:"Tarikat, Rodos'ta kendi sikkesini (gigliato) basmaya başladı ve para Doğu Akdeniz ticaretinde yaygın kabul gördü. Kendi parasını basmak, egemenliğin en somut nişanıdır ve tarikatı bir dinî düzenden bir devlet'e çeviren adımlardandır. Rodos gigliato'su Anadolu beyliklerinde bile taklit edildi.",
+  d:"Tarikat, Rodos'ta kendi sikkesini (gigliato) basmaya başladı ve para Doğu Akdeniz ticaretinde yaygın kabul gördü. Kendi parasını basmak, egemenliğin en somut nişanıdır ve tarikatı bir dinî düzenden bir devlete çeviren adımlardandır. Rodos gigliato'su Anadolu beyliklerinde bile taklit edildi.",
   kaynak:"Luttrell, The Hospitaller State on Rhodes and its Western Provinces 1306-1462 (Variorum, 1999) · yıl yaklaşıktır" },
 
 { kimlik:"m-008181","toprak":false,  t:"1330-01-01", b:"Şövalye Sokağı'nın (Odos Ippoton) ve langue konaklarının kurulması", tur:"mimari", onem:4, dunya:2, kapsam:"ic", yer_id:"Rodos",
