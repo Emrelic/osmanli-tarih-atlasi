@@ -75,10 +75,10 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
 
 { kimlik:"m-015662","toprak":true,  t:"1859-05-01", b:"Dost Muhammed Han Kunduz ve Bedahşan'ı Afgan idaresine kattı", tur:"fetih", onem:3, dunya:1, kapsam:"dis",
   etiket:["fetih","toprak-kazanc","konu-askeri","konu-siyasi","afganistan"], yer_id:"Feyzâbâd (Bedahşan)", taraflar:["afganistan","kunduz-hanligi"],
-  d:"Kabil Emiri Dost Muhammed Han, Kandahar'ı (1855) aldıktan sonra Belh'i ve kuzey hanlıklarını Afgan yönetimine bağladı (Britannica bunu 1859'a koyar); Kunduz'un alınışıyla Bedahşan da tâbi kılındı. Bu, Afganistan'ın kuzeydoğusunda Pamir eteklerine kadar uzanan hâkimiyetin başlangıcıdır; Abdurrahman Han 1883'te bir adım daha ileri gidecekti.",
+  d:"Kabil Emiri Dost Muhammed Han, Kandahar'ı (1855) aldıktan sonra Belh'i ve kuzey hanlıklarını Afgan yönetimine bağladı; Kunduz'un alınışıyla Bedahşan da tâbi kılındı. Bu, Afganistan'ın kuzeydoğusunda Pamir eteklerine kadar uzanan hâkimiyetin başlangıcıdır; Abdurrahman Han 1883'te bir adım daha ileri gidecekti.",
   kaynak:"Britannica, «Afghanistan — Dōst Moḥammad (1826–39; 1843–63)» · Ludwig W. Adamec, Historical Dictionary of Afghanistan (Scarecrow Press, 4. bs., 2012). Sayfa verilmedi (web özeti okundu).",
   gun:"Mayıs–Haziran 1859", ic_not_gun:"Mayıs–Haziran 1859 (web özeti (çoğunlukla Vikipedi); gün bulunamadı). Atlasın Feyzâbâd 1859-01-01 kırılması yıl temsilîdir.",
-  ic_not_d:"Belh'in Afgan hâkimiyetine geçişi (haritada 1841-01-01 buhara→afganistan) Britannica'da 1859 (kuzey hanlıkları), başka bir özette 1850 diye görünüyor; atlasın 1841 günü 9-18 YIL ERKEN olabilir. Kaynak metniyle sınanmadı: YERLESIM-ONERI.md." },
+  ic_not_d:"Belh'in Afgan hâkimiyetine geçişi (haritada 1841-01-01 buhara→afganistan) Britannica'da 1859 (kuzey hanlıkları), başka bir özette 1850 diye görünüyor; atlasın 1841 günü 9-18 YIL ERKEN olabilir. Kaynak metniyle sınanmadı: YERLESIM-ONERI.md. · LAB-3112 d’den taşındı: bağladı (Britannica bunu 1859'a koyar);" },
 
 { kimlik:"m-015806","toprak":false,  t:"1864-06-01", b:"Kuça'da Müslüman ayaklanması — Doğu Türkistan'da Qing yönetimi çökmeye başladı", tur:"isyan", onem:4, dunya:2, kapsam:"ic",
   etiket:["isyan","konu-askeri","konu-siyasi","dogu-turkistan"], yer_id:"Kuça (Kuqa)", taraflar:["qing-hanedani","kuca-hocalari"],
@@ -87,7 +87,7 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
   gun:"Haziran 1864", ic_not_gun:"Haziran 1864 (Kim 2004'e göre; gün doğrulanamadı). Atlasın haritadaki 1864-06-04 günü DAYANAK DEĞİLDİR.",
   ic_not_d:"Reşidüddin Hoca'nın Kuça rejimi için künye YOK: `kuca-hocalari` önerisi (1864-65) KUNYE.md'de. Haritadaki Aksu · Karaşar · Keriya · Manas · Uçturfan · Çarklık (qing→yakub-beg, 1864-06-04) kırılması bu rejimden geçiş olabilir; kim kime geçti ölçülemedi." },
 
-{ kimlik:"m-015823","toprak":true,  t:"1865-01-01", b:"Yâkub Bey Hokand'dan Kaşgar'a girdi — Doğu Türkistan'da yeni iktidarın başlangıcı", tur:"kurulus", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-015823","toprak":true,  t:"1865-01-01", kesinlik:"ay", b:"Yâkub Bey Hokand'dan Kaşgar'a girdi — Doğu Türkistan'da yeni iktidarın başlangıcı", tur:"kurulus", onem:4, dunya:2, kapsam:"dis",
   etiket:["kurulus","isyan","konu-askeri","konu-siyasi","dogu-turkistan"], yer_id:"Kaşgar", taraflar:["yakub-beg","hokand","qing-hanedani"],
   d:"Hokand'ın komutanlarından Yâkub Bey, Hoca ailesinden gelen Büzürg Han'ı öne sürerek Ocak 1865'te küçük bir kuvvetle Kaşgar'a girdi; Büzürg Han'ı bir kenara itip 1866 baharında Kaşgar'ın gerçek hükümdarı oldu. Sonraki on yılda Yarkent, Hoten, Aksu ve Turfan'ı alıp Doğu Türkistan'da (Yettişehir) İngiliz ve Osmanlı ile ilişki kuran bir emirlik kurdu.",
   kaynak:"Kim Hodong, Holy War in China: The Muslim Rebellion and State in Chinese Central Asia, 1864–1877 (Stanford UP, 2004) · Britannica, «Yakub Beg». Sayfa verilmedi (açılmadı).",
@@ -110,10 +110,10 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
 
 { kimlik:"m-016259","toprak":true,  t:"1883-01-01", b:"Abdurrahman Han Şugnan ve Roşan'ı ele geçirdi — Afgan hâkimiyeti Pamir'e uzandı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   etiket:["toprak-kazanc","konu-askeri","konu-siyasi","pamir","afganistan"], yer_id:"Horog (Khorog)", taraflar:["afganistan","buhara"],
-  d:"Afgan Emiri Abdurrahman Han'ın kuvvetleri 1883'te Şugnan'ın son mîri Yusuf Ali Han'ı bölgeden çıkardı ve Şugnan ile komşu Roşan vadisini Kabil'e bağladı. Bu ilerleme Rusya'nın Pamir'e inmesiyle karşılaştı; iki büyük devlet 1895'te Pamir'i sınırlandırdı ve Afganlar Amuderya'nın kuzeyinde kalan Şugnan-Roşan'ı Buhara'ya bırakıp yalnız Vahan koridorunu tuttu. (1895 antlaşması ayrı madde: Asya sınır kronolojisi).",
+  d:"Afgan Emiri Abdurrahman Han'ın kuvvetleri 1883'te Şugnan'ın son mîri Yusuf Ali Han'ı bölgeden çıkardı ve Şugnan ile komşu Roşan vadisini Kabil'e bağladı. Bu ilerleme Rusya'nın Pamir'e inmesiyle karşılaştı; iki büyük devlet 1895'te Pamir'i sınırlandırdı ve Afganlar Amuderya'nın kuzeyinde kalan Şugnan-Roşan'ı Buhara'ya bırakıp yalnız Vahan koridorunu tuttu.",
   kaynak:"Garry J. Alder, British India's Northern Frontier, 1865–95 (Longmans, 1963) · Ludwig W. Adamec, Historical Dictionary of Afghanistan (Scarecrow, 4. bs., 2012). Sayfa verilmedi (web özeti okundu; kitaplar açılmadı).",
   gun:"1883", ic_not_gun:"1883 (yıl; web'de «1883'te son mîr Yusuf Ali Han çıkarıldı» — gün bulunamadı). Atlasın 1883-01-01 ve 1883-08-15 kırılmaları iki ayrı vadi grubudur; iki günün de kaynağı yoktur.",
-  ic_not_d:"«1895'te Afganlar Buhara'ya bıraktı» cümlesi haritadaki 1895-03-11 (afganistan→buhara) kırılmasıyla uyumlu ama Alder'den sayfa doğrulanmadı. Kaynaktaki Şugnan mîri adı web özetinden." },
+  ic_not_d:"«1895'te Afganlar Buhara'ya bıraktı» cümlesi haritadaki 1895-03-11 (afganistan→buhara) kırılmasıyla uyumlu ama Alder'den sayfa doğrulanmadı. Kaynaktaki Şugnan mîri adı web özetinden. · LAB-3112 d’den taşındı: (1895 antlaşması ayrı madde: Asya sınır kronolojisi)." },
 
 { kimlik:"m-014833","toprak":true,  t:"1819-01-01", b:"Sih İmparatorluğu Dera Gazi Han'ı Durranîlerden aldı (Dera İsmail Han 1821)", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   etiket:["toprak-kazanc","konu-askeri","konu-siyasi","pencap"], yer_id:"Dera Gazi Han", taraflar:["sih-imparatorlugu","afgan-durrani"],

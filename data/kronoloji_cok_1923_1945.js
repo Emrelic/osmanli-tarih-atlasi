@@ -195,7 +195,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Arnavutluk' https://islamansiklopedisi.org.tr/arnavutluk : \"Zogu 24 Aralık 1924’te Yugoslav desteği ile tekrar ülkesine döndü\" · LoC Country Study Albania 'Government and Politics' http://countrystudies.us/albania/27.htm : \"On December 13, 1924, Zogu's Yugoslav-backed army crossed into Albanian territory.\"",
   ic_not_d:"13 Aralık = sınırı geçiş (LoC), 24 Aralık = dönüş/iktidar (TDV) — çelişki değil, sürecin iki ucu. Noli ayaklanması LoC'de 'July 1924' (gün yok) — yazılmadı." },
 
-{ kimlik:"m-017783","toprak":false,  t:"1925-01-01",
+{ kimlik:"m-017783","toprak":false,  t:"1925-07-01", ic_not_t:"LAB-3112: t 1925-01-01 → 1925-07-01; dayanak: Temmuz 1925", kesinlik:"ay",
   b:"Suriye'de Sultan Atraş önderliğinde Büyük Dürzî İsyanı başladı",
   tur:"ic-savas",
   onem:4,
@@ -354,9 +354,9 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"16 Ekim 1925 (Avalon)",
   yer:"Locarno",
   yer_kon:[46.17, 8.8],
-  d:"Almanya, Belçika, Fransa, Büyük Britanya ve İtalya Locarno'da karşılıklı güvence antlaşmasını imzaladı. Antlaşma bir karşılıklı güvence antlaşması olarak Almanya'nın batı komşularıyla sınırlarını taraflarca güvence altına aldı. Harita üzerinde sınır değişmedi; Batı Avrupa'daki savaş sonrası düzen karşılıklı taahhüde bağlandı.",
+  d:"Almanya, Belçika, Fransa, Büyük Britanya ve İtalya Locarno'da karşılıklı güvence antlaşmasını imzaladı. Antlaşma bir karşılıklı güvence antlaşması olarak Almanya'nın batı komşularıyla sınırlarını taraflarca güvence altına aldı. Sınırlar değişmedi; Batı Avrupa'daki savaş sonrası düzen karşılıklı taahhüde bağlandı.",
   kaynak:"Avalon Project, 'Treaty of Mutual Guarantee between Germany, Belgium, France, Great Britain and Italy (The Locarno Pact)' https://avalon.law.yale.edu/20th_century/locarno_001.asp : imza satırı 16 Ekim 1925, Locarno (özet)",
-  ic_not_d:" · İkinci tanıklık (ORTA-AVRUPA): Avalon 'Treaty of Mutual Guarantee between Germany, Belgium, France, Great Britain and Italy' https://avalon.law.yale.edu/20th_century/locarno_001.asp : \"Done at Locarno, October 16, 1925.\"" },
+  ic_not_d:" · İkinci tanıklık (ORTA-AVRUPA): Avalon 'Treaty of Mutual Guarantee between Germany, Belgium, France, Great Britain and Italy' https://avalon.law.yale.edu/20th_century/locarno_001.asp : \"Done at Locarno, October 16, 1925.\" · LAB-3112 d’den taşındı: Harita üzerinde sınır" },
 
 { kimlik:"m-017794","toprak":false,  t:"1925-10-19",
   b:"Fransızlar Şam'ı top ve uçakla bombaladı (Suriye isyanı)",
@@ -431,7 +431,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'ABDÜLAZÎZ b. SUÛD' https://islamansiklopedisi.org.tr/abdulaziz-b-suud : \"Ürdün ve Irak sınırları ile ilgili olarak İngilizler’le anlaşmalar yaptıktan sonra, Hâşimîler’in elinde kalan şehirlerden Medine (5 Aralık 1925) ve Cidde’yi de (22 Aralık) aldı.\" ; \"Bu zaferlerden sonra 10 Ocak 1926’da Hicaz kralı ilân edildi.\"",
   ic_not_d:"Künye t=1925-12-31 yıl-düzeyi üst sınır; TDV gün veriyor (22 Aralık) → künye_sorunlari'na yazıldı. Kral Ali'nin feragat günü ayrıca bulunamadı." },
 
-{ kimlik:"m-017801","toprak":true,  t:"1926-01-01",
+{ kimlik:"m-017801","toprak":true,  t:"1926-11-01", ic_not_t:"LAB-3112: t 1926-01-01 → 1926-11-01; dayanak: in November 1926", kesinlik:"ay",
   b:"Birinci Tiran Antlaşması: Arnavutluk İtalya'nın nüfuzuna girdi",
   tur:"antlasma",
   onem:3,
@@ -446,7 +446,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Albania 28.htm : \"Zogu resisted until an uprising in the northern mountains pressured the Albanian leader to conclude the First Treaty of Tiranë with the Italians in November 1926.\" · Columbia Encyclopedia 'Zog' https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/zog (özet)",
   ic_not_d:"GÜN BULUNAMADI (Kasım 1926) — YYYY-01-01 kuralı." },
 
-{ kimlik:"m-017802","toprak":true,  t:"1926-01-01",
+{ kimlik:"m-017802","toprak":true,  t:"1926-02-01", ic_not_t:"LAB-3112: t 1926-01-01 → 1926-02-01; dayanak: 1926 yılı Şubat ayında Cağbûb’u", kesinlik:"ay",
   b:"İtalyanlar Senûsî merkezi Cağbûb'u ele geçirdi",
   tur:"toprak-kayip",
   onem:3,
@@ -574,9 +574,9 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"19 Kasım 1926 (foundingdocs.gov.au: komite toplantıları 27 Ekim–19 Kasım)",
   yer:"Londra", yer_id:"Londra",
   yer_kon:[51.51, -0.13],
-  d:"Londra'daki 1926 İmparatorluk Konferansı'nın Balfour komitesi, Britanya ile dominyonları (Kanada, Avustralya, Yeni Zelanda, Güney Afrika, İrlanda Serbest Devleti, Newfoundland) statüce eşit, birbirine bağımlı olmayan özerk topluluklar olarak tanımladı. Rapor konferansça tümüyle kabul edildi; dominyonların dış işlerinde bağımsızlaşmasının anayasal zemini oldu. Haritada sınır değişmez, egemenlik niteliği değişir.",
+  d:"Londra'daki 1926 İmparatorluk Konferansı'nın Balfour komitesi, Britanya ile dominyonları (Kanada, Avustralya, Yeni Zelanda, Güney Afrika, İrlanda Serbest Devleti, Newfoundland) statüce eşit, birbirine bağımlı olmayan özerk topluluklar olarak tanımladı. Rapor konferansça tümüyle kabul edildi; dominyonların dış işlerinde bağımsızlaşmasının anayasal zemini oldu.",
   kaynak:"National Archives of Australia / Museum of Australian Democracy, Documenting a Democracy 'Balfour Declaration 1926' https://www.foundingdocs.gov.au/item-sdid-95.html : komite 15 toplantıda 27 Ekim–19 Kasım arasında çalıştı; rapor 1926 konferansında tümüyle kabul edildi (özet)",
-  ic_not_d:"Gün: kaynak komitenin son toplantısını 19 Kasım (Cuma) veriyor; raporun resmî imza/kabul günü ayrıca ölçülmedi. Birleşik Krallık/İrlanda grubu aynı olayı yazmış olabilir — birleştirmede mükerrer denetlenmeli." },
+  ic_not_d:"Gün: kaynak komitenin son toplantısını 19 Kasım (Cuma) veriyor; raporun resmî imza/kabul günü ayrıca ölçülmedi. Birleşik Krallık/İrlanda grubu aynı olayı yazmış olabilir — birleştirmede mükerrer denetlenmeli. · LAB-3112 d’den taşındı: Haritada sınır değişmez, egemenlik niteliği değişir." },
 
 { kimlik:"m-017814","toprak":false,  t:"1926-12-17",
   b:"Litvanya'da askerî darbe: Smetona yönetimi ele geçirdi",
@@ -709,7 +709,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Arnavutluk': \"üç yıl sonra ise kral ilân edildi (Eylül 1928)\" · LoC Albania 29.htm : \"A new constituent assembly amended the constitution, making Albania a kingdom and transforming Zogu into Zog I\"",
   ic_not_d:"Gün 1 Eylül 1928 (Britannica «Zog I»; FRUS 1928 v.I d705) — kron-balkan 28 Eki 2026. Eski not: Ay çelişkisi: TDV Eylül, LoC kronoloji tablosu (4.htm) 'August' (meclisin dağılması ve krallık ilânı aynı cümlede). TDV esas alındı. Künyede 'Prenslik' adı bu tarihten sonra 'Krallık'tır — künye adı sorusu koordinatöre." },
 
-{ kimlik:"m-017822","toprak":true,  t:"1928-01-01",
+{ kimlik:"m-017822","toprak":true,  t:"1928-06-01", ic_not_t:"LAB-3112: t 1928-01-01 → 1928-06-01; dayanak: Pekin Haziran 1928'de alındı", kesinlik:"ay",
   b:"Milliyetçiler Pekin'i aldı; başkent Nanking'e taşındı, Kuzey Seferi tamamlandı",
   tur:"toprak-kazanc",
   onem:4,
@@ -782,9 +782,9 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"27 Ağustos 1928 (Avalon; OH)",
   yer:"Paris", yer_id:"Paris",
   yer_kon:[48.86, 2.35],
-  d:"Fransa ve ABD'nin öncülüğündeki pakt Paris'te on beş devlet tarafından imzalandı. Taraflar savaşı ulusal politika aracı olarak reddetti ve anlaşmazlıkları barışçı yollarla çözmeyi üstlendi. Harita üzerinde doğrudan bir sınır değişikliği yaratmadı.",
+  d:"Fransa ve ABD'nin öncülüğündeki pakt Paris'te on beş devlet tarafından imzalandı. Taraflar savaşı ulusal politika aracı olarak reddetti ve anlaşmazlıkları barışçı yollarla çözmeyi üstlendi. Doğrudan bir sınır değişikliği yaratmadı.",
   kaynak:"OH Milestones 'The Kellogg-Briand Pact, 1928' https://history.state.gov/milestones/1921-1936/kellogg : “The Kellogg-Briand Pact was an agreement to outlaw war signed on August 27, 1928” · Avalon https://avalon.law.yale.edu/20th_century/kbpact.asp (imza tarihi, özet)",
-  ic_not_d:"OH sayfası 'retired' (bakımsız) olarak işaretli; tarih Avalon metniyle teyitli." },
+  ic_not_d:"OH sayfası 'retired' (bakımsız) olarak işaretli; tarih Avalon metniyle teyitli. · LAB-3112 d’den taşındı: Harita üzerinde doğrudan" },
 
 { kimlik:"m-017831","toprak":false,  t:"1928-12-10",
   b:"MHDP 7. Kurultayı: sol kanat kazandı, Moğolistan'da kollektifleştirme dönemi başladı",
@@ -1485,7 +1485,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'FAYSAL I' https://islamansiklopedisi.org.tr/faysal-i : \"30 Haziran 1930’da İngiltere ile imzaladığı yeni bir antlaşma ile de Irak’ın bağımsızlığına kavuşmasını sağladı. 3 Ekim 1932’de ülkesinin Milletler Cemiyeti’ne kabul edilmesini temin eden Faysal, İngiltere’ye giderken uğradığı İsviçre’nin Bern şehrinde 8 Eylül 1933 tarihinde kalp sektesinden öldü.\"",
   ic_not_d:"Z7 (ZAMAN-Z7-1008) ekledi. Başlıktaki 'İngiliz mandası sona erdi' TDV'nin 'Irak’ın bağımsızlığına kavuşmasını sağladı' cümlesinin karşılığıdır. Taraf yalnız irak-kralligi: başlıkta İngiltere adı geçtiği için ingiltere tarafı eklenmedi (2s TARAF sahte kapanış tuzağı, ONCE1281-2I-MADDE-1005)." },
 
-{ kimlik:"m-017885","toprak":false,  t:"1933-01-01",
+{ kimlik:"m-017885","toprak":false,  t:"1933-11-01", ic_not_t:"LAB-3112: t 1933-01-01 → 1933-11-01; dayanak: k: TDV Afganistan «Kasım 1933'te şahsî bir düşmanı tarafından öldürülen Nâdir Şah'ın yerine ... oğlu Zâhir Şah geçti»", kesinlik:"ay",
   b:"Nâdir Şah öldürüldü, oğlu Zâhir Şah tahta çıktı",
   tur:"hanedan",
   onem:4,
@@ -1545,7 +1545,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'SUUDİ ARABİSTAN' https://islamansiklopedisi.org.tr/suudi-arabistan (özet: 1933'te petrol imtiyazı Amerikan şirketine verildi) · Saudi Aramco 'Our history' https://www.aramco.com/en/about-us/our-history (özet: 1933 imtiyaz antlaşması, SOCAL)",
   ic_not_d:"Gün hiçbir açılan kaynakta yok → YYYY-01-01. TDV Abdülazîz maddesi imtiyazları '1936 ve 1939' diye veriyor — TDV iki maddesi arasında çelişki (1933 imtiyaz, 1936/1939 ek imtiyazlar olabilir), bildirildi. İmza yeri (Cidde) kaynakta yok." },
 
-{ kimlik:"m-017889","toprak":false,  t:"1933-01-01",
+{ kimlik:"m-017889","toprak":false,  t:"1933-12-01", ic_not_t:"LAB-3112: t 1933-01-01 → 1933-12-01; dayanak: d: «Aralık 1933'te öldü»; gun alanı: «Aralık 1933 (gün açılan kaynakta yok)»", kesinlik:"ay",
   b:"13. Dalai Lama öldü; Reting Rinpoçe naip oldu",
   tur:"hanedan",
   onem:4,
@@ -2976,7 +2976,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Irish Statute Book, 'Constitution of Ireland' https://www.irishstatutebook.ie/eli/cons/en/html : “Enacted by the People 1st July, 1937 In operation as from 29th December, 1937” · Madde 48: Saorstát Éireann anayasası “are hereby repealed”",
   ic_not_d:"Künye adı 'İrlanda Serbest Devleti' ve penceresi 1945'e uzanıyor; 1937 sonrası Éire için ayrı künye yok — kunye_sorunlari'na bak." },
 
-{ kimlik:"m-018001","toprak":false,  t:"1938-01-01",
+{ kimlik:"m-018001","toprak":false,  t:"1938-06-01", ic_not_t:"LAB-3112: t 1938-01-01 → 1938-06-01; dayanak: In June the merchants", kesinlik:"ay",
   b:"Kuveyt'te Meclis Hareketi: seçilmiş yasama meclisi kuruldu",
   tur:"rejim",
   onem:3,
@@ -2984,7 +2984,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kapsam:"ic",
   etiket:["rejim", "meclis", "konu-siyasi"],
   taraflar:["kuveyt"],
-  gun:"1938 (seçimler Haziran; gün kaynakta yok) — LOC Country Studies",
+  gun:"Haziran 1938 (gün kaynakta yok) — LOC Country Studies",
   yer:"Kuveyt", yer_id:"Kuveyt",
   yer_kon:[29.37, 47.98],
   d:"Ekonomik buhran ve Suudi ambargosu ortasında tüccarlar yeni petrol gelirlerinin hânedan tekelinde kalmaması için reform istedi; Haziran'da yasama meclisi seçimi yaptılar. Meclis altı ay yönetimde kaldıktan sonra emir ve kabile destekçilerince dağıtıldı.",
@@ -4434,7 +4434,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM 'Bulgaria' https://encyclopedia.ushmm.org/content/en/article/bulgaria : \"Bulgaria received German authorization to occupy most of Greek Thrace, Yugoslav Macedonia, and Pirot County in eastern Serbia.\" · LoC Country Study Bulgaria 'World War II' http://countrystudies.us/bulgaria/19.htm : \"Bulgarian occupation (but not accession) of Thrace and Macedonia, which Bulgarian troops took from Greece and Yugoslavia respectively in April 1941.\"",
   ic_not_d:"GÜN BULUNAMADI (Nisan 1941). LoC 'occupation (but not accession)' der, Avalon Bulgar mütarekesi ise 'legislative and administrative provisions relating to the annexation' der — hukukî statü tartışmalı, tur 'isgal' seçildi." },
 
-{ kimlik:"m-018145","toprak":true,  t:"1941-01-01",
+{ kimlik:"m-018145","toprak":true,  t:"1941-03-01", ic_not_t:"LAB-3112: t 1941-01-01 → 1941-03-01; dayanak: Mart 1941 Aden'den geri alma seferi", kesinlik:"ay",
   b:"İngilizler Aden'den çıkarmayla İngiliz Somalisi'ni geri aldı",
   tur:"toprak-kayip",
   onem:3,
@@ -5619,7 +5619,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Alman birlikleri Toulon'a girerken Fransız komutanlar filonun büyük kısmını batırdı; yalnız birkaç gemi Kuzey Afrika limanlarına kaçabildi. Vichy'nin elinde kalan son askerî güç de böylece ortadan kalktı.",
   kaynak:"FRUS 1942 vol. III, doc. 418, dipnot https://history.state.gov/historicaldocuments/frus1942v03/d418 : “Most of the French Fleet was scuttled on November 27, 1942, as German troops entered Toulon.”" },
 
-{ kimlik:"m-018265","toprak":true,  t:"1943-01-01",
+{ kimlik:"m-018265","toprak":true,  t:"1943-11-01", ic_not_t:"LAB-3112: t 1943-01-01 → 1943-11-01; dayanak: 'November, 1943'", kesinlik:"ay",
   b:"Kahire Konferansı: Mançurya, Tayvan ve Peskadorlar'ın Çin'e iadesi kararlaştırıldı",
   tur:"diplomasi",
   onem:4,
@@ -5660,9 +5660,9 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"14-24 Ocak 1943 (OH)",
   yer:"Kazablanka (Enfa)",
   yer_kon:[33.57, -7.63],
-  d:"ABD Başkanı Roosevelt ile İngiltere Başbakanı Churchill Kazablanka'da savaş stratejisini görüştü. Konferans sırasında Sultan V. Muhammed Roosevelt ile görüştü; TDV'ye göre sultanın Amerikalılar nezdindeki diplomatik girişimleri bu tarihten sonra sürdü.",
+  d:"ABD Başkanı Roosevelt ile İngiltere Başbakanı Churchill Kazablanka'da savaş stratejisini görüştü. Konferans sırasında Sultan V. Muhammed Roosevelt ile görüştü; sultanın Amerikalılar nezdindeki diplomatik girişimleri bu tarihten sonra sürdü.",
   kaynak:"OH 'The Casablanca Conference, 1943' https://history.state.gov/milestones/1937-1945/casablanca (özet: konferans 14-24 Ocak 1943) · TDV 'MUHAMMED V' https://islamansiklopedisi.org.tr/muhammed-v : \"II. Dünya Savaşı esnasında müttefik ülkelerin Dârülbeyzâ’da (Kazablanka) düzenlediği konferans sırasında Amerika Birleşik Devletleri Başkanı Franklin D. Roosevelt ile görüştü\"",
-  ic_not_d:"t = konferansın açılış günü; sultan-Roosevelt görüşmesinin günü okunmadı." },
+  ic_not_d:"t = konferansın açılış günü; sultan-Roosevelt görüşmesinin günü okunmadı. · LAB-3112 d’den taşındı: TDV'ye göre" },
 
 { kimlik:"m-018268","toprak":false,  t:"1943-01-20",
   b:"Şili Mihver devletleriyle diplomatik ilişkileri kesti",

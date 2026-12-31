@@ -193,7 +193,7 @@ window.KRONOLOJI_ARABISTAN = [
 { kimlik:"m-013087","toprak":false,  taraflar:["yemen-zeydi"], t:"1702-01-01", b:"Osmanlı, İmam Mehdî'ye elçi gönderdi", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"],
   
-  d:"Basra valisi Süleyman Paşa'nın Yemen İmamı Mehdî'ye elçi göndermesi, iki taraf arasında Osmanlı'nın Yemen'den çekilmesinden altmış yedi yıl sonra bile hâlâ diplomatik temasın sürdüğünü gösteriyor.",
+  d:"Cidde valisi Süleyman Paşa'nın Yemen İmamı Mehdî'ye elçi göndermesi, iki taraf arasında Osmanlı'nın Yemen'den çekilmesinden altmış yedi yıl sonra bile hâlâ diplomatik temasın sürdüğünü gösteriyor.", ic_not_d:"LAB-3112 düzeltme: «Basra» → «Cidde»; dayanak: TDV yemen: «Cidde Valisi Süleyman Paşa’nın 1114’te (1702) Yemen İmamı Mehdî’ye elçi yollaması»",
   kaynak:"TDV `yemen`: 'Cidde Valisi Süleyman Paşa’nın 1114’te (1702) Yemen İmamı Mehdî’ye elçi yollamasına karşılık imam da İstanbul’a hediyelerle elçi gönderdi (Defterdar Sarı Mehmed Paşa, s. 755).'", yer_id:"Sana" },
 
 // ── 1702-1849 arası: imametin kendi iç tarihi (art arda gelen imamlar,
@@ -203,7 +203,7 @@ window.KRONOLOJI_ARABISTAN = [
 { taraflar: ["osmanli", "yemen-zeydi"], kimlik:"m-015465","toprak":true,  t:"1849-01-01", b:"İkinci Osmanlı dönemi başladı — Tihâme kıyısı yeniden alındı", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri"],
   yer_id:"Hudeyde",
-  d:"Osmanlı, 214 yıl aradan sonra Yemen'e döndü ve kıyı şeridini (Hudeyde dahil) yeniden ele geçirdi; ama TDV'nin kendi ifadesiyle San'a'yı ele geçirme çabası bu ilk yılda başarısız oldu — iç yayla imametin elinde kalmaya devam etti, tam fetih ancak 1872'de tamamlanacaktı.", ic_not_d:"Tarih yerlesimler.js'teki Hudeyde kaydıyla (1849-01-01) birebir örtüşüyor.",
+  d:"Osmanlı, 214 yıl aradan sonra Yemen'e döndü ve kıyı şeridini (Hudeyde dahil) yeniden ele geçirdi; ama San'a'yı ele geçirme çabası bu ilk yılda başarısız oldu — iç yayla imametin elinde kalmaya devam etti, tam fetih ancak 1872'de tamamlanacaktı.", ic_not_d:"Tarih yerlesimler.js'teki Hudeyde kaydıyla (1849-01-01) birebir örtüşüyor. · LAB-3112 d’den taşındı: TDV'nin kendi ifadesiyle",
   kaynak:"TDV `yemen`: 1849: San'a ele geçirme çabası başarısız oldu. — data/yerlesimler.js Hudeyde kaydıyla (1281-1849 'yemen', sonra kayıt yok) çapraz doğrulandı." },
 
 {"kimlik":"m-016012","toprak":true,"taraflar":["yemen-zeydi"],"t":"1872-04-25","b":"Ahmed Muhtar Paşa San'a'yı aldı — Yemen vilâyeti kuruldu","tur":"toprak-kayip","onem":5,"dunya":3,"kapsam":"dis","etiket":["toprak-kayip","savas","idari","konu-askeri","konu-idari"],"yer_id":"Sana","d":"Ahmed Muhtar Paşa'nın seferiyle San'a bu kez kesin olarak Osmanlı'nın eline geçti ve 1864 Tanzimat vilâyet düzenine göre bir Yemen vilâyeti kuruldu — imamet, 1918'e kadar sürecek 46 yıllık ikinci ve son doğrudan Osmanlı hâkimiyeti dönemine girdi.","ic_not_d":"Gün yerlesimler.js’teki San’a kaydıyla aynı (1872-04-25).","kaynak":"TDV `yemen`: 1871: Ahmed Muhtar Paşa San'a'yı aldı, vilâyet düzeni kurdu. — data/yerlesimler.js Sana kaydıyla (1872-04-01) çapraz doğrulandı; bir yıllık fark TDV'nin sefer başlangıcı/şehrin düşüşü ayrımından kaynaklanıyor olabilir, ÇÖZÜLMEDİ.","kesinlik":"ay","ic_not_gun":"San’a’nın alındığı 25 Nisan 1872’de bildirildi (Akgül, Sabancı Üniversitesi tezi 2014, s. 67, okundu). 8 Nisan tarihli rapor, 24 Mart gecesi yola çıkan taburun Münfak Kalesi’ni aldığını ve şehre 8 saat kaldığını anlatır (Akalın ve Şimşek, ÇTTAD XVII/34, 2017, s. 29, okundu); 8 Nisan haberin günüdür. Giriş Münfak’tan sonradır, 25 Nisan en geç uçtur · GUN-BEYAN-3112"},
@@ -223,7 +223,7 @@ window.KRONOLOJI_ARABISTAN = [
 { kimlik:"m-016631","toprak":false,  taraflar:["yemen-zeydi"], t:"1902-01-01", b:"İmam Yahyâ Hamîdüddin ayaklanmayı başlattı", tur:"isyan",
   onem:5, dunya:2, kapsam:"ic", etiket:["isyan","hukumdar","konu-isyan","konu-hanedan"],
   
-  d:"Hamîdüddin hanedanının kurucusu İmam Yahyâ, Osmanlı idaresine karşı geniş çaplı bir ayaklanma başlattı — bu, imametin son ve en kalıcı önderi olacak, 1948'e kadar (site ufkunun ötesinde) Yemen'i yönetecek bir liderin ilk hamlesiydi.",
+  d:"Hamîdüddin hanedanının kurucusu İmam Yahyâ, Osmanlı idaresine karşı geniş çaplı bir ayaklanma başlattı — bu, imametin son ve en kalıcı önderi olacak, 1948'e kadar Yemen'i yönetecek bir liderin ilk hamlesiydi.", ic_not_d:"LAB-3112 d’den taşındı: (site ufkunun ötesinde)",
   kaynak:"TDV `yemen`: '1902’de İmam Yahyâ Hamîdüddin’in başlattığı ayaklanma sırasında Yemen Valisi Fâik Paşa San‘a’da kuşatıldı.'", yer_id:"Sana" },
 
 { kimlik:"m-016677","toprak":true,  taraflar:["yemen-zeydi"], t:"1905-04-01", b:"İmam Yahyâ San'a'yı kuşatıp ele geçirdi", tur:"toprak-kazanc",
@@ -253,7 +253,7 @@ window.KRONOLOJI_ARABISTAN = [
 { kimlik:"m-017518","toprak":true,  taraflar:["yemen-zeydi"], t:"1920-01-01", b:"İmam Yahyâ, Mütevekkilî Krallığı'nı ilan etti", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
   
-  d:"İmam Yahyâ, artık hiçbir dış hâkimiyete bağlı olmayan imametini resmen 'Mütevekkilî Krallığı' (el-Memleketü'l-Mütevekkiliyye) olarak ilan etti — Zeydî imametin 1023 yıllık tarihindeki son ve site ufkunun (1923) ötesine, 1962'ye kadar sürecek evresi başladı.",
+  d:"İmam Yahyâ, artık hiçbir dış hâkimiyete bağlı olmayan imametini resmen 'Mütevekkilî Krallığı' (el-Memleketü'l-Mütevekkiliyye) olarak ilan etti — Zeydî imametin 1023 yıllık tarihindeki son ve 1962'ye kadar sürecek evresi başladı.", ic_not_d:"LAB-3112 d’den taşındı: site ufkunun (1923) ötesine,",
   kaynak:"TDV `yemen`: 1920: İmam Yahyâ bağımsız Mütevekkilî Krallığını kurdu.", yer_id:"Sana" },
 
 // ═══════════════════════ UMMAN (YA'RUBÎ / BÛ SAÎD) SULTANLIĞI (1624-1923) ═══
@@ -323,7 +323,7 @@ window.KRONOLOJI_ARABISTAN = [
 { taraflar: ["umman"], kimlik:"m-013627","toprak":false,  t:"1749-06-10", b:"Bû Saîd hanedanı resmen kuruldu", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"",
-  d:"Ahmed b. Saîd'in imamet makamını resmen ve kalıcı olarak devralmasıyla, bugüne (site ufkunun ötesine, 2020'lere) kadar sürecek Bû Saîd hanedanı kuruldu.", ic_not_d:"Tarih devletler.js'teki `umman` künyesinin kendi f: alanıyla birebir aynıdır.",
+  d:"Ahmed b. Saîd'in imamet makamını resmen ve kalıcı olarak devralmasıyla, bugüne kadar sürecek Bû Saîd hanedanı kuruldu.", ic_not_d:"Tarih devletler.js'teki `umman` künyesinin kendi f: alanıyla birebir aynıdır. · LAB-3112 d’den taşındı: (site ufkunun ötesine, 2020'lere)",
   kaynak:"devletler.js `umman` künyesi: '{ t:\"1749-06-10\", tur:\"hukumdar\", b:\"Bû Saîd hanedanı kuruldu\" }' — TDV `uman` maddesiyle uyumlu.", kapsam_genis:true },
 
 { kimlik:"m-013901","toprak":false,  taraflar:["umman"], t:"1775-01-01", b:"Kerim Han Zend'in Basra kuşatmasında Osmanlı'ya yardım", tur:"ittifak",

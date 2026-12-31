@@ -59,8 +59,8 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-010131","toprak":true,  odak_yer:["Arras"], t:"1482-12-23", devlet:"fransa", devletler:["fransa","almanya"], sinir_id:"",
   b:"Arras Antlaşması — Burgonya mirasının paylaşılması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","konu-siyasi","fransa","almanya","burgonya"],
-  ic_not_ham_d:"Burgonya Düşesi Marie'nin 27 Mart 1482'deki ölümünün ardından Fransa ile Maximilian arasında imzalanan Arras Antlaşması, Franş-Konte, Artois, Mâconnais ve Auxerrois'yı Marguerite'in çeyizi olarak Fransa'ya bağladı; Pikardiya ile Burgonya dükalığı zımnen XI. Louis'ye bırakıldı. Bir katalog kaydı antlaşmayı 24 Aralık diye tarihliyor. Maximilian'ın tarafı atlasta 'almanya' künyesiyle gösterildi.", d:"Burgonya Düşesi Marie'nin 27 Mart 1482'deki ölümünün ardından Fransa ile Maximilian arasında imzalanan Arras Antlaşması, Franş-Konte, Artois, Mâconnais ve Auxerrois'yı Marguerite'in çeyizi olarak Fransa'ya bağladı; Pikardiya ile Burgonya dükalığı zımnen XI. Louis'ye bırakıldı. Bir katalog kaydı antlaşmayı 24 Aralık diye tarihliyor.",
-  kaynak:"NDB 16 (1990), 'Maximilian I.' (Wiesflecker), deutsche-biographie.de/pnd118579371.html — «wurden im Frieden von Arras (23.12.1482) als Mitgift Margarethes an Frankreich abgetreten»", ic_not_d:"DUNYA-1102 hücre 4 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Larousse, Dictionnaire de l'Histoire de France · Britannica 'Mary, duchess of Bu) dayanak olamaz, değiştirildi. 23 Aralik 1482 NDB ile dogru (Biblissima 24 Aralik'a karsi NDB 23). Encyclopedia.com 'Mary of Burgundy' antlasmayi 1483 yazar: kaynak celiskisi. Icerik: Burgonya, Picardie ve Artois Margarete'nin cehizi olarak Fransa'ya gitti ('Burgonya mirasinin paylasimi' baslik olarak yuvarlak)." },
+  ic_not_ham_d:"Burgonya Düşesi Marie'nin 27 Mart 1482'deki ölümünün ardından Fransa ile Maximilian arasında imzalanan Arras Antlaşması, Franş-Konte, Artois, Mâconnais ve Auxerrois'yı Marguerite'in çeyizi olarak Fransa'ya bağladı; Pikardiya ile Burgonya dükalığı zımnen XI. Louis'ye bırakıldı. Bir katalog kaydı antlaşmayı 24 Aralık diye tarihliyor. Maximilian'ın tarafı atlasta 'almanya' künyesiyle gösterildi.", d:"Burgonya Düşesi Marie'nin 27 Mart 1482'deki ölümünün ardından Fransa ile Maximilian arasında imzalanan Arras Antlaşması, Franş-Konte, Artois, Mâconnais ve Auxerrois'yı Marguerite'in çeyizi olarak Fransa'ya bağladı; Pikardiya ile Burgonya dükalığı zımnen XI. Louis'ye bırakıldı.",
+  kaynak:"NDB 16 (1990), 'Maximilian I.' (Wiesflecker), deutsche-biographie.de/pnd118579371.html — «wurden im Frieden von Arras (23.12.1482) als Mitgift Margarethes an Frankreich abgetreten»", ic_not_d:"DUNYA-1102 hücre 4 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Larousse, Dictionnaire de l'Histoire de France · Britannica 'Mary, duchess of Bu) dayanak olamaz, değiştirildi. 23 Aralik 1482 NDB ile dogru (Biblissima 24 Aralik'a karsi NDB 23). Encyclopedia.com 'Mary of Burgundy' antlasmayi 1483 yazar: kaynak celiskisi. Icerik: Burgonya, Picardie ve Artois Margarete'nin cehizi olarak Fransa'ya gitti ('Burgonya mirasinin paylasimi' baslik olarak yuvarlak). · LAB-3112 d’den taşındı: Bir katalog kaydı antlaşmayı 24 Aralık diye tarihliyor." },
 
 { kimlik:"m-010287","toprak":true,  odak_yer:["Melîle"], t:"1497-09-17", devlet:"ispanya", devletler:["ispanya","merini"], sinir_id:"dg5-es-ma-melilla",
   b:"Melilla'nın alınması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
@@ -84,7 +84,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-010896","toprak":true,  odak_yer:["Bretanya"], t:"1532-08-01", kesinlik:"ay", gun:"Ağustos 1532 (gün yazılmadı)", devlet:"fransa", devletler:["fransa","bretanya"], sinir_id:"",
   b:"Bretanya'nın Fransa tacına bağlanması (Birleşme Fermanı)", tur:"bolunme", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["konu-siyasi","fransa","bretanya"],
-  d:"Nantes'ta çıkarılan Birleşme Fermanı Bretanya dükalığını Fransa tacına ebediyen bağladı; Bretanya'nın vergi rızası ve adalet düzeni gibi hakları korundu. Kaynak ayı veriyor (Ağustos 1532), günü vermiyor; tarih ay düzeyindedir.",
+  d:"Nantes'ta çıkarılan Birleşme Fermanı Bretanya dükalığını Fransa tacına ebediyen bağladı; Bretanya'nın vergi rızası ve adalet düzeni gibi hakları korundu.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak ayı veriyor (Ağustos 1532), günü vermiyor; tarih ay düzeyindedir.",
   ic_not:"KAYNAK-1223: eski 1532-01-01 (yıl yer tutucusu) → 1532-08 (ay). Ferman metni yalnız «août 1532» verir; 1 sayısı ay yer tutucusudur.",
   kaynak:"Loire-Atlantique Departman Arşivleri 'Édit d'union 1532' (asıl belge: Archives nationales AE/II/587) · Édit d'Union metni: «Lettres patentes d'août 1532»" },
 
@@ -109,7 +109,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-011920","toprak":true,  odak_yer:["Calais"], t:"1598-05-02", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-guneyhol-fr-1",
   b:"Vervins Barışı — İspanya Pikardiya'daki kaleleri Fransa'ya geri verdi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","konu-siyasi","fransa","ispanya"],
-  d:"Fransa ile İspanya Vervins'te barış imzaladı. II. Felipe Pikardiya'daki bir dizi kaleyi Fransa'ya geri verdi ve antlaşma Cateau-Cambrésis düzenini teyit etti. Geri verilen kalelerin adları okunabilir bir kaynakta bulunamadı.",
+  d:"Fransa ile İspanya Vervins'te barış imzaladı. II. Felipe Pikardiya'daki bir dizi kaleyi Fransa'ya geri verdi ve antlaşma Cateau-Cambrésis düzenini teyit etti.", ic_not_d:"LAB-3112 d’den taşındı: Geri verilen kalelerin adları okunabilir bir kaynakta bulunamadı.",
   kaynak:"BnF katalog kaydı cb11978828t · Larousse Encyclopédie 'traité de Vervins'" },
 
 { kimlik:"m-011973","toprak":true,  odak_yer:["Bourg-en-Bresse"], t:"1601-01-17", devlet:"fransa", devletler:["fransa","savoya"], taraflar:["savoya","fransa"], sinir_id:"dg5-fr-ch-jura-1",
@@ -139,7 +139,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-012706","toprak":true,  t:"1668-05-02", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-guneyhol-fr-1",
   b:"Aachen Barışı — Fransa ile İspanya arasında İspanyol Hollandası sınırının değişmesi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Lille",
   etiket:["sinir","antlasma","konu-siyasi","fransa","ispanya"],
-  d:"Fransa ile İspanya arasında imzalanan Aachen Barışı İspanyol Hollandası ile Fransa arasındaki sınırı değiştirdi. Güney Hollanda–Fransa sınırı 1659, 1668, 1678 ve 1697 barışlarıyla defalarca değişti; bu hatların koordinatı haritada yoktur.",
+  d:"Fransa ile İspanya arasında imzalanan Aachen Barışı İspanyol Hollandası ile Fransa arasındaki sınırı değiştirdi. Güney Hollanda–Fransa sınırı 1659, 1668, 1678 ve 1697 barışlarıyla defalarca değişti.", ic_not_d:"LAB-3112 d’den taşındı: değişti; bu hatların koordinatı haritada yoktur.",
   kaynak:"Aachen Antlaşması metni (Digithèque MJP, 1668aix)" },
 
 { kimlik:"m-012785","toprak":true,  t:"1678-09-17", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-fr-ch-jura-1",
@@ -163,13 +163,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-013718","toprak":true,  t:"1760-03-24", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","fransa"], sinir_id:"dg5-sa-fr-2",
   b:"Torino Antlaşması — Fransa ile Sardinya arasındaki sınırın düzenlenmesi", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Torino",
   etiket:["sinir","antlasma","konu-siyasi","sardinya-piyemonte","fransa"],
-  d:"Fransa ile Sardinya Krallığı, Savoy ve Nice kontluğu boyunca uzanan ortak sınırlarını Torino'da imzalanan antlaşmayla düzenledi. Bu hat 1792'de Savoy'un Fransa'ya katılmasına kadar sürdü; koordinatı haritada yoktur.",
+  d:"Fransa ile Sardinya Krallığı, Savoy ve Nice kontluğu boyunca uzanan ortak sınırlarını Torino'da imzalanan antlaşmayla düzenledi. Bu hat 1792'de Savoy'un Fransa'ya katılmasına kadar sürdü.", ic_not_d:"LAB-3112 d’den taşındı: sürdü; koordinatı haritada yoktur.",
   kaynak:"Torino Antlaşması 1760 metni (Digithèque MJP, 1760turin; Wenck derlemesi) · BnF katalog kaydı" },
 
 { kimlik:"m-013778","toprak":true,  odak_yer:["Nancy"], ic_not_odak:"ODAK-3112: Lorraine'in merkezi Nancy", t:"1766-02-23", devlet:"fransa", devletler:["fransa","almanya"], sinir_id:"dg5-fr-de-1",
   b:"Lorraine Fransa'ya katıldı — Stanislas'ın ölümü", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa","almanya"],
-  d:"Lorraine Dükü Stanislas Lunéville'de öldü ve düklük ertesi gün Fransız kralı adına ele geçirildi. Lorraine'in katılmasıyla Fransa'nın Alman devletleriyle olan kuzeydoğu sınırı değişti; bu hattın koordinatı haritada yoktur.",
+  d:"Lorraine Dükü Stanislas Lunéville'de öldü ve düklük ertesi gün Fransız kralı adına ele geçirildi. Lorraine'in katılmasıyla Fransa'nın Alman devletleriyle olan kuzeydoğu sınırı değişti.", ic_not_d:"LAB-3112 d’den taşındı: değişti; bu hattın koordinatı haritada yoktur.",
   kaynak:"Musée Lorrain (Nancy)" },
 
 { kimlik:"m-014205","toprak":true,  odak_yer:["Cenevre"], t:"1792-11-27", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","sardinya-piyemonte"], sinir_id:"dg5-sa-ch-3",
@@ -187,10 +187,10 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014322","toprak":true,  odak_yer:["Chiavenna","Bormio"], t:"1797-10-10", devlet:"isvicre", devletler:["isvicre","milano-dukaligi"], sinir_id:"dg5-it-ch-1",
   b:"Valtellina, Chiavenna ve Bormio'nun Cisalpin Cumhuriyeti'ne katılması", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","isvicre","milano-dukaligi"],
-  d:"Napolyon, Graubünden'e tâbi Valtellina, Chiavenna ve Bormio'yu Cisalpin Cumhuriyeti'ne kattı; Graubünden bu toprakları kaybetti. Bu dönemin sınır hattının koordinatı haritada yoktur.",
+  d:"Napolyon, Graubünden'e tâbi Valtellina, Chiavenna ve Bormio'yu Cisalpin Cumhuriyeti'ne kattı; Graubünden bu toprakları kaybetti.", ic_not_d:"LAB-3112 d’den taşındı: Bu dönemin sınır hattının koordinatı haritada yoktur.",
   kaynak:"HLS 'Veltlin'" },
 
-{"kimlik":"m-014399","toprak":true,"odak_yer":["Paris"],"t":"1801-02-09","devlet":"fransa-cumhuriyet","devletler":["fransa-cumhuriyet","almanya"],"sinir_id":"dg5-fr-de-2","b":"Lunéville Antlaşması: Almanya İmparatorluğu Ren'in sol yakasını Fransa'ya bıraktı","tur":"antlasma","onem":5,"dunya":4,"kapsam":"dis","yer_id":"","etiket":["sinir","antlasma","konu-siyasi","fransa-cumhuriyet","almanya","habsburg"],"d":"Fransa ile Kutsal Roma İmparatorluğu arasındaki Lunéville Antlaşması, Ren'in sol yakasını Fransa'ya bıraktı ve Fransa–Almanya sınırını Ren nehrine taşıdı. Bu hat 1814'e kadar sürdü; bugünkü sınırın yalnız Alsas kesimindeki Ren parçası onunla çakışır, geri kalanının koordinatı haritada yoktur. Bu antlaşmayla Ren'in sol yakası (Köln, Aachen, Koblenz, Trier) Fransa'ya geçti.","kaynak":"Lunéville Antlaşması metni (Digithèque MJP, 1801luneville) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Traité de Lunéville, 9 février 1801, md. VI — Digithèque MJP (mjp.univ-perp.fr/traites/1801luneville.htm)"},
+{"kimlik":"m-014399","toprak":true,"odak_yer":["Paris"],"t":"1801-02-09","devlet":"fransa-cumhuriyet","devletler":["fransa-cumhuriyet","almanya"],"sinir_id":"dg5-fr-de-2","b":"Lunéville Antlaşması: Kutsal Roma İmparatorluğu Ren'in sol yakasını Fransa'ya bıraktı", "ic_not_b":"LAB-3112 düzeltme: «Almanya» → «Kutsal Roma»; dayanak: d aynı maddede Kutsal Roma İmparatorluğu; Lunéville 1801","tur":"antlasma","onem":5,"dunya":4,"kapsam":"dis","yer_id":"","etiket":["sinir","antlasma","konu-siyasi","fransa-cumhuriyet","almanya","habsburg"],"d":"Fransa ile Kutsal Roma İmparatorluğu arasındaki Lunéville Antlaşması, Ren'in sol yakasını Fransa'ya bıraktı ve Fransa–Almanya sınırını Ren nehrine taşıdı. Bu hat 1814'e kadar sürdü; bugünkü sınırın yalnız Alsas kesimindeki Ren parçası onunla çakışır. Bu antlaşmayla Ren'in sol yakası (Köln, Aachen, Koblenz, Trier) Fransa'ya geçti.", "ic_not_d":"LAB-3112 d’den taşındı: çakışır, geri kalanının koordinatı haritada yoktur.","kaynak":"Lunéville Antlaşması metni (Digithèque MJP, 1801luneville) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Traité de Lunéville, 9 février 1801, md. VI — Digithèque MJP (mjp.univ-perp.fr/traites/1801luneville.htm)"},
 
 
 { kimlik:"m-014431","toprak":true,  odak_yer:["Torino"], ic_not_odak:"ODAK-3112: Piyemonte'nin merkezi", t:"1802-09-11", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","sardinya-piyemonte"], sinir_id:"dg5-it-ch-3",
@@ -214,7 +214,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014739","toprak":true,  t:"1814-05-30", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"d1923-fr-ch",
   b:"Birinci Paris Antlaşması — Fransa–İsviçre sınırının bugünkü hattı", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"Paris",
   etiket:["sinir","antlasma","konu-siyasi","fransa-cumhuriyet","isvicre","sardinya-piyemonte"],
-  d:"Napolyon'un yenilgisinden sonra imzalanan Birinci Paris Antlaşması Fransa'nın sınırlarını yeniden çizdi ve İsviçre Konfederasyonu'nun bağımsızlığını bugünküne büyük ölçüde benzeyen sınırlarla tanıdı. 1815 bildirisi, 1818 Bern sözleşmesi ve 1824 Neuchâtel tutanağı hattı tamamladı; 1862 Dappes takası dışında bu hat yaklaşık 140 yıl değişmedi. ABD Dışişleri çalışması antlaşmanın gününü bir yerde 20 Mayıs olarak veriyor; İsviçre Tarih Sözlüğü 30 Mayıs diyor. Bu antlaşmayla Nice (Kont Nice, 1792 sınırı dışında) Fransa'dan ayrıldı; Hulst (deniz–Meuse arası topraklar) Hollanda'ya geçti.",
+  d:"Napolyon'un yenilgisinden sonra imzalanan Birinci Paris Antlaşması Fransa'nın sınırlarını yeniden çizdi ve İsviçre Konfederasyonu'nun bağımsızlığını bugünküne büyük ölçüde benzeyen sınırlarla tanıdı. 1815 bildirisi, 1818 Bern sözleşmesi ve 1824 Neuchâtel tutanağı hattı tamamladı; 1862 Dappes takası dışında bu hat yaklaşık 140 yıl değişmedi. Bu antlaşmayla Nice (Kont Nice, 1792 sınırı dışında) Fransa'dan ayrıldı; Hulst (deniz–Meuse arası topraklar) Hollanda'ya geçti.", ic_not_d:"LAB-3112 d’den taşındı: ABD Dışişleri çalışması antlaşmanın gününü bir yerde 20 Mayıs olarak veriyor; İsviçre Tarih Sözlüğü 30 Mayıs diyor.",
   kaynak:"IBS No. 11 France–Switzerland · HLS 'Pariser Frieden' · Digithèque MJP (1814paris) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Birinci Paris Antlaşması 30 Mayıs 1814, md. 2-3, 6 ve gizli md. 3 — Digithèque MJP https://mjp.univ-perp.fr/traites/1814paris.htm" },
 
 // ── G4 (1815-06-09 → 1878-07-13) ────────────────────────────────────
@@ -303,7 +303,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-015915","toprak":true,  odak_yer:["Bayonne","İspanya"], t:"1868-07-11", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","ispanya"], sinir_id:"d1923-fr-es-dogu",
   b:"Bayonne Nihaî Akdi — Fransa–İspanya sınırının delimitasyonu tamamlandı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","fransa-cumhuriyet","ispanya"],
-  d:"Fransa ile İspanya, 1856, 1862 ve 1866 Bayonne antlaşmalarıyla parça parça çizilen Pireneler sınırını 11 Temmuz 1868 Nihaî Akdi'yle tamamladı. 1866 antlaşması Llívia'nın çevresini de tarif ediyordu. Bir İspanyol resmî yayınına göre sınır o günden beri çok az değişti.",
+  d:"Fransa ile İspanya, 1856, 1862 ve 1866 Bayonne antlaşmalarıyla parça parça çizilen Pireneler sınırını 11 Temmuz 1868 Nihaî Akdi'yle tamamladı. 1866 antlaşması Llívia'nın çevresini de tarif ediyordu. Sınır o günden beri çok az değişti.", ic_not_d:"LAB-3112 d’den taşındı: Bir İspanyol resmî yayınına göre sınır",
   kaynak:"UNTS c.1288 No. 907 (Bayonne 1866 ve Nihaî Akit 1868) · Capdevila (IGN)" },
 
 // ── G3 (1878-07-13 → 1914-07-28) ────────────────────────────────────
@@ -346,13 +346,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-017368","toprak":true,  odak_yer:["Viyana"], t:"1918-11-03", devlet:"italya", devletler:["italya","habsburg"], sinir_id:"d1918-it-ch-isgal",
   b:"Villa Giusti Ateşkesi — Güney Tirol'ün Brenner'e kadar İtalyan işgaline bırakılması", tur:"ateskes", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","ateskes","konu-siyasi","italya","habsburg","isvicre"],
-  d:"Avusturya-Macaristan ile imzalanan ateşkes, tahliye edilecek toprağın sınırını Stelvio'nun kuzeyinden Adige ve Eisach kaynaklarına, Reschen ve Brenner'e uzanan su bölümü olarak çizdi. Bu hattın gerisi Müttefik (fiilen İtalyan) işgaline bırakıldı; böylece Vinschgau'nun İsviçre ile komşu kesimi İtalya'nın fiilî sınırı oldu. Toblach ve Tarvis çevresinde ateşkes hattı sonraki antlaşma hattından ayrılır. Ateşkesin yürürlük saati kaynakta geçmiyor.",
+  d:"Avusturya-Macaristan ile imzalanan ateşkes, tahliye edilecek toprağın sınırını Stelvio'nun kuzeyinden Adige ve Eisach kaynaklarına, Reschen ve Brenner'e uzanan su bölümü olarak çizdi. Bu hattın gerisi Müttefik (fiilen İtalyan) işgaline bırakıldı; böylece Vinschgau'nun İsviçre ile komşu kesimi İtalya'nın fiilî sınırı oldu. Toblach ve Tarvis çevresinde ateşkes hattı sonraki antlaşma hattından ayrılır.", ic_not_d:"LAB-3112 d’den taşındı: Ateşkesin yürürlük saati kaynakta geçmiyor.",
   kaynak:"FRUS 1918 Supp. 1 c.1 d362 (ateşkes şartları, I.3) · d373 (imza bildirimi)" },
 
 { kimlik:"m-017381","toprak":true,  t:"1918-11-11", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","almanya"], sinir_id:"d1918-fr-de-isgal",
   b:"Compiègne Ateşkesi — Alsas-Loren'in tahliyesi ve Fransız işgali", tur:"ateskes", onem:5, dunya:4, kapsam:"dis", yer_id:"Strazburg",
   etiket:["sinir","ateskes","konu-siyasi","fransa-cumhuriyet","almanya"],
-  d:"Almanya ile imzalanan ateşkesin ikinci maddesi Belçika, Fransa, Lüksemburg ve Alsas-Loren'in kısa bir süre içinde tahliyesini ve Müttefik birliklerince işgalini öngördü. Alsas-Loren böylece 1870 sınırına kadar fiilen Fransız idaresine geçti; Alsas'ın İsviçre ile, Lorraine'in Lüksemburg ile olan sınırları da yeniden Fransa'nın fiilî sınırı oldu. Hukukî devir Versay Antlaşması'nın yürürlüğünü bekledi; antlaşmanın 51. maddesi egemenliği geriye yürür biçimde ateşkes gününden başlattı. İşgalin fiilen tamamlandığı gün kaynakta yok.",
+  d:"Almanya ile imzalanan ateşkesin ikinci maddesi Belçika, Fransa, Lüksemburg ve Alsas-Loren'in kısa bir süre içinde tahliyesini ve Müttefik birliklerince işgalini öngördü. Alsas-Loren böylece 1870 sınırına kadar fiilen Fransız idaresine geçti; Alsas'ın İsviçre ile, Lorraine'in Lüksemburg ile olan sınırları da yeniden Fransa'nın fiilî sınırı oldu. Hukukî devir Versay Antlaşması'nın yürürlüğünü bekledi; antlaşmanın 51. maddesi egemenliği geriye yürür biçimde ateşkes gününden başlattı.", ic_not_d:"LAB-3112 d’den taşındı: İşgalin fiilen tamamlandığı gün kaynakta yok.",
   kaynak:"FRUS 1918 Supp. 1 c.1 d384 (şartlar, A.2) · d420 (11 Kasım 1918 imzası) · Versay md. 51 (Avalon)" },
 
 { kimlik:"m-017525","toprak":true,  t:"1920-01-10", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","almanya"], sinir_id:"d1923-fr-de",
@@ -364,7 +364,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-017526","toprak":true,  odak_yer:["Eupen","Malmedy"], ic_not_odak:"ODAK-3112: bırakılan bölgeler", t:"1920-01-10", devlet:"belcika", devletler:["belcika","almanya"], sinir_id:"d1923-be-de",
   b:"Versay Antlaşması ile Eupen-Malmedy ve Tarafsız Moresnet Belçika'ya geçti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","belcika","almanya"],
-  d:"Versay Antlaşması'nın 32-34. maddeleri 1816'dan beri ortak yönetilen Tarafsız Moresnet'i ve Eupen ile Malmedy bölgelerini Belçika'ya bıraktı. 35. madde yedi üyeli bir komisyonu yeni hattı yerinde belirlemekle görevlendirdi. Komisyon raporunu 6 Kasım 1922'de Aachen'de tamamladı; Raeren–Kalterherberg demiryolu hattı Belçika'ya bırakıldı. Eupen-Malmedy'nin kesin devrine ilişkin Milletler Cemiyeti kararının günü okunabilir bir kaynakta bulunamadı. Bu antlaşmayla St. Vith (Malmedy Kreis'ı) Belçika'ya geçti.",
+  d:"Versay Antlaşması'nın 32-34. maddeleri 1816'dan beri ortak yönetilen Tarafsız Moresnet'i ve Eupen ile Malmedy bölgelerini Belçika'ya bıraktı. 35. madde yedi üyeli bir komisyonu yeni hattı yerinde belirlemekle görevlendirdi. Komisyon raporunu 6 Kasım 1922'de Aachen'de tamamladı; Raeren–Kalterherberg demiryolu hattı Belçika'ya bırakıldı. Bu antlaşmayla St. Vith (Malmedy Kreis'ı) Belçika'ya geçti.", ic_not_d:"LAB-3112 d’den taşındı: Eupen-Malmedy'nin kesin devrine ilişkin Milletler Cemiyeti kararının günü okunabilir bir kaynakta bulunamadı.",
   kaynak:"Versay md. 32-35 (Avalon) · IBS No. 7 Belgium–Germany · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Versay Antlaşması md. 34 — Avalon Project https://avalon.law.yale.edu/imt/partiii.asp" },
 
 { kimlik:"m-017512","toprak":true,  odak_yer:["Tarvis","İtalya"], t:"1920-07-16", devlet:"italya", devletler:["italya","avusturya-cumhuriyet"], sinir_id:"d1923-it-at",
@@ -388,7 +388,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-017602","toprak":true,  odak_yer:["İtalya","Fiume"], t:"1920-11-12", devlet:"italya", devletler:["italya","yugoslavya"], sinir_id:"d1923-it-shs",
   b:"Rapallo Antlaşması — İtalya ile SHS Krallığı arasında Julian Alpleri sınırı ve Fiume Serbest Devleti", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","italya","yugoslavya"],
-  d:"İtalya ile Sırp-Hırvat-Sloven Krallığı Rapallo'da doğu sınırlarını belirledi. Hat Peč'ten Julian Alplerinin su bölümüyle Castua'ya indi. Zara (Zadar) md. 2 ile İtalya'ya bırakılarak bir anklav oldu; md. 3 Cherso (Cres) ve Lussin adalarını, Lagosta ve Pelagosa'yı İtalya'ya, eski Avusturya-Macaristan'ın öteki bütün adalarını SHS Krallığı'na bıraktı; Fiume serbest devlet ilan edildi; hattı yerinde çizmek için karma bir komisyon kuruldu. Bu hattın koordinatı haritada yoktur: 1947 Paris Antlaşması'yla neredeyse tamamı ortadan kalktı. Antlaşmanın yürürlük günü okunabilir bir kaynakta bulunamadı. Bu antlaşmayla Krk, Rab, Pag, Uzunada, Hvar, Korçula, Vis ve Mliyet adaları SHS Krallığı'na; Lošinj ve Lastovo İtalya'ya geçti.",
+  d:"İtalya ile Sırp-Hırvat-Sloven Krallığı Rapallo'da doğu sınırlarını belirledi. Hat Peč'ten Julian Alplerinin su bölümüyle Castua'ya indi. Zara (Zadar) md. 2 ile İtalya'ya bırakılarak bir anklav oldu; md. 3 Cherso (Cres) ve Lussin adalarını, Lagosta ve Pelagosa'yı İtalya'ya, eski Avusturya-Macaristan'ın öteki bütün adalarını SHS Krallığı'na bıraktı; Fiume serbest devlet ilan edildi; hattı yerinde çizmek için karma bir komisyon kuruldu. Hat 1947 Paris Antlaşması'yla neredeyse tamamen ortadan kalktı. Bu antlaşmayla Krk, Rab, Pag, Uzunada, Hvar, Korçula, Vis ve Mliyet adaları SHS Krallığı'na; Lošinj ve Lastovo İtalya'ya geçti.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «Bu hattın koordinatı haritada yoktur: 1947 Paris Antlaşması'yla neredeyse tamamı ortadan kalktı. Antlaşmanın yürürlük günü okunabilir bir kaynakta bulunamadı.»",
   kaynak:"Rapallo Antlaşması md. 1-5 (LNTS c.18 s.397-403, forost.ungarisches-institut.de kopyası) · İtalya ile Barış Antlaşması 1947 md. 3 (UK TS 1948/50) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Traité de Rapallo (12.11.1920) — Digithèque MJP, Université de Perpignan, https://mjp.univ-perp.fr/traites/1920rapallo.htm" },
 
 { kimlik:"m-017615","toprak":true,  odak_yer:["Helsinki"], t:"1920-12-31", devlet:"finlandiya", devletler:["finlandiya","norvec"], sinir_id:"d1923-fi-no-petsamo",
@@ -400,7 +400,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-017724","toprak":true,  t:"1922-12-06", devlet:"irlanda-serbest-devlet", devletler:["irlanda-serbest-devlet","ingiltere"], sinir_id:"d1923-ie-gb",
   b:"İrlanda Serbest Devleti kuruldu — Kuzey İrlanda ile sınır uluslararası sınır oldu", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", yer_id:"Dublin",
   etiket:["sinir","antlasma","konu-siyasi","irlanda-serbest-devlet","ingiltere"],
-  d:"İngiliz-İrlanda Antlaşması'nı uygulayan 1922 Anayasası, ilanın en geç 6 Aralık 1922'de yapılmasını şart koştu. Sınır, 1920 İrlanda Hükûmeti Yasası'nın Kuzey İrlanda'ya ayırdığı altı kontluğun sınırıydı. Antlaşmanın 12. maddesi sınırın bir komisyonca düzeltilebileceğini öngörüyordu. 1923'te bu komisyon henüz kurulmamıştı; 1925 anlaşması onun yetkisini kaldırıp hattı olduğu gibi sabitledi. İlanın kesin günü kaynakta geçmiyor. Serbest Devlet'in kuruluşuyla Cork, Limerick, Galway, Waterford, Sligo, Donegal ve öteki güney kontlukları İrlanda Serbest Devleti'ne geçti.",
+  d:"İngiliz-İrlanda Antlaşması'nı uygulayan 1922 Anayasası, ilanın en geç 6 Aralık 1922'de yapılmasını şart koştu. Sınır, 1920 İrlanda Hükûmeti Yasası'nın Kuzey İrlanda'ya ayırdığı altı kontluğun sınırıydı. Antlaşmanın 12. maddesi sınırın bir komisyonca düzeltilebileceğini öngörüyordu. 1923'te bu komisyon henüz kurulmamıştı; 1925 anlaşması onun yetkisini kaldırıp hattı olduğu gibi sabitledi. Serbest Devlet'in kuruluşuyla Cork, Limerick, Galway, Waterford, Sligo, Donegal ve öteki güney kontlukları İrlanda Serbest Devleti'ne geçti.", ic_not_d:"LAB-3112 d’den taşındı: İlanın kesin günü kaynakta geçmiyor.",
   kaynak:"Constitution of the Irish Free State Act 1922, md. 83 ve Antlaşma md. 11-12 (irishstatutebook.ie) · Government of Ireland Act 1920 s.1(2) (legislation.gov.uk) · Treaty (Confirmation of Amending Agreement) Act 1925 · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): archontology.org Ireland polity (Ireland State Gazette Extra No. 94, 6 Dec 1922; London Gazette No. 32775), https://archontology.org/nations/eire/01_polity.php" },
 
 // ── KUTU-F1-1014 — İtalya / Alpler / Ren / Comtat (Emre kutu 0078 H-0004 · 0082 H-0048/49/52/53/79 · 0083 H-0007 · 0088 H-0003)
@@ -408,13 +408,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-008001","toprak":true,  t:"1311-07-13", devlet:"visconti", devletler:["visconti","milano-dukaligi"], sinir_id:"",
   b:"Matteo Visconti Milano'nun imparatorluk vikarı oldu — Visconti senyörlüğü", tur:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Milano",
   etiket:["konu-siyasi","visconti","milano-dukaligi"],
-  d:"İmparator VII. Henri, 13 Temmuz 1311'de Matteo Visconti'yi Milano'nun imparatorluk vikarı yaptı. Visconti ailesi bundan sonra şehrin fiilî efendisi oldu ve dükalık unvanına kadar (1395) Milano'yu senyörlük olarak yönetti. Haritada Milano bu tarihten itibaren Visconti rengindedir.",
+  d:"İmparator VII. Henri, 13 Temmuz 1311'de Matteo Visconti'yi Milano'nun imparatorluk vikarı yaptı. Visconti ailesi bundan sonra şehrin fiilî efendisi oldu ve dükalık unvanına kadar (1395) Milano'yu senyörlük olarak yönetti.", ic_not_d:"LAB-3112 d’den taşındı: Haritada Milano bu tarihten itibaren Visconti rengindedir.",
   kaynak:"Treccani, Dizionario Biografico «Visconti, Matteo»" },
 
 { kimlik:"m-008203","toprak":true,  t:"1332-06-01", kesinlik:"ay", devlet:"della-scala", devletler:["della-scala","brescia-komunu"], sinir_id:"",
   b:"Mastino II della Scala Brescia'yı fethetti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Brescia",
   etiket:["konu-siyasi","della-scala","brescia-komunu"],
-  d:"Verona senyörü Mastino II della Scala, 1332 yazında (Haziran-Temmuz) Brescia'yı fethetti ve şehrin komün dönemi sona erdi. Brescia 1337 sonbaharında Visconti'lere geçti. Kaynak yalnız ay aralığını veriyor; haritada aralığın ilk günü kullanıldı.",
+  d:"Verona senyörü Mastino II della Scala, 1332 yazında (Haziran-Temmuz) Brescia'yı fethetti ve şehrin komün dönemi sona erdi. Brescia 1337 sonbaharında Visconti'lere geçti.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yalnız ay aralığını veriyor; haritada aralığın ilk günü kullanıldı.",
   kaynak:"Treccani, Dizionario Biografico «Della Scala, Mastino»" },
 
 { kimlik:"m-008219","toprak":true,  t:"1333-09-20", devlet:"visconti", devletler:["visconti","bergamo-komunu"], sinir_id:"",
@@ -426,7 +426,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-008236","toprak":true,  t:"1335-01-01", kesinlik:"yil", devlet:"visconti", devletler:["visconti","como-komunu"], sinir_id:"",
   b:"Azzone Visconti Como'yu, Valtellina, Chiavenna, Lugano ve Piacenza'yı senyörlüğüne kattı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Sondrio",
   etiket:["konu-siyasi","visconti"],
-  d:"Milano senyörü Azzone Visconti 1335'te Como komününü ve piskoposluğunun hâkimiyetini ele geçirerek Como'ya bağlı Valtellina'yı (Sondrio), Chiavenna'yı ve Lugano'yu aldı; aynı yıl Piacenza'da da doğrudan Visconti senyörlüğü kuruldu. Bormio ise 15 yıl daha Chur piskoposunda kaldı. Kaynaklar yalnız yılı veriyor.",
+  d:"Milano senyörü Azzone Visconti 1335'te Como komününü ve piskoposluğunun hâkimiyetini ele geçirerek Como'ya bağlı Valtellina'yı (Sondrio), Chiavenna'yı ve Lugano'yu aldı; aynı yıl Piacenza'da da doğrudan Visconti senyörlüğü kuruldu. Bormio ise 15 yıl daha Chur piskoposunda kaldı.", ic_not_d:"LAB-3112 d’den taşındı: Kaynaklar yalnız yılı veriyor.",
   kaynak:"HLS «Veltlin» (hls-dhs-dss.ch/de/articles/007135) · Treccani «Piacenza»" },
 
 { kimlik:"m-008272","toprak":true,  t:"1337-10-10", devlet:"visconti", devletler:["visconti","della-scala"], sinir_id:"",
@@ -438,7 +438,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-008373","toprak":true,  t:"1346-01-01", kesinlik:"yil", devlet:"visconti", devletler:["visconti","ferrara"], sinir_id:"",
   b:"Luchino Visconti Parma'yı Este'lerden satın aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Parma",
   etiket:["konu-siyasi","visconti","ferrara"],
-  d:"Luchino Visconti 1346'da Parma'yı Obizzo d'Este'den 70.000 florine satın aldı. Kaynak günü vermiyor.",
+  d:"Luchino Visconti 1346'da Parma'yı Obizzo d'Este'den 70.000 florine satın aldı.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak günü vermiyor.",
   kaynak:"Treccani, Dizionario Biografico «Visconti, Luchino»" },
 
 { kimlik:"m-009954", t:"1471-01-01", kesinlik:"yil", devlet:"graubunden", devletler:["graubunden","almanya"], sinir_id:"",
@@ -450,13 +450,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-008452","toprak":true,  t:"1350-01-01", kesinlik:"yil", devlet:"visconti", devletler:["visconti","almanya"], sinir_id:"",
   b:"Bormio Chur piskoposluğundan Visconti'ye geçti", tur:"toprak-kazanc", onem:1, dunya:1, kapsam:"dis", yer_id:"Bormio",
   etiket:["konu-siyasi","visconti"],
-  d:"Valtellina 1335'te Visconti'ye geçtiğinde Bormio Chur piskoposunda kalmıştı; HLS'ye göre bu durum 15 yıl daha sürdü. Yıl bu hesaptan türetildi, gün bilinmiyor.",
+  d:"Valtellina 1335'te Visconti'ye geçtiğinde Bormio Chur piskoposunda kalmıştı; bu durum 15 yıl daha sürdü.", ic_not_d:"LAB-3112 d’den taşındı: HLS'ye göre … Yıl bu hesaptan türetildi, gün bilinmiyor.",
   kaynak:"HLS «Veltlin» (hls-dhs-dss.ch/de/articles/007135)" },
 
 { kimlik:"m-008364","toprak":true,  t:"1345-01-01", kesinlik:"yil", devlet:"carrara", devletler:["carrara"], sinir_id:"",
   b:"Giacomo (II) da Carrara Padova senyörü oldu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Padova",
   etiket:["konu-siyasi","carrara"],
-  d:"Giacomo (II) di Nicolò da Carrara 1345'te Padova senyörlüğüne geçti; oğlu Francesco il Vecchio 1350'de onun yerini aldı. Kaynak yalnız yılı veriyor.",
+  d:"Giacomo (II) di Nicolò da Carrara 1345'te Padova senyörlüğüne geçti; oğlu Francesco il Vecchio 1350'de onun yerini aldı.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yalnız yılı veriyor.",
   kaynak:"Treccani, Dizionario Biografico «Carrara, Francesco da, il Vecchio» · KUTU-HATALI-1015 (0083/H-0007)" },
 
 { kimlik:"m-008879","toprak":true,  t:"1387-10-18", devlet:"visconti", devletler:["visconti","della-scala"], sinir_id:"",
@@ -487,7 +487,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-009150","toprak":true,  t:"1404-01-01", kesinlik:"yil", devlet:"venedik", devletler:["venedik"], sinir_id:"",
   b:"Belluno ve Feltre Venedik'e geçti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Belluno",
   etiket:["konu-siyasi","venedik"],
-  d:"Gian Galeazzo Visconti'nin 1402'deki ölümünden sonra dağılan topraklarından Belluno ve Feltre 1404'te Venedik'e bağlandı; iki şehir 1797'ye kadar Venedik'te kaldı. Kaynaklar yalnız yılı veriyor.",
+  d:"Gian Galeazzo Visconti'nin 1402'deki ölümünden sonra dağılan topraklarından Belluno ve Feltre 1404'te Venedik'e bağlandı; iki şehir 1797'ye kadar Venedik'te kaldı.", ic_not_d:"LAB-3112 d’den taşındı: Kaynaklar yalnız yılı veriyor.",
   kaynak:"Treccani «Belluno» · Treccani «Feltre»" },
 
 { kimlik:"m-009155","toprak":true,  t:"1404-04-08", devlet:"della-scala", devletler:["della-scala","carrara","milano-dukaligi"], sinir_id:"",
@@ -517,13 +517,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-010528","toprak":true,  t:"1512-06-24", devlet:"graubunden", devletler:["graubunden","milano-dukaligi"], sinir_id:"",
   b:"Üç Lig Valtellina'yı, Chiavenna'yı ve Bormio'yu aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Sondrio",
   etiket:["konu-siyasi","graubunden","milano-dukaligi"],
-  d:"Üç Lig (Graubünden) 24 Haziran 1512'de Valtellina'ya ve Chiavenna ile Bormio kontluklarına girdi; bu topraklar 1797'ye dek Liglerin tâbi toprağı oldu. Aynı günlerde Parma ve Piacenza da Fransızlardan Papalığa geçti. 1620-1639 arasındaki Valtellina karışıklıkları (İspanyol, Papalık ve Fransız birlikleri) haritada ayrıca gösterilmiyor; 1639 Milano Kapitülasyonu bölgeyi Liglere geri verdi.",
+  d:"Üç Lig (Graubünden) 24 Haziran 1512'de Valtellina'ya ve Chiavenna ile Bormio kontluklarına girdi; bu topraklar 1797'ye dek Liglerin tâbi toprağı oldu. Aynı günlerde Parma ve Piacenza da Fransızlardan Papalığa geçti. 1620-1639 arasında Valtellina'da İspanyol, Papalık ve Fransız birliklerinin karıştığı çatışmalar yaşandı; 1639 Milano Kapitülasyonu bölgeyi Liglere geri verdi.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «arasındaki Valtellina karışıklıkları (İspanyol, Papalık ve Fransız birlikleri) haritada ayrıca gösterilmiyor;»",
   kaynak:"HLS «Veltlin» (hls-dhs-dss.ch/de/articles/007135) · Treccani «Piacenza»" },
 
 { kimlik:"m-011122","toprak":true,  t:"1545-08-16", devlet:"parma", devletler:["parma","papalik"], sinir_id:"",
   b:"Parma ve Piacenza Dükalığı kuruldu — Pier Luigi Farnese", tur:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Piacenza",
   etiket:["konu-siyasi","parma","papalik"],
-  d:"Papa III. Paulus, Papalık toprağı olan Parma ve Piacenza'yı birleştirip oğlu Pier Luigi Farnese'ye dükalık olarak verdi. Piacenza'nın tarihi bundan sonra Parma devletininkiyle birleşti; 1547'de Pier Luigi'nin öldürülmesinin ardından gelen imparatorluk işgali haritada gösterilmiyor.",
+  d:"Papa III. Paulus, Papalık toprağı olan Parma ve Piacenza'yı birleştirip oğlu Pier Luigi Farnese'ye dükalık olarak verdi. Piacenza'nın tarihi bundan sonra Parma devletininkiyle birleşti; 1547'de Pier Luigi'nin öldürülmesinin ardından imparatorluk işgali yaşandı.", ic_not_d:"LAB-3112 d’den taşındı: gelen … haritada gösterilmiyor.",
   kaynak:"Treccani «Piacenza»", ic_not_kaynak:"künye parma (1545-08-16)" },
 
 { kimlik:"m-013703","toprak":true,  t:"1759-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","almanya"], sinir_id:"",
@@ -536,7 +536,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014601","toprak":true,  t:"1809-10-14", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","habsburg"], sinir_id:"",
   b:"Görz, Trieste ve Villach dairesi Fransız İlirya Eyaletleri'ne katıldı", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Görz (Gorizia)",
   etiket:["sinir","antlasma","konu-siyasi","fransa-cumhuriyet","avusturya"],
-  d:"14 Ekim 1809 Schönbrunn Barışı'nın 3. maddesiyle Avusturya, Görz Kontluğu'nu, Trieste'yi, Karniyola'yı ve Karintiya'nın Villach dairesini (Tarvis dahil) Napolyon'a bıraktı; bu topraklar İlirya Eyaletleri olarak 1813'e dek Fransız idaresinde kaldı. Aynı antlaşmayla Habsburg'un Sava'nın güneyindeki Hırvat toprakları (Cetin/Cetingrad, Drežnik Grad, Gospić) ve Brač adası da İlirya Eyaletleri'ne (Fransa) katıldı (LZMK, vojna-krajina: Schönbrunn 1809; LZMK dalmacija; bölge hükmü, yerleşime özgü gün kaynakta yok). Dalmaçya'da Brakya (Brač), Hvar (Lesina), Klis ve Knin de İtalya Krallığı'ndan (Napolyon) İlirya Eyaletleri'ne geçer. Dalmaçya'da Korçula (Kurzola), Pag (Pago) ve Nadin ile Sava'nın güneyindeki Kostayniçe (Kostajnica) de aynı kapsamda İlirya Eyaletleri'ne geçer (LZMK, dalmacija ve vojna-krajina). Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer (LZMK, dalmacija ve vojna-krajina; yerleşime özgü gün kaynakta yok). Ayrıca Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vrana (Urana), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer (LZMK, dalmacija ve vojna-krajina; yerleşime özgü gün kaynakta yok).",
+  d:"14 Ekim 1809 Schönbrunn Barışı'nın 3. maddesiyle Avusturya, Görz Kontluğu'nu, Trieste'yi, Karniyola'yı ve Karintiya'nın Villach dairesini (Tarvis dahil) Napolyon'a bıraktı; bu topraklar İlirya Eyaletleri olarak 1813'e dek Fransız idaresinde kaldı. Aynı antlaşmayla Habsburg'un Sava'nın güneyindeki Hırvat toprakları (Cetin/Cetingrad, Drežnik Grad, Gospić) ve Brač adası da İlirya Eyaletleri'ne (Fransa) katıldı. Dalmaçya'da Brakya (Brač), Hvar (Lesina), Klis ve Knin de İtalya Krallığı'ndan (Napolyon) İlirya Eyaletleri'ne geçer. Dalmaçya'da Korçula (Kurzola), Pag (Pago) ve Nadin ile Sava'nın güneyindeki Kostayniçe (Kostajnica) de aynı kapsamda İlirya Eyaletleri'ne geçer. Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vrana (Urana), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «katıldı (LZMK, vojna-krajina: Schönbrunn 1809; LZMK dalmacija; bölge hükmü, yerleşime özgü gün kaynakta yok). Dalmaçya'da Brakya (Brač), Hvar (Lesina), Klis ve Knin de İtalya Krallığı'ndan (Napolyon) İlirya Eyaletleri'ne geçer. Dalmaçya'da Korçula (Kurzola), Pag (Pago) ve Nadin ile Sava'nın güneyindeki Kostayniçe (Kostajnica) de aynı kapsamda İlirya Eyaletleri'ne geçer (LZMK, dalmacija ve vojna-krajina). Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer (LZMK, dalmacija ve vojna-krajina; yerleşime özgü gün kaynakta yok). Ayrıca Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vrana (Urana), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer (LZMK, dalmacija ve vojna-krajina; yerleşime özgü gün kaynakta yok).»",
   kaynak:"Schönbrunn Antlaşması (14 Ekim 1809) md. 3" },
 
 { kimlik:"m-014779","toprak":true,  t:"1815-06-09", devlet:"prusya", devletler:["prusya","almanya"], sinir_id:"",
@@ -548,7 +548,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-008152","toprak":true,  t:"1328-01-01", kesinlik:"yil", devlet:"lucca-cumhuriyeti", devletler:["lucca-cumhuriyeti"], sinir_id:"",
   b:"Castruccio Castracani öldü — Lucca yabancı senyörlerin eline geçti", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis", yer_id:"Lucca",
   etiket:["konu-siyasi","lucca-cumhuriyeti"],
-  ic_not_ham_d:"Lucca'nın senyörü Castruccio Castracani 1328'de Floransa'ya karşı savaşırken öldü. Ardından şehir 1342'ye kadar el değiştiren yabancı senyörlerin (Bavyeralı Ludwig, Gherardino Spinola, Bohemyalı Johann, Rossi, Della Scala, Floransa) eline geçti; bu dönemin sahiplerinin künyesi olmadığından haritada Lucca boş görünür.", d:"Lucca'nın senyörü Castruccio Castracani 1328'de Floransa'ya karşı savaşırken öldü. Ardından şehir 1342'ye kadar el değiştiren yabancı senyörlerin (Bavyeralı Ludwig, Gherardino Spinola, Bohemyalı Johann, Rossi, Della Scala, Floransa) eline geçti; bu dönemin sahipleri haritada ayrı devlet olarak yer almadığından Lucca boş görünür.",
+  ic_not_ham_d:"Lucca'nın senyörü Castruccio Castracani 1328'de Floransa'ya karşı savaşırken öldü. Ardından şehir 1342'ye kadar el değiştiren yabancı senyörlerin (Bavyeralı Ludwig, Gherardino Spinola, Bohemyalı Johann, Rossi, Della Scala, Floransa) eline geçti; bu dönemin sahiplerinin künyesi olmadığından haritada Lucca boş görünür.", d:"Lucca'nın senyörü Castruccio Castracani 1328'de Floransa'ya karşı savaşırken öldü. Ardından şehir 1342'ye kadar el değiştiren yabancı senyörlerin (Bavyeralı Ludwig, Gherardino Spinola, Bohemyalı Johann, Rossi, Della Scala, Floransa) eline geçti.", ic_not_d:"LAB-3112 d’den taşındı: geçti; bu dönemin sahipleri haritada ayrı devlet olarak yer almadığından Lucca boş görünür.",
   kaynak:"Treccani «Lucca»" },
 
 { kimlik:"m-008328","toprak":true,  t:"1342-01-01", kesinlik:"yil", devlet:"piza", devletler:["piza","lucca-cumhuriyeti"], sinir_id:"",
@@ -566,7 +566,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014359","toprak":true,  t:"1799-02-04", kesinlik:"gun", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","lucca-cumhuriyeti"], sinir_id:"",
   b:"Fransız işgali — Lucca Cumhuriyeti'nin sonu", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Lucca",
   etiket:["konu-siyasi","fransa-cumhuriyet","lucca-cumhuriyeti"],
-  d:"Lucca'nın aristokratik cumhuriyeti 1799'daki Fransız işgaliyle sona erdi. Ardından gelen Lucca Demokratik Cumhuriyeti ve 1805'ten itibaren Napolyon'un kız kardeşi Elisa ile kocası Felice Baciocchi'nin Lucca ve Piombino Prensliği Fransız uydusu oldukları ve ayrı künyeleri bulunmadığı için haritada 1815'e kadar Fransa rengiyle gösterilir; 1799-1800 Avusturya işgali de ayrıca gösterilmez.",
+  d:"Lucca'nın aristokratik cumhuriyeti 1799'daki Fransız işgaliyle sona erdi. Ardından Lucca Demokratik Cumhuriyeti, 1805'ten itibaren de Napolyon'un kız kardeşi Elisa ile kocası Felice Baciocchi'nin Lucca ve Piombino Prensliği geldi; ikisi de Fransız uydusuydu.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «gelen Lucca Demokratik Cumhuriyeti ve 1805'ten itibaren Napolyon'un kız kardeşi Elisa ile kocası Felice Baciocchi'nin Lucca ve Piombino Prensliği Fransız uydusu oldukları ve ayrı künyeleri bulunmadığı için haritada 1815'e kadar Fransa rengiyle gösterilir; 1799-1800 Avusturya işgali de ayrıca gösterilmez.»",
   kaynak:"Treccani, Enciclopedia Italiana «Lucca» (treccani.it/enciclopedia/lucca_(Enciclopedia-Italiana)/) — 4 Şubat 1799 Sérurier senatoyu toplayıp görevine son verdi; ilk demokratik hükûmet 4 Şubat-17 Temmuz 1799" },
 
 { kimlik:"m-015421","toprak":true,  t:"1847-10-04", gun:"4 Ekim 1847 (devir senedinin imzası)", kesinlik:"gun", devlet:"toskana", devletler:["toskana","lucca-dukaligi"], sinir_id:"",
@@ -579,7 +579,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-015664","toprak":true,  t:"1859-06-04", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","habsburg"], sinir_id:"",
   b:"Magenta Muharebesi — Lombardiya Avusturya'dan Sardinya'ya geçti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Milano",
   etiket:["savas","konu-siyasi","sardinya-piyemonte","avusturya"],
-  d:"İkinci İtalyan Bağımsızlık Savaşı'nda Fransız-Sardinya ordusu 4 Haziran 1859'da Magenta'da Avusturyalıları yendi; Avusturya Lombardiya'yı boşalttı ve Milano, Bergamo, Brescia ile Valtellina Sardinya Krallığı'na geçti. Atlas Lombardiya'nın el değiştirmesini bu günle gösteriyor; hukukî devir Kasım 1859 Zürih Barışı'yladır.",
+  d:"İkinci İtalyan Bağımsızlık Savaşı'nda Fransız-Sardinya ordusu 4 Haziran 1859'da Magenta'da Avusturyalıları yendi; Avusturya Lombardiya'yı boşalttı ve Milano, Bergamo, Brescia ile Valtellina Sardinya Krallığı'na geçti. Hukukî devir Kasım 1859 Zürih Barışı'yladır.", ic_not_d:"LAB-3112 d’den taşındı: Atlas Lombardiya'nın el değiştirmesini bu günle gösteriyor; hukukî",
   kaynak:"HLS «Veltlin» (1859 Garibaldi Bormio'ya kadar ilerledi) · Lombardiya kayıtlarının 1859-06-04 günü" },
 
 {"kimlik":"m-015687","toprak":true,"t":"1860-03-22","devlet":"sardinya-piyemonte","devletler":["sardinya-piyemonte","toskana"],"sinir_id":"","b":"Toskana ve Emilia halkoylamalarla Sardinya Krallığı'na katıldı","tur":"birlesme","onem":5,"dunya":4,"kapsam":"dis","yer_id":"Floransa","etiket":["konu-siyasi","sardinya-piyemonte","toskana","parma","floransa","milliyetcilik","anayasa","konu-islahat","konu-hukuk"],"d":"11-12 Mart 1860 halkoylamalarının ardından Emilia'nın (Parma, Piacenza, Modena, Bologna, Ferrara) sonuçları 18 Mart'ta Kral Vittorio Emanuele II'ye sunuldu; Toskana'nın (Floransa, Pisa, Siena, Lucca, Elba) Sardinya Krallığı'na birleşme kararnamesi 22 Mart 1860 tarihlidir. Toskana Büyük Dükalığı ile Parma ve Modena dükalıkları böylece sona erdi. Bu halkoylamalarla Piombino ve Orbetello (Toskana) ile Bolonya, Ravenna, Rimini ve Guastalla (Emilia) Sardinya Krallığı'na katıldı. Toskana'da yapılan halkoylamasında ezici çoğunluk Sardinya-Piyemonte Krallığı'na katılım yönünde oy kullandı; üç asırlık ayrı Toskana devleti tarihi burada resmen son buldu.","kaynak":"iris.unito.it — Genta, «Plebisciti» (Torino Üniversitesi) · Treccani «Piacenza» · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Pier Luigi Ballini, L'Assemblea Toscana del 1859-60 (Polistampa, 2012), Comitato Fiorentino per il Risorgimento özeti (risorgimentofirenze.it/lassemblea-toscana-del-1859-60) || Treccani, 'I plebisciti e le elezioni', L'Unificazione, https://www.treccani.it/enciclopedia/i-plebisciti-e-le-elezioni_(L'Unificazione)/ · Enciclopedia Italiana (1935), 'Plebiscito' (Treccani), https://www.treccani.it/enciclopedia/plebiscito_(Enciclopedia-Italiana)/ (19.12.2026 okundu): 22 Mart 1860 (kralın kabulü); plebisit 11-12 Mart · Önceki: Dizionario di Storia (2010), 'Toscana' (Treccani), https://www.treccani.it/enciclopedia/toscana_(Dizionario-di-Storia)/ · Enciclopedia Italiana (1935), 'Plebiscito', https://www.treccani.it/enciclopedia/plebiscito_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: Plebisit 11-12 Mart 1860 (EI) / 15 Mart 1860 (Dizionario di Storia); 22 Mart görülmedi · 30.12.2026: Treccani «I plebisciti», Enc. Italiana «Plebiscito» ve «Toscana» (oylama 11-12 Mart) arandı, gün bulunamadı","ic_not":"Hakemli karar 19.12.2026 (HAVVA, #193): atlas tarihi kaldı. Plebisit 11-12 Mart, kralın kabulü 22 Mart 1860. Ansiklopedi düzeyi; güncel akademik kaynak aranmalı. Önceki not: 16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-59) KISMEN, tek kaynak, çift teyit YOK: plebisit 11-12 Mart 1860 (EI Toscana: 15 Mart); 22 Mart kararnamesi görülmedi; EI Plebiscito, T plebiscito_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] || Birleştirildi: m-015688 bu maddeye alındı (yinelenen kayıt)."},
@@ -639,7 +639,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014720","toprak":true,  t:"1814-02-02", devlet:"hollanda", devletler:["hollanda","fransa-cumhuriyet"], sinir_id:"",
   b:"Terneuzen'de Fransız idaresi sona erdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Terneuzen",
   etiket:["konu-siyasi","hollanda","fransa-cumhuriyet"],
-  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.",
+  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst 30 Mayıs 1814 Paris Barışı ile Hollanda'ya döndü.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.»",
   kaynak:"Encyclopedie van Zeeland «Terneuzen»" },
 
 
@@ -664,7 +664,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-011897","toprak":true,  t:"1597-01-01", kesinlik:"yil", devlet:"hollanda", devletler:["hollanda","ispanya"], sinir_id:"",
   b:"Maurits'in seferi Twente'yi (Enschede) Birleşik Eyaletler'e kattı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Enschede",
   etiket:["konu-siyasi","hollanda","ispanya"],
-  d:"Nassau'lu Maurits 1597 sonbahar seferinde Twente'deki İspanyol kalelerini birer birer aldı; Enschede ve çevresi Birleşik Eyaletler'e geçti. Kaynak yılı veriyor.",
+  d:"Nassau'lu Maurits 1597 sonbahar seferinde Twente'deki İspanyol kalelerini birer birer aldı; Enschede ve çevresi Birleşik Eyaletler'e geçti.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yılı veriyor.",
   kaynak:"Rijksmuseum «Bevrijding van Twente, 1597»" },
 
 { kimlik:"m-018022","toprak":true,  t:"1938-10-08", devlet:"almanya", devletler:["almanya","cekoslovakya","polonya"], sinir_id:"",
@@ -690,7 +690,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-008185","toprak":true,  t:"1331-01-01", kesinlik:"yil", devlet:"venedik", devletler:["venedik"], sinir_id:"",
   b:"Pula Venedik idaresine girdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Pula (Pola)",
   etiket:["konu-siyasi","venedik"],
-  d:"1331'de Pula'yı fiilen yöneten Castropola ailesi devrilip İstria'dan sürüldü ve şehir yönetimi Venedik'e bırakıldı. Pula 1797 Campo Formio'ya dek Venedik İstriası'nın parçası kaldı. Kaynak yılı veriyor.",
+  d:"1331'de Pula'yı fiilen yöneten Castropola ailesi devrilip İstria'dan sürüldü ve şehir yönetimi Venedik'e bırakıldı. Pula 1797 Campo Formio'ya dek Venedik İstriası'nın parçası kaldı.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yılı veriyor.",
   kaynak:"Hrvatska enciklopedija «Pula» (enciklopedija.hr/clanak/pula)" },
 
 { kimlik:"m-017372","toprak":true,  t:"1918-11-05", devlet:"italya", devletler:["italya","habsburg"], sinir_id:"",
@@ -738,13 +738,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-008295","toprak":true,  t:"1340-01-01", kesinlik:"yil", devlet:"visconti", devletler:["visconti"], sinir_id:"",
   b:"Milano (Visconti) Bellinzona'yı Rusca'lardan aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Bellinzona",
   etiket:["konu-siyasi","visconti"],
-  d:"1335'te Como'dan sürülüp Bellinzona'ya çekilen Rusca ailesine karşı Milano 1340'ta şehri uzun bir kuşatmayla geri aldı. Bellinzona bundan sonra Alpler'e açılan yolun Milano kalesi oldu. Kaynak yılı veriyor.",
+  d:"1335'te Como'dan sürülüp Bellinzona'ya çekilen Rusca ailesine karşı Milano 1340'ta şehri uzun bir kuşatmayla geri aldı. Bellinzona bundan sonra Alpler'e açılan yolun Milano kalesi oldu.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yılı veriyor.",
   kaynak:"HLS «Bellinzona» (Gemeinde, hls-dhs-dss.ch/de/articles/002031)" },
 
 { kimlik:"m-008329","toprak":true,  t:"1342-01-01", kesinlik:"yil", devlet:"visconti", devletler:["visconti"], sinir_id:"",
   b:"Luchino ve Giovanni Visconti Locarno'yu aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Locarno",
   etiket:["konu-siyasi","visconti"],
-  d:"Luchino ve Giovanni Visconti 1342'de Locarno ve çevresini (Locarnese) ele geçirdi; bölge bir podestà eliyle Milano'ya bağlandı, 1439'dan itibaren Rusca kontlarına fief verildi. Kaynak yılı veriyor.",
+  d:"Luchino ve Giovanni Visconti 1342'de Locarno ve çevresini (Locarnese) ele geçirdi; bölge bir podestà eliyle Milano'ya bağlandı, 1439'dan itibaren Rusca kontlarına fief verildi.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yılı veriyor.",
   kaynak:"HLS «Locarno» (Gemeinde, hls-dhs-dss.ch/de/articles/002108)" },
 
 { kimlik:"m-010346","toprak":true,  t:"1500-04-14", devlet:"isvicre", devletler:["isvicre","milano-dukaligi"], sinir_id:"",
@@ -762,7 +762,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-010519","toprak":true,  t:"1512-01-01", kesinlik:"yil", devlet:"isvicre", devletler:["isvicre","milano-dukaligi"], sinir_id:"",
   b:"İsviçreliler Lugano'yu kalıcı olarak işgal etti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Lugano",
   etiket:["konu-siyasi","isvicre","milano-dukaligi"],
-  d:"İsviçreliler Fransızları Lombardiya'dan sürdükleri 1512 seferinde Lugano'yu kalıcı olarak işgal etti; son Fransız birlikleri 1513 başında ayrıldı. Lugano 1798'e kadar on iki kantonun ortak vogtluğu olarak yönetildi. Kaynak yılı veriyor.",
+  d:"İsviçreliler Fransızları Lombardiya'dan sürdükleri 1512 seferinde Lugano'yu kalıcı olarak işgal etti; son Fransız birlikleri 1513 başında ayrıldı. Lugano 1798'e kadar on iki kantonun ortak vogtluğu olarak yönetildi.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yılı veriyor.",
   kaynak:"HLS «Lugano» (hls-dhs-dss.ch/de/articles/002177)" },
 
 { kimlik:"m-014336","toprak":true,  t:"1798-04-12", devlet:"helvetik-cumhuriyeti", devletler:["helvetik-cumhuriyeti","isvicre"], sinir_id:"",
@@ -776,13 +776,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014457","toprak":true,  t:"1804-01-01", kesinlik:"yil", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","piombino"], sinir_id:"",
   b:"Piombino Napolyon İmparatorluğu'na ilhak edildi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Piombino",
   etiket:["konu-siyasi","fransa-cumhuriyet","piombino"],
-  d:"1796'dan beri sırasıyla İngiliz, Fransız ve Napoli birliklerince işgal edilen Piombino 1804'te Napolyon'un imparatorluğuna ilhak edildi. 1815 Viyana Kongresi Piombino'yu ve topraklarını Toskana Büyük Dükalığı'na kattı. Kaynak yılı veriyor.",
+  d:"1796'dan beri sırasıyla İngiliz, Fransız ve Napoli birliklerince işgal edilen Piombino 1804'te Napolyon'un imparatorluğuna ilhak edildi. 1815 Viyana Kongresi Piombino'yu ve topraklarını Toskana Büyük Dükalığı'na kattı.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yılı veriyor.",
   kaynak:"Treccani «Piombino»" },
 
 { kimlik:"m-011272","toprak":true,  t:"1555-01-01", kesinlik:"yil", devlet:"ispanya", devletler:["ispanya","siena"], sinir_id:"",
   b:"İspanyollar Orbetello'yu aldı — Presidi Devleti'nin başkenti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Orbetello",
   etiket:["konu-siyasi","ispanya","siena"],
-  d:"Siena Savaşı'nda İspanyollar 1555'te Orbetello'yu fethetti. II. Felipe 1557'de Siena'yı Floransa Dükü I. Cosimo'ya verirken Orbetello, Porto Ercole, Porto Santo Stefano, Talamone ve Elba'daki Porto Longone'yi İspanyol donanmasının üssü olarak kendine ayırdı: Presidi Devleti. Kaynak yılı veriyor.",
+  d:"Siena Savaşı'nda İspanyollar 1555'te Orbetello'yu fethetti. II. Felipe 1557'de Siena'yı Floransa Dükü I. Cosimo'ya verirken Orbetello, Porto Ercole, Porto Santo Stefano, Talamone ve Elba'daki Porto Longone'yi İspanyol donanmasının üssü olarak kendine ayırdı: Presidi Devleti.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yılı veriyor.",
   kaynak:"Treccani «Orbetello» · Treccani «Stato dei Presidi»" },
 
 { kimlik:"m-013127","toprak":true,  t:"1707-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","ispanya"], sinir_id:"",
@@ -794,13 +794,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-013477","toprak":true,  t:"1736-01-01", kesinlik:"yil", devlet:"napoli", devletler:["napoli","habsburg"], sinir_id:"",
   b:"Presidi Devleti Napoli Bourbonlarına geçti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Orbetello",
   etiket:["konu-siyasi","napoli","avusturya"],
-  d:"Lehistan Veraset Savaşı'nın sonunda Orbetello ve öteki Presidi limanları 1736'da Bourbon Carlo'ya geçti ve 1800'e kadar Napoli Krallığı'na bağlı kaldı. Kaynak yılı veriyor.",
+  d:"Lehistan Veraset Savaşı'nın sonunda Orbetello ve öteki Presidi limanları 1736'da Bourbon Carlo'ya geçti ve 1800'e kadar Napoli Krallığı'na bağlı kaldı.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yılı veriyor.",
   kaynak:"Treccani «Orbetello» · Treccani «Stato dei Presidi»" },
 
 { kimlik:"m-014396","toprak":true,  t:"1801-01-01", kesinlik:"yil", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","napoli","toskana"], sinir_id:"",
   b:"Floransa Barışı — Presidi Devleti Etrurya Krallığı'na katıldı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Orbetello",
   etiket:["konu-siyasi","fransa-cumhuriyet","napoli"],
-  ic_not_ham_d:"1800'de Fransızlarca işgal edilen Presidi Devleti, Fransa ile Napoli arasındaki Floransa Barışı (1801) ile Fransa'nın kurduğu Etrurya Krallığı'na katıldı. Etrurya'nın atlasta ayrı künyesi olmadığından bu dönem Fransız rengiyle gösterilir; 1815'te bölge Toskana Büyük Dükalığı'na verildi.", d:"1800'de Fransızlarca işgal edilen Presidi Devleti, Fransa ile Napoli arasındaki Floransa Barışı (1801) ile Fransa'nın kurduğu Etrurya Krallığı'na katıldı. Etrurya haritada ayrı devlet olarak yer almadığından bu dönem Fransız rengiyle gösterilir; 1815'te bölge Toskana Büyük Dükalığı'na verildi.",
+  ic_not_ham_d:"1800'de Fransızlarca işgal edilen Presidi Devleti, Fransa ile Napoli arasındaki Floransa Barışı (1801) ile Fransa'nın kurduğu Etrurya Krallığı'na katıldı. Etrurya'nın atlasta ayrı künyesi olmadığından bu dönem Fransız rengiyle gösterilir; 1815'te bölge Toskana Büyük Dükalığı'na verildi.", d:"1800'de Fransızlarca işgal edilen Presidi Devleti, Fransa ile Napoli arasındaki Floransa Barışı (1801) ile Fransa'nın kurduğu Etrurya Krallığı'na katıldı. 1815'te bölge Toskana Büyük Dükalığı'na verildi.", ic_not_d:"LAB-3112 d’den taşındı: Etrurya haritada ayrı devlet olarak yer almadığından bu dönem Fransız rengiyle gösterilir;",
   kaynak:"Treccani «Stato dei Presidi» · Treccani «Orbetello»" },
 
 { kimlik:"m-013601","toprak":true,  t:"1746-09-04", kesinlik:"gun", devlet:"habsburg", devletler:["habsburg","mantua"], sinir_id:"",
@@ -825,13 +825,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-009981","toprak":false,  t:"1473-01-01", kesinlik:"yil", devlet:"venedik", devletler:["venedik"], sinir_id:"",
   b:"Venedik Gradisca'yı Osmanlı akınlarına karşı kale yaptı", tur:"siyaset", onem:1, dunya:1, kapsam:"dis", yer_id:"Gradisca d'Isonzo",
   etiket:["konu-siyasi","venedik"],
-  d:"Osmanlı akıncılarının Friuli'ye inmesi üzerine Venedikliler 1473'te Isonzo üzerindeki Gradisca'yı tahkimli bir üsse çevirdi. Kale 1511'de I. Maximilian'ın eline geçti. Kaynak yılı veriyor.",
+  d:"Osmanlı akıncılarının Friuli'ye inmesi üzerine Venedikliler 1473'te Isonzo üzerindeki Gradisca'yı tahkimli bir üsse çevirdi. Kale 1511'de I. Maximilian'ın eline geçti.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yılı veriyor.",
   kaynak:"Treccani «Gradisca d'Isonzo»" },
 
 { kimlik:"m-010509","toprak":true,  t:"1511-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","venedik"], sinir_id:"",
   b:"I. Maximilian Gradisca'yı ve Ampezzo vadisini (Cortina) Venedik'ten aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Gradisca d'Isonzo",
   etiket:["konu-siyasi","avusturya","venedik"],
-  d:"Cambrai Birliği Savaşı'nda İmparator I. Maximilian 1511'de Venedik'ten Gradisca'yı fethetti; Gradisca o tarihten itibaren Habsburg mülkü kaldı. Aynı yıl Ampezzo vadisi (Cortina d'Ampezzo) de Avusturya idaresine girdi; vadi Tirol hukukuyla değil Kadore Statüsü'yle kendini yönetmeye devam etti. İki yer de 1918'e kadar Avusturya'da kaldı. Kaynaklar yılı veriyor.",
+  d:"Cambrai Birliği Savaşı'nda İmparator I. Maximilian 1511'de Venedik'ten Gradisca'yı fethetti; Gradisca o tarihten itibaren Habsburg mülkü kaldı. Aynı yıl Ampezzo vadisi (Cortina d'Ampezzo) de Avusturya idaresine girdi; vadi Tirol hukukuyla değil Kadore Statüsü'yle kendini yönetmeye devam etti. İki yer de 1918'e kadar Avusturya'da kaldı.", ic_not_d:"LAB-3112 d’den taşındı: Kaynaklar yılı veriyor.",
   kaynak:"Treccani «Gradisca d'Isonzo» · P. Giacomel, Ladinia XXXIX (2015) s. 63" },
 
 { kimlik:"m-016943","toprak":true,  t:"1914-03-31", devlet:"yunanistan", devletler:["yunanistan","arnavutluk-bagimsiz"], sinir_id:"",
@@ -857,13 +857,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014430","toprak":true,  t:"1802-09-01", kesinlik:"ay", devlet:"valais-cumhuriyeti", devletler:["valais-cumhuriyeti","helvetik-cumhuriyeti","fransa-cumhuriyet"], sinir_id:"",
   b:"Valais «bağımsız» cumhuriyet ilan edildi — fiilen Fransız egemenliğinde", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Sion", odak_yer:["Sion","Martigny (Martinach)"],
   etiket:["konu-siyasi","sinir"],
-  ic_not_ham_d:"Helvetik Cumhuriyeti'nden ayrılan Valais, 1802'de nominal bağımsız Rodan (Valais) Cumhuriyeti oldu; fiilen Fransız egemenliğinde kaldı. Gün çelişkisi: vallesiana.ch 5 Eylül, en.wikipedia 28 Ağustos; ay düzeyinde alındı. Bu cumhuriyetin atlas künyesi valais-cumhuriyeti olarak açıldı; Sion ve Martigny 1810-11-12'ye dek bu künyeye bağlıdır.", d:"Helvetik Cumhuriyeti'nden ayrılan Valais, 1802'de nominal bağımsız Rodan (Valais) Cumhuriyeti oldu; fiilen Fransız egemenliğinde kaldı. Gün çelişkisi: vallesiana.ch 5 Eylül, en.wikipedia 28 Ağustos; yalnız ay esas alındı. Sion ve Martigny 12 Kasım 1810'a dek bu cumhuriyete bağlıdır.",
+  ic_not_ham_d:"Helvetik Cumhuriyeti'nden ayrılan Valais, 1802'de nominal bağımsız Rodan (Valais) Cumhuriyeti oldu; fiilen Fransız egemenliğinde kaldı. Gün çelişkisi: vallesiana.ch 5 Eylül, en.wikipedia 28 Ağustos; ay düzeyinde alındı. Bu cumhuriyetin atlas künyesi valais-cumhuriyeti olarak açıldı; Sion ve Martigny 1810-11-12'ye dek bu künyeye bağlıdır.", d:"Helvetik Cumhuriyeti'nden ayrılan Valais, 1802'de nominal bağımsız Rodan (Valais) Cumhuriyeti oldu; fiilen Fransız egemenliğinde kaldı. Sion ve Martigny 12 Kasım 1810'a dek bu cumhuriyete bağlıdır.", ic_not_d:"LAB-3112 d’den taşındı: Gün çelişkisi: vallesiana.ch 5 Eylül, en.wikipedia 28 Ağustos; yalnız ay esas alındı.",
   kaynak:"vs.ch Valais Kantonu sanal sergi «Die Franzosenzeit und die Urkunde zum Beitritt des Wallis zur Eidgenossenschaft (1798–1815)» (vs.ch/de/web/exposition-virtuelle/la-periode-francaise-et-l-acte-de-reunion-du-valais-a-la-confederation1) · Treccani «Vallese» (treccani.it/enciclopedia/vallese/)" },
 
 { kimlik:"m-014713","toprak":true,  t:"1813-12-01", kesinlik:"ay", devlet:"isvicre", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"",
   b:"Fransız birlikleri Valais'den çekildi — Simplon départementı sona erdi", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", yer_id:"Sion", odak_yer:["Sion","Martigny (Martinach)"],
   etiket:["konu-siyasi","sinir"],
-  ic_not_ham_d:"Valais Aralık 1813'e dek Fransız Simplon départementıydı; Fransız çekilişinin ardından Müttefik/Avusturya işgaline girdi. Çekiliş günü kaynakta yok (ay düzeyi). Valais ancak 4 Ağustos 1815'te Konfederasyon'a katıldığından aradaki dönem beyanlı boşluktur. Aynı gün atlasta Simplon départementından çıkan diğer yerleşim: Martigny (Martinach). Simplon départementının merkezi Sion (Sitten) de aynı günde Fransız idaresinden çıkar.", d:"Valais Aralık 1813'e dek Fransız Simplon départementıydı; Fransız çekilişinin ardından Müttefik/Avusturya işgaline girdi. Çekiliş günü kaynakta yok (yalnız ay biliniyor). Valais ancak 4 Ağustos 1815'te Konfederasyon'a katıldığından aradaki dönem haritada boş gösterilir. Aynı gün Simplon départementından çıkan diğer yerleşim: Martigny (Martinach). Simplon départementının merkezi Sion (Sitten) de aynı günde Fransız idaresinden çıkar.",
+  ic_not_ham_d:"Valais Aralık 1813'e dek Fransız Simplon départementıydı; Fransız çekilişinin ardından Müttefik/Avusturya işgaline girdi. Çekiliş günü kaynakta yok (ay düzeyi). Valais ancak 4 Ağustos 1815'te Konfederasyon'a katıldığından aradaki dönem beyanlı boşluktur. Aynı gün atlasta Simplon départementından çıkan diğer yerleşim: Martigny (Martinach). Simplon départementının merkezi Sion (Sitten) de aynı günde Fransız idaresinden çıkar.", d:"Valais Aralık 1813'e dek Fransız Simplon départementıydı; Fransız çekilişinin ardından Müttefik/Avusturya işgaline girdi. Valais ancak 4 Ağustos 1815'te Konfederasyon'a katıldı. Aynı gün Simplon départementından çıkan diğer yerleşim: Martigny (Martinach). Simplon départementının merkezi Sion (Sitten) de aynı günde Fransız idaresinden çıkar.", ic_not_d:"LAB-3112 d’den taşındı: Çekiliş günü kaynakta yok (yalnız ay biliniyor). … katıldığından aradaki dönem haritada boş gösterilir.",
   kaynak:"vs.ch Valais Kantonu sanal sergi «Die Franzosenzeit und die Urkunde zum Beitritt des Wallis zur Eidgenossenschaft (1798–1815)» (vs.ch/de/web/exposition-virtuelle/la-periode-francaise-et-l-acte-de-reunion-du-valais-a-la-confederation1) · Treccani «Vallese» (treccani.it/enciclopedia/vallese/)" },
 
 { kimlik:"m-014788","toprak":true,  t:"1815-08-04", kesinlik:"gun", devlet:"isvicre", devletler:["isvicre"], sinir_id:"",

@@ -168,9 +168,9 @@ window.KRONOLOJI_BOSLUK1219_A = [
   kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VII: The Mughul Empire, Bharatiya Vidya Bhavan, Bombay (archive.org: mughulempire00bhar, tam metin okundu), «Akbar's Rajput policy / Mewar», ss. 334-335: «Mahdrdnd Pratap Singh ascended the throne on 1 March, 1572, and the famous battle of Haldighat was fought in June, 1576»",
   ic_not:"Gün Majumdar'da açıkça yazılı (1582 öncesi: kaynak günü aynen). Pratap'ın ölümü atlasta 1597-01-19 olarak var; saltanat yılları Majumdar'da '1572-1597'. Atlastaki Haldighati maddesi (1576-01-01) yalnız yıl; Majumdar ayı Haziran 1576 verir, bkz. a_celiski.md." },
 
-{ kimlik:"m-200036", t:"1578-01-01", devlet:"guhila-mevar",
+{ kimlik:"m-200036", t:"1578-10-01", ic_not_t:"LAB-3112: t 1578-01-01 → 1578-10-01; dayanak: In October, 1578", devlet:"guhila-mevar",
   b:"Babürlü Şahbaz Han Kelwara, Kumbhalgarh, Gogunda ve Udaipur'u aldı; Pratap Chavand'a çekildi", tur:"toprak-kayip", onem:4, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:2,
-  yer_id:"Udeypûr (Udaipur)", etiket:["toprak-kayip", "savas", "konu-askeri"], gun:"Ekim 1578", kesinlik:"yil",
+  yer_id:"Udeypûr (Udaipur)", etiket:["toprak-kayip", "savas", "konu-askeri"], gun:"Ekim 1578", kesinlik:"ay",
   d:"Akbar, Haldighati'dan sonra Pratap'ı ortadan kaldırmak için Ekim 1578'de Şahbaz Han komutasında büyük bir ordu gönderdi. Mughullar Kelwara'yı aldı, Kumbhalgarh garnizonunu yendi, Gogunda ve Udaipur'u ele geçirdi; Rana kuvvetlerini toplayıp Chavand'ın ıssız dağlarına çekildi ve oradan kaybettiği toprakları yeniden almaya başladı.",
   kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VII: The Mughul Empire, Bharatiya Vidya Bhavan, Bombay (archive.org: mughulempire00bhar, tam metin okundu), «Akbar and the Rajputs / Mewar», s. 131: «In October, 1578, a considerable force under Shahbaz Khan was despatched against Pratap Singh. The Mughuls seized Kelwara, defeated the Rajput garrison at Kumbhalgarh and captured Gogunda and Udaipur»",
   ic_not:"Ay (Ekim) belli, gün yok ⇒ yıl hassasiyeti, 01-01 yazıldı. Sayfa 131 metindeki başlıkla tahmin edildi. Kumbhalgarh'ın düşüşü Majumdar'da yalnız 'defeated the Rajput garrison at Kumbhalgarh' diye geçer (kalenin kesin teslim günü okunmadı)." },
@@ -332,9 +332,9 @@ window.KRONOLOJI_BOSLUK1219_A = [
   kaynak:"H. C. P. Bell, The Maldive Islands: An Account of the Physical Features, Climate, History, Inhabitants, Productions and Trade, Ceylon Government Press, Colombo 1883 (archive.org: maldiveislandsac00hcpb, tam metin okundu), «Historical Sketch» s. 27: «In 1525 Mamale, 'the most honoured Moor in India' — 'a titular King of the Maldives' — was chased by Vicent Sodré with four vessels, captured, and put to death» (Lafitau, Découvertes… II, s.54'e atıfla)",
   ic_not:"Yalnız yıl teyitli; Bell Lafitau'dan (18. yy) aktarır, birincil Portekiz kaynağı (Correa, Lendas) okunmadı." },
 
-{ kimlik:"m-200055", t:"1607-01-01", devlet:"maldivler-sultanligi",
+{ kimlik:"m-200055", t:"1607-02-01", ic_not_t:"LAB-3112: t 1607-01-01 → 1607-02-01; dayanak: In the month of February, 1607", devlet:"maldivler-sultanligi",
   b:"Bengal'den gelen donanma Malé'yi bastı; Sultan İbrâhîm öldürüldü", tur:"savas", onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:2,
-  yer_id:"Malé", etiket:["savas", "askeri", "konu-askeri"], gun:"Şubat 1607", kesinlik:"yil",
+  yer_id:"Malé", etiket:["savas", "askeri", "konu-askeri"], gun:"Şubat 1607", kesinlik:"ay",
   d:"Şubat 1607'de 'Bengal kralı'nın gönderdiği 16 gemilik bir donanma Malé açıklarında göründü; direniş düşünülmedi. Kralı kadınlarıyla gemide yakalayıp öldürdüler, saray yağmalandı. Fransız denizci Pyrard bu olaya tanık oldu; ölümünden sonra taht kavgası çıktı, Kannur Râcası Ali Râca devreye girdi.",
   kaynak:"H. C. P. Bell, The Maldive Islands: An Account of the Physical Features, Climate, History, Inhabitants, Productions and Trade, Ceylon Government Press, Colombo 1883 (archive.org: maldiveislandsac00hcpb, tam metin okundu), «Historical Sketch» ss. 29-30: «In the month of February, 1607, Male was startled by the sudden appearance in the offing of a powerful fleet of 16 sail… despatched… by the “King of Bengal.”… The King and a few attendants were cut down» (Pyrard, ss.222-30)",
   ic_not:"Ay (Şubat) belli, gün yok ⇒ yıl hassasiyeti, 01-01 yazıldı. Bell'in 'Bengal kralı' ifadesi Pyrard'ın aktarımıdır; saldıranın kimliği (Arakan/Bengal korsanları vb.) bu turda ikinci kaynakla teyit edilmedi." },

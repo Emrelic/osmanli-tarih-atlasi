@@ -40,7 +40,7 @@ window.KRONOLOJI_COK_VENEDIK = [
 { kimlik:"m-008019","toprak":true,  t:"1313-01-01", kesinlik:"yil", b:"Pag'ın Venedik hâkimiyeti sona erdi, ada yeniden Macar-Hırvat krallığına döndü", tur:"toprak-kazanc",
   onem:2, dunya:1, kapsam:"dis", etiket:["konu-siyasi"],
   yer_id:"Pag (Pago)", devlet:"venedik", gun:"1313 (Hrvatska enciklopedija yalnız yıl verir)",
-  d:"Pag'ın 1311'de gönüllü tanıdığı Venedik hâkimiyeti 1313'te sona erdi. Aradaki dönemde ada Macar-Hırvat kralının hâkimiyetine döndü; bu dönüş kaynakta açıkça yazılı değildir, 1244 statüsünden çıkarılmıştır.",
+  d:"Pag'ın 1311'de gönüllü tanıdığı Venedik hâkimiyeti 1313'te sona erdi. Aradaki dönemde ada Macar-Hırvat kralının hâkimiyetine döndü.", ic_not_d:"LAB-3112 d’den taşındı: döndü; bu dönüş kaynakta açıkça yazılı değildir, 1244 statüsünden çıkarılmıştır.",
   kaynak:"Hrvatska enciklopedija (LZMK) «Pag»: «dobrovoljno priznali vlast Mletačke Republike (1311–13., 1345–58)»; 1244: «kralj Bela IV. dodijelio status slobodnoga kraljevskoga grada» · yalnız yıl teyitli; gün teyitsiz; tek kaynak",
   ic_not:"LAB21 22 Kasım 2026: Pag yerleşim penceresindeki venedik→macaristan kırılması (1313-01-01) için Değişmez 2 maddesi; 1313-1345 sahibi çıkarımdır (BEYANLI)." },
 

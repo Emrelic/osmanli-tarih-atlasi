@@ -256,7 +256,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"hollanda", devletler:["hollanda","ispanya"], 
   gun:"3 Ekim 1574",
-  d:"Dikleri yarıp araziyi sular altında bırakan Su Dilencileri 3 Ekim 1574'te Leiden'e ulaştı ve aylardır süren İspanyol kuşatmasını kaldırttı. Şehir ödül olarak Leiden Üniversitesi'ni aldı (8 Şubat 1575 maddesine bkz.).",
+  d:"Dikleri yarıp araziyi sular altında bırakan Su Dilencileri 3 Ekim 1574'te Leiden'e ulaştı ve aylardır süren İspanyol kuşatmasını kaldırttı. Şehir ödül olarak Leiden Üniversitesi'ni aldı.", ic_not_d:"LAB-3112 d’den taşındı: aldı (8 Şubat 1575 maddesine bkz.).",
   kaynak:"Britannica «Siege of Leiden»; Wikipedia «Siege of Leiden» · ikincil kaynak; Leiden yerleşim listesinde YOK — yer_id boş" },
 
 { kimlik:"m-011664", odak_yer:["Arras"],"toprak":false,  t:"1579-01-06", b:"Arras Birliği — Katolik güney eyaletleri İspanya'ya sadık kaldı", tur:"antlasma",
@@ -477,8 +477,8 @@ window.KRONOLOJI_COK_HOLLANDA = [
   onem:3, dunya:2, kapsam:"dis", etiket:["hukumdar","konu-siyasi","benelux"],
   devlet:"batav-cumhuriyeti", devletler:["batav-cumhuriyeti"], yer_id:"Lahey (Den Haag)",
   gun:"5 Haziran 1806",
-  d:"Napolyon'un kardeşi Louis, 5 Haziran 1806'da Lahey'de Holland Krallığı tacını kabul etti; Batav Cumhuriyeti krallığa dönüştü (1810'a dek).",
-  kaynak:"Britannica «Louis Bonaparte» · ikincil" },
+  d:"Napolyon'un kardeşi Louis, 5 Haziran 1806'da Paris'te Holland Krallığı tacını kabul etti; Batav Cumhuriyeti krallığa dönüştü (1810'a dek).", ic_not_d:"LAB-3112 düzeltme: «Lahey'de» → «Paris'te»; dayanak: bulgu: 'Lodewijk Napoleon...' maddesi aynı gün 'Paris'te atandı' diyor",
+  kaynak:"Britannica «Louis Bonaparte» · ikincil · Paris'te atanma: Canon van Nederland, 'Lodewijk Napoleon wordt ingehuldigd als vorst van het koninkrijk Holland' (m-038961)" },
 
 { kimlik:"m-015119","toprak":false,  t:"1831-08-02", b:"On Gün Seferi — Hollanda Belçika'ya girdi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],

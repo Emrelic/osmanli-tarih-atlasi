@@ -118,7 +118,7 @@ window.KRONOLOJI_COK_ARNAVUT = [
 { kimlik:"m-011527","toprak":true,  t:"1571-08-01", b:"Bar (Antivari) ve Ülgün (Dulcigno) Venedik'ten alındı — Arnavut kıyısında fetih tamamlandı", tur:"toprak-kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["toprak-kayip","fetih","konu-askeri"],
   yer_id:"Bar (Antivari)", odak_yer:["Bar (Antivari)"], devlet:"venedik", gun:"Ağustos 1571", ic_not_gun_kaynak:"Ay hassasiyeti: Miović-Perić (hrcak.srce.hr/file/348340, s.1) Ülgün için Temmuz 1571; S. Marković (istorijskizapisi.me, 2021, s.61-63): sıra Ülgün sonra Bar, kayıp haberi 5 Ağustos. Gün bulunamadı. TDV yalnız yıl verir.",
-  d:"Kıbrıs Savaşı sırasında Osmanlı donanmasının Adriyatik harekâtında Venedik'in elindeki son iki Arnavut kıyı şehri, Bar ve Ülgün ele geçirildi. TDV'ye göre Arnavutluk'ta tam Osmanlı hâkimiyeti ancak bununla kuruldu.",
+  d:"Kıbrıs Savaşı sırasında Osmanlı donanmasının Adriyatik harekâtında Venedik'in elindeki son iki Arnavut kıyı şehri, Bar ve Ülgün ele geçirildi. Arnavutluk'ta tam Osmanlı hâkimiyeti ancak bununla kuruldu.", ic_not_d:"LAB-3112 d’den taşındı: TDV'ye göre",
   kaynak:"TDV `arnavutluk`: 'tam hâkimiyet ise 1571'de Bar (Antivari) ve Ülgün'ün alınmasıyla kurulmuştur.'" },
 
 { kimlik:"m-012374","toprak":false,  t:"1638-08-06", b:"Venedik donanması Avlonya'ya saldırdı — tazminatla kapanan kriz", tur:"kriz",
