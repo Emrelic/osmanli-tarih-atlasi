@@ -37,12 +37,6 @@ window.KRONOLOJI_COK_HABSBURG = [
   ic_not_d:"`habsburg` künyesinin f: alanı 1282-01-01 (yıl başı). Kaynak günü 27 Aralık; künyeye öneri: denetim/KRONO-ORTA-AVRUPA-0929-KUNYE.md.",
   kaynak:"Österreichisches Staatsarchiv, HHStA AUR 1792 (sayfa okundu): \"König Rudolf I. belehnt seine Söhne Albrecht und Rudolf zu gesamter Hand mit den Herzogtümern Österreich und Steiermark sowie mit Krain und der Windischen Mark\", 27.12.1282" },
 
-{ kimlik:"m-008607","toprak":true,  t:"1363-01-26", b:"Margarete Maultasch Tirol'ü Habsburglara devretti", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"ic", etiket:["toprak-kazanc","hanedan","konu-hanedan","konu-siyasi"],
-  yer_id:"", odak_yer:"Innsbruck", devlet:"habsburg", gun:"26 Ocak 1363 (Bozen)",
-  d:"Tirol kontesi Margarete 'Maultasch', ülke üzerindeki haklarını Habsburg dükleri IV. Rudolf, III. Albrecht ve III. Leopold'e devretti. Tirol, hanedanın İsviçre'deki eski toprakları ile Avusturya dükalıkları arasında kara köprüsü oldu; madenleri de sonraki yüzyıllarda Habsburg gücünün gelir kaynaklarından biri olacaktı.",
-  ic_not_d:"Haritada Innsbruck, Landeck, Lienz 1526-08-29'a kadar `almanya` boyanıyor; öneri denetim/KRONO-ORTA-AVRUPA-0929-YERLESIM-ONERI.md.",
-  kaynak:"Österreichisches Staatsarchiv, 'Archivale des Monats: Die Anfänge habsburgischer Großmachtpolitik – die Erwerbung Tirols' (sayfa okundu): \"Am 26. Jänner 1363 übertrug Margarete 'Maultasch' ihre Rechte auf das Land Tirol an die habsburgischen Herzöge Rudolf IV., Albrecht III. und Leopold III.\" · AT-OeStA/HHStA UR AUR 1363 I 26" },
 
 { kimlik:"m-010584","toprak":false,  t:"1515-07-17", b:"Viyana Prensler Toplantısı — Habsburg-Jagiello çifte nişanı ve karşılıklı veraset", tur:"diplomasi",
   onem:5, dunya:3, kapsam:"dis", etiket:["diplomasi","hanedan","evlilik","konu-hanedan","konu-diplomasi"],

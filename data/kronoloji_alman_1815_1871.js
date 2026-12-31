@@ -67,8 +67,8 @@ window.KRONOLOJI_ALMAN_1815_1871 = [
 { kimlik:"m-034158","toprak":false,  t:"1848-06-28", devlet:"alman-konfederasyonu", b:"Frankfurt Ulusal Meclisi Arşidük Johann'ı Reichsverweser seçti", tur:"siyaset", onem:4, dunya:2, kapsam:"ic", yer_id:"Frankfurt",
   etiket:["siyaset","konu-siyasi"],
   d:"Ulusal Meclis, geçici merkezî yürütme için Arşidük Johann'ı geniş çoğunlukla Reichsverweser (imparatorluk naibi) seçti; tartışma 17-28 Haziran sürmüştü.",
-  kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1848» (dhm.de/lemo/jahreschronik/1848) — «28.6.: … Erzherzog Johann zum Reichsverweser gewählt»; görüşme 17.-28.6.",
-  ic_not:"" },
+  kaynak:"AÇILDI/OKUNDU: DHM LeMO Jahreschronik «1848» (dhm.de/lemo/jahreschronik/1848) — «28.6.: … Erzherzog Johann zum Reichsverweser gewählt»; görüşme 17.-28.6. · DHM/HdG LeMO, Chronik 1848 (dhm.de/lemo/jahreschronik/1848)",
+  ic_not:"", ic_not_ikiz:"" },
 
 { kimlik:"m-034160","toprak":false,  t:"1848-09-17", devlet:"alman-konfederasyonu", b:"Frankfurt Eylül Ayaklanması: Malmö Ateşkesi tepkisi, iki milletvekili öldürüldü", tur:"isyan", onem:3, dunya:2, kapsam:"ic", yer_id:"Frankfurt",
   etiket:["isyan","siyaset","konu-siyasi"],
