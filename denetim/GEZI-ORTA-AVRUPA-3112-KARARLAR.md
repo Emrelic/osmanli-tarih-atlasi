@@ -71,11 +71,11 @@ Aynı tür açık uç başka yerlerde de olabilir (bir hattın devamı yok ya da
 ## 4. Alsas-Loren, 11-22 Kasım 1918: hat günü ile şehir günleri uyuşmuyor (31.12.2026)
 
 Ham gövdede (koşu 1228) ölçüldü: 1918-11-12'de Strazburg, Colmar ve Mulhouse veride Almanya, boyada Fransa. Metz iki yanda da Almanya. 1918-11-22'de hepsi uyuşuyor.
-Sebep: `d1918-fr-de-isgal` hattı 1918-11-11'de başlıyor, motor o gün toprağı hatta göre kesiyor; şehirlerin sahibi ise 18-21 Kasım'da değişiyor.
+Sebep: `d1918-fr-de-isgal` hattı 1918-11-11'de başlıyor, motor o gün toprağı hatta göre kesiyor; şehirlerin sahibi ise 17-21 Kasım'da değişiyor.
 Belfort ayrı: veri Fransa, boya 1918-11-18'e dek Almanya (10 ve 12 Kasım'da ölçüldü, 19 Kasım'da düzelmiş). 1871-1918 Fransa-Almanya hattının koordinatı yok (`d1871-fr-de-frankfurt`, sınıf YOK); bağ ölçülmedi.
 
 **Versay md. 51 okundu** (https://avalon.law.yale.edu/imt/partiii.asp, 31.12.2026): 1871'de bırakılan topraklar
 "are restored to French sovereignty as from the date of the Armistice of November 11, 1918". Bölüm 1'deki açık soru ("11.11 mi, fiilî giriş günü mü") böylece metinle cevaplı: 11.11.1918.
 
-**Öneri (uygulanmadı):** Strazburg, Colmar, Metz, Mulhouse için Almanya dönemi 1918-11-11'de biter, Fransa o gün başlar; `kaynak:`a md. 51, `ic_not`a fiilî giriş günleri (Colmar 18, Metz 19, Strazburg 21 Kasım) yazılır.
+**Öneri (uygulanmadı):** Strazburg, Colmar, Metz, Mulhouse için Almanya dönemi 1918-11-11'de biter, Fransa o gün başlar; `kaynak:`a md. 51, `ic_not`a fiilî giriş günleri (Mulhouse 17, Colmar 18, Metz 19, Strazburg 21 Kasım) yazılır.
 Kırılma günü kayınca Değişmez 2 için maddeye bakılır: 1918-11-11'de Compiègne maddesi var. Hat değişmez. Koşu 1231'e yetişmedi; düzeltme girdikten sonraki ilk tam koşuda görünür.
