@@ -6070,10 +6070,6 @@ OLAYLAR_2S1019	1915-06-10	Kemeran Adası İngilizlerce işgal edildi	hassasiyet:
 OLAYLAR_2S1019	1918-09-21	Nablus'un İngilizlerce işgali — Filistin cephesinin çöküşü	hassasiyet: YIL
 OLAYLAR_2S1019	1918-11-08	İngilizlerin Musul'a girişi — Musul vilâyetinin mütarekeye aykırı işgali	hassasiyet: GÜN
 OLAYLAR_2S1019	1878-09-18	Avusturya-Macaristan ordusu direnişi kırarak Bihaç'ı aldı	hassasiyet: GÜN
-OLAYLAR_2S1019	1439-08-27	Semendire'nin alınışıyla Hisarcık (Grocka) da Osmanlı'ya geçti	hassasiyet: GÜN (Semendire)
-OLAYLAR_2S1019	1458-08-06	Gördüs'ün (Korint) teslimiyle Sikyon da Osmanlı'ya geçti	"üç aylık bir kuşatmadan sonra"
-OLAYLAR_2S1019	1458-08-06	Gördüs'ün (Korint) teslimiyle Sikyon da Osmanlı'ya geçti	hassasiyet: GÜN (Gördüs)
-OLAYLAR_2S1019	1459-06-20	Semendire'nin teslimiyle Hisarcık (Grocka) da Osmanlı'ya geçti	hassasiyet: GÜN (Semendire)
 OLAYLAR_2S1019	1344-03-26	Kastilya Kralı XI. Alfonso Cezîretülhadrâ'yı (Algeciras) aldı: yirmi aylık kuşatmadan sonra Merînî hâkimiyeti sona erdi	aynı yazar, Almoraima 54 (2021), s. 17-26: «entró en la ciudad el 28 de marzo de 1344»
 OLAYLAR_2S1019	1344-03-26	Kastilya Kralı XI. Alfonso Cezîretülhadrâ'yı (Algeciras) aldı: yirmi aylık kuşatmadan sonra Merînî hâkimiyeti sona erdi	hassasiyet: GÜN
 OLAYLAR_2S1019	1344-03-26	Kastilya Kralı XI. Alfonso Cezîretülhadrâ'yı (Algeciras) aldı: yirmi aylık kuşatmadan sonra Merînî hâkimiyeti sona erdi	tek yazarlı kaynak, bağımsız ikinci akademik kaynak okunamadı
@@ -6088,7 +6084,6 @@ OLAYLAR_2S_0918	1515-04-01	Portekiz, Hürmüz Boğazı kıyılarındaki hâkimiy
 OLAYLAR_2S_0918	1840-05-01	Mısır kuvvetleri Ahsâ (Lahsa) bölgesinden çekildi	gezi-arap6 30.12.2026
 OLAYLAR_2S_0918	1840-05-01	Mısır kuvvetleri Ahsâ (Lahsa) bölgesinden çekildi	önceki: standart akademik/ansiklopedik (Egyptian withdrawal from Najd/Hasa after 1840 London Straits Convention
 OLAYLAR_2S_0918	1840-05-01	Mısır kuvvetleri Ahsâ (Lahsa) bölgesinden çekildi	kaynak yalnız YIL veriyor (1841), AY/GÜN kaynaksız — veri kaydının kendi günü (1841-10-01) devralındı, yeni hassasiyet ü
-OLAYLAR_2S_0918	1901-09-02	Adamava Emirliği Almanya ile İngiltere arasında paylaşıldı	önceki kaynak yasak listede, değiştirildi: standart akademik/ansiklopedik (Adamawa Wars 1899-1907, Anglo-German partitio
 OLAYLAR_2S_0918	1895-07-01	Kenya'nın kuzeydoğu bölgesi (Garissa-Marsabit hattı) İngiliz Doğu Afrika Protektorası'na katıldı	standart akademik/ansiklopedik (Imperial British East Africa Company'nin 1895'te Krallığa devri
 OLAYLAR_2S_0918	1895-07-01	Kenya'nın kuzeydoğu bölgesi (Garissa-Marsabit hattı) İngiliz Doğu Afrika Protektorası'na katıldı	kaynak yalnız 1895 YILINI doğruluyor, bu iç bölgelerin fiilî idareye alınma günü kaynaksız — veri kaydının kendi günü (1
 OLAYLAR_2S_0918	1881-01-24	Göktepe Muharebesi — Ahal Tekke Türkmenleri Rusya'ya yenildi	veri 1881-01-30 taşıyor, kaynak 24 Ocak diyor — 6 GÜNLÜK FA
@@ -6157,9 +6152,7 @@ OLAYLAR_2S_0919	1379-01-01	Timur Harezm'i kesin olarak ele geçirdi	hassasiyet: 
 OLAYLAR_2S_0919	1382-01-01	Bosna Kralı I. Tvrtko Herseknovi'yi kurdu	hassasiyet: YIL
 OLAYLAR_2S_0919	1382-01-01	Bosna Kralı I. Tvrtko Herseknovi'yi kurdu	akademik teyit önerilir
 OLAYLAR_2S_0919	1384-01-01	Dulkadıroğlu Halil Bey Elbistan'ı Memlüklerden geri aldı	hassasiyet: YIL
-OLAYLAR_2S_0919	1399-02-13	Gherardo Appiani Pisa'yı Visconti'ye bıraktı, Piombino senyörlüğünü kurdu	hassasiyet: GÜN
-OLAYLAR_2S_0919	1399-02-13	Gherardo Appiani Pisa'yı Visconti'ye bıraktı, Piombino senyörlüğünü kurdu	veri 1399-02-19 (6 gün fark
-OLAYLAR_2S_0919	1399-02-13	Gherardo Appiani Pisa'yı Visconti'ye bıraktı, Piombino senyörlüğünü kurdu	kaynağa göre Pisa'nın teslimi anlaşmadan birkaç gün sonra)
+OLAYLAR_2S_0919	1399-02-19	Gherardo Appiani Pisa'yı Visconti'ye bıraktı, Piombino senyörlüğünü kurdu	hassasiyet: GÜN (teslim günü 19 Şubat 1399)
 OLAYLAR_2S_0919	1410-01-01	Erzincan Karakoyunlu hâkimiyetine girdi	hassasiyet: YIL
 OLAYLAR_2S_0919	1500-01-01	Şeybânî Han Buhara ve Semerkant'ı aldı	hassasiyet: YIL
 OLAYLAR_2S_0919	1500-01-01	Şeybânî Han Buhara ve Semerkant'ı aldı	NOT: kümenin güney ucu (Termez, Hisar, Külâb) için 1500'ü kaynak söylemez
@@ -6236,7 +6229,7 @@ OLAYLAR_2S_0919	1861-01-01	El-Hâc Ömer'in Fûlânîleri Cenne'yi aldı	hassasi
 OLAYLAR_2S_0919	1862-05-16	El-Hâc Ömer Hamdullahi'yi aldı — Mâsînâ Devleti'nin sonu	hassasiyet: GÜN
 OLAYLAR_2S_0919	1897-10-01	Kaffa Krallığı Habeşistan'a katıldı — son kral Gaki Şeroço esir düştü	hassasiyet: AY (10-01 = Ekim, gün bilinmiyor)
 OLAYLAR_2S_0919	1899-01-01	Uganda Demiryolu'nun Nairobi ikmal deposu kuruldu	hassasiyet: YIL
-OLAYLAR_2S_0919	1901-09-02	İngilizler Yola'yı aldı — Adamava'nın batısı Kuzey Nijerya'ya katıldı	gün Adamava'nın paylaşım maddesinden (m-016621), BEYANLI
+OLAYLAR_2S_0919	1901-09-02	İngilizler Yola'yı aldı — Adamava'nın batısı Kuzey Nijerya'ya katıldı	gün, buraya birleştirilen paylaşım maddesinden (eski m-016621), BEYANLI
 OLAYLAR_2S_0919	1905-01-01	Orenburg-Taşkent demiryolunda Aral Denizi istasyonu açıldı — Aralsk yerleşimi kuruldu	город — с 1938."
 OLAYLAR_2S_0919	1905-01-01	Orenburg-Taşkent demiryolunda Aral Denizi istasyonu açıldı — Aralsk yerleşimi kuruldu	hassasiyet: YIL
 OLAYLAR_2S_0919	1909-06-02	Fransızlar Abeşe'yi aldı — Vedây Sultanlığı'nın sonu	hassasiyet: GÜN
@@ -6663,8 +6656,8 @@ OLAYLAR_EK	1334-01-01	Gemlik (Kios)'in fethi	gün teyitsiz]
 OLAYLAR_EK	1334-01-01	Gemlik (Kios)'in fethi	1326 koşulu: Orhan Gazi ve Dönemi Sempozyumu (8-9 Nisan 2011, Osmangazi Belediyesi, Bursa 2011): Bursa tekfuru 6 Nisan 1
 OLAYLAR_EK	1395-01-01	Kumanova Osmanlı idaresine geçti	27.12.2026'da yeniden okunmadı)
 OLAYLAR_EK	1399-09-01	Malatya'nın alınışı	gün teyitsiz] (okuma 26.11.2026)
-OLAYLAR_EK	1526-09-01	Mohaç sonrası Budin'in teslimi — Macar tahtına iki kral	1529: 'padişah önce Buda'yı kuşattı, kısa bir mücadeleden sonra burayı aldı, kale ile şehri Szapolyai'ye bıraktı.'
-OLAYLAR_EK	1526-09-01	Mohaç sonrası Budin'in teslimi — Macar tahtına iki kral	'1529'da Viyana seferine çıkan Kanûnî Sultan Süleyman 1526'da terkettiği Budin'e yeniden girdi ve burayı Szapolyai'ye bı
+OLAYLAR_EK	1526-09-11	Mohaç sonrası Budin'in teslimi — Macar tahtına iki kral	1529: 'padişah önce Buda'yı kuşattı, kısa bir mücadeleden sonra burayı aldı, kale ile şehri Szapolyai'ye bıraktı.'
+OLAYLAR_EK	1526-09-11	Mohaç sonrası Budin'in teslimi — Macar tahtına iki kral	'1529'da Viyana seferine çıkan Kanûnî Sultan Süleyman 1526'da terkettiği Budin'e yeniden girdi ve burayı Szapolyai'ye bı
 OLAYLAR_EK	1526-12-17	I. Ferdinand Macar kralı ilân edildi — Batı ve Kuzey Macaristan Habsburg tacına	gün: Magyar Katolikus Lexikon, 'pozsonyi királyválasztó országgyűlés' (sayfa okundu, KRONO-ORTA-AVRUPA-0929): "1526. nov
 OLAYLAR_EK	1526-12-17	I. Ferdinand Macar kralı ilân edildi — Batı ve Kuzey Macaristan Habsburg tacına	aynı sözlük o günü Hırvat soylularının Cetin'de Ferdinand'ı seçtiği gün olarak veriyor ("A horvátok Czetinben 1527. I. 1
 OLAYLAR_EK	1530-10-16	Estergon kalesi Ferdinand'a bırakıldı	BALKAN-MACAR-0081
@@ -6885,6 +6878,7 @@ OLAYLAR_EK595	1596-01-01	Safevîler Mâzenderan’ı almaya başladı	başka kay
 OLAYLAR_EK595	1596-01-01	Safevîler Mâzenderan’ı almaya başladı	gün teyitsiz)
 OLAYLAR_EK595	1614-01-01	Safevîler Gamrûn’u Portekizlilerden aldı	POSTIT-618
 OLAYLAR_EK6	1547-01-01	Bayezid ve Erciş’in Safevî hâkimiyetine geçmesi	GEZI-OSMANLI5-3012
+OLAYLAR_EK6	1806-05-27	Dubrovnik Cumhuriyeti'nin sonu — Fransız işgali	dalmacya (Campo Formio ile Avusturya'ya, 1805'te Fransa'ya)
 OLAYLAR_EK6	1810-07-11	Sohum'un Ruslara kaybı — Doğu Karadeniz kıyısının açılması	önceki kayıt ay hassasiyetindeydi.
 OLAYLAR_EK6	1821-04-02	Argos'un Rum isyancıların eline geçmesi	birebir okundu, 21 Kasım 2026
 OLAYLAR_EK6	1821-04-02	Argos'un Rum isyancıların eline geçmesi	tek kaynaklı)
@@ -6929,7 +6923,6 @@ OLAYLAR_EK8	1916-12-06	Bükreş düştü; İttifak işgali başladı	kitap okunm
 OLAYLAR_EK8	1918-11-11	Alman kuvvetleri mütareke üzerine Eflak'ı boşalttı	kitap okunmadı, SCIA 2024 tanıtımı)
 OLAYLAR_FRANSA_KONTROL_1027	1481-12-11	III. Charles'ın ölümüyle Provence, vasiyeti uyarınca Fransa kralı XI. Louis'ye geçti: Aix-en-Provence, Marsilya, Arles, Toulon	drouot.com 19722743 (vasiyet 10 Aralık 1481, Marsilya)
 OLAYLAR_FRANSA_KONTROL_1027	1552-01-01	II. Henri'nin Üç Piskoposluk seferi: Toul Fransa'ya katıldı	ortaçağ boyunca imparatorluğa bağlı piskoposlar)
-OLAYLAR_FRANSA_KONTROL_1027	1317-01-09	V. Philippe Reims'te taç giydi (X. Louis'nin ölümünden sonra regent iken, yeğeni I. Jean'ın ölümüyle kendini kral ilan etmişti)	crowned at Reims 9 Ocak 1317
 OLAYLAR_FRANSA_KONTROL_1027	1305-01-01	Flandre kontu Valon Flandre'ı (Lille, Douai, Béthune) Fransa kralı IV. Philippe'e bıraktı: Lille	«La cessione fu definitiva solo nel 1320»
 OLAYLAR_FRANSA_KONTROL_1027	1360-10-24	Calais Antlaşması: Brétigny şartları onaylandı, Poitou ve Aquitaine İngiltere'ye devredildi: Poitiers	devredilen bölgeler listesi
 OLAYLAR_FRANSA_KONTROL_1027	1322-01-03	V. Philippe öldü; IV. Charles Fransa kralı oldu	'Charles IV.' (1322 başı)
@@ -6964,19 +6957,19 @@ OLAYLAR_GEZGINLER	1532-09-24	Pizarro seferi güzergâhı (San Miguel – Sechura
 OLAYLAR_GEZGINLER	1533-01-05	Hernando Pizarro seferi (Cajamarca – Huamachuco – Corongo – Huaraz – Huaura – Pachacamac), 1533	içindekiler: 5 Ocak 1533 Cajamarca'dan ayrılış, Ychoca, Huancasanga, Guamachuco, Tambo, Andamarca, Totopamba, Corongo, P
 OLAYLAR_GEZGINLER	1553-12-07	Seydi Ali Reis Halep'ten Basra filosunu devralmaya çıkıyor	TDV
 OLAYLAR_GEZGINLER	1557-05-01	Seydi Ali Reis Semerkant, İran ve Bağdat yoluyla İstanbul'a dönüyor	'Mart 1557: Bağdat'tan ayrılıp yaklaşık iki ay sonra İstanbul'a ulaştı'
-OLAYLAR_GEZGINLER	1580-08-01	Yermak seferi: Turinsk’ten Tümen, Tobolsk ve İsker’e	okunan sıra: Tagil'den Turinsk, Tsaugy/Tümen (1 Ağustos), Tobol-Irtış ağzı, Sibir'in alınışı (23-26 Ekim)
+OLAYLAR_GEZGINLER	1580-08-01	Yermak seferi: bugünkü Turinsk, Tümen ve Tobolsk yöreleri üzerinden İsker’e	okunan sıra: Tagil'den Turinsk, Tsaugy/Tümen (1 Ağustos), Tobol-Irtış ağzı, Sibir'in alınışı (23-26 Ekim)
 OLAYLAR_GEZGINLER	1586-01-01	Cuama (Zambezi ağzı) – Sena – Tete (Portekiz Zambezi ticaret yolu; João dos Santos)	'Do forte de Sena até o de Tete são sessenta léguas pelo rio acima'
 OLAYLAR_GEZGINLER	1640-01-01	Evliya Çelebi İstanbul dışına ilk gezisi olarak Bursa'ya gitti	'Bursa'ya babasının izni olmadan gitti.'
 OLAYLAR_GEZGINLER	1641-01-01	Evliya Trabzon'a, oradan Anapa ve Azak seferine gitti	'Serdar Hüseyin Paşa kumandasında ... sefere katıldı (1641)'
 OLAYLAR_GEZGINLER	1642-12-13	Tasman Yeni Zelanda'yı (Staten Landt) görüyor	"Moordenaar's Bay"
 OLAYLAR_GEZGINLER	1645-01-01	Evliya Çelebi Girit seferine katıldı, Hanya'nın fethini gördü	'Yûsuf Paşa’nın ordusu ile birlikte Girit seferine katıldı'
 OLAYLAR_GEZGINLER	1648-01-01	Nijnekolimsk – Doğu Burnu (Dejnev Burnu) – Anadır (Dejnev seferi, deniz yolu)	başlık/hafıza düzeyi || TEYİT (ham metin): G. F. Müller, Voyages from Asia to America (Jefferys çevirisi, 1761
-OLAYLAR_GEZGINLER	1664-01-01	Vasvár Antlaşması'ndan sonra Evliya Viyana'ya elçilikle gitti	'elçi Kara Mehmed Paşa’nın maiyetinde Viyana’ya gitti'
+OLAYLAR_GEZGINLER	1665-01-01	Vasvár Antlaşması'ndan sonra Evliya Viyana'ya elçilikle gitti	'elçi Kara Mehmed Paşa’nın maiyetinde Viyana’ya gitti'
 OLAYLAR_GEZGINLER	1670-01-01	Evliya Mora'da Manyot isyanının bastırılmasında bulundu	'Manyot âsilerinin tenkilinde bulundu'
 OLAYLAR_GEZGINLER	1671-05-01	Evliya Çelebi küçük bir heyetle hacca çıktı	'Mayıs 1671’de İstanbul’dan hareket etti'
 OLAYLAR_GEZGINLER	1720-10-07	Yirmisekiz Çelebi Mehmed Efendi Fransa elçisi olarak İstanbul'dan yola çıktı	'7 Ekim 1720'de'
 OLAYLAR_GEZGINLER	1721-03-21	Elçi Tuileries Sarayı'nda XV. Louis tarafından kabul edildi	'21 Mart 1721'de ... Tuileries Sarayı'nda'
-OLAYLAR_GEZGINLER	1721-10-08	Heyet 8 Ekim 1721'de İstanbul'a döndü (TDV)	'16 Zilhicce 1133 (8 Ekim 1721) tarihinde İstanbul'a döndü'
+OLAYLAR_GEZGINLER	1721-10-08	Heyet 8 Ekim 1721'de İstanbul'a döndü	'16 Zilhicce 1133 (8 Ekim 1721) tarihinde İstanbul'a döndü'
 OLAYLAR_GEZGINLER	1769-09-19	Habeş yaylası (Masavva – Adua – Aksum)	'Arkeeko'dan Taranta dağı üzerinden Dixan'a yolculuk'
 OLAYLAR_GEZGINLER	1769-09-19	Habeş yaylası (Masavva – Adua – Aksum)	'Dixan'dan Adowa'ya (Tigré başkenti)'
 OLAYLAR_GEZGINLER	1769-09-19	Habeş yaylası (Masavva – Adua – Aksum)	'Adowa'ya varış – Fremona ve Axum harabeleri – Siré'
@@ -7477,8 +7470,8 @@ OLAYLAR_P0044	1556-07-16	Kostayniçe ve Novi'nin fethi — Una hattının iki ka
 OLAYLAR_P0044	1556-01-01	Moskova Çarlığı Astarhan'ı aldı — Aşağı Volga Rus denetimine girdi	'Devlet Giray bu işgalleri önlemek istediyse de başarılı olamadı.'
 OLAYLAR_P0044	1556-01-01	Moskova Çarlığı Astarhan'ı aldı — Aşağı Volga Rus denetimine girdi	'Osmanlılar'ın 1569'daki Astarhan seferine … gizlice muhalefet etti.'
 OLAYLAR_P0044	1556-01-01	Moskova Çarlığı Astarhan'ı aldı — Aşağı Volga Rus denetimine girdi	'Aşağı Volga bölgesinin kontrolünde başarılı olamayan Osmanlılar Moskova Çarlığı ile olan mücadeleyi ona bıraktılar.'
-OLAYLAR_P0044	1840-01-01	İlk Osmanlı kâğıt parası (kâime) çıkarıldı	'Kāimeler, paraya olan âcil ihtiyaç yüzünden kalıplarının çıkarılması ve basılması beklenmeksizin el yazısı olarak piyas
-OLAYLAR_P0044	1840-01-01	İlk Osmanlı kâğıt parası (kâime) çıkarıldı	'Kāimelerin karşılığı yoktu, ancak ödenecek faizlerine İstanbul gümrüğü malından karşılık gösterildi. Halk böyle bir uyg
+OLAYLAR_P0044	1840-06-01	İlk Osmanlı kâğıt parası (kâime) çıkarıldı	'Kāimeler, paraya olan âcil ihtiyaç yüzünden kalıplarının çıkarılması ve basılması beklenmeksizin el yazısı olarak piyas
+OLAYLAR_P0044	1840-06-01	İlk Osmanlı kâğıt parası (kâime) çıkarıldı	'Kāimelerin karşılığı yoktu, ancak ödenecek faizlerine İstanbul gümrüğü malından karşılık gösterildi. Halk böyle bir uyg
 OLAYLAR_P0047	1511-08-24	Malaka'nın Portekizlilerce alınması	'müslüman tüccarlar daha çok Portekizliler’in rakibi olan Sumatra’daki Açe Sultanlığı’nın Açe Limanı’nı tercih ettiler.'
 OLAYLAR_P0048	1592-01-01	Luristan hâkimi Şâhverdi'nin Şah Abbas'a bağlılık bildirmesi	s.643: 'Šāhverdī began to molest the governors of Hamadan and to make raids on Borüjerd'
 OLAYLAR_P0048	1592-01-01	Luristan hâkimi Şâhverdi'nin Şah Abbas'a bağlılık bildirmesi	s.644: 'the Shah … occupied Korramābād and made Mahdīgolī Khan Šāmlū governor of the city (1002/1593-94)'
@@ -7525,7 +7518,7 @@ OLAYLAR_SENKRON_0930	1644-02-01	I. Rákóczi György Szatmár'ı teslim aldı	00
 OLAYLAR_SENKRON_0930	1557-01-01	Várad, Huszt ve Tokaj Szapolyai tarafına geçti	'Only Gyula and Világos managed to hold out'
 OLAYLAR_SENUSI_0919	1716-10-18	Lugos kalesi Habsburg idaresine girdi	timisvar (Tımışvar beylerbeyiliği 1552-1716)
 OLAYLAR_SENUSI_0919	1716-10-18	Lugos kalesi Habsburg idaresine girdi	eyalet merkezinin kaybı günü: olaylar_ek5.js 1716-10-13
-OLAYLAR_SENUSI_0919	1717-01-01	Orsova'nın Habsburg ordusunca alınışı (1717 seferi)	1716 başarısızlığı: B 0019/1703
+OLAYLAR_SENUSI_0919	1717-08-27	Orsova'nın Habsburg ordusunca alınışı (1717 seferi)	1716 başarısızlığı: B 0019/1703
 OLAYLAR_SESSIZBORC0919	1349-01-01	Mora Despotluğu'nun kuruluşu — Manuel Kantakuzenos Mezistre'de	'Manuel 1380’e kadar yönetimi elinde tuttu'
 OLAYLAR_SESSIZBORC0919	1430-01-01	Despot Konstantinos Patras'ı Franklardan aldı	'1458’de Thomas açık bir şekilde vergi ödemeyi reddedince Fâtih Sultan Mehmed büyük bir orduyla gelip yarımadanın kuzey 
 OLAYLAR_SESSIZBORC0919	1448-01-01	Stjepan Vukčić-Kosača 'St. Sava Dükü' — Hersek'in doğuşu	'the first and last holder of the title “Duke of St Sava,” conferred on him by the emperor Frederick III. in 1448

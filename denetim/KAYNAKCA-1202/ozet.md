@@ -2,21 +2,21 @@
 
 ```
 {
- "toplam": 22285,
+ "toplam": 22278,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 88,
  "guvensiz": 45,
- "taninmayan": 3599,
- "guvenli": 14175,
+ "taninmayan": 3598,
+ "guvenli": 14169,
  "ikincil": 4376,
  "kaynakliMadde": 0,
- "madde": 21835,
- "kaynak": 16415,
+ "madde": 21829,
+ "kaynak": 16404,
  "hashCarpisma": 1,
- "cipak": 894,
- "tdv": 1494,
+ "cipak": 891,
+ "tdv": 1497,
  "okunmadi": 226,
  "kaynaksizBorc": 347
 }
@@ -42,10 +42,10 @@ En çok geçen 25 kaynak:
 16. TDV İslâm Ansiklopedisi, «etiyopya» — 66 parça
 17. TDV İslâm Ansiklopedisi, «karamanogullari» — 66 parça
 18. 1914-1918-online. International Encyclopedia of the First World War (Freie Universität Berlin), WW1 Timeline — 63 parça
-19. TDV İslâm Ansiklopedisi, «akkoyunlular» — 62 parça
+19. TDV İslâm Ansiklopedisi, «akkoyunlular» — 63 parça
 20. The Cambridge Medieval History, IV: The Eastern Roman Empire (717-1453), Cambridge 1923, Chronological Table, s. 899-907 (archive.org/details/cambridgemedieva04buryuoft) — 62 parça
 21. Encyclopaedia Britannica — 60 parça
 22. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 — 60 parça
 23. Britannica, «History of China: The Sui dynasty» — 59 parça
 24. TDV İslâm Ansiklopedisi, «yemen» — 57 parça
-25. TDV İslâm Ansiklopedisi, «eyyubiler» — 56 parça
+25. TDV İslâm Ansiklopedisi, «eyyubiler» — 55 parça
