@@ -2994,3 +2994,6 @@ TDV «Adana»: 24 Aralık 1918 · harita işgal katmanı: 21 Aralık 1918. İki 
 
 ## Ç-RAGUSA-HIMAYE — Dubrovnik ne zamandan beri haraç öder (31 Aralık 2026, DUZELT-OSMANLI-3112)
 TDV: 1365 himayesi · yabancı kaynak: XV. yüzyıl ortası (1458). TDV «Dubrovnik» önbellekte yok, okunmadı. KARAR: TDV kaldı (m-014719). DURUM: AÇIK.
+
+## Ç-VAN-1467 — Van gölü çevresinin Akkoyunlu'ya geçiş yılı (31 Aralık 2026, DUZELT-OSMANLI-3112)
+TDV «Van»: 1467 · Şen-Tekin (Van YYÜ SBE Dergisi 50, 2020) ve Kılıç (aynı dergi, Van Özel Sayısı, 2021): 1467 · Geyikoğlu (Türkiyat Araştırmaları Enstitüsü Dergisi 38, 2008, s. 221): 1468-1469. KARAR: TDV ve iki makale 1467 der, 1467 kaldı (m-009891). DURUM: KAPALI.

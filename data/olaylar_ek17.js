@@ -185,7 +185,7 @@ window.OLAYLAR_EK17 = [
   yer:"Sevâkin, Masavva, Dahlak, Ebû Ramâd (Şalâtîn), Arkîko, Halâib, Akīk, Tokar, Sinkat, Hayyâ, Trinkitât, Muhammed Kol, Derûdeb",
   yer_id:"Masavva", kisiler:"Özdemir Paşa",
   d:"Portekiz'in Habeşistan üzerinden Kızıldeniz'e sızmasını önlemek üzere kurulan eyalet, TDV'nin Habeş Eyaleti maddesine göre 15 Şâban 962'de (5 Temmuz 1555) resmen kuruldu, sancak merkezi Sevâkin oldu. Özdemir Paşa 1555 sonbaharında harekâta başladı; Masavva' Limanı'nı kontrol eden Dehlek adalarını ele geçirdi ve 2 Nisan 1557'de Masavva' şehrini, ardından Arkîko'yu aldı. Fethin devamı Tigre eyaletinin 1558'de, Debârvâ'nın 1559'da Osmanlı hâkimiyetine girmesiyle sürdü.", ic_not_d:"⚠️ TDV Ebû Ramâd, Halâib, Akīk, Tokar, Sinkat, Hayyâ, Trinkitât ve Muhammed Kol'u AYRICA ADLANDIRMAZ — bunlar Sevâkin sancağına bağlı Kızıldeniz/Sudan kıyısı karakolları olarak coğrafî bütünlüğün parçasıdır; münferit fetih tarihleri bulunamadı, Sevâkin'in idarî şemsiyesi altında aynı dönemde konsolide edildikleri kabul edildi.",
-  kaynak:"habes-eyaleti", ic_not_osmanli3112:"b değişti; dayanak: Kayıt içi: gun/d '15 Şâban 962 (5 Temmuz 1555)'", duygu:["🎌","⛵"] },
+  kaynak:"habes-eyaleti", ic_not_osmanli3112:"b değişti; dayanak: Kayıt içi: gun/d '15 Şâban 962 (5 Temmuz 1555)' · Eyaletin kuruluşu: TDV sudan (5 Temmuz 1555), TDV osmanlilar (1555).", duygu:["🎌","⛵"] },
 
 { taraflar: ["osmanli"], kimlik:"m-008648","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1369-01-01", kesinlik:"yil", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   b:"Istıranca kaleleri: Pınarhisar, Kırkkilise (Kırklareli) ve Vize'nin fethi",

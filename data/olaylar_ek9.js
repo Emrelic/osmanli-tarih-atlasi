@@ -296,7 +296,7 @@ window.OLAYLAR_EK9 = [
   b:"Şeykan bozgunu — Hicks Paşa ordusunun yok edilişi",
   gun:"5 Kasım 1883", yer:"Şeykan, Kordofan", kisiler:"William Hicks Paşa, Muhammed Ahmed el-Mehdî",
   d:"Kahire'den gönderilen ve yaklaşık on bin kişilik Mısır kuvvetine kumanda eden emekli İngiliz subayı Hicks Paşa, Kordofan çölünde susuz ve kılavuzsuz ilerlerken 5 Kasım 1883'te Şeykan'da Mehdî kuvvetlerince kuşatıldı ve ordu neredeyse tamamen imha edildi. Bu bozgun Sudan'daki Mısır idaresinin belkemiğini kırdı: aralık ayından itibaren Darfur ve Bahrülgazâl teslim oldu, Kordofan'ın tamamı Mehdî'ye geçti. Hartum'un düşüşüne giden yol buradan başlar.",
-  kaynak:"muhammed-ahmed-el-mehdi", ic_not_osmanli3112:"d değişti; dayanak: Kayıt içi: madde sırası 2443 (23 Aralık 1883), madde sırası 2447", duygu:["😔"], yer_id:"Kordofan (Ubeyyid)" },
+  kaynak:"muhammed-ahmed-el-mehdi", ic_not_osmanli3112:"d değişti; dayanak: Kayıt içi: madde sırası 2443 (23 Aralık 1883), madde sırası 2447 · Darfur: TDV sudan (Aralık 1883).", duygu:["😔"], yer_id:"Kordofan (Ubeyyid)" },
 
 { taraflar: ["osmanli"], kimlik:"m-016527","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1896-09-23", k:"fetih", etiket:["toprak-kazanc","savas","konu-askeri"],
   b:"Dongola'nın geri alınışı — Nil boyu seferinin başlaması",

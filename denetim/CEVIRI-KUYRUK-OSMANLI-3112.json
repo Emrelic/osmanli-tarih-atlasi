@@ -75,7 +75,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Anadolu'da Safevî propagandasının yarattığı tehdidi kökünden çözmek isteyen Yavuz Sultan Selim, Şah İsmail'in ordusunu Çaldıran Ovası'nda top ve tüfek üstünlüğüyle ağır yenilgiye uğrattı. Tebriz'e girildi; Zaferin açtığı yoldan Doğu ve Güneydoğu Anadolu ile Musul-Diyarbekir hattı sonraki iki yılda (Diyarbekir 1515, Musul 1516) Osmanlı yönetimine katıldı. İdrîs-i Bitlisî'nin gayretiyle Kürt beylerinin Osmanlı'ya bağlanması, doğu sınırının asırlarca sürecek çerçevesini kurdu."
+   "d": "Anadolu'da Safevî propagandasının yarattığı tehdidi kökünden çözmek isteyen Yavuz Sultan Selim, Şah İsmail'in ordusunu Çaldıran Ovası'nda top ve tüfek üstünlüğüyle ağır yenilgiye uğrattı. Tebriz'e girildi; Zaferin açtığı yoldan Doğu ve Güneydoğu Anadolu ile Musul-Diyarbekir hattı sonraki yıllarda Osmanlı yönetimine katıldı. İdrîs-i Bitlisî'nin gayretiyle Kürt beylerinin Osmanlı'ya bağlanması, doğu sınırının asırlarca sürecek çerçevesini kurdu."
   },
   {
    "kimlik": "m-010641",
@@ -1325,8 +1325,8 @@
     "yer"
    ],
    "gun": "10 Kasım 1467'den sonra (yerlerin günü bilinmiyor)",
-   "d": "Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasının ardından Van ve çevresi (Erciş, Kotur) Karakoyunlu'dan Akkoyunlu idaresine geçti; Uzun Hasan aynı yıl Erzurum'u da aldı ve yakınındaki Aşkale de onunla el değiştirdi. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı bir nesil sonra Osmanlı ile karşı karşıya getirecek yola soktu. Şehirlerin alındığı günler bilinmiyor.",
-   "yer": "Van, Erciş, Kotur, Erzurum, Aşkale"
+   "d": "Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasının ardından Van ve çevresi (Erciş, Kotur, Bargiri, Hoşap) ile yerel beylerin yönettiği Çölemerik (Hakkâri) Karakoyunlu'dan Akkoyunlu idaresine geçti; Uzun Hasan aynı yıl Erzurum'u da aldı ve Pasinler onunla el değiştirdi. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı bir nesil sonra Osmanlı ile karşı karşıya getirecek yola soktu. Hakkâri'deki 1472 tarihli Meydan Medresesi Akkoyunlu döneminden kalmadır. Şehirlerin alındığı günler bilinmiyor.",
+   "yer": "Van, Erciş, Kotur, Bargiri (Muradiye), Hoşap, Çölemerik (Hakkâri), Erzurum, Pasinler"
   },
   {
    "kimlik": "m-013794",
@@ -1624,7 +1624,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Padişah fermanı valiliği hanedan içinde babadan oğula geçecek şekilde tanıdı; buna karşılık ordu mevcudu on sekiz bine indirildi, vergi İstanbul'a bağlandı, para basma ve antlaşma yapma yetkisi kaldırıldı. Mısır bir vilayet olarak kaldı ama artık ayrı bir hanedanın ülkesiydi. Hicaz ve Haremeyn idaresi Bâbıâli'ye geri döndü. Aynı tarihte tâbi katmandan doğrudan katmana dönen diğer yerleşimler: Cidde, Yenbu. Mekke ve Medine ise Mekke Şerifliği'nin idaresine döndü."
+   "d": "Padişah fermanı valiliği hanedan içinde babadan oğula geçecek şekilde tanıdı; buna karşılık ordu mevcudu on sekiz bine indirildi, vergi İstanbul'a bağlandı, para basma ve antlaşma yapma yetkisi kaldırıldı. Mısır bir vilayet olarak kaldı ama artık ayrı bir hanedanın ülkesiydi. Hicaz ve Haremeyn idaresi Bâbıâli'ye geri döndü. Aynı tarihte tâbi katmandan doğrudan katmana dönen diğer yerleşimler: Cidde, Yenbu. Mekke ve Medine de Mısır idaresinden çıktı; Mekke yeniden düzenlenen Hicaz eyaletine bağlandı, Mekke emîrleri görevde kaldı."
   },
   {
    "kimlik": "m-008782",
@@ -1930,7 +1930,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "II. Süleyman'ın ölümü üzerine kırk sekiz yaşındaki kardeşi II. Ahmed Edirne'de tahta çıktı. Saltanatı, Kutsal İttifak savaşlarının en ağır yıllarına denk geldi; cülûsundan iki ay sonra Salankamen'de Sadrazam Fâzıl Mustafa Paşa şehid düştü. Buna karşılık döneminde uygulamaya konan mâlikâne sistemi, Osmanlı maliyesinin uzun vadeli yapısını değiştiren en önemli düzenlemelerden biri oldu."
+   "d": "II. Süleyman'ın ölümü üzerine kardeşi II. Ahmed Edirne'de tahta çıktı. Saltanatı, Kutsal İttifak savaşlarının en ağır yıllarına denk geldi; cülûsundan iki ay sonra Salankamen'de Sadrazam Fâzıl Mustafa Paşa şehid düştü. Buna karşılık döneminde uygulamaya konan mâlikâne sistemi, Osmanlı maliyesinin uzun vadeli yapısını değiştiren en önemli düzenlemelerden biri oldu."
   },
   {
    "kimlik": "m-013192",
@@ -2002,7 +2002,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Yirmi dört yıllık saltanatında Belgrad Antlaşması'yla, kaybedilen toprakları geri alan ve Humbaracı Ocağı ıslahatını destekleyen I. Mahmud, cuma selâmlığından dönerken vefat etti. Yerine, elli beş yaşına kadar kafes hayatı yaşamış olan kardeşi III. Osman geçti. Kısa ve tedirgin bir saltanat başladı; üç yıl içinde altı sadrazam değiştiren III. Osman döneminde devlet işlerinde belirgin bir durgunluk hâkim oldu."
+   "d": "Yirmi dört yıllık saltanatında Belgrad Antlaşması'yla, kaybedilen toprakları geri alan ve Humbaracı Ocağı ıslahatını destekleyen I. Mahmud, cuma selâmlığından dönerken vefat etti. Yerine, uzun yıllar kafes hayatı yaşamış olan kardeşi III. Osman geçti. Kısa ve tedirgin bir saltanat başladı; üç yıl içinde altı sadrazam değiştiren III. Osman döneminde devlet işlerinde belirgin bir durgunluk hâkim oldu."
   },
   {
    "kimlik": "m-013908",
@@ -2576,7 +2576,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "III. Selim'in öldürülmesinin ardından tahttan indirilen IV. Mustafa dışında hanedanın tek erkek üyesi olan Mahmud, Alemdar Mustafa Paşa'nın desteğiyle tahta çıktı. TDV İslâm Ansiklopedisi'ndeki Mahmud II maddesine göre yeni padişah saltanatının ilk aylarını, kendisini tahta çıkaran Alemdar'ın vesayeti altında ve âyanlarla merkez arasındaki dengeyi yeniden kurma çabasıyla geçirdi. Bu dönem, sonraki yirmi yıllık köklü ıslahat sürecinin başlangıcı oldu."
+   "d": "III. Selim'in öldürülmesinin ardından Mahmud, tahttan indirilen IV. Mustafa'nın yerine Alemdar Mustafa Paşa'nın desteğiyle tahta çıktı. TDV İslâm Ansiklopedisi'ndeki Mahmud II maddesine göre yeni padişah saltanatının ilk aylarını, kendisini tahta çıkaran Alemdar'ın vesayeti altında ve âyanlarla merkez arasındaki dengeyi yeniden kurma çabasıyla geçirdi. Bu dönem, sonraki yirmi yıllık köklü ıslahat sürecinin başlangıcı oldu."
   },
   {
    "kimlik": "m-017544",
@@ -4049,7 +4049,7 @@
     "d",
     "yer"
    ],
-   "d": "26 Ocak 1699 Karlofça Antlaşması'nın gereği olarak Podolya'nın tahliyesi eylülde tamamlandı; Kamaniçe'nin anahtarları 22 Eylül 1699'da Leh komisyonuna teslim edildi. Sancağın Lehistan'a geçişi bu günle tamamlandı; bağlı kalelerden Yazlofça 1684'te alınmış, Meciboj ise 1686'da boşaltılmıştı.",
+   "d": "26 Ocak 1699 Karlofça Antlaşması'nın gereği olarak Podolya'nın tahliyesi eylülde tamamlandı; Kamaniçe'nin anahtarları 22 Eylül 1699'da Leh komisyonuna teslim edildi. Sancağın Lehistan'a geçişi bu günle tamamlandı; bağlı kalelerden Yazlofça 1684'te Lehlerin eline geçmiş, Meciboj ise 1686'da boşaltılmıştı.",
    "yer": "Kamaniçe, Bar (Podolya)"
   },
   {
