@@ -298,14 +298,14 @@ window.KRONOLOJI_COK_TUNUS = [
   d:"Oğlu Hammûde için 1781'de İstanbul'dan beylerbeyilik fermanı almış olan Ali Paşa öldü ve yönetim tamamen yirmi üç yaşındaki Hammûde'ye kaldı. Otuz iki yıl süren Hammûde Paşa dönemi, ziraat ve ticaretin geliştiği, Tunus'un en parlak devri olarak anılır.",
   kaynak:"TDV `huseyniler`: \"Ali Paşa 26 Mayıs 1782’de ölünceye kadar yeğenlerini korudu\"",
   ic_not_ham_gun:"26 Mayıs 1782 (TDV `hammude-pasa` 31 Mayıs der)", gun:"26 Mayıs 1782",
-  celiski:"TDV `huseyniler`: \"Ali Paşa 26 Mayıs 1782’de ölünceye kadar yeğenlerini korudu\" ↔ TDV `hammude-pasa`: \"Babası Ali Bey de kendi rızasıyla yönetimden çekildi ve 31 Mayıs 1782’de öldü.\"" },
+  celiski:"TDV `huseyniler`: \"Ali Paşa 26 Mayıs 1782’de ölünceye kadar yeğenlerini korudu\" ↔ TDV `hammude-pasa`: \"Babası Ali Bey de kendi rızasıyla yönetimden çekildi ve 31 Mayıs 1782’de öldü.\"", ic_not_ikiz:"LAB2-3112 birleştirme: tunus-ocagi künyesindeki 1782-05-31 «Babası Ali Bey'in ölümüyle Hammûde Paşa beyliğin yönetimini tamamen ele alır.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın günü 1782-05-31 idi. Ölüm günü: TDV «Hüseynîler» 26 Mayıs 1782, TDV «Hammûde Paşa» 31 Mayıs 1782; ilki kaldı. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, HAMMÛDE PAŞA https://islamansiklopedisi.org.tr/hammude-pasa. ic_not_b: #580: b'den tasinan kaynak/calisma notu: (kaynaklar 26 Mayıs da verir)" },
 
 { kimlik:"m-014422","toprak":false,  t:"1802-03-04", b:"Tunus, Mısır seferi sonrası Fransa ile yeniden barış yaptı", tur:"antlasma", onem:2, dunya:2, kapsam:"dis",
   etiket:["antlasma","konu-diplomasi"], yer_id:"Tunus", taraflar:["tunus-ocagi"],
-  d:"Fransızların Mısır'ı işgali üzerine Osmanlı'nın çağrısıyla öteki Garp ocakları gibi Fransa'ya savaş ilân eden Tunus, Fransa Mısır'dan çekilince barışı yeniledi. Hammûde Paşa döneminde Tunus Fransa, ABD, Napoli ve İspanya ile ayrı ayrı antlaşmalar yapan bir Akdeniz gücüydü.",
-  kaynak:"TDV `hammude-pasa`: \"Fransa Mısır’dan çıkınca onunla 4 Mart 1802’de yeniden barış yaptı.\"",
+  d:"Fransızların Mısır'ı işgali üzerine Osmanlı'nın çağrısıyla öteki Garp ocakları gibi 1798'de Fransa'ya savaş ilân eden Tunus, Fransa Mısır'dan çekilince barışı yeniledi. Hammûde Paşa döneminde Tunus Fransa, ABD, Napoli ve İspanya ile ayrı ayrı antlaşmalar yapan bir Akdeniz gücüydü.",
+  kaynak:"TDV «Hammûde Paşa»: \"Fransa Mısır’dan çıkınca onunla 4 Mart 1802’de yeniden barış yaptı.\" · TDV İslâm Ansiklopedisi, HAMMÛDE PAŞA https://islamansiklopedisi.org.tr/hammude-pasa",
   gun:"4 Mart 1802",
-  ic_not_d:"Savaş ilânının tarihi belirsiz: `huseyniler` '1798’de Fransa’nın Mısır’ı istilâsı üzerine ... Fransa’ya savaş ilân etti' der; `hammude-pasa` ise savaş ilânıyla 'daha önce 25 Aralık 1798’de yaptığı barışı bozdu' der (yani ilân 1798 sonu/1799). Ayrı madde yazılmadı." },
+  ic_not_d:"Savaş ilânının tarihi belirsiz: `huseyniler` '1798’de Fransa’nın Mısır’ı istilâsı üzerine ... Fransa’ya savaş ilân etti' der; `hammude-pasa` ise savaş ilânıyla 'daha önce 25 Aralık 1798’de yaptığı barışı bozdu' der (yani ilân 1798 sonu/1799). Ayrı madde yazılmadı.", ic_not_ikiz:"LAB2-3112 birleştirme: tunus-ocagi künyesindeki 1802-03-04 «Hammûde Paşa, Mısır seferi yüzünden 1798'de başlayan savaş durumuna son vererek Fransa ile yeniden barış yapar.» kaydı aynı olaydı, buraya alındı.", ic_not_kaynak:"LAB2-3112 (denetim): önceki kaynak alanı: TDV `hammude-pasa`: \"Fransa Mısır’dan çıkınca onunla 4 Mart 1802’de yeniden barış yaptı.\" · TDV İslâm Ansiklopedisi, HAMMÛDE PAŞA https://islamansiklopedisi.org.tr/hammude-pasa" },
 
 { kimlik:"m-014651","toprak":false,  t:"1811-09-30", b:"Tunus yeniçerileri Hüseynîlere karşı ayaklandı", tur:"isyan", onem:3, dunya:1, kapsam:"ic",
   etiket:["isyan","konu-askeri"], yer_id:"Tunus", taraflar:["tunus-ocagi"],
@@ -397,9 +397,9 @@ window.KRONOLOJI_COK_TUNUS = [
 
 { kimlik:"m-015725","toprak":false,  t:"1861-01-29", b:"İlk Tunus anayasası Kānûnü'd-devle ilân edildi, Meclis-i Ekber açıldı", tur:"anayasa", onem:5, dunya:2, kapsam:"ic",
   etiket:["anayasa","konu-siyasi","konu-idari"], yer_id:"Tunus", taraflar:["tunus-ocagi"],
-  d:"Mehmed Sâdık Paşa, III. Napolyon'la Cezayir'de görüştükten sonra ilk Tunus anayasasını ilân etti. Yürütme beye, yasama beyin seçtiği nâzırlarla altmış üyeli Meclis-i Ekber'e verildi, yargı bağımsız sayıldı; TDV'ye göre anayasa Tunus'un Osmanlı'ya bağlılığını azaltıp Avrupa etkisini artıran bir dönemi başlattı.",
-  kaynak:"TDV `huseyniler`: \"29 Ocak 1861’de ilk Tunus anayasası “Kānûnü’d-devle” adıyla ilân edildi ve Meclis-i Ekber açıldı.\"",
-  gun:"29 Ocak 1861" },
+  d:"Mehmed Sâdık Paşa, III. Napolyon'la Cezayir'de görüştükten sonra ilk Tunus anayasasını ilân etti. Yürütme beye, yasama beyin seçtiği nâzırlarla altmış üyeli Meclis-i Ekber'e verildi, yargı bağımsız sayıldı; anayasa Tunus'un Osmanlı'ya bağlılığını azaltıp Avrupa etkisini artıran bir dönemi başlattı.",
+  kaynak:"TDV «huseyniler»: \"29 Ocak 1861’de ilk Tunus anayasası “Kānûnü’d-devle” adıyla ilân edildi ve Meclis-i Ekber açıldı.\"",
+  gun:"29 Ocak 1861", ic_not_d:"LAB2-3112 d’den taşındı: TDV'ye göre", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV `huseyniler`: \"29 Ocak 1861’de ilk Tunus anayasası “Kānûnü’d-devle” adıyla ilân edildi ve Meclis-i Ekber açıldı.\"" },
 
 { kimlik:"m-015776","toprak":false,  t:"1863-01-01", b:"Tunus Paris'teki Erlanger bankasından ilk dış borcu aldı", tur:"ekonomi", onem:3, dunya:2, kapsam:"dis",
   etiket:["ekonomi","konu-ekonomi"], yer_id:"Tunus", taraflar:["tunus-ocagi"],

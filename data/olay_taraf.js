@@ -2032,7 +2032,7 @@ window.OLAY_TARAF = {
  "1505-01-01|Santa Cruz do Cabo de Gué'nin kuruluşu — Agadir'de Portekiz kalesi": ["portekiz"],
  "1506-11-11|Papa II. Julius Bologna'ya girdi: Bentivoglio senyörlüğü kalktı, Papalık doğrudan yönetime başladı": ["papalik","bologna-komunu"],
  "1507-01-01|Şah İsmail'in Diyarbekir seferi: Akkoyunlu'nun son merkezleri düştü": ["safevi","akkoyunlu"],
- "1507-05-24|Şeybânî Han'ın Herat'ı ve Horasan'ı Timurlulardan alışı": ["buhara","timurlu"],
+ "1507-05-20|Şeybânî Han'ın Herat'ı ve Horasan'ı Timurlulardan alışı": ["buhara","timurlu"],
  "1508-01-01|Bağdat'ın Safevî'ye geçişi — Irâk-ı Arab el değiştirdi": ["safevi","akkoyunlu"],
  "1508-05-02|Şah İsmâil Havîza'yı bağladı — Müşa'şa'îler Safevî'ye tâbi valiler oldu": ["musasa","safevi"],
  "1509-01-01|Şah İsmâil'in Derbend'i alışı — Safevî hâkimiyeti Kafkas kapısına ulaştı": ["safevi","sirvansah"],

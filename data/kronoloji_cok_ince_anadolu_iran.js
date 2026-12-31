@@ -55,12 +55,12 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
   kaynak:"TDV: karesiogullari ('Andronikos'un 1328'de Biga'ya gelerek Demirhan Bey'le bir saldırmazlık anlaşması yapması, Demirhan Bey'in müstakil bir bey gibi hareket ettiğini ve böylece Karesioğulları'nın biri Balıkesir, diğeri Bergama olmak üzere iki merkezden yönetilen geniş topraklara sahip bir beylik haline geldiğini göstermektedir')",
   taraflar:["karesi","bizans"], etiket:["antlasma","diplomasi","konu-diplomasi"] },
 
-{ kimlik:"m-008226","toprak":false,  t:"1334-01-01", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-008226","toprak":false,  t:"1334-09-01", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   b:"Edremit deniz savaşı — Haçlı donanması Yahşi Bey'in Karesi donanmasını yendi",
-  gun:"735 Muharremi (Eylül 1334) — TDV karesiogullari; gün yok",
+  gun:"Eylül 1334",
   yer_id:"Edremit", d:"Yahşi Bey kumandasındaki Karesi donanması Edremit sularında Haçlı donanmasıyla karşılaştı ve ağır bir yenilgiye uğradı. Ege'de akınlarıyla Latin devletlerini tedirgin eden Türk beyliklerine karşı kurulan ilk Haçlı deniz birliğinin bu zaferi, Karesi'nin deniz gücünü geçici olarak kırdı.",
   kaynak:"TDV: karesiogullari ('735 Muharreminde (Eylül 1334) Edremit sularında Yahşi Bey'in kumandasındaki Türk donanmasıyla Haçlılar arasında meydana gelen şiddetli savaşta Haçlı donanması Türkler'i ağır bir yenilgiye uğrattı')",
-  taraflar:["karesi"], etiket:["savas","askeri","konu-askeri"] },
+  taraflar:["karesi"], etiket:["savas","askeri","konu-askeri"], ic_not_t:"LAB2-3112: t 1334-01-01 → 1334-09-01; dayanak: [yalnız ay teyitli; gün teyitsiz] Hicrî Muharrem 735 = 1334-09-01/1334-09-30 (Jülyen, tablo hesabı) ∩ kaynağın mîlâdî ayı Eylül 1334 → kesişimin ilk günü 1334-09-01 (CLAUDE.md hicrî kuralı). Tek kaynak: TDV Karesioğulları.", kesinlik:"ay", ic_not_gun:"LAB2-3112: önceki gün etiketi «735 Muharremi (Eylül 1334) — TDV karesiogullari; gün yok»" },
 
 // === TÂCEDDİNOĞULLARI (taceddin) ===========================================
 { kimlik:"m-008746","toprak":true,  t:"1379-01-01", k:"siyaset", tur:"siyaset", onem:4, dunya:1, kapsam:"dis",
@@ -124,20 +124,20 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
   kaynak:"TDV: marasiler ('Doğuda Horasan'ın bir kısmında hüküm süren Emîr Velî ile yaptıkları savaşı kazanan Mar'aşîler Esterâbâd'ı aldılar (781/1379)')",
   taraflar:["mazenderan-marasi"], etiket:["askeri","toprak-kazanc","konu-askeri"] },
 
-{ kimlik:"m-008763","toprak":false,  t:"1380-01-01", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-008763","toprak":false,  t:"1380-04-07", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   b:"Mar'aşîler Mîrândeşt'te Rüstemdâr Meliki Kubâd'ı yendi",
-  gun:"782 (1380) — TDV marasiler; gün yok",
+  gun:"1380",
   yer_id:"", odak_yer:"Âmül", ic_not_odak:"Mîrândeşt'in atlas noktası yok; beyliğin merkezi Âmül", d:"Batıya, Rüstemdârların bölgesine yönelen Mar'aşîler Mîrândeşt'te Melik Kubâd'ı bozguna uğratıp Küçûr'a kadar olan kesimi aldı; ertesi yıl Lekter'deki ikinci savaşta Melik Kubâd öldürüldü ve Rüstemdâr ordusu dağıtıldı.",
   kaynak:"TDV: marasiler ('Mîrândeşt'te Melik Kubâd'ı hezimete uğratıp (782/1380) Küçûr'a kadar olan kesimi zaptettiler; ertesi yıl Lekter'de yapılan, Melik Kubâd'ın öldürüldüğü ikinci savaşta Rüstemdâr ordusunu tamamen dağıttılar')",
-  taraflar:["mazenderan-marasi"], etiket:["savas","konu-askeri"] },
+  taraflar:["mazenderan-marasi"], etiket:["savas","konu-askeri"], ic_not_t:"LAB2-3112: t 1380-01-01 → 1380-04-07; dayanak: TDV «Mar'aşîler» 782/1380; hicrî 782 (7 Nisan 1380-27 Mart 1381) ile 1380'in kesişiminin ilk günü", kesinlik:"yil", ic_not_gun:"LAB2-3112: önceki gün etiketi «782 (1380) — TDV marasiler; gün yok»", ic_not_ikiz:"LAB2-3112 birleştirme: mazenderan-marasi künyesindeki 1380-04-07 «Mîrândeşt'te Melik Kubâd yenildi; Mar'aşîler Küçûr'a kadar olan bölgeyi ele geçirdi (782 h./1380; hicrî yılın ilk günü alındı).» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: https://islamansiklopedisi.org.tr/marasiler (TDV, Mar'aşîler) · https://kureansiklopedi.com/tr/detay/marasiler." },
 
-{ kimlik:"m-008832","toprak":true,  t:"1385-01-01", k:"siyaset", tur:"siyaset", onem:4, dunya:1, kapsam:"dis",
+{ kimlik:"m-008832","toprak":true,  t:"1385-02-12", k:"siyaset", tur:"siyaset", onem:4, dunya:1, kapsam:"dis",
   b:"Seyyid Kemâleddin Esterâbâd'da Timur'a itaat etti",
-  gun:"787 (1385) — TDV marasiler; gün yok",
+  gun:"1385",
   yer_id:"Esterâbâd (Gürgân)", d:"Esterâbâd'a yürüyen Timur'un şehri kolayca ele geçirmesinden etkilenen Seyyid Kemâleddin, oğlu Gıyâseddin ile birlikte değerli hediyelerle huzura çıkıp itaatini arz etti ve Timur adına sikke bastırdı. Bu bağlılık uzun sürmeyecek, 1392'de Timur'un Mâzenderan seferi Mar'aşîlerin Mâhâneser Kalesi'nde teslimiyle bitecekti.",
   ic_not_d:"1392 teslimi künyenin kendi kronolojisinde (1392-10-26) — tekrar edilmedi.",
   kaynak:"TDV: marasiler ('Seyyid Kemâleddin, oğlu Gıyâseddin'i de yanına alarak değerli hediyelerle birlikte huzura çıktı ve itaatini arzetti (787/1385); arkasından da onun adına sikke bastırdı (Hâfız-ı Ebrû, II, 628)')",
-  taraflar:["mazenderan-marasi","timurlu"], etiket:["siyaset","konu-siyasi"] },
+  taraflar:["mazenderan-marasi","timurlu"], etiket:["siyaset","konu-siyasi"], ic_not_t:"LAB2-3112: t 1385-01-01 → 1385-02-12; dayanak: TDV «Mar'aşîler» 787/1385; hicrî 787 (12 Şubat 1385-1 Şubat 1386) ile 1385'in kesişiminin ilk günü", kesinlik:"yil", ic_not_gun:"LAB2-3112: önceki gün etiketi «787 (1385) — TDV marasiler; gün yok»", ic_not_ikiz:"LAB2-3112 birleştirme: mazenderan-marasi künyesindeki 1385-02-12 «Seyyid Kemâleddin oğlu Gıyâseddin ile Timur'a gidip itaatini bildirdi ve onun adına sikke bastırdı (787 h./1385; hicrî yılın ilk günü alındı).» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: https://islamansiklopedisi.org.tr/marasiler (TDV, Mar'aşîler) · https://kureansiklopedi.com/tr/detay/marasiler." },
 
 // === HÜRMÜZ SULTANLIĞI (hurmuz-sultanligi) =================================
 { kimlik:"m-007875", t:"1300-01-01", k:"idari", tur:"idari", onem:5, dunya:2, kapsam:"ic",
@@ -146,7 +146,7 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
   yer_id:"Hürmüz Adası", d:"Kirman, Sîstan ve Horasan'ın denize açılan kapısı olan Hürmüz'ün ahalisi, Moğol akınları sırasında hükümdar Kutbüddin Tehemten tarafından boğazın kuzeyindeki Cerûn adasına nakledildi ve orada kurulan liman şehrine Yeni Hürmüz adı verildi. Adaya taşınan sultanlık, iki yüzyıl boyunca Hint Okyanusu ticaretinin en işlek limanlarından birini yönetti.",
   ic_not_d:"TDV 'yeni' sıfatının kaynaklarda pek kullanılmadığını da not eder.",
   kaynak:"TDV: hurmuz--iran ('ahalisi Moğol akınları sırasında hükümdarları Kutbüddin Tehemten tarafından boğazın kuzeyinde yer alan Cerûn adasına nakledilmiş (1300) ve burada kurulan liman şehrine Yeni Hürmüz adı verilmiştir')",
-  taraflar:["hurmuz-sultanligi"], etiket:["idari","konu-idari","konu-ekonomi"] },
+  taraflar:["hurmuz-sultanligi"], etiket:["idari","konu-idari","konu-ekonomi"], ic_not_ikiz:"LAB2-3112 birleştirme: hurmuz-sultanligi künyesindeki 1300-01-01 «Hükümdar Kutbüddin Tehemten, Moğol akınları sırasında halkı Cerûn adasına nakletti ve Yeni Hürmüz kuruldu.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: https://islamansiklopedisi.org.tr/hurmuz--iran (TDV, Hürmüz-İran). ic_not_b: #580: b'den tasinan kaynak/calisma notu: (Iranica göçü Çağatay akınlarına bağlar ve 1296'dan sonrasına koyar) | TDV'ye göre" },
 
 // === PERVÂNEOĞULLARI (pervane) =============================================
 { kimlik:"m-007833","toprak":false,  t:"1297-01-01", k:"hukumdar", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",

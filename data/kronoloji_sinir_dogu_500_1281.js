@@ -10394,7 +10394,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "tunus-ocagi",
    "hafsi"
   ],
-  "b": "Koca Sinan Paşa Tunus’u geri aldı; Hafsîler sona erdi; Osmanlı eyaleti — Kartaca",
+  "b": "Koca Sinan Paşa Tunus’u geri aldı; Hafsîler sona erdi; Osmanlı eyaleti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10406,11 +10406,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Hafsîler (Tunus) iken Tunus Ocağı (Hüseynî Hanedanı) oldu.",
-  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «Koca Sinan Paşa ve Kaptanıderyâ Kılıç Ali Paşa kumandasındaki donanma altı günlük bir muhasaranın ardından 12 Eylül 1574’te Tunus’u geri aldı»; TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler: «Hafsîler’in son temsilcisi Mevlây Muhammed İstanbul’a götürüldü ve Tunus’a Osmanlı Devleti’ne bağlı bir eyalet statüsü verildi (1574)» | ABİ MERKEZ: Tunus",
+  "d": "Kartaca, Hafsîler'in elinden çıkıp Tunus Ocağı'na geçti.",
+  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus : «Koca Sinan Paşa ve Kaptanıderyâ Kılıç Ali Paşa kumandasındaki donanma altı günlük bir muhasaranın ardından 12 Eylül 1574’te Tunus’u geri aldı»; TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler: «Hafsîler’in son temsilcisi Mevlây Muhammed İstanbul’a götürüldü ve Tunus’a Osmanlı Devleti’ne bağlı bir eyalet statüsü verildi (1574)» | ABİ MERKEZ: Tunus",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "ÇELİŞKİ: atlas künyesi tunus-ocagi f=1574-09-13 ↔ TDV «Tunus» 12 Eylül 1574 (1 gün); TDV esas. TDV aynı maddede Halkulvâdî’nin alınışını 6 Cemâziyelevvel 982 (24 Ağustos 1574) verir."
+  "ic_not": "ÇELİŞKİ: atlas künyesi tunus-ocagi f=1574-09-13 ↔ TDV «Tunus» 12 Eylül 1574 (1 gün); TDV esas. TDV aynı maddede Halkulvâdî’nin alınışını 6 Cemâziyelevvel 982 (24 Ağustos 1574) verir.", "ic_not_b":"LAB2-3112 b’den taşındı: — Kartaca", "ic_not_d":"LAB2-3112 d’den taşındı: yerleşiminin sahibi Hafsîler (Tunus) iken Tunus Ocağı (Hüseynî Hanedanı) oldu", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «Koca Sinan Paşa ve Kaptanıderyâ Kılıç Ali Paşa kumandasındaki donanma altı günlük bir muhasaranın ardından 12 Eylül 1574’te Tunus’u geri aldı»; TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler: «Hafsîler’in son temsilcisi Mevlây Muhammed İstanbul’a götürüldü ve Tunus’a Osmanlı Devleti’ne bağlı bir eyalet statüsü verildi (1574)» | ABİ MERKEZ: Tunus"
  },
  { "kimlik":"m-016223","toprak":true, 
   "t": "1881-05-12",
@@ -10431,10 +10431,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Tunus Ocağı (Hüseynî Hanedanı) iken Tunus Beyliği (Fransız Himayesi Dönemi) oldu.",
-  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «12 Mayıs 1881’de Tunus beyi ile Bardo Antlaşması’nı imzalayarak bu eyaleti kendi himayelerine aldıklarını duyurdular»",
+  "d": "Tunus beyi 12 Mayıs 1881'de Fransa ile Bardo Antlaşması'nı imzaladı ve beylik Fransız himayesine girdi. Kartaca da beyliğin toprağıydı.",
+  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus : «12 Mayıs 1881’de Tunus beyi ile Bardo Antlaşması’nı imzalayarak bu eyaleti kendi himayelerine aldıklarını duyurdular» · TDV: tunus",
   "kesinlik": "gun",
-  "sinir_id": []
+  "sinir_id": [], "ic_not_ikiz":"LAB2-3112 birleştirme: tunus-beyligi-fransiz künyesindeki 1881-05-12 «Bardo Antlaşması ile Tunus Fransız himayesine girdi» kaydı aynı olaydı, buraya alındı.", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «12 Mayıs 1881’de Tunus beyi ile Bardo Antlaşması’nı imzalayarak bu eyaleti kendi himayelerine aldıklarını duyurdular» · TDV: tunus"
  },
  { "kimlik":"m-018623","toprak":true, 
   "t": "1956-03-20",
@@ -10455,10 +10455,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Tunus Beyliği (Fransız Himayesi Dönemi) iken Tunus Krallığı (Hüseynî) oldu.",
-  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «20 Mart 1956’da Tunus bağımsızlığına kavuşurken Hüseynî ailesinden Emîn Bey on dokuzuncu bey sıfatıyla … 27 Temmuz 1957 tarihine kadar Tunus kralı oldu»",
+  "d": "20 Mart 1956'da Tunus Fransız himayesinden çıkıp Hüseynî hânedanı yönetiminde bağımsız bir krallık oldu. Kartaca da bu krallığın toprağıydı.",
+  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus : «20 Mart 1956’da Tunus bağımsızlığına kavuşurken Hüseynî ailesinden Emîn Bey on dokuzuncu bey sıfatıyla … 27 Temmuz 1957 tarihine kadar Tunus kralı oldu» · University of Central Arkansas, DADM: Tunisia 1956-present",
   "kesinlik": "gun",
-  "sinir_id": []
+  "sinir_id": [], "ic_not_ikiz":"LAB2-3112 birleştirme: tunus-krallik künyesindeki 1956-03-20 «Fransa-Tunus protokolü: Bardo Antlaşması feshedildi, Tunus bağımsız krallık oldu.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: https://uca.edu/politicalscience/dadm-project/middle-eastnorth-africapersian-gulf-region/tunisia-1956-present.", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «20 Mart 1956’da Tunus bağımsızlığına kavuşurken Hüseynî ailesinden Emîn Bey on dokuzuncu bey sıfatıyla … 27 Temmuz 1957 tarihine kadar Tunus kralı oldu» · University of Central Arkansas, DADM: Tunisia 1956-present"
  },
  { "kimlik":"m-018630","toprak":true, 
   "t": "1957-07-27",

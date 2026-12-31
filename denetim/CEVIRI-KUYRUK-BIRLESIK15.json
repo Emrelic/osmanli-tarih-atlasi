@@ -1,9 +1,9 @@
 {
  "not": "birlesik15-3112 birleşik çeviri kuyruğu; çeviri yapılmadı. Metinler dal kuyruklarından değil birleşik veriden okundu. eski_t / eski_b varsa çeviri anahtarı eski gün ve başlıktan taşınır; silinenler listesinin çevirisi öksüzdür. BIRLESIK15-FARK: dal kuyruklarında olmayıp veri farkından (taban 3b285879a) bulunan kayıt.",
  "sayi": {
-  "madde": 2294,
-  "silinen": 677,
-  "kunye": 20,
+  "madde": 2538,
+  "silinen": 771,
+  "kunye": 23,
   "diger": 3
  },
  "maddeler": [
@@ -332,9 +332,10 @@
     "d"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Alâeddin, Deogir (Devagiri) seferinden döndükten sonra amcasını Kara sahilinde tuzakla öldürttü ve tahtı ele geçirdi; onun 1296-1316 saltanatı sultanlığı en geniş sınırlarına taşıyacaktı."
+   "d": "Alâeddin, Deogir (Devagiri) seferinden döndükten sonra amcasını Kara sahilinde tuzakla öldürttü ve tahtı ele geçirdi; onun 1296-1316 saltanatı sultanlığı Dekken'e kadar genişletecekti."
   },
   {
    "kimlik": "m-007832",
@@ -1080,9 +1081,10 @@
     "d"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Go-Daigo'nun saray soylularını kayıran reformlarına küsen Takauji, Minatogawa zaferinin ardından Kyoto'da rakip bir imparator tahta çıkarıp kendini şogun ilan etti; Go-Daigo güneydeki Yoşino'ya kaçarak kendi sarayını sürdürdü ve 56 yıl sürecek 'Kuzey ve Güney Saraylar' (Nanboku-chō) bölünmesi başladı."
+   "d": "Go-Daigo'nun saray soylularını kayıran reformlarına küsen Takauji, Minatogawa zaferinin ardından Kyoto'da rakip bir imparatoru (Kōmyō) tahta çıkarıp Kenmu Shikimoku ile yeni hükümetini ilan etti; şogun unvanını 1338'de aldı. Go-Daigo ise güneydeki Yoşino'ya kaçarak kendi sarayını sürdürdü ve 56 yıl sürecek 'Kuzey ve Güney Saraylar' (Nanboku-chō) bölünmesi başladı."
   },
   {
    "kimlik": "m-008256",
@@ -1105,9 +1107,10 @@
     "yer"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Sonargaon valisi Bahram Han'ın ölümünden sonra silahdarı Fahreddin Mübarek Şah 1338'de bağımsız sultan oldu; Lakhnauti (Gauda) ve Satgaon'da da Delhi'den kopuk sultanlar çıktı. Bengal'in bu ilk bağımsız sultanlığı Banglapedia'ya göre 1338'de başlar; Nadia/Paharpur'un hangi hanedanın elinde olduğu 1342 İlyas Şah birleşmesine kadar dağınık kalır.",
+   "d": "Sonargaon valisi Bahram Han'ın ölümünden sonra silahdarı Fahreddin Mübarek Şah 1338'de bağımsız sultan oldu; Lakhnauti (Gauda) ve Satgaon'da da Delhi'den kopuk sultanlar çıktı. Bengal'in bu ilk bağımsız sultanlığı Banglapedia'ya göre 1338'de başlar; Nadia/Paharpur'un hangi hanedanın elinde olduğu 1352 İlyas Şah birleşmesine kadar dağınık kalır.",
    "yer": "Sonargaon"
   },
   {
@@ -1621,14 +1624,16 @@
   {
    "kimlik": "m-008664",
    "dosya": "data/kronoloji_sinir_asya.js",
-   "t": "1370-01-01",
+   "t": "1370-07-26",
    "alanlar": [
     "d"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Handeş'i Tuğluklu Sultanı III. Fîrûz Şah adına yöneten Melik Raca (Melik Ahmed), merkezî idarenin zayıflamasından yararlanarak bağımsızlığını ilan etti. Kuruluşu 772/1370 olarak tarihlenir. Hânedan, Hz. Ömer el-Fârûk soyundan geldiği iddiasıyla Fârûkîler adını aldı ve 231 yıl hüküm sürdü."
+   "d": "Handeş'i Tuğluklu Sultanı III. Fîrûz Şah adına yöneten Melik Raca (Melik Ahmed), merkezî idarenin zayıflamasından yararlanarak bağımsızlığını ilan etti. Kuruluşu 772/1370 olarak tarihlenir. Hânedan, Hz. Ömer el-Fârûk soyundan geldiği iddiasıyla Fârûkîler adını aldı ve 231 yıl hüküm sürdü.",
+   "eski_t": "1370-01-01"
   },
   {
    "kimlik": "m-008689",
@@ -2885,9 +2890,10 @@
     "d"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Kazan kuvvetleri Suzdal yakınındaki meydan savaşında Moskova ordusunu yeniden yendi. Knez Vasili 200.000 ruble fidye ödemek ve Uluğ Muhammed'in oğlu Kāsım'a Oka üzerindeki Hankirman (Kasımov) merkezli Kāsım Hanlığı'nı kurma izni vermek zorunda kaldı. Hanlık 1445'ten itibaren bağımsız bir devlet statüsüne kavuştu."
+   "d": "Kazan kuvvetleri Suzdal yakınındaki meydan savaşında Moskova ordusunu yeniden yendi. Knez Vasili 200.000 ruble fidye ödemek ve Uluğ Muhammed'in oğlu Kāsım'a Oka üzerindeki Hankirman (Kasımov) merkezli Kāsım Hanlığı'nı kurma izni vermek zorunda kaldı. Kāsım Hanlığı'nın kuruluş yılını bazı kaynaklar 1445, bazıları 1452-1456 olarak verir."
   },
   {
    "kimlik": "m-009648",
@@ -3927,12 +3933,16 @@
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1504-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "b"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Yamuna kıyısında yeni bir başkent olarak kurulan Agra, kısa süre sonra Delhi'nin yerini aldı ve bir asır boyunca Bâbürlü sultanlarının da başkenti olacaktı — Tâc Mahal dahil Bâbürlü mimarisinin çoğu bu şehirde yükselecekti."
+   "d": "Yamuna kıyısındaki Agra o güne dek Bayana kalesine bağlı küçük bir yerdi; İskender Lûdî'nin başkenti buraya taşımasıyla Delhi'nin yerini aldı ve bir asır boyunca Bâbürlü sultanlarının da başkenti olacaktı — Tâc Mahal dahil Bâbürlü mimarisinin çoğu bu şehirde yükselecekti.",
+   "eski_b": "Sultan İskender Lûdî Agra şehrini kurdu",
+   "b": "Sultan İskender Lûdî başkenti Delhi'den Agra'ya taşıdı"
   },
   {
    "kimlik": "m-010453",
@@ -4138,18 +4148,22 @@
   {
    "kimlik": "m-010570",
    "dosya": "data/kronoloji_sinir_nokta2.js",
-   "t": "1515-01-01",
+   "t": "1515-05-19",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "gun"
    ],
    "dal": [
     "LAB",
-    "ORTAAVRUPA"
+    "ORTAAVRUPA",
+    "LAB2"
    ],
    "eski_b": "Saksonlu Georg Frizya haklarını Habsburg Burgundy'li Charles'a (V. Karl) sattı; Stavoren Habsburg Hollandası'na geçti",
-   "d": "Savaşın yükü altında elinde yalnız birkaç kent kalan Saksonya Dükü Georg, Frizya üzerindeki haklarını 1515'te Maximilian'ın torunu Charles'a yaklaşık 100.000 florine devretti.",
-   "b": "Saksonya Dükü Georg Frizya haklarını Burgonyalı Charles'a (V. Karl) sattı; Leeuwarden ve Stavoren Habsburg Hollandası'na geçti"
+   "d": "Savaşın yükü altında elinde yalnız birkaç kent kalan Saksonya Dükü Georg, Frizya üzerindeki haklarını İmparator Maximilian'ın torunu Charles'a 100.000 altın guldene devretti. Antlaşma 19 Mayıs 1515'te Middelburg'da imzalandı.",
+   "b": "Saksonya Dükü Georg Frizya haklarını Habsburglu Charles'a (V. Karl) sattı; Leeuwarden ve Stavoren Habsburg Hollandası'na geçti",
+   "eski_t": "1515-01-01",
+   "gun": "19 Mayıs 1515"
   },
   {
    "kimlik": "m-010573",
@@ -4262,14 +4276,16 @@
   {
    "kimlik": "m-010672",
    "dosya": "data/kronoloji_hindistan.js",
-   "t": "1518-01-01",
+   "t": "1512-01-01",
    "alanlar": [
     "d"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Behmenî'nin Telingana valisi Kulî Kutbülmülk bağımsızlığını ilan etti; sultanlık, dünyaca ünlü Golkonda elmas madenleri (Koh-i Nûr'un kaynağı) sayesinde büyük bir servete kavuşacaktı."
+   "d": "Behmenî'nin Telingana valisi Kulî Kutbülmülk bağımsızlığını ilan etti; sultanlık, dünyaca ünlü Golkonda elmas madenleri (Koh-i Nûr'un kaynağı) sayesinde büyük bir servete kavuşacaktı.",
+   "eski_t": "1518-01-01"
   },
   {
    "kimlik": "m-010673",
@@ -5112,14 +5128,16 @@
   {
    "kimlik": "m-011120",
    "dosya": "data/kronoloji_hindistan.js",
-   "t": "1545-05-22",
+   "t": "1545-01-01",
    "alanlar": [
     "d"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Ölümünden kısa süre önce inşasına başlanan anıtsal türbe, bir suni gölün ortasındaki adada yükselen, Afgan-Hint mimari geleneğini birleştiren simetrik bir yapıdır ve Bâbürlü öncesi Hint-İslâm mimarisinin en büyük eserlerinden sayılır."
+   "d": "Ölümünden kısa süre önce inşasına başlanan anıtsal türbe, bir suni gölün ortasındaki adada yükselen, Afgan-Hint mimari geleneğini birleştiren simetrik bir yapıdır ve Bâbürlü öncesi Hint-İslâm mimarisinin en büyük eserlerinden sayılır.",
+   "eski_t": "1545-05-22"
   },
   {
    "kimlik": "m-011122",
@@ -5861,26 +5879,16 @@
   {
    "kimlik": "m-011575",
    "dosya": "data/kronoloji_hindistan.js",
-   "t": "1573-08-20",
+   "t": "1572-11-20",
    "alanlar": [
     "d"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Ahmedâbâd'ı alan Ekber, bağımsız Gucerât Sultanlığı'na son verip Hint Okyanusu'na açılan zengin liman şehirlerini (Sûrat, Kanbâyet) imparatorluğa kattı; Sûrat kısa sürede Bâbürlü'nün en önemli deniz ticareti ve hac limanı olacaktı."
-  },
-  {
-   "kimlik": "m-011576",
-   "dosya": "data/kronoloji_hindistan.js",
-   "t": "1573-08-20",
-   "alanlar": [
-    "d"
-   ],
-   "dal": [
-    "LAB"
-   ],
-   "d": "Bir buçuk asırlık bağımsızlığın ardından sultanlık Bâbürlü topraklarına katıldı; Sûrat limanı bu tarihten sonra Bâbürlü İmparatorluğu'nun en önemli deniz ticareti ve hac kapısı olarak öne çıktı."
+   "d": "Ahmedâbâd'ı alan Ekber, bağımsız Gucerât Sultanlığı'na son verip Hint Okyanusu'na açılan zengin liman şehirlerini (Sûrat, Kanbâyet) imparatorluğa kattı; Sûrat kısa sürede Bâbürlü'nün en önemli deniz ticareti ve hac limanı olacaktı.",
+   "eski_t": "1573-08-20"
   },
   {
    "kimlik": "m-011579",
@@ -6001,30 +6009,22 @@
    "d": "Ekber'in Racput kumandanı Man Singh'in yönettiği ordu ile Mahârânâ Pratap'ın kuvvetleri dar bir dağ geçidinde karşılaştı. Muharebe Bâbürlü lehine bitse de Pratap ele geçirilemedi ve dağlarda yirmi yıl süren bir gerilla direnişi başlattı — Racputların Racputlarla savaştığı bu meydan, imparatorluğun hem gücünün hem çelişkisinin resmidir. (Haldigâtî geçidi Udeypûr'un kuzeyindedir.)"
   },
   {
-   "kimlik": "m-011608",
-   "dosya": "data/kronoloji_hindistan.js",
-   "t": "1576-04-03",
-   "alanlar": [
-    "d"
-   ],
-   "dal": [
-    "LAB"
-   ],
-   "d": "Râcmahal'de kazanılan zaferin ardından Bengal Sultanlığı'nın bağımsızlığı sona erdi ve zengin pirinç/ipek/muslin üreten bölge Bâbürlü vergi sistemine bağlandı; Bengal sultanlarının başkenti Gaur giderek terk edildi."
-  },
-  {
    "kimlik": "m-011612",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1576-07-12",
    "alanlar": [
     "d",
-    "yer"
+    "yer",
+    "b"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Han Cihan (Husain Quli Beg) komutasindaki Mugal ordusu Rajmahal'da Davud Han Karrani'yi yendi; Davud yakalanip idam edildi ve Bengal'deki bagimsiz Muslüman saltanat sona erdi. Eyaletin Mugal imparatorluguna tam katilimi sonraki yillarda tamamlandi.",
-   "yer": "Nadia (Navadvipa/Nabadwip), Somapura Mahavihara (Paharpur)"
+   "d": "Han Cihan (Hüseyin Kulı Bey) komutasındaki Bâbürlü ordusu 12 Temmuz 1576'da Racmahal'de Dâvûd Han Karrânî'yi yendi. Dâvûd yakalanıp idam edildi ve Bengal'deki bağımsız sultanlık sona erdi; eyaletin Ekber Şah'ın imparatorluğuna tam katılımı sonraki yıllarda tamamlandı.",
+   "yer": "Nadia (Navadvipa/Nabadwip), Somapura Mahavihara (Paharpur)",
+   "eski_b": "Rajmahal Savasi: Babur Imparatorlugu (Akbar) Karrani Bengal Sultanligi'ni yendi; Nadia ve Paharpur bolgesi Mugal yonetimine gecti",
+   "b": "Racmahal Savaşı: Bâbürlüler Karrânî Bengal Sultanlığı'nı yendi; Nadia ve Paharpur yöresi Bâbürlü yönetimine geçti"
   },
   {
    "kimlik": "m-011619",
@@ -6310,14 +6310,16 @@
   {
    "kimlik": "m-011795",
    "dosya": "data/kronoloji_hindistan.js",
-   "t": "1590-01-01",
+   "t": "1597-01-01",
    "alanlar": [
     "d"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Ekber'in başvezirlerinden Ebü'l-Fazl'ın Ekbernâme'nin son cildi olan Âîn-i Ekberî'si, imparatorluğun idari teşkilatını, vergi sistemini, eyaletlerini ve saray törelerini ayrıntılı istatistiklerle kaydeden başyapıt niteliğinde bir devlet almanağıdır; Bâbürlü tarihinin en zengin birincil kaynağı sayılır."
+   "d": "Ekber'in başvezirlerinden Ebü'l-Fazl'ın Ekbernâme'nin son cildi olan Âîn-i Ekberî'si, imparatorluğun idari teşkilatını, vergi sistemini, eyaletlerini ve saray törelerini ayrıntılı istatistiklerle kaydeden başyapıt niteliğinde bir devlet almanağıdır; Bâbürlü tarihinin en zengin birincil kaynağı sayılır.",
+   "eski_t": "1590-01-01"
   },
   {
    "kimlik": "m-011796",
@@ -6418,14 +6420,19 @@
   {
    "kimlik": "m-011857",
    "dosya": "data/kronoloji_orta_asya.js",
-   "t": "1594-01-01",
+   "t": "1598-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "b"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Tevekkel Han Taşkent, Yesi (Türkistan) ve Semerkant'ı ele geçirerek Kazak Hanlığı'nın sınırlarını Mâverâünnehir'e kadar genişletti. Bir bozkır hanlığının Timurlu başşehrine girmesi, Orta Asya'daki güç dengesinin XVI. yüzyıl sonundaki en büyük kaymasıdır."
+   "d": "II. Abdullah Han'ın ölümünün ardından Tevekkel Han büyük bir orduyla Mâverâünnehir'e girdi; Ahsi, Andican, Taşkent ve Semerkant'ı aldı. Semerkant'ı Özbekler kısa sürede geri aldı, Taşkent ile Türkistan Kazaklarda kaldı.",
+   "eski_t": "1594-01-01",
+   "eski_b": "Tevekkel Han Taşkent, Yesi ve Semerkant'ı ele geçirdi",
+   "b": "Tevekkel Han Taşkent, Semerkant, Ahsi ve Andican'ı ele geçirdi"
   },
   {
    "kimlik": "m-011862",
@@ -6718,14 +6725,21 @@
   {
    "kimlik": "m-012063",
    "dosya": "data/kronoloji_sinir_nokta2.js",
-   "t": "1607-07-18",
+   "t": "1607-07-01",
    "alanlar": [
-    "d"
+    "d",
+    "gun",
+    "b"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "IV. Henri Temmuz 1607 tarihli fermanla Béarn, Aşağı Navarra, Foix kontluğu, Albret ve diğer şahsi mülklerini kraliyet domaine'ine kattı. Fermanın ayı kesin, günü ise yalnız ikincil kaynakta geçer."
+   "d": "IV. Henri Temmuz 1607 tarihli fermanla Foix Kontluğu, Albret ve Fransa tacına bağlı öteki şahsi mülklerini kraliyet domaine'ine kattı. Navarra ve Béarn bu fermanın dışında kaldı; onlar 1620'de birleştirildi.",
+   "eski_t": "1607-07-18",
+   "eski_b": "IV. Henri'nin fermanıyla Foix Kontluğu ve Tarascon-sur-Ariège dahil kişisel mülkleri Fransa tacına bağlandı",
+   "gun": "Temmuz 1607",
+   "b": "IV. Henri'nin fermanıyla Foix Kontluğu dahil kişisel mülkleri Fransa tacına bağlandı"
   },
   {
    "kimlik": "m-012071",
@@ -7164,14 +7178,21 @@
   {
    "kimlik": "m-012349",
    "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
-   "t": "1636-01-01",
+   "t": "1636-02-22",
    "alanlar": [
-    "d"
+    "d",
+    "gun",
+    "b"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Hollanda Doğu Hindistan Şirketi 1635-36 pasifikasyon harekâtıyla Siraya ve Makatao köylerini egemenliğine aldı; Kaohsiung (Takao) limanı çevresi Zeelandia yönetiminin güney ucu oldu."
+   "d": "Mattau köyünün Kasım 1635'te yakılması ve Takareiang seferinin ardından güney köyleri 22 Şubat 1636'da Sinkan'da barışı onaylayıp topraklarını Hollanda Doğu Hindistan Şirketi'ne devretti. Takareiang bugünkü Kaohsiung yöresindedir. Lamey Adası harekâtı bundan sonra, ilkbaharda yapıldı.",
+   "eski_t": "1636-01-01",
+   "eski_b": "VOC, Mattau köyünün yakılmasının (Kasım 1635) ve Lamey Adası harekâtının (Nisan-Mayıs 1636) ardından güney Tayvan köylerini boyunduruk altına aldı; Takao çevresi Hollanda Formosası'na girdi",
+   "gun": "22 Şubat 1636",
+   "b": "Güney Tayvan köyleri topraklarını Hollanda Doğu Hindistan Şirketi'ne devretti; Takao çevresi Hollanda Formosası'na girdi"
   },
   {
    "kimlik": "m-012370",
@@ -7212,14 +7233,19 @@
   {
    "kimlik": "m-012390",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1639-01-01",
+   "t": "1639-08-25",
    "alanlar": [
-    "d"
+    "d",
+    "b"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Şah Cihan'ın Keşmir valisi dağ geçitlerini aşarak Ladakh'ı vergiye bağladı; kral, Leh'te bir cami yaptırmayı ve Bâbürlü adına sikke bastırmayı kabul etti. Himalaya'nın kuzey yüzü ilk defa bir Hint imparatorluğunun nüfuz alanına girdi."
+   "d": "Keşmir valisinin gönderdiği Hüseyin Beg komutasındaki birlik, Karpi yakınlarında Ladakh kralı Senge Namgyal'ın kuvvetleriyle karşılaştı. Kral yenilince vergi vaat etti, ama vergi hiç ödenmedi ve Ladakh bağımsız kaldı. Cami yaptırma, hutbe okutma ve sikke bastırma sözü sonradan, Evrengzîb devrinde verildi.",
+   "eski_t": "1639-01-01",
+   "eski_b": "Keşmir valisi Zafer Han'ın seferi Ladakh'ı Bâbürlü tâbiiyetine soktu",
+   "b": "Bâbürlü birliği Ladakh kralı Senge Namgyal'ı yendi"
   },
   {
    "kimlik": "m-012395",
@@ -7846,14 +7872,16 @@
   {
    "kimlik": "m-012759",
    "dosya": "data/kronoloji_hindistan.js",
-   "t": "1674-06-06",
+   "t": "1674-06-16",
    "alanlar": [
     "d"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Bîcâpur ve Bâbürlü topraklarına karşı gerilla taktikleriyle yıllardır savaşan Şivâcî Bhonsle, Brahman rahiplerin yönettiği ayrıntılı bir Vedik törenle kendini bağımsız Hindu kralı ilan etti; bu, Dekken'de yüzyıllardır süren Müslüman hâkimiyetine karşı ilk büyük ve kalıcı Hindu devlet kuruluşuydu."
+   "d": "Bîcâpur ve Bâbürlü topraklarına karşı gerilla taktikleriyle yıllardır savaşan Şivâcî Bhonsle, Brahman rahiplerin yönettiği ayrıntılı bir Vedik törenle kendini bağımsız Hindu kralı ilan etti; bu, Dekken'de yüzyıllardır süren Müslüman hâkimiyetine karşı ilk büyük ve kalıcı Hindu devlet kuruluşuydu.",
+   "eski_t": "1674-06-06"
   },
   {
    "kimlik": "m-012760",
@@ -8695,14 +8723,19 @@
   {
    "kimlik": "m-013167",
    "dosya": "data/kronoloji_ozbek.js",
-   "t": "1710-01-01",
+   "t": "1709-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "b"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Fergana vadisindeki Ming boyundan Şahruh Bey, merkezi zayıflayan Canoğulları hanlığından ayrılıp Hokand'ı başkent yaparak bağımsız bir hanlık kurdu. Bu, Mâverâünnehir'in artık üç rakip Özbek hanlığına (Buhara, Hîve, Hokand) bölündüğü çağın başlangıcıydı."
+   "d": "Fergana vadisindeki Ming boyundan Şâhruh Bî, Buhara'nın merkezî idaresi zayıflarken ayaklanan Çadak hocalarını yendi ve Hokand'da hükümdar ilân edildi. Han unvanını kendisi değil, sonraki kuşaklardan Âlim aldı. Mâverâünnehir böylece Buhara, Hîve ve Hokand arasında bölündü.",
+   "eski_t": "1710-01-01",
+   "eski_b": "Hokand ayrılıp bağımsız hanlık kurdu",
+   "b": "Şâhruh Bî Çadak hocalarını yenip Hokand'da hükümdar oldu"
   },
   {
    "kimlik": "m-013188",
@@ -9786,12 +9819,16 @@
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1765-08-12",
    "alanlar": [
-    "d"
+    "d",
+    "b"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "İmparator II. Şah Âlem, mağlubiyetinin ardından Bengal, Bihar ve Orissa'nın vergi toplama yetkisini (Divânî) resmen Doğu Hindistan Şirketi'ne devretti; bu belge, Bâbürlü'nün nominal egemenliği altında Şirket'in fiilî bir devlet gibi vergi topladığı ikili yapının hukuki temelini attı."
+   "d": "İmparator II. Şah Âlem, mağlubiyetinin ardından Bengal, Bihar ve Orissa'nın vergi toplama yetkisini (Divânî) resmen Doğu Hindistan Şirketi'ne devretti; bu belge, Bâbürlü'nün nominal egemenliği altında Şirket'in fiilî bir devlet gibi vergi topladığı ikili yapının hukuki temelini attı.",
+   "eski_b": "Allahâbâd Antlaşması: Şirket, Bengal-Bihar-Orissa'nın vergi toplama hakkını (Divânî) aldı",
+   "b": "II. Şah Âlem'in Allahâbâd fermanı: Şirket, Bengal-Bihar-Orissa'nın vergi toplama hakkını (Divânî) aldı"
   },
   {
    "kimlik": "m-013778",
@@ -12349,9 +12386,10 @@
     "d"
    ],
    "dal": [
-    "OSMANLI"
+    "OSMANLI",
+    "LAB2"
    ],
-   "d": "Padişah fermanı valiliği hanedan içinde babadan oğula geçecek şekilde tanıdı; buna karşılık ordu mevcudu on sekiz bine indirildi, vergi İstanbul'a bağlandı, para basma ve antlaşma yapma yetkisi kaldırıldı. Mısır bir vilayet olarak kaldı ama artık ayrı bir hanedanın ülkesiydi. Hicaz ve Haremeyn idaresi Bâbıâli'ye geri döndü. Aynı tarihte tâbi katmandan doğrudan katmana dönen diğer yerleşimler: Cidde, Yenbu. Mekke ve Medine de Mısır idaresinden çıktı; Mekke yeniden düzenlenen Hicaz eyaletine bağlandı, Mekke emîrleri görevde kaldı."
+   "d": "Padişah fermanı valiliği hanedan içinde babadan oğula geçecek şekilde tanıdı; buna karşılık ordu mevcudu on sekiz bine indirildi, vergi İstanbul'a bağlandı, para basma ve antlaşma yapma yetkisi kaldırıldı. Mısır bir vilayet olarak kaldı ama artık ayrı bir hanedanın ülkesiydi. Hicaz'ın idaresi bir yıl önce Bâbıâli'ye geri dönmüştü."
   },
   {
    "kimlik": "m-015350",
@@ -18634,14 +18672,18 @@
   {
    "kimlik": "m-018555",
    "dosya": "data/kronoloji_sinir_nokta2.js",
-   "t": "1948-03-12",
+   "t": "1948-04-01",
    "alanlar": [
-    "d"
+    "d",
+    "gun"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Orchha, 1948'de Bundelkhand ve Baghelkhand prenslikleriyle birlikte Vindhya Pradesh Birliği'ne katıldı (birlik 12 Mart 1948'de kuruldu, 4 Nisan 1948'de açıldı); Britannica Orchha'nın 1948'de Vindhya Pradesh içinde Tikamgarh ilçesi olarak birleştiğini bildirir. Bazı kaynaklar Orchha'nın Hindistan Birliği'ne tam katılımını 1 Ocak 1950 olarak verir."
+   "d": "Orchha, Nisan 1948'de kurulan Vindhya Pradeş birliğine Bundelkhand ve Baghelkhand'ın öteki prenslikleriyle birlikte katıldı.",
+   "eski_t": "1948-03-12",
+   "gun": "Nisan 1948"
   },
   {
    "kimlik": "m-018557",
@@ -22622,20 +22664,6 @@
    "gun": "Ağustos 1919 (gün kaynakta yok)"
   },
   {
-   "kimlik": "m-029099",
-   "dosya": "data/devletler.js",
-   "t": "1919-04-07",
-   "alanlar": [
-    "b"
-   ],
-   "dal": [
-    "ORTAAVRUPA"
-   ],
-   "eski_t": "1919-04-06",
-   "eski_b": "Komünist ve anarşistler Münih'te Bavyera Konsey Cumhuriyeti'ni ilan eder; Hoffmann hükûmeti Bamberg'e çekilir.",
-   "b": "Münih'te 6-7 Nisan gecesi Bavyera Konsey Cumhuriyeti ilan edildi; Hoffmann hükûmeti Bamberg'e çekildi"
-  },
-  {
    "kimlik": "m-029138",
    "dosya": "data/devletler.js",
    "t": "1919-07-17",
@@ -25516,14 +25544,18 @@
   {
    "kimlik": "m-200145",
    "dosya": "data/kronoloji_hindistan.js",
-   "t": "1605-10-21",
+   "t": "1605-11-03",
    "alanlar": [
-    "d"
+    "d",
+    "gun"
    ],
    "dal": [
-    "LAB"
+    "LAB",
+    "LAB2"
    ],
-   "d": "Cihangir, Ekber Şah'ın ölümünden sonra 21 Ekim 1605'te Agra'da Bâbürlü tahtına oturdu, adına hutbe okutup para bastırdı."
+   "d": "Cihangir, Ekber Şah'ın ölümünden sonra 3 Kasım 1605'te Agra'da Bâbürlü tahtına oturdu, adına hutbe okutup para bastırdı.",
+   "eski_t": "1605-10-21",
+   "gun": "3 Kasım 1605"
   },
   {
    "kimlik": "m-200146",
@@ -25961,9 +25993,10 @@
     "d"
    ],
    "dal": [
-    "OSMANLI"
+    "OSMANLI",
+    "LAB2"
    ],
-   "d": "Kerim Han’ın ölümü üzerine Şîraz’dan ayrılan Ağa Muhammed Han 1779’da Mâzenderan ve Esterâbâd’da Kaçar idaresini kurdu. Verilen gün, Şîraz’dan ayrılışa dayanan yaklaşık bir tarihtir."
+   "d": "Kerim Han’ın ölümü üzerine Şîraz’dan ayrılan Ağa Muhammed Han 1779’da Mâzenderan ve Esterâbâd’da Kaçar idaresini kurdu."
   },
   {
    "kimlik": "m-601001",
@@ -28033,11 +28066,12 @@
     "d"
    ],
    "dal": [
-    "ORTAAVRUPA"
+    "ORTAAVRUPA",
+    "LAB2"
    ],
    "yeni": true,
    "b": "Münih'te Bavyera Konsey Cumhuriyeti ilan edildi",
-   "d": "Eyalet hükûmeti Bamberg'e çekildi. Kentin denetimi bir ay kadar konsey yönetiminde kaldı, Bavyera hukuken Almanya'nın parçası olmayı sürdürdü."
+   "d": "Karar 6-7 Nisan gecesi alındı, cumhuriyet 7 Nisan'da ilan edildi; Hoffmann hükûmeti Bamberg'e çekildi. Kentin denetimi bir ay kadar konsey yönetiminde kaldı, Bavyera hukuken Almanya'nın parçası olmayı sürdürdü."
   },
   {
    "kimlik": "m-959150",
@@ -28554,12 +28588,16 @@
    "dosya": "data/olaylar_ek5.js",
    "t": "1729-12-01",
    "alanlar": [
-    "d"
+    "d",
+    "b"
    ],
    "dal": [
-    "OSMANLI"
+    "OSMANLI",
+    "LAB2"
    ],
-   "d": "Mûrçehor yenilgisinden sonra Şiraz’a çekilen Eşref Han burada da tutunamadı; şehir yeniden Safevî hükümdarı II. Tahmasb adına alındı."
+   "d": "Mûrçehor yenilgisinden sonra Şîraz'a çekilen Galzay hükümdarı Eşref Han Aralık 1729'da burada da yenildi ve İran'dan çıkarıldı; Afgan egemenliği sona erdi. Şehir yeniden Safevî hükümdarı II. Tahmasb adına alındı.",
+   "eski_b": "Nâdir Galzayları Şiraz’dan çıkardı",
+   "b": "Eşref Han Şîraz yakınında yenildi, Afgan hâkimiyeti İran'da sona erdi"
   },
   {
    "kimlik": "m-977001",
@@ -29026,6 +29064,3102 @@
    "b": "Bozcaada Osmanlı idaresinde",
    "d": "Venedik, 1381 Torino barışıyla Bozcaada'yı boşaltmıştı; ada uzun süre ıssız kaldı. Fatih Sultan Mehmed devrinde Osmanlı donanması Akdeniz seferlerinde burada ikmal yapmaya başladı. Bizans tarihçisi Dukas, 1455 olaylarını anlatırken Limni, İmroz ve öteki adaları Osmanlı hâkimiyetinde sayar; Bozcaada'nın da bu sırada Osmanlı idaresinde olduğu düşünülür. Dönemin Osmanlı tarihçileri adanın nasıl alındığını yazmaz.",
    "gun": "1455"
+  },
+  {
+   "kimlik": "m-009367",
+   "dosya": "data/kronoloji_anadolu.js",
+   "t": "1421-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "824 (1421) yılında Memlük Sultanı el-Melikü'l-Müeyyed Şeyh'in ölümünden sonra tahta geçen Tatar, II. Mehmed Bey'i serbest bıraktı ve Mehmed Bey beyliğine döndü."
+  },
+  {
+   "kimlik": "m-009996",
+   "dosya": "data/kronoloji_anadolu.js",
+   "t": "1474-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Gedik Ahmed Paşa Karamanoğulları'nı sona erdirdi; Kayseri'de Osmanlı idaresi kuruldu",
+   "b": "Gedik Ahmed Paşa'nın 1474 seferiyle Karaman Beyliği tam anlamıyla kontrol altına alındı; Kayseri'de Osmanlı idaresi kuruldu",
+   "d": "15. yüzyılda Dulkadıroğulları, Ramazanoğulları ve Karamanoğulları arasında birkaç kez el değiştiren Kayseri, 879/1474'te Gedik Ahmed Paşa'nın Karaman Beyliği'ni kontrol altına almasıyla Osmanlı idaresine girdi ve Karaman beylerbeyiliğine bağlı sancak merkezi oldu."
+  },
+  {
+   "kimlik": "m-009594",
+   "dosya": "data/kronoloji_anadolu.js",
+   "t": "1442-06-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Süleyman Bey döneminde Maraş'ta Ulucami'nin inşasına başlandı; yapı 1442-1454 yılları arasında tamamlandı. Cami, beyliğin önemli şehri Maraş'taki en önemli erken dönem eserlerinden biri oldu."
+  },
+  {
+   "kimlik": "m-011530",
+   "dosya": "data/kronoloji_arabistan.js",
+   "t": "1571-03-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Sinan Paşa'nın büyük seferiyle isyan bastırıldı, eyalet yeniden birleşti",
+   "b": "Yemen fâtihi Sinan Paşa isyanı bastırıp düzeni sağladıktan sonra Yemen'den ayrıldı"
+  },
+  {
+   "kimlik": "m-039666",
+   "dosya": "data/kronoloji_bosluk1219_c.js",
+   "t": "1362-11-20",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1362-01-01",
+   "gun": "Safer 764 (Kasım-Aralık 1362)"
+  },
+  {
+   "kimlik": "m-039705",
+   "dosya": "data/kronoloji_bosluk1219_c.js",
+   "t": "1699-12-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1699-01-01"
+  },
+  {
+   "kimlik": "m-017910",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1934-02-11",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1934-01-01",
+   "gun": "11 Şubat 1934"
+  },
+  {
+   "kimlik": "m-018236",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1942-01-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Rio Konferansı: Brezilya, Peru, Ekvador, Paraguay ve Uruguay Mihver'le ilişkileri kesti",
+   "b": "Rio Konferansı kapandı; Brezilya Mihver'le ilişkilerini kesti",
+   "d": "Pearl Harbor sonrası 15-28 Ocak 1942'de toplanan Amerika Cumhuriyetleri Dışişleri Bakanları Rio Konferansı, Mihver devletleriyle ilişkilerin kesilmesini öneren ortak bir bildiri üzerinde anlaştı. Brezilya konferansın kapanış konuşmasında ilişkilerini kestiğini ilan etti. Arjantin ve Şili bu adımı atmadı."
+  },
+  {
+   "kimlik": "m-017177",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-03-13",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kirmanşah 1916'da Osmanlıların eline geçti ve 1917 Mart'ında tahliye edildi. İran savaşta tarafsızlığını ilan etmişti ama toprakları Osmanlı, Rus ve İngiliz kuvvetlerinin çarpışma alanı oldu."
+  },
+  {
+   "kimlik": "m-017294",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1918-04-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Van 2 Nisan 1918'de düşman işgalinden kurtarıldı. Rus işgali 1915-1917 yıllarında şehirde büyük tahribata yol açmıştı."
+  },
+  {
+   "kimlik": "m-017627",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1921-02-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "26 Şubat 1921'de İran ile Sovyet Rusya arasında bir antlaşma yapıldı. Tebriz bu antlaşmayla İran'a bırakıldı. Antlaşma İran üzerindeki İngiliz baskısını hafifletti."
+  },
+  {
+   "kimlik": "m-013165",
+   "dosya": "data/kronoloji_cok_cezayir.js",
+   "t": "1710-03-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1710-01-01",
+   "gun": "Mart 1710"
+  },
+  {
+   "kimlik": "m-015236",
+   "dosya": "data/kronoloji_cok_cezayir.js",
+   "t": "1837-05-30",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "General Bugeaud'yu yenen Emîr Abdülkādir, Fransa'yı batı ve güney Cezayir'deki hâkimiyetini ve silahlanmasını tanıyan bir antlaşmaya zorladı. Emîr ülkenin üçte ikisine hâkim oldu; Tilimsân da ona bırakıldı. Fransa ise batıdaki kuvvetlerini doğuya kaydırıp aynı yıl Kostantîne'yi aldı. Cezayir, Blida ve Vehran (Oran) Fransa'da kaldı."
+  },
+  {
+   "kimlik": "m-015389",
+   "dosya": "data/kronoloji_cok_cezayir.js",
+   "t": "1845-10-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1845-01-01",
+   "gun": "Ekim 1845"
+  },
+  {
+   "kimlik": "m-015423",
+   "dosya": "data/kronoloji_cok_cezayir.js",
+   "t": "1847-12-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Fas sultanının kuvvetleri de yenilince Emîr Abdülkādir General Lamoricière'e teslim oldu. Kendisine verilen söze rağmen beş yıl Fransa'da tutuldu, sonra Bursa ve Şam'a yerleşti. Teslim, batı Cezayir'deki örgütlü direnişin ve Abdülkādir devletinin sonudur."
+  },
+  {
+   "kimlik": "m-012607",
+   "dosya": "data/kronoloji_cok_dogu_asya.js",
+   "t": "1659-01-25",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1659-01-01",
+   "gun": "25 Ocak 1659"
+  },
+  {
+   "kimlik": "m-011783",
+   "dosya": "data/kronoloji_cok_fas.js",
+   "t": "1589-08-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1589-01-01",
+   "gun": "Ağustos 1589"
+  },
+  {
+   "kimlik": "m-012723",
+   "dosya": "data/kronoloji_cok_fas.js",
+   "t": "1670-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Merakeş'ten sonra isyan hâlindeki Sûs'a yönelen Reşîd, Târûdânt ve çevresini itaat altına aldı. Fas şehrine döndüğünde bütün Mağrib-i Aksâ'yı tek hâkimiyette toplamıştı; bu birlik bugünkü Fas devletinin temeli sayılır."
+  },
+  {
+   "kimlik": "m-013782",
+   "dosya": "data/kronoloji_cok_fas.js",
+   "t": "1767-05-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1767-01-01",
+   "gun": "Mayıs 1767"
+  },
+  {
+   "kimlik": "m-015072",
+   "dosya": "data/kronoloji_cok_fas.js",
+   "t": "1830-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Fransızların Cezayir'i işgal etmesi üzerine hâmisiz kalan Tilimsân halkı Fas sultanına biat etmek istedi; ulemânın onayını alan Abdurrahman biatı kabul etti. Fransız baskısıyla adamlarını geri çekmek zorunda kaldıysa da bölgeyle ilgisini kesmedi; bu, Osmanlı'nın bölgeyle organik bağının kopuşu sayılır."
+  },
+  {
+   "kimlik": "m-015685",
+   "dosya": "data/kronoloji_cok_fas.js",
+   "t": "1860-02-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Sebte'den harekete geçen İspanyol kuvvetleri Tıtvân'ı ele geçirdi ve Sebte sınırlarını genişletti. Ağır savaş tazminatı Fas'ı Londra'da borçlanmaya ve Avrupalı komiserlerin malî denetimini kabule itti; bu, Avrupa nüfuzunun gediği sayılır."
+  },
+  {
+   "kimlik": "m-039060",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1860-08-16",
+   "alanlar": [
+    "gun",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1860-01-01",
+   "gun": "16 Ağustos 1860",
+   "d": "Mayıs 1860'ta Dürzî-Mârûnî çatışması, Temmuz 1860'ta Şam olayları üzerine Fransızlar hıristiyanları koruma gerekçesiyle 16 Ağustos 1860'ta Beyrut'a asker çıkardı; Fuad Paşa 3000 askerle geldi, Ekim 1860'ta Beyrut'ta müzakereler başladı."
+  },
+  {
+   "kimlik": "m-039335",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1959-09-16",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "De Gaulle Cezayir'in kendi kaderini tayin hakkını kabul etti; 8 Ocak 1961 referandumu bunu oya sundu."
+  },
+  {
+   "kimlik": "m-039343",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1962-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Halkın yaklaşık %91'i bağımsızlık lehinde oy kullandı."
+  },
+  {
+   "kimlik": "m-039344",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1962-07-03",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Cumhurbaşkanı «Fransa Cezayir'in bağımsızlığını ciddiyetle tanır» bildirisini 3 Temmuz 1962'de verdi. Oran katliamı 5 Temmuz 1962'de oldu."
+  },
+  {
+   "kimlik": "m-008226",
+   "dosya": "data/kronoloji_cok_ince_anadolu_iran.js",
+   "t": "1334-09-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1334-01-01",
+   "gun": "Eylül 1334"
+  },
+  {
+   "kimlik": "m-008763",
+   "dosya": "data/kronoloji_cok_ince_anadolu_iran.js",
+   "t": "1380-04-07",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1380-01-01",
+   "gun": "1380"
+  },
+  {
+   "kimlik": "m-008832",
+   "dosya": "data/kronoloji_cok_ince_anadolu_iran.js",
+   "t": "1385-02-12",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1385-01-01",
+   "gun": "1385"
+  },
+  {
+   "kimlik": "m-010931",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1534-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kurucu Amâre (Dûnkas) b. Adlân'dan sonra oğlu Nâyil Func sultanı oldu. Cülûs yılı 1534'tür."
+  },
+  {
+   "kimlik": "m-012013",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1604-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "1604'te II. Abdülkādir Etiyopya'nın hâkimiyeti altına girmeyi kabul etti ve bu sebeple tahtını kaybetti; azledildikten sonra Tana gölünün kuzeyindeki Teşlece'ye yerleşti. Tahta I. Adlân geçti."
+  },
+  {
+   "kimlik": "m-012102",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1611-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "I. Adlân'ın beş yıllık saltanatından sonra I. Bâdî sultan oldu (1611-1616). Func hâkimiyeti için Etiyopya'ya karşı isyan etti; ancak genç yaşta öldü ve kuvvetleri Etiyopya karşısında yenildi. Bundan sonra Etiyopya güçleri Func topraklarına iyice yerleşti."
+  },
+  {
+   "kimlik": "m-014461",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1804-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Func Sultanlığı'nın son hükümdarı VII. Bâdî b. Tabl 1804'te tahta geçti ve 1821'deki Mısır fethine kadar hüküm sürdü. Bu dönemde yönetim fiilen Şâyikıyye ve memlüklerin elindeydi; Funclar'ın nüfuzu yalnız isimdeydi."
+  },
+  {
+   "kimlik": "m-013387",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1726-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kîrâ hanedanından Süleyman Solonc'un torunu Ahmed Bekir b. Mûsâ (1726-1746) Dârfûr Sultanlığı'nın ikinci kurucusu sayılır."
+  },
+  {
+   "kimlik": "m-015270",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1839-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Muhammed Fadl'ın oğlu Muhammed Hüseyin 1839-1873 arasında hüküm sürdü. Dârfûr sultanları Bâbıâli ile yazışmış, Abdülmecid ve Abdülaziz hükümdarlıklarını tasdik eden fermanlar göndermişti."
+  },
+  {
+   "kimlik": "m-015862",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1867-11-09",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1867-01-01",
+   "gun": "9 Kasım 1867"
+  },
+  {
+   "kimlik": "m-038897",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1740-05-04",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Hindistan dönüşünün ardından Nâdir Şah 7 Safer 1153'te (4 Mayıs 1740) Nâdirâbâd'a döndü; aynı yıl içinde Dağıstan ve Gürcistan seferine çıktı."
+  },
+  {
+   "kimlik": "m-038937",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1794-03-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1794-01-01"
+  },
+  {
+   "kimlik": "m-039018",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1834-10-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1834-01-01"
+  },
+  {
+   "kimlik": "m-039291",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1946-05-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1946-01-01"
+  },
+  {
+   "kimlik": "m-039303",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1949-02-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1949-01-01"
+  },
+  {
+   "kimlik": "m-039315",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1953-08-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "19 Ağustos 1953'te şah yanlısı ordu birlikleri ve sokak kalabalıkları Musaddık'ın güçlerini yendi; Musaddık devrildi ve tutuklandı."
+  },
+  {
+   "kimlik": "m-039350",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1963-06-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kum, Tahran, Şîraz, Meşhed ve Veramin'de çıkan ayaklanma tanklarla bastırıldı; bu olay bir dönüm noktası sayılır. Humeynî 3 Haziran konuşmasından iki gün sonra tutuklandı."
+  },
+  {
+   "kimlik": "m-039368",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1979-02-11",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "11 Şubat 1979'da Bahtiyar istifa etti; sokağa çıkma yasağına karşı çıkan halk ve desteğini çeken ordu karşısında rejim çöktü."
+  },
+  {
+   "kimlik": "m-039387",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1989-06-03",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Âyetullah Humeynî 3 Haziran 1989'da öldü; cenazesine dokuz milyon kişi katıldı."
+  },
+  {
+   "kimlik": "m-011993",
+   "dosya": "data/kronoloji_cok_libya.js",
+   "t": "1603-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Yeniçerilerin baskısıyla Trablusgarp'ta kendi içlerinden seçtikleri 'dayı' lakaplı reislerin hâkimiyeti başladı; İstanbul'dan gelen beylerbeyileri giderek gölgede kaldı. Derne gibi taşra merkezlerinin yönetimi de ocaklıların eline geçti. Yine de bu dönemde Osmanlı hâkimiyeti sürdü; ocak 1711'e kadar merkezden atanan valilerle dayılar arasında dengede yönetildi."
+  },
+  {
+   "kimlik": "m-010419",
+   "dosya": "data/kronoloji_cok_orta_asya2.js",
+   "t": "1505-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Şeybânî Muhammed Han, Timurlu Hüseyin Baykara'nın vasallarının elindeki Harezm bölgesini (Ürgenç, Hîve, Hazarasp ve çevresi) on ay süren bir kuşatmanın ardından 1505'te aldı. Fetih, bu yılların Semerkant-Buhara-Herat fetihleriyle birlikte Timurlu Devleti'nin sonunu getirdi (Herat 1507). Harezm'in Özbek hâkimiyeti kısa sürdü; 1510'da Şeybânî'nin ölümünden sonra bölge Yadigâroğulları'nın (Hîve Hanlığı) eline geçti."
+  },
+  {
+   "kimlik": "m-017149",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1916-06-10",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1916-07-27",
+   "gun": "1916 (Eylül'den önce; günü bilinmiyor)"
+  },
+  {
+   "kimlik": "m-014422",
+   "dosya": "data/kronoloji_cok_tunus.js",
+   "t": "1802-03-04",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Fransızların Mısır'ı işgali üzerine Osmanlı'nın çağrısıyla öteki Garp ocakları gibi 1798'de Fransa'ya savaş ilân eden Tunus, Fransa Mısır'dan çekilince barışı yeniledi. Hammûde Paşa döneminde Tunus Fransa, ABD, Napoli ve İspanya ile ayrı ayrı antlaşmalar yapan bir Akdeniz gücüydü."
+  },
+  {
+   "kimlik": "m-015725",
+   "dosya": "data/kronoloji_cok_tunus.js",
+   "t": "1861-01-29",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Mehmed Sâdık Paşa, III. Napolyon'la Cezayir'de görüştükten sonra ilk Tunus anayasasını ilân etti. Yürütme beye, yasama beyin seçtiği nâzırlarla altmış üyeli Meclis-i Ekber'e verildi, yargı bağımsız sayıldı; anayasa Tunus'un Osmanlı'ya bağlılığını azaltıp Avrupa etkisini artıran bir dönemi başlattı."
+  },
+  {
+   "kimlik": "m-007866",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1299-12-22",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Vâdilhâzindâr Savaşı — Moğol ordusu Dımaşk'a girdi",
+   "b": "Vâdilhâzindâr Savaşı — Moğol ordusu Memlükleri yendi"
+  },
+  {
+   "kimlik": "m-008502",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1353-12-13",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Serbedârî hükümdarı Yahyâ Kerrâbî, ordusu veba salgını yüzünden zayıflayan Toğa Timur ile önce istemeyerek bir barış yaptı, ardından onu karargâhında öldürttü (16 Zilkade 754 / 13 Aralık 1353). Toğa Timur'un ölümüyle Cengiz Han soyundan gelenlerin bölgedeki saltanatı sona ermiş oldu."
+  },
+  {
+   "kimlik": "m-008552",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1358-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Azerbaycan'ı da hâkimiyeti altına almak amacıyla Tebriz'i istilâ eden Mübârizüddin şehri elinde tutmaya muvaffak olamadı ve bölge Celâyirli Şeyh Üveys'in eline geçti. Tebriz'in el değiştirme sırasının (Çobanlı → Altın Orda → Muzafferî → Celâyirli) üçüncü halkası budur ve süresi bir mevsimden kısadır."
+  },
+  {
+   "kimlik": "m-008575",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1360-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kirman'daki Mescid-i Câmi' ile Mescid-i Pâminâr, Yezd'deki Mescid-i Ya'kūbî ve Meybüz'deki Medrese-i Alâ (Muzafferiyye) bu dönemin başlıca mimarî eserleridir. Muzafferî dönemi daha çok hânedan içi kavgalarla geçti ve ilim ile sanatta önemli sayılabilecek ilerleme kaydedilemedi — bu yapılar bir yükselişin değil, bir sürekliliğin işaretidir."
+  },
+  {
+   "kimlik": "m-008280",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1338-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Babasının öldürülmesinden sonra Celâleddin Mesud, Gıyâseddin Keyhusrev, Şemseddin Muhammed ve Cemâleddin Ebû İshak adlı dört oğul arasında iktidar mücadelesi başlamıştı. Şîraz'ı babasının sağlığında yönetmeye başlayan Mesud hükümdarlığını ilân etti; kardeşi Ebû İshak ile Fars'a gitmesini fırsat bilen Gıyâseddin Keyhusrev iktidarı ele geçirdi. Kardeşler arasındaki mücadele Gıyâseddin Keyhusrev'in 739'da (1338-39) ölümüyle sona erdi. Mesud, öteki kardeşi Şemseddin Muhammed'i Kal'a-i Sefîd'de hapsetti."
+  },
+  {
+   "kimlik": "m-009407",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1424-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Lur-ı Büzürg (Hazaraspî) atabegliği 1424'te sona erdi. İki yüz altmış dokuz yıllık hânedanın sonu, Timurlu Şahruh'un Fars ve Hûzistan'ı merkezî idareye bağladığı yıllara denk gelir."
+  },
+  {
+   "kimlik": "m-038525",
+   "dosya": "data/kronoloji_iran_b2.js",
+   "t": "1307-06-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1307-01-01"
+  },
+  {
+   "kimlik": "m-010410",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1503-05-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1504-01-01",
+   "d": "Gonzalo de Córdoba'nın Mayıs 1503'te şehre girmesiyle Aragon Kralı II. Ferdinand, Napoli'yi doğrudan İspanyol tacına bağlı bir vicekrallık statüsüne aldı; kendi kralı olan bağımsız Napoli dönemi burada sona erdi ve iki asır sürecek İspanyol valilikleri dönemi başladı."
+  },
+  {
+   "kimlik": "m-010322",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1499-09-06",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1499-10-06",
+   "eski_b": "Fransız Kralı XII. Louis'nin Milano'yu işgal etmesi",
+   "b": "Fransız ordusu Milano'yu aldı",
+   "d": "Kendi Visconti soyundan gelen iddiayı öne süren XII. Louis, dükalığa ordu gönderip Ludovico Sforza'yı kovdu. Trivulzio komutasındaki Fransızlar 6 Eylül 1499'da Milano'ya girdi, kale 17 Eylül'de teslim oldu, kral 6 Ekim'de törenle şehre girdi; Ludovico bir yıl sonra İsviçreli paralı askerlerle geri dönmeye çalışsa da yenilip Fransa'da esir düştü ve orada öldü."
+  },
+  {
+   "kimlik": "m-017717",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1922-10-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Binlerce Kara Gömlekli faşist milis, Benito Mussolini önderliğinde Roma'ya doğru yürüyüşe geçti; Kral III. Vittorio Emanuele, sıkıyönetim ilan edip orduyla müdahale etmek yerine ertesi gün, 29 Ekim'de Mussolini'yi hükümeti kurmaya davet etti. Mussolini 30 Ekim sabahı Roma'ya gelip görevi resmen aldı. Tek bir silah patlamadan gerçekleşen bu iktidar devri, İtalya'da yirmi bir yıl sürecek faşist rejimin başlangıcı ve 20. yüzyıl Avrupa siyasetinin en dönüştürücü olaylarından biri oldu."
+  },
+  {
+   "kimlik": "m-009523",
+   "dosya": "data/kronoloji_italya_sehir.js",
+   "t": "1435-12-27",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Ponza esirlerinin elden çıkmasına öfkelenen Cenovalılar Visconti valisini kovdu ve cumhuriyeti yeniden kurdu. Bu, Cenova'nın kendi zaferinin meyvesini yiyemediği için isyan ettiği tek örnektir. Bağımsızlık bu kez yirmi iki yıl sürecekti."
+  },
+  {
+   "kimlik": "m-009738",
+   "dosya": "data/kronoloji_italya_sehir.js",
+   "t": "1453-06-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Podestalığın resmen sona ermesi — Franco Giustiniani'nin görevinin bitişi",
+   "b": "Podestalığın sonu: Cenova'nın gönderdiği Franco Giustiniani Pera'ya ulaşamadı",
+   "d": "Cenova, son podesta Angelo Giovanni Lomellino'nun yerine 28 Haziran 1453'te Franco Giustiniani'yi gönderdi. Giustiniani Sakız'a vardığında Pera'ya ulaşamayacağını anladı; Pera'yı Cenova'ya bağlayan son sembolik bağ da böylece koptu ve 1267'den beri süren müstakil Ceneviz idaresi bitti."
+  },
+  {
+   "kimlik": "m-015669",
+   "dosya": "data/kronoloji_italya_sehir.js",
+   "t": "1859-06-11",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "II. Bağımsızlık Savaşı'nda Avusturya ordusu geri çekilince Dük V. Francesco başkenti terk etti ve geçici hükümet kuruldu; ertesi yıl halkoylamasıyla Sardinya-Piyemonte'ye katılım onaylandı. Este ailesinin Modena'da 1288'de başlayan, 1306-1336 arasında kesintiye uğrayan hâkimiyeti böylece bitti. Aile, İtalya dışında hânedan unvanını taşımayı sürdürdü."
+  },
+  {
+   "kimlik": "m-008289",
+   "dosya": "data/kronoloji_italya_sehir.js",
+   "t": "1339-08-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1339-01-23",
+   "d": "Siena, mevcut katedrali yeni bir devasa yapının yalnızca yan kanadı yapacak bir genişletmeye girişti; amaç Floransa'yı geçmekti. İnşaat 1348'deki veba salgınıyla kesildi, yapısal hesap hataları yüzünden 1357'de kesin olarak bırakıldı; yarım kalan duvarlar bugün de ayakta. Bitirilememiş bu iskelet, bir şehir devletinin gücünün sınırını taş üzerinde gösteren en açık anıttır."
+  },
+  {
+   "kimlik": "m-009051",
+   "dosya": "data/kronoloji_italya_sehir.js",
+   "t": "1399-09-06",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Floransa baskısından bunalan Siena, kendi kendini yönetmekten vazgeçip Milano dükünün himayesine girdi. Visconti 1402'de ölünce Siena onun haleflerine bağlı kaldı; 1404'te yeni bir hükümet kurup kendi yönetimine döndü. Küçük cumhuriyetlerin büyük bir efendi seçerek hayatta kalma taktiği Cenova'da olduğu gibi burada da denendi."
+  },
+  {
+   "kimlik": "m-011166",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1549-01-31",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Muhammed eş-Şeyh, Fas şehrine girerek Vattâsî hâkimiyetine son verdi; Sâdîler artık bütün Fas'ın tek hâkimiydi."
+  },
+  {
+   "kimlik": "m-012611",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1659-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Son Sâdî hükümdarı Ahmed el-Abbas, Şebbâne liderleri tarafından öldürüldü; bir buçuk asırlık hanedan sona erdi. İktidar, Sûs'tan yükselen yeni bir şerif ailesine, Alevîlere (Filalîlere) geçecekti."
+  },
+  {
+   "kimlik": "m-008420",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1348-09-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Osman ve kardeşi Ebû Sâbit önderliğindeki Abdülvâdîler (Zeyyânîler), on yıllık Merînî ilhakının ardından Tilimsan'ı geri aldı ve hânedanı yeniden kurdu."
+  },
+  {
+   "kimlik": "m-008486",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1352-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Merînî hükümdarı Ebû İnân, Tilimsan'ı ikinci kez ele geçirerek Abdülvâdîlerin ikinci hükümranlık dönemine son verdi. Abdülvâdî (Zeyyânî) devletinde böylece ikinci bir fetret devri başladı."
+  },
+  {
+   "kimlik": "m-008576",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1360-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Ebû İnân'ın ölümünden sonra Merînîlerin Mağrib-i Evsat'taki (Orta Mağrib) yeni harekâtından sonuç alınamadı; Abdülvâdîler bu kez kalıcı olarak bağımsızlığını kazandı ve hanedan bir asır daha (1554'e kadar) sürecekti."
+  },
+  {
+   "kimlik": "m-010639",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1517-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Osmanlı hizmetindeki denizci Oruç Reis (Barbaros'un ağabeyi), Tilimsan'ı İspanyol işgalinden kurtardı — Osmanlı korsan-denizcilerinin Orta Mağrib'e ilk büyük müdahalesi ve Cezayir Ocaklığı'nın doğuşuna giden sürecin bir parçası. Halk onu coşkuyla karşıladı."
+  },
+  {
+   "kimlik": "m-008446",
+   "dosya": "data/kronoloji_memluk.js",
+   "t": "1350-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "14. yüzyılın ortası ve ikinci yarısında Kârimî tüccarları, Aden üzerinden Kızıldeniz-Hint Okyanusu baharat ticaretinde neredeyse tekelci bir konum kazandı. Bu dönemde bazı Kârimî tüccarların servetleri on milyon dinara ulaştı; nâzırü'l-bahr ve'l-kârim adlı bir devlet görevlisi onların işlerini denetleyip vergilerini topluyordu. Zenginlikleri onları zaman zaman diplomatik elçilik görevlerine de taşıdı."
+  },
+  {
+   "kimlik": "m-009045",
+   "dosya": "data/kronoloji_memluk.js",
+   "t": "1399-03-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "11 Receb 801 (19 Mart 1399) tarihinde Kahire ve Aşağı Mısır'ın muhtesipliğine (çarşı-pazar denetimi) getirildi. Daha önce tevkī' (belge tasdik) memurluğu da yapan Makrîzî, bu idarî tecrübeyi sonradan yazacağı iktisat ve toplum tarihine dair eserlerinde kullandı."
+  },
+  {
+   "kimlik": "m-009413",
+   "dosya": "data/kronoloji_memluk.js",
+   "t": "1425-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Barsbay'ın tahta çıkışının hemen ardından Kârimî tüccarlar hem artan vergi yükü hem de Kızıldeniz'de yoğunlaşan korsanlık faaliyetiyle sıkıştı. Bu baskılar, birkaç yıl sonra gelecek devlet tekelinin zeminini hazırlayan gelişmelerdi."
+  },
+  {
+   "kimlik": "m-009449",
+   "dosya": "data/kronoloji_memluk.js",
+   "t": "1429-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Sultan Barsbay, baharat ticaretini kendi tekeline aldı; Kızıldeniz üzerinden gelen bütün baharatın Kahire'ye getirilip devletin belirlediği fiyattan satılmasını zorunlu kıldı. Tekelin başlangıç yılı tartışmalıdır: Ashtor 1426'yı, başka araştırmacılar 1428-1432 arasını önerir. Barsbay'ın Kârimî tüccarların serbest ticaretine son verip devleti doğrudan aracı konumuna getirdiği ise ortak kanıdır."
+  },
+  {
+   "kimlik": "m-009450",
+   "dosya": "data/kronoloji_memluk.js",
+   "t": "1429-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Barsbay, baharat tekeliyle eşzamanlı olarak Mısır'ın şeker kamışı üretimine de devlet kısıtlaması getirdi ve üretim miktarını sınırlayarak fiyatları denetim altına almaya çalıştı. Bu politika, sultanın sürekli para değerini değiştirmesi ve tüccarları Mısır gümrüklerinden mal geçirmeye zorlamasıyla birlikte anılır; önlemler halk arasında ağır vergi şikâyetlerine yol açtı."
+  },
+  {
+   "kimlik": "m-009458",
+   "dosya": "data/kronoloji_memluk.js",
+   "t": "1430-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Barsbay'ın baharat tekeli, ağır vergilendirme ve artan korsanlık baskısı bir araya gelince asırlardır Kızıldeniz-Hint Okyanusu ticaretine hâkim olan Kârimî tüccar zümresi hızla güç kaybetti. Bu süreç Kârimîlerin tarihsel çöküşünün başlangıcı olarak görülür; zümre 15. yüzyılın ikinci yarısında bağımsız bir ticaret gücü olarak neredeyse ortadan kalktı."
+  },
+  {
+   "kimlik": "m-010501",
+   "dosya": "data/kronoloji_memluk.js",
+   "t": "1510-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kansu Gavri, geleneksel kölemen süvarisinin ateşli silahlara duyduğu küçümsemeyi aşmak için 1510 dolayında 'et-Tabakatü'l-hâmise' (beşinci kısım) adıyla bir tüfekçi birliği kurdurdu; birlik esas kölemenlerden değil evlâdünnâs, Türkmen ve Acem kökenli askerlerden oluşturuldu, maaş günleri bile ayrı tutularak üst statülü kölemenlerden fiilen ayrıştırıldı."
+  },
+  {
+   "kimlik": "m-010613",
+   "dosya": "data/kronoloji_memluk.js",
+   "t": "1516-08-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "25 Receb 922 (24 Ağustos 1516) Pazar sabahı, Halep'in yaklaşık 38 km kuzeyindeki Dâbık sahrasında Yavuz Sultan Selim'in yaklaşık 80.000 kişilik ordusu ile Kansu Gavri'nin 70-80.000 kişilik Memlük ordusu karşılaştı. İlk hücumu Memlük süvarileri yaptıysa da Osmanlı topçu ve tüfek ateşi karşısında dağıldılar; kaçış sırasında aniden rahatsızlanan Kansu Gavri atından düşerek öldü. Zafer, Şam bölgesini (Bilâd-ı Şâm) Osmanlılara teslim etti ve Mısır'a giden yolu açtı."
+  },
+  {
+   "kimlik": "m-010647",
+   "dosya": "data/kronoloji_memluk.js",
+   "t": "1517-01-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Ridâniye zaferinden iki gün sonra, 24 Ocak 1517'de Osmanlı birlikleri Kahire'ye girdi; Yavuz Sultan Selim ise güvenlik gerekçesiyle şehir dışındaki ordugâhında bekledi. Ancak 27-28 Ocak gecesi Tomanbay 7000 askeriyle şehre geri dönüp direnişe geçti ve üç gün süren sokak çatışmaları yaşandı. Kahire'nin nihai kontrolü ancak bu çatışmaların bastırılmasıyla sağlandı."
+  },
+  {
+   "kimlik": "m-038516",
+   "dosya": "data/kronoloji_memluk_a.js",
+   "t": "1291-04-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Sultan el-Eşref Halîl, babası Kalavun'un mirası olan Akkâ seferine Mısır ordusuyla 5 Nisan'da katıldı; bir hafta içinde doksan iki kuşatma makinesi surları ve dış tabyaları dövüyordu. Suriye emirlerine yüz öküz arabası dolusu kuşatma malzemesi ile birlikleriyle Akkâ ovasına gelmeleri emredilmişti. Şehir 18 Mayıs'ta düştü."
+  },
+  {
+   "kimlik": "m-038579",
+   "dosya": "data/kronoloji_memluk_a.js",
+   "t": "1421-11-30",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Sultan Tatar 30 Kasım 1421'de ölünce küçük oğlu Muhammed tahta geçti; kısa süre önce Muhammed adına nâib tayin edilen Barsbay fiilen devleti yönetmeye başladı. Barsbay 1 Nisan 1422'de Muhammed'i indirip sultan oldu."
+  },
+  {
+   "kimlik": "m-038684",
+   "dosya": "data/kronoloji_memluk_a.js",
+   "t": "1517-01-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Arîş'ten Salihiyye ve Bilbeys üzerinden hiç engelle karşılaşmadan ilerleyen Osmanlı ordusu 20 Ocak 1517'de Kahire'ye birkaç saatlik mesafedeki Birketülhâc'a ulaştı. Tumanbay Salihiyye'de karşılama kararından vazgeçip Ridâniyye'de siper kazdırmıştı; iki gün sonra (22 Ocak) Ridâniyye Savaşı oldu."
+  },
+  {
+   "kimlik": "m-013715",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1760-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kazdağlı fırkası, 1173 (1760) yılında kendi yetiştirmesi olan Kafkas kökenli kölemen Bulutkapan Ali Bey'i şeyhülbeledlik makamına getirdi. Ali Bey kısa sürede rakiplerine üstün gelip Mısır'daki bütün önemli mevkilere kendi adamlarını yerleştirdi — bu atama, Mısır'ın 1768-69'da Osmanlı'ya karşı bağımsızlık girişimine kadar uzanacak sürecin ilk adımıydı."
+  },
+  {
+   "kimlik": "m-014999",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1827-01-01",
+   "alanlar": [
+    "gun",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "gun": "1827",
+   "d": "Mehmed Ali Paşa, ordusu için yerli hekim yetiştirmek amacıyla Kahire'de Ebû Za'bel Tıp Mektebi'ni kurdurdu ve başına Fransız hekim Antoine Barthélemy Clot'yu (sonradan Clot Bey) getirdi. Okul, Osmanlı coğrafyasında modern tıp eğitiminin ilk kurumsal örneklerinden biri oldu ve tıbbiye-mühendishâne-matbaa üçlüsüyle birlikte Mısır'ın en erken modernleşme atılımının parçasıydı."
+  },
+  {
+   "kimlik": "m-015285",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1839-06-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kütahya'da kaybettiklerini geri almak için Suriye sınırına sürülen Osmanlı ordusu, kötü yerleştirilmiş mevzileri yüzünden birkaç saat içinde İbrâhim Paşa'nın kuvvetlerine yenildi. Mısır için bu, 1832'de Konya'da kazanılan zaferin bir tekrarıydı — ama bu kez sonuçları çok daha büyük olacaktı: yenilgi haberi İstanbul'a ulaşmadan Osmanlı padişahı öldü, devlet birkaç gün içinde ordusuz, hükümdarsız ve donanmasız kaldı."
+  },
+  {
+   "kimlik": "m-015328",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1840-11-27",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Mehmed Ali Suriye, Adana, Girit ve Hicaz'dan vazgeçmeyi, Osmanlı donanmasını iade etmeyi ve padişahın hâkimiyetini tanımayı kabul etti; karşılığında Mısır'ın irsî valiliği güvenceye alındı. Bu, Mısır'ın 1833'te Kütahya'da kazandığı bütün toprakları geri vermesi, ama karşılığında en kalıcı kazanımı — kendi hanedanının kesin meşruiyetini — elde etmesiydi."
+  },
+  {
+   "kimlik": "m-015740",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1861-06-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Amerikan İç Savaşı'nın (1861-1865) Güney limanlarını abluka altına alması, dünya tekstil sanayiinin başlıca hammadde kaynağı olan Amerikan pamuğunun piyasadan çekilmesine yol açtı; savaş Osmanlı pamuk piyasasını da canlandırdı. Mısır, İngiliz ve Fransız tekstil fabrikalarının açık kalan başlıca alternatifi olarak fiyatların kat kat arttığı bir ihracat patlaması yaşadı; bu 'pamuk çılgınlığı' toprak sahiplerini zenginleştirirken, savaş bitip Amerikan pamuğu piyasaya dönünce 1866'dan itibaren gelecek mali çöküşün de tohumlarını attı."
+  },
+  {
+   "kimlik": "m-015783",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1863-04-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "İsmâiliye'nin kuruluşu — Hidiv İsmail'in Süveyş berzahındaki yatırımı",
+   "b": "İsmâiliye'nin kuruluşu — Vali İsmail Paşa'nın Süveyş berzahındaki yatırımı",
+   "d": "Sultan Abdülaziz'in Mısır ziyaretiyle aynı yıl, Süveyş berzahındaki Timsah gölü kıyısında kanal şirketinin idare merkezi kuruldu. Vali İsmâil Paşa'nın bu tepeye kendisine bir köşk yaptırması üzerine yerleşim onun adıyla İsmâiliye diye anıldı — Mısır'ın modernleşme hırsının ve İsmail Paşa'nın kişisel görkem tutkusunun aynı anda somutlaştığı bir şehir."
+  },
+  {
+   "kimlik": "m-015825",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1865-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "1846'da Mehmed Ali Paşa'ya sâlyâne olarak verilmiş olan Masavva, Vali İsmâil Paşa zamanında Dahlak ve Sevâkin ile birlikte Mısır emlâkine dahil edilerek kaymakamlık statüsünde teşkilâtlandırıldı. Kızıldeniz'in Afrika kıyısındaki bu üç liman, hukuken Osmanlı toprağı kalmakla birlikte idareten doğrudan Kahire'ye bağlandı — Mısır'ın Kızıldeniz'in her iki kıyısında da söz sahibi olma siyasetinin bir parçası."
+  },
+  {
+   "kimlik": "m-016086",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1876-05-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1876-01-01",
+   "gun": "Mayıs 1876"
+  },
+  {
+   "kimlik": "m-016194",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1879-08-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Mısır hükümeti, İngiliz baskısı ve Hidiv Tevfik'in Efgânî'nin gençlik üzerindeki etkisinden duyduğu kaygı üzerine 26 Ağustos 1879'da resmî bir bildiriyle onu gizli bir cemiyetin başkanı ilan edip halkla temasını yasakladı ve sınır dışı etti. Sekiz yıllık Kahire dönemi böyle sona erdi, ama Efgânî'nin buradaki dersleri ve kurduğu ağ, en yakın öğrencisi Muhammed Abduh üzerinden Mısır'ın reform hareketine kalıcı bir miras bıraktı."
+  },
+  {
+   "kimlik": "m-010203",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1490-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kāsım Han'ın ardından kardeşi Abdülkerim Han 1504'e kadar hüküm sürdü. Kardeşinin devriyle birlikte bu dönem, hanlığın sulh ve sükûn içinde yaşadığı en uzun devirdir; Mengli Giray'ın 1502'de Saray'ı yıkmasından sonra Astarhan yirmi yıla yakın Kırım nüfuzu altında kaldı."
+  },
+  {
+   "kimlik": "m-011256",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1554-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1554-01-01",
+   "d": "Kazan'ı yıkma emeline 1552'de ulaşan Rus Çarı IV. İvan, daha önce kendisine sığınmış olan Şeyh Haydar Han'ın oğlu Derviş Han'ı Temmuz 1554'te Astarhan hükümdarı yaptı; yeni han 9 Temmuz'da Moskova ile anlaşma imzaladı. Kukla han yoluyla ilhak, Kazan'da denenip başarısız olan yöntemin burada tekrarıdır; iki yıl sonra hanlık doğrudan işgal edilecektir."
+  },
+  {
+   "kimlik": "m-011761",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1586-07-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Ruslar Tara yakınına yerleşti; Tümen ve Tobolsk kuruldu",
+   "b": "Ruslar Çimgi-Tura yakınında Tümen'i kurdu",
+   "d": "Rus askerleri 29 Temmuz 1586'da, Tatarların Çimgi-Tura dedikleri şehrin yanına yerleşti ve burada Tümen'i kurdu; Tobolsk ertesi yıl, 1587'de kuruldu. Küçüm Han ile rakibi Sayedek'in çatışması bu yerleşmeyi kolaylaştırdı."
+  },
+  {
+   "kimlik": "m-011913",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1598-01-02",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Tevekkel Han Buhara önünde II. Abdullah'a yenildi",
+   "b": "Tevekkel Han'ın Buhara kuşatması kırıldı",
+   "d": "Tevekkel Han II. Abdullah Han'ın ölümünün ardından Buhara'yı kuşattı. Son Şeybânî hükümdarı Pîr Muhammed'i destekleyen Bâkī Muhammed, Kazak kuvvetlerini geri çekilmeye mecbur etti ve kendisine Semerkant valiliği verildi. Kazakların Mâverâünnehir'e uzanan ilerleyişi burada durdu."
+  },
+  {
+   "kimlik": "m-013430",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1731-10-10",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Han Şûrası — Rus himayesi reddedildi ama kale izni verildi",
+   "b": "Han Şûrası Rusya ile barışı seçti; bazı beyler sadakat sözü verdi ve kale izni çıktı"
+  },
+  {
+   "kimlik": "m-015246",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1837-11-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Küçük cüzden ayrılan Bökey Ordası'nda, Rus taraftarı Cihangir Han'ın halka ait otlakları bazı şahıslara satması ve Ural hattında yeni kalelere izin vermesi üzerine Berş boyu önderi İsatay Tayman ayaklandı. 15 Kasım 1837'deki ilk savaş Kazakların lehine sonuçlandı. Aynı yıl orta cüzde Kenasarı, küçük cüzde İsatay ayaklandı; iki hareket birleşemedi."
+  },
+  {
+   "kimlik": "m-012815",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1680-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1682-01-01",
+   "eski_b": "Galdan Han Kâşgar'ı ve bütün Moğolistan'ı fethetti",
+   "b": "Galdan Han Kâşgar ve Yarkent'i aldı",
+   "d": "Cungar Hanlığı'nın önemli hükümdarlarından Galdan Han, 1679'da Hami ile Turfan'ı aldıktan sonra 1680'de Kâşgar, Yarkent ve Hoten'i hâkimiyetine soktu, Yarkent Hanı İsmâil'i esir etti. Tarım havzasının hanlıkları böylece Cungar tâbiiyetine girdi."
+  },
+  {
+   "kimlik": "m-015866",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1866-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1867-01-01",
+   "eski_b": "Yâkub Beg kendini atalık Gazi ba-devlet ilân etti",
+   "b": "Yâkub Beg Büzürg Han'ı tutuklayıp Kâşgar'ın hükümdarı oldu",
+   "d": "Yâkub Beg, adına savaştığı Büzürg Han'ı 1866 baharında bertaraf edip Kâşgar'da hükümdarlığı kendi üstüne aldı. «Atalık gazi» unvanını ona Buhara emîri verdi. Çağdaşlarına göre Orta Asya'da ilk defa yarı modern bir devlet kurulmuştu."
+  },
+  {
+   "kimlik": "m-016121",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1877-05-16",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Çin'in Mançu hükümetinin General Zuo Zongtang ve General Liu Cintang kumandasında yolladığı ordu Ağustos 1876'da Urumçi'yi aldı ve 1877 baharında Kâşgar'a doğru ilerledi; Aksu etrafındaki Davançıng Geçidi civarında şiddetli çarpışmalar oldu. Sayıca üstün düşman karşısında geri çekilmek zorunda kalan Yâkub Beg antlaşma teklifi gönderdi. Çinliler 16 Mayıs 1877'de Turfan'ı da ele geçirdiler."
+  },
+  {
+   "kimlik": "m-013028",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1697-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Sevang Rabdan tahta çıktı — Taşkent dahil bütün Orta Asya",
+   "b": "Sevang Rabdan bütün Cungar yurduna hâkim oldu",
+   "d": "Galdan'ın 1697'de ölmesiyle Sevang Rabdan (ö. 1727) bütün Cungar otlaklarına hâkim oldu. Onun ve oğlu Galdan Sereng'in (1727-1745) devrinde devlet en geniş sınırlarına ulaştı; Taşkent 1723'te alındı."
+  },
+  {
+   "kimlik": "m-010444",
+   "dosya": "data/kronoloji_ozbek.js",
+   "t": "1507-05-20",
+   "alanlar": [
+    "gun",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1507-01-01",
+   "gun": "Mayıs 1507 (Herat: 20 Mayıs)",
+   "d": "Şeybânî Muhammed Han, son Timurlu hükümdarı Hüseyin Baykara'nın ölümünün ardından Herat'ı alarak Horasan'ı hâkimiyetine kattı; Timurlu devletinin son kalıntısı da böylece ortadan kalktı ve Şeybânî devleti Mâverâünnehir'den Horasan'a kadar uzanan bir güç hâline geldi. Horasan'ın öteki şehirlerinde Timurlu mirzalarıyla savaş 1507 yazında da sürdü."
+  },
+  {
+   "kimlik": "m-011011",
+   "dosya": "data/kronoloji_ozbek.js",
+   "t": "1538-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Ubeydullah, komşu Yadigâroğulları Hanlığı'nın (Hîve) topraklarına girip bölgeyi geçici olarak ele geçirdi; işgal kalıcı olmadı ve bir yıl içinde Hîve hanları bölgeyi geri aldı. Bu, iki Özbek hanlığı arasında üç asır sürecek rekabetin ilk büyük çatışmasıydı."
+  },
+  {
+   "kimlik": "m-013698",
+   "dosya": "data/kronoloji_ozbek.js",
+   "t": "1762-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1758-01-01",
+   "eski_b": "Erdene Bey döneminde sınırların genişlemesi",
+   "b": "Erdene Bey Oş ve güney Kırgız topraklarına sefer etti",
+   "d": "Hokand hükümdarı Erdene Bey 1762'de Oş yöresine girdi, ancak Çin valisinin uyarısı üzerine birliklerini geri çekti. Hokand'ın güney Kırgız yurdunu alma girişimleri yaklaşık altmış yıl sonuç vermedi."
+  },
+  {
+   "kimlik": "m-013958",
+   "dosya": "data/kronoloji_ozbek.js",
+   "t": "1779-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Buhara Hanı Ebu'l-Gazi Han, Molla İrnazar Maksutov'u Osmanlı payitahtına elçi olarak gönderdi. 1779'da yola çıkan heyet Rusya üzerinden ilerledi ve 27 Ekim 1780'de İstanbul'a girdi. Bu, Mangıtların 1785'te iktidarı almasından hemen önceki son Canoğulları-Osmanlı temasıydı."
+  },
+  {
+   "kimlik": "m-017689",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1922-03-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "İngiltere'nin 28 Şubat 1922'de Mısır'ı tek taraflı bağımsız ilân etmesinin ardından Sultan Ahmed Fuâd 15 Mart 1922'de kral unvanını aldı. Sudan ile 1899 Kondominyum Antlaşması ve 1902 idarî düzeltmesine dayanan sınır DEĞİŞMEDİ; Sudan'ın kendisi teoride hâlâ İngiliz-Mısır ortak yönetimindeydi (fiilen İngiliz kontrolünde)."
+  },
+  {
+   "kimlik": "m-016575",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1899-01-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Mehdî Devleti'nin İngiliz-Mısır ordularınca yıkılmasından sonra 19 Ocak 1899'da Kahire'de imzalanan antlaşmayla Sudan'ın kontrolü nominal Osmanlı/Mısır ortaklığına rağmen fiilen İngiltere'nin eline geçti. Bu antlaşma Mısır (o sırada hâlâ Osmanlı'ya tâbi Kavalalı Hanedanı, Britanya himayesinde) ile Sudan arasında bir kondominyum hattı yarattı — bu hat 1902'de idarî olarak düzeltildi ve 1923'e kadar (ve bugüne, ihtilaflı biçimde) sürdü."
+  },
+  {
+   "kimlik": "m-010919",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1533-07-22",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Hafsîler'e bağlı Kostantîne bölgesinde Osmanlılar 940 (1533-34) yılında garnizon kurarak tam hâkimiyet sağladı."
+  },
+  {
+   "kimlik": "m-011624",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1577-03-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Evlâd-ı Muhammed'in elindeki Fizan 985 (1577) yılında Osmanlı hâkimiyetine girdi."
+  },
+  {
+   "kimlik": "m-949801",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1911-05-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Nisan 1911 sonundan beri Mehdiye yakınındaki Kenitra'da toplanan Fransız birlikleri 11 Mayıs'ta yürüyüşe geçti, 21 Mayıs'ta Fas şehrine girdi ve 8 Haziran'da Miknâs'ı aldı. Topraklar hukuken Fas Sultanlığı'nda kaldı. Ağır vergilere ve yabancı nüfuzuna karşı ayaklanan kabileler başşehre kadar ilerleyince Sultan Abdülhafîz Fransa'dan yardım istemişti; harekât İkinci Fas (Agadir) Krizi'ni tetikledi."
+  },
+  {
+   "kimlik": "m-949802",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1911-06-08",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Fransızların Fas şehrine girmesinden kısa süre sonra İspanyollar Arâiş'e asker çıkardı, şehri ve Kasrülkebîr'i işgal etti. Topraklar hukuken Fas Sultanlığı'nda kaldı. İspanya bu adımı 1904 antlaşmasına dayandırdı."
+  },
+  {
+   "kimlik": "m-016830",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1912-03-30",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "30 Mart 1912'de Fes'te Sultan Abdülhafîz ile Fransa temsilcisi Eugène Regnault arasında imzalanan antlaşma Fransız himayesinin hukuki temelini kurdu; Selâ ve Rabat'ın 19 Temmuz 1911'den beri süren Fransız işgali himaye rejimine döndü."
+  },
+  {
+   "kimlik": "m-594002",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1355-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Cenevizliler şehri hileyle alıp yağmaladı; beş ay sonra Kābis ve Cerbe hâkimi Ahmed b. Ali el-Mekkî'ye sattı. Emîr Sâbit ile kardeşi Ammâr şehirden kaçtı."
+  },
+  {
+   "kimlik": "m-953015",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1818-06-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Peşva teslim oldu; Dhâr İngiliz himayesine giriyor",
+   "b": "Peşva II. Baci Rao İngilizlere teslim oldu",
+   "d": "Üçüncü İngiliz-Maratha Savaşı, Peşva II. Baci Rao’nun teslimiyle bitti."
+  },
+  {
+   "kimlik": "m-991400",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1819-01-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "yeni": true,
+   "b": "Dhâr devleti antlaşmayla İngiliz himayesine girdi",
+   "d": "Yağmalarla küçülen Dhâr devleti 10 Ocak 1819'da İngilizlerle antlaşma yaptı. Raca Ramçandar Rao Puar İngiliz himayesini kabul etti; devlet kaybettiği birkaç bölgeyi geri aldı."
+  },
+  {
+   "kimlik": "m-945008",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1512-04-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Ubeydullah Han Buhara yakınındaki savaşta Babür’ü yendi. Semerkant’ta sekiz ay hüküm süren Babür, yenilginin ardından şehri bırakıp Hisar’a çekildi."
+  },
+  {
+   "kimlik": "m-945018",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1723-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Cungar orduları 1723’te ansızın Kazak topraklarına girdi. Sayram, Türkistan ve Taşkent’i işgal ettiler; Kazak boyları batıya ve güneye göçtü. Kazaklar başlangıçta direndilerse de Cungarlar önce Büyük Cüz’ü, ardından Orta Cüz’ü hâkimiyetleri altına aldı."
+  },
+  {
+   "kimlik": "m-946020",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1309-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Ögedey ulusu dağıldı, İmil ile Cungarya Çağataylılara kaldı",
+   "b": "Ögedey ulusu dağıldı: İmil ile batı toprakları Çağataylılara, Altay ile İrtiş Yuan'a geçti",
+   "d": "Kaydu’nun oğlu Çapar yenilince Ögedey soyunun ulusu son buldu. Kaydu’nun İmil ırmağı çevresinde topladığı bozkır Çağatay hanlarının eline geçti; Ögedey soyunun asıl yurdu olan Altay ve İrtiş ise Yuan’a katıldı."
+  },
+  {
+   "kimlik": "m-010287",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1497-09-17",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Terk edilmiş ve yıkılmış Melilla, Medina Sidonia Dükü adına Pedro de Estopiñán tarafından çatışmasız alındı. Resmî gün 17 Eylül'dür; bu gün 18. yüzyıl yazarlarından gelir, çağdaş kronikçi yalnız eylül der."
+  },
+  {
+   "kimlik": "m-015766",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1862-06-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "1859 Tetuan Sözleşmesi ve 1861 Madrid Antlaşması'nın genişlettiği Melilla sınırı Tanca'da imzalanan demarkasyon akdiyle yerinde işaretlendi. İspanya hükümeti belgeleri akdi 21 Haziran, dönemin basını 26 Haziran 1862'ye tarihler."
+  },
+  {
+   "kimlik": "m-016473",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1894-03-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "İspanya ile Fas, Melilla çevresindeki sınır ve tarafsız bölge düzenini Merakeş'te imzalanan sözleşmeyle bağladı. Hattın dayanağı 1859 Tetuan Sözleşmesi, 1862 Tanca demarkasyon akdi ve 1891 yeniden işaretleme akdidir; İspanya hükümeti bugünkü sınırı bu belgelerin tamamına dayandırıyor."
+  },
+  {
+   "kimlik": "m-014243",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1794-10-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Devrim savaşlarında Fransız birlikleri 23 Ekim 1794'te Terneuzen ve Hulst'a girdi. 1795 Lahey Antlaşması Staats-Vlaanderen'i Fransa'ya bıraktı; Terneuzen'deki işgal 2 Şubat 1814'e kadar sürdü."
+  },
+  {
+   "kimlik": "m-011592",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1574-09-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Koca Sinan Paşa Tunus’u geri aldı; Hafsîler sona erdi; Osmanlı eyaleti — Kartaca",
+   "b": "Koca Sinan Paşa Tunus’u geri aldı; Hafsîler sona erdi; Osmanlı eyaleti",
+   "d": "Kartaca, Hafsîler'in elinden çıkıp Tunus Ocağı'na geçti."
+  },
+  {
+   "kimlik": "m-016223",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1881-05-12",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Tunus beyi 12 Mayıs 1881'de Fransa ile Bardo Antlaşması'nı imzaladı ve beylik Fransız himayesine girdi. Kartaca da beyliğin toprağıydı."
+  },
+  {
+   "kimlik": "m-018623",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1956-03-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "20 Mart 1956'da Tunus Fransız himayesinden çıkıp Hüseynî hânedanı yönetiminde bağımsız bir krallık oldu. Kartaca da bu krallığın toprağıydı."
+  },
+  {
+   "kimlik": "m-018682",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-09-26",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Yemen'de Zeydî imamlık darbeyle devrildi ve Yemen Arap Cumhuriyeti ilan edildi; Sana, Taiz, Hudeyde, Sa'de ve Zebîd cumhuriyete geçti.",
+   "b": "Yemen'de Zeydî imamlık darbeyle devrildi ve Yemen Arap Cumhuriyeti ilan edildi; Sana, Taiz, Hudeyde ve Zebîd cumhuriyete geçti."
+  },
+  {
+   "kimlik": "m-018726",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1969-09-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Libya'da Serbest Subaylar darbesi: Senusi monarsisi yikildi, Libya Arap Cumhuriyeti kuruldu",
+   "b": "Libya'da Serbest Subaylar darbesi: Senûsî monarşisi yıkıldı, Libya Arap Cumhuriyeti kuruldu",
+   "d": "Kaddafi önderliğindeki Serbest Subaylar, Kral İdrîs Türkiye'deyken yönetime el koydu; Devrim Komuta Konseyi monarşiyi kaldırıp Libya Arap Cumhuriyeti'ni ilan etti. Bu darbeyle Bingazi, Derne, Merc, Beyzâ, Tobruk, Tulmeyse ve Ayn el-Ğazâle dahil Libya'nın tamamı Libya Arap Cumhuriyeti'ne geçti."
+  },
+  {
+   "kimlik": "m-018732",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1971-09-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Birlesik Arap Cumhuriyeti adi birakildi, Misir Arap Cumhuriyeti adini aldi",
+   "b": "Birleşik Arap Cumhuriyeti adı bırakıldı, Mısır Arap Cumhuriyeti adı alındı",
+   "d": "Sedat yönetimi Eylül 1971 başında ülkenin Mısır Arap Cumhuriyeti adını alacağını Kahire Radyosu'ndan duyurdu; ad, 11 Eylül 1971 referandumuyla kabul edilen anayasayla hukuken değişti."
+  },
+  {
+   "kimlik": "m-018758",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1976-02-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "14 Kasım 1975 Madrid Bildirgesi (İspanya-Fas-Moritanya) İspanyol varlığının en geç 28 Şubat 1976'da bitmesini öngörüyordu; İspanya'nın BM daimi temsilcisi 26 Şubat 1976 tarihli mektupla (A/31/56-S/11997) hükûmetinin 'bugün itibarıyla' Bölge'deki varlığına kesin son verdiğini ve idare sorumluluğunu üstlenmediğini bildirdi. La Agüera'da fiilî el değişimi daha erkendi: İspanyol sivilleri 6 Kasım 1975'e dek tahliye edildi, kenti önce Polisario aldı, Moritanya kuvvetleri 10-22 Aralık 1975 savaşlarında (ilerleme 20 Aralık) aldı. Villa Cisneros'ta son İspanyol bayrağı 11-12 Ocak 1976'da indirildi. 26 Şubat, İspanyol varlığının resmen sona erdiği gündür."
+  },
+  {
+   "kimlik": "m-018759",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1976-04-14",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Moritanya ile Fas, Rabat'ta 14 Nisan 1976'da 'Moritanya İslam Cumhuriyeti ile Fas Krallığı arasındaki devlet sınır çizgisine dair sözleşme'yi imzaladı (BM kaydı No. 15406, 9 Şubat 1977'de tescil; yürürlük 10 Kasım 1976, BM Deniz Hukuku veritabanına göre). Sınır 24. paralel kıyısından 23. paralel-13. batı meridyeni kesişimine uzanır; kuzey üçte iki Fas'a, Río de Oro'nun güneyi Moritanya'ya (Tiris el-Garbiyye) kaldı. Sözleşme Rabat'ta imzalandı. Hukuken tartışmalıdır (BM Hukuk İşleri 2002 görüşü egemenlik devrinin olmadığını söyler)."
+  },
+  {
+   "kimlik": "m-018772",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-08-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Moritanya 10 Ağustos 1979'da Polisario ile Cezayir'de barış imzalayıp Sahra'daki iddialarından vazgeçti; Fas birlikleri 11-12 Ağustos'ta Dahla'yı ve bölgeyi devraldı. Moritanya 14 Ağustos'ta işgali protesto edip 15 Ağustos'ta çekilmeyi duyurdu."
+  },
+  {
+   "kimlik": "m-018788",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1983-06-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Addis Ababa Anlaşması (27 Şubat 1972) ile kurulan Güney Sudan Özerk Bölgesi, Cafer Numeyri yönetimince 5 Haziran 1983'te kaldırıldı; güney eyaletlere bölündü. Bu adım İkinci Sudan İç Savaşı'nın nedenlerinden sayılır. Juba bölgenin başkentiydi."
+  },
+  {
+   "kimlik": "m-039420",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1992-05-08",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "8-9 Mayıs 1992'de Karabağ Ermeni güçleri, bölgedeki Azerî nüfuslu son şehir olan Şuşa'yı ele geçirdi. Şehir 2000 yılında da Dağlık Karabağ Cumhuriyeti'nin fiilî denetimindeydi; bu yönetimi hiçbir devlet tanımadı."
+  },
+  {
+   "kimlik": "m-018877",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "2000-02-06",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Vekil Rusya Devlet Başkanı Putin, 6 Şubat 2000'de Grozni'nin son direniş bölgesi Zavod'un temizlendiğini ve şehrin denetiminin alındığını ilan etti (çatışma 4-5 Şubat'ta); Mashadov ve Çeçen güçler dağlara çekildi. Gudermes 12 Kasım 1999'da, Urus-Martan 8 Aralık 1999'da daha önce elden çıkmıştı. İçkerya hükümeti sürgünde ve gerilla olarak sürdü."
+  },
+  {
+   "kimlik": "m-016938",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1913-11-17",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "İngiltere ve Rusya'nın aracılığıyla imzalanan İstanbul Protokolü Osmanlı–İran sınırını baştan sona tarif etti. Şattülarap'ı (Muhammere bölgesi hariç) Osmanlı egemenliğinde bıraktı. Dört devletin komisyonu Kasım 1913 – Ekim 1914 arasında hattı direklerle işaretledi. Bu madde hattın bugünkü Irak kesimini anlatır."
+  },
+  {
+   "kimlik": "m-014707",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1813-10-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "1804–1813 Rus-İran savaşının sonunda imzalanan Gülistan Antlaşması (md. II) ile İran Gence, Şeki, Şirvan, Bakü, Karabağ, Derbend, Kuba ve Talış hanlıklarını Rusya'ya bıraktı. Revan ve Nahçıvan hanlıkları İran'da kaldı. İmza günü 24 Ekim 1813'tür. Bu antlaşmayla Dağıstan (Tarki, Agrahan), Şirvan hanlığı (Şamahı) ve Karabağ hanlığı (Şuşa, Berde) Rusya'ya bırakıldı. 1804’ten beri Rus garnizonunda olan Gümrü de bu günden Rusya’dadır."
+  },
+  {
+   "kimlik": "m-015028",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1828-02-22",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "1826–1828 savaşını bitiren Türkmençay Antlaşması (md. IV) ile Revan ve Nahçıvan hanlıkları Rusya'ya geçti. Aras nehri Hazar'ın batısında iki devletin sınırı oldu. Rusya'ya Abbasabad karşısında Aras'ın sağ kıyısında bir köprübaşı bırakıldı; burası 1893'e kadar Rusya'da kaldı. Antlaşmanın günü eski Rus takvimiyle 10 Şubat, bugünkü takvimle 22 Şubat 1828'dir."
+  },
+  {
+   "kimlik": "m-015940",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1869-12-13",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Rusya'nın Hazar ötesindeki ilerleyişi İran sınırına dayanınca 13 Aralık 1869 tarihli anlaşma aşağı Atrek'i, Hazar kıyısından doğuya yaklaşık 30 millik bir kesimde, iki devletin sınırı olarak tanıdı."
+  },
+  {
+   "kimlik": "m-013433",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1732-02-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Nâdir'in Ruslara karşı yürüttüğü mücadele sonunda Şubat 1732’de Reşt Antlaşması imzalandı."
+  },
+  {
+   "kimlik": "m-013702",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1759-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kuba Hanı Feth Ali Han, 1759'da Salyan Sultanlığı'nı egemenliği altına aldı ve Muğan bozkırından bazı Şahsevenleri hanlığına yerleştirdi. Salyan ve Mahmudâbâd bu yıldan Feth Ali'nin ölümüne (1789) kadar Kuba'ya bağlı kaldı."
+  },
+  {
+   "kimlik": "m-013719",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1760-08-12",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Urmiye, Afşar valisi Feth Ali Han'ın elindeyken 1174'te (1760) yedi ay süren bir kuşatmanın sonunda Kerim Han Zend tarafından ele geçirildi."
+  },
+  {
+   "kimlik": "m-013746",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1763-02-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kerim Han Zend Azerbaycan'a ilerleyerek Afşar ve Dünbülî kuvvetlerini sırayla yendi; Şubat 1763'te Tebriz'i aldı. Tebriz, Hoy, Selmâs, Merend, Erdebil, Ahar, Sarâb, Mâku ve Halhâl 1779'daki ölümüne kadar Zend hâkimiyetinde kaldı."
+  },
+  {
+   "kimlik": "m-013797",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1768-06-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Şamahı'da 1765'te başlayan çarpışmalar, 1768 Haziranında Şamahı Hanlığı'nın Kuba ve Şeki hanlıkları arasında paylaşılmasıyla sonuçlandı. Şeki hanı Şemâhî'nin tamamını almak için giriştiği mücadelede yenildi ve Şemâhî Kuba Hanı Feth Ali'nin eline geçti."
+  },
+  {
+   "kimlik": "m-014090",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1789-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kuba Hanı Feth Ali Han 1789'da öldü; yerine oğlu Ahmed Han (sonradan Şeyh Ali) geçince Osmanlı'ya sığınmış olan Esger, Kasım ve Mustafa Bey, Şeki Hanı Muhammed Hasan Han'ın yardımıyla Şirvan'ı zaptetti. Şamahı Kuba'dan çıkıp Şirvan Hanlığı'na (Mustafa Han) geçti; Salyan ve Mahmudâbâd'ın Kuba bağı da bu yılda sona erdi."
+  },
+  {
+   "kimlik": "m-014119",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1790-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Tebriz, 1790'da Ağa Muhammed Han tarafından Kaçar hâkimiyetine alındı; Merend de aynı yerel yönetim çevresinde Kaçar'a bağlandı. Dünbülîler yine de 1792'ye kadar bölgede güçlü kaldı."
+  },
+  {
+   "kimlik": "m-014145",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1791-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Kaçar hânedanının kurucusu Ağa Muhammed Han 1205'te (1790-91) Azerbaycan'da hâkimiyetini ilan etti; Dünbülîler 1205/1792'de ona itaat teklif ederek özerk dönemi kapattı ve bölgesel valiliğe yükseldi. Hoy, Selmâs, Erdebil, Urmiye, Ahar, Sarâb, Mâku ve Halhâl Kaçar hâkimiyetine girdi."
+  },
+  {
+   "kimlik": "m-014247",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1795-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Ağa Muhammed Han 1795'te kardeşi Ali Kulı'yı 20.000 kişilik bir ordu ile Revan'a gönderdi ve burayı aldırdı; Revan hanları Gürcü bağımlılığından çıkıp Kaçar'a tâbi oldu."
+  },
+  {
+   "kimlik": "m-014285",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1796-05-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Rusya'nın 1796 İran seferinde Katerina'nın gönderdiği ordu Mayıs 1796'da Derbend'i işgal etti; Kuba Hanı Şeyh Ali Han teslim olmak zorunda kaldı ve şehre Ruslarca onun kız kardeşi Peri-Cihan Hanım hâkim atandı. Rus kuvvetleri Şubat 1797'de Kafkasya'dan çekildi."
+  },
+  {
+   "kimlik": "m-014300",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1797-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Bağımsız bir hanlık olan Nahçıvan, 1797'den başlayarak Rusya'nın ilhakına kadar İran'a bağımlı hâle geldi; Nahçıvan şehri İran'ın şehirlerinden biri oldu ve hanlık Kengerli ulusunun ileri gelenlerince yönetilmeye devam etti."
+  },
+  {
+   "kimlik": "m-014831",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1819-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Ca'fer Kulı Han'ın oğlu İsmâil Han'ın ölümünden (1819) sonra Ermolov Şeki'yi ayrı bir eyalet olarak Rusya'ya ilhak etti; Şeki Hanlığı sona erdi."
+  },
+  {
+   "kimlik": "m-014902",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1822-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Gülistan Antlaşması (1813) ile Karabağ Ruslar'a bırakılmış, hanlık 1822'de çarın fermanıyla lağvedilmiştir; Karabağ doğrudan Rus idaresine girdi."
+  },
+  {
+   "kimlik": "m-232974",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1920-04-22",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Japon kuvvetleri Aleksandrovsk'a çıktı (Kuzey Sahalin işgali)",
+   "b": "Japon kuvvetleri Aleksandrovsk'a çıktı (Kuzey Sahalin işgalinin başlangıcı)"
+  },
+  {
+   "kimlik": "m-008311",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1340-06-27",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Ahlat: ilhanlı devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Ahlat: ilhanlı devleti hâkimiyeti sona erdi",
+   "d": "Ahlat bu tarihte İlhanlı Devleti'nin hâkimiyetinden çıktı."
+  },
+  {
+   "kimlik": "m-010369",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1501-07-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Ahlat, Alamut: safevî devleti (iran) hâkimiyeti başladı (öncesi kaynakta belirsiz)",
+   "b": "Ahlat, Alamut: safevî devleti (iran) hâkimiyeti başladı",
+   "d": "Ahlat ve Alamut Safevî Devleti'nin (İran) hâkimiyetine girdi."
+  },
+  {
+   "kimlik": "m-010951",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1535-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Ahlat: Osmanlı Devleti hâkimiyetine girdi — «Ahlat, Adilcevaz ve Erciş, Irakeyn Seferi (1533-1535) sonunda Kanûnî Sultan Süleyman…»",
+   "b": "Ahlat: Osmanlı Devleti hâkimiyetine girdi",
+   "d": "Ahlat, Irakeyn Seferi (1533-1535) sonunda Osmanlı topraklarına katıldı."
+  },
+  {
+   "kimlik": "m-010593",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1516-08-24",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Harran: Osmanlı Devleti hâkimiyetine girdi — «1516 yılında Osmanlılar Mercidâbık Muharebesi’nden sonra bölgeyi Memlükler’den aldılar»",
+   "b": "Harran: Osmanlı Devleti hâkimiyetine girdi",
+   "d": "Harran, 1516'da Mercidâbık Muharebesi'nden sonra Memlükler'den alınarak Osmanlı hâkimiyetine girdi."
+  },
+  {
+   "kimlik": "m-013483",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1736-03-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Alamut: safevî devleti (iran) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Alamut: safevî devleti (iran) hâkimiyeti sona erdi",
+   "d": "Alamut bu tarihte Safevî Devleti'nin (İran) hâkimiyetinden çıktı."
+  },
+  {
+   "kimlik": "m-008495",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1353-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Meyyâfârikīn: ilhanlı devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Meyyâfârikīn: ilhanlı devleti hâkimiyeti sona erdi",
+   "d": "Meyyâfârikīn bu tarihte İlhanlı Devleti'nin hâkimiyetinden çıktı."
+  },
+  {
+   "kimlik": "m-010454",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1507-05-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Meyyâfârikīn: safevî devleti (iran) hâkimiyeti başladı (öncesi kaynakta belirsiz)",
+   "b": "Meyyâfârikīn: safevî devleti (iran) hâkimiyeti başladı",
+   "d": "Meyyâfârikīn bu tarihte Safevî Devleti'nin (İran) hâkimiyetine girdi."
+  },
+  {
+   "kimlik": "m-010571",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1515-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Meyyâfârikīn: Osmanlı Devleti hâkimiyetine girdi — «şehir 921’de (1515) Mardin’in güneyinde vuku bulan Koçhisar savaşının ardından kesin…»",
+   "b": "Meyyâfârikīn: Osmanlı Devleti hâkimiyetine girdi",
+   "d": "Meyyâfârikīn, 1515'te Koçhisar savaşının ardından Osmanlı hâkimiyetine girdi."
+  },
+  {
+   "kimlik": "m-010594",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1516-09-27",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Remle ve Şeyzer Memlûk Sultanlığı'ndan Osmanlı Devleti'ne geçti."
+  },
+  {
+   "kimlik": "m-011148",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1548-08-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1548-02-23",
+   "eski_b": "Saluzzo: Saluzzo Markizliği → Fransa Krallığı",
+   "b": "Saluzzo Markizliği Fransa'ya bağlandı",
+   "d": "Markizliğin komünleri 1 Ağustos 1548'de Saluzzo'da toplanıp Fransa Kralı II. Henri'yi hükümdar olarak çağırdı. Markizlik ertesi yıl Dauphiné'ye katıldı."
+  },
+  {
+   "kimlik": "m-008492",
+   "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
+   "t": "1353-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Gîlân'da (Lâhîcan, Bender Enzeli, Reşt) İlhanlı hâkimiyeti sona erdi (devralan künyeli tek bir sahip bulunamadı)",
+   "b": "Gîlân'da (Lâhîcan, Bender Enzeli, Reşt) İlhanlı hâkimiyeti sona erdi",
+   "d": "İlhanlı Devleti 1353'te son buldu. Gîlân bu yıllarda yerel hânedanların elindeydi; Kârkiyâ hânedanı 1371'de kuruldu."
+  },
+  {
+   "kimlik": "m-008493",
+   "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
+   "t": "1353-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Mâzenderan'da (Sârî, Âmül, Bârfurûş, Eşref) İlhanlı hâkimiyeti sona erdi (devralan künyeli bir sahip yok)",
+   "b": "Mâzenderan'da (Sârî, Âmül, Bârfurûş, Eşref) İlhanlı hâkimiyeti sona erdi",
+   "d": "İlhanlı Devleti 1353'te son buldu. Mâzenderan'da yerel hâkim Kiyâ Efrâsiyâb hüküm sürüyordu; Mar'aşî seyyidleri 1359'da Âmül'ü aldı."
+  },
+  {
+   "kimlik": "m-016343",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1886-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Tunus'un 1881'de Fransız himayesine girmesinden beş yıl sonra Fransa ile Osmanlı Devleti, Tunus ile Trablusgarp vilayeti arasındaki sınırı Akdeniz kıyısından başlayarak iç kesimde kısa bir mesafe boyunca belirledi."
+  },
+  {
+   "kimlik": "m-016442",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1892-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "İkinci bir Fransız–Osmanlı düzenlemesi Tunus ile Trablusgarp arasındaki sınırı öncekinden daha ayrıntılı biçimde ve iç kesimde Gadames'e kadar belirledi. Bugünkü sınırı çizen asıl belge 1910 Trablus Sözleşmesi'dir."
+  },
+  {
+   "kimlik": "m-016773",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1910-05-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Fransa ile Osmanlı Devleti arasında Trablus'ta imzalanan sözleşme, Tunus ile Trablusgarp vilayeti arasındaki sınırı Akdeniz'deki Ras Ecdir'den vadiler, sırtlar ve kuyular boyunca Gadames'in güneyine kadar tarif etti; Gadames'in batısındaki son kesim Cezayir sınırı oldu. Karma komisyon 1910-1911'de hattı 31'den 233'e kadar numaralı taşlarla işaretledi. Hat bugün de Libya–Tunus sınırıdır. Sözleşmenin günü kaynaklarda 12 ve 19 Mayıs olarak iki türlü geçer."
+  },
+  {
+   "kimlik": "m-943363",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1865-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Vali İsmâil Paşa'nın emriyle Beyaz Nil'deki köle ticaretini önlemek üzere Şilluk ülkesindeki Fâşoda'da bin kişilik bir ordugâh kuruldu. Mısır idaresi böylece Hartum'un güneyine, Beyaz Nil boyuna uzandı."
+  },
+  {
+   "kimlik": "m-943374",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1898-03-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Marchand'ın kolu Bahrülgazâl havzasında on merkezi tutuyordu: Tembura, Kojali, Rapides, Fort Desaix (Vav), Meşra er-Rek, Bahrülarab, Rumbek, Jur Ghattas, M'Bia ve Ayak."
+  },
+  {
+   "kimlik": "m-991401",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1840-07-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "yeni": true,
+   "b": "Hicaz Mısır idaresinden çıktı, doğrudan Bâbıâli'ye bağlandı: Mekke, Medine, Cidde, Tâif, Yenbu",
+   "d": "1813'ten beri Mehmed Ali Paşa'nın yönettiği Hicaz, Mısır meselesinin büyük devletlerin araya girmesiyle çözülmesi üzerine 1840'ta yeniden doğrudan Bâbıâli'ye bağlandı. Medine şeyhülharemi Osman Paşa Cidde valiliğine getirildi. Mekke emirliği kaldırılmadı: şerifler soyundan gelen emîr de vali gibi padişahça atanıyor, yetkiyi valiyle paylaşıyordu. Medine'yi şeyhülharemliği de yürüten bir muhafız yönetti.",
+   "gun": "1840 (günü bilinmiyor)"
+  },
+  {
+   "kimlik": "m-991402",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1917-12-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "yeni": true,
+   "b": "Hurma emîri Hâlid b. Lüvey İbn Suûd'a geçti",
+   "d": "Tâif'in doğusundaki Hurma vahasının halkının çoğu Vehhâbîliği benimsemişti. Emîr Hâlid b. Lüvey 1917 yazında Şerif Hüseyin'in emriyle Mekke'de hapsedildi, serbest kalınca bir süre Medine önünde Hüseyin'in oğlu Abdullah'ın yanında bulundu. Yılın sonuna doğru Şerif'ten ayrılıp İbn Suûd'a bağlandı. Hicaz kuvvetlerinin 1918'de vahayı geri alma girişimleri püskürtüldü; anlaşmazlık Mayıs 1919'da Türabe savaşına vardı.",
+   "gun": "1917 sonu (en geç Aralık)"
+  },
+  {
+   "kimlik": "m-016456",
+   "dosya": "data/kronoloji_sinir_sehir_yakin_dogu_balkan_1116.js",
+   "t": "1893-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "1871'den beri Osmanlı kazası olan Katar'da kaymakam Câsim Âl-i Sânî Osmanlı yöneticileriyle anlaşmazlığa düşerek isyan etti; Basra valisi Mehmed Hâfız Paşa 27 Şubat 1893'te donanmayla Katar sahillerine geldi. 25 Mart 1893'te Vecbe'de Câsim'in kuvvetleri Osmanlı birliğine ağır kayıp verdirdi. Osmanlı gemilerinin Devha'yı topa tutmasıyla isyan bastırıldı."
+  },
+  {
+   "kimlik": "m-015861",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1867-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Yâkub Beg Kuça'yı ele geçirdi; Döngen-Uygur hükümeti sona erdi",
+   "b": "Yâkub Beg Kuça'yı ele geçirdi; Kuça Hocaları (Râşidîn Hoca) yönetimi sona erdi",
+   "d": "Yâkub Beg 1866'da Hoten'i, 5 Haziran 1867'de Kuça'yı ele geçirdi. Aksu ve Karaşehir de Kuça Hocaları'ndan onun yönetimine geçti. 1868'de Turfan ve Kumul'u kendine bağladı."
+  },
+  {
+   "kimlik": "m-010457",
+   "dosya": "data/kronoloji_timurlu.js",
+   "t": "1507-05-20",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1507-05-24"
+  },
+  {
+   "kimlik": "m-017135",
+   "dosya": "data/olaylar.js",
+   "t": "1916-06-10",
+   "alanlar": [
+    "gun",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "gun": "10 Haziran 1916",
+   "d": "Mekke Emiri Şerif Hüseyin, İngilizlerle yürüttüğü gizli yazışmaların ardından bağımsız Arap krallığı vaadiyle ayaklandı; Hicaz demiryolu akınlara hedef oldu. Mekke 10 Haziran'da başlayan ayaklanmada isyancıların eline geçti, Ecyad Kalesi'ndeki son garnizon 7 Temmuz'a kadar dayandı; Tâif'teki Osmanlı garnizonu 22 Eylül'e, Medine'deki 10 Ocak 1919'a kadar dayandı. Fahreddin Paşa'nın Medine'yi mütarekeden sonrasına dek süren efsanevî savunması direnişin simgesi olarak kaldıysa da isyan, Filistin cephesindeki İngiliz ilerleyişiyle birleşerek Arap vilayetlerindeki Osmanlı hâkimiyetinin çözülüşünü hızlandırdı. Aynı tarihte elden çıkan diğer yerleşimler: Hurma, Türabe."
+  },
+  {
+   "kimlik": "m-018622",
+   "dosya": "data/olaylar_2s_1114_d5.js",
+   "t": "1956-03-02",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Fas'ın bağımsızlığı: Fransız himayesi sona erdi, Selâ ve Rabat Fas Krallığı'na kaldı",
+   "b": "Fas'ın bağımsızlığı: Fransız himayesi sona erdi",
+   "d": "2 Mart 1956'da imzalanan antlaşmayla 1912'den beri süren Fransız himayesi sona erdi; Fransız bölgesindeki bütün şehirler (Rabat, Selâ, Fes, Merakeş, Miknâs, Dârülbeyzâ, Agadir, Safi, Tâze, Vecde, Tarûdant ve ötekiler) bağımsız Fas'ın toprağı oldu. Kuzeydeki İspanyol himaye bölgesi (Tıtvân, Arâiş, Kasrülkebîr, Şefşâven) bu antlaşmanın dışındaydı: İspanya bağımsızlığı 7 Nisan 1956'da Madrid'de imzalanan ortak bildiriyle tanıdı (UNTS No. 22464). Tanca Ekim 1956'da birleşti.",
+   "yer": "Rabat, Selâ, Fes, Merakeş, Miknâs, Dârülbeyzâ, Agadir, Vecde ve Fransız himayesindeki öteki şehirler"
+  },
+  {
+   "kimlik": "m-010456",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1507-05-20",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1507-05-24"
+  },
+  {
+   "kimlik": "m-010605",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1516-06-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Portekiz'in Hint Okyanusu'ndaki baskısı karşısında Memlük Sultanı Kansu Gavri'nin Kızıldeniz'e gönderdiği donanma, erzak vermeyen Yemen Tâhirîlerine karşı harekete geçti. Hüseyin el-Kürdî komutasındaki Memlük kuvveti Zeydîlerin desteğiyle Zebîd'i ele geçirdi; Osmanlı asıllı denizci Selman Reis de seferdeydi. Şehir Memlük idaresine girdi; Yemen'de Osmanlı sultanı adına ilk tayin onayı 1519'dadır. Müttefik Osmanlı-Memlük ordusu şehri 20 Haziran 1516'da aldı; idare Memlük emîrlerinden Barsbay'a verildi."
+  },
+  {
+   "kimlik": "m-970101",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1458-06-28",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1458-01-01",
+   "gun": "28 Haziran 1458"
+  },
+  {
+   "kimlik": "m-017148",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1916-06-10",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1916-07-27",
+   "gun": "1916 (Eylül'den önce; günü bilinmiyor)"
+  },
+  {
+   "kimlik": "m-017591",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1920-10-06",
+   "alanlar": [
+    "gun",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1920-10-08",
+   "gun": "6 Ekim 1920",
+   "d": "Kızıl Ordu'nun 28-31 Ağustos 1920'de Buhara Emirliği'ni yıkıp Emir Alim Han'ı Doğu Buhara'ya kaçırmasının ardından, 6 Ekim'de toplanan kurultay hanlığı kaldırdı; Feyzullah Hocayev başkanlığında Buhara Halk Sovyet Cumhuriyeti ilân edildi."
+  },
+  {
+   "kimlik": "m-008218",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1333-09-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "İbn Battûta Harezm, Maveraünnehir ve Afganistan'dan İndus'a ulaşıyor",
+   "b": "İbn Battûta Harezm, Mâverâünnehir ve Horasan'dan Hindukuş'u aşıp İndus'a ulaşıyor",
+   "d": "Saray'dan Harezm, Buhara, Semerkant ve Herat'a geçen İbn Battûta Hindukuş'u aşıp Gazne ve Kâbil üzerinden İndus vadisine iner; Delhi Sultanlığı'na girer."
+  },
+  {
+   "kimlik": "m-232846",
+   "dosya": "data/olaylar_p0057.js",
+   "t": "1920-05-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Rus birlikleri, Bakü'nün işgalinden yaklaşık bir ay sonra Karabağ'a girdi."
+  },
+  {
+   "kimlik": "m-232871",
+   "dosya": "data/olaylar_p0057.js",
+   "t": "1922-04-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "20 Nisan 1922 kararnamesiyle merkezi Tskhinvali olan Güney Osetya Özerk Oblastı kuruldu; oblast Gürcistan Sovyet Sosyalist Cumhuriyeti'ne bağlıydı. Kararnameyi 24 Nisan'a tarihleyen kaynak da vardır."
+  },
+  {
+   "kimlik": "m-345013",
+   "dosya": "data/olaylar_postit_589.js",
+   "t": "1340-06-27",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Serbedârî emîri Mes‘ûd 741 (1340-41) yılında Nîşâbur’u ele geçirdi."
+  },
+  {
+   "kimlik": "m-345014",
+   "dosya": "data/olaylar_postit_589.js",
+   "t": "1342-02-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Togay Timur 1 Şubat 1342’de Gürgân nehri kıyısında yenildi; Serbedârîler ardından Damgan, Simnân ve Gürgân’ı ele geçirdi."
+  },
+  {
+   "kimlik": "m-345015",
+   "dosya": "data/olaylar_postit_589.js",
+   "t": "1353-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Mübârizüddin Muhammed 1 Kasım 1353’te (3 Şevval 754) Şîraz’a girdi; İncûlu Ebû İshak şehri terk edip İsfahan’a, oradan Luristan’a çekildi."
+  },
+  {
+   "kimlik": "m-588007",
+   "dosya": "data/olaylar_postit_595.js",
+   "t": "1786-03-12",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "d": "Ağa Muhammed Han 1786’dan itibaren İsfahan, Hemedan, Kazvin ve çevresini kapsayan Irâk-ı Acem’de hâkimiyetini yerleştirdi."
+  },
+  {
+   "kimlik": "m-026211",
+   "dosya": "data/devletler.js",
+   "t": "1747-06-20",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1747-06-19"
+  },
+  {
+   "kimlik": "m-025822",
+   "dosya": "data/devletler.js",
+   "t": "1669-09-06",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1669-09-27"
+  },
+  {
+   "kimlik": "m-024169",
+   "dosya": "data/devletler.js",
+   "t": "1378-01-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1387-01-01"
+  },
+  {
+   "kimlik": "m-024431",
+   "dosya": "data/devletler.js",
+   "t": "1423-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1424-01-01",
+   "eski_b": "İkinci İbrâhim Bey tahta çıktı, 40 yıllık istikrarlı ama Osmanlı'yla çatışmalı dönem başladı",
+   "b": "İkinci İbrâhim Bey tahta çıktı, kırk yılı aşan istikrarlı ama Osmanlı'yla çatışmalı dönem başladı"
+  },
+  {
+   "kimlik": "m-023984",
+   "dosya": "data/devletler.js",
+   "t": "1354-06-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1354-01-01"
+  },
+  {
+   "kimlik": "m-023796",
+   "dosya": "data/devletler.js",
+   "t": "1328-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1330-01-01",
+   "eski_b": "Demirhan Bey tahta çıktı",
+   "b": "Demirhan Bey, Karesi beyi olarak kaynaklarda ilk kez görülür"
+  },
+  {
+   "kimlik": "m-024162",
+   "dosya": "data/devletler.js",
+   "t": "1386-02-02",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Timur'un ordusu Luristan'ı harap etti; Burûcird yıkıldı, yerel reisler uçurumdan atıldı ve Horremâbâd kalesi yerle bir edildi (788 h./1386; hicrî yılın ilk günü alındı).",
+   "b": "Timur'un ordusu Luristan'ı harap etti; Burûcird yıkıldı, yerel reisler uçurumdan atıldı ve Horremâbâd kalesi yerle bir edildi (788 h./1386)."
+  },
+  {
+   "kimlik": "m-023865",
+   "dosya": "data/devletler.js",
+   "t": "1340-06-27",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Mes'ûd Nîşâbur'u ele geçirdi (741 h., mîlâdî yıl 1340-41; 1 Muharrem 741 = 27 Haziran 1340, hicrî yılın ilk günü alındı).",
+   "b": "Mes'ûd Nîşâbur'u ele geçirdi (741 h., mîlâdî yıl 1340-41)."
+  },
+  {
+   "kimlik": "m-023900",
+   "dosya": "data/devletler.js",
+   "t": "1344-05-15",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Mes'ûd, Rüstemdâr ve Mâzenderan'a yaptığı akında ani bir saldırıyla öldürüldü (745 h./1344; hicrî yılın ilk günü alındı).",
+   "b": "Mes'ûd, Rüstemdâr ve Mâzenderan'a yaptığı akında ani bir saldırıyla öldürüldü (745 h./1344)."
+  },
+  {
+   "kimlik": "m-023916",
+   "dosya": "data/devletler.js",
+   "t": "1346-05-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1346-01-01"
+  },
+  {
+   "kimlik": "m-023968",
+   "dosya": "data/devletler.js",
+   "t": "1351-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Hâce Ali, Yahyâ Kerrâbî ve Haydar b. Kassâb tarafından öldürüldü (752 h./1351; hicrî yılın ilk günü alındı).",
+   "b": "Hâce Ali, Yahyâ Kerrâbî ve Haydar b. Kassâb tarafından öldürüldü (752 h./1351)."
+  },
+  {
+   "kimlik": "m-024022",
+   "dosya": "data/devletler.js",
+   "t": "1361-05-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1361-01-01"
+  },
+  {
+   "kimlik": "m-024108",
+   "dosya": "data/devletler.js",
+   "t": "1379-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Hâce Ali, Emîr Velî'nin yardımıyla Sebzevâr'ı geri aldı (781 h./1379; hicrî yılın ilk günü alındı).",
+   "b": "Hâce Ali, Emîr Velî'nin yardımıyla Sebzevâr'ı geri aldı (781 h./1379)."
+  },
+  {
+   "kimlik": "m-023556",
+   "dosya": "data/devletler.js",
+   "t": "1285-03-09",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Melik Şemseddin Kert öldü; yerine torunu Fahreddin geçti (684 h./1285; hicrî yılın ilk günü alındı).",
+   "b": "Melik Şemseddin Kert öldü; yerine torunu Fahreddin geçti (684 h./1285)."
+  },
+  {
+   "kimlik": "m-023958",
+   "dosya": "data/devletler.js",
+   "t": "1350-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Ebû İshak Yezd'i dört ay kuşattı, kış yaklaşınca kuşatmayı kaldırıp Şîraz'a döndü (751 h./1350; hicrî yılın ilk günü alındı).",
+   "b": "Ebû İshak Yezd'i dört ay kuşattı, kış yaklaşınca kuşatmayı kaldırıp Şîraz'a döndü (751 h./1350)."
+  },
+  {
+   "kimlik": "m-023972",
+   "dosya": "data/devletler.js",
+   "t": "1352-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Ebû İshak'ın Kirman'a saldırısı ağır kayıplarla sonuçlandı (753 h./1352; hicrî yılın ilk günü alındı).",
+   "b": "Ebû İshak'ın Kirman'a saldırısı ağır kayıplarla sonuçlandı (753 h./1352)."
+  },
+  {
+   "kimlik": "m-023528",
+   "dosya": "data/devletler.js",
+   "t": "1282-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Üvey oğlu Soyurgatmış'ın tahta geçmesiyle Kutluğ Terken Hatun gücünü kaybetti ve Tebriz'de öldü (681 h./1282; hicrî yılın ilk günü alındı).",
+   "b": "Üvey oğlu Soyurgatmış'ın tahta geçmesiyle Kutluğ Terken Hatun gücünü kaybetti ve Tebriz'de öldü (681 h./1282)."
+  },
+  {
+   "kimlik": "m-023677",
+   "dosya": "data/devletler.js",
+   "t": "1303-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Muzaffereddin Muhammed Şah öldü; yeğeni II. Kutbüddin b. Soyurgatmış tahta geçti (703 h., mîlâdî yıl 1303-04; hicrî yılın ilk günü alındı).",
+   "b": "Muzaffereddin Muhammed Şah öldü; yeğeni II. Kutbüddin b. Soyurgatmış tahta geçti (703 h., mîlâdî yıl 1303-04)."
+  },
+  {
+   "kimlik": "m-024110",
+   "dosya": "data/devletler.js",
+   "t": "1379-04-19",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Kiyâlar yedi yıl (781-88 h./1379-86) sürecek şekilde Kazvin'i denetimlerine aldı (781 h.; hicrî yılın ilk günü alındı).",
+   "b": "Kiyâlar yedi yıl (781-88 h./1379-86) sürecek şekilde Kazvin'i denetimlerine aldı (781 h.)."
+  },
+  {
+   "kimlik": "m-024236",
+   "dosya": "data/devletler.js",
+   "t": "1394-10-27",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Emîr Seyyid Muhammed hükümdar oldu ve 833 h.'ye (1430) kadar hüküm sürdü (797 h./1394; hicrî yılın ilk günü alındı).",
+   "b": "Emîr Seyyid Muhammed hükümdar oldu ve 833 h.'ye (1430) kadar hüküm sürdü (797 h./1394)."
+  },
+  {
+   "kimlik": "m-024726",
+   "dosya": "data/devletler.js",
+   "t": "1476-04-26",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Akkoyunlu Uzun Hasan, Biyepes'i Emîr Rüstem'e verdi; Sultan Muhammed Mirza bundan sonra indirimli haraç ödedi (881 h./1476; hicrî yılın ilk günü alındı).",
+   "b": "Akkoyunlu Uzun Hasan, Biyepes'i Emîr Rüstem'e verdi; Sultan Muhammed Mirza bundan sonra indirimli haraç ödedi (881 h./1476)."
+  },
+  {
+   "kimlik": "m-024744",
+   "dosya": "data/devletler.js",
+   "t": "1478-04-04",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Hanedanın en güçlü dönemi sayılan Sultan Ali Mirza saltanatı başladı (883-910 h./1478-1505; hicrî yılın ilk günü alındı).",
+   "b": "Hanedanın en güçlü dönemi sayılan Sultan Ali Mirza saltanatı başladı (883-910 h./1478-1505)."
+  },
+  {
+   "kimlik": "m-024828",
+   "dosya": "data/devletler.js",
+   "t": "1494-10-02",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Şah İsmâil'in Lâhîcân'da Kiyâ sarayında barındırıldığı dönem başladı (900-905 h./1494-99; hicrî yılın ilk günü alındı).",
+   "b": "Şah İsmâil'in Lâhîcân'da Kiyâ sarayında barındırıldığı dönem başladı (900-905 h./1494-99)."
+  },
+  {
+   "kimlik": "m-024935",
+   "dosya": "data/devletler.js",
+   "t": "1510-04-10",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Şeyh Necmeddin öldü ve Safevîler Sultan Ahmed Han'ın Gilan üzerindeki hâkimiyetini tanıdı (916 h./1510; hicrî yılın ilk günü alındı).",
+   "b": "Şeyh Necmeddin öldü ve Safevîler Sultan Ahmed Han'ın Gilan üzerindeki hâkimiyetini tanıdı (916 h./1510)."
+  },
+  {
+   "kimlik": "m-025313",
+   "dosya": "data/devletler.js",
+   "t": "1568-06-26",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Hân Ahmed Han hapsedildi; esaret 986 h.'ye (1578) kadar sürdü (976 h./1568; hicrî yılın ilk günü alındı).",
+   "b": "Hân Ahmed Han hapsedildi; esaret 986 h.'ye (1578) kadar sürdü (976 h./1568)."
+  },
+  {
+   "kimlik": "m-029629",
+   "dosya": "data/devletler.js",
+   "t": "1940-05-15",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1940-05-14"
+  },
+  {
+   "kimlik": "m-024913",
+   "dosya": "data/devletler.js",
+   "t": "1507-05-20",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1507-05-24"
+  },
+  {
+   "kimlik": "m-024952",
+   "dosya": "data/devletler.js",
+   "t": "1512-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Astarhan bağlantılı Şeyh Avliyar han olur (1512-1517) ve 1516 Smolensk seferine katılır.",
+   "b": "Astarhan bağlantılı Şeyh Avliyar han olur (yaklaşık 1512-1516) ve 1516 Smolensk seferine katılır."
+  },
+  {
+   "kimlik": "m-028030",
+   "dosya": "data/devletler.js",
+   "t": "1873-06-16",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Sultan Abdülaziz'e elçi gönderip \"Emir\" unvanını ve askerî yardım aldı, hutbe onun adına okundu",
+   "b": "Yâkub Beg'in elçisi Yâkub Han, Sultan Abdülaziz'in huzuruna kabul edildi; Kâşgar için askerî yardım istendi"
+  },
+  {
+   "kimlik": "m-026499",
+   "dosya": "data/devletler.js",
+   "t": "1786-03-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1787-01-01"
+  },
+  {
+   "kimlik": "m-027388",
+   "dosya": "data/devletler.js",
+   "t": "1839-11-03",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1839-01-01",
+   "eski_b": "Birinci Afyon Savaşı başladı, Batı'ya kapılar zorla açıldı",
+   "b": "Birinci Afyon Savaşı'nın ilk çatışması Chuanbi'de yaşandı; savaş Çin'in kapılarını Batı'ya zorla açacaktı"
+  },
+  {
+   "kimlik": "m-028687",
+   "dosya": "data/devletler.js",
+   "t": "1904-08-03",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1904-01-01"
+  },
+  {
+   "kimlik": "m-024205",
+   "dosya": "data/devletler.js",
+   "t": "1392-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Dilâver Han Gūrî, Mâlvâ'da fiilî bağımsızlığını kurdu",
+   "b": "Dilâver Han Gūrî, Delhi'nin Mâlvâ valisi olarak görünür"
+  },
+  {
+   "kimlik": "m-024826",
+   "dosya": "data/devletler.js",
+   "t": "1494-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Alâeddin Hüseyin Şah, soylularca sultan seçilip Hüseyin Şahi hânedanını kurdu; onun ve oğlu Nusret Şah'ın dönemi Bengal'in 'altın çağı' sayılır, Kâmrup-Kâmta ilhak edildi",
+   "b": "Alâeddin Hüseyin Şah, soylularca sultan seçilip Hüseyin Şahi hânedanını kurdu; onun ve oğlu Nusret Şah'ın dönemi Bengal'in 'altın çağı' sayılır"
+  },
+  {
+   "kimlik": "m-027610",
+   "dosya": "data/devletler.js",
+   "t": "1853-05-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1853-01-01"
+  },
+  {
+   "kimlik": "m-025743",
+   "dosya": "data/devletler.js",
+   "t": "1654-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Şêr Hânî Bâbî, Cunagadh'ta (Junagadh) Bâbî hânedanını kurdu",
+   "b": "Bâbî ailesinden Şêr Hân Bâbî, Şehzade Murad Bahş'ın maiyetinde Gucerat'a geldi; Cunagadh nevablığını 1748'de aynı adı taşıyan torunu kurdu"
+  },
+  {
+   "kimlik": "m-027907",
+   "dosya": "data/devletler.js",
+   "t": "1868-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Binbaşı Sladen başkanlığındaki İngiliz heyeti Mayıs-Temmuz 1868'de yaklaşık yedi hafta Momien'de (Tengyue) kalıp isyancı yöneticilerle görüştü.",
+   "b": "Binbaşı Sladen başkanlığındaki İngiliz heyeti Mayıs sonundan 13 Temmuz 1868'e kadar altı haftayı aşkın Momien'de (Tengyue) kalıp isyancı yöneticilerle görüştü."
+  },
+  {
+   "kimlik": "m-028022",
+   "dosya": "data/devletler.js",
+   "t": "1873-01-15",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Mançu-Han orduları on sekiz yıllık kuşatmanın ardından Dali'yi aldı",
+   "b": "Mançu-Han orduları altı ay süren kuşatmanın ardından Dali'yi aldı; Du Wenxiu'nun on sekiz yıllık yönetimi sona erdi"
+  },
+  {
+   "kimlik": "m-029231",
+   "dosya": "data/devletler.js",
+   "t": "1920-10-06",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1920-10-08"
+  },
+  {
+   "kimlik": "m-029255",
+   "dosya": "data/devletler.js",
+   "t": "1921-11-08",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1921-01-01",
+   "eski_b": "1921 sonunda Enver Paşa Doğu Buhara'da Sovyet karşıtı Basmacı hareketinin başına geçti.",
+   "b": "Enver Paşa Buhara'dan Doğu Buhara'ya geçmek üzere yola çıktı; Basmacı hareketinin başına 1922'de geçecekti"
+  },
+  {
+   "kimlik": "m-028650",
+   "dosya": "data/devletler.js",
+   "t": "1902-10-02",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1902-01-01",
+   "eski_b": "Altıncı mutasarrıf Muzaffer Paşa göreve başladı.",
+   "b": "Muzaffer Paşa Cebel-i Lübnan'ın altıncı mutasarrıfı olarak atandı."
+  },
+  {
+   "kimlik": "m-026873",
+   "dosya": "data/devletler.js",
+   "t": "1808-05-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1808-01-01"
+  },
+  {
+   "kimlik": "m-030328",
+   "dosya": "data/devletler.js",
+   "t": "1957-08-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1957-01-01"
+  },
+  {
+   "kimlik": "m-030349",
+   "dosya": "data/devletler.js",
+   "t": "1958-11-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1958-01-01"
+  },
+  {
+   "kimlik": "m-029398",
+   "dosya": "data/devletler.js",
+   "t": "1925-05-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1925-01-01"
+  },
+  {
+   "kimlik": "m-026075",
+   "dosya": "data/devletler.js",
+   "t": "1720-04-18",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1720-01-01"
+  },
+  {
+   "kimlik": "m-028838",
+   "dosya": "data/devletler.js",
+   "t": "1913-11-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1913-01-01",
+   "eski_b": "Zabern olayı (1913 sonu): asker-sivil gerilimi.",
+   "b": "Zabern olayı (Kasım 1913): asker-sivil gerilimi."
+  },
+  {
+   "kimlik": "m-024718",
+   "dosya": "data/devletler.js",
+   "t": "1475-06-06",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1475-01-01"
+  },
+  {
+   "kimlik": "m-028957",
+   "dosya": "data/devletler.js",
+   "t": "1917-12-18",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "II. Bütün Kazak Kurultayı Orenburg'da açılır (eski takvimle 5 Aralık); Alaş Orda Geçici Halk Konseyi çatısı altında Kazak devlet oluşumu olarak kurulur, Semey başkent olur.",
+   "b": "II. Bütün Kazak Kurultayı Orenburg'da açılır (eski takvimle 5 Aralık)."
+  },
+  {
+   "kimlik": "m-029973",
+   "dosya": "data/devletler.js",
+   "t": "1948-04-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1948-01-01"
+  },
+  {
+   "kimlik": "m-024606",
+   "dosya": "data/devletler.js",
+   "t": "1457-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Mevlâ Ali, Luristan'daki Kuhgîlûye'de öldürüldü (861 h./1457); aynı maddede Muhammed b. Felâh'ın ölümü 866/1461-62 ya da 870/1465-66 olarak iki ayrı yılla verilir.",
+   "b": "Mevlâ Ali, Luristan'daki Kuhgîlûye'de öldürüldü (861 h./1457)."
+  },
+  {
+   "kimlik": "m-025174",
+   "dosya": "data/devletler.js",
+   "t": "1541-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Şah İsmâil ve Şah Tahmasb'a bağlılığını sürdüren Bedrân b. Felâh öldü (948 h./1541; hicrî yılın ilk günü alındı).",
+   "b": "Şah İsmâil ve Şah Tahmasb'a bağlılığını sürdüren Bedrân b. Felâh öldü (948 h./1541)."
+  },
+  {
+   "kimlik": "m-025394",
+   "dosya": "data/devletler.js",
+   "t": "1584-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Osmanlılarla siyasî ilişki kurarak konumunu koruyan Seyyid Seccâd b. Bedrân öldü (992 h./1584; hicrî yılın ilk günü alındı).",
+   "b": "Osmanlılarla siyasî ilişki kurarak konumunu koruyan Seyyid Seccâd b. Bedrân öldü (992 h./1584)."
+  },
+  {
+   "kimlik": "m-025526",
+   "dosya": "data/devletler.js",
+   "t": "1616-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "İsnâaşeriyye Şiîliği'ni benimsemiş olan Seyyid Mübârek b. Muttalib b. Bedrân öldü (1025 h./1616; hicrî yılın ilk günü alındı).",
+   "b": "İsnâaşeriyye Şiîliği'ni benimsemiş olan Seyyid Mübârek b. Muttalib b. Bedrân öldü (1025 h./1616)."
+  },
+  {
+   "kimlik": "m-026090",
+   "dosya": "data/devletler.js",
+   "t": "1722-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Afganlıların İsfahan'ı almasıyla çıkan kargaşada Huzistan Osmanlılar tarafından ilhak edildi; kısa süre sonra Nâdir Şah bölgeyi yeniden hâkimiyetine aldı (1135 h./1722; hicrî yılın ilk günü alındı).",
+   "b": "Afganlıların İsfahan'ı almasıyla çıkan kargaşada Huzistan Osmanlılar tarafından ilhak edildi; kısa süre sonra Nâdir Şah bölgeyi yeniden hâkimiyetine aldı (1135 h./1722)."
+  },
+  {
+   "kimlik": "m-030114",
+   "dosya": "data/devletler.js",
+   "t": "1950-04-24",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Batı Şeria resmen ilhak edildi; ülke Ürdün Haşimî Krallığı adını aldı",
+   "b": "Batı Şeria resmen ilhak edildi: Meclis iki yakanın birliğini kararlaştırdı"
+  },
+  {
+   "kimlik": "m-027723",
+   "dosya": "data/devletler.js",
+   "t": "1860-05-27",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1860-01-01"
+  },
+  {
+   "kimlik": "m-030823",
+   "dosya": "data/devletler.js",
+   "t": "1970-11-30",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_b": "Devlet adı Yemen Halk Demokratik Cumhuriyeti olarak değiştirildi.",
+   "b": "Devlet adı Yemen Demokratik Halk Cumhuriyeti olarak değiştirildi."
+  },
+  {
+   "kimlik": "m-024868",
+   "dosya": "data/devletler.js",
+   "t": "1523-01-01",
+   "alanlar": [],
+   "dal": [
+    "LAB2"
+   ],
+   "eski_t": "1501-01-01"
   }
  ],
  "kunyeler": [
@@ -29329,6 +32463,36 @@
    "ad": "Tokat Emirliği (Şeyh Necib)",
    "baskent": "Tokat",
    "ozet": "Kadı Burhâneddin'in Tokat'a gönderdiği, ama Aralık 1381'de ilan ettiği sultanlığı tanımayan Şeyh Necib ile arkadaşlarının (Seyyidi Hüsam, Feridun) yönetimi. Burhâneddin kaleyi 1382'de alamadı; Necib sonra teslim etti."
+  },
+  {
+   "kunye": "hicaz-kralligi",
+   "alanlar": [
+    "ozet"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "ozet": "Şerîf Hüseyin 10 Haziran 1916'da isyanı başlattı ve Hicaz'da fiilî hâkimiyet o gün el değiştirdi; \"Hicaz Kralı\" unvanı Kasım 1916'da ilân edildi. Krallık 1925'te ikinci kral Ali'nin tahttan çekilmesiyle sona erdi, toprağı Suûdîlere geçti."
+  },
+  {
+   "kunye": "buhara-halk-cumhuriyeti",
+   "alanlar": [
+    "ozet"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "ozet": "2 Eylül 1920'de Kızıl Ordu'nun Buhara Emirliği'ni yıkmasının ardından 6 Ekim 1920'de ilan edilen Sovyet halk cumhuriyeti; 1924'te (site ufkunun dışında) SSCB içinde bölündü."
+  },
+  {
+   "kunye": "mekke-serifligi",
+   "alanlar": [
+    "ozet"
+   ],
+   "dal": [
+    "LAB2"
+   ],
+   "ozet": "Mekke'yi ve Hicaz'ın kutsal şehirlerini idare eden Hâşimî şerifleri. 1517'de Osmanlı hâkimiyetini tanıdılar ve imtiyazlı emirler olarak Osmanlı adına idareyi sürdürdüler. 1840'tan sonra Hicaz'ı Bâbıâli'nin valisi yönetti; emirlik, padişahın atadığı bir makam olarak 1919'a kadar yaşadı."
   }
  ],
  "diger": [
@@ -35082,6 +38246,759 @@
    "t": "1819-08-10",
    "b": "Bolívar Santafé de Bogotá’ya girdi; valiliğin merkez yönetimi sona erdi.",
    "kalan": "m-991230"
+  },
+  {
+   "kimlik": "m-010635",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1517-06-01",
+   "b": "Tenes'in zaptı"
+  },
+  {
+   "kimlik": "m-016783",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1911-05-21",
+   "b": "Fransız kuvvetleri kuşatılan Fas şehrini kurtarıp Miknâs dahil şehirleri işgal etti"
+  },
+  {
+   "kimlik": "m-016784",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1911-06-08",
+   "b": "İspanya Arâiş ve el-Kasr'a asker çıkardı"
+  },
+  {
+   "kimlik": "m-008414",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1348-09-01",
+   "b": "Zeyyânîler Merinî hâkimiyetinden kurtulup Tilimsân'ı yeniden ele aldı"
+  },
+  {
+   "kimlik": "m-008483",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1352-01-01",
+   "b": "Merinî Ebû İnân Tilimsân'ı yeniden aldı — ikinci fetret"
+  },
+  {
+   "kimlik": "m-010637",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1517-01-01",
+   "b": "Oruç Reis Tilimsân'ı zaptetti"
+  },
+  {
+   "kimlik": "m-013388",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1726-01-01",
+   "b": "Ahmed Bekir b. Mûsâ Dârfûr tahtına çıktı — sultanlığın 'ikinci kurucusu'"
+  },
+  {
+   "kimlik": "m-038888",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1729-12-01",
+   "b": "Eşref Han Şîraz yakınında yenildi, Afgan hâkimiyeti İran'da sona erdi"
+  },
+  {
+   "kimlik": "m-010606",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1516-06-20",
+   "b": "Memlük-Osmanlı ortak kuvvetleri Zebîd'i Tâhirîlerden aldı — Yemen'de Memlük idaresi"
+  },
+  {
+   "kimlik": "m-017129",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1916-05-23",
+   "b": "İngiliz ordusu El-Fâşir'e girer: Darfur Sultanlığı düşer"
+  },
+  {
+   "kimlik": "m-011608",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1576-04-03",
+   "b": "Ekber Şah Bengal Sultanlığı'na son verdi"
+  },
+  {
+   "kimlik": "m-011576",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1573-08-20",
+   "b": "Gucerât Sultanlığı, Ekber Şah tarafından ilhak edildi"
+  },
+  {
+   "kimlik": "m-008265",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1337-01-01",
+   "b": "Merînîler Tilimsan'ı ele geçirdi"
+  },
+  {
+   "kimlik": "m-009125",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1403-01-01",
+   "b": "1403 kıtlığı"
+  },
+  {
+   "kimlik": "m-010649",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1517-01-24",
+   "b": "Osmanlı birliklerinin Kahire'ye ilk girişi"
+  },
+  {
+   "kimlik": "m-016576",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1899-01-19",
+   "b": "Kondominyum Antlaşması — Sudan'ın İngiliz-Mısır ortak idaresi"
+  },
+  {
+   "kimlik": "m-013170",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1710-01-02",
+   "b": "Cungarlar Doğu Türkistan ve Taşkent'i alarak Kazakların üzerine döndü"
+  },
+  {
+   "kimlik": "m-013168",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1710-01-01",
+   "b": "Şahruh Bey Hokand'ı kurdu"
+  },
+  {
+   "kimlik": "m-018621",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1956-03-02",
+   "b": "Fransa-Fas ortak bildirisi Fas'ın bağımsızlığını tanır; Fransız himayesi sona erer, Rabat, Fez, Merakeş"
+  },
+  {
+   "kimlik": "m-026233",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1750-01-01",
+   "b": "Muhammed Hasan Han bağımsızlığını ilân etti; Esterâbâd, Cürcân, Mâzenderan ve Gîlân'ı idaresine aldı"
+  },
+  {
+   "kimlik": "m-026284",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1759-02-13",
+   "b": "Muhammed Hasan Han Kerim Han Zend'in ordusuna yenilip kaçarken öldürüldü; beylik dağıldı"
+  },
+  {
+   "kimlik": "m-029402",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1925-10-31",
+   "b": "Meclis Kaçar hânedanını tahttan indirdi"
+  },
+  {
+   "kimlik": "m-023862",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1340-01-01",
+   "b": "Hasan-ı Büzürg, İlhanlı otoritesinin dağılması üzerine Bağdat'ta bağımsızlığını ilan etti"
+  },
+  {
+   "kimlik": "m-024612",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1458-01-01",
+   "b": "Timurlu iç kargaşasından yararlanıp Herat'ı kısa süreliğine aldı"
+  },
+  {
+   "kimlik": "m-025435",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1597-01-01",
+   "b": "Atabeglik sona erdi"
+  },
+  {
+   "kimlik": "m-023981",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1353-12-13",
+   "b": "Yahyâ, barış yaptığı Togay Timur'u karargâhında öldürttü; Cengiz soyunun bölgedeki hâkimiyeti sona erdi (13 Aralık 1353)."
+  },
+  {
+   "kimlik": "m-023869",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1340-06-27",
+   "b": "Mübârizüddin Muhammed, Kutluğhanlı prensesiyle evlenip Kirman'ı ele geçirdi (741)"
+  },
+  {
+   "kimlik": "m-024170",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1387-01-01",
+   "b": "Timur İsfahan'ı ele geçirip yaklaşık 200.000 kişiyi kılıçtan geçirdi; hanedan onun tâbiiyetine girdi (789)"
+  },
+  {
+   "kimlik": "m-023835",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1336-01-01",
+   "b": "İlhanlı Arpa Han, Şerefeddin Mahmud Şah İncû'yu öldürttü; dört oğlu arasında iktidar mücadelesi başladı (736 h./1336)."
+  },
+  {
+   "kimlik": "m-023851",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1338-01-01",
+   "b": "Kardeşler arasındaki mücadelede Gıyâseddin Keyhusrev öldü; Mesud, Şemseddin Muhammed'i Kal'a-i Sefîd'de hapsetti (739 h., mîlâdî yıl 1338-39; hicrî yılın ilk günü alındı)."
+  },
+  {
+   "kimlik": "m-023867",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1340-01-01",
+   "b": "Çobanî Pîr Hüseyin, kurtulan Şemseddin Muhammed adına Şîraz'ı ele geçirdi ve onu öldürttü (740 h./1340)."
+  },
+  {
+   "kimlik": "m-023894",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1343-01-01",
+   "b": "Mesud Şah, Yağıbastı'nın desteğiyle Şîraz'a girdi ancak öldürüldü; Şîraz'da Ebû İshak'ın hâkimiyeti pekişti (743 h./1343)."
+  },
+  {
+   "kimlik": "m-023979",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1353-11-01",
+   "b": "Muzafferî Mübârizüddin, Şîraz halkının kapıları açmasıyla şehri aldı; Ebû İshak İsfahan'a, oradan Luristan'a çekildi (3 Şevval 754 / 1 Kasım 1353)."
+  },
+  {
+   "kimlik": "m-023688",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1306-01-01",
+   "b": "II. Kutbüddin b. Soyurgatmış görevden alındı; hanedan bir daha Kirman tahtına geçemedi"
+  },
+  {
+   "kimlik": "m-024117",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1380-04-07",
+   "b": "Mîrândeşt'te Melik Kubâd yenildi; Mar'aşîler Küçûr'a kadar olan bölgeyi ele geçirdi (782 h./1380; hicrî yılın ilk günü alındı)."
+  },
+  {
+   "kimlik": "m-024153",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1385-02-12",
+   "b": "Seyyid Kemâleddin oğlu Gıyâseddin ile Timur'a gidip itaatini bildirdi ve onun adına sikke bastırdı (787 h./1385; hicrî yılın ilk günü alındı)."
+  },
+  {
+   "kimlik": "m-028996",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1918-06-04",
+   "b": "Gürcistan Batum'da Osmanlı Devleti'yle barış ve dostluk antlaşması imzaladı."
+  },
+  {
+   "kimlik": "m-029240",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1920-11-07",
+   "b": "Türk kuvvetleri Gümrü'yü (Aleksandropol) aldı."
+  },
+  {
+   "kimlik": "m-025172",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1541-01-01",
+   "b": "V. Karl'ın donanması Harrach ağzına çıkarak Cezayir'i kuşatır; 26 Ekim'deki fırtına filonun büyük kısmını yok eder ve 1 Kasım'da kuvvetler Matifou Burnu'ndan geri çekilir."
+  },
+  {
+   "kimlik": "m-026457",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1782-05-31",
+   "b": "Babası Ali Bey'in ölümüyle Hammûde Paşa beyliğin yönetimini tamamen ele alır."
+  },
+  {
+   "kimlik": "m-026724",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1802-03-04",
+   "b": "Hammûde Paşa, Mısır seferi yüzünden 1798'de başlayan savaş durumuna son vererek Fransa ile yeniden barış yapar."
+  },
+  {
+   "kimlik": "m-024937",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1511-01-01",
+   "b": "Muhammed, elli kadar kabile reisinden Sûs bölgesinin cihad emîri olarak biat aldı (916)"
+  },
+  {
+   "kimlik": "m-025210",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1549-01-31",
+   "b": "Fas şehrine girip Vattâsî hâkimiyetine son verdi (956)"
+  },
+  {
+   "kimlik": "m-025772",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1659-01-01",
+   "b": "İç çekişmeler sonucu son Sâdî sultanı öldürüldü, hanedan sona erdi (1069)"
+  },
+  {
+   "kimlik": "m-027247",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1830-07-05",
+   "b": "Fransız ordusu Cezayir'i işgal etti, ocaklık sona erdi"
+  },
+  {
+   "kimlik": "m-027359",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1837-05-30",
+   "b": "Tafna Antlaşması: Fransa Abdülkādir'in Cezayir'in üçte ikisi üzerindeki egemenliğini tanıdı; Cezayir, Blida ve Oran Fransa'da kaldı."
+  },
+  {
+   "kimlik": "m-027506",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1847-12-23",
+   "b": "Abdülkādir Fransızlara teslim oldu (General Lamoricière'e); batıdaki direniş devleti sona erdi."
+  },
+  {
+   "kimlik": "m-023683",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1305-01-01",
+   "b": "Olcaytu Sultâniye'yi büyütüp başkent yaptı"
+  },
+  {
+   "kimlik": "m-026240",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1751-01-01",
+   "b": "Kerim Han Zend, Nadir Şah sonrası kargaşada İran'ın büyük bölümünü ele geçirdi"
+  },
+  {
+   "kimlik": "m-025229",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1552-01-01",
+   "b": "IV. İvan, Kazan'ı aldıktan sonra Derviş Han'ı Ejderhan tahtına çıkarıp fiilen vasal yaptı"
+  },
+  {
+   "kimlik": "m-027697",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1859-01-01",
+   "b": "Kurucu Muhammed b. Ali es-Senûsî ölür (1276 h.); tarikatın başına oğlu Mehdî es-Senûsî geçer."
+  },
+  {
+   "kimlik": "m-028912",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1916-03-02",
+   "b": "Senûsîler Cânet'i Fransızlardan geri alır."
+  },
+  {
+   "kimlik": "m-029419",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1926-02-01",
+   "b": "İtalyanlar Senûsî merkezi Cağbûb'u ele geçirir."
+  },
+  {
+   "kimlik": "m-026020",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1710-01-01",
+   "b": "Ming boyundan Şahruh, Hokand'ı başkent yaparak hanlığını kurdu"
+  },
+  {
+   "kimlik": "m-025852",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1674-06-06",
+   "b": "Şivâcî, Reygad'da kral olarak taç giydi"
+  },
+  {
+   "kimlik": "m-024060",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1370-01-01",
+   "b": "Melik Ahmed Handeş'te istiklâlini ilân ederek Fârûkî hânedanını kurdu"
+  },
+  {
+   "kimlik": "m-028883",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1914-12-18",
+   "b": "İngiltere tek taraflı himaye ilan etti, Hüseyin Kâmil Mısır Sultanı oldu, Osmanlı hükümranlığı kaldırıldı"
+  },
+  {
+   "kimlik": "m-028895",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1915-02-03",
+   "b": "Osmanlı IV. Ordusu Cemal Paşa komutasında Süveyş Kanalı'na taarruz etti ve geri püskürtüldü (2-3 Şubat 1915)."
+  },
+  {
+   "kimlik": "m-023780",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1327-01-01",
+   "b": "Ammâroğulları hânedanı Trablusgarp'ta kuruldu — Hafsî hâkimiyetinin kesintiye uğraması"
+  },
+  {
+   "kimlik": "m-023993",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1355-01-01",
+   "b": "Cenevizli amiral Philippo Doria'nın hilesi sonucu Trablusgarp elden çıktı; Sâbit ve kardeşi Ammâr kaçtı, şehir sonradan Ahmed b. Ali el-Mekkî'ye satıldı."
+  },
+  {
+   "kimlik": "m-024075",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1371-01-01",
+   "b": "Ebû Bekir b. Muhammed, bedevî Arapların desteğiyle Trablusgarp'a yeniden hâkim oldu."
+  },
+  {
+   "kimlik": "m-024288",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1401-01-01",
+   "b": "Ammâroğulları hâkimiyeti sona erdi, Trablusgarp yeniden Hafsîler'e geçti"
+  },
+  {
+   "kimlik": "m-023653",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1300-01-01",
+   "b": "Hükümdar Kutbüddin Tehemten, Moğol akınları sırasında halkı Cerûn adasına nakletti ve Yeni Hürmüz kuruldu."
+  },
+  {
+   "kimlik": "m-028581",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1899-01-19",
+   "b": "İngiliz-Mısır antlaşmasıyla Sudan'ın kontrolü fiilen İngiltere'nin eline geçti"
+  },
+  {
+   "kimlik": "m-028927",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1916-11-06",
+   "b": "Dârfûr Sultanı Ali Dinar İngiliz kuvvetlerince öldürüldü; Dârfûr İngiliz Sudanı'na katıldı."
+  },
+  {
+   "kimlik": "m-026649",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1798-07-21",
+   "b": "Napolyon Bonapart komutasındaki Fransız ordusu Ehram Muharebesi'ni kazanıp Kahire'yi ele geçirdi, Mısır fiilen Fransız işgaline girdi"
+  },
+  {
+   "kimlik": "m-026807",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1805-07-03",
+   "b": "Kahire ulemâsının Mehmed Ali'yi vali ilan etmesi; doğrudan eyalet dönemi sona erdi"
+  },
+  {
+   "kimlik": "m-028163",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1881-05-12",
+   "b": "Bardo Antlaşması ile Tunus Fransız himayesine girdi"
+  },
+  {
+   "kimlik": "m-030252",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1955-06-03",
+   "b": "Fransa-Tunus sözleşmeleri imzalandı; Tunus'un iç özerkliği resmen tanındı."
+  },
+  {
+   "kimlik": "m-028818",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1912-03-30",
+   "b": "Fez Antlaşması: Sultan Abdülhafîz Fransız himayesini kabul etti"
+  },
+  {
+   "kimlik": "m-030198",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1953-08-20",
+   "b": "Fransa Sultan Muhammed V'i tahttan indirip sürdü; yerine Ben Arafa getirildi"
+  },
+  {
+   "kimlik": "m-029426",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1926-05-27",
+   "b": "Abdülkerim Fransız birliklerine teslim oldu; Rif Cumhuriyeti sona erdi ve İspanyol bölgesindeki savaş bitti."
+  },
+  {
+   "kimlik": "m-030294",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1956-04-07",
+   "b": "İspanya kuzey himayesinden vazgeçti; bölge bağımsız Fas'a bağlandı"
+  },
+  {
+   "kimlik": "m-031029",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1976-02-26",
+   "b": "İspanya idareyi sona erdirdi; Fas ve Moritanya bölgeyi paylaştı"
+  },
+  {
+   "kimlik": "m-031154",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1979-08-10",
+   "b": "Moritanya Cezayir'de Polisario ile barış imzaladı; Batı Sahra'daki iddialarından vazgeçip Tiris el-Garbiyye'den çekilmeyi kabul etti."
+  },
+  {
+   "kimlik": "m-030286",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1956-03-20",
+   "b": "Fransa-Tunus protokolü: Bardo Antlaşması feshedildi, Tunus bağımsız krallık oldu."
+  },
+  {
+   "kimlik": "m-030157",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1951-12-24",
+   "b": "Kral İdris Libya Birleşik Krallığı'nın bağımsızlığını ilan etti; İngiliz idaresi sona erdi."
+  },
+  {
+   "kimlik": "m-030794",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1969-09-01",
+   "b": "Kaddafi önderliğindeki subaylar darbe yaptı, İdris devrildi"
+  },
+  {
+   "kimlik": "m-030188",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1953-06-18",
+   "b": "Monarşi kaldırıldı, cumhuriyet ilan edildi; Muhammed Necib cumhurbaşkanı ve başbakan oldu."
+  },
+  {
+   "kimlik": "m-030841",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1971-09-11",
+   "b": "Referandumla kabul edilen anayasayla Mısır 'Birleşik Arap Cumhuriyeti' adını bırakıp 'Mısır Arap Cumhuriyeti' adını aldı."
+  },
+  {
+   "kimlik": "m-030863",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1972-02-27",
+   "b": "Addis Ababa Anlaşması imzalandı; üç güney eyaleti özerk bölge oldu."
+  },
+  {
+   "kimlik": "m-031294",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1983-06-05",
+   "b": "Numeyri güneyi yeniden üç bölgeye ayırarak özerkliği fiilen feshetti."
+  },
+  {
+   "kimlik": "m-031658",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1992-05-29",
+   "b": "Güney Osetya Yüksek Sovyeti Bağımsızlık Bildirisini kabul etti (19 Ocak 1992 referandumuna dayanır)"
+  },
+  {
+   "kimlik": "m-032186",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "2008-08-26",
+   "b": "Rusya Güney Osetya'nın bağımsızlığını tanıdı (2008 savaşı sonrası)"
+  },
+  {
+   "kimlik": "m-031558",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1991-09-02",
+   "b": "Dağlık Karabağ ve Şahumyan bölge sovyetlerinin ortak oturumu Dağlık Karabağ Cumhuriyeti'ni ilan etti."
+  },
+  {
+   "kimlik": "m-031651",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1992-05-08",
+   "b": "Şuşa Karabağ güçlerince ele geçirildi (8-9 Mayıs)."
+  },
+  {
+   "kimlik": "m-031586",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1991-11-01",
+   "b": "Dudayev Grozni'de Çeçen-İçkerya Cumhuriyeti'nin bağımsızlığını ilan etti."
+  },
+  {
+   "kimlik": "m-032021",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "2000-02-06",
+   "b": "Grozni'nin düşmesiyle İçkerya yönetimi dağıldı (gerilla sürdü)."
+  },
+  {
+   "kimlik": "m-029099",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1919-04-06",
+   "b": "Komünist ve anarşistler Münih'te Bavyera Konsey Cumhuriyeti'ni ilan eder; Hoffmann hükûmeti Bamberg'e çekilir.",
+   "kalan": "m-959149"
+  },
+  {
+   "kimlik": "m-029529",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1936-12-05",
+   "b": "Stalin anayasasıyla Zakafkasya SFSC kaldırıldı; Ermenistan, Azerbaycan ve Gürcistan doğrudan SSCB'ye bağlı ayrı cumhuriyetler oldu."
+  },
+  {
+   "kimlik": "m-025487",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1607-01-01",
+   "b": "IV. Henri'nin 1607 fermanıyla Foix, Bigorre, Comminges dahil kişisel mülkleri Fransa tacına bağlandı (Béarn ve Navarra hariç)."
+  },
+  {
+   "kimlik": "m-029192",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1920-06-05",
+   "b": "Mirza Küçük Han Reşt'te İran Sosyalist Sovyet Cumhuriyeti'ni (Gîlân Cumhuriyeti) ilan eder."
+  },
+  {
+   "kimlik": "m-954008",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1360-01-01",
+   "b": "Çobanlı emiri Ahicuk idam edildi; Arran Celâyirlilere geçti"
+  },
+  {
+   "kimlik": "m-029846",
+   "dal": [
+    "LAB2"
+   ],
+   "t": "1946-01-01",
+   "b": "Sovyet birlikleri İran'dan çekildi (1946 baharı)"
   }
  ]
 }

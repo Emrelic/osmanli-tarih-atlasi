@@ -42,11 +42,6 @@ window.KRONOLOJI_COK_CEZAYIR = [
   kaynak:"TDV `oruc-reis`: \"Don Diego kumandasında 140 parça gemiden oluşan bir donanma 15.000 kişilik kuvvetle Cezayir’e gönderildi (922/1516)\"",
   gun:"922/1516 (TDV gün vermez)" },
 
-{ kimlik:"m-010635","toprak":true,  t:"1517-06-01", b:"Tenes'in zaptı", tur:"fetih", onem:3, dunya:1, kapsam:"ic",
-  etiket:["askeri","konu-askeri"], yer_id:"Tenes", taraflar:["cezayir-ocagi"],
-  d:"İspanyollarla iş birliği yapan yerli kabileler cezalandırıldıktan sonra Cezayir'in batısındaki Tenes, Hızır Reis'in de katıldığı harekâtla alındı. Böylece Cezayir ile Tilimsân arasındaki kıyı şeridi Barbarosların eline geçti.",
-  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale III (1891; OKUNDU), s. 18: Oruç Reis Haziran-Temmuz 1517'de Metîce'yi geçip Tenes'e girdi, Hızır Reis'in gemileri Dellîs'i aldı, ova ve ilk dağlar boyun eğip vergi verdi · H.-D. de Grammont, Histoire d'Alger sous la domination turque (1887; OKUNDU), s. 24: önce Medea ve Milyâne'yi aldı, savaş Blida yakınında Oued Djer'de oldu. Ay düzeyi (BEYANLI) · gezi-arap7 30.12.2026 · önceki: TDV `oruc-reis`: \"Hızır Reis’in katılımıyla Cezayir yakınlarındaki Tenes zaptedildi (1517)\"",
-  gun:"Haziran-Temmuz 1517","kesinlik":"ay"},
 
 { kimlik:"m-010675","toprak":false,  t:"1518-01-01", b:"Oruç Reis Tilimsân'dan çıkışta şehid düştü", tur:"olum", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri","konu-hanedan"], yer_id:"Tilimsan", taraflar:["cezayir-ocagi"],
@@ -114,7 +109,7 @@ window.KRONOLOJI_COK_CEZAYIR = [
   etiket:["askeri","konu-askeri"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],
   d:"İmparator V. Karl'ın bizzat katıldığı büyük İspanyol donanması Cezayir'i almak için sefere çıktı. Fırtına ve savunma karşısında sefer tam bir hezimetle bitti. Bozgun, Cezayir'in Osmanlı elinde kalıcılaşmasını ve İspanya'nın Mağrib iddiasının gerilemesini sağladı.",
   kaynak:"TDV `cezayir`: \"İmparator V. Karl’ın da katıldığı İspanya donanmasının Cezayir seferi tam bir hezimetle sonuçlandı (1541)\" · TDV `barbaros-hayreddin-pasa`: \"V. Karl’ın Cezayir’e karşı giriştiği 1541 seferi ise fırtına yüzünden hezimete dönüştü\"",
-  gun:"1541 (TDV gün vermez)" },
+  gun:"1541 (TDV gün vermez)", ic_not_ikiz:"LAB2-3112 birleştirme: cezayir-ocagi künyesindeki 1541-01-01 «V. Karl'ın donanması Harrach ağzına çıkarak Cezayir'i kuşatır; 26 Ekim'deki fırtına filonun büyük kısmını yok eder ve 1 Kasım'da kuvvetler Matifou Burnu'ndan geri çekilir.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, «CEZAYİR» (şehir) https://islamansiklopedisi.org.tr/cezayir--cezayir — «1541’de Andrea Doria kumandasında bir ordu ile şehre saldırdı, fakat başarı sağlayamadı» · Marxists Internet Archive, Algeria 1501-1913 kronolojisi https://www.marxists.org/history/algeria/1501-1913.htm. ic_not_t: gün yalnız güvensiz kaynakta: 1541-10-23; güvenilir kaynağın tarihi: 1541; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
 { kimlik:"m-011110","toprak":false,  t:"1544-01-01", b:"Barbaros'un oğlu Hasan Paşa Cezayir beylerbeyi oldu", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hanedan","konu-hanedan"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],
@@ -191,11 +186,11 @@ window.KRONOLOJI_COK_CEZAYIR = [
   kaynak:"TDV `tilimsan`: \"Bu amaçla 1673, 1681 ve 1693 yıllarında saldırı düzenlediyse de Osmanlılar karşısında başarılı olamadı\"",
   gun:"1673 (ilk saldırı; 1681 ve 1693'te tekrar; TDV gün vermez)" },
 
-{ kimlik:"m-013165","toprak":false,  t:"1710-01-01", b:"Bektaş Dayı öldürüldü, Sökeli Ali Çavuş dayı oldu", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
+{ kimlik:"m-013165","toprak":false,  t:"1710-03-01", b:"Bektaş Dayı öldürüldü, Sökeli Ali Çavuş dayı oldu", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hanedan","konu-hanedan"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],
   d:"Bir yeniçerinin ailesine saldırdığı için Bektaş Dayı katledildi ve yerine Sökeli Ali Çavuş seçildi. Dayıların çoğunun şiddetle görevden alındığı Cezayir'de bu değişiklik, bir yıl sonra dayılık ile paşalığın birleşmesine yol açacak dönemi açtı.",
   kaynak:"TDV `cezayir`: \"Mart 1710’da Bektaş Dayı bir yeniçerinin ailesine saldırdığı için katledildi, yerine Sökeli Ali Çavuş dayı oldu\"",
-  gun:"Mart 1710 (TDV gün vermez)" },
+  gun:"Mart 1710", ic_not_t:"LAB2-3112: t 1710-01-01 → 1710-03-01; dayanak: TDV «cezayir»: «Mart 1710’da Bektaş Dayı … katledildi»", ic_not_gun:"LAB2-3112: önceki gün etiketi «Mart 1710 (TDV gün vermez)»", kesinlik:"ay" },
 
 { kimlik:"m-013177","toprak":false,  t:"1711-01-01", b:"Dayı Sökeli Ali beylerbeyi (paşa) unvanını da aldı", tur:"idari", onem:5, dunya:2, kapsam:"dis",
   etiket:["idari","konu-idari","konu-siyasi"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],
@@ -257,10 +252,10 @@ window.KRONOLOJI_COK_CEZAYIR = [
 
 { kimlik:"m-015236","toprak":true,  t:"1837-05-30", b:"Tâfnâ Antlaşması: Fransa Abdülkādir'in batı ve güneydeki hâkimiyetini tanıdı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi"], yer_id:"Tilimsan", taraflar:["cezayir-fransiz"],
-  d:"General Bugeaud'yu yenen Emîr Abdülkādir, Fransa'yı batı ve güney Cezayir'deki hâkimiyetini ve silahlanmasını tanıyan bir antlaşmaya zorladı. Emîr ülkenin üçte ikisine hâkim oldu; Tilimsân da ona bırakıldı. Fransa ise batıdaki kuvvetlerini doğuya kaydırıp aynı yıl Kostantîne'yi aldı.",
-  kaynak:"TDV `cezayir`: \"Tâfnâ Antlaşması imzalandı (30 Mayıs 1837)\" · TDV `abdulkadir-el-cezairi`: \"30 Mayıs 1837’de Tâfnâ Antlaşması’nı imzalaması, onu memleketin üçte ikisine hâkim kıldı\"",
+  d:"General Bugeaud'yu yenen Emîr Abdülkādir, Fransa'yı batı ve güney Cezayir'deki hâkimiyetini ve silahlanmasını tanıyan bir antlaşmaya zorladı. Emîr ülkenin üçte ikisine hâkim oldu; Tilimsân da ona bırakıldı. Fransa ise batıdaki kuvvetlerini doğuya kaydırıp aynı yıl Kostantîne'yi aldı. Cezayir, Blida ve Vehran (Oran) Fransa'da kaldı.",
+  kaynak:"TDV «Cezayir»: \"Tâfnâ Antlaşması imzalandı (30 Mayıs 1837)\" · TDV «Abdülkādir el-Cezâirî»: \"30 Mayıs 1837’de Tâfnâ Antlaşması’nı imzalaması, onu memleketin üçte ikisine hâkim kıldı\" · Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french",
   gun:"30 Mayıs 1837",
-  ic_not_d:"yer_id Tilimsan: antlaşma şehri Abdülkādir'e bıraktığı için (TDV `tilimsan`); imza yeri Tâfnâ ırmağı listede yok." },
+  ic_not_d:"yer_id Tilimsan: antlaşma şehri Abdülkādir'e bıraktığı için (TDV `tilimsan`); imza yeri Tâfnâ ırmağı listede yok.", ic_not_ikiz:"LAB2-3112 birleştirme: cezayir-fransiz künyesindeki 1837-05-30 «Tafna Antlaşması: Fransa Abdülkādir'in Cezayir'in üçte ikisi üzerindeki egemenliğini tanıdı; Cezayir, Blida ve Oran Fransa'da kaldı.» kaydı aynı olaydı, buraya alındı.", ic_not_kaynak:"LAB2-3112 (denetim): önceki kaynak alanı: TDV `cezayir`: \"Tâfnâ Antlaşması imzalandı (30 Mayıs 1837)\" · TDV `abdulkadir-el-cezairi`: \"30 Mayıs 1837’de Tâfnâ Antlaşması’nı imzalaması, onu memleketin üçte ikisine hâkim kıldı\" · Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french" },
 
 { kimlik:"m-015344","toprak":true,  t:"1842-01-01", b:"Fransa Tilimsân'ı ikinci kez ve kalıcı olarak işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"], yer_id:"Tilimsan", taraflar:["cezayir-fransiz","abdulkadir"],
@@ -276,12 +271,12 @@ window.KRONOLOJI_COK_CEZAYIR = [
   ic_not_ham_gun:"10 Eylül 1844 (TDV `cezayir`)", gun:"10 Eylül 1844",
   celiski:"TDV `abdulkadir-el-cezairi`: \"1844 Ekiminde imzalanan Tanca Antlaşması’yla\" || `cezayir` 10 Eylül, `abdulkadir-el-cezairi` Ekim 1844 der." },
 
-{ kimlik:"m-015389","toprak":false,  t:"1845-01-01", b:"Abdülkādir Sîdî İbrâhîm'de bir Fransız birliğini bozguna uğrattı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-015389","toprak":false,  t:"1845-10-01", b:"Abdülkādir Sîdî İbrâhîm'de bir Fransız birliğini bozguna uğrattı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:["Nedrûme","Tilimsan"], taraflar:["abdulkadir","cezayir-fransiz"],
   d:"Fas'tan Cezayir topraklarına dönen Emîr Abdülkādir, Sîdî İbrâhîm'de bir Fransız birliğini yendi. Zafere rağmen artan Fransız baskısı kabileleri emîrden uzaklaştırdı ve Abdülkādir 1846 yazında yeniden Fas'a sığınmak zorunda kaldı.",
   kaynak:"TDV `abdulkadir-el-cezairi`: \"bir Fransız birliğini 1845 Ekiminde Şîdî-Brâhîm’de bozguna uğrattıysa da\"",
-  gun:"Ekim 1845 (TDV gün vermez)",
-  ic_not_d:"Sîdî İbrâhîm yer listesinde yok; yer_id boş. · ODAK: Sîdî İbrâhîm yerleşim olarak yok; batı Cezayir-Fas sınırı — odak bölge temsilidir (TDV olay yerini şehir adıyla vermez)" },
+  gun:"Ekim 1845",
+  ic_not_d:"Sîdî İbrâhîm yer listesinde yok; yer_id boş. · ODAK: Sîdî İbrâhîm yerleşim olarak yok; batı Cezayir-Fas sınırı — odak bölge temsilidir (TDV olay yerini şehir adıyla vermez)", ic_not_t:"LAB2-3112: t 1845-01-01 → 1845-10-01; dayanak: TDV «abdulkadir-el-cezairi»: Ekim 1845", ic_not_gun:"LAB2-3112: önceki gün etiketi «Ekim 1845 (TDV gün vermez)»", kesinlik:"ay" },
 
 { kimlik:"m-015414","toprak":true,  t:"1847-01-01", b:"Osmanlı Devleti Fransız işgalini tanıdı, Cezayir üzerindeki haklarından vazgeçti", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi"], yer_id:"Cezayir", taraflar:["cezayir-fransiz"],
@@ -291,10 +286,10 @@ window.KRONOLOJI_COK_CEZAYIR = [
 
 { kimlik:"m-015423","toprak":true,  t:"1847-12-23", b:"Emîr Abdülkādir Fransızlara teslim oldu", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["siyasi","konu-siyasi","konu-askeri"], yer_id:"", odak_yer:["Nedrûme","Tilimsan"], taraflar:["cezayir-fransiz"],
-  d:"Fas sultanının kuvvetleri de yenilince Emîr Abdülkādir Fransızlara teslim oldu. Kendisine verilen söze rağmen beş yıl Fransa'da tutuldu, sonra Bursa ve Şam'a yerleşti. Teslim, batı Cezayir'deki örgütlü direnişin ve Abdülkādir devletinin sonudur.",
-  kaynak:"TDV `abdulkadir-el-cezairi`: \"Sultanın kuvvetlerinin yenilmesi üzerine, 23 Aralık 1847’de Fransızlar’a teslim oldu\" · TDV `cezayir`: \"Muhammed b. Abdullah’ı teslim olmaya mecbur ettiler (23 Aralık 1847)\"",
+  d:"Fas sultanının kuvvetleri de yenilince Emîr Abdülkādir General Lamoricière'e teslim oldu. Kendisine verilen söze rağmen beş yıl Fransa'da tutuldu, sonra Bursa ve Şam'a yerleşti. Teslim, batı Cezayir'deki örgütlü direnişin ve Abdülkādir devletinin sonudur.",
+  kaynak:"TDV «Abdülkādir el-Cezâirî»: \"Sultanın kuvvetlerinin yenilmesi üzerine, 23 Aralık 1847’de Fransızlar’a teslim oldu\" · TDV «Cezayir»: \"Muhammed b. Abdullah’ı teslim olmaya mecbur ettiler (23 Aralık 1847)\" · Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french",
   gun:"23 Aralık 1847",
-  ic_not_d:"TDV teslim yerini vermez; yer_id boş. · ODAK: batı Cezayir-Fas sınırı — odak bölge temsilidir (TDV olay yerini şehir adıyla vermez)" },
+  ic_not_d:"TDV teslim yerini vermez; yer_id boş. · ODAK: batı Cezayir-Fas sınırı — odak bölge temsilidir (TDV olay yerini şehir adıyla vermez)", ic_not_ikiz:"LAB2-3112 birleştirme: cezayir-fransiz künyesindeki 1847-12-23 «Abdülkādir Fransızlara teslim oldu (General Lamoricière'e); batıdaki direniş devleti sona erdi.» kaydı aynı olaydı, buraya alındı.", ic_not_kaynak:"LAB2-3112 (denetim): önceki kaynak alanı: TDV `abdulkadir-el-cezairi`: \"Sultanın kuvvetlerinin yenilmesi üzerine, 23 Aralık 1847’de Fransızlar’a teslim oldu\" · TDV `cezayir`: \"Muhammed b. Abdullah’ı teslim olmaya mecbur ettiler (23 Aralık 1847)\" · Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french" },
 
 { kimlik:"m-015426","toprak":false,  t:"1848-01-01", b:"Kostantîne'nin son beyi Ahmed Bey esir alındı", tur:"son", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyasi","konu-siyasi","konu-askeri"], yer_id:"", odak_yer:["Batna","Biskra"], taraflar:["cezayir-fransiz"],

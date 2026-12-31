@@ -205,8 +205,8 @@ window.YERLESIMLER_SAHNE1108 = [
  s:[
      {f:"1281-01-01",t:"1337-09-09",d:"ilhanli",kaynak:"ABİ MERKEZ: Nesâ (28.5 km; atlas zinciri) - BEYANLI YAKLASIKLIK [KAYNAK OKUNMADI/teyit bekliyor — YERLESIM-SAHNE-1108]"},
      {f:"1337-09-09",t:"1386-01-01",d:"serbedariler",kaynak:"POSTIT-591: TDV 'Serbedârîler' (E. Merçil, XXXVI, 549-550): 783/1381'de Hâce Ali Timur'a tâbi olarak iktidarda kaldı; hanedan 788/1386'da sona erdi [yalnız yıl] · ÖNCEKİ: ABİ MERKEZ: Nesâ [KAYNAK OKUNMADI/teyit bekliyor — YERLESIM-SAHNE-1108]"},
-     {f:"1386-01-01",t:"1507-05-24",d:"timurlu",kaynak:"POSTIT-591: TDV 'Serbedârîler' (E. Merçil, XXXVI, 549-550): 783/1381'de Hâce Ali Timur'a tâbi olarak iktidarda kaldı; hanedan 788/1386'da sona erdi [yalnız yıl] · ÖNCEKİ: ABİ MERKEZ: Nesâ [KAYNAK OKUNMADI/teyit bekliyor — YERLESIM-SAHNE-1108]"},
-     {f:"1507-05-24",t:"1510-12-02",d:"buhara",kaynak:"ABİ MERKEZ: Nesâ [KAYNAK OKUNMADI/teyit bekliyor — YERLESIM-SAHNE-1108]"},
+     {f:"1386-01-01",t:"1507-05-20",d:"timurlu",kaynak:"POSTIT-591: TDV 'Serbedârîler' (E. Merçil, XXXVI, 549-550): 783/1381'de Hâce Ali Timur'a tâbi olarak iktidarda kaldı; hanedan 788/1386'da sona erdi [yalnız yıl] · ÖNCEKİ: ABİ MERKEZ: Nesâ [KAYNAK OKUNMADI/teyit bekliyor — YERLESIM-SAHNE-1108]"},
+     {f:"1507-05-20",t:"1510-12-02",d:"buhara",kaynak:"ABİ MERKEZ: Nesâ [KAYNAK OKUNMADI/teyit bekliyor — YERLESIM-SAHNE-1108] · gün Herat'tan: 20 Mayıs 1507 (Encyclopaedia Iranica, «Khorasan x») · BEYANLI YAKLAŞIKLIK: bu yerin kendi günü kaynakta bulunamadı"},
      {f:"1510-12-02",t:"1736-03-08",d:"safevi",kaynak:"ABİ MERKEZ: Nesâ [KAYNAK OKUNMADI/teyit bekliyor — YERLESIM-SAHNE-1108]"},
      {f:"1736-03-08",t:"1794-01-01",d:"afsar",kaynak:"ABİ MERKEZ: Meşhed — TDV avsarlilar: Şâhruh «Ekim 1748»de tahta çıktı, Horasan Afşarlar'da 1796'ya kadar; TDV ahmed-sah-durrani: Meşhed'i «Şâhruh'a bırakarak Kandehar'a döndü (1750)» — BEYANLI YAKLAŞIKLIK · post-it #173"},
      {f:"1794-01-01",t:"1860-01-01",d:"kacar",kaynak:"ABİ MERKEZ: Nesâ [KAYNAK OKUNMADI/teyit bekliyor — YERLESIM-SAHNE-1108]"},
