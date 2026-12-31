@@ -4340,3 +4340,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-141 (01.01.2027, HAVVA, harita gezisi): m-024146 (Aralık 1384), m-024459 (Temmuz 1429), m-024367 (Şubat 1411): başlık ay veriyor, madde günü yılın başında ya da ay hassasiyetinde değil. Gün için dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-142 (01.01.2027, HAVVA, harita gezisi): m-027111 (İşkodra Paşalığı): metindeki "bölge"nin hangi bölge olduğu belirsiz. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-143 (01.01.2027, HAVVA, harita gezisi): m-027270 (İşkodra Paşalığı'nın sonu, 1831): Babuna savaşının günü mü, İşkodra Kalesi'nin teslimi mi; künye notuna göre teslim günü önceden aranmış, bulunamamış. Bu turda denenmedi.
+- [ ] B-GEZI-HAVVA-3112-144 (01.01.2027, HAVVA, harita gezisi): m-024251, m-024253 ve m-009017 (Vidin'in ilhakı, 1396): 25 Eylül mü 1 Ekim mi? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-145 (01.01.2027, HAVVA, harita gezisi): m-024207 (Vuk Branković'in tâbiliği): Kasım 1392 olabilir; madde 1 Ocak 1392'de ve Üsküp'ün alınışından (6 Ocak) önce duruyor, veride Priştine 1392-11-01. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-146 (01.01.2027, HAVVA, harita gezisi): m-024246, m-008984 ve m-024235 (Rovine): 10 Ekim 1394 mü 17 Mayıs 1395 mi; ÇELİŞKİ-1113 E2 zaten açık. Bu turda yeni kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-147 (01.01.2027, HAVVA, harita gezisi): m-024080, m-024078 ve m-024748: kaynak Vikipedi aktarımı ya da Britannica, dayanak sayılmaz. Akademik kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-148 (01.01.2027, HAVVA, harita gezisi): m-024398 ve m-032554 (Arta'nın alınışı): kaynak alıntısı "Ekim 1416", madde 1416-01-01; iki madde aynı olay olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-149 (01.01.2027, HAVVA, harita gezisi): m-009856, m-024638 ve m-009849 (Osmanlı-Venedik savaşının başlaması, 1463): biri 28 Temmuz, ikisi 1 Ocak. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-150 (01.01.2027, HAVVA, harita gezisi): Mora (Tripoliçe), data/yerlesimler.js:478: 1281-1349 Bizans kaydı, Ahaya Prinkepsliği'nin iç bölgesini Bizans gösteriyor olabilir. Dış kaynak denenmedi.
