@@ -986,8 +986,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "yayin_adayi": true,
  "baslik": "Alcántara 1580: Alba Dükü Lizbon yolundaki köprüyü nasıl aldı?",
  "olay": [
-  "1580-08-25|Alcántara",
-  "1580-08-25|Alcântara"
+  "1580-08-25|Alcántara"
  ],
  "kisa": "25 Ağustos 1580'de Lizbon yakınında Alcántara'da Alba Dükü'nün İspanyol ordusu Dom António'nun Portekiz kuvvetini bozdu; EBSCO'ya göre Lizbon ertesi gün alındı.",
  "metin": "■ NE ZAMAN / NEREDE — 25 Ağustos 1580, Alcântara (Lizbon eteği, köprü); çarpışma.\n\n■ TARAFLAR — İspanya (II. Felipe) ↔ Portekiz tahtının talipi Dom António (Crato Başpriörü).\n\n■ KOMUTANLAR — Alba Dükü Fernando Álvarez de Toledo ↔ Dom António.\n\n■ KUVVET VE KAYIP — António 'küçük bir kuvvet' ~8.000 asker. İspanyol istila ordusu kaynaklara göre ~20.000 ya da yaklaşık 40.000 (çelişir). Kayıp sayısı kaynakta yok.\n\n■ SEBEP — Kardinal-Kral Henrique'nin 1580'de çocuksuz ölümü üzerine tahta II. Felipe'nin el koyması.\n\n■ SEYİR — António Alcántara köprüsünü tutmaya çalıştı ve başaramadı; Alba çatışmanın ardından Portekizlileri manevrayla aştı.\n\n■ SONUÇ — Alba Lizbon'u 26 Ağustos'ta aldı; direniş 'zayıf' kaldı; kaynaklardan biri bütün ülkenin dört ayda işgal edildiğini yazar.\n\n■ HARİTADA — Portekiz İspanya (Habsburg) hâkimiyetine girdi; sınır iç birleşme.",

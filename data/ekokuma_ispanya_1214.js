@@ -32,7 +32,7 @@ window.EKOKUMA_ISPANYA_1214 = [
 
 { id:"isp14-kolomb-iki-hesap-1492", tur:"tartisma",
   baslik:"Kolomb tayfasını kandırdı mı? İki ayrı mesafe hesabı",
-  olay:["1492-08-03|Kolomb, Palos limanından"],
+  olay:["1492-08-03|Kolomb üç gemiyle Palos"],
   kisa:"Kolomb, tayfası korkmasın diye gidilen yolu olduğundan kısa söylüyordu; bazı araştırmacılar ise bunun yalnızca bir birim farkı olduğunu düşünür.",
   metin:"Kolomb'un seyir defterine göre gemide iki mesafe hesabı vardı. Örneğin 25 Eylül 1492'de yaklaşık 21 fersah gidilmişti, ama tayfaya 13 fersah dendi. Amaç, yolculuk uzarsa denizcilerin korkmamasıydı. Ancak defterin aslı kayıp; elimizdeki metin, Las Casas'ın çıkardığı özettir. Araştırmacı B. W. Ife, 'sahte' sözünün bu özete sonradan eklenmiş göründüğüne dikkat çeker. James Kelley'ye göre ise Kolomb kimseyi kandırmıyor, kendi kullandığı fersahı tayfanın alıştığı fersaha çeviriyordu.",
   kesinlik:"tartismali",
