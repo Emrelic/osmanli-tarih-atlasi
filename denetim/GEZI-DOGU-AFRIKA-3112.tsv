@@ -14,3 +14,5 @@ S-11	sakalava-boina	1822-01-01#1	kuşku	Aynı karede Madagaskar'ın kuzey ucu "F
 S-11	ruanda	1897-01-01#1	kuşku	Ruanda'nın ortasından kuzeyden Bucumbura'ya uzanan kalın düz bir çizgi geçiyor (çizim artığı gibi); kaynağı sınanmadı.
 S-13	nyamvezi	1281-01-01#1	kesin	Nyamvezi şeflikleri yalnız Mpwapwa-Kilosa-Morogoro üstüne boyalı; künyenin merkezi Tabora (Unyamwezi) boyasız (veri: 1281'den d:nyamvezi bu üç noktada, Tabora ancak 1852'den).
 S-13	nyamvezi	1871-01-01#1	kuşku	Tabora "Umman-Zengibar Sultanlığı" boyalı; veride Tabora 1852..1890 nyamvezi (30.12 düzeltmesi, harita koşu 1228 daha eski olabilir). Urambo devleti haritada yok.
+S-14	nyamvezi	1875-01-01#1	kuşku	Madde Unyanyembe (Tabora) hükümdarını anlatıyor, Tabora "Umman-Zengibar" boyalı ve "Nyamvezi Şeflikleri" Mpwapwa-Morogoro üstünde (1880 ve 1884 karelerinde de); Tabora için veri 30.12'de nyamvezi'ye düzeltilmiş, harita koşu 1228 daha eski olabilir.
+S-14	nkore	1896-06-30#1	kuşku	Madde Nkore'nin Uganda Himayesi'ne alındığını söylüyor; harita o gün Nkore ve Toro'yu bağımsız gösteriyor (veri: Mbarara ve Fort Portal 1896-06-30'dan ingiliz-uganda-himayesi; 30.12 tarihli veri değişikliği, harita koşu 1228 eski).
