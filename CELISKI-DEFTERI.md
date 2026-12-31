@@ -2884,3 +2884,12 @@ Verhaegen, La Belgique sous la domination française I (1922): 23 Temmuz · Fort
 
 ## Ç-KASA-0101-2 — A Coruña 1809: teslim 19 mu, 20 Ocak mı (1 Ocak 2027, KASA)
 Oman, Peninsular War II (1903): 19 Ocak · Perot, «Les guerres napoléoniennes en Galice», Militaria (UCM) s. 104-105: 20 Ocak. İki kaynak eşit, üçüncüsü aranmadı. Veride işgal yok (data/yerlesimler_avrupa.js:363). AÇIK.
+
+## Ç-KASA-0101-3 — Belçika 1745-1746 teslim günleri: Pajol ile Pirenne bir gün ayrılıyor (1 Ocak 2027, KASA)
+Comte Pajol, Les guerres sous Louis XV, c. III (1884): Tournai şehri 23 Mayıs 1745, Brüksel 20 Şubat 1746, Mons 10 Temmuz 1746, Anvers kalesi 31 Mayıs 1746 · Pirenne, Histoire de Belgique V s. 224-226: 22 Mayıs, 21 Şubat, 11 Temmuz; Anvers için 11 Haziran (hükûmetin kovulması, aynı olay olmayabilir). Üçüncü kaynak aranmadı. Veride işgal yok. AÇIK.
+
+## Ç-KASA-0101-4 — Malaka 1825: fiilî devir 1 Mart mı, Nisan mı (1 Ocak 2027, KASA)
+Newbold, Political and Statistical Account I (1839) kendi içinde çelişiyor: s. 151'de 1 Mart 1825, s. 225'te Nisan 1825. Antlaşmanın 1 Mart teslim hükmü Wikisource metninden okundu, akademik neşirden teyit edilmedi. Bağımsız ikinci kaynak bulunamadı. Haritada 1825-03-01. AÇIK.
+
+## Ç-KASA-0101-5 — Güney İskoçya'nın 1334 devri: Şubat mı, 12 Haziran mı (1 Ocak 2027, KASA)
+MacInnes, «To be Annexed Forever to the English Crown» (kitap künyesi görülmedi): Şubat 1334, Newcastle · atlastaki 12 Haziran Daniels tezine dayanıyor (theses.gla.ac.uk/4640, bu turda okunmadı) · Rotuli Scotiae I s. 272-273: 18 Haziran 1334 beratı devri yapılmış sayıyor. Haritada 1334-06-12. AÇIK.
