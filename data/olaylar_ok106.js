@@ -82,7 +82,7 @@ window.OLAYLAR_OK106 = [
   { taraflar: ["osmanli"], kimlik:"m-013102","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1703-05-17", k:"mimari", etiket:["mimari","denizcilik","konu-askeri","konu-imar"],
     b:"Yenikale'nin inşası — Kerç Boğazı'nın kilitlenmesi",
     gun:"1115 (1703)", yer:"Yenikale, Kerç Boğazı", yer_id:"Yenikale", ic_not_gun:"Hicrî 1115 = 17 Mayıs 1703 – 5 Mayıs 1704 (tablo, Gregoryen); TDV mîlâdî 1703 der ⇒ kesişimin ilk günü 1703-05-17 (CLAUDE.md hicrî yıl kuralı). Gün kaynakta yok. KUTU-H6-1015.",
-    d:"Azak'ın 1700'de Rusya'ya bırakılmasının ardından Karadeniz'in Azak Denizi'ne açılan tek kapısı stratejik bir sınır hattına dönüştü. Osmanlı Devleti, Kerç şehrinin on kilometre kuzeydoğusunda Akıntı Burnu mevkiinde yeni bir istihkâm yaptırarak boğaz geçişini top menziline aldı; kaleye kelimenin kendisi olan Yenikale adı verildi. Kale yetmiş yıl boyunca Kırım'ın doğu kilidi olarak kaldı ve 1774 Küçük Kaynarca Antlaşması'nın on dokuzuncu maddesiyle Kerç ile birlikte Rusya'ya terkedildi.",
+    d:"Azak'ın 1700'de Rusya'ya bırakılmasının ardından Karadeniz'in Azak Denizi'ne açılan tek kapısı stratejik bir sınır hattına dönüştü. Osmanlı Devleti, Kerç şehrinin on kilometre kuzeydoğusunda Akıntı Burnu mevkiinde yeni bir istihkâm yaptırarak boğaz geçişini top menziline aldı; kaleye Yenikale adı verildi. Kale yetmiş yıl boyunca Kırım'ın doğu kilidi olarak kaldı ve 1774 Küçük Kaynarca Antlaşması'nın on dokuzuncu maddesiyle Kerç ile birlikte Rusya'ya terkedildi.",
     kaynak:"kerc", duygu:["🏛"] },
 
   // ═══════════════════════════════════════════════════════════════════
