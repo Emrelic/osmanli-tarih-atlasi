@@ -2982,3 +2982,18 @@ Wright, The Early History of Cuba (1916): 1511 · bağımsız denetimin bildirdi
 
 ## Ç-TORO-1830 — Toro Krallığı'nın Bunyoro'dan ayrılışı (31 Aralık 2026, DUZELT-AFRIKA-3112)
 TDV «uganda»: 1822 (kayıttaki alıntı; sayfa 403, açılamadı) · H. Behrend, Resurrecting Cannibals (James Currey 2011), s. 17-26: 1830 dolayları (bölüm özeti görüldü). Koordinatör kararı: 1830 (yaklaşık, yıl) kalır; m-014905, Toro künyesi ve Fort Portal zinciri birlikte. AÇIK.
+
+## Ç-ANAPA-1479 — Anapa kalesi 1479'dan sonra Osmanlı'nın mı, Kırım'ın mı (31 Aralık 2026, KIRIM-CERKEZ-3112)
+TDV «Mehmed II» (İnalcık): 1479 donanması Anapa'yı «zaptetti» · TDV «Çerkezler» (Bilge): koloniler Osmanlı idaresine alındı, kıyı üç asır Osmanlı hâkimiyetinde kaldı · TDV «Anapa» (Fedakar): Kırım'ın himayeye girmesinden sonra Anapa'nın bulunduğu Kuzey Kafkasya kesimi «Kırım hanlarının nüfuz alanı» oldu. Seçilen: kale doğrudan Osmanlı (Emre 13.10.2026 kararıyla da uyumlu), çevre 1484'ten Kırım'a tâbi. AÇIK.
+
+## Ç-CERKEZ-FIILI — Çerkez yurdunda Osmanlı-Kırım hâkimiyetinin fiilî ölçüsü (31 Aralık 2026, KIRIM-CERKEZ-3112)
+TDV «Çerkezler»: 1480 himaye, 1484 Kırım'a verilme, kıyı üç asır Osmanlı hâkimiyetinde · A. İnci, Kafkasya Çalışmaları 5/9 (2019), Öztürk 2000 s. 101'e dayanarak: Osmanlı'nın alanı «fiiliyatta Taman ve Azak çevresiyle sınırlıydı», Taman ötesindeki Çerkezler darülharp sayılırdı. Bu, TDV'nin «gerçekte ise serbest» sözüyle bağdaşır; bağ haritada gevşek himaye (içi Çerkez ya da Kırım rengi) olarak çizilir. Emre kararı: TDV esas. KAPANDI.
+
+## Ç-CERKEZ-1774 — 1774-1783 arasında Çerkez yurdu kimindi (31 Aralık 2026, KIRIM-CERKEZ-3112)
+TDV «Kırım»: 1774'te bağımsız hanlık Kırım yarımadası ile Bug-Kuban arasıdır; 1779 Aynalıkavak'tan sonra «Osmanlı Devleti, Kuban ve Karadeniz kıyılarındaki Nogaylar'la Çerkezler'i kendi tebaası olduğu iddiasıyla Kırım Hanlığı'ndan ayırmaya çalıştı», Rusya «bu toprakların hanlığa bağlı kalmasında ısrar ediyordu» · Karşı tanık: J. F. Baddeley, The Russian Conquest of the Caucasus (1908), s. 19: sınır 1774'ten Kuban ırmağı. TDV «Kırım» 1784 için: 8 Ocak 1784 antlaşmasıyla «Kuban nehri iki taraf arasında hudut sayıldı». Seçilen: kırılma 1774-07-21'de kalır, 1774-1783 etiketi «Osmanlı hak iddiası, çekişmeli», 1783'ten 1829'a «Osmanlı hâkimiyet iddiası». Anapa kalesi doğrudan Osmanlı kalır, çekişme notu eklendi. KAPANDI.
+
+## Ç-CERKEZ-HACIGIRAY — Çerkezler Kırım Hanlığı'na ne zaman bağlandı (31 Aralık 2026, KIRIM-CERKEZ-3112)
+İ. Bülbül, Vakanüvis 2 (2017), s. 76 (okundu): «Çerkezler, Kırım Hanlığının kurucusu olan Hacı Giray zamanında hanlığın idaresi altına girmişlerdir» · A. İnci, Kafkasya Çalışmaları 5/9 (2019), PDF s. 4 (okundu): Hacı Giray'ın yarımada dışındaki «hâkimiyet iddiasının bir karşılığı bulunmuyordu» · TDV «Çerkezler»: 1480 Osmanlı himayesi, 1484 Kırım hanının hizmetine verilme (özetten; birebir cümle okunmadı). Seçilen: TDV (1484). 1484 için ikinci bağımsız kaynak yok (B-KIRIM-CERKEZ-3112-4). AÇIK.
+
+## Ç-ANAPA-INSA — Anapa Kalesi ne zaman yapıldı (31 Aralık 2026, KIRIM-CERKEZ-3112)
+TDV «Anapa» (C. Fedakar): karar Kırım'ın ilhakından (1783) sonra; inşaat «1783-1786 yıllarında malî sıkıntı yüzünden zaman zaman duraklasa da… büyük ölçüde tamamlandı» (başlangıç yılı yazılmaz) · TDV «Çerkezler»: 1783 ilhakı ve 1784 Vladikafkas «üzerine» · M. Koçyiğit Türk, MAKÜ SBE Dergisi 41 (2025), s. 45-65 (Kushhabiev 2015, s. 95'ten): 1781-1782 · C. Fedakar'ın kitap adı «Anapa Kalesi (1781-1801)» (kitap okunmadı). Seçilen: TDV, 1783 (yıl). 1781 tek okunmuş kaynakta; ikinci bağımsız kaynak çıkarsa yeniden bakılır. KAPANDI.
