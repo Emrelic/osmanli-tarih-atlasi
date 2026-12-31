@@ -41,7 +41,7 @@ window.EKOKUMA_ISPANYA_1214 = [
 
 { id:"isp14-kolomb-isik-ve-kara-1492", tur:"tartisma",
   baslik:"Amerika'yı ilk kim gördü: Rodrigo de Triana mı, Kolomb mu?",
-  olay:["1492-10-12|Kolomb Amerika kıyılarına ulaştı"],
+  olay:["1492-10-12|Kolomb Yeni Dünya'da Guanahani'ye çıkıyor"],
   kisa:"Karayı gece ikide denizci Rodrigo de Triana gördü; Kolomb ise dört saat önce bir ışık gördüğünü söylüyordu.",
   metin:"11 Ekim 1492 gecesi saat on sularında Kolomb uzakta mum alevi gibi küçük bir ışık gördüğünü söyledi. Çağırdığı iki kişiden biri ışığı gördü, öteki göremedi. Gece ikide, en önde giden Pinta gemisinden kara göründü; seyir defteri karayı ilk görenin Rodrigo de Triana adlı denizci olduğunu yazar. Ortada ödül de vardı: krallar karayı ilk görene yılda on bin maravedi, Kolomb da ipek bir ceket vaat etmişti. Sabah Kolomb, yerlilerin Guanahani dediği küçük adaya çıktı.",
   kesinlik:"tartismali",

@@ -29,7 +29,7 @@ window.EKOKUMA_EFSANE_02 = [
 { id:"efsane-kolomb-oncesi-muslumanlar-amerika-1178",
   tur:"efsane-soylenti", alt_tur:"iddia", bilimsel_durum:"desteklenemiyor",
   baslik:"Müslüman denizciler Amerika'ya 1178'de, Kolomb'dan önce ulaştı mı?",
-  olay:["1492-10-12|Kolomb Amerika kıyılarına ulaştı"],
+  olay:["1492-10-12|Kolomb Yeni Dünya'da Guanahani'ye çıkıyor"],
   iddia:"Müslüman denizcilerin 1178'de, Kolomb'dan yaklaşık üç asır önce Amerika kıtasına ulaştığı söylenir.",
   kisa:"1178 tarihi okunan hakemli makalede geçmiyor; makale farklı bir anlatı ve rivayetleri sunuyor.",
   metin:"Şöyle bir iddia dolaşır: Müslüman denizciler Amerika'ya 1178'de, Kolomb'dan 314 yıl önce ulaştı. Okunan hakemli makalede (Quick ve Zengin, 2020), Kolomb öncesi Müslüman teması savunan Türkçe bir metinde, 1178 tarihi geçmiyor. Makale bunun yerine Mes'ûdî'nin (956 dolayı) aktardığı Endülüslü Haşhaş rivayetini, İdrisî'nin (1090-1180) Lizbon'dan yola çıkan denizciler rivayetini ve Mandinka seferleri anlatısını sunar; bazı iddialar için de 'yapılması gereken daha çok iş' olduğunu kendisi yazar. Makale bunları Kolomb öncesi temas kanıtı olarak ileri sürer; bağımsız bir akademik doğrulama ve 1178 tarihini veren bir kaynak bu turda bulunamadı. Bu nedenle 1178 tarihli iddia bilimsel olarak desteklenemiyor.",

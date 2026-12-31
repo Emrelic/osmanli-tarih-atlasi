@@ -47,7 +47,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-007839","toprak":true,  odak_yer:["Olivenza (Olivença)"], t:"1297-09-12", devlet:"portekiz", devletler:["portekiz","kastilya"], sinir_id:"",
   b:"Alcañices Antlaşması — Portekiz–Kastilya sınırının temeli", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["antlasma","konu-siyasi","portekiz","kastilya","ispanya"],
-  d:"Kastilya ile Portekiz Alcañices'te imzaladıkları antlaşmayla Riba-Côa topraklarını ve kalelerini, Olivença, Campo Maior ve San Felices de los Gallegos'u Portekiz'e bıraktı. Antlaşma Portekiz'in askerî olarak zaten tuttuğu durumu tescil etti. Olivença 1801'de yeniden el değiştirdi; bu dönemin sınır hattının koordinatı haritada yoktur.",
+  d:"Kastilya ile Portekiz Alcañices'te imzaladıkları antlaşmayla Riba-Côa topraklarını ve kalelerini, Olivença, Campo Maior ve San Felices de los Gallegos'u Portekiz'e bıraktı. Antlaşma Portekiz'in askerî olarak zaten tuttuğu durumu tescil etti. Olivença 1801'de yeniden el değiştirdi.",
   kaynak:"M. V. Magro, Porto Üniversitesi yüksek lisans tezi (2011) · F. J. Pizarro Gómez, Quintana 9 (2010), s. 75-101 (okundu)" },
 
 { kimlik:"m-009290","toprak":true,  yer_kon:[47.39254,8.04422], ic_not_odak:"ODAK-3112: Aargau'nun fethi; alınan kentlerden Aarau · konum: GeoNames #2661881", t:"1415-01-01", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
@@ -136,11 +136,6 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Pireneler Antlaşması Cerdanya'nın köylerini Fransa'ya bırakmıştı. Llívia'da imzalanan sözleşme Llívia'yı bu devrin dışında tuttu; Llívia o günden beri Fransız toprağıyla çevrili bir İspanyol anklavıdır. Çevresi 1866 Bayonne Antlaşması'yla ayrıntılı olarak tarif edildi.",
   kaynak:"Pireneler Antlaşması ve Llívia sözleşmesi metni (Digithèque MJP, Perpignan Üniversitesi) · UNTS c.1288 No. 907 (Bayonne 1866 md. XVI)" },
 
-{ kimlik:"m-012706","toprak":true,  t:"1668-05-02", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-guneyhol-fr-1",
-  b:"Aachen Barışı — Fransa ile İspanya arasında İspanyol Hollandası sınırının değişmesi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Lille",
-  etiket:["sinir","antlasma","konu-siyasi","fransa","ispanya"],
-  d:"Fransa ile İspanya arasında imzalanan Aachen Barışı İspanyol Hollandası ile Fransa arasındaki sınırı değiştirdi. Güney Hollanda–Fransa sınırı 1659, 1668, 1678 ve 1697 barışlarıyla defalarca değişti.", ic_not_d:"LAB-3112 d’den taşındı: değişti; bu hatların koordinatı haritada yoktur.",
-  kaynak:"Aachen Antlaşması metni (Digithèque MJP, 1668aix)" },
 
 { kimlik:"m-012785","toprak":true,  t:"1678-09-17", devlet:"fransa", devletler:["fransa","ispanya"], sinir_id:"dg5-fr-ch-jura-1",
   b:"Nijmegen Barışı (Fransa–İspanya) — Franş-Konte Fransa'ya geçti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Besançon",
@@ -267,7 +262,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-015693","toprak":true,  odak_yer:["Sebte (Ceuta)"], t:"1860-04-26", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"d1923-es-ma-ceuta",
   b:"Wad-Ras Antlaşması — Ceuta'nın sınırı genişletildi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","ispanya","fas"],
-  d:"İspanya–Fas savaşını bitiren Wad-Ras Antlaşması Ceuta'nın kara sınırını genişletti ve bir tarafsız bölge öngördü. Yeni hat 17 Kasım 1860'ta imzalanan işaretleme belgesiyle yerinde çizildi; akademik bir rapora göre Ceuta bugün de bu sözleşmelerdeki sınırlara sahiptir.",
+  d:"İspanya–Fas savaşını bitiren Wad-Ras Antlaşması Ceuta'nın kara sınırını genişletti ve bir tarafsız bölge öngördü. Yeni hat 17 Kasım 1860'ta imzalanan işaretleme belgesiyle yerinde çizildi; Ceuta bugün de bu sözleşmelerdeki sınırlara sahiptir.",
   kaynak:"Bermejo García vd., Ceuta y Melilla, frontera terrestre (Observatorio de Ceuta y Melilla, 2020)" },
 
 { kimlik:"m-015731","toprak":true,  odak_yer:["Torino","Nice"], t:"1861-03-07", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","fransa-cumhuriyet"], sinir_id:"dg4-sa-fr-1861",
@@ -658,7 +653,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-010846","toprak":true,  t:"1528-01-01", kesinlik:"yil", devlet:"ispanya", devletler:["ispanya","almanya"], sinir_id:"",
   b:"Utrecht piskoposu Overijssel'i (Twente, Enschede) V. Karl'a devretti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Enschede",
   etiket:["konu-siyasi","ispanya","almanya"],
-  d:"Utrecht Prens-Piskoposu Bavyeralı Heinrich, 1528'de Overijssel (Oversticht) üzerindeki dünyevî yetkisini V. Karl'a devretti; Twente ve Enschede Habsburg Hollandası'na katıldı. Devrin günü kaynaklarda çelişkili olduğundan yalnız yıl yazıldı.",
+  d:"Utrecht Prens-Piskoposu Bavyeralı Heinrich, 1528'de Overijssel (Oversticht) üzerindeki dünyevî yetkisini V. Karl'a devretti; Twente ve Enschede Habsburg Hollandası'na katıldı.",
   kaynak:"DBNL Van der Aa «Johan van Breda» (25 Şubat; başka kaynaklar 20 Ekim)" },
 
 { kimlik:"m-011897","toprak":true,  t:"1597-01-01", kesinlik:"yil", devlet:"hollanda", devletler:["hollanda","ispanya"], sinir_id:"",
@@ -788,7 +783,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-013127","toprak":true,  t:"1707-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","ispanya"], sinir_id:"",
   b:"Presidi Devleti Napoli genel valiliğiyle Avusturya'ya geçti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Orbetello",
   etiket:["konu-siyasi","avusturya","ispanya"],
-  d:"İspanyol Veraset Savaşı'nda Avusturya 1707'de Napoli Krallığı'nı ele geçirdi; ona bağlı Presidi Devleti (Orbetello) de Avusturya mülkü oldu. Kaynak yılı veriyor.",
+  d:"İspanyol Veraset Savaşı'nda Avusturya 1707'de Napoli Krallığı'nı ele geçirdi; ona bağlı Presidi Devleti (Orbetello) de Avusturya mülkü oldu.",
   kaynak:"Treccani «Stato dei Presidi»" },
 
 { kimlik:"m-013477","toprak":true,  t:"1736-01-01", kesinlik:"yil", devlet:"napoli", devletler:["napoli","habsburg"], sinir_id:"",

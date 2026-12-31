@@ -112,7 +112,7 @@ window.KRONOLOJI_COK_TUNUS = [
   gun:"1550 yazı (TDV ve Baskins gün vermez; 15 Eylül 1550 zaferi anan mektubun tarihi)",
   ic_not_d:"HARİTA: Mehdiye için 1544-1574 arası hiçbir kırılma yok (Turgut'un alışı, 1550 Habsburg işgali, 1554 çekilme). Cerbe 1550 işgali de haritada yok (yalnız 1560). Değişiklik kararı koordinatörde." },
 
-{ kimlik:"m-943178","toprak":true,  t:"1554-01-01", b:"İspanyollar Mehdiye'yi tahkimatını yıkıp Osmanlılara bıraktı (yıl)", tur:"idari", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-943178","toprak":true,  t:"1554-01-01", b:"İspanyollar Mehdiye'yi tahkimatını yıkıp Osmanlılara bıraktı", tur:"idari", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"], yer_id:"Mehdiye", taraflar:["ispanya"],
   d:"1550'de alınan Mehdiye'nin surları 1554'te İspanyollar tarafından havaya uçurulup şehir Osmanlılara bırakıldı.",
   kaynak:"Cristelle Baskins, Il Capitale Culturale, Supplementi 06 (2017), Mahdia makalesi (rivisteopen.unimc.it/index.php/cap-cult/article/download/1691/1232/9714; metin okundu)",

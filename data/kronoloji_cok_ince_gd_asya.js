@@ -63,23 +63,8 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   taraflar:["timor-beylikleri","hollanda-dogu-hint"], etiket:["konu-siyasi","konu-askeri"] },
 
 // ── KAMBOÇYA (POST-ANGKOR) ─────────────────────────────────────────
-{ kimlik:"m-011854","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Ayutthaya"], t:"1594-01-01", k:"askeri",tur:"askeri", b:"Siyam kuvvetleri Lovek'i aldı — Kmer başkenti yıkıldı",
-  gun:"1594 (yıl)", yer:"Lovek", kisiler:"Naresuan",
-  d:"Angkor'un terkinden sonra Kmer devletinin başkenti olan Lovek, Ayutthaya Kralı Naresuan'ın ordusuna 1594'te düştü. Şehir yağmalandı, kraliyet ailesi tutsak edildi, krallık uzun süre Siyam'a bağımlı hale geldi. Kamboçya bundan sonra başkentini Oudong dolayına taşıdı.",
-  kaynak:"David Chandler, A History of Cambodia (Westview Press, 4. bs., 2008) · David P. Chandler, Michael Vickery. Sayfa verilmedi.",
-  taraflar:["kamboc-kralligi","ayutthaya"], etiket:["konu-askeri","konu-siyasi"] },
 
-{ kimlik:"m-016365","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", t:"1887-10-17", k:"idari",tur:"idari", b:"Hindiçini Birliği kuruldu — Kamboçya Fransız Hindiçini'ne katıldı",
-  gun:"17 Ekim 1887", yer:"Hanoi", yer_id:"Hanoi (Thăng Long)",
-  d:"Fransa, Cochinchina, Annam, Tonkin ve Kamboçya'yı 1887'de tek bir genel valilik altında «Hindiçini Birliği» olarak topladı. 1863'te protektora kabul etmiş olan Kamboçya böylece Fransız idari sisteminin parçası oldu; Laos 1893'te eklendi.",
-  kaynak:"David Chandler, A History of Cambodia (Westview Press, 4. bs., 2008) · Nicholas Tarling (ed.), The Cambridge History of Southeast Asia, cilt 2 (Cambridge UP, 1992). Sayfa verilmedi.",
-  taraflar:["kamboc-kralligi","fransiz-cinhindi"], etiket:["konu-siyasi","konu-idari"] },
 
-{ kimlik:"m-018433","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1945-03-13", k:"siyasi",tur:"siyasi", b:"Sihanouk Japon baskısıyla Kamboçya'nın bağımsızlığını ilan etti",
-  gun:"13 Mart 1945", yer:"Phnom Penh", yer_id:"Phnom Penh", kisiler:"Norodom Sihanouk",
-  ic_not_ham_d:"Japon kuvvetleri 9 Mart 1945'te Fransız idaresini devirince, Japonların isteğiyle Kral Sihanouk Fransa ile protektora antlaşmalarının feshedildiğini ve Kamboçya'nın bağımsız olduğunu açıkladı. Bağımsızlık Japon himayesinde kaldı; Japonya'nın teslimiyle Fransa ülkeyi yeniden aldı (künyenin bitişi 1945-09-02).", d:"Japon kuvvetleri 9 Mart 1945'te Fransız idaresini devirince, Japonların isteğiyle Kral Sihanouk Fransa ile protektora antlaşmalarının feshedildiğini ve Kamboçya'nın bağımsız olduğunu açıkladı. Bağımsızlık Japon himayesinde kaldı; Japonya'nın teslimiyle Fransa ülkeyi yeniden aldı.",
-  kaynak:"David Chandler, A History of Cambodia (Westview Press, 4. bs., 2008). Sayfa verilmedi.",
-  taraflar:["kamboc-kralligi"], etiket:["konu-siyasi"] },
 
 // ── MALAY SULTANLIKLARI ────────────────────────────────────────────
 { kimlik:"m-014056","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", t:"1786-08-11", k:"siyasi",tur:"siyasi", b:"Francis Light Penang'ı Kedah Sultanı adına aldı — İngiltere'nin yarımadadaki ilk üssü",
@@ -90,9 +75,9 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 
 { kimlik:"m-014936","toprak":true,  onem:4, dunya:3, bolge_onem:5, puan_s:"v2", t:"1824-03-17", k:"siyasi",tur:"siyasi", b:"Anglo-Hollanda Antlaşması — Malay dünyası İngiliz ve Hollanda etki alanlarına bölündü",
   gun:"17 Mart 1824", yer:"Londra", yer_id:"Londra", odak_yer:["Malaka","Singapur","Bintan (Riau)"],
-  d:"İngiltere ve Hollanda, Boğaz'ın kuzeyindeki Malay yarımadasını İngiliz, güneydeki adalar dünyasını (Sumatra, Riau-Lingga, Cava) Hollanda etki alanı kabul eden bir antlaşma imzaladı; Malaka Hollanda'dan İngiltere'ye geçti. Tek bir Malay kültür alanı böylece iki sömürge sınırına bölündü; bugünkü Malezya-Endonezya sınırının kökeni budur.",
-  kaynak:"Barbara Watson Andaya & Leonard Y. Andaya, A History of Malaysia (Palgrave, 2. bs., 2001). Sayfa verilmedi.",
-  taraflar:["malay-sultanliklari","hollanda-dogu-hint","ingiltere"], etiket:["konu-diplomasi","konu-siyasi"] },
+  d:"İngiltere ve Hollanda, Boğaz'ın kuzeyindeki Malay yarımadasını İngiliz, güneydeki adalar dünyasını (Sumatra, Riau-Lingga, Cava) Hollanda etki alanı kabul eden bir antlaşma imzaladı; Malaka Hollanda'dan İngiltere'ye geçti. Tek bir Malay kültür alanı böylece iki sömürge sınırına bölündü; bugünkü Malezya-Endonezya sınırının kökeni budur. Antlaşmayla Bencoolen ve Sumatra'daki İngiliz mülkleri de Hollanda'ya bırakıldı.",
+  kaynak:"Barbara Watson Andaya & Leonard Y. Andaya, A History of Malaysia (Palgrave, 2. bs., 2001). Sayfa verilmedi. · NLB BiblioAsia 'Making History' (biblioasia.nlb.gov.sg/files/pdf/vol-15/v15-issue1_Makinghistory.pdf); Leiden Üniv. öğrenci tezi (studenttheses.universiteitleiden.nl/access/item%3A2662644/view)",
+  taraflar:["malay-sultanliklari","hollanda-dogu-hint","ingiltere","hollanda-malaka"], etiket:["konu-diplomasi","konu-siyasi"] },
 
 // ── MAJAPAHIT ──────────────────────────────────────────────────────
 { kimlik:"m-008538","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Trowulan"], t:"1357-01-01", k:"siyasi",tur:"siyasi", b:"Bubat Olayı — Majapahit ile Sunda Krallığı arasında kalıcı husumet doğdu",
@@ -113,7 +98,7 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   gun:"24 Şubat 1826", yer:"Yandabo",
   d:"Konbaung Hanedanı, yenilgisinin ardından imzaladığı antlaşmayla Arakan ve Tenasserim kıyılarını, Assam'daki ve Manipur üzerindeki iddialarını bıraktı ve büyük bir tazminat ödemeyi kabul etti. Bu, Birmanya'nın İngiliz Hindistanı tarafından parça parça kuşatılmasının ilk aşamasıdır.",
   kaynak:"Htin Aung, A History of Burma (Columbia UP, 1967) · Michael Aung-Thwin & Maitrii Aung-Thwin, A History of Myanmar since Ancient Times (Reaktion, 2012). Sayfa verilmedi.",
-  taraflar:["konbaung","ingiliz-hindistani"], etiket:["konu-diplomasi","konu-siyasi"] },
+  taraflar:["konbaung","ingiliz-hindistani","ingiliz-burma"], etiket:["konu-diplomasi","konu-siyasi"] },
 
 { kimlik:"m-015538","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1852-12-20", k:"siyasi",tur:"siyasi", b:"İngiltere Pegu eyaletini ilhak etti — Birmanya denizle bağını yitirdi", yer_id:"Pegu",
   gun:"20 Aralık 1852", yer:"Rangoon",
@@ -139,21 +124,11 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 // ── NGUYỄN (VİETNAM) ───────────────────────────────────────────────
 { kimlik:"m-015764","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Huế"], t:"1862-06-05", k:"siyasi",tur:"siyasi", b:"Saigon Antlaşması — Fransa Cochinchina'nın üç eyaletini aldı",
   gun:"5 Haziran 1862", yer:"Saigon", kisiler:"Tự Đức",
-  d:"Fransız-İspanyol seferinin ardından imzalanan antlaşmayla Nguyễn devleti Gia Định, Định Tường ve Biên Hòa eyaletlerini Fransa'ya bıraktı, Fransız misyonerlere serbestlik tanıdı ve ağır bir tazminat ödemeyi kabul etti. Bu, Vietnam'ın Fransız sömürgeleşmesinin ilk toprak kaybıdır; Vĩnh Long da 1867'de alındı.",
-  kaynak:"Nicholas Tarling (ed.), The Cambridge History of Southeast Asia, cilt 2 (Cambridge UP, 1992). Sayfa verilmedi.",
+  d:"Fransız-İspanyol seferinin ardından imzalanan antlaşmayla Nguyễn devleti Gia Định, Định Tường ve Biên Hòa eyaletlerini Fransa'ya bıraktı, Fransız misyonerlere serbestlik tanıdı ve ağır bir tazminat ödemeyi kabul etti. Bu, Vietnam'ın Fransız sömürgeleşmesinin ilk toprak kaybıdır; Vĩnh Long da 1867'de alındı. Antlaşmada Fransa tarafında Amiral Bonard vardı.",
+  kaynak:"Nicholas Tarling (ed.), The Cambridge History of Southeast Asia, cilt 2 (Cambridge UP, 1992). Sayfa verilmedi. · MJP Digithèque (Univ. de Perpignan, J.-P. Maury; birincil metin neşri; okundu), «Cochinchine, Vietnam, traité de Saigon, 1862» sayfası (tarih listesi)",
   taraflar:["nguyen-hanedani","fransiz-cinhindi"], etiket:["konu-siyasi","konu-diplomasi"] },
 
-{ kimlik:"m-016270","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1883-08-25", k:"siyasi",tur:"siyasi", b:"Harmand Antlaşması — Fransa Annam ve Tonkin üzerinde protektorayı dayattı",
-  gun:"25 Ağustos 1883", yer:"Huế", yer_id:"Huế (Phú Xuân)",
-  ic_not_ham_d:"Tonkin'de Fransız ilerleyişi ve Hanoi'nin alınmasıyla Huế sarayı, Harmand antlaşmasını imzaladı: Fransa'nın Annam ve Tonkin üzerinde protektorası kabul edildi, Binh Thuan Cochinchina'ya katıldı. 1884 Huế Antlaşması (künye içindeki madde) bunu düzenledi ve Çin'in yönetim üzerindeki iddiasını da sona erdirdi.", d:"Tonkin'de Fransız ilerleyişi ve Hanoi'nin alınmasıyla Huế sarayı, Harmand antlaşmasını imzaladı: Fransa'nın Annam ve Tonkin üzerinde protektorası kabul edildi, Binh Thuan Cochinchina'ya katıldı. 1884 Huế Antlaşması bunu düzenledi ve Çin'in yönetim üzerindeki iddiasını da sona erdirdi.",
-  kaynak:"Nicholas Tarling (ed.), The Cambridge History of Southeast Asia, cilt 2 (Cambridge UP, 1992). Sayfa verilmedi.",
-  taraflar:["nguyen-hanedani","fransiz-cinhindi"], etiket:["konu-siyasi","konu-diplomasi"] },
 
-{ kimlik:"m-018431","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", t:"1945-03-11", k:"siyasi",tur:"siyasi", b:"Bảo Đại Japon baskısıyla Vietnam'ın bağımsızlığını ilan etti",
-  gun:"11 Mart 1945", yer:"Huế", yer_id:"Huế (Phú Xuân)", kisiler:"Bảo Đại",
-  ic_not_ham_d:"Japonya'nın 9 Mart 1945'te Fransız yönetimini devirmesinin ardından, İmparator Bảo Đại Fransa ile antlaşmaların feshedildiğini ve Vietnam'ın Japon himayesinde bağımsız olduğunu ilan etti. Ağustos 1945'te Việt Minh ayaklanması sırasında Bảo Đại tahttan çekildi (künyenin bitişi).", d:"Japonya'nın 9 Mart 1945'te Fransız yönetimini devirmesinin ardından, İmparator Bảo Đại Fransa ile antlaşmaların feshedildiğini ve Vietnam'ın Japon himayesinde bağımsız olduğunu ilan etti. Ağustos 1945'te Việt Minh ayaklanması sırasında Bảo Đại tahttan çekildi.",
-  kaynak:"Nicholas Tarling (ed.), The Cambridge History of Southeast Asia, cilt 2 (Cambridge UP, 1992). Sayfa verilmedi.",
-  taraflar:["nguyen-hanedani"], etiket:["konu-siyasi"] },
 
 // ── CHAMPA ─────────────────────────────────────────────────────────
 { kimlik:"m-012103","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", odak_yer:["Vijaya"], t:"1611-01-01", k:"askeri",tur:"askeri", b:"Nguyễn Hoàng Phú Yên'i aldı — Champa'nın kuzey yakası Vietnam'a geçti",
@@ -243,8 +218,8 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 
 { kimlik:"m-014092","toprak":false,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1789-01-01", k:"askeri",tur:"askeri", b:"Đống Đa Zaferi — Nguyễn Huệ (Quang Trung) Qing ordusunu Hanoi yakınında bozguna uğrattı", yer_id:"Hanoi",
   gun:"1789 (yıl; Vietnam yeni yılı, ocak sonu-şubat başı)", yer:"Đống Đa", kisiler:"Nguyễn Huệ (Quang Trung)",
-  d:"Lê hanedanının çağrısıyla Vietnam'a giren Qing ordusu, 1789 yeni yılında Thăng Long (Hanoi) yakınında Quang Trung'un hızlı yürüyüşüyle yenildi. Zafer Tây Sơn'un kuzeyde meşruiyetini pekiştirdi; Qing Quang Trung'u sonunda resmen tanıdı.",
-  kaynak:"George Dutton, The Tây Sơn Uprising (University of Hawai'i Press, 2006). Sayfa verilmedi.",
+  d:"Lê hanedanının çağrısıyla Vietnam'a giren Qing ordusu, 1789 yeni yılında Thăng Long (Hanoi) yakınında Quang Trung'un hızlı yürüyüşüyle yenildi. Zafer Tây Sơn'un kuzeyde meşruiyetini pekiştirdi; Qing Quang Trung'u sonunda resmen tanıdı. Quang Trung, Thăng Long'daki Çing ordusunu gece saldırısıyla bozdu.",
+  kaynak:"George Dutton, The Tây Sơn Uprising (University of Hawai'i Press, 2006). Sayfa verilmedi. · R. J. Cima (ed.), Vietnam: A Country Study (Library of Congress, 1989; DTIC ADA217919, okundu), bl. 1: Quang Trung gece saldırısıyla Thăng Long'daki Çing ordusunu bozdu, 1789",
   taraflar:["tay-son","qing-hanedani","le-hanedani"], etiket:["konu-askeri","konu-siyasi"] },
 
 // ── THONBURI ───────────────────────────────────────────────────────
@@ -258,27 +233,22 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 // ── HAWAII KRALLIĞI ────────────────────────────────────────────────
 { kimlik:"m-014610","toprak":true,  onem:4, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Honolulu","Hawaii Adaları (Birleşme Öncesi — moku/aliʻi sistemi)"], t:"1810-01-01", k:"siyasi",tur:"siyasi", b:"Kauai ve Niihau Kamehameha'nın egemenliğini kabul etti — adalar birleşti",
   gun:"1810 (yıl)", yer:"Kauai", kisiler:"Kamehameha I, Kaumualii",
-  d:"Kamehameha'nın Kauai'yi işgal girişimleri başarısız kalınca Kauai Kralı Kaumualii 1810'da müzakereyle Kamehameha'nın üstünlüğünü kabul etti. Böylece bütün Hawaii adaları tek bir devletin çatısı altında birleşmiş oldu.",
-  kaynak:"Ralph S. Kuykendall, The Hawaiian Kingdom, cilt 1 (University of Hawaii Press, 1938). Sayfa verilmedi.",
+  d:"Kamehameha'nın Kauai'yi işgal girişimleri başarısız kalınca Kauai Kralı Kaumualii 1810'da müzakereyle Kamehameha'nın üstünlüğünü kabul etti. Böylece bütün Hawaii adaları tek bir devletin çatısı altında birleşmiş oldu. Katılım savaşmadan gerçekleşti.",
+  kaynak:"Ralph S. Kuykendall, The Hawaiian Kingdom, cilt 1 (University of Hawaii Press, 1938). Sayfa verilmedi. · https://www.nps.gov/puhe/learn/historyculture/stories.htm ; https://www.britannica.com/biography/Kamehameha-I",
   taraflar:["hawaii-kralligi"], etiket:["konu-siyasi"] },
 
 { kimlik:"m-014837","toprak":false,  onem:4, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Honolulu"], t:"1819-05-08", k:"olum",tur:"olum", b:"Kamehameha I öldü — Kapu sistemi yıkılmaya doğru gitti",
   gun:"8 Mayıs 1819", yer:"Kailua-Kona", kisiler:"Kamehameha I, Kamehameha II, Kaahumanu",
-  d:"Hawaii'yi birleştiren Kamehameha I 1819'da öldü; oğlu Liholiho (Kamehameha II) tahta çıktı. Kaahumanu'nun desteğiyle aynı yıl kapu (yasaklar) sistemi yıkıldı ve 1820'de Protestan misyonerler geldi.",
-  kaynak:"Ralph S. Kuykendall, The Hawaiian Kingdom, cilt 1 (University of Hawaii Press, 1938). Sayfa verilmedi.",
+  d:"Hawaii'yi birleştiren Kamehameha I 1819'da öldü; oğlu Liholiho (Kamehameha II) tahta çıktı. Kaahumanu'nun desteğiyle aynı yıl kapu (yasaklar) sistemi yıkıldı ve 1820'de Protestan misyonerler geldi. Kamehameha Kailua-Kona'da öldü; Kaʻahumanu kuhina nui makamıyla yönetime ortak oldu.",
+  kaynak:"Ralph S. Kuykendall, The Hawaiian Kingdom, cilt 1 (University of Hawaii Press, 1938). Sayfa verilmedi. · https://www.nps.gov/parkhistory/online_books/kona/history5a.htm ; https://ags.hawaii.gov/archives/online-exhibitions/centennial-exhibit/kuhina-nui-1819-1864/king-kamehameha-ii/",
   taraflar:["hawaii-kralligi"], etiket:["konu-siyasi"] },
 
 { kimlik:"m-015321","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1840-10-08", k:"siyasi",tur:"siyasi", b:"Hawaii ilk anayasasını yayımladı — mutlak monarşi sınırlandı",
   gun:"8 Ekim 1840", yer:"Honolulu", yer_id:"Honolulu", kisiler:"Kamehameha III",
-  d:"Kamehameha III, 1840 anayasasıyla Hawaii'ye yazılı bir hukuk düzeni, iki meclisli bir yasama organı ve bağımsız yargı getirdi. Arazi sistemi (Mahele, 1848) ve yabancıların toprak edinmesi bu çerçevede gelişti.",
-  kaynak:"Ralph S. Kuykendall, The Hawaiian Kingdom, cilt 1 (University of Hawaii Press, 1938). Sayfa verilmedi.",
+  d:"Kamehameha III, 1840 anayasasıyla Hawaii'ye yazılı bir hukuk düzeni, iki meclisli bir yasama organı ve bağımsız yargı getirdi. Arazi sistemi (Mahele, 1848) ve yabancıların toprak edinmesi bu çerçevede gelişti. Anayasayla bir yüksek mahkeme kuruldu.",
+  kaynak:"Ralph S. Kuykendall, The Hawaiian Kingdom, cilt 1 (University of Hawaii Press, 1938). Sayfa verilmedi. · https://ags.hawaii.gov/archives/online-exhibitions/centennial-exhibit/kuhina-nui-1819-1864/king-kamehameha-iii/ ; http://www.hawaiihistory.org/index.cfm?fuseaction=ig.page&PageID=285",
   taraflar:["hawaii-kralligi"], etiket:["konu-siyasi"] },
 
-{ kimlik:"m-016457","toprak":true,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", t:"1893-01-17", k:"siyasi",tur:"siyasi", b:"Kraliçe Liliuokalani devrildi — Hawaii Krallığı sona erdi",
-  gun:"17 Ocak 1893", yer:"Honolulu", yer_id:"Honolulu", kisiler:"Liliuokalani, Sanford Dole",
-  ic_not_ham_d:"Amerikalı iş adamlarından oluşan Emniyet Komitesi ve Amerikan denizcilerinin desteğiyle Kraliçe Liliuokalani tahttan indirildi; geçici hükûmet kuruldu ve Amerika ile ilhak için müzakere etti. Hawaii 1894'te Cumhuriyet, 1898'de Amerikan ilhakıyla (künye bitişi) Birleşik Devletler toprağı oldu.", d:"Amerikalı iş adamlarından oluşan Emniyet Komitesi ve Amerikan denizcilerinin desteğiyle Kraliçe Liliuokalani tahttan indirildi; geçici hükûmet kuruldu ve Amerika ile ilhak için müzakere etti. Hawaii 1894'te Cumhuriyet, 1898'de Amerikan ilhakıyla Birleşik Devletler toprağı oldu.",
-  kaynak:"Noenoe K. Silva, Aloha Betrayed: Native Hawaiian Resistance to American Colonialism (Duke UP, 2004) · Lilikalā Kameʻeleihiwa. Sayfa verilmedi. · Public Law 103-150, 23 Kasım 1993, 107 Stat. 1510 (govinfo.gov/content/pkg/STATUTE-107/pdf/STATUTE-107-Pg1510.pdf) — «on the afternoon of January 17, 1893, a Committee of Safety … deposed the Hawaiian monarchy and proclaimed the establishment of a Provisional Government» [EŞ MADDE m-028408]",
-  taraflar:["hawaii-kralligi"], etiket:["konu-siyasi"] },
 
 // ── RYUKYU KRALLIĞI ────────────────────────────────────────────────
 { kimlik:"m-012078","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Kyoto"], t:"1609-01-01", k:"askeri",tur:"askeri", b:"Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi",
@@ -314,9 +284,9 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 // ── LAOS KRALLIKLARI ───────────────────────────────────────────────
 { kimlik:"m-015022","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1828-01-01", k:"askeri",tur:"askeri", b:"Siyam Vientiane'i yıktı — Anouvong isyanı bastırıldı, Laos krallıkları Siyam'a bağlandı",
   gun:"1828 (yıl)", yer:"Vientiane", yer_id:"Vientiane", kisiler:"Anouvong",
-  d:"Kral Anouvong'un 1827'deki Siyam karşıtı ayaklanması bastırıldı; 1828'de Siyam orduları Vientiane'i yakıp yıktı, halkın büyük kısmını Siyam'ın kuzeydoğusuna sürdü. Vientiane krallığı fiilen sona erdi, Luang Prabang ve Champasak Siyam'a doğrudan bağlı kaldı.",
-  kaynak:"Martin Stuart-Fox, A History of Laos (Cambridge UP, 1997) · David K. Wyatt, Thailand: A Short History (Yale UP, 2. bs., 2003). Sayfa verilmedi.",
-  taraflar:["laos-kralliklari","siyam-chakri"], etiket:["konu-askeri","konu-siyasi"] },
+  d:"Kral Anouvong'un 1827'deki Siyam karşıtı ayaklanması bastırıldı; 1828'de Siyam orduları Vientiane'i yakıp yıktı, halkın büyük kısmını Siyam'ın kuzeydoğusuna sürdü. Vientiane krallığı fiilen sona erdi, Luang Prabang ve Champasak Siyam'a doğrudan bağlı kaldı. Kral Anou yakalandı.",
+  kaynak:"Martin Stuart-Fox, A History of Laos (Cambridge UP, 1997) · David K. Wyatt, Thailand: A Short History (Yale UP, 2. bs., 2003). Sayfa verilmedi. · D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 474: Vientiane krallığının sonu 1827-28; A. M. Savada (ed.), Laos: A Country Study (LoC 1995, okundu), bl. 1: Anou Ekim 1828 ortasından sonra yakalandı",
+  taraflar:["laos-kralliklari","siyam-chakri","vientiane-krallik"], etiket:["konu-askeri","konu-siyasi"] },
 
 // ── UMIT-1115 maritim: Cava İngiliz ara dönemi ve Japon işgali (Ricklefs tam metni, archive.org) ──
 { kimlik:"m-014648", onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1811-08-04", k:"askeri", tur:"askeri", b:"İngiliz donanması Batavia önünde göründü — Cava'nın İngiliz fethi başladı",

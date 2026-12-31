@@ -31,7 +31,7 @@ window.KRONOLOJI_ISPANYA_B = [
 { taraflar: ["ispanya"], kimlik:"m-038718","toprak":false,  t:"1542-09-16", b:"Chupas Savaşı: Vaca de Castro Almagro'nun oğlunu yendi", tur:"savas", onem:3, dunya:2, kapsam:"ic",
   etiket:["askeri","fetih","peru","iç-savaş"],
   yer_id:"Lima (Ciudad de los Reyes)",
-  d:"Şarlken'in gönderdiği vali Vaca de Castro, Guamanga yakınındaki Chupas'ta Genç Almagro'nun ordusunu yendi. Böylece kralın otoritesi Peru'da yeniden tesis edildi; bu, aynı yıl çıkarılan Yeni Yasalar ve Peru Genel Valiliği'nin kuruluşunun (1542-11-20) hemen öncesine rastlar.",
+  d:"Şarlken'in gönderdiği vali Vaca de Castro, Guamanga yakınındaki Chupas'ta Genç Almagro'nun ordusunu yendi. Böylece kralın otoritesi Peru'da yeniden tesis edildi; bu, aynı yıl çıkarılan Yeni Yasalar ve Peru Genel Valiliği'nin kuruluşunun hemen öncesine rastlar.",
   kaynak:"1911 Encyclopaedia Britannica, 'Peru': \"On the 16th of September 1542 he defeated the army of Almagro the Lad in the battle of Chupas near Guamanga\"",
   ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
 
@@ -50,12 +50,6 @@ window.KRONOLOJI_ISPANYA_B = [
   ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
 
 // === C) 17. YÜZYIL SONU – BOURBON İSPANYASI =========================================
-{ taraflar: ["ispanya", "fransa"], kimlik:"m-038871", t:"1697-09-20", b:"Ryswick Barışı: İspanya Fransa ile barış imzaladı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis",
-  etiket:["diplomasi","ispanya","fransa","ryswick"],
-  yer_id:"Madrid",
-  d:"Dokuz Yıl Savaşları'nı bitiren Ryswick Barışı 20 Eylül 1697'de Fransa ile İngiltere, İspanya ve Hollanda arasında imzalandı; İmparatorluk bir süre daha dışarıda kaldı. İspanya zayıflamış olarak çıktı ve beş yıl sonra Carlos II'nin ölümüyle (1 Kasım 1700) açılacak veraset sorununa hazırlıksız girdi.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Ryswick, Treaty of' (en.wikisource.org): \"on the 20th of September 1697 a treaty of peace was signed between France and the three powers, England, Spain and Holland, the Empire still holding aloof\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
 { taraflar: ["ispanya"], kimlik:"m-038908","toprak":false,  t:"1746-07-09", b:"V. Felipe öldü, VI. Fernando tahta çıktı", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
   etiket:["siyaset","ispanya","bourbon","hukumdar"],
   yer_id:"Madrid",
@@ -103,7 +97,7 @@ window.KRONOLOJI_ISPANYA_B = [
 { taraflar: ["ingiltere", "fransa-cumhuriyet", "ispanya"], kimlik:"m-038976","toprak":false,  t:"1812-07-22", b:"Salamanca Savaşı: Wellington Marmont'u yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","napolyon","yarimada-savasi"],
   yer_id:"Salamanca",
-  d:"Wellington, Marmont'un Fransız ordusunu Salamanca'da yendi ve Madrid'in yolunu açtı. Fransız Kralı Joseph Madrid'i terk etti; savaş Yarımada Savaşı'nın dönüm noktalarından biri oldu.",
+  d:"Wellington, Marmont'un Fransız ordusunu Salamanca'da yendi ve Madrid'in yolunu açtı. Kral Joseph Bonaparte Madrid'i terk etti; savaş Yarımada Savaşı'nın dönüm noktalarından biri oldu.",
   kaynak:"1911 Encyclopaedia Britannica, 'Peninsular War': \"On the 22nd of July 1812, which brought on the important battle of Salamanca (q.v.) in Which Wellington gained a decisive\"",
   ic_not:"Tek kaynak (EB1911); gün cümlede okundu. Joseph'in Madrid'den ayrılışı bu pasajda ('Wellington then brought up Hill to Madrid') ima edilir, ayrı tarihle okunmadı. İkinci akademik teyit bekler." },
 { taraflar: ["ingiltere", "fransa-cumhuriyet"], kimlik:"m-038980","toprak":false,  t:"1813-10-07", b:"Bidasoa geçişi: Wellington İspanya'dan Fransa'ya girdi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
@@ -116,7 +110,7 @@ window.KRONOLOJI_ISPANYA_B = [
 // === E) AMERİKA BAĞIMSIZLIK DÖNEMİ ve ARDILLARI (1821-1822) =========================
 { taraflar: ["ispanya", "yeni-ispanya"], kimlik:"m-038994", odak_yer:["Puebla de los Ángeles"],"toprak":true,  t:"1821-08-24", b:"Córdoba Antlaşmaları: İspanya Yeni İspanya'nın bağımsızlığını fiilen kabul etti", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
   etiket:["diplomasi","meksika","bağımsızlık","yeni-ispanya"],
-  d:"İspanyol Genel Kaptanı Juan O'Donojú ile Meksika İmparatorluğu temsilcisi Agustín de Iturbide, Veracruz'un iç kesimindeki Córdoba kasabasında bir araya gelerek Meksika'nın bağımsızlığını tanıyan antlaşmaları imzaladı. Antlaşma Yeni İspanya Genel Valiliği'nin sonunu belgeler; Meksika İmparatorluğu İspanyol hanedanından bir prensin tahtına davet edilmesini öngörüyordu.",
+  d:"İspanyol Genel Kaptanı Juan O'Donojú ile Meksika tarafını temsil eden Agustín de Iturbide, Veracruz'un iç kesimindeki Córdoba kasabasında bir araya gelerek Meksika'nın bağımsızlığını tanıyan antlaşmaları imzaladı. Antlaşma Yeni İspanya Genel Valiliği'nin sonunu belgeler; Meksika İmparatorluğu İspanyol hanedanından bir prensin tahtına davet edilmesini öngörüyordu.",
   kaynak:"es.wikisource.org, 'Tratados de Córdoba' (Tratados celebrados en la villa de Córdoba el 24 del presente...): \"Verificóse la entrevista en la villa de Córdoba el 24 de Agosto de 1821\"",
   ic_not:"Birincil belge metninden gün okundu (24 Ağustos 1821; yer: Córdoba, Veracruz). Atlasın yeni-ispanya künyesi 1821-09-27'de kapanır; Córdoba günü künye ucundan 34 gün önce olup ±30 gün penceresinde değildir, künye ucu ayrı olayla (Mexico City'ye giriş) gerekçelendirilmelidir. Metnin içeriği (bağımsızlık tanınması, İspanyol prens daveti) yalnız giriş ve başlıktan okundu; tüm maddeler okunmadı." },
 
@@ -171,10 +165,10 @@ window.KRONOLOJI_ISPANYA_B = [
   d:"ABD zırhlısı Maine, Havana limanında battı. Olay Amerikan kamuoyunda savaş çığlığını yükseltti ve 25 Nisan 1898'de ABD'nin İspanya'ya savaş ilanına giden süreci hızlandırdı; Paris Antlaşması (10 Aralık 1898) İspanya'nın Küba, Porto Riko, Filipinler ve Guam üzerindeki egemenliğini sona erdirdi.",
   kaynak:"Library of Congress, 'Hispanic World of 1898' Introduction (loc.gov/rr/hispanic/1898/chronology.html): \"On April 25, 1898 the United States declared war on Spain following the sinking of the Battleship Maine in Havana harbor on February 15, 1898\"; EB1911 'Philippine Islands': \"On the 15th of February 1898 in Havana harbour, the U.S.S. 'Maine' was blown up.\"",
   ic_not:"ÇİFT TEYİT: LoC Hispanic Division ve EB1911 'Philippine Islands' aynı günü verir (15 Şubat 1898). Bağımsız kaynaklar. Patlamanın nedeni (mayın/iç kaza) kaynaklarda tartışmalı olup bu maddede hüküm verilmedi." },
-{ kimlik:"m-200191", taraflar: ["abd", "ispanya"], "toprak":true, t:"1898-10-18", b:"İspanyol kuvvetleri Porto Riko'yu boşalttı, ABD askerî yönetimi başladı (askerî denetim; egemenlik devri ayrı)", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-200191", taraflar: ["abd", "ispanya"], "toprak":true, t:"1898-10-18", b:"İspanyol kuvvetleri Porto Riko'yu boşalttı, ABD askerî yönetimi başladı", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["toprak","porto-riko","abd","1898","son"],
   yer_id:"San Juan",
-  d:"18 Ekim 1898'de öğlen İspanyol kuvvetleri San Juan'dan çekildi; Tümgeneral Brooke adayı ABD askerî yönetimi altına aldı. Egemenliğin devri Paris Antlaşması'nın imzasıyladır (10 Aralık 1898; yürürlük 11 Nisan 1899) ve ayrı maddelerde anlatılır.",
+  d:"18 Ekim 1898'de öğlen İspanyol kuvvetleri San Juan'dan çekildi; Tümgeneral Brooke adayı ABD askerî yönetimi altına aldı. Egemenliğin devri Paris Antlaşması'nın imzasıyladır (10 Aralık 1898; yürürlük 11 Nisan 1899).",
   kaynak:"Ex parte Baez, 177 U.S. 378 (1900), olgu bölümü: «the evacuation and retirement of the Spanish forces from the island of Puerto Rico occurred on the 18th day of October, 1898. Thereupon, and on said date, Major General John R. Brooke ... assumed the government»; William Dinwiddie, Puerto Rico: Its Conditions and Possibilities (Harper, 1899), 'The Evacuation': «Spain formally released Puerto Rico from her sovereignty at twelve o'clock on Tuesday, October 18, 1898».",
   ic_not:"İKİ KAYNAK (mahkeme kararı olgu anlatımı + Dinwiddie 1899; Dinwiddie tam kitap okunmadı, alıntı tota.world aktarımı). Atlasın 1899-01-01 'ABD askerî yönetimi' tarihi Küba'ya aittir (m-039158). F8 (Emre, 5 Ekim 2026) gereği Porto Riko yerleşimlerinin d: kırılması imza gününde (1898-12-10) kaldı; fiilî ABD denetimi isg: katmanına (1898-10-18..1898-12-10) eklendi (UMIT, 23.12.2026; MACAIR 'fiilî gün' kuralını geri çekti). Brooke Raporu (War Dept 1899) okunmadı." },
 { kimlik:"m-200192", odak_yer:["San Antonio de los Cobres","Rinconada (Puna)"], taraflar: ["arjantin-cumhuriyeti", "sili-cumhuriyeti"], "toprak":false, t:"1899-03-24", b:"Puna de Atacama hakem komisyonu (Buchanan) kararını verdi; Puna Arjantin'e bırakıldı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",

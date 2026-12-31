@@ -6938,8 +6938,8 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "melayu-jambi",
    "majapahit"
   ],
-  "d": "1347'de Adityavarman Malayupura'da, 1286'da Cava'dan getirilen Amoghapasa heykelinin arkasına Sanskrit bir metin kazıttı; Minangkabau bölgesindeki bu krallık hâlâ Malayu adını taşıyordu.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XIII: «In 1347 he was at Malayupura, where he had a Sanskrit text engraved on the back of an image of Amoghapasa. This image, ... brought from Java in 1286.»",
+  "d": "1347'de Adityavarman Malayupura'da, 1286'da Cava'dan getirilen Amoghapasa heykelinin arkasına Sanskrit bir metin kazıttı; Minangkabau bölgesindeki bu krallık hâlâ Malayu adını taşıyordu. Adityawarman Majapahit çevresindendi ve Melayu kralı sıfatıyla Minangkabau yaylasına taşınan yeni bir merkezi temsil ediyordu.",
+  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XIII: «In 1347 he was at Malayupura, where he had a Sanskrit text engraved on the back of an image of Amoghapasa. This image, ... brought from Java in 1286.» · Coedès (1968) · Cambridge History of Southeast Asia I (1992). Sayfa verilmedi.",
   "gun": "1347 (yıl); gün yok",
   "kesinlik": "yil",
   "ic_not": "Pencere sonrası (1347); künye t=1347 bu son tanığa dayanır."
@@ -7704,7 +7704,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "campa"
   ],
   "yer": "Champa",
-  "d": "Coedès: 1278 ve 1280'de Pekin'e çağrılan Indravarman V elçiliklerle bundan kaçındı; 1281'de Sogatu ve Liu Shen Champa'da Moğol idaresi kurmakla görevlendirildi, halk Prens Harijit'in önderliğinde direndi; 1283-85 sefer.", "ic_not_d":"LAB-3112 d’den taşındı: sefer (bu pencerenin dışı).",
+  "d": "1278 ve 1280'de Pekin'e çağrılan Indravarman V elçiliklerle bundan kaçındı; 1281'de Sogatu ve Liu Shen Champa'da Moğol idaresi kurmakla görevlendirildi, halk Prens Harijit'in önderliğinde direndi; 1283-85'te sefer yapıldı.", "ic_not_d":"LAB-3112 d’den taşındı: sefer (bu pencerenin dışı).",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-3: «But in 1281 Sogatu and Liu Shen were ordered to establish a Mongol administration in Champa.»",
   "gun": "1281 (yıl)",
   "kesinlik": "yil"
@@ -8220,7 +8220,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "cebu-racaligi"
   ],
   "yer": "Cebu",
-  "d": "Hall: takımadayı 1521'de Magellan keşfetti ve San Lazaro adını verdi. Cebu'ya çıkış günü Hall'da yoktur.",
+  "d": "Magellan 1521'de takımadayı keşfetti ve San Lazaro adını verdi.",
   "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm İspanyollar Filipinler'de: «discovered by Magellan in 1521»",
   "gun": "1521 (yıl)",
   "kesinlik": "yil",
@@ -8242,7 +8242,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "cebu-racaligi"
   ],
   "yer": "Cebu",
-  "d": "Hall: Miguel Lopez de Legaspi 1564 sonunda Meksika'dan yola çıktı ve izleyen Nisan'da Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu; 1572'deki ölümünden önce Cebu, Leyte, Panay, Mindoro ve Luzon ovasında İspanyol denetimini yaydı.",
+  "d": "Miguel Lopez de Legaspi 1564 sonunda Meksika'dan yola çıktı ve izleyen Nisan'da Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu; 1572'deki ölümünden önce Cebu, Leyte, Panay, Mindoro ve Luzon ovasında İspanyol denetimini yaydı.",
   "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm İspanyollar Filipinler'de: «late in 1564, Miguel Lopez de Legaspi» · «landed on Cebu and planted the first Spanish settlement there»",
   "gun": "1565-04-27 (Cuma)",
   "kesinlik": "gun",
@@ -8647,12 +8647,12 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   ],
   "t": "1283-01-01",
   "tur": "hukumdar",
-  "b": "Rama Khamheng Sukhothai tahtında (Hall: 1283-c.1317); Tay yazısının icadı",
+  "b": "Rama Khamheng Sukhothai tahtında (1283-c.1317); Tay yazısının icadı",
   "taraflar": [
    "sukhothai"
   ],
   "yer": "Sukhothai",
-  "d": "Hall Rama Khamheng'in saltanatını 1283-c.1317 olarak verir; 1283'te Tay yazısı icat edildi (Coedès, stelden: 'In 1205 [i.e., A.D. 1283] ... King Rama Khamhaeng applied all his energy'). Coedès Rama Khamhaeng'in tahta çıkış tarihinin bilinmediğini yazar.",
+  "d": "Rama Khamheng'in saltanatı 1283-c.1317 olarak verilir; 1283'te Tay yazısı icat edildi; Coedès'in aktardığı yazıta göre Kral Rama Khamheng o yıl bütün gayretini bu işe verdi. Rama Khamhaeng'in tahta çıkış tarihi bilinmez. Olay ünlü Ram Khamhaeng Taş Yazıtı'na kaydedilmiştir; yazıtın özgünlüğü tartışmalıdır.",
   "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7: «Rama Khamheng, or ‘Rama the Brave’ (1283-c.1317)» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-5: «We do not know the date at which Rama Khamhaeng, son of the founder of the dynasty of Sukhothai, succeeded his elder brother»",
   "gun": "1283 (yıl; Hall)",
   "kesinlik": "yil",
@@ -8675,7 +8675,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "phayao"
   ],
   "yer": "Sukhothai",
-  "d": "Coedès: eski bir metne göre 1287'de Chiangrai prensi Mangrai, Phayao prensi Ngam Muang ve Sukhothai kralı Rama Khamhaeng uygun bir yerde buluşup sağlam bir dostluk paktı yaptı ve herkes ülkesine döndü. Yıl Pagan'ın Çin-Moğol birliklerince alındığı yıldır (Hall da aynı yılı verir).",
+  "d": "Eski bir metne göre 1287'de Chiangrai prensi Mangrai, Phayao prensi Ngam Muang ve Sukhothai kralı Rama Khamhaeng uygun bir yerde buluşup sağlam bir dostluk paktı yaptı ve herkes ülkesine döndü. Yıl Pagan'ın Çin-Moğol birliklerince alındığı yıldır.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-5: «concluded a strong pact of friendship, and then each returned to his own country» | Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7: «In 1287 Mangrai, Rama Khamheng and Ngam Muong, the Chief of P’ayao, met together and concluded a firm pact of friendship»",
   "gun": "1287 (yıl)",
   "kesinlik": "yil",

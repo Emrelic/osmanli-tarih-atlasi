@@ -459,9 +459,9 @@ window.OLAYLAR_2S1019 = [
 
 
 
-{ taraflar: ["kastilya", "merini"], kimlik:"m-008356","toprak":true,  bolge:1, t:"1344-03-26",
+{ taraflar: ["kastilya","merini","granada","aragon"], kimlik:"m-008356","toprak":true,  bolge:1, t:"1344-03-26",
   k:"fetih",
-  onem:2,
+  onem:4,
   dunya:2,
   kapsam:"dis",
   yer_id:"Cezîretülhadrâ (Algeciras)", odak_yer:["Cezîretülhadrâ (Algeciras)"],
@@ -471,6 +471,6 @@ window.OLAYLAR_2S1019 = [
   yer:"Cezîretülhadrâ (Algeciras)",
   kisiler:"XI. Alfonso, Sultan Ebü'l-Hasen",
   etiket:["askeri", "toprak-kazanc"],
-  d:"Kastilya Kralı XI. Alfonso'nun yaklaşık yirmi ay süren kuşatmasının ardından 21 Mart 1344'te başlayan görüşmeler sonunda Merînî hükümdarı Ebü'l-Hasen Müslümanlara şehri terk etmelerini bildirdi; 26 Mart'ta Villa Nueva, ertesi gün Villa Vieja boşaltıldı ve Kastilyalılar şehri devraldı. Alfonso XI 28 Mart 1344'te (Palmiye Pazarı) törenle şehre girdi. Cezîretülhadrâ 1369'a dek Kastilya'da kaldı.",
-  kaynak:"Manuel López Fernández, «Algeciras entre Castilla y Granada (1344-1393)», Almoraima 41 (2014), s. 121-122 (Instituto de Estudios Campogibraltareños; Crónica de Alfonso XI s. 388-390'a dayanır) — AYNEN: «cuando el día 26 de marzo [...] los musulmanes algecireños recibieron una carta del sultán Abu l-Hasan ordenándoles abandonar su ciudad» · aynı yazar, Almoraima 54 (2021), s. 17-26: «entró en la ciudad el 28 de marzo de 1344» · TDV `nasriler` / `merinîler` yalnız 744 (1344) yılını verir (çelişki yok) · hassasiyet: GÜN · tek yazarlı kaynak, bağımsız ikinci akademik kaynak okunamadı" },
+  d:"Kastilya Kralı XI. Alfonso'nun yaklaşık yirmi ay süren kuşatmasının ardından 21 Mart 1344'te başlayan görüşmeler sonunda Merînî hükümdarı Ebü'l-Hasen Müslümanlara şehri terk etmelerini bildirdi; 26 Mart'ta Villa Nueva, ertesi gün Villa Vieja boşaltıldı ve Kastilyalılar şehri devraldı. Alfonso XI 28 Mart 1344'te (Palmiye Pazarı) törenle şehre girdi. Cezîretülhadrâ 1369'a dek Kastilya'da kaldı. Tarîf (Salado) yenilgisinin ardından gelen bu kayıpla Boğaz kıyısında Müslümanların elinde yalnız Cebelitârık kaldı. I. Yûsuf 1344'te Kastilya ve Aragon ile barış yapmak zorunda kaldı; Kuzey Afrika yardımı kesildi ve Nasrîler kalıcı olarak savunma siyasetine çekildi.",
+  kaynak:"Manuel López Fernández, «Algeciras entre Castilla y Granada (1344-1393)», Almoraima 41 (2014), s. 121-122 (Instituto de Estudios Campogibraltareños; Crónica de Alfonso XI s. 388-390'a dayanır) — AYNEN: «cuando el día 26 de marzo [...] los musulmanes algecireños recibieron una carta del sultán Abu l-Hasan ordenándoles abandonar su ciudad» · aynı yazar, Almoraima 54 (2021), s. 17-26: «entró en la ciudad el 28 de marzo de 1344» · TDV `nasriler` / `merinîler` yalnız 744 (1344) yılını verir (çelişki yok) · hassasiyet: GÜN · tek yazarlı kaynak, bağımsız ikinci akademik kaynak okunamadı · M. López Fernández, La reconquista en la frontera del Estrecho (1250-1462), Instituto de Estudios Campogibraltareños 2009 (okundu) (26 Mart 1344) · TDV `nasriler` · TDV `meriniler`" },
 ];

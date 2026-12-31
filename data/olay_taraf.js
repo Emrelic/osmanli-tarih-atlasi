@@ -2511,6 +2511,6 @@ window.OLAY_TARAF = {
  "0969-07-06|Kumandan Cevher es-Sıkıllî Fustat'a girerek Mısır'ı fethetti; İhşîdîler sona erdi": ["fatimi","ihsidi"],
  "1187-07-04|Selâhaddin Hıttîn'de Haçlı ordusunu yok etti (savaş 3-4 Temmuz 1187; sonuç günü 4 Temmuz).": ["eyyubi","kudus-kralligi"],
  "1492-10-12|Kolomb Yeni Dünya'da Guanahani'ye çıkıyor": ["ispanya"],
- "1498-05-20|Gama Hindistan'a, Kalküta açığına demirliyor": ["portekiz"],
+ "1498-05-20|Gama Hindistan'a, Kalikut açığına demirliyor": ["portekiz"],
  "1522-09-06|Victoria dünyayı dolaşıp Sanlúcar'a dönüyor": ["ispanya"],
 };

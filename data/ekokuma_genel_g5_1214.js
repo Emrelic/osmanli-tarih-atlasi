@@ -124,7 +124,7 @@ window.EKOKUMA_GENEL_G5_1214 = [
 
 { id:"tartisma-tomar-1581-yemin-ve-uygulama-ozerklik-mi-kimlik-mi", tur:"tartisma",
   baslik:"Tomar'da II. Felipe ne yemin etti? Portekiz'e verilen ‘özerklik’ sözü ne kadar tutuldu?",
-  olay:["1581-04-16|Tomar Cortes'i — II. Felipe Portekiz kralı ilan edildi, İberya Birliği başladı"],
+  olay:["1581-04-16|İberya Birliği: Portekiz tacı İspanya kralına geçti"],
   kisa:"Nisan 1581'de Tomar Cortes'inde II. Felipe, Portekiz'in fuero ve ayrıcalıklarını korumaya yemin etti. Ribeiro da Silva Tomar'ı şahsî taç birliği olarak okur; Santaella Stella ise yeminin altı maddesinin uygulanmadığını savunur.",
   metin:"Felipe II'nin 1580'de Almeirim Cortes'ine Ossuna Dükü aracılığıyla önerdiği ‘yirmi beş madde’yi Portekizliler kabul etmemişti; veba yüzünden Lizbon yerine Nisan 1581'de Tomar'da toplanan Cortes'te Felipe kral olarak yemin etti; Estado'lar o maddelerin yeminle onaylanmasını istedi. Ribeiro da Silva'ya göre Tomar'ın bıraktığı özerklik, iki tacın şahsî birliğiydi, krallıkların birliği değil; Felipe maddeleri tam yeminle de onaylamadı ve kuru gümrükleri (portos secos) 1592'de yeniden kurup bir maddeyi bozdu. Santaella Stella ise yeminin geleneksel anlatıda ‘tutuldu’ sayıldığını, oysa II (Cortes Portekiz'de toplanır), III (vali Portekizli olur), IV ve VI (görevler ve garnizonlar Portekizlilere), VII (Hindistan ve Gine ticareti) ile XV (Portekiz Konseyi) maddelerinin uygulanmadığını ve bunun I. maddedeki ayrıcalıkları zedelediğini yazar; ‘Patente’ Lizbon'da 15 Kasım 1582'de düzenlendi.",
   kesinlik:"tartismali",

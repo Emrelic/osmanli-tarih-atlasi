@@ -70,7 +70,7 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-007640","toprak":false,  odak_yer:["Lizbon","Porto","Faro"], t:"1281-01-01", b:"XIII. yüzyıl sonunda Portekiz — Burgonya hanedanı ve Reconquista'nın mirası", ic_not_b:"eski b: Atlasın açılışında Portekiz — Burgonya hanedanı ve Reconquista'nın mirası", tur:"kurulus", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["hanedan","konu-siyasi","konu-hanedan"],
-  d:"Atlas penceresi açıldığında Portekiz Krallığı 1139'dan beri bağımsız, sınırları 1249'da Algarve'nin fethiyle bugünkü hâline kavuşmuş bir Burgonya hanedanı krallığıdır — Avrupa'nın Reconquista'yı en erken tamamlayan devletidir. Bu erken bitiş, Kastilya ve Aragon henüz Endülüs'le uğraşırken Portekiz'i Atlantik'e yönelmeye hazırlayan yapısal bir avantaj olarak okunur.",
+  d:"XIII. yüzyıl sonunda Portekiz Krallığı 1139'dan beri bağımsız, sınırları 1249'da Algarve'nin fethiyle bugünkü hâline kavuşmuş bir Burgonya hanedanı krallığıdır — Avrupa'nın Reconquista'yı en erken tamamlayan devletidir. Bu erken bitiş, Kastilya ve Aragon henüz Endülüs'le uğraşırken Portekiz'i Atlantik'e yönelmeye hazırlayan yapısal bir avantaj olarak okunur.",
   kaynak:"TDV `portekiz`: 1095'te bağımsız devlet kurulması başladı · standart akademik kronoloji (Algarve fethi 1249)" },
 
 { kimlik:"m-007757","toprak":false,  t:"1290-03-01", b:"Coimbra (Lizbon) Üniversitesi kuruldu", tur:"bilim", onem:3, dunya:1, kapsam:"ic", yer_id:"Lizbon",
@@ -134,14 +134,14 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Bartolomeu Dias komutasındaki üç gemilik filo, Afrika'nın güney ucunu dolaşarak Hint Okyanusu'na açıldı; kıyı boyunca dönüş yolunda burnu 'Fırtınalar Burnu' diye adlandırdı, kral II. João ise umut dolu bir isim tercih ederek 'Ümit Burnu' dedi. Bu, Avrupa'dan Hindistan'a doğrudan deniz yolunun teknik olarak mümkün olduğunu kanıtladı.",
   kaynak:"TDV `portekiz`: \"1486: Bartolomeu Diaz Ümitburnu'nu dolaştı\" · standart akademik kronoloji yılı 1488 olarak teyit eder (varış tarihi)" },
 
-{ kimlik:"m-010258", t:"1494-06-07", b:"Tordesillas Antlaşması — dünya iki devlet arasında bölüşüldü", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"", odak_yer:"Valladolid",
+{ "taraflar": ["ispanya"], kimlik:"m-010258", t:"1494-06-07", b:"Tordesillas Antlaşması — dünya iki devlet arasında bölüşüldü", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"", odak_yer:"Valladolid",
   etiket:["diplomasi","antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Papa'nın hakemliğiyle Portekiz ve Kastilya-Aragon, Yeşil Burun Adaları'nın 370 fersah batısından geçen bir hat boyunca dünyayı iki nüfuz alanına böldü: Portekiz hattın doğusunu (Afrika, Hindistan yolu, sonradan Brezilya'nın bir kısmı), Kastilya batısını aldı. Bu, Avrupa dışı dünyanın iki güç tarafından resmen paylaşıldığı ilk antlaşmadır.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (EHNE, 'Treaty of Tordesillas, June 7, 1494'; Britannica)" },
 
 { kimlik:"m-010274","toprak":false,  t:"1495-10-25", b:"I. Manuel tahta çıktı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","konu-hanedan"],
-  d:"II. João'nun vârissiz ölümüyle uzak akrabası Manuel tahta çıktı; otuz yıl sürecek saltanatı boyunca Vasco da Gama'nın Hindistan yolu, Kalikut'tan Malaka'ya bütün Hint Okyanusu imparatorluğunun kuruluşu ve Manuelino sanat üslubunun altın çağı yaşandı — tarihyazımında bu dönem 'I. Manuel'in Altın Çağı' olarak anılır.",
+  d:"II. João'nun vârissiz ölümüyle uzak akrabası Manuel tahta çıktı; yirmi altı yıl sürecek saltanatı boyunca Vasco da Gama'nın Hindistan yolu, Kalikut'tan Malaka'ya bütün Hint Okyanusu imparatorluğunun kuruluşu ve Manuelino sanat üslubunun altın çağı yaşandı — tarihyazımında bu dönem 'I. Manuel'in Altın Çağı' olarak anılır.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Emanuel I.», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Emanuel_I. (19.12.2026 okundu). Kaynağın verdiği: 1495 (EB); 25 Ekim EB'de yok [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-010279","toprak":false,  t:"1496-12-05", b:"Yahudi ve Müslümanların sürgün fermanı", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon",
@@ -153,20 +153,12 @@ window.KRONOLOJI_PORTEKIZ = [
 // III. HİNT YOLU VE İLK İMPARATORLUK (1498-1521)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-010299","toprak":false,  t:"1498-05-20", b:"Vasco da Gama, Kalikut'a ulaştı — Hindistan'a deniz yolu açıldı", tur:"bilim", onem:5, dunya:5, kapsam:"dis", yer_id:"Kalikut (Kozhikode)",
-  etiket:["bilim","ekonomi","toprak-kazanc","konu-askeri","konu-bilim","konu-ekonomi"],
-  d:"Vasco da Gama komutasındaki dört gemilik filo, Ümit Burnu'nu dolaşıp Doğu Afrika kıyısından pilot alarak Hindistan'ın Kalikut limanına ulaştı. Avrupa ile Hindistan arasında Osmanlı ve Memlük denetimindeki Kızıldeniz-Akdeniz güzergâhına ihtiyaç duymayan bir deniz yolu açıldı; bu, sonraki bir asrın dünya ticaret dengesini yeniden kuracak bir dönüm noktasıdır.",
-  kaynak:"TDV `portekiz`: \"1498: Vasco da Gama deniz yoluyla Hindistan'a (Kaliküt) ulaştı\"", ic_not_kaynak:"`data/kronoloji_memluk.js:308` ile `dunya` birebir hizalı" },
 
 { kimlik:"m-010330","toprak":false,  t:"1500-01-01", b:"Casa da Índia kuruldu — baharat tekelinin idare merkezi", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon", kapsam_genis:true,
   etiket:["ekonomi","reform","konu-ekonomi","konu-islahat"],
   d:"I. Manuel, Hindistan'la bütün ticareti kraliyet tekeli hâlinde yürütmek için Casa da Índia'yı kurdu; kurum, Hindistan seferlerinin finansmanından baharatın Avrupa'ya dağıtımına kadar bütün zinciri denetledi. 1503'te Henrique'in eski Gine-Mina kurumunu da içine alarak Portekiz'in bütün denizaşırı ticaretinin tek elden yönetildiği bir devlet tekeline dönüştü.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (kurumun 1500 tarihi ve işlevi çoklu akademik kaynakla teyitli)" },
 
-{ kimlik:"m-010347","toprak":false,  t:"1500-04-22", b:"Cabral filosu Hindistan yolunda Brezilya kıyısına ulaştı (Monte Pascoal)", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"", odak_yer:"Porto Seguro",
-  etiket:["toprak-kazanc","ekonomi","konu-askeri","konu-ekonomi"],
-  d:"Pedro Álvares Cabral, on üç gemilik bir filoyla Hindistan'a giderken rotası Atlantik'in batısına kaydı ve 22 Nisan 1500'de bugünkü Brezilya kıyısını gördü; toprağı 'Vera Cruz Adası' sanarak Portekiz adına ilhak etti. Tordesillas hattının Brezilya'yı Portekiz payına düşürmesiyle birleşince bu rastlantı, üç asır sürecek bir Güney Amerika sömürgesinin başlangıcı oldu.",
-  kaynak:"Pero Vaz de Caminha, Carta a el-rei D. Manuel (Torre do Tombo): 'terça-feira das Oitavas da Páscoa, que foram vinte e um dias de Abril' deniz işaretleri, ertesi gün (22 Nisan) akşama doğru kara/Monte Pascoal görüldü — Jaime Raposo Costa, 'A Carta de Pero Vaz de Caminha: a importância do seu estudo', Revista Convergência Lusíada (Real Gabinete Português de Leitura). https://convergencialusiada.com.br/rcl/article/download/1030/795" },
 
 { kimlik:"m-010360","toprak":false,  t:"1501-01-01", gun:"ilk taş 6 Ocak 1501 ya da 1502 — kurumun kendisi yılı kesinleştirmiyor", b:"Jerónimos Manastırı'nın inşaatı başladı — Manuelino üslubunun anıtı", tur:"kultur", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon",
   etiket:["kultur","konu-kultur","konu-imar"],
@@ -178,10 +170,6 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Vasco da Gama'nın ikinci seferinde başlattığı cartaz sistemi, Hint Okyanusu'nda seyreden her Asyalı ticaret gemisinin Portekiz limanlarından geçiş izni almasını zorunlu kıldı; izinsiz yakalanan gemiler mallarına el konularak batırıldı. Bu, Portekiz'in gücünü toprak fethiyle değil deniz üzerindeki zorla-tekel ile kurduğu bir stratejinin resmî aracıydı ve on sekizinci yüzyıla dek yürürlükte kaldı.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Cartaz sisteminin 1502'de Vasco da Gama'nın ikinci seferiyle başlatılması — çoklu akademik özet kaynak)" },
 
-{ kimlik:"m-010423", t:"1505-07-24", b:"Kilve'nin yağmalanması — Doğu Afrika kıyısında ilk üs zinciri", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Kilwa Kisiwani (Kilve)",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"İlk Hindistan genel valisi Francisco de Almeida, Doğu Afrika kıyısında Portekiz denetimi kurmak için Kilve Sultanlığı'nı sekiz gemiyle bastı; şehir direnmeden teslim oldu. Üç hafta sonra aynı filo Mombasa'yı da top ateşine tutup yağmaladı — Sofala ve Kilve'de kalıcı kaleler kurma emri buradan çıktı.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama ('Sack of Kilwa', '7th Portuguese India Armada (Almeida, 1505)' — akademik özet kaynaklar) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ans., Kilve maddesi (islamansiklopedisi.org.tr/kilve): Francisco d’Almeida 1505’te 500 kişilik kuvvetle adaya çıktı, Kilve kolayca işgal edildi" },
 
 { kimlik:"m-010425","toprak":false,  t:"1505-08-14", b:"Mombasa'nın top ateşiyle yağmalanması", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Mombasa",
   etiket:["askeri","konu-askeri"],
@@ -203,11 +191,6 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Afonso de Albuquerque, Bicapur Sultanlığı'ndan Goa'yı ele geçirdi; şehir kısa sürede Portekiz'in Asya'daki bütün topraklarının (Estado da Índia) başkenti ve dört buçuk asır sürecek bir sömürge merkezi oldu. Goa'nın limanı ve tersanesi, Hint Okyanusu filolarının ana üssüne dönüştü.",
   kaynak:"TDV `portekiz`: \"Goa (1510), Malay/Malezya (1511), Hürmüz, Diû (1515) ve Seylan (1517) gibi önemli ticaret merkezleri ve dolayısıyla büyük gelir getiren baharat ticareti ele geçirildi.\"" },
 
-{ kimlik:"m-010514","toprak":true,  t:"1511-08-24", b:"Malaka'nın fethi — baharat yolunun boğazı ele geçirildi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Malaka",
-  etiket:["askeri","toprak-kazanc","ticaret","konu-askeri","konu-ekonomi"],
-  d:"Albuquerque, Malaka Boğazı'nı denetleyen zengin liman şehri Malaka'yı Malaka Sultanlığı'ndan aldı. Boğaz, Hint Okyanusu ile Güneydoğu Asya baharat adaları arasındaki tek deniz geçidiydi; onun ele geçirilmesi Portekiz'e baharat ticaretinin kaynağına doğrudan erişim sağladı.",
-  kaynak:"TDV `portekiz`: \"1511: Malezya zaptedildi\" (Malaka Sultanlığı kastediliyor)",
-  ic_not:"UMIT-1115 maritim: gün 10 Ağustos 1511 — ÇİFT TEYİT: TDV malaka («10 Ağustos 1511 tarihinde Alfonso de Albuquerque tarafından ele geçirildi») ve TDV malezya (aynı gün) + Coedès, The Indianized States of Southeast Asia (1968, archive.org tam metin): «he seized it on August 10, 1511». Vikipedi'nin 15 Ağustos'u dayanak sayılmadı; Ricklefs (3. bs.) gün vermez ('Temmuz ve Ağustos başı çatışmalar'). · HAKEM Ç-K6-T2M-1 (16.12) uygulandı 30.12.2026: şehrin düşüşü 24 Ağustos 1511 (Cajani, Didactica Historica 7, 2021; Tew Yen Hong vd., J. of Al-Tamaddun 20/1, 2025). TDV «Malaka» 10 Ağustos verir (ikinci ve kesin saldırı)." },
 
 { kimlik:"m-010520","toprak":false,  odak_yer:["Lizbon"], t:"1512-01-01", b:"Ordenações Manuelinas — birleşik hukuk kodu yürürlüğe girdi", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["reform","konu-islahat","konu-hukuk"],
@@ -231,12 +214,12 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-010633","toprak":false,  t:"1517-01-01", b:"Seylan'a ulaşıldı — tarçın adası", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"", odak_yer:"Kolombo",
   etiket:["ticaret","toprak-kazanc","konu-askeri","konu-ekonomi"],
-  d:"Portekiz gemileri Seylan adasına ulaşıp Kotte Krallığı ile ticaret ayrıcalıkları içeren bir anlaşma yaptı; tarçın tekelini denetlemek için kısa süre sonra Colombo'da bir kale inşa edildi. Ada, Portekiz'in Hint Okyanusu ağının en doğu ucundaki kalıcı üssü oldu.",
+  d:"Portekiz gemileri Seylan adasına ulaşıp Kotte Krallığı ile ticaret ayrıcalıkları içeren bir anlaşma yaptı; tarçın tekelini denetlemek için kısa süre sonra Colombo'da bir kale inşa edildi. Ada, Portekiz'in Hint Okyanusu ağının kalıcı üslerinden biri oldu.",
   kaynak:"TDV `portekiz`: \"Goa (1510), Malay/Malezya (1511), Hürmüz, Diû (1515) ve Seylan (1517) gibi önemli ticaret merkezleri ve dolayısıyla büyük gelir getiren baharat ticareti ele geçirildi.\"", ic_not_kaynak:"Dikkat: yerleşim kaydı yok, `yer_id` boş bırakıldı" },
 
 { kimlik:"m-010743","toprak":false,  t:"1521-12-13", gun:"13 Aralık 1521 I. Manuel'in ölümü; III. João'nun aklamasyonu 19 Aralık", b:"I. Manuel öldü, III. João tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","konu-kisiler","konu-hanedan"],
-  d:"Hint Okyanusu imparatorluğunun kurucusu I. Manuel öldü; oğlu III. João, otuz altı yıl sürecek saltanatında imparatorluğu Brezilya'ya (donatary kaptanlıklar), Japonya'ya (Cizvit misyonları) ve Fas'a (Sa'dî mücadelesi) doğru genişletecek, aynı zamanda Portekiz Engizisyonu'nu kuracaktı.",
+  d:"Hint Okyanusu imparatorluğunun kurucusu I. Manuel öldü; oğlu III. João, otuz altı yıl sürecek saltanatında imparatorluğu Brezilya'ya (donatary kaptanlıklar) ve Japonya'ya (Cizvit misyonları) doğru genişletecek, Fas'ta ise Sa'dîlere karşı mevzi yitirecek, aynı zamanda Portekiz Engizisyonu'nu kuracaktı.",
   kaynak:"Encyclopaedia of Portuguese Expansion (FCSH-UNL), 'Dom Manuel I (1469-1521)' ve 'Dom João III (1502/1521-1557)'" },
 
 { kimlik:"m-010790","toprak":false,  odak_yer:["Cidde","Süveyş"], t:"1525-01-01", b:"Selman Reis'in raporu — Kızıldeniz savunma planı", tur:"reform", onem:2, dunya:2, kapsam:"dis", yer_id:"", kapsam_genis:true,
@@ -329,26 +312,14 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Genç Kral Sebastião, Fas'a bir haçlı seferi düzenleyip tahttan indirilmiş Sa'dî sultanı Muhammed el-Mütevekkil'i geri getirmeye kalkıştı; Osmanlı destekli Sultan Abdülmelik'in ordusu Portekiz ordusunu Vâdisseyl'de imha etti. Sebastião savaş alanında öldü, vâris bırakmadı ve Abdülmelik de aynı gün öldü — üç kral bir günde kaybedildiği için savaş 'Üç Kral Savaşı' olarak da anılır.",
   kaynak:"TDV `portekiz`: 1578 (4 Ağustos): Vâdisseyl Savaşında Portekiz ordusu yenildi, Kral Sebastian öldürüldü · TDV `sadiler`: Sultan Abdülmelik çarpışma sırasında öldü (4 Ağustos 1578) — Dikkat: TDV'de savaşın müstakil maddesi yok, iki kaynaktan birleştirildi" },
 
-{ kimlik:"m-011692","toprak":false,  t:"1580-08-25", b:"Alcântara Savaşı — İspanya birliğinin askerî kesinleşmesi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
-  etiket:["askeri","hanedan","konu-askeri","konu-hanedan"],
-  d:"Sebastião'nun vârissiz ölümünden sonra Portekiz tahtına en güçlü aday olan İspanya Kralı II. Felipe'nin ordusu, rakip aday Dom António'yu Alcântara'da (Lizbon yakınında) kesin bir yenilgiye uğrattı. Zafer, Felipe'nin Portekiz tahtını fiilen ele geçirmesini sağladı; sekiz ay sonra Tomar Cortes'i bunu resmen onaylayacaktı.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Battle of Alcântara, 25 Ağustos 1580)" },
 
-{ kimlik:"m-011704","toprak":false,  odak_yer:["Lizbon"], t:"1581-04-16", b:"Tomar Cortes'i — II. Felipe Portekiz kralı ilan edildi, İberya Birliği başladı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"",
-  etiket:["hanedan","anayasa","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
-  d:"Portekiz kortesleri Tomar'da toplanıp İspanya Kralı II. Felipe'yi I. Felipe unvanıyla Portekiz kralı tanıdı; Felipe karşılığında Portekiz'in kendi hukukunu, parasını, dilini ve denizaşırı imparatorluğunu ayrı tutacağına yemin etti. Altmış yıl sürecek İberya Birliği (1581-1640) böyle başladı — Portekiz bağımsız bir taç olarak değil, kişisel birlik hâlinde varlığını sürdürdü.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Cortes of Tomar, 16 Nisan 1581) | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): 1580 hanedan sona erdi, meclis II. Felipe’yi Portekiz kralı ilan etti (1581), 1640’a kadar şahsî birlik" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. İSPANYA BİRLİĞİ, RESTORASYON VE BREZİLYA ALTINI (1622-1761)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-012212","toprak":true,  t:"1622-04-23", b:"Hürmüz'ün kaybı — Safevî-İngiliz ortak seferi", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Hürmüz Adası",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Safevî Şahı I. Abbas, İngiliz Doğu Hindistan Şirketi donanmasının desteğiyle Hürmüz'ü 108 yıllık Portekiz hâkimiyetinden aldı. Kayıp, Portekiz'in Basra Körfezi'ndeki tekelinin sonu ve İngiliz-Hollanda rekabetinin Hint Okyanusu'nda Portekiz'in yerini almaya başladığının ilk büyük işaretiydi.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Hürmüz'ün 23 Nisan 1622'de Safevî-İngiliz ortak seferiyle alınması); TDV `hurmuz--iran` bu olayı 108 yıllık işgalin sonu olarak anar" },
 
-{ kimlik:"m-012407","toprak":false,  t:"1640-12-01", b:"Bragança Hanedanı'nın restorasyonu — bağımsızlık geri alındı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
+{ "taraflar": ["ispanya"], kimlik:"m-012407","toprak":false,  t:"1640-12-01", b:"Bragança Hanedanı'nın restorasyonu — bağımsızlık geri alındı", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","isyan","konu-siyasi","konu-isyan","konu-hanedan"],
   d:"Lizbon'daki bir saray darbesiyle Bragança Dükü, IV. João unvanıyla kral ilan edildi; altmış yıllık İspanya birliği fiilen sona erdi. Ayaklanma, otuz yıllık bir bağımsızlık savaşını (1640-1668) başlattı ve Portekiz sömürge imparatorluğunun (Ceuta hariç) neredeyse tamamını yeni hanedana devretti.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Encyclopedia.com, 'Restoration, Portuguese War of'; 1 Aralık 1640 darbesi)" },
@@ -363,10 +334,6 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"IV. João'nun kızı Catherine, İngiltere Kralı II. Charles ile evlenerek İngiliz-Portekiz ittifakını güvenceye aldı; çeyiz olarak nakit paranın yanında Tanca ve Bombay limanları İngiltere'ye devredildi (Bombay'ın fiilî teslimi 1665'i buldu). Bu evlilik antlaşması, hâlâ İspanya ile savaş hâlindeki Portekiz'in bağımsızlığını uluslararası güvenceye kavuşturan kilit diplomatik hamlelerden biriydi.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (1661 İngiliz-Portekiz evlilik antlaşması, evliliğin 21 Mayıs 1662'de gerçekleşmesi, Bombay'ın 1665'te devri)" },
 
-{ kimlik:"m-012670","toprak":false,  t:"1665-06-17", b:"Montes Claros Savaşı — Restorasyon Savaşı'nın kesin zaferi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"", odak_yer:["Badajoz","Évora"],
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Marquês de Marialva komutasındaki Portekiz-İngiliz birleşik ordusu, Vila Viçosa yakınında İspanyol ordusunu ağır bir yenilgiye uğrattı; bu, Restorasyon Savaşı'nın en büyük ve son büyük muharebesiydi. Zafer, İspanya'nın Portekiz'i yeniden ilhak etme umudunu fiilen bitirdi ve üç yıl sonraki Lizbon Antlaşması'nın yolunu açtı.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Battle of Montes Claros, 17 Haziran 1665)" },
 
 
 { kimlik:"m-012987","toprak":false,  t:"1693-01-01", b:"Minas Gerais'te altın bulundu — Brezilya altın çağı başladı", tur:"ekonomi", onem:5, dunya:3, kapsam:"dis", yer_id:"", odak_yer:"Ouro Preto",
@@ -386,7 +353,7 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-013671","toprak":false,  t:"1755-11-02", b:"Pombal, Lizbon'un yeniden inşasını üstlendi", tur:"reform", onem:5, dunya:2, kapsam:"ic", yer_id:"Lizbon",
   etiket:["reform","bilim","konu-bilim","konu-imar","konu-islahat","afet","afet-deprem"],
-  d:"Kral I. José'nin başbakanı Marquês de Pombal, depremin ertesinde şehri geniş caddeler, ızgara planlı bloklar ve deprem sarsıntısını sönümleyen ahşap iskelet yapılarla ('gaiola pombalina') yeniden inşa etti. Bu, dünyada bilimsel deprem mühendisliği ilkelerine dayanan ilk büyük şehir yeniden inşa projelerinden biri sayılır.",
+  d:"Kral I. José'nin başbakanı, sonradan Marquês de Pombal olacak devlet adamı, depremin ertesinde şehri geniş caddeler, ızgara planlı bloklar ve deprem sarsıntısını sönümleyen ahşap iskelet yapılarla ('gaiola pombalina') yeniden inşa etti. Bu, dünyada bilimsel deprem mühendisliği ilkelerine dayanan ilk büyük şehir yeniden inşa projelerinden biri sayılır.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Pombal'ın yeniden inşa planı, ızgara sokak düzeni ve deprem dirençli yapı tekniği)" },
 
 { kimlik:"m-013712","toprak":false,  t:"1759-09-03", b:"Cizvitlerin Portekiz İmparatorluğu'ndan kovulması", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"Lizbon",
@@ -415,7 +382,7 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-014562","toprak":false,  t:"1807-11-29", b:"Kraliyet ailesi Brezilya'ya kaçtı", tur:"kriz", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
   etiket:["kriz","hanedan","konu-siyasi","konu-hanedan"],
-  d:"Napolyon'un Portekiz'i işgal emrini öğrenen Naip Prens João, İngiliz donanmasının koruması altında on bin kişilik kraliyet mensubu ve saray çevresiyle Lizbon'dan Brezilya'ya doğru yola çıktı; iki gün sonra Fransız birlikleri şehre girdi. Bu, bir Avrupa hanedanının denizaşırı bir sömürgeye tamamen taşındığı benzersiz bir olaydır.",
+  d:"Napolyon'un Portekiz'i işgal emrini öğrenen Naip Prens João, İngiliz donanmasının koruması altında on bin kişilik kraliyet mensubu ve saray çevresiyle Lizbon'dan Brezilya'ya doğru yola çıktı; ertesi gün Fransız birlikleri şehre girdi. Bu, bir Avrupa hanedanının denizaşırı bir sömürgeye tamamen taşındığı benzersiz bir olaydır.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (kraliyet ailesinin 29 Kasım 1807'de yola çıkışı, Junot'nun 30 Kasım'da Lizbon'a girişi)" },
 
 { kimlik:"m-014568","toprak":false,  t:"1808-01-28", b:"Brezilya limanları dost uluslara açıldı", tur:"reform", onem:4, dunya:2, kapsam:"dis", yer_id:"Salvador (Bahia)",
@@ -492,10 +459,6 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Kral I. Carlos ve veliaht Prens Luís Filipe, açık bir arabayla Lizbon'da Terreiro do Paço meydanından geçerken cumhuriyetçi suikastçılar tarafından vurularak öldürüldü. Suikast, monarşinin son iki yılına damgasını vurdu ve genç kardeş II. Manuel'in kısa, kırılgan saltanatını başlattı.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Lisbon Regicide, 1 Şubat 1908)" },
 
-{ kimlik:"m-016779","toprak":true,  t:"1910-10-05", b:"Cumhuriyet ilan edildi — monarşi sona erdi", tur:"birlesme", onem:5, dunya:3, kapsam:"ic", yer_id:"Lizbon",
-  etiket:["isyan","anayasa","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"],
-  d:"Cumhuriyetçi subaylar ve sivillerin Lizbon'da başlattığı iki günlük bir ayaklanmanın ardından Portekiz Cumhuriyeti ilan edildi; Kral II. Manuel İngiltere'ye kaçtı ve yedi asırlık Portekiz monarşisi sona erdi. Bu, Portekiz'in kendi tarihinde ilk cumhuriyet deneyimiydi ve on altı yıl sürecek istikrarsız Birinci Cumhuriyet dönemini açtı.",
-  kaynak:"TDV `portekiz`: 1910 (Ekim): Cumhuriyet ilân edildi, Kral II. Emanuel İngiltere'ye kaçtı" },
 
 { kimlik:"m-016794","toprak":false,  t:"1911-04-20", gun:"20 Nisan 1911 kararname; Diário do Governo'da 21 Nisan", b:"Kilise-devlet ayrılığı yasası — laik cumhuriyet reformları", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["reform","din","konu-din","konu-islahat"],
@@ -514,7 +477,7 @@ window.KRONOLOJI_PORTEKIZ = [
 
 { kimlik:"m-017726","toprak":false,  t:"1923-01-01", gun:"yıl özeti", ic_not_gun:"yıl özeti — olay değil; 29 Ekim 1923 atlas penceresinin sınır işaretidir, Portekiz'de o gün bir olay yoktur", b:"1923'te Portekiz — istikrarsız Birinci Cumhuriyet", ic_not_b:"eski b: Atlas penceresinin kapanışında Portekiz — istikrarsız Birinci Cumhuriyet", tur:"diger", onem:2, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["anayasa","konu-islahat","konu-hukuk"],
-  d:"Atlas penceresi kapandığında Portekiz, on üç yılda kırktan fazla hükümet değişikliği yaşamış istikrarsız bir cumhuriyettir; ekonomik kriz ve siyasî kutuplaşma üç yıl sonra (1926) bir askerî darbeyle sonuçlanacak, bu da nihayetinde Salazar'ın otuz altı yıllık Estado Novo rejimine yol açacaktır.",
+  d:"1923'te Portekiz, on üç yılda kırktan fazla hükümet değişikliği yaşamış istikrarsız bir cumhuriyettir; ekonomik kriz ve siyasî kutuplaşma üç yıl sonra (1926) bir askerî darbeyle sonuçlanacak, bu da nihayetinde Salazar'ın otuz altı yıllık Estado Novo rejimine yol açacaktır.",
   kaynak:"TDV `portekiz`: \"Devam eden siyasî istikrarsızlık ve toplumsal kargaşa nihayet İspanya’da olduğu gibi askerî bir darbeyle son buldu ve General Gomes da Costa idareyi ele geçirdi (Mayıs 1926).\" — bu madde atlas penceresinin kapanışında durumu özetler, olayın kendisi pencere dışındadır" }
 
 ];

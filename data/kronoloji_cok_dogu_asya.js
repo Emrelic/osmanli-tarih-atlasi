@@ -81,7 +81,7 @@ window.KRONOLOJI_COK_DOGU_ASYA = [
 
 { kimlik:"m-016241","toprak":true,  t:"1882-01-01", b:"Sarawak, Baram nehri havzasını Brunei'den aldı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   etiket:["toprak-kazanc","toprak-kayip","konu-siyasi","borneo","sarawak"], yer_id:"Baram (bölge)", taraflar:["sarawak-brooke","brunei-sultanligi"],
-  d:"Rajah Charles Brooke, Baram vadisinin tamamını Brunei Sultanı'ndan yıllık bir ödeme karşılığı elde etti. Brunei bu kayıp ve 1890'daki Limbang ilhakıyla kıyı Borneo'daki gelir kaynaklarının çoğunu yitirdi; ardından İngiltere 1888'de sultanlığı himayesine aldı. Baram'ın alınması, Sarawak'ın Brunei'yi iki parçaya bölen hattı tamamlama yolundaki ikinci büyük adımıdır.",
+  d:"Rajah Charles Brooke, Baram vadisinin tamamını Brunei Sultanı'ndan yıllık bir ödeme karşılığı elde etti. Brunei bu kayıp ve 1890'daki Limbang ilhakıyla kıyı Borneo'daki gelir kaynaklarının çoğunu yitirdi; İngiltere ise sultanlığı 1888'de himayesine almıştı. Baram'ın alınması, Sarawak'ın Brunei'yi iki parçaya bölen hattı tamamlama yolundaki ikinci büyük adımıdır.",
   kaynak:"Steven Runciman, The White Rajahs (Cambridge UP, 1960) · Nicholas Tarling, Britain, the Brookes and Brunei (Oxford UP, Kuala Lumpur, 1971). Sayfa verilmedi (açılmadı).",
   gun:"1882", ic_not_gun:"1882 (yıl; kaynak «1882» der, gün bulunamadı). Atlasın haritadaki 1882-06-13 günü bir DAYANAK değildir — çelişkide atlas düzelir.",
   ic_not_d:"Haritadaki Baram (bölge) · Niah kıyısı (bölge) 1882-06-13 kırılmasını kapatır; günün doğruluğu ölçülemedi (yıl eşleşiyor). «1888 himaye» ayrıntısı hafızadan; sınanmamıştır." },
