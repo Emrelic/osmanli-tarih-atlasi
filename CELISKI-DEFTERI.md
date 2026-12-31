@@ -2877,3 +2877,42 @@ Masson 1903: ilk sözleşme 1542 · İtalya Dışişleri sayfası: 1544 · Bitos
 
 ## Ç-OSMANLI15-3112-1 — Aydın'ın yeniden işgali: 3 mü, 4 Temmuz 1919 mu (30 Aralık 2026, duzelt-osmanli15)
 TDV aydin (depodaki önbellek): 4 Temmuz · M. Turan, N. Uzman, «Millî Mücadele Döneminde Aydın», TÜBA 2022 (doi 10.53478/TUBA.978-625-8352-63-4.ch03), özet, gövde (s. 104) ve sonuç: 3 Temmuz. Aynı çalışma kurtuluş için bir yerde 28, bir yerde 30 Haziran der. Tek kaynak TDV'ye karşı günü değiştirmez: 4 Temmuz kaldı (m-975002). Okunmadı: Türk İstiklal Harbi c. II ks. 1. AÇIK.
+
+## Ç-VIKI-3112-1 — Grodno'nun 1941 işgali ve 1944 kurtuluşu (31 Aralık 2026, DUZELT-VIKI-3112)
+Encyclopaedia Judaica «Grodno»: 22 Haziran 1941 ve 14 Temmuz 1944 · haritadaki kayıt: 23 Haziran ve 16 Temmuz (yalnız Vikipedi). İkinci bağımsız kaynak okunmadı (sztetl.org.pl 403). Gün korundu. AÇIK.
+
+## Ç-VIKI-3112-2 — Tournai 862'den sonra kimin (31 Aralık 2026, DUZELT-VIKI-3112)
+Enciclopedia Italiana «Tournai»: çevre Flandre'ye katıldı, şehir ise kralın altındaki piskoposun senyörlüğüydü · haritada 862-01-01'de Batı Francia dilimi kapanır · Pirenne I: Baudouin'in kontluğu 864 (?). Dilimin sonu değiştirilmedi. AÇIK.
+
+## Ç-VIKI-3112-3 — Loon Kontluğu'nun Liège'e geçişi (31 Aralık 2026, DUZELT-VIKI-3112)
+Pirenne II: Liège 1361'de kontluğu ele geçirdi · «Territorium Loon» (daris.be, yerel derleme): Arnold van Rummen haklarını 1366'da sattı. 21 Eylül 1366 günü akademik kaynakta okunmadı. Gün korundu (Hasselt, m-008630). AÇIK.
+
+## Ç-VIKI-3112-4 — Müttefiklerin Brüksel'e girişi 1814 (31 Aralık 2026, DUZELT-VIKI-3112)
+Pirenne VI: Prusya öncüsü 1 Şubat 1814 · haritada 2 Şubat (bütün Belçika için tek gün, m-014721). Ch. Terlinden 1913 okunmadı. Gün korundu. AÇIK.
+
+## Ç-VIKI-3112-5 — Mons'un kurtuluşu 1944 (31 Aralık 2026, DUZELT-VIKI-3112)
+Blumenson: öncüler 2 Eylül gecesi, kesin denetim 3 Eylül sabahı · Belçika Savunma Bakanlığı yayını ve CegeSoma: 2 Eylül akşamı. KARAR: 3 Eylül (denetimin kesinleştiği gün; ilk giriş kayıtta yazılı). KAPANDI.
+
+## Ç-VIKI-3112-6 — Gorizia'nın Avusturya'ya dönüşü (31 Aralık 2026, DUZELT-VIKI-3112)
+Enciclopedia Italiana «Gorizia»: Fransız dönemi 1809-1814, Avusturya 1815'ten · Czoernig 1873, s. 799: Avusturya birlikleri 6 Ekim 1813'te girdi · Cecotti, Qualestoria 2012/1: 1809-1813 · «Gorizia nell'Ottocento» (Regione Storia FVG): 1813. HAKEMLİ KARAR: Görz 6 Ekim 1813 (m-977004; günü yalnız Czoernig verir, komşu Trieste 13 Ekim ile uyumlu). Tarvisio 1813, yalnız yıl ve bölge düzeyi. KAPANDI.
+
+## Ç-VIKI-3112-7 — Gent'in kurtuluşu 1918 (31 Aralık 2026, DUZELT-VIKI-3112)
+Belçika Temsilciler Meclisi Kütüphanesi yayını iki gün taşır: «Op 11 november 1918 hadden de geallieerde legers Gent en Bergen bereikt» · «Gent was op 13 november de eerste stad die na de wapenstilstand, in aanwezigheid van de koning, werd bevrijd». Edmonds 1918 V: Belçika ordusu ateşkeste Gent kanalındaydı (şehre girişi yazmaz). Akademik hakem kaynak bulunamadı. 11 Kasım korundu, gün teyitsiz. AÇIK.
+
+## Ç-VIKI-3112-8 — Kelkit'in Rus işgali 1916 (31 Aralık 2026, DUZELT-VIKI-3112)
+Aşkın 2016, s. 115 (San 1987'den): 9 Temmuz 1916 · Eşki 2021, s. 101 (Belen'den) ve Türkman 2020, s. 150 (Çakmak'tan): 22 Temmuz 1916. 9 Temmuz'un Jülyen olduğuna makalede kanıt yok; aynı makalede Gümüşhane ve Torul 19 Temmuz'dur. HAKEMLİ KARAR: 22 Temmuz. KAPANDI.
+
+## Ç-VIKI-MADDE-3112-1 — Matteo Orsini'nin üstünlük tanıması ve başlangıcı (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Papalık: Miller 1908, s. 47: 1207 · Vikipedi dipnotu: 1216. Başlangıç: Miller tablosu 1194 · Vikipedi 1195. Karar: papalık 1207'ye alındı; başlangıçta 1195 korundu (1194 kuruluş maddesi ayrıdır). İkinci akademik kaynak okunmadı. AÇIK.
+
+## Ç-VIKI-MADDE-3112-2 — Gence kuşatmasının başı 1803 (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Voyennaya entsiklopediya (1911-1915): 22 Kasım (Jülyen) Tiflis'ten çıkış, 2 Aralık (Jülyen; 14 Aralık Gregoryen) kuşatma · Vikipedi: 22 Kasım (Gregoryen) kuşatma. Karar: 14 Aralık. Bournoutian 2017 okunmadı. AÇIK.
+
+## Ç-VIKI-MADDE-3112-3 — Taif Antlaşması 1934 (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Encyclopedia of the Modern Middle East and North Africa: Mayıs 1934'te imza · Bostancı 2024 (Karadeniz Araştırmaları Enstitüsü Dergisi 10/21), s. 67, okundu: başlıkta 20 Mayıs, metinde «6 Safer 1353/19 Mayıs 1934»; onay 12 ve 26 Haziran · önceki kayıt: 14 Haziran (akademik dayanağı bulunamadı). Karar: 20 Mayıs; 14 Haziran elendi. 19/20 Mayıs farkı için antlaşma metni ya da ikinci kaynak gerek. AÇIK (yalnız bir günlük fark).
+
+## Ç-VIKI-MADDE-3112-4 — Duklja kralı Bodin'in ölümü (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Hrvatska enciklopedija «Bodin»: 1108 · Fine 1991 (Vikipedi atfıyla, okunmadı): 1101. Hakem kaynak bulunamadı; 1101 korundu, teyitsiz. AÇIK.
+
+## Ç-VIKI-MADDE-3112-5 — Bedirhan Bey'in teslimi 1847 (31 Aralık 2026, DUZELT-VIKI-MADDE-3112)
+Doğan 2010 (arşiv belgesine dayanır): 30 Haziran · Vikipedi: 4 Temmuz (Doğan'da Han Mahmud'un teslim günü) · cizre-botan künyesi: 29 Temmuz (TDV «Kürtler» atfıyla; bu turda okunmadı). Karar: 30 Haziran. Künye ucu açık. AÇIK.
