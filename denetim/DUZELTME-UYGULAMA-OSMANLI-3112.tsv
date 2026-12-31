@@ -612,7 +612,7 @@ ters-2017	TERS YÖN	m-014881	data/olaylar.js:149	Balyabadra	metinde çözüldü	
 ters-2017	TERS YÖN	m-014881	data/olaylar.js:149	İstefe / Livadya	metinde çözüldü	OSM>yunanistan 04-13 / 04-25 (no 2018 ile uyumlu)	04-02'de elden çıktı		
 ters-2099	TERS YÖN	m-015059	data/olaylar_ek.js:83	İbrail	metinde çözüldü	OSM>OSM-tabi (1829-09-14)	Elden çıkan yerleşimler arasında		
 ters-2106	TERS YÖN	m-015087	data/olaylar_ek6.js:113	Şerşel / Medea	uygulanmadı (borç)	1830'da OSM-tabi kalıyor ('hükümranlık iddiası' 1832-11-22'ye dek)	1830 yazında elden çıktı		m-015087 Şerşel ve Medea 1830: metin düzeltildi; haritada 1832'ye dek hükümranlık iddiası sürüyor, fiilî durum modeli karar ister
-ters-2187	TERS YÖN	m-015337	data/olaylar_ek4.js:324	Mekke / Medine	??	1841-05-24'te OSM-tabi kalıyor (v: Mekke Şerifliği)	Tâbi katmandan doğrudan katmana dönen yerleşimler		
+ters-2187	TERS YÖN	m-015337	data/olaylar_ek4.js:324	Mekke / Medine	metinde çözüldü	1841-05-24'te OSM-tabi kalıyor (v: Mekke Şerifliği)	Tâbi katmandan doğrudan katmana dönen yerleşimler		
 ters-2428	TERS YÖN	m-016228	data/olaylar_ek.js:86	İzdin (Lamia)	metinde çözüldü	1881'de değişim yok; yunanistan 1832-01-01'den beri	1881'de elden çıktı (no 2119 1832 diyor)		
 ters-2443	TERS YÖN	m-016277	data/olaylar_ek9.js:98	Cebel Merre	uygulanmadı (borç)	OSM-tabi>darfur (1883-12-23); mehdi 1884-09-01	Mehdî devleti idaresine geçti		m-016277 Cebel Merre: haritada 1883-12-23 Darfur, 1884-09-01 Mehdî; metin tek adımda Mehdî der. Eylül 1884 günü için kaynak OKUNMADI
 ters-2457	TERS YÖN	m-016322	data/olaylar_ek6.js:134	Sevâkin	metinde çözüldü	1885'te değişim yok (OSM-tabi Mısır 1899'a dek)	Masavva süreciyle elden çıktı		

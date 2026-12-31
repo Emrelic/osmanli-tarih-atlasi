@@ -4440,7 +4440,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-OSMANLI-3112-98 (DENENMEDİ; yerleşim önerisi 1575) Derbend 1735: fiilî teslim 8 Mayıs, harita antlaşma günü 21 Mart (kural: resmî gün). Kurukin ve Salamova OKUNMADI; dokunulmadı.
 - [ ] B-OSMANLI-3112-99 (BULUNAMADI; yerleşim önerisi 1952) Lenkeran 1813-1826: Gülistan'dan sonra Taliş Hanlığı'nın Rus himayesi haritada yok; TDV hanlığın 'büyük kısmı' der, himaye sınırı ve bitişi BULUNAMADI.
 - [ ] B-OSMANLI-3112-100 (DENENMEDİ; yerleşim önerisi 2087) Salona Ekim 1828'de Yunanlara geçti (Phillips, OKUNMADI); harita 1832'ye dek Osmanlı.
-- [ ] B-OSMANLI-3112-101 (DENENMEDİ; çeviri) denetim/CEVIRI-KUYRUK-OSMANLI-3112.json: 494 madde; çeviri yapılmadı. Silinen 12 maddenin çevirisi öksüz.
+- [ ] B-OSMANLI-3112-101 (DENENMEDİ; çeviri) denetim/CEVIRI-KUYRUK-OSMANLI-3112.json: 495 madde; çeviri yapılmadı. Silinen 12 maddenin çevirisi öksüz.
 - [ ] B-OSMANLI-3112-102 (DENENMEDİ; üretilmiş dosyalar) data/kaynakca.js, kronoloji sıra dosyası ve paket_*.js eski gün, başlık ve 12 silinen kaydı taşır; kapıda yeniden üretim ister.
 - [ ] B-OSMANLI-3112-103 (DENENMEDİ; motor) 23 yerin dönem ucu taşındı, Ardahan'ın 1281-1551 zinciri sadeleşti (liste: denetim/DUZELTME-UYGULAMA-OSMANLI-3112.tsv, tür KIRILMA). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.
 - [ ] B-OSMANLI-3112-104 (KARAR; ikiz adayı) m-016239 ile m-301213 (Mîzâb'ın ilhakı) artık aynı günde, 30 Kasım 1882; birleştirilmedi.
