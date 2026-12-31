@@ -203,13 +203,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Visconti valisinin kovulmasıyla cumhuriyet yeniden kuruldu ve Simone Boccanegra ikinci kez doge oldu. İkinci dogeliğinde soylu aileleri sistemin dışında tutan sert bir çizgi izledi. 1363'te bir ziyafette zehirlenerek öldü; Verdi'nin operası bu ölümü ölümsüzleştirmiştir.",
   kaynak:"Petti Balbi, Simon Boccanegra e la Genova del '300" },
 
-{ kimlik:"m-008703","toprak":true,  taraflar:["cenova"], t:"1373-10-01",
+{ kimlik:"m-008703","toprak":true,  taraflar:["cenova"], t:"1373-10-01", kesinlik:"yil", gun:"1373 (en erken 1 Ekim)", ic_not_t:"EN ERKEN, YIL düzeyi: 1 Ekim 1373 donanmanın Baf’a vardığı gündür, Magosa’nın alındığı gün değildir (Ç-MAGOSA-1373) · DUZELT-MACAR-3112",
   b:"Magosa'nın ele geçirilmesi — Kıbrıs'ın ticaret kapısının alınması",
   tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
   etiket:["koloni","askeri","ticaret","konu-askeri","konu-siyasi","konu-ekonomi"],
   yer_id:"Magosa",
   d:"Kıbrıs kralının taç töreninde Cenevizli ve Venedikli tüccarlar arasında çıkan kavga bahane edildi; Cenova bir donanma gönderip adayı çiğnedi ve Doğu Akdeniz'in en zengin limanı Magosa'yı aldı. Şehir 1464'e kadar Ceneviz elinde kaldı. Lusignan Kıbrıs'ı bu darbeden sonra bir daha toparlanamadı ve yavaşça Venedik'in kucağına düştü.",
-  kaynak:"Balard, La Romanie génoise; Epstein, Genoa and the Genoese" },
+  kaynak:"F. Bustron, Chronique de l’île de Chypre (ed. R. de Mas Latrie, Paris 1886; archive.org chroniquedelle00bustuoft, okundu 30.12.2026): donanma 1 Ekim 1373’te Baf önünde; Magosa’ya giriş günü metinden okunamadı (yıl düzeyi) · Balard, La Romanie génoise; Epstein, Genoa and the Genoese (bu turda okunmadı)" },
 
 { kimlik:"m-008725","toprak":false,  taraflar:["cenova"], t:"1376-01-01",
   b:"Andronikos'un Ceneviz yardımıyla tahta çıkarılması",
@@ -427,15 +427,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["osmanli","koloni","toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"Midilli",
   d:"Osmanlı donanması Midilli'yi kuşattı ve Cenevizli Gattilusio hânedanının son beyi teslim oldu. Kuzey Ege'de Ceneviz bayrağı taşıyan tek yer kalmadı. Sakız, Maona'nın haraç ödeme siyaseti sayesinde yüz yıl daha yaşayacaktı.",
-  kaynak:"TDV 'ceneviz'" },
-
-{ kimlik:"m-009863","toprak":true,  taraflar:["cenova"], t:"1464-01-13",
-  b:"Magosa'nın Kıbrıs'a iadesi ve şehrin Milano'ya teslimi",
-  tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
-  etiket:["koloni","siyaset","toprak-kayip","konu-askeri","konu-siyasi"],
-  yer_id:"Magosa",
-  d:"Kıbrıs Kralı II. Yakup Magosa'yı Cenevizlilerden geri aldı; aynı yıl Cenova kendini Milano dükü Francesco Sforza'ya teslim etti. Doğu Akdeniz'deki son büyük ticaret üssü ile bağımsızlık aynı yıl kaybedildi. Cumhuriyet artık bir deniz imparatorluğu değil, bir liman şehridir.",
-  kaynak:"Epstein, Genoa and the Genoese; Balard, La Romanie génoise" },
+  kaynak:"TDV 'ceneviz' · Leonardus Chiensis, De Lesbo a Turcis capta (ed. C. Hopf, 1866; görgü tanığı; archive.org leonardichiensi00hopfgoog, okundu 30.12.2026), s. 12-13 · W. Miller, Essays on the Latin Orient (Cambridge UP, 1921), s. 345-348 (okundu 30.12.2026)", ic_not:"Gün hesaptır: halk, şehrin alınışından sonraki ikinci günde, 17 Eylül’de sultanın önünden geçirildi (Leonardus; Miller). Buna göre teslim 15 Eylül 1462’dir (Jülyen; en geç 16 Eylül); Hopf da teslim görüşmesini 15 Eylül’e koyar. Eski gün 17 Eylül teslimin değil, bu geçişin günüydü (m-009848 ve haritayla aynı) · DUZELT-MACAR-3112" },
 
 { kimlik:"m-009959","toprak":false,  taraflar:["cenova"], t:"1471-01-01",
   b:"Cenova'da yüksek öğretimin kurumsallaşması",
@@ -591,13 +583,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Cumhuriyet, en zengin ailelerin saraylarını tek bir eksende toplamak için Galeazzo Alessi'nin planına göre yeni bir cadde açtı; bugünkü Via Garibaldi. Cadde, bir şehrin soylu konutlarını devlet eliyle planladığı ilk Avrupa örneğidir ve Rubens'in 1622'de yayımladığı albümle bütün kıtaya yayıldı. Saraylar, resmî konuk ağırlama sırasına göre kayda geçirildi — 'Rolli' sistemi.",
   kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ · Dizionario Biografico degli Italiani «ALESSI, Galeazzo», https://www.treccani.it/enciclopedia/galeazzo-alessi_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1550 (plan uygulamaya konuldu); 1558 Cantone dilekçesi [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
-{ kimlik:"m-011373","toprak":false,  taraflar:["cenova"], t:"1560-05-11",
-  b:"Cerbe bozgunu — Ceneviz kadırgalarının Osmanlı donanmasına kaybedilmesi",
-  tur:"savas", onem:4, dunya:3, kapsam:"dis",
-  etiket:["askeri","denizcilik","osmanli","konu-askeri"],
-  yer_id:"Tunus",
-  d:"Giovanni Andrea Doria'nın da bulunduğu Hıristiyan donanması Cerbe adası açıklarında Piyâle Paşa tarafından imha edildi; İspanyol-Ceneviz filosunun yarıya yakını battı ya da esir alındı. Cenova bir yılda yıllık gelirine denk kadırga kaybetti. Akdeniz'de Osmanlı üstünlüğü İnebahtı'ya kadar tartışılmadı.",
-  kaynak:"Kirk, Genoa and the Sea" },
 
 { kimlik:"m-011380","toprak":false,  taraflar:["cenova"], t:"1560-11-25",
   b:"Andrea Doria'nın ölümü — kurucu neslin sonu",

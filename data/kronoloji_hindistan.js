@@ -408,7 +408,7 @@ window.KRONOLOJI_HINDISTAN = [
   yer_id:"Pânipat",
   d:"[Maratha] Afgan hükümdarı Ahmed Şah Dürrânî'nin ordusu, kuzey Hindistan'a hâkim olmaya çalışan Maratha Konfederasyonu'na ağır bir yenilgi verdi; onbinlerce Maratha askerinin öldüğü bu savaş Marathaların kuzeye yayılmasını on yıllarca durdurdu ve bölgede oluşan güç boşluğu İngilizlerin yükselişini kolaylaştırdı.",
   kaynak:"Haig-Burn (eds.), The Cambridge History of India, Vol. IV: The Mogul Period, Cambridge UP 1937, https://archive.org/details/dli.ernet.242786 — Panipat 14 Ocak 1761 teyit; ayrica Gordon (Marathas 1600-1818) 14 Ocak 1761 ve Grewal kronolojisi 14 Ocak teyit", kunye:["maratha", "afgan-durrani"] },
-{ kimlik:"m-013765","toprak":false,  odak_yer:["Delhi"], taraflar:["babur-imparatorlugu"], t:"1764-10-23", b:"Buksar Savaşı: İngilizler, Bâbürlü-Avad-Bengal ittifakını yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-013765","toprak":false,  yer_kon:[25.57548,83.98043], ic_not_odak:"ODAK-3112: Buksar'da savaş · konum: GeoNames #1275019", taraflar:["babur-imparatorlugu"], t:"1764-10-23", b:"Buksar Savaşı: İngilizler, Bâbürlü-Avad-Bengal ittifakını yendi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   yer_id:"",
   d:"[Bâbürlü] İmparator II. Şah Âlem, Avad Nevvâbı ve azledilen Bengal Nevvâbı'nın birleşik ordusu, Hector Munro komutasındaki Şirket kuvvetlerine yenildi; bu zafer İngilizleri Kuzey Hindistan'ın tartışmasız en güçlü askerî gücü konumuna taşıdı.",

@@ -953,7 +953,7 @@ window.__govdeYenile = function () {
   if (_govdeTamGun === suanki) { _farkKirpYenile(); return false; }   // HIZ-3012: bu gün tam çizili, inen dilim komşu yılın
   devletImza = null;
   _govdeTamGun = _parcaTam() ? suanki : null;
-  if (_atlamaBekliyor()) return false;         // harita kurulumu bekliyor, bir kez kurulacak
+  if (_atlamaBekliyor() || window.ACILIS_KUR) return false;   // harita kurulumu bekliyor, bir kez kurulacak
   _yalnizGovde = true;
   try { guncelle(); } catch (e) {
     if (window.console) console.error("🔴 __govdeYenile: guncelle() attı:", e);
@@ -990,7 +990,7 @@ window.__donemYenile = function () {
   if (_donemTamGun === suanki) { _farkKirpYenile(); return false; }   // HIZ-3012: bkz. __govdeYenile
   if (typeof aktifDonem !== "undefined" && aktifDonem >= 0) aktifDonem = -1;
   _donemTamGun = _parcaTam() ? suanki : null;
-  if (_atlamaBekliyor()) return false;
+  if (_atlamaBekliyor() || window.ACILIS_KUR) return false;
   _yalnizGovde = true;
   try { guncelle(); } catch (e) {
     if (window.console) console.error("🔴 __donemYenile: guncelle() attı:", e);
@@ -1127,7 +1127,9 @@ function _dolguKayitAl() {                 // inen dilimlerin kayıtları (biçi
   }
 }
 window.__dolguYenile = function () {
+  if (_dolguYuk.durum === "yok") return;       // katman açılmadı: kayıtlar kuyrukta bekler (_dolguDilimAc alır)
   _dolguKayitAl();
+  if (window.ACILIS_KUR) return;
   try { dolguGuncelle(suanki); } catch (e) { /* stil hazır değil: sonraki guncelle() çizer */ }
 };
 // Halkaları henüz inmemiş kayıt ÇİZİLMEZ ve önbelleğe ALINMAZ (dış halkası eksik bir
@@ -2083,7 +2085,7 @@ function _kenarVeri(ad, bitis) {
 function kenarHesapla() {
   kenarZaman = null;
   if (_atlama && _atlama.yavas && _atlama.gizli.devlet) return;   // renk açılınca `_atlamaBak` yeniden ister
-  var bitis = Date.now() + KENAR_DILIM_MS;
+  var bitis = Date.now() + (window.ACILIS_BEKLE ? 500 : KENAR_DILIM_MS);   // perde altında bölünmez
   for (var i = 0; i < KENAR_KAYNAK.length; i++) {
     var ad = KENAR_KAYNAK[i], kaynak = harita.getSource(ad + "-kenar");
     if (!kaynak) continue;
@@ -2133,6 +2135,7 @@ function _atlamaBoyaciSar() {
   return (b._atlamaSarili = true);
 }
 function atlamaBasla(once, simdi) {
+  if (window.ACILIS_ANLIK) return;             // perde kapalı, dilimler indi: söndürülecek görüntü yok
   if (!haritaHazir || _kirpmaKilitli || _kaySurukleniyor || zamanlayici || document.hidden) return;
   if (!(Math.abs(simdi - once) >= ATLAMA_YIL * 365) || !_atlamaBoyaciSar()) return;
   var a = _atlama || (_atlama = { saat: setInterval(_atlamaBak, 30) });
@@ -2221,6 +2224,37 @@ function _atlamaAc() {
   harita.getContainer().classList.remove("atlamada");
   harita.redraw();
   Object.keys(a.borc).forEach(function (kanca) { window[kanca](); });
+}
+
+// ACILIS-TAM-3112 — açılış perdesi harita TAMAMLANINCA kalkar (js/acilis.js sorar): renk, kenar,
+// belgeli hatlar ve adlar ilk karede birlikte görünür. Sınırsız beklenmez: tavanlar acilis.js'te.
+function acilisRenkHazir() {
+  return ATLAMA_RENK.every(function (ad) { return !harita.getSource(ad) || harita.isSourceLoaded(ad); });
+}
+function acilisTamam() {
+  if (_atlama || kenarZaman !== null || !acilisRenkHazir()) return false;
+  if (typeof _dYaslaIsi !== "undefined" && _dYaslaIsi) return false;
+  // `areTilesLoaded` kullanılmaz: her karede yazılan `sefer-anim` onu hiç "hazır" dedirtmez.
+  if (_PETEK_GOVDE_YUK.deneniyor || _altlikIniyor || (window.kiyiDurum && window.kiyiDurum().bekleyen)) return false;
+  var st = harita.style, kay = st && (st.tileManagers || st.sourceCaches) || {};
+  return Object.keys(kay).every(function (ad) { return ad === "sefer-anim" || harita.isSourceLoaded(ad); });
+}
+// Perde kapalıysa işi perde kalkınca koşmak üzere saklar (true); değilse false: çağıran hemen yapar.
+var _acilisSonra = [];
+function acilisSonrasi(is) {
+  if (!window.ACILIS_BEKLE) return false;
+  _acilisSonra.push(is);
+  return true;
+}
+// Açılış gününün inmiş dilimlerini gövdelere ve dolguya işler; haritayı ardından gelen `guncelle` yazar.
+// Gün tam kurulduğu için sonradan inen KOMŞU yıl dilimi haritayı yeniden yazmaz (_govdeTamGun).
+function acilisDilimleriAl() {
+  if (acilisDilimleriAl.yapildi || !window.parcaBirak) return;
+  acilisDilimleriAl.yapildi = true;
+  window.ACILIS_KUR = true;
+  try { window._dolguErtele = false; dolguVerisiYukle(function () { }); window.parcaBirak(); }
+  catch (e) { console.error("Atlas açılış dilimleri:", e); }
+  window.ACILIS_KUR = false;
 }
 
 // Dolgu kutusu açılıp kapanınca kenar da değişir (`setLayoutProperty` → styledata).
@@ -2410,6 +2444,7 @@ function dolguHepAcik() {
     basladi = true;
     window._dolguErtele = false;
     if (dk && !dk.checked) return;             // beklerken kapatıldı
+    if (acilisDilimleriAl.yapildi) return;     // perde altında alındı, `guncelle` çizdi
     dolguVerisiYukle(function (ok) {
       if (ok) { try { dolguImza = null; dolguGuncelle(suanki); } catch (e) { /* stil hazır değil */ } }
     });
@@ -2877,7 +2912,12 @@ function statuYazi(s) {
   return { yazi: k, bilinen: false };
 }
 
+// Küre açıkken yeni kurulan işaretçiler de arka yüz süzgecinden geçer (küre kapalıysa iş yapmaz)
 function etiketleriYerlestir() {
+  etiketleriYerlestirIc();
+  if (KURE_ACIK) kureArkaYuzUygula();
+}
+function etiketleriYerlestirIc() {
   devletEtiketleri.forEach(function (m) { m.remove(); });
   devletEtiketleri = [];
   bolgeEtiketleri.forEach(function (m) { m.remove(); });
@@ -3240,37 +3280,37 @@ var ISARETCI_KUTUK = [];
   };
 })();
 
+// ACILIS-TAM-3112: Esri zemini stilin içinde DEĞİL, `load`da eklenir. MapLibre `load`u ilk karolar
+// inene dek vermez; stildeyken bütün harita kurulumu dış sunucunun karosunu bekliyordu.
+var ALTLIK_ESRI = {
+  type: "raster",
+  tiles: ["https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}"],
+  tileSize: 256,
+  maxzoom: 8,
+  // ⚠️ Bu satır 31 Temmuz'a kadar YANLIŞTI: kullanmadığımız
+  // `historical-basemaps`e atıf veriyor, kullandığımız Natural Earth'e
+  // vermiyordu. Motorun nehir/dağ/göl/kara vektörlerinin tamamı NE'den
+  // geliyor (`veri-kaynak/`). Kaynak değişirse BURASI da değişmeli.
+  // 🔴 ATIF ZORUNLU — OWTRAD'ın lisansı bunu ŞART koşuyor (CC BY-NC 2.5).
+  // Ve üç atıf var, iki değil: OPUS HAZIR KITA 82 kenarların `SRC`
+  // alanını SAYARAK üçüncüsünü buldu (İnalcık & Quartet 1997, 60
+  // kenarda). Kaynağın kendi verisi, kendi künyesini taşıyormuş.
+  // ⚠️ KISALTILIRSA atılmaması gereken parça "OWTRAD" ve "CC BY-NC 2.5";
+  //    İnalcık künyesi `denetim/BULGU-OWTRAD-GOC.md`de tam hâliyle var.
+  // ⚠️ VE BİR BORÇ: NC = ticarî olmayan. Atlas bağış/reklam/kurumsal
+  //    kullanıma geçerse BU VERİ ÇIKARILMALI. Kaynak İKİ FARKLI lisans
+  //    beyan ediyor (HTML: CC BY-NC · ZIP: Open Publication License) ve
+  //    aralarında seçim YAPILMADI — daha DAR olana uyuluyor, böylece
+  //    hangisi geçerli olursa olsun ihlal doğmuyor.
+  attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi | Bazı sınır çizgileri: geoBoundaries — ISTAT (CC BY 3.0); © OpenStreetMap katkıcıları (ODbL 1.0, CC BY-SA 2.0)"
+};
 var harita = new maplibregl.Map({
   container: "harita",
   style: {
     version: 8,
-    sources: {
-      altlik: {
-        type: "raster",
-        tiles: ["https://server.arcgisonline.com/ArcGIS/rest/services/World_Physical_Map/MapServer/tile/{z}/{y}/{x}"],
-        tileSize: 256,
-        maxzoom: 8,
-        // ⚠️ Bu satır 31 Temmuz'a kadar YANLIŞTI: kullanmadığımız
-        // `historical-basemaps`e atıf veriyor, kullandığımız Natural Earth'e
-        // vermiyordu. Motorun nehir/dağ/göl/kara vektörlerinin tamamı NE'den
-        // geliyor (`veri-kaynak/`). Kaynak değişirse BURASI da değişmeli.
-        // 🔴 ATIF ZORUNLU — OWTRAD'ın lisansı bunu ŞART koşuyor (CC BY-NC 2.5).
-        // Ve üç atıf var, iki değil: OPUS HAZIR KITA 82 kenarların `SRC`
-        // alanını SAYARAK üçüncüsünü buldu (İnalcık & Quartet 1997, 60
-        // kenarda). Kaynağın kendi verisi, kendi künyesini taşıyormuş.
-        // ⚠️ KISALTILIRSA atılmaması gereken parça "OWTRAD" ve "CC BY-NC 2.5";
-        //    İnalcık künyesi `denetim/BULGU-OWTRAD-GOC.md`de tam hâliyle var.
-        // ⚠️ VE BİR BORÇ: NC = ticarî olmayan. Atlas bağış/reklam/kurumsal
-        //    kullanıma geçerse BU VERİ ÇIKARILMALI. Kaynak İKİ FARKLI lisans
-        //    beyan ediyor (HTML: CC BY-NC · ZIP: Open Publication License) ve
-        //    aralarında seçim YAPILMADI — daha DAR olana uyuluyor, böylece
-        //    hangisi geçerli olursa olsun ihlal doğmuyor.
-        attribution: "Altlık: Esri World Physical Map | Coğrafya verisi: Natural Earth (kamu malı) | Koridor ağı: OWTRAD (T. M. Ciolek, ANU) — CC BY-NC 2.5, kaynak harita: İnalcık 2000 | Tarihî sınırlar: bu projenin kendi verisi | Bazı sınır çizgileri: geoBoundaries — ISTAT (CC BY 3.0); © OpenStreetMap katkıcıları (ODbL 1.0, CC BY-SA 2.0)"
-      }
-    },
+    sources: {},
     layers: [
-      { id: "zemin", type: "background", paint: { "background-color": SU_RENGI } },
-      { id: "altlik", type: "raster", source: "altlik" }
+      { id: "zemin", type: "background", paint: { "background-color": SU_RENGI } }
     ]
   },
   center: [30, 40],
@@ -3280,6 +3320,23 @@ var harita = new maplibregl.Map({
   // ARAYUZ-0082 / H-0086 — atıf denetimi aşağıda ELLE ekleniyor (örneği
   // `atifKontrol`de tutulsun diye; davranışı orada anlatılıyor).
   attributionControl: false
+});
+// Karo beklemeyen `load`, bu dosyadan SONRAKİ betikler (d_katman, kiyi, antlasma_harita…) kendi
+// dinleyicisini kaydetmeden gelebilir ve katmanları hiç kurulmazdı: sayfa ayrıştırılana dek tutulur.
+(function () {
+  if (document.readyState !== "loading") return;
+  var asil = harita.fire;
+  harita.fire = function (olay) {
+    if (!olay || olay.type !== "load" || document.readyState !== "loading") return asil.apply(this, arguments);
+    var ben = this, arg = arguments;
+    document.addEventListener("DOMContentLoaded", function () { asil.apply(ben, arg); });
+    return this;
+  };
+  document.addEventListener("DOMContentLoaded", function () { harita.fire = asil; });
+})();
+harita.on("load", function () {              // İLK `load` dinleyicisi: ötekiler "altlik"ı hazır bulur
+  harita.addSource("altlik", ALTLIK_ESRI);
+  harita.addLayer({ id: "altlik", type: "raster", source: "altlik" });
 });
 if (window.kiyiKur) window.kiyiKur();        // KIYI-1227 — js/kiyi.js
 
@@ -3666,6 +3723,7 @@ function altlikTamKurVeUygula() {
   altlikKip(ALTLIK_KIP);               // kullanıcı beklerken kipi değiştirmiş olabilir
   veriSiniriDogrula();
 }
+var _altlikIniyor = false;
 function altlikYukle(bitti) {
   if (window.ALTLIK) { bitti(); return; }
   altlikBetik("data/altlik_nehir.js", function () {
@@ -3692,10 +3750,16 @@ function altlikKurVeUygula() {
 
 harita.on("load", function () {
   // Açılışı bloklamasın: altlık haritadan sonra, tarayıcı boştayken gelir.
-  (window.requestIdleCallback || function (f) { setTimeout(f, 50); })(function () {
+  // Perde varken hemen istenir: nehirler haritayla birlikte görünür (ACILIS-TAM-3112).
+  if (window.ACILIS_BEKLE) {
+    _altlikIniyor = true;
+    altlikYukle(function () { _altlikIniyor = false; altlikKurVeUygula(); });
+  } else (window.requestIdleCallback || function (f) { setTimeout(f, 50); })(function () {
     altlikYukle(altlikKurVeUygula);
   });
   // (altlikKur/altlikKip/tanı/veriSiniriDogrula çağrıları altlikKurVeUygula'ya taşındı.)
+  // ACILIS-TAM-3112: açılış gününün dilimleri indiyse ilk kurulum tam gövdeyle yapılır.
+  if (window.ACILIS_BEKLE && window.ACILIS_ILK_GUN && window.parcaHazirMi(idxTarih(suanki).y, true)) acilisDilimleriAl();
 
   // Yabancı devletler: Osmanlı katmanlarının ALTINA çizilir
   // ═════════════════════════════════════════════════════════════════════
@@ -5095,16 +5159,28 @@ harita.on("load", function () {
     if (_hazirIsaretle.yapildi) return;
     _hazirIsaretle.yapildi = true;
     window.ACILIS_BEKLE = false;
+    derinBaglantiBir();
+    // Perdenin kapanış canlandırması (~0,7 sn) bitsin, sonra ağır inişler başlasın.
+    setTimeout(function () {
+      _acilisSonra.splice(0).forEach(function (f) { try { f(); } catch (e) { console.error(e); } });
+    }, 700);
     document.documentElement.classList.add("atlas-hazir");
     // ACILIS-ANIM-0929 — serpilen haritalar perdesi (data/acilis_siluet.js): Türkiye
     // finali + DOM'dan kaldırma. Beklemez; `atlas-hazir` damgası ölçüm içindir.
     try { performance.mark("atlas-hazir"); } catch (e) { /* eski tarayıcı */ }
     try { if (window.acilisBitir) window.acilisBitir(); } catch (e) { console.error("açılış perdesi kapatılamadı:", e); }
   };
+  // Derin bağlantıyı açılış perdesi varken js/acilis.js uygular (gününün dilimleri inince).
+  function derinBaglantiBir() {
+    if (derinBaglantiBir.yapildi) return;
+    derinBaglantiBir.yapildi = true;
+    try { derinBaglantiUygula(); } catch (e) { console.error("[derin bağlantı]", e); }      // SEO-STATIK-1117
+  }
+  window.DERIN_BAGLANTI_BIR = derinBaglantiBir;
   window.ATLAS_HAZIR_ISARETLE = _hazirIsaretle;
   if (window.ACILIS_BEKLE) setTimeout(_hazirIsaretle, 20000); else _hazirIsaretle();
   try { tamEkranSor(); } catch (e) { console.error("tam ekran sorusu kurulamadı:", e); }  // ARAYUZ-0082 / H-0080
-  try { derinBaglantiUygula(); } catch (e) { console.error("[derin bağlantı]", e); }      // SEO-STATIK-1117
+  if (!window.ACILIS_BEKLE) derinBaglantiBir();
   aktifDonem = -1;
 
   // GÜVEN KUŞAKLARI (KITA 12 prototipi) — ekran görüntüsü almayı kolaylaştırmak
@@ -5373,10 +5449,13 @@ function tekVeri(geo) { return { type: "FeatureCollection",
 var EPOK_DAMGASI = "1281-01-01";   // gerçek bir el değiştirme değil, atlasın başlangıcı
 // Post-it #516: "Beyan G51.5 B69.5" / "Kapsama 388 · …" yalnız boya kapsaması için konmuş teknik
 // noktalardır, yer adı değildir ⇒ işaret ve etiket almaz. Boya ve kamera (AD_KONUM) etkilenmez.
-function teknikNoktaMi(ad) { return /^(?:Beyan [KG]\d|Kapsama \d)/.test(ad || ""); }
+// Bölge noktalarının sayılı kopyaları ("Gibson Çölü 2" … " 9") da yer adı değildir; `tur` verilmezse yalnız eski kural.
+function teknikNoktaMi(ad, tur) {
+  return /^(?:Beyan [KG]\d|Kapsama \d)/.test(ad || "") || (tur === "bolge" && / [2-9]$/.test(ad || ""));
+}
 var ISARET_KAYNAK = (window.YERLESIMLER && window.YERLESIMLER.length)
   ? window.YERLESIMLER.filter(function (y) {
-        if (teknikNoktaMi(y.ad)) return false;
+        if (teknikNoktaMi(y.ad, y.tur)) return false;
         return (y.d && y.d.length) || (y.v && y.v.length) || (y.s && y.s.length);
       })
       .map(function (y) {
@@ -5450,7 +5529,7 @@ var AD_KONUM = (function () {
   });
   var n = 0;
   (window.YERLESIMLER || []).forEach(function (y) {
-    if (!teknikNoktaMi(y.ad) &&
+    if (!teknikNoktaMi(y.ad, y.tur) &&
         ((y.d && y.d.length) || (y.v && y.v.length) || (y.s && y.s.length))) return;  // zaten yukarıda
     if (typeof y.lat !== "number" || typeof y.lon !== "number" || !y.ad) return;
     havuz.push({ ad: y.ad, lat: y.lat, lon: y.lon, bolge: y.tur === "bolge", y: y });
@@ -5772,6 +5851,72 @@ function kisaAdKalibi(ad) {
   var esc = ad.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   return new RegExp("(^|[^" + HARF_SINIF + "])" + esc + "(?![" + HARF_SINIF + "])");
 }
+// 🔴 "ERZİNCAN" ERZİN'İ YAKIYORDU (osmanli6 karesi, duzelt-osmanli14-3112): uzun adlarda
+// sağ sınır yoktu, "Karadeniz" Kara'yı, "Romanya" Roma'yı da vurguluyordu.
+// Sınır değil EK sınanır: addan sonra kesmesiz harf kalıyorsa Türkçe çekim/yapım eki olmalı
+// ("Edirneye", "Vidinliler" geçer; "Erzin+can", "İtalya+n", "Ahlat+şah" geçmez: millet ve hanedan adı yer değildir).
+// İki istisna: "Trablusgarp" Libya'daki `Trablus` noktasının kendisidir; iyelikli bileşik adda
+// kaynaştırma n'si gelir ("Kazak bozkırı+nı").
+var YER_EK = /^(?:l[ıiuü]|n?[ıiuü]n|y?[aeıiuü]|[dt][ae]n?|s[ıiuü]|l[ae]r|n[dt][ae]n?|c[ae]|k[iı]|yl[ae])*$|^(?:h|g|hos)(?![a-zçğıöşü])/;   // son dal: Edinburg/h, Pekin/g, Korint/hos
+var YER_KALAN = /^[A-Za-zÇĞİıÖŞÜçğöşüâîûÂÎÛ]+/;
+var YER_ES_KALAN = { "Trablus": /^gar[pb]/ };
+function yerAdiBiter(metin, j, ad) {
+  var son = j + ad.length, kalan = metin.slice(son, son + 40).match(YER_KALAN);
+  if (!kalan) return true;
+  var k = YER_ES_KALAN[ad] ? kalan[0].replace(YER_ES_KALAN[ad], "") : kalan[0];
+  if (/ .*[ıiuü]$/.test(ad)) k = k.replace(/^n(?=[ıiuüae]$)/, "");
+  return YER_EK.test(k);
+}
+// Aynı konumda daha uzun bir ad tutuyorsa kısa olan yalnız kendi başına sözcükse kalır.
+function yerAdiUygun(metin, j, ad, enUzun) {
+  var boy = ad.length;
+  if (boy < enUzun && YER_KALAN.test(metin.slice(j + boy, j + boy + 1))) return false;
+  return yerAdiBiter(metin, j, ad);
+}
+// Yalın ad iki ayrı şehri anlatabilir: "Trablus" Libya'daki noktadır, Haçlı maddelerinde ise
+// Trablusşam'dır. Madde `yer_id`/`odak_yer` ile uzun adlı noktaya bağlıysa vurgu ona geçer.
+var YER_BAGLI = { "Trablus": "Trablusşam" };
+function yerBagliya(o, metin, liste) {
+  var bagli = [].concat(o.yer_id || [], o.odak_yer || []);
+  if (!bagli.length) return liste;
+  var out = [];
+  liste.forEach(function (i) {
+    var hedef = YER_BAGLI[sehirler[i].s.ad];
+    if (hedef && bagli.indexOf(hedef) >= 0 && bagli.indexOf(sehirler[i].s.ad) < 0 && !/Trablusgar[pb]/.test(metin)) {
+      i = sehirler.findIndex(function (m) { return m.s.ad === hedef; });
+      if (i < 0) return;
+    }
+    if (out.indexOf(i) < 0) out.push(i);
+  });
+  return out;
+}
+// 🔴 MADDENİN BAĞLI YERİ HER ZAMAN YANAR (yer-isaret-3112): `yer_id`/`odak_yer` işaretleri metin
+// eşlemesine EKLENİR. Ölçüldü (5526 madde): 1368 maddede bağlı yerin adı başlıkta geçmediği için
+// işareti yanmıyordu (m-007667: "Lyon birliği" Lyon'u yakıyor, olayın yeri Roma sönük).
+// `odak_yer` olayın yeri değil kameranın baktığı yerdir ⇒ yalnız oradan gelen işaret `L.odak`tadır
+// ve savaş simgesi almaz. İşareti olmayan bölge kaydı (Yemen, Mısır…) eklenmez; dolgu/arazi adlı bölge
+// kaydı da ("Katar Yarımadası (iç, dolgu)", "Gibson Çölü") yer adı değildir. `tur:"bolge"` tek başına
+// yetmez: Lahsa, Nalçik, Skálholt da öyle kayıtlıdır.
+var YER_DOLGU = /dolgu|(?: bozkırı| havzası| [Çç]ölü| içi)$/;
+// Yalın hâli başka bir Türkçe sözcük olan adlar: "Aralık 886" aydır, "Bulgar ordusu" kavimdir. Metinde
+// yalnız tam adıyla ("Bulgar (Bolgar)") tanınır; madde oraya bağlıysa işaret `yerBagliEkle`den gelir.
+var YER_SOZCUK = { "Aralık": true, "Bulgar": true };
+var _yerIsaretIx = null;
+function yerBagliEkle(o, liste) {
+  if (!_yerIsaretIx) {
+    _yerIsaretIx = new Map();
+    sehirler.forEach(function (m, i) { _yerIsaretIx.set(m.s._orij, i); });
+  }
+  [["yer_id", false], ["odak_yer", true]].forEach(function (a) {
+    [].concat(o[a[0]] || []).forEach(function (ad) {
+      var p = adKonumBul(ad, o), i = p ? _yerIsaretIx.get(p.y) : undefined;
+      if (i === undefined || liste.indexOf(i) >= 0 || (p.bolge && YER_DOLGU.test(p.ad))) return;
+      liste.push(i);
+      if (a[1]) (liste.odak = liste.odak || {})[i] = true;
+    });
+  });
+  return liste;
+}
 function olayYeriKur() {
   // Kalıplar bir kez kurulur: 958 madde × 33 kısa ad = her koşuda 31.614 regex
   // derlemesi olurdu.
@@ -5784,6 +5929,7 @@ function olayYeriKur() {
   for (var k = 0; k < sehirler.length; k++) {
     // Parantezli karşılık da eşleşsin: "Bapheus (Koyunhisar)" → "Bapheus"
     var a = sehirler[k].s.ad.split(" (")[0];
+    if (YER_SOZCUK[a]) a = sehirler[k].s.ad === a ? "" : sehirler[k].s.ad;
     kalip[k] = (a.length > 0 && a.length < 4) ? kisaAdKalibi(a) : null;
     if (a.length >= 4) {                                  // gevşek: ek alabilir
       var o4 = a.slice(0, 4);
@@ -5797,9 +5943,13 @@ function olayYeriKur() {
     for (var j = 0; j + 4 <= metin.length; j++) {
       var aday = onek.get(metin.substr(j, 4));
       if (!aday) continue;
+      var enUzun = 0;                                     // "Karaman" varken "Kara" + "man" aranmaz
+      for (var u = 0; u < aday.length; u++) {
+        if (aday[u][1].length > enUzun && metin.startsWith(aday[u][1], j)) enUzun = aday[u][1].length;
+      }
       for (var c = 0; c < aday.length; c++) {
         var i = aday[c][0];
-        if (!bulunan[i] && metin.startsWith(aday[c][1], j) && !yeKisiGecisi(metin, j, aday[c][1])) {
+        if (!bulunan[i] && metin.startsWith(aday[c][1], j) && yerAdiUygun(metin, j, aday[c][1], enUzun) && !yeKisiGecisi(metin, j, aday[c][1])) {
           bulunan[i] = true; liste.push(i);
         }
       }
@@ -5810,7 +5960,8 @@ function olayYeriKur() {
         if (!yeKisiGecisi(metin, es.index + es[1].length, kad)) { liste.push(kisa[q]); break; }
       }
     }
-    return yeAyniAdlilar(o, metin, liste).sort(function (x, y) { return x - y; });
+    liste = yerBagliya(o, metin, liste);
+    return yerBagliEkle(o, yeAyniAdlilar(o, metin, liste)).sort(function (x, y) { return x - y; });
   });
 }
 
@@ -6168,7 +6319,7 @@ function sehirGuncelle(t) {
       // ediniliş-simgesi yuvasına (boşsa) bir savaş simgesi düşüyor.
       var muhSimge = olayMuharebeTuru(o);
       if (muhSimge) {
-        for (var lim = 0; lim < L.length; lim++) savasSimgesi[L[lim]] = { s: muhSimge, b: o.b };
+        for (var lim = 0; lim < L.length; lim++) if (!L.odak || !L.odak[L[lim]]) savasSimgesi[L[lim]] = { s: muhSimge, b: o.b };
       }
       // 🔴 FETİH TARİHİ ETİKETİ — YALNIZ `fethedilen:` ALANINDAN.
       // Kullanıcı: *"harita üzerinde fetih tarihi küçük punto ile gösterilsin."*
@@ -7209,10 +7360,16 @@ function isgalLejanti(fs) {
       }, 200);
     });
   }
-  var sinir = harita.getBounds();
+  var ic = _isgalIcerik(fs, harita.getBounds());
+  el.style.display = ic ? "" : "none";
+  if (ic) el.innerHTML = ic;
+  lejantYerlestir();
+}
+// KAMERA-LEJANT-3112: kutunun `sinir` çerçevesindeki içeriği ("" = kutu yok). Kamera, varış
+// çerçevesindeki kutuyu ekrandakine dokunmadan bununla ölçer.
+function _isgalIcerik(fs, sinir) {
   fs = fs.filter(function (f) { return isgalGorunur(f.kayit, sinir); });
-  if (!fs.length) { el.style.display = "none"; lejantYerlestir(); return; }
-  el.style.display = "";
+  if (!fs.length) return "";
   // 🔴 ORAN ÇEVRİLDİ (DALGA-0068 H-0001): işgalci rengi artık BASKIN (%62),
   // sahip (Osmanlı kırmızısı — bkz. isgalDesenleriKur'daki not, sahipRenk her
   // zaman #8e0b22 olmayabilir ama bu lejant şablonu şimdilik onu varsayıyor,
@@ -7223,7 +7380,7 @@ function isgalLejanti(fs) {
   // satır (Emre: "her devlete bir gösterim yeter"); ham slug
   // (`fransa-cumhuriyet`) yerine künye adı `devletAdi` ile yazılıyor.
   var gorulen = {};
-  el.innerHTML = "<b>İşgal altında</b>" + fs.filter(function (f) {
+  return "<b>İşgal altında</b>" + fs.filter(function (f) {
     var k = f.properties.isgalci;
     if (gorulen[k]) return false;
     gorulen[k] = 1;
@@ -7234,7 +7391,6 @@ function isgalLejanti(fs) {
            ' 66.7% 100%);background-size:9px 9px"></i> ' +   // H-0123: 6/9 = 2:1
            f.properties.isgalci + "</span>";
   }).join("");
-  lejantYerlestir();
 }
 
 // 🆕 EKLENDİ (DALGA-0067 H-0002, ISGAL-TARAMA, 18 Eylül 2026) — "⑥ Motor tanı
@@ -7575,6 +7731,25 @@ function sirtNotlariKur() {
   });
 }
 try { sirtNotlariKur(); } catch (eSn) { console.error("[sırt notu]", eSn); }
+function _isyanIcerik(fs, sinir) {
+  // Not #658: «İsyan» kutusu da yalnız görünen alandaki taramaları sayar.
+  fs = fs.filter(function (f) {
+    if (!f.kayit) f.kayit = { parca: f.geometry.coordinates };
+    return isgalGorunur(f.kayit, sinir);
+  });
+  if (!fs.length) return "";
+  var LJ = (window.ISYAN_TARAMA && window.ISYAN_TARAMA.lejant) || {}, grup = {}, sira = [];
+  fs.forEach(function (f) {
+    var k = f.properties.tur;
+    if (!grup[k]) { grup[k] = {}; sira.push(k); }
+    grup[k][devletAdi(f.properties.kimlik).split(" (")[0]] = 1;
+  });
+  return "<b>İsyan</b>" + sira.map(function (tur) {
+    return '<span><i style="background:repeating-linear-gradient(45deg,' + _isyanRenk(tur) +
+           ' 0 2px,transparent 2px 6px),' + TABI_RENK + '"></i> ' + (LJ[tur] || tur) + " · " +
+           Object.keys(grup[tur]).join(", ") + "</span>";
+  }).join("");
+}
 function isyanLejanti(fs) {
   var el = document.getElementById("isyan-lejant");
   if (!el) {
@@ -7583,25 +7758,10 @@ function isyanLejanti(fs) {
     el.className = "devir-lejant isyan-lejant";
     document.getElementById("harita").appendChild(el);
   }
-  // Not #658: «İsyan» kutusu da yalnız görünen alandaki taramaları sayar.
-  var sinir = harita.getBounds();
-  fs = fs.filter(function (f) {
-    if (!f.kayit) f.kayit = { parca: f.geometry.coordinates };
-    return isgalGorunur(f.kayit, sinir);
-  });
-  if (!fs.length) { el.style.display = "none"; lejantYerlestir(); return; }
-  var LJ = (window.ISYAN_TARAMA && window.ISYAN_TARAMA.lejant) || {}, grup = {}, sira = [];
-  fs.forEach(function (f) {
-    var k = f.properties.tur;
-    if (!grup[k]) { grup[k] = {}; sira.push(k); }
-    grup[k][devletAdi(f.properties.kimlik).split(" (")[0]] = 1;
-  });
-  el.style.display = "";
-  el.innerHTML = "<b>İsyan</b>" + sira.map(function (tur) {
-    return '<span><i style="background:repeating-linear-gradient(45deg,' + _isyanRenk(tur) +
-           ' 0 2px,transparent 2px 6px),' + TABI_RENK + '"></i> ' + (LJ[tur] || tur) + " · " +
-           Object.keys(grup[tur]).join(", ") + "</span>";
-  }).join("");
+  var ic = _isyanIcerik(fs, harita.getBounds());
+  el.style.display = ic ? "" : "none";
+  if (!ic) { lejantYerlestir(); return; }
+  el.innerHTML = ic;
   // 🔴 21 Eylül 2026 — DALGA-0074/H-0012'nin ikinci turu (1.MURAT sevki M-4897).
   // "N bölgenin peteği yok, çizilmedi" bizim VERİ BORCUMUZDUR; okura "petek"
   // diye bir iç terim ve eksik bir sayı göstermenin ona faydası yok. Teşhis
@@ -7668,12 +7828,14 @@ function isyanMaddeKutusu(o, ozelEl) {
 var LEJANT_YIGIN = ["devir-lejant", "isgal-lejant", "taninmayan-lejant", "isyan-lejant", "sefer-lejant"];   // PAKET-ISYAN: isyan-lejant
 function lejantYerlestir() {
   var alt = 34;
-  for (var i = 0; i < LEJANT_YIGIN.length; i++) {
-    var e = document.getElementById(LEJANT_YIGIN[i]);
-    if (!e || e.style.display === "none" || !e.innerHTML) continue;
-    e.style.bottom = alt + "px";
-    alt += e.offsetHeight + 8;
-  }
+  LEJANT_YIGIN.map(function (id) {                      // önce hepsini oku, sonra yaz: tek düzen hesabı
+    var e = document.getElementById(id);
+    return e && e.style.display !== "none" && e.innerHTML ? [e, e.offsetHeight] : null;
+  }).forEach(function (x) {
+    if (!x) return;
+    x[0].style.bottom = alt + "px";
+    alt += x[1] + 8;
+  });
 }
 
 // ⚠️ GENEL KURAL — HAREKET TİPOLOJİSİ (kullanıcı kararı, hatalar 10-11 sonrası):
@@ -9617,6 +9779,7 @@ var _kirpmaBorcu = false;
 //   sekme, sürekli akan kaynak) ve uçuş sonsuza kadar başlamazdı. Kilidin
 //   `moveend` emniyetiyle aynı desen.
 function _haritaSakinlesince(is) {
+  if (window.ACILIS_ANLIK) { is(); return; }   // perde altında kamera hemen varır
   if (!harita || !haritaHazir || typeof harita.once !== "function") { is(); return; }
   var yapildi = false, zaman = null;
   var ilk = performance.now();
@@ -13372,7 +13535,15 @@ var ustbarYil = document.getElementById("ustbar-yil");
 kaydirici.min = 0;
 kaydirici.max = ZAMAN_KONUM_MAX;
 kaydirici.step = 1;
-var ACILIS_GUNU = Math.max(BASLANGIC, Math.min(BITIS, VERI_BASI));
+// ACILIS-TAM-3112: açılış maddesinin günü baştan biliniyorsa (js/geo_coz.js) harita ONUNLA kurulur.
+var ACILIS_GUNU = (function () {
+  var g = VERI_BASI;
+  if (window.ACILIS_BEKLE && window.ACILIS_ILK_GUN) {
+    try { g = gunIdx(window.ACILIS_ILK_GUN); } catch (e) { console.warn("Atlas açılış günü okunamadı:", e); }
+    if (!isFinite(g)) g = VERI_BASI;
+  }
+  return Math.max(BASLANGIC, Math.min(BITIS, g));
+})();
 kaydirici.value = gunKonum(ACILIS_GUNU);
 (function () {
   var ek = document.getElementById("zaman-eksen");
@@ -15747,6 +15918,9 @@ var _EKOKUMA_DOSYA_ADLARI = [
 var _ekOkumaBekleyenler = [];
 function ekOkumaMerakYukle(biterse) {
   if (EKOKUMA_DURUM.yuklendi) { if (biterse) biterse(); return; }
+  // ACILIS-TAM-3112: 334 kart dosyası açılış maddesiyle birlikte istenince haritanın dilim ve
+  // karolarıyla hattı paylaşıyordu; perde kalkınca iner.
+  if (acilisSonrasi(function () { ekOkumaMerakYukle(biterse); })) return;
   if (EKOKUMA_DURUM.deneniyor) { if (biterse) _ekOkumaBekleyenler.push(biterse); return; }
   EKOKUMA_DURUM.deneniyor = true;
   var v = window.SURUM;
@@ -18336,6 +18510,13 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
   var _oto = otoKameraBul(o, null), _otoKonum = !!(_oto && _oto.konum);
   if (_oto) yakinlik = _oto.zoom;
   if (_otoKonum) ofset = [(_oto.x - 0.5) * _kap.width, (_oto.y - 0.5) * _kap.height];
+  // KAMERA-LEJANT-3112: ölçüm hata verirse lejanttan kaçış atlanır, uçuş sürer.
+  var _ortu = null, _kacis = { ofset: ofset, acik: false };
+  try {
+    _ortu = _lejantOlc(_kap);
+    _kacis = _ortudenKacir(hedef, yakinlik, ofset, _ortu);
+  } catch (e) { console.error("[kamera-lejant]", e); }
+  ofset = _kacis.ofset;
   // Aynı devlette art arda olaylarda küçük zoom farkı için kamera oynatılmaz; sınır ötesi karede ve
   // devlet değişince kare yeniden kurulur (yoksa yalnız Fransa beklenirken Osmanlı karede kalırdı).
   var _otoYeni = _otoKonum && (!_otoSon || _otoSon.devlet !== _oto.devlet ||
@@ -18403,6 +18584,7 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
   }
 
   if (!_otoYeni && _ekrandaMi(hedef, _kap, _otoKonum) &&
+      !(_kacis.acik && _ortuAltinda(hedef, _ortu)) &&      // kaçacak yer yoksa boşuna uçma
       Math.abs(harita.getZoom() - yakinlik) < (_otoKonum ? 0.35 : 0.25)) {
     _varista();                         // kamera oynamıyor ⇒ varış ZATEN oldu
     return;
@@ -18616,6 +18798,117 @@ function haritayiOlayaGotur(o, zorla, _hazir) {
       harita.flyTo(_ortak);
     }
   }
+}
+
+// KAMERA-LEJANT-3112 — olay yeri lejantın ya da haritaya binen yan panelin altında kalmasın.
+// İşgal ve isyan lejantı görünen alana göre dolar. Günün bütün SATIRLARI madde başına tek düzen
+// hesabında ölçülüp saklanır; bir çerçevedeki kutunun boyu satırlardan toplanır, ekrandaki lejanta
+// dokunulmaz. Zoom ve uçuş süresi değişmez.
+var ORTU_PAY = 16;                       // olay işaretinin yarıçapı + biraz boşluk (px)
+var _satirBoy = { en: 0, n: 0, boy: {} };
+function _lejantIcerik(sinir) {
+  return { "isgal-lejant": _isgalIcerik(_isgalGunluk || [], sinir), "isyan-lejant": _isyanIcerik(ISYAN.fs || [], sinir) };
+}
+// Kutunun ölçülecek parçaları: yalnız başlık, sonra başlık + tek satır (satırın payı = fark).
+function _lejantParca(id, html) {
+  var b = html.indexOf("</b>") + 4, bas = html.slice(0, b);
+  return !html ? [] : [bas].concat(html.slice(b).split("</span>").filter(Boolean).map(function (x) {
+    return bas + x + "</span>";
+  })).map(function (x) { return { id: id, ic: x, ad: id + x }; });
+}
+function _satirOlc(parcalar, oku) {      // eksik satırlar + `oku` aynı düzen hesabında
+  var kap = harita.getContainer(), yeni = {};
+  parcalar.forEach(function (p) {
+    if (_satirBoy.boy[p.ad] || yeni[p.ad]) return;
+    var e = yeni[p.ad] = document.createElement("div");
+    e.className = "devir-lejant " + p.id; e.style.visibility = "hidden"; e.innerHTML = p.ic;
+    kap.appendChild(e);
+  });
+  Object.keys(yeni).forEach(function (ad) {
+    var e = yeni[ad], r = e.getBoundingClientRect();
+    _satirBoy.boy[ad] = [e.offsetLeft, r.width, r.height]; _satirBoy.n++;
+  });
+  if (oku) oku();
+  Object.keys(yeni).forEach(function (ad) { yeni[ad].remove(); });
+}
+function _lejantOlc(kap) {
+  var k = harita.getContainer(), O = { W: kap.width, H: kap.height, kutu: {}, panel: null };
+  if (_satirBoy.en !== kap.width || _satirBoy.n > 2000) _satirBoy = { en: kap.width, n: 0, boy: {} };
+  var hepsi = _lejantIcerik({ getWest: function () { return -540; }, getEast: function () { return 540; },
+                              getSouth: function () { return -90; }, getNorth: function () { return 90; } });
+  var P = [];
+  Object.keys(hepsi).forEach(function (id) { P = P.concat(_lejantParca(id, hepsi[id])); });
+  _satirOlc(P, function () {
+    LEJANT_YIGIN.forEach(function (id) {
+      var e = id in hepsi ? null : document.getElementById(id);
+      if (e && e.innerHTML && e.offsetHeight) O.kutu[id] = [e.offsetLeft, e.offsetWidth, e.offsetHeight];
+    });
+    if (!yanpanelOrtusu()) return;
+    var r = document.getElementById("yanpanel").getBoundingClientRect(), kr = k.getBoundingClientRect();
+    O.panel = [r.left - kr.left, r.top - kr.top, r.right - kr.left, r.bottom - kr.top];
+  });
+  return O;
+}
+function _ortuKutulari(O, sinir) {
+  var ic = _lejantIcerik(sinir), L = [], alt = 34;       // yığın düzeni: `lejantYerlestir`
+  function ekle(a, b, c, d) { L.push([a - ORTU_PAY, b - ORTU_PAY, c + ORTU_PAY, d + ORTU_PAY]); }
+  LEJANT_YIGIN.forEach(function (id) {
+    var b = O.kutu[id];
+    if (id in ic) {
+      var P = _lejantParca(id, ic[id]);
+      if (!P.length) return;
+      _satirOlc(P);                                       // olağan durumda hepsi saklıdır
+      var bas = _satirBoy.boy[P[0].ad];
+      b = [bas[0], bas[1], bas[2]];
+      P.slice(1).forEach(function (p) {
+        var q = _satirBoy.boy[p.ad];
+        b[1] = Math.max(b[1], q[1]); b[2] += q[2] - bas[2];
+      });
+    }
+    if (!b || !b[2]) return;
+    ekle(b[0], O.H - alt - b[2], b[0] + b[1], O.H - alt);
+    alt += b[2] + 8;
+  });
+  if (O.panel) ekle.apply(null, O.panel);
+  return L;
+}
+function _kutuda(L, x, y) {
+  return L.some(function (r) { return x > r[0] && x < r[2] && y > r[1] && y < r[3]; });
+}
+function _ortuAltinda(hedef, O) {
+  try {
+    var p = harita.project([hedef.lon, hedef.lat]);
+    return _kutuda(_ortuKutulari(O, harita.getBounds()), p.x, p.y);
+  } catch (e) { return false; }
+}
+// Nokta örtülüyse onu açığa çıkaran EN KISA kayma. Kayma çerçeveyi, çerçeve de lejantı değiştirir: yeni
+// yer kendi çerçevesinde yeniden sınanır. `acik:false` = kaçacak yer yok, ofset olduğu gibi kalır.
+function _ortudenKacir(hedef, zoom, ofset, O) {
+  try {
+    var W = O.W, H = O.H, x = W / 2 + ofset[0], y = H / 2 + ofset[1], qx = x, qy = y, hepsi = [];
+    // Varış çerçevesi haritanın kendi dönüşümünün kopyasından: küre görünümünde alan Merkatör
+    // hesabından geniştir (ölçüldü, Tiflis 1921: batı kenarı 35,2 yerine 37,2 çıkıyordu).
+    var tr = harita.transform.clone();
+    tr.setZoom(zoom);
+    for (var n = 0; n < 4; n++) {
+      var o = n ? [qx - W / 2, qy - H / 2] : ofset;
+      tr.setCenter(maplibregl.LngLat.convert(_ofsetiMerkezeKat(hedef.lon, hedef.lat, zoom, o)));
+      var L = _ortuKutulari(O, tr.getBounds()), en = null;
+      if (!_kutuda(L, qx, qy)) return { ofset: o, acik: true };
+      hepsi = hepsi.concat(L);
+      hepsi.forEach(function (r) {
+        [[r[0], y], [r[2], y], [x, r[1]], [x, r[3]]].forEach(function (q) {
+          var d = Math.abs(q[0] - x) + Math.abs(q[1] - y);
+          if (q[0] < W * 0.06 || q[0] > W * 0.94 || q[1] < H * 0.06 || q[1] > H * 0.94 ||
+              _kutuda(hepsi, q[0], q[1]) || (en && en.d <= d)) return;
+          en = { d: d, x: q[0], y: q[1] };
+        });
+      });
+      if (!en) break;
+      qx = en.x; qy = en.y;
+    }
+  } catch (e) { console.error("[kamera-lejant]", e); }
+  return { ofset: ofset, acik: false };
 }
 
 // 🔴 OFSETİ MERKEZE KATAN DÖNÜŞÜM — uçuş salınımının çaresi.

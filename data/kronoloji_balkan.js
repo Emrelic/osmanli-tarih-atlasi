@@ -362,7 +362,7 @@ window.KRONOLOJI_BALKAN = [
 
 { taraflar: ["bulgar-carligi"], kimlik:"m-006837","toprak":true, yer_id:"Klokotnitsa",  t:"1230-03-09", b:"Klokotnitsa Zaferi — II. İvan Asen döneminde en geniş sınırlara ulaşıldı", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"", kapsam_genis:true,
+  kapsam_genis:true,
   d:"II. İvan Asen (1218-1241), Epir Despotu Theodoros Angelos'un ordusunu Klokotnitsa'da yenilgiye uğratarak Makedonya ve Trakya'nın büyük bölümünü ele geçirdi; Bulgar Çarlığı Adriyatik'ten Karadeniz'e, Tuna'dan Ege'ye uzanan en geniş sınırlarına ulaştı.", ic_not_d:"Bu tarih devletler.js `bulgar-carligi` künyesinde zaten kayıtlı.",
   kaynak:"devletler.js `bulgar-carligi` künyesi + akademik (Fine, The Late Medieval Balkans) — TDV `bulgaristan` maddesi yalnız 'merkezî devletin gücü arttırılmaya çalışıldı' diyor, savaşın ayrıntısını vermiyor." },
 
@@ -449,12 +449,6 @@ window.KRONOLOJI_BALKAN = [
 
 
 
-{ kimlik:"m-016119","toprak":false,  taraflar:["rusya"], t:"1877-04-24", b:"93 Harbi başladı — Rusya Osmanlı'ya savaş ilan etti", tur:"savas",
-  onem:5, dunya:5, kapsam:"dis", etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
-  yer_id:"", kapsam_genis:true,
-  odak_yer:["Bender","Bükreş","Rusçuk"],   // PAKET-0083-D (H-0001·H-0011)
-  d:"Nisan İsyanı'nın bastırılışının yarattığı Avrupa tepkisi ve İstanbul Konferansı'nın (Aralık 1876) sonuçsuz kalması üzerine Rusya Osmanlı Devleti'ne savaş açtı; savaş Tuna'yı geçen Rus ordularının Bulgar gönüllüleriyle birlikte ilerlemesiyle doğrudan Bulgar topraklarında yürütüldü ve bu topraklarda '500.000 ile 600.000 Türk'ün öldürüldüğü veya göçe zorlandığı' bir dönemin başlangıcı oldu.",
-  kaynak:"TDV `bulgaristan`: '1877-1878 Osmanlı-Rus Savaşı ... 500.000 ile 600.000 Türk'ün öldürüldüğü veya göçe zorlandığı bilinmektedir.' Savaş ilanı gün: akademik (Crampton, 2005)." },
 
 { taraflar: ["rusya", "osmanli"], kimlik:"m-016131", "odak_yer":["Gabrovo"], ic_not_umit_3012:"30.12.2026 gün teyidi: 21 Ağustos 1877 — 1911 EB «Russo-Turkish Wars» (en.wikisource.org): Süleyman Paşa'nın Şıpka hücumu bu gün başladı.","toprak":false,  t:"1877-08-21", b:"Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -487,7 +481,7 @@ window.KRONOLOJI_BALKAN = [
 
 { taraflar: ["bulgaristan-prensligi", "osmanli"], kimlik:"m-016168","toprak":true, yer_id:"Berlin",  t:"1878-07-13", b:"Berlin Antlaşması — Bulgaristan Prensliği resmen kuruldu", tur:"kurulus",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","kurulus","siyaset","konu-siyasi","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true,
+  kapsam_genis:true,
   d:"Ayastefanos'un Avrupa güçlerince revize edilmesiyle imzalanan Berlin Antlaşması, Bulgaristan'ı üçe böldü: Osmanlı'ya tâbi ama iç işlerinde serbest, Sofya-Tırnova-Varna-Şumnu-Rusçuk-Silistre'yi içeren küçültülmüş bir Prenslik; ayrı idareli Doğu Rumeli vilâyeti; ve doğrudan Osmanlı'da kalan Makedonya. dunya puanı dört ayrı kronoloji dosyasıyla (rusya, almanya, habsburg, ingiltere) eşleştirildi — dördü de 4'te birleşiyor.",
   kaynak:"TDV `berlin-antlasmasi`: 'Bulgaristan toprakları üç bölgeye ayrılacaktı. Birinci bölge Osmanlı Devleti'ne tâbi, iç işlerinde serbest, prensi halk tarafından seçilen ... Tuna ile Balkanlar arasında Sofya, Niğbolu, Ziştovi, Rusçuk, Silistre, Varna, Şumnu, Lofça ve Tırnova gibi şehirleri içine alan muhtar bir Bulgaristan Prensliği kuruldu.'" },
 
@@ -580,15 +574,11 @@ window.KRONOLOJI_BALKAN = [
   d:"Paylaşım anlaşmazlığı yüzünden Bulgar ordusu gece Sırp ve Yunan mevzilerine ani bir saldırı başlattı; ancak Sırbistan, Yunanistan, Karadağ, Romanya ve son anda Osmanlı Devleti'nin de katılmasıyla Bulgaristan beş cepheden birden kuşatıldı ve ağır bir yenilgiye uğradı.", ic_not_d:"Tarih devletler.js `bulgaristan-kralligi` künyesiyle birebir eşleşiyor; dunya değeri çapraz doğrulanamadı, kendi takdiriyle atandı.",
   kaynak:"devletler.js `bulgaristan-kralligi` künyesi: 'II. Balkan Savaşı'nda eski müttefiklerine yenilip toprak kaybetti.' Gün: akademik (Crampton, 2005)." },
 
-{ kimlik:"m-016919","toprak":true,  taraflar:["bulgaristan-kralligi"], t:"1913-07-21", b:"Edirne Osmanlı tarafından geri alındı", tur:"toprak-kayip",
-  onem:4, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Edirne",
-  d:"Bulgaristan'ın diğer cephelerde ağır yenilgiler alması üzerine Enver Bey komutasındaki Osmanlı kuvvetleri, İkinci Balkan Savaşı'nın kargaşasından yararlanarak Edirne'yi neredeyse hiç direnişle karşılaşmadan geri aldı; bu, Balkan Savaşları'nda Osmanlı'nın kazandığı tek önemli toprak parçasıydı.", ic_not_d:"Tarih yerlesimler.js'teki Edirne kaydıyla (s: bulgaristan biter 1913-07-21) birebir eşleşiyor.",
-  kaynak:"yerlesimler.js Edirne kaydı (1913-07-21) + akademik (Crampton, A Concise History of Bulgaria, 2005)." },
+{"kimlik":"m-016919","toprak":false,"taraflar":["bulgaristan-kralligi"],"t":"1913-07-22","b":"Edirne Osmanlı tarafından geri alındı","tur":"toprak-kayip","onem":4,"dunya":3,"kapsam":"dis","etiket":["askeri","toprak-kayip","konu-askeri"],"yer_id":"Edirne","d":"Bulgaristan'ın diğer cephelerde ağır yenilgiler alması üzerine Enver Bey komutasındaki Osmanlı kuvvetleri, İkinci Balkan Savaşı'nın kargaşasından yararlanarak Edirne'yi neredeyse hiç direnişle karşılaşmadan geri aldı; bu, Balkan Savaşları'nda Osmanlı'nın kazandığı tek önemli toprak parçasıydı.","ic_not_d":"Gün m-016918 ile aynıdır; dayanak kaynak alanındadır (atlas kaydı dayanak değildir).","kaynak":"Crampton, A Concise History of Bulgaria (2005; sayfa yazılı değildi, yeniden okunmadı) · S. Öztaş - Ş. Koçan, «II. Balkan Savaşı’nda Doğu Trakya’nın Bulgar İşgalinden Kurtarılması», Humanitas 11 (INCSOS VIII, 2023), https://dergipark.org.tr/en/download/article-file/3042960 (okundu 30.12.2026), s. 292-294: Bulgarlar Edirne’yi 21/22 Temmuz gecesi boşalttı; Enver Bey’in 22 Temmuz 1913, saat 10.30 telgrafı «şimdi Edirne’ye girildi» · BAĞIMSIZ TEYİT: Report of the International Commission… Balkan Wars (Carnegie, 1914; archive.org reportofinternat00inteuoft, okundu 30.12.2026), s. 69: Osmanlı ordusu 21 Temmuz’da Lüleburgaz ve Kırklareli’ndeydi, «on the 22d, it recaptured Adrianople» · W. Miller, The Ottoman Empire and Its Successors (1923; archive.org ottomanempireitsmill, okundu 30.12.2026), s. 515: Edirne 22 Temmuz’da geri alındı","ic_not":"Gün m-016918 ile birlikte 22 Temmuz’a alındı; toprak:false: aynı olayın Bulgar tarafından anlatımıdır, kırılmanın maddesi m-016918 · GEZI-OSMANLI8-3112"},
 
 { taraflar: ["bulgaristan-kralligi", "romanya-kralligi", "osmanli"], kimlik:"m-016924","toprak":true, yer_id:"Bükreş",  t:"1913-08-10", b:"Bükreş Antlaşması — İkinci Balkan Savaşı sona erdi, Güney Dobruca kaybedildi", tur:"antlasma",
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true,
+  kapsam_genis:true,
   d:"Bulgaristan, İkinci Balkan Savaşı'ndaki yenilgisinin bedelini ağır ödedi: Makedonya'nın büyük bölümünü Sırbistan ve Yunanistan'a, Güney Dobruca'yı Romanya'ya kaybetti.", ic_not_d:"Bu 'millî felaket' (natsionalna katastrofa), Bulgar siyasetinde iki yıl sonra Bulgaristan'ı I. Dünya Savaşı'nda Merkezi Devletler'in yanına itecek revanşist duyguların kaynağı oldu. dunya puanı kronoloji_sirbistan.js'teki aynı olayla eşleştirildi.",
   kaynak:"TDV `bulgaristan`: '10 Ağustos 1913: Bükreş Barış Antlaşması imzalandı; Güney Dobruca Romanya'ya bırakıldı.' — kronoloji_sirbistan.js (1913-08-10, dunya:3)." },
 
@@ -612,7 +602,7 @@ window.KRONOLOJI_BALKAN = [
 
 { taraflar: ["bulgaristan-kralligi", "yunanistan"], kimlik:"m-017506","toprak":true, yer_id:"Neuilly-sur-Seine",  t:"1919-11-27", b:"Neuilly Antlaşması — Batı Trakya ve Ege kıyısı kaybedildi", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true,
+  kapsam_genis:true,
   d:"I. Dünya Savaşı'nı Bulgaristan için resmen sona erdiren Neuilly Antlaşması, ülkeyi Batı Trakya'nın tamamından mahrum bırakarak Ege Denizi'ne kıyı erişimini kesti; ayrıca ağır savaş tazminatı ve askerî kısıtlamalar getirildi.",
   kaynak:"TDV `bulgaristan`: Neully Antlaşması (27 Kasım 1919): Batı Trakya tamamen kaybedildi." },
 
@@ -760,7 +750,7 @@ window.KRONOLOJI_BALKAN = [
   d:"İbrâhim Paşa kumandasındaki Mısır ordusu, 1821'de isyancıların ele geçirdiği Mora'nın eski eyalet merkezi Tripoliçe'yi geri aldı; Mısır seferinin isyanı bastırmadaki en önemli askerî kazanımlarından biriydi.",
   kaynak:"data/savaslar.js:255 ('Tripoliçe'nin geri alınışı', 1825-06-22, galip: misir-kavalali) — zaten doğrulanmış kayıt; TDV `navarin`de de bağlam teyit edildi." },
 
-{ kimlik:"m-014986","toprak":true,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1826-04-22", b:"Missolonghi'nin düşüşü", tur:"savas",
+{ kimlik:"m-014986","toprak":true,  odak_yer:["Missolonghi"], ic_not_odak:"ODAK-3112: Missolonghi düştü", taraflar:["yunanistan"], t:"1826-04-22", b:"Missolonghi'nin düşüşü", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","kayip","konu-askeri"], yer_id:"",
   d:"Yunan direnişinin sembol kalelerinden Missolonghi, uzun bir kuşatmanın ardından Osmanlı-Mısır kuvvetlerinin eline geçti; halkın büyük bölümü açlıktan öldü ya da bir çıkış harekâtı sırasında kırıldı. Lord Byron'ın bir yıl önce burada ölmüş olması olayın Avrupa'daki sempatiyi artırmasında etkili oldu.",
   kaynak:"Akyay, 'Georgios Zalokostas ve 1826 Mesolongi Kuşatması', Trakya Üniv. Balkan Araştırma Enstitüsü Dergisi 11(2) (Aralık 2022), https://dergipark.org.tr/tr/download/issue-full-file/74861 (19.12.2026 okundu). Kaynağın verdiği: 10/22 Nisan 1826 gecesi (Jülyen/Gregoryen) çıkış ve düşüş" },
@@ -775,10 +765,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Osmanlı hükümetinin Londra Protokolü'nü reddetmesi üzerine İngiliz, Fransız ve Rus donanmalarından oluşan müttefik filo, Navarin limanındaki Osmanlı-Mısır donanmasına resmî bir savaş hâli olmaksızın âni bir baskın düzenledi.", ic_not_d:"Elli iki gemi ve 6000 denizci kaybedildi; bu olay Yunan bağımsızlığını fiilen güvence altına aldı. dunya değeri kronoloji_ingiltere.js/kronoloji_misir.js ile eşleşiyor (dunya:4); kronoloji_fransa.js aynı olayı dunya:3 yazmış — çelişki, koordinatöre bildirilir.",
   kaynak:"TDV `navarin` (İdris Bostan, 2006): '29 Rebîülevvel 1243'te (20 Ekim 1827) İngiliz, Fransız ve Rus donanmalarından oluşan müttefiklerin limanda bulunan Osmanlı-Mısır donanmasına karşı düzenledikleri âni baskın... elli iki gemi ve 6000 denizci' + TDV `yunanistan`." },
 
-{ kimlik:"m-015064", taraflar:["yunanistan"], t:"1829-09-14", b:"Edirne Antlaşması", tur:"antlasma",
-  onem:3, dunya:4, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Edirne",
-  d:"1827-1829 Osmanlı-Rus Savaşı, Rus ordularının Edirne'ye kadar ilerlemesiyle sona erdi. İmzalanan antlaşmayla Osmanlı Devleti, Yunan bağımsızlığını öngören Londra düzenlemelerini fiilen kabul etmek zorunda kaldı.",
-  kaynak:"TDV `yunanistan`: 'Rusya, Osmanlı Devleti'ne karşı savaş açtı ve 1827-1829 savaşında Rus orduları Edirne'ye kadar ilerleyerek bu şehri ele geçirdi.' Antlaşmanın tam tarihi TDV'de yok; dayanak: standart akademik kaynak (Britannica, 'Treaty of Adrianople')." },
 
 { kimlik:"m-015080","toprak":true,  taraflar:["yunanistan"], t:"1830-02-03", b:"Bağımsızlığın Londra Protokolü ile tanınması", tur:"kurulus",
   onem:5, dunya:5, kapsam:"dis", etiket:["diplomasi","kurulus","konu-siyasi","konu-diplomasi"], yer_id:"", kapsam_genis:true,
@@ -850,7 +836,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Millî Meclis, 1844 Anayasası'nı gözden geçirerek daha demokratik yeni bir anayasa hazırladı; kral yetkilerini sınırlayan ve parlamenter sistemi güçlendiren bu metin, sonraki 'krallık demokrasisi' döneminin hukukî zeminini oluşturdu.",
   kaynak:"TDV `yunanistan`: '1864'te meclis daha demokratik yeni bir anayasa hazırladı.' TDV yalnız yıl veriyor, gün/ay yok — kural gereği YYYY-01-01 yazıldı." },
 
-{ kimlik:"m-015808","toprak":true,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1864-06-02", ic_not_t:"eski gün 1864-05-21 = Jülyen → Gregoryen 2 Haziran (Archontology; History Today) (kron-balkan, 28 Eki 2026)", b:"İyon adalarının Yunanistan'a katılması", tur:"savas",
+{ kimlik:"m-015808","toprak":true,  odak_yer:["Korfu","Kefalonya"], ic_not_odak:"ODAK-3112: İyon Adaları", taraflar:["yunanistan"], t:"1864-06-02", ic_not_t:"eski gün 1864-05-21 = Jülyen → Gregoryen 2 Haziran (Archontology; History Today) (kron-balkan, 28 Eki 2026)", b:"İyon adalarının Yunanistan'a katılması", tur:"savas",
   onem:4, dunya:2, kapsam:"ic", etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"], yer_id:"",
   d:"İngiltere'nin 1815'ten beri koruyuculuğunda tuttuğu İyon Adaları (Korfu, Kefalonya, Zanta vd.), Kral Georgios'un tahta çıkışına 'düğün hediyesi' olarak Yunanistan'a devredildi.",
   kaynak:"bulunamadı — TDV `yunanistan` maddesinde İyon adalarının katılımı ayrı bir olay olarak anılmıyor; dayanak: standart akademik kaynak (Treaty of London 1864, antlaşma 29 Mart 1864, yürürlük 21 Mayıs 1864).; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'da arandı, bulunamadı" },
@@ -890,7 +876,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Prens Georgios kumandasındaki bir Yunan filosunun Girit'e asker çıkarıp adayı ilhak ettiğini ilan etmesi (16 Şubat 1897) ve Rumeli sınırındaki çete saldırıları üzerine Osmanlı Devleti Yunanistan'a savaş ilan etti.", ic_not_d:"data/devletler.js embedded kronolojisi aynı olayı 1897-04-18 yazıyor — bir günlük çelişki, koordinatöre bildirilir; bu maddede olaylar_ek5.js'in tarihi (04-17) kullanıldı.",
   kaynak:"data/olaylar_ek5.js:385 ile birebir aynı olay, 1897-04-17 tarihiyle zaten doğrulanmış. TDV `girit` maddesi ayrıca Girit'e çıkarmayı 13 Şubat, Vassos'un ilhak beyannamesini 16 Şubat 1897 olarak veriyor." },
 
-{ kimlik:"m-016542","toprak":false,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1897-05-17", b:"Dömeke Savaşı", tur:"savas",
+{ kimlik:"m-016542","toprak":false,  odak_yer:["Dömeke"], ic_not_odak:"ODAK-3112: Dömeke savaşı", taraflar:["yunanistan"], t:"1897-05-17", b:"Dömeke Savaşı", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","savas","konu-askeri"], yer_id:"",
   d:"Osmanlı ordusu, Teselya cephesinde ilerleyerek Yenişehir ve Çatalca'nın ardından Dömeke'de Yunan ordusunu kesin biçimde bozguna uğrattı. Savaş II. Abdülhamid devrinin tek kesin askerî zaferi olarak kalsa da büyük devletlerin araya girmesiyle kazanılan topraklar Yunanistan'a iade edildi.",
   kaynak:"data/savaslar.js:267 ('Dömeke', 1897-05-17, seri:yunan, galip:osmanli) — zaten doğrulanmış kayıt. TDV `yunanistan`: 'Yunanistan bu savaşta ağır bir yenilgiye uğradı ve Osmanlı ordusunun ilerlemesi büyük güçlerin aracılığıyla durduruldu.'" },
@@ -960,10 +946,7 @@ window.KRONOLOJI_BALKAN = [
   d:"İkinci Balkan Savaşı'nı sona erdiren antlaşmayla Yunanistan'ın Yanya, Selanik, Serez ve Kavala dahil Güney Epir ve Makedonya'nın büyük bölümündeki kazanımları kesinleşti. Yunanistan toprak ve nüfus bakımından iki katına yakın büyüdü.",
   kaynak:"TDV `yunanistan`: '30 Mayıs 1913 Londra ve 10 Ağustos 1913 Bükreş antlaşmaları ile Yunanistan'ın kazanımları tanındı. Yunanistan toprak ve nüfus bakımından iki katına yakın büyüdü.'" },
 
-{ kimlik:"m-016936","toprak":true,  taraflar:["yunanistan"], t:"1913-11-14", b:"Atina Antlaşması — Yunanistan'la barış; Selanik ve Yanya'nın devri, Girit'ten feragatin teyidi", ic_not_b:"eski b: «Atina Antlaşması — Girit'in resmî ilhakı». TEK MODEL: Girit'in hukukî devri 30 Mayıs 1913 Londra (zincirler ve girit-devleti t bu günde; TDV girit: «Londra (30 Mayıs 1913) ve Bükreş (10 Ağustos 1913) muahedeleriyle Girit adası Osmanlı Devleti'nin elinden çıkmış oldu»). 14 Kasım 1913 Atina Antlaşması Osmanlı-Yunan ikili barışıdır, Girit hakkından feragati teyit eder (Yunan kaynaklarında Sultan'ın feragati 1 Kasım 1913 Jülyen = 14 Kasım Gregoryen). Fiilî birleşme 14 Aralık 1913 (1 Aralık Jülyen) bayrak töreni — ayrı madde.", tur:"antlasma",
-  onem:5, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"], yer_id:"Atina",
-  d:"Osmanlı Devleti ile Yunanistan arasında imzalanan antlaşma, Balkan Savaşı'nda kaybedilen Selanik, Yanya ve Güney Makedonya'nın Yunanistan'a geçişini resmen tanıdı ve Girit üzerindeki Osmanlı haklarından tamamen vazgeçildi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «balkan-savasi» (islamansiklopedisi.org.tr/balkan-savasi)" },
+{"kimlik":"m-016936","toprak":true,"taraflar":["yunanistan"],"t":"1913-11-14","b":"Atina Antlaşması — Yunanistan'la barış; Selanik ve Yanya'nın devrinin onayı, Girit'ten feragatin teyidi","ic_not_b":"eski b: «Atina Antlaşması — Girit'in resmî ilhakı». TEK MODEL: Girit'in hukukî devri 30 Mayıs 1913 Londra (zincirler ve girit-devleti t bu günde; TDV girit: «Londra (30 Mayıs 1913) ve Bükreş (10 Ağustos 1913) muahedeleriyle Girit adası Osmanlı Devleti'nin elinden çıkmış oldu»). 14 Kasım 1913 Atina Antlaşması Osmanlı-Yunan ikili barışıdır, Girit hakkından feragati teyit eder (Yunan kaynaklarında Sultan'ın feragati 1 Kasım 1913 Jülyen = 14 Kasım Gregoryen). Fiilî birleşme 14 Aralık 1913 (1 Aralık Jülyen) bayrak töreni — ayrı madde.","tur":"antlasma","onem":5,"dunya":2,"kapsam":"dis","etiket":["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],"yer_id":"Atina","d":"Osmanlı Devleti ile Yunanistan arasında imzalanan antlaşma, Balkan Savaşı'nda kaybedilen Selanik, Yanya ve Güney Makedonya'nın Yunanistan'a geçişini resmen tanıdı ve Girit üzerindeki Osmanlı haklarından tamamen vazgeçildi.","kaynak":"TDV İslâm Ansiklopedisi, «balkan-savasi» (islamansiklopedisi.org.tr/balkan-savasi)","ic_not":"Hukukî devir Londra’dadır (30.05.1913, m-016907) · GEZI-OSMANLI8-3112"},
 
 { kimlik:"m-017227","toprak":false,  taraflar:["yunanistan"], t:"1917-08-18", b:"Büyük Selanik Yangını", tur:"sosyal",
   onem:3, dunya:2, kapsam:"ic", etiket:["sosyal","felaket","konu-sosyal","afet","afet-yangin"], yer_id:"Selanik",
@@ -985,7 +968,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Kral Aleksandros, Tatoi'deki kraliyet arazisinde bir maymun tarafından ısırılması sonucu gelişen kan zehirlenmesinden yirmi yedi yaşında öldü. Ani ölüm, sürgündeki babası Konstantinos'un geri çağrılmasına ve seçimlerde Venizelos'un iktidarı kaybetmesine yol açan siyasî zincirin ilk halkasıydı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Yunanistan» (Mehmet Hacısalihoğlu), c. 43, İstanbul 2013, s. 586-595 (islamansiklopedisi.org.tr/yunanistan): \"1920'de Kral Aleksander'in âni ölümüyle…\" [TDV yalnız yıl verir]. || Enciclopedia Italiana, \"Alessandro I, re di Grecia\", Treccani https://www.treccani.it/enciclopedia/alessandro-i-re-di-grecia_(Enciclopedia-Italiana)/ — okunan: 1920-10-25", ic_not:"Gün (25 Ekim 1920) TDV'de yok (TDV yalnız yıl verir); gün Treccani'de okundu (kaynakça parça 1, 8 Aralık 2026). Doğrudan TDV okuması: EMRELİC, 2 Aralık 2026, arac/tdv_oku.py." },
 
-{ kimlik:"m-017702","toprak":false,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1922-08-26", b:"Büyük Taarruz'un başlaması", tur:"savas",
+{ kimlik:"m-017702","toprak":false,  odak_yer:["Karahisâr-ı Sâhib (Afyon)"], ic_not_odak:"ODAK-3112: taarruz Afyon-Dumlupınar hattında başladı", taraflar:["yunanistan"], t:"1922-08-26", b:"Büyük Taarruz'un başlaması", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak-kayip","konu-askeri"], yer_id:"",
   d:"Mustafa Kemal Paşa önderliğindeki Türk ordusunun Afyon-Dumlupınar hattında başlattığı taarruz, üç haftada Yunan cephesini tamamen çökertti. Yunanistan için savaşın kaderini belirleyen dönüm noktasıydı.",
   kaynak:"Güzin Çaykıran, 'Büyük Taarruz’un Kalpgâhı: 4’üncü Kolordu (26-30 Ağustos 1922)', Askerî Tarih Araştırmaları Dergisi 34 (2022), s.257-285, https://dergipark.org.tr/en/download/article-file/2535329 (19.12.2026 okundu). Kaynağın verdiği: 26 Ağustos 1922", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-48) BULUNDU, tek kaynak, çift teyit YOK: 26 Ağustos 1922; \"26 Ağustos 1922 sabahı ... emir verdi\"; Atatürk Ansiklopedisi, https://ataturkansiklopedisi.gov.tr/detay/4929/Büyük-Taarruz" },
@@ -1006,7 +989,7 @@ window.KRONOLOJI_BALKAN = [
   kaynak:"TDV `yunanistan`: '1923 Lozan Antlaşması sonucunda gerçekleşen nüfus mübadelesiyle ülke nüfusunun etnik ve dinî yapısı önemli ölçüde değişmiştir.' İmza tarihi TDV'de ayrıca verilmiyor; dayanak: birincil kaynak (T.C. Dışişleri Bakanlığı resmî sitesi)." },
 
 { kimlik:"m-017747","toprak":true,  taraflar:["tbmm-turkiye","yunanistan"], yer_id:"Lozan",  t:"1923-07-24", b:"Lozan Antlaşması'nın imzalanması", tur:"antlasma",
-  onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"], yer_id:"", kapsam_genis:true,
+  onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"], kapsam_genis:true,
   d:"Sevr'in öngördüğü bütün kazanımları geçersiz kılan Lozan Antlaşması, Yunanistan'ın kuruluşundan beri sürdürdüğü toprak genişlemesini kesin olarak durdurdu. Venizelos, Yunanistan'ın Anadolu bozgunundan en az kayıpla çıkması için görüşmelerde bizzat yer aldı.",
   kaynak:"TDV `yunanistan`: 'Lozan Antlaşması, Sevr Antlaşması'nın Yunanistan'a sağladığı kazanımları ortadan kaldırdığından Yunanistan'ın kurulduğu tarihten beri sürdürdüğü genişlemeyi durduran bir antlaşma oldu.' dunya:5 değeri data/kronoloji_fransa.js:1012 ile birebir çapraz doğrulandı." },
 

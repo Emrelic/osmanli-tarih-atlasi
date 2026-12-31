@@ -115,15 +115,15 @@ window.KRONOLOJI_COK_ARNAVUT = [
 
 // ───────────────────────── OSMANLI-VENEDİK KIYISI
 
-{ kimlik:"m-011527","toprak":true,  t:"1571-01-01", b:"Bar (Antivari) ve Ülgün (Dulcigno) Venedik'ten alındı — Arnavut kıyısında fetih tamamlandı", tur:"toprak-kayip",
+{ kimlik:"m-011527","toprak":true,  t:"1571-08-01", b:"Bar (Antivari) ve Ülgün (Dulcigno) Venedik'ten alındı — Arnavut kıyısında fetih tamamlandı", tur:"toprak-kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["toprak-kayip","fetih","konu-askeri"],
-  yer_id:"", odak_yer:"İşkodra", devlet:"venedik", gun:"1571 (Kıbrıs Savaşı sırasında; TDV yalnız yıl verir)",
+  yer_id:"Bar (Antivari)", odak_yer:["Bar (Antivari)"], devlet:"venedik", gun:"Ağustos 1571", ic_not_gun_kaynak:"Ay hassasiyeti: Miović-Perić (hrcak.srce.hr/file/348340, s.1) Ülgün için Temmuz 1571; S. Marković (istorijskizapisi.me, 2021, s.61-63): sıra Ülgün sonra Bar, kayıp haberi 5 Ağustos. Gün bulunamadı. TDV yalnız yıl verir.",
   d:"Kıbrıs Savaşı sırasında Osmanlı donanmasının Adriyatik harekâtında Venedik'in elindeki son iki Arnavut kıyı şehri, Bar ve Ülgün ele geçirildi. TDV'ye göre Arnavutluk'ta tam Osmanlı hâkimiyeti ancak bununla kuruldu.",
   kaynak:"TDV `arnavutluk`: 'tam hâkimiyet ise 1571'de Bar (Antivari) ve Ülgün'ün alınmasıyla kurulmuştur.'" },
 
-{ kimlik:"m-012374","toprak":false,  t:"1638-01-01", b:"Venedik donanması Avlonya'ya saldırdı — tazminatla kapanan kriz", tur:"kriz",
+{ kimlik:"m-012374","toprak":false,  t:"1638-08-06", b:"Venedik donanması Avlonya'ya saldırdı — tazminatla kapanan kriz", tur:"kriz",
   onem:2, dunya:1, kapsam:"dis", etiket:["kriz","savas","konu-askeri","konu-diplomasi"],
-  yer_id:"Avlonya", devlet:"venedik", gun:"Temmuz-Ağustos 1638 (TDV); uzlaşma Temmuz 1639",
+  yer_id:"Avlonya", devlet:"venedik", gun:"6 Ağustos 1638; uzlaşma Temmuz 1639", ic_not_gun_kaynak:"R. Dipratu, New Europe College Yearbook 2018-19: baskın 6 Ağustos 1638. ÇELİŞKİ: aynı yazı tazminatı 250.000 zecchini (ödeme Kasım 1640) verir; TDV 30.000 duka. Tek karşı tanık olduğundan TDV rakamı kaldı.",
   d:"Korsanlara sığınak olduğu gerekçesiyle Venedik filosu Avlonya limanına saldırdı ve iki devleti savaşın eşiğine getirdi. Uzun görüşmeler sonunda Venedik 30.000 duka altın tazminat ödemeyi kabul etti ve kriz Temmuz 1639'da yatıştı.",
   kaynak:"TDV `avlonya`: 'Avlonya Temmuz-Ağustos 1638'de bir Venedik saldırısına uğradı … Venedik'in 30.000 duka altın tazminat vermeyi kabul etmesi ile durum yatıştı (Temmuz 1639).'" },
 

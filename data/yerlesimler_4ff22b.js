@@ -83,7 +83,7 @@ window.YERLESIMLER_4FF22B = [
   // ⚠️ TDV'de madde YOK ve bu ÖLÇÜLDÜ: hawaii · honolulu · havai = 302.
   //   `§4` kırmızı çizgisi gereği dayanak AKADEMİK ve künyede yazılı.
   {
-    ad: "Honolulu", kur:"1794-01-01", kesinlik:"yil", neden:"UMIT 19 KASIM · kur: KURULUŞ DEĞİL, İLK YAZILI TANIK — haritada görünme için ALT SINIR (Şırnak kalıbı, Emre kararı 14 Ekim 2026). Britannica Honolulu: «Overlooked by Captain James Cook and other early explorers, the harbour with its outlet through the reef of Nuuanu Stream and sheltered by Sand Island was entered by Captain William Brown in 1794.» Avrupalı gemi girişi yerleşimin iskânını göstermez; 1285→1794 yerleşim varlığı kaynakta yok, dönem YAZILMADI; hawaii-seflikleri künyesi alternatifi kanıtsız olduğundan önerilmedi.",
+    ad: "Honolulu", kur:"1794-01-01", kesinlik:"yil", 
     // 🔴 MÜKERRER `s:` VE `kaynak:` KALDIRILDI — 10 Eylül 2026.
     //   Bu obje ikisini de İKİ KEZ taşıyordu; JS SONUNCUYU alır.
     //   Düşen `s:` yalnız `abd` 1898→1923 taşıyordu, yani 1795-1898
@@ -99,7 +99,7 @@ window.YERLESIMLER_4FF22B = [
            { f: "1893-01-17", t: "1898-08-12", d: "hawaii-cumhuriyeti" },
         { f: "1898-08-12", t: "2000-12-31", d: "abd" }],
     kaynak: "bulunamadı — TDV'de ARANDI (hawaii · honolulu · havai, ücü de 302 OLU); dayanak: devletler.js `hawaii-kralligi` künyesi ve onun akademik kaynağı",
-    neden: "Kunye baskent alani 'Honolulu' ve donem 1795-01-01 -> 1898-08-12 (Kamehameha I'in birlestirmesinden ABD ilhakina). Veride bulunan 'Hawaii Adalari (Birlesme Oncesi)' kaydi tur:bolge + kasitli_bosluk ve 1795 ONCESINI isaretliyor; bu nokta onu TAMAMLIYOR, cakismiyor (310,8 km, ayri ada). PENCERE DISI (lon -157,86) — pencere Pasifik'e acilinca canlanir",
+    neden:"UMIT 19 KASIM · kur: KURULUŞ DEĞİL, İLK YAZILI TANIK — haritada görünme için ALT SINIR (Şırnak kalıbı, Emre kararı 14 Ekim 2026). Britannica Honolulu: «Overlooked by Captain James Cook and other early explorers, the harbour with its outlet through the reef of Nuuanu Stream and sheltered by Sand Island was entered by Captain William Brown in 1794.» Avrupalı gemi girişi yerleşimin iskânını göstermez; 1285→1794 yerleşim varlığı kaynakta yok, dönem YAZILMADI; hawaii-seflikleri künyesi alternatifi kanıtsız olduğundan önerilmedi. · Kunye baskent alani 'Honolulu' ve donem 1795-01-01 -> 1898-08-12 (Kamehameha I'in birlestirmesinden ABD ilhakina). Veride bulunan 'Hawaii Adalari (Birlesme Oncesi)' kaydi tur:bolge + kasitli_bosluk ve 1795 ONCESINI isaretliyor; bu nokta onu TAMAMLIYOR, cakismiyor (310,8 km, ayri ada). PENCERE DISI (lon -157,86) — pencere Pasifik'e acilinca canlanir",
     pencere_disi: true
   }
 

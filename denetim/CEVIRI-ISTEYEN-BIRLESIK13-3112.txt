@@ -1,0 +1,29 @@
+# birlesik13-3112: ceviri isteyen maddeler, tek liste. Taban 67028feff (birlesik12 ceviri turu; 29 dil, kendi raporunda eksik 0, bayat 0) ile bu dal betikle karsilastirildi.
+# Duzelt-bit listesi (10) icindedir; LEH ve birlesik12 listelerinin metni tabandan sonra degismedi. Ayrica: data/yer_ad_donem.js'e 10 yeni yer etiketi girdi (Erdel (Kaloşvar) + duzelt-bit), cevirisi olculmedi.
+# kimlik	ne	gun	dosya	baslik
+m-008580	d	1360-10-24	olaylar_fransa_kontrol_1027.js	Calais Antlaşması: Brétigny şartları onaylandı, Poitou ve Aquitaine İngiltere'ye devredildi: Poitiers
+m-008820	b+gun+t	1384-01-30	kronoloji_cok_fransa.js	Flandre mirası: Artois ve komşu kontluklar Burgonya'ya geçti
+m-017465	b+d+gun+yer	1919-05-26	olaylar_p0057.js	Yunan kuvvetlerinin Manisa'ya girişi
+m-017475	b+gun	1919-06-30	olaylar_p0057.js	Aydın'ın kısa süreli kurtarılışı
+m-017634	b+d+gun+yer	1921-03-23	olaylar_p0057.js	Yunan ordusunun ikinci taarruzu ve Afyon'un işgali
+m-973001	YENİ	1416-01-01	kronoloji_sinir_avrupa_bati.js	Burgonya Dükü Boulogne Kontluğu'nu işgal ettirdi
+m-973002	YENİ	1477-04-12	kronoloji_sinir_avrupa_bati.js	XI. Louis Boulogne'u aldı
+m-973003	YENİ	1544-09-14	kronoloji_sinir_avrupa_bati.js	VIII. Henry Boulogne'u aldı
+m-973004	YENİ	1550-04-25	kronoloji_sinir_avrupa_bati.js	Boulogne Fransa'ya geri verildi
+m-973005	YENİ	1369-01-01	kronoloji_sinir_avrupa_bati.js	Périgueux Fransa'ya döndü
+m-974001	YENİ	1502-01-01	kronoloji_sinir_balkan2_3012.js	Makarska Osmanlı idaresinde
+m-974002	YENİ	1572-01-01	kronoloji_sinir_balkan2_3012.js	Venedik Makarska’yı işgal etti
+m-974003	YENİ	1646-01-01	kronoloji_sinir_balkan2_3012.js	Venedik Makarska’yı aldı
+m-974004	YENİ	1671-01-01	kronoloji_sinir_balkan2_3012.js	Makarska yeniden Osmanlı idaresinde
+m-974005	YENİ	1684-01-01	kronoloji_sinir_balkan2_3012.js	Makarska Venedik’e geçti
+m-974006	YENİ	1534-01-01	kronoloji_sinir_asya.js	Hınıs ve Malazgirt çevresi Osmanlı idaresine girdi
+m-974007	YENİ	1638-01-01	kronoloji_sinir_avrupa_bati.js	İspanyollar Vercelli’yi aldı
+m-974008	YENİ	1915-05-11	kronoloji_sinir_asya.js	Ruslar Malazgirt’i işgal etti
+m-974009	YENİ	1915-07-25	kronoloji_sinir_asya.js	Osmanlı ordusu Malazgirt’i geri aldı
+m-974010	YENİ	1915-08-11	kronoloji_sinir_asya.js	Ruslar Malazgirt’i yeniden aldı
+m-975001	YENİ	1919-05-27	olaylar_p0057.js	Yunan kuvvetleri Aydın'a girdi
+m-975002	YENİ	1919-07-04	olaylar_p0057.js	Yunan ordusu Aydın'ı yeniden işgal etti
+m-975003	YENİ	1921-03-24	olaylar_p0057.js	Bilecik ikinci kez işgal edildi
+m-975004	YENİ	1921-03-25	olaylar_p0057.js	Adapazarı'nın işgali
+m-975005	YENİ	1921-06-21	olaylar_p0057.js	Adapazarı'nın kurtuluşu
+m-980665	t	1384-01-30	olaylar_postit_665.js	Franş-Konte Burgonya Dükü Cesur Philippe'in eline geçti

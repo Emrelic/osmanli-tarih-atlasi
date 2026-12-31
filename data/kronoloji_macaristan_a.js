@@ -45,12 +45,12 @@ window.KRONOLOJI_MACARISTAN_A = [
   kaynak:"EB1911 (en.wikisource), 'Bela IV.': \"Bela died on the 3rd of May 1270 in his sixty-fourth year\"",
   ic_not:"Tek kaynak (EB1911), günü açıkça veriyor. Doğum yılı çıkarımı yazılmadı; 'sixty-fourth year' EB ifadesidir. Atlasta LoC'nin verdiği hüküm yılları (1235-79) ile EB ölüm yılı 1270 çelişir: LoC 'Bela IV (1235-79)' yazar ama bu yazım hatalı olabilir; EB 1270 der — hakem aşamasında ikinci kaynak okunmadı, EB'nin açık günü esas alındı." },
 
-{ taraflar: ["macaristan"], kimlik:"m-038541","toprak":true,  t:"1346-07-01", b:"Zadar Muharebesi — I. Lajos Venedik'e yenildi, şehir kaybedildi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+{ taraflar: ["macaristan"], kimlik:"m-038541","toprak":false,  t:"1346-07-01", b:"Zadar önünde bastida muharebesi — I. Lajos Venedik’e yenildi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["dalmacya","venedik","anjou"],
-  yer_id:"",
-  d:"Zadar şehri Macaristan'ın himayesine girince Venedikliler kuşattı. I. Lajos şehir surları dibinde savaştı ama yenildi ve şehri Cumhuriyet'e bırakmak zorunda kaldı. Dalmaçya mücadelesi 1358 Zadar Antlaşması'na kadar sürdü.",
-  kaynak:"KISMEN: «ANŽUVINCI», Hrvatski biografski leksikon, https://hbl.lzmk.hr/clanak/787: «Borba za Zadar 1345–1346. završila je Ludovikovim porazom pred Zadrom 1346» (30.12.2026 okundu); yılı taşır · 1 Temmuz için önceki atıf: EB1911, 'Louis I. of Hungary'",
-  ic_not:"VIKI2-3012: 1 Temmuz günü okunan akademik kaynakta yok. || ONCEKI: Tek kaynak, gün açık. Atlasta 1358-02-18 Zadar Antlaşması var; bu madde öncül kayıp." },
+  yer_id:"Zadar (Zara)",
+  d:"Venedik’e karşı ayaklanan Zadar Ağustos 1345’ten beri kuşatma altındaydı. Macar Kralı I. Lajos Haziran 1346’da ordusuyla yardıma geldi ve Zadarlılarla birlikte Venediklilerin şehir önündeki büyük kalesine (bastida) saldırdı. 1 Temmuz 1346’daki saldırı başarısız oldu. Şehir 21 Aralık’a kadar direndi.",
+  kaynak:"S. Begonja, «Srednjovjekovno djelo Obsidio Iadrensis…», Povijesni prilozi 47 (2014) 81-141 (hrcak.srce.hr/file/193838, okundu 30.12.2026), s. 104: 1 Temmuz 1346 muharebesi · «ANŽUVINCI», Hrvatski biografski leksikon (hbl.lzmk.hr/clanak/787): «Ludovikovim porazom pred Zadrom 1346» (yıl)",
+  ic_not:"1 Temmuz günü artık hakemli kaynaktadır (eski not «akademik kaynakta yok» diyordu). «Şehir kaybedildi» ifadesi kaldırıldı: teslim 21 Aralık 1346’dır (m-969002) · DUZELT-MACAR-3112" },
 
 { taraflar: ["macaristan"], kimlik:"m-038556","toprak":false,  t:"1382-09-17", b:"Maria Macaristan kraliçesi olarak taç giydi", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
   etiket:["hukumdar","anjou","veraset"],
@@ -143,12 +143,6 @@ window.KRONOLOJI_MACARISTAN_A = [
   kaynak:"Erdélyi Országgyűlési Emlékek VI (1608-1614), MTA, https://real-eod.mtak.hu/2891/1/3_MHHC_OrszaggyulesiEmlekek_Comitialia_B_Er_06_1608-1614.pdf: Rákóczi Zsigmond 7 Mart'ta ayrıldı, aynı gün seçime başlandı · Erdély története (Köpeczi, ed.), https://mek.oszk.hu/02100/02109/html/196.html: «március 7-én pedig már Báthori Gábor volt Erdély fejedelme» (ikisi de 30.12.2026 okundu)",
   ic_not:"VIKI2-3012: gün 1608-11-11 (yalnız EB1911) → 1608-03-07 (birincil belge neşri + akademik tarih). Kasım 1608 Porte onayının gelişiyle karışmış olabilir (çıkarım). || ONCEKI: Tek kaynak; gün açık. Aynı sayfada Matthias'ın 16 Kasım 1608 seçimi atlasta var." },
 
-{ taraflar: ["erdel", "habsburg"], kimlik:"m-038802","toprak":false,  t:"1645-12-16", b:"Linz Barışı — I. György Rákóczi Macar Protestanlarının haklarını teyit ettirdi", tur:"antlasma", onem:4, dunya:3, kapsam:"ic",
-  etiket:["erdel","rakoczi","protestan"],
-  yer_id:"",
-  d:"Erdel Prensi I. György Rákóczi, otuz yıl savaşları sırasında Habsburg'a karşı kazandığı üstünlükle imparatoru Macar Protestanlarının tüm haklarını bir kez daha onaylamaya zorladı. Linz Barışı, Macar Protestanlığının son büyük siyasî zaferi olarak anılır.",
-  kaynak:"Hámori Nagy Zs., Világtörténet 2012/1-2, s. 3, https://tti.abtk.hu/images/kiadvanyok/folyoiratok/vil%C3%A1gt%C3%B6rt%C3%A9net/vt_2012_1-2/001-014_hamori-nagy.pdf: III. Ferdinand barışı 16 Aralık 1645'te Linz'de imzaladı (30.12.2026 okundu) · M. Hengerer, Kaiser Ferdinand III. (1608-1657), Böhlau 2012 (açık erişim https://e-book.fwf.ac.at/api/object/o:426/download) Linz antlaşmasını (Rákóczi'ye yedi komitat, mezhep hükümleri) anlatır: «Linzer Vertrag vom 16. November 1645» der",
-  ic_not:"HAKEMLİ KARAR (30.12.2026): 16 Aralık 1645; Hámori Nagy ve FriVer+ arşiv kaydı aynı günü verir, Hengerer'in 16 Kasım'ı tek kalır (Ç-VIKI2-3012-4)." },
 
 { taraflar: ["macaristan-habsburg"], kimlik:"m-038872","toprak":false,  t:"1704-07-06", b:"II. Rákóczi Ferenc Erdel prensi seçildi", tur:"isyan", onem:4, dunya:3, kapsam:"ic",
   etiket:["rakoczi","bagimsizlik","kuruc"],

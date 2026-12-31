@@ -169,7 +169,7 @@ window.KRONOLOJI_FRANSA = [
   d:"V. Henry'nin sayıca çok daha küçük İngiliz ordusu, çamura saplanan Fransız şövalye kuvvetini neredeyse tamamen imha etti; Fransız soylularının büyük bölümü öldü ya da esir düştü. Bozgun, savaşın en karanlık on yılını başlattı ve beş yıl sonra Troyes Antlaşması'na giden yolu açtı.",
   kaynak:"Larousse, Encyclopédie, «bataille d'Azincourt» https://www.larousse.fr/encyclopedie/divers/bataille_d_Azincourt/106999 — «bataille d'Azincourt (25 octobre 1415)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_kon:[50.467,2.133] },
 
-{ kimlik:"m-009358", t:"1420-05-21", b:"Troyes Antlaşması — İngiliz veraset iddiasının tescili", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009358", t:"1420-05-21", b:"Troyes Antlaşması — İngiliz veraset iddiasının tescili", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", 
   etiket:["antlasma","hanedan","toprak-kayip","konu-askeri","konu-diplomasi","konu-hanedan"],
   d:"VI. Charles, kızı Catherine'i V. Henry ile evlendirerek İngiliz kralını kendi vârisi ve naibi ilan etti; öz oğlu Dauphin Charles veraset dışı bırakıldı. Antlaşma iki tacı fiilen birleştirdi ve Fransa'nın bağımsız varlığını en kırılgan anına taşıdı.",
   kaynak:"Larousse, Encyclopédie, «traité de Troyes» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Troyes/147556 — «traité de Troyes (21 mai 1420)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Troyes" },
@@ -184,7 +184,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Burgonyalılarca yakalanıp İngilizlere satılan Jeanne d'Arc, kilise mahkemesince sapkınlıkla suçlanıp diri diri yakıldı. 1456'da bir yeniden yargılama onu aklayacak, 1920'de Katolik Kilisesi onu azize ilan edecekti.",
   kaynak:"Larousse, Encyclopédie, «sainte Jeanne d'Arc» https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788 — «livrée aux Anglais, qui la font périr le 30 mai sur le bûcher» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-009520","toprak":true,  t:"1435-09-21", b:"Arras Antlaşması — Burgonya'nın Fransa'ya dönüşü", tur:"antlasma", onem:4, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-009520","toprak":true,  t:"1435-09-21", b:"Arras Antlaşması — Burgonya'nın Fransa'ya dönüşü", tur:"antlasma", onem:4, dunya:2, kapsam:"ic", 
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   d:"Burgonya Dükü İyi Philippe, VII. Charles ile barış yaparak İngiliz ittifakını terk etti; Armagnac-Burgonya bölünmesi böylece kapandı. Fransız cephesinin birleşmesi, savaşın son on sekiz yılında İngilizlerin geri püskürtülmesini mümkün kıldı.",
   kaynak:"Larousse, Encyclopédie, «traité d'Arras» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_d_Arras/106222 — «traité d'Arras (21 septembre 1435)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Arras" },
@@ -339,7 +339,7 @@ window.KRONOLOJI_FRANSA = [
   d:"IV. Henri, Protestanlara belirli şehirlerde ibadet, siyasî haklar ve kalelerini koruma güvencesi vererek Avrupa'da eşi görülmemiş bir dinî tahammül düzenlemesi yaptı. Ferman, 1685'te Nantes'ın İlgası'na kadar seksen yedi yıl yürürlükte kalacak ve Fransa'yı dönemin en istikrarlı büyük devletine dönüştürecekti.",
   kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa) ve «reform» maddesi: Din savaşlarına 1598'de Nantes fermanıyla son verildi [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-012072","toprak":true,  t:"1608-07-03", b:"Samuel de Champlain'in Québec'i kurması", tur:"kesif", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012072","toprak":true,  t:"1608-07-03", b:"Samuel de Champlain'in Québec'i kurması", tur:"kesif", onem:3, dunya:2, kapsam:"dis", 
   etiket:["kesif","toprak-kazanc","konu-askeri","konu-kesif"],
   d:"Champlain'in Saint Lawrence Nehri kıyısında kurduğu yerleşim, Yeni Fransa sömürgesinin ve sonraki Kanada Fransız varlığının çekirdeği oldu. Bu tarihten itibaren Fransa, Kuzey Amerika'da İngiltere ile yüzyıl sürecek bir sömürge rekabetine girdi.",
   kaynak:"Larousse, Encyclopédie, «Samuel de Champlain» https://www.larousse.fr/encyclopedie/personnage/Samuel_de_Champlain/112648 — «Le 3 juillet 1608, Champlain fonde Québec» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Quebec" },
@@ -359,7 +359,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Richelieu'nün himayesinde kurulan akademi, Fransız dilinin sözlüğünü ve dilbilgisi kurallarını standartlaştırmayı ve edebî üretimi devlet himayesi altına almayı hedefledi. Kurum bugün de dilin resmî bekçisi sıfatıyla varlığını sürdürüyor.",
   kaynak:"Académie française (site officiel), «Inauguration du musée du cardinal de Richelieu» https://www.academie-francaise.fr/inauguration-du-musee-du-cardinal-de-richelieu — «Des lettres patentes du roi Louis XIII, datées du 29 janvier 1635» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-012341","toprak":false,  t:"1635-05-19", b:"Fransa'nın Otuz Yıl Savaşları'na resmen girmesi", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012341","toprak":false,  t:"1635-05-19", b:"Fransa'nın Otuz Yıl Savaşları'na resmen girmesi", tur:"savas", onem:4, dunya:4, kapsam:"dis", 
   etiket:["askeri","savas","konu-askeri"],
   d:"Katolik Fransa, mezhep çıkarını değil devlet çıkarını önceleyerek Protestan İsveç'in yanında Katolik Habsburglara savaş açtı; Richelieu'nün bu tercihi 'raison d'état' (devlet aklı) siyasetinin en çarpıcı örneğidir. On üç yıl sürecek savaş Fransa'yı mali olarak tükenme noktasına getirecek ama sonunda kıtanın en güçlü devleti olarak çıkaracaktı.",
   kaynak:"Larousse, Dictionnaire de l'Histoire de France (2005), «Trente Ans (guerre de)» https://www.larousse.fr/archives/histoire_de_france/page/1228 — «Le 19 mai, la déclaration de guerre de Louis XIII fut portée au cardinal infant» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Paris" },
@@ -384,7 +384,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Mazarin'in ağır vergi politikalarına karşı Paris Parlamentosu'nun direnişiyle başlayan Fronde, kısa sürede soylu isyanlarına dönüşerek beş yıl sürdü ve genç XIV. Louis'yi bir ara başkentten kaçmak zorunda bıraktı. Bu deneyim, kralın sonradan Versay'a ve merkezî otoriteye olan bağlılığını doğrudan şekillendirdi.",
   kaynak:"standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-012512","toprak":true,  t:"1648-10-24", b:"Vestfalya Barışı'nın imzalanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012512","toprak":true,  t:"1648-10-24", b:"Vestfalya Barışı'nın imzalanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", 
   etiket:["antlasma","diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Otuz Yıl Savaşları'nı bitiren antlaşmalar dizisinde Fransa, Alsace'ın büyük bölümünü kazandı ve Kutsal Roma-Germen İmparatorluğu'nun parçalanmışlığını garanti ederek kıtanın en güçlü devleti konumuna yerleşti. Vestfalya, modern devletler sisteminin egemenlik ilkesini kuran antlaşma olarak kabul edilir.",
   kaynak:"TDV İslâm Ansiklopedisi, «almanya» ve «devlet» maddeleri (arama özeti, islamansiklopedisi.org.tr/arama/?q=vestfalya-antlasmasi): Vestfalya Barışı 1648 [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Münster" },
@@ -399,7 +399,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Mazarin'in ölümüyle XIV. Louis, hiçbir başbakan atamayarak devleti bizzat yönetmeye başladı ve 'Devlet benim' anlayışını simgeleyen mutlakiyetin klasik dönemini açtı. Elli dört yıl sürecek şahsi saltanatı, Fransa'yı Avrupa'nın kültürel ve askerî öncüsü hâline getirecekti.",
   kaynak:"Larousse, Grande Encyclopédie (archive), «Mazarin (Jules)» https://www.larousse.fr/archives/grande-encyclopedie/page/8747 — «Mazarin mourut le 9 mars 1661 à Vincennes» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-012636","toprak":false,  t:"1661-09-05", b:"Maliye Nazırı Fouquet'nin tutuklanması", tur:"siyaset", onem:3, dunya:1, kapsam:"ic", yer_id:"",
+{ kimlik:"m-012636","toprak":false,  t:"1661-09-05", b:"Maliye Nazırı Fouquet'nin tutuklanması", tur:"siyaset", onem:3, dunya:1, kapsam:"ic", 
   etiket:["siyaset","idari","konu-siyasi","konu-idari"],
   d:"Aşırı zenginliği ve saraya rakip görkemiyle kralın güvenini yitiren Maliye Nazırı Nicolas Fouquet tutuklandı; yerine geçen Colbert, devlet maliyesini merkezîleştiren reformlara girişti. Olay, XIV. Louis'nin hiçbir gücün kendisiyle yarışmasına izin vermeyeceğinin açık göstergesiydi.",
   kaynak:"Larousse, Encyclopédie, «Nicolas Fouquet» https://www.larousse.fr/encyclopedie/personnage/Nicolas_Fouquet/187131 — «Le 5 septembre, Fouquet est arrêté à Nantes par d'Artagnan» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Nantes" },
@@ -469,7 +469,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa, asırlık düşmanı Habsburg Avusturya ile ittifak kurarak Prusya-İngiltere bloğuna karşı savaşa girdi; savaş Avrupa'da olduğu kadar Kuzey Amerika ve Hindistan'da da sürdü. Yedi yıl sonra imzalanacak Paris Antlaşması, Fransa'yı Kuzey Amerika sömürge imparatorluğunun neredeyse tamamından mahrum bırakacaktı.",
   kaynak:"Larousse, Encyclopédie, «Louis XV» https://www.larousse.fr/encyclopedie/personnage/Louis_XV/130430 — «en 1756, rompant avec la traditionnelle entente franco-prussienne, le roi opère le renversement des alliances» ; standart ders kitabı bilgisi — gün bilinmiyor, YYYY-01-01", kapsam_genis:true },
 
-{ kimlik:"m-013748","toprak":true,  t:"1763-02-10", b:"Paris Antlaşması — Yeni Fransa'nın kaybı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013748","toprak":true,  t:"1763-02-10", b:"Paris Antlaşması — Yeni Fransa'nın kaybı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", 
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Yedi Yıl Savaşları'nı bitiren antlaşmayla Fransa, Kanada'yı ve Mississippi'nin doğusundaki bütün topraklarını İngiltere'ye devretti; Fransız sömürge imparatorluğu Karayipler ve birkaç Hindistan mevkiine küçüldü. Yenilgi, mali ve askerî reform ihtiyacını görünür kılarak on beş yıl sonra Amerikan Bağımsızlık Savaşı'na müdahaleyi motive edecekti.",
   kaynak:"Larousse, Dictionnaire de l'Histoire de France (2005), «Paris (traité de) [1763]» https://www.larousse.fr/archives/histoire_de_france/page/923 — «confirmés par le traité de Paris le 10 février 1763» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Paris" },
@@ -479,7 +479,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Yirmi yaşında tahta çıkan XVI. Louis, ağır borçlu bir hazine ve toplumsal huzursuzluk devraldı; reformcu maliye nazırlarının (Turgot, Necker) girişimleri saray muhalefetiyle defalarca akamete uğrayacaktı. Onun on beş yıllık saltanatı, İhtilâl'e giden mali-siyasî krizin doğrudan sahnesi oldu.",
   kaynak:"Larousse, Encyclopédie, «Louis XV» https://www.larousse.fr/encyclopedie/personnage/Louis_XV/130430 — «Le 10 mai 1774, il succombe à la petite vérole» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-013947","toprak":false,  t:"1778-02-06", b:"Fransa'nın Amerikan bağımsızlık savaşçılarıyla ittifakı", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013947","toprak":false,  t:"1778-02-06", b:"Fransa'nın Amerikan bağımsızlık savaşçılarıyla ittifakı", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", 
   etiket:["ittifak","diplomasi","askeri","konu-askeri","konu-diplomasi"],
   d:"Fransa, İngiltere'ye karşı on üç koloniyle resmî ittifak imzalayarak Amerikan Bağımsızlık Savaşı'na askerî ve mali destek verdi; bu müdahale 1763 yenilgisinin rövanşı olarak görüldü. Ancak savaşın maliyeti, zaten kırılgan olan devlet hazinesini iflasın eşiğine getirdi.",
   kaynak:"Larousse, Encyclopédie, «guerre de l'Indépendance américaine» https://www.larousse.fr/encyclopedie/divers/guerre_de_l_Ind%C3%A9pendance_am%C3%A9ricaine/124905 — «après la signature du traité de Paris, le 6 février 1778» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Paris" },
@@ -524,7 +524,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Ekmek kıtlığından bunalan Paris kadınları Versay'a yürüyerek kraliyet ailesini Paris'e (Tuileries Sarayı'na) dönmeye zorladı. Kraliyetin başkente taşınması, monarşiyi fiilen halkın ve Meclis'in doğrudan gözetimine soktu.",
   kaynak:"Larousse, Encyclopédie, «journées des 5 et 6 octobre 1789» https://www.larousse.fr/encyclopedie/divers/journ%C3%A9es_des_5_et_6_octobre_1789/126931 — «journées des 5 et 6 octobre 1789» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-014135","toprak":false,  t:"1790-07-12", b:"Ruhban Sınıfının Medenî Anayasası", tur:"din", onem:4, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-014135","toprak":false,  t:"1790-07-12", b:"Ruhban Sınıfının Medenî Anayasası", tur:"din", onem:4, dunya:2, kapsam:"ic", 
   etiket:["din","kanun","reform","konu-din","konu-islahat","konu-hukuk"],
   d:"Meclis, Katolik ruhbanını devlet memuru statüsüne alıp papalık yerine devlete bağlılık yemini zorunlu kıldı; birçok rahip yemini reddetti. Karar, kilise ile İhtilâl arasında derin ve kalıcı bir çatlak açtı ve karşı-devrimci direnişin en güçlü kaynaklarından biri oldu.",
   kaynak:"Larousse, Encyclopédie, «Constitution civile du clergé» https://www.larousse.fr/encyclopedie/divers/Constitution_civile_du_clerg%C3%A9/114512 — «le 12 juillet 1790, sanctionné par Louis XVI le 24 août» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Paris" },
@@ -539,7 +539,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa'nın ilk yazılı anayasası, kralı sınırlı yetkilerle 'Fransızların kralı' unvanına indirgeyerek anayasal monarşi kurdu. Düzenleme kısa ömürlü oldu; bir yıl içinde savaş ve kraliyetin güvenilmezliği cumhuriyeti kaçınılmaz kılacaktı.",
   kaynak:"Larousse, Encyclopédie, «Révolution française» https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733 — «3 septembre L'Assemblée vote la Constitution du royaume.» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-014188","toprak":false,  t:"1792-04-20", b:"Fransa'nın Avusturya'ya savaş açması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014188","toprak":false,  t:"1792-04-20", b:"Fransa'nın Avusturya'ya savaş açması", tur:"savas", onem:5, dunya:4, kapsam:"dis", 
   etiket:["askeri","savas","konu-askeri"],
   d:"Meclis, karşı-devrimci güçleri desteklemekle suçladığı Avusturya'ya savaş ilan etti; bu, sonraki yirmi üç yıl neredeyse kesintisiz sürecek Fransa-Avrupa savaşları dizisinin başlangıcı oldu. Savaş, İhtilâl'in radikalleşmesini de doğrudan hızlandırdı.",
   kaynak:"Larousse, Encyclopédie, «Louis XVI» https://www.larousse.fr/encyclopedie/personnage/Louis_XVI/130432 — «L'Assemblée vote la déclaration de guerre à l'Autriche ... (20 avril)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Paris" },
@@ -639,7 +639,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Napolyon, İhtilâl'in kâğıt para krizlerinden sonra ülkenin maliyesini istikrara kavuşturmak için merkezî bir emisyon bankası kurdurdu. Kurum, bugün de Fransa'nın merkez bankası olarak faaliyetini sürdürüyor ve modern merkez bankacılığının erken örneklerinden biridir.",
   kaynak:"Fondation Napoléon (napoleon.org), «Masses de granit : de nouvelles institutions napoléoniennes» https://www.napoleon.org/jeunes-historiens/napodoc/masses-de-granit-de-nouvelles-institutions-napoleoniennes/ — «La Banque de France – 1800 Cet établissement, créé le 18 janvier 1800» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-014412","toprak":false,  t:"1801-07-15", b:"Napolyon-Papalık Konkordatosu", tur:"din", onem:4, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-014412","toprak":false,  t:"1801-07-15", b:"Napolyon-Papalık Konkordatosu", tur:"din", onem:4, dunya:3, kapsam:"ic", 
   etiket:["din","antlasma","reform","konu-diplomasi","konu-din","konu-islahat"],
   d:"Napolyon, Katolikliği 'Fransızların çoğunluğunun dini' olarak tanıyan ama devlet denetimini koruyan bir anlaşmayla papalıkla İhtilâl'den beri süren çatışmayı sona erdirdi. Konkordato, 1905'e kadar kilise-devlet ilişkilerinin çerçevesini belirleyecekti.",
   kaynak:"Larousse, Encyclopédie, «concordat» https://www.larousse.fr/encyclopedie/divers/concordat/35956 — «Elles aboutissent, le 15 juillet 1801, à un acte appelé Concordat» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Paris" },
@@ -651,7 +651,7 @@ window.KRONOLOJI_FRANSA = [
 
 
 
-{ kimlik:"m-014425","toprak":false,  t:"1802-05-01", b:"Lise (Lycée) sisteminin kurulması", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-014425","toprak":false,  t:"1802-05-01", b:"Lise (Lycée) sisteminin kurulması", tur:"reform", onem:3, dunya:2, kapsam:"ic", 
   etiket:["reform","idari","bilim","konu-idari","konu-bilim","konu-islahat"],
   d:"Napolyon, devlete bağlı, standart müfredatlı orta öğretim kurumları (lycées) kurarak eğitimi merkezî devlet denetimine aldı. Sistem, Fransız millî eğitiminin çekirdek yapısını oluşturdu ve yüzyıllar boyunca büyük ölçüde korundu.",
   kaynak:"Larousse, Encyclopédie, «lycée» https://www.larousse.fr/encyclopedie/divers/lyc%C3%A9e/66977 — «remonte en France à la loi du 2 floréal an X (1er mai 1802)» ; standart ders kitabı bilgisi — gün bilinmiyor, ay bilgisiyle yazıldı", yer_id:"Paris" },
@@ -671,7 +671,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Napolyon, sayıca üstün Avusturya-Rusya ortak ordusunu taktik bir başyapıtla ezici biçimde yendi; zafer, Üçüncü Koalisyon'u dağıttı ve Napolyon'un askerî dehasının doruk noktası sayılır. Muharebe, ertesi yıl Kutsal Roma-Germen İmparatorluğu'nun tasfiyesine giden yolu açtı.",
   kaynak:"Larousse, Encyclopédie, «bataille d'Austerlitz» https://www.larousse.fr/encyclopedie/divers/bataille_d_Austerlitz/106786 — «bataille d'Austerlitz (2 décembre 1805)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_kon:[49.152,16.882] },
 
-{ kimlik:"m-014525","toprak":true,  t:"1806-08-06", b:"Kutsal Roma-Germen İmparatorluğu'nun sona ermesi", tur:"son", onem:4, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014525","toprak":true,  t:"1806-08-06", b:"Kutsal Roma-Germen İmparatorluğu'nun sona ermesi", tur:"son", onem:4, dunya:5, kapsam:"dis", 
   etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
   d:"Napolyon'un kurduğu Ren Konfederasyonu'nun baskısı altında II. Franz, sekiz asırlık Kutsal Roma-Germen İmparatorluğu tacından resmen feragat etti. Fransa'nın dolaylı ama belirleyici rolü, Avrupa'nın en eski siyasî kurumunu tarihe gömdü.",
   kaynak:"standart ders kitabı bilgisi · dunya:5 — Habsburg kronolojisiyle birebir aynı", yer_id:"Viyana", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-74) BULUNDU, tek kaynak, çift teyit YOK: 6 Ağustos 1806; \"rinunciò (6 agosto 1806) alla corona\"; T sacro-romano-impero_(Dizionario-di-Storia)/" },
@@ -691,7 +691,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Napolyon ile Çar I. Aleksandr, İspanya'daki savaşın gölgesinde ittifaklarını tazelemek için Erfurt'ta bir araya geldi; görüşmeler görkemli ama sonuçları sınırlı kaldı. TDV maddesi bu buluşmayı Osmanlı-Fransa-Rusya üçgeni bağlamında ayrıca kaydeder.",
   kaynak:"TDV `fransa` maddesi (canlı) — Ekim 1808'de Erfurt'ta Napolyon-Çar Aleksandr görüşmesi" },
 
-{ kimlik:"m-014588","toprak":true,  t:"1809-05-17", b:"Papalık topraklarının Fransa'ya ilhakı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014588","toprak":true,  t:"1809-05-17", b:"Papalık topraklarının Fransa'ya ilhakı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", 
   etiket:["isgal","din","konu-askeri","konu-din"],
   d:"Napolyon, Kıta Ablukası'na direnen Papa VII. Pius'un topraklarını imparatorluğa ilhak etti; Papa'yı aforoz etmesi üzerine Fransız kuvvetleri onu tutuklayıp 1814'e kadar hapsetti.", ic_not_d:"Olay, `data/devletler.js`teki Papalık Devleti kaydında zaten işlenmiştir; bu maddede Fransa cephesinden özetlenir.",
   kaynak:"Enciclopedia dei Papi (Treccani) «Pio VII», https://www.treccani.it/enciclopedia/pio-vii_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Mayıs 1809 (Viyana'da imzalanan ilhak kararı)", yer_id:"Viyana" },
@@ -776,7 +776,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Paris'teki halk ayaklanması Louis Philippe'i tahttan indirdi; geçici hükümet Cumhuriyet'i ilan etti ve erkekler için genel oy hakkını tanıdı. Devrim, aynı yıl bütün Avrupa'yı saracak devrimci dalganın (1848 Devrimleri) kıvılcımı oldu.",
   kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa): Louis Philippe tahttan çekildi, cumhuriyet ilân edildi (24-25 Şubat 1848)" },
 
-{ kimlik:"m-015446","toprak":false,  t:"1848-04-27", b:"Fransız sömürgelerinde köleliğin kaldırılması", tur:"reform", onem:4, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-015446","toprak":false,  t:"1848-04-27", b:"Fransız sömürgelerinde köleliğin kaldırılması", tur:"reform", onem:4, dunya:3, kapsam:"ic", 
   etiket:["reform","sosyal","kanun","konu-islahat","konu-sosyal","konu-hukuk"],
   d:"Geçici hükümetin altında Victor Schoelcher'in öncülüğünde çıkarılan kararname, Fransız sömürgelerindeki köleliği kesin olarak kaldırdı. Karar, İhtilâl'in 1794'te ilan edip Napolyon'un 1802'de geri getirdiği yasağın nihai ve kalıcı hâle gelmesiydi.",
   kaynak:"Larousse, Encyclopédie, «Victor Schœlcher» https://www.larousse.fr/encyclopedie/personnage/Victor_Schoelcher/143570 — «Décret d'abolition de l'esclavage dans les colonies, préparé par V. Schœlcher (27 avril)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Paris" },
@@ -791,7 +791,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Louis-Napoléon, bir yıl önceki askerî darbesinin ardından halkoylamasıyla kendisini III. Napolyon unvanıyla imparator ilan etti; tarih, amcasının taç giymesinin (2 Aralık 1804) yıldönümüne bilerek denk getirildi.", ic_not_d:"`data/devletler.js` bu tarihi zaten kaydediyordu; bu dosyada TDV ve akademik kaynakla doğrulanarak korundu.",
   kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa): Louis Napolyon III. Napolyon adıyla imparator ilân etti (2 Aralık 1852)" },
 
-{ kimlik:"m-015566","toprak":false,  t:"1854-03-27", gun:"27 Mart 1854 (İngiltere 28 Mart); savaşın kendisi 1853'te başlamıştı", b:"Fransa Rusya'ya savaş ilan etti — Kırım Savaşı'na Osmanlı yanında giriş", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015566","toprak":false,  t:"1854-03-27", gun:"27 Mart 1854 (İngiltere 28 Mart); savaşın kendisi 1853'te başlamıştı", b:"Fransa Rusya'ya savaş ilan etti — Kırım Savaşı'na Osmanlı yanında giriş", tur:"savas", onem:4, dunya:4, kapsam:"dis", 
   etiket:["askeri","savas","ittifak","konu-askeri","konu-diplomasi"],
   d:"Fransa, Rusya'nın Osmanlı topraklarına yayılmasını Akdeniz çıkarlarına tehdit sayarak İngiltere'yle birlikte Osmanlı'nın yanında savaşa girdi; TDV maddesi bu ittifakı 1853-1856 arasında açıkça kaydeder. Savaş, III. Napolyon'a beklediği uluslararası prestiji kazandırdı ve Paris'te imzalanan barışla (1856) sona erecekti.",
   kaynak:"TDV `fransa`: Kırım Savaşı Rusya'nın saldırısıyla 22 Haziran 1853'te başladı, Fransa ve İngiltere Osmanlı yanında savaşa girdi (gün vermez) · gün: Encyclopaedia Britannica, 'Crimean War' — İngiltere ve Fransa Mart 1854'te savaş ilan etti · Dikkat: eski kaynak alanındaki tırnaklı TDV cümlesi TDV'de BİREBİR YOK, kaldırıldı", yer_id:"Paris" },
@@ -831,7 +831,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransız diplomat ve mühendis Ferdinand de Lesseps'in yönettiği proje, Akdeniz'i Kızıldeniz'e bağlayarak Avrupa-Asya deniz ticaretini kökten değiştirdi. TDV maddesi kanalı Fransa-Osmanlı ilişkilerinin Mısır'daki mali-siyasî boyutunun merkezine yerleştirir; kanal sonraki on yıllarda İngiliz-Fransız rekabetinin de odağı olacaktı.",
   kaynak:"standart ders kitabı bilgisi · dunya:5, küresel ticaret yollarını kalıcı biçimde değiştirmesi nedeniyle", yer_kon:[31.265,32.302] },
 
-{ kimlik:"m-015954","toprak":false,  t:"1870-07-19", b:"Fransa-Prusya Savaşı'nın başlaması", tur:"savas", onem:4, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-015954","toprak":false,  t:"1870-07-19", b:"Fransa-Prusya Savaşı'nın başlaması", tur:"savas", onem:4, dunya:5, kapsam:"dis", 
   etiket:["askeri","savas","konu-askeri"],
   d:"III. Napolyon, İspanya tahtı adaylığı krizini (Ems Telgrafı) bahane ederek Prusya'ya savaş ilan etti; Bismarck'ın kışkırttığı bu savaş, Fransa'nın hazırlıksızlığı yüzünden hızla felakete dönüşecekti. Savaş, hem III. İmparatorluğu hem de Avrupa'nın güç dengesini kökten değiştirecek sonuçlar doğurdu.",
   kaynak:"Larousse, Encyclopédie, «guerre franco-allemande» https://www.larousse.fr/encyclopedie/divers/guerre_franco-allemande/120175 — «Guerre franco-allemande (19 juillet 1870-28 janvier 1871)» ; standart ders kitabı bilgisi — dunya:5, Avrupa güç dengesini kalıcı biçimde değiştiren sonuçları nedeniyle", yer_id:"Paris" },
@@ -868,7 +868,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Meclis, tek bir oy farkla, monarşi restorasyonu tartışmalarını fiilen kapatıp cumhuriyetçi bir anayasal çerçeveyi (iki meclisli parlamento, cumhurbaşkanlığı) kabul etti. Bu anayasa, sonraki altmış beş yıl boyunca Fransa'yı yöneterek Fransız tarihinin en uzun ömürlü anayasal düzenini kurdu.",
   kaynak:"Larousse, Encyclopédie, «IIIe République» https://www.larousse.fr/encyclopedie/divers/III_e_R%C3%A9publique/140713 — «les trois lois constitutionnelles des 24 et 25 février et 16 juillet 1875» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-016247","toprak":false,  t:"1882-03-28", gun:"28 Mart 1882 (parasızlık yasası ayrı: 16 Haziran 1881)", b:"Jules Ferry Yasası — ilköğretim zorunlu ve laik oldu", tur:"reform", onem:4, dunya:3, kapsam:"ic", yer_id:"",
+{ kimlik:"m-016247","toprak":false,  t:"1882-03-28", gun:"28 Mart 1882 (parasızlık yasası ayrı: 16 Haziran 1881)", b:"Jules Ferry Yasası — ilköğretim zorunlu ve laik oldu", tur:"reform", onem:4, dunya:3, kapsam:"ic", 
   etiket:["reform","kanun","din","konu-din","konu-islahat","konu-hukuk"],
   d:"Eğitim Bakanı Jules Ferry'nin öncülüğündeki yasalar, ilköğretimi devlet tekeline alıp dinî öğretimden ayırarak parasız ve zorunlu hâle getirdi. Reform, III. Cumhuriyet'in cumhuriyetçi-laik kimliğini kuran en kalıcı toplumsal mühendislik girişimidir.",
   kaynak:"Sénat, 'Les lois scolaires de Jules Ferry': Loi du 28 mars 1882 sur l'enseignement primaire obligatoire; parasızlık Loi du 16 juin 1881", yer_id:"Paris" },
@@ -923,7 +923,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Yasa, 1801 Konkordatosu'nu feshederek dini devlet finansmanından tamamen ayırdı ve 'laiklik' (laïcité) ilkesini Fransız Cumhuriyeti'nin kurucu değeri hâline getirdi. Düzenleme, kilise mülklerinin envanteri sırasında yerel çatışmalara yol açsa da bugün de Fransız devlet-din ilişkisinin hukukî çerçevesidir.",
   kaynak:"Larousse, Encyclopédie, «loi de séparation des Églises et de l'État» https://www.larousse.fr/encyclopedie/divers/loi_de_s%C3%A9paration_des_%C3%89glises_et_de_l%C3%89tat/143934 — «Acte du 9 décembre 1905, dénonçant le concordat de 1801» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-016816","toprak":false,  t:"1911-11-04", b:"İkinci Fas Krizi — Agadir Krizi'nin çözümü", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-016816","toprak":false,  t:"1911-11-04", b:"İkinci Fas Krizi — Agadir Krizi'nin çözümü", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis", 
   etiket:["diplomasi","kriz","toprak-kazanc","konu-askeri","konu-siyasi","konu-diplomasi"],
   d:"Almanya'nın bir savaş gemisini Agadir'e göndererek Fas'taki Fransız nüfuzuna meydan okuduğu kriz, Fransa'nın Kongo'dan toprak tavizi vermesiyle çözüldü ama Fas üzerindeki Fransız himayesini de kesinleştirdi. Kriz, Almanya'ya karşı İngiliz-Fransız dayanışmasını daha da pekiştiren gerginlik dizisinin son büyük halkasıydı.",
   kaynak:"Larousse, Encyclopédie, «Agadir» https://www.larousse.fr/encyclopedie/ville/Agadir/104201 — «amena la signature de la convention franco-allemande du 4 novembre 1911» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_id:"Berlin" },
@@ -953,7 +953,7 @@ window.KRONOLOJI_FRANSA = [
   d:"Alman ordusunun 'Fransa'yı kansızlıktan öldürmek' amacıyla başlattığı Verdun Savaşı, on ay süren ve iki taraftan yaklaşık 700 bin kayıpla sonuçlanan I. Dünya Savaşı'nın en kanlı muharebelerinden biri oldu. 'Onlar geçemeyecek' (Ils ne passeront pas) sözü, Fransız direnişinin simgesi hâline geldi.",
   kaynak:"Larousse, Encyclopédie, «bataille de Verdun» https://www.larousse.fr/encyclopedie/divers/bataille_de_Verdun/148592 — «Chronologie 1916 Bataille de Verdun (21 février-1er août)» ; standart ders kitabı bilgisi — dunya:5, ölçek ve simgesel önemi nedeniyle", yer_kon:[49.159,5.382] },
 
-{ kimlik:"m-017127","toprak":true,  t:"1916-05-16", b:"Sykes-Picot Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-017127","toprak":true,  t:"1916-05-16", b:"Sykes-Picot Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", 
   etiket:["antlasma","diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Fransız diplomat François Georges-Picot ile İngiliz Mark Sykes arasında gizlice müzakere edilen antlaşma, Osmanlı'nın Arap topraklarını Fransız ve İngiliz nüfuz bölgelerine bölüştürdü. TDV maddesinde de kaydedilen bu gizli paylaşım, Ortadoğu'nun yüzyıl sonrasına kadar sürecek sınırlarının en tartışmalı temelini attı.",
   kaynak:"TDV `fransa` maddesi (canlı) — 16 Mayıs 1916: Sykes-Picot Antlaşması · dunya:5, Ortadoğu sınırlarının kalıcı belirleyicisi olması nedeniyle", yer_id:"Londra" },
@@ -998,12 +998,12 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa'nın da imzacısı olduğu antlaşma, Osmanlı Devleti'ni parçalayıp Anadolu'nun büyük bölümünü yabancı nüfuz bölgelerine ayırdı; TDV maddesi bu tarihi doğrudan kaydeder. Antlaşma hiçbir zaman uygulanamadı — Millî Mücadele'nin zaferi onu üç yıl sonra Lozan'la geçersiz kılacaktı.",
   kaynak:"TDV `fransa` maddesi (canlı) — \"Mondros Mütarekesi (30 Ekim 1918) ve Sevr Antlaşması (10 Ağustos 1920) sadece önceki antlaşmaların Osmanlı Devleti’ne zorla kabul ettirilmesi anlamına geliyordu.\"", yer_kon:[48.824,2.214] },
 
-{ kimlik:"m-017664","toprak":true,  t:"1921-10-20", b:"Ankara Antlaşması — Fransa'nın Anadolu'daki savaşı sona erdirmesi", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-017664","toprak":true,  t:"1921-10-20", b:"Ankara Antlaşması — Fransa'nın Anadolu'daki savaşı sona erdirmesi", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", 
   etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Fransa, Kilikya'daki (Adana-Maraş-Antep) işgal kuvvetlerini geri çekmeyi ve Türkiye Büyük Millet Meclisi hükümetini fiilen tanımayı kabul ederek Millî Mücadele karşısındaki ilk büyük itilaf devleti geri adımını attı. TDV maddesi bu antlaşmayı Hatay'ın (İskenderun Sancağı) özel statüsünün de başlangıcı olarak kaydeder.",
   kaynak:"TDV `fransa` maddesi (canlı) — 20 Ekim 1921: Ankara Antlaşması (Hatay'ın özel statüsü)", yer_id:"Ankara" },
 
-{ kimlik:"m-017743","toprak":true,  t:"1923-07-24", b:"Lozan Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-017743","toprak":true,  t:"1923-07-24", b:"Lozan Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", 
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   ic_not_ham_d:"Fransa'nın da imzacısı olduğu Lozan, Sevr'i tamamen geçersiz kılıp Türkiye Cumhuriyeti'nin bağımsızlığını ve bugünkü sınırlarının büyük bölümünü uluslararası hukukta tescil etti. TDV maddesi kaydını burada kapatır; bu atlasın kapsamı da (1281-1923) bu antlaşmayla son buluyor.", d:"Fransa'nın da imzacısı olduğu Lozan, Sevr'i tamamen geçersiz kılıp Türkiye Cumhuriyeti'nin bağımsızlığını ve bugünkü sınırlarının büyük bölümünü uluslararası hukukta tescil etti. TDV maddesi anlatımını burada bitirir.",
   kaynak:"TDV `fransa` maddesi (canlı) — \"1923: Lozan Antlaşması\" · dunya:5, iki taraflı bir barışın ötesinde yeni bir devletin uluslararası tanınmasını sağlaması nedeniyle", yer_id:"Lozan" },

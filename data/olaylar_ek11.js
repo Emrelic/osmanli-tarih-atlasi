@@ -160,12 +160,12 @@ window.OLAYLAR_EK11 = [
 //    üretiyor, TDV'de karşılığı olmayan maddeye slug yazmak ÖLÜ LİNK olur.
 //    Kaynak metnin içinde adıyla anılıyor.
 
-{ kimlik:"m-011703","toprak":true,  onem:5, dunya:3, bolge_onem:4, puan_s:"v2", bolge:2, t:"1581-04-16", k:"siyaset", etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],
+{ kimlik:"m-011703","toprak":false,  onem:5, dunya:3, bolge_onem:4, puan_s:"v2", bolge:2, t:"1581-04-16", k:"siyaset", etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],
   kapsam:"dis", b:"İberya Birliği: Portekiz tacı İspanya kralına geçti",
   gun:"16 Nisan 1581", yer:"Tomar — Portekiz",
   kisiler:"II. Felipe (Portekiz kralı I. Filipe), Kardinal Kral Henrique",
   kaynak:"TDV İslâm Ansiklopedisi, «portekiz» (islamansiklopedisi.org.tr/portekiz) [yalnız yıl teyitli; gün teyitsiz]",
-  d:"Kardinal Kral Henrique'nin vârissiz ölümüyle açılan veraset kavgası Alcântara Muharebesi'nde (25 Ağustos 1580) İspanya lehine kapandı ve Tomar'da toplanan Portekiz Cortes'i 16 Nisan 1581'de II. Felipe'yi Portekiz kralı olarak tanıdı. Tomar şartlarına göre Portekiz kendi kurumlarını, parasını ve dilini koruyacak, yönetime yalnız Portekizliler atanacak, Madrid'de ayrı bir Portekiz konseyi bulunacaktı — yani birleşme kişisel birlikti, ilhak değil.", ic_not_d:"Atlas aynı hukukî durumu Felemenk ve Milano için `ispanya` diye boyadığından anakara Portekiz de altmış yıl boyunca aynı şekilde işlendi; buna karşılık Estado da Índia (Goa, Diu, Malaka, Makao) Portekiz tacı altında kaldığı için `portekiz` bırakıldı. Kaynak: Britannica, History of Portugal — Union of Spain and Portugal, 1580-1640.", duygu:["🏛"], yer_kon:[39.6,-8.42] },
+  d:"Kardinal Kral Henrique'nin vârissiz ölümüyle açılan veraset kavgası Alcântara Muharebesi'nde (25 Ağustos 1580) İspanya lehine kapandı ve Tomar'da toplanan Portekiz Cortes'i 16 Nisan 1581'de II. Felipe'yi Portekiz kralı olarak tanıdı. Tomar şartlarına göre Portekiz kendi kurumlarını, parasını ve dilini koruyacak, yönetime yalnız Portekizliler atanacak, Madrid'de ayrı bir Portekiz konseyi bulunacaktı — yani birleşme kişisel birlikti, ilhak değil.", ic_not_d:"Genel koordinatör kararı (30.12.2026; Emre'ye bildirildi, onayı değildir, itiraz ederse değişir): İberya Birliği 1580-1640 şahsî birliktir, Portekiz ayrı taçtır; anakara ve denizaşırı yerler harita üzerinde portekiz kalır. Önceki işlemede yalnız anakara ispanya boyanıyordu.", duygu:["🏛"], yer_kon:[39.6,-8.42] },
 
 // ⚠️ `toprak-kayip` YAZIM HATASIYDI, doğrusu `toprak-kaybi` (öteki 183 kayıt öyle
 // yazıyor). Önemsiz görünür, değil: `denetle.py`nin `kirilmasiz_madde()` sayacı
@@ -173,7 +173,7 @@ window.OLAYLAR_EK11 = [
 // "kırılmasız" sayıp Değişmez 2t tavanını boş yere yer.
 { kimlik:"m-012404","toprak":true,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2", bolge:1, t:"1640-12-01", k:"siyaset", etiket:["siyaset","toprak-kayip","konu-askeri","konu-siyasi"],
   kapsam:"dis", b:"Restauração: Portekiz bağımsızlığını geri aldı",
-  gun:"1 Aralık 1640", yer:"Lizbon", yer_id:"Lizbon",
+  gun:"1 Aralık 1640", yer:"Lizbon", yer_id:"Lizbon", odak_yer:["Lizbon","Sebte (Ceuta)"],
   kisiler:"IV. João (Braganza Dükü), Kont-Dük Olivares",
   d:"Katalonya isyanının İspanya'yı meşgul ettiği günlerde Lizbon'da bir grup soylu saraya baskın yaparak İspanyol idaresini devirdi ve Braganza Dükü'nü IV. João adıyla kral ilan etti. Altmış yıllık İberya Birliği böylece sona erdi; ancak Sebte İspanya'da kalmayı seçti ve bu 1668 Lizbon Antlaşması'yla tanındı. Portekiz'in Habsburg savaşlarına eklemlendiği bu pencere Asya'daki kayıplarının da çerçevesidir: Hürmüz 1622'de, Malaka 1641'de, Kolombo 1656'da elden çıktı; Tanca ile Bombay ise bağımsızlığın bedeli olarak İngiltere'ye verildi. Kaynak: Britannica, History of Portugal — Restoration.", duygu:["🏛"], kaynak:"encyclopedia.com 'Portugal, Restoration of 1640' — «The revolt of December 1640 resulted in the acclamation of João IV»", ic_not_d:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak (ay); gün okunmadı. Ay Aralık 1640 teyitli; 1 Aralık günü sayfada yok (yalnız arama özetinde). Gün beyanlı kalmalı; João IV'in aklanması 15 Aralık (arama özeti)." },
 

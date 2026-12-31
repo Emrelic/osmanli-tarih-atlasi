@@ -180,7 +180,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { kimlik:"m-012447","toprak":false,  taraflar:["yemen-zeydi"], t:"1644-01-01", b:"Mütevekkil İsmâil b. Kāsım tahta çıktı — Kāsımî imametin altın çağı", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"],
-  yer_id:"",
+  
   d:"İmam Müeyyed'in ölümünün ardından Mütevekkil İsmâil b. Kāsım imam oldu ve 1676'ya kadar sürecek dönemde Kāsımî imametini Yemen'in neredeyse tamamına (Hadramut'a kadar) yayarak en geniş sınırlarına ulaştırdı — Zeydî imametin tarihindeki en güçlü dönemlerinden biri.",
   kaynak:"TDV `yemen`: 1644-1676: Mütevekkil İsmâil b. Kāsım hüküm sürdü.", yer_id:"Sana" },
 
@@ -192,7 +192,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { kimlik:"m-013087","toprak":false,  taraflar:["yemen-zeydi"], t:"1702-01-01", b:"Osmanlı, İmam Mehdî'ye elçi gönderdi", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Basra valisi Süleyman Paşa'nın Yemen İmamı Mehdî'ye elçi göndermesi, iki taraf arasında Osmanlı'nın Yemen'den çekilmesinden altmış yedi yıl sonra bile hâlâ diplomatik temasın sürdüğünü gösteriyor.",
   kaynak:"TDV `yemen`: 'Cidde Valisi Süleyman Paşa’nın 1114’te (1702) Yemen İmamı Mehdî’ye elçi yollamasına karşılık imam da İstanbul’a hediyelerle elçi gönderdi (Defterdar Sarı Mehmed Paşa, s. 755).'", yer_id:"Sana" },
 
@@ -222,7 +222,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { kimlik:"m-016631","toprak":false,  taraflar:["yemen-zeydi"], t:"1902-01-01", b:"İmam Yahyâ Hamîdüddin ayaklanmayı başlattı", tur:"isyan",
   onem:5, dunya:2, kapsam:"ic", etiket:["isyan","hukumdar","konu-isyan","konu-hanedan"],
-  yer_id:"",
+  
   d:"Hamîdüddin hanedanının kurucusu İmam Yahyâ, Osmanlı idaresine karşı geniş çaplı bir ayaklanma başlattı — bu, imametin son ve en kalıcı önderi olacak, 1948'e kadar (site ufkunun ötesinde) Yemen'i yönetecek bir liderin ilk hamlesiydi.",
   kaynak:"TDV `yemen`: '1902’de İmam Yahyâ Hamîdüddin’in başlattığı ayaklanma sırasında Yemen Valisi Fâik Paşa San‘a’da kuşatıldı.'", yer_id:"Sana" },
 
@@ -252,7 +252,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { kimlik:"m-017518","toprak":true,  taraflar:["yemen-zeydi"], t:"1920-01-01", b:"İmam Yahyâ, Mütevekkilî Krallığı'nı ilan etti", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
-  yer_id:"",
+  
   d:"İmam Yahyâ, artık hiçbir dış hâkimiyete bağlı olmayan imametini resmen 'Mütevekkilî Krallığı' (el-Memleketü'l-Mütevekkiliyye) olarak ilan etti — Zeydî imametin 1023 yıllık tarihindeki son ve site ufkunun (1923) ötesine, 1962'ye kadar sürecek evresi başladı.",
   kaynak:"TDV `yemen`: 1920: İmam Yahyâ bağımsız Mütevekkilî Krallığını kurdu.", yer_id:"Sana" },
 
@@ -286,7 +286,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { kimlik:"m-012799","toprak":false,  taraflar:["umman"], t:"1680-01-01", b:"I. Sultân b. Seyf'in ölümü, Bel'arab yönetimi devraldı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
-  yer_id:"",
+  
   d:"Portekiz'i kovan imamın ölümüyle oğlu Bel'arab tahta geçti; imamet artık kıyı ticaretinden gelen zenginlikle Doğu Afrika'ya doğru genişleme aşamasına giriyordu.",
   kaynak:"TDV `yarubiler`: 1680 - I. Sultân b. Seyf yönetimi sonlandı; oğlu Bel'arab yönetimi devraldı.", yer_id:"Nizva" },
 
@@ -316,7 +316,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { kimlik:"m-013579","toprak":false,  taraflar:["umman"], t:"1743-01-01", b:"II. Seyf'in ölümü — Ahmed b. Saîd iktidarı ele geçirdi", tur:"bolunme",
   onem:4, dunya:2, kapsam:"ic", etiket:["bolunme","hukumdar","konu-siyasi","konu-kisiler","konu-hanedan"],
-  yer_id:"",
+  
   d:"II. Seyf'in ölümüyle damadı Ahmed b. Saîd (Sohar valisi, İran işgaline karşı direnişiyle tanınmış bir komutan) fiilen iktidarı ele geçirdi — Bû Saîd hanedanının kuruluşunun fiilî başlangıcı.", ic_not_d:"Resmî/sembolik kuruluş TDV `uman` maddesinde altı yıl sonra (1749) tarihleniyor; devletler.js künyesinin f: alanı da 1749-06-10'dur — bu madde ARADAKİ fiilî geçişi anlatıyor, künyenin tarihine dokunulmadı.",
   kaynak:"TDV `yarubiler`: 1743 - II. Seyf vefat etti; damadı Ahmed b. Saîd iktidarı ele geçirerek Bû Saîd hanedanı dönemini başlattı.", yer_id:"Suhâr" },
 
@@ -328,7 +328,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { kimlik:"m-013901","toprak":false,  taraflar:["umman"], t:"1775-01-01", b:"Kerim Han Zend'in Basra kuşatmasında Osmanlı'ya yardım", tur:"ittifak",
   onem:2, dunya:2, kapsam:"dis", etiket:["ittifak","osmanli","konu-diplomasi"],
-  yer_id:"",
+  
   d:"İran'da Zend hanedanının hükümdarı Kerim Han'ın Basra'yı kuşatması sırasında Uman, kuşatma altındaki Osmanlı garnizonuna destek sağladı — imametin Basra körfezi siyasetinde Osmanlı'nın tarafında yer aldığı nadir doğrudan ittifak anlarından biri.",
   kaynak:"TDV `uman`: 1775-1776: Kerim Khan Zend Basra'yı kuşattı; Uman, Osmanlı Basra'sına yardım etti.", yer_id:"Basra" },
 
@@ -358,25 +358,25 @@ window.KRONOLOJI_ARABISTAN = [
 
 { kimlik:"m-014932","toprak":false,  taraflar:["umman"], t:"1824-01-01", b:"Hac ziyareti — Kavalalı Mehmed Ali Paşa tarafından ağırlandı", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["diplomasi","din","konu-diplomasi","konu-din"],
-  yer_id:"",
+  
   d:"Saîd b. Sultân hac için Hicaz'a gitti ve orada Mısır valisi Kavalalı Mehmed Ali Paşa tarafından ağırlandı — Uman hükümdarının Osmanlı sistemi içindeki en yüksek rütbeli bir figürle doğrudan temasının nadir örneklerinden biri.",
   kaynak:"TDV `uman`: 1824: Saîd b. Sultân hac yaptı; Muhammed Ali Paşa tarafından onurlandırıldı.", yer_id:"Mekke" },
 
 { kimlik:"m-015024", taraflar:["umman"], t:"1828-01-01", b:"Zengibar'a yerleşti", tur:"siyaset",
   onem:3, dunya:2, kapsam:"dis", etiket:["siyaset","ekonomi","konu-siyasi","konu-ekonomi"],
-  yer_id:"",
+  
   d:"Saîd b. Sultân, fildişi ve köle ticaretinin merkezi olan Zengibar'ın stratejik önemini fark ederek burada uzun süreli ikamete başladı — hanedanın ağırlık merkezinin Arap yarımadasından Doğu Afrika'ya kaymasının başlangıcı.",
   kaynak:"TDV `said-b-sultan`: 1828 - Zengibar'a taşındı, fildişi ve köle ticareti için önemli bir merkez olarak tanıdı.", yer_id:"Zanzibar (Zengibar)" },
 
 { kimlik:"m-015303","toprak":false,  taraflar:["umman"], t:"1840-01-01", b:"Zengibar resmen başkent ilan edildi", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"dis", etiket:["idari","siyaset","konu-siyasi","konu-idari","konu-hanedan"],
-  yer_id:"",
+  
   d:"Saîd b. Sultân, Zengibar'ı resmî başkent ilan ederek nüfuzunu Mogadişu'dan Cape Delgado'ya kadar genişletti — bu tarihten sonra Uman/Zengibar imparatorluğunun ağırlık merkezi kalıcı olarak Afrika'ya taşındı ve on altı yıl sonraki bölünmenin zemini hazırlandı.",
   kaynak:"TDV `said-b-sultan`: 1840 - Zengibar'ı resmî başkent ilan etti; Mogadişu'dan Cape Delgado'ya nüfuz genişletti.", yer_id:"Zanzibar (Zengibar)" },
 
 { kimlik:"m-015503","toprak":false,  taraflar:["umman"], t:"1850-01-01", b:"Osmanlı'nın Cidde valisi Hasib Paşa'yı ziyaret etti", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"],
-  yer_id:"",
+  
   d:"Saîd b. Sultân, Osmanlı'nın Cidde valisi Hasib Paşa'yı ziyaret ederek Kızıldeniz'in iki yakasındaki güç merkezleri arasında nadir bir doğrudan temas daha kurdu.",
   kaynak:"TDV `uman`: '1850’de tekrar hacca giden Seyyid Saîd, Osmanlı Devleti’nin Cidde Valisi Hasib Paşa’yı ziyaret etti ( BA , I.HR, 72/3488).'", yer_id:"Cidde" },
 
@@ -408,19 +408,19 @@ window.KRONOLOJI_ARABISTAN = [
 
 { taraflar: ["osmanli"], kimlik:"m-011135", es_madde:"m-011170","toprak":true,  t:"1547-01-01", b:"Osmanlı, Lahsa'yı Basra beylerbeyiliğine bağladı", tur:"isgal",
   onem:2, dunya:1, kapsam:"dis", etiket:["idari","osmanli","konu-askeri","konu-idari"],
-  yer_id:"",
+  
   d:"Osmanlı Devleti, doğu Arabistan'daki Lahsa (el-Hasâ) bölgesini idari olarak Basra beylerbeyiliğine bağladı — bu, Benî Hâlid emirliğinin 1670'te bu topraktan Osmanlı'yı çıkarana kadar sürecek ilk doğrudan Osmanlı idaresi dönemidir.",
   kaynak:"TDV `lahsa`: 1547: Osmanlı Devleti bölgeyi Basra beylerbeyiliğine bağladı.", yer_id:"Lahsa" },
 
 { taraflar: ["osmanli"], kimlik:"m-011238", es_madde:"m-011170","toprak":false,  t:"1553-01-01", b:"Lahsa beylerbeyiliğe yükseltildi", tur:"idari",
   onem:2, dunya:1, kapsam:"dis", etiket:["idari","konu-idari"],
-  yer_id:"",
+  
   d:"Lahsa'nın idari statüsü beylerbeyiliğe yükseltildi ve yerel Âl-i Hamîd kabilesi yönetimde söz sahibi oldu — Osmanlı'nın bölgeyi doğrudan değil yerel aracılar üzerinden yönetme eğiliminin bir örneği; bu eğilim on yedi yıl sonra Benî Hâlid'in bağımsızlığını ilan etmesini kolaylaştıracaktı.",
   kaynak:"TDV `lahsa`: 1553 sonrası: Lahsâ beylerbeyiliğe yükseltildi; Âl-i Hamîd kabilesi yönetimde.", yer_id:"Lahsa" },
 
 { taraflar: ["benihalid"], kimlik:"m-012724","toprak":true,  t:"1670-01-01", b:"Berrâk b. Guraybir, Hufuf'u alarak Benî Hâlid emirliğini kurdu", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","toprak-kazanc","konu-askeri","konu-siyasi"],
-  yer_id:"",
+  
   d:"Berrâk b. Guraybir, Lahsa'nın merkezi Hufuf'u ele geçirip Osmanlı idaresine son vererek bedevi Benî Hâlid emirliğini kurdu.", ic_not_d:"bu, devletler.js'teki `benihalid` künyesinin f: alanıdır. TDV'nin `lahsa` maddesinde bu kuruluş olayı doğrudan anlatılmıyor — devletler.js'in kendi araştırdığı bilgiye güvenilerek DEVRALINDI.",
   kaynak:"devletler.js `benihalid` künyesi (TDV `lahsa` + akademik kaynak karışımı, künyenin kendi notunda belirtilmiş); TDV `lahsa` maddesi bu spesifik olayı doğrudan içermiyor (taneciklik boşluğu).", yer_id:"Lahsa" },
 
@@ -438,25 +438,25 @@ window.KRONOLOJI_ARABISTAN = [
 
 { taraflar: ["benihalid"], kimlik:"m-013650","toprak":false,  t:"1752-01-01", b:"Süleyman el-Hamîdî tahttan indirildi — iç çekişmeler başladı", tur:"bolunme",
   onem:3, dunya:1, kapsam:"ic", etiket:["bolunme","siyaset","taht-kavgasi","konu-siyasi","konu-darbe","konu-hanedan"],
-  yer_id:"",
+  
   d:"Emirin tahttan indirilmesiyle Benî Hâlid içinde taht kavgaları başladı; bu iç zayıflama, kırk üç yıl sonra Suûdî ilhakının önünü açan etkenlerden biri olacaktı.",
   kaynak:"TDV İslâm Ansiklopedisi, «halid-beni-halid» (islamansiklopedisi.org.tr/halid-beni-halid) [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Lahsa" },
 
 { taraflar: ["suud-birinci", "benihalid"], kimlik:"m-014249","toprak":true,  t:"1795-01-01", b:"Abdülazîz b. Suûd, Lahsa'yı alıp emirliği ilk kez tasfiye etti", tur:"toprak-kayip",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri"],
-  yer_id:"",
+  
   d:"Yükselen I. Suûdî Devleti'nin hükümdarı Abdülazîz b. Muhammed b. Suûd, Lahsa'yı ele geçirerek Benî Hâlid emirliğini ilk kez ortadan kaldırdı.", ic_not_d:"TDV'nin `lahsa` maddesi bu olayı bir yıl farkla '1796' olarak veriyor (devletler.js '1795' diyor); bu ayrılık ÇÖZÜLMEDİ, iki tarih de not düşüldü.",
   kaynak:"devletler.js `benihalid` künyesi: '1795: Abdülazîz b. Suûd, Lahsa'yı ele geçirip emirliği ilk kez tasfiye etti.' · TDV `lahsa`: 'Bunun üzerine bölge doğrudan Dir‘iye’ye bağlandı (1796).'", yer_id:"Lahsa" },
 
 { taraflar: ["benihalid", "misir-kavalali"], kimlik:"m-014819","toprak":true,  t:"1818-01-01", b:"İbrâhim Paşa'nın Vehhâbî seferinin ardından emirlik geçici olarak yeniden kuruldu", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
-  yer_id:"",
+  
   d:"Kavalalı Mehmed Ali Paşa'nın oğlu İbrâhim Paşa'nın I. Suûdî Devleti'ni yıkan büyük seferi sonrası Suûdî liderleri idam edilince, Mâcid ve Muhammed kardeşler Lahsa'ya girip Osmanlı padişahı adına hutbe okutarak Benî Hâlid emirliğini geçici olarak yeniden kurdu.",
   kaynak:"devletler.js `benihalid` künyesi: '1818: İbrâhim Paşa'nın Vehhâbîleri yenmesi üzerine Mâcid ve Muhammed kardeşler Lahsa'ya girip Osmanlı padişahı adına hutbe okuttu, emirlik geri kuruldu.' · TDV `lahsa`: 1818: Kavalalı Mehmed Ali Paşa'nın oğlu İbrâhim Paşa'nın harekâtı; Suudi liderleri idam edildi.", yer_id:"Lahsa" },
 
 { taraflar: ["benihalid"], kimlik:"m-015075","toprak":true, yer_id:"Lahsa",  t:"1830-01-01", b:"Mâcid el-Ureyyir'in ölümü — emirlik kesin olarak sona erdi", tur:"son",
   onem:5, dunya:2, kapsam:"ic", etiket:["olum","son","konu-siyasi","konu-kisiler"],
-  yer_id:"",
+  
   d:"Mâcid el-Ureyyir'in Aklâ savaşında ölmesiyle Lahsa, II. Suûdî Devleti'nin (Necid Emirliği) denetimine geçti ve Benî Hâlid emirliği 160 yıllık varlığının ardından kesin olarak sona erdi.",
   kaynak:"devletler.js `benihalid` künyesi: '1830: Mâcid el-Ureyyir Aklâ savaşında öldü; Lahsa Suûd ailesinin denetimine geçti, emirlik kesin olarak sona erdi.'" }
 

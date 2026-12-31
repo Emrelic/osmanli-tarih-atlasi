@@ -43,12 +43,7 @@
 window.KRONOLOJI_COK_GURCISTAN = [
 
 // === 15. YÜZYIL ===========================================================
-{ kimlik:"m-009268","toprak":true,  t:"1413-01-01", devlet:"gurcistan", devletler:["gurcistan"],
-  b:"I. Alexandre Tiflis'teki Timurlu hâkimiyetine son verdi", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
-  etiket:["siyaset","toprak-kazanc","konu-siyasi"],
-  yer_id:"Tiflis", gun:"1413 (TDV gün vermez)",
-  d:"Timur'un 1386-1403 seferlerinden sonra Tiflis'te kalan Timurlu idaresini Bagratlı I. Alexandre 1413'te sona erdirdi. Alexandre (1412-1442) ülkenin birliğini bir kez daha sağladı; onun ölümünden sonraki veraset kavgaları krallığı üç krallık ve beş beyliğe bölecekti.",
-  kaynak:"TDV tiflis ('Alexandre 1413'te Tiflis'teki Timurlu hâkimiyetine son verdi') + TDV gurcistan 2. bölüm (Karamanlı 1996: I. Alexandre 1412-1442 birliği sağladı)" },
+{"kimlik":"m-009268","toprak":true,"t":"1413-01-01","devlet":"gurcistan","devletler":["gurcistan"],"b":"I. Alexandre Tiflis'teki Timurlu hâkimiyetine son verdi","tur":"toprak-kazanc","onem":4,"dunya":1,"kapsam":"dis","etiket":["siyaset","toprak-kazanc","konu-siyasi"],"yer_id":"Tiflis","gun":"1413 (TDV gün vermez)","d":"Timur'un 1386-1403 seferlerinden sonra Tiflis'te kalan Timurlu idaresini Bagratlı I. Alexandre 1413'te sona erdirdi. Alexandre (1412-1442) ülkenin birliğini bir kez daha sağladı; onun ölümünden sonraki veraset kavgaları krallığı üç krallık ve beş beyliğe bölecekti.","kaynak":"TDV tiflis ('Alexandre 1413'te Tiflis'teki Timurlu hâkimiyetine son verdi') + TDV gurcistan 2. bölüm (Karamanlı 1996: I. Alexandre 1412-1442 birliği sağladı)","kesinlik":"yil"},
 
 { kimlik:"m-009753","toprak":false,  t:"1454-06-01", devlet:"gurcistan", devletler:["gurcistan"],
   b:"Osmanlı donanması Sohum'u vurdu — Batı Gürcistan kıyısıyla ilk ciddi temas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
@@ -67,12 +62,8 @@ window.KRONOLOJI_COK_GURCISTAN = [
   ic_not_d:"Haritada Kutaisi'nin tâbilik (v:) penceresi 1555-05-29'da başlıyor; 1508 haraç bağı haritaya yansımıyor — öneri: denetim/KRONO-KAFKAS-0929-YERLESIM-ONERI.md.",
   kaynak:"TDV gurcistan 3. bölüm ('Yavuz Sultan Selim Trabzon valisi iken 1508'de Güryel ve İmeret (Açıkbaş) Krallığı'nı Osmanlılar'a itaat ettirip haraca bağlamıştı') + TDV acara" },
 
-{ kimlik:"m-010721","toprak":true,  t:"1521-01-01", devlet:"kartli-kralligi", devletler:["kartli-kralligi","gurcistan","safevi"],
-  b:"Şah İsmail Tiflis'i ele geçirdi", tur:"savas", onem:3, dunya:1, kapsam:"dis",
-  etiket:["askeri","savas","konu-askeri"],
-  yer_id:"Tiflis", gun:"1521 (TDV gün vermez)",
-  d:"Gürcistan'a karşı sefer düzenleyen Safevî hükümdarı Şah İsmail aynı yıl Tiflis'i aldı. Safevîlerin Doğu Gürcistan üzerindeki baskısı Şah Tahmasb döneminde daha da ağırlaşacaktı.",
-  kaynak:"TDV tiflis ('1521'de Gürcistan'a karşı sefer düzenleyen Şah İsmâil aynı yıl Tiflis'i ele geçirdi')" },
+{"kimlik":"m-010721","toprak":true,"t":"1521-01-01","devlet":"kartli-kralligi","devletler":["kartli-kralligi","gurcistan","safevi"],"b":"Şah İsmail Tiflis'i ele geçirdi","tur":"savas","onem":3,"dunya":1,"kapsam":"dis","etiket":["askeri","savas","konu-askeri"],"yer_id":"Tiflis","gun":"1521 (TDV gün vermez)","d":"Gürcistan’a sefer düzenleyen Safevî hükümdarı Şah İsmail aynı yıl Tiflis’i aldı, burada bir cami yaptırdı ve şehri güçlendirdi. Şehir, şahın ölümüne kadar Safevî askerinin elinde kaldı.","kaynak":"TDV tiflis ('1521'de Gürcistan'a karşı sefer düzenleyen Şah İsmâil aynı yıl Tiflis'i ele geçirdi') · Safevî askerinin çıkarılışı: TDV tiflis (depodaki önbellek)","kesinlik":"yil"},
+  {"kimlik":"m-972001","toprak":true,"taraflar":["kartli-kralligi","safevi"],"t":"1524-05-23","kesinlik":"yil","yer_id":"Tiflis","b":"Gürcüler Safevî askerini Tiflis’ten çıkardı","tur":"savas","onem":2,"dunya":1,"kapsam":"dis","etiket":["askeri","toprak-kazanc","konu-askeri"],"d":"Şah İsmail’in 1521’de aldığı Tiflis’te Safevî askeri bulunuyordu. Şahın ölümünden sonra Gürcüler bu askeri şehirden çıkardı.","gun":"1524 (Şah İsmail’in ölümünden sonra; günü bilinmiyor)","ic_not_gun":"BEYANLI YAKLAŞIKLIK: TDV yalnız «ölümünden sonra» der; 23 Mayıs 1524 şahın ölüm günüdür ve en erken sınırdır","kaynak":"TDV «Tiflis» (depodaki önbellek): «Ölümünden sonra Gürcüler Safevî askerlerini şehirden çıkardılar»"},
 
 { kimlik:"m-010953","toprak":true,  t:"1535-01-01", kesinlik:"yil", devlet:"guria-prensligi", devletler:["guria-prensligi","samtshe-atabegligi","imereti"], taraflar:["guria-prensligi","samtshe-atabegligi","imereti"],
   b:"Güryel, Acara ve Çaneti'yi Samtshe atabekliğinden geri aldı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
@@ -97,45 +88,15 @@ window.KRONOLOJI_COK_GURCISTAN = [
   ic_not_d:"TDV'nin iki maddesi Tiflis'in düşüşüne ayrı yıl veriyor: tiflis 'Gürcü vekāyi'nâmelerine göre 1536'da şehri yerle bir etti' · gurcistan 2. bölüm '1540'ta Tiflis'i ele geçirdi'. Bu madde çelişkiye girmemek için seferler dizisinin TDV gurcistan 3. bölümdeki başlangıç yılını (1541) kullanır.",
   kaynak:"TDV gurcistan 3. bölüm ('1541-1554 yılları arasında Şah Tahmasb dört defa Gürcistan'ın doğu bölgesi olan Kartli'ye saldırmış … 30.000 kadar esir alıp İran'a götürmüştü')" },
 
-{ kimlik:"m-011165","toprak":true,  t:"1549-01-01", devlet:"samtshe-atabegligi", devletler:["samtshe-atabegligi","gurcistan"],
-  b:"Kara Ahmed Paşa seferi — Samçhe atabekliğinin büyük kısmı Osmanlı'ya geçti", tur:"toprak-kayip", onem:4, dunya:1, kapsam:"dis",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Artvin", gun:"1548-1549 harekâtı (TDV cildir-eyaleti) / 1549 (TDV gurcistan) — gün yok",
-  d:"İkinci İran seferi sırasında Vezir Kara Ahmed Paşa bir buçuk ay içinde Gürcistan'ın yirmi kalesiyle Tortum, Livâne, Artvin ve Kamhıs'ı aldı; alınan atabeklik topraklarında dört sancak kuruldu. 1551'de Ardanuç, Şavşat, Göle ve Ardahan'ın da katılmasıyla Samçhe atabekliğinin güney yarısı Osmanlı idaresine geçmiş oldu.",
-  ic_not_d:"1551 Ardahan kazanımı data/olaylar_ek5.js'te ayrı madde olarak duruyor; bu madde yalnız 1549 harekâtını anlatır.",
-  kaynak:"TDV gurcistan 3. bölüm ('Vezir Kara Ahmed Paşa, ikinci İran seferi sırasında (1549) bir buçuk ay içinde Gürcistan'ın yirmi kalesi dahil, Tortum, Ağcakale, Livâne deresi, Artvin ve Kamhıs'ı aldı') + TDV cildir-eyaleti ('1548-1549 harekâtı ile de Atabeglik ülkesinin büyük kısmı zaptedildi ve alınan yerlerde dört sancak kuruldu')" },
+{"kimlik":"m-011165","toprak":true,"t":"1549-01-01","devlet":"samtshe-atabegligi","devletler":["samtshe-atabegligi","gurcistan"],"b":"Kara Ahmed Paşa seferi — Samçhe atabekliğinin büyük kısmı Osmanlı'ya geçti","tur":"toprak-kayip","onem":4,"dunya":1,"kapsam":"dis","etiket":["askeri","toprak-kayip","konu-askeri"],"yer_id":"Artvin","gun":"1548-1549 harekâtı (TDV cildir-eyaleti) / 1549 (TDV gurcistan) — gün yok","d":"İkinci İran seferi sırasında Vezir Kara Ahmed Paşa bir buçuk ay içinde Gürcistan'ın yirmi kalesiyle Tortum, Livâne, Artvin ve Kamhıs'ı aldı; alınan atabeklik topraklarında dört sancak kuruldu. 1551'de Ardanuç, Şavşat, Göle ve Ardahan'ın da katılmasıyla Samçhe atabekliğinin güney yarısı Osmanlı idaresine geçmiş oldu.","ic_not_d":"1551 Ardahan kazanımı data/olaylar_ek5.js'te ayrı madde olarak duruyor; bu madde yalnız 1549 harekâtını anlatır.","kaynak":"TDV gurcistan 3. bölüm ('Vezir Kara Ahmed Paşa, ikinci İran seferi sırasında (1549) bir buçuk ay içinde Gürcistan'ın yirmi kalesi dahil, Tortum, Ağcakale, Livâne deresi, Artvin ve Kamhıs'ı aldı') + TDV cildir-eyaleti ('1548-1549 harekâtı ile de Atabeglik ülkesinin büyük kısmı zaptedildi ve alınan yerlerde dört sancak kuruldu')","kesinlik":"yil"},
 
-{ kimlik:"m-011501","toprak":false,  t:"1569-01-01", devlet:"kartli-kralligi", devletler:["kartli-kralligi","gurcistan","safevi"],
-  b:"Kartli Kralı Simon Safevîlerce esir alındı", tur:"hukumdar", onem:4, dunya:1, kapsam:"dis",
-  etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"],
-  yer_id:"Tiflis", gun:"1569 (TDV gün vermez)",
-  d:"Kartli Kralı Simon'un kardeşi David 1564'te Kazvin'de Şah Tahmasb'ın huzuruna çıkıp Müslüman olmuş ve Dâvud Han adını almıştı. Şah, Dâvud Han'ı desteklemek için ordu gönderdi ve 1569'da Simon esir düştü. Simon dokuz yıl sonra, Osmanlı'nın Kafkasya'ya girişine karşı Kartli'yi karıştırmak için şah tarafından serbest bırakılacaktı.",
-  kaynak:"TDV tiflis ('Simon'un kardeşi David 1564'te maiyetiyle birlikte Kazvin'e gidip şahın huzuruna çıktı ve müslüman oldu … 1569'da Simon esir alındı') + TDV gurcistan 3. bölüm (Simon'un 1569'dan beri esir tutulup serbest bırakılması)" },
+{"kimlik":"m-011501","toprak":false,"t":"1569-01-01","devlet":"kartli-kralligi","devletler":["kartli-kralligi","gurcistan","safevi"],"b":"Kartli Kralı Simon Safevîlerce esir alındı","tur":"hukumdar","onem":4,"dunya":1,"kapsam":"dis","etiket":["siyaset","hukumdar","konu-siyasi","konu-hanedan"],"yer_id":"Tiflis","gun":"1569 (TDV gün vermez)","d":"Kartli Kralı Simon'un kardeşi David 1564'te Kazvin'de Şah Tahmasb'ın huzuruna çıkıp Müslüman olmuş ve Dâvud Han adını almıştı. Şah, Dâvud Han'ı desteklemek için ordu gönderdi ve 1569'da Simon esir düştü. Simon dokuz yıl sonra, Osmanlı'nın Kafkasya'ya girişine karşı Kartli'yi karıştırmak için şah tarafından serbest bırakılacaktı.","kaynak":"TDV tiflis ('Simon'un kardeşi David 1564'te maiyetiyle birlikte Kazvin'e gidip şahın huzuruna çıktı ve müslüman oldu … 1569'da Simon esir alındı') + TDV gurcistan 3. bölüm (Simon'un 1569'dan beri esir tutulup serbest bırakılması)","kesinlik":"yil"},
 
-{ kimlik:"m-011651","toprak":true,  sonra:["m-011652"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Çıldır zaferinin ardından Lala Mustafa Paşa'nın gönderdiği itaat mektubunu»", t:"1578-08-09", devlet:"megrelya-prensligi", devletler:["megrelya-prensligi","guria-prensligi","gurcistan"],
-  b:"Dadyan (Megrel) ve Güryel melikleri Osmanlı'ya tâbiliklerini bildirdi", tur:"siyaset", onem:3, dunya:1, kapsam:"dis",
-  etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],
-  yer_id:"", odak_yer:"Kutaisi", ic_not_odak:"Megrelya (Zugdidi) ve Guria için atlas yerleşimi yok; kamera en yakın Batı Gürcistan noktasına (Kutaisi) bakar — olay yeri iddiası DEĞİL",
-  gun:"Çıldır zaferinin ardından, Ağustos 1578 — gün kaynakta YOK; gün komşudan: Çıldır Savaşı · TDV cildir-eyaleti (9 Ağustos 1578). Değer EN ERKEN sınırdır",
-  d:"Çıldır zaferinin ardından Lala Mustafa Paşa'nın gönderdiği itaat mektubunu Batı Gürcistan'ın Dadyan (Megrelya) ve Güryel melikleri kabul ederek Osmanlı'ya tâbi olduklarını bildirdi. Böylece Karadeniz'e bakan Gürcü beylikleri, doğudaki Kartli ve Kaheti'den önce Osmanlı sistemine girmiş oldu.",
-  ic_not_d:"Aynı pasajda anılan Meshiya prensi Menûçihr'in tâbiliği data/olaylar_p0049.js 1578-08-09 maddesinde (Ahıska atabegliği) duruyor; Kaheti ve İmereti'nin itaati data/olaylar_p0917kosu13.js 1578-08-24 maddesinde. Bu madde yalnız Dadyan ve Güryel'i anlatır. Megrelya/Guria künyesi bugün YOK; önerilen id'ler (megrelya-prensligi, guria-prensligi) + bugün görünsün diye gurcistan üst künyesi. Megrelya'nın atlas yerleşimi (Zugdidi) yok ⇒ yer_id boş.",
-  kaynak:"TDV gurcistan 3. bölüm ('Lala Mustafa Paşa'nın gönderdiği itaat mektubunu kabul eden Dadyan ve Güryel melikleri, Meshiya Prensi Menûçihr Osmanlılar'a tâbi olduklarını bildirdiler')" },
+{"kimlik":"m-011651","toprak":true,"sonra":["m-011652"],"sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Çıldır zaferinin ardından Lala Mustafa Paşa'nın gönderdiği itaat mektubunu»","t":"1578-08-09","devlet":"megrelya-prensligi","devletler":["megrelya-prensligi","guria-prensligi","gurcistan"],"b":"Dadyan (Megrel) ve Güryel melikleri Osmanlı'ya tâbiliklerini bildirdi","tur":"siyaset","onem":3,"dunya":1,"kapsam":"dis","etiket":["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],"yer_id":"","odak_yer":["Zugdidi (Megrelya/Odişi merkezi)","Murvaneti","Kutaisi"],"ic_not_odak":"Megrelya (Zugdidi) ve Guria için atlas yerleşimi yok; kamera en yakın Batı Gürcistan noktasına (Kutaisi) bakar — olay yeri iddiası DEĞİL","gun":"Çıldır zaferinin ardından, Ağustos 1578 — gün kaynakta YOK; gün komşudan: Çıldır Savaşı · TDV cildir-eyaleti (9 Ağustos 1578). Değer EN ERKEN sınırdır","d":"Çıldır zaferinin ardından Lala Mustafa Paşa'nın gönderdiği itaat mektubunu Batı Gürcistan'ın Dadyan (Megrelya) ve Güryel melikleri kabul ederek Osmanlı'ya tâbi olduklarını bildirdi. Böylece Karadeniz'e bakan Gürcü beylikleri, doğudaki Kartli ve Kaheti'den önce Osmanlı sistemine girmiş oldu.","ic_not_d":"Aynı pasajda anılan Meshiya prensi Menûçihr'in tâbiliği data/olaylar_p0049.js 1578-08-09 maddesinde (Ahıska atabegliği) duruyor; Kaheti ve İmereti'nin itaati data/olaylar_p0917kosu13.js 1578-08-24 maddesinde. Bu madde yalnız Dadyan ve Güryel'i anlatır. Megrelya/Guria künyesi bugün YOK; önerilen id'ler (megrelya-prensligi, guria-prensligi) + bugün görünsün diye gurcistan üst künyesi. Megrelya'nın atlas yerleşimi (Zugdidi) yok ⇒ yer_id boş.","kaynak":"TDV gurcistan 3. bölüm ('Lala Mustafa Paşa'nın gönderdiği itaat mektubunu kabul eden Dadyan ve Güryel melikleri, Meshiya Prensi Menûçihr Osmanlılar'a tâbi olduklarını bildirdiler')"},
 
-{ kimlik:"m-011772","toprak":true,  t:"1588-01-01", devlet:"kartli-kralligi", devletler:["kartli-kralligi","gurcistan"],
-  b:"Ferhad Paşa ile Kartli hâkimi Simon arasında antlaşma — Kartli Osmanlı vasalı", tur:"antlasma", onem:4, dunya:1, kapsam:"dis",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  yer_id:"Tiflis", gun:"1588; III. Murad'ın onayı 1589 (TDV gün vermez)",
-  d:"Şah Tahmasb'ın Osmanlı fetihlerini sarsmak için Kartli'ye gönderdiği eski kral Simon, yıllarca süren çatışmadan sonra Serdar Ferhad Paşa ile anlaştı: Kartli hâkimi sıfatıyla Osmanlı hâkimiyetini vasal olarak tanıyıp haraca bağlandı. III. Murad 1589'da Osmanlı elindeki kaleler dışında Kartli'nin Simon tarafından idaresini onayladı.",
-  kaynak:"TDV gurcistan 3. bölüm ('Serdar Ferhad Paşa ile Simon arasında bir antlaşma imzalandı (1588). Buna göre Simon, Kartli hâkimi sıfatıyla Osmanlılar'ın hâkimiyetini vasal olarak kabul etmiş … III. Murad onayladı (1589)')" },
+{"kimlik":"m-011772","toprak":true,"t":"1588-01-01","devlet":"kartli-kralligi","devletler":["kartli-kralligi","gurcistan"],"b":"Ferhad Paşa ile Kartli hâkimi Simon arasında antlaşma — Kartli Osmanlı vasalı","tur":"antlasma","onem":4,"dunya":1,"kapsam":"dis","etiket":["antlasma","diplomasi","konu-diplomasi"],"yer_id":"Tiflis","gun":"1588; III. Murad'ın onayı 1589 (TDV gün vermez)","d":"Şah Tahmasb'ın Osmanlı fetihlerini sarsmak için Kartli'ye gönderdiği eski kral Simon, yıllarca süren çatışmadan sonra Serdar Ferhad Paşa ile anlaştı: Kartli hâkimi sıfatıyla Osmanlı hâkimiyetini vasal olarak tanıyıp haraca bağlandı. III. Murad 1589'da Osmanlı elindeki kaleler dışında Kartli'nin Simon tarafından idaresini onayladı.","kaynak":"TDV gurcistan 3. bölüm ('Serdar Ferhad Paşa ile Simon arasında bir antlaşma imzalandı (1588). Buna göre Simon, Kartli hâkimi sıfatıyla Osmanlılar'ın hâkimiyetini vasal olarak kabul etmiş … III. Murad onayladı (1589)')","odak_yer":["Tiflis","Gori","Duşeti"],"kesinlik":"yil"},
 
-{ kimlik:"m-011968", t:"1601-01-01", devlet:"kartli-kralligi", devletler:["kartli-kralligi","gurcistan"],
-  b:"Simon'un isyanı bastırıldı — Kartli hâkimi esir olarak İstanbul'a gönderildi", tur:"isyan", onem:4, dunya:1, kapsam:"dis",
-  etiket:["isyan","askeri","konu-isyan","konu-askeri"],
-  yer_id:"", odak_yer:"Tiflis", ic_not_odak:"Gori için atlas yerleşimi yok; kamera Kartli başşehri Tiflis'e (~70 km) bakar — olay yeri iddiası DEĞİL",
-  gun:"1601 (TDV gün vermez)",
-  d:"Vasallığını tanıyan Simon bir süre sonra isyan ederek Gori Kalesi'ni ele geçirdi. Osmanlı kuvvetleri kaleyi geri aldı, Simon'u esir edip İstanbul'a gönderdi. Kartli'nin Osmanlı'ya bağlı yerli hâkim eliyle yönetilmesi denemesi böylece çöktü; iki yıl sonra Şah Abbas'ın karşı seferi başlayacaktı.",
-  ic_not_d:"Gori'nin atlas yerleşimi yok ⇒ yer_id boş (uydurma odak kapıyı kilitler).",
-  kaynak:"TDV gurcistan 3. bölüm ('Simon isyan ederek Gori Kalesi'ni ele geçirdi. Bunun üzerine Osmanlılar kaleyi Gürcüler'den geri aldılar ve Simon'u esir edip İstanbul'a gönderdiler (1601)')" },
+{"kimlik":"m-011968","t":"1601-01-01","devlet":"kartli-kralligi","devletler":["kartli-kralligi","gurcistan"],"b":"Simon'un isyanı bastırıldı — Kartli hâkimi esir olarak İstanbul'a gönderildi","tur":"isyan","onem":4,"dunya":1,"kapsam":"dis","etiket":["isyan","askeri","konu-isyan","konu-askeri"],"yer_id":"","odak_yer":["Gori","Tiflis"],"ic_not_odak":"Gori için atlas yerleşimi yok; kamera Kartli başşehri Tiflis'e (~70 km) bakar — olay yeri iddiası DEĞİL","gun":"1601 (TDV gün vermez)","d":"Vasallığını tanıyan Simon bir süre sonra isyan ederek Gori Kalesi'ni ele geçirdi. Osmanlı kuvvetleri kaleyi geri aldı, Simon'u esir edip İstanbul'a gönderdi. Kartli'nin Osmanlı'ya bağlı yerli hâkim eliyle yönetilmesi denemesi böylece çöktü; iki yıl sonra Şah Abbas'ın karşı seferi başlayacaktı.","ic_not_d":"Gori'nin atlas yerleşimi yok ⇒ yer_id boş (uydurma odak kapıyı kilitler).","kaynak":"TDV gurcistan 3. bölüm ('Simon isyan ederek Gori Kalesi'ni ele geçirdi. Bunun üzerine Osmanlılar kaleyi Gürcüler'den geri aldılar ve Simon'u esir edip İstanbul'a gönderdiler (1601)')","kesinlik":"yil"},
 
 // === 17. YÜZYIL ===========================================================
 { kimlik:"m-012149","toprak":true,  t:"1616-01-01", devlet:"kartli-kralligi", devletler:["kartli-kralligi","gurcistan","safevi"],
@@ -146,12 +107,7 @@ window.KRONOLOJI_COK_GURCISTAN = [
   ic_not_d:"Aynı yılın Kaheti seferi data/kronoloji_safevi.js 1616-01-01 'İkinci Kahetî seferi' maddesinde; bu madde yalnız Kartli'yi ve Luarsab'ı anlatır. 1612 antlaşması data/olaylar_ek2.js + kronoloji_safevi.js'te (1612-11-20).",
   kaynak:"TDV gurcistan 3. bölüm ('Şah Abbas, Kartli hâkimi II. Luarsab'ı esir aldığı gibi (1616) Kahet'te Nodar Corciadze ve David Candiyeri'nin isyanını bastırdı')" },
 
-{ kimlik:"m-012479","toprak":false,  t:"1647-01-01", devlet:"kartli-kralligi", devletler:["kartli-kralligi","gurcistan"],
-  b:"Evliya Çelebi Tiflis'i ziyaret etti", tur:"kultur", onem:2, dunya:1, kapsam:"dis",
-  etiket:["kultur","seyahat","konu-kultur"],
-  yer_id:"Tiflis", gun:"1647 (TDV gün vermez)",
-  d:"Evliya Çelebi Tiflis'i Kür nehrinin iki yakasında karşılıklı iki kalesi olan, camileri ve âlimleriyle bir Müslüman şehri olarak anlattı. Safevî himayesindeki Kartli'nin başşehrine dair bu tanıklık, şehrin 17. yüzyıl ortasındaki karma nüfusunun ve kale düzeninin en ayrıntılı Osmanlı kaydıdır.",
-  kaynak:"TDV tiflis ('Tiflis'i 1647'de ziyaret eden Evliya Çelebi, Kür nehrinin kıyısında birbirine karşı iki kale bulunduğunu … belirtir') + TDV gurcistan 3. bölüm (Evliya Tiflis'i camileri ve ulemâsıyla bir müslüman şehri olarak tanıtır)" },
+{"kimlik":"m-012479","toprak":false,"t":"1647-01-01","devlet":"kartli-kralligi","devletler":["kartli-kralligi","gurcistan"],"b":"Evliya Çelebi Tiflis'i ziyaret etti","tur":"kultur","onem":2,"dunya":1,"kapsam":"dis","etiket":["kultur","seyahat","konu-kultur"],"yer_id":"Tiflis","gun":"1647 (TDV gün vermez)","d":"Evliya Çelebi Tiflis'i Kür nehrinin iki yakasında karşılıklı iki kalesi olan, camileri ve âlimleriyle bir Müslüman şehri olarak anlattı. Safevî himayesindeki Kartli'nin başşehrine dair bu tanıklık, şehrin 17. yüzyıl ortasındaki karma nüfusunun ve kale düzeninin en ayrıntılı Osmanlı kaydıdır.","kaynak":"TDV tiflis ('Tiflis'i 1647'de ziyaret eden Evliya Çelebi, Kür nehrinin kıyısında birbirine karşı iki kale bulunduğunu … belirtir') + TDV gurcistan 3. bölüm (Evliya Tiflis'i camileri ve ulemâsıyla bir müslüman şehri olarak tanıtır)","kesinlik":"yil"},
 
 // === 18. YÜZYIL ===========================================================
 { kimlik:"m-013403","toprak":false,  t:"1728-01-01", devlet:"kartli-kralligi", devletler:["kartli-kralligi","gurcistan"],
@@ -181,7 +137,7 @@ window.KRONOLOJI_COK_GURCISTAN = [
 { kimlik:"m-014434","toprak":true,  t:"1803-01-01", devlet:"rusya", devletler:["rusya","megrelya-prensligi"],
   b:"Megrelya (Dadyan beyliği) Rusya ile birleşti", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis",
   etiket:["siyaset","toprak-kazanc","konu-siyasi"],
-  yer_id:"", odak_yer:"Kutaisi", ic_not_odak:"Megrelya için atlas yerleşimi yok; kamera Kutaisi'ye bakar — olay yeri iddiası DEĞİL",
+  yer_id:"", odak_yer:["Zugdidi (Megrelya/Odişi merkezi)"], ic_not_odak:"ODAK-3112: Megrelya'nın merkezi",
   gun:"1803 (TDV gün vermez)",
   d:"Kartli-Kaheti'nin 1801 ilhakından iki yıl sonra Batı Gürcistan'daki Megrelya beyliği Rusya ile birleşti. Bunu 1804'te İmereti ve Guria, 1810'da Abhazya, 1856'da Svaneti izledi; Gürcü beylikleri tek tek Rus egemenliğine girdi.",
   ic_not_d:"Megrelya künyesi bugün YOK ⇒ ilhak eden rusya + önerilen id megrelya-prensligi. İmereti-Guria (1804) data/kronoloji_gurcistan.js'te ayrı madde.",
@@ -220,7 +176,7 @@ window.KRONOLOJI_COK_GURCISTAN = [
 { kimlik:"m-015600","toprak":true,  t:"1856-01-01", devlet:"rusya", devletler:["rusya"],
   b:"Svaneti Rusya ile birleşti", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis",
   etiket:["siyaset","toprak-kazanc","konu-siyasi"],
-  yer_id:"", odak_yer:"Kutaisi", ic_not_odak:"Svaneti için atlas yerleşimi yok; kamera Kutaisi'ye bakar — olay yeri iddiası DEĞİL",
+  yer_id:"", odak_yer:["Mestia"], ic_not_odak:"ODAK-3112: Svaneti'nin merkezi",
   gun:"1856 (TDV gün vermez)",
   d:"Kafkasya'nın en yüksek vadilerinde yarı bağımsız yaşayan Svaneti de 1856'da Rusya ile birleşti; Megrelya ile başlayan Batı Gürcistan beyliklerinin ilhak dizisi böylece tamamlandı. Kırım Savaşı'ndan sonra Megrelya, Svaneti ve Abhaz knezlikleri tümüyle feshedilecekti.",
   ic_not_d:"Svaneti künyesi ve atlas yerleşimi YOK ⇒ rusya künyesi, yer_id boş.",

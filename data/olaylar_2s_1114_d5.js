@@ -6,19 +6,7 @@
 // =====================================================================
 
 window.OLAYLAR_2S1114D5 = [
-{ taraflar: ["italya", "yunanistan", "tbmm-turkiye"], kimlik:"m-017748","toprak":true,  t:"1923-07-24",
-  k:"antlasma",
-  onem:3,
-  dunya:2,
-  kapsam:"dis",
-  yer_id:"Batnoz (Patmos)",
-  b:"Lozan Antlaşması — Patmos İtalya'ya bırakıldı, Ege adalarında Yunan egemenliği teyit edildi",
-  gun:"24 Temmuz 1923",
-  yer:"Batnoz (Patmos), Bozbaba (Ay Strati), Fornoz (Fourni)",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  d:"Lozan'ın 15. maddesiyle Türkiye, Batnoz (Patmos) dahil On İki Ada'ya (Dodecanese) ilişkin bütün hak ve unvanlarından İtalya lehine vazgeçti; adalar 1912'den beri fiilen İtalyan işgalindeydi. 12. madde ise Limni, Semadirek, Midilli, Sakız, Sisam ve Nikarya'nın Yunan egemenliğini teyit etti. Bozbaba (Ay Strati) ile Fornoz (Fourni) 1912'den beri Yunan elindeydi ve Lozan'dan sonra da Yunanistan'da kaldı; bu iki adın kendisi Lozan'ın 12. maddesinde sayılmaz.",
-  ic_not_d:"Madde 12 ve 15'in sayılan ada adları okundu; Bozbaba ve Fornoz'un 12. maddedeki adalarla aynı grupta olduğu çıkarımdır, metinde adları yoktur — kırılma yerleşim verisinde (1923-07-24) bu iki ad için dönem bölünmesidir, devir değildir.",
-  kaynak:"Lozan Barış Antlaşması, Siyasi Hükümler, md. 12 ve md. 15 (T.C. Dışişleri Bakanlığı yayımı, mfa.gov.tr 'Lausanne Peace Treaty Part I — Political Clauses'): \"Turkey renounces in favour of Italy all rights and title over the following islands: … Patmos …\" · hassasiyet: GÜN" },
+{"taraflar":["italya","yunanistan","tbmm-turkiye"],"kimlik":"m-017748","toprak":true,"t":"1923-07-24","k":"antlasma","onem":3,"dunya":2,"kapsam":"dis","yer_id":"Batnoz (Patmos)","b":"Lozan Antlaşması — Patmos İtalya'ya bırakıldı, Ege adalarında Yunan egemenliği teyit edildi","gun":"24 Temmuz 1923","yer":"Batnoz (Patmos), Bozbaba (Ay Strati), Fornoz (Fourni)","etiket":["antlasma","diplomasi","konu-diplomasi"],"d":"Lozan'ın 15. maddesiyle Türkiye, Batnoz (Patmos) dahil On İki Ada'ya (Dodecanese) ilişkin bütün hak ve unvanlarından İtalya lehine vazgeçti; adalar 1912'den beri fiilen İtalyan işgalindeydi. 12. madde ise Limni, Semadirek, Midilli, Sakız, Sisam ve Nikarya'nın Yunan egemenliğini teyit etti. Bozbaba (Ay Strati) ile Fornoz (Fourni) 1912'den beri Yunan elindeydi ve Lozan'dan sonra da Yunanistan'da kaldı; bu iki adın kendisi Lozan'ın 12. maddesinde sayılmaz.","ic_not_d":"Madde 12 ve 15'in sayılan ada adları okundu; Bozbaba ve Fornoz'un 12. maddedeki adalarla aynı grupta olduğu çıkarımdır, metinde adları yoktur — kırılma yerleşim verisinde (1923-07-24) bu iki ad için dönem bölünmesidir, devir değildir.","kaynak":"Lozan Barış Antlaşması, Siyasi Hükümler, md. 12 ve md. 15 (T.C. Dışişleri Bakanlığı yayımı, mfa.gov.tr 'Lausanne Peace Treaty Part I — Political Clauses'): \"Turkey renounces in favour of Italy all rights and title over the following islands: … Patmos …\" · hassasiyet: GÜN","odak_yer":["Batnoz (Patmos)"],"ic_not":"KASA bulgusu 193 · duzelt-leh-3112"},
 
 { taraflar: ["osmanli"], kimlik:"m-017951","toprak":false,  t:"1935-12-25",
   k:"siyaset",

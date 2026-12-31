@@ -195,6 +195,7 @@
   // ---- FAZ
   function fazOk(o, bitti) {
     if (!window.harita || !window.haritaHazir) return false;
+    if (window.ACILIS_ANLIK) return false;     // açılış perdesi altında oynatılmaz: ok tam boy durur
     var m = okSec(o);
     if (!m) return false;                      // "güzergâh yok" kovası — UYDURULMAZ
     if (!katmanKur()) return false;

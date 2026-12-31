@@ -1,0 +1,12 @@
+# birlesik13-3112 ceviri turu: 29 dil x 10 olay maddesi (6 yeni, 4 degisen); kume kucuk oldugu icin ornek = her dilde ayni 10 kimligin tamami
+diller	en ar es fr ru zh hi pt de ja fa it ko pl nl el id bn ur sw az bg uk vi sq bs hy ka ku
+1	OLAYLAR_P0057:1919-05-27:0	Yunan kuvvetleri Aydın'a girdi
+2	OLAYLAR_P0057:1919-07-04:0	Yunan ordusu Aydın'ı yeniden işgal etti
+3	OLAYLAR_P0057:1921-03-24:0	Bilecik ikinci kez işgal edildi
+4	OLAYLAR_P0057:1921-03-25:0	Adapazarı'nın işgali
+5	OLAYLAR_P0057:1921-06-21:0	Adapazarı'nın kurtuluşu
+6	OLAYLAR_POSTIT_665:1384-01-30:0	Franş-Konte Burgonya Dükü Cesur Philippe'in eline geçti
+7	OLAYLAR_P0057:1919-05-26:0	Yunan kuvvetlerinin Manisa'ya girişi
+8	OLAYLAR_P0057:1919-06-30:0	Aydın'ın kısa süreli kurtarılışı
+9	OLAYLAR_P0057:1921-03-23:0	Yunan ordusunun ikinci taarruzu ve Afyon'un işgali
+10	OLAYLAR_FRANSA_KONTROL_1027:1360-10-24:0	Calais Antlaşması: Brétigny şartları onaylandı, Poitou ve Aquitaine İngiltere'ye devredildi: Poitiers

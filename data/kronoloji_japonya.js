@@ -165,7 +165,7 @@ window.KRONOLOJI_JAPONYA = [
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: Conrad Totman, Early Modern Japan (1993); 19.12.2026: EB1911, Enciclopedia Italiana ve National Diet Library kronolojisinde arandı, bulunamadı" },
 { kimlik:"m-011834","toprak":true,  taraflar:["azuchi-momoyama"], t:"1592-05-23", b:"Hideyoshi Kore'yi işgal etti — Ming müdahale etti (Imjin Savaşı)", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isgal","ittifak","konu-askeri","konu-diplomasi"],
-  yer_id:"",
+  
   d:"[Azuchi-Momoyama] Ming Çin'ini fethetme hayaliyle Kore üzerinden kıtaya geçmeyi planlayan Hideyoshi'nin ordusu Joseon Kore'yi hızla istila etti; Ming'in müttefik olarak müdahalesi ve Amiral Yi Sun-sin'in 'kaplumbağa gemileri'yle kazandığı deniz zaferleri altı yıl süren kanlı ve sonuçta başarısız bir sefere dönüştü.", ic_not_d:"(bkz. `data/kronoloji_cin.js`)",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Japan» §VIII Foreign Intercourse, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Japan/08_Foreign_Intercourse (19.12.2026 okundu). Kaynağın verdiği: EB1911: 24 Mayıs 1592 (ilk ordu Kore'ye geçti); madde 23 Mayıs [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]", ic_not_kaynak:"(dunya puanı kronoloji_cin.js'ten alındı)", yer_id:"Pusan" },
 { kimlik:"m-011900","toprak":false,  taraflar:["azuchi-momoyama"], t:"1597-02-05", b:"Nagazaki'de 26 Hıristiyan çarmıha gerilerek idam edildi", tur:"din", onem:3, dunya:2, kapsam:"ic",
@@ -175,7 +175,7 @@ window.KRONOLOJI_JAPONYA = [
   kaynak:"Catholic Encyclopedia (1913) «Japan», https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Japan (19.12.2026 okundu). Kaynağın verdiği: 5 Şubat 1597" },
 { kimlik:"m-011927","toprak":false,  taraflar:["azuchi-momoyama"], t:"1598-09-18", b:"Hideyoshi öldü, Kore'den çekilme başladı", tur:"olum", onem:4, dunya:2, kapsam:"ic",
   etiket:["hukumdar","olum","konu-kisiler","konu-hanedan"],
-  yer_id:"",
+  
   d:"[Azuchi-Momoyama] Ölümünden önce beş kıdemli daimyodan (go-tairō) oluşan bir vesayet konseyi kuran Hideyoshi'nin ardından Kore seferi derhâl tasfiye edildi; oğlu Hideyori henüz çocuktu ve konsey üyelerinden Tokugawa Ieyasu iki yıl içinde bu boşluğu dolduracaktı.", ic_not_d:"Fuşimi, proje yerleşim kümesinde kayıtlı değil.",
   kaynak:"Kotobank «豊臣秀吉» — kotobank ansiklopedi/sözlük maddeleri (https://kotobank.jp/word/%E8%B1%8A%E8%87%A3%E7%A7%80%E5%90%89): 慶長3年8月18日死去; Batı günü NAOJ 日本の暦日データベース (https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/caldb.cgi): 18 Eylül 1598 (30.12.2026 okundu)", yer_id:"Kyoto" },
 { taraflar: ["azuchi-momoyama"], kimlik:"m-011962","toprak":false,  t:"1600-10-21", b:"Sekigahara Savaşı: Tokugawa Ieyasu üstünlüğü kesin olarak ele geçirdi", tur:"savas", onem:5, dunya:3, kapsam:"ic",
@@ -369,7 +369,7 @@ window.KRONOLOJI_JAPONYA = [
   kaynak:"DergiPark, II. Abdülhamit Devrinde Osmanlı-Japonya İlişkileri Bağlamında Ertuğrul Fırkateyni (hakemli makale), https://dergipark.org.tr/en/download/article-file/4098525 · DergiPark hakemli makale (Ertuğrul Fırkateyni, Komatsu 2004 atfıyla), https://dergipark.org.tr/tr/download/article-file/629879 (19.12.2026 okundu). Kaynağın verdiği: 16 Eylül 1890", yer_kon:[33.47,135.86] },
 { kimlik:"m-016446","toprak":false,  taraflar:["meiji-japonya"], t:"1892-01-01", b:"Yamada Torajirō, Ertuğrul yardım bağışlarını İstanbul'a götürdü", tur:"diplomasi", onem:2, dunya:1, kapsam:"dis",
   etiket:["diplomasi","osmanli","konu-diplomasi"],
-  yer_id:"",
+  
   d:"[Meiji dönemi — Osmanlı ilişkisi] Ertuğrul faciasının haberi Japonya'da geniş bir halk bağışı kampanyası başlattı; genç tüccar Yamada Torajirō bu yardımları bizzat İstanbul'a taşıdı ve sonraki yıllarda payitahtta yerleşip iki ülke arasında gayri resmî bir irtibat noktası olarak hizmet etti — Osmanlı sarayında tanınan ilk Japon sivil kişilerden biri oldu.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak (Selçuk Esenbel'in Türk-Japon ilişkileri çalışmaları); 19.12.2026: EB1911, Enciclopedia Italiana ve National Diet Library kronolojisinde arandı, bulunamadı", yer_id:"İstanbul" },
 { kimlik:"m-016479","toprak":false,  taraflar:["meiji-japonya"], t:"1894-07-25", b:"Birinci Çin-Japon Savaşı başladı", tur:"savas", onem:5, dunya:4, kapsam:"dis",
@@ -384,12 +384,12 @@ window.KRONOLOJI_JAPONYA = [
   kaynak:"japonya (TDV)", ic_not_kaynak:"dunya puanı kronoloji_cin.js'ten alındı", yer_kon:[33.96,130.94] },
 { kimlik:"m-016636","toprak":false,  taraflar:["meiji-japonya"], t:"1902-01-30", b:"İngiliz-Japon İttifakı imzalandı", tur:"ittifak", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","ittifak","konu-diplomasi"],
-  yer_id:"",
+  
   d:"[Meiji dönemi] Büyük Britanya'nın 'görkemli yalnızlık' politikasından ilk kez vazgeçip Avrupalı olmayan bir devletle eşit şartlarda imzaladığı bu ittifak, Japonya'yı uluslararası sistemde tanınmış bir büyük güç konumuna taşıdı ve iki yıl sonra Rus-Japon Savaşı'nda Rusya'nın müttefik bulmasını (Fransa'nın Britanya'yla çatışma korkusuyla geri çekilmesi) zorlaştırdı.",
   kaynak:"National Diet Library, Modern Japan in archives, Chronological Table, https://www.ndl.go.jp/modern/e/utility/chronology.html · Encyclopaedia Britannica 11. baskı (1911) «Japan» §VIII Foreign Intercourse, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Japan/08_Foreign_Intercourse (19.12.2026 okundu). Kaynağın verdiği: 30 Ocak 1902", yer_id:"Londra" },
 { kimlik:"m-016660","toprak":false,  taraflar:["meiji-japonya"], t:"1904-02-08", b:"Rus-Japon Savaşı başladı", tur:"savas", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","donanma","konu-askeri"],
-  yer_id:"",
+  
   d:"[Meiji dönemi] Mançurya ve Kore üzerindeki nüfuz çekişmesi, Japon donanmasının Port Arthur'daki Rus filosuna savaş ilanı olmadan baskın saldırısıyla açık savaşa dönüştü; kara savaşındaki Mukden zaferi ve deniz savaşındaki Tsushima zaferiyle (bkz. altta) Japonya, tarihte bir Asya devletinin bir Avrupa büyük gücünü yendiği ilk modern savaşı kazandı.", ic_not_d:"(bkz. `data/kronoloji_rusya.js`)",
   kaynak:"japonya (TDV) — dunya puanı Rusya kronolojisinden alındı", yer_id:"Lüşun (Port Arthur)" },
 { kimlik:"m-016680","toprak":false,  taraflar:["meiji-japonya"], t:"1905-05-27", b:"Tsushima Deniz Muharebesi: Rus Baltık Filosu yok edildi", tur:"savas", onem:5, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 3→5 — Tsuşima: bir Asya devletinin bir Avrupa büyük gücünü ilk kez yenmesi; Osmanlı aydınlarında da yankılandı", kapsam:"dis",
@@ -400,11 +400,11 @@ window.KRONOLOJI_JAPONYA = [
 { taraflar: ["meiji-japonya", "rusya"], kimlik:"m-016690", t:"1905-09-05", b:"Portsmouth Antlaşması Rus-Japon Savaşı'nı sona erdirdi", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   yer_id:"",
-  d:"[Meiji dönemi] ABD Başkanı Theodore Roosevelt'in arabuluculuğuyla New Hampshire'da imzalanan antlaşmayla Rusya, Kore'deki Japon nüfuzunu tanıdı, Güney Sahalin'i ve Liaodong kirasını (Port Arthur dahil) Japonya'ya bıraktı; savaş tazminatı alınamaması Japon kamuoyunda hayal kırıklığı yaratıp Hibiya Ayaklanması'nı tetiklese de, antlaşma Japonya'nın büyük güç statüsünü uluslararası hukukla tescillemiş oldu. (Portsmouth, ABD'de — proje kapsamı dışı.)",
+  d:"ABD Başkanı Theodore Roosevelt'in arabuluculuğuyla New Hampshire'da imzalanan antlaşmayla Rusya, Kore'deki Japon nüfuzunu tanıdı, Güney Sahalin'i ve Liaodong kirasını (Port Arthur dahil) Japonya'ya bıraktı; savaş tazminatı alınamaması Japon kamuoyunda hayal kırıklığı yaratıp Hibiya Ayaklanması'nı tetiklese de, antlaşma Japonya'nın büyük güç statüsünü uluslararası hukukla tescillemiş oldu.",
   kaynak:"National Diet Library, Modern Japan in archives, Chronological Table, https://www.ndl.go.jp/modern/e/utility/chronology.html (19.12.2026 okundu). Kaynağın verdiği: 5 Eylül 1905", yer_kon:[43.08,-70.76] },
 { taraflar: ["japon-kore", "meiji-japonya", "joseon"], kimlik:"m-016778","toprak":true,  t:"1910-08-29", b:"Japonya Kore'yi ilhak etti", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isgal","toprak-kazanc","konu-askeri"],
-  yer_id:"",
+  
   d:"[Meiji dönemi] 1905'ten beri fiilen himaye altında tutulan Joseon Kore'nin resmî ilhakıyla yarım asırlık bağımsızlık son buldu; Kore, 1945'e kadar sürecek doğrudan Japon sömürge idaresine girdi ve bu, Meiji Japonyası'nın kıta Asyası'ndaki emperyal genişlemesinin ilk büyük kalıcı ilhakıydı.", ic_not_d:"(bkz. `data/devletler.js` joseon kaydı)",
   kaynak:"japonya (TDV)", yer_id:"Seul (Hanyang)" },
 { kimlik:"m-016793","toprak":false,  taraflar:["meiji-japonya"], t:"1911-02-21", b:"ABD ile yeni antlaşmayla gümrük özerkliği geri kazanıldı", tur:"diplomasi", onem:3, dunya:2, kapsam:"dis",
@@ -419,7 +419,7 @@ window.KRONOLOJI_JAPONYA = [
   kaynak:"Office of the Historian, FRUS 1912, doc. 788, https://history.state.gov/historicaldocuments/frus1912/d788 · Encyclopaedia Britannica 1922 «Japan», https://en.wikisource.org/wiki/1922_Encyclop%C3%A6dia_Britannica/Japan (19.12.2026 okundu). Kaynağın verdiği: 30 Temmuz 1912 (saat 00:43)" },
 { kimlik:"m-016981","toprak":false,  taraflar:["meiji-japonya"], t:"1914-08-23", b:"Japonya, İtilaf Devletleri yanında I. Dünya Savaşı'na girdi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","diplomasi","konu-askeri","konu-diplomasi"],
-  yer_id:"",
+  
   d:"[Taishō dönemi] İngiliz-Japon İttifakı gerekçesiyle Almanya'ya savaş ilan eden Japonya, Çin'deki Alman imtiyaz bölgesi Qingdao'yu ve Pasifik'teki Alman adalarını (Mariana, Karolin, Marşal) ele geçirdi; savaş, Japonya'ya asgari insan kaybıyla önemli toprak ve nüfuz kazandırdı ve 1919 Paris Barış Konferansı'nda beş büyük güçten biri olarak masaya oturmasını sağladı.",
   kaynak:"National Diet Library, Modern Japan in archives, Chronological Table, https://www.ndl.go.jp/modern/e/utility/chronology.html (19.12.2026 okundu). Kaynağın verdiği: 23 Ağustos 1914", yer_id:"Edo (Tokyo)" },
 { kimlik:"m-017330","toprak":false,  taraflar:["meiji-japonya"], t:"1918-08-03", b:"Pirinç Ayaklanmaları ülke çapına yayıldı", tur:"isyan", onem:3, dunya:1, kapsam:"ic",
@@ -429,7 +429,7 @@ window.KRONOLOJI_JAPONYA = [
   kaynak:"National Diet Library, Modern Japan in archives, Chronological Table, https://www.ndl.go.jp/modern/e/utility/chronology.html (19.12.2026 okundu). Kaynağın verdiği: 3 Ağustos 1918 (Toyama'da başladı, sonra yayıldı)" },
 { kimlik:"m-017445","toprak":false,  taraflar:["meiji-japonya"], t:"1919-04-11", ic_not_kuyruk:"Cambridge, East Asia and the Modern International Order böl.6 'Race and ...': 'League Commission met yet again on April 11' — oylama/ret günü; 13 Şubat ilk sunuş kaynakta yok (yalnız 4-5 Şubat Makino-House görüşmeleri). (KASA SALI kuyruğu L2-138; KASA PAZAR 4 Kasım 2026)", ic_not_takvim:"Irksal eşitlik önergesi 13 Şubat 1919 Milletler Cemiyeti Komisyonu'na sunuldu (1919-01-18 konferansın açılış günüydü); ret 1919-04-11", b:"Japonya, Paris Barış Konferansı'nda ırksal eşitlik önergesini sundu — reddedildi", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis",
   etiket:["diplomasi","milletler-cemiyeti","konu-diplomasi"],
-  yer_id:"",
+  
   d:"[Taishō dönemi] Milletler Cemiyeti sözleşmesine ırk ayrımı yapmama ilkesinin eklenmesini öneren Japon delegasyonu, oy çokluğuna rağmen Başkan Wilson'ın oturum başkanı sıfatıyla önergeyi 'oybirliği gerekir' diyerek reddetmesiyle geri çevrildi; bu ret, büyük güçler arasında bile Japonya'ya karşı ırkçı çifte standardı gözler önüne sererek Japon kamuoyunda derin bir hayal kırıklığına ve giderek Batı karşıtı milliyetçiliğin güçlenmesine katkıda bulundu.",
   kaynak:"H. Nakanishi, Japan Review (JIIA) 3/3-4, 2020 (https://www.jiia.or.jp/eng/upload/eng/JapanReview_Vol3No3-4.pdf): Milletler Cemiyeti Komisyonu 11 Nisan 1919 oturumunda öneri 11 lehte oy almasına rağmen Wilson oybirliği şartıyla reddetti (30.12.2026 okundu)", yer_id:"Paris" },
 { kimlik:"m-017749","toprak":false,  taraflar:["meiji-japonya"], t:"1923-09-01", b:"Büyük Kantō Depremi Tokyo ve Yokohama'yı yerle bir etti", tur:"sosyal", onem:5, dunya:2, kapsam:"ic",
