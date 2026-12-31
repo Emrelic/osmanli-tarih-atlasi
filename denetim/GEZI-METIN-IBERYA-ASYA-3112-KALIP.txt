@@ -1,0 +1,68 @@
+iberya	#115	kronoloji_sinir_nokta2.js:25	II. Ferdinand'ın Aragon tahtına geçmesiyle Aragon (Vic/Osona
+iberya	#188	olaylar_gezginler.js:80	Cortés'in 1519 yürüyüşü (Cempoala – Tlaxcala – Cholula – Ten
+iberya	#189	olaylar_gezginler.js:81	Cortés'in 1519 yürüyüşü — Bernal Díaz'ın anlatımı (Cempoala 
+iberya	#212	devletler.js:18374	Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devrett
+iberya	#216	olaylar_gezginler.js:89	Pizarro seferi güzergâhı (San Miguel – Sechura – Motupe – La
+iberya	#218	olaylar_gezginler.js:90	Hernando Pizarro seferi (Cajamarca – Huamachuco – Corongo – 
+iberya	#247	kronoloji_sinir_benelux.js:37	Venlo Antlaşması: Gelre Dükalığı V. Karl'a geçti
+iberya	#267	olaylar_gezginler.js:98	Legazpi: Barra de Navidad – Guam – Cebu (1564-65)
+iberya	#299	kronoloji_sinir_nokta2.js:34	Vazgeçme Belgesi: Haarlem, Dordrecht, Stavoren ve Arnhem'in 
+iberya	#309	kronoloji_sinir_benelux.js:39	Breda Turfschip hilesiyle Hollanda eline geçti
+iberya	#312	kronoloji_sinir_benelux.js:42	Groningen'in teslimi: Maurits şehri İspanyollardan alıp Birl
+iberya	#332	kronoloji_sinir_benelux.js:43	Spinola Breda'yı aldı
+iberya	#336	kronoloji_sinir_benelux.js:44	's-Hertogenbosch Frederik Hendrik'e teslim oldu
+iberya	#338	kronoloji_sinir_benelux.js:45	Frederik Hendrik Breda'yı geri aldı
+iberya	#368	devletler.js:17399	Aix-la-Chapelle Antlaşması: Tournai Fransa'ya bırakıldı
+iberya	#374	kronoloji_sinir_benelux.js:49	Nijmegen Antlaşması: Ypres Fransa'ya bırakıldı
+iberya	#375	kronoloji_sinir_benelux.js:50	Fransa Lüksemburg kalesini ve dükalığı ele geçirdi
+iberya	#377	kronoloji_sinir_benelux.js:51	Fransa Mons'u işgal etti
+iberya	#379	kronoloji_sinir_benelux.js:52	Fransa Namur'u işgal etti
+iberya	#381	kronoloji_sinir_benelux.js:53	Müttefikler Namur'u geri aldı, Fransız işgali bitti
+iberya	#382	kronoloji_sinir_benelux.js:54	Ryswick Antlaşması: Lüksemburg Dükalığı, Mons ve Charleroi İ
+iberya	#409	kronoloji_sinir_benelux.js:55	Tournai kalesi Müttefiklere teslim oldu
+iberya	#845	?	Portekiz Thane'yi Gucerat Sultanlığı'dan devraldı — Thane
+guneydogu-asya	#11	kronoloji_sinir_nokta2.js:73	Filipinler'de askerî yönetim sona erdi, Taft sivil vali oldu
+guneydogu-asya	#29	?	Yukarı Birmanya (Pinya, Sagaing, Ava Krallığı) egemenliğine 
+guneydogu-asya	#36	?	Ayutthaya Krallığı (Siyam) egemenliğine geçti — Nakhon Patho
+guneydogu-asya	#84	olaylar_gezginler.js:190	Kuching – Simanggang – Batang Lupar (Brooke nehir yolu)
+guneydogu-asya	#191	kronoloji_sinir_nokta2.js:83	Filipin Commonwealth'i kurulur; Malolos dahil Amerikan Filip
+guneydogu-asya	#213	kronoloji_sinir_nokta2.js:72	ABD kuvvetleri Birinci Filipin Cumhuriyeti'nin başkenti Malo
+guneydogu-asya	#299	kronoloji_guney_asya.js:548	Kolaçel Muharebesi: Travankur, Hollanda Doğu Hindistan Şirke
+guneydogu-asya	#315	olaylar_gezginler.js:212	Singapur - Buleleng (Bileling, Bali) - Ampanam (Lombok) (Wal
+guneydogu-asya	#316	olaylar_gezginler.js:214	Macassar - Banda - Amboyna (Wallace, posta vapuru)
+guneydogu-asya	#318	olaylar_gezginler.js:221	Muntok (Bangka) - Palembang nehri agzi - Palembang (Wallace 
+guneydogu-asya	#342	kronoloji_hindistan.js:789	Son Bâbürlü hükümdarı II. Bahadır Şah Rangun'a sürüldü
+guneydogu-asya	#365	olaylar_gezginler.js:99	Legazpi: Cebu – Panay – Mindoro – Manila (1569-71)
+guneydogu-asya	#411	kronoloji_sinir_nokta2.js:47	Konbaung Birmanyası Lan Na'nın güneyini (Lamphun ve Chiang M
+guneydogu-asya	#420	olaylar_gezginler.js:209	Bhamo – Momein (Tengyue) – Tali – Yunnan (Kunming) kervan yo
+guneydogu-asya	#421	olaylar_gezginler.js:210	Rangoon – Prome – Thayetmyo – Yenangyaung – Pagan – Amarapur
+guneydogu-asya	#438	kronoloji_sinir_halef_1923_2000.js:73	Kuzey Borneo Taç Kolonisi kuruldu; Britanya Kuzey Borneo Şir
+guneydogu-asya	#442	kronoloji_sinir_nokta2.js:19	Mangrai Hariphunchai'yi (Lamphun) fethedip Lan Na'ya kattı
+guneydogu-asya	#445	?	Lan Na Phayao'yi Phayao'dan devraldı — Phayao
+guneydogu-asya	#618	olaylar_gezginler.js:167	Padang – Padang Panjang – Bukittinggi – Batusangkar/Pagaruyu
+guneydogu-asya	#626	kronoloji_sinir_halef_1923_2000.js:93	Pasundan Devleti (Negara Pasundan) ilan edildi (Bandung, Tas
+guneydogu-asya	#631	kronoloji_sinir_halef_1923_2000.js:116	Pasundan Devleti RIS Başkanlık Kararı ile feshedildi (Bandun
+guneydogu-asya	#633	kronoloji_sinir_halef_1923_2000.js:119	Hür Laos Cephesi kongresi ve Pathet Lao direniş hükûmeti kur
+guneydogu-asya	#718	kronoloji_sinir_nokta2.js:50	Chaophraya Chakri Siyam tahtına çıktı (I. Rama): Thonburi de
+guneydogu-asya	#720	?	Siyam (Chakri) Phayao'yi Thonburi'dan devraldı — Phayao
+guneydogu-asya	#725	olaylar_gezginler.js:215	Battambang – Muang Kabin (Kabin Buri) – Bangkok (Mouhot, Ang
+guneydogu-asya	#726	olaylar_gezginler.js:217	Bangkok – Ayutthaya – Pak Phriao – Kaeng Khoi – Korat (Mouho
+guneydogu-asya	#727	olaylar_gezginler.js:219	Korat – Chaiyaphum – Loei – Pak Lay – Luang Prabang (Mouhot,
+guneydogu-asya	#728	olaylar_gezginler.js:225	Phnom Penh – Kratie – Stung Treng – Champasak – Vientiane – 
+guneydogu-asya	#827	?	Toungoo Hanedanı (Birmanya) egemenliğine geçti — Halin
+guneydogu-asya	#829	devletler.js:7791	Bayinnaung Chiang Mai'yi aldi; Mekuti teslim oldu, Lan Na (L
+guneydogu-asya	#831	olaylar_gezginler.js:107	Pegu – Chiang Mai (Iamahey) (Ralph Fitch)
+guneydogu-asya	#835	?	Konbaung Hanedanı (Birmanya) egemenliğine geçti — Halin
+okyanusya	#48	olaylar_gezginler.js:191	Fowler's Bay – Head of Bight – Mount Ragged – Cape Arid – Ro
+okyanusya	#82	olaylar_gezginler.js:193	Adelaide – Moorundie – Menindee – Depot Glen – Cooper Creek 
+okyanusya	#83	olaylar_gezginler.js:220	Adelaide – Chambers Creek – Finke/Hugh (Owen Springs) – Cent
+okyanusya	#276	olaylar_gezginler.js:216	Melbourne – Menindee – Cooper Creek – Carpentaria Körfezi (B
+okyanusya	#278	olaylar_gezginler.js:163	Emu Plains – Mount York – Mount Blaxland (Blaxland-Lawson-We
+okyanusya	#279	olaylar_gezginler.js:164	Emu Plains – Mount York – Bathurst (Cox Yolu, Great Western 
+okyanusya	#280	olaylar_gezginler.js:169	Bathurst – Wellington Valley – Port Macquarie (Oxley 1818)
+okyanusya	#281	olaylar_gezginler.js:178	Appin – Yass – Murray (Albury) – Corio Körfezi (Hume-Hovell 
+okyanusya	#284	olaylar_gezginler.js:182	Segenhoe (Scone) – Darling Downs (Cunningham 1827)
+okyanusya	#285	olaylar_gezginler.js:186	Wellington Valley – Murrumbidgee – Murray kavşağı – Lake Ale
+okyanusya	#287	olaylar_gezginler.js:194	Jimbour – Burdekin – Roper – Port Essington (Leichhardt 1844
+okyanusya	#288	olaylar_gezginler.js:196	Boree – Mount Abundance – Belyando/Barcoo (Mitchell 1846)
+okyanusya	#300	olaylar_gezginler.js:197	Nelson – Buller – Grey Nehri – Lake Brunner (Heaphy-Brunner 
