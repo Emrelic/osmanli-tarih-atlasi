@@ -1,0 +1,928 @@
+{
+ "not": "DUZELT-ORTAAVRUPA-3112: metni, günü değişen, yeni ya da silinen maddeler; ceviri_* dosyalarına dokunulmadı.",
+ "maddeler": [
+  {
+   "kimlik": "m-008607",
+   "dosya": "data/kronoloji_cok_habsburg.js",
+   "t": "1363-01-26",
+   "silindi": true,
+   "kalan": "m-008608"
+  },
+  {
+   "kimlik": "m-008608",
+   "dosya": "data/olaylar_avmac_a_1029.js",
+   "t": "1363-01-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Tirol kontesi Margarete 'Maultasch' 26 Ocak 1363'te Bozen'de ülke üzerindeki haklarını Habsburg dükleri IV. Rudolf, III. Albrecht ve III. Leopold'e devretti; Tirol Kontluğu sona erdi, Innsbruck ve Landeck Habsburg dükalıklarına bağlandı. Tirol, hanedanın İsviçre'deki eski toprakları ile Avusturya dükalıkları arasında kara köprüsü oldu; madenleri sonraki yüzyıllarda Habsburg gücünün gelir kaynaklarından biri olacaktı."
+  },
+  {
+   "kimlik": "m-009954",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1471-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Üç Lig ittifakı belirdi: Chur ve çevresi Graubünden'in parçası oldu",
+   "d": "Chur prens-piskoposluğu Kutsal Roma İmparatorluğu'nun bir parçasıydı. Tanrı Evi Ligi 1367'de kuruldu; 1471'de liglerin ittifakıyla Üç Lig yapısı belirdi. 1471 geleneksel kuruluş yılıdır: 1881'de Chur'da dikilen anıt da bu yılı verir."
+  },
+  {
+   "kimlik": "m-010290",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1498-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "I. Maximilian, Saksonya Dükü Albrecht'i Frizya'nın kalıtsal potestatı atadı; Leeuwarden ve Stavoren Saksonya yönetimine geçti",
+   "d": "Maximilian, Hollanda'daki hizmetlerinin karşılığı olarak Saksonya Dükü Albrecht'i 1498'de Frizya'nın kalıtsal valisi (potestat) atadı; Frizya Özgürlüğü sona erdi. Albrecht bölgeyi silahla boyun eğdirmek zorunda kaldı."
+  },
+  {
+   "kimlik": "m-010291",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1498-01-01",
+   "silindi": true,
+   "kalan": "m-010290"
+  },
+  {
+   "kimlik": "m-010570",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1515-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Saksonya Dükü Georg Frizya haklarını Burgonyalı Charles'a (V. Karl) sattı; Leeuwarden ve Stavoren Habsburg Hollandası'na geçti",
+   "d": "Savaşın yükü altında elinde yalnız birkaç kent kalan Saksonya Dükü Georg, Frizya üzerindeki haklarını 1515'te Maximilian'ın torunu Charles'a yaklaşık 100.000 florine devretti."
+  },
+  {
+   "kimlik": "m-010572",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1515-01-01",
+   "silindi": true,
+   "kalan": "m-010570"
+  },
+  {
+   "kimlik": "m-010815",
+   "dosya": "data/kronoloji_macaristan.js",
+   "t": "1526-08-29",
+   "silindi": true,
+   "kalan": "m-010816"
+  },
+  {
+   "kimlik": "m-010816",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1526-08-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Mohaç Meydan Savaşı: II. Lajos öldü, Macar ve Bohemya tahtları boş kaldı",
+   "d": "Kanuni Sultan Süleyman'ın ordusu, II. Lajos'un komutasındaki Macar ordusunu iki saatten kısa bir sürede yok etti; kral savaş alanından kaçarken bataklıkta boğularak öldü, Macar soylu ve din adamlarının büyük bölümü savaş meydanında can verdi. Bağımsız Macar krallığı fiilen sona erdi. Varissiz ölen kralın tahtları, 1515 Viyana hanedan antlaşmasına dayanan Avusturya arşidükü Ferdinand'a açıldı: Bohemya Ekim 1526'da, Batı Macaristan Kasım-Aralık 1526'da onu kral seçti. O gün, uzun sürecek Osmanlı-Habsburg mücadelesini de başlattı."
+  },
+  {
+   "kimlik": "m-012071",
+   "dosya": "data/kronoloji_almanya.js",
+   "t": "1608-05-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Pfalz Elektörü IV. Friedrich önderliğinde Protestan prensler Auhausen'de savunma amaçlı bir birlik kurdu. Bir yıl sonra Katolik Birlik'in (Katholische Liga) kurulmasına yol açan bu ittifak, imparatorluğu iki silahlı bloka böldü."
+  },
+  {
+   "kimlik": "m-012185",
+   "dosya": "data/kronoloji_almanya.js",
+   "t": "1619-08-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Pfalz Elektörü V. Friedrich, Habsburg'a isyan eden Bohemya Meclisi'nin sunduğu krallık tacını kabul ederek İmparator'a açıkça meydan okudu. Yalnızca bir kış süren saltanatı, ertesi yıl Beyaz Dağ'daki yenilgiyle sona erdi; Friedrich hem Bohemya tacını hem de kalıtsal Pfalz topraklarını kaybederek ömrünün geri kalanını sürgünde geçirdi."
+  },
+  {
+   "kimlik": "m-012915",
+   "dosya": "data/olaylar_ek17.js",
+   "t": "1688-01-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Munkács (Mukacheve) kalesinin iki yılı aşan kuşatma sonrası Avusturya'ya teslimi",
+   "d": "İmparatorluk kuvvetlerince 1685 sonunda kuşatılan Munkács kalesi, Thököly İmre'nin eşi İlona Zrínyi idaresinde iki yılı aşkın süre direndi; çok sayıda yayımlanmış başvuru eserine göre kale 17 Ocak 1688'de General Antonio Caraffa'ya teslim edildi. Bu, Osmanlı-Habsburg cephesinde Macaristan'daki Osmanlı yanlısı direnişin son büyük kalelerinden birinin düşüşüydü."
+  },
+  {
+   "kimlik": "m-014203",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1792-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Verdun Ekim 1792'de yeniden Fransız kuvvetlerinin eline geçti."
+  },
+  {
+   "kimlik": "m-014337",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1798-04-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransız-Helvetik birlikleri Sion'u işgal etti; piskoposluk hükûmeti 1798'de sona erdi ve Valais, Helvetik Cumhuriyeti'nin bir kantonu oldu."
+  },
+  {
+   "kimlik": "m-014375",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1799-04-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Graubünden, 1798 yazında reddettiği katılımı Fransız baskısıyla 21 Nisan 1799'da kabul ederek 'Rätien Kantonu' olarak Helvetik Cumhuriyeti'ne girdi; 1803 Arabuluculuk Yasası'na dek bağlı kaldı."
+  },
+  {
+   "kimlik": "m-014430",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1802-09-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Helvetik Cumhuriyeti'nden ayrılan Valais, 1802'de nominal bağımsız Rodan (Valais) Cumhuriyeti oldu; fiilen Fransız egemenliğinde kaldı. Sion ve Martigny 12 Kasım 1810'a dek bu cumhuriyete bağlıdır."
+  },
+  {
+   "kimlik": "m-014444",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1803-02-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Napolyon'un 19 Şubat 1803 tarihli Arabuluculuk Yasası'yla Helvetik Cumhuriyeti sona erdi ve 19 kantonlu İsviçre Konfederasyonu kuruldu: Zürih, Bern, Luzern, Basel, Lozan (Vaud) ve Lugano, Bellinzona, Locarno (Tessin) onun parçası oldu. Graubünden, Aargau, Thurgau, Ticino, Vaud ve St. Gallen tam kanton sayıldı. Konfederasyon 10 Mart 1803'ten itibaren işlemeye başladı."
+  },
+  {
+   "kimlik": "m-014533",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1806-11-28",
+   "silindi": true,
+   "kalan": "m-014532"
+  },
+  {
+   "kimlik": "m-014557",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1807-07-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Tilsit: Prusya Polonya topraklarını bıraktı, Varşova Dükalığı kuruldu",
+   "d": "Napolyon 7 Temmuz 1807'de Rusya ile, 9 Temmuz'da Prusya ile Tilsit'te barış yaptı ve Prusya'nın aldığı topraklarda Polonyalı bir devlet kurdu. Küçük ve bağımlı olmasına rağmen, on iki yıl sonra yeniden bir Polonya devleti ortaya çıkmıştı.",
+   "eski_t": "1807-07-07"
+  },
+  {
+   "kimlik": "m-014791",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1815-11-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Waterloo'dan sonra imzalanan İkinci Paris Antlaşması, 1814 Birinci Paris Antlaşması'nın çizdiği Fransa sınırını yeniden düzenledi; 1814'te Fransa'ya bırakılan Savoy kısmı da bu düzenlemenin konusuydu. Bu antlaşmayla Chambéry (Savoie) Sardinya'ya geri verildi."
+  },
+  {
+   "kimlik": "m-015972",
+   "dosya": "data/kronoloji_almanya.js",
+   "t": "1871-01-18",
+   "silindi": true,
+   "kalan": "m-015973"
+  },
+  {
+   "kimlik": "m-015973",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1871-01-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Alman İmparatorluğu Versailles'da ilan edildi: Prusya ve öteki Alman devletleri birleşti",
+   "d": "Kuşatma altındaki Paris yakınında, Versailles Sarayı'nın Aynalı Salonu'nda toplanan Alman prensler, Prusya Kralı I. Wilhelm'i Alman İmparatoru ilan etti. Sekiz asırlık dağınıklığın ardından ilk kez tek bir ulus devlette birleşen Almanya, Avrupa'nın güç dengesini kalıcı olarak değiştirdi. Prusya yeni imparatorluğun en büyük üyesi oldu; Ren, Vestfalya ve Saksonya eyaletleri (Köln, Aachen, Trier, Koblenz, Düsseldorf, Münster, Dortmund, Erfurt) ile Eupen, Malmedy ve St. Vith imparatorluk toprağı oldu."
+  },
+  {
+   "kimlik": "m-015974",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1871-01-18",
+   "silindi": true,
+   "kalan": "m-015973"
+  },
+  {
+   "kimlik": "m-015975",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1871-01-18",
+   "silindi": true,
+   "kalan": "m-015973"
+  },
+  {
+   "kimlik": "m-016301",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1884-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kamerun kıyısındaki yerel yöneticilerle Alman hükümeti arasında Temmuz 1884'te himaye antlaşması imzalandı; Alman Kamerunu (1884–1916) böylece başladı."
+  },
+  {
+   "kimlik": "m-016311",
+   "dosya": "data/kronoloji_cok_okyanusya.js",
+   "t": "1884-11-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Finsch'in Samoa vapuru seferiyle aynı günlerde, korvet «Elisabeth» komutanlığındaki Alman denizcileri Blanche Körfezi'ndeki Matupi'de 2 Kasım 1884'te Alman bayrağını çekip resmî ilanı yaptı (Finsch'in kendi anlatımı); bunu Mioko ve Yeni Gine anakarasındaki çekişler izledi ve bölge sonradan Alman himayesine (Kaiser-Wilhelmsland ve Bismarck Takımadaları) alındı."
+  },
+  {
+   "kimlik": "m-016978",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1914-08-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Liège kuşatması sürerken Belçika sahra ordusu adım adım kuzeye, müstahkem Anvers'e çekildi; kral ve hükümet de oraya geçti. Açık şehir ilan edilen Brüksel 20 Ağustos 1914'te savaşmadan Alman ordusunun eline düştü. Hükümet sonra Le Havre'a taşındı."
+  },
+  {
+   "kimlik": "m-017003",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1914-10-14",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Japonya, Alman Mikronezyası'nın işgalini Saipan ve Tinian'la tamamladı"
+  },
+  {
+   "kimlik": "m-017037",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1915-05-01",
+   "alanlar": [
+    "t",
+    "d"
+   ],
+   "d": "Güney Afrika kuvvetleri Louis Botha komutasında ancak Mayıs 1915'te Windhoek'i ve telsiz istasyonunu ele geçirebildi. Almanlar ülkenin geri kalanını bir süre daha elde tuttu, ama Temmuz 1915'te teslim olmak zorunda kaldı.",
+   "eski_t": "1915-01-01"
+  },
+  {
+   "kimlik": "m-017211",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1917-04-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Şampanya'da 17 Nisan 1917'de üçüncü muharebe başladı."
+  },
+  {
+   "kimlik": "m-017389",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1918-11-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya'nın mütareke imzalamasının ardından Sovyet Merkez Yürütme Komitesi 13 Kasım 1918'de Brest-Litovsk Barışı'nı ve ek antlaşmaları hükümsüz ilan etti; mütareke de antlaşmanın feshini şart koşuyordu. Böylece Brest hattı hukuken düştü. Sovyet kuvvetleri Baltık'ta ve Belarus'ta çekilen Alman ordusunun ardından ilerledi."
+  },
+  {
+   "kimlik": "m-017407",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1918-11-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "11 Kasım 1918 ateşkesinden sonra Alman ordusu Belçika'yı kademeli olarak boşalttı. Liège'in işgali de Kasım sonuna doğru bitti."
+  },
+  {
+   "kimlik": "m-017427",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1918-12-27",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Büyük Polonya (Poznań) ayaklanması: Poznan'da idare Polonyalıların eline geçti"
+  },
+  {
+   "kimlik": "m-017521",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1919-06-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Versay Antlaşması imzalandı: Almanya Danzig'den vazgeçti, Poznan ile Pomerelya'yı Polonya'ya bıraktı",
+   "d": "28 Haziran 1919'da imzalanan Versay Antlaşması'nın 100. maddesiyle Almanya, Danzig şehri ve çevresindeki toprak üzerindeki bütün hak ve unvanlarından Başlıca Müttefik ve Ortak Devletler lehine vazgeçti; 102. madde bu devletlere toprağı Milletler Cemiyeti korumasında serbest şehir olarak kurma yükümlülüğü verdi. Poznan, Gniezno, Toruń, Chełmno, Bydgoszcz, Grudziądz ve Chojnice Polonya'ya bırakıldı; Poznan ve Gniezno Aralık 1918 ayaklanmasından beri zaten Polonyalıların elindeydi. Öteki yerlerde Alman idaresi antlaşma 10 Ocak 1920'de yürürlüğe girip kentler teslim edilene dek fiilen sürdü."
+  },
+  {
+   "kimlik": "m-017524",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1920-01-10",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Versay Antlaşması yürürlüğe girdi: Saar Havzası Milletler Cemiyeti idaresine geçti"
+  },
+  {
+   "kimlik": "m-017694",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1922-06-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "20 Mart 1921 plebisitinin ardından Milletler Cemiyeti Konseyi'nin önerisini Büyükelçiler Konferansı Ekim 1921'de kabul etti. 15 Mayıs 1922'de imzalanan Cenevre Sözleşmesi 3 Haziran 1922'de yürürlüğe girdi ve Yukarı Silezya Almanya ile Polonya arasında bölündü."
+  },
+  {
+   "kimlik": "m-024033",
+   "dosya": "data/devletler.js",
+   "t": "1363-01-26",
+   "silindi": true,
+   "kalan": "m-008608"
+  },
+  {
+   "kimlik": "m-024694",
+   "dosya": "data/devletler.js",
+   "t": "1471-01-01",
+   "silindi": true,
+   "kalan": "m-009954"
+  },
+  {
+   "kimlik": "m-025068",
+   "dosya": "data/devletler.js",
+   "t": "1526-08-29",
+   "silindi": true,
+   "kalan": "m-010816"
+  },
+  {
+   "kimlik": "m-025122",
+   "dosya": "data/devletler.js",
+   "t": "1534-05-13",
+   "silindi": true,
+   "kalan": "m-940664"
+  },
+  {
+   "kimlik": "m-025165",
+   "dosya": "data/devletler.js",
+   "t": "1540-07-22",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1540-01-01"
+  },
+  {
+   "kimlik": "m-025513",
+   "dosya": "data/devletler.js",
+   "t": "1614-01-01",
+   "silindi": true,
+   "kalan": "m-959119"
+  },
+  {
+   "kimlik": "m-025557",
+   "dosya": "data/devletler.js",
+   "t": "1623-02-25",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1623-01-01"
+  },
+  {
+   "kimlik": "m-025697",
+   "dosya": "data/devletler.js",
+   "t": "1646-06-01",
+   "silindi": true,
+   "kalan": "m-012472"
+  },
+  {
+   "kimlik": "m-025707",
+   "dosya": "data/devletler.js",
+   "t": "1648-10-24",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1648-01-01"
+  },
+  {
+   "kimlik": "m-025718",
+   "dosya": "data/devletler.js",
+   "t": "1648-10-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Vestfalya Barışı: Brandenburg Doğu Pomeranya, Halberstadt ve Minden'i aldı; Magdeburg'un devri 1680'e bırakıldı"
+  },
+  {
+   "kimlik": "m-025930",
+   "dosya": "data/devletler.js",
+   "t": "1692-01-01",
+   "silindi": true,
+   "kalan": "m-025932"
+  },
+  {
+   "kimlik": "m-025932",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1692-03-22",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dokuzuncu elektörlük Hannover'e verildi",
+   "d": "İmparator I. Leopold, Hannover kolundan Ernst August'a seçici prenslik (Kurfürst) unvanını verdi; 22 Mart 1692 antlaşmasıyla Hannover kolu ayrı bir çizgiye geçti."
+  },
+  {
+   "kimlik": "m-025987",
+   "dosya": "data/devletler.js",
+   "t": "1701-01-18",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Elektör III. Friedrich Prusya kralı oldu: Brandenburg bundan sonra Prusya Krallığı adıyla anıldı",
+   "eski_t": "1701-01-01"
+  },
+  {
+   "kimlik": "m-026664",
+   "dosya": "data/devletler.js",
+   "t": "1799-04-21",
+   "silindi": true,
+   "kalan": "m-014375"
+  },
+  {
+   "kimlik": "m-026695",
+   "dosya": "data/devletler.js",
+   "t": "1801-02-09",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Lunéville Barışı: Köln Elektörlüğü'nün Ren'in sol yakasındaki toprakları Fransa'ya geçti",
+   "eski_t": "1801-01-01"
+  },
+  {
+   "kimlik": "m-026696",
+   "dosya": "data/devletler.js",
+   "t": "1801-02-09",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1801-01-01"
+  },
+  {
+   "kimlik": "m-026757",
+   "dosya": "data/devletler.js",
+   "t": "1803-02-19",
+   "silindi": true,
+   "kalan": "m-014444"
+  },
+  {
+   "kimlik": "m-026819",
+   "dosya": "data/devletler.js",
+   "t": "1806-08-06",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Kutsal Roma İmparatorluğu dağıldı: Hamburg egemen şehir devleti oldu",
+   "eski_t": "1806-01-01"
+  },
+  {
+   "kimlik": "m-026871",
+   "dosya": "data/devletler.js",
+   "t": "1808-01-01",
+   "silindi": true,
+   "kalan": "m-613014"
+  },
+  {
+   "kimlik": "m-026952",
+   "dosya": "data/devletler.js",
+   "t": "1813-01-01",
+   "silindi": true,
+   "kalan": "m-014689"
+  },
+  {
+   "kimlik": "m-026977",
+   "dosya": "data/devletler.js",
+   "t": "1814-01-01",
+   "silindi": true,
+   "kalan": "m-613002"
+  },
+  {
+   "kimlik": "m-027009",
+   "dosya": "data/devletler.js",
+   "t": "1815-06-08",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1815-01-01"
+  },
+  {
+   "kimlik": "m-027534",
+   "dosya": "data/devletler.js",
+   "t": "1848-07-12",
+   "silindi": true,
+   "kalan": "m-034158"
+  },
+  {
+   "kimlik": "m-027793",
+   "dosya": "data/devletler.js",
+   "t": "1863-08-19",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1863-08-30"
+  },
+  {
+   "kimlik": "m-027839",
+   "dosya": "data/devletler.js",
+   "t": "1866-08-24",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1866-01-01"
+  },
+  {
+   "kimlik": "m-027869",
+   "dosya": "data/devletler.js",
+   "t": "1866-10-03",
+   "silindi": true,
+   "kalan": "m-039078"
+  },
+  {
+   "kimlik": "m-029099",
+   "dosya": "data/devletler.js",
+   "t": "1919-04-07",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Münih'te 6-7 Nisan gecesi Bavyera Konsey Cumhuriyeti ilan edildi; Hoffmann hükûmeti Bamberg'e çekildi",
+   "eski_t": "1919-04-06"
+  },
+  {
+   "kimlik": "m-029162",
+   "dosya": "data/devletler.js",
+   "t": "1920-01-10",
+   "silindi": true,
+   "kalan": "m-017524"
+  },
+  {
+   "kimlik": "m-029191",
+   "dosya": "data/devletler.js",
+   "t": "1920-06-04",
+   "silindi": true,
+   "kalan": "m-017556"
+  },
+  {
+   "kimlik": "m-029588",
+   "dosya": "data/devletler.js",
+   "t": "1939-03-16",
+   "silindi": true,
+   "kalan": "m-959121"
+  },
+  {
+   "kimlik": "m-038534",
+   "dosya": "data/kronoloji_danimarka_a.js",
+   "t": "1326-06-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Yalnız 1448 tarihli bir belgeden bilinen ve yeni araştırmaların bir bölümünün sonradan kurgulandığını düşündüğü bu tüzük, Güney Jutland dukalığının hiçbir zaman Danimarka krallığına katılmayacağını ve aynı hükümdarca yönetilmeyeceğini hükme bağlar. 1864'e kadar sürecek Schleswig-Holstein sorununun hukukî kökü sayılır."
+  },
+  {
+   "kimlik": "m-038551",
+   "dosya": "data/kronoloji_danimarka_a.js",
+   "t": "1375-10-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Valdemar Atterdag 24 Ekim 1375'te öldü; erkek varisi yoktu. Ölümüyle tahtın kızı Margrete'nin oğlu Olav'a geçmesi yolu açıldı ve Kalmar Birliği'ne giden sürecin ilk halkası kuruldu."
+  },
+  {
+   "kimlik": "m-200111",
+   "dosya": "data/kronoloji_bosluk1219_b.js",
+   "t": "1513-08-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Brandenburglu Albrecht 1513'te Magdeburg başpiskoposu seçildi (1514'te Mainz de eklendi). Unvanını 1545'teki ölümüne kadar taşıdı; ama sarayının bulunduğu Halle'den 1541'de ayrıldı."
+  },
+  {
+   "kimlik": "m-200114",
+   "dosya": "data/kronoloji_bosluk1219_b.js",
+   "t": "1551-11-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1551-01-01"
+  },
+  {
+   "kimlik": "m-613014",
+   "dosya": "data/kronoloji_sinir_almanya_1866.js",
+   "t": "1808-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Napolyon, Tilsit'ten sonra eline geçen toprakları Berg'e ekledi. Mark Kontluğu, Dortmund ve Münster Piskoposluğu'nun bir parçası büyük dükalığa katıldı; Berg'in yüzölçümü neredeyse iki katına çıktı ve en geniş sınırına ulaştı."
+  },
+  {
+   "kimlik": "m-940303",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1490-08-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mátyás'ın 6 Nisan 1490'da ölümünün ardından Maximilian, Ağustos 1490'da Viyana'ya girdi; Macarlar şehri boşaltmıştı."
+  },
+  {
+   "kimlik": "m-940664",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1534-05-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Hessen Landgrafı Philipp'in desteğiyle dönen Dük Ulrich, 13 Mayıs'ta Lauffen'de Habsburg kuvvetlerini elverişsiz mevzilerinden çekilmek zorunda bıraktı; Avusturya komutanı Pfalz kontu Philipp bir gün önceki çatışmada ağır yaralanmıştı. Stuttgart 15 Mayıs'ta teslime çağrıldı. Kaaden Barışı 29 Haziran 1534'te Ulrich'in dönüşünü tanıdı; ülke Avusturya'ya tâbi dükalık olarak kaldı ve Reform getirildi."
+  },
+  {
+   "kimlik": "m-959100",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1356-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Altın Bula: Köln başpiskoposu yedi elektörden biri oldu, Bonn elektörlük toprağı",
+   "d": "İmparator IV. Karl'ın 1356'da ilan ettiği Altın Bula, imparatoru seçecek yedi prens arasında Köln başpiskoposunu da saydı. Başpiskoposlar Köln şehrine değil çevresindeki topraklara hükmediyordu ve 13. yüzyıldan beri Bonn'da oturuyorlardı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959101",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1622-09-16",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Tilly Heidelberg'i aldı",
+   "d": "İmparator ve Katolik Lig adına savaşan Tilly, Temmuz'dan beri kuşattığı Pfalz başkentine 16 Eylül 1622'de girdi; kaledeki garnizon üç gün sonra teslim oldu. Heidelberg, Vestfalya Barışı'na dek Pfalz elektörlerinin elinden çıktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959102",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1622-10-18",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Tilly Mannheim'ı hücumla aldı",
+   "d": "Heidelberg'in ardından Mannheim da bir aylık kuşatma sonunda düştü; savunanlar bir süre daha hisarda direndi. Ren Pfalzı'nın sağ yakası böylece Bavyera ve imparatorluk kuvvetlerinin eline geçti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959103",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1627-08-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Wallenstein ve Tilly Jutland'ı işgal etti",
+   "d": "Lutter yenilgisinden bir yıl sonra, Ağustos 1627'de imparatorluk ve Katolik Lig orduları Elbe'yi geçip bütün yarımadayı aldı. Danimarka'nın elinde yalnız adalar kaldı; donanması yarımadadan adalara geçişi önledi. İşgal 1629 Lübeck Barışı'yla bitti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959104",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1658-02-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İsveç ordusu donmuş Küçük Belt'i geçip Fyn'e girdi",
+   "d": "X. Karl Gustav'ın ordusu sert kışta buz tutan boğazdan yürüyerek geçti ve Danimarka kuvvetlerini yendi. Birkaç hafta sonra Danimarka Roskilde'de ağır bir barış imzaladı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959105",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1658-08-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "X. Karl Gustav barışı bozdu: Sjælland işgal edildi, Kopenhag kuşatıldı",
+   "d": "Roskilde Barışı'ndan birkaç ay sonra İsveç kralı yeniden saldırdı. Ağustos 1658'de Sjælland'ı aldı ve Kopenhag'ı karadan ve denizden kuşattı. Fyn'deki İsveç ordusu ancak Kasım 1659'da Nyborg'da yenildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959106",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1742-12-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Belleisle Prag'ı boşalttı; kent Habsburglara döndü",
+   "d": "Bohemya'yı elde tutma çabası, Fransızların Prag'da sıkışmasıyla çöktü. Yardım ordusu kente ulaşamayınca Mareşal Belleisle birliklerini kışın Prag'dan çıkardı; Karl Albrecht'in bir yıl süren Bohemya krallığı böylece sona erdi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959107",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1330-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Schaffhausen Habsburglara geçti",
+   "d": "Ren kıyısındaki imparatorluk şehri 1330'da Habsburg yönetimine girdi. Kent 1415'e dek onların elinde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959108",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1415-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Schaffhausen yeniden imparatorluk şehri oldu",
+   "d": "Habsburg dükü IV. Friedrich'in gözden düştüğü yıl Schaffhausen kendini Habsburg yönetiminden kurtardı ve İmparator Sigismund'dan yeniden imparatorluk şehri hakkını aldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959109",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1454-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Schaffhausen İsviçre kantonlarıyla ittifak yaptı",
+   "d": "Yeni bir Habsburg baskısından çekinen kent altı kantonla ittifak kurdu; bu bağ onu konfederasyona götürdü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959110",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1460-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İsviçreliler Thurgau'yu Habsburglardan aldı",
+   "d": "Papa II. Pius'la çekişen Habsburg dükü Sigmund'a karşı harekete geçen konfederasyon Thurgau'yu ele geçirdi. Bölge 1798'e dek kantonların ortak yönetiminde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959111",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1707-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Neuchâtel Prusya kralının prensliği oldu",
+   "d": "Orléans-Longueville hanedanının son üyesi Marie de Nemours ölünce prenslik Prusya kralı I. Friedrich'e verildi. Hohenzollernler, Napolyon arası dışında, 1848'e dek Neuchâtel prensi kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959112",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1806-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Neuchâtel Prusya'dan Napolyon'un mareşali Berthier'ye geçti",
+   "d": "Prusya'nın bıraktığı prensliği Napolyon Mareşal Berthier'ye verdi. Berthier 1814'e dek Neuchâtel prensi oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959113",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Neuchâtel İsviçre kantonu oldu",
+   "d": "Fransız dönemi bitince Prusya kralı prens unvanını geri aldı, ama Neuchâtel aynı zamanda İsviçre Konfederasyonu'na kanton olarak katıldı. Bu ikili durum 1848'de cumhuriyetin ilanıyla sona erdi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959114",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1357-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kaiserslautern Ren Pfalzı'na katıldı",
+   "d": "Friedrich Barbarossa'nın sarayının çevresinde büyüyen imparatorluk kenti 1357'de Pfalz'a katıldı. 1794'teki Fransız işgaline dek orada kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959115",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1816-05-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bavyera Ren'in sol yakasındaki Pfalz'ı devraldı",
+   "d": "Kral I. Maximilian Joseph, büyük devletlerin kararıyla ve Avusturya'nın baskısıyla 1 Mayıs 1816'da toprağı devraldı. Bavyera'dan kopuk duran bu bölge önce Ren Bölgesi, 1838'den sonra Pfalz adıyla anıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959116",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1372-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Weimar Wettin hanedanına geçti",
+   "d": "Orlamünde kontlarının kenti 1372'de Wettinlerin eline geçti. 1485 bölünmesinde Ernestin kolunda kaldı ve 1547'den sonra bu kolun dükalık merkezi oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959117",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1806-08-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Nassau Dükalığı kuruldu, başkenti Wiesbaden oldu",
+   "d": "Nassau-Usingen ve Nassau-Weilburg, Napolyon'un kurdurduğu Ren Konfederasyonu içinde tek dükalıkta birleşti. Dükalık 1866'da Prusya'ya katıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959118",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1803-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İsveç Wismar'ı Mecklenburg'a bıraktı",
+   "d": "Vestfalya Barışı'yla alınan liman kenti bir buçuk yüzyıl sonra Mecklenburg'a döndü. Kent bu süre boyunca doğal art bölgesinden kopuk kalmıştı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959119",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1614-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Xanten Antlaşması: Kleve, Mark ve Ravensberg Brandenburg'a kaldı",
+   "d": "Jülich-Kleve veraset kavgası bu antlaşmayla geçici olarak yatıştı. Kleve düklüğü ile Mark ve Ravensberg kontlukları Brandenburg elektörünün, Jülich ile Berg Pfalz-Neuburg'un payına düştü. Brandenburg böylece ilk kez Ren'e ulaştı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959120",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1919-09-10",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Karpat Rutenyası Çekoslovakya'ya bağlandı",
+   "d": "Saint-Germain'de imzalanan antlaşmalarla Karpatların güneyindeki Rutenya Çekoslovakya'nın parçası oldu. Hust'ta 21 Ocak 1919'da toplanan kongre ise Ukrayna ile birleşme istemişti. Bölge Mart 1939'a dek Prag'a bağlı kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959121",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1939-03-16",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Macar birlikleri Hust'u aldı: Karpat-Ukrayna sona erdi",
+   "d": "Karpat-Ukrayna Diyeti 15 Mart'ta Hust'ta bağımsızlık ilan etmişti. Karpat Siçi birlikleri ilerleyen Macar ordusuna karşı koyamadı ve kent Macar idaresine geçti. Bu idare Ekim 1944'e dek sürdü.",
+   "yeni": true
+  }
+ ]
+}
