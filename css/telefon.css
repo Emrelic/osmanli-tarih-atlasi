@@ -13,6 +13,7 @@
    · Üst çubuk YOK. Hesap, dil, uçuş ayarları ve eski "Butonlar" içeriği ☰ menüsünde.
    · Çizgi (#panel-ayirac) parmakla sürüklenir, üç durak: #govde[data-durak] = harita | yari | yazi.
      Dikeyde "harita" durağında panelden sekme satırı kalır; yatayda panel tamamen kapanır.
+   · Yön <html> sınıfından okunur (tel-dikey / tel-yatay, index.html başı): klavye açılınca değişmez.
    · 🔍 ve YIL, tarih/şehir kutusunu ekranın en üstünde açar (klavye örtmesin).
    · Zaman kaydırıcısı ve +/− düğmeleri telefonda YOK (22 Kasım kararı sürüyor).
    · Tam ekran: ilk dokunuşta kendiliğinden (js/app.js tamEkranSor). iPhone Safari desteklemez →
@@ -68,7 +69,7 @@
   /* ② Tarih / şehir kutusu: ekranın en üstünde tam genişlik; öneri listesi altında. */
   #zamanbar #git-grup { display: none; }
   #zamanbar #git-grup.acik {
-    display: flex; flex-direction: column-reverse; position: fixed; top: 0; left: 0; right: 0; z-index: 70; box-sizing: border-box;
+    display: flex; flex-direction: column-reverse; align-items: stretch; gap: 0; position: fixed; top: 0; left: 0; right: 0; z-index: 70; box-sizing: border-box;
     padding: calc(6px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) 6px calc(8px + env(safe-area-inset-left));
     background: linear-gradient(90deg, #2a0a10, #5c1020, #2a0a10); border-bottom: 2px solid var(--altin);
     box-shadow: 0 6px 18px rgba(0, 0, 0, .45);
@@ -193,48 +194,44 @@
 /* ======================================================================
    DİKEY: harita · çizgi · kronoloji · alt satır (#sol-govde çözülür ki alt satır en alta insin)
    ====================================================================== */
-@media (orientation: portrait) {
-  #govde { flex-direction: column; }
-  #sol-govde { display: contents; }
-  #harita { order: 1; min-height: 0; flex: 1 1 0; }
-  #panel-ayirac { order: 2; }
-  #yanpanel, #yanpanel.dar { order: 3; flex: 1 1 0; }
-  #zamanbar { order: 4; }
-  #govde[data-durak="yazi"] #harita { flex: 26 1 0; }
-  #govde[data-durak="yazi"] #yanpanel { flex: 74 1 0; }
-  #govde[data-durak="yazi"] .devir-lejant { display: none !important; }   /* küçük haritayı "Harekât" kutusu kaplamasın */
-  /* Harita büyük: panelden yalnız sekme satırı kalır. */
-  #govde[data-durak="harita"] #yanpanel { flex: 0 0 auto; }
-  #govde[data-durak="harita"] #yanpanel > :not(#sekme-bar) { display: none !important; }
-  #panel-ayirac #btn-panel { width: 120px; height: 14px; }
-  #btn-panel::before { inset: -26px 0 -4px; }
-  #btn-panel::after { width: 46px; height: 5px; }
-}
+html.tel-dikey #govde { flex-direction: column; }
+html.tel-dikey #sol-govde { display: contents; }
+html.tel-dikey #harita { order: 1; min-height: 0; flex: 1 1 0; }
+html.tel-dikey #panel-ayirac { order: 2; }
+html.tel-dikey #yanpanel, html.tel-dikey #yanpanel.dar { order: 3; flex: 1 1 0; }
+html.tel-dikey #zamanbar { order: 4; }
+html.tel-dikey #govde[data-durak="yazi"] #harita { flex: 26 1 0; }
+html.tel-dikey #govde[data-durak="yazi"] #yanpanel { flex: 74 1 0; }
+html.tel-dikey #govde[data-durak="yazi"] .devir-lejant { display: none !important; }   /* küçük haritayı "Harekât" kutusu kaplamasın */
+/* Harita büyük: panelden yalnız sekme satırı kalır. */
+html.tel-dikey #govde[data-durak="harita"] #yanpanel { flex: 0 0 auto; }
+html.tel-dikey #govde[data-durak="harita"] #yanpanel > :not(#sekme-bar) { display: none !important; }
+html.tel-dikey #panel-ayirac #btn-panel { width: 120px; height: 14px; }
+html.tel-dikey #btn-panel::before { inset: -26px 0 -4px; }
+html.tel-dikey #btn-panel::after { width: 46px; height: 5px; }
 /* Kısa dikey ekran (≤700 px yükseklik, ör. 360×640): hükümdar kartı gizli, liste ezilmesin. */
-@media (orientation: portrait) and (max-height: 700px) {
-  #yanpanel #padisah-karti { display: none; }
+@media (max-height: 700px) {
+  html.tel-dikey #yanpanel #padisah-karti { display: none; }
 }
 
 /* ======================================================================
    YATAY: harita SOLDA (altında alt satır) · çizgi · kronoloji SAĞDA. 30 Kasım'ın "kronoloji solda"
    (row-reverse) kararı 31 Aralık 2026'da Emre'nin kararıyla değişti.
    ====================================================================== */
-@media (orientation: landscape) {
-  #govde { flex-direction: row; }
-  #zamanbar { gap: 3px; padding: 3px 5px; }
-  #zamanbar button#btn-geri, #zamanbar button#btn-ileri, #zamanbar button#btn-ara, #zamanbar button#btn-menu { width: 44px; }
-  #zamanbar button#btn-oynat { width: 50px; }
-  #sol-govde { flex: 1 1 0; min-width: 0; min-height: 0; }
-  #harita { min-height: 0; }
-  #yanpanel, #yanpanel.dar { flex: 1 1 0; }
-  #govde[data-durak="yazi"] #sol-govde { flex: 0 0 max(36%, 300px); }
-  #govde[data-durak="harita"] #yanpanel { flex: 0 0 0; }
-  #govde[data-durak="harita"] #yanpanel > * { display: none !important; }
-  #panel-ayirac { background: linear-gradient(90deg, #d9a93a, #a87413); }
-  #panel-ayirac #btn-panel { width: 14px; height: 120px; }
-  #btn-panel::before { inset: 0 -4px 0 -26px; }
-  #btn-panel::after { width: 5px; height: 46px; }
-}
+html.tel-yatay #govde { flex-direction: row; }
+html.tel-yatay #zamanbar { gap: 3px; padding: 3px 5px; }
+html.tel-yatay #zamanbar button#btn-geri, html.tel-yatay #zamanbar button#btn-ileri, html.tel-yatay #zamanbar button#btn-ara, html.tel-yatay #zamanbar button#btn-menu { width: 44px; }
+html.tel-yatay #zamanbar button#btn-oynat { width: 50px; }
+html.tel-yatay #sol-govde { flex: 1 1 0; min-width: 0; min-height: 0; }
+html.tel-yatay #harita { min-height: 0; }
+html.tel-yatay #yanpanel, html.tel-yatay #yanpanel.dar { flex: 1 1 0; }
+html.tel-yatay #govde[data-durak="yazi"] #sol-govde { flex: 0 0 max(36%, 300px); }
+html.tel-yatay #govde[data-durak="harita"] #yanpanel { flex: 0 0 0; }
+html.tel-yatay #govde[data-durak="harita"] #yanpanel > * { display: none !important; }
+html.tel-yatay #panel-ayirac { background: linear-gradient(90deg, #d9a93a, #a87413); }
+html.tel-yatay #panel-ayirac #btn-panel { width: 14px; height: 120px; }
+html.tel-yatay #btn-panel::before { inset: 0 -4px 0 -26px; }
+html.tel-yatay #btn-panel::after { width: 5px; height: 46px; }
 
 /* ======================================================================
    AYAR-DUZELTME-1225 (Emre, ayar/buton analizi): dokunmatikte ayar pencereleri ve ☰ Butonlar

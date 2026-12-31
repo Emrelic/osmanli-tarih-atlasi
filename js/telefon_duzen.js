@@ -49,11 +49,13 @@
 
   // ---- ② Çizgi ve üç durak -----------------------------------------------
   var DURAKLAR = ["yazi", "yari", "harita"];   // haritanın büyüme sırası
-  var yatayMq = window.matchMedia("(orientation: landscape)");
+  function yatayMi() { return !!window.ATLAS_YATAY; }   // index.html başı: cihazın yönü (klavye etkilemez)
   var durak = "yari", acikDurak = "yari";
-  function anahtar() { return yatayMq.matches ? "panelDurakYatay" : "panelDurakDikey"; }
+  // Dar yatay ekranda (667 px) "yazı büyük" ile "yarı" arasında 27 px kalıyordu: orada iki durak.
+  function duraklar() { return yatayMi() && govde.clientWidth < 780 ? ["yari", "harita"] : DURAKLAR; }
+  function anahtar() { return yatayMi() ? "panelDurakYatay" : "panelDurakDikey"; }
   function durakUygula(d, kaydet) {
-    if (DURAKLAR.indexOf(d) < 0) d = "yari";
+    if (duraklar().indexOf(d) < 0) d = "yari";
     durak = d;
     if (d !== "harita") acikDurak = d;
     govde.setAttribute("data-durak", d);
@@ -64,18 +66,17 @@
     var d = null;
     try { d = localStorage.getItem(anahtar()); } catch (e) { /* özel pencere */ }
     // İlk açılış: dikeyde yarı yarıya; yatayda tam harita (Emre, 21 Aralık 2026).
-    durakUygula(d || (yatayMq.matches ? "harita" : "yari"), false);
+    durakUygula(d || (yatayMi() ? "harita" : "yari"), false);
   }
   kayitliDurak();
-  if (yatayMq.addEventListener) yatayMq.addEventListener("change", kayitliDurak);
-  else if (yatayMq.addListener) yatayMq.addListener(kayitliDurak);
+  window.addEventListener("atlas-yon", kayitliDurak);
 
   // Haritanın üç duraktaki boyu (px) — css/telefon.css'teki oranların aynısı.
   function boylar() {
     var g = govde.getBoundingClientRect(), a = ayirac.getBoundingClientRect(), T;
-    if (yatayMq.matches) {
+    if (yatayMi()) {
       T = g.width - a.width;
-      return { harita: T, yari: T / 2, yazi: Math.max(T * 0.36, 300) };
+      return { harita: T, yari: T / 2, yazi: duraklar().length < 3 ? T / 2 : Math.max(T * 0.36, 300) };
     }
     T = g.height - a.height - cubuk.getBoundingClientRect().height;
     return { harita: T - el("sekme-bar").getBoundingClientRect().height, yari: T / 2, yazi: T * 0.26 };
@@ -87,7 +88,7 @@
   ayirac.addEventListener("pointerdown", function (e) {
     if (e.button) return;
     var b = boylar();
-    sur = { id: e.pointerId, bas: yatayMq.matches ? e.clientX : e.clientY, yatay: yatayMq.matches, b: b, ilk: b[durak], fark: 0, oldu: false };
+    sur = { id: e.pointerId, bas: yatayMi() ? e.clientX : e.clientY, yatay: yatayMi(), b: b, ilk: b[durak], fark: 0, oldu: false };
     tiklamaYut = false;
     try { ayirac.setPointerCapture(e.pointerId); } catch (x) { /* eski tarayıcı */ }
   });
@@ -110,13 +111,13 @@
     setTimeout(function () { tiklamaYut = false; }, 350);
     if (e.type === "pointercancel") return;
     var yer = s.ilk + s.fark, yeni = durak, en = Infinity;
-    DURAKLAR.forEach(function (d) { var u = Math.abs(s.b[d] - yer); if (u < en) { en = u; yeni = d; } });
+    duraklar().forEach(function (d) { var u = Math.abs(s.b[d] - yer); if (u < en) { en = u; yeni = d; } });
     if (yeni === durak && Math.abs(s.fark) > 36) yeni = komsu(s.fark > 0 ? 1 : -1);   // kısa itiş de sayılır
     if (yeni !== durak) durakUygula(yeni, true);
   }
   ayirac.addEventListener("pointerup", birak);
   ayirac.addEventListener("pointercancel", birak);
-  function komsu(yon) { return DURAKLAR[Math.max(0, Math.min(2, DURAKLAR.indexOf(durak) + yon))]; }
+  function komsu(yon) { var l = duraklar(); return l[Math.max(0, Math.min(l.length - 1, l.indexOf(durak) + yon))]; }
   // Dokunma (ya da Enter/Boşluk): kronolojiyi gizle / göster.
   ayirac.addEventListener("click", function () {
     if (tiklamaYut) { tiklamaYut = false; return; }
