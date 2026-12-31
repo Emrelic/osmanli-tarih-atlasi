@@ -437,7 +437,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   ic_not_d:"ayna: kronoloji_cok_senkron_0930.js (t 1916-05-23). Gün: London Gazette (kaydın kaynağı) ve TDV darfur 'Mayıs 1916'da düşmesi'; O'Fahey 2008 okunmadı. Dârfûr'un öteki yerleşimleri (Cenîne, Nyala vb.) bu maddeye BAĞLANMADI: sultanlık 6 Kasım 1916'ya dek Cebel Merre'de sürdü (olaylar_p0917dunya.js).",
   kaynak:"London Gazette suppl. 30102 (29 Mayıs 1917), Wingate'in Darfur raporu (El-Fâşir kaydının kaynağı; açılmadı) · TDV darfur — Ali Dînâr 'Sudan hükümetinin gönderdiği kuvvetler tarafından 6 Kasım 1916'da öldürüldü', Fâşir'in Mayıs 1916'da düşmesi (olaylar_p0917dunya.js maddesinin kaynak notundan) · R. S. O'Fahey, The Darfur Sultanate (2008) · hassasiyet: GÜN" },
 
-{ taraflar: ["litvanya"], kimlik:"m-017272","toprak":true,  t:"1918-02-16",
+{ "ic_not_ikiz0101": "IKIZ-0101 (MACAIR kararı ⑮): m-017270 (data/kronoloji_cok_rusya.js, t 1918-02-16, puan 4/2) bu maddeye birleştirildi. Silinenin notları: ic_not_ham_gun: 16 Şubat 1918 (Gregoryen) | ic_not_ikiz: IKIZ-3112: devletler.js 1918-02-16 «Vilnius'ta \"16 Şubat Bildirgesi\" ile bağımsızlık ilan edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi.", taraflar: ["litvanya"], kimlik:"m-017272","toprak":true,  t:"1918-02-16",
   k:"kurulus",
   tur:"kurulus",
   onem:4,
@@ -450,11 +450,11 @@ window.OLAYLAR_LAB19_2S_P1 = [
   b:"Litvanya Konseyi (Taryba) Vilnius'ta bağımsızlık senedini imzaladı",
   ic_not_ham_gun:"16 Şubat 1918 (Gregoryen)", gun:"16 Şubat 1918",
   yer:"Vilnius, Kaunas, Šiauliai",
-  d:"1915'ten beri Alman işgali altındaki Litvanya'da, Alman askerî denetiminde çalışan Litvanya Konseyi Vilnius'ta bağımsızlık senedini imzaladı. Almanya Brest-Litovsk görüşmeleri sırasında bu adımı teşvik etmişti; gerçek egemenlik Kasım 1918'deki Alman çekilişine kadar gelmedi. Aynı tarihte yeni devlete katılan yerleşimler: Kaunas, Šiauliai.",
+  d:"1915'ten beri Alman işgali altındaki Litvanya'da, Alman askerî denetiminde çalışan Litvanya Konseyi Vilnius'ta «16 Şubat Bildirgesi» diye anılan bağımsızlık senedini imzaladı. Almanya Brest-Litovsk görüşmeleri sırasında bu adımı teşvik etmişti; gerçek egemenlik Kasım 1918'deki Alman çekilişine kadar gelmedi. Aynı tarihte yeni devlete katılan yerleşimler: Kaunas, Šiauliai.",
   devletler:["litvanya"],
   ikiz_cekirdek:"kronoloji_cok_rusya.js",
   ic_not_d:"ayna: kronoloji_cok_rusya.js (t 1918-02-16) ve kronoloji_cok_senkron_0930.js. BEYANLI YAKLAŞIKLIK: bildiri günüdür, fiilî egemenlik değil (madde kendisi Kasım 1918'i söyler); Kaunas ve Šiauliai bu güne bildiri kapsamı olarak bağlandı. Kaynaklar (EBSCO, Britannica) arama özetinden okundu, sayfaları açılamadı.",
-  kaynak:"EBSCO Research Starters, 'Baltic States Gain Independence'; Encyclopaedia Britannica, 'Baltic states — Independence' — sayfa açılamadı (401/403), arama özetinden okundu [özet] · hassasiyet: GÜN" },
+  kaynak:"EBSCO Research Starters, 'Baltic States Gain Independence'; Encyclopaedia Britannica, 'Baltic states — Independence' — sayfa açılamadı (401/403), arama özetinden okundu [özet] · hassasiyet: GÜN · Hrvatska enciklopedija, 'Litva' (Leksikografski zavod Miroslav Krleža), https://www.enciklopedija.hr/clanak/litva (19.12.2026 okundu). Kaynağın verdiği: 16 Şubat 1918 (Bağımsızlık Günü); aynı madde Taryba bildirisini 18 Şubat diye de yazıyor" },
 
 { kimlik:"m-017347","toprak":true,  t:"1918-10-07",
   k:"isgal",
@@ -483,10 +483,10 @@ window.OLAYLAR_LAB19_2S_P1 = [
 // 132, 133, 147, 148, 149, 151, 152, 154, 155 — bkz. oturum raporu.
 // =====================================================================
 
-{ taraflar: ["estonya", "sovyet-rusya"], kimlik:"m-017533","toprak":true,  t:"1920-02-02",
+{ "ic_not_ikiz0101": "IKIZ-0101 (MACAIR kararı ⑮): m-017531 (data/kronoloji_cok_senkron_0930.js, t 1920-02-02, puan 4/2) bu maddeye birleştirildi. Puan elle: kalan 2, silinen 4; bağımsızlığın tanınması için 3 verildi. Narva sınırı ayrıntısı Raun atfından (okunmadı). Silinenin notları: ic_not_k: Künyeyle anıldı; sayfa açılmadı.", taraflar: ["estonya", "sovyet-rusya"], kimlik:"m-017533","toprak":true,  t:"1920-02-02",
   k:"antlasma",
   tur:"antlasma",
-  onem:2,
+  onem:3,
   dunya:2,
   bolge_onem:2,
   puan_s:"v2",
@@ -496,7 +496,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   b:"Tartu Antlaşması: Sovyet Rusya Estonya'nın bağımsızlığını tanıdı, Petseri Estonya'da kaldı",
   gun:"2 Şubat 1920",
   yer:"Tartu, Petseri (Peçori)",
-  d:"Estonya Kurtuluş Savaşı'nı bitiren antlaşmayla Sovyet Rusya Estonya'nın bağımsızlığını tanıdı. Çizilen sınır bugünkü sınırın bir miktar doğusundan geçti ve güneydoğuda Petseri'yi (Pechory) Estonya'da bıraktı.",
+  d:"Estonya Kurtuluş Savaşı'nı bitiren antlaşmayla Sovyet Rusya Estonya'nın bağımsızlığını tanıdı. Çizilen sınır bugünkü sınırın bir miktar doğusundan geçti ve güneydoğuda Petseri'yi (Pechory) Estonya'da bıraktı. Sınır Narva'nın doğusundan geçirildi.",
   ikiz_cekirdek:"kronoloji_cok_senkron_0930.js",
   ic_not_d:"ayna: kronoloji_cok_senkron_0930.js (t 1920-02-02). Aslın kaynağı Raun, Estonia and the Estonians (Stanford 2001) okunmadı. Bu oturumda ERR (news.err.ee/1608872618) okundu: imza 'February 2, 1920', sınır Petseri'yi içerir. Yürürlük 30 Mart 1920 (belge değişimi, arama özeti) — bu madde imza gününü taşır. Narva doğusu ERR sayfasında anılmadığından yer alanına yazılmadı.",
   kaynak:"ERR, 'Estonia commemorates 103rd anniversary of Tartu Peace Treaty' (news.err.ee/1608872618): 'February 2, 1920'; sınır Petseri (Pechory) dahil · Toivo U. Raun, Estonia and the Estonians (Stanford 2001), aslın atfı, okunmadı · hassasiyet: GÜN" },
