@@ -225,15 +225,8 @@ window.KRONOLOJI_COK_GURCISTAN = [
   yer_id:"Tiflis", gun:"22 Nisan 1918 (TDV tiflis)",
   d:"Azerbaycanlı, Gürcü ve Ermeni temsilcilerden oluşan Transkafkasya Seymi, Rusya'dan ayrıldığını ilan ederek merkezi Tiflis olan federal bir devlet kurdu. Brest-Litovsk'la Kars, Ardahan ve Batum'u geri alan Osmanlı ordusunun ilerleyişi karşısında kurulan federasyon, üç halkın çıkarları ayrıştığı için beş hafta sonra dağılacaktı.",
   ic_not_d:"Harita Tiflis ve Zagem'i 1917-11-07→1923 kesintisiz sovyet-rusya boyuyor; transkafkasya künyesi (1917-11-07→1918-05-28) Tiflis'e hiç düşmüyor — öneri dosyasında.",
-  kaynak:"TDV tiflis ('Tiflis Âzerî, Gürcü ve Ermeniler'den oluşan ve 22 Nisan 1918'de bağımsızlığını ilân eden Kafkas Federal Devleti'nin merkezi oldu')" },
+  kaynak:"TDV tiflis ('Tiflis Âzerî, Gürcü ve Ermeniler'den oluşan ve 22 Nisan 1918'de bağımsızlığını ilân eden Kafkas Federal Devleti'nin merkezi oldu')", taraflar:["transkafkasya"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-028981 1918-04-22 «Kafkasötesi Demokratik Federatif Cumhuriyeti bağımsızlığını ilan etti» (devletler.js)" },
 
-{ kimlik:"m-017448","toprak":true,  t:"1919-04-13", devlet:"gurcistan-demokratik-cumhuriyeti", devletler:["gurcistan-demokratik-cumhuriyeti","cenub-i-garbi-kafkas"],
-  b:"Gürcistan Ahıska'yı işgal etti", tur:"isgal", onem:4, dunya:1, kapsam:"dis",
-  etiket:["askeri","isgal","konu-askeri"],
-  yer_id:"Ahıska", gun:"13 Nisan 1919 (TDV ahiska); TDV kars İngiliz işgalini 12 Nisan'a koyar",
-  d:"Mondros'tan sonra Ahıska ve Ahılkelek sancakları merkezi Kars'ta olan yerli geçici hükümete (Cenûb-ı Garbî Kafkas) katılmıştı. İngilizlerin Kars'ı işgal edip bu hükümeti dağıtması üzerine Ahıska Gürcistan tarafından işgal edildi; 1921 Moskova Antlaşması'yla da Gürcistan SSC'nin Tiflis vilayetine bağlandı.",
-  ic_not_d:"TDV ahiska Haziran 1918 devrini 'Trabzon Antlaşması'na bağlıyor — bu, 4 Haziran 1918 Batum Antlaşması olmalı (DUZELTME'de). Harita Ahıska'yı 1917-11-07→1923 kesintisiz sovyet-rusya boyuyor; 1918 Osmanlı ve 1919-1921 Gürcü pencereleri yok — öneri dosyasında.",
-  kaynak:"TDV ahiska ('13 Nisan 1919'da İngilizler'in Kars'ı işgali ve Millî Şûra'nın dağıtılması üzerine Ahıska Gürcistan tarafından işgal edildi') + TDV kars (12 Nisan 1919 İngiliz işgali)" },
 
 { kimlik:"m-017628","toprak":true,  t:"1921-03-11", devlet:"gurcistan-demokratik-cumhuriyeti", devletler:["gurcistan-demokratik-cumhuriyeti","tbmm-turkiye"],
   b:"Gürcü hükümeti Artvin, Ardahan ve Batum'u Türkiye'ye bıraktı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
