@@ -1,0 +1,2264 @@
+{
+ "not": "Afrika düzeltme ve birleştirmelerinin Türkçesi değişen maddeleri. Çeviri yapılmadı. eski_t varsa çeviri anahtarı eski günden taşınır; silindi kayıtların çevirisi öksüzdür.",
+ "maddeler": [
+  {
+   "kimlik": "m-025095",
+   "dosya": "data/devletler.js",
+   "t": "1529-03-09",
+   "silindi": true,
+   "kalan": "m-010864"
+  },
+  {
+   "kimlik": "m-025186",
+   "dosya": "data/devletler.js",
+   "t": "1543-02-21",
+   "silindi": true,
+   "kalan": "m-011097"
+  },
+  {
+   "kimlik": "m-025623",
+   "dosya": "data/devletler.js",
+   "t": "1636-01-01",
+   "silindi": true,
+   "kalan": "m-012353"
+  },
+  {
+   "kimlik": "m-026362",
+   "dosya": "data/devletler.js",
+   "t": "1769-01-01",
+   "silindi": true,
+   "kalan": "m-013808"
+  },
+  {
+   "kimlik": "m-027643",
+   "dosya": "data/devletler.js",
+   "t": "1855-02-11",
+   "silindi": true,
+   "kalan": "m-015588"
+  },
+  {
+   "kimlik": "m-028319",
+   "dosya": "data/devletler.js",
+   "t": "1889-05-02",
+   "silindi": true,
+   "kalan": "m-200189"
+  },
+  {
+   "kimlik": "m-028500",
+   "dosya": "data/devletler.js",
+   "t": "1896-03-01",
+   "silindi": true,
+   "kalan": "m-016514"
+  },
+  {
+   "kimlik": "m-029664",
+   "dosya": "data/devletler.js",
+   "t": "1941-05-05",
+   "silindi": true,
+   "kalan": "m-018174"
+  },
+  {
+   "kimlik": "m-030176",
+   "dosya": "data/devletler.js",
+   "t": "1952-09-11",
+   "silindi": true,
+   "kalan": "m-018600"
+  },
+  {
+   "kimlik": "m-023549",
+   "dosya": "data/devletler.js",
+   "t": "1285-01-01",
+   "silindi": true,
+   "kalan": "m-007719"
+  },
+  {
+   "kimlik": "m-023808",
+   "dosya": "data/devletler.js",
+   "t": "1332-01-01",
+   "silindi": true,
+   "kalan": "m-008197"
+  },
+  {
+   "kimlik": "m-024391",
+   "dosya": "data/devletler.js",
+   "t": "1415-01-01",
+   "silindi": true,
+   "kalan": "m-009292"
+  },
+  {
+   "kimlik": "m-025094",
+   "dosya": "data/devletler.js",
+   "t": "1529-03-09",
+   "silindi": true,
+   "kalan": "m-010864"
+  },
+  {
+   "kimlik": "m-025185",
+   "dosya": "data/devletler.js",
+   "t": "1543-02-21",
+   "silindi": true,
+   "kalan": "m-011097"
+  },
+  {
+   "kimlik": "m-024193",
+   "dosya": "data/devletler.js",
+   "t": "1390-01-01",
+   "silindi": true,
+   "kalan": "m-008908"
+  },
+  {
+   "kimlik": "m-028540",
+   "dosya": "data/devletler.js",
+   "t": "1897-10-01",
+   "silindi": true,
+   "kalan": "m-016544"
+  },
+  {
+   "kimlik": "m-027231",
+   "dosya": "data/devletler.js",
+   "t": "1830-01-01",
+   "silindi": true,
+   "kalan": "m-015077"
+  },
+  {
+   "kimlik": "m-028430",
+   "dosya": "data/devletler.js",
+   "t": "1894-01-17",
+   "silindi": true,
+   "kalan": "m-016472"
+  },
+  {
+   "kimlik": "m-023803",
+   "dosya": "data/devletler.js",
+   "t": "1331-01-01",
+   "silindi": true,
+   "kalan": "m-008191"
+  },
+  {
+   "kimlik": "m-024851",
+   "dosya": "data/devletler.js",
+   "t": "1500-01-01",
+   "silindi": true,
+   "kalan": "m-010326"
+  },
+  {
+   "kimlik": "m-025975",
+   "dosya": "data/devletler.js",
+   "t": "1700-01-01",
+   "silindi": true,
+   "kalan": "m-013068"
+  },
+  {
+   "kimlik": "m-028149",
+   "dosya": "data/devletler.js",
+   "t": "1881-01-01",
+   "silindi": true,
+   "kalan": "m-016215"
+  },
+  {
+   "kimlik": "m-027645",
+   "dosya": "data/devletler.js",
+   "t": "1855-02-25",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Dioubouldou Muharebesi'nde Fransız kuvvetleri (Faidherbe) Valo-Trarza ittifakını yendi"
+  },
+  {
+   "kimlik": "m-025849",
+   "dosya": "data/devletler.js",
+   "t": "1674-01-01",
+   "silindi": true,
+   "kalan": "m-012757"
+  },
+  {
+   "kimlik": "m-028198",
+   "dosya": "data/devletler.js",
+   "t": "1884-01-01",
+   "silindi": true,
+   "kalan": "m-028202"
+  },
+  {
+   "kimlik": "m-027742",
+   "dosya": "data/devletler.js",
+   "t": "1861-03-10",
+   "silindi": true,
+   "kalan": "m-572032"
+  },
+  {
+   "kimlik": "m-028505",
+   "dosya": "data/devletler.js",
+   "t": "1896-09-01",
+   "silindi": true,
+   "kalan": "m-016526"
+  },
+  {
+   "kimlik": "m-028486",
+   "dosya": "data/devletler.js",
+   "t": "1896-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fransızlar Gurma krallıklarını ele geçirdi, bölge Fransız idaresine girdi."
+  },
+  {
+   "kimlik": "m-027759",
+   "dosya": "data/devletler.js",
+   "t": "1862-03-31",
+   "eski_t": "1862-01-01",
+   "alanlar": []
+  },
+  {
+   "kimlik": "m-028732",
+   "dosya": "data/devletler.js",
+   "t": "1906-01-01",
+   "silindi": true,
+   "kalan": "m-016701"
+  },
+  {
+   "kimlik": "m-029369",
+   "dosya": "data/devletler.js",
+   "t": "1923-10-29",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Liberya bağımsız devlet olarak varlığını sürdürüyordu"
+  },
+  {
+   "kimlik": "m-027423",
+   "dosya": "data/devletler.js",
+   "t": "1841-01-01",
+   "silindi": true,
+   "kalan": "m-015330"
+  },
+  {
+   "kimlik": "m-026523",
+   "dosya": "data/devletler.js",
+   "t": "1790-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Vaday Sultanlığı 1790'larda Bornu aleyhine hızlı toprak genişlemesine girdi."
+  },
+  {
+   "kimlik": "m-026797",
+   "dosya": "data/devletler.js",
+   "t": "1805-01-01",
+   "silindi": true,
+   "kalan": "m-014476"
+  },
+  {
+   "kimlik": "m-026825",
+   "dosya": "data/devletler.js",
+   "t": "1806-01-01",
+   "silindi": true,
+   "kalan": "m-014510"
+  },
+  {
+   "kimlik": "m-027333",
+   "dosya": "data/devletler.js",
+   "t": "1835-01-01",
+   "silindi": true,
+   "kalan": "m-015207"
+  },
+  {
+   "kimlik": "m-027567",
+   "dosya": "data/devletler.js",
+   "t": "1850-01-01",
+   "silindi": true,
+   "kalan": "m-015501"
+  },
+  {
+   "kimlik": "m-025034",
+   "dosya": "data/devletler.js",
+   "t": "1522-01-01",
+   "silindi": true,
+   "kalan": "m-010748"
+  },
+  {
+   "kimlik": "m-028514",
+   "dosya": "data/devletler.js",
+   "t": "1897-01-01",
+   "silindi": true,
+   "kalan": "m-028519"
+  },
+  {
+   "kimlik": "m-026196",
+   "dosya": "data/devletler.js",
+   "t": "1744-01-01",
+   "silindi": true,
+   "kalan": "m-026197"
+  },
+  {
+   "kimlik": "m-028494",
+   "dosya": "data/devletler.js",
+   "t": "1896-06-30",
+   "silindi": true,
+   "kalan": "m-945114"
+  },
+  {
+   "kimlik": "m-027232",
+   "dosya": "data/devletler.js",
+   "t": "1830-01-01",
+   "silindi": true,
+   "kalan": "m-014905"
+  },
+  {
+   "kimlik": "m-028136",
+   "dosya": "data/devletler.js",
+   "t": "1880-01-01",
+   "silindi": true,
+   "kalan": "m-016204"
+  },
+  {
+   "kimlik": "m-028210",
+   "dosya": "data/devletler.js",
+   "t": "1884-01-01",
+   "silindi": true,
+   "kalan": "m-016285"
+  },
+  {
+   "kimlik": "m-028323",
+   "dosya": "data/devletler.js",
+   "t": "1889-10-22",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Johnston, Mlozi ile geçici bir ateşkese vardı."
+  },
+  {
+   "kimlik": "m-025898",
+   "dosya": "data/devletler.js",
+   "t": "1684-01-01",
+   "silindi": true,
+   "kalan": "m-012839"
+  },
+  {
+   "kimlik": "m-027401",
+   "dosya": "data/devletler.js",
+   "t": "1840-01-01",
+   "silindi": true,
+   "kalan": "m-015298"
+  },
+  {
+   "kimlik": "m-027918",
+   "dosya": "data/devletler.js",
+   "t": "1868-03-12",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Basutoland İngiltere tarafından ilhak edildi"
+  },
+  {
+   "kimlik": "m-028700",
+   "dosya": "data/devletler.js",
+   "t": "1904-01-12",
+   "silindi": true,
+   "kalan": "m-028701"
+  },
+  {
+   "kimlik": "m-026930",
+   "dosya": "data/devletler.js",
+   "t": "1811-01-01",
+   "silindi": true,
+   "kalan": "m-026927"
+  },
+  {
+   "kimlik": "m-024674",
+   "dosya": "data/devletler.js",
+   "t": "1468-01-01",
+   "silindi": true,
+   "kalan": "m-009911"
+  },
+  {
+   "kimlik": "m-025417",
+   "dosya": "data/devletler.js",
+   "t": "1591-03-13",
+   "silindi": true,
+   "kalan": "m-011816"
+  },
+  {
+   "kimlik": "m-024675",
+   "dosya": "data/devletler.js",
+   "t": "1468-01-01",
+   "silindi": true,
+   "kalan": "m-009911"
+  },
+  {
+   "kimlik": "m-025335",
+   "dosya": "data/devletler.js",
+   "t": "1571-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "İdris Alooma döneminde imparatorluk zirvesine ulaştı"
+  },
+  {
+   "kimlik": "m-026892",
+   "dosya": "data/devletler.js",
+   "t": "1809-01-01",
+   "silindi": true,
+   "kalan": "m-014660"
+  },
+  {
+   "kimlik": "m-026119",
+   "dosya": "data/devletler.js",
+   "t": "1727-03-01",
+   "silindi": true,
+   "kalan": "m-945122"
+  },
+  {
+   "kimlik": "m-023648",
+   "dosya": "data/devletler.js",
+   "t": "1300-01-01",
+   "silindi": true,
+   "kalan": "m-007870"
+  },
+  {
+   "kimlik": "m-027620",
+   "dosya": "data/devletler.js",
+   "t": "1854-01-01",
+   "silindi": true,
+   "kalan": "m-015561"
+  },
+  {
+   "kimlik": "m-028389",
+   "dosya": "data/devletler.js",
+   "t": "1892-01-01",
+   "silindi": true,
+   "kalan": "m-016448"
+  },
+  {
+   "kimlik": "m-028440",
+   "dosya": "data/devletler.js",
+   "t": "1894-06-18",
+   "silindi": true,
+   "kalan": "m-016475"
+  },
+  {
+   "kimlik": "m-027220",
+   "dosya": "data/devletler.js",
+   "t": "1828-09-22",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Dingane, üvey kardeşi Mhlangana ve hizmetkârı Mbopha'nın yardımıyla Shaka'yı öldürerek Zulu tahtına geçti"
+  },
+  {
+   "kimlik": "m-028121",
+   "dosya": "data/devletler.js",
+   "t": "1879-01-22",
+   "silindi": true,
+   "kalan": "m-039118"
+  },
+  {
+   "kimlik": "m-028130",
+   "dosya": "data/devletler.js",
+   "t": "1879-07-04",
+   "silindi": true,
+   "kalan": "m-039121"
+  },
+  {
+   "kimlik": "m-028451",
+   "dosya": "data/devletler.js",
+   "t": "1895-10-01",
+   "silindi": true,
+   "kalan": "m-945115"
+  },
+  {
+   "kimlik": "m-028535",
+   "dosya": "data/devletler.js",
+   "t": "1897-02-28",
+   "silindi": true,
+   "kalan": "m-572033"
+  },
+  {
+   "kimlik": "m-025959",
+   "dosya": "data/devletler.js",
+   "t": "1698-01-01",
+   "silindi": true,
+   "kalan": "m-013044"
+  },
+  {
+   "kimlik": "m-027661",
+   "dosya": "data/devletler.js",
+   "t": "1856-10-19",
+   "silindi": true,
+   "kalan": "m-015601"
+  },
+  {
+   "kimlik": "m-028663",
+   "dosya": "data/devletler.js",
+   "t": "1902-05-31",
+   "silindi": true,
+   "kalan": "m-016640"
+  },
+  {
+   "kimlik": "m-028664",
+   "dosya": "data/devletler.js",
+   "t": "1902-05-31",
+   "silindi": true,
+   "kalan": "m-016640"
+  },
+  {
+   "kimlik": "m-027769",
+   "dosya": "data/devletler.js",
+   "t": "1862-05-16",
+   "alanlar": [
+    "b"
+   ],
+   "b": "El-Hâc Ömer Tal'in kuvvetleri başşehir Hamdullahi'yi ele geçirdi, Emîr Ahmed muharebede öldü; Masina Halifeliği sona erdi ve toprakları Umarî devletine katıldı"
+  },
+  {
+   "kimlik": "m-027770",
+   "dosya": "data/devletler.js",
+   "t": "1862-05-16",
+   "silindi": true,
+   "kalan": "m-027769"
+  },
+  {
+   "kimlik": "m-027744",
+   "dosya": "data/devletler.js",
+   "t": "1861-03-10",
+   "silindi": true,
+   "kalan": "m-572032"
+  },
+  {
+   "kimlik": "m-027761",
+   "dosya": "data/devletler.js",
+   "t": "1862-05-16",
+   "eski_t": "1862-01-01",
+   "alanlar": []
+  },
+  {
+   "kimlik": "m-028935",
+   "dosya": "data/devletler.js",
+   "t": "1917-03-03",
+   "silindi": true,
+   "kalan": "m-017188"
+  },
+  {
+   "kimlik": "m-028782",
+   "dosya": "data/devletler.js",
+   "t": "1910-05-31",
+   "silindi": true,
+   "kalan": "m-016775"
+  },
+  {
+   "kimlik": "m-028902",
+   "dosya": "data/devletler.js",
+   "t": "1915-07-09",
+   "silindi": true,
+   "kalan": "m-017071"
+  },
+  {
+   "kimlik": "m-029455",
+   "dosya": "data/devletler.js",
+   "t": "1931-12-11",
+   "silindi": true,
+   "kalan": "m-017869"
+  },
+  {
+   "kimlik": "m-029250",
+   "dosya": "data/devletler.js",
+   "t": "1920-12-17",
+   "silindi": true,
+   "kalan": "m-017609"
+  },
+  {
+   "kimlik": "m-029329",
+   "dosya": "data/devletler.js",
+   "t": "1922-07-20",
+   "silindi": true,
+   "kalan": "m-017697"
+  },
+  {
+   "kimlik": "m-029330",
+   "dosya": "data/devletler.js",
+   "t": "1922-07-20",
+   "silindi": true,
+   "kalan": "m-017698"
+  },
+  {
+   "kimlik": "m-029331",
+   "dosya": "data/devletler.js",
+   "t": "1922-07-20",
+   "silindi": true,
+   "kalan": "m-017699"
+  },
+  {
+   "kimlik": "m-030543",
+   "dosya": "data/devletler.js",
+   "t": "1962-07-01",
+   "silindi": true,
+   "kalan": "m-018678"
+  },
+  {
+   "kimlik": "m-028328",
+   "dosya": "data/devletler.js",
+   "t": "1890-09-12",
+   "silindi": true,
+   "kalan": "m-945117"
+  },
+  {
+   "kimlik": "m-024895",
+   "dosya": "data/devletler.js",
+   "t": "1505-09-04",
+   "silindi": true,
+   "kalan": "m-952128"
+  },
+  {
+   "kimlik": "m-028763",
+   "dosya": "data/devletler.js",
+   "t": "1908-11-15",
+   "silindi": true,
+   "kalan": "m-016750"
+  },
+  {
+   "kimlik": "m-030389",
+   "dosya": "data/devletler.js",
+   "t": "1958-10-04",
+   "eski_t": "1958-10-05",
+   "alanlar": []
+  },
+  {
+   "kimlik": "m-028627",
+   "dosya": "data/devletler.js",
+   "t": "1901-09-26",
+   "eski_t": "1901-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Aşanti ilhak edildi"
+  },
+  {
+   "kimlik": "m-029513",
+   "dosya": "data/devletler.js",
+   "t": "1936-06-01",
+   "silindi": true,
+   "kalan": "m-017964"
+  },
+  {
+   "kimlik": "m-029666",
+   "dosya": "data/devletler.js",
+   "t": "1941-05-20",
+   "silindi": true,
+   "kalan": "m-018177"
+  },
+  {
+   "kimlik": "m-029678",
+   "dosya": "data/devletler.js",
+   "t": "1941-11-27",
+   "silindi": true,
+   "kalan": "m-018217"
+  },
+  {
+   "kimlik": "m-023769",
+   "dosya": "data/devletler.js",
+   "t": "1324-01-01",
+   "silindi": true,
+   "kalan": "m-008109"
+  },
+  {
+   "kimlik": "m-030177",
+   "dosya": "data/devletler.js",
+   "t": "1952-09-15",
+   "silindi": true,
+   "kalan": "m-018600"
+  },
+  {
+   "kimlik": "m-030569",
+   "dosya": "data/devletler.js",
+   "t": "1962-11-14",
+   "silindi": true,
+   "kalan": "m-018686"
+  },
+  {
+   "kimlik": "m-030439",
+   "dosya": "data/devletler.js",
+   "t": "1960-06-26",
+   "silindi": true,
+   "kalan": "m-018646"
+  },
+  {
+   "kimlik": "m-030447",
+   "dosya": "data/devletler.js",
+   "t": "1960-07-01",
+   "silindi": true,
+   "kalan": "m-018649"
+  },
+  {
+   "kimlik": "m-030617",
+   "dosya": "data/devletler.js",
+   "t": "1963-12-12",
+   "silindi": true,
+   "kalan": "m-018692"
+  },
+  {
+   "kimlik": "m-030614",
+   "dosya": "data/devletler.js",
+   "t": "1963-12-10",
+   "silindi": true,
+   "kalan": "m-018691"
+  },
+  {
+   "kimlik": "m-030632",
+   "dosya": "data/devletler.js",
+   "t": "1964-01-12",
+   "silindi": true,
+   "kalan": "m-018695"
+  },
+  {
+   "kimlik": "m-030634",
+   "dosya": "data/devletler.js",
+   "t": "1964-01-12",
+   "silindi": true,
+   "kalan": "m-018695"
+  },
+  {
+   "kimlik": "m-031107",
+   "dosya": "data/devletler.js",
+   "t": "1978-11-01",
+   "silindi": true,
+   "kalan": "m-945129"
+  },
+  {
+   "kimlik": "m-030541",
+   "dosya": "data/devletler.js",
+   "t": "1962-07-01",
+   "silindi": true,
+   "kalan": "m-018677"
+  },
+  {
+   "kimlik": "m-030720",
+   "dosya": "data/devletler.js",
+   "t": "1966-11-28",
+   "silindi": true,
+   "kalan": "m-018708"
+  },
+  {
+   "kimlik": "m-028531",
+   "dosya": "data/devletler.js",
+   "t": "1897-01-28",
+   "silindi": true,
+   "kalan": "m-572033"
+  },
+  {
+   "kimlik": "m-030982",
+   "dosya": "data/devletler.js",
+   "t": "1975-07-06",
+   "silindi": true,
+   "kalan": "m-018751"
+  },
+  {
+   "kimlik": "m-031911",
+   "dosya": "data/devletler.js",
+   "t": "1997-08-03",
+   "silindi": true,
+   "kalan": "m-018871"
+  },
+  {
+   "kimlik": "m-031910",
+   "dosya": "data/devletler.js",
+   "t": "1997-08-03",
+   "silindi": true,
+   "kalan": "m-018871"
+  },
+  {
+   "kimlik": "m-030765",
+   "dosya": "data/devletler.js",
+   "t": "1968-03-12",
+   "silindi": true,
+   "kalan": "m-018719"
+  },
+  {
+   "kimlik": "m-030194",
+   "dosya": "data/devletler.js",
+   "t": "1953-08-01",
+   "silindi": true,
+   "kalan": "m-018604"
+  },
+  {
+   "kimlik": "m-030621",
+   "dosya": "data/devletler.js",
+   "t": "1963-12-31",
+   "silindi": true,
+   "kalan": "m-018694"
+  },
+  {
+   "kimlik": "m-030977",
+   "dosya": "data/devletler.js",
+   "t": "1975-06-25",
+   "silindi": true,
+   "kalan": "m-018749"
+  },
+  {
+   "kimlik": "m-031482",
+   "dosya": "data/devletler.js",
+   "t": "1990-03-21",
+   "silindi": true,
+   "kalan": "m-018807"
+  },
+  {
+   "kimlik": "m-031756",
+   "dosya": "data/devletler.js",
+   "t": "1994-03-01",
+   "silindi": true,
+   "kalan": "m-018859"
+  },
+  {
+   "kimlik": "m-030713",
+   "dosya": "data/devletler.js",
+   "t": "1966-09-30",
+   "silindi": true,
+   "kalan": "m-018706"
+  },
+  {
+   "kimlik": "m-030715",
+   "dosya": "data/devletler.js",
+   "t": "1966-10-04",
+   "silindi": true,
+   "kalan": "m-018707"
+  },
+  {
+   "kimlik": "m-030775",
+   "dosya": "data/devletler.js",
+   "t": "1968-09-06",
+   "silindi": true,
+   "kalan": "m-018721"
+  },
+  {
+   "kimlik": "m-031142",
+   "dosya": "data/devletler.js",
+   "t": "1979-06-01",
+   "silindi": true,
+   "kalan": "m-018770"
+  },
+  {
+   "kimlik": "m-031179",
+   "dosya": "data/devletler.js",
+   "t": "1979-12-12",
+   "silindi": true,
+   "kalan": "m-018778"
+  },
+  {
+   "kimlik": "m-031189",
+   "dosya": "data/devletler.js",
+   "t": "1980-04-18",
+   "silindi": true,
+   "kalan": "m-018781"
+  },
+  {
+   "kimlik": "m-029332",
+   "dosya": "data/devletler.js",
+   "t": "1922-07-20",
+   "silindi": true,
+   "kalan": "m-017700"
+  },
+  {
+   "kimlik": "m-029333",
+   "dosya": "data/devletler.js",
+   "t": "1922-07-20",
+   "silindi": true,
+   "kalan": "m-017700"
+  },
+  {
+   "kimlik": "m-030434",
+   "dosya": "data/devletler.js",
+   "t": "1960-04-27",
+   "silindi": true,
+   "kalan": "m-018643"
+  },
+  {
+   "kimlik": "m-030438",
+   "dosya": "data/devletler.js",
+   "t": "1960-06-20",
+   "silindi": true,
+   "kalan": "m-018644"
+  },
+  {
+   "kimlik": "m-030467",
+   "dosya": "data/devletler.js",
+   "t": "1960-08-20",
+   "silindi": true,
+   "kalan": "m-018662"
+  },
+  {
+   "kimlik": "m-030456",
+   "dosya": "data/devletler.js",
+   "t": "1960-08-07",
+   "silindi": true,
+   "kalan": "m-018655"
+  },
+  {
+   "kimlik": "m-030455",
+   "dosya": "data/devletler.js",
+   "t": "1960-08-05",
+   "silindi": true,
+   "kalan": "m-018654"
+  },
+  {
+   "kimlik": "m-030454",
+   "dosya": "data/devletler.js",
+   "t": "1960-08-03",
+   "silindi": true,
+   "kalan": "m-018652"
+  },
+  {
+   "kimlik": "m-030471",
+   "dosya": "data/devletler.js",
+   "t": "1960-10-01",
+   "silindi": true,
+   "kalan": "m-018664"
+  },
+  {
+   "kimlik": "m-030739",
+   "dosya": "data/devletler.js",
+   "t": "1967-05-30",
+   "silindi": true,
+   "kalan": "m-018711"
+  },
+  {
+   "kimlik": "m-030803",
+   "dosya": "data/devletler.js",
+   "t": "1970-01-15",
+   "silindi": true,
+   "kalan": "m-018727"
+  },
+  {
+   "kimlik": "m-030981",
+   "dosya": "data/devletler.js",
+   "t": "1975-07-05",
+   "silindi": true,
+   "kalan": "m-018750"
+  },
+  {
+   "kimlik": "m-030458",
+   "dosya": "data/devletler.js",
+   "t": "1960-08-11",
+   "silindi": true,
+   "kalan": "m-018656"
+  },
+  {
+   "kimlik": "m-030459",
+   "dosya": "data/devletler.js",
+   "t": "1960-08-13",
+   "silindi": true,
+   "kalan": "m-018657"
+  },
+  {
+   "kimlik": "m-031055",
+   "dosya": "data/devletler.js",
+   "t": "1976-12-04",
+   "silindi": true,
+   "kalan": "m-018761"
+  },
+  {
+   "kimlik": "m-030465",
+   "dosya": "data/devletler.js",
+   "t": "1960-08-17",
+   "silindi": true,
+   "kalan": "m-018661"
+  },
+  {
+   "kimlik": "m-030779",
+   "dosya": "data/devletler.js",
+   "t": "1968-10-12",
+   "silindi": true,
+   "kalan": "m-018723"
+  },
+  {
+   "kimlik": "m-030443",
+   "dosya": "data/devletler.js",
+   "t": "1960-06-30",
+   "silindi": true,
+   "kalan": "m-018647"
+  },
+  {
+   "kimlik": "m-030448",
+   "dosya": "data/devletler.js",
+   "t": "1960-07-11",
+   "silindi": true,
+   "kalan": "m-018650"
+  },
+  {
+   "kimlik": "m-030583",
+   "dosya": "data/devletler.js",
+   "t": "1963-01-14",
+   "silindi": true,
+   "kalan": "m-018687"
+  },
+  {
+   "kimlik": "m-030957",
+   "dosya": "data/devletler.js",
+   "t": "1975-01-31",
+   "silindi": true,
+   "kalan": "m-018744"
+  },
+  {
+   "kimlik": "m-028229",
+   "dosya": "data/devletler.js",
+   "t": "1885-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Berlin Konferansı'nın ardından II. Leopold'ün şahsî mülkü olarak Kongo Serbest Devleti kuruldu (Genel Senet Şubat 1885)."
+  },
+  {
+   "kimlik": "m-028693",
+   "dosya": "data/devletler.js",
+   "t": "1904-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Casement raporu (Şubat 1904) kauçuk rejimi zulmünü belgeledi; Kongo Reform Derneği kuruldu."
+  },
+  {
+   "kimlik": "m-028755",
+   "dosya": "data/devletler.js",
+   "t": "1908-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Belçika parlamentosu Eylül 1908'de ilhak antlaşmasını ve Kongo'nun yönetimini düzenleyen Sömürge Şartı'nı kabul eder."
+  },
+  {
+   "kimlik": "m-028764",
+   "dosya": "data/devletler.js",
+   "t": "1908-11-15",
+   "silindi": true,
+   "kalan": "m-016750"
+  },
+  {
+   "kimlik": "m-029515",
+   "dosya": "data/devletler.js",
+   "t": "1936-06-01",
+   "silindi": true,
+   "kalan": "m-017965"
+  },
+  {
+   "kimlik": "m-030561",
+   "dosya": "data/devletler.js",
+   "t": "1962-10-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Uganda bağımsızlığını kazandı; Obote başbakan oldu."
+  },
+  {
+   "kimlik": "m-028224",
+   "dosya": "data/devletler.js",
+   "t": "1884-08-07",
+   "silindi": true,
+   "kalan": "m-016306"
+  },
+  {
+   "kimlik": "m-028873",
+   "dosya": "data/devletler.js",
+   "t": "1914-08-26",
+   "silindi": true,
+   "kalan": "m-016983"
+  },
+  {
+   "kimlik": "m-028900",
+   "dosya": "data/devletler.js",
+   "t": "1915-06-10",
+   "silindi": true,
+   "kalan": "m-945127"
+  },
+  {
+   "kimlik": "m-025135",
+   "dosya": "data/devletler.js",
+   "t": "1537-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Koli Tenguella Bussa krallığıyla savaşta öldü; kardeşi Labba Tenguella tahta geçti."
+  },
+  {
+   "kimlik": "m-028797",
+   "dosya": "data/devletler.js",
+   "t": "1911-01-01",
+   "silindi": true,
+   "kalan": "m-016782"
+  },
+  {
+   "kimlik": "m-027561",
+   "dosya": "data/devletler.js",
+   "t": "1850-01-01",
+   "silindi": true,
+   "kalan": "m-015501"
+  },
+  {
+   "kimlik": "m-027676",
+   "dosya": "data/devletler.js",
+   "t": "1858-01-01",
+   "silindi": true,
+   "kalan": "m-015640"
+  },
+  {
+   "kimlik": "m-028036",
+   "dosya": "data/devletler.js",
+   "t": "1874-01-01",
+   "silindi": true,
+   "kalan": "m-016045"
+  },
+  {
+   "kimlik": "m-026098",
+   "dosya": "data/devletler.js",
+   "t": "1723-01-01",
+   "silindi": true,
+   "kalan": "m-013341"
+  },
+  {
+   "kimlik": "m-024898",
+   "dosya": "data/devletler.js",
+   "t": "1505-01-01",
+   "silindi": true,
+   "kalan": "m-952129"
+  },
+  {
+   "kimlik": "m-023550",
+   "dosya": "data/devletler.js",
+   "t": "1285-01-01",
+   "silindi": true,
+   "kalan": "m-007719"
+  },
+  {
+   "kimlik": "m-039611",
+   "dosya": "data/kronoloji_bosluk1219_a.js",
+   "t": "1795-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ewenetem'den sonra c. 1795-1888 arasında hüküm süren Eze Nri (Enweleana), Nri tarihinde dörtlü gerileme döneminin üçüncü ismidir; 1889'da Obalike'nin tahta çıkışından önce Nri hegemonyası yalnız Nri'nin hemen çevresindeki yerlerle sınırlıydı. Enweleana'nın saltanat eşyaları İç Savaş sonrası bulunup Nri'deki Odinani Müzesi'nde korunur."
+  },
+  {
+   "kimlik": "m-017869",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1931-12-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1926 ve 1930 İmparatorluk Konferansları kararlarını yasalaştıran Westminster Statüsü kraliyet onayı aldı. Birleşik Krallık Parlamentosu artık bir dominyon adına, o dominyonun talebi ve rızası olmadan yasa çıkaramayacaktı. Kanada, Avustralya, Yeni Zelanda, Güney Afrika, İrlanda Serbest Devleti ve Newfoundland'ın egemenliği hukuken pekişti. Güney Afrika Birliği statüyü 1934 tarihli Status of the Union Act ile iç hukukuna aldı."
+  },
+  {
+   "kimlik": "m-017959",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1936-03-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Habeş ordusu Maychew'de ana İtalyan kuvvetine saldırdı ve yenildi."
+  },
+  {
+   "kimlik": "m-017961",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1936-05-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mareşal Badoglio komutasındaki İtalyan kuvvetleri Habeş başkentine girdi. Bu işgal, birkaç gün sonra ilân edilecek ilhakın askerî ön adımıdır. ABD bu işgali hiçbir zaman tanımadı."
+  },
+  {
+   "kimlik": "m-017962",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1936-05-06",
+   "silindi": true,
+   "kalan": "m-017961"
+  },
+  {
+   "kimlik": "m-017037",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1915-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güney Afrika kuvvetleri Louis Botha komutasında ancak Mayıs 1915'te Windhoek'i ve telsiz istasyonunu ele geçirebildi. Almanlar ülkenin geri kalanını bir süre daha elde tuttu, ama Temmuz 1915'te teslim olmak zorunda kaldı."
+  },
+  {
+   "kimlik": "m-017188",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-03-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "TDV'ye göre Agadez'in Fransız işgalinden kurtulması 1 Aralık 1916 - 3 Mart 1917 arasında sürdü; 3 Mart 1917'de Fransız denetimi yeniden kuruldu. Zinder'den gelen büyük Fransız kuvveti garnizonu kuşatmadan kurtardı; ardından Agadez ve Ingall'de yaklaşık 130 kişi idam edildi."
+  },
+  {
+   "kimlik": "m-009462",
+   "dosya": "data/kronoloji_cok_afrika.js",
+   "t": "1430-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "TDV'ye göre Mali Sultanlığı XIV. yüzyılın sonlarından itibaren dağılmaya başlamış, Tevârikler'in 1430'da Tinbüktü, Velâte, Aravuan ve Gao'yu ele geçirmesiyle Sahra ticaret hattındaki şehirlerini yitirmiştir. Bölgede egemenliği sonradan Songay Sultanlığı devralacaktır."
+  },
+  {
+   "kimlik": "m-012757",
+   "dosya": "data/kronoloji_cok_afrika.js",
+   "t": "1674-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "XVII. yüzyılda Moritanya toprakları Tagant ve Hoz'un bir bölümü hariç Mısır'dan gelip yerleşen Benî Ma'kıl'in Hassânî koluna geçmiştir. Kuzeyden gelen Pöl baskısı karşısında Berberîler'in dinî lideri Nâsırüddin Avbek cihad ilân etmiş, ancak 1674'te Tin Yifdad (Ten-Yefdad) savaşında öldürülmüş, Zaviye (Sanhâce) kabileleri yenilmiştir. Sonraki yüzyıllarda Trarza, Brakna ve Adrar'daki Hassânî emirlikleri bölgenin siyasî sahibi olmuştur."
+  },
+  {
+   "kimlik": "m-008199",
+   "dosya": "data/kronoloji_cok_derin_asya_afrika_1024.js",
+   "t": "1332-01-01",
+   "silindi": true,
+   "kalan": "m-008197"
+  },
+  {
+   "kimlik": "m-009293",
+   "dosya": "data/kronoloji_cok_derin_asya_afrika_1024.js",
+   "t": "1415-01-01",
+   "silindi": true,
+   "kalan": "m-009292"
+  },
+  {
+   "kimlik": "m-008112",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "1324-01-01",
+   "silindi": true,
+   "kalan": "m-008109"
+  },
+  {
+   "kimlik": "m-016506",
+   "dosya": "data/kronoloji_cok_ince_bati_afrika.js",
+   "t": "1896-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Teğmenler Paul Voulet ve Julien Chanoine küçük bir Fransız kolunu Bandiagara'dan Mossi ülkesine yürüttü; kol Eylül 1896'da Vagadugu'ya (Ouagadougou) girerek Mossi krallığının siyasî bağımsızlığına son verdi."
+  },
+  {
+   "kimlik": "m-016215",
+   "dosya": "data/kronoloji_cok_ince_bati_afrika.js",
+   "t": "1881-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1880'den itibaren iç bölgeleri işgale başlayan Fransızlar'ın Jean Marie Bayol'un misyonu, 1881'de Futa Calon imamı ile bir himaye antlaşması imzalayıp kıyıdan Nijer'e uzanacak bir demiryolunun imtiyazını aldı. Fransızlar bu yolla sahildeki nüfuz alanlarını içerilere genişletmeyi planlıyordu. Almami İbrâhîm Sorî ile yapılan antlaşmanın Fransızca metni Fransız himayesi ve ticarette inhisar öngörürken Arapça metinde yalnız «yakın ittifak» vardı."
+  },
+  {
+   "kimlik": "m-014476",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1805-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "TDV'ye göre Vedây sultanları içinde kurucu Abdülkerîm'den sonra en etkili isim 1805-1813 yılları arasında hüküm süren Abdülkerîm Sâbûn kabul edilir. Kuzeyde yeni bir ticaret yolu açtı, kendi adına para bastırdı ve Osmanlı'dan askerî eğitmen getirtti."
+  },
+  {
+   "kimlik": "m-015207",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1835-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "TDV'ye göre 1835'te tahta geçen Muhammed eş-Şerîf Vedây'ın en önemli sultanlarından kabul edilir; Bornu ordusunu geri püskürtüp Kukava'yı ele geçirdi, Bagirmi'yi de hâkimiyetine alarak ülkenin sınırlarını Şari nehrine kadar genişletti. Aynı yıl Trablusgarp'ın yeniden Osmanlı merkezî idaresine bağlanmasıyla Vedây'ın Osmanlı Devleti ile ilişkileri gelişti. Britannica da Ebîşe-Bingazi kervan yolunu güvenli kılan güçlü kolaklar dizisini eş-Şerîf'le (1835-1858) başlatır."
+  },
+  {
+   "kimlik": "m-943179",
+   "dosya": "data/kronoloji_cok_libya.js",
+   "t": "1350-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "On dördüncü yüzyıl ortasında el-Ömerî, Kanem ülkesinin Mısır yönünde Fizan'ın kuzeydoğusundaki Zella'da başladığını yazdı. Bu tarihten sonra Kanem'in Fizan'ı denetlediğini gösteren tanık yoktur; bölgede bağımsız devletler vardı."
+  },
+  {
+   "kimlik": "m-016301",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1884-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kamerun kıyısındaki yerel yöneticilerle Alman hükümeti arasında Temmuz 1884'te himaye antlaşması imzalandı; Alman Kamerunu (1884–1916) böylece başladı."
+  },
+  {
+   "kimlik": "m-016750",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1908-11-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "II. Leopold'ün şahsî mülkü olan Kongo Serbest Devleti 15 Kasım 1908'de Belçika tarafından sömürge olarak ilhak edildi; Belçika Kongosu 30 Haziran 1960'a dek sürdü."
+  },
+  {
+   "kimlik": "m-017612",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1920-12-17",
+   "silindi": true,
+   "kalan": "m-017609"
+  },
+  {
+   "kimlik": "m-017701",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1922-07-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "20 Temmuz 1922'de Milletler Cemiyeti Konseyi B-tipi mandaları onayladı: Alman Doğu Afrikası'nın büyük kısmı İngiltere'ye (Tanganyika), Ruanda-Urundi Belçika'ya, Togo Fransa ve İngiltere'ye verildi. TDV Togo maddesi de mandaların 1922'de onaylandığını yazar."
+  },
+  {
+   "kimlik": "m-016701",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1906-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Agadez'i işgal etti — Aïr Tuareg sultanlığı bağımsızlığını yitirdi",
+   "d": "Fransızlar 1906'da Agadez'i işgal ederek halkın Osmanlı Devleti ile irtibatını kesti; Tevârikler Mart 1917'de şehri kısa süre geri aldı ama Fransız kuvvetlerince bastırıldı."
+  },
+  {
+   "kimlik": "m-016593",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1900-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Buganda toprakları, İngilizlerle yapılan 1900 antlaşmasıyla resmen sömürgeleştirildi",
+   "d": "1900 antlaşmasıyla Buganda toprakları resmen sömürgeleştirildi; krallık kurumları himaye altında sürdü, 24 Mayıs 1966'da II. Mutesa'nın sürgünüyle lağvedildi (1993'te yeniden kuruldu)."
+  },
+  {
+   "kimlik": "m-016640",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1902-05-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "31 Mayıs 1902'de imzalanan barışla İkinci Boer Savaşı bitti; Pretoria'daki metinle Bur kuvvetleri silah bırakmayı ve Kral VII. Edward'ı meşru hükümdar olarak tanımayı kabul etti; Bur cumhuriyetlerinin bağımsızlığı sona erdi ve iki ülke İngiliz idaresine geçti; 31 Mayıs 1910'da Güney Afrika Birliği kuruldu."
+  },
+  {
+   "kimlik": "m-018601",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1952-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ekim 1952'de Kenya sömürge yönetimi olağanüstü hâl ilan etti ve Jomo Kenyatta ile KAU yöneticilerini tutukladı. ABD Dışişleri belgesi (24 Ekim 1952 tarihli not) «the three days since the declaration of the State of Emergency» der — ilan Ekim 1952'nin üçüncü haftasındadır."
+  },
+  {
+   "kimlik": "m-018858",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1994-03-01",
+   "silindi": true,
+   "kalan": "m-018859"
+  },
+  {
+   "kimlik": "m-016525",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1896-09-01",
+   "silindi": true,
+   "kalan": "m-016526"
+  },
+  {
+   "kimlik": "m-007723",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1285-01-01",
+   "silindi": true,
+   "kalan": "m-007719"
+  },
+  {
+   "kimlik": "m-008200",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1332-01-01",
+   "silindi": true,
+   "kalan": "m-008197"
+  },
+  {
+   "kimlik": "m-009295",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1415-01-01",
+   "silindi": true,
+   "kalan": "m-009292"
+  },
+  {
+   "kimlik": "m-009299",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1415-01-02",
+   "silindi": true,
+   "kalan": "m-009292"
+  },
+  {
+   "kimlik": "m-010865",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1529-03-09",
+   "silindi": true,
+   "kalan": "m-010864"
+  },
+  {
+   "kimlik": "m-011099",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1543-02-21",
+   "silindi": true,
+   "kalan": "m-011097"
+  },
+  {
+   "kimlik": "m-011676",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1579-12-13",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Hızır Paşa'nın Habeş beylerbeyi olması ve Arkiko'yu kurtarması"
+  },
+  {
+   "kimlik": "m-016354",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1887-01-01",
+   "silindi": true,
+   "kalan": "m-039137"
+  },
+  {
+   "kimlik": "m-016397",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1889-05-02",
+   "silindi": true,
+   "kalan": "m-200189"
+  },
+  {
+   "kimlik": "m-016514",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1896-03-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1895'te saldırıya geçen İtalyanlar, Rusların silâhlandırdığı Etiyopyalılar karşısında ağır bir yenilgiye uğradılar. Adva, bir Afrika devletinin bir Avrupa ordusunu meydan savaşında yendiği tek büyük örnek olarak Afrika'nın paylaşılması çağının istisnasıdır."
+  },
+  {
+   "kimlik": "m-017230",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1916-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İslâmiyet'i benimsemesi ve Somali'de İngilizlere karşı savaşan Muhammed Abdullah Hasan'la ittifak yapması gibi sebeplerle Batılı çevrelerin düşmanlığını üzerine çeken Lidj Yassou 1916'da tahttan indirildi; yerine Menelik'in kızı Zaoditou çıkarıldı, Ras Makonnen'in oğlu Ras Tafari kral nâibi ve veliaht tayin edildi. Bu tarih, Etiyopya'da bir müslüman hükümdar ihtimalinin kapandığı andır."
+  },
+  {
+   "kimlik": "m-010334",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1500-01-01",
+   "silindi": true,
+   "kalan": "m-010326"
+  },
+  {
+   "kimlik": "m-008913",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1390-01-01",
+   "silindi": true,
+   "kalan": "m-008908"
+  },
+  {
+   "kimlik": "m-007879",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1300-01-01",
+   "silindi": true,
+   "kalan": "m-007870"
+  },
+  {
+   "kimlik": "m-039137",
+   "dosya": "data/kronoloji_habesistan_a.js",
+   "t": "1887-01-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "25 Ocak 1887'de Saati'ye saldırıp püskürtülen Ras Alula'nın Habeşlileri, ertesi gün Dogali köyü yakınında Albay De Cristoforis komutasındaki 524 kişilik İtalyan müfrezesini sardı; mühimmat bitince kuvvet yerinde yok edildi. İtalya'da hükümet düştü, meclis ek ödenek verip Eritre'ye takviye gönderilmesini onayladı. TDV'ye göre çatışma, Tigre'ye giden İtalyan heyetinin hapsedilmesi ve onu kurtarmaya giden birliğin yenilmesiyle büyüdü; İtalyanlar bunun üzerine 18.000 kişilik bir ordu hazırladı."
+  },
+  {
+   "kimlik": "m-039121",
+   "dosya": "data/kronoloji_ingiltere_birlesik2.js",
+   "t": "1879-07-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Chelmsford 5.000 kişilik ordusunu Ulundi'de Cetshwayo'nun başkenti karşısında kare düzeninde dizdi; yaklaşık 6.000 Zulu öldü, Britanya 10 ölü ve 87 yaralı verdi. Cetshwayo savaştan sonra kaçak düştü; Ağustos 1879'da yakalandı. Krallık dağıtılıp şefliklere bölündü; resmî ilhak ancak 1887'de oldu."
+  },
+  {
+   "kimlik": "m-039166",
+   "dosya": "data/kronoloji_ingiltere_birlesik2.js",
+   "t": "1902-05-31",
+   "silindi": true,
+   "kalan": "m-016640"
+  },
+  {
+   "kimlik": "m-011816",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1591-03-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fas'ın Sâdî sultanı Ahmed el-Mansûr'un ateşli silahlarla donanmış ordusu Tondibi'de Batı Afrika'nın en büyük gücü Songhay İmparatorluğu'nu yıktı ve Timbuktu dahil Sudan bölgesini fethetti; trans-Sahra altın ve köle ticaretinin denetimi el değiştirdi, Songhay'ın çöküşü bölgenin siyasi haritasını yeniden çizdi."
+  },
+  {
+   "kimlik": "m-017609",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1920-12-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya'nın Versay Antlaşması madde 119 ile deniz aşırı topraklarından feragat etmesinin ardından, eski Alman Güneybatı Afrikası (Caprivi Şeridi dahil) Milletler Cemiyeti Konseyi kararıyla Güney Afrika Birliği'ne C-tipi manda olarak verildi. Caprivi Şeridi'nin Bechuanaland/Angola/Kuzey Rodezya ile sınırları 1890/1886 Anglo-Alman ve Alman-Portekiz antlaşmalarından beri aynı kaldı; değişen yalnız egemen taraftı (Almanya → Güney Afrika Birliği mandası). Bu kararla Güneybatı Afrika’nın şehirleri (Vindhuk, Keetmanshoop, Lüderitz, Tsumeb, Rundu vd.) Güney Afrika Birliği’nin C-tipi mandasına geçti. Bölge 9 Temmuz 1915'ten beri Güney Afrika işgalindeydi; Güney Afrika yönetimi Namibya'nın 21 Mart 1990'daki bağımsızlığına kadar sürdü."
+  },
+  {
+   "kimlik": "m-017699",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1922-07-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1916'daki Belçika askerî işgalinin ve 1919 Orts-Milner anlaşmasıyla belirlenen geçici hattın (22 Mart 1921'de Usui/Ujiji/Gisaka/Buguki devirleriyle güncellenen) ardından, Ruanda-Urundi 20 Temmuz 1922'de Milletler Cemiyeti Konseyi'nce Belçika'ya B-mandası olarak resmen verildi. Kesin sınır demarkasyonu bu tarihte hâlâ tamamlanmamıştı — nihaî protokol ancak 5 Ağustos 1924'te Kigoma'da imzalandı."
+  },
+  {
+   "kimlik": "m-017750",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1923-09-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1889'dan beri Britanya Güney Afrika Şirketi'nin (BSAC) tüzüklü şirket idaresi altında yönetilen Güney Rodezya, 1922 halkoylamasının ardından 12 Eylül 1923'te doğrudan Britanya Tacı'na ilhak edildi; 1 Ekim 1923'te öz-yönetimli koloni statüsü yürürlüğe girdi. Mozambik ile sınır (1891 Anglo-Portekiz Antlaşması hattı) hiç değişmedi — yalnız Rodezya tarafının idarî kimliği değişti."
+  },
+  {
+   "kimlik": "m-016327",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1885-04-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Berlin Konferansı'nın (Kasım 1884-Şubat 1885) hemen ardından, Almanya ve Britanya Gine Körfezi'nin iç kesimindeki nüfuz alanlarını Rio del Rey'den başlayan bir hatla ayırdı. Bu, Alman Kamerunu ile İngiliz Nijerya'sı arasındaki sınırın ilk yazılı temeliydi; 1890'da provizyonel bir çizgiye, 1893'te Çad Gölü'ne kadar uzatılan bir hatta dönüştü, nihaî demarkasyon ancak 1913'te (Yola-deniz) geldi. Öncesinde (1878-1885) bu sınır yoktu — Almanya henüz Kamerun'da koloni ilan etmemişti (ilan 14 Temmuz 1884)."
+  },
+  {
+   "kimlik": "m-016584",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1899-11-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "14 Kasım 1899 tarihli İngiliz-Alman sözleşmesinin I. ve II. maddeleriyle Altın Sahili ile Togo arasındaki tarafsız bölgenin doğu yarısı Almanya'ya, batı yarısı İngiltere'ye bırakıldı; V. madde kuzey sınırını tanımladı. Dagbon'un başkenti Yendi bu paylaşımla Alman Togosu'nda kaldı; bölge 1914'te İngiliz işgaline girdi. Aynı gün imzalanan anlaşma Samoa konusunu da içerir."
+  },
+  {
+   "kimlik": "m-200189",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1889-05-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "2 Mayıs 1889'da Uccialli ordugâhında imzalanan antlaşmanın III. maddesi İtalya-Habeşistan sınırının yaylayı izleyeceğini, Afrafali'den başlayarak Halai, Soganeiti ve Asmara köylerinin ve Bogos yönünde Adi Nefas ile Adi Johannes'in İtalyan sınırı içinde kalacağını belirledi. Antlaşmayı, İtalyanların yanlarına çekmeye çalıştığı Şüve Kralı Menelik imzaladı; TDV'ye göre Masavva'dan Keselâ'ya uzanan bir çizginin kuzeyindeki topraklar İtalya'ya bırakıldı. Amharca ve İtalyanca metinler arasındaki fark, yani İtalya'nın himaye iddiası, Adva Savaşı'na giden yolu açtı. Antlaşma 26 Ekim 1896 Addis Ababa Antlaşması'nın II. maddesiyle feshedildi; aynı antlaşma Mareb-Belesa-Muna hattını geçici sınır yaptı."
+  },
+  {
+   "kimlik": "m-200236",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1913-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ocak 1913'te Seyyid Muhammed Abdullah Hasan karargâhını Nogal vadisindeki Gerrowei'den Taleh'e taşıdı; Taleh, 1920'deki çöküşüne dek Derviş hareketinin merkezi kaldı ve Yemenli ustalara büyük bir kale yaptırıldı. İngiliz yönetimi Mart 1910'dan beri iç bölgeyi boşaltıp kıyıya çekilmişti."
+  },
+  {
+   "kimlik": "m-572032",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1861-03-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "El-Hâc Ömer’in birlikleri 1861 başlarında Segu’ya girdi ve buradaki Bambara krallığına son verdi."
+  },
+  {
+   "kimlik": "m-572033",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1897-02-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Genel vali Gallieni kraliçe III. Ranavalona’yı tahttan indirip sürgüne gönderdi ve krallığa son verdi."
+  },
+  {
+   "kimlik": "m-945114",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1896-06-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiliz Dışişleri'nin ilanıyla Unyoro (Bunyoro) ile Uganda ve Unyoro'nun batısındaki İngiliz nüfuz alanı himaye sınırlarına katıldı. Krallıklar himaye içinde sürdü. Nkore (Ankole), Toro ve Busoga da böylece himaye alanına girdi."
+  },
+  {
+   "kimlik": "m-945127",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1915-06-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Cunliffe komutasındaki İngiliz-Fransız kuvveti karşısında Garua garnizonu 10 Haziran 1915 akşamı koşulsuz teslim oldu. Kasabanın idaresini Fransız Albay Brisset üstlendi. 29-30 Ağustos 1914 gecesi yapılan ilk İngiliz saldırısı püskürtülmüştü."
+  },
+  {
+   "kimlik": "m-008910",
+   "dosya": "data/kronoloji_sinir_amerika_afrika3_1024.js",
+   "t": "1390-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Maghan III'ün 1390'daki saltanat başlangıcı İbn Haldun'un Berberîler Tarihi'nde geçer."
+  },
+  {
+   "kimlik": "m-007718",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1285-01-01",
+   "silindi": true,
+   "kalan": "m-007719"
+  },
+  {
+   "kimlik": "m-007870",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1300-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Geleneğe göre Kintu hanedanı Buganda Krallığı'nı kurdu. Viktorya Gölü'nün kuzeybatı kıyısındaki bu krallık, kabaka adlı hükümdarı ve klan temelli idarî düzeniyle Büyük Göller bölgesinin en örgütlü siyasî yapısı hâline geldi."
+  },
+  {
+   "kimlik": "m-008197",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1332-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Negus Amda Sion (Gabra Maskal, 1312-1344) müslümanlara saldırarak Zeyla' ile Evfât topraklarının büyük bir kısmını ele geçirdi. Bölgenin İslâm emirliklerini denize bağlayan büyük liman böylece hıristiyan krallığın eline geçti; İslâmiyet Etiyopya'da onun döneminde zayıfladı. Taddesse Tamrat'a göre sefer dizisi Evfât (İfat) sultanı Hakk ad-Din'i yenilgiye uğratıp sultanlığı vergiye bağladı."
+  },
+  {
+   "kimlik": "m-008908",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1390-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Minjo hanedanı Kaffa Krallığı'nı kurdu (gelenek)",
+   "d": "Geleneğe göre Kaffa Krallığı'nı Minjo hanedanı kurdu. Gibe nehri havzasının güneyindeki bu krallık, kendi kralı (tato) ve yedi kişilik danışma meclisiyle (mikrecho) Habeş yaylasından bağımsız gelişen bir siyasî yapıydı; ülke, kahve bitkisinin anavatanıdır."
+  },
+  {
+   "kimlik": "m-009289",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1415-01-01",
+   "silindi": true,
+   "kalan": "m-009292"
+  },
+  {
+   "kimlik": "m-010289",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1498-01-01",
+   "silindi": true,
+   "kalan": "m-010295"
+  },
+  {
+   "kimlik": "m-010326",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1500-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ecuran (Ajuran) Sultanlığı, güney Somali kıyısında ve Şebelle vadisinde hâkimiyet kurdu. Kuyu ve sulama düzeniyle iç bölgeleri örgütleyen bu yapı, Makdişu şehir sultanlığının yerini aldı."
+  },
+  {
+   "kimlik": "m-010864",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1529-03-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ahmed el-Mücâhid (Ahmed Gran, İmam Ahmed b. İbrahim el-Gazi) önderliğindeki Adal ordusu, İmparator Lebna Dengel'in seferber ettiği kalabalık Habeş ordusunu Şimbra Kure'de yendi; bu zaferle başlayan istila 1543'e kadar imparatorluğun büyük bölümünü Adal'ın eline geçirecekti."
+  },
+  {
+   "kimlik": "m-011097",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1543-02-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Habeşistan'ın geri kalanını da almak isteyen Ahmed el-Mücâhid (Ahmed Gran), ordusunu yeterince takviye etmeden giriştiği ikinci savaşta Tana gölü civarındaki Wayna (Woina) Daga'da, Portekiz'den gelen silah ve asker desteğiyle güçlenen Habeş ordusuna yenildi ve öldürüldü. Adal istilası çöktü, Habeşistan bağımsızlığını korudu ve İslâmiyet'in buradaki siyasî yayılışı durdu."
+  },
+  {
+   "kimlik": "m-018217",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1941-11-27",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Gondar'ın teslimiyle İtalyan Doğu Afrikası'nın son direniş noktası düştü, Habeşistan toprakları İtalyan idaresinden çıktı",
+   "d": "Yaklaşık yedi aylık kuşatmanın ardından General Guglielmo Nasi komutasındaki İtalyan garnizonu Gondar'da İngiliz/Commonwealth ve Etiyopya birliklerine teslim oldu; böylece Doğu Afrika harekâtı sona erdi. Mayıs 1941'de Haile Selassie Addis Ababa'ya dönmüştü, Gondar'ın düşmesiyle Etiyopya'nın tamamı İtalyan egemenliğinden çıktı. Eritre ve Somali hukuken İtalya'nın sömürgesi olarak kaldı, İngiliz askerî idaresinde bulunuyordu."
+  },
+  {
+   "kimlik": "m-018604",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1953-08-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güney Rodezya, Kuzey Rodezya ve Nyasaland'ı birleştiren federasyon 1 Ağustos 1953'te yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-018628",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1957-03-06",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Gana bağımsızlığını kazandı; İngiliz Altın Sahili, Ashanti ve Kuzey Toprakları (Kumasi, Cape Coast, Akra) yeni devlete geçti"
+  },
+  {
+   "kimlik": "m-018643",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-04-27",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız Togosu (Notse) bağımsız Togo Cumhuriyeti oldu",
+   "d": "Fransız BM vesayeti altındaki Togo 27 Nisan 1960'ta Sylvanus Olympio önderliğinde bağımsız oldu."
+  },
+  {
+   "kimlik": "m-018644",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-06-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Mali Federasyonu (Sudan ve Senegal: Dakar, Bamako, Gao, Segu) Fransa'dan tam bağımsızlık kazandı",
+   "d": "Fransız Sudanı ile Senegal'in kurduğu Mali Federasyonu 20 Haziran 1960'ta tam bağımsızlık kazandı (Fransız Topluluğu içinde devir anlaşmaları 4 Nisan 1960'ta imzalanmıştı). Federasyon 20 Ağustos 1960'ta Senegal'in ayrılmasıyla dağıldı. Bu bağımsızlıkla Senegal (Podor, Bakel, Rufisque, Gore vd.) ve Fransız Sudanı (Timbuktu, Cenne, Kayes, Mopti, Sikasso vd.) şehirleri Mali Federasyonu’na geçti. Bağımsızlık Dakar'da ilan edildi."
+  },
+  {
+   "kimlik": "m-018646",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-06-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Britanya Somali Koruması (Berbera, Hargeysa, Burao, Zeyla) bağımsız Somaliland Devleti oldu",
+   "d": "Britanya Somaliland Koruması 26 Haziran 1960'ta bağımsızlık kazandı; beş gün sonra İtalyan Somalisi ile birleşti. Bu bağımsızlıkla Britanya Somalilandı’nın şehirleri (Borama, Erigavo, Lasanod, Bulhar, Şeyh vd.) bağımsız Somaliland Devleti’ne geçti."
+  },
+  {
+   "kimlik": "m-018647",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-06-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Belçika Kongosu (Matadi, Boma, Kisangani, Kindu, Bandundu) bağımsız Kongo Cumhuriyeti oldu",
+   "d": "Belçika Kongosu 30 Haziran 1960'ta bağımsız oldu; Joseph Kasa-Vubu cumhurbaşkanı, Patrice Lumumba başbakan oldu. Bu bağımsızlıkla Belçika Kongosu’nun bütün şehirleri (Mbandaka, Bukavu, Kikwit, Kolvezi, Kalemie vd.) Kongo Cumhuriyeti’ne geçti."
+  },
+  {
+   "kimlik": "m-018649",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-07-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Somaliland (Hargeysa, Berbera, Burao) İtalyan Somalisi ile birleşip Somali Cumhuriyeti'ni oluşturdu",
+   "d": "26 Haziran 1960'ta bağımsız olan Somaliland, 1 Temmuz 1960'ta eski İtalyan Somalisi ile birleşti; Somali Cumhuriyeti kuruldu."
+  },
+  {
+   "kimlik": "m-018650",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-07-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kongo'nun 30 Haziran 1960 bağımsızlığından on bir gün sonra Moise Tshombe Katanga'nın bağımsızlığını ilan etti. Merkezler Elisabethville (Lubumbashi) ve Jadotville (Likasi)."
+  },
+  {
+   "kimlik": "m-018652",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız Nijeri (Zinder, Bilma, Tahoua, Say) bağımsız Nijer Cumhuriyeti oldu",
+   "d": "Nijer 3 Ağustos 1960'ta Fransa'dan bağımsız oldu; Hamani Diori ilk başkan. Bu olayla Arlit, Fachi, In Gall, Filingue, Nguigmi, Tillaberi, Madaoua, Tera, Goure ve Birni-N'Konni (Nijer) Nijer idaresine geçti."
+  },
+  {
+   "kimlik": "m-018654",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız Yukarı Voltası (Vagadugu, Bobo-Diulasso, Dori) bağımsız Yukarı Volta oldu",
+   "d": "Yukarı Volta (bugünkü Burkina Faso) 5 Ağustos 1960'ta bağımsız oldu. Bu olayla Vahiguya (Yatenga), Fada Ngurma (Gurma) ve Tenkodogo (Yukarı Volta) Yukarı Volta idaresine geçti."
+  },
+  {
+   "kimlik": "m-018655",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-07",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız Fildişi Sahili (Abidjan bölgesi, Buake, Daloa, Man) bağımsız Fildişi Sahili Cumhuriyeti oldu",
+   "d": "Fildişi Sahili 7 Ağustos 1960'ta Félix Houphouët-Boigny önderliğinde bağımsız oldu. Bu olayla Odienne, Buna (Bouna), Kong, Bondugu (Gyaaman), Seguela, Assinie ve Sassandra (Fildişi Sahili) Fildişi Sahili idaresine geçti."
+  },
+  {
+   "kimlik": "m-018656",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız Çadı (Ndjamena, Abeşe, Sarh, Mundu) bağımsız Çad Cumhuriyeti oldu",
+   "d": "Çad 11 Ağustos 1960'ta François Tombalbaye önderliğinde Fransa'dan bağımsız oldu. Bu bağımsızlıkla Çad’ın şehirleri (Abeşe, Faya-Largeau, Bardaî, Ati, Am Timan vd.) Fransa’dan Çad Cumhuriyeti’ne geçti."
+  },
+  {
+   "kimlik": "m-018657",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız Orta Afrika (Bangui, Bambari, Bria) bağımsız Orta Afrika Cumhuriyeti oldu",
+   "d": "Ubangi-Şari, Orta Afrika Cumhuriyeti adıyla 13 Ağustos 1960'ta bağımsız oldu. Bu olayla Birao, Uanda-Calle, Ndele (Dâru'l-Kûtî), Batangafo, Kaga-Bandoro, Bossangoa, Buar (Bouar), Obo, Zemio, Rafai ve Bangassu (Orta Afrika Cumhuriyeti (Ubangi-Şari)) Orta Afrika Cumhuriyeti idaresine geçti."
+  },
+  {
+   "kimlik": "m-018661",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız Gabonu (Librevil, Lambarene, Fransvil) bağımsız Gabon Cumhuriyeti oldu",
+   "d": "Gabon 17 Ağustos 1960'ta Léon M'ba önderliğinde Fransa'dan bağımsız oldu. Bu olayla Ogooué havzası, Makoku (Makokou), Muila (Mouila) ve Cibanga (Gabon) Gabon idaresine geçti."
+  },
+  {
+   "kimlik": "m-018662",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Senegal (Dakar, Rufisque, Gore, Podor) Mali Federasyonu'ndan ayrılıp bağımsızlığını ilan etti",
+   "d": "19 Ağustos krizinin ardından Senegal Ulusal Meclisi 20 Ağustos 1960'ta federasyondan ayrılıp bağımsızlığını ilan etti; karar aynı gün BM Genel Sekreteri'ne iletildi. Bu olayla Nder (Valo), Linguère (Colof), Mbul (Kayor), Bakel, Bulebane (Bundu), Diahav (Sine) ve Kahone (Salum) (Senegal Cumhuriyeti) Senegal idaresine geçti."
+  },
+  {
+   "kimlik": "m-018665",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-11-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransız Batı Afrikası'nın bir parçası olan Moritanya, 28 Kasım 1960'ta tam bağımsız oldu; Moktar Ould Daddah devlet başkanı oldu. Nouakchott başkent olarak kuruldu. Bu olayla Râşid (Tagant) ve Butilimit (Moritanya) Moritanya idaresine geçti."
+  },
+  {
+   "kimlik": "m-018671",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1961-10-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Güney Kamerun (İngiliz mandası) Kamerun Cumhuriyeti ile birleşip Kamerun Federal Cumhuriyeti'ni kurdu.",
+   "d": "1961 plebisiti sonucu Güney Kamerun 1 Ekim 1961'de eski Fransız Kamerunu ile federasyon kurdu; Kuzey Kamerun ise Haziran 1961'de Nijerya'ya katılmayı seçti."
+  },
+  {
+   "kimlik": "m-018672",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1961-12-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "BM vesayet topraklarından Tanganyika 9 Aralık 1961'de bağımsız oldu; Julius Nyerere başbakandı. Zanzibar bu devrin dışında kaldı ve ayrı bir sultanlık olarak 10 Aralık 1963'te bağımsızlaştı."
+  },
+  {
+   "kimlik": "m-018677",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "UNGA Res. 1746 (XVI) uyarınca Belçika vesayetindeki Ruanda-Urundi 1 Temmuz 1962'de iki bağımsız devlete ayrıldı; Burundi Krallığı Mwami Mwambutsa IV ile kuruldu. Bu olayla Bucumbura (Ruanda-Urundi vesayet toprağı (Burundi)) Burundi Krallığı idaresine geçti. Başbakan André Muhirwa'ydı."
+  },
+  {
+   "kimlik": "m-018678",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1 Temmuz 1962'de Ruanda, Belçika vesayetinden bağımsız cumhuriyet oldu (Grégoire Kayibanda)."
+  },
+  {
+   "kimlik": "m-018686",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-11-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kasım 1962'de Eritre Meclisi federasyonun feshini oybirliğiyle (43-0) kabul etti ve Eritre Habeşistan'ın bir eyaleti oldu; oylama baskı ve rüşvet iddialarıyla anılır. Haile Selassie'nin onayı 15 Kasım tarihlidir. Bu kararla Eritre'nin tamamı — Dahlak, Arkîko, Zula, Adi Kayh, Ğındâ, Debârve ve Adi Kuala — Habeşistan'ın eyaleti oldu."
+  },
+  {
+   "kimlik": "m-018687",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1963-01-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "BM'nin Grandslam harekâtının ardından Moïse Tşombe başkanlığındaki Katanga Bakanlar Kurulu, Kolwezi'den Ağustos 1962 Thant Planı uyarınca Katanga'nın Kongo Cumhuriyeti'ne yeniden katılmasını kabul ettiğini açıkladı. Elisabethville (Lubumbashi), Jadotville (Likasi) dahil Katanga topraklarının merkezî hükûmete devri bu açıklamayla başladı; ayrılık 11 Temmuz 1960'tan 14 Ocak 1963'e sürdü (resmî tamamlanış 17 Ocak diye de verilir)."
+  },
+  {
+   "kimlik": "m-018691",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1963-12-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Britanya, Zengibar Sultanlığı'na tam bağımsızlık verdi; Sultan Cemşid anayasal hükümdar oldu. Devlet Unguja ve Pemba adalarını (Çake Çake dahil) kapsıyordu."
+  },
+  {
+   "kimlik": "m-018694",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1963-12-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1 Ağustos 1953'te Güney Rodezya, Kuzey Rodezya ve Nyasaland'dan kurulan federasyon 31 Aralık 1963'te sona erdi. Lusaka (Kuzey Rodezya) ve Bulawayo (Güney Rodezya) kendi bölgelerinin idaresine döndü. Kuzey Rodezya (Zambiya) ile Nyasaland (Malavi) bağımsızlığa yöneldi."
+  },
+  {
+   "kimlik": "m-018695",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1964-01-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "John Okello önderliğindeki silahlı isyancılar 12 Ocak 1964 sabahı Unguja'da polis karakollarını ve radyoyu ele geçirdi; Sultan Cemşid ve kabinesi Seyyid Halife yatıyla adadan kaçtı, Abeid Karume devlet başkanı oldu. Sultanlık sona erdi, Pemba da yeni Zengibar halk cumhuriyetine dahil oldu. Bu olayla Zanzibar (Zengibar) (Zengibar Sultanlığı) Zengibar Halk Cumhuriyeti idaresine geçti."
+  },
+  {
+   "kimlik": "m-018706",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-09-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bechuanaland Botsvana adıyla bağımsız oldu (Maun, Serowe, Kanye, Molepolole vb.)",
+   "d": "Botswana Independence Act 1966 ile himaye sona erdi; Botsvana Seretse Khama önderliğinde bağımsız cumhuriyet oldu. Bu olayla Toteng, Ganzi (Ghanzi), Palapye, Şoşong (Shoshong), Kang, Tshane, Moçudi (Kgatla) ve Tsabong (Bechuanaland Protektorası) Botsvana idaresine geçti."
+  },
+  {
+   "kimlik": "m-018707",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-10-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Basutoland Lesoto Krallığı adıyla bağımsız oldu (Maseru, Thaba Bosiu)",
+   "d": "Lesotho Independence Act 1966 4 Ekim 1966'yı belirledi; Basutoland kolonisi bağımsız Lesoto Krallığı oldu, ABD aynı gün Maseru'da elçilik açtı. II. Moshoeshoe kral, Leabua Jonathan başbakan oldu."
+  },
+  {
+   "kimlik": "m-018708",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-11-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Başbakan Michel Micombero yurtdışındaki genç mwami Ntare V'i darbeyle devirdi, monarşiyi kaldırıp ilk cumhurbaşkanı oldu."
+  },
+  {
+   "kimlik": "m-018711",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-05-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Doğu Bölgesi askerî valisi Yarbay Odumegwu Ojukwu, danışma meclisinin 26 Mayıs kararına dayanarak Doğu Bölgesi'nin bağımsız Biafra Cumhuriyeti olduğunu ilan etti. Enugu başkent oldu; Umuahia, Aba ve Owerri de ilan edilen devletin toprağındaydı. Nijerya merkezî hükûmeti ayrılığı tanımadı. Bu olayla Nri (Agukwu Nri) (Doğu Nijerya) Biafra idaresine geçti."
+  },
+  {
+   "kimlik": "m-018713",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-10-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Federal ordu 12 Eylül'de Nsukka'dan başlattığı ilerleyişin sonunda 4 Ekim 1967'de Biafra'nın başkenti Enugu'yu aldı. Bu, Biafra'nın bir şehir/başkent kaybıdır; devlet sona ermedi, Umuahia'da sürdü ve ancak Ocak 1970'te çöktü."
+  },
+  {
+   "kimlik": "m-018719",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1968-03-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mauritius, 12 Mart 1968'de Britanya'dan bağımsızlığını kazandı ve Commonwealth üyesi anayasal monarşi oldu; Port Louis başkent. Bu olayla Mahébourg ve Port Mathurin (Rodrigues) bağımsız Moritus'a geçti. Seewoosagur Ramgoolam başbakan oldu."
+  },
+  {
+   "kimlik": "m-018721",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1968-09-06",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Svaziland Britanya himayesinden bağımsız oldu (Lobamba)",
+   "d": "Swaziland Independence Act 1968: 6 Eylül 1968'de Svaziland himaye altındaki devlet olmaktan çıktı, Kraliçe'nin yetkisi sona erdi. II. Sobhuza devlet başkanı oldu."
+  },
+  {
+   "kimlik": "m-018723",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1968-10-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "BM baskısı ve BM gözetimindeki seçimlerin ardından Ekvator Ginesi 12 Ekim 1968'de İspanya'dan bağımsız oldu; Francisco Macías Nguema ilk devlet başkanı oldu. Malabo (Santa Isabel) ve Bata devletin başlıca kentleridir."
+  },
+  {
+   "kimlik": "m-018727",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1970-01-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ojukwu 11 Ocak'ta Fildişi Sahili'ne kaçtı; devlet başkanı vekili Philip Effiong 12 Ocak'ta teslimi duyurdu ve teslim belgesini 15 Ocak 1970'te Lagos'ta Yakubu Gowon'a sundu. Biafra sona erdi, Umuahia, Aba ve Owerri Nijerya'nın denetimine girdi."
+  },
+  {
+   "kimlik": "m-018744",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1975-01-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "15 Ocak 1975 Alvor Anlaşması 11 Kasım 1975 bağımsızlığını ve MPLA, UNITA, FNLA ve Portekiz'den oluşan ortak geçiş hükümetini öngördü; hükümet 31 Ocak 1975'te yemin etti."
+  },
+  {
+   "kimlik": "m-018750",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1975-07-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "30 Haziran 1975'te seçilen Ulusal Meclis, 5 Temmuz 1975'te Portekiz'den bağımsızlık belgelerini devraldı. Praia, Mindelo ve Sal adasındaki Espargos yeni devletin toprağıdır. Bu olayla Ribeira Grande (Cidade Velha, Santiago) (Yeşilburun) Yeşilburun idaresine geçti."
+  },
+  {
+   "kimlik": "m-018751",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1975-07-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ahmed Abdallah önderliğindeki Komor parlamentosu 6 Temmuz 1975'te Fransa'dan tek taraflı bağımsızlık kararı aldı; Mayotte vekilleri çekimser kaldı, Fransa üç adanın bağımsızlığını tanıdı, Mayotte'u bırakmadı. Moroni (Büyük Komor), Fomboni (Mohéli) ve Mutsamudu (Anjuan) devletin toprağıdır."
+  },
+  {
+   "kimlik": "m-018760",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1976-10-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güney Afrika, Transkei bantustanını 26 Ekim 1976'da bağımsız devlet ilan etti; ilk TBVC 'bağımsız' bantustanıydı. Yalnız Güney Afrika ve öteki bantustanlar tanıdı; 1994'te Güney Afrika'ya yeniden katıldı."
+  },
+  {
+   "kimlik": "m-018761",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1976-12-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Jean-Bédel Bokassa, imparatorluk anayasasının yürürlüğe girmesiyle 4 Aralık 1976'da Orta Afrika Cumhuriyeti'ni imparatorluk ve kendisini İmparator ilan etti (ayrıca Eylül 1976'da ad değişikliği yapılmıştı). Taç giyme töreni bir yıl sonra, 4 Aralık 1977'de yapıldı. Berbérati ve Bangassou imparatorluk topraklarındaydı."
+  },
+  {
+   "kimlik": "m-018763",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1977-12-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Status of Bophuthatswana Act uyarınca Bophuthatswana 6 Aralık 1977'de egemen ve bağımsız devlet sayıldı; Transkei'den sonra ikinci 'bağımsız' bantustandı. Yalnız Güney Afrika ve öteki bantustanlar tanıdı."
+  },
+  {
+   "kimlik": "m-018773",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-09-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güney Afrika 13 Eylül 1979'da Venda'yı bağımsız cumhuriyet ilan etti, Patrick Mphephu cumhurbaşkanı oldu. BM Güvenlik Konseyi kararı kınadı; yalnız Güney Afrika, Transkei ve Bophuthatswana tanıdı."
+  },
+  {
+   "kimlik": "m-018774",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-09-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransız birlikleri 20-21 Eylül 1979 gecesi Bangui'de Barracuda harekâtını yaptı; Bokassa devrildi, David Dacko yeniden devlet başkanı oldu ve cumhuriyet yeniden kuruldu, imparatorluk kalktı. BM devrilmeyi 21 Eylül 1979 olarak kaydeder. Berbérati ve Bangassou imparatorluktan Orta Afrika Cumhuriyeti'ne geçti."
+  },
+  {
+   "kimlik": "m-018778",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-12-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Britanya Güney Rodezya'nın yasal yönetimini 12 Aralık 1979'da Vali Lord Soames'in gelişiyle yeniden üstlendi; 1965'ten beri süren tek taraflı bağımsızlık sona erdi, geçiş dönemi seçimlere kadar sürdü. Bu devirde el değiştiren yerleşimler: Binga, Bulavayo, Danangombe (Rozvi), Gvanda, Gveru, Hvange, Khami, Salisbury (Harare). Zimbabve-Rodezya başkanlığı ve başbakanlığı kaldırıldı, ülke yeniden İngiliz sömürgesi sayıldı."
+  },
+  {
+   "kimlik": "m-018781",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1980-04-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Güney Rodezya bağımsız Zimbabve Cumhuriyeti oldu; Britanya Salisbury (Harare), Bulavayo ve çevresini devretti",
+   "d": "Britanya 18 Nisan 1980'de yönetimi Zimbabve hükûmetine devretti; Salisbury'nin adı 1982'de Harare oldu. Bağımsızlık Lancaster House Anlaşması'na dayandı. Robert Mugabe başbakan, Canaan Banana devlet başkanı oldu."
+  },
+  {
+   "kimlik": "m-018786",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1981-12-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ciskei 4 Aralık 1981'de Güney Afrika'nın dayatmasıyla nominal bağımsızlığa geçti; başkenti Bisho. Yalnız Güney Afrika ve diğer bantustanlar tanıdı, BM tanımadı (BM GA 31/6 A ilkesi)."
+  },
+  {
+   "kimlik": "m-018861",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1994-04-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "27 Nisan 1994'te geçici anayasanın yürürlüğe girmesi ve ilk çok ırklı seçimlerle bantustanlar kaldırıldı; Bophuthatswana Kuzey Batı Eyaleti'ne katıldı."
+  },
+  {
+   "kimlik": "m-018871",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1997-08-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Anjuan (Nzwani) halkı ve yerel liderler 3 Ağustos 1997'de Komor federal hükümetinden ayrılıp bağımsızlık ilan etti (Mohéli 11 Ağustos'ta izledi); merkez Mutsamudu. Fransa'ya katılma talebi reddedildi, OAU müzakere yürüttü."
+  },
+  {
+   "kimlik": "m-952129",
+   "dosya": "data/kronoloji_sinir_iberya3012.js",
+   "t": "1505-07-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Francisco de Almeida'nın filosu 22 Temmuz'da Kilve'ye vardı. Emîr görüşmeye gelmeyip anakaraya kaçınca 24 Temmuz sabahı beş yüz asker karaya çıktı. Şehir hemen hiç direnmeden alındı ve Santiago adlı bir kale yapıldı."
+  },
+  {
+   "kimlik": "m-952128",
+   "dosya": "data/kronoloji_sinir_iberya3012.js",
+   "t": "1505-09-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Pedro de Anaia'nın filosu 4 Eylül 1505'te Sofala'ya geldi. Anaia hükümdar Yusuf'la görüşerek nehir ağzında bir kale yaptırdı ve ilk kaptanı oldu. Amaç altın ticaretini denetlemekti. Kilve'de ise temmuz sonunda Francisco de Almeida'nın filosu bir kale kurmuştu."
+  },
+  {
+   "kimlik": "m-013341",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1723-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Asante İmparatorluğu Opoku Ware önderliğinde Bono-Manso'yu (Techiman kuzeyi) fethetti",
+   "d": "Asantehene Opoku Ware, Bono Devleti'nin başkenti Bono-Manso'yu 1722-1723'te ele geçirdi; Kitab Ghunja ve 1724 tarihli Hollanda Batı Hindistan Kumpanyası mektubu bu fethi doğrular. Kral ve kraliçe Kumasi'ye götürüldü, kraliyet hattının merkezi Takyiman (Techiman) oldu ve Bono Asante egemenliğine girdi."
+  },
+  {
+   "kimlik": "m-016510",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1896-01-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sir Francis Scott komutasındaki İngiliz kuvveti 17 Ocak 1896'da direnişsiz Kumasi'ye girdi; Prempeh I 20 Ocak'ta Altın Sahil valisi Maxwell'e boyun eğdi ve tutuklandı. Kumasi'de bir İngiliz temsilcisi kaldı; Asante'nin resmen ilhakı 26 Eylül 1901 tarihli kraliyet emriyle oldu."
+  },
+  {
+   "kimlik": "m-016782",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1911-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngilizler 1907'den itibaren Nri dinî-siyasî otoritesini yıkmaya çalıştı; Eze Nri Obalike Awka mahkemesine çağrılıp çevre kasabaları bağlayan yasakları kaldırmaya zorlandı. 1911'de 'warrant chief' sistemiyle Nri'nin kalıntı hiyerarşisi bitti ve bölge Güney Nijerya yönetimine katıldı. Gün bilinmiyor; 1914 birleşmesinden önceki bu devir yıl düzeyinde kaynaklanmıştır."
+  },
+  {
+   "kimlik": "m-008109",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1324-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Songay Sultanı Asibay Mali Sultanı Mense Mûsâ'ya biat etti; Gao Mali'ye bağlandı",
+   "d": "Mali Sultanı Mense (Gongon) Mûsâ'ya yenilen Songay Sultanı Asibay ona biat edip iki küçük oğlunu rehin verdi; Kevkev (Gao) Krallığı böylece Mali'ye bağlandı. On beş yıl sonra oğullardan Ali Kolen kaçıp Gao'ya döndü ve Songaylar'ın Sonni dönemini (1339-1493) başlattı."
+  },
+  {
+   "kimlik": "m-007719",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1285-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ömer Veleşma‘ın oğlu Ali, Şüve'yi de topraklarına katarak Evfât (İfat) Emirliği'ni kurdu (684/1285); Adel, Mora, Hubet ve Cedâve emirlikleri de hâkimiyeti altına girdi. Harar'ın kuzeybatısındaki Şüve (Shoa), Emevî baskısından kaçan Mahzûmîlerin 896'da kurduğu ve Afrika'daki ilk müslüman devlet sayılan emirlikti."
+  },
+  {
+   "kimlik": "m-009292",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1415-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Evfât sultanı Sâdeddin Zeyla adasına sığındıysa da orada kıstırılıp öldürüldü (1415); Zeyla'nın işgaliyle emirlik son buldu ve Adel Emirliği Evfât'ın yerini aldı. Veleşma hânedanının hayatta kalan üyeleri doğuya çekilerek Adal (Adel) Sultanlığı'nı kurdu. Taddesse Tamrat'a göre Sâdeddin'i Zeyla'ya kadar kovalayan, Habeş İmparatoru I. Yeşak'tı."
+  },
+  {
+   "kimlik": "m-010748",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1522-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kenga (Kenkâ) kabilesi Birni Besi önderliğinde Çad gölünün doğusundaki Masinya (Massenya) merkezli güçlü bir devlet kurdu. Bagirmi hânedanının kuruluşu geleneksel olarak 1522'ye tarihlenir."
+  },
+  {
+   "kimlik": "m-018859",
+   "dosya": "data/olaylar_2s_1114_d5.js",
+   "t": "1994-03-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güney Afrika Cumhuriyeti 1 Mart 1994'te Valvis Körfezi limanını ve açıktaki on iki adayı Namibya hükûmetine devretti; seksen dört yıllık Güney Afrika denetimi sona erdi. Devir, 28 Şubat 1994'te imzalanan antlaşmayla yürürlüğe girdi. Körfez, Namibya'nın 21 Mart 1990'daki bağımsızlığından sonra da enklav olarak Güney Afrika'da kalmıştı."
+  },
+  {
+   "kimlik": "m-014273",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1795-12-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Pisania (Karantaba, Gambiya) → Medina (Woolli) → Joag (Kajaaga) → Kooniakary (Kasson) → Kemmoo (Kaarta). Yolculuğun tamamı haritada seyahat çizgisi olarak gösterilir."
+  },
+  {
+   "kimlik": "m-016526",
+   "dosya": "data/olaylar_lab19_2s.js",
+   "t": "1896-09-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Voulet ve Chanoine komutasındaki Fransız birlikleri Mossi başşehri Vagadugu'ya girdi; Mogho Naba kaçtı ve krallık Fransız himayesine alındı."
+  }
+ ]
+}
