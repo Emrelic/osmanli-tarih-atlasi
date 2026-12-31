@@ -373,11 +373,11 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"10 Eylül 1919'da imzalanan Saint-Germain Antlaşması'nın 27(2). maddesi Avusturya–İtalya sınırını Reschen, Brenner ve Karn Alpleri boyunca çizdi; Güney Tirol ile Tarvis İtalya'ya geçti. Büyükelçiler Konferansı 22 Temmuz 1920'de demarkasyon talimatını verdi, işaretleme 1924'te bitti. Metnin 'yerinde belirlenecek' dediği üç alt kesim (Reschen, Drava geçişi, Thörl) 1923'te henüz kesinleşmemişti. Antlaşma 16 Temmuz 1920’de yürürlüğe girdi.",
   kaynak:"IBS No. 58 (Revised) Austria–Italy (md. 27 alıntısı, 1920 talimatı, 1924 demarkasyonu) · Universität Graz, Völkerrecht: «On 16 July 1920 the Treaty of St. Germain ... entered into force» (https://voelkerrecht.uni-graz.at/en/news/regelung-des-minderheitenschutzes-im-staatsvertrag-von-st.-germain/; denetim/KAYNAK-KARAR-3112.tsv)" },
 
-{ kimlik:"m-017513","toprak":true,  odak_yer:["İtalya"], t:"1920-01-01", devlet:"italya", devletler:["italya","isvicre"], sinir_id:"d1923-it-ch-saintgermain",
+{ kimlik:"m-017513","toprak":true,  odak_yer:["İtalya"], t:"1920-07-16", devlet:"italya", devletler:["italya","isvicre"], sinir_id:"d1923-it-ch-saintgermain",
   b:"Güney Tirol'le birlikte eski Avusturya–İsviçre sınırının bir kesimi İtalya–İsviçre sınırı oldu", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","italya","isvicre"],
-  d:"Saint-Germain Antlaşması'yla Güney Tirol'ün İtalya'ya geçmesi, İtalya–İsviçre sınırını Cima Garibaldi'den Piz Lad'a kadar 53,5 km uzattı. Hat eski Avusturya–İsviçre sınırıydı ve değişmeden devralındı. İki ülke bu kesimi 1920-1927 arasında yeniden işaretledi ve çalışmayı 1927-1928 nota teatisiyle kabul etti. Tarih yalnız yıl düzeyindedir: antlaşmanın yürürlük günü okunabilir bir kaynakta bulunamadı.",
-  kaynak:"IBS No. 12 Italy–Switzerland" },
+  d:"Saint-Germain Antlaşması'yla Güney Tirol'ün İtalya'ya geçmesi, İtalya–İsviçre sınırını Cima Garibaldi'den Piz Lad'a kadar 53,5 km uzattı. Hat eski Avusturya–İsviçre sınırıydı ve değişmeden devralındı. İki ülke bu kesimi 1920-1927 arasında yeniden işaretledi ve çalışmayı 1927-1928 nota teatisiyle kabul etti. Antlaşma 16 Temmuz 1920'de yürürlüğe girdi.",
+  kaynak:"IBS No. 12 Italy–Switzerland · Universität Graz, Völkerrecht: «On 16 July 1920 the Treaty of St. Germain ... entered into force» (https://voelkerrecht.uni-graz.at/en/news/regelung-des-minderheitenschutzes-im-staatsvertrag-von-st.-germain/)" },
 
 { kimlik:"m-017565","toprak":true,  odak_yer:["Danimarka","Almanya"], t:"1920-06-15", kesinlik:"gun", ic_not:"KAYNAK-1223: eski gün 1920-07-05 (Paris antlaşmasının imzası); egemenlik 15 Haziran 1920'de geçti, antlaşma o güne geriye yürürlüdür.", devlet:"danimarka", devletler:["danimarka","almanya"], sinir_id:"d1923-dk-de",
   b:"Kuzey Schleswig Danimarka'ya geçti — yeni Danimarka–Almanya sınırı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",

@@ -88,7 +88,7 @@ window.OLAYLAR_AVMAC_B_1029 = [
 
 { kimlik:"m-015453","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", tur:"savas", kapsam:"dis", bolge:2, t:"1848-09-11", k:"savas", etiket:["savas","konu-askeri"],
   b:"Jelačić'in Hırvat ordusu Drava'yı geçti — Macar bağımsızlık savaşı başladı", gun:"11 Eylül 1848", yer:"Drava, Čakovec, Varaždin", yer_id:"Čakovec (Csáktornya)", kisiler:"Josip Jelačić, Batthyány Lajos",
-  d:"Hırvatistan Banı Jelačić, Habsburg sarayının desteğiyle yaklaşık 50.000 kişilik ordusuyla Macar-Hırvat sınırı olan Drava'yı geçti; aynı gün Batthyány hükûmeti istifa etti ve çatışma açık savaşa dönüştü.",
+  d:"Hırvatistan Banı Jelačić, Habsburg sarayının desteğiyle yaklaşık 40.000 kişilik ordusuyla Macar-Hırvat sınırı olan Drava'yı geçti; aynı gün Batthyány hükûmeti istifa etti ve çatışma açık savaşa dönüştü.",
   ic_not_d:"en.wikipedia «Autumn Campaign» (tarih yalnız bu kaynakta; çift teyit YOK). Haritada kırılma yok. · DUNYA-1102 hücre 6 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (bulunamadı (TDV) — en.wikipedia «Autumn Campaign») dayanak olamaz, değiştirildi. Tarih Drava geçişini (olayın kendisi) tarihler. 'Macar bağımsızlık savaşı başladı' ifadesi sonradan yapılmış adlandırmadır; ADB sayfası bir savaş ilanı cümlesi içermiyor (yalnız Aralık 1848'de Macaristan'a ilerleyiş: 16 Aralık). Başlıktaki 'bağımsızlık savaşı' yerine 'Hırvat-Macar savaşı/Güz seferi' daha güvenli.",
   kaynak:"Karl Friedrich Hermann Albrecht, ADB (1881) 'Jellacic de Buzim, Josef Graf', de.wikisource.org/wiki/ADB:Jellacic_de_Buzim,_Josef_Graf — «Am 11. September 1848 überschritt der Ban mit 40,000 Mann die Drau»", duygu:["⚔️"] },
 

@@ -136,7 +136,7 @@ window.KRONOLOJI_ISVEC = [
 // === C) BÜYÜK GÜÇ ÇAĞININ AÇILIŞI — II. GUSTAV ADOLF (1611-1632) ============
 { kimlik:"m-012114","toprak":false,  t:"1611-10-30", b:"IX. Karl öldü, II. Gustav Adolf 16 yaşında tahta çıktı", tur:"hukumdar", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","konu-siyasi","konu-kisiler","konu-hanedan"],
-  d:"IX. Karl'ın ölümüyle henüz 16 yaşındaki oğlu Gustav Adolf tahta geçti; kraliyet danışmanı Axel Oxenstierna'nın rehberliğinde kısa sürede olgun bir devlet adamına dönüştü. Saltanatı İsveç'i bir Baltık büyük gücüne dönüştürecek otuz bir yıllık dönemin başlangıcıdır.",
+  d:"IX. Karl'ın ölümüyle henüz 16 yaşındaki oğlu Gustav Adolf tahta geçti; kraliyet danışmanı Axel Oxenstierna'nın rehberliğinde kısa sürede olgun bir devlet adamına dönüştü. Saltanatı İsveç'i bir Baltık büyük gücüne dönüştürecek yirmi bir yıllık dönemin başlangıcıdır.",
   kaynak:"Franklin D. Scott, Sweden: The Nation's History", yer_id:"Nyköping" },
 { kimlik:"m-012126","toprak":false,  t:"1613-01-20", b:"Knäred Barışı — Kalmar Savaşı sona erdi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
   etiket:["antlasma","siyaset","konu-siyasi","konu-diplomasi"],
@@ -196,7 +196,7 @@ window.KRONOLOJI_ISVEC = [
   kaynak:"Franklin D. Scott, Sweden: The Nation's History", yer_kon:[59.3293,18.0686] },
 { kimlik:"m-012563","toprak":false,  t:"1654-06-06", b:"Kraliçe Kristina tahttan çekildi", tur:"hukumdar", onem:5, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","konu-siyasi","konu-hanedan"],
-  d:"Evlenmeyi reddeden ve giderek Katolikliğe yakınlaşan Kristina, kuzeni Karl Gustav lehine tahttan feragat etti. Feragat töreni, otuz yıl süren Vasa saltanatının bu kolunu kapatan sembolik bir dönüm noktasıdır.",
+  d:"Evlenmeyi reddeden ve giderek Katolikliğe yakınlaşan Kristina, kuzeni Karl Gustav lehine tahttan feragat etti. Feragat töreni, Vasa saltanatının bu kolunu kapatan sembolik bir dönüm noktasıdır.",
   kaynak:"Franklin D. Scott, Sweden: The Nation's History", yer_id:"Uppsala" },
 { kimlik:"m-012568","toprak":false,  odak_yer:["Roma","Stokholm"], t:"1655-01-01", b:"Kristina, Katolikliğe geçip Roma'ya yerleşti", tur:"din", onem:3, dunya:1, kapsam:"ic",
   etiket:["din","konu-din"],

@@ -476,7 +476,7 @@ window.KRONOLOJI_ALMANYA = [
 
 { kimlik:"m-015474","toprak":false,  t:"1849-04-03", devlet:"prusya", b:"IV. Friedrich Wilhelm'in imparatorluk tacını reddi", tur:"siyaset", onem:5, dunya:3, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","brandenburg-prusya","konu-siyasi"],
-  d:"Frankfurt Meclisi'nin sunduğu imparatorluk tacını Prusya Kralı IV. Friedrich Wilhelm, \"halktan gelen bir taç kabul edilemez\" gerekçesiyle reddetti — meşruiyetin ancak diğer hükümdarlardan gelebileceğini savundu. Ret, 1848 Devrimi'nin \"aşağıdan\" birleşme projesinin sonunu getirdi; birleşme on beş yıl sonra Bismarck'ın \"yukarıdan\" siyasetiyle gerçekleşti.",
+  d:"Frankfurt Meclisi'nin sunduğu imparatorluk tacını Prusya Kralı IV. Friedrich Wilhelm, \"halktan gelen bir taç kabul edilemez\" gerekçesiyle reddetti — meşruiyetin ancak diğer hükümdarlardan gelebileceğini savundu. Ret, 1848 Devrimi'nin \"aşağıdan\" birleşme projesinin sonunu getirdi; birleşme yirmi iki yıl sonra Bismarck'ın \"yukarıdan\" siyasetiyle gerçekleşti.",
   kaynak:"Blackbourn — IV. Friedrich Wilhelm'in tacı 3 Nisan 1849'da reddetmesi" },
 
 { kimlik:"m-015511","toprak":false,  t:"1850-11-29", devlet:"prusya", b:"Olmütz Punktasyonu — Erfurt Birliği girişiminin çöküşü", tur:"kriz", onem:3, dunya:2, kapsam:"ic", yer_id:"",
@@ -586,7 +586,7 @@ window.KRONOLOJI_ALMANYA = [
 
 { kimlik:"m-016383","toprak":false,  t:"1889-01-01", devlet:"almanya", b:"II. Wilhelm'in İstanbul ziyareti", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis", 
   etiket:["diplomasi","siyaset","alman-imparatorlugu","konu-siyasi","konu-diplomasi"],
-  d:"Tahta çıkışından altı ay sonra II. Sultan Abdülhamid'i ziyaret eden II. Wilhelm, bir Avrupa hükümdarının Osmanlı başkentine yaptığı ilk resmî ziyaretlerden birini gerçekleştirdi. Ziyaret, sonraki otuz yılın Alman-Osmanlı yakınlaşmasının açılış sahnesiydi.",
+  d:"Tahta çıkışının ertesi yılında II. Sultan Abdülhamid'i ziyaret eden II. Wilhelm, bir Avrupa hükümdarının Osmanlı başkentine yaptığı ilk resmî ziyaretlerden birini gerçekleştirdi. Ziyaret, sonraki otuz yılın Alman-Osmanlı yakınlaşmasının açılış sahnesiydi.",
   kaynak:"TDV `almanya`: 1889 II. Wilhelm'in İstanbul ziyareti gerçekleşti — okundu, gün belirtilmedi", ic_not_kaynak:"devletler.js `almanya` künyesindeki 1889-01-01 tarihiyle HİZALANDI", yer_id:"İstanbul" },
 
 { kimlik:"m-016402","toprak":false,  odak_yer:["Berlin"], t:"1889-06-22", devlet:"almanya", b:"Yaşlılık ve Malullük Sigortası Yasası", tur:"reform", onem:4, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
@@ -685,7 +685,7 @@ window.KRONOLOJI_ALMANYA = [
 
 { kimlik:"m-017375","toprak":true,  t:"1918-11-09", devlet:"almanya", b:"II. Wilhelm'in tahttan çekilmesi ve Cumhuriyet ilanı", tur:"son", onem:5, dunya:5, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","son","alman-imparatorlugu","konu-siyasi"],
-  d:"Kiel'deki donanma isyanının bütün ülkeye yayılmasıyla İmparator II. Wilhelm tahttan feragat etmek zorunda kaldı ve Hollanda'ya sığındı; aynı gün Berlin'de Sosyal Demokrat Philipp Scheidemann Cumhuriyeti ilan etti. Elli asırlık Alman imparatorluk geleneği bu günle sona erdi.",
+  d:"Kiel'deki donanma isyanının bütün ülkeye yayılmasıyla İmparator II. Wilhelm tahttan feragat etmek zorunda kaldı ve Hollanda'ya sığındı; aynı gün Berlin'de Sosyal Demokrat Philipp Scheidemann Cumhuriyeti ilan etti. Yarım asırlık Alman imparatorluk geleneği bu günle sona erdi.",
   kaynak:"Blackbourn — II. Wilhelm'in feragati ve Cumhuriyet ilanının 9 Kasım 1918'de gerçekleşmesi" },
 
 { kimlik:"m-017470","toprak":true,  t:"1919-06-28", devlet:"almanya", b:"Versay Antlaşması'nın imzalanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"Metz",
@@ -693,7 +693,7 @@ window.KRONOLOJI_ALMANYA = [
   d:"Versay Sarayı'nın aynı Aynalı Salonu'nda (1871'deki imparatorluk ilanının tam tersi bir sahnede) imzalanan antlaşma, Almanya'ya savaş suçluluğunu kabul ettirdi, Alsace-Lorraine'i Fransa'ya iade ettirdi, sömürgelerini elinden aldı ve ağır tazminat yükümlülüğü getirdi. Antlaşmanın algılanan adaletsizliği, Weimar Cumhuriyeti'nin meşruiyet krizinin başlıca kaynaklarından biri oldu.",
   kaynak:"Blackbourn — Versay Antlaşması'nın 28 Haziran 1919 imzası; Metz'in Fransa'ya iadesi yerlesimler.js'te aynı döneme (t:1919-06-28) denk düşüyor" },
 
-{ kimlik:"m-017490","toprak":false,  odak_yer:["Erfurt"], t:"1919-08-11", devlet:"almanya", b:"Weimar Anayasası'nın kabulü", tur:"anayasa", onem:5, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-017490","toprak":false,  odak_yer:["Erfurt"], t:"1919-08-11", devlet:"almanya", b:"Weimar Anayasası'nın imzalanması", tur:"anayasa", onem:5, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["idari","siyaset","weimar-cumhuriyeti","islahat","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],
   d:"Weimar'da toplanan Ulusal Meclis'in kabul ettiği anayasa, evrensel oy hakkı (kadınlar dahil), orantılı temsil ve geniş temel haklar güvencesiyle döneminin en demokratik anayasalarından biriydi. Aynı zamanda cumhurbaşkanına olağanüstü hâl yetkisi veren 48. madde, on dört yıl sonra Nazi rejiminin hukukî zeminini de hazırladı.",
   kaynak:"Blackbourn — Weimar Anayasası'nın 11 Ağustos 1919 kabulü. Weimar yerleşim kaydı yok" },

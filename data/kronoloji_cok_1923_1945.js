@@ -3873,7 +3873,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"7 Eylül 1940 (imza; KRONOLOJI_SINIR_HALEF_1923_2000 aynı günü taşır; BNR '85 years since return of Southern Dobruja')",
   yer:"Craiova",
   yer_kon:[44.32, 23.8],
-  d:"Almanya'nın baskısıyla Romanya, Craiova Antlaşması ile Güney Dobruca'yı Bulgaristan'a bıraktı. Bölge savaş sonrasında da Bulgaristan'da kaldı; Bulgaristan'ın 1941-44 kazanımlarından elde kalan tek parça budur.",
+  d:"Almanya'nın baskısıyla Romanya, Craiova Antlaşması ile Güney Dobruca'yı Bulgaristan'a bıraktı. Bölge savaş sonrasında da Bulgaristan'da kaldı; Bulgaristan'ın savaş yıllarındaki kazanımlarından elde kalan tek parça budur.",
   kaynak:"USHMM 'Romania' https://encyclopedia.ushmm.org/content/en/article/romania : \"In September, Romania ceded southern Dobruja to Bulgaria.\" · Columbia Encyclopedia 'Dobruja' https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/dobruja : \"In 1940, however, the German-imposed Treaty of Craiova forced Romania to transfer S Dobruja to Bulgaria.\" · TDV İA 'Bulgaristan': \"Romanya’dan da Güney Dobruca alındı\"",
   ic_not_d:"GÜN BULUNAMADI: açılan kaynakların hiçbiri imza gününü vermiyor; ay Eylül (USHMM). t kuralı gereği YYYY-01-01. Senkron için gün mutlaka aranmalı (Değişmez 2 riski: toprak kırılması)." },
 

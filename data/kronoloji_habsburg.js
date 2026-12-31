@@ -418,10 +418,10 @@ window.KRONOLOJI_HABSBURG = [
   d:"Galiçya ve Lodomerya, Lehistan'ın birinci paylaşımıyla Habsburg monarşisine katıldı. Yapay biçimde kurulmuş bu krallık, imparatorluğun en kalabalık ve en yoksul eyaletlerinden biri olacak ve 1918'e kadar Leh-Rutenya meselesinin merkezinde duracaktı.",
   kaynak:"Der Erste Weltkrieg (ww1.habsburger.net), 'Am Rande des Reiches: Galizien und Bukowina': \"Nach der 'Ersten Polnischen Teilung' kamen Galizien und Lodomerien 1772 zur Habsburgermonarchie\" · Dikkat: gün DOĞRULANMADI" },
 
-{ kimlik:"m-013877","toprak":false,  t:"1774-01-01", b:"Allgemeine Schulordnung — zorunlu ilköğretim", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
+{ kimlik:"m-013877","toprak":false,  t:"1774-12-06", b:"Allgemeine Schulordnung — zorunlu ilköğretim", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","kultur","konu-kultur","konu-islahat"],
   d:"Genel okul nizamnâmesi ile altı-on iki yaş arası çocuklar için ilköğretim zorunlu kılındı ve devlet eliyle bir okul ağı kuruldu. Avusturya kamu belleğinde Maria Theresia'nın en çok anılan icraatlarından biridir.",
-  kaynak:"Wien Geschichte Wiki, 'Allgemeine Schulordnung (1774)', https://www.geschichtewiki.wien.gv.at/Allgemeine_Schulordnung_(1774) — patent 6 Aralık 1774; okul zorunluluğu 6-12 yaş", yer_id:"Viyana" },
+  kaynak:"Wien Geschichte Wiki, 'Allgemeine Schulordnung (1774)', https://www.geschichtewiki.wien.gv.at/Allgemeine_Schulordnung_(1774) — patent 6 Aralık 1774; okul zorunluluğu 6-12 yaş", yer_id:"Viyana",gun:"6 Aralık 1774" },
 
 { kimlik:"m-013981","toprak":false,  t:"1780-11-29", b:"Maria Theresia'nın ölümü ve II. Joseph'in tek başına iktidarı", tur:"hanedan", onem:4, dunya:1, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","reform","konu-kisiler","konu-hanedan","konu-islahat"],
@@ -681,7 +681,7 @@ window.KRONOLOJI_HABSBURG = [
 
 { kimlik:"m-017378","toprak":true,  t:"1918-11-11", b:"I. Karl'ın devlet işlerinden çekilmesi ve monarşinin sonu", tur:"son", onem:5, dunya:5, kapsam:"ic", yer_id:"Viyana",
   etiket:["anayasa","hanedan","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
-  d:"Savaşın kaybedilmesiyle imparatorluk halklarına ayrıldı ve I. Karl devlet işlerine katılmaktan çekildiğini açıkladı; ertesi gün Avusturya cumhuriyet ilan etti. Habsburg monarşisi Kasım 1918'de sona erdi — 1526'da Mohaç'ta kurulan miras dört yüz doksan iki yıl sonra dağıldı.",
+  d:"Savaşın kaybedilmesiyle imparatorluk halklarına ayrıldı ve I. Karl devlet işlerine katılmaktan çekildiğini açıkladı; ertesi gün Avusturya cumhuriyet ilan etti. Habsburg monarşisi Kasım 1918'de sona erdi — 1526'da Mohaç'ta kurulan miras üç yüz doksan iki yıl sonra dağıldı.",
   kaynak:"Der Erste Weltkrieg / Die Welt der Habsburger: \"In November 1918, the Habsburg monarchy came to an end\" · TDV `avusturya`: \"Savaş her iki imparatorluğun da yıkılması ile sonuçlanmış\" · Dikkat: GÜN DOĞRULANMADI", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
 
 ];

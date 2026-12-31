@@ -120,7 +120,7 @@ window.KRONOLOJI_MACARISTAN = [
 { kimlik:"m-007890","toprak":false,  t:"1301-01-14", devlet:"macaristan", b:"III. András'ın ölümü ve Árpád hanedanının sona ermesi", tur:"son", onem:5, dunya:2, kapsam:"ic",
   etiket:["hanedan","son","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Aquincum-Óbuda-Pest",
-  d:"András'ın erkek varisi olmadan ölümüyle 895'ten beri süren Árpád soyu tükendi. Taç için Anjoulu Károly Róbert, Bohemyalı Wenceslas ve Bavyeralı Otto arasında altı yıl sürecek bir veraset kavgası başladı.",
+  d:"András'ın erkek varisi olmadan ölümüyle 895'ten beri süren Árpád soyu tükendi. Taç için Anjoulu Károly Róbert, Bohemyalı Wenceslas ve Bavyeralı Otto arasında yaklaşık sekiz yıl sürecek bir veraset kavgası başladı.",
   kaynak:"akademik: Engel (2001), s. 111-124 — hanedanın sonu ve veraset krizi" },
 
 { kimlik:"m-007971","toprak":false,  t:"1308-11-27", devlet:"macaristan", b:"Károly Róbert'in (I. Károly, Anjou hanedanı) genel kabulle kral ilan edilmesi", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
@@ -215,7 +215,7 @@ window.KRONOLOJI_MACARISTAN = [
 { kimlik:"m-009539","toprak":false,  t:"1437-12-09", devlet:"macaristan", b:"Zsigmond'un ölümü", tur:"olum", onem:4, dunya:2, kapsam:"ic",
   etiket:["hukumdar","hanedan","konu-kisiler","konu-hanedan"],
   yer_id:"",
-  d:"Zsigmond'un erkek varissiz ölümü Macaristan'ı yeni bir veraset krizine soktu; damadı Habsburglu Albert kısa süreliğine tahta çıktı ama 1439'daki ölümüyle kriz derinleşti ve ülke, on yaşındaki oğlu V. László ile Lehistan Kralı III. Ulászló arasında bölündü.",
+  d:"Zsigmond'un erkek varissiz ölümü Macaristan'ı yeni bir veraset krizine soktu; damadı Habsburglu Albert kısa süreliğine tahta çıktı ama 1439'daki ölümüyle kriz derinleşti ve ülke, ölümünden sonra doğan oğlu V. László ile Lehistan Kralı III. Ulászló arasında bölündü.",
   kaynak:"akademik: Engel (2001), s. 234-236", yer_kon:[48.8555,16.0488] },
 
 // ══════════════════════════════════════════════════════════════════
@@ -231,7 +231,7 @@ window.KRONOLOJI_MACARISTAN = [
 { kimlik:"m-009578","toprak":false,  t:"1441-01-01", devlet:"macaristan", b:"Hunyadi János'un Erdel voyvodalığına ve Güney sınırı kumandanlığına atanması", tur:"idari", onem:5, dunya:2, kapsam:"ic",
   etiket:["askeri","idari","konu-askeri","konu-idari"],
   
-  d:"Alt tabakadan bir soylu ailesinden gelen Hunyadi János, askerî yeteneği sayesinde Erdel voyvodası ve güney serhaddin başkumandanı oldu; bundan sonraki on yedi yıl Macaristan'ın Osmanlı karşısındaki savunmasının fiilî yürütücüsü olacaktı.",
+  d:"Alt tabakadan bir soylu ailesinden gelen Hunyadi János, askerî yeteneği sayesinde Erdel voyvodası ve güney serhaddin başkumandanı oldu; bundan sonraki on beş yıl Macaristan'ın Osmanlı karşısındaki savunmasının fiilî yürütücüsü olacaktı.",
   kaynak:"akademik: Engel (2001), s. 279-283 — TDV'de Hunyadi için müstakil madde yok, anlatısı `kosova`, `izladi`, `varna` maddelerine dağılmış", yer_id:"Aquincum-Óbuda-Pest" },
 
 { kimlik:"m-009597","toprak":false,  t:"1443-01-01", devlet:"macaristan", b:"Uzun Sefer'in (Long Campaign) başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis",
@@ -542,11 +542,11 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Sürgündeki Rákóczi, Lehistan'dan Macaristan'a geçerek 'Recrudescunt' manifestosuyla Habsburg'a karşı silahlı direnişi ilan etti; ağır vergilere ve dinî baskıya öfkeli hajdú ve köylü kitleleri kısa sürede onun Kuruc ordusuna katıldı. Sekiz yıl sürecek bağımsızlık savaşı böyle başladı.",
   kaynak:"akademik: Kontler (2002), s. 170-171 — TDV `tokoli-imre` maddesinde Kuruc geleneğinin Thököly'den Rákóczi'ye devri anılır", yer_kon:[49.4467,24.95] },
 
-{ kimlik:"m-013115","toprak":false,  t:"1704-07-08", devlet:"erdel", b:"Rákóczi'nin Erdel Prensi seçilmesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
+{ kimlik:"m-013115","toprak":false,  t:"1704-07-06", devlet:"erdel", b:"Rákóczi'nin Erdel Prensi seçilmesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-hanedan"],
   yer_id:"Erdel Belgradı (Gyulafehérvár)",
   d:"Erdel Meclisi, Habsburg'a karşı savaşı sürdüren Rákóczi'yi prens seçti; bu, hem savaşın meşruiyetini pekiştirdi hem de Erdel'i doğrudan bağımsızlık mücadelesinin bir parçası hâline getirdi.",
-  kaynak:"akademik: Kontler (2002), s. 171" },
+  kaynak:"akademik: Kontler (2002), s. 171 · gün: Köpeczi 2007 (m-038872 kaydı): «1704. július 6-án»",ic_not_liste3112:"t 1704-07-08 → 1704-07-06. m-038872 aynı olayın ikizidir; ikiz işi ayrı." },
 
 { kimlik:"m-013137","toprak":false,  t:"1707-06-13", devlet:"macaristan-habsburg", b:"Ónod Diyeti — Habsburg hanedanının tahttan indirildiğinin ilanı", tur:"kanun", onem:4, dunya:2, kapsam:"ic",
   etiket:["kanun","isyan","darbe-siyasi","konu-isyan","konu-darbe","konu-hanedan","konu-hukuk"],
@@ -715,7 +715,7 @@ window.KRONOLOJI_MACARISTAN = [
 { kimlik:"m-015488","toprak":true,  t:"1849-08-13", devlet:"macaristan-habsburg", b:"Világos'ta teslim — ayaklanmanın Rus yardımıyla bastırılması", tur:"savas", onem:5, dunya:3, kapsam:"ic",
   etiket:["askeri","son","konu-askeri","konu-siyasi","konu-isyan"],
   yer_id:"",
-  d:"Çar I. Nikolay'ın gönderdiği 200.000 kişilik Rus ordusunun da katılımıyla Macar direnişi çöktü; General Görgei Artúr ordusunu Rus kuvvetlerine (Habsburg'a değil) teslim etti. On beş ay süren bağımsızlık savaşı böyle son buldu ve ülkeyi on yıl sürecek bir neo-mutlakiyet dönemine soktu.",
+  d:"Çar I. Nikolay'ın gönderdiği 200.000 kişilik Rus ordusunun da katılımıyla Macar direnişi çöktü; General Görgei Artúr ordusunu Rus kuvvetlerine (Habsburg'a değil) teslim etti. On bir ay süren bağımsızlık savaşı böyle son buldu ve ülkeyi on yıl sürecek bir neo-mutlakiyet dönemine soktu.",
   kaynak:"akademik: Kontler (2002), s. 231-232", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:3 (BİREBİR aynı)", yer_kon:[46.2667,21.6667] },
 
 { kimlik:"m-015492","toprak":false,  t:"1849-10-06", devlet:"macaristan-habsburg", b:"Aradi Vértanúk — on üç Macar generalinin idamı", tur:"olum", onem:5, dunya:2, kapsam:"ic",

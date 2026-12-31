@@ -58,7 +58,7 @@ window.KRONOLOJI_HABSBURG_A = [
   ic_not:"Gün kaynakta aynen var. Jülyen günü." },
 { taraflar: ["habsburg"], kimlik:"m-038595","toprak":false,  t:"1438-03-18", b:"Habsburglu II. Albrecht Frankfurt'ta Alman kralı seçildi", tur:"hukumdar", onem:4, dunya:3, kapsam:"dis", bolge:2,
   etiket:["hanedan","habsburg","seçim"], yer_id:"Frankfurt",
-  d:"Macar ve Bohemya tacını da taşıyan Avusturya Dükü Albrecht, Frankfurt'ta Alman kralı seçildi. Albrecht, babası Rudolf'tan beri Habsburg'un Alman krallığına ilk dönüşü olarak anılır (1308'den sonra).",
+  d:"Macar ve Bohemya tacını da taşıyan Avusturya Dükü Albrecht, Frankfurt'ta Alman kralı seçildi. Bu seçim, Habsburg'un 1308'den sonra Alman krallığına ilk dönüşü olarak anılır.",
   kaynak:"H. Quirin, «Albrecht II.», NDB 1 (1953), s.154: «Schon vorher (18.3.) wurde A. in Frankfurt einstimmig zum Deutschen König gewählt», https://www.deutsche-biographie.de/sfz56542.html (30.12.2026 metni okundu)",
   ic_not:"Gün kaynakta aynen var. Yıl (1438) cümlenin bağlamından. Jülyen günü." },
 { taraflar: ["habsburg"], kimlik:"m-038597","toprak":false,  t:"1439-10-27", b:"II. Albrecht Türklere karşı savunma seferinde öldü", tur:"olum", onem:4, dunya:2, kapsam:"dis", bolge:4,
