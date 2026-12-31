@@ -4288,3 +4288,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-89 (31.12.2026, HAVVA, harita gezisi): m-027599 (Pepple'ın sürgünü, 1852): 1854 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-90 (31.12.2026, HAVVA, harita gezisi): m-028226 (Petrol Nehirleri himayesi, 1884-09-10): ilan günü 5 Haziran 1885 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-91 (31.12.2026, HAVVA, harita gezisi): m-027596 (Tiv, 1852): "en eski temas" iddiasının kaynağı Encyclopedia.com; Lokoca'nın Kvararafa sahipliği de kuşkulu. Akademik kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-92 (31.12.2026, HAVVA, harita gezisi): m-023462 (Banda-Gbaya, 1281): "yerleşti" ifadesi 19. yüzyıl göçünü anlatan maddeyle çelişiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-93 (31.12.2026, HAVVA, harita gezisi): m-023464 (Matamba, 1281): "teşekkül" künye notuna göre epok damgası, kuruluş tarihi değil. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-94 (31.12.2026, HAVVA, harita gezisi): m-025972 (Ovimbundu): boyanın Lubango, Mavinga, Kuito Kuanavale ve Luena'ya yayılması şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-95 (31.12.2026, HAVVA, harita gezisi): m-026197 (Matamba, 1744): madde "nominal vasallık" diyor, veride doğrudan Portekiz Angolası; vasallık mı ilhak mı, hangisi düzelecek? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-96 (31.12.2026, HAVVA, harita gezisi): m-027423 ve m-027508 (Adamava ve çevresi): kaynak yalnız Vikipedi/Britannica, teyitsiz kaynak kuralına aykırı. Akademik kaynak denenmedi.
