@@ -4197,3 +4197,13 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-DUZELT-NAMUR-3112-2: Namur şehrinin 5 Haziran 1692 günü tek kaynaktan (Dangeau, IV, s. 97-98). M. Virol, «Le siège de Namur de 1692», XVIIe siècle 2005/3 Cairn’de 403 verdi, okunmadı. Mons’un 1697’de boşaltıldığı gün de okunmadı; dilim Ryswick imzasında (20 Eylül 1697) bitiyor.
 - [ ] B-DUZELT-NAMUR-3112-3: B-KASA-1223-2’nin m-012967 ve m-012986 satırları çözüldü (akademik kaynak yazıldı); o borçta kalanlar m-012264, m-012707, m-012786, m-012851.
 - [ ] B-KAMERA-LEJANT-3112-DIL (31.12.2026, js): yabancı dilde lejant yüksekliği Türkçe metinle ölçülüyor; çeviride satır kırılırsa kamera kaçışı yaklaşık 15 px eksik kalır.
+
+## DUZELT-KAFKAS-HABSBURG-3112 (31 Aralık 2026, dal duzelt-kafkas-habsburg-3112)
+- [ ] B-KAFKAS-3112-1 (EMRE KARARI): Çerkez kıyısı (Soçi, Tuapse, Maykop, Abin) 1475-1484. TDV cerkezler: 1475/1480’de Osmanlı himayesi, 1484’te II. Bayezid Kırım hanına verdi. Harita 1475’ten Kırım gösterir (Emre kararı D, 13.09.2026). Öneri: 1475-06-06→1484-01-01 doğrudan Osmanlı’ya gevşek tâbi, sonra Kırım. Varsayılan: değiştirilmedi.
+- [ ] B-KAFKAS-3112-2 (kaynak gerekir): Abhazya prensliğinin başlangıcı ve toprağı (m-024635 Britannica’ya dayanır; KAS kitabı 410 verdi, okunmadı) · Kabartay 1557/1589 «himaye» nitelemesi (ikinci bağımsız kaynak) · Kuba 1735 (TDV «Kuba» 403, okunmadı) · Nahçıvan 26 Mayıs 1827 (tek dayanak yerel dizin) · Eçmiyadzin’in 1827’de alınış günü · Lori’yi Mayıs-Ekim 1918’de kimin tuttuğu · Sohum 1771-1774 günleri.
+- [ ] B-KAFKAS-3112-3 (kaynak gerekir): Avusturya Alçak Ülkeleri’nin 1794’te şehir şehir Fransız işgaline geçiş günleri (Brüksel, Gent, Mons, Namur…); arandı, akademik gün bulunamadı. Harita 1 Ekim 1795’e dek işgalsiz.
+- [ ] B-KAFKAS-3112-4 (motor/nokta listesi): Ozurgeti (Guria) ve Radkersburg yerleşim noktaları; Salyan Sultanlığı künyesi ve boyası (Salyan, Mahmudâbâd 1747-1759 hâlâ Afşar).
+- [ ] B-KAFKAS-3112-5 (teyitsiz aday, silindi): m-026658 (Derbent 1799’da ayrı han) ve m-026717 (1802’de yeniden Kuba’ya bağlandı); yalnız ikincil sayfalara dayanıyordu.
+- [ ] B-KAFKAS-3112-6 (zayıf kaynak): m-017687 (12 Mart 1922 Zakafkasya Federasyonu) Vikipedi ve LoC’a dayanır; bütün Güney Kafkasya’yı zakafkasya-sfsc boyamak için akademik kaynak gerekir. m-039209’un «federal devlet» cümlesi Britannica’dandır.
+- [ ] B-KAFKAS-3112-7 (beyanlı yaklaşıklık): Trento, Trieste ve yedi komşusunda isg: italya başlangıcı ateşkes günüdür (3 Kasım 1918), kente giriş günleri okunmadı. Avusturya’da isg: 9 Temmuz 1945’ten başlar; Nisan-Temmuz 1945’teki ilk işgaller (ör. Steiermark’ta Kızıl Ordu) yazılmadı.
+- [ ] B-KAFKAS-3112-8: çeviri kuyruğu denetim/CEVIRI-KUYRUK-KAFKAS-3112.json (çeviri yapılmadı).
