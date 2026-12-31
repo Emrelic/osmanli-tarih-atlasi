@@ -2301,9 +2301,9 @@
     "yer"
    ],
    "gun": "1840 (günü bilinmiyor)",
-   "b": "Hicaz Mısır idaresinden çıktı: Mekke, Medine ve Tâif doğrudan Bâbıâli'ye bağlandı",
+   "b": "Hicaz Mısır idaresinden çıktı, doğrudan Bâbıâli'ye bağlandı: Mekke, Medine, Cidde, Tâif, Yenbu",
    "d": "1813'ten beri Mehmed Ali Paşa'nın yönettiği Hicaz, Mısır meselesinin büyük devletlerin araya girmesiyle çözülmesi üzerine 1840'ta yeniden doğrudan Bâbıâli'ye bağlandı. Medine şeyhülharemi Osman Paşa Cidde valiliğine getirildi. Mekke emirliği kaldırılmadı: şerifler soyundan gelen emîr de vali gibi padişahça atanıyor, yetkiyi valiyle paylaşıyordu. Medine'yi şeyhülharemliği de yürüten bir muhafız yönetti.",
-   "yer": "Mekke, Medine, Tâif"
+   "yer": "Mekke, Medine, Cidde, Tâif, Yenbu, Râbiğ, Bedir"
   },
   {
    "kimlik": "m-016456",
@@ -2369,7 +2369,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Padişah fermanı valiliği hanedan içinde babadan oğula geçecek şekilde tanıdı; buna karşılık ordu mevcudu on sekiz bine indirildi, vergi İstanbul'a bağlandı, para basma ve antlaşma yapma yetkisi kaldırıldı. Mısır bir vilayet olarak kaldı ama artık ayrı bir hanedanın ülkesiydi. Hicaz'ın idaresi bir yıl önce Bâbıâli'ye geri dönmüştü. Aynı tarihte tâbi katmandan doğrudan katmana dönen diğer yerleşimler: Cidde, Yenbu."
+   "d": "Padişah fermanı valiliği hanedan içinde babadan oğula geçecek şekilde tanıdı; buna karşılık ordu mevcudu on sekiz bine indirildi, vergi İstanbul'a bağlandı, para basma ve antlaşma yapma yetkisi kaldırıldı. Mısır bir vilayet olarak kaldı ama artık ayrı bir hanedanın ülkesiydi. Hicaz'ın idaresi bir yıl önce Bâbıâli'ye geri dönmüştü."
   },
   {
    "kimlik": "m-010605",
