@@ -191,11 +191,11 @@ window.KRONOLOJI_COK_CEZAYIR = [
   kaynak:"TDV `tilimsan`: \"Bu amaçla 1673, 1681 ve 1693 yıllarında saldırı düzenlediyse de Osmanlılar karşısında başarılı olamadı\"",
   gun:"1673 (ilk saldırı; 1681 ve 1693'te tekrar; TDV gün vermez)" },
 
-{ kimlik:"m-013165","toprak":false,  t:"1710-01-01", b:"Bektaş Dayı öldürüldü, Sökeli Ali Çavuş dayı oldu", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
+{ kimlik:"m-013165","toprak":false,  t:"1710-03-01", b:"Bektaş Dayı öldürüldü, Sökeli Ali Çavuş dayı oldu", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hanedan","konu-hanedan"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],
   d:"Bir yeniçerinin ailesine saldırdığı için Bektaş Dayı katledildi ve yerine Sökeli Ali Çavuş seçildi. Dayıların çoğunun şiddetle görevden alındığı Cezayir'de bu değişiklik, bir yıl sonra dayılık ile paşalığın birleşmesine yol açacak dönemi açtı.",
   kaynak:"TDV `cezayir`: \"Mart 1710’da Bektaş Dayı bir yeniçerinin ailesine saldırdığı için katledildi, yerine Sökeli Ali Çavuş dayı oldu\"",
-  gun:"Mart 1710 (TDV gün vermez)" },
+  gun:"Mart 1710", ic_not_t:"LAB2-3112: t 1710-01-01 → 1710-03-01; dayanak: TDV «cezayir»: «Mart 1710’da Bektaş Dayı … katledildi»", ic_not_gun:"LAB2-3112: önceki gün etiketi «Mart 1710 (TDV gün vermez)»", kesinlik:"ay" },
 
 { kimlik:"m-013177","toprak":false,  t:"1711-01-01", b:"Dayı Sökeli Ali beylerbeyi (paşa) unvanını da aldı", tur:"idari", onem:5, dunya:2, kapsam:"dis",
   etiket:["idari","konu-idari","konu-siyasi"], yer_id:"Cezayir", taraflar:["cezayir-ocagi"],
@@ -276,12 +276,12 @@ window.KRONOLOJI_COK_CEZAYIR = [
   ic_not_ham_gun:"10 Eylül 1844 (TDV `cezayir`)", gun:"10 Eylül 1844",
   celiski:"TDV `abdulkadir-el-cezairi`: \"1844 Ekiminde imzalanan Tanca Antlaşması’yla\" || `cezayir` 10 Eylül, `abdulkadir-el-cezairi` Ekim 1844 der." },
 
-{ kimlik:"m-015389","toprak":false,  t:"1845-01-01", b:"Abdülkādir Sîdî İbrâhîm'de bir Fransız birliğini bozguna uğrattı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-015389","toprak":false,  t:"1845-10-01", b:"Abdülkādir Sîdî İbrâhîm'de bir Fransız birliğini bozguna uğrattı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"], yer_id:"", odak_yer:["Nedrûme","Tilimsan"], taraflar:["abdulkadir","cezayir-fransiz"],
   d:"Fas'tan Cezayir topraklarına dönen Emîr Abdülkādir, Sîdî İbrâhîm'de bir Fransız birliğini yendi. Zafere rağmen artan Fransız baskısı kabileleri emîrden uzaklaştırdı ve Abdülkādir 1846 yazında yeniden Fas'a sığınmak zorunda kaldı.",
   kaynak:"TDV `abdulkadir-el-cezairi`: \"bir Fransız birliğini 1845 Ekiminde Şîdî-Brâhîm’de bozguna uğrattıysa da\"",
-  gun:"Ekim 1845 (TDV gün vermez)",
-  ic_not_d:"Sîdî İbrâhîm yer listesinde yok; yer_id boş. · ODAK: Sîdî İbrâhîm yerleşim olarak yok; batı Cezayir-Fas sınırı — odak bölge temsilidir (TDV olay yerini şehir adıyla vermez)" },
+  gun:"Ekim 1845",
+  ic_not_d:"Sîdî İbrâhîm yer listesinde yok; yer_id boş. · ODAK: Sîdî İbrâhîm yerleşim olarak yok; batı Cezayir-Fas sınırı — odak bölge temsilidir (TDV olay yerini şehir adıyla vermez)", ic_not_t:"LAB2-3112: t 1845-01-01 → 1845-10-01; dayanak: TDV «abdulkadir-el-cezairi»: Ekim 1845", ic_not_gun:"LAB2-3112: önceki gün etiketi «Ekim 1845 (TDV gün vermez)»", kesinlik:"ay" },
 
 { kimlik:"m-015414","toprak":true,  t:"1847-01-01", b:"Osmanlı Devleti Fransız işgalini tanıdı, Cezayir üzerindeki haklarından vazgeçti", tur:"diplomasi", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi"], yer_id:"Cezayir", taraflar:["cezayir-fransiz"],

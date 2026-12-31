@@ -90,11 +90,11 @@ window.KRONOLOJI_COK_FAS = [
   gun: "989 / 1581 (yalnız yıl)",
   ic_not_d: "Gün: hicrî 989 ile 1581'in kesişiminin ilk günü. Tîdîkelt, Reggân ve Sâvre haritada Tuvât'a bağlanır (beyanlı).", kesinlik: "yil" },
 
-{ kimlik:"m-011783","toprak":false,  t:"1589-01-01", b:"Temgrûtî başkanlığındaki Fas elçilik heyeti İstanbul'da", tur:"diplomasi", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-011783","toprak":false,  t:"1589-08-01", b:"Temgrûtî başkanlığındaki Fas elçilik heyeti İstanbul'da", tur:"diplomasi", onem:3, dunya:2, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi","konu-kultur"], yer_id:"İstanbul", taraflar:["sadi"],
   d:"1588 vergisini göndermeyen Ahmed el-Mansûr, Osmanlı donanmasının hazırlandığını duyunca vergi ve hediyelerle bir heyet yolladı. Ali et-Temgrûtî ile Muhammed el-Fiştâlî'nin heyeti padişahça iyi karşılandı; Temgrûtî bu yolculuğu en-Nefḥatü'l-miskiyye adlı sefaretnamesinde anlattı.",
   kaynak:"TDV `fas`: \"1589 Ağustosunda İstanbul’a varan ve Osmanlı padişahı tarafından çok iyi karşılanan Ali et-Temgrûtî (Temcrûtî) ve Muhammed el-Fiştâlî’den oluşan heyetin\"",
-  gun:"Ağustos 1589 (TDV gün vermez)" },
+  gun:"Ağustos 1589", ic_not_t:"LAB2-3112: t 1589-01-01 → 1589-08-01; dayanak: TDV «fas»: Ağustos 1589", ic_not_gun:"LAB2-3112: önceki gün etiketi «Ağustos 1589 (TDV gün vermez)»", kesinlik:"ay" },
 
 { kimlik:"m-012243","toprak":false,  t:"1627-01-01", b:"Sultan Zeydân öldü, oğulları arasında taht kavgası başladı", tur:"olum", onem:3, dunya:1, kapsam:"ic",
   etiket:["olum","hanedan","konu-hanedan"], yer_id:"Merakeş", taraflar:["sadi"],
@@ -134,9 +134,9 @@ window.KRONOLOJI_COK_FAS = [
 
 { kimlik:"m-012723","toprak":true,  odak_yer:["Tarûdant","Merakeş"], t:"1670-01-01", b:"Sûs'un alınmasıyla bütün Mağrib-i Aksâ Mevlây Reşîd'in elinde birleşti", tur:"birlesme", onem:5, dunya:2, kapsam:"ic",
   etiket:["birlesme","toprak-kazanc","konu-siyasi"], yer_id:"", odak_kimlik:"fas", taraflar:["fas"],
-  d:"Merakeş'ten sonra isyan hâlindeki Sûs'a yönelen Reşîd, Târûdânt ve çevresini itaat altına aldı. Fas şehrine döndüğünde bütün Mağrib-i Aksâ'yı tek hâkimiyette toplamıştı; TDV bu birliği bugünkü Fas devletinin temeli sayar.",
+  d:"Merakeş'ten sonra isyan hâlindeki Sûs'a yönelen Reşîd, Târûdânt ve çevresini itaat altına aldı. Fas şehrine döndüğünde bütün Mağrib-i Aksâ'yı tek hâkimiyette toplamıştı; bu birlik bugünkü Fas devletinin temeli sayılır.",
   kaynak:"TDV `mevlay-resid`: \"Sûs bölgesine yönelip Târûdânt ve çevresini itaat altına aldı, bölgede istikrarı sağladı (1081/1670).\"",
-  gun:"1081/1670 (TDV gün vermez)" },
+  gun:"1081/1670 (TDV gün vermez)", ic_not_d:"LAB2-3112 d’den taşındı: TDV bu birliği bugünkü Fas devletinin temeli saya" },
 
 { kimlik:"m-012788","toprak":false,  t:"1679-01-01", b:"Mevlây İsmâil Miknâs'ta büyük sarayını kurdurdu; şehir yeni başşehir oldu", tur:"idari", onem:4, dunya:1, kapsam:"ic",
   etiket:["idari","mimari","konu-idari"], yer_id:"Miknâs (Meknes)", taraflar:["fas"],
@@ -190,11 +190,11 @@ window.KRONOLOJI_COK_FAS = [
   kaynak:"TDV `fas`: \"1757’de ölen Abdullah’ın yerine sırasıyla oğulları Mevlây Muhammed (1757-1790), Mevlây Yezîd (1790-1792) ve torunu Mevlây Süleyman (1792-1822) geçti.\"",
   gun:"1757 (TDV gün vermez)" },
 
-{ kimlik:"m-013782","toprak":false,  odak_yer:["Merakeş","İstanbul"], t:"1767-01-01", b:"Osmanlı'nın gönderdiği gemi ve ustalarla Fas heyeti ülkesine döndü", tur:"diplomasi", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-013782","toprak":false,  odak_yer:["Merakeş","İstanbul"], t:"1767-05-01", b:"Osmanlı'nın gönderdiği gemi ve ustalarla Fas heyeti ülkesine döndü", tur:"diplomasi", onem:3, dunya:2, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi","konu-askeri"], yer_id:"", odak_kimlik:"fas", taraflar:["fas"],
   d:"Fas donanmasının yakaladığı Dubrovnik gemilerini padişahın aracılığıyla serbest bırakmasının ardından İstanbul'a giden heyet, kışı orada geçirip döndü. Padişahın hediyeleri arasında toplu bir gemi ile otuz kadar gemi ve top ustası vardı; ustalar ömürlerinin sonuna dek Selâ tersanesinde çalıştı.",
   kaynak:"TDV `fas`: \"Bu münasebetle İstanbul’a giden ve kışı orada geçiren Fas heyeti 1767 Mayısında ülkesine padişahın verdiği kıymetli hediyelerle döndü.\"",
-  gun:"Mayıs 1767 (TDV gün vermez)" },
+  gun:"Mayıs 1767", ic_not_t:"LAB2-3112: t 1767-01-01 → 1767-05-01; dayanak: TDV «fas»: Mayıs 1767", ic_not_gun:"LAB2-3112: önceki gün etiketi «Mayıs 1767 (TDV gün vermez)»", kesinlik:"ay" },
 
 { kimlik:"m-014091","toprak":false,  odak_yer:["Merakeş","İstanbul"], t:"1789-01-01", b:"III. Muhammed Osmanlı'ya esir, güherçile ve barut gönderdi", tur:"diplomasi", onem:3, dunya:2, kapsam:"dis",
   etiket:["diplomasi","ittifak","konu-diplomasi"], yer_id:"", odak_kimlik:"fas", taraflar:["fas"],
@@ -235,9 +235,9 @@ window.KRONOLOJI_COK_FAS = [
 
 { kimlik:"m-015072","toprak":false,  t:"1830-01-01", b:"Fas, Osmanlı'nın çekildiği Tilimsân ve çevresine nüfuz etmeye çalıştı", tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","konu-siyasi","konu-diplomasi"], yer_id:"Tilimsan", taraflar:["fas"],
-  d:"Fransızların Cezayir'i işgal etmesi üzerine hâmisiz kalan Tilimsân halkı Fas sultanına biat etmek istedi; ulemânın onayını alan Abdurrahman biatı kabul etti. Fransız baskısıyla adamlarını geri çekmek zorunda kaldıysa da bölgeyle ilgisini kesmedi; TDV bunu Osmanlı'nın bölgeyle organik bağının kopuşu sayar.",
+  d:"Fransızların Cezayir'i işgal etmesi üzerine hâmisiz kalan Tilimsân halkı Fas sultanına biat etmek istedi; ulemânın onayını alan Abdurrahman biatı kabul etti. Fransız baskısıyla adamlarını geri çekmek zorunda kaldıysa da bölgeyle ilgisini kesmedi; bu, Osmanlı'nın bölgeyle organik bağının kopuşu sayılır.",
   kaynak:"TDV `abdurrahman-b-hisam`: \"1830’da buradaki Osmanlı hâkimiyetinin kalkmasından faydalanarak Tlemsen (Tilimsân), Miliana ve Midia bölgelerini nüfuzu altına almaya çalıştı.\"",
-  gun:"1830 (TDV gün vermez; Cezayir'in işgali Temmuz 1830)" },
+  gun:"1830 (TDV gün vermez; Cezayir'in işgali Temmuz 1830)", ic_not_d:"LAB2-3112 d’den taşındı: TDV bunu Osmanlı'nın bölgeyle organik bağının kopuşu saya" },
 
 { kimlik:"m-015386","toprak":true,  t:"1844-10-26", b:"Tanca Antlaşması: Fas, Fransa'nın Cezayir hâkimiyetini tanıdı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
   etiket:["antlasma","konu-diplomasi"], yer_id:"Tanca", taraflar:["fas"],
@@ -248,11 +248,11 @@ window.KRONOLOJI_COK_FAS = [
 
 { kimlik:"m-015685","toprak":true,  t:"1860-02-05", b:"İspanya Tıtvân'ı işgal etti", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","savas","konu-askeri"], yer_id:"Tıtvân (Tetuan)", taraflar:["fas"],
-  d:"Sebte'den harekete geçen İspanyol kuvvetleri Tıtvân'ı ele geçirdi ve Sebte sınırlarını genişletti. Ağır savaş tazminatı Fas'ı Londra'da borçlanmaya ve Avrupalı komiserlerin malî denetimini kabule itti; TDV bunu Avrupa nüfuzunun gediği sayar.",
+  d:"Sebte'den harekete geçen İspanyol kuvvetleri Tıtvân'ı ele geçirdi ve Sebte sınırlarını genişletti. Ağır savaş tazminatı Fas'ı Londra'da borçlanmaya ve Avrupalı komiserlerin malî denetimini kabule itti; bu, Avrupa nüfuzunun gediği sayılır.",
   kaynak:"TDV `sebte`: \"Öte yandan 5 Şubat 1860’ta Tıtvân’ı (Tetuan) işgal eden İspanya sınırlarını Melîle’ye (Melilla) kadar genişletti.\"",
   gun:"5 Şubat 1860",
   celiski:"TDV `sebte`: \"5 Şubat 1860’ta Tıtvân’ı (Tetuan) işgal eden İspanya\" || TDV `fas`: \"önce Sebte’yi (Ceuta), ardından da Tıtvân’ı işgal ettiler (Ocak 1860)\"",
-  ic_not_d:"HARİTADA KARŞILIĞI YOK: Tıtvân 1860-1862 İspanyol işgali haritada görünmüyor (TDV `titvan`: \"1860’ta Tıtvân’ı işgal eden İspanyollar 1862 yılında yapılan antlaşmayla şehri boşalttılar.\")." },
+  ic_not_d:"HARİTADA KARŞILIĞI YOK: Tıtvân 1860-1862 İspanyol işgali haritada görünmüyor (TDV `titvan`: \"1860’ta Tıtvân’ı işgal eden İspanyollar 1862 yılında yapılan antlaşmayla şehri boşalttılar.\"). · LAB2-3112 d’den taşındı: TDV bunu Avrupa nüfuzunun gediği saya" },
 
 { kimlik:"m-016041","toprak":false,  t:"1873-09-11", b:"Mevlây Hasan Merakeş'te sultan ilân edildi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","hanedan","konu-hanedan"], yer_id:"Merakeş", taraflar:["fas"],

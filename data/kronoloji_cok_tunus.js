@@ -397,9 +397,9 @@ window.KRONOLOJI_COK_TUNUS = [
 
 { kimlik:"m-015725","toprak":false,  t:"1861-01-29", b:"İlk Tunus anayasası Kānûnü'd-devle ilân edildi, Meclis-i Ekber açıldı", tur:"anayasa", onem:5, dunya:2, kapsam:"ic",
   etiket:["anayasa","konu-siyasi","konu-idari"], yer_id:"Tunus", taraflar:["tunus-ocagi"],
-  d:"Mehmed Sâdık Paşa, III. Napolyon'la Cezayir'de görüştükten sonra ilk Tunus anayasasını ilân etti. Yürütme beye, yasama beyin seçtiği nâzırlarla altmış üyeli Meclis-i Ekber'e verildi, yargı bağımsız sayıldı; TDV'ye göre anayasa Tunus'un Osmanlı'ya bağlılığını azaltıp Avrupa etkisini artıran bir dönemi başlattı.",
+  d:"Mehmed Sâdık Paşa, III. Napolyon'la Cezayir'de görüştükten sonra ilk Tunus anayasasını ilân etti. Yürütme beye, yasama beyin seçtiği nâzırlarla altmış üyeli Meclis-i Ekber'e verildi, yargı bağımsız sayıldı; anayasa Tunus'un Osmanlı'ya bağlılığını azaltıp Avrupa etkisini artıran bir dönemi başlattı.",
   kaynak:"TDV `huseyniler`: \"29 Ocak 1861’de ilk Tunus anayasası “Kānûnü’d-devle” adıyla ilân edildi ve Meclis-i Ekber açıldı.\"",
-  gun:"29 Ocak 1861" },
+  gun:"29 Ocak 1861", ic_not_d:"LAB2-3112 d’den taşındı: TDV'ye göre" },
 
 { kimlik:"m-015776","toprak":false,  t:"1863-01-01", b:"Tunus Paris'teki Erlanger bankasından ilk dış borcu aldı", tur:"ekonomi", onem:3, dunya:2, kapsam:"dis",
   etiket:["ekonomi","konu-ekonomi"], yer_id:"Tunus", taraflar:["tunus-ocagi"],

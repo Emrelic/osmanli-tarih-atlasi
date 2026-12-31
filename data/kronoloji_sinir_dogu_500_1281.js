@@ -10394,7 +10394,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "tunus-ocagi",
    "hafsi"
   ],
-  "b": "Koca Sinan Paşa Tunus’u geri aldı; Hafsîler sona erdi; Osmanlı eyaleti — Kartaca",
+  "b": "Koca Sinan Paşa Tunus’u geri aldı; Hafsîler sona erdi; Osmanlı eyaleti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10406,11 +10406,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Hafsîler (Tunus) iken Tunus Ocağı (Hüseynî Hanedanı) oldu.",
+  "d": "Kartaca, Hafsîler'in elinden çıkıp Tunus Ocağı'na geçti.",
   "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «Koca Sinan Paşa ve Kaptanıderyâ Kılıç Ali Paşa kumandasındaki donanma altı günlük bir muhasaranın ardından 12 Eylül 1574’te Tunus’u geri aldı»; TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler: «Hafsîler’in son temsilcisi Mevlây Muhammed İstanbul’a götürüldü ve Tunus’a Osmanlı Devleti’ne bağlı bir eyalet statüsü verildi (1574)» | ABİ MERKEZ: Tunus",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "ÇELİŞKİ: atlas künyesi tunus-ocagi f=1574-09-13 ↔ TDV «Tunus» 12 Eylül 1574 (1 gün); TDV esas. TDV aynı maddede Halkulvâdî’nin alınışını 6 Cemâziyelevvel 982 (24 Ağustos 1574) verir."
+  "ic_not": "ÇELİŞKİ: atlas künyesi tunus-ocagi f=1574-09-13 ↔ TDV «Tunus» 12 Eylül 1574 (1 gün); TDV esas. TDV aynı maddede Halkulvâdî’nin alınışını 6 Cemâziyelevvel 982 (24 Ağustos 1574) verir.", "ic_not_b":"LAB2-3112 b’den taşındı: — Kartaca", "ic_not_d":"LAB2-3112 d’den taşındı: yerleşiminin sahibi Hafsîler (Tunus) iken Tunus Ocağı (Hüseynî Hanedanı) oldu"
  },
  { "kimlik":"m-016223","toprak":true, 
   "t": "1881-05-12",

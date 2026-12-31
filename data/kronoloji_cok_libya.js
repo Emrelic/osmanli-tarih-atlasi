@@ -83,9 +83,9 @@ window.KRONOLOJI_COK_LIBYA = [
 
 { kimlik:"m-011993","toprak":true,  t:"1603-01-01", b:"Trablusgarp'ta dayılar dönemi başladı — yeniçeri reisleri yönetime hâkim oldu", tur:"siyaset", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyasi","konu-siyasi","konu-idari"], yer_id:"Trablus", taraflar:["trablusgarp-ocagi"],
-  d:"Yeniçerilerin baskısıyla Trablusgarp'ta kendi içlerinden seçtikleri 'dayı' lakaplı reislerin hâkimiyeti başladı; İstanbul'dan gelen beylerbeyileri giderek gölgede kaldı. Derne gibi taşra merkezlerinin yönetimi de ocaklıların eline geçti. Yine de TDV bu dönemde Osmanlı hâkimiyetinin sürdüğünü vurgular; ocak 1711'e kadar merkezden atanan valilerle dayılar arasında dengede yönetildi.",
+  d:"Yeniçerilerin baskısıyla Trablusgarp'ta kendi içlerinden seçtikleri 'dayı' lakaplı reislerin hâkimiyeti başladı; İstanbul'dan gelen beylerbeyileri giderek gölgede kaldı. Derne gibi taşra merkezlerinin yönetimi de ocaklıların eline geçti. Yine de bu dönemde Osmanlı hâkimiyeti sürdü; ocak 1711'e kadar merkezden atanan valilerle dayılar arasında dengede yönetildi.",
   kaynak:"TDV `dayi--garp-ocaklari`: \"1603’ten itibaren Trablusgarp eyaletinde de yeniçerilerin baskıları sonunda dayılar hâkimiyeti başladı\" · TDV `derne`: \"Trablusgarp ocağına yeniçeriler ve dayılar hâkim olduktan sonra (1603) Derne’nin yönetimi de ocaklıların eline geçti\"",
-  gun:"1603 (TDV gün vermez)" },
+  gun:"1603 (TDV gün vermez)", ic_not_d:"LAB2-3112 d’den taşındı: TDV bu dönemde Osmanlı hâkimiyetinin sürdüğünü vurgular" },
 
 { kimlik:"m-012360","toprak":false,  t:"1637-01-01", b:"Tunus'tan getirilen 800'ü aşkın Endülüslü müslüman Derne'ye yerleşti", tur:"sosyal", onem:2, dunya:1, kapsam:"ic",
   etiket:["sosyal","konu-kultur"], yer_id:"Derne", taraflar:["trablusgarp-ocagi"],
