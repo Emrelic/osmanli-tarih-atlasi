@@ -83,3 +83,10 @@ candar	1440-01-01#1	1440-01-01	Bolu, Mudurnu, Ereğli, Akçakoca hâlâ Candar r
 candar	1461-01-01#1	1461-01-01	Bolu, Mudurnu, Ereğli, Akçakoca Candar renginde	Bu yerler Osmanlı d: 1417-01-01'den	eski koşu	data\yerlesimler.js:2072
 candar	1461-01-01#1	1461-01-01	Kart "Fatih, Sinop ve Kastamonu'yu ilhak etti"; o günde Sinop ve Kastamonu hâlâ Candar renginde	Kastamonu ve Sinop Osmanlı d: 1461-06-01'den; 01-01 yer tutucu kart günü veriyle çelişiyor	hata	data\yerlesimler.js:314
 dulkadir	1337-01-01#2	1337-01-01	Aynı gün iki kart: #1 "Karaca Bey tarafından kuruldu" ve #2 "Elbistan ve Maraş merkezli Dulkadir Beyliği'ni kurdu"	-	mükerrer	-
+dulkadir	1395-01-01#1	1395-01-01	Sevli Bey'in Berkuk'un emriyle öldürülmesi 1395 başlıklı kartta	Kart t:1395-01-01; atlasta karşı kayıt bulunmadı. Genel bilgiye göre suikast 1398 olabilir (kaynakla doğrulanmadı)	şüpheli	kronoloji_anadolu.js:1293
+dulkadir	1442-06-01#1	1442-06-01	Açıklama "beyliğin başkenti Maraş'taki" diyor	1481 kartı (m. 027) Elbistan'ın başkentliği Maraş'a henüz devretmediğini yazıyor; iki görünen metin çelişiyor	metin	kronoloji_anadolu.js:1328
+dulkadir	1464-01-01#1	1464-01-01	Tek kartta Kayseri kaybı (1464) ve "kısa süre sonra Şehsuvar Bey tahta geçti"; başlık Şehsuvar'ın tahta çıkışını 1464-01-01 gününe koyuyor	devletler.js künye notu Şehsuvar dönemini 1465-72 diye veriyor	şüpheli	kronoloji_anadolu.js:1343
+dulkadir	1467-08-02#1	1467-08-02	Tarsus Dulkadir sınır çizgisinin dışında, Ramazanoğulları alanında	Tarsus 1467-08-02..1471-06-20 dulkadir	eski koşu	yerlesimler.js:357
+dulkadir	1479-01-01#1	1479-01-01	Alâüddevle'nin tahta çıkışı 1479'da ayrı kart; açıklaması boş (detay yok)	Aynı olay 1480'de iki kart daha (memluk ve anadolu); yıl çelişkili	mükerrer	devletler.js:519
+dulkadir	1480-01-01#1	1480-01-01	Alâüddevle'nin tahta çıkışı (Fâtih desteğiyle)	m-010080 ile aynı olay, aynı gün	mükerrer	kronoloji_memluk.js:287
+dulkadir	1480-01-01#2	1480-01-01	Alâüddevle Şahbudak'ı yenip tahta çıktı	m-010077 ve 1479 kartı ile aynı olay	mükerrer	kronoloji_anadolu.js:1361
