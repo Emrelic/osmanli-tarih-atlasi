@@ -39,6 +39,18 @@ self.onmessage = function (e) {
   try { self.postMessage({ is: e.data.is, d: coz(e.data.g) }); }
   catch (er) { self.postMessage({ is: e.data.is, hata: String(er) }); }
 };
+// Kesişim yalnız VAR MI diye sorulur (sonucu kullanılmaz) ⇒ kutusu ötekinin hiçbir poligonuna
+// değmeyen poligon girmez, cevap aynıdır. YASLAMA-HIZ-3012: çiftlerin çoğu komşu iki büyük
+// gövdedir ve kesişmez; süre bütün dünyadaki adaların taranmasına gidiyordu.
+var KUTU = new WeakMap();
+function polKutu(p) { var k = KUTU.get(p); if (!k) KUTU.set(p, k = bbox([p])); return k; }
+function deger(a, b) { return a[2] >= b[0] && b[2] >= a[0] && a[3] >= b[1] && b[3] >= a[1]; }
+function kesisim(k, kk, b, bk) {
+  k = k.filter(function (p) { return deger(polKutu(p), bk); });
+  b = b.filter(function (p) { var q = polKutu(p); return deger(q, kk) && k.some(function (r) { return deger(polKutu(r), q); }); });
+  k = k.filter(function (p) { var q = polKutu(p); return b.some(function (r) { return deger(polKutu(r), q); }); });
+  return k.length && b.length ? pc.intersection(k, b) : null;
+}
 function coz(g) {
   var c = g.map(function (x) { return x.c; });
   var bs = c.map(function (k) { return k ? bbox(k) : null; });
@@ -57,7 +69,7 @@ function coz(g) {
       var k = ONBELLEK[anahtar];
       if (k === undefined) {
         try {
-          var kes = pc.intersection(c[kucuk], c[buyuk]);
+          var kes = kesisim(c[kucuk], bs[kucuk], c[buyuk], bs[buyuk]);
           k = (kes && kes.length) ? pc.difference(c[buyuk], c[kucuk]) : null;
         } catch (er) { k = null; }
         ONBELLEK[anahtar] = k;

@@ -681,22 +681,32 @@ function emilenSahipsizler(Y, kumeIx, k1gun, k2gun, k3gun, T) {
     cevre.push(i);
     if (icinde(y, 0.6) && !sahipAnahtari(y, k1gun) && !sahipAnahtari(y, k3gun)) aday.push(i);
   });
+  // 30.12.2026: o günün sahipleri bir kez çıkarılır. Her aday için yeniden sorulunca
+  // kalabalık günlerde (1917, 1923) hesap 5-9 sn sürüyordu.
+  var sahipliler = {};
+  function gunSahipleri(gs) {
+    if (!sahipliler[gs]) {
+      var L = sahipliler[gs] = [];
+      cevre.forEach(function (i) { var k = sahipAnahtari(Y[i], gs); if (k) L.push({ i: i, k: k, x: Y[i].lon, y: Y[i].lat }); });
+    }
+    return sahipliler[gs];
+  }
   function enYakinSahip(j, gs) {
-    var yj = Y[j], c = Math.cos(yj.lat * Math.PI / 180), en = Infinity, sahip = "", kim = -1;
-    cevre.forEach(function (i) {
-      if (i === j) return;
-      var y = Y[i], k = sahipAnahtari(y, gs);
-      if (!k) return;
-      var dx = (y.lon - yj.lon) * c, dy = y.lat - yj.lat, d = dx * dx + dy * dy;
-      if (d < en) { en = d; sahip = k; kim = i; }
-    });
+    var yj = Y[j], c = Math.cos(yj.lat * Math.PI / 180), en = Infinity, sahip = "", kim = -1, L = gunSahipleri(gs);
+    for (var n = 0; n < L.length; n++) {
+      var q = L[n];
+      if (q.i === j) continue;
+      var dx = (q.x - yj.lon) * c, dy = q.y - yj.lat, d = dx * dx + dy * dy;
+      if (d < en) { en = d; sahip = q.k; kim = q.i; }
+    }
     return { k: sahip, i: kim };
   }
   aday.forEach(function (j) {
     var a = enYakinSahip(j, k1gun), b = enYakinSahip(j, k3gun);
     if (!a.k || !b.k || a.k === b.k) return;
+    // T yoksa (antlaşma olmayan madde, 30.12.2026) taraf süzgeci çağırandadır.
     var oa = _sgOsmTarafi(a.k), ob = _sgOsmTarafi(b.k);
-    if (oa === ob || !sahipIlgiliMi(oa ? b.k : a.k, T)) return;
+    if (T && (oa === ob || !sahipIlgiliMi(oa ? b.k : a.k, T))) return;
     R.push({ i: j, k1: a.k, k2: enYakinSahip(j, k2gun || k3gun).k, k3: b.k, kaynak: b.i });
   });
   return R;
