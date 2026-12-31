@@ -5396,6 +5396,7 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-DUZELT-AFRIKA-METIN-0101-170 (1.01.2027): m-016390 — Derviş hareketi görünür maddede 1889, gizli eşinde 1899 — kayıt içi okuma — denenmedi
 - [ ] B-BIRLESIK16-1 (1.01.2027): m-959508 Matamba'nın doğrudan Portekiz yönetimine giriş yılı. R. Pélissier 1977 (GHA VII s. 720 dipnot 62'nin isyanlar için gösterdiği eser) OKUNMADI (denenmedi); GHA VII Matamba'yı adıyla anmaz.
 - [ ] B-BIRLESIK16-2 (1.01.2027): Bunyoro, m-028428 (gizli künye maddesi) ile m-016468 yıl farkı: 1 Ocak 1894 savaş ilanı (dayanak Vikipedi; Monitor Aralık 1893 der) ↔ 1894 tahttan indirme (Britannica); direniş ve esir düşüş 1899, himaye 1896. Akademik kaynakla teyit DENENMEDİ (aday: GHA VII PDF s. 184).
+- [ ] B-BIRLESIK16-3 (m-030079, Insein'in geri alınması, 1949-05-22): ŞÜPHE: gün yalnız uca.edu DADM dizisinde; akademik kaynak BULUNAMADI (okunan EBSCO metni geri alınışı anmıyor, yalnız 1949 teyitli). Madde BEYANLI YAKLAŞIKLIK olarak duruyor. Burma Karen ayaklanması monografileri (M. Smith, Burma: Insurgency; M. Callahan, Making Enemies) DENENMEDİ.
 
 ## DUZELT-FRANSA-0101 (Fransa + Benelüks düzeltmesi, 1 Ocak 2027, MAC alt ajanı)
 
@@ -5430,3 +5431,75 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-POSTIT-0101-8 (#659): Sarp İngiliz işgali 1918-12-24 yalnız TDV batum'a dayanır; TDV'ye istek yasak olduğu için AÇILAMADI, bağımsız denetim bekliyor.
 - [ ] B-POSTIT-0101-9 (#687): kamera düzeltmesi (`odakBoylamUclari`) yalnız `node --check` ve örnek sayılarla sınandı; tarayıcıda bakılmadı.
 - [ ] B-POSTIT-0101-10: 11 sahipli/sahipsiz notun kaynağı bu turda denetlenmedi (denenmedi): #663 #665 #674 #709 #716 #726 #736 #738 #741 #742 #744. `denetci:acilamadi` olan #649 #693 #701 #702 #708 #711 #743 yeniden açılmadı.
+
+## EMRELIC veri isleme: topraksiz devletler (1 Ocak 2027)
+
+- [ ] B-DUZELT-TOPRAKSIZ-0101-1 (1.01.2027): baban-emirligi — işlendi, açık kalan: iranicaonline 403 (bir daha istek yok); çelişki: başlangıç 1649/1669, bitiş 1850/1851
+- [ ] B-DUZELT-TOPRAKSIZ-0101-2 (1.01.2027): abhazya-prensligi — haritada toprağı yok; yeni nokta koordinatı doğrulanmadı, 1810 öncesi okunmadı · 1463-1810 dönemi: denenmedi; iranicaonline 403; koordinat doğrulanmadı · kaynak: S. Lakoba, 'Abkhazia: History, 18th Century–1917', Hewitt (ed.), The Abkhazians: A Handbook, Curzon 1999, böl.5 (abkhazworld.com/aw/history/618-...)
+- [ ] B-DUZELT-TOPRAKSIZ-0101-3 (1.01.2027): bohtan-emirligi — haritada toprağı yok; okunan metin «mütesellim» diyor; özerk boyama kanıtlanmadı · 1821 başlangıcı ve 1847 günü: denenmedi (TDV ağ isteği yasak); çelişki: TDV Cizre 1846 ayaklanma, künye 1847 teslim · kaynak: TDV İA 'Cizre' (depodaki kopya denetim/ONCE1281-YERLESIM-tdv-onbellek/cizre.txt)
+- [ ] B-DUZELT-TOPRAKSIZ-0101-4 (1.01.2027): uman-ibadi — haritada toprağı yok; kuruluş yılı (794) okunan alıntıda yok · 750-752 birinci imamlığın merkezi okunmadı (nokta kur: 794); kureansiklopedi okundu (yalnız 'Uman') · kaynak: I. al-Rawas, Early Islamic Oman (ca. 622/280-893), doktora tezi, Durham 1990, etheses.durham.ac.uk/id/eprint/1497/
+- [ ] B-DUZELT-TOPRAKSIZ-0101-5 (1.01.2027): alman-isgali-karadag — işlendi, açık kalan: İşgal başlangıç/bitiş günleri kaynaklı bulunamadı; treccani maddesinde yok; İtalyan işgali 1941-43 de eksik
+- [ ] B-DUZELT-TOPRAKSIZ-0101-6 (1.01.2027): prilep-mrnjavcevic — haritada toprağı yok; nokta zinciri 1945 öncesi bütünüyle boş; tam zincir ayrı iş ·  · kaynak: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža) 'Kraljević Marko' id=33694
+- [ ] B-DUZELT-TOPRAKSIZ-0101-7 (1.01.2027): dilmun — haritada toprağı yok; kaynak açılamadı · açılamadı: whc.unesco.org 403, metmuseum 429 (ikinci istek yok); Hrvatska enciklopedija'da madde bulunamadı; iranicaonline denenmedi (403 sonrası) · kaynak: depo verisi
+- [ ] B-DUZELT-TOPRAKSIZ-0101-8 (1.01.2027): korsika-cumhuriyeti — haritada toprağı yok; yeni nokta gerekiyor: 1281'den tam zincir ve doğrulanmış koordinat yok · 1281-1755 Corte sahipliği (1729 ayaklanmaları) ayrıca araştırılmadı; Ceneviz zinciri komşudan. · kaynak: Treccani DBI 'Paoli, Pasquale'
+- [ ] B-DUZELT-TOPRAKSIZ-0101-9 (1.01.2027): beloozero-knezligi — haritada toprağı yok; öneri yok ya da yetersiz · açılamadı: old.bigenc.ru 401, vle.lt 403 (bir daha istenmeyecek). ЭСБЕ eski genel ansiklopedi olduğu için sayılmadı. Akademik kaynakla Belozersk zinciri araştırılmalı. · kaynak: yok
+- [ ] B-DUZELT-TOPRAKSIZ-0101-10 (1.01.2027): macaristan-halk-cumhuriyeti — işlendi, açık kalan: Aynı bölme 1918-11-16'da naipliğe geçen bütün Macar noktalarına uygulanmalı (yalnız Budapeşte örneklendi). Gün (16.11, 21.03) depo maddesinden; Treccani ay/21 Mart verir.
+- [ ] B-DUZELT-TOPRAKSIZ-0101-11 (1.01.2027): svalbard — haritada toprağı yok; kimlik kararı (svalbard mı norvec mi) veri sahibinde · kasitli_bosluk bayrağı ve neden metni de güncellenmeli; kimlik svalbard mı norveç mi: veri sahibi kararı. regjeringen.no 403 (bir daha istenmeyecek). · kaynak: Svalbard Antlaşması (birincil belge, Univ. of Oslo neşri)
+- [ ] B-DUZELT-TOPRAKSIZ-0101-12 (1.01.2027): macar-sovyet-cumhuriyeti — işlendi, açık kalan: 1919-08-01 günü künyeden (Treccani yalnız 'Ağustos'). 1919-08-01..1920-03 ara rejimin kimliği karar ister; Sovyet hükümetinin fiilen tutmadığı batı/doğu noktaları ayrıca ölçülmeli.
+- [ ] B-DUZELT-TOPRAKSIZ-0101-13 (1.01.2027): pavia-komunu — işlendi, açık kalan: f=1100 teyitsiz (beyan). 1315-1356 Visconti hâkimiyeti olup olmadığı okunan metinde yok; ayrıca teyit edilmeli (denenmedi). Matteo/Beccaria evresi beyanlı yaklaşıklık.
+- [ ] B-DUZELT-TOPRAKSIZ-0101-14 (1.01.2027): nevers-kontlugu — haritada toprağı yok; 987 yılı okunan metinde yok · 987 günü/yılı okunan Treccani metninde yok (beyan). · kaynak: Treccani, Enciclopedia Italiana 'Nevers'
+- [ ] B-DUZELT-TOPRAKSIZ-0101-15 (1.01.2027): guge — haritada toprağı yok; öneri yok ya da yetersiz · açılamadı/bulunamadı: treccani.it/enciclopedia/guge boş sayfa; Kapstein 2006 okunmadı (denenmedi). Kaynak bulunca Tholing'e d:'guge' (.. 1630). · kaynak: yok
+- [ ] B-DUZELT-TOPRAKSIZ-0101-16 (1.01.2027): buton — haritada toprağı yok; yeni nokta gerekiyor: 1281'den tam zincir ve doğrulanmış koordinat yok · Hollanda bağlılığı ve zincirin bitişi (1949/1960) için siyasî tarih kaynağı okunmadı (Schoorl 1995 Brill ücretli). · kaynak: J. W. Schoorl, 'Belief in reincarnation on Buton', BKI 141 (1985) 103-134
+- [ ] B-DUZELT-TOPRAKSIZ-0101-17 (1.01.2027): luwu — haritada toprağı yok; yeni nokta gerekiyor: 1281'den tam zincir ve doğrulanmış koordinat yok · t ucu kaynaksız (komşudan alınırsa 'gün komşudan' diye beyan). · kaynak: Bulbeck & Caldwell, Land of Iron (2000)
+- [ ] B-DUZELT-TOPRAKSIZ-0101-18 (1.01.2027): doguhebei-ozerk — haritada toprağı yok; yeni nokta gerekiyor: 1281'den tam zincir ve doğrulanmış koordinat yok · 1938-02-01 günü yalnız Britannica-JP'de (kaynak sayılmaz): yıl/ay hassasiyeti beyan edilmeli. Atlasın d/v (kukla) kademesi kararı gerekir. · kaynak: 改訂新版世界大百科事典, 今井清一
+- [ ] B-DUZELT-TOPRAKSIZ-0101-19 (1.01.2027): fiji-cakobau — haritada toprağı yok; öneri yok ya da yetersiz · açılamadı: ADB sayfaları gövdesiz (JS), teara.govt.nz 403 (bir daha istenmeyecek). Treccani 'Figi' Cakobau'yu anar ama 1871 krallığını vermez. f=1871 için akademik kaynak gerekli. · kaynak: yok
+- [ ] B-DUZELT-TOPRAKSIZ-0101-20 (1.01.2027): perlak — haritada toprağı yok; yeni nokta gerekiyor: 1281'den tam zincir ve doğrulanmış koordinat yok · f=840 dayanaksız; t=1292 bir tanıklık yılıdır, sona eriş değil. Öncelik düşük. · kaynak: TDV İslâm Ansiklopedisi 'Sumatra' (depo kopyası)
+- [ ] B-DUZELT-TOPRAKSIZ-0101-21 (1.01.2027): phayao — işlendi, açık kalan: t=1338 Hall'da yok; mevcut zincir/maddeden (teyitsiz).
+- [ ] B-DUZELT-TOPRAKSIZ-0101-22 (1.01.2027): kamata — haritada toprağı yok; yeni nokta gerekiyor: 1281'den tam zincir ve doğrulanmış koordinat yok · 1257 yılı künye kaynağından; bu turda o sayfa ayrıca okunmadı. Banglapedia: Bengal fethi kısa ömürlü. · kaynak: Banglapedia 'Kamata-Kamatapura'
+- [ ] B-DUZELT-TOPRAKSIZ-0101-23 (1.01.2027): chutiya — işlendi, açık kalan: Künye t 1501 -> 1523 düzeltilmeli.
+- [ ] B-DUZELT-TOPRAKSIZ-0101-24 (1.01.2027): kutai-martapura — haritada toprağı yok; öneri yok ya da yetersiz · denenmedi: Coedès bu turda okunmadı; bitiş (1635) için akademik kaynak bulunamadı (künye ic_not). Öneri için yalnız yak. 400 tanığı var. · kaynak: yok
+- [ ] B-DUZELT-TOPRAKSIZ-0101-25 (1.01.2027): kimek — haritada toprağı yok; öneri yok ya da yetersiz · denenmedi: Golden 1992 okunmadı; depo TDV kopyasında (kipcaklar) yalnız 'İrtiş boylarındaki Kimekler' var, tarih vermez. · kaynak: yok
+- [ ] B-DUZELT-TOPRAKSIZ-0101-26 (1.01.2027): pattikera — haritada toprağı yok; 1015-1202 arası krallık kanıtı yok · 1015-1202 arası sürekli krallık beyanlı yaklaşıklık. Künye kronolojisi yalnız 1202 diyor, f 1015. · kaynak: Majumdar (ed.), HCIP V; Banglapedia 'Mainamati'
+- [ ] B-DUZELT-TOPRAKSIZ-0101-27 (1.01.2027): arua — haritada toprağı yok; öneri yok ya da yetersiz · denenmedi: Métraux HSAI c.3 okunmadı (öncelik düşük). · kaynak: yok
+- [ ] B-DUZELT-TOPRAKSIZ-0101-28 (1.01.2027): aleut — haritada toprağı yok; öneri yok ya da yetersiz · denenmedi: Black / HNAI c.5 okunmadı (öncelik düşük). · kaynak: yok
+- [ ] B-DUZELT-TOPRAKSIZ-0101-29 (1.01.2027): yeni-isvec — haritada toprağı yok; yeni nokta gerekiyor: 1281'den tam zincir ve doğrulanmış koordinat yok · 1655 sonrası zincir ve koordinat ayrıca teyit edilmeli. · kaynak: Encyclopedia of Greater Philadelphia (M. L. Thompson)
+- [ ] B-DUZELT-TOPRAKSIZ-0101-30 (1.01.2027): taino-seflikleri — haritada toprağı yok; öneri yok ya da yetersiz · denenmedi: HSAI c.4 (Rouse) vb. okunmadı; künyedeki PLOS ONE yalnız çanak üslubu tarihler. · kaynak: yok
+- [ ] B-DUZELT-TOPRAKSIZ-0101-31 (1.01.2027): topraksiz — Baban başlangıcı 1649/1669, bitişi 1850/1851 çelişkili
+- [ ] B-DUZELT-TOPRAKSIZ-0101-32 (1.01.2027): topraksiz — Macaristan 1919-08 — 1920-03 ara rejimi noktalarda «naiplik» görünüyor
+- [ ] B-DUZELT-TOPRAKSIZ-0101-33 (1.01.2027): topraksiz — __BOSLUK__ notu «BOYALAR'da yok» diyen 49 dönemin (24 kimlik) boyası artık tanımlı; taranıp boyanabilir (ajan sayımı, doğrulanmadı)
+
+## EMRELIC veri isleme: zayif kaynakli maddeler (1 Ocak 2027)
+
+- [ ] B-DUZELT-ZAYIF-0101-1 (1.01.2027): m-029065 — teyitsiz — LC Latvia ve FRUS taraması boş; arama yalnız Wiki/blog verdi
+- [ ] B-DUZELT-ZAYIF-0101-2 (1.01.2027): m-030365 — gün çelişkisi (hakem gerekli): sahistory yetersiz; 10 Nisan teyit edilmedi, MJP 1 Nisan diyor (ÇELİŞKİ, ic_not ile uyumlu)
+- [ ] B-DUZELT-ZAYIF-0101-3 (1.01.2027): m-030295 — teyitsiz — MJP/LC/umn anayasa metninde 8 Nisan 1956 bulunmadı; arama yalnız Wiki/GlobalSecurity/haber verdi
+- [ ] B-DUZELT-ZAYIF-0101-4 (1.01.2027): m-030701 — teyitsiz — Hansard HL 25.5.1966 okundu, saray baskını geçmiyor. 24 Mayıs yalnız gazete/popüler sonuçlarda; mru.ac.ug 403.
+- [ ] B-DUZELT-ZAYIF-0101-5 (1.01.2027): m-031093 — teyitsiz — 13 Mayıs 1978 yalnız popüler sitelerde (arama özeti); akademik metin okunmadı.
+- [ ] B-DUZELT-ZAYIF-0101-6 (1.01.2027): m-030670 — teyitsiz — CIA FOIA belgesi sayfası boş geldi, UFS dergi makalesinde 12 Şubat bulunmadı; yanındaki gazete
+- [ ] B-DUZELT-ZAYIF-0101-7 (1.01.2027): m-031513 — teyitsiz — 4 Aralık 1990 okunan metinde bulunamadı; Md.4'ün kaldırılması yalnız arama özetinde.
+- [ ] B-DUZELT-ZAYIF-0101-8 (1.01.2027): m-031986 — teyitsiz — namiblii zaman aşımı, saflii 403, juta sayfa yok; arama özetleri 2 Ağustos 1999 diyor ama metin okunmadı. Borç.
+- [ ] B-DUZELT-ZAYIF-0101-9 (1.01.2027): m-031020 — teyitsiz — Hansard HL 9.5.1978: Tuvalu 1 Ekim 1975'te ayrı koloni; 1 Ocak 1976'da 'koloni kapatıldı' okunan metinde yok.
+- [ ] B-DUZELT-ZAYIF-0101-10 (1.01.2027): m-031947 — teyitsiz — osce.org 403; arama özeti denetimi 3 Eylül, basın açıklamasını 4 Eylül 1998 veriyor (okunmadı). Borç.
+- [ ] B-DUZELT-ZAYIF-0101-11 (1.01.2027): m-031557 — gün çelişkisi (hakem gerekli): ÇELİŞKİ: LC 30 Ağustos; BM sayfası 403, okunmadı
+- [ ] B-DUZELT-ZAYIF-0101-12 (1.01.2027): m-026463 — teyitsiz — 1783 antlaşmasıyla iade yalnız ansiklopedik/popüler arama sonuçlarında; akademik metin okunmadı.
+- [ ] B-DUZELT-ZAYIF-0101-13 (1.01.2027): m-031332 — teyitsiz — IPU arşiv PDF'i (archive.ipu.org/parline-e/reports/arc/GRENADA_1984_E.PDF) zaman aşımı; arama özeti 3.12.1984, 14/15 diyor. Borç: yeniden denenebilir.
+- [ ] B-DUZELT-ZAYIF-0101-14 (1.01.2027): m-031145 — gün çelişkisi (hakem gerekli): 20 Haziran günü doğrudan yok (21 Haziran telgrafı)
+- [ ] B-DUZELT-ZAYIF-0101-15 (1.01.2027): m-031219 — teyitsiz — Akademik metin bulunamadı; popüler sonuçlar Honychurch'ün Şubat 1981'de öldürüldüğünü söylüyor.
+- [ ] B-DUZELT-ZAYIF-0101-16 (1.01.2027): m-031743 — teyitsiz — refworld 403 (okunmadı); Commonwealth raporu sayfası içerik vermedi
+- [ ] B-DUZELT-ZAYIF-0101-17 (1.01.2027): m-031827 — gün çelişkisi: atlas 1995-07-06 / okunan 1995-07-04 — ikinci bağımsız kaynak gerekli
+- [ ] B-DUZELT-ZAYIF-0101-18 (1.01.2027): m-025609 — teyitsiz — PUR monografisi (books.openedition.org/pur/157937) L'Olive/du Plessis'i anlatıyor; Haziran 1635 taraması boş
+- [ ] B-DUZELT-ZAYIF-0101-19 (1.01.2027): m-028728 — gün çelişkisi: atlas 1905-10-31 / okunan 1905-10-29 — ikinci bağımsız kaynak gerekli
+- [ ] B-DUZELT-ZAYIF-0101-20 (1.01.2027): m-028209 — teyitsiz — MJP yalnız 18.6.1884 kararnamesini anıyor (işgal/himaye değil); LC Somalia taraması boş
+- [ ] B-DUZELT-ZAYIF-0101-21 (1.01.2027): m-028390 — gün çelişkisi: atlas 1892-01-01 / okunan 1894-01-01 — ikinci bağımsız kaynak gerekli
+- [ ] B-DUZELT-ZAYIF-0101-22 (1.01.2027): m-029850 — teyitsiz — 1946 statüsü yalnız arama özetinde (ANOM); okunan MJP sayfasında yok.
+- [ ] B-DUZELT-ZAYIF-0101-23 (1.01.2027): m-019007 — teyitsiz — Akademik metin okunamadı (eBL sayfası boş döndü).
+- [ ] B-DUZELT-ZAYIF-0101-24 (1.01.2027): m-019010 — teyitsiz — akademik metin okunmadı; arama yalnız Wiki aynaları verdi
+- [ ] B-DUZELT-ZAYIF-0101-25 (1.01.2027): m-021551 — teyitsiz — 970 yalnız popüler/ansiklopedik arama sonuçlarında.
+- [ ] B-DUZELT-ZAYIF-0101-26 (1.01.2027): m-030879 — teyitsiz — Larousse «Journaux de l'année» 26 septembre 1972 diyor ama yazarsız genel ansiklopedi (akademik sayılmadı): https://www.larousse.fr/archives/journaux_annee/1973/199/asie
+- [ ] B-DUZELT-ZAYIF-0101-27 (1.01.2027): m-031337 — teyitsiz — CIA Factbook sayfası kaldırılmış, dtic 403; 14.1.1985 yalnız arama özeti/haber.
+- [ ] B-DUZELT-ZAYIF-0101-28 (1.01.2027): m-031438 — teyitsiz — USIP PDF 404, seasite bağlanılamadı; umn anayasa sayfasında 1989 pasajı bulunmadı
+- [ ] B-DUZELT-ZAYIF-0101-29 (1.01.2027): m-030878 — teyitsiz — Larousse «Journaux de l'année» 26 septembre 1972 diyor ama yazarsız genel ansiklopedi (akademik sayılmadı): https://www.larousse.fr/archives/journaux_annee/1973/199/asie
+- [ ] B-DUZELT-ZAYIF-0101-30 (1.01.2027): m-018715 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
+- [ ] B-DUZELT-ZAYIF-0101-31 (1.01.2027): m-018716 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
+- [ ] B-DUZELT-ZAYIF-0101-32 (1.01.2027): m-018717 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
+- [ ] B-DUZELT-ZAYIF-0101-33 (1.01.2027): m-018557 — teyitsiz — akademik metin bulunamadı (Dawn/Wiki); LC Pakistan yalnız 1958 olayını anıyor

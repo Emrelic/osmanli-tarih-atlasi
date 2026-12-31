@@ -90,10 +90,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Osmanlı akıncı kuvvetleriyle Zeta arasındaki ilk çatışma bu yılda yaşandı. Bu, Osmanlı'nın Balkanlar'daki genişlemesinin Zeta'ya ilk kez fiilen değdiği an olarak önemlidir.",
   kaynak:"TDV `karadag`: 'Osmanlılar'la ilk çarpışma 1385'te gerçekleşti.'", odak_yer:["Cetinje"], ic_not_ikiz:"IKIZ-3112: devletler.js 1385-01-01 «Osmanlı ile ilk çatışma yaşandı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: balsici, https://www.enciklopedija.hr/clanak/balsici (19.12.2026 okundu). Kaynağın verdiği: 1385 (Balša II Osmanlılara karşı savaşta öldü; 'ilk çatışma' ifadesi doğrulanmadı) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Zeta» (gün bulunamadı) arandı, gün bulunamadı" },
 
-{ kimlik:"m-009368","toprak":true,  taraflar:["zeta"], t:"1421-01-01", b:"Son Balšić hükümdarı Zeta'yı Sırp despotuna miras bıraktı", tur:"bolunme",
-  onem:4, dunya:1, kapsam:"ic", etiket:["saray","siyaset","konu-siyasi","konu-hanedan"], yer_id:"", kapsam_genis:true,
-  d:"Balšić hanedanının son idarecisi (Balša III), vârissiz ölümü öncesinde Zeta'yı akrabası Sırp despotu Stefan Lazarević'e miras bıraktı. Bu, Balšić hâkimiyetinin sonu ve Crnojević ailesinin yükselişine kadar geçen ara dönemin başlangıcıdır.",
-  kaynak:"TDV `karadag`: '1421'de Balšići ailesinin son idarecisi Zeta'yı miras olarak Sırp despotuna bıraktı.'" },
 
 { kimlik:"m-009687", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026): Hrvatska enciklopedija «Crnojevići» yalnız yıl (Stefan 1451-65 anılır).","toprak":true,  taraflar:["zeta"], t:"1451-01-01", ic_not_t:"Hrvatska enciklopedija 'Crnojevići': 'Stefan Crnojević (spominje se 1451–65) postaje 1452. mlet. vazal, dobivši naslov vojvode Gornje Zete' — 1451 ilk anılış; unvan 1452. İkinci kaynak bekleniyor. (KASA SALI kuyruğu L2-15; KASA PAZAR 4 Kasım 2026)", b:"Crnojević ailesi Zeta'nın başına geçti", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","siyaset","konu-siyasi","konu-hanedan"], yer_id:"", kapsam_genis:true,

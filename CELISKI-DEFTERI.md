@@ -3164,3 +3164,37 @@ C. Bougeard, «Lieux de mémoire et traces de la Seconde Guerre mondiale en Bret
 
 ## Ç-FRANSA-0101-2 — Montpellier hangi gün boşaldı (1 Ocak 2027, DUZELT-FRANSA-0101)
 Musée de la Résistance en ligne, «Les libérations régionales» (okundu): 22 Ağustos 1944 · Archives départementales de l’Hérault (2012): 21 Ağustos · Études héraultaises 45 (2015), s. 135 (okundu): 21 Ağustos akşamı kentte silahlı Alman askeri kalmadı. Aynı derginin 2024 özel sayısı kesin kurtuluşu 23 Ağustos sayar (yalnız özet okundu). KARAR: 21 Ağustos, işgalin fiilen bittiği gün. DURUM: KAPALI.
+Künye ve Addis Standard: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: 1891. DURUM: AÇIK (1897 elendi, yıl akademik teyit bekliyor).
+
+## Ç-KAZAN-1552 — Kazan ne gün düştü (1 Ocak 2027, DUZELT-TOPRAKSIZ-0101)
+TDV kazan-hanligi: 15 Ekim 1552 · D. A. Kotlyarov (2012), H. Ertürk (MANAS 15/2, 2026): 2 Ekim 1552 (eski takvim; yeni takvimde 12 Ekim, TDV günü iki takvimle de tutmuyor). KARAR: 2 Ekim 1552 (MACAIR, m-011230). DURUM: AÇIK (TDV günü farkı açıklanmadı).
+
+## Ç-ZAYIF-0101-1 — Tarfaya (Cap Juby) bölgesi İspanya'dan Fas'a devredildi. (m-030365)
+Atlas günü 1958-04-10 (zayıf site) · okunan: ? — Digithèque MJP (J.-P. Maury, Univ. de Perpignan), https://mjp.univ-perp.fr/constit/ma.htm — «1er avril 1958 - L'Espagne évacue la province de Tarfaya». DURUM: AÇIK (gün değiştirilmedi)
+
+## Ç-ZAYIF-0101-2 — Eritre ile sınır savaşı başladı. (m-031931)
+Atlas günü 1998-05-06 (zayıf site) · okunan: 1998-05-12 — Eritrea-Ethiopia Claims Commission, Partial Award Jus ad Bellum (RIAA XXVI), https://legal.un.org/riaa/cases/vol_XXVI/457-469.pdf «in an attack that began on May 12, 1998» (Badme). DURUM: gün okunan kaynağa göre değişti, AÇIK (ikinci kaynak yok)
+
+## Ç-ZAYIF-0101-3 — Ulusal Meclis UNIP'i tek yasal parti ilan eder. (m-030882)
+Atlas günü 1972-12-08 (zayıf site) · okunan: 1972-12-13 — Zambia National Constitutional Conference, ilk rapor §2.3.5.4, https://constitutionnet.org/sites/default/files/initional_report_of_the_national_constitutional_conference.pdf «duly enacted on 13 December, 1972». DURUM: gün okunan kaynağa göre değişti, AÇIK (ikinci kaynak yok)
+
+## Ç-ZAYIF-0101-4 — Yüksek Sovyet, Moskova'daki darbe girişiminin çökmesinin ardından Kırgızistan'ın bağımsızl (m-031557)
+Atlas günü 1991-08-31 (zayıf site) · okunan: ? — CIDOB biyografisi (R. Ortiz de Zárate), https://www.cidob.org/lider-politico/askar-akayev — «El 31 de agosto ... y a la declaración de la independencia». DURUM: AÇIK (gün değiştirilmedi)
+
+## Ç-ZAYIF-0101-5 — Sendika ve basın karşıtı yasa protestoları üzerine Patrick John hükûmeti düşer; Oliver Ser (m-031145)
+Atlas günü 1979-06-20 (zayıf site) · okunan: ? — Office of the Historian (ABD Dışişleri), https://history.state.gov/historicaldocuments/frus1977-80v23/d322 — «In telegram 2459 from Bridgetown, June 21, the Embassy reported the formation of a new government». DURUM: AÇIK (gün değiştirilmedi)
+
+## Ç-ZAYIF-0101-6 — Denzil Douglas başbakan olarak yemin etti. (m-031827)
+Atlas günü 1995-07-06 (zayıf site) · okunan: 1995-07-04 — St Kitts and Nevis Hükûmeti, https://www.gov.kn/the-right-hon-denzil-l-douglas/ — «sworn in as Prime Minister on July 4th». DURUM: AÇIK (gün değiştirilmedi)
+
+## Ç-ZAYIF-0101-7 — Rusya'daki olaylar üzerine Finlandiya'da genel grev başladı; Ekim Manifestosu Şubat Manife (m-028728)
+Atlas günü 1905-10-31 (zayıf site) · okunan: 1905-10-29 — Finland 100 (resmî yüzyıl sitesi), https://finland100.fi/timeline/1905-2/ — «29 October The general strike in Russia spreads to Finland». DURUM: AÇIK (gün değiştirilmedi)
+
+## Ç-ZAYIF-0101-8 — Fransız Somali Kıyısı'nın sınırları Habeş İmparatoru II. Menelik ile yapılan anlaşmayla be (m-028508)
+Atlas günü 1897-01-01 (zayıf site) · okunan: 1897-03-20 — Digithèque MJP (Univ. Perpignan), https://mjp.univ-perp.fr/constit/dj1859.htm (Fransa-Menelik sözleşmesi, Addis Ababa, 20 Mart 1897, sınır). DURUM: gün okunan kaynağa göre değişti, AÇIK (ikinci kaynak yok)
+
+## Ç-ZAYIF-0101-9 — İdarî merkez Obock'tan Cibuti'ye taşındı. (m-028390)
+Atlas günü 1892-01-01 (zayıf site) · okunan: 1894-01-01 — A. Gascon (Univ. Paris VIII), Universalis «Djibouti, ville», https://www.universalis.fr/encyclopedie/djibouti-ville/ — «transféra, en 1894, le chef-lieu, au sud du golfe, à Djibouti». DURUM: AÇIK (gün değiştirilmedi)
+
+## Ç-ZAYIF-0101-10 — Koloni Fransız Somali Sahili adını aldı. (m-028498)
+Atlas günü 1896-01-01 (zayıf site) · okunan: 1896-05-20 — Digithèque MJP (Univ. Perpignan), https://mjp.univ-perp.fr/constit/dj1859.htm Décret du 20 mai 1896 «Ils formeront un ensemble sous la dénomination de Côte française des Somalis et dépendances.». DURUM: gün okunan kaynağa göre değişti, AÇIK (ikinci kaynak yok)
