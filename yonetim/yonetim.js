@@ -43,7 +43,112 @@
     for (i = 0; i < no.length; i++) { h ^= no.charCodeAt(i); h = Math.imul(h, 16777619) >>> 0; }
     return SIFAT[h % 24] + " " + AD[Math.floor(h / 24) % 24] + " " + (10 + Math.floor(h / 576) % 90);
   }
-  function kisiAdi(x) { return x.kullanici ? "@" + x.kullanici : takmaAd(String(x.kisi)); }
+  function anonimAdi(x) { return x.kullanici ? "@" + x.kullanici : takmaAd(String(x.kisi)); }
+  function kisiAdi(x) { return cihazAdi(x.kisi) || anonimAdi(x); }
+
+  // ─── Yöneticinin kendi cihazları (31 Aralık 2026; supabase/gunluk_g2_cihaz.sql) ──────
+  // Numara → yöneticinin verdiği ad. Yalnız yöneticinin KENDİ cihazları içindir; başka üyenin
+  // hesabına bağlı numaraya ad verilmez. Tablo yoksa CIHAZLAR = null: sayfa eskisi gibi çalışır.
+  var CIHAZ_SECENEK = ["EMRELIC", "LAB", "KASA", "UMIT", "HAVVA", "MAC", "SAMSUNG TELEFON"];
+  var CIHAZLAR = null, cihazHata = "", benimKullanici = null;
+  var yenidenCiz = function () {};                 // ad değişince eldeki veriyle yeniden çizer (sunucuya sormaz)
+  function cihazAdi(no) { return CIHAZLAR && CIHAZLAR.get(String(no)) || null; }
+  function buNumara() {
+    try { var n = localStorage.getItem("ka_kisi"); return /^[A-Za-z0-9]{16,64}$/.test(n || "") ? n : null; } catch (e) { return null; }
+  }
+  function cihazHataYaz(h) {
+    return /does not exist|schema cache|could not find/i.test(h.message || "")
+      ? "Cihaz adları henüz kurulmadı: supabase/gunluk_g2_cihaz.sql Supabase'te bir kez çalıştırılmalı."
+      : "Cihaz adları alınamadı: " + (h.message || "bilinmeyen hata");
+  }
+  function cihazlariAl(r) {
+    if (r.error) { CIHAZLAR = null; cihazHata = cihazHataYaz(r.error); return; }
+    CIHAZLAR = new Map(); cihazHata = "";
+    (r.data || []).forEach(function (x) { CIHAZLAR.set(String(x.kisi), String(x.ad)); });
+  }
+  // Bu tarayıcının kendi numarası hep adlandırılabilir; başka üyenin hesabına bağlı numara adlandırılamaz.
+  function adlanabilir(x) {
+    return !!CIHAZLAR && (x.kisi === buNumara() || !x.kullanici || x.kullanici === benimKullanici || !!cihazAdi(x.kisi));
+  }
+  function adFormu(no, vazgec) {
+    var f = el("form", "ad-formu"), simdiki = cihazAdi(no) || "";
+    var sec = el("select"); sec.setAttribute("aria-label", "Cihaz adı");
+    [["", "Cihazı seçin"]].concat(CIHAZ_SECENEK.map(function (a) { return [a, a]; }), [["*", "Başka…"]]).forEach(function (p) {
+      var op = el("option", null, p[1]); op.value = p[0]; sec.appendChild(op);
+    });
+    var yaz = el("input"); yaz.maxLength = 40; yaz.placeholder = "Cihazımın adı"; yaz.setAttribute("aria-label", "Cihazımın adı");
+    sec.value = !simdiki ? "" : CIHAZ_SECENEK.indexOf(simdiki) >= 0 ? simdiki : "*";
+    if (sec.value === "*") yaz.value = simdiki;
+    function goster() { yaz.hidden = sec.value !== "*"; }
+    sec.addEventListener("change", function () { goster(); if (!yaz.hidden) yaz.focus(); });
+    goster();
+    var kaydet = el("button", "vurgu", "Kaydet"), durum = el("span", "hata"); kaydet.type = "submit";
+    durum.setAttribute("role", "alert");
+    f.appendChild(sec); f.appendChild(yaz); f.appendChild(kaydet);
+    async function islem(sorgu, sonra) {
+      f.querySelectorAll("button").forEach(function (b) { b.disabled = true; });
+      durum.textContent = "";
+      var r;
+      try { r = await sorgu(); } catch (e) { r = { error: e }; }
+      f.querySelectorAll("button").forEach(function (b) { b.disabled = false; });
+      if (r.error) { durum.textContent = "Kaydedilemedi: " + (r.error.message || "bağlantı hatası"); return; }
+      if (CIHAZLAR) sonra();
+      if (f.isConnected) yenidenCiz();               // bu arada başka sayfaya geçildiyse onu ezme
+    }
+    f.addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      var ad = (sec.value === "*" ? yaz.value : sec.value).replace(/\s+/g, " ").trim();
+      if (!ad) { durum.textContent = "Önce bir ad seçin."; return; }
+      islem(function () { return sb.from("yonetici_cihazlari").upsert({ kisi: no, ad: ad }, { onConflict: "kisi" }); },
+        function () { CIHAZLAR.set(no, ad); });
+    });
+    if (simdiki) {
+      var kaldir = el("button", null, "Adı kaldır"); kaldir.type = "button";
+      kaldir.addEventListener("click", function () {
+        islem(function () { return sb.from("yonetici_cihazlari").delete().eq("kisi", no); }, function () { CIHAZLAR.delete(no); });
+      });
+      f.appendChild(kaldir);
+    }
+    if (vazgec) { var v = el("button", null, "Vazgeç"); v.type = "button"; v.addEventListener("click", vazgec); f.appendChild(v); }
+    f.appendChild(durum);
+    return f;
+  }
+  // Numara yoksa nedeni ve ne yapılacağı: js/ziyaret.js'in izin kurallarına göre.
+  function numaraYokNedeni() {
+    var izin = null, dnt = navigator.doNotTrack === "1" || window.doNotTrack === "1";
+    try { izin = localStorage.getItem("ka_cerez"); }
+    catch (e) { return ["Tarayıcı bu siteye veri saklatmıyor (gizli pencere ya da engellenmiş site verisi).", "Atlası olağan bir pencerede açın."]; }
+    if (izin === "hayir") return ["Bu tarayıcıda istatistik bildirimine “Reddet” denmiş; ziyaretleri kaydedilmiyor.", "sifirla"];
+    if (izin === "evet") return ["İzin verilmiş ama numara daha oluşmamış.", "Atlası bir kez açıp bu sayfaya dönün."];
+    if (dnt) return ["Bu tarayıcı “izleme” (Do Not Track) diyor; ziyaretleri kaydedilmiyor ve bildirim gösterilmiyor.",
+      "Tanınmasını isterseniz tarayıcı ayarlarından bu seçeneği kapatın, atlası açıp “Kabul” deyin, sonra bu sayfaya dönün."];
+    return ["Bu tarayıcıda istatistik bildirimine henüz cevap verilmemiş; ziyaretleri kaydedilmiyor.", "Atlası açıp “Kabul” deyin, sonra bu sayfaya dönün."];
+  }
+  function buTarayici(satirlar) {
+    var kutu = el("section", "kutu bu-tarayici"), no = buNumara();
+    kutu.appendChild(el("h2", null, "Bu tarayıcı"));
+    if (!no) {
+      var n = numaraYokNedeni();
+      kutu.appendChild(el("p", null, "Bu tarayıcının numarası yok. " + n[0]));
+      var ne = el("p", "bilgi", n[1] === "sifirla" ? "Tanınmasını isterseniz " : n[1]);
+      if (n[1] === "sifirla") {
+        var a = el("a", null, "tercihi sıfırlayın"); a.href = "../?cerez=sifirla"; ne.appendChild(a);
+        ne.appendChild(document.createTextNode(", açılan sayfada “Kabul” deyin, sonra bu sayfaya dönün."));
+      }
+      kutu.appendChild(ne);
+      return kutu;
+    }
+    var ad = cihazAdi(no), p = el("p"), kayit = (satirlar || []).some(function (x) { return x.kisi === no; });
+    p.appendChild(document.createTextNode("Bu tarayıcı: "));
+    p.appendChild(el("b", null, ad || takmaAd(no)));
+    p.appendChild(el("small", null, " " + (ad ? takmaAd(no) + " · " : "") + no.slice(0, 4)));
+    kutu.appendChild(p);
+    if (satirlar && !kayit) kutu.appendChild(el("p", "bilgi", "Bu numaranın seçili dönemde kaydı yok. Atlasta istatistik bildirimi yeniden çıkıyorsa “Kabul” deyin."));
+    if (!CIHAZLAR) { kutu.appendChild(el("p", "bilgi", cihazHata)); return kutu; }
+    kutu.appendChild(el("p", "bilgi", ad ? "Bu cihaz sizin olarak kayıtlı." : "Bu cihaz sizinse adını seçin:"));
+    kutu.appendChild(adFormu(no));
+    return kutu;
+  }
   var ULKE_AD = null;
   function ulkeAdi(kod) {
     if (!kod || kod === "??") return "bilinmiyor";
@@ -121,6 +226,7 @@
 
   // ─── Kişi listesi ve kişi kartı (11 Aralık 2026) ─────────────────────────────
   var suzgec = "hepsi";
+  var KISI_SINIR = 1000;                           // ziyaret_kisiler() üst sınırı; "cihazlarım hariç" sayıları bu listeden çıkar
   function ozetBilgi(x) {
     return [x.ulke ? ulkeAdi(x.ulke) : null, x.cihaz ? CIHAZ_AD[x.cihaz] || x.cihaz : null,
       x.isletim ? ISLETIM_AD[x.isletim] || x.isletim : null, x.tarayici ? TARAYICI_AD[x.tarayici] || x.tarayici : null, x.dil].filter(Boolean).join(" · ");
@@ -131,7 +237,10 @@
     if (k.hata) { kutu.appendChild(el("div", "hata", "Kişi listesi alınamadı: " + k.hata)); return kutu; }
     var sat = k.satirlar || [];
     var cubuk = el("div", "arac"), yer = el("div", "tablo-kap");
-    [["hepsi", "Hepsi"], ["donen", "Tekrar gelenler"], ["uye", "Üyeler"], ["anonim", "Anonimler"]].forEach(function (p) {
+    var secenek = [["hepsi", "Hepsi"], ["donen", "Tekrar gelenler"], ["uye", "Üyeler"], ["anonim", "Anonimler"]];
+    if (CIHAZLAR) secenek.push(["benim", "Benim cihazlarım"], ["oteki", "Ötekiler"]);
+    else if (suzgec === "benim" || suzgec === "oteki") suzgec = "hepsi";
+    secenek.forEach(function (p) {
       var b = el("button", suzgec === p[0] ? "vurgu" : null, p[1]);
       b.addEventListener("click", function () {
         suzgec = p[0];
@@ -147,9 +256,12 @@
         if (suzgec === "donen") return x.ziyaret > 1 || new Date(x.ilk) < bas;
         if (suzgec === "uye") return !!x.kullanici;
         if (suzgec === "anonim") return !x.kullanici;
+        if (suzgec === "benim") return !!cihazAdi(x.kisi);
+        if (suzgec === "oteki") return !cihazAdi(x.kisi);
         return true;
       });
-      if (!s.length) { yer.appendChild(el("div", "bos", "Bu süzgeçte kimse yok.")); return; }
+      if (suzgec === "oteki") yer.appendChild(el("p", "bilgi", "Adı olmayan satır yabancı demek değildir: sizin cihazınızdaki başka bir tarayıcı, gizli pencere ya da silinmiş tarayıcı verisi de olabilir."));
+      if (!s.length) { yer.appendChild(el("div", "bos", suzgec === "benim" ? "Bu dönemde gelen adlandırılmış cihaz yok." : "Bu süzgeçte kimse yok.")); return; }
       var t = el("table", "tablo"), h = el("tr");
       ["Kişi", "Son geliş", "Ziyaret", "Toplam süre", "Tıklama", "İlk geliş", "Bilgi"].forEach(function (b) { h.appendChild(el("th", null, b)); });
       var th = el("thead"), tb = el("tbody"); th.appendChild(h); t.appendChild(th); t.appendChild(tb);
@@ -157,14 +269,25 @@
         var r = el("tr"), ad = el("td"), b = el("button", "baglanti", kisiAdi(x));
         b.title = "Geçmiş ziyaretlerini aç";
         b.addEventListener("click", function () { location.hash = "kisi=" + x.kisi; });
-        ad.appendChild(b); ad.appendChild(el("small", null, " " + String(x.kisi).slice(0, 4)));
+        ad.appendChild(b);
+        ad.appendChild(el("small", null, " " + (cihazAdi(x.kisi) ? anonimAdi(x) + " · " : "") + String(x.kisi).slice(0, 4) +
+          (x.kisi === buNumara() ? " · bu tarayıcı" : "")));
+        if (adlanabilir(x)) {
+          var ver = el("button", "baglanti ad-ver", cihazAdi(x.kisi) ? "adı değiştir" : "benim cihazım");
+          ver.addEventListener("click", function () {
+            ver.hidden = true;
+            var f = adFormu(x.kisi, function () { f.remove(); ver.hidden = false; ver.focus(); });
+            ad.appendChild(f); f.querySelector("select").focus();
+          });
+          ad.appendChild(ver);
+        }
         r.appendChild(ad);
         [tarihYaz(x.son), sayi(x.ziyaret), sureYaz(x.kalma_sn), sayi(x.tik), tarihYaz(x.ilk), ozetBilgi(x)]
           .forEach(function (d) { r.appendChild(el("td", null, d)); });
         tb.appendChild(r);
       });
       yer.appendChild(t);
-      if (sat.length >= 300) yer.appendChild(el("p", "bilgi", "Yalnız en son gelen 300 kişi listelenir."));
+      if (sat.length >= KISI_SINIR) yer.appendChild(el("p", "bilgi", "Yalnız en son gelen " + sayi(KISI_SINIR) + " kişi listelenir."));
     }
     kutu.appendChild(cubuk); kutu.appendChild(yer); doldur();
     return kutu;
@@ -172,12 +295,19 @@
 
   var OLAY_AD = { acilis: "Siteyi açtı", madde: "Maddeye baktı", oynat: "Oynat'a bastı", ucus: "Uçuş kipi", dil: "Dil", sayfa: "Sayfa" };
   function kisiKarti(k) {
+    yenidenCiz = function () { kisiKarti(k); };
     temizle(govde);
     var geri = el("button", null, "← Listeye dön");
     geri.addEventListener("click", function () { location.hash = ""; });
     var arac = el("div", "arac"); arac.appendChild(geri); govde.appendChild(arac);
     govde.appendChild(el("h2", "kisi-ad", kisiAdi(k)));
     govde.appendChild(el("p", "bilgi", (k.eposta ? k.eposta + " · " : k.kullanici ? "" : "Anonim (takma ad, numaradan üretilir) · ") + "numara: " + k.kisi));
+    if (cihazAdi(k.kisi)) govde.appendChild(el("p", "bilgi", "Benim cihazım · " + anonimAdi(k) + (k.kisi === buNumara() ? " · bu tarayıcı" : "")));
+    if (!CIHAZLAR) govde.appendChild(el("p", "bilgi", cihazHata));
+    else if (k.kisi && adlanabilir(k)) {
+      govde.appendChild(el("p", "bilgi", "Bu numara sizin bir cihazınızsa adını seçin (başka ziyaretçiye ad vermeyin):"));
+      govde.appendChild(adFormu(k.kisi));
+    }
     if (!k.ziyaret) { govde.appendChild(el("p", "bos", "Bu numaranın kaydı yok (silinmiş olabilir).")); return; }
 
     var kk = el("div", "kartlar");
@@ -190,7 +320,7 @@
     if (k.diger && k.diger.length) {
       var dg = el("p", "bilgi", "Bu üyenin öteki tarayıcıları: ");
       k.diger.forEach(function (no) {
-        var b = el("button", "baglanti", takmaAd(no)); b.addEventListener("click", function () { location.hash = "kisi=" + no; });
+        var b = el("button", "baglanti", cihazAdi(no) || takmaAd(no)); b.addEventListener("click", function () { location.hash = "kisi=" + no; });
         dg.appendChild(b); dg.appendChild(document.createTextNode(" "));
       });
       govde.appendChild(dg);
@@ -219,7 +349,31 @@
     return m + (/does not exist|schema cache|could not find/i.test(m) ? " — supabase/gunluk_g1.sql'in son hâli Supabase'te koşturulmalı." : "");
   }
 
+  // Özetin kendi cihazlar çıkarılmış hâli. Sunucudaki özet kişi süzmez; sayılar kişi listesinden toplanır.
+  function haricKartlar(o, sat) {
+    var bas = Date.now() - gun * 864e5, uye = {};
+    var s = sat.filter(function (x) { return !cihazAdi(x.kisi); });
+    function topla(ad) { return s.reduce(function (t, x) { return t + (Number(x[ad]) || 0); }, 0); }
+    s.forEach(function (x) { if (x.kullanici) uye[x.kullanici] = 1; });
+    var ziyaret = topla("ziyaret"), donen = s.filter(function (x) { return x.ziyaret > 1 || new Date(x.ilk) < bas; }).length;
+    var b = el("section", "haric"), kk = el("div", "kartlar");
+    b.appendChild(el("h2", null, "Kendi cihazlarım hariç"));
+    kart(kk, sayi(s.length), "tekil ziyaretçi (takma numara)");
+    kart(kk, sayi(Object.keys(uye).length), "giriş yapmış üye");
+    kart(kk, sayi(donen) + (s.length ? " (%" + Math.round(donen / s.length * 100) + ")" : ""), "tekrar gelen kişi");
+    kart(kk, sayi(ziyaret), "ziyaret");
+    kart(kk, sureYaz(ziyaret ? Math.round(topla("kalma_sn") / ziyaret) : null), "ziyaret başına ortalama süre");
+    kart(kk, sayi(topla("tik")), "tıklama (madde, harita, düğme)");
+    b.appendChild(kk);
+    b.appendChild(el("p", "bilgi", sayi(sat.length - s.length) + " numara sizin cihazınız olarak çıkarıldı. " +
+      (sat.length < Number(o.ziyaretci) ? "Yalnız en son gelen " + sayi(sat.length) + " kişiden hesaplandı. " : "") +
+      "Üstteki sayılar ve aşağıdaki listeler kendi cihazlarınızı da kapsar."));
+    return b;
+  }
+
   function ciz(o, kisiler) {
+    var kap = govde.querySelector(".tablo-kap"), kayma = kap ? kap.scrollTop : 0, sayfa = window.scrollY;
+    yenidenCiz = function () { ciz(o, kisiler); };
     temizle(govde);
     var arac = el("div", "arac");
     var sec = el("select");
@@ -231,6 +385,7 @@
     arac.appendChild(sec); arac.appendChild(yen);
     govde.appendChild(arac);
 
+    govde.appendChild(buTarayici(kisiler.satirlar));
     var kk = el("div", "kartlar");
     kart(kk, sayi(o.ziyaretci), "tekil ziyaretçi (takma numara)");
     kart(kk, sayi(o.uye_ziyaretci), "giriş yapmış üye");
@@ -245,6 +400,7 @@
       "üye olma oranı (" + sayi(o.uye_olan) + " / " + sayi(o.uye_aday) + ")");
     kart(kk, sayi(o.hata_sayisi), "sayfa hatası");
     govde.appendChild(kk);
+    if (CIHAZLAR && CIHAZLAR.size && kisiler.satirlar) govde.appendChild(haricKartlar(o, kisiler.satirlar));
     govde.appendChild(kisiListesi(kisiler));
 
     var iz = el("div", "izgara");
@@ -273,6 +429,9 @@
       "Ülke ve cihaz sayıları tekil kişi sayısıdır; çerezini silen ya da başka tarayıcıdan gelen yeni kişi sayılır. " +
       "Üye olma oranı: istatistiğe izin veren ve dönem başında üye olmayan kişilerden kaçının hesap açtığı. Yeni hesap sayısı izin vermeyenleri de kapsar.");
     govde.appendChild(not);
+    kap = govde.querySelector(".tablo-kap");
+    if (kap) kap.scrollTop = kayma;
+    window.scrollTo(0, sayfa);
   }
 
   var sira = 0;                                    // hızlı tıklamada geç gelen eski cevap yenisini ezmesin
@@ -289,9 +448,13 @@
     cik.addEventListener("click", async function () { await sb.auth.signOut(); baslat(); });
     oturumAlani.appendChild(cik);
     var no = hashKisi();
-    var cevap = await Promise.all(no ? [sb.rpc("ziyaret_kisi", { p_kisi: no })]
-      : [sb.rpc("ziyaret_ozet", { p_gun: gun }), sb.rpc("ziyaret_kisiler", { p_gun: gun })]);
+    var ortak = [sb.from("yonetici_cihazlari").select("kisi,ad"),
+      sb.from("profiller").select("kullanici_adi").eq("id", oturum.user.id).maybeSingle()];
+    var cevap = await Promise.all(ortak.concat(no ? [sb.rpc("ziyaret_kisi", { p_kisi: no })]
+      : [sb.rpc("ziyaret_ozet", { p_gun: gun }), sb.rpc("ziyaret_kisiler", { p_gun: gun, p_sinir: KISI_SINIR })]));
     if (benim !== sira) return;
+    cihazlariAl(cevap.shift());
+    var pr = cevap.shift(); benimKullanici = pr.data ? pr.data.kullanici_adi : null;
     var r = cevap[0];
     if (r.error) {
       temizle(govde);
