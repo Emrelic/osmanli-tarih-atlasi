@@ -342,3 +342,16 @@ kong-vattara	1710-01-01#1	2027-01-01
 kong-vattara	1744-01-01#1	2027-01-01
 kong-vattara	1888-02-20#1	2027-01-01
 kong-vattara	1897-05-01#1	2027-01-01
+kilva-sultanligi	1310-01-01#1	2027-01-01
+kilva-sultanligi	1331-01-01#1	2027-01-01
+kilva-sultanligi	1502-01-01#1	2027-01-01
+kilva-sultanligi	1505-01-01#1	2027-01-01
+kenya-kuzey-halklari	1281-01-01#1	2027-01-01
+kenya-kuzey-halklari	1888-01-01#1	2027-01-01
+kenya-kuzey-halklari	1895-07-01#1	2027-01-01
+kenedugu	1650-01-01#1	2027-01-01
+kenedugu	1877-01-01#1	2027-01-01
+kenedugu	1887-01-01#1	2027-01-01
+kenedugu	1898-05-01#1	2027-01-01
+kebbi	1516-01-01#1	2027-01-01
+kebbi	1523-01-01#1	2027-01-01

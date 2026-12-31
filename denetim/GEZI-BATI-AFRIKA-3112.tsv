@@ -35,3 +35,5 @@ S-20	massina	1845-01-01#1	kuşku	Mopti çevresi Masina'nın ortasında "Bambara 
 S-20	massina	1862-05-16#1	kuşku	Harita Mopti çevresini 1862'de "Fransa İmparatorluğu" boyuyor; veri __BOSLUK__/tekrur (98cdc67e9d, 29.12; koşu 1228'den sonra, sonraki koşuda düzelmeli). 1862#2 aynı.
 S-23	kru-grebo	1822-04-25#1	kesin	Madde "sınırları daraldı" diyor, haritada Kru-Grebo alanı o gün tümden kalkıyor; veride Grand Cess kru-grebo 1822-04-25'te bitiyor, Harper, Zwedru ve Gbarnga da aynı günden liberya (1822 yerleşimi yalnız Monrovia çevresiydi).
 S-23	kong-vattara	1897-05-01#1	kuşku	Madde Samori'nin Kong'u yıkmasını anlatıyor, harita aynı gün Kong'u doğrudan Fransız gösteriyor (veride 1897-05-01'den fransa-cumhuriyet); Samori yıkımı haritada yok.
+S-24	kebbi	1516-01-01#1	kesin	Kebbi'nin bağımsızlık ilanında haritada Kebbi hiç yok; veride hiçbir yerleşimde kebbi sahipliği bulunmuyor (Birnin Kebbi 1903 öncesi dönemsiz), 1516-1805 boyunca devlet haritaya çıkamıyor.
+S-24	kebbi	1523-01-01#1	kesin	Muhammad Kanta maddesinde Kebbi haritada yok, Sokoto-Kebbi yöresi Adar Hausa sahası boyalı (aynı kök: veride kebbi sahipli yerleşim yok).
