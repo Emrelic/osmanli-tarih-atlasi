@@ -162,3 +162,17 @@ sine-salum	1853-01-01#1	2026-12-31
 sine-salum	1867-07-18#1	2026-12-31
 sine-salum	1887-01-01#1	2026-12-31
 sidamo-kralliklari	1281-01-01#1	2026-12-31
+sidamo-kralliklari	1891-01-01#1	2026-12-31
+sidamo-kralliklari	1897-01-01#1	2026-12-31
+shewa	1813-01-01#1	2026-12-31
+sakalava-menabe	1600-01-01#1	2026-12-31
+sakalava-menabe	1610-01-01#1	2026-12-31
+sakalava-menabe	1685-01-01#1	2026-12-31
+sakalava-menabe	1897-02-28#1	2026-12-31
+sakalava-boina	1690-01-01#1	2026-12-31
+sakalava-boina	1700-01-01#1	2026-12-31
+sakalava-boina	1822-01-01#1	2026-12-31
+sakalava-boina	1897-02-28#1	2026-12-31
+ruanda	1300-01-01#1	2026-12-31
+ruanda	1853-01-01#1	2026-12-31
+ruanda	1897-01-01#1	2026-12-31
