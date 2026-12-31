@@ -207,8 +207,8 @@ window.OLAYLAR_2S1019 = [
   yer:"Borås, Härnösand, Iisalmi, Joensuu, Jokkmokk, Jukkasjärvi, Jyväskylä, Kokkola, Kuopio, Lappeenranta, Luleå, Mikkeli, Mora, Norrköping, Nurmes, Nyköping, Oulu, Pori, Rovaniemi, Savonlinna, Sodankylä, Stokholm, Tampere, Tornio, Umeå, Vaasa, Västerås, Växjö, İnari",
   kisiler:"Gustav Vasa (I. Gustav), II. Christian",
   etiket:["siyaset"],
-  d:"Stockholm Kan Banyosu'ndan (1520) sonra Danimarka kralı II. Christian'a karşı ayaklanan Gustav Eriksson Vasa, Mayıs 1523'te Strängnäs'te toplanan İsveç Riksdag'ında 6 Haziran 1523'te kral seçildi. İsveç ve ona bağlı Finlandiya böylece 1397'den beri süren Kalmar Birliği'nden kesin olarak çıktı ve bağımsız İsveç Krallığı'nın Vasa dönemi başladı.",
-  kaynak:"Encyclopedia of World Biography (Gale) 'Gustavus I' — AYNEN: \"On June 6 it elected Gustavus Vasa king.\" · hassasiyet: GÜN" },
+  d:"Stockholm Kan Banyosu'ndan (1520) sonra Danimarka kralı II. Christian'a karşı ayaklanan Gustav Eriksson Vasa, Mayıs 1523'te Strängnäs'te toplanan İsveç Riksdag'ında 6 Haziran 1523'te kral seçildi. İsveç ve ona bağlı Finlandiya böylece 1397'den beri süren Kalmar Birliği'nden kesin olarak çıktı ve bağımsız İsveç Krallığı'nın Vasa dönemi başladı. 6 Haziran bugün İsveç'in millî günüdür.",
+  kaynak:"Encyclopedia of World Biography (Gale) 'Gustavus I' — AYNEN: \"On June 6 it elected Gustavus Vasa king.\" · hassasiyet: GÜN · Franklin D. Scott, Sweden: The Nation's History", tur:"kurulus", ic_not_ikiz:"IKIZ-3112: kronoloji_isvec.js 1523-06-06 «Gustav Vasa, Strängnäs'te kral seçildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_d: (data/devletler.js:824 ile birebir) ic_not_kaynak: devletler.js:824 ile doğrulandı" },
 
 
 { kimlik:"m-008718","toprak":true,  bolge:1, t:"1375-01-01",

@@ -98,12 +98,6 @@ window.KRONOLOJI_POLONYA = [
   kaynak:"Encyclopedia of Ukraine, 'Riga, Peace Treaty of' (encyclopediaofukraine.com/pages%5CR%5CI%5CRigaPeaceTreatyof.htm): \"signed on 18 March 1921... composed of 26 articles... remained valid until 17 September 1939\"; Wikisource, 'Treaty of Peace between Poland, Russia and the Ukraine' (birincil belge çevirisi); Library of Congress Poland study: \"the borders of the Second Polish Republic were not established until 1921... compromise peace treaty at Riga in early 1921\"",
   ic_not:"ÇİFT TEYİT: Encyclopedia of Ukraine + antlaşma metninin kendisi (Wikisource çevirisi) 18 Mart 1921; LoC 'early 1921' ile uyumlu. Sejm onayı 15 Nisan, belgelerin Minsk'te takası 3 Mayıs 1921 (Encyclopedia of Ukraine). Ön barış 12 Ekim 1920 ayrı madde yapılmadı." },
 
-{ kimlik:"m-039234","toprak":false,  t:"1926-05-12", b:"Mayıs Darbesi — Piłsudski Varşova'ya yürüyüp iktidarı ele geçirdi", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
-  etiket:["siyaset","darbe","polonya","pilsudski"],
-  yer_id:"Varşova",
-  d:"Dört yıllık etkisiz hükümetlerden sonra Piłsudski Mayıs 1926'da darbe yaptı; kuvvetleri 12 Mayıs'ta Varşova'ya girdi ve üç gün (12-15 Mayıs) içinde şehre hâkim oldu. Piłsudski ölümüne kadar (1935) 'sanacja' (millî arınma) denen yarı demokratik, yarı otoriter bir merkez rejime egemen oldu.",
-  kaynak:"Polish History Museum, 'Józef Piłsudski: The Father of independent Poland' (polishhistory.pl): \"In May 1926, Piłsudski... launched a coup d'état... Within three days (12–15 May 1926), his forces seized control of Warsaw\"; Library of Congress Poland study: \"in 1926 he assumed power in a coup that followed four years of ineffectual government... sanacja\"; historycentral.com (destekleyici): \"His army entered the city on May 12, 1926\"",
-  ic_not:"Pencere 12-15 Mayıs (polishhistory.pl); bazı kaynaklar 12-14 Mayıs. Başlangıç günü alındı. Ölü sayıları ve cumhurbaşkanı/başbakan istifa ayrıntıları (Wojciechowski, Witos) arama özetinden olduğundan gövdeye YAZILMADI." },
 
 // === E) İKİNCİ DÜNYA SAVAŞI =============================================================
 { kimlik:"m-039246", t:"1939-08-23", b:"Alman-Sovyet Saldırmazlık Paktı — gizli protokol Polonya'nın paylaşılmasının yolunu açtı", tur:"antlasma", onem:5, dunya:5, kapsam:"dis",

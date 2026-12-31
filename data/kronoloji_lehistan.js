@@ -524,11 +524,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Şairin küçük kızının ölümü üzerine yazdığı on dokuz ağıt, Polonya lirik şiirinin doruğu sayılır. Kişisel yasın felsefî bir sorgulamaya dönüştüğü bu diziyi Polonya edebiyat tarihi ulusal edebiyatın kurucu metinleri arasına koyar.",
   kaynak:"Norman Davies, God's Playground: A History of Poland (Oxford UP) — TDV bu taneciği kapsamıyor", yer_kon:[51.4286,21.7031] },
 
-{ kimlik:"m-011686","toprak":false,  t:"1580-04-10", b:"Zamość kuruldu — ideal Rönesans şehri", tur:"kultur",
-  onem:3, dunya:3, kapsam:"ic", etiket:["kultur","ekonomi","konu-ekonomi","konu-kultur"],
-  yer_id:"",
-  d:"Şansölye Jan Zamoyski, Padovalı mimar Bernardo Morando'ya baştan sona planlanmış bir şehir çizdirdi. Zamość, İtalyan ideal şehir kuramının Avrupa'da bütünüyle uygulanabilmiş sayılı örneğinden biridir.", ic_not_d:"Şehrin yerleşim kaydı atlasta bulunmuyor.",
-  kaynak:"Norman Davies, God's Playground: A History of Poland (Oxford UP) — TDV bu taneciği kapsamıyor", yer_kon:[50.7178,23.2478] },
 
 { kimlik:"m-011850","toprak":false,  t:"1594-01-01", b:"Zamość Akademisi kuruldu", tur:"kultur",
   onem:3, dunya:1, kapsam:"ic", etiket:["kultur","konu-kultur"],

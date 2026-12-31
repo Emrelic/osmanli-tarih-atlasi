@@ -48,7 +48,7 @@ window.KRONOLOJI_COK_SIRBISTAN = [
   gun:"25 Eylül 1345 (gün: Fine; TDV yalnız yıl verir)",
   d:"Bizans iç savaşından yararlanan Stefan Duşan, Doğu Makedonya'nın en önemli şehri Serez'i ele geçirdi ve burayı imparatorluğunun başşehirlerinden biri yaptı. Şehrin düşüşüyle Struma ve Mesta havzası da Sırp idaresine girdi; aynı yıl Duşan kendini 'Sırpların ve Rumların çarı' ilan edecektir.",
   ic_not_d:"Haritada Drama, Serez, Karaferye, Vodina, Kılkış, Gevgili, Petriç, Nevrokop 1345-01-01'de (yıl-temsilî) bizans→sirbistan kırılıyor. Serez için gün önerisi YERLESIM-ONERI'de.",
-  kaynak:"TDV `serez`: '1345'te Sırp Kralı Stefan Duşan tarafından ele geçirildiğinde Sırp İmparatorluğu'nun başşehri yapıldı.' Gün: J. V. A. Fine, The Late Medieval Balkans (1987)." },
+  kaynak:"TDV `serez`: '1345'te Sırp Kralı Stefan Duşan tarafından ele geçirildiğinde Sırp İmparatorluğu'nun başşehri yapıldı.' Gün: J. V. A. Fine, The Late Medieval Balkans (1987).", kisiler:"Stefan Duşan", ic_not_ikiz:"IKIZ-3112: kronoloji_cok_senkron_0930.js 1345-09-25 «Sırbistan Kralı Stefan Duşan Serez'i Bizans'tan alır» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV: serez (SEREZ) — gövde yıl verir: \"1345’te Sırp Kralı Stefan Duşan tarafından ele geçirildiğinde\" · gün: George C. Soulis, The Serbs and Byzantium during the Reign of Tsar Stephen Dušan (Washington 1984) ic_not_k: TDV yalnız YILI veriyor; gün Soulis'ten, sayfa açılmadı." },
 
 { kimlik:"m-008441","toprak":false,  t:"1349-05-21", b:"Duşan Kanunnâmesi (Zakonik) Üsküp meclisinde kabul edildi", tur:"kanun",
   onem:4, dunya:2, kapsam:"ic", etiket:["kanun","idari","konu-idari","konu-hukuk"],

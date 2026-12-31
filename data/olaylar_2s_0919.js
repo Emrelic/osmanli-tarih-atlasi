@@ -149,8 +149,8 @@ window.OLAYLAR_2S_0919 = [
 // ── 1580-04-10 ───────────────────────────────────────────────────────
 { kimlik:"m-011687","toprak":false,  bolge:1, t:"1580-04-10", b:"Zamość'ın kuruluş (lokasyon) belgesi", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Zamość",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
-  d:"Lehistan Büyük Kançıleri Jan Zamoyski, Zamość şehrinin kuruluş (lokasyon) belgesini verdi.",
-  kaynak:"Archiwum Państwowe w Zamościu (Zamość Devlet Arşivi), https://zamosc.ap.gov.pl/2026/04/10/akt-lokacyjny-zamoscia-z-10-kwietnia-1580-r-dokument-od-ktorego-zaczyna-sie-nasza-historia/ — AYNEN: \"Akt lokacyjny Zamościa z 10 kwietnia 1580 r.\" · hassasiyet: GÜN, veriyle birebir" },
+  d:"Lehistan Büyük Kançıleri Jan Zamoyski, Zamość şehrinin kuruluş (lokasyon) belgesini verdi. Şehri baştan sona Padovalı mimar Bernardo Morando'ya planlattı. Zamość, İtalyan ideal şehir kuramının Avrupa'da bütünüyle uygulanabildiği sayılı örneklerdendir.",
+  kaynak:"Archiwum Państwowe w Zamościu (Zamość Devlet Arşivi), https://zamosc.ap.gov.pl/2026/04/10/akt-lokacyjny-zamoscia-z-10-kwietnia-1580-r-dokument-od-ktorego-zaczyna-sie-nasza-historia/ — AYNEN: \"Akt lokacyjny Zamościa z 10 kwietnia 1580 r.\" · hassasiyet: GÜN, veriyle birebir · Norman Davies, God's Playground: A History of Poland (Oxford UP) — TDV bu taneciği kapsamıyor", ic_not_ikiz:"IKIZ-3112: kronoloji_lehistan.js 1580-04-10 «Zamość kuruldu — ideal Rönesans şehri» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_d: Şehrin yerleşim kaydı atlasta bulunmuyor." },
 
 // ── 1582-01 ──────────────────────────────────────────────────────────
 { kimlik:"m-011720","toprak":true,  bolge:2, t:"1582-01-15", b:"Yam Zapolski ateşkesi — Livonya ve Dorpat Lehistan'a geçti", tur:"antlasma", onem:3, dunya:4, kapsam:"dis", yer_id:"Tartu (Dorpat)",

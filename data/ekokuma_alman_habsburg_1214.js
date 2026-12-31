@@ -156,7 +156,7 @@ window.EKOKUMA_ALMAN_HABSBURG_1214 = [
 
 { id:"ah-grundgesetz-neden-anayasa-degil-1949", tur:"sebep-sonuc",
   baslik:"Almanya'nın anayasasının adı neden \"anayasa\" değil?",
-  olay:["1949-05-23|Grundgesetz"],
+  olay:["1949-05-23|Federal Almanya Cumhuriyeti kurulur: Temel Yasa ilan edilir, Batı Almanya'nın Berlin (batı kesimi), Hamburg, Münih, Frankfurt, Köln, Stuttgart vb. Müttefik işgal bölgelerinden yeni devlete geçer"],
   sebep:{ b:"Batılı müttefiklerin Batı Alman eyaletlerinden anayasa ve referandum istemesi", t:"1948-07-01" },
   sonuc:{ b:"Geçici sayılan 'Grundgesetz'in (Temel Yasa) ilanı", t:"1949-05-23" },
   bag:"Eyalet başbakanları ülkenin bölünmesini bir anayasayla kalıcılaştırmak istemedi",

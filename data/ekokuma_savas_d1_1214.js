@@ -506,7 +506,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
   "1941-12-07|Pearl Harbor",
   "1941-12-08|İngiltere, Malaya",
   "1941-12-11|Almanya ve İtalya ABD'ye",
-  "1945-08-09|SSCB Japonya'ya"
+  "1945-08-08|Sovyetler Birliği Japonya'ya savaş ilan etti"
  ],
  "kisa": "Eylül 1939'da Almanya'nın Polonya'ya saldırısıyla başlayan savaş, 1940-41'de Batı Avrupa, SSCB ve Pasifik'e yayıldı ve Ağustos 1945'te Japonya'nın teslimiyle bitti.",
  "metin": "■ NE ZAMAN/NEREDE\nEylül 1939 - Ağustos 1945 (EBSCO); Avrupa, Atlantik, Kuzey Afrika, SSCB, Pasifik ve Asya.\n\n■ TARAFLAR VE İTTİFAKLAR\nMihver: Almanya, İtalya, Japonya. Müttefikler: Britanya, Fransa, SSCB, ABD, Kanada ve diğerleri. İtalya 1943'te taraf değiştirdi; İspanya tarafsız kaldı.\n\n■ KOMUTANLAR/ÖNDERLER\nMihver: Hitler, Mussolini, Rommel. Müttefik: Roosevelt, Stalin, Montgomery, Patton, Nimitz, MacArthur.\n\n■ KUVVET VE KAYIP\n50 milyonu aşkın ölü, 100 milyondan fazla yaralı (EBSCO); Sovyet ölüleri sivil dahil 25 milyona kadar çıkabilir. Kaynak kuvvet toplamı vermiyor.\n\n■ SEBEP\nVersay'ın doğurduğu hoşnutsuzluk, Hitler'in yayılmacılığı, Britanya-Fransa'nın yatıştırma politikasının (Münih 1938) başarısızlığı, Japon saldırganlığı.\n\n■ SEYİR\n1) 1939-41: Polonya, Batı Avrupa, Britanya Muharebesi. 2) Haziran 1941: SSCB'ye saldırı; 7 Aralık 1941 Pearl Harbor ve ABD'nin katılımı. 3) 1942-43: Midway, El Alamein, Stalingrad. 4) 1944-45: Normandiya, Bulge, Berlin, Hiroşima-Nagazaki.\n\n■ SONUÇ\nAlmanya şartsız teslim oldu; Japonya Ağustos 1945'te teslim oldu.\n\n■ HARİTADA\nKronolojideki ilanlar devletlerin savaşa giriş günleridir; Polonya, Hollanda ve Pasifik'teki ele geçirmeler ayrıca izlenir.",

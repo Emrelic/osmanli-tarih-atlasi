@@ -20,12 +20,6 @@ window.KRONOLOJI_SINIR_ALMANYA_1919_1949 = [
 
 
 
-{ kimlik:"m-039304","toprak":true,  t:"1949-05-23", devlet:"almanya-federal-cumhuriyeti-bati", devletler:["almanya-federal-cumhuriyeti-bati","almanya-muttefik-isgali"], sinir_id:"",
-  b:"Grundgesetz ilan edildi — Federal Almanya Cumhuriyeti kuruldu", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", yer_id:"Bonn",
-  etiket:["konu-siyasi","almanya-federal-cumhuriyeti-bati","almanya-muttefik-isgali"],
-  d:"Parlamenter Konsey Bonn'da Temel Yasa'yı (Grundgesetz) 23 Mayıs 1949'da ilan etti; Batı işgal bölgelerinde Federal Almanya Cumhuriyeti bu tarihle kurulmuş sayılır.",
-  kaynak:"Bundesarchiv, «Verkündung des Grundgesetzes» https://www.bundesarchiv.de/themen-entdecken/online-entdecken/dokumente-zur-zeitgeschichte/verkuendung-des-grundgesetzes/ (OKUNDU): \"Am 23. Mai 1949 wurde das Grundgesetz der Bundesrepublik Deutschland in einer Sitzung des Parlamentarischen Rates\" ilan edildi · \"Mit der Unterzeichnung des Grundgesetzes in Bonn wurde am 23. Mai 1949 die Bundesrepublik Deutschland gegründet.\"",
-  ic_not:"Gün tek kaynaktan okundu. Yürürlük günü ayrı: bpb arama özeti 24 Mayıs 1949 diyor, sayfa bu oturumda açılmadı; maddede 23 Mayıs ilan/kuruluş günü kullanıldı, 24 Mayıs yazılmadı." },
 
 { kimlik:"m-039305","toprak":true,  t:"1949-10-07", devlet:"almanya-demokratik-cumhuriyeti", devletler:["almanya-demokratik-cumhuriyeti","almanya-muttefik-isgali"], sinir_id:"",
   b:"Geçici Halk Meclisi anayasayı yürürlüğe koydu — Alman Demokratik Cumhuriyeti kuruldu", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", yer_id:"Berlin",
