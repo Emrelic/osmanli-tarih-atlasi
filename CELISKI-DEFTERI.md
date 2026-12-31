@@ -3092,3 +3092,15 @@ Künye ve Addis Standard: 1891 · öteki atlas maddesi: 1897 · UNESCO General H
 
 ## Ç-KAZAN-1552 — Kazan ne gün düştü (1 Ocak 2027, DUZELT-TOPRAKSIZ-0101)
 TDV kazan-hanligi: 15 Ekim 1552 · D. A. Kotlyarov (2012), H. Ertürk (MANAS 15/2, 2026): 2 Ekim 1552 (eski takvim; yeni takvimde 12 Ekim, TDV günü iki takvimle de tutmuyor). KARAR: 2 Ekim 1552 (MACAIR, m-011230). DURUM: AÇIK (TDV günü farkı açıklanmadı).
+
+## Ç-SZEGED-1918 — Fransızlar Szeged'i ne zaman işgal etti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+Nagy M. (1986): 10 Aralık 1918'de 20-25 kişilik konaklama müfrezesi geldi · Tóth 2024 ve Kókai: 30 Aralık 1918'de 600 er ve 50 subay şehri işgal etti. KARAR: 30 Aralık 1918. DURUM: KAPALI.
+
+## Ç-LUGOS-1919 — Lugos'ta Romen idaresi ne zaman başladı (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+Kókai: 28 Mayıs 1919'da General de Tournadre yönetimi devretti · Moscovici 2018: 14 Temmuz 1919'da Fransız garnizonu şehirdeydi · iki yerel gazete: Romen ordusu 22 Temmuz 1919'da girdi. KARAR: 22 Temmuz 1919 (askerî giriş). DURUM: AÇIK (akademik gün tanığı yok).
+
+## Ç-KARADAG-1944 — Karadağ'da Alman işgali ne zaman bitti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+Atlas künyesi: 15 Aralık 1944 (akademik kaynak yok) · Hrvatska enciklopedija: çarpışmalar Ocak 1945'te bitti (ülke geneli). KARAR: 15 Aralık 1944 kaldı. DURUM: AÇIK.
+
+## Ç-PIRLEPE-1382 — Pirlepe Osmanlı'ya ne zaman geçti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+TDV «murad-i» ve «istip»: Timurtaş Paşa I. Murad zamanında aldı (Hoca Sâdeddin'e göre 784/1382; «istip» maddesi aynı seferin İştip için verdiği tarihi reddeder) · Hrvatska enciklopedija: Marko 1371-1395 arasında Osmanlı'ya bağlı olarak Prilep'te hüküm sürdü · TDV «ohri» ve «gorice»: bölge 1395'te ya da hemen sonra Osmanlı'ya geçti. KARAR: 1371-1395 bağlı prenslik, 1395'ten sonra doğrudan Osmanlı. DURUM: KAPALI.
