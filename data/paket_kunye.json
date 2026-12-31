@@ -170,11 +170,11 @@
     },
     {
      "yol": "data/devletler.js",
-     "sha": "1fd3dcf3f600010c",
-     "bayt": 7253249
+     "sha": "fb96ba1171b468be",
+     "bayt": 7272744
     }
    ],
-   "bayt": 6991932
+   "bayt": 6994029
   },
   {
    "paket": "data/paket_06.js",
@@ -279,8 +279,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_avrupa_bati.js",
-     "sha": "148c49fcc9f3479d",
-     "bayt": 181844
+     "sha": "e3822bc7586db071",
+     "bayt": 182383
     },
     {
      "yol": "data/kronoloji_sinir_ortadogu.js",
@@ -304,13 +304,13 @@
     },
     {
      "yol": "data/kronoloji_sinir_okyanusya.js",
-     "sha": "32802f5ae83ddd61",
-     "bayt": 10796
+     "sha": "289c74c4cb92a173",
+     "bayt": 10870
     },
     {
      "yol": "data/kronoloji_cok_1dunya_A.js",
-     "sha": "34e83f9beb009f30",
-     "bayt": 96900
+     "sha": "7acf82708ef0fc4f",
+     "bayt": 98586
     },
     {
      "yol": "data/kronoloji_cok_1dunya_B.js",
@@ -329,8 +329,8 @@
     },
     {
      "yol": "data/kronoloji_portekiz.js",
-     "sha": "1f9f5d124bd1efe8",
-     "bayt": 77160
+     "sha": "29645dfcf9196a91",
+     "bayt": 77372
     },
     {
      "yol": "data/kronoloji_cin.js",
@@ -339,8 +339,8 @@
     },
     {
      "yol": "data/kronoloji_hindistan.js",
-     "sha": "0259fb2703da3f64",
-     "bayt": 131714
+     "sha": "9a3030df8d0843e9",
+     "bayt": 131794
     },
     {
      "yol": "data/kronoloji_sinir_polonya_1915.js",
@@ -354,8 +354,8 @@
     },
     {
      "yol": "data/kronoloji_sinir_nokta2.js",
-     "sha": "a0c7b7954c2f10b9",
-     "bayt": 125878
+     "sha": "9212b8e1e1db9e0d",
+     "bayt": 125971
     },
     {
      "yol": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
@@ -498,23 +498,23 @@
      "bayt": 19880
     }
    ],
-   "bayt": 4387737
+   "bayt": 4388093
   },
   {
    "paket": "data/paket_10.js",
    "kaynak": [
     {
      "yol": "data/kronoloji_akkoyunlu.js",
-     "sha": "f6160406dd2b49c4",
-     "bayt": 70228
+     "sha": "35089db93bc27c13",
+     "bayt": 70308
     },
     {
      "yol": "data/kronoloji_karakoyunlu.js",
-     "sha": "ba9ec836f86bfc7f",
-     "bayt": 61879
+     "sha": "f6cab21cdc671734",
+     "bayt": 61991
     }
    ],
-   "bayt": 90601
+   "bayt": 90609
   },
   {
    "paket": "data/paket_11.js",
@@ -577,8 +577,8 @@
     },
     {
      "yol": "data/kronoloji_balkan.js",
-     "sha": "d9bbdf55947a80ad",
-     "bayt": 156753
+     "sha": "d193ea58104a6c48",
+     "bayt": 156999
     },
     {
      "yol": "data/kronoloji_dogu_afrika.js",
@@ -687,8 +687,8 @@
     },
     {
      "yol": "data/kronoloji_sirbistan.js",
-     "sha": "30a0d83ac0c42340",
-     "bayt": 34734
+     "sha": "ded88660201df391",
+     "bayt": 34822
     },
     {
      "yol": "data/kisiler.js",
@@ -701,7 +701,7 @@
      "bayt": 176013
     }
    ],
-   "bayt": 2043567
+   "bayt": 2043611
   },
   {
    "paket": "data/paket_13.js",
@@ -1910,8 +1910,8 @@
     },
     {
      "yol": "data/kronoloji_cok_gurcistan.js",
-     "sha": "55dbd6a235c2b153",
-     "bayt": 39305
+     "sha": "f0b6567442a25837",
+     "bayt": 39215
     },
     {
      "yol": "data/kronoloji_cok_hollanda.js",
@@ -1949,7 +1949,7 @@
      "bayt": 16571
     }
    ],
-   "bayt": 954235
+   "bayt": 954264
   },
   {
    "paket": "data/paket_38.js",
@@ -2517,8 +2517,8 @@
     },
     {
      "yol": "data/kronoloji_cok_dogu_500_1281.js",
-     "sha": "d6d90cf901c795e5",
-     "bayt": 1158255
+     "sha": "ffc5acfd61de5fce",
+     "bayt": 1158523
     },
     {
      "yol": "data/kronoloji_cok_1923_1945.js",
@@ -2586,7 +2586,7 @@
      "bayt": 25978
     }
    ],
-   "bayt": 3532777
+   "bayt": 3532808
   },
   {
    "paket": "data/paket_32.js",
@@ -2701,8 +2701,8 @@
     },
     {
      "yol": "data/olaylar_cinhindi_1115b.js",
-     "sha": "ecd2fdaa518684b5",
-     "bayt": 15380
+     "sha": "ebb6cb8206484777",
+     "bayt": 15448
     },
     {
      "yol": "data/olaylar_mogolistan_1115b.js",
@@ -2715,7 +2715,7 @@
      "bayt": 2894
     }
    ],
-   "bayt": 98976
+   "bayt": 98978
   },
   {
    "paket": "data/paket_41.js",

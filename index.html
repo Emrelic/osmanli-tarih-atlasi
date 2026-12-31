@@ -84,8 +84,11 @@
 @media (max-width: 700px) { #yapim-pencere.serit p { display: none; } }
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
+<!-- ACILIS-TAM-3112: kütüphaneler sayfanın ortasında; başta istenmezse sıradaki bütün betikler onları bekler. Sürüm değişirse etiketle BİRLİKTE değişir. -->
+<link rel="preload" as="script" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js" integrity="sha384-5+cfbwT0iiub6VsQAdn6yz16nr6sDiQoHx6tm4O8OVYXHYOxcffFmCJBL0dgdvGp" crossorigin="anonymous">
+<link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd.min.js" integrity="sha384-2gzcIyrtB96QDjrxsFcJ1O461CWiXJ8fiHgIkJLwTgy4WTktHXTOXt4dviXz9Y5Q" crossorigin="anonymous">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
-<script>window.SURUM="r23269";</script>
+<script>window.SURUM="r23284";</script>
 <script>/* NEHIR-GECIT-1223 (PROTOTİP, varsayılan KAPALI): yalnız ?nehirgecit=1 ile geçiş noktası katmanı yüklenir; kapalıyken ek istek yok. */
 if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.search)) addEventListener("load", function () {
   ["data/nehir_gecit_pilot.js", "js/nehir_gecit.js"].reduce(function (p, d) { return p.then(function () { return new Promise(function (ok) {
@@ -228,18 +231,18 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/paket_02.js?v=r50504394">
 <link rel="preload" as="script" href="data/paket_03.js?v=r18056067">
 <link rel="preload" as="script" href="data/paket_04.js?v=r159422167">
-<link rel="preload" as="script" href="data/paket_05.js?v=r41273458">
+<link rel="preload" as="script" href="data/paket_05.js?v=r73243155">
 <link rel="preload" as="script" href="data/paket_06.js?v=r100174152">
 <link rel="preload" as="script" href="data/paket_07.js?v=r147643408">
 <link rel="preload" as="script" href="data/paket_08.js?v=r61817672">
-<link rel="preload" as="script" href="data/paket_09.js?v=r185499575">
+<link rel="preload" as="script" href="data/paket_09.js?v=r145306506">
 <link rel="preload" as="script" href="data/paket_41.js?v=r113191615">
-<link rel="preload" as="script" href="data/paket_30.js?v=r84178832">
-<link rel="preload" as="script" href="data/paket_31.js?v=r203155767">
+<link rel="preload" as="script" href="data/paket_30.js?v=r38603584">
+<link rel="preload" as="script" href="data/paket_31.js?v=r171117725">
 <link rel="preload" as="script" href="data/paket_32.js?v=r151799915">
-<link rel="preload" as="script" href="data/paket_10.js?v=r65689699">
+<link rel="preload" as="script" href="data/paket_10.js?v=r170371048">
 <link rel="preload" as="script" href="data/paket_11.js?v=r88076652">
-<link rel="preload" as="script" href="data/paket_12.js?v=r50090964">
+<link rel="preload" as="script" href="data/paket_12.js?v=r45368610">
 <link rel="preload" as="script" href="data/paket_13.js?v=r115357187">
 <link rel="preload" as="script" href="data/paket_14.js?v=r241549132">
 <link rel="preload" as="script" href="data/yerlesimler_epir.js?v=r176556090">
@@ -267,7 +270,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/olaylar_ok106.js?v=r15121132">
 <link rel="preload" as="script" href="data/olaylar_h7_asama.js?v=r135836581">
 <link rel="preload" as="script" href="data/paket_35.js?v=r196203186">
-<link rel="preload" as="script" href="data/paket_42.js?v=r230112039">
+<link rel="preload" as="script" href="data/paket_42.js?v=r53031832">
 <link rel="preload" as="script" href="data/olaylar_lab19_2s.js?v=r241836933">
 <link rel="preload" as="script" href="data/olaylar_umit19_asiret_1119.js?v=r235777225">
 <link rel="preload" as="script" href="data/olaylar_lab19_bos_1119.js?v=r86823792">
@@ -358,7 +361,8 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/donemler_ust.js?v=r85211864">
 <link rel="preload" as="script" href="data/donem_parca_on.js?v=r75155753">
 <link rel="preload" as="script" href="data/parca_manifest.js?v=r74047930">
-<link rel="preload" as="script" href="js/geo_coz.js?v=r128542639">
+<link rel="preload" as="script" href="data/acilis_tablosu.js?v=r165599226">
+<link rel="preload" as="script" href="js/geo_coz.js?v=r88909563">
 <link rel="preload" as="script" href="data/sehirler.js?v=r9438876">
 <link rel="preload" as="script" href="data/paket_38.js?v=r222688876">
 <link rel="preload" as="script" href="data/paket_27.js?v=r125277350">
@@ -454,7 +458,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/kronoloji_alman_1815_1871.js?v=r143890360">
 <link rel="preload" as="script" href="data/kronoloji_alman_1871_1918.js?v=r235384535">
 <link rel="preload" as="script" href="data/kronoloji_alman_weimar.js?v=r197658353">
-<link rel="preload" as="script" href="data/kronoloji_alman_nazi.js?v=r231590971">
+<link rel="preload" as="script" href="data/kronoloji_alman_nazi.js?v=r48194950">
 <link rel="preload" as="script" href="data/kronoloji_alman_1945_2000.js?v=r204905179">
 <link rel="preload" as="script" href="data/kronoloji_alman_kucuk_devletler.js?v=r232919330">
 <link rel="preload" as="script" href="data/kronoloji_bosluk1219_a.js?v=r69246176">
@@ -486,7 +490,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/kronoloji_isvec_a.js?v=r50600565">
 <link rel="preload" as="script" href="data/kronoloji_cok_fransa_a.js?v=r248174075">
 <link rel="preload" as="script" href="data/kronoloji_cok_fransa_b.js?v=r267209566">
-<link rel="preload" as="script" href="data/kronoloji_cok_fransa_c.js?v=r115613570">
+<link rel="preload" as="script" href="data/kronoloji_cok_fransa_c.js?v=r204507608">
 <link rel="preload" as="script" href="data/kronoloji_cok_fransa_f.js?v=r14789074">
 <link rel="preload" as="script" href="data/kronoloji_cok_iran_c.js?v=r35353096">
 <link rel="preload" as="script" href="data/savaslar_fransa_b.js?v=r51023671">
@@ -526,9 +530,9 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="js/ceviri.js?v=r90432557">
 <link rel="preload" as="script" href="data/bolge_etiket_tanim.js?v=r214542328">
 <link rel="preload" as="script" href="js/bolge_kronoloji.js?v=r226340679">
-<link rel="preload" as="script" href="js/kiyi.js?v=r189313635">
+<link rel="preload" as="script" href="js/kiyi.js?v=r180102573">
 <link rel="preload" as="script" href="data/yer_ad_donem.js?v=r178336788">
-<link rel="preload" as="script" href="js/app.js?v=r146628452">
+<link rel="preload" as="script" href="js/app.js?v=r229417780">
 <link rel="preload" as="script" href="data/devlet_ardil.js?v=r180698976">
 <link rel="preload" as="script" href="data/paylasim_hatlari.js?v=r95148049">
 <link rel="preload" as="script" href="data/paket_28.js?v=r122601854">
@@ -643,7 +647,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="data/antlasma_madde_iki_sicilya1799.js?v=r208733964">
 <link rel="preload" as="script" href="js/antlasma_oynatici.js?v=r178142414">
 <link rel="preload" as="script" href="js/anim_dili.js?v=r63557749">
-<link rel="preload" as="script" href="js/sefer_ok.js?v=r244751968">
+<link rel="preload" as="script" href="js/sefer_ok.js?v=r30477955">
 <link rel="preload" as="script" href="js/gelistirici.js?v=r135437879">
 <link rel="preload" as="script" href="data/tur_siniflari.js?v=r197039638">
 <link rel="preload" as="script" href="js/album.js?v=r82959085">
@@ -651,8 +655,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <link rel="preload" as="script" href="js/ucus_aciklama.js?v=r62700364">
 <link rel="preload" as="script" href="data/auth_ayar.js?v=r208973148">
 <link rel="preload" as="script" href="js/auth.js?v=r191465274">
-<link rel="preload" as="script" href="data/acilis_tablosu.js?v=r165599226">
-<link rel="preload" as="script" href="js/acilis.js?v=r178009637">
+<link rel="preload" as="script" href="js/acilis.js?v=r19769304">
 <link rel="preload" as="script" href="js/ziyaret.js?v=r138209528">
 <!-- ONYUKLE-SON -->
 </head>
@@ -1965,7 +1968,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
      (tazeliği yayın kapısı sınar). İçindekiler:
        data/devirler.js
        data/devletler.js -->
-<script src="data/paket_05.js?v=r41273458"></script>
+<script src="data/paket_05.js?v=r73243155"></script>
 <!-- ÇOK SEKMELİ ARAYÜZ (20 Ağustos 2026, KOORDİNATÖR görevi) — devletlerin
      DERİN kronolojileri. `data/devletler.js`teki habsburg/rusya/lehistan
      künyeleri hâlâ eski/kısa listeyi taşıyor (14/15/12 madde, çoğu Osmanlı
@@ -2070,7 +2073,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
        data/kronoloji_sinir_antik_hitit.js
        data/kronoloji_sinir_antik_frig.js
        data/kronoloji_sinir_antik_bizans_komsu.js -->
-<script src="data/paket_09.js?v=r185499575"></script>
+<script src="data/paket_09.js?v=r145306506"></script>
 <!-- ▼ data/paket_41.js — aşağıdaki 2 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
      değiştirmez. Kaynak değişirse: py arac/paketle.py yenile
@@ -2131,7 +2134,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
        data/kronoloji_cok_ukrayna.js
        data/kronoloji_cok_yunanistan.js
        data/kronoloji_cok_orta_amerika_2.js -->
-<script src="data/paket_30.js?v=r84178832"></script>
+<script src="data/paket_30.js?v=r38603584"></script>
 <!-- ═══ 30 EYLUL / 1 EKIM 2026 KAMPANYASI — 18 dosya, 1804 madde ═══════════
      🔴 BU DOSYALAR AYLARDIR DISKTE, COMMIT'LI VE DENETIMLERIN EVRENINDEYDI
         ama index.html onlari HIC YUKLEMIYORDU ⇒ tarayici goremiyordu, kullanici
@@ -2181,7 +2184,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
        data/kronoloji_cok_ince_kuzey_amerika.js
        data/kronoloji_cok_kuzey_amerika_k2.js
        data/kronoloji_cok_ince_misir_orta_asya.js -->
-<script src="data/paket_31.js?v=r203155767"></script>
+<script src="data/paket_31.js?v=r171117725"></script>
 <!-- ▼ data/paket_32.js — aşağıdaki 4 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
      değiştirmez. Kaynak değişirse: py arac/paketle.py yenile
@@ -2201,7 +2204,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
      (tazeliği yayın kapısı sınar). İçindekiler:
        data/kronoloji_akkoyunlu.js
        data/kronoloji_karakoyunlu.js -->
-<script src="data/paket_10.js?v=r65689699"></script>
+<script src="data/paket_10.js?v=r170371048"></script>
 <!-- 22 Agu 2026: yedi dosya data/ altinda TEMIZ duruyordu ama buraya bagli DEGILDI ⇒ 438 madde gorunmuyordu. Sema denetimi "ekranda var mi" diye SORMUYOR. -->
 <!-- ▼ data/paket_11.js — aşağıdaki 7 dosya buraya PAKETLENDİ (arac/paketle.py).
      Sıra korunmuştur; uç uca ekleme klasik betiklerin anlamını
@@ -2248,7 +2251,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
        data/kronoloji_sirbistan.js
        data/kisiler.js
        data/savaslar.js -->
-<script src="data/paket_12.js?v=r50090964"></script>
+<script src="data/paket_12.js?v=r45368610"></script>
 <!-- YERLESIM PARTILERI - hepsi yuklenir ve TEK diziye birlestirilir.
      2 Agustos 2026: kutu acildiginda 789 nokta (afrika 186 - asya 344 -
      avrupa 237 - ek 15 - ortaasya2 7) TOPRAGI CIZILIYOR ama ADI GORUNMUYORDU
@@ -2673,7 +2676,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
        data/olaylar_cinhindi_1115b.js
        data/olaylar_mogolistan_1115b.js
        data/olaylar_ortaasya_1115b.js -->
-<script src="data/paket_42.js?v=r230112039"></script>
+<script src="data/paket_42.js?v=r53031832"></script>
 <!-- LAB 19 KASIM 2s AÇIK BORCU (19 Kasım 2026): 157 açık kırılmanın kaynaklı maddeleri + ayna (ikiz_cekirdek) — window.OLAYLAR_LAB19_2S_P1..P6 -->
 <script src="data/olaylar_lab19_2s.js?v=r241836933"></script>
 <script src="data/olaylar_umit19_asiret_1119.js?v=r235777225"></script>
@@ -2952,7 +2955,9 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
      (kodla.py yay kendiliğinden yeniler). Sınav: kodla.py dilim-sina data <hedef>.
      Eski yol: ?parca=0 ya da bu satır yoksa tam havuz eskisi gibi iner. -->
 <script src="data/parca_manifest.js?v=r74047930"></script>
-<script src="js/geo_coz.js?v=r128542639"></script>
+<script src="data/acilis_tablosu.js?v=r165599226"></script>
+  <!-- AÇILIŞ TABLOSU — ülke → devlet + gün + gerekçe (js/acilis.js ve js/geo_coz.js okur; geo_coz.js'ten ÖNCE: açılış yılının dilimleri erken istenir) -->
+<script src="js/geo_coz.js?v=r88909563"></script>
 <script src="data/sehirler.js?v=r9438876"></script>
 <!-- Ⓑ DOLGU KATMANI (arac/dolgu.py) — window.DOLGU + DOLGU_PARCALAR +
      DOLGU_PARCA_HALKA. Üretilmemişse dosya YOKTUR ve yükleyici satırı
@@ -3264,7 +3269,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <script src="data/kronoloji_alman_1815_1871.js?v=r143890360"></script>
 <script src="data/kronoloji_alman_1871_1918.js?v=r235384535"></script>
 <script src="data/kronoloji_alman_weimar.js?v=r197658353"></script>
-<script src="data/kronoloji_alman_nazi.js?v=r231590971"></script>
+<script src="data/kronoloji_alman_nazi.js?v=r48194950"></script>
 <script src="data/kronoloji_alman_1945_2000.js?v=r204905179"></script>
 <script src="data/kronoloji_alman_kucuk_devletler.js?v=r232919330"></script>
 <script src="data/kronoloji_bosluk1219_a.js?v=r69246176"></script>
@@ -3300,7 +3305,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
 <!-- FRANSA A-F / IRAN C (9.12; KASA hazırlığı): KRONOLOJI_COK_* ve SAVASLAR_* desenleriyle app.js okur -->
 <script src="data/kronoloji_cok_fransa_a.js?v=r248174075"></script>
 <script src="data/kronoloji_cok_fransa_b.js?v=r267209566"></script>
-<script src="data/kronoloji_cok_fransa_c.js?v=r115613570"></script>
+<script src="data/kronoloji_cok_fransa_c.js?v=r204507608"></script>
 <script src="data/kronoloji_cok_fransa_f.js?v=r14789074"></script>
 <script src="data/kronoloji_cok_iran_c.js?v=r35353096"></script>
 <script src="data/savaslar_fransa_b.js?v=r51023671"></script>
@@ -3350,9 +3355,9 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
     title="Haritaya tıklayarak poligon çiz · çift tık / Enter bitirir · Esc iptal · Backspace son noktayı siler">✏️ Rötuş teklif et</button><em id="rotus-teklif-durum"></em>
   <label><input type="checkbox" data-katman="rotus" checked> <span>Rötuşlar</span><em id="kat-sayi-rotus"></em></label>
 </div>
-<script src="js/kiyi.js?v=r189313635"></script>
+<script src="js/kiyi.js?v=r180102573"></script>
 <script src="data/yer_ad_donem.js?v=r178336788"></script>  <!-- TARİHLİ YER ADI (post-it #486) — app.js okur -->
-<script src="js/app.js?v=r146628452"></script>
+<script src="js/app.js?v=r229417780"></script>
 <script src="data/devlet_ardil.js?v=r180698976"></script>  <!-- ARDIL-1217: devlet ardıllığı -->
 <script src="data/paylasim_hatlari.js?v=r95148049"></script>
 <!-- A-F ALTI KADEME · D/E/F KATMANI + ANTLAŞMA HARİTASI (GORUNUM-ABCD-0916, D-KATMAN).
@@ -3578,7 +3583,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
   <!-- OSMANLI-İKİ SİCİLYA İTTİFAKI 1799 md.1-9 (oynatıcı verisi; düğme yalnız açık antlasma_id) -->
 <script src="js/antlasma_oynatici.js?v=r178142414"></script>  <!-- ANTLAŞMA MİKRO OYNATICISI — obGoster'ı antlasma_harita.js'ten SONRA sarar -->
 <script src="js/anim_dili.js?v=r63557749"></script>
-<script src="js/sefer_ok.js?v=r244751968"></script>
+<script src="js/sefer_ok.js?v=r30477955"></script>
 <script src="js/gelistirici.js?v=r135437879"></script>  <!-- GELİŞTİRİCİ NOTLARI — GitHub Issues `harita-notu`; Claude tarafı arac/not.py -->
 <script src="data/tur_siniflari.js?v=r197039638"></script>
   <!-- TUR SINIFLARI: tur -> ana tur (KRON-ALAN-1108) -->
@@ -3589,9 +3594,7 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
      kütüphanesi (supabase-js) js/auth.js içinde TEMBEL yüklenir — açılışta inmez. Tasarım: denetim/GIRIS-TASARIM-1124.md -->
 <script src="data/auth_ayar.js?v=r208973148"></script>
 <script src="js/auth.js?v=r191465274"></script>
-<script src="data/acilis_tablosu.js?v=r165599226"></script>
-  <!-- AÇILIŞ TABLOSU — ülke → devlet + gün + gerekçe (js/acilis.js okur) -->
-<script src="js/acilis.js?v=r178009637"></script>  <!-- AÇILIŞ MADDESİ (ACILIS-MADDESI-1110) — ülkeye göre odak + gün; ?acilis=XX dener, ?acilis=yok kapatır; app.js SONRASI -->
+<script src="js/acilis.js?v=r19769304"></script>  <!-- AÇILIŞ MADDESİ (ACILIS-MADDESI-1110) — ülkeye göre odak + gün; ?acilis=XX dener, ?acilis=yok kapatır; app.js SONRASI -->
 <script src="forum/ayar.js"></script>  <!-- Supabase adresi + anon anahtar (forum ile ortak) -->
 <script src="js/ziyaret.js?v=r138209528"></script>  <!-- ZİYARETÇİ GÜNLÜĞÜ (YONETIM-KARAR-1124) — Kabul/Reddet bildirimi; reddedenin HİÇBİR ŞEYİ kaydedilmez; geç yüklenir -->
 </body>
