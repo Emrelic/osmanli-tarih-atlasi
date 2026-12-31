@@ -6,6 +6,7 @@
 Yöntem: motor yalnız verilen günlerde kırılma görsün diye yerleşim dönemleri (d/v/s/isg, kur, bit) ve hat
 pencereleri BELLEKTE o günlere yuvarlanır: her günün sahipliği o günün gerçek sahipliğidir. Peteklerden dolguya
 bütün aşamalar motorun kendisidir. Çıktı yazımından hemen önce durur; <ağaç> ayrı kopya olmalıdır.
+Günlerden en az biri Osmanlı dönemi içinde olmalı (motor Osmanlı kırılmasız çalışmaz).
 Çıktı: <dizin>/<ad>.pkl (govde, kirinti, bit, petek, dolgu.js yolu) ve <ad>.log
 """
 import os, subprocess, sys, time
@@ -26,7 +27,7 @@ def degis(a, b):
 
 degis("YERLER = girdi.yukle()\n", '''YERLER = girdi.yukle()
 import gun as _bg
-_BG = os.environ["BD_GUN"].split(","); _BN = [_bg.gun(x) for x in _BG]; _BSON = "1990-01-01"
+_BG = os.environ["BD_GUN"].split(","); _BN = [_bg.gun(x) for x in _BG]; _BSON = "2099-01-01"
 def _bd_yuvarla(d):            # d'ye eşit ya da sonraki ilk sınama günü
     n = _bg.gun(d)
     return next((g for g, k in zip(_BG, _BN) if k >= n), _BSON)
@@ -82,4 +83,7 @@ dg = os.path.join(AG, "data", "dolgu.js")
 if r.returncode == 0 and os.path.exists(dg):
     os.replace(dg, os.path.join(CIK, AD + ".dolgu.js"))
 print(AD, "çıkış", r.returncode, round(time.time() - t), "sn")
+for _a in ("devletler_harita.js", "donemler.js"):   # yarım çıktı sonraki denemenin kıyasını düşürür
+    if os.path.exists(os.path.join(AG, "data", _a)):
+        os.remove(os.path.join(AG, "data", _a))
 sys.exit(r.returncode)
