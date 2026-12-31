@@ -84,3 +84,9 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
 - Başlık gelmediği için yollar: (a) Supabase içinde yerel IP-şehir tablosu, yalnız Türkiye satırları: IP dışarı gitmez; tablonun boyutu,
   lisansı ve isabeti ölçülmedi, ayda bir elle yenilenir. (b) Emre'nin Cloudflare hesabında küçük bir Worker: kolay, ama
   ziyaretçinin tarayıcısı ayrıca Cloudflare'e bağlanır; Emre'nin açık onayı gerekir. (c) ipinfo gibi hizmete IP göndermek: YAPILMAZ.
+- **Yerel tablo ölçümü (31 Aralık 2026, Mac; Emre indirmeyi onayladı):** DB-IP City Lite 2026-12 (CC BY 4.0, sonucu gösteren sayfada
+  db-ip.com bağlantısı şart; 85 MB, 7.524.275 satır). Türkiye: 45.593 IPv4 + 10.391 IPv6 satır; ile göre birleştirilince
+  30.379 + 7.827 aralık, yani boyut sorun değil. "Şehir" sütunu İstanbul'da çoğunlukla İLÇE/SEMT verir (Esenyurt, Beyoğlu, Acıbadem…):
+  semt alınmayacağı için kullanılırsa yalnız **il** sütunu alınmalı. Türkiye IPv4 adreslerinin %54,5'i İstanbul görünüyor;
+  İstanbul dışındakilerin de İstanbul çıkması beklenir (isabet ölçülmedi). Bu Mac'in bağlantısı: İstanbul, doğruluğu Emre'ye soruldu.
+  Supabase'e hiçbir şey yüklenmedi.
