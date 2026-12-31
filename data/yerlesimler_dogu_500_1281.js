@@ -602,9 +602,9 @@ window.YERLESIMLER_DOGU_500_1281 = [
    {
     "f": "1096-01-01",
     "t": "1338-01-01",
-    "d": "__BOSLUK__",
+    "d": "phayao",
     "kesinlik": "yil",
-    "kaynak": "BOŞLUK BEYANI: sahip phayao (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"phayao\" geri yazılır) · Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni bu oturumda okundu), Bölüm 7: «the small independent T’ai state of P’ayao came into existence as early as 1096» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni bu oturumda okundu), Bölüm XII-5: «Ngam Miiang, chief of Phayao, and Mangrai, chief of Chiangrai, who in 1287» | BEYANLI YAKLAŞIKLIK: Hall devletin 1096'dan önce var olduğunu söyler, başkent şehir adını vermez; Phayao şehri devletin merkezi sayıldı. 1281 epok sınırı; Phayao'nun sonrası (1287 pakt, 1338/1411 öncesi bağımsızlık) kuyruğa bırakıldı. ‖ D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed), ch. 7: “the small independent T’ai state of P’ayao came into existence as early as 1096” ; “In 1287 Mangrai, Rama Khamheng and Ngam Muong, the Chief of P’ayao, met together and concluded a firm pact of friendship.” | BEYANLI YAKLAŞIKLIK: bitiş yılı 1338 (Lan Na'ya katılış) Hall'da yok; atlas phayao künyesi t=1338 (Wyatt'a dayandığı söylenen ham kayıt) — Wyatt, Thailand: A Short History archive.org'da kilitli, açılamadı"
+    "kaynak": "D. G. E. Hall, A History of South-East Asia, 4. bs.: Phayao devleti 1096 gibi erken bir tarihte ortaya çıktı · bitiş yılı (1338) depodaki maddeden, teyitsiz (BEYANLI)"
    },
    {
     "f": "1338-01-01",
@@ -1255,9 +1255,9 @@ window.YERLESIMLER_DOGU_500_1281 = [
    {
     "f": "1215-01-01",
     "t": "1523-01-01",
-    "d": "__BOSLUK__",
+    "d": "chutiya",
     "kesinlik": "onyil",
-    "kaynak": "BOŞLUK BEYANI: sahip chutiya (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"chutiya\" geri yazılır) · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — General Political Condition»: \"They were ruling with their capital at Sadiya at the beginning of the thirteenth century A.D. when the Ahoms entered the province\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Then followed a prolonged war with the Chutiyas which lasted for more than ten years (1513 to 1523).\" | f=1215 ALT SINIR İŞARETİDİR (13. yy başı 'Ahomlar vilayete girerken'; Ahomların Maulung'dan çıkışı 1215); t=1523 Ahom-Chutiya savaşının sonu ve Chutiya ülkesinin ilhakı (Majumdar VI). Majumdar'a göre Ahomlar 16. yy başında 'kesin boyun eğdirdi'; Chutiya künyesi t=1501 ile çelişir."
+    "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People VI, s. 387 vd.: 13. yy başında başkent Sadiya; 1513-1523 savaşıyla Ahom ilhakı · BEYANLI YAKLAŞIKLIK: başlangıç yılı yüzyıl hassasiyetinde"
    },
    {
     "f": "1523-01-01",

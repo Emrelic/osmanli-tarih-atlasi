@@ -24895,7 +24895,7 @@ window.DEVLETLER = [
   tur:"krallik",
   bolge:"guney-asya",
   f:"1187-01-01",
-  t:"1501-01-01",
+  t:"1523-01-01",
   baskent:"Sadiya",
   ozet:"Mevcut kunyenin f/t ve kapsam dogrulamasi icin eslesme kaydi.",
   kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — General Political Condition» (s. 387)",
