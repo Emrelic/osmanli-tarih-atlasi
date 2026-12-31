@@ -465,3 +465,23 @@ KOORDINATOR	1	m-015407	uygulandı	onem 3	onem 4	silinen m-015408 4 puandı
 KOORDINATOR	2	m-015520	uygulandı		Horse Creek adı ve «en kalabalık buluşma» geri kondu	silinen m-015519 (NPS)
 KOORDINATOR	2	m-014492	uygulandı		Lemhi Geçidi geri kondu	silinen m-026808 (lewis-clark.org)
 EK		m-010793	uygulandı	kronoloji_cok_orta_amerika.js	kronoloji_sinir_maddesiz3012.js	Zaculeu kırılması Değişmez 2 evreninde maddesizdi
+DENETIM	gun	m-027238	uygulandı	1830-08-01	1830-08-31	Avalon Project, «Treaty With the Chickasaw: 1830, Unratified» (avalon.law.yale.edu/19th_century/nt008.asp, okundu 31.12.2026): «entered into at Franklin, Tennessee, this 31st day of August, 1830»; onaylanmadığı belge başlığında
+DENETIM	ikiz	m-018393	silindi; kalan m-029757	Banská Bystrica düştü; Alman ordusu Slovak Millî Ayaklanması'nı bastırdı	m-029757	aynı olay
+DENETIM	ic_not	m-010516	uygulandı	bayat not	yıl hassasiyeti	
+DENETIM	ic_not_t	m-011603	uygulandı	bayat not	DCB: kıyı 28 Temmuz 1576'da görüldü; İnuit ile ticaret 'late August'. Kaynak gün vermiyor, ay veriyor: t 1576-08-01.	
+DENETIM	ic_not_d	m-018147	uygulandı	bayat not	LoC Country Study ayı verir (Ekim 1941), gün bilinmiyor: t 1941-10-01, ay hassasiyeti. Yaygın 9 Ekim 1941 akademik kaynakta okunamadı.	
+DENETIM	ic_not_t	m-013879	uygulandı	bayat not	Karşılaşmanın günü DCB'de göreli ('the next day': 16 Temmuz), UVic Colonial Despatches ise varışı 18 Temmuz, karşılaşmayı birkaç gün sonra verir. Ay ortak: t 1774-07-01, ay hassasiyeti.	
+DENETIM	kaynak	m-016384	uygulandı	yalnız Britannica 1911	London Gazette	
+DENETIM	gun	m-026431	uygulandı	1778-10-01	1778-10-01	J. Cook, A Voyage to the Pacific Ocean, c. II (Londra 1784; archive.org/details/voyagepacificoc2cook, okundu 31.12.2026): «on the 2d of October, at day-break, we saw the island of Oonalashka»; ayrılış 26 Ekim: Samwell günlüğü, Captain Cook Society
+DENETIM	gun	m-025744	uygulandı	1654-05-01	1654-05-31	Atlas of Mutual Heritage (Nationaal Archief ve Rijksdienst voor het Cultureel Erfgoed), «Fort Casimir» (atlasofmutualheritage.nl/en/id/1583, okundu 31.12.2026): «Trinity Sunday, which in 1654 was May 31, the day it was captured» · A. C. Myers (haz.), Narratives of Early Pennsylvania, West New Jersey and Delaware (1912): 1654'te Rising'in ilk işi Fort Casimir'i almak oldu (gün vermez)
+DENETIM	gun	m-025040	uygulandı	1522-07-01	1522-07-25	C. Monzón, H. Roskamp, J. B. Warren, «La memoria de don Melchor Caltzin (1543)», Estudios de Historia Novohispana 40, s. 40 (UNAM; novohispana.historicas.unam.mx/index.php/ehn/article/download/15316, okundu 31.12.2026): «Cristóbal de Olid quien llegó a la capital uacusecha el día 25 de julio de 1522»
+DENETIM	gun	m-027153	uygulandı	1823-09-01	1823-09-18	C. J. Kappler, Indian Affairs: Laws and Treaties, c. II (archive.org/stream/bp_996062-2, okundu 31.12.2026): «a treaty concluded at Camp Moultrie on the 18th of September 1823»
+DENETIM	gun	m-028119	uygulandı	1879-07-01	1879-07-01	M. Tamagnini, G. Pérez Zavala, «La desarticulación del mundo ranquel», XI Jornadas Interescuelas/Departamentos de Historia, Universidad de Tucumán, 2007 (aacademica.org/000-108/77.pdf, okundu 31.12.2026): «en julio de 1879, en Neuquén, una partida del ejército nacional le dio muerte»
+DENETIM	gun	m-010793	uygulandı	1525-10-01	1525-10-01	H. H. Bancroft, History of Central America, c. I, s. 699-702 (archive.org/details/histcentralameri01bancrich, okundu 31.12.2026): kuşatma Ekim ortasında sürüyordu («by the middle of October both besiegers and besieged were undergoing intense suffering»), teslim ardından geldi
+DENETIM	kaynak	m-015520	uygulandı	NPS never ratified	UND, 24 Mayıs 1852	
+DENETIM	ikiz	m-026395	silindi; kalan m-013879	Juan Pérez'in Santiago gemisi Haida Gwaii açıklarına ulaştı; Haida kanoları gemiye gelip ticaret yaptı, ilk kayıtlı Haida-Avrupalı teması (bazı araştırmacılar Rus temasını 1741'e çıkarır; gemi karaya çıkamadan ayrıldı).	m-013879	aynı olay
+DENETIM	ikiz	m-026696	silindi; kalan m-613003	Lunéville Antlaşması'yla Mainz ikinci kez Fransa'ya bırakılır.	m-613003	aynı olay
+DENETIM	ikiz	m-026641	uygulanmadı: duzelt-listeler-3112 ve duzelt-afrika-3112 dallarında zaten silinmiş, kaydın eski hâline dönüldü			
+DENETIM	ekokuma_kavram_lab		uygulandı	1869-04-01|Mecelle'nin ilk kitabı yürürlükte	1869-04-20|Mecelle'nin ilk kitabı yürürlükte	
+DENETIM	ekokuma_kavram_lab		uygulandı	1727-07-01|İbrahim Müteferrika'ya matbaa kurma izni	1727-07-05|İlk Osmanlı matbaası kuruldu	
+DENETIM	ekokuma_kavram_lab		uygulandı	Hayalet Dansı Wounded Knee'nin sonunda mı bitti?	Hayalet Dansı Wounded Knee ile mi bitti?	

@@ -219,8 +219,10 @@
    "dosya": "data/kronoloji_cok_ince_kuzey_amerika.js",
    "t": "1774-07-01",
    "alanlar": [
-    "t"
+    "t",
+    "d"
    ],
+   "d": "Juan Pérez'in Santiago gemisiyle Kuzeybatı kıyısını keşfe gönderilen İspanyol seferi, bugünkü Haida Gwaii'nin en kuzey adası açıklarında Hayda kanolarıyla karşılaştı. Hayda, kürklerini kumaş, boncuk ve bakır parçalarıyla takas etmeye istekliydi. Bu, Hayda ile Avrupalılar arasındaki ilk belgelenmiş temastır.",
    "eski_t": "1774-01-01"
   },
   {
@@ -467,7 +469,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "ABD ile Kuzey Ovalar halkları arasında imzalanan antlaşma, Lakota, Karga, Mandan, Hidatsa, Arikara, Şayen, Arapaho ve Assiniboine topraklarının sınırlarını ilk kez yazılı olarak tanımladı ve göçmen yollarının güvenliği karşılığında yıllık ödeme vaat etti. Horse Creek Antlaşması adıyla da anılır. Ova halklarının tarihteki en kalabalık buluşmasına 10.000'i aşkın kişi geldi; Oglala ve Brulé Lakotaları altı şef temsil etti. Antlaşmanın onayı tartışmalıdır: Senato'nun metni 1852'de değiştirerek onayladığı da, hiç onaylamadığı da yazılır. Sınırlar kısa sürede aşıldı."
+   "d": "ABD ile Kuzey Ovalar halkları arasında imzalanan antlaşma, Lakota, Karga, Mandan, Hidatsa, Arikara, Şayen, Arapaho ve Assiniboine topraklarının sınırlarını ilk kez yazılı olarak tanımladı ve göçmen yollarının güvenliği karşılığında yıllık ödeme vaat etti. Horse Creek Antlaşması adıyla da anılır. Ova halklarının tarihteki en kalabalık buluşmasına 10.000'i aşkın kişi geldi; Oglala ve Brulé Lakotaları altı şef temsil etti. Antlaşmanın onayı tartışmalıdır: Senato'nun metni değiştirip 24 Mayıs 1852'de onayladığı da, hiç onaylamadığı da yazılır. Sınırlar kısa sürede aşıldı."
   },
   {
    "kimlik": "m-015548",
@@ -566,7 +568,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "1887 yasasıyla öngörülen birleşme 1889'da yürürlüğe girdi."
+   "d": "1887 tarihli yasaya dayanan ve 17 Kasım 1888'de çıkarılan kraliyet kararıyla iki koloni 1 Ocak 1889'dan başlayarak Trinidad ve Tobago adıyla tek koloni oldu."
   },
   {
    "kimlik": "m-016580",
@@ -864,6 +866,13 @@
     "d"
    ],
    "d": "ABD 5. Ordusu emrinde İtalya'ya gönderilen 25.000 kişilik Brezilya Seferî Kuvveti'nin (FEB) 6. Alay Muharebe Grubu Pisa'nın kuzeyinde Serchio vadisinde cepheye girdi. Brezilya, Avrupa'da savaşan tek Latin Amerika devleti oldu; FEB Mayıs 1945'e dek Gotik Hat'ta savaştı."
+  },
+  {
+   "kimlik": "m-018393",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1944-10-27",
+   "silindi": true,
+   "kalan": "m-029757"
   },
   {
    "kimlik": "m-018423",
@@ -1231,10 +1240,12 @@
   {
    "kimlik": "m-025040",
    "dosya": "data/devletler.js",
-   "t": "1522-07-01",
+   "t": "1522-07-25",
    "alanlar": [
-    "t"
+    "t",
+    "b"
    ],
+   "b": "25 Temmuz 1522'de Cristóbal de Olid Tzintzuntzan'a geldi; Kral II. Tangaxoan direnmeden İspanyol hâkimiyetini kabul etti.",
    "eski_t": "1522-01-01"
   },
   {
@@ -1358,10 +1369,12 @@
   {
    "kimlik": "m-025744",
    "dosya": "data/devletler.js",
-   "t": "1654-05-01",
+   "t": "1654-05-31",
    "alanlar": [
-    "t"
+    "t",
+    "b"
    ],
+   "b": "Vali Rising kuvvetsiz yolla Hollanda'nın Fort Casimir'ini aldı (31 Mayıs 1654).",
    "eski_t": "1654-01-01"
   },
   {
@@ -1446,6 +1459,13 @@
    "t": "1774-06-22",
    "silindi": true,
    "kalan": "m-013885"
+  },
+  {
+   "kimlik": "m-026395",
+   "dosya": "data/devletler.js",
+   "t": "1774-07-18",
+   "silindi": true,
+   "kalan": "m-013879"
   },
   {
    "kimlik": "m-026409",
@@ -1542,11 +1562,9 @@
   {
    "kimlik": "m-026696",
    "dosya": "data/devletler.js",
-   "t": "1801-02-09",
-   "alanlar": [
-    "t"
-   ],
-   "eski_t": "1801-01-01"
+   "t": "1801-01-01",
+   "silindi": true,
+   "kalan": "m-613003"
   },
   {
    "kimlik": "m-026775",
@@ -1772,10 +1790,12 @@
   {
    "kimlik": "m-027153",
    "dosya": "data/devletler.js",
-   "t": "1823-09-01",
+   "t": "1823-09-18",
    "alanlar": [
-    "t"
+    "t",
+    "b"
    ],
+   "b": "Moultrie Creek Antlaşması: Seminoller orta Florida'da 4 milyon dönümlük bölgeye yerleştirildi (18 Eylül 1823).",
    "eski_t": "1823-01-01"
   },
   {
@@ -1876,7 +1896,7 @@
   {
    "kimlik": "m-027238",
    "dosya": "data/devletler.js",
-   "t": "1830-08-01",
+   "t": "1830-08-31",
    "alanlar": [
     "t"
    ],
@@ -2516,7 +2536,7 @@
     "d"
    ],
    "b": "Alman birlikleri Banská Bystrica'yı aldı; Slovak Millî Ayaklanması'nın düzenli direnişi bitti",
-   "d": "Alman birlikleri 26 Ekim'de Zvolen'i, ertesi gün ayaklanmanın merkezi Banská Bystrica'yı ele geçirdi. General Viest orduya gerilla savaşına geçme emri verdi; direniş dağlarda sürdü."
+   "d": "Alman birlikleri 26 Ekim'de Zvolen'i, ertesi gün ayaklanmanın merkezi Banská Bystrica'yı ele geçirdi. General Viest orduya gerilla savaşına geçme emri verdi; dağlardaki partizan savaşı kurtuluşa kadar sürdü. Alman ordusu Slovakya'yı işgal etti."
   },
   {
    "kimlik": "m-029829",
@@ -3408,6 +3428,15 @@
     "d"
    ],
    "d": "Fransa ile Hollanda, Maroni ırmağının yukarı kolları arasındaki toprağı paylaşamıyordu. Hakem seçilen Rus İmparatoru III. Aleksandr, sınırın Awa (Lawa) ırmağı olduğuna karar verdi; tartışmalı altın bölgesini de kapsayan Awa-Tapanahoni arası Hollanda'da kaldı. Haritada Surinam'ın iç kesimi bu günden sonra Hollanda rengindedir; bölgedeki Oyana ve Trio toplulukları kendi köylerinde yaşamayı sürdürdü."
+  },
+  {
+   "kimlik": "m-613003",
+   "dosya": "data/kronoloji_sinir_almanya_1866.js",
+   "t": "1801-02-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Lunéville Antlaşması'yla Ren'in sol yakası Fransa'ya geçti; Mainz da doğrudan Fransa'ya bağlandı. Fransız birlikleri 1797 sonundan beri kentteydi; antlaşma bu durumu hukuken kesinleştirdi."
   },
   {
    "kimlik": "m-942005",
