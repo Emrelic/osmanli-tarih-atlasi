@@ -28,7 +28,7 @@
    "eski_dosya": "data/devletler.js"
   },
   {
-   "kunye": "portekiz-angola",
+   "kunye": "kilva-sultanligi",
    "dosya": "data/devletler.js",
    "alan": [
     "ozet"
@@ -142,7 +142,9 @@
   {
    "kimlik": "m-025936",
    "dosya": "data/devletler.js",
-   "t": "1693-01-01"
+   "t": "1693-01-01",
+   "silindi": true,
+   "kalan": "yok (yayından çekildi, metni B-AFRIKA2-0101-06’da)"
   },
   {
    "kimlik": "m-025994",
@@ -164,8 +166,8 @@
   {
    "kimlik": "m-026799",
    "dosya": "data/kronoloji_sinir_afrika.js",
-   "t": "1805-01-01",
-   "eski_t": "1805-04-13",
+   "t": "1808-01-01",
+   "eski_t": "1805-01-01",
    "eski_dosya": "data/devletler.js"
   },
   {
@@ -274,14 +276,16 @@
   {
    "kimlik": "m-026157",
    "dosya": "data/kronoloji_sinir_afrika.js",
-   "t": "1736-01-01",
-   "eski_dosya": "data/devletler.js"
+   "t": "1701-01-01",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1736-01-01"
   },
   {
    "kimlik": "m-028578",
    "dosya": "data/kronoloji_sinir_afrika.js",
-   "t": "1899-01-01",
-   "eski_dosya": "data/devletler.js"
+   "t": "1902-01-01",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1899-01-01"
   },
   {
    "kimlik": "m-025730",
@@ -370,8 +374,8 @@
   {
    "kimlik": "m-016534",
    "dosya": "data/kronoloji_sinir_afrika.js",
-   "t": "1891-01-01",
-   "eski_t": "1897-01-01",
+   "t": "1893-02-12",
+   "eski_t": "1891-01-01",
    "eski_dosya": "data/kronoloji_dogu_afrika.js"
   },
   {
@@ -411,7 +415,8 @@
   {
    "kimlik": "m-027326",
    "dosya": "data/devletler.js",
-   "t": "1835-01-01"
+   "t": "1835-11-20",
+   "eski_t": "1835-01-01"
   },
   {
    "kimlik": "m-027402",
@@ -754,15 +759,16 @@
   {
    "kimlik": "m-028680",
    "dosya": "data/kronoloji_sinir_afrika.js",
-   "t": "1903-01-01",
-   "eski_t": "1903-06-25",
+   "t": "1903-06-25",
+   "eski_t": "1903-01-01",
    "eski_dosya": "data/devletler.js"
   },
   {
    "kimlik": "m-017727",
    "dosya": "data/kronoloji_sinir_afrika.js",
-   "t": "1923-01-01",
-   "eski_dosya": "data/kronoloji_cok_fas.js"
+   "t": "1923-12-18",
+   "eski_dosya": "data/kronoloji_cok_fas.js",
+   "eski_t": "1923-01-01"
   },
   {
    "kimlik": "m-029371",
@@ -809,6 +815,41 @@
    "t": "1505-07-24",
    "silindi": true,
    "kalan": "m-952129"
+  },
+  {
+   "kimlik": "m-029384",
+   "dosya": "data/devletler.js",
+   "t": "1924-05-14"
+  },
+  {
+   "kimlik": "m-026134",
+   "dosya": "data/devletler.js",
+   "t": "1731-01-01",
+   "silindi": true,
+   "kalan": "m-026157"
+  },
+  {
+   "kimlik": "m-959508",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1903-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-952125",
+   "dosya": "data/kronoloji_sinir_iberya3012.js",
+   "t": "1512-01-01"
+  },
+  {
+   "kimlik": "m-011785",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1589-01-01"
+  },
+  {
+   "kimlik": "m-028362",
+   "dosya": "data/devletler.js",
+   "t": "1891-01-01",
+   "silindi": true,
+   "kalan": "m-028365"
   }
  ]
 }

@@ -3088,4 +3088,10 @@ UNESCO General History of Africa V: PDF s. 96 «1520'ye doğru», PDF s. 326 XVI
 Atlas: 1430 · UNESCO General History of Africa IV (PDF s. 198): 1433 dolayı. KARAR: 1430 kaldı. DURUM: AÇIK.
 
 ## Ç-SIDAMO-1891 — Sidamo Habeşistan'a ne zaman katıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
-Künye ve Addis Standard: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: 1891. DURUM: AÇIK (1897 elendi, yıl akademik teyit bekliyor).
+Künye: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: üst sınır 12 Şubat 1893 yazıldı. DURUM: AÇIK (1897 elendi; yılı veren akademik kaynak okunmadı).
+
+## Ç-DAMAGARAM-KURULUS — Damagaram Sultanlığı ne zaman kuruldu (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V (Laya, PDF s. 490): XVIII. yüzyıl başı · aynı eser VI (Last, PDF s. 561): XIX. yüzyıl başı. KARAR: XVIII. yüzyıl başı (konunun kendi bölümü, Salifou 1971'e dayanır). DURUM: AÇIK.
+
+## Ç-KILVE-1512 — Portekizliler Kilve'den ne zaman çekildi (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Saad 1979 (özet) ve UNESCO General History of Africa V (Salim, PDF s. 785): 1512 · TDV «Kilve»: 1513'te adayı harabeye çevirip ayrıldılar. KARAR: 1512 (iki kaynak). DURUM: KAPALI.
