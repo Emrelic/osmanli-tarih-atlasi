@@ -1440,5 +1440,558 @@
   "t": "1917-12-15",
   "b": "Sfatul Țării Moldova Demokratik Cumhuriyeti'ni ilan etti (Besarabya)",
   "alan": "d"
+ },
+ {
+  "kimlik": "m-017262",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1918-01-04",
+  "b": "Sovyet Rusya Finlandiya'nın bağımsızlığını tanıdı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017266",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1918-02-08",
+  "b": "Bolşevikler Kiev'e girdi, Rada Jitomir'e çekildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039203",
+  "dosya": "data/kronoloji_rusya_sscb.js",
+  "t": "1918-02-14",
+  "b": "Sovyet Rusya Gregoryen takvime geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017281",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1918-03-02",
+  "b": "UNR Ordusu ve Alman birlikleri Kiev'i geri aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017292",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1918-03-29",
+  "b": "Brest-Litovsk Barışı yürürlüğe girdi: Rusya batı topraklarından vazgeçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017298",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1918-04-08",
+  "b": "Besarabya Romanya ile birleşti: fiilî sınır Dinyester'e taşındı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017431",
+  "dosya": "data/kronoloji_orta_asya.js",
+  "t": "1919-01-01",
+  "b": "Kızılordu Kazakistan'ı işgal etti — Alaş Orda dağıtıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017441",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1919-02-05",
+  "b": "Bolşevikler Kiev'i yeniden ele geçirdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017485",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1919-08-24",
+  "b": "Denikin Odessa'yı aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017494",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1919-08-30",
+  "b": "UNR ve Galiçya birlikleri Bolşevikleri Kiev'den çıkardı; Denikin'in Gönüllü Ordusu şehri aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017508",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1919-12-11",
+  "b": "Gönüllü Ordu Harkov'dan çekildi; şehir Sovyet idaresine döndü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017509",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1919-12-16",
+  "b": "Bolşevikler Kiev'i yeniden aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017530",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1920-02-07",
+  "b": "Bolşevikler Odessa'da iktidarı kurdu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017537",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1920-03-30",
+  "b": "Tartu Barışı yürürlüğe girdi: Estonya–Sovyet Rusya sınırı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039217",
+  "dosya": "data/kronoloji_rusya_sscb.js",
+  "t": "1920-04-25",
+  "b": "Polonya-Sovyet Savaşı: Polonya ordusu Kiev taarruzuna geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-232846",
+  "dosya": "data/olaylar_p0057.js",
+  "t": "1920-05-01",
+  "b": "Kızıl Ordu Karabağ'a girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017552",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1920-05-06",
+  "b": "UNR-Polonya ortak harekâtı Bolşevikleri Kiev'den çıkardı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017559",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1920-06-12",
+  "b": "Kızıl Ordu Kiev'i yeniden işgal etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017576",
+  "dosya": "data/olaylar_p0057.js",
+  "t": "1920-07-28",
+  "b": "Kızılordu'nun Nahçıvan'a girişi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017583",
+  "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+  "t": "1920-08-11",
+  "b": "Riga Barışı: Letonya–Sovyet Rusya sınırı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017627",
+  "dosya": "data/kronoloji_cok_1dunya_B.js",
+  "t": "1921-02-26",
+  "b": "İran-Sovyet Rusya Antlaşması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-232871",
+  "dosya": "data/olaylar_p0057.js",
+  "t": "1922-04-20",
+  "b": "Sovyet Gürcistanı içinde Güney Osetya Özerk Oblastı kuruldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017766",
+  "dosya": "data/olaylar_ek8.js",
+  "t": "1924-01-01",
+  "b": "Hârizm SSC ve Buhara Halk Sovyet Cumhuriyeti'nin millî sınırlandırmayla sona ermesi — Özbekistan/Türkmenistan SSC'lerinin kuruluşu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017778",
+  "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+  "t": "1924-09-16",
+  "b": "Türkistan adı kaldırıldı: Türkistan Özerk SSC sona erdi, Taşkent 'Orta Asya bölgesi' idaresine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017780",
+  "dosya": "data/kronoloji_cok_1923_1945.js",
+  "t": "1924-10-27",
+  "b": "Orta Asya'da millî sınır ayrımı tamamlandı; Özbek ve Türkmen SSC'leri kuruldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017767",
+  "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+  "t": "1924-11-30",
+  "b": "Hârizm Halk Cumhuriyeti'ne son verildi; topraklar Özbekistan, Türkmenistan ve Kara Kalpakistan arasında paylaşıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018068",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1939-09-17",
+  "b": "Kızıl Ordu Polonya'ya girdi; Lvov, Brest-Litovsk, Grodno, Pinsk, Rivne dahil doğu Polonya Sovyet denetimine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018069",
+  "dosya": "data/kronoloji_cok_1923_1945.js",
+  "t": "1939-09-17",
+  "b": "Kızıl Ordu doğu Polonya'ya girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018062",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1939-09-22",
+  "b": "Sovyet kuvvetleri Białystok'a girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018088",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1940-03-12",
+  "b": "Moskova Barış Antlaşması ile Finlandiya Viipuri (Vyborg) ve Karelya Berzahı'nı SSCB'ye bıraktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039258",
+  "dosya": "data/kronoloji_rusya_sscb.js",
+  "t": "1940-06-15",
+  "b": "Sovyet ordusu Litvanya'yı işgal etti (Baltık işgalleri başladı)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018125",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1940-08-05",
+  "b": "Letonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Riga, Daugavpils, Cēsis, Rēzekne)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018183",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1941-06-23",
+  "b": "Almanya Grodno'yu işgal etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018184",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1941-06-23",
+  "b": "Almanya Brest-Litovsk'u işgal etti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018184",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1941-06-23",
+  "b": "Almanya Brest-Litovsk'u işgal etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018186",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1941-06-30",
+  "b": "Alman işgali: Lvov, Polonya Genel Hükûmeti'nin Galizien Bölgesi merkezi oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018190",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1941-07-09",
+  "b": "Pskov Alman Ordusu'nca alındı — Rus topraklarının işgali başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018204",
+  "dosya": "data/kronoloji_sinir_iskandinavya.js",
+  "t": "1941-08-29",
+  "b": "Devam Savaşı — Fin birlikleri Viipuri'yi geri aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018207",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1941-09-01",
+  "b": "Reichskommissariat Ukraine kuruldu: Bila Tserkva (Belaya Tserkov), Berdiçev (Berdychiv), Vinnitsa (Vinnytsia) Alman sivil idaresine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018336",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1944-07-16",
+  "b": "Kızıl Ordu Grodno'yu Alman işgalinden kurtardı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018336",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1944-07-16",
+  "b": "Kızıl Ordu Grodno'yu Alman işgalinden kurtardı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018343",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1944-07-27",
+  "b": "Sovyet Ordusu Lvov'a savaşsız girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018344",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1944-07-28",
+  "b": "Kızıl Ordu Brest-Litovsk'u Alman işgalinden kurtardı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018344",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1944-07-28",
+  "b": "Kızıl Ordu Brest-Litovsk'u Alman işgalinden kurtardı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018374",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1944-09-19",
+  "b": "Moskova Ateşkesi ile Petsamo (Peçenga) vilayeti Finlandiya'dan SSCB'ye iade edildi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018395",
+  "dosya": "data/kronoloji_cok_1923_1945.js",
+  "t": "1944-11-02",
+  "b": "Sovyet ordusu Budapeşte'ye saldırıya başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018408",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1945-01-19",
+  "b": "Kızıl Ordu Łódź'u kurtardı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018412",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1945-02-01",
+  "b": "Toruń'da Alman işgali sona erdi: Sovyet birlikleri şehre girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018440",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1945-04-04",
+  "b": "Bratislava'nın Sovyetlerce alınmasıyla Slovak Cumhuriyeti çöktü, Slovakya Çekoslovakya'ya döndü (Košice hükûmeti)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018440",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1945-04-04",
+  "b": "Bratislava'nın Sovyetlerce alınmasıyla Slovak Cumhuriyeti çöktü, Slovakya Çekoslovakya'ya döndü (Košice hükûmeti)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018445",
+  "dosya": "data/olaylar_avmac_c_1029.js",
+  "t": "1945-04-13",
+  "b": "Kızıl Ordu Viyana'yı ele geçirdi — Viyana Savaşı sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018467",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1945-05-09",
+  "b": "Bohemya-Moravya Protektorası sona erdi; Olomouc, Brno ve Český Těšín çevresi Çekoslovakya'ya döndü",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018467",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1945-05-09",
+  "b": "Bohemya-Moravya Protektorası sona erdi; Olomouc, Brno ve Český Těšín çevresi Çekoslovakya'ya döndü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018473",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1945-06-29",
+  "b": "Sovyetler Birliği-Çekoslovakya antlaşmasıyla Karpat Ukraynası (Ungvar, Munkács) SSCB'ye devredildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018475",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1945-07-05",
+  "b": "Odra-Neisse doğusundaki Alman toprakları (Breslau, Stettin, Oppeln, Glatz, Gleiwitz, Elbing, Liegnitz) fiilen Polonya idaresine devredildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018476",
+  "dosya": "data/olaylar_avmac_c_1029.js",
+  "t": "1945-07-09",
+  "b": "Viyana'nın dört bölgeye ayrılması anlaşması — Batılı müttefikler 1 Eylül'de sektörlerine yerleşti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018489",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1945-08-17",
+  "b": "Mancukuo sona erdi: Pu Yi tahttan çekildi, bölge Çin Cumhuriyeti'ne iade edilecek biçimde Çin'e bağlandı, Sovyet Kızıl Ordusu birkaç gün içinde Hsinking'e (Changchun) girdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018489",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1945-08-17",
+  "b": "Mancukuo sona erdi: Pu Yi tahttan çekildi, bölge Çin Cumhuriyeti'ne iade edilecek biçimde Çin'e bağlandı, Sovyet Kızıl Ordusu birkaç gün içinde Hsinking'e (Changchun) girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018505",
+  "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+  "t": "1946-02-02",
+  "b": "SSCB Yüksek Sovyeti Divanı kararnamesiyle Kuril adaları ve Güney Sahalin RSFSR'ye katıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018513",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1946-04-25",
+  "b": "Sovyet ordusu Harbin'den çekildi; Tsitsihar da aynı günlerde boşaltıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-232973",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1946-05-06",
+  "b": "Sovyet kuvvetleri İran'dan çekildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018608",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1954-02-19",
+  "b": "SSCB Yüksek Sovyeti Prezidyumu kararnamesiyle Kırım oblastı RSFSR'den Ukrayna SSC'ye devredildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018625",
+  "dosya": "data/olaylar_avmac_c_1029.js",
+  "t": "1956-10-23",
+  "b": "Macar Ayaklanması başladı — Sovyet müdahalesi 4 Kasım'da ayaklanmayı bastırdı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018826",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-08-24",
+  "b": "Ukrayna Yüksek Rada'sı bağımsızlık bildirgesini kabul etti; Kiev, Harkov, Hacıbey (Odessa), Poltava ve Akkirman Ukrayna adına SSCB'den ayrıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018829",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-08-25",
+  "b": "Belarus Yüksek Sovyeti egemenlik bildirisine anayasal statü verdi; Minsk, Polotsk ve Vitebsk bağımsız Belarus'a geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018830",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-08-27",
+  "b": "Moldova Parlamentosu Bağımsızlık Bildirgesi'ni kabul etti; Bender, Soroca, Orhei ve Cahul Moldova Cumhuriyeti adına SSCB'den ayrıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018831",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-08-31",
+  "b": "Kırgızistan Yüksek Sovyeti bağımsızlık ilan etti; Narın, Issık Göl havzası ve Alay vadisi Kırgızistan Cumhuriyeti adına SSCB'den ayrıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018837",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-09-23",
+  "b": "Ermenistan Yüksek Konseyi referandum sonucuna dayanarak bağımsızlığı ilan etti; Gümrü ve Eçmiyadzin Ermenistan Cumhuriyeti adına SSCB'den ayrıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018839",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-10-27",
+  "b": "Türkmenistan Yüksek Sovyeti bağımsızlık ilan etti; Aşkabad, Merv, Krasnovodsk, Kızılarvat ve Türkmen toprakları bağımsız Türkmenistan'a geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018844",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-12-16",
+  "b": "Kazakistan Yüksek Sovyeti Devlet Bağımsızlığı Yasası'nı kabul etti; Almatı, Mangışlak, Aktöbe, Atyrau ve Kazak bozkırı bağımsız Kazakistan'a geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018847",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1991-12-25",
+  "b": "Gorbaçov SSCB Devlet Başkanlığı'ndan istifa etti; RSFSR'nin adı Rusya Federasyonu olarak değiştirildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010013",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1475-12-01",
+  "b": "Teodoro Prensliği'nin merkezi Mankup düştü (Mankup, İnkirman/Kalamita Osmanlı'ya geçti)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018827",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1991-08-24",
+  "b": "Haliç bağımsız Ukrayna'nın toprağı oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018827",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1991-08-24",
+  "b": "Haliç bağımsız Ukrayna'nın toprağı oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017307",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1918-04-29",
+  "b": "Skoropadski darbesi: Ukrayna Devleti (Hetman hükümeti) Kiev'de",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017308",
+  "dosya": "data/kronoloji_cok_ukrayna.js",
+  "t": "1918-04-29",
+  "b": "Skoropadski darbesi — Hetmanlık yeniden kuruldu (Ukrayna Devleti)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017415",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1918-12-01",
+  "b": "Direktuvar Odessa'da denetimi aldı (Ivan Lutsenko)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017420",
+  "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+  "t": "1918-12-14",
+  "b": "Direktuvar Kiev'i aldı: Hetman rejimi çöktü, UNR yeniden",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017246",
+  "dosya": "data/kronoloji_cok_ukrayna.js",
+  "t": "1917-11-20",
+  "b": "Merkezî Rada Ukrayna Halk Cumhuriyeti'ni ilan etti",
+  "alan": "d"
  }
 ]
