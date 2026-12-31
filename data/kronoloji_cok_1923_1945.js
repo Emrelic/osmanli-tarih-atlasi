@@ -4989,7 +4989,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Alman makamları Protektora'daki Terezín garnizon kasabasında Theresienstadt gettosunu kurdu; aynı gün Prag'dan ilk 342 Çek Yahudisi geldi. Getto Çek Yahudilerinin toplu sürgününde bir geçiş noktası oldu.",
   kaynak:"USHMM 'Theresienstadt' https://encyclopedia.ushmm.org/content/en/article/theresienstadt : \"The ghetto was officially established on November 24, 1941. That day, the first 342 Czech Jews arrived at Theresienstadt from Prague.\"" },
 
-{ kimlik:"m-018218","toprak":false,  t:"1941-12-06",
+{ kimlik:"m-018218","toprak":false,  t:"1941-12-05",
   b:"Kızıl Ordu Moskova önünde karşı taarruza geçti",
   tur:"savas",
   onem:3,
@@ -4997,12 +4997,12 @@ window.KRONOLOJI_COK_1923_1945 = [
   kapsam:"dis",
   etiket:["savas", "konu-askeri"],
   taraflar:["sovyet-rusya", "almanya"],
-  gun:"6 Aralık 1941 (USHMM)",
+  gun:"5 Aralık 1941",
   yer:"Moskova", yer_id:"Moskova",
   yer_kon:[55.76, 37.62],
   d:"Sovyetler Birliği cephenin merkezinde büyük bir taarruz başlattı ve Alman ordularını Moskova önünden geri attı. Almanya'nın 1941'de Sovyetleri tek seferde yenme planı böylece çöktü.",
   kaynak:"USHMM Holocaust Encyclopedia 'Invasion of the Soviet Union, June 1941' https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941 : \"The Soviet Union launched a major offensive against the center of the front. This drove the Germans back from Moscow in chaos.\" (6 Aralık 1941)",
-  ic_not_d:"Alıntı WebFetch özetinden; günün (6 Aralık) sayfada yazılı olduğu özetleyicinin bildirimidir." },
+  ic_not_d:"Alıntı WebFetch özetinden; günün (6 Aralık) sayfada yazılı olduğu özetleyicinin bildirimidir.",ic_not_liste3112:"t 1941-12-06 → 1941-12-05: DHM/LeMO 5 Aralık verir (kronoloji_rusya_sscb.js:33 ic_not). USHMM'nin 6 Aralık'ı kaynak alanında duruyor." },
 
 { kimlik:"m-018219","toprak":false,  t:"1941-12-07",
   b:"Pearl Harbor baskını; ertesi gün ABD Japonya'ya savaş ilan etti",

@@ -141,7 +141,7 @@ window.KRONOLOJI_SIRBISTAN = [
   d:"Ankara Savaşı'nda (1402) Osmanlı yenilgisinin doğurduğu Fetret Devri'nden yararlanan Stefan Lazareviç, Bizans'tan 'despot' unvanını aldı ve Sırp Despotluğu'nu kurdu; başkent önce Belgrad oldu. Bu, Nemanjiç krallığının Osmanlı vasallığı altında dönüşmüş devamıdır.", ic_not_d:"(devletler.js `sirp-despotlugu` künyesi)",
   kaynak:"TDV `sirbistan` genel anlatısı + akademik (Fine, The Late Medieval Balkans) — gün TDV'de verilmiyor, YYYY-01-01." },
 
-{ taraflar: ["sirp-despotlugu"], kimlik:"m-009432","toprak":false,  t:"1427-01-01", b:"Đurađ Branković despot oldu, başkent Semendire'ye taşındı", tur:"hukumdar",
+{ taraflar: ["sirp-despotlugu"], kimlik:"m-009432","toprak":false,  t:"1427-01-01", b:"Đurađ Branković despot oldu", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","idari","konu-idari","konu-hanedan"],
   yer_id:"Semendire",
   d:"Stefan Lazareviç'in ölümü üzerine yeğeni Đurađ Branković despot oldu; Osmanlı baskısı karşısında daha savunmaya elverişli Semendire'yi (Smederevo) yeni başkent yaptı ve burada güçlü bir kale inşa ettirdi.",
@@ -288,11 +288,11 @@ window.KRONOLOJI_SIRBISTAN = [
   d:"Avusturya-Macaristan'ın otuz yıldır fiilen idare ettiği Bosna-Hersek'i resmen ilhak etmesi Sırbistan'da büyük öfkeyle karşılandı; Sırbistan (Rusya'nın desteğiyle) seferberlik ilan edip savaş tehdidinde bulundu, ancak Rusya'nın 1905 sonrası zayıflığı nedeniyle geri adım atmak zorunda kaldı.", ic_not_d:"Kriz, 1914'e giden Sırp-Avusturya geriliminin başlangıç noktalarından biridir. dunya puanı kronoloji_habsburg.js'teki aynı olayla eşleştirildi; o dosya günü 'GÜN DOĞRULANMADI' diye işaretlemiş, aynı çekince burada da geçerli.",
   kaynak:"kronoloji_habsburg.js (1908-10-06, dunya:4) — TDV `avusturya`: 'otuz yıldır fiilen idare ettiği Bosna-Hersek'i resmen ilhak etmiştir (1908)' · Dikkat: GÜN DOĞRULANMADI (habsburg dosyasından devralındı)." },
 
-{ taraflar: ["sirbistan-kralligi", "osmanli"], kimlik:"m-016847","toprak":true,  t:"1912-10-08", b:"Birinci Balkan Savaşı'na giriş — Kosova ve Vardar Makedonyası alındı", tur:"savas",
+{ taraflar: ["sirbistan-kralligi", "osmanli"], kimlik:"m-016847","toprak":true,  t:"1912-10-18", b:"Birinci Balkan Savaşı'na giriş — Kosova ve Vardar Makedonyası alındı", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["savas","toprak-kazanc","konu-askeri"],
   yer_id:"",
   d:"Balkan İttifakı'nın (Sırbistan, Bulgaristan, Yunanistan, Karadağ) bir parçası olarak Sırbistan Osmanlı Devleti'ne savaş ilan etti; birkaç hafta içinde Kosova ile Üsküp ve Manastır'ı içine alan Vardar Makedonyası'nı ele geçirdi. 1389'dan beri Sırp millî hafızasının merkezinde duran Kosova, beş asır sonra Sırbistan'a geri döndü.", ic_not_d:"Tarih devletler.js `sirbistan-kralligi` künyesiyle eşleşiyor.",
-  kaynak:"TDV `sirbistan`: Sırbistan '...Kosova'yı ve Üsküp ile Manastır'ı da içine alan Vardar Makedonyası'nı topraklarına kattı.'" },
+  kaynak:"TDV `sirbistan`: Sırbistan '...Kosova'yı ve Üsküp ile Manastır'ı da içine alan Vardar Makedonyası'nı topraklarına kattı.'",ic_not_liste3112:"t 1912-10-08 → 1912-10-18: Sırbistan'ın savaşa girişi; künyedeki hakemli karar (BALKAN-DUZELTME-1208). 8 Ekim yalnız Karadağ'ındır." },
 
 {"taraflar":["sirbistan-kralligi","bulgaristan-kralligi"],"kimlik":"m-016927","toprak":true,"yer_id":"","t":"1913-08-10","b":"Bükreş Antlaşması — İkinci Balkan Savaşı'nın sonu, toprak kazanımları kesinleşti","tur":"antlasma","onem":4,"dunya":3,"kapsam":"dis","etiket":["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],"d":"Eski müttefiki Bulgaristan'a karşı savaşan Sırbistan, Bükreş Antlaşması'yla Birinci Balkan Savaşı'nda kazandığı Vardar Makedonyası topraklarını kalıcı olarak güvence altına aldı; Sırbistan'ın yüzölçümü ve nüfusu neredeyse iki katına çıktı. Bu kazanım, bir yıl sonra patlak verecek I. Dünya Savaşı'nda Avusturya-Macaristan'ın Sırbistan'ı büyüyen bir tehdit olarak görmesine katkıda bulundu. Savaş boyunca Bulgarların elinde olan Doyran da Sırbistan'a geçti.","kaynak":"TDV `sirbistan` genel anlatısı + akademik (Jelavich, History of the Balkans) — antlaşmanın tam tarihi (10 Ağustos 1913) standart kaynaklarla doğrulandı.","yer":"Doyran, Vardar Makedonyası","ic_not":"Doyran eklendi: harita kasabayı 10 Ağustos 1913’e dek Bulgar gösterir (V. Gjorgjiev 2013, s. 76) · GEZI-OSMANLI8-3112"},
 

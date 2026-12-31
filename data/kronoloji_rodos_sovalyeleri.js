@@ -186,7 +186,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Osmanlı kuvvetleri Yahudi mahallesi kesiminden açılan gedikten genel hücuma kalktı; d'Aubusson gedikte yaralanarak savunmayı sürdürdü ve hücum püskürtüldü. Şövalye tarihyazımı bu günü tarikatın en büyük askerî başarısı sayar. Kuşatma bundan sonra çözülmeye başladı.",
   kaynak:"Vatin, L'Ordre de Saint-Jean-de-Jérusalem... 1480-1522 · Setton, The Papacy and the Levant, c. II" },
 
-{ kimlik:"m-010090","toprak":false,  t:"1480-08-17", b:"Kuşatmanın kaldırılması — Fâtih'in tek başarısız büyük kuşatması", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Rodos",
+{ kimlik:"m-010090","toprak":false,  t:"1480-08-17", b:"Kuşatmanın kaldırılması — Fâtih'in en dikkat çekici başarısız büyük kuşatması", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Rodos",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Osmanlı ordusu ağır kayıplar vererek adadan çekildi ve Rodos elde tutuldu. Zafer haberi bütün Avrupa'da matbu risalelerle yayıldı; Guillaume Caoursin'in kuşatma anlatısı erken matbaacılığın en çok basılan metinlerinden biri oldu. Bu, Fâtih'in kariyerindeki en dikkat çekici başarısız büyük kuşatmadır.",
   kaynak:"TDV 'rodos' md. (\"3 Ağustos'ta\" hücumun kırılışı) · Vatin (1994) · Setton, The Papacy and the Levant, c. II · 🟢 `dunya:3` — külliyatta karşılık YOK, referansı BEN kuruyorum" },

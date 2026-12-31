@@ -174,7 +174,7 @@ window.KRONOLOJI_LEHISTAN = [
 { kimlik:"m-011588","toprak":false,  t:"1574-06-18", b:"Henri de Valois tahtı bırakıp Fransa'ya kaçtı", tur:"son",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi"],
   yer_id:"Krakov",
-  d:"Fransa tahtı boşalınca kral, dört ay sonra geceleyin ülkeden ayrıldı. Seçimli krallığın ilk denemesi bir kaçışla bitti ve taht yeniden boş kaldı.",
+  d:"Fransa tahtı boşalınca kral, birkaç hafta sonra geceleyin ülkeden ayrıldı. Seçimli krallığın ilk denemesi bir kaçışla bitti ve taht yeniden boş kaldı.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Henrikas Valua» https://www.vle.lt/straipsnis/henrikas-valua/ — «Henrikas 1574 06 18 slapta pabėgo į Prancūziją» ; el-kitabi" },
 
 { kimlik:"m-011609","toprak":false,  t:"1576-05-01", b:"Stefan Batory taç giydi — Osmanlı desteğiyle seçilen kral", tur:"hukumdar",

@@ -107,7 +107,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-010072","toprak":true,  taraflar:["zeta"], t:"1479-01-25", b:"İşkodra Venedik'ten Osmanlı'ya geçti — Zeta'nın kuzey komşusu değişti", tur:"siyaset",
   onem:2, dunya:2, kapsam:"dis", etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"], yer_id:"İşkodra",
-  d:"İstanbul Antlaşması'yla (1479) uzun kuşatmanın ardından Venedik, İşkodra'yı Osmanlı'ya bıraktı. Zeta'nın en büyük komşu şehri artık doğrudan Osmanlı elindeydi; bu, Osmanlı'nın Zeta'yı kıskaca alan son adımlarından biriydi ve on beş yıl sonraki fethin zeminini hazırladı.",
+  d:"İstanbul Antlaşması'yla (1479) uzun kuşatmanın ardından Venedik, İşkodra'yı Osmanlı'ya bıraktı. Zeta'nın en büyük komşu şehri artık doğrudan Osmanlı elindeydi; bu, Osmanlı'nın Zeta'yı kıskaca alan son adımlarından biriydi ve sonraki fethin zeminini hazırladı.",
   kaynak:"Yerel veri (data/yerlesimler.js, İşkodra kaydı: s:[{f:1281-01-01,t:1479-01-25,d:venedik}]) + standart akademik kaynak (Fine, 1994) — TDV `karadag` bu olayı doğrudan anmıyor." },
 
 { taraflar: ["crnojevic-zetasi", "zeta"], kimlik:"m-010118","toprak":false,  t:"1482-01-01", b:"İvan Crnojević merkezi Cetine'ye taşıdı", tur:"baskent",
@@ -444,7 +444,7 @@ window.KRONOLOJI_BALKAN = [
 { taraflar: ["osmanli","bulgaristan-prensligi"], "kunye_disi":true, kimlik:"m-015947","toprak":false,  t:"1870-03-11", b:"Bulgar Eksarhlığı kuruldu — Bulgar kilisesi bağımsızlığını kazandı", tur:"din",
   onem:5, dunya:3, kapsam:"dis", etiket:["din","sosyal","siyaset","konu-siyasi","konu-din","konu-sosyal"],
   yer_id:"İstanbul",
-  d:"Sultan II. Abdülaziz'in fermanıyla Fener Rum Patrikhânesi'nden bağımsız bir Bulgar Ortodoks Eksarhlığı kuruldu; bu kurumsal ayrılık, sonraki sekiz yıl içinde siyasi bağımsızlık talebinin kültürel-dinî zeminini hazırladı ve Balkan milliyetçiliğinde bir dönüm noktası oldu. Osmanlı yönetimi Rusya'yı dengelemek amacıyla bu adımı destekledi.",
+  d:"Sultan Abdülaziz'in fermanıyla Fener Rum Patrikhânesi'nden bağımsız bir Bulgar Ortodoks Eksarhlığı kuruldu; bu kurumsal ayrılık, sonraki sekiz yıl içinde siyasi bağımsızlık talebinin kültürel-dinî zeminini hazırladı ve Balkan milliyetçiliğinde bir dönüm noktası oldu. Osmanlı yönetimi Rusya'yı dengelemek amacıyla bu adımı destekledi.",
   kaynak:"TDV `bulgaristan`: 'Ancak Gülhane Hatt-ı Hümâyunu’ndan da faydalanarak önce bir Bulgar papaz evi, 11 Mart 1870 tarihinde de müstakil Bulgar kilisesi kuruldu.'" },
 
 
@@ -585,7 +585,7 @@ window.KRONOLOJI_BALKAN = [
 { taraflar: ["bulgaristan-kralligi"], kimlik:"m-017093","toprak":false,  t:"1915-10-14", b:"Bulgaristan I. Dünya Savaşı'na Merkezi Devletler yanında girdi", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"", kapsam_genis:true,
-  d:"1913'teki toprak kayıplarının rövanşını almak isteyen Bulgaristan, Sırbistan'a savaş ilan ederek Almanya-Avusturya-Macaristan-Osmanlı ittifakına katıldı; Bulgar ordusu kısa sürede Sırbistan'ı işgal ederek 1913'te kaybettiği Makedonya topraklarını geri aldı. Bu ittifak dört yıl sonra Bulgaristan'ın yenilgi tarafında savaşı bitirmesiyle sonuçlanacaktı.",
+  d:"1913'teki toprak kayıplarının rövanşını almak isteyen Bulgaristan, Sırbistan'a savaş ilan ederek Almanya-Avusturya-Macaristan-Osmanlı ittifakına katıldı; Bulgar ordusu kısa sürede Sırbistan'ı işgal ederek 1913'te kaybettiği Makedonya topraklarını geri aldı. Bu ittifak üç yıl sonra Bulgaristan'ın yenilgi tarafında savaşı bitirmesiyle sonuçlanacaktı.",
   kaynak:"Treccani Enciclopedia Italiana «Guerra mondiale», https://www.treccani.it/enciclopedia/guerra-mondiale_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 14 Ekim 1915 (Bulgaristan-Sırbistan savaş ilanı/müdahale)" },
 
 { taraflar: ["bulgaristan-kralligi"], kimlik:"m-017340","toprak":false,  t:"1918-09-29", b:"Selanik Mütarekesi — Bulgaristan savaştan çekildi", tur:"antlasma",
@@ -620,7 +620,7 @@ window.KRONOLOJI_BALKAN = [
 
 { taraflar: ["bosna-kralligi"], kimlik:"m-008731","toprak":true,  t:"1377-01-01", b:"Tvrtko I'in taç giymesi — Bosna Krallığı'nın ilanı", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","kurulus","konu-siyasi","konu-hanedan"], yer_id:"Visoko",
-  d:"Uzun süredir Ban unvanıyla hüküm süren I. Tvrtko, Sırp Krallığı'nın Kosova sonrası zayıflamasından yararlanarak kendini Mile Manastırı'nda (bugünkü Visoko yakınında) 'Sırplar ve Bosna Kralı' ilan etti. TDV bu dönemi Bosna'nın 'ayrı bir krallık' statüsüne kavuştuğu an olarak kaydeder; taç giyme günü kaynaklarda kesin değildir, yıl (1377) sabittir.",
+  d:"Uzun süredir Ban unvanıyla hüküm süren I. Tvrtko, Sırp Krallığı'nın zayıflamasından yararlanarak kendini Mile Manastırı'nda (bugünkü Visoko yakınında) 'Sırplar ve Bosna Kralı' ilan etti. TDV bu dönemi Bosna'nın 'ayrı bir krallık' statüsüne kavuştuğu an olarak kaydeder; taç giyme günü kaynaklarda kesin değildir, yıl (1377) sabittir.",
   kaynak:"TDV `bosna-hersek`: '...I. Tvrtko... ayrı bir krallık...' · gün akademik kaynaklarda tartışmalı (Ekim 1377 civarı öne sürülüyor ama kesin gün birincil doğrulanamadı) — bu yüzden proje kuralına göre YYYY-01-01 kullanıldı." },
 
 { kimlik:"m-008794","toprak":true,  taraflar:["bosna-kralligi"], t:"1382-01-01", b:"Herseknovi'nin kuruluşu — Adriyatik kıyısına açılış", tur:"toprak-kazanc",
@@ -813,7 +813,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-015375","toprak":false,  taraflar:["yunanistan"], t:"1844-03-30", b:"1844 Anayasası'nın kabulü", tur:"idari",
   onem:4, dunya:2, kapsam:"ic", etiket:["idari","reform","konu-idari","konu-islahat"], yer_id:"Atina",
-  d:"3 Eylül 1843 ayaklanmasının sonucunda toplanan Millî Meclis, Kral Otto'nun onayladığı ilk yazılı anayasayı kabul etti. Anayasa, meşrutî monarşiyi ve dönemine göre ileri bir adım olarak erkekler için genel oy hakkını getirdi.",
+  d:"15 Eylül 1843 (Jülyen 3 Eylül) ayaklanmasının sonucunda toplanan Millî Meclis, Kral Otto'nun onayladığı ilk yazılı anayasayı kabul etti. Anayasa, meşrutî monarşiyi ve dönemine göre ileri bir adım olarak erkekler için genel oy hakkını getirdi.",
   kaynak:"Lewis Sergeant, Greece in the Nineteenth Century (1897), archive.org/details/india.history.resource.87877 (tam metin okundu): 'on the 30th of March, 1844, Otho took an oath to the Constitution' — okunan: 1844-03-30 (Greg; Jül 18 Mart)" },
 
 { kimlik:"m-015506","toprak":false,  taraflar:["yunanistan"], t:"1850-06-29", b:"Fener Patrikhânesi'nin Yunan Kilisesi'nin özerkliğini tanıması", tur:"sosyal",
@@ -828,7 +828,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-015781","toprak":false,  taraflar:["yunanistan"], t:"1863-03-30", b:"Prens Georgios'un Yunanistan kralı seçilmesi", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi"], yer_id:"Atina",
-  d:"İç çekişmeler sürerken büyük güçlerin müdahalesiyle Yunan Millî Meclisi, on yedi yaşındaki Danimarkalı Prens Wilhelm Georg'u (I. Georgios) 'Helenler'in kralı' seçti; bu, Yunanistan'da 1917'ye kadar sürecek yeni bir hânedanın başlangıcıydı.",
+  d:"İç çekişmeler sürerken büyük güçlerin müdahalesiyle Yunan Millî Meclisi, on yedi yaşındaki Danimarkalı Prens Wilhelm Georg'u (I. Georgios) 'Helenler'in kralı' seçti; bu, Yunanistan'da XX. yüzyılda da sürecek yeni bir hânedanın başlangıcıydı.",
   kaynak:"TDV `yunanistan`: '1863'te Danimarkalı on yedi yaşındaki Prens Wilhelm Georg'u (Georgios) \"Helenler'in kralı\" seçti.' Tam gün TDV'de yok; dayanak: standart akademik kaynak (Investiture of the kings of Greece)." },
 
 { kimlik:"m-015798", ic_not_umit_3012:"30.12.2026: gün teyit edilemedi; yalnız arama parçası görülen eserin tam metni erişime kapalı (okunmadı). Aday gün BORC-DEFTERI B-UMIT3012-PARCA.","toprak":false,  taraflar:["yunanistan"], t:"1864-01-01", b:"1864 Anayasası'nın kabulü", tur:"idari",
@@ -838,7 +838,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-015808","toprak":true,  odak_yer:["Korfu","Kefalonya"], ic_not_odak:"ODAK-3112: İyon Adaları", taraflar:["yunanistan"], t:"1864-06-02", ic_not_t:"eski gün 1864-05-21 = Jülyen → Gregoryen 2 Haziran (Archontology; History Today) (kron-balkan, 28 Eki 2026)", b:"İyon adalarının Yunanistan'a katılması", tur:"savas",
   onem:4, dunya:2, kapsam:"ic", etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"], yer_id:"",
-  d:"İngiltere'nin 1815'ten beri koruyuculuğunda tuttuğu İyon Adaları (Korfu, Kefalonya, Zanta vd.), Kral Georgios'un tahta çıkışına 'düğün hediyesi' olarak Yunanistan'a devredildi.",
+  d:"İngiltere'nin 1815'ten beri koruyuculuğunda tuttuğu İyon Adaları (Korfu, Kefalonya, Zanta vd.), Kral Georgios'un tahta çıkışı dolayısıyla bir armağan olarak Yunanistan'a devredildi.",
   kaynak:"bulunamadı — TDV `yunanistan` maddesinde İyon adalarının katılımı ayrı bir olay olarak anılmıyor; dayanak: standart akademik kaynak (Treaty of London 1864, antlaşma 29 Mart 1864, yürürlük 21 Mayıs 1864).; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'da arandı, bulunamadı" },
 
 { kimlik:"m-014924", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026).","toprak":false,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1823-01-01", b:"Solomos'un 'Özgürlüğe İlahi' şiirini yazması", tur:"kultur",
@@ -916,10 +916,10 @@ window.KRONOLOJI_BALKAN = [
   d:"Gudi darbesinin ardından ülkeye davet edilen Giritli politikacı Eleftherios Venizelos, seçimleri kazanarak başbakanlığa geldi. Usta diplomasisi ve reformcu politikaları sayesinde Venizelos, modern Yunan tarihinin en etkili lideri hâline gelecek ve ülkeyi Balkan Savaşları'nın en kazançlı devleti kılacaktı.",
   kaynak:"TDV `yunanistan`: 'Askerî yönetimin sona ermesini sağlayarak 1910'da başbakan seçilen Venizelos modern Yunanistan tarihinde önemli roller oynayacak...' Tam gün TDV'de yok; dayanak: standart akademik kaynak." },
 
-{ taraflar: ["osmanli", "sirbistan-kralligi", "bulgaristan-kralligi"], kimlik:"m-016846","toprak":false,  t:"1912-10-08", b:"Balkan Savaşları'na giriş", tur:"savas",
+{ taraflar: ["osmanli", "sirbistan-kralligi", "bulgaristan-kralligi"], kimlik:"m-016846","toprak":false,  t:"1912-10-18", b:"Balkan Savaşları'na giriş", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","ittifak","konu-askeri","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   d:"Yunanistan, Balkan İttifakı'nın (Sırbistan, Bulgaristan, Karadağ ile birlikte) bir parçası olarak Osmanlı Devleti'ne savaş ilan etti. Venizelos'un usta siyaseti sayesinde Yunanistan, savaşlardan en kârlı çıkan devlet oldu ve toprak-nüfus bakımından yaklaşık iki katına büyüdü.",
-  kaynak:"TDV İslâm Ansiklopedisi, «balkan-savasi» (islamansiklopedisi.org.tr/balkan-savasi)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «balkan-savasi» (islamansiklopedisi.org.tr/balkan-savasi)",ic_not_liste3112:"t 1912-10-08 → 1912-10-18: 8 Ekim yalnız Karadağ'ın savaş ilanıdır; Yunanistan'ın günü m-028823 ve künyedeki hakemli kararla (BALKAN-DUZELTME-1208) 18 Ekim'dir." },
 
 { kimlik:"m-016878","toprak":true,  taraflar:["yunanistan"], t:"1912-11-08", b:"Selanik'in alınması", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"], yer_id:"Selanik",

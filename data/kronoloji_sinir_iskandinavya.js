@@ -54,7 +54,7 @@ window.KRONOLOJI_SINIR_ISKANDINAVYA = [
 { kimlik:"m-018327","toprak":true,  odak_yer:["Viipuri (Vyborg)"], t:"1944-06-20", devlet:"sovyet-rusya", devletler:["sovyet-rusya","finlandiya"],
   b:"Viipuri-Petrozavodsk taarruzu — Kızıl Ordu Viipuri'yi aldı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Viipuri (Vyborg)",
   etiket:["sinir","savas","toprak-kazanc","konu-askeri","finlandiya","sovyet-rusya"],
-  d:"Sovyetler 9 Haziran 1944'te Karelya Kıstağı'nda büyük taarruza geçti ve on gün sonra, 20 Haziran'da Viipuri'yi aldı. Kent 1947 Paris Barışı'yla Sovyetler Birliği'nde kaldı.",
+  d:"Sovyetler 9 Haziran 1944'te Karelya Kıstağı'nda büyük taarruza geçti ve 20 Haziran'da Viipuri'yi aldı. Kent 1947 Paris Barışı'yla Sovyetler Birliği'nde kaldı.",
   kaynak:"Store norske leksikon, «Finlands historie» https://snl.no/Finlands_historie — «9. juni åpnet sovjetiske stridskrefter en storoffensiv mot Finland … 10 dager senere inntok de Vyborg»; gün 20 Haziran 1944: https://en.wikipedia.org/wiki/Vyborg (ikincil).", ic_not_d:"DUNYA-1102 hücre 6 (KASA, 2 Kasım 2026): teyit zayıf. Yle 20 Haziran 1944'ü veriyor. SNL: 9 Haziran taarruzu ve '10 gün sonra' Viipuri alındı (≈19-20 Haziran). Viipurin resmî devri Eylül 1944 mütarekesi/1 Ağustos (şehir cemaati kaynağı, arama özeti) sonrasıdır; sorgulanabilir. Akademik üçüncü kaynak bulunamadı." },
 { kimlik:"m-940601","toprak":true,  odak_yer:["Saaremaa (Ösel)"], t:"1559-09-26", devlet:"danimarka", devletler:["danimarka"],
   b:"Ösel-Wiek piskoposluğu Danimarka'ya geçti — II. Frederik Ösel'i satın alıp kardeşi Magnus'a verdi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Saaremaa (Ösel)",
