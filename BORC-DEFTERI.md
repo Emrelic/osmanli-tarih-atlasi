@@ -4354,4 +4354,4 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] LAB-1024, LAB-1025: m-026062 Sardinya 1717: donanma 29 Temmuz'da ayrıldı, ada eylül başında alındı; ay seçilemedi.
 
 ### Yer adları
-- [ ] LAB-YER: `yer` alanı sitede «📍» satırında okura GÖRÜNÜR. Silinen kısa yer listeleri (20 madde) `yer`e yazıldı; 17-34 adlık dört Japonya listesi (m-008212, m-008254, m-012001, m-015902) yalnız `ic_not_d`de duruyor. Görünmeyen bir alan istenirse şemaya eklenmeli.
+- [ ] LAB-YER: `yer` alanı sitede «📍» satırında okura GÖRÜNÜR. Silinen kısa yer listeleri (22 madde) `yer`e yazıldı; 17-34 adlık dört Japonya listesi (m-008212, m-008254, m-012001, m-015902) yalnız `ic_not_d`de duruyor. Görünmeyen bir alan istenirse şemaya eklenmeli.
