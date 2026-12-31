@@ -6,10 +6,10 @@
 - Silme, main'e push, yeni iş yok.
 
 ## Yapılmakta / yarım
-- UMIT'te yarım iş yok.
+- Gezi (genel koordinatörden): Sahra altı Afrika, liste hazır: 1281+ bakılmamış 1366 madde / 50 öbek. Sahibi bu oturum; başlamak için 19:00 sonrası "başla" mesajı gerekiyor (zamanlayıcı yok). Liste oturumun scratchpad klasöründe.
 
 ## Yapılacak
-- Görev bekleniyor. Eczane mesaisi (Per 09-19): yalnız hafif iş.
+- 19:00 sonrası, eczane sakinse: tek Sonnet ajanı, öbek öbek; veri değişmez, commit yerel; 09:00'dan önce dur.
 
 ## Emre'den beklenen
 - UMIT adına yeni bir şey yok.
