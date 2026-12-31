@@ -4999,3 +4999,68 @@ Satır numaraları denetim/DUZELTME-ORTAAVRUPA-3112.tsv'dekilerdir. Harita deği
 - [ ] B-DUZELT-ZAYIF-0101-31 (1.01.2027): m-018716 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
 - [ ] B-DUZELT-ZAYIF-0101-32 (1.01.2027): m-018717 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
 - [ ] B-DUZELT-ZAYIF-0101-33 (1.01.2027): m-018557 — teyitsiz — akademik metin bulunamadı (Dawn/Wiki); LC Pakistan yalnız 1958 olayını anıyor
+
+## EMRELIC veri isleme: gizli maddeler ve borc satirlari (1 Ocak 2027)
+
+- [ ] B-DUZELT-GIZLIBORC-0101-1 (1.01.2027): m-026231 — gizli madde, teyitsiz — Ratsimilaho'nun ölüm yılı okunan akademik metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-2 (1.01.2027): m-025501 — gizli madde, teyitsiz — Okunan CNRS bölümü yalnız Andrianjaka'nın hükümdarlığını (1610-1630) ve yeri ele geçirdiğini söylüyor; 1612 yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-3 (1.01.2027): m-027143 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-4 (1.01.2027): m-026682 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-5 (1.01.2027): m-025640 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-6 (1.01.2027): m-028497 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-7 (1.01.2027): m-030641 — gün çelişkisi: atlas 1964-02-17 / okunan 1964-02-18 — ikinci kaynak ya da kırılmayla birlikte taşıma gerekli
+- [ ] B-DUZELT-GIZLIBORC-0101-8 (1.01.2027): m-028390 — gün çelişkisi: atlas 1892-01-01 / okunan 1896-01-01 — ikinci kaynak ya da kırılmayla birlikte taşıma gerekli
+- [ ] B-DUZELT-GIZLIBORC-0101-9 (1.01.2027): m-030539 — gizli madde, teyitsiz — 25.06.1962 okunan metinde yok (yalnız arama özetlerinde görüldü).
+- [ ] B-DUZELT-GIZLIBORC-0101-10 (1.01.2027): m-028551 — gizli madde, teyitsiz — Okunan akademik metinde başkent taşınması yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-11 (1.01.2027): m-027753 — gizli madde, teyitsiz — Jonker'in ölümü okunan metinde yok. Pool tezi (Stellenbosch 1995) 16 Ağustos 1861 veriyor görünüyor ama yalnız arama özetinde; metin 403.
+- [ ] B-DUZELT-GIZLIBORC-0101-12 (1.01.2027): m-027754 — gizli madde, teyitsiz — Jonker'in ölümü okunan metinde yok. Pool tezi (Stellenbosch 1995) 16 Ağustos 1861 veriyor görünüyor ama yalnız arama özetinde; metin 403.
+- [ ] B-DUZELT-GIZLIBORC-0101-13 (1.01.2027): m-029641 — gizli madde, teyitsiz — 28/29 Ağustos 1940 yalnız arama özetinde görüldü, kaynak sayfa okunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-14 (1.01.2027): m-029642 — gizli madde, teyitsiz — 28/29 Ağustos 1940 yalnız arama özetinde görüldü, kaynak sayfa okunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-15 (1.01.2027): m-029175 — gizli madde, teyitsiz — 17.03.1920 için okunan akademik metin yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-16 (1.01.2027): m-029651 — gizli madde, teyitsiz — 1941 geri alma okunan akademik metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-17 (1.01.2027): m-028288 — gizli madde, teyitsiz — Treccani Tanzania maddesinde 1888/Abushiri yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-18 (1.01.2027): m-028019 — gizli madde, teyitsiz — Treccani Fante yalnız konfederasyonun 1873'te İngilizlerce dağıtıldığını söylüyor; Aşanti bozgunu yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-19 (1.01.2027): m-028594 — gizli madde, teyitsiz — Largeau kitap değerlendirmesi (https://journals.openedition.org/africanistes/369) «17 juillet 1898 à Togbao» diyor: gün-ay uyuyor, yıl kayıtla (1899) çelişiyor; dizgi hatası olabilir (tahmin). İkinci akademik kaynak okun
+- [ ] B-DUZELT-GIZLIBORC-0101-20 (1.01.2027): m-028515 — gizli madde, teyitsiz — 1897 Fransız şartları okunan metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-21 (1.01.2027): m-028419 — gizli madde, teyitsiz — Arzel (rh19/6589) Semio'nun EIC himayesine girdiğini söylüyor ama 1894 yılına bağlamıyor.
+- [ ] B-DUZELT-GIZLIBORC-0101-22 (1.01.2027): m-028014 — gizli madde, teyitsiz — Yangala okunan metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-23 (1.01.2027): m-028387 — gizli madde, teyitsiz — Yangala okunan metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-24 (1.01.2027): m-027951 — gizli madde, teyitsiz — Tippu Tip-Msiri-Kazembe olayı için okunan metin yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-25 (1.01.2027): m-028796 — gizli madde, teyitsiz — Okunan metinlerde 1911 Osmanlı Tibesti garnizonu yok (encyclopedieberbere/1921 yalnız 1875 kazasını anıyor).
+- [ ] B-DUZELT-GIZLIBORC-0101-26 (1.01.2027): m-028203 — gizli madde, teyitsiz — Sorbonne bölümü (psorbonne/36534) Tanimun'un 1884'teki ölümünü ve halefiyeti vermiyor.
+- [ ] B-DUZELT-GIZLIBORC-0101-27 (1.01.2027): m-026230 — gizli madde, teyitsiz — 1750 fethi okunan metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-28 (1.01.2027): m-026461 — gizli madde, teyitsiz — Treccani Borgu maddesinde 1783 yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-29 (1.01.2027): m-026220 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-30 (1.01.2027): m-028447 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-31 (1.01.2027): m-025398 — gizli madde, teyitsiz — 1585 Kasikola savaşı bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-32 (1.01.2027): m-026387 — gizli madde, teyitsiz — Melnysyn (Kronos 45) yalnız Mbailundu'nun 1770'lerde vasal olduğunu söylüyor; 1773 savaşı yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-33 (1.01.2027): m-028506 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-34 (1.01.2027): m-028507 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-35 (1.01.2027): m-028692 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-36 (1.01.2027): m-028479 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-37 (1.01.2027): m-028285 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-38 (1.01.2027): m-017099 — B-DUZELT-AFRIKA-METIN-0101-45 açık: Kayıttaki cümle TDV alıntısıdır (1916, hukukî iddia); Zeyla zinciri 1875-84 Mısır vassalı, 1884'ten sonrası İngiliz. GHA VI/VII'de 1884 İngiliz yerleşmesi bulunamadı; akademik teyit (ör. I.M. Lewis, A Modern History of Somalia) okunmadı. Başlığın 'hu
+- [ ] B-DUZELT-GIZLIBORC-0101-39 (1.01.2027): m-008109 — B-DUZELT-AFRIKA-METIN-0101-2 açık: GHA IV'te Ali Kolen/1339 için sorguyla pasaj bulunamadı; Gao zinciri kararı açık.
+- [ ] B-DUZELT-GIZLIBORC-0101-40 (1.01.2027): m-025045 — B-DUZELT-AFRIKA-METIN-0101-4 açık: GHA V 'Kanta'yı unvan/ilk hükümdar olarak anıyor; Kuta/Muhammad ayrımı yok. okunmadı (abonelik): J.O. Hunwick, JHSN 5(4), 1971.
+- [ ] B-DUZELT-GIZLIBORC-0101-41 (1.01.2027): m-027471 — B-DUZELT-AFRIKA-METIN-0101-6 açık: GHA VI'da Ağustos 1845 antlaşması bulunamadı; mevcut kaynak Vikipedi/Britannica, yenisi gerekiyor.
+- [ ] B-DUZELT-GIZLIBORC-0101-42 (1.01.2027): m-027595 — B-DUZELT-AFRIKA-METIN-0101-7 açık: GHA VI yalnız 1852 yılını veriyor (cihad 1852'den); ay için mevcut TDV alıntısı tek. Yıl hassasiyeti kuralıyla t=1852-01-01 tutarlı.
+- [ ] B-DUZELT-GIZLIBORC-0101-43 (1.01.2027): m-028033 — B-DUZELT-AFRIKA-METIN-0101-12 açık: GHA VI 1874'te Kumasi'nin yakıldığını teyit ediyor; koloni ilanının günü okunan kaynakta yok (sıralama yıl hassasiyetinden).
+- [ ] B-DUZELT-GIZLIBORC-0101-44 (1.01.2027): m-028226 — B-DUZELT-AFRIKA-METIN-0101-14: kaynak 1885-06-05 diyor; 1884-09-10 kırılmaya bağlı ya da biçim uygun değil
+- [ ] B-DUZELT-GIZLIBORC-0101-45 (1.01.2027): m-016367 — B-DUZELT-AFRIKA-METIN-0101-17 açık: GHA VI/VII'de Bokar Biro geçmiyor.
+- [ ] B-DUZELT-GIZLIBORC-0101-46 (1.01.2027): m-016385 — B-DUZELT-AFRIKA-METIN-0101-18 açık: Arama özetleri Kong yıkımını Mayıs 1897 (Samori) gösteriyor; okunan akademik metin yok. okunmadı (abonelik): Mande Studies, «Almami Samori Toure Within the West African Imperial Tradition», https://muse.jhu.edu/article/873336.
+- [ ] B-DUZELT-GIZLIBORC-0101-47 (1.01.2027): m-016782 — B-DUZELT-AFRIKA-METIN-0101-21 açık: GHA VII'de Nri yok. okunmadı: M.A. Onwuejeogwu, An Igbo Civilization: Nri Kingdom and Hegemony, 1981.
+- [ ] B-DUZELT-GIZLIBORC-0101-48 (1.01.2027): m-025703 — B-DUZELT-AFRIKA-METIN-0101-24 açık: GHA V'te Ekim 1647 bulunamadı. okunmadı (abonelik): J.K. Thornton, «The Art of War in Angola, 1575-1680», Comparative Studies in Society and History 30/2, 1988 (sayfa aralığı ve URL görülmedi).
+- [ ] B-DUZELT-GIZLIBORC-0101-49 (1.01.2027): m-026795 — B-DUZELT-AFRIKA-METIN-0101-25 açık: Depoda 'vaday' ve 'vedday-sultanligi' aynı devlet (1635-1909): ikiz künye doğrulandı; birleştirme yapısal karar.
+- [ ] B-DUZELT-GIZLIBORC-0101-50 (1.01.2027): m-028229 — B-DUZELT-AFRIKA-METIN-0101-28 açık: Berlin Senedi 26.02.1885 (UNT tezi); Kongo Serbest Devleti'nin ilan günü okunan kaynakta yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-51 (1.01.2027): m-028335 — B-DUZELT-AFRIKA-METIN-0101-30 açık: Okunmadı: «Alfred Sharpe's Travels in the Northern Province and Katanga», Northern Rhodesia Journal III/3, 1957, s. 210-219 (arama özetinden; URL yok). Sharpe'ın Kasım 1890'da Bunkeya'da olduğu yalnız akademik olmayan sayfalarda görüldü.
+- [ ] B-DUZELT-GIZLIBORC-0101-52 (1.01.2027): m-028397 — B-DUZELT-AFRIKA-METIN-0101-32 açık: Lavers ve GHA'da Bagirmi Mart 1893 bulunamadı; mevcut kaynak Britannica özeti (geçersiz).
+- [ ] B-DUZELT-GIZLIBORC-0101-53 (1.01.2027): m-028632 — B-DUZELT-AFRIKA-METIN-0101-34 açık: GHA VII'de 2 Eylül 1901 bulunamadı; mevcut kaynak Britannica (geçersiz).
+- [ ] B-DUZELT-GIZLIBORC-0101-54 (1.01.2027): m-028715 — B-DUZELT-AFRIKA-METIN-0101-36 açık: GHA VII'de 1905 'sona erme' için pasaj yok; Râbih 1900'de öldürüldü (GHA VII). Maddenin dayanağı yok, b gözden geçirilmeli.
+- [ ] B-DUZELT-GIZLIBORC-0101-55 (1.01.2027): m-028718 — B-DUZELT-AFRIKA-METIN-0101-37 açık: Arama özetleri 9/10 Şubat 1905 ayrışıyor. okunmadı (abonelik): E.E. Evans-Pritchard, The Azande: History and Political Institutions, 1971, s. 392.
+- [ ] B-DUZELT-GIZLIBORC-0101-56 (1.01.2027): m-028755 — B-DUZELT-AFRIKA-METIN-0101-38 açık: Clay tezi ilhakın 15 Kasım 1908'de yürürlüğe girdiğini veriyor; parlamento onayının Eylül 1908 günü okunmadı. FRUS 1908 (history.state.gov/historicaldocuments/frus1908/d555) isteği izin denetimince engellendi, okunmadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-57 (1.01.2027): m-028814 — B-DUZELT-AFRIKA-METIN-0101-39 açık: GHA VII'de Zande 1912 paylaşımı bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-58 (1.01.2027): m-028861 — B-DUZELT-AFRIKA-METIN-0101-40 açık: GHA VII'de Borku-Ennedi-Tibesti idaresi 1913/1914 bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-59 (1.01.2027): m-031898 — B-DUZELT-AFRIKA-METIN-0101-43 açık: okunan kaynak akademik değil (gazete)
+- [ ] B-DUZELT-GIZLIBORC-0101-60 (1.01.2027): m-016368 — B-DUZELT-AFRIKA-METIN-0101-44 açık: Arama özetleri (akademik olmayan) Zeyla'yı 1884'ten İngiliz gösteriyor, Fransa işgali yok; TDV cümlesiyle çelişki defterine. okunmadı: I.M. Lewis, A Modern History of Somalia, 1988.
+- [ ] B-DUZELT-GIZLIBORC-0101-61 (1.01.2027): m-028529 — B-DUZELT-AFRIKA-METIN-0101-49 açık: m-016642 başlığındaki '1903 tahta çıkışı' GHA VII'de sınanamadı (yalnız Mwanga c.1866-1903 sürgün); 1897 için akademik metin okunmadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-62 (1.01.2027): m-031077 — B-DUZELT-AFRIKA-METIN-0101-52 açık: 13/23 Temmuz ayrışması sürüyor (UCDP 13'ü, HRW 23'ü veriyor; arama özeti). okunmadı (abonelik): Gebru Tareke, «The Ethiopia-Somalia War of 1977 Revisited», International Journal of African Historical Studies 33/3, 2000 (sayfa/URL bu oturumda görülmed
