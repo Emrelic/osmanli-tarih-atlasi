@@ -159,3 +159,11 @@ burhaneddin	1393-01-01#1	1393-01-01	Başlık öznesiz: "Timur'un tâbiiyet taleb
 burhaneddin	1389-07-01#1	1389-07-01	Başlık öznesiz: "Kosova Savaşı'ndan sonra ... Kırşehir'i ele geçirdi."	aynı ibare (b)	metin	devletler.js:2254
 burhaneddin	1395-10-01#1	1395-10-01	Niksar turuncu	Niksar burhaneddin	eski koşu	yerlesimler.js:1739
 burhaneddin	1395-10-01#1	1395-10-01	Başlık öznesiz: "Erzincan'daki Pulur sahrası savaşında Mutahharten'e yenildi."	aynı ibare (b)	metin	devletler.js:2257
+burhaneddin	1398-07-01#1	1398-07-01	Tâceddinoğulları sarı ve bağımsız; "Osmanlı'ya tâbi" ibaresi yok (yanındaki Hacıemiroğulları'nda var)	Niksar ve komşu kayıtlarda v: 1398-07-01–1402-07-28 "Tâceddinoğulları Beyliği (Osmanlı tâbii)"	eski koşu	yerlesimler.js:1742
+burhaneddin	1398-07-15#1	1398-07-15	Başlıkta öznesi yok: "Akkoyunlu Kara Yülük Osman Bey'le savaşta yenilip öldürüldü" (kimin öldürüldüğü yazmıyor); kartta ayrıntı yok	b: metni Kadı Burhâneddin adını anmadan başlıyor	metin	devletler.js:2258
+artuklu	1409-01-01#1	1409-01-01	"Mardin kolu, Karakoyunlu Kara Yûsuf'a teslim oldu" (1409-01-01#2 ile aynı olay, ayrı kart)	künye maddesi ile kronoloji maddesi aynı olayı anlatıyor	mükerrer	devletler.js:2270
+artuklu	1409-01-01#2	1409-01-01	"Mardin Karakoyunlu Kara Yûsuf'a teslim edildi, Artuklu Beyliği sona erdi"	1409-01-01#1 ile aynı olay	mükerrer	kronoloji_anadolu.js:1227
+ahiler	1354-01-01#1	1354-01-01	"Süleyman Paşa, Ankara'yı Osmanlı topraklarına kattı" ama Ankara hâlâ Ahi Birliği renginde	Ankara ahiler t:1354-08-01, Osmanlı d: f:1354-08-01 (1 Ağustos sıra işareti); madde t:1354-01-01	hata	yerlesimler.js:162
+cobanogullari	1291-01-11#1	1291-01-11	Okura görünen b metninde "(690/1291, hicrî yıl başı)" yöntem notu	b: alanında aynen; aynı kalıp başka künye maddelerinde de var	metin	devletler.js:2293
+pervane	1297-01-01#1	1297-01-01	"amcaoğlu Mühezzebüddin Mesud yerine geçti"; 1297-01-01#2 ise "yeğeni / kardeşinin oğlu" diyor	kronoloji maddesinin kaynak alıntısı: "kardeşi Mühezzebüddin Ali'nin oğlu" (yeğen)	hata	devletler.js:2304
+pervane	1297-01-01#2	1297-01-01	Mehmed Bey'in ölümü ve Mesud'un geçişi ikinci kart olarak tekrar	1297-01-01#1 ile aynı olay	mükerrer	kronoloji_cok_ince_anadolu_iran.js:153
