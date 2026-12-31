@@ -4202,3 +4202,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-3 (31.12.2026, HAVVA, harita gezisi): m-027063 (Massina, 1818): Hamdullahi 1818'de mi başkent oldu (veride 1820'den başlıyor); aynı dönemde Mopti gerçekten Bambara'da mıydı? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-4 (31.12.2026, HAVVA, harita gezisi): m-015029 ve m-015033 (Caillié, 1828): seyahat çizgisi karede görünmüyor; nedeni ölçülmedi (site davranışı mı, veri eksiği mi belli değil).
 - [ ] B-GEZI-HAVVA-3112-5 (31.12.2026, HAVVA, harita gezisi): m-026229 (Arma, 1750): metindeki Ebü'l-Mahallî adı 1750 tarihiyle uyuşuyor mu? İkinci kaynak gerek; denenmedi.
+- [ ] B-GEZI-HAVVA-3112-6 (31.12.2026, HAVVA, harita gezisi): m-026866 (Siyera Leon, 1808): Taç kolonisi bütün kıyı şeridine boyalı; kapsamı Freetown çevresinden geniş mi çizilmiş? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-7 (31.12.2026, HAVVA, harita gezisi): m-025135 (Kebbi/Borgu çevresi): "Bussa krallığı" adı yanlış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-8 (31.12.2026, HAVVA, harita gezisi): m-025994 (Akwamu, 1701): Akra'nın 1701'den Aşanti sayılması, Akwamu'nun 1730'a dek sürmesiyle çelişiyor olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-9 (31.12.2026, HAVVA, harita gezisi): m-025412 (Dendi, 1591): Dendi'ye çekilme yılın 1 Ocak'ında, yani Tondibi'den (13.03.1591) önce görünüyor; olayın günü kaynakta aranmadı (denenmedi).
+- [ ] B-GEZI-HAVVA-3112-10 (31.12.2026, HAVVA, harita gezisi): Kaabu, Denyanke, Dendi, Kebbi, Akwamu: veride bu devletlere ait tek yerleşim yok, haritada hiç boyanmıyorlar (sahip taraması ajanın). Merkez ve tarih için kaynak denenmedi.
