@@ -78,7 +78,7 @@ window.OLAYLAR_2S_0919 = [
 { kimlik:"m-008798", bolge:1, t:"1382-01-01", b:"Bosna Kralı I. Tvrtko Herseknovi'yi kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Herseknovi (Herceg Novi)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Bosna Kralı I. Tvrtko, tuz ticaretinde Dubrovnik'e rakip olsun diye Topla koyunda yeni bir kasaba kurdu; kasaba sonradan Novi (Herceg Novi) adıyla anıldı.",
-  kaynak:"Herceg Novi Belediyesi (resmî site), 'The history', https://www.hercegnovi.me/en/istorija-podnoz — AYNEN: \"The Bosnian king Tvrtko I, in 1382 established a new town in the bay of Topla, as a competitor to Dubrovnik in the trade of salt.\" · hassasiyet: YIL · kurumsal kaynak (TDV'de madde yok: `herseknovi` vb. 302); akademik teyit önerilir" },
+  kaynak:"Herceg Novi Belediyesi (resmî site), 'The history', https://www.hercegnovi.me/en/istorija-podnoz — AYNEN: \"The Bosnian king Tvrtko I, in 1382 established a new town in the bay of Topla, as a competitor to Dubrovnik in the trade of salt.\" · hassasiyet: YIL · kurumsal kaynak (TDV'de madde yok: `herseknovi` vb. 302); akademik teyit önerilir", toprak:true, ic_not_ikiz:"IKIZ-3112: kronoloji_balkan.js 1382-01-01 «Herseknovi'nin kuruluşu — Adriyatik kıyısına açılış» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: veri (data/yerlesimler_ek.js, kur:'1382-01-01') · standart akademik kaynak (Fine, The Late Medieval Balkans) — TDV'de müstakil madde yok." },
 
 // ── 1384 ─────────────────────────────────────────────────────────────
 { kimlik:"m-008824","toprak":true,  bolge:2, t:"1384-01-01", b:"Dulkadıroğlu Halil Bey Elbistan'ı Memlüklerden geri aldı", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"Elbistan",

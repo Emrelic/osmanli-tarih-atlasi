@@ -135,12 +135,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Pachymeres'in kaydına göre Yalova yakınında yapılan savaşta Osman Gazi imparatorluk kuvvetlerini yendi. Bu, Osmanlı Beyliği ile Bizans arasındaki ilk meydan savaşıdır ve Bizans'ın Bitinya'daki şehirlerinin birer birer kuşatılmasının önünü açtı.",
   kaynak:"bizans" },
 
-{ kimlik:"m-007917","toprak":false,  t:"1303-09-01", kesinlik:"ay", b:"Katalan Kumpanyası hizmete alındı", tur:"ittifak",
-  onem:4, dunya:2, kapsam:"dis", etiket:["siyaset","konu-siyasi","konu-diplomasi"],
-  yer_id:"İstanbul",
-  d:"Türk ilerleyişini durdurmak için Roger de Flor komutasındaki paralı Katalan birliği kiralandı. Kısa vadede başarı sağladı ama ödeme sorunları ve yağma kısa sürede müttefiki düşmana çevirecekti.",
-  kaynak:"Gran Enciclopèdia Catalana, \"expedició dels almogàvers a Orient\" (enciclopedia.cat): \"Trenta-sis vaixells partiren del port de Messina a l'estiu del 1303, i arribaren a Constantinoble pel setembre\" · Yunus Doğan, \"The Transformation of an Itinerant Army: From the Catalan Company to the Catalan Duchy of Athens and Neopatras (1303-1388)\", yüksek lisans tezi, İhsan Doğramacı Bilkent Üniv. Tarih Bölümü (danışman Luca Zavagno), 2019: \"The Catalan Company arrived at Constantinople in September 1303\" · TDV bizans (yalnız yıl) · el-kitabi",
-  ic_not_gun:"W52b/1006: 1303-01-01 → 1303-09-01 + kesinlik:ay — kronoloji_katalan.js ve olaylar_p0049.js ile aynı olay, aynı ay; gün bulunamadı. Kaynaklar İstanbul'a VARIŞI tarihler." },
 
 { kimlik:"m-007940","toprak":false,  t:"1305-04-30", b:"Roger de Flor öldürüldü — Katalan İntikamı başladı", tur:"isyan",
   onem:4, dunya:2, kapsam:"ic", etiket:["isyan","savas","konu-askeri","konu-kisiler","konu-isyan"],

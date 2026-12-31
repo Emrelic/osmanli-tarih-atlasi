@@ -231,10 +231,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Şair-vladika Petar II, geleneksel dinî unvanının yanına ilk kez laik bir hükümdarlık iddiası ekledi. Yirmi bir yıllık hükümdarlığı, Rus etkisinin kurumsallaştığı dönemdir.",
   kaynak:"TDV `karadag`: 'Rus etkisi hâkim hale geldi. Çar II. Petro (1830-1851) ilk defa olarak Karadağlılar'ın hükümdarı unvanını aldı.'" },
 
-{ kimlik:"m-015123", ic_not_umit_3012:"Gün/ay arandı, bulunamadı (30.12.2026): 1911 EB «Montenegro» yalnız 1831.","toprak":false,  taraflar:["karadag"], t:"1831-10-01", b:"Praviteljstvujušči Senat (Yönetici Meclis) kuruldu", tur:"siyaset",
-  onem:3, dunya:1, kapsam:"ic", etiket:["idari","kanun","konu-siyasi","konu-idari","konu-hukuk"], yer_id:"Cetinje",
-  d:"Petar II, on iki kabile reisinden oluşan ve vladikanın başkanlık ettiği bir yönetici-yargı meclisi kurdu; merkezî devlet yapısına doğru ilk somut adım.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 1831 (seçilmiş senato; Petar II) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-015252","toprak":true,  odak_yer:["Herseknovi (Herceg Novi)","Trebinye","Cetinje"], taraflar:["karadag"], t:"1838-01-01", b:"Grahova tarafsız bölge ilan edildi", tur:"antlasma",
   onem:2, dunya:1, kapsam:"dis", etiket:["antlasma","konu-diplomasi"], yer_id:"", kapsam_genis:true,
@@ -556,17 +552,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Bulgar I. ve III. orduları, Doğu Trakya'da Osmanlı kuvvetlerini Kırkkilise'de ağır bir yenilgiye uğrattı ve şehri ele geçirdi; bu zafer Bulgar ordusunun Çatalca hattına kadar ilerlemesinin önünü açtı.", ic_not_d:"Tarih yerlesimler.js'teki Kırklareli kaydıyla (s: bulgaristan başlar 1912-10-24) birebir eşleşiyor.",
   kaynak:"yerlesimler.js Kırklareli kaydı (1912-10-24) + akademik (Crampton, A Concise History of Bulgaria, 2005) — TDV müstakil ayrıntı vermiyor." },
 
-{ kimlik:"m-016901","toprak":true,  taraflar:["bulgaristan-kralligi"], t:"1913-03-26", b:"Edirne'nin düşüşü — Bulgar-Sırp ortak kuşatması sonuçlandı", tur:"toprak-kazanc",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Edirne",
-  d:"Beş ay süren kuşatmanın ardından Bulgar ve Sırp kuvvetleri Edirne'yi Osmanlı'dan aldı; şehrin düşüşü I. Balkan Savaşı'nda Osmanlı direncinin fiilen kırıldığı anlardan biriydi ve iki ay sonra imzalanacak Londra Antlaşması'nın zeminini hazırladı.", ic_not_d:"Tarih yerlesimler.js'teki Edirne kaydıyla (s: bulgaristan başlar 1913-03-26) birebir eşleşiyor.",
-  kaynak:"yerlesimler.js Edirne kaydı (1913-03-26) + akademik (Crampton, A Concise History of Bulgaria, 2005)." },
 
-{ taraflar: ["bulgaristan-kralligi", "osmanli"], kimlik:"m-016911","toprak":true,  odak_yer:["Enez","Vize","Hanya"], t:"1913-05-30", b:"Londra Antlaşması — I. Balkan Savaşı sona erdi", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true,
-  d:"Antlaşmayla Osmanlı Devleti, Midye-Enez hattının batısındaki neredeyse tüm Avrupa topraklarını kaybetti; Bulgaristan, Batı Trakya'daki (Kırcaali, Nevrekop gibi) ilçeleri de ilhak ederek yüzölçümünü 111.000 km²'ye çıkardı. Ancak müttefikler arasında paylaşım anlaşmazlığı hemen ardından İkinci Balkan Savaşı'na yol açacaktı.",
-  kaynak:"TDV `bulgaristan`: '30 Mayıs 1913 tarihinde imzalanan Londra Antlaşması Bulgaristan’la müttefiklerinin lehine, Osmanlı Devleti’nin aleyhine hükümler ihtiva ediyordu.'" },
 
 { taraflar: ["bulgaristan-kralligi", "sirbistan-kralligi", "yunanistan"], kimlik:"m-016915","toprak":false,  t:"1913-06-29", b:"İkinci Balkan Savaşı başladı — Bulgaristan eski müttefiklerine saldırdı", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -576,17 +562,7 @@ window.KRONOLOJI_BALKAN = [
 
 {"kimlik":"m-016919","toprak":false,"taraflar":["bulgaristan-kralligi"],"t":"1913-07-22","b":"Edirne Osmanlı tarafından geri alındı","tur":"toprak-kayip","onem":4,"dunya":3,"kapsam":"dis","etiket":["askeri","toprak-kayip","konu-askeri"],"yer_id":"Edirne","d":"Bulgaristan'ın diğer cephelerde ağır yenilgiler alması üzerine Enver Bey komutasındaki Osmanlı kuvvetleri, İkinci Balkan Savaşı'nın kargaşasından yararlanarak Edirne'yi neredeyse hiç direnişle karşılaşmadan geri aldı; bu, Balkan Savaşları'nda Osmanlı'nın kazandığı tek önemli toprak parçasıydı.","ic_not_d":"Gün m-016918 ile aynıdır; dayanak kaynak alanındadır (atlas kaydı dayanak değildir).","kaynak":"Crampton, A Concise History of Bulgaria (2005; sayfa yazılı değildi, yeniden okunmadı) · S. Öztaş - Ş. Koçan, «II. Balkan Savaşı’nda Doğu Trakya’nın Bulgar İşgalinden Kurtarılması», Humanitas 11 (INCSOS VIII, 2023), https://dergipark.org.tr/en/download/article-file/3042960 (okundu 30.12.2026), s. 292-294: Bulgarlar Edirne’yi 21/22 Temmuz gecesi boşalttı; Enver Bey’in 22 Temmuz 1913, saat 10.30 telgrafı «şimdi Edirne’ye girildi» · BAĞIMSIZ TEYİT: Report of the International Commission… Balkan Wars (Carnegie, 1914; archive.org reportofinternat00inteuoft, okundu 30.12.2026), s. 69: Osmanlı ordusu 21 Temmuz’da Lüleburgaz ve Kırklareli’ndeydi, «on the 22d, it recaptured Adrianople» · W. Miller, The Ottoman Empire and Its Successors (1923; archive.org ottomanempireitsmill, okundu 30.12.2026), s. 515: Edirne 22 Temmuz’da geri alındı","ic_not":"Gün m-016918 ile birlikte 22 Temmuz’a alındı; toprak:false: aynı olayın Bulgar tarafından anlatımıdır, kırılmanın maddesi m-016918 · GEZI-OSMANLI8-3112"},
 
-{ taraflar: ["bulgaristan-kralligi", "romanya-kralligi", "osmanli"], kimlik:"m-016924","toprak":true, yer_id:"Bükreş",  t:"1913-08-10", b:"Bükreş Antlaşması — İkinci Balkan Savaşı sona erdi, Güney Dobruca kaybedildi", tur:"antlasma",
-  onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  kapsam_genis:true,
-  d:"Bulgaristan, İkinci Balkan Savaşı'ndaki yenilgisinin bedelini ağır ödedi: Makedonya'nın büyük bölümünü Sırbistan ve Yunanistan'a, Güney Dobruca'yı Romanya'ya kaybetti.", ic_not_d:"Bu 'millî felaket' (natsionalna katastrofa), Bulgar siyasetinde iki yıl sonra Bulgaristan'ı I. Dünya Savaşı'nda Merkezi Devletler'in yanına itecek revanşist duyguların kaynağı oldu. dunya puanı kronoloji_sirbistan.js'teki aynı olayla eşleştirildi.",
-  kaynak:"TDV `bulgaristan`: '10 Ağustos 1913: Bükreş Barış Antlaşması imzalandı; Güney Dobruca Romanya'ya bırakıldı.' — kronoloji_sirbistan.js (1913-08-10, dunya:3)." },
 
-{ taraflar: ["bulgaristan-kralligi"], kimlik:"m-017093","toprak":false,  t:"1915-10-14", b:"Bulgaristan I. Dünya Savaşı'na Merkezi Devletler yanında girdi", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
-  yer_id:"", kapsam_genis:true,
-  d:"1913'teki toprak kayıplarının rövanşını almak isteyen Bulgaristan, Sırbistan'a savaş ilan ederek Almanya-Avusturya-Macaristan-Osmanlı ittifakına katıldı; Bulgar ordusu kısa sürede Sırbistan'ı işgal ederek 1913'te kaybettiği Makedonya topraklarını geri aldı. Bu ittifak üç yıl sonra Bulgaristan'ın yenilgi tarafında savaşı bitirmesiyle sonuçlanacaktı.",
-  kaynak:"Treccani Enciclopedia Italiana «Guerra mondiale», https://www.treccani.it/enciclopedia/guerra-mondiale_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 14 Ekim 1915 (Bulgaristan-Sırbistan savaş ilanı/müdahale)" },
 
 { taraflar: ["bulgaristan-kralligi"], kimlik:"m-017340","toprak":false,  t:"1918-09-29", b:"Selanik Mütarekesi — Bulgaristan savaştan çekildi", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","askeri","konu-askeri","konu-diplomasi"],
@@ -594,17 +570,7 @@ window.KRONOLOJI_BALKAN = [
   d:"İtilaf kuvvetlerinin Vardar cephesindeki büyük taarruzu karşısında Bulgar cephesi çöktü; hükümet Selanik'te İtilaf Devletleri'yle bir ateşkes imzalayarak I. Dünya Savaşı'ndan çekilen ilk Merkezi Devlet oldu. Bu yenilgi, birkaç gün içinde Çar Ferdinand'ın tahttan çekilmesini tetikledi.",
   kaynak:"TDV `bulgaristan`: 'Çar Ferdinand mütareke istemek ve oğlu Boris lehine tahttan çekilmek zorunda kaldı (29 Eylül 1918).'" },
 
-{ taraflar: ["bulgaristan-kralligi"], kimlik:"m-017345","toprak":false,  t:"1918-10-03", b:"Ferdinand tahttan çekildi — III. Boris çar oldu", tur:"hukumdar",
-  onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],
-  yer_id:"Sofya",
-  d:"Selanik Mütarekesi'nin doğurduğu iç kriz ve halk ayaklanması tehdidi karşısında Ferdinand, oğlu Boris lehine tahttan çekilip sürgüne gitti; III. Boris, ağır barış koşullarını devralan yeni çar oldu.", ic_not_d:"TDV `bulgaristan` maddesi bu olayı mütareke ile aynı cümlede, 29 Eylül tarihiyle veriyor; akademik kaynaklar çekilmeyi birkaç gün sonrasına (3 Ekim) tarihlendiriyor.",
-  kaynak:"TDV `bulgaristan` (mütarekeyle birlikte anıyor) + akademik (Crampton, A Concise History of Bulgaria, 2005 — tahttan çekilmenin 3 Ekim 1918 olduğu)." },
 
-{ taraflar: ["bulgaristan-kralligi", "yunanistan"], kimlik:"m-017506","toprak":true, yer_id:"Neuilly-sur-Seine",  t:"1919-11-27", b:"Neuilly Antlaşması — Batı Trakya ve Ege kıyısı kaybedildi", tur:"antlasma",
-  onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  kapsam_genis:true,
-  d:"I. Dünya Savaşı'nı Bulgaristan için resmen sona erdiren Neuilly Antlaşması, ülkeyi Batı Trakya'nın tamamından mahrum bırakarak Ege Denizi'ne kıyı erişimini kesti; ayrıca ağır savaş tazminatı ve askerî kısıtlamalar getirildi.",
-  kaynak:"TDV `bulgaristan`: Neully Antlaşması (27 Kasım 1919): Batı Trakya tamamen kaybedildi." },
 
 { kimlik:"m-017739","toprak":false,  taraflar:["bulgaristan-kralligi"], t:"1923-06-09", b:"9 Haziran Darbesi — Stamboliyski hükümeti devrildi", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","darbe-askeri","konu-siyasi","konu-darbe"],
@@ -623,10 +589,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Uzun süredir Ban unvanıyla hüküm süren I. Tvrtko, Sırp Krallığı'nın zayıflamasından yararlanarak kendini Mile Manastırı'nda (bugünkü Visoko yakınında) 'Sırplar ve Bosna Kralı' ilan etti. TDV bu dönemi Bosna'nın 'ayrı bir krallık' statüsüne kavuştuğu an olarak kaydeder; taç 1377 sonbaharında giyilmiştir, kesin gün bilinmez.",
   kaynak:"TDV `bosna-hersek`: '...I. Tvrtko... ayrı bir krallık...' · gün akademik kaynaklarda tartışmalı (Ekim 1377 civarı öne sürülüyor ama kesin gün birincil doğrulanamadı) — bu yüzden proje kuralına göre YYYY-01-01 kullanıldı. · Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: bosna-i-hercegovina, https://www.enciklopedija.hr/clanak/bosna-i-hercegovina (19.12.2026 okundu). Kaynağın verdiği: 1377 sonbaharı (Tvrtko kraliyet tacını aldı) [yalnız yıl teyitli; gün teyitsiz]", ic_not_ikiz:"IKIZ-3112: devletler.js 1377-01-01 «Tvrtko I tarafından krallık ilan edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
-{ kimlik:"m-008794","toprak":true,  taraflar:["bosna-kralligi"], t:"1382-01-01", b:"Herseknovi'nin kuruluşu — Adriyatik kıyısına açılış", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"], yer_id:"Herseknovi (Herceg Novi)",
-  d:"Tvrtko I, Boka Kotorska girişinde yeni bir liman kalesi olan Herceg Novi'yi (Herseknovi) kurarak krallığın Adriyatik'e açılan kıyı politikasının ilk somut adımını attı. Bu kale sonraki Dalmaçya seferlerinin lojistik dayanağı oldu.",
-  kaynak:"veri (data/yerlesimler_ek.js, kur:'1382-01-01') · standart akademik kaynak (Fine, The Late Medieval Balkans) — TDV'de müstakil madde yok." },
 
 { kimlik:"m-008890","toprak":false,  odak_yer:["Yayça"], taraflar:["bosna-kralligi"], t:"1388-08-27", b:"Bileća Meydan Savaşı — Osmanlı akınının ilk büyük yenilgisi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
@@ -638,10 +600,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Vlatko Vuković komutasındaki Bosna kontenjanı, Knez Lazar önderliğindeki Balkan ittifakı safında I. Murad'a karşı Kosova Ovası'nda savaştı. Osmanlı zaferiyle sonuçlanan savaş, Bosna'yı da uzun vadede haraca giden yola soktu.",
   kaynak:"TDV İslâm Ansiklopedisi, «kosova» (islamansiklopedisi.org.tr/kosova) ; TDV İslâm Ansiklopedisi, «sirbistan» (islamansiklopedisi.org.tr/sirbistan) [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-008920","toprak":true,  odak_yer:["Split (Spalato)","Trogir","Şibenik (Sebenico)"], taraflar:["bosna-kralligi"], t:"1390-06-01", b:"Kral unvanının genişlemesi — Dalmaçya kıyı şehirlerinin alınışı", tur:"toprak-kazanc",
-  onem:5, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","hukumdar","konu-askeri","konu-hanedan"], yer_id:"", odak_kimlik:["bosna-kralligi"], kapsam_genis:true,
-  d:"1385-1390 arası süren mücadelenin ardından Split, Trogir, Šibenik gibi Dalmaçya kıyı şehirleri ile Brač, Hvar, Korčula adaları Tvrtko I'in hâkimiyetine girdi; kral unvanını 'Sırplar, Bosna, Dalmaçya, Hırvatistan ve Kıyı Ülkesi Kralı'na genişletti. Bu, Kotromanić hanedanının eriştiği en geniş sınırdır — 1391'de kralın ölümüyle bu genişleme kalıcı olamadı.",
-  kaynak:"standart akademik kaynak (Fine, The Late Medieval Balkans) — TDV `bosna-hersek` bu genişlemeyi doğrudan doğrulamıyor; gün/ay düzeyi ikincil kaynaklardan, 'yaz 1390' için 06-01 kullanıldı." },
 
 { taraflar: ["bosna-kralligi"], kimlik:"m-008929","toprak":false,  t:"1391-03-10", b:"Tvrtko I'in ölümü — taht kavgalarının başlaması", tur:"bolunme",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","idari","konu-siyasi","konu-idari","konu-kisiler","konu-hanedan"], yer_id:"", kapsam_genis:true,
@@ -836,10 +794,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Millî Meclis, 1844 Anayasası'nı gözden geçirerek daha demokratik yeni bir anayasa hazırladı; kral yetkilerini sınırlayan ve parlamenter sistemi güçlendiren bu metin, sonraki 'krallık demokrasisi' döneminin hukukî zeminini oluşturdu.",
   kaynak:"TDV `yunanistan`: '1864'te meclis daha demokratik yeni bir anayasa hazırladı.' TDV yalnız yıl veriyor, gün/ay yok — kural gereği YYYY-01-01 yazıldı." },
 
-{ kimlik:"m-015808","toprak":true,  odak_yer:["Korfu","Kefalonya"], ic_not_odak:"ODAK-3112: İyon Adaları", taraflar:["yunanistan"], t:"1864-06-02", ic_not_t:"eski gün 1864-05-21 = Jülyen → Gregoryen 2 Haziran (Archontology; History Today) (kron-balkan, 28 Eki 2026)", b:"İyon adalarının Yunanistan'a katılması", tur:"savas",
-  onem:4, dunya:2, kapsam:"ic", etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"], yer_id:"",
-  d:"İngiltere'nin 1815'ten beri koruyuculuğunda tuttuğu İyon Adaları (Korfu, Kefalonya, Zanta vd.), Kral Georgios'un tahta çıkışı dolayısıyla bir armağan olarak Yunanistan'a devredildi.",
-  kaynak:"bulunamadı — TDV `yunanistan` maddesinde İyon adalarının katılımı ayrı bir olay olarak anılmıyor; dayanak: standart akademik kaynak (Treaty of London 1864, antlaşma 29 Mart 1864, yürürlük 21 Mayıs 1864).; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'da arandı, bulunamadı" },
 
 { kimlik:"m-014924", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026).","toprak":false,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1823-01-01", b:"Solomos'un 'Özgürlüğe İlahi' şiirini yazması", tur:"kultur",
   onem:3, dunya:2, kapsam:"ic", etiket:["kultur","edebiyat","konu-kultur"], yer_id:"",

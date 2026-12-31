@@ -141,11 +141,6 @@ window.KRONOLOJI_SIRBISTAN = [
   d:"Ankara Savaşı'nda (1402) Osmanlı yenilgisinin doğurduğu Fetret Devri'nden yararlanan Stefan Lazareviç, Bizans'tan 'despot' unvanını aldı ve Sırp Despotluğu'nu kurdu; başkent önce Belgrad oldu. Bu, Nemanjiç krallığının Osmanlı vasallığı altında dönüşmüş devamıdır.", ic_not_d:"(devletler.js `sirp-despotlugu` künyesi)",
   kaynak:"TDV `sirbistan` genel anlatısı + akademik (Fine, The Late Medieval Balkans) — gün TDV'de verilmiyor, YYYY-01-01.", odak_yer:["Belgrad"], ic_not_ikiz:"IKIZ-3112: devletler.js 1402-01-01 «Stefan Lazarević tarafından kuruldu, Osmanlı vasalı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: stefan-lazarevic, https://www.enciklopedija.hr/clanak/stefan-lazarevic (19.12.2026 okundu). Kaynağın verdiği: Ankara (1402) sonrası despotluk; Osmanlı vasallığından çıktı, 1403/04'te Macar himayesi [olay teyitli; tarih teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Nemanjići» (yalnız 1402) arandı, gün bulunamadı" },
 
-{ taraflar: ["sirp-despotlugu"], kimlik:"m-009432","toprak":false,  t:"1427-01-01", b:"Đurađ Branković despot oldu", tur:"hukumdar",
-  onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","idari","konu-idari","konu-hanedan"],
-  yer_id:"Semendire",
-  d:"Stefan Lazareviç'in ölümü üzerine yeğeni Đurađ Branković despot oldu; Osmanlı baskısı karşısında daha savunmaya elverişli Semendire'yi (Smederevo) yeni başkent yaptı ve burada güçlü bir kale inşa ettirdi.",
-  kaynak:"TDV `semendire` maddesi genel anlatısı + devletler.js `sirp-despotlugu` künyesi." },
 
 { kimlik:"m-009563","toprak":true,  taraflar:["sirp-despotlugu"], t:"1439-08-27", ic_not_t:"eski gün 1439-08-18 (devletler.js künyesinden devralınmıştı); TDV semendire: 27 Ağustos 1439 (16 Rebîülevvel 843); devletler.js ve yerleşim zincirleri 08-27 (kron-balkan, 28 Eki 2026)", b:"Semendire'nin ilk düşüşü", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","kusatma","konu-askeri"],
@@ -264,11 +259,6 @@ window.KRONOLOJI_SIRBISTAN = [
 
 // ───────────────────────── SIRBİSTAN KRALLIĞI (1882-1918)
 
-{ taraflar: ["sirbistan-kralligi"], kimlik:"m-016244","toprak":true,  t:"1882-03-06", b:"Sırbistan Krallığı ilan edildi (I. Milan)", tur:"kurulus",
-  onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
-  yer_id:"Belgrad",
-  d:"Bağımsızlığın uluslararası tanınmasının ardından Prens Milan Obrenović kendini kral ilan etti ve Prenslik, Sırbistan Krallığı'na dönüştü.", ic_not_d:"Bu tarih devletler.js `sirbistan-kralligi` künyesinin f: tarihidir.",
-  kaynak:"TDV `sirbistan`: 'Prens Milan Obrenoviç 1882'de krallığını ilân etti.'" },
 
 { kimlik:"m-016341","toprak":false,  odak_yer:["Belgrad"], taraflar:["sirbistan-kralligi"], t:"1885-11-14", b:"Sırp-Bulgar Savaşı başladı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"],

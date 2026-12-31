@@ -89,10 +89,6 @@ window.KRONOLOJI_NAKSA_DUKALIGI = [
   d:"Osmanlı ile Venedik arasındaki barışla Kikladlar üzerindeki hükümranlık resmen Osmanlı'ya geçti. Venedik'in üç yüz otuz yıllık dolaylı himayesi hukuken sona erdi. Dukalık varlığını sürdürdü, ama artık Venedik'e değil İstanbul'a bakıyordu.",
   kaynak:"TDV 'naksa' md.: 1540: Ottoman-Venetian treaty formally transferred sovereignty to Ottomans · Slot, Archipelagus Turbatus" },
 
-{ kimlik:"m-011452","toprak":true,  t:"1566-01-01", b:"Yasef Nasi'ye verilmesi — Crispo hanedanının azli", tur:"hukumdar", onem:5, dunya:2, kapsam:"dis", yer_id:"Nakşa",
-  etiket:["siyaset","hanedan","konu-siyasi","konu-hanedan"],
-  d:"Son Crispo dukası IV. Giacomo tebaasının şikâyetleri üzerine azledildi ve dukalık, II. Selim'in gözdesi Portekiz asıllı yahudi sarraf Yasef Nasi'ye verildi. Nasi adaya hiç ayak basmadı, bir vekil aracılığıyla yönetti. Bir Katolik Latin dukalığının bir Osmanlı saray adamına tevcih edilmesi, adanın 359 yıllık Latin siyasî varlığının fiilen bittiği andır.",
-  kaynak:"TDV 'naksa' md.: 1566: Duchy granted to Yasef Nasi after dismissing the Crispo heir · Slot, Archipelagus Turbatus · gün bilinmiyor" },
 
 { kimlik:"m-011663","toprak":false,  t:"1579-01-01", b:"Crispo restorasyon teşebbüsünün başarısızlığı — dukalığın sonu", tur:"son", onem:5, dunya:1, kapsam:"dis", yer_id:"Nakşa",
   etiket:["son","siyaset","konu-siyasi"],

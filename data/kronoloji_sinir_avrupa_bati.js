@@ -838,8 +838,8 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Yunan kuvvetleri Korçë'den çekildi", tur:"isgal", onem:2, dunya:1, kapsam:"dis", yer_id:"Görice (Korçë)",
   etiket:["isgal","konu-askeri"],
   ic_not_ham_gun:"Mart 1914 sonu (gün: atlas isg: dilimi bitişi; kaynak yalnız «March 1914» der — beyanlı yaklaşıklık)", gun:"Mart 1914 sonu (yaklaşık)",
-  d:"Büyük devletlerin Floransa Protokolü ile Korçë'yi Arnavutluk'a vermesinin ardından Yunan ordusu Mart 1914'te şehirden çekildi; Korçë yeniden Arnavutluk idaresine geçti.",
-  kaynak:"Orjon Ago – Metin Venxha, «The June 1924 movement in Albania and the neutrality of Korça», Academic Journal of Business, Administration, Law and Social Sciences 11(3), Kasım 2025, DOI 10.2478/ajbals-2025-0032: «...Greek troops, who remained there until March 1914»." },
+  d:"Büyük devletlerin Floransa Protokolü ile Korçë'yi Arnavutluk'a vermesinin ardından Yunanistan 13 Şubat 1914 ortak notasını kabul edip birliklerini 31 Mart'a dek aşamalı çekmeyi üstlendi. Yunan ordusu Mart 1914'te şehirden çekildi; Korçë yeniden Arnavutluk idaresine geçti.",
+  kaynak:"Orjon Ago – Metin Venxha, «The June 1924 movement in Albania and the neutrality of Korça», Academic Journal of Business, Administration, Law and Social Sciences 11(3), Kasım 2025, DOI 10.2478/ajbals-2025-0032: «...Greek troops, who remained there until March 1914».", ic_not_ikiz:"IKIZ-3112: kronoloji_cok_arnavut.js 1914-03-31 «Yunan ordusu Korçë'den çekildi (Mart 1914)» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_d: Miller, The Ottoman Empire and Its Successors (1966) s.519'a göre (Vikipedi aktarımı) Yunan tahliyesi Mart'ta başlayıp 28 Nisan 1914'te bitti; Korçë için hakemli makale Mart der, o esas alındı." },
 
 { kimlik:"m-017102","toprak":true,  t:"1916-01-13", devlet:"habsburg", devletler:["habsburg","karadag"], sinir_id:"",
   b:"Avusturya-Macaristan kuvvetleri Cetinje'ye girdi", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Cetinje",

@@ -710,7 +710,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "yayin_adayi": false,
  "baslik": "İzmir 1344: Haçlı donanması limanı aldı, ama şehri neden alamadı?",
  "olay": [
-  "1344-10-28|İzmir Limanı"
+  "1344-10-28|İzmir Limanı","1344-10-28|İzmir Liman Kalesi'nin Haçlılar tarafından alınması"
  ],
  "kisa": "28 Ekim 1344'te papalık destekli Haçlı donanması İzmir Limanı Kalesi'ni ani baskınla aldı; Umur Bey yukarı şehre (Kadifekale) çekildi.",
  "metin": "■ NE ZAMAN / NEREDE — 28 Ekim 1344 (bir kaynak Haziran 1344 der); İzmir limanı ve liman kalesi; amfibi baskın, sonra kuşatma.\n\n■ TARAFLAR — Papalık destekli Haçlı ittifakı: Venedik, Ceneviz, Kıbrıs Krallığı, Rodos Şövalyeleri, Naksos Dükü ↔ Aydınoğulları Beyliği.\n\n■ KOMUTANLAR — Henri d'Asti (Haçlı donanma komutanı, özet) ↔ Umur Bey.\n\n■ KUVVET VE KAYIP — Kaynakta sayı bulunamadı.\n\n■ SEBEP — Aydınoğlu donanmasının Ege'de akınları; VI. Clemens'in Haçlı ilanı.\n\n■ SEYİR — Liman kalesi ele geçirildi; Umur Bey iç kısımlara çekildi, üst kaleyi korudu; Latinlerin 17 Ocak 1345'te kale dışına saldırısı Umur tarafından püskürtüldü.\n\n■ SONUÇ — Umur Bey 1345'te (bir kaynak 1348) öldü; kardeşi Hızır Bey 1348'de Latinlere gümrük payı ve konsolosluk tanıyan antlaşma yaptı (papalık onayı kaynaklarda ayrışır).\n\n■ HARİTADA — İzmir limanı Latin elinde, yukarı şehir Aydınoğlu elinde; Aydınoğlu deniz gücü kırıldı.",

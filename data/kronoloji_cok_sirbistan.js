@@ -246,11 +246,5 @@ window.KRONOLOJI_COK_SIRBISTAN = [
 
 // ───────────────────────── SHS KRALLIĞI
 
-{ kimlik:"m-017491","toprak":true,  t:"1919-08-12", b:"SHS ordusu Prekmurje'ye girdi — Mura ötesi Yugoslavya'ya katıldı", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"dis", etiket:["toprak-kazanc","konu-askeri"],
-  yer_id:"Murska Sobota", devletler:["yugoslavya","macaristan-naiplik"],
-  d:"Macar Sovyet Cumhuriyeti'nin çöküşünün ardından Sırp-Hırvat-Sloven kuvvetleri Mura nehrinin ötesindeki Prekmurje'yi işgal etti; bölge 1920 Trianon Antlaşması'yla Yugoslavya'ya bırakıldı.",
-  ic_not_d:"Haritadaki 1919-08-12 kırılması (Lendava, Murska Sobota: macaristan-naiplik → yugoslavya) bu maddeyle karşılanır. macaristan-naiplik künyesi 1918-11-16→1923-10-29 (ölçüldü).",
-  kaynak:"I. Banac, The National Question in Yugoslavia (1984) (Prekmurje'nin işgali, Ağustos 1919). TDV bölgeye değinmiyor." },
 
 ];

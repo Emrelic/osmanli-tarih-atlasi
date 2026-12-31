@@ -21,7 +21,7 @@ window.KRONOLOJI_COK_KARADAG = [
   onem:3, dunya:1, kapsam:"ic", etiket:["idari","reform","konu-idari"],
   yer_id:"Cetinje", devlet:"karadag", ic_not_ham_gun:"1831 (gün doğrulanmadı)", gun:"1831 (yalnız yıl biliniyor)",
   d:"Petar II Petrović-Njegoš, kabile reislerinin gücünü dengelemek ve vergi toplamak için Cetinje'de bir Senato ile ona bağlı bir muhafız ve yargı teşkilâtı kurdu. Bu kurumlar, kabileler konfederasyonunu merkezî bir prensliğe dönüştürecek sürecin başlangıcıdır.",
-  kaynak:"E. Roberts, Realm of the Black Mountain (2007). TDV `karadag` Petro'nun (1830-1851) hükümdar unvanını aldığını yazar, Senato'ya değinmez." },
+  kaynak:"E. Roberts, Realm of the Black Mountain (2007). TDV `karadag` Petro'nun (1830-1851) hükümdar unvanını aldığını yazar, Senato'ya değinmez.", ic_not_ikiz:"IKIZ-3112: kronoloji_balkan.js 1831-10-01 «Praviteljstvujušči Senat (Yönetici Meclis) kuruldu» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın günü 1831-10-01 idi; gün kararı: birleşen kayıt kaynak EB1911 yalnız yıl; bu madde \"yalnız yıl biliniyor\". ic_not_umit_3012: Gün/ay arandı, bulunamadı (30.12.2026): 1911 EB «Montenegro» yalnız 1831." },
 
 { kimlik:"m-015522","toprak":false,  t:"1851-10-31", b:"Njegoš öldü; yeğeni Danilo halef oldu", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","olum","konu-hanedan"],
@@ -60,10 +60,5 @@ window.KRONOLOJI_COK_KARADAG = [
   d:"Plav-Gusinye yerine Karadağ'a Ülgün limanının verilmesine karar veren büyük devletler, Adriyatik'te donanma gösterisiyle Babıâli'yi zorladı; Osmanlı kuvvetleri şehri Arnavut direnişini kırarak Karadağ'a teslim etti. Böylece Karadağ Bar'dan sonra ikinci limanına kavuştu.",
   kaynak:"B. Jelavich, History of the Balkans I (1983); E. Roberts (2007). TDV `karadag`: '1881'e kadar Karadağ arazisi iki katına çıktı.'" },
 
-{ kimlik:"m-016904","toprak":true,  t:"1913-05-14", b:"Karadağ işgal ettiği İşkodra'yı büyük devletlere teslim etti", tur:"toprak-kayip",
-  onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","diplomasi","konu-diplomasi"],
-  yer_id:"İşkodra", devlet:"karadag",
-  d:"Büyük devletlerin yeni Arnavutluk'a bıraktığı İşkodra'yı Nisan'da ele geçiren Kral Nikola, Adriyatik'teki uluslararası donanma ablukası ve Avusturya'nın savaş tehdidi karşısında şehri çok uluslu bir kuvvete bırakmak zorunda kaldı. İşkodra Arnavutluk'un sınırları içinde kaldı.",
-  kaynak:"E. Roberts, Realm of the Black Mountain (2007) — 14 Mayıs 1913. TDV `iskodra`: '1913'te Avrupa devletlerinin baskısıyla yeni kurulan Arnavutluk Devleti'nin sınırlarına dahil edildi.'" },
 
 ];

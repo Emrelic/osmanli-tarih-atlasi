@@ -472,7 +472,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
   "1914-11-05|Britanya Kıbrıs",
   "1915-05-23|Avusturya-Macaristan'a savaş ilanı",
   "1915-05-23|İtalya Avusturya",
-  "1915-10-14|Bulgaristan I. Dünya",
+  "1915-10-14|Bulgaristan Sırbistan'a savaş ilan ederek Merkezî Devletler yanında savaşa girdi",
   "1915-10-14|Bulgaristan Sırbistan'a",
   "1916-03-09|Portekiz",
   "1916-08-27|Romanya",

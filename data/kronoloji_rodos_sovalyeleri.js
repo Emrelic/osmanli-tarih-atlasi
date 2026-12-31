@@ -96,10 +96,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Şövalyeler, Villaret'yi savurganlık ve tek adamlıkla suçlayarak ayaklandı; üstat Lindos kalesine sığındı ve papalık müdahalesiyle azledildi. Yerine Hélion de Villeneuve seçildi. Vaka, tarikatın büyük üstadı sınırsız bir hükümdar saymadığını gösterir — konvent (genel meclis) gerçek bir denge unsurudur.",
   kaynak:"Luttrell, 'Notes on Foulques de Villaret' (Variorum, 1992)" },
 
-{ kimlik:"m-008360","toprak":true,  t:"1344-10-28", b:"İzmir Limanı Kalesi'nin Haçlı birliğince alınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"İzmir",
-  etiket:["askeri","ittifak","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Papalık, Venedik, Kıbrıs ve Hospitalier'lerden kurulu deniz birliği Aydınoğlu Umur Bey'in üssü İzmir'in liman kalesini ele geçirdi. Tarikat kaleyi 1402'ye kadar elinde tuttu ve bu, Rodos dışındaki ilk kalıcı Anadolu köprübaşıdır. Umur Bey 1348'de kaleyi geri almaya çalışırken öldü.",
-  kaynak:"Kenneth M. Setton, The Papacy and the Levant 1204-1571, c. I (American Philosophical Society, 1976)" },
 
 { kimlik:"m-008377","toprak":false,  t:"1346-01-01", b:"Hélion de Villeneuve'ün ölümü, Dieudonné de Gozon'un seçilmesi", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic", yer_id:"Rodos",
   etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -260,10 +256,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Ada Osmanlı idaresine bağlandı ve kalıcı bir muhafız kuvveti yerleştirildi; Süleymaniye Külliyesi ile şehrin yeniden canlandırılmasına girişildi. Şövalye dönemi kapanmış, adanın dört yüz yıl sürecek Osmanlı dönemi başlamıştır. Bu madde, tarikatın dosyasında bir 'sonrası' kaydıdır.",
   kaynak:"TDV 'rodos' md.: Ottoman garrison of 1343 installed (1524), Süleymaniye Külliyesi ile imar · gün bilinmiyor" },
 
-{ kimlik:"m-010885","toprak":true,  t:"1530-03-24", b:"Malta ve Trablusgarp'ın Şarlken tarafından tarikata verilmesi", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Malta",
-  etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-siyasi","konu-diplomasi","konu-din"],
-  d:"İmparator V. Karl (Şarlken), Malta adalarını ve Trablusgarp'ı yıllık bir şahin sembolik kirası karşılığında tarikata bağışladı. Şövalyeler yedi yıl sonra yeniden toprak sahibi bir devlet oldular, ama bu kez Sicilya Krallığı'na feodal bağla bağlıydılar. Trablusgarp yükümlülüğü, tarikatı istemediği bir Kuzey Afrika savunmasına mecbur etti.",
-  kaynak:"TDV 'malta' md.: Kanûnî Sultan Süleyman transferred the Knights of Saint Jean from Rhodes, and Spain's King Carlos V settled them in Malta in 1530 · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798", ic_not_kaynak:"🟢 `dunya:3` referansı BEN kuruyorum" },
 
 { kimlik:"m-010890","toprak":false,  t:"1531-01-01", b:"Modon baskını — Malta'dan ilk büyük deniz harekâtı", tur:"savas", onem:3, dunya:1, kapsam:"dis", yer_id:"Modon",
   etiket:["askeri","konu-askeri"],
@@ -280,10 +272,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Sinan Paşa ve Turgut Reis kumandasındaki Osmanlı donanması Malta'ya çıkarma yaptı; ana ada tutulamayınca Gozo adasına yönelindi ve ada nüfusunun büyük bölümü esir alındı. Adanın neredeyse boşalması, Malta halkının hafızasında derin bir iz bıraktı. Harekât aynı yıl Trablusgarp'ın alınmasıyla devam etti.",
   kaynak:"TDV 'malta' md.: \"Sinan Paşa, Turgut Reis ile birlikte Malta'ya çıkarma yaptı\", Gozo'nun fethi · TDV 'turgut-reis' md." },
 
-{ kimlik:"m-011202","toprak":true,  t:"1551-08-15", b:"Trablusgarp'ın kaybı — Şarlken'in şartının çöküşü", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Trablus",
-  etiket:["toprak-kayip","askeri","konu-askeri"],
-  d:"Osmanlı kuvvetleri, tarikatın 1530'dan beri savunmakla yükümlü olduğu Trablusgarp'ı aldı. Şövalye valisi teslim oldu ve şehir Turgut Reis'in beylerbeyiliğine verildi. Kayıp, tarikatın Kuzey Afrika'daki yükümlülüğünü bitirdi ama Malta'yı Osmanlı'nın bir sonraki hedefi hâline getirdi.",
-  kaynak:"TDV 'trablusgarp' md. · TDV 'turgut-reis' md. · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798" },
 
 { kimlik:"m-011328","toprak":false,  t:"1557-08-21", b:"Jean Parisot de Valette'in büyük üstat seçilmesi", tur:"hukumdar", onem:5, dunya:1, kapsam:"ic", yer_id:"Malta",
   etiket:["siyaset","konu-siyasi","konu-hanedan"],
@@ -426,10 +414,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Fransız devrim meclisi, tarikatın Fransa'daki bütün commanderie'lerini millîleştirdi. Tarikat gelirlerinin yaklaşık yarısı bir kararnameyle yok oldu ve Malta'daki devlet ödeme güçlüğüne düştü. 1312'de Tapınakçı mallarıyla kurulan malî temel, dört yüz seksen yıl sonra aynı ülkede çöktü.",
   kaynak:"Mallia-Milanes (ed.), Hospitaller Malta 1530-1798 · Michael Galea, German Knights of Malta (Bugelli, 1986)" },
 
-{ kimlik:"m-014341","toprak":true,  t:"1798-06-12", b:"Napolyon'un Malta'yı alması — egemen devletin sonu", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Malta",
-  etiket:["toprak-kayip","son","isgal","konu-askeri","konu-siyasi"],
-  d:"Mısır seferine giden Napolyon, Malta'ya uğrayıp adayı neredeyse çatışmasız ele geçirdi; Büyük Üstat Ferdinand von Hompesch teslim belgesini imzaladı. Tarikat içindeki Fransız şövalyelerin kendi ordusuna karşı savaşmayı reddetmesi teslimi kolaylaştırdı. Böylece 1310'da Rodos'ta kurulan egemen şövalye devleti 488 yıl sonra sona erdi; tarikat bir dinî düzen olarak varlığını sürdürdü.",
-  kaynak:"TDV 'malta' md.: \"1798'de Napolyon, Osmanlılar'ın çıkarma yaptığı yerden gelerek adayı ele geçirdi\" · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798", ic_not_kaynak:"🟢 `dunya:3` referansı BEN kuruyorum" },
 
 // ── EK PARTİ: kurumsal · iktisadî · bilimsel · kültürel kalemler ──
 // 🔴 NİÇİN: ilk 73 maddeyi yazdıktan SONRA konu dağılımını ÖLÇTÜM

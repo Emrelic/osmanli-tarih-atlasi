@@ -29,7 +29,7 @@ window.EKOKUMA_MAC2_DEVLET_C_1215 = [
 
 { id:"tartisma-bosna-tvrtko-kotor-koyu-1382-1385-vs-1390", tur:"tartisma",
   baslik:"Tvrtko'nun Dalmaçya kıyısına yayılışı: 1390 mı, yoksa Kotor Körfezi'nde 1382-1385 mi?",
-  olay:["1390-06-01|Kral unvanının genişlemesi — Dalmaçya kıyı şehirlerinin alınışı"],
+  olay:["1390-06-01|I. Tvrtko Dalmaçya kıyı şehirlerinin (Šibenik dahil) hâkimiyetini aldı"],
   kisa:"Jackson'a göre Tvrtko Kotor Körfezi'nde 1382'de Castelnuovo'yu kurdu, Kotor 1385'te onun himayesine girdi; 1390 tarihli ‘Dalmaçya şehirleri’ iddiası bu pasajda yoktur.",
   metin:"T. G. Jackson, Kotor (Cattaro) tarihini anlatırken Macar Kralı Lajos'un 1382'deki ölümünden sonra çıkan karışıklıkta Bosna Kralı Tvartko'nun gücünü hızla artırdığını, 1382'de Bocche'de Castelnuovo kalesini kurduğunu, 1385'te Kotor halkının onun himayesine girmeyi uygun bulduğunu yazar; Tvartko Kotor'un ayrıcalıklarını doğrulamış, Venedik'le ticareti açmış ve Katolik ibadet özgürlüğünü yeniden kurmuştur. Jackson ayrıca Sırbistan'ın 1389 Kosova yenilgisinden sonra bir güç olmaktan çıktığını, Tvartko'nun 1392'de ölümüyle Bosna'nın karışıklığa düştüğünü ve Perast'ın Macar elinden Tvartko'ya geçip yaklaşık 1400'de Venedik'e döndüğünü söyler. Split, Trogir, Šibenik gibi Dalmaçya şehirlerinin 1390'da alınışı ya da ‘Dalmaçya ve Hırvatistan kralı’ unvanı bu ciltte geçmez.",
   kesinlik:"tartismali",
