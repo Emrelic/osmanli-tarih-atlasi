@@ -1,3 +1,16 @@
+## 31.12.2026 20:40 durumu (MACAIR 27 ARALIK-B) — GÜNCEL
+- YAYIN: main 3b285879a (323 olay yeri odağı, 18:15 canlı).
+- KOŞU: 1231 durduruldu (MOTOR_BIT_DEVIR gün başı ~20-40 sn). **1231b 19:09:49'da başladı**: ~/atlas-kosu-1231b.noindex, taban 882b728a1 (birlesik14-3112), beklenen bitiş 01.01 21:00-23:00. Bitince KOSU-YAYIN inişi hemen; 1947 hatları (Değişmez 8k) yeniden ölçülür. Motor dosyaları main'de DEĞİL: paket main'e ancak koşu bitince girer.
+- birlesik14-3112 (~/atlas-birlesik14-3112, itilmedi): viki-dilim + viki-madde + gezi-dokum + KASA post-it altılısı + kafkas/habsburg (denetlendi) + paris1947 + hızlı motor. Denetle: tek ✗ 8k (1947).
+- ÜSTÜNE: duzelt-listeler-3112 (~/atlas-listeler-3112, 55ec9bc47; denetim GİRER ŞARTLI). Opus ajanı şimdi şartları kapatıyor + 356 uyarısız ikizi birleştiriyor (IKIZ-HUKUM-3112.tsv). Sonra: ayrı Opus denetimi → 102+ madde çevirisi → haritayla aynı yayın.
+- ÇİZİM: 30.12'de yazılıp main'e girmemiş yaslama-hiz-3012 (cizim-3012'yi içerir) ~16 notu kapatır; Opus ajanı ~/atlas-cizim-3112 dalı yayin-cizim-3112'de ölçüyor. Motor dosyasına dokunmaz: koşu beklemeden yayınlanabilir, yayın onayı Emre'den.
+- NOTLAR (202 açık): 117 çözülmüş+harita bekliyor, 17 çözülmüş+beklemiyor (648 650 652 653 662 667 mutabık: görüntü bakıp arşiv; 638 657 658 664 673 675 707 708 717 720 722 denetim), 57'nin hükmü hazır (denetim/NOT-HUKUM-LAB-3112.tsv, NOT-HUKUM-EMRELIC-3112.tsv), 11 karar:emre (337 338 340 345 350 351 357 469 501 508 641): Emre'ye sorulup sorulmayacağı cevap bekliyor.
+- MAKİNELER: KASA Orta Avrupa (15 künye kaldı, 145 kesin) → kuzey-avrupa → anadolu 1880+ · HAVVA Afrika haritası (1912 öncesi 801 kare; modern kareler çizim düzeltmesinden sonra) · EMRELIC Amerika eleme → Osmanlı'nın kendi maddeleri metin · LAB dört bölge DUZELTME-HAZIR-LAB + IKIZ-HUKUM-LAB · UMIT Afrika DUZELTME-HAZIR/IKIZ (haritası kapandı: bellek; itme onayı Emre'de).
+- SIRADAKİ DÜZELTME: İberya (Río Salado 1340 başlığı, m-026007 1707, m-039706 odak), KASA Orta Avrupa 145, EMRELIC gezi 82+12, Amerika/Afrika/LAB hazır listeleri. Mainz 1792-1801, Cenevre 15.04.1798, Banská Bystrica 1944 isg eksik.
+- İKİNCİ KOŞU LİSTESİ: denetim/MOTOR-LISTE-3012.md (saksonya-albertin, hessen-kassel denetlenecek, Chaco, Anhalt künyeleri).
+- KUSUR: odak kamerası çok uzak kalıyor (1592 İmjin'de Kore kenarda; Nassau z3.2). Ayrı iş.
+- Kullanım %12 (tavan Per 25, Cum 46). Koordinatör devri yeni üretim oturunca yapılacak.
+
 ## 31.12.2026 ek kararlar ve bekleyen iş
 - ODAK işi: KASA dalı f60b09ced6 (yerel) denetim/ODAK-ADAY-3112.tsv: 1.182 savaş/işgal/toprak + 4.506; origin'e çıkınca MAC'te Opus, metin okuyarak düzeltir (ölçüt isabeti %65).
 - Koşu 1231 inince ÖNCE bak: 1920-22 Zittau ve Jeseník-Olomouc hilal biçimli sahte dilimler (D hattı yaslaması şüphesi).
