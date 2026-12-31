@@ -108,19 +108,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"13 Aralık 1642 (Tasman'ın seyir defteri ve haritası)",
   ic_not_d:"Doğrulama 28 Ekim 2026: gün birincil belgeyle (seyir defteri/harita yazısı) doğrulandı. Te Ara/Britannica sayfaları açılamadı (403), kaynak alanından çıkarıldı." },
 
-{ kimlik:"m-013818","toprak":false,  t:"1769-10-09", b:"James Cook Poverty Bay'e (Gisborne) çıktı — Yeni Zelanda'da Avrupalıların ilk karaya çıkışı Cook ile", tur:"olay", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kesif","ingiltere","yeni-zelanda"], yer_id:"Gisborne", taraflar:["ingiltere"],
-  d:"HMS Endeavour 9 Ekim 1769'da Turanganui (Poverty Bay) ağzına demirledi; Cook'un ilk karaya çıkışı Maori ile çatışmayla sonuçlandı. Cook sonraki aylarda iki adanın kıyılarını dolaşıp haritaladı ve iki adanın ilk ayrıntılı haritasını çizdi.",
-  kaynak:"J. Cook, Captain Cook's Journal during His First Voyage Round the World (ed. W. J. L. Wharton, London 1893), Project Gutenberg #8106 (gutenberg.org/cache/epub/8106/pg8106.txt) — Cook'un kendi seyir defteri; ilgili girdi AÇILIP okundu. Girdi: «MONDAY, 9th October ... P.M. stood into the Bay and Anchored ... After this I went ashore»; kara 7 Ekim'de görülmüştü. Doğrulayan ikinci kaynak: DOC (Yeni Zelanda Koruma Dairesi), Puhi Kai Iti / Cook Landing Reserve sayfası — «7 October 1769 ... two days later they landed» (açıldı); Heritage New Zealand, Cook Monument kaydı — «On 9 October 1769 ... came ashore» (açıldı).",
-  gun:"9 Ekim 1769 (seyir defteri ve DOC/Heritage NZ; ESKİ 8 Ekim YANLIŞTI)",
-  ic_not_d:"DÜZELTME 28 Ekim 2026: 8 Ekim → 9 Ekim 1769 (1 gün). Kaynak çelişkisi: Heritage NZ kaydının 1990 tescil metni «8 Ekim»i anar, aynı sayfa güncel metinde 9 Ekim der; Cook'un defteri ve DOC 9 Ekim ile uyumludur. Tarih seyir defteri günüdür (karaya çıkış ve ilk çatışma ertesi sabaha kadar sürdü). Değişmez 2: 1 günlük kayma ±30 gün içindedir.", ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: DOC'a göre görüş 7 Ekim, iniş 9 Ekim 1769; Te Ara 'görüş 6 Ekim, iki gün sonra iniş' (=8 Ekim) der. Cook'un gemi günü öğleyin başladığından 8/9 farkı olası (tahmin, doğrulanmadı). Te Ara sayfası açılmadı (arama özeti). [k2: Te Ara 'First sighting and landfall' (https://teara.govt.nz/en/european-discovery-of-new-zealand/page-5) ve DOC Puhi Kai Iti sayfası (arama özeti)] ÖNERİ (uygulanmadı, karar KASA/Emre): Öneri: ic_not'a 'Te Ara 8 Ekim, DOC 9 Ekim; gemi günü/yerel gün farkı olası' beyanı; seçim hakem kararıdır." },
 
-{ kimlik:"m-013825","toprak":false,  t:"1770-04-29", b:"Cook Botany Bay'e (Kurnell) çıktı — Avustralya'nın doğu kıyısında İngiliz teması", tur:"olay", onem:4, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kesif","ingiltere"], yer_id:"Sydney", taraflar:["ingiltere"],
-  d:"HMS Endeavour 19 Nisan 1770'te doğu kıyıyı gördükten sonra 29 Nisan'da Botany Bay'e demirledi; Cook yaklaşık bir hafta kaldı. 1788'deki Birinci Filo'nun yerleşim yeri olarak bu kıyı seçildi.",
-  kaynak:"J. Cook, Captain Cook's Journal during His First Voyage Round the World (ed. W. J. L. Wharton, London 1893), Project Gutenberg #8106 (gutenberg.org/cache/epub/8106/pg8106.txt) — Cook'un kendi seyir defteri; ilgili girdi AÇILIP okundu. Girdi: «Sunday, 29th. In the P.M. ... stood into the bay and Anchored under the South shore»; 19 Nisan'da kıyının görülmesi de aynı defterde («THURSDAY, 19th ... saw land ... Point Hicks»).",
-  gun:"29 Nisan 1770 (Cook'un seyir defteri girdisi; gemi günlüğü tarihi)",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün seyir defteriyle doğrulandı. Tarih gemi günlüğündeki gündür; defter bu iki günü ayrı takvim düzeltmesi belirtmeden verir." },
 
 { kimlik:"m-013832","toprak":true,  t:"1770-08-22", b:"Cook Possession Island'da doğu Avustralya kıyısını Britanya adına sahiplendi (New South Wales)", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","toprak-kazanc","ingiltere"], yer_id:"", odak_yer:["Cape York Yarımadası"], taraflar:["ingiltere"],
@@ -199,12 +187,6 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"2 Kasım 1884 (olayın katılımcısı Finsch'in kendi anlatımı) — ESKİ 3 Kasım KAYNAKTA YOK",
   ic_not_d:"DÜZELTME 28 Ekim 2026: 3 Kasım → 2 Kasım 1884 (1 gün). Çelişen kaynaklar: Almanca Vikipedi «Matupi» 3 Kasım der (ikincil, açılmadı; arama özetinden); GHDI resim yazısı Mioko'da 4 Kasım'ı verir (ayrı tören). Katılımcının kendi metni esas alındı. 17 Mayıs 1885 himaye beratı günü bu oturumda doğrulanamadığı için metinden çıkarıldı. Değişmez 2: 3 Kasım Herbertshöhe kırılması bu maddenin ±30 gününde kalır." },
 
-{ kimlik:"m-016312","toprak":true,  t:"1884-11-06", b:"Britanya Yeni Gine'nin güneydoğusunda koruma bölgesi ilan etti (Port Moresby)", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","toprak-kazanc","ingiltere"], yer_id:"Port Moresby", taraflar:["ingiltere"],
-  d:"Commodore Erskine 6 Kasım 1884'te Port Moresby'de Yeni Gine'nin güneydoğusunda İngiliz koruma bölgesini ilan etti; bölge 1888'de İngiliz Yeni Gine kolonisi, 1906'da Avustralya yönetiminde Papua oldu. Haritadaki Port Moresby/Samarai kayıtlarının başlangıç günüdür.",
-  kaynak:"Charles Lyne, New Guinea: An Account of the Establishment of the British Protectorate over the Southern Shores of New Guinea (London 1885), Project Gutenberg Australia gutenberg.net.au/ebooks14/1400631h.html — sayfa AÇILDI: Commodore Erskine'in bildirisi «Given on board her Majesty's ship Nelson, at the harbour of Port Moresby, on the 6th day of November, 1884».",
-  gun:"6 Kasım 1884 (Erskine bildirisinin tarihi — çağdaş anlatım, Lyne 1885)",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün birincil bildiri metniyle doğrulandı. Aynı kaynak Deputy-Commissioner Romilly'nin daha önceki yetkisiz ilanını anar (23 Ekim günü yalnız arama özetinde, sayfada gün okunmadı). 1888 koloni ve 1906 Papua devri bu sayfada okunmadı (yardımcı cümle)." },
 
 
 { kimlik:"m-016587","toprak":true,  t:"1899-12-02", b:"Üçlü Sözleşme Samoa'yı böldü: Almanya Upolu–Savaii'yi, ABD Tutuila ve doğu adaları aldı; Britanya Samoa iddialarından vazgeçti", tur:"antlasma", onem:3, dunya:2, kapsam:"ic",

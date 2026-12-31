@@ -41,13 +41,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"1281'de Cenova, Ligurya kıyısına sıkışmış küçük bir cumhuriyet olarak görünür; oysa gerçek gövdesi karada değil denizdedir. Nymphaeum Antlaşması'ndan (1261) beri Karadeniz'in kapısı elindedir, Ege'de ve Suriye kıyısında koloni ağı işletmektedir. Şehri, birbirini boğazlayan Doria, Spinola, Grimaldi ve Fieschi aileleri yönetir; anayasa değil aile dengesi hüküm sürer.", ic_not_d:"LAB-3112 d’den taşındı: Atlas … açıldığında",
   kaynak:"Steven A. Epstein, Genoa and the Genoese, 958-1528 (University of North Carolina Press, 1996)" },
 
-{ taraflar: ["piza", "cenova"], kimlik:"m-007711","toprak":false,  t:"1284-08-06",
-  b:"Meloria Deniz Savaşı — Tirreni'de tek rakibin tasfiyesi",
-  tur:"savas", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","denizcilik","rekabet","konu-askeri"],
-  yer_id:"Pisa",
-  d:"Oberto Doria komutasındaki Ceneviz donanması Meloria açıklarında Pisa filosunu imha etti; on bini aşkın Pisalı esir Cenova'ya getirildi ve şehirde yıllarca tutuldu. Pisa bir daha deniz gücü olarak toparlanamadı. Cenova böylece Tirreni denizinde tek başına kaldı ve bütün gücünü Venedik'e çevirebildi.",
-  kaynak:"Epstein, Genoa and the Genoese; TDV 'ceneviz'" },
 
 { kimlik:"m-007767","toprak":false,  taraflar:["cenova"], t:"1291-05-01",
   b:"Vivaldi kardeşlerin Atlantik seferi — Hindistan'a deniz yolu arayışının ilk denemesi",
@@ -233,15 +226,8 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   etiket:["askeri","denizcilik","kriz","konu-askeri","konu-siyasi"],
   yer_id:"Venedik",
   d:"Vettor Pisani ve Carlo Zeno'nun donanmaları Chioggia'yı kuşatıp Ceneviz kuvvetlerini kıstırdı; aylarca aç kalan yaklaşık dört bin kişi teslim oldu. Cenova bir savaşı kazanmanın eşiğinde bütün seferî ordusunu kaybetti. Bu tarihten sonra Cenova, Venedik'e karşı bir daha stratejik saldırı düzenleyemedi.",
-  kaynak:"Epstein, Genoa and the Genoese; TDV 'venedik'" },
+  kaynak:"Epstein, Genoa and the Genoese; TDV 'venedik' · Enciclopedia Italiana (1933), «Genova», Treccani, https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: Haziran 1380 (Cenevizlilerin teslimi)" },
 
-{ taraflar: ["venedik", "cenova"], kimlik:"m-008789", t:"1381-08-08",
-  b:"Torino Barışı — Bozcaada meselesinin kapanması",
-  tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
-  etiket:["diplomasi","rekabet","konu-diplomasi"],
-  yer_id:"Bozcaada",
-  d:"Savoya Kontu Amedeo'nun arabuluculuğuyla imzalanan barışta iki tarafın da uğruna savaştığı Bozcaada'nın tahkimatı yıkıldı ve ada boşaltıldı. Cenova, Venedik'i Levant'tan atma hedefinden vazgeçti. Antlaşma iki cumhuriyet arasındaki yüz yirmi yıllık büyük savaşlar çağını kapatır.",
-  kaynak:"TDV 'ceneviz'; Epstein, Genoa and the Genoese" },
 
 { kimlik:"m-008878","toprak":false,  taraflar:["cenova"], t:"1387-06-08",
   b:"I. Murad ile dostluk ve ticaret antlaşması — Osmanlı topraklarında serbest ticaret",
@@ -437,13 +423,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Ligurya asıllı Papa IV. Sixtus'un beratıyla şehirde ilâhiyat derecesi verme yetkisi tanındı; Cenova Üniversitesi kuruluşunu bu tarihe bağlar. Cumhuriyet uzun süre kendi hukukçularını Bologna ve Pavia'ya göndermişti. Ticaret şehri, geç de olsa kendi eğitim kurumunu kurdu.",
   kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ · Enciclopedia dei Papi «SISTO IV», https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: Sisto IV 'XV. yy'da' Collegi'ye derece verme yetkisi; yıl verilmiyor; Sisto IV 9 Ağu 1471'de seçildi (t=1471-01-01 ondan önce) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
-{ kimlik:"m-010009","toprak":true,  taraflar:["cenova"], t:"1475-06-06",
-  b:"Kefe'nin düşüşü — Ceneviz Karadeniz imparatorluğunun sonu",
-  tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis",
-  etiket:["osmanli","koloni","toprak-kayip","konu-askeri","konu-siyasi"],
-  yer_id:"Kefe",
-  d:"Gedik Ahmed Paşa'nın yüz parçalık donanması Kefe'yi kuşattı; Banco di San Giorgio'nun yönettiği şehir birkaç günde teslim oldu ve bütün Kırım sahili Osmanlı'ya geçti. İki yüz yıldır Cenova'nın en kârlı hattı olan Karadeniz kapandı. Bu, cumhuriyetin doğudaki varlığının kesin sonudur; Sakız'dan başka koloni kalmadı.",
-  kaynak:"TDV 'kefe'; TDV 'karadeniz'" },
 
 { kimlik:"m-010058","toprak":true,  taraflar:["cenova"], t:"1478-11-01",
   b:"Milano hâkimiyetinden çıkış — kısa bir bağımsızlık aralığı",
@@ -740,13 +719,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Avusturya Veraset Savaşı'nda Fransa-İspanya safında yer alan Cenova, savaşı kaybedince Avusturya ordusu tarafından işgal edildi ve ağır bir savaş tazminatına bağlandı. Şehir silahsızlandırıldı, top ve cephane teslim edildi. Cumhuriyetin bağımsızlığı üç ay boyunca fiilen yoktu.",
   kaynak:"Kirk, Genoa and the Sea; Graziani, Histoire de Gênes" },
 
-{ taraflar: ["cenova"], kimlik:"m-013607", t:"1746-12-05",
-  b:"Balilla İsyanı — bir çocuğun attığı taşla başlayan ayaklanma",
-  tur:"isyan", onem:5, dunya:1, kapsam:"ic",
-  etiket:["isyan","sosyal","konu-isyan","konu-sosyal"],
-  yer_id:"Cenova",
-  d:"Avusturyalı askerler bir havan topunu çamurdan çıkarmak için halkı zorlarken, Giovan Battista Perasso ('Balilla') adlı çocuğun attığı taşla mahalle ayaklandı; beş gün içinde işgal ordusu şehirden atıldı. Halk, soylu hükümetin başaramadığını başardı. Olay, İtalyan birleşme hareketinin ilk halk kahramanlığı efsanesi olarak XIX. yüzyılda yeniden keşfedildi.",
-  kaynak:"Graziani, Histoire de Gênes; Kirk, Genoa and the Sea" },
 
 { kimlik:"m-013613","toprak":false,  taraflar:["cenova"], t:"1747-07-06",
   b:"Avusturya kuşatmasının kaldırılması — bağımsızlığın korunması",
@@ -764,13 +736,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Pasquale Paoli, Korsika'da genel oy ve kuvvetler ayrılığı ilkelerine dayanan bir anayasa yürürlüğe koydu; Rousseau ve Aydınlanma çevreleri bunu örnek olarak andı. Cenova ada üzerindeki hâkimiyetini fiilen tamamen kaybetti. Cumhuriyet, kendi sömürgesinde kendisinden daha modern bir anayasanın doğuşunu seyretti.",
   kaynak:"Dizionario Biografico degli Italiani «PAOLI, Pasquale», https://www.treccani.it/enciclopedia/pasquale-paoli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 16-18 Kasım 1755" },
 
-{ taraflar: ["cenova", "fransa"], kimlik:"m-013796","toprak":true,  t:"1768-05-15",
-  b:"Korsika'nın Fransa'ya devredilmesi — son toprağın satılması",
-  tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
-  etiket:["koloni","diplomasi","toprak-kayip","konu-askeri","konu-siyasi","konu-diplomasi"],
-  yer_id:"Bastia (Korsika)",
-  d:"Versailles Antlaşması'yla Cenova, isyanı bastıramadığı Korsika üzerindeki haklarını borçlarına karşılık Fransa'ya devretti. Ertesi yıl Napolyon Bonapart Fransız tebaası olarak Korsika'da doğacaktı. Cumhuriyet, denizaşırı son toprağını savaşarak değil satarak kaybetti.",
-  kaynak:"TDV 'ceneviz'; Graziani, Histoire de Gênes" },
 
 { kimlik:"m-014012","toprak":false,  taraflar:["cenova"], t:"1782-10-27",
   b:"Niccolò Paganini'nin Cenova'da doğması",
@@ -1127,13 +1092,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Cosmè Tura, Francesco del Cossa ve Ercole de' Roberti, Borso'nun köşkünde on iki ayı burçlar, tanrılar ve saray hayatı sahneleriyle resmetti. Dinî değil astrolojik ve dünyevî bir program izleyen bu döngü, Rönesans resminin en özgün işlerindendir. Aby Warburg'un ikonografi yöntemi bu duvarlar üzerinde doğdu.",
   kaynak:"bulunamadı — TDV kapsamıyor; dayanak: Aby Warburg, 'Italienische Kunst und internationale Astrologie im Palazzo Schifanoia zu Ferrara' (1912); Wittkower ve standart Rönesans el kitapları; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
-{ kimlik:"m-009961", taraflar:["ferrara"], t:"1471-04-14",
-  b:"Ferrara dükalığının papalıkça tanınması",
-  tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
-  etiket:["hanedan","din","idari","konu-idari","konu-hanedan","konu-din"],
-  yer_id:"Ferrara",
-  d:"Papa II. Paul, Borso'yu Ferrara dükü ilan etti; aile böylece hem imparatorluk hem papalık tarafından hükümdar sayıldı. Borso törenden birkaç ay sonra öldü ve yerine kardeşi Ercole geçti. İki efendiye birden bağlı olmak Este'nin hem gücü hem kırılganlığıydı.",
-  kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ · Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 14 Nisan 1471 (Papa II. Paulus Borso'yu Ferrara dükü yaptı)" },
 
 { kimlik:"m-010120","toprak":false,  taraflar:["ferrara"], t:"1482-05-01", gun:"1 Mayıs 1482", kesinlik:"gun", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] Treccani DBI 'Ercole I d'Este': 'guerra di Ferrara (1482-1484)' — yalnız yıl; eski gün 05-03 teyitsiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026) · LAB-3112: t 1482-01-01 → 1482-04-01; dayanak: Nisan 1482 (savaş başladı; · LAB-3112b (yeniden sınama): t 1482-04-01 → 1482-05-01; Nisan 1482 (Enc. dei Papi) Napoli birliklerinin Papalık toprağına girişini tarihler; Ferrara'ya saldırı 1 Mayıs 1482 · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1482-05-01",
   b:"Tuz Savaşı — Venedik ve Papalığın Ferrara'ya saldırması",
@@ -1352,13 +1310,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"1281'de Siena, papalığın parasını işleten bankerleriyle Avrupa'nın en zengin şehirlerinden biridir; Bonsignori ailesinin 'Gran Tavola'sı kıtanın en büyük bankasıdır. Şehir Floransa ile toprak ve yol rekabeti içindedir. Altı yıl sonra kurulacak Dokuzlar hükümeti, cumhuriyetin altın çağını açacaktır.", ic_not_d:"LAB-3112 d’den taşındı: Atlas açıldığında",
   kaynak:"Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ · Dizionario Biografico degli Italiani «BONSIGNORI, Giuliano» (G. Catoni, vol. 12, 1971), https://www.treccani.it/enciclopedia/bonsignori_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: Dokuzlar 1287; Gran Tavola XIII. yy'ın en güçlü Avrupa bankası [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani «Siena», DBI «Bonsignori» arandı, gün bulunamadı" },
 
-{ kimlik:"m-007743","toprak":false,  taraflar:["siena"], t:"1287-01-02",
+{ kimlik:"m-007743","toprak":false,  taraflar:["siena"], t:"1287-01-01",
   b:"Dokuzlar hükümetinin kurulması — Siena'nın altın çağı",
   tur:"anayasa", onem:5, dunya:2, kapsam:"ic",
   etiket:["anayasa","idari","kurulus","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],
   yer_id:"Siena",
   d:"Şehir, iki ayda bir değişen dokuz kişilik bir kurul tarafından yönetilmeye başlandı; büyük soylu aileler ve en yoksul zanaatkârlar kurulun dışında tutuldu, yönetim orta tabaka tüccarlara bırakıldı. Altmış sekiz yıl süren bu rejim Siena'nın en istikrarlı ve en yaratıcı dönemidir. Katedral, Campo meydanı ve büyük fresk döngüleri hep bu hükümetin eseridir.",
-  kaynak:"Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ · Encyclopaedia Britannica 11th ed. «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 1287 (EB1911: 1285 ve 1287) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani «Siena» (yalnız 1287) arandı, gün bulunamadı" },
+  kaynak:"Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ · Encyclopaedia Britannica 11th ed. «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 1287 (EB1911: 1285 ve 1287) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani «Siena» (yalnız 1287) arandı, gün bulunamadı · William M. Bowsky, A Medieval Italian Commune: Siena under the Nine, 1287-1355, Univ. of California Press · Bowsky, 'The Impact of the Black Death', https://eclass.uth.gr/modules/document/file.php/HA_U_537/Bowsky_The_Impact_of_the_Black_Death.pdf", ic_not:"Gün: 1287-01-02 yıl düzeyinde yer tutucuydu; kaynaklar (Treccani, EB1911) yalnız yıl verir, künye ikizinin 1287-01-01'i esas alındı [yalnız yıl teyitli; gün teyitsiz]." },
 
 { kimlik:"m-007850","toprak":false,  taraflar:["siena"], t:"1298-10-01",
   b:"Gran Tavola'nın iflası — ortaçağın en büyük bankasının çöküşü",
@@ -1421,8 +1379,8 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"isyan", onem:5, dunya:1, kapsam:"ic",
   etiket:["isyan","siyaset","kriz","konu-siyasi","konu-isyan"],
   yer_id:"Siena",
-  d:"İmparator IV. Karl'ın şehre gelişini fırsat bilen soylular ve halk birleşip Dokuzlar'ı devirdi, saray yağmalandı. Altmış sekiz yıllık istikrar bitti; Siena bundan sonra iki yüz yıl boyunca birbirini deviren rejimlerle yönetilecek. Kara Ölüm'ün yıkımı, siyasî çöküşü yedi yıl geriden takip etti.",
-  kaynak:"Enciclopedia Italiana «SIENA», https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1355 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani ve Enc. Italiana «Siena» (yalnız 1355) arandı, gün bulunamadı" },
+  d:"İmparator IV. Karl'ın şehre gelişini fırsat bilen soylular ve halk birleşip Dokuzlar'ı devirdi, saray yağmalandı; yerine On İkiler hükûmeti geldi. Altmış sekiz yıllık istikrar bitti; Siena bundan sonra iki yüz yıl boyunca birbirini deviren rejimlerle yönetilecek. Kara Ölüm'ün yıkımı, siyasî çöküşü yedi yıl geriden takip etti.",
+  kaynak:"Enciclopedia Italiana «SIENA», https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1355 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani ve Enc. Italiana «Siena» (yalnız 1355) arandı, gün bulunamadı · William M. Bowsky, A Medieval Italian Commune: Siena under the Nine, 1287-1355, Univ. of California Press" },
 
 { kimlik:"m-008733","toprak":false,  taraflar:["siena"], t:"1377-01-17",
   b:"Sienalı Katerina'nın papalığı Roma'ya döndürmesi",

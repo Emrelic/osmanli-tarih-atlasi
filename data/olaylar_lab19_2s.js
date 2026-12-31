@@ -433,8 +433,8 @@ window.OLAYLAR_LAB19_2S_P1 = [
   kisiler:"Ali Dînâr",
   d:"Beringia'da Sultan Ali Dînâr'ın ordusunu yenen İngiliz-Mısır kuvvetleri 23 Mayıs 1916'da başşehir El-Fâşir'e girdi; Ali Dînâr Cebel Merre yönüne çekildi. Sultan 6 Kasım 1916'da öldürülünce Dârfûr toprakları İngiliz Sudanı'na bağlandı.",
   taraflar:["darfur", "ingiltere", "ingiliz-sudani"],
-  ikiz_cekirdek:"kronoloji_cok_senkron_0930.js",
-  ic_not_d:"ayna: kronoloji_cok_senkron_0930.js (t 1916-05-23). Gün: London Gazette (kaydın kaynağı) ve TDV darfur 'Mayıs 1916'da düşmesi'; O'Fahey 2008 okunmadı. Dârfûr'un öteki yerleşimleri (Cenîne, Nyala vb.) bu maddeye BAĞLANMADI: sultanlık 6 Kasım 1916'ya dek Cebel Merre'de sürdü (olaylar_p0917dunya.js).",
+  
+  ic_not_d:"Gün: London Gazette (kaydın kaynağı) ve TDV darfur 'Mayıs 1916'da düşmesi'; O'Fahey 2008 okunmadı. Dârfûr'un öteki yerleşimleri (Cenîne, Nyala vb.) bu maddeye BAĞLANMADI: sultanlık 6 Kasım 1916'ya dek Cebel Merre'de sürdü (olaylar_p0917dunya.js).",
   kaynak:"London Gazette suppl. 30102 (29 Mayıs 1917), Wingate'in Darfur raporu (El-Fâşir kaydının kaynağı; açılmadı) · TDV darfur — Ali Dînâr 'Sudan hükümetinin gönderdiği kuvvetler tarafından 6 Kasım 1916'da öldürüldü', Fâşir'in Mayıs 1916'da düşmesi (olaylar_p0917dunya.js maddesinin kaynak notundan) · R. S. O'Fahey, The Darfur Sultanate (2008) · hassasiyet: GÜN" },
 
 { taraflar: ["litvanya"], kimlik:"m-017272","toprak":true,  t:"1918-02-16",
