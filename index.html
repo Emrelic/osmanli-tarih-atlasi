@@ -2952,6 +2952,8 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
      (kodla.py yay kendiliğinden yeniler). Sınav: kodla.py dilim-sina data <hedef>.
      Eski yol: ?parca=0 ya da bu satır yoksa tam havuz eskisi gibi iner. -->
 <script src="data/parca_manifest.js?v=r74047930"></script>
+<script src="data/acilis_tablosu.js?v=r165599226"></script>
+  <!-- AÇILIŞ TABLOSU — ülke → devlet + gün + gerekçe (js/acilis.js ve js/geo_coz.js okur; geo_coz.js'ten ÖNCE: açılış yılının dilimleri erken istenir) -->
 <script src="js/geo_coz.js?v=r128542639"></script>
 <script src="data/sehirler.js?v=r9438876"></script>
 <!-- Ⓑ DOLGU KATMANI (arac/dolgu.py) — window.DOLGU + DOLGU_PARCALAR +
@@ -3589,8 +3591,6 @@ if (typeof location !== "undefined" && /[?&]nehirgecit=1(&|$)/.test(location.sea
      kütüphanesi (supabase-js) js/auth.js içinde TEMBEL yüklenir — açılışta inmez. Tasarım: denetim/GIRIS-TASARIM-1124.md -->
 <script src="data/auth_ayar.js?v=r208973148"></script>
 <script src="js/auth.js?v=r191465274"></script>
-<script src="data/acilis_tablosu.js?v=r165599226"></script>
-  <!-- AÇILIŞ TABLOSU — ülke → devlet + gün + gerekçe (js/acilis.js okur) -->
 <script src="js/acilis.js?v=r178009637"></script>  <!-- AÇILIŞ MADDESİ (ACILIS-MADDESI-1110) — ülkeye göre odak + gün; ?acilis=XX dener, ?acilis=yok kapatır; app.js SONRASI -->
 <script src="forum/ayar.js"></script>  <!-- Supabase adresi + anon anahtar (forum ile ortak) -->
 <script src="js/ziyaret.js?v=r138209528"></script>  <!-- ZİYARETÇİ GÜNLÜĞÜ (YONETIM-KARAR-1124) — Kabul/Reddet bildirimi; reddedenin HİÇBİR ŞEYİ kaydedilmez; geç yüklenir -->

@@ -122,15 +122,46 @@
     try { requestAnimationFrame(function () { requestAnimationFrame(bitir); }); } catch (e) { bitir(); }
   }
   window.ACILIS_SERBEST = serbest;
-  function baslat() {
-    window.ACILIS_ANLIK = true;
-    var tamam = false;
+  // ACILIS-TAM-3112 — perde, harita RENK + SINIR + AD olarak tamamlanınca kalkar. Eskiden "idle"
+  // beklenirdi; atlama kapısı (HIZ-3012) renkleri söndürürken de "idle" gelir ⇒ perde ÇIPLAK zemine
+  // açılıyor, renkler ~2,5 sn sonra, adlar daha da sonra geliyordu. Renk en çok RENK_TAVAN,
+  // renkten sonra çizgi/yaslama/zemin en çok TAM_TAVAN beklenir; dolunca perde yine kalkar.
+  var DILIM_TAVAN = 2500, RENK_TAVAN = 3000, TAM_TAVAN = 1500;
+  function tamamlaninca() {
+    var bas = performance.now(), renk = 0;
+    (function bak() {
+      var t = performance.now(), tam = true;
+      try {
+        if (!renk && acilisRenkHazir()) renk = t;
+        tam = acilisTamam();
+      } catch (e) { console.error(e); }
+      if (tam || (renk ? t - renk > TAM_TAVAN : t - bas > RENK_TAVAN)) { serbest(); return; }
+      setTimeout(bak, 30);
+    })();
+  }
+  function baslat(dilimler) {
+    // Dilimler inmediyse atlama kapısı açık kalır (yarım gövde gösterilmez), perde beklemez.
+    window.ACILIS_ANLIK = dilimler;
     try { kameraAnlik(true); } catch (e) { console.error(e); }
-    try { tamam = baslatIc(); } catch (e) { console.error("Atlas açılış:", e); }
-    if (!tamam) { serbest(); return; }
-    // olayaGit kamerayı harita 'idle' olunca (kendi once-dinleyicisiyle) atar; bizimki ondan SONRA kayıtlı.
-    try { harita.once("idle", function () { serbest(); }); } catch (e) { /* fallback zamanlayıcı */ }
-    setTimeout(serbest, 6000);
+    if (dilimler) {
+      acilisDilimleriAl();                     // app.js ilk kurulumda almadıysa
+    } else if (yil !== null) {
+      atlamaBasla(suanki - 1e6, suanki);       // harita açılış gününde kuruldu ama gövdesi eksik
+    }
+    var tamam = false;
+    try {
+      if (/[?&](madde|gun)=/.test(location.search)) { window.DERIN_BAGLANTI_BIR(); tamam = true; }
+      else tamam = baslatIc();
+    } catch (e) { console.error("Atlas açılış:", e); }
+    if (!tamam || !dilimler) { serbest(); return; }
+    tamamlaninca();
+  }
+  // Açılış gününün yılı (dilimleri harita kurulurken indirmek için); bilinmiyorsa null.
+  function acilisYili() {
+    var m = /[?&]gun=([+-]?\d+)/.exec(location.search) || /[?&]madde=[^&:]*:([+-]?\d+)/.exec(location.search.replace(/%3A/gi, ":"));
+    if (m) return +m[1];
+    var sec = ulkeBul();
+    return sec && sec.s && !sec.kapali ? parseInt(sec.s.t, 10) : null;
   }
 
   function baslatIc() {
@@ -165,12 +196,19 @@
   // ~110 sn) Osmanlı'nın başlangıcında duruyordu — Yunan ziyaretçi 1281 Bitinya'yı görüyordu.
   // Şimdi harita hazır olur olmaz açılış maddesine gidilir; gövde gerektiren çizimler kendi
   // yükleyicisini çağırır.
-  var bas = Date.now();
+  var bas = Date.now(), hazirAn = 0, yil = null;
+  try { yil = acilisYili(); if (yil !== null && !(window.parcaErken && window.parcaErken(yil))) yil = null; }
+  catch (e) { console.error(e); yil = null; }
+  // Tâbi hatları (vassal-ic) ve antlaşma farkı petek gövdesini okur: harita kurulurken insin.
+  try { if (yil >= 1300 && yil < 1923) _petekGovdeYukle(function () { }); } catch (e) { console.error(e); }
   (function bekle() {
     if (Date.now() - bas > 600000) { console.warn("Atlas açılış: harita 10 dk'da hazır olmadı"); return; }
     // Yavaş bağlantı/arka plan sekmesinde açılış dakikaları bulabilir (ölçüldü: gizli
     // önizleme panelinde > 70 sn). Kullanıcı arada zamanı değiştirirse baslat() çekilir.
-    if (!(typeof haritaHazir !== "undefined" && haritaHazir)) { setTimeout(bekle, 200); return; }
-    setTimeout(baslat, 50);
+    if (!(typeof haritaHazir !== "undefined" && haritaHazir)) { setTimeout(bekle, 30); return; }
+    hazirAn = hazirAn || Date.now();
+    var indi = yil !== null && window.parcaHazirMi(yil, true);
+    if (yil !== null && !indi && Date.now() - hazirAn < DILIM_TAVAN) { setTimeout(bekle, 30); return; }
+    baslat(indi);
   })();
 })();

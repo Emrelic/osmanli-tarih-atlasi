@@ -410,7 +410,7 @@
 
   function pGerekenler(H, yil) {
     var m = H.m, out = [];
-    if (!m || H.kapali) return out;
+    if (!m || (H.kapali && !H.erken)) return out;
     for (var k = 0; k < m.kat.length; k++) {
       var W = m.kat[k], w = Math.floor(yil / W);
       for (var j = w - 1; j <= w; j++) {
@@ -421,7 +421,11 @@
     return out;
   }
 
+  // ACILIS-TAM-3112: açılış gününün dilimleri harita kurulurken inmeye başlar; kancalar açılış
+  // maddesi uygulanana dek TUTULUR ki aynı gövdeler dilim dilim defalarca kurulmasın.
+  var pTut = false;
   function pKancaPlanla(H) {
+    if (pTut) { H.borc = true; return; }
     if (H.zaman) return;
     // Aynı anda inen parçalar TEK yeniden kurmada birleşsin.
     H.zaman = setTimeout(function () {
@@ -532,6 +536,27 @@
     return true;
   }
   kok.parcaGerek = parcaGerek;
+  // Yalnız o yılın kendi dilimleri (komşu yıllar `parcaGerek`le, perde kalktıktan sonra).
+  // Dolgu dilimi app.js dolguyu açmadan inebilir: kaydı `__DILIM_KAYIT`ta bekler.
+  kok.parcaErken = function (yil) {
+    if (!PARCA_KIP || pSayfaHazir || !isFinite(yil)) return false;
+    pTut = true;
+    for (var h in PD) {
+      PD[h].erken = true;
+      pKuyruk = pKuyruk.concat(pGerekenler(PD[h], Math.floor(yil)));
+    }
+    pPompala();
+    return true;
+  };
+  kok.parcaBirak = function () {
+    if (!pTut) return;
+    pTut = false;
+    for (var h in PD) {
+      var H = PD[h];
+      if (H.borc && typeof kok[H.kanca] === "function") kok[H.kanca]();
+      H.borc = false;
+    }
+  };
   // Kapalı hedefi aç (yalnız dolgu): manifest kaydını döndürür; dilim kipi yoksa null
   // ⇒ çağıran bölünmemiş havuza döner. O yılın parçaları hemen istenir.
   kok.parcaAc = function (hedef, yil) {
@@ -559,6 +584,7 @@
     if (PD.donem.m && !kok.PARCALAR && !kok.__PR_ON_B64 && !kok.__PR_B64) kok.PARCALAR = [];
     // İlk boyamayı bekletmemek için parçalar `load`dan SONRA istenir (tam havuz gibi).
     var pBasla = function () {
+      kok.parcaBirak();
       pSayfaHazir = true;
       var y = pBekleyenYil;
       if (y === null) {                          // app.js henüz çağırmadıysa katman 1 günü
@@ -569,6 +595,9 @@
     };
     if (kok.addEventListener) {
       kok.addEventListener("load", function () { ilkKareSonra(pBasla); });
+      // app.js ilk haritayı doğrudan bu günle kurar (1281'i kurup atmaz).
+      var gAcilis = acilisGunu();
+      if (gAcilis && kok.parcaErken(parseInt(gAcilis, 10))) kok.ACILIS_ILK_GUN = gAcilis;
     } else {
       pBasla();
     }
@@ -591,6 +620,18 @@
       if (hazir && kok.requestAnimationFrame) { kok.requestAnimationFrame(bir); setTimeout(bir, 1000); }
       else bir();
     })();
+  }
+
+  // Açılış günü (js/acilis.js ile aynı öncelik: ?gun / ?madde → ülkenin satırı → dünya satırı).
+  // Yanlış çıkarsa zararı yalnız fazladan indirmedir: acilis.js kendi yılını yeniden ister.
+  // `?acilis=XX|yok` denemeleri burada çözülmez.
+  function acilisGunu() {
+    var q = String(kok.location && kok.location.search || "").replace(/%3A/gi, ":");
+    var m = /[?&]madde=[^&:]*:([+-]?\d+(?:-\d{2}){0,2}):/.exec(q) || /[?&]gun=([+-]?\d+(?:-\d{2}){0,2})(?:&|$)/.exec(q);
+    if (m) return m[1];
+    var T = kok.ACILIS_TABLOSU, z = kok.ZIYARETCI;
+    if (!T || !z || /[?&](acilis|gun|madde)=/.test(q)) return null;
+    return (T[z.ulke] || T.DUNYA || {}).t || null;
   }
 
   // DÖNEM KATMAN 1 — `donem_parca_on.js` varsa PARCALAR seyrek kurulur, tam havuz

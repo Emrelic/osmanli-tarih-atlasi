@@ -89,7 +89,7 @@ function veriKaydir(v, kenarMi) {
 var asil = maplibregl.GeoJSONSource.prototype.setData;
 maplibregl.GeoJSONSource.prototype.setData = function (v) {
   if (KAYNAKLAR[this.id] !== 1 || typeof v === "string") return asil.apply(this, arguments);
-  yazilan[this.id] = { k: this, v: v };
+  yazilan[this.id] = { k: this, v: v, s: surum };
   var a = [].slice.call(arguments);
   a[0] = veriKaydir(v, KENAR.test(this.id));
   return asil.apply(this, a);
@@ -98,6 +98,8 @@ function yenidenYaz(yalnizKenar) {
   for (var id in yazilan) {
     if (yalnizKenar === true && !KENAR.test(id)) continue;
     var y = yazilan[id];
+    if (yalnizKenar !== true && y.s === surum) continue;            // bu tabloyla zaten yazıldı
+    y.s = surum;
     if (harita.getSource(id) === y.k) asil.call(y.k, veriKaydir(y.v, KENAR.test(id)));
   }
 }
@@ -201,7 +203,7 @@ function bak() {
     s.src = "data/kiyi/" + ad + ".js" + (window.SURUM ? "?v=" + window.SURUM : "");
     s.onload = function () {
       s.remove();
-      try { hucre[ad] = coz(window.__KIYI[ad]); yeniVar = true; }
+      try { hucre[ad] = coz(window.__KIYI[ad]); surum++; yeniVar = true; }
       catch (e) { console.error("KIYI: " + ad + " çözülemedi", e); }
       if (window.__KIYI) delete window.__KIYI[ad];
       indi();
@@ -212,9 +214,9 @@ function bak() {
 }
 function indi() { if (--bekleyen === 0 && yeniVar) uygula(); }     // aynı bakışın hücreleri tek seferde
 function uygula() {
-  if (!katmanKur()) { setTimeout(uygula, 300); return; }
+  if (!katmanKur()) { setTimeout(uygula, window.ACILIS_BEKLE ? 30 : 300); return; }
   var t0 = performance.now();
-  yeniVar = false; surum++;
+  yeniVar = false;
   var su = [], hat = [];
   for (var ad in hucre) {
     if (!hucre[ad].su) continue;
@@ -229,12 +231,13 @@ function uygula() {
 
 window.kiyiKur = function () {                                     // app.js, harita kurulunca çağırır
   harita.on("moveend", bak);
+  if (window.ACILIS_BEKLE) bak();                                  // ACILIS-TAM-3112: ilk bakışın hücresi haritayla birlikte insin
   harita.on("load", function () {
     (window.requestIdleCallback || function (f) { setTimeout(f, 200); })(bak);
   });
 };
 window.kiyiRenk = renkUygula;                                      // app.js altlikKip çağırır
 window.kiyiDurum = function () {                                   // ölçüm kapısı (konsol)
-  return { hucre: Object.keys(hucre), kaydirma: tablo.size, surum: surum, sureMs: sureMs, katman: KATMAN };
+  return { bekleyen: bekleyen > 0 || yeniVar, hucre: Object.keys(hucre), kaydirma: tablo.size, surum: surum, sureMs: sureMs, katman: KATMAN };
 };
 })();

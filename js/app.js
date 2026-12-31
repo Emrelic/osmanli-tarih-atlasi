@@ -953,7 +953,7 @@ window.__govdeYenile = function () {
   if (_govdeTamGun === suanki) { _farkKirpYenile(); return false; }   // HIZ-3012: bu gün tam çizili, inen dilim komşu yılın
   devletImza = null;
   _govdeTamGun = _parcaTam() ? suanki : null;
-  if (_atlamaBekliyor()) return false;         // harita kurulumu bekliyor, bir kez kurulacak
+  if (_atlamaBekliyor() || window.ACILIS_KUR) return false;   // harita kurulumu bekliyor, bir kez kurulacak
   _yalnizGovde = true;
   try { guncelle(); } catch (e) {
     if (window.console) console.error("🔴 __govdeYenile: guncelle() attı:", e);
@@ -990,7 +990,7 @@ window.__donemYenile = function () {
   if (_donemTamGun === suanki) { _farkKirpYenile(); return false; }   // HIZ-3012: bkz. __govdeYenile
   if (typeof aktifDonem !== "undefined" && aktifDonem >= 0) aktifDonem = -1;
   _donemTamGun = _parcaTam() ? suanki : null;
-  if (_atlamaBekliyor()) return false;
+  if (_atlamaBekliyor() || window.ACILIS_KUR) return false;
   _yalnizGovde = true;
   try { guncelle(); } catch (e) {
     if (window.console) console.error("🔴 __donemYenile: guncelle() attı:", e);
@@ -1127,7 +1127,9 @@ function _dolguKayitAl() {                 // inen dilimlerin kayıtları (biçi
   }
 }
 window.__dolguYenile = function () {
+  if (_dolguYuk.durum === "yok") return;       // katman açılmadı: kayıtlar kuyrukta bekler (_dolguDilimAc alır)
   _dolguKayitAl();
+  if (window.ACILIS_KUR) return;
   try { dolguGuncelle(suanki); } catch (e) { /* stil hazır değil: sonraki guncelle() çizer */ }
 };
 // Halkaları henüz inmemiş kayıt ÇİZİLMEZ ve önbelleğe ALINMAZ (dış halkası eksik bir
@@ -2083,7 +2085,7 @@ function _kenarVeri(ad, bitis) {
 function kenarHesapla() {
   kenarZaman = null;
   if (_atlama && _atlama.yavas && _atlama.gizli.devlet) return;   // renk açılınca `_atlamaBak` yeniden ister
-  var bitis = Date.now() + KENAR_DILIM_MS;
+  var bitis = Date.now() + (window.ACILIS_BEKLE ? 500 : KENAR_DILIM_MS);   // perde altında bölünmez
   for (var i = 0; i < KENAR_KAYNAK.length; i++) {
     var ad = KENAR_KAYNAK[i], kaynak = harita.getSource(ad + "-kenar");
     if (!kaynak) continue;
@@ -2133,6 +2135,7 @@ function _atlamaBoyaciSar() {
   return (b._atlamaSarili = true);
 }
 function atlamaBasla(once, simdi) {
+  if (window.ACILIS_ANLIK) return;             // perde kapalı, dilimler indi: söndürülecek görüntü yok
   if (!haritaHazir || _kirpmaKilitli || _kaySurukleniyor || zamanlayici || document.hidden) return;
   if (!(Math.abs(simdi - once) >= ATLAMA_YIL * 365) || !_atlamaBoyaciSar()) return;
   var a = _atlama || (_atlama = { saat: setInterval(_atlamaBak, 30) });
@@ -2221,6 +2224,30 @@ function _atlamaAc() {
   harita.getContainer().classList.remove("atlamada");
   harita.redraw();
   Object.keys(a.borc).forEach(function (kanca) { window[kanca](); });
+}
+
+// ACILIS-TAM-3112 — açılış perdesi harita TAMAMLANINCA kalkar (js/acilis.js sorar): renk, kenar,
+// belgeli hatlar ve adlar ilk karede birlikte görünür. Sınırsız beklenmez: tavanlar acilis.js'te.
+function acilisRenkHazir() {
+  return ATLAMA_RENK.every(function (ad) { return !harita.getSource(ad) || harita.isSourceLoaded(ad); });
+}
+function acilisTamam() {
+  if (_atlama || kenarZaman !== null || !acilisRenkHazir()) return false;
+  if (typeof _dYaslaIsi !== "undefined" && _dYaslaIsi) return false;
+  // `areTilesLoaded` kullanılmaz: her karede yazılan `sefer-anim` onu hiç "hazır" dedirtmez.
+  if (_PETEK_GOVDE_YUK.deneniyor || (window.kiyiDurum && window.kiyiDurum().bekleyen)) return false;
+  var st = harita.style, kay = st && (st.tileManagers || st.sourceCaches) || {};
+  return Object.keys(kay).every(function (ad) { return ad === "sefer-anim" || harita.isSourceLoaded(ad); });
+}
+// Açılış gününün inmiş dilimlerini gövdelere ve dolguya işler; haritayı ardından gelen `guncelle` yazar.
+// Gün tam kurulduğu için sonradan inen KOMŞU yıl dilimi haritayı yeniden yazmaz (_govdeTamGun).
+function acilisDilimleriAl() {
+  if (acilisDilimleriAl.yapildi || !window.parcaBirak) return;
+  acilisDilimleriAl.yapildi = true;
+  window.ACILIS_KUR = true;
+  try { window._dolguErtele = false; dolguVerisiYukle(function () { }); window.parcaBirak(); }
+  catch (e) { console.error("Atlas açılış dilimleri:", e); }
+  window.ACILIS_KUR = false;
 }
 
 // Dolgu kutusu açılıp kapanınca kenar da değişir (`setLayoutProperty` → styledata).
@@ -2410,6 +2437,7 @@ function dolguHepAcik() {
     basladi = true;
     window._dolguErtele = false;
     if (dk && !dk.checked) return;             // beklerken kapatıldı
+    if (acilisDilimleriAl.yapildi) return;     // perde altında alındı, `guncelle` çizdi
     dolguVerisiYukle(function (ok) {
       if (ok) { try { dolguImza = null; dolguGuncelle(suanki); } catch (e) { /* stil hazır değil */ } }
     });
@@ -3701,6 +3729,8 @@ harita.on("load", function () {
     altlikYukle(altlikKurVeUygula);
   });
   // (altlikKur/altlikKip/tanı/veriSiniriDogrula çağrıları altlikKurVeUygula'ya taşındı.)
+  // ACILIS-TAM-3112: açılış gününün dilimleri indiyse ilk kurulum tam gövdeyle yapılır.
+  if (window.ACILIS_BEKLE && window.ACILIS_ILK_GUN && window.parcaHazirMi(idxTarih(suanki).y, true)) acilisDilimleriAl();
 
   // Yabancı devletler: Osmanlı katmanlarının ALTINA çizilir
   // ═════════════════════════════════════════════════════════════════════
@@ -5100,16 +5130,24 @@ harita.on("load", function () {
     if (_hazirIsaretle.yapildi) return;
     _hazirIsaretle.yapildi = true;
     window.ACILIS_BEKLE = false;
+    derinBaglantiBir();
     document.documentElement.classList.add("atlas-hazir");
     // ACILIS-ANIM-0929 — serpilen haritalar perdesi (data/acilis_siluet.js): Türkiye
     // finali + DOM'dan kaldırma. Beklemez; `atlas-hazir` damgası ölçüm içindir.
     try { performance.mark("atlas-hazir"); } catch (e) { /* eski tarayıcı */ }
     try { if (window.acilisBitir) window.acilisBitir(); } catch (e) { console.error("açılış perdesi kapatılamadı:", e); }
   };
+  // Derin bağlantıyı açılış perdesi varken js/acilis.js uygular (gününün dilimleri inince).
+  function derinBaglantiBir() {
+    if (derinBaglantiBir.yapildi) return;
+    derinBaglantiBir.yapildi = true;
+    try { derinBaglantiUygula(); } catch (e) { console.error("[derin bağlantı]", e); }      // SEO-STATIK-1117
+  }
+  window.DERIN_BAGLANTI_BIR = derinBaglantiBir;
   window.ATLAS_HAZIR_ISARETLE = _hazirIsaretle;
   if (window.ACILIS_BEKLE) setTimeout(_hazirIsaretle, 20000); else _hazirIsaretle();
   try { tamEkranSor(); } catch (e) { console.error("tam ekran sorusu kurulamadı:", e); }  // ARAYUZ-0082 / H-0080
-  try { derinBaglantiUygula(); } catch (e) { console.error("[derin bağlantı]", e); }      // SEO-STATIK-1117
+  if (!window.ACILIS_BEKLE) derinBaglantiBir();
   aktifDonem = -1;
 
   // GÜVEN KUŞAKLARI (KITA 12 prototipi) — ekran görüntüsü almayı kolaylaştırmak
@@ -9708,6 +9746,7 @@ var _kirpmaBorcu = false;
 //   sekme, sürekli akan kaynak) ve uçuş sonsuza kadar başlamazdı. Kilidin
 //   `moveend` emniyetiyle aynı desen.
 function _haritaSakinlesince(is) {
+  if (window.ACILIS_ANLIK) { is(); return; }   // perde altında kamera hemen varır
   if (!harita || !haritaHazir || typeof harita.once !== "function") { is(); return; }
   var yapildi = false, zaman = null;
   var ilk = performance.now();
@@ -13463,7 +13502,15 @@ var ustbarYil = document.getElementById("ustbar-yil");
 kaydirici.min = 0;
 kaydirici.max = ZAMAN_KONUM_MAX;
 kaydirici.step = 1;
-var ACILIS_GUNU = Math.max(BASLANGIC, Math.min(BITIS, VERI_BASI));
+// ACILIS-TAM-3112: açılış maddesinin günü baştan biliniyorsa (js/geo_coz.js) harita ONUNLA kurulur.
+var ACILIS_GUNU = (function () {
+  var g = VERI_BASI;
+  if (window.ACILIS_BEKLE && window.ACILIS_ILK_GUN) {
+    try { g = gunIdx(window.ACILIS_ILK_GUN); } catch (e) { console.warn("Atlas açılış günü okunamadı:", e); }
+    if (!isFinite(g)) g = VERI_BASI;
+  }
+  return Math.max(BASLANGIC, Math.min(BITIS, g));
+})();
 kaydirici.value = gunKonum(ACILIS_GUNU);
 (function () {
   var ek = document.getElementById("zaman-eksen");
