@@ -216,10 +216,10 @@ window.KRONOLOJI_BALKAN = [
   d:"İşkodra Valisi Buşatlı Kara Mahmud Paşa, on yılı aşkın sürecek bir mücadeleyle Karadağ'ı doğrudan Osmanlı denetimine sokmaya çalıştı.",
   kaynak:"TDV `karadag`: 'İşkodra Valisi Buşatlı Kara Mahmud Paşa, Karadağ'ı tam olarak kontrolü altına almak için uzun bir mücadeleye girişti.' Başlangıç yılı TDV'de yok, standart akademik kaynağa dayanıyor." },
 
-{ kimlik:"m-014250","toprak":true,  odak_yer:["Podgorica","İşkodra","Cetinje"], taraflar:["karadag"], t:"1795-01-01", b:"Kara Mahmud Paşa Kruse Savaşı'nda öldü, doğu Zeta kabileleri Karadağ'a katıldı", tur:"savas",
+{ kimlik:"m-014250","toprak":true,  odak_yer:["Podgorica","İşkodra","Cetinje"], taraflar:["karadag"], t:"1796-01-01", b:"Kara Mahmud Paşa Kruse Savaşı'nda öldü, doğu Zeta kabileleri Karadağ'a katıldı", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","toprak-kazanc","konu-askeri","konu-kisiler"], yer_id:"", kapsam_genis:true,
   d:"Kara Mahmud Paşa'nın Kruse'de yenilip ölmesi on yıllık Osmanlı baskısının sonu oldu; zaferin ardından Zeta'nın doğusundaki bazı kabileler Karadağ'a katıldı.",
-  kaynak:"TDV `karadag`: '1795'te Kruse savaşında hayatını kaybetmesi üzerine Zeta'nın doğusundaki bir kısım kabileler Karadağ'a iltihak ettiler.'" },
+  kaynak:"TDV `karadag`: '1795'te Kruse savaşında hayatını kaybetmesi üzerine Zeta'nın doğusundaki bir kısım kabileler Karadağ'a iltihak ettiler.' · Library of Congress, Albania Country Study (https://countrystudies.us/albania/19.htm): 1796 · F. S. Turhan (DergiPark 422146): Mahmud Paşa 1775-1796",ic_not_liste3112:"t 1795-01-01 → 1796-01-01 (yalnız yıl): LoC ve Turhan 1796, TDV karadag 1795 der." },
 
 { kimlik:"m-014330","toprak":false,  taraflar:["karadag"], t:"1798-01-01", b:"Petar I Petrović-Njegoš Karadağ'ın ilk yazılı kanunu Zakonik'i çıkardı", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["kanun","idari","konu-siyasi","konu-idari","konu-hukuk"], yer_id:"Cetinje",
