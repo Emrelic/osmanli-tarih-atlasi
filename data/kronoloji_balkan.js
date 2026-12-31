@@ -544,11 +544,11 @@ window.KRONOLOJI_BALKAN = [
   d:"Sofya'da gizlice imzalanan Sırp-Bulgar antlaşması, Osmanlı'ya karşı ortak hareket ve Makedonya'nın paylaşımını öngören bir ittifakın temelini attı; kısa süre içinde Yunanistan ve Karadağ'ın katılımıyla Balkan İttifakı tamamlandı. Bu diplomatik hazırlık, yedi ay sonra I. Balkan Savaşı'nın patlamasına zemin hazırladı.",
   kaynak:"J. A. R. Marriott, A History of Europe from 1815 to 1939 (1931/1948), archive.org/details/in.ernet.dli.2015.260308 ve bwb_KV-423-211 (FTS parçası): 'Serbo-Bulgarian Alliance (March 13, 1912)'; Marriott, Europe and Beyond: 'Serbo-Bulgarian Alliance, 13th March, 1912' — okunan: 1912-03-13" },
 
-{ taraflar: ["bulgaristan-kralligi", "osmanli"], kimlik:"m-016845","toprak":false,  t:"1912-10-08", b:"Birinci Balkan Savaşı'na giriş", tur:"savas",
+{ taraflar: ["bulgaristan-kralligi", "osmanli"], kimlik:"m-016845","toprak":false,  t:"1912-10-18", b:"Birinci Balkan Savaşı'na giriş", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"", kapsam_genis:true,
   d:"Balkan İttifakı'nın (Bulgaristan, Sırbistan, Yunanistan, Karadağ) bir parçası olarak Bulgaristan Osmanlı Devleti'ne savaş ilan etti; Bulgar ordusu savaşın en büyük ve en etkili gücüydü, Trakya cephesinde hızla ilerledi.", ic_not_d:"dunya puanı kronoloji_sirbistan.js'teki aynı olayla eşleştirildi (aynı gün, ortak giriş).",
-  kaynak:"TDV `bulgaristan`: 8 Ekim 1912'de Karadağ'ın harekâtıyla başladı — kronoloji_sirbistan.js (1912-10-08, dunya:4)." },
+  kaynak:"Hrvatska enciklopedija (LZMK), «Balkanski ratovi» (https://enciklopedija.hr/clanak/balkanski-ratovi) · Bulgar ordusunun sınırı geçtiği gün: N. Koltuk, Humanitas 12/24 (2024), s. 264 (m-961001) · TDV İslâm Ansiklopedisi, «bulgaristan»", ic_not:"t 1912-10-08 → 1912-10-18: 8 Ekim yalnız Karadağ'ın savaş ilanıdır. Bulgaristan'ın günü hakemli kararla 18 Ekim (BALKAN-DUZELTME-1208, m-028823); TDV «balkan-savasi» 14 Ekim verir. Sırbistan (m-016847) ve Yunanistan (m-016846) maddeleriyle aynı gün." },
 
 { kimlik:"m-016862","toprak":false,  taraflar:["bulgaristan-kralligi"], t:"1912-10-24", b:"Kırkkilise (Kırklareli) Savaşı — Bulgar ordusunun büyük zaferi", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],

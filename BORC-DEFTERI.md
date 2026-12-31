@@ -4170,7 +4170,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-DUZELT-LEH-3112-14: Van çevresi 1915-1918: Van ve Erciş işlendi; Gevaş, Muradiye, Başkale, Özalp ve Hakkâri'nin işgal günleri yer yer okunmadı. Ağustos 1915'teki kısa Osmanlı dönüşü Van'da işlendi (4 Ağustos - ay sonu, Koç Çiftçi 2022); bitişin günü ve Erciş'in o ayki durumu okunmadı.
 - [ ] B-DUZELT-LEH-3112-15: Kardaş, «I. Dünya Savaşı Döneminde Van'ın İşgali ve Kurtuluşu» (ASOS 10, 2015) tam metni okunmadı (yalnız özet arama sonucunda görüldü, kaynak sayılmadı).
 - [ ] B-DUZELT-LEH-3112-16: Zittau'nun 1319-1346 Jauer rehni ve 1348 Sakson rehni akademik kaynaktan okunmadı; harita Bohemya'da gösterir.
-- [ ] B-DUZELT-LEH-3112-17: Nusaybin'in Mütareke'de işgal edilip edilmediği (Ç-NUSAYBIN-1918) için Eldem 2021'den bağımsız üçüncü akademik kaynak okunmadı; harita TDV'ye göre taralıdır, uçlar yaklaşıktır.
+- [x] B-DUZELT-LEH-3112-17: Nusaybin'in Mütareke'de işgal edilip edilmediği (Ç-NUSAYBIN-1918) için Eldem 2021'den bağımsız üçüncü akademik kaynak okunmadı; harita TDV'ye göre taralıdır, uçlar yaklaşıktır. KAPANDI 31.12.2026: Ç-NUSAYBIN-1918 (işgal dilimi silindi; BELLEK 4/2 okundu, aynı yazar).
 - [ ] B-DUZELT-LEH-3112-18: Katowice'nin 1598'deki ilk anılışı bir dernek yayınına (SITG 2015) dayanır; 1598 kilise teftişi için akademik kaynak okunmadı.
 - [ ] B-DUZELT-LEH-3112-19: Gümrü'nün fiilî boşaltma günü (Nisan 1921) hakemli kaynaktan okunmadı; 23 Nisan, Karabekir'in bildirdiği gündür (Demirci 2015, s. 322).
 
@@ -4321,9 +4321,12 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-LISTELER-3112-2 (kaynak BULUNAMADI): aynı listenin «çözülemedi» hükümleri: C16, C29, C48, C63, C76, C77, C86, C90, C107. Veri değişmedi.
 - [ ] B-LISTELER-3112-3 (Anhalt): Zerbst'in 1797'de Dessau'ya düştüğünü yalnız akademik olmayan okul sitesi yazar; NDB paylaşımı 1793, sergi metni 1797 verir. Şehir üst çerçeveyle (almanya) BEYANLI eklendi. 1945'te Amerikan işgali günleri okunmadı. m-027793'ün 30 Ağustos 1863 günü yalnız Vikipedi'de.
 - [ ] B-LISTELER-3112-4 (kaynak gerekir): Bern'in 6 Mart 1353 günü Heusler makalesinin başlığından; metni açılmadı. HLS yalnız yıl verir.
-- [ ] B-LISTELER-3112-5: m-016845 (Bulgaristan'ın Balkan Savaşı'na girişi) hâlâ 8 Ekim 1912'de; Yunanistan ve Sırbistan maddeleri 18 Ekim'e alındı. Listede olmadığı için dokunulmadı.
-- [ ] B-LISTELER-3112-6 (çift kimlik, TABANDA VAR): m-945001 ve m-945002 hem kronoloji_sinir_asya.js'te hem devletler.js'te (rodos-sovalyeleri). `kronoloji_kimlik.js ver` bu yüzden duruyor; m-991263 elle, en büyük numaradan sonra verildi.
+- [x] B-LISTELER-3112-5: m-016845 (Bulgaristan'ın Balkan Savaşı'na girişi) hâlâ 8 Ekim 1912'de; Yunanistan ve Sırbistan maddeleri 18 Ekim'e alındı. Listede olmadığı için dokunulmadı. KAPANDI 31.12.2026: 18 Ekim'e taşındı (Hrvatska enciklopedija, BALKAN-DUZELTME-1208).
+- [x] B-LISTELER-3112-6 (çift kimlik, TABANDA VAR): m-945001 ve m-945002 hem kronoloji_sinir_asya.js'te hem devletler.js'te (rodos-sovalyeleri). `kronoloji_kimlik.js ver` bu yüzden duruyor; m-991263 elle, en büyük numaradan sonra verildi. KAPANDI 31.12.2026: rodos-sovalyeleri maddeleri m-991264, m-991265, m-991266 oldu.
 - [ ] B-LISTELER-3112-7 (kaynak gerekir): Dangrek kuzeyi (Ubon, Surin, Si Sa Ket), Mae Sariang, Papun, Pleiku ve Buôn Ma Thuột adlı noktalar; Kontum'un 1975'te düştüğü gün. Okunmadı.
 - [ ] B-LISTELER-3112-8 (kaynak gerekir): Meksika'da Querétaro, Morelia, Guanajuato, San Luis Potosí, Aguascalientes, Toluca, Orizaba, Cuernavaca atlasta yok; Guadalajara'nın geri alınış günü akademik kaynakta BULUNAMADI.
 - [ ] B-LISTELER-3112-9: ikiz m-013115 / m-038872 (Rákóczi) ve 130 silme önerisi ayrı işte.
 - [ ] B-LISTELER-3112-10: çeviri kuyruğu denetim/CEVIRI-KUYRUK-LISTELER-3112.json (çeviri yapılmadı; günü taşınan maddelerin çeviri anahtarı eski günde). data/kaynakca.js de eski başlıkları taşır, yeniden üretilmeli.
+- [ ] B-LISTELER-3112-11 (kaynak gerekir): Osnabrück'e Prusya birliklerinin 1866'da giriş günü okunmadı; isg başı 17 Haziran Hannover şehrinden alındı. Göttingen, Leer, Emden, Stade, Verden ve Lüneburg'da 1866 işgal katmanı yok.
+- [ ] B-LISTELER-3112-12 (kaynak gerekir): Ronda'nın 1810 işgal ve 1812 boşaltılma günü Oman'da yok; isg 1810-03 ile 1812-09-03 arası BEYANLI yazıldı.
+- [ ] B-LISTELER-3112-13 (açılamadı): TDV «mezistre» ve «balkan-savasi» sayfaları 31.12.2026'da 403 verdi; m-009822 ve m-016845 günleri önceki okumalara dayanır.
