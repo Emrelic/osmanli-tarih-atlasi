@@ -4262,3 +4262,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-63 (31.12.2026, HAVVA, harita gezisi): m-010537 (Kilve 1513, ayrıca 1506 vergi kaydı): Kilve veride 1505-1698 kesintisiz Portekiz; Portekiz 1512-13 dolayında çekilmiş olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-64 (31.12.2026, HAVVA, harita gezisi): m-010462 (üç eyalet, 1508): metin, veride o tarihte Svahili olan Mombasa adına bir Portekiz eyaleti sayıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-65 (31.12.2026, HAVVA, harita gezisi): m-010333 (Cabral, 1500): Malindi 1500'den Portekiz toprağı boyalı, oysa müttefik sultanlık olabilir (doğrudan mı, bağlı mı?). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-66 (31.12.2026, HAVVA, harita gezisi): m-011856 (1594 ada paylaşımı): sultana kalan payın haritada gösterilmesi gerekebilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-67 (31.12.2026, HAVVA, harita gezisi): m-024955 (Dahlak): "idarenin Yemen'e iadesi" ifadesinin neyi anlattığı belirsiz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-68 (31.12.2026, HAVVA, harita gezisi): m-952129 (Mafia, 1505-01-01): Portekiz'e geçiş Kilve'den yaklaşık yedi ay önce görünüyor; gün yılı temsil eden 1 Ocak olabilir. Dış kaynak denenmedi.
