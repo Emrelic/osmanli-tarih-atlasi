@@ -1,7 +1,7 @@
 {
  "not": "birlesik15-3112 birleşik çeviri kuyruğu; çeviri yapılmadı. Metinler dal kuyruklarından değil birleşik veriden okundu. eski_t / eski_b varsa çeviri anahtarı eski gün ve başlıktan taşınır; silinenler listesinin çevirisi öksüzdür. BIRLESIK15-FARK: dal kuyruklarında olmayıp veri farkından (taban 3b285879a) bulunan kayıt.",
  "sayi": {
-  "madde": 2181,
+  "madde": 2182,
   "silinen": 650,
   "kunye": 20,
   "diger": 3
@@ -3016,14 +3016,22 @@
   {
    "kimlik": "m-009756",
    "dosya": "data/olaylar_ek5.js",
-   "t": "1455-01-01",
+   "t": "1456-01-01",
    "alanlar": [
-    "d"
+    "b",
+    "d",
+    "gun",
+    "yer"
    ],
    "dal": [
     "OSMANLI"
    ],
-   "d": "İstanbul'un fethinden hemen sonra Fatih Sultan Mehmed, yeni başkentin deniz yolunu güvenceye almak için Çanakkale Boğazı'nın Ege ağzındaki adalara yöneldi; eski Bizans adaları Bozcaada ile İmroz alındı; Taşoz ise Ceneviz asıllı Gattilusio ailesinden alındı. Boğazın iki yakasını kilitleyen bu adalar, bundan sonra İstanbul'un iaşe ve savunma hattının ilk halkası oldu. Papalık ve Venedik donanmalarının müdahaleleriyle hâkimiyet bir süre gidip geldi ve ancak 1459'da kesinleşti."
+   "eski_t": "1455-01-01",
+   "eski_b": "Kuzey Ege adalarının alınışı: Bozcaada, İmroz ve Taşoz",
+   "gun": "1456",
+   "b": "Kuzey Ege adalarının alınışı: İmroz ve Taşoz",
+   "d": "Fatih Sultan Mehmed, İstanbul'un deniz yolunu güvenceye almak için Çanakkale Boğazı'nın Ege ağzındaki adalara yöneldi. 1453'ten beri vergi karşılığında Gattilusio ailesine bırakılmış olan İmroz doğrudan Osmanlı idaresine girdi; adanın yönetimi, tarihçi Kritovulos'a verildi. Taşoz da aynı aileden alındı. Hâkimiyet hemen yerleşmedi: Taşoz 1456 sonbaharında papalık donanmasının, 1466'da iki ada birden Venedik'in eline geçti. İmroz 1470'te, Taşoz 1479 antlaşmasıyla Osmanlı idaresine döndü.",
+   "yer": "İmroz (Gökçeada), Taşoz"
   },
   {
    "kimlik": "m-009759",
@@ -27378,6 +27386,23 @@
    "b": "Bitlis on yedi aylık kuşatmadan sonra Akkoyunlular'a geçti",
    "d": "Karakoyunlu Devleti'nin yıkılmasından sonra yerel beylerin elinde kalan Bitlis, on yedi aylık bir kuşatmanın sonunda 1473'te Biçenoğlu Süleyman Bey tarafından Akkoyunlular adına alındı. Şehrin hâkimi İbrâhim Bey üzerine 1468-69'da gönderilen ilk orduyla barış yapılmıştı.",
    "gun": "1473"
+  },
+  {
+   "kimlik": "m-991325",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1455-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "BIRLESIK15-FARK"
+   ],
+   "yeni": true,
+   "b": "Bozcaada Osmanlı idaresinde",
+   "d": "Venedik, 1381 Torino barışıyla Bozcaada'yı boşaltmıştı; ada uzun süre ıssız kaldı. Fatih Sultan Mehmed devrinde Osmanlı donanması Akdeniz seferlerinde burada ikmal yapmaya başladı. Bizans tarihçisi Dukas, 1455 olaylarını anlatırken Limni, İmroz ve öteki adaları Osmanlı hâkimiyetinde sayar; Bozcaada'nın da bu sırada Osmanlı idaresinde olduğu düşünülür. Dönemin Osmanlı tarihçileri adanın nasıl alındığını yazmaz.",
+   "gun": "1455"
   }
  ],
  "kunyeler": [
