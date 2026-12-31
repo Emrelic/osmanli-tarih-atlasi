@@ -90,3 +90,5 @@ Kaynak: Emre ile bu oturumdaki konuşma. Konu: BORC-DEFTERI A21.
   semt alınmayacağı için kullanılırsa yalnız **il** sütunu alınmalı. Türkiye IPv4 adreslerinin %54,5'i İstanbul görünüyor;
   İstanbul dışındakilerin de İstanbul çıkması beklenir (isabet ölçülmedi). Bu Mac'in bağlantısı: İstanbul, doğruluğu Emre'ye soruldu.
   Supabase'e hiçbir şey yüklenmedi.
+- **İki bağlantıda sınandı (31 Aralık 2026):** sabit internet ve Samsung'un mobil erişim noktası (IPv4 + IPv6) → ikisi de İstanbul;
+  Emre: Mac İstanbul'da, yani il düzeyinde 2/2 doğru. İstanbul dışında SINANMADI. Emre'den beklenen: il eklensin mi, vazgeçilsin mi.
