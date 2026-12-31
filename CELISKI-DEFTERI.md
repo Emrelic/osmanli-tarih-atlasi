@@ -3048,3 +3048,6 @@ TDV «Tâif» ve «Şerîf Hüseyin»: 17 Eylül 1916 · Akcakaya – Aydoğan (
 
 ## Ç-LAB2-YENBU-1916 — Yenbu'nun Osmanlı elinden çıkışı (m-017148) (31 Aralık 2026, Hicaz kararı)
 Admiralty, Western Arabia and the Red Sea (1946), s. 293: Eylül 1916'dan önce teslim · TDV «Yenbu‘»: 1917'de İngiliz işgali · 27 Temmuz yalnız Vikipedi. 1916 (yıl) yazıldı. AÇIK.
+
+## Ç-LAB2-HORASAN-1507 — Horasan şehirleri Özbeklere ne zaman geçti (m-010444) (31 Aralık 2026, LAB2-3112 denetimi)
+Encyclopaedia Iranica «Khorasan x»: Herat 20 Mayıs 1507 · Howorth, History of the Mongols II/2 (1880), s. 705 (okundu): Meşhed, Nîşâbur, Esterâbâd ve Turşiz'de 1507 yazında savaşıldı, yer günü yok. Madde ay kesinliğine indi; yirmi yerin kırılması Herat gününde, beyanlı yaklaşıklık. AÇIK.

@@ -1542,7 +1542,11 @@
    "dosya": "data/kronoloji_ozbek.js",
    "t": "1507-05-20",
    "eski_t": "1507-01-01",
-   "alanlar": []
+   "alanlar": [
+    "d"
+   ],
+   "gun": "Mayıs 1507 (Herat: 20 Mayıs)",
+   "d": "Şeybânî Muhammed Han, son Timurlu hükümdarı Hüseyin Baykara'nın ölümünün ardından Herat'ı alarak Horasan'ı hâkimiyetine kattı; Timurlu devletinin son kalıntısı da böylece ortadan kalktı ve Şeybânî devleti Mâverâünnehir'den Horasan'a kadar uzanan bir güç hâline geldi. Horasan'ın öteki şehirlerinde Timurlu mirzalarıyla savaş 1507 yazında da sürdü."
   },
   {
    "kimlik": "m-011011",
@@ -2303,7 +2307,7 @@
    "gun": "1840 (günü bilinmiyor)",
    "b": "Hicaz Mısır idaresinden çıktı, doğrudan Bâbıâli'ye bağlandı: Mekke, Medine, Cidde, Tâif, Yenbu",
    "d": "1813'ten beri Mehmed Ali Paşa'nın yönettiği Hicaz, Mısır meselesinin büyük devletlerin araya girmesiyle çözülmesi üzerine 1840'ta yeniden doğrudan Bâbıâli'ye bağlandı. Medine şeyhülharemi Osman Paşa Cidde valiliğine getirildi. Mekke emirliği kaldırılmadı: şerifler soyundan gelen emîr de vali gibi padişahça atanıyor, yetkiyi valiyle paylaşıyordu. Medine'yi şeyhülharemliği de yürüten bir muhafız yönetti.",
-   "yer": "Mekke, Medine, Cidde, Tâif, Yenbu, Râbiğ, Bedir"
+   "yer": "Mekke, Medine, Cidde, Tâif, Yenbu, Râbiğ, Bedir, Hayber"
   },
   {
    "kimlik": "m-016456",
