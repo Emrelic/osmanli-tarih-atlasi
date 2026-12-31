@@ -38,3 +38,32 @@ Yani hilaller koşu 1228'in ham gövdesinde; yaslama onları üretmiyor. Motorda
 1923-01-24'te ise yaslama hilalleri siliyor; Zittau ve Jeseník yanında küçük kırmızı kırıntılar kalıyor (hilal-1923-01-24-oturmus.jpg).
 O gün hattın son parçası d1923-de-cs-4 yürürlüğe giriyor (de-cs-1, 2, 3: 1920-01-10'dan beri). Bağ şüphesi: hat eksikken yaslama bu kesimi atlıyor; ölçülüyor.
 Görüntü: hilal-1922-06-20-ham.jpg, hilal-1922-06-20-oturmus.jpg. Veride bu şeritlerin sahibi yok: Jeseník ve Opava 1918-1938'de cekoslovakya, Zittau ve Bautzen almanya.
+
+### 3b. Kök neden bulundu: hattın 523 km'lik parçası 1920-01-10..1923-01-24 arasında eksik (31.12.2026)
+
+Yukarıdaki "1923-01-24'te yaslama siliyor" cümlesi YANLIŞTI: o gün ham gövdenin kendisi temizleniyor.
+Ham gövde (koşu 1228, `data/devlet_harita_ust.js` + `devlet_parcalar*.js`) 0,05° x 0,02° ızgarada sayıldı:
+
+| Gün | Zittau kuzeyi, Çekoslovakya hücresi | Jeseník-Opava, Polonya hücresi | O arada başlayan hat |
+|---|---|---|---|
+| 1920-01-09 | 0 | 0 | |
+| 1920-01-11 | 100 | 0 | d1923-de-cs-1, 2, 3 (1920-01-10) |
+| 1920-07-27 | 100 | 0 | |
+| 1920-07-29 | 100 | 518 | d1923-cs-pl-1 (1920-07-28) |
+| 1923-01-23 | 100 | 518 | |
+| 1923-01-25 | 0 | 0 | d1923-de-cs-4 (1923-01-24) |
+| 1923-10-30 | 0 | 0 | (hepsi 1923-10-29'da bitiyor) |
+
+- **Nokta eksiği değil:** hattın 25 km yakınındaki, o tarihte sahibi olan 7 nokta (Glatz, Broumov, Jeseník, Opava, Ostrava, Zittau, Hrádek nad Nisou) doğru yakada ve doğru sahipte.
+- **Neden hat günü:** de-cs-2 doğuda 14,81 D'de bitiyor, cs-pl-1 batıda 18,33 D'de başlıyor; aradaki de-cs-4 üç yıl geç başlıyor.
+  Motorun sınır kısıtı (`uret_petek.py` `_sinir_kisit_uygula`, 80 km koridor) toprağı o gün geçerli hatlar arasında bölüşüyor;
+  aradaki hat yokken açık uçtaki koridor yay biçiminde karşı devlete yazılıyor. Bu son adım koddan ve gün örtüşmesinden ÇIKARIM; deneme koşusu yapılmadı.
+
+**Düzeltme satırı (uygulanmadı; Mac'te uygulanacak)**: `data/d_sinirlar_avrupa_orta.js:20`, d1923-de-cs-4
+- `"f":"1923-01-24"` yerine `"f":"1920-01-10"`
+- `not` sonuna: "f 1920-01-10: Versay md. 82 (3 Ağustos 1914 Avusturya-Macaristan–Almanya sınırı, Almanya–Çekoslovakya sınırıdır) + md. 83 (Silezya parçasından vazgeçme); yürürlük günü, de-cs-1..3 ile aynı. Haatsch 1923-01-24'te ÇS'ye geçti: bu küçük fark 1920-1923 arasında hatta gösterilmiyor (kesinlik 10 km), BEYANLI YAKLAŞIKLIK."
+- `dayanak`a: Versay md. 82-83, https://avalon.law.yale.edu/imt/partiii.asp (okundu, 31.12.2026).
+
+Md. 83'teki yedi üyeli komisyon Polonya–Çekoslovakya hattı içindir; Almanya–Çekoslovakya hattının başlangıcını geciktirmez.
+Hat motor girdisidir: koşu 1231'e yetişmedi; düzeltme girdikten sonraki ilk tam koşuda görünür.
+Aynı tür açık uç başka yerlerde de olabilir (bir hattın devamı yok ya da geç başlıyor); öteki hatlar TARANMADI.
