@@ -44,7 +44,7 @@ window.EKOKUMA_HAVVA_AVRUPA2_1215 = [
   kesinlik:"yaklasik",
   kaynak:"OKUNAN: Feridun Emecen, 'Nakşa', TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/naksa",
   yayin_adayi:true,
-  ic_not:"Tek kaynak, yalniz yil (1537-1538); atlas '1537-11-01' gunu bu kaynakta yok (atlas gunu kaynaksiz kalir); ikinci kaynak okunamadi. Britannica (imzasiz) dukalik 1566'da Turklerce alindi der: dukalik sonu yaklasimi TDV'den (1566 Nasi) farkli vurgulanir, celiski degil. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Emecen, TDV İslâm Ansiklopedisi, Nakşa (daha önce okunmuş; 1537-1538 sefer, 1540 antlaşma) — 23.12 HAVVA teyit. Atlas günü 1537-11-01 kaynakta yok: gün teyitsiz (düzeltme adayı)." },
+  ic_not:"Tek kaynak, yalniz yil (1537-1538); atlas maddesi 31.12.2026'da yil hassasiyetine (1537-01-01) indirildi; ikinci kaynak okunamadi. Britannica (imzasiz) dukalik 1566'da Turklerce alindi der: dukalik sonu yaklasimi TDV'den (1566 Nasi) farkli vurgulanir, celiski degil. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Emecen, TDV İslâm Ansiklopedisi, Nakşa (daha önce okunmuş; 1537-1538 sefer, 1540 antlaşma) — 23.12 HAVVA teyit. Atlas günü 1537-11-01 kaynakta yok: gün teyitsiz (düzeltme adayı)." },
 { id:"sebep-sonuc-antakya-vasallik-1108", tur:"sebep-sonuc",
   baslik:"Bohemund neden Bizans imparatoruna Antakya için vasallık yemini etti?",
   olay:["1108-01-01|Bohemund, Antakya için Bizans imparatoruna vasallık yemini etmek zorunda kaldı"],
