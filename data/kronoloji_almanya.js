@@ -219,7 +219,7 @@ window.KRONOLOJI_ALMANYA = [
 
 { kimlik:"m-012071","toprak":false,  odak_yer:["Nürnberg","Augsburg"], t:"1608-05-14", devlet:"pfalz", b:"Protestan Birliği'nin kurulması", tur:"ittifak", onem:3, dunya:2, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["ittifak","din","pfalz","konu-diplomasi","konu-din"],
-  d:"Pfalz Elektörü V. Friedrich önderliğinde Protestan prensler Auhausen'de savunma amaçlı bir birlik kurdu. Bir yıl sonra Katolik Birlik'in (Katholische Liga) kurulmasına yol açan bu ittifak, imparatorluğu iki silahlı bloka böldü.",
+  d:"Pfalz Elektörü IV. Friedrich önderliğinde Protestan prensler Auhausen'de savunma amaçlı bir birlik kurdu. Bir yıl sonra Katolik Birlik'in (Katholische Liga) kurulmasına yol açan bu ittifak, imparatorluğu iki silahlı bloka böldü.",
   kaynak:"Wilson, Europe's Tragedy — Protestan Birliği'nin 14 Mayıs 1608 kuruluşu" },
 
 { kimlik:"m-012085","toprak":false,  odak_yer:["Münih"], t:"1609-07-10", devlet:"bavyera", b:"Katolik Birlik'in (Katholische Liga) kurulması", tur:"ittifak", onem:3, dunya:2, kapsam:"ic", yer_id:"", kapsam_genis:true,
@@ -524,10 +524,6 @@ window.KRONOLOJI_ALMANYA = [
   d:"Prusya ve müttefik Alman ordularının Sedan'da kuşattığı Fransız ordusu teslim oldu; İmparator III. Napolyon bizzat esir düştü. Yenilgi, Fransa'da İkinci İmparatorluğu devirdi ve Alman ordularının Paris'e ilerleyişinin önünü açtı.",
   kaynak:"Blackbourn — Sedan Muharebesi'nin 2 Eylül 1870 teslimiyeti", yer_kon:[49.7016,4.9438] },
 
-{ kimlik:"m-015972","toprak":true,  t:"1871-01-18", devlet:"almanya", b:"Alman İmparatorluğu'nun Versailles'de ilanı", tur:"kurulus", onem:5, dunya:5, kapsam:"ic", yer_id:"Paris", kapsam_genis:true,
-  etiket:["siyaset","hanedan","kurulus","alman-imparatorlugu","konu-siyasi","konu-hanedan"],
-  d:"Kuşatma altındaki Paris yakınındaki Versailles Sarayı'nın Aynalı Salonu'nda toplanan Alman prensler, Prusya Kralı I. Wilhelm'i \"Alman İmparatoru\" ilan etti. Sekiz asırlık dağınıklığın ardından ilk kez tek bir ulus devlette birleşen Almanya, Avrupa'nın güç dengesini kalıcı olarak değiştirdi.",
-  kaynak:"Blackbourn, History of Germany 1780-1918; devletler.js `almanya` künyesinin de kaydettiği 18 Ocak 1871 tarihi — standart ve tartışmasız", ic_not_ikiz:"IKIZ-3112: devletler.js 1871-01-18 «Alman İmparatorluğu ilan edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: AÇILDI/OKUNDU: DHM LeMO Jahreschronik 1871, https://www.dhm.de/lemo/jahreschronik/1871 — «Im Spiegelsaal des Schlosses von Versailles wird König Wilhelm I. von Preußen zum Deutschen Kaiser ausgerufen» (18 Ocak); TDV «Almanya»: «(18 Ocak 1871)»" },
 
 { kimlik:"m-015981","toprak":false,  odak_yer:["Berlin"], t:"1871-04-16", devlet:"almanya", b:"Alman İmparatorluğu Anayasası'nın kabulü", tur:"anayasa", onem:4, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["idari","siyaset","alman-imparatorlugu","islahat","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],
@@ -691,7 +687,7 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-017470","toprak":true,  t:"1919-06-28", devlet:"almanya", b:"Versay Antlaşması'nın imzalanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"Metz",
   etiket:["diplomasi","toprak-kayip","weimar-cumhuriyeti","konu-askeri","konu-diplomasi"],
   d:"Versay Sarayı'nın aynı Aynalı Salonu'nda (1871'deki imparatorluk ilanının tam tersi bir sahnede) imzalanan antlaşma, Almanya'ya savaş suçluluğunu kabul ettirdi, Alsace-Lorraine'i Fransa'ya iade ettirdi, sömürgelerini elinden aldı ve ağır tazminat yükümlülüğü getirdi. Antlaşmanın algılanan adaletsizliği, Weimar Cumhuriyeti'nin meşruiyet krizinin başlıca kaynaklarından biri oldu.",
-  kaynak:"Blackbourn — Versay Antlaşması'nın 28 Haziran 1919 imzası; Metz'in Fransa'ya iadesi yerlesimler.js'te aynı döneme (t:1919-06-28) denk düşüyor" },
+  kaynak:"Blackbourn — Versay Antlaşması'nın 28 Haziran 1919 imzası; Metz'in Fransa'ya iadesi yerlesimler.js'te aynı döneme (t:1919-06-28) denk düşüyor", odak_yer:["Versailles"], ic_not_odak:"ORTAAVRUPA-3112: antlaşma Versailles Sarayı'nda imzalandı" },
 
 { kimlik:"m-017490","toprak":false,  odak_yer:["Erfurt"], t:"1919-08-11", devlet:"almanya", b:"Weimar Anayasası'nın imzalanması", tur:"anayasa", onem:5, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["idari","siyaset","weimar-cumhuriyeti","islahat","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],
@@ -718,7 +714,7 @@ window.KRONOLOJI_ALMANYA = [
 
 { kimlik:"m-012185","toprak":true,  t:"1619-08-26", devlet:"pfalz", b:"Friedrich V'in Bohemya tacını kabulü — 'Kış Kralı'", tur:"hukumdar", onem:5, dunya:3, kapsam:"dis", 
   etiket:["hanedan","siyaset","din","pfalz","konu-siyasi","konu-hanedan","konu-din"],
-  d:"Pfalz Elektörü V. Friedrich, Habsburg'a isyan eden Bohemya Meclisi'nin sunduğu krallık tacını kabul ederek İmparator'a açıkça meydan okudu. Yalnızca bir kış süren saltanatı, ertesi yıl Beyaz Dağ'daki (Habsburg dosyasında işlenmiştir) yenilgiyle sona erdi; Friedrich hem Bohemya tacını hem de kalıtsal Pfalz topraklarını kaybederek ömrünün geri kalanını sürgünde geçirdi.",
+  d:"Pfalz Elektörü V. Friedrich, Habsburg'a isyan eden Bohemya Meclisi'nin sunduğu krallık tacını kabul ederek İmparator'a açıkça meydan okudu. Yalnızca bir kış süren saltanatı, ertesi yıl Beyaz Dağ'daki yenilgiyle sona erdi; Friedrich hem Bohemya tacını hem de kalıtsal Pfalz topraklarını kaybederek ömrünün geri kalanını sürgünde geçirdi.",
   kaynak:"Wilson, Europe's Tragedy — Friedrich V'in 26 Ağustos 1619 Bohemya tacını kabulü, 'Kış Kralı' (Winterkönig) lakabı", yer_id:"Prag" },
 
 { kimlik:"m-012218","toprak":true,  t:"1623-02-25", devlet:"pfalz", b:"Pfalz Elektörlüğü unvanının Bavyera'ya devri", tur:"bolunme", onem:5, dunya:3, kapsam:"ic", 

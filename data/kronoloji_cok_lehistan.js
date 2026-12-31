@@ -294,7 +294,7 @@ window.KRONOLOJI_COK_LEHISTAN = [
   devletler:["prusya", "fransa-cumhuriyet"], etiket:["isgal", "toprak", "konu-askeri", "konu-siyasi"],
   yer_id:"Varşova", ic_not_ham_gun:"28 Kasım 1806 (Gregoryen)", gun:"28 Kasım 1806",
   d:"Jena'dan sonra doğuya ilerleyen Napolyon ordusunun öncüsü Murat, Rus generali Bennigsen'in savaşmadan çekildiği Varşova'ya girdi ve Polonyalılarca coşkuyla karşılandı. Prusya'nın 1795'te aldığı Polonya toprakları Fransız işgaline geçti; Varşova Dukalığı ancak Temmuz 1807'de Tilsit'le doğdu.",
-  kaynak:"Fondation Napoléon, \"The events leading up to the Battle of Eylau\" zaman çizelgesi (napoleon.org) — sayfa açılamadı (401/403), arama özetinden okundu [özet]" },
+  kaynak:"Fondation Napoléon, \"The events leading up to the Battle of Eylau\" zaman çizelgesi (napoleon.org) — sayfa açılamadı (401/403), arama özetinden okundu [özet] · Norman Davies, God's Playground: A History of Poland, II (Oxford 1981)", taraflar:["prusya", "fransa-cumhuriyet", "varsova-dukaligi"], bolge_onem:4, ic_not_ikiz:"ORTAAVRUPA-3112, silinen ikiz: m-014533 1806-11-28 «Fransız ordusu Varşova'ya girer: Prusya yönetimi sona erer» (data/kronoloji_cok_senkron_0930.js)" },
 { kimlik:"m-008676","toprak":false,  t:"1370-11-17", b:"Anjou'lu Layoş (I. Lajos) Polonya kralı olarak taç giydi — Piast sonrası ilk kral", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],
   yer_id:"Krakov", gun:"17 Kasım 1370",

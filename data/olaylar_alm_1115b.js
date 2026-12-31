@@ -48,7 +48,7 @@ window.OLAYLAR_ALM1115B = [
   etiket:["toprak-kazanc","siyaset"],
   d:"İmparator III. Ferdinand 1646'da Bremen'e özgür imparatorluk şehri imtiyazlarını tanıdı; İsveç buna karşı çıktı ve 1666'da şehre silahla boyun eğdirmeye çalışıp başarısız oldu. Hannover seçmeni başpiskoposluğu alınca (1720) Bremen'i özgür şehir olarak tanıdı.",
   ic_not_d:"YALNIZ YIL teyitli. Künye bremen-sehri kronolojisi 1646-06-01 'Linz Diploması' diyor; bu gün okunamadı (verwaltungsschule.bremen.de PDF'i sıkıştırılmış akıştı, metin okunamadı) → YYYY-01-01 + yıl hassasiyeti, künye f ile aynı. Kaynaklar arasında tanıma yılı çelişkisi var: Catholic Encyclopedia 1731 (okunmadı), EB1911 1646/1720; pencere EB1911'e göre 1646'dan başlatılmıştır.",
-  kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bremen_(city), okundu): \"Bremen received the privileges of a free imperial city from the emperor Ferdinand III.\"; \"in 1666 attempted vainly to assert her claims over the city by arms\"; \"he recognized Bremen as a free city\" (1720) · hassasiyet: YIL" },
+  kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Bremen_(city), okundu): \"Bremen received the privileges of a free imperial city from the emperor Ferdinand III.\"; \"in 1666 attempted vainly to assert her claims over the city by arms\"; \"he recognized Bremen as a free city\" (1720) · hassasiyet: YIL", ic_not_ikiz:"ORTAAVRUPA-3112, silinen ikiz: m-025697 1646-06-01 «Linz Diploması: III. Ferdinand Bremen'i özgür imparatorluk şehri yapar.» (data/devletler.js)" },
 
 { taraflar: ["fransa-cumhuriyet", "bremen-sehri"], kimlik:"m-014611","toprak":true,  t:"1810-12-13", kesinlik:"gun", k:"siyaset", onem:3, dunya:2, kapsam:"dis",
   yer_id:"Bremen",
@@ -68,7 +68,7 @@ window.OLAYLAR_ALM1115B = [
   etiket:["toprak-kazanc","siyaset"],
   d:"Bremen'in Weser Ağızları departmanı merkezi olarak Fransız yönetiminde kalışı 1813'te sona erdi; şehir 1815'te Viyana Kongresi'nce bağımsızlığına kavuşturuldu ve Alman Konfederasyonu'na katıldı.",
   ic_not_d:"YALNIZ YIL teyitli; gün/ay okunmadı → YYYY-01-01 + yıl hassasiyeti.",
-  kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (okundu): \"From 1810 to 1813 was the capital of the department of the Mouths of the Weser\"; \"Restored to independence by the congress of Vienna in 1815\" · hassasiyet: YIL" },
+  kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Bremen (city)' (okundu): \"From 1810 to 1813 was the capital of the department of the Mouths of the Weser\"; \"Restored to independence by the congress of Vienna in 1815\" · hassasiyet: YIL · https://www.verwaltungsschule.bremen.de/sixcms/media.php/13/Die%20Geschichte%20Bremens.pdf", ic_not_ikiz:"ORTAAVRUPA-3112, silinen ikiz: m-026952 1813-01-01 «Fransız yönetimi sona erer; eski şehir hukuku geri verilir.» (data/devletler.js)" },
 
 // ---------------- A · Kassel (Hessen Landgraflığı) ----------------
 { taraflar: ["hessen-landgrafligi"], kimlik:"m-007417","toprak":true,  t:"1264-01-01", kesinlik:"yil", k:"kurulus", onem:3, dunya:1, kapsam:"dis",
