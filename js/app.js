@@ -16203,8 +16203,8 @@ function ekOkumaButonlariGuncelle(o) {
   // madde kutusunda AKORDEON gibi açılsın."* Emre'nin tarifi: *"ek okuma
   // satırlarına tıkladıkça o satıra has kısım büyüyecek, diğer kısım
   // küçülecek; tıklanan satır açılacak, gerisi kapanacak … ana açıklama ile
-  // 6 tane satır."* ⇒ Buton şeridi yerine KART BAŞINA bir satır; ana açıklama
-  // (`#ob-detay`) da akordeonun ilk satırı. Aşağıdaki tür döngüsü AYNEN duruyor
+  // 6 tane satır."* ⇒ Buton şeridi yerine KART BAŞINA bir satır (31 Aralık
+  // 2026'dan beri yalnız Ek okuma sekmesinde; açıklama Detay'da hep açık). Aşağıdaki tür döngüsü AYNEN duruyor
   // (hangi kart hangi türde — kural ① "yalnız kart VARSA" korunur); döngü
   // artık buton değil SATIR listesi topluyor, çizim `ekAkordeonKur`da.
   // 🆕 PAKET-UI4 (0050/H-0007) — kartvizit (künye · nasıl bilirdiniz · magazin)
@@ -16383,18 +16383,8 @@ var _EK_UST_KISA = {
 function _ekKategoriUstYazi(tur, ad) {
   return _EK_UST_KISA[tur] || String(ad == null ? tur : ad).toLocaleUpperCase("tr");
 }
-var _ekAkordeonAcik = -1;              // -1 = ana açıklama açık
+var _ekAkordeonAcik = -1;              // -1 = bütün satırlar kapalı
 function ekAkordeonKur(kutu, satirlar) {
-  var detay = document.getElementById("ob-detay");
-  // "📄 Açıklama" başlık satırı KALDIRILDI (Emre, 26 Kasım 2026: "gerek yok,
-  // kaldıralım yer açılsın"). Küçülmüş açıklama kendisine tıklanınca, açık
-  // ek okuma satırı yeniden tıklanınca geri açılır.
-  if (detay && !detay.getAttribute("data-ak-bagli")) {
-    detay.setAttribute("data-ak-bagli", "1");
-    detay.addEventListener("click", function () {
-      if (detay.classList.contains("ek-ak-kucuk")) _ekAkordeonAc(-1);
-    });
-  }
   kutu.classList.toggle("ek-akordeon", satirlar.length > 0);
   satirlar.forEach(function (s, i) {
     var bas = s.baslik || _ekSatirBasligi(s.tur, s.kart);   // PAKET-UI4: kartvizit satırı başlığını hazır getirir
@@ -16461,27 +16451,14 @@ function ekAkordeonKur(kutu, satirlar) {
     });
     kutu.appendChild(sat);
   });
-  // Üçüncü sekme (Ek okuma): ek okuma TÜRÜ olmayan satırlar (kartvizit/kişi) o sekmede gizlenir; sayı sekmeye yazılır.
-  var _ekSay = 0;
-  kutu.querySelectorAll(".ek-ak-satir").forEach(function (el) {
-    var ek = !!EKOKUMA_TUR[el.getAttribute("data-tur")];
-    el.classList.toggle("ek-ak-ekdisi", !ek);
-    if (ek) _ekSay++;
-  });
-  if (window.sekmeEkSayiGuncelle) window.sekmeEkSayiGuncelle(_ekSay);
+  // Satırların HEPSİ (kartvizit/kişi dahil) yalnız Ek okuma sekmesinde görünür; sayı sekmeye yazılır.
+  if (window.sekmeEkSayiGuncelle) window.sekmeEkSayiGuncelle(satirlar.length);
   _ekAkordeonAc(-1);
 }
 function _ekAkordeonAc(i) {
   _ekAkordeonAcik = i;
   var kutu = document.getElementById("ob-ekokuma-butonlar");
-  var detay = document.getElementById("ob-detay");
-  var anaBaslik = document.getElementById("ob-detay-baslik");
   var satirlar = kutu ? kutu.querySelectorAll(".ek-ak-satir") : [];
-  if (detay) detay.classList.toggle("ek-ak-kucuk", satirlar.length > 0 && i >= 0);
-  if (anaBaslik) {
-    anaBaslik.setAttribute("aria-expanded", i < 0 ? "true" : "false");
-    anaBaslik.classList.toggle("acik", i < 0);
-  }
   for (var n = 0; n < satirlar.length; n++) {
     var sat = satirlar[n], btn = sat.firstChild, gov = sat.lastChild, ac = (n === i);
     btn.setAttribute("aria-expanded", ac ? "true" : "false");
@@ -20433,6 +20410,8 @@ function enYakinOlayBul(gi) {
     }, 30);
   };
   window.sekmeDetayAc = function (tazelemeGerekmez) {
+    // Ek okuma zaten açık maddeyi izler: oradan dönünce tazelenmez (devlet maddesi Osmanlı maddesiyle ezilmesin).
+    if (durum === "ek") tazelemeGerekmez = true;
     durum = "detay"; uygula();
     if (tazelemeGerekmez) return;
     try {

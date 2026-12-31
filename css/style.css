@@ -2084,14 +2084,14 @@ html:has(#yanpanel.dar) #olay-detay { width: var(--panel-dar); }
 #yanpanel.sekme-detay:has(#olay-bilgi.gizli) #sekme-bos { display: block; }
 #yanpanel.sekme-liste #olay-akisi { flex: 1 1 0 !important; }
 /* ÜÇÜNCÜ SEKME — Ek okuma (Emre): Detay ile AYNI sütun alanı; açıklama/görsel gizlenir, yalnız ek okuma
-   kartları (21 tür rozetli kısa liste) kalır. Kart yoksa sekme gri (aria-disabled). */
+   satırları (kartlar + kartvizit/kişi) kalır; bu satırlar Detay sekmesinde görünmez. Kart yoksa sekme gri (aria-disabled). */
 #yanpanel.sekme-ek #olay-akisi { display: none !important; }
 #yanpanel.sekme-ek #olay-bilgi { display: block !important; flex: 1 1 0 !important; max-height: none !important; border-top: none !important; }
 #yanpanel.sekme-ek #olay-bilgi.gizli { display: none !important; }
 #yanpanel.sekme-ek:has(#olay-bilgi.gizli) #sekme-bos { display: block; }
 #yanpanel.sekme-ek #ob-ust, #yanpanel.sekme-ek #ob-ayni-gun, #yanpanel.sekme-ek #ob-yer-yok,
 #yanpanel.sekme-ek #ob-detay, #yanpanel.sekme-ek #ob-madde-gorsel, #yanpanel.sekme-ek #ob-ozel,
-#yanpanel.sekme-ek .ek-ak-satir.ek-ak-ekdisi { display: none !important; }
+#yanpanel.sekme-detay #ob-ekokuma-butonlar { display: none !important; }
 #sekme-ek-baslik { display: none; font: 700 13px/1.3 system-ui, sans-serif; color: #5c1020; padding: 2px 2px 6px; }
 #yanpanel.sekme-ek #sekme-ek-baslik { display: block; }
 #sekme-bar button.sekme-gri { opacity: .45; cursor: not-allowed; }
@@ -2477,9 +2477,8 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
 }
 .ob-ek-btn:hover { background: #ffe9a8; }
 
-/* 🆕 PAKET-UI2 (13 Eylül 2026) — 0035/H-0030, Emre'nin kararı: ek okumalar madde
-   kutusunda AKORDEON. Ana açıklama (#ob-detay) ilk satır; bir ek okuma açılınca
-   açıklama iki satıra KÜÇÜLÜR, öteki ek okumalar kapanır. (js/app.js ekAkordeonKur) */
+/* 🆕 PAKET-UI2 (13 Eylül 2026) — 0035/H-0030, Emre'nin kararı: ek okumalar
+   AKORDEON: bir ek okuma açılınca ötekiler kapanır. (js/app.js ekAkordeonKur) */
 #ob-ekokuma-butonlar.ek-akordeon { display: block; }
 .ek-ak-baslik {
   display: flex; gap: 6px; align-items: center;
@@ -2535,8 +2534,7 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
 .ek-ak-simge:hover::after, .ek-ak-baslik:focus-visible .ek-ak-simge::after {
   opacity: 1; visibility: visible; transition-delay: 0.05s, 0s;
 }
-.ek-ak-satir.acik > .ek-ak-baslik,
-#ob-detay-baslik.acik { background: #ffe9a8; }
+.ek-ak-satir.acik > .ek-ak-baslik { background: #ffe9a8; }
 .ek-ak-satir.acik > .ek-ak-baslik { border-radius: 6px 6px 0 0; }
 .ek-ak-govde {
   border: 1px solid var(--altin); border-top: none; border-radius: 0 0 6px 6px;
@@ -2547,12 +2545,6 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
 /* PAKET-UI4 — kartvizit satırları: gövdenin kendi kaydırması (46vh) yeter, iç kutu kaydırması yok */
 .ek-ak-govde .kv-nasil-bilirdiniz { max-height: none; overflow: visible; }
 .ek-ak-govde .kv-kunye > div { margin: 1px 0; }
-#ob-detay-baslik { margin-top: 7px; }
-#ob-detay-baslik + #ob-detay { margin-top: 4px; }
-#ob-detay.ek-ak-kucuk {
-  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
-  overflow: hidden; opacity: 0.72; cursor: pointer;
-}
 
 /* 🆕 PAKET-UI2 — antlaşma öncesi/sonrası kutusu (js/app.js antlasmaFarkiGoster) */
 .ob-antlasma .ant-dugmeler { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 5px; }
