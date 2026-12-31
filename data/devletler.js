@@ -5503,12 +5503,11 @@ window.DEVLETLER = [
   ]
 },
 { id:"maratha", ad:"Maratha Konfederasyonu", tur:"devlet", bolge:"guney-asya",
-  f:"1674-06-06", t:"1818-06-03", baskent:"Pune (Peşvalar dönemi)", harita:"maratha",
+  f:"1674-06-16", ic_not_f:"LAB2-3112: f 1674-06-06 → 1674-06-16; Cambridge History of India IV s. 259 ve Sarkar 1929 s. 214-215 (6 Haziran eski takvim).", t:"1818-06-03", baskent:"Pune (Peşvalar dönemi)", harita:"maratha",
   ozet:"Şivâcî'nin Bicapur ve Bâbürlülere karşı kurduğu Hindu krallığından doğan, sonradan Peşvalar önderliğinde gevşek bir konfederasyona dönüşen güç; üç Anglo-Maratha Savaşı sonunda İngiliz Doğu Hindistan Şirketi'ne yenildi. TDV'de ayrı madde yok; standart akademik kaynağa göre yazıldı.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
     { kimlik:"m-944103", odak_yer:["Burhânpûr","Asîrgarh"], t:"1760-01-01", kesinlik:"yil", tur:"toprak-kazanc", b:"Nimar (Burhanpur ve Asirgarh) antlaşmalarla Nizam'dan Peşva'ya geçti", ic_not_b:"(kaynak 1740-1760 aralığını verir; aralığın sonu)", kaynak:"Imperial Gazetteer of India, 1908, c. XIX, Nimar District", ic_not:"UÇ BEYANI: 1760, metindeki 1740-1760 antlaşma aralığının sonudur; yalnız yıl." },
-    { kimlik:"m-025852", odak_yer:["Pûne"], t:"1674-06-06", tur:"kurulus", b:"Şivâcî, Reygad'da kral olarak taç giydi" },
     { kimlik:"m-026005", odak_yer:["Pûne"], t:"1707-01-01", tur:"birlesme", b:"Evrengzîb'in ölümünden sonra Maratha gücü Peşvalar önderliğinde bir konfederasyona dönüştü" },
     { kimlik:"m-026295", odak_yer:["Pûne"], t:"1761-01-14", tur:"savas", b:"Üçüncü Panipat Savaşı'nda Afgan Ahmed Şah Dürrânî'ye ağır yenilgi aldı" },
     { kimlik:"m-026749", odak_yer:["Delhi"], t:"1803-09-11", tur:"savas", b:"İkinci Anglo-Maratha Savaşı'nda Delhi'yi İngilizlere kaybetti", kaynak:"W. Thorn, Memoir of the War in India conducted by General Lord Lake (London 1818; archive.org in.ernet.dli.2015.54982, okundu): Delhi Muharebesi 11 Eylül 1803, şehrin ve kalelerin boşaltılması hemen ardından; ordu 14 Eylül'de Cemne'yi geçti · Cambridge History of India V (1929): Eylül 1803", ic_not:"1803-01-01 → 1803-09-11 (#718)" },
