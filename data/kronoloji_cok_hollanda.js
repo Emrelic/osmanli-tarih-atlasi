@@ -279,7 +279,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
   devlet:"avusturya-hollandasi", devletler:["avusturya-hollandasi","hollanda"], yer_id:"Anvers (Antwerpen)",
   gun:"15 Kasım 1715",
   d:"15 Kasım 1715'te Anvers'te imzalanan Üçüncü Bariyer Antlaşması, Avusturya Hollandası'ndaki Namur, Tournai, Ypres, Menen, Veurne, Warneton ve Dendermonde'de Hollanda garnizonlarını güvenceye aldı ve masrafını Avusturya Hollandası'na yükledi.",
-  kaynak:"Britannica «Barrier Treaty»; Wikipedia «Barrier Treaties» · ikincil kaynak", odak_yer:["Anvers (Antwerpen)","Brüksel"] },
+  kaynak:"Britannica «Barrier Treaty»; Wikipedia «Barrier Treaties» · ikincil kaynak" },
 
 { odak_yer:["Brüksel"], kimlik:"m-014114",yer_id:"Hoogstraten",  t:"1789-10-24", b:"Brabant Devrimi başladı — Avusturya Hollandası'nda ayaklanma", tur:"isyan",
   onem:3, dunya:2, kapsam:"dis", etiket:["isyan","konu-siyasi","benelux"],
@@ -325,7 +325,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
 
 { kimlik:"m-018105","toprak":true,  t:"1940-05-28", b:"Belçika ordusu teslim oldu", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
-  devlet:"belcika", devletler:["belcika","almanya"], yer_id:"Brüksel",
+  devlet:"belcika", devletler:["belcika","almanya"], yer_id:"",
   gun:"28 Mayıs 1940",
   d:"III. Leopold 28 Mayıs 1940'ta Belçika ordusunun kayıtsız şartsız teslim olduğunu bildirdi; hükûmet sürgüne gitmeyi seçti. Belçika 1944 sonbaharına dek Alman askerî yönetimi altında kaldı.",
   kaynak:"Britannica «Belgium — World War II»; Wikipedia «Belgian Campaign» · ikincil kaynak · USHMM, «Belgium surrenders on May 28»" },
@@ -415,7 +415,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
   devlet:"hollanda-kontlugu", devletler:["hollanda-kontlugu","burgonya"], yer_id:"Dordrecht",
   gun:"3 Temmuz 1428",
   d:"3 Temmuz 1428 Delft Antlaşması'yla Wittelsbach'lı Jacoba, Burgonya Dükü Philip'i Hollanda, Zeeland ve Hainaut'nun naibi ve varisi olarak tanıdı, unvanlarını korudu; 1433'te devir tamamlandı.",
-  kaynak:"Britannica «Jacqueline of Bavaria»; Wikipedia «Jacqueline, Countess of Hainaut» · ikincil", odak_yer:["Dordrecht","Haarlem"] },
+  kaynak:"Britannica «Jacqueline of Bavaria»; Wikipedia «Jacqueline, Countess of Hainaut» · ikincil" },
 
 { kimlik:"m-010343","toprak":false,  t:"1500-02-24", b:"Gent'te V. Karl doğdu", tur:"hukumdar",
   onem:3, dunya:2, kapsam:"dis", etiket:["hukumdar","konu-siyasi","benelux"],

@@ -224,11 +224,11 @@ window.OLAYLAR_EK8 = [
    "🤝"
   ]
  },
- { "taraflar": ["sammar"], "kimlik":"m-015203","toprak":true, "bolge": 3, 
+ { "taraflar": ["sammar", "hail-ibn-ali"], "kimlik":"m-015203","toprak":true, "bolge": 3, 
   "t": "1835-01-01",
   "b": "Abdullah b. Reşîd Hâil emirliğini ele geçirdi — Şammar (Reşîdî) hânedanının kuruluşu",
   "tur": "kurulus",
-  "onem": 2,
+  "onem": 5,
   "dunya": 1,
   "kapsam": "dis",
   "etiket": [
@@ -239,6 +239,7 @@ window.OLAYLAR_EK8 = [
   ],
   "yer_id": "Hâil",
   "d": "1818'de Mehmed Ali Paşa kuvvetlerinin Dir'iyye'yi düşürmesiyle Cebelişemmer bölgesi Suûdî hâkimiyetinden çıktı ve emirlik İbn Ali ailesinin elinde kaldı. Osmanlı hâkimiyetinin yeniden tesisini destekleyen Abdullah b. Reşîd, kardeşi Ubeyd ile birlikte İbn Ali ailesine karşı giriştiği mücadeleyi 1835'te kazanarak Hâil emirliğini ele geçirdi ve Reşîdî hânedanının hâkimiyetini kurdu. Hâil, Mezopotamya-Hicaz ticaret ve hac yolu üzerindeki konumuyla Reşîdîlerin 1921'e kadar sürecek Cebelişemmer hâkimiyetinin merkezi oldu.", "ic_not_d": "TDV kaynağı yalnız yılı veriyor, gün belirtmiyor.  VERİ NOTU: data/yerlesimler.js'teki Hâil kaydı bu değişimi 1836-01-01 olarak taşıyor (1 yıl fark) — Değişmez 2 senkronu için yerleşim tarihinin 1835-01-01'e çekilmesi gerekir; bu düzeltme Yerleşim/Entegrasyon oturumuna aittir, benim yetkim dışında.",
+  "ic_not_onem": "onem 2→5 (01.01.2027): birleşen kronoloji ikizi onem 5 taşıyordu (fark 3); madde Şammar (Reşîdî) Emirliği'nin kuruluşudur, kendi devleti için en yüksek ağırlık. dunya 1 korundu.",
   "kaynak": "residiler"
  },
  { "taraflar": ["osmanli","fransa"], kimlik:"m-017579","toprak":true,  onem:5, dunya:4, bolge_onem:5, puan_s:"v2", tur:"antlasma","kapsam": "ic", 

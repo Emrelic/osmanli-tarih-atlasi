@@ -1,0 +1,48 @@
+madde	kimlik	dosyalar	yapilan	durum	aciklama
+aa1	m-024046	devletler.js	kunye kalir; onem 4, dunya 3, kapsam dis, taraflar [kibris-krallik, memluk], yer_id Iskenderiye ve ic_not_d (TDV niteleme beyani) silinen kronoloji ikizinden (m-008618) tasindi	uygulandi	kunye d/kaynak zaten zenginlesmisti; kronoloji kaydini geri getirmek yerine kunyeyi tamamlamak daha temiz
+aa1	m-024124	devletler.js	onem 3, dunya 1, kapsam dis, taraflar [taceddin, burhaneddin] tasindi	uygulandi	silinenin yer_id bos idi; odak Amasya+Tokat zaten var
+aa1	m-023747	devletler.js	onem 3, dunya 1, kapsam dis, taraflar [pervane, trabzon-rum], yer_id Trabzon tasindi	uygulandi
+aa1	m-023761	devletler.js	onem 3, dunya 1, kapsam dis, taraflar [pervane], yer_id Sinop tasindi	uygulandi
+aa1	(tarama)	uyg_sonuc_aa.tsv	kalan devletler.js kunyesi olan butun satirlar tarandi	uygulandi	yalniz bu 4 satir kunye-kalan; dordunde de artik onem/dunya/taraflar var
+aa2	m-024046	devletler.js	taraflar kibris-krallik + memluk	uygulandi	aa1 ile ayni islem
+aa2	m-010582	kronoloji_anadolu.js	taraflar dulkadir, osmanli + memluk	uygulandi
+aa2	m-024124	devletler.js	taraflar taceddin + burhaneddin	uygulandi
+aa2	m-023747	devletler.js	taraflar pervane + trabzon-rum	uygulandi
+aa2	m-015203	olaylar_ek8.js	taraflar sammar + hail-ibn-ali	uygulandi
+aa2	m-039272 -> m-018299	kronoloji_sinir_halef_1923_2000.js	taraflar: Fransa Kralligi id'si (fransa) fransa-cumhuriyet ile degistirildi, ingiltere eklendi (etiket de)	uygulandi	m-039272 aa9'da m-018299'a birlestirildi; taraflar kalana yazildi. Butun id'ler devletler.js'te Grep ile dogrulandi
+aa3	m-009274	kronoloji_cok_senkron_0930.js	odak_yer [Ihtiman, Amasya]; d'ye Mehmed Celebi'nin Fetret merkezi Amasya'nin tek hukumdarliga baglandigi cumlesi	uygulandi	silinen kunye m-024380'in odak_yer'i Amasya idi
+aa3	m-599002	olaylar_2s_0919.js	odak_yer [Erzurum, Pasinler (Hasankale), Askale]; d'de Pasinler ve Askale adlari	uygulandi	yerlesim adlari yerlesimler_ek28/ek29 ile ayni yazim
+aa3	yer_yama.js (m-014249 -> m-014252)	yer_yama.js	anahtar olaylar_lab19_2s.js + kalanin basligina cevrildi, not'a beyan	uygulandi	kalan kendi yer_id'si Katif'i tasir; yama_uygula yer_id varsa yazmaz
+aa3	yer_yama_memluk.js (m-010581 -> m-010582)	yer_yama_memluk.js	anahtar kronoloji_anadolu.js + kalanin basligina cevrildi, not'a beyan	uygulandi	yer_yama_anadolu.js ayni anahtara Turnadag noktasi verir (farkli hukum; yama_uygula ozgulluge gore cozer, kalan zaten yer_kon tasir)
+aa4	m-599002	olaylar_2s_0919.js	d: Erzurum/Pasinler/Askale'nin kimde oldugu acik degil cumlesi geri geldi; baslikla celisen Cobaniler-yonetimi-aldi cumlesi (yalniz okunmamis Sumer'e dayaniyordu) cikti; Sumer 1970 atfi cikti	uygulandi
+aa5	m-991053	kronoloji_sinir_ortadogu.js	kara harekati 23 -> 24 Subat; globalsecurity yerine Office of the Historian (history.state.gov, Gulf War 1991; 01.01.2027 okundu: «The land campaign that began on February 24»); ic_not'a beyan	uygulandi	resmi metin goruldu, borc gerekmedi
+aa6	m-013627	kronoloji_arabistan.js	kaynak: kunye alintisi yerine TDV «Umman» (uman, umman kunyesinin dayanagi); ic_not_d'ye gun kunyeden beyani	uygulandi	gun (10 Haziran) kaynakta okunmadi -> borc
+aa6	m-014819	kronoloji_arabistan.js	kaynak: kunye alintisi yerine TDV «Lahsa» (benihalid kunyesinin dayanagi) + beyan	uygulandi	TDV 403, yeniden okunamadi -> borc
+aa6	m-015075	kronoloji_arabistan.js	kaynak: kunye alintisi yerine TDV «Lahsa» + TEYITSIZ beyani	bakilmali	tek dayanak silinen kunyeydi; TDV 403 -> borc
+aa6	m-014252	olaylar_lab19_2s.js	kaynaktan benihalid kunye alintisi cikti (kunyenin dayanagi TDV lahsa zaten kaynakta)	uygulandi
+aa7	m-014252	olaylar_lab19_2s.js	onem 2 -> 5, ic_not_onem gerekce: Beni Halid emirliginin ilk tasfiyesi (benihalid icin en yuksek agirlik); dunya 1 korundu	uygulandi
+aa7	m-015203	olaylar_ek8.js	onem 2 -> 5, ic_not_onem gerekce: Sammar (Residi) Emirligi'nin kurulusu; dunya 1 korundu	uygulandi
+aa8	m-018660	kronoloji_sinir_halef_1923_2000.js	countryreports atfi ve yalniz ondan gelen 254 km2 cumlesi cikti	uygulandi	borc: yuzolcumu akademik kaynakla
+aa8	m-991052	kronoloji_sinir_ortadogu.js	globalsecurity yerine Office of the Historian («On August 28, Iraq declared that Kuwait had become its nineteenth province»); 28 Agustos kaldi	uygulandi	resmi kaynakla teyitli
+aa8	m-991053	kronoloji_sinir_ortadogu.js	globalsecurity cikti (aa5)	uygulandi
+aa8	m-018682	kronoloji_sinir_halef_1923_2000.js	uca.edu atfi ve yalniz ondan gelen «Urdun destekli» cikti	uygulandi	borc: Urdun destegi akademik kaynakla
+aa9	m-018512	kronoloji_sinir_halef_1923_2000.js	d'den «Library of Congress'e gore» cikti; 17/15 Nisan celiskisiz yeniden yazildi (Nisan ortasi cikis, 17 Nisan Tahliye/Bagimsizlik Gunu); celiski ic_not'ta zaten var	uygulandi	ayni kayitta taraflar'daki "fransa" (Fransa Kralligi) 1946 icin yanlis id; bu maddenin kapsami disinda, dokunulmadi
+aa9	Gazze/Han Yunus/Refah notu	yerlesimler.js, yerlesimler_ek28.js	«(devletler.js m-232332)» -> «(kronoloji_sinir_halef_1923_2000.js m-232332)» (3 yer)	uygulandi	m-232332 kronoloji_sinir_halef_1923_2000.js'te
+aa9	m-018299 + m-039272	kronoloji_sinir_halef_1923_2000.js, kronoloji_cok_fransa_c.js	IKIZ: ayni olay (22 Kasim 1943 Lubnan bagimsizligi). Kalan m-018299 (kronoloji_sinir, evren, toprak:true); m-039272 silindi. Aktarilan: 8 Kasim Meclis karari, ic/dis (Ingiliz) baski, serbest birakma; TDV Lubnan+Beyrut ve MJP atiflari; odak_yer Beyrut; ic_not_d'ye cift teyit; onem 3->5 (fark 2, Lubnan Cumhuriyeti'nin kurulusu; ic_not_onem), dunya 2 korundu	uygulandi	m-039272'yi elle yazilan dosyalarda anan baska yer yok; uretilmis kronoloji_sira.json'da geciyor (dokunulmadi)
+ba1-a	m-008328	kronoloji_sinir_avrupa_bati.js	New Advent atfi ve yalniz ona dayanan «Pisa, Lucca'nin Floransa'ya satilmasina tepki olarak sehri isgal etti» cumlesi cikti	uygulandi	kalan dayanak Meek 1980
+ba1-a	m-010857	kronoloji_sinir_benelux.js	New Advent atfi cikti	uygulandi	kalan kaynak Wikipedia + «ikincil kaynak»; madde zaten zayif dayanakli (ic_not_d tek kaynak beyanli) -> borc
+ba1-b	m-018518	kronoloji_sinir_halef_1923_2000.js	odak_yer [Roma, Ravenna] kaldirildi (eski hali: alan yok)	uygulandi	Ravenna o gun kirilir ama butun Italyan sehirleri gibi; d «butun sehirleri» diyor, Ravenna'nin ozel yeri yok
+ba1-b	m-009601	kronoloji_sinir_italya_1115b.js	odak_yer [Urbino, Rimini, Roma] kaldirildi	uygulandi	Rimini ve Roma'da 1443-04-25 kirilmasi yok (yerlesim kaydi olculdu)
+ba1-b	m-009447	kronoloji_cok_hollanda.js	odak_yer [Dordrecht, Haarlem] kaldirildi	uygulandi	Haarlem kirilma yeri degil; yer_id Dordrecht duruyor
+ba1-b	m-013826	olaylar_gezginler.js	yer_id Sydney kaldirildi (eski hali: alan yok)	uygulandi	1770'te Sydney yok; o gun Sydney yerlesiminde kirilma yok
+ba1-b	m-007710	kronoloji_italya.js	yer_id Pisa -> "" (eski hali)	uygulandi	Meloria deniz savasi; Pisa'da o gun kirilma yok
+ba1-b	m-038876	kronoloji_ingiltere_birlesik2.js	yer_id Mons -> "" (eski hali)	uygulandi	Malplaquet; Mons'ta 1709-09-11 kirilmasi yok (Mons Ekim'de dustu)
+ba1-b	m-013246	kronoloji_cok_hollanda.js	odak_yer [Anvers, Bruksel] kaldirildi	uygulandi	Bariyer Antlasmasi gunu iki yerde de kirilma yok
+ba1-b	m-013304	kronoloji_italya.js	odak_yer [Torino, Chambery] kaldirildi (eski hali: alan yok)	uygulandi	Torino 1720-08-02'de kirilir ama kalan zaten Torino'ya bakiyordu; Chambery'de kirilma yok
+ba1-b	m-016514	kronoloji_dogu_afrika.js	yer_id Adua -> "" (eski hali)	uygulandi	Adua'da 1896-03-01 kirilmasi yok (savas yeri; kural yalniz kirilma yeri icin)
+ba1-b	m-018105	kronoloji_cok_hollanda.js	yer_id Bruksel -> "" (eski hali)	uygulandi	Bruksel kirilmasi 1940-05-17, teslim gunu 05-28 degil
+ba1-b	m-007747	kronoloji_sinir_benelux.js	yer_kon Limbourg + ic_not_odak korundu	uygulandi	gercek kirilma: Worringen sonrasi Limburg Dukaligi Brabant'a gecti; Limbourg dukaligin merkezi
+ba1-b	m-008788, m-009955, m-012780, m-008328, m-009180	-	uyg_sonuc_ba1.tsv odak_yer eklendi diyor ama veride degisiklik yok (commit 78833ff14f diff'i olculdu)	zaten	geri alinacak bir sey yok; kayit metni yaniltici
+ba1-c	m-007743	kronoloji_italya_sehir.js	t 1287-01-01 -> 1287-01-02 (eski hali); ic_not yeniden yazildi	uygulandi	ayni gun baska Siena maddesi yok; ama uretilmis kaynakca.js (t+b anahtari) 1287-01-02'ye bagli; gun yine yalniz yil teyitli
+ba1-d	m-008995 + m-008996	kronoloji_sinir_avrupa_bati.js, kronoloji_italya.js, yerlesimler_once1281_yt_avrupa.js	IKIZ birlestirildi: kalan m-008995 (kronoloji_sinir, evren, toprak:true), m-008996 silindi. Aktarilan: Wenzel'e odenen meblag, hanedanliga gecis, 1402'ye kadar en guclu devlet; DBI URL + «L'11 maggio 1395» alintisi; ic_not (tek kaynak, birlesme). Puan farki 1, onem 4 korundu. yerlesimler_once1281 notundaki «m-008995/m-008996» -> «m-008995»	uygulandi	uretilmis paket dosyalarinda m-008996 kalir (paketle yenile gerekir)
+ba1-e	(tarama)	uyg_sonuc_ba1.tsv	ba1 ikiz satirlarinda kalan kimliklerin hicbiri artik devletler.js'te degil (m-007743, m-008517, m-008996, m-009312 onceki turda tersine cevrilmisti)	temiz	kunye-kalan puansiz/tarafsiz satir 0

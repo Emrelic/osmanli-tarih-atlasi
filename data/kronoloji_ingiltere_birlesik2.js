@@ -17,7 +17,7 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 
 { taraflar: ["ingiltere", "fransa", "ispanya","hollanda"], kimlik:"m-038876","toprak":true,  t:"1709-09-11", b:"Malplaquet Savaşı — müttefik 'Pirus zaferi'", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri"],
-  yer_id:"Mons",
+  yer_id:"",
   d:"Marlborough ve Eugene Malplaquet'te Fransız ordusunu yenip Mons'u aldı, ancak çok ağır kayıp verdiklerinden Paris üzerine yürüyemediler. Savaş stratejik olarak Fransa lehine sayılır. Savaş Hainaut'ta Mons yakınında, Tournai'nin 3 Eylül'de düşmesinden sonra yapıldı; Mons Ekim'de müttefik eline geçti.",
   kaynak:"National Army Museum, «War of the Spanish Succession» https://www.nam.ac.uk/explore/spanish-succession — «Malplaquet, 11 September 1709»; müttefikler Mons'u aldı ama kayıplar yüzünden Paris'e yürüyemedi, «a strategic victory for France»",
   ic_not:"Gün tek kaynakta okundu; kıta tarihi (Gregoryen)." },
