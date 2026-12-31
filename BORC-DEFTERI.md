@@ -4361,3 +4361,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-162 (01.01.2027, HAVVA, harita gezisi): m-023654 (Mora baronluğu): baronluğun sonu 1300 mü, 1380'ler mi? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-163 (01.01.2027, HAVVA, harita gezisi): m-024606 ve m-024627 (Müşa'şa'): Mevlâ Ali bir maddede 1457'de ölüyor, ötekinde 1461'de babasının yerine geçiyor; hangisi yanlış? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-164 (01.01.2027, HAVVA, harita gezisi): m-023881 (Çobânîler): madde günü 1342-01-01, metin Ağustos 1342 diyor. Gün için dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-165 (01.01.2027, HAVVA, harita gezisi): m-023591 (Kudüs Krallığı): madde krallığın sonunu 14 Temmuz 1291 veriyor, veride Beyrut ve Tartus 22 Temmuz'a dek Haçlı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-166 (01.01.2027, HAVVA, harita gezisi): m-952003 (Tartus'un boşaltılması): madde 3 Ağustos 1291, veri 22 Temmuz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-167 (01.01.2027, HAVVA, harita gezisi): m-023884 ve m-008333 (Hama Eyyûbîleri): emirliğin sonu 741/1341 olabilir, atlas 1342 diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-168 (01.01.2027, HAVVA, harita gezisi): m-026331 (Zâhir el-Ömer): Şam valisi Osman Paşa'ya karşı zafer 1771 olabilir, atlas 1765 diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-169 (01.01.2027, HAVVA, harita gezisi): Huzistan 1722 (Müşa'şa', data/devletler.js:19078): madde "Osmanlılarca ilhak edildi" diyor, veride Havîza 1508'den 1736'ya dek Safevî. Metin mi veri mi yanlış? Dış kaynak denenmedi.
