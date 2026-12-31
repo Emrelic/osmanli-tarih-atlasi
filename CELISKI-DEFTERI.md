@@ -2997,3 +2997,6 @@ TDV «Kırım»: 1774'te bağımsız hanlık Kırım yarımadası ile Bug-Kuban 
 
 ## Ç-ANAPA-INSA — Anapa Kalesi ne zaman yapıldı (31 Aralık 2026, KIRIM-CERKEZ-3112)
 TDV «Anapa» (C. Fedakar): karar Kırım'ın ilhakından (1783) sonra; inşaat «1783-1786 yıllarında malî sıkıntı yüzünden zaman zaman duraklasa da… büyük ölçüde tamamlandı» (başlangıç yılı yazılmaz) · TDV «Çerkezler»: 1783 ilhakı ve 1784 Vladikafkas «üzerine» · M. Koçyiğit Türk, MAKÜ SBE Dergisi 41 (2025), s. 45-65 (Kushhabiev 2015, s. 95'ten): 1781-1782 · C. Fedakar'ın kitap adı «Anapa Kalesi (1781-1801)» (kitap okunmadı). Seçilen: TDV, 1783 (yıl). 1781 tek okunmuş kaynakta; ikinci bağımsız kaynak çıkarsa yeniden bakılır. KAPANDI.
+
+## Ç-LAB-3112-1 — Abdülazîz'in Hicaz kralı ilanı: 8 mi 10 Ocak 1926 (31 Aralık 2026, DUZELT-LAB-3112)
+Atlas m-029418: 8 Ocak (dayanağı kayıtta yok) · TDV «Abdülazîz b. Suûd» (m-017800 ve m-029418'deki alıntı; sayfa bu turda 403, okunmadı): 10 Ocak. Hakem kaynak aranmadı. `t` 8 Ocak'ta kaldı, okura yalnız «Ocak 1926» gösterilir (kesinlik ay); m-017800'ün metni 10 Ocak der. AÇIK.

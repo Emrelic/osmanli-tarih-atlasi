@@ -23,7 +23,7 @@ window.OLAYLAR_EK16 = [
   gun:"1308", ic_not_gun:"TDV yıl verir, gün vermez",
   yer:"Aydın, Ayasuluk (Selçuk), Tire, Birgi, Kuşadası, Söke",
   yer_id:"Aydın", kisiler:"Mübârizüddin Gazi Mehmed Bey",
-  d:"TDV'nin Aydınoğulları maddesine göre Mübârizüddin Gazi Mehmed Bey, Germiyanoğulları uç beyi Sâsâ Bey'den bu bölgeyi alarak 1308'de Aydın-ili'nde hâkim oldu; İzmir'in Müslüman kesimini Ayasuluk (Selçuk), Tire ve Bodemya ile birlikte fethetti. Ayasuluk'u donanma üssü yaptı ve ele geçirdiği toprakları beş oğlu arasında paylaştırdı — beylik sonraki on yıllarda özellikle oğlu Umur Bey döneminde Ege denizciliğinde belirleyici güç hâline gelecektir.",
+  d:"Mübârizüddin Gazi Mehmed Bey, Germiyanoğulları uç beyi Sâsâ Bey'den bu bölgeyi alarak 1308'de Aydın-ili'nde hâkim oldu; İzmir'in Müslüman kesimini Ayasuluk (Selçuk), Tire ve Bodemya ile birlikte fethetti. Ayasuluk'u donanma üssü yaptı ve ele geçirdiği toprakları beş oğlu arasında paylaştırdı — beylik sonraki on yıllarda özellikle oğlu Umur Bey döneminde Ege denizciliğinde belirleyici güç hâline gelecektir.", ic_not_d:"LAB-3112 d’den taşındı: TDV'nin Aydınoğulları maddesine göre",
   kaynak:"aydinogullari", duygu:["👑","⚓"] },
 
 { kimlik:"m-007961", ic_not_umit_3012:"Gün arandı, bulunamadı (30.12.2026); TDV okunacak.","toprak":true,  onem:5, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"dis", bolge:4, t:"1308-01-01", k:"siyaset", etiket:["siyaset","konu-siyasi"],
@@ -72,8 +72,8 @@ window.OLAYLAR_EK16 = [
   kapsam:"dis", onem:3, b:"Çelebi Mehmed Ilgaz'a kadar ilerledi — Bolu yöresi Osmanlı'da",
   gun:"1416-17", ic_not_gun:"Albayrak 2018 s.94: 1416-17; gün yok. Bolu için EN GEÇ uç (BEYANLI)",
   yer:"Bolu, Mudurnu, Konurapa (Düzce), Akçakoca, Karadeniz Ereğli, Devrek", yer_id:"Bolu", odak_yer:["Bolu"], taraflar:["osmanli","candar"], kisiler:"Çelebi Mehmed, İsfendiyar Bey, Kasım Bey",
-  d:"Fetret Devri'nde Candaroğulları'na geçen Bolu yöresi Çelebi Mehmed zamanında yeniden Osmanlı idaresine girdi. Mehmed 1416-17'de Candaroğlu topraklarını ikiye bölüp Ilgaz Dağları'na kadarını kendine bağladı. Bolu'nun hangi yıl geri alındığı kesin bilinmiyor; bu tarih en geç sınırdır.",
-  ic_not_d:"TDV «Bolu» (KASA okudu): yıl yok · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050 · M. Albayrak, SKAD 4/7 (2018) s.93-94 · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92",
+  d:"Fetret Devri'nde Candaroğulları'na geçen Bolu yöresi Çelebi Mehmed zamanında yeniden Osmanlı idaresine girdi. Mehmed 1416-17'de Candaroğlu topraklarını ikiye bölüp Ilgaz Dağları'na kadarını kendine bağladı.",
+  ic_not_d:"TDV «Bolu» (KASA okudu): yıl yok · S. Döğüş, Gaziantep Ü. SBD 13/4 (2014) s.1050 · M. Albayrak, SKAD 4/7 (2018) s.93-94 · Ü. Katırancı, Van YYÜ SBED 55 (2022) s.91-92 · LAB-3112 d’den taşındı: Bolu'nun hangi yıl geri alındığı kesin bilinmiyor; bu tarih en geç sınırdır.",
   kaynak:"S. Döğüş, Osmanlı-Candaroğulları İlişkileri, Gaziantep Ü. SBD 13/4 (2014); M. Albayrak, SKAD 4/7 (2018); TDV «Bolu»", duygu:["⚔️"] },
 
 // UYGULA-OLAYLAR-0930 · UYGULA-YERLESIM-0930'ın yatay bildirimi (M-5608 B): Erzincan/Kemah

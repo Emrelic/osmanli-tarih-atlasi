@@ -322,11 +322,11 @@ window.KRONOLOJI_COK_LIBYA = [
   gun:"23 Ekim 1911",
   ic_not_d:"trablusgarp-ocagi künyesi 1911-10-09'da bitiyor; taraf italya yazıldı." },
 
-{ kimlik:"m-016821","toprak":false,  t:"1912-01-01", b:"Senûsî ihvanı Bingazi'ye saldırdı — İtalyanlar zor durumda kaldı", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-016821","toprak":false,  t:"1912-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Mart 1912 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1912-01-01 → 1912-03-01; dayanak: Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak · LAB-3112c (sayfa görülmedi, geri dönüş): t 1912-03-01 → 1912-01-01 (eski yıl günü); aday: Mart 1912; TDV/senusi-ahmed-serif denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\"", kesinlik:"yil", b:"Senûsî ihvanı Bingazi'ye saldırdı — İtalyanlar zor durumda kaldı", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Bingazi", taraflar:["senusi","italya"],
   d:"Ahmed Şerîf'in cihad çağrısıyla toplanan ve Osmanlı subaylarınca eğitilen Senûsî ihvanı İtalyan işgalindeki Bingazi'ye saldırdı. Aynı dönemde Enver Bey kumandasındaki birlikler Derne'ye büyük bir saldırı düzenledi. İtalyanlar kıyı şeridine hapsolmuş durumdaydı.",
   kaynak:"TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\"",
-  gun:"Mart 1912 (TDV gün vermez)" },
+  gun:"1912" },
 
 { kimlik:"m-016849","toprak":true,  t:"1912-10-15", b:"Padişah fermanıyla Trablusgarp ve Bingazi'ye kâğıt üzerinde muhtariyet verildi", tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyasi","konu-siyasi","konu-diplomasi"], yer_id:"Trablus", taraflar:["italya"],
@@ -347,11 +347,11 @@ window.KRONOLOJI_COK_LIBYA = [
   gun:"16 Mayıs 1913",
   ic_not_d:"Savaşın yeri TDV'de yok; yer_id boş. · ODAK: Berka cephesi — odak bölge temsilidir (TDV olay yerini şehir adıyla vermez)" },
 
-{ kimlik:"m-016942","toprak":true,  t:"1914-01-01", b:"İtalyanlar Fizan'a girdi — kısa süre sonra geri çekildiler", tur:"isgal", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-016942","toprak":true,  t:"1914-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Ağustos 1914 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1914-01-01 → 1914-08-01; dayanak: Ağustos 1914’te girebildiler · LAB-3112c (sayfa görülmedi, geri dönüş): t 1914-08-01 → 1914-01-01 (eski yıl günü); aday: Ağustos 1914; TDV/fizan denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `fizan`: \"İtalyanlar Trablusgarp’ı ele geçirmekle beraber Fizan’a ancak Ağustos 1914’te girebildiler; fakat Senûsî direnişi ve I. Dünya Savaşı yüzünden geri çekilmek zorunda kaldılar\" · LAB-3112e: teyitsiz ay (Ağustos) d'den çıkarıldı", kesinlik:"yil", b:"İtalyanlar Fizan'a girdi — kısa süre sonra geri çekildiler", tur:"isgal", onem:3, dunya:1, kapsam:"dis",
   etiket:["isgal","konu-askeri"], yer_id:"Murzuk (Fizan)", taraflar:["italya","senusi"],
-  d:"Trablusgarp kıyılarını ele geçiren İtalyanlar Fizan'a ancak Ağustos 1914'te girebildi. Senûsî direnişi ve Birinci Dünya Savaşı yüzünden kısa sürede geri çekilmek zorunda kaldılar; Eylül 1914-Nisan 1915 arasında Trablusgarp çevresi ve Fizan'dan püskürtüldüler. Fizan ancak 1930'da yeniden işgal edildi.",
+  d:"Trablusgarp kıyılarını ele geçiren İtalyanlar Fizan'a ancak 1914'te girebildi. Senûsî direnişi ve Birinci Dünya Savaşı yüzünden kısa sürede geri çekilmek zorunda kaldılar; Eylül 1914-Nisan 1915 arasında Trablusgarp çevresi ve Fizan'dan püskürtüldüler. Fizan ancak 1930'da yeniden işgal edildi.",
   kaynak:"TDV `fizan`: \"İtalyanlar Trablusgarp’ı ele geçirmekle beraber Fizan’a ancak Ağustos 1914’te girebildiler; fakat Senûsî direnişi ve I. Dünya Savaşı yüzünden geri çekilmek zorunda kaldılar\"",
-  gun:"Ağustos 1914 (TDV gün vermez)",
+  gun:"1914",
   ic_not_d:"Harita 1912-10-18'den beri Fizan'ı italya gösteriyor — CAKISMA." },
 
 { kimlik:"m-017039","toprak":true,  t:"1915-11-01", b:"Osmanlı-Senûsî kuvvetleri Mısır'a saldırıp Sellûm'u aldı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
@@ -379,11 +379,11 @@ window.KRONOLOJI_COK_LIBYA = [
   kaynak:"TDV `senusi-ahmed-serif`: \"Ancak İngilizler 24 Mart 1916’da Sellûm’u geri aldılar\"",
   gun:"24 Mart 1916" },
 
-{ kimlik:"m-017181", t:"1917-01-01", b:"Akrama Antlaşması — Muhammed İdrîs İngiliz ve İtalyanlarla uzlaştı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-017181", t:"1917-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Nisan 1917 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1917-01-01 → 1917-04-01; dayanak: 1917 yılı Nisan ayında · LAB-3112c (sayfa görülmedi, geri dönüş): t 1917-04-01 → 1917-01-01 (eski yıl günü); aday: Nisan 1917; TDV/senusiyye denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\"", kesinlik:"yil", b:"Akrama Antlaşması — Muhammed İdrîs İngiliz ve İtalyanlarla uzlaştı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["antlasma","konu-diplomasi"], yer_id:"Tobruk", taraflar:["senusi","italya","ingiltere"],
   d:"Tarikatın başına geçen Muhammed İdrîs, Mısır'daki İngilizler ve İtalyanlarla görüşerek Tobruk yakınındaki Akrama'da bir antlaşma imzaladı. Bingazi ve çevresinin sahibi kabul edilen İdrîs, İtalyan işgalini kısmen tanımış oldu. Antlaşma Ahmed Şerîf ile İdrîs arasındaki ayrılığı açığa çıkardı.",
   kaynak:"TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\"",
-  gun:"Nisan 1917 (TDV gün vermez)" },
+  gun:"1917" },
 
 { kimlik:"m-017332","toprak":false,  t:"1918-08-30", b:"Ahmed Şerîf es-Senûsî Libya'dan ayrılıp İstanbul'a geldi", tur:"siyaset", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyasi","konu-siyasi"], yer_id:"", odak_yer:["Ecdâbiye","Sirte"], taraflar:["senusi"],

@@ -123,7 +123,7 @@ window.OLAYLAR_OK109 = [
     gun: "3 Kasım 1918",
     yer: "Padova (Villa Giusti), Trento, Trieste",
     kisiler: "İmparator Karl",
-    d: "İmparator Karl'ın 3 Kasım 1918'de İtalyanlarla Villa Giusti'de mütareke imzalaması imparatorluğun parçalanmasını hızlandırdı. TDV bu günü açıkça Avusturya'nın silâh bırakışı olarak kaydeder: \"Yenilgiyi kabul eden Avusturya 3 Kasım'da, Almanya da 11 Kasım'da silâhları bıraktılar.\" Haritada Trento ve Trieste bu gün Avusturya'dan İtalya'ya geçer — dağılışın haritada görünen ilk toprak devri budur. Bu mütarekeyle Brenner–Toblach–Jülyen Alpleri hattının güneyindeki Brixen, Cortina d'Ampezzo, Görz ve Gradisca İtalyan işgaline geçti.", ic_not_d:"eski ifade: Atlasta Trento ve Trieste",
+    d: "İmparator Karl'ın 3 Kasım 1918'de İtalyanlarla Villa Giusti'de mütareke imzalaması imparatorluğun parçalanmasını hızlandırdı. Avusturya 3 Kasım'da, Almanya da 11 Kasım'da silâhları bıraktı. Haritada Trento ve Trieste bu gün Avusturya'dan İtalya'ya geçer — dağılışın haritada görünen ilk toprak devri budur. Bu mütarekeyle Brenner–Toblach–Jülyen Alpleri hattının güneyindeki Brixen, Cortina d'Ampezzo, Görz ve Gradisca İtalyan işgaline geçti.", ic_not_d:"eski ifade: Atlasta Trento ve Trieste · LAB-3112 d’den taşındı: TDV bu günü açıkça Avusturya'nın silâh bırakışı olarak kaydeder: \"Yenilgiyi kabul eden … bıraktılar.\"",
     kaynak: "birinci-dunya-savasi · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Terms of the Armistice with Austria-Hungary, signed November 3, 1918, md. 3 — FRUS, Paris Peace Conference 1919, vol. II, doc. 110 (history.state.gov/historicaldocuments/frus1919Parisv02/d110)"
   },
 

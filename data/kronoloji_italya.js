@@ -88,7 +88,7 @@ window.KRONOLOJI_COK_ITALYA = [
 
 { kimlik:"m-007639","toprak":false,  odak_yer:["Roma","Ravenna"], devlet:"papalik", t:"1281-01-01", b:"Papalık — XIII. yüzyıl sonunda Orta İtalya'daki durum", ic_not_b:"eski b: Papalık — atlas açılışında Orta İtalya'daki durum", tur:"kurulus", onem:3, dunya:2, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["papalik","kurulus","konu-siyasi"],
-  d:"Atlas penceresi açıldığında Papalık Devleti, Ravenna'dan Roma çevresine uzanan bir toprak şeridine sahip dünyevi bir hükümdarlıktır (756'da Frank kralı Pepin'in bağışıyla doğmuştu). Ama papaların çoğu bu dönemde Roma soylularının çekişmeleriyle boğuşur ve sık sık Orvieto, Viterbo ya da Perugia'da ikamet eder — kurumun kendi başkentinde güvende olmadığı bir çağdır.",
+  d:"1281'de Papalık Devleti, Ravenna'dan Roma çevresine uzanan bir toprak şeridine sahip dünyevi bir hükümdarlıktır (756'da Frank kralı Pepin'in bağışıyla doğmuştu). Ama papaların çoğu bu dönemde Roma soylularının çekişmeleriyle boğuşur ve sık sık Orvieto, Viterbo ya da Perugia'da ikamet eder — kurumun kendi başkentinde güvende olmadığı bir çağdır.", ic_not_d:"LAB-3112 d’den taşındı: Atlas penceresi açıldığında",
   kaynak:"Treccani Enciclopedia dei Papi «Martino IV», https://www.treccani.it/enciclopedia/martino-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: 1281 (Martin IV Orvieto'da kutsandı, 23 Mart 1281; hiç Roma'ya yerleşmedi; papalar Orvieto/Perugia/Viterbo'yu tercih etti) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: kaynakta gösterilen Treccani/akademik sayfa (Martino IV) tarandı; madde bir güne değil döneme ait, gün bulunamadı" },
 
 { kimlik:"m-007803","toprak":false,  devlet:"papalik", t:"1294-12-13", b:"Celestine V'in istifası — tarihte ilk gönüllü papalık istifası", tur:"olum", onem:4, dunya:2, kapsam:"ic", 
@@ -578,7 +578,7 @@ window.KRONOLOJI_COK_ITALYA = [
 
 { kimlik:"m-014283","toprak":true,  devlet:"milano-dukaligi", t:"1796-05-15", b:"Napolyon'un Milano'ya girmesi", tur:"isgal", onem:4, dunya:4, kapsam:"dis", yer_id:"Milano",
   etiket:["milano","isgal","askeri","konu-askeri"],
-  d:"Genç general Napolyon Bonapart, İtalya Seferi'nin açılış zaferlerinin ardından Milano'ya muzaffer biçimde girdi; iki asırlık Avusturya yönetimi burada fiilen sona erdi ve şehir kısa süre içinde Fransız güdümündeki bir cumhuriyetin başkenti olacaktı.",
+  d:"Genç general Napolyon Bonapart, İtalya Seferi'nin açılış zaferlerinin ardından Milano'ya muzaffer biçimde girdi; 1714'te başlayan Avusturya yönetimi burada fiilen sona erdi ve şehir kısa süre içinde Fransız güdümündeki bir cumhuriyetin başkenti olacaktı.", ic_not_d:"LAB-3112 düzeltme: «iki asırlık» → «1714'te başlayan»; dayanak: bulgu: 1714-03-07 maddesi Avusturya yönetimini 1714'te başlatır; t 1796 (1796-1714=82)",
   kaynak:"Enciclopedia Italiana, \"Milano\", Treccani https://www.treccani.it/enciclopedia/milano_(Enciclopedia-Italiana)/ — okunan: 1796-05-15" },
 
 
@@ -668,7 +668,7 @@ window.KRONOLOJI_COK_ITALYA = [
 
 { kimlik:"m-010283","toprak":false,  devlet:"floransa", t:"1497-02-07", b:"'Kibirler Ateşi' — Savonarola'nın gösterişe karşı ayini", tur:"din", onem:3, dunya:2, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","din","kultur","konu-din","konu-kultur"],
-  d:"Savonarola'nın çağrısıyla toplanan Floransalılar, kozmetik, kumar aletleri, \"ahlâksız\" kitaplar ve resimleri (kimi Botticelli tuvalleri dâhil olduğu iddia edilir) meydanda topluca yaktı; ünlü vaizin şehir üzerindeki dinî-otoriter etkisinin zirvesiydi — bir yıldan az sürede kendisi de aforoz edilip idam edilecekti.",
+  d:"Savonarola'nın çağrısıyla toplanan Floransalılar, kozmetik, kumar aletleri, \"ahlâksız\" kitaplar ve resimleri (kimi Botticelli tuvalleri dâhil olduğu iddia edilir) meydanda topluca yaktı; ünlü vaizin şehir üzerindeki dinî-otoriter etkisinin zirvesiydi — on beş ay içinde kendisi de aforoz edilip idam edilecekti.", ic_not_d:"LAB-3112 düzeltme: «bir yıldan az sürede» → «on beş ay içinde»; dayanak: t 1497-02-07 (k: DBI 7 febbraio 1497); idam maddesi 1498-05-23",
   kaynak:"Treccani, Dizionario Biografico degli Italiani (DBI), Savonarola (aynı madde) — okunan: 7 febbraio (martedì grasso) 1497" },
 
 { kimlik:"m-010301","toprak":false,  devlet:"floransa", t:"1498-05-23", b:"Savonarola'nın idamı", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"Floransa",
@@ -703,7 +703,7 @@ window.KRONOLOJI_COK_ITALYA = [
 
 { kimlik:"m-011509", devlet:"toskana", t:"1569-08-27", b:"Toskana Büyük Dükalığı unvanının kabulü", tur:"kurulus", onem:5, dunya:3, kapsam:"ic", yer_id:"Floransa",
   etiket:["floransa","toskana","hanedan","konu-siyasi","konu-hanedan"],
-  d:"Papa V. Pius, Cosimo I'i \"Toskana Büyük Dükü\" unvanıyla taçlandırdı; Floransa merkezli devlet böylece bölgesel bir dükalıktan resmî bir büyük dükalığa yükseldi — Avrupa hanedan hiyerarşisinde krallığın hemen altındaki en yüksek unvanlardan biriydi.",
+  d:"Papa V. Pius, Cosimo I'e 27 Ağustos 1569 tarihli bulla ile \"Toskana Büyük Dükü\" unvanını verdi (taç giyme töreni 5 Mart 1570'te yapıldı); Floransa merkezli devlet böylece bölgesel bir dükalıktan resmî bir büyük dükalığa yükseldi — Avrupa hanedan hiyerarşisinde krallığın hemen altındaki en yüksek unvanlardan biriydi.", ic_not_d:"LAB-3112 düzeltme: «I'i \"Toskana Büyük Dükü\" unvanıyla taçlandırdı;» → «I'e 27 Ağustos 1569 tarihli bulla ile \"Toskana Büyük Dükü\" unvanını verdi (taç giyme töreni 5 Mart 1570'te yapıldı);»; dayanak: k: DBI Cosimo I: «taç giyme 5 Mart 1570»; 27 Ağustos 1569 (bula) — «la bolla con cui il 27 agosto 1569 Pio V»",
   kaynak:"Dizionario Biografico degli Italiani, 'Pio V, papa, santo' (Treccani), https://www.treccani.it/enciclopedia/pio-v-papa-santo_(Dizionario-Biografico)/ · Dizionario Biografico degli Italiani, 'Cosimo I de' Medici' (Treccani; taç giyme 5 Mart 1570), https://www.treccani.it/enciclopedia/cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 27 Ağustos 1569 (bula)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-58) BULUNDU, tek kaynak, çift teyit YOK: 27 Ağustos 1569; \"la bolla con cui il 27 agosto 1569 Pio V\"; DBI Pio V, T pio-v-papa-santo_(Dizionario-Biografico)/" },
 
 { kimlik:"m-012095","toprak":false,  devlet:"toskana", t:"1610-03-13", b:"Galileo'nun 'Sidereus Nuncius'unun yayımlanması", tur:"bilim", onem:4, dunya:4, kapsam:"ic", yer_id:"Floransa",
@@ -1057,7 +1057,7 @@ window.KRONOLOJI_COK_ITALYA = [
 
 { kimlik:"m-013757","toprak":false,  devlet:"milano-dukaligi", t:"1764-01-01", b:"Beccaria'nın 'Suçlar ve Cezalar Hakkında'yı Milano'da yayımlaması", tur:"felsefe", onem:5, dunya:4, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","felsefe","hukuk","reform","konu-din","konu-islahat","konu-hukuk"],
-  d:"Milanolu hukukçu Cesare Beccaria, işkenceyi ve ölüm cezasını sistemli biçimde eleştiren 'Dei Delitti e delle Pene'yi anonim yayımladı; eser hızla bütün Avrupa'ya çevrildi ve modern ceza hukukunun (suçun cezayla orantılılığı, işkencenin reddi) kurucu metni sayıldı. Yirmi iki yıl sonra komşu Toskana'nın ölüm cezasını kaldıran ilk Avrupa devleti olmasının (bkz. Floransa bölümü) doğrudan fikrî kaynağıdır.",
+  d:"Milanolu hukukçu Cesare Beccaria, işkenceyi ve ölüm cezasını sistemli biçimde eleştiren 'Dei Delitti e delle Pene'yi anonim yayımladı; eser hızla bütün Avrupa'ya çevrildi ve modern ceza hukukunun (suçun cezayla orantılılığı, işkencenin reddi) kurucu metni sayıldı. Yirmi iki yıl sonra komşu Toskana'nın ölüm cezasını kaldıran ilk Avrupa devleti olmasının doğrudan fikrî kaynağıdır.", ic_not_d:"LAB-3112 d’den taşındı: (bkz. Floransa bölümü)",
   kaynak:"Gibson, Born to Crime: Cesare Lombroso and the Origins of Biological Criminology (2002): 'On Crimes and Punishments published in 1764'; Encyclopedia of Prisons & Correctional Facilities (2005) aynı yıl (archive.org tam metin arama alıntısı; kitap gövdesi açılamadı)" },
 
 ];

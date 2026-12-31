@@ -256,7 +256,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"hollanda", devletler:["hollanda","ispanya"], 
   gun:"3 Ekim 1574",
-  d:"Dikleri yarıp araziyi sular altında bırakan Su Dilencileri 3 Ekim 1574'te Leiden'e ulaştı ve aylardır süren İspanyol kuşatmasını kaldırttı. Şehir ödül olarak Leiden Üniversitesi'ni aldı (8 Şubat 1575 maddesine bkz.).",
+  d:"Dikleri yarıp araziyi sular altında bırakan Su Dilencileri 3 Ekim 1574'te Leiden'e ulaştı ve aylardır süren İspanyol kuşatmasını kaldırttı. Şehir ödül olarak Leiden Üniversitesi'ni aldı.", ic_not_d:"LAB-3112 d’den taşındı: aldı (8 Şubat 1575 maddesine bkz.).",
   kaynak:"Britannica «Siege of Leiden»; Wikipedia «Siege of Leiden» · ikincil kaynak; Leiden yerleşim listesinde YOK — yer_id boş" },
 
 { kimlik:"m-011664", odak_yer:["Arras"],"toprak":false,  t:"1579-01-06", b:"Arras Birliği — Katolik güney eyaletleri İspanya'ya sadık kaldı", tur:"antlasma",
@@ -294,12 +294,12 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"II. Joseph'in merkezîleştirici ve kilise karşıtı reformlarına karşı Van der Noot ve Vonck önderliğinde Brabant halkı 24 Ekim 1789'da Hoogstraten'de yayımlanan Brabant Halkı Manifestosu'yla ayaklandı (27 Ekim'de Turnhout alındı); Aralık'a dek Avusturya garnizonları şehirlerden atıldı ve Ocak 1790'da Belçika Birleşik Eyaletleri kuruldu.",
   kaynak:"nl.wikipedia «Brabantse Omwenteling» (Manifest van het Brabantse Volk 24 Ekim 1789 Hoogstraten; Turnhout 27 Ekim 1789); Britannica «Brabant Revolution» · ikincil kaynak, akademik teyit bekler" },
 
-{ kimlik:"m-014125","toprak":true,  t:"1790-01-11", b:"Belçika Birleşik Eyaletleri kuruldu", tur:"kurulus",
+{ kimlik:"m-014125","toprak":true,  t:"1790-01-11", ic_not_kaynak:"LAB-3112b: önceki dayanak: Britannica «Brabant Revolution»; Wikipedia «United Belgian States» · ikincil kaynak", b:"Belçika Birleşik Eyaletleri kuruldu", tur:"kurulus",
   onem:3, dunya:2, kapsam:"dis", etiket:["kurulus","konu-siyasi","benelux"],
   devlet:"avusturya-hollandasi", devletler:["avusturya-hollandasi"], yer_id:"Brüksel",
   gun:"11 Ocak 1790",
   ic_not_ham_d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi; atlasta ayrı künyesi yoktur.", d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi.",
-  kaynak:"Britannica «Brabant Revolution»; Wikipedia «United Belgian States» · ikincil kaynak" },
+  kaynak:"Traité d'union des États-Belgiques-Unis, Brüksel 11 Ocak 1790 (birincil belge, Moniteur neşri, fr.wikisource.org) ; Institut Destrée, «Proclamation de la république fédérale des États-Belgiques-Unis», https://connaitrelawallonie.wallonie.be/histoire/timeline/11-janvier-1790-proclamation-de-la-republique-federale-des-etats-belgiques-unis" },
 
 { kimlik:"m-014240","toprak":true,  t:"1794-06-26", odak_yer: ["Namur"], b:"Fleurus Muharebesi — Avusturya Alçak Ülkeleri Fransız işgaline girdi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
@@ -477,8 +477,8 @@ window.KRONOLOJI_COK_HOLLANDA = [
   onem:3, dunya:2, kapsam:"dis", etiket:["hukumdar","konu-siyasi","benelux"],
   devlet:"batav-cumhuriyeti", devletler:["batav-cumhuriyeti"], yer_id:"Lahey (Den Haag)",
   gun:"5 Haziran 1806",
-  d:"Napolyon'un kardeşi Louis, 5 Haziran 1806'da Lahey'de Holland Krallığı tacını kabul etti; Batav Cumhuriyeti krallığa dönüştü (1810'a dek).",
-  kaynak:"Britannica «Louis Bonaparte» · ikincil" },
+  d:"Napolyon'un kardeşi Louis, 5 Haziran 1806'da Paris'te Holland Krallığı tacını kabul etti; Batav Cumhuriyeti krallığa dönüştü (1810'a dek).", ic_not_d:"LAB-3112 düzeltme: «Lahey'de» → «Paris'te»; dayanak: bulgu: 'Lodewijk Napoleon...' maddesi aynı gün 'Paris'te atandı' diyor",
+  kaynak:"Britannica «Louis Bonaparte» · ikincil · Paris'te atanma: Canon van Nederland, 'Lodewijk Napoleon wordt ingehuldigd als vorst van het koninkrijk Holland' (m-038961)" },
 
 { kimlik:"m-015119","toprak":false,  t:"1831-08-02", b:"On Gün Seferi — Hollanda Belçika'ya girdi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],

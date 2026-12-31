@@ -1102,7 +1102,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 { taraflar: ["kert", "timurlu"], kimlik:"m-008895","toprak":true,  t:"1389-01-01", b:"Timur Kert hânedanını ortadan kaldırdı", gun:"H. 791 / 1389", ic_not_gun:"H. 791 / 1389 — yıl hassasiyeti · TDV `kert`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["son","hanedan","askeri","konu-askeri","konu-siyasi","konu-hanedan"],
   yer_id:"Herat",
-  d:"Timur, Hindistan seferinden sonra 791 (1389) yılında Kert hânedanını ortadan kaldırdı. Yüz kırk dört yıl süren hânedan, Moğol istilâsının başında vasal olarak doğmuş ve bir başka fâtihin vasalı olarak sona ermiştir. Herat ise bu tarihten sonra Timurlular'ın başşehri olarak asıl parlak çağını yaşayacaktır.",
+  d:"Timur, 791 (1389) yılında Kert hânedanını ortadan kaldırdı. Yüz kırk dört yıl süren hânedan, Moğol istilâsının başında vasal olarak doğmuş ve bir başka fâtihin vasalı olarak sona ermiştir. Herat ise bu tarihten sonra Timurlular'ın başşehri olarak asıl parlak çağını yaşayacaktır.", ic_not_d:"LAB-3112 düzeltme: «Hindistan seferinden sonra 791» → «791»; dayanak: bulgu: Timur'un Delhi'si künyede 1398-12-17; Kert sonu 1389 (k: kert TDV 791/1389)",
   kaynak:"kert" },
 
 { kimlik:"m-007938","toprak":false,  taraflar:["kert"], t:"1305-01-01", b:"Kal'a-i İhtiyârüddin ve Herat'ın Kert dönemi mimarisi", gun:"Kertler devri", tur:"mimari",

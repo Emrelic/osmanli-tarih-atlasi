@@ -26,7 +26,7 @@ window.KRONOLOJI_VENEDIK_GIRIT_1645_1669 = [
 
 { kimlik:"m-038808","toprak":false,  t:"1651-07-10", devlet:"venedik", devletler:["venedik","osmanli"], b:"Naksa-Paros açıklarında Venedik donanması Osmanlı ikmal filosunu karşıladı (Triò)", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Nakşa",
   etiket:["askeri","konu-askeri"],
-  d:"10 Temmuz 1651'de Girit'e ikmal götürmeye çalışan Osmanlı donanması Venedik filosunca karşılandı; Morosini'nin galeazzası bir sultana ele geçirdi. Muharebe iki Treccani maddesinde Triò ve Naksa/Paros önü diye anılır.",
+  d:"10 Temmuz 1651'de Girit'e ikmal götürmeye çalışan Osmanlı donanması Venedik filosunca karşılandı; Morosini'nin galeazzası bir sultana ele geçirdi.", ic_not_d:"LAB-3112 d’den taşındı: Muharebe iki Treccani maddesinde Triò ve Naksa/Paros önü diye anılır.",
   kaynak:"AÇILDI/OKUNDU: Treccani DBI «MOROSINI, Francesco» (treccani.it/enciclopedia/francesco-morosini_(Dizionario-Biografico)/) — Triò muharebesi 10 Temmuz 1651 · AÇILDI/OKUNDU: Treccani DBI «MOCENIGO, Lazzaro» — «il 10 luglio dell'anno seguente si distinse nello scontro di Nixia sopra Paros»",
   ic_not:"Çift teyit (aynı gün, iki ayrı DBI maddesi; ikisi de Treccani'de olduğundan bağımsızlık tam değil). Yer adı iki maddede farklı (Triò / Nixia-Paros); `yer_id` Nakşa kondu. Gün Venedik (Gregoryen) günüdür." },
 
@@ -98,7 +98,7 @@ window.KRONOLOJI_VENEDIK_GIRIT_1645_1669 = [
 
 { kimlik:"m-038844","toprak":false,  t:"1669-08-27", devlet:"venedik", devletler:["venedik","girit-venedik"], b:"Morosini savaş meclisine Kandiye'nin teslim edilmesi gerektiğini bildirdi", tur:"kriz", onem:4, dunya:2, kapsam:"dis", yer_id:"Kandiye (Girit)",
   etiket:["askeri","konu-askeri","konu-diplomasi"],
-  d:"27 Ağustos 1669'da Morosini savaş meclisinde kuşatmadan bitkin düşen Kandiye'nin teslim olması gerektiğini söyledi; aynı ay Fransız ve Malta birlikleri şehirden ayrılmıştı. Teslim şartları 6 Eylül'de imzalanacaktı (m-012720).",
+  d:"27 Ağustos 1669'da Morosini savaş meclisinde kuşatmadan bitkin düşen Kandiye'nin teslim olması gerektiğini söyledi; aynı ay Fransız ve Malta birlikleri şehirden ayrılmıştı. Teslim şartları 6 Eylül'de imzalanacaktı.", ic_not_d:"LAB-3112 d’den taşındı: imzalanacaktı (m-012720).",
   kaynak:"AÇILDI/OKUNDU: Treccani, Storia di Venezia «Dalla riscoperta della pace all'inestinguibile sogno di dominio» — 27 Ağustos 1669: Morosini savaş meclisine Candia'nın teslim olması gerektiğini bildirir; Fransız ve Maltalılar bu ay ayrılır; 6 Eylül 1669 barış",
   ic_not:"Tek kaynak (Treccani Storia di Venezia; cümle özetle okundu, tırnak alınamadı). Gün Venedik (Gregoryen). KÜNYE ÇELİŞKİSİ: `girit-venedik` künyesi t:1669-09-27; bu kaynaklar (TDV, Treccani DBI, Treccani Storia) teslimi 6 Eylül 1669 verir, 27 Eylül'ü hiçbir açılan kaynak doğrulamadı — 27 Eylül muhtemelen fiilî tahliye/yönetim devri günü olabilir ama kaynakla okunmadı (hakem kaydı önerilir)." },
 

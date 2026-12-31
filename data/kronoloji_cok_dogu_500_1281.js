@@ -7704,7 +7704,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "campa"
   ],
   "yer": "Champa",
-  "d": "Coedès: 1278 ve 1280'de Pekin'e çağrılan Indravarman V elçiliklerle bundan kaçındı; 1281'de Sogatu ve Liu Shen Champa'da Moğol idaresi kurmakla görevlendirildi, halk Prens Harijit'in önderliğinde direndi; 1283-85 sefer (bu pencerenin dışı).",
+  "d": "Coedès: 1278 ve 1280'de Pekin'e çağrılan Indravarman V elçiliklerle bundan kaçındı; 1281'de Sogatu ve Liu Shen Champa'da Moğol idaresi kurmakla görevlendirildi, halk Prens Harijit'in önderliğinde direndi; 1283-85 sefer.", "ic_not_d":"LAB-3112 d’den taşındı: sefer (bu pencerenin dışı).",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-3: «But in 1281 Sogatu and Liu Shen were ordered to establish a Mongol administration in Champa.»",
   "gun": "1281 (yıl)",
   "kesinlik": "yil"
@@ -12199,7 +12199,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "taraflar": [
    "sumra"
   ],
-  "d": "TDV Sind, Hindu Semmâ kabilesinin Sind'i 1351'de zaptettiğini yazar; Majumdar VI de Sumraların 14. yüzyıl ortasında Sammalara bıraktığını, son Sumra kralının Hamir (Duda) olduğunu söyler.",
+  "d": "Hindu Semmâ kabilesi Sind'i 1351'de zaptetti; Majumdar VI de Sumraların 14. yüzyıl ortasında Sammalara bıraktığını, son Sumra kralının Hamir (Duda) olduğunu söyler.", "ic_not_d":"LAB-3112 d’den taşındı: önceki metin: «TDV Sind, Hindu Semmâ kabilesinin Sind'i 1351'de zaptettiğini yazar;»",
   "kaynak": "TDV İslâm Ansiklopedisi, «Sind» maddesi (Azmi Özcan), https://islamansiklopedisi.org.tr/sind (22.10.2026'da okundu), «Sind»: \"daha sonra Hindu Semmâ kabilesi tarafından zaptedildi (1351)\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «Sind: The Sumras»: \"there is no doubt that the Sumras were succeeded by the Sammas in the sovereignty of Sind about the middle of the four\"",
   "gun": "1351",
   "kesinlik": "yil",

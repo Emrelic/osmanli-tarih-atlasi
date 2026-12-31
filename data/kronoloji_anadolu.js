@@ -405,7 +405,7 @@ window.KRONOLOJI_ANADOLU = [
 { kimlik:"m-008766","toprak":false,  odak_yer:["Karaman"], taraflar:["karaman"], t:"1380-01-01", b:"Alâeddin Bey'in siparişiyle Yârcânî \"Karamannâme\"yi kaleme aldı", tur:"kultur",
   onem:3, dunya:1, kapsam:"ic", etiket:["kultur","edebiyat","konu-kultur"],
   yer_id:"",
-  d:"Alâeddin Bey döneminde (1361-1398, kesin tarih TDV'de verilmiyor), Yârcânî mahlaslı bir şair, beyliğin tarihini şehnâme tarzında anlatan Farsça \"Karamannâme\"yi kaleme aldı. Eser, beyliğin tarihi için TDV'nin de belirttiği gibi tek kaynak niteliğindedir; 16. yüzyıl başında Şikârî tarafından Türkçe nesre çevrilecektir.",
+  d:"Alâeddin Bey döneminde (1361-1398), Yârcânî mahlaslı bir şair, beyliğin tarihini şehnâme tarzında anlatan Farsça \"Karamannâme\"yi kaleme aldı. Eser, beyliğin tarihi için tek kaynak niteliğindedir; 16. yüzyıl başında Şikârî tarafından Türkçe nesre çevrilecektir.", ic_not_d:"LAB-3112 d’den taşındı: (1361-1398, kesin tarih TDV'de verilmiyor), … TDV'nin de belirttiği gibi",
   kaynak:"karamanogullari", odak_kimlik:["karaman"], kapsam_genis:true },
 
 { kimlik:"m-009062","toprak":false,  odak_yer:["Karaman","Konya"], taraflar:["karaman"], t:"1400-01-01", b:"Bölge tahıl, yün, deri, halı ve at ihraç ediyordu", tur:"ekonomi",
@@ -1557,7 +1557,7 @@ window.KRONOLOJI_ANADOLU = [
 { kimlik:"m-008834","toprak":false,  taraflar:["aydin"], t:"1385-01-01", b:"Hacı Paşa'nın Şifâü'l-eskâm'ı kaleme alması", tur:"bilim",
   onem:3, dunya:2, kapsam:"ic", etiket:["Hacı Paşa", "Şifâü'l-eskâm", "tıp eseri", "konu-bilim"],
   yer_id:"Birgi",
-  d:"Hacı Paşa, Ayasuluk ve Birgi medreselerinde müderrislik yaparken tıp alanındaki en önemli eseri Şifâü'l-eskâm'ı ve Anadolu'da yazılan ilk Türkçe tıp kitaplarından bazılarını kaleme aldı. Kesin yazım tarihi belirsiz olup dönem tahminidir.",
+  d:"Hacı Paşa, Ayasuluk ve Birgi medreselerinde müderrislik yaparken tıp alanındaki en önemli eseri Şifâü'l-eskâm'ı ve Anadolu'da yazılan ilk Türkçe tıp kitaplarından bazılarını kaleme aldı.", ic_not_d:"LAB-3112 d’den taşındı: Kesin yazım tarihi belirsiz olup dönem tahminidir.",
   kaynak:"haci-pasa" },
 
 { kimlik:"m-008900","toprak":false,  taraflar:["aydin"], t:"1389-06-15", b:"Aydınoğulları yardımcı kuvvetlerinin I. Kosova Savaşı'na katılması", tur:"ittifak",

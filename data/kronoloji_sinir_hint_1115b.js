@@ -13,8 +13,8 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   tur:"kurulus", onem:3, bolge_onem:3, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-memluk","delhi-halaci"],
   yer_id:"Delhi", yer:"Delhi", gun:"13 Haziran 1290",
-  d:"TDV'ye göre Fîrûz Şah Halacî, Kîlûgari'de Delhi sultanı ilân edildi ve Muizzî (Türk-Memlûk) sultanlığına son verdi; Halacîler hânedanının kurucusu ve ilk hükümdarıdır (1290-1296).",
-  ic_not_d:"Hanedan değişim günü olarak Delhi sultanı ilân günü alındı; TDV fiilî Delhi'ye giriş gününü ayrıca vermez. Çift teyit yok: kronoloji_hindistan.js'deki aynı gün Jackson 1999'a atıflı, okunmadı.",
+  d:"Fîrûz Şah Halacî, Kîlûgari'de Delhi sultanı ilân edildi ve Muizzî (Türk-Memlûk) sultanlığına son verdi; Halacîler hânedanının kurucusu ve ilk hükümdarıdır (1290-1296).",
+  ic_not_d:"Hanedan değişim günü olarak Delhi sultanı ilân günü alındı; TDV fiilî Delhi'ye giriş gününü ayrıca vermez. Çift teyit yok: kronoloji_hindistan.js'deki aynı gün Jackson 1999'a atıflı, okunmadı. · LAB-3112 d’den taşındı: TDV'ye göre",
   kaynak:"TDV İslâm Ansiklopedisi, «Fîrûz Şah Halacî» (islamansiklopedisi.org.tr/firuz-sah-halaci; okundu 15 Kasım 2026): «Kîlûgari’de Delhi sultanı ilân ettiler (3 Cemâziyelâhir 689 / 13 Haziran 1290)»", sinif:"D" },
 
 { kimlik:"m-008088","toprak":true,  t:"1320-09-06", devlet:"delhi-tugluk", taraflar:["delhi-halaci","delhi-tugluk"],
@@ -22,8 +22,8 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   tur:"kurulus", onem:3, bolge_onem:3, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-halaci","delhi-tugluk"],
   yer_id:"Delhi", yer:"Delhi", gun:"6 Eylül 1320",
-  d:"TDV'ye göre Gıyâseddin Tuğluk, savaşı kazanıp Hüsrev Han'ı öldürterek Tuğluk Şah unvanıyla tahta çıktı; böylece Delhi Sultanlığı'nda Tuğluklular dönemi başladı.",
-  ic_not_d:"Gün TDV'de Gregoryen verilmiş (6 Eylül 1320); 1582 öncesi Jülyen kalır kuralı gereği TDV gününün takvimi ölçülmedi, olduğu gibi alındı. Çift teyit yok.",
+  d:"Gıyâseddin Tuğluk, savaşı kazanıp Hüsrev Han'ı öldürterek Tuğluk Şah unvanıyla tahta çıktı; böylece Delhi Sultanlığı'nda Tuğluklular dönemi başladı.",
+  ic_not_d:"Gün TDV'de Gregoryen verilmiş (6 Eylül 1320); 1582 öncesi Jülyen kalır kuralı gereği TDV gününün takvimi ölçülmedi, olduğu gibi alındı. Çift teyit yok. · LAB-3112 d’den taşındı: TDV'ye göre",
   kaynak:"TDV İslâm Ansiklopedisi, «Gıyâseddin Tuğluk» (islamansiklopedisi.org.tr/giyaseddin-tugluk; okundu 15 Kasım 2026): «Hüsrev Han’ı öldürterek Gıyâseddin Tuğluk Şah unvanıyla tahta çıktı (6 Eylül 1320)»", sinif:"D" },
 
 { kimlik:"m-009284","toprak":true,  t:"1414-05-28", devlet:"delhi-seyyid", taraflar:["delhi-tugluk","delhi-seyyid"],
@@ -49,7 +49,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   tur:"kurulus", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","koch-bihar"],
   yer_id:"Koç Bihar (Cooch Behar)", yer:"Koç Bihar (Cooch Behar)", gun:"1515 civarı",
-  d:"Gait'e göre Biswa Singha 1515 dolaylarında Karatoya ile Barnadi arasında iktidara yükseldi ve Koch hanedanını kurdu; başkent Chikangram'dan Koch Bihar'a taşındı (taşıma yılı okunmadı).",
+  d:"Gait'e göre Biswa Singha 1515 dolaylarında Karatoya ile Barnadi arasında iktidara yükseldi ve Koch hanedanını kurdu; başkent Chikangram'dan Koch Bihar'a taşındı.", ic_not_d:"LAB-3112 d’den taşındı: taşındı (taşıma yılı okunmadı).",
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz; yaklaşık] E. A. Gait «rose to power about 1515»; IGI X s.381 devleti 1510'da Chandan'ın kurduğunu yerel anlatı olarak verir — çelişki koch-bihar künyesi ic_not'unda beyanlı, Gait esas.",
   kaynak:"E. A. Gait, A History of Assam (Calcutta 1906) s.46-47 «He rose to power about 1515 A.D.» (archive.org historyofassam00gait) · The Imperial Gazetteer of India, X (Oxford 1908) «Cooch Behar State» s.381", sinif:"D" },
 
@@ -121,7 +121,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   tur:"kurulus", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","danimarka-hindistani"],
   yer_id:"Serampore", yer:"Serampore", gun:"1755",
-  d:"Danimarka Ulusal Müzesi'ne göre Babür İmparatorluğu'nun yerel valisi 1755'te Danimarka Asya Şirketi'ne Serampore'da koloni kurma izni verdi; 1777'de yerleşim doğrudan Danimarka Krallığı'nın idaresine geçti.",
+  d:"Babür İmparatorluğu'nun yerel valisi 1755'te Danimarka Asya Şirketi'ne Serampore'da koloni kurma izni verdi; 1777'de yerleşim doğrudan Danimarka Krallığı'nın idaresine geçti.", ic_not_d:"LAB-3112 d’den taşındı: Danimarka Ulusal Müzesi'ne göre",
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz] Nationalmuseet kaynağı gün vermez. Önceki turda 'başlangıç (1755) KAYNAK BULUNAMADI' denmişti; bu tur Danimarka Ulusal Müzesi sayfası okundu.",
   kaynak:"Nationalmuseet (Danimarka Ulusal Müzesi), «The Danish trading post» (en.natmus.dk, India · The history of Serampore; okundu 15 Kasım 2026): «In 1755, the governor of the Indian Mughal Empire granted the Danish Asiatic Company permission to establish a colony in Serampore»", sinif:"D" },
 

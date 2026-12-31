@@ -549,7 +549,7 @@ window.KRONOLOJI_CIN = [
 { kimlik:"m-013684","toprak":false,  taraflar:["qing-hanedani"], t:"1757-01-01", b:"Kanton Sistemi — dış ticaret tek limana kısıtlandı", tur:"ekonomi",
   onem:5, dunya:3, kapsam:"dis", etiket:["ticaret","konu-ekonomi"],
   yer_id:"Kanton (Guangzhou)",
-  d:"Qianlong, Avrupalı tüccarların bütün deniz ticaretini yalnızca Kanton limanıyla ve tekelci hong tüccarları aracılığıyla sınırladı. Sistem, sekiz asır sürecek ve Batılı devletlerin serbest ticaret taleplerinin (Macartney'den Afyon Savaşı'na) odağı olacaktı.",
+  d:"Qianlong, Avrupalı tüccarların bütün deniz ticaretini yalnızca Kanton limanıyla ve tekelci hong tüccarları aracılığıyla sınırladı. Sistem, seksen beş yıl kadar sürecek ve Batılı devletlerin serbest ticaret taleplerinin (Macartney'den Afyon Savaşı'na) odağı olacaktı.", ic_not_d:"LAB-3112 düzeltme: «sekiz asır» → «seksen beş yıl kadar»; dayanak: madde t=1757; 1842 Nanking maddeleri sistemin 1842'de sona erdiğini yazar (1842-1757=85)",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
 {"kimlik":"m-013704","toprak":true,"taraflar":["qing-hanedani"],"t":"1759-08-23","b":"Doğu Türkistan (Altışehir) fethi tamamlandı","tur":"toprak-kazanc","onem":4,"dunya":2,"kapsam":"dis","etiket":["askeri","toprak-kazanc","konu-askeri"],"yer_id":"Kaşgar","d":"Cungarların çöküşünün ardından Qing orduları Tarım Havzası'ndaki müslüman Altışehir (Kaşgar başta) şehirlerini de ele geçirip bölgeyi \"Xinjiang\" (\"Yeni Sınır\") adıyla imparatorluğa kattı. Fetih, Qing'in tarihindeki en büyük tek toprak genişlemesiydi.","kaynak":"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor","ic_not":"Gün: Kaşgar ve Yarkent’in teslimi (Qing shi gao, juan 12; m-013709), 23 Ağustos 1759. Eski gün 1759-01-01 yalnız yıldı; Hotan 1758-10-28, Keriya 1758-12-18, Taşkurgan 1759-10-13 kendi maddelerindedir · AY-TAKVIMI2-3012"},
@@ -650,7 +650,7 @@ window.KRONOLOJI_CIN = [
 { kimlik:"m-015353","toprak":true,  taraflar:["qing-hanedani"], t:"1842-08-29", b:"Nanking Antlaşması imzalandı", tur:"antlasma",
   onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","toprak-kayip","ticaret","konu-askeri","konu-diplomasi","konu-ekonomi"],
   yer_id:"Nanking (Nanjing)",
-  d:"HMS Cornwallis güvertesinde imzalanan antlaşmayla Qing, Hong Kong adasını Britanya'ya bıraktı, beş limanı (Kanton, Amoy, Fuzhou, Ningbo, Şanghay) serbest ticarete açtı ve ağır bir savaş tazminatı ödemeyi kabul etti. Antlaşma, Çin tarihinde \"eşit olmayan antlaşmalar\" (bu johrun) döneminin ilkiydi ve Kanton tekel sistemini kalıcı olarak sona erdirdi.",
+  d:"HMS Cornwallis güvertesinde imzalanan antlaşmayla Qing, Hong Kong adasını Britanya'ya bıraktı, beş limanı (Kanton, Amoy, Fuzhou, Ningbo, Şanghay) serbest ticarete açtı ve ağır bir savaş tazminatı ödemeyi kabul etti. Antlaşma, Çin tarihinde \"eşit olmayan antlaşmalar\" döneminin ilkiydi ve Kanton tekel sistemini kalıcı olarak sona erdirdi.", ic_not_d:"LAB-3112 d’den taşındı: (bu johrun)",
   kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP)", ic_not_kaynak:"WebSearch ile tarih doğrulandı (1842-08-29)" },
 
 { kimlik:"m-015496","toprak":false,  taraflar:["qing-hanedani"], t:"1850-01-01", b:"Xianfeng İmparatoru tahta çıktı", tur:"hukumdar",
@@ -855,7 +855,7 @@ window.KRONOLOJI_CIN = [
 { kimlik:"m-016614","toprak":false,  odak_yer:["Xi'an (Chang'an)"], taraflar:["qing-hanedani"], t:"1901-01-29", b:"Yeni Politikalar (Xinzheng) reformları ilan edildi", tur:"reform",
   onem:4, dunya:2, kapsam:"ic", etiket:["reform","idari","askeri","konu-askeri","konu-idari","konu-islahat"],
   yer_id:"", odak_kimlik:["qing-hanedani"],
-  d:"Boksör felaketinin ardından Cixi, bizzat on yıl önce reddettiği Yüz Gün Reformu'nun büyük bölümünü içeren geniş bir modernleşme programını (ordu, eğitim, idare) başlattı. Reformlar, hanedanı kurtaramayacak ama Cumhuriyet dönemi kurumlarının temelini atacaktı.",
+  d:"Boksör felaketinin ardından Cixi, bizzat üç yıl önce reddettiği Yüz Gün Reformu'nun büyük bölümünü içeren geniş bir modernleşme programını (ordu, eğitim, idare) başlattı. Reformlar, hanedanı kurtaramayacak ama Cumhuriyet dönemi kurumlarının temelini atacaktı.", ic_not_d:"LAB-3112 düzeltme: «on» → «üç»; dayanak: Yüz Gün Reformu 1898-06-11, darbe 1898-09-21 (bulgu); bu madde t=1901-01-29",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
 { kimlik:"m-016688","toprak":false,  odak_yer:["Pekin (Hanbalık)"], taraflar:["qing-hanedani"], t:"1905-09-02", b:"İmparatorluk sınav sistemi (keju) kaldırıldı", tur:"sosyal",

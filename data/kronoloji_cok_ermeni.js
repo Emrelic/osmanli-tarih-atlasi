@@ -118,7 +118,7 @@ window.KRONOLOJI_COK_ERMENI = [
   b:"İngiltere, Fransa ve İtalya Ermenistan Cumhuriyeti'ni resmen tanıdı", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi"],
   yer_id:"Revan", gun:"19 Ocak 1920 (TDV sevr-antlasmasi)",
-  d:"Paris Barış Konferansı sürerken İngiltere, Fransa ve İtalya Erivan'daki Ermenistan Cumhuriyeti'ni 19 Ocak 1920'de resmen tanıdı. TDV'ye göre müttefikler Ermenistan'a gerekli malî ve askerî destekten kaçındı; tanıma bu yüzden büyük ölçüde diplomatik kaldı.",
+  d:"Paris Barış Konferansı sürerken İngiltere, Fransa ve İtalya Erivan'daki Ermenistan Cumhuriyeti'ni 19 Ocak 1920'de resmen tanıdı. Müttefikler Ermenistan'a gerekli malî ve askerî destekten kaçındı; tanıma bu yüzden büyük ölçüde diplomatik kaldı.", ic_not_d:"LAB-3112 d’den taşındı: TDV'ye göre müttefikler",
   kaynak:"TDV sevr-antlasmasi ('Mayıs 1918'de Erivan'da kurulan Ermenistan Cumhuriyeti'ni İngiltere, Fransa ve İtalya 19 Ocak 1920 tarihinde, Amerika 23 Nisan 1920'de resmen tanıdı'; İngiltere'nin 15 Ağustos 1919'da bölgeden çekilmesi)" },
 
 { kimlik:"m-017545","toprak":true,  t:"1920-04-23", devlet:"ermenistan-demokratik-cumhuriyeti", devletler:["ermenistan-demokratik-cumhuriyeti","abd"],

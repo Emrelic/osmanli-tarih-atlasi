@@ -68,8 +68,8 @@ window.KRONOLOJI_VENEDIK_CAMBRAI_1573 = [
 
 { kimlik:"m-038738","toprak":true,  t:"1570-07-02", devlet:"osmanli", devletler:["osmanli","kibris-venedik","venedik"], b:"Osmanlı ordusu Limasol'u ele geçirdi — Kıbrıs'taki ilk fetih", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Limasol",
   etiket:["askeri","konu-askeri"],
-  d:"Osmanlı ordusu, fazla direnişle karşılaşmadan 2 Temmuz 1570'te Limasol'u ele geçirdi; Lefkoşe kuşatması 25 Temmuz'da başladı.",
-  kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Kıbrıs» (islamansiklopedisi.org.tr/kibris) — «28 Muharrem 978 (2 Temmuz 1570) tarihinde Limasol’u ele geçirdi»",
+  d:"Osmanlı ordusu, fazla direnişle karşılaşmadan 2 Temmuz 1570'te Limasol'u ele geçirdi; Lefkoşe kuşatması 27 Temmuz'da başladı.", ic_not_d:"LAB-3112 düzeltme: «25» → «27»; dayanak: m-232334: Tanrıvermiş (Harp Tarihi Dergisi 10) + Eliaçık (Türkiyat Araştırmaları Dergisi 21): «4 Temmuz 1570'te karaya asker çıkartılıp 27 Temmuz'da Lefkoşa kalesi kuşatması başlamıştır»",
+  kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Kıbrıs» (islamansiklopedisi.org.tr/kibris) — «28 Muharrem 978 (2 Temmuz 1570) tarihinde Limasol’u ele geçirdi» · Lefkoşe kuşatmasının günü: A. Tanrıvermiş, Harp Tarihi Dergisi 10 (2024); M. Eliaçık, Türkiyat Araştırmaları Dergisi 21, s. 3 (27 Temmuz; m-232334)",
   ic_not:"Hicrî 28 Muharrem 978 ↔ 2 Temmuz 1570 (TDV, Jülyen). ÇELİŞKİ/İÇ TUTARSIZLIK: TDV `larnaka` Larnaka körfezine demirlemeyi 29 Muharrem 978 (3 Temmuz 1570) verir (ayrı madde, aşağıda); TDV `kibris` 'Limasol 2 Temmuz'. Çıkarma sırası kaynakta açık değildir; iki gün de kaynağıyla yazıldı. Tek kaynak (iki TDV maddesi)." },
 
 { kimlik:"m-038739","toprak":false,  t:"1570-07-03", devlet:"osmanli", devletler:["osmanli","kibris-venedik","venedik"], b:"Osmanlı donanması Larnaka körfezine demirledi — Serdar Lala Mustafa Paşa çıkarma emri verdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tuzla (Larnaka)",
@@ -99,7 +99,7 @@ window.KRONOLOJI_VENEDIK_CAMBRAI_1573 = [
 
 { kimlik:"m-038744","toprak":false,  t:"1571-08-17", devlet:"venedik", devletler:["venedik","osmanli","kibris-venedik"], b:"Marcantonio Bragadin'in idamı (Magosa)", tur:"kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Magosa",
   etiket:["siddet","askeri","konu-askeri"],
-  d:"Magosa'nın teslimi sonrası kısa süre esir tutulan Marcantonio Bragadin 17 Ağustos 1571'de öldürüldü. TDV, Lala Mustafa Paşa'nın misilleme olarak Bragadino ve on bir beyin idamını emrettiğini yazar (gün vermez).",
+  d:"Magosa'nın teslimi sonrası kısa süre esir tutulan Marcantonio Bragadin 17 Ağustos 1571'de öldürüldü. Lala Mustafa Paşa misilleme olarak Bragadino ve on bir beyin idamını emretmişti.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «TDV, Lala Mustafa Paşa'nın misilleme olarak Bragadino ve on bir beyin idamını emrettiğini yazar (gün vermez).»",
   kaynak:"AÇILDI/OKUNDU: Angelo Ventura, «BRAGADIN, Marcantonio», DBI 13 (1971), Treccani (treccani.it/enciclopedia/marcantonio-bragadin_(Dizionario-Biografico)/) — «Dopo breve prigionia, il 17 agosto si compiva il martirio del Bragadin» · «Il giorno dopo, 1º agosto, furono sottoscritti i capitoli» · TDV «Kıbrıs»: «Lala Mustafa Paşa misilleme olarak Bragadino ve on bir beyin idam edilmesini emretti» (gün yok)",
   ic_not:"Jülyen. ÇELİŞKİ (kayıt): bir 2025 Sapienza (iris.uniroma1.it) çalışması arama özetinde 15 Ağustos der; sayfa açılmadı ('okunmadı'), sayılmaz. Gün için tek okunmuş kaynak Treccani DBI. TDV gün vermez, çelişmez." },
 

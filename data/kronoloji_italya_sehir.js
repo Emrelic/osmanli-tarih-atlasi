@@ -38,7 +38,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["denizcilik","ticaret","kurulus","konu-askeri","konu-siyasi","konu-ekonomi"],
   yer_id:"Cenova",
-  d:"Atlas 1281'de açıldığında Cenova, Ligurya kıyısına sıkışmış küçük bir cumhuriyet olarak görünür; oysa gerçek gövdesi karada değil denizdedir. Nymphaeum Antlaşması'ndan (1261) beri Karadeniz'in kapısı elindedir, Ege'de ve Suriye kıyısında koloni ağı işletmektedir. Şehri, birbirini boğazlayan Doria, Spinola, Grimaldi ve Fieschi aileleri yönetir; anayasa değil aile dengesi hüküm sürer.",
+  d:"1281'de Cenova, Ligurya kıyısına sıkışmış küçük bir cumhuriyet olarak görünür; oysa gerçek gövdesi karada değil denizdedir. Nymphaeum Antlaşması'ndan (1261) beri Karadeniz'in kapısı elindedir, Ege'de ve Suriye kıyısında koloni ağı işletmektedir. Şehri, birbirini boğazlayan Doria, Spinola, Grimaldi ve Fieschi aileleri yönetir; anayasa değil aile dengesi hüküm sürer.", ic_not_d:"LAB-3112 d’den taşındı: Atlas … açıldığında",
   kaynak:"Steven A. Epstein, Genoa and the Genoese, 958-1528 (University of North Carolina Press, 1996)" },
 
 { taraflar: ["piza", "cenova"], kimlik:"m-007711","toprak":false,  t:"1284-08-06",
@@ -386,7 +386,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
   etiket:["osmanli","ticaret","toprak-kayip","konu-askeri","konu-ekonomi"],
   yer_id:"Yeni Foça",
-  d:"Fâtih Sultan Mehmed, Ceneviz Maonası'nın elindeki Foça'yı aldı; buradaki şap madenleri Avrupa dokuma sanayiinin boya sabitleyicisini karşılıyor ve Cenova'ya tekel kârı sağlıyordu. Tekelin kırılması, on yıl sonra Papalık'ın Tolfa şap yataklarını işletmesiyle kalıcı hâle geldi. TDV'nin 'ceneviz' maddesi kaybı 1455'e, 'foça' maddesi ise Osmanlı idaresine geçişi 1465'e koyar.", ic_not_d:"iki tarih arasındaki fark bu maddede açıkça bırakılmıştır.",
+  d:"Fâtih Sultan Mehmed, Ceneviz Maonası'nın elindeki Foça'yı aldı; buradaki şap madenleri Avrupa dokuma sanayiinin boya sabitleyicisini karşılıyor ve Cenova'ya tekel kârı sağlıyordu. Tekelin kırılması, on yıl sonra Papalık'ın Tolfa şap yataklarını işletmesiyle kalıcı hâle geldi.", ic_not_d:"iki tarih arasındaki fark bu maddede açıkça bırakılmıştır. · LAB-3112 d’den taşındı: TDV'nin 'ceneviz' maddesi kaybı 1455'e, 'foça' maddesi ise Osmanlı idaresine geçişi 1465'e koyar.",
   kaynak:"TDV 'ceneviz' (1455) ile TDV 'foca' (1465) ÇELİŞİYOR — çelişki gizlenmedi; ayrıca Balard, La Romanie génoise · W. Miller, Essays on the Latin Orient, Cambridge 1921, s.295-296, 337: Yeni Foça 31 Ekim 1455, Eski Foça 24 Aralık 1455", ic_not_t:"GEZI-BEYLIK-3012: eski t 1455-12-01 idi; iki kaynak (Miller gün, TDV ceneviz yıl) 1455 verir" },
 
 { kimlik:"m-009767","toprak":true,  taraflar:["cenova"], t:"1456-01-01",
@@ -410,7 +410,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"isyan", onem:4, dunya:1, kapsam:"ic",
   etiket:["isyan","siyaset","konu-siyasi","konu-isyan"],
   yer_id:"Cenova",
-  d:"Halk ayaklanması Fransız garnizonunu şehirden attı ve cumhuriyet yeniden ilan edildi. Fransa'nın İtalya'daki ilk büyük ayağı böyle kaybedildi. Aynı yıl Cenova, Karadeniz'deki son büyük kalelerinden Amasra'yı Osmanlı'ya kaptıracaktı.",
+  d:"Halk ayaklanması Fransız garnizonunu şehirden attı ve cumhuriyet yeniden ilan edildi. Fransa'nın İtalya'daki ilk büyük ayağı böyle kaybedildi. Cenova, Karadeniz'deki son büyük kalelerinden Amasra'yı iki yıl önce (1459) Osmanlı'ya kaptırmıştı.", ic_not_d:"LAB-3112 düzeltme: «Aynı yıl Cenova, Karadeniz'deki son büyük kalelerinden Amasra'yı Osmanlı'ya kaptıracaktı.» → «Cenova, Karadeniz'deki son büyük kalelerinden Amasra'yı iki yıl önce (1459) Osmanlı'ya kaptırmıştı.»; dayanak: bulgu: Amasra maddeleri 1459-06-20",
   kaynak:"Epstein, Genoa and the Genoese" },
 
 { kimlik:"m-009811","toprak":true,  t:"1459-06-20",
@@ -631,7 +631,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"ekonomi", onem:5, dunya:4, kapsam:"dis",
   etiket:["finans","ticaret","kurulus","konu-siyasi","konu-ekonomi"],
   yer_id:"",
-  d:"Cenevizli bankerler, Besançon'dan taşıdıkları poliçe panayırlarını Piacenza'da yılda dört kez toplanacak biçimde yeniden kurdu. Burada nakit değil senet mahsuplaşıyor, Avrupa'nın bütün büyük ödemeleri birkaç günde kapanıyordu. 1579-1621 arası bütün kıtanın faiz oranı fiilen bu masalarda belirlendi; Braudel bu döneme 'Cenevizlilerin Yüzyılı' adını verir. Olayın mahalli Piacenza'dır.", ic_not_d:"Piacenza yerleşim havuzunda yok, yer_id boş bırakıldı — uydurulmadı · harfiyen: (Olayın mahalli PIACENZA'dır; yerleşim havuzunda karşılığı YOKTUR, bu yüzden yer_id boş bırakıldı — uydurulmadı.)",
+  d:"Cenevizli bankerler, Besançon'dan taşıdıkları poliçe panayırlarını Piacenza'da yılda dört kez toplanacak biçimde yeniden kurdu. Burada nakit değil senet mahsuplaşıyor, Avrupa'nın bütün büyük ödemeleri birkaç günde kapanıyordu. 1579-1621 arası bütün kıtanın faiz oranı fiilen bu masalarda belirlendi; Braudel bu döneme 'Cenevizlilerin Yüzyılı' adını verir.", ic_not_d:"Piacenza yerleşim havuzunda yok, yer_id boş bırakıldı — uydurulmadı · harfiyen: (Olayın mahalli PIACENZA'dır; yerleşim havuzunda karşılığı YOKTUR, bu yüzden yer_id boş bırakıldı — uydurulmadı.) · LAB-3112 d’den taşındı: Olayın mahalli Piacenza'dır.",
   kaynak:"Braudel, La Méditerranée; Cambridge Economic History of Europe, c. IV" },
 
 { kimlik:"m-011798","toprak":false,  taraflar:["cenova"], t:"1590-01-01",
@@ -1044,7 +1044,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["kurulus","idari","konu-siyasi","konu-idari"],
   yer_id:"Ferrara",
-  d:"Atlas açıldığında Este ailesi kırk yıldır Ferrara'nın efendisidir ve Modena ile Reggio'ya doğru genişlemektedir. Aile, unvanını ne imparatordan ne papadan almıştır; şehir meclisinin kendisine verdiği 'signore' sıfatıyla yönetir. İtalya'nın komün cumhuriyetlerinden senyörlüklere geçişinin en erken ve en kalıcı örneğidir.",
+  d:"1281'de Este ailesi kırk yıldır Ferrara'nın efendisidir ve Modena ile Reggio'ya doğru genişlemektedir. Aile, unvanını ne imparatordan ne papadan almıştır; şehir meclisinin kendisine verdiği 'signore' sıfatıyla yönetir. İtalya'nın komün cumhuriyetlerinden senyörlüklere geçişinin en erken ve en kalıcı örneğidir.", ic_not_d:"LAB-3112 d’den taşındı: Atlas açıldığında",
   kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1240 (Este Ferrara'yı kesin ele geçirdi); Obizzo 1264'ten itibaren yönetti [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Enc. Italiana «Ferrara» arandı, gün bulunamadı" },
 
 { kimlik:"m-007746","toprak":true,  taraflar:["ferrara"], t:"1288-12-15",
@@ -1092,7 +1092,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"kriz", onem:3, dunya:1, kapsam:"ic",
   etiket:["hanedan","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Ferrara",
-  d:"Marki Niccolò III, karısı Parisina ile üvey oğlu Ugo'nun ilişkisini öğrenince ikisini de kale zindanında başlattı. Olay bütün İtalya'da anlatıldı ve yüzyıllar boyunca şiire, operaya, romana konu oldu. Byron'ın 'Parisina'sı bu vakadır.",
+  d:"Marki Niccolò III, karısı Parisina ile üvey oğlu Ugo'nun ilişkisini öğrenince ikisini de kale zindanında idam ettirdi. Olay bütün İtalya'da anlatıldı ve yüzyıllar boyunca şiire, operaya, romana konu oldu. Byron'ın 'Parisina'sı bu vakadır.", ic_not_d:"LAB-3112 düzeltme: «başlattı.» → «idam ettirdi.»; dayanak: k: Treccani «Parisina Malatesta'yı ve oğlu Ugo'yu idam ettirdi»; DBI idam 21 Mayıs 1425 gecesi",
   kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1425 (Niccolò III karısı Parisina Malatesta'yı ve oğlu Ugo'yu idam ettirdi) · 30.12.2026 gün teyidi: DBI «Malatesta, Laura, detta Parisina», https://www.treccani.it/enciclopedia/laura-detta-parisina-malatesta_(Dizionario-Biografico)/ : idam 21 Mayıs 1425 gecesi" },
 
 { kimlik:"m-009456","toprak":false,  taraflar:["ferrara"], t:"1429-12-01", ic_not_t:"[yalnız ay teyitli] Treccani DBI 'Este, Leonello d'': Guarino'nun 'arrivo a Ferrara (dicembre 1429)'. ÇELİŞKİ: DBI 'Guarini, Guarino' '23 aprile era già a Ferrara' der (yıl bağlamı net değil). Eski gün 2 Ocak desteksiz. (KASA SALI kuyruğu L2-14; KASA PAZAR 4 Kasım 2026)",
@@ -1135,13 +1135,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Papa II. Paul, Borso'yu Ferrara dükü ilan etti; aile böylece hem imparatorluk hem papalık tarafından hükümdar sayıldı. Borso törenden birkaç ay sonra öldü ve yerine kardeşi Ercole geçti. İki efendiye birden bağlı olmak Este'nin hem gücü hem kırılganlığıydı.",
   kaynak:"Enciclopedia Italiana «FERRARA» (Longhena, Agnelli, Avanzi, Bennati; 1932), https://www.treccani.it/enciclopedia/ferrara_(Enciclopedia-Italiana)/ · Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 14 Nisan 1471 (Papa II. Paulus Borso'yu Ferrara dükü yaptı)" },
 
-{ kimlik:"m-010120","toprak":false,  taraflar:["ferrara"], t:"1482-01-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] Treccani DBI 'Ercole I d'Este': 'guerra di Ferrara (1482-1484)' — yalnız yıl; eski gün 05-03 teyitsiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)",
+{ kimlik:"m-010120","toprak":false,  taraflar:["ferrara"], t:"1482-05-01", gun:"1 Mayıs 1482", kesinlik:"gun", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] Treccani DBI 'Ercole I d'Este': 'guerra di Ferrara (1482-1484)' — yalnız yıl; eski gün 05-03 teyitsiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026) · LAB-3112: t 1482-01-01 → 1482-04-01; dayanak: Nisan 1482 (savaş başladı; · LAB-3112b (yeniden sınama): t 1482-04-01 → 1482-05-01; Nisan 1482 (Enc. dei Papi) Napoli birliklerinin Papalık toprağına girişini tarihler; Ferrara'ya saldırı 1 Mayıs 1482 · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1482-05-01",
   b:"Tuz Savaşı — Venedik ve Papalığın Ferrara'ya saldırması",
   tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","ticaret","ittifak","konu-askeri","konu-diplomasi","konu-ekonomi"],
   yer_id:"Ferrara",
   d:"Comacchio tuzlalarının işletilmesi yüzünden Venedik, Papa IV. Sixtus'la birleşip Ferrara'ya savaş açtı; şehir kuşatıldı, kırsalı yakıldı. Dük Ercole I ölümcül hastalanırken karısı Eleonora d'Aragona savunmayı yönetti. Bir tuz anlaşmazlığının bütün İtalya'yı savaşa sokması, yarımadanın denge sisteminin ne kadar kırılgan olduğunu gösterir.",
-  kaynak:"Enciclopedia dei Papi «SISTO IV» (G. Lombardi, 2000), https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: Nisan 1482 (savaş başladı; Venedik+Roma Ferrara'ya karşı) [yalnız yıl ve ay teyitli; gün teyitsiz] · 30.12.2026: Enc. dei Papi «Sisto IV» arandı, gün bulunamadı" },
+  kaynak:"Enciclopedia dei Papi «SISTO IV» (G. Lombardi, 2000), https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: Nisan 1482 (savaş başladı; Venedik+Roma Ferrara'ya karşı) [yalnız yıl ve ay teyitli; gün teyitsiz] · 30.12.2026: Enc. dei Papi «Sisto IV» arandı, gün bulunamadı · M. Mallett, «Venezia e la politica italiana: 1454-1530», Storia di Venezia (Treccani), https://www.treccani.it/enciclopedia/venezia-e-la-politica-italiana-1454-1530_(Storia-di-Venezia)/: «Il 1° maggio 1482 si scatenò su Ferrara l'attacco concertato di due armate» (okundu 31.12.2026) · DBI «Ercole I d'Este»: papanın Ferrara'yı Venedik'e önermesi ve Sanseverino'nun saldırısı, Mayıs 1482" },
 
 { kimlik:"m-010148","toprak":true,  taraflar:["ferrara"], t:"1484-08-07",
   b:"Bagnolo Barışı — Polesine'nin Venedik'e bırakılması",
@@ -1308,7 +1308,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"isgal", onem:5, dunya:3, kapsam:"ic",
   etiket:["isgal","son","anayasa","konu-askeri","konu-siyasi","konu-islahat","konu-hukuk"],
   yer_id:"Modena",
-  d:"Fransız ordusu dükalığı işgal etti, dük kaçtı ve topraklar ertesi yıl Cispadan Cumhuriyeti'ne katıldı; İtalyan üç renkli bayrağı ilk kez bu cumhuriyette kabul edildi. Este devleti beş yüz elli altı yıl sonra ilk kez ortadan kalktı. Napolyon Este koleksiyonlarının bir bölümünü Paris'e taşıttı.",
+  d:"Fransız ordusu dükalığı işgal etti, dük kaçtı ve topraklar aynı yıl Cispadan Cumhuriyeti'ne katıldı; İtalyan üç renkli bayrağı ilk kez bu cumhuriyette kabul edildi. Este devleti beş yüz elli altı yıl sonra ilk kez ortadan kalktı. Napolyon Este koleksiyonlarının bir bölümünü Paris'e taşıttı.", ic_not_d:"LAB-3112 düzeltme: «ertesi» → «aynı»; dayanak: k: Cispadana birliği oylaması 16 Ekim 1796 (işgal 6 Ekim 1796)",
   kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: Dük Ercole III 7 Mayıs 1796'da Venedik'e kaçtı; Fransız işgali 6 Ekim 1796; Bonaparte kararnamesi 4 Ekim; Cispadana birliği oylaması 16 Ekim 1796 [atlas günü 1796-06-19 idi, kaynağa göre 1796-10-06 yapıldı]" },
 
 { kimlik:"m-014746","toprak":true,  taraflar:["ferrara"], t:"1814-07-15",
@@ -1349,7 +1349,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["kurulus","finans","idari","konu-siyasi","konu-idari","konu-ekonomi"],
   yer_id:"Siena",
-  d:"Atlas açıldığında Siena, papalığın parasını işleten bankerleriyle Avrupa'nın en zengin şehirlerinden biridir; Bonsignori ailesinin 'Gran Tavola'sı kıtanın en büyük bankasıdır. Şehir Floransa ile toprak ve yol rekabeti içindedir. Altı yıl sonra kurulacak Dokuzlar hükümeti, cumhuriyetin altın çağını açacaktır.",
+  d:"1281'de Siena, papalığın parasını işleten bankerleriyle Avrupa'nın en zengin şehirlerinden biridir; Bonsignori ailesinin 'Gran Tavola'sı kıtanın en büyük bankasıdır. Şehir Floransa ile toprak ve yol rekabeti içindedir. Altı yıl sonra kurulacak Dokuzlar hükümeti, cumhuriyetin altın çağını açacaktır.", ic_not_d:"LAB-3112 d’den taşındı: Atlas açıldığında",
   kaynak:"Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ · Dizionario Biografico degli Italiani «BONSIGNORI, Giuliano» (G. Catoni, vol. 12, 1971), https://www.treccani.it/enciclopedia/bonsignori_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: Dokuzlar 1287; Gran Tavola XIII. yy'ın en güçlü Avrupa bankası [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani «Siena», DBI «Bonsignori» arandı, gün bulunamadı" },
 
 { kimlik:"m-007743","toprak":false,  taraflar:["siena"], t:"1287-01-02",

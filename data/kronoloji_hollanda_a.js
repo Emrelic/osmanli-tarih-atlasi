@@ -75,7 +75,7 @@ window.KRONOLOJI_HOLLANDA_A = [
 { taraflar: ["hollanda"], kimlik:"m-038777","toprak":false,  t:"1619-02-20", b:"Oldenbarnevelt yirmi dört kişilik özel mahkeme önüne çıkarıldı", tur:"idari", onem:3, dunya:2, kapsam:"ic",
   etiket:["siyaset","oldenbarnevelt"],
   yer_id:"Lahey",
-  d:"Oldenbarnevelt, yarısı Hollandalı olmayan, çoğu düşmanı olan yirmi dört kişilik özel mahkemede yargılanmaya başladı; belgelere bakmasına ya da savunmasını yazılı sunmasına izin verilmedi. Yargılama 13 Mayıs 1619'daki idamla sonuçlandı (idam atlasta mevcut).",
+  d:"Oldenbarnevelt, yarısı Hollandalı olmayan, çoğu düşmanı olan yirmi dört kişilik özel mahkemede yargılanmaya başladı; belgelere bakmasına ya da savunmasını yazılı sunmasına izin verilmedi. Yargılama 13 Mayıs 1619'daki idamla sonuçlandı.", ic_not_d:"LAB-3112 d’den taşındı: sonuçlandı (idam atlasta mevcut).",
   kaynak:"Encyclopaedia Britannica 11. basım (1911), 'Oldenbarneveldt, Johan van': \"On the 20th of February 1619 he was arraigned before a special court of twenty-four members, only half of whom were Hollanders\"",
   ic_not:"Tek kaynak (EB1911); gün cümlede okundu." },
 { taraflar: ["hollanda"], kimlik:"m-038778","toprak":false,  t:"1619-04-23", b:"Dordrecht Sinodu 'Dort Kanonları'nı kabul etti", tur:"din", onem:4, dunya:3, kapsam:"ic",

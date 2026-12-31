@@ -4368,3 +4368,74 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-KIRIM-CERKEZ-3112-3: Temrük 1515'ten başlar (kale). TDV «Çerkezler» Temrük'ü Ceneviz kolonileri arasında sayar; Osmanlı öncesi yerleşimin dönemi araştırılmadı. İnci 2019 (Öztürk 2000, s. 108): kale XVI. yüzyılın ilk çeyreğinde yapıldı.
 - [ ] B-KIRIM-CERKEZ-3112-4: 1484 için ikinci bağımsız kaynak bulunamadı (DergiPark arandı; A. İnci, Kafkasya Çalışmaları 5/9, 2019 okundu, 1480 ve 1484'ü anmaz; İ. Bülbül, Vakanüvis 2, 2017 bağı Hacı Giray devrine koyar: Ç-CERKEZ-HACIGIRAY). BA, HH, nr. 1022 görülmedi.
 - [ ] B-KIRIM-CERKEZ-3112-5: çeviri kuyruğu denetim/CEVIRI-KUYRUK-KIRIM-3112.json (çeviri yapılmadı; m-010003, m-200009, m-200010'un çeviri anahtarı eski yerinde). Silinen m-010010'un sayfası ve paketler yayın adımında tazelenir. Tam denetle koşulmadı.
+
+## B-DUZELT-LAB-3112 (31 Aralık 2026, Mac, dal duzelt-lab-3112; satırlar `denetim/DUZELTME-UYGULAMA-LAB-3112.tsv`)
+
+### Akademik kaynak bekleyen günler (yıla döndü, aday gün `ic_not_t`de)
+- [ ] LAB-GUN-1: m-029378 Şerif Hüseyin'in halifelik ilanı, aday Mart 1924 (gün 3, 5, 7, 11 çelişkili). Okunmadı: Geopolitics Quarterly 21/2 (2025) s. 148-170 (PDF inmedi), Teitelbaum 1998.
+- [ ] LAB-GUN-2: m-027470 Lübnan 1845 çatışması, aday nisan sonu-haziran başı. Okunmadı: TDV «Lübnan» (403), Farah 2000.
+- [ ] LAB-GUN-3: m-025685 ve m-025694 Zhang Xianzhong, aday Kasım 1645 ve Ekim 1646. Okunmadı: Parsons 1957, Dai 2009, Zürcher 2002.
+- [ ] LAB-GUN-4: m-027931 Hakodate deniz savaşı, aday haziran 1869 (Meiji 2/5/4-11). Okunmadı: Héon 2010, Japon arşivi.
+- [ ] LAB-GUN-5: m-028959 Hokand özerkliğine savaş kararı, aday Ocak 1918 (takvimi de belirsiz). Okunmadı: Khalid 2015, Bergne 2003.
+- [ ] LAB-GUN-6: m-028960 Svat'ta Badşah seçimi, aday Kasım 1918 (1917 diyen anlatım var). Okunmadı: QAU makalesi (403).
+- [ ] LAB-GUN-7: m-013264 Manipur'da Vaişnavizm; Ekim 1717 kralın inisiyasyonunu tarihler, devlet dini ilanının günü bulunamadı.
+- [ ] LAB-GUN-8: m-200036 aynı ciltte iki tarih (Majumdar VII: s. 131 Ekim 1578, s. 337 4 Nisan 1578); 4 Nisan yazıldı, ikinci bağımsız kaynak (Akbarnâme III) okunmadı.
+- [ ] LAB-GUN-9: m-010126 Ferrara Savaşı hâlâ 1482-05-03; Mallett'e göre saldırı 1 Mayıs 1482 (m-010120 oraya alındı). İkisi aynı güne alınsın mı? Venedik kırılması yok, hakem bekliyor.
+
+### Uygulanmayan LAB satırları
+- [ ] LAB-44: m-017835 Vatikan `t` 1929-02-11 → 7 Haziran: künye ve kırılma bilerek imza gününde; `gun` alanı imza gününe göre yazılmalı.
+- [ ] LAB-45: m-018518 Umberto II'nin ayrılışı (13 Haziran 1946 ↔ «Temmuz»): akademik dayanak yok.
+- [ ] LAB-54: m-011231 Kazan «dokuz asırlık» ↔ «VI. yüzyıldan beri»: TDV «Kazan Hanlığı» okunmadan seçilemez.
+- [ ] LAB-112: m-599002 Erzurum belirsizlik beyanı okura gerekli, iç nota taşınmadı.
+- [ ] LAB-194: m-016497 Formosa'nın yer adları madde bilgisi, taşınmadı.
+- [ ] LAB-218: m-018530 Pasifik adaları madde bilgisi, taşınmadı.
+- [ ] LAB-240: m-038795 Dejima'nın alanı 200 x 80 yarda ↔ 16 hektar: alan akademik kaynakla bakılmalı.
+- [x] LAB-260: m-007646 Mantova 1281 Bonacolsi olarak düzeltildi (31.12.2026, bu dal).
+- [ ] LAB-993, LAB-994: m-011603 Frobisher Ağustos 1576: kayıttaki not «t değişmez, karar KASA/Emre» diyor.
+- [ ] LAB-1024, LAB-1025: m-026062 Sardinya 1717: donanma 29 Temmuz'da ayrıldı, ada eylül başında alındı; ay seçilemedi.
+
+### Yer adları
+- [ ] LAB-YER: `yer` alanı sitede «📍» satırında okura GÖRÜNÜR. Silinen kısa yer listeleri (22 madde) `yer`e yazıldı; 17-34 adlık dört Japonya listesi (m-008212, m-008254, m-012001, m-015902) yalnız `ic_not_d`de duruyor. Görünmeyen bir alan istenirse şemaya eklenmeli.
+
+### Sayfası görülmeyen günler (3.-4. tur; TDV sitesi 403 veriyor: afganistan ve abdulaziz-b-suud bir kez denendi, ötekiler denenmedi; eski güne döndü, aday gün ve alıntı `ic_not_t`de)
+- [ ] LAB-GUN-10: m-017783 aday Temmuz 1925. TDV/suriye denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-11: m-024063 aday Ağustos 1370. TDV/tekeogullari denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-12: m-024294 aday Aralık 1402. TDV/izmir denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-13: m-027407 aday 15 Temmuz 1840. TDV/londra-antlasmasi denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-14: m-028887 aday 30 Nisan 1915. Toynbee, Survey 1925 I, s. 274, 287 denenmedi (m-943336 «okundu» der); TDV/asir--suudi-arabistan denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-15: m-029400 aday Kasım 1925. FRUS 1925 II belge 75: açılamadı (iki denemede yalnız cilt dizini geldi); Provence denenmedi.
+- [ ] LAB-GUN-16: m-031815 aday Eylül 1995. Oxford «Oslo» kaynağı denenmedi; TDV 1994 der, çelişki açık.
+- [ ] LAB-GUN-17: m-032018 aday Eylül 2000. TDV maddesi (kayıtta «TDV-ARF») denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-18: m-032092 aday Temmuz 2003. CRS raporu denenmedi (congress.gov RL33487'yi de vermedi).
+- [ ] LAB-GUN-19: m-032314 aday Mart 2025. CRS raporu RL33487 (congress.gov) açılamadı.
+- [ ] LAB-GUN-20: m-032316 aday Mart 2025. CRS raporu denenmedi (congress.gov RL33487'yi de vermedi).
+- [ ] LAB-GUN-21: m-032318 aday Ekim 2025. CRS raporu denenmedi (congress.gov RL33487'yi de vermedi).
+- [ ] LAB-GUN-22: m-039671 aday Mayıs 1508. Baluken 2021, s. 55-56 denenmedi.
+- [x] LAB-GUN-23: m-013150 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1709-08-01 geri yazıldı.
+- [x] LAB-GUN-24: m-015191 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1834-01-09 geri yazıldı.
+- [x] LAB-GUN-25: m-015562 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1854-01-06 geri yazıldı.
+- [x] LAB-GUN-26: m-017182 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1917-12-19 geri yazıldı.
+- [ ] LAB-GUN-27: m-025763 aday Temmuz 1658 (21 ya da 31). TDV/baburluler denenmedi (site 403 veriyor), TDV/evrengzib denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-28: m-028813 aday Ocak 1913. Jagou, RET 78 (2025) açılamadı.
+- [ ] LAB-GUN-29: m-039059 aday Aralık 1858. TDV/baburluler denenmedi (site 403 veriyor).
+- [x] LAB-GUN-30: m-200055 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1607-02-01 geri yazıldı.
+- [ ] LAB-GUN-31: m-009005 aday Nisan 1396. TDV/nigbolu-savasi denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-32: m-016821 aday Mart 1912. TDV/senusi-ahmed-serif denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-33: m-016942 aday Ağustos 1914. TDV/fizan denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-34: m-017181 aday Nisan 1917. TDV/senusiyye denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-35: m-017802 aday Şubat 1926. TDV/senusiyye denenmedi (site 403 veriyor); TDV/berka 1927 der.
+- [ ] LAB-GUN-36: m-023934 aday Mayıs 1348. Bowsky makalesi açılamadı (eClass giriş istiyor); Agnolo di Tura kroniği açılamadı (sunucu cevap vermiyor).
+- [ ] LAB-GUN-37: m-039054 aday Aralık 1856. TDV/nasirüddin-sah denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-38: m-039215 aday Temmuz 1920. TDV/suriye denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-39: m-011705 aday Temmuz 1581. TDV/kucum-han denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-40: m-015830 aday Ocak 1865. TDV/yakub-beg denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-41: m-028024 aday Mart 1873. TDV/hive-hanligi denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-42: m-028961 aday 19 Ocak 1918 (6 Ocak Jülyen). Riasanovsky & Steinberg 2010 ve Cambridge History of Russia III (m-039201'in dayanağı) denenmedi.
+- [ ] LAB-GUN-43: m-949804 aday Ağustos 1584; 6 günü kaynaksız. TDV/kucum-han denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-44: m-010453 aday 19 Mayıs 1507 (7 Muharrem 913). TDV/zunnun-argun denenmedi (site 403 veriyor).
+- [ ] LAB-GUN-45: m-029418 aday 10 Ocak 1926. TDV/abdulaziz-b-suud açılamadı (bir kez denendi, 403). ÇELİŞKİ: `t` 8 Ocak (dayanağı kayıtta yok) ↔ TDV 10 Ocak; Ç-LAB-3112-1, hakem bekliyor; site yalnız «Ocak 1926» gösterir.
+- [ ] LAB-GUN-46: m-029256 aday 15 Mayıs 1921. MSU sayfası açıldı, 30 Nisan 1920 anayasasıdır, 1921'i vermez; Advantour açıldı («On 15 May 1921 in Khiva, the Second All Khorezm Kurultay was convened») ama gezi sitesidir, akademik dayanak değil.
+- [ ] LAB-GUN-47: m-030889 aday Ekim 1973. FRUS E-9/2 basın açıklaması açıldı: ambargoyu yalnız «1973–1974» diye tarihler, Ekim savaşın ayıdır.
+- [ ] LAB-GUN-48: m-017885 aday Kasım 1933. TDV/afganistan açılamadı (bir kez denendi, 403).
+- [ ] LAB-GUN-49: m-017889 13. Dalai Lama'nın ölümü, aday 17 Aralık 1933. dalailama.com kronolojisi günü verir (sayfa görüldü) ama akademik değil; Aralık ayının dayanağı da aynı site, Pitt Rivers yalnız 1933 der. Akademik kaynak aranmadı.
+- [ ] LAB-YER-2: yerleşim adı «San Salvador Kalesi, Heping Adasi (Keelung)» → «Adası»: ad anahtardır (yer_id, odak_yer, üretilmiş bölge dosyaları), koşuyla birlikte değişmeli; yalnız `yer` alanları düzeltildi.
