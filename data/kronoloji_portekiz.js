@@ -283,7 +283,7 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Vasco da Gama'nın oğlu Cristóvão da Gama, Osmanlı destekli Adal Sultanlığı hükümdarı Ahmed Gran'ın istilası altındaki Hıristiyan Habeş Krallığı'na dört yüz tüfekli askerle yardıma gitti. Sefer, Portekiz-Osmanlı rekabetinin Kızıldeniz'in dışına, Doğu Afrika'nın içlerine kadar taştığı ender doğrudan çarpışma alanlarından biridir.",
   kaynak:"TDV `habes-eyaleti` (Ahmed el-Mücâhid'in Habeş seferleri bağlamı); standart akademik kronoloji ile çapraz doğrulama — Dikkat: Cristóvão da Gama'nın 1542'de esir düşüp idam edilişi TDV'de doğrudan geçmiyor" },
 
-{ kimlik:"m-011098","toprak":false,  yer_kon:[12.283,37.45], ic_not_odak:"ODAK-3112: Wayna Daga savaşı, aynı gün (metinde yer adı yok) · konum: atlasın m-011099 maddesi", t:"1543-02-21", b:"Ahmed Gran'ın ölümü — Habeşistan'da Osmanlı-Portekiz vekâlet savaşı sona erdi", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011098","toprak":false,  yer_kon:[12.283,37.45], ic_not_odak:"ODAK-3112: Wayna Daga savaşı, aynı gün (metinde yer adı yok) · konum: atlasın m-011097 maddesi", t:"1543-02-21", b:"Ahmed Gran'ın ölümü — Habeşistan'da Osmanlı-Portekiz vekâlet savaşı sona erdi", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","din","konu-askeri","konu-kisiler","konu-din"],
   d:"Osmanlı Yemen valiliğinden silah yardımı alan Adal hükümdarı Ahmed Gran, Cristóvão da Gama'yı önce yenip idam ettirmişti; ama Portekiz destekli Habeş kuvvetleri ertesi yıl onu savaşta öldürdü. Ölümü, bölgedeki müslüman ilerleyişini durdurdu ve Osmanlı'yı 1550'lerden itibaren Habeşistan'a doğrudan bir eyalet (Habeş Eyaleti) kurarak müdahale etmeye yöneltti.",
   kaynak:"TDV `habes-eyaleti`: \"Ahmed el-Mücâhid'in 1543'teki savaşta öldürülmesi\"" },

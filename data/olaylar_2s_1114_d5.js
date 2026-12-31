@@ -51,7 +51,7 @@ window.OLAYLAR_2S1114D5 = [
 
 { taraflar: ["guney-afrika-cumhuriyeti", "namibya"], kimlik:"m-018859","toprak":true,  t:"1994-03-01",
   k:"kayip",
-  onem:2,
+  onem:3,
   dunya:2,
   kapsam:"dis",
   yer_id:"Valvis Körfezi",
@@ -59,6 +59,6 @@ window.OLAYLAR_2S1114D5 = [
   gun:"1 Mart 1994",
   yer:"Valvis Körfezi (Walvis Bay)",
   etiket:["devir","konu-siyasi"],
-  d:"Güney Afrika Cumhuriyeti 1 Mart 1994'te Valvis Körfezi limanını ve açıktaki on iki adayı Namibya hükûmetine devretti; seksen dört yıllık Güney Afrika denetimi sona erdi.",
-  kaynak:"South African History Online, 'Walvis Bay handed over to Namibia' (sahistory.org.za/dated-event/walvis-bay-handed-over-namibia): 1 Mart 1994, \"ended eighty-four years of control\" · hassasiyet: GÜN" },
+  d:"Güney Afrika Cumhuriyeti 1 Mart 1994'te Valvis Körfezi limanını ve açıktaki on iki adayı Namibya hükûmetine devretti; seksen dört yıllık Güney Afrika denetimi sona erdi. Devir, 28 Şubat 1994'te imzalanan antlaşmayla yürürlüğe girdi. Körfez, Namibya'nın 21 Mart 1990'daki bağımsızlığından sonra da enklav olarak Güney Afrika'da kalmıştı.",
+  kaynak:"South African History Online, 'Walvis Bay handed over to Namibia' (sahistory.org.za/dated-event/walvis-bay-handed-over-namibia): 1 Mart 1994, \"ended eighty-four years of control\" · hassasiyet: GÜN · https://sahistory.org.za/dated-event/walvis-bay-handed-over-namibia · https://www.peaceagreements.org/view/596/ · SAHO «Walvis Bay handed over to Namibia» (sahistory.org.za/dated-event/walvis-bay-handed-over-namibia), okundu: 1 Mart 1994, «The South African government ended eighty-four years of control over the Walvis Bay enclave.» · Treaty on Walvis Bay (28 Şubat 1994 imza) arama özetinde", ic_not_ikiz:"AFRIKA-3112 birleştirme: namibya künyesindeki 1994-03-01 «Walvis Körfezi enklavı ve 12 açık deniz adası, 28 Şubat 1994'te imzalanan antlaşmanın yürürlüğe girmesiyle Güney Afrika'dan Namibya'ya devredilir.» kaydı aynı olaydı, buraya alındı. AFRIKA-3112 birleştirme: kronoloji_cok_safrika_denetim_1029.js dosyasındaki 1994-03-01 «Walvis Bay, 84 yıllık Güney Afrika yönetiminin ardından Namibya'ya devredildi» kaydı aynı olaydı, buraya alındı. ic_not_d: AFRIKA-3112: metinden çıkarılan ya da değiştirilen: «Önceki zincir Walvis Bay'i 1990'da Namibya'ya geçiriyordu (hata düzeltildi).»." },
 ];

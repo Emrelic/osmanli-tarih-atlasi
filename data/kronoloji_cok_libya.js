@@ -44,9 +44,9 @@ window.KRONOLOJI_COK_LIBYA = [
 
 { kimlik:"m-943179","toprak":true,  t:"1350-01-01", b:"Kanem'in Fizan'daki denetimine ilişkin son tanıklık (yaklaşık yıl)", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyasi","konu-siyasi"], yer_id:"Zilla (Zella)", devlet:"kanem-bornu", taraflar:["kanem-bornu"],
-  d:"On dördüncü yüzyıl ortasında el-Ömerî, Kanem ülkesinin Mısır yönünde Fizan'ın kuzeydoğusundaki Zella'da başladığını yazdı. Bu tarihten sonra Kanem'in Fizan'ı denetlediğini gösteren tanık yoktur; bölgede bağımsız devletler vardı, adları bilinmediğinden harita Osmanlı ya da Evlâd-ı Muhammed dönemine kadar boş bırakılır.",
+  d:"On dördüncü yüzyıl ortasında el-Ömerî, Kanem ülkesinin Mısır yönünde Fizan'ın kuzeydoğusundaki Zella'da başladığını yazdı. Bu tarihten sonra Kanem'in Fizan'ı denetlediğini gösteren tanık yoktur; bölgede bağımsız devletler vardı.",
   kaynak:"UNESCO General History of Africa IV (1984), D. Lange, «The kingdoms and peoples of Chad», s. 251-252 (tam metin okundu) · B. G. Martin, JAH 10 (1969), yayıncı özeti (bağımsız devletler)",
-  ic_not:"1350 yılı yaklaşıktır: metin 'XIV. yüzyıl ortası' der. Gün ve yıl uydurulmadı, yüzyıl ortası yıl düzeyinde yazıldı." },
+  ic_not:"1350 yılı yaklaşıktır: metin 'XIV. yüzyıl ortası' der. Gün ve yıl uydurulmadı, yüzyıl ortası yıl düzeyinde yazıldı.", ic_not_d:"AFRIKA-3112: metinden çıkarılan ya da değiştirilen: «Bu tarihten sonra Kanem'in Fizan'ı denetlediğini gösteren tanık yoktur; bölgede bağımsız devletler vardı, adları bilinmediğinden harita Osmanlı ya da Evlâd-ı Muhammed dönemine kadar boş bırakılır.»." },
 
 { kimlik:"m-943177","toprak":true,  t:"1550-01-01", b:"Fizan'da Evlâd-ı Muhammed sultanlığı (yaklaşık yıl)", tur:"kurulus", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyasi","konu-siyasi"], yer_id:"Murzuk (Fizan)", devlet:"fezzan", taraflar:["fezzan"],

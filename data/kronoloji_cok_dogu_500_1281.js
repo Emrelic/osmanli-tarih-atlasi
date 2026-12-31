@@ -17562,29 +17562,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "«yılına doğru» yaklaşıklığı; Gao zincirine yazılmadı (aynı TDV maddesi 1009-10’da Zâ hânedanının merkezi Gao’ya taşıdığını söyler; iki cümle arasındaki ilişki TDV’de açıklanmaz)."
  },
- { "kimlik":"m-008112","toprak":true, 
-  "t": "1324-01-01",
-  "b": "Songay Sultanı Asibay Mali Sultanı Mense Mûsâ’ya biat etti; Gao Mali’ye bağlandı",
-  "tur": "toprak-kayip",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Gao",
-  "yer_id": "Gao",
-  "taraflar": [
-   "mali-imparatorlugu",
-   "kevkev"
-  ],
-  "d": "Mali Sultanı Gongon Mûsâ’ya yenilen Songay Sultanı Asibay ona biat edip iki küçük oğlunu rehin verdi; on beş yıl sonra oğullardan Ali Kolen kaçıp Gao’ya döndü ve Songaylar’ın Sonni dönemini (1339-1493) başlattı.",
-  "kaynak": "TDV İslâm Ansiklopedisi «GAO» (https://islamansiklopedisi.org.tr/gao) — okundu: «1324 yılında Songay Sultanı Asibay mağlûp olduğu Mali Sultanı Gongon Mûsâ’ya biat etti ve küçük yaşlardaki iki oğlunu da ona rehin verdi»",
-  "gun": "1324",
-  "kesinlik": "yil",
-  "ic_not": "Gao’nun mevcut atlas zinciri 1324-01-01’de mali-imparatorlugu ile başlar (yama bu uca eşit)."
- },
  { "kimlik":"m-004805", "odak_yer":["Tırgan (Traghan)"], 
   "t": "1075-01-01",
   "b": "Hummay Benî Dûkû hânedanının yerine Kânim’de Seyfiyye (Benî Hummay) hânedanını başlattı",

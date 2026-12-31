@@ -2979,3 +2979,6 @@ NPS «Horse Creek Treaty»: imzalandı, hiç onaylanmadı · University of North
 
 ## Ç-BARACOA-1511 — Baracoa'nın kuruluş yılı (31 Aralık 2026, DUZELT-AMERIKA-3112)
 Wright, The Early History of Cuba (1916): 1511 · bağımsız denetimin bildirdiği karşı iddia: 1513 (kaynağı bu dalda okunmadı) · geleneksel gün 15 Ağustos yalnız yortu günü. m-010516 ve Baracoa kırılması 1511-01-01, yıl hassasiyeti. AÇIK.
+
+## Ç-TORO-1830 — Toro Krallığı'nın Bunyoro'dan ayrılışı (31 Aralık 2026, DUZELT-AFRIKA-3112)
+TDV «uganda»: 1822 (kayıttaki alıntı; sayfa 403, açılamadı) · H. Behrend, Resurrecting Cannibals (James Currey 2011), s. 17-26: 1830 dolayları (bölüm özeti görüldü). Koordinatör kararı: 1830 (yaklaşık, yıl) kalır; m-014905, Toro künyesi ve Fort Portal zinciri birlikte. AÇIK.
