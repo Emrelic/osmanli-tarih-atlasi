@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15'in dondurulan ucuna (33d65c0b80) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 380,
+  "madde": 416,
   "silinen": 52,
   "kunye": 20
  },
@@ -527,6 +527,19 @@
    "d": "Karadağ Sancağı'nın ilk ve tek ayrı sancakbeyi İskender Bey'in ölümüyle sancak, ayrı bir Crnojević-soylu bey atanmadan İşkodra Sancağı'na bağlı, kendine özgü statüsü olan bir birim hâline geldi. İdarecilerin mahallî işlere pek karışmadığı, Çetine vladikasının zamanla en yüksek otorite hâline geldiği yönetim biçimi bu dönemden itibaren gelişti."
   },
   {
+   "kimlik": "m-010891",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1531-01-02",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Başkent Aksum'un ele geçirilmesi",
+   "b": "Eski başkent Aksum'un ele geçirilmesi"
+  },
+  {
    "kimlik": "m-011160",
    "dosya": "data/kronoloji_sinir_guney_g8.js",
    "t": "1549-01-01",
@@ -571,6 +584,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Moskova Çarlığı 1556'da Astarhan'ı da alarak ilerisi için çok önemli sonuçlar doğuracak bir hamle yaptı; Astarhan Hanlığı'nın işgaliyle Aşağı Volga Rus denetimine girdi. Kırım Hanı Devlet Giray bu işgalleri önlemek istediyse de başarılı olamadı. Osmanlılar bu gelişmeye 1569'da Astarhan seferiyle karşılık verdi; ancak Aşağı Volga bölgesinin kontrolünde başarılı olamayınca Moskova Çarlığı ile mücadeleyi Kırım hanına bıraktılar. Böylece Volga'nın tamamı ve Hazar Denizi'ne çıkış Rusya'nın eline geçti."
+  },
+  {
+   "kimlik": "m-011322",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1557-04-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "Özdemir Paşa 2 Cemâziyelâhir 964 (2 Nisan 1557) tarihinde Masavva'ı Osmanlı topraklarına kattı; ardından önemli bir liman olan Arkiko da ele geçirildi. Üç asrı aşkın sürecek bu hâkimiyet, Habeş meliklerinin Avrupalılardan silâh ve insan yardımı almasını, Katolik ve Cizvit papazlarının ülkeye girmesini engelledi."
   },
   {
    "kimlik": "m-011326",
@@ -1134,6 +1159,31 @@
    "gun": "Ağustos-Eylül 1880"
   },
   {
+   "kimlik": "m-016302",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1884-07-05",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Nachtigal, Togo kıyısında yerel şefle antlaşma imzaladı; Alman Togolandı himayesi başladı (Almanya'nın Afrika'daki ilk edinimi)",
+   "b": "Nachtigal, Togo kıyısında yerel şefle antlaşma imzaladı; Alman Togolandı himayesi başladı"
+  },
+  {
+   "kimlik": "m-016385",
+   "dosya": "data/kronoloji_cok_ince_bati_afrika.js",
+   "t": "1889-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "Kong, kuzey-güney ticaret yolu üzerinde bir İslâm ve ticaret merkezi olarak gelişmiş, 1888'de 15.000 nüfuslu bir kasaba olmuştu. Kong Kralı Karamoko Ule (Domba) Watara'nın 1889'da Fransa'nın himayesini kabul etmesi üzerine Samori Ture harekete geçti ve sonraki yıllarda Kong şehrini ve devletin topraklarını zaptetti."
+  },
+  {
    "kimlik": "m-016425",
    "dosya": "data/kronoloji_rusya.js",
    "t": "1891-01-01",
@@ -1144,6 +1194,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Kötü hasat ve devletin geç ve yetersiz müdahalesi, Volga havzasında yarım milyona yakın insanın ölümüyle sonuçlanan büyük bir kıtlığa yol açtı; Tolstoy ve birçok zemstvo gönüllüsünün de katıldığı sivil yardım seferberliği, hükümetin yetersizliğini kamuoyunda görünür kılarak 1890'ların radikalleşmesine katkıda bulundu."
+  },
+  {
+   "kimlik": "m-016529",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1896-10-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "26 Ekim 1896'da Wichale Antlaşması feshedilerek yerine Adisababa Antlaşması imzalandı ve İtalyanlar, Mareb-Belese çizgisi kendilerinde kalmak üzere Etiyopya'nın hükranlık haklarını kabul ettiler. Etiyopya, Avrupa devletlerince tam bağımsızlığı tanınan pek az Afrika devletinden biri oldu."
   },
   {
    "kimlik": "m-016534",
@@ -1189,6 +1251,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Avusturya-Macaristan, 1878'den beri işgal ve idaresinde tuttuğu Bosna-Hersek'i Ekim 1908'de ilhak etti; Bosna'nın Sırbistan ve Karadağ ile sınırları böylece doğrudan Avusturya-Macaristan'ın devletlerarası sınırı oldu. Bosna-Hersek 7 Ekim 1908'de resmen Avusturya-Macaristan toprağı ilan edildi; ilan beyannamesi 5 Ekim tarihliydi ve 6 Ekim'de yayımlandı. Bu yüzden ilhak 5 ya da 6 Ekim olarak da tarihlenir. Bu ilhakla Bosna-Hersek'in tamamı (Bihaç, Bosna Dubiçası, Bosna Novi'si, Bosna Brod'u, Krupa, Bijeljina, Orašje vd.) resmen Avusturya-Macaristan toprağı oldu. İlhak dışarıda devletlerarası antlaşmaları çiğneyen bir adım olarak görüldü; Sırbistan ve Rusya bunu tahrik saydı, savaş tehdidinde bulundu. Saraybosna suikastını hazırlayan örgüt de bu krizin doğurduğu radikalleşmenin ürünüdür."
+  },
+  {
+   "kimlik": "m-016782",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1911-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "İngilizler 1907'den itibaren Nri dinî-siyasî otoritesini yıkmaya çalıştı; Eze Nri Obalike Awka mahkemesine çağrılıp çevre kasabaları bağlayan yasakları kaldırmaya zorlandı. 1911'de 'warrant chief' sistemiyle Nri'nin kalıntı hiyerarşisi bitti ve bölge Güney Nijerya yönetimine katıldı."
   },
   {
    "kimlik": "m-016801",
@@ -1372,6 +1446,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Temmuz 1915'te Radom Avusturya birliklerince işgal edildi. İşgalin günü bilinmiyor."
+  },
+  {
+   "kimlik": "m-017071",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1915-07-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "Güney Afrika Birliği kuvvetleri 9 Temmuz 1915'te Alman Güneybatı Afrikası'nın (Caprivi Şeridi dahil) teslimini aldı. Bechuanaland, Angola ve Kuzey Rodezya ile sınırlar (1890/1886 Anglo-Alman ve Alman-Portekiz antlaşmaları) değişmedi — yalnız egemen taraf Almanya'dan Güney Afrika Birliği'nin askerî işgaline geçti; nihai manda statüsü ancak 1920'de geldi. Khorab barışıyla Alman Güneybatı Afrikası’nın şehirleri (Vindhuk, Rehoboth, Keetmanshoop, Lüderitz, Tsumeb vd.) Güney Afrika/İngiliz yönetimine geçti. Teslim, Tsumeb ve Grutfontein'den güneydeki Bethanie, Koes, Aroab ve Grunau'ya; Outjo, Gobabis, Epukiro, Mariental, Maltahohe, Aranos ve Aminuis'ten kuzeydeki Rundu, Nyangana, Opuwo, Sesfontein ve Tsumkwe'ye dek bütün ülkeyi kapsıyordu."
   },
   {
    "kimlik": "m-017076",
@@ -2013,6 +2099,18 @@
    "d": "İngiliz hakem Simpson'ın Mart 1921 kararıyla Palanga Litvanya'ya, İlukste bölgesi Letonya'ya bırakıldı; Riga'da imzalanan 14 Mayıs 1921 sözleşmesi hattın arazide kurulmasını düzenledi. Hakem kararı 20 ya da 21 Mart 1921 olarak tarihlenir."
   },
   {
+   "kimlik": "m-017701",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1922-07-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "20 Temmuz 1922'de Milletler Cemiyeti Konseyi B-tipi mandaları onayladı: Alman Doğu Afrikası'nın büyük kısmı İngiltere'ye (Tanganyika), Ruanda-Urundi Belçika'ya, Togo Fransa ve İngiltere'ye verildi."
+  },
+  {
    "kimlik": "m-017727",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1923-12-18",
@@ -2627,6 +2725,18 @@
    "d": "Komünist hükümetin baskısıyla Kral I. Mihail 30 Aralık 1947'de feragat etti ve aynı gün Romanya Halk Cumhuriyeti ilan edildi. Bütün Romanya toprakları yeni rejime geçti. Bu olayla Bükreş, Yaş, Erdel (Kaloşvar), Brassó, Kalas dahil Romanya'nın bütün şehirleri Romanya Halk Cumhuriyeti'ne geçti."
   },
   {
+   "kimlik": "m-018601",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "t": "1952-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "Ekim 1952'de Kenya sömürge yönetimi olağanüstü hâl ilan etti ve Jomo Kenyatta ile KAU yöneticilerini tutukladı. 24 Ekim 1952 tarihli bir ABD Dışişleri belgesi, olağanüstü hâlin ilanından beri üç gün geçtiğini yazar; ilan Ekim 1952'nin üçüncü haftasındadır."
+  },
+  {
    "kimlik": "m-018608",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1954-02-19",
@@ -2651,6 +2761,166 @@
    "d": "Aşırı baskılar 23 Ekim 1956'da halk ayaklanmasına yol açtı; Sovyet birlikleri 4 Kasım'da müdahale etti. Toprak ve sınır değişmedi; rejim Kádár yönetiminde sürdü."
   },
   {
+   "kimlik": "m-018639",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1958-10-02",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Gine (Konakri, Labe, Kankan) Fransa'dan ayrilip bagimsizligini ilan etti",
+   "b": "Gine (Konakri, Labe, Kankan) Fransa'dan ayrılıp bağımsızlığını ilan etti",
+   "d": "28 Eylül 1958 anayasa referandumunda Gine Fransız Topluluğu'na hayır oyu verdi; Ahmed Sekou Ture önderliğinde 2 Ekim 1958'de bağımsızlık ilan edildi. Bu olayla Timbo, Bisandugu, Beyla, Nzerekore ve Dingiray (Dinguiraye) (Gine) Gine idaresine geçti."
+  },
+  {
+   "kimlik": "m-018642",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Fransiz Kamerunu (Duala, Yaunde, Fumban) Kamerun Cumhuriyeti olarak bagimsiz oldu",
+   "b": "Fransız Kamerunu (Duala, Yaunde, Fumban) Kamerun Cumhuriyeti olarak bağımsız oldu",
+   "d": "Fransız vesayeti altındaki Kamerun 1 Ocak 1960'ta bağımsız oldu; Ahmadou Ahidjo ilk başkan seçildi (5 Mayıs 1960). Bu olayla Marua (Maroua), Garua (Garoua), Rey Buba, Ngaunder (Ngaoundéré), Banyo, Tibati, Bertua (Bertoua), Yokadouma, Kribi ve Moloundou (Fransız Kamerunu) Kamerun idaresine geçti."
+  },
+  {
+   "kimlik": "m-018645",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-06-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Fransiz Madagaskari (Tamatave, Antsirabe, Fianarantsoa, Toliara) bagimsiz Madagaskar oldu",
+   "b": "Fransız Madagaskarı (Tamatave, Antsirabe, Fianarantsoa, Toliara) bağımsız Madagaskar oldu",
+   "d": "Madagaskar, Philibert Tsiranana önderliğinde 26 Haziran 1960'ta Fransa'dan bağımsızlığını kazandı. Bu bağımsızlıkla Madagaskar’ın bütün şehirleri (Antananarivo, Toamasina, Mahacanga, Tolanaro vd.) Fransa’dan Madagaskar’a geçti."
+  },
+  {
+   "kimlik": "m-018648",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-07-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Italyan Somali Vesayeti (Mogadisu, Merka, Baydoa, Kismayo) bagimsiz Somali Cumhuriyeti oldu",
+   "b": "İtalyan Somali Vesayeti (Mogadişu, Merka, Baydoa, Kismayo) bağımsız Somali Cumhuriyeti oldu",
+   "d": "İtalyan yönetimindeki BM vesayeti sona erdi; 1 Temmuz 1960'ta bağımsız Somali Cumhuriyeti Mogadişu merkezli kuruldu ve Somaliland ile birleşti. Bu birleşmeyle eski İtalyan vesayetindeki Somali (Kısmâyû, Berâve, Galkayo, Bosaso vd.) ile Somaliland (Borama, Erigavo, Lasanod vd.) Somali Cumhuriyeti’ne geçti."
+  },
+  {
+   "kimlik": "m-018651",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Fransiz Dahomeyi (Abomey, Nikki) bagimsiz Dahomey Cumhuriyeti oldu",
+   "b": "Fransız Dahomeyi (Abomey, Nikki) bağımsız Dahomey Cumhuriyeti oldu",
+   "d": "Dahomey (bugünkü Benin) 1 Ağustos 1960'ta Fransa'dan bağımsızlığını kazandı."
+  },
+  {
+   "kimlik": "m-018658",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Fransiz Orta Kongosu (Puent-Nuar, Ouesso, Sibiti) bagimsiz Kongo-Brazzaville oldu",
+   "b": "Fransız Orta Kongosu (Puent-Nuar, Ouesso, Sibiti) bağımsız Kongo-Brazzaville oldu",
+   "d": "Kongo Cumhuriyeti (Brazzaville) 15 Ağustos 1960'ta Fransa'dan bağımsız oldu. Bu olayla Loango (Buali), Suanke, İmpfondo, Epena, Ovando ve Cambala (Djambala) (Kongo Cumhuriyeti (Orta Kongo)) Kongo-Brazzaville idaresine geçti."
+  },
+  {
+   "kimlik": "m-018663",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-09-22",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Sudan Cumhuriyeti (Bamako, Gao, Segu, Kayes) Mali Cumhuriyeti adini alip Mali Federasyonu'ndan ayrildi",
+   "b": "Sudan Cumhuriyeti (Bamako, Gao, Segu, Kayes) Mali Cumhuriyeti adını alıp Mali Federasyonu'ndan ayrıldı",
+   "d": "Senegal'in 20 Ağustos 1960'ta ayrılmasıyla federasyon çöktü; Sudan Cumhuriyeti 22 Eylül 1960'ta Mali Cumhuriyeti adını alıp Fransız Topluluğu'ndan ayrıldı ve federasyona devredilen yetkileri geri çekti. Bu olayla Timbuktu, Cenne (Djenné), Aravan, Kidal, Menaka, Nioro (Kaarta), Mopti, Hamdullahi, Kita, Kangaba ve Sikasso (Kenedugu) (Sudan Cumhuriyeti (Mali)) Mali Cumhuriyeti idaresine geçti."
+  },
+  {
+   "kimlik": "m-018664",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "Nijerya Federasyonu 1 Ekim 1960'ta Nigeria Independence Act 1960 uyarınca Birleşik Krallık'tan bağımsız oldu; Kuzey, Batı ve Doğu bölgeleri ile Lagos federal başkent bölgesi devredildi. Kraliyeti Genel Vali temsil etti; Abubakar Tafawa Balewa başbakan oldu. Bu yasayla Nijerya Kolonisi ve Himayesi’nin şehirleri (Kukava, Yola, İlorin, Lokoca, Onitsha, Bonny vd.) bağımsız Nijerya’ya geçti."
+  },
+  {
+   "kimlik": "m-018702",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1965-02-18",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Gambiya, Britanya mustemlekesinden bagimsiz oldu (Bathurst ve Albreda-Cufure)",
+   "b": "Gambiya, Britanya müstemlekesinden bağımsız oldu (Bathurst ve Albreda-Cufure)"
+  },
+  {
+   "kimlik": "m-018703",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1965-11-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Guney Rodezya hukumeti tek tarafli bagimsizlik ilan etti (Umtali dahil, Rodezya-UDI)",
+   "b": "Güney Rodezya hükûmeti tek taraflı bağımsızlık ilan etti (Umtali dahil)",
+   "d": "Ian Smith kabinesi Birleşik Krallık'tan tek taraflı bağımsızlık (UDI) ilan etti; Britanya, Commonwealth ve BM bunu yasa dışı saydı, BM tarihinde ilk yaptırımlar uygulandı. Bu olayla Hvange, Danangombe (Rozvi), Khami ve Gvanda (Güney Rodezya) Rodezya (UDI) idaresine geçti."
+  },
+  {
+   "kimlik": "m-018704",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1965-11-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Rodezya UDI: Ingiltere'nin Rodezya uzerindeki egemenligi tanimayan rejime gecti (Salisbury, Bulavayo, Gveru, Binga vb.)",
+   "b": "Rodezya, İngiltere'nin egemenliğini tanımayan rejimin yönetimine geçti (Salisbury, Bulavayo, Gveru, Binga vb.)",
+   "d": "11 Kasım 1965'te Rodezya kabinesi tek taraflı bağımsızlık bildirgesini kabul etti; Salisbury'deki hükûmet fiilen Londra'dan koptu, ülke 1979-80'e kadar tanınmadı."
+  },
+  {
    "kimlik": "m-018738",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1973-06-01",
@@ -2661,6 +2931,36 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Başbakan Papadopoulos, Kral II. Konstantinos'un monarşisinin kaldırıldığını ilan edip kendini cumhurbaşkanı yaptı; karar 29 Temmuz 1973 referandumuyla onaylandı, Aralık 1974'teki ikinci referandum monarşiyi kesin olarak reddetti. Cumhuriyet yönetimi şu yerleşimleri de kapsıyordu: Alonisos, Anabolu (Nauplion), Andros, Arta, Atina, Ayamavra (Lefkada), Aydonat (Paramythia), Aynaroz (Athos), Balyabadra (Patras), Batnoz (Patmos), Bozbaba (Ay Strati), Damala (Troizen), Dedeağaç (Alexandroupoli), Değirmenlik (Milos), Dimetoka, Drama, Egina (Aegina), Elafonisos (Cervi), Ermiyoni (Hermione), Eğriboz, Ferecik (Feres), Filat (Filiates), Filorina (Florina), Folegandros, Fornoz (Fourni), Girit (Resmo), Gümülcine, Hanya, Herke (Halki), Kandiye (Girit), Karaferye (Veria), Karistos (Kızılhisar), Karpatos, Kavala, Kaşot (Kasos), Kefalonya, Kelemez (Kalimnos), Kesendire (Kassandra), Kesriye (Kastoria), Kimolos (Argentiera), Korfu, Koron, Koçbaba (Serifos), Kranidi, Kulluk (Salamis), Kılkış (Avrathisar), Lanzaka (Lagkadas), Limni, Lindos, Livadya, Margiliç (Margariti), Methana, Midilli, Mikonos, Modon, Molova (Molyvos), Mora (Tripoliçe), Murted (Kea), Nakşa, Namfi (Anafi), Nikarya (İkarya), Nio (İos), Oreoi (İstiaia), Orestiada (Kumçiftliği), Paksos (Paxos), Parga, Paros, Praviște (Eleftheroupoli), Preveze, Rodos, Sakız, Santorini, Selanik, Semadirek, Serez, Sifnos (Yavuzca), Sire (Syros), Sisam, Sitiye (Sitia), Sofulu (Soufli), Souli (Sûli), Stérna, Sömbeki (Simi), Taşoz, Termiye (Kythnos), Távri, Tırhala, Vodina (Edessa), Vonitsa, Yamurgi (Amorgos), Yanya, Yenice-i Vardar, Yenişehir (Larissa), Zaklise (Zakynthos), Çamlıca (Hidra), Çirmen, Çuha Adası (Kythira), İgumenitsa (Gomenice), İleryoz (Leros), İlyaki (Tilos), İncirli (Nisiros), İnebahtı, İpsara (Psara), İsfakiye (Sfakia), İskeçe, İskiathos, İskiros (Skyros), İskopelos, İstanbulya (Astipalya), İstanköy, İstefe (Tebai), İstendil (Tinos), İthaki, İzdin (Lamia), Argos, Dömeke, Eleusis (Attika)."
+  },
+  {
+   "kimlik": "m-018741",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1974-09-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Portekiz Gine-Bissau'nun bagimsizligini tanidi (Cacheu, Bissau)",
+   "b": "Portekiz Gine-Bissau'nun bağımsızlığını tanıdı (Cacheu, Bissau)",
+   "d": "26 Ağustos 1974'te PAIGC ile Portekiz arasında Cezayir Anlaşması imzalandı; Portekiz 10 Eylül 1974'te bağımsızlığı hukuken tanıdı ve toprak devri başladı (BM üyeliği 17 Eylül). Bu olayla Kaşev (Cacheu) (Gine-Bissau) Gine-Bissau idaresine geçti."
+  },
+  {
+   "kimlik": "m-018742",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1974-09-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Derg Haile Selassie'yi tahttan indirdi, Habesistan imparatorlugu Derg yonetimine gecti",
+   "b": "Derg Haile Selassie'yi tahttan indirdi, Habeşistan İmparatorluğu Derg yönetimine geçti",
+   "d": "Haziran 1974'te kurulan subay komitesi Derg, 12 Eylül 1974'te imparator Haile Selassie'yi resmen indirip hapsetti ve Geçici Askerî İdare Konseyi adını aldı; monarşi 1975'te resmen kaldırıldı. Bu darbeyle Eritre eyaleti (Asmara, Masavva, Aseb, Dahlak) dahil bütün Etiyopya — Aksum, Adua, Adigrat, Mekelle, Sokota — Derg yönetimine geçti."
   },
   {
    "kimlik": "m-018804",
@@ -2674,6 +2974,32 @@
    ],
    "eski_b": "Polonya Halk Cumhuriyeti adı Polonya Cumhuriyeti (III. Cumhuriyet) olarak değiştirildi; Varşova, Gdansk, Poznan, Breslau ve öteki şehirler yeni cumhuriyete geçti",
    "b": "Polonya Halk Cumhuriyeti adı Polonya Cumhuriyeti (III. Cumhuriyet) olarak değiştirildi; Varşova, Gdańsk, Poznań, Wrocław (Breslau) ve öteki şehirler yeni cumhuriyete geçti"
+  },
+  {
+   "kimlik": "m-018807",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1990-03-21",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Namibya Güney Afrika yönetiminden ayrılarak bağımsızlığını kazandı; Windhoek, Rundu, Lüderitz ve Walvis Bay hariç bütün Namibya şehirleri yeni devlete geçti",
+   "b": "Namibya Güney Afrika yönetiminden ayrılarak bağımsızlığını kazandı; Walvis Bay dışında Windhoek, Rundu, Lüderitz ve öteki Namibya şehirleri yeni devlete geçti"
+  },
+  {
+   "kimlik": "m-018817",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1991-05-18",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Somaliland, Somali Cumhuriyeti'nden ayrılarak bağımsızlığını ilan etti; Hargeysa, Berbera, Burao, Zeyla ve Borama bu kapsamda",
+   "b": "Somaliland, Somali Cumhuriyeti'nden ayrılarak bağımsızlığını ilan etti (Hargeysa, Berbera, Burao, Zeyla, Borama)"
   },
   {
    "kimlik": "m-018821",
@@ -2835,6 +3161,18 @@
    "d": "Sırbistan ve Karadağ cumhuriyet meclisleri ile SFRY Federal Meclisi 27 Nisan 1992'de Yugoslavya Federal Cumhuriyeti'nin kuruluşunu ilan etti ve aynı gün Žabljak Anayasası kabul edildi. Kosova ve Voyvodina Sırbistan içinde kaldı. Bu ilânla Sırbistan (Voyvodina dahil: Subotica, Varadin, Zrenjanin (Becskerek)) ve Karadağ (Kotor, Herseknovi) şehirleri Yugoslavya Federal Cumhuriyeti'nin toprağı oldu. Yeni devlet, sosyalist Yugoslavya'nın (SFRY) devamı olduğunu BM'ye bildirdi."
   },
   {
+   "kimlik": "m-018865",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1995-08-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "Kurucu Meclis anayasayı 8 Aralık 1994'te kabul etti; 1/1995 sayılı Bildiri ile anayasa 21 Ağustos 1995'te tam olarak yürürlüğe girdi ve Etiyopya Federal Demokratik Cumhuriyeti kuruldu. Bu olayla Aksum, Adua, Adigrat, Sokota ve Vukro (Etiyopya) Etiyopya Federal Demokratik Cumhuriyeti'ne geçti."
+  },
+  {
    "kimlik": "m-018866",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1995-12-14",
@@ -2879,7 +3217,8 @@
     "d"
    ],
    "dal": [
-    "AFRIKA2-0101"
+    "AFRIKA2-0101",
+    "AFRIKA-METIN-0101"
    ],
    "eski_b": "Mali'nin çözülmesiyle bağımsızlaştılar",
    "b": "Gambiya kıyısındaki Mandinka reislikleri Mali İmparatorluğu’na bağlıydı; bağımsızlıkları sonraki yüzyıllardadır",
@@ -2894,7 +3233,8 @@
     "d"
    ],
    "dal": [
-    "AFRIKA2-0101"
+    "AFRIKA2-0101",
+    "AFRIKA-METIN-0101"
    ],
    "eski_b": "Ouédraogo soyundan Mossi krallığı kuruldu",
    "b": "Mossi krallıkları Vagadugu çevresinde gelişiyordu; Vagadugu krallığını Naaba Wubri XV. yüzyılın sonunda kurdu",
@@ -3104,7 +3444,8 @@
     "d"
    ],
    "dal": [
-    "AFRIKA2-0101"
+    "AFRIKA2-0101",
+    "AFRIKA-METIN-0101"
    ],
    "eski_b": "Tubu kabile sahası teşekkül etti",
    "b": "Tubu boyları Çad Gölü’nün kuzeyindeki çöl ve bozkırda yaşıyordu",
@@ -3134,7 +3475,8 @@
     "d"
    ],
    "dal": [
-    "AFRIKA2-0101"
+    "AFRIKA2-0101",
+    "AFRIKA-METIN-0101"
    ],
    "eski_b": "Tio krallığı teşekkül etti",
    "b": "Tio krallığının kuruluşu XIV. yüzyıldan önceye konur, yılı bilinmiyor",
@@ -3473,6 +3815,32 @@
    "d": "Songhay’ın Azbin seferine katılan Kanta, ganimetten hakkını alamayınca ayaklandı. Bağımsızlığını korudu, Surame’yi başkent yaptı ve sonradan Birnin Kebbi’yi kurdu.",
    "gun": "1516",
    "yer": "Kebbi"
+  },
+  {
+   "kimlik": "m-025045",
+   "dosya": "data/devletler.js",
+   "t": "1523-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Muhammad Kanta, Kanta Kuta'nın ardından Kebbi hükümdarı oldu (c. 1523-24).",
+   "b": "Muhammad Kanta, Kanta Kuta'nın ardından Kebbi hükümdarı oldu (yaklaşık 1523-24)."
+  },
+  {
+   "kimlik": "m-025063",
+   "dosya": "data/devletler.js",
+   "t": "1526-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Melik Ahmed b. İsmâil, Habeşistan'ı fethetmeye başlayan Harar imamı Ahmed Gran'ın himayesine girer.",
+   "b": "Melik Ahmed b. İsmâil, sonradan Habeşistan'ı fethe girişecek olan Harar imamı Ahmed Gran'ın himayesine girer."
   },
   {
    "kimlik": "m-025133",
@@ -4223,6 +4591,19 @@
    "yer": "Songea"
   },
   {
+   "kimlik": "m-027564",
+   "dosya": "data/devletler.js",
+   "t": "1850-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Ticaret yollarinin Kasanje'yi atlayacak sekilde degismesiyle cikan anlazmazlik 1850'de Kasanje Kralligi ile Portekiz Angolasi arasinda savasa yol acti; Binbasi Francisco de Salles Ferreira komutasindaki Portekiz seferi gonderildi.",
+   "b": "Ticaret yollarının Kasanje'yi atlayacak şekilde değişmesiyle çıkan anlaşmazlık 1850'de Kasanje Krallığı ile Portekiz Angolası arasında savaşa yol açtı; Binbaşı Francisco de Salles Ferreira komutasındaki Portekiz seferi gönderildi."
+  },
+  {
    "kimlik": "m-027635",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1855-01-01",
@@ -4281,6 +4662,45 @@
    "d": "Timbo almamisi Ömer’in desteklediği Labe kuvvetleri başkenti aldı. Fulbe hâkimiyeti bugünkü Gine-Bissau’da genişledi; 1869’da Alfa Moolo, Timbo’nun üstünlüğünü gevşek biçimde tanıyan Fuladugu devletini kurdu.",
    "gun": "1867",
    "yer": "Kansala"
+  },
+  {
+   "kimlik": "m-027899",
+   "dosya": "data/devletler.js",
+   "t": "1868-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Fante krallari Mankessim'de toplanip Fante Konfederasyonu'nu kurdu.",
+   "b": "Fante kralları Mankessim'de toplanıp Fante Konfederasyonu'nu kurdu."
+  },
+  {
+   "kimlik": "m-027968",
+   "dosya": "data/devletler.js",
+   "t": "1871-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Mankessim Anayasasi yazildi.",
+   "b": "Mankessim Anayasası yazıldı."
+  },
+  {
+   "kimlik": "m-028018",
+   "dosya": "data/devletler.js",
+   "t": "1873-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Ingilizlerin uyelerin rekabetinden yararlanmasiyla konfederasyon dagildi.",
+   "b": "İngilizlerin, üyelerin rekabetinden yararlanmasıyla konfederasyon dağıldı."
   },
   {
    "kimlik": "m-028043",
@@ -4427,6 +4847,32 @@
    "d": "Bunyoro kralı Kabalega 1891’den başlayarak İngiliz subayı Lugard’ın kuvvetleriyle çarpıştı. Toro bu dönemde yarı bağımsız bir krallık olarak yeniden ortaya çıktı.",
    "gun": "1891-1896 arası",
    "yer": "Toro"
+  },
+  {
+   "kimlik": "m-028397",
+   "dosya": "data/devletler.js",
+   "t": "1893-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Rabih b.Zubeyr, Bagirmi Sultani Abdurrahman Gwaranga'ya saldirdi; Gwaranga'yi Manjaffa'da 3-5 ay kusattiktan sonra Mart 1893'te baskenti tahrip ederek Bagirmi Sultanligini topraklarina katti.",
+   "b": "Rabih b. Zübeyr, Bagirmi Sultanı Abdurrahman Gwaranga'ya saldırdı; Gwaranga'yı Manjaffa'da 3-5 ay kuşattıktan sonra Mart 1893'te başkenti tahrip ederek Bagirmi Sultanlığı'nı topraklarına kattı."
+  },
+  {
+   "kimlik": "m-028435",
+   "dosya": "data/devletler.js",
+   "t": "1894-05-12",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "12 Mayis 1894 Anglo-Kongo Antlasmasi, Bahrulgazal havzasini (Zande sultanliklarinin bulundugu bolge) somurge gucleri arasinda paylastirma surecini baslatti; Zande sultanliklari Ingiliz Sudani, Belcika Kongosu ve Fransiz Ekvatoral Afrikasi arasinda bolundu.",
+   "b": "12 Mayıs 1894 Anglo-Kongo Antlaşması, Bahrülgazal havzasını (Zande sultanlıklarının bulunduğu bölge) sömürge güçleri arasında paylaştırma sürecini başlattı; Zande sultanlıkları İngiliz Sudanı, Belçika Kongosu ve Fransız Ekvatoral Afrikası arasında bölündü."
   },
   {
    "kimlik": "m-028512",
@@ -4773,6 +5219,18 @@
    "d": "Kızıl Arvat'tan 136 mil ilerleyen Transhazar hattının ilk treni, yeni kurulmuş Transhazar vilayetinin 1882'de başkenti yapılan Aşkabad'a vardı. Hat, 1884'te ilhak edilen Merv'e ve oradan Semerkant'a uzatılmak üzere sürdürüldü."
   },
   {
+   "kimlik": "m-039165",
+   "dosya": "data/kronoloji_habesistan_a.js",
+   "t": "1902-05-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "d": "15 Mayıs 1902'de Habeşistan ile İngiltere Sudan-Habeşistan sınırını belirleyen antlaşmayı imzaladı; Menelik Tana Gölü, Mavi Nil ve Sobat sularını Nil sulamasını bozacak şekilde engellememeyi ve istenirse Sudan-Uganda demiryolu için imtiyaz vermeyi kabul etti. Aynı gün İtalya-Habeşistan-İngiltere üçlü anlaşması Kunama bölgesini Eritre'ye bıraktı."
+  },
+  {
    "kimlik": "m-039203",
    "dosya": "data/kronoloji_rusya_sscb.js",
    "t": "1918-02-14",
@@ -4831,6 +5289,21 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "İkinci Çeçen Savaşı'nda federal kuvvetler 12 Kasım 1999'da Gudermes'e Rus bayrağını çekti; şehir savaşılmadan alındı."
+  },
+  {
+   "kimlik": "m-039611",
+   "dosya": "data/kronoloji_bosluk1219_a.js",
+   "t": "1795-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Eze Nri Enweleana tahta çıktı (c. 1795-1888); Nri hegemonyası köle ticareti altında daraldı",
+   "b": "Eze Nri Enweleana tahta çıktı (yaklaşık 1795-1888); Nri hegemonyası köle ticareti altında daraldı",
+   "d": "Ewenetem'den sonra yaklaşık 1795-1888 arasında hüküm süren Eze Nri (Enweleana), Nri tarihinde dörtlü gerileme döneminin üçüncü ismidir; 1889'da Obalike'nin tahta çıkışından önce Nri hegemonyası yalnız Nri'nin hemen çevresindeki yerlerle sınırlıydı. Enweleana'nın saltanat eşyaları İç Savaş sonrası bulunup Nri'deki Odinani Müzesi'nde korunur."
   },
   {
    "kimlik": "m-200195",
@@ -4943,6 +5416,19 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Büyük Kuzey Savaşı'nda Riga ve Reval'in düştüğü 1710 yılında Binbaşı Orngeim'ın müfrezesi Ösel adasındaki Arensburg (Kuressaare) kalesini ele geçirdi; ada o tarihten sonra Rusya'da kaldı ve 1721 Nystad Barışı'yla hukuken Rusya'ya bırakıldı."
+  },
+  {
+   "kimlik": "m-943179",
+   "dosya": "data/kronoloji_cok_libya.js",
+   "t": "1350-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA-METIN-0101"
+   ],
+   "eski_b": "Kanem'in Fizan'daki denetimine ilişkin son tanıklık (yaklaşık yıl)",
+   "b": "Kanem'in Fizan'daki denetimine ilişkin son tanıklık"
   },
   {
    "kimlik": "m-943240",
@@ -5144,7 +5630,7 @@
   {
    "kimlik": "m-959508",
    "dosya": "data/kronoloji_sinir_afrika.js",
-   "t": "1903-01-01",
+   "t": "1915-01-01",
    "alanlar": [
     "b",
     "d",
@@ -5156,8 +5642,8 @@
    ],
    "yeni": true,
    "b": "Portekiz yönetimi Angola’nın iç kesimlerine yayıldı, Matamba krallığı sona erdi",
-   "d": "Portekiz 1870’lerden başlayarak kıyıdan içeriye doğru denetim kurdu. Daha önce sözde bağlı olan krallıklar bu dönemde doğrudan sömürge yönetimine girdi.",
-   "gun": "en geç 1903",
+   "d": "Birinci Dünya Savaşı’nın arifesinde Angola’nın geniş iç bölgeleri Portekiz’e yalnız sözde bağlıydı. Kuzeydeki direniş 1915’e kadar sürdü. Matamba’nın doğrudan sömürge yönetimine hangi yıl girdiği bilinmiyor; 1915 yaklaşık bir tarihtir.",
+   "gun": "1915 dolayı",
    "yer": "Matamba"
   }
  ],
@@ -5240,9 +5726,9 @@
    "tabi": [
     {
      "f": "1744-01-01",
-     "t": "1903-01-01",
+     "t": "1915-01-01",
      "ust": "portekiz-angola",
-     "kaynak": "1744 yenilgisi ve sözde bağlılık (m-026197); akademik teyit bekliyor. Bitiş üst sınırdır: Worldmark Encyclopedia of Nations «Angola»: Portekiz 1870-1903 arasında iç kesimlerde denetim kurdu (atlasta kayıtlı okuma) · J. L. Vellut, böl. 12, UNESCO, General History of Africa VI (ed. J. F. A. Ajayi, 1989), PDF s. 341 (sahistory.org.za/archive nüshası, okundu 01.01.2027): Portekiz 1862-1875 arasında iç bölgelerden çekilmekteydi"
+     "kaynak": "1744 yenilgisi ve sözde bağlılık (m-026197); akademik teyit bekliyor. Bitiş: UNESCO, General History of Africa VII (ed. A. Adu Boahen, 1985), böl. 27, PDF s. 720 (sahistory.org.za/archive nüshası, okundu 01.01.2027): Birinci Dünya Savaşı arifesinde Angola’nın geniş iç bölgeleri Lizbon’un fiilî denetimi dışındaydı; kuzeyde, Kongo bölgesindeki direniş 1915’e kadar sürdü (BEYANLI YAKLAŞIKLIK: kaynak Matamba’yı adıyla anmaz) · J. L. Vellut, böl. 12, UNESCO, General History of Africa VI (ed. J. F. A. Ajayi, 1989), PDF s. 341 (sahistory.org.za/archive nüshası, okundu 01.01.2027): Portekiz 1862-1875 arasında iç bölgelerden çekilmekteydi"
     }
    ]
   },
