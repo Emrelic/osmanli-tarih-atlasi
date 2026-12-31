@@ -1,0 +1,900 @@
+{
+ "not": "DUZELT-FRANSA-0101: metni, günü değişen ya da yeni maddeler; ceviri_* dosyalarına dokunulmadı.",
+ "silinen": [
+  "m-014623",
+  "m-014624",
+  "m-039090"
+ ],
+ "maddeler": [
+  {
+   "kimlik": "m-013750",
+   "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+   "t": "1763-02-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Paris Antlaşması: Dominika, Grenada, Saint Vincent ve Tobago İngiltere’ye bırakıldı",
+   "d": "Yedi Yıl Savaşları sonunda Grenada Fransa’dan alındı, o güne dek tarafsız sayılan Dominika, Saint Vincent ve Tobago da tam mülkiyetle Britanya’ya bırakıldı. Saint Lucia Fransa’da kaldı."
+  },
+  {
+   "kimlik": "m-014253",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1795-01-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Batav Cumhuriyeti ilan edildi, Hollanda Eyaletleri Cumhuriyeti sona erdi",
+   "d": "Fransız ordusunun ilerlemesi üzerine Stadtholder V. Willem İngiltere’ye kaçtı. Fransa’nın desteklediği Yurtseverler 19 Ocak 1795’te kentlerde yönetimi ele aldı; Birleşik Eyaletler’in yerini Batav Cumhuriyeti aldı."
+  },
+  {
+   "kimlik": "m-014259",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1795-05-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Aralık 1794 - Ocak 1795 kışında donmuş nehirleri geçen Fransız ordusu ülkeyi işgal etmiş, V. Willem 18 Ocak'ta İngiltere'ye kaçmıştı. Lahey Antlaşması'yla yeni Batav Cumhuriyeti Fransa'ya bağlandı ve ülke fiilen Fransız nüfuzuna girdi. Hollanda ayrıca Zeeuws-Vlaanderen’i (Terneuzen, Hulst) ve Maastricht’i Fransa’ya bıraktı."
+  },
+  {
+   "kimlik": "m-014517",
+   "dosya": "data/kronoloji_cok_hollanda.js",
+   "t": "1806-06-05",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Louis Bonaparte Hollanda kralı oldu: Batav Cumhuriyeti’nin yerini Hollanda Krallığı aldı",
+   "d": "Napolyon Mart’ta kardeşi Louis’yi Hollanda kralı yapmaya karar vermişti. Louis 5 Haziran 1806’da kral ilan edildi. Hollanda’nın çıkarlarını gözeten tutumu kısa sürede ağabeyiyle çatışmaya yol açtı.",
+   "eski_t": "1806-03-11"
+  },
+  {
+   "kimlik": "m-014622",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1810-07-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Hollanda Krallığı Fransa’ya ilhak edildi (Rambouillet Kararnamesi)",
+   "d": "Kıta Ablukası’nı gevşek uygulayan Louis Bonaparte ağabeyiyle çatışınca 1 Temmuz 1810’da tahtı bıraktı ve ülkeden ayrıldı. Napolyon 9 Temmuz’da Rambouillet’de imzaladığı kararnameyle krallığı doğrudan imparatorluğa kattı; Hollanda’nın Alman sınırı Fransa’nın sınırı oldu."
+  },
+  {
+   "kimlik": "m-014720",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1814-02-02",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Terneuzen’de Fransız idaresi sona erdi",
+   "d": "1794’ten beri süren Fransız yönetimi 2 Şubat 1814’te bitti, Terneuzen yeniden kurulan Hollanda devletinin denetimine girdi. Bölgenin Hollanda’ya verilmesi 30 Mayıs 1814 Paris Antlaşması’yla kesinleşti."
+  },
+  {
+   "kimlik": "m-014721",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1814-02-02",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Müttefikler Brüksel’e girdi: Belçika’da Fransız yönetiminin sonu",
+   "d": "Müttefikler 22 Ocak’ta Liège’e, 25 Ocak’ta Namur’a, 2 Şubat’ta Brüksel’e, 4 Şubat’ta Gent’e girdi. Fransız kurumları işlemez oldu; büyük devletler Brüksel’de geçici bir Genel Valilik kurdu. Anvers ile kıyıdaki kaleler ilkbahara kadar Fransızların elinde kaldı."
+  },
+  {
+   "kimlik": "m-014726",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-03-31",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Müttefik ordular Paris’e girdi",
+   "d": "Rus çarı I. Aleksandr ile Prusya kralı 31 Mart’ta ordularının başında Paris’e girdi; kentin valiliğine Rus generali Sacken getirildi. Napolyon bir hafta sonra tahttan çekildi."
+  },
+  {
+   "kimlik": "m-014731",
+   "dosya": "data/olaylar_lab19_duzeltme_1120.js",
+   "t": "1814-05-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fransızlar Nieuwpoort ve Ypres’den çekildi: Batı Flandre’de Fransız idaresi sona erdi"
+  },
+  {
+   "kimlik": "m-014733",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1814-05-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Napolyon tahttan çekilince General Carnot kuşatma altında tuttuğu Anvers’i 4 Mayıs 1814’te Müttefiklere bıraktı."
+  },
+  {
+   "kimlik": "m-014782",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1815-06-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Viyana Nihai Senedi: Huy ve Dinant Birleşik Hollanda Krallığı’nda",
+   "d": "9 Haziran 1815 Viyana Kongresi Nihai Senedi, Paris Antlaşması’nın açık bıraktığı Meuse boyunu da Hollanda Kralı I. Willem’e verdi. Huy, Dinant, Maastricht ve Roermond yeni krallığa katıldı."
+  },
+  {
+   "kimlik": "m-015984",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1871-05-10",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Frankfurt Antlaşması: Fransa-Prusya Savaşı bitti, Alsace-Lorraine Almanya’ya geçti"
+  },
+  {
+   "kimlik": "m-029703",
+   "dosya": "data/devletler.js",
+   "t": "1942-11-11",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Almanya güney bölgesini de işgal etti, mütareke ordusunu dağıttı"
+  },
+  {
+   "kimlik": "m-038958",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1802-03-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Britanya, Fransa, İspanya ve Batav Cumhuriyeti arasındaki kesin barışla Britanya İspanya'dan Trinidad'ı, Batav Cumhuriyeti'nden Hollanda'nın Seylan'daki mülklerini tam mülkiyetle aldı; Malta'yı ise boşaltmayı üstlendi. Tobago ve öteki sömürgeler Fransa’ya geri verildi. Barış yalnız bir yıl sürdü."
+  },
+  {
+   "kimlik": "m-039261",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1940-06-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Keitel ve Huntziger imzalı sözleşmenin 2. maddesi Cenevre-Dôle-Bourges-Tours-Mont-de-Marsan-Orthez hattının kuzey ve batısındaki toprağı Alman işgaline bıraktı; 18. madde işgal ordusunun masrafını Fransa'ya yükledi; 23. madde yürürlüğü İtalya ile ayrı ateşkese bağladı. İşgal bölgesine Bordeaux, Dijon, Orléans, Tours ve Nancy gibi kentler girdi; güneyi Vichy hükümetine bırakıldı."
+  },
+  {
+   "kimlik": "m-344002",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1900-12-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa, Guyana’nın iç kesiminde Rio Branco’ya kadar uzanan bir şerit istiyordu. İsviçre Federal Konseyi bu isteği reddetti; sınırı Oyapok ırmağı ile Tumuc-Humac dağlarının su bölümü çizdi. Şeridin güneyi Brezilya’da kaldı; bölgedeki yerli topluluklar kendi köylerinde yaşamayı sürdürdü."
+  },
+  {
+   "kimlik": "m-959700",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1940-05-26",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Alman ordusu Manş kıyısına ulaştı: Amiens, Arras, Boulogne ve Calais düştü",
+   "d": "Alman zırhlıları 20 Mayıs’ta Amiens’e, ardından Manş kıyısına vardı. Arras 24, Boulogne 25, Calais 26 Mayıs’ta düştü; Lille’de kuşatılan Fransız birlikleri ay sonuna kadar dayandı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959701",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1940-06-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Alman ordusu Seine’e ulaştı: Rouen düştü",
+   "d": "Haziran başında Somme ve Aisne cephesi çöktü. Alman birlikleri 9 Haziran’da Rouen’a girdi, Le Havre’daki İngilizler 13 Haziran’da gemilerle ayrıldı; ertesi gün Almanlar Paris’teydi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959702",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1940-06-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Alman birlikleri Bretagne ve Cherbourg’u işgal etti",
+   "d": "Rennes’in ardından Brest, Nantes ve Cherbourg 19 Haziran’da, Vannes 21 Haziran’da Alman denetimine girdi. İngiliz birlikleri limanlardan son anda ayrıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959703",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1940-06-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Alman birlikleri Strasbourg’a girdi, Alsace işgal edildi",
+   "d": "Maginot Hattı’nın ardındaki birlikler çekilirken Alsace birkaç günde Almanların eline geçti; Strasbourg’a 19 Haziran’da girildi. Bölge Ağustos’ta Alman sivil idaresine verilerek fiilen ilhak edildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959704",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1940-06-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransa ile İtalya mütareke imzaladı: Menton İtalyan işgaline girdi",
+   "d": "İtalya 10 Haziran’da savaşa girmiş, Alpler’de ancak birkaç köyü ve kıyıda Menton’u alabilmişti. 24 Haziran mütarekesi bu dar şeridi İtalyan işgalinde bıraktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959705",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1942-11-11",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Almanya güney bölgesini işgal etti",
+   "d": "Müttefiklerin Kuzey Afrika’ya çıkmasının ardından Alman birlikleri sınır hattını geçip Vichy’nin yönettiği güney bölgesine girdi. Vichy hükümeti yerinde kaldı, ama Lyon, Marsilya ve Toulouse artık Alman askerî denetimindeydi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959706",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1942-11-11",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İtalya Nice, Savoie ve Korsika’yı işgal etti",
+   "d": "Almanlar güney bölgesine girerken İtalyan 4. Ordusu da Alpler ile Rhône arasını işgal etti, İtalyan birlikleri Korsika’ya çıktı. Grenoble’a 12 Kasım’da girildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959707",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1943-09-08",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İtalya’nın mütarekesi üzerine Almanlar güneydoğu Fransa’yı devraldı",
+   "d": "İtalya’nın Müttefiklerle mütarekesi açıklanınca İtalyan 4. Ordusu dağıldı. Alman birlikleri Nice’ten Haute-Savoie’ya kadar bütün İtalyan bölgesini işgal etti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959708",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1943-09-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Korsika ayaklandı, Ajaccio kurtuldu",
+   "d": "İtalyan mütarekesinin ertesi günü direnişçiler Ajaccio’yu ele geçirdi; ardından Cezayir’den Fransız birlikleri geldi. Kuzeyden çekilen Almanlar Bastia’yı 12 Eylül’den 4 Ekim’e kadar tuttu. Korsika metropol Fransa’nın kurtulan ilk ili oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959709",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-06-27",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Cherbourg kurtuldu",
+   "d": "Amerikan 7. Kolordusu Normandiya’nın büyük limanını kuşattı; son Alman direnişi 27 Haziran’da kırıldı. Liman Almanlarca tahrip edilmişti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959710",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-07-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Caen’in kuzeyi kurtuldu",
+   "d": "İngiliz ve Kanada birlikleri çıkarmadan bir ay sonra Caen’in Orne ırmağı kuzeyindeki bölümüne girdi. Güney yakasındaki mahalleler 18-19 Temmuz’da alındı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959711",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-04",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bretagne kurtuldu: Rennes, Vannes ve Quimper",
+   "d": "Avranches gediğinden geçen Amerikan 8. Kolordusu 4 Ağustos’ta Rennes’i, ertesi gün Vannes’ı aldı. Bretagne’ın içi birkaç günde kurtuldu, Almanlar kıyıdaki kalelere çekildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959712",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-08",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Amerikan birlikleri Le Mans, Angers ve Nantes’a girdi",
+   "d": "Patton’ın 3. Ordusu Bretagne’dan doğuya döndü. Le Mans 8, Angers 10, Nantes 12 Ağustos’ta kurtuldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959713",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-16",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Orléans kurtuldu, Saint-Malo kalesi düştü",
+   "d": "Amerikan 12. Kolordusu 16 Ağustos’ta Orléans’a girdi. Saint-Malo’da iç kaleye sığınan Alman garnizonu ertesi gün teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959714",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Toulouse ve güneybatı Fransa kurtuldu",
+   "d": "Provence çıkarması üzerine Almanlar güneybatıdan çekilmeye başladı. Direnişçiler çekilen birliklere saldırarak Toulouse’u ve çevre illeri düzenli ordular gelmeden kurtardı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959715",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-22",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Grenoble ve Kuzey Alpler kurtuldu",
+   "d": "Haute-Savoie’yı direnişçiler 19 Ağustos’ta kurtardı. Provence’tan Alpler içinden ilerleyen Amerikan birlikleri 22 Ağustos’ta Grenoble’a girdi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959716",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-21",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Limoges ve Clermont-Ferrand kurtuldu",
+   "d": "Kırsalı aylardır tutan direnişçiler Limoges garnizonunu 21 Ağustos’ta teslim aldı. Almanlar Clermont-Ferrand’ı da ay sonuna doğru bıraktı; Vichy yönetimi dağıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959717",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-22",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Languedoc kurtuldu: Montpellier, Béziers ve Nîmes",
+   "d": "Alman 19. Ordusu Rhône’a doğru çekilirken Akdeniz kıyısındaki kentler birbiri ardına boşaldı. Montpellier ve Béziers 22, Nîmes 24 Ağustos’ta kurtuldu; Gard ilinin tamamı 28 Ağustos’ta boşaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959718",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-25",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Paris çevresi ve Champagne’ın güneyi kurtuldu",
+   "d": "Amerikan birlikleri Paris’in güneyinde Seine’i aştı: Fontainebleau 23, Melun ve Troyes 25 Ağustos’ta alındı. Başkentin çevresindeki kentler aynı günlerde Alman işgalinden çıktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959719",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-28",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Marsilya ve Toulon kurtuldu",
+   "d": "15 Ağustos’ta Provence’a çıkan Fransız ve Amerikan birlikleri Rhône ağzına yöneldi. Marsilya ve Toulon garnizonları 28 Ağustos’ta teslim oldu, Nice aynı gün kurtuldu; Avignon 25 Ağustos’ta alınmıştı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959720",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-28",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bordeaux kurtuldu",
+   "d": "Alman garnizonu 27-28 Ağustos gecesi kentten ayrıldı. Gironde ağzındaki Alman kaleleri ise 1945 baharına kadar dayandı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959721",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Reims ve Verdun kurtuldu",
+   "d": "Marne’ı aşan Amerikan orduları hızla kuzeydoğuya ilerledi. Soissons 28, Châlons 29, Reims ve Laon 30, Verdun 31 Ağustos’ta alındı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959722",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngiliz ve Kanada orduları Rouen, Amiens, Arras ve Lille’i kurtardı",
+   "d": "Rouen 30, Amiens 31 Ağustos’ta kurtuldu. İngiliz zırhlıları 1 Eylül’de Arras’a, 3 Eylül’de Lille’e girip Belçika sınırını geçti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959723",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Loire vadisi kurtuldu: Saumur, Tours, Poitiers ve Bourges",
+   "d": "Güneybatıdan çekilen son Alman birlikleri Loire’ın güneyinden doğuya kaçmaya çalıştı. Saumur 30 Ağustos’ta, Tours 1, Poitiers 5, Bourges 6 Eylül’de kurtuldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959724",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-03",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lyon kurtuldu",
+   "d": "Provence’tan Rhône boyunca ilerleyen Fransız ve Amerikan birlikleri 3 Eylül’de Lyon’a girdi. Mâcon ve Bourg-en-Bresse ertesi gün, Chalon-sur-Saône 5 Eylül’de alındı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959725",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-06",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Menton kurtuldu",
+   "d": "Provence çıkarmasının doğu kanadındaki Amerikan birlikleri İtalya sınırındaki Menton’a ulaştı. Cephe kış boyunca hemen arkadaki dağlarda kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959726",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-11",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Dijon ve Besançon kurtuldu",
+   "d": "Amerikan birlikleri 8 Eylül’de Besançon’u aldı, Fransızlar aynı gün Beaune’a, 11 Eylül’de Dijon’a girdi. Bu günlerde güneyden ve Normandiya’dan gelen ordular birleşti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959727",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-15",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Nancy kurtuldu",
+   "d": "Moselle’i zorlukla aşan 3. Ordu 15 Eylül’de Nancy’ye girdi. Metz kaleleri ise Kasım sonuna kadar dayandı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959728",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-18",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Manş ve Atlantik limanları alındı: Le Havre, Brest, Boulogne, Calais",
+   "d": "Hitler’in sonuna kadar savunulmasını istediği limanlar tek tek kuşatıldı. Le Havre 12, Brest 18, Boulogne 22, Calais 30 Eylül’de teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959729",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-11-25",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Belfort kurtuldu",
+   "d": "Fransız 1. Ordusu Belfort geçidini yarıp Ren’e ulaştı. Kentteki son Alman mevzileri 25 Kasım’da temizlendi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959730",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1945-05-08",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "La Rochelle kurtuldu",
+   "d": "Atlantik kıyısında Alman garnizonunun savaşın sonuna kadar tuttuğu La Rochelle’e Fransız birlikleri 8 Mayıs 1945’te girdi; Amiral Schirlitz teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959731",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1794-07-11",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransız orduları Brüksel’de birleşti: Belçika yeniden işgal edildi",
+   "d": "Fleurus zaferinden sonra Avusturyalılar ve İngilizler geri çekildi. Jourdan ile Pichegru 11 Temmuz’da Brüksel’de buluştu; Leuven 15, Namur 17 Temmuz’da alındı, İngilizler 22 Temmuz’da Anvers’i boşalttı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959732",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1794-07-28",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Avusturyalılar Liège’i boşalttı",
+   "d": "Coburg’un ordusu Temmuz sonunda Meuse’ün doğusuna çekildi, Liège Fransızlara kaldı. Avusturya topları ırmağın öte yakasından Amercœur mahallesini üç gün dövdü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959733",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1794-11-04",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Maastricht Fransızlara teslim oldu",
+   "d": "Hollanda ile Avusturya garnizonunun savunduğu kale, on bir günlük siper savaşından sonra 4 Kasım sabahı Kléber’in ordusuna teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959734",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1795-06-07",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lüksemburg kalesi teslim oldu",
+   "d": "Avusturya’nın Hollanda topraklarında kalan son kalesi altı buçuk aylık kuşatmadan sonra 7 Haziran’da Fransızlara teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959735",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-05-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Paris Antlaşması’nın gizli maddesi Belçika’yı Hollanda’ya verdi",
+   "d": "Büyük devletler Fransa’ya karşı güçlü bir komşu istiyordu. Antlaşmanın gizli maddesi deniz, Fransa sınırı ve Meuse arasındaki toprakları temelli olarak Hollanda’ya bağladı; ırmağın doğusu sonraya bırakıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959736",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-07-31",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "I. Willem Belçika’nın yönetimini Müttefiklerden devraldı",
+   "d": "Hollanda hükümdarı Willem 31 Temmuz’da Brüksel’e gelip Avusturyalı genel vali Vincent’ın yerini aldı, ertesi gün Belçikalılara bir bildiri yayımladı. İki ülkenin tek krallıkta birleşmesi 1815’te ilan edilecekti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959737",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-03-12",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Bordeaux’ya girdi",
+   "d": "Fransız garnizonu çekilince Beresford’un birlikleri 12 Mart’ta direnişsiz kente girdi. Kralcı belediye başkanı beyaz bayrak çekip XVIII. Louis’yi kral ilan etti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959738",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-03-21",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Avusturya birlikleri Lyon’a girdi",
+   "d": "Mareşal Augereau kentin önündeki savaşı yitirince Lyon’u boşalttı. Hessen prensinin birlikleri ertesi sabah Bellecour meydanında geçit yaptı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959739",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-05-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Paris Antlaşması: Müttefik orduları Fransa’dan çekilmeye başladı",
+   "d": "Barış Fransa’yı 1792 sınırlarına döndürdü. İki aydır Paris’i ve Lyon’u tutan yabancı ordular antlaşmanın ertesinde sınırlara doğru yola çıktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959740",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1815-07-06",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Prusyalılar Paris’i işgal etti",
+   "d": "Waterloo’dan sonra teslim olan Paris’e Blücher’in ordusu girdi, Wellington’ın birlikleri kentin dışında kaldı. XVIII. Louis iki gün sonra döndü. Kuzey ve doğu Fransa sonbahara kadar bir milyonu aşkın yabancı askerin işgalinde yaşadı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959741",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1815-11-20",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İkinci Paris Antlaşması: Fransa’nın sınır kalelerinde Müttefik garnizonu",
+   "d": "Yüz Gün’ün bedeli ağır oldu. Fransa 700 milyon frank tazminat ödeyecek, kuzey ve doğu sınırındaki on yedi kaleyi en çok beş yıl için Müttefik ordusuna bırakacaktı; öteki yabancı birlikler ülkeden çıkacaktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959742",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1885-01-02",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Gobad sultanı ülkesini Fransız himayesine verdi",
+   "d": "Sultan Ahmed Loitah, Obok’ta komutan Lagarde ile imzaladığı antlaşmada ülkesini Fransa’ya bıraktı ve yabancılarla Fransız onayı olmadan anlaşmamayı üstlendi. Fransa da sultanı yabancılara karşı koruyacaktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959743",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1885-03-26",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İssa reisleri ülkelerini Fransa’nın korumasına bıraktı",
+   "d": "Tacûra Körfezi ile Zeyla arasında yaşayan Somali İssaların reisleri Obok’ta Lagarde ile anlaştı. Reisler başka hiçbir devletle antlaşma yapmayacak, Fransa onları yabancılara karşı koruyacaktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959744",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1781-06-02",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Tobago’yu aldı",
+   "d": "Amiral de Grasse Saint Lucia’da başarısız olunca donanmasını Tobago’ya yöneltti. Ada, Rodney’in yardım filosu yetişmeden 2 Haziran’da teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959745",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1783-09-03",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Versailles Antlaşması: Tobago Fransa’ya bırakıldı",
+   "d": "Amerikan Bağımsızlık Savaşı’nı bitiren barışta Britanya öteki adalarını geri aldı, ama Tobago’yu Fransa’ya bıraktı. Adadaki Protestan İngiliz yerleşimciler dinlerini korudu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959746",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1793-04-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Tobago’yu aldı",
+   "d": "Fransa ile savaş başlayınca Cuyler’ın birliği Courland Koyu’na çıktı ve aynı gece Scarborough’nun üstündeki kaleyi hücumla ele geçirdi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959747",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1803-05-18",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Savaş yeniden başladı: İngilizler Tobago’yu geri aldı",
+   "d": "Amiens Barışı bozulunca İngilizler 1803’te Saint Lucia’nın ardından Tobago’yu yeniden işgal etti. Ada 1814 barışıyla kesin olarak Britanya’nın oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959748",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1807-12-13",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İspanyol birlikleri Porto’yu işgal etti",
+   "d": "Fransa ile Portekiz’i paylaşmak için anlaşan İspanya, Junot Lizbon’a girerken kuzeyden bir kolordu gönderdi. General Taranco’nun birlikleri Porto’da direnişle karşılaşmadı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959749",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1808-06-06",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İspanyollar Porto’dan ayrıldı, Portekiz ayaklanması başladı",
+   "d": "Napolyon’a karşı ayaklanan Galiçya, Porto’daki İspanyol tümenini geri çağırdı. General Belesta kentteki Fransız valiyi tutuklayıp askerleriyle ülkesine döndü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959750",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-01-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Soult A Coruña’yı aldı: Galiçya Fransız işgalinde",
+   "d": "Moore’un İngiliz ordusu gemilere binip ayrılınca kentin İspanyol garnizonu teslim oldu. Fransız süvarisi ay sonuna doğru Santiago’dan geçip Vigo’ya indi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959751",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-03-28",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Vigo’daki Fransız garnizonu teslim oldu",
+   "d": "Morillo’nun topladığı Galiçyalı köylüler ile İngiliz kaptan Mackinley’nin gemileri Vigo’yu kuşattı. Garnizon, 2. Kolordu’nun kasasıyla birlikte teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959752",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-05-19",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Ney Oviedo’ya girdi",
+   "d": "Üç Fransız kolu Asturya’yı ele geçirmek için aynı anda yürüdü. Ney başkenti alıp yağmalattı, ama Kellermann bir ay sonra yöreyi boşaltmak zorunda kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959753",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-06-22",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Galiçya’dan çekildi",
+   "d": "Soult’tan beklediği yardımı alamayan Ney, Coruña ve Ferrol’u boşaltıp Galiçya’dan çıktı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959754",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1799-05-26",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Aosta Vadisi’nden çekildi",
+   "d": "Avusturya ve Rus orduları Piyemonte’yi Fransızlardan alınca Aosta Vadisi’ndeki ilk Fransız işgali de bitti. Fransızlar bir yıl sonra dönecekti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959755",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1800-06-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Napolyon Bard Kalesi’ni aldı: Aosta Vadisi yeniden Fransızların",
+   "d": "Vadinin girişini tutan kale Fransız ordusunu durdurmuştu. Askerler dağ yolundan dolaştı, toplar gece kalenin altındaki yoldan geçirildi; kale 1 Haziran’da düştü ve yıkıldı.",
+   "yeni": true
+  }
+ ]
+}

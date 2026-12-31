@@ -3006,3 +3006,9 @@ M. Gunnarsdóttir (doktora tezi 2023, özet okundu): ilan 18 Ağustos 1786, kara
 
 ## Ç-KOLDING-1864 — Kolding hangi gün işgal edildi (31 Aralık 2026, DUZELT-KUZEY-0101)
 lex.dk «2. Slesvigske Krig 1864» (okundu): 17 Şubat · Jørgensen, «1864 – Menschen zwischen den Mächten» içinde (Hamburg University Press, okundu): 18 Şubat. KARAR: 18 Şubat; yerel tarih çalışması. Üçüncü kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-FRANSA-0101-1 — Almanlar Rennes'e hangi gün girdi (1 Ocak 2027, DUZELT-FRANSA-0101)
+C. Bougeard, «Lieux de mémoire et traces de la Seconde Guerre mondiale en Bretagne» (PUP; books.openedition.org/pup/43525, okundu): 18 Haziran 1940 · aynı yazarın 1985 makalesi: 17 Haziran. KARAR: 18 Haziran, yazarın sonraki çalışması. Bağımsız üçüncü kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-FRANSA-0101-2 — Montpellier hangi gün boşaldı (1 Ocak 2027, DUZELT-FRANSA-0101)
+Musée de la Résistance en ligne, «Les libérations régionales» (okundu): 22 Ağustos 1944 · Archives départementales de l’Hérault (2012): 21 Ağustos. KARAR: 22 Ağustos. Bağımsız üçüncü kaynak okunmadı. DURUM: AÇIK.
