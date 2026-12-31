@@ -4388,3 +4388,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-189 (01.01.2027, HAVVA, harita gezisi): m-008225 (Madurai): 1334 mü 1335 mi? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-190 (01.01.2027, HAVVA, harita gezisi): Ranthambhor: madde Delhi'nin aldığını söylüyor, kalenin 11 Temmuz 1301'den sonra veride sahibi yok (haritada delik). Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-191 (01.01.2027, HAVVA, harita gezisi): m-953004 (Dhâr, 1392): Delhi valiliği mi, Mâlvâ mı? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-192 (01.01.2027, HAVVA, harita gezisi): m-026430 (Dene, 1778): "Kuzeybatı Şirketi ticaretine bağlandı" cümlesi, şirketin kuruluşundan önceye yazılmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-193 (01.01.2027, HAVVA, harita gezisi): m-026590 (Ojibwe, Greenville 1795): Chequamegon/La Pointe veride 1783'ten beri ABD, 1842 La Pointe maddesi güney kıyının o yıl bırakıldığını söylüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-194 (01.01.2027, HAVVA, harita gezisi): Métis 1816-06-19 (Seven Oaks) karesi: ABD boyasından İngiliz toprağına uzanan ince kamanın hangi noktadan geldiği bulunamadı.
+- [ ] B-GEZI-HAVVA-3112-195 (01.01.2027, HAVVA, harita gezisi): m-023483 (Lakota, 1281): metin Yukarı Mississippi diyor, veride tek nokta Devils Lake. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-196 (01.01.2027, HAVVA, harita gezisi): m-023484 (Navaho, 1281): Diné'nin 1281'de Güneybatı'da olduğu tartışmalı olabilir. Dış kaynak denenmedi.
