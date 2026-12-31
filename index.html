@@ -84,6 +84,9 @@
 @media (max-width: 700px) { #yapim-pencere.serit p { display: none; } }
 #hakkinda-pencere button, #yapim-pencere button { margin-top: 4px; padding: 6px 16px; border-radius: 6px; border: 1px solid #f3e6c8; background: #5c1020; color: #f3e6c8; cursor: pointer; font: 14px "Segoe UI", sans-serif; }
 </style>
+<!-- ACILIS-TAM-3112: kütüphaneler sayfanın ortasında; başta istenmezse sıradaki bütün betikler onları bekler. Sürüm değişirse etiketle BİRLİKTE değişir. -->
+<link rel="preload" as="script" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.js" integrity="sha384-5+cfbwT0iiub6VsQAdn6yz16nr6sDiQoHx6tm4O8OVYXHYOxcffFmCJBL0dgdvGp" crossorigin="anonymous">
+<link rel="preload" as="script" href="https://cdn.jsdelivr.net/npm/polygon-clipping@0.15.7/dist/polygon-clipping.umd.min.js" integrity="sha384-2gzcIyrtB96QDjrxsFcJ1O461CWiXJ8fiHgIkJLwTgy4WTktHXTOXt4dviXz9Y5Q" crossorigin="anonymous">
 <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.24.0/dist/maplibre-gl.css" integrity="sha384-uTttxo/aOKbdE5RlD/SPzSDoDmNvGlUYPjONi2MN/b7c9HPSvW07OIuyP7uL6jxK" crossorigin="anonymous">
 <script>window.SURUM="r23269";</script>
 <script>/* NEHIR-GECIT-1223 (PROTOTİP, varsayılan KAPALI): yalnız ?nehirgecit=1 ile geçiş noktası katmanı yüklenir; kapalıyken ek istek yok. */
