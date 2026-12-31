@@ -202,7 +202,7 @@ window.OLAYLAR_EK16 = [
   d:"TDV'nin Şeybânî Han maddesine göre Özbek hükümdarı Şeybânî Han, 1503-1505 arasında Endîcan, Fergana, Hisâr, Kunduz ve Belh'i aldıktan sonra 913'te (1507) Timurlu başkenti Herat'ı da zaptetti; Encyclopaedia Iranica'nın Horasan maddesi bu fethin tam tarihini verir — şehir 8 Muharrem 913'te (20 Mayıs 1507) düştü, bir hafta sonra 15 Muharrem'de (27 Mayıs) hutbe Şeybânî Han adına okunarak fetih resmîleşti. Meşhed dahil bütün Horasan aynı yıl içinde Timurlulardan Şeybânîler'e geçti; bu, Timurlu hânedanının Mâverâünnehir'den sonra İran'daki son büyük kalesini de kaybetmesi anlamına geliyordu.",
   kaynak:"seybani-han", duygu:["⚔️","👑"] },
 
-{ kimlik:"m-010826","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", bolge:1, t:"1527-01-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
+{ "taraflar": ["demak","majapahit"], kimlik:"m-010826","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", bolge:1, t:"1527-01-01", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
   kapsam:"dis", b:"Demak Sultanlığı'nın Majapahit'i yıkıp Cava kıyısına hâkim olması",
   gun:"1527", ic_not_gun:"TDV yıl verir, gün vermez (0035/H-0062, PAKET-A3: parantezli süreç notu okur alanından taşındı).",
   yer:"Surabaya, Blitar, Bojonegoro, Jepara, Kudus, Madiun, Malang, Pasuruan, Pekalongan, Ponorogo, Rembang, Sumenep (Madura), Tegal, Trowulan (Majapahit)",

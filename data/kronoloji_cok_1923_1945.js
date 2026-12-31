@@ -5558,8 +5558,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"9 Ekim 1942 (foundingdocs.gov.au; PEO)",
   yer:"Canberra",
   yer_kon:[-35.31, 149.13],
-  d:"Westminster Statüsü Benimseme Yasası imzalandığı gün yürürlüğe girdi ve hükümleri 'Majestelerinin Almanya ile savaşının başladığı' 3 Eylül 1939'a geriye yürütüldü. Böylece Avustralya ile Britanya arasındaki siyasî ve hukukî bağların çoğu koptu.",
-  kaynak:"Documenting a Democracy 'Statute of Westminster Adoption Act 1942 (Cth)' https://www.foundingdocs.gov.au/item-sdid-96.html : 9 Ekim 1942 imza ve yürürlük, 1939'a geriye (özet) · PEO zaman çizelgesi (özet)" },
+  d:"Westminster Statüsü Benimseme Yasası imzalandığı gün yürürlüğe girdi ve hükümleri 'Majestelerinin Almanya ile savaşının başladığı' 3 Eylül 1939'a geriye yürütüldü. Böylece Avustralya ile Britanya arasındaki siyasî ve hukukî bağların çoğu koptu. Yasayla Britanya Parlamentosu artık Avustralya adına, onun isteği dışında yasa yapamaz oldu.",
+  kaynak:"Documenting a Democracy 'Statute of Westminster Adoption Act 1942 (Cth)' https://www.foundingdocs.gov.au/item-sdid-96.html : 9 Ekim 1942 imza ve yürürlük, 1939'a geriye (özet) · PEO zaman çizelgesi (özet) · https://peo.gov.au/understand-our-parliament/history-of-parliament/history-milestones/australian-parliament-history-timeline/events/statute-of-westminster-adoption-act-1942" },
 
 { kimlik:"m-018262","toprak":true,  t:"1942-11-08",
   b:"Meşale Harekâtı: Müttefikler Fas ve Cezayir kıyılarına çıktı",
@@ -6876,8 +6876,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"13 Mart 1945 (LoC Country Studies Cambodia: Japon darbesinden 'dört gün sonra')",
   yer:"Phnom Penh", yer_id:"Phnom Penh",
   yer_kon:[11.56, 104.92],
-  d:"Japon darbesinden dört gün sonra Kral Sihanouk bağımsız Kampuchea'yı ilan etti. Bağımsızlık Japon himayesinde kaldı ve Müttefiklerin Ekim 1945'te Phnom Penh'e girmesiyle sona erdi.",
-  kaynak:"LoC Country Studies Cambodia http://countrystudies.us/cambodia/13.htm : dört gün sonra Kral Sihanouk bağımsız Kampuchea'yı ilan etti (özet); Encyclopedia.com 'Prince Norodom Sihanouk' https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/prince-norodom-sihanouk : Mart 1945'te bağımsızlık ilanı (özet)",
+  d:"Japon darbesinden dört gün sonra Kral Sihanouk bağımsız Kampuchea'yı ilan etti. Bağımsızlık Japon himayesinde kaldı ve Müttefiklerin Ekim 1945'te Phnom Penh'e girmesiyle sona erdi. Sihanouk, Japonların isteğiyle Fransa ile protektora antlaşmalarının feshedildiğini de açıkladı.",
+  kaynak:"LoC Country Studies Cambodia http://countrystudies.us/cambodia/13.htm : dört gün sonra Kral Sihanouk bağımsız Kampuchea'yı ilan etti (özet); Encyclopedia.com 'Prince Norodom Sihanouk' https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/prince-norodom-sihanouk : Mart 1945'te bağımsızlık ilanı (özet) · David Chandler, A History of Cambodia (Westview Press, 4. bs., 2008). Sayfa verilmedi.",
   ic_not_d:"Gün '9 Mart + dört gün' ile okundu, kaynak rakamı açıkça yazmıyor. Yaygın anılan gün 12 Mart 1945 — akademik kaynakla ölçülemedi. İşgal/himaye altı ilan: künye kamboc-kralligi zaten sürüyor." },
 
 { kimlik:"m-018434","toprak":false,  t:"1945-03-15",

@@ -2532,5 +2532,355 @@
   "t": "1948-01-04",
   "b": "Burma İngiliz yönetiminden bağımsız oldu (Rangun, Mandalay, Pegu, Moulmein)",
   "alan": "d"
+ },
+ {
+  "kimlik": "m-016520",
+  "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+  "t": "1896-07-01",
+  "b": "Federe Malay Devletleri kuruldu: Perak, Selangor, Negeri Sembilan ve Pahang tek federal idareye bağlandı (başkent Kuala Lumpur)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-949805",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1764-05-31",
+  "b": "İngilizler Manila'yı İspanya'ya geri verdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018432",
+  "dosya": "data/kronoloji_cok_1923_1945.js",
+  "t": "1945-03-13",
+  "b": "Kral Sihanouk Kamboçya'nın (Kampuchea) bağımsızlığını ilan etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018728",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1970-10-09",
+  "b": "Kamboç Krallığı kaldırıldı, Khmer Cumhuriyeti ilan edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016342",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1885-11-28",
+  "b": "Üçüncü Birman Savaşı: Mandalay İngiliz kuvvetlerinin eline geçti, Yukarı Burma işgal edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-232337",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1945-10-12",
+  "b": "Lao Issara Vientiane'de kendi anayasasını ve hükûmetini ilan etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018756",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1975-12-02",
+  "b": "Laos'ta monarşi kaldırıldı; Laos Demokratik Halk Cumhuriyeti ilan edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-945401",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1471-03-22",
+  "b": "Lê Thánh Tông Vijaya'yı aldı; Champa'nın başkenti Đại Việt'e geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011831",
+  "dosya": "data/olaylar_cinhindi_1115b.js",
+  "t": "1592-01-01",
+  "b": "Mạc hanedanının Tonkin'deki egemenliği sona erdi; Lê hanedanı Thăng Long'a (Hanoi) döndü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007795",
+  "dosya": "data/kronoloji_sinir_maritim_1115b.js",
+  "t": "1293-04-26",
+  "b": "Jayakatwang Kadiri'si sona erdi, Majapahit İmparatorluğu devraldı (Raden Vijaya, Moğol seferi)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018689",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1963-09-16",
+  "b": "Kuzey Borneo (Sabah: Kudat, Sandakan, Jesselton) Birleşik Krallık'tan Malezya Federasyonu'na katıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-026271",
+  "dosya": "data/devletler.js",
+  "t": "1757-03-17",
+  "b": "Salatiga'da VOC, Pakubuwono III ve Hamengkubuwono I ile anlaşan Raden Mas Said Mangkunegara I oldu; Mangkunegaran prensliği doğdu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008392",
+  "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+  "t": "1347-01-01",
+  "b": "Adityavarman Malayupura'da Amoghapasa heykelinin arkasına yazıt kazıttı (1347)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011333",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1558-01-01",
+  "b": "Nguyễn ailesi Huế merkezli güney eyaletlerinin idaresini üstlendi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015764",
+  "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+  "t": "1862-06-05",
+  "b": "Saigon Antlaşması — Fransa Cochinchina'nın üç eyaletini aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-940631",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1883-08-25",
+  "b": "Harmand Antlaşması: Annam ve Tonkin Fransız himayesine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-232867",
+  "dosya": "data/olaylar_p0057.js",
+  "t": "1945-03-11",
+  "b": "Huế'de Vietnam İmparatorluğu'nun bağımsızlığı ilan edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-232868",
+  "dosya": "data/olaylar_p0057.js",
+  "t": "1945-08-30",
+  "b": "Bảo Đại Huế'de törenle tahttan feragat etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-027431",
+  "dosya": "data/devletler.js",
+  "t": "1841-09-24",
+  "b": "James Brooke, Brunei Sultanlığı'na bir isyanı bastırma yardımı karşılığında Sarawak racası unvanını aldı; resmî görevi 18 Ağustos 1842'de başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018690",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1963-09-16",
+  "b": "Sarawak, Kuzey Borneo ve Singapur ile birlikte Malezya Federasyonu'na katıldı; Kuching, Sibu, Bintulu ve Limbang Malezya'ya geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039516",
+  "dosya": "data/devletler.js",
+  "t": "1290-01-01",
+  "b": "Yuanshi: Cheli'nin 11 dian'ının Tai (Baiyi) başları Çin'e bağlandı (Zhiyuan 27, 7. ay)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014002",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1782-04-06",
+  "b": "Chaophraya Chakri Siyam tahtına çıktı (I. Rama): Thonburi devrilip Chakri hanedanı kuruldu; Lan Na/Lamphun üzerindeki Siyam üstünlüğü Chakri hanedanına geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016464",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1893-10-03",
+  "b": "Fransız–Siyam Barış Antlaşması — Siyam Mekong'un sol yakasından vazgeçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007688",
+  "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+  "t": "1283-01-01",
+  "b": "Rama Khamheng Sukhothai tahtında (1283-c.1317); Tay yazısının icadı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009674",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1450-01-01",
+  "b": "Şerif Ebû Bekir, merkezi Jolo olan Sulu Sultanlığı'nı kurdu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-024766",
+  "dosya": "data/devletler.js",
+  "t": "1482-01-01",
+  "b": "Kawali kralı Jayadewata, Sunda ve Galuh krallıklarını birleştirip Sri Baduga Maharaja unvanıyla tahta çıktı, başkenti Pakuan'a (Pajajaran) taşıdı — 'Pajajaran' adıyla anılan dönem burada başlar",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014092",
+  "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+  "t": "1789-01-01",
+  "b": "Đống Đa Zaferi — Nguyễn Huệ (Quang Trung) Qing ordusunu Hanoi yakınında bozguna uğrattı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-945301",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1802-07-20",
+  "b": "Nguyễn Ánh Thăng Long'a girdi: Tây Sơn yönetimi sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010741",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1521-11-08",
+  "b": "Filo Baharat Adaları'na ulaşıyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011344",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1558-04-02",
+  "b": "Lan Na başkenti Chiang Mai Birmanlar'ın eline geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015022",
+  "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+  "t": "1828-01-01",
+  "b": "Siyam Vientiane'i yıktı — Anouvong isyanı bastırıldı, Laos krallıkları Siyam'a bağlandı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-949808",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1946-12-19",
+  "b": "Hanoi'de çarpışma başladı; Fransızlar kentin merkezini aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039318",
+  "dosya": "data/kronoloji_cok_fransa_c.js",
+  "t": "1954-05-07",
+  "b": "Dien Bien Phu düştü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039319",
+  "dosya": "data/kronoloji_cok_fransa_c.js",
+  "t": "1954-07-20",
+  "b": "Cenevre Antlaşması: Hindiçini Savaşı sona erdi, Vietnam ikiye bölündü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-953017",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1954-10-10",
+  "b": "Viet Minh birlikleri Hanoi’ye girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018747",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1975-04-30",
+  "b": "Saygon'un düşmesiyle Güney Vietnam sona erdi; ülke Kuzey Vietnam denetiminde birleşti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039004",
+  "dosya": "data/kronoloji_hollanda_b.js",
+  "t": "1825-07-21",
+  "b": "Java Savaşı başladı: Hollanda kuvvetleri Prens Diponegoro'yu yakalamaya gitti, Tegalrejo yıkıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039008",
+  "dosya": "data/kronoloji_hollanda_b.js",
+  "t": "1830-03-28",
+  "b": "Prens Diponegoro müzakere sırasında yakalandı: Java Savaşı sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018261",
+  "dosya": "data/kronoloji_cok_1923_1945.js",
+  "t": "1942-10-09",
+  "b": "Avustralya Westminster Statüsü'nü benimsedi (1939'a geriye yürürlü)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010728",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1521-03-06",
+  "b": "Pasifik geçişi bitiyor; filo Ladrones'a ulaşıyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012709",
+  "dosya": "data/kronoloji_cok_derin_asya_afrika_1024.js",
+  "t": "1668-06-16",
+  "b": "Peder Sanvitores Guam'da Cizvit misyonunu kurdu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012738",
+  "dosya": "data/kronoloji_cok_derin_asya_afrika_1024.js",
+  "t": "1672-04-02",
+  "b": "Sanvitores Tumon'da öldürüldü - İspanyol-Chamorro savaşları başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-035655",
+  "dosya": "data/devletler.js",
+  "t": "1975-10-01",
+  "b": "Ellice Adaları, Gilbert Adaları'ndan ayrılarak Tuvalu adıyla ayrı bir İngiliz kolonisi (bağımlılığı) olarak kuruldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014610",
+  "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+  "t": "1810-01-01",
+  "b": "Kauai ve Niihau Kamehameha'nın egemenliğini kabul etti — adalar birleşti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014837",
+  "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+  "t": "1819-05-08",
+  "b": "Kamehameha I öldü — Kapu sistemi yıkılmaya doğru gitti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015321",
+  "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+  "t": "1840-10-08",
+  "b": "Hawaii ilk anayasasını yayımladı — mutlak monarşi sınırlandı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015320",
+  "dosya": "data/olaylar_ek8.js",
+  "t": "1840-10-08",
+  "b": "Hawaii'nin ilk yazılı anayasası ilan edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016363",
+  "dosya": "data/olaylar_ek8.js",
+  "t": "1887-07-06",
+  "b": "Süngü Anayasası — Kral Kalākaua'nın yetkileri budandı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-028408",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1893-01-17",
+  "b": "Kraliçe Liliuokalani devrildi: Hawaii Krallığı sona erdi, Geçici Hükûmet kuruldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013944",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1778-01-01",
+  "b": "Cook Hawaii Adaları'nı ilk kez görüyor",
+  "alan": "d"
  }
 ]

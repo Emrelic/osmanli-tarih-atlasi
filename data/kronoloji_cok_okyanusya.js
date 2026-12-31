@@ -117,12 +117,6 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"22 Ağustos 1770 (Cook'un seyir defteri; gemi günlüğü tarihi)",
   ic_not_d:"Doğrulama 28 Ekim 2026: gün seyir defteriyle doğrulandı. Not: defterin Wharton metninde ad «New Wales»; Amirallik nüshası «New South Wales» der (Wharton dipnotu). Adanın adı Cook'un haritasında Possession Island." },
 
-{ kimlik:"m-013946","toprak":false,  t:"1778-01-18", b:"James Cook Hawaii adalarını gördü — Avrupa ile ilk temas (Oʻahu, ardından Kauaʻi)", tur:"olay", onem:4, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kesif","hawaii-seflikleri"], yer_id:"Honolulu", taraflar:["hawaii-seflikleri"],
-  d:"HMS Resolution ve Discovery 18 Ocak 1778'de Oʻahu'yu gördü, 20 Ocak'ta Kauaʻi'de Waimea'ya çıktı; Cook adalara Sandwich Adaları adını verdi. Hawaii, bu temasa dek Avrupa dünyasınca bilinmiyordu.",
-  kaynak:"US National Park Service, «Cook Landing Site, HI» (nps.gov/places/cook-landing-site.htm) — sayfa AÇILDI: «On January 18, 1778 ... an unknown mountainous island» (Oʻahu); Kauaʻi görülüp 20 Ocak 1778'de Waimea Nehri ağzında karaya çıkıldı.",
-  gun:"18 Ocak 1778 (NPS; Oʻahu'nun görülmesi) — Kauaʻi/Waimea çıkarması 20 Ocak 1778",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün NPS sayfasıyla doğrulandı. Hawaii State Archives/Britannica açılmadı, çıkarıldı. «Sandwich Adaları» adının verilişi bu sayfada okunmadı (maddenin yardımcı cümlesi, sınanmadı)." },
 
 { kimlik:"m-013961","toprak":false,  t:"1779-02-14", b:"Cook Kealakekua Körfezi'nde Hawaiilerle çatışmada öldürüldü", tur:"olum", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","olum","hawaii-seflikleri"], yer_id:"", odak_yer:["Hawaii Adaları (Birleşme Öncesi — moku/aliʻi sistemi)"], taraflar:["hawaii-seflikleri"],
@@ -174,7 +168,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   ic_not_d:"Doğrulama 28 Ekim 2026: 6 Haziran 1859 Letters Patent günü olarak doğrulandı (MoAD bunu «proclaimed» diye anar, QSA ayrıntı verir: yerel ilan 10 Aralık 1859). Madde, kurumsal Queensland Günü'nü esas alır." },
 
 { kimlik:"m-016055","toprak":true,  t:"1874-10-10", b:"Fiji, Cakobau'nun imzaladığı Devir Senedi ile Britanya'ya bağlandı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","toprak-kazanc","ingiltere"], yer_id:"Levuka", taraflar:["ingiltere","fiji-kolonisi"],
+  etiket:["konu-siyasi","toprak-kazanc","ingiltere"], yer_id:"Levuka", taraflar:["ingiltere","fiji-kolonisi","fiji-cakobau"],
   d:"Fiji'nin yarı bağımsız Cakobau Krallığı, 10 Ekim 1874'te Nasova'da (Levuka) Devir Senedi'ni imzalayarak adaları Kraliçe Victoria'ya devretti; koloninin ilk yıllarında Levuka merkezdi, Suva 1882'de başkent oldu.",
   kaynak:"ANU Press, «Paramountcy, Parity, Privilege» (press-files.anu.edu.au/downloads/press/p22441/mobile/ch02.html) — sayfa AÇILDI: Cakobau önderliğindeki şefler Fiji'yi Devir Senedi ile 10 Ekim 1874'te Birleşik Krallık'a devretti.",
   gun:"10 Ekim 1874 (Devir Senedi günü — ANU Press)",
