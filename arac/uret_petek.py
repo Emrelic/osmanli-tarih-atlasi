@@ -5954,22 +5954,87 @@ MOTOR_BIT_DEVIR_PAY = float(os.environ.get("MOTOR_BIT_DEVIR_PAY", "0.8"))
 _BIT_PAY = {}            # gün → [(üyeler, en büyük tek sahip, payı)] — rapor/ölçüm için
 
 
+# BIT-DEVIR-HIZ-3112: hesap günden güne tekrar ediyordu (ölçü: 1.076 günde 282.840 bileşen-gün, ama yalnız
+# 285 farklı bileşen ve ~2.600 farklı pay) ⇒ gün başına ~20 sn, koşuya onlarca saat. Aşağıdaki ezberler
+# YAKLAŞIKLIK DEĞİLDİR: her geometri işlemi aynı girdiyle, aynı sırayla bir kez yapılır; anahtar işlemin bütün
+# girdisidir (üyeler · düşülen komşular · sahibin komşuları). Geçerlilik şartı `_IC_ONBELLEK` ile aynı: PETEK_D ve
+# YERLER bu noktadan sonra değişmez (`_muhru_dogrula` sınar).
+_BIT_SABIT = {}          # bir kez: aday kökleri + nokta başına gün sayısına çevrilmiş dönemler
+_BIT_KOMSU = {}          # nokta → `_cep`ine değen noktalar (ağaç sırasıyla)
+_BIT_BILESEN = {}        # üyeler → (sıralı üyeler, kıyı dışı sınır, komşular) · kurulamadıysa None
+_BIT_IC = {}             # üyeler → (düşülen komşular, kalan sınır): yalnız SON durum (bellek)
+_BIT_PAY_EZBER = {}      # (üyeler, düşülen, sahibin komşuları) → pay · hesap patladıysa None
+
+
+def _bit_sabit():
+    if not _BIT_SABIT:
+        _BIT_SABIT["kur"] = [gn(y["kur"]) if y.get("kur") else None for y in YERLER]
+        _BIT_SABIT["bit"] = [gn(y["bit"]) if y.get("bit") else None for y in YERLER]
+        _BIT_SABIT["osm"] = [[(gn(p["f"]), gn(p["t"])) for kat in ("d", "v") for p in y[kat]] for y in YERLER]
+        _BIT_SABIT["s"] = [[(gn(p["f"]), gn(p["t"]), p["d"]) for p in y["s"]] for y in YERLER]
+        _BIT_SABIT["kok"] = [i for i, y in enumerate(YERLER)
+                             if y.get("bit") and not y.get("kasitli_bosluk")
+                             and PETEK_D[i] is not None and not PETEK_D[i].is_empty]
+    return _BIT_SABIT
+
+
+def _bit_komsu(k):
+    v = _BIT_KOMSU.get(k)
+    if v is None:
+        v = _BIT_KOMSU[k] = [_KUS_IX[int(q)] for q in _KUS_AGAC.query(_cep(k), predicate="intersects")]
+    return v
+
+
+def _bit_bilesen(bset, bil):
+    """`bil` sırası yalnız `bset`e bağlıdır (en küçük üyeden, sabit komşu listesiyle yürünür) ⇒ ezber kesin."""
+    if bset not in _BIT_BILESEN:
+        try:
+            U = unary_union([PETEK_D[k] for k in bil])
+            _BIT_BILESEN[bset] = (sorted(bil), U.boundary.difference(_KIYI_TAMPON),
+                                  [j for j in (_KUS_IX[int(q)] for q in
+                                               _KUS_AGAC.query(U.buffer(0.02), predicate="intersects"))
+                                   if j not in bset])
+        except Exception:
+            _BIT_BILESEN[bset] = None               # ölçülemedi ⇒ devretme
+    return _BIT_BILESEN[bset]
+
+
+def _bit_pay(bset, ic, dus, komsular):
+    """Bileşenin (düşülenden sonra) kalan sınırının `komsular`a değen payı; sınır kalmadıysa -1, ölçülemediyse None."""
+    a = (bset, dus, komsular)
+    if a not in _BIT_PAY_EZBER:
+        try:
+            if dus:
+                son = _BIT_IC.get(bset)
+                if son is None or son[0] != dus:
+                    son = _BIT_IC[bset] = (dus, ic.difference(unary_union([PETEK_D[j] for j in dus]).buffer(0.002)))
+                ic = son[1]
+            if ic.length <= 1e-9:
+                v = -1
+            else:
+                v = min(ic.intersection(unary_union([PETEK_D[j] for j in komsular]).buffer(0.002)).length / ic.length, 1.0)
+        except Exception:
+            v = None
+        _BIT_PAY_EZBER[a] = v
+    return _BIT_PAY_EZBER[a]
+
+
 def _bit_tek_sahipli(g):
     """g günü bitmiş ve sahibi yazılmamış nokta bileşenlerinden, kara sınırının çoğunluğu tek sahipli olanların üyeleri."""
     n = gn(g)
+    sb = _bit_sabit()
+    kur, bit, osm, ss = sb["kur"], sb["bit"], sb["osm"], sb["s"]
 
-    def _olu(y):
-        return bool((y.get("kur") and gn(y["kur"]) > n) or (y.get("bit") and gn(y["bit"]) <= n))
+    def _kayitli(i):                                # `_sahipli` ile aynı soru (`__BOSLUK__` de kayıttır)
+        return any(f <= n < t for f, t in osm[i]) or any(f <= n < t for f, t, _ in ss[i])
 
-    def _kim(y):
-        if any(gn(p["f"]) <= n < gn(p["t"]) for kat in ("d", "v") for p in y[kat]):
+    def _kim(i):
+        if any(f <= n < t for f, t in osm[i]):
             return "OSMANLI"
-        d = next((p["d"] for p in y["s"] if gn(p["f"]) <= n < gn(p["t"])), None)
+        d = next((d for f, t, d in ss[i] if f <= n < t), None)
         return None if d == "__BOSLUK__" else d
 
-    aday = {i for i, y in enumerate(YERLER)
-            if y.get("bit") and gn(y["bit"]) <= n and not y.get("kasitli_bosluk")
-            and not _sahipli(y, g) and PETEK_D[i] is not None and not PETEK_D[i].is_empty}
+    aday = {i for i in sb["kok"] if bit[i] <= n and not _kayitli(i)}
     out, gor, rapor = set(), set(), []
     for i in sorted(aday):
         if i in gor:
@@ -5979,37 +6044,31 @@ def _bit_tek_sahipli(g):
         while yig:
             k = yig.pop()
             bil.append(k)
-            for q in _KUS_AGAC.query(_cep(k), predicate="intersects"):
-                j = _KUS_IX[int(q)]
+            for j in _bit_komsu(k):
                 if j in aday and j not in gor:
                     gor.add(j)
                     yig.append(j)
-        bset = set(bil)
-        try:
-            U = unary_union([PETEK_D[k] for k in bil])
-            ic = U.boundary.difference(_KIYI_TAMPON)
-            grup, dus = {}, []
-            for q in _KUS_AGAC.query(U.buffer(0.02), predicate="intersects"):
-                j = _KUS_IX[int(q)]
-                if j in bset:
-                    continue
-                yj = YERLER[j]
-                if _olu(yj):
-                    if _sahipli(yj, g) or (MOTOR_KUR_DEVIR and yj.get("kur") and gn(yj["kur"]) > n):
-                        dus.append(PETEK_D[j])      # kendisi de devrediliyor: sınırın sahibi değil
-                    continue
-                s = _kim(yj)
-                if s is not None:
-                    grup.setdefault(s, []).append(PETEK_D[j])
-            if dus:
-                ic = ic.difference(unary_union(dus).buffer(0.002))
-            if ic.length <= 1e-9 or not grup:
+        bset = frozenset(bil)
+        b = _bit_bilesen(bset, bil)
+        if b is None:
+            continue
+        uyeler, ic, komsu = b
+        grup, dus = {}, []
+        for j in komsu:
+            kurulmamis = kur[j] is not None and kur[j] > n
+            if kurulmamis or (bit[j] is not None and bit[j] <= n):
+                if _kayitli(j) or (MOTOR_KUR_DEVIR and kurulmamis):
+                    dus.append(j)                   # kendisi de devrediliyor: sınırın sahibi değil
                 continue
-            pay, kim = max((min(ic.intersection(unary_union(p).buffer(0.002)).length / ic.length, 1.0), s)
-                           for s, p in grup.items())
-        except Exception:
-            continue                                # ölçülemedi ⇒ devretme
-        rapor.append((sorted(bil), kim, pay))
+            s = _kim(j)
+            if s is not None:
+                grup.setdefault(s, []).append(j)
+        dus = tuple(dus)
+        paylar = [(_bit_pay(bset, ic, dus, tuple(p)), s) for s, p in grup.items()]
+        if not paylar or any(p is None or p < 0 for p, _ in paylar):
+            continue                                # komşu/sınır yok ya da ölçülemedi ⇒ devretme
+        pay, kim = max(paylar)
+        rapor.append((uyeler, kim, pay))
         if pay >= MOTOR_BIT_DEVIR_PAY:
             out |= bset
     _BIT_PAY[g] = rapor
