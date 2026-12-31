@@ -3084,3 +3084,51 @@ Osswald 2018 s. 25, 55-56: Esau 6 Şubat 1411'de öldü, Tocco 1 Nisan 1411'de d
 
 ## Ç-SULEYMAN-1402 — Süleyman Çelebi'nin Rumeli hâkimiyeti hangi gün başladı (1 Ocak 2027, BALKAN-HARITA2-0101)
 Eski kayıt: 28 Temmuz 1402 (Ankara Savaşı günü, devralma) · TDV suleyman-celebi-emir: 20 Ağustos 1402'de Gelibolu'ya ulaştı. KARAR: 20 Ağustos 1402. DURUM: KAPALI.
+
+## Ç-DENYANKE-KURULUS — Denyanke hanedanı ne zaman kuruldu (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V (Barry): 1490'lar · UNESCO General History of Africa IV ve TDV: 1512. KARAR: 1512. DURUM: AÇIK.
+
+## Ç-AKWAMU-GA — Akwamu Ga başkentini ne zaman aldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V (Boahen, PDF s. 442): 1681 · Britannica: 1677 (kaynak sayılmaz). KARAR: 1681. DURUM: KAPALI.
+
+## Ç-KANTA-OLUM — Kebbi hükümdarı Kanta ne zaman öldü (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Okunan kayıtlarda 1554, 1556 ve 1561. DURUM: AÇIK.
+
+## Ç-KEBBI-KURUCU — Birnin Kebbi'yi kim kurdu (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Lugard: 1544, başka bir hükümdar · UNESCO General History of Africa IV: Kanta. DURUM: AÇIK.
+
+## Ç-NATAL-1842 — Port Natal kuşatması ne zaman kaldırıldı ve Natal ne zaman ilhak edildi (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Kuşatma 24 ya da 26 Haziran 1842: AÇIK. İlhak 4 ya da 12 Mayıs 1843: KARAR 12 Mayıs, KAPALI.
+
+## Ç-NIORO-1855 — Nioro ve Kaarta el-Hâc Ömer'e ne zaman geçti (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+TDV «el-Hâc Ömer»: Kaarta 11 Kasım 1854 · UNESCO General History of Africa VI (Ly-Tall, PDF s. 641): Nioro'ya giriş 11 Nisan 1855 · Sow (IRD 2014): 1855. KARAR: 11 Nisan 1855 (TDV'ye karşı iki kaynak yılda birleşiyor; günü yalnız GHA verir). DURUM: KAPALI.
+
+## Ç-KONG-YIKIM — Kong'u kim, ne zaman yıktı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+TDV «Fildişi Sahili»: 1895, Fransızlar · UNESCO General History of Africa VII (PDF s. 151): Mayıs 1897, Samori. KARAR: Samori, Mayıs 1897. DURUM: AÇIK (ikinci bağımsız kaynak okunmadı).
+
+## Ç-MARYLAND-1857 — Maryland Liberya'ya ne zaman katıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+TDV «Liberya»: 1857 · UNESCO General History of Africa VI (Daget, PDF s. 108): 1856. KARAR: 1857 (TDV). DURUM: AÇIK.
+
+## Ç-JOLOF-DAGILMA — Jolof birliği ne zaman dağıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V: PDF s. 96 «1520'ye doğru», PDF s. 326 XVI. yüzyılın ikinci yarısı · atlas künyesi: Danki savaşı 1549. KARAR: 1549 kaldı. DURUM: AÇIK.
+
+## Ç-TIMBUKTU-1430 — Tuaregler Timbuktu'yu ne zaman aldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Atlas: 1430 · UNESCO General History of Africa IV (PDF s. 198): 1433 dolayı. KARAR: 1430 kaldı. DURUM: AÇIK.
+
+## Ç-SIDAMO-1891 — Sidamo Habeşistan'a ne zaman katıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Künye ve Addis Standard: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: 1891. DURUM: AÇIK (1897 elendi, yıl akademik teyit bekliyor).
+
+## Ç-KAZAN-1552 — Kazan ne gün düştü (1 Ocak 2027, DUZELT-TOPRAKSIZ-0101)
+TDV kazan-hanligi: 15 Ekim 1552 · D. A. Kotlyarov (2012), H. Ertürk (MANAS 15/2, 2026): 2 Ekim 1552 (eski takvim; yeni takvimde 12 Ekim, TDV günü iki takvimle de tutmuyor). KARAR: 2 Ekim 1552 (MACAIR, m-011230). DURUM: AÇIK (TDV günü farkı açıklanmadı).
+
+## Ç-SZEGED-1918 — Fransızlar Szeged'i ne zaman işgal etti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+Nagy M. (1986): 10 Aralık 1918'de 20-25 kişilik konaklama müfrezesi geldi · Tóth 2024 ve Kókai: 30 Aralık 1918'de 600 er ve 50 subay şehri işgal etti. KARAR: 30 Aralık 1918. DURUM: KAPALI.
+
+## Ç-LUGOS-1919 — Lugos'ta Romen idaresi ne zaman başladı (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+Kókai: 28 Mayıs 1919'da General de Tournadre yönetimi devretti · Moscovici 2018: 14 Temmuz 1919'da Fransız garnizonu şehirdeydi · iki yerel gazete: Romen ordusu 22 Temmuz 1919'da girdi. KARAR: 22 Temmuz 1919 (askerî giriş). DURUM: AÇIK (akademik gün tanığı yok).
+
+## Ç-KARADAG-1944 — Karadağ'da Alman işgali ne zaman bitti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+Atlas künyesi: 15 Aralık 1944 (akademik kaynak yok) · Hrvatska enciklopedija: çarpışmalar Ocak 1945'te bitti (ülke geneli). KARAR: 15 Aralık 1944 kaldı. DURUM: AÇIK.
+
+## Ç-PIRLEPE-1382 — Pirlepe Osmanlı'ya ne zaman geçti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+TDV «murad-i» ve «istip»: Timurtaş Paşa I. Murad zamanında aldı (Hoca Sâdeddin'e göre 784/1382; «istip» maddesi aynı seferin İştip için verdiği tarihi reddeder) · Hrvatska enciklopedija: Marko 1371-1395 arasında Osmanlı'ya bağlı olarak Prilep'te hüküm sürdü · TDV «ohri» ve «gorice»: bölge 1395'te ya da hemen sonra Osmanlı'ya geçti. KARAR: 1371-1395 bağlı prenslik, 1395'ten sonra doğrudan Osmanlı. DURUM: KAPALI.

@@ -364,13 +364,6 @@ window.KRONOLOJI_COK_FAS = [
   d:"İspanya, himaye antlaşmasıyla kendisine bırakılan kuzey bölgesinin merkezi Tıtvân'ı ve çevresini işgal etti. Aynı yıl şehir, sultanın Kuzey Mağrib vekili Mevlây Mehdî b. İsmâil'in idaresine verildi; İspanyol bölgesinin merkezi olarak 1956'ya dek kaldı.",
   kaynak:"Augustin Bernard, Le Maroc (3. bs., Paris, 1916), s. 367: General Alfau 19 Şubat 1913'te Tıtvân'a çatışmasız girdi (OKUNDU) · gezi-arap5 30.12.2026 · önceki: TDV `titvan`: \"İspanya 1913’te Tıtvân dahil bölgeyi tekrar işgal etti.\"",
   gun:"19 Şubat 1913",
-  ic_not_d:"Himaye bölgesi 27 Kasım 1912'den beri haritada İspanyol; bu gün şehre giriştir." },
-
-{ kimlik:"m-017727","toprak":true,  t:"1923-01-01", b:"Tanca ülkelerarası bölge statüsüne geçti", tur:"idari", onem:3, dunya:3, kapsam:"dis",
-  etiket:["idari","diplomasi","konu-diplomasi","konu-idari"], yer_id:"Tanca", taraflar:["fas"],
-  d:"1912'de özel bir statü verilen Tanca, büyük devletlerin temsil edildiği bir meclisin yönettiği ülkelerarası bir bölgeye dönüştürüldü. Şehir 1956'da Fas'a bağlanıncaya kadar (II. Dünya Savaşı'ndaki İspanyol denetimi hariç) bu statüde kaldı.",
-  kaynak:"TDV `tanca`: \"1912’de anlaşmayla özel bir statü verilen Tanca, 1923’te büyük devletlerin temsil edildiği bir meclis tarafından yönetilen ülkelerarası bir bölge haline getirildi.\"",
-  gun:"1923 (TDV gün vermez)",
-  ic_not_d:"TDV yalnız yıl verir. Atlas penceresi 1923-10-29'da biter; statünün yılın hangi ayında yürürlüğe girdiği TDV'de yok — pencere içinde kalıp kalmadığına akademik kaynakla bakılmalı." }
+  ic_not_d:"Himaye bölgesi 27 Kasım 1912'den beri haritada İspanyol; bu gün şehre giriştir." }
 
 ];
