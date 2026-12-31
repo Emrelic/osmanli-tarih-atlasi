@@ -4366,3 +4366,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-167 (01.01.2027, HAVVA, harita gezisi): m-023884 ve m-008333 (Hama Eyyûbîleri): emirliğin sonu 741/1341 olabilir, atlas 1342 diyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-168 (01.01.2027, HAVVA, harita gezisi): m-026331 (Zâhir el-Ömer): Şam valisi Osman Paşa'ya karşı zafer 1771 olabilir, atlas 1765 diyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-169 (01.01.2027, HAVVA, harita gezisi): Huzistan 1722 (Müşa'şa', data/devletler.js:19078): madde "Osmanlılarca ilhak edildi" diyor, veride Havîza 1508'den 1736'ya dek Safevî. Metin mi veri mi yanlış? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-170 (01.01.2027, HAVVA, harita gezisi): m-026221 (Bağdat Memlükleri): 1749'daki Süleyman Paşa ile Büyük Süleyman Paşa (1780-1802) karışmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-171 (01.01.2027, HAVVA, harita gezisi): m-027055 (Dâvud Paşa): madde Ocak 1817, kendi notu Şubat 1817 diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-172 (01.01.2027, HAVVA, harita gezisi): m-027435 (Süleymaniye, 1842): İran işgali veride işgal olarak yok, madde günü de veriyle tutmuyor; işgal teyit ister. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-173 (01.01.2027, HAVVA, harita gezisi): m-025574 (Cizre): "son Cizre beyi 1627" ifadesi, 1821-1847 Cizre-Botan künyeleriyle çelişiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-174 (01.01.2027, HAVVA, harita gezisi): Bâbân, Cizre ve Bohtan emirlikleri künyede boya istiyor, ama maddelerin anlattığı yıllarda haritada boyaları görünmüyor. Eklenmedi.
