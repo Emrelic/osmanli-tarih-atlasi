@@ -198,8 +198,8 @@ window.OLAYLAR_2S1019 = [
 
 { taraflar: ["isvec"], kimlik:"m-010773","toprak":true,  bolge:1, t:"1523-06-06",
   k:"siyaset",
-  onem:2,
-  dunya:2,
+  onem:5,
+  dunya:4,
   kapsam:"dis",
   yer_id:"Stokholm",
   b:"Gustav Vasa Strängnäs'te kral seçildi — İsveç Krallığı Kalmar Birliği'nden ayrıldı",

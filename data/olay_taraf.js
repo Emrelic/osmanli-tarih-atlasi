@@ -1899,7 +1899,7 @@ window.OLAY_TARAF = {
  "1338-01-01|Malatya yeniden Memlük hâkimiyetine girdi — Eretnaoğulları idaresinin sonu": ["memluk","eretna"],
  "1339-01-01|Eretna, Tokat, Kayseri ve Samsun yörelerini kendisine bağladı": ["eretna","memluk"],
  "1340-01-01|Celayirli Devleti'nin kuruluşu — İlhanlı sonrası Irak": ["celayirli","ilhanli"],
- "1341-01-01|Nijni Novgorod-Suzdal Büyük Knezliği kuruldu — Han, Konstantin Vasilyeviç'e yarlık verdi": ["nijni-novgorod-suzdal","altinorda"],
+ "1341-01-01|Nijni Novgorod-Suzdal Büyük Knezliği kuruldu — Altın Orda, Nijni Novgorod'u Konstantin Vasilyeviç'e verdi": ["nijni-novgorod-suzdal","altinorda"],
  "1343-01-01|Sutayoğulları'ndan İbrâhim Şah Diyarbekir'e hâkim oldu": ["sutayogullari","celayirli"],
  "1344-01-01|Sırplar Kruja'yı (Akçahisar), Berat'ı ve Avlonya'yı ele geçirdi": ["sirbistan-nemanjic"],
  "1344-10-28|İzmir Limanı'nın Haçlı donanmasına kaybı — Aydınoğulları'nın deniz gücü kırıldı": ["aydin","izmir-haclisi","venedik","rodos-sovalyeleri"],

@@ -130,7 +130,7 @@ window.KRONOLOJI_RUSYA = [
   yer_id:"Moskova",
   d:"Bir öfke anında IV. İvan, veliaht oğlu İvan İvanoviç'i asasıyla vurarak öldürdü. Bu olay hem hanedanın sonraki veraset krizini (yerine geçen Fyodor zayıf ve çocuksuzdu) hem de İvan'ın kişiliğinin Rus kültüründeki yerini (Repin'in ünlü tablosu) şekillendirdi.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
-{ kimlik:"m-011739","toprak":false,  t:"1584-03-28", b:"IV. İvan öldü, Fyodor tahta çıktı", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
+{ kimlik:"m-011739","toprak":false,  t:"1584-03-28", b:"IV. İvan öldü, Fyodor tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","taht","konu-siyasi","konu-kisiler","konu-hanedan"],
   yer_id:"Moskova",
   d:"IV. İvan'ın ölümüyle zayıf ve çocuksuz oğlu Fyodor tahta geçti; fiilî yönetim kayınbiraderi Boris Godunov'un eline geçti. Rurik hanedanının erkek soyunun tükenmekte olduğu bu dönem, on beş yıl sonra patlak verecek \"Smuta\"nın (Karışıklıklar Dönemi) zeminini hazırladı. Fyodor'un 1598'de çocuksuz ölmesiyle Rurik hanedanı sona erdi.",

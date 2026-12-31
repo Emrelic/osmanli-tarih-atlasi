@@ -361,7 +361,7 @@ window.KRONOLOJI_COK_INCE_AVRUPA_AMERIKA = [
     taraflar:["fetret-musa"], etiket:["konu-askeri"] },
   { kimlik:"m-009269", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", odak_yer:["Sofya","Priştine","Selanik"], t:"1413-01-01", k:"askeri",tur:"askeri", b:"Mûsâ Çelebi Sırbistan seferine çıktı, Novoberda'yı kuşatıp pek çok kale aldı",
     gun:"1413 yılı başı — gün bilinmiyor", yer:"Novoberda (Novo Brdo)", kisiler:"Mûsâ Çelebi · Stefan Lazareviç",
-    d:"Rumeli'de otoritesini tesis etmek isteyen Mûsâ Çelebi Sofya'dan yola çıkıp Novoberda'yı kuşattı, Sırbistan'daki pek çok şehir ve kaleyi ele geçirdi; oradan Arnavutluk'a geçti, ardından Selânik'teki Orhan'ın üzerine yürüdü.",
+    d:"Rumeli'de otoritesini tesis etmek isteyen Mûsâ Çelebi Sofya'dan yola çıkıp Sırp Despotu Stefan Lazarević'in elindeki Novoberda'yı kuşattı, Sırbistan'daki pek çok şehir ve kaleyi ele geçirdi; oradan Arnavutluk'a geçti, ardından Selânik'teki Orhan'ın üzerine yürüdü.",
     kaynak:"TDV: musa-celebi (MÛSÂ ÇELEBİ) — gövdede: «Sofya'dan yola çıkıp (1413 yılı başı) Novoberda'yı kuşattı. Sırbistan'daki pek çok şehir ve kaleyi ele geçirdi.»",
     ic_not_t:"TDV '1413 yılı başı' der; gün yok ⇒ YYYY-01-01.",
     odak_kimlik:"fetret-musa",

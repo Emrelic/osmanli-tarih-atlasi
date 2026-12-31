@@ -457,7 +457,8 @@
     "d"
    ],
    "b": "Zakafkasya SFSC kaldırıldı; Gürcistan, Ermenistan ve Azerbaycan ayrı birlik cumhuriyetleri oldu",
-   "d": "5 Aralık 1936'da kabul edilen Sovyet Anayasası Zakafkasya Federasyonu'nu dağıttı; üç cumhuriyet doğrudan SSCB'ye bağlı birlik cumhuriyetleri oldu. Zincirdeki 'sovyet-rusya' alıcısı, SSCB çatısı anlamında okunmalı. Bu olayla Zugdidi (Gürcistan SSC) doğrudan SSCB'ye bağlı birlik cumhuriyetinin parçası oldu. Kazak ve Kırgız özerk cumhuriyetleri de aynı anayasayla birlik cumhuriyetine yükseltildi."
+   "d": "5 Aralık 1936'da kabul edilen Sovyet Anayasası Zakafkasya Federasyonu'nu dağıttı; üç cumhuriyet doğrudan SSCB'ye bağlı birlik cumhuriyetleri oldu. Bu olayla Zugdidi (Gürcistan SSC) doğrudan SSCB'ye bağlı birlik cumhuriyetinin parçası oldu. Kazak ve Kırgız özerk cumhuriyetleri de aynı anayasayla birlik cumhuriyetine yükseltildi.",
+   "gun": "5 Aralık 1936"
   },
   {
    "kimlik": "m-018082",
@@ -2131,10 +2132,11 @@
   {
    "kimlik": "m-029056",
    "dosya": "data/devletler.js",
-   "silindi": true,
    "t": "1918-12-01",
-   "alanlar": [],
-   "eski_t": "1918-12-01"
+   "alanlar": [
+    "b"
+   ],
+   "b": "Erdel'in katılımıyla Büyük Romanya oluştu"
   },
   {
    "kimlik": "m-029643",
@@ -2611,10 +2613,11 @@
   {
    "kimlik": "m-029138",
    "dosya": "data/devletler.js",
-   "silindi": true,
    "t": "1919-07-17",
-   "alanlar": [],
-   "eski_t": "1919-07-17"
+   "alanlar": [
+    "b"
+   ],
+   "b": "Polonya ordusu Doğu Galiçya'yı ele geçirdi; ZUNR sona erdi."
   },
   {
    "kimlik": "m-029234",
@@ -3584,7 +3587,9 @@
    "alanlar": [
     "d"
    ],
-   "d": "Parlamenter Konsey, Temel Yasa'yı (Grundgesetz) 23 Mayıs 1949'da Bonn'da ilan etti ve ABD, Britanya, Fransa işgal bölgeleri üzerinde Federal Almanya Cumhuriyeti doğdu; Occupation Statute ile yetkiler kademeli devredildi. Sovyet bölgesindeki Dresden, Leipzig, Magdeburg, Rostock gibi yerler (7 Ekim 1949'da DDR) bu devre dahil değildir; zincirdeki geniş yerler listesi kaba kapsamdır. Temel Yasa'nın ilanıyla Hamburg, Bremen, Kiel, Hannover, Düsseldorf, Mainz, Nürnberg, Stuttgart ve öteki Batı işgal bölgesi şehirleri Federal Almanya Cumhuriyeti'ne geçti."
+   "d": "Parlamenter Konsey, Temel Yasa'yı (Grundgesetz) 23 Mayıs 1949'da Bonn'da ilan etti ve ABD, Britanya, Fransa işgal bölgeleri üzerinde Federal Almanya Cumhuriyeti doğdu; Occupation Statute ile yetkiler kademeli devredildi. Sovyet bölgesindeki Dresden, Leipzig, Magdeburg, Rostock gibi yerler (7 Ekim 1949'da DDR) bu devre dahil değildir. Temel Yasa'nın ilanıyla Hamburg, Bremen, Kiel, Hannover, Düsseldorf, Mainz, Nürnberg, Stuttgart ve öteki Batı işgal bölgesi şehirleri Federal Almanya Cumhuriyeti'ne geçti.",
+   "b": "Federal Almanya Cumhuriyeti kurulur: Temel Yasa ilan edilir, Batı Almanya'nın Berlin (batı kesimi), Hamburg, Münih, Frankfurt, Köln, Stuttgart vb. Müttefik işgal bölgelerinden yeni devlete geçer",
+   "gun": "23 Mayıs 1949"
   },
   {
    "kimlik": "m-017820",
@@ -3647,7 +3652,8 @@
    "alanlar": [
     "d"
    ],
-   "d": "27 Aralık 1282'de Augsburg saray toplantısında Rudolf I. oğulları Albrecht ve Rudolf'u Avusturya ve Steiermark dükalıklarıyla (Krain ve Windische Mark ile) birlikte lenlendirdi. 1276-1282 arası Reich elindeki Avusturya ülkeleri bu günden itibaren Habsburg toprağıdır; Habsburg'un Avusturya'daki yaklaşık 650 yıllık hâkimiyeti başlar. 1 Haziran 1283'teki Rheinfelden düzeniyle Albrecht tek hükümdar kaldı."
+   "d": "27 Aralık 1282'de Augsburg saray toplantısında Rudolf I. oğulları Albrecht ve Rudolf'u Avusturya ve Steiermark dükalıklarıyla (Krain ve Windische Mark ile) birlikte lenlendirdi. 1276-1282 arası Reich elindeki Avusturya ülkeleri bu günden itibaren Habsburg toprağıdır; Habsburg'un Avusturya'daki yaklaşık 650 yıllık hâkimiyeti başlar. 1 Haziran 1283'teki Rheinfelden düzeniyle Albrecht tek hükümdar kaldı. Habsburglar böylece ülkenin eski hanedanı Babenberglerin yerini aldı.",
+   "b": "Augsburg'da Kral Rudolf oğulları Albrecht ve Rudolf'u Avusturya ve Stiria dükü yaptı: Viyana, Graz, Linz, Freistadt, Gmünd, Maribor, Hartberg ve Wiener Neustadt Habsburg lehninde"
   },
   {
    "kimlik": "m-010816",
@@ -3692,7 +3698,9 @@
    "alanlar": [
     "d"
    ],
-   "d": "Rusya, Prusya ve Avusturya 5 Ağustos 1772'de Birinci Taksim antlaşmasını imzaladı: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı (Gdańsk ve Toruń hariç; Elbing (Elbląg)), Rusya Livonya'nın Lehistan kısmı ile Beyaz Rusya'yı (Daugavpils, Polotsk, Vitebsk, Mogilev, Gomel) aldı. Lehistan toprağının ve nüfusunun yaklaşık üçte birini yitirdi; sejm paylaşımı baskı altında 30 Eylül 1773'te onayladı. Bu sarsıntı ülkede köklü bir reform hareketini de başlattı. Avusturya'nın payından kurulan Galiçya ve Lodomerya Krallığı, imparatorluğun en kalabalık ve en yoksul eyaletlerinden biri oldu; 1918'e kadar Leh-Rutenya meselesinin merkezinde kaldı."
+   "d": "Rusya, Prusya ve Avusturya 5 Ağustos 1772'de Birinci Taksim antlaşmasını imzaladı: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı (Gdańsk ve Toruń hariç; Elbing (Elbląg)), Rusya Livonya'nın Lehistan kısmı ile Beyaz Rusya'yı (Daugavpils, Polotsk, Vitebsk, Mogilev, Gomel) aldı. Lehistan toprağının ve nüfusunun yaklaşık üçte birini yitirdi; sejm paylaşımı baskı altında 30 Eylül 1773'te onayladı. Bu sarsıntı ülkede köklü bir reform hareketini de başlattı. Avusturya'nın payından kurulan Galiçya ve Lodomerya Krallığı, imparatorluğun en kalabalık ve en yoksul eyaletlerinden biri oldu; 1918'e kadar Leh-Rutenya meselesinin merkezinde kaldı. Bu ilk taksimdi; Lehistan'ı bütünüyle ortadan kaldıran süreç 1795'e kadar sürdü.",
+   "b": "Birinci Taksim: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı (Elbląg), Rusya Beyaz Rusya'yı aldı",
+   "gun": "5 Ağustos 1772"
   },
   {
    "kimlik": "m-014323",
@@ -3836,7 +3844,8 @@
    "alanlar": [
     "d"
    ],
-   "d": "1741'de Villmanstrand'da yenilen İsveç, Åbo Antlaşması'yla Kymi nehrinin doğusundaki toprakları (Lappeenranta dahil) Rusya'ya bıraktı. Nystad (1721) Lappeenranta'yı İsveç'te bırakmıştı; kasaba 1743'ten Rusya'ya aittir. Yenilgi, savaşı kışkırtan Şapkalar partisini iç siyasette zor durumda bıraktı."
+   "d": "1741'de Villmanstrand'da yenilen İsveç, Åbo Antlaşması'yla güneydoğu Finlandiya'da Kymi nehrinin doğusundaki toprakları (Lappeenranta dahil) Rusya'ya bıraktı. Nystad (1721) Lappeenranta'yı İsveç'te bırakmıştı; kasaba 1743'ten Rusya'ya aittir. Yenilgi, savaşı kışkırtan Şapkalar partisini iç siyasette zor durumda bıraktı.",
+   "b": "Åbo Antlaşması — Lappeenranta ve Kymi nehri doğusu Rusya'ya geçti"
   },
   {
    "kimlik": "m-014747",
@@ -3845,7 +3854,9 @@
    "alanlar": [
     "d"
    ],
-   "d": "İsveç ordusu 26 Temmuz 1814'te Hvaler adalarına saldırarak Norveç'e girdi; 4 Ağustos'ta Fredrikstad kalesi teslim oldu. Kral Christian Frederik İsveç veliahdı Karl Johan'ın ateşkes önerisini kabul etti ve 14 Ağustos'ta Moss'ta sözleşme yapıldı. Christian Frederik tahttan çekilip ülkeyi terk etmeyi, olağanüstü bir Storting toplamayı üstlendi; Norveç ise anayasasını koruyarak İsveç ile birliği kabul etti. Savaş sona erdi; Norveç birliğe kadar kendi hükümetiyle kaldı, doğudaki Fredrikstad ve Fredriksten kaleleri İsveç askerinin elinde kaldı. Bu uzlaşma 1905'e dek sürecek İsveç-Norveç Birliği'nin temelini attı."
+   "d": "Kiel Antlaşması'yla İsveç'e bırakılan Norveç kendi anayasasını ilan edip direnince İsveç ordusu 26 Temmuz 1814'te Hvaler adalarına saldırarak Norveç'e girdi; 4 Ağustos'ta Fredrikstad kalesi teslim oldu. Kral Christian Frederik İsveç veliahdı Karl Johan'ın ateşkes önerisini kabul etti ve 14 Ağustos'ta Moss'ta sözleşme yapıldı. Christian Frederik tahttan çekilip ülkeyi terk etmeyi, olağanüstü bir Storting toplamayı üstlendi; Norveç ise anayasasını koruyarak İsveç ile birliği kabul etti. Savaş sona erdi; Norveç birliğe kadar kendi hükümetiyle kaldı, doğudaki Fredrikstad ve Fredriksten kaleleri İsveç askerinin elinde kaldı. Bu uzlaşma 1905'e dek sürecek İsveç-Norveç Birliği'nin temelini attı.",
+   "b": "Moss Sözleşmesi: İsveç-Norveç savaşı bitti, Norveç anayasasını koruyarak birliği kabul etti",
+   "gun": "14 Ağustos 1814"
   },
   {
    "kimlik": "m-016691",
@@ -4097,7 +4108,9 @@
    "alanlar": [
     "d"
    ],
-   "d": "Atina Dükü Nerio Acciajuoli'nin 25 Eylül 1394'te ölümü üzerine Gördüs Carlo Tocco'ya geçti. Kenti isteyen Despot Theodoros kuşatmaya girişti; Tocco daha büyük bir Türk ordusunu çağırarak onu Berzah'tan uzaklaştırdı. Theodoros da Navarre bölüğünü Mora'dan çıkarmak için Tesalya'daki Gazi Evrenos Bey'i yardıma çağırmış, ama Evrenos kısa sürede taraf değiştirmişti."
+   "d": "Atina Dükü Nerio Acciajuoli'nin 25 Eylül 1394'te ölümü üzerine Gördüs Carlo Tocco'ya geçti. Kenti isteyen Despot Theodoros kuşatmaya girişti; Tocco daha büyük bir Türk ordusunu çağırarak onu Berzah'tan uzaklaştırdı. Theodoros da Navarre bölüğünü Mora'dan çıkarmak için Tesalya'daki Gazi Evrenos Bey'i yardıma çağırmış, ama Evrenos kısa sürede taraf değiştirmişti. TDV'ye göre Osmanlılar 1395'te Tocco'nun daveti üzerine yarımadaya yeniden girdi; Niğbolu'dan (1396) sonra Yıldırım Bayezid Mora'yı doğrudan hedef aldı.",
+   "b": "I. Theodoros Gördüs'ü kuşattı; Carlo Tocco Türk yardımıyla onu püskürttü",
+   "gun": "1395"
   },
   {
    "kimlik": "m-949005",
@@ -4129,13 +4142,16 @@
   {
    "kimlik": "m-011004",
    "dosya": "data/kronoloji_naksa_dukaligi.js",
-   "t": "1537-01-01",
+   "t": "1537-11-11",
    "alanlar": [
     "d",
-    "t"
+    "t",
+    "gun"
    ],
    "eski_t": "1537-11-01",
-   "d": "Barbaros Hayreddin Paşa'nın ada seferi sırasında Kikladlar'ın büyük bölümü alındı. Donanma Naksa önüne gelince Duka IV. Giovanni Crispo adayı teslim etti ve yıllık ağır bir haraç karşılığında yerinde bırakıldı. Dukalık artık bir Osmanlı tâbi devletidir; duka Latin, tebaası Ortodoks, hükümdarı Osmanlı padişahıdır. Bu tuhaf üçlü düzen kırk yıl sürecektir."
+   "d": "Barbaros Hayreddin Paşa'nın ada seferi sırasında Kikladlar'ın büyük bölümü alındı. Donanma Naksa önüne gelince Duka IV. Giovanni Crispo 11 Kasım 1537'de adayı teslim etti; yılda 5000 duka haraç ödemeyi kabul etti, ilk yılınkini peşin verdi ve yerinde bırakıldı. Dukalık artık bir Osmanlı tâbi devletidir; duka Latin, tebaası Ortodoks, hükümdarı Osmanlı padişahıdır. Bu tuhaf üçlü düzen kırk yıl sürecektir.",
+   "b": "Barbaros Hayreddin Paşa'nın Kiklad seferi — dukalığın haraca bağlanması",
+   "gun": "11 Kasım 1537"
   },
   {
    "kimlik": "m-038732",
@@ -4214,9 +4230,11 @@
    "dosya": "data/kronoloji_sirbistan.js",
    "t": "1389-06-15",
    "alanlar": [
-    "d"
+    "d",
+    "b"
    ],
-   "d": "Knez Lazar önderliğindeki Balkan ittifakı Kosova Ovası'nda I. Murad karşısında yenildi; I. Murad savaş meydanında öldürüldü, Lazar da esir düşüp idam edildi. Sırp beyleri Osmanlı üstünlüğünü Çirmen yenilgisinden (1371) sonra zaten tanımıştı."
+   "d": "Knez Lazar önderliğindeki Balkan ittifakı Kosova Ovası'nda I. Murad karşısında yenildi; I. Murad savaş meydanında öldürüldü, Lazar da esir düşüp idam edildi. Sırp beyleri Osmanlı üstünlüğünü Çirmen yenilgisinden (1371) sonra zaten tanımıştı.",
+   "b": "I. Kosova Savaşı — Balkan ittifakı yenildi, I. Murad ve Knez Lazar öldü"
   },
   {
    "kimlik": "m-024441",
@@ -4225,7 +4243,8 @@
    "alanlar": [
     "d"
    ],
-   "d": "Stefan Lazareviç'in ölümü üzerine yeğeni Đurađ Branković despot oldu."
+   "d": "Stefan Lazareviç'in ölümü üzerine yeğeni Đurađ Branković despot oldu. Osmanlılarla barış sağlanınca II. Murad'dan izin alarak Semendire'yi (Smederevo) yeni başkent yaptı ve burada güçlü bir kale kurdurdu; şehir 1430-1459 arasında despotluğun merkezi oldu.",
+   "b": "Đurađ Branković despot oldu"
   },
   {
    "kimlik": "m-008606",
@@ -4450,7 +4469,9 @@
    "alanlar": [
     "d"
    ],
-   "d": "Temmuz 1919'da Polonya ZUNR topraklarının büyük bölümünü işgal etti; ZUNR hükümeti ülkeyi terk etti. Batı Ukrayna Halk Cumhuriyeti böylece ortadan kalktı."
+   "d": "Temmuz 1919'da Polonya ZUNR topraklarının büyük bölümünü işgal etti; ZUNR hükümeti ülkeyi terk etti.",
+   "b": "Polonya Batı Ukrayna Halk Cumhuriyeti topraklarının çoğunu işgal etti",
+   "gun": "Temmuz 1919"
   },
   {
    "kimlik": "m-017804",
@@ -4901,6 +4922,146 @@
     "d"
    ],
    "d": "Málaga halkı bir keşişin önderliğinde silaha sarılmıştı. Sebastiani Antequera üzerinden gelip geçitleri açtı, şehri hücumla aldı ve ağır bir vergi koydu. Mart ayında Ronda'da da bir Fransız garnizonu bulunuyordu."
+  },
+  {
+   "kimlik": "m-010988",
+   "dosya": "data/olaylar_ek12.js",
+   "t": "1537-11-11",
+   "alanlar": [
+    "gun",
+    "d"
+   ],
+   "b": "Barbaros'un Ege adaları seferi — Nakşa Dükalığı Osmanlı kontrolüne girdi",
+   "d": "1207'den beri Venedik vesâyetinde Latin dükleri tarafından yönetilen Nakşa Dükalığı, Barbaros Hayreddin Paşa'nın adalar seferiyle Osmanlı kontrolü altına girdi; Duka IV. Giovanni Crispo 11 Kasım 1537'de teslim olup yılda 5000 duka haracı kabul etti. Adanın statüsüne dokunulmadı; dükalık Osmanlı'ya tâbi olarak sürdü ve 1540 Osmanlı-Venedik antlaşmasıyla hâkimiyet hakkı resmen Osmanlılar'a devredildi.",
+   "gun": "11 Kasım 1537 (TDV: 944-945 / 1537-1538)",
+   "eski_t": "1537-01-01"
+  },
+  {
+   "kimlik": "m-011458",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1566-11-01",
+   "alanlar": [
+    "gun"
+   ],
+   "b": "Nakşa Dukalığı'nda Latin hâkimiyetinin sonu",
+   "d": "1207'den beri süren Latin Nakşa Dukalığı'nın son dukası Giacomo Crispo, halkının şikâyetleri üzerine İstanbul'da hapsedildi. 1566'da adalar Osmanlı denetimine alındı ve dukalık Yasef Nasi'ye verildi; doğrudan sancak idaresi Nasi'nin 1579'daki ölümünden sonradır. Bazı küçük adalar bir süre daha haraç ödeyen Gozzadini ailesinin elinde, Tinos ise Venedik'te kaldı.",
+   "gun": "Kasım 1566",
+   "eski_t": "1566-04-15"
+  },
+  {
+   "kimlik": "m-008211",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1333-04-25",
+   "alanlar": [
+    "b"
+   ],
+   "b": "III. Kazimierz (Büyük) taç giydi",
+   "d": "Babasının savaşla yürüttüğü siyaseti diplomasi ve hukukla sürdürdü. \"Ahşap bir Polonya bulup taştan bir Polonya bıraktı\" sözü onun için söylenir."
+  },
+  {
+   "kimlik": "m-008315",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1341-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Nijni Novgorod-Suzdal Büyük Knezliği kuruldu — Altın Orda, Nijni Novgorod'u Konstantin Vasilyeviç'e verdi",
+   "d": "Altın Orda 1341'de Nijni Novgorod'u Suzdal prensi Konstantin Vasilyeviç'e verdi ve büyük knezlik böyle doğdu. Knezlik Moskova'nın rakibi oldu, 1392'de I. Vasili tarafından Moskova'ya katıldı.",
+   "gun": "1341 (yalnız yıl biliniyor)"
+  },
+  {
+   "kimlik": "m-016168",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1878-07-13",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Berlin Antlaşması — Bulgaristan Prensliği resmen kuruldu",
+   "d": "Ayastefanos'un Avrupa güçlerince revize edilmesiyle imzalanan Berlin Antlaşması, Bulgaristan'ı üçe böldü: Osmanlı'ya tâbi ama iç işlerinde serbest, Sofya-Tırnova-Varna-Şumnu-Rusçuk-Silistre'yi içeren küçültülmüş bir Prenslik; ayrı idareli Doğu Rumeli vilâyeti; ve doğrudan Osmanlı'da kalan Makedonya."
+  },
+  {
+   "kimlik": "m-016169",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1878-07-13",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Berlin Antlaşması — bağımsızlık kesinleşti, Niş ve Pirot katıldı",
+   "d": "Ayastefanos'un Avrupa güçlerince revize edilmesiyle imzalanan Berlin Antlaşması, Sırbistan'ın tam bağımsızlığını uluslararası düzeyde kesin biçimde tescil etti ve Niş ile Pirot şehirlerini Sırbistan'a bıraktı. Dört asır süren Osmanlı bağlılığı burada resmen sona erdi."
+  },
+  {
+   "kimlik": "m-017920",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1934-05-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Mayıs Anayasası: Avusturya otoriter korporatist devlete dönüştü",
+   "d": "Rejim yeni bir anayasa ilan etti; demokrasi resmen sona erdi ve Vatan Cephesi tek yasal siyasî örgüt oldu. Devletin adı 'Avusturya Federal Devleti' olarak korporatist ve Katolik bir çerçeveye oturtuldu. Yeni düzen meslek temsiline dayanan bir federal devletti (Ständestaat).",
+   "gun": "1 Mayıs 1934 (hdgö)"
+  },
+  {
+   "kimlik": "m-010824",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1526-12-17",
+   "alanlar": [
+    "d"
+   ],
+   "b": "I. Ferdinand Macar kralı ilân edildi — Batı ve Kuzey Macaristan Habsburg tacına",
+   "d": "Habsburg Arşidükü Ferdinand, kız kardeşinin II. Lajos'la evliliğine dayanarak Macar tahtında hak iddia etti ve bir kısım soylunun katıldığı Pozsony Diyeti'nde kral seçildi. Macaristan böylece iki kral arasında bölündü; batı ucu ve kuzeyde Kassa gibi şehirler Ferdinand'ı tanıdı; Estergon, Komárom, Eğri ve Tokaj 1527 yazına dek Szapolyai'de kaldı. Hırvat soyluları 1527 başında onu ayrıca seçti. Böylece on üç yıl sürecek iki krallı bir iç savaş başladı.",
+   "gun": "17 Aralık 1526"
+  },
+  {
+   "kimlik": "m-016746",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1908-10-06",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Bosna-Hersek'in ilhakı — Sırbistan'ın savaş tehdidi",
+   "d": "Avusturya-Macaristan'ın otuz yıldır fiilen idare ettiği Bosna-Hersek'i resmen ilhak etmesi Sırbistan'da büyük öfkeyle karşılandı; Sırbistan (Rusya'nın desteğiyle) seferberlik ilan edip savaş tehdidinde bulundu, ancak Rusya'nın 1905 sonrası zayıflığı nedeniyle geri adım atmak zorunda kaldı. 1914'teki Saraybosna suikastının arkasında duran örgüt de bu krizin doğurduğu radikalleşmenin ürünüdür."
+  },
+  {
+   "kimlik": "m-009269",
+   "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+   "t": "1413-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Mûsâ Çelebi Sırbistan seferine çıktı, Novoberda'yı kuşatıp pek çok kale aldı",
+   "d": "Rumeli'de otoritesini tesis etmek isteyen Mûsâ Çelebi Sofya'dan yola çıkıp Sırp Despotu Stefan Lazarević'in elindeki Novoberda'yı kuşattı, Sırbistan'daki pek çok şehir ve kaleyi ele geçirdi; oradan Arnavutluk'a geçti, ardından Selânik'teki Orhan'ın üzerine yürüdü.",
+   "gun": "1413 yılı başı — gün bilinmiyor"
+  },
+  {
+   "kimlik": "m-029718",
+   "dosya": "data/devletler.js",
+   "t": "1943-09-12",
+   "alanlar": [
+    "d"
+   ],
+   "b": "İtalya'nın teslimi sonrası Karadağ Alman işgaline geçti, valilik sona erdi.",
+   "d": "Eylül 1943'teki Cassibile ateşkesinden sonra Alman birlikleri İtalya'nın Karadağ Valiliği topraklarını işgal etti."
+  },
+  {
+   "kimlik": "m-008359",
+   "dosya": "data/kronoloji_anadolu.js",
+   "t": "1344-10-28",
+   "alanlar": [
+    "d"
+   ],
+   "b": "İzmir Liman Kalesi'nin Haçlılar tarafından alınması",
+   "d": "Papalık, Venedik, Kıbrıs ve Hospitalier şövalyelerinin kurduğu Haçlı donanması (Aziz Birliği donanması), yaklaşık iki buçuk yıllık kuşatma baskısının ardından İzmir'in liman kesimini (Aşağı Kale) ele geçirdi. Umur Bey buna karşı ölene kadar sürecek bir baskı ve kuşatma politikası izledi. 1348'de kaleyi geri almaya çalışırken öldü; liman kalesi 1402'ye dek Latinlerin elinde kaldı."
+  },
+  {
+   "kimlik": "m-017308",
+   "dosya": "data/kronoloji_cok_ukrayna.js",
+   "t": "1918-04-29",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Skoropadski darbesi — Hetmanlık yeniden kuruldu (Ukrayna Devleti)",
+   "d": "General Pavlo Skoropadski'nin Kiev'deki darbesi sırasında toprak sahipleri kongresi onu Ukrayna hatmanı ilan etti ve Merkezî Rada devrildi; Halk Cumhuriyeti'nin adı Ukrayna Devleti oldu. Yeni hükümet Merkezî Devletlerle diplomatik ilişkilerini düzene koydu; TDV'ye göre Skoropadski son Ukrayna hatmanıdır."
   }
  ]
 }

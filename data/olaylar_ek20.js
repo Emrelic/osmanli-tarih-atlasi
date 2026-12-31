@@ -167,7 +167,7 @@ window.OLAYLAR_EK20 = [
 { kimlik:"m-010884","toprak":true,  bolge:4, t:"1530-03-24",
   b:"Malta ve Trablus Saint Jean şövalyelerine verildi — Rodos'tan sürülen tarikatın yeni üssü",
   tur:"siyasi",
-  onem:4, dunya:2, kapsam:"dis",
+  onem:5, dunya:3, kapsam:"dis",
   etiket:["toprak-kazanc","konu-askeri","konu-siyasi","konu-din"],
   yer:"Malta",
   yer_id:"Malta",

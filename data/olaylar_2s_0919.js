@@ -75,7 +75,7 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"TDV `harizm` — AYNEN: \"1379 seferinde bölgeyi kesin olarak ele geçirdi ve yağmalayıp bol ganimetlerle geri döndü.\" · hassasiyet: YIL" },
 
 // ── 1382 ─────────────────────────────────────────────────────────────
-{ kimlik:"m-008798", bolge:1, t:"1382-01-01", b:"Bosna Kralı I. Tvrtko Herseknovi'yi kurdu", tur:"kurulus", onem:2, dunya:2, kapsam:"dis", yer_id:"Herseknovi (Herceg Novi)",
+{ kimlik:"m-008798", bolge:1, t:"1382-01-01", b:"Bosna Kralı I. Tvrtko Herseknovi'yi kurdu", tur:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Herseknovi (Herceg Novi)",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Bosna Kralı I. Tvrtko, tuz ticaretinde Dubrovnik'e rakip olsun diye Topla koyunda yeni bir kasaba kurdu; kasaba sonradan Novi (Herceg Novi) adıyla anıldı.",
   kaynak:"Herceg Novi Belediyesi (resmî site), 'The history', https://www.hercegnovi.me/en/istorija-podnoz — AYNEN: \"The Bosnian king Tvrtko I, in 1382 established a new town in the bay of Topla, as a competitor to Dubrovnik in the trade of salt.\" · hassasiyet: YIL · kurumsal kaynak (TDV'de madde yok: `herseknovi` vb. 302); akademik teyit önerilir", toprak:true, ic_not_ikiz:"IKIZ-3112: kronoloji_balkan.js 1382-01-01 «Herseknovi'nin kuruluşu — Adriyatik kıyısına açılış» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: veri (data/yerlesimler_ek.js, kur:'1382-01-01') · standart akademik kaynak (Fine, The Late Medieval Balkans) — TDV'de müstakil madde yok." },
@@ -147,7 +147,7 @@ window.OLAYLAR_2S_0919 = [
   kaynak:"encyclopedia.com 'Livonian War' (Krom, Encyclopedia of Russian History) — «took the important harbor of Narva (May 11) and the city of Dorpat (July 19)»", ic_not_d:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica, 'Livonian War', https://www.britannica.com/event/Livonian-War — AYNE) dayanak olamaz, değiştirildi. Dorpat 19 Temmuz 1558; Narva 11 Mayıs 1558. Takvim (Jülyen) beyanı ve ikinci kaynak okunmadı." },
 
 // ── 1580-04-10 ───────────────────────────────────────────────────────
-{ kimlik:"m-011687","toprak":false,  bolge:1, t:"1580-04-10", b:"Zamość'ın kuruluş (lokasyon) belgesi", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Zamość",
+{ kimlik:"m-011687","toprak":false,  bolge:1, t:"1580-04-10", b:"Zamość'ın kuruluş (lokasyon) belgesi", tur:"kurulus", onem:3, dunya:3, kapsam:"dis", yer_id:"Zamość",
   etiket:["siyasi","toprak-kazanc","konu-siyasi"],
   d:"Lehistan Büyük Kançıleri Jan Zamoyski, Zamość şehrinin kuruluş (lokasyon) belgesini verdi. Şehri baştan sona Padovalı mimar Bernardo Morando'ya planlattı. Zamość, İtalyan ideal şehir kuramının Avrupa'da bütünüyle uygulanabildiği sayılı örneklerdendir.",
   kaynak:"Archiwum Państwowe w Zamościu (Zamość Devlet Arşivi), https://zamosc.ap.gov.pl/2026/04/10/akt-lokacyjny-zamoscia-z-10-kwietnia-1580-r-dokument-od-ktorego-zaczyna-sie-nasza-historia/ — AYNEN: \"Akt lokacyjny Zamościa z 10 kwietnia 1580 r.\" · hassasiyet: GÜN, veriyle birebir · Norman Davies, God's Playground: A History of Poland (Oxford UP) — TDV bu taneciği kapsamıyor", ic_not_ikiz:"IKIZ-3112: kronoloji_lehistan.js 1580-04-10 «Zamość kuruldu — ideal Rönesans şehri» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_d: Şehrin yerleşim kaydı atlasta bulunmuyor." },

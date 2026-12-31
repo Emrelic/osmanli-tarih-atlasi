@@ -1509,8 +1509,8 @@ window.KRONOLOJI_ANADOLU = [
 { taraflar: ["aydin", "rodos-sovalyeleri"], kimlik:"m-008359","toprak":true,  t:"1344-10-28", b:"İzmir Liman Kalesi'nin Haçlılar tarafından alınması", tur:"toprak-kayip",
   onem:5, dunya:3, kapsam:"dis", etiket:["İzmir", "liman", "Haçlı seferi", "kayıp", "konu-askeri", "konu-ulastirma"],
   yer_id:"İzmir",
-  d:"Papalık öncülüğünde kurulan Latin Haçlı donanması (Aziz Birliği donanması), yaklaşık iki buçuk yıllık kuşatma baskısının ardından İzmir'in liman kesimini (Aşağı Kale) ele geçirdi. Umur Bey buna karşı ölene kadar sürecek bir baskı ve kuşatma politikası izledi.",
-  kaynak:"aydinogullari", ic_not_ikiz:"IKIZ-3112: kronoloji_rodos_sovalyeleri.js 1344-10-28 «İzmir Limanı Kalesi'nin Haçlı birliğince alınması» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Kenneth M. Setton, The Papacy and the Levant 1204-1571, c. I (American Philosophical Society, 1976)" },
+  d:"Papalık, Venedik, Kıbrıs ve Hospitalier şövalyelerinin kurduğu Haçlı donanması (Aziz Birliği donanması), yaklaşık iki buçuk yıllık kuşatma baskısının ardından İzmir'in liman kesimini (Aşağı Kale) ele geçirdi. Umur Bey buna karşı ölene kadar sürecek bir baskı ve kuşatma politikası izledi. 1348'de kaleyi geri almaya çalışırken öldü; liman kalesi 1402'ye dek Latinlerin elinde kaldı.",
+  kaynak:"aydinogullari · Kenneth M. Setton, The Papacy and the Levant 1204-1571, c. I (American Philosophical Society, 1976)", ic_not_ikiz:"IKIZ-3112: kronoloji_rodos_sovalyeleri.js 1344-10-28 «İzmir Limanı Kalesi'nin Haçlı birliğince alınması» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Kenneth M. Setton, The Papacy and the Levant 1204-1571, c. I (American Philosophical Society, 1976)" },
 
 { kimlik:"m-008368","toprak":false,  taraflar:["aydin"], t:"1345-01-17", b:"Umur Bey'in müttefik Türk donanmalarıyla Haçlı filosunu yenmesi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["Haçlı donanması", "deniz savaşı", "ittifak", "konu-askeri", "konu-diplomasi"],

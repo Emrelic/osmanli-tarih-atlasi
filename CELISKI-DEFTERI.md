@@ -2964,3 +2964,12 @@ ADB 6 «Ernst»: 26 Ağustos 1485 · Sächsische Biografie (Thieme 2004): 9 Kas�
 
 ## Ç-AMASYA-1393 — Amasya'nın Osmanlı'ya katılışı (31 Aralık 2026, DUZELT-LISTELER-3112)
 TDV «Bayezid I»: 1393 · TDV «Amasya»: 1398 · Zachariadou, OTAM 30 (2011): Bayezid-Burhâneddin çatışması 1391, 1392 ya da 1393. Koordinatör kararı: mevcut 1393 kalır. AÇIK.
+
+## Ç-NAKSA-1566 — Nakşa'da Latin hâkimiyetinin sonu (31 Aralık 2026, DUZELT-LISTELER-3112)
+Atlas: 15 Nisan 1566 (m-011458 ve 16 Kiklad kaydı; dayanağı 26.11 ve 30.12.2026'da arandı, bulunamadı) · TDV «Nakşa» (m-038732'deki okuma; sayfa 31.12.2026'da 403 verdi): Cemâziyelevvel 974, Kasım 1566 · Miller, The Latins in the Levant (1908), s. 635-637 (okundu): gün yok; Piyâle Paşa Nakşa'yı Sakız'dan (14 Nisan 1566) ve Adriyatik seferinden sonra işgal etti, dukalığı Nasi'ye II. Selim (Eylül 1566'dan sonra) verdi. KARAR: 1566-11-01, ay düzeyi. DURUM: KAPALI.
+
+## Ç-NAKSA-1537 — Nakşa'nın haraca bağlandığı gün (31 Aralık 2026, DUZELT-LISTELER-3112)
+TDV «Nakşa»: 944-945 (1537-1538), gün yok · Miller 1908, s. 627 (okundu): 11 Kasım 1537 (Jülyen), yılda 5000 duka. Çelişki yok, TDV'nin aralığı içinde. KARAR: 11 Kasım 1537 (gün tek kaynak). Paros ve Nio için BEYANLI YAKLAŞIKLIK. DURUM: KAPALI.
+
+## Ç-KOSOVA-TABILIK — Sırp beyleri Osmanlı'ya ne zaman tâbi oldu (31 Aralık 2026, DUZELT-LISTELER-3112)
+TDV «Kosova»: I. Kosova Savaşı'yla (1389) · TDV «Kosova Savaşları» (F. Emecen): Çirmen'den (1371) sonra, I. Murad'ın baskısıyla. KARAR: m-008902'nin başlığından tâbiiyet çıktı, gövde Emecen'i izler; iki ifade ic_not_b'de. Üçüncü kaynak okunmadı. DURUM: AÇIK.

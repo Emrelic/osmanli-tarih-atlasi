@@ -5,7 +5,7 @@
 // Kartlar: ① ıslahat-fermani-tanzimatin-eksigi (H-0002)
 //          ② kiklad-adalari-1566-1830 (H-0126)
 // Kaynak: TDV İslâm Ansiklopedisi. Çapalar veride DOĞRULANDI:
-//   1839-11-03 ✓ · 1856-02-18 ✓ · 1566-04-15 ✓ · 1830-02-03 ✓
+//   1839-11-03 ✓ · 1856-02-18 ✓ · 1566-11-01 ✓ · 1830-02-03 ✓
 // ============================================================================
 "use strict";
 
@@ -24,13 +24,13 @@ window.EKOKUMA_P76H = [
 
 { id:"kiklad-adalari-1566-1830", tur:"sebep-sonuc",
   kisa:"Kiklad adaları Osmanlı'ya bir dukalığın kaldırılmasıyla girdi, bir protokolün imzasıyla çıktı — arada iki yüz altmış dört yıl var.",
-  sebep:{ b:"Nakşa (Naksos) Dukalığı'nın kaldırılarak Kiklad adalarının Osmanlı idaresine katılması", t:"1566-04-15" },
+  sebep:{ b:"Nakşa (Naksos) Dukalığı'nın kaldırılarak Kiklad adalarının Osmanlı idaresine katılması", t:"1566-11-01" },
   sonuc:{ b:"Londra Protokolü ile Yunanistan'ın bağımsızlığının tanınması ve adaların Osmanlı idaresinden çıkması", t:"1830-02-03" },
   bag:"Adaların Osmanlı dönemi boyunca statüsü, doğrudan eyalet idaresinden çok Kaptanpaşa eyaletine bağlı, geniş iç serbestlik tanınan bir vergi düzeniydi; nüfusun ezici çoğunluğu Rum-Ortodoks kaldı ve ada meclisleri yerel işleri kendileri yürüttü. Bu süreklilik, bağımsızlık hareketi başladığında adaların anakara ile hızla aynı siyasî çerçeveye girmesini kolaylaştırdı.",
   metin:"Kiklad takımadası, Dördüncü Haçlı Seferi'nin ardından kurulan Venedik kökenli Nakşa Dukalığı'nın elindeydi; dukalığın kaldırılmasıyla adalar Osmanlı idaresine geçti. Osmanlı düzeninde adalar Kaptanpaşa eyaletine bağlandı, ödenen maktû vergi karşılığında iç işlerinde geniş serbestlik tanındı — cizye ve mukataa dışında merkezin gündelik hayata müdahalesi azdı. Yunan bağımsızlık hareketi sırasında Saint Petersburg (1826) ve Londra (1827) protokolleriyle önce özerk bir Yunan prensliği tasarlandı; 1830'daki Londra Protokolü ise bağımsızlığı tanıdı. Yeni devletin ilk çekirdeği Mora ve Orta Yunanistan'dı, Kiklad adaları da bu çekirdeğin içinde yer aldı; Teselya, Epir, Girit ve Ege'nin kuzey adaları ise sonraki savaş ve antlaşmalarla, yer yer bir asır sonra katıldı.",
   kesinlik:"kesin",
   zincir:[],
-  olay:["1566-04-15|Nakşa Dukalığı","1830-02-03|Londra Protokolü"],
+  olay:["1566-11-01|Nakşa Dukalığı","1830-02-03|Londra Protokolü"],
   kaynak:"TDV: yunanistan · nakşa" }
 
 ];

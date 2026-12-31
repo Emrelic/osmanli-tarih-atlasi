@@ -19,7 +19,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
 
 { kimlik:"m-017385","toprak":true,  bolge:3, t:"1918-11-11",
   b:"İmparator I. Karl devlet işlerine katılmaktan vazgeçtiğini bildirdi (Avusturya için)",
-  tur:"hukumdar", onem:4, dunya:2, kapsam:"dis",
+  tur:"hukumdar", onem:5, dunya:5, kapsam:"dis",
   etiket:["siyaset","konu-siyasi"],
   yer:"Viyana", yer_id:"Viyana", kisiler:"İmparator I. Karl",
   d:"Karl, Avusturya'daki devlet işlerine katılmaktan vazgeçtiğini 11 Kasım 1918'de bildirdi; tahttan açıkça feragat etmedi. Ertesi gün Geçici Millî Meclis cumhuriyet biçimini ilân etti. Macaristan için ayrı bildiri (Eckartsau) 13 Kasım tarihlidir. Savaşın kaybıyla imparatorluk halklarına ayrıldı; 1526'da Mohaç'tan sonra kurulan miras dört yüzyıla yakın bir süre sonra dağıldı.",
@@ -114,7 +114,7 @@ window.OLAYLAR_AVMAC_C_1029 = [
 
 { taraflar: ["sovyet-rusya", "almanya"], kimlik:"m-018445","toprak":true,  bolge:1, t:"1945-04-13",
   b:"Kızıl Ordu Viyana'yı ele geçirdi — Viyana Savaşı sona erdi",
-  tur:"isgal", onem:3, dunya:2, kapsam:"dis",
+  tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","konu-askeri"],
   yer:"Viyana", yer_id:"Viyana", kisiler:"Fyodor Tolbukhin",
   d:"30 Mart'ta Avusturya topraklarına giren Kızıl Ordu 5 Nisan 1945'te Viyana'nın batı kenarına ulaştı; 13 Nisan saat 14'te Sovyet komutanlığı çatışmanın bittiğini bildirdi. Renner'in geçici hükûmeti iki hafta sonra, 27 Nisan'da Avusturya'nın bağımsızlığını ilân etti (haritada Viyana zinciri 27 Nisan'da Almanya'dan II. Cumhuriyet'e döner). Ülkenin doğusu da Sovyet denetimindeydi.",
