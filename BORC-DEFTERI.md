@@ -4405,3 +4405,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-206 (01.01.2027, HAVVA, harita gezisi): m-011285 (Bâbürlüler, 1555-1556): Pânipat 5 Kasım 1556'ya dek Sûrî, çevresi Bâbürlü; haritada kopuk ada kalıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-207 (01.01.2027, HAVVA, harita gezisi): m-945006 (Kunduz): madde Bâbür'ün aldığını söylüyor, veride Kunduz 1511-1584 arası beyanlı boşluk. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-208 (01.01.2027, HAVVA, harita gezisi): Kahmerd: yerleşim noktası veride yok. Eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-209 (01.01.2027, HAVVA, harita gezisi): m-945008 (Bâbür, Kâbil dönemi): "sekiz ay sonra" ifadesi, atlasın iki günü arasındaki yaklaşık altı ayla uyuşmuyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-210 (01.01.2027, HAVVA, harita gezisi): m-011285 (Bâbürlüler, 1555-1556): Pânipat 5 Kasım 1556'ya dek Sûrî, çevresi Bâbürlü; haritada kopuk ada kalıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-211 (01.01.2027, HAVVA, harita gezisi): m-945006 (Kunduz): madde Bâbür'ün aldığını söylüyor, veride Kunduz 1511-1584 arası beyanlı boşluk. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-212 (01.01.2027, HAVVA, harita gezisi): Kahmerd: yerleşim noktası veride yok. Eklenmedi.
