@@ -121,7 +121,7 @@ m-025374	odak_yer: Banten	odak_yer: Pakuan Pajajaran (Bogor)	DÜZELT	Dayeuh Paku
 m-025403	odak_yer: Sitavaka	odak_yer: Kolombo	DÜZELT	Kolombo kuşatması
 m-025411	odak_yer: Gao	yer_kon: 16.65306,-0.22806	DÜZELT	Tondibi'de savaş · GeoNames #2449042
 m-025418	odak_yer: Mankhamba	(aynı)	BELİRSİZ	savaş ya da olay yeri metinde adıyla yok; kaynaklı konum bulunmadı
-m-025423	odak_yer: Seul	(aynı)	BAŞKENT DOĞRU	savaş ilanı, savaşa giriş ya da başkentte alınan karar; başkent doğru
+m-025423	odak_yer: Seul	odak_yer: Pusan	DÜZELT	denetim: istila Pusan çıkarmasıyla başladı; atlasta nokta var
 m-011842	odak_yer: Ayutthaya	odak_yer: Suphan Buri	DÜZELT	Nong Sarai, Suphan Buri yöresinde ≈
 m-025428	odak_yer: Kandy	(aynı)	BAŞKENT DOĞRU	olay yeri merkeze yakın (yaklaşık 45 km içinde); kamera karesinde kalıyor
 m-025443	odak_yer: Santiago	odak_yer: Purén (Mapuche/Araukanya — güney direniş bölgesi)	DÜZELT	Curalaba, Purén-Lumaco yöresinde ≈
@@ -443,7 +443,7 @@ m-028644	odak_yer: Aroçukvu	(aynı)	BAŞKENT DOĞRU	olay merkezin ya da adanın
 m-028657	odak_yer: Mombasa	odak_yer: Kisumu	DÜZELT	devredilen Uganda Doğu Eyaleti (vekil nokta)
 m-028658	odak_yer: Tamanrasset	yer_kon: 22.9653,5.19702	DÜZELT	Tit'te savaş · GeoNames #2475838
 m-028682	odak_yer: Taleh	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
-m-028689	odak_yer: Taleh	yer_kon: 9.98333,47.16667	DÜZELT	Jidballi'de savaş · GeoNames #56260
+m-028689	odak_yer: Taleh	(aynı)	BELİRSİZ	denetim: GeoNames #56260 büyük olasılıkla başka Jidballi; kesin konum bulunamadı, geri alındı
 m-028692	odak_yer: Zomba	yer_kon: -11.9,33.6	DÜZELT	Kuzey Ngoni ülkesi, Mzimba (vekil nokta) · GeoNames #925498
 m-028694	odak_yer: Abeşe	(aynı)	GENİŞ BÖLGE	olay geniş bölgede ya da birden çok yerde; tek nokta yanıltır, metin yer saymıyor
 m-028707	odak_yer: Pago Pago	yer_kon: -14.23361,-169.51444	DÜZELT	Manu'a'nın ana adası Ta'ū · GeoNames #5881165
