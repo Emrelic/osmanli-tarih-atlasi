@@ -4416,3 +4416,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-217 (01.01.2027, HAVVA, harita gezisi): Şavni 1774-1795 (Chillicothe): doğu kenarında ince kama ve kuzeydoğu Ohio'da boyasız alan, orada yerleşim noktası yok. Eklenmedi.
 - [ ] B-GEZI-HAVVA-3112-218 (01.01.2027, HAVVA, harita gezisi): m-026114 (Abenaki, 1725): Massachusetts ile barış gününde Odanak'ın Fransa'ya geçmesi ve Abenaki künyesinin bitmesi şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-219 (01.01.2027, HAVVA, harita gezisi): m-026104 (Abenaki, 1724): maddenin kaynağı yalnız Vikipedi ve blog, akademik teyit gerekiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-220 (01.01.2027, HAVVA, harita gezisi): m-012141 (Bâbürlüler): Thomas Roe'nun kabulü 1616'da Ecmîr'de olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-221 (01.01.2027, HAVVA, harita gezisi): m-200147 (Ahmednagar): şehrin kaybı ve geri alınışı veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-222 (01.01.2027, HAVVA, harita gezisi): m-012215 (Kandehar): madde 1 Haziran, veri 22 Haziran. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-223 (01.01.2027, HAVVA, harita gezisi): m-012390 (Ladakh): tâbiliği veride yok, seferin hedefi Baltistan olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-224 (01.01.2027, HAVVA, harita gezisi): m-947002 (Bedahşan): Feyzâbâd'ın bu dönemi veride yok, geçiş haritada görünmüyor; Termez ile Tirmiz mükerrer nokta olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-225 (01.01.2027, HAVVA, harita gezisi): m-012669 (Purandar): kaleler veride 1674'e dek Âdilşâhî. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-226 (01.01.2027, HAVVA, harita gezisi): m-012881 (Kalyani): günü künyeden alınmış, 1657 teslimiyle çelişiyor olabilir. Dış kaynak denenmedi.
