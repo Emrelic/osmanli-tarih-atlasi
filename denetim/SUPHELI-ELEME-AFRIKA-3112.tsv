@@ -1,0 +1,94 @@
+kimlik	sinif	sonuc	gerekce
+m-023447	yer-tutucu-gun	kaynak-gerekir	1281 atlas ufku; kuruluş yılı için kayıtlarda kaynak yok
+m-008910	bilgi-suphesi	kesin	d: metni ("ad quem" tarihleme cümlesi) okura anlaşılmaz; kaynağın yöntemi anlatıya taşınmış. Düzeltme metni bu işin A kapsamında değil
+m-025045	celiski	kaynak-gerekir	Kanta Kotal (1516) ile Muhammad Kanta (1523) aynı kişi mi, kayıtlardaki kaynaklar söylemiyor
+m-039595	ic-not-gorunur	yanlis-alarm	Kaynak içi periyodlaştırma anlatısı okura anlaşılır; tarih çelişkisi ic_not'ta
+m-013341	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-026241	bilgi-suphesi	kaynak-gerekir	1751 ölümü ikincil/çevrimiçi kaynaklara dayanıyor; karşı kanıt kayıtlarda yok
+m-039611	ic-not-gorunur	kesin	Kaynak içi tabloya atıf ve bozuk cümle okura görünüyor
+m-014273	celiski	kesin	Kaydın kendi başlığı ve kaynak listesi güzergâhı Kemmoo (Kaarta) ile bitiriyor; detayda Nioro yazıyor
+m-027645	ic-not-gorunur	kesin	Editör eşleştirme yorumu başlıkta
+m-027761	yer-tutucu-gun	kesin	Aynı olay için TDV "mali" 16 Mayıs 1862 gününü veriyor
+m-027769	bilgi-suphesi	kaynak-gerekir	Kayıt TDV el-hac-omer için "muharebede öldü" der; idam anlatısı kayıtlardaki kaynakta yok (m-015762 alıntısı idam edilenleri Bina Ali ve Ahmedü Ahmedü diye verir)
+m-027926	bilgi-suphesi	kaynak-gerekir	Demiryolu parantezinin dayanağı yok; 1879 sonrası bilgisi kayıtlardan doğrulanamıyor
+m-028033	celiski	yanlis-alarm	1874-01-01 yıl hassasiyeti yer tutucusu (kurala uygun); "yıkılmasının ardından" cümlesi olguyla çelişmiyor, yalnız sıralama etkisi
+m-016327	ic-not-gorunur	kesin	Büyük harfli veri notu dili okura görünüyor
+m-016385	celiski	kaynak-gerekir	TDV cümlesi tarihsiz sonuç veriyor; 1897 maddesi (m-028539) kaynaksız
+m-028407	celiski	kaynak-gerekir	3 Aralık 1892 (MJP), 1893 (TDV) ve 1894 (m-028429, kaynaksız) farklı aşamalar olabilir; CELISKI-DEFTERI Ç-ABOMEY-1892 açık
+m-028627	yer-tutucu-gun	kesin	Karşı kayıtta London Gazette atıflı gün var
+m-016782	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-018628	yazim	kesin	Başlık yüklemsiz ve bozuk (yazım; A kapsamı dışında)
+m-018628	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018639	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018644	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018652	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018654	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018655	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018662	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018663	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018664	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018665	ic-not-gorunur	kesin	Harita/veri kararı gerekçesi ("kalıcı devir sayılmaz") okura anlatılıyor
+m-018711	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-018713	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-018727	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-018741	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018750	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-023461	yer-tutucu-gun	kaynak-gerekir	1281 atlas ufku; kaynak ve beyan yok
+m-025335	yazim	kesin	Aynı hükümdarın iki yazımı kayıtlarda görülüyor (Alooma/Alawoma); A kapsamı dışında
+m-025836	yer-tutucu-gun	kaynak-gerekir	29 Kasım 1671 (m-025837) için kayıtta yalnız EBSCO bağlantısı var, gün cümlesi alıntılanmamış; m-025836 "yalnız yıl teyitli"
+m-027930	yer-tutucu-gun	yanlis-alarm	Yıl maddesi Bardaî kalışını, 13 Temmuz Tao vadisine varışı anlatıyor; yer tutucu kurala uygun
+m-015934	cift-ayni-devlet	yanlis-alarm	13 Temmuz Tao vadisine varış günlü ayrıntı; m-027930 bütün Tibesti gezisini yıl düzeyinde anlatıyor (IKIZ tablosuna bak)
+m-028200	bilgi-suphesi	kaynak-gerekir	Britannica cümlesi aktarılmış; bölgenin kuzeyi için kayıtlarda kaynaklı karşı tanık yok
+m-028229	yer-tutucu-gun	yanlis-alarm	Kaynak yalnız yıl/ay; "gün alınmadı" beyanlı
+m-028396	ic-not-gorunur	yanlis-alarm	Parantez içi tarihî bilgi; "aynı kaynak" sorunu bu kaydın metninde yok
+m-028432	bilgi-suphesi	kaynak-gerekir	Cümle TDV atıflı; antlaşmanın taraflarını doğrulayacak ikinci kaynak kayıtlarda yok
+m-028632	yer-tutucu-gun	yanlis-alarm	2 Eylül 1901 için alıntılı kaynak cümlesi yok; TDV yalnız 1901 veriyor, yer tutucu kurala uygun
+m-028715	celiski	kaynak-gerekir	1905 "sona erdi" maddesi kaynaksız; dayanağı ya da karşı kanıtı kayıtlarda yok
+m-028814	celiski	kaynak-gerekir	1912 Fransız-Belçika paylaşımı maddesi ve karşı kayıt kaynaksız
+m-018642	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018647	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018650	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-018656	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018657	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018658	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018661	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018687	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-018723	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-030999	celiski	kaynak-gerekir	Keesing alıntısı Ambriz ilanını Roberto için verir; Huambo ilanı için okunmuş kaynak olmadığı ic_not'ta yazılı
+m-018753	ic-not-gorunur	yanlis-alarm	Cümle okura yönelik, okunur bir anlatı (hangi şehirlerin hangi idareye geçtiği); iç veri dili taşımıyor
+m-018761	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-018774	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-031898	bilgi-suphesi	kaynak-gerekir	Kabila'nın şehre varış günü kayıtlardaki kaynak cümlelerinde yok
+m-017519	celiski	yanlis-alarm	1920-01-01 yıl yer tutucusu; TDV yalnız 1920 veriyor, ay genel bilgiye dayanıyor
+m-024955	celiski	kaynak-gerekir	1513 anlaşması ile 1520 reddi aynı TDV maddesine atıflı; maddenin metni okunmadan hüküm verilemez
+m-025063	celiski	yanlis-alarm	"fethetmeye başlayan" tanımlayıcı ibare; 1526/1527 kaynaklar arasında beyanlı kayma
+m-010897	celiski	kaynak-gerekir	1532 (TDV) Amhare-Lasta, 1533 (Satarov) Amhara; aynı olay mı kayıtlardan çıkmıyor
+m-011471	celiski	kaynak-gerekir	TDV alıntısındaki "bir yıl sonra" cümlesinin neyi tarihlediği madde okunmadan bilinemez
+m-011676	yer-tutucu-gun	kesin	Kaydın kendi detayı 13 Aralık 1579'un tayin günü olduğunu ve kurtarmanın sonra olduğunu söylüyor
+m-011725	yer-tutucu-gun	kesin	Gün tayin günü; ilişki "zamanında" kuruldu
+m-016008	celiski	kaynak-gerekir	TDV cümlesi aktarılmış; Ankole'ye girilmediğine dair okunmuş karşı kaynak yok
+m-016289	yer-tutucu-gun	kaynak-gerekir	Ekim 1884 (encyclopedia.com) için alıntılı gün cümlesi yok; himaye anlatısı TDV aktarımı
+m-028323	celiski	kesin	Aynı cümlede "resmen sona erdiren antlaşma" ve "geçici ateşkes"; aynı kaynağa dayanan m-028482 savaşı 1895'te bitiriyor
+m-016408	celiski	kaynak-gerekir	1 Temmuz (Helgoland-Zanzibar) ve 4 Kasım 1890 (himaye) ayrı işlemler olabilir; 4 Kasım maddesi kaynaksız
+m-028354	yer-tutucu-gun	kaynak-gerekir	4 Kasım 1890 için kaynak boş; doğru gün kayıtlardan çıkmıyor
+m-028358	celiski	kaynak-gerekir	1891 (web/tez) ↔ 1897 (Bahru Zewde); kademeli ilhak olup olmadığı kayıtlardan çıkmıyor
+m-016355	celiski	yanlis-alarm	1887 maddesi TDV'nin "himaye idaresi kurdu" cümlesi; 1884 künye başlangıcı ayrı aşama
+m-025726	celiski	kaynak-gerekir	Kaydın kendisi iki ayrı olgu olabileceğini söylüyor; kaynak yok. Ayrıca kaynak: alanındaki iç çalışma notu okura görünüyor
+m-026532	celiski	yanlis-alarm	"fiilen dağıldı" (1791) ile Merina'nın sona erdirmesi (1817) bağdaşır. kaynak: alanındaki iç not ayrıca temizlenmeli
+m-030541	celiski	kaynak-gerekir	Ekim 1961 atama ile bağımsızlıkta "ilk başbakan" ayrımı kaynaklardan doğrulanmalı
+m-011064	yer-tutucu-gun	yanlis-alarm	1541-01-01 yıl yer tutucusu; 10 Nisan günü de ic_not'a göre dayanaksız
+m-016529	bilgi-suphesi	kaynak-gerekir	Cümle TDV aktarımı; Liberya için kayıtlarda karşı kaynak yok
+m-010876	bilgi-suphesi	kaynak-gerekir	1530 TDV zengibar alıntısıyla uyumlu; 1503 yalnız genel bilgi
+m-010891	bilgi-suphesi	kaynak-gerekir	"başşehir Aksum" TDV etiyopya ifadesi; ic_not teyitsizliği zaten beyan ediyor
+m-030348	bilgi-suphesi	kaynak-gerekir	ELM kurucusu için okunmuş karşı kaynak kayıtlarda yok
+m-030634	bilgi-suphesi	kaynak-gerekir	m-030631 (Speller) "Sultan ve kabinesi" der; Şamte'nin kaçtığı ya da tutuklandığı alıntıyla belli değil
+m-009299	cift-ayni-devlet	kesin	İki madde de 1415'te Adal'ın Evfât'ın yerini aldığını anlatıyor (IKIZ tablosuna bak)
+m-025251	cift-farkli-devlet	kesin	İki madde de 5 Temmuz 1555 Habeş beylerbeyiliği kuruluşu (IKIZ tablosuna bak)
+m-017471	cift-ayni-devlet	kesin	Üç madde de 28 Haziran 1919 Versay md.119; odakları farklı (IKIZ tablosuna bak)
+m-030541	cift-farkli-devlet	kesin	1 Temmuz 1962 bağımsızlığı ikişer maddede (IKIZ tablosuna bak)
+m-018604	ic-not-gorunur	kesin	"Bu olayda ilgili yerleşimler" derleme kalıbı okura görünüyor
+m-024825	celiski	kaynak-gerekir	1494 sözlü tarih makalesine dayanıyor; 1684 ile aynı kuruluş mu kayıtlardan çıkmıyor
+m-027312	celiski	kaynak-gerekir	1834 (kaynaksız) ↔ 1840 (LAB beyanlı yaklaşıklık, TDV yıl vermez)
+m-029352	yer-tutucu-gun	kaynak-gerekir	12 Eylül 1923 m-017750'de "ikinci kaynakla teyit edilmedi" taslağa dayanıyor
+m-028880	bilgi-suphesi	kaynak-gerekir	Beyers'in ölüm günü kayıtlarda yok; 8 Aralık 1914 yalnız genel bilgi
+m-027220	yazim	kesin	Shaka/Şaka iki yazım kayıtlarda görülüyor (yazım; A kapsamı dışında)
