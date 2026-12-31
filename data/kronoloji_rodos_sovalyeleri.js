@@ -182,10 +182,10 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Osmanlı kuvvetleri Yahudi mahallesi kesiminden açılan gedikten genel hücuma kalktı; d'Aubusson gedikte yaralanarak savunmayı sürdürdü ve hücum püskürtüldü. Şövalye tarihyazımı bu günü tarikatın en büyük askerî başarısı sayar. Kuşatma bundan sonra çözülmeye başladı.",
   kaynak:"Vatin, L'Ordre de Saint-Jean-de-Jérusalem... 1480-1522 · Setton, The Papacy and the Levant, c. II" },
 
-{ kimlik:"m-010090","toprak":false,  t:"1480-08-17", b:"Kuşatmanın kaldırılması — Fâtih'in en dikkat çekici başarısız büyük kuşatması", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Rodos",
+{ kimlik:"m-010090","toprak":false,  t:"1480-08-03", b:"Kuşatmanın kaldırılması — Fâtih'in en dikkat çekici başarısız büyük kuşatması", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Rodos",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Osmanlı ordusu ağır kayıplar vererek adadan çekildi ve Rodos elde tutuldu. Zafer haberi bütün Avrupa'da matbu risalelerle yayıldı; Guillaume Caoursin'in kuşatma anlatısı erken matbaacılığın en çok basılan metinlerinden biri oldu. Bu, Fâtih'in kariyerindeki en dikkat çekici başarısız büyük kuşatmadır.",
-  kaynak:"TDV 'rodos' md. (\"3 Ağustos'ta\" hücumun kırılışı) · Vatin (1994) · Setton, The Papacy and the Levant, c. II · 🟢 `dunya:3` — külliyatta karşılık YOK, referansı BEN kuruyorum" },
+  kaynak:"TDV rodos (depodaki önbellek metni): «20 Cemâziyelevvel 885 (28 Temmuz 1480) günü yapılan son büyük hücum netice vermeyince Osmanlılar kuşatmayı kaldırdı ve donanma 3 Ağustos’ta Rodos’tan ayrıldı» · Vatin (1994) ve Setton, The Papacy and the Levant, c. II adıyla anılıyor, metinleri okunmadı", "gun":"3 Ağustos 1480 (donanmanın ayrılışı)", "ic_not_t":"Eski t 1480-08-17; dayanağı bulunamadı. Treccani «Aubusson» 8 Ağustos der. BALKAN-HARITA-0101" },
 
 { kimlik:"m-010100","toprak":false,  t:"1481-01-01", b:"Caoursin'in kuşatma anlatısının Avrupa'da basılması", tur:"kultur", onem:3, dunya:2, kapsam:"dis", yer_id:"Rodos",
   etiket:["kultur","teknoloji","konu-bilim","konu-kultur"],
@@ -241,10 +241,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Lağımlarla açılan gediklerden yapılan büyük hücum, İspanyol ve İngiliz langue'larının savunduğu kesimlerde kırıldı ve iki taraf da ağır kayıp verdi. Sadrazam Mustafa Paşa bu başarısızlık yüzünden azledildi. Şövalyeler için zafer geçiciydi: sur artık kalıcı olarak delinmişti.",
   kaynak:"Vatin, L'Ordre de Saint-Jean-de-Jérusalem... 1480-1522 · Setton, The Papacy and the Levant, c. III" },
 
-{ kimlik:"m-010759","toprak":true,  t:"1522-12-21", b:"Rodos'un teslim şartlarının kabulü — 212 yıllık devletin sonu", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Rodos",
-  etiket:["toprak-kayip","antlasma","son","konu-askeri","konu-siyasi","konu-diplomasi"],
-  d:"Altı aylık kuşatmanın sonunda L'Isle-Adam teslim şartlarını kabul etti; şövalyelere silâh ve bayraklarıyla adadan çıkma, halka din serbestliği ve beş yıl vergi muafiyeti tanındı. Kanûnî'nin bu cömert şartları, tarikatı yok etmek yerine uzaklaştırmayı tercih ettiğini gösterir ve sonradan çok tartışılmıştır. Rodos'taki şövalye devleti böylece sona erdi.",
-  kaynak:"TDV `rodos`: \"Zorlu ve kanlı çarpışmalar neticesinde 1 Safer 929’da (20 Aralık 1522) diğer adalarla birlikte Rodos’u fethetti.\" · Vatin (1994) (doğrulanmadı) · BEYAN — ÇELİŞKİ: kullanılan gün 1522-12-21 (Vatin: teslim şartlarının imzası) · kullanılmayan kaynaklı gün 1522-12-20 (TDV: fetih) · neden: iki kaynak iki gün veriyor, tek seçilmez (§4 ⑥)", ic_not_kaynak:"künyedeki 1522-12-25 hiçbir kaynakta yok | 🟢 `dunya:4` referansı BEN kuruyorum" },
 
 { kimlik:"m-010765","toprak":true,  t:"1523-01-01", b:"Şövalyelerin Rodos'tan ayrılması — tarikatın topraksız kalması", tur:"son", onem:5, dunya:2, kapsam:"dis", yer_id:"Rodos",
   etiket:["toprak-kayip","sosyal","konu-askeri","konu-siyasi","konu-din","konu-sosyal"],

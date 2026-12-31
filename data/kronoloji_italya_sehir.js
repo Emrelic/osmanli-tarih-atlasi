@@ -129,13 +129,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Cenevizli amiraller ve gemi ustaları XIV. yüzyıl boyunca İberya krallıklarına kiralandı; Pessagno ailesi Portekiz'de kalıtsal amirallik makamını elinde tuttu. Kadırga inşa tekniği, portolan haritacılığı ve pusula kullanımı bu yolla Atlantik'e taşındı. Keşifler çağının teknik altyapısı, bir Ceneviz ihracatıdır.",
   kaynak:"Balard, La Romanie génoise; Fernández-Armesto, Before Columbus" },
 
-{ kimlik:"m-008382","toprak":true,  taraflar:["cenova"], t:"1346-06-15",
-  b:"Sakız Adası'nın alınması ve Maona şirketinin kurulması — devlet adına şirket idaresi",
-  tur:"idari", onem:5, dunya:3, kapsam:"dis",
-  etiket:["koloni","ticaret","kurulus","konu-siyasi","konu-idari","konu-ekonomi"],
-  yer_id:"Sakız",
-  d:"Simone Vignoso'nun kendi parasıyla donattığı donanma 15-21 Haziran'da Sakız'ı ele geçirdi. Cenova hükümeti masrafı ödeyemediği için adanın tasarruf hakkını, alacaklı armatörlerin kurduğu Maona şirketine bıraktı; ada bundan böyle bir devlet değil bir anonim ortaklık tarafından yönetilecekti. Sakız sakızı tekeli üzerine kurulu bu idare 1566'ya kadar sürdü ve Avrupa'da sömürge şirketinin en erken örneğidir.",
-  kaynak:"TDV 'sakiz-adasi'" },
 
 { taraflar: ["cenova"], kimlik:"m-008395","toprak":false,  t:"1347-01-01",
   b:"Kefe'den taşınan Kara Ölüm'ün Cenova limanına girmesi",
@@ -153,13 +146,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Cenovalı Giorgio Lecavello, Santa Clara gemisinin Cenova-Mayorka seferi için bugün elimizdeki en eski deniz sigortası sözleşmesini noter huzurunda düzenletti. Belge, riskin para karşılığı devredilebilen bir mal hâline geldiği anı gösterir. Modern sigortacılık bu Ceneviz noter defterlerinden doğmuştur.",
   kaynak:"Federigo Melis, Origini e sviluppi delle assicurazioni in Italia (Roma, 1975); Cambridge Economic History of Europe, c. III" },
 
-{ kimlik:"m-008418","toprak":false,  taraflar:["cenova"], t:"1348-01-01",
+{ kimlik:"m-008418","toprak":false,  taraflar:["cenova", "galata-pera", "bizans"], t:"1348-01-01",
   b:"Galata Kulesi'nin inşası — koloninin surla çevrilmesi",
   tur:"mimari", onem:4, dunya:2, kapsam:"dis",
   etiket:["koloni","mimari","askeri","imar","konu-askeri","konu-siyasi","konu-imar"],
   yer_id:"İstanbul",
   d:"Cenevizliler Bizans'ın izni olmadan Galata'yı surlarla çevirdi ve tepeye 'Christea Turris' adını verdikleri kuleyi dikti. Yapı, bir ticaret kolonisinin fiilen müstakil bir şehir devletine dönüştüğünün taş hâlidir. Kule bugün ayaktadır ve İstanbul'daki en görünür Ceneviz mirasıdır.",
-  kaynak:"TDV 'galata'" },
+  kaynak:"TDV 'galata'", "ic_not_ikiz":"IKIZ-BALKAN-HARITA-0101: devletler.js 1348-01-01 «Galata Kulesi tamamlanır, Ceneviz surlarının tepesinde durur.» (m-023933) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, «Galata Kulesi» https://islamansiklopedisi.org.tr/galata-kulesi — «Ceneviz idaresi 1348 yılında acele ile Galata tahkimatının ana unsuru olan kuleyi yaptırmış» ; Wikipedia 'Galata'; thebyzantinelegacy.com https://www.thebyzantinelegacy.com/galata-tower · IKIZ-BALKAN-HARITA-0101: kronoloji_bizans.js 1348-06-01 «Galata Kulesi yükseldi — Ceneviz kolonisi kendi surunu tamamladı» (m-008428) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: The Oxford Dictionary of Byzantium (Oxford UP) — TDV bu taneciği kapsamıyor" },
 
 { kimlik:"m-008440","toprak":false,  taraflar:["cenova"], t:"1349-05-01",
   b:"Bizans ile Galata savaşı — gümrük gelirinin zorla alınması",
@@ -349,13 +342,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Cristoforo Colombo bir yün dokumacısının oğlu olarak Cenova'da doğdu; gençliğinde Sakız'a giden Ceneviz gemilerinde çalıştı ve Atlantik seferlerini bu okulda öğrendi. Tasarısını Cenova'ya değil Kastilya'ya sundu, çünkü cumhuriyetin ne parası ne siyasî iradesi kalmıştı. Cenova, kendi yetiştirdiği denizciyi finanse edememenin bedelini Atlantik çağının dışında kalarak ödedi.",
   kaynak:"Epstein, Genoa and the Genoese; TDV 'ceneviz'" },
 
-{ kimlik:"m-009731","toprak":true,  taraflar:["galata-pera","cenova"], t:"1453-05-29",
-  b:"Galata'nın anahtarlarının teslim edilmesi — koloninin sonu, ticaretin devamı",
-  tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis",
-  etiket:["osmanli","koloni","toprak-kayip","konu-askeri","konu-siyasi","konu-ekonomi"],
-  yer_id:"İstanbul",
-  d:"İstanbul düşerken Galata podestası Angelo Giovanni Lomellino, savaşmadan şehrin anahtarlarını Fâtih Sultan Mehmed'e teslim etti; anahtarları padişah adına Zağanos Paşa aldı. Ceneviz gönüllüleri kuşatma boyunca surlarda Bizans safında çarpışmıştı — Giovanni Giustiniani Longo savunmanın komutanıydı — ama koloninin resmî tutumu tarafsızlıktı. İki yüz yıllık müstakil Ceneviz şehri, bir günde Osmanlı mahallesine dönüştü.",
-  kaynak:"TDV 'galata'; TDV 'ceneviz' · Mitler, 'The Genoese in Galata: 1453-1682', IJMES https://www.cambridge.org/core/journals/international-journal-of-middle-east-studies/article/abs/genoese-in-galata-14531682/2FD7C9288E65958658C05D0A40DD89D2", ic_not_ikiz:"IKIZ-3112: devletler.js 1453-05-29 «Konstantiniyye'nin fethi günü Zağanos Paşa Galata'nın anahtarlarını alır; Ceneviz yönetimi biter.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-009736","toprak":false,  taraflar:["cenova"], t:"1453-06-01",
   b:"Galata ahidnâmesi — imtiyazların Osmanlı tarafından yenilenmesi",
@@ -594,13 +580,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
 
 /* ═══════════════════ V. CENEVİZ YÜZYILI VE DURGUNLUK (1560-1700) ════════════ */
 
-{ taraflar: ["sakiz-maona", "osmanli"], kimlik:"m-011457","toprak":true,  t:"1566-04-14",
-  b:"Sakız Adası'nın Osmanlı'ya ilhakı — son koloninin kaybı",
-  tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
-  etiket:["osmanli","koloni","toprak-kayip","konu-askeri","konu-siyasi"],
-  yer_id:"Sakız",
-  d:"Kaptanıderyâ Piyâle Paşa, haraç ödemekte geciken Maona idaresine son verip adayı çatışmasız zaptetti (24 Ramazan 973) ve müstakil sancak hâline getirdi. Cenova'nın Doğu Akdeniz'deki iki yüz yirmi yıllık varlığı böylece bitti. Cumhuriyet bir daha denizaşırı toprak sahibi olmadı; bundan sonraki serveti gemilerden değil kredilerden gelecekti.",
-  kaynak:"TDV 'sakiz-adasi'; TDV 'ceneviz'", ic_not_ikiz:"IKIZ-3112: devletler.js 1566-04-14 «Kaptan-ı derya Piyale Paşa Sakız'ı savaşsız alır; Ceneviz Maona idaresi sona erer.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi 'Sakız Adası' ve 'Piyâle Paşa' (24 Ramazan 973 / 14 Nisan 1566)" },
 
 { kimlik:"m-011544","toprak":false,  taraflar:["cenova"], t:"1571-10-07",
   b:"İnebahtı'da Ceneviz filosunun sağ kanadı",

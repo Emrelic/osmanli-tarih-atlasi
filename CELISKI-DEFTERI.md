@@ -2289,6 +2289,7 @@ Gelayeva-Kindarova-Burzakanov 2022: 1567'de Sunja ağzında, 1572'de bırakıld�
 
 ## Ç-ISKODRA-3012 (30.12.2026) — İşkodra/Drivast, Osmanlı ilk dönemi: 1392/1393 – 1395/1396 — HAKEM SONUCU VAR
 Hrvatska enciklopedija «Skadar»: Balšić 1361-1392, Osmanlı 1392-1396, Venedik 1396. TDV iskodra (depodaki alıntı): Osmanlı 1393-1396. Premović, Radovi HAZU Zadar 60 (2018) s.109-110: Osmanlı 1393-1395, geri alış Eylül / Ekim 1395 başı, Venedik 14.04.1396. Hrv. enc. «Balšići»: teslim 1392, geri alış 1395. Malaj, Studime Historike 2024/2 (özet): 1393-1395. Karar: 1393-01-01 → 1395-09-01 Osmanlı; 1396 öncesi Osmanlı, 1360-96'nın tamamı değil. Başlangıç TDV = Premović; bitişte iki bağımsız akademik kaynak (Premović, Hrv. enc. Balšići) 1395.
+BALKAN-HARITA2-0101: Osmanlı’ya ikinci geçiş: harita 25 Ocak 1479 (antlaşma), kale Mart 1479’da teslim edildi (Wright - MacKay 2007, s. 276 dn. 66).
 
 ## Ç-DOMEKE-3012 (30.12.2026) — Dömeke 1388-1394 sahibi — AÇIK
 Atlas: Katalan 1318 → 02.05.1388, sonra Bizans, Osmanlı 01.01.1394. W. Miller, The Latins in the Levant (1908), s.346: 1393’te Bayezid kaleyi Meteora «Kralı Joseph» adına vali olan Sırp Stephen Doukas Chlapen’den aldı. Hakemli araştırma: yapılmadı (B-ABI-OSMANLI-3012-6).
@@ -2957,9 +2958,11 @@ TDV «Arnavutluk»: 6 Nisan 1939 · LoC Country Study: 7 Nisan · DergiPark 3212
 
 ## Ç-KARA-MAHMUD-1796 — Kara Mahmud Paşa'nın ölümü (31 Aralık 2026, DUZELT-LISTELER-3112)
 TDV «Karadağ»: 1795 · LoC Country Study ve Turhan (DergiPark 422146): 1796. KARAR: 1796, yalnız yıl (m-014250). KAPANDI.
+BALKAN-HARITA2-0101: KARAR DEĞİŞTİ: 3 Ekim 1796 (22 Eylül 1796 Jülyen) · Stanojević 1975 s. 450-451, Popović 1896 s. 126-128. TDV 1795 tek kalır. KAPALI.
 
 ## Ç-BUSATLI-1775 — İşkodra'nın Mehmed Paşa'dan Kara Mahmud Paşa'ya geçişi (31 Aralık 2026, DUZELT-LISTELER-3112)
 Turhan (DergiPark 422146): Mahmud Paşa 1775-1796 · TDV «Arnavutluk»: Mehmed Paşa 1779'da hâlâ İşkodra'da (m-013957). m-026604 1775'te, yalnız yıl. AÇIK.
+BALKAN-HARITA2-0101: Gjeli 2024 (doktora tezi) s. 3, 205: Mehmed’in valiliği 1757-1775; Pernice 1930 oğlunu 1770’ten başlatır. m-026604 yalnız görev sonunu anlatır. AÇIK (ölüm yılı).
 
 ## Ç-LEIPZIG-1485 — Leipzig Bölüşmesi'nin günü (31 Aralık 2026, DUZELT-LISTELER-3112)
 ADB 6 «Ernst»: 26 Ağustos 1485 · Sächsische Biografie (Thieme 2004): 9 Kasım 1485. İki ayrı işlem olabilir. 26 Ağustos kaldı (m-024786). AÇIK.
@@ -3057,6 +3060,31 @@ LeMO, Chronik 1944: 6 Ekim · Somlyai - Karsai (1970): 23 Eylül, Battonya · Ma
 ## Ç-MACAR-KENTLERI-1944 — Peçuy, Mohaç, Košice ve Uyvar hangi gün alındı (31 Aralık 2026, DUZELT-ORTAAVRUPA-3112)
 Peçuy: 28 Kasım (Somlyai - Karsai) / 29 Kasım (Magyarország a XX. században) · Mohaç: 28 / 27 Kasım (aynı kaynaklar) · Košice: 19 Ocak (Nesvadba 1970; Magyarország a XX. században) / 20 Ocak (Rýzner 1955) · Uyvar: 29 Mart (Nesvadba) / 30 Mart (Rýzner). KARAR: 28 Kasım, 28 Kasım, 19 Ocak, 29 Mart. DURUM: Košice KAPALI (iki kaynak), ötekiler AÇIK.
 
+## Ç-YANYA-1342 — Duşan Yanya'yı ne zaman aldı (1 Ocak 2027, BALKAN-HARITA-0101)
+TDV «Yanya» (M. Kiel): 1342 · W. Miller, The Latins in the Levant (1908), s. 280-281 (okundu): 1349, Epir'in kalanıyla birlikte; çizelgesi Epir için «Byzantine 1336-49, Serb 1349-56» · komşu Tesalya için TDV «Tesalya», Jireček (1911) ve Fine 1348. KARAR: haritadaki 1349 değiştirilmedi, madde aynı güne getirildi (m-613033). TDV'ye karşı Yanya'yı adıyla veren ikinci bağımsız kaynak okunmadı. DURUM: AÇIK.
+BALKAN-HARITA2-0101: Nicol 1984 s. 131-132: Yanya 1346 kadar erken düşmüş olabilir, fetih 1348 sonunda tamam · Miller (CMH IV) s. 543. KARAR: 1348-01-01, yıl («1346-1348 arası, en geç 1348 sonu»). TDV «1342» cümlesi önbellekte aynen okundu (çekim günü eski); sayfa açılınca yeniden okunacak. DURUM: KAPALI.
+
+## Ç-ISTEFE-1378 — Navarra Kumpanyası İstefe ve Livadya'yı ne zaman aldı (1 Ocak 2027, BALKAN-HARITA-0101)
+TDV «İstefe» ve «Livadya»: 1378 · iki atlas maddesi (Setton adıyla, metni okunmamış): 1379 · W. Miller 1908, s. 310-315 (okundu): 1380 dolayı; Livadya kısa süre sonra Katalanlara döndü, İstefe'deki Navarra garnizonu iki yıl daha sürdü. KARAR: TDV yılı 1378 (m-970153); Acciaiuoli'lere geçiş yılı bulunamadı, 1378'den sonrası beyanlı yaklaşıklık. DURUM: AÇIK.
+
+## Ç-RODOS-1480 — Rodos kuşatması hangi gün kalktı (1 Ocak 2027, BALKAN-HARITA-0101)
+TDV «Rodos»: son hücum 28 Temmuz, donanmanın ayrılışı 3 Ağustos 1480 · Treccani «Aubusson»: 8 Ağustos · eski atlas günü 17 Ağustos (dayanağı bulunamadı). KARAR: TDV (m-024758 28 Temmuz, m-010090 3 Ağustos). DURUM: KAPALI.
+
+## Ç-ROVINE-1395 — Rovine Savaşı 10 Ekim 1394 mü 17 Mayıs 1395 mi (1 Ocak 2027, BALKAN-HARITA2-0101)
+1395: Czamańska 2024 (s. 42-44, 49), Aleksić 2012 (s. 147-150), Ostrogorsky s. 551, TDV bayezid-i · 1394: Miller (CMH IV s. 561), Madgearu 2023 (Petra belgesine cevabı OKUNAMADI), TDV eflak (yalnız yıl) · Cârciumaru 2011: iki ayrı savaş. KARAR: 17 Mayıs 1395 (m-008984). DURUM: karara bağlandı; Madgearu okunursa yeniden bakılır. Ç-UMIT-H-savas-rovine-1395 satırı buraya bağlandı.
+
+## Ç-AKCAHISAR-1431 — Akçahisar ne zaman doğrudan Osmanlı idaresine girdi (1 Ocak 2027, BALKAN-HARITA2-0101)
+TDV kruya: 1415'ten sonra Gjon Kastrioti Osmanlı vasalı olarak yönetti; 835 (1431-32) tahririnde kasaba yazılı ve kadısı var; 1437'de Gjon ölünce Hasan Bey atandı. KARAR: en geç 9 Eylül 1431 (835 başı) doğrudan, beyanlı alt sınır. DURUM: AÇIK (İnalcık neşri okunmadı).
+
+## Ç-RESMO-1646 — Resmo kalesi hangi gün teslim oldu (1 Ocak 2027, BALKAN-HARITA2-0101)
+TDV resmo: 6 Şevval 1056 / 15 Kasım 1646 · Setton 1991 s. 141: şehir 20 Ekim, kale 13 Kasım · Hammer III s. 286-287: 14 Kasım. İki bağımsız kaynak TDV'ye karşı aynı günü vermiyor. KARAR: 15 Kasım kaldı. DURUM: KAPALI.
+
+## Ç-YANYA-1411 — Esau'nun ölümü ve Tocco'nun başa geçişi (1 Ocak 2027, BALKAN-HARITA2-0101)
+Osswald 2018 s. 25, 55-56: Esau 6 Şubat 1411'de öldü, Tocco 1 Nisan 1411'de despot oldu · TDV yanya: Şubat 1411 · Miller 1908: 1408. KARAR: Osswald (tek kaynak, beyanlı). DURUM: KAPALI.
+
+## Ç-SULEYMAN-1402 — Süleyman Çelebi'nin Rumeli hâkimiyeti hangi gün başladı (1 Ocak 2027, BALKAN-HARITA2-0101)
+Eski kayıt: 28 Temmuz 1402 (Ankara Savaşı günü, devralma) · TDV suleyman-celebi-emir: 20 Ağustos 1402'de Gelibolu'ya ulaştı. KARAR: 20 Ağustos 1402. DURUM: KAPALI.
+
 ## Ç-LAB2-TURFAN-1876 — Turfan'ın Çin ordusunca alınışı (m-016121) (31 Aralık 2026, DUZELT-LAB2-3112)
 TDV «Yâkub Beg» 16 Mayıs 1877 (kayıttaki aktarım) · Hodong Kim, Holy War in China (2004): 26 Nisan 1877. TDV günü kaldı. AÇIK.
 
@@ -3148,6 +3176,22 @@ UNESCO General History of Africa V: PDF s. 96 «1520'ye doğru», PDF s. 326 XVI
 Atlas: 1430 · UNESCO General History of Africa IV (PDF s. 198): 1433 dolayı. KARAR: 1430 kaldı. DURUM: AÇIK.
 
 ## Ç-SIDAMO-1891 — Sidamo Habeşistan'a ne zaman katıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Künye ve Addis Standard: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: 1891. DURUM: AÇIK (1897 elendi, yıl akademik teyit bekliyor).
+
+## Ç-KAZAN-1552 — Kazan ne gün düştü (1 Ocak 2027, DUZELT-TOPRAKSIZ-0101)
+TDV kazan-hanligi: 15 Ekim 1552 · D. A. Kotlyarov (2012), H. Ertürk (MANAS 15/2, 2026): 2 Ekim 1552 (eski takvim; yeni takvimde 12 Ekim, TDV günü iki takvimle de tutmuyor). KARAR: 2 Ekim 1552 (MACAIR, m-011230). DURUM: AÇIK (TDV günü farkı açıklanmadı).
+
+## Ç-SZEGED-1918 — Fransızlar Szeged'i ne zaman işgal etti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+Nagy M. (1986): 10 Aralık 1918'de 20-25 kişilik konaklama müfrezesi geldi · Tóth 2024 ve Kókai: 30 Aralık 1918'de 600 er ve 50 subay şehri işgal etti. KARAR: 30 Aralık 1918. DURUM: KAPALI.
+
+## Ç-LUGOS-1919 — Lugos'ta Romen idaresi ne zaman başladı (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+Kókai: 28 Mayıs 1919'da General de Tournadre yönetimi devretti · Moscovici 2018: 14 Temmuz 1919'da Fransız garnizonu şehirdeydi · iki yerel gazete: Romen ordusu 22 Temmuz 1919'da girdi. KARAR: 22 Temmuz 1919 (askerî giriş). DURUM: AÇIK (akademik gün tanığı yok).
+
+## Ç-KARADAG-1944 — Karadağ'da Alman işgali ne zaman bitti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+Atlas künyesi: 15 Aralık 1944 (akademik kaynak yok) · Hrvatska enciklopedija: çarpışmalar Ocak 1945'te bitti (ülke geneli). KARAR: 15 Aralık 1944 kaldı. DURUM: AÇIK.
+
+## Ç-PIRLEPE-1382 — Pirlepe Osmanlı'ya ne zaman geçti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
+TDV «murad-i» ve «istip»: Timurtaş Paşa I. Murad zamanında aldı (Hoca Sâdeddin'e göre 784/1382; «istip» maddesi aynı seferin İştip için verdiği tarihi reddeder) · Hrvatska enciklopedija: Marko 1371-1395 arasında Osmanlı'ya bağlı olarak Prilep'te hüküm sürdü · TDV «ohri» ve «gorice»: bölge 1395'te ya da hemen sonra Osmanlı'ya geçti. KARAR: 1371-1395 bağlı prenslik, 1395'ten sonra doğrudan Osmanlı. DURUM: KAPALI.
 Künye: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: üst sınır 12 Şubat 1893 yazıldı. DURUM: AÇIK (1897 elendi; yılı veren akademik kaynak okunmadı).
 
 ## Ç-DAMAGARAM-KURULUS — Damagaram Sultanlığı ne zaman kuruldu (1 Ocak 2027, DUZELT-AFRIKA2-0101)

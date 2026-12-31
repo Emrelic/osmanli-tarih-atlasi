@@ -164,7 +164,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-rovine-1394-seyir", tur:"savas-hikayesi",
   baslik:"Rovine: iki hükümdarın öldüğü, sonucu belirsiz kalan Mircea-Bayezid çarpışması",
-  olay:["1394-10-10|Rovine Savaşı — Eflak seferi"],
+  olay:["1395-05-17|Rovine Savaşı — Eflak seferi"],
   kisa:"Czamańska'ya göre savaş Argeş çevresinde, ağır kayıplarla sonuçsuz bitti; Sırp prensi Marko ve Konstantin Dragaš öldü, günü 10 Ekim 1394 mü 17 Mayıs 1395 mi tartışmalıdır.",
   metin:"Czamańska (2024): 'Rovine' tarihçilerin verdiği geleneksel addır; savaş büyük olasılıkla Eflak başkenti Argeş yakınında ve Argeş nehri üzerinde yapıldı. Sırp salnamelerinden yalnız biri gün verir: 6903 yılının 10 Ekim'i (yani 1394). Ancak Hilandar anma defteri ve Manuel II belgesi Konstantin Dragaš'ın ölümünü 17 Mayıs 1395'e bağlar; Romen tarihçiler iki ayrı savaş önermiştir (10 Ekim 1394 Rovine, 17 Mayıs 1395 Argeş), Czamańska bunu artık kabul etmez. Sonuç: iki ordu da çok ağır kayıp verdi, karar çıkmadı, ikisi de savaş gücünü korudu; Bayezid Niğbolu'yu alıp Bulgar çarlığını bitirdi, Mircea Erdel'e çekilip Sigismund'la birleşti. Ardından Mircea başkentte Vlad'a (Usurper) iktidarı kaybetti; Vlad'ı Bayezid'in mi getirdiği belirsizdir.",
   kesinlik:"tartismali",
@@ -174,7 +174,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-rovine-1394-rakam", tur:"savas-hikayesi",
   baslik:"Rovine: 8.000, 30.000 ve 150.000 rakamları aynı savaşa bağlanır ve hiçbiri teyitli değildir",
-  olay:["1394-10-10|Rovine Savaşı — Eflak seferi"],
+  olay:["1395-05-17|Rovine Savaşı — Eflak seferi"],
   kisa:"Czamańska'nın aktardığı kaynaklarda Dragaš ile 8.000 asker, 30.000 Türk ölüsü ve 150.000'lik Türk ordusu anılır; makale kaynakları belirsiz ve çelişkili sayar.",
   metin:"Czamańska'nın aktardığı kaynak rakamları: Bir Sırp salnamesi, Dragaš'ın 8.000 askerle ve 3 voyvodayla öldüğünü yazar. Philippe de Mézières (1397 mektubu): Bayezid ovada bozguna uğradı ve yaklaşık 30.000 Türk öldü, çok sayıda Hıristiyan da öldürüldü. Anonim Floransalı kronik: Macar kralı mayıs 1395'te 150.000'lik Türk ordusuna karşı sınırı savunmakta zorlandı, çok Türk ve Hıristiyan öldü, nihai zaferi sultan kazandı. Czamańska bunları 'belirsiz ve çoğu zaman çelişkili' bulur; kesin sayılan yalnız Marko ve Konstantin Dragaš'ın ölümüdür. Eflak ordusu büyüklüğü, atlı/piyade/okçu/top-tüfek dağılımı bu makalede yok.",
   kesinlik:"rivayet",

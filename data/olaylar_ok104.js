@@ -35,12 +35,12 @@ window.OLAYLAR_OK104 = [
 //    `§4`in kuralı "gün bilinmiyorsa YYYY-01-01" — ama burada AY biliniyor,
 //    ve Ocak yazmak bilineni de silerdi. Ayın ilk günü seçildi ve seçim
 //    burada AÇIKÇA yazıldı; yıl ve ay TDV'den, gün bizim.
-{ taraflar: ["osmanli"], kimlik:"m-008957","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1393-05-01", k:"siyaset", etiket:["toprak-kayip","diplomasi","konu-askeri","konu-siyasi","konu-diplomasi"],
+{ taraflar: ["osmanli", "dukagin"], kimlik:"m-008957","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1393-05-01", k:"siyaset", etiket:["toprak-kayip","diplomasi","konu-askeri","konu-siyasi","konu-diplomasi"],
   b:"Leş'in (Alessio) Dukagjinler tarafından Venedik'e bırakılması",
   gun:"1393", yer:"Leş (Alessio)", yer_id:"Leş (Alessio)",
   kisiler:"Paul Dukagjin, Lek Dukagjin",
   d:"1387'den beri Leş'i (Alessio) Arnavut Dukagjin Prensliği'nin merkezi olarak elinde tutan Paul ve Lek Dukagjin, Osmanlı baskısı karşısında Drin ağzındaki bu limanı savunamayacaklarını görüp kaleyi Venedik'e bıraktılar ve şehrin doğusundaki dağlık bölgeye çekildiler. Şehir bundan sonra 1478'de Fâtih'in İşkodra seferi sırasında Rumeli Beylerbeyi Dâvud Paşa tarafından alınıncaya kadar Venedik'in elinde kaldı — İskender Bey'in 1 Mart 1444'te Osmanlı karşıtı ittifakı (Lidhja e Lezhës) burada toplaması da, 17 Ocak 1468'de burada ölmesi de bir Venedik kalesinde gerçekleşti.",
-  kaynak:"les", duygu:["😐"] },
+  kaynak:"les", duygu:["😐"], "ic_not_ikiz":"IKIZ-BALKAN-HARITA-0101: devletler.js 1393-06-01 «Dukagjini kardeşler Osmanlı ilerleyişine karşı Lezhë'yi (Alessio) Venedik'e teslim etti; aile kale çevresindeki mülklerini korudu (hangi kardeşin imzaladığı tartışmalı).» (m-024224) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://en.wikipedia.org/wiki/Principality_of_Dukagjini ; https://dukagjini.org/history/the-dukagjini-in-the-14th-century.html (Haziran 1393; Wikipedia tek dayanak değil ama aile sitesi zayıf)" },
 
 // ── POST-IT #4 · Kruja (Akçahisar) 1284 · 1344 · 1443 — KAYNAK: TDV `kruya`
 // Tarihler yalnız YIL veriyor ("1284", "1344", "1443") → YYYY-01-01 (gün teyitsiz).

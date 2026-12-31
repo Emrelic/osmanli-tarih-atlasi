@@ -332,24 +332,6 @@ window.KRONOLOJI_COK_INCE_AVRUPA_AMERIKA = [
     taraflar:["dubrovnik"], etiket:["konu-siyasi","konu-ekonomi"] },
 
   // ── fetret-suleyman · Emîr Süleyman Çelebi Saltanatı (Rumeli) ──
-  { kimlik:"m-009115","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1402-08-20", k:"siyasi",tur:"siyasi", b:"Emîr Süleyman Anadolu'yu terk edip Gelibolu'ya geçti, Rumeli'ye yerleşti",
-    gun:"20 Ağustos 1402", yer:"Gelibolu", kisiler:"Emîr Süleyman Çelebi",
-    d:"Ankara Savaşı'ndan sonra Bursa'ya giden Süleyman Çelebi, Timur'un torunu Muhammed Sultan'ın kendisini yakalamak üzere harekete geçtiğini duyunca kardeşleri Kasım ve Fatma ile hazineden alabildiklerini yanına alarak Anadolu'dan ayrıldı ve Gelibolu'ya ulaştı. Rumeli'deki hâkimiyeti bu geçişle başladı.",
-    kaynak:"TDV: suleyman-celebi-emir (SÜLEYMAN ÇELEBİ, Emîr) — gövdede: «20 Ağustos 1402'de Anadolu topraklarını terkedip Gelibolu'ya ulaştı»",
-    yer_id:"Gelibolu",
-    taraflar:["fetret-suleyman"], etiket:["konu-siyasi"] },
-  { kimlik:"m-009233","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1410-02-13", k:"askeri",tur:"askeri", b:"Mûsâ Çelebi Yanbolu'da Süleyman'ın Rumeli kuvvetlerini yendi, Edirne'yi aldı",
-    gun:"13 Şubat 1410 (8 Şevval 812)", yer:"Yanbolu", kisiler:"Mûsâ Çelebi · Emîr Süleyman Çelebi",
-    d:"Eflak voyvodası Mircea'nın desteğini alan ve Rumeli beyleriyle tımarlı sipahilerin katıldığı Mûsâ Çelebi, Yanbolu'da Emîr Süleyman'a tâbi Rumeli beylerbeyini yenerek ilk zaferini kazandı; ardından Edirne'yi alarak Gelibolu'ya kadar indi. O sırada Anadolu'da bulunan Süleyman Rumeli'ye dönmek zorunda kaldı.",
-    kaynak:"TDV: musa-celebi (MÛSÂ ÇELEBİ) — gövdede: «Yanbolu'da Emîr Süleyman'a tâbi Rumeli beylerbeyine karşı büyük başarı kazandı (8 Şevval 812 / 13 Şubat 1410). Edirne'yi aldı, Gelibolu'ya kadar indi.» · TDV: suleyman-celebi-emir aynı günü verir · TDV İslâm Ansiklopedisi, 'Mûsâ Çelebi', https://islamansiklopedisi.org.tr/musa-celebi",
-    yer_id:"Edirne",
-    taraflar:["fetret-suleyman"], etiket:["konu-askeri"], ic_not_ikiz:"IKIZ-3112: devletler.js 1410-02-13 «Yanbolu'da Musa Çelebi Süleyman'a bağlı Rumeli beylerbeyini yenerek ilk zaferini kazandı (8 Şevval 812).» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_odak: ODAK-3112: Yanbolu'da savaş" },
-  { kimlik:"m-009237","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1410-06-15", k:"askeri",tur:"askeri", b:"Emîr Süleyman Kosmidion'da (Hasköy) Mûsâ Çelebi'yi yendi, Rumeli'yi geri aldı",
-    gun:"15 Haziran 1410", yer:"Kosmidion (Hasköy, İstanbul)", kisiler:"Emîr Süleyman Çelebi · Mûsâ Çelebi · II. Manuel Palaiologos",
-    d:"Bizans İmparatoru II. Manuel'in yardımıyla boğazı geçen Emîr Süleyman, Mûsâ Çelebi'yi Kosmidion'da yendi. Mûsâ müttefiki Sırp Despotu Stefan Lazareviç'in yanına çekildi; Rumeli'deki mücadele çete savaşlarıyla sürdü.",
-    kaynak:"TDV: musa-celebi (MÛSÂ ÇELEBİ) — gövdede: «15 Haziran 1410'da Mûsâ Çelebi'yi Kosmidion'da (Hasköy) yendi»",
-    yer_id:"Edirne",
-    taraflar:["fetret-suleyman"], etiket:["konu-askeri"], ic_not_ikiz:"IKIZ-3112: devletler.js 1410-06-15 «Süleyman, Kosmidion (Hasköy) önünde Musa Çelebi'yi yendi.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, 'Mûsâ Çelebi', https://islamansiklopedisi.org.tr/musa-celebi · 'Fetret Devri' https://islamansiklopedisi.org.tr/fetret-devri" },
 
   // ── fetret-musa · Mûsâ Çelebi Saltanatı (Rumeli) ──
   { kimlik:"m-009257","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1412-01-01", k:"askeri",tur:"askeri", b:"Mûsâ Çelebi İnceğiz'de Çelebi Mehmed'i geri püskürttü",
