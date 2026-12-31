@@ -4,11 +4,10 @@
   {
    "kimlik": "m-029762",
    "dosya": "data/devletler.js",
+   "silindi": true,
    "t": "1944-11-29",
-   "alanlar": [
-    "b"
-   ],
-   "b": "Alman çekilmesi tamamlandı, komünist yönetim ülkeye hâkim oldu; Alman himayesindeki Arnavutluk sona erdi."
+   "alanlar": [],
+   "eski_t": "1944-11-29"
   },
   {
    "kimlik": "m-007687",
@@ -37,7 +36,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Uzun süredir Ban unvanıyla hüküm süren I. Tvrtko, Sırp Krallığı'nın zayıflamasından yararlanarak kendini Mile Manastırı'nda (bugünkü Visoko yakınında) 'Sırplar ve Bosna Kralı' ilan etti. TDV bu dönemi Bosna'nın 'ayrı bir krallık' statüsüne kavuştuğu an olarak kaydeder; taç giyme günü kaynaklarda kesin değildir, yıl (1377) sabittir."
+   "d": "Uzun süredir Ban unvanıyla hüküm süren I. Tvrtko, Sırp Krallığı'nın zayıflamasından yararlanarak kendini Mile Manastırı'nda (bugünkü Visoko yakınında) 'Sırplar ve Bosna Kralı' ilan etti. TDV bu dönemi Bosna'nın 'ayrı bir krallık' statüsüne kavuştuğu an olarak kaydeder; taç 1377 sonbaharında giyilmiştir, kesin gün bilinmez."
   },
   {
    "kimlik": "m-009649",
@@ -64,16 +63,15 @@
    "alanlar": [
     "d"
    ],
-   "d": "Birinci Balkan Savaşı'nda uzun kuşatmanın ve top ateşinin ardından Edirne Bulgarlar tarafından işgal edildi; şehir 22 Temmuz 1913'te Osmanlı ordusunca geri alındı."
+   "d": "Birinci Balkan Savaşı'nda Sırp kuvvetlerinin de katıldığı beş aylık kuşatmanın ve ağır top ateşinin ardından Edirne Bulgarların eline düştü. Şehrin kaybı Osmanlı direncini fiilen kırdı ve iki ay sonra imzalanan Londra Antlaşması'nın zeminini hazırladı. Osmanlı ordusu Edirne'yi 22 Temmuz 1913'te geri aldı."
   },
   {
    "kimlik": "m-017093",
    "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
    "t": "1915-10-14",
-   "alanlar": [
-    "d"
-   ],
-   "d": "1913'teki toprak kayıplarının rövanşını almak isteyen Bulgaristan, Sırbistan'a savaş ilan ederek Almanya-Avusturya-Macaristan-Osmanlı ittifakına katıldı; Bulgar ordusu kısa sürede Sırbistan'ı işgal ederek 1913'te kaybettiği Makedonya topraklarını geri aldı. Bu ittifak üç yıl sonra Bulgaristan'ın yenilgi tarafında savaşı bitirmesiyle sonuçlanacaktı."
+   "alanlar": [],
+   "eski_t": "1915-10-14"
   },
   {
    "kimlik": "m-017507",
@@ -156,7 +154,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Kanûnî Sultan Süleyman'ın 928'de (1522) Rodos'tan çıkardığı Saint Jean (Hospitalier) şövalyeleri yedi yıl yurtsuz kaldıktan sonra, İspanya-Almanya Kralı V. Carlos tarafından Malta'ya yerleştirildi; aynı bağışla Trablusgarp'ın savunması da tarikata verildi. Malta, sahip olduğu ideal limanlarıyla denizlerde etkili olan şövalyeler için elverişli bir üs hâline geldi: önce Birgu'ya yerleştiler, Saint Angelo Kalesi'ni tahkim ettiler ve Senglea ucunda Saint Michel Kalesi'ni yaptılar. Bu yerleşme, Akdeniz'in ortasında Osmanlı deniz yollarını kesen kalıcı bir düşman üssü doğurdu; Turgut Reis'in 947'de (1540) Gozo'ya akınıyla başlayan çatışmalar 1565 Malta kuşatmasına kadar sürecekti."
+   "d": "Kanûnî Sultan Süleyman'ın 928'de (1522) Rodos'tan çıkardığı Saint Jean (Hospitalier) şövalyeleri yedi yıl yurtsuz kaldıktan sonra, İspanya-Almanya Kralı V. Carlos tarafından Malta'ya yerleştirildi; aynı bağışla Trablusgarp'ın savunması da tarikata verildi. Karşılığında yılda bir şahinden ibaret sembolik bir kira istendi. Şövalyeler yeniden toprak sahibi oldu, ama Sicilya Krallığı'na feodal bağla bağlandı ve istemedikleri bir Kuzey Afrika savunmasını üstlendi. Malta, sahip olduğu ideal limanlarıyla denizlerde etkili olan şövalyeler için elverişli bir üs hâline geldi: önce Birgu'ya yerleştiler, Saint Angelo Kalesi'ni tahkim ettiler ve Senglea ucunda Saint Michel Kalesi'ni yaptılar. Bu yerleşme, Akdeniz'in ortasında Osmanlı deniz yollarını kesen kalıcı bir düşman üssü doğurdu; Turgut Reis'in 947'de (1540) Gozo'ya akınıyla başlayan çatışmalar 1565 Malta kuşatmasına kadar sürecekti."
   },
   {
    "kimlik": "m-016220",
@@ -233,20 +231,18 @@
   {
    "kimlik": "m-009432",
    "dosya": "data/kronoloji_sirbistan.js",
+   "silindi": true,
    "t": "1427-01-01",
-   "alanlar": [
-    "b"
-   ],
-   "b": "Đurađ Branković despot oldu"
+   "alanlar": [],
+   "eski_t": "1427-01-01"
   },
   {
    "kimlik": "m-024394",
    "dosya": "data/devletler.js",
+   "silindi": true,
    "t": "1415-01-01",
-   "alanlar": [
-    "b"
-   ],
-   "b": "Daha önce Kruya'yı ailesi adına geri alan Nikola Thopia, şehri 1415'teki ölümüne kadar elinde tuttu"
+   "alanlar": [],
+   "eski_t": "1415-01-01"
   },
   {
    "kimlik": "m-015375",
@@ -269,11 +265,10 @@
   {
    "kimlik": "m-015808",
    "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
    "t": "1864-06-02",
-   "alanlar": [
-    "d"
-   ],
-   "d": "İngiltere'nin 1815'ten beri koruyuculuğunda tuttuğu İyon Adaları (Korfu, Kefalonya, Zanta vd.), Kral Georgios'un tahta çıkışı dolayısıyla bir armağan olarak Yunanistan'a devredildi."
+   "alanlar": [],
+   "eski_t": "1864-06-02"
   },
   {
    "kimlik": "m-010072",
@@ -323,10 +318,9 @@
   {
    "kimlik": "m-029752",
    "dosya": "data/devletler.js",
+   "silindi": true,
    "t": "1944-10-13",
-   "alanlar": [
-    "t"
-   ],
+   "alanlar": [],
    "eski_t": "1944-10-01"
   },
   {
@@ -406,20 +400,18 @@
   {
    "kimlik": "m-013871",
    "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
    "t": "1773-09-28",
-   "alanlar": [
-    "t"
-   ],
+   "alanlar": [],
    "eski_t": "1773-09-17"
   },
   {
    "kimlik": "m-014214",
    "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
    "t": "1793-01-23",
-   "alanlar": [
-    "d"
-   ],
-   "d": "Rusya ve Prusya, Polonya'nın büyük bir bölümünü daha aralarında paylaştı; Rusya Ukrayna ve Beyaz Rusya'nın büyük bir kısmını daha aldı. Bu paylaşım, Polonya devletinin fiilen sona ermesine giden son adımdı."
+   "alanlar": [],
+   "eski_t": "1793-01-23"
   },
   {
    "kimlik": "m-014614",
@@ -451,20 +443,21 @@
   {
    "kimlik": "m-017547",
    "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "silindi": true,
    "t": "1920-04-25",
-   "alanlar": [
-    "b"
-   ],
-   "b": "Polonya-Sovyet Savaşı: Polonya ordusu Kiev taarruzuna geçti"
+   "alanlar": [],
+   "eski_t": "1920-04-25"
   },
   {
    "kimlik": "m-017978",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1936-12-05",
    "alanlar": [
-    "b"
+    "b",
+    "d"
    ],
-   "b": "Zakafkasya SFSC kaldırıldı; Gürcistan, Ermenistan ve Azerbaycan ayrı birlik cumhuriyetleri oldu"
+   "b": "Zakafkasya SFSC kaldırıldı; Gürcistan, Ermenistan ve Azerbaycan ayrı birlik cumhuriyetleri oldu",
+   "d": "5 Aralık 1936'da kabul edilen Sovyet Anayasası Zakafkasya Federasyonu'nu dağıttı; üç cumhuriyet doğrudan SSCB'ye bağlı birlik cumhuriyetleri oldu. Zincirdeki 'sovyet-rusya' alıcısı, SSCB çatısı anlamında okunmalı. Bu olayla Zugdidi (Gürcistan SSC) doğrudan SSCB'ye bağlı birlik cumhuriyetinin parçası oldu. Kazak ve Kırgız özerk cumhuriyetleri de aynı anayasayla birlik cumhuriyetine yükseltildi."
   },
   {
    "kimlik": "m-018082",
@@ -487,13 +480,10 @@
   {
    "kimlik": "m-018218",
    "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
    "t": "1941-12-05",
-   "alanlar": [
-    "gun",
-    "t"
-   ],
-   "eski_t": "1941-12-06",
-   "gun": "5 Aralık 1941"
+   "alanlar": [],
+   "eski_t": "1941-12-06"
   },
   {
    "kimlik": "m-018327",
@@ -637,7 +627,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Trianon (1920) ve Saint-Germain (1919) Batı Macaristan'ın Almanca konuşulan şeridini Avusturya'ya bırakmıştı; 28 Ağustos 1921'deki ilk devralma denemesi Macar düzensiz birliklerinin direnişiyle başarısız oldu. Venedik Protokolü'nden (13 Ekim 1921) sonra Müttefik Genel Komisyonu 11 Kasım'da Bundesheer'in girişini onayladı ve kuzey Burgenland iki gün sonra devralınmaya başlandı; devir 3 Aralık 1921'de tamamlandı, Sopron bölgesi halk oylamasıyla Macaristan'da kaldı."
+   "d": "Trianon (1920) ve Saint-Germain (1919) Batı Macaristan'ın Almanca konuşulan şeridini Avusturya'ya bırakmıştı; 28 Ağustos 1921'deki ilk devralma denemesi, bölgeyi aylarca elinde tutan Macar gönüllü birliklerinin direnişiyle başarısız oldu. Venedik Protokolü'nden (13 Ekim 1921) sonra Müttefik Genel Komisyonu 11 Kasım'da Bundesheer'in girişini onayladı ve kuzey Burgenland iki gün sonra devralınmaya başlandı; devir 3 Aralık 1921'de tamamlandı, Sopron bölgesi halk oylamasıyla Macaristan'da kaldı. Bölgenin merkezi Eisenstadt Avusturya'da kaldı."
   },
   {
    "kimlik": "m-025987",
@@ -727,11 +717,10 @@
   {
    "kimlik": "m-017378",
    "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
    "t": "1918-11-11",
-   "alanlar": [
-    "d"
-   ],
-   "d": "Savaşın kaybedilmesiyle imparatorluk halklarına ayrıldı ve I. Karl devlet işlerine katılmaktan çekildiğini açıkladı; ertesi gün Avusturya cumhuriyet ilan etti. Habsburg monarşisi Kasım 1918'de sona erdi — 1526'da Mohaç'ta kurulan miras üç yüz doksan iki yıl sonra dağıldı."
+   "alanlar": [],
+   "eski_t": "1918-11-11"
   },
   {
    "kimlik": "m-017513",
@@ -843,7 +832,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Norveç hükûmetinin ayrı konsolosluk kurma talebini Kral II. Oscar'ın veto etmesi ve yeni bir hükûmet kuramayacağını açıklaması üzerine, Norveç Storting'i (parlamentosu) 7 Haziran 1905'te oybirliğiyle Kral'ın artık fiilen Norveç kralı olarak görev yapmadığına ve 1814'ten beri süren birliğin feshedildiğine karar verdi. 13 Ağustos 1905'teki halk oylamasında seçmenlerin neredeyse tamamı (368.392 evet, 184 hayır oy) feshi onayladı; İsveç, Karlstad görüşmelerinin ardından 26 Ekim 1905'te bağımsızlığı resmen tanıdı."
+   "d": "Norveç hükûmetinin ayrı konsolosluk kurma talebini Kral II. Oscar'ın veto etmesi ve yeni bir hükûmet kuramayacağını açıklaması üzerine, Norveç Storting'i (parlamentosu) 7 Haziran 1905'te oybirliğiyle Kral'ın artık fiilen Norveç kralı olarak görev yapmadığına ve 1814'ten beri süren birliğin feshedildiğine karar verdi. 13 Ağustos 1905'teki halk oylamasında seçmenlerin neredeyse tamamı (368.392 evet, 184 hayır oy) feshi onayladı; İsveç, Karlstad görüşmelerinin ardından 26 Ekim 1905'te bağımsızlığı resmen tanıdı. İsveç'te savaş çağrıları yükselse de barışçıl çözümden yana olanlar ağır bastı."
   },
   {
    "kimlik": "m-027867",
@@ -866,13 +855,10 @@
   {
    "kimlik": "m-018049",
    "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
    "t": "1939-04-07",
-   "alanlar": [
-    "gun",
-    "t"
-   ],
-   "eski_t": "1939-04-06",
-   "gun": "7 Nisan 1939"
+   "alanlar": [],
+   "eski_t": "1939-04-06"
   },
   {
    "kimlik": "m-026604",
@@ -883,7 +869,7 @@
     "t"
    ],
    "eski_t": "1796-01-01",
-   "b": "İşkodra'da idare Buşatlı Mehmed Paşa'dan oğlu Kara Mahmud Paşa'ya geçti"
+   "b": "Kara Mahmud Paşa'nın İşkodra idaresi (1775-1796)"
   },
   {
    "kimlik": "m-014250",
@@ -941,6 +927,3980 @@
    "yeni": true,
    "b": "Anhalt-Bernburg kolu söndü; bütün Anhalt Leopold IV'ün elinde toplandı",
    "d": "Bernburg Dükü Alexander Karl çocuksuz öldü ve toprakları Dessau düküne kaldı. Köthen kolu 1847'de sönmüştü; iki buçuk yüzyıllık bölünme böylece sona erdi ve Anhalt tek dükalık oldu."
+  },
+  {
+   "kimlik": "m-010125",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "silindi": true,
+   "t": "1482-03-27",
+   "alanlar": [],
+   "eski_t": "1482-03-27"
+  },
+  {
+   "kimlik": "m-016977",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "silindi": true,
+   "t": "1914-08-20",
+   "alanlar": [],
+   "eski_t": "1914-08-20"
+  },
+  {
+   "kimlik": "m-017002",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "silindi": true,
+   "t": "1914-10-14",
+   "alanlar": [],
+   "eski_t": "1914-10-14"
+  },
+  {
+   "kimlik": "m-017229",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "silindi": true,
+   "t": "1917-09-03",
+   "alanlar": [],
+   "eski_t": "1917-09-03"
+  },
+  {
+   "kimlik": "m-017426",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "silindi": true,
+   "t": "1918-12-27",
+   "alanlar": [],
+   "eski_t": "1918-12-27"
+  },
+  {
+   "kimlik": "m-017696",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "silindi": true,
+   "t": "1922-06-20",
+   "alanlar": [],
+   "eski_t": "1922-06-20"
+  },
+  {
+   "kimlik": "m-018019",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1938-10-01",
+   "alanlar": [],
+   "eski_t": "1938-10-01"
+  },
+  {
+   "kimlik": "m-039304",
+   "dosya": "data/kronoloji_sinir_almanya_1919_1949.js",
+   "silindi": true,
+   "t": "1949-05-23",
+   "alanlar": [],
+   "eski_t": "1949-05-23"
+  },
+  {
+   "kimlik": "m-007682",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "silindi": true,
+   "t": "1282-12-27",
+   "alanlar": [],
+   "eski_t": "1282-12-27"
+  },
+  {
+   "kimlik": "m-010772",
+   "dosya": "data/kronoloji_isvec.js",
+   "silindi": true,
+   "t": "1523-06-06",
+   "alanlar": [],
+   "eski_t": "1523-06-06"
+  },
+  {
+   "kimlik": "m-012203",
+   "dosya": "data/kronoloji_isvec.js",
+   "silindi": true,
+   "t": "1621-09-25",
+   "alanlar": [],
+   "eski_t": "1621-09-25"
+  },
+  {
+   "kimlik": "m-013584",
+   "dosya": "data/kronoloji_isvec.js",
+   "silindi": true,
+   "t": "1743-08-18",
+   "alanlar": [],
+   "eski_t": "1743-08-18"
+  },
+  {
+   "kimlik": "m-014748",
+   "dosya": "data/kronoloji_isvec.js",
+   "silindi": true,
+   "t": "1814-08-14",
+   "alanlar": [],
+   "eski_t": "1814-08-14"
+  },
+  {
+   "kimlik": "m-016682",
+   "dosya": "data/kronoloji_isvec.js",
+   "silindi": true,
+   "t": "1905-06-07",
+   "alanlar": [],
+   "eski_t": "1905-06-07"
+  },
+  {
+   "kimlik": "m-016692",
+   "dosya": "data/kronoloji_isvec.js",
+   "silindi": true,
+   "t": "1905-10-26",
+   "alanlar": [],
+   "eski_t": "1905-10-26"
+  },
+  {
+   "kimlik": "m-008370",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "silindi": true,
+   "t": "1345-09-25",
+   "alanlar": [],
+   "eski_t": "1345-09-25"
+  },
+  {
+   "kimlik": "m-008550",
+   "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+   "silindi": true,
+   "t": "1358-01-01",
+   "alanlar": [],
+   "eski_t": "1358-01-01"
+  },
+  {
+   "kimlik": "m-018187",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "silindi": true,
+   "t": "1941-07-05",
+   "alanlar": [],
+   "eski_t": "1941-07-05"
+  },
+  {
+   "kimlik": "m-017746",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "silindi": true,
+   "t": "1923-07-24",
+   "alanlar": [],
+   "eski_t": "1923-07-24"
+  },
+  {
+   "kimlik": "m-943201",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "silindi": true,
+   "t": "1396-04-14",
+   "alanlar": [],
+   "eski_t": "1396-04-14"
+  },
+  {
+   "kimlik": "m-011686",
+   "dosya": "data/kronoloji_lehistan.js",
+   "silindi": true,
+   "t": "1580-04-10",
+   "alanlar": [],
+   "eski_t": "1580-04-10"
+  },
+  {
+   "kimlik": "m-018043",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1939-03-22",
+   "alanlar": [],
+   "eski_t": "1939-03-22"
+  },
+  {
+   "kimlik": "m-039234",
+   "dosya": "data/kronoloji_polonya.js",
+   "silindi": true,
+   "t": "1926-05-12",
+   "alanlar": [],
+   "eski_t": "1926-05-12"
+  },
+  {
+   "kimlik": "m-013458",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "silindi": true,
+   "t": "1735-03-21",
+   "alanlar": [],
+   "eski_t": "1735-03-21"
+  },
+  {
+   "kimlik": "m-013890",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "silindi": true,
+   "t": "1774-07-21",
+   "alanlar": [],
+   "eski_t": "1774-07-21"
+  },
+  {
+   "kimlik": "m-017243",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "silindi": true,
+   "t": "1917-11-08",
+   "alanlar": [],
+   "eski_t": "1917-11-08"
+  },
+  {
+   "kimlik": "m-017449",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "silindi": true,
+   "t": "1919-04-19",
+   "alanlar": [],
+   "eski_t": "1919-04-19"
+  },
+  {
+   "kimlik": "m-017632",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "silindi": true,
+   "t": "1921-03-18",
+   "alanlar": [],
+   "eski_t": "1921-03-18"
+  },
+  {
+   "kimlik": "m-018083",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1939-10-28",
+   "alanlar": [],
+   "eski_t": "1939-10-28"
+  },
+  {
+   "kimlik": "m-018084",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1939-11-30",
+   "alanlar": [],
+   "eski_t": "1939-11-30"
+  },
+  {
+   "kimlik": "m-018089",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1940-03-12",
+   "alanlar": [],
+   "eski_t": "1940-03-12"
+  },
+  {
+   "kimlik": "m-018109",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1940-06-15",
+   "alanlar": [],
+   "eski_t": "1940-06-15"
+  },
+  {
+   "kimlik": "m-018384",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1944-10-11",
+   "alanlar": [],
+   "eski_t": "1944-10-11"
+  },
+  {
+   "kimlik": "m-018442",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1945-04-04",
+   "alanlar": [],
+   "eski_t": "1945-04-04"
+  },
+  {
+   "kimlik": "m-018444",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1945-04-13",
+   "alanlar": [],
+   "eski_t": "1945-04-13"
+  },
+  {
+   "kimlik": "m-018483",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "silindi": true,
+   "t": "1945-08-09",
+   "alanlar": [],
+   "eski_t": "1945-08-09"
+  },
+  {
+   "kimlik": "m-018828",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "silindi": true,
+   "t": "1991-08-24",
+   "alanlar": [],
+   "eski_t": "1991-08-24"
+  },
+  {
+   "kimlik": "m-024841",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1498-01-01",
+   "alanlar": [],
+   "eski_t": "1498-01-01"
+  },
+  {
+   "kimlik": "m-027981",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1871-01-18",
+   "alanlar": [],
+   "eski_t": "1871-01-18"
+  },
+  {
+   "kimlik": "m-029784",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1945-04-30",
+   "alanlar": [],
+   "eski_t": "1945-04-30"
+  },
+  {
+   "kimlik": "m-030090",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1949-10-07",
+   "alanlar": [],
+   "eski_t": "1949-10-07"
+  },
+  {
+   "kimlik": "m-030499",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1961-08-13",
+   "alanlar": [],
+   "eski_t": "1961-08-13"
+  },
+  {
+   "kimlik": "m-035684",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1990-09-12",
+   "alanlar": [],
+   "eski_t": "1990-09-12"
+  },
+  {
+   "kimlik": "m-029435",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1927-07-15",
+   "alanlar": [],
+   "eski_t": "1927-07-15"
+  },
+  {
+   "kimlik": "m-029467",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1933-03-04",
+   "alanlar": [],
+   "eski_t": "1933-03-04"
+  },
+  {
+   "kimlik": "m-029480",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1934-02-12",
+   "alanlar": [],
+   "eski_t": "1934-02-12"
+  },
+  {
+   "kimlik": "m-029487",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1934-05-01",
+   "alanlar": [],
+   "eski_t": "1934-05-01"
+  },
+  {
+   "kimlik": "m-029490",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1934-07-25",
+   "alanlar": [],
+   "eski_t": "1934-07-25"
+  },
+  {
+   "kimlik": "m-029779",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1945-04-27",
+   "alanlar": [],
+   "eski_t": "1945-04-27"
+  },
+  {
+   "kimlik": "m-031814",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1995-01-01",
+   "alanlar": [],
+   "eski_t": "1995-01-01"
+  },
+  {
+   "kimlik": "m-024904",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1506-07-08",
+   "alanlar": [],
+   "eski_t": "1506-07-08"
+  },
+  {
+   "kimlik": "m-026831",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1806-03-15",
+   "alanlar": [],
+   "eski_t": "1806-03-15"
+  },
+  {
+   "kimlik": "m-030042",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1948-12-07",
+   "alanlar": [],
+   "eski_t": "1948-12-07"
+  },
+  {
+   "kimlik": "m-024492",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1436-01-01",
+   "alanlar": [],
+   "eski_t": "1436-01-01"
+  },
+  {
+   "kimlik": "m-024696",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1471-01-01",
+   "alanlar": [],
+   "eski_t": "1471-01-01"
+  },
+  {
+   "kimlik": "m-029694",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1942-05-27",
+   "alanlar": [],
+   "eski_t": "1942-05-27"
+  },
+  {
+   "kimlik": "m-030773",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1968-08-21",
+   "alanlar": [],
+   "eski_t": "1968-08-21"
+  },
+  {
+   "kimlik": "m-025130",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1536-05-21",
+   "alanlar": [],
+   "eski_t": "1536-05-21"
+  },
+  {
+   "kimlik": "m-026641",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1798-04-26",
+   "alanlar": [],
+   "eski_t": "1798-04-26"
+  },
+  {
+   "kimlik": "m-025074",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1526-12-17",
+   "alanlar": [],
+   "eski_t": "1526-12-17"
+  },
+  {
+   "kimlik": "m-025084",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1527-11-03",
+   "alanlar": [],
+   "eski_t": "1527-11-03"
+  },
+  {
+   "kimlik": "m-025178",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1541-08-29",
+   "alanlar": [],
+   "eski_t": "1541-08-29"
+  },
+  {
+   "kimlik": "m-025969",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1699-01-26",
+   "alanlar": [],
+   "eski_t": "1699-01-26"
+  },
+  {
+   "kimlik": "m-026788",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1804-08-11",
+   "alanlar": [],
+   "eski_t": "1804-08-11"
+  },
+  {
+   "kimlik": "m-026813",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1805-12-26",
+   "alanlar": [],
+   "eski_t": "1805-12-26"
+  },
+  {
+   "kimlik": "m-026844",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1806-08-06",
+   "alanlar": [],
+   "eski_t": "1806-08-06"
+  },
+  {
+   "kimlik": "m-029093",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1919-03-21",
+   "alanlar": [],
+   "eski_t": "1919-03-21"
+  },
+  {
+   "kimlik": "m-024814",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1490-04-06",
+   "alanlar": [],
+   "eski_t": "1490-04-06"
+  },
+  {
+   "kimlik": "m-030084",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1949-08-20",
+   "alanlar": [],
+   "eski_t": "1949-08-20"
+  },
+  {
+   "kimlik": "m-030311",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1956-10-23",
+   "alanlar": [],
+   "eski_t": "1956-10-23"
+  },
+  {
+   "kimlik": "m-030321",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1956-11-04",
+   "alanlar": [],
+   "eski_t": "1956-11-04"
+  },
+  {
+   "kimlik": "m-029144",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1919-08-04",
+   "alanlar": [],
+   "eski_t": "1919-08-04"
+  },
+  {
+   "kimlik": "m-029855",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1946-02-01",
+   "alanlar": [],
+   "eski_t": "1946-02-01"
+  },
+  {
+   "kimlik": "m-024009",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1358-12-01",
+   "alanlar": [],
+   "eski_t": "1358-12-01"
+  },
+  {
+   "kimlik": "m-025630",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1637-03-10",
+   "alanlar": [],
+   "eski_t": "1637-03-10"
+  },
+  {
+   "kimlik": "m-025990",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1701-01-18",
+   "alanlar": [],
+   "eski_t": "1701-01-18"
+  },
+  {
+   "kimlik": "m-026557",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1793-01-23",
+   "alanlar": [],
+   "eski_t": "1793-01-23"
+  },
+  {
+   "kimlik": "m-025057",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1525-04-08",
+   "alanlar": [],
+   "eski_t": "1525-04-08"
+  },
+  {
+   "kimlik": "m-025619",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1635-05-30",
+   "alanlar": [],
+   "eski_t": "1635-05-30"
+  },
+  {
+   "kimlik": "m-023696",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1308-11-13",
+   "alanlar": [],
+   "eski_t": "1308-11-13"
+  },
+  {
+   "kimlik": "m-024363",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1410-07-15",
+   "alanlar": [],
+   "eski_t": "1410-07-15"
+  },
+  {
+   "kimlik": "m-024590",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1454-01-01",
+   "alanlar": [],
+   "eski_t": "1454-01-01"
+  },
+  {
+   "kimlik": "m-024665",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1466-10-19",
+   "alanlar": [],
+   "eski_t": "1466-10-19"
+  },
+  {
+   "kimlik": "m-026739",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1802-09-01",
+   "alanlar": [],
+   "eski_t": "1802-09-01"
+  },
+  {
+   "kimlik": "m-029996",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1948-04-01",
+   "alanlar": [],
+   "eski_t": "1948-04-01"
+  },
+  {
+   "kimlik": "m-029616",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1939-12-01",
+   "alanlar": [],
+   "eski_t": "1939-12-01"
+  },
+  {
+   "kimlik": "m-026899",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1809-09-17",
+   "alanlar": [],
+   "eski_t": "1809-09-17"
+  },
+  {
+   "kimlik": "m-028953",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1917-12-06",
+   "alanlar": [],
+   "eski_t": "1917-12-06"
+  },
+  {
+   "kimlik": "m-024484",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1434-01-01",
+   "alanlar": [],
+   "eski_t": "1434-01-01"
+  },
+  {
+   "kimlik": "m-024705",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1471-10-10",
+   "alanlar": [],
+   "eski_t": "1471-10-10"
+  },
+  {
+   "kimlik": "m-025009",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1520-11-08",
+   "alanlar": [],
+   "eski_t": "1520-11-08"
+  },
+  {
+   "kimlik": "m-025048",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1523-06-06",
+   "alanlar": [],
+   "eski_t": "1523-06-06"
+  },
+  {
+   "kimlik": "m-027002",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1814-11-04",
+   "alanlar": [],
+   "eski_t": "1814-11-04"
+  },
+  {
+   "kimlik": "m-024526",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1444-03-01",
+   "alanlar": [],
+   "eski_t": "1444-03-01"
+  },
+  {
+   "kimlik": "m-024540",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1448-10-04",
+   "alanlar": [],
+   "eski_t": "1448-10-04"
+  },
+  {
+   "kimlik": "m-024574",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1451-03-26",
+   "alanlar": [],
+   "eski_t": "1451-03-26"
+  },
+  {
+   "kimlik": "m-024599",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1455-07-26",
+   "alanlar": [],
+   "eski_t": "1455-07-26"
+  },
+  {
+   "kimlik": "m-024640",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1463-04-27",
+   "alanlar": [],
+   "eski_t": "1463-04-27"
+  },
+  {
+   "kimlik": "m-024659",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1466-01-01",
+   "alanlar": [],
+   "eski_t": "1466-01-01"
+  },
+  {
+   "kimlik": "m-024671",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1467-01-01",
+   "alanlar": [],
+   "eski_t": "1467-01-01"
+  },
+  {
+   "kimlik": "m-029715",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1943-09-08",
+   "alanlar": [],
+   "eski_t": "1943-09-08"
+  },
+  {
+   "kimlik": "m-028152",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1881-01-01",
+   "alanlar": [],
+   "eski_t": "1881-01-01"
+  },
+  {
+   "kimlik": "m-028753",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1908-01-01",
+   "alanlar": [],
+   "eski_t": "1908-01-01"
+  },
+  {
+   "kimlik": "m-028822",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1912-09-04",
+   "alanlar": [],
+   "eski_t": "1912-09-04"
+  },
+  {
+   "kimlik": "m-024476",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1432-01-01",
+   "alanlar": [],
+   "eski_t": "1432-01-01"
+  },
+  {
+   "kimlik": "m-027031",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1815-11-05",
+   "alanlar": [],
+   "eski_t": "1815-11-05"
+  },
+  {
+   "kimlik": "m-023741",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1318-01-01",
+   "alanlar": [],
+   "eski_t": "1318-01-01"
+  },
+  {
+   "kimlik": "m-025380",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1580-03-18",
+   "alanlar": [],
+   "eski_t": "1580-03-18"
+  },
+  {
+   "kimlik": "m-028171",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1882-01-01",
+   "alanlar": [],
+   "eski_t": "1882-01-01"
+  },
+  {
+   "kimlik": "m-028648",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1902-01-01",
+   "alanlar": [],
+   "eski_t": "1902-01-01"
+  },
+  {
+   "kimlik": "m-024092",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1377-01-01",
+   "alanlar": [],
+   "eski_t": "1377-01-01"
+  },
+  {
+   "kimlik": "m-024201",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1391-01-01",
+   "alanlar": [],
+   "eski_t": "1391-01-01"
+  },
+  {
+   "kimlik": "m-024382",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1428-01-01",
+   "alanlar": [],
+   "eski_t": "1428-01-01"
+  },
+  {
+   "kimlik": "m-024537",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1448-01-01",
+   "alanlar": [],
+   "eski_t": "1448-01-01"
+  },
+  {
+   "kimlik": "m-024632",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1461-11-01",
+   "alanlar": [],
+   "eski_t": "1461-11-01"
+  },
+  {
+   "kimlik": "m-024641",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1463-06-01",
+   "alanlar": [],
+   "eski_t": "1463-06-01"
+  },
+  {
+   "kimlik": "m-028758",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1908-10-05",
+   "alanlar": [],
+   "eski_t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-028823",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1912-10-18",
+   "alanlar": [],
+   "eski_t": "1912-10-18"
+  },
+  {
+   "kimlik": "m-028100",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1878-07-13",
+   "alanlar": [],
+   "eski_t": "1878-07-13"
+  },
+  {
+   "kimlik": "m-028115",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1879-01-01",
+   "alanlar": [],
+   "eski_t": "1879-01-01"
+  },
+  {
+   "kimlik": "m-028247",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1885-09-18",
+   "alanlar": [],
+   "eski_t": "1885-09-18"
+  },
+  {
+   "kimlik": "m-028264",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1886-03-03",
+   "alanlar": [],
+   "eski_t": "1886-03-03"
+  },
+  {
+   "kimlik": "m-028759",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1908-10-05",
+   "alanlar": [],
+   "eski_t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-029223",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1920-09-08",
+   "alanlar": [],
+   "eski_t": "1920-09-08"
+  },
+  {
+   "kimlik": "m-031857",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1996-01-15",
+   "alanlar": [],
+   "eski_t": "1996-01-15"
+  },
+  {
+   "kimlik": "m-031923",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1998-01-15",
+   "alanlar": [],
+   "eski_t": "1998-01-15"
+  },
+  {
+   "kimlik": "m-024402",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1417-01-01",
+   "alanlar": [],
+   "eski_t": "1417-01-01"
+  },
+  {
+   "kimlik": "m-024048",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1366-01-01",
+   "alanlar": [],
+   "eski_t": "1366-01-01"
+  },
+  {
+   "kimlik": "m-024367",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1411-01-01",
+   "alanlar": [],
+   "eski_t": "1411-01-01"
+  },
+  {
+   "kimlik": "m-024377",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1413-01-01",
+   "alanlar": [],
+   "eski_t": "1413-01-01"
+  },
+  {
+   "kimlik": "m-024379",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1413-07-05",
+   "alanlar": [],
+   "eski_t": "1413-07-05"
+  },
+  {
+   "kimlik": "m-024360",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1410-02-13",
+   "alanlar": [],
+   "eski_t": "1410-02-13"
+  },
+  {
+   "kimlik": "m-024361",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1410-06-15",
+   "alanlar": [],
+   "eski_t": "1410-06-15"
+  },
+  {
+   "kimlik": "m-024369",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1411-02-17",
+   "alanlar": [],
+   "eski_t": "1411-02-17"
+  },
+  {
+   "kimlik": "m-029380",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1924-01-27",
+   "alanlar": [],
+   "eski_t": "1924-01-27"
+  },
+  {
+   "kimlik": "m-024586",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1453-05-29",
+   "alanlar": [],
+   "eski_t": "1453-05-29"
+  },
+  {
+   "kimlik": "m-031591",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1991-11-18",
+   "alanlar": [],
+   "eski_t": "1991-11-18"
+  },
+  {
+   "kimlik": "m-027270",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1831-04-21",
+   "alanlar": [],
+   "eski_t": "1831-04-21"
+  },
+  {
+   "kimlik": "m-029719",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1943-09-12",
+   "alanlar": [],
+   "eski_t": "1943-09-12"
+  },
+  {
+   "kimlik": "m-200230",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1923-10-02",
+   "alanlar": [],
+   "eski_t": "1923-10-02"
+  },
+  {
+   "kimlik": "m-027689",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1858-05-13",
+   "alanlar": [],
+   "eski_t": "1858-05-13"
+  },
+  {
+   "kimlik": "m-028105",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1878-07-13",
+   "alanlar": [],
+   "eski_t": "1878-07-13"
+  },
+  {
+   "kimlik": "m-029047",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-11-26",
+   "alanlar": [],
+   "eski_t": "1918-11-26"
+  },
+  {
+   "kimlik": "m-024005",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1357-01-01",
+   "alanlar": [],
+   "eski_t": "1357-01-01"
+  },
+  {
+   "kimlik": "m-031574",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1991-09-22",
+   "alanlar": [],
+   "eski_t": "1991-09-22"
+  },
+  {
+   "kimlik": "m-024541",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1449-01-01",
+   "alanlar": [],
+   "eski_t": "1449-01-01"
+  },
+  {
+   "kimlik": "m-024583",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1453-01-01",
+   "alanlar": [],
+   "eski_t": "1453-01-01"
+  },
+  {
+   "kimlik": "m-024623",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1460-05-30",
+   "alanlar": [],
+   "eski_t": "1460-05-30"
+  },
+  {
+   "kimlik": "m-025136",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1537-01-01",
+   "alanlar": [],
+   "eski_t": "1537-01-01"
+  },
+  {
+   "kimlik": "m-028161",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1881-03-26",
+   "alanlar": [],
+   "eski_t": "1881-03-26"
+  },
+  {
+   "kimlik": "m-029056",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-12-01",
+   "alanlar": [],
+   "eski_t": "1918-12-01"
+  },
+  {
+   "kimlik": "m-029643",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1940-08-30",
+   "alanlar": [],
+   "eski_t": "1940-08-30"
+  },
+  {
+   "kimlik": "m-025302",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1566-04-14",
+   "alanlar": [],
+   "eski_t": "1566-04-14"
+  },
+  {
+   "kimlik": "m-039573",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-10-29",
+   "alanlar": [],
+   "eski_t": "1918-10-29"
+  },
+  {
+   "kimlik": "m-026177",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1739-09-18",
+   "alanlar": [],
+   "eski_t": "1739-09-18"
+  },
+  {
+   "kimlik": "m-028318",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1889-03-06",
+   "alanlar": [],
+   "eski_t": "1889-03-06"
+  },
+  {
+   "kimlik": "m-028679",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1903-06-11",
+   "alanlar": [],
+   "eski_t": "1903-06-11"
+  },
+  {
+   "kimlik": "m-029059",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-12-01",
+   "alanlar": [],
+   "eski_t": "1918-12-01"
+  },
+  {
+   "kimlik": "m-029673",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1941-08-29",
+   "alanlar": [],
+   "eski_t": "1941-08-29"
+  },
+  {
+   "kimlik": "m-023920",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1346-04-16",
+   "alanlar": [],
+   "eski_t": "1346-04-16"
+  },
+  {
+   "kimlik": "m-023996",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1355-12-20",
+   "alanlar": [],
+   "eski_t": "1355-12-20"
+  },
+  {
+   "kimlik": "m-024079",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1371-09-26",
+   "alanlar": [],
+   "eski_t": "1371-09-26"
+  },
+  {
+   "kimlik": "m-024192",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1389-06-15",
+   "alanlar": [],
+   "eski_t": "1389-06-15"
+  },
+  {
+   "kimlik": "m-024291",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1402-01-01",
+   "alanlar": [],
+   "eski_t": "1402-01-01"
+  },
+  {
+   "kimlik": "m-026784",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1804-02-14",
+   "alanlar": [],
+   "eski_t": "1804-02-14"
+  },
+  {
+   "kimlik": "m-027018",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1815-04-23",
+   "alanlar": [],
+   "eski_t": "1815-04-23"
+  },
+  {
+   "kimlik": "m-027256",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1830-10-17",
+   "alanlar": [],
+   "eski_t": "1830-10-17"
+  },
+  {
+   "kimlik": "m-028104",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1878-07-13",
+   "alanlar": [],
+   "eski_t": "1878-07-13"
+  },
+  {
+   "kimlik": "m-028176",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1882-03-06",
+   "alanlar": [],
+   "eski_t": "1882-03-06"
+  },
+  {
+   "kimlik": "m-024503",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1439-08-27",
+   "alanlar": [],
+   "eski_t": "1439-08-27"
+  },
+  {
+   "kimlik": "m-024529",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1444-08-15",
+   "alanlar": [],
+   "eski_t": "1444-08-15"
+  },
+  {
+   "kimlik": "m-024617",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1459-06-20",
+   "alanlar": [],
+   "eski_t": "1459-06-20"
+  },
+  {
+   "kimlik": "m-031601",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1991-12-19",
+   "alanlar": [],
+   "eski_t": "1991-12-19"
+  },
+  {
+   "kimlik": "m-031833",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1995-08-07",
+   "alanlar": [],
+   "eski_t": "1995-08-07"
+  },
+  {
+   "kimlik": "m-024027",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1363-01-01",
+   "alanlar": [],
+   "eski_t": "1363-01-01"
+  },
+  {
+   "kimlik": "m-024206",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1392-01-01",
+   "alanlar": [],
+   "eski_t": "1392-01-01"
+  },
+  {
+   "kimlik": "m-031648",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1992-04-27",
+   "alanlar": [],
+   "eski_t": "1992-04-27"
+  },
+  {
+   "kimlik": "m-027245",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1830-02-03",
+   "alanlar": [],
+   "eski_t": "1830-02-03"
+  },
+  {
+   "kimlik": "m-028538",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1897-04-17",
+   "alanlar": [],
+   "eski_t": "1897-04-17"
+  },
+  {
+   "kimlik": "m-028830",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1912-11-08",
+   "alanlar": [],
+   "eski_t": "1912-11-08"
+  },
+  {
+   "kimlik": "m-029119",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1919-05-15",
+   "alanlar": [],
+   "eski_t": "1919-05-15"
+  },
+  {
+   "kimlik": "m-029970",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1947-12-24",
+   "alanlar": [],
+   "eski_t": "1947-12-24"
+  },
+  {
+   "kimlik": "m-030085",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1949-08-28",
+   "alanlar": [],
+   "eski_t": "1949-08-28"
+  },
+  {
+   "kimlik": "m-023997",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1356-01-01",
+   "alanlar": [],
+   "eski_t": "1356-01-01"
+  },
+  {
+   "kimlik": "m-024149",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1385-01-01",
+   "alanlar": [],
+   "eski_t": "1385-01-01"
+  },
+  {
+   "kimlik": "m-024421",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1421-01-01",
+   "alanlar": [],
+   "eski_t": "1421-01-01"
+  },
+  {
+   "kimlik": "m-024771",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1482-01-01",
+   "alanlar": [],
+   "eski_t": "1482-01-01"
+  },
+  {
+   "kimlik": "m-029014",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-11-01",
+   "alanlar": [],
+   "eski_t": "1918-11-01"
+  },
+  {
+   "kimlik": "m-029609",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1939-09-01",
+   "alanlar": [],
+   "eski_t": "1939-09-01"
+  },
+  {
+   "kimlik": "m-029044",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-11-19",
+   "alanlar": [],
+   "eski_t": "1918-11-19"
+  },
+  {
+   "kimlik": "m-029484",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1934-03-12",
+   "alanlar": [],
+   "eski_t": "1934-03-12"
+  },
+  {
+   "kimlik": "m-023660",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1301-01-01",
+   "alanlar": [],
+   "eski_t": "1301-01-01"
+  },
+  {
+   "kimlik": "m-027022",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1815-06-09",
+   "alanlar": [],
+   "eski_t": "1815-06-09"
+  },
+  {
+   "kimlik": "m-027274",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1831-09-08",
+   "alanlar": [],
+   "eski_t": "1831-09-08"
+  },
+  {
+   "kimlik": "m-027781",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1863-01-22",
+   "alanlar": [],
+   "eski_t": "1863-01-22"
+  },
+  {
+   "kimlik": "m-027481",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1846-02-20",
+   "alanlar": [],
+   "eski_t": "1846-02-20"
+  },
+  {
+   "kimlik": "m-025723",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1649-08-18",
+   "alanlar": [],
+   "eski_t": "1649-08-18"
+  },
+  {
+   "kimlik": "m-025970",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1699-01-26",
+   "alanlar": [],
+   "eski_t": "1699-01-26"
+  },
+  {
+   "kimlik": "m-029042",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-11-18",
+   "alanlar": [],
+   "eski_t": "1918-11-18"
+  },
+  {
+   "kimlik": "m-029488",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1934-05-15",
+   "alanlar": [],
+   "eski_t": "1934-05-15"
+  },
+  {
+   "kimlik": "m-028972",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-02-16",
+   "alanlar": [],
+   "eski_t": "1918-02-16"
+  },
+  {
+   "kimlik": "m-023736",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1316-01-01",
+   "alanlar": [],
+   "eski_t": "1316-01-01"
+  },
+  {
+   "kimlik": "m-024025",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1362-01-01",
+   "alanlar": [],
+   "eski_t": "1362-01-01"
+  },
+  {
+   "kimlik": "m-023917",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1346-01-01",
+   "alanlar": [],
+   "eski_t": "1346-01-01"
+  },
+  {
+   "kimlik": "m-024742",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1478-01-15",
+   "alanlar": [],
+   "eski_t": "1478-01-15"
+  },
+  {
+   "kimlik": "m-024757",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1480-11-11",
+   "alanlar": [],
+   "eski_t": "1480-11-11"
+  },
+  {
+   "kimlik": "m-025022",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1521-01-01",
+   "alanlar": [],
+   "eski_t": "1521-01-01"
+  },
+  {
+   "kimlik": "m-023874",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1341-01-01",
+   "alanlar": [],
+   "eski_t": "1341-01-01"
+  },
+  {
+   "kimlik": "m-029669",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1941-07-28",
+   "alanlar": [],
+   "eski_t": "1941-07-28"
+  },
+  {
+   "kimlik": "m-029025",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-11-11",
+   "alanlar": [],
+   "eski_t": "1918-11-11"
+  },
+  {
+   "kimlik": "m-029138",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1919-07-17",
+   "alanlar": [],
+   "eski_t": "1919-07-17"
+  },
+  {
+   "kimlik": "m-029234",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1920-10-12",
+   "alanlar": [],
+   "eski_t": "1920-10-12"
+  },
+  {
+   "kimlik": "m-029246",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1920-11-15",
+   "alanlar": [],
+   "eski_t": "1920-11-15"
+  },
+  {
+   "kimlik": "m-029322",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1922-03-24",
+   "alanlar": [],
+   "eski_t": "1922-03-24"
+  },
+  {
+   "kimlik": "m-023728",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1314-01-01",
+   "alanlar": [],
+   "eski_t": "1314-01-01"
+  },
+  {
+   "kimlik": "m-023814",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1333-04-25",
+   "alanlar": [],
+   "eski_t": "1333-04-25"
+  },
+  {
+   "kimlik": "m-023868",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1340-04-07",
+   "alanlar": [],
+   "eski_t": "1340-04-07"
+  },
+  {
+   "kimlik": "m-024069",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1370-11-05",
+   "alanlar": [],
+   "eski_t": "1370-11-05"
+  },
+  {
+   "kimlik": "m-024362",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1410-07-15",
+   "alanlar": [],
+   "eski_t": "1410-07-15"
+  },
+  {
+   "kimlik": "m-025062",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1526-01-01",
+   "alanlar": [],
+   "eski_t": "1526-01-01"
+  },
+  {
+   "kimlik": "m-025277",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1561-11-28",
+   "alanlar": [],
+   "eski_t": "1561-11-28"
+  },
+  {
+   "kimlik": "m-025324",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1569-07-01",
+   "alanlar": [],
+   "eski_t": "1569-07-01"
+  },
+  {
+   "kimlik": "m-031468",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1989-12-31",
+   "alanlar": [],
+   "eski_t": "1989-12-31"
+  },
+  {
+   "kimlik": "m-023689",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1307-01-01",
+   "alanlar": [],
+   "eski_t": "1307-01-01"
+  },
+  {
+   "kimlik": "m-023930",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1348-01-01",
+   "alanlar": [],
+   "eski_t": "1348-01-01"
+  },
+  {
+   "kimlik": "m-024932",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1510-01-13",
+   "alanlar": [],
+   "eski_t": "1510-01-13"
+  },
+  {
+   "kimlik": "m-024714",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1474-01-01",
+   "alanlar": [],
+   "eski_t": "1474-01-01"
+  },
+  {
+   "kimlik": "m-025254",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1556-01-01",
+   "alanlar": [],
+   "eski_t": "1556-01-01"
+  },
+  {
+   "kimlik": "m-026398",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1774-07-21",
+   "alanlar": [],
+   "eski_t": "1774-07-21"
+  },
+  {
+   "kimlik": "m-027230",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1829-09-14",
+   "alanlar": [],
+   "eski_t": "1829-09-14"
+  },
+  {
+   "kimlik": "m-028081",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1877-04-24",
+   "alanlar": [],
+   "eski_t": "1877-04-24"
+  },
+  {
+   "kimlik": "m-028938",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1917-03-15",
+   "alanlar": [],
+   "eski_t": "1917-03-15"
+  },
+  {
+   "kimlik": "m-031737",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1993-10-04",
+   "alanlar": [],
+   "eski_t": "1993-10-04"
+  },
+  {
+   "kimlik": "m-031808",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1994-12-11",
+   "alanlar": [],
+   "eski_t": "1994-12-11"
+  },
+  {
+   "kimlik": "m-032014",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1999-12-31",
+   "alanlar": [],
+   "eski_t": "1999-12-31"
+  },
+  {
+   "kimlik": "m-028951",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1917-11-07",
+   "alanlar": [],
+   "eski_t": "1917-11-07"
+  },
+  {
+   "kimlik": "m-029222",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1920-09-02",
+   "alanlar": [],
+   "eski_t": "1920-09-02"
+  },
+  {
+   "kimlik": "m-029350",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1922-12-30",
+   "alanlar": [],
+   "eski_t": "1922-12-30"
+  },
+  {
+   "kimlik": "m-024724",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1475-12-01",
+   "alanlar": [],
+   "eski_t": "1475-12-01"
+  },
+  {
+   "kimlik": "m-031501",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1990-09-02",
+   "alanlar": [],
+   "eski_t": "1990-09-02"
+  },
+  {
+   "kimlik": "m-023743",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1318-01-01",
+   "alanlar": [],
+   "eski_t": "1318-01-01"
+  },
+  {
+   "kimlik": "m-023783",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1327-01-01",
+   "alanlar": [],
+   "eski_t": "1327-01-01"
+  },
+  {
+   "kimlik": "m-024789",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1485-09-12",
+   "alanlar": [],
+   "eski_t": "1485-09-12"
+  },
+  {
+   "kimlik": "m-028984",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-04-29",
+   "alanlar": [],
+   "eski_t": "1918-04-29"
+  },
+  {
+   "kimlik": "m-029063",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-12-14",
+   "alanlar": [],
+   "eski_t": "1918-12-14"
+  },
+  {
+   "kimlik": "m-028952",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1917-11-20",
+   "alanlar": [],
+   "eski_t": "1917-11-20"
+  },
+  {
+   "kimlik": "m-028971",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1918-02-09",
+   "alanlar": [],
+   "eski_t": "1918-02-09"
+  },
+  {
+   "kimlik": "m-007917",
+   "dosya": "data/kronoloji_bizans.js",
+   "silindi": true,
+   "t": "1303-09-01",
+   "alanlar": [],
+   "eski_t": "1303-09-01"
+  },
+  {
+   "kimlik": "m-008794",
+   "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
+   "t": "1382-01-01",
+   "alanlar": [],
+   "eski_t": "1382-01-01"
+  },
+  {
+   "kimlik": "m-008920",
+   "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
+   "t": "1390-06-01",
+   "alanlar": [],
+   "eski_t": "1390-06-01"
+  },
+  {
+   "kimlik": "m-016901",
+   "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
+   "t": "1913-03-26",
+   "alanlar": [],
+   "eski_t": "1913-03-26"
+  },
+  {
+   "kimlik": "m-016911",
+   "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
+   "t": "1913-05-30",
+   "alanlar": [],
+   "eski_t": "1913-05-30"
+  },
+  {
+   "kimlik": "m-016924",
+   "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
+   "t": "1913-08-10",
+   "alanlar": [],
+   "eski_t": "1913-08-10"
+  },
+  {
+   "kimlik": "m-017345",
+   "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
+   "t": "1918-10-03",
+   "alanlar": [],
+   "eski_t": "1918-10-03"
+  },
+  {
+   "kimlik": "m-015123",
+   "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
+   "t": "1831-10-01",
+   "alanlar": [],
+   "eski_t": "1831-10-01"
+  },
+  {
+   "kimlik": "m-016904",
+   "dosya": "data/kronoloji_cok_karadag.js",
+   "silindi": true,
+   "t": "1913-05-14",
+   "alanlar": [],
+   "eski_t": "1913-05-14"
+  },
+  {
+   "kimlik": "m-008988",
+   "dosya": "data/kronoloji_cok_yunanistan.js",
+   "silindi": true,
+   "t": "1395-01-01",
+   "alanlar": [],
+   "eski_t": "1395-01-01"
+  },
+  {
+   "kimlik": "m-032560",
+   "dosya": "data/kronoloji_cok_roma_r5_mora.js",
+   "silindi": true,
+   "t": "1432-01-01",
+   "alanlar": [],
+   "eski_t": "1432-01-01"
+  },
+  {
+   "kimlik": "m-011452",
+   "dosya": "data/kronoloji_naksa_dukaligi.js",
+   "silindi": true,
+   "t": "1566-01-01",
+   "alanlar": [],
+   "eski_t": "1566-01-01"
+  },
+  {
+   "kimlik": "m-008360",
+   "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+   "silindi": true,
+   "t": "1344-10-28",
+   "alanlar": [],
+   "eski_t": "1344-10-28"
+  },
+  {
+   "kimlik": "m-010885",
+   "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+   "silindi": true,
+   "t": "1530-03-24",
+   "alanlar": [],
+   "eski_t": "1530-03-24"
+  },
+  {
+   "kimlik": "m-011202",
+   "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+   "silindi": true,
+   "t": "1551-08-15",
+   "alanlar": [],
+   "eski_t": "1551-08-15"
+  },
+  {
+   "kimlik": "m-014341",
+   "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+   "silindi": true,
+   "t": "1798-06-12",
+   "alanlar": [],
+   "eski_t": "1798-06-12"
+  },
+  {
+   "kimlik": "m-016244",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "silindi": true,
+   "t": "1882-03-06",
+   "alanlar": [],
+   "eski_t": "1882-03-06"
+  },
+  {
+   "kimlik": "m-017491",
+   "dosya": "data/kronoloji_cok_sirbistan.js",
+   "silindi": true,
+   "t": "1919-08-12",
+   "alanlar": [],
+   "eski_t": "1919-08-12"
+  },
+  {
+   "kimlik": "m-016944",
+   "dosya": "data/kronoloji_cok_arnavut.js",
+   "silindi": true,
+   "t": "1914-03-31",
+   "alanlar": [],
+   "eski_t": "1914-03-31"
+  },
+  {
+   "kimlik": "m-017506",
+   "dosya": "data/kronoloji_balkan.js",
+   "silindi": true,
+   "t": "1919-11-27",
+   "alanlar": [],
+   "eski_t": "1919-11-27"
+  },
+  {
+   "kimlik": "m-017668",
+   "dosya": "data/kronoloji_cok_habsburg.js",
+   "silindi": true,
+   "t": "1921-11-13",
+   "alanlar": [],
+   "eski_t": "1921-11-13"
+  },
+  {
+   "kimlik": "m-010814",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1526-08-29",
+   "alanlar": [],
+   "eski_t": "1526-08-29"
+  },
+  {
+   "kimlik": "m-012046",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1606-06-23",
+   "alanlar": [],
+   "eski_t": "1606-06-23"
+  },
+  {
+   "kimlik": "m-013096",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1703-01-01",
+   "alanlar": [],
+   "eski_t": "1703-01-01"
+  },
+  {
+   "kimlik": "m-013186",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1711-04-29",
+   "alanlar": [],
+   "eski_t": "1711-04-29"
+  },
+  {
+   "kimlik": "m-013849",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1772-01-01",
+   "alanlar": [],
+   "eski_t": "1772-01-01"
+  },
+  {
+   "kimlik": "m-014324",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1797-10-17",
+   "alanlar": [],
+   "eski_t": "1797-10-17"
+  },
+  {
+   "kimlik": "m-015475",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1849-04-14",
+   "alanlar": [],
+   "eski_t": "1849-04-14"
+  },
+  {
+   "kimlik": "m-015487",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1849-08-13",
+   "alanlar": [],
+   "eski_t": "1849-08-13"
+  },
+  {
+   "kimlik": "m-039062",
+   "dosya": "data/kronoloji_alman_habsburg_ek.js",
+   "silindi": true,
+   "t": "1860-10-20",
+   "alanlar": [],
+   "eski_t": "1860-10-20"
+  },
+  {
+   "kimlik": "m-039065",
+   "dosya": "data/kronoloji_habsburg_a.js",
+   "silindi": true,
+   "t": "1861-02-26",
+   "alanlar": [],
+   "eski_t": "1861-02-26"
+  },
+  {
+   "kimlik": "m-015850",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1866-07-03",
+   "alanlar": [],
+   "eski_t": "1866-07-03"
+  },
+  {
+   "kimlik": "m-015856",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1866-10-03",
+   "alanlar": [],
+   "eski_t": "1866-10-03"
+  },
+  {
+   "kimlik": "m-016197",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1879-10-07",
+   "alanlar": [],
+   "eski_t": "1879-10-07"
+  },
+  {
+   "kimlik": "m-039127",
+   "dosya": "data/kronoloji_alman_habsburg_ek.js",
+   "silindi": true,
+   "t": "1881-06-18",
+   "alanlar": [],
+   "eski_t": "1881-06-18"
+  },
+  {
+   "kimlik": "m-016744",
+   "dosya": "data/kronoloji_habsburg.js",
+   "silindi": true,
+   "t": "1908-10-06",
+   "alanlar": [],
+   "eski_t": "1908-10-06"
+  },
+  {
+   "kimlik": "m-039285",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1945-06-29",
+   "alanlar": [],
+   "eski_t": "1945-06-29"
+  },
+  {
+   "kimlik": "m-039262",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1940-06-28",
+   "alanlar": [],
+   "eski_t": "1940-06-28"
+  },
+  {
+   "kimlik": "m-038537",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "silindi": true,
+   "t": "1328-01-01",
+   "alanlar": [],
+   "eski_t": "1328-01-01"
+  },
+  {
+   "kimlik": "m-038678",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "silindi": true,
+   "t": "1514-07-31",
+   "alanlar": [],
+   "eski_t": "1514-07-31"
+  },
+  {
+   "kimlik": "m-038699",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "silindi": true,
+   "t": "1522-09-14",
+   "alanlar": [],
+   "eski_t": "1522-09-14"
+  },
+  {
+   "kimlik": "m-038540",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "silindi": true,
+   "t": "1340-04-07",
+   "alanlar": [],
+   "eski_t": "1340-04-07"
+  },
+  {
+   "kimlik": "m-038542",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "silindi": true,
+   "t": "1349-01-01",
+   "alanlar": [],
+   "eski_t": "1349-01-01"
+  },
+  {
+   "kimlik": "m-038558",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "silindi": true,
+   "t": "1385-08-14",
+   "alanlar": [],
+   "eski_t": "1385-08-14"
+  },
+  {
+   "kimlik": "m-038572",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "silindi": true,
+   "t": "1413-10-02",
+   "alanlar": [],
+   "eski_t": "1413-10-02"
+  },
+  {
+   "kimlik": "m-011740",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "silindi": true,
+   "t": "1584-03-28",
+   "alanlar": [],
+   "eski_t": "1584-03-28"
+  },
+  {
+   "kimlik": "m-012173",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1618-12-11",
+   "alanlar": [],
+   "eski_t": "1618-12-11"
+  },
+  {
+   "kimlik": "m-012559",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1654-01-18",
+   "alanlar": [],
+   "eski_t": "1654-01-18"
+  },
+  {
+   "kimlik": "m-012937",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1689-09-06",
+   "alanlar": [],
+   "eski_t": "1689-09-06"
+  },
+  {
+   "kimlik": "m-013104",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1703-05-27",
+   "alanlar": [],
+   "eski_t": "1703-05-27"
+  },
+  {
+   "kimlik": "m-013319",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1721-09-10",
+   "alanlar": [],
+   "eski_t": "1721-09-10"
+  },
+  {
+   "kimlik": "m-013823",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "silindi": true,
+   "t": "1770-01-01",
+   "alanlar": [],
+   "eski_t": "1770-01-01"
+  },
+  {
+   "kimlik": "m-013856",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1772-08-05",
+   "alanlar": [],
+   "eski_t": "1772-08-05"
+  },
+  {
+   "kimlik": "m-014269",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1795-10-24",
+   "alanlar": [],
+   "eski_t": "1795-10-24"
+  },
+  {
+   "kimlik": "m-014296",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "silindi": true,
+   "t": "1796-11-17",
+   "alanlar": [],
+   "eski_t": "1796-11-17"
+  },
+  {
+   "kimlik": "m-015590",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "silindi": true,
+   "t": "1855-03-02",
+   "alanlar": [],
+   "eski_t": "1855-03-02"
+  },
+  {
+   "kimlik": "m-016039",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1873-08-24",
+   "alanlar": [],
+   "eski_t": "1873-08-24"
+  },
+  {
+   "kimlik": "m-016087",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1876-03-02",
+   "alanlar": [],
+   "eski_t": "1876-03-02"
+  },
+  {
+   "kimlik": "m-016219",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "silindi": true,
+   "t": "1881-03-13",
+   "alanlar": [],
+   "eski_t": "1881-03-13"
+  },
+  {
+   "kimlik": "m-016470",
+   "dosya": "data/kronoloji_rusya.js",
+   "silindi": true,
+   "t": "1894-01-04",
+   "alanlar": [],
+   "eski_t": "1894-01-04"
+  },
+  {
+   "kimlik": "m-016483",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "silindi": true,
+   "t": "1894-11-01",
+   "alanlar": [],
+   "eski_t": "1894-11-01"
+  },
+  {
+   "kimlik": "m-039213",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1918-11-13",
+   "alanlar": [],
+   "eski_t": "1918-11-13"
+  },
+  {
+   "kimlik": "m-039223",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1921-02-25",
+   "alanlar": [],
+   "eski_t": "1921-02-25"
+  },
+  {
+   "kimlik": "m-039224",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1921-03-16",
+   "alanlar": [],
+   "eski_t": "1921-03-16"
+  },
+  {
+   "kimlik": "m-039227",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1921-10-13",
+   "alanlar": [],
+   "eski_t": "1921-10-13"
+  },
+  {
+   "kimlik": "m-039245",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1936-12-05",
+   "alanlar": [],
+   "eski_t": "1936-12-05"
+  },
+  {
+   "kimlik": "m-039247",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1939-08-23",
+   "alanlar": [],
+   "eski_t": "1939-08-23"
+  },
+  {
+   "kimlik": "m-039251",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1939-09-17",
+   "alanlar": [],
+   "eski_t": "1939-09-17"
+  },
+  {
+   "kimlik": "m-039254",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1940-03-12",
+   "alanlar": [],
+   "eski_t": "1940-03-12"
+  },
+  {
+   "kimlik": "m-039265",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1941-06-22",
+   "alanlar": [],
+   "eski_t": "1941-06-22"
+  },
+  {
+   "kimlik": "m-039288",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1945-08-08",
+   "alanlar": [],
+   "eski_t": "1945-08-08"
+  },
+  {
+   "kimlik": "m-039389",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1990-03-11",
+   "alanlar": [],
+   "eski_t": "1990-03-11"
+  },
+  {
+   "kimlik": "m-039390",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1990-06-12",
+   "alanlar": [],
+   "eski_t": "1990-06-12"
+  },
+  {
+   "kimlik": "m-039392",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "silindi": true,
+   "t": "1991-12-21",
+   "alanlar": [],
+   "eski_t": "1991-12-21"
+  },
+  {
+   "kimlik": "m-010124",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1482-03-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Cesur Charles'ın kızı ve varisi Burgonya Düşesi Marie 27 Mart 1482'de at kazasında öldü. Oğlu Philip, babası ve naibi Habsburglu Maximilian'ın vesayetinde Alçak Ülkeler'in başına geçti ve Burgonya Hollandası Habsburg mirasına girdi. Güney Alçak Ülkeler ve Lüksemburg da aynı mirasa girdi (1516'dan itibaren İspanya tacı). Bu olayda ilgili yerleşimler: Amsterdam, Rotterdam, Leiden, Delft, Middelburg, Brüksel, Anvers (Antwerpen), Gent, Brüj (Brugge), Ypres, Namur, Mons, Lüksemburg, Arlon, Bastogne, Neufchâteau (Belçika), Virton, Wiltz, Clervaux, St. Vith (Sankt Vith), Leuven, 's-Hertogenbosch, Breda, Lahey (Den Haag), Eupen."
+  },
+  {
+   "kimlik": "m-016978",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1914-08-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Liège kuşatması sürerken Belçika sahra ordusu adım adım kuzeye, müstahkem Anvers'e çekildi; kral ve hükümet de oraya geçti. Açık şehir ilan edilen Brüksel 20 Ağustos 1914'te savaşmadan Alman ordusunun eline düştü. Hükümet sonra Le Havre'a taşındı. Bu olayda ilgili yerleşimler: Brüksel."
+  },
+  {
+   "kimlik": "m-017003",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1914-10-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Birinci Dünya Savaşı'nda Japon donanması Jaluit'i 3, Yap ve Ponape'yi 7, Truk'u 12, Saipan'ı 14 Ekim 1914'te işgal etti; Tinian aynı harekâtta alındı, adaya özel gün bulunamadı. Saipan'ın alınmasıyla Alman Mikronezyası'nın işgali tamamlandı."
+  },
+  {
+   "kimlik": "m-017228",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1917-09-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ludendorff, Rusya'yı savaştan çıkarmak için topçusunu kuzeye kaydırıp Riga'ya taarruz emri verdi. Almanlar 1 Eylül 1917'de yoğun gaz ve yüksek infilaklı mermi bombardımanıyla saldırdı; General von Hutier'in 8. Ordusu Daugava'yı aşıp iki gün sonra şehri aldı. Saldırıyı öngören General Klembovski 12. Ordu'yu haftalar önce çekmiş, Riga'da küçük bir kuvvet bırakmıştı. Şehir Kasım 1918'e dek Alman denetiminde kaldı; Letonya bağımsızlığını bu işgal altında ilan etti (18 Kasım 1918)."
+  },
+  {
+   "kimlik": "m-017427",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1918-12-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Paderewski'nin Poznan'a gelişinin ve yaptığı konuşmanın ardından Polonya Askerî Örgütü üyeleri Alman garnizonuna karşı ayaklandı. Ocak 1919'un ilk iki haftasında Poznan eyaletinin büyük bölümü ayaklanmacıların eline geçti; 1919 Versay Antlaşması bu kazanımları Polonya'ya bıraktı."
+  },
+  {
+   "kimlik": "m-017695",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1922-06-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1921 plebisiti ve Üçüncü Silezya Ayaklanması'ndan sonra Milletler Cemiyeti kararına dayanan ve Büyükelçiler Konferansı'nın çizdiği paylaşım yürürlüğe girdi; General Szeptycki komutasındaki Polonya birlikleri eski sınırı geçerek Katowice'ye girdi. Katowice Silezya voyvodalığının merkezi oldu."
+  },
+  {
+   "kimlik": "m-018018",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1938-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "29 Eylül 1938'de Münih'te imzalanan antlaşmayla Çekoslovakya'nın Almanca konuşulan sınır bölgeleri Almanya'ya bırakıldı. Alman birlikleri işgale 1 Ekim'de başladı: işaretli dört bölge 1-7 Ekim arasında, kalan bölgeler 10 Ekim'e kadar işgal edildi. Broumov ve Jeseník bu tarihten 1945'e dek Reich toprağıydı; 1939 Mart'ında kurulan Bohemya-Moravya Protektorası'na bağlanmadılar. Çekoslovakya bu kayıpla sınır tahkimatını ve sanayisinin önemli bir kısmını yitirdi."
+  },
+  {
+   "kimlik": "m-039266",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "t": "1941-12-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kızıl Ordu Moskova'nın yakınına kadar gelen Alman ordusunu geri attı; Blitzkrieg doğuda ilk büyük başarısızlığını yaşadı. Almanya'nın Sovyetler Birliği'ni 1941'de tek seferde yenme planı böylece çöktü."
+  },
+  {
+   "kimlik": "m-034628",
+   "dosya": "data/kronoloji_alman_1945_2000.js",
+   "t": "1990-09-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Moskova'daki Hotel Oktyabrskaya'da iki Alman devletinin (Lothar de Maizière, Hans-Dietrich Genscher) ve dört müttefik gücün (Şevardnadze, Baker, Hurd, Dumas) dışişleri bakanları, Almanya'ya ilişkin nihai düzenleme antlaşmasını imzaladı. Antlaşma müttefiklerin Berlin ve Almanya üzerindeki haklarını sona erdirdi; yürürlüğü 15 Mart 1991'e öngörülmüştü. Belge, birleşik Almanya'nın dış sınırını ve egemenlik rejimini de belirledi."
+  },
+  {
+   "kimlik": "m-018576",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-05-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Parlamenter Konsey, Temel Yasa'yı (Grundgesetz) 23 Mayıs 1949'da Bonn'da ilan etti ve ABD, Britanya, Fransa işgal bölgeleri üzerinde Federal Almanya Cumhuriyeti doğdu; Occupation Statute ile yetkiler kademeli devredildi. Sovyet bölgesindeki Dresden, Leipzig, Magdeburg, Rostock gibi yerler (7 Ekim 1949'da DDR) bu devre dahil değildir; zincirdeki geniş yerler listesi kaba kapsamdır. Temel Yasa'nın ilanıyla Hamburg, Bremen, Kiel, Hannover, Düsseldorf, Mainz, Nürnberg, Stuttgart ve öteki Batı işgal bölgesi şehirleri Federal Almanya Cumhuriyeti'ne geçti."
+  },
+  {
+   "kimlik": "m-017820",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1927-07-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Schattendorf davasındaki beraat kararı Viyana'da kitlesel gösterilere yol açtı; göstericiler Adalet Sarayı'nı ateşe verdi, polis ateş açtı ve 89 kişi öldü. Olay Avusturya'da sosyal demokratlarla sağ kamp arasındaki kutuplaşmayı keskinleştirdi."
+  },
+  {
+   "kimlik": "m-017893",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1933-03-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Bir oylamadaki usul hatası üzerine Millî Meclis'in üç başkanı da istifa etti ve oturum kesildi. Başbakan Dollfuss oturumun yeniden toplanmasını polisle engelleyerek parlamentosuz, kararnameyle yönetime geçti; Birinci Cumhuriyet diktatörlüğe dönüştü. Dollfuss, Meclis Başkanı Renner'in istifasıyla başlayan krizde parlamentonun «kendini devre dışı bıraktığını» öne sürdü ve Birinci Dünya Savaşı'ndan kalma olağanüstü yetki yasasına dayandı."
+  },
+  {
+   "kimlik": "m-038592",
+   "dosya": "data/kronoloji_bohemya_a.js",
+   "t": "1436-07-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Hussitlerin 'compactata'sı (dört Prag maddesinin Basel Konsili'yle uzlaşması) Moravya'daki Iglau'da kral Sigismund ve Hussit temsilcilerince resmen kabul edilip imzalandı. Bohemya'da Ütrakvist kilise yasallaştı, Sigismund kral olarak tanındı. Uzlaşma Hussit savaşlarını bitirdi."
+  },
+  {
+   "kimlik": "m-018251",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1942-05-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Londra'dan gönderilen Çekoslovak paraşütçüler Jozef Gabčík ve Jan Kubiš, Prag'da vekil Reich Protektörü Reinhard Heydrich'in arabasına saldırdı (Anthropoid Harekâtı). Protektora'da hemen sıkıyönetim ilan edildi. Heydrich yarasından gelişen enfeksiyonla 4 Haziran 1942'de öldü; ardından kitlesel tutuklama ve infazlar başladı."
+  },
+  {
+   "kimlik": "m-018473",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-06-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Çekoslovakya ve SSCB 29 Haziran 1945'te Moskova'da Karpat Ukraynası'nın (Transkarpatya) Ukrayna SSC'ye katılmasını öngören antlaşmayı imzaladı. Ungvar ve Munkács (Mukaçevo) böylece Sovyet toprağı oldu; SSCB'nin batı sınırı Macaristan ve Slovakya'ya dayandı."
+  },
+  {
+   "kimlik": "m-010984",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1536-05-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "21 Mayıs 1536 genel meclis oylamasıyla Cenevre Reform'u kabul etti ve zorunlu eğitimi getirdi; şehir bağımsız cumhuriyet olarak Bern'in yanında kaldı ama Konfederasyon üyesi olmadı."
+  },
+  {
+   "kimlik": "m-007684",
+   "dosya": "data/olaylar_avmac_a_1029.js",
+   "t": "1282-12-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "27 Aralık 1282'de Augsburg saray toplantısında Rudolf I. oğulları Albrecht ve Rudolf'u Avusturya ve Steiermark dükalıklarıyla (Krain ve Windische Mark ile) birlikte lenlendirdi. 1276-1282 arası Reich elindeki Avusturya ülkeleri bu günden itibaren Habsburg toprağıdır; Habsburg'un Avusturya'daki yaklaşık 650 yıllık hâkimiyeti başlar. 1 Haziran 1283'teki Rheinfelden düzeniyle Albrecht tek hükümdar kaldı."
+  },
+  {
+   "kimlik": "m-010816",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1526-08-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mohaç ovasında Osmanlı ordusu Macar ordusunu iki saatten kısa sürede bozdu; Kral II. Layoş kaçarken boğuldu. Varissiz ölen kralın Macaristan ve Bohemya tahtları, 1515 Viyana hanedan antlaşmasına dayanarak Avusturya arşidükü Ferdinand'a açıldı; Bohemya Ekim 1526'da, Batı Macaristan Kasım-Aralık 1526'da Ferdinand'ı kral seçti. Aynı gün, üç asır sürecek Osmanlı-Habsburg mücadelesini de başlattı; Avusturya tarihyazımı onu bir Alp arşidüklüğünü Orta Avrupa imparatorluğuna dönüştüren dönüm noktası sayar."
+  },
+  {
+   "kimlik": "m-012048",
+   "dosya": "data/olaylar_avmac_b_1029.js",
+   "t": "1606-06-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Habsburg hükümdarı Bocskai'nin Erdel üzerindeki irsî hakkını ve Kraliyet Macaristanı'nda dört ilin yönetimini tanıdı, Macar soylularının anayasal ve mezhebî ayrıcalıklarını teyit etti. Aynı yılın Kasım ayındaki Zitvatorok Antlaşması bu barışı tamamladı. Habsburg'un Macaristan'da mutlakiyet kurma denemesi bu turda sonuçsuz kaldı."
+  },
+  {
+   "kimlik": "m-013098",
+   "dosya": "data/olaylar_avmac_final_1029.js",
+   "t": "1703-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Türk hâkimiyetinden yeni kurtulmuş Macaristan'ı Viyana'ya sıkıca bağlamak isteyen mutlakiyetçi düzenlemeye karşı ayaklanma çıktı. Rákóczi'nin Brezán bildirisi ve Haziran 1703'te Tamás Esze'nin Kuruc birlikleriyle buluşması savaşı başlattı. İsyancılar 1704'te Viyana'yı tehdit etti, şehir bunun üzerine Linienwall savunma hattını yaptı. Savaş 1711 Szatmár Barışı'yla bitti. Başlangıç günü kaynaklarda 6 Mayıs, 21 Mayıs ve 15 Haziran diye değişir; madde yıl hassasiyetindedir."
+  },
+  {
+   "kimlik": "m-013188",
+   "dosya": "data/olaylar_avmac_b_1029.js",
+   "t": "1711-04-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kuruc ordusunun komutanı Károlyi Sándor ile imparatorluk başkomutanı Pálffy János arasında varılan uzlaşma 1703'ten beri süren Rákóczi ayaklanmasını bitirdi; Macar soylularının ayrıcalıkları ve Erdel'in anayasal varlığı korundu ama ülke fiilen Habsburg hükümdarının idaresine girdi. Osmanlı vasalı Erdel Prensliği'nin 1699'da başlayan Habsburg dönemi böylece kesinleşti. Barış 29 Nisan 1711'de Nagykároly'da imzalandı, 26 Mayıs'ta Viyana'da onaylandı. Habsburg burada Macaristan'ı bastırmak yerine uzlaşarak elinde tuttu; 1867 Uzlaşması da bu geleneğe dayanır."
+  },
+  {
+   "kimlik": "m-013858",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1772-08-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Rusya, Prusya ve Avusturya 5 Ağustos 1772'de Birinci Taksim antlaşmasını imzaladı: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı (Gdańsk ve Toruń hariç; Elbing (Elbląg)), Rusya Livonya'nın Lehistan kısmı ile Beyaz Rusya'yı (Daugavpils, Polotsk, Vitebsk, Mogilev, Gomel) aldı. Lehistan toprağının ve nüfusunun yaklaşık üçte birini yitirdi; sejm paylaşımı baskı altında 30 Eylül 1773'te onayladı. Bu sarsıntı ülkede köklü bir reform hareketini de başlattı. Avusturya'nın payından kurulan Galiçya ve Lodomerya Krallığı, imparatorluğun en kalabalık ve en yoksul eyaletlerinden biri oldu; 1918'e kadar Leh-Rutenya meselesinin merkezinde kaldı."
+  },
+  {
+   "kimlik": "m-014323",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1797-10-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Napolyon Bonapart ile Avusturya temsilcisi Kont Cobenzl arasında 17 Ekim 1797'de imzalanan Campo Formio Antlaşması, bin yıllık Venedik Cumhuriyeti'ni resmen ortadan kaldırdı ve topraklarını paylaştırdı: Adige nehrinin doğusu, İstria ve Dalmaçya kıyısı (Split, Zadar, Şibenik, Kotor dahil) Avusturya'ya bırakıldı, İyon Adaları (Korfu, Kefalonya, Zakynthos, Lefkada, Preveze ve Parga dahil Venedik'in Arnavutluk-Mora kıyısındaki üsleri) ise Fransa'ya geçti. Avusturya ayrıca Alçak Ülkeler'deki (bugünkü Belçika) topraklarını Fransa'ya bıraktı. Habsburg'un ağırlığı böylece Batı Avrupa'dan Adriyatik'e ve Tuna'ya kaydı."
+  },
+  {
+   "kimlik": "m-015477",
+   "dosya": "data/olaylar_avmac_b_1029.js",
+   "t": "1849-04-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Macar Diyeti Büyük Reform Kilisesi'nde Habsburg-Lothringen hanedanının tahttan indirildiğini ve Macaristan'ın bağımsız bir devlet olduğunu ilân etti; Kossuth 'vali-başkan' seçildi. Habsburg monarşisi ilk kez kendi tebaasından birinin resmen ayrıldığını görüyordu."
+  },
+  {
+   "kimlik": "m-015489",
+   "dosya": "data/olaylar_avmac_b_1029.js",
+   "t": "1849-08-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Rus müdahalesiyle çevrilen Görgei, Kossuth'un yetkiyi ona devretmesinin (11 Ağustos) ardından Világos'ta Rus kuvvetlerine teslim oldu; bu, devrimin fiilî sonu sayılır. Kossuth ve yoldaşları Osmanlı'ya sığındı (bkz. 16 Ağustos 1849). Haziran'dan beri Rus desteğiyle yürütülen harekâtın sonunda Macaristan anayasasını yitirdi. Haynau'nun 1850 yazına kadar süren askerî idaresinde çok sayıda idam yapıldı. Viyana'nın kendi tebaasını bastırmak için Rusya'ya muhtaç kalması imparatorluğun zayıflığını gösterdi."
+  },
+  {
+   "kimlik": "m-039063",
+   "dosya": "data/kronoloji_habsburg_a.js",
+   "t": "1860-10-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İmparator Franz Joseph'in 20 Ekim 1860'ta çıkardığı belge monarşide anayasal hükûmet biçimini getirdi; 1861 anayasası ve 1867 Uzlaşması bu zincirin devamıdır."
+  },
+  {
+   "kimlik": "m-015852",
+   "dosya": "data/olaylar_avmac_final_1029.js",
+   "t": "1866-07-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Yedi Hafta Savaşı'nın belirleyici muharebesi; Avusturya'nın Alman Konfederasyonu'ndaki önderliği sona erdi ve 1867 Ausgleich'e giden yol açıldı. Yenilgi Almanya'nın Prusya çevresinde birleşmesinin önünü açtı, Avusturya Tuna havzasına çekildi. Muharebe Franz Joseph'in saltanatının en derin sarsıntısı sayılır."
+  },
+  {
+   "kimlik": "m-016198",
+   "dosya": "data/olaylar_dunya_bolge_1109.js",
+   "t": "1879-10-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Berlin Kongresi'nden sonra Almanya ile Avusturya-Macaristan, Rusya'ya karşı karşılıklı savunma ittifakı kurdu. Andrássy ile Prens Reuss'un imzaladığı gizli antlaşma, 1882'de İtalya'nın katılımıyla Üçlü İttifak'a dönüştü ve 1914'e kadar sürdü. Königgrätz'in galibi böylece Avusturya'nın en yakın müttefiki oldu; ittifak 1914'te savaşa giden blokların ilk halkasıdır."
+  },
+  {
+   "kimlik": "m-016226",
+   "dosya": "data/olaylar_dunya_bolge_1109.js",
+   "t": "1881-06-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Avusturya-Macaristan, Almanya ve Rusya Berlin'de gizli bir antlaşma imzaladı. Taraflar 'Avrupa'daki Türkiye'nin' toprak statükosunun ancak üçünün ortak kararıyla değişebileceğini kabul etti. Boğazların savaş gemilerine kapalılığını ortak ilke saydılar. Ek protokolle Avusturya-Macaristan Bosna-Hersek'i dilediği an ilhak etme hakkını aldı; Bulgaristan ile Doğu Rumeli'nin birleşmesine karşı çıkılmayacağı kararlaştırıldı. Antlaşma üç yıllıktı; 1873'teki ilk ligin yerine geçti, 1884'te yenilendi, 1887'de sona erdi."
+  },
+  {
+   "kimlik": "m-016747",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1908-10-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Avusturya-Macaristan, 1878'den beri işgal ve idaresinde tuttuğu Bosna-Hersek'i Ekim 1908'de ilhak etti; Bosna'nın Sırbistan ve Karadağ ile sınırları böylece doğrudan Avusturya-Macaristan'ın devletlerarası sınırı oldu. Gün TDV'ye göredir (7 Ekim); ilan beyannamesi 5 Ekim tarihli, 6 Ekim'de yayımlandı (5-6 Ekim olarak da verilir) — kaynak: TDV İslâm Ansiklopedisi, 'Bosna-Hersek' (7 Ekim 1908'de resmen A-M toprağı ilân edildi). Bu ilhakla Bosna-Hersek'in tamamı (Bihaç, Bosna Dubiçası, Bosna Novi'si, Bosna Brod'u, Krupa, Bijeljina, Orašje vd.) resmen Avusturya-Macaristan toprağı oldu. İlhak dışarıda devletlerarası antlaşmaları çiğneyen bir adım olarak görüldü; Sırbistan ve Rusya bunu tahrik saydı, savaş tehdidinde bulundu. Saraybosna suikastını hazırlayan örgüt de bu krizin doğurduğu radikalleşmenin ürünüdür."
+  },
+  {
+   "kimlik": "m-017385",
+   "dosya": "data/olaylar_avmac_c_1029.js",
+   "t": "1918-11-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Karl, Avusturya'daki devlet işlerine katılmaktan vazgeçtiğini 11 Kasım 1918'de bildirdi; tahttan açıkça feragat etmedi. Ertesi gün Geçici Millî Meclis cumhuriyet biçimini ilân etti. Macaristan için ayrı bildiri (Eckartsau) 13 Kasım tarihlidir. Savaşın kaybıyla imparatorluk halklarına ayrıldı; 1526'da Mohaç'tan sonra kurulan miras dört yüzyıla yakın bir süre sonra dağıldı."
+  },
+  {
+   "kimlik": "m-014216",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1793-01-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1791'deki 3 Mayıs Anayasası'ndan tedirgin olan Rusya ile Prusya 23 Ocak 1793'te St. Petersburg'da Lehistan'ı ikinci kez paylaştı. Rusya Minsk ve Pinsk'i, Podolya'yı (Kamaniçe, Bar), Braslav ve Vinnitsa'yı, Volhinya'nın doğusunu (Rivne) ve Kiev voyvodalığının Sağ Yaka'sını (Bila Tserkva, Berdiçev, Fastov, Jitomir, Kaniv, Uman, Çerkasi) aldı. Prusya Gdańsk ve Toruń'u, Büyük Polonya'yı (Poznań), Łęczyca ülkesini (Łódź) ve Mazovya'nın bir kısmını aldı. Anayasa iptal edildi; Grodno'da toplanan sejm paylaşımı aynı yıl baskı altında onayladı. Prusya aldığı topraklarda Güney Prusya eyaletini kurdu."
+  },
+  {
+   "kimlik": "m-039412",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1635-05-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Saksonya Elektörü ile İmparator II. Ferdinand arasında 30 Mayıs 1635'te imzalanan Prag Barışı'yla Yukarı ve Aşağı Lusatya markgraflıkları Saksonya'ya bırakıldı, Saksonya da imparatorla anlaşıp İsveç yanındaki koalisyondan ayrıldı; Zittau bundan sonra Saksonya'ya bağlandı."
+  },
+  {
+   "kimlik": "m-009745",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1454-03-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Töton yönetimine karşı ayaklanan Prusya Birliği'nin başvurusunu kabul eden IV. Kazimierz, bölgeyi Polonya tacına kattığını ilan etti. Bu karar 1466'ya kadar sürecek On Üç Yıl Savaşı'nı başlattı ve Baltık kapısı meselesini yeniden açtı."
+  },
+  {
+   "kimlik": "m-018558",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-04-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "23 Mart 1948'de kabul edilen özerklik yasası 1 Nisan'da yürürlüğe girdi; Faroe Adaları Danimarka içinde özyönetimli bölge oldu (Tórshavn, Klaksvík, Vágur). Bu olayda ilgili yerleşimler: Klaksvík, Tórshavn, Vágur."
+  },
+  {
+   "kimlik": "m-010773",
+   "dosya": "data/olaylar_2s_1019.js",
+   "t": "1523-06-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Stockholm Kan Banyosu'ndan (1520) sonra Danimarka kralı II. Christian'a karşı ayaklanan Gustav Eriksson Vasa, Mayıs 1523'te Strängnäs'te toplanan İsveç Riksdag'ında 6 Haziran 1523'te kral seçildi. İsveç ve ona bağlı Finlandiya böylece 1397'den beri süren Kalmar Birliği'nden kesin olarak çıktı ve bağımsız İsveç Krallığı'nın Vasa dönemi başladı. 6 Haziran bugün İsveç'in millî günüdür."
+  },
+  {
+   "kimlik": "m-012202",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1621-09-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Altı haftalık kuşatmanın ardından Riga İsveç ordusuna teslim oldu; Livonya'nın büyük kısmı İsveç'e geçti. Şehir bir asra yakın süre İsveç Livonyası'nın idarî merkezi oldu."
+  },
+  {
+   "kimlik": "m-013583",
+   "dosya": "data/kronoloji_sinir_iskandinavya.js",
+   "t": "1743-08-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1741'de Villmanstrand'da yenilen İsveç, Åbo Antlaşması'yla Kymi nehrinin doğusundaki toprakları (Lappeenranta dahil) Rusya'ya bıraktı. Nystad (1721) Lappeenranta'yı İsveç'te bırakmıştı; kasaba 1743'ten Rusya'ya aittir. Yenilgi, savaşı kışkırtan Şapkalar partisini iç siyasette zor durumda bıraktı."
+  },
+  {
+   "kimlik": "m-014747",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1814-08-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İsveç ordusu 26 Temmuz 1814'te Hvaler adalarına saldırarak Norveç'e girdi; 4 Ağustos'ta Fredrikstad kalesi teslim oldu. Kral Christian Frederik İsveç veliahdı Karl Johan'ın ateşkes önerisini kabul etti ve 14 Ağustos'ta Moss'ta sözleşme yapıldı. Christian Frederik tahttan çekilip ülkeyi terk etmeyi, olağanüstü bir Storting toplamayı üstlendi; Norveç ise anayasasını koruyarak İsveç ile birliği kabul etti. Savaş sona erdi; Norveç birliğe kadar kendi hükümetiyle kaldı, doğudaki Fredrikstad ve Fredriksten kaleleri İsveç askerinin elinde kaldı. Bu uzlaşma 1905'e dek sürecek İsveç-Norveç Birliği'nin temelini attı."
+  },
+  {
+   "kimlik": "m-016691",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1905-10-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İsveç ile Norveç, birliğin çözülmesini Karlstad'da imzalanan sözleşmelerle düzenledi ve sınırın iki yanında bir tarafsız bölge kurdu. 1751 Strömstad Antlaşması'nın çizdiği hat değişmedi ve bağımsız iki devletin sınırı oldu; antlaşma bugün de yürürlüktedir. Burada Norveç Haziran 1905'ten itibaren ayrı gösterilir; birliğin bittiği o günün tarihi bu kaynaklarda geçmiyor. İsveç Norveç'in bağımsızlığını savaşsız kabul etti; bu ayrılık dönemin Avrupa'sında istisnaî bir örnek olarak anıldı."
+  },
+  {
+   "kimlik": "m-017249",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1917-12-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Rusya'ya bağlı Finlandiya Büyük Dükalığı'nda parlamento (Eduskunta), Senato'nun önerisiyle bağımsızlığı ilan etti. 1809 Fredrikshamn Barışı ve 1810 sınır sözleşmesiyle Torne–Muonio ırmakları boyunca çizilen İsveç sınırı ile 1751 Strömstad hattına dayanan Norveç sınırının batı kesimi değişmeden yeni devletin sınırı oldu; Finlandiya resmî kayıtları 1809-1917 ve 1918 sonrası dönemleri aynı belgelerle anlatır. Petsamo kesimi ise 1920'ye kadar Rusya'da kaldı."
+  },
+  {
+   "kimlik": "m-014755",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1814-11-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Moss Sözleşmesi'nin ardından toplanan olağanüstü Storting, 4 Kasım 1814'te anayasayı değiştirip İsveç Kralı XIII. Karl'ı Norveç kralı seçti; bu tarih İsveç-Norveç birliğinin kuruluş günüdür. Storting'in seçimiyle Norveç'in tamamı (Bergen, Trondheim, Stavanger, Tromsø vd.) İsveç-Norveç birliğine girdi."
+  },
+  {
+   "kimlik": "m-018050",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1939-04-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İtalyan kuvvetleri 7 Nisan 1939'da Arnavutluk'un limanlarına eşzamanlı çıkarma yaptı; Draç'ta direnildi, Tiran ertesi gün düştü, Kral Zogu 9 Nisan'da ülkeden ayrıldı. ABD Dışişleri 7 Nisan'da Roma'dan gerekçe sordu. Bu işgalle Arnavutluk'un tamamı (Berat, Delvine, Ergiri, Butrint, Görice vd.) İtalyan himayesine girdi. Ahmed Zogu on beş yıllık yönetimi boyunca ülkeyi antlaşmalarla adım adım İtalya'ya bağlamıştı. Arnavutluk'u 1944'e kadar önce İtalyanlar, sonra Almanlar yönetti."
+  },
+  {
+   "kimlik": "m-009607",
+   "dosya": "data/kronoloji_cok_arnavut.js",
+   "t": "1444-03-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Venedik himayesindeki Leş'te toplanan Arnavut reisleri İskender Bey'in önderliğinde Osmanlı'ya karşı birleşme kararı aldı; Osmanlılar bunu ihanet saydı. Bu birlik, çeyrek yüzyıl sürecek direnişin siyasî ve askerî çatısını oluşturdu; ancak Venedik ile ilişkiler kısa sürede Dagno meselesi yüzünden gerilecektir."
+  },
+  {
+   "kimlik": "m-009692",
+   "dosya": "data/kronoloji_cok_arnavut.js",
+   "t": "1451-03-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İskender Bey, Aragon-Napoli kralı V. Alfonso ile yaptığı anlaşmayla onun tâbiiyetini tanıdı; karşılığında yıllık 1500 duka tahsisat ve askerî yardım sözü aldı. Haziran 1451'de Napoli askerleri Akçahisar'a yerleşti. Anlaşma direnişi İtalya'nın güney kıyısına bağladı: sonraki Napoli birlikleri ve İskender Bey'in 1461 İtalya seferi bu bağın sonucudur."
+  },
+  {
+   "kimlik": "m-009883",
+   "dosya": "data/kronoloji_cok_arnavut.js",
+   "t": "1466-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kruya'yı alamayan Fâtih Sultan Mehmed, İskender Bey'in hareket alanını kesmek ve kuzeye giden yolları güvenceye almak için Shkumbin vadisinde İlbasan Kalesi'ni kurdurdu. Padişah ilkbaharda ülkeye girmiş, Akçahisar (Kruya) kuşatmasını Balaban Paşa'ya bırakmıştı; kale yirmi beş günde tamamlandı. Kale kısa sürede bir sancak merkezine ve Arnavutluk'ta Osmanlıların kurduğu en önemli şehirlerden birine dönüştü."
+  },
+  {
+   "kimlik": "m-009896",
+   "dosya": "data/kronoloji_cok_arnavut.js",
+   "t": "1467-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Roma ve Napoli'den yardım toplamak için İtalya'ya giden İskender Bey Nisan 1467'de döndü; Haziran'da padişah yeniden büyük bir orduyla Arnavutluk'a girdi. Mahmud Paşa İşkodra çevresini yağmalayıp yaktı. Ülke ağır tahribat gördü ama Kruya (Akçahisar) teslim olmadı; İskender Bey birkaç ay sonra ölecektir."
+  },
+  {
+   "kimlik": "m-018289",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1943-09-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İtalya'nın 8 Eylül 1943'te ateşkes ilan etmesiyle iki ülke arasındaki şahsî birlik çöktü. Alman birlikleri İtalyan garnizonlarını silahsızlandırıp Tiran, Draç, Avlonya ve İşkodra gibi merkezleri ele geçirdi. Eylül sonunda Alman himayesinde sözde bağımsız bir Arnavutluk yönetimi kuruldu."
+  },
+  {
+   "kimlik": "m-016728",
+   "dosya": "data/kronoloji_cok_arnavut.js",
+   "t": "1908-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Firzovik'te (Ferizaj) toplanan kalabalık Arnavut topluluğunun II. Abdülhamid'e karşı aldığı tavır, meşrutiyetin ilanını hızlandıran etkenlerden biri oldu. Aynı yıl Manastır Kongresi sırasında silah toplanmasına karşı isyan çıktı."
+  },
+  {
+   "kimlik": "m-016243",
+   "dosya": "data/kronoloji_cok_bosna.js",
+   "t": "1882-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İşgal yönetimi, Bosna Müslümanlarını İstanbul'daki şeyhülislâmlıktan koparıp kendi denetimine almak için Saraybosna'da bir reîsülulemâ makamı ve ulemâ meclisi kurdu. Kurum sonraki çeyrek yüzyıl boyunca Müslümanların dinî ve vakıf özerkliği mücadelesinin odağı oldu. Aynı yıl Avusturya-Macaristan Maliye Bakanı Benjamin Kállay Bosna-Hersek'in yönetimini üstlendi; 1903'e kadar bölgede ortak bir Bosnalı kimliği oluşturmaya çalıştı."
+  },
+  {
+   "kimlik": "m-008921",
+   "dosya": "data/olaylar_2s_0918.js",
+   "t": "1390-06-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Bosna Kralı I. Tvrtko 1390'da Zadar dışındaki Dalmaçya kıyı şehirlerinin hâkimiyetini aldı; Split, Trogir ve Šibenik ile Brač, Hvar ve Korčula adaları Macar hâkimiyetinden çıkıp onun üstünlüğünü tanıdı. Tvrtko unvanını «Sırplar, Bosna, Dalmaçya, Hırvatistan ve Kıyı Ülkesi Kralı» diye genişletti. Bu, Kotromanić hanedanının ulaştığı en geniş sınırdır."
+  },
+  {
+   "kimlik": "m-016739",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1908-10-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Meşrutiyet karmaşasında Prens Ferdinand Bulgaristan'ın bağımsızlığını ilan edip «çar» unvanını aldı, Avusturya-Macaristan Bosna-Hersek'i ilhak etti. Bu ilânla Bulgaristan Prensliği'nin bütün toprakları (Varna, Şumnu, Rusçuk, Burgaz, İslimye vd.) bağımsız Bulgaristan Krallığı oldu."
+  },
+  {
+   "kimlik": "m-016845",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1912-10-18",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1912-10-08"
+  },
+  {
+   "kimlik": "m-016908",
+   "dosya": "data/kronoloji_sinir_turkiye.js",
+   "t": "1913-05-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "I. Balkan Savaşı'nı bitiren Londra Antlaşması, Osmanlı'nın Enez-Midye çizgisinin batısındaki bütün Rumeli topraklarını müttefiklere bırakmasını öngördü; Edirne de bu çizginin batısında kalıyordu. Çizgi yalnız iki ucuyla tarif edilmişti. Batı Trakya'yı da alan Bulgaristan'ın yüzölçümü 111.000 km²'ye çıktı, ama müttefikler paylaşımda anlaşamadı ve hemen ardından İkinci Balkan Savaşı başladı. II. Balkan Savaşı'nda Edirne geri alındı ve sınır 29 Eylül 1913 İstanbul Antlaşması'yla yeniden çizildi."
+  },
+  {
+   "kimlik": "m-016921",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1913-08-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İkinci Balkan Savaşı'nı bitiren Bükreş Antlaşması (md. II ve ek protokol) Romanya–Bulgaristan sınırını Tuna'da Turtukaya'nın yukarısından Karadeniz'de Ekrene'nin güneyine taşıdı. Güney Dobruca Romanya'ya geçti; Dobriç (Hacıoğlupazarcığı), Balçık ve Silistre Romanya'ya bırakıldı. Bulgaristan aynı antlaşmayla Makedonya'nın büyük bölümünü de Sırbistan ve Yunanistan'a kaptırdı. Berlin'den beri süren Silistre–Mangalya hattı bu günde sona erdi. Yeni hattın koordinatı elde olmadığı için haritada çizgi olarak gösterilmez."
+  },
+  {
+   "kimlik": "m-017092",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1915-10-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Bulgaristan 14 Ekim 1915'te Sırbistan'a savaş ilan ederek İttifak devletleri tarafında savaşa girdi; Bulgar ordusu aynı gün taarruza geçti. TDV'ye göre Ekim başında İtilâf devletlerinin Selanik'e bir ordu çıkarmış olması Sırbistan'ı işgalden kurtaramadı. Amacı 1913'teki kayıplarının rövanşını almaktı; ordusu kısa sürede Makedonya'yı geri aldı. İttifak, Bulgaristan'ı savaştan yenilen tarafta çıkaracaktı."
+  },
+  {
+   "kimlik": "m-017344",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1918-10-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Selanik Mütarekesi'nin doğurduğu iç kriz ve ayaklanma tehdidi karşısında Bulgar Çarı Ferdinand 3 Ekim 1918'de oğlu Boris lehine tahttan çekildi ve ülkeyi bir daha dönmemek üzere terk etti. Ağır barış koşullarını yeni çar III. Boris devraldı."
+  },
+  {
+   "kimlik": "m-016335",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1885-09-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "18 Eylül sabahı Filibe'de bir darbeyle Doğu Rumeli valisi görevden alındı ve vilâyetin Bulgaristan Prensliği'yle birleşmesi ilan edildi; Osmanlı'nın askerî müdahale tehdidi Avrupa güçlerinin baskısıyla gerçekleşmedi ve fiilî birleşme kabul edildi."
+  },
+  {
+   "kimlik": "m-017589",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1920-09-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Gabriele D'Annunzio'nun 1919'dan beri elinde tuttuğu Fiume'de Carnaro Naipliği ve Alceste de Ambris'in kaleme aldığı Carnaro Şartı (Carta del Carnaro) ilan edildi. Fiume bu tarihten itibaren İtalya'dan ayrı, kendini 'Naiplik' diye adlandıran gönüllü yönetimdeydi."
+  },
+  {
+   "kimlik": "m-008559",
+   "dosya": "data/olaylar_2s_0918.js",
+   "t": "1358-05-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Dubrovnik 1204'ten beri Venedik hâkimiyetindeydi. Venedik, Zadar Barışı'yla (Şubat 1358) Dalmaçya üzerindeki haklarından vazgeçince Dubrovnik kral I. Lajos'la ayrı müzakere etti; Mayıs 1358'de Višegrad ayrıcalığıyla Macar tacına bağlandı (koruma karşılığı bağlılık, yıllık haraç ve asker)."
+  },
+  {
+   "kimlik": "m-009233",
+   "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+   "t": "1410-02-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Eflak voyvodası Mircea'nın desteğini alan ve Rumeli beyleriyle tımarlı sipahilerin katıldığı Mûsâ Çelebi, Yanbolu'da Emîr Süleyman'a tâbi Rumeli beylerbeyini yenerek ilk zaferini kazandı; ardından Edirne'yi alarak Gelibolu'ya kadar indi. O sırada Anadolu'da bulunan Süleyman Rumeli'ye dönmek zorunda kaldı."
+  },
+  {
+   "kimlik": "m-009731",
+   "dosya": "data/kronoloji_italya_sehir.js",
+   "t": "1453-05-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İstanbul düşerken Galata podestası Angelo Giovanni Lomellino, savaşmadan şehrin anahtarlarını Fâtih Sultan Mehmed'e teslim etti; anahtarları padişah adına Zağanos Paşa aldı. Ceneviz gönüllüleri kuşatma boyunca surlarda Bizans safında çarpışmıştı — Giovanni Giustiniani Longo savunmanın komutanıydı — ama koloninin resmî tutumu tarafsızlıktı. İki yüz yıllık müstakil Ceneviz şehri, bir günde Osmanlı mahallesine dönüştü."
+  },
+  {
+   "kimlik": "m-015116",
+   "dosya": "data/kronoloji_cok_arnavut.js",
+   "t": "1831-04-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Reformlara karşı ayaklanan Arnavut âyanının başındaki İşkodra mutasarrıfı Buşatlı Mustafa Paşa, Niş, Üsküp ve Sofya'yı aldıktan sonra Sadrazam Reşid Paşa'nın nizamiye kuvvetlerine Pirlepe yakınındaki Babuna'da yenildi. İşkodra Kalesi'ne kapanan paşa kuşatma sonunda eman diledi ve İstanbul'a gönderildi; Buşatlıların yetmiş beş yıllık hâkimiyeti sona erdi."
+  },
+  {
+   "kimlik": "m-015643",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1858-05-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Karadağ Prensi Danilo'nun kardeşi Voyvoda Mirko Petrović-Njegoš komutasındaki kuvvetler, Hüseyin Paşa'nın ordusunu Grahova'da ağır yenilgiye uğrattı; Karadağ bu zaferle fiilî sınırlarını genişletti. Gün kaynaklar arasında tartışmalı (28 Nisan-1 Mayıs ya da 11-13 Mayıs); mevcut gömülü veri korundu."
+  },
+  {
+   "kimlik": "m-016905",
+   "dosya": "data/olaylar_2s_0920.js",
+   "t": "1913-05-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kral Nikola, Adriyatik'teki uluslararası donanma ablukasına ve Avusturya'nın savaş tehdidine dayanamadı. Karadağ, 23 Nisan 1913'te aldığı İşkodra'yı 14 Mayıs 1913'te boşalttı; şehre Amiral Burney'in başkanlığında uluslararası bir kuvvet girdi. Yakındaki Drivasto da boşaltıldı. Osmanlı'nın hukukî hâkimiyeti 30 Mayıs'taki Londra Antlaşması'yla sona erdi. Şehir Arnavutluk sınırları içinde kaldı."
+  },
+  {
+   "kimlik": "m-956002",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1357-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Tarantolu Prens Robert Kefalonya kontluğunu Leonardo Tocco’ya verdi. Kefalonya, Zaklise ve İthaki 1479’a kadar Tocco ailesinde kaldı. Böylece adalarda Orsini dönemi bitti."
+  },
+  {
+   "kimlik": "m-032544",
+   "dosya": "data/kronoloji_cok_roma_r5_mora.js",
+   "t": "1395-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Atina Dükü Nerio Acciajuoli'nin 25 Eylül 1394'te ölümü üzerine Gördüs Carlo Tocco'ya geçti. Kenti isteyen Despot Theodoros kuşatmaya girişti; Tocco daha büyük bir Türk ordusunu çağırarak onu Berzah'tan uzaklaştırdı. Theodoros da Navarre bölüğünü Mora'dan çıkarmak için Tesalya'daki Gazi Evrenos Bey'i yardıma çağırmış, ama Evrenos kısa sürede taraf değiştirmişti."
+  },
+  {
+   "kimlik": "m-949005",
+   "dosya": "data/kronoloji_sinir_beylik3012.js",
+   "t": "1432-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Centurione Zaccaria 1429 antlaşmasında yalnız Kyparissia baronluğunu ve prens unvanını elinde tutmuş, kızını Despot Thomas ile evlendirmişti. Ölümüyle Mora'daki Frank hâkimiyeti bitti; Venedik'in limanları dışında bütün yarımada Rum despotlarına kaldı."
+  },
+  {
+   "kimlik": "m-032566",
+   "dosya": "data/kronoloji_cok_roma_r5_mora.js",
+   "t": "1449-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Konstantinos imparator olunca Mistra yöresi kardeşi Dimitrios'a verildi; Thomas da yarımadada despot olarak kaldı. İki kardeş çoğu kez birbiriyle savaştı."
+  },
+  {
+   "kimlik": "m-032568",
+   "dosya": "data/kronoloji_cok_roma_r5_mora.js",
+   "t": "1453-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İstanbul'un fethinden sonra Mora'da yaklaşık 30.000 Arnavut Petros Bouas önderliğinde despotlara karşı ayaklandı. II. Mehmed'in gönderdiği Osmanlı kuvveti isyanı bastırdı ve despotlar vergiye bağlı kaldı."
+  },
+  {
+   "kimlik": "m-011004",
+   "dosya": "data/kronoloji_naksa_dukaligi.js",
+   "t": "1537-01-01",
+   "alanlar": [
+    "d",
+    "t"
+   ],
+   "eski_t": "1537-11-01",
+   "d": "Barbaros Hayreddin Paşa'nın ada seferi sırasında Kikladlar'ın büyük bölümü alındı. Donanma Naksa önüne gelince Duka IV. Giovanni Crispo adayı teslim etti ve yıllık ağır bir haraç karşılığında yerinde bırakıldı. Dukalık artık bir Osmanlı tâbi devletidir; duka Latin, tebaası Ortodoks, hükümdarı Osmanlı padişahıdır. Bu tuhaf üçlü düzen kırk yıl sürecektir."
+  },
+  {
+   "kimlik": "m-038732",
+   "dosya": "data/kronoloji_venedik_cambrai_1573.js",
+   "t": "1566-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Son Crispo dükü IV. Giacomo, tebaasının şikâyetleri üzerine azledildi ve Kasım 1566'da adadan ayrıldı. Düklük, II. Selim'in gözdesi Portekiz asıllı Yahudi sarraf Yasef Nasi'ye verildi. Nasi adaya hiç ayak basmadı, bir vekille yönetti. Naksa'daki 359 yıllık Latin siyasî varlığı böylece fiilen bitti."
+  },
+  {
+   "kimlik": "m-008358",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1344-10-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Papa VI. Clement'in teşvikiyle Venedik, Cenova, Kıbrıs Krallığı, Rodos şövalyeleri ve Naksos düküne ait gemilerden kurulu Haçlı donanması, İzmir Limanı'nı Aydınoğulları'nın elinden aldı (28 Ekim 1344). Liman, Umur Bey'in babası Mehmed Bey tarafından Cenovalı Martino Zaccaria'dan 1328-1329'da alınmıştı ve Ege'de Aydınoğlu deniz gücünün üssüydü. 1334 Eylülünde aynı amaçla gelen bir Haçlı filosu geri çekilmek zorunda kalmıştı; bu ikinci sefer başarılı oldu. Umur Bey direnişi sürdürdü ve öteki Türk beylikleriyle birleşerek Haçlı donanmasını 17 Ocak 1345'te mağlûp ettiyse de liman geri alınamadı. Şövalyeler kaleyi 1402'ye kadar elinde tuttu; burası onların Rodos dışındaki ilk kalıcı Anadolu köprübaşıydı. Umur Bey 1348'de kaleyi geri almaya çalışırken öldü."
+  },
+  {
+   "kimlik": "m-011201",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1551-08-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kaptan-ı derya Sinan Paşa kumandasındaki Osmanlı donanması, Malta Şövalyeleri'nin elindeki Trablus'u ele geçirdi; sefere katılan Turgut Reis, fetih sonrası bölgenin ilk yerel gücü oldu. Kuzey Afrika'daki üçüncü ve en doğudaki Osmanlı ocağının kuruluşu. Kayıp, şövalyelerin Kuzey Afrika'daki yükümlülüğünü bitirdi ve Malta'yı Osmanlı'nın bir sonraki hedefi yaptı."
+  },
+  {
+   "kimlik": "m-014340",
+   "dosya": "data/olaylar.js",
+   "t": "1798-06-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mısır'a giden Fransız donanması yolu üzerindeki Malta'ya uğradı; St. Jean (Malta) şövalyeleri fazla direnmeden adayı teslim etti; Fransız şövalyeler kendi ülkelerinin ordusuyla savaşmayı reddetmişti. Teslim belgesini Büyük Üstat Ferdinand von Hompesch imzaladı. Rodos'tan 1522'de sürülüp buraya yerleşen şövalye tarikatının son kalesi böylece sona erdi. Malta iki yıl sonra İngiltere'nin eline geçecek, Napolyon ise adadan doğrudan İskenderiye'ye yönelecekti. Egemen şövalye devleti 1310'da Rodos'ta kurulmuştu; 488 yıl sonra yıkılınca tarikat yalnız dinî bir düzen olarak yaşadı."
+  },
+  {
+   "kimlik": "m-018114",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1940-06-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Molotov'un 26 Haziran 1940 ültimatomunu Romanya 28 Haziran'da kabul etti; Kızıl Ordu aynı gün Besarabya'yı, Kuzey Bukovina'yı ve Hertsa bölgesini işgal etti, tahliye 3 Temmuz'a kadar sürdü. Çernovitz'e özgü ayrıntı bu kaynaklarda yoktu. Bu devirle Besarabya'nın tamamı (Kişinev, Bălți, Soroka, Orhei, Kahul, Bolgrad, Kili) SSCB'ye geçti. Ağustos 1940'ta Moldova Sovyet Sosyalist Cumhuriyeti kuruldu."
+  },
+  {
+   "kimlik": "m-018188",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1941-07-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Romanya 22 Haziran'da Sovyetler Birliği'ne karşı Almanya safında savaşa girdi; 2 Temmuz'da Besarabya ve Kuzey Bukovina'ya yönelik Operation München başladı. Kuzey Bukovina'nın başkenti Çernovitz 5 Temmuz'da Romen dağ avcılarınca alındı; Besarabya ve Kuzey Bukovina 17 Ağustos 1941'de resmen Romanya'ya yeniden bağlandı. Gün ikincil kaynaktan (Rotaru 2000/Trigg 2017 aktarımı); CIUS yalnız 'Temmuz 1941' der. Hotin de bu harekâtla Romanya'ya geçti. Sovyet ordusu Çernovitz'e 29 Mart 1944'te yeniden girdi."
+  },
+  {
+   "kimlik": "m-017356",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1918-10-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Hırvat Saboru 29 Ekim 1918'de Hırvatistan, Slavonya ve Dalmaçya'nın Avusturya-Macaristan ile bütün devlet-hukuku bağlarını kopardığını ilân edip yetkiyi Ulusal Konsey'e (Narodno vijeće) devretti; aynı gün Ljubljana'da Sloven-Hırvat-Sırp Devleti'nin kuruluşu kutlandı. Bosna-Hersek'te Avusturya-Macaristan yönetimi 1 Kasım 1918'de yetkiyi Ulusal Konseyin hükümetine devretti. Bu devlet, 1 Aralık 1918'de Belgrad'da Sırp-Hırvat-Sloven Krallığı ilân edilinceye kadar sürdü."
+  },
+  {
+   "kimlik": "m-016395",
+   "dosya": "data/kronoloji_cok_sirbistan.js",
+   "t": "1889-03-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Slivnitsa yenilgisinin ve evlilik skandalının yıprattığı Milan, yeni anayasayı çıkardıktan kısa süre sonra reşit olmayan oğlu Aleksandar lehine tahttan çekildi; ülkeyi bir vesayet heyeti yönetmeye başladı. Aleksandar'ın 1903'teki öldürülmesiyle Obrenović hanedanı sona erecektir."
+  },
+  {
+   "kimlik": "m-008902",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1389-06-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Knez Lazar önderliğindeki Balkan ittifakı Kosova Ovası'nda I. Murad karşısında yenildi; I. Murad savaş meydanında öldürüldü, Lazar da esir düşüp idam edildi. Sırp beyleri Osmanlı üstünlüğünü Çirmen yenilgisinden (1371) sonra zaten tanımıştı."
+  },
+  {
+   "kimlik": "m-024441",
+   "dosya": "data/devletler.js",
+   "t": "1427-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Stefan Lazareviç'in ölümü üzerine yeğeni Đurađ Branković despot oldu."
+  },
+  {
+   "kimlik": "m-008606",
+   "dosya": "data/olaylar_t5_1000b.js",
+   "t": "1363-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Çar Duşan'ın ölümünden (1355) sonra Arnavut Charles Thopia Kruya'ya (Akçahisar) hâkim oldu."
+  },
+  {
+   "kimlik": "m-017492",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1919-08-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sırp-Hırvat-Sloven Krallığı birlikleri 12 Ağustos 1919'da Mura nehrinin ötesindeki Prekmurje'ye girdi; bölgede Macar idaresi o gün sona erdi. Hukukî devir 1920 Trianon Antlaşması ile gerçekleşti. Harekât, Macar Sovyet Cumhuriyeti'nin çöküşünün hemen ardından geldi."
+  },
+  {
+   "kimlik": "m-018851",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1992-04-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sırbistan ve Karadağ cumhuriyet meclisleri ile SFRY Federal Meclisi 27 Nisan 1992'de Yugoslavya Federal Cumhuriyeti'nin kuruluşunu ilan etti ve aynı gün Žabljak Anayasası kabul edildi. Kosova ve Voyvodina Sırbistan içinde kaldı. Bu ilânla Sırbistan (Voyvodina dahil: Subotica, Varadin, Becskerek) ve Karadağ (Kotor, Herseknovi) şehirleri Yugoslavya Federal Cumhuriyeti'nin toprağı oldu. Yeni devlet, sosyalist Yugoslavya'nın (SFRY) devamı olduğunu BM'ye bildirdi."
+  },
+  {
+   "kimlik": "m-016943",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1914-03-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Büyük devletlerin Floransa Protokolü ile Korçë'yi Arnavutluk'a vermesinin ardından Yunanistan 13 Şubat 1914 ortak notasını kabul edip birliklerini 31 Mart'a dek aşamalı çekmeyi üstlendi. Yunan ordusu Mart 1914'te şehirden çekildi; Korçë yeniden Arnavutluk idaresine geçti."
+  },
+  {
+   "kimlik": "m-017505",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1919-11-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "TDV'ye göre 27 Kasım 1919'da Bulgaristan ile Neuilly Antlaşması imzalandı. Yunanistan bu antlaşmayla Bulgaristan'dan Batı Trakya'yı aldı. Bulgaristan böylece Ege Denizi'ne çıkışını yitirdi; ağır savaş tazminatı ve askerî kısıtlamalar da kabul etti."
+  },
+  {
+   "kimlik": "m-017748",
+   "dosya": "data/olaylar_2s_1114_d5.js",
+   "t": "1923-07-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Lozan'ın 15. maddesiyle Türkiye, Batnoz (Patmos) dahil On İki Ada'ya (Dodecanese) ilişkin bütün hak ve unvanlarından İtalya lehine vazgeçti; adalar 1912'den beri fiilen İtalyan işgalindeydi. 12. madde ise Limni, Semadirek, Midilli, Sakız, Sisam ve Nikarya'nın Yunan egemenliğini teyit etti. Bozbaba (Ay Strati) ile Fornoz (Fourni) 1912'den beri Yunan elindeydi ve Lozan'dan sonra da Yunanistan'da kaldı; bu iki adın kendisi Lozan'ın 12. maddesinde sayılmaz. İmroz, Bozcaada ve Tavşan adaları ise Türkiye'de kaldı."
+  },
+  {
+   "kimlik": "m-940643",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1396-04-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Dört aylık görüşmenin ardından Zeta beyi Đurađ II Stracimirović Venedik'le antlaşma yaptı ve İşkodra'yı, Sveti Srđ'ı, İşkodra gölünü adalarıyla, Buna'nın sol kıyısını, Šati kalesini ve Danj gümrüğünü bıraktı. Aynı dönemde Drivast'ı da yılda 1000 duka karşılığında Venedik'e devretti."
+  },
+  {
+   "kimlik": "m-940301",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1918-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1 Kasım 1918 sabaha karşı Ukraynalı birlikler Lviv'in kilit noktalarını ele geçirdi ve Ukrayna Ulusal Rada'sı Galiçya'da iktidarı aldı; Avusturya yönetimi sona erdi ve Polonyalılarla şehir için savaş başladı."
+  },
+  {
+   "kimlik": "m-018061",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1939-09-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Danzig devlet başkanı Albert Forster 1 Eylül 1939'da Serbest Şehir'in anayasasını kaldırıp şehri Reich'a katan kanunu imzalayarak yürürlüğe koydu; Hitler telgrafla kabul etti (RGBl. I s. 1547). Danzig-Batı Prusya Reichsgau'su 8 Ekim 1939'da kuruldu."
+  },
+  {
+   "kimlik": "m-200196",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1918-11-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya'nın mütarekesinden sonra Konstantin Päts başkanlığındaki Geçici Hükûmet ülkede idareyi eline aldı; Alman temsilcisi 19 Kasım 1918'de Riga'da imzalanan anlaşmayla yetkiyi resmen devretti. Şubat 1918'den beri süren Alman işgali sona erdi."
+  },
+  {
+   "kimlik": "m-017918",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1934-03-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1933 referandumuyla başkanlık sistemini getiren Kurtuluş Savaşı Gazileri Birliği'nin seçimi kazanıp faşist bir yönetim kurmasından çekinen geçici başbakan Konstantin Päts, General Laidoner ile birlikte olağanüstü hâl ilan edip önleyici bir darbe yaptı. Bu döneme «Sessizlik Dönemi» denir. Estonya 1940'a kadar Päts'in otoriter yönetiminde kaldı; 1936'dan itibaren sınırlı bir serbestleşme ve yeni anayasa geldi."
+  },
+  {
+   "kimlik": "m-014784",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1815-06-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Viyana Kongresi'nin nihaî senediyle Varşova Düklüğü'nün yerini, Rus çarının kral olduğu anayasalı bir Polonya Krallığı aldı; Krakov serbest şehir yapıldı. Taksim düzeni yeni bir kılıfla sürdürüldü."
+  },
+  {
+   "kimlik": "m-015121",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1831-09-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Paskeviç komutasındaki Rus ordusunun şehri almasıyla ayaklanma sona erdi; anayasa kaldırıldı, üniversiteler kapatıldı ve sert bir Ruslaştırma dönemi başladı."
+  },
+  {
+   "kimlik": "m-015774",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1863-01-22",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1863-01-01"
+  },
+  {
+   "kimlik": "m-011687",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1580-04-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Lehistan Büyük Kançıleri Jan Zamoyski, Zamość şehrinin kuruluş (lokasyon) belgesini verdi. Şehri baştan sona Padovalı mimar Bernardo Morando'ya planlattı. Zamość, İtalyan ideal şehir kuramının Avrupa'da bütünüyle uygulanabildiği sayılı örneklerdendir."
+  },
+  {
+   "kimlik": "m-012522",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1649-08-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Zboriv Antlaşması (18 Ağustos 1649) ile Kiev, Bratslav ve Çernigov voyvodalıkları Hmelnitski'nin Kazak idaresine bırakıldı; Hetman devleti haritada Kiev, Çernigov, Baturin, Poltava, Lubnı, Novgorod-Seversk, Çehrin (Çigirin) ve Sağ Yaka'da Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Vinnitsa (Vinnytsia), Braslav (Bratslav) için başlar (Lehistan Antlaşmayı uygulamadı, ratifikasyon Ocak 1650). Antlaşma, Hetmanlık'ı Lehistan-Litvanya içinde hukuken tanıdı; Kazakların hak ve özgürlüklerini onayladı, kayıtlı Kazak sayısını 40.000'e çıkardı."
+  },
+  {
+   "kimlik": "m-017921",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1934-05-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Başbakan Kārlis Ulmanis, 15-16 Mayıs gecesi Savaş Bakanı Balodis'le birlikte darbe yapıp yönetimi eline aldı; 4. Saeima feshedildi ve yasama yetkisi Bakanlar Kurulu'na geçti, siyasî partilerin faaliyeti durduruldu. Letonya 1940'a kadar Ulmanis'in otoriter yönetiminde kaldı."
+  },
+  {
+   "kimlik": "m-017270",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "t": "1918-02-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1915'ten beri Alman işgali altındaki Litvanya'da, Alman askerî denetiminde çalışan Litvanya Konseyi Vilnius'ta «16 Şubat Bildirgesi» diye anılan bağımsızlık senedini imzaladı. Almanya Brest-Litovsk görüşmeleri sırasında bu adımı teşvik etmişti; gerçek egemenlik Kasım 1918'deki Alman çekilişine kadar gelmedi."
+  },
+  {
+   "kimlik": "m-008371",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1346-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Danimarka krallığı Kuzey Estonya'daki topraklarını Reval ve Narva ile birlikte 19.000 Köln markı gümüş karşılığında Töton Tarikatı'na sattı; bölge tarikatın Livonya koluna bağlandı. Livonya Savaşı'na kadar da onun elinde kaldı."
+  },
+  {
+   "kimlik": "m-018042",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1939-03-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ribbentrop'un ültimatomu üzerine Litvanya Klaipėda (Memel) Bölgesi'ni Almanya'ya bıraktı. Hükûmet şartları 21 Mart'ta kabul etti, ertesi gün saldırmazlık hükmü de taşıyan devir antlaşması imzalandı ve ülke tek büyük limanını yitirdi; Hitler 23 Mart'ta Memel'e girdi. Bölge 28 Ocak 1945'te Kızıl Ordu tarafından alındı."
+  },
+  {
+   "kimlik": "m-023801",
+   "dosya": "data/devletler.js",
+   "t": "1328-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1327 Tver isyanı bastırıldıktan sonra Özbek Han, Vladimir Büyük Knezliği yarlığını İvan Kalita'ya verdi. Yetkiyi bir süre Suzdal'lı Aleksandr ile paylaştı; haraç toplama hakkı sonunda Moskova'da kaldı."
+  },
+  {
+   "kimlik": "m-010548",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1514-07-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1512-1522 Moskova-Litvanya savaşının üçüncü kuşatmasında top ateşi 29 Temmuz'da başladı; garnizon komutanı Yuri Sologub ve piskopos Varsonofi teslimi görüştü. Moskova birlikleri 31 Temmuz şafağında kaleye girip halka bağlılık yemini ettirdi, III. Vasili 1 Ağustos'ta törenle şehre girdi. Ardından Mstislavl ve Kriçev de Moskova'ya bağlandı. Litvanya aynı yıl Orşa'da zafer kazansa da Smolensk'i geri alamadı; hukukî tanıma ancak 1634'te geldi. Mihail Glinski'nin yardımıyla alınan şehir Moskova'nın batı kapısı oldu."
+  },
+  {
+   "kimlik": "m-010755",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1522-09-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1512-1522 savaşını bitiren ateşkes Smolensk'i Moskova'ya bıraktı, Kiev ile Polotsk Litvanya'da kaldı; ateşkes 1526 ve 1532'de uzatıldı. Barış değil mütarekeydi."
+  },
+  {
+   "kimlik": "m-017383",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1918-11-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya'nın ateşkesi imzaladığı gün Naiplik Konseyi askerî yetkiyi Varşova'ya dönen Piłsudski'ye devretti; Alman birlikleri Varşova'da silahsızlandırıldı ve bağımsız Polonya doğdu."
+  },
+  {
+   "kimlik": "m-017477",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1919-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Temmuz 1919'da Polonya ZUNR topraklarının büyük bölümünü işgal etti; ZUNR hükümeti ülkeyi terk etti. Batı Ukrayna Halk Cumhuriyeti böylece ortadan kalktı."
+  },
+  {
+   "kimlik": "m-017804",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1926-05-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Dört yıl süren zayıf hükûmetlerin ardından Piłsudski'nin Witos hükûmetine karşı başlattığı silahlı gösteri Varşova'da, Piłsudski yanlısı birliklerle Cumhurbaşkanı Wojciechowski'ye bağlı birlikler arasında üç günlük çatışmaya dönüştü. Hükûmet ve cumhurbaşkanı çekildi; Piłsudski 1935'e dek ülkenin fiilî hâkimi oldu (sanacja rejimi)."
+  },
+  {
+   "kimlik": "m-008297",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1340-04-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "II. Yuri Boleslav 7 Nisan 1340'ta Volodymyr'de zehirlenerek öldü ve Galiçya-Volhinya Knezliği sona erdi. Lvov ve Haliç'i Litvanya prensi Liubartas adına Dmytro Dedko yönetti; Volhinya boyarları tahtı Liubartas'a önerdi (Kovel, Lutsk, Volodymyr, Rivne). Chełm bölgesi de 1377'ye dek Litvanya'nın elinde kaldı. Romanoviç hanedanı böylece söndü; Galiçya ve Volhinya için Polonya-Litvanya çekişmesi başladı. Lehistan Kralı III. Kazimierz de Lviv'e girdi; Galiçya 1349'a dek süren savaşların sonunda ona kaldı."
+  },
+  {
+   "kimlik": "m-008436",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1349-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "III. Kazimierz (Büyük) 1349'da Lvov'u ele geçirdi; Lvov ve Haliç Litvanya yönetiminden Polonya Krallığı'na geçer. Volhinya Litvanya'da kaldı; Güneybatı Rus toprakları böylece iki devlet arasında bölündü."
+  },
+  {
+   "kimlik": "m-008841",
+   "dosya": "data/olaylar_dunya_bolge_1109.js",
+   "t": "1385-08-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Litvanya Büyük Dükü Jogaila, Jadwiga ile evlenmek, Hristiyanlığı kabul etmek ve Litvanya'yı Polonya tacına bağlamak taahhüdünde bulundu. Polonya ulusal anlatısında Krewo, Avrupa'nın en büyük devletlerinden birini doğuran kurucu belgedir; bir savaşla değil bir evlilik akdiyle kurulan birlik olarak özellikle vurgulanır. Birlik Doğu Avrupa'nın dengesini değiştirdi ve Moskova'nın karşısına Katolik bir Polonya-Litvanya hattı çıkardı."
+  },
+  {
+   "kimlik": "m-009267",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1413-10-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Katolik Litvanya boyarları Polonya soylu ailelerinin armalarına kabul edilerek iki soyluluk hukuken kaynaştırıldı. Birliğin hanedan bağından toplumsal bir bağa dönüşmesi bu belgeyle başlar. Ortodoks Rus bölgeleri bu düzende ikinci planda kaldı."
+  },
+  {
+   "kimlik": "m-011393",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1561-11-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Livonya Savaşı sırasında Rus baskısı altında dağılan Livonya Konfederasyonu'nun son büyük üstadı Gotthard Kettler, 28 Kasım 1561'de Vilnius'ta imzalanan antlaşmayla (Pacta Subiectionis) Litvanya Büyük Knezi ve Lehistan Kralı II. Zygmunt August'un himayesine girdi; Riga şehri hariç Livonya'nın büyük kısmı Lehistan-Litvanya'ya bağlandı, Kettler ise Kurland Dukalığı'nın ilk dükü oldu. Bu, laik dükalığa çevrilen ve başkenti Mitau olan Livonya Şövalye Tarikatı'nın Orta Çağ'dan Yeniçağ'a geçişteki son perdesiydi."
+  },
+  {
+   "kimlik": "m-017384",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1918-11-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Józef Piłsudski 10 Kasım 1918'de Varşova'ya döndü. 11 Kasım'da Naiplik Konseyi ordunun komutasını ona verdi, Polonya'nın bağımsızlığı ilan edildi; birkaç gün sonra millî hükümeti kurma görevini de ona bıraktı."
+  },
+  {
+   "kimlik": "m-007951",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1307-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Polotsk, Vitebsk ve çevresi 1307'ye dek Rus knezlik hanedanı içinde kaldı; o yıl Büyük Dük Vytenis Polotsk'u topraklarına kattı. Gediminas öncesi Litvanya'nın doğuya yayılması bu geçişle belirginleşti (burada 1307 esas alındı; Vitebsk'in fiilî geçişi ≈1320 tartışmalıdır)."
+  },
+  {
+   "kimlik": "m-038670",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "t": "1510-01-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "III. Vasili Pskov'u kendi babadan kalma mülkü (votçina) sayıyordu; şehrin seçilmiş görevlilerini Novgorod'a çağırıp tutukladı; veçe ve seçilmiş yönetim kaldırıldı, iki Moskova valisi atandı, yüzlerce aile sürüldü."
+  },
+  {
+   "kimlik": "m-011739",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1584-03-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "IV. İvan'ın ölümüyle zayıf ve çocuksuz oğlu Fyodor tahta geçti; fiilî yönetim kayınbiraderi Boris Godunov'un eline geçti. Rurik hanedanının erkek soyunun tükenmekte olduğu bu dönem, on beş yıl sonra patlak verecek \"Smuta\"nın (Karışıklıklar Dönemi) zeminini hazırladı. Fyodor'un 1598'de çocuksuz ölmesiyle Rurik hanedanı sona erdi."
+  },
+  {
+   "kimlik": "m-012172",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1618-12-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1609-1618 Lehistan-Rus Savaşı'nı sona erdiren Deulino Mütarekesi, 11 Aralık 1618'de imzalandı ve 14,5 yıllık bir ateşkes sağladı; Rusya, Smolensk (Vyazma hariç) ile Çernigov ve Novgorod-Seversk bölgelerindeki 29 şehri Lehistan-Litvanya Birliği'ne bırakmak zorunda kaldı — bu, Kargaşalar Dönemi'nin (Smuta) en ağır toprak kaybıydı. Bölge 1667 Andrusovo Mütarekesi'ne kadar Lehistan'da kalacaktı. Bu kayıplar Romanov çarlarının batıya dönük geri alma siyasetini ve 1654 savaşını besledi."
+  },
+  {
+   "kimlik": "m-012558",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1654-01-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1648'den beri Lehistan-Litvanya'ya karşı ayaklanan Zaporojye Kazakları Hetmanı Bohdan Hmelnitski, Moskova'dan Vasili Buturlin başkanlığında gelen heyetin katıldığı 18 Ocak 1654 (Jülyen 8 Ocak) tarihli Pereyaslav Radası'nda Çar I. Aleksey Mihayloviç'e bağlılık yemini etti; bu, Ukrayna Kazak Hetmanlığı'nın Rusya himayesine girişinin başlangıcı sayılır ve Çernigov-Seversk bölgesinin fiilî denetimini Lehistan'dan Rusya'ya kaydırdı — resmî sınır ise 1667 Andrusovo Mütarekesi'yle çizilecekti. Katılım, Lehistan'la 13 yıl sürecek bir savaşın kapısını açtı."
+  },
+  {
+   "kimlik": "m-012938",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1689-09-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Rusya ile Mançu İmparatorluğu arasındaki ilk sınır bu antlaşmayla kuruldu: hat Argun'u Şilka'ya kadar izledi, oradan kuzeye dönüp Yablonovıy ve Stanovoy sıradağlarının su ayrımıyla Pasifik'e uzandı. Mançular Rusları Amur'daki karakollarını bırakmaya zorladı; yine de Rusya yaklaşık 230.000 km² toprağın hakkını kazandı. Uda ırmağı ile dağlar arasındaki ırmakların aidiyeti açık bırakıldı. Bu, Rusya'nın Avrupa dışı bir güçle imzaladığı ilk büyük antlaşmaydı ve Uzak Doğu'daki yayılmasına ilk hukukî sınırı çizdi."
+  },
+  {
+   "kimlik": "m-013103",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1703-05-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Büyük Kuzey Savaşı sırasında İsveç'ten yeni geri alınan Neva deltasındaki Tavşan Adası'nda, Büyük Petro 16/27 Mayıs 1703'te Petropavlovsk Kalesi'nin (Peter-Pavel Kalesi) temelini attı; bu gün St. Petersburg şehrinin kuruluş tarihi kabul edilir. Petro, bataklık deltayı Batı'ya açılan 'pencere' olarak tasarladı ve şehir 1712'de Rusya'nın yeni başkenti oldu — bölge resmen 1721 Nystad Antlaşması'yla Rusya'ya bağlanacaktı. Rus tarihyazımı şehri Petro'nun Batılılaşma tasarısının simgesi sayar."
+  },
+  {
+   "kimlik": "m-013463",
+   "dosya": "data/olaylar_ek7.js",
+   "t": "1735-03-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Osmanlı tehdidine karşı İran ile ittifak arayan Rusya, on üç yıldır elinde tuttuğu Hazar kıyısı şehirlerini Gence Antlaşması ile Nadir Han'ın (henüz şah unvanını almamış) kumandasındaki İran'a iade etti. TDV İslâm Ansiklopedisi'nin Derbend maddesine göre bu geri çekilme Rusya'nın güneyde iki cepheden (Osmanlı ve İran) birden mücadele etmek istememesinin sonucuydu ve Nadir'in birkaç yıl sonra tahta çıkışının önünü açan askerî itibarını pekiştirdi. Rus idaresindeki Tarki (Tarku) da bu geri çekilmeyle İran tarafına döndü (haritada Gence günü kullanılır). Rus idaresindeki Salyan ve Şâbüran da bu geri çekilmeyle İran tarafına döner (yerleşimlere özgü gün kaynakta yok, haritada Gence günü kullanılır — yaklaşık bilgi). Osmanlı ile Kırım'ın Dağıstan'daki faaliyetleri ve İran'da merkezî idarenin güçlenmesi de Rusya'yı bu adıma zorladı. Sulak ile Kura arasındaki bazı toprakların iadesi de aynı antlaşmaya bağlanır."
+  },
+  {
+   "kimlik": "m-946009",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1771-01-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ubaşa Han yetmiş bin aileyle Cungarya’ya doğru yola çıktı. Volga’nın batısında kalanlar Rus idaresine bağlandı. TDV'nin aktardığına göre yaklaşık 300.000 kişi yola çıktı, yalnız 70.000'i Cungarya'ya varabildi; kafile Balkaş çevresinde Kazak saldırıları ve ağır tabiat şartlarıyla kırıldı. Varanlara Çin yönetimi mülteci muamelesi yaptı."
+  },
+  {
+   "kimlik": "m-013872",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "t": "1773-09-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kendini III. Pyotr ilan eden Yayık Kazağı Pugaçov, Yayık (Ural) Kazakları'nı II. Katerina'ya karşı ayaklandırdı; isyan Başkurtları ve serfleri de sararak Volga-Ural bölgesini kapladı ve 1775 başında bastırıldı. Kazan'ı bile tehdit eden hareket, serflik düzenine karşı en büyük halk isyanı sayılır; Puşkin'in «Yüzbaşının Kızı» romanına da ilham verdi."
+  },
+  {
+   "kimlik": "m-013887",
+   "dosya": "data/olaylar.js",
+   "t": "1774-07-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1768–1774 savaşını bitiren ve Osmanlı tarihinin en ağır antlaşmalarından sayılan Küçük Kaynarca'yla Kırım Hanlığı'na 'bağımsızlık' verildi — fiilen Rus nüfuz alanı yaratılmış oldu. Rusya Karadeniz kıyısına yerleşti, bu denizde donanma bulundurma, ticaret gemilerini Boğazlardan geçirme ve İstanbul'da daimî elçi tutma hakkı kazandı; Ortodoks tebaa üzerindeki muğlak himaye kaydı, sonraki yüzyılın müdahale gerekçelerinin kapısını araladı. İlk kez halkı Müslüman bir toprak Osmanlı hâkimiyetinden çıkarılıyordu. Rusya Kerç, Yenikale ve Kılburun'u aldı; Aluşta, Arabat, Anapa, Taman ve Aşağı Dinyeper bozkırı hanlığın elinde kaldı. Osmanlı'ya yalnız halifelik makamına dinî bağ kaldı; Rusya hanlığı 19 Nisan 1783'te ilhak etti."
+  },
+  {
+   "kimlik": "m-014271",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1795-10-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kościuszko ayaklanmasının bastırılmasının ardından Rusya, Prusya ve Avusturya 24 Ekim 1795'te Lehistan'ın kalan topraklarını paylaştı ve devlet haritadan silindi: Rusya Brest-Litovsk, Grodno ve Vilnius'u; Prusya Varşova, Białystok (1807'ye dek) ve Częstochowa'yı; Avusturya Krakov, Lublin, Radom ve Kielce'yi aldı. Kral Stanisław August 25 Kasım 1795'te tahttan çekildi. Lehistan 123 yıl boyunca haritada yer almayacaktı. Rusya Kurlandiya ile Batı Volinya'yı da aldı; paylaşım XIX. yüzyıl boyunca sürecek Polonya isyanlarının tohumunu ekti."
+  },
+  {
+   "kimlik": "m-014295",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1796-11-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "34 yıllık saltanatı boyunca Rusya'nın topraklarını Karadeniz'e ve Polonya derinliklerine genişleten Katerina'nın ölümü, oğlu Pavel'in kısa ve istikrarsız saltanatının kapısını açtı. Pavel 1801'de bir saray darbesinde öldürüldü."
+  },
+  {
+   "kimlik": "m-015589",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1855-03-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kırım Savaşı'nın ortasında ölen I. Nikolay'ın yerine geçen II. Aleksandr, savaşı sonlandırıp yenilginin ortaya koyduğu yapısal zaafları gidermek için Rus tarihinin en kapsamlı reform programını başlatacaktı. II. Aleksandr 1856'da Paris Barışı'nı imzaladı, 1861'de serfliği kaldırdı; 1881'de suikastla öldürüldü."
+  },
+  {
+   "kimlik": "m-945038",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1873-08-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "General Kaufman'ın seferi sonunda Hîve hanı Rus himayesini kabul etti ve himaye antlaşmasıyla Amu Derya'nın sağ kıyısındaki toprakları Rusya'ya bıraktı. Bölge Amu Derya şubesi adıyla Türkistan genel valiliğine bağlandı. Hîve, Orta Asya'nın üç büyük hanlığından Rusya'ya bağlanan ikincisiydi."
+  },
+  {
+   "kimlik": "m-016116",
+   "dosya": "data/olaylar.js",
+   "t": "1877-04-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Rûmî 1293 yılına denk geldiği için '93 Harbi' diye anılan savaşta Rus orduları iki cepheden saldırdı; Gazi Osman Paşa'nın Plevne savunması ve Ahmed Muhtar Paşa'nın Kafkas muharebeleri destanlaştıysa da cephe çöktü ve Ruslar Yeşilköy'e (Ayastefanos) kadar ilerledi. Savaş Ayastefanos ve Berlin antlaşmalarıyla sonuçlandı. Rusya onu, Nisan İsyanı'nın bastırılmasının Avrupa'da uyandırdığı tepkinin ve İstanbul Konferansı'nın sonuçsuz kalmasının ardından 24 Nisan 1877'de ilan etmişti. Savaş, Balkanlar ve Kafkasya'dan İstanbul'a yönelen, etkileri bugüne uzanan büyük Müslüman göç dalgalarını başlattı; imparatorluğun demografik ve mali yapısı bir daha eski hâline dönemedi."
+  },
+  {
+   "kimlik": "m-016218",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1881-03-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Serfliği kaldıran ve büyük reformları başlatan II. Aleksandr, devrimci \"Halkın İradesi\" (Narodnaya Volya) örgütünün bombalı suikastinde öldürüldü — tam da yeni bir anayasal danışma organı kurmayı onaylamak üzereyken. Rus tarihyazımında bu suikast, reform çağının ani ve trajik biçimde kapanışı, oğlu III. Aleksandr'ın sert gerici (\"karşı-reform\") döneminin doğrudan tetikleyicisi sayılır. III. Aleksandr 1894'e kadar hüküm sürdü ve bir Ruslaştırma siyaseti izledi."
+  },
+  {
+   "kimlik": "m-016471",
+   "dosya": "data/olaylar_dunya_bolge_1109.js",
+   "t": "1894-01-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa ile Rusya, 1892 askerî sözleşmesinin hükümlerini mektup teatisiyle onaylayarak gizli bir ittifak kurdu. Almanya veya onun desteklediği bir devlet taraflardan birine saldırırsa öteki Almanya'ya karşı bütün gücüyle savaşa girecekti. İttifak Üçlü İttifak sürdükçe geçerliydi ve Birinci Dünya Savaşı'nın blok düzenini kurdu. Bismarck'ın kurduğu Almanya merkezli denge düzeni böylece bozuldu."
+  },
+  {
+   "kimlik": "m-016482",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1894-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Son Rus çarı II. Nikolay, hazırlıksız ve isteksiz biçimde tahta çıktı; kendi ifadesiyle \"hükümdarlık işlerine hazır değildi\" — 23 yıllık saltanatı, imparatorluğun ve hanedanın çöküşüyle sonuçlanacaktı. Şubat Devrimi'nde, 1917'de tahttan çekildi."
+  },
+  {
+   "kimlik": "m-017389",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1918-11-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya'nın mütareke imzalamasının ardından Sovyet Merkez Yürütme Komitesi 13 Kasım 1918'de Brest-Litovsk Barışı'nı ve ek antlaşmaları hükümsüz ilan etti; mütareke de antlaşmanın feshini şart koşuyordu. Böylece Brest hattı hukuken düştü. Gün ikincil kaynağa dayanır. Sovyet kuvvetleri Baltık'ta ve Belarus'ta çekilen Alman ordusunun ardından ilerledi."
+  },
+  {
+   "kimlik": "m-017452",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1919-04-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Harekât 19 Nisan 1919'da Polonya süvarisinin şehre saldırmasıyla başladı; Józef Piłsudski'nin birlikleri iki gün içinde Wilno'yu Kızıl Ordu'dan aldı. Litvanya şehri iddia etmeyi sürdürdü ve Vilnius sorunu iki savaş arası Litvanya-Polonya ilişkilerini zehirledi."
+  },
+  {
+   "kimlik": "m-039217",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "t": "1920-04-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Pilsudski ile Petlura'nın Varşova Antlaşması (21 Nisan 1920) sonrası Polonya-Ukrayna kuvvetleri 25 Nisan'da Kiev'e ilerledi; 7 Mayıs'ta şehir alındı, Haziran'da Kızıl Ordu karşı taarruzla Polonya'ya yürüdü. Savaş 18 Mart 1921'deki Riga Barışı'yla bitti."
+  },
+  {
+   "kimlik": "m-017626",
+   "dosya": "data/olaylar_p0917dunya.js",
+   "t": "1921-02-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "26 Mayıs 1918'de bağımsızlığını ilân eden Gürcistan, Şubat 1921'de Sovyet Rusya tarafından işgal edildi; 25 Şubat 1921'de Bolşevikler Tiflis'e girerek Sovyet rejimini kurdu. Bu olayla Gori, Telavi ve Duşeti (doğu Gürcistan) Sovyet Rusya denetimine geçti. Gürcistan hükûmeti sürgüne gitti, ülkede Gürcistan Sovyet Cumhuriyeti ilan edildi."
+  },
+  {
+   "kimlik": "m-017631",
+   "dosya": "data/olaylar_p0049.js",
+   "t": "1921-03-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "TBMM hükümeti ile Sovyet Rusya arasında 16 Mart 1921'de Moskova Antlaşması imzalandı. TDV'nin Kars maddesine göre bu antlaşma ile 13 Ekim 1921'deki Kars Antlaşması'nın sınır düzenlemeleri sonucunda Kars yeni Türk devletinin sınırları içinde kaldı. Ahıska maddesine göre ise Ahıska bu antlaşmayla Gürcistan Sovyet Sosyalist Cumhuriyeti'nin Tiflis vilâyetine bağlandı. Doğu sınırı, yedi ay sonra Güney Kafkasya cumhuriyetleriyle imzalanan Kars Antlaşması'yla kesinleşecekti. Bu antlaşmayla Batum ve Acara (Hulo, Sarp, Murvaneti, Makhalak'auri) Sovyet Gürcistanı'na bırakıldı. Sınır Arpaçay-Aras hattında belirlendi. Sovyet Rusya Misak-ı Millî'yi fiilen tanıdı ve Ankara hükûmetine malî ve askerî yardımın yolunu açtı."
+  },
+  {
+   "kimlik": "m-017661",
+   "dosya": "data/kronoloji_sinir_turkiye.js",
+   "t": "1921-10-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "TBMM Hükûmeti, Sovyet Rusya'nın katılımıyla Ermenistan, Gürcistan ve Azerbaycan sovyet cumhuriyetleriyle Moskova Antlaşması'nın sınırını teyit eden antlaşmayı imzaladı. Kars ile Ardahan bu antlaşmayla Türkiye'de, Batum Gürcistan'da kaldı. Bu olayla Sarp (Karadeniz kıyısındaki sınır başı) Türkiye'ye geçti."
+  },
+  {
+   "kimlik": "m-018057",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1939-08-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya ile Sovyetler Birliği Moskova'da saldırmazlık antlaşması imzaladı. Gizli ek protokol Polonya'yı Narew, Vistül ve San nehirleri hattında böldü, Baltık'ta sınırı Litvanya'nın kuzey sınırı olarak çizdi ve Sovyetlerin Besarabya üzerindeki ilgisini kabul etti. 1939-40'ta Polonya, Baltık devletleri, Finlandiya ve Romanya'yı etkileyen toprak değişikliklerinin çerçevesi bu protokoldür. Pakt, İkinci Dünya Savaşı'nın başlamasının ve 1940 ilhaklarının siyasî temelini attı."
+  },
+  {
+   "kimlik": "m-018068",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1939-09-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "17 Eylül 1939 sabahı Polonya elçisine verilen Sovyet notası Polonya devletinin çöktüğünü öne sürdü; Kızıl Ordu yaklaşık sabah 5'te Polonya sınırını geçti. Eylem Molotov-Ribbentrop Paktı gizli protokolündeki nüfuz bölüşümüne dayanıyordu. Tek tek şehirlerin (Brest, Grodno vb.) teslim günleri bu kaynaklarla doğrulanmadı. Bu harekâtla Kovel, Lutsk, Volodymyr (Batı Volhinya) ve Yazlovets (Doğu Galiçya) Sovyet denetimine geçti. Batı Ukrayna ile Batı Belarus Kasım 1939'da resmen SSCB'ye katıldı."
+  },
+  {
+   "kimlik": "m-039253",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "t": "1939-11-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sovyet birlikleri Mainila olayını gerekçe göstererek Finlandiya'ya saldırdı; Fin direnişi sürdü, SSCB Milletler Cemiyeti'nden çıkarıldı (14 Aralık). Moskova, Otto Kuusinen başkanlığında bir kukla hükûmet kurdu ve Fin işçilerinin Sovyetleri kurtarıcı sayacağını umdu. Savaş Mart 1940'ta Moskova Barışı'yla bitti."
+  },
+  {
+   "kimlik": "m-018088",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1940-03-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kış Savaşı'nı bitiren 12 Mart 1940 Moskova Antlaşması Finlandiya'ya Karelya Berzahı'nı Viipuri ile, Sortavala ve Käkisalmi'yi, Salla'nın bir kısmını ve Hanko'nun otuz yıllığına deniz üssü olarak kiralanmasını yükledi. Finlandiya Ladoga kıyılarını, Fin Körfezi'ndeki bazı adaları ve Rıbaçi Yarımadası'ndaki payını da bıraktı; toprağının yaklaşık yüzde 11'ini yitirdi. Sınır böylece Leningrad'dan uzaklaştı, çatışma 13 Mart öğlen durdu. Petsamo ise SSCB'nin savaşta işgal ettiği ve antlaşmayla Finlandiya'ya iade ettiği bölgedir, 1940'ta devredilmedi (Petsamo 1944'te el değiştirdi). Bu antlaşmayla Terijoki (Karelya Berzahı) Sovyetler Birliği'ne geçti."
+  },
+  {
+   "kimlik": "m-039258",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "t": "1940-06-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Haziran 1940 ültimatomlarının ardından Kızıl Ordu Litvanya'yı, 16-17 Haziran'da Letonya ve Estonya'yı işgal etti; hükûmetler değiştirilip Ağustos 1940'ta üç ülke SSCB'ye katıldı (ayrı madde mevcut: 6 Ağustos). Molotov ültimatomu 14 Haziran gece yarısından hemen önce vermişti; Cumhurbaşkanı Smetona ve bazı devlet adamları Alman sınırından ülkeyi terk etti."
+  },
+  {
+   "kimlik": "m-018182",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1941-06-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Nazi Almanyası, Polonya'yı paylaştığı müttefiki Sovyetler Birliği'ne ani bir saldırı başlattı. Eylül sonuna kadar Alman kuvvetleri Leningrad'a ulaştı; Baltık, Beyaz Rusya ve Ukrayna'nın büyük kısmı Alman işgaline girdi. Molotov-Ribbentrop Paktı böylece çöktü; Sovyet-Alman savaşı İkinci Dünya Savaşı'nın belirleyici cephesi oldu."
+  },
+  {
+   "kimlik": "m-018383",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1944-10-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Tuva 1921'den beri resmen bağımsızdı. Küçük Hural'ın başvurusu üzerine SSCB Yüksek Sovyeti Prezidyumu 11 Ekim 1944'te Tuva'nın SSCB'ye kabulüne karar verdi; bölge RSFSR içinde Tuva Özerk Oblastı oldu (karar 1 Kasım 1944'te yürürlüğe girdi). Kızıl oblastın merkezi oldu."
+  },
+  {
+   "kimlik": "m-018443",
+   "dosya": "data/olaylar_avmac_c_1029.js",
+   "t": "1945-04-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Macaristan'a giren Sovyet ordusu 4 Nisan 1945'te Alman etkisini sona erdirdi ve ülkenin tamamını denetimine aldı. Macaristan 1946'ya kadar Müttefik (Sovyet) Kontrol Komisyonu denetiminde kaldı; cumhuriyet 1 Şubat 1946'da ilân edildi."
+  },
+  {
+   "kimlik": "m-018445",
+   "dosya": "data/olaylar_avmac_c_1029.js",
+   "t": "1945-04-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "30 Mart'ta Avusturya topraklarına giren Kızıl Ordu 5 Nisan 1945'te Viyana'nın batı kenarına ulaştı; 13 Nisan saat 14'te Sovyet komutanlığı çatışmanın bittiğini bildirdi. Renner'in geçici hükûmeti iki hafta sonra, 27 Nisan'da Avusturya'nın bağımsızlığını ilân etti (haritada Viyana zinciri 27 Nisan'da Almanya'dan II. Cumhuriyet'e döner). Ülkenin doğusu da Sovyet denetimindeydi."
+  },
+  {
+   "kimlik": "m-018481",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1945-08-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "SSCB Japonya ile Tarafsızlık Paktı'nı Nisan'da feshetmişti. Molotov 8 Ağustos'ta Japon Büyükelçisi Sato'ya Sovyet hükûmetinin 9 Ağustos'tan itibaren kendisini Japonya ile savaş hâlinde sayacağını bildirdi. Ertesi gün Kızıl Ordu Mançurya'ya girdi; Yalta'da kararlaştırılan Uzak Doğu toprak düzeni bu savaşla uygulamaya geçti. Sovyet kuvvetleri Eylül 1945'e kadar Güney Sahalin ile Kuril Adaları'nı da aldı."
+  },
+  {
+   "kimlik": "m-018805",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1990-03-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Vytautas Landsbergis başkanlığındaki Litvanya Yüksek Konseyi, 11 Mart 1990'da 'Litvanya Devleti'nin Bağımsızlığının Yeniden Kurulması Hakkında Kanun'u kabul etti. Moskova tanımadı, ekonomik ablukaya başladı; fiilî ayrılık Ağustos-Eylül 1991'de gerçekleşti. Litvanya SSCB'den ayrılan ilk birlik cumhuriyeti oldu; Ocak 1991'de Vilnius'ta Sovyet birliklerinin kanlı müdahalesi yaşandı."
+  },
+  {
+   "kimlik": "m-018810",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1990-06-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "RSFSR I. Halk Temsilcileri Kongresi 12 Haziran 1990'da Devlet Egemenliği Bildirisi'ni kabul etti: RSFSR kanunlarının birlik kanunları üzerindeki üstünlüğü ilan edildi; bu çekişmeye «yasalar savaşı» denir. Toprak değişikliği doğurmadı; SSCB'nin dağılma sürecinin başlangıç adımlarından biridir ve Rusya'da 'Rusya Günü' olarak anılır."
+  },
+  {
+   "kimlik": "m-018826",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1991-08-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ukrayna Yüksek Rada'sı 24 Ağustos 1991'de Bağımsızlık Bildirgesi'ni kabul etti; 1 Aralık 1991 referandumunda halk %90'dan fazla oyla onayladı. Bu olayla Ukrayna SSC'nin bütün şehirleri (Lvov, Kovel, Lutsk, Rivne, Volodymyr-Volynskyi, Yazlofça, Çernigov, Herson, Mariupol, İsmail, Kili dahil) SSCB'den ayrılıp bağımsız Ukrayna'ya geçti. 1954'ten beri Ukrayna SSC'ye bağlı Kırım (Akmescid, Akyar/Sivastopol, Kefe, Kerç, Bahçesaray) da bu ilânla Ukrayna'ya geçti (devir günü 19 Şubat 1954) ve Kırım Özerk Cumhuriyeti olarak onun içinde kaldı. Haritada bütün bu yerleşimlerin kırılma günü 24 Ağustos 1991'dir; SSCB'nin 26 Aralık 1991'deki hukukî feshi Ukrayna'da yeni bir toprak değişimi doğurmadı."
+  },
+  {
+   "kimlik": "m-018846",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1991-12-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "21 Aralık 1991'de Alma-Ata'da Azerbaycan, Ermenistan, Belarus, Kazakistan, Kırgızistan, Moldova, Rusya, Tacikistan, Türkmenistan, Özbekistan ve Ukrayna liderleri Alma-Ata Bildirisi'ni imzaladı: 8 Aralık Belovej Anlaşması'yla kurulan Bağımsız Devletler Topluluğu on bir üyeye genişledi ve 'BDT'nin kurulmasıyla SSCB'nin varlığının sona erdiği' kabul edildi. Toprak değişikliği doğurmadı; SSCB'nin hukukî feshi 26 Aralık 1991'dedir. Rusya, SSCB'nin devamı olan devlet olarak kabul edildi."
+  },
+  {
+   "kimlik": "m-017307",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1918-04-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "29 Nisan 1918'de Kiev'de Alman desteğiyle askerî darbe yapıldı ve Merkezî Rada devrildi; Pavlo Skoropadski hetman ilan edildi ve Hetman hükümeti 14 Aralık 1918'e dek Kiev'i yönetti. Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi). Bu darbeyle Hacıbey (Odessa) dahil UNR toprakları Ukrayna Devleti (Hetmanlık) idaresine geçti."
+  },
+  {
+   "kimlik": "m-017420",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1918-12-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Hetman karşıtı Direktuvar güçleri 14 Aralık 1918'de Kiev'i aldı, Skoropadski çekildi; UNR cumhuriyet idaresi yeniden kuruldu. Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi)."
+  },
+  {
+   "kimlik": "m-017245",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1917-11-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Merkezî Rada'nın Üçüncü Üniversal'iyle (20 Kasım 1917) Ukrayna Halk Cumhuriyeti Rusya ile federasyon içinde ilan edildi; Kiev UNR idaresine girer. Ocak 1918'de Dördüncü Üniversal bağımsızlığı ilan etti. Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) haritada bu tarihlerde Kiev ile aynı yönetimde gösterilir (yaklaşık bilgi). Bu ilanla Hacıbey (Odessa) (Herson guberniyası), Lutsk ve Volodymyr-Volynskyi (Volin guberniyası) Ukrayna Halk Cumhuriyeti'nin toprağı ilan edildi."
+  },
+  {
+   "kimlik": "m-952104",
+   "dosya": "data/kronoloji_sinir_iberya3012.js",
+   "t": "1810-02-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Málaga halkı bir keşişin önderliğinde silaha sarılmıştı. Sebastiani Antequera üzerinden gelip geçitleri açtı, şehri hücumla aldı ve ağır bir vergi koydu. Mart ayında Ronda'da da bir Fransız garnizonu bulunuyordu."
   }
  ]
 }
