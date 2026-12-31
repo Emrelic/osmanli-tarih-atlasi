@@ -3116,3 +3116,42 @@ M. Gunnarsdóttir (doktora tezi 2023, özet okundu): ilan 18 Ağustos 1786, kara
 
 ## Ç-KOLDING-1864 — Kolding hangi gün işgal edildi (31 Aralık 2026, DUZELT-KUZEY-0101)
 lex.dk «2. Slesvigske Krig 1864» (okundu): 17 Şubat · Jørgensen, «1864 – Menschen zwischen den Mächten» içinde (Hamburg University Press, okundu): 18 Şubat. KARAR: 18 Şubat; yerel tarih çalışması. Üçüncü kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-DENYANKE-KURULUS — Denyanke hanedanı ne zaman kuruldu (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V (Barry): 1490'lar · UNESCO General History of Africa IV ve TDV: 1512. KARAR: 1512. DURUM: AÇIK.
+
+## Ç-AKWAMU-GA — Akwamu Ga başkentini ne zaman aldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V (Boahen, PDF s. 442): 1681 · Britannica: 1677 (kaynak sayılmaz). KARAR: 1681. DURUM: KAPALI.
+
+## Ç-KANTA-OLUM — Kebbi hükümdarı Kanta ne zaman öldü (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Okunan kayıtlarda 1554, 1556 ve 1561. DURUM: AÇIK.
+
+## Ç-KEBBI-KURUCU — Birnin Kebbi'yi kim kurdu (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Lugard: 1544, başka bir hükümdar · UNESCO General History of Africa IV: Kanta. DURUM: AÇIK.
+
+## Ç-NATAL-1842 — Port Natal kuşatması ne zaman kaldırıldı ve Natal ne zaman ilhak edildi (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Kuşatma 24 ya da 26 Haziran 1842: AÇIK. İlhak 4 ya da 12 Mayıs 1843: KARAR 12 Mayıs, KAPALI.
+
+## Ç-NIORO-1855 — Nioro ve Kaarta el-Hâc Ömer'e ne zaman geçti (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+TDV «el-Hâc Ömer»: Kaarta 11 Kasım 1854 · UNESCO General History of Africa VI (Ly-Tall, PDF s. 641): Nioro'ya giriş 11 Nisan 1855 · Sow (IRD 2014): 1855. KARAR: 11 Nisan 1855 (TDV'ye karşı iki kaynak yılda birleşiyor; günü yalnız GHA verir). DURUM: KAPALI.
+
+## Ç-KONG-YIKIM — Kong'u kim, ne zaman yıktı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+TDV «Fildişi Sahili»: 1895, Fransızlar · UNESCO General History of Africa VII (PDF s. 151): Mayıs 1897, Samori. KARAR: Samori, Mayıs 1897. DURUM: AÇIK (ikinci bağımsız kaynak okunmadı).
+
+## Ç-MARYLAND-1857 — Maryland Liberya'ya ne zaman katıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+TDV «Liberya»: 1857 · UNESCO General History of Africa VI (Daget, PDF s. 108): 1856. KARAR: 1857 (TDV). DURUM: AÇIK.
+
+## Ç-JOLOF-DAGILMA — Jolof birliği ne zaman dağıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V: PDF s. 96 «1520'ye doğru», PDF s. 326 XVI. yüzyılın ikinci yarısı · atlas künyesi: Danki savaşı 1549. KARAR: 1549 kaldı. DURUM: AÇIK.
+
+## Ç-TIMBUKTU-1430 — Tuaregler Timbuktu'yu ne zaman aldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Atlas: 1430 · UNESCO General History of Africa IV (PDF s. 198): 1433 dolayı. KARAR: 1430 kaldı. DURUM: AÇIK.
+
+## Ç-SIDAMO-1891 — Sidamo Habeşistan'a ne zaman katıldı (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Künye: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: üst sınır 12 Şubat 1893 yazıldı. DURUM: AÇIK (1897 elendi; yılı veren akademik kaynak okunmadı).
+
+## Ç-DAMAGARAM-KURULUS — Damagaram Sultanlığı ne zaman kuruldu (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+UNESCO General History of Africa V (Laya, PDF s. 490): XVIII. yüzyıl başı · aynı eser VI (Last, PDF s. 561): XIX. yüzyıl başı. KARAR: XVIII. yüzyıl başı (konunun kendi bölümü, Salifou 1971'e dayanır). DURUM: AÇIK.
+
+## Ç-KILVE-1512 — Portekizliler Kilve'den ne zaman çekildi (1 Ocak 2027, DUZELT-AFRIKA2-0101)
+Saad 1979 (özet) ve UNESCO General History of Africa V (Salim, PDF s. 785): 1512 · TDV «Kilve»: 1513'te adayı harabeye çevirip ayrıldılar. KARAR: 1512 (iki kaynak). DURUM: KAPALI.
