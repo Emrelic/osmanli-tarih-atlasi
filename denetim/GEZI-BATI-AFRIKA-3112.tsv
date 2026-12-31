@@ -25,3 +25,5 @@ S-9	tekrur	1861-03-10#1	kuşku	Nioro, Kayes, Bamako ve Mopti "Fransa İmparatorl
 S-9	tekrur	1862-01-01#1	kuşku	Madde Hamdullahi'nin alınıp Masina'nın katıldığını söylüyor; o gün Hamdullahi hâlâ Massina boyalı (veri: massina t 1862-05-16, madde yıl hassasiyetinde 01-01).
 S-9	tekrur	1864-02-14#1	kuşku	Mopti "Fransa İmparatorluğu" boyalı, veride Mopti 1862-05-16..1893 tekrur (koşu 1228 veriden eski olabilir).
 S-10	solima-yalunka	1800-01-01#1	kuşku	Maddenin konusu dışında: 1800'de Freetown'dan içeriye geniş bir alan "Britanya" boyalı; o gün koloni yalnız Freetown yarımadasıydı (olasılıkla noktasız bölge emilmesi). [veride sınanmadı]
+S-17	mossi-vagadugu	1281-01-01#1	kesin	Madde metni "1281 Mossi krallığı kuruldu"; devletler.js ic_not_f bunun epok damgası olduğunu, kuruluş tarihi olmadığını (TDV: XII. yy sonu) beyan ediyor.
+S-17	mossi-vagadugu	1890-01-01#1	kuşku	Bobo-Dioulasso 1281-1896 boyunca Mossi (Vagadugu) boyalı; Bobo ülkesi Mossi krallığına bağlı değildi (veri: Bobo-Diulasso s: mossi-vagadugu 1281-1896; genel bilgi, kaynakla sınanmadı).
