@@ -4600,8 +4600,6 @@ BILINEN_AYRI = {
      "Osmanlı-İki Sicilya (Napoli) Savunma İttifakı — Fransa'ya karşı ortak dava"),  # no 124 AYRI: Rus ittifakı / Napoli ittifakı
     ('Tilsit Antlaşması — Prusya topraklarının yarısını kaybetti, Varşova Dukalığı kuruldu',
      "Tilsit: Prusya Doğu Frizya'yı bıraktı; bölge Hollanda Krallığı'na verildi"),  # no 125 PARCA: Tilsit (parça: Doğu Frizya)
-    ("Holland Krallığı'nın Fransa'ya ilhakı (Rambouillet Kararnamesi)",
-     "Doğu Frizya Hollanda ile birlikte Fransa'ya ilhak edildi"),  # no 126 PARCA: Hollanda ilhakı (parça: Doğu Frizya)
     ("Gülistan Antlaşması — Kafkasya'nın büyük kısmı kaybedildi",
      "Gülistan Antlaşması: Kafkasya'daki hanlıklar Rusya'ya bırakıldı"),  # no 127 GORUNUM: Gülistan
     ("Sugauli ile Kali'nin batısı İngiliz idaresine geçti — Kumaon'un Tibet sınırı İngiliz sınırı oldu",

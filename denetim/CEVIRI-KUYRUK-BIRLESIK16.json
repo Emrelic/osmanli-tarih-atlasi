@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15'in dondurulan ucuna (33d65c0b80) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 497,
+  "madde": 499,
   "silinen": 57,
   "kunye": 20
  },
@@ -913,6 +913,18 @@
    "yer": "Lahey, Maastricht, Terneuzen, Hulst"
   },
   {
+   "kimlik": "m-014274",
+   "dosya": "data/olaylar_ek11.js",
+   "t": "1796-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "d": "Kaçar aşiretinin reisi Ağa Muhammed Han, Zend hâkimiyetini yıkıp Horasan'daki son Afşar direncini de kırarak İran'ı yeniden tek elde topladı ve Tahran'ı başkent yaptı. Kırk dokuz yıllık parçalanma dönemi böylece kapandı; bundan sonra Osmanlı'nın doğu komşusu 1923'e kadar Kaçar İran'ı olacaktı. Afşar hükümdarı Şâhruh, 1796'da Meşhed'e gelen Ağa Muhammed Şah'ı karşıladı ve şehir Kaçar hâkimiyetine girdi."
+  },
+  {
    "kimlik": "m-014289",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1796-06-26",
@@ -1418,6 +1430,18 @@
    ],
    "d": "Berlin Antlaşması'na taraf devletler Ağustos–Eylül 1880'deki nota değişimiyle 1878 senedinin 6. ve 7. maddelerini değiştirdi. Silistre–Karaorman yolu Bulgaristan'da bırakıldı, Arap Tabya tepesi Romanya'da kaldı.",
    "gun": "Ağustos-Eylül 1880"
+  },
+  {
+   "kimlik": "m-016267",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1883-02-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "d": "Güzergâh: Mombasa → Rabai → Taveta → Ngongo (Kikuyu sınırı) → Naivasha gölü → Baringo gölü → Kavirondo (Viktorya gölü kıyısı)."
   },
   {
    "kimlik": "m-016302",
