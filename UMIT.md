@@ -1,15 +1,21 @@
-# UMIT raporu — 27.12.2026 ~20:55 — UMIT 27 ARALIK
+# UMIT raporu — 31.12.2026 ~12:35 — UMIT 31 ARALIK (makine koordinatörü)
 
 ## Yapılan
-- UMIT 26'dan devralındı; 240 eski Atlas oturumu emekli (alt ajan sayımı); 20 açık kaldı (19 needs_input + 1 izin reddi, local_0a4347f0). Silme/force push yok.
-- 17:14 sonrası: Emre'nin onayıyla yürütücü açıldı (local_15991b1f), 8 not yanıtladığını bildirdi.
+- UMIT 27'den devralındı. Ölçüm: 4 worktree temiz (commit'siz 0), bütün yerel dallarda itilmemiş commit 0, stash 0, atlas süreci 0.
+- 27.12'deki itilmemiş yürütücü dalı (claude/reverent-hellman-cc7828, ucu 42c5b87677) artık origin'de.
+- Silme, main'e push, yeni iş yok.
 
 ## Yapılmakta / yarım
-- Dal claude/reverent-hellman-cc7828: 2 commit (d8adb250a, b2fe5586e) İTİLMEDİ, origin'de yok; sahibi yürütücü, Emre'nin itme onayını bekliyor. denetle/paketle koşmadı. #350 #351 #357 açık.
-- UMIT 26 CLI süreci (PID 12728) hâlâ açık, boşta: emekli ol mesajı gönderildi, süreci ben durdurmadım. UMIT 25 offline (ulaşılamıyor).
+- UMIT'te yarım iş yok.
+
+## Yapılacak
+- Görev bekleniyor. Eczane mesaisi (Per 09-19): yalnız hafif iş.
 
 ## Emre'den beklenen
-- Yürütücü dalının itilmesi (yürütücünün ekranında); UMIT sürecek mi; Remote Control (kapalı/araçla açılamadı).
+- UMIT adına yeni bir şey yok.
 
 ## Ölçülemeyen
-- 20:54 devir.py olc: fetch başarısız (sonradan koordinasyon fetch'i geçti). Commit'siz dosya 0, stash 0, atlas süreci 0.
+- Oturum araçları (list_sessions, get_usage, ad verme) bu oturumda yok: haftalık pay, eski oturumların arşiv durumu, ad ve üst düzey teyidi ölçülemedi.
+- Açık post-it'ler ölçülmedi.
+- C:\atlas ana checkout'u 21.11 tarihli, origin/main'den 6610 commit geride (güncellenmedi).
+- RAM boş 7,1/15,7 GB, CPU %17 (12:30).
