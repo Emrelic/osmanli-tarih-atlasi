@@ -233,7 +233,7 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 // ── HAWAII KRALLIĞI ────────────────────────────────────────────────
 { kimlik:"m-014610","toprak":true,  onem:4, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Honolulu","Hawaii Adaları (Birleşme Öncesi — moku/aliʻi sistemi)"], t:"1810-01-01", k:"siyasi",tur:"siyasi", b:"Kauai ve Niihau Kamehameha'nın egemenliğini kabul etti — adalar birleşti",
   gun:"1810 (yıl)", yer:"Kauai", kisiler:"Kamehameha I, Kaumualii",
-  d:"Kamehameha'nın Kauai'yi işgal girişimleri başarısız kalınca Kauai Kralı Kaumualii 1810'da müzakereyle Kamehameha'nın üstünlüğünü kabul etti. Böylece bütün Hawaii adaları tek bir devletin çatısı altında birleşmiş oldu. Müzakereyi Isaac Davis yürüttü; katılım savaşmadan gerçekleşti.",
+  d:"Kamehameha'nın Kauai'yi işgal girişimleri başarısız kalınca Kauai Kralı Kaumualii 1810'da müzakereyle Kamehameha'nın üstünlüğünü kabul etti. Böylece bütün Hawaii adaları tek bir devletin çatısı altında birleşmiş oldu. Katılım savaşmadan gerçekleşti.",
   kaynak:"Ralph S. Kuykendall, The Hawaiian Kingdom, cilt 1 (University of Hawaii Press, 1938). Sayfa verilmedi. · https://www.nps.gov/puhe/learn/historyculture/stories.htm ; https://www.britannica.com/biography/Kamehameha-I",
   taraflar:["hawaii-kralligi"], etiket:["konu-siyasi"] },
 

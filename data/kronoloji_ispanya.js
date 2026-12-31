@@ -259,8 +259,8 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-011303","toprak":false,  t:"1556-01-16", b:"Şarlken'in tahttan çekilmesi — İspanya tacı II. Felipe'ye geçti", tur:"hanedan", onem:5, dunya:3, kapsam:"ic", yer_id:"",
   etiket:["hanedan","konu-hanedan"],
-  d:"Şarlken, Brüksel'de düzenlenen törenle Alçak Ülkeler'i oğlu Felipe'ye devretti; imparatorluk unvanını ise kardeşi Ferdinand'a bıraktı. Bu ayrım, Habsburg hanedanının Avusturya ve İspanya kollarının bundan böyle ayrı yürüyeceğinin ilanıydı.",
-  kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)", yer_kon:[50.8466,4.3528] },
+  d:"Şarlken, 25 Ekim 1555'te Brüksel'de düzenlenen törenle Alçak Ülkeler'i, 16 Ocak 1556'da da İspanya tacını oğlu Felipe'ye devretti; imparatorluk unvanını ise kardeşi Ferdinand'a bıraktı. Bu ayrım, Habsburg hanedanının Avusturya ve İspanya kollarının bundan böyle ayrı yürüyeceğinin ilanıydı.",
+  kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714) · Treccani (Enciclopedia Italiana), «Filippo II re di Spagna»: 25 ottobre Fiandre, 16 gennaio 1556 Castiglia ve Aragona", yer_kon:[50.8466,4.3528] },
 
 // ───────────────────────────────────────────────────────────────────
 // III. II. FELİPE — ALTIN ÇAĞ VE AKDENİZ CEPHESİ (1556-1598)

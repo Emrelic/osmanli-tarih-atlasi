@@ -2966,5 +2966,19 @@
   "t": "1962-01-01",
   "b": "Batı Samoa, Yeni Zelanda vesayetinden çıkıp bağımsız Samoa oldu; Apia başkent olarak bağımsız devlete geçti.",
   "alan": "d"
+ },
+ {
+  "kimlik": "m-010300",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1498-05-20",
+  "b": "Gama Hindistan'a, Kalikut açığına demirliyor",
+  "alan": "yer"
+ },
+ {
+  "kimlik": "m-013944",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1778-01-01",
+  "b": "Cook Hawaii Adaları'nı ilk kez görüyor",
+  "alan": "gun"
  }
 ]

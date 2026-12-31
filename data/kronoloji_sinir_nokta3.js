@@ -1,6 +1,6 @@
 // -*- coding: utf-8 -*-
 // data/kronoloji_sinir_nokta3.js — SINIR KRONOLOJISI · bekletilen noktalarin egemenlik devirleri (3. tur)
-// window.KRONOLOJI_SINIR_NOKTA3 — SUMER-2000 kampanyasi · 14 Ekim 2026 · URETILMIS DOSYA (scratchpad/bekle-yaz.py)
+// window.KRONOLOJI_SINIR_NOKTA3 — SUMER-2000 kampanyasi · 14 Ekim 2026 · ELLE BAKILIYOR (ilk surum scratchpad betigiyle uretildi; betik EMEKLI)
 
 window.KRONOLOJI_SINIR_NOKTA3 = [
 { "kimlik":"m-007583","toprak":true, "t": "1276-11-21", "devlet": "almanya", "taraflar": ["avusturya-dukaligi", "almanya"], "b": "Viyana Baris'i ile Bohemya Krali II. Ottokar Avusturya'yi birakti; Wiener Neustadt Avusturya Dukaligi'nden Kutsal Roma / Almanya'ya (Kral I. Rudolf) gecti.", "tur": "antlasma", "onem": 3, "dunya": 2, "kapsam": "dis", "etiket": ["sinir", "sinif-d", "konu-siyasi", "avusturya-dukaligi", "almanya"], "yer_id": "Wiener Neustadt", "gun": "21 Kasim 1276", "d": "Ruhsuz ilan edilen Ottokar, Rudolf'un Viyana onundeki kampinda baris yapti; Avusturya, Steiermark, Karintiya ve Kranj'i birakip yalniz Bohemya ve Moravya'yi lehen olarak aldi. Avusturya topraklari Imparatorluk'a donduler.", "kaynak": "https://www.habsburger.net/en/chapter/king-ottokars-fortune-and-end (Kasim 1276); gun: Almanca kaynak ozeti, dogrudan sayfa cekimiyle dogrulanmadi", "sinif": "D"},

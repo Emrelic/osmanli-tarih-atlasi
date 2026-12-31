@@ -4049,7 +4049,7 @@ BILINEN_AYRI = {
     ("Japonya Kore'deki teslim belgesini imzaladı; güney Kore (Seul, Pusan, Incheon) ABD Ordu Askerî Hükümeti idaresine geçti",
      "Kore'de Japon teslimiyeti: 38. paralelin kuzeyi (Pyongyang, Kaesong, Hamhung) Sovyet idaresinde"),
     ("Malaya Birliği kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birliğe katıldı",
-     "Malaya Birliği kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birliğe katıldı (Labuan zincirde hatalı)"),
+     "Malaya Birliği kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birliğe katıldı"),
     ("Ingiliz Hindistani bolundu: Hindistan Dominyonu (Delhi, Agra, Benares, Ahmedabad, Nagpur vb.) bagimsiz oldu",
      "Meysur Racaligi Hindistan Dominyonu'na katildi (Bangalor, Seringapatam, Meysur)"),
     ("Meysur Racaligi Hindistan Dominyonu'na katildi (Bangalor, Seringapatam, Meysur)",
