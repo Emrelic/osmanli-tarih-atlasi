@@ -1,0 +1,60 @@
+bulgu_no	hukum	gerekce	dosya_satir
+S1	dogru	24 Ocak ile 2 Şubat 1848 arası dokuz gün; «haftalar önce» yanlış	data/kronoloji_cok_kuzey_amerika_k2.js:37
+S2	yanlis-alarm	12 Mart 1914 yasanın günü, bu olayın değil; kaynak kasaba için yalnız «1915, spring» diyor. Yer tutucu ve gun alanı tutarlı	data/olaylar_2s_0919.js:408
+S3	dogru	Gün yer tutucu; kayıt ay veriyor (Kasım 1943), t olaydan önceye düşüyor	data/kronoloji_cok_1923_1945.js:5622
+S4	dogru	Gün yer tutucu; kayıt ay veriyor (Ekim 1778), t olaydan önceye düşüyor	data/devletler.js:4877
+S4	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:4877
+S5	dogru	Gün yer tutucu; kayıt ay veriyor (Mart 1819), t olaydan önceye düşüyor	data/devletler.js:4659
+S5	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:4659
+S6	dogru	Aynı kişi devletler.js m-027154, m-027219 ve künye notunda Shanawdithit	data/kronoloji_sinir_maddesiz3012.js:96
+S6	dogru	Aynı yazım birliği	data/kronoloji_sinir_maddesiz3012.js:96
+S7	dogru	Gün yer tutucu; kayıt ay veriyor (Ağustos 1830), t olaydan önceye düşüyor	data/devletler.js:4760
+S8	dogru	Altıncı ulus 1722de katıldı (m-026089); 1450 için «Altı Millet» çelişik	data/devletler.js:9178
+S9	dogru	Temmuz DCB ve ikincillerde ortak, yalnız gün çelişik. ic_not «çekilmemeli, ay tek kaynakta» diyor ama kendi k2 notu da Temmuz veriyor; uygulayan karar vermeli	data/kronoloji_cok_ince_kuzey_amerika.js:102
+S10	dogru	DCB «late August», ikincil 19 Ağustos: ay ortak, Jülyen (1582 öncesi). ic_not t değişmesin diyor; uygulayan karar vermeli	data/kronoloji_cok_ince_kuzey_amerika.js:29
+S11	dogru	DCB okunmuş: Ağustos 1765 Chateau Bay buluşması	data/devletler.js:4516
+S11	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:4516
+S12	dogru	Kaydın b alanı «ilk elçisini» diyor; Envoy Extraordinary elçilik düzeyi, büyükelçilik değil	data/kronoloji_cok_1923_1945.js:611
+S13	dogru	Gün yer tutucu; kayıt ay veriyor (Aralık 1826), t olaydan önceye düşüyor	data/devletler.js:4995
+S13	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:4995
+S14	dogru	Gün yer tutucu; kayıt ay veriyor (Şubat 1786), t olaydan önceye düşüyor	data/devletler.js:9411
+S14	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:9411
+S15	kaynak-gerekir	Evre tarihi (arama özeti) ile 1450 boşalma (m-024559 kaynaksız; m-024563 1350-1450 gerileme) çelişiyor; hangisi doğru veriden çıkmıyor	data/devletler.js:5053
+S16	dogru	Kappler 9 Ekim 1833 arazi devrini veriyor; aynı antlaşma; Gregoryen	data/devletler.js:4850
+S17	dogru	1 Ağustos kayıtta dayanaksız diye yazılı; m-025934, künye t ve yerleşim kırılmaları 14 Eylül	data/devletler.js:9219
+S18	dogru	Gün yer tutucu; kayıt ay veriyor (Eylül 1823), t olaydan önceye düşüyor	data/devletler.js:19768
+S18	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:19768
+S19	yanlis-alarm	Bu kayıt NPS kaynaklı (kuruluş 1863, Fort Whipple 1864). Sorun kaynaksız m-027802 «Prescott kuruldu» (1864) maddesinde; ayrıca bu kaydın b alanındaki parantez iç not	data/devletler.js:5091
+S20	kaynak-gerekir	1871 (NPS) ile kaynaksız m-028016 1873 «kuruldu» çelişiyor; künye notu 1873 yılını sağlam sayıyor	data/devletler.js:5093
+S21	dogru	Gün yer tutucu; kayıt ay veriyor (Mayıs 1654), t olaydan önceye düşüyor	data/devletler.js:19603
+S21	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:19603
+S22	dogru	Zuniler de Avrupa dışı; ifade mantıkça yanlış. Niyet «yerli olmayan» olmalı (kaynaktan teyit iyi olur)	data/devletler.js:4910
+S23	dogru	LoC ve gun alanı Ekim 1937; Paulino Eylül sonu başlangıç veriyor, ana dönem Ekim	data/kronoloji_cok_1923_1945.js:2775
+S24	dogru	Gün yer tutucu; kayıt ay veriyor (Şubat 1986), t olaydan önceye düşüyor	data/devletler.js:6745
+S24	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:6745
+S25	dogru	d ve gun alanı Ekim 1525 ortası; Jülyen; gün yok	data/kronoloji_cok_orta_amerika.js:10
+S26	yanlis-alarm	Kayıt «atanır» diyor, 17 Nisan atama günü (kaynak ve künye ic_not ile tutarlı). Hatalı olan «göreve başladı» diyen kronoloji_sinir_dogu_500_1281.js 1535-04-17 maddesi	data/devletler.js:11194
+S27	dogru	S23 ile aynı kayıt (m-017984); düzeltme S23 satırında, ikinci kez uygulanmasın	data/kronoloji_cok_1923_1945.js:2775
+S28	dogru	Haziran ortak; yalnız 27/28 gün çelişik	data/devletler.js:17328
+S28	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:17328
+S29	yanlis-alarm	15 Aralık imza/onay, 29 Aralık ilan-yürürlük (künye ozet'i böyle). Düzelmesi gereken «15 Aralık'ta yürürlüğe girer» diyen m-030236	data/devletler.js:17284
+S30	dogru	gun ve kaynak yalnız yıl (1511); 15 Ağustos dayanaksız, künye ve m-024938 1511-01-01	data/olaylar_amerika_0920.js:42
+S31	kaynak-gerekir	b «Nisan 1660, yıl düzeyi» diyor: ayın teyitli olmadığı beyanlı; kaynak alıntısı yok	data/devletler.js:17112
+S32	dogru	LoC okunmuş: Ekim 1941; 9 Ekim günü yalnız arama özeti	data/kronoloji_cok_1923_1945.js:4467
+S33	dogru	Temmuz 1522, Jülyen; t yılbaşında	data/devletler.js:9325
+S33	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:9325
+S34	kaynak-gerekir	1 Ağustos göreve başlama ile 24 Eylül seçim birlikte doğru olabilir de olmayabilir de; veri ayıramıyor	data/devletler.js:17124
+S35	kaynak-gerekir	Tupac İnka adı kaynaklı; m-009938 Pachacuti dönemi diyor. Tupac babasının döneminde sefer yönetmiş olabilir, veriden kanıtlanamıyor	data/devletler.js:9232
+S36	dogru	m-015051 Girón Antlaşmasını Tarqui (27 Şubat) sonrasına «kısa süre sonra» koyuyor; 22 Eylül Guayaquil ayrı antlaşma	data/kronoloji_cok_guney_amerika.js:90
+S37	dogru	Gün yer tutucu; kayıt ay veriyor (Mayıs 1891), t olaydan önceye düşüyor	data/devletler.js:9794
+S37	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:9794
+S38	dogru	4 Kasım günü okunmuş tezle kaynaklı; yanlış olan kesinlik alanı	data/kronoloji_sinir_maddesiz3012.js:28
+S39	kaynak-gerekir	1 Ocak (yaygın kaynak günü, doğrulanmamış) ile 20 Ocak (m-025878) çelişiyor	data/kronoloji_cok_guney_amerika.js:47
+S40	dogru	Gün yer tutucu; kayıt ay veriyor (Temmuz 1878), t olaydan önceye düşüyor	data/devletler.js:3079
+S40	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:3079
+S41	dogru	Temmuz ortak; gün 16/18 ayrışıyor	data/devletler.js:3082
+S41	dogru	Hassasiyet alanı yeni t ile uyumlu olmalı	data/devletler.js:3082
+S42	dogru	Olay 1807; «ertesi yıl 1810» yanlış	data/kronoloji_cok_guney_amerika.js:65
+S43	kaynak-gerekir	15 Ocak ile m-014975 14 Ocak; ikisinin de günü doğrulanmamış (EB yalnız yıl)	data/kronoloji_cok_guney_amerika.js:86
+S44	dogru	m-014977 (kaynaklı): Callao 23 Ocak 1826'da teslim oldu; cümle yanlış	data/kronoloji_cok_guney_amerika.js:86
+S45	yanlis-alarm	13 Ocak 1830 kararname metniyle kaynaklı; 1829 diyen m-027223 yalnız yıl veren TDV cümlesine dayanıyor ve kaydında çelişki beyanlı	data/kronoloji_sinir_maddesiz3012.js:97
