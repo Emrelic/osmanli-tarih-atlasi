@@ -40,12 +40,11 @@
   {
    "kimlik": "m-029378",
    "dosya": "data/devletler.js",
-   "t": "1924-03-01",
-   "eski_t": "1924-01-01",
+   "t": "1924-01-01",
    "alanlar": [
-    "t",
-    "kesinlik"
-   ]
+    "b"
+   ],
+   "b": "Hilâfetin kaldırılmasının ardından 1924'te Şerif Hüseyin kendini halife ilan etti; İhvan bunu sapkınlık saydı."
   },
   {
    "kimlik": "m-023587",
@@ -199,8 +198,11 @@
    "t": "1708-06-30",
    "eski_t": "1708-01-01",
    "alanlar": [
-    "t"
-   ]
+    "t",
+    "kesinlik",
+    "b"
+   ],
+   "b": "Son Gonzaga dükü Ferdinando Carlo, imparatora ihanetle suçlanıp 30 Haziran 1708'de düklükten düşürüldü."
   },
   {
    "kimlik": "m-029151",
@@ -241,27 +243,31 @@
   {
    "kimlik": "m-027597",
    "dosya": "data/devletler.js",
-   "t": "1852-12-01",
+   "t": "1853-01-12",
    "eski_t": "1852-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Taipingler 12 Ocak 1853'te Wuchang'ı ele geçirdi."
   },
   {
    "kimlik": "m-027655",
    "dosya": "data/devletler.js",
-   "t": "1856-12-01",
+   "t": "1856-12-19",
    "eski_t": "1856-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Wuchang 19 Aralık 1856'da Qing tarafından geri alındı."
   },
   {
    "kimlik": "m-027724",
    "dosya": "data/devletler.js",
-   "t": "1860-05-01",
+   "t": "1860-05-05",
    "eski_t": "1860-01-01",
    "alanlar": [
     "t",
@@ -349,8 +355,10 @@
    "eski_t": "1873-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Üçüncü mutasarrıf Rüstem Paşa atandı."
   },
   {
    "kimlik": "m-028183",
@@ -359,28 +367,34 @@
    "eski_t": "1883-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Dördüncü mutasarrıf Vasa Paşa atandı."
   },
   {
    "kimlik": "m-028388",
    "dosya": "data/devletler.js",
-   "t": "1892-08-01",
+   "t": "1892-08-17",
    "eski_t": "1892-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Beşinci mutasarrıf Naum Paşa atandı (1902'ye kadar)."
   },
   {
    "kimlik": "m-028743",
    "dosya": "data/devletler.js",
-   "t": "1907-07-01",
+   "t": "1907-07-09",
    "eski_t": "1907-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Yedinci mutasarrıf Yusuf Franko Paşa atandı."
   },
   {
    "kimlik": "m-028815",
@@ -388,18 +402,23 @@
    "t": "1912-12-23",
    "eski_t": "1912-01-01",
    "alanlar": [
-    "t"
-   ]
+    "t",
+    "kesinlik",
+    "b"
+   ],
+   "b": "Sekizinci mutasarrıf Ohannes Paşa atandı."
   },
   {
    "kimlik": "m-028892",
    "dosya": "data/devletler.js",
-   "t": "1915-06-01",
+   "t": "1915-06-05",
    "eski_t": "1915-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Ohannes Paşa, Cemal Paşa ile çalışmak istemediği için 5 Haziran 1915'te istifa etti; hükûmet 11 Temmuz'da Cebel-i Lübnan'ın özerklik protokollerini yürürlükten kaldırdı."
   },
   {
    "kimlik": "m-027276",
@@ -445,8 +464,10 @@
    "eski_t": "1992-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Kral Fahd 1 Mart 1992'de Temel Nizam'ı (ilk yazılı anayasal düzenleme) yayımladı; Şura Meclisi ve veraset düzeni kuruldu."
   },
   {
    "kimlik": "m-029650",
@@ -518,12 +539,14 @@
   {
    "kimlik": "m-028963",
    "dosya": "data/devletler.js",
-   "t": "1918-07-01",
+   "t": "1918-07-17",
    "eski_t": "1918-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Fransa-Monako antlaşması: sınırlı Fransız himayesi (17 Temmuz 1918)."
   },
   {
    "kimlik": "m-027880",
@@ -538,22 +561,36 @@
   {
    "kimlik": "m-026527",
    "dosya": "data/devletler.js",
-   "t": "1790-01-01",
+   "t": "1790-01-11",
+   "eski_t": "1790-01-01",
    "alanlar": [
+    "t",
+    "kesinlik",
+    "b"
+   ],
+   "b": "Brabant'ı da içeren Belçika Birleşik Devletleri 11 Ocak 1790'da ilan edildi (yabancı tanıma yok)."
+  },
+  {
+   "kimlik": "m-026526",
+   "dosya": "data/devletler.js",
+   "t": "1790-01-11",
+   "eski_t": "1790-01-01",
+   "alanlar": [
+    "t",
     "kesinlik"
    ]
   },
   {
    "kimlik": "m-026560",
    "dosya": "data/devletler.js",
-   "t": "1794-02-01",
+   "t": "1794-02-19",
    "eski_t": "1794-01-01",
    "alanlar": [
     "t",
     "kesinlik",
     "b"
    ],
-   "b": "Amiral Hood'un filosu Şubat 1794'te Saint-Florent'i alarak Korsika harekâtını başlattı."
+   "b": "Amiral Hood'un filosuyla gelen İngiliz kuvvetleri Saint-Florent'i aldı; Fransızlar 19 Şubat 1794'te Bastia'ya çekildi ve Korsika harekâtı başladı."
   },
   {
    "kimlik": "m-025176",
@@ -565,44 +602,40 @@
    "b": "Crown of Ireland Act: VIII. Henry'ye İrlanda Kralı unvanı verildi (ertesi gün, 19 Haziran'da ilan edildi)."
   },
   {
-   "kimlik": "m-023775",
-   "dosya": "data/devletler.js",
-   "t": "1326-06-01",
-   "eski_t": "1326-01-01",
-   "alanlar": [
-    "t",
-    "kesinlik"
-   ]
-  },
-  {
    "kimlik": "m-023790",
    "dosya": "data/devletler.js",
-   "t": "1328-09-01",
+   "t": "1328-09-10",
    "eski_t": "1328-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Cangrande 10 Eylül 1328'de Padova'ya girer."
   },
   {
    "kimlik": "m-024411",
    "dosya": "data/devletler.js",
-   "t": "1418-04-01",
+   "t": "1418-05-09",
    "eski_t": "1418-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Beş yıllık ateşkes bitince Venedik Friuli'de savaşı yeniden başlattı; ilk çarpışmalar 9 Mayıs 1418'de Tagliamento ile Livenza arasında oldu."
   },
   {
    "kimlik": "m-025709",
    "dosya": "data/devletler.js",
-   "t": "1648-05-01",
+   "t": "1648-05-20",
    "eski_t": "1648-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Konfederasyon 20 Mayıs 1648'de Inchiquin ile ateşkes yaptı; Rinuccini 27 Mayıs'ta ateşkese uyanları aforoz etti ve yaz aylarında iç çatışma çıktı."
   },
   {
    "kimlik": "m-024294",
@@ -611,18 +644,22 @@
    "eski_t": "1402-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Timur, Aralık 1402'de İzmir kalesini kuşatıp Rodos Şövalyelerinden aldı."
   },
   {
    "kimlik": "m-023789",
    "dosya": "data/devletler.js",
-   "t": "1328-09-01",
+   "t": "1328-09-10",
    "eski_t": "1328-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "kesinlik",
+    "b"
+   ],
+   "b": "Cangrande della Scala, 10 Eylül 1328'de Padova'ya girer; Carrara yönetimi kesintiye uğrar."
   },
   {
    "kimlik": "m-025087",
@@ -649,16 +686,21 @@
    "dosya": "data/devletler.js",
    "t": "1918-01-01",
    "alanlar": [
-    "kesinlik"
-   ]
+    "b"
+   ],
+   "b": "1918'de Taşkent Sovyeti Hokand hükûmetini karşı-devrimci ilan etti ve onunla savaş kararı aldı."
   },
   {
    "kimlik": "m-028961",
    "dosya": "data/devletler.js",
-   "t": "1918-01-01",
+   "t": "1918-01-19",
+   "eski_t": "1918-01-01",
    "alanlar": [
-    "kesinlik"
-   ]
+    "t",
+    "kesinlik",
+    "b"
+   ],
+   "b": "Bolşevikler 19 Ocak 1918'de Rusya Kurucu Meclisi'ni dağıtır; Alaş Orda özerklik yerine Alaş Cumhuriyeti projesine yönelir ve uluslararası tanınma arar."
   },
   {
    "kimlik": "m-028986",
@@ -717,42 +759,35 @@
   {
    "kimlik": "m-027931",
    "dosya": "data/devletler.js",
-   "t": "1869-05-01",
-   "eski_t": "1869-01-01",
+   "t": "1869-01-01",
    "alanlar": [
-    "t",
-    "kesinlik"
-   ]
+    "b"
+   ],
+   "b": "1869'da Hakodate Körfezi deniz savaşı yapıldı."
   },
   {
    "kimlik": "m-025685",
    "dosya": "data/devletler.js",
-   "t": "1645-11-01",
-   "eski_t": "1645-01-01",
+   "t": "1645-01-01",
    "alanlar": [
-    "t",
-    "kesinlik"
-   ]
+    "b"
+   ],
+   "b": "Zhang Xianzhong 1645'te şüpheli direnişçilerin öldürülmesini emretti; Sichuan'daki iki Cizvit misyoner, Buglio ve Magalhães, ölümden dönüp gördüklerini yazdı."
   },
   {
    "kimlik": "m-025694",
    "dosya": "data/devletler.js",
-   "t": "1646-10-01",
-   "eski_t": "1646-01-01",
+   "t": "1646-01-01",
    "alanlar": [
-    "t",
-    "kesinlik",
     "b"
    ],
-   "b": "Zhang Xianzhong Chengdu'da katliamlar emredip Ekim 1646'da Chengdu'dan ayrılarak Shaanxi yönüne yürüdü."
+   "b": "Zhang Xianzhong Chengdu'da katliamlar emredip 1646'da Chengdu'dan ayrılarak Shaanxi yönüne yürüdü."
   },
   {
    "kimlik": "m-028960",
    "dosya": "data/devletler.js",
-   "t": "1918-11-01",
-   "eski_t": "1918-01-01",
+   "t": "1918-01-01",
    "alanlar": [
-    "t",
     "kesinlik"
    ]
   },
@@ -809,7 +844,7 @@
   {
    "kimlik": "m-027407",
    "dosya": "data/devletler.js",
-   "t": "1840-07-01",
+   "t": "1840-07-15",
    "eski_t": "1840-01-01",
    "alanlar": [
     "t",
@@ -819,24 +854,23 @@
   {
    "kimlik": "m-027470",
    "dosya": "data/devletler.js",
-   "t": "1845-05-01",
-   "eski_t": "1845-01-01",
+   "t": "1845-01-01",
    "alanlar": [
-    "t",
-    "kesinlik"
-   ]
+    "b"
+   ],
+   "b": "1845'te Dürzî-Mârûnî gerginlikleri silahlı çatışmaya dönüştü."
   },
   {
    "kimlik": "m-028887",
    "dosya": "data/devletler.js",
-   "t": "1915-04-01",
+   "t": "1915-04-30",
    "eski_t": "1915-01-01",
    "alanlar": [
     "t",
     "kesinlik",
     "b"
    ],
-   "b": "Muhammed el-İdrisî Nisan 1915'te İngiltere ile dostluk antlaşması imzalayarak Osmanlı'ya karşı İtilaf safına geçti."
+   "b": "Muhammed el-İdrisî 30 Nisan 1915'te İngiltere ile dostluk antlaşması imzalayarak Osmanlı'ya karşı İtilaf safına geçti."
   },
   {
    "kimlik": "m-024481",
@@ -968,12 +1002,16 @@
   {
    "kimlik": "m-200036",
    "dosya": "data/kronoloji_bosluk1219_a.js",
-   "t": "1578-10-01",
+   "t": "1578-04-04",
    "eski_t": "1578-01-01",
    "alanlar": [
     "t",
-    "kesinlik"
-   ]
+    "gun",
+    "kesinlik",
+    "d"
+   ],
+   "gun": "4-5 Nisan 1578",
+   "d": "Akbar, Haldighati'dan sonra Pratap'ı ortadan kaldırmak için Şahbaz Han komutasında büyük bir ordu gönderdi. Mughullar Kelwara'yı aldı; Kumbhalgarh kalesi 4 Nisan 1578'de düştü, ertesi gün Gogunda, gece yarısı da Udaipur alındı. Rana kaleden önceden ayrılmıştı; Chavand'ın ıssız dağlarına çekildi ve oradan kaybettiği toprakları yeniden almaya başladı."
   },
   {
    "kimlik": "m-200055",
@@ -1082,12 +1120,14 @@
   {
    "kimlik": "m-017822",
    "dosya": "data/kronoloji_cok_1923_1945.js",
-   "t": "1928-06-01",
+   "t": "1928-06-08",
    "eski_t": "1928-01-01",
    "alanlar": [
     "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "8 Haziran 1928"
   },
   {
    "kimlik": "m-017829",
@@ -1707,11 +1747,15 @@
   {
    "kimlik": "m-039053",
    "dosya": "data/kronoloji_cok_fransa_c.js",
-   "t": "1854-09-14",
+   "t": "1854-09-20",
+   "eski_t": "1854-09-14",
    "alanlar": [
+    "t",
+    "gun",
     "d"
    ],
-   "d": "Kırım Savaşı'nda müttefik ordusunun Alma'daki zaferi. Kırım Savaşı 22 Haziran 1853'te başladı."
+   "gun": "20 Eylül 1854",
+   "d": "Kırım Savaşı'nda Kırım'a çıkan müttefik ordusu, Alma ırmağı kıyısında Rusları yendi ve Sivastopol yolunu açtı."
   },
   {
    "kimlik": "m-039066",
@@ -1747,9 +1791,11 @@
    "eski_t": "1920-01-01",
    "alanlar": [
     "t",
+    "gun",
     "kesinlik",
     "d"
    ],
+   "gun": "Temmuz 1920",
    "d": "Temmuz 1920'de Beyrut-Şam arasında Han Meyselûn'da Fransızlar Suriyelileri ağır bir yenilgiye uğrattı; ardından Faysal dönemi sona erdi."
   },
   {
@@ -1872,6 +1918,16 @@
    ]
   },
   {
+   "kimlik": "m-008138",
+   "dosya": "data/kronoloji_cok_ispanya.js",
+   "t": "1326-06-09",
+   "alanlar": [
+    "gun",
+    "kesinlik"
+   ],
+   "gun": "9 Haziran 1326"
+  },
+  {
    "kimlik": "m-016821",
    "dosya": "data/kronoloji_cok_libya.js",
    "t": "1912-03-01",
@@ -1943,7 +1999,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "2. Uzak Doğu Cephesi'nin 16. Ordusu (56. Tüfek Kolordusu) 11 Ağustos 1945'te Güney Sahalin'e girdi, 25 Ağustos'ta Toyohara alınınca harekât bitti; Kuril çıkarması 18 Ağustos'ta başladı. SSCB'nin resmî ilhak/oblast fermanı 2 Şubat 1946'dır."
+   "d": "2. Uzak Doğu Cephesi'nin 16. Ordusu (56. Tüfek Kolordusu) 11 Ağustos 1945'te Güney Sahalin'e girdi, 25 Ağustos'ta Toyohara alınınca harekât bitti; Kuril çıkarması 18 Ağustos'ta başladı. SSCB'nin resmî ilhak/oblast fermanı 2 Şubat 1946'dır. Kuril çıkarmasının bitişini kaynaklar 1 ya da 2 Eylül olarak verir."
   },
   {
    "kimlik": "m-016750",
@@ -1978,10 +2034,12 @@
    "t": "1906-01-01",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "b": "Fransızlar Agadez'i işgal etti — Aïr Tuareg sultanlığı bağımsızlığını yitirdi",
-   "d": "Fransızlar 1906'da Agadez'i işgal ederek halkın Osmanlı Devleti ile irtibatını kesti; Tevârikler Mart 1917'de şehri kısa süre geri aldı ama Fransız kuvvetlerince bastırıldı."
+   "d": "Fransızlar 1906'da Agadez'i işgal ederek halkın Osmanlı Devleti ile irtibatını kesti; Tevârikler Mart 1917'de şehri kısa süre geri aldı ama Fransız kuvvetlerince bastırıldı.",
+   "yer": "Agadez, Arlit, Fachi, In Gall"
   },
   {
    "kimlik": "m-016593",
@@ -3062,10 +3120,8 @@
   {
    "kimlik": "m-013264",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1717-10-01",
-   "eski_t": "1717-01-01",
+   "t": "1717-01-01",
    "alanlar": [
-    "t",
     "kesinlik",
     "d"
    ],
@@ -4717,6 +4773,19 @@
    "b": "Hollandalılar Hirado'dan çıkarılarak Nagazaki'deki Dejima adasına kapatıldı"
   },
   {
+   "kimlik": "m-011073",
+   "dosya": "data/kronoloji_ingiltere.js",
+   "t": "1541-06-18",
+   "alanlar": [
+    "gun",
+    "b",
+    "d"
+   ],
+   "gun": "18 Haziran 1541 (ilan 19 Haziran)",
+   "b": "İrlanda Parlamentosu VIII. Henry'ye İrlanda Kralı unvanını verdi",
+   "d": "Dublin'de toplanan İrlanda Parlamentosu, VIII. Henry'yi (önceki 'İrlanda Lordu' unvanı yerine) resmen İrlanda Kralı ilan etti; bu, İngiliz tacının İrlanda üzerindeki iddiasını papalık bağışına değil doğrudan egemenliğe dayandırmasını sağladı. Karar, 'teslim ve yeniden bağış' politikasıyla Gal beylerini İngiliz soyluluk unvanları karşılığında ikna etme stratejisinin de zeminini oluşturdu. Yasa 18 Haziran 1541'de kraliyet onayını aldı ve ertesi gün, 19 Haziran'da Dublin'deki St Patrick's'te ilan edildi."
+  },
+  {
    "kimlik": "m-038659",
    "dosya": "data/kronoloji_ingiltere_birlesik.js",
    "t": "1502-01-01",
@@ -4836,12 +4905,14 @@
   {
    "kimlik": "m-010120",
    "dosya": "data/kronoloji_italya_sehir.js",
-   "t": "1482-04-01",
+   "t": "1482-05-01",
    "eski_t": "1482-01-01",
    "alanlar": [
     "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "1 Mayıs 1482"
   },
   {
    "kimlik": "m-014287",
@@ -5105,7 +5176,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Portekizlilerin de kovulmasıyla tamamlanan bu dizi ferman, Japonları yurt dışına çıkmaktan ve yabancıların girmesinden men etti; yalnızca Hollandalı ve Çinli tüccarlara Nagazaki limanında sıkı denetim altında ticaret izni tanındı — 1854'e kadar sürecek iki buçuk asırlık kapanma politikasının başlangıcı."
+   "d": "Portekizlilerin de kovulmasıyla tamamlanan bu dizi ferman, Japonları yurt dışına çıkmaktan ve yabancıların girmesinden men etti; yalnızca Hollandalı ve Çinli tüccarlara Nagazaki limanında sıkı denetim altında ticaret izni tanındı — 1854'e kadar sürecek yaklaşık 215 yıllık kapanma politikasının başlangıcı."
   },
   {
    "kimlik": "m-012413",
@@ -5524,8 +5595,10 @@
    "eski_t": "1551-01-01",
    "alanlar": [
     "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "11 Ağustos 1551"
   },
   {
    "kimlik": "m-011235",
@@ -5667,9 +5740,11 @@
    "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
    "t": "1680-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Zheng Jing 1680'de anakara üslerini (Xiamen, Kinmen) bırakıp Tayvan'a çekildi."
+   "d": "Zheng Jing 1680'de anakara üslerini (Xiamen, Kinmen) bırakıp Tayvan'a çekildi.",
+   "yer": "Kinmen (Jincheng / Quemoy), Amoy (Xiamen), Matsu (Nangan)"
   },
   {
    "kimlik": "m-014659",
@@ -5784,7 +5859,7 @@
     "d"
    ],
    "b": "Hollanda Doğu Hint Adaları Japon askerî işgaline girdi: Atapupu, Barito Hulu, Fakfak ve öteki adalar",
-   "d": "Java'daki Hollanda kuvvetlerinin teslimiyle (8 Mart 1942) Hollanda Doğu Hint'in tamamı 9 Mart 1942'den 2 Eylül 1945'e dek Japon askerî işgali olarak gösterilir; egemenlik Hollanda'da kalır. Dış adaların fiilî işgal günleri farklıdır (Borneo, Sulawesi, Timor Ocak–Şubat 1942; Yeni Gine Nisan 1942)."
+   "d": "Java'daki Hollanda kuvvetlerinin teslimiyle (8 Mart 1942) Hollanda Doğu Hint'in tamamı 9 Mart 1942'den 2 Eylül 1945'e dek Japon askerî işgali olarak gösterilir; egemenlik Hollanda'da kalır. Dış adaların fiilî işgal günleri farklıdır (Borneo, Sulawesi, Timor Ocak–Şubat 1942; Yeni Gine Nisan 1942). Harita bütün adalar için tek tarih kullanır."
   },
   {
    "kimlik": "m-017478",
@@ -5887,6 +5962,17 @@
    "d": "Bolonya 1281'de Bologna Komünü yönetimindeydi."
   },
   {
+   "kimlik": "m-007646",
+   "dosya": "data/kronoloji_sinir_antik_roma.js",
+   "t": "1281-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Mantova Bonacolsi Senyörlüğü yönetimindeydi",
+   "d": "Mantova 1281'de Bonacolsi ailesinin yönetimindeydi. Aile 1270'lerde başlayan bu yönetimi, 16 Ağustos 1328'de Gonzagaların ayaklanmasına kadar sürdürdü."
+  },
+  {
    "kimlik": "m-007647",
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "1281-01-01",
@@ -5902,7 +5988,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Ming generali Feng Sheng'in ordusu karşısında Kuzey Yuan komutanı Nahaçu teslim oldu."
+   "d": "Ming generali Feng Sheng'in ordusu karşısında Kuzey Yuan komutanı Nahaçu teslim oldu. Şenyang'ın Ming'e geçtiği kesin gün bilinmiyor."
   },
   {
    "kimlik": "m-991224",
@@ -6138,7 +6224,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "9 Haziran 1898 Peking Konvansiyonu ile 99 yıllığına kiralanan Yeni Toprakların kara sınırı 1899'da tespit edildi; Sham Chun nehrinin kuzey kıyısı sınır sayıldı."
+   "d": "9 Haziran 1898 Peking Konvansiyonu ile 99 yıllığına kiralanan Yeni Toprakların kara sınırı 1899'da tespit edildi; Sham Chun nehrinin kuzey kıyısı sınır sayıldı. Tespitin günü kaynakta bir yerde 14, bir yerde 19 Mart olarak geçer."
   },
   {
    "kimlik": "m-017514",
@@ -6389,7 +6475,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Almanya ile imzalanan ateşkesin ikinci maddesi Belçika, Fransa, Lüksemburg ve Alsas-Loren'in kısa bir süre içinde tahliyesini ve Müttefik birliklerince işgalini öngördü. Alsas-Loren böylece 1870 sınırına kadar fiilen Fransız idaresine geçti; Alsas'ın İsviçre ile, Lorraine'in Lüksemburg ile olan sınırları da yeniden Fransa'nın fiilî sınırı oldu. Hukukî devir Versay Antlaşması'nın yürürlüğünü bekledi; antlaşmanın 51. maddesi egemenliği geriye yürür biçimde ateşkes gününden başlattı."
+   "d": "Almanya ile imzalanan ateşkesin ikinci maddesi Belçika, Fransa, Lüksemburg ve Alsas-Loren'in kısa bir süre içinde tahliyesini ve Müttefik birliklerince işgalini öngördü. Alsas-Loren böylece 1870 sınırına kadar fiilen Fransız idaresine geçti; Alsas'ın İsviçre ile, Lorraine'in Lüksemburg ile olan sınırları da yeniden Fransa'nın fiilî sınırı oldu. Hukukî devir Versay Antlaşması'nın yürürlüğünü bekledi; antlaşmanın 51. maddesi egemenliği geriye yürür biçimde ateşkes gününden başlattı. İşgalin fiilen tamamlandığı gün bilinmiyor."
   },
   {
    "kimlik": "m-017526",
@@ -6506,7 +6592,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "14 Ekim 1809 Schönbrunn Barışı'nın 3. maddesiyle Avusturya, Görz Kontluğu'nu, Trieste'yi, Karniyola'yı ve Karintiya'nın Villach dairesini (Tarvis dahil) Napolyon'a bıraktı; bu topraklar İlirya Eyaletleri olarak 1813'e dek Fransız idaresinde kaldı. Aynı antlaşmayla Habsburg'un Sava'nın güneyindeki Hırvat toprakları (Cetin/Cetingrad, Drežnik Grad, Gospić) ve Brač adası da İlirya Eyaletleri'ne (Fransa) katıldı. Dalmaçya'da Brakya (Brač), Hvar (Lesina), Klis ve Knin de İtalya Krallığı'ndan (Napolyon) İlirya Eyaletleri'ne geçer. Dalmaçya'da Korçula (Kurzola), Pag (Pago) ve Nadin ile Sava'nın güneyindeki Kostayniçe (Kostajnica) de aynı kapsamda İlirya Eyaletleri'ne geçer. Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vrana (Urana), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer."
+   "d": "14 Ekim 1809 Schönbrunn Barışı'nın 3. maddesiyle Avusturya, Görz Kontluğu'nu, Trieste'yi, Karniyola'yı ve Karintiya'nın Villach dairesini (Tarvis dahil) Napolyon'a bıraktı; bu topraklar İlirya Eyaletleri olarak 1813'e dek Fransız idaresinde kaldı. Aynı antlaşmayla Habsburg'un Sava'nın güneyindeki Hırvat toprakları (Cetin/Cetingrad, Drežnik Grad, Gospić) ve Brač adası da İlirya Eyaletleri'ne (Fransa) katıldı. Dalmaçya'da Brakya (Brač), Hvar (Lesina), Klis ve Knin de İtalya Krallığı'ndan (Napolyon) İlirya Eyaletleri'ne geçer. Dalmaçya'da Korçula (Kurzola), Pag (Pago) ve Nadin ile Sava'nın güneyindeki Kostayniçe (Kostajnica) de aynı kapsamda İlirya Eyaletleri'ne geçer. Dalmaçya ve Hırvat Krajina'sında Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Sin (Sinj), Vrana (Urana), Vis (Lissa), Uzunada (Dugi Otok) ile Sava'nın güneyinde Sisak, Udbina ve Gospić de aynı kapsamda İlirya Eyaletleri'ne geçer. Tarih antlaşmanın günüdür; bu yerlerin hangi gün teslim edildiği bilinmiyor."
   },
   {
    "kimlik": "m-008152",
@@ -6678,15 +6764,6 @@
     "d"
    ],
    "d": "Saksonlu Georg Frizya haklarını Burgonyalı Charles'a (V. Karl) sattı; Leeuwarden Habsburg Hollandası'na geçti. Bu olayda ilgili yerleşimler: Leeuwarden."
-  },
-  {
-   "kimlik": "m-014741",
-   "dosya": "data/kronoloji_sinir_benelux.js",
-   "t": "1814-05-30",
-   "alanlar": [
-    "d"
-   ],
-   "d": "Napolyon'un çekilmesinin ardından 30 Mayıs 1814 Paris Antlaşması Fransa'yı 1792 sınırlarına döndürdü; Kuzey Brabant şehirlerindeki Fransız garnizonları bu tarihe doğru çekildi. Bu olayda ilgili yerleşimler: 's-Hertogenbosch, Breda."
   },
   {
    "kimlik": "m-008093",
@@ -6975,10 +7052,12 @@
    "t": "1947-05-03",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "b": "Japonya'da Meiji Anayasasi yerine yeni Anayasa yururluge girdi, Japonya Devleti donemi basladi",
-   "d": "3 Kasim 1946'da ilan edilen Japonya Anayasasi 3 Mayis 1947'de yururluge girdi; imparator egemenligi halka devretti ve devlet parlamenter sisteme gecti. Japon ana adalari bu tarihte yeni devletin toprağıdır (isgal altinda). Bu anayasayla Okinawa dışındaki bütün Japonya, Japonya Devleti dönemine geçti."
+   "d": "3 Kasim 1946'da ilan edilen Japonya Anayasasi 3 Mayis 1947'de yururluge girdi; imparator egemenligi halka devretti ve devlet parlamenter sisteme gecti. Japon ana adalari bu tarihte yeni devletin toprağıdır (isgal altinda). Bu anayasayla Okinawa dışındaki bütün Japonya, Japonya Devleti dönemine geçti.",
+   "yer": "Kyoto, Osaka, Nagoya, Hiroşima, Nagazaki, Sendai, Sapporo"
   },
   {
    "kimlik": "m-018530",
@@ -6994,9 +7073,11 @@
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1947-08-15",
    "alanlar": [
-    "b"
+    "b",
+    "yer"
    ],
-   "b": "Meysur Racaligi Hindistan Dominyonu'na katildi"
+   "b": "Meysur Racaligi Hindistan Dominyonu'na katildi",
+   "yer": "Bangalor, Seringapatam (Şrirangapatnam), Meysûr (Mysore)"
   },
   {
    "kimlik": "m-018611",
@@ -7021,9 +7102,11 @@
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1960-08-16",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "1959 Zurih-Londra antlasmalari uyarinca Kibris 16 Agustos 1960'ta bagimsiz oldu; Britanya Akrotiri ve Dhekelia ussunu elinde tuttu."
+   "d": "1959 Zurih-Londra antlasmalari uyarinca Kibris 16 Agustos 1960'ta bagimsiz oldu; Britanya Akrotiri ve Dhekelia ussunu elinde tuttu.",
+   "yer": "Baf (Paphos), Girne (Kyrenia), Lefkoşa, Limasol, Magosa, Tuzla (Larnaka)"
   },
   {
    "kimlik": "m-018670",
@@ -7040,19 +7123,23 @@
    "t": "1961-10-01",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "b": "Güney Kamerun (İngiliz mandası) Kamerun Cumhuriyeti ile birleşip Kamerun Federal Cumhuriyeti'ni kurdu.",
-   "d": "1961 plebisiti sonucu Güney Kamerun 1 Ekim 1961'de eski Fransız Kamerunu ile federasyon kurdu; Kuzey Kamerun ise Haziran 1961'de Nijerya'ya katılmayı seçti."
+   "d": "1961 plebisiti sonucu Güney Kamerun 1 Ekim 1961'de eski Fransız Kamerunu ile federasyon kurdu; Kuzey Kamerun ise Haziran 1961'de Nijerya'ya katılmayı seçti.",
+   "yer": "Banyo, Marua (Maroua), Garua (Garoua), Ngaunder (Ngaoundéré), Tibati"
   },
   {
    "kimlik": "m-018725",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1969-07-28",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Devlet Başkanı Yahya Han, 28 Temmuz 1969'da Swat, Dir ve Chitral prenslik devletlerinin Pakistan'a tam entegrasyonunu duyurdu. Son Vali Miangul Jahanzeb'in hükümdarlığı sona erdi, yönetim sivil bürokrasiye geçti. Saidu Sharif, Madyan ve Kalam bu devirle Pakistan'a bağlandı."
+   "d": "Devlet Başkanı Yahya Han, 28 Temmuz 1969'da Swat, Dir ve Chitral prenslik devletlerinin Pakistan'a tam entegrasyonunu duyurdu. Son Vali Miangul Jahanzeb'in hükümdarlığı sona erdi, yönetim sivil bürokrasiye geçti. Saidu Sharif, Madyan ve Kalam bu devirle Pakistan'a bağlandı.",
+   "yer": "Kalam (Swat), Madyan (Swat), Saidu Sharif"
   },
   {
    "kimlik": "m-018737",
@@ -7070,7 +7157,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "9 Haziran 1967 tarihli ABD Başkanlık günlük raporuna göre İsrail'in Sina komutanı, birliklerinin Süveyş Kanalı ve Kızıldeniz kıyılarında konuşlandığını bildirdi."
+   "d": "9 Haziran 1967 tarihli ABD Başkanlık günlük raporuna göre İsrail'in Sina komutanı, birliklerinin Süveyş Kanalı ve Kızıldeniz kıyılarında konuşlandığını bildirdi. Yarımadanın bazı yerleri bu günden önce alınmış olabilir."
   },
   {
    "kimlik": "m-200220",
@@ -7079,7 +7166,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "İsrail, barış antlaşmasında öngörülen ara hatta (El-Arîş doğusu - Ras Muhammed) takvimine uygun olarak çekildi; iki ülke 25 Ocak 1980'de normal ilişki kurdu. Güney Sina'nın iç kesimi (Santa Katerina çevresi) antlaşmanın son alt aşamasındaydı."
+   "d": "İsrail, barış antlaşmasında öngörülen ara hatta (El-Arîş doğusu - Ras Muhammed) takvimine uygun olarak çekildi; iki ülke 25 Ocak 1980'de normal ilişki kurdu. Güney Sina'nın iç kesimi (Santa Katerina çevresi) antlaşmanın son alt aşamasındaydı. Buradan en geç bu tarihte çekilindi; kesin gün bilinmiyor."
   },
   {
    "kimlik": "m-200211",
@@ -7153,7 +7240,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Son dük Francesco Maria II 28 Nisan 1631'de öldü; Papa VIII. Urbanus devoluzione ile dükalığı Kilise Devleti'ne kattı."
+   "d": "Son dük Francesco Maria II 28 Nisan 1631'de öldü; Papa VIII. Urbanus devoluzione ile dükalığı Kilise Devleti'ne kattı. Devir ölümün hemen ardından oldu; tarih ölüm günüdür."
   },
   {
    "kimlik": "m-007809",
@@ -7220,7 +7307,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Viyana barışıyla Novara ve Tortona Sardinya Krallığı'na geçti."
+   "d": "Viyana barışıyla Novara ve Tortona Sardinya Krallığı'na geçti. Bir kaynak devri 1735 ön barışına bağlar."
   },
   {
    "kimlik": "m-991032",
@@ -7229,7 +7316,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Viyana barışı uyarınca dukalıklar Avusturya'ya bırakıldı."
+   "d": "Viyana barışı uyarınca dukalıklar Avusturya'ya bırakıldı. Tarih Piacenza'nın devir günüdür."
   },
   {
    "kimlik": "m-991035",
@@ -7238,7 +7325,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "İspanya infantı Don Felipe 8 Mart 1749'da dukalığına vardı."
+   "d": "İspanya infantı Don Felipe 8 Mart 1749'da dukalığına vardı. Parma'nın teslim edildiği gün bilinmiyor."
   },
   {
    "kimlik": "m-991046",
@@ -7247,7 +7334,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "1536'dan beri Fransız işgalinde olan Savoya, 3 Nisan 1559'da imzalanan Cateau-Cambrésis barışıyla Emanuele Filiberto'ya iade edildi. Fransız birliklerinin şehirleri hangi gün boşalttığı bilinmiyor."
+   "d": "1536'dan beri Fransız işgalinde olan Savoya, 3 Nisan 1559'da imzalanan Cateau-Cambrésis barışıyla Emanuele Filiberto'ya iade edildi. Fransız birliklerinin şehirleri hangi gün boşalttığı bilinmiyor. Tarih antlaşmanın günüdür."
   },
   {
    "kimlik": "m-012242",
@@ -7328,7 +7415,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Büyük Lübnan 1 Eylül 1920'de Trablusşam'dan Filistin sınırına kadar kıyı ve Bekaa ile birlikte ilan edildi. Aynı ay iç Suriye Şam (Hama, Humus, Havran) ve Halep (Fırat bölgesi, İskenderun Sancağı) hükûmetlerine ayrıldı; kuzey kıyısı Alevî toprağı oldu."
+   "d": "Büyük Lübnan 1 Eylül 1920'de Trablusşam'dan Filistin sınırına kadar kıyı ve Bekaa ile birlikte ilan edildi. Aynı ay iç Suriye Şam (Hama, Humus, Havran) ve Halep (Fırat bölgesi, İskenderun Sancağı) hükûmetlerine ayrıldı; kuzey kıyısı Alevî toprağı oldu. Şam ve Halep'teki değişikliğin yalnız ayı biliniyor."
   },
   {
    "kimlik": "m-008212",
@@ -7353,9 +7440,11 @@
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1338-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Sonargaon valisi Bahram Han'ın ölümünden sonra silahdarı Fahreddin Mübarek Şah 1338'de bağımsız sultan oldu; Lakhnauti (Gauda) ve Satgaon'da da Delhi'den kopuk sultanlar çıktı. Bengal'in bu ilk bağımsız sultanlığı Banglapedia'ya göre 1338'de başlar; Nadia/Paharpur'un hangi hanedanın elinde olduğu 1342 İlyas Şah birleşmesine kadar dağınık kalır."
+   "d": "Sonargaon valisi Bahram Han'ın ölümünden sonra silahdarı Fahreddin Mübarek Şah 1338'de bağımsız sultan oldu; Lakhnauti (Gauda) ve Satgaon'da da Delhi'den kopuk sultanlar çıktı. Bengal'in bu ilk bağımsız sultanlığı Banglapedia'ya göre 1338'de başlar; Nadia/Paharpur'un hangi hanedanın elinde olduğu 1342 İlyas Şah birleşmesine kadar dağınık kalır.",
+   "yer": "Nadia (Navadvipa/Nabadwip), Somapura Mahavihara (Paharpur)"
   },
   {
    "kimlik": "m-009053",
@@ -7413,16 +7502,18 @@
    "alanlar": [
     "d"
    ],
-   "d": "İngiliz kuvvetleri 14 Eylül 1857'de Delhi'ye girdi, çarpışmalar 19 Eylül'e kadar sürdü; Bahadır Şah II 20 Eylül'de Hümâyun Türbesi'ne sığındı ve 21 Eylül'de teslim oldu. Hükümdarlık 1858 Aralık'ında resmen kaldırıldı (hâkimiyet İngilizlere geçti)."
+   "d": "İngiliz kuvvetleri 14 Eylül 1857'de Delhi'ye girdi, çarpışmalar 19 Eylül'e kadar sürdü; Bahadır Şah II 20 Eylül'de Hümâyun Türbesi'ne sığındı ve 21 Eylül'de teslim oldu. Hükümdarlık 1858 Aralık'ında resmen kaldırıldı (hâkimiyet İngilizlere geçti). Asîrgarh ile Burhânpûr'un 1857-1860 arasında kimin elinde olduğu bilinmiyor; harita bu iki yeri o yıllarda boş gösterir."
   },
   {
    "kimlik": "m-011612",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1576-07-12",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Han Cihan (Husain Quli Beg) komutasindaki Mugal ordusu Rajmahal'da Davud Han Karrani'yi yendi; Davud yakalanip idam edildi ve Bengal'deki bagimsiz Muslüman saltanat sona erdi. Eyaletin Mugal imparatorluguna tam katilimi sonraki yillarda tamamlandi."
+   "d": "Han Cihan (Husain Quli Beg) komutasindaki Mugal ordusu Rajmahal'da Davud Han Karrani'yi yendi; Davud yakalanip idam edildi ve Bengal'deki bagimsiz Muslüman saltanat sona erdi. Eyaletin Mugal imparatorluguna tam katilimi sonraki yillarda tamamlandi.",
+   "yer": "Nadia (Navadvipa/Nabadwip), Somapura Mahavihara (Paharpur)"
   },
   {
    "kimlik": "m-012001",
@@ -7431,7 +7522,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "İmparator Go-Yōzei, Tokugawa Ieyasu'ya Keichō 8'in 2. ayının 12. gününde Seii Taishōgun unvanını verdi; bu tarih Gregoryen takvimde 24 Mart 1603'e denk gelir. Edo Bakufu böylece kuruldu. Arama kaynakları yalnız Japon takvim gününü (2/12) verdi, Gregoryen çevrim hesapla yapıldı."
+   "d": "İmparator Go-Yōzei, Tokugawa Ieyasu'ya Keichō 8'in 2. ayının 12. gününde Seii Taishōgun unvanını verdi; bu tarih Gregoryen takvimde 24 Mart 1603'e denk gelir. Edo Bakufu böylece kuruldu."
   },
   {
    "kimlik": "m-012063",
@@ -7440,7 +7531,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "IV. Henri Temmuz 1607 tarihli fermanla Béarn, Aşağı Navarra, Foix kontluğu, Albret ve diğer şahsi mülklerini kraliyet domaine'ine kattı."
+   "d": "IV. Henri Temmuz 1607 tarihli fermanla Béarn, Aşağı Navarra, Foix kontluğu, Albret ve diğer şahsi mülklerini kraliyet domaine'ine kattı. Fermanın ayı kesin, günü ise yalnız ikincil kaynakta geçer."
   },
   {
    "kimlik": "m-012416",
@@ -7456,36 +7547,44 @@
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1642-08-26",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Hollanda Doğu Hindistan Şirketi kuvvetleri 19-26 Ağustos 1642 arasında Keelung'daki San Salvador Kalesi'ni kuşattı; İspanyol garnizonu 26 Ağustos'ta teslim oldu. Böylece Hollandalılar adanın tamamına egemen oldu ve kale Fort Noord Holland adıyla yeniden inşa edildi."
+   "d": "Hollanda Doğu Hindistan Şirketi kuvvetleri 19-26 Ağustos 1642 arasında Keelung'daki San Salvador Kalesi'ni kuşattı; İspanyol garnizonu 26 Ağustos'ta teslim oldu. Böylece Hollandalılar adanın tamamına egemen oldu ve kale Fort Noord Holland adıyla yeniden inşa edildi.",
+   "yer": "San Salvador Kalesi, Heping Adasi (Keelung)"
   },
   {
    "kimlik": "m-012645",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1662-02-01",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Zeelandia Kalesi 12 Ocak 1662'de yeniden bombalandı; erzak tükenip takviye gelmeyince Coyett teslim şartlarını görüştü ve teslim 1 Şubat 1662'de tamamlandı. Hollandalılar kişisel eşyalarıyla ayrılabildi, Şirket malı kaldı; son personel 17 Şubat'ta adadan ayrıldı."
+   "d": "Zeelandia Kalesi 12 Ocak 1662'de yeniden bombalandı; erzak tükenip takviye gelmeyince Coyett teslim şartlarını görüştü ve teslim 1 Şubat 1662'de tamamlandı. Hollandalılar kişisel eşyalarıyla ayrılabildi, Şirket malı kaldı; son personel 17 Şubat'ta adadan ayrıldı.",
+   "yer": "San Salvador Kalesi, Heping Adasi (Keelung), Zeelandia Kalesi (Anping, Tainan)"
   },
   {
    "kimlik": "m-013263",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1717-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Murshid Quli Han 1717'de Bengal subadarlığına yükseltildi; böylece Bengal'de, Delhi'ye haracı sunan fiilen özerk Nevablık dönemi başladı."
+   "d": "Murshid Quli Han 1717'de Bengal subadarlığına yükseltildi; böylece Bengal'de, Delhi'ye haracı sunan fiilen özerk Nevablık dönemi başladı.",
+   "yer": "Nadia (Navadvipa/Nabadwip), Somapura Mahavihara (Paharpur)"
   },
   {
    "kimlik": "m-013691",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1757-06-23",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Robert Clive komutasındaki Şirket kuvvetleri, Nevab Siraceddevle'yi Palashi (Plassey) yakınında yendi; Mir Cafer nevap yapıldı ve Bengal fiilen Şirket denetimine geçti. Nadia ve Paharpur gibi Bengal yerleşimleri bu devirle Nevablık'tan Şirket egemenliğine geçer."
+   "d": "Robert Clive komutasındaki Şirket kuvvetleri, Nevab Siraceddevle'yi Palashi (Plassey) yakınında yendi; Mir Cafer nevap yapıldı ve Bengal fiilen Şirket denetimine geçti. Nadia ve Paharpur gibi Bengal yerleşimleri bu devirle Nevablık'tan Şirket egemenliğine geçer.",
+   "yer": "Nadia (Navadvipa/Nabadwip), Somapura Mahavihara (Paharpur)"
   },
   {
    "kimlik": "m-013772",
@@ -7495,7 +7594,8 @@
     "d",
     "yer"
    ],
-   "d": "Isle of Man Purchase (Revestment) Act 1765 (5 Geo. 3 c. 26) 10 Mayıs 1765'te kraliyet onayı aldı; Atholl Dükü'nün Man Lordluğu haklarını 70.000 sterline Taç'a devretti. Kraliyet bildirisi 21 Haziran 1765'te yayımlandı. Atholl ailesi malikâne hakları, piskoposluk atama hakkı, balıkçılık ve madenleri elinde tuttu. Bu olayda ilgili yerleşimler: Castletown (Man), Peel (Man)."
+   "d": "Isle of Man Purchase (Revestment) Act 1765 (5 Geo. 3 c. 26) 10 Mayıs 1765'te kraliyet onayı aldı; Atholl Dükü'nün Man Lordluğu haklarını 70.000 sterline Taç'a devretti. Kraliyet bildirisi 21 Haziran 1765'te yayımlandı. Atholl ailesi malikâne hakları, piskoposluk atama hakkı, balıkçılık ve madenleri elinde tuttu. Bu olayda ilgili yerleşimler: Castletown (Man), Peel (Man).",
+   "yer": "Castletown (Man), Peel (Man), Douglas (Man)"
   },
   {
    "kimlik": "m-014253",
@@ -7504,7 +7604,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Fransız istilası üzerine Stadtholder V. Willem İngiltere'ye kaçtı; Fransız destekli Patriotlar 19 Ocak 1795'te Batav Cumhuriyeti'ni ilan etti."
+   "d": "Fransız istilası üzerine Stadtholder V. Willem İngiltere'ye kaçtı; Fransız destekli Patriotlar 19 Ocak 1795'te Batav Cumhuriyeti'ni ilan etti. Haarlem ile Dordrecht'in hangi gün katıldığı ayrıca bilinmiyor."
   },
   {
    "kimlik": "m-014709",
@@ -7513,7 +7613,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Fransız garnizonunun Amsterdam'dan çekilmesinin ardından 15 Kasım 1813'te halk ayaklandı; London Gazette'e göre hareketi Haarlem, Leiden, Utrecht, Lahey, Rotterdam vb. izledi. Dordrecht Kasım-Aralık 1813 genel kurtuluşu içinde Hollanda'ya döndü. Bu olayda ilgili yerleşimler: Dordrecht, Haarlem."
+   "d": "Fransız garnizonunun Amsterdam'dan çekilmesinin ardından 15 Kasım 1813'te halk ayaklandı; London Gazette'e göre hareketi Haarlem, Leiden, Utrecht, Lahey, Rotterdam vb. izledi. Dordrecht Kasım-Aralık 1813 genel kurtuluşu içinde Hollanda'ya döndü; kesin günü bilinmiyor. Bu olayda ilgili yerleşimler: Dordrecht, Haarlem."
   },
   {
    "kimlik": "m-015556",
@@ -7547,9 +7647,11 @@
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1895-04-17",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Çin-Japon Savaşı'nı bitiren Şimonoseki Antlaşması 17 Nisan 1895'te imzalandı; Tayvan ve Penghu (Pescadores) Japonya'ya bırakıldı. Antlaşma 8 Mayıs 1895'te yürürlüğe girdi ve Japonya Tayvan'ın ilk genel valisini 10 Mayıs'ta atadı. Bu olayla Taipei, Kaohsiung, Taichung, Yilan, Hualien ve Taitung (Formosa adası) Japonya'ya geçti."
+   "d": "Çin-Japon Savaşı'nı bitiren Şimonoseki Antlaşması 17 Nisan 1895'te imzalandı; Tayvan ve Penghu (Pescadores) Japonya'ya bırakıldı. Antlaşma 8 Mayıs 1895'te yürürlüğe girdi ve Japonya Tayvan'ın ilk genel valisini 10 Mayıs'ta atadı. Bu olayla Taipei, Kaohsiung, Taichung, Yilan, Hualien ve Taitung (Formosa adası) Japonya'ya geçti.",
+   "yer": "San Salvador Kalesi, Heping Adasi (Keelung), Zeelandia Kalesi (Anping, Tainan)"
   },
   {
    "kimlik": "m-017934",
@@ -7558,7 +7660,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Çin Komünist Partisi, Çan Kay-şek'in beşinci kuşatma harekâtı karşısında 10 Ekim 1934'te Ruijin'deki Jiangxi Sovyeti'ni terk etme kararını uyguladı; ordu 16 Ekim'de kuşatmayı yarıp batıya yürüdü."
+   "d": "Çin Komünist Partisi, Çan Kay-şek'in beşinci kuşatma harekâtı karşısında 10 Ekim 1934'te Ruijin'deki Jiangxi Sovyeti'ni terk etme kararını uyguladı; ordu 16 Ekim'de kuşatmayı yarıp batıya yürüdü. Kuomintang kuvvetlerinin Ruijin'e girdiği kesin gün bilinmiyor."
   },
   {
    "kimlik": "m-018489",
@@ -7583,18 +7685,22 @@
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1945-08-19",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "19 Ağustos'ta Mukden, Cilin ve Changchun'a Sovyet hava indirme birlikleri indirildi; Japonya'ya kaçmaya çalışan Puyi Mukden havaalanında esir alındı. Aynı gün Transbaykal Cephesi'nin 36. Ordusu Tsitsihar'ı aldı, Amur Filosu'nun taşıdığı 632. Tüfek Alayı Sansing'i 15. Ordu adına ele geçirdi. 6. Muhafız Tank Ordusu Mukden'e 21 Ağustos'ta girdi. Sovyet varlığı Çin-Sovyet antlaşması çerçevesinde geçici askerî işgaldi."
+   "d": "19 Ağustos'ta Mukden, Cilin ve Changchun'a Sovyet hava indirme birlikleri indirildi; Japonya'ya kaçmaya çalışan Puyi Mukden havaalanında esir alındı. Aynı gün Transbaykal Cephesi'nin 36. Ordusu Tsitsihar'ı aldı, Amur Filosu'nun taşıdığı 632. Tüfek Alayı Sansing'i 15. Ordu adına ele geçirdi. 6. Muhafız Tank Ordusu Mukden'e 21 Ağustos'ta girdi. Sovyet varlığı Çin-Sovyet antlaşması çerçevesinde geçici askerî işgaldi.",
+   "yer": "Mukden (Şenyang), Cilin (Jilin), Qiqihar, Sanxing (Yilan)"
   },
   {
    "kimlik": "m-018494",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1945-08-20",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "2. Uzakdoğu Cephesi'nin 2. Kızıl Bayrak Ordusu 11 Ağustos'ta Amur'u geçip Aihun ve Sunwu istihkâm bölgelerini kuşattı. Aihun mevzii 20 Ağustos'a dek direndi ve o gün kalan 4.520 Japon askeri teslim oldu. Ordunun ileri müfrezeleri 20 ve 21 Ağustos'ta Nencheng (Mergen) ile Peian'ı aldı."
+   "d": "2. Uzakdoğu Cephesi'nin 2. Kızıl Bayrak Ordusu 11 Ağustos'ta Amur'u geçip Aihun ve Sunwu istihkâm bölgelerini kuşattı. Aihun mevzii 20 Ağustos'a dek direndi ve o gün kalan 4.520 Japon askeri teslim oldu. Ordunun ileri müfrezeleri 20 ve 21 Ağustos'ta Nencheng (Mergen) ile Peian'ı aldı.",
+   "yer": "Aigun, Mergen (Nenjiang)"
   },
   {
    "kimlik": "m-018506",
@@ -7619,18 +7725,22 @@
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1946-04-25",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Sovyet birlikleri 25 Nisan 1946'da Harbin'i boşalttı; Çin Komünist kuvvetleri şehre karşı koyulmadan girdi. Sovyet temsilcileri Nisan başında Harbin ile Tsitsihar'dan 25 Nisan'da çekileceklerini bildirmişti; Komünistler Tsitsihar'ı 24-28 Nisan arasında (kaynaklar ayrışır) denetime aldı."
+   "d": "Sovyet birlikleri 25 Nisan 1946'da Harbin'i boşalttı; Çin Komünist kuvvetleri şehre karşı koyulmadan girdi. Sovyet temsilcileri Nisan başında Harbin ile Tsitsihar'dan 25 Nisan'da çekileceklerini bildirmişti; Komünistler Tsitsihar'ı 24-28 Nisan arasında (kaynaklar ayrışır) denetime aldı.",
+   "yer": "Harbin, Qiqihar"
   },
   {
    "kimlik": "m-018514",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1946-05-03",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Sovyet ordusu 3 Mayıs 1946'da Kuzeydoğu Çin'den çekilmenin tamamlandığını ilân etti; Çin-Sovyet antlaşması uyarınca Port Arthur'da kaldı. Böylece Ağustos 1945'te başlayan Sovyet işgali Mançurya'da sona erdi."
+   "d": "Sovyet ordusu 3 Mayıs 1946'da Kuzeydoğu Çin'den çekilmenin tamamlandığını ilân etti; Çin-Sovyet antlaşması uyarınca Port Arthur'da kaldı. Böylece Ağustos 1945'te başlayan Sovyet işgali Mançurya'da sona erdi. Aigun, Mergen ve Sansing'den en geç bu tarihte çekilindi; kesin gün bilinmiyor.",
+   "yer": "Mançurya (Kuzeydoğu Çin), Aigun, Mergen (Nenjiang), Sanxing (Yilan)"
   },
   {
    "kimlik": "m-018555",
@@ -7664,27 +7774,33 @@
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1975-05-16",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "14 Nisan 1975 referandumunda oyların yaklasik %97,5'i Hindistan'la birlesmeyi destekledi; Lok Sabha 23 Nisan, Rajya Sabha 15 Mayis'ta 36. Anayasa Degisikligi'ni kabul etti, baskanlik onayi 16 Mayis 1975'te verildi. Sikkim, 371F maddesiyle Hindistan'in 22. eyaleti oldu, Chogyal monarsisi kaldirildi."
+   "d": "14 Nisan 1975 referandumunda oyların yaklasik %97,5'i Hindistan'la birlesmeyi destekledi; Lok Sabha 23 Nisan, Rajya Sabha 15 Mayis'ta 36. Anayasa Degisikligi'ni kabul etti, baskanlik onayi 16 Mayis 1975'te verildi. Sikkim, 371F maddesiyle Hindistan'in 22. eyaleti oldu, Chogyal monarsisi kaldirildi.",
+   "yer": "Gangtok, Yuksom (Yuksam)"
   },
   {
    "kimlik": "m-011434",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1565-01-05",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Bîcâpur, Ahmednagar, Golkonda ve Bîdar sultanlıklarının ittifakı Vijayanagara ordusunu Talikota (Rakşasi-Tangadi) yöresinde bozguna uğrattı; başkent Hampi beş-altı ay yağmalandı, Vijayanagara bir daha eski gücüne kavuşamadı."
+   "d": "Bîcâpur, Ahmednagar, Golkonda ve Bîdar sultanlıklarının ittifakı Vijayanagara ordusunu Talikota (Rakşasi-Tangadi) yöresinde bozguna uğrattı; başkent Hampi beş-altı ay yağmalandı, Vijayanagara bir daha eski gücüne kavuşamadı.",
+   "yer": "Vijayanagara (Hampi), Raycur (Raichur), Kurnûl (Kurnool), Bangalor, Mangalor, Seringapatam (Şrirangapatnam), Meysûr (Mysore)"
   },
   {
    "kimlik": "m-009451",
    "dosya": "data/kronoloji_sinir_nokta3.js",
    "t": "1429-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "UNESCO adaylık dosyasına göre Sanzan dönemi 1429'da Çuzan hükümdarının adayı tek krallıkta birleştirmesiyle bitti. Shimajiri-Ōzato Gusuku (Nanzan merkezi, Itoman) bu tarihten sonra birleşik Ryukyu Krallığı'na bağlıdır. Nanzan'ın 1429'da düşüşü kaynaklarda Şimacıri Özato'nun alınmasıyla anılır."
+   "d": "UNESCO adaylık dosyasına göre Sanzan dönemi 1429'da Çuzan hükümdarının adayı tek krallıkta birleştirmesiyle bitti. Shimajiri-Ōzato Gusuku (Nanzan merkezi, Itoman) bu tarihten sonra birleşik Ryukyu Krallığı'na bağlıdır. Nanzan'ın 1429'da düşüşü kaynaklarda Şimacıri Özato'nun alınmasıyla anılır.",
+   "yer": "Shimajiri-Ōzato Gusuku (Nanzan merkezi, Itoman), Urasoe Gusuku (Chuzan merkezi), Nakijin Gusuku (Hokuzan merkezi)"
   },
   {
    "kimlik": "m-011901",
@@ -7700,9 +7816,11 @@
    "dosya": "data/kronoloji_sinir_nokta3.js",
    "t": "1879-03-27",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
-   "d": "Meiji hükümetinin görevlisi Matsuda Michiyuki, 27 Mart 1879'da Şuri Kalesi'nde Kral Şo Tay'a krallığın kaldırıldığını ve Okinawa vilayetinin kurulduğunu bildirdi (Ryukyu Shobun). Ada bu tarihten itibaren Japon idaresindedir."
+   "d": "Meiji hükümetinin görevlisi Matsuda Michiyuki, 27 Mart 1879'da Şuri Kalesi'nde Kral Şo Tay'a krallığın kaldırıldığını ve Okinawa vilayetinin kurulduğunu bildirdi (Ryukyu Shobun). Ada bu tarihten itibaren Japon idaresindedir.",
+   "yer": "Shimajiri-Ōzato Gusuku (Nanzan merkezi, Itoman), Urasoe Gusuku (Chuzan merkezi), Nakijin Gusuku (Hokuzan merkezi)"
   },
   {
    "kimlik": "m-017003",
@@ -7711,7 +7829,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Birinci Dünya Savaşı'nda Japon donanması Jaluit'i 3, Yap ve Ponape'yi 7, Truk'u 12, Saipan'ı 14 Ekim 1914'te işgal etti; Tinian aynı harekâtta alındı."
+   "d": "Birinci Dünya Savaşı'nda Japon donanması Jaluit'i 3, Yap ve Ponape'yi 7, Truk'u 12, Saipan'ı 14 Ekim 1914'te işgal etti; Tinian aynı harekâtta alındı. Tinian'ın alındığı kesin gün bilinmiyor."
   },
   {
    "kimlik": "m-013761",
@@ -7727,11 +7845,13 @@
    "dosya": "data/kronoloji_sinir_nokta3.js",
    "t": "1765-04-16",
    "alanlar": [
+    "gun",
     "b",
     "d"
    ],
+   "gun": "1765 (yalnız yıl biliniyor)",
    "b": "Gujjar Singh, Lehna Singh ve Sobha Singh Lahor'u ele geçirip paylaştı; Pencap'ta Sih misl'leri dönemi başladı.",
-   "d": "Lahor 1765'te üç Sih sardarı tarafından işgal edilip paylaşıldı; Pencap bu tarihten sonra Sih misl'lerine bağlıydı."
+   "d": "Lahor 1765'te üç Sih sardarı tarafından işgal edilip paylaşıldı; Pencap bu tarihten sonra Sih misl'lerine bağlıydı. Olayın günü bilinmiyor, yalnız yılı biliniyor."
   },
   {
    "kimlik": "m-007676",
@@ -7849,7 +7969,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Saluzzo bu tarihte el değiştirdi: Savoya Dükalığı → Sardinya-Piyemonte Krallığı (aynı hanedan)."
+   "d": "Saluzzo bu tarihte el değiştirdi: Savoya Dükalığı → Sardinya-Piyemonte Krallığı (aynı hanedan). Tarih Torino'nun geçiş günüdür; Saluzzo için ayrı gün bilinmiyor."
   },
   {
    "kimlik": "m-015734",
@@ -7920,7 +8040,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Allenby kumandasındaki İngiliz ordusu 31 Ekim 1917'de Birüssebi yöresini ele geçirdi; Gazze de aynı yıl düştü ve Filistin'de İngiliz askerî idaresi kuruldu. Böylece 1906 Refah–Taba hattının iki yakası da İngiliz denetimine girdi ve hat, hukuken Osmanlı toprağı sayılan Filistin ile İngiliz himayesindeki Mısır arasında fiilî bir sınır olarak yeniden işledi."
+   "d": "Allenby kumandasındaki İngiliz ordusu 31 Ekim 1917'de Birüssebi yöresini ele geçirdi; Gazze de aynı yıl düştü ve Filistin'de İngiliz askerî idaresi kuruldu. Böylece 1906 Refah–Taba hattının iki yakası da İngiliz denetimine girdi ve hat, hukuken Osmanlı toprağı sayılan Filistin ile İngiliz himayesindeki Mısır arasında fiilî bir sınır olarak yeniden işledi. Gazze'nin alındığı gün bu kaynakta geçmez."
   },
   {
    "kimlik": "m-017561",
@@ -7984,7 +8104,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Celâyirli Şeyh Hasan ile Sutaylılar Temmuz 1336'da Aladağ yakınında Uyrat Ali Padişah'ı yendi; Sutay Noyan'ın oğulları Barımbay ve Hacı Togay Diyarbekir, Van ve Erzurum yörelerine hâkim oldu; Muş, Erciş, Pasinler (Hasankale) ve Aşkale de bu bölge içinde sayıldı."
+   "d": "Celâyirli Şeyh Hasan ile Sutaylılar Temmuz 1336'da Aladağ yakınında Uyrat Ali Padişah'ı yendi; Sutay Noyan'ın oğulları Barımbay ve Hacı Togay Diyarbekir, Van ve Erzurum yörelerine hâkim oldu; Muş, Erciş, Pasinler (Hasankale) ve Aşkale de bu bölge içinde sayıldı. Bu yerlerin tek tek ne zaman alındığı bilinmiyor."
   },
   {
    "kimlik": "m-007960",

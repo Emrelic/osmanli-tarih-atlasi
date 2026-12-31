@@ -4327,3 +4327,31 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-LISTELER-3112-8 (kaynak gerekir): Meksika'da Querétaro, Morelia, Guanajuato, San Luis Potosí, Aguascalientes, Toluca, Orizaba, Cuernavaca atlasta yok; Guadalajara'nın geri alınış günü akademik kaynakta BULUNAMADI.
 - [ ] B-LISTELER-3112-9: ikiz m-013115 / m-038872 (Rákóczi) ve 130 silme önerisi ayrı işte.
 - [ ] B-LISTELER-3112-10: çeviri kuyruğu denetim/CEVIRI-KUYRUK-LISTELER-3112.json (çeviri yapılmadı; günü taşınan maddelerin çeviri anahtarı eski günde). data/kaynakca.js de eski başlıkları taşır, yeniden üretilmeli.
+
+## B-DUZELT-LAB-3112 (31 Aralık 2026, Mac, dal duzelt-lab-3112; satırlar `denetim/DUZELTME-UYGULAMA-LAB-3112.tsv`)
+
+### Akademik kaynak bekleyen günler (yıla döndü, aday gün `ic_not_t`de)
+- [ ] LAB-GUN-1: m-029378 Şerif Hüseyin'in halifelik ilanı, aday Mart 1924 (gün 3, 5, 7, 11 çelişkili). Okunmadı: Geopolitics Quarterly 21/2 (2025) s. 148-170 (PDF inmedi), Teitelbaum 1998.
+- [ ] LAB-GUN-2: m-027470 Lübnan 1845 çatışması, aday nisan sonu-haziran başı. Okunmadı: TDV «Lübnan» (403), Farah 2000.
+- [ ] LAB-GUN-3: m-025685 ve m-025694 Zhang Xianzhong, aday Kasım 1645 ve Ekim 1646. Okunmadı: Parsons 1957, Dai 2009, Zürcher 2002.
+- [ ] LAB-GUN-4: m-027931 Hakodate deniz savaşı, aday haziran 1869 (Meiji 2/5/4-11). Okunmadı: Héon 2010, Japon arşivi.
+- [ ] LAB-GUN-5: m-028959 Hokand özerkliğine savaş kararı, aday Ocak 1918 (takvimi de belirsiz). Okunmadı: Khalid 2015, Bergne 2003.
+- [ ] LAB-GUN-6: m-028960 Svat'ta Badşah seçimi, aday Kasım 1918 (1917 diyen anlatım var). Okunmadı: QAU makalesi (403).
+- [ ] LAB-GUN-7: m-013264 Manipur'da Vaişnavizm; Ekim 1717 kralın inisiyasyonunu tarihler, devlet dini ilanının günü bulunamadı.
+- [ ] LAB-GUN-8: m-200036 aynı ciltte iki tarih (Majumdar VII: s. 131 Ekim 1578, s. 337 4 Nisan 1578); 4 Nisan yazıldı, ikinci bağımsız kaynak (Akbarnâme III) okunmadı.
+- [ ] LAB-GUN-9: m-010126 Ferrara Savaşı hâlâ 1482-05-03; Mallett'e göre saldırı 1 Mayıs 1482 (m-010120 oraya alındı). İkisi aynı güne alınsın mı? Venedik kırılması yok, hakem bekliyor.
+
+### Uygulanmayan LAB satırları
+- [ ] LAB-44: m-017835 Vatikan `t` 1929-02-11 → 7 Haziran: künye ve kırılma bilerek imza gününde; `gun` alanı imza gününe göre yazılmalı.
+- [ ] LAB-45: m-018518 Umberto II'nin ayrılışı (13 Haziran 1946 ↔ «Temmuz»): akademik dayanak yok.
+- [ ] LAB-54: m-011231 Kazan «dokuz asırlık» ↔ «VI. yüzyıldan beri»: TDV «Kazan Hanlığı» okunmadan seçilemez.
+- [ ] LAB-112: m-599002 Erzurum belirsizlik beyanı okura gerekli, iç nota taşınmadı.
+- [ ] LAB-194: m-016497 Formosa'nın yer adları madde bilgisi, taşınmadı.
+- [ ] LAB-218: m-018530 Pasifik adaları madde bilgisi, taşınmadı.
+- [ ] LAB-240: m-038795 Dejima'nın alanı 200 x 80 yarda ↔ 16 hektar: alan akademik kaynakla bakılmalı.
+- [x] LAB-260: m-007646 Mantova 1281 Bonacolsi olarak düzeltildi (31.12.2026, bu dal).
+- [ ] LAB-993, LAB-994: m-011603 Frobisher Ağustos 1576: kayıttaki not «t değişmez, karar KASA/Emre» diyor.
+- [ ] LAB-1024, LAB-1025: m-026062 Sardinya 1717: donanma 29 Temmuz'da ayrıldı, ada eylül başında alındı; ay seçilemedi.
+
+### Yer adları
+- [ ] LAB-YER: `yer` alanı sitede «📍» satırında okura GÖRÜNÜR. Silinen kısa yer listeleri (20 madde) `yer`e yazıldı; 17-34 adlık dört Japonya listesi (m-008212, m-008254, m-012001, m-015902) yalnız `ic_not_d`de duruyor. Görünmeyen bir alan istenirse şemaya eklenmeli.
