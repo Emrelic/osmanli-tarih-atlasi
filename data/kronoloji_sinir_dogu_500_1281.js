@@ -9062,7 +9062,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Nakhon Pathom yerleşiminin sahibi Ayutthaya Krallığı (Siyam) iken sahipsiz kaldı (beyanlı boşluk).", "d": "Birmanya Thonburi'ye bir vali atadı ve Ayutthaya yakınında ordugâh kurdu; Taksin ikisini de Ekim 1767'de yendi.",
+  "ic_not_ham_d":"Nakhon Pathom yerleşiminin sahibi Ayutthaya Krallığı (Siyam) iken sahipsiz kaldı (beyanlı boşluk).", "d": "Birmanya Thonburi'ye bir vali atadı ve Ayutthaya yakınında ordugâh kurdu; Taksin ikisini de Ekim 1767'de yendi. Konbaung orduları başkenti yakıp yıktı.",
   "kaynak": "W. A. R. Wood, A History of Siam (1924, okundu): 7 Nisan 1767; D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 480-481: Birmanya işgali",
   "kesinlik": "gun",
   "sinir_id": [],

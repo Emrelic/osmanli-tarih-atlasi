@@ -125,10 +125,6 @@ window.KRONOLOJI_ISPANYA = [
   kaynak:"gün: DBE (Real Academia de la Historia), 'Juan II de Aragón y de Navarra': «Barcelona, 19.I.1479» (https://dbe.rah.es/biografias/10845/juan-ii-de-aragon-y-de-navarra); Gran Enciclopèdia Catalana aynı · standart akademik kaynak (Elliott) · J. H. Elliott, Imperial Spain 1469–1716 (London 1963)",
   ic_not_t:"gün 14 Ekim 2026 Emre kararıyla DBE'ye göre düzeltildi (eski: 1479-01-20, künyelerden devralınmıştı; o gün yalnız Vikipedi'de)", kapsam_genis:true },
 
-{ kimlik:"m-010220","toprak":true,  t:"1492-01-02", b:"Gırnata'nın düşüşü — Endülüs'te sekiz asırlık İslâm hâkimiyeti sona erdi", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"Granada",
-  etiket:["askeri","toprak-kazanc","din","konu-askeri","konu-din"],
-  d:"On yıllık kuşatma savaşının ardından son Nasrî emiri Ebû Abdullah (Boabdil), Gırnata'yı Katolik krallara teslim etti.", ic_not_d:"TDV `endulus` maddesi bunu \\\"İslâm hâkimiyetinin Endülüs'teki en son kalesi de düşmüş oldu\\\" diye özetler; Osmanlı donanması (Kemal Reis) sonraki yıllarda kaçan müslümanları Kuzey Afrika'ya taşıdı.",
-  kaynak:"TDV `endulus`: \"1492'de teslim olmak zorunda kaldılar\" (gövdesi OKUNDU)", ic_not_kaynak:"`data/devletler.js` `granada` künyesi" },
 
 { kimlik:"m-010221","toprak":false,  odak_yer:["Granada"], t:"1492-03-31", b:"Alhambra Fermanı — Yahudilerin sürgünü", tur:"din", onem:5, dunya:4, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["din","sosyal","kriz","konu-siyasi","konu-din","konu-sosyal","konu-demografi"],
@@ -140,25 +136,13 @@ window.KRONOLOJI_ISPANYA = [
   d:"İsabel ve Fernando, Cristóbal Colón ile Gırnata yakınındaki Santa Fe karargâhında bir sözleşme imzaladı: Colón'a amiral unvanı, keşfedeceği toprakların valiliği ve gelirin onda biri vaat edildi. Belge, birkaç ay sonraki seferin hukukî temelini oluşturdu.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New 1492-1650)", yer_kon:[37.1901,-3.7524] },
 
-{ kimlik:"m-010228","toprak":false,  t:"1492-08-03", b:"Kolomb, Palos limanından Atlas Okyanusu'na açıldı", tur:"kesif", onem:5, dunya:4, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→4 — Kolomb'un 12 Ekim 1492 maddesi (5) olayın kendisi; yola çıkış 4", kapsam:"dis", yer_id:"",
-  etiket:["kesif","konu-kesif"],
-  d:"Cristóbal Colón, Santa María, Pinta ve Niña gemileriyle Palos de la Frontera'dan yola çıktı; Hindistan'a batı yönünden ulaşmayı hedefliyordu. Sefer, Avrupa'nın Amerika kıtasıyla kalıcı temasını başlatacaktı.",
-  kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_kon:[37.2338,-6.8925] },
 
-{ kimlik:"m-010232","toprak":false,  t:"1492-10-12", b:"Kolomb Amerika kıyılarına ulaştı", tur:"kesif", onem:5, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["kesif","konu-kesif"],
-  d:"Colón'un filosu bugünkü Bahamalar'da bir adaya (San Salvador) ayak bastı; Avrupa ile Amerika kıtası arasında kalıcı bir temas ilk kez kuruldu. Bu olay, sonraki üç asırda İspanyol dünya imparatorluğunun ve küresel gümüş/kölelik ekonomisinin başlangıç noktası oldu.",
-  kaynak:"standart akademik kaynak (Elliott, The Old World and the New) — dünya tarihinin dönüm noktalarından, `dunya:5` ölçütü \"çağ açan\" tanımına birebir uyuyor", yer_kon:[24.0125,-74.4759] },
 
 { kimlik:"m-010215","toprak":false,  t:"1492-01-01", b:"Nebrija'nın Kastilya Dilbilgisi'nin yayımlanması", tur:"bilim", onem:3, dunya:3, kapsam:"ic", 
   etiket:["bilim","kultur","konu-bilim","konu-kultur"],
   d:"Antonio de Nebrija'nın *Gramática de la lengua castellana*'sı, modern bir Avrupa halk dilinin ilk sistemli dilbilgisi kitabı olarak Gırnata'nın düşüşüyle aynı yıl basıldı. Nebrija, kraliçeye sunumunda dilin \"imparatorluğun arkadaşı\" olduğunu yazdı — Kastilyanca'nın yeni fethedilen topraklarda idarî dil olacağının ilk işaretiydi.",
   kaynak:"standart akademik kaynak (Elliott, Imperial Spain, kültür bölümü)", yer_id:"Salamanca" },
 
-{ kimlik:"m-010257","toprak":true,  t:"1494-06-07", b:"Tordesillas Antlaşması — dünyanın İspanya ve Portekiz arasında paylaşımı", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","kesif","konu-diplomasi","konu-kesif"],
-  d:"Papa'nın onayladığı bir hatla, Yeşil Burun Adaları'nın batısındaki topraklar İspanya ile Portekiz arasında paylaşıldı; hattın doğusu Portekiz'e (bu sayede Brezilya), batısı İspanya'ya kaldı. Antlaşma, Avrupa dışı dünyanın iki Katolik güç arasında resmî olarak bölüştürülmesinin ilk örneğiydi.",
-  kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_kon:[41.501,-5.0003] },
 
 { kimlik:"m-010309","toprak":false,  t:"1499-01-01", b:"Alcalá de Henares Üniversitesi'nin kuruluşu", tur:"bilim", onem:3, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["bilim","kultur","konu-bilim","konu-kultur","konu-egitim"],
@@ -170,10 +154,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Diyalog biçiminde yazılan *La Celestina*, İspanyol edebiyatının Rönesans'a geçişinin ilk büyük eseri sayılır ve sonraki pikaresk romanın öncüsüdür.", ic_not_d:"Yayım yılı kesin biliniyor, ay/gün kaynaklarda geçmiyor.",
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)", kapsam_genis:true },
 
-{ kimlik:"m-010375","toprak":false,  t:"1502-01-01", b:"Kastilya'daki müslümanlara zorla vaftiz ya da sürgün dayatıldı", tur:"din", onem:4, dunya:3, kapsam:"ic", yer_id:"Granada",
-  etiket:["din","sosyal","kriz","konu-siyasi","konu-din","konu-sosyal","konu-demografi"],
-  d:"Gırnata'nın düşüşünden on yıl sonra Kastilya krallığı müslüman halka hıristiyanlığa geçme ya da ülkeyi terk etme seçeneğini dayattı; bu baskı üzerine müslümanlar II. Bayezid'e elçi göndererek yardım istedi. Karar, sonradan \"Morisko\" diye anılacak zorla din değiştirmiş nüfusun hukukî temelini oluşturdu.",
-  kaynak:"TDV `endulus`: \"Gırnata'nın düşmesinden on yıl sonra 1502'de... müslümanlar II. Bayezid'e elçi gönderdiler\" (gövdesi OKUNDU)" },
 
 { kimlik:"m-010397","toprak":false,  t:"1503-01-20", b:"Sevilla'da Casa de Contratación (Ticaret Evi) kuruldu", tur:"ekonomi", onem:4, dunya:3, kapsam:"ic", yer_id:"Sevilla",
   etiket:["ekonomi","idari","konu-idari","konu-ekonomi"],
@@ -229,15 +209,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Vasco Núñez de Balboa, Panama kıstağını geçerek Avrupalıların Amerika'nın batı kıyısında ilk kez Büyük Okyanus'u (o dönemki adıyla \"Mar del Sur\") görmesini sağladı. Keşif, İspanya'nın Pasifik'e açılan bir imparatorluk olacağının ilk işaretiydi.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_kon:[8.183,-78.183] },
 
-{ kimlik:"m-010694","toprak":false,  t:"1519-09-20", b:"Macellan'ın (Magellan) dünya turu seferi İspanya'dan yola çıktı", tur:"kesif", onem:3, dunya:4, kapsam:"dis", yer_id:"Sevilla",
-  etiket:["kesif","konu-kesif"],
-  d:"Portekizli denizci Fernando de Magalhães, İspanyol tacı adına beş gemilik bir filoyla batıya doğru yola çıktı; amaç Baharat Adaları'na ulaşmanın yeni bir yolunu bulmaktı. Sefer, dünyanın ilk çevrilişiyle sonuçlanacaktı.",
-  kaynak:"standart akademik kaynak (Elliott, The Old World and the New)" },
 
-{ kimlik:"m-010752","toprak":false,  t:"1522-09-06", b:"Elcano'nun dönüşü — ilk dünya turu tamamlandı", tur:"kesif", onem:4, dunya:5, kapsam:"dis", yer_id:"Sevilla",
-  etiket:["kesif","konu-kesif"],
-  d:"Magellan'ın Filipinler'de ölümünden sonra seferi devralan Juan Sebastián Elcano, tek kalan gemi Victoria ile Sanlúcar de Barrameda'ya döndü ve insanlık tarihinde ilk kez dünyanın denizden çevrilmesini tamamladı. Başarı, Dünya'nın küresel bir bütün olduğunu deneysel olarak kanıtladı ve İspanya'nın Pasifik'teki (Filipinler) sömürge iddialarının temelini attı.",
-  kaynak:"standart akademik kaynak (Elliott, The Old World and the New) — çağ açan dünya olayı" },
 
 { kimlik:"m-010807","toprak":true,  t:"1526-01-14", b:"Madrid Antlaşması — I. François'nın serbest bırakılması", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Madrid",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
@@ -413,10 +385,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"1609'da imzalanan ateşkesin süresi dolunca İspanya-Hollanda savaşı (Seksen Yıl Savaşları'nın ikinci safhası) yeniden alevlendi; bu, Otuz Yıl Savaşları sürerken oldu ve İspanya'yı iki cephede birden yıprattı.",
   kaynak:"standart akademik kaynak (Kamen)" },
 
-{ kimlik:"m-012231","toprak":true,  t:"1625-06-05", b:"Breda'nın teslimi — Spínola'nın zaferi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"General Ambrosio Spínola komutasındaki İspanyol ordusu, uzun bir kuşatmanın ardından Hollanda'nın stratejik Breda kalesini ele geçirdi; zafer Velázquez'in ünlü \"Las Lanzas\" (Mızraklar) tablosuna konu oldu. Bu, Hollanda savaşında İspanya'nın kazandığı son büyük zaferlerden biriydi.",
-  kaynak:"standart akademik kaynak (Kamen, kültür ve askeri bölümleri)", yer_kon:[51.5883,4.7754] },
 
 { kimlik:"m-012235","toprak":false,  t:"1626-01-01", b:"Kont-Dük Olivares'in \"Silah Birliği\" (Unión de Armas) reformu", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"Madrid",
   etiket:["reform","idari","ekonomi","konu-idari","konu-ekonomi","konu-islahat"],
@@ -433,10 +401,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Barselona'da Corpus Christi bayramında kraliyet askerlerine karşı patlak veren şiddet, hızla Katalonya genelinde bir isyana dönüştü; Katalanlar geçici olarak Fransa'nın himayesine girdi. İsyan, on iki yıl sürecek ve 1652'de ancak İspanya'nın Katalan özerk kurumlarını (Generalitat) tanımasıyla sona erecekti.",
   kaynak:"standart akademik kaynak (Elliott, The Revolt of the Catalans)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-84) BULUNDU, tek kaynak, çift teyit YOK: 7 Haziran 1640; \"El dia 7 de juny, a les 8 del matí\"; Enciclopèdia Catalana, https://www.enciclopedia.cat/historia.-politica-societat-i-cultura-dels-paisos-catalans/el-corpus-de-sang" },
 
-{ kimlik:"m-012406","toprak":false,  t:"1640-12-01", b:"Portekiz'in bağımsızlık ayaklanması — Braganza hanedanı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"Lizbon",
-  etiket:["isyan","toprak-kayip","hanedan","konu-askeri","konu-isyan","konu-hanedan"],
-  d:"Portekizli soylular Lizbon'da saraya baskın düzenleyip İspanyol valiyi devirdi ve Braganza Dükü'nü IV. João unvanıyla kral ilan etti. Altmış yıllık İberya Birliği böylece fiilen sona erdi; İspanya bağımsızlığı ancak 1668'de resmen tanıyacaktı.",
-  kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)" },
 
 { kimlik:"m-012440","toprak":false,  t:"1643-05-19", b:"Rocroi Savaşı — İspanyol piyadesinin efsanesi kırıldı", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -453,10 +417,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Saray ressamı Diego Velázquez, kraliyet ailesini ve kendisini aynı tabloda betimleyen *Las Meninas*'ı tamamladı; eser, batı resim sanatının kompozisyon ve gerçeklik-temsil tartışmalarında en çok incelenen tablolardan biri olacaktı.",
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)" },
 
-{ kimlik:"m-012616","toprak":true,  t:"1659-11-07", b:"Pireneler Barışı — Fransa ile savaş sona erdi", tur:"antlasma", onem:5, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  d:"Yirmi dört yıllık İspanya-Fransa savaşını sona erdiren antlaşma, Roussillon ve bazı Flandre topraklarının Fransa'ya bırakılmasını öngördü; anlaşmayı pekiştirmek için İspanyol prensesi Maria Teresa, Fransa kralı XIV. Louis ile evlendirildi. Bu evlilik, kırk yıl sonraki İspanya Veraset Savaşı'nın hukuki zeminini de hazırlayacaktı.",
-  kaynak:"standart akademik kaynak (Kamen)", yer_kon:[43.3392,-1.7908] },
 
 { kimlik:"m-012671","toprak":false,  t:"1665-09-17", b:"IV. Felipe'nin ölümü — hasta çocuk II. Carlos tahta çıktı", tur:"hanedan", onem:4, dunya:2, kapsam:"ic", yer_id:"Madrid",
   etiket:["hanedan","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -586,10 +546,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"İspanya, XVI. Louis'nin idamına tepki olarak Birinci Koalisyon'a katılıp devrimci Fransa'ya savaş açtı; savaş İspanya için beklenenin aksine kötü geçti ve Katalonya ile Bask bölgesinden Fransız işgaline uğradı.",
   kaynak:"Gran Enciclopèdia Catalana, «Carles IV d’Espanya» https://www.enciclopedia.cat/gran-enciclopedia-catalana/carles-iv-despanya — «executat Lluís XVI (gener del 1793), Carles IV declarà la guerra a la República» ; standart akademik kaynak", yer_id:"Madrid", ic_not_t:"gün yalnız güvensiz kaynakta: 1793-03-23; güvenilir kaynağın tarihi: 1793; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-014261","toprak":true,  t:"1795-07-22", b:"Basel Barışı — Fransa ile savaş sona erdi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", 
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Savaşın kötü gitmesi üzerine İspanya, Fransa ile ayrı bir barış yaparak Santo Domingo'nun (bugünkü Dominik Cumhuriyeti) İspanyol yarısını Fransa'ya bıraktı; barışı müzakere eden Manuel Godoy, \"Barış Prensi\" unvanını bu antlaşmadan aldı.",
-  kaynak:"Gran Enciclopèdia Catalana, «pau de Basilea» https://www.enciclopedia.cat/gran-enciclopedia-catalana/pau-de-basilea — «Pel segon (22 de juliol de 1795), França es retirava de la zona fronterera» ; standart akademik kaynak", yer_id:"Basel" },
 
 { kimlik:"m-014292","toprak":false,  t:"1796-08-19", b:"San Ildefonso Antlaşması — Fransa ile ittifak", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["ittifak","diplomasi","konu-diplomasi"],
@@ -706,15 +662,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Amiral Topete'nin Cádiz'de başlattığı ayaklanma, kısa sürede genel bir devrime dönüştü; İsabel II ülkeyi terk etmek zorunda kaldı. Devrim, İspanya'yı altı yıl sürecek bir siyasî istikrarsızlık dönemine (yeni hanedan arayışı, kısa ömürlü Amadeo I saltanatı, Cumhuriyet) sürükledi.",
   kaynak:"standart akademik kaynak (Payne)", yer_id:"Cádiz" },
 
-{ kimlik:"m-016026", t:"1873-02-11", b:"Birinci İspanya Cumhuriyeti'nin ilanı", tur:"kurulus", onem:5, dunya:2, kapsam:"ic", yer_id:"Madrid",
-  etiket:["anayasa","kriz","konu-siyasi","konu-islahat","konu-hukuk"],
-  d:"Amadeo I'in tahttan çekilmesi üzerine Kortes'ler cumhuriyeti ilan etti; ancak Cumhuriyet, art arda dört başkan değişimi, bir Karlist ayaklanması ve federalist kantonalist isyanlarla boğuşarak yalnız yirmi iki ay yaşayabildi.",
-  kaynak:"standart akademik kaynak (Payne)" },
 
-{ kimlik:"m-016060","toprak":false,  t:"1874-12-29", b:"Bourbon Restorasyonu — XII. Alfonso kral ilan edildi", tur:"hanedan", onem:5, dunya:2, kapsam:"ic", yer_id:"",
-  etiket:["hanedan","anayasa","konu-hanedan","konu-islahat","konu-hukuk"],
-  d:"General Martínez Campos'un Sagunto'da başlattığı askerî darbeyle İsabel II'nin oğlu Alfonso, XII. Alfonso unvanıyla tahta çıkarıldı; Restorasyon dönemi, muhafazakârlar ve liberaller arasında dönüşümlü iktidar sistemine (turno pacífico) dayanan görece istikrarlı bir yarım asrı başlattı.",
-  kaynak:"standart akademik kaynak (Payne)", yer_kon:[39.6833,-0.2667] },
 
 { kimlik:"m-016094","toprak":false,  t:"1876-06-30", b:"1876 Anayasası'nın ilanı — Restorasyon rejiminin hukukî çerçevesi", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"Madrid",
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],

@@ -1,0 +1,106 @@
+grup	cift	kalan_kimlik	kalan_dosya	sil_kimlik	sil_dosya	karar	neden	borc
+G1	P1	m-008313	data/kronoloji_ispanya.js	m-023870	data/devletler.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
+G2	P2	m-010064	data/kronoloji_ispanya.js	m-024750	data/devletler.js	silindi	S1 ve S3 aynı olay, yeni bilgi yok (aragon, kastilya zaten taraf). S2 Vic noktasının ayrı yer kaydı ve sınır kronolojisinde; kalan o kümede değil: kalsın	
+G2	P3	m-010064	data/kronoloji_ispanya.js	m-010065	data/kronoloji_sinir_nokta2.js	kalsin	S1 ve S3 aynı olay, yeni bilgi yok (aragon, kastilya zaten taraf). S2 Vic noktasının ayrı yer kaydı ve sınır kronolojisinde; kalan o kümede değil: kalsın	
+G2	P46	m-010064	data/kronoloji_ispanya.js	m-024751	data/devletler.js	silindi	S1 ve S3 aynı olay, yeni bilgi yok (aragon, kastilya zaten taraf). S2 Vic noktasının ayrı yer kaydı ve sınır kronolojisinde; kalan o kümede değil: kalsın	
+G3	P6	m-010219	data/olaylar_ek16.js	m-024821	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi; Nasrîler teslim eden taraf (granada)	
+G3	P7	m-010219	data/olaylar_ek16.js	m-010220	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi; Nasrîler teslim eden taraf (granada)	
+G4	P8	m-010229	data/olaylar_gezginler.js	m-010228	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G5	P9	m-010234	data/olaylar_gezginler.js	m-010232	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G6	P10	m-010256	data/kronoloji_sinir_guney_g8.js	m-010257	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	'Papa'nın onayladığı hat' ifadesi (silinen) ile kalandaki 'Inter caetera'nın yerini aldı' anlatımı uyum sorunu; onay ifadesi eklenmedi — iki kayıt — denenmedi
+G7	P11	m-010304	data/kronoloji_cok_guney_amerika.js	m-010305	data/olaylar_gezginler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G8	P12	m-038661	data/kronoloji_ispanya_a.js	m-010375	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G9	P15	m-010695	data/olaylar_gezginler.js	m-010694	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G10	P16	m-010707	data/kronoloji_cok_guney_amerika.js	m-010708	data/olaylar_gezginler.js	silindi	aynı olay; özgün bilgi kalana eklendi	28 Kasım 1520 günü için silinen kaydın kaynak alıntısı yalnız 21 Ekim'i gösteriyor — Pigafetta alıntısı (kayıt) — denenmedi
+G11	P17	m-010754	data/olaylar_gezginler.js	m-010752	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G12	P19	m-010966	data/olaylar_ek5.js	m-025125	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G13	P21	m-011706	data/olaylar_ek16.js	m-011707	data/kronoloji_sinir_nokta2.js	silindi	aynı olay; özgün bilgi kalana eklendi; üç devlet bildirgenin tarafı	
+G14	P22	m-012232	data/kronoloji_sinir_benelux.js	m-012231	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G15	P23	m-012404	data/olaylar_ek11.js	m-012406	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G16	P24	m-012567	data/kronoloji_cok_orta_amerika.js	m-940641	data/kronoloji_sinir_karayip_adalar.js	kalsin	silinen, 1655-05-20 sahip değişiminin sınır kronolojisindeki tek kaydı; kalan o kümede değil: kalsın	çıkarma günü ile teslim antlaşması (17 Mayıs Jülyen) ayrı aşama; birleştirme için kalanın sınır kümesine alınması gerekir — kayıtlar ve olaylar*/kronoloji_sinir* taraması — denenmedi
+G17	P25	m-012617	data/olaylar_fransa_kontrol_1027.js	m-012616	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G18	P26	m-012707	data/kronoloji_sinir_benelux.js	m-012706	data/kronoloji_sinir_avrupa_bati.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G19	P27	m-013035	data/kronoloji_sinir_benelux.js	m-038871	data/kronoloji_ispanya_b.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G20	P29	m-038879	data/kronoloji_ingiltere_birlesik2.js	m-026043	data/devletler.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
+G21	P30	m-014262	data/olaylar_fransa_kontrol_1027.js	m-014261	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G22	P32	m-016027	data/kronoloji_sinir_iberya_1115c.js	m-016026	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok)	
+G22	P35	m-016027	data/kronoloji_sinir_iberya_1115c.js	m-028023	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok)	
+G23	P33	m-016061	data/kronoloji_sinir_iberya_1115c.js	m-016060	data/kronoloji_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok)	
+G23	P36	m-016061	data/kronoloji_sinir_iberya_1115c.js	m-028050	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok)	
+G24	P34	m-018048	data/kronoloji_sinir_iberya_1115c.js	m-029595	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G25	P37	m-017861	data/kronoloji_sinir_iberya_1115c.js	m-029448	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G26	P38	m-017868	data/kronoloji_cok_1923_1945.js	m-029453	data/devletler.js	silindi	aynı olay; II. Cumhuriyet anayasanın gerçek tarafı	
+G27	P40	m-017990	data/kronoloji_cok_1923_1945.js	m-029547	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G28	P43	m-008356	data/olaylar_2s_1019.js	m-008349	data/kronoloji_cok_ispanya.js	silindi	aynı olay; özgün bilgi kalana eklendi; Nasrîler kaybeden, Aragon barışın tarafı	
+G29	P44	m-009139	data/kronoloji_cok_ispanya.js	m-009140	data/olaylar_gezginler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G30	P45	m-009934	data/kronoloji_ispanya.js	m-024687	data/devletler.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
+G31	P47	m-007806	data/kronoloji_cok_ispanya.js	m-023612	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi (Mayorka kralının adı); Mayorka antlaşmanın konusu	
+G32	P48	m-008350	data/kronoloji_cok_ispanya.js	m-023899	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G33	P49	m-008444	data/kronoloji_cok_ispanya.js	m-023946	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G34	P50	m-010529	data/kronoloji_ispanya.js	m-024953	data/devletler.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
+G35	P51	m-008840	data/kronoloji_portekiz.js	m-008839	data/kronoloji_ispanya.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
+G36	P53	m-010258	data/kronoloji_portekiz.js	m-010257	data/kronoloji_ispanya.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
+G37	P54	m-010300	data/olaylar_gezginler.js	m-010299	data/kronoloji_portekiz.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G38	P55	m-010348	data/olaylar_gezginler.js	m-010347	data/kronoloji_portekiz.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G39	P56	m-952129	data/kronoloji_sinir_iberya3012.js	m-010423	data/kronoloji_portekiz.js	silindi	aynı olay; özgün bilgi kalana eklendi	'kaleler kurma emri buradan çıktı' ifadesi (silinen) sefer sırasıyla tutarsız görünüyor, eklenmedi — kayıt — denenmedi
+G40	P57	m-010480	data/kronoloji_portekiz.js	m-010478	data/olaylar_ek8.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	silinen kaydın kaynak alanı yalnız 'diu' yazıyor, kaynak aktarılmadı — kayıt — denenmedi
+G41	P58	m-010515	data/olaylar_p0047.js	m-010514	data/kronoloji_portekiz.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok); Malaka Sultanlığı ve Portekiz taraf	
+G41	P172	m-010515	data/olaylar_p0047.js	m-024942	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok); Malaka Sultanlığı ve Portekiz taraf	
+G42	P59	m-010576	data/kronoloji_portekiz.js	m-010577	data/olaylar_2s_0918.js	kalsin	silinen, 1515-04-01 kırılmalarının sınır/olay kronolojisindeki tek kaydı (kalan o kümede değil); ayrıca Kişm-Buraymî kapsamı ayrı: kalsın	birleştirme için kalanın olaylar* kümesinde karşılığı gerekir — olaylar*/kronoloji_sinir* ±30 gün taraması — bulunamadı
+G43	P60	m-011098	data/kronoloji_portekiz.js	m-011097	data/kronoloji_sinir_guney_g8.js	kalsin	silinen, 1543-02-21 Adal kırılmalarının sınır kronolojisindeki tek kaydı; kalan o kümede değil: kalsın	birleştirme için kalanın sınır kümesine alınması gerekir — olaylar*/kronoloji_sinir* ±30 gün taraması — bulunamadı
+G44	P62	m-011691	data/kronoloji_sinir_maddesiz3012.js	m-011692	data/kronoloji_portekiz.js	silindi	aynı olay; özgün bilgi kalana eklendi; Portekiz savaşın tarafı	
+G45	P63	m-011703	data/olaylar_ek11.js	m-011704	data/kronoloji_portekiz.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G46	P64	m-012210	data/olaylar_ek5.js	m-012212	data/kronoloji_portekiz.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G47	P65	m-012407	data/kronoloji_portekiz.js	m-012406	data/kronoloji_ispanya.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
+G48	P66	m-012532	data/olaylar_lab19_2s.js	m-025734	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G49	P67	m-038833	data/kronoloji_portekiz_c.js	m-012670	data/kronoloji_portekiz.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G50	P69	m-016780	data/kronoloji_sinir_iberya_1115c.js	m-016779	data/kronoloji_portekiz.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok)	
+G50	P71	m-016780	data/kronoloji_sinir_iberya_1115c.js	m-028791	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok)	
+G51	P70	m-017808	data/kronoloji_sinir_iberya_1115c.js	m-017807	data/kronoloji_cok_1923_1945.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok)	
+G51	P73	m-017808	data/kronoloji_sinir_iberya_1115c.js	m-029427	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi (S2'de yeni bilgi yok)	
+G52	P72	m-039185	data/kronoloji_portekiz_b.js	m-028803	data/devletler.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
+G53	P74	m-010716	data/kronoloji_sinir_asya.js	m-025010	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G54	P75	m-039094	data/kronoloji_hollanda_c.js	m-028025	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G55	P77	m-016620	data/kronoloji_sinir_nokta2.js	m-028638	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G56	P78	m-009469	data/olaylar_cinhindi_1115b.js	m-024461	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G57	P79	m-008466	data/kronoloji_sinir_asya.js	m-023963	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi (U Thong adı)	kuruluş yılı 1350/1351 (kalanın kendi notu) — kayıt — denenmedi
+G58	P80	m-009477	data/kronoloji_sinir_asya.js	m-024471	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G59	P81	m-025322	data/devletler.js	m-025317	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G60	P82	m-011860	data/olaylar_cinhindi_1115b.js	m-011854	data/kronoloji_cok_ince_gd_asya.js	silindi	aynı olay; özgün bilgi kalana eklendi	'kraliyet ailesi tutsak edildi' (silinen) ile 'kral Luang Prabang'a kaçtı' (kalan) bağdaşması belirsiz, eklenmedi — iki kayıt — denenmedi
+G61	P83	m-013787	data/kronoloji_sinir_dogu_500_1281.js	m-026348	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G62	P84	m-025908	data/devletler.js	m-025910	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	Klungkung'da yeni merkez bilgisi ve 1686 yılı kaynaksız — silinen kaydın kaynak alanı — bulunamadı
+G63	P85	m-930104	data/olaylar_ek20.js	m-025374	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi (başkentin adı)	
+G64	P86	m-010722	data/kronoloji_cok_dogu_500_1281.js	m-025014	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G65	P88	m-991239	data/kronoloji_sinir_asya.js	m-944520	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G66	P89	m-011209	data/kronoloji_sinir_asya.js	m-025227	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	Gunung Jati 1552'de öldü (kalan) / Cirebon'a geçti (silinenin kaynağı) — iki kayıt — denenmedi
+G67	P90	m-018746	data/kronoloji_sinir_halef_1923_2000.js	m-030965	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G68	P91	m-018767	data/kronoloji_sinir_halef_1923_2000.js	m-031119	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G69	P92	m-018688	data/kronoloji_sinir_okyanusya.js	m-200212	data/kronoloji_sinir_halef_1923_2000.js	kalsin	S1 iç kesimin ayrı yer kaydı (1962 devrindeki eşi de ayrı tutuluyor): kalsın; S2 aynı olay, UNTEA devreden taraf	
+G69	P322	m-018688	data/kronoloji_sinir_okyanusya.js	m-030595	data/devletler.js	silindi	S1 iç kesimin ayrı yer kaydı (1962 devrindeki eşi de ayrı tutuluyor): kalsın; S2 aynı olay, UNTEA devreden taraf	
+G70	P94	m-018757	data/kronoloji_sinir_halef_1923_2000.js	m-031015	data/devletler.js	silindi	aynı olay; Endonezya Cumhuriyeti işgal eden taraf	
+G71	P96	m-018874	data/kronoloji_sinir_halef_1923_2000.js	m-031998	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G72	P97	m-018507	data/kronoloji_sinir_halef_1923_2000.js	m-029870	data/devletler.js	silindi	aynı olay, bilgi kalanda var; Federe Malay Devletleri gerçek taraf	
+G73	P98	m-017948	data/kronoloji_sinir_nokta2.js	m-029500	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G74	P100	m-018233	data/kronoloji_cok_1923_1945.js	m-029686	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G75	P102	m-016580	data/kronoloji_sinir_nokta2.js	m-028590	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G76	P103	m-010732	data/olaylar_gezginler.js	m-025027	data/devletler.js	silindi	aynı olay; Mactan'da savaşan taraf Filipin racalıkları	
+G77	P105	m-011535	data/kronoloji_sinir_asya.js	m-025339	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G78	P106	m-018522	data/kronoloji_sinir_halef_1923_2000.js	m-029896	data/devletler.js	silindi	S1, S3 yeni bilgi yok; S2'nin imzacı bilgisi eklendi	imzacı bilgisinin kaynağı akademik değil (jur.ph) — silinen kaydın kaynak alanı — denenmedi
+G78	P107	m-018522	data/kronoloji_sinir_halef_1923_2000.js	m-029897	data/devletler.js	silindi	S1, S3 yeni bilgi yok; S2'nin imzacı bilgisi eklendi	imzacı bilgisinin kaynağı akademik değil (jur.ph) — silinen kaydın kaynak alanı — denenmedi
+G78	P108	m-018522	data/kronoloji_sinir_halef_1923_2000.js	m-029898	data/devletler.js	silindi	S1, S3 yeni bilgi yok; S2'nin imzacı bilgisi eklendi	imzacı bilgisinin kaynağı akademik değil (jur.ph) — silinen kaydın kaynak alanı — denenmedi
+G79	P109	m-039069	data/kronoloji_cok_fransa_c.js	m-027791	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G80	P110	m-039138	data/kronoloji_cok_fransa_c.js	m-028284	data/devletler.js	silindi	aynı olay; S2'den bilgi eklendi, S1'de yeni bilgi yok; Kamboçya birliğe katılan taraf	
+G80	P135	m-039138	data/kronoloji_cok_fransa_c.js	m-016365	data/kronoloji_cok_ince_gd_asya.js	silindi	aynı olay; S2'den bilgi eklendi, S1'de yeni bilgi yok; Kamboçya birliğe katılan taraf	
+G81	P112	m-007735	data/kronoloji_sinir_asya.js	m-023561	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G82	P113	m-940628	data/kronoloji_sinir_asya.js	m-024282	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G83	P114	m-009199	data/kronoloji_sinir_asya_zincir_1024.js	m-024345	data/devletler.js	silindi	aynı olay; S2'den bilgi eklendi, S1'de yeni bilgi yok	yakalanış günü 16/17 Haziran (S1 kaynaksız 17) — kalanın Mingshi günü korundu — denenmedi
+G83	P186	m-009199	data/kronoloji_sinir_asya_zincir_1024.js	m-024342	data/devletler.js	silindi	aynı olay; S2'den bilgi eklendi, S1'de yeni bilgi yok	yakalanış günü 16/17 Haziran (S1 kaynaksız 17) — kalanın Mingshi günü korundu — denenmedi
+G84	P115	m-025540	data/devletler.js	m-025534	data/devletler.js	silindi	aynı olay; silinende yeni bilgi yok	
+G85	P116	m-012429	data/olaylar_gezginler.js	m-038798	data/kronoloji_hollanda_a.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G85	P117	m-012429	data/olaylar_gezginler.js	m-012428	data/kronoloji_cok_okyanusya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G86	P118	m-012432	data/olaylar_gezginler.js	m-012431	data/kronoloji_cok_okyanusya.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G87	P119	m-038840	data/kronoloji_hollanda_c.js	m-025811	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G88	P123	m-012412	data/kronoloji_portekiz.js	m-025651	data/devletler.js	kalsin	gerçek taraf sekmesi kaybolurdu, kalan kayıt başka sekmeye yayılamıyor	
+G89	P124	m-014936	data/kronoloji_cok_ince_gd_asya.js	m-027163	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi; Hollanda Malakası devredilen taraf	
+G90	P125	m-018549	data/kronoloji_sinir_halef_1923_2000.js	m-029979	data/devletler.js	silindi	aynı olay; özgün bilgi kalana eklendi	
+G91	P126	m-018550	data/kronoloji_sinir_dogu_500_1281.js	m-029979	data/devletler.js	zaten-silindi	aynı olay; silinen G90'daki kayıtla aynı, bilgisi G90 kalanına aktarıldı	

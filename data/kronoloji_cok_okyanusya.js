@@ -94,19 +94,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"1606 yılı — açılan kaynak kesin gün vermez (Mart 1606, «muhtemelen»); YYYY-01-01 yıl işaretidir, ay/gün iddiası değildir",
   ic_not_d:"Doğrulama 28 Ekim 2026: yıl doğrulandı, GÜN DOĞRULANAMADI. Bazı ikincil özetlerde 26 Şubat 1606 geçer; açılan akademik kaynakta gün yok, o yüzden yıl işareti korundu (CLAUDE.md §4 tarih uydurma yasağı). Britannica/NLA sayfaları açılmadı, kaynak alanından çıkarıldı." },
 
-{ kimlik:"m-012428","toprak":false,  t:"1642-11-24", b:"Abel Tasman Tazmanya kıyısını gördü (Van Diemen's Land)", tur:"olay", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kesif","hollanda-dogu-hint"], yer_id:"", odak_yer:["Tazmanya (Aborijin Tazmanyalılar)"], taraflar:["hollanda-dogu-hint"],
-  d:"VOC için Batavya'dan yola çıkan Abel Tasman 24 Kasım 1642'de adanın batı kıyısını gördü, Genel Vali Anthony van Diemen'in adını verdi ve Aralık başında karaya çıkıp Hollanda adına bayrak diktiğini bildirdi. Ada, 1856'ya dek 'Van Diemen's Land' diye anıldı.",
-  kaynak:"Abel Janszoon Tasman's Journal of his Discovery of Van Diemen's Land and New Zealand in 1642 (ed. J. E. Heeres, Amsterdam 1898), Project Gutenberg Australia gutenberg.net.au/ebooks06/0600571h.html (seyir defteri sayfası başlığı «24 Nov. 1642 — First sighting of Van Diemen's Land») · The Voyage of Captain Abel Jansen Tasman in the year 1642, gutenberg.net.au/ebooks06/0600611h.html — «The 24th ... about four o'clock, we saw land». Her iki sayfa AÇILIP okundu.",
-  gun:"24 Kasım 1642 (Tasman'ın seyir defteri; VOC/Hollanda günlüğü — takvim türü kaynakta ayrıca belirtilmiyor)",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün seyir defteriyle doğrulandı (öğleden sonra ~16:00'da kara görüldü). Takvim: defter Hollanda Gregoryen takvimiyle tutulmuş kabul edildi (genel bilgi; sayfada açık ifade yok). Eski kaynak alanındaki Britannica/ADB sayfaları açılmadığı için çıkarıldı." },
 
-{ kimlik:"m-012431","toprak":false,  t:"1642-12-13", b:"Tasman Yeni Zelanda'nın Güney Adası kıyısını gördü", tur:"olay", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kesif","yeni-zelanda"], yer_id:"", odak_yer:["Nelson (Yeni Zelanda)"], taraflar:["hollanda-dogu-hint"],
-  d:"Tasman 13 Aralık 1642'de Güney Ada'nın batı kıyısını gördü; Golden Bay'de (Murderers' Bay) Maori ile ilk temas ölümlü bir çatışmayla sonuçlandı ve karaya çıkılmadı. Avrupalılar adaya bir daha 1769'da, Cook ile geldi.",
-  kaynak:"Tasman'ın seyir defteri: «State_land ontdekt den 13 December 1642» (The Voyage of Captain Abel Jansen Tasman in the year 1642, gutenberg.net.au/ebooks06/0600611h.html) ve Heeres 1898 baskısı haritası «Staete landt ... A.D. 1642, the 13th of December» (gutenberg.net.au/ebooks06/0600571h.html). Her iki sayfa AÇILIP okundu.",
-  gun:"13 Aralık 1642 (Tasman'ın seyir defteri ve haritası)",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün birincil belgeyle (seyir defteri/harita yazısı) doğrulandı. Te Ara/Britannica sayfaları açılamadı (403), kaynak alanından çıkarıldı." },
 
 { kimlik:"m-013818","toprak":false,  t:"1769-10-09", b:"James Cook Poverty Bay'e (Gisborne) çıktı — Yeni Zelanda'da Avrupalıların ilk karaya çıkışı Cook ile", tur:"olay", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","kesif","ingiltere","yeni-zelanda"], yer_id:"Gisborne", taraflar:["ingiltere"],

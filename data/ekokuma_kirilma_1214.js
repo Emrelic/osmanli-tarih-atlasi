@@ -90,7 +90,7 @@ window.EKOKUMA_KIRILMA_1214 = [
 
 { id:"kirilma-kolomb-1492", tur:"tartisma", yayin_adayi:false,
   baslik:"1492 Orta Çağ'ı bitirir mi? Kolomb, “keşif” ve “karşılaşma”",
-  olay:["1492-10-12|Kolomb Amerika kıyılarına ulaştı"],
+  olay:["1492-10-12|Kolomb Yeni Dünya'da Guanahani'ye çıkıyor"],
   kisa:"1492, Orta Çağ ile Yeni Çağ arasındaki üç geleneksel sınır tarihinden biridir; ama tek sınır değildir ve kimin gözünden bakıldığına göre anlamı değişir.",
   metin:"Hamon'a göre Orta Çağ ile Yeni Çağ'ı ayıran geleneksel tarihler üçtür: 1453, 1492 ve 1517. 1453 en eskisidir, 17. yüzyıldan beri kullanılır; 1492 bugün en çok anılanıdır, çünkü kıtalararası bir boyutu vardır; 1517 ise Germen dünyasında ağır basar. Hamon bu sınırın kendisine de üç itiraz sayar: Rönesans'ı 14.-17. yüzyılı kapsayan ayrı bir dönem yapmak, Orta Çağ'ı 18. yüzyıla uzatmak ve Rönesans'ı Orta Çağ'ın son evresi saymak. Stern ise 1492'nin farklı gruplar için farklı anlam taşıdığını yazar: yerli halklar için bağımsız tarihten sömürgeleşmeye geçiş, Avrupa ve Amerika tarihlerinin birleşmesi, insan, mikrop, bitki ve hayvan alışverişi. Bu yüzden sınır bir günün değil, bir sürecin adıdır. Atlas olayı Jülyen takvimindeki 12 Ekim gününü korur; adanın kimliği tartışmalıdır.",
   kesinlik:"tartismali",

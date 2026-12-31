@@ -494,8 +494,8 @@ window.OLAYLAR_EK20 = [
   tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis",
   etiket:["konu-siyasi"],
   yer:"Bandung", yer_id:"Bandung",
-  d:"Banten hükümdarı Molana Yusuf 1579 dolaylarında Pajajaran'ın başkentini aldı; Sunda Krallığı ortadan kalktı. Priangan yaylasında Sumedang Larang beyliği kaldı.",
-  kaynak:"devletler.js sunda-pajajaran künyesi (Ricklefs, A History of Modern Indonesia since c.1200; TDV bentem)" },
+  d:"Banten hükümdarı Molana Yusuf 1579 dolaylarında Pajajaran'ın başkenti Dayeuh Pakuan'ı aldı; Sunda Krallığı ortadan kalktı. Priangan yaylasında Sumedang Larang beyliği kaldı.",
+  kaynak:"devletler.js sunda-pajajaran künyesi (Ricklefs, A History of Modern Indonesia since c.1200; TDV bentem) · D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 302-303: Panembahan Yusuf (1570-1580) Pajajaran hanedanına son verdi" },
 
 { kimlik:"m-930105","toprak":true, bolge:3, t:"1620-01-01", gun:"1620", kesinlik:"yil", taraflar:["mataram-sultanligi"],
   b:"Sumedang hükümdarı Mataram'a tabi oldu; Priangan Mataram'a bağlandı",

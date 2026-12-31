@@ -50,12 +50,6 @@ window.KRONOLOJI_ISPANYA_B = [
   ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
 
 // === C) 17. YÜZYIL SONU – BOURBON İSPANYASI =========================================
-{ taraflar: ["ispanya", "fransa"], kimlik:"m-038871", t:"1697-09-20", b:"Ryswick Barışı: İspanya Fransa ile barış imzaladı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis",
-  etiket:["diplomasi","ispanya","fransa","ryswick"],
-  yer_id:"Madrid",
-  d:"Dokuz Yıl Savaşları'nı bitiren Ryswick Barışı 20 Eylül 1697'de Fransa ile İngiltere, İspanya ve Hollanda arasında imzalandı; İmparatorluk bir süre daha dışarıda kaldı. İspanya zayıflamış olarak çıktı ve üç yıl sonra Carlos II'nin ölümüyle (1 Kasım 1700) açılacak veraset sorununa hazırlıksız girdi.",
-  kaynak:"1911 Encyclopaedia Britannica, 'Ryswick, Treaty of' (en.wikisource.org): \"on the 20th of September 1697 a treaty of peace was signed between France and the three powers, England, Spain and Holland, the Empire still holding aloof\"",
-  ic_not:"Tek kaynak (EB1911); gün cümlede okundu. İkinci akademik teyit bekler." },
 { taraflar: ["ispanya"], kimlik:"m-038908","toprak":false,  t:"1746-07-09", b:"V. Felipe öldü, VI. Fernando tahta çıktı", tur:"hukumdar", onem:3, dunya:2, kapsam:"ic",
   etiket:["siyaset","ispanya","bourbon","hukumdar"],
   yer_id:"Madrid",

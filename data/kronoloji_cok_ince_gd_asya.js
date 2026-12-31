@@ -63,17 +63,7 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   taraflar:["timor-beylikleri","hollanda-dogu-hint"], etiket:["konu-siyasi","konu-askeri"] },
 
 // ── KAMBOÇYA (POST-ANGKOR) ─────────────────────────────────────────
-{ kimlik:"m-011854","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Ayutthaya"], t:"1594-01-01", k:"askeri",tur:"askeri", b:"Siyam kuvvetleri Lovek'i aldı — Kmer başkenti yıkıldı",
-  gun:"1594 (yıl)", yer:"Lovek", kisiler:"Naresuan",
-  d:"Angkor'un terkinden sonra Kmer devletinin başkenti olan Lovek, Ayutthaya Kralı Naresuan'ın ordusuna 1594'te düştü. Şehir yağmalandı, kraliyet ailesi tutsak edildi, krallık uzun süre Siyam'a bağımlı hale geldi. Kamboçya bundan sonra başkentini Oudong dolayına taşıdı.",
-  kaynak:"David Chandler, A History of Cambodia (Westview Press, 4. bs., 2008) · David P. Chandler, Michael Vickery. Sayfa verilmedi.",
-  taraflar:["kamboc-kralligi","ayutthaya"], etiket:["konu-askeri","konu-siyasi"] },
 
-{ kimlik:"m-016365","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", t:"1887-10-17", k:"idari",tur:"idari", b:"Hindiçini Birliği kuruldu — Kamboçya Fransız Hindiçini'ne katıldı",
-  gun:"17 Ekim 1887", yer:"Hanoi", yer_id:"Hanoi (Thăng Long)",
-  d:"Fransa, Cochinchina, Annam, Tonkin ve Kamboçya'yı 1887'de tek bir genel valilik altında «Hindiçini Birliği» olarak topladı. 1863'te protektora kabul etmiş olan Kamboçya böylece Fransız idari sisteminin parçası oldu; Laos 1893'te eklendi.",
-  kaynak:"David Chandler, A History of Cambodia (Westview Press, 4. bs., 2008) · Nicholas Tarling (ed.), The Cambridge History of Southeast Asia, cilt 2 (Cambridge UP, 1992). Sayfa verilmedi.",
-  taraflar:["kamboc-kralligi","fransiz-cinhindi"], etiket:["konu-siyasi","konu-idari"] },
 
 { kimlik:"m-018433","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1945-03-13", k:"siyasi",tur:"siyasi", b:"Sihanouk Japon baskısıyla Kamboçya'nın bağımsızlığını ilan etti",
   gun:"13 Mart 1945", yer:"Phnom Penh", yer_id:"Phnom Penh", kisiler:"Norodom Sihanouk",
@@ -90,9 +80,9 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 
 { kimlik:"m-014936","toprak":true,  onem:4, dunya:3, bolge_onem:5, puan_s:"v2", t:"1824-03-17", k:"siyasi",tur:"siyasi", b:"Anglo-Hollanda Antlaşması — Malay dünyası İngiliz ve Hollanda etki alanlarına bölündü",
   gun:"17 Mart 1824", yer:"Londra", yer_id:"Londra", odak_yer:["Malaka","Singapur","Bintan (Riau)"],
-  d:"İngiltere ve Hollanda, Boğaz'ın kuzeyindeki Malay yarımadasını İngiliz, güneydeki adalar dünyasını (Sumatra, Riau-Lingga, Cava) Hollanda etki alanı kabul eden bir antlaşma imzaladı; Malaka Hollanda'dan İngiltere'ye geçti. Tek bir Malay kültür alanı böylece iki sömürge sınırına bölündü; bugünkü Malezya-Endonezya sınırının kökeni budur.",
-  kaynak:"Barbara Watson Andaya & Leonard Y. Andaya, A History of Malaysia (Palgrave, 2. bs., 2001). Sayfa verilmedi.",
-  taraflar:["malay-sultanliklari","hollanda-dogu-hint","ingiltere"], etiket:["konu-diplomasi","konu-siyasi"] },
+  d:"İngiltere ve Hollanda, Boğaz'ın kuzeyindeki Malay yarımadasını İngiliz, güneydeki adalar dünyasını (Sumatra, Riau-Lingga, Cava) Hollanda etki alanı kabul eden bir antlaşma imzaladı; Malaka Hollanda'dan İngiltere'ye geçti. Tek bir Malay kültür alanı böylece iki sömürge sınırına bölündü; bugünkü Malezya-Endonezya sınırının kökeni budur. Antlaşmayla Bencoolen ve Sumatra'daki İngiliz mülkleri de Hollanda'ya bırakıldı.",
+  kaynak:"Barbara Watson Andaya & Leonard Y. Andaya, A History of Malaysia (Palgrave, 2. bs., 2001). Sayfa verilmedi. · NLB BiblioAsia 'Making History' (biblioasia.nlb.gov.sg/files/pdf/vol-15/v15-issue1_Makinghistory.pdf); Leiden Üniv. öğrenci tezi (studenttheses.universiteitleiden.nl/access/item%3A2662644/view)",
+  taraflar:["malay-sultanliklari","hollanda-dogu-hint","ingiltere","hollanda-malaka"], etiket:["konu-diplomasi","konu-siyasi"] },
 
 // ── MAJAPAHIT ──────────────────────────────────────────────────────
 { kimlik:"m-008538","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Trowulan"], t:"1357-01-01", k:"siyasi",tur:"siyasi", b:"Bubat Olayı — Majapahit ile Sunda Krallığı arasında kalıcı husumet doğdu",

@@ -2161,5 +2161,376 @@
   "t": "1950-08-13",
   "b": "Hür Laos Cephesi kongresi ve Pathet Lao direniş hükûmeti kuruldu (Xam Nua, Vieng Xai, Phongsali)",
   "alan": "d"
+ },
+ {
+  "kimlik": "m-010219",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1492-01-02",
+  "b": "Granada'nın düşüşü — İber Yarımadası'nda son Müslüman devletin sonu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010229",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1492-08-03",
+  "b": "Kolomb üç gemiyle Palos'tan yola çıkıyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010234",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1492-10-12",
+  "b": "Kolomb Yeni Dünya'da Guanahani'ye çıkıyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010256",
+  "dosya": "data/kronoloji_sinir_guney_g8.js",
+  "t": "1494-06-07",
+  "b": "İspanya ve Portekiz, Tordesillas Antlaşması'yla yeni dünyayı Yeşil Burun Adaları'nın 370 fersah batısından geçen bir çizgiyle paylaştı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010304",
+  "dosya": "data/kronoloji_cok_guney_amerika.js",
+  "t": "1498-08-05",
+  "b": "Kolomb Paria kıyısında Güney Amerika anakarasına çıktı — kıtayla ilk Avrupalı teması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038661",
+  "dosya": "data/kronoloji_ispanya_a.js",
+  "t": "1502-02-12",
+  "b": "Kastilya'da Müslümanlara vaftiz ya da sürgün emri",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010695",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1519-09-20",
+  "b": "Magellan beş gemiyle Moluk Adaları'na batı yolunu aramaya çıkıyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010707",
+  "dosya": "data/kronoloji_cok_guney_amerika.js",
+  "t": "1520-10-21",
+  "b": "Macellan'ın filosu Macellan Boğazı'nın ağzına ulaştı — Atlantik'ten Pasifik'e güney geçidi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010754",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1522-09-06",
+  "b": "Victoria dünyayı dolaşıp Sanlúcar'a dönüyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011706",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1581-07-26",
+  "b": "Feragat Bildirgesi (Plakkaat van Verlatinghe) — Hollanda İspanya'dan bağımsızlığını ilan etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012232",
+  "dosya": "data/kronoloji_sinir_benelux.js",
+  "t": "1625-06-05",
+  "b": "Spinola Breda'yı aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012404",
+  "dosya": "data/olaylar_ek11.js",
+  "t": "1640-12-01",
+  "b": "Restauração: Portekiz bağımsızlığını geri aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012617",
+  "dosya": "data/olaylar_fransa_kontrol_1027.js",
+  "t": "1659-11-07",
+  "b": "Pireneler Antlaşması: Roussillon ve Artois Fransa'ya geçti: Perpignan, Arras",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012707",
+  "dosya": "data/kronoloji_sinir_benelux.js",
+  "t": "1668-05-02",
+  "b": "Aix-la-Chapelle Antlaşması: Tournai Fransa'ya bırakıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013035",
+  "dosya": "data/kronoloji_sinir_benelux.js",
+  "t": "1697-09-20",
+  "b": "Ryswick Antlaşması: Lüksemburg Dükalığı, Mons ve Charleroi İspanya'ya iade edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014262",
+  "dosya": "data/olaylar_fransa_kontrol_1027.js",
+  "t": "1795-07-22",
+  "b": "Basel Antlaşması: İspanya Hispaniola'nın doğusunu (Santo Domingo) Fransa'ya bıraktı: Santo Domingo",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016027",
+  "dosya": "data/kronoloji_sinir_iberya_1115c.js",
+  "t": "1873-02-11",
+  "b": "Madrid: Asamblea Nacional cumhuriyeti ilan etti; İspanya I. Cumhuriyeti başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016061",
+  "dosya": "data/kronoloji_sinir_iberya_1115c.js",
+  "t": "1874-12-29",
+  "b": "Madrid: Sagunto pronunciamiento'suyla Alfonso XII ilan edildi; I. Cumhuriyet sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018048",
+  "dosya": "data/kronoloji_sinir_iberya_1115c.js",
+  "t": "1939-04-01",
+  "b": "Madrid: iç savaş bitti; İspanya'da II. Cumhuriyet'in toprak denetimi sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008356",
+  "dosya": "data/olaylar_2s_1019.js",
+  "t": "1344-03-26",
+  "b": "Kastilya Kralı XI. Alfonso Cezîretülhadrâ'yı (Algeciras) aldı: yirmi aylık kuşatmadan sonra Merînî hâkimiyeti sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009139",
+  "dosya": "data/kronoloji_cok_ispanya.js",
+  "t": "1403-05-22",
+  "b": "Clavijo elçiliği — III. Enrique'nin heyeti Semerkant'a, Timur'a yola çıktı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007806",
+  "dosya": "data/kronoloji_cok_ispanya.js",
+  "t": "1295-01-01",
+  "b": "Anagni Antlaşması — Aragon Sicilya'dan vazgeçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010300",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1498-05-20",
+  "b": "Gama Hindistan'a, Kalikut açığına demirliyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010348",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1500-04-22",
+  "b": "Filo Brezilya kıyısını görüyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-952129",
+  "dosya": "data/kronoloji_sinir_iberya3012.js",
+  "t": "1505-07-24",
+  "b": "Portekizliler Kilve'yi aldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010515",
+  "dosya": "data/olaylar_p0047.js",
+  "t": "1511-08-24",
+  "b": "Malaka'nın Portekizlilerce alınması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011691",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1580-08-25",
+  "b": "Alcántara Savaşı — II. Felipe'nin ordusu Lizbon yolunu açtı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011703",
+  "dosya": "data/olaylar_ek11.js",
+  "t": "1581-04-16",
+  "b": "İberya Birliği: Portekiz tacı İspanya kralına geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012210",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1622-04-23",
+  "b": "Hürmüz'ün Portekizlilerden alınması",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038833",
+  "dosya": "data/kronoloji_portekiz_c.js",
+  "t": "1665-06-17",
+  "b": "Montes Claros Savaşı — Marialva ve Schomberg İspanyol ordusunu ezdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016780",
+  "dosya": "data/kronoloji_sinir_iberya_1115c.js",
+  "t": "1910-10-05",
+  "b": "Lizbon: Monarşi devrildi; Portekiz I. Cumhuriyeti ilan edildi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017808",
+  "dosya": "data/kronoloji_sinir_iberya_1115c.js",
+  "t": "1926-05-28",
+  "b": "Lizbon: askerî darbe I. Cumhuriyet'i sona erdirdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039094",
+  "dosya": "data/kronoloji_hollanda_c.js",
+  "t": "1873-03-26",
+  "b": "Hollanda Hint Adaları hükûmeti Aceh Sultanlığı'na savaş ilan etti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009469",
+  "dosya": "data/olaylar_cinhindi_1115b.js",
+  "t": "1430-01-01",
+  "b": "Narameikhla Gaur (Bengal) sultanlığının verdiği birlikle Arakan tahtına döndü; krallar Müslüman unvanlarını kullanmaya başladı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008466",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1351-01-01",
+  "b": "Ayutthaya Krallığı kuruldu, Sukhothai'nin bölgesel üstünlüğü sarsıldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-025322",
+  "dosya": "data/devletler.js",
+  "t": "1569-08-01",
+  "b": "İkinci büyük Birmanya saldırısı sonucu Ayutthaya, Birmanya üstünlüğünü kabul etmek zorunda kaldı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011860",
+  "dosya": "data/olaylar_cinhindi_1115b.js",
+  "t": "1594-07-01",
+  "b": "Siyam ordusu Kamboçya'nın başkenti Lovek'i aldı; Kral Satha Luang Prabang'a kaçtı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013787",
+  "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+  "t": "1767-04-07",
+  "b": "Ayutthaya düştü; çevresi Ekim 1767'ye dek Birmanya (Konbaung) işgalinde kaldı — Nakhon Pathom",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-025908",
+  "dosya": "data/devletler.js",
+  "t": "1686-01-01",
+  "b": "Gelgel dağıldı, ada dokuz küçük krallığa bölündü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-930104",
+  "dosya": "data/olaylar_ek20.js",
+  "t": "1579-01-01",
+  "b": "Banten Pakuan'ı aldı; Sunda (Pajajaran) Krallığı sona erdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991239",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1914-01-01",
+  "b": "Johor sultanı İngiliz danışmanı kabul etti (himaye)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011209",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1552-01-01",
+  "b": "Hasanüddin Demak'tan ayrıldı, Bentem bağımsız sultanlık oldu",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018746",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1975-04-17",
+  "b": "Kızıl Kmerler Pnom Pen'i alarak Khmer Cumhuriyeti'ni devirdi; ülke Demokratik Kampuçya yönetimine girdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-017948",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1935-11-15",
+  "b": "Filipin Commonwealth'i kurulur; Malolos dahil Amerikan Filipinleri özerk Commonwealth'e dönüşür",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018522",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-07-04",
+  "b": "Filipinler bağımsızlığını kazandı: ABD ile Manila Antlaşması, Commonwealth yerine Filipinler Cumhuriyeti (Manila, Cebu, Jolo, Zamboanga)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039069",
+  "dosya": "data/kronoloji_cok_fransa_c.js",
+  "t": "1863-08-11",
+  "b": "Kamboçya Fransız himayesine girdi (Oudong antlaşması)",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-039138",
+  "dosya": "data/kronoloji_cok_fransa_c.js",
+  "t": "1887-10-17",
+  "b": "Hint-Çin Birliği (Union indochinoise) kararnamesi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009199",
+  "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+  "t": "1407-06-16",
+  "b": "Hồ Quý Ly ve oğlu yakalandı, Hồ hanedanı sona erdi: Hanoi (Đông Quan) Ming'in Giao Chỉ (Jiaozhi) idaresine geçti",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012429",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1642-11-24",
+  "b": "Tasman Van Diemen's Land'i (Tasmanya) görüyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012432",
+  "dosya": "data/olaylar_gezginler.js",
+  "t": "1642-12-13",
+  "b": "Tasman Yeni Zelanda'yı (Staten Landt) görüyor",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038840",
+  "dosya": "data/kronoloji_hollanda_c.js",
+  "t": "1667-11-18",
+  "b": "Bongaya Antlaşması: Gowa (Makassar) VOC'a boyun eğdi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014936",
+  "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+  "t": "1824-03-17",
+  "b": "Anglo-Hollanda Antlaşması — Malay dünyası İngiliz ve Hollanda etki alanlarına bölündü",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018549",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1948-01-04",
+  "b": "Burma İngiliz yönetiminden bağımsız oldu (Rangun, Mandalay, Pegu, Moulmein)",
+  "alan": "d"
  }
 ]
