@@ -4315,3 +4315,15 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] **KBK-3112-3** Doğu Çukotka'nın çoğu boş, kıyısında dar ABD şeritleri var (KBK=0'da da). Çukotka kıyısı için yerleşim kaynağı aranmadı.
 - [ ] **KIRINTI-3112** `MOTOR_KIRINTI=0`: #465 ve #470 türü sınır kırıntıları bu koşuda kalır.
 - [ ] **KBK-3112-4** İkinci sınamada (1900, 1914, 1950, 2000; Çukotka ve Şili istisnalarıyla) 1900'de Orinoco deltasının 485 km²'si (-61.18..-60.69 / 8.60..8.89) İngiliz Guyanası'na gitti; KBK bu koşu için KESİN kapalı. Nokta istisnası her kesitte yeni hata çıkardı: yeniden denenecekse alıcıyı bağımsız sınayan bir koşul tasarlanmalı ve daha çok kesit ölçülmeli. Ayrıntı `denetim/BAYRAK-DUNYA-3112.md` EK 2.
+
+## DUZELT-LISTELER-3112 (31 Aralık 2026, dal duzelt-listeler-3112)
+- [ ] B-LISTELER-3112-1 (kaynak gerekir): KAYNAK-KARAR-0101'in «tek kaynak» hükümleri uygulanmadı: C3, C4, C25, C31, C34, C40, C42, C47, C55, C59, C96, C104, C109. İkinci bağımsız kaynak bulununca işlenir (öneriler denetim/DUZELTME-LISTELER-3112.tsv'de).
+- [ ] B-LISTELER-3112-2 (kaynak BULUNAMADI): aynı listenin «çözülemedi» hükümleri: C16, C29, C48, C63, C76, C77, C86, C90, C107. Veri değişmedi.
+- [ ] B-LISTELER-3112-3 (Anhalt): Zerbst'in 1797'de Dessau'ya düştüğünü yalnız akademik olmayan okul sitesi yazar; NDB paylaşımı 1793, sergi metni 1797 verir. Şehir üst çerçeveyle (almanya) BEYANLI eklendi. 1945'te Amerikan işgali günleri okunmadı. m-027793'ün 30 Ağustos 1863 günü yalnız Vikipedi'de.
+- [ ] B-LISTELER-3112-4 (kaynak gerekir): Bern'in 6 Mart 1353 günü Heusler makalesinin başlığından; metni açılmadı. HLS yalnız yıl verir.
+- [ ] B-LISTELER-3112-5: m-016845 (Bulgaristan'ın Balkan Savaşı'na girişi) hâlâ 8 Ekim 1912'de; Yunanistan ve Sırbistan maddeleri 18 Ekim'e alındı. Listede olmadığı için dokunulmadı.
+- [ ] B-LISTELER-3112-6 (çift kimlik, TABANDA VAR): m-945001 ve m-945002 hem kronoloji_sinir_asya.js'te hem devletler.js'te (rodos-sovalyeleri). `kronoloji_kimlik.js ver` bu yüzden duruyor; m-991263 elle, en büyük numaradan sonra verildi.
+- [ ] B-LISTELER-3112-7 (kaynak gerekir): Dangrek kuzeyi (Ubon, Surin, Si Sa Ket), Mae Sariang, Papun, Pleiku ve Buôn Ma Thuột adlı noktalar; Kontum'un 1975'te düştüğü gün. Okunmadı.
+- [ ] B-LISTELER-3112-8 (kaynak gerekir): Meksika'da Querétaro, Morelia, Guanajuato, San Luis Potosí, Aguascalientes, Toluca, Orizaba, Cuernavaca atlasta yok; Guadalajara'nın geri alınış günü akademik kaynakta BULUNAMADI.
+- [ ] B-LISTELER-3112-9: ikiz m-013115 / m-038872 (Rákóczi) ve 130 silme önerisi ayrı işte.
+- [ ] B-LISTELER-3112-10: çeviri kuyruğu denetim/CEVIRI-KUYRUK-LISTELER-3112.json (çeviri yapılmadı; günü taşınan maddelerin çeviri anahtarı eski günde). data/kaynakca.js de eski başlıkları taşır, yeniden üretilmeli.

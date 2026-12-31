@@ -2886,6 +2886,7 @@ NDB «Albrecht» (m-010798'deki alıntı) ve Treccani: 8 Nisan 1525 · Kolankows
 
 ## Ç-NUSAYBIN-1918 — Nusaybin Mütareke'de işgal edildi mi (30 Aralık 2026, DUZELT-LEH-3112)
 TDV «Nusaybin» (depodaki önbellek): önce İngiliz, sonra Fransız işgali; gün yok · Eldem, UTAD 5/2 (2021), s. 259 ve özet (okundu; İngiliz arşivi): Nusaybin işgal edilmedi · Fedai, Vakanüvis 8/1 (2023), s. 463-479 (okundu): işgal ihtimali ve 11 Kasım 1919 protesto mitingi, işgal kaydı yok. DURUM: AÇIK. Fedai, Eldem'i kullanır; iki bağımsız kaynak koşulu sağlanmadığı için TDV kalır. isg: TDV'nin dediği kadar, beyanlı yaklaşıklıkla geri yazıldı (önce İngiliz, sonra Fransız). Üçüncü bağımsız kaynak borçta: B-DUZELT-LEH-3112-17.
+GÜNCELLEME (31 Aralık 2026, DUZELT-LISTELER-3112): genel koordinatörün kararıyla iki isg dilimi (1918-10-30..1919-10-30 İngiltere, 1919-10-30..1921-10-20 Fransa) silindi. Dayanak: Eldem 2021 ve NOT-HUKUM-LAB-3112'nin ikinci kaynak saydığı BELLEK 4/2 (2022), dergipark 2624838 (bu turda okunmadı). Dilimlerin iki günü de kaynakta yoktu. DURUM: karar uygulandı; üçüncü bağımsız kaynak borcu (B-DUZELT-LEH-3112-17) sürüyor.
 
 ## Ç-VAN-1918 — Van'ın geri alındığı gün (30 Aralık 2026, DUZELT-LEH-3112)
 TDV «Van» ve Koç Çiftçi 2022, s. 1154 (okundu): 2 Nisan 1918 · Selvi (TÜBA c. 9, s. 90, okundu): 2-6 Nisan arası, giriş için 6 Nisan. KARAR: 2 Nisan kalır. İşgalin başı: Günay-Çaykıran 2020 ve Koç Çiftçi 20 Mayıs 1915, Selvi 17 Mayıs (boşaltma günü); 20 Mayıs yazıldı.
@@ -2947,3 +2948,18 @@ Hrvatska enciklopedija «Bodin»: 1108 · Fine 1991 (Vikipedi atfıyla, okunmad�
 Doğan 2010 (arşiv belgesine dayanır): 30 Haziran · Vikipedi: 4 Temmuz (Doğan'da Han Mahmud'un teslim günü) · cizre-botan künyesi: 29 Temmuz (TDV «Kürtler» atfıyla; bu turda okunmadı). Karar: 30 Haziran. Künye ucu açık. AÇIK.
 ## Ç-KAFKAS-3112-1 — Posof: 1551 mi, 1574'ten sonra mı Osmanlı (31 Aralık 2026, DUZELT-KAFKAS-HABSBURG-3112)
 Atlas Posof'u 1551'den Osmanlı gösterir (dayanağı TDV «Çıldır Eyaleti»); aynı madde Tahmasb'ın 1574'te Hırtıs, Çıldır, Ahıska ve Posof'u alıp Varaza Bey'in oğlu Mahmud Han'a verdiğini de yazar. Üçüncü kaynak okunmadı. Posof değişmedi; Samtshe künyesine 1574-1578 Safevî tâbiliği yazıldı. AÇIK.
+
+## Ç-ARNAVUTLUK-1939 — İtalyan işgalinin günü (31 Aralık 2026, DUZELT-LISTELER-3112)
+TDV «Arnavutluk»: 6 Nisan 1939 · LoC Country Study: 7 Nisan · DergiPark 3212378: 7 Nisan. KARAR: 7 Nisan (m-018049). KAPANDI.
+
+## Ç-KARA-MAHMUD-1796 — Kara Mahmud Paşa'nın ölümü (31 Aralık 2026, DUZELT-LISTELER-3112)
+TDV «Karadağ»: 1795 · LoC Country Study ve Turhan (DergiPark 422146): 1796. KARAR: 1796, yalnız yıl (m-014250). KAPANDI.
+
+## Ç-BUSATLI-1775 — İşkodra'nın Mehmed Paşa'dan Kara Mahmud Paşa'ya geçişi (31 Aralık 2026, DUZELT-LISTELER-3112)
+Turhan (DergiPark 422146): Mahmud Paşa 1775-1796 · TDV «Arnavutluk»: Mehmed Paşa 1779'da hâlâ İşkodra'da (m-013957). m-026604 1775'te, yalnız yıl. AÇIK.
+
+## Ç-LEIPZIG-1485 — Leipzig Bölüşmesi'nin günü (31 Aralık 2026, DUZELT-LISTELER-3112)
+ADB 6 «Ernst»: 26 Ağustos 1485 · Sächsische Biografie (Thieme 2004): 9 Kasım 1485. İki ayrı işlem olabilir. 26 Ağustos kaldı (m-024786). AÇIK.
+
+## Ç-AMASYA-1393 — Amasya'nın Osmanlı'ya katılışı (31 Aralık 2026, DUZELT-LISTELER-3112)
+TDV «Bayezid I»: 1393 · TDV «Amasya»: 1398 · Zachariadou, OTAM 30 (2011): Bayezid-Burhâneddin çatışması 1391, 1392 ya da 1393. Koordinatör kararı: mevcut 1393 kalır. AÇIK.

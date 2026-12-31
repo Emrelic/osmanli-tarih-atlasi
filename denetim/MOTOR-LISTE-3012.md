@@ -140,3 +140,16 @@ Sonraki tam koşu bu dalla ve şu bayraklarla mı yapılsın: `MOTOR_MERKEZ_AYNI
 | Künye maddesi m-024651 | 1465 | Dayanağı Vikipedi; Rashidi Yarkent'i yaklaşık 1468-69, Kaşgar'ı 1480 verir | Künye maddesi |
 | Künye maddesi m-025876 | 1680 Turfan | Harita 1679 (UNESCO HCCA V, s.149, 157) | Künye maddesi |
 <!-- GEZI-ORTAASYA2-3012-SON -->
+
+<!-- DUZELT-LISTELER-3112-BAS -->
+### Hazır düzeltme listelerinden kalan motor istekleri (31.12.2026)
+
+| İstek | Dönem | Bugünkü durum | Tür |
+|---|---|---|---|
+| Anhalt prenslikleri (Anhalt; Dessau, Köthen, Bernburg, Zerbst kolları) | 1281-1863 (NDB 1 Schwineköper: 1570 birleşme, 1603/06 bölünme, 1847 Köthen, 1863 Bernburg) | Dört şehir eklendi, 1863 öncesi `almanya` renginde (BEYANLI) | Künye ve renk yok |
+| `anhalt-dukaligi` devamı: Anhalt Özgür Devleti | 1918-1945 | `almanya` renginde | Künye yok |
+| `saksonya-albertin` (Meissen, Dresden, Leipzig, Frizya) | 1485 - 1547-05-19 (Sächsische Biografie: Albrecht, Moritz) | Bütün Wettin toprağı `saksonya` | Künye ve renk yok (#697) |
+| `d1923-nl-de` şeridi | 1824-07-02 - 1871-01-18 | Şerit `almanya` renginde; kuzeyi Hannover, güneyi Prusya olmalı | Kod: `js/d_katman.js` `_dTarafRengi` hattın yanındaki gerçek sahibi okusun. Veri bölmesi için Hannover-Westfalya üçlü noktası ölçülmedi (#671) |
+| Dangrek sırtı | 1904-02-13'ten | İki bölge noktası eklendi; petek çizgisi sırtın kuzeyine düşebilir | D hattı peteği kesmeli (#725) |
+| Presidente Prudente-Assis boşluğu | 1889 | Altı kasaba deliği daraltır, merkezi kapatmaz | KBK (#689) |
+<!-- DUZELT-LISTELER-3112-SON -->

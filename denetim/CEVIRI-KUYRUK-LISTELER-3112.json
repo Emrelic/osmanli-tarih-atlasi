@@ -1,0 +1,946 @@
+{
+ "not": "Türkçe metni ya da günü değişen maddeler; çeviri yapılmadı. eski_t olanlarda ceviri_* anahtarı güne bağlıdır: çeviri yeni güne taşınmalı. silindi olanların çevirisi öksüz kalır.",
+ "maddeler": [
+  {
+   "kimlik": "m-029762",
+   "dosya": "data/devletler.js",
+   "t": "1944-11-29",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Alman çekilmesi tamamlandı, komünist yönetim ülkeye hâkim oldu; Alman himayesindeki Arnavutluk sona erdi."
+  },
+  {
+   "kimlik": "m-007687",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1283-01-01",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "gun": "1283 (yalnız yıl; kaynaklar 1282-1284 arasında ayrışır)",
+   "d": "Milutin 1282/83'te Bizans'a karşı Üsküp, Polog ve Ovče Polje'yi aldıktan sonra Debre, Kırçova (Kičevo) ve Porečie bölgelerini de Sırp 'vatanına' kattı. Kaynaklar yılı 1282 ile 1284 arasında verir; burada 1283 esas alındı."
+  },
+  {
+   "kimlik": "m-008886",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1388-05-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Floransalı bankacı ailesinden Korinthos derebeyi Nerio Acciaiuoli, uzun bir kuşatmanın ardından Akropolis'i teslim aldı ve Katalan hâkimiyeti Atina'da sona erdi. Yeni efendi bir şövalye değil bir tüccar-bankacı ailesindendi ve bu, Latin Yunanistan'ın son devrinin karakterini belirledi. Nerio, 1394'te Napoli kralı Ladislas'tan duka unvanını da aldı. Katalanların Neopatras kolu kuzeyde birkaç yıl daha sürdü; Aragon kralları unvanı korudu ama toprakla bağları kesildi."
+  },
+  {
+   "kimlik": "m-008731",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1377-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Uzun süredir Ban unvanıyla hüküm süren I. Tvrtko, Sırp Krallığı'nın zayıflamasından yararlanarak kendini Mile Manastırı'nda (bugünkü Visoko yakınında) 'Sırplar ve Bosna Kralı' ilan etti. TDV bu dönemi Bosna'nın 'ayrı bir krallık' statüsüne kavuştuğu an olarak kaydeder; taç giyme günü kaynaklarda kesin değildir, yıl (1377) sabittir."
+  },
+  {
+   "kimlik": "m-009649",
+   "dosya": "data/olaylar_sessiz_borc_0919.js",
+   "t": "1448-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Hum ile Trebinje'yi tek beylikte birleştiren Stjepan Vukčić-Kosača Bosna kralına karşı ayaklanıp 1448'de kendini 'St. Sava'nın Herseki (dükü)' ilân etti; unvanı İmparator III. Friedrich'in verdiğini yazan kaynak da vardır. Herzegovina ('Hersek'in toprağı') adı bu unvandan gelir. Hersek 1466'dan itibaren parça parça Osmanlı'ya geçti, 1470'te sancak oldu; kalan toprakları 1482 başında katıldı."
+  },
+  {
+   "kimlik": "m-016846",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1912-10-18",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1912-10-08"
+  },
+  {
+   "kimlik": "m-016900",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1913-03-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Birinci Balkan Savaşı'nda uzun kuşatmanın ve top ateşinin ardından Edirne Bulgarlar tarafından işgal edildi; şehir 22 Temmuz 1913'te Osmanlı ordusunca geri alındı."
+  },
+  {
+   "kimlik": "m-017093",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1915-10-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1913'teki toprak kayıplarının rövanşını almak isteyen Bulgaristan, Sırbistan'a savaş ilan ederek Almanya-Avusturya-Macaristan-Osmanlı ittifakına katıldı; Bulgar ordusu kısa sürede Sırbistan'ı işgal ederek 1913'te kaybettiği Makedonya topraklarını geri aldı. Bu ittifak üç yıl sonra Bulgaristan'ın yenilgi tarafında savaşı bitirmesiyle sonuçlanacaktı."
+  },
+  {
+   "kimlik": "m-017507",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1919-11-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Savaşın yenilgiyle bitmesi üzerine Çar Ferdinand mütareke istemek ve oğlu Boris lehine tahttan çekilmek zorunda kalmıştı (mütareke 29 Eylül, tahttan çekiliş 3 Ekim 1918). Savaşı sona erdiren Neuilly Antlaşması'yla Bulgaristan Sırplar lehine stratejik toprak kaybına uğradı, Batı Trakya'nın tamamını kaybetti, Ege denizi kıyısını Yunanistan'a bırakmak durumunda kaldı ve Güney Dobruca'yı Romanya'ya veren Bükreş Antlaşması hükümlerini onayladı. Haritada bu devrin karşılığı antlaşma gününde değil, idarenin fiilen el değiştirdiği 1920 Mayıs'ındadır: Dedeağaç, Sofulu, Orestiada ve Çirmen 14 Mayıs'ta, Gümülcine, İskeçe, Dimetoka ve Ferecik 27 Mayıs'ta Yunanistan'a geçer."
+  },
+  {
+   "kimlik": "m-015947",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1870-03-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sultan Abdülaziz'in fermanıyla Fener Rum Patrikhânesi'nden bağımsız bir Bulgar Ortodoks Eksarhlığı kuruldu; bu kurumsal ayrılık, sonraki sekiz yıl içinde siyasi bağımsızlık talebinin kültürel-dinî zeminini hazırladı ve Balkan milliyetçiliğinde bir dönüm noktası oldu. Osmanlı yönetimi Rusya'yı dengelemek amacıyla bu adımı destekledi."
+  },
+  {
+   "kimlik": "m-018867",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1996-01-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "BM Güvenlik Konseyi 1037 sayılı kararıyla (15 Ocak 1996) UNTAES'i kurdu; Doğu Slavonya, Baranya ve Batı Sirmiyum ilk dönemi 12 ay olarak belirlenen geçiş yönetimi altında Hırvatistan'a barışçıl reintegrasyon için BM yönetimine girdi. Vukovar, Beli Manastir, Ilok. Bu olayda ilgili yerleşimler: Beli Manastir, Ilok, Vukovar."
+  },
+  {
+   "kimlik": "m-009349",
+   "dosya": "data/kronoloji_cok_romanya.js",
+   "t": "1420-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mircea'nın Tuna'daki adada yaptırdığı Yergöğü (Giurgiu) kalesi Osmanlıların eline geçti; Turnu ve Orsova da aynı dönemde ilhak edildi. Kale Eflak'ın Tuna geçidinin anahtarıydı."
+  },
+  {
+   "kimlik": "m-011008",
+   "dosya": "data/kronoloji_cok_romanya.js",
+   "t": "1538-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Eflak'ın hububat ambarı ve en büyük Tuna limanı İbrail, Kanûnî'nin 1538 Boğdan seferinden sonra doğrudan Osmanlı idaresine bağlandı ve orada taş bir kale yapımına başlandı. Şehir, 1595'teki Eflak zaptıyla açılan ara dışında, 1829'a kadar Osmanlı kazası olarak kaldı."
+  },
+  {
+   "kimlik": "m-024299",
+   "dosya": "data/devletler.js",
+   "t": "1402-07-28",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ankara Savaşı sonrası Rumeli'nin fiilî hükümdarı oldu (20 Ağustos 1402'de Gelibolu'ya geçti)"
+  },
+  {
+   "kimlik": "m-009822",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1460-05-30",
+   "alanlar": [
+    "gun",
+    "t"
+   ],
+   "eski_t": "1460-05-29",
+   "gun": "30 Mayıs 1460"
+  },
+  {
+   "kimlik": "m-010090",
+   "dosya": "data/kronoloji_rodos_sovalyeleri.js",
+   "t": "1480-08-17",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Kuşatmanın kaldırılması — Fâtih'in en dikkat çekici başarısız büyük kuşatması"
+  },
+  {
+   "kimlik": "m-010884",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1530-03-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kanûnî Sultan Süleyman'ın 928'de (1522) Rodos'tan çıkardığı Saint Jean (Hospitalier) şövalyeleri yedi yıl yurtsuz kaldıktan sonra, İspanya-Almanya Kralı V. Carlos tarafından Malta'ya yerleştirildi; aynı bağışla Trablusgarp'ın savunması da tarikata verildi. Malta, sahip olduğu ideal limanlarıyla denizlerde etkili olan şövalyeler için elverişli bir üs hâline geldi: önce Birgu'ya yerleştiler, Saint Angelo Kalesi'ni tahkim ettiler ve Senglea ucunda Saint Michel Kalesi'ni yaptılar. Bu yerleşme, Akdeniz'in ortasında Osmanlı deniz yollarını kesen kalıcı bir düşman üssü doğurdu; Turgut Reis'in 947'de (1540) Gozo'ya akınıyla başlayan çatışmalar 1565 Malta kuşatmasına kadar sürecekti."
+  },
+  {
+   "kimlik": "m-016220",
+   "dosya": "data/olaylar_2s_0918.js",
+   "t": "1881-03-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1877-78 Osmanlı-Rus Savaşı sonrası Berlin Kongresi'nde bağımsızlığı tanınan Romanya Prensliği, 26 Mart 1881'de (Jülyen takvimiyle 14 Mart) meclislerin I. Carol'a kral unvanı vermesiyle Krallığa dönüştürüldü; Babadağı, Birlad, Buzău ve başşehir Bükreş dahil bütün ülke idarî olarak yeni krallığın parçası oldu. Krallık ilanıyla Romanya'nın tamamı (Yaş, Kalas, İbrail, Köstence, Tulça, Calafat ve öteki şehirler) Romanya Krallığı oldu."
+  },
+  {
+   "kimlik": "m-030004",
+   "dosya": "data/devletler.js",
+   "t": "1948-04-13",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Yeni Büyük Millî Meclis Romanya Halk Cumhuriyeti'nin Stalinist anayasasını kabul etti."
+  },
+  {
+   "kimlik": "m-017417",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1918-12-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Avusturya-Macaristan'ın dağılmasıyla imparatorluktan ayrılan Slavların Sırbistan'la birleşmesi sonucu 1 Aralık 1918'de Sırp-Hırvat-Sloven Krallığı kuruldu; yaklaşık 250.000 km² toprak ve 12.000.000 nüfus. Temeli 20 Temmuz 1917 Korfu Bildirgesi'nde atılmış, 28 Ekim'de Bosna-Hersek, 25 Kasım'da Novi Sad, 26 Kasım'da Podgorica meclisleri katılma kararı almıştı. Aynı gün Transilvanya, Bukovina ve Besarabya'nın kendi halklarının kararıyla katılmasıyla Büyük Romanya oluştu. Haritada Sırbistan Krallığı toprakları Yugoslavya'ya geçer. Krallığın kuruluşuyla Sırbistan Krallığı'nın bütün toprakları (Niş, Üsküp, Manastır, Ohri, Priştine, Prizren, Peç vd.) Sırp-Hırvat-Sloven Krallığı'na geçti."
+  },
+  {
+   "kimlik": "m-018317",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-04-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Odessa Nisan 1944'te Sovyet Ordusu tarafından geri alındı; Romen idaresindeki Transdinyester Valiliği daha önce, 15 Şubat 1944'te kaldırılmıştı."
+  },
+  {
+   "kimlik": "m-027560",
+   "dosya": "data/devletler.js",
+   "t": "1850-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Vogoridis'in prenslik dönemi sona erer; ada 1912'ye kadar Ortodoks valiyle yönetilir."
+  },
+  {
+   "kimlik": "m-013278",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1718-07-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Venedik'ten Mora geri alınmıştı, fakat savaşa giren Avusturya Petrovaradin ve Belgrad'da kazandığı zaferlerle masaya üstün geldi. İngiltere ile Hollanda'nın arabuluculuğunda imzalanan antlaşma Mora'yı Osmanlı'da bıraktı, buna karşılık Belgrad ile birlikte Kuzey Sırbistan, Banat ve Küçük Eflak Avusturya'ya terk edildi; TDV'nin ifadesiyle 'Kuzey Bosna tamamen Avusturya'ya bırakılmıştır' — Sava boyundaki Bosna Dubiçası ve Bosna Brod'u gibi kaleler haritada bu günden itibaren Avusturya'ya geçer (kesin sınırı komiserler tek tek çizdi, TDV bu kaleleri adıyla saymaz); Venedik ise İyon kıyısındaki Preveze ve Çuha gibi mevzilerini korudu. Aynı gün imzalanan ticaret ahidnâmesiyle Avusturya mallarından alınan gümrük yüzde beşten üçe indirildi. Antlaşma, Osmanlı Devleti'nin Orta Avrupa'daki geri çekilişini tescil ederken açtığı barış dönemi Lâle Devri'nin (1718-1730) zeminini kurdu: Nevşehirli Damad İbrahim Paşa'nın yönetiminde ilk Osmanlı matbaası (1727, İbrahim Müteferrika), tercüme heyetleri, çiçek aşısı gözlemleri ve yeni bir saray-kültür hayatı bu barış yıllarının ürünüdür. Aynı gün el değiştiren diğer yerleşimler: Krayova (Craiova), Rimnik (Râmnicu Vâlcea) ve Turnu Severin (Küçük Eflak/Oltenya, Osmanlı'dan Avusturya'ya) ile Ayamavra (Lefkada) (Osmanlı'dan Venedik'e; TDV Ayamavra: 1718'de Pasarofça Antlaşması ile ada Venedik'e terk edildi). Küçük Eflak'ta ayrıca Tırgu Jiu Avusturya'ya; Vonitsa (Voniçe, TDV Pasarofça Antlaşması) ve Çuha Adası (Kythira, TDV Çuka Adası: Pasarofça'nın 3. maddesi) Venedik'e geçer. Habsburg sınırı güneydoğuda en uzak noktasına ulaştı; Kuzey Sırbistan’daki Avusturya dönemi 1739’a dek sürdü."
+  },
+  {
+   "kimlik": "m-016847",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1912-10-18",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1912-10-08"
+  },
+  {
+   "kimlik": "m-017028",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1914-12-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "TDV'ye göre Avusturyalılar ele geçirmiş oldukları Belgrad'ı Sırpların taarruzları sonunda 14 Aralık 1914'te geri verdiler. Böylece Avusturya-Macaristan'ın 1914 Sırbistan seferi başarısızlıkla sona erdi."
+  },
+  {
+   "kimlik": "m-009432",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1427-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Đurađ Branković despot oldu"
+  },
+  {
+   "kimlik": "m-024394",
+   "dosya": "data/devletler.js",
+   "t": "1415-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Daha önce Kruya'yı ailesi adına geri alan Nikola Thopia, şehri 1415'teki ölümüne kadar elinde tuttu"
+  },
+  {
+   "kimlik": "m-015375",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1844-03-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "15 Eylül 1843 (Jülyen 3 Eylül) ayaklanmasının sonucunda toplanan Millî Meclis, Kral Otto'nun onayladığı ilk yazılı anayasayı kabul etti. Anayasa, meşrutî monarşiyi ve dönemine göre ileri bir adım olarak erkekler için genel oy hakkını getirdi."
+  },
+  {
+   "kimlik": "m-015781",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1863-03-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İç çekişmeler sürerken büyük güçlerin müdahalesiyle Yunan Millî Meclisi, on yedi yaşındaki Danimarkalı Prens Wilhelm Georg'u (I. Georgios) 'Helenler'in kralı' seçti; bu, Yunanistan'da XX. yüzyılda da sürecek yeni bir hânedanın başlangıcıydı."
+  },
+  {
+   "kimlik": "m-015808",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1864-06-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiltere'nin 1815'ten beri koruyuculuğunda tuttuğu İyon Adaları (Korfu, Kefalonya, Zanta vd.), Kral Georgios'un tahta çıkışı dolayısıyla bir armağan olarak Yunanistan'a devredildi."
+  },
+  {
+   "kimlik": "m-010072",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1479-01-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İstanbul Antlaşması'yla (1479) uzun kuşatmanın ardından Venedik, İşkodra'yı Osmanlı'ya bıraktı. Zeta'nın en büyük komşu şehri artık doğrudan Osmanlı elindeydi; bu, Osmanlı'nın Zeta'yı kıskaca alan son adımlarından biriydi ve sonraki fethin zeminini hazırladı."
+  },
+  {
+   "kimlik": "m-029728",
+   "dosya": "data/devletler.js",
+   "t": "1943-11-06",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Kızıl Ordu Kiev'i geri aldı; Alman idaresinin en büyük kentini yitirmesiyle tasfiye süreci hızlandı."
+  },
+  {
+   "kimlik": "m-027482",
+   "dosya": "data/devletler.js",
+   "t": "1846-03-04",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Kısa direnişin ardından Avusturya birlikleri Krakov'u işgal etti."
+  },
+  {
+   "kimlik": "m-011588",
+   "dosya": "data/kronoloji_lehistan.js",
+   "t": "1574-06-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa tahtı boşalınca kral, birkaç hafta sonra geceleyin ülkeden ayrıldı. Seçimli krallığın ilk denemesi bir kaçışla bitti ve taht yeniden boş kaldı."
+  },
+  {
+   "kimlik": "m-009729",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "t": "1453-05-29",
+   "alanlar": [
+    "b"
+   ],
+   "b": "İstanbul'un fethi Moskova'da yankılandı — \"Üçüncü Roma\" fikrinin doğuşu"
+  },
+  {
+   "kimlik": "m-029752",
+   "dosya": "data/devletler.js",
+   "t": "1944-10-13",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1944-10-01"
+  },
+  {
+   "kimlik": "m-007962",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1308-11-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Töton Şövalyeleri 1308'de Gdańsk'ı ve Pomerelia'yı ele geçirdi (Britannica 'Teutonic Order': Pomerelia 1308/1309); şehir 1454 ayaklanmasına dek Töton Devleti'nde kaldı. Toruń ve Elbląg ise kuruluşlarından (XIII. yüzyıl) beri Düzen şehirleriydi."
+  },
+  {
+   "kimlik": "m-011710",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1581-09-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kazak atamanı Yermak Timofeyeviç, Stroganov ailesinin finansmanıyla Sibir Hanlığı'na sefer düzenledi ve 1581'de başşehri Sibir'i ele geçirdi. Bu, Rusya'nın Ural Dağları'nın ötesine, Sibirya'ya genişlemesinin sembolik başlangıcı sayılır — üç yüzyıl sonra Büyük Okyanus'a ulaşacak bir sürecin ilk adımı."
+  },
+  {
+   "kimlik": "m-011792",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1589-07-12",
+   "alanlar": [
+    "d",
+    "t"
+   ],
+   "eski_t": "1589-07-02",
+   "d": "Çar Fyodor İvanoviç'in 12 Temmuz 1589 (Jülyen 2 Temmuz) tarihli fermanı, Volga'nın güney sınırını korumak için kurulan Tsaritsyn kalesini anar; bu tarih şehrin kuruluş günü kabul edilir."
+  },
+  {
+   "kimlik": "m-012517",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1649-02-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "I. Aleksey'in çıkardığı kapsamlı kanun kodeksi, köylülerin toprağa süresiz bağlılığını (kaçma süre sınırının kaldırılması) yasalaştırarak serfliği kurumsallaştırdı ve bu düzen 1861'e kadar iki yüzyıldan uzun sürdü. Rus tarihyazımında toplumsal yapının en uzun ömürlü ve en tartışmalı temellerinden biri olarak, 1861 emancipasyonunun \"neden ile sonuç\" ekseninin başlangıcı sayılır."
+  },
+  {
+   "kimlik": "m-012767",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1676-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Rusya, Ukrayna Kazak hetmanlığı üzerindeki nüfuz mücadelesinde doğrudan Osmanlı Devleti ile savaştı; savaş 1681 Bahçesaray Ateşkesi'yle Dinyeper'in Rusya sınırı olarak kabulüyle sonuçlandı — Rus-Osmanlı çekişmesinin resmî başlangıcı sayılır."
+  },
+  {
+   "kimlik": "m-013355",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1723-09-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İran'daki karışıklıktan yararlanan I. Petro 3 Eylül 1722'de (Jülyen 23 Ağustos) Derbend'i işgal etti. 23 Eylül 1723'te (Jülyen 12 Eylül) Petersburg'da imzalanan antlaşma ile Derbend, Bakü ve Hazar'ın güney kıyılarının büyük bölümü Rusya'ya bırakıldı."
+  },
+  {
+   "kimlik": "m-013365",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1724-02-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "I. Petro'nun ölümünden yaklaşık bir yıl önce imzaladığı fermanla kurulan Sankt-Peterburg Bilimler Akademisi, matematik, fizik ve doğa bilimlerinde Batı Avrupa standartlarında araştırma yapmayı hedefleyen ilk Rus bilim kurumuydu; başlangıçta çoğunlukla davet edilen yabancı (Alman, İsviçreli) bilim insanlarınca yürütüldü. Rus tarihyazımında bilimsel modernleşmenin kurumsal temeli sayılır."
+  },
+  {
+   "kimlik": "m-013766",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1764-11-21",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "Kasım 1764 (gün bilinmiyor)"
+  },
+  {
+   "kimlik": "m-013871",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1773-09-28",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1773-09-17"
+  },
+  {
+   "kimlik": "m-014214",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1793-01-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Rusya ve Prusya, Polonya'nın büyük bir bölümünü daha aralarında paylaştı; Rusya Ukrayna ve Beyaz Rusya'nın büyük bir kısmını daha aldı. Bu paylaşım, Polonya devletinin fiilen sona ermesine giden son adımdı."
+  },
+  {
+   "kimlik": "m-014614",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1810-03-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1804'te Elaznauri Sözleşmesi'yle Rus vasallığını kabul etmek zorunda kalan Batı Gürcü İmereti Krallığı'nın son kralı II. Solomon, artan Rus baskısına direnmeye devam edince, Rus birlikleri 4 Mart 1810'da (Jülyen 20 Şubat) başkent Kutaisi'yi ele geçirdi, Solomon'u tahttan indirdi ve yerel soyluları Çar I. Aleksandr'a bağlılık yemini etmeye zorladı; İmereti Krallığı böylece fiilen sona erdi ve doğrudan Rus idaresine bağlandı. Solomon, Osmanlı topraklarına kaçarak sürgünde öldü (1815)."
+  },
+  {
+   "kimlik": "m-014776",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1815-06-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Viyana Kongresi Nihaî Senedi"
+  },
+  {
+   "kimlik": "m-014967",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "t": "1825-12-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "I. Aleksandr'ın ölümünün ardından tahtı abisi Konstantin'in feragati nedeniyle I. Nikolay devraldı; Dekabrist Ayaklanması 26 Aralık 1825'te (Jülyen 14 Aralık) bastırıldı."
+  },
+  {
+   "kimlik": "m-017547",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1920-04-25",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Polonya-Sovyet Savaşı: Polonya ordusu Kiev taarruzuna geçti"
+  },
+  {
+   "kimlik": "m-017978",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1936-12-05",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Zakafkasya SFSC kaldırıldı; Gürcistan, Ermenistan ve Azerbaycan ayrı birlik cumhuriyetleri oldu"
+  },
+  {
+   "kimlik": "m-018082",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-10-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "10 Ekim 1939 Sovyet-Litvanya Karşılıklı Yardım Antlaşması Vilnius'u Litvanya'ya verdi; Litvanya birlikleri 28 Ekim 1939'da şehre girdi. Litvanya Cumhuriyeti 3 Ağustos 1940'a dek sürer."
+  },
+  {
+   "kimlik": "m-018124",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1940-08-03",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Litvanya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Vilnius, Kaunas, Šiauliai)"
+  },
+  {
+   "kimlik": "m-018218",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1941-12-05",
+   "alanlar": [
+    "gun",
+    "t"
+   ],
+   "eski_t": "1941-12-06",
+   "gun": "5 Aralık 1941"
+  },
+  {
+   "kimlik": "m-018327",
+   "dosya": "data/kronoloji_sinir_iskandinavya.js",
+   "t": "1944-06-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sovyetler 9 Haziran 1944'te Karelya Kıstağı'nda büyük taarruza geçti ve 20 Haziran'da Viipuri'yi aldı. Kent 1947 Paris Barışı'yla Sovyetler Birliği'nde kaldı."
+  },
+  {
+   "kimlik": "m-018333",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-07-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "23 Haziran'da başlayan Bagration Harekâtı'nda Belorus cepheleri Merkez Ordular Grubu'nu yarıp Minsk'i kuşattı; şehir 3 Temmuz'da geri alındı ve doğuda 50 bine yakın Alman askeri çevrede kaldı. Belarus'un Alman sivil idaresi (Generalbezirk Weißruthenien) çöktü."
+  },
+  {
+   "kimlik": "m-018407",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-01-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Vistula-Oder harekâtında Kızıl Ordu ve Polonya Ordusu 17 Ocak 1945'te Varşova'ya girdi; Alman Genel Hükümeti (Krakow) çökerek Czestochowa, Kielce, Radom dahil bölgeler Alman idaresinden çıktı ve Lublin'deki Polonya Geçici Hükümeti'nin kontrolüne girdi."
+  },
+  {
+   "kimlik": "m-018452",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-04-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Viyana'nın Sovyetlerce alınmasının ardından 27 Nisan 1945'te Avusturya'nın İstiklal Beyannamesi ile 1938 Anschluss'u geçersiz sayıldı ve Renner başkanlığında geçici hükümet kuruldu; dört işgal bölgesi ise Temmuz 1945'te kesinleşti. Bağımsızlık bildirisiyle Graz, Linz, Salzburg, Innsbruck, Klagenfurt, Bregenz ve öteki Avusturya şehirleri Almanya'dan ayrılarak yeniden kurulan Avusturya Cumhuriyeti'ne geçti."
+  },
+  {
+   "kimlik": "m-018500",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-09-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sovyet birlikleri Agustos 1945 sonunda Pyongyang'a girmisti; 38. paralelin kuzeyindeki Japon kuvvetlerinin teslimi de 9 Eylul 1945 teslim belgesiyle kayda gecti ve bolge Sovyet Sivil Idaresi altinda kaldi. (Kaesong 1945'te 38. paralelin kuzeyinde kalmistir.) Bu olayla Ûicu, Wonsan ve Kyongsong (38. paralelin kuzeyi) Sovyet idaresine geçti."
+  },
+  {
+   "kimlik": "m-018823",
+   "dosya": "data/kronoloji_cok_rusya.js",
+   "t": "1991-08-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sert çizgili yöneticiler Olağanüstü Hal Komitesi adıyla iktidarı ele geçirmeye kalktı; Yeltsin'in direnişiyle üç günde çöktü ve SSCB'nin dağılışını hızlandırdı; Estonya ve Letonya bağımsızlıklarını bu günlerde ilan etti (Litvanya 11 Mart 1990'da ilan etmişti)."
+  },
+  {
+   "kimlik": "m-024788",
+   "dosya": "data/devletler.js",
+   "t": "1485-09-08",
+   "alanlar": [
+    "b"
+   ],
+   "b": "III. İvan'ın ordusu Tver'i kuşattı; boyarların çoğu Moskova'ya geçti."
+  },
+  {
+   "kimlik": "m-029034",
+   "dosya": "data/devletler.js",
+   "t": "1918-11-14",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Skoropadski, gelecekteki Bolşevik olmayan Rusya ile 'federatif birlik' ilan eden fermanı yayımladı."
+  },
+  {
+   "kimlik": "m-015474",
+   "dosya": "data/kronoloji_almanya.js",
+   "t": "1849-04-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Frankfurt Meclisi'nin sunduğu imparatorluk tacını Prusya Kralı IV. Friedrich Wilhelm, \"halktan gelen bir taç kabul edilemez\" gerekçesiyle reddetti — meşruiyetin ancak diğer hükümdarlardan gelebileceğini savundu. Ret, 1848 Devrimi'nin \"aşağıdan\" birleşme projesinin sonunu getirdi; birleşme yirmi iki yıl sonra Bismarck'ın \"yukarıdan\" siyasetiyle gerçekleşti."
+  },
+  {
+   "kimlik": "m-016383",
+   "dosya": "data/kronoloji_almanya.js",
+   "t": "1889-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Tahta çıkışının ertesi yılında II. Sultan Abdülhamid'i ziyaret eden II. Wilhelm, bir Avrupa hükümdarının Osmanlı başkentine yaptığı ilk resmî ziyaretlerden birini gerçekleştirdi. Ziyaret, sonraki otuz yılın Alman-Osmanlı yakınlaşmasının açılış sahnesiydi."
+  },
+  {
+   "kimlik": "m-017375",
+   "dosya": "data/kronoloji_almanya.js",
+   "t": "1918-11-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kiel'deki donanma isyanının bütün ülkeye yayılmasıyla İmparator II. Wilhelm tahttan feragat etmek zorunda kaldı ve Hollanda'ya sığındı; aynı gün Berlin'de Sosyal Demokrat Philipp Scheidemann Cumhuriyeti ilan etti. Yarım asırlık Alman imparatorluk geleneği bu günle sona erdi."
+  },
+  {
+   "kimlik": "m-017490",
+   "dosya": "data/kronoloji_almanya.js",
+   "t": "1919-08-11",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Weimar Anayasası'nın imzalanması"
+  },
+  {
+   "kimlik": "m-018041",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1939-03-16",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Bohemya ve Moravya Alman Reich'ının himayesine alındı: Bohemya-Moravya Protektorası kuruldu (Olomouc, Brno)"
+  },
+  {
+   "kimlik": "m-018132",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1940-09-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya'nın baskısıyla Romanya, Craiova Antlaşması ile Güney Dobruca'yı Bulgaristan'a bıraktı. Bölge savaş sonrasında da Bulgaristan'da kaldı; Bulgaristan'ın savaş yıllarındaki kazanımlarından elde kalan tek parça budur."
+  },
+  {
+   "kimlik": "m-018471",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-06-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "ABD, Ingiltere, SSCB ve Fransa temsilcileri 5 Haziran 1945'te Berlin Bildirgesi ile Alman hukumetinin yerine gecerek Almanya'da en yuksek otoriteyi ustlendi; ulke dort isgal bolgesi ve Berlin'in dort sektore bolunmesi kararlastirildi. Bu bildirgeyle 31 Aralık 1937 sınırları içindeki bütün Almanya (Hamburg, Münih, Dresden gibi Batı ve Doğu Alman şehirleri dahil) Müttefik işgal yönetimine geçti."
+  },
+  {
+   "kimlik": "m-017669",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1921-11-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Trianon (1920) ve Saint-Germain (1919) Batı Macaristan'ın Almanca konuşulan şeridini Avusturya'ya bırakmıştı; 28 Ağustos 1921'deki ilk devralma denemesi Macar düzensiz birliklerinin direnişiyle başarısız oldu. Venedik Protokolü'nden (13 Ekim 1921) sonra Müttefik Genel Komisyonu 11 Kasım'da Bundesheer'in girişini onayladı ve kuzey Burgenland iki gün sonra devralınmaya başlandı; devir 3 Aralık 1921'de tamamlandı, Sopron bölgesi halk oylamasıyla Macaristan'da kaldı."
+  },
+  {
+   "kimlik": "m-025987",
+   "dosya": "data/devletler.js",
+   "t": "1701-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Brandenburg Markgraflığı (Elektörlük) sona erdi"
+  },
+  {
+   "kimlik": "m-026639",
+   "dosya": "data/devletler.js",
+   "t": "1798-04-15",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fransız birlikleri Cenevre'yi işgal eder."
+  },
+  {
+   "kimlik": "m-025165",
+   "dosya": "data/devletler.js",
+   "t": "1540-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "I. János (Szapolyai) öldü"
+  },
+  {
+   "kimlik": "m-038595",
+   "dosya": "data/kronoloji_habsburg_a.js",
+   "t": "1438-03-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Macar ve Bohemya tacını da taşıyan Avusturya Dükü Albrecht, Frankfurt'ta Alman kralı seçildi. Bu seçim, Habsburg'un 1308'den sonra Alman krallığına ilk dönüşü olarak anılır."
+  },
+  {
+   "kimlik": "m-012877",
+   "dosya": "data/olaylar_ek3.js",
+   "t": "1686-09-02",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Budin'in kaybı — 145 yıl Osmanlı elinde kalan Macar başkenti"
+  },
+  {
+   "kimlik": "m-013877",
+   "dosya": "data/kronoloji_habsburg.js",
+   "t": "1774-12-06",
+   "alanlar": [
+    "gun",
+    "t"
+   ],
+   "eski_t": "1774-01-01",
+   "gun": "6 Aralık 1774"
+  },
+  {
+   "kimlik": "m-015453",
+   "dosya": "data/olaylar_avmac_b_1029.js",
+   "t": "1848-09-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Hırvatistan Banı Jelačić, Habsburg sarayının desteğiyle yaklaşık 40.000 kişilik ordusuyla Macar-Hırvat sınırı olan Drava'yı geçti; aynı gün Batthyány hükûmeti istifa etti ve çatışma açık savaşa dönüştü."
+  },
+  {
+   "kimlik": "m-017363",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1918-10-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "d": "28 Ekim'de Prag'da Çekoslovakya'nın, 29 Ekim'de Zagreb'de Sırp-Hırvat-Sloven Devleti'nin kurulduğunun ilân edilmesi üzerine Avusturya Almanları da 30 Ekim'de Alman-Avusturya Devleti'ni kurdular. Aynı gün Osmanlı Devleti Mondros Mütarekesi'ni imzalıyordu; iki imparatorluğun sonu takvimde yan yana düştü.",
+   "b": "Alman-Avusturya Devleti'nin kuruluşu — Habsburg mirasının Alman çekirdeği"
+  },
+  {
+   "kimlik": "m-017386",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1918-11-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Haliç: Avusturya idaresi sona erdi, Ukrayna yönetimi iktidarı aldı"
+  },
+  {
+   "kimlik": "m-017378",
+   "dosya": "data/kronoloji_habsburg.js",
+   "t": "1918-11-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Savaşın kaybedilmesiyle imparatorluk halklarına ayrıldı ve I. Karl devlet işlerine katılmaktan çekildiğini açıkladı; ertesi gün Avusturya cumhuriyet ilan etti. Habsburg monarşisi Kasım 1918'de sona erdi — 1526'da Mohaç'ta kurulan miras üç yüz doksan iki yıl sonra dağıldı."
+  },
+  {
+   "kimlik": "m-017513",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1920-07-16",
+   "alanlar": [
+    "d",
+    "t"
+   ],
+   "eski_t": "1920-01-01",
+   "d": "Saint-Germain Antlaşması'yla Güney Tirol'ün İtalya'ya geçmesi, İtalya–İsviçre sınırını Cima Garibaldi'den Piz Lad'a kadar 53,5 km uzattı. Hat eski Avusturya–İsviçre sınırıydı ve değişmeden devralındı. İki ülke bu kesimi 1920-1927 arasında yeniden işaretledi ve çalışmayı 1927-1928 nota teatisiyle kabul etti. Antlaşma 16 Temmuz 1920'de yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-007890",
+   "dosya": "data/kronoloji_macaristan.js",
+   "t": "1301-01-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "András'ın erkek varisi olmadan ölümüyle 895'ten beri süren Árpád soyu tükendi. Taç için Anjoulu Károly Róbert, Bohemyalı Wenceslas ve Bavyeralı Otto arasında yaklaşık sekiz yıl sürecek bir veraset kavgası başladı."
+  },
+  {
+   "kimlik": "m-009539",
+   "dosya": "data/kronoloji_macaristan.js",
+   "t": "1437-12-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Zsigmond'un erkek varissiz ölümü Macaristan'ı yeni bir veraset krizine soktu; damadı Habsburglu Albert kısa süreliğine tahta çıktı ama 1439'daki ölümüyle kriz derinleşti ve ülke, ölümünden sonra doğan oğlu V. László ile Lehistan Kralı III. Ulászló arasında bölündü."
+  },
+  {
+   "kimlik": "m-009578",
+   "dosya": "data/kronoloji_macaristan.js",
+   "t": "1441-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Alt tabakadan bir soylu ailesinden gelen Hunyadi János, askerî yeteneği sayesinde Erdel voyvodası ve güney serhaddin başkumandanı oldu; bundan sonraki on beş yıl Macaristan'ın Osmanlı karşısındaki savunmasının fiilî yürütücüsü olacaktı."
+  },
+  {
+   "kimlik": "m-015488",
+   "dosya": "data/kronoloji_macaristan.js",
+   "t": "1849-08-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Çar I. Nikolay'ın gönderdiği 200.000 kişilik Rus ordusunun da katılımıyla Macar direnişi çöktü; General Görgei Artúr ordusunu Rus kuvvetlerine (Habsburg'a değil) teslim etti. On bir ay süren bağımsızlık savaşı böyle son buldu ve ülkeyi on yıl sürecek bir neo-mutlakiyet dönemine soktu."
+  },
+  {
+   "kimlik": "m-013115",
+   "dosya": "data/kronoloji_macaristan.js",
+   "t": "1704-07-06",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1704-07-08"
+  },
+  {
+   "kimlik": "m-200113",
+   "dosya": "data/kronoloji_bosluk1219_b.js",
+   "t": "1541-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Albrecht Reformun ilerlemesi karşısında Magdeburg başpiskoposluk topraklarından çekildi",
+   "d": "Albrecht 1541'de ilerleyen Reform karşısında Magdeburg başpiskoposluk topraklarından çekildi; saray hayatı küçüldü."
+  },
+  {
+   "kimlik": "m-025707",
+   "dosya": "data/devletler.js",
+   "t": "1648-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Vestfalya Barışı başpiskoposluğu sekülerleştirdi; Brandenburg'a devir August'un ölümüne (1680) bırakıldı."
+  },
+  {
+   "kimlik": "m-012114",
+   "dosya": "data/kronoloji_isvec.js",
+   "t": "1611-10-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "IX. Karl'ın ölümüyle henüz 16 yaşındaki oğlu Gustav Adolf tahta geçti; kraliyet danışmanı Axel Oxenstierna'nın rehberliğinde kısa sürede olgun bir devlet adamına dönüştü. Saltanatı İsveç'i bir Baltık büyük gücüne dönüştürecek yirmi bir yıllık dönemin başlangıcıdır."
+  },
+  {
+   "kimlik": "m-012563",
+   "dosya": "data/kronoloji_isvec.js",
+   "t": "1654-06-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Evlenmeyi reddeden ve giderek Katolikliğe yakınlaşan Kristina, kuzeni Karl Gustav lehine tahttan feragat etti. Feragat töreni, Vasa saltanatının bu kolunu kapatan sembolik bir dönüm noktasıdır."
+  },
+  {
+   "kimlik": "m-012603",
+   "dosya": "data/kronoloji_sinir_iskandinavya.js",
+   "t": "1658-12-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Roskilde Antlaşması'yla İsveç'e bırakılan Bornholm'da halk, İsveç valisi Johan Printzensköld'ü 8 Aralık 1658'de Rønne'de öldürüp Hammershus'taki İsveç garnizonunu teslim aldı; adalılar 29 Aralık'ta adayı bir bağış belgesiyle III. Frederik'e verdi. Kopenhag Antlaşması (6 Haziran 1660) Bornholm'un Danimarka'da kalmasını kesinleştirdi."
+  },
+  {
+   "kimlik": "m-016681",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1905-06-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Norveç hükûmetinin ayrı konsolosluk kurma talebini Kral II. Oscar'ın veto etmesi ve yeni bir hükûmet kuramayacağını açıklaması üzerine, Norveç Storting'i (parlamentosu) 7 Haziran 1905'te oybirliğiyle Kral'ın artık fiilen Norveç kralı olarak görev yapmadığına ve 1814'ten beri süren birliğin feshedildiğine karar verdi. 13 Ağustos 1905'teki halk oylamasında seçmenlerin neredeyse tamamı (368.392 evet, 184 hayır oy) feshi onayladı; İsveç, Karlstad görüşmelerinin ardından 26 Ekim 1905'te bağımsızlığı resmen tanıdı."
+  },
+  {
+   "kimlik": "m-027867",
+   "dosya": "data/devletler.js",
+   "t": "1866-10-03",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1866-10-01"
+  },
+  {
+   "kimlik": "m-028964",
+   "dosya": "data/devletler.js",
+   "t": "1918-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Dük II. Friedrich öldü; yerine kardeşi Eduard geçti"
+  },
+  {
+   "kimlik": "m-018049",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1939-04-07",
+   "alanlar": [
+    "gun",
+    "t"
+   ],
+   "eski_t": "1939-04-06",
+   "gun": "7 Nisan 1939"
+  },
+  {
+   "kimlik": "m-026604",
+   "dosya": "data/devletler.js",
+   "t": "1775-01-01",
+   "alanlar": [
+    "b",
+    "t"
+   ],
+   "eski_t": "1796-01-01",
+   "b": "İşkodra'da idare Buşatlı Mehmed Paşa'dan oğlu Kara Mahmud Paşa'ya geçti"
+  },
+  {
+   "kimlik": "m-014250",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1796-01-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1795-01-01"
+  },
+  {
+   "kimlik": "m-026748",
+   "dosya": "data/devletler.js",
+   "t": "1803-06-03",
+   "alanlar": [
+    "b",
+    "t"
+   ],
+   "eski_t": "1803-01-01",
+   "b": "Amiens Barışı'nın çökmesinin ardından Mortier komutasındaki Fransız birlikleri Hannover Elektörlüğü'nü işgal etti (Sulingen Konvansiyonu; ordunun Artlenburg'da teslimi 5 Temmuz 1803)."
+  },
+  {
+   "kimlik": "m-026047",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1714-01-01",
+   "alanlar": [],
+   "eski_t": "1714-01-01"
+  },
+  {
+   "kimlik": "m-024996",
+   "dosya": "data/devletler.js",
+   "silindi": true,
+   "t": "1519-01-01",
+   "alanlar": [],
+   "eski_t": "1519-01-01"
+  },
+  {
+   "kimlik": "m-023976",
+   "dosya": "data/devletler.js",
+   "t": "1353-03-06",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1353-01-01"
+  },
+  {
+   "kimlik": "m-991263",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1863-08-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "yeni": true,
+   "b": "Anhalt-Bernburg kolu söndü; bütün Anhalt Leopold IV'ün elinde toplandı",
+   "d": "Bernburg Dükü Alexander Karl çocuksuz öldü ve toprakları Dessau düküne kaldı. Köthen kolu 1847'de sönmüştü; iki buçuk yüzyıllık bölünme böylece sona erdi ve Anhalt tek dükalık oldu."
+  }
+ ]
+}
