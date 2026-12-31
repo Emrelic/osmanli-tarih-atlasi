@@ -372,18 +372,6 @@ window.KRONOLOJI_COK_DERIN_ASYA_AFRIKA_1024 = [
   kaynak:"Taddesse Tamrat, Church and State in Ethiopia 1270-1527 (Oxford, 1972) · J. S. Trimingham, Islam in Ethiopia (1952). Sayfa verilmedi.",
   taraflar:["ifat-sultanligi"], etiket:["konu-siyasi"],
   ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
-{ kimlik:"m-008199","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1332-01-01", k:"askeri", tur:"savas", b:"I. Amda Seyon Ifat'a saldırdı, Hakk ad-Din yenildi",
-  gun:"1332 (yıl)", kisiler:"I. Amda Seyon, Hakk ad-Din",
-  d:"Habeş İmparatoru Amda Seyon'un sefer dizisi Ifat sultanını vergiye bağladı; sultanlık Habeş etkisine girdi.",
-  kaynak:"Taddesse Tamrat (1972) · Amda Seyon Yıllığı. Sayfa verilmedi.",
-  taraflar:["ifat-sultanligi"], etiket:["konu-askeri"],
-  ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
-{ kimlik:"m-009293","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2",yer_id:"Zeyla",  t:"1415-01-01", k:"askeri", tur:"son", b:"I. Yeşak Sa'd ad-Din'i Zeyla'da yendi - Ifat sona erdi",
-  gun:"1415 (yıl)", kisiler:"I. Yeşak, Sa'd ad-Din",
-  d:"Habeş İmparatoru Yeşak, Sa'd ad-Din'i Zeyla'ya kadar takip edip öldürttü; Ifat hanedanı Adal'e çekildi.",
-  kaynak:"Taddesse Tamrat (1972). Sayfa verilmedi.",
-  taraflar:["ifat-sultanligi"], etiket:["konu-askeri"],
-  ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
 
 // -- WAGADU (GANE) -------------------------------------------------------
 { kimlik:"m-004580","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2",yer_id:"Awdaghust (Aoudaghost)",  t:"1054-01-01", k:"askeri", tur:"toprak-kayip", b:"Murâbıtlar Awdaghust'u aldı - Gane'nin kuzey ticaret şehri kayboldu",

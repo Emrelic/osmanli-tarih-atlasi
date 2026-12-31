@@ -131,14 +131,14 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   yer_id:"Ulundi (Zululand)",
   d:"Lord Chelmsford'un merkez kolunun Isandlwana'daki kampı Zulu ordusunca basıldı; Zuluların savaştaki en büyük zaferidir. Aynı gün ve ertesi gün küçük bir garnizon Rorke's Drift'i 12 saat savundu.",
   kaynak:"National Army Museum, «Zulu War» https://www.nam.ac.uk/explore/zulu-war — «On 22 January 1879, Chelmsford established a temporary camp for his column near Isandlwana»; «The Zulus earned their greatest victory of the war»; Rorke's Drift 22-23 Ocak",
-  ic_not:"Gün sayfada okundu. Kayıp sayıları kaynaklar arasında değiştiğinden yazılmadı. Aynı gün devletler.js künyesinde kayıtlı. KAMERA ODAĞI (KASA 09.12): atlasta 'Isandlwana' noktası yok; odak en yakın kayıtlı yer 'Ulundi (Zululand)'e verildi — BEYANLI YAKLAŞIKLIK." },
+  ic_not:"Gün sayfada okundu. Kayıp sayıları kaynaklar arasında değiştiğinden yazılmadı. Aynı gün devletler.js künyesinde kayıtlı. KAMERA ODAĞI (KASA 09.12): atlasta 'Isandlwana' noktası yok; odak en yakın kayıtlı yer 'Ulundi (Zululand)'e verildi — BEYANLI YAKLAŞIKLIK.", ic_not_ikiz:"AFRIKA-3112 birleştirme: zulu-kralligi künyesindeki 1879-01-22 «Isandlwana'da İngilizlere ağır darbe vurdu» kaydı aynı olaydı, buraya alındı. ic_not_odak: ODAK-3112: Isandlwana'da savaş · konum: GeoNames #994528" },
 
 { taraflar: ["zulu-kralligi", "ingiltere"], kimlik:"m-039121","toprak":false,  t:"1879-07-04", b:"Ulundi Savaşı — Zulu direnişi kırıldı, Cetshwayo kaçak düştü", tur:"savas",
   onem:3, dunya:3, kapsam:"dis", etiket:["savas","ingiltere","afrika","toprak-kazanc","konu-askeri"],
   yer_id:"Ulundi",
-  d:"Chelmsford 5.000 kişilik ordusunu Ulundi'de Cetshwayo'nun başkenti karşısında kare düzeninde dizdi; yaklaşık 6.000 Zulu öldü, Britanya 10 ölü ve 87 yaralı verdi. Cetshwayo savaştan sonra kaçak düştü; Ağustos 1879'da yakalandı.",
-  kaynak:"National Army Museum, «Zulu War» https://www.nam.ac.uk/explore/zulu-war — «On 4 July, Chelmsford drew up his 5,000-strong army in a large square opposite Cetshwayo's capital at Ulundi»; «Around 6,000 Zulus had been slain for the loss of 10 men killed and 87 wounded»",
-  ic_not:"Gün sayfada okundu. Doğrulama turu: NAM Zulu War sayfası yeniden okundu: 'After the Battle of Ulundi, King Cetshwayo was hunted down and captured' (görsel altyazısı 'The capture of Cetshwayo, August 1879') — yakalanma Ağustos 1879 okundu (gün yok). 'Başkentin yakılması' sayfada geçmediği için başlık ve d:'den ÇIKARILDI (okunmadı). Aynı gün devletler.js'te kayıtlı." },
+  d:"Chelmsford 5.000 kişilik ordusunu Ulundi'de Cetshwayo'nun başkenti karşısında kare düzeninde dizdi; yaklaşık 6.000 Zulu öldü, Britanya 10 ölü ve 87 yaralı verdi. Cetshwayo savaştan sonra kaçak düştü; Ağustos 1879'da yakalandı. Krallık dağıtılıp şefliklere bölündü; resmî ilhak ancak 1887'de oldu.",
+  kaynak:"National Army Museum, «Zulu War» https://www.nam.ac.uk/explore/zulu-war — «On 4 July, Chelmsford drew up his 5,000-strong army in a large square opposite Cetshwayo's capital at Ulundi»; «Around 6,000 Zulus had been slain for the loss of 10 men killed and 87 wounded» · UÇ BEYANI (30.12.2026): 1879-07-04 devralma, okunmadı; resmî ilhak 1887: Hansard HC 19 Mayıs 1887. 1879’da ilhak edilmediği: Hansard 19 Mayıs 1887 görüşmesi.",
+  ic_not:"Gün sayfada okundu. Doğrulama turu: NAM Zulu War sayfası yeniden okundu: 'After the Battle of Ulundi, King Cetshwayo was hunted down and captured' (görsel altyazısı 'The capture of Cetshwayo, August 1879') — yakalanma Ağustos 1879 okundu (gün yok). 'Başkentin yakılması' sayfada geçmediği için başlık ve d:'den ÇIKARILDI (okunmadı). Aynı gün devletler.js'te kayıtlı.", ic_not_ikiz:"AFRIKA-3112 birleştirme: zulu-kralligi künyesindeki 1879-07-04 «Ulundi Savaşı'nda kesin yenilgi aldı; krallık dağıtılıp şefliklere bölündü, İngiliz üst otoritesi altına girdi (resmî ilhak 1887)» kaydı aynı olaydı, buraya alındı." },
 
 { taraflar: ["osmanli", "ingiltere"], kimlik:"m-039140","toprak":false,  t:"1888-10-29", b:"İstanbul Süveyş Sözleşmesi — Kanal savaşta ve barışta açık", tur:"antlasma",
   onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","ingiltere","osmanli","misir","konu-diplomasi"],
@@ -161,11 +161,5 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"«Agreement of Alliance of 1902», The World and Japan Database (Tanaka Akihiko, Tokyo Üniversitesi) https://worldjpn.net/documents/texts/pw/19020130.T1E.html — «Signed at London, in English, January 30, 1902»; Madde II «strict neutrality», Madde III «will come to its assistance»",
   ic_not:"Gün metin sayfasında okundu; yorum eklenmedi. Aynı gün kronoloji_japonya.js'te Japon yönüyle var." },
 
-{ taraflar: ["ingiltere", "transvaal"], kimlik:"m-039166","toprak":true,  t:"1902-05-31", b:"Vereeniging Barışı — Boer cumhuriyetleri Britanya egemenliğini tanıdı", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","savas","ingiltere","afrika","konu-diplomasi"],
-  yer_id:"Transvaal (Bur cumhuriyeti)",
-  d:"Pretoria'da imzalanan barışla Transvaal ve Orange Serbest Devleti güçleri silah bırakmayı ve Kral VII. Edward'ı «meşru hükümdar» olarak tanımayı kabul etti. İkinci Boer Savaşı sona erdi.",
-  kaynak:"«Peace of Vereeniging», Wikisource (metin) https://en.wikisource.org/wiki/Peace_of_Vereeniging — «Signed at Pretoria this thirty first day of May in the Year of Our Lord Thousand Nine Hundred and Two»; Madde 1: Boerler Edward VII'yi «lawful SOVEREIGN» olarak tanır",
-  ic_not:"Gün metnin kapanış satırından okundu. Cumhuriyetlerin devlet olarak ortadan kalkışı devletler.js künyesinde ayrıca kayıtlıdır; bu madde yalnız barışın günüdür. KAMERA ODAĞI (KASA 09.12): atlasta 'Pretoria' noktası yok; odak en yakın kayıtlı yer 'Transvaal (Bur cumhuriyeti)'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 ];
