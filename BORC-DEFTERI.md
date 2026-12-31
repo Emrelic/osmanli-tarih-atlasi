@@ -5221,3 +5221,176 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-DUZELT-BALKAN-0101-157 (1.01.2027): C58 m-018847+m-031604 — m-018847: C58 yeni_d uygulanırsa M380'in d değişikliği ayrıca uygulanmamalı
 - [ ] B-DUZELT-BALKAN-0101-158 (1.01.2027): C4, C26, C34, C38, C52-C57 (denetim/DUZELTME-UYGULAMA-BALKAN-DOGU-0101.tsv) — gerçek çift adayı ama silinecek kayıt toprak:true, birleştirilmedi; C52'de 2/15 Ekim 1552 çelişkisi — karar gerekir — denenmedi
 - [ ] B-DUZELT-BALKAN-0101-159 (1.01.2027): C11, C15, C16, C22, C23 — çift adayı; sekme kaybı kuralı yüzünden birleştirilmedi (balkan/sirbistan dosyaları taraflar ile yayılabiliyorsa birleştirilebilir) — denenmedi
+
+## EMRELIC veri isleme: Afrika metin + gizli (1 Ocak 2027)
+
+- [ ] B-DUZELT-AFRIKA-METIN-0101-1 (1.01.2027): m-023767 (data/devletler.js) — Mansa Musa haccı 1324/1325 çelişkisi — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-2 (1.01.2027): m-008109 (data/kronoloji_sinir_once1281_geriye.js) — Gao: Sonni 1339 anlatısı ile haritada 1464'e dek Mali — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-3 (1.01.2027): m-009462 (data/kronoloji_cok_afrika.js) — Gao 1430 Tevârik ele geçirmesi ile Gao zincirinde 1430 kırılması yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-4 (1.01.2027): m-025045 (data/devletler.js) — Muhammad Kanta / Kanta Kotal aynı kişi mi, sıra ve ad biçimi — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-5 (1.01.2027): m-026241 (data/devletler.js) — Karamoko Alfa'nın ölüm yılı 1751 mi — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-6 (1.01.2027): m-027471 (data/devletler.js) — gün 1845-01-01, başlık Ağustos 1845 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-7 (1.01.2027): m-027595 (data/devletler.js) — gün 1852-01-01, başlık Eylül 1852 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-8 (1.01.2027): m-027761 (data/devletler.js) — Hamdullahi günü teyidi — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-9 (1.01.2027): m-027769 (data/devletler.js) — Emîr Ahmed muharebede mi öldü, idam mı edildi — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-10 (1.01.2027): m-027909 (data/devletler.js) — gün 1868-01-01, başlık Mayıs 1868 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-11 (1.01.2027): m-027926 (data/devletler.js) — 1868 Dekheulé için 'Dakar-Saint-Louis demiryoluna direniş' açıklaması anakronik olabilir — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-12 (1.01.2027): m-028033 (data/devletler.js) — m-028033 yıl maddesi Kumasi'nin yıkılışından (4 Şubat 1874) önce sıralanıyor — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-13 (1.01.2027): m-016305 (data/kronoloji_cok_afrika.js) — Kankan 1881 (TDV) / 1879 (atlas) çelişkisi — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-14 (1.01.2027): m-028226 (data/devletler.js) — Petrol Nehirleri himayesi ilan günü 10 Eylül 1884 / Haziran 1885 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-15 (1.01.2027): m-028258 (data/devletler.js) — gün 1886-01-01, başlık Mart 1886 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-16 (1.01.2027): m-028276 (data/devletler.js) — gün 1887-01-01, kaynak Mart 1887 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-17 (1.01.2027): m-016367 (data/kronoloji_cok_ince_bati_afrika.js) — Bokar Biro 1890'da almami ise 1888 antlaşması kiminle — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-18 (1.01.2027): m-016385 (data/kronoloji_cok_ince_bati_afrika.js) — Kong yıkılışının yılı ve faili (TDV ile GHA çelişiyor görünüyor) — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-19 (1.01.2027): m-028407 (data/devletler.js) — Abomey'e giriş 1893 / Béhanzin'in indirilişi 1892 / 1894 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-20 (1.01.2027): m-028649 (data/devletler.js) — Asante ilhakı 1902 / 26 Eylül 1901 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-21 (1.01.2027): m-016782 (data/kronoloji_sinir_nokta2.js) — kaynak Vikipedi ve doğrulanamamış monografiye dayanıyor — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-22 (1.01.2027): m-028930 (data/devletler.js) — Agadez 1 Aralık 1916 kurtarıldı / 17 Aralık garnizon kuşatıldı — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-23 (1.01.2027): m-025335 (data/devletler.js) — İdris Alooma / Alawoma yazım birliği (m-kronoloji_bosluk1219_a maddesi Alawoma) — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-24 (1.01.2027): m-025703 (data/devletler.js) — gün 1647-01-01, başlık Ekim 1647 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-25 (1.01.2027): m-026795 (data/devletler.js) — vaday ve vedday-sultanligi iki ayrı devlet kimliği — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-26 (1.01.2027): m-027930 (data/devletler.js) — Nachtigal Tibesti yıl maddesi 1869-01-01, günlü madde 13 Temmuz 1869 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-27 (1.01.2027): m-028200 (data/devletler.js) — Owambo'nun tamamı 1884'te Alman toprağı mı (kuzeyi Angola tarafı, 1915'e dek bağımsız) — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-28 (1.01.2027): m-028229 (data/devletler.js) — Kongo Serbest Devleti gün 1885-01-01, metin Şubat 1885 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-29 (1.01.2027): m-028338 (data/devletler.js) — gün 1890-01-01, başlık Eylül 1890 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-30 (1.01.2027): m-028335 (data/devletler.js) — gün 1890-01-01, başlık Kasım 1890 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-31 (1.01.2027): m-028399 (data/devletler.js) — gün 1893-01-01, başlık Ağustos 1893 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-32 (1.01.2027): m-028397 (data/devletler.js) — gün 1893-01-01, metin Mart 1893; t değiştirilmedi — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-33 (1.01.2027): m-028432 (data/devletler.js) — 4 Şubat 1894 antlaşmasının tarafları (Fransız-Alman mı) — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-34 (1.01.2027): m-028632 (data/devletler.js) — Adamava paylaşımı 1901-01-01 / 2 Eylül 1901 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-35 (1.01.2027): m-028693 (data/devletler.js) — gün 1904-01-01, başlık Şubat 1904 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-36 (1.01.2027): m-028715 (data/devletler.js) — 1905 'tarihî devlet tamamen sona erdi' ile Râbih 1893/1900 anlatısı — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-37 (1.01.2027): m-028718 (data/devletler.js) — gün 1905-01-01, başlık Şubat 1905 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-38 (1.01.2027): m-028755 (data/devletler.js) — gün 1908-01-01, başlık Eylül 1908 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-39 (1.01.2027): m-028814 (data/devletler.js) — Zande'nin sonu: 1912 Fransız-Belçika paylaşımı / İngiliz payı — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-40 (1.01.2027): m-028861 (data/devletler.js) — Borku-Ennedi-Tibesti idaresi 1913 / 1914 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-41 (1.01.2027): m-018671 (data/kronoloji_sinir_halef_1923_2000.js) — Marua vd. için ingiltere->kamerun devri zincir hatası olabilir — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-42 (1.01.2027): m-030999 (data/devletler.js) — FNLA-UNITA ilanının yeri Huambo / Ambriz — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-43 (1.01.2027): m-031898 (data/devletler.js) — Kabila 17 Mayıs 1997'de Kinşasa'ya kendisi mi girdi — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-44 (1.01.2027): m-016368 (data/kronoloji_dogu_afrika.js) — Zeyla 1888 Fransız işgali ile haritada 1884'ten İngiliz — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-45 (1.01.2027): m-017099 (data/kronoloji_dogu_afrika.js) — Zeyla'da Osmanlı hâkimiyeti 1916 ile haritada 1884'ten İngiliz — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-46 (1.01.2027): m-027405 (data/devletler.js) — Ngoni Fipa 1840 / Zvangendaba'nın ölümü 1848 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-47 (1.01.2027): m-016357 (data/kronoloji_dogu_afrika.js) — Harar ilhakı 6 Ocak / Şeleneko 7 Ocak 1887 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-48 (1.01.2027): m-039152 (data/kronoloji_habesistan_a.js) — m-016514 Makalle yenilgisini Adva'dan sonraya koyuyor — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-49 (1.01.2027): m-028529 (data/devletler.js) — m-016642 Daudi Chwa'nın 1903'te tahta çıktığını söylüyor (1897 olmalı görünüyor) — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-50 (1.01.2027): m-018177 (data/kronoloji_cok_1923_1945.js) — Aosta teslimi 19 Mayıs / m-029666 20 Mayıs — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-51 (1.01.2027): m-018860 (data/kronoloji_cok_safrika_denetim_1028.js) — Ruanda soykırımı 1994-04-01, uçak düşürülmesi 6 Nisan — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-52 (1.01.2027): m-031077 (data/devletler.js) — Ogaden Savaşı başlangıcı 13 / 23 Temmuz 1977 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-53 (1.01.2027): m-017519 (data/kronoloji_dogu_afrika.js) — Muhammed Abdullah Hasan'ın ölümü 1920-01-01, Taleh 4 Şubat 1920 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-54 (1.01.2027): m-024955 (data/devletler.js) — 1513 Dehlek anlaşması: kabul mü, ret mi — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-55 (1.01.2027): m-010897 (data/kronoloji_dogu_afrika.js) — Amhara'nın alınışı 1532 / 1533 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-56 (1.01.2027): m-011471 (data/kronoloji_dogu_afrika.js) — Emîr Nûr'un ölümü 1567 / 1568 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-57 (1.01.2027): m-016008 (data/kronoloji_dogu_afrika.js) — Baker'ın askerleri Ankole'ye girdi mi (Kabalega bozgunu anlatısıyla) — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-58 (1.01.2027): m-016289 (data/kronoloji_dogu_afrika.js) — Mutesa'nın ölümü 1884-01-02 / Ekim 1884 ve misyoner himaye antlaşması — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-59 (1.01.2027): m-016408 (data/kronoloji_cok_safrika_denetim_1029.js) — Zengibar himayesi 1 Temmuz / 4 Kasım 1890 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-60 (1.01.2027): m-028354 (data/devletler.js) — Nyamvezi-Fipa Alman idaresi 4 Kasım 1890 / paylaşım 1 Temmuz — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-61 (1.01.2027): m-016355 (data/kronoloji_dogu_afrika.js) — İngiliz Somalisi himayesi 1884 / 1887 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-62 (1.01.2027): m-026532 (data/devletler.js) — Betsimisaraka dağılması 1791 / künye 1817 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-63 (1.01.2027): m-017858 (data/kronoloji_cok_1923_1945.js) — gün 1931-01-01, kaynak Temmuz 1931 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-64 (1.01.2027): m-018599 (data/kronoloji_cok_safrika_denetim_1028.js) — yıl maddesi 1952-01-01, tutuklama Ekim 1952 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-65 (1.01.2027): m-011064 (data/kronoloji_dogu_afrika.js) — Portekiz yardımı 1541-01-01 / çıkarma 10 Nisan 1541 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-66 (1.01.2027): m-016529 (data/kronoloji_dogu_afrika.js) — "tek / pek az bağımsız Afrika devleti" ifadesinin kaynaklı biçimi; m-017753 aynı iddiayı taşıyor — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-67 (1.01.2027): m-010876 (data/kronoloji_sinir_guney_g8.js) — Ravasco'nun Zengibar ablukası 1530 / 1503 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-68 (1.01.2027): m-010891 (data/kronoloji_dogu_afrika.js) — Aksum 1531 tarihi teyitsiz (ic_not çelişkisi) — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-69 (1.01.2027): m-030348 (data/devletler.js) — ELM'in kurucusu ve yeri (Avate, Kahire) — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-70 (1.01.2027): m-028711 (data/devletler.js) — m-028712 Vitbooi'nin ölümünü savaş ilanıyla aynı güne (1904-10-03) koyuyor — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-71 (1.01.2027): m-024825 (data/devletler.js) — Rozvi/Butua kuruluşu 1494 / 1684 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-72 (1.01.2027): m-027312 (data/devletler.js) — Rozvi'nin sonu 1834 / 1840 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-73 (1.01.2027): m-028611 (data/devletler.js) — gün 1900-01-01, metin Haziran ve Eylül 1900 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-74 (1.01.2027): m-031060 (data/devletler.js) — gün 1977-01-01, başlık Nisan 1977 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-75 (1.01.2027): m-027493 (data/devletler.js) — gün 1847-01-01, kaynak Aralık 1847 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-76 (1.01.2027): m-027932 (data/devletler.js) — gün 1869-01-01, kaynak Şubat 1869 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-77 (1.01.2027): m-028017 (data/devletler.js) — gün 1873-01-01, kaynak Eylül 1873 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-78 (1.01.2027): m-028073 (data/devletler.js) — gün 1876-01-01, kaynak Mart 1876 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-79 (1.01.2027): m-029352 (data/devletler.js) — gün 1923-01-01 / 12 Eylül 1923 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-80 (1.01.2027): m-028880 (data/devletler.js) — Beyers'in ölümü 16 Kasım / 8 Aralık 1914 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-81 (1.01.2027): m-026220 (gizli künye maddesi, kong-vattara) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-82 (1.01.2027): m-026461 (gizli künye maddesi, borgu) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-83 (1.01.2027): m-028203 (gizli künye maddesi, damagaram) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-84 (1.01.2027): m-026230 (gizli künye maddesi, adar) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-85 (1.01.2027): m-031465 (gizli künye maddesi, liberya) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-86 (1.01.2027): m-031502 (gizli künye maddesi, liberya) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-87 (1.01.2027): m-028447 (gizli künye maddesi, bamum) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-88 (1.01.2027): m-028594 (gizli künye maddesi, rabih) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-89 (1.01.2027): m-028515 (gizli künye maddesi, darul-kuti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-90 (1.01.2027): m-028419 (gizli künye maddesi, zende) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-91 (1.01.2027): m-028014 (gizli künye maddesi, mangbetu) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-92 (1.01.2027): m-028387 (gizli künye maddesi, mangbetu) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-93 (1.01.2027): m-026387 (gizli künye maddesi, ovimbundu) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-94 (1.01.2027): m-028556 (gizli künye maddesi, hehe) — kaynakta akademik eser var, süzgeç gizliyor olabilir — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-95 (1.01.2027): m-028506 (gizli künye maddesi, ngoni) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-96 (1.01.2027): m-028479 (gizli künye maddesi, yao) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-97 (1.01.2027): m-028285 (gizli künye maddesi, ngonde) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-98 (1.01.2027): m-027951 (gizli künye maddesi, kazembe) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-99 (1.01.2027): m-028382 (gizli künye maddesi, yeke) — kaynakta akademik eser var, süzgeç gizliyor olabilir — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-100 (1.01.2027): m-027559 (gizli künye maddesi, kenya-kuzey-halklari) — kaynakta akademik eser var, süzgeç gizliyor olabilir — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-101 (1.01.2027): m-028204 (gizli künye maddesi, kenya-kuzey-halklari) — kaynakta akademik eser var, süzgeç gizliyor olabilir — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-102 (1.01.2027): m-027574 (gizli künye maddesi, herero) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-103 (1.01.2027): m-027753 (gizli künye maddesi, herero) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-104 (1.01.2027): m-027575 (gizli künye maddesi, nama-orlam) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-105 (1.01.2027): m-027754 (gizli künye maddesi, nama-orlam) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-106 (1.01.2027): m-027143 (gizli künye maddesi, sakalava-menabe) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-107 (1.01.2027): m-028525 (gizli künye maddesi, sakalava-menabe) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-108 (1.01.2027): m-026682 (gizli künye maddesi, betsileo) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-109 (1.01.2027): m-025640 (gizli künye maddesi, antandroy) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-110 (1.01.2027): m-028497 (gizli künye maddesi, antandroy) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-111 (1.01.2027): m-026231 (gizli künye maddesi, betsimisaraka) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-112 (1.01.2027): m-026239 (gizli künye maddesi, betsimisaraka) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-113 (1.01.2027): m-025501 (gizli künye maddesi, merina-oncesi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-114 (1.01.2027): m-028796 (gizli künye maddesi, tubu-tibesti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-115 (1.01.2027): m-025398 (gizli künye maddesi, ndongo) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-116 (1.01.2027): m-024909 (gizli künye maddesi, portekiz-mozambik) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-117 (1.01.2027): m-028551 (gizli künye maddesi, portekiz-mozambik) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-118 (1.01.2027): m-030539 (gizli künye maddesi, portekiz-mozambik) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-119 (1.01.2027): m-030661 (gizli künye maddesi, portekiz-mozambik) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-120 (1.01.2027): m-029355 (gizli künye maddesi, belcika-kongo) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-121 (1.01.2027): m-029175 (gizli künye maddesi, fransiz-ekvator-afrikasi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-122 (1.01.2027): m-029641 (gizli künye maddesi, fransiz-ekvator-afrikasi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-123 (1.01.2027): m-029642 (gizli künye maddesi, fransiz-ekvator-afrikasi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-124 (1.01.2027): m-029647 (gizli künye maddesi, fransiz-ekvator-afrikasi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-125 (1.01.2027): m-028507 (gizli künye maddesi, ingiliz-nyasaland) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-126 (1.01.2027): m-028692 (gizli künye maddesi, ingiliz-nyasaland) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-127 (1.01.2027): m-031931 (gizli künye maddesi, etiyopya-federal) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-128 (1.01.2027): m-031933 (gizli künye maddesi, eritre) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-129 (1.01.2027): m-032084 (gizli künye maddesi, eritre) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-130 (1.01.2027): m-029651 (gizli künye maddesi, somali-ingiliz-himayesi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-131 (1.01.2027): m-030701 (gizli künye maddesi, uganda) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-132 (1.01.2027): m-030727 (gizli künye maddesi, uganda) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-133 (1.01.2027): m-030575 (gizli künye maddesi, tanganika) — kaynakta akademik eser var, süzgeç gizliyor olabilir — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-134 (1.01.2027): m-031019 (gizli künye maddesi, burundi-cumhuriyeti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-135 (1.01.2027): m-031385 (gizli künye maddesi, burundi-cumhuriyeti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-136 (1.01.2027): m-031856 (gizli künye maddesi, burundi-cumhuriyeti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-137 (1.01.2027): m-026919 (gizli künye maddesi, ingiliz-mauritius) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-138 (1.01.2027): m-031718 (gizli künye maddesi, malavi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-139 (1.01.2027): m-030882 (gizli künye maddesi, zambiya) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-140 (1.01.2027): m-031345 (gizli künye maddesi, namibya-gecici-ulusal-birlik-hukumeti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-141 (1.01.2027): m-031432 (gizli künye maddesi, namibya-gecici-ulusal-birlik-hukumeti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-142 (1.01.2027): m-028306 (gizli künye maddesi, ingiliz-gambiya) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-143 (1.01.2027): m-030873 (gizli künye maddesi, kamerun) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-144 (1.01.2027): m-030491 (gizli künye maddesi, ingiliz-kamerun) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-145 (1.01.2027): m-030691 (gizli künye maddesi, orta-afrika-cumhuriyeti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-146 (1.01.2027): m-031235 (gizli künye maddesi, orta-afrika-cumhuriyeti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-147 (1.01.2027): m-032095 (gizli künye maddesi, orta-afrika-cumhuriyeti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-148 (1.01.2027): m-032223 (gizli künye maddesi, orta-afrika-cumhuriyeti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-149 (1.01.2027): m-030601 (gizli künye maddesi, kongo-brazzaville) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-150 (1.01.2027): m-030774 (gizli künye maddesi, kongo-brazzaville) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-151 (1.01.2027): m-031067 (gizli künye maddesi, kongo-brazzaville) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-152 (1.01.2027): m-031124 (gizli künye maddesi, kongo-brazzaville) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-153 (1.01.2027): m-031918 (gizli künye maddesi, kongo-brazzaville) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-154 (1.01.2027): m-030641 (gizli künye maddesi, gabon) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-155 (1.01.2027): m-030642 (gizli künye maddesi, gabon) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-156 (1.01.2027): m-030755 (gizli künye maddesi, gabon) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-157 (1.01.2027): m-032196 (gizli künye maddesi, gabon) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-158 (1.01.2027): m-031151 (gizli künye maddesi, ekvator-ginesi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-159 (1.01.2027): m-029396 (gizli künye maddesi, italyan-somali) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-160 (1.01.2027): m-028390 (gizli künye maddesi, fransiz-somali) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-161 (1.01.2027): m-029169 (gizli künye maddesi, dervis-devleti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-162 (1.01.2027): m-028288 (gizli künye maddesi, alman-dogu-afrikasi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-163 (1.01.2027): m-028289 (gizli künye maddesi, gambiya-kolonisi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-164 (1.01.2027): m-028736 (gizli künye maddesi, natal-kolonisi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-165 (1.01.2027): m-028019 (gizli künye maddesi, fante) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-166 (1.01.2027): m-030871 (gizli künye maddesi, madagaskar) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-167 (1.01.2027): m-030958 (gizli künye maddesi, madagaskar) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-168 (1.01.2027): m-030974 (gizli künye maddesi, madagaskar) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-169 (1.01.2027): m-943203 — gun «teyitsiz» dediği hâlde t=1421-04-28 — kayıt içi okuma — denenmedi
+- [ ] B-DUZELT-AFRIKA-METIN-0101-170 (1.01.2027): m-016390 — Derviş hareketi görünür maddede 1889, gizli eşinde 1899 — kayıt içi okuma — denenmedi

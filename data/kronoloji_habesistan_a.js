@@ -135,7 +135,7 @@ window.KRONOLOJI_HABESISTAN_A = [
   ic_not:"Gün EB1911 'Abyssinia'da, 'Menelek II.' 'May 1897' ile uyumlu (iki madde, bağımsız değil)." },
 { taraflar: ["habesistan"], kimlik:"m-039165","toprak":true,  t:"1902-05-15", b:"İngiltere-Habeşistan antlaşması: Sudan sınırı ve Nil sularına dokunmama", tur:"antlasma", onem:3, dunya:3, kapsam:"dis",
   etiket:["diplomasi","britanya","nil"],
-  d:"15 Mayıs 1902'de Habeşistan ile İngiltere Sudan-Habeşistan sınırını belirleyen antlaşmayı imzaladı; Menelik Tana Gölü, Mavi Nil ve Sobat sularını Nil sulamasını bozacak şekilde engellememeyi ve istenirse Sudan-Uganda demiryolu için imtiyaz vermeyi kabul etti. Aynı gün İtalya-Habeşistan-İngiltere üçlü anlaşması Kanama bölgesini Eritre'ye bıraktı.",
+  d:"15 Mayıs 1902'de Habeşistan ile İngiltere Sudan-Habeşistan sınırını belirleyen antlaşmayı imzaladı; Menelik Tana Gölü, Mavi Nil ve Sobat sularını Nil sulamasını bozacak şekilde engellememeyi ve istenirse Sudan-Uganda demiryolu için imtiyaz vermeyi kabul etti. Aynı gün İtalya-Habeşistan-İngiltere üçlü anlaşması Kunama bölgesini Eritre'ye bıraktı.",
   kaynak:"1911 Encyclopaedia Britannica, 'Abyssinia' (en.wikisource.org), History §25: \"a treaty was concluded on the 15th of May 1902 between England and Abyssinia for the delimitation of the Sudan-Abyssinian frontier\"; 'Eritrea': \"tripartite agreement between Italy, Abyssinia and Great Britain, dated the 15th of May 1902... Kanama\"",
   ic_not:"Gün iki ayrı EB1911 maddesinde aynı (bağımsız değil; yine de iç tutarlı)." },
 { taraflar: ["habesistan"], kimlik:"m-039180","toprak":true,  t:"1908-05-16", b:"Habeş-Eritre sınırını Afar bölgesinde belirleyen sözleşme", tur:"antlasma", onem:2, dunya:2, kapsam:"dis",

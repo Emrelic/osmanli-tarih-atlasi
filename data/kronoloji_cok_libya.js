@@ -42,7 +42,7 @@
 
 window.KRONOLOJI_COK_LIBYA = [
 
-{ kimlik:"m-943179","toprak":true,  t:"1350-01-01", b:"Kanem'in Fizan'daki denetimine ilişkin son tanıklık (yaklaşık yıl)", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"ic",
+{ kimlik:"m-943179","toprak":true,  t:"1350-01-01", b:"Kanem'in Fizan'daki denetimine ilişkin son tanıklık", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyasi","konu-siyasi"], yer_id:"Zilla (Zella)", devlet:"kanem-bornu", taraflar:["kanem-bornu"],
   d:"On dördüncü yüzyıl ortasında el-Ömerî, Kanem ülkesinin Mısır yönünde Fizan'ın kuzeydoğusundaki Zella'da başladığını yazdı. Bu tarihten sonra Kanem'in Fizan'ı denetlediğini gösteren tanık yoktur; bölgede bağımsız devletler vardı.",
   kaynak:"UNESCO General History of Africa IV (1984), D. Lange, «The kingdoms and peoples of Chad», s. 251-252 (tam metin okundu) · B. G. Martin, JAH 10 (1969), yayıncı özeti (bağımsız devletler)",
