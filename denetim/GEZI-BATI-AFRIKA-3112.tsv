@@ -1,0 +1,9 @@
+obek	kimlik	anahtar	derece	bulgu
+1	gambiya-mandinka	1281-01-01#1	kesin	Madde 1281 için "Mali'nin çözülmesiyle bağımsızlaştılar" diyor, oysa o tarihte Mali çözülmemişti (devletler.js ic_not_f de f=1281'in epok damgası olduğunu ve bu ifadeyi desteklemediğini beyan ediyor); hata madde metninde.
+1	eve-notse	1884-07-05#1	kuşku	Harita Keta'yı 1884'te Alman Togolandı içinde gösteriyor, veri ise 1874-1957 İngiltere diyor (nokta 29.12'de eklendi; sonraki koşuda düzelmeli).
+1	eve-notse	1884-07-05#1	kuşku	Madde himayenin ilanını anlatıyor, harita ilk günde Sokodé'ye kadar bütün iç bölgeyi Alman gösteriyor (veride f = künye f beyanlı yaklaşıklık).
+1	eve-notse	1700-01-01#1	kuşku	Maddenin konusu dışında: 1700'de Gana güneydoğusunun iç kesimi (Volta çevresi) geniş biçimde Hollanda boyalı; o devirde Avrupa varlığı kıyı kalelerinden ibaretti (olasılıkla noktasız bölge emilmesi).
+1	hausa-sehir-devletleri	1804-06-21#1	kamera	Madde Tabkin Kwatto'daki Gobir yenilgisini anlatıyor, kamera Kano'da (odak_yer "Kano"); Sokoto/Gobir sahası kadrajın batı kıyısında kalıyor.
+1	hausa-sehir-devletleri	1808-01-01#1	kamera	Madde Gobir başşehri Alkalava'nın düşüşünü anlatıyor, kamera Kano'da (odak_yer "Kano") ve Alkalava haritada işaretli değil.
+1	hausa-sehir-devletleri	1808-01-01#1	kuşku	Alkalava'nın yaklaşık yeri (Sokoto'nun kuzeydoğusu) 1808 sonrasında da Adar Hausa Sahası boyalı görünüyor, fethin toprak değişimi orada okunmuyor (nokta yok; koordinat tahminî).
+1	birom-plato	1903-01-01#1	kuşku	Maddenin konusu dışında: Bauchi 1903-01-01'de hâlâ Sokoto boyalı, veri 1902-02-16'dan beri İngiltere diyor (veri 30.12'de düzeltildi; sonraki koşuda düzelmeli).
