@@ -1606,8 +1606,8 @@ function _dIsciIste(is, kol, istek) {
 // kütüphane index.html'in yüklediği aynı adresten gelir. İşçi kurulamazsa
 // renkler ham kalır: ana iş parçacığında kesmek donmayı geri getirirdi.
 var _D_ISCI_SINIR_MS = 10000, _D_SONDA_MS = 1000, _D_CAKISMA_BEKLE_MS = 20000;
-var _dTelefon = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);   // bellek dar: işçi başına gövde kopyası
-var _D_ISCI_SAYISI = Math.max(1, Math.min(_dTelefon ? 2 : navigator.deviceMemory <= 4 ? 3 : 6, (navigator.hardwareConcurrency || 4) - 2));
+var _dTelefon = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);   // bellek dar: işçi başına gövde kopyası; belleğini söylemeyen tarayıcı (Safari, Firefox) da dar sayılır
+var _D_ISCI_SAYISI = Math.max(1, Math.min(_dTelefon ? 2 : navigator.deviceMemory > 4 ? 6 : 3, (navigator.hardwareConcurrency || 4) - 2));
 var _dIsciler = [], _dIsciSira = [], _dIsciNo = 0, _dIsciBosZaman = 0;   // işçi: {w, kosan}
 function _dIsciBosalt() {                      // boşta kalan işçiler belleği tutmasın (biri kalır)
   if (_dYaslaIsi) return;
