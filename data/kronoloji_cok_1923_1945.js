@@ -208,7 +208,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[32.71, 36.57],
   d:"Cebelidürûz'da Sultan Atraş önderliğinde başlayan isyan Fransız mandasına karşı Suriye geneline yayıldı ve ancak 1927 baharında büyük askerî takviyelerle bastırıldı.",
   kaynak:"TDV İslâm Ansiklopedisi 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"Ancak Sultan Atraş liderliğinde Temmuz 1925’te Cebelidürûz’da başlayan isyan sonunda Fransızlar mağlûp oldu.\" ; \"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baharına kadar sürdü.\"",
-  ic_not_d:"Ay kaynakta (Temmuz), gün yok → 1925-01-01. TDV cümlesi 'Fransızlar mağlûp oldu' diyor, sonraki cümle isyanın 1927'de bastırıldığını söylüyor — TDV'nin kendi içindeki gerilim (ilk evre / sonuç), bildirildi." },
+  ic_not_d:"Ay kaynakta (Temmuz), gün yok → 1925-01-01. TDV cümlesi 'Fransızlar mağlûp oldu' diyor, sonraki cümle isyanın 1927'de bastırıldığını söylüyor — TDV'nin kendi içindeki gerilim (ilk evre / sonuç), bildirildi. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1925-07-01" },
 
 { kimlik:"m-017784","toprak":true,  t: "1925-03-27",
   b:"İmam Yahyâ Hudeyde'yi ele geçirdi",
@@ -444,7 +444,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[41.33, 19.82],
   d:"Kuzeydeki bir ayaklanmanın baskısıyla Zogu İtalya ile Birinci Tiran Antlaşması'nı imzaladı; antlaşma Zogu'nun iktidarını ve Arnavutluk sınırlarını fiilen İtalyan güvencesine bağladı. Kasım 1927'de İkinci Tiran Antlaşması ile savunma ittifakı kuruldu.",
   kaynak:"LoC Albania 28.htm : \"Zogu resisted until an uprising in the northern mountains pressured the Albanian leader to conclude the First Treaty of Tiranë with the Italians in November 1926.\" · Columbia Encyclopedia 'Zog' https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/zog (özet)",
-  ic_not_d:"GÜN BULUNAMADI (Kasım 1926) — YYYY-01-01 kuralı." },
+  ic_not_d:"GÜN BULUNAMADI (Kasım 1926) — YYYY-01-01 kuralı. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1926-11-01" },
 
 { kimlik:"m-017802","toprak":true,  t:"1926-02-01", ic_not_t:"LAB-3112: t 1926-01-01 → 1926-02-01; dayanak: 1926 yılı Şubat ayında Cağbûb’u", kesinlik:"ay",
   b:"İtalyanlar Senûsî merkezi Cağbûb'u ele geçirdi",
@@ -459,7 +459,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[29.74, 24.52],
   d:"Faşist İtalya'nın Libya'daki yeniden fetih harekâtında Senûsiyye'nin kutsal merkezlerinden Cağbûb İtalyan kuvvetlerince alındı. Senûsî direnişi Berka'nın iç kesimine ve Kufra'ya çekildi.",
   kaynak:"TDV İslâm Ansiklopedisi 'SENÛSİYYE' https://islamansiklopedisi.org.tr/senusiyye : \"iktidarı ele geçiren faşist idare 1926 yılı Şubat ayında Cağbûb’u, 1931 yılı Ocak ayında Kufra’yı ele geçirdi.\"",
-  ic_not_d:"Kaynak yalnız AY veriyor (Şubat 1926); kural gereği t=1926-01-01. ÇELİŞKİ (TDV içi): 'BERKA' maddesi \"Senûsî merkezlerinden Cağbûb ve Câlû’yu 1927’de işgal ettiler\" [TDV: berka] der." },
+  ic_not_d:"Kaynak yalnız AY veriyor (Şubat 1926); kural gereği t=1926-01-01. ÇELİŞKİ (TDV içi): 'BERKA' maddesi \"Senûsî merkezlerinden Cağbûb ve Câlû’yu 1927’de işgal ettiler\" [TDV: berka] der. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1926-02-01" },
 
 { kimlik:"m-017803","toprak":false,  t:"1926-01-01",
   b:"Yemen İtalya ile dostluk ve ticaret antlaşması imzaladı",
@@ -709,7 +709,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Arnavutluk': \"üç yıl sonra ise kral ilân edildi (Eylül 1928)\" · LoC Albania 29.htm : \"A new constituent assembly amended the constitution, making Albania a kingdom and transforming Zogu into Zog I\"",
   ic_not_d:"Gün 1 Eylül 1928 (Britannica «Zog I»; FRUS 1928 v.I d705) — kron-balkan 28 Eki 2026. Eski not: Ay çelişkisi: TDV Eylül, LoC kronoloji tablosu (4.htm) 'August' (meclisin dağılması ve krallık ilânı aynı cümlede). TDV esas alındı. Künyede 'Prenslik' adı bu tarihten sonra 'Krallık'tır — künye adı sorusu koordinatöre." },
 
-{ kimlik:"m-017822","toprak":true,  t:"1928-06-01", ic_not_t:"LAB-3112: t 1928-01-01 → 1928-06-01; dayanak: Pekin Haziran 1928'de alındı", kesinlik:"ay",
+{ kimlik:"m-017822","toprak":true,  t:"1928-06-08", ic_not_kaynak:"LAB-3112b: önceki dayanak: Encyclopedia.com 'Northern Expedition' (The Columbia Encyclopedia, 6th ed.) https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/northern-expedition : Pekin Haziran 1928'de alındı, millî hükûmet Nanjing'e taşındı (özet)", ic_not_t:"LAB-3112: t 1928-01-01 → 1928-06-01; dayanak: Pekin Haziran 1928'de alındı · LAB-3112b (yeniden sınama): t 1928-06-01 → 1928-06-08; kaynak Pekin'in alınış gününü verir; komutan Yen Hsi-shan 11 Haziran'da geldi", kesinlik:"gun",
   b:"Milliyetçiler Pekin'i aldı; başkent Nanking'e taşındı, Kuzey Seferi tamamlandı",
   tur:"toprak-kazanc",
   onem:4,
@@ -717,12 +717,12 @@ window.KRONOLOJI_COK_1923_1945 = [
   kapsam:"ic",
   etiket:["toprak-kazanc", "konu-askeri"],
   taraflar:["cin-cumhuriyeti"],
-  gun:"Haziran 1928 (gün bilinmiyor) — Columbia Encyclopedia",
+  gun:"8 Haziran 1928",
   yer:"Pekin", yer_id:"Pekin (Hanbalık)",
   yer_kon:[39.9, 116.4],
   d:"Guomindang orduları Pekin'i ele geçirdi ve millî hükûmet Nanking'e taşındı. Böylece Çin'in büyük bölümü Milliyetçi yönetim altında birleşti.",
-  kaynak:"Encyclopedia.com 'Northern Expedition' (The Columbia Encyclopedia, 6th ed.) https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/northern-expedition : Pekin Haziran 1928'de alındı, millî hükûmet Nanjing'e taşındı (özet)",
-  ic_not_d:"Kaynak yalnız AY veriyor (Haziran 1928); gün bulunamadı, kural gereği t YYYY-01-01. Haziran günü akademik kaynakla ölçülürse düzeltilmeli — senkron sırası bu yüzden yanlış olabilir." },
+  kaynak:"Foreign Relations of the United States 1928, c. II, belge 100, https://history.state.gov/historicaldocuments/frus1928v02/d100 — «On June 8th General Pao and his protective force left Peking … and immediately afterwards the first Shansi troops came in» (okundu 31.12.2026)",
+  ic_not_d:"Kaynak yalnız AY veriyor (Haziran 1928); gün bulunamadı, kural gereği t YYYY-01-01. Haziran günü akademik kaynakla ölçülürse düzeltilmeli — senkron sırası bu yüzden yanlış olabilir. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1928-06-08" },
 
 
 
@@ -1498,7 +1498,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[34.53, 69.17],
   d:"Nâdir Şah şahsî bir düşmanı tarafından öldürüldü; kardeşlerinin desteğiyle oğlu Zâhir Şah kargaşa çıkmadan tahta geçti ve 1973'e kadar hüküm sürdü.",
   kaynak:"TDV İslâm Ansiklopedisi 'AFGANİSTAN' https://islamansiklopedisi.org.tr/afganistan : \"Kasım 1933’te şahsî bir düşmanı tarafından öldürülen Nâdir Şah’ın yerine, ülkede kargaşalık çıkmasına fırsat vermeyen kardeşlerinin desteğiyle, oğlu Zâhir Şah geçti.\"",
-  ic_not_d:"Ay kaynakta (Kasım), gün hiçbir açılan kaynakta yok (LOC yalnız '1933'); ay biçimi yasak → 1933-01-01. Gün bulunursa düzeltilmeli; 01-01 kaydı Sâdâbâd/1931 sıralamasını bozmaz ama yıl içi sıralama yanlış." },
+  ic_not_d:"Ay kaynakta (Kasım), gün hiçbir açılan kaynakta yok (LOC yalnız '1933'); ay biçimi yasak → 1933-01-01. Gün bulunursa düzeltilmeli; 01-01 kaydı Sâdâbâd/1931 sıralamasını bozmaz ama yıl içi sıralama yanlış. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1933-11-01" },
 
 { kimlik:"m-017886","toprak":true,  t:"1933-01-01",
   b:"Cimma Sultanlığı'nın özerkliği sona erdi, bölge Habeş valilerine bağlandı",
@@ -1558,7 +1558,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[29.65, 91.12],
   d:"Tibet'i fiilen bağımsız yöneten 13. Dalai Lama Thubten Gyatso Aralık 1933'te öldü. 1934'te Reting Manastırı'nın enkarne laması Reting Rinpoçe naip atandı ve yeni Dalai Lama bulunana dek yönetimi üstlendi.",
   kaynak:"Pitt Rivers Museum (Oxford), The Tibet Album, 'Reting Rinpoche Biography' https://tibet.prm.ox.ac.uk/biography_291.html : \"In 1934 after the death of the Dalai Lama he was appointed Regent.\" · Office of His Holiness the Dalai Lama, 'Chronology of Events' https://www.dalailama.com/the-dalai-lama/events-and-awards/chronology-of-events (özet: 13. Dalai Lama Aralık 1933'te öldü) · PRM '13th Dalai Lama Biography' https://tibet.prm.ox.ac.uk/biography_336.html (ölüm yılı 1933)",
-  ic_not_d:"HASSASİYET: ay (Aralık) biliniyor, gün yalnız arama özetlerinde (17 Aralık 1933) — açılan sayfada yok. Kural gereği t=1933-01-01. Naip ataması 1934 (gün yok) aynı maddede." },
+  ic_not_d:"HASSASİYET: ay (Aralık) biliniyor, gün yalnız arama özetlerinde (17 Aralık 1933) — açılan sayfada yok. Kural gereği t=1933-01-01. Naip ataması 1934 (gün yok) aynı maddede. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1933-12-01" },
 
 { kimlik:"m-017890","toprak":false,  t:"1933-01-02",
   b:"ABD deniz piyadeleri Nikaragua'dan çekildi",
@@ -2989,7 +2989,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[29.37, 47.98],
   d:"Ekonomik buhran ve Suudi ambargosu ortasında tüccarlar yeni petrol gelirlerinin hânedan tekelinde kalmaması için reform istedi; Haziran'da yasama meclisi seçimi yaptılar. Meclis altı ay yönetimde kaldıktan sonra emir ve kabile destekçilerince dağıtıldı.",
   kaynak:"Library of Congress Country Studies 'Persian Gulf States — Kuwait: Government and Politics' http://countrystudies.us/persian-gulf-states/26.htm (özet: 'In 1938 a rebellion, known locally as the Majlis Movement, developed' … 'In June the merchants … holding elections for a legislative assembly' … 'ruled for six months')",
-  ic_not_d:"Ay kaynakta (Haziran), gün yok → 1938-01-01. Dağıtılma günü bulunamadı." },
+  ic_not_d:"Ay kaynakta (Haziran), gün yok → 1938-01-01. Dağıtılma günü bulunamadı. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1938-06-01" },
 
 { kimlik:"m-018002","toprak":false,  t:"1938-01-01",
   b:"Dammam 7 numaralı kuyuda ticarî petrol üretimi başladı",
@@ -4447,7 +4447,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[10.44, 45.01],
   d:"Aden'den düzenlenen İngiliz harekâtı kuzey Somali'yi yeniden işgal etti; buradan bütün bölgeyi İtalya'dan almaya yönelik hızlı taarruz sürdü.",
   kaynak:"Glenn S. Hamilton, 'Italy Invades British Somaliland', EBSCO Research Starters https://www.ebsco.com/research-starters/history/italy-invades-british-somaliland (özet: Mart 1941 Aden'den geri alma seferi) · LoC Country Study Somalia 12.htm http://countrystudies.us/somalia/12.htm (özet: Mart 1941 İngiliz karşı saldırısı kuzey Somali'yi yeniden işgal etti)",
-  ic_not_d:"Kaynak yalnız AY veriyor (Mart 1941); kural gereği t=1941-01-01 — sıralamada 20 Ocak ve Keren maddelerinden ÖNCE görünür, editör dikkat." },
+  ic_not_d:"Kaynak yalnız AY veriyor (Mart 1941); kural gereği t=1941-01-01 — sıralamada 20 Ocak ve Keren maddelerinden ÖNCE görünür, editör dikkat. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1941-03-01" },
 
 { kimlik:"m-018146","toprak":true,  t:"1941-01-01",
   b:"Macaristan Bačka ve Baranja'yı ilhak etti",
@@ -5632,7 +5632,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[30.04, 31.24],
   d:"Roosevelt, Churchill ve Çan Kay-şek Kahire'de buluştu. Japonya'nın 1914'ten beri aldığı Pasifik adalarından çıkarılması, Mançurya, Tayvan ve Peskadorlar'ın Çin Cumhuriyeti'ne iadesi ve Kore'nin zamanla bağımsız olması kararlaştırıldı.",
   kaynak:"Avalon Project 'Cairo Conference 1943' https://avalon.law.yale.edu/wwii/cairo.asp : 'November, 1943'; Mançurya, Formoza ve Peskadorlar Çin Cumhuriyeti'ne iade edilecek (özet); OH Milestones 'Wartime Conferences' https://history.state.gov/milestones/1937-1945/war-time-conferences : Kasım 1943'te Mısır'da Çan Kay-şek ile görüşme (özet)",
-  ic_not_d:"Bildirinin yayın günü (yaygın: 1 Aralık 1943) açılan kaynaklarda yok. Kural gereği t YYYY-01-01; gün ölçülürse düzeltilmeli." },
+  ic_not_d:"Bildirinin yayın günü (yaygın: 1 Aralık 1943) açılan kaynaklarda yok. Kural gereği t YYYY-01-01; gün ölçülürse düzeltilmeli. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1943-11-01" },
 
 { kimlik:"m-018266","toprak":false,  t:"1943-01-01",
   b:"Wang Jingwei'nin Nanking hükûmeti ABD ve İngiltere'ye savaş ilan etti",

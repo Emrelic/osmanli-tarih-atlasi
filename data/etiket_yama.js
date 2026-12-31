@@ -4625,7 +4625,7 @@ window.ETIKET_YAMA = {
     ]
    },
    {
-    "t": "1489-01-01",
+    "t": "1489-03-01",
     "b": "Yoshimasa, Ginkaku-ji'yi (Gümüş Köşk) inşa ettirdi",
     "kume": "YAB",
     "etiket_ekle": [

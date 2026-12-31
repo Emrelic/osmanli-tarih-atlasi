@@ -294,12 +294,12 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"II. Joseph'in merkezîleştirici ve kilise karşıtı reformlarına karşı Van der Noot ve Vonck önderliğinde Brabant halkı 24 Ekim 1789'da Hoogstraten'de yayımlanan Brabant Halkı Manifestosu'yla ayaklandı (27 Ekim'de Turnhout alındı); Aralık'a dek Avusturya garnizonları şehirlerden atıldı ve Ocak 1790'da Belçika Birleşik Eyaletleri kuruldu.",
   kaynak:"nl.wikipedia «Brabantse Omwenteling» (Manifest van het Brabantse Volk 24 Ekim 1789 Hoogstraten; Turnhout 27 Ekim 1789); Britannica «Brabant Revolution» · ikincil kaynak, akademik teyit bekler" },
 
-{ kimlik:"m-014125","toprak":true,  t:"1790-01-11", b:"Belçika Birleşik Eyaletleri kuruldu", tur:"kurulus",
+{ kimlik:"m-014125","toprak":true,  t:"1790-01-11", ic_not_kaynak:"LAB-3112b: önceki dayanak: Britannica «Brabant Revolution»; Wikipedia «United Belgian States» · ikincil kaynak", b:"Belçika Birleşik Eyaletleri kuruldu", tur:"kurulus",
   onem:3, dunya:2, kapsam:"dis", etiket:["kurulus","konu-siyasi","benelux"],
   devlet:"avusturya-hollandasi", devletler:["avusturya-hollandasi"], yer_id:"Brüksel",
   gun:"11 Ocak 1790",
   ic_not_ham_d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi; atlasta ayrı künyesi yoktur.", d:"11 Ocak 1790'da Brabant, Flandre, Hainaut, Namur ve öteki eyaletlerin delegeleri Brüksel'de Belçika Birleşik Eyaletleri (États-Belgiques-Unis) konfederasyonunu ilan etti. Devlet Aralık 1790'da Avusturya'nın yeniden fethiyle sona erdi.",
-  kaynak:"Britannica «Brabant Revolution»; Wikipedia «United Belgian States» · ikincil kaynak" },
+  kaynak:"Traité d'union des États-Belgiques-Unis, Brüksel 11 Ocak 1790 (birincil belge, Moniteur neşri, fr.wikisource.org) ; Institut Destrée, «Proclamation de la république fédérale des États-Belgiques-Unis», https://connaitrelawallonie.wallonie.be/histoire/timeline/11-janvier-1790-proclamation-de-la-republique-federale-des-etats-belgiques-unis" },
 
 { kimlik:"m-014240","toprak":true,  t:"1794-06-26", odak_yer: ["Namur"], b:"Fleurus Muharebesi — Avusturya Alçak Ülkeleri Fransız işgaline girdi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],

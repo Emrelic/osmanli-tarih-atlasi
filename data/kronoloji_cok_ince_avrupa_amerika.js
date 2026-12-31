@@ -65,7 +65,7 @@ window.KRONOLOJI_COK_INCE_AVRUPA_AMERIKA = [
     gun:"Mayıs 1328 (gün bilinmiyor)", yer:"Northampton", kisiler:"Robert I (Bruce) · III. Edward",
     d:"Aralık 1327'de açılan müzakereler Northampton Antlaşması'yla sonuçlandı. İskoçlar I. Edward'ın ölümünden beri uğruna savaştıkları her şeyi elde etti: bağımsız bir halk, krallarının bağımsız bir hükümdar olduğu tanındı; eşitlik güvencesi olarak III. Edward'ın kız kardeşi Joanna, Bruce'un veliahdıyla evlenecekti.",
     kaynak:"Hume Brown, History of Scotland I (1902), s. 167 — «resulted in the Treaty of Northampton in May, 1328 … They were recognized as an independent people, and their king as an independent sovereign»",
-    ic_not_t:"Kaynak 'May, 1328' der, gün vermez ⇒ YYYY-01-01. · LAB-3112: t 1328-01-01 → 1328-05-01; dayanak: in May, 1328",
+    ic_not_t:"Kaynak 'May, 1328' der, gün vermez ⇒ YYYY-01-01. · LAB-3112: t 1328-01-01 → 1328-05-01; dayanak: in May, 1328 · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1328-05-01",
     odak_kimlik:"iskocya",
     taraflar:["iskocya"], etiket:["konu-siyasi"] },
   { kimlik:"m-008215","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", odak_yer:["Edinburg","Newcastle"], t:"1333-07-19", k:"askeri",tur:"askeri", b:"Halidon Hill bozgunu: Naip Archibald Douglas ve altı kont öldü, İskoçya Balliol-Edward'a açıldı",
