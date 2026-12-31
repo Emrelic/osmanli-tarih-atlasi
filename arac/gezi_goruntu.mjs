@@ -93,8 +93,10 @@ for (let i = 0; i < L.length; i++) {
     const surer=()=>(typeof _atlama!=='undefined'&&!!_atlama)||(typeof _dYaslaIsi!=='undefined'&&!!_dYaslaIsi);
     const yb=Date.now();let bos=Date.now();while(Date.now()-bos<1200&&Date.now()-yb<90000){await new Promise(r=>setTimeout(r,150));if(surer())bos=Date.now();}
     const ham=surer(),yas=' · '+(ham?'HAM (yaslama 90 sn içinde bitmedi)':'yaslandı '+Math.round((Date.now()-yb)/1000)+' sn');if(!ham)await new Promise(r=>setTimeout(r,700));
+    let bosta=false;for(let k=0;k<3&&!bosta;k++){bosta=await new Promise(r=>{let b=false;const t=setTimeout(()=>{if(!b){b=true;r(false)}},15000);harita.once('idle',()=>{if(!b){b=true;clearTimeout(t);r(true)}});harita.triggerRepaint();});}
+    if(bosta){await new Promise(r=>setTimeout(r,400));await new Promise(r=>{const t=setTimeout(r,8000);harita.once('idle',()=>{clearTimeout(t);r()});harita.triggerRepaint();});}
     document.getElementById('gz-yazi').textContent=(ham?'HAM · ':'')+${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
-    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz)+yas;})()`;
+    const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz)+yas+(bosta?'':' · BOYA BEKLIYOR (cizim 45 sn icinde bitmedi)');})()`;
   // Yeni Chrome'un ilk karesi açılıştaki boyayla çıkıyordu (30.12.2026): madde bir kez kurulur, başka güne gidilip geri dönülür.
   if (i % TAZELE === 0) { await js(ifade); await js("(async()=>{tarihAyarla(gunIdx('1700-01-01'));await new Promise(r=>setTimeout(r,3500));return 1})()"); }
   const z = await js(ifade);
