@@ -2964,3 +2964,6 @@ ADB 6 «Ernst»: 26 Ağustos 1485 · Sächsische Biografie (Thieme 2004): 9 Kas�
 
 ## Ç-AMASYA-1393 — Amasya'nın Osmanlı'ya katılışı (31 Aralık 2026, DUZELT-LISTELER-3112)
 TDV «Bayezid I»: 1393 · TDV «Amasya»: 1398 · Zachariadou, OTAM 30 (2011): Bayezid-Burhâneddin çatışması 1391, 1392 ya da 1393. Koordinatör kararı: mevcut 1393 kalır. AÇIK.
+
+## Ç-TORO-1830 — Toro Krallığı'nın Bunyoro'dan ayrılışı (31 Aralık 2026, DUZELT-AFRIKA-3112)
+TDV «uganda»: 1822 (kayıttaki alıntı; sayfa 403, açılamadı) · H. Behrend, Resurrecting Cannibals (James Currey 2011), s. 17-26: 1830 dolayları (bölüm özeti görüldü). Koordinatör kararı: 1830 (yaklaşık, yıl) kalır; m-014905, Toro künyesi ve Fort Portal zinciri birlikte. AÇIK.

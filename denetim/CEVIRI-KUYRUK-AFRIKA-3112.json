@@ -204,7 +204,7 @@
   {
    "kimlik": "m-027759",
    "dosya": "data/devletler.js",
-   "t": "1862-03-31",
+   "t": "1862-03-17",
    "eski_t": "1862-01-01",
    "alanlar": []
   },
@@ -619,7 +619,10 @@
    "dosya": "data/devletler.js",
    "t": "1958-10-04",
    "eski_t": "1958-10-05",
-   "alanlar": []
+   "alanlar": [
+    "b"
+   ],
+   "b": "4 Ekim 1958 Anayasası: AOF toprakları Fransız Topluluğu içinde özerk cumhuriyetlere dönüştü, federasyon hukuken sona erdi (Gine bağımsızlığı seçmişti)."
   },
   {
    "kimlik": "m-028627",
@@ -629,7 +632,7 @@
    "alanlar": [
     "b"
    ],
-   "b": "Aşanti ilhak edildi"
+   "b": "Aşanti'nin ilhak emri çıkarıldı"
   },
   {
    "kimlik": "m-029513",
@@ -1462,6 +1465,18 @@
    "kalan": "m-007870"
   },
   {
+   "kimlik": "m-014905",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1830-01-01",
+   "eski_t": "1822-01-01",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "d": "Omukama Kyebambe'nin oğlu Prens Kaboyo, 1830 dolaylarında kendi sorumluluğundaki bölgede Toro Krallığı'nı kurarak Bunyoro'dan ayrıldı. Büyük Göller bölgesinin en büyük krallığı olan Bunyoro'nun parçalanması, Buganda'nın yükselişinin önünü açtı.",
+   "gun": "1830 dolayları"
+  },
+  {
    "kimlik": "m-039137",
    "dosya": "data/kronoloji_habesistan_a.js",
    "t": "1887-01-26",
@@ -1665,11 +1680,14 @@
   {
    "kimlik": "m-010864",
    "dosya": "data/kronoloji_sinir_guney_g8.js",
-   "t": "1529-03-09",
+   "t": "1529-01-01",
+   "eski_t": "1529-03-09",
    "alanlar": [
-    "d"
+    "d",
+    "gun"
    ],
-   "d": "Ahmed el-Mücâhid (Ahmed Gran, İmam Ahmed b. İbrahim el-Gazi) önderliğindeki Adal ordusu, İmparator Lebna Dengel'in seferber ettiği kalabalık Habeş ordusunu Şimbra Kure'de yendi; bu zaferle başlayan istila 1543'e kadar imparatorluğun büyük bölümünü Adal'ın eline geçirecekti."
+   "d": "Ahmed el-Mücâhid (Ahmed Gran, İmam Ahmed b. İbrahim el-Gazi) önderliğindeki Adal ordusu, İmparator Lebna Dengel'in seferber ettiği kalabalık Habeş ordusunu Şimbra Kure'de yendi; bu zaferle başlayan istila 1543'e kadar imparatorluğun büyük bölümünü Adal'ın eline geçirecekti.",
+   "gun": "Mart 1529 (kaynak 7 veya 9 Mart der)"
   },
   {
    "kimlik": "m-011097",

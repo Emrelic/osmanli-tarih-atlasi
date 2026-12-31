@@ -926,7 +926,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "yayin_adayi": false,
  "baslik": "Şimbra Kure 1529: Ahmed Gran Habeş soylu ordusunu nasıl yok etti?",
  "olay": [
-  "1529-03-09|Şimbra Kure"
+  "1529-01-01|Ahmed Gran'ın Şimbra Kure zaferiyle Adal'ın Habeşistan istilası başladı"
  ],
  "kisa": "Mart 1529'da Şimbra Kure'de Adal'ın Ahmed Gran'ı daha büyük Habeş ordusunu yenip Lebna Dengel'i kendi ülkesinde kaçak bıraktı.",
  "metin": "■ NE ZAMAN / NEREDE — 7 Mart 1529 (EBSCO; atlas 9 Mart), Şimbra Kure, Şeva platosu, Habeş İmparatorluğu; meydan muharebesi.\n\n■ TARAFLAR — Adal Sultanlığı (Ahmed Gran) ↔ Hristiyan Habeş İmparatorluğu.\n\n■ KOMUTANLAR — Ahmed Gran (Ahmad ibn Ibrahim al-Ghazi) ↔ İmparator Lebna Dengel.\n\n■ KUVVET VE KAYIP — Gran'ın ordusu daha küçük, Dengel 'çok daha büyük' ordu; kaynakta kesin sayı yok. Gran tarafı >5.000 kayıp; Hristiyan kayıp sayısı yok ama askerî-siyasi seçkinlerin çoğu yok edildi.\n\n■ SEBEP — Gran 1527'de cihat ilan edip Yifat, Dawaro, Fatagar, Hadiyya ve Bali'yi aldı; Dengel sınırda karşılamadı.\n\n■ SEYİR — Dengel Şeva'ya kadar bekledi; bir dizi çarpışma Şimbra Kure'de kesin çarpışmaya vardı.\n\n■ SONUÇ — Müslüman zaferi; Dengel kaçak düştü, Gran Amhara, Lasta ve Tigray'a ilerledi; kaynağa göre Hristiyan Habeş'in kuzeydoğu Afrika hegemonyası bitti.\n\n■ HARİTADA — Habeş'in orta kesimi Adal elinde.",
