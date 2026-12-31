@@ -4049,8 +4049,8 @@ BILINEN_AYRI = {
     ("Malaya Birligi kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birlige katildi",
      "Malaya Birligi kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birlige katildi (Labuan zincirde hatali)"),
     ("Ingiliz Hindistani bolundu: Hindistan Dominyonu (Delhi, Agra, Benares, Ahmedabad, Nagpur vb.) bagimsiz oldu",
-     "Meysur Racaligi Hindistan Dominyonu'na katildi (Bangalor, Seringapatam, Meysur)"),
-    ("Meysur Racaligi Hindistan Dominyonu'na katildi (Bangalor, Seringapatam, Meysur)",
+     "Meysur Racaligi Hindistan Dominyonu'na katildi"),
+    ("Meysur Racaligi Hindistan Dominyonu'na katildi",
      "Racput devletleri (Codhpur, Caypur, Bikaner, Caysalmer, Bhuc) Hindistan'a katildi; Udaipur/Mewar katilimi 18 Nisan 1948'de"),
     ("Gvalyar ve Indor devletleri Madhya Bharat Birligi'ne katildi (Gvalyar, Uccayn)",
      "Indor Devleti Madhya Bharat Birligi'ne katildi (Indor)"),
@@ -4574,8 +4574,8 @@ BILINEN_AYRI = {
      'Harran: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 90 AYRI: Harran başlangıç / son
     ('Harran: ilhanlı devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)',
      'Harran: ilhanlı devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 93 AYRI: Harran başlangıç / son
-    ('Mazara del Vallo, Taormina: sicilya krallığı (norman sicilya kontluğu dahil) hâkimiyeti sona erdi (devralan kaynakta belirsiz)',
-     'Mazara del Vallo, Taormina: sicilya krallığı (aragon/trinacria) hâkimiyeti başladı (öncesi kaynakta belirsiz)'),  # no 94 AYRI: Sicilya Vesprosu / Aragon başlangıcı (153 gün)
+    ('Mazara del Vallo, Taormina: Sicilya Krallığı (Norman Sicilya Kontluğu dahil) hâkimiyeti sona erdi',
+     'Mazara del Vallo, Taormina: Sicilya Krallığı (Aragon/Trinacria) hâkimiyeti başladı'),  # no 94 AYRI: Sicilya Vesprosu / Aragon başlangıcı (153 gün)
     ('Karagve krallığı kuruldu',
      "Torva krallığı Khami'de kuruldu"),  # no 99 AYRI: Karagve / Torva
     ("Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu",
@@ -4631,7 +4631,7 @@ BILINEN_AYRI = {
     ('Bulgaristan bağımsızlığını ilan etti — Romanya ile sınırı artık bağımsız krallığın sınırı',
      'Bulgaristan bağımsızlığını ilan etti — Osmanlı-Bulgar hattı fiilen devletler arası sınır oldu'),  # no 144 PARCA: Bulgar bağımsızlığı (Romanya / Osmanlı sınırı)
     ("Uşi Antlaşması: Trablusgarp ve Bingazi'nin İtalya'ya terki",
-     "Uşi Antlaşması — Libya'nın Tunus ve Cezayir sınırları Osmanlı'dan İtalya'ya geçti"),  # no 145 PARCA: Uşi (şemsiye / Tunus-Cezayir sınırı)
+     "Uşi Antlaşması — Trablusgarp'ın Tunus ve Cezayir sınırları Osmanlı'dan İtalya'ya geçti"),  # no 145 PARCA: Uşi (şemsiye / Tunus-Cezayir sınırı)
     ('Bükreş Antlaşması: Yunanistan–Sırbistan sınırı doğdu',
      "Bükreş Antlaşması: Yunanistan–Bulgaristan sınırı Belasica'dan Rodoplar'a çizildi"),  # no 146 PARCA: Bükreş 1913 (Yunan-Sırp / Yunan-Bulgar)
     ('İstanbul Protokolü — Türk-İran sınırının tahdidi',
