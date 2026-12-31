@@ -2973,3 +2973,24 @@ TDV «Nakşa»: 944-945 (1537-1538), gün yok · Miller 1908, s. 627 (okundu): 1
 
 ## Ç-KOSOVA-TABILIK — Sırp beyleri Osmanlı'ya ne zaman tâbi oldu (31 Aralık 2026, DUZELT-LISTELER-3112)
 TDV «Kosova»: I. Kosova Savaşı'yla (1389) · TDV «Kosova Savaşları» (F. Emecen): Çirmen'den (1371) sonra, I. Murad'ın baskısıyla. KARAR: m-008902'nin başlığından tâbiiyet çıktı, gövde Emecen'i izler; iki ifade ic_not_b'de. Üçüncü kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-BUDIN-1527 — Ferdinand Budin'e ne zaman girdi (31 Aralık 2026, DUZELT-OSMANLI-3112)
+TDV «Süleyman I»: 23 Eylül 1527 · TDV «Budin»: 1527 Ağustosu · J. Bánlaky, A magyar nemzet hadtörténelme XIII (okundu): 20 Ağustos · K. Magyar, Budapeşte Tarih Müzesi / HTK budavar.abtk.hu (okundu): 20 Ağustos. KARAR: 20 Ağustos 1527 (iki bağımsız kaynak, TDV «Budin» ayı destekler). m-010843, Peşte, Budin noktası, Subotica ve Zenta taşındı. DURUM: KAPALI.
+
+## Ç-SANA-1547 — San'a'nın alınışı (31 Aralık 2026, DUZELT-OSMANLI-3112)
+TDV «San'a»: 953/1546 · TDV «Yemen»: 1547. Üçüncü kaynak okunmadı. KARAR: 1547 (yıl) kaldı; önerilen 1 Şubat günü Taiz'indir, yazılmadı. DURUM: AÇIK.
+
+## Ç-REST-1722 — Rus kuvvetleri Reşt'e ne zaman yerleşti (31 Aralık 2026, DUZELT-OSMANLI-3112)
+Encyclopaedia Iranica: Safer 1135 (11 Kasım - 9 Aralık 1722) · BRE: Aralık 1722 (eski takvim). Ortak gün yok. KARAR: 1 Ocak 1723 kaldı; önerilen 1 Kasım 1722 iki kaynağın da dışındadır. DURUM: AÇIK.
+
+## Ç-ZEND-1794 — Zend hânedanının sonu (31 Aralık 2026, DUZELT-OSMANLI-3112)
+Iranica: 24 Ekim 1794 (künye) · TDV: Aralık 1794 · madde ve İran kırılmaları 1 Ocak 1794'te. Üçüncü kaynak okunmadı. KARAR: dokunulmadı; onlarca kırılma birlikte taşınmalı. DURUM: AÇIK.
+
+## Ç-KASIM-1906 — Suûdîler Kasîm'i ne zaman aldı (31 Aralık 2026, DUZELT-OSMANLI-3112)
+TDV «Reşîdîler» ve «Abdülazîz b. Suûd»: 1906 savaşından sonra · harita: 1904 (Philby künyesi, okunmadı). KARAR: metin TDV ile kaldı; harita 1904'te, sınanmadı. DURUM: AÇIK.
+
+## Ç-ADANA-1918 — Adana'nın Fransızlarca işgali (31 Aralık 2026, DUZELT-OSMANLI-3112)
+TDV «Adana»: 24 Aralık 1918 · harita işgal katmanı: 21 Aralık 1918. İki bağımsız kaynak gösterilmedi. KARAR: metin TDV günüyle kaldı. DURUM: AÇIK.
+
+## Ç-RAGUSA-HIMAYE — Dubrovnik ne zamandan beri haraç öder (31 Aralık 2026, DUZELT-OSMANLI-3112)
+TDV: 1365 himayesi · yabancı kaynak: XV. yüzyıl ortası (1458). TDV «Dubrovnik» önbellekte yok, okunmadı. KARAR: TDV kaldı (m-014719). DURUM: AÇIK.
