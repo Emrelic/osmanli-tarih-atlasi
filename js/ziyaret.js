@@ -4,12 +4,13 @@
 // NE YAPAR: izin veren ziyaretçinin kaba kullanımını (açılış, bakılan madde, oynat,
 // uçuş kipi, dil, cihaz türü, sitede kalma süresi; 11 Aralık 2026'dan beri tarayıcı ve işletim
 // sistemi adı, haritada tıklanan devlet/şehir, basılan düğmenin kimliği, gelinen sitenin alan adı, sonuç
-// vermeyen arama, sayfa hatası) rastgele bir takma numarayla
+// vermeyen arama, sayfa hatası; 31 Aralık 2026'dan beri ekran boyutu sınıfı ve sunucuda çıkarılan yaklaşık il) rastgele bir takma numarayla
 // Supabase `ziyaret_kaydet()` işlevine toplu gönderir (supabase/gunluk_g1.sql).
 //
-// NE YAPMAZ: IP, ad, e-posta, telefon, makine adı, parmak izi, ziyaretçinin şehri, tıklama koordinatı,
+// NE YAPMAZ: IP, ad, e-posta, telefon, makine adı, parmak izi, ilçe, semt ya da kesin konum, tıklama koordinatı,
 // telefon modeli, düğme YAZISI (üye adı taşıyabilir), gelinen sayfanın tam adresi, SONUÇ VEREN arama toplamaz.
 // Ülkeyi SUNUCU ön kapısı verir (ham IP okunmaz); yoksa saat-dilimi tahmini (ZIYARETCI.ulke).
+// Türkiye'de yaklaşık ili de sunucu bağlantı anında çıkarır, bulamazsa boş bırakır; konum izni İSTENMEZ, tarayıcı il göndermez.
 //
 // İZİN: ilk açılışta Kabul / Reddet. Reddeden, ya da tarayıcısı "İzleme" (DNT) diyen
 // ziyaretçi için HİÇBİR ŞEY kaydedilmez, numara bile üretilmez. Tercih localStorage "ka_cerez".
@@ -100,6 +101,11 @@
     if (/Linux/.test(UA)) return "linux";
     return "diger";
   }
+  // Yalnız sınıf; tam ölçü alınmaz. Sunucu bu alanı "4. sürüm izni var" işareti olarak da okur (gunluk_g1.sql).
+  function ekranSinifi() {
+    var w = screen.width || window.innerWidth;
+    return w < 768 ? "dar" : w < 1440 ? "orta" : "genis";
+  }
   function dilKodu() {
     var d = (LS.get("dil") || document.documentElement.lang || "tr").toLowerCase();
     return /^[a-z]{2,8}(-[a-z0-9]{2,8})?$/.test(d) ? d : "tr";
@@ -127,7 +133,7 @@
   if (/[?&]cerez=sifirla/.test(q)) { LS.del("ka_cerez"); }
 
   // ─── İzin ────────────────────────────────────────────────────────────────
-  var IZIN_SURUM = "3";                            // 2 = tarayıcı, işletim sistemi, tıklama · 3 = geliş kaynağı, boş arama, hata (11 Aralık 2026)
+  var IZIN_SURUM = "4";                            // 2 = tarayıcı, işletim sistemi, tıklama · 3 = geliş kaynağı, boş arama, hata (11 Aralık 2026) · 4 = yaklaşık il, ekran sınıfı (31 Aralık 2026)
   var izin = LS.get("ka_cerez");                  // "evet" | "hayir" | null (sorulmadı)
   if (izin === "evet" && LS.get("ka_cerez_surum") !== IZIN_SURUM) izin = null;   // dar kapsamlı eski onay: yeniden sor
   var dnt = navigator.doNotTrack === "1" || window.doNotTrack === "1";
@@ -159,11 +165,11 @@
     var govde = {
       p_kisi: kisiNo, p_oturum: oturum, p_olaylar: parti,
       p_cihaz: cihazTuru(), p_dil: dilKodu(), p_ulke_ipucu: zy.ulke || null,
-      p_tarayici: tarayiciAdi(), p_isletim: isletimAdi()
+      p_tarayici: tarayiciAdi(), p_isletim: isletimAdi(), p_ekran: ekranSinifi()
     };
     rpc("ziyaret_kaydet", govde, canli).then(function (r) {
       // Veritabanı henüz eski şemadaysa (404: bu değişkenlerle işlev yok) kayıt kaybolmasın: eski biçimle bir kez daha.
-      if (r && r.status === 404) { delete govde.p_tarayici; delete govde.p_isletim; return rpc("ziyaret_kaydet", govde, canli); }
+      if (r && r.status === 404) { delete govde.p_ekran; return rpc("ziyaret_kaydet", govde, canli); }
     }).catch(function () { /* sessiz: sayaç siteyi hiçbir zaman bozmaz */ });
   }
 
@@ -388,10 +394,11 @@
     kap.id = "ka-cerez";
     kap.setAttribute("aria-label", T("İstatistik bildirimi"));
     var p = document.createElement("div");
-    // Dört ayrı çeviri anahtarı (js/ceviri.js cümle cümle eşler; rakam "#" şablonudur)
+    // Beş ayrı çeviri anahtarı (js/ceviri.js cümle cümle eşler; rakam "#" şablonudur)
     p.textContent = T("Siteyi geliştirmek için ziyaretleri kaydederiz: baktığınız madde, haritada tıkladığınız devlet ve şehir, bastığınız düğmeler, kalma süresi, dil, ülke, tarayıcı ve cihaz türü.") + " " +
       T("Tarayıcınıza yazılan rastgele bir numarayla yeniden geldiğinizi tanırız; giriş yaptıysanız kayıtlar hesabınıza bağlanır.") + " " +
       T("Hangi siteden geldiğinizi, sonuç vermeyen aramalarınızı ve sayfada oluşan hataları da kaydederiz.") + " " +
+      T("Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.") + " " +
       T("IP adresiniz saklanmaz, veriler reklam için kullanılmaz. Kayıtlar 12 ay tutulur.");
     var a = document.createElement("a");
     a.href = "gizlilik/#istatistik"; a.textContent = " " + T("Ayrıntı");

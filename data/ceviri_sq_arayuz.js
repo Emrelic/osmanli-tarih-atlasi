@@ -1020,6 +1020,7 @@ Ceviri.ekle("sq","arayuz",{
 "Ekran görüntüsü alınamadı:":["Nuk u mor dot pamja e ekranit:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["E bën ekranin me madhësi të plotë.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Vizatoni një kornizë mbi pamjen e ngrirë të ekranit; brendia e kornizës i shtohet shënimit", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Regjistrojmë gjithashtu klasën e madhësisë së ekranit tuaj (i ngushtë, mesatar, i gjerë) dhe, nëse lidheni nga Turqia, provincën tuaj, të vlerësuar në atë çast nga adresa juaj IP.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Shenja minus nuk shkruhet bashkë me p.e.s./e.s. (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Rajonet që ndryshuan duar, me ngjyrën e zotëruesve TË MËPASSHËM", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Rajonet që ndryshuan duar, me ngjyrën e zotëruesve TË MËPARSHËM", "a1cad029"],

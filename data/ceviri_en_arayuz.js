@@ -1080,6 +1080,7 @@ Ceviri.ekle("en","arayuz",{
 "Ekran görüntüsü alınamadı:":["Screenshot could not be taken:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Switches the screen to full screen.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Draw a frame on the frozen screen image; the area inside the frame is added to the note", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["We also record the size class of your screen (narrow, medium, wide) and, if you connect from Turkey, your province as estimated at that moment from your IP address.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["A minus sign cannot be combined with BC/AD (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Territories that changed hands in the color of their LATER owners", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Territories that changed hands in the color of their EARLIER owners", "a1cad029"],

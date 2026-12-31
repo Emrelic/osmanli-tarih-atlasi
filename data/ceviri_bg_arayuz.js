@@ -1031,6 +1031,7 @@ Ceviri.ekle("bg","arayuz",{
 "Ekran görüntüsü alınamadı:":["Екранната снимка не можа да бъде направена:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Превключва екрана на цял екран.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Начертайте рамка върху замразения кадър на екрана; съдържанието на рамката се добавя към бележката", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Записваме също класа на размера на екрана ви (тесен, среден, широк) и, ако се свързвате от Турция, вашия вилает, определен приблизително в момента на свързване от IP адреса ви.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Знакът минус не се пише заедно с пр. Хр./сл. Хр. (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Сменилите собственик региони — в цвета на СЛЕДВАЩИТЕ им собственици", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Сменилите собственик региони — в цвета на ПРЕДИШНИТЕ им собственици", "a1cad029"],

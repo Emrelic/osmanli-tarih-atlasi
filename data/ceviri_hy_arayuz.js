@@ -1020,6 +1020,7 @@ Ceviri.ekle("hy","arayuz",{
 "Ekran görüntüsü alınamadı:":["Չհաջողվեց ստանալ էկրանի պատկերը՝", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Էկրանը դարձնում է լիաէկրան։", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Գծեք շրջանակ էկրանի սառեցված կադրի վրա. շրջանակի ներսը կավելացվի նշմանը", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Մենք նաև գրանցում ենք ձեր էկրանի չափի դասը (նեղ, միջին, լայն) և, եթե միանում եք Թուրքիայից, ձեր նահանգը, որն այդ պահին մոտավորապես որոշվում է ձեր IP հասցեից։", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Մինուս նշանով մ.թ.ա./մ.թ. միասին չի գրվում (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Ձեռքից ձեռք անցնող տարածաշրջանները՝ ՀԱՋՈՐԴ տիրոջ գույնով", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Ձեռքից ձեռք անցնող տարածաշրջանները՝ ՆԱԽԿԻՆ տիրոջ գույնով", "a1cad029"],

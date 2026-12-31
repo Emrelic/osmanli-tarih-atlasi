@@ -1080,6 +1080,7 @@ Ceviri.ekle("fr","arayuz",{
 "Ekran görüntüsü alınamadı:":["Impossible de faire la capture d’écran :", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Passe en plein écran.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Tracez un cadre sur l’image figée de l’écran ; l’intérieur du cadre est ajouté à la note", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Nous enregistrons aussi la classe de taille de votre écran (étroit, moyen, large) et, si vous vous connectez depuis la Turquie, votre province, estimée à cet instant à partir de votre adresse IP.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Le signe moins ne se combine pas avec av./apr. J.-C. (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Les régions ayant changé de mains dans la couleur de leurs propriétaires SUIVANTS", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Les régions ayant changé de mains dans la couleur de leurs propriétaires PRÉCÉDENTS", "a1cad029"],

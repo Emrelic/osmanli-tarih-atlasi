@@ -1020,6 +1020,7 @@ Ceviri.ekle("bs","arayuz",{
 "Ekran görüntüsü alınamadı:":["Snimak ekrana nije napravljen:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["Prebacuje ekran na cijeli ekran.", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["Nacrtajte okvir na zamrznutoj slici ekrana; sadržaj okvira dodaje se bilješci", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["Bilježimo i klasu veličine vašeg ekrana (uzak, srednji, širok) i, ako se povezujete iz Turske, vašu provinciju procijenjenu u tom trenutku na osnovu vaše IP adrese.", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["Znak minus i p. n. e./n. e. ne pišu se zajedno (“", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["Područja koja su promijenila ruke u boji KASNIJIH vlasnika", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["Područja koja su promijenila ruke u boji RANIJIH vlasnika", "a1cad029"],

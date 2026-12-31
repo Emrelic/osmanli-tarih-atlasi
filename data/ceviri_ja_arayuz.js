@@ -1040,6 +1040,7 @@ Ceviri.ekle("ja","arayuz",{
 "Ekran görüntüsü alınamadı:":["スクリーンショットを撮れませんでした:", "28aaeb72"],
 "Ekranı tam ekran yapar.":["画面を全画面表示にします。", "52d1e327"],
 "Ekranın donmuş karesi üstünde çerçeve çiz; çerçevenin içi nota eklenir":["静止させた画面の上に枠を描いてください。枠の内側がメモに追加されます", "5099061a"],
+"Ekranınızın boyut sınıfını (dar, orta, geniş) ve Türkiye'den bağlanıyorsanız IP adresinizden o anda tahmin edilen ilinizi de kaydederiz.":["また、画面サイズの区分（狭い・中程度・広い）と、トルコから接続されている場合は、その時点でIPアドレスから推定された県も記録します。", "97e57082"],
 "Eksi işaretiyle MÖ/MS birlikte yazılmaz (“":["マイナス記号と紀元前/紀元を併記しない(「", "3c3321cb"],
 "El değiştiren bölgeler SONRAKİ sahiplerinin renginde":["移転した地域は後の所有者の色で", "e9d89b19"],
 "El değiştiren bölgeler ÖNCEKİ sahiplerinin renginde":["移転した地域は前の所有者の色で", "a1cad029"],
