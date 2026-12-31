@@ -2878,3 +2878,9 @@ Masson 1903: ilk sözleşme 1542 · İtalya Dışişleri sayfası: 1544 · Bitos
 
 ## Ç-OSMANLI15-3112-1 — Aydın'ın yeniden işgali: 3 mü, 4 Temmuz 1919 mu (30 Aralık 2026, duzelt-osmanli15)
 TDV aydin (depodaki önbellek): 4 Temmuz · M. Turan, N. Uzman, «Millî Mücadele Döneminde Aydın», TÜBA 2022 (doi 10.53478/TUBA.978-625-8352-63-4.ch03), özet, gövde (s. 104) ve sonuç: 3 Temmuz. Aynı çalışma kurtuluş için bir yerde 28, bir yerde 30 Haziran der. Tek kaynak TDV'ye karşı günü değiştirmez: 4 Temmuz kaldı (m-975002). Okunmadı: Türk İstiklal Harbi c. II ks. 1. AÇIK.
+
+## Ç-KASA-0101-1 — Anvers 1794: Fransızlar 23 mü, 24 Temmuz'da mı girdi (1 Ocak 2027, KASA)
+Verhaegen, La Belgique sous la domination française I (1922): 23 Temmuz · Fortescue, History of the British Army IV/1 s. 290: York'un boşaltması 24 Temmuz. İki kaynak eşit, üçüncüsü aranmadı. Veride 1794 işgali hiç yok (data/yerlesimler_avrupa.js:518). AÇIK.
+
+## Ç-KASA-0101-2 — A Coruña 1809: teslim 19 mu, 20 Ocak mı (1 Ocak 2027, KASA)
+Oman, Peninsular War II (1903): 19 Ocak · Perot, «Les guerres napoléoniennes en Galice», Militaria (UCM) s. 104-105: 20 Ocak. İki kaynak eşit, üçüncüsü aranmadı. Veride işgal yok (data/yerlesimler_avrupa.js:363). AÇIK.
