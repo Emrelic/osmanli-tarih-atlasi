@@ -167,3 +167,14 @@ ahiler	1354-01-01#1	1354-01-01	"Süleyman Paşa, Ankara'yı Osmanlı toprakları
 cobanogullari	1291-01-11#1	1291-01-11	Okura görünen b metninde "(690/1291, hicrî yıl başı)" yöntem notu	b: alanında aynen; aynı kalıp başka künye maddelerinde de var	metin	devletler.js:2293
 pervane	1297-01-01#1	1297-01-01	"amcaoğlu Mühezzebüddin Mesud yerine geçti"; 1297-01-01#2 ise "yeğeni / kardeşinin oğlu" diyor	kronoloji maddesinin kaynak alıntısı: "kardeşi Mühezzebüddin Ali'nin oğlu" (yeğen)	hata	devletler.js:2304
 pervane	1297-01-01#2	1297-01-01	Mehmed Bey'in ölümü ve Mesud'un geçişi ikinci kart olarak tekrar	1297-01-01#1 ile aynı olay	mükerrer	kronoloji_cok_ince_anadolu_iran.js:153
+pervane	1322-01-01#1	1322-01-01	Sinop'un ilhakı kartı, Gazi Çelebi'nin saldırıyı püskürtmesi ve ölümü kartlarından önce geliyor; harita Candaroğlu	Üç madde de 1322-01-01 (yer tutucu gün); Sinop candar 1322-01-01'den	şüpheli	devletler.js:2308
+pervane	1322-01-01#2	1322-01-01	Ceneviz saldırısının püskürtülmesi (#3 ile aynı olay)	İki ayrı kayıt: devletler.js m-023761 ve kronoloji_cok_ince_anadolu_iran.js:167	mükerrer	devletler.js:2309
+pervane	1322-01-01#3	1322-01-01	"Gazi Çelebi Cenevizlilerin Sinop saldırısını püskürttü" (#2 ile aynı olay)	Aynı olay devletler.js:2309'da da var	mükerrer	kronoloji_cok_ince_anadolu_iran.js:167
+esrefogullari	1288-01-01#1	1288-01-01	"İlhanlı-Selçuklu kuvvetleriyle iş birliği yaptığı casusluk faaliyetinin ardından affedilip" cümlesi anlaşılmıyor (kim casusluk yaptı, neden affedildi)	b alanında aynen	metin	devletler.js:2318
+sahibata	1287-01-01#1	1287-01-01	Nusretüddevle Ahmed tahta çıktı; sonraki kartta (1287-02-23) Şemseddin Mehmed hâlâ savaşta ölüyor	Tahta çıkış günü 01-01 yer tutucu, ölüm 02-23 (686 hicrî yıl başı); sıra ters görünüyor	şüpheli	devletler.js:2347
+sahibata	1314-04-25#1	1314-04-25	"...Karanbük yakınında boyun eğdiler": cümlede özne yok (kimler)	b alanında aynen	metin	devletler.js:2351
+inancogullari	1368-01-01#1	1368-01-01	"Germiyanoğulları'nın üstünlüğünü kabul etti" (öznesiz); haritada İnançoğulları tamamen kalkıp Denizli Germiyan oluyor	Denizli 1368-01-01'den doğrudan germiyan (vasallık değil); madde üstünlük kabulü diyor	şüpheli	yerlesimler.js:178
+taceddin	1348-01-01#1	1348-01-01	Beylik kuruldu deniyor (öznesiz başlık), haritada hiç Tâceddinoğulları toprağı yok; Niksar ve çevresi Eretna	Niksar/Terme/Çarşamba taceddin yalnız 1379-01-01'den; 1335-1379 eretna	şüpheli	yerlesimler.js:1737
+taceddin	1386-10-24#1	1386-10-24	Niksar Tâceddinoğulları renginde	Niksar 1386-10-24'ten 1398-07-01'e burhaneddin	eski koşu	yerlesimler.js:1739
+taceddin	1392-01-01#1	1392-01-01	Niksar Tâceddinoğulları renginde	Niksar 1386-10-24 - 1398-07-01 burhaneddin	eski koşu	yerlesimler.js:1739
+taceddin	1392-01-01#1	1392-01-01	Açıklama: Bayezid'in Osmancık ve Samsun'u ele geçirmesi üzerine bağlılık; haritada ikisi de Kadı Burhâneddin	Samsun burhaneddin 1381-02-09 - 1398-07-01; Osmancık burhaneddin 1393-06-01'e kadar	hata	yerlesimler.js:323
