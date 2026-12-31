@@ -27,6 +27,11 @@ sabitli; sürüm değişikliği bilinçli yapılır).
   deftere yazılır; sessiz geçmek yasaktır. "Bulunamadı" ile "denenmedi/okunmadı" ayrı yazılır. Oturum
   koordinatöre (MACAIR koordinatör oturumu) `BORÇ:` önekli `SendMessage` gönderir (kural ve
   biçim defterin başında); iş sonu raporu ve her `*yyy` açık borç sayısını bölüm bölüm içerir.
+- 🔴 **Araştırılamayan şüpheli = borç satırı** (Emre, 31 Aralık 2026 — KURAL): gezide, metin okumasında,
+  denetimde ya da notta çıkan ve araştırılamayan, kaynağı açılmayan (403, paywall) ya da teyitsiz kalan **her**
+  şüpheli durum, bulunduğu parçada `BORC-DEFTERI.md`ye yazılır: madde/yer kimliği · şüphe · nerede arandı ·
+  **açılamadı / denenmedi / bulunamadı** ayrımı. Liste (TSV) teslim etmek bunun yerine geçmez. Parça raporu açılan
+  borç sayısını verir. Not yalnız Emre'nin karar vermesi gereken konuya açılır; kesin hata düzeltme listesine gider.
 - 🔴 **GENEL ÇALIŞMA KURALI — her oturum için** (Emre, 2 Aralık 2026):
   ① **Basit/teknik soru sorma;** bilimsel-akademik-mantıksal-pragmatik açıdan doğru olanı yap.
   ② Aynı doğrulukta **hızlı**, aynı hızda **tasarruflu** (token, RAM, CPU, ağ, sayfa yükü) yöntemi seç.
