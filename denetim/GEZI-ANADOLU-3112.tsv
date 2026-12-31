@@ -131,3 +131,31 @@ kilikya-ermeni	1337-05-22#1	1337-05-22	Ayas zaten önceki karelerde Memlûk reng
 kilikya-ermeni	1341-08-28#1	1341-08-28	Kart metni: "IV. Levon, 1337'deki yeni Memlûk saldırısı sırasında Sis kalesine sığınmışken ... öldürüldü" (ölüm tarihi 1341, cümle 1337'ye bağlıyor)	Madde günü 1341-08-28	metin	data\kronoloji_anadolu.js:1787
 kilikya-ermeni	1375-04-01#1	1375-04-01	Sis ve Kadirli hâlâ Kilikya Ermeni renginde	Sis ve Kadirli 1375-04-01'den itibaren memluk	eski koşu	data\yerlesimler_ms1_1281_yeni.js:120
 kibris-ingiliz	1878-06-04#1	1878-06-04	Kıbrıs düz Britanya boyasıyla (taramasız)	Lefkoşa 1914-11-05'e dek Osmanlı (d:), İngiliz isg 1878-07-12'den başlıyor; 06-04'te ada Osmanlı görünmeli	eski koşu	data\yerlesimler.js:624
+selcuklu	1308-01-01#1	1308-01-01	Kamera Marmara/Bursa-Trakya üstünde (z6.3); Konya ve Selçuklu sahası karede yok	Selçuklu'nun sona erişi maddesi, odak İznik (odak_yer)	kamera	devletler.js:2201
+selcuklu	1308-01-01#1	1308-01-01	#2 ile aynı gün, aynı olay, neredeyse aynı başlık (iki kart)	devletler.js kaydı + kronoloji_anadolu.js kaydı	mükerrer	devletler.js:2201
+selcuklu	1308-01-01#2	1308-01-01	Kamera Marmara/Bursa-Trakya üstünde; Konya ve Selçuklu sahası karede yok; #1 ile mükerrer	II. Mesud'un ölümüyle Selçuklu sona erdi	kamera	kronoloji_anadolu.js:954
+eretna	1360-01-01#1	1360-01-01	Başlık bozuk: "Erzurum, Pasinler ve Aşkale yöresi 1360'ta Eretna hükümdarı adına sikke basılan yöre oldu"	aynı ibare	metin	kronoloji_sinir_once1281_yerlesim_asya_iran.js:54
+eretna	1381-02-09#1	1381-02-09	Sivas çevresi hâlâ Eretna Beyliği renginde/etiketinde	Sivas 1381-02-09'dan itibaren burhaneddin	eski koşu	yerlesimler.js:326
+eretna	1381-02-09#1	1381-02-09	#3 (ve burhaneddin 1381-02-09#1) ile aynı olay: Burhâneddin'in iktidarı alması ayrı kartlar	devletler.js:2242 ile kronoloji_sinir_komsu.js:77 aynı gün aynı olay	mükerrer	devletler.js:2242
+eretna	1381-02-09#2	1381-02-09	Kırşehir Kadı Burhâneddin yeşilinde; kart "Osmanlı tarafında kaldı" diyor	Kırşehir d: (Osmanlı) 1381-02-09 - 1389-07-01	eski koşu	yerlesimler.js:1744
+eretna	1381-02-09#3	1381-02-09	Sivas hâlâ Eretna renginde; kart Sivas'ta hükümdar oldu diyor	Sivas 1381-02-09'dan itibaren burhaneddin	eski koşu	yerlesimler.js:326
+eretna	1381-02-09#3	1381-02-09	Eretna 1381-02-09#1 kartıyla aynı olay	aynı gün iki kayıt	mükerrer	kronoloji_sinir_komsu.js:77
+burhaneddin	1381-02-09#1	1381-02-09	Sivas hâlâ Eretna etiketli parçada	Sivas burhaneddin 1381-02-09'dan	eski koşu	yerlesimler.js:326
+burhaneddin	1381-02-09#1	1381-02-09	Kırşehir Burhâneddin renginde	Kırşehir 1381-02-09 - 1389-07-01 Osmanlı	eski koşu	yerlesimler.js:1744
+burhaneddin	1381-02-09#1	1381-02-09	Aynı olay eretna 1381-02-09#1 ve #3 kartlarında da var	üç ayrı kayıt	mükerrer	devletler.js:2251
+burhaneddin	1381-11-19#1	1381-11-19	Başlık öznesiz: "Sultanlığını ilan ettiği yılın sonbaharında ... yenip öldürttü."	aynı ibare (b)	metin	devletler.js:2250
+burhaneddin	1381-11-19#1	1381-11-19	#2 ile aynı savaş (Dânişmendiye, Şadgeldi'nin ölümü) iki kart	m-024124 ile m-008777 aynı gün	mükerrer	devletler.js:2250
+burhaneddin	1381-11-19#1	1381-11-19	Kırşehir Burhâneddin renginde	Kırşehir bu günde Osmanlı	eski koşu	yerlesimler.js:1744
+burhaneddin	1381-11-19#2	1381-11-19	Kırşehir Burhâneddin renginde	Kırşehir bu günde Osmanlı	eski koşu	yerlesimler.js:1744
+burhaneddin	1382-03-01#1	1382-03-01	Başlık öznesiz: "Tokat'ı ilkbahar ve yazda iki kez kuşattı."	aynı ibare (b)	metin	devletler.js:2252
+burhaneddin	1382-03-01#1	1382-03-01	Kırşehir Burhâneddin renginde	Kırşehir bu günde Osmanlı	eski koşu	yerlesimler.js:1744
+burhaneddin	1386-10-24#1	1386-10-24	Niksar hâlâ Tâceddinoğulları/Hacıemîroğulları turuncusunda; kart teslim oldu diyor	Niksar burhaneddin 1386-10-24 - 1398-07-01	eski koşu	yerlesimler.js:1739
+burhaneddin	1386-10-24#1	1386-10-24	Kırşehir Burhâneddin renginde	Kırşehir bu günde Osmanlı	eski koşu	yerlesimler.js:1744
+burhaneddin	1388-01-01#1	1388-01-01	Niksar turuncu (Burhâneddin değil); Kırşehir Burhâneddin renginde	Niksar burhaneddin; Kırşehir Osmanlı	eski koşu	yerlesimler.js:1739
+burhaneddin	1392-01-01#1	1392-01-01	Niksar turuncu	Niksar burhaneddin (1386-10-24 - 1398-07-01)	eski koşu	yerlesimler.js:1739
+burhaneddin	1392-01-01#1	1392-01-01	Başlık öznesiz: "Çorum'da I. Bayezid ile savaştı."	aynı ibare (b)	metin	devletler.js:2255
+burhaneddin	1393-01-01#1	1393-01-01	Niksar turuncu	Niksar burhaneddin	eski koşu	yerlesimler.js:1739
+burhaneddin	1393-01-01#1	1393-01-01	Başlık öznesiz: "Timur'un tâbiiyet talebini reddetti"	aynı ibare (b)	metin	devletler.js:2256
+burhaneddin	1389-07-01#1	1389-07-01	Başlık öznesiz: "Kosova Savaşı'ndan sonra ... Kırşehir'i ele geçirdi."	aynı ibare (b)	metin	devletler.js:2254
+burhaneddin	1395-10-01#1	1395-10-01	Niksar turuncu	Niksar burhaneddin	eski koşu	yerlesimler.js:1739
+burhaneddin	1395-10-01#1	1395-10-01	Başlık öznesiz: "Erzincan'daki Pulur sahrası savaşında Mutahharten'e yenildi."	aynı ibare (b)	metin	devletler.js:2257
