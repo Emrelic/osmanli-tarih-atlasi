@@ -17,7 +17,6 @@ KRONOLOJI_ALMANYA	1512-01-01	Reichskreise sisteminin on çevreye genişletilmesi
 KRONOLOJI_ALMANYA	1847-10-12	Siemens & Halske şirketinin kurulması	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_ALMANYA	1847-07-23	Helmholtz'un enerjinin korunumu ilkesini sunması	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_ALMANYA	1856-08-01	Neandertal insan fosilinin keşfi	gün teyitsiz]
-KRONOLOJI_ALMANYA	1871-01-18	Alman İmparatorluğu'nun Versailles'de ilanı	devletler.js `almanya` künyesinin de kaydettiği 18 Ocak 1871 tarihi — standart ve tartışmasız
 KRONOLOJI_ALMANYA	1876-08-13	Bayreuth Festspielhaus'un açılışı — Wagner'in 'Nibelung'un Yüzüğü'	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_ALMANYA	1895-11-08	Röntgen'in X-ışınlarını keşfetmesi	28 Aralık 1895 ilk makale)
 KRONOLOJI_ALMANYA	1898-11-08	II. Wilhelm'in Şam ziyareti — '300 milyon Müslümanın dostu' beyanı	kendini 300 milyon müslümanın dostu ilân etti — okundu
@@ -1487,7 +1486,7 @@ KRONOLOJI_COK_LEHISTAN	1492-06-07	IV. Kazimierz öldü — Jagiellon mirası bö
 KRONOLOJI_COK_LEHISTAN	1496-01-01	Piotrków statüleri — köylünün toprağa bağlanması	el-kitabi
 KRONOLOJI_COK_LEHISTAN	1505-01-01	Nihil novi — kral tek başına kanun koyamaz	el-kitabi
 KRONOLOJI_COK_LEHISTAN	1514-09-08	Orşa Muharebesi — Moskova'ya karşı zafer	el-kitabi
-KRONOLOJI_COK_LEHISTAN	1807-07-07	Varşova Düklüğü kuruldu (Tilsit)	el-kitabi
+KRONOLOJI_COK_LEHISTAN	1807-07-09	Tilsit: Prusya Polonya topraklarını bıraktı, Varşova Dükalığı kuruldu	el-kitabi
 KRONOLOJI_COK_LEHISTAN	1815-06-09	Viyana Kongresi — Kongre Polonyası kuruldu	el-kitabi
 KRONOLOJI_COK_LEHISTAN	1830-11-29	Kasım Ayaklanması başladı	el-kitabi
 KRONOLOJI_COK_LEHISTAN	1831-09-08	Varşova düştü — Kasım Ayaklanması bastırıldı	el-kitabi
@@ -1717,8 +1716,8 @@ KRONOLOJI_COK_SAFRIKA_DENETIM_1029	1900-01-01	Buganda toprakları, İngilizlerle
 KRONOLOJI_COK_SAFRIKA_DENETIM_1029	1902-05-31	Vereeniging Barış Antlaşması: Transvaal ve Orange Hür Devleti bağımsızlıklarını yitirdi, İngiliz egemenliğine girdi	iki eski cumhuriyetin bölünmemesi)
 KRONOLOJI_COK_SAFRIKA_DENETIM_1029	1952-10-01	Kenya'da Mau Mau isyanı üzerine olağanüstü hâl ilan edildi (Ekim 1952)	belge 24 Ekim 1952 tarihli
 KRONOLOJI_COK_SAFRIKA_DENETIM_1029	1952-10-01	Kenya'da Mau Mau isyanı üzerine olağanüstü hâl ilan edildi (Ekim 1952)	gün için IWM/DADM ikincil özetleri (20 Ekim) — sayfalar 403 verdi / açılamadı
-KRONOLOJI_COK_SENKRON_0930	1526-08-29	Mohaç Savaşı: II. Layoş'un ölümüyle Macaristan ve Bohemya tahtları Avusturya Habsburglarına açılır	bu tarih savaşın çarşamba günü yapılması sebebiyle 29 Ağustos’a denk düşer)"
-KRONOLOJI_COK_SENKRON_0930	1526-08-29	Mohaç Savaşı: II. Layoş'un ölümüyle Macaristan ve Bohemya tahtları Avusturya Habsburglarına açılır	"II. Layoş’un ölümü, ... Arşidük Ferdinand’ın akrabalık bağı dolayısıyla Macar tahtı verasetinde hak iddiasına"
+KRONOLOJI_COK_SENKRON_0930	1526-08-29	Mohaç Meydan Savaşı: II. Lajos öldü, Macar ve Bohemya tahtları boş kaldı	bu tarih savaşın çarşamba günü yapılması sebebiyle 29 Ağustos’a denk düşer)"
+KRONOLOJI_COK_SENKRON_0930	1526-08-29	Mohaç Meydan Savaşı: II. Lajos öldü, Macar ve Bohemya tahtları boş kaldı	"II. Layoş’un ölümü, ... Arşidük Ferdinand’ın akrabalık bağı dolayısıyla Macar tahtı verasetinde hak iddiasına"
 KRONOLOJI_COK_SENKRON_0930	1913-03-26	Edirne Bulgaristan ordusunca işgal edilir	yerlesimler.js Edirne kaydı (1913-03-26)
 KRONOLOJI_COK_SENKRON_0930	1921-11-02	Hâil İbn Suûd'a teslim olur: Şammar (Reşîdî) emirliği sona erer	gün: Madawi Al-Rasheed, A History of Saudi Arabia (Cambridge 2002)
 KRONOLOJI_COK_SENKRON_0930	1918-11-11	Polonya Cumhuriyeti bağımsızlığını kazanır: Alman işgal idaresi çöker	yalnız askerî yetki 11 Kasım teyitli, sivil yetki devri 14 Kasım)
@@ -3294,6 +3293,8 @@ KRONOLOJI_SINIR_AKDENIZ3	0971-01-01	Pliska ve Kuzey Bulgaristan Bizans’ın eli
 KRONOLOJI_SINIR_AKDENIZ3	0971-01-01	Pliska ve Kuzey Bulgaristan Bizans’ın eline geçti (971)	«Böylece 971’de Trakya ve Kuzey Bulgaristan Bizans tarafından zaptedilmiş»
 KRONOLOJI_SINIR_ALMANYA_1866	1801-02-09	Mainz Fransa'ya katıldı	1797'deki teslim: Johannes Gutenberg-Universität Mainz, «Zweimal Frankreich und zurück» (ub.uni-mainz.de, okundu 31.12.2
 KRONOLOJI_SINIR_ALMANYA_1866	1801-02-09	Mainz Fransa'ya katıldı	antlaşmanın günü: m-014399'un kaynağı
+KRONOLOJI_SINIR_ALMANYA_1866	1808-01-01	Berg Büyük Dükalığı Dortmund ve Münster'e uzandı	yalnız ay: Ocak 1808)
+KRONOLOJI_SINIR_ALMANYA_1866	1810-12-13	Osnabrück ve Münster Fransa'ya katıldı	d-nb.info/1136375120/34, okundu 31.12.2026) (Minden)
 KRONOLOJI_SINIR_ALMANYA_1919_1949	1935-03-01	Saar Havzası Milletler Cemiyeti yönetiminden Alman Reich'ına döndü	"Am 1. März 1935 erfolgte der Anschluss des neu geschaffenen Gau Saarland unter Gauleiter Josef Bürckel (1895-1944)."
 KRONOLOJI_SINIR_AMERIKA	1818-10-20	1818 Sözleşmesi: Amerika Birleşik Devletleri ile İngiliz Kuzey Amerika arasında 49. paralel sınır oldu	yıl çift teyit, gün tek kaynak
 KRONOLOJI_SINIR_AMERIKA	1825-02-28	İngiliz–Rus Sözleşmesi — Rus Amerikası ile İngiliz toprakları arasında 141. meridyen	1825 sözleşmesinin metni ve yorumu)
@@ -3706,7 +3707,7 @@ KRONOLOJI_SINIR_AVRUPA_ORTA	1919-07-25	Çekoslovak ordusu Slovakya'da Paris hatt
 KRONOLOJI_SINIR_AVRUPA_ORTA	1919-07-25	Çekoslovak ordusu Slovakya'da Paris hattına ulaştı	1947 md. 1(3)
 KRONOLOJI_SINIR_AVRUPA_ORTA	1919-08-27	Romanya Pokutya'yı boşalttı: Polonya ile temas eski Galiçya–Bukovina hattında	tahliye 1919-08-17→27
 KRONOLOJI_SINIR_AVRUPA_ORTA	1920-01-10	Versay Antlaşması: Almanya–Çekoslovakya sınırı ve Hlučín	komisyon sonu 1924-04-15
-KRONOLOJI_SINIR_AVRUPA_ORTA	1920-01-10	Saar Havzası Milletler Cemiyeti idaresine geçti	LVR)
+KRONOLOJI_SINIR_AVRUPA_ORTA	1920-01-10	Versay Antlaşması yürürlüğe girdi: Saar Havzası Milletler Cemiyeti idaresine geçti	LVR)
 KRONOLOJI_SINIR_AVRUPA_ORTA	1920-03-31	Rumen ordusu Tisza ötesini boşalttı; fiilî hat Paris hattına çekildi	1919-04-16 Rumen işgali
 KRONOLOJI_SINIR_AVRUPA_ORTA	1920-03-31	Rumen ordusu Tisza ötesini boşalttı; fiilî hat Paris hattına çekildi	1919-07-25 tarafsız bölge
 KRONOLOJI_SINIR_AVRUPA_ORTA	1920-03-31	Rumen ordusu Tisza ötesini boşalttı; fiilî hat Paris hattına çekildi	1920-02-24→03-30 Tisza ötesi tahliye
@@ -3779,10 +3780,6 @@ KRONOLOJI_SINIR_BENELUX	1024-01-01	Utrecht Prens-Piskoposluğu dünyevî yetki k
 KRONOLOJI_SINIR_BENELUX	1024-01-01	Utrecht Prens-Piskoposluğu dünyevî yetki kazandı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1366-09-21	Loon Kontluğu Liège Prens-Piskoposluğu ile birleşti: Hasselt	ikincil
 KRONOLOJI_SINIR_BENELUX	1366-09-21	Loon Kontluğu Liège Prens-Piskoposluğu ile birleşti: Hasselt	SINIR-BENELUX
-KRONOLOJI_SINIR_BENELUX	1515-01-01	Saksonlu Georg Frizya haklarını sattı — Leeuwarden Habsburg Hollandası'na geçti	atlas sınır kronolojisi 1515-01-01 (Stavoren)
-KRONOLOJI_SINIR_BENELUX	1515-01-01	Saksonlu Georg Frizya haklarını sattı — Leeuwarden Habsburg Hollandası'na geçti	yıl hassasiyeti
-KRONOLOJI_SINIR_BENELUX	1515-01-01	Saksonlu Georg Frizya haklarını sattı — Leeuwarden Habsburg Hollandası'na geçti	ikincil
-KRONOLOJI_SINIR_BENELUX	1515-01-01	Saksonlu Georg Frizya haklarını sattı — Leeuwarden Habsburg Hollandası'na geçti	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1528-10-20	Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devretti (Utrecht)	bir kaynak 21 Ekim)
 KRONOLOJI_SINIR_BENELUX	1528-10-20	Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devretti (Utrecht)	ikincil kaynak
 KRONOLOJI_SINIR_BENELUX	1528-10-20	Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devretti (Utrecht)	SINIR-BENELUX
@@ -3829,8 +3826,6 @@ KRONOLOJI_SINIR_BENELUX	1814-05-30	Paris Antlaşması: Kuzey Brabant Fransız y�
 KRONOLOJI_SINIR_BENELUX	1814-05-30	Paris Antlaşması: Kuzey Brabant Fransız yönetiminden çıktı	historion.iovan.net (Blok) — «Done at Paris, the 30th of May, in the year of our Lord 1814. / Holland, placed under the 
 KRONOLOJI_SINIR_BENELUX	1830-10-04	Belçika bağımsızlığını ilan etti: Hasselt, Sint-Truiden, Huy ve Dinant Belçika'da	ikincil
 KRONOLOJI_SINIR_BENELUX	1830-10-04	Belçika bağımsızlığını ilan etti: Hasselt, Sint-Truiden, Huy ve Dinant Belçika'da	SINIR-BENELUX
-KRONOLOJI_SINIR_BENELUX	1871-01-18	Alman İmparatorluğu ilan edildi: Eupen, Malmedy ve St. Vith Alman Reich'ında	ikincil
-KRONOLOJI_SINIR_BENELUX	1871-01-18	Alman İmparatorluğu ilan edildi: Eupen, Malmedy ve St. Vith Alman Reich'ında	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1890-11-23	III. Willem öldü — Lüksemburg, Wiltz ve Clervaux Nassau-Weilburg'lu Adolphe'un bağımsız Lüksemburg'una geçti	monarchie.lu (Luxembourg Grand-Ducal Court), 'History of the Nassau dynasty' — «until 1890, when the Grand Ducal crown r
 KRONOLOJI_SINIR_BENELUX	1914-08-20	Brüksel Alman işgaline girdi	atlas kronolojisi 1914-08-20
 KRONOLOJI_SINIR_BENELUX	1914-08-20	Brüksel Alman işgaline girdi	ikincil
@@ -4691,13 +4686,18 @@ KRONOLOJI_SINIR_MADDESIZ3012	1937-10-21	Franco'nun birlikleri Gijón'u aldı: As
 KRONOLOJI_SINIR_MADDESIZ3012	1945-01-21	Sovyet birlikleri Gniezno'ya girdi: şehirde Alman yönetimi sona erdi	dzieje.pl (Muzeum Historii Polski ve PAP), 80 lat temu Armia Czerwona ... archikatedry: «Oddziały sowieckie weszły do mi
 KRONOLOJI_SINIR_MADDESIZ3012	1673-10-18	Meciboj'daki Osmanlı garnizonu Lehistan'a teslim oldu	dayanağı Kołodziejczyk 1994)
 KRONOLOJI_SINIR_MADDESIZ3012	1402-07-28	Kubadoğulları Samsun’a döndü	madde bugün açılmadı)
+KRONOLOJI_SINIR_MADDESIZ3012	1343-07-08	Kalisz Barışı: Kujawy ve Dobrzyń toprağı Polonya'ya döndü	gün 8 Temmuz 1343: dzieje.pl (PAP ve Muzeum Historii Polski, node/93241) ve zpe.gov.pl
+KRONOLOJI_SINIR_MADDESIZ3012	1941-04-16	Almanlar Prekmurje'yi Macaristan'a devretti	okupacijskemeje.si (Sloven işgal sınırları araştırma projesi)
+KRONOLOJI_SINIR_MADDESIZ3012	1945-07-09	Fransızlar Pfalz'daki işgal bölgesini devraldı	regionalgeschichte.net, Mainz
 KRONOLOJI_SINIR_MARITIM_1115B	1028-01-01	Sriwijaya'nın yeni kralı Çin'e elçilik gönderdi	kralın adı okunmadı.
 KRONOLOJI_SINIR_MARITIM_1115B	1068-01-01	Chola kralı Virarajendra Kadaram'ı (Kedah) yardım isteyen kral adına fethetti	1068/1069 ayrımı yapılamadı.
 KRONOLOJI_SINIR_MARITIM_1115B	1293-04-26	Jayakatwang Kadiri'si sona erdi, Majapahit İmparatorluğu devraldı (Raden Vijaya, Moğol seferi)	gün tek kaynaklıdır.
 KRONOLOJI_SINIR_NOKTA2	1076-12-13	Salerno şehri Robert Guiscard'a teslim oldu; Gisulf II kaleye çekildi (Salerno Prensliği, Apulya ve Calabria Dükalığı (Norman))	ikincil, gün teyidi yalnız bu kaynaklarda
 KRONOLOJI_SINIR_NOKTA2	1203-01-01	Fransa Kralı II. Philippe Auguste Anjou Kontluğu'nu (Saumur kalesi dahil) Plantagenet hükümdarı John'dan aldı	akademik kaynağa ulaşılamadı, zayıf
-KRONOLOJI_SINIR_NOKTA2	1498-01-01	I. Maximilian, Saksonya Dükü Albrecht'i Frizya'nın kalıtsal potestatı atadı (Stavoren dahil Frizya Özgürlüğü Saksonya'ya devredildi)	birincil/akademik kaynak yeniden doğrulanmalı)
-KRONOLOJI_SINIR_NOKTA2	1515-01-01	Saksonlu Georg Frizya haklarını Habsburg Burgundy'li Charles'a (V. Karl) sattı; Stavoren Habsburg Hollandası'na geçti	birincil/akademik kaynak yeniden doğrulanmalı)
+KRONOLOJI_SINIR_NOKTA2	1498-01-01	I. Maximilian, Saksonya Dükü Albrecht'i Frizya'nın kalıtsal potestatı atadı; Leeuwarden ve Stavoren Saksonya yönetimine geçti	birincil/akademik kaynak yeniden doğrulanmalı)
+KRONOLOJI_SINIR_NOKTA2	1515-01-01	Saksonya Dükü Georg Frizya haklarını Burgonyalı Charles'a (V. Karl) sattı; Leeuwarden ve Stavoren Habsburg Hollandası'na geçti	birincil/akademik kaynak yeniden doğrulanmalı)· yıl hassasiyeti
+KRONOLOJI_SINIR_NOKTA2	1515-01-01	Saksonya Dükü Georg Frizya haklarını Burgonyalı Charles'a (V. Karl) sattı; Leeuwarden ve Stavoren Habsburg Hollandası'na geçti	ikincil
+KRONOLOJI_SINIR_NOKTA2	1515-01-01	Saksonya Dükü Georg Frizya haklarını Burgonyalı Charles'a (V. Karl) sattı; Leeuwarden ve Stavoren Habsburg Hollandası'na geçti	SINIR-BENELUX
 KRONOLOJI_SINIR_NOKTA2	1782-04-06	Chaophraya Chakri Siyam tahtına çıktı (I. Rama): Thonburi devrilip Chakri hanedanı kuruldu; Lan Na/Lamphun üzerindeki Siyam üstünlüğü Chakri hanedanına geçti	6 Nisan günü okunan metinde yok
 KRONOLOJI_SINIR_NOKTA2	1867-01-16	Megrelya (Odişi) Prensliği'ne Rusya son verdi, Prens I. Niko Dadiani tahttan çekilip Zugdidi ve Megrelya doğrudan Rusya'ya katıldı	çevrimiçi aktarım https://vostlit.narod.ru/Texts/Dokumenty/Gruz/XIX/1860-1880/Ukaz_04_01_1867/text.htm
 KRONOLOJI_SINIR_NOKTA2	1868-01-03	Meiji Restorasyonu: Edo bakufu'nun yerine imparatorluk yönetimi ilan edildi	kotobank '戊辰戦争' (https://kotobank.jp/word/戊辰戦争-133002): Kaitei Shinpan Sekai Daihyakka Jiten
@@ -7525,6 +7525,7 @@ OLAYLAR_SESSIZBORC0919	1448-01-01	Stjepan Vukčić-Kosača 'St. Sava Dükü' —
 OLAYLAR_SESSIZBORC0919	1448-01-01	Stjepan Vukčić-Kosača 'St. Sava Dükü' — Hersek'in doğuşu	and from this title is derived the name Herzegovina'
 OLAYLAR_SESSIZBORC0919	1448-01-01	Stjepan Vukčić-Kosača 'St. Sava Dükü' — Hersek'in doğuşu	'Hersek sancağı 1470’te teşkil edilmiş, buranın diğer bir kısım toprakları ise 1482 başlarında fethedilerek sancağa katı
 OLAYLAR_SESSIZBORC0919	1525-04-08	Krakov Antlaşması ve Prusya biatı — Töton Tarikatı devleti Prusya Dükalığı'na dönüştü	'Begründung der Königsberger Albertus-Universität am 17.8.1544'
+OLAYLAR_SESSIZBORC0919	1525-04-08	Krakov Antlaşması ve Prusya biatı — Töton Tarikatı devleti Prusya Dükalığı'na dönüştü	«10 kwietnia 1525 Złożenie hołdu lennego królowi polski przez Mistrza Zakonnego A. Hohenzollerna.»
 OLAYLAR_SESSIZBORC0919	1918-11-12	Avusturya Cumhuriyeti'nin ilânı — Habsburg monarşisinin sonu	'11. November 1918: Kaiser Karl I. erklärt sich unter dem Druck der Ereignisse bereit, auf eine Teilhabe an den Regierun
 OLAYLAR_T5_1000A	1008-01-01	Batum Gürcistan Krallığı/Krallıkları hâkimiyetinde — kaynaktaki tarihli tanıklık	hassasiyet: yil
 OLAYLAR_T5_1000A	1008-01-01	Batum Gürcistan Krallığı/Krallıkları hâkimiyetinde — kaynaktaki tarihli tanıklık	T5-1000-A-1016
