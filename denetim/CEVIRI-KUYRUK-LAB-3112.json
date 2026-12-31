@@ -29,15 +29,6 @@
    "b": "Mısır kuvvetleri Faysal b. Türkî'yi yakalayıp Mısır'a gönderdi, Necid'de yerine Hâlid b. Suûd'u emir yaptı."
   },
   {
-   "kimlik": "m-029418",
-   "dosya": "data/devletler.js",
-   "t": "1926-01-10",
-   "eski_t": "1926-01-08",
-   "alanlar": [
-    "t"
-   ]
-  },
-  {
    "kimlik": "m-029378",
    "dosya": "data/devletler.js",
    "t": "1924-01-01",
@@ -326,12 +317,11 @@
   {
    "kimlik": "m-029256",
    "dosya": "data/devletler.js",
-   "t": "1921-05-01",
-   "eski_t": "1921-01-01",
+   "t": "1921-01-01",
    "alanlar": [
-    "t",
-    "kesinlik"
-   ]
+    "b"
+   ],
+   "b": "1921'de II. Kurultay yeni anayasa kabul etti; eski rejim yanlıları ve din adamları haklardan yoksun bırakıldı, ordu bir süvari alayı ve bir piyade taburuna indirildi."
   },
   {
    "kimlik": "m-027410",
@@ -432,16 +422,6 @@
     "b"
    ],
    "b": "Marengo sonrası Napolyon Sisalpin Cumhuriyeti'ni yeniden kurdu."
-  },
-  {
-   "kimlik": "m-030889",
-   "dosya": "data/devletler.js",
-   "t": "1973-10-01",
-   "eski_t": "1973-01-01",
-   "alanlar": [
-    "t",
-    "kesinlik"
-   ]
   },
   {
    "kimlik": "m-031174",
@@ -980,11 +960,12 @@
   {
    "kimlik": "m-200055",
    "dosya": "data/kronoloji_bosluk1219_a.js",
-   "t": "1607-01-01",
+   "t": "1607-02-01",
+   "eski_t": "1607-01-01",
    "alanlar": [
-    "gun"
-   ],
-   "gun": "1607"
+    "t",
+    "kesinlik"
+   ]
   },
   {
    "kimlik": "m-039671",
@@ -1102,12 +1083,12 @@
   {
    "kimlik": "m-017885",
    "dosya": "data/kronoloji_cok_1923_1945.js",
-   "t": "1933-11-01",
-   "eski_t": "1933-01-01",
+   "t": "1933-01-01",
    "alanlar": [
-    "t",
+    "gun",
     "kesinlik"
-   ]
+   ],
+   "gun": "1933"
   },
   {
    "kimlik": "m-017889",
@@ -2514,8 +2495,10 @@
   {
    "kimlik": "m-015562",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1854-01-01",
+   "t": "1854-01-06",
+   "eski_t": "1854-01-01",
    "alanlar": [
+    "t",
     "kesinlik",
     "d"
    ],
@@ -3064,8 +3047,10 @@
   {
    "kimlik": "m-013150",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1709-01-01",
+   "t": "1709-08-01",
+   "eski_t": "1709-01-01",
    "alanlar": [
+    "t",
     "kesinlik",
     "d"
    ],
@@ -3129,8 +3114,10 @@
   {
    "kimlik": "m-015191",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1834-01-01",
+   "t": "1834-01-09",
+   "eski_t": "1834-01-01",
    "alanlar": [
+    "t",
     "kesinlik",
     "d"
    ],
@@ -3175,8 +3162,10 @@
   {
    "kimlik": "m-017182",
    "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1917-01-01",
+   "t": "1917-12-19",
+   "eski_t": "1917-01-01",
    "alanlar": [
+    "t",
     "kesinlik",
     "d"
    ],

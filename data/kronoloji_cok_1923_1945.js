@@ -195,7 +195,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Arnavutluk' https://islamansiklopedisi.org.tr/arnavutluk : \"Zogu 24 Aralık 1924’te Yugoslav desteği ile tekrar ülkesine döndü\" · LoC Country Study Albania 'Government and Politics' http://countrystudies.us/albania/27.htm : \"On December 13, 1924, Zogu's Yugoslav-backed army crossed into Albanian territory.\"",
   ic_not_d:"13 Aralık = sınırı geçiş (LoC), 24 Aralık = dönüş/iktidar (TDV) — çelişki değil, sürecin iki ucu. Noli ayaklanması LoC'de 'July 1924' (gün yok) — yazılmadı." },
 
-{ kimlik:"m-017783","toprak":false,  t:"1925-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Temmuz 1925 (gün TDV'de yok)", ic_not_t:"LAB-3112: t 1925-01-01 → 1925-07-01; dayanak: Temmuz 1925 · LAB-3112c (sayfa açılmadı, geri dönüş): t 1925-07-01 → 1925-01-01 (eski yıl günü); aday: Temmuz 1925; TDV/suriye açılamadı; kayıttaki dayanak: TDV İslâm Ansiklopedisi 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"Ancak Sultan Atraş liderliğinde Temmuz 1925’te Cebelidürûz’da başlayan isyan sonunda Fransızlar mağlûp oldu.\" ; \"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baharına kadar sürdü.\"", kesinlik:"yil",
+{ kimlik:"m-017783","toprak":false,  t:"1925-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Temmuz 1925 (gün TDV'de yok)", ic_not_t:"LAB-3112: t 1925-01-01 → 1925-07-01; dayanak: Temmuz 1925 · LAB-3112c (sayfa görülmedi, geri dönüş): t 1925-07-01 → 1925-01-01 (eski yıl günü); aday: Temmuz 1925; TDV/suriye açılamadı; kayıttaki dayanak: TDV İslâm Ansiklopedisi 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"Ancak Sultan Atraş liderliğinde Temmuz 1925’te Cebelidürûz’da başlayan isyan sonunda Fransızlar mağlûp oldu.\" ; \"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baharına kadar sürdü.\"", kesinlik:"yil",
   b:"Suriye'de Sultan Atraş önderliğinde Büyük Dürzî İsyanı başladı",
   tur:"ic-savas",
   onem:4,
@@ -446,7 +446,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Albania 28.htm : \"Zogu resisted until an uprising in the northern mountains pressured the Albanian leader to conclude the First Treaty of Tiranë with the Italians in November 1926.\" · Columbia Encyclopedia 'Zog' https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/zog (özet)",
   ic_not_d:"GÜN BULUNAMADI (Kasım 1926) — YYYY-01-01 kuralı. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1926-11-01" },
 
-{ kimlik:"m-017802","toprak":true,  t:"1926-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Şubat 1926 (gün bilinmiyor; TDV senusiyye) — TDV berka: 1927", ic_not_t:"LAB-3112: t 1926-01-01 → 1926-02-01; dayanak: 1926 yılı Şubat ayında Cağbûb’u · LAB-3112c (sayfa açılmadı, geri dönüş): t 1926-02-01 → 1926-01-01 (eski yıl günü); aday: Şubat 1926; TDV/senusiyye açılamadı; TDV/berka 1927 der; kayıttaki dayanak: TDV İslâm Ansiklopedisi 'SENÛSİYYE' https://islamansiklopedisi.org.tr/senusiyye : \"iktidarı ele geçiren faşist idare 1926 yılı Şubat ayında Cağbûb’u, 1931 yılı Ocak ayında Kufra’yı ele geçirdi.\"", kesinlik:"yil",
+{ kimlik:"m-017802","toprak":true,  t:"1926-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Şubat 1926 (gün bilinmiyor; TDV senusiyye) — TDV berka: 1927", ic_not_t:"LAB-3112: t 1926-01-01 → 1926-02-01; dayanak: 1926 yılı Şubat ayında Cağbûb’u · LAB-3112c (sayfa görülmedi, geri dönüş): t 1926-02-01 → 1926-01-01 (eski yıl günü); aday: Şubat 1926; TDV/senusiyye açılamadı; TDV/berka 1927 der; kayıttaki dayanak: TDV İslâm Ansiklopedisi 'SENÛSİYYE' https://islamansiklopedisi.org.tr/senusiyye : \"iktidarı ele geçiren faşist idare 1926 yılı Şubat ayında Cağbûb’u, 1931 yılı Ocak ayında Kufra’yı ele geçirdi.\"", kesinlik:"yil",
   b:"İtalyanlar Senûsî merkezi Cağbûb'u ele geçirdi",
   tur:"toprak-kayip",
   onem:3,
@@ -1485,7 +1485,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'FAYSAL I' https://islamansiklopedisi.org.tr/faysal-i : \"30 Haziran 1930’da İngiltere ile imzaladığı yeni bir antlaşma ile de Irak’ın bağımsızlığına kavuşmasını sağladı. 3 Ekim 1932’de ülkesinin Milletler Cemiyeti’ne kabul edilmesini temin eden Faysal, İngiltere’ye giderken uğradığı İsviçre’nin Bern şehrinde 8 Eylül 1933 tarihinde kalp sektesinden öldü.\"",
   ic_not_d:"Z7 (ZAMAN-Z7-1008) ekledi. Başlıktaki 'İngiliz mandası sona erdi' TDV'nin 'Irak’ın bağımsızlığına kavuşmasını sağladı' cümlesinin karşılığıdır. Taraf yalnız irak-kralligi: başlıkta İngiltere adı geçtiği için ingiltere tarafı eklenmedi (2s TARAF sahte kapanış tuzağı, ONCE1281-2I-MADDE-1005)." },
 
-{ kimlik:"m-017885","toprak":false,  t:"1933-11-01", ic_not_t:"LAB-3112: t 1933-01-01 → 1933-11-01; dayanak: k: TDV Afganistan «Kasım 1933'te şahsî bir düşmanı tarafından öldürülen Nâdir Şah'ın yerine ... oğlu Zâhir Şah geçti»", kesinlik:"ay",
+{ kimlik:"m-017885","toprak":false,  t:"1933-01-01", ic_not_gun:"LAB-3112d: önceki etiket: Kasım 1933 (gün TDV'de yok)", ic_not_t:"LAB-3112: t 1933-01-01 → 1933-11-01; dayanak: k: TDV Afganistan «Kasım 1933'te şahsî bir düşmanı tarafından öldürülen Nâdir Şah'ın yerine ... oğlu Zâhir Şah geçti» · LAB-3112d (sayfada gün görülmedi, geri dönüş): t 1933-11-01 → 1933-01-01 (eski yıl günü); aday: Kasım 1933; TDV/afganistan açılamadı (bir kez denendi, 403); kayıttaki dayanak: TDV İslâm Ansiklopedisi 'AFGANİSTAN' https://islamansiklopedisi.org.tr/afganistan : \"Kasım 1933’te şahsî bir düşmanı tarafından öldürülen Nâdir Şah’ın yerine, ülkede kargaşalık çıkmasına fırsat vermeyen kardeşlerinin desteğiyle, oğlu Zâhir Şah geçti.\"", kesinlik:"yil",
   b:"Nâdir Şah öldürüldü, oğlu Zâhir Şah tahta çıktı",
   tur:"hanedan",
   onem:4,
@@ -1493,12 +1493,12 @@ window.KRONOLOJI_COK_1923_1945 = [
   kapsam:"ic",
   etiket:["hanedan", "suikast", "konu-siyasi"],
   taraflar:["afganistan"],
-  gun:"Kasım 1933 (gün TDV'de yok)",
+  gun:"1933",
   yer:"Kâbil", yer_id:"Kâbil",
   yer_kon:[34.53, 69.17],
   d:"Nâdir Şah şahsî bir düşmanı tarafından öldürüldü; kardeşlerinin desteğiyle oğlu Zâhir Şah kargaşa çıkmadan tahta geçti ve 1973'e kadar hüküm sürdü.",
   kaynak:"TDV İslâm Ansiklopedisi 'AFGANİSTAN' https://islamansiklopedisi.org.tr/afganistan : \"Kasım 1933’te şahsî bir düşmanı tarafından öldürülen Nâdir Şah’ın yerine, ülkede kargaşalık çıkmasına fırsat vermeyen kardeşlerinin desteğiyle, oğlu Zâhir Şah geçti.\"",
-  ic_not_d:"Ay kaynakta (Kasım), gün hiçbir açılan kaynakta yok (LOC yalnız '1933'); ay biçimi yasak → 1933-01-01. Gün bulunursa düzeltilmeli; 01-01 kaydı Sâdâbâd/1931 sıralamasını bozmaz ama yıl içi sıralama yanlış. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1933-11-01" },
+  ic_not_d:"Ay kaynakta (Kasım), gün hiçbir açılan kaynakta yok (LOC yalnız '1933'); ay biçimi yasak → 1933-01-01. Gün bulunursa düzeltilmeli; 01-01 kaydı Sâdâbâd/1931 sıralamasını bozmaz ama yıl içi sıralama yanlış." },
 
 { kimlik:"m-017886","toprak":true,  t:"1933-01-01",
   b:"Cimma Sultanlığı'nın özerkliği sona erdi, bölge Habeş valilerine bağlandı",
