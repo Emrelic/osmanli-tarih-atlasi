@@ -197,7 +197,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Piyemonte'nin Fransa'ya ilhakı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","sardinya-piyemonte","isvicre"],
   d:"Piyemonte kesin olarak Fransa'ya katıldı. Piyemonte'nin İsviçre ile olan sınırı böylece Fransa'nın sınırı oldu.",
-  kaynak:"S. Cavicchioli, Italies 6 (2002)" },
+  kaynak:"S. Cavicchioli, Italies 6 (2002)", yer:"Torino, Aosta" },
 
 { kimlik:"m-014622","toprak":true,  odak_yer:["Amsterdam","Rotterdam","Lahey (Den Haag)","Utrecht","Groningen","Leeuwarden","Enschede"], ic_not_odak:"ODAK-3112: ilhak edilen kentler detayda sayılıyor", t:"1810-07-09", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","hollanda"], sinir_id:"dg5-nl-de",
   b:"Hollanda Krallığı Fransa’ya ilhak edildi (Rambouillet Kararnamesi)", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
