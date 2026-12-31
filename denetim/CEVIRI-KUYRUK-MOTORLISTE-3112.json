@@ -1,0 +1,133 @@
+{
+ "aciklama": "Motor listesi 31.12.2026 (commit 3ea417207): çeviri isteyen yeni kayıtlar. Kaynak dil Türkçe. `arac/ceviri.py kuyruk` bu kayıtları paketler yenilenmediği için henüz görmez; paketten sonra /ceviri-yenile bunları kendi kimliğiyle kuyruğa alır.",
+ "kunye": {
+  "tesalya-hakimligi": {
+   "ad": "Tesalya Hâkimliği (Tırhala)",
+   "baskent": "Tırhala",
+   "ozet": "Simeon Uroş'un 1359'da Tırhala'da kurduğu, Sırbistan'dan bağımsız hâkimiyet. Oğlu Yuannis keşiş olunca Aleksios Angelos'a geçti."
+  },
+  "sibirya-gecici-hukumeti": {
+   "ad": "Geçici Sibirya Hükûmeti ve Direktuvar (Omsk)",
+   "baskent": "Omsk",
+   "ozet": "Bolşevikler Batı Sibirya'dan çekilince kurulan geçici yönetimler: Batı Sibirya Komiserliği, Geçici Sibirya Hükûmeti ve Ufa Direktuvarı. 18 Kasım 1918'de Omsk darbesiyle yerini Kolçak aldı."
+  },
+  "darvaz-sahligi": {
+   "ad": "Darvaz Şahlığı",
+   "baskent": "Kal'a-i Hum",
+   "ozet": "Yukarı Pyanc'ta yerli şahların yönettiği dağ ülkesi. İsmail Şah 1845-1863 arasında yeniden güçlendirdi; Buhara 1877-1878 kışında aldı."
+  },
+  "karategin-beyligi": {
+   "ad": "Karategin Beyliği",
+   "baskent": "Garm",
+   "ozet": "Raşt vadisinde yerli beylerin yönettiği dağ ülkesi. Hokand ile Buhara arasında çekişmeli kaldı; 1876'da Rusya Buhara'nın mülkü saydı."
+  },
+  "katagan-mirligi": {
+   "ad": "Katagan (Kunduz) Mirliği",
+   "baskent": "Kunduz",
+   "ozet": "Katagan Özbeklerinin Kunduz merkezli mirliği. Murad Bey 1829'da Bedahşan'ı ezdi ve Vahan'dan Belh'e dek hâkim oldu; Afganlar Kunduz'u 1859'da aldı."
+  },
+  "bedahsan-mirligi": {
+   "ad": "Bedahşan Mirliği (Yârî hanedanı)",
+   "baskent": "Feyzâbâd",
+   "ozet": "Mîr Yâr Bey'in 1680'de Feyzâbâd'ı merkez yapmasıyla başlayan mirlik. Kunduz miri Murad Bey 1829'da şehri yıktı."
+  },
+  "taskent-beyligi": {
+   "ad": "Taşkent Beyliği (Yunus Hoca)",
+   "baskent": "Taşkent",
+   "ozet": "Yunus Hoca ve oğullarının yönettiği bağımsız şehir beyliği. Hokand hanı Âlim 1808'de aldı."
+  },
+  "avar-hanligi": {
+   "ad": "Avar Hanlığı (Hunzah)",
+   "baskent": "Hunzah",
+   "ozet": "Dağıstan hanlıklarının en önemlisi. Hanı 1803'te Rusya'ya bağlılık yemini etti; 1813 Gülistan Antlaşması'ndan sonra Rusya'ya bağlı sürdü.",
+   "tabi_yazi": [
+    "Rusya'ya bağlı"
+   ]
+  },
+  "bulala": {
+   "ad": "Bulala Hâkimiyeti (Kânim)",
+   "baskent": "",
+   "ozet": "Kânim-Bornu hükümdarı Ömer b. İdris'in çekilmesinden sonra Kânim'i tutan Bulala'nın hâkimiyeti. 1580'lerde Kânim, Bornu ile Bulala arasında bölüşüldü."
+  },
+  "allada-kralligi": {
+   "ad": "Allada (Ardra) Krallığı",
+   "baskent": "Allada",
+   "ozet": "Bugünkü Benin'in güneyinde yaklaşık 1575'te kurulan krallık. Dahomey kralı Agaja 1724'te aldı."
+  },
+  "whydah-kralligi": {
+   "ad": "Whydah (Ouidah) Krallığı",
+   "baskent": "",
+   "ozet": "Ouidah limanına hâkim kıyı krallığı. Dahomey Mart 1727'de yıktı."
+  },
+  "etrurya-kralligi": {
+   "ad": "Etrurya Krallığı",
+   "baskent": "Floransa",
+   "ozet": "Toskana'da Bourbon-Parma hanedanı için kurulan, Fransa'ya bağımlı krallık. Kral Ludovico 12 Ağustos 1801'de Floransa'ya girdi; hanedan 10 Aralık 1807'de ayrıldı ve ülke Fransa'ya katıldı."
+  },
+  "ambrosian-cumhuriyeti": {
+   "ad": "Ambrosian Cumhuriyeti (Milano)",
+   "baskent": "Milano",
+   "ozet": "Milano'da 14 Ağustos 1447'de kurulan, 26 Şubat 1450'de yerini yeniden dükalığa bırakan cumhuriyet."
+  },
+  "karenni": {
+   "ad": "Karenni Beylikleri",
+   "baskent": "Loikaw",
+   "ozet": "Loikaw çevresindeki beylikler. Doğu Karenni 1889'da İngiltere'ye haraç veren tâbi beylik oldu, İngiliz Hindistanı'na katılmadı. İngiliz üstünlüğü 4 Ocak 1948'de, Birmanya'nın bağımsızlığıyla sona erdi.",
+   "tabi_yazi": [
+    "İngiltere'ye tâbi"
+   ]
+  },
+  "tokat-emirligi": {
+   "ad": "Tokat Emirliği (Şeyh Necib)",
+   "baskent": "Tokat",
+   "ozet": "Kadı Burhâneddin'in Tokat'a gönderdiği, ama Aralık 1381'de ilan ettiği sultanlığı tanımayan Şeyh Necib ile arkadaşlarının (Seyyidi Hüsam, Feridun) yönetimi. Burhâneddin kaleyi 1382'de alamadı; Necib sonra teslim etti."
+  }
+ },
+ "madde": {
+  "m-966101": {
+   "t": "1801-08-12",
+   "b": "Etrurya kralı Ludovico Floransa'ya girdi",
+   "d": "Fransa'nın işgal ettiği Toskana, Bourbon-Parma hanedanına Etrurya Krallığı olarak verildi. Yeni kral 12 Ağustos 1801'de başkente girdi."
+  },
+  "m-966102": {
+   "t": "1447-08-14",
+   "b": "Milano'da Ambrosian Cumhuriyeti ilan edildi",
+   "d": "Milano Dükalığı'nın yerini iki buçuk yıl süren bir cumhuriyet aldı."
+  },
+  "m-966103": {
+   "t": "1450-02-26",
+   "b": "Ambrosian Cumhuriyeti sona erdi, Milano yeniden dükalık oldu",
+   "d": "Milano yeniden dükalık oldu."
+  },
+  "m-966104": {
+   "t": "1803-01-01",
+   "b": "Avar hanı Rusya'ya bağlılık yemini etti",
+   "d": "Dağıstan hanlıklarının en önemlisi olan Hunzah merkezli Avar Hanlığı'nın hanı 1803'te yemin etti. İran bölge üzerindeki iddiasını 1813'e dek sürdürdü."
+  },
+  "m-966105": {
+   "t": "1671-01-01",
+   "b": "Fransızlar Whydah krallığında ticaret istasyonu kurdu",
+   "d": "Kıyı krallığının okunan en eski tanığı bu istasyondur; krallığın kuruluş yılı bilinmiyor."
+  },
+  "m-966106": {
+   "t": "1829-01-01",
+   "b": "Kunduz miri Murad Bey Bedahşan'ı ezdi, Feyzâbâd'ı yıktı",
+   "d": "Murad Bey bu seferle Vahan'dan Belh'e uzanan bir hâkimiyet kurdu."
+  },
+  "m-966107": {
+   "t": "1385-01-01",
+   "b": "Şeyh Necib Tokat'ı Kadı Burhâneddin'e teslim etti",
+   "d": "Kadı Burhâneddin 1382'de kaleyi alamamıştı. Teslim, 1385-86 kışından önce gerçekleşti; günü bilinmiyor."
+  },
+  "m-966108": {
+   "t": "1381-12-01",
+   "b": "Tokat kalesi Kadı Burhâneddin'in sultanlığını tanımadı",
+   "d": "Kadı Burhâneddin Aralık 1381'de Sivas'ta sultanlığını ilan etti. Daha önce ona bağlı olan Şeyh Necib, Seyyidi Hüsam ve Feridun bunu tanımadı ve Tokat'ı ellerinde tuttu."
+  },
+  "m-966109": {
+   "t": "1948-01-04",
+   "b": "Karenni üzerindeki İngiliz üstünlüğü sona erdi",
+   "d": "Birmanya bağımsız olurken İngiltere'nin Karenni beylikleriyle yaptığı antlaşmalar da hükümden düştü. Loikaw Birmanya Birliği'nde kaldı."
+  }
+ }
+}

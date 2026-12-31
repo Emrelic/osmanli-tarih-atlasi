@@ -100,8 +100,8 @@ window.KRONOLOJI_HABSBURG = [
 // I. KURULUŞ VE İKİ CEPHE (1526-1608)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-010814","toprak":true,  t:"1526-08-29", b:"Mohaç Meydan Savaşı ve Habsburg mirasının doğuşu", tur:"kurulus", onem:5, dunya:5, kapsam:"dis", yer_id:"Mohaç",
-  etiket:["askeri","hanedan","toprak-kazanc","konu-askeri","konu-siyasi","konu-hanedan"],
+{ kimlik:"m-010814","toprak":false,  t:"1526-08-29", b:"Mohaç Meydan Savaşı ve Habsburg mirasının doğuşu", tur:"kurulus", onem:5, dunya:5, kapsam:"dis", yer_id:"Mohaç",
+  etiket:["askeri","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
   d:"Macar Kralı II. Lajos'un Mohaç'ta ölmesiyle Jagellon hanedanı sona erdi ve Bohemya ile Macaristan taçları eniştesi Habsburglu Ferdinand'a kaldı. Avusturya tarihyazımı bu günü, Alpler'deki bir arşidüklüğü Orta Avrupa imparatorluğuna dönüştüren dönüm noktası sayar. Aynı gün üç asır sürecek Osmanlı-Habsburg mücadelesini de başlattı.",
   kaynak:"TDV `avusturya`: \"1526 Mohaç Meydan Savaşı sonunda Macar Krallığı'nın yıkılması… XVI. yüzyıl boyunca devam edecek olan Osmanlı-Avusturya mücadelelerinin başlıca sebebini teşkil\" · Die Welt der Habsburger: 1526 Wendepunkt, Ferdinand Bohemya ve Macaristan'ı miras aldı", ic_not_kaynak:"depo savaslar.js" },
 

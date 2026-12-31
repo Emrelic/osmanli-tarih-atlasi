@@ -255,7 +255,7 @@ for no, (i, j) in enumerate(DEGISEN):
     par = [(i, K1A), (K1B, j)] if i <= K1A and K1B <= j else [(i, j)]
     for m, (a, b) in enumerate(par):
         if uzunluk(FI[a:b + 1]) >= 3:
-            yaz("fr-y-%s%d" % (AD[no], m), FI[a:b + 1], "1947-09-15", SON, ["1947"], "E",
+            yaz("fr-y-%s%d" % (AD[no], m), FI[a:b + 1], "1947-02-10", SON, ["1947"], "E",
                 "1947 Paris antlaşması md. 2 sonrası hat (bugünkü sınır).", U_FR, NE)
 
 # FRA-ITA hatti kuzeyden guneye: Italya solda.
@@ -271,13 +271,13 @@ print("tende bati uclari -> FI", i0, i1, round(km(FI[i0], bati[0]), 1), round(km
 tende_eski = FI[144:i0 + 1] + bati + FI[i1:194]
 for no, (i, j) in enumerate(DEGISEN):
     if no < 4:
-        parcalar_ = [("0", FI[i:j + 1], "1947-09-15")]
+        parcalar_ = [("0", FI[i:j + 1], "1947-02-10")]
         ack = "1947'de Fransa'ya geçen kesimde eski hat yerine modern hat vekil (fark birkaç km; eski hat Fransa tarafındadır)."
         geo = NE
     else:
         a, b = yakin(tende_eski, FI[K1A]), yakin(tende_eski, FI[K1B])
-        parcalar_ = [("0", tende_eski[:a + 1], "1947-09-15"), ("k", tende_eski[a:b + 1], "1946-06-18"),
-                     ("1", tende_eski[b:], "1947-09-15")]
+        parcalar_ = [("0", tende_eski[:a + 1], "1947-02-10"), ("k", tende_eski[a:b + 1], "1946-06-18"),
+                     ("1", tende_eski[b:], "1947-02-10")]
         ack = ("Tende ve La Brigue komünlerinin Fransız komşularıyla sınırı eski (1860-1947) hattın vekili; "
                "yukarı Tinée/Vésubie'de İtalya'da kalan komün parçaları ayrıştırılamadı, modern hat kullanıldı.")
         geo = NE + " + " + GB_C06
@@ -347,7 +347,7 @@ rap_i = birlesik([g for n, g in si if n.startswith(ITA_SI)] + [g for n, g in hr 
                  + [g for n, g in komun if n in ("Tarvisio", "Chiusaforte")])
 rap_y = birlesik([g for n, g in si if not n.startswith(ITA_SI)] + [g for n, g in hr if n in HY])
 for m, h in enumerate(ortak(rap_i, rap_y, 8)):
-    yaz("rapallo%d" % m, h, "1920-11-12", "1947-09-15", ["rapallo", "1947"], "D",
+    yaz("rapallo%d" % m, h, "1920-11-12", "1947-02-10", ["rapallo", "1947"], "D",
         "Rapallo (1920) hattı; bugünkü belediye sınırlarıyla vekil.",
         "belediye sınırı antlaşma hattını birkaç km sapmayla izler; Fiume kıyı koridoru ve Rječina kesimi yazılmadı.",
         GB_SI + " + " + GB_IT)
@@ -356,10 +356,10 @@ IS = modern("ITA-SVN")
 # Atlas A bolgesini (Trieste) 1947'den beri Italya boyar: serbest toprak yalniz B bolgesidir.
 # Q = Italya - Yugoslavya - B bolgesi uclu noktasi (Koper'in dogu ucu) yakini.
 Q = yakin(IS, (13.87, 45.60))
-yaz("yu1947", IS[:Q + 1], "1947-09-15", "1981-01-01", ["1947"], "D",
+yaz("yu1947", IS[:Q + 1], "1947-02-10", "1981-01-01", ["1947"], "D",
     "Paris 1947 md. 3-4 hattı; modern hat vekil.",
     "1947-1954'te Trieste çevresinde antlaşma hattı A bölgesi nedeniyle farklıydı; atlas A bölgesini İtalya boyar.", NE,
-    taraf=iki(IS[:Q + 1], (13.45, 45.95), "italya-cumhuriyeti", "yugoslavya-federal", "1947-09-15", "1981-01-01"))
+    taraf=iki(IS[:Q + 1], (13.45, 45.95), "italya-cumhuriyeti", "yugoslavya-federal", "1947-02-10", "1981-01-01"))
 yaz("yu1954-guney", IS[Q:], "1954-10-05", "1981-01-01", ["1947"], "D",
     "1954'ten sonra A/B bölge hattı devlet sınırı; modern hat vekil.", "1954 küçük düzeltmeleri yaklaşık.", NE,
     taraf=iki(IS[Q:], (13.78, 45.66), "italya-cumhuriyeti", "yugoslavya-federal", "1954-10-05", "1981-01-01"))
@@ -376,6 +376,11 @@ for m, h in enumerate(ortak(Bu, birlesik(dis), 8)):
         "B bölgesinin güney/doğu sınırı; bugünkü belediye sınırları vekil.",
         "B bölgesi kaza sınırı belediye sınırlarıyla yaklaşıklandı.", GB_SI,
         taraf=iki(h, (13.62, 45.44), "triyeste-serbest-toprak", "yugoslavya-federal", "1947-09-15", "1954-10-05"))
+    # imza (10.02.1947) ile yururluk (15.09.1947) arasi: toprak henuz Italya'da, cevresi Yugoslavya'da
+    yaz("fts-on-b%d" % m, h, "1947-02-10", "1947-09-15", ["1947"], "D",
+        "Paris 1947 imzasından yürürlüğüne kadar İtalya - Yugoslavya hattı, sonradan B bölgesinin güney/doğu sınırı; bugünkü belediye sınırları vekil.",
+        "B bölgesi kaza sınırı belediye sınırlarıyla yaklaşıklandı.", GB_SI,
+        taraf=iki(h, (13.62, 45.44), "italya-cumhuriyeti", "yugoslavya-federal", "1947-02-10", "1947-09-15"))
 
 # ========== 5) VATIKAN ==========
 V = modern("ITA-VAT")

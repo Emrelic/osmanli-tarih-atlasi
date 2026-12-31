@@ -197,6 +197,15 @@ SAYAC = {"duvar_kesilen_km2": 0.0, "duvar_gecen_n": 0, "duvar_gecen_km2": 0.0,
 _AKTIF = {}   # o an hesaplanan kesidin `rapor`u (`kesit_dolgu` koyar; `_paylas_hucre` sayaçlarını ona yazar)
 
 CINSLER =("bosluk", "koridor", "enklav-bag", "paylasim")
+# B-EKSKLAV-KOPRU-1228 (post-it #592): devletin İKİ ayrı gövde parçasını birleştiren dolgu, iki ucu açık
+# olduğu için "koridor" sayılıp ağızlarından kırpılıyor ve bütünüyle siliniyordu. Bayrak açıkken böyle
+# parça `enklav-bag`dir, kırpılmaz. VARSAYILAN KAPALI (MOTOR_DOLGU_KOPRU=1 açar).
+KOPRU = os.environ.get("MOTOR_DOLGU_KOPRU") == "1"
+# B-587 (post-it #587): kapanış yayı çeyrek dairede 2 kenarla çiziliyor; 201,6 km yarıçapta her kenar
+# 2·r·sin(22,5°) = 154 km'ye varan DÜMDÜZ bir kiriştir ("cetvelle çizilmiş gibi"). MOTOR_DOLGU_YAY=8
+# kirişi en çok 40 km'ye indirir. VARSAYILAN 2 = eski sonuç bit bit. Açılınca bütün kapanışlar yeniden
+# hesaplanır (önbellek tuzu değişir). Düz köşe sayısını azaltır; kenarı sırta/nehre YASLAMAZ.
+YAY = int(os.environ.get("MOTOR_DOLGU_YAY", "2") or "2")
 # Hesap yolu: "devlet" (birim = tek devlet + 1 sıçrama, ÖNBELLEKLİ) ·
 # "butun" (eski tek parça hesap). İkincisi üretim için DEĞİL, bit bit
 # aynılık sınavının karşı tarafı içindir (M-4848 ②. şart).
@@ -282,6 +291,10 @@ _KURAL = {"yaricap_km": YARICAP_KM, "esik_km2": ESIK_KM2,
           "paylasim_adim_km": PAYLASIM_ADIM_KM,
           "paylasim_nokta_tavan": PAYLASIM_NOKTA_TAVAN,
           "surtunme": SURTUNME, "delik": DELIK_KURALI}
+if KOPRU:
+    _KURAL["kopru"] = 1
+if YAY != 2:
+    _KURAL["yay"] = YAY
 # ── TUZUN KAPSAMI = İŞİN OKUDUĞU KOD (DOLGU-YEREL-1127) ─────────────────────────────────────
 # Eskiden tuz BÜTÜN DOSYANIN özetiydi: dosyaya tek yorum satırı ya da bir ilerleme sayacı eklemek
 # bütün Ⓑ kayıtlarını çöpe atıyordu ⇒ "koşuyu durdur, küçük bir şeyi düzelt, kaldığı yerden sürdür"
@@ -545,8 +558,16 @@ def _talep(g, kara_hazir, kara, r_km):
 # artık kapanışlara dokunmaz. (Kaynak metni dosyadan `ast` ile, evrensel satır sonuyla alınır ⇒ satır
 # sonu biçiminden ve modülün nasıl yüklendiğinden bağımsız.) `_TALEP_ADLAR` ve `_TALEP_KAYNAK`
 # dosyanın başında, `_ONB_TUZ` ile birlikte kurulur.
+if YAY != 2:
+    # İki işlevin kaynak metni kapanış önbelleğinin tuzudur (yukarıda): `quad_segs` metinde değiştirilseydi
+    # bayrak KAPALIYKEN de bütün kapanışlar çöpe giderdi. Onun için yalnız bayrak açıkken yeniden derlenir.
+    for _ya in ("_deniz_kapanisi", "_talep"):
+        _yk = _KAYNAK_PARCA[os.path.abspath(__file__)][_ya]
+        if _yk.count("quad_segs=2") != 2:
+            raise RuntimeError("MOTOR_DOLGU_YAY: %s içinde 2 yay bekleniyordu" % _ya)
+        exec(compile(_yk.replace("quad_segs=2", "quad_segs=%d" % YAY), "dolgu:%s:yay" % _ya, "exec"), globals())
 _TALEP_TUZ = json.dumps({
-    "surum": "talep-1", "kaynak": _TALEP_KAYNAK,
+    "surum": "talep-1" if YAY == 2 else "talep-1-yay%d" % YAY, "kaynak": _TALEP_KAYNAK,
     "kural": {"deniz": DENIZ_KURALI, "deniz_esik_km2": DENIZ_ESIK_KM2, "deniz_yaricap_km": DENIZ_YARICAP_KM,
               "kaba_tol": KABA_TOL, "temas": TEMAS},
 }, sort_keys=True, ensure_ascii=False)
@@ -812,6 +833,10 @@ def _cins(parca, govde, a_tampon, dis_sinir=None):
     except Exception:
         derin = 0.0
     if derin > agiz_uz:
+        if KOPRU:
+            _uc = [q for q in _parcalar(govde) if q.intersects(parca) and _km2(q) >= ESIK_KM2]
+            if len(_uc) >= 2:
+                return "enklav-bag"
         return "koridor"
     return "bosluk"
 
@@ -2304,7 +2329,170 @@ def dayama_ozeti():
                 s["govdesiz_yaka"], s.get("delik_n", 0), s.get("delik_km2", 0.0), s.get("ezber", 0), s["hata"]))
 
 
+# ═══════════════════════════════════════════════════════════════════════════
+# KAPALI BOŞLUK (KBK) — post-it #350/#351 · CLAUDE.md çöl kuralı ③ (Emre, 21 Aralık 2026)
+# ═══════════════════════════════════════════════════════════════════════════
+# Çevresi TEK devletle (ve denizle) kapalı, içinde başka devlet toprağı ya da sahipsiz yerleşim
+# bulunmayan boşluk o devlete boyanır; 403 km kapanış tavanı burada aranmaz.
+#   • Yalnız belgeli çağda (`MOTOR_DOLGU_KBK_GUN`, varsayılan 1884-01-01; tasarım
+#     denetim/DOLGU-KAPALI-BOSLUK-TASARIM-1221.md §2-3). Öncesinde 5 günlük menzil kuralı aynen kalır.
+#   • Engel: çağıranın verdiği kabile/devletsiz noktalar + o gün dilimi `__BOSLUK__` olan yerleşimler.
+#   • Kesit önbelleğinden SONRA eklenir (hat dayama gibi) ⇒ önbellek anahtarı etkilenmez.
+# VARSAYILAN KAPALI: MOTOR_DOLGU_KBK=1 açar.
+KBK = os.environ.get("MOTOR_DOLGU_KBK") == "1"
+KBK_GUN = os.environ.get("MOTOR_DOLGU_KBK_GUN", "1884-01-01")
+KBK_CINS = "kapali-bosluk"
+# İSTİSNA — GRÖNLAND: ana adanın boş kısmı KBK ile BOYANMAZ. Çöl kuralı ① belgeli egemenlik ister;
+# Danimarka'nın 1914'te adanın BÜTÜNÜ üzerindeki egemenliğini gösteren belge OKUNMADI (borç B-MP-4).
+# Belge okununca bu satır kaldırılır (ya da belge günüyle sınırlanır). Nokta, adayı kara maskesinde
+# tanımaya yarar; gövde ve olağan (403 km) dolgu etkilenmez.
+KBK_ISTISNA_ADA = {"Grönland": (-42.0, 72.0)}
+KBK_BOYUN = 0.01             # derece: bundan (×2) dar yarık iki boşluğu tek boşluk yapmaz
+if KBK:
+    CINSLER = CINSLER + (KBK_CINS,)
+_KBK_BOS = None
+_KBK_EZBER = {}
+_KBK_SAYAC = {"kesit": 0, "parca": 0, "km2": 0.0, "engelli_n": 0, "cok_komsulu_n": 0,
+              "istisna_n": 0, "hata": 0}
+
+
+def _kbk_bos_noktalar(ag):
+    """`ag` günü dilimi beyanlı boşluk (`__BOSLUK__`) olan yerleşimlerin konumları."""
+    global _KBK_BOS
+    if _KBK_BOS is None:
+        import girdi
+        _KBK_BOS = [(_gk(r["f"]), _gk(r["t"]), (y["lon"], y["lat"]))
+                    for y in girdi.yukle(sessiz=True) for r in (y.get("s") or [])
+                    if r.get("d") == "__BOSLUK__"]
+    return [k for f, s, k in _KBK_BOS if f <= ag < s]
+
+
+def _kapali_bosluk(tarih, govdeler, parcalar, kara, engel=None):
+    """[{"kim", "cins": "kapali-bosluk", "g"}]. Girdiler YALNIZ okunur."""
+    if kara is None or _gk(tarih) < _gk(KBK_GUN):
+        return []
+    dolu = [(x[0], x[1]) for x in govdeler if x[1] is not None and not x[1].is_empty]
+    dolu += [(p["kim"], p["g"]) for p in parcalar if not p["g"].is_empty]
+    if not dolu:
+        return []
+    bos = _kbk_bos_noktalar(_gk(tarih))
+    eng = list(shapely.points(bos)) if bos else []
+    if engel is not None and not engel.is_empty:
+        eng += list(getattr(engel, "geoms", [engel]))
+    anahtar = (tuple(sorted((k, _oz(g)) for k, g in dolu)), tuple(sorted(q.wkb for q in eng)))
+    if anahtar in _KBK_EZBER:
+        return _KBK_EZBER[anahtar]
+    _KBK_SAYAC["kesit"] += 1
+    # tek parçalara ayır: yoksa her küçük ada, değdiği devletin bütün gövdesini birleştirir (kesit 46 sn)
+    dolu = [(k, q) for k, g in dolu for q in _parcalar(g)]
+    agac, e_agac = STRtree([g for _k, g in dolu]), (STRtree(eng) if eng else None)
+    istisna = list(shapely.points(list(KBK_ISTISNA_ADA.values())))
+    out = []
+    for ada in _parcalar(kara):
+        if _km2(ada) < ESIK_KM2:
+            continue
+        ix = [int(q) for q in agac.query(ada, predicate="intersects")]
+        if not ix:
+            continue                                   # hiçbir devletin değmediği ada: komşu yok
+        if any(ada.covers(q) for q in istisna):
+            _KBK_SAYAC["istisna_n"] += 1
+            continue
+        b = _poli(ada.difference(unary_union([dolu[q][1] for q in ix])))
+        for c in _parcalar(_poli(b.buffer(-KBK_BOYUN))):
+            if _km2(c) < ESIK_KM2:
+                continue
+            c = c.buffer(KBK_BOYUN * 1.5)
+            c = _poli(c.intersection(_poli(shapely.clip_by_rect(b, *c.bounds))))
+            t = c.buffer(0.05)
+            kim = {dolu[int(q)][0] for q in agac.query(t, predicate="intersects")}
+            if len(kim) != 1:
+                _KBK_SAYAC["cok_komsulu_n"] += 1
+                continue
+            if e_agac is not None and len(e_agac.query(c, predicate="intersects")):
+                _KBK_SAYAC["engelli_n"] += 1
+                continue
+            for q in _parcalar(c):
+                if _km2(q) >= ESIK_KM2:
+                    out.append({"kim": next(iter(kim)), "cins": KBK_CINS, "g": q})
+                    _KBK_SAYAC["parca"] += 1
+                    _KBK_SAYAC["km2"] += _km2(q)
+    _KBK_EZBER.clear()                                 # yalnız son kesit: ardışık kesitler çoğu zaman aynı
+    _KBK_EZBER[anahtar] = out
+    return out
+
+
+# ── KIRINTI-2912 (B-MP-1): A gövdesinden silinen kırıntı (arac/kirinti.py) `aralıklar`da KIRINTI_KIM adıyla
+# gelir. Gövde SAYILMAZ; her kesitte o gün en uzun temaslı komşuya verilir. Kırıntı yoksa (MOTOR_KIRINTI
+# kapalı) bu yol hiç çalışmaz.
+KIRINTI_KIM = "__KIRINTI__"
+KIRINTI_CINS = "kirinti"
+KIRINTI_PAY = 0.004          # derece: seyreltmenin bıraktığı kılcal yarık bu payla kapanır
+if os.environ.get("MOTOR_KIRINTI") == "1":
+    CINSLER = CINSLER + (KIRINTI_CINS,)
+_KIRINTI_SAYAC = {"verilen": 0, "km2": 0.0, "komsusuz": 0, "hata": 0}
+
+
+def _kirinti_dolgu(kirintilar, govdeler, parcalar, kara):
+    """[{"kim", "cins": "kirinti", "g"}] — kırıntının boş kalan yeri, en uzun temaslı komşunun."""
+    dolu = [(x[0], x[1]) for x in govdeler if x[1] is not None and not x[1].is_empty]
+    dolu += [(p["kim"], p["g"]) for p in parcalar]
+    dolu = [(k, q) for k, g in dolu for q in _parcalar(g)]
+    if not dolu:
+        return []
+    agac, out = STRtree([g for _k, g in dolu]), []
+    bekleyen = [q for kr in kirintilar for q in _parcalar(kr)]
+    while bekleyen:                       # yalnız başka kırıntıya değen kırıntı, o devredilince sırasını alır
+        kalan = []
+        for q in bekleyen:
+            cev = q.buffer(0.035)           # kirinti.CEVRE'den (0,03) geniş: silinen her parçanın komşusu bulunur
+            yer = [(k, _poli(shapely.clip_by_rect(g, *cev.bounds)))
+                   for k, g in (dolu[int(i)] for i in agac.query(cev, predicate="intersects"))]
+            yer += [(o["kim"], o["g"]) for o in out if o["g"].intersects(cev)]
+            temas = {}
+            for k, g in yer:
+                temas[k] = temas.get(k, 0.0) + g.intersection(cev).area
+            if not temas:
+                kalan.append(q)
+                continue
+            bos = q.buffer(KIRINTI_PAY).difference(unary_union([g for _k, g in yer]))
+            if kara is not None:
+                bos = bos.intersection(_poli(shapely.clip_by_rect(kara, *cev.bounds)))
+            for b in _parcalar(_poli(bos)):
+                if _km2(b) >= 0.1:
+                    out.append({"kim": min(temas, key=lambda k: (-temas[k], k)), "cins": KIRINTI_CINS, "g": b})
+                    _KIRINTI_SAYAC["verilen"] += 1
+                    _KIRINTI_SAYAC["km2"] += _km2(b)
+        if len(kalan) == len(bekleyen):
+            _KIRINTI_SAYAC["komsusuz"] += len(kalan)
+            break
+        bekleyen = kalan
+    return out
+
+
 def kesit_dolgu_cagli(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **kw):
+    """`_kesit_dolgu_dayamali` + (bayrakla) kırıntının devri + (bayrakla) kapalı boşluk."""
+    kirintilar = [x[1] for x in govdeler if x[0] == KIRINTI_KIM]
+    if kirintilar:
+        govdeler = [x for x in govdeler if x[0] != KIRINTI_KIM]
+    parcalar, rapor = _kesit_dolgu_dayamali(tarih, govdeler, kara, kara_hazir, r_km=r_km, **kw)
+    if kirintilar:
+        try:
+            parcalar = list(parcalar) + _kirinti_dolgu(kirintilar, govdeler, parcalar, kara)
+        except Exception as e:
+            _KIRINTI_SAYAC["hata"] += 1
+            _hata("kirinti", "-", e)
+    if not KBK:
+        return parcalar, rapor
+    try:
+        ek = _kapali_bosluk(tarih, govdeler, parcalar, kara, kw.get("engel"))
+    except Exception as e:
+        _KBK_SAYAC["hata"] += 1
+        _hata("kapali-bosluk", "-", e)
+        ek = []
+    return (list(parcalar) + ek if ek else parcalar), rapor
+
+
+def _kesit_dolgu_dayamali(tarih, govdeler, kara=None, kara_hazir=None, r_km=None, **kw):
     """`kesit_dolgu` + MÖ kısıtı (bkz. `MO_YARICAP_KM`) + (bayrakla) hatta dayama."""
     if not DAYAMA:
         return _kesit_dolgu_cagli(tarih, govdeler, kara, kara_hazir, r_km=r_km, **kw)
@@ -2841,6 +3029,10 @@ def _kesit_dongusu(araliklar, kara, cikti, tarihler, ufuk_gun, baglam_fn, ilerle
                       "kesit": len(tarihler)})
     if DAYAMA:
         print("  " + dayama_ozeti(), flush=True)
+    if KIRINTI_CINS in CINSLER:
+        print("  🧹 KIRINTI devri: %s" % _KIRINTI_SAYAC, flush=True)
+    if KBK:
+        print("  🧭 KAPALI BOŞLUK: %s" % _KBK_SAYAC, flush=True)
     return len(kayitlar), boy, cins_sayac, time.time() - t0
 
 

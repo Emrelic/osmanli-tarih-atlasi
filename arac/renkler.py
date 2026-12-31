@@ -585,11 +585,11 @@ BOYALAR = {
     "lorraine-dukaligi": ("Lorraine Dükalığı", "#fc005a"),
     "liege-piskoposlugu": ("Liège Prens-Piskoposluğu", "#78068a"),
     "orkney-kontlugu": ("Orkney Kontluğu", "#00d25a"),
-    "amalfi-cumhuriyeti": ("Amalfi Cumhuriyeti/Dükalığı", "#04a25c"),
+    "amalfi-cumhuriyeti": ("Amalfi Cumhuriyeti/Dükalığı", "#e418ae"),
     "karintiya-dukaligi": ("Karintiya Dükalığı", "#3e8b32"),
     "kilva-sultanligi": ("Kilve (Kilwa Kisiwani) Sultanlığı", "#9b749b"),
     "trablus-benihazrun": ("Benî Hazrun (Trablus) Emirliği", "#03c78a"),
-    "cenova": ("Cenova Cumhuriyeti", "#43a3f8"),
+    "cenova": ("Cenova Cumhuriyeti", "#633c0c"),
     "granada-ziriler": ("Zîrîler (Gırnata Taifası)", "#6c1e06"),
     "sevilla-abbadiler": ("Abbâdîler (Sevilla Taifası)", "#b85f79"),
     "utrecht-piskoposlugu": ("Utrecht Prens-Piskoposluğu (Nedersticht)", "#de72fc"),
@@ -621,7 +621,7 @@ BOYALAR = {
     "atina-dukaligi": ("Atina Dukalığı", "#0c3fcc"),
     "rostov-knezligi": ("Rostov Knezliği (Vladimir bağlısı)", "#06cc84"),
     "yaroslavl-knezligi": ("Yaroslavl Knezliği", "#df3f48"),
-    "bern-cumhuriyeti": ("Bern Cumhuriyeti (Şehir-Devleti)", "#96bf3f"),
+    "bern-cumhuriyeti": ("Bern Cumhuriyeti (Şehir-Devleti)", "#a80c24"),
     "lubeck-sehri": ("Lübeck Özgür İmparatorluk Şehri", "#f4c830"),
     "teuton-sovalyeleri": ("Töton Tarikatı Devleti (Prusya'da)", "#4c74e0"),
     "braunschweig-luneburg-dukaligi": ("Braunschweig-Lüneburg Dükalığı (Welf)", "#0be5b2"),
@@ -641,13 +641,13 @@ BOYALAR = {
     "rodos-sovalyeleri": ("Rodos (Saint Jean/Malta Şövalyeleri)", "#bcbbfe"),
     "padova-carrara": ("Padova (Carrara) Signoria'sı", "#74c858"),
     "sardinya-aragon": ("Sardinya Krallığı (Aragon/İspanyol)", "#28ccd8"),
-    "cobaniler": ("Çobânîler (Çûbânîler)", "#fc6961"),
+    "cobaniler": ("Çobânîler (Çûbânîler)", "#d848a2"),
     "guney-saray-nanbokucho": ("Güney Saray (Yoshino, Nanboku-chō)", "#5c6498"),
     "gelre-dukaligi": ("Gelre (Guelders) Dükalığı", "#0060fc"),
     "nijni-novgorod-suzdal": ("Suzdal-Nijni Novgorod Büyük Knezliği", "#3e8b32"),
     "izmir-haclisi": ("İzmir Haçlı İttifakı (Hospitaller İzmir)", "#cc9cfc"),
     "sakiz-maona": ("Sakız Maona'sı (Giustiniani)", "#063612"),
-    "mecklenburg-dukaligi": ("Mecklenburg Dükalığı (1348-1815)", "#a4fc54"),
+    "mecklenburg-dukaligi": ("Mecklenburg Dükalığı (1348-1815)", "#78540c"),
     "luksemburg-dukaligi": ("Lüksemburg Dükalığı", "#fc0c00"),
     "gattilusio": ("Gattilusio Lordluğu (Midilli, Limni, Taşoz, Enez)", "#06fc06"),
     "hanse-birligi": ("Hanse Birliği (Lübeck önderliğinde)", "#50cca8"),
@@ -665,7 +665,7 @@ BOYALAR = {
     "fetret-isa": ("İsa Çelebi Saltanatı (Bursa)", "#2424e4"),
     "ming-annam-idaresi": ("Ming Çin'i Đại Việt İdaresi (Giao Chỉ)", "#03a6ff"),
     "fetret-musa": ("Musa Çelebi Saltanatı (Rumeli)", "#1e24e4"),
-    "touggourt": ("Tuggurt Sultanlığı (Benî Celleb)", "#3e8b32"),
+    "touggourt": ("Tuggurt Sultanlığı (Benî Cellâb)", "#ccfc84"),
     "arvanid-sancagi": ("Arvanid Sancağı (Arnavut-ili)", "#78c85c"),
     "brandenburg-prusya": ("Brandenburg Elektörlüğü (Hohenzollern)", "#fc480c"),
     "arnavutluk-iskenderbey": ("Arnavutluk (Kastriota Direnişi)", "#fab1cf"),
@@ -684,7 +684,7 @@ BOYALAR = {
     "ispanyol-santo-domingo": ("İspanyol Santo Domingo", "#be7df6"),
     "bavyera": ("Bavyera (Dükalık → Elektörlük → Krallık)", "#fc1200"),
     "guria-prensligi": ("Guria (Güryel) Prensliği", "#8fbf44"),
-    "hamburg-sehri": ("Hamburg Özgür ve Hanse Şehri", "#189046"),
+    "hamburg-sehri": ("Hamburg Özgür ve Hanse Şehri", "#f6f696"),
     "portekiz-malaka": ("Portekiz Malakası", "#03a6ff"),
     "ispanyol-kuba": ("İspanyol Küba", "#7cc460"),
     "denyanke": ("Denyanke (Denianke) Krallığı — Futa Toro", "#f098c8"),
@@ -773,8 +773,8 @@ BOYALAR = {
     "misir-kavalali": ("Mısır Kavalalı Hanedanı", "#60c8a0"),
     "nassau": ("Nassau Dükalığı", "#00d89c"),
     "ren-konfederasyonu": ("Ren Konfederasyonu", "#f14a71"),
-    "berg-buyuk-dukaligi": ("Berg Büyük Dükalığı", "#64c8a0"),
-    "westfalya-krallik": ("Westfalya Krallığı", "#24688c"),
+    "berg-buyuk-dukaligi": ("Berg Büyük Dükalığı", "#de8a2a"),
+    "westfalya-krallik": ("Westfalya Krallığı", "#6642d8"),
     "finlandiya-buyuk-dukaligi": ("Finlandiya Büyük Dükalığı", "#828705"),
     "shewa": ("Şewa Krallığı (Menelik öncesi)", "#9969b3"),
     "norvec-isvec-birligi": ("Norveç Krallığı (İsveç ile Birlik)", "#7cc45c"),
@@ -784,8 +784,8 @@ BOYALAR = {
     "lombardiya-venedik": ("Lombardiya-Venedik Krallığı", "#f14a71"),
     "mecklenburg-schwerin": ("Mecklenburg-Schwerin (Büyük Dükalık)", "#fe953f"),
     "mecklenburg-strelitz": ("Mecklenburg-Strelitz (Büyük Dükalık)", "#246c8c"),
-    "saksonya-weimar": ("Saxe-Weimar-Eisenach (Büyük Dükalık)", "#80ec48"),
-    "frankfurt-serbest-sehri": ("Frankfurt Serbest Şehri", "#96bf3f"),
+    "saksonya-weimar": ("Saxe-Weimar-Eisenach (Büyük Dükalık)", "#664ed8"),
+    "frankfurt-serbest-sehri": ("Frankfurt Serbest Şehri", "#5424d8"),
     "birlesik-iyon-adalari": ("Birleşik Iyon Adaları Devleti", "#067218"),
     "gambiya-kolonisi": ("İngiliz Gambiyası", "#e89cc0"),
     "turk-misir-sudani": ("Türk-Mısır Sudanı (Türkiyye)", "#6c8a8a"),
@@ -871,7 +871,7 @@ BOYALAR = {
     "memel-bolgesi": ("Memel (Klaipėda) Bölgesi", "#df3f48"),
     "uzak-dogu-cumhuriyeti": ("Uzak Doğu Cumhuriyeti (Çita Cumhuriyeti)", "#6f830a"),
     "gilan-sovyet-cumhuriyeti": ("İran Sosyalist Sovyet Cumhuriyeti (Gîlân Cumhuriyeti, Kuçek Han)", "#ff6160"),
-    "buyuk-lubnan-devleti": ("Büyük Lübnan Devleti (Fransız Mandası altında)", "#fe953f"),
+    "buyuk-lubnan-devleti": ("Büyük Lübnan Devleti (Fransız Mandası altında)", "#0c84fc"),
     "tanca-uluslararasi-bolge": ("Tanca Uluslararası Bölgesi", "#f24c9a"),
     "mogolistan-halk-cumhuriyeti": ("Moğolistan Halk Cumhuriyeti", "#b46389"),
     "tanca-bolgesi": ("Tanca Uluslararası Bölgesi", "#50c8b4"),
@@ -1020,7 +1020,7 @@ BOYALAR = {
     "sobrarbe-ribagorza": ("sobrarbe-ribagorza", "#849f47"),
     "pallars": ("pallars", "#bc94b8"),
     "urgell": ("urgell", "#868140"),
-    "empuries": ("empuries", "#de7aed"),
+    "empuries": ("empuries", "#f6f69c"),
     "besalu": ("besalu", "#3893a2"),
     "septimania-gotia": ("septimania-gotia", "#62be75"),
     "bobastro": ("bobastro", "#e8a830"),
@@ -1126,7 +1126,7 @@ BOYALAR = {
     "asti-komunu": ("asti-komunu", "#fcc006"),
     "vercelli-komunu": ("vercelli-komunu", "#bf96ce"),
     "alessandria-komunu": ("alessandria-komunu", "#f04e00"),
-    "visconti-signoria": ("visconti-signoria", "#b0ac42"),
+    "visconti-signoria": ("visconti-signoria", "#fc843c"),
     "brixen-piskoposlugu": ("brixen-piskoposlugu", "#00fc0c"),
     "della-torre-signoria": ("della-torre-signoria", "#0c88a4"),
     "baekje-restorasyon": ("baekje-restorasyon", "#6ccc54"),
@@ -1160,7 +1160,7 @@ BOYALAR = {
     "mecklenburg": ("mecklenburg", "#f96451"),
     "tirol-kontlugu": ("tirol-kontlugu", "#4e6cfc"),
     "buyuk-polonya-dukaligi": ("buyuk-polonya-dukaligi", "#006c00"),
-    "vizigot": ("Vizigot (Batı Got) Krallığı (Tolosa -> Toledo)", "#8ec2ff"),
+    "vizigot": ("Vizigot (Batı Got) Krallığı (Tolosa -> Toledo)", "#54d824"),
     "eftalit": ("Eftalit (Beyaz Hun) Krallığı", "#347488"),
     "taberistan-zeydi": ("Taberistan Zeydileri (Aleviler) — I. donem", "#746490"),
     "silezya-piast": ("Silezya (Piast) Dükalıkları", "#68ec93"),
@@ -3070,7 +3070,7 @@ BOYALAR = {
     "ramazanoglu":("Ramazanoğulları",         "#7ec624"),
     # karesi  #6b9e5b → #72b7f0  (toplu tur)
     "karesi": ("Karesioğulları", "#d86018"),
-    "katalan":    ("Katalan Dukalığı (Atina-Neopatras)", "#9e8f3a"),
+    "katalan":    ("Katalan Dukalığı (Atina-Neopatras)", "#def696"),
     # --- Fetret Devri (1402-1413): şehzade payları ---
     # Ankara Savaşı'ndan sonra tek bir Osmanlı gövdesi kalmadı; ülke şehzadeler
     # arasında bölündü. Bu dönemde yerleşimler "Osmanlı" (d) yerine ilgili
@@ -3103,6 +3103,35 @@ BOYALAR = {
     "eretna": ("Eretna Beyliği", "#00bc60"),
     # ↑ Anadolu kümesi (bkz. `candar` üstündeki blok) · ton kayması  0,6°
     "burhaneddin":("Kadı Burhâneddin Devleti","#155412"),
+    # post-it #601: Hacı Şadgeldi ve oğlu Ahmed
+    "amasya-emirligi": ("Amasya Emirliği (Şadgeldioğulları)", "#d87836"),
+    # KUNYE-3012 — renk_olc --oner (ikisi birlikte): en yakın engel ΔE 12,0 · 12,3
+    "kubadogullari": ("Kubadoğulları (Samsun)", "#069006"),
+    # MOTOR PENCERESİ 30.12.2026 — renk_olc --oner (üçü birlikte): en yakın engel ΔE 15,5 · 12,2 · 12,1
+    "hessen-kassel": ("Hessen-Kassel (Landgraflık → Elektörlük)", "#e4a8d8"),   # KUNYE-ONERI-GEZID-3012
+    "hessen-darmstadt": ("Hessen-Darmstadt (Landgraflık → Büyük Dükalık)", "#0c5418"),   # KUNYE-ONERI-GEZID-3012
+    "tesalya-hakimligi": ("Tesalya Hâkimliği (Tırhala)", "#181ede"),   # MOTOR LISTESI 31.12.2026
+    "sibirya-gecici-hukumeti": ("Geçici Sibirya Hükûmeti ve Direktuvar (Omsk)", "#5a24d8"),   # MOTOR LISTESI 31.12.2026
+    "darvaz-sahligi": ("Darvaz Şahlığı", "#24d878"),   # MOTOR LISTESI 31.12.2026
+    "karategin-beyligi": ("Karategin Beyliği", "#24d8ae"),   # MOTOR LISTESI 31.12.2026
+    "katagan-mirligi": ("Katagan (Kunduz) Mirliği", "#24c6d2"),   # MOTOR LISTESI 31.12.2026
+    "bedahsan-mirligi": ("Bedahşan Mirliği (Yârî hanedanı)", "#c024d2"),   # MOTOR LISTESI 31.12.2026
+    "taskent-beyligi": ("Taşkent Beyliği (Yunus Hoca)", "#24d2ba"),   # MOTOR LISTESI 31.12.2026
+    "avar-hanligi": ("Avar Hanlığı (Hunzah)", "#d26024"),   # MOTOR LISTESI 31.12.2026
+    "bulala": ("Bulala Hâkimiyeti (Kânim)", "#8ad82a"),   # MOTOR LISTESI 31.12.2026
+    "allada-kralligi": ("Allada (Ardra) Krallığı", "#78d22a"),   # MOTOR LISTESI 31.12.2026
+    "whydah-kralligi": ("Whydah (Ouidah) Krallığı", "#1e4ea8"),   # MOTOR LISTESI 31.12.2026
+    "etrurya-kralligi": ("Etrurya Krallığı", "#2ad29c"),   # MOTOR LISTESI 31.12.2026
+    "ambrosian-cumhuriyeti": ("Ambrosian Cumhuriyeti (Milano)", "#f0180c"),   # MOTOR LISTESI 31.12.2026
+    "karenni": ("Karenni Beylikleri", "#24d884"),   # MOTOR LISTESI 31.12.2026
+    "tokat-emirligi": ("Tokat Emirliği (Şeyh Necib)", "#e41e3c"),   # MOTOR LISTESI 31.12.2026
+    "mezrui-mombasa": ("Mombasa Mezrûî Beyliği", "#24de66"),   # MOTOR LISTESI 31.12.2026
+    "sealibe": ("Seâlibe (Thaâliba) Şeyhliği", "#543c0c"),   # MOTOR LISTESI 30.12.2026
+    "zevave": ("Zevâve (Büyük Kabiliye) birlikleri", "#6030d8"),   # KUNYE-ONERI-GEZID-3012
+    "mzab-konfederasyonu": ("Mîzâb (M'zab) Konfederasyonu", "#0cfc6c"),   # KUNYE-ONERI-GEZID-3012
+    "herat-emirligi": ("Herat Emirliği", "#9c24d8"),                          # post-it #627
+    "sicilya-komunu": ("Sicilya Komünü (Communitas Siciliae)", "#24b42a"),     # 30.03-30.08.1282
+    "pomerelya-dukaligi": ("Pomerelya (Gdańsk) Dükalığı", "#9c4e1e"),          # Ç-GDANSK-1281
     "artuklu":    ("Artukoğulları",           "#18cca2"),
     # ═══════════════════════════════════════════════════════════════════
     # TOPLU TUR — 26 renk, 53 çift, 8 Ağustos 2026 (RENK 2)
@@ -3816,7 +3845,7 @@ BOYALAR = {
     # ÖLÇÜM: ming-hanedani 14,2 → **36,7** · en yakın engel 19,6 · C* 10,3
     "tibet":                   ("Tibet (Phagmodrupa-Tsangpa)",       "#d4a4c8"),
     "yarkent-hanligi":         ("Yarkent (Sa'îdiyye) Hanlığı",       "#66d224"),
-    "kuzey-yuan":              ("Kuzey Yuan (Moğol Hanlığı)",        "#306c78"),
+    "kuzey-yuan":              ("Kuzey Yuan (Moğol Hanlığı)",        "#fc0cb4"),
     "demak":                   ("Demak Sultanlığı (Cava)",           "#9072c0"),
 
     # ═══════════════════════════════════════════════════════════════════════
@@ -3904,6 +3933,7 @@ BOYALAR = {
     # ÖLÇÜM: ton kayması 0,6° · pay 12,7 · S 0,43
     "berar":                   ("İmâdşâhî Sultanlığı (Berâr)",       "#70f010"),
     "kalikut":                 ("Kalikut Zamorinliği",               "#428a36"),
+    "kolathunad":              ("Kolathunad (Kannûr) Krallığı",      "#5a12ea"),
     "travankur":               ("Travankur Krallığı",                "#1860fc"),
     # kandy  #a23cc6 → #600f3c  (toplu tur)
     "kandy": ("Kandy Krallığı (Seylan)", "#600f3c"),
@@ -4144,7 +4174,7 @@ BOYALAR = {
     "griqua":                  ("Griqua Devletleri (Griqualand Batı ve Doğu)", "#2460d2"),
     "gurma":                   ("Gurma Krallığı",                      "#de546c"),
     "gyaaman":                 ("Gyaaman Krallığı",                    "#1e9c84"),
-    "hayda":                   ("Hayda",                               "#24d230"),
+    "hayda":                   ("Hayda",                               "#24d2d8"),
     "hehe":                    ("Hehe Krallığı",                       "#24d266"),
     "herero":                  ("Herero Halkı",                        "#14b4c8"),
     "hidatsa":                 ("Hidatsa",                             "#24d242"),
@@ -4230,7 +4260,8 @@ BOYALAR = {
     "tuareg-accer":            ("Kel Accer Tuareg Konfederasyonu",     "#d24e24"),
     "tuareg-adag":             ("Kel Adag Tuareg Konfederasyonu (Adrar des Ifoghas)", "#8a24d8"),
     "tuareg-ahaggar":          ("Kel Ahaggar Tuareg Konfederasyonu",   "#24cc5a"),
-    "tuareg-air":              ("Aïr Tuareg Sultanlığı (Kel Ayr)",     "#1e6c84"),
+    # "tuareg-air" KALDIRILDI (29.12.2026): `agadez-sultanligi` ile aynı devlet.
+    # Künyesi `harita:"agadez-sultanligi"` der; motor boyasız kimlikte oraya düşer.
     "tuareg-ivellemmedan":     ("İvellemmedan Tuareg Konfederasyonu",  "#4812ea"),
     "tubu-tibesti":            ("Tibesti Teda (Tubu) Konfederasyonu",  "#8424d2"),
     "ute":                     ("Ute (Núuchiu)",                       "#1ee41e"),
@@ -4289,13 +4320,13 @@ BOYALAR = {
     #    `oner()` hedefi `DE_KOMSU + pay` olmali (emsal 13,0).
     # ================================================================
     "agadez-sultanligi": ("Agadez (Aïr) Sultanlığı — Tuareg", "#2a2a42"),
-    "ammarogullari": ("Ammâroğulları (Trablusgarp)", "#2442d2"),
+    "ammarogullari": ("Ammâroğulları (Trablusgarp)", "#f01854"),
     "arma": ("Arma Paşalığı (Tinbüktü)", "#24c0d2"),
     "buhara-halk-cumhuriyeti": ("Buhara Halk Sovyet Cumhuriyeti", "#244ed2"),
     "cemisgezek-beyligi": ("Cemisgezek Beyligi (Melkisi)", "#fc00e4"),
     "dukagin": ("Dukagin (Dukagjini) Prensliği", "#24d28a"),
     "filistin-mandasi": ("İngiliz Filistin Mandası", "#24d2a8"),
-    "fransiz-guyanasi": ("Fransız Guyanası", "#24d2ae"),
+    "fransiz-guyanasi": ("Fransız Guyanası", "#0c4824"),
     "harezm-halk-cumhuriyeti": ("Harezm Halk Sovyet Cumhuriyeti", "#24d2b4"),
     "hollanda-guyanasi": ("Hollanda Guyanası (Surinam)", "#3cd224"),
     "hurmuz-sultanligi": ("Hürmüz Sultanlığı", "#009c96"),
@@ -4724,7 +4755,7 @@ BOYALAR = {
     "oyana-trio-halklari": ("Wayana · Trio · Oyapock Halkları (Tumucumaque)", "#2a72de"),
     "waiwai-halki": ("Waiwai Halkı (Mapuera)", "#24ba90"),
     "macushi-wapishana-halklari": ("Macushi ve Wapishana Halkları (Rupununi · Tacutu)", "#9018de"),
-    "yanomami-halklari": ("Yanomami Halkları (Guaharibo · Waica · Shiriana)", "#de1ee4"),
+    "yanomami-halklari": ("Yanomami Halkları (Guaharibo · Waica · Shiriana)", "#0cfc0c"),
     "guney-konu-kanal-halklari": ("Güney Koni ve Kanal Halkları (Yahgan · Alacaluf · Chono · Ona · Tehuelche)", "#36d824"),
     "cin-sovyet-cumhuriyeti": ("Çin Sovyet Cumhuriyeti (Jiangxi)", "#5424cc"),
     "ciskei": ("Ciskei (Bantustan)", "#a224cc"),
@@ -4951,7 +4982,7 @@ BOYALAR = {
     "belcika-kongo": ("Belçika Kongosu", "#7e3666"),
     "bohemya-moravya-protektorasi": ("Bohemya ve Moravya Protektorası", "#5a72fc"),
     "bohtan-emirligi": ("Bohtan Emirliği (Hükûmet-i Cezîre, Bedirhan Bey)", "#d8842a"),
-    "cebel-durzi-devleti": ("Cebel Dürzî Devleti (Fransız mandası)", "#cc421e"),
+    "cebel-durzi-devleti": ("Cebel Dürzî Devleti (Fransız mandası)", "#fcb4f0"),
     "cezayir-fransiz": ("Fransız Cezayir İşgali", "#0c66fc"),
     "cizre-emirligi": ("Cizre Emirliği (Cizre beyleri)", "#d88a2a"),
     "euboea-negroponte": ("Negroponte (Eğriboz) — Venedik Krallığı", "#de9cfc"),
@@ -4986,7 +5017,7 @@ BOYALAR = {
     "kafkas-arnavutlugu-krallik": ("Kafkas Arnavutluğu (Albania) Krallığı", "#d8962a"),
     "kaheti-hereti-kralligi": ("Kaheti-Hereti Krallığı", "#48d206"),
     "koch-bihar": ("Koch Krallığı / Koch Bihar (Biswa Singha–Naranarayan hanedanı)", "#f6f606"),
-    "kolcak-omsk-hukumeti": ("Kolçak Hükûmeti (Omsk, Rusya Yüce Hükümdarlığı)", "#d8a82a"),
+    "kolcak-omsk-hukumeti": ("Kolçak Hükûmeti (Omsk, Rusya Yüce Hükümdarlığı)", "#48d824"),
     "kuzey-bolgesi-sa": ("Kuzey Bölgesi (Güney Avustralya'ya bağlı, 1863–1911)", "#a25424"),
     "makao-portekiz": ("Makao (Portekiz İdaresi)", "#128490"),
     "malaya-birligi": ("Malaya Birliği (Malayan Union)", "#0cfc06"),
@@ -5004,7 +5035,7 @@ BOYALAR = {
     "portekiz-hindistani-goa": ("Portekiz Hindistanı (Estado da Índia, Goa)", "#12ae24"),
     "portekiz-mozambik": ("Portekiz Mozambiği (Portekiz Doğu Afrikası)", "#00fc00"),
     "queensland": ("Queensland Kolonisi", "#482418"),
-    "sam-devleti": ("Şam Devleti (Fransız mandası alt devleti)", "#9c544e"),
+    "sam-devleti": ("Şam Devleti (Fransız mandası alt devleti)", "#fc0cfc"),
     "singapur-kolonisi": ("Singapur Kolonisi", "#188a24"),
     "sistan-mihribani": ("Mihribânîler (Sistan Melikleri)", "#d8cc2a"),
     "sunik-kralligi": ("Sünik (Bağk) Krallığı", "#96de24"),
@@ -5046,6 +5077,9 @@ BOYALAR = {
 #   okumak gerekirdi ve motor bu dosyayı her koşuda yüklüyor, hafif kalmalı.
 #   O denetimin yeri `renk_olc.py` — veriyi zaten orada okuyor.
 PAYLASIM = {
+    # MOTOR LISTESI 31.12.2026: eski cenova tonu (#43a3f8) denizle karisiyordu
+    "#633c0c": ("ceneviz ve cenova ayni devletin iki anahtaridir (Cenova Cumhuriyeti); eski cenova tonu denizle karisiyordu",
+                ["ceneviz", "cenova"]),
     # hex: (gerekçe, [kimlikler])
     # 🟢 YENİ — RENK EKLEME, 12 Eylül 2026 (M-3552, KITA 7): `meysur-racaligi`
     #   `meysur`in hex'ini (#15421e) MİRAS ALDI — bu ötekilerden FARKLI bir

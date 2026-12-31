@@ -19,9 +19,11 @@ Her satır ayrı bayraktır; verilmezse o satır eski hâlinde kalır.
 
 | Not | İstek | `motor-pencere-3012`deki durum |
 |---|---|---|
-| #678 | Hessen Büyük Dükalığı (Mainz) ve Hessen-Kassel Elektörlüğü (Kassel), 1815-1866/71 | **Hazır:** `hessen-darmstadt` (#0c5418; Mainz 12.07.1816'dan) ve `hessen-kassel` (#e4a8d8; 3.10.1866'ya dek). `gezi-orta-3012` aynı şehirlere üye devlet dönemi yazdı; birleştirirken iki yazım karşılaştırılmalı |
+| #678 | Hessen Büyük Dükalığı (Mainz) ve Hessen-Kassel (Kassel) | **Hazır, `birlesik-3012` ile birleştirildi (`272975c31`):** Mainz 9.06.1815 Almanya, 12.07.1816 `hessen-darmstadt` (#0c5418), 18.01.1871 Almanya. Kassel `hessen-kassel` (#e4a8d8) 31.03.1567-18.08.1807 ve 26.10.1813-3.10.1866; öteki dilimler `birlesik-3012`nin |
 | #637 | Sicilya Komünü, 30.03 - 30.08.1282 | **Hazır:** `sicilya-komunu`. KASA'nın önerdiği renk #7094cc, dalda ölçülerek seçilen #24b42a; dalınki kalsın |
-| #639 | Suriye Hospitalierleri (Merkab, 1186-1285) | **Yazılmadı:** kimlik ve renk önerisi yok, önce künye araştırması gerekir |
+| #639 | Hospitalier Şövalyeleri (Merkab, 1187-1285) | **Hazır:** `rodos-sovalyeleri` künyesi 1113'ten başlar (Treccani; yalnız yıl), 1310 öncesi adı «Hospitalier Şövalyeleri»; Merkab Şubat 1187 - 25.05.1285 onundur (Kázmér ve Major 2010). Renk aynı, `renkler.py` değişmedi |
+| borç ARAP7 | Seâlibe (Thaâliba) şeyhliği: Cezayir 18.03.1439-1516, Blida 1439-Haziran 1517 | **Yazıldı** (`sealibe`, #543c0c; Mercier II-III, Tenesî): künye, renk, iki dilim. Koşu 1228'den sonraki ilk tam koşuda görünür |
+| B-MADDESIZ-3012-1 | Venezuela I./II. Cumhuriyeti ve Angostura dönemi | **Yazıldı** (`venezuela-ilk-cumhuriyet`, 1830 cumhuriyetinin rengi): 5.07.1811-25.07.1812, 6.08.1813-16.07.1814, 17.07.1817-17.12.1819. On yerin dilimi ve on madde yazıldı (`ARAC-VENEZUELA-SEALIBE-3012.py`); Quintero ve Almarza 2008, Petre 1910 |
 | #535 | Kolçak (Omsk) hükümeti, 1918-1919 | Yeni renk istenmemiş; künye ve renk zaten var. Eksik olan 86 yerin sahiplik kaynağı, motor işi değil |
 | AMDZ-3012-6 | Yeni Granada Birleşik Eyaletleri 1811-1816 künyesi ve rengi (yurtsever cunta dönemi; şimdilik yeni-granada-valiligi yazılı, beyanlı) | **Öneri, yazılmadı:** kimlik önerisi `yeni-granada-birlesik-eyaletleri`; renk seçilmedi |
 
@@ -44,6 +46,15 @@ Hepsi Koşu 1228 çıktısındaki, veride karşılığı olmayan küçük parça
 ## Çöl boşlukları
 
 #303, #390 (Rubülhali, Umman içi) ve #388 (Sudan kuzeyi), 1999-2000. Boşluğun çevresi tek devletse `MOTOR_DOLGU_KBK` doldurur; Rubülhali birkaç devletin arasında kaldığı için büyük olasılıkla dolmaz. Bu üç yer için ölçüm yapılmadı. Dolmazsa çare motor değil, belgeli sınıra göre kapsama noktasıdır.
+
+## Brezilya deliği (#689), ölçüldü
+
+São Paulo batısı, Paraná kuzeyi, Mato Grosso güneyi. Koşu 1228'in 1890-01-01 kesitinde tek parça, **yaklaşık 290.000 km²**. `MOTOR_DOLGU_KBK` tek başına doldurmaz: delik Paraguay'a da değiyor. Üç nokta eklendi:
+
+- Itapura (-20.65, -51.51): 26.06.1858 kararnamesiyle askerî koloni.
+- Dourados ve Iguatemi çevresi: #342'nin noktaları 1912 yerine 26.03.1872'den başlıyor (Brezilya-Paraguay sınır antlaşması, art. 1).
+
+Aynı kesitte her noktaya 75 km yarıçap verilerek sınandı: noktalar Paraguay sınırını örtüyor, `MOTOR_DOLGU_KBK` kalan **253.356 km²**'yi Brezilya'ya boyuyor. Sınırda 2.156 km²'lik bir parça kalıyor. Bayrak verilmezse yalnız noktaların çevresi dolar. **Koşu bayrağı: `MOTOR_DOLGU_KBK=1`.** Kural 1884-01-01'den başlar (`MOTOR_DOLGU_KBK_GUN`): 1872-1884 arasında delik yalnız noktaların çevresinde dolar. Bayrağın yan etkisi tam koşuda ölçülmedi; yalnız tek tek günlerin kesitinde bakıldı. Paraguay tarafına dokunulmadı; orada kalan boşluklar: Chaco 61.279 km², Misiones 22.357 ve 4.190 km².
 
 ## Kodu yazılmamış olanlar
 

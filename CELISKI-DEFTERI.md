@@ -2458,6 +2458,13 @@ Sezer, TÜBA Yerel Tarih, 65-8 ch08: 15 Eylül 1920 · Sofuoğlu–Bilgin ch06 �
 
 Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch06 §8.1: 26 Nisan 1920 (resmen işgal) · aynı yazarlar ch04: 16 Mart 1920 (İstanbul ile birlikte fiilen) · TDV izmit (atlas kaydındaki alıntı, bu turda okunmadı): 6 Temmuz 1920 (ch05’e göre o gün İzmit’e yeni İngiliz kuvveti sevk edildi). Atlas isg: ve m-943291 26.04.1920; bağımsız ikinci akademik kaynak aranmadı. TEYİTSİZ KALDI (AÇIK).
 
+## Ç-MAC-3012-MOHAC — Mohaç'ta kalıcı Osmanlı idaresinin başlangıcı (30 Aralık 2026, MAC Opus)
+
+Atlas `d: 1526-09-01` (kaynaksız) · Szakály 1999: Mohaç'ta kale yok, ad 1526 zaferinin anısı, sancak Mart 1542'de belgeli · Hegyi (aynı cilt): Tuna geçitlerinde Osmanlı askeri 1541 sonbaharı, en geç 1542 ilkbaharı · Sz. Simon 2024: sancak 1543. HAKEM SONUCU VAR: 1526 değil, 1541 sonbaharı. Gün teyitsiz; veri henüz değişmedi (B-MOH-2).
+
+## Ç-MAC-3012-SIMONTORNA — Şimontorna'nın düşüşü (30 Aralık 2026, MAC Opus)
+
+Atlas 1544-09-01 (kaynaksız) · Bánlaky XIII: 1543'te direnmeden düştü, işgallerin çoğu geçici · Hegyi: Tolna kaleleri 1545, Şimontorna askeri 6 Aralık'ta başlayan üç aylık dönemde «yeni fethedildi» · Tóth, Aetas 2008/4 (Dávid 1982'ye dayanarak): 1545. HAKEM SONUCU VAR: 1545 sonbaharı. Gün teyitsiz; Dávid 1982 okunmadı; veri henüz değişmedi.
 ## Ç-IZNIK-1920 — İznik’in ilk Yunan işgalinden kurtuluş günü (30 Aralık 2026, ISTANBUL-1922-3012)
 
 Sofuoğlu–Bilgin, TÜBA Yerel Tarih, 65-8 ch05 s. 332 metni: 30 Eylül 1920 · aynı sayfanın dipnotu («Harp Mıntıkaları…» adlı eserden, okunmadı): 6 Ekim. Atlas 30.09.1920. AÇIK.
@@ -2666,6 +2673,19 @@ Karataş 2025 (depodaki alıntı): Van 22 Eylül 1535 · TDV irakeyn-seferi: 153
 
 ## Ç-OSMANLI5-3012-4 — Doyran 1371-1395 Dejanović toprağı mıydı (30 Aralık 2026, gezi-osmanli5)
 
+Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili bu yüzden Dejanović'e değil Selanik zincirine bağlandı. AÇIK.
+
+## Ç-MAC-3012-ZAPOLYA — Szapolyai ne zaman Osmanlı'ya tâbi oldu: 1526 mı 1528 mi 1529 mu (30 Aralık 2026, MAC Opus)
+
+TDV suleyman-i (depodaki alıntı): Osmanlılar krallığı tâbi olması kaydıyla tanıdı; günsüz, anlatım sırası Budin'in 1527'de kaybından öncedir · S. L. Tóth (Acta Historica Szeged 86, s. 31-39): 1526 sonbaharından 1528 başına dek beklendi, 29 Şubat 1528 ahidnamesiyle statü tâbi ülke oldu, 18 Ağustos 1529 buluşması bunu onayladı · Bánlaky XIII: 27 Ocak 1528 huzura kabul; 1529 buluşmasını tartışır · eski künye 19 Ağustos 1529. Seçilen: 29 Şubat 1528. ÇİFT TEYİT YOK: gün ve metin Łaski'nin elçilik raporundan gelir (L. Szalay, Adalékok, 1857, s. 124); Tóth, Bánlaky ve History of Transylvania I (s. 596-597) aynı köke dayanır. AÇIK: TDV gün vermez, ama anlatım sırası tanımayı 1527'den önceye koyar; TDV metni 30.12'de açılmadı. Okunmadı: Barta, Papp, Fodor, Pálffy.
+
+## Ç-MAC-3012-BAC — Baç Osmanlı'ya 1529'da mı 1542-43'te mi geçti (30 Aralık 2026, MAC Opus)
+
+Pfeiffer 2017 aktarır: Reiszig, Szentkláray, Csorba, Zirojević 1529 (dayanak: 23 Ocak 1529'da gelen haber) · Vass 1541 · Szakály ve Hegyi 1542 sonbaharı - 1543 ilkbaharı (Osmanlı defterleri); 1529 tarihli casus raporu Baç'ı saymaz. Seçilen: 1543-01-01 (aralığın içinden, beyanlı); 1529 yalnız Ferdinand'ın kaybı olarak yazıldı.
+
+## Ç-MAC-3012-OSEK — Ösek ne zaman kalıcı Osmanlı oldu: 1526, 1529, 1530, 1532 (30 Aralık 2026, MAC Opus)
+
+Evliya 1526 (H. 932; Dávid güvenmez) · Pfeiffer 2017: 1526'da garnizon bırakılmadı, 1527 ilkbaharında boş · Peçevî H. 936 (5 Eylül 1529 - 24 Ağustos 1530) · Szakály: tahkimat 1530 ilkbaharında bitti (20 Mayıs 1530'dan önceki mektup) · Hegyi 1999: «1529'da ya da 1532'de». Seçilen: 1530-05-20 (en geç gün, beyanlı); Peçevî ile mektup birbirinden bağımsızdır, 1532 için gerekçe okunmadı.
 Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 2012): incelenen dönemin tanıkları Dragaşların Demirhisar ve Doyran'ı aldığını göstermiyor; yerler sonradan Petriç nahiyesindedir. Doyran'a dokunulmadı; komşusu Gevgili Dejanović'e bağlanmadı; Selanik zinciri de kaynaksız kaldığı için geri alındı. AÇIK.
 
 ## Ç-OSMANLI5-3012-5 — Lipova 1695: 7 mi 8 Eylül mü (30 Aralık 2026, gezi-osmanli5)
@@ -2673,6 +2693,14 @@ Atlas: Doyran 1371-09-26'dan Dejanović · V. Aleksić (Belgrad doktora tezi, 20
 - TDV lipova: 8 Eylül – 5 Ekim 1695 (depodaki alıntı, bugün açılmadı).
 - Iorga, GOR IV (1911) ve Zinkeisen V: 7 Eylül 1695 hücumla alındı (okundu).
 - Karar: açık. Atlas TDV gününü korur (1695-09-08); iki Almanca eserin bağımsızlığı sınanmadı.
+
+## Ç-MAC-3012-BUDIN1527 — Budin Ferdinand'a 20 Ağustos'ta mı 23 Eylül 1527'de mi geçti (30 Aralık 2026, MAC Opus)
+
+J. Bánlaky, A magyar nemzet hadtörténelme XIII (https://mek.oszk.hu/09400/09477/html/0013/954.html, okundu): Budin 20 Ağustos 1527'de teslim oldu; Estergon'un günü buna dayanır · TDV suleyman-i (depodaki alıntı): 23 Eylül 1527; atlasta Subotica ve Zenta bu günü taşır. Açık: ikinci bağımsız kaynak okunmadı, iki gün de yerinde kaldı.
+
+## Ç-MAC-3012-KUBAD — Kubadoğulları ne zaman kuruldu ve bitti (30 Aralık 2026, MAC Opus)
+
+T. Karakök 2018 kendi içinde ayrılır: s. 177 «1395-1422» · s. 179: 1419'da ortadan kaldırıldı · s. 193: 1318 dolayında kuruldu · s. 194: 1340-1350 dolayında ikiye bölündü · s. 196: Cüneyd Bey 1417-1418'de öldürüldü. Atlas 1350-1417 yazar (harita dilimleri s. 194-196'ya dayanır). Açık: ikinci bağımsız kaynak okunmadı.
 ## Ç-TARSUS-1488 — Tarsus ve Adana'nın ikinci Osmanlı arası (30 Aralık 2026, gezi-beylik)
 
 TDV tarsus (kayıttaki alıntı; bugün açılmadı): 1487-1491 · Tekindağ, Belleten XXXI/123 (1967), s. 362-366: Nisan 1488 - Zilhicce 893 (Kasım 1488). Harita Tekindağ'ı izler, AÇIK.

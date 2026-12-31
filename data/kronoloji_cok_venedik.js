@@ -24,7 +24,6 @@ window.KRONOLOJI_COK_VENEDIK = [
   kaynak:"TDV `korfu`: \"Bazan Epir, bazan Sicilya (1259), Napoli (1267) hâkimiyetine giren Korfu daha sonra Venedik'e bağlandı (1386).\"" },
 
 
-
 { kimlik:"m-009882","toprak":false,  t:"1466-01-01", b:"Osmanlı-Venedik Savaşı'nda Venedikliler Osmanlı hâkimiyetindeki Atina'yı yağmaladı", tur:"savas",
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],
   yer_id:"Atina", devlet:"venedik", gun:"1466 (TDV yalnız yıl verir)",

@@ -4026,8 +4026,6 @@ BILINEN_AYRI = {
     # ortak olan yalnız şablon fiil ("…bağımsız oldu", "…Yüksek Sovyeti…ilan etti") ve bazen gün; ülkeler/bölgeler/
     # antlaşma yönleri AYRI (Kırgızistan↔Özbekistan, Kenya↔Malta, Lozan Yunan sınırı↔Bulgar sınırı, Aden↔Mahra sultanlığı…).
     # Başlık değiştirilmedi (ölçütü atlatmak sayacı kör eder); aynı olayın parçaları AYRI satırda kaldığı yerde burada beyan.
-    ("Italya Baris Antlasmasi yururlukte: Cres (Cherso) ve Zadar (Zara) Yugoslavya'ya birakildi",
-     "İtalya barış antlaşması yürürlüğe girdi, Triyeste Serbest Toprağı kuruldu; B bölgesi Yugoslav idaresinde (Koper, Umag)"),
     ("Solomon Adaları Britanya'dan bağımsız oldu",
      "Dominika Britanya'dan bağımsız oldu (Portsmouth)"),
     # ⭐ BAE 1971-12-02 kuruluş ↔ Ras el-Hayme 1972-02-10 katılım — 13 Ekim 2026 (SUMER-2000): iki AYRI olay, 70 gün ara.
@@ -4054,8 +4052,6 @@ BILINEN_AYRI = {
      "Meysur Racaligi Hindistan Dominyonu'na katildi (Bangalor, Seringapatam, Meysur)"),
     ("Meysur Racaligi Hindistan Dominyonu'na katildi (Bangalor, Seringapatam, Meysur)",
      "Racput devletleri (Codhpur, Caypur, Bikaner, Caysalmer, Bhuc) Hindistan'a katildi; Udaipur/Mewar katilimi 18 Nisan 1948'de"),
-    ("Italya Baris Antlasmasi yururlukte: Cres (Cherso) ve Zadar (Zara) Yugoslavya'ya birakildi",
-     "Italya Baris Antlasmasi uyarinca On Iki Ada (Rodos, Istankoy, Kelemez, Patmos vb.) Yunanistan'a birakildi"),
     ("Gvalyar ve Indor devletleri Madhya Bharat Birligi'ne katildi (Gvalyar, Uccayn)",
      "Indor Devleti Madhya Bharat Birligi'ne katildi (Indor)"),
     ("Kolhapur Eyaleti Bombay Eyaleti'ne katılır; Kolhapûr Hindistan Birliği'nin Bombay'ına bağlanır",

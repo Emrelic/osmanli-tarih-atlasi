@@ -370,8 +370,8 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Kanuni Sultan Süleyman'ın kişisel komutasındaki ordu, 1456'da Hunyadi'nin savunduğu Belgrad'ı altmış beş yıl sonra ele geçirdi; Macaristan'ın güney sınırındaki en güçlü kalesinin kaybı, Budin'e giden yolu açtı ve beş yıl sonraki Mohaç faciasının zeminini hazırladı.",
   kaynak:"TDV `kanuni-sultan-suleyman`: 1521'de Belgrad'ın fethedildiği, bunun Macaristan seferlerinin önünü açtığı anlatılır" },
 
-{ kimlik:"m-010815","toprak":true,  t:"1526-08-29", devletler:["macaristan","macaristan-habsburg"], b:"Mohaç Meydan Savaşı — bağımsız Macar krallığının sonu", tur:"son", onem:5, dunya:5, kapsam:"dis",
-  etiket:["askeri","hanedan","toprak-kayip","son","konu-askeri","konu-siyasi","konu-hanedan"],
+{ kimlik:"m-010815","toprak":false,  t:"1526-08-29", devletler:["macaristan","macaristan-habsburg"], b:"Mohaç Meydan Savaşı — bağımsız Macar krallığının sonu", tur:"son", onem:5, dunya:5, kapsam:"dis",
+  etiket:["askeri","hanedan","son","konu-askeri","konu-siyasi","konu-hanedan"],
   yer_id:"Mohaç",
   d:"Kanuni Sultan Süleyman'ın ordusu, II. Lajos'un komutasındaki Macar ordusunu iki saatten kısa bir sürede yok etti; kral, savaş alanından kaçarken bir bataklıkta boğularak öldü, Macar soylu ve din adamlarının büyük bölümü savaş meydanında can verdi. Bu yenilgiyle 895'ten beri süregelen bağımsız Macar krallığı fiilen sona erdi ve ülke üç asır sürecek bir bölünme ve yabancı hâkimiyeti dönemine girdi.",
   kaynak:"TDV `mohac`: II. Lajos'un ordusunun ağır bir bozguna uğradığı, kralın kaçarken öldüğü, Macaristan'ın bu yenilgiyle merkezî otoritesini yitirdiği anlatılır", ic_not_kaynak:"depo savaslar.js (1526-08-29)" },
