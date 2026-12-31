@@ -67,3 +67,19 @@ aydin	1414-03-23#1	1414-03-23	İzmir ve çevresi hâlâ Aydın renginde	İzmir 1
 aydin	1414-03-23#1	1414-03-23	Manisa-Sart-Akhisar yöresi etiketsiz krem renkte	Sart saruhan dilimi en geç 1413-07-05'te biter	eski koşu	data\yerlesimler_ms1_1281_yeni.js:317
 aydin	1424-01-01#1	1424-01-01	Tire Aydın renginde	Tire 1423-01-01'den Osmanlı (d:)	eski koşu	data\yerlesimler.js:2012
 aydin	1426-01-01#1	1426-01-01	Aynı kesin ilhak iki kart (#1 detaysız, #2 ayrıntılı)	devletler künye maddesi + kronoloji maddesi	mükerrer	data\devletler.js:463
+mentese	1282-01-01#1	1282-01-01	Aydın (Tralles) Bizans grisinde, oysa kart Menteşe aldı diyor	Aydın 1282-01-01..1308 mentese	eski koşu	data\yerlesimler.js:177
+mentese	1304-10-24#1	1304-10-24	Ayasuluk Bizans grisinde	Ayasuluk 1304-10-24..1308 mentese	eski koşu	data\yerlesimler.js:2013
+mentese	1402-07-28#2	1402-07-28	Aynı gün iki kart: #1 "Timur sonrası yeniden kuruldu" ve #2 "Menteşeoğulları Milas'ı yeniden ele geçirdi" aynı olayı anlatıyor	-	mükerrer	-
+mentese	1424-01-01#1	1424-01-01	Muğla/Fethiye/Marmaris koyu gri, Milas/Bodrum krem; Osmanlı kırmızısı yok (kare renk geçişinde çekilmiş olabilir, yeniden bakılmalı)	Muğla d: 1424-01-01..1920 (Osmanlı)	şüpheli	data\yerlesimler.js:179
+hamid	1321-01-01#2	1321-01-01	Aynı gün iki kart: #1 "Antalya kolu ayrılıp Tekeoğulları'nı kurdu" ve #2 "Antalya yöresi Teke kolunda"	-	mükerrer	data\devletler.js:495
+hamid	1381-01-01#1	1381-01-01	Kart "Akşehir-Beyşehir I. Murad'a satıldı" diyor; o günde Akşehir/Beyşehir hâlâ Hamîd renginde	Akşehir ve Beyşehir Osmanlı d: 1381-06-01'den; 01-01 yer tutucu kart günü veriyle çelişiyor	hata	data\yerlesimler.js:1801
+hamid	1391-01-01#2	1391-01-01	Aynı gün iki kart: #1 "Yıldırım Bayezid geri kalanını ilhak etti" ve #2 "Hamîdoğulları Beyliği sona erdi"	-	mükerrer	-
+candar	1292-01-01#1	1292-01-01	Eflani Selçuklu (Moğol vesayeti) renginde	Eflani 1292-01-01..1309 candar	eski koşu	data\yerlesimler.js:2045
+candar	1385-01-01#1	1385-01-01	Çankırı Osmanlı kırmızısında	Çankırı 1309..1392-11-01 candar	eski koşu	data\yerlesimler.js:1746
+candar	1402-07-28#1	1402-07-28	Kart "Timur ona Çankırı ve Kalecik'i verdi" diyor; Çankırı o günde Candar renginde değil	Çankırı 1402-07-28..09-15 timurlu, candar 1402-09-15'ten	şüpheli	data\yerlesimler.js:1746
+candar	1417-01-01#1	1417-01-01	Kart "Bolu yöresi Osmanlı'da"; Bolu/Mudurnu/Düzce/Devrek/Akçakoca Candar renginde	Bolu Osmanlı d: 1417-01-01'den	eski koşu	data\yerlesimler.js:2072
+candar	1417-01-01#2	1417-01-01	Kart "İsfendiyar Bey Samsun'u aldı"; Samsun Osmanlı kırmızısında	Samsun 1417-01-01..1420-01-17 candar	eski koşu	data\yerlesimler.js:323
+candar	1440-01-01#1	1440-01-01	Bolu, Mudurnu, Ereğli, Akçakoca hâlâ Candar renginde	Bu yerler Osmanlı d: 1417-01-01'den	eski koşu	data\yerlesimler.js:2072
+candar	1461-01-01#1	1461-01-01	Bolu, Mudurnu, Ereğli, Akçakoca Candar renginde	Bu yerler Osmanlı d: 1417-01-01'den	eski koşu	data\yerlesimler.js:2072
+candar	1461-01-01#1	1461-01-01	Kart "Fatih, Sinop ve Kastamonu'yu ilhak etti"; o günde Sinop ve Kastamonu hâlâ Candar renginde	Kastamonu ve Sinop Osmanlı d: 1461-06-01'den; 01-01 yer tutucu kart günü veriyle çelişiyor	hata	data\yerlesimler.js:314
+dulkadir	1337-01-01#2	1337-01-01	Aynı gün iki kart: #1 "Karaca Bey tarafından kuruldu" ve #2 "Elbistan ve Maraş merkezli Dulkadir Beyliği'ni kurdu"	-	mükerrer	-
