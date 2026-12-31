@@ -1,0 +1,130 @@
+bulgu_no	hukum	gerekce	dosya_satir
+C1	dogru	b 29 Kasım'da Tiran'ın alındığını söylüyor; eş maddenin d/ic_not alanı Tiran'ın 17 Kasım'da kurtulduğunu, 29 Kasım'ın son Alman çekilişi olduğunu yazıyor.	devletler.js:22723
+C2	kaynak-gerekir	TDV 6 Nisan, LoC (m-018045) ve künye 7 Nisan veriyor; ic_not çelişkiyi karara bırakmış.	
+C3	kaynak-gerekir	TDV 'Mayıs 1456' diyor, ama eş künye maddesi m-024615 Miller'dan 4 Haziran 1456 (şehrin düşüşü) veriyor.	
+C4	kaynak-gerekir	Kaynak alanları (TDV atina) 'Turahan Bey' diyor, başlık 'Turahanoğlu Ömer Bey' diyor; Ömer Bey'i gösteren kaynak kayıtta yok.	
+C5	dogru	t 1283 (TDV), gun alanı 1284 gösteriyor; TDV'ye karşı 1284'ü tek kaynak (Popović-Zervan) veriyor, iki bağımsız teyit olmadığından TDV yılı kalır (d'deki 1284 anlatısı ayrıca gözden geçirilmeli).	kronoloji_sinir_komsu.js:321
+C6	yanlis-alarm	Verinin TDV kruya aktarımı Charles'ın ölümünü 1284'e koyuyor (yerlesimler_ok104.js:119); madde yıl hassasiyetinde, içeride çelişki yok.	
+C7	yanlis-alarm	Madde yıl hassasiyetinde ve d '1 Ocak birkaç ay erken olabilir' diye beyan ediyor.	
+C8	yanlis-alarm	m-008347 yalnız '1343'te düşmüş olabilir' (Nicol) diyor; 1345 yıl hassasiyetli ve TIB kaynaklı.	
+C9	dogru	d unvanın 1394'te papalıktan alındığını söylüyor (kaynak alanında dayanağı yok); künye maddesi TDV atina'ya dayanarak Napoli kralı Ladislas diyor.	kronoloji_sinir_komsu.js:112
+C10	yanlis-alarm	1388-05-02 ile TDV 1387 ayrışması kaynak alanında BEYAN olarak gerekçesiyle yazılı.	
+C11	yanlis-alarm	1451-01-01 yıl hassasiyeti yer tutucusu; ic_not_t günün bilerek yıla indirildiğini beyan ediyor.	
+C12	dogru	1377 tarihli ilan, 1389'daki Kosova sonrasına bağlanamaz (kendi t alanıyla çelişir).	kronoloji_balkan.js:623
+C13	dogru	m-009649 unvanı III. Friedrich'in verdiğini, m-009650 ve m-024535 kendisinin ilan ettiğini söylüyor; m-024535 ic_not'u verildiğinin okunmadığını yazıyor (düzelecek olan bulgunun satırı değil, m-009649).	olaylar_sessiz_borc_0919.js:23
+C14	dogru	Madde Bulgaristan ve Sırbistan'a bağlı ama d yalnız Yunanistan'ın savaşa girişini ve kazancını anlatıyor; d'nin tamamı yeniden yazılmalı.	kronoloji_balkan.js:921
+C15	dogru	8 Ekim Karadağ'ın savaş ilanı; Bulgaristan/Sırbistan maddesi 8 Ekim taşıyor, eş maddenin ic_not'u iki bağımsız kaynakla 18 Ekim diyor.	kronoloji_balkan.js:919
+C16	kaynak-gerekir	Nevrekop'un Batı Trakya'da olup olmadığına dair veride dayanak yok; alıntılanan TDV cümlesi ilçe adı vermiyor.	
+C17	yanlis-alarm	'13 Temmuz'da ileri yürüdü' yürüyüşün başlangıcı, 'aynı gün' ise Tekirdağ çıkarmasının günü (madde günü 14) olarak okunabiliyor; açık çelişki yok.	
+C18	dogru	m-016900 d'si Edirne'nin 21 Temmuz'da geri alındığını söylüyor; m-016918 hakemli kararla 22 Temmuz (düzelecek satır bulgununki değil).	kronoloji_cok_senkron_0930.js:101
+C19	dogru	1915'ten 1918 mütarekesindeki yenilgiye üç yıl var.	kronoloji_balkan.js:588
+C20	dogru	d tahttan çekilişi 29 Eylül'e koyuyor; m-017344 (Hall, 1914-1918-online) 3 Ekim diyor, 29 Eylül mütareke günü.	olaylar_ok109.js:228
+C21	dogru	İkinci bir Abdülaziz yok; 'II.' yazım hatası.	kronoloji_balkan.js:447
+C22	dogru	S/RES/1037 'initial period of 12 months' diyor, d 'iki yıllık' diyor.	kronoloji_sinir_halef_1923_2000.js:341
+C23	dogru	m-009349 Turnu'yu sağ kıyıya, m-015062 (TDV kaynaklı) sol kıyıya koyuyor; kıyı nitelemesi kaldırılmalı.	kronoloji_cok_romanya.js:38
+C24	dogru	'1829'a kadar Osmanlı kazası kaldı' ifadesi, atlasın 1595 Mihai zaptı maddesiyle (m-011875) çelişiyor.	kronoloji_cok_romanya.js:52
+C25	kaynak-gerekir	m-011975 1601-1602'de Habsburg idaresi, bu madde Báthory'nin dönüşü diyor; ikisi ardışık olabilir, veriden sıra anlaşılmıyor.	
+C26	dogru	28 Temmuz'da 'Edirne'de hükümdar oldu' deniyor; TDV'ye dayalı maddeler Rumeli'ye geçişi 20 Ağustos 1402 veriyor.	devletler.js:2458
+C27	kaynak-gerekir	1785/1788 maddeleri Kara Mahmud'u başta gösterdiğinden 1796 ölüm ifadesi tutarsız, ama Mehmed Paşa'nın ölüm yılı veride yok.	
+C28	kaynak-gerekir	TDV karadag 1795, LoC kaynaklı m-026607 1796 (ic_not takvim/gün doğrulanamadı) veriyor.	
+C29	kaynak-gerekir	Başlık 'esir düşmesi', d 'esir alındı/öldürüldü' diyor; paşaların akıbeti kaynak alanında yazılı değil.	
+C30	dogru	m-009822 Mistra teslimini 29 Mayıs (Babinger, sayfa açılmadı) veriyor; künye TDV mezistre ile 30 Mayıs (gun alanı 82. satırda da 30'a çekilmeli).	kronoloji_cok_senkron_0930.js:81
+C31	kaynak-gerekir	Başlık Saint Nicholas burcu, d Yahudi mahallesi gediği diyor; kayıttaki kaynaklardan hangisinin 28 Temmuz'a ait olduğu anlaşılmıyor.	
+C32	dogru	'Tek başarısız büyük kuşatma' atlasın 1456 Belgrad kuşatması başarısızlığı maddesiyle ve aynı kaydın 'en dikkat çekici' ifadesiyle çelişiyor.	kronoloji_rodos_sovalyeleri.js:189
+C33	dogru	1523-1530 arası yedi yıl; eş madde 'yedi yıl' diyor.	olaylar_ek20.js:175
+C34	kaynak-gerekir	1608 kabul gününü gösteren bir kayıt veride yok; d yalnız 'adada bir yıl kaldı' diyor.	
+C35	yanlis-alarm	d '...onaylamıştı' diye geçmiş zaman kullanıyor; onayın 1862'den önce, Abdülmecid döneminde verilmiş olması metinle çelişmiyor.	
+C36	dogru	Krallık 26 Mart'ta 'Carol'un taç giymesiyle' kuruluyor deniyor; atlasın taç giyme maddesi 22 Mayıs 1881.	olaylar_2s_0918.js:78
+C37	dogru	13 Nisan 1948'de Cumhuriyet 'ilan edildi' deniyor; MJP anayasa kaydı ve m-018547 ilanı 30 Aralık 1947'ye koyuyor.	devletler.js:16522
+C38	dogru	d Podgorica kararını 26 Ekim'e koyuyor; atlas 26 Kasım 1918 (ic_not: TDV '26 Ekim' ay hatası görünümünde). Düzelecek satır bulgununki değil.	olaylar_ok109.js:136
+C39	yanlis-alarm	Madde imza günü iddiasında bulunmuyor; 26 Temmuz 1921'in ne olduğu yazılmamış ama metin içi bir çelişki yok.	
+C40	kaynak-gerekir	'26 Temmuz'a kadar bütün bölge' ile aynı cümledeki 'Akkirman 28 Temmuz' çelişiyor; hangisinin doğru olduğu kayıttan anlaşılmıyor.	
+C41	dogru	d valiliğin Nisan 1944'te sona erdiğini söylüyor; USHMM alıntılı madde 15 Şubat 1944'te kaldırıldığını veriyor.	kronoloji_sinir_lehistan_ukrayna_1028.js:103
+C42	kaynak-gerekir	25 Ağustos Kili'den devralınan beyanlı yaklaşıklık, öteki madde Akkirman için 22 Ağustos diyor; 22'nin akademik dayanağı gösterilmemiş.	
+C43	dogru	'1913'e kadar valiyle' ifadesi, aynı künyenin 11 Kasım 1912 katılış kaydıyla çelişiyor.	devletler.js:18142
+C44	dogru	Düzelecek metin bulgunun satırında değil olaylar_ek5.js'te; 1718'den sonra 'yirmi yedi yıllık barış' olamaz; atlasta Avusturya savaşı 1737'de açılıyor.	olaylar_ek5.js:587
+C45	dogru	Sırbistan maddesi 8 Ekim (Karadağ'ın ilanı) taşıyor; künye iki bağımsız kaynakla 18 Ekim diyor (düzelecek satır bulgununki değil; Bulgaristan maddesi balkan.js:547 de 8 Ekim).	kronoloji_sirbistan.js:291
+C46	dogru	d 'ayrı madde yazılmadı' diyor, oysa 2 Aralık düşüş maddesi (m-940116) var.	kronoloji_cok_1dunya_A.js:32
+C47	kaynak-gerekir	TDV 14 Aralık, Treccani'ye dayalı m-940117 15 Aralık veriyor; Treccani aktarımı 'toprak temizlendi' diyor, Belgrad günü olduğu kesin değil.	
+C48	kaynak-gerekir	Falls (10 Ekim muharebe, öğleyin şehirde) ile Tasić'e dayalı 12 Ekim maddesi ayrışıyor; veri birini üstün kılmıyor.	
+C49	yanlis-alarm	ic_not şehrin 12 Aralık 1806, kalenin Ocak 1807 alındığını açıklıyor; Mişar maddesindeki 'aynı yıl sonunda' bununla uyuşuyor.	
+C50	yanlis-alarm	'Başkent önce Belgrad oldu' 1402 için tarih vermiyor, ilk başkenti söylüyor.	
+C51	dogru	m-009432 başkentin 1427'de Semendire'ye taşındığını söylüyor; künye ic_not'u (TDV semendire: başşehirlik 1430-1459) ve 1428 Kruşevac maddesi bunu yalanlıyor (d'deki 'yeni başkent yaptı' cümlesi de aynı düzeltmeyi ister).	kronoloji_sirbistan.js:144
+C52	yanlis-alarm	'varisi' iyeliği cümledeki Stefan'a bağlanabiliyor; belirsiz ifade ama olgu çelişkisi değil.	
+C53	yanlis-alarm	1456 Aralık'tan 1458 başına takvim yılı olarak iki yıl; veride Lazar'ın başka bir ölüm günü yok.	
+C54	dogru	b geri alışı 1415'e koyuyor; künye özeti Nikola'nın daha önce aldığını ve 1415'teki ölümüne kadar tuttuğunu söylüyor.	devletler.js:9881
+C55	kaynak-gerekir	Kaynak alanı 'bulunamadı'; Hırvatistan'ın hangi antlaşmayla resmileştiği veriden anlaşılmıyor (bulgunun satırı yanlış, metin devletler.js:5162).	
+C56	yanlis-alarm	Madde imza günü iddiasında bulunmuyor; metin içi çelişki yok.	
+C57	yanlis-alarm	d '1943'te son verdiğini ilan etti' ve '1945'e kadar yan yana' diye beyan ediyor; 1945 resmî kaldırılışla çelişmez.	
+C58	yanlis-alarm	1992-01-01 yıl hassasiyeti yer tutucusu; ic_not_t günün bilerek yıla indirildiğini beyan ediyor.	
+C59	kaynak-gerekir	Byron'ın ölüm yılı veride başka bir kayıtta yok.	
+C60	dogru	d 3 Eylül (Jülyen) diyor, atlasın ayaklanma maddesi 15 Eylül 1843 (Gregoryen) ve kaynağı ikisinin aynı gün olduğunu yazıyor.	kronoloji_balkan.js:816
+C61	dogru	Hanedan 1917'de bitmiyor; atlasta 1917 sonrası Aleksandros ve II. Georgios maddeleri var.	kronoloji_balkan.js:831
+C62	dogru	'Tahta çıkışına düğün hediyesi' kendi içinde tutarsız bir ifade.	kronoloji_balkan.js:841
+C63	kaynak-gerekir	İşaretleme 27 Aralık'a kadar sürerken protokol 7 Aralık'ta imzalanmış görünüyor; hangi günün yanlış olduğu kayıttan anlaşılmıyor.	
+C64	dogru	1479'dan on beş yıl sonrası 1494 eder; atlas Zeta'nın düşüşünü 1496-1499'a koyuyor.	kronoloji_balkan.js:110
+C65	dogru	Kiev 'siyasî başkent' deniyor; künye başkent Rivne, ilk madde merkez Rovno diyor.	devletler.js:17983
+C66	yanlis-alarm	1 Kasım iktidarın alınışı ve künye f günü, 9 Kasım resmî ilan; künye özeti ikisini ayrı ayrı yazıyor.	
+C67	yanlis-alarm	7-17 Kasım hatların aşılması, tahliyenin 16 Kasım'da bitmesiyle örtüşebilir; aynı olayın iki günü çelişmiyor.	
+C68	yanlis-alarm	Kaynak alanı başlangıcın 20 Şubat gecesi olduğunu belirtiyor; 20-21 Şubat farkı gece başlangıcından.	
+C69	dogru	4 Mart işgal maddesi 'Galiçya'ya bağlandı' diyor; aynı künyede ilhak 11 Kasım 1846.	devletler.js:10520
+C70	yanlis-alarm	1737-01-01 yıl hassasiyeti yer tutucusu; ic_not_t günün bilerek yıla indirildiğini beyan ediyor.	
+C71	dogru	d taht boşaldıktan 'dört ay sonra' diyor; atlasta IX. Charles 30 Mayıs 1574'te ölüyor, kaçış 18 Haziran.	kronoloji_lehistan.js:177
+C72	yanlis-alarm	1655-01-01 yıl hassasiyeti yer tutucusu; ic_not_t beyan ediyor.	
+C73	dogru	Savaşın 1 Ocak 1919'da başladığı deniyor, aynı künye 17 Aralık 1918 Sovyet girişini veriyor; HE başlangıç günü vermiyor, tek satırlık güvenli gün yazılamıyor.	devletler.js:5178
+C74	yanlis-alarm	1919-01-01 yıl hassasiyetli (kesinlik yil); 'çekilmişti' Riga'ya girişe göre söylenmiş.	
+C75	yanlis-alarm	gun alanı 7 Haziran'ın IV. Kazimierz'in ölüm günü, seçilişin Temmuz-Ağustos olduğunu açıkça beyan ediyor.	
+C76	kaynak-gerekir	10 Şubat (künye [g?]), 10 Ocak (Misiunas, devir) ve 15 Şubat (VLE, Odry) farklı olayları tarihliyor olabilir.	
+C77	kaynak-gerekir	Mozhaysk için 1303 (Karamzin) ile 1304 (UW kronolojisi özeti) ayrışıyor.	
+C78	dogru	Haberin Moskova'ya fethin gerçekleştiği gün ulaştığı söylenmiş oluyor.	kronoloji_cok_rusya.js:59
+C79	yanlis-alarm	ic_not'un devamı Kolankowski s.203 okunarak 8 Eylül'ün geri alındığını yazıyor.	
+C80	yanlis-alarm	ic_not'un devamı 25 Aralık'ın eski gün olduğunu, BRE 14 Eylül'ü ve Kolankowski teyidini yazıyor.	
+C81	dogru	1 Ekim 'gün [g?]' dayanaksız; Riga'nın alınışı 13 Ekim (USHMM, BSE alıntılı).	devletler.js:17978
+C82	yanlis-alarm	6 Ekim'in fiilî son gün olarak alındığı d ve gun alanında açıkça beyan edilmiş.	
+C83	dogru	d Gdańsk'ı 1466'ya dek Töton'da gösteriyor; atlasın öteki kayıtları 1454'te Düzen egemenliğinin bittiğini söylüyor.	kronoloji_sinir_lehistan_ukrayna_1028.js:108
+C84	yanlis-alarm	1563 kalesi (yıkılış 1574) ile 1567 Sunja ağzı Terek Şehri (1572 çekilme) ayrı kaleler olarak anlatılmış.	
+C85	yanlis-alarm	1574 kalenin temeli, 1586 şehrin kuruluşu (yerlesimler.js:1330 Vitevskiy).	
+C86	kaynak-gerekir	Cochrane özetinden 1 Ağustos 1580 ile seferi 1581'e koyan madde ayrışıyor; hangisi doğru veriden anlaşılmıyor.	
+C87	dogru	d İsker'in 1582'de alındığını söylüyor; TDV Küçüm Han alıntılı madde 26 Ekim 1581 diyor.	kronoloji_rusya.js:126
+C88	dogru	1582 sonrası atlas günü Gregoryen olmalı; t Jülyen 2 Temmuz, kaynak alanı Miladî 12 Temmuz diyor.	olaylar_2s_0919.js:162
+C89	dogru	1649-1861 arası 212 yıl, iki buçuk yüzyıl değil.	kronoloji_rusya.js:201
+C90	kaynak-gerekir	Atlas 1663, alıntılanan tek kaynak 1666 diyor; 1663'ün dayanağı gösterilmemiş.	
+C91	dogru	'İlk kez doğrudan' ifadesi atlasın 1569 Astrahan seferi maddesiyle çelişiyor.	kronoloji_rusya.js:226
+C92	yanlis-alarm	ic_not_gun yıl başının bilerek seçildiğini ve kaynakların 1722 ayında örtüşmediğini beyan ediyor.	
+C93	dogru	d 'Ağustos 1722' (Jülyen) diyor; Derbend maddesi 3 Eylül 1722 (Rus takvimiyle 23 Ağustos).	kronoloji_sinir_komsu.js:261
+C94	dogru	Ferman Şubat 1724, Petro'nun ölümü Şubat 1725; yaklaşık bir yıl.	kronoloji_rusya.js:773
+C95	dogru	d ve ic_not 'Kasım 1764' (EoU) veriyor, gun alanı yalnız yıl diyor.	kronoloji_sinir_lehistan_ukrayna_1028.js:83
+C96	kaynak-gerekir	ic_not UNESCO V'e göre 1771 ve farklı sayılar veriyor ama hakemli ikinci teyide kadar uygulanmamasını yazıyor.	
+C97	dogru	t Jülyen 17 Eylül; 1582 sonrası atlas günü Gregoryen 28 Eylül olmalı (eş madde m-013872).	kronoloji_rusya.js:377
+C98	dogru	1793'te 'kalan kısımlar' alınmadı; 1795 paylaşımında yeni toprak alınıyor.	kronoloji_rusya.js:406
+C99	dogru	d Jülyen 20 Şubat'ı belirtmeden yazıyor; maddenin günü ve kaynağı 4 Mart (Jülyen 20 Şubat).	olaylar_ek16.js:383
+C100	dogru	9 Haziran Nihai Senedi başlığı Kutsal İttifak'ı da taşıyor; atlasın ittifak maddesi 26 Eylül.	kronoloji_rusya.js:477
+C101	dogru	d Jülyen 14 Aralık'ı belirtmeden yazıyor; atlas günü Gregoryen 26 Aralık.	kronoloji_cok_rusya.js:648
+C102	yanlis-alarm	Kaynak alanı yılın yaklaşık olduğunu ve kaynağın '1850'li yılların sonu' dediğini beyan ediyor.	
+C103	yanlis-alarm	1881'de kurulan vilayet 1882'de 'yeni kurulmuş' sayılabilir; 1882 Aşkabad'ın başkent yapıldığı yıl (Curzon alıntısı).	
+C104	kaynak-gerekir	İki TDV maddesine dayanan kayıtlar 18-43 ve 19-43 veriyor; hangisinin doğru olduğu veriden anlaşılmıyor.	
+C105	yanlis-alarm	d, meclis kararının 27 Mart/9 Nisan olduğunu ve atlasın IBS 43'ün 8 Nisan gününü kullandığını beyan ediyor.	
+C106	dogru	ic_not_d 19 Nisan'ın saldırı başlangıcı, şehrin alınışının 21 Nisan olduğunu kaynakla kararlaştırmış; öteki kayıt 19'da kalmış (kırılma da taşınacağı için tek satırlık düzeltme yok).	kronoloji_sinir_lehistan_ukrayna_1028.js:25
+C107	kaynak-gerekir	22 Nisan çıkarması ile 'Temmuz 1920'de işgal' ayrı aşamalar olabilir; veriden karar verilemiyor.	
+C108	dogru	25 Nisan 1920 başlığı savaşın bütünü gibi duruyor; atlas savaşın ilk evresini 1919'da gösteriyor, 25 Nisan Kiev taarruzu.	kronoloji_cok_1dunya_A.js:104
+C109	kaynak-gerekir	27 Ekim (Hatunoğlu, UNESCO) ile 14 Ekim VTsIK kararı (MSU) ayrışıyor; aynı işlem mi belli değil.	
+C110	yanlis-alarm	27 Ekim merkezî sınırlandırma onayı, 30 Kasım Hârizm İcra Komitesinin fiilen durması; iki ayrı olay.	
+C111	yanlis-alarm	d, kaynak alanında alıntılanan TDV cümlesini aynen izliyor (Hârizm ayrı bir birim olarak sayılmış).	
+C112	dogru	1936 maddesi '(Sarp)' diyor; atlasta Sarp 13 Ekim 1921'den beri TBMM/Türkiye'de.	kronoloji_sinir_halef_1923_2000.js:13
+C113	dogru	Litvanya'nın SSCB'ye katılışı FRUS ve prlib ile 3 Ağustos'a alınmış; d 6 Ağustos'ta kalmış.	kronoloji_sinir_lehistan_ukrayna_1028.js:42
+C114	dogru	Başlık Klaipėda'yı sayıyor, aynı maddenin d'si 1940'ta Litvanya'da olmadığını söylüyor.	kronoloji_sinir_halef_1923_2000.js:28
+C115	dogru	Aynı taarruz iki maddede 5 ve 6 Aralık; 5 Aralık kaynaklı karar ic_not'ta.	kronoloji_cok_1923_1945.js:4992
+C116	dogru	Valilik 15 Şubat 1944'te kaldırılmış (USHMM alıntısı); d Nisan'da sona erdiğini söylüyor.	kronoloji_sinir_lehistan_ukrayna_1028.js:103
+C117	dogru	9 Haziran'dan 20 Haziran'a on bir gün var.	kronoloji_sinir_iskandinavya.js:57
+C118	dogru	Hakemli karar Bagration başlangıcını 23 Haziran'a almış; bu kayıt 22'de kalmış.	olaylar_ek16.js:526
+C119	yanlis-alarm	Akkirman için Kili'nin günü kullanıldığı ve 22 Ağustos'un akademik dayanağı olmadığı beyanlı.	
+C120	dogru	17 Ocak maddesi Łódź'u da çıkmış sayıyor; Łódź maddesi 19 Ocak ve Wartheland diyor.	kronoloji_sinir_halef_1923_2000.js:48
+C121	dogru	İşgal bölgeleri 27 Nisan'da değil Temmuz 1945'te kuruldu.	kronoloji_sinir_halef_1923_2000.js:52
+C122	yanlis-alarm	Parantez Königsberg dışındaki şehirleri kastediyor; anlatım bozukluğu, olgu çelişkisi değil.	
+C123	yanlis-alarm	d, Kızıl Ordu girişinin 20 Ağustos dolayında olduğunu ve gün farkını beyan ediyor.	
+C124	dogru	Genel teslim 2 Eylül; 9 Eylül belgesine 'genel' denmesi atlasla çelişiyor.	kronoloji_sinir_halef_1923_2000.js:60
+C125	dogru	Litvanya bağımsızlığı 11 Mart 1990'da ilan etti; darbe günlerine yalnız Estonya ve Letonya düşer.	kronoloji_cok_rusya.js:572
+C126	yanlis-alarm	d 1954 devrini anlatıyor; 'Sovyet Rusya'dan Ukrayna'ya geçer' harita boyasının değişimi olarak beyan edilmiş.	
+C127	dogru	8 Eylül kuşatmanın başı; teslim knezin 12 Eylül gecesi kaçışından sonra.	devletler.js:319
+C128	dogru	Ayaklanma 13 Kasım'da ilan edilmiş; 14 Kasım fermanı onu başlatmış olamaz.	devletler.js:10927
+C129	yanlis-alarm	17 Mart Rada'nın toplanma günü; ilanın Üçüncü Üniversal ile olduğu söyleniyor, maddenin günü 20 Kasım.	

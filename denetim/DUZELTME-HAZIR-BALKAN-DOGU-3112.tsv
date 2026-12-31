@@ -1,0 +1,64 @@
+kimlik	dosya_satir	alan	eski	onerilen	dayanak	bulgu_no	uyari
+m-029762	data/devletler.js:22723	b	Komünist yönetim Tiran'ı aldı;	Alman çekilmesi tamamlandı, komünist yönetim ülkeye hâkim oldu;	kronoloji_sinir_halef_1923_2000.js:47 (TDV 29 Kasım kurtuluş günü; Treccani Tiran 17 Kasım)	C1	
+C5	data/kronoloji_sinir_komsu.js:321	gun	1284 (yıl; gün yok; kaynaklar 1282-1284 arasında ayrışır)	1283 (TDV; yıl; gün yok; kaynaklar 1282-1284 arasında ayrışır)	kaynak: TDV debre '1283'te'; proje hakem kuralı	C5	oneride kaynak adi/ic not var: metni sadelestir
+m-008886	data/kronoloji_sinir_komsu.js:112	d	1394'te papalıktan duka unvanını da aldı	1394'te Napoli kralı Ladislas'tan duka unvanını da aldı	devletler.js:1195 (TDV atina)	C9	
+m-008731	data/kronoloji_balkan.js:623	d	Sırp Krallığı'nın Kosova sonrası zayıflamasından	Sırp Krallığı'nın zayıflamasından	aynı kayıt t:1377-01-01; atlasta Kosova Savaşı 1389	C12	
+m-009650	data/olaylar_sessiz_borc_0919.js:23	d	unvanı 1448'de İmparator III. Friedrich verdi.	unvanı 1448'de kendisi aldı (EB1911 ise III. Friedrich'in verdiğini yazar).	devletler.js:2532 ic_not (HBL, Premović); TDV bosna-hersek	C13	oneride kaynak adi/ic not var: metni sadelestir
+m-028823	data/kronoloji_balkan.js:919	t	t:"1912-10-08"	t:"1912-10-18"	devletler.js:1744 ic_not (BALKAN-DUZELTME-1208)	C15	
+m-016919	data/kronoloji_cok_senkron_0930.js:101	d	şehir 21 Temmuz 1913'te Osmanlı ordusunca geri alındı.	şehir 22 Temmuz 1913'te Osmanlı ordusunca geri alındı.	olaylar_ek.js:91 ic_not HAKEMLİ KARAR (Öztaş-Koçan, Carnegie 1914, Miller 1923)	C18	
+m-017093	data/kronoloji_balkan.js:588	d	Bu ittifak dört yıl sonra	Bu ittifak üç yıl sonra	kronoloji_balkan.js:591 (Selanik Mütarekesi 1918-09-29)	C19	
+m-017505	data/olaylar_ok109.js:228	d	tahttan çekilmek zorunda kalmıştı (29 Eylül 1918)	tahttan çekilmek zorunda kalmıştı (mütareke 29 Eylül, tahttan çekiliş 3 Ekim 1918)	kronoloji_cok_1dunya_A.js:85; kronoloji_balkan.js:591	C20	
+m-015947	data/kronoloji_balkan.js:447	d	Sultan II. Abdülaziz'in	Sultan Abdülaziz'in	padişah adı atlasta numarasız Abdülaziz	C21	
+m-018867	data/kronoloji_sinir_halef_1923_2000.js:341	d	iki yıllık geçiş yönetimi altında	12 aylık ilk dönem için kurulan geçiş yönetimi altında	devletler.js:16711 ic_not (S/RES/1037 par. 1)	C22	
+m-009349	data/kronoloji_cok_romanya.js:38	d	Tuna'nın sağ kıyısındaki Turnu ve Orsova	Turnu ve Orsova	kronoloji_cok_romanya.js:91 ('Tuna'nın sol kıyısındaki ... Turnu')	C23	
+m-011008	data/kronoloji_cok_romanya.js:52	d	Şehir 1829'a kadar Osmanlı kazası olarak kaldı.	Şehir, 1595'teki Eflak zaptıyla açılan ara dışında, 1829'a kadar Osmanlı kazası olarak kaldı.	kronoloji_cok_romanya.js:60; olaylar_p0049.js:68 notu	C24	
+m-024299	data/devletler.js:2458	b	Edirne'de Rumeli'nin fiilî hükümdarı oldu	Rumeli'nin fiilî hükümdarı oldu (20 Ağustos 1402'de Gelibolu'ya geçti)	kronoloji_cok_ince_avrupa_amerika.js:345 (TDV suleyman-celebi-emir)	C26	
+m-024623	data/kronoloji_cok_senkron_0930.js:81	t	t:"1460-05-29"	t:"1460-05-30"	devletler.js:1181 ve 1170 ic_not (ÇELİŞKİ-1113 K3: teyit çıkmadı, TDV günü)	C30	
+m-010090	data/kronoloji_rodos_sovalyeleri.js:189	b	Fâtih'in tek başarısız büyük kuşatması	Fâtih'in en dikkat çekici başarısız büyük kuşatması	aynı kaydın d alanı; olaylar_ek5.js:135 (Belgrad 1456)	C32	
+C33	data/olaylar_ek20.js:175	d	sekiz yıl yurtsuz	yedi yıl yurtsuz	kronoloji_rodos_sovalyeleri.js:255	C33	
+m-016220	data/olaylar_2s_0918.js:78	d	Kral I. Carol'un taç giymesiyle Krallığa dönüştürüldü	meclislerin I. Carol'a kral unvanı vermesiyle Krallığa dönüştürüldü	kronoloji_romanya_a.js:76-81; devletler.js:1771 (Treccani)	C36	
+m-030004	data/devletler.js:16522	b	Romanya Halk Cumhuriyeti'ni ilan etti ve Stalinist anayasayı kabul etti.	Romanya Halk Cumhuriyeti'nin Stalinist anayasasını kabul etti.	devletler.js:16518 (MJP, 30 Aralık 1947); kronoloji_sinir_halef_1923_2000.js:89	C37	
+m-029059	data/olaylar_ok109.js:136	d	26 Ekim'de Podgorica	26 Kasım'da Podgorica	devletler.js:1548 ic_not ve :1560 (Hrvatska enciklopedija)	C38	
+m-018317	data/kronoloji_sinir_lehistan_ukrayna_1028.js:103	d	"d": "Odessa Nisan 1944'te Sovyet Ordusu tarafından geri alındı; Romen idaresindeki Transdinyester Valiliği sona erdi.	"d": "Odessa Nisan 1944'te Sovyet Ordusu tarafından geri alındı; Romen idaresindeki Transdinyester Valiliği ise 15 Şubat 1944'te kaldırılmıştı.	kronoloji_cok_1923_1945.js:6057-6061 (USHMM 1944 Key Dates)	C41	
+m-027560	data/devletler.js:18142	b	ada 1913'e kadar Ortodoks valiyle yönetilir.	ada 1912'ye kadar Ortodoks valiyle yönetilir.	aynı künye: TDV sisam «Yunanistan ile birleşti (11 Kasım 1912)»	C43	
+m-013280	data/olaylar_ek5.js:587	d	yirmi yedi yıllık barış Lâle Devri'nin (1718-1730) zeminini kurdu: Nevşehirli Damad İbrahim Paşa'nın yönetiminde ilk Osmanlı matbaası (1727, İbrahim Müteferrika), tercüme heyetleri, çiçek aşısı gözlemleri ve yeni bir saray-kültür hayatı bu barış yıllarının ürünüdür. Aynı gün e	barış dönemi Lâle Devri'nin (1718-1730) zeminini kurdu: Nevşehirli Damad İbrahim Paşa'nın yönetiminde ilk Osmanlı matbaası (1727, İbrahim Müteferrika), tercüme heyetleri, çiçek aşısı gözlemleri ve yeni bir saray-kültür hayatı bu barış yıllarının ürünüdür. Aynı gün e	olaylar_p0063.js:43 (Avusturya savaş ilanı 1737-07-14)	C44	
+m-016845	data/kronoloji_sirbistan.js:291	t	t:"1912-10-08"	t:"1912-10-18"	devletler.js:1759 ic_not (BALKAN-DUZELTME-1208)	C45	
+m-017028	data/kronoloji_cok_1dunya_A.js:32	d	(TDV Belgrad'ın düşüş gününü 29 Kasım veriyor; ikinci bir kaynakla doğrulanamadığı için ayrı madde yazılmadı.)	(TDV Belgrad'ın düşüş gününü 29 Kasım veriyor.)	kronoloji_sinir_balkan2_3012.js:21	C46	oneride kaynak adi/ic not var: metni sadelestir
+m-024441	data/kronoloji_sirbistan.js:144	b	Đurađ Branković despot oldu, başkent Semendire'ye taşındı	Đurađ Branković despot oldu	devletler.js:1058 ic_not; kronoloji_cok_sirbistan.js:65	C51	
+m-024394	data/devletler.js:9881	b	Nikola Thopia Kruya'yı ailesi adına geri aldı ve aynı yıl ölümüne kadar elinde tuttu	Daha önce Kruya'yı ailesi adına geri alan Nikola Thopia, şehri 1415'teki ölümüne kadar elinde tuttu	aynı künyenin ozet alanı (TDV kruya)	C54	
+m-015375	data/kronoloji_balkan.js:816	d	3 Eylül 1843 ayaklanmasının	15 Eylül 1843 (Jülyen 3 Eylül) ayaklanmasının	kronoloji_balkan.js:812 (EB1911 Greece; Jülyen karşılığı)	C60	
+m-015781	data/kronoloji_balkan.js:831	d	1917'ye kadar sürecek yeni bir hânedanın	XX. yüzyılda da sürecek yeni bir hânedanın	kronoloji_balkan.js:968 ve 983	C61	
+m-015808	data/kronoloji_balkan.js:841	d	tahta çıkışına 'düğün hediyesi' olarak	tahta çıkışı dolayısıyla bir armağan olarak	aynı cümle (tahta çıkış; düğün anılmıyor)	C62	
+m-010072	data/kronoloji_balkan.js:110	d	on beş yıl sonraki fethin	sonraki fethin	kronoloji_balkan.js:143 ve 148	C64	
+m-029728	data/devletler.js:17983	b	Reichskommissariat'ın siyasî başkenti ve Alman idaresinin ana kentini yitirmesiyle	Alman idaresinin en büyük kentini yitirmesiyle	devletler.js:17981 (baskent: Rivne) ve 17982	C65	
+m-027482	data/devletler.js:10520	b	işgal etti ve şehir Galiçya'ya bağlandı.	işgal etti.	aynı künye m-027490 (Hertslet No. 202, 11 Kasım 1846)	C69	
+m-011588	data/kronoloji_lehistan.js:177	d	kral, dört ay sonra geceleyin	kral, birkaç hafta sonra geceleyin	olaylar_fransa_kontrol_1027.js:36 (30 Mayıs 1574)	C71	
+m-009729	data/kronoloji_cok_rusya.js:59	b	İstanbul'un fethi haberi Moskova'ya ulaştı — 	İstanbul'un fethi Moskova'da yankılandı — 	aynı kayıt t:1453-05-29 (fetih günü)	C78	
+m-029752	data/devletler.js:17978	t	t:"1944-10-01"	t:"1944-10-13"	kronoloji_sinir_maddesiz3012.js:164 (USHMM «On October 13, 1944»)	C81	
+m-007962	data/kronoloji_sinir_lehistan_ukrayna_1028.js:108	d	şehir 1466'ya dek Töton Devleti'nde kaldı. Toruń ve Elbląg ise kuruluşlarından (XIII. yüzyıl) beri Düzen şehirleriydi."	şehir 1454 ayaklanmasına dek Töton Devleti'nde kaldı. Toruń ve Elbląg ise kuruluşlarından (XIII. yüzyıl) beri Düzen şehirleriydi."	olaylar_ek16.js:360; devletler.js:18557 (1454-02-21)	C83	
+m-011710	data/kronoloji_rusya.js:126	d	ve 1582'de başşehri Sibir'i ele geçirdi	ve 1581'de başşehri Sibir'i ele geçirdi	kronoloji_sinir_asya.js:233 (TDV kucum-han: 26 Ekim 1581)	C87	
+m-011792	data/olaylar_2s_0919.js:162	t	t:"1589-07-02"	t:"1589-07-12"	aynı kaydın kaynak alanı (Jülyen; Miladî 12 Temmuz)	C88	
+m-012517	data/kronoloji_rusya.js:201	d	1861'e kadar iki buçuk yüzyıl sürdü	1861'e kadar iki yüzyıldan uzun sürdü	aynı kaydın t:1649 ve 1861	C89	
+m-012767	data/kronoloji_rusya.js:226	d	ilk kez doğrudan Osmanlı Devleti ile çatıştı	doğrudan Osmanlı Devleti ile savaştı	kronoloji_rusya.js:118 (1569 Astrahan seferi)	C91	
+m-013355	data/kronoloji_sinir_komsu.js:261	d	I. Petro Ağustos 1722'de Derbend'i işgal etti	I. Petro 3 Eylül 1722'de (Jülyen 23 Ağustos) Derbend'i işgal etti	olaylar_ek7.js:204	C93	
+m-013365	data/kronoloji_rusya.js:773	d	ölümünden birkaç ay önce imzaladığı	ölümünden yaklaşık bir yıl önce imzaladığı	aynı kaydın gun alanı (Şubat 1724) ve Petro'nun 1725 ölüm maddesi	C94	
+m-013766	data/kronoloji_sinir_lehistan_ukrayna_1028.js:83	gun	"gun":"1764 (yalnız yıl biliniyor)"	"gun":"Kasım 1764 (gün bilinmiyor)"	aynı kaydın ic_not_umit_3012 (EoU «Rozumovsky»: Kasım 1764)	C95	
+m-013871	data/kronoloji_rusya.js:377	t	t:"1773-09-17"	t:"1773-09-28"	kronoloji_cok_rusya.js:473; CLAUDE.md takvim kuralı	C97	
+m-014214	data/kronoloji_rusya.js:406	d	Ukrayna ve Beyaz Rusya'nın kalan kısımlarını aldı	Ukrayna ve Beyaz Rusya'nın büyük bir kısmını daha aldı	atlasın 1795 Üçüncü Paylaşım maddesi	C98	
+C99	data/olaylar_ek16.js:383	d	20 Şubat 1810'da başkent	4 Mart 1810'da (Jülyen 20 Şubat) başkent	aynı kaydın kaynak ve ic_not_t alanı	C99	
+m-027027	data/kronoloji_rusya.js:477	b	Viyana Kongresi Nihaî Senedi — \"Kutsal İttifak\"	Viyana Kongresi Nihaî Senedi	olaylar_dunya_bolge_1109.js:44 (26 Eylül 1815)	C100	
+m-014967	data/kronoloji_cok_rusya.js:648	d	Dekabrist Ayaklanması 14 Aralık 1825'te bastırıldı	Dekabrist Ayaklanması 26 Aralık 1825'te (Jülyen 14 Aralık) bastırıldı	kronoloji_rusya.js:482 (prlib «14 (26) декабря»)	C101	
+m-017547	data/kronoloji_cok_1dunya_A.js:104	b	"b": "Polonya-Sovyet Savaşı"	"b": "Polonya-Sovyet Savaşı: Polonya ordusu Kiev taarruzuna geçti"	kronoloji_rusya_sscb.js:13	C108	
+m-029529	data/kronoloji_sinir_halef_1923_2000.js:13	b	ayrı birlik cumhuriyetleri oldu (Sarp)	ayrı birlik cumhuriyetleri oldu	yerlesimler_ek27.js Sarp zinciri (1921-10-13 tbmm-turkiye)	C112	
+m-018082	data/kronoloji_sinir_lehistan_ukrayna_1028.js:42	d	Litvanya Cumhuriyeti 6 Ağustos 1940'a dek sürer	Litvanya Cumhuriyeti 3 Ağustos 1940'a dek sürer	devletler.js:5194 ic_not_t (FRUS 1940 I d421)	C113	
+m-018124	data/kronoloji_sinir_halef_1923_2000.js:28	b	Šiauliai, Klaipėda)	Šiauliai)	aynı kaydın d alanı	C114	
+m-018218	data/kronoloji_cok_1923_1945.js:4992	t	t:"1941-12-06"	t:"1941-12-05"	kronoloji_rusya_sscb.js:33 ic_not (DHM: 5 Aralık); gun alanı da güncellenmeli	C115	
+m-018317	data/kronoloji_sinir_lehistan_ukrayna_1028.js:103	d	Romen idaresindeki Transdinyester Valiliği sona erdi."	Transdinyester Valiliği daha önce, Şubat 1944'te kaldırılmıştı."	kronoloji_cok_1923_1945.js:6049-6061 (15 Şubat 1944)	C116	
+m-018327	data/kronoloji_sinir_iskandinavya.js:57	d	on gün sonra, 20 Haziran'da	20 Haziran'da	aynı kaydın t:1944-06-20	C117	
+m-018333	data/olaylar_ek16.js:526	d	22 Haziran'da başlayan	23 Haziran'da başlayan	kronoloji_rusya_sscb.js:35 ic_not (Glantz 2015)	C118	
+m-018407	data/kronoloji_sinir_halef_1923_2000.js:48	d	çökerek Lodz, 	çökerek 	kronoloji_sinir_lehistan_ukrayna_1028.js:107 (USHMM, 19 Ocak)	C120	
+m-018452	data/kronoloji_sinir_halef_1923_2000.js:52	d	kuruldu; ülke 4 işgal bölgesine ayrıldı.	kuruldu; dört işgal bölgesi ise Temmuz 1945'te kesinleşti.	kronoloji_cok_1923_1945.js:7161-7173 (4 Temmuz; LoC)	C121	
+m-018500	data/kronoloji_sinir_halef_1923_2000.js:60	d	9 Eylul 1945 genel teslim belgesiyle	9 Eylul 1945 teslim belgesiyle	kronoloji_sinir_adalar_dogu_asya.js:22; devletler.js:5954 (2 Eylül)	C124	
+m-018823	data/kronoloji_cok_rusya.js:572	d	Baltık bağımsızlıkları bu günlerde ilan edildi.	Estonya ve Letonya bağımsızlıklarını bu günlerde ilan etti (Litvanya 11 Mart 1990'da ilan etmişti).	kronoloji_sinir_halef_1923_2000.js:293,308,309	C125	
+m-024788	data/devletler.js:319	b	 ve şehir savaşmadan teslim oldu.	.	olaylar_ek16.js:514 (Karamzin, BSE); devletler.js:320	C127	
+m-029034	data/devletler.js:10927	b	; bu adım muhalefeti ayaklanmaya itti.	.	devletler.js:10926 (Encyclopedia of Ukraine, 13 Kasım)	C128	
