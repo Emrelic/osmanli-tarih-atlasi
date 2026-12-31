@@ -4258,3 +4258,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-59 (31.12.2026, HAVVA, harita gezisi): m-023474 (Betsileo, 1281): krallıkların 1281'de var olduğu şüpheli; epok damgası olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-60 (31.12.2026, HAVVA, harita gezisi): m-025452 (Menabe, 1600): kuruluş 1600, kurucunun tahta çıkışı 1610 yazıyor; hangisi doğru? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-61 (31.12.2026, HAVVA, harita gezisi): m-025360 (1575): "Betsimisaraka istilası" adı, 1712'de kurulan konfederasyona göre anakronik olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-62 (31.12.2026, HAVVA, harita gezisi): m-010876 ve m-025101 (Ravasco, 1530): veri Zengibar'ı 1503'ten Portekiz sayıyor, sefer 1503'e ait olabilir; aynı başlık iki kayıtta. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-63 (31.12.2026, HAVVA, harita gezisi): m-010537 (Kilve 1513, ayrıca 1506 vergi kaydı): Kilve veride 1505-1698 kesintisiz Portekiz; Portekiz 1512-13 dolayında çekilmiş olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-64 (31.12.2026, HAVVA, harita gezisi): m-010462 (üç eyalet, 1508): metin, veride o tarihte Svahili olan Mombasa adına bir Portekiz eyaleti sayıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-65 (31.12.2026, HAVVA, harita gezisi): m-010333 (Cabral, 1500): Malindi 1500'den Portekiz toprağı boyalı, oysa müttefik sultanlık olabilir (doğrudan mı, bağlı mı?). Dış kaynak denenmedi.
