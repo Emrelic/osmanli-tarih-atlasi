@@ -104,11 +104,14 @@
   {
    "kimlik": "m-013982",
    "dosya": "data/olaylar_ek5.js",
-   "t": "1781-01-01",
+   "t": "1783-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "gun"
    ],
-   "d": "Küçük Kaynarca ile Kırım elden çıkınca Kafkasya'daki Osmanlı nüfuzunu korumak için Kuban ırmağının ağzında yeni bir kale inşasına girişildi. Soğucak muhafızı Ferah Ali Paşa kaleyi yaptırdı ve Kuban boylarını tahkim etti; 1783-1786'da para sıkıntısı yüzünden zaman zaman duran inşaat büyük ölçüde tamamlandı. Ceneviz kolonisi kalıntıları üzerine kurulan Anapa, çarşısı, hamamları ve iki yüz elliyi aşan dükkânıyla kısa sürede Çerkes kabileleriyle bağlantıyı sağlayan bir şehir hâline geldi. Kale, Rusya'nın Kafkasya'ya inişine karşı kırk sekiz yıl boyunca Osmanlı'nın en ileri karakolu olarak kaldı."
+   "d": "Rusya'nın 1783'te Kırım Hanlığı'nı ilhak etmesi, Kuzey Kafkasya kıyısının Osmanlı için önemini artırdı. Kuban ırmağının denize döküldüğü yere yakın Anapa burnunda yeni bir kale yapılmasına karar verildi; inşaatı Soğucak muhafızı Ferah Ali Paşa yürüttü, Kuban boylarını da tahkim etti. 1783-1786'da para sıkıntısı yüzünden zaman zaman duraklayan inşaat büyük ölçüde tamamlandı. Anapa, çarşısı, hamamları ve iki yüz elliyi aşan dükkânıyla kısa sürede Çerkes kabileleriyle bağlantıyı sağlayan bir şehir hâline geldi ve 1829'a kadar Osmanlı'nın Rusya'ya karşı en ileri karakollarından biri oldu.",
+   "gun": "1783",
+   "not": "günü 1781-01-01'den taşındı; eski anahtar OLAYLAR_EK5:1781-01-01:0"
   },
   {
    "kimlik": "m-014021",
@@ -117,7 +120,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Küçük Kaynarca'nın yarattığı 'bağımsız' Kırım, son han Şahin Giray dönemindeki karışıklıklar bahane edilerek II. Katerina'nın manifestosuyla Rusya'ya ilhak edildi. Üç asırlık Osmanlı-Kırım ortaklığı sona erdi; kuzey steplerinin kaybı İstanbul'un savunma derinliğini ortadan kaldırdı ve on binlerce Kırım Tatarı'nın Osmanlı topraklarına göçünün ilk büyük dalgasını başlattı. Bu gün Kırım yarımadası (Aluşta, Kefe, Sudak, Yalta, Balaklava, İnkirman, Mankup, Arabat) Rusya'ya katıldı; Taman ve Kuban da aynı ilhakta Rusya'ya geçti (TDV Kırım: 8 Nisan 1783 Jülyen = 19 Nisan Gregoryen). Kuban ırmağının güneyindeki Çerkez yurdu ilhakın dışında kaldı; Osmanlı orada hak iddia etmeyi sürdürdü."
+   "d": "Küçük Kaynarca'nın yarattığı 'bağımsız' Kırım, son han Şahin Giray dönemindeki karışıklıklar bahane edilerek II. Katerina'nın manifestosuyla Rusya'ya ilhak edildi. Üç asırlık Osmanlı-Kırım ortaklığı sona erdi; kuzey steplerinin kaybı İstanbul'un savunma derinliğini ortadan kaldırdı ve on binlerce Kırım Tatarı'nın Osmanlı topraklarına göçünün ilk büyük dalgasını başlattı. Bu gün Kırım yarımadası (Aluşta, Kefe, Sudak, Yalta, Balaklava, İnkirman, Mankup, Arabat) Rusya'ya katıldı; Taman ve Kuban da aynı ilhakta Rusya'ya geçti (TDV Kırım: 8 Nisan 1783 Jülyen = 19 Nisan Gregoryen). Osmanlı Devleti ilhakı 8 Ocak 1784'te imzaladığı antlaşmayla tanıdı; Kuban ırmağı iki taraf arasında sınır sayıldı."
   },
   {
    "yerlesim": [
@@ -130,6 +133,15 @@
     "v.k"
    ],
    "k": "Çerkez kabileleri (Osmanlı hak iddiası, çekişmeli)"
+  },
+  {
+   "kimlik": "m-014158",
+   "dosya": "data/olaylar_p0043kirim.js",
+   "t": "1791-07-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ferah Ali Paşa yönetiminde inşa edilen Anapa kalesi, savaş süresince Ruslar tarafından üç defa kuşatıldı; üçüncü kuşatma sonunda 26 Temmuz 1791'de işgal edildi. İşgal geçiciydi — Yaş Antlaşması'yla (1792) Kafkasya'da eski sınırlar kabul edildiğinden kale Osmanlı Devleti'ne geri verildi."
   }
  ]
 }
