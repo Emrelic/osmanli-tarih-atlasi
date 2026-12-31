@@ -3124,16 +3124,19 @@ Atlas günü 1892-01-01 (zayıf site) · okunan: 1894-01-01 — A. Gascon (Univ.
 Atlas günü 1896-01-01 (zayıf site) · okunan: 1896-05-20 — Digithèque MJP (Univ. Perpignan), https://mjp.univ-perp.fr/constit/dj1859.htm Décret du 20 mai 1896 «Ils formeront un ensemble sous la dénomination de Côte française des Somalis et dépendances.». DURUM: gün okunan kaynağa göre değişti, AÇIK (ikinci kaynak yok)
 
 ## Ç-GIZLIBORC-0101-1 — gün çelişkisi (m-028525)
-Atlas günü 1897-01-01 · okunan: 1897-08-30 — Nicolas Courtin, «Femmes, otages, soumission et guérilla», Histoire du renseignement en situation coloniale, PUR 2021, s. 259-275, https://books.openedition.org/pur/246061 — «L'« affaire d'Ambiky » du 30 août 1897». DURUM: AÇIK (gün değiştirilmedi)
+Atlas günü 1897-01-01 · okunan: 1897-08-30 — Nicolas Courtin, «Femmes, otages, soumission et guérilla», Histoire du renseignement en situation coloniale, PUR 2021, s. 259-275, https://books.openedition.org/pur/246061 — «L'« affaire d'Ambiky » du 30 août 1897». DURUM: KAPANDI (veri okunan güne taşındı)
 
 ## Ç-GIZLIBORC-0101-2 — gün çelişkisi (m-030641)
 Atlas günü 1964-02-17 · okunan: 1964-02-18 — PUR, Révolutions africaines, https://books.openedition.org/pur/51447 — «après le coup d'État militaire du 18 février 1964, l'armée française intervient et remet Léon M'Ba au pouvoir». DURUM: AÇIK (gün değiştirilmedi)
 
 ## Ç-GIZLIBORC-0101-3 — gün çelişkisi (m-031385)
-Atlas günü 1987-01-01 · okunan: 1987-09-03 — Chrétien & Guichaoua, «Burundi, d'une République à l'autre», Politique africaine 29 (1988), s. 87-94, https://www.persee.fr/doc/polaf_0244-7827_1988_num_29_1_5160 — «Le coup d'État militaire du 3 septembre 1987». DURUM: AÇIK (gün değiştirilmedi)
+Atlas günü 1987-01-01 · okunan: 1987-09-03 — Chrétien & Guichaoua, «Burundi, d'une République à l'autre», Politique africaine 29 (1988), s. 87-94, https://www.persee.fr/doc/polaf_0244-7827_1988_num_29_1_5160 — «Le coup d'État militaire du 3 septembre 1987». DURUM: KAPANDI (veri okunan güne taşındı)
 
 ## Ç-GIZLIBORC-0101-4 — gün çelişkisi (m-031856)
-Atlas günü 1996-01-01 · okunan: 1996-07-25 — Alexandre Hatungimana, Les Cahiers d'Outre-Mer 243 (2008), s. 263-284, https://journals.openedition.org/com/5298 — «au lendemain du coup d’État militaire du 25 juillet 1996». DURUM: AÇIK (gün değiştirilmedi)
+Atlas günü 1996-01-01 · okunan: 1996-07-25 — Alexandre Hatungimana, Les Cahiers d'Outre-Mer 243 (2008), s. 263-284, https://journals.openedition.org/com/5298 — «au lendemain du coup d’État militaire du 25 juillet 1996». DURUM: KAPANDI (veri okunan güne taşındı)
 
 ## Ç-GIZLIBORC-0101-5 — gün çelişkisi (m-028390)
-Atlas günü 1892-01-01 · okunan: 1896-01-01 — Treccani, «Gibuti (Dizionario di Storia)», https://www.treccani.it/enciclopedia/gibuti_(Dizionario-di-Storia)/ — «Nel 1896 la capitale fu portata a G.». DURUM: AÇIK (gün değiştirilmedi)
+Atlas günü 1892-01-01 · okunan: 1896-01-01 — Treccani, «Gibuti (Dizionario di Storia)», https://www.treccani.it/enciclopedia/gibuti_(Dizionario-di-Storia)/ — «Nel 1896 la capitale fu portata a G.». R. Cotteverte, Revue historique des Armées 1971: 1892. DURUM: AÇIK (gün değiştirilmedi)
+
+## Ç-NIJER-1884 — Petrol Nehirleri himayesi ne gün ilân edildi (1 Ocak 2027)
+Atlas günü 10 Eylül 1884 (kaynağı okunmadı) · J. E. Igbineweka (tez, Univ. of North Texas): bölge 5 Haziran 1885'ten itibaren bu adla anıldı. DURUM: AÇIK (gün değiştirilmedi, m-028226).
