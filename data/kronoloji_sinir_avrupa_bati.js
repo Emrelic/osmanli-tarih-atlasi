@@ -521,10 +521,10 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"HLS «Veltlin» (hls-dhs-dss.ch/de/articles/007135) · Treccani «Piacenza»" },
 
 { kimlik:"m-011122","toprak":true,  t:"1545-08-16", devlet:"parma", devletler:["parma","papalik"], sinir_id:"",
-  b:"Parma ve Piacenza Dükalığı kuruldu — Pier Luigi Farnese", tur:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Piacenza",
+  b:"Parma ve Piacenza Dükalığı kuruldu — Pier Luigi Farnese", tur:"kurulus", onem:3, dunya:2, kapsam:"dis", yer_id:"Piacenza", odak_yer:["Parma","Piacenza"],
   etiket:["konu-siyasi","parma","papalik"],
   d:"Papa III. Paulus, Papalık toprağı olan Parma ve Piacenza'yı birleştirip oğlu Pier Luigi Farnese'ye dükalık olarak verdi. Piacenza'nın tarihi bundan sonra Parma devletininkiyle birleşti; 1547'de Pier Luigi'nin öldürülmesinin ardından imparatorluk işgali yaşandı.", ic_not_d:"LAB-3112 d’den taşındı: gelen … haritada gösterilmiyor.",
-  kaynak:"Treccani «Piacenza»", ic_not_kaynak:"künye parma (1545-08-16)" },
+  kaynak:"Treccani «Piacenza» · O. Masnovo, «Parma e Piacenza, Ducato di», Enciclopedia Italiana (1935), Treccani, https://www.treccani.it/enciclopedia/parma-e-piacenza-ducato-di_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 16 Eylül 1545 (bula); Pier Luigi 23 Eylül 1545'te devraldı [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]", ic_not_kaynak:"künye parma (1545-08-16)" },
 
 { kimlik:"m-013703","toprak":true,  t:"1759-01-01", kesinlik:"yil", devlet:"habsburg", devletler:["habsburg","almanya"], sinir_id:"",
   b:"Maria Theresia Bamberg'in Karintiya'daki topraklarını satın aldı — Villach ve Tarvis Avusturya'ya", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Villach",

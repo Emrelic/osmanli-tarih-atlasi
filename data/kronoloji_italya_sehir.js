@@ -753,13 +753,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Napolyon'un baskısıyla 1576 anayasası kaldırıldı, doge ve Altın Kitap soyluluğu ilga edildi; yerine Fransız modeline göre Ligurya Cumhuriyeti kuruldu. Yedi yüz doksan iki yıllık Cenova Cumhuriyeti böylece sona erdi. Venedik'ten yalnız bir buçuk ay sonra, İtalya'nın iki büyük deniz cumhuriyeti aynı yaz aynı elden yıkıldı.",
   kaynak:"TDV 'italya'; Graziani, Histoire de Gênes" },
 
-{ taraflar: ["ligurya-cumhuriyeti", "fransa-cumhuriyet"], kimlik:"m-014486","toprak":true,  t:"1805-06-04",
+{ taraflar: ["ligurya-cumhuriyeti", "fransa-cumhuriyet"], kimlik:"m-014486", ic_not:"Gün: Treccani Enciclopedia Italiana «Napoleone I»: «riunì Genova all'impero (4 giugno 1805)» — ilhak tasarrufu; Apennins, Gênes ve Montenotte departmanlarının düzenlenmesi 4 Ekim 1805'tedir ve ayrı bir olaydır (Treccani'nin iki maddesi iki ayrı olayı tarihliyor).","toprak":true,  t:"1805-06-04",
   b:"Ligurya'nın Fransa'ya ilhakı — devlet olarak varlığın bitişi",
   tur:"son", onem:4, dunya:2, kapsam:"ic",
   etiket:["isgal","son","konu-askeri","konu-siyasi"],
   yer_id:"Cenova",
   d:"Napolyon, sekiz yıllık Ligurya Cumhuriyeti'ni de kaldırıp toprakları doğrudan Fransa İmparatorluğu'na kattı; Cenova bir Fransız departmanının merkezi oldu. Şehrin kendi adına hiçbir siyasî organı kalmadı. Bin yıllık kesintisiz devlet geleneği burada kapanır.",
-  kaynak:"Graziani, Histoire de Gênes" },
+  kaynak:"Graziani, Histoire de Gênes · Treccani, Enciclopedia Italiana, «Napoleone I»: «riunì Genova all'impero (4 giugno 1805)»" },
 
 { taraflar: ["sardinya-piyemonte"], kimlik:"m-014785","toprak":true,  t:"1815-06-09",
   b:"Viyana Kongresi — Cenova'nın Sardinya-Piyemonte'ye verilmesi",
@@ -1483,7 +1483,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   tur:"kusatma", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","kusatma","sosyal","konu-askeri","konu-sosyal"],
   yer_id:"Siena",
-  d:"Floransa Dükü Cosimo I'in İspanyol destekli ordusu şehri kuşattı; kadınlar surlarda çalıştı, kuşatma boyunca nüfusun büyük kısmı açlıktan ya da hastalıktan öldü. Savunmayı Fransız hizmetindeki Piero Strozzi yönetti. Kuşatma, Rönesans İtalyası'nın son bağımsız cumhuriyetinin son direnişidir.",
+  d:"Floransa Dükü Cosimo I'in İspanyol destekli ordusu, Gian Giacomo Medici komutasında gece Porta Camollia kalesini ele geçirip şehri kuşattı; kadınlar surlarda çalıştı, kuşatma boyunca nüfusun büyük kısmı açlıktan ya da hastalıktan öldü. Savunmayı Fransız hizmetindeki Piero Strozzi yönetti. Kuşatma, Rönesans İtalyası'nın son bağımsız cumhuriyetinin son direnişidir.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena · Enciclopedia Italiana «SIENA» (Mori, Bacci, Ciaranfi ve ark.; 1932-37), https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 26 Ocak 1554 (Marignano Porta Camollia tahkimatını alıp şehri kuşattı); EI Siena kuşatmanın başlangıcını Mart 1554 gösteriyor" },
 
 {"taraflar":["siena","ispanya"],"kimlik":"m-011278","toprak":true,"t":"1555-04-17","b":"Siena'nın teslim olması — bir cumhuriyetin sonu","tur":"son","onem":5,"dunya":3,"kapsam":"dis","etiket":["son","kusatma","toprak-kayip","konu-askeri","konu-siyasi","siena","askeri"],"yer_id":"Siena","d":"Açlık dayanılmaz hâle gelince şehir teslim oldu; kuşatma öncesi kırk bine yakın olan nüfus sekiz bine düşmüştü. Direnmek isteyen yaklaşık yedi yüz aile Montalcino'ya çekilip 'Montalcino'daki Siena Cumhuriyeti'ni kurdu ve dört yıl daha dayandı. İtalya'da ortaçağ komün cumhuriyetleri çağı burada kapanır.","kaynak":"Treccani, Enciclopedia Italiana «Siena» + DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/siena) — «teslim 17 Nisan 1555 (iki Treccani eseri aynı gün)» (KASA SALI kuyruğu L2-35; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History || Enciclopedia Italiana (1936), «Siena», Treccani, https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Nisan 1555","devlet":"siena","ic_not":"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-61) BULUNDU, tek kaynak, çift teyit YOK: 17 Nisan 1555; \"si arrese a C. I il 17 apr. 1555\"; DBI Cosimo I, T cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/ || Birleştirildi: m-011277 bu maddeye alındı (yinelenen kayıt)."},

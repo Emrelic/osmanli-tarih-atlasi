@@ -1267,7 +1267,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"11 Aralık 1931 (legislation.gov.uk)",
   yer:"Londra", yer_id:"Londra",
   yer_kon:[51.51, -0.13],
-  d:"1926 ve 1930 İmparatorluk Konferansları kararlarını yasalaştıran Westminster Statüsü kraliyet onayı aldı. Birleşik Krallık Parlamentosu artık bir dominyon adına, o dominyonun talebi ve rızası olmadan yasa çıkaramayacaktı. Kanada, Avustralya, Yeni Zelanda, Güney Afrika, İrlanda Serbest Devleti ve Newfoundland'ın egemenliği hukuken pekişti. Güney Afrika Birliği statüyü 1934 tarihli Status of the Union Act ile iç hukukuna aldı.",
+  d:"1926 ve 1930 İmparatorluk Konferansları kararlarını yasalaştıran Westminster Statüsü kraliyet onayı aldı. Birleşik Krallık Parlamentosu artık bir dominyon adına, o dominyonun talebi ve rızası olmadan yasa çıkaramayacaktı. Kanada, Avustralya, Yeni Zelanda, Güney Afrika, İrlanda Serbest Devleti ve Newfoundland'ın egemenliği hukuken pekişti; Serbest Devlet anayasayı Antlaşma sınırları dışında da değiştirebilir hâle geldi. Güney Afrika Birliği statüyü 1934 tarihli Status of the Union Act ile iç hukukuna aldı.",
   kaynak:"legislation.gov.uk, 'Statute of Westminster 1931' https://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted : “[11th December 1931.]” · s.1: “the Dominion of Canada, the Commonwealth of Australia, the Dominion of New Zealand, the Union of South Africa, the Irish Free State and Newfoundland” · https://courses.lumenlearning.com/suny-worldhistory/chapter/33-4-2-the-union-of-south-africa/ · Statute of Westminster 1931, 22 & 23 Geo. 5 c. 4",
   ic_not_d:"s.10 gereği Avustralya, Yeni Zelanda ve Newfoundland için 2-6. bölümler ancak kendi parlamentoları benimserse yürürlüğe girecekti. · İkinci tanıklık (KUZEY-ORTA-AMERIKA-OKYANUSYA): legislation.gov.uk 'Statute of Westminster 1931' (22 & 23 Geo. 5 c. 4) https://www.legislation.gov.uk/ukpga/Geo5/22-23/4/enacted : Royal Assent 11 Aralık 1931; md. 4 dominyonun rızası olmadan yasa uzanamaz (özet)", ic_not_ikiz:"AFRIKA-3112 birleştirme: guney-afrika-birligi künyesindeki 1931-12-11 «Westminster Statüsü ile Birlik, Britanya Parlamentosu'nun yasama yetkisinden çıkarak tam egemen dominyon oldu (1934 Status of the Union Act ile iç hukuka alındı).» kaydı aynı olaydı, buraya alındı." },
 
@@ -2696,8 +2696,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"11 Aralık 1936 (Irish Statute Book)",
   yer:"Dublin", yer_id:"Dublin",
   yer_kon:[53.35, -6.26],
-  d:"İngiltere'deki tahttan feragat krizini fırsat bilen İrlanda Parlamentosu, anayasanın yürütme yetkisine ilişkin maddelerini değiştiren 27 numaralı anayasa değişikliğini kabul etti. Kral ve Genel Vali iç yürütmeden çıkarıldı; ertesi gün dış ilişkilerdeki sınırlı rolü düzenleyen yasa çıkarıldı.",
-  kaynak:"Irish Statute Book, 'Constitution (Amendment No. 27) Act, 1936' https://www.irishstatutebook.ie/eli/1936/act/57/enacted/en/print.html : “AN ACT TO EFFECT CERTAIN AMENDMENTS OF THE CONSTITUTION IN RELATION TO THE EXECUTIVE AUTHORITY AND POWER” · “[11 th December, 1936.]”",
+  d:"İngiltere'deki tahttan feragat krizini fırsat bilen İrlanda Parlamentosu, anayasanın yürütme yetkisine ilişkin maddelerini değiştiren 27 numaralı anayasa değişikliğini kabul etti. Genel Vali makamı kaldırıldı, Kral iç yürütmeden çıkarıldı; ertesi gün dış ilişkilerdeki sınırlı rolü düzenleyen yasa çıkarıldı.",
+  kaynak:"Irish Statute Book, 'Constitution (Amendment No. 27) Act, 1936' https://www.irishstatutebook.ie/eli/1936/act/57/enacted/en/print.html : “AN ACT TO EFFECT CERTAIN AMENDMENTS OF THE CONSTITUTION IN RELATION TO THE EXECUTIVE AUTHORITY AND POWER” · “[11 th December, 1936.]” · Oireachtas, Dáil görüşmeleri 11 Aralık 1936, https://www.oireachtas.ie/en/debates/debate/dail/1936-12-11/12/",
   ic_not_d:"Değişikliğin Kral/Genel Vali'yi çıkardığı içeriği yasanın ekindeki tabloda; tablo satır satır okunmadı, başlık ve kaynak birlikte değerlendirildi (D211 ⑧ uyarısı)." },
 
 { kimlik:"m-017981","toprak":false,  t:"1936-12-12",
@@ -2726,8 +2726,8 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"12 Aralık 1936 (Irish Statute Book)",
   yer:"Dublin", yer_id:"Dublin",
   yer_kon:[53.35, -6.26],
-  d:"Executive Authority (External Relations) Act ile Serbest Devlet, diplomatik temsilci atamaları ve antlaşma yapımında İngiliz Tacı'nı yalnız bir araç olarak kullanmaya devam etti. Böylece iç yönetimden çıkarılan Kral'ın dış ilişkilerdeki rolü sınırlı biçimde tanımlandı.",
-  kaynak:"Irish Statute Book, 'Executive Authority (External Relations) Act, 1936' https://www.irishstatutebook.ie/eli/1936/act/58/enacted/en/print.html : “FOR THE EXERCISE OF THE EXECUTIVE AUTHORITY OF SAORSTÁT EIREANN IN RELATION TO CERTAIN MATTERS IN THE DOMAIN OF EXTERNAL RELATIONS” · “[12 th December , 1936.]”" },
+  d:"Executive Authority (External Relations) Act ile Serbest Devlet, diplomatik temsilci atamaları ve antlaşma yapımında İngiliz Tacı'nı yalnız bir araç olarak kullanmaya devam etti. Böylece iç yönetimden çıkarılan Kral'ın dış ilişkilerdeki rolü sınırlı biçimde tanımlandı; yasa ayrıca VIII. Edward'ın tahttan feragatinin hukuken tanınmasını da içeriyordu.",
+  kaynak:"Irish Statute Book, 'Executive Authority (External Relations) Act, 1936' https://www.irishstatutebook.ie/eli/1936/act/58/enacted/en/print.html : “FOR THE EXERCISE OF THE EXECUTIVE AUTHORITY OF SAORSTÁT EIREANN IN RELATION TO CERTAIN MATTERS IN THE DOMAIN OF EXTERNAL RELATIONS” · “[12 th December , 1936.]” · Oireachtas, Dáil görüşmeleri 12 Aralık 1936, https://www.oireachtas.ie/en/debates/debate/dail/1936-12-12/2/" },
 
 { kimlik:"m-017983","toprak":false,  t:"1937-01-01",
   b:"Bahreyn-Katar Zübare anlaşmazlığı",
