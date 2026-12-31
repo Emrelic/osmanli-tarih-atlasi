@@ -2946,7 +2946,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "langkasuka",
    "kedah-kadaram"
   ],
-  "b": "Patani: Langkasuka künyesinden Malay sultanlıkları zincirine geçiş (1281 epok sınırı)",
+  "b": "Patani: Langkasuka'dan Malay sultanlıklarına geçiş",
   "tur": "siyaset",
   "onem": 2,
   "dunya": 1,
@@ -2958,7 +2958,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "ic_not_ham_d":"Marco Polo (≈1292) Langkasuka'yı (Lochac) kimseye haraç vermeyen bağımsız ülke olarak anar; atlas zinciri 1281'de 'malay-sultanliklari' ile başlar — gerçek bir sahip değişimi günü yok. ‖ 13. yy'da Samudra'nın komşusu Pasai, Yarımada'daki Kedah'ın yerine bölgenin ticaret merkezi oldu; atlas zinciri 1281'de 'malay-sultanliklari' ile başlar.", "d": "Marco Polo (≈1292) Langkasuka'yı (Lochac) kimseye haraç vermeyen bağımsız ülke olarak anar; haritada 1281'den itibaren Malay sultanlıkları gösterilir — gerçek bir sahip değişimi günü yok. ‖ 13. yy'da Samudra'nın komşusu Pasai, Yarımada'daki Kedah'ın yerine bölgenin ticaret merkezi oldu; haritada 1281'den itibaren Malay sultanlıkları gösterilir.",
+  "ic_not_ham_d":"Marco Polo (≈1292) Langkasuka'yı (Lochac) kimseye haraç vermeyen bağımsız ülke olarak anar; atlas zinciri 1281'de 'malay-sultanliklari' ile başlar — gerçek bir sahip değişimi günü yok. ‖ 13. yy'da Samudra'nın komşusu Pasai, Yarımada'daki Kedah'ın yerine bölgenin ticaret merkezi oldu; atlas zinciri 1281'de 'malay-sultanliklari' ile başlar.", "d": "Marco Polo (≈1292) Langkasuka'yı (Lochac) kimseye haraç vermeyen bağımsız ülke olarak anar. 13. yy'da Samudra'nın komşusu Pasai, Yarımada'daki Kedah'ın yerine bölgenin ticaret merkezi oldu.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-7: «Marco Polo speaks of the kingdom of Lochac, that is, Langkasuka on the Malay Peninsula. “They pay tribute to no one» ‖ Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XIII-4: «in the thirteenth century Pasai, neighbor of Samudra, had replaced Kedah (on the peninsula) as the commercial center of the area»",
   "gun": "13. yy sonu; 1281 epok sınırı",
   "kesinlik": "yuzyil",
@@ -9086,7 +9086,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Nakhon Pathom yerleşiminin sahibi boşluk (sahipsiz) iken Thonburi Krallığı (Siyam) oldu. Gün/yıl hassasiyeti: ay.",
+  "d": "Nakhon Pathom, Thonburi Krallığı (Siyam) egemenliğine geçti.",
   "kaynak": "W. A. R. Wood, A History of Siam (1924; archive.org in.ernet.dli.2015.505353; açıldı, okundu; OCR gürültüsü alıntıda düzeltildi): «P’ya Taksin … speedily took T’anaburi (Bangkok)» (Ekim–Kasım 1767); «In 1767 he was a mere guerilla leader, with only five hundred followers. When he was executed, only fifteen years later, his dominions embraced the whole of the former Kingdom of Ayut’ia with the exception of Tavoy and Tenasserim» | BEYANLI YAKLAŞIKLIK: Nakhon Pathom Thonburi çekirdek bölgesinde sayıldı (yer-özgü tanık yok); başlangıç «October … 1767» (gün yok), künye f=1767-12-28 ile 3 ay fark: künye düzeltme önerisi.",
   "kesinlik": "ay",
   "sinir_id": [],
@@ -9738,7 +9738,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Thane yerleşiminin sahibi Gucerat Sultanlığı iken Portekiz oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Thane, Gucerat Sultanlığı'ndan Portekiz'e geçti.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. XIII part II: Thana, Bombay 1882, ch. VII «History» (archive.org in.ernet.dli.2015.531207): “In 1534, when Bassein and Salsette were ceded to the Portuguese” ; “On their transfer to the Portuguese in 1534, the Thana coast was made a separate charge” ; H. H. Dodwell (ed.), The Cambridge History of India, vol. V: British India 1497-1858, Cambridge 1929 (archive.org cambridgehistory035098mbp), Portekiz bölümü: “He had already, in 1534, made considerable concessions, ceding the island of Bassein with all its dependencies and revenues to the Portuguese.” | BEYANLI YAKLAŞIKLIK: Gazetteer aynı bölümde antlaşmayı '(1533)' diye de yazar, dipnotta 'Faria gives 1534'; gün (23 Aralık) açılan akademik kaynakta okunmadı",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10214,7 +10214,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "taraflar": [
    "toungoo"
   ],
-  "b": "Phayao: Toungoo hâkimiyeti sona erdi, sahibi kaynakta bulunamayan boşluk — Phayao",
+  "b": "Phayao: Toungoo hâkimiyeti sona erdi — Phayao",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10227,7 +10227,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Phayao yerleşiminin sahibi Toungoo iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Phayao: Toungoo yönetiminden sonra yerin sahibi kaynakta bulunamadı; harita bu dönemi boş gösterir. Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Phayao yerleşiminin sahibi Toungoo iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Phayao'da Toungoo yönetimi sona erdi; sonraki dönemde yerin kime bağlı olduğu bilinmiyor.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Phayao'nun 1727-1764 arası sahibi. D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): Chiengmai “ten years earlier had rebelled against Burma” ve 1728'de Birmanya ordusunu yendi (bağımsız Chiengmai); atlasta 1727-1764 Chiengmai/Lan Na kimliği yok (lan-na künyesi t=1558); Phayao'nun yerel statüsü açılan kaynakta yok",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10239,7 +10239,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "taraflar": [
    "konbaung"
   ],
-  "b": "Phayao: boşluktan sonra Konbaung hâkimiyeti — Phayao",
+  "b": "Phayao: Konbaung hâkimiyeti — Phayao",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10252,7 +10252,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Phayao yerleşimi beyanlı boşluktan sonra Konbaung hâkimiyetine girdi. Tarih yıl hassasiyetindedir.", "d": "Phayao, haritadaki boş dönemden sonra Konbaung hâkimiyetine girdi. Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Phayao yerleşimi beyanlı boşluktan sonra Konbaung hâkimiyetine girdi. Tarih yıl hassasiyetindedir.", "d": "Phayao, Konbaung hâkimiyetine girdi.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): “Hence in 1764 the war began with campaigns which resulted in the conquest of Chiengmai and Vien Chang (Vientiane).” ; G. E. Harvey, History of Burma, London 1925 (archive.org historyofburmafr00harv): “An expedition reduced Chiengmai to submission” (Hsinbyushin dönemi, 1762-65 arası) | BEYANLI YAKLAŞIKLIK: Phayao adıyla anılmıyor; Chiengmai krallığı üzerinden",
   "kesinlik": "yil",
   "sinir_id": [],

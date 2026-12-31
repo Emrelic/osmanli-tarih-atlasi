@@ -8647,12 +8647,12 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   ],
   "t": "1283-01-01",
   "tur": "hukumdar",
-  "b": "Rama Khamheng Sukhothai tahtında (Hall: 1283-c.1317); Tay yazısının icadı",
+  "b": "Rama Khamheng Sukhothai tahtında (1283-c.1317); Tay yazısının icadı",
   "taraflar": [
    "sukhothai"
   ],
   "yer": "Sukhothai",
-  "d": "Hall Rama Khamheng'in saltanatını 1283-c.1317 olarak verir; 1283'te Tay yazısı icat edildi (Coedès, stelden: 'In 1205 [i.e., A.D. 1283] ... King Rama Khamhaeng applied all his energy'). Coedès Rama Khamhaeng'in tahta çıkış tarihinin bilinmediğini yazar.",
+  "d": "Rama Khamheng'in saltanatı 1283-c.1317 olarak verilir; 1283'te Tay yazısı icat edildi (Coedès, stelden: 'In 1205 [i.e., A.D. 1283]... King Rama Khamhaeng applied all his energy'). Rama Khamhaeng'in tahta çıkış tarihi bilinmez.",
   "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7: «Rama Khamheng, or ‘Rama the Brave’ (1283-c.1317)» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-5: «We do not know the date at which Rama Khamhaeng, son of the founder of the dynasty of Sukhothai, succeeded his elder brother»",
   "gun": "1283 (yıl; Hall)",
   "kesinlik": "yil",
@@ -8675,7 +8675,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "phayao"
   ],
   "yer": "Sukhothai",
-  "d": "Coedès: eski bir metne göre 1287'de Chiangrai prensi Mangrai, Phayao prensi Ngam Muang ve Sukhothai kralı Rama Khamhaeng uygun bir yerde buluşup sağlam bir dostluk paktı yaptı ve herkes ülkesine döndü. Yıl Pagan'ın Çin-Moğol birliklerince alındığı yıldır (Hall da aynı yılı verir).",
+  "d": "Eski bir metne göre 1287'de Chiangrai prensi Mangrai, Phayao prensi Ngam Muang ve Sukhothai kralı Rama Khamhaeng uygun bir yerde buluşup sağlam bir dostluk paktı yaptı ve herkes ülkesine döndü. Yıl Pagan'ın Çin-Moğol birliklerince alındığı yıldır.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-5: «concluded a strong pact of friendship, and then each returned to his own country» | Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7: «In 1287 Mangrai, Rama Khamheng and Ngam Muong, the Chief of P’ayao, met together and concluded a firm pact of friendship»",
   "gun": "1287 (yıl)",
   "kesinlik": "yil",

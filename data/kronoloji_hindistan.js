@@ -789,7 +789,7 @@ window.KRONOLOJI_HINDISTAN = [
 { kimlik:"m-039059","toprak":false,  taraflar:["babur-imparatorlugu", "ingiliz-hindistani", "ingiliz-burma"], t:"1858-01-01", kesinlik:"yil", b:"Son Bâbürlü hükümdarı II. Bahadır Şah Rangun'a sürüldü", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["son","siyaset","konu-siyasi"],
   yer_id:"Delhi", gun:"Aralık 1858 (yalnız ay ve yıl biliniyor)",
-  d:"[Bâbürlü] II. Bahadır Şah (Sirâceddin, 1837-1858) 1858 Aralığında Birmanya'da Rangun'a sürüldü ve 6 Kasım 1862'de orada öldü; Bâbürlü hânedanı fiilen sona erdi. Kaynak yalnız ay-yıl verdiğinden yıla indirildi.",
+  d:"II. Bahadır Şah (Sirâceddin, 1837-1858) 1858 Aralığında Birmanya'da Rangun'a sürüldü ve 6 Kasım 1862'de orada öldü; Bâbürlü hânedanı fiilen sona erdi.",
   kaynak:"AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/baburluler — «Aralık 1858’de Birmanya’ya Rangun’a sürüldü ve 6 Kasım 1862’de orada öldü.» [yalnız yıl teyitli; gün teyitsiz]" },
 { kimlik:"m-200138", taraflar:["delhi-tugluk"], t:"1320-04-01", kesinlik:"ay", b:"Hüsrev Han, Kutbüddin Mübârek Şah'ı öldürüp tahta çıktı; kısa süre sonra yakalanıp idam edildi", tur:"kriz", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","konu-siyasi"],

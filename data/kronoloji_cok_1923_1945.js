@@ -574,7 +574,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"19 Kasım 1926 (foundingdocs.gov.au: komite toplantıları 27 Ekim–19 Kasım)",
   yer:"Londra", yer_id:"Londra",
   yer_kon:[51.51, -0.13],
-  d:"Londra'daki 1926 İmparatorluk Konferansı'nın Balfour komitesi, Britanya ile dominyonları (Kanada, Avustralya, Yeni Zelanda, Güney Afrika, İrlanda Serbest Devleti, Newfoundland) statüce eşit, birbirine bağımlı olmayan özerk topluluklar olarak tanımladı. Rapor konferansça tümüyle kabul edildi; dominyonların dış işlerinde bağımsızlaşmasının anayasal zemini oldu. Haritada sınır değişmez, egemenlik niteliği değişir.",
+  d:"Londra'daki 1926 İmparatorluk Konferansı'nın Balfour komitesi, Britanya ile dominyonları (Kanada, Avustralya, Yeni Zelanda, Güney Afrika, İrlanda Serbest Devleti, Newfoundland) statüce eşit, birbirine bağımlı olmayan özerk topluluklar olarak tanımladı. Rapor konferansça tümüyle kabul edildi; dominyonların dış işlerinde bağımsızlaşmasının anayasal zemini oldu. Sınırlar değişmedi, egemenlik niteliği değişti.",
   kaynak:"National Archives of Australia / Museum of Australian Democracy, Documenting a Democracy 'Balfour Declaration 1926' https://www.foundingdocs.gov.au/item-sdid-95.html : komite 15 toplantıda 27 Ekim–19 Kasım arasında çalıştı; rapor 1926 konferansında tümüyle kabul edildi (özet)",
   ic_not_d:"Gün: kaynak komitenin son toplantısını 19 Kasım (Cuma) veriyor; raporun resmî imza/kabul günü ayrıca ölçülmedi. Birleşik Krallık/İrlanda grubu aynı olayı yazmış olabilir — birleştirmede mükerrer denetlenmeli." },
 
@@ -782,7 +782,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"27 Ağustos 1928 (Avalon; OH)",
   yer:"Paris", yer_id:"Paris",
   yer_kon:[48.86, 2.35],
-  d:"Fransa ve ABD'nin öncülüğündeki pakt Paris'te on beş devlet tarafından imzalandı. Taraflar savaşı ulusal politika aracı olarak reddetti ve anlaşmazlıkları barışçı yollarla çözmeyi üstlendi. Harita üzerinde doğrudan bir sınır değişikliği yaratmadı.",
+  d:"Fransa ve ABD'nin öncülüğündeki pakt Paris'te on beş devlet tarafından imzalandı. Taraflar savaşı ulusal politika aracı olarak reddetti ve anlaşmazlıkları barışçı yollarla çözmeyi üstlendi. Doğrudan bir sınır değişikliği yaratmadı.",
   kaynak:"OH Milestones 'The Kellogg-Briand Pact, 1928' https://history.state.gov/milestones/1921-1936/kellogg : “The Kellogg-Briand Pact was an agreement to outlaw war signed on August 27, 1928” · Avalon https://avalon.law.yale.edu/20th_century/kbpact.asp (imza tarihi, özet)",
   ic_not_d:"OH sayfası 'retired' (bakımsız) olarak işaretli; tarih Avalon metniyle teyitli." },
 
