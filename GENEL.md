@@ -1,3 +1,24 @@
+# GENEL durum — 01.01.2027 ~02:30 — MACAIR 27 ARALIK-B (genel koordinatör)
+
+## Emre'nin son istekleri
+- 01:40: sabaha kadar bütün bilgisayarlarda gez + not + araştır + düzelt + denetle; dünya bitsin.
+- Tahiti 1842-1880 himaye sorusu SORULDU, cevap yok (varsayılan: değişmedi).
+- Abonelikli beş site (JSTOR, Cambridge, Oxford, Brill, MUSE) Claude'a KAPALI: JSTOR şartları otomatik veri çıkarmayı yasaklıyor. Kütüphane izni gelene kadar kapalı kalsın mı sorusu SORULDU, cevap yok. TDV'ye 02.01 00:30'a kadar istek yok.
+
+## İlk yayın (yeni harita bekliyor)
+- birlesik15 DONUK: 33d65c0b80 (yedek-mac-0101/birlesik15). Çeviri: ~/atlas-ceviri-0101 (00d70b08f6, İngilizce işlendi); 28 dil scratchpad/ceviri0101b, dört Sonnet. Bitince: ceviri_yenile topla, denetim, İngilizcenin 3 değişen maddesi (en_* parçası), commit, birleştir.
+- Koşu 1231b sürüyor (02:00'de 514/2306 devlet); bitiş uyanışı b55o0ip0e.
+
+## İkinci yayın: birlesik16 (~/atlas-birlesik16-0101, 37749ef16b+)
+Katılan: Afrika2, Balkan-Doğu metin, Afrika metin, Fransa. Kuyrukta: odak a05e575ab6, post-it 96e67d9d2e. Denetim/düzeltme sürenler: balkan-harita (ŞARTLI, düzeltici), topraksız (GİRMEZ, düzeltici), LAB 3fa2f1b370 (denetimde), zayıf kaynak 65769fc00 (denetimde), İran (düzeltici, ~/atlas-iran-0101), kamera kodu (~/atlas-kamera-0101), yayin-cizim-0101 (denetimde; 15+7 post-it buna bağlı).
+
+## İçerik kararları (bu gece)
+Matamba 1915 dolayı; Kilve 1505-12 Portekiz; Akçahisar 1431'den d:; Yanya 1348; Girit 6 Eylül 1669; Süleyman Rumeli 20 Ağustos 1402; Rovine 17 Mayıs 1395; Kara Mahmud 3 Ekim 1796; Galata 1 Haziran 1453; 1463 savaşı 28 Temmuz; Şehrizor doğrudan Osmanlı (Baban değil); Sırp Voyvodalığı ayrı boyanmaz; Urmiye geniş kıyı (motor değişikliği, sonraki koşu).
+
+## Makineler
+KASA Portekiz → Doğu Avrupa 199 → İtalya 514 (Mac sondan alacak) → Batı Avrupa kalanı · HAVVA Güney Asya 720 + Amerika 521, sonra K. Afrika 59, 1850-1911 329, 1912+ 952 · UMIT Afrika ~410 → GD Asya → Okyanusya · LAB Doğu Asya 663 + Batı Avrupa/Asya metin · EMRELIC ⑱ borç kaynakları, ⑰ gizli 83. HAVVA/UMIT/LAB 08:30'da ağır işi durdurur. Haftalık kullanım 02:00'de %31 (Cuma tavanı %46).
+
+## Post-it: 207 açık (119 koşu, 20 yayın, 11 arşive aday, 19 denetim, 37 çözülmedi, 1 karar verildi). denetim/POSTIT-DURUM-0101.tsv @ postit-toplu-0101.
 # GENEL durum — 01.01.2027 gece — MACAIR 27 ARALIK-B (genel koordinatör)
 
 ## Yayında (main)
