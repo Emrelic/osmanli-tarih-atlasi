@@ -5293,57 +5293,57 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 
 ## EMRELIC veri isleme: Afrika metin + gizli (1 Ocak 2027)
 
-- [ ] B-DUZELT-AFRIKA-METIN-0101-1 (1.01.2027): m-023767 (data/devletler.js) — Mansa Musa haccı 1324/1325 çelişkisi — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-1 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-023767 (data/devletler.js) — Mansa Musa haccı 1324/1325 çelişkisi — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-2 (1.01.2027): m-008109 (data/kronoloji_sinir_once1281_geriye.js) — Gao: Sonni 1339 anlatısı ile haritada 1464'e dek Mali — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-3 (1.01.2027): m-009462 (data/kronoloji_cok_afrika.js) — Gao 1430 Tevârik ele geçirmesi ile Gao zincirinde 1430 kırılması yok — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-3 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-009462 (data/kronoloji_cok_afrika.js) — Gao 1430 Tevârik ele geçirmesi ile Gao zincirinde 1430 kırılması yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-4 (1.01.2027): m-025045 (data/devletler.js) — Muhammad Kanta / Kanta Kotal aynı kişi mi, sıra ve ad biçimi — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-5 (1.01.2027): m-026241 (data/devletler.js) — Karamoko Alfa'nın ölüm yılı 1751 mi — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-5 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-026241 (data/devletler.js) — Karamoko Alfa'nın ölüm yılı 1751 mi — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-6 (1.01.2027): m-027471 (data/devletler.js) — gün 1845-01-01, başlık Ağustos 1845 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-7 (1.01.2027): m-027595 (data/devletler.js) — gün 1852-01-01, başlık Eylül 1852 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-8 (1.01.2027): m-027761 (data/devletler.js) — Hamdullahi günü teyidi — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-9 (1.01.2027): m-027769 (data/devletler.js) — Emîr Ahmed muharebede mi öldü, idam mı edildi — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-10 (1.01.2027): m-027909 (data/devletler.js) — gün 1868-01-01, başlık Mayıs 1868 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-11 (1.01.2027): m-027926 (data/devletler.js) — 1868 Dekheulé için 'Dakar-Saint-Louis demiryoluna direniş' açıklaması anakronik olabilir — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-8 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-027761 (data/devletler.js) — Hamdullahi günü teyidi — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-9 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-027769 (data/devletler.js) — Emîr Ahmed muharebede mi öldü, idam mı edildi — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-10 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-027909 (data/devletler.js) — gün 1868-01-01, başlık Mayıs 1868 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-11 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-027926 (data/devletler.js) — 1868 Dekheulé için 'Dakar-Saint-Louis demiryoluna direniş' açıklaması anakronik olabilir — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-12 (1.01.2027): m-028033 (data/devletler.js) — m-028033 yıl maddesi Kumasi'nin yıkılışından (4 Şubat 1874) önce sıralanıyor — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-13 (1.01.2027): m-016305 (data/kronoloji_cok_afrika.js) — Kankan 1881 (TDV) / 1879 (atlas) çelişkisi — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-14 (1.01.2027): m-028226 (data/devletler.js) — Petrol Nehirleri himayesi ilan günü 10 Eylül 1884 / Haziran 1885 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-15 (1.01.2027): m-028258 (data/devletler.js) — gün 1886-01-01, başlık Mart 1886 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-16 (1.01.2027): m-028276 (data/devletler.js) — gün 1887-01-01, kaynak Mart 1887 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-13 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-016305 (data/kronoloji_cok_afrika.js) — Kankan 1881 (TDV) / 1879 (atlas) çelişkisi — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-14 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028226 (data/devletler.js) — Petrol Nehirleri himayesi ilan günü 10 Eylül 1884 / Haziran 1885 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-15 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028258 (data/devletler.js) — gün 1886-01-01, başlık Mart 1886 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-16 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028276 (data/devletler.js) — gün 1887-01-01, kaynak Mart 1887 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-17 (1.01.2027): m-016367 (data/kronoloji_cok_ince_bati_afrika.js) — Bokar Biro 1890'da almami ise 1888 antlaşması kiminle — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-18 (1.01.2027): m-016385 (data/kronoloji_cok_ince_bati_afrika.js) — Kong yıkılışının yılı ve faili (TDV ile GHA çelişiyor görünüyor) — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-19 (1.01.2027): m-028407 (data/devletler.js) — Abomey'e giriş 1893 / Béhanzin'in indirilişi 1892 / 1894 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-20 (1.01.2027): m-028649 (data/devletler.js) — Asante ilhakı 1902 / 26 Eylül 1901 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-19 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028407 (data/devletler.js) — Abomey'e giriş 1893 / Béhanzin'in indirilişi 1892 / 1894 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-20 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028649 (data/devletler.js) — Asante ilhakı 1902 / 26 Eylül 1901 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-21 (1.01.2027): m-016782 (data/kronoloji_sinir_nokta2.js) — kaynak Vikipedi ve doğrulanamamış monografiye dayanıyor — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-22 (1.01.2027): m-028930 (data/devletler.js) — Agadez 1 Aralık 1916 kurtarıldı / 17 Aralık garnizon kuşatıldı — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-23 (1.01.2027): m-025335 (data/devletler.js) — İdris Alooma / Alawoma yazım birliği (m-kronoloji_bosluk1219_a maddesi Alawoma) — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-22 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028930 (data/devletler.js) — Agadez 1 Aralık 1916 kurtarıldı / 17 Aralık garnizon kuşatıldı — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-23 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-025335 (data/devletler.js) — İdris Alooma / Alawoma yazım birliği (m-kronoloji_bosluk1219_a maddesi Alawoma) — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-24 (1.01.2027): m-025703 (data/devletler.js) — gün 1647-01-01, başlık Ekim 1647 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-25 (1.01.2027): m-026795 (data/devletler.js) — vaday ve vedday-sultanligi iki ayrı devlet kimliği — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-26 (1.01.2027): m-027930 (data/devletler.js) — Nachtigal Tibesti yıl maddesi 1869-01-01, günlü madde 13 Temmuz 1869 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-27 (1.01.2027): m-028200 (data/devletler.js) — Owambo'nun tamamı 1884'te Alman toprağı mı (kuzeyi Angola tarafı, 1915'e dek bağımsız) — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-26 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-027930 (data/devletler.js) — Nachtigal Tibesti yıl maddesi 1869-01-01, günlü madde 13 Temmuz 1869 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-27 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028200 (data/devletler.js) — Owambo'nun tamamı 1884'te Alman toprağı mı (kuzeyi Angola tarafı, 1915'e dek bağımsız) — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-28 (1.01.2027): m-028229 (data/devletler.js) — Kongo Serbest Devleti gün 1885-01-01, metin Şubat 1885 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-29 (1.01.2027): m-028338 (data/devletler.js) — gün 1890-01-01, başlık Eylül 1890 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-30 (1.01.2027): m-028335 (data/devletler.js) — gün 1890-01-01, başlık Kasım 1890 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-31 (1.01.2027): m-028399 (data/devletler.js) — gün 1893-01-01, başlık Ağustos 1893 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-31 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028399 (data/devletler.js) — gün 1893-01-01, başlık Ağustos 1893 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-32 (1.01.2027): m-028397 (data/devletler.js) — gün 1893-01-01, metin Mart 1893; t değiştirilmedi — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-33 (1.01.2027): m-028432 (data/devletler.js) — 4 Şubat 1894 antlaşmasının tarafları (Fransız-Alman mı) — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-33 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028432 (data/devletler.js) — 4 Şubat 1894 antlaşmasının tarafları (Fransız-Alman mı) — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-34 (1.01.2027): m-028632 (data/devletler.js) — Adamava paylaşımı 1901-01-01 / 2 Eylül 1901 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-35 (1.01.2027): m-028693 (data/devletler.js) — gün 1904-01-01, başlık Şubat 1904 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-35 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028693 (data/devletler.js) — gün 1904-01-01, başlık Şubat 1904 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-36 (1.01.2027): m-028715 (data/devletler.js) — 1905 'tarihî devlet tamamen sona erdi' ile Râbih 1893/1900 anlatısı — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-37 (1.01.2027): m-028718 (data/devletler.js) — gün 1905-01-01, başlık Şubat 1905 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-38 (1.01.2027): m-028755 (data/devletler.js) — gün 1908-01-01, başlık Eylül 1908 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-39 (1.01.2027): m-028814 (data/devletler.js) — Zande'nin sonu: 1912 Fransız-Belçika paylaşımı / İngiliz payı — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-40 (1.01.2027): m-028861 (data/devletler.js) — Borku-Ennedi-Tibesti idaresi 1913 / 1914 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-41 (1.01.2027): m-018671 (data/kronoloji_sinir_halef_1923_2000.js) — Marua vd. için ingiltere->kamerun devri zincir hatası olabilir — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-42 (1.01.2027): m-030999 (data/devletler.js) — FNLA-UNITA ilanının yeri Huambo / Ambriz — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-41 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-018671 (data/kronoloji_sinir_halef_1923_2000.js) — Marua vd. için ingiltere->kamerun devri zincir hatası olabilir — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-42 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-030999 (data/devletler.js) — FNLA-UNITA ilanının yeri Huambo / Ambriz — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-43 (1.01.2027): m-031898 (data/devletler.js) — Kabila 17 Mayıs 1997'de Kinşasa'ya kendisi mi girdi — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-44 (1.01.2027): m-016368 (data/kronoloji_dogu_afrika.js) — Zeyla 1888 Fransız işgali ile haritada 1884'ten İngiliz — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-45 (1.01.2027): m-017099 (data/kronoloji_dogu_afrika.js) — Zeyla'da Osmanlı hâkimiyeti 1916 ile haritada 1884'ten İngiliz — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-46 (1.01.2027): m-027405 (data/devletler.js) — Ngoni Fipa 1840 / Zvangendaba'nın ölümü 1848 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-47 (1.01.2027): m-016357 (data/kronoloji_dogu_afrika.js) — Harar ilhakı 6 Ocak / Şeleneko 7 Ocak 1887 — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-48 (1.01.2027): m-039152 (data/kronoloji_habesistan_a.js) — m-016514 Makalle yenilgisini Adva'dan sonraya koyuyor — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-46 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-027405 (data/devletler.js) — Ngoni Fipa 1840 / Zvangendaba'nın ölümü 1848 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-47 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-016357 (data/kronoloji_dogu_afrika.js) — Harar ilhakı 6 Ocak / Şeleneko 7 Ocak 1887 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-48 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-039152 (data/kronoloji_habesistan_a.js) — m-016514 Makalle yenilgisini Adva'dan sonraya koyuyor — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-49 (1.01.2027): m-028529 (data/devletler.js) — m-016642 Daudi Chwa'nın 1903'te tahta çıktığını söylüyor (1897 olmalı görünüyor) — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-50 (1.01.2027): m-018177 (data/kronoloji_cok_1923_1945.js) — Aosta teslimi 19 Mayıs / m-029666 20 Mayıs — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-51 (1.01.2027): m-018860 (data/kronoloji_cok_safrika_denetim_1028.js) — Ruanda soykırımı 1994-04-01, uçak düşürülmesi 6 Nisan — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-50 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-018177 (data/kronoloji_cok_1923_1945.js) — Aosta teslimi 19 Mayıs / m-029666 20 Mayıs — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-51 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-018860 (data/kronoloji_cok_safrika_denetim_1028.js) — Ruanda soykırımı 1994-04-01, uçak düşürülmesi 6 Nisan — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-52 (1.01.2027): m-031077 (data/devletler.js) — Ogaden Savaşı başlangıcı 13 / 23 Temmuz 1977 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-53 (1.01.2027): m-017519 (data/kronoloji_dogu_afrika.js) — Muhammed Abdullah Hasan'ın ölümü 1920-01-01, Taleh 4 Şubat 1920 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-54 (1.01.2027): m-024955 (data/devletler.js) — 1513 Dehlek anlaşması: kabul mü, ret mi — kayıt içi okuma — denenmedi
@@ -5353,7 +5353,7 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-DUZELT-AFRIKA-METIN-0101-58 (1.01.2027): m-016289 (data/kronoloji_dogu_afrika.js) — Mutesa'nın ölümü 1884-01-02 / Ekim 1884 ve misyoner himaye antlaşması — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-59 (1.01.2027): m-016408 (data/kronoloji_cok_safrika_denetim_1029.js) — Zengibar himayesi 1 Temmuz / 4 Kasım 1890 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-60 (1.01.2027): m-028354 (data/devletler.js) — Nyamvezi-Fipa Alman idaresi 4 Kasım 1890 / paylaşım 1 Temmuz — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-61 (1.01.2027): m-016355 (data/kronoloji_dogu_afrika.js) — İngiliz Somalisi himayesi 1884 / 1887 — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-61 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-016355 (data/kronoloji_dogu_afrika.js) — İngiliz Somalisi himayesi 1884 / 1887 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-62 (1.01.2027): m-026532 (data/devletler.js) — Betsimisaraka dağılması 1791 / künye 1817 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-63 (1.01.2027): m-017858 (data/kronoloji_cok_1923_1945.js) — gün 1931-01-01, kaynak Temmuz 1931 — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-64 (1.01.2027): m-018599 (data/kronoloji_cok_safrika_denetim_1028.js) — yıl maddesi 1952-01-01, tutuklama Ekim 1952 — kayıt içi okuma — denenmedi
@@ -5422,7 +5422,7 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-DUZELT-AFRIKA-METIN-0101-127 (1.01.2027): m-031931 (gizli künye maddesi, etiyopya-federal) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-128 (1.01.2027): m-031933 (gizli künye maddesi, eritre) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-129 (1.01.2027): m-032084 (gizli künye maddesi, eritre) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-130 (1.01.2027): m-029651 (gizli künye maddesi, somali-ingiliz-himayesi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-130 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-029651 (gizli künye maddesi, somali-ingiliz-himayesi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-131 (1.01.2027): m-030701 (gizli künye maddesi, uganda) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-132 (1.01.2027): m-030727 (gizli künye maddesi, uganda) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-133 (1.01.2027): m-030575 (gizli künye maddesi, tanganika) — kaynakta akademik eser var, süzgeç gizliyor olabilir — kayıt içi okuma — denenmedi
@@ -5451,8 +5451,8 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-DUZELT-AFRIKA-METIN-0101-156 (1.01.2027): m-030755 (gizli künye maddesi, gabon) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-157 (1.01.2027): m-032196 (gizli künye maddesi, gabon) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-158 (1.01.2027): m-031151 (gizli künye maddesi, ekvator-ginesi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-159 (1.01.2027): m-029396 (gizli künye maddesi, italyan-somali) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
-- [ ] B-DUZELT-AFRIKA-METIN-0101-160 (1.01.2027): m-028390 (gizli künye maddesi, fransiz-somali) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-159 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-029396 (gizli künye maddesi, italyan-somali) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
+- [x] B-DUZELT-AFRIKA-METIN-0101-160 (1.01.2027): (KAPANDI, ⑱ 1.01.2027) m-028390 (gizli künye maddesi, fransiz-somali) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-161 (1.01.2027): m-029169 (gizli künye maddesi, dervis-devleti) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-162 (1.01.2027): m-028288 (gizli künye maddesi, alman-dogu-afrikasi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
 - [ ] B-DUZELT-AFRIKA-METIN-0101-163 (1.01.2027): m-028289 (gizli künye maddesi, gambiya-kolonisi) — görünmeli ama güvenilir kaynak yok — kayıt içi okuma — denenmedi
@@ -5581,3 +5581,71 @@ Kapattıkları (gezi dalındaki satırlar): B-GEZI-KASA-3112-KUZEY-10, 11, 12, 1
 - [ ] B-DUZELT-ZAYIF-0101-31 (1.01.2027): m-018716 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
 - [ ] B-DUZELT-ZAYIF-0101-32 (1.01.2027): m-018717 — gün okunmadı — LoC profili (marines.mil 403) okunamadı; history.state.gov ve MJP 30.11.1967 bağımsızlığı veriyor ama sultanlığın kaldırılmasını anmıyor
 - [ ] B-DUZELT-ZAYIF-0101-33 (1.01.2027): m-018557 — teyitsiz — akademik metin bulunamadı (Dawn/Wiki); LC Pakistan yalnız 1958 olayını anıyor
+
+## EMRELIC veri isleme: gizli maddeler ve borc satirlari (1 Ocak 2027)
+
+- [ ] B-DUZELT-GIZLIBORC-0101-1 (1.01.2027): m-026231 — gizli madde, teyitsiz — Ratsimilaho'nun ölüm yılı okunan akademik metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-2 (1.01.2027): m-025501 — gizli madde, teyitsiz — Okunan CNRS bölümü yalnız Andrianjaka'nın hükümdarlığını (1610-1630) ve yeri ele geçirdiğini söylüyor; 1612 yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-3 (1.01.2027): m-027143 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-4 (1.01.2027): m-026682 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-5 (1.01.2027): m-025640 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-6 (1.01.2027): m-028497 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-7 (1.01.2027): m-030641 — gün çelişkisi: atlas 1964-02-17 / okunan 1964-02-18 — ikinci kaynak ya da kırılmayla birlikte taşıma gerekli
+- [ ] B-DUZELT-GIZLIBORC-0101-8 (1.01.2027): m-028390 — gün çelişkisi: atlas 1892-01-01 / okunan 1896-01-01 — ikinci kaynak ya da kırılmayla birlikte taşıma gerekli
+- [ ] B-DUZELT-GIZLIBORC-0101-9 (1.01.2027): m-030539 — gizli madde, teyitsiz — 25.06.1962 okunan metinde yok (yalnız arama özetlerinde görüldü).
+- [ ] B-DUZELT-GIZLIBORC-0101-10 (1.01.2027): m-028551 — gizli madde, teyitsiz — Okunan akademik metinde başkent taşınması yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-11 (1.01.2027): m-027753 — gizli madde, teyitsiz — Jonker'in ölümü okunan metinde yok. Pool tezi (Stellenbosch 1995) 16 Ağustos 1861 veriyor görünüyor ama yalnız arama özetinde; metin 403.
+- [ ] B-DUZELT-GIZLIBORC-0101-12 (1.01.2027): m-027754 — gizli madde, teyitsiz — Jonker'in ölümü okunan metinde yok. Pool tezi (Stellenbosch 1995) 16 Ağustos 1861 veriyor görünüyor ama yalnız arama özetinde; metin 403.
+- [ ] B-DUZELT-GIZLIBORC-0101-13 (1.01.2027): m-029641 — gizli madde, teyitsiz — 28/29 Ağustos 1940 yalnız arama özetinde görüldü, kaynak sayfa okunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-14 (1.01.2027): m-029642 — gizli madde, teyitsiz — 28/29 Ağustos 1940 yalnız arama özetinde görüldü, kaynak sayfa okunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-15 (1.01.2027): m-029175 — gizli madde, teyitsiz — 17.03.1920 için okunan akademik metin yok.
+- [x] B-DUZELT-GIZLIBORC-0101-16 (1.01.2027): (KAPANDI: ⑱'de işlendi) m-029651 — gizli madde, teyitsiz — 1941 geri alma okunan akademik metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-17 (1.01.2027): m-028288 — gizli madde, teyitsiz — Treccani Tanzania maddesinde 1888/Abushiri yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-18 (1.01.2027): m-028019 — gizli madde, teyitsiz — Treccani Fante yalnız konfederasyonun 1873'te İngilizlerce dağıtıldığını söylüyor; Aşanti bozgunu yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-19 (1.01.2027): m-028594 — gizli madde, teyitsiz — Largeau kitap değerlendirmesi (https://journals.openedition.org/africanistes/369) «17 juillet 1898 à Togbao» diyor: gün-ay uyuyor, yıl kayıtla (1899) çelişiyor; dizgi hatası olabilir (tahmin). İkinci akademik kaynak okun
+- [ ] B-DUZELT-GIZLIBORC-0101-20 (1.01.2027): m-028515 — gizli madde, teyitsiz — 1897 Fransız şartları okunan metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-21 (1.01.2027): m-028419 — gizli madde, teyitsiz — Arzel (rh19/6589) Semio'nun EIC himayesine girdiğini söylüyor ama 1894 yılına bağlamıyor.
+- [ ] B-DUZELT-GIZLIBORC-0101-22 (1.01.2027): m-028014 — gizli madde, teyitsiz — Yangala okunan metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-23 (1.01.2027): m-028387 — gizli madde, teyitsiz — Yangala okunan metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-24 (1.01.2027): m-027951 — gizli madde, teyitsiz — Tippu Tip-Msiri-Kazembe olayı için okunan metin yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-25 (1.01.2027): m-028796 — gizli madde, teyitsiz — Okunan metinlerde 1911 Osmanlı Tibesti garnizonu yok (encyclopedieberbere/1921 yalnız 1875 kazasını anıyor).
+- [ ] B-DUZELT-GIZLIBORC-0101-26 (1.01.2027): m-028203 — gizli madde, teyitsiz — Sorbonne bölümü (psorbonne/36534) Tanimun'un 1884'teki ölümünü ve halefiyeti vermiyor.
+- [ ] B-DUZELT-GIZLIBORC-0101-27 (1.01.2027): m-026230 — gizli madde, teyitsiz — 1750 fethi okunan metinde yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-28 (1.01.2027): m-026461 — gizli madde, teyitsiz — Treccani Borgu maddesinde 1783 yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-29 (1.01.2027): m-026220 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-30 (1.01.2027): m-028447 — gizli madde, teyitsiz — Arama yapıldı, okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-31 (1.01.2027): m-025398 — gizli madde, teyitsiz — 1585 Kasikola savaşı bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-32 (1.01.2027): m-026387 — gizli madde, teyitsiz — Melnysyn (Kronos 45) yalnız Mbailundu'nun 1770'lerde vasal olduğunu söylüyor; 1773 savaşı yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-33 (1.01.2027): m-028506 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-34 (1.01.2027): m-028507 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-35 (1.01.2027): m-028692 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-36 (1.01.2027): m-028479 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-37 (1.01.2027): m-028285 — gizli madde, teyitsiz — Arama yapıldı, olayı veren okunabilir akademik metin bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-38 (1.01.2027): m-017099 — B-DUZELT-AFRIKA-METIN-0101-45 açık: Kayıttaki cümle TDV alıntısıdır (1916, hukukî iddia); Zeyla zinciri 1875-84 Mısır vassalı, 1884'ten sonrası İngiliz. GHA VI/VII'de 1884 İngiliz yerleşmesi bulunamadı; akademik teyit (ör. I.M. Lewis, A Modern History of Somalia) okunmadı. Başlığın 'hu
+- [ ] B-DUZELT-GIZLIBORC-0101-39 (1.01.2027): m-008109 — B-DUZELT-AFRIKA-METIN-0101-2 açık: GHA IV'te Ali Kolen/1339 için sorguyla pasaj bulunamadı; Gao zinciri kararı açık.
+- [ ] B-DUZELT-GIZLIBORC-0101-40 (1.01.2027): m-025045 — B-DUZELT-AFRIKA-METIN-0101-4 açık: GHA V 'Kanta'yı unvan/ilk hükümdar olarak anıyor; Kuta/Muhammad ayrımı yok. okunmadı (abonelik): J.O. Hunwick, JHSN 5(4), 1971.
+- [ ] B-DUZELT-GIZLIBORC-0101-41 (1.01.2027): m-027471 — B-DUZELT-AFRIKA-METIN-0101-6 açık: GHA VI'da Ağustos 1845 antlaşması bulunamadı; mevcut kaynak Vikipedi/Britannica, yenisi gerekiyor.
+- [ ] B-DUZELT-GIZLIBORC-0101-42 (1.01.2027): m-027595 — B-DUZELT-AFRIKA-METIN-0101-7 açık: GHA VI yalnız 1852 yılını veriyor (cihad 1852'den); ay için mevcut TDV alıntısı tek. Yıl hassasiyeti kuralıyla t=1852-01-01 tutarlı.
+- [ ] B-DUZELT-GIZLIBORC-0101-43 (1.01.2027): m-028033 — B-DUZELT-AFRIKA-METIN-0101-12 açık: GHA VI 1874'te Kumasi'nin yakıldığını teyit ediyor; koloni ilanının günü okunan kaynakta yok (sıralama yıl hassasiyetinden).
+- [ ] B-DUZELT-GIZLIBORC-0101-44 (1.01.2027): m-028226 — B-DUZELT-AFRIKA-METIN-0101-14: kaynak 1885-06-05 diyor; 1884-09-10 kırılmaya bağlı ya da biçim uygun değil
+- [ ] B-DUZELT-GIZLIBORC-0101-45 (1.01.2027): m-016367 — B-DUZELT-AFRIKA-METIN-0101-17 açık: GHA VI/VII'de Bokar Biro geçmiyor.
+- [ ] B-DUZELT-GIZLIBORC-0101-46 (1.01.2027): m-016385 — B-DUZELT-AFRIKA-METIN-0101-18 açık: Arama özetleri Kong yıkımını Mayıs 1897 (Samori) gösteriyor; okunan akademik metin yok. okunmadı (abonelik): Mande Studies, «Almami Samori Toure Within the West African Imperial Tradition», https://muse.jhu.edu/article/873336.
+- [ ] B-DUZELT-GIZLIBORC-0101-47 (1.01.2027): m-016782 — B-DUZELT-AFRIKA-METIN-0101-21 açık: GHA VII'de Nri yok. okunmadı: M.A. Onwuejeogwu, An Igbo Civilization: Nri Kingdom and Hegemony, 1981.
+- [ ] B-DUZELT-GIZLIBORC-0101-48 (1.01.2027): m-025703 — B-DUZELT-AFRIKA-METIN-0101-24 açık: GHA V'te Ekim 1647 bulunamadı. okunmadı (abonelik): J.K. Thornton, «The Art of War in Angola, 1575-1680», Comparative Studies in Society and History 30/2, 1988 (sayfa aralığı ve URL görülmedi).
+- [ ] B-DUZELT-GIZLIBORC-0101-49 (1.01.2027): m-026795 — B-DUZELT-AFRIKA-METIN-0101-25 açık: Depoda 'vaday' ve 'vedday-sultanligi' aynı devlet (1635-1909): ikiz künye doğrulandı; birleştirme yapısal karar.
+- [ ] B-DUZELT-GIZLIBORC-0101-50 (1.01.2027): m-028229 — B-DUZELT-AFRIKA-METIN-0101-28 açık: Berlin Senedi 26.02.1885 (UNT tezi); Kongo Serbest Devleti'nin ilan günü okunan kaynakta yok.
+- [ ] B-DUZELT-GIZLIBORC-0101-51 (1.01.2027): m-028335 — B-DUZELT-AFRIKA-METIN-0101-30 açık: Okunmadı: «Alfred Sharpe's Travels in the Northern Province and Katanga», Northern Rhodesia Journal III/3, 1957, s. 210-219 (arama özetinden; URL yok). Sharpe'ın Kasım 1890'da Bunkeya'da olduğu yalnız akademik olmayan sayfalarda görüldü.
+- [ ] B-DUZELT-GIZLIBORC-0101-52 (1.01.2027): m-028397 — B-DUZELT-AFRIKA-METIN-0101-32 açık: Lavers ve GHA'da Bagirmi Mart 1893 bulunamadı; mevcut kaynak Britannica özeti (geçersiz).
+- [ ] B-DUZELT-GIZLIBORC-0101-53 (1.01.2027): m-028632 — B-DUZELT-AFRIKA-METIN-0101-34 açık: GHA VII'de 2 Eylül 1901 bulunamadı; mevcut kaynak Britannica (geçersiz).
+- [ ] B-DUZELT-GIZLIBORC-0101-54 (1.01.2027): m-028715 — B-DUZELT-AFRIKA-METIN-0101-36 açık: GHA VII'de 1905 'sona erme' için pasaj yok; Râbih 1900'de öldürüldü (GHA VII). Maddenin dayanağı yok, b gözden geçirilmeli.
+- [ ] B-DUZELT-GIZLIBORC-0101-55 (1.01.2027): m-028718 — B-DUZELT-AFRIKA-METIN-0101-37 açık: Arama özetleri 9/10 Şubat 1905 ayrışıyor. okunmadı (abonelik): E.E. Evans-Pritchard, The Azande: History and Political Institutions, 1971, s. 392.
+- [ ] B-DUZELT-GIZLIBORC-0101-56 (1.01.2027): m-028755 — B-DUZELT-AFRIKA-METIN-0101-38 açık: Clay tezi ilhakın 15 Kasım 1908'de yürürlüğe girdiğini veriyor; parlamento onayının Eylül 1908 günü okunmadı. FRUS 1908 (history.state.gov/historicaldocuments/frus1908/d555) isteği izin denetimince engellendi, okunmadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-57 (1.01.2027): m-028814 — B-DUZELT-AFRIKA-METIN-0101-39 açık: GHA VII'de Zande 1912 paylaşımı bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-58 (1.01.2027): m-028861 — B-DUZELT-AFRIKA-METIN-0101-40 açık: GHA VII'de Borku-Ennedi-Tibesti idaresi 1913/1914 bulunamadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-59 (1.01.2027): m-031898 — B-DUZELT-AFRIKA-METIN-0101-43 açık: okunan kaynak akademik değil (gazete)
+- [ ] B-DUZELT-GIZLIBORC-0101-60 (1.01.2027): m-016368 — B-DUZELT-AFRIKA-METIN-0101-44 açık: Arama özetleri (akademik olmayan) Zeyla'yı 1884'ten İngiliz gösteriyor, Fransa işgali yok; TDV cümlesiyle çelişki defterine. okunmadı: I.M. Lewis, A Modern History of Somalia, 1988.
+- [ ] B-DUZELT-GIZLIBORC-0101-61 (1.01.2027): m-028529 — B-DUZELT-AFRIKA-METIN-0101-49 açık: m-016642 başlığındaki '1903 tahta çıkışı' GHA VII'de sınanamadı (yalnız Mwanga c.1866-1903 sürgün); 1897 için akademik metin okunmadı.
+- [ ] B-DUZELT-GIZLIBORC-0101-62 (1.01.2027): m-031077 — B-DUZELT-AFRIKA-METIN-0101-52 açık: 13/23 Temmuz ayrışması sürüyor (UCDP 13'ü, HRW 23'ü veriyor; arama özeti). okunmadı (abonelik): Gebru Tareke, «The Ethiopia-Somalia War of 1977 Revisited», International Journal of African Historical Studies 33/3, 2000 (sayfa/URL bu oturumda görülmed
+- [ ] B-DUZELT-GIZLIBORC-0101-KALAN (1.01.2027): ⑱ — B-DUZELT-BALKAN/AFRIKA/TOPRAKSIZ satırlarının Osmanlı öncelikli sıralamada 61-203. olanları ve ilk 60'tan TOPRAKSIZ-5/10/12/32 ile AFRIKA-METIN-29 — denenmedi
+- [ ] B-DUZELT-GIZLIBORC-0101-ABONELIK (1.01.2027): okunmadı (abonelik) — Gebru Tareke, IJAHS 33/3 (2000) [m-031077]; J.O. Hunwick, JHSN 5(4) 1971 [m-025045]; J.K. Thornton, CSSH 30/2 (1988) [m-025703]; muse.jhu.edu/article/873336 [m-016385]; Evans-Pritchard, The Azande (1971) s.392 [m-028718]. 1.01 gecesi JSTOR ve MUSE robot doğrulaması çıkardı, durduruldu.
+- [ ] B-DUZELT-GIZLIBORC-0101-DENETIM (1.01.2027): m-027574, m-027575, m-030691, m-031235, m-031432, m-030774, m-030873, m-031067 yeniden gizli — okunan kaynak başlıktaki olguyu vermiyor, uygun kaynak aranacak
