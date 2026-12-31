@@ -76,3 +76,25 @@ bu yüzden karşılaştırılamaz: gerileme olup olmadığı BİLİNMİYOR. Son 
 ## Öneriler (yapılmadı)
 - Asıl çare: yaslanmış gövdeleri koşuda hesaplayıp veriyle yayınlamak; tarayıcıda hesap kalmaz (motor işi, Emre kararı).
 - 1900 ölçümü yavaşlamayı doğrularsa: çakışma işçisi koşarken yaslama işçi sayısını düşürmek.
+
+## Güncel main ile birleşme ölçümü (31.12.2026, dal `yayin-cizim-3112`)
+Yerel sunucu, başsız Chrome, YÜK ALTINDA (1 dk yükü 4-20, harita üretimi sürüyordu). Bellek sınırı (2 GB) yüzünden yeni sürüm
+2 işçiyle koştu (4 çekirdek taklidi), Esri zemini ve ek okuma dosyaları kapalıydı, çöp toplama zorlandı; iki sürümde de aynı. Çoğu hücre TEK ölçüm.
+
+| Gün | main (sn) | dal (sn) |
+|---|---|---|
+| 1700 | 17,9 | 5,5 |
+| 1900 | 61,6 | 40,5 |
+| 1914 | 80,8 · 93,2 | 63,0 |
+| 1920 | 97,6 | 63,1 |
+| 1922 | 107,0 | 71,3 |
+| 1945 | 150,4 | 78,4 |
+| 1954 | 120,1 | 66,3 |
+| 1960 | 123,7 | 67,8 |
+| 1999 | 126,5 | 75,5 |
+| 2000 | 126,3 | 75,7 · 73,2 |
+
+1914, 1999 ve 2000: 1453'ten atlama. Ötekiler: site doğrudan o günde açıldı, perde kalkışından yaslama bitişine.
+Açılış (1453, 4 çift): perde ortancası 4,48 → 4,75 sn (aralıklar iç içe); perde + yaslama 7,7 → 6,5 sn.
+Ölçülmedi: 6 işçiyle süre ve bellek, art arda uzak yıl gezmede bellek (iki denemede de 2 GB'ı aştı), gerçek telefon, Safari.
+Kalan küçük iz: ülke içi ince çizgiler kalkınca yerlerinde yer yer 1-2 piksellik soluk çizik görünüyor (1945 Venezuela, 2000 Mısır).
