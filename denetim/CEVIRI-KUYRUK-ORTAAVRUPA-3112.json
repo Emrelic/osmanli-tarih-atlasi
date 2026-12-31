@@ -482,6 +482,13 @@
    "eski_t": "1806-01-01"
   },
   {
+   "kimlik": "m-026859",
+   "dosya": "data/devletler.js",
+   "t": "1807-07-09",
+   "silindi": true,
+   "kalan": "m-014557"
+  },
+  {
    "kimlik": "m-026871",
    "dosya": "data/devletler.js",
    "t": "1808-01-01",
