@@ -11,3 +11,18 @@ karaman	1375-01-01#2	1375-01-01	Başlık "Ürgüp, Kayseri ile birlikte Karamano
 karaman	1386-01-01#1	1386-01-01	Madde Karaman'ın Beyşehir'i 1386'da Osmanlı'ya kaybettiğini söylüyor; Beyşehir 1381'den beri Osmanlı boyalı, değişim yok	Beyşehir: s: hamid 1340-06-01→1381-06-01; d: (Osmanlı) 1381-06-01→1389-07-01	hata	yerlesimler.js:1728
 karaman	1387-01-01#1	1387-01-01	Evlilik kartı 1387; 1381 kartı Nefîse Sultan'ı zaten Alâeddin'in eşi olarak anıyor. "(sık sık bozuldu)" ifadesi bozuk	devletler.js ic_not: evlilik 1381 öncesi, 1387 olamaz (tarih değiştirilmemiş)	şüpheli	devletler.js:431
 karaman	1389-07-01#1	1389-07-01	Beyşehir hâlâ Osmanlı boyalı; madde Karaman geri aldı diyor	Beyşehir s: karaman 1389-07-01→1391-01-01	eski koşu	yerlesimler.js:1728
+karaman	1397-09-24#1	1397-09-24	Niğde Karamanoğulları rengiyle boyalı (kare 002; 003-005'te de)	Niğde 1397-07-01..1402-07-28 doğrudan Osmanlı (d:)	eski koşu	yerlesimler.js:214
+karaman	1397-09-24#2	1397-09-24	Aynı güne iki kart: "beyliği ilk kez ilhak etti" (detaysız) ve "Akçay'da yenilgi; Konya alındı"	Aynı olay	mükerrer	-
+karaman	1402-07-28#1	1402-07-28	Kamera Ankara üzerinde; Karaman toprakları kadrajın alt kenarında, Konya güneyi görünmüyor	Kart Karaman beyliğinin yeniden kuruluşu	kamera	-
+karaman	1402-07-28#2	1402-07-28	Kart "toprakları oğullarına geri verdi, beylik yeniden kuruldu" diyor; Konya, Karaman (Lârende) Timurlu boyalı (#1 kartında da)	Konya ve Karaman 1402-07-28..1402-09-15 timurlu, karaman ancak 1402-09-15'te (Beyşehir/Akşehir/Seydişehir ise 07-28'de karaman)	hata	yerlesimler.js:197; yerlesimler.js:198
+karaman	1402-07-28#2	1402-07-28	#1 "Timur'un desteğiyle yeniden kuruldu" ile #2 aynı olay	Aynı gün iki kart	mükerrer	-
+karaman	1402-09-15#1	1402-09-15	Elmalı, Finike çevresi Tekeoğulları rengi ve etiketiyle	Elmalı, Finike 1402-09-15..1423-02-09 karaman	eski koşu	yerlesimler.js:2064; yerlesimler.js:2062
+karaman	1413-04-03#1	1413-04-03	Tarsus Memlük/Ramazanoğlu renginde	Tarsus 1413-04-03..1415-03-13 karaman	eski koşu	yerlesimler.js:357
+karaman	1413-04-03#2	1413-04-03	Tarsus (halka işaretli) Memlük renginde; ayrıca #1 kartı aynı Tarsus alışını tekrar ediyor	Tarsus 1413-04-03'ten karaman	eski koşu	yerlesimler.js:357
+karaman	1413-04-03#2	1413-04-03	#1 "Bursa'yı kuşattı, Tarsus'u aldı" ile #2 "Tarsus'u aldı" mükerrer	Aynı gün, aynı olay	mükerrer	-
+karaman	1414-06-01#1	1414-06-01	Kart "Beyşehir, Seydişehir, Akşehir Çelebi Mehmed'e bırakıldı"; üçü de Karamanoğulları renginde	Üçü de 1415-03-01'e kadar karaman; Osmanlıya geçiş 1415-03-01 (H.817 aralığında, ama kart yılı 1414)	hata	yerlesimler.js:1728; yerlesimler.js:1800; yerlesimler.js:1801
+karaman	1423-02-09#2	1423-02-09	#1 ve #2 aynı gün Mehmed Bey'in Antalya önünde ölümünü ayrı kartlarda anlatıyor	Aynı olay	mükerrer	-
+karaman	1433-08-18#1	1433-08-18	Kart "Eğirdir ve Isparta'yı aldı"; ikisinin çevresi Osmanlı renginde	Isparta 1433-08-18..1435-01-01 karaman	eski koşu	yerlesimler.js:167
+karaman	1437-01-01#1	1437-01-01	Kart "Kayseri Dulkadırlılar tarafından alındı"; Kayseri Karamanoğulları renginde	Kayseri 1437-01-01..1464-01-01 dulkadir	eski koşu	yerlesimler.js:224
+karaman	1437-01-01#1	1437-01-01	Metin: "Şehir, beyliğin batıya doğru genişlemesinde önemli bir kazanım oldu" - Karaman akışında "beyliğin" kimi kastettiği belirsiz (Karaman için kayıp)	Kazanan Dulkadır	metin	-
+karaman	1456-01-01#1	1456-01-01	Kart "İbrahim Bey Tarsus'u ele geçirdi"; Tarsus Memlük renginde	Tarsus 1456-01-01..1457-01-01 karaman	eski koşu	yerlesimler.js:357
