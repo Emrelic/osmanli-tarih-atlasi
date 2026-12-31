@@ -3652,7 +3652,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "27 Aralık 1282'de Augsburg saray toplantısında Rudolf I. oğulları Albrecht ve Rudolf'u Avusturya ve Steiermark dükalıklarıyla (Krain ve Windische Mark ile) birlikte lenlendirdi. 1276-1282 arası Reich elindeki Avusturya ülkeleri bu günden itibaren Habsburg toprağıdır; Habsburg'un Avusturya'daki yaklaşık 650 yıllık hâkimiyeti başlar. 1 Haziran 1283'teki Rheinfelden düzeniyle Albrecht tek hükümdar kaldı. Habsburglar böylece ülkenin eski hanedanı Babenberglerin yerini aldı.",
+   "d": "27 Aralık 1282'de Augsburg saray toplantısında Rudolf I. oğulları Albrecht ve Rudolf'u Avusturya ve Steiermark dükalıklarıyla (Krain ve Windische Mark ile) birlikte lenlendirdi. 1276-1282 arası Reich elindeki Avusturya ülkeleri bu günden itibaren Habsburg toprağıdır; Habsburg'un Avusturya'daki yaklaşık 650 yıllık hâkimiyeti başlar. 1 Haziran 1283'teki Rheinfelden düzeniyle Albrecht tek hükümdar kaldı. Eski hanedan Babenbergler 1246'da sönmüş, ülke 1251'den 1276'ya kadar Bohemya kralı II. Ottokar'ın elinde kalmıştı.",
    "b": "Augsburg'da Kral Rudolf oğulları Albrecht ve Rudolf'u Avusturya ve Stiria dükü yaptı: Viyana, Graz, Linz, Freistadt, Gmünd, Maribor, Hartberg ve Wiener Neustadt Habsburg lehninde"
   },
   {
@@ -4160,7 +4160,8 @@
    "alanlar": [
     "d"
    ],
-   "d": "Son Crispo dükü IV. Giacomo, tebaasının şikâyetleri üzerine azledildi ve Kasım 1566'da adadan ayrıldı. Düklük, II. Selim'in gözdesi Portekiz asıllı Yahudi sarraf Yasef Nasi'ye verildi. Nasi adaya hiç ayak basmadı, bir vekille yönetti. Naksa'daki 359 yıllık Latin siyasî varlığı böylece fiilen bitti."
+   "d": "Son Crispo dükü IV. Giacomo, tebaasının şikâyetleri üzerine azledildi ve Kasım 1566'da adadan ayrıldı. Düklük, Kiklad adalarıyla birlikte II. Selim'in gözdesi Portekiz asıllı Yahudi sarraf Yasef Nasi'ye verildi. Nasi adaya hiç ayak basmadı, vekili Francesco Coronello aracılığıyla yönetti. Naksa'daki 359 yıllık Latin siyasî varlığı böylece fiilen bitti.",
+   "b": "Naksa dükü Giacomo IV adadan ayrıldı — düklük Yasef Nasi'ye geçti"
   },
   {
    "kimlik": "m-008358",
@@ -5062,6 +5063,14 @@
    ],
    "b": "Skoropadski darbesi — Hetmanlık yeniden kuruldu (Ukrayna Devleti)",
    "d": "General Pavlo Skoropadski'nin Kiev'deki darbesi sırasında toprak sahipleri kongresi onu Ukrayna hatmanı ilan etti ve Merkezî Rada devrildi; Halk Cumhuriyeti'nin adı Ukrayna Devleti oldu. Yeni hükümet Merkezî Devletlerle diplomatik ilişkilerini düzene koydu; TDV'ye göre Skoropadski son Ukrayna hatmanıdır."
+  },
+  {
+   "kimlik": "m-025301",
+   "dosya": "data/devletler.js",
+   "t": "1566-01-01",
+   "alanlar": [],
+   "b": "II. Selim, Dük IV. Giacomo Crispo'yu azledip Naxos'u ve Kiklad adalarını Yasef Nasi'ye dukalık olarak verdi; Nasi adayı vekili Francisco Coronello aracılığıyla yönetti.",
+   "silindi": true
   }
  ]
 }
