@@ -1,22 +1,22 @@
 /* TELEFON KURALLARI — Emre, 21 Kasım 2026 ("Site telefondan açan için ayrı kurallar, masaüstü ayrı").
-   index.html bu dosyayı `media="(pointer: coarse)"` ile bağlar: fare/dokunmatik-ped olan masaüstü
-   tarayıcısı bu dosyayı HİÇ uygulamaz; yalnız parmakla kullanılan cihaz (telefon, tablet) uygular.
-   Taban kurallar css/style.css'te; burası yalnız ÜSTÜNE yazar.
+   index.html bu dosyayı yalnız TELEFON görünümünde açar (window.ATLAS_TELEFON); masaüstü ve tablet
+   bu dosyayı HİÇ uygulamaz. Taban kurallar css/style.css'te; burası yalnız ÜSTÜNE yazar.
 
-   TASARIM (Emre, 21 Kasım — üç bölüm, aralarında KALIN ayırıcı çizgi):
-   ┌ DİKEY telefon ───────────────┐   ┌ YATAY telefon ───────────────────────┐
-   │ ① HARİTA bölümü   %50        │   │ ② KRONOLOJİ +    │ ① HARİTA bölümü   │
-   │   (üst çubuk tek satır +     │   │    DETAY         │   (%50, sağda)    │
-   │    harita + oynatma şeridi)  │   │   (%50, solda)   │                   │
-   │ ② KRONOLOJİ + DETAY  %50     │   └──────────────────────────────────────┘
-   └──────────────────────────────┘   (30 Kasım 2026, Emre; ▾ Kronoloji kapalı ⇒ harita tam ekran)
-   · Zaman çubuğu (kaydırıcı) telefonda YOK; yeri haritaya/kronolojiye gitti (tarihe git + oynat var).
-   · Üst çubuk TEK satır: ☰ Butonlar · BETA · YIL (ortada) · ⇥ Daralt · Dil. Tarih/dönem satırı kalktı.
-   · Uçuş + ⚙ oynat şeridine (play / Olay olay hizasına) taşındı.
-   · Yakınlaştır +/− üst çubuktan çıkıp haritanın sol üstüne yüzer (parmakla büyütme zaten var).
-   · Tam ekran: ilk dokunuşta kendiliğinden (js/app.js tamEkranSor); durum çubuğu ve alt düğmeler
-     gizlenir, kullanıcı kenardan kaydırınca sistem çubukları yarı saydam belirir (telefonun kendi
-     davranışı; sitenin yapacağı bir şey yok). iPhone Safari tam ekran API'sini desteklemez →
+   TASARIM (Emre, 31 Aralık 2026 — 21-30 Kasım düzeninin yerini aldı; taşımalar js/telefon_duzen.js):
+   ┌ DİKEY ───────────────┐   ┌ YATAY ─────────────────────────────┐
+   │ HARİTA               │   │ HARİTA (solda)    ┃ KRONOLOJİ /    │
+   │                      │   │                   ┃ DETAY (sağda)  │
+   │━━━━━━ çizgi ━━━━━━━━━│   │                   ┃                │
+   │ KRONOLOJİ / DETAY    │   │⏮ ▶ ⏭  YIL  🔍 ☰ ┃                │
+   │⏮ ▶ ⏭   YIL    🔍 ☰ │   └────────────────────────────────────┘
+   └──────────────────────┘
+   · Üst çubuk YOK. Hesap, dil, uçuş ayarları ve eski "Butonlar" içeriği ☰ menüsünde.
+   · Çizgi (#panel-ayirac) parmakla sürüklenir, üç durak: #govde[data-durak] = harita | yari | yazi.
+     Dikeyde "harita" durağında panelden sekme satırı kalır; yatayda panel tamamen kapanır.
+   · Yön <html> sınıfından okunur (tel-dikey / tel-yatay, index.html başı): klavye açılınca değişmez.
+   · 🔍 ve YIL, tarih/şehir kutusunu ekranın en üstünde açar (klavye örtmesin).
+   · Zaman kaydırıcısı ve +/− düğmeleri telefonda YOK (22 Kasım kararı sürüyor).
+   · Tam ekran: ilk dokunuşta kendiliğinden (js/app.js tamEkranSor). iPhone Safari desteklemez →
      "Ana ekrana ekle" ile açılırsa manifest tam ekran açar. */
 
 /* ---- Her dokunmatik cihaz ---- */
@@ -29,8 +29,7 @@
     padding-right: env(safe-area-inset-right);
     padding-bottom: env(safe-area-inset-bottom);
   }
-  #ustbar button, #zamanbar button, #yanpanel button { min-height: 36px; min-width: 36px; }
-  #zamanbar select, #ustbar select { min-height: 36px; }
+  #yanpanel button { min-height: 36px; min-width: 36px; }
   #olay-listesi, #olay-bilgi, #detay-metin { -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
   #harita { touch-action: pan-x pan-y pinch-zoom; }
   /* ≥16 px: odaklanınca iOS sayfayı yakınlaştırmasın (giriş kutuları). */
@@ -38,57 +37,107 @@
 }
 
 /* ======================================================================
-   ORTAK telefon düzeni (dikey telefon + yatay telefon)
+   ORTAK telefon düzeni (dikey + yatay)
    ====================================================================== */
-@media (orientation: portrait) and (max-width: 700px),
-       (orientation: landscape) and (max-height: 520px) {
+@media all {
+  #ustbar, #btn-hesap-ust, #zaman-sarmal, #tarihe-git-giris { display: none !important; }
 
-  /* ① Üst çubuk: tek satır. ☰ Butonlar · BETA · YIL(ortada) · ⇥ Daralt · Dil */
-  #ustbar { flex-wrap: nowrap; gap: 4px; padding: 3px 6px; align-items: center; }
-  #ustbar #btn-menu { order: 0; flex: 0 0 auto; padding-left: 8px; padding-right: 8px; }
-  /* 22 Kasım (Emre): BETA yazısı kalktı (js/marka.js telefonda onu ☰ penceresine koyar); yıl en sağ
-     üstte ve büyük; dil ile kronoloji düğmesi sola kaydı; +/− düğmeleri haritadan komple kalktı.
-     Soldan sağa: ☰ Butonlar · ▾ Kronoloji · (kamera deliği) · Dil · YIL */
-  #ustbar #btn-beta { display: none; }
-  #ustbar #btn-panel { order: 1; margin-left: 0; flex: 0 0 auto; padding-left: 7px; padding-right: 7px; font-size: 12px; }
-  #ustbar #dil-secici { order: 3; margin-left: auto; flex: 0 0 auto; }
-  #ustbar #dil-secici .dil-dugme { max-width: 5.6em; min-height: 36px; font-size: 12px; padding: 0 7px; }
-  #dil-secici .dil-sec { min-height: 40px; font-size: 15px; }
-  #ustbar #ustbar-yil { order: 4; flex: 0 0 auto; text-align: right; min-width: 0; font-size: 26px; line-height: 1; }
-  /* Tarih + dönem adı satırı kalktı (yeri haritaya); tarih zaten kronolojide yazıyor. */
-  #ustbar #ustbar-orta { display: none; }
-  /* Yakınlaştır +/− KALDIRILDI (parmakla yakınlaştırma var). */
-  #ustbar #yakin-grup { display: none; }
+  /* ① Alt satır: ⏮ ▶ ⏭ · YIL · 🔍 · ☰ — yalnız simge, dokunma hedefi 44 px. */
+  #zamanbar {
+    flex: 0 0 auto; flex-wrap: nowrap; align-items: center; gap: 4px; padding: 3px 6px;
+    border-top: 1px solid var(--altin);
+  }
+  #zamanbar button#btn-geri, #zamanbar button#btn-oynat, #zamanbar button#btn-ileri,
+  #zamanbar button#btn-ara, #zamanbar button#btn-menu {
+    flex: 0 0 auto; width: 46px; min-width: 44px; height: 44px; min-height: 44px; padding: 0;
+    border: 1px solid var(--altin); border-radius: 10px; box-shadow: none; font-size: 17px;
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  #zamanbar button#btn-oynat { width: 54px; }
+  #zamanbar button .dg-ad { display: none !important; }
+  /* Adı ("☰ Butonlar") erişilebilir kalır, görünen yalnız simge. */
+  #zamanbar button#btn-menu { font-size: 0; }
+  #btn-menu::before { content: "☰"; font-size: 21px; line-height: 1; }
+  #zamanbar button#btn-yil {
+    flex: 1 1 0; min-width: 0; width: auto; height: 44px; min-height: 44px; padding: 0;
+    background: none; border: 0; overflow: hidden; container-type: inline-size;
+  }
+  /* Uzun yıl (-12000) dar satıra sığsın: punto hane sayısına (--hane, js/telefon_duzen.js) göre iner. */
+  #btn-yil #ustbar-yil { font-size: 20px; font-size: min(26px, calc(160cqw / var(--hane, 4))); line-height: 44px; text-align: center; white-space: nowrap; }
+  #zamanbar button:focus-visible, #btn-panel:focus-visible { outline: 3px solid #fff; outline-offset: -3px; }
 
-  /* ☰ menüsü kısa ekranda (yatay telefon, 360×640) alttan taşıyordu ve kaydırılamıyordu. */
-  #menu-butonlar { max-height: calc(100dvh - 56px); overflow-y: auto; overscroll-behavior: contain; }
+  /* ② Tarih / şehir kutusu: ekranın en üstünde tam genişlik; öneri listesi altında. */
+  #zamanbar #git-grup { display: none; }
+  #zamanbar #git-grup.acik {
+    display: flex; flex-direction: column-reverse; align-items: stretch; gap: 0; position: fixed; top: 0; left: 0; right: 0; z-index: 70; box-sizing: border-box;
+    padding: calc(6px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right)) 6px calc(8px + env(safe-area-inset-left));
+    background: linear-gradient(90deg, #2a0a10, #5c1020, #2a0a10); border-bottom: 2px solid var(--altin);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .45);
+  }
+  #zamanbar #yer-ara { position: static; flex: 0 0 auto; }
+  #zamanbar #yer-ara-giris { width: 100%; height: 44px; font-size: 18px; padding: 0 12px; border-radius: 8px; }
+  #yer-ara-liste {
+    top: 100%; bottom: auto; left: 0; right: 0; width: auto; max-width: none; font-size: 15px;
+    max-height: calc(var(--gorunen, 60dvh) - 64px - env(safe-area-inset-top)); border-radius: 0 0 8px 8px;
+    padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .35);
+  }
+  #yer-ara-liste .ya-satir { min-height: 44px; box-sizing: border-box; align-items: center; }
+  #zamanbar #tarihe-git-durum { display: block; max-width: none; white-space: normal; color: #ffe9b0; font-size: 14px; line-height: 1.35; padding: 5px 4px 0; }
+  #zamanbar #tarihe-git-durum:empty { display: none; }
 
-  /* ② Oynatma şeridi: zaman çubuğu (kaydırıcı) YOK; tek satırda
-        ⏮ ▶ ⏭ · Olay olay · hız · Uçuş ⚙  — altında tarihe git / şehir. */
-  #zamanbar { flex-wrap: wrap; gap: 4px; padding: 3px 6px; align-items: center; }
-  #zamanbar #zaman-sarmal { display: none; }
-  /* TEK SATIR (Emre 22 Kasım): ⏮ ▶ ⏭ · tek kutu (tarihe ya da şehre git) · Uçuş ⚙.
-     Olay olay + hız seçicileri ☰ Butonlar'a taşındı (js/app.js telefonAkisMenuye). */
-  #zamanbar { flex-wrap: nowrap; }
-  #zamanbar > * { order: 0; }
-  #zamanbar #git-grup { flex: 1 1 0; min-width: 0; }
-  #zamanbar #tarihe-git-giris, #zamanbar #tarihe-git-durum { display: none; }
-  #zamanbar #yer-ara { flex: 1 1 0; min-width: 0; position: static; }
-  #zamanbar #yer-ara-giris { width: 100%; min-width: 0; text-overflow: ellipsis; }
-  #zamanbar #ucus-grup { display: flex; gap: 3px; flex: 0 0 auto; min-width: 0; margin-left: 0; }
-  /* 24 Kasım: uçuş kip kutusu + ⚙ tek düğme oldu ("✈ Uçuş ayarları"); metin sığsın diye yatay boşluk dar. */
-  #zamanbar #ucus-grup button { flex: 0 0 auto; }
-  #zamanbar #btn-ucus-ayar { width: auto; min-width: 0; padding-left: 6px; padding-right: 6px; font-size: 11px; }
+  /* ③ ☰ menüsü: alt satırın üstünde açılır, içi kayar. */
+  #menu-butonlar {
+    position: fixed; top: auto; left: auto; margin: 0; z-index: 58; box-sizing: border-box;
+    right: calc(6px + env(safe-area-inset-right)); bottom: calc(56px + env(safe-area-inset-bottom));
+    width: min(420px, calc(100vw - 12px)); max-width: none;
+    max-height: calc(100dvh - 68px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+    overflow-y: auto; overscroll-behavior: contain; color: #f3e6c8;
+  }
+  #menu-butonlar .menu-grup > button, #menu-butonlar .menu-grup > a, #menu-butonlar .menu-grup > select {
+    min-height: 44px; box-sizing: border-box; padding: 3px 12px; font: 14px/1.2 system-ui, sans-serif;
+    border: 1px solid var(--altin); border-radius: 6px; background: #f3e6c8; color: #2a0a10;
+  }
+  #menu-butonlar .menu-grup > a { display: inline-flex; align-items: center; }
+  #menu-butonlar .menu-grup > button.etkin { background: var(--altin); color: #fff; }
+  #menu-butonlar .menu-grup > [hidden] { display: none; }
+  #menu-butonlar #btn-hesap { flex: 1 1 100%; text-align: start; font-size: 15px; }
+  #mg-telefon { align-items: stretch; }
+  #mg-telefon #dil-secici, #mg-telefon #ucus-grup { flex: 1 1 100%; min-width: 0; }
+  #mg-telefon .dil-dugme, #mg-telefon #btn-ucus-ayar {
+    width: 100%; max-width: none; min-height: 44px; padding: 3px 12px; box-sizing: border-box;
+    font: 15px/1.2 system-ui, sans-serif; text-align: start; color: #2a0a10; cursor: pointer;
+    background: #f3e6c8; border: 1px solid var(--altin); border-radius: 6px;
+  }
+  #mg-telefon .dil-dugme::before { content: "🌐 "; }
+  #mg-telefon .dil-liste { position: static; max-height: 46dvh; box-shadow: none; }
+  #dil-secici .dil-sec { min-height: 44px; font-size: 15px; }
   #ucus-kutu { padding: 12px 14px; }
   .ucus-kip-sec { grid-template-columns: 20px 46px 1fr; }
-  /* Açılır kutuların okla yediği yer kısaltılır: metin tam okunsun (dokununca yine açılır). */
-  #zamanbar select {
-    font-size: 12px; padding-left: 3px; padding-right: 3px; min-width: 0; text-overflow: ellipsis;
-    -webkit-appearance: none; appearance: none; text-align: center; text-align-last: center;
+
+  /* ④ Çizgi + tutamak. Görünen 14 px; tutamağın dokunma alanı haritaya doğru 44 px'e uzar. */
+  #panel-ayirac {
+    flex: 0 0 14px; position: relative; z-index: 8; touch-action: none; user-select: none; -webkit-user-select: none;
+    background: linear-gradient(180deg, #d9a93a, #a87413); cursor: grab;
   }
-  #zamanbar #akis-modu, #zamanbar #olay-hiz { flex: 1 1 0; min-width: 0; }
-  #zamanbar button { padding-left: 4px; padding-right: 4px; min-width: 34px; flex: 0 0 auto; }
-  #zamanbar button, #zamanbar select, #zamanbar input:not([type="range"]) { min-height: 36px; }
+  #panel-ayirac #btn-panel {
+    position: absolute; inset: 0; margin: auto; padding: 0; border: 0; background: none; touch-action: none; cursor: inherit;
+  }
+  #btn-panel::before { content: ""; position: absolute; }                       /* dokunma alanı */
+  #btn-panel::after { content: ""; position: absolute; inset: 0; margin: auto; border-radius: 3px; background: #2a0a10; }
+  /* Sürüklerken harita boyutlanmaz; panel kayar, açılan alt/yan boşluğu panelin kendi zemini doldurur. */
+  .surukleniyor { overflow: hidden; background: var(--panel-koyu); }
+  .surukleniyor #yanpanel { position: relative; z-index: 7; overflow: visible !important; }
+  .surukleniyor #yanpanel::before { content: ""; position: absolute; inset: 0 -100vw -100vh 0; z-index: -1; background: var(--panel); }
+  .surukleniyor #zamanbar { position: relative; z-index: 9; }
+  .surukleniyor * { pointer-events: none; }
+  .surukleniyor #panel-ayirac { pointer-events: auto; cursor: grabbing; }
+  #yanpanel, #yanpanel.dar { border: 0; width: auto; min-width: 0; min-height: 0; }
+
+  /* Çentik: harita çentiğin altına uzanır, üstüne asılan kutular çentikten kaçar. */
+  #harita > .lejant, #kapsam-disi-serit, #harita-ust-sag, #harita .maplibregl-ctrl-top-left, #harita .maplibregl-ctrl-top-right {
+    margin-top: env(safe-area-inset-top);
+  }
 
   /* ③ Sağ/alt sütun (kronoloji + detay): kalın ayırıcılar. */
   :root { --ayirac: 6px; }
@@ -143,76 +192,46 @@
 }
 
 /* ======================================================================
-   DİKEY telefon: ekran ekvatordan ikiye — üstte harita %50, altta kronoloji + detay %50
+   DİKEY: harita · çizgi · kronoloji · alt satır (#sol-govde çözülür ki alt satır en alta insin)
    ====================================================================== */
-@media (orientation: portrait) and (max-width: 700px) {
-  /* 24 Kasım (Emre): dikeyde tarih/şehir kutusu daha kısa (en çok 8,5 em); artan yer boşluk kalır. */
-  #zamanbar #git-grup { flex: 0 1 8.5em; }
-  #zamanbar #ucus-grup { margin-left: auto; }
-  /* 30 Kasım (Emre): dikeyde üst yarı harita (üst çubuk + harita + oynatma şeridi), alt yarı
-     kronoloji; ▾ Kronoloji kapatınca harita tam ekran. 25 Kasım'ın yan yana düzeninin yerini aldı. */
-  #govde { flex-direction: column; }
-  #sol-govde { flex: 0 0 50%; min-width: 0; min-height: 0; }
-  #yanpanel, #yanpanel.dar {
-    flex: 1 1 0; min-width: 0; min-height: 0; width: auto;
-    border-left: none; border-top: var(--ayirac) solid var(--altin);
-  }
-  #yanpanel.katli { flex: 0 0 0; border-top: none; }
-  #zamanbar { border-top-width: 3px; }
-}
-
-/* Ön kamera deliği dikeyde üst çubuğun TAM ORTASINDA: sola ☰ Butonlar + ▾ Kronoloji (≈160 px),
-   sağa Dil + YIL; orta (≈175–200 px) BOŞ kalır. Kronoloji gizlenince harita tüm yüksekliği alır. */
-@media (orientation: portrait) and (max-width: 700px) {
-  #govde:has(#yanpanel.katli) #sol-govde { flex: 1 1 auto; }
-}
-
-/* Dar telefon (≤380 px genişlik, ör. 360×640): oynat şeridi yazıları bir tık küçülür, "Olay olay" kesilmesin. */
-@media (orientation: portrait) and (max-width: 380px) {
-  #zamanbar #btn-ucus-ayar { font-size: 10.5px; padding-left: 4px; padding-right: 4px; }
-  #zamanbar select { font-size: 11px; padding-left: 1px; padding-right: 1px; }
-  #zamanbar button { min-width: 30px; padding-left: 2px; padding-right: 2px; }
-  #zamanbar { gap: 3px; padding-left: 4px; padding-right: 4px; }
-}
-
-/* Kısa dikey ekran (≤700 px yükseklik, ör. 360×640): harita bir parça büyür. */
-@media (orientation: portrait) and (max-width: 700px) and (max-height: 700px) {
-  /* Kısa ekranda liste 39 px'e eziliyordu (LAB/benim ölçüm 360×640): hükümdar kartı gizli, detay payı küçük. */
-  :root { --detay-pay: 22dvh; }
-  #yanpanel #padisah-karti { display: none; }
+html.tel-dikey #govde { flex-direction: column; }
+html.tel-dikey #sol-govde { display: contents; }
+html.tel-dikey #harita { order: 1; min-height: 0; flex: 1 1 0; }
+html.tel-dikey #panel-ayirac { order: 2; }
+html.tel-dikey #yanpanel, html.tel-dikey #yanpanel.dar { order: 3; flex: 1 1 0; }
+html.tel-dikey #zamanbar { order: 4; }
+html.tel-dikey #govde[data-durak="yazi"] #harita { flex: 26 1 0; }
+html.tel-dikey #govde[data-durak="yazi"] #yanpanel { flex: 74 1 0; }
+html.tel-dikey #govde[data-durak="yazi"] .devir-lejant { display: none !important; }   /* küçük haritayı "Harekât" kutusu kaplamasın */
+/* Harita büyük: panelden yalnız sekme satırı kalır. */
+html.tel-dikey #govde[data-durak="harita"] #yanpanel { flex: 0 0 auto; }
+html.tel-dikey #govde[data-durak="harita"] #yanpanel > :not(#sekme-bar) { display: none !important; }
+html.tel-dikey #panel-ayirac #btn-panel { width: 120px; height: 14px; }
+html.tel-dikey #btn-panel::before { inset: -26px 0 -4px; }
+html.tel-dikey #btn-panel::after { width: 46px; height: 5px; }
+/* Kısa dikey ekran (≤700 px yükseklik, ör. 360×640): hükümdar kartı gizli, liste ezilmesin. */
+@media (max-height: 700px) {
+  html.tel-dikey #yanpanel #padisah-karti { display: none; }
 }
 
 /* ======================================================================
-   YATAY telefon (kısa ekran): sağda harita %50 · solda kronoloji + detay %50 (Emre, 30 Kasım)
+   YATAY: harita SOLDA (altında alt satır) · çizgi · kronoloji SAĞDA. 30 Kasım'ın "kronoloji solda"
+   (row-reverse) kararı 31 Aralık 2026'da Emre'nin kararıyla değişti.
    ====================================================================== */
-@media (orientation: landscape) and (max-height: 520px) {
-  :root { --panel-genis: 50%; --panel-dar: 50%; --detay-pay: 50%; }
-  /* 24 Kasım (Emre): yatayda ⏮ Önceki · ▶ Oynat · Sonraki ⏭ adlı; tarih/şehir kutusu daha kısa. */
-  #zamanbar #btn-geri .dg-ad, #zamanbar #btn-oynat .dg-ad, #zamanbar #btn-ileri .dg-ad { display: inline; font-size: 12px; }
-  #zamanbar #btn-geri .dg-simge { margin-right: 4px; }
-  #zamanbar #btn-oynat .dg-simge { margin-right: 4px; }
-  #zamanbar #btn-ileri .dg-simge { margin-left: 4px; }
-  #zamanbar #btn-geri, #zamanbar #btn-oynat, #zamanbar #btn-ileri { width: auto; min-width: 0; padding-left: 5px; padding-right: 5px; white-space: nowrap; }
-  #zamanbar #btn-geri .dg-ad, #zamanbar #btn-oynat .dg-ad, #zamanbar #btn-ileri .dg-ad { font-size: 11px; }
-  #zamanbar #btn-geri .dg-simge, #zamanbar #btn-oynat .dg-simge { margin-right: 3px; }
-  #zamanbar #btn-ileri .dg-simge { margin-left: 3px; }
-  #zamanbar #btn-ucus-ayar { padding-left: 5px; padding-right: 5px; }
-  #btn-ucus-ayar::after { margin-left: 4px; }
-  #zamanbar { gap: 3px; }
-  #zamanbar #git-grup { flex: 0 1 9.5em; }
-  #zamanbar #ucus-grup { margin-left: auto; }
-  /* row-reverse: belge sırası aynı kalır, harita sütunu sağa geçer. */
-  #govde { flex-direction: row-reverse; }
-  #sol-govde { flex: 0 0 50%; min-width: 0; min-height: 0; }
-  #yanpanel, #yanpanel.dar {
-    flex: 1 1 0; min-width: 0; width: auto;
-    border-top: none; border-left: none; border-right: var(--ayirac) solid var(--altin);
-  }
-  #yanpanel.katli { flex: 0 0 0; border-right: none; }
-  #ustbar { padding: 2px 6px; }
-  #govde:has(#yanpanel.katli) #sol-govde { flex: 1 1 auto; }
-  #zamanbar { padding: 2px 6px; }
-}
+html.tel-yatay #govde { flex-direction: row; }
+html.tel-yatay #zamanbar { gap: 3px; padding: 3px 5px; }
+html.tel-yatay #zamanbar button#btn-geri, html.tel-yatay #zamanbar button#btn-ileri, html.tel-yatay #zamanbar button#btn-ara, html.tel-yatay #zamanbar button#btn-menu { width: 44px; }
+html.tel-yatay #zamanbar button#btn-oynat { width: 50px; }
+html.tel-yatay #sol-govde { flex: 1 1 0; min-width: 0; min-height: 0; }
+html.tel-yatay #harita { min-height: 0; }
+html.tel-yatay #yanpanel, html.tel-yatay #yanpanel.dar { flex: 1 1 0; }
+html.tel-yatay #govde[data-durak="yazi"] #sol-govde { flex: 0 0 max(36%, 300px); }
+html.tel-yatay #govde[data-durak="harita"] #yanpanel { flex: 0 0 0; }
+html.tel-yatay #govde[data-durak="harita"] #yanpanel > * { display: none !important; }
+html.tel-yatay #panel-ayirac { background: linear-gradient(90deg, #d9a93a, #a87413); }
+html.tel-yatay #panel-ayirac #btn-panel { width: 14px; height: 120px; }
+html.tel-yatay #btn-panel::before { inset: 0 -4px 0 -26px; }
+html.tel-yatay #btn-panel::after { width: 5px; height: 46px; }
 
 /* ======================================================================
    AYAR-DUZELTME-1225 (Emre, ayar/buton analizi): dokunmatikte ayar pencereleri ve ☰ Butonlar
@@ -234,7 +253,9 @@
   #ucus-pencere input[type="range"] { height: 44px; margin: 0; }
   #ucus-pencere summary { min-height: 44px; line-height: 44px; }
 }
+/* İstatistik bildirimi alt satırın ÜSTÜNDE durur (oynatma düğmelerini örtmesin). */
+#ka-cerez { bottom: calc(58px + env(safe-area-inset-bottom)); }
 @media (max-height: 700px) {
-  #ka-cerez { padding: 8px 10px; font-size: 12px; bottom: 6px; }
+  #ka-cerez { padding: 8px 10px; font-size: 12px; }
   #ka-cerez .ka-dugmeler { margin-top: 6px; }
 }

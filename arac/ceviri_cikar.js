@@ -102,6 +102,6 @@ aday.add("Pasif");
 // AYAR-DUZELTME-1225: tek sözcüklü menü/düğme metinleri de aynı nedenle elenirdi (çevirisiz kalıyordu):
 // menü grup başlıkları (Gezinti, Hesap — js/auth.js), Geri/Oynat/Duraklat düğmeleri, Otomatik, "hepsi",
 // "# gizli" (kronoloji sayacı), Gelişmiş (katman grubu).
-for (const s of ["Geri", "Oynat", "Duraklat", "Gezinti", "Hesap", "Otomatik", "hepsi", "# gizli", "Gelişmiş"]) aday.add(s);
+for (const s of ["Geri", "Oynat", "Duraklat", "Gezinti", "Hesap", "Otomatik", "hepsi", "# gizli", "Gelişmiş", "Harita"]) aday.add(s);
 for (const g of gunKalip) if (g.length <= 400) aday.add(g);
 process.stdout.write(JSON.stringify({ hatalar, olay, devlet, arayuz: [...aday].sort() }));

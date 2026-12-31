@@ -37,9 +37,9 @@
           ["Altta zaman çubuğu", "Oynat, ileri/geri, akış ayarı, sene ve şehir kutuları, zaman kaydırıcısı."],
           ["Sağda kronoloji sütunu", "Devlet seçici, hükümdar kartı ve olay maddeleri."]],
       tel: { p: ["Telefonda ekran üç parçadır:"],
-             m: [["Üstte harita", "Seçili günün siyasî haritası; üst çubukta o anki tarih ve Butonlar menüsü durur."],
-                 ["Ortada zaman denetimleri", "Oynat, ileri/geri ve şehir kutusu."],
-                 ["Altta kronoloji paneli", "Devlet seçici, hükümdar kartı ve olay maddeleri."]] } },
+             m: [["Harita", "Seçili günün siyasî haritası."],
+                 ["📜 Kronoloji", "Devlet seçici, hükümdar kartı ve olay maddeleri."],
+                 ["Alt satır", "Geri, oynat, ileri, yıl, arama ve menü."]] } },
     { hedef: ["#harita"], baslik: "Harita",
       p: ["Sürükleyerek kaydırın, fare tekerleğiyle (ya da iki parmakla) yakınlaşın.",
           "Renkli alanlar o gündeki devletlerdir; bir yere tıklayınca orası hakkında bilgi açılır. Tarih değiştikçe sınırlar kendiliğinden yeniden çizilir."],
@@ -75,7 +75,9 @@
           ["ⓘ Atıf ve lisans", "Altlık harita, veri ve lisans atıfları. Maddelerin kaynakları 📖 Kaynakça düğmesinde ve Dizin içindeki Kaynaklar sekmesindedir."]] },
     { hedef: ["#btn-panel"], baslik: "⇥ Daralt / Kapat / Genişlet",
       p: ["Sağdaki kronoloji sütununun genişliğini ayarlar. Her basışta sırayla: geniş, dar, kapalı, yeniden geniş.",
-          "Düğmenin üstünde, basınca gideceği hâl yazar: Daralt, Kapat ya da Genişlet. Haritayı büyütmek için sütunu kapatın; aynı düğmeyle geri açılır."] },
+          "Düğmenin üstünde, basınca gideceği hâl yazar: Daralt, Kapat ya da Genişlet. Haritayı büyütmek için sütunu kapatın; aynı düğmeyle geri açılır."],
+      tel: { hedef: ["#panel-ayirac"], baslik: "Aradaki çizgi",
+             p: ["Çizgiyi parmağınızla sürükleyin: harita ya da kronoloji büyür. Çizgiye dokununca kronoloji gizlenir, yeniden dokununca açılır."] } },
     { hedef: ["#btn-oynat"], baslik: "▶ Oynat / ⏸ Duraklat",
       p: ["Zamanı kendiliğinden ilerletir: harita ve kronoloji birlikte akar. Tekrar basınca durur."] },
     { hedef: ["#btn-geri", "#btn-ileri"], baslik: "⏮ Geri · ⏭ İleri",
@@ -90,7 +92,8 @@
           "Milattan önce için eksi ya da MÖ yazın: -1236 · MÖ 1236 · -12000. 0 milada (MS 1) götürür."] },
     { hedef: ["#yer-ara"], baslik: "Şehir yaz git",
       p: ["Bu kutuya bir yer adı yazın: şehir, kale, liman, bölge ya da ülke.",
-          "Açılan listeden tıklayın (ya da ok tuşları ve Enter ile seçin); harita oraya uçar, tarih değişmez. Listede yalnız o gün haritada olan yerler çıkar."] },
+          "Açılan listeden tıklayın (ya da ok tuşları ve Enter ile seçin); harita oraya uçar, tarih değişmez. Listede yalnız o gün haritada olan yerler çıkar."],
+      tel: { hedef: ["#btn-yil", "#btn-ara"] } },
     { sadece: "masa", hedef: ["#zaman-sarmal"], baslik: "Zaman kaydırıcısı",
       p: ["Sürükleyerek zamanda serbestçe gezin; harita bıraktığınız günü gösterir."] },
     // KONTROL-YERLESIMI-1110: uçuş grubu footer'a indi — tur sırası da yerleşimi izler.
@@ -98,7 +101,8 @@
       p: ["Sıradaki olaya geçilince haritanın ne yapacağını burada seçersiniz; uçuşun ince ayarları da aynı pencerededir."],
       m: [["Pasif", "Harita yerinden kıpırdamaz, siz nerede bıraktıysanız orada kalır."],
           ["Ani geçiş", "Olay yerine bir anda atlar."],
-          ["Uçuş", "Olay yerine süzülerek uçar."]] },
+          ["Uçuş", "Olay yerine süzülerek uçar."]],
+      tel: { ac: true } },
     { hedef: ["#devlet-secici"], baslik: "Hangi devletin kronolojisi?",
       p: ["Sütunun tepesindeki seçici, kronolojisini okuyacağınız devleti belirler.",
           "İlk işaretlediğiniz devlet odaktır ve hükümdar kartı onunkidir; sonra işaretlediğiniz devletlerin maddeleri de ek olarak listeye katılır. Önem eşikleriyle kaç madde görüneceğini ayarlayabilirsiniz."] },
@@ -232,6 +236,8 @@
     sira = Math.max(0, Math.min(ADIMLAR.length - 1, n));
     var a = ADIMLAR[sira];
     menuAyarla(!!a.ac);
+    // Telefonda menü kayar: anlatılan grup görünen yere getirilir (31 Aralık 2026).
+    if (a.ac && window.ATLAS_TELEFON) { var g = document.querySelector(a.hedef[0]); if (g) g.scrollIntoView({ block: "nearest" }); }
     ort.querySelector(".tanitim-sayac").textContent = (sira + 1) + " / " + ADIMLAR.length;
     ort.querySelector(".tanitim-baslik").textContent = a.baslik;
     metinKur(ort.querySelector(".tanitim-metin"), a);
