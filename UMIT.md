@@ -2,18 +2,18 @@
 
 ## Yapılan
 - Devir ölçümü: itilmemiş eski iş yok.
-- Gezi (Sahra altı Afrika): 1. öbek 28 karenin 24'ü bakıldı. Bulgu: 1 kesin, 8 kuşku, 2 kamera. Veri değişmedi.
-- Sitede gizli madde süzgeci + liste (1281+ gizli 288; bakılacak 1080 madde / 40 öbek).
-- Dal worktree-gezi-afrika-umit-3112 (yalnız UMIT'te, İTİLMEDİ): 6917e7d5d0, 192c4aefed, a607799d61.
+- Harita gezisi (Sahra altı Afrika): 24 kare bakıldı (1 kesin, 8 kuşku, 2 kamera); bellek yetmediği için UMIT'te kapandı, kalan 1056 HAVVA'da.
+- Metin okuması BİTTİ: 2028 madde, 455 bulgu (348 kesin, 93 şüpheli, 14 yanlış alarm). denetim/GEZI-METIN-AFRIKA-3112.tsv. Veri değişmedi.
+- Sitede gizli madde süzgeci: denetim/ARAC-GEZI-GIZLI-3112.js (1281+ Sahra altı 288 gizli).
 
 ## Yapılmakta / yarım
-- Çekim DURDU: başsız Chrome boş RAM'i 4 GB altına indiriyor (boşta 6,8 GB). Kalan 1056 madde. Sahipsiz; başka makine ya da UMIT'te bellek açıkken sürdürülebilir.
+- Yok. Dal worktree-gezi-afrika-umit-3112 (uç 110595b14f, 7 commit) İTİLMEDİ, yalnız UMIT'te.
 
 ## Yapılacak
-- BORÇ: 1. öbekten 4 kare + öbek 2-40 bakılmadı (liste: dalda denetim/GEZI-AFRIKA-UMIT-LISTE-3112.tsv).
+- Metin bulgularının düzeltilmesi (sahibi genel koordinatör).
 
 ## Emre'den beklenen
-- Dalın itilmesi için onay (öteki makineler süzgeci kullanacak).
+- Dalın itilmesi için onay (acil değil).
 
 ## Ölçülemeyen
-- Haftalık token payı; oturum arşiv durumu (oturum araçları yok).
+- "kesin" hükümleri ajan hükmüdür, bağımsız göz bakmadı (1 örnek doğrulandı). Haftalık token payı ölçülemedi.
