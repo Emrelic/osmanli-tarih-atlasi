@@ -143,7 +143,7 @@ window.EKOKUMA_MAKAM = [
     +"■ ÇÖZÜLME ve VİLÂYET\n"
     +"18. yüzyılda timar düzeni bozuldu, vergi iltizamla toplanmaya başladı; âyanlar güçlendi ve bazı yerlerde yerel hanedanlar kuruldu. II. Mahmud 1812'den itibaren merkezî otoriteyi yeniden kurmaya çalıştı: 1826'da eyaletler müşirliklere verildi, 1839 Tanzimatı'yla malî işler muhassıllara devredildi. 1864'te eyalet sistemi yerini vilâyetlere bıraktı.",
   kesinlik:"kesin",
-  olay:["1362-09-01|Rumeli Beylerbeyliği","1393-01-01|Anadolu Beylerbeyliği","1864-11-08|Vilâyet"],
+  olay:["1362-09-01|Rumeli Beylerbeyliği","1393-01-01|Anadolu Beylerbeyliği","1864-11-07|Vilâyet Nizamnâmesi ilân"],
   kaynak:"TDV: beylerbeyi (Mehmet İpşirli) · eyalet",
   ic_not:"K6 MAC teyit turu 16.12 (H-182): İlhan Gök, Mavi Atlas 9/1 (2021) 178-197, pdf s.2  | Sonuc: 32 eyalet TDV ile çift teyit; 1520 sancak sayıları ve 1640 vezirler okunmadı. | K6 kısmî teyit (çift teyit DEĞİL): Aydın-Günalan, Osmanlı Araştırmaları 38 (2011) s.27-33 + Gök, Mavi Atlas 9/1 (2021) 2. bölüm — tam metin okundu. Uyuşan: ilk beylerbeyi I. Murad döneminde Rumeli (Lala Şahin), sonra Anadolu; kökü Anadolu Selçukluları; 17. yy ortalama görev ~1 yıl. FARK/teyitsiz: Timurtaş 1393 Anadolu beylerbeyi (AG: Yıldırım'ın sancakbeyi, Ankara); 1520 sancak sayıları, 1591, Ayn Ali 1609 (23/9), 1640, 1864 okunmadı." },
 

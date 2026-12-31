@@ -116,7 +116,7 @@ window.EKOKUMA_P76D = [
     +"■ ÖLÇÜLEMEYEN\n"
     +"Yeni düzenin sahada nasıl işlediği — meclislerin gerçekte ne kadar karar ürettiği — bu kartın dayandığı maddede ölçülmemiştir; kart yalnız hukukî çerçevenin değişimini anlatır.",
   kesinlik:"kesin",
-  olay:["1864-11-08|Vilâyet"],
+  olay:["1864-11-07|Vilâyet Nizamnâmesi ilân"],
   kaynak:"TDV: eyalet (Halil İnalcık) · vilayet maddesi gövdesizdir (bk. EYALET, VALİ)" , "ic_not": "16.12 TEYİT2 [okunmadi]: Ikinci kaynak sayfasi okunamadi (DergiPark 429 hizsiniri, arama ozetleri okuma sayilmaz, Britannica WebFetch engelli); kart yalniz TDV/kendi kaynagina dayaniyor."},
 
 // ── H-0016 · Yeni Osmanlılar ──────────────────────────────────────────────

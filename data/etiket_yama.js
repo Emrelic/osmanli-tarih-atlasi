@@ -2277,8 +2277,8 @@ window.ETIKET_YAMA = {
    "guven": "KESIN"
   },
   {
-   "t": "1864-11-08",
-   "b": "Vilâyet Nizamnâmesi",
+   "t": "1864-11-07",
+   "b": "Vilâyet Nizamnâmesi ilân edildi",
    "kume": "ANA",
    "mevcut_k": "idari",
    "etiket_ekle": [

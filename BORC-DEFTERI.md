@@ -4453,7 +4453,7 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-OSMANLI-3112-111 (BULUNAMADI; m-010555) Crnojević hanedanının bağımsız hükümdarlığının sonu (1496 ya da 1499): aramada yalnız Vikipedi çıktı, TDV karadag yıl vermez. Yıl metinden çıkarıldı.
 - [ ] B-OSMANLI-3112-112 (BULUNAMADI; m-015358) Şelif vadisi ve Orléansville (Nisan 1843), 16 Mayıs smala baskını: okunabilen TDV cezayir metninde Orléansville adı geçmiyor; TDV tenes yalnız 1843 der. t 1843-01-01'e döndü. Akademik kaynak web aramasında çıkmadı.
 - [ ] B-OSMANLI-3112-113 (AÇILAMADI; m-013000) Hâfız Osman'ın II. Mustafa'ya hoca tayini: TDV hafiz-osman önbellekte yok; kayıt yalnız 1106 (1695) verir. t 1695-01-01'e döndü, cülûstan (6 Şubat 1695) önceye düşer.
-- [ ] B-OSMANLI-3112-114 (KARAR; m-015819, m-015805) Vilâyet Nizamnâmesi'nin ilânı: TDV midhat-pasa 7 Kasım 1864, m-015819 (TDV tanzimat; metinde gün yok) 8 Kasım 1864. m-015805 7 Kasım'a alındı, m-015819'a dokunulmadı.
+- [x] B-OSMANLI-3112-114 (KARAR; m-015819, m-015805) Vilâyet Nizamnâmesi'nin ilânı: TDV midhat-pasa 7 Kasım 1864, m-015819 (TDV tanzimat; metinde gün yok) 8 Kasım 1864. m-015805 7 Kasım'a alındı, m-015819'a dokunulmadı. KAPANDI 31.12.2026: iki madde de 7 Kasım 1864.
 - [ ] B-OSMANLI-3112-115 (DENENMEDİ; m-016858) Osmanlı ordusunun Çatalca hattına çekildiği gün (Kasım 1912 başı): kaynakta görülmedi, metinden çıkarıldı. TDV balkan-savasi önbellekte yok.
 - [ ] B-OSMANLI-3112-116 (AÇILAMADI; m-012972, m-013663) II. Ahmed (48 ya da 49) ve III. Osman'ın (55 ya da 58) tahta çıktıkları yaş: TDV ahmed-ii ve osman-iii 403; metinden çıkarıldı.
 - [ ] B-OSMANLI-3112-117 (AÇILAMADI; m-014578) 1808'de II. Mahmud'un hanedanın kalan tek erkek üyesi olup olmadığı: TDV mahmud-ii 403; söz metinden çıkarıldı.
@@ -4461,3 +4461,4 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] B-OSMANLI-3112-119 (BULUNAMADI; m-013061) Yazlofça'nın 1684'te Lehlere geçişi tek kurum yayınına (Wilanów Müzesi) dayanır; hakemli teyit bulunamadı, Kołodziejczyk 1994 okunmadı.
 - [ ] B-OSMANLI-3112-120 (BULUNAMADI; m-010562) Musul'un Osmanlı'ya geçiş yılı (atlasta 24 Ağustos 1516): TDV musul önbellekte boş, timar ve caldiran-savasi yıl vermez; yıl metinden çıkarıldı.
 - [ ] B-OSMANLI-3112-121 (DENENMEDİ; m-009366) Paris 1420-1436: madde yalnız Britannica'ya dayanır; Thompson'ın Oxford monografisi okunmadı.
+- [ ] B-OSMANLI-3112-122 (BULUNAMADI; m-009756) Bozcaada, İmroz ve Taşoz'un alınış yılı: atlas 1455 der; TDV mehmed-ii İmroz'u 860'a (1456), TDV tasoz Taşoz'u 860'a (1456) koyar, TDV bozcaada Dukas'ın 1455 kaydını anar. Dönemlere dokunulmadı; günü veren kaynak TDV önbelleğinde yok.

@@ -75,7 +75,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Anadolu'da Safevî propagandasının yarattığı tehdidi kökünden çözmek isteyen Yavuz Sultan Selim, Şah İsmail'in ordusunu Çaldıran Ovası'nda top ve tüfek üstünlüğüyle ağır yenilgiye uğrattı. Tebriz'e girildi; Zaferin açtığı yoldan Doğu ve Güneydoğu Anadolu ile Musul-Diyarbekir hattı sonraki yıllarda Osmanlı yönetimine katıldı. İdrîs-i Bitlisî'nin gayretiyle Kürt beylerinin Osmanlı'ya bağlanması, doğu sınırının asırlarca sürecek çerçevesini kurdu."
+   "d": "Anadolu'da Safevî propagandasının yarattığı tehdidi kökünden çözmek isteyen Yavuz Sultan Selim, Şah İsmail'in ordusunu Çaldıran Ovası'nda top ve tüfek üstünlüğüyle ağır yenilgiye uğrattı. Tebriz'e girildi. Zaferin açtığı yoldan Doğu ve Güneydoğu Anadolu ile Musul-Diyarbekir hattı sonraki yıllarda Osmanlı yönetimine katıldı. İdrîs-i Bitlisî'nin gayretiyle Kürt beylerinin Osmanlı'ya bağlanması, doğu sınırının asırlarca sürecek çerçevesini kurdu."
   },
   {
    "kimlik": "m-010641",
@@ -1015,7 +1015,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "TDV'nin kaydına göre \"21 Mayıs 1861'de İngiltere ile Bahreyn'i temsilen Şeyh Muhammed'in kardeşi Ali, bölgede köle ticaretini ve korsanlığı meneden bir anlaşma imzaladılar\"; İngiliz belgelerinde aynı antlaşma (Perpetual Truce of Friendship and Peace) 31 Mayıs 1861 tarihini taşır. Antlaşma Bahreyn'in dış ilişkilerini İngiltere'ye bağlayan himaye düzeninin ilk halkasıdır ve ada, Osmanlı'nın 1871'de Lahsa ile Katîf'e yeniden yerleşmesinden sonra da Osmanlı idaresinin dışında kaldı."
+   "d": "TDV'nin kaydına göre \"21 Mayıs 1861'de İngiltere ile Bahreyn'i temsilen Şeyh Muhammed'in kardeşi Ali, bölgede köle ticaretini ve korsanlığı meneden bir anlaşma imzaladılar\"; İngiliz belgelerinde aynı antlaşma (Perpetual Truce of Friendship and Peace) 31 Mayıs 1861 tarihini taşır. Antlaşma Bahreyn'in dış ilişkilerini İngiltere'ye bağlayan himaye düzeninin ilk halkasıdır. Osmanlı Devleti ise ada üzerindeki hak iddiasını 1870'lerde de sürdürdü."
   },
   {
    "kimlik": "m-011918",
@@ -1269,6 +1269,20 @@
    "kalan": "m-010038"
   },
   {
+   "kimlik": "m-015819",
+   "dosya": "data/olaylar_ek2.js",
+   "t": "1864-11-07",
+   "eski_t": "1864-11-08",
+   "eski_b": "Vilâyet Nizamnâmesi",
+   "alanlar": [
+    "t",
+    "gun",
+    "b"
+   ],
+   "gun": "7 Kasım 1864",
+   "b": "Vilâyet Nizamnâmesi ilân edildi"
+  },
+  {
    "kimlik": "m-008916",
    "dosya": "data/olaylar_ek2.js",
    "t": "1390-01-15",
@@ -1325,7 +1339,7 @@
     "yer"
    ],
    "gun": "10 Kasım 1467'den sonra (yerlerin günü bilinmiyor)",
-   "d": "Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasının ardından Van ve çevresi (Erciş, Kotur, Bargiri, Hoşap) ile yerel beylerin yönettiği Çölemerik (Hakkâri) Karakoyunlu'dan Akkoyunlu idaresine geçti; Uzun Hasan aynı yıl Erzurum'u da aldı ve Pasinler onunla el değiştirdi. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı bir nesil sonra Osmanlı ile karşı karşıya getirecek yola soktu. Hakkâri'deki 1472 tarihli Meydan Medresesi Akkoyunlu döneminden kalmadır. Şehirlerin alındığı günler bilinmiyor.",
+   "d": "Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen amansız düşmanı Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasının ardından Van ve çevresi (Erciş, Kotur, Bargiri, Hoşap) ile yerel beylerin yönettiği Çölemerik (Hakkâri) Karakoyunlu'dan Akkoyunlu idaresine geçti; Uzun Hasan aynı yıl Erzurum'u da aldı ve Pasinler onunla el değiştirdi. Bu zafer Akkoyunlu Devleti'ni Doğu Anadolu ve İran'da tek büyük güç hâline getirdi ve Uzun Hasan'ı altı yıl sonra Otlukbeli'de (1473) Osmanlı ile karşı karşıya getirecek yola soktu. Hakkâri'deki 1472 tarihli Meydan Medresesi Akkoyunlu döneminden kalmadır. Şehirlerin alındığı günler bilinmiyor.",
    "yer": "Van, Erciş, Kotur, Bargiri (Muradiye), Hoşap, Çölemerik (Hakkâri), Erzurum, Pasinler"
   },
   {
@@ -2249,7 +2263,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "Mesenya körfezinin ağzını tutan Koron kalesinin teslim olmasıyla Mora yarımadasında Venedik'in elinde yalnız Benefşe kaldı. Karlofça'da kaybedilen yarımada, Benefşe'nin 7 Eylül'deki teslimiyle bütünüyle geri alınacaktı. Aynı seferin devamında, 1715 Eylülünde İyon denizindeki Ayamavra (Lefkada) adası da Venedik'ten alındı. Bu hız Venedik'i Avusturya'yı savaşa sokmaya zorladı ve üç yıl sonra Pasarofça'ya giden yol açıldı."
+   "d": "Mesenya körfezinin ağzını tutan Koron kalesinin teslim olmasıyla Mora yarımadasında Venedik'in elinde neredeyse yalnız Benefşe kaldı. Karlofça'da kaybedilen yarımada, Benefşe'nin 7 Eylül'deki teslimiyle bütünüyle geri alınacaktı. Aynı seferin devamında, 1715 Eylülünde İyon denizindeki Ayamavra (Lefkada) adası da Venedik'ten alındı. Bu hız Venedik'i Avusturya'yı savaşa sokmaya zorladı ve üç yıl sonra Pasarofça'ya giden yol açıldı."
   },
   {
    "kimlik": "m-013244",
@@ -2612,7 +2626,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "On yıl önce Kuveyt'e sürgüne gitmiş olan Suûd hânedanından genç Abdülazîz, küçük bir müfrezeyle Riyad'a baskın düzenleyip Âl-i Reşîd'in (Sammar) vali kaymakamını öldürerek şehri ele geçirdi. TDV İslâm Ansiklopedisi'nin Riyad maddesine göre Reşîdîler'in giderek zayıflaması ve şehre takviye gönderememesi bu baskının başarısını kolaylaştırdı; olay sonraki otuz yılda bugünkü Suûdî Arabistan'ın çekirdeğini oluşturacak Üçüncü Suûd Devleti'nin kuruluş anı sayılır."
+   "d": "On yıl önce Kuveyt'e sürgüne gitmiş olan Suûd hânedanından genç Abdülazîz, küçük bir müfrezeyle Riyad'a baskın düzenleyip Âl-i Reşîd'in (Sammar) vali kaymakamını öldürerek şehri ele geçirdi. TDV İslâm Ansiklopedisi'nin Riyad maddesine göre Reşîdîler'in giderek zayıflaması ve şehre takviye gönderememesi bu baskının başarısını kolaylaştırdı; olay sonraki otuz yılda bugünkü Suûdî Arabistan'ın çekirdeğini oluşturacak devletin kuruluş anı sayılır."
   },
   {
    "kimlik": "m-011265",

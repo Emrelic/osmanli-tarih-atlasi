@@ -2997,3 +2997,6 @@ TDV: 1365 himayesi · yabancı kaynak: XV. yüzyıl ortası (1458). TDV «Dubrov
 
 ## Ç-VAN-1467 — Van gölü çevresinin Akkoyunlu'ya geçiş yılı (31 Aralık 2026, DUZELT-OSMANLI-3112)
 TDV «Van»: 1467 · Şen-Tekin (Van YYÜ SBE Dergisi 50, 2020) ve Kılıç (aynı dergi, Van Özel Sayısı, 2021): 1467 · Geyikoğlu (Türkiyat Araştırmaları Enstitüsü Dergisi 38, 2008, s. 221): 1468-1469. KARAR: TDV ve iki makale 1467 der, 1467 kaldı (m-009891). DURUM: KAPALI.
+
+## Ç-BITLIS-1473 — Bitlis'in Akkoyunlu'ya tâbi oluşu (31 Aralık 2026, DUZELT-OSMANLI-3112)
+TDV «Bitlis», «Uzun Hasan»: 1473, on yedi aylık kuşatmanın sonunda · TDV «Ahlat»: 873 (1468-69) barışı · Taşkıran, Tarih ve Gelecek Dergisi 6/4 (2020), s. 1151-1152: 1469/70 dolayında kuşatma, II. İbrâhim Bey barışla tâbi oldu; dn. 103: Şerefnâme 1466, Tihrânî ve Hasan-ı Rumlu 1469, yazarın tercihi 1467/68. Tihrânî ve Rumlu bu çalışmada okunmadı. KARAR: TDV günü (1473) kaldı (m-991324). DURUM: AÇIK.
