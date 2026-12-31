@@ -412,11 +412,11 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"ankara-savasi" },
 
 // ═══════════ V. SON YARIM YÜZYIL (1403-1453) ═══════════
-{ kimlik:"m-009124","toprak":true,  t:"1403-01-01", b:"Gelibolu Antlaşması — Selanik geri alındı, haraç kalktı", tur:"antlasma",
+{ kimlik:"m-009124","toprak":true,  t:"1403-02-01", b:"Gelibolu Antlaşması — Selanik geri alındı, haraç kalktı", tur:"antlasma",
   onem:5, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   yer_id:"Gelibolu",
   d:"Fetret devrinde tahtı arayan Süleyman Çelebi, Bizans'ın desteğini almak için Selanik'i ve Karadeniz kıyısındaki bazı yerleri geri verdi, tâbiyeti kaldırdı. Bizans, yüz yıl sonra ilk kez toprak kazandı — ama bunu kendi gücüyle değil, rakibinin bölünmesiyle elde etti.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «önce Süleyman Çelebi ile 1403'te bir anlaşma yaptı» ; el-kitabi" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «önce Süleyman Çelebi ile 1403'te bir anlaşma yaptı» ; el-kitabi · TDV fetret-devri: «Gelibolu Antlaşması’nı imzaladı (Şubat 1403)»", "kesinlik":"ay", "gun":"Şubat 1403", "ic_not_t":"Eski t 1403-01-01 (yıl başı). BALKAN-HARITA-0101" },
 
 { kimlik:"m-009201","toprak":false,  odak_yer:["Karabiga"], t:"1408-01-01", b:"Mora Despotluğu güçlendi — Mistra'nın yükselişi", tur:"toprak-kazanc",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","kultur","konu-askeri","konu-siyasi","konu-kultur"],
@@ -665,11 +665,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Floransa Birliği'nin Bizans tarafındaki başlıca savunucusu olan Bessarion Roma Kilisesi'ne geçti ve kardinal yapıldı. Topladığı Grekçe elyazmaları koleksiyonu daha sonra Venedik'e bırakılarak Marciana Kütüphanesi'nin çekirdeğini oluşturdu; Bizans kitap mirasının en büyük kurtarılmış parçası budur.",
   kaynak:"The Oxford Dictionary of Byzantium (Oxford UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-008428","toprak":false,  t:"1348-06-01", b:"Galata Kulesi yükseldi — Ceneviz kolonisi kendi surunu tamamladı", tur:"kultur",
-  onem:3, dunya:2, kapsam:"ic", etiket:["kultur","ekonomi","imar","konu-ekonomi","konu-kultur","konu-imar"],
-  yer_id:"İstanbul",
-  d:"Cenevizliler, Haliç'in karşı yakasındaki imtiyazlı yerleşimlerinin surlarını imparatorun izni olmadan yükselttiler ve tepesine büyük bir kule kondurdular. Yapı, başkentin içinde fiilen bağımsız bir ticaret devletinin varlığını taşa dönüştürmüştür.",
-  kaynak:"The Oxford Dictionary of Byzantium (Oxford UP) — TDV bu taneciği kapsamıyor" },
 
 { kimlik:"m-008513","toprak":false,  t:"1355-01-01", b:"Nikephoros Gregoras'ın Roma Tarihi", tur:"kultur",
   onem:3, dunya:1, kapsam:"ic", etiket:["kultur","bilim","konu-bilim","konu-kultur"],

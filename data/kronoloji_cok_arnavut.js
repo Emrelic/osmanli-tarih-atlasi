@@ -103,7 +103,7 @@ window.KRONOLOJI_COK_ARNAVUT = [
   ic_not_ham_gun:"16 Haziran 1478 (15 Rebîülevvel 883, TDV `kruya`) — çekirdek 15 Haziran diyor", gun:"16 Haziran 1478",
   d:"İskender Bey'in ölümünden sonra Venedik garnizonuna kalan Kruya, uzun abluka sonucu açlıkla teslim oldu. Aynı yıl Drivasto ve Leş, bir yıl sonra İşkodra'nın da düşmesiyle Arnavut direnişi fiilen sona erdi.",
   ic_not_d:"Olay çekirdekte olaylar_ek5.js 1478-06-15 olarak da var (Osmanlı gözü). TDV hicrî tarihi 16 Haziran'a denk getiriyor.",
-  kaynak:"TDV `kruya`: 'İskender Bey'in 872'de (1468) ölümünden çok sonra 15 Rebîülevvel 883'te (16 Haziran 1478) fethedildi.' · TDV `arnavutluk`: 1478'de Akçahisar, Drivasto, Leş." },
+  kaynak:"TDV `kruya`: 'İskender Bey'in 872'de (1468) ölümünden çok sonra 15 Rebîülevvel 883'te (16 Haziran 1478) fethedildi.' · TDV `arnavutluk`: 1478'de Akçahisar, Drivasto, Leş.", "ic_not_ikiz":"IKIZ-BALKAN-HARITA-0101: devletler.js 1478-01-01 «Akçahisar (Kruje), Drivasto, Leş ve Jabyak Osmanlılarca alındı.» (m-024740) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, ARNAVUTLUK maddesi, https://islamansiklopedisi.org.tr/arnavutluk" },
 
 // ───────────────────────── ARVANİD SANCAĞI (fetihten sonra)
 

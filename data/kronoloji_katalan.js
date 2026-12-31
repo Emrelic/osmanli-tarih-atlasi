@@ -46,10 +46,6 @@ window.KRONOLOJI_KATALAN = [
   d:"Atina şehri, Aragon kralına başvurarak yerel imtiyazlarının onaylanmasını sağladı; belgeler Katalanca kaleme alındı ve şehrin kendi meclisinin yetkilerini tanıdı. Yunan asıllı sakinlerin Katalanlarla evlenmesine izin verilmesi de bu belgelerdedir. Ortaçağ Yunanistan'ında bir şehrin haklarını yazılı olarak güvenceye aldığı ender vesikalardandır.",
   kaynak:"Setton, Catalan Domination of Athens 1311-1388, rev. ed. (Variorum, 1975) — 'Capitula Athenarum' neşri · yıl yaklaşıktır" },
 
-{ kimlik:"m-008752","toprak":true,  t:"1379-01-01", b:"Navarra Kumpanyası'nın Tebai'yi alması — çöküşün başlaması", tur:"toprak-kayip", onem:5, dunya:1, kapsam:"dis", yer_id:"İstefe (Tebai)",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Rakip bir paralı asker topluluğu olan Navarra Kumpanyası, Katalanlar'ın idarî merkezi Tebai'yi ele geçirdi. Katalan hâkimiyeti Atina ve birkaç kaleye sıkıştı. Bir paralı asker devletinin bir başka paralı asker şirketi tarafından yıkılması, bu devletin doğuşuyla simetrik bir sondur.",
-  kaynak:"Setton, Catalan Domination of Athens 1311-1388 · gün bilinmiyor" },
 
 
 
