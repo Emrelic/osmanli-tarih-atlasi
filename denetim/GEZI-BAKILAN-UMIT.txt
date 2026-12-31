@@ -258,3 +258,17 @@ mossi-vagadugu	1441-01-01#1	2027-01-01
 mossi-vagadugu	1890-01-01#1	2027-01-01
 mossi-vagadugu	1896-09-01#1	2027-01-01
 moritanya-emirlikleri	1640-01-01#1	2027-01-01
+moritanya-emirlikleri	1650-01-01#1	2027-01-01
+moritanya-emirlikleri	1673-01-01#1	2027-01-01
+moritanya-emirlikleri	1674-01-01#1	2027-01-01
+moritanya-emirlikleri	1825-01-01#1	2027-01-01
+moritanya-emirlikleri	1855-01-01#1	2027-01-01
+moritanya-emirlikleri	1856-01-01#1	2027-01-01
+moritanya-emirlikleri	1903-01-01#1	2027-01-01
+moritanya-emirlikleri	1904-01-01#1	2027-01-01
+moritanya-emirlikleri	1905-05-12#1	2027-01-01
+moritanya-emirlikleri	1906-01-01#1	2027-01-01
+moritanya-emirlikleri	1909-01-01#1	2027-01-01
+moritanya-emirlikleri	1909-01-01#2	2027-01-01
+mezrui-mombasa	1824-02-07#1	2027-01-01
+merina-oncesi	1401-01-01#1	2027-01-01
