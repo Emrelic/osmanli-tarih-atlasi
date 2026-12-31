@@ -4401,3 +4401,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-202 (01.01.2027, HAVVA, harita gezisi): m-024533 (Seyyidler, 1447): "feragat" ifadesi, 1451'e dek süren Seyyid hükmüyle uyuşmuyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-203 (01.01.2027, HAVVA, harita gezisi): Başlıkta ya da metinde okura görünen iç not: Delhi maddelerinin 017, 019, 020 ve 021 numaralı karelerinde "yer tutucudur", "DİKKAT", "m-009036" yazıyor (satırlar denetim/GEZI-GUNEY-ASYA-HAVVA-3112.tsv'de). Düzeltilmedi.
 - [ ] B-GEZI-HAVVA-3112-204 (01.01.2027, HAVVA, harita gezisi): Rovine (borç 146): Al. Madgearu 2023 okunamadı, ispaim.mapn.ro erişimi engelledi; Petra belgesine cevap verip vermediği bilinmiyor.
+- [ ] B-GEZI-HAVVA-3112-205 (01.01.2027, HAVVA, harita gezisi): m-945008 (Bâbür, Kâbil dönemi): "sekiz ay sonra" ifadesi, atlasın iki günü arasındaki yaklaşık altı ayla uyuşmuyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-206 (01.01.2027, HAVVA, harita gezisi): m-011285 (Bâbürlüler, 1555-1556): Pânipat 5 Kasım 1556'ya dek Sûrî, çevresi Bâbürlü; haritada kopuk ada kalıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-207 (01.01.2027, HAVVA, harita gezisi): m-945006 (Kunduz): madde Bâbür'ün aldığını söylüyor, veride Kunduz 1511-1584 arası beyanlı boşluk. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-208 (01.01.2027, HAVVA, harita gezisi): Kahmerd: yerleşim noktası veride yok. Eklenmedi.
