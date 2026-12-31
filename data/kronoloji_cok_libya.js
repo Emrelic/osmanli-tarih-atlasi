@@ -322,11 +322,11 @@ window.KRONOLOJI_COK_LIBYA = [
   gun:"23 Ekim 1911",
   ic_not_d:"trablusgarp-ocagi künyesi 1911-10-09'da bitiyor; taraf italya yazıldı." },
 
-{ kimlik:"m-016821","toprak":false,  t:"1912-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Mart 1912 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1912-01-01 → 1912-03-01; dayanak: Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak · LAB-3112c (sayfa görülmedi, geri dönüş): t 1912-03-01 → 1912-01-01 (eski yıl günü); aday: Mart 1912; TDV/senusi-ahmed-serif denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\"", kesinlik:"yil", b:"Senûsî ihvanı Bingazi'ye saldırdı — İtalyanlar zor durumda kaldı", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-016821","toprak":false,  t:"1912-03-01", ic_not_gun:"LAB-3112c: önceki etiket: Mart 1912 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1912-01-01 → 1912-03-01; dayanak: Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak · LAB-3112c (sayfa görülmedi, geri dönüş): t 1912-03-01 → 1912-01-01 (eski yıl günü); aday: Mart 1912; TDV/senusi-ahmed-serif denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\" · OSMANLI-0101-2 (01.01.2027): t 1912-01-01 → 1912-03-01, ay düzeyi. Gaibi Bingazi önündeki İki Hurma çarpışmasını 12 Mart 1912’ye koyar ama Senûsîleri anmaz; aynı olay olduğu çıkarımdır, gün yazılmadı. Koşu 1231b’ye yetişmedi; 1231b’den sonraki ilk tam koşuda görünür", kesinlik:"ay", b:"Senûsî ihvanı Bingazi'ye saldırdı — İtalyanlar zor durumda kaldı", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Bingazi", taraflar:["senusi","italya"],
   d:"Ahmed Şerîf'in cihad çağrısıyla toplanan ve Osmanlı subaylarınca eğitilen Senûsî ihvanı İtalyan işgalindeki Bingazi'ye saldırdı. Aynı dönemde Enver Bey kumandasındaki birlikler Derne'ye büyük bir saldırı düzenledi. İtalyanlar kıyı şeridine hapsolmuş durumdaydı.",
-  kaynak:"TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\"",
-  gun:"1912" },
+  kaynak:"TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\" · OSMANLI-0101-2 (01.01.2027): A. Gaibi, «Due Palme», Enciclopedia Italiana (1932), treccani.it (ARASTIRMA-MAC-2-0101’de okundu)",
+  gun:"Mart 1912" },
 
 { kimlik:"m-016849","toprak":true,  t:"1912-10-15", b:"Padişah fermanıyla Trablusgarp ve Bingazi'ye kâğıt üzerinde muhtariyet verildi", tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyasi","konu-siyasi","konu-diplomasi"], yer_id:"Trablus", taraflar:["italya"],

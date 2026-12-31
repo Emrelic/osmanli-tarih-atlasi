@@ -20,6 +20,15 @@
    "b": "Timur, Aralık 1402'de İzmir kalesini kuşatıp Rodos Şövalyelerinden aldı."
   },
   {
+   "kimlik": "m-027407",
+   "dosya": "devletler.js",
+   "t": "1840-07-15",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "15 Temmuz 1840"
+  },
+  {
    "kimlik": "m-039681",
    "dosya": "kronoloji_bosluk1219_c.js",
    "t": "1570-01-19",
@@ -49,6 +58,24 @@
    "gun": "27 Mayıs 1529"
   },
   {
+   "kimlik": "m-009005",
+   "dosya": "kronoloji_cok_fransa.js",
+   "t": "1396-04-01",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "Nisan 1396"
+  },
+  {
+   "kimlik": "m-016821",
+   "dosya": "kronoloji_cok_libya.js",
+   "t": "1912-03-01",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "Mart 1912"
+  },
+  {
    "kimlik": "m-017181",
    "dosya": "kronoloji_cok_libya.js",
    "t": "1917-04-01",
@@ -56,6 +83,50 @@
     "gun"
    ],
    "gun": "Nisan 1917"
+  },
+  {
+   "kimlik": "m-032546",
+   "dosya": "kronoloji_cok_roma_r5_mora.js",
+   "t": "1397-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bayezid'in kuvvetleri Hexamilion'u aşıp Argos'a akın yaptı",
+   "d": "Yıldırım Bayezid'in birlikleri Berzah'ı geçerek yarımadaya girdi ve Argos'u savaşsız ele geçirdi; kaleyi yakıp halkın büyük bölümünü köle olarak götürdü, ardından geri çekildi. Sefer Balyabadra'ya kadar ulaşmadı."
+  },
+  {
+   "kimlik": "m-038765",
+   "dosya": "kronoloji_romanya_a.js",
+   "t": "1601-08-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Eflak, Boğdan ve Erdel'i kısa süre tek elde birleştiren Cesur Mihai, Gorosló zaferinden sonra imparatorluk komutanı Basta ile başkomutanlık yüzünden bozuştu ve Basta'nın ayarladığı suikastla öldürüldü. Ölümüyle Eflak'ta Șerban tahta çıkarıldı; Erdel ise Habsburgların elinde kaldı. Báthory ancak daha sonra, Osmanlı ve Tatar desteğiyle geri döndü."
+  },
+  {
+   "kimlik": "m-949003",
+   "dosya": "kronoloji_sinir_beylik3012.js",
+   "t": "1400-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Despot Theodoros Korint ve Kalavrita'yı Rodos şövalyelerine sattı",
+   "d": "Osmanlı baskısı karşısında yardım bulamayan I. Theodoros, Mistra, Kalavryta ve Korint'i Aziz Yuhanna Şövalyelerine sattı. Şövalyeler Korint'e ve Kalavrita'ya yerleşti; Mistra halkı ise elçilerini kovdu."
+  },
+  {
+   "kimlik": "m-949004",
+   "dosya": "kronoloji_sinir_beylik3012.js",
+   "t": "1404-06-14",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Korint ve Kalavrita şövalyelerden Mora Despotluğu’na döndü",
+   "d": "Ankara Savaşı'ndan sonra Osmanlı tehlikesi hafifleyince Theodoros satış bedelini geri ödedi, şövalyelere Salona kontluğunu bıraktı ve 14 Haziran 1404'te Korint ile Kalavrita'yı geri aldı.",
+   "gun": "14 Haziran 1404"
   },
   {
    "kimlik": "m-017779",
@@ -74,6 +145,15 @@
     "gun"
    ],
    "gun": "8 Temmuz 1827"
+  },
+  {
+   "kimlik": "m-017683",
+   "dosya": "olaylar_cukurova_0907.js",
+   "t": "1922-01-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransız kuvvetleri Adana'yı terketti ve Çukurova'nın tahliyesi tamamlandı. Şehir 21 Aralık 1918'den beri Fransız işgali altındaydı. Bu tarih bugün Adana'nın kurtuluş günü olarak kutlanmaktadır."
   },
   {
    "kimlik": "m-961017",
@@ -140,6 +220,19 @@
    "b": "Venedik Limni ve Semadirek'i aldı",
    "d": "Bozcaada'yı alan Venedik donanması ağustosta Limni'yi kuşattı ve ada ay içinde düştü. Semadirek de aynı harekâtta elden çıktı. İki ada Kasım 1657'ye kadar Venedik'te kaldı.",
    "gun": "Ağustos 1656"
+  },
+  {
+   "kimlik": "m-938004",
+   "dosya": "olaylar_ek5.js",
+   "t": "1828-11-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Salona Yunanlara teslim edildi",
+   "d": "Salona Kalesi'nin garnizon kumandanı Mehmed Devoli, Yunan kuvvetleriyle anlaşarak kaleyi teslim etti. Şehir bundan sonra Yunan idaresinde kaldı.",
+   "gun": "29 Kasım 1828 (eski takvimle 17 Kasım)"
   },
   {
    "kimlik": "m-345018",

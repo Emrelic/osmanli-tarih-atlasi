@@ -2758,7 +2758,7 @@ Enciclopedia Italiana «Carabiniere»: 15 Haziran 1800 · Enciclopedia Italiana 
 
 ## Ç-GEZI-OSMANLI6-3012 (30 Aralık 2026, gezi-osmanli6)
 
-- Sofya 1878: TDV 3 Ocak · Greene 1879, s. 336 4 Ocak. Dilim ve madde 4 Ocak'ta kaldı. AÇIK (iki kaynak, eşit).
+- Sofya 1878: TDV 3 Ocak · Greene 1879, s. 336 4 Ocak. Dilim ve madde 4 Ocak'ta kaldı. AÇIK (iki kaynak, eşit). · OSMANLI-0101-2, 1.01.2027: akademik metinde gün BULUNAMADI; 4 Ocak kaldı. AÇIK.
 - Sellûm 1882-1911: atlas Mısır (`v:`) sayar · Osmanlılar sınırı 27°54′ doğuda görüyordu, Mısır 25°12′ istiyordu; Mısır kuvveti Kasım 1911'de geldi (Peace Handbooks no. 127, s. 1-2). İngiliz işgali 1911-11'e alındı, sahiplik AÇIK.
 - Nikarya 1912: Turan (Belleten 1965) ve Özlü (ÇTTAD 2012, s. 21) 17 Kasım · Özcan (CTAD 20/40, 2024, s. 72-73) Ekim sonu. İki kaynakla 17 Kasım seçildi (bkz. Ç-IKARYA-1912, birlesik9). KAPALI.
 - Rus tahliyesi, son birlik: Hansard 8 Ağustos 1879 «14th of August» basar; oturumdan sonraya düştüğü için 4 Ağustos okundu. Tek kaynak, tashihli okuma; Ayrapetov (2025) son günü vermez, tanık sayılmadı. AÇIK.
@@ -2960,6 +2960,7 @@ Doğan 2010 (arşiv belgesine dayanır): 30 Haziran · Vikipedi: 4 Temmuz (Doğa
 OSMANLI-0101, 1.01.2027: Çadırcı (Belleten): Temmuz 1847’de Girit’e sürüldü; 29 Temmuz teslim günü olamaz, 30 Haziran uyumlu. Künye ucu duzelt-iran-0101 dalında düzeltildi, bu dalda dokunulmadı.
 ## Ç-KAFKAS-3112-1 — Posof: 1551 mi, 1574'ten sonra mı Osmanlı (31 Aralık 2026, DUZELT-KAFKAS-HABSBURG-3112)
 Atlas Posof'u 1551'den Osmanlı gösterir (dayanağı TDV «Çıldır Eyaleti»); aynı madde Tahmasb'ın 1574'te Hırtıs, Çıldır, Ahıska ve Posof'u alıp Varaza Bey'in oğlu Mahmud Han'a verdiğini de yazar. Üçüncü kaynak okunmadı. Posof değişmedi; Samtshe künyesine 1574-1578 Safevî tâbiliği yazıldı. AÇIK.
+OSMANLI-0101-2, 1.01.2027: Bekadze 2015 (Karadeniz Uluslararası Bilimsel Dergi 28; yalnız özet okundu, tam metin dergipark’ta kapalı) Posof’un Güney nahiyesini 9 Ağustos 1578 Çıldır Savaşı sonrasına koyar. Tek kaynak ve özet: 1551 kaldı, aday 9 Ağustos 1578. AÇIK.
 
 ## Ç-ARNAVUTLUK-1939 — İtalyan işgalinin günü (31 Aralık 2026, DUZELT-LISTELER-3112)
 TDV «Arnavutluk»: 6 Nisan 1939 · LoC Country Study: 7 Nisan · DergiPark 3212378: 7 Nisan. KARAR: 7 Nisan (m-018049). KAPANDI.
@@ -3018,21 +3019,27 @@ TDV «Süleyman I»: 23 Eylül 1527 · TDV «Budin»: 1527 Ağustosu · J. Bánl
 
 ## Ç-SANA-1547 — San'a'nın alınışı (31 Aralık 2026, DUZELT-OSMANLI-3112)
 TDV «San'a»: 953/1546 · TDV «Yemen»: 1547. Üçüncü kaynak okunmadı. KARAR: 1547 (yıl) kaldı; önerilen 1 Şubat günü Taiz'indir, yazılmadı. DURUM: AÇIK.
+OSMANLI-0101-2, 1.01.2027: Fırat Üniversitesi makalesi AÇILAMADI (sunucuya ulaşılamadı); Playfair 1859 fethi yazmaz. AÇIK.
 
 ## Ç-REST-1722 — Rus kuvvetleri Reşt'e ne zaman yerleşti (31 Aralık 2026, DUZELT-OSMANLI-3112)
 Encyclopaedia Iranica: Safer 1135 (11 Kasım - 9 Aralık 1722) · BRE: Aralık 1722 (eski takvim). Ortak gün yok. KARAR: 1 Ocak 1723 kaldı; önerilen 1 Kasım 1722 iki kaynağın da dışındadır. DURUM: AÇIK.
+OSMANLI-0101-2, 1.01.2027: Hanway’in taranan cildinde gün BULUNAMADI. AÇIK.
 
 ## Ç-ZEND-1794 — Zend hânedanının sonu (31 Aralık 2026, DUZELT-OSMANLI-3112)
 Iranica: 24 Ekim 1794 (künye) · TDV: Aralık 1794 · madde ve İran kırılmaları 1 Ocak 1794'te. Üçüncü kaynak okunmadı. KARAR: dokunulmadı; onlarca kırılma birlikte taşınmalı. DURUM: AÇIK.
+OSMANLI-0101-2, 1.01.2027: Gabrieli 1937 ve Watson 1866 okundu, gün ve ay vermiyor: BULUNAMADI. AÇIK.
 
 ## Ç-KASIM-1906 — Suûdîler Kasîm'i ne zaman aldı (31 Aralık 2026, DUZELT-OSMANLI-3112)
 TDV «Reşîdîler» ve «Abdülazîz b. Suûd»: 1906 savaşından sonra · harita: 1904 (Philby künyesi, okunmadı). KARAR: metin TDV ile kaldı; harita 1904'te, sınanmadı. DURUM: AÇIK.
+OSMANLI-0101-2, 1.01.2027: East Anglia tezi AÇILAMADI (ueaeprints.uea.ac.uk robot doğrulaması). AÇIK.
 
-## Ç-ADANA-1918-2 — Adana'nın Fransızlarca işgali (aynı konu: Ç-ADANA-1918) (31 Aralık 2026, DUZELT-OSMANLI-3112)
-TDV «Adana»: 24 Aralık 1918 · harita işgal katmanı: 21 Aralık 1918. İki bağımsız kaynak gösterilmedi. KARAR: metin TDV günüyle kaldı. DURUM: AÇIK.
+## Ç-ADANA-1918-2 — Adana'nın Fransızlarca işgali (aynı konu: Ç-ADANA-1918) (31 Aralık 2026, DUZELT-OSMANLI-3112) — KAPALI
+TDV «Adana»: 24 Aralık 1918 · harita işgal katmanı: 21 Aralık 1918. İki bağımsız kaynak gösterilmedi. KARAR: metin TDV günüyle kaldı.
+OSMANLI-0101-2, 1.01.2027: Günay (TÜBA böl. 9): 21 Aralık, ikindi. Bozkurt 2018 (KASA3-3012’de okundu) aynı günü verir; iki ayrı yazar TDV’nin 24’üne karşı. KARAR: 21 Aralık 1918; m-017683 metni düzeldi. KAPALI.
 
 ## Ç-RAGUSA-HIMAYE — Dubrovnik ne zamandan beri haraç öder (31 Aralık 2026, DUZELT-OSMANLI-3112)
 TDV: 1365 himayesi · yabancı kaynak: XV. yüzyıl ortası (1458). TDV «Dubrovnik» önbellekte yok, okunmadı. KARAR: TDV kaldı (m-014719). DURUM: AÇIK.
+OSMANLI-0101-2, 1.01.2027: Hrvatska enciklopedija haracı 1458’den, Miović 2004 (yalnız özet) makbuzları 1458-1804 verir. TDV «Dubrovnik» okunmadı; m-014719 ve m-024040 değişmedi. AÇIK.
 
 ## Ç-VAN-1467 — Van gölü çevresinin Akkoyunlu'ya geçiş yılı (31 Aralık 2026, DUZELT-OSMANLI-3112)
 TDV «Van»: 1467 · Şen-Tekin (Van YYÜ SBE Dergisi 50, 2020) ve Kılıç (aynı dergi, Van Özel Sayısı, 2021): 1467 · Geyikoğlu (Türkiyat Araştırmaları Enstitüsü Dergisi 38, 2008, s. 221): 1468-1469. KARAR: TDV ve iki makale 1467 der, 1467 kaldı (m-009891). DURUM: KAPALI.
@@ -3170,9 +3177,25 @@ Saad 1979 (özet) ve UNESCO General History of Africa V (Salim, PDF s. 785): 151
 
 ## Ç-RESMO-1646 — Resmo'nun teslim günü (1 Ocak 2027, BIRLESIK16)
 TDV «Resmo»: 6 Şevval 1056 (15 Kasım 1646), emanla teslim; m-025695 bu günü taşır · atlasın m-012474 maddesi ve Girit (Resmo) noktası 13 Kasım 1646 der, `kaynak`ı yalnız TDV «girit». Başka kaynak aranmadı (DENENMEDİ); m-012474 ile m-025695 aynı olay, birleştirilmedi. DURUM: AÇIK.
+OSMANLI-0101-2, 1.01.2027: Benzoni, DBI 40 (1991) yalnız kentin düştüğünü anar; gün BULUNAMADI. 13 Kasım’ın dayanağı görülmedi. AÇIK.
 
 ## Ç-FRANSA-0101-1 — Almanlar Rennes'e hangi gün girdi (1 Ocak 2027, DUZELT-FRANSA-0101)
 C. Bougeard, «Lieux de mémoire et traces de la Seconde Guerre mondiale en Bretagne» (PUP; books.openedition.org/pup/43525, okundu): 18 Haziran 1940 · aynı yazarın 1985 makalesi: 17 Haziran. KARAR: 18 Haziran, yazarın sonraki çalışması. DURUM: KAPALI.
 
 ## Ç-FRANSA-0101-2 — Montpellier hangi gün boşaldı (1 Ocak 2027, DUZELT-FRANSA-0101)
 Musée de la Résistance en ligne, «Les libérations régionales» (okundu): 22 Ağustos 1944 · Archives départementales de l’Hérault (2012): 21 Ağustos · Études héraultaises 45 (2015), s. 135 (okundu): 21 Ağustos akşamı kentte silahlı Alman askeri kalmadı. Aynı derginin 2024 özel sayısı kesin kurtuluşu 23 Ağustos sayar (yalnız özet okundu). KARAR: 21 Ağustos, işgalin fiilen bittiği gün. DURUM: KAPALI.
+
+## Ç-RODOS-1480 — Son büyük hücum 27 mi 28 Temmuz (1 Ocak 2027, DUZELT-OSMANLI-0101)
+TDV «Rodos» (depodaki önbellek): 20 Cemâziyelevvel 885 / 28 Temmuz 1480 · de Vaivre 2016 ve Vissière (PUR): 27 Temmuz; ikisi de Caoursin’e dayanır, tek tanık sayılır. KARAR: 28 Temmuz kaldı (m-010087). DURUM: AÇIK.
+
+## Ç-BELGRAD-1914 — Sırplar Belgrad’ı hangi gün geri aldı (1 Ocak 2027, DUZELT-OSMANLI-0101)
+TDV: 14 Aralık 1914 · Treccani (kayıttaki not): 15 Aralık · Eur’Orbem cildi: boşaltma 11-15 Aralık. KARAR: 14 Aralık kaldı (m-017028). DURUM: AÇIK.
+
+## Ç-FIZAN-1577 — Fizan’ın fethi ve 1582-1585 kesintisi (1 Ocak 2027, DUZELT-OSMANLI-0101)
+Mantran 1975: 1577 · Dewière 2017: en olası 1574; garnizon 1582-1585 arasında öldürüldü, eski hükümdarlar döndü. TDV «Fizan» süreci 1551’e bağlar. KARAR: 1577 kaldı, dilim bölünmedi (tek kaynak, gün yok) (m-011617). DURUM: AÇIK.
+
+## Ç-TRABLUS-VALI — Turgut Reis Trablus valiliğine ne zaman geçti (1 Ocak 2027, DUZELT-OSMANLI-0101)
+İlk vali Murad Ağa’dır (TDV «Trablusgarp», Manfroni). Turgut Reis: TDV ve Manfroni 1932 1556 · Mantran 1975 1554. KARAR: 1556. Bu dalda 1554 yazan ya da Turgut’u ilk vali sayan madde bulunmadı, veri değişmedi. DURUM: AÇIK.
+
+## Ç-SULEYMANIYE-1842 — Süleymaniye’nin İran işgali (1 Ocak 2027, DUZELT-OSMANLI-0101)
+TDV: 1842 işgali · Longrigg 1925, s. 287: 1842 seferi başarısız; İran garnizonu 1831-1834’te kentteydi, 1840’ta Mahmud Paşa bir yıllığına geri geldi. KARAR: TDV yılı kaldı (m-027435; İran dalında B-IRAN-0101-9). DURUM: AÇIK.
