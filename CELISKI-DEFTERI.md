@@ -3158,3 +3158,9 @@ Saad 1979 (özet) ve UNESCO General History of Africa V (Salim, PDF s. 785): 151
 
 ## Ç-RESMO-1646 — Resmo'nun teslim günü (1 Ocak 2027, BIRLESIK16)
 TDV «Resmo»: 6 Şevval 1056 (15 Kasım 1646), emanla teslim; m-025695 bu günü taşır · atlasın m-012474 maddesi ve Girit (Resmo) noktası 13 Kasım 1646 der, `kaynak`ı yalnız TDV «girit». Başka kaynak aranmadı (DENENMEDİ); m-012474 ile m-025695 aynı olay, birleştirilmedi. DURUM: AÇIK.
+
+## Ç-FRANSA-0101-1 — Almanlar Rennes'e hangi gün girdi (1 Ocak 2027, DUZELT-FRANSA-0101)
+C. Bougeard, «Lieux de mémoire et traces de la Seconde Guerre mondiale en Bretagne» (PUP; books.openedition.org/pup/43525, okundu): 18 Haziran 1940 · aynı yazarın 1985 makalesi: 17 Haziran. KARAR: 18 Haziran, yazarın sonraki çalışması. DURUM: KAPALI.
+
+## Ç-FRANSA-0101-2 — Montpellier hangi gün boşaldı (1 Ocak 2027, DUZELT-FRANSA-0101)
+Musée de la Résistance en ligne, «Les libérations régionales» (okundu): 22 Ağustos 1944 · Archives départementales de l’Hérault (2012): 21 Ağustos · Études héraultaises 45 (2015), s. 135 (okundu): 21 Ağustos akşamı kentte silahlı Alman askeri kalmadı. Aynı derginin 2024 özel sayısı kesin kurtuluşu 23 Ağustos sayar (yalnız özet okundu). KARAR: 21 Ağustos, işgalin fiilen bittiği gün. DURUM: KAPALI.

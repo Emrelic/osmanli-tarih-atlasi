@@ -49,7 +49,7 @@ window.EKOKUMA_HOLLANDA_2_1214 = [
 
 { id:"hol2-konijn-1806", tur:"tartisma",
   baslik:"Hollanda kralı kendine 'tavşan' mı dedi?",
-  olay:["1806-06-05|Lodewijk Napoleon Holland Krallığı'nın kralı oldu"],
+  olay:["1806-06-05|Louis Bonaparte Hollanda kralı oldu: Batav Cumhuriyeti’nin yerini Hollanda Krallığı aldı"],
   kisa:"Rivayete göre Napolyon'un kardeşi Lodewijk, Hollandaca 'kral' (koning) diyecekken 'tavşan' (konijn) dedi.",
   metin:"Napolyon, kardeşi Louis'yi 1806'da Holland kralı yaptı; Hollandalılar ona Lodewijk Napoleon der. Yeni kral ülkeye uyum sağlamak için çok çabaladı ve Hollandaca öğrendi. Hollandacayı çabuk anlıyor, ama konuşup yazarken zorlanıyordu. Gelenekte ona 'Iek ben konijn van Holland' ('Ben Hollanda'nın tavşanıyım') sözü atfedilir; bu söz kralın kırık Hollandacasının simgesi olarak anılır. Bilmediği sözcüklerin yerine Fransızcalarını koyduğu da anlatılır: 'jagen' (avlanmak) sözcüğünü bilmeyince 'gechasseerd' demiş. Halkın dilini öğrenmeye çalışması önemliydi: ülkenin seçkinleri kendi aralarında Fransızca konuşuyordu, o ise buna karşı çıktı.",
   kesinlik:"rivayet",

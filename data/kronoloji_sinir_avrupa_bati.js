@@ -192,13 +192,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Piyemonte'nin Fransa'ya ilhakı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","sardinya-piyemonte","isvicre"],
   d:"Piyemonte kesin olarak Fransa'ya katıldı. Piyemonte'nin İsviçre ile olan sınırı böylece Fransa'nın sınırı oldu.",
-  kaynak:"S. Cavicchioli, Italies 6 (2002)" },
+  kaynak:"S. Cavicchioli, Italies 6 (2002)", yer:"Torino, Aosta" },
 
 { kimlik:"m-014622","toprak":true,  odak_yer:["Amsterdam","Rotterdam","Lahey (Den Haag)","Utrecht","Groningen","Leeuwarden","Enschede"], ic_not_odak:"ODAK-3112: ilhak edilen kentler detayda sayılıyor", t:"1810-07-09", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","hollanda"], sinir_id:"dg5-nl-de",
-  b:"Holland Krallığı'nın Fransa'ya ilhakı (Rambouillet Kararnamesi)", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+  b:"Hollanda Krallığı Fransa’ya ilhak edildi (Rambouillet Kararnamesi)", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","hollanda","almanya"],
-  d:"Rambouillet Kararnamesi'yle Holland Krallığı Fransa'ya katıldı. Hollanda'nın Alman devletleriyle olan sınırı böylece Fransa'nın sınırı oldu. Rambouillet Kararnamesi'yle Amsterdam, Rotterdam, Lahey, Utrecht, Haarlem, Dordrecht, Groningen, Leeuwarden ve Enschede (Holland Krallığı) Fransa'ya ilhak edildi.",
-  kaynak:"parlement.com 'Koninkrijk Holland (1806-1810)' (Montesquieu Instituut) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Parlement.com (Montesquieu Instituut), 'Koninkrijk Holland (1806-1810)', https://www.parlement.com/id/vh8lnhrp8wtc/koninkrijk_holland_1806_1810" },
+  d:"Kıta Ablukası’nı gevşek uygulayan Louis Bonaparte ağabeyiyle çatışınca 1 Temmuz 1810’da tahtı bıraktı ve ülkeden ayrıldı. Napolyon 9 Temmuz’da Rambouillet’de imzaladığı kararnameyle krallığı doğrudan imparatorluğa kattı; Hollanda’nın Alman sınırı Fransa’nın sınırı oldu.",
+  kaynak:"parlement.com 'Koninkrijk Holland (1806-1810)' (Montesquieu Instituut) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Parlement.com (Montesquieu Instituut), 'Koninkrijk Holland (1806-1810)', https://www.parlement.com/id/vh8lnhrp8wtc/koninkrijk_holland_1806_1810 · Parlement.com «Koninkrijk Holland 1806-1810»: 9 Temmuz 1810 Rambouillet Kararnamesi · ikincil · SINIR-BENELUX · Parlement.com, 'Bestuur in de Bataafs-Franse tijd': \"Op 9 juli 1810 werd Holland ingelijfd bij het Franse keizerrijk\" ve 'De eerste koning': \"Op 2 juli 1810 vertrok Lodewijk Napoleon voorgoed uit Holland\" · TDV `hollanda`: ilhak \"(1810)\" ve ilişkilerin \"tekrar kesil\"mesi", taraflar:["fransa-cumhuriyet", "hollanda", "batav-cumhuriyeti"], ic_not_ikiz:"FRANSA-0101, silinen ikiz: m-014623 1810-07-09 «Leiden, Delft ve Arnhem Napoléon'un imparatorluk yönetimine girdi» (data/kronoloji_sinir_benelux.js) || FRANSA-0101, silinen ikiz: m-014624 1810-07-09 «Holland Krallığı Fransız İmparatorluğu'na ilhak edildi» (data/kronoloji_cok_hollanda.js)", yer:"Amsterdam, Rotterdam, Lahey (Den Haag), Utrecht, Groningen, Leeuwarden, Enschede, Haarlem, Dordrecht, Leiden, Delft, Arnhem" },
 
 { kimlik:"m-014633","toprak":true,  odak_yer:["Sion (Sitten)"], ic_not_odak:"ODAK-3112: Valais'nin merkezi", t:"1810-11-12", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"dg5-sa-ch-3",
   b:"Valais'nin Simplon departmanı olarak Fransa'ya katılması", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"",
@@ -632,9 +632,9 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"Encyclopedie van Zeeland «Terneuzen» ve «Hulst»", ic_not_d:"LAB2-3112 düzeltme: önceki «»; dayanak: EvZ 2 Şubat 1814'ü yalnız Terneuzen için verir; EvZ «Hulst» maddesinde 1813/1814 geçmez. Staats-Vlaanderen'in hukukî dönüşü 29 Mart 1814 Anayasası md. 54 (EvZ «Zeeuws-Vlaanderen»); Hulst'taki fiilî tahliye günü bulunamadı. Tek kaynak (Encyclopedie van Zeeland)." },
 
 { kimlik:"m-014720","toprak":true,  t:"1814-02-02", devlet:"hollanda", devletler:["hollanda","fransa-cumhuriyet"], sinir_id:"",
-  b:"Terneuzen'de Fransız idaresi sona erdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Terneuzen",
+  b:"Terneuzen’de Fransız idaresi sona erdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Terneuzen",
   etiket:["konu-siyasi","hollanda","fransa-cumhuriyet"],
-  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst 30 Mayıs 1814 Paris Barışı ile Hollanda'ya döndü.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.»",
+  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"1794’ten beri süren Fransız yönetimi 2 Şubat 1814’te bitti, Terneuzen yeniden kurulan Hollanda devletinin denetimine girdi. Bölgenin Hollanda’ya verilmesi 30 Mayıs 1814 Paris Antlaşması’yla kesinleşti.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.»",
   kaynak:"Encyclopedie van Zeeland «Terneuzen»" },
 
 

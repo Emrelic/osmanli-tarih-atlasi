@@ -77,5 +77,10 @@ window.YER_AD_DONEM = {
   // W. Miller, The Latins in the Levant (1908): Frank ve Osmanlı devrinde Salona, Boudonitza. Bugünkü adların
   // resmî günü okunmadı; 1832'den sonra kaydın iki adlı biçimi kalır.
   "Salona (Ámfissa)": [["1281-01-01", "Salona"], ["1832-01-01", "Salona (Ámfissa)"]],
-  "Bodonitsa (Mendhenítsa)": [["1281-01-01", "Bodonitsa"], ["1832-01-01", "Bodonitsa (Mendhenítsa)"]]
+  "Bodonitsa (Mendhenítsa)": [["1281-01-01", "Bodonitsa"], ["1832-01-01", "Bodonitsa (Mendhenítsa)"]],
+  // A. Julián, «La conquista del cacicazgo de Higüey y la fundación de Salvaleón de Higüey», Clío 182 (2011), Academia
+  // Dominicana de la Historia (okundu): ikinci Higüey savaşından sonra 1505'te Salvaleón kuruldu, «Higüey» diye de anıldı.
+  // Aynı makale: Xaragua savaşı Eylül 1503 – Şubat 1504. Cacicazgolar bu savaşlarla sona erdi. Yalnız yıl.
+  "Higüey (Taino cacicazgosu)": [["1505-01-01", "Higüey"]],
+  "Jaragua (Taino cacicazgosu)": [["1504-01-01", "Jaragua"]]
 };
