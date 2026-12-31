@@ -2206,7 +2206,7 @@ function _dIsgalAcik(gun) {
   return out;
 }
 function _dIsgalImza(gun) { return _dIsgalAcik(gun).join(","); }
-function _dIsgalParca(i, parca) { return _dGoster && _dIsgalKesik[i] || parca; }
+function _dIsgalParca(i, parca) { return _dIsgalKesik[i] || parca; }
 function _dEnYakinYer(n, hk, gun) {            // n'ye en yakın, o gün hk'nin olan yerleşim (≤ 150 km)
   var l = window.YERLESIMLER || [], kx = 111.32 * Math.cos(n[1] * Math.PI / 180), en = 150, sec = null;
   for (var i = 0; i < l.length; i++) {

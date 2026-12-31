@@ -1131,7 +1131,6 @@ window.__dolguYenile = function () {
   _dolguKayitAl();
   if (window.ACILIS_KUR) return;
   try { dolguGuncelle(suanki); } catch (e) { /* stil hazır değil: sonraki guncelle() çizer */ }
-  try { if (typeof _dYaslaPlanla === "function") _dYaslaPlanla(suanki); } catch (e) { /* D kapalı ya da hazır değil */ }
 };
 // Halkaları henüz inmemiş kayıt ÇİZİLMEZ ve önbelleğe ALINMAZ (dış halkası eksik bir
 // poligonda delik, gövde diye boyanırdı); halkanın dilimi inince kanca yeniden çizer.
@@ -2407,6 +2406,12 @@ function dolguGuncelle(t) {
   try {
     harita.getSource("dolgu").setData({ type: "FeatureCollection", features: fs });
   } catch (e) { /* kaynak henüz kurulmadı — stil geç yüklenebilir */ }
+  // Ham dolgu yazıldı: hatta dayanmış hâli silindi. `guncelle` dışındaki yollarda (dilim ya da yedek
+  // dosya inince) da yeniden dayansın; süren iş varsa sonucunu zaten yazacak.
+  if (typeof _dYaslaPlanla === "function") {
+    if (!_dYaslaIsi) _dYaslaImza = null;
+    setTimeout(function () { try { _dYaslaPlanla(suanki); } catch (e) { /* D hazır değil */ } }, 0);
+  }
   // MOTOR-YAMA-5GUN-B-1118 (Emre, karar 9): "yalnız 1281 öncesi" kapsam kısıtı/rozeti KALKTI —
   // dolgu bütün zamanlar için aynı katmandır; anahtar da rozet de yok (index.html).
 }
