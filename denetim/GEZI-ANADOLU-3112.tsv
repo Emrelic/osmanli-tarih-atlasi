@@ -226,3 +226,16 @@ kibris-venedik	1489-02-26#1	1489-02-26	Kıbrıs'ın Venedik'e geçişi okunurken
 kibris-venedik	1569-05-31#1	1569-05-31	Bozuk cümle: "Bragadin aynı yılın eylülünden önce değil adaya, Magosa'ya ulaştı."	d alanı aynen böyle	metin	kronoloji_venedik_cambrai_1573.js:59
 kibris-venedik	1570-07-02#1	1570-07-02	"Limasol yakınında karaya çıktı" kartı ile 1570-07-02#2 "Limasol'u ele geçirdi" kartı aynı gün aynı olay	İki ayrı kayıt: devletler.js:18133 ve kronoloji_venedik_cambrai_1573.js:69	mükerrer	devletler.js:18133
 kibris-venedik	1570-07-02#2	1570-07-02	"Lefkoşe kuşatması 25 Temmuz'da başladı"; 1570-07-04 kartı "Lefkoşa kuşatması 27 Temmuz'da başladı" diyor	kronoloji_venedik_cambrai_1573.js:71 (25 Temmuz) ile :84 (27 Temmuz) çelişiyor	metin	kronoloji_venedik_cambrai_1573.js:71
+kibris-venedik	1571-08-17#1	1571-08-17	Açıklamada okura kaynak notu: 'TDV, ... idamını emrettiğini yazar (gün vermez)'; başlıkta 'Bragadin', metinde 'Bragadino'	d alanında kaynak/çalışma notu ve iki ayrı yazım	metin	data\kronoloji_venedik_cambrai_1573.js:102
+izmir-haclisi	1402-01-01#1	1402-01-01	Metin 'İzmir kalesini aldı (Aralık 1402)'; o günde İzmir hâlâ Rodos Şövalyeleri boyalı, değişim görünmüyor	Madde t 1402-01-01; İzmir rodos-sovalyeleri bitişi 1402-12-01	hata	data\devletler.js:18315
+cizre-botan	1362-01-01#1	1362-01-01	Cizre ayrı emirlik değil, Celayirli boyalı; madde Cizre emirinin halefini anlatıyor	Cizre 1353-1394 celayirli	şüpheli	data\yerlesimler_ok107.js:55
+cizre-botan	1362-01-01#1	1362-01-01	Kart günü 1 Ocak; metin 'Safer 764 (Kasım-Aralık 1362)'	01-01 yer tutucu gün metinle çelişiyor	metin	data\kronoloji_bosluk1219_c.js:51
+cizre-botan	1468-01-01#1	1468-01-01	'Uzun Hasan Cizre'yi aldı'; haritada o günde Cizre Akkoyunlu görünmüyor (Karakoyunlu)	Cizre karakoyunlu 1431-1469-01-01, akkoyunlu 1469-01-01'den; madde 1468-01-01 (873 yılı 1468 Temmuz'da başlar)	hata	data\yerlesimler_ok107.js:55
+cizre-botan	1508-01-01#1	1508-01-01	Kart günü 1 Ocak; metin 'Mayıs 1508'	01-01 yer tutucu gün metinle çelişiyor	metin	data\kronoloji_bosluk1219_c.js:54
+cizre-botan	1515-01-01#1	1515-01-01	'Cizre bu tarihten itibaren Osmanlı hâkimiyetini tanıdı'; haritada Cizre hâlâ ayrı emirlik boyalı	cizre-botan 1515-09-19'a dek, Osmanlı d: 1515-09-19'dan	hata	data\yerlesimler_ok107.js:56
+cizre-botan	1583-09-26#1	1583-09-26	Kamera z4.7, bütün Anadolu-Suriye; Cizre etiketi yok, olay yeri seçilemiyor	Olay yeri Cizre (37.33, 42.19)	kamera	-
+cizre-botan	1602-12-07#1	1602-12-07	Kamera z4.7, Cizre etiketi yok, olay yeri seçilemiyor	Olay yeri Cizre	kamera	-
+cizre-botan	1616-01-01#1	1616-01-01	Kamera z4.7, Cizre etiketi yok, olay yeri seçilemiyor	Olay yeri Cizre	kamera	-
+cizre-botan	1727-01-01#1	1727-01-01	Kart günü 1 Ocak; metin 'Safer 1140'ta (Ekim 1727)'	01-01 yer tutucu gün metinle çelişiyor	metin	data\kronoloji_bosluk1219_c.js:59
+cizre-botan	1847-07-04#1	1847-07-04	Kamera Ege/İzmir'i gösteriyor; olay Eruh Kalesi'ndeki teslim	odak_yer İstanbul, Girit	kamera	data\devletler.js:18322
+cizre-botan	1847-07-04#1	1847-07-04	'Eruh Kalesi'nde teslim oldu' (4 Temmuz); 30 Haziran kartı 'Osman Paşa'ya teslim oldu', 4 Temmuz'da teslim olan Han Mahmut diyor	Aynı teslim iki ayrı günde (06-30 ve 07-04); künyede üçüncü gün de var (m-027501, 1847-07-29)	mükerrer	data\devletler.js:18322
