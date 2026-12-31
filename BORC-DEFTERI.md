@@ -4393,3 +4393,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-194 (01.01.2027, HAVVA, harita gezisi): Métis 1816-06-19 (Seven Oaks) karesi: ABD boyasından İngiliz toprağına uzanan ince kamanın hangi noktadan geldiği bulunamadı.
 - [ ] B-GEZI-HAVVA-3112-195 (01.01.2027, HAVVA, harita gezisi): m-023483 (Lakota, 1281): metin Yukarı Mississippi diyor, veride tek nokta Devils Lake. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-196 (01.01.2027, HAVVA, harita gezisi): m-023484 (Navaho, 1281): Diné'nin 1281'de Güneybatı'da olduğu tartışmalı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-197 (01.01.2027, HAVVA, harita gezisi): m-009036: savaş yeri "Pânipat yakınında" şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-198 (01.01.2027, HAVVA, harita gezisi): Çampâner (data/yerlesimler_asya.js:906): abi merkezi Baroda 1407'de Gucerât'a geçiyor, Çampâner 1484'e dek Delhi görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-199 (01.01.2027, HAVVA, harita gezisi): m-010411 (Agra, 1504): "kuruldu" mu, yoksa başkent mi yapıldı? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-200 (01.01.2027, HAVVA, harita gezisi): m-025066: Gvalyar, Çunâr ve Gorakhpûr'un aynı gün Bâbür'e geçmesi şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-201 (01.01.2027, HAVVA, harita gezisi): m-200141 (Mültan, 1397/1398): Timurlu fethi veride yok, yılı da şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-202 (01.01.2027, HAVVA, harita gezisi): m-024533 (Seyyidler, 1447): "feragat" ifadesi, 1451'e dek süren Seyyid hükmüyle uyuşmuyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-203 (01.01.2027, HAVVA, harita gezisi): Başlıkta ya da metinde okura görünen iç not: Delhi maddelerinin 017, 019, 020 ve 021 numaralı karelerinde "yer tutucudur", "DİKKAT", "m-009036" yazıyor (satırlar denetim/GEZI-GUNEY-ASYA-HAVVA-3112.tsv'de). Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-204 (01.01.2027, HAVVA, harita gezisi): Rovine (borç 146): Al. Madgearu 2023 okunamadı, ispaim.mapn.ro erişimi engelledi; Petra belgesine cevap verip vermediği bilinmiyor.
