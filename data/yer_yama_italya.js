@@ -281,8 +281,8 @@ window.YER_YAMA_ITALYA = [
   yer_id:"Roma",
   kaynak:"Papalik tevcihi ROMA'da yapildi; metin Ferrara'yi anlatir (ikincil yer tuzagi) — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
-{ dosya:"kronoloji_italya.js", t:"1516-01-01",
-  b:"Ariosto'nun 'Çılgın Orlando'yu yayımlaması",
+{ dosya:"kronoloji_italya_sehir.js", t:"1516-04-22",
+  b:"Ariosto'nun 'Çılgın Orlando'sunun Ferrara'da basılması",
   yer_id:"Ferrara",
   kaynak:"Ilk baski Ferrara'da yapildi — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
@@ -361,8 +361,8 @@ window.YER_YAMA_ITALYA = [
   yer_id:"Viyana",
   kaynak:"Uclu Ittifak VIYANA'da imzalandi; metin Italya'yi anlatir (ikincil yer tuzagi) — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
-{ dosya:"kronoloji_italya.js", t:"1896-03-01",
-  b:"Adwa Savaşı yenilgisi",
+{ dosya:"kronoloji_dogu_afrika.js", t:"1896-03-01",
+  b:"Adva Muharebesi — İtalya'nın yenilgisi ve Etiyopya bağımsızlığının korunması",
   yer_id:"Adua",
   kaynak:"Muharebe Adua'da; TDV habesistan" },
 
@@ -416,8 +416,8 @@ window.YER_YAMA_ITALYA = [
   yer_id:"Antalya",
   kaynak:"TDV antalya" },
 
-{ dosya:"kronoloji_italya.js", t:"1919-09-12",
-  b:"D'Annunzio'nun Fiume'yi işgali",
+{ dosya:"kronoloji_sinir_nokta3.js", t:"1919-09-12",
+  b:"D'Annunzio Fiume'yi aldı — Ronchi yürüyüşü ve Fiume işgalinin başlangıcı",
   eksik_nokta:{ ad:"Fiume (Rijeka)", enlem:45.327, boylam:14.442 },
   kaynak:"Isgal Fiume/Rijeka sehrinde; iki yazim da havuzda arandi, YOK — standart akademik cografi referans + maddenin kendi kaynak alani" },
 

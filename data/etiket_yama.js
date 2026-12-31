@@ -6721,9 +6721,9 @@ window.ETIKET_YAMA = {
     ]
    },
    {
-    "dosya": "kronoloji_italya.js",
+    "dosya": "olaylar_napolyon_italya_1028.js",
     "t": "1402-09-03",
-    "b": "Gian Galeazzo'nun ölümü — genişlemenin durması",
+    "b": "Gian Galeazzo Visconti öldü: Pisa Milano'dan ayrılıp Gabriele Maria Visconti altında bağımsız kaldı",
     "etiket_oneri": [
      "afet-salgin"
     ]

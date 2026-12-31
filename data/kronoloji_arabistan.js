@@ -324,7 +324,7 @@ window.KRONOLOJI_ARABISTAN = [
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"Nizva",
   d:"Ahmed b. Saîd'in imamet makamını resmen ve kalıcı olarak devralmasıyla, bugüne kadar sürecek Bû Saîd hanedanı kuruldu.", ic_not_d:"Gün (10 Haziran) umman künyesinin f: alanından gelir; kaynakta okunmadı (borç). · LAB-3112 d’den taşındı: (site ufkunun ötesine, 2020'lere)",
-  kaynak:"TDV İslâm Ansiklopedisi, «Umman» (https://islamansiklopedisi.org.tr/uman) — umman künyesinin dayanağı; 1749 kuruluşu. Gün 01.01.2027'de TDV'de doğrulanamadı (403).", kapsam_genis:true },
+  kaynak:"bulunamadı", ic_not:"kaynakta bulunamadı; TDV «uman» metni bu bilgiyi (1749 kuruluşu, 10 Haziran günü) taşımıyor (genel koordinatör denetimi 01.01.2027), TDV atfı çıkarıldı; TDV halid-beni-halid okunmadı. Borç: duzelt2_borc.", kapsam_genis:true },
 
 { kimlik:"m-013901","toprak":false,  taraflar:["umman"], t:"1775-01-01", b:"Kerim Han Zend'in Basra kuşatmasında Osmanlı'ya yardım", tur:"ittifak",
   onem:2, dunya:2, kapsam:"dis", etiket:["ittifak","osmanli","konu-diplomasi"],
@@ -448,12 +448,12 @@ window.KRONOLOJI_ARABISTAN = [
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
   
   d:"Kavalalı Mehmed Ali Paşa'nın oğlu İbrâhim Paşa'nın I. Suûdî Devleti'ni yıkan büyük seferi sonrası Suûdî liderleri idam edilince, Mâcid ve Muhammed kardeşler Lahsa'ya girip Osmanlı padişahı adına hutbe okutarak Benî Hâlid emirliğini geçici olarak yeniden kurdu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Lahsâ» (https://islamansiklopedisi.org.tr/lahsa; benihalid künyesinin dayanağı) — Mâcid ve Muhammed kardeşlerin Lahsa'ya girip Osmanlı padişahı adına hutbe okutması bu maddeye dayanır, 01.01.2027'de yeniden okunamadı (403) · TDV `lahsa`: 1818: Kavalalı Mehmed Ali Paşa'nın oğlu İbrâhim Paşa'nın harekâtı; Suudi liderleri idam edildi.", yer_id:"Lahsa" },
+  kaynak:"bulunamadı", ic_not:"kaynakta bulunamadı; TDV «lahsa» metni bu bilgileri (Mâcid ve Muhammed kardeşlerin Lahsa'ya girip hutbe okutması, emirliğin yeniden kurulması) taşımıyor (genel koordinatör denetimi 01.01.2027), TDV atfı çıkarıldı; TDV halid-beni-halid okunmadı. Borç: duzelt2_borc.", yer_id:"Lahsa" },
 
 { taraflar: ["benihalid"], kimlik:"m-015075","toprak":true, yer_id:"Lahsa",  t:"1830-01-01", b:"Mâcid el-Ureyyir'in ölümü — emirlik kesin olarak sona erdi", tur:"son",
   onem:5, dunya:2, kapsam:"ic", etiket:["olum","son","konu-siyasi","konu-kisiler"],
   
   d:"Mâcid el-Ureyyir'in Aklâ savaşında ölmesiyle Lahsa, II. Suûdî Devleti'nin (Necid Emirliği) denetimine geçti ve Benî Hâlid emirliği 160 yıllık varlığının ardından kesin olarak sona erdi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Lahsâ» (https://islamansiklopedisi.org.tr/lahsa; benihalid künyesinin dayanağı) — 1830 Aklâ savaşı ve Mâcid el-Ureyyir'in ölümü; 01.01.2027'de okunamadı (403), TEYİTSİZ (borç)" }
+  kaynak:"bulunamadı", ic_not:"kaynakta bulunamadı; TDV «lahsa» metni bu bilgileri (1830 Aklâ savaşı, Mâcid el-Ureyyir'in ölümü) taşımıyor (genel koordinatör denetimi 01.01.2027), TDV atfı çıkarıldı; TDV halid-beni-halid okunmadı. TEYİTSİZ. Borç: duzelt2_borc." }
 
 ];
