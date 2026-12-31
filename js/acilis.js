@@ -126,7 +126,7 @@
   // beklenirdi; atlama kapısı (HIZ-3012) renkleri söndürürken de "idle" gelir ⇒ perde ÇIPLAK zemine
   // açılıyor, renkler ~2,5 sn sonra, adlar daha da sonra geliyordu. Renk en çok RENK_TAVAN,
   // renkten sonra çizgi/yaslama/zemin en çok TAM_TAVAN beklenir; dolunca perde yine kalkar.
-  var DILIM_TAVAN = 2500, RENK_TAVAN = 3000, TAM_TAVAN = 1500;
+  var DILIM_TAVAN = 2500, RENK_TAVAN = 3000, TAM_TAVAN = 300;
   function tamamlaninca() {
     var bas = performance.now(), renk = 0;
     (function bak() {
