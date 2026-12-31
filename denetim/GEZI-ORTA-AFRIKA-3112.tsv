@@ -6,3 +6,7 @@ S-5	vaday	1635-01-01#1	kuşku	Kuruluş gününde Vaday kuzeyde Ennedi ve Ouniang
 S-5	vaday	1790-01-01#1	kuşku	Madde metni "Darfur'a bağlı Vaday 1790'larda bağımsızlaştı" diyor; harita 1635'ten beri bağımsız Vaday gösteriyor ve 1681 maddesi Darfur vergisinin o yıl kesildiğini söylüyor (madde-harita ve maddeler arası tutarsızlık).
 S-5	vaday	1805-01-01#1	kamera	Sâbûn'un tahta çıkışında kamera z3.8 ile bütün Kuzeydoğu Afrika ve Arabistan'ı gösteriyor; Vaday küçük bir leke, öteki Vaday maddeleri z5-6.6.
 S-5	vaday	1835-01-01#1	kuşku	Madde Kukava'nın alınmasını ve Bagirmi'nin hâkimiyete girmesini anlatıyor; 1835-01-01 haritasında Bagirmi tâbilik işareti olmadan bağımsız boyalı (Kukava seferi 1835 tahta çıkışından sonraki yıllara ait olabilir).
+S-6	vaday	1893-01-01#1	kamera	Kamera z3.7 (25.24D, 20.86K) ile bütün Kuzeydoğu Afrika ve Akdeniz'i gösteriyor; Vaday ekranın altında küçük bir leke, Ebîşe okunmuyor.
+S-6	vaday	1901-01-01#1	kuşku	Madde "Fransızlar 1901'de Bagirmi'yi işgal etti" diyor; harita Bagirmi'yi 1897'den beri doğrudan Fransa boyalı gösteriyor (veri: Massenya/Mongo/Am Timan bagirmi t 1897-01-01), 1901'de değişim yok; 1897 himayesi de tâbilik yerine doğrudan boya.
+S-6	vaday	1909-06-02#1	kamera	Ebîşe'nin alınışı maddesinde kamera 19K 22D (Libya-Çad sınırı çölü) üstünde; ODAK KAMERASI kurulamamış, Abeşe ekranın en altında / dışında (HAM kare).
+S-6	vaday	1909-06-02#1	kuşku	Veride Iriba 1909-06-02..1913 beyanlı __BOSLUK__; haritada Iriba noktası Dârfûr poligonuyla boyalı görünüyor (beyanlı boşluk komşu boyaya emilmiş; HAM kare).
