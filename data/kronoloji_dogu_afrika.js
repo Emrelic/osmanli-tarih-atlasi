@@ -140,7 +140,7 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Bağımsızlık iddiasını sürdüren Hakkuddin, Habeş kralıyla giriştiği savaşta yenildi ve öldürüldü. Evfât'ın bağımsızlık denemesi böylece kapandı; hânedan bir nesil daha direnecek ama merkezini koruyamayacaktır.",
   kaynak:"TDV `evfat`: \"Ancak Hakkuddin 1386 yılında Habeş kralıyla giriştiği savaşta yenildi ve öldürüldü\"" },
 
-{ kimlik:"m-009022","toprak":true,  taraflar:["evfat"], t:"1397-01-01", b:"Dehlek adasının Habeşistan'a bağlanması", tur:"toprak", onem:3, dunya:2, kapsam:"dis", 
+{ kimlik:"m-009022",taraflar:["evfat"], t:"1397-01-01", b:"Dehlek adasının Habeşistan'a bağlanması", tur:"toprak", onem:3, dunya:2, kapsam:"dis", 
   etiket:["toprak-kayip","ticaret","konu-askeri","konu-ekonomi"],
   d:"İbn Mismâr yönetimindeki Dehlek adası 1397'den sonra Habeşistan'a bağlandı. Kızıldeniz'in Afrika yakasındaki en eski müslüman yerleşimlerinden biri olan takımada böylece hıristiyan krallığın denetimine girdi.", ic_not_d:"Dehlek atlasta yerleşim noktası olarak KAYITLI DEĞİL — yer_id boş bırakıldı.",
   kaynak:"TDV `etiyopya`: \"1397'den sonra İbn Mismâr yönetimindeki Dehlek adası da Habeşistan'a bağlanmış\"", yer_id:"Dahlak" },
@@ -819,7 +819,7 @@ window.KRONOLOJI_DOGU_AFRIKA = [
 
 { kimlik:"m-011512","toprak":false,  taraflar:["svahili-sehirleri"], t:"1570-01-01", b:"Mombasa'da Mandhry Camii'nin yapımı", tur:"mimari", onem:3, dunya:1, kapsam:"ic", yer_id:"Mombasa",
   etiket:["mimari","din","imar","konu-din","konu-imar"],
-  d:"1570'te yaptırılan Mandhry Camii, Mombasa'daki tarihî eserlerin en eskisidir. Portekiz işgali altında bile şehrin müslüman hayatının sürdüğünün somut kanıtıdır.",
+  d:"1570’te yaptırılan Mandhry Camii, Mombasa’daki tarihî eserlerin en eskisidir. Portekiz baskısının arttığı bir dönemde şehrin müslüman hayatının sürdüğünü gösterir.",
   kaynak:"TDV `mombasa`: \"Mombasa'daki tarihî eserlerin en eskisi 1570'te yaptırılan Mandhry Camii'dir\"" },
 
 { kimlik:"m-011748","toprak":true,  taraflar:["svahili-sehirleri"], t:"1585-01-01", b:"Emîr Ali Bey'in ilk Doğu Afrika seferi — Makdişu'dan Mombasa'ya sahil şehirlerinin Osmanlı'ya bağlanması", tur:"deniz", onem:5, dunya:3, kapsam:"dis", yer_id:"Mogadişu",
@@ -877,10 +877,10 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"1650'de Maskat'ı Portekizlilerin elinden alan Ummanlı Ya'rubî hânedanı Mombasalılar için bir ümit kaynağı oldu; Mombasalılar yardım istemek üzere Umman'a bir heyet yolladılar. Umman, 1652-1688 ve 1696-1698 yıllarında Doğu Afrika sahilini kurtarmak için savaşlar yapacaktır.",
   kaynak:"TDV `mombasa`: \"1650'de Maskat'ı Portekizliler'in elinden alan Umanlı Ya'rubî hânedanı Mombasalılar için bir ümit kaynağı oldu\" · TDV `kilve`: \"Ya'rubî hânedanı 1652-1688 ve 1696-1698 yılları arasında Doğu Afrika sahilini Portekizliler'den kurtarmak için savaşlar yaptı\"" },
 
-{ taraflar: ["portekiz", "umman"], kimlik:"m-013045","toprak":true,  t:"1698-12-13", b:"Fort Jesus'un düşüşü — Portekiz çağının sonu, Svahili kıyısının Umman nüfuzuna girmesi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Mombasa",
+{ taraflar: ["portekiz","umman","umman-zengibar","svahili-sehirleri"], kimlik:"m-013045","toprak":true,  t:"1698-12-13", b:"Fort Jesus'un düşüşü — Portekiz çağının sonu, Svahili kıyısının Umman nüfuzuna girmesi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Mombasa",
   etiket:["askeri","toprak","konu-askeri"],
-  d:"Umman Sultanı Seyf b. Sultân'ın saldırısıyla Mombasa'daki Fort Jesus düştü ve şehir devletlerinden Mozambik hariç tamamı ele geçirildi; Makdişu da Ummanlılara geçti. İki asırlık Portekiz hâkimiyeti sona erdi ve kıyı Umman nüfuzuna girdi — Svahili şehir devletlerinin müstakil siyasî varlığı da bu tarihte kapanır.",
-  kaynak:"TDV `kilve`: \"Sultan, 1698'de yaptığı saldırı ile şehir devletlerinden Mozambik hariç tamamını ele geçirdi\" · TDV `makdisu`: \"1698 yılında Uman Sultanı Seyf b. Sultân, Mombasa’yı Portekizliler’den alınca Makdişu ve diğer Somali sahil şehirleri de Umanlılar’ın eline geçti.\" · gün data/devletler.js `svahili-sehirleri` künyesinden devralındı" },
+  d:"Yaklaşık üç yıllık kuşatmanın ardından Umman kuvvetleri Mombasa’daki Fort Jesus’u aldı. Mozambik dışındaki şehir devletleri Portekiz’in elinden çıktı; Makdişu da kısa süre Ummanlıların eline geçti. İki asırlık Portekiz hâkimiyeti sona erdi ve kıyı Umman nüfuzuna girdi.",
+  kaynak:"TDV `kilve`: \"Sultan, 1698'de yaptığı saldırı ile şehir devletlerinden Mozambik hariç tamamını ele geçirdi\" · TDV `makdisu`: \"1698 yılında Uman Sultanı Seyf b. Sultân, Mombasa’yı Portekizliler’den alınca Makdişu ve diğer Somali sahil şehirleri de Umanlılar’ın eline geçti.\" · gün data/devletler.js `svahili-sehirleri` künyesinden devralındı · Randall L. Pouwels, Horn and Crescent (Cambridge 1987) · C. R. Boxer & Carlos de Azevedo, Fort Jesus and the Portuguese in Mombasa 1593-1729 (London 1960) s.59, 71, 74, 77, 81 (archive.org, 20.11.2026 okundu)", bolge_onem:3, ic_not_k:"LAB19 (20 Kasım 2026): gün Boxer & Azevedo (1960) s.71: «The date given by Braz Fialho, 13 December 1698, is in all likelihood correct, particularly since it is confirmed by at least one independent Portuguese source and by an old Arab ballad»; dipnot: Francisco de Sousa, Oriente Conquistado II s.330 «aos 13 de Dezembro de 1698, dia da gloriosa Santa Luzia». Kuşatma 13 Mart 1696 – 13 Aralık 1698 (s.59). Kaleyi alanlar metinde «the Arabs» / «less than 500 Mascatis and Swahili from Pate» (s.70) diye geçer; «Seyf b. Sultan» atfı bu okumada doğrulanmadı ve kisiler alanından ÇIKARILDI. Umman üstünlüğü düşüşten sonra «largely nominal» (s.74): 1710'da Kilwa, Zanzibar ve Mombasa'da 50'şer, Pemba'da 30 kişilik garnizon. Sonraki: Umman garnizonu 13 Mart 1728'de çıktı, kale 16 Mart'ta Portekiz'e devredildi (s.77); Portekiz komutanı Ekim 1729'da teslim oldu, 26 Kasım 1729'da ayrıldı (s.81). Kilindoni/Lindi/Mikindani için gün YOK (BORÇ). Pouwels sayfası bu oturumda açılmadı.", ic_not_ikiz:"AFRIKA-3112 birleştirme: umman-zengibar künyesindeki 1698-12-13 «Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı (dayanak sayılmadı): yıl künyeden: TDV «Zengibar»: Portekiz işgalinin sonu 1698 [yalnız yıl teyitli; gün teyitsiz] ic_not_b: eski b: Umman kuvvetleri Doğu Afrika kıyısını Portekiz'den aldı (bkz. [[svahili-sehirleri]]) Birleşen kaydın önceki günü 1698-01-01 idi; gün bu maddenin kendi kaynağıyla 1698-12-13 yapıldı. · AFRIKA2-0101 birleştirme: m-013044, m-025960, m-025963." },
 
 // ══════════════════════════════════════════════════════════════════
 // V. MAKDİŞU SULTANLIĞI (1281-1500) ve SOMALİ SULTANLIKLARI (1500-1923)
@@ -1066,10 +1066,6 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Menelik'in güney seferlerinde Vollayta Krallığı ağır bir savaşın ardından ilhak edildi ve kralı Tona Gaga esir alındı. Adva zaferinden iki yıl önce yapılan bu güney genişlemesi, Etiyopya'nın bugünkü sınırlarının büyük kısmını çizen hareketin parçasıdır.",
   kaynak:"TDV'de MÜSTAKİL MADDE YOK · dayanak: Bahru Zewde, A History of Modern Ethiopia 1855-1974 (Menelik'in güney fetihleri bölümü; eser TDV `harar` maddesinin bibliyografyasında da anılıyor)", ic_not_kaynak:"data/devletler.js `vollayta-kralligi` künyesi (t: 1894-01-17)", ic_not_ikiz:"AFRIKA-3112 birleştirme: vollayta-kralligi künyesindeki 1894-01-17 «Ras Wolde Giyorgis komutasındaki Habeş ordusu Kral Tona'yı yenip krallığı ilhak etti» kaydı aynı olaydı, buraya alındı. sayısal/özel ad taşıyan ek bilgi yalnız Vikipedi, Britannica, basın ya da kaynaksız; metne alınmadı: Habeş ordusunun komutanının Ras Wolde Giyorgis olduğu (kaynaksız)." },
 
-{ taraflar: ["sidamo-kralliklari", "habesistan"], kimlik:"m-016534","toprak":true,  t:"1897-01-01", b:"Sidamo krallıklarının Etiyopya'ya katılması", tur:"toprak", onem:5, dunya:2, kapsam:"dis", yer_id:"Yirgalem (Sidamo)",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Menelik'in güney seferleri sırasında Sidamo bölgesindeki krallıklar Etiyopya'ya katıldı. Bu genişleme, imparatorluğun nüfusunu ve tarım kaynaklarını iki katına çıkardı ve Adva'da Avrupa'ya direnecek malî gücü sağladı.",
-  kaynak:"TDV'de MÜSTAKİL MADDE YOK · dayanak: Bahru Zewde, A History of Modern Ethiopia 1855-1974", ic_not_kaynak:"data/devletler.js `sidamo-kralliklari` künyesi (t: 1897-01-01)" },
 
 { kimlik:"m-945105","toprak":true, taraflar:["habesistan","italya"], t:"1935-11-08", b:"İtalyan kuvvetleri Mekele'ye ulaştı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Mekelle",
   etiket:["askeri","konu-askeri"],
