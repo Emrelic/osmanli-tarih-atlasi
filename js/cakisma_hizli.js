@@ -164,6 +164,10 @@
     };
   }
 
+  // Ekrandaki günün düzeltmesi hesaplanıyor mu? (d_katman: bitince gövdeler yeniden yazılacak)
+  window.cakismaSurer = function () {
+    return !!isci && !(sonIstenen in SONUC) && !!(zaman || kosan);
+  };
   window.cakismaGider = function (fs) {
     if (!window.polygonClipping || !fs || fs.length < 2) return esGider(fs);
     var a = anahtarKur(fs);
