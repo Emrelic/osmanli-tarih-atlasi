@@ -250,7 +250,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
 
 
 
-{ taraflar: ["osmanli"], kimlik:"m-009116","toprak":true,  t:"1402-08-20",
+{ taraflar: ["osmanli", "fetret-suleyman"], kimlik:"m-009116","toprak":true,  t:"1402-08-20",
   kesinlik:"gun",
   hassasiyet:"gun",
   k:"siyasi",
@@ -260,15 +260,15 @@ window.OLAYLAR_LAB19_2S_P1 = [
   bolge_onem:3,
   kapsam:"ic",
   yer_id:"Gelibolu",
-  odak_yer:["Gelibolu"],
-  yer:"Gelibolu",
-  b:"Emîr Süleyman Ankara yenilgisinden sonra Bursa'dan Gelibolu'ya geçti",
+  odak_yer:["Gelibolu", "Edirne", "Ahtapolu (Ahtopol)", "Alasonya (Elassona)", "Aydos (Aytos)", "Babaeski", "Bolayır", "Burgaz (Burgas)", "Debre (Dibra)", "Demirköy", "Dereköy (Kırklareli)", "Dimetoka", "Doyran", "Drama", "Dömeke", "Elhova (Elhovo)", "Eski Zağra (Stara Zagora)", "Ferecik (Feres)", "Filibe", "Filorina (Florina)", "Gabrovo", "Gelibolu yarımadası güneyi (Kilitbahir yöresi)", "Gevgili (Gevgelija)", "Golos (Volos)", "Görice (Korçë)", "Gümülcine", "Hasköy (Haskovo)", "Havsa", "Kalabaka (Kalambaka)", "Karaferye (Veria)", "Kardiçe (Karditsa)", "Karpuzlu (Yenikarpuzlu)", "Kavala", "Kesriye (Kastoria)", "Keşan", "Klokotnitsa", "Kofçaz", "Kozluca", "Kumanova", "Köprülü (Veles)", "Köstendil", "Küfkaynapınarı (Azatlı)", "Kılkış (Avrathisar)", "Kırklareli", "Lalapaşa", "Lanzaka (Lagkadas)", "Lofça (Loveč)", "Lüleburgaz", "Malak Dervent (Lalkovo)", "Malkara", "Malko Tırnova", "Manastır", "Maydos (Eceabat)", "Meriç (İpsala kuzeyi)", "Mustafapaşa (Svilengrad)", "Nevrokop (Gotse Delçev)", "Niğbolu", "Niş", "Ohri", "Orestiada (Kumçiftliği)", "Petriç", "Pharsalus (Tesalya)", "Plevne", "Praviște (Eleftheroupoli)", "Preslav", "Prevadi (Provadia)", "Rahova (Oryahovo)", "Rezve (Rezovo)", "Rusçuk", "Saroz kuzey kıyısı", "Selanik", "Serez", "Sofulu (Soufli)", "Sofya", "Stérna", "Tekirdağ", "Távri", "Tırhala", "Tırnova", "Uluköy (Akçadam)", "Umur Fakih (Fakia)", "Ustrumca (Strumica)", "Varna", "Vidin", "Vize", "Vodina (Edessa)", "Yanbolu (Yambol)", "Yenice-i Vardar", "Yenişehir (Larissa)", "Ziştovi (Svishtov)", "Çimpe", "Çirmen", "Çorlu", "Üsküp", "İhtiman", "İpsala", "İskeçe", "İslimye (Sliven)", "İzdin (Lamia)", "İğneada", "İştip (Štip)", "Şarköy", "Şehirköy (Pirot)", "Şumnu", "Pirlepe (Prilep, Makedonya)"],
+  yer:"Gelibolu, Edirne, Rumeli",
+  b:"Emîr Süleyman Gelibolu'ya geçti; Rumeli onun yönetimine girdi",
   gun:"20 Ağustos 1402",
   etiket:["siyaset","hanedan","konu-siyasi","konu-kisiler"],
   kisiler:"Emîr Süleyman Çelebi",
   d:"Ankara Savaşı'nın ardından Timur'un torunu Muhammed Sultan'ın kendisini yakalamak istediğini duyan Süleyman Çelebi, kardeşi Kasım, kız kardeşi Fatma ve hazineden alabildiklerini yanına alarak Bursa'dan ayrılıp Gelibolu'ya geçti. Balkanlardaki gelişmeler yüzünden 1404 başına kadar Anadolu'ya dönemedi; Rumeli'deki Osmanlı toprakları onun payı olarak kaldı. Devlet hazinesini ve arşivini Rumeli'ye taşıyan Süleyman, Edirne'de hükümdarlığını ilân etti; böylece Osmanlı ağırlık merkezi bir süre Balkanlar'a kaydı.",
-  ic_not_d:"TDV miladî günü verir, takvim türünü belirtmez; çeviri yapılmadı. Rumeli yerleşimlerinin suleyman-celebi dilimi f'si kayıtlarda 1402-07-28 (Ankara günü) yazılıdır; bu madde 08-20'dir — dilim ucu yerleşim ucunda (UMIT) düzeltilecektir.",
-  kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»" },
+  ic_not_d:"TDV miladî günü verir, takvim türünü belirtmez; çeviri yapılmadı. Rumeli yerleşimlerinin dilimleri ve künye 28 Temmuz'dan 20 Ağustos 1402'ye alındı. BALKAN-HARITA2-0101",
+  kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»", "ic_not_ikiz":"IKIZ-BALKAN-HARITA2-0101: kronoloji_cok_ince_avrupa_amerika.js 1402-08-20 «Emîr Süleyman Anadolu'yu terk edip Gelibolu'ya geçti, Rumeli'ye yerleşti» (m-009115) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV: suleyman-celebi-emir (SÜLEYMAN ÇELEBİ, Emîr) — gövdede: «20 Ağustos 1402'de Anadolu topraklarını terkedip Gelibolu'ya ulaştı» · IKIZ-BALKAN-HARITA2-0101: devletler.js 1402-07-28 «Ankara Savaşı sonrası Rumeli'nin fiilî hükümdarı oldu (20 Ağustos 1402'de Gelibolu'ya geçti)» (m-024299) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, «Süleyman Çelebi, Emîr» (suleyman-celebi-emir): «20 Ağustos 1402'de Anadolu topraklarını terkedip Gelibolu'ya ulaştı» (alıntı m-009115 kaydından)" },
 // =====================================================================
 // OLAYLAR_LAB19_2S_P3 — LAB19 Değişmez 2s kapsam borcu, parti 3
 // (denetim/LAB19-2s-acik-157.txt satır 53-78) · 21 Kasım 2026 · alt ajan (Sonnet)

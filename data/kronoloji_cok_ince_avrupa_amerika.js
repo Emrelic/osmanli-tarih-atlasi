@@ -332,12 +332,6 @@ window.KRONOLOJI_COK_INCE_AVRUPA_AMERIKA = [
     taraflar:["dubrovnik"], etiket:["konu-siyasi","konu-ekonomi"] },
 
   // ── fetret-suleyman · Emîr Süleyman Çelebi Saltanatı (Rumeli) ──
-  { kimlik:"m-009115","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1402-08-20", k:"siyasi",tur:"siyasi", b:"Emîr Süleyman Anadolu'yu terk edip Gelibolu'ya geçti, Rumeli'ye yerleşti",
-    gun:"20 Ağustos 1402", yer:"Gelibolu", kisiler:"Emîr Süleyman Çelebi",
-    d:"Ankara Savaşı'ndan sonra Bursa'ya giden Süleyman Çelebi, Timur'un torunu Muhammed Sultan'ın kendisini yakalamak üzere harekete geçtiğini duyunca kardeşleri Kasım ve Fatma ile hazineden alabildiklerini yanına alarak Anadolu'dan ayrıldı ve Gelibolu'ya ulaştı. Rumeli'deki hâkimiyeti bu geçişle başladı.",
-    kaynak:"TDV: suleyman-celebi-emir (SÜLEYMAN ÇELEBİ, Emîr) — gövdede: «20 Ağustos 1402'de Anadolu topraklarını terkedip Gelibolu'ya ulaştı»",
-    yer_id:"Gelibolu",
-    taraflar:["fetret-suleyman"], etiket:["konu-siyasi"] },
 
   // ── fetret-musa · Mûsâ Çelebi Saltanatı (Rumeli) ──
   { kimlik:"m-009257","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1412-01-01", k:"askeri",tur:"askeri", b:"Mûsâ Çelebi İnceğiz'de Çelebi Mehmed'i geri püskürttü",

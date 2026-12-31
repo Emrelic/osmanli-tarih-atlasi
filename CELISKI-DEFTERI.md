@@ -3081,3 +3081,6 @@ TDV resmo: 6 Şevval 1056 / 15 Kasım 1646 · Setton 1991 s. 141: şehir 20 Ekim
 
 ## Ç-YANYA-1411 — Esau'nun ölümü ve Tocco'nun başa geçişi (1 Ocak 2027, BALKAN-HARITA2-0101)
 Osswald 2018 s. 25, 55-56: Esau 6 Şubat 1411'de öldü, Tocco 1 Nisan 1411'de despot oldu · TDV yanya: Şubat 1411 · Miller 1908: 1408. KARAR: Osswald (tek kaynak, beyanlı). DURUM: KAPALI.
+
+## Ç-SULEYMAN-1402 — Süleyman Çelebi'nin Rumeli hâkimiyeti hangi gün başladı (1 Ocak 2027, BALKAN-HARITA2-0101)
+Eski kayıt: 28 Temmuz 1402 (Ankara Savaşı günü, devralma) · TDV suleyman-celebi-emir: 20 Ağustos 1402'de Gelibolu'ya ulaştı. KARAR: 20 Ağustos 1402. DURUM: KAPALI.

@@ -2365,11 +2365,10 @@ window.DEVLETLER = [
 //  Mehmed Çelebi için TDV'de ayrı madde yok, fetret-devri ve ankara-savasi maddeleri esas alındı)
 
 { id:"fetret-suleyman", ad:"Emîr Süleyman Çelebi Saltanatı (Rumeli)", tur:"sehzadelik", bolge:"balkanlar",
-  f:"1402-07-28", t:"1411-02-17", baskent:"Edirne", harita:"suleyman-celebi",
+  f:"1402-08-20", t:"1411-02-17", baskent:"Edirne", harita:"suleyman-celebi",
   ozet:"Yıldırım Bayezid'in Ankara'da esir düşmesinin ardından Rumeli'de saltanatını ilan eden en büyük şehzade; kardeşi Musa Çelebi'ye yenilip öldürüldü.",
   kaynak:"emir-suleyman",
   kronoloji:[
-    { kimlik:"m-024299", odak_yer:["Ankara","Edirne"], t:"1402-07-28", tur:"kurulus", b:"Ankara Savaşı sonrası Rumeli'nin fiilî hükümdarı oldu (20 Ağustos 1402'de Gelibolu'ya geçti)", kaynak:"TDV İslâm Ansiklopedisi, «Süleyman Çelebi, Emîr» (suleyman-celebi-emir): «20 Ağustos 1402'de Anadolu topraklarını terkedip Gelibolu'ya ulaştı» (alıntı m-009115 kaydından)",ic_not_liste3112:"eski kaynak: bulunamadı (19.12.2026: EB1911, Hrvatska enciklopedija ve W. Miller'ın kitaplarında arandı)." },
     { kimlik:"m-024312", odak_yer:["İzmir"], t:"1402-12-02", tur:"siyaset", b:"Timur, İzmir kuşatması sırasında (2 Aralık 1402-5 Ocak 1403) Süleyman'a Boğaz'ın karşı yakasındaki toprakları kapsayan hâkimiyet yarlığı verdi.", kaynak:"TDV «Süleyman Çelebi, Emîr» ve «Mehmed I» (depodaki önbellek metni): «İzmir kuşatması esnasında (6 Cemâziyelevvel - 10 Cemâziyelâhir 805 / 2 Aralık 1402 - 5 Ocak 1403) Timur … bir yarlık verdi»", gun:"2 Aralık 1402 - 5 Ocak 1403 arası", ic_not_t:"Aralığın ilk günü; m-024309 ile aynı gün. Eski t 1403-01-01. BALKAN-HARITA2-0101" },
     { kimlik:"m-024320", odak_yer:["Venedik"], t:"1403-06-01", tur:"antlasma", b:"Süleyman, Timur'un Rumeli'ye geçişini önlemek için Venedik ve Cenevizlilerle anlaştı.", kaynak:"TDV İslâm Ansiklopedisi, 'Fetret Devri', https://islamansiklopedisi.org.tr/fetret-devri (Haziran 1403)" }
   ]
