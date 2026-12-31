@@ -571,7 +571,7 @@ window.KRONOLOJI_OZBEK = [
   etiket:["askeri","son","toprak-kayip","hokand","konu-askeri","konu-siyasi"],
   yer_id:"Hokand",
   d:"Rusya, isyanların ardından Hokand'ı doğrudan ilhak edip Fergana vilayeti olarak Türkistan genel valiliğine bağladı; Buhara ve Hîve'den farklı olarak Hokand'ın nominal bağımsızlığı bile ortadan kalktı — üç Özbek hanlığından ilk sona eren oldu. İlhak emrini Çar II. Aleksandr, tahta çıkışının yıldönümünde imzaladı.", ic_not_d:"`dunya` değeri kronoloji_rusya.js'teki aynı olayla BİREBİR aynıdır.",
-  kaynak:"TDV, madde: hokand-hanligi + kronoloji_rusya.js ile çapraz doğrulandı · Eugene Schuyler, Turkistan, cilt II (1876): \"On the anniversary of his accession (March 2) the Emperor signed an order for the annexation of Khokand ... the district of Ferghana (its ancient name). It was placed under the rule of General Scobelef.\"; EB1911 'Khokand': \"in February 1876, by the capture of Andijan and Khokand and the annexation of the Khokand khanate to Russia\""},
+  kaynak:"TDV, madde: hokand-hanligi + kronoloji_rusya.js ile çapraz doğrulandı · Eugene Schuyler, Turkistan, cilt II (1876): \"On the anniversary of his accession (March 2) the Emperor signed an order for the annexation of Khokand ... the district of Ferghana (its ancient name). It was placed under the rule of General Scobelef.\"; EB1911 'Khokand': \"in February 1876, by the capture of Andijan and Khokand and the annexation of the Khokand khanate to Russia\"", ic_not_ikiz:"IKIZ-3112: kronoloji_rusya.js 1876-03-02 «Kokand Hanlığı ilhak edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Riasanovsky & Steinberg, A History of Russia"},
 
 // ══════════════ OSMANLI İLE TEMAS — ERKEN DÖNEM ══════════════
 

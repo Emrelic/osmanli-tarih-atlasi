@@ -36,7 +36,7 @@ window.EKOKUMA_ABD_RUSYA_1214 = [
 
 { id:"sebep-sonuc-molotov-ribbentrop-gizli-protokol-metni-1939", tur:"sebep-sonuc",
   baslik:"Gizli protokolün metni: Finlandiya, Baltık, Polonya ve Besarabya nasıl bölüştürüldü?",
-  olay:["1939-08-23|Molotov-Ribbentrop Paktı imzalandı"],
+  olay:["1939-08-23|Molotov-Ribbentrop Paktı ve gizli protokol: Doğu Avrupa nüfuz alanlarına bölündü"],
   kisa:"Saldırmazlık paktıyla aynı gün imzalanan gizli ek protokol, Doğu Avrupa'da nüfuz bölgelerini dört maddede çizdi; metin ABD'nin yayımladığı Alman arşivi belgelerindendir.",
   metin:"Protokolün 1. maddesi, ‘Baltık Devletleri’ olarak Finlandiya, Estonya, Letonya ve Litvanya'yı sayar; yeniden düzenleme olursa Litvanya'nın kuzey sınırı Almanya ile SSCB arasındaki nüfuz hattı olacaktı ve Litvanya'nın Vilna üzerindeki ilgisi tanınıyordu. 2. madde Polonya için ‘yaklaşık olarak Narew, Vistül ve San nehirleri hattını’ verir; bağımsız bir Polonya'nın sürüp sürmeyeceği ‘ileri siyasi gelişmelere’ bırakılır. 3. maddede Sovyet tarafı Besarabya'ya ilgisini belirtir, Alman tarafı bölgede ‘tam siyasi ilgisizlik’ bildirir. Protokol ‘kesin gizli’ tutulacaktı. İmzalar Ribbentrop ve Molotov, yer Moskova.",
   kesinlik:"kesin",
@@ -55,7 +55,7 @@ window.EKOKUMA_ABD_RUSYA_1214 = [
 
 { id:"savas-hikayesi-17-eylul-1939-gece-stalin-schulenburg", tur:"savas-hikayesi",
   baslik:"17 Eylül 1939, gece saat 2: Stalin Alman elçisine saldırı saatini böyle bildirdi",
-  olay:["1939-09-17|Kızıl Ordu Polonya'nın doğusuna girdi"],
+  olay:["1939-09-17|Kızıl Ordu Polonya'ya girdi; Lvov, Brest-Litovsk, Grodno, Pinsk, Rivne dahil doğu Polonya Sovyet denetimine geçti"],
   kisa:"Alman büyükelçisi Schulenburg'un telgrafına göre Stalin onu gece 2'de kabul etti ve Kızıl Ordu'nun sabah 6'da ‘Polotsk'tan Kameniets-Podolski'ye kadar bütün hat boyunca’ sınırı geçeceğini söyledi.",
   metin:"Schulenburg'un ‘çok acele’ telgrafına göre Stalin onu Molotov ve Voroşilov'un yanında gece 2'de kabul etti. Kızıl Ordu sabah 6'da sınırı Polotsk'tan Kameniets-Podolski'ye bütün hat boyunca geçecekti; kazaları önlemek için Stalin, Alman uçaklarının o gün Beyaztok-Brest-Litovsk-Lviv hattının doğusuna uçmamasını istedi, Sovyet uçakları Lviv'in doğusunu bombalayacaktı. Stalin, o gece Polonya büyükelçisine verilecek ve gün içinde bütün misyonlara iletilecek gerekçe notunu da okudu; Schulenburg'a göre taslaktaki üç nokta Almanlar için kabul edilemezdi ve Stalin metni buna göre değiştirdi.",
   kesinlik:"kesin",
@@ -65,7 +65,7 @@ window.EKOKUMA_ABD_RUSYA_1214 = [
 
 { id:"sebep-sonuc-17-eylul-1939-turkiye-yardim-pakti-teklifi", tur:"sebep-sonuc",
   baslik:"Polonya işgali günü Moskova'nın masasında Türk teklifi: ‘Türkiye'yi Fransa'dan çekecek kanca’",
-  olay:["1939-09-17|Kızıl Ordu Polonya'nın doğusuna girdi"],
+  olay:["1939-09-17|Kızıl Ordu Polonya'ya girdi; Lvov, Brest-Litovsk, Grodno, Pinsk, Rivne dahil doğu Polonya Sovyet denetimine geçti"],
   kisa:"Aynı gün Stalin, Türkiye'nin Boğazları ve Balkanları kapsayan bir yardım paktı önerdiğini Alman elçiye anlattı; Voroşilov paktı Türkiye'yi Fransa'dan koparacak bir ‘kanca’ olarak niteledi.",
   metin:"Schulenburg'un 17 Eylül 1939 tarihli ikinci telgrafına göre Stalin, Türk hükûmetinin Sovyet hükûmetine Boğazlar ve Balkanlar'ı kapsayan bir karşılıklı yardım paktı önerdiğini söyledi. Türkiye, Sovyetlere yardım ederken İngiltere ve Fransa'ya yönelik eylemlerle yükümlü olmayacağı bir kayıt istiyordu. Sovyet hükûmeti öneriden ‘pek memnun’ değildi; karşılık olarak Sovyetlerin Almanya'ya yönelik eylemlerle bağlı olmaması şartını düşünüyordu. Stalin, uygun biçimde bir pakt yapılırsa Türkiye'nin tarafsız kalacağı için bunu çok yararlı saydığını belli etti; Voroşilov paktın Türkiye'yi Fransa'dan çekecek bir ‘kanca’ olacağını ekledi. Schulenburg Berlin'den talimat istedi.",
   kesinlik:"kesin",
@@ -97,7 +97,7 @@ window.EKOKUMA_ABD_RUSYA_1214 = [
 
 { id:"sebep-sonuc-yalta-japonya-anlasmasi-8-agustos-1945", tur:"sebep-sonuc",
   baslik:"8 Ağustos 1945'in Yalta'da yazılmış şartları: Sahalin, Kuriller, Port Arthur",
-  olay:["1945-08-08|SSCB Japonya'ya savaş ilan etti, Mançurya harekâtı başladı"],
+  olay:["1945-08-08|Sovyetler Birliği Japonya'ya savaş ilan etti"],
   kisa:"Yalta'daki ‘Japonya'ya ilişkin anlaşma’, Almanya'nın teslimi üzerinden iki üç ay sonra savaşa girme karşılığında Sovyetlere Güney Sahalin, Kuril Adaları ve Mançurya'da imtiyazlar vaat etti.",
   metin:"Yalta'da Stalin, Roosevelt ve Churchill'in imzaladığı metne göre SSCB, Almanya teslim olduktan ‘iki ya da üç ay sonra’ Müttefikler yanında Japonya'ya savaş açacaktı. Karşılığında Dış Moğolistan'ın statükosu korunacak; 1904 saldırısıyla ihlal edilen eski Rus hakları geri verilecek: Güney Sahalin ve bitişik adalar iade edilecek, Dairen uluslararasılaştırılacak, Port Arthur Sovyet deniz üssü olarak kiralanacak, Mançurya demiryolları ortak Sovyet-Çin şirketiyle işletilecek, Kuril Adaları Sovyetlere verilecekti. Metin, Dış Moğolistan ve limanlarla ilgili hükümlerin Çan Kay-şek'in onayını gerektirdiğini ve Roosevelt'in bunun için önlem alacağını yazar. Atlas'ın Almanya teslimi günü 9 Mayıs'tır; 8 Ağustos kabaca üç ay sonradır.",
   kesinlik:"kesin",

@@ -45,7 +45,7 @@ window.EKOKUMA_BUYUK_A = [
 
 { id:"belge-molotov-ribbentrop-gizli-protokol-metni", tur:"hukuk-kurum", yayin_adayi:false,
   baslik:"23 Ağustos 1939'un gizli ek protokolü: dört madde, bir hat ve 'bağımsız Polonya' sorusu",
-  olay:["1939-08-23|Molotov-Ribbentrop Paktı imzalandı"],
+  olay:["1939-08-23|Molotov-Ribbentrop Paktı ve gizli protokol: Doğu Avrupa nüfuz alanlarına bölündü"],
   kisa:"Saldırmazlık paktının yayımlanmayan eki, Baltık ve Polonya'yı Alman-Sovyet nüfuz alanlarına ayırır; Polonya'nın bağımsız kalıp kalmayacağı açık bırakılır, protokol 'kesin gizli' tutulacaktır.",
   metin:"Pakta eklenen gizli protokolün birinci maddesi, Baltık devletlerinde (Finlandiya, Estonya, Letonya, Litvanya) toprak ve siyasi düzenleme olursa Litvanya'nın kuzey sınırını Alman ve Sovyet nüfuz alanlarının sınırı sayar; Litvanya'nın Vilnius üzerindeki ilgisi tanınır. İkinci madde Polonya'da aynı durum için sınırı yaklaşık Narew, Vistül ve San nehirleri boyunca çizer. Bağımsız bir Polonya devletinin korunmasının uygun olup olmadığı 'ileriki siyasi gelişmelerde' belirlenecek, iki hükûmet bunu 'dostça anlaşmayla' çözecektir. Üçüncü madde Sovyetler'in Besarabya'daki ilgisini ve Almanya'nın buradaki siyasi ilgisizliğini kaydeder. Dördüncü madde protokolü kesin gizli sayar.",
   kesinlik:"kesin",

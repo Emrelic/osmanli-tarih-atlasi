@@ -37,7 +37,7 @@ window.EKOKUMA_MAC_KART_CIFT_1216 = [
 {
   id: "mc1216-fransiz-rus-ittifaki-1894", tur: "antlasma", yayin_adayi: false,
   baslik: "Fransız-Rus ittifakı: gizli askerî sözleşme ne vaat ediyordu?",
-  olay: ["1894-01-04|Fransız-Rus İttifakı resmîleşti", "1894-01-04|Fransa ile ittifak resmileşti"],
+  olay: ["1894-01-04|Fransız-Rus İttifakı resmîleşti", "1894-01-04|Fransız-Rus İttifakı resmîleşti"],
   kisa: "1891'deki siyasî mektuplaşma ve 1892'deki askerî sözleşme, 1893 sonu - 4 Ocak 1894 onaylarıyla bağlayıcı bir ittifaka dönüştü.",
   metin: "İki devlet önce Ağustos 1891'de dışişleri bakanları Giers ve Ribot'nun mektuplarıyla genel barışı tehdit eden her konuda birbirine danışmayı kabul etti. Ardından genelkurmaylar (Fransa adına Boisdeffre, Rusya adına Obruçev) askerî bir sözleşme hazırladı. Metne göre Fransa'ya Almanya, ya da Almanya'nın desteklediği İtalya saldırırsa Rusya bütün kuvvetleriyle Almanya'ya yüklenecekti; Rusya'ya Almanya ya da Almanya destekli Avusturya saldırırsa Fransa aynısını yapacaktı. Üçlü İttifak'tan biri seferberlik ilan ederse iki ülke de önceden danışmaya gerek kalmadan seferber olacaktı. Almanya'ya karşı 1.300.000 Fransız ve 700-800 bin Rus askeri öngörülüyor, hiçbir tarafın ayrı barış yapamayacağı yazılıyordu. Sözleşme Üçlü İttifak sürdükçe geçerliydi ve bütün maddeleri gizli tutulacaktı. Çar 1893 Aralık'ında, Cumhurbaşkanı Sadi Carnot 4 Ocak 1894'te onayladı.",
   kesinlik: "kesin",
