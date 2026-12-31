@@ -83,7 +83,7 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"I. Fernando'nun vârissiz ölümüyle Portekiz tahtı Kastilya kralına kalma tehlikesiyle karşılaştı; Lizbon halkı ve esnafı, Aviz Şövalyeleri büyük üstadı João'yu (gayrimeşru bir kraliyet oğlu) hükümdar naibi ilan etti. İki yıl sürecek bir bağımsızlık savaşının fitili burada ateşlendi.",
   kaynak:"standart akademik kronoloji (Britannica, 'Battle of Aljubarrota'); TDV `portekiz` bu iki yılı 'bağımsız devlet' sürekliliği içinde anar" },
 
-{ kimlik:"m-008840","toprak":true,  odak_yer:["Lizbon"], t:"1385-08-14", b:"Aljubarrota Savaşı — Aviz hanedanı ve bağımsızlık kesinleşti", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-008840","toprak":true,  yer_kon:[39.653,-8.821], ic_not_odak:"ODAK-3112: Aljubarrota savaş alanı · konum: atlasın m-008839 maddesi", t:"1385-08-14", b:"Aljubarrota Savaşı — Aviz hanedanı ve bağımsızlık kesinleşti", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","hanedan","toprak-kazanc","konu-askeri","konu-hanedan"],
   d:"João'nun (I. João) komutasındaki Portekiz ordusu, İngiliz okçularının da desteğiyle, sayıca çok daha kalabalık bir Kastilya ordusunu Aljubarrota'da ağır bir yenilgiye uğrattı. Zafer Aviz hanedanının tahtını kesinleştirdi ve Portekiz'in iki asır sürecek bağımsızlığını güvenceye aldı; İngiltere ile ittifak (1386 Windsor Antlaşması) bu zaferin doğrudan mirasıdır.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama: Britannica 'Battle of Aljubarrota' (14 Ağustos 1385)" },
@@ -283,7 +283,7 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Vasco da Gama'nın oğlu Cristóvão da Gama, Osmanlı destekli Adal Sultanlığı hükümdarı Ahmed Gran'ın istilası altındaki Hıristiyan Habeş Krallığı'na dört yüz tüfekli askerle yardıma gitti. Sefer, Portekiz-Osmanlı rekabetinin Kızıldeniz'in dışına, Doğu Afrika'nın içlerine kadar taştığı ender doğrudan çarpışma alanlarından biridir.",
   kaynak:"TDV `habes-eyaleti` (Ahmed el-Mücâhid'in Habeş seferleri bağlamı); standart akademik kronoloji ile çapraz doğrulama — Dikkat: Cristóvão da Gama'nın 1542'de esir düşüp idam edilişi TDV'de doğrudan geçmiyor" },
 
-{ kimlik:"m-011098","toprak":false,  odak_yer:["Lizbon"], t:"1543-02-21", b:"Ahmed Gran'ın ölümü — Habeşistan'da Osmanlı-Portekiz vekâlet savaşı sona erdi", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011098","toprak":false,  yer_kon:[12.283,37.45], ic_not_odak:"ODAK-3112: Wayna Daga savaşı, aynı gün (metinde yer adı yok) · konum: atlasın m-011099 maddesi", t:"1543-02-21", b:"Ahmed Gran'ın ölümü — Habeşistan'da Osmanlı-Portekiz vekâlet savaşı sona erdi", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","din","konu-askeri","konu-kisiler","konu-din"],
   d:"Osmanlı Yemen valiliğinden silah yardımı alan Adal hükümdarı Ahmed Gran, Cristóvão da Gama'yı önce yenip idam ettirmişti; ama Portekiz destekli Habeş kuvvetleri ertesi yıl onu savaşta öldürdü. Ölümü, bölgedeki müslüman ilerleyişini durdurdu ve Osmanlı'yı 1550'lerden itibaren Habeşistan'a doğrudan bir eyalet (Habeş Eyaleti) kurarak müdahale etmeye yöneltti.",
   kaynak:"TDV `habes-eyaleti`: \"Ahmed el-Mücâhid'in 1543'teki savaşta öldürülmesi\"" },

@@ -12164,7 +12164,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: iki tarih (1314 Chandesvara'nın kendi beyanı, 1324 gelenek); Majumdar ikisini de verir."
  },
- { "kimlik":"m-008111","toprak":true,  "odak_yer":["Delhi"], 
+ { "kimlik":"m-008111","toprak":true,  "odak_yer":["Simraungarh"], "ic_not_odak":"ODAK-3112: Tirhut'un merkezi Simraon terk edildi", 
   "t": "1324-01-01",
   "b": "Gıyaseddin Tuğluk Tirhut'a girdi; Harisimha Simraon'u terk edip Bhatgaon'a çekildi",
   "tur": "savas",
@@ -13293,7 +13293,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A D. 1283 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007701","toprak":true,  "odak_yer":["Madurai"], 
+ { "kimlik":"m-007701","toprak":true,  "yer_kon":[7.81667,80.31667], "ic_not_odak":"ODAK-3112: Yapahuwa kalesi alındı · konum: GeoNames #1222888", 
   "t": "1284-01-01",
   "b": "Pandya generali Ârya Cakravarti Yapahu'yu alıp Diş Emâneti'ni götürdü",
   "tur": "isgal",
@@ -13414,7 +13414,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "AD. 1296 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007856","toprak":true,  "odak_yer":["Delhi"], 
+ { "kimlik":"m-007856","toprak":true,  "odak_yer":["Patan (Anhilvâda)"], "ic_not_odak":"ODAK-3112: Anahilvâra = Patan", 
   "t": "1299-01-01",
   "b": "Alâeddin Halacî'nin generalleri Anahilvâra'yı aldı; Karna kaçtı",
   "tur": "toprak-kayip",
@@ -13435,7 +13435,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Majumdar V 1299; Majumdar VI seferi '1298'in ikinci yarısı' (OCR \"12 98\") diye anlatır. V'in yılı alındı; iki ayrı cildin (V ve VI) farkı."
  },
- { "kimlik":"m-007892","toprak":true,  "odak_yer":["Delhi"], 
+ { "kimlik":"m-007892","toprak":true,  "odak_yer":["Ranthambore"], "ic_not_odak":"ODAK-3112: kale düştü", 
   "t": "1301-07-11",
   "b": "Alâeddin Halacî Ranthambhor'u aldı; Hammiradeva ölünce hanedan sona erdi",
   "tur": "toprak-kayip",

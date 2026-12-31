@@ -50,7 +50,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Kastilya ile Portekiz Alcañices'te imzaladıkları antlaşmayla Riba-Côa topraklarını ve kalelerini, Olivença, Campo Maior ve San Felices de los Gallegos'u Portekiz'e bıraktı. Antlaşma Portekiz'in askerî olarak zaten tuttuğu durumu tescil etti. Olivença 1801'de yeniden el değiştirdi; bu dönemin sınır hattının koordinatı haritada yoktur.",
   kaynak:"M. V. Magro, Porto Üniversitesi yüksek lisans tezi (2011) · F. J. Pizarro Gómez, Quintana 9 (2010), s. 75-101 (okundu)" },
 
-{ kimlik:"m-009290","toprak":true,  odak_yer:["Berlin"], t:"1415-01-01", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
+{ kimlik:"m-009290","toprak":true,  yer_kon:[47.39254,8.04422], ic_not_odak:"ODAK-3112: Aargau'nun fethi; alınan kentlerden Aarau · konum: GeoNames #2661881", t:"1415-01-01", devlet:"isvicre", devletler:["isvicre","almanya"], sinir_id:"",
   b:"İsviçrelilerin Aargau'yu fethi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["konu-siyasi","isvicre","almanya"],
   d:"İmparatorluktan sürgün edilen Habsburg Dükü IV. Friedrich'in Aargau'daki topraklarını İsviçreliler (Uri hariç) Nisan 1415'te ele geçirdi. Bern iki haftada Aarburg, Aarau, Zofingen, Lenzburg ve Brugg'u aldı; Luzern ve Zürih de birer pay aldı. Tarih yıl düzeyindedir: kaynak ayı veriyor, günü vermiyor.",
@@ -166,7 +166,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Fransa ile Sardinya Krallığı, Savoy ve Nice kontluğu boyunca uzanan ortak sınırlarını Torino'da imzalanan antlaşmayla düzenledi. Bu hat 1792'de Savoy'un Fransa'ya katılmasına kadar sürdü; koordinatı haritada yoktur.",
   kaynak:"Torino Antlaşması 1760 metni (Digithèque MJP, 1760turin; Wenck derlemesi) · BnF katalog kaydı" },
 
-{ kimlik:"m-013778","toprak":true,  odak_yer:["Paris"], t:"1766-02-23", devlet:"fransa", devletler:["fransa","almanya"], sinir_id:"dg5-fr-de-1",
+{ kimlik:"m-013778","toprak":true,  odak_yer:["Nancy"], ic_not_odak:"ODAK-3112: Lorraine'in merkezi Nancy", t:"1766-02-23", devlet:"fransa", devletler:["fransa","almanya"], sinir_id:"dg5-fr-de-1",
   b:"Lorraine Fransa'ya katıldı — Stanislas'ın ölümü", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa","almanya"],
   d:"Lorraine Dükü Stanislas Lunéville'de öldü ve düklük ertesi gün Fransız kralı adına ele geçirildi. Lorraine'in katılmasıyla Fransa'nın Alman devletleriyle olan kuzeydoğu sınırı değişti; bu hattın koordinatı haritada yoktur.",
@@ -178,7 +178,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Ulusal Konvansiyon Savoy'un Fransa'ya katılması kararını kabul etti; Nice'in katılması 31 Ocak 1793'te onaylandı. Savoy'un Cenevre ve Valais ile sınırları böylece Fransa'nın sınırı oldu. Cenevre 26 Nisan 1798'de, Valais 12 Kasım 1810'da Fransa'ya katıldı; 1815 Viyana düzenlemesi Savoy'u Sardinya'ya geri verdi.",
   kaynak:"Digithèque MJP (d1792savoie, d1793nice — Archives parlementaires) · HLS 'Genf (Kanton)', 'Wallis'" },
 
-{ kimlik:"m-014266","toprak":true,  odak_yer:["Viyana"], t:"1795-10-01", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","habsburg"], sinir_id:"dg5-guneyhol-fr-3",
+{ kimlik:"m-014266","toprak":true,  odak_yer:["Brüksel"], ic_not_odak:"ODAK-3112: ilhak edilen Avusturya Hollandası'nın merkezi", t:"1795-10-01", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","habsburg"], sinir_id:"dg5-guneyhol-fr-3",
   b:"Avusturya Hollandası'nın Fransa'ya ilhakı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","habsburg","belcika"],
   d:"Ulusal Konvansiyon, 9 vendémiaire IV. yıl kararıyla Avusturya Hollandası'nı Fransa'ya kattı. Güney Hollanda–Fransa sınırı böylece ortadan kalktı; bölge 1815'e kadar Fransız kaldı ve ardından Birleşik Hollanda Krallığı'na verildi.",
