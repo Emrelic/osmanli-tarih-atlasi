@@ -332,7 +332,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   etiket:["toprak-kazanc","savas","konu-askeri"],
   d:"Suûd emîri Abdülazîz, 1792'den sonra Lahsâ ve Benî Hâlid üzerindeki baskısını artırdı ve 1795'te bölgeye hâkim olarak oraya kendine bağlı Necîm kabilesinden birini emîr tayin etti. Bölge ardından doğrudan Dir'iye'ye bağlandı. Katîf, Benî Hâlid'in elinden bu fetihle Birinci Suûdî Devleti'ne geçti.",
   ic_not_d:"TDV iki maddesinde yıl çelişiyor: halid-beni-halid «nihayet 1795'te bölgeye hâkim olarak…» ; lahsa «bölge doğrudan Dir'iye'ye bağlandı (1796)». 1795 alındı (fetih), 1796 doğrudan bağlanma. Gün yok ⇒ YYYY-01-01 + kesinlik yıl. Yerleşim kayıtlarındaki 1795-04-01 kırılması bu yıl-hassasiyetli maddeyle ±30 gün içinde DEĞİLDİR; kırılma 1795-01-01'e çekilmeli (UMIT'e C önerisi). Cübeyl ve Katar için TDV bu fetihte ad vermiyor, bu maddeye alınmadı.",
-  kaynak:"TDV `halid-beni-halid`: «Suûd emîri Abdülazîz, 1792'den sonra Lahsâ ve Benî Hâlid üzerindeki baskısını artırdı, nihayet 1795'te bölgeye hâkim olarak oraya kendine bağlı Necîm kabilesinden birini emîr tayin etti.» · TDV `lahsa`: «Bunun üzerine bölge doğrudan Dir'iye'ye bağlandı (1796).» · hassasiyet: YIL",
+  kaynak:"TDV `halid-beni-halid`: «Suûd emîri Abdülazîz, 1792'den sonra Lahsâ ve Benî Hâlid üzerindeki baskısını artırdı, nihayet 1795'te bölgeye hâkim olarak oraya kendine bağlı Necîm kabilesinden birini emîr tayin etti.» · TDV `lahsa`: «Bunun üzerine bölge doğrudan Dir'iye'ye bağlandı (1796).» · devletler.js `benihalid` künyesi: «1795: Abdülazîz b. Suûd, Lahsa'yı ele geçirip emirliği ilk kez tasfiye etti.» · hassasiyet: YIL",
   hassasiyet:"yil" },
 
 { kimlik:"m-015179","toprak":true,  t:"1833-07-28",

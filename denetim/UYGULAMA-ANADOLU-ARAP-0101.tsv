@@ -1,0 +1,100 @@
+tur	kimlik	kalan	silinen	dosyalar	yapilan	durum	aciklama
+ikiz	m-943340	m-943340	m-029540	devletler.js,kronoloji_sinir_ortadogu.js	kaynaga Gavin eklendi; silinen kaldirildi	uygulandi	
+ikiz	m-017681	m-017681	m-029088	devletler.js,olaylar_lab19_2s.js	silinen kaldirildi (ozgun bilgi yok)	uygulandi	
+ikiz	m-018660	m-018660	m-030463	devletler.js,kronoloji_sinir_halef_1923_2000.js	d ye 254 km2 ve kaynaga countryreports eklendi	uygulandi	
+ikiz	m-009217	m-009217	m-024352	devletler.js,kronoloji_anadolu.js	silinen kaldirildi (kalan d teslim bilgisini tasiyor)	uygulandi	
+ikiz	m-007960	m-007960	m-023690,m-007965	olaylar_ek16.js,devletler.js,kronoloji_anadolu.js	kume K054: nihai kalan m-007960 (evrende); d den "TDV maddesine göre" iç notu cikarildi (ic_not_d zaten tasiyor), Birgi merkezli kuruluş bilgisi eklendi; iki silinen kaldirildi	uygulandi	satir 4 ve 5 birlikte
+ikiz	m-023690	m-007960	m-023690	devletler.js	kume K054 ile birlikte	uygulandi	
+ikiz	m-007965	m-007960	m-007965	kronoloji_anadolu.js	kume K054 ile birlikte	uygulandi	
+ikiz	m-008171	m-008171	m-023793	devletler.js,kronoloji_anadolu.js	silinen kaldirildi (donanma ussu bilgisi kalan d de var; silinen odak_yer Birgi, kalan olayi Izmir; eklenmedi)	uygulandi	
+ikiz	m-012724	m-012724	m-025823	devletler.js,kronoloji_arabistan.js	silinen kaldirildi (Hufuf/Osmanli idaresi bilgisi kalan d de var)	uygulandi	
+ikiz	m-012963	m-012963	m-025927	devletler.js,kronoloji_arabistan.js	yer_id Katif; ic_not (1691 olum yili duzeltmesi) tasindi	uygulandi	
+ikiz	m-013650	m-013650	m-026247	devletler.js,kronoloji_arabistan.js	silinen kaldirildi (kalan yer_id Lahsa; silinen odak Katif eklenmedi)	uygulandi	
+ikiz	m-014252	m-014252	m-026577,m-014249	devletler.js,kronoloji_arabistan.js,olaylar_lab19_2s.js	kume K055: nihai kalan m-014252 (evrende); kaynaga benihalid kunyesi alintisi eklendi; ic_not_d zaten 1795/1796 celiskisini tasiyor	uygulandi	satir 10 ve 11 birlikte
+ikiz	m-026577	m-014252	m-026577	devletler.js	kume K055 ile birlikte	uygulandi	
+ikiz	m-014249	m-014252	m-014249	kronoloji_arabistan.js	kume K055 ile birlikte	uygulandi	
+ikiz	m-014819	m-014819	m-027070	devletler.js,kronoloji_arabistan.js	silinen kaldirildi	uygulandi	
+ikiz	m-015075	m-015075	m-027242	devletler.js,kronoloji_arabistan.js	silinen kaldirildi	uygulandi	
+ikiz	m-018733	m-018733	m-030848	devletler.js,kronoloji_sinir_halef_1923_2000.js	kaynaga qdl.qa eklendi	uygulandi	
+ikiz	m-018735	m-018735	m-030860	devletler.js,kronoloji_sinir_halef_1923_2000.js	kaynaga The National 2024 makalesi eklendi; ic_not zaten ayni	uygulandi	
+ikiz	m-940642	m-940642	m-024122	devletler.js,kronoloji_sinir_komsu.js	kaynaga TDV ve Turan DOI; d ye Eretna beyligine son verdigi eklendi	uygulandi	
+ikiz	m-024124	m-024124	m-008777	devletler.js,kronoloji_cok_ince_anadolu_iran.js	d eklendi (Tacceddin/Danismendiye), odak Tokat, kaynaga TDV taceddinogullari	uygulandi	
+ikiz	m-978402	m-978402	m-039221	kronoloji_cok_fransa_c.js,kronoloji_sinir_levant3012.js	d ye 31 Agustos arrete; ic_not_d ye TDV 1921 celiskisi; kaynaga MJP	uygulandi	
+ikiz	m-017806	m-017806	m-029425	devletler.js,kronoloji_sinir_levant3012.js	d ye Dabbas ilk cumhurbaskani	uygulandi	
+ikiz	m-978403	m-978403	m-029323	kronoloji_sinir_levant3012.js,devletler.js	d ye toren ve Salim el-Atras eklendi (kaynak Demirel s.77 zaten var)	uygulandi	
+ikiz	m-943816	m-943816	m-025049	kronoloji_sinir_ortadogu.js,devletler.js	d ye 931 H.; kaynaktaki silinen kimlik atfi cikarildi	uygulandi	
+ikiz	m-624001	m-624001	m-023841	olaylar_ek20.js,devletler.js	silinen kaldirildi	uygulandi	
+ikiz	m-010077	m-010077	m-010080	kronoloji_memluk.js,kronoloji_anadolu.js	d ye Sahbudak ayrintisi	uygulandi	silinen odak_yer Elbistan eklenmedi (kalan yer_id Maras)
+ikiz	m-010582	m-010582	m-010581	kronoloji_anadolu.js,kronoloji_memluk.js	d ye Ordekli ve tampon bilgisi; kaynak TDV tam atif	uygulandi	
+ikiz	m-013723	m-013723	m-026290	kronoloji_sinir_zincir_1281sonra_1024.js,devletler.js	silinen kaldirildi (TDV ebuzabi atfi kalanda var)	uygulandi	
+ikiz	m-624005	m-624005	m-023710	olaylar_ek20.js,devletler.js	silinen kaldirildi (nib tayini kalan d de var)	uygulandi	
+ikiz	m-624006	m-624006	m-023884	olaylar_ek20.js,devletler.js	silinen kaldirildi	uygulandi	
+ikiz	m-009252	m-009252	m-024370	kronoloji_cok_senkron_0930.js,devletler.js	silinen kaldirildi (Musa/Edirne/Suleyman/Bursa kalan d de var)	uygulandi	
+ikiz	m-009274	m-009274	m-024380	kronoloji_cok_senkron_0930.js,devletler.js	silinen kaldirildi	uygulandi	
+ikiz	m-017561	m-017561	m-029194	kronoloji_sinir_ortadogu.js,devletler.js	silinen kaldirildi	uygulandi	silinen odak_yer Remle eklenmedi (kalan odak Filistin/Refah)
+ikiz	m-018560	m-018560	m-030013	kronoloji_sinir_halef_1923_2000.js,devletler.js	d ye Tel Aviv/gece yarisi; kaynaga Avalon	uygulandi	
+ikiz	m-017799	m-017799	m-017800	kronoloji_sinir_halef_1923_2000.js,kronoloji_cok_1923_1945.js	d ye Hicaz Kralligi fiilen sona erdi	uygulandi	silinen onem5/dunya3 devralinmadi (kalan onem3/dunya2 korundu)
+ikiz	m-949819	m-949819	m-009270	kronoloji_sinir_beylik3012.js,kronoloji_anadolu.js	d ye basarisiz Bursa kusatmasi; kaynaktaki silinen kimlik atfi cikarildi	uygulandi	
+ikiz	m-024046	m-024046	m-008618	devletler.js,kronoloji_memluk.js	d (cikarma/yagma ayrintisi) ve TDV+Holt kaynagi eklendi	uygulandi	kalan devletler.js kaydi d alani aliyor (29 benzer kayit var)
+ikiz	m-018745	m-018745	m-030959	kronoloji_sinir_halef_1923_2000.js,devletler.js	d ye Denktas bildiri; kaynaga AA	uygulandi	silinen odak_yer Lefkosa eklenmedi (kalan yer_id Magosa)
+ikiz	m-018791	m-018791	m-031308	kronoloji_sinir_halef_1923_2000.js,devletler.js	kaynaga KKTC Disisleri; d zaten Meclis bagimsizlik karari diyor	uygulandi	
+ikiz	m-038738	m-038738	m-025330	kronoloji_venedik_cambrai_1573.js,devletler.js	d ye Lala Mustafa Pasa	uygulandi	
+ikiz	m-943339	m-943339	m-028146	kronoloji_sinir_ortadogu.js,devletler.js	d ye Sihr/Mukella 1881 sonu; kaynaga TDV hadramut	uygulandi	t 1881-01-01 yil duzeyi korundu (TDV 1881 sonu der, gun yok)
+ikiz	m-007775	m-007775	m-023591	kronoloji_sinir_once1281_yerlesim_asya_iran.js,devletler.js	d ye Kudus Kralligi sona erdi	uygulandi	silinen odak_yer Kudus eklenmedi
+ikiz	m-991052	m-991052	m-031496	kronoloji_sinir_ortadogu.js,devletler.js	d ye 28 Agustos 19. vilayet; kaynaga TDV Kuveyt + globalsecurity; ic_not teki silinen kimlik cikarildi	uygulandi	
+ikiz	m-991053	m-991053	m-031524	kronoloji_sinir_ortadogu.js,devletler.js	d ye 23 Subat kara harekati; kaynaga globalsecurity; ic_not teki silinen kimlik cikarildi	uygulandi	
+ikiz	m-943338	m-943338	m-026122	kronoloji_sinir_ortadogu.js,devletler.js	silinen kaldirildi (Zeydi imamlardan kopus kalan d de var)	uygulandi	Britannica atfi eklenmedi (brif)
+ikiz	m-018299	m-018299	m-029732	kronoloji_sinir_halef_1923_2000.js,devletler.js	kaynaga Salibi+LoC; ic_not_d ye tutuklama 10/11 Kasim	uygulandi	
+ikiz	m-943812	m-943812	m-024939	kronoloji_sinir_ortadogu.js,devletler.js	kaynaga Miles; kaynaktaki silinen kimlik atfi cikarildi	uygulandi	
+ikiz	m-018717	m-018717	m-030758	kronoloji_sinir_halef_1923_2000.js,devletler.js	silinen kaldirildi	uygulandi	Vikipedi/Britannica atfi eklenmedi
+ikiz	m-232332	m-232332	m-030333	kronoloji_sinir_halef_1923_2000.js,devletler.js	d ye UNEF sivil isler; kaynak alintisi; ic_not e 8 Mart celiskisi	uygulandi	
+ikiz	m-015138	m-015138	m-027291	kronoloji_sinir_nokta3.js,devletler.js	d ye Kasim 1831 sefer baslangici; odak_yer Akka eklendi	uygulandi	
+ikiz	m-023747	m-023747	m-008068	devletler.js,kronoloji_cok_ince_anadolu_iran.js	d (silinenin metni) ve TDV alintisi eklendi	uygulandi	
+ikiz	m-023761	m-023761	m-008094	devletler.js,kronoloji_cok_ince_anadolu_iran.js	d (silinenin metni), ic_not_d ve TDV alintisi eklendi	uygulandi	
+ikiz	m-624002	m-624002	m-023969	olaylar_ek20.js,devletler.js	silinen kaldirildi	uygulandi	
+ikiz	m-943380	m-943380	m-024591	kronoloji_sinir_ortadogu.js,devletler.js	d ye Mes'ud Ebu'l-Kasim Mekke; kaynaga TDV Resuliler	uygulandi	silinen odak_yer Mekke eklenmedi (kalan yer_id Aden)
+ikiz	m-008318	m-008318	m-023878	kronoloji_cok_anadolu2.js,devletler.js	silinen kaldirildi	uygulandi	
+ikiz	m-978404	m-978404	m-029403	kronoloji_sinir_levant3012.js,devletler.js	kaynaga Demirel ve TDV Suriye	uygulandi	
+ikiz	m-015203	m-015203	m-015204	olaylar_ek8.js,kronoloji_cok_arabistan2.js	d ye Hail merkezi cumlesi	uygulandi	
+ikiz	m-017343	m-017343	m-029004	kronoloji_sinir_zincir_1281sonra_1024.js,devletler.js	silinen kaldirildi	uygulandi	
+ikiz	m-018512	m-018512	m-029872	kronoloji_sinir_halef_1923_2000.js,devletler.js	d ye LoC 15 Nisan; kaynaga LoC; ic_not e gun celiskisi	uygulandi	
+ikiz	m-018634	m-018634	m-030360	kronoloji_sinir_halef_1923_2000.js,devletler.js	d ye Suriye hukuken sona erdi/ABD tanima; kaynaga Office of the Historian	uygulandi	
+ikiz	m-039272	m-039272	m-018300	kronoloji_cok_fransa_c.js,kronoloji_cok_1923_1945.js	d ye ic/dis baski; kaynaga TDV Lubnan+Beyrut alintilari	uygulandi	
+ikiz	m-018470	m-018470	m-029795	kronoloji_cok_1923_1945.js,devletler.js	kaynaga countrystudies Syria 10 (ates kes bilgisi kalan d/b de var)	uygulandi	
+ikiz	m-599002	m-599002	m-023889	olaylar_2s_0919.js,devletler.js	d ye Cobaniler destegiyle yonetimi alma; kaynaga Sumer	uygulandi	t 1343-06-04 (gun) korundu; silinenin 1343-01-01 yil duzeyi
+ikiz	m-017882	m-017882	m-029461	kronoloji_sinir_halef_1923_2000.js,devletler.js	kaynaga TDV Abdulaziz b. Suud alintisi	uygulandi	Vikipedi atfi eklenmedi
+ikiz	m-010605	m-010605	m-010606	olaylar_ek5.js,kronoloji_cok_memluk.js	d ye Barsbay; kaynaga TDV zebid alintisi	uygulandi	
+ikiz	m-017631	m-017631	m-039224			zaten	silinen kayit bugunku veride yok (Mac birlestirmis)
+ikiz	m-017661	m-017661	m-039227			zaten	silinen kayit bugunku veride yok (Mac birlestirmis)
+ikiz	m-009392	m-009392	m-009395	olaylar_ek5.js,kronoloji_anadolu.js	silinen kaldirildi (gulle ile olum kalan d de var)	uygulandi	
+ikiz	m-013627	m-013627	m-026222	kronoloji_arabistan.js,devletler.js	yer_id Nizva eklendi (silinen odak_yer)	uygulandi	
+ikiz	m-014332	m-014332	m-026632	kronoloji_arabistan.js,devletler.js	silinen kaldirildi	uygulandi	
+ikiz	m-015601	m-015601	m-027652	kronoloji_arabistan.js,devletler.js	odak_yer e Maskat eklendi	uygulandi	
+ikiz	m-015754	m-015754	m-027763	kronoloji_arabistan.js,devletler.js	yer_id Nizva eklendi (silinen odak_yer)	uygulandi	
+ikiz	m-943356	m-943356	m-028836	kronoloji_sinir_ortadogu.js,devletler.js	d ye Salim b. Rasid el-Harusi; kaynaktaki silinen kimlik atfi cikarildi	uygulandi	silinen odak_yer Izki eklenmedi (kalan yer_id Nizva)
+ikiz	m-018435	m-018435	m-029774	kronoloji_cok_1923_1945.js,devletler.js	kaynaga countrystudies Jordan 9 (Sarki Urdun kurucu uye zaten taraflar/d de)	uygulandi	
+ikiz	m-018515	m-018515	m-029880	kronoloji_sinir_halef_1923_2000.js,devletler.js	silinen kaldirildi (Londra Antlasmasi kalan d de var)	uygulandi	silinenin kaynagi "standart akademik" kaynak degil, eklenmedi
+ikiz	m-018682	m-018682	m-030557	kronoloji_sinir_halef_1923_2000.js,devletler.js	d ye Urdun destekli kralcilar; kaynaga UCA DADM	uygulandi	Vikipedi atfi eklenmedi
+ikiz	m-018808	m-018808	m-031488	kronoloji_sinir_halef_1923_2000.js,devletler.js	kaynaga pax.peaceagreements ve constitutionnet	uygulandi	Vikipedi atfi eklenmedi
+ikiz	m-018809	m-018809	m-031489	kronoloji_sinir_halef_1923_2000.js,devletler.js	silinen kaldirildi	uygulandi	silinenin kaynaklari Vikipedi ve bahai-library kronolojisi; kaynak kuralina uymadigindan eklenmedi
+ikiz	m-015465	m-015465	m-027541	kronoloji_arabistan.js,devletler.js	odak_yer Hudeyde+Moha ve ic_not_odak (Tihame kiyisi) tasindi	uygulandi	
+ikiz	m-016810	m-016810	m-028808	kronoloji_arabistan.js,devletler.js	silinen kaldirildi	uygulandi	silinen odak_yer Sana eklenmedi
+ikiz	m-013917	m-013917	m-026407	kronoloji_sinir_nokta3.js,devletler.js	d ye kacarken vurulup oldurulme ve seyhligin sonu	uygulandi	
+icnot	m-007960	m-007960		olaylar_ek16.js	d den "TDV'nin Aydinogullari maddesine gore" cikarildi (ikiz K054 islemiyle; ic_not_d zaten tasiyor)	uygulandi	
+icnot	m-017038	m-017038		kronoloji_cok_1dunya_B.js	b den parantez tarih beyani cumleye alindi (d ve ic_not_d zaten temiz)	uygulandi	
+icnot	m-017631	m-017631		olaylar_p0049.js	d de gorunur ic not yok	temiz	
+icnot	m-028887	m-028887		devletler.js	b de gorunur ic not yok (ic_not_b ve ic_not_t ayri alanda)	temiz	
+icnot	m-030847	m-030847		devletler.js	b den parantez gun cumleye alindi	uygulandi	
+icnot	m-032056	m-032056		devletler.js	b den parantez ay cumleye alindi (kesinlik ay, ic_not_b mevcut)	uygulandi	
+icnot	m-032235	m-032235		devletler.js	b den parantez gun cumleye alindi	uygulandi	
+icnot	m-200214	m-200214		kronoloji_sinir_halef_1923_2000.js	d den "raporuna gore" atfi kaynaga; "bazi yerler once alinmis olabilir" beyani d den cikarildi (ic_not_d zaten tasiyor)	uygulandi	
+icnot	m-200220	m-200220		kronoloji_sinir_halef_1923_2000.js	d den "kesin gun bilinmiyor" beyani ic_not_d ye	uygulandi	
+icnot	m-599001	m-599001		olaylar_2s_0919.js	d den yaklasiklik/bilinmiyor beyanlari ic_not_d ye	uygulandi	
+icnot	m-978402	m-978402		kronoloji_sinir_levant3012.js	d den "yalniz ayi biliniyor" beyani cikarildi (ic_not_d zaten tasiyor) ; ikiz satir 18 ile ayni kayit	uygulandi	
+atif	m-030333	m-232332		yerlesimler.js	silinen kimlik atfi kalan kimlige cevrildi (6 yer)	uygulandi	
+atif	m-030333	m-232332		yerlesimler_ek28.js	silinen kimlik atfi kalan kimlige cevrildi (3 yer)	uygulandi	
+atif	TDV karamanogullari (m-009270 alıntısı; bugün açılmadı)	TDV karamanogullari (kronoloji m-949819 alıntısı; bugün açılmadı)		yerlesimler.js	silinen kimlik atfi kalan kimlige cevrildi (1 yer)	uygulandi	
+atif	m-010605 / m-010606 (olaylar_ek5.js, kronoloji_cok_memluk.js)	m-010605 (olaylar_ek5.js)		ekokuma_deniz_savas_4.js	silinen kimlik atfi kalan kimlige cevrildi (1 yer)	uygulandi	
+atif	dayanak: m-017800 k:	dayanak: m-017799 k:		devletler.js	silinen kimlik atfi kalan kimlige cevrildi (1 yer)	uygulandi	
+atif	Künyedeki ikiz kayıt m-028808 zaten 1911-10-09.	Künyedeki ikiz kayıt (bu maddeye birleştirildi) zaten 1911-10-09'du.		kronoloji_arabistan.js	silinen kimlik atfi kalan kimlige cevrildi (1 yer)	uygulandi	
+atif	mükerrer birleştirme önerisi: m-016810 + m-028808.	mükerrer birleştirme yapıldı (künye kaydı bu maddeye alındı).		kronoloji_arabistan.js	silinen kimlik atfi kalan kimlige cevrildi (1 yer)	uygulandi	

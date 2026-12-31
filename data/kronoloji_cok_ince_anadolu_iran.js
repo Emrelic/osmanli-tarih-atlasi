@@ -71,12 +71,6 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
   kaynak:"TDV: taceddinogullari ('1379 ilkbaharında Niksar'a saldıran Kadı Burhâneddin ile Eretna Beyi Alâeddin Ali'nin kuvvetlerini bozan Tâceddin Bey, Eretna Beyliği'ne vergi vermeyi kesti; 781'den (1379) itibaren de bağımsız hareket etmeye başladı')",
   taraflar:["taceddin","eretna"], etiket:["siyaset","konu-siyasi"] },
 
-{ kimlik:"m-008777","toprak":false,  t:"1381-11-19", kesinlik:"ay", ic_not_t:"GEZI-BEYLIK-3012: Şadgeldi’nin öldüğü Dânişmendiye savaşı, Ramazan 783 (Uzunçarşılı, Belleten XXXII/126, 1968, s. 199); ayın ilk günü yazıldı", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
-  b:"Tâceddin Bey Dânişmendiye'de Kadı Burhâneddin'e yenildi",
-  gun:"Ramazan 783 (Kasım-Aralık 1381)",
-  yer_id:"", odak_yer:"Tokat", ic_not_odak:"savaş Tokat'ın Dânişmendiye köyü yakınında — köyün atlas noktası yok", d:"Tâceddin Bey, Hacı Şadgeldi ile birlikte Kadı Burhâneddin'e karşı Tokat yakınındaki Dânişmendiye köyünde savaştı ve yenildi. Sivas'ta yeni kurulan Kadı Burhâneddin devleti, Canik beylikleri üzerindeki üstünlüğünü bu zaferle kurmaya başladı.",
-  kaynak:"TDV: taceddinogullari ('Kadı Burhâneddin'e karşı Hacı Şadgeldi ile birlikte Tokat'ın Dânişmendiye köyü yakınında yaptığı savaşı kaybetti (783/1381)')",
-  taraflar:["taceddin","burhaneddin"], etiket:["savas","konu-askeri"] },
 
 { kimlik:"m-008944","toprak":true,  t:"1392-01-01", k:"siyaset", tur:"siyaset", onem:4, dunya:1, kapsam:"dis",
   b:"Tâceddinoğulları Yıldırım Bayezid'e bağlılık bildirdi",
@@ -156,20 +150,7 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
   kaynak:"TDV: pervaneogullari ('Nihayet Mehmed Bey 696'da (1297) Konya'da öldü; yerine kardeşi Mühezzebüddin Ali'nin oğlu Mühezzebüddin Mesud geçti')",
   taraflar:["pervane"], etiket:["hukumdar","konu-hanedan"] },
 
-{ kimlik:"m-008068","toprak":false,  t:"1319-01-01", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
-  b:"Pervâneoğlu Gazi Çelebi Trabzon'a saldırdı",
-  gun:"1319 (TDV pervaneogullari gün vermez)",
-  yer_id:"Trabzon", d:"Sinop'un deniz gücünü geliştiren Gazi Çelebi 1319'da Trabzon Rum İmparatorluğu'na karşı hücuma geçti. Karadeniz'de korsanlık ve deniz seferleriyle tanınan beylik, Ceneviz ve Trabzon ticaretini tehdit eden bölgesel bir güç hâline gelmişti.",
-  kaynak:"TDV: pervaneogullari ('1319 yılında Trabzon'a karşı hücuma geçti')",
-  taraflar:["pervane","trabzon-rum"], etiket:["savas","konu-askeri"] },
 
-{ kimlik:"m-008094","toprak":false,  t:"1322-01-01", k:"savas", tur:"savas", onem:3, dunya:1, kapsam:"dis",
-  b:"Gazi Çelebi Cenevizlilerin Sinop saldırısını püskürttü",
-  gun:"1322 (TDV pervaneogullari gün vermez)",
-  yer_id:"Sinop", d:"Cenevizliler 1322'de Sinop'a bir saldırı düzenledi; Gazi Çelebi saldırıyı püskürttü. Aynı yıl Sinop, Candaroğlu Süleyman Bey'in eline geçecek ve Pervâneoğulları'nın bağımsız varlığı sona erecekti.",
-  ic_not_d:"Candaroğlu'nun Sinop'u alışı künyenin kendi kronolojisinde (1322-01-01) ve olaylar_2s_0918.js'te — tekrar edilmedi; iki olayın aynı yıl içindeki sırası TDV'de yok.",
-  kaynak:"TDV: pervaneogullari ('Cenevizliler'in 1322'de Sinop'a düzenledikleri saldırıyı püskürttü')",
-  taraflar:["pervane"], etiket:["savas","konu-askeri"] },
 
 // === ÇOBANOĞULLARI (cobanogullari) =========================================
 { kimlik:"m-007632","toprak":false,  t:"1280-01-01", k:"hukumdar", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
