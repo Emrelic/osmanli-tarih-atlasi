@@ -1,0 +1,48 @@
+balkanlar	#169	?	Sırp Kralı II. Milutin Üsküp'ü Bizans'tan aldı ve devletinin
+balkanlar	#173	?	Sırp Kralı Milutin Debre, Kırçova ve Porečie bölgelerini ele
+balkanlar	#212	?	Velbujd'un ardından İştip ve Köprülü (Veles) Bizans'tan Sırp
+balkanlar	#216	?	Stefan Duşan Ohri ve Ustrumca'yı Bizans'tan aldı
+balkanlar	#228	?	Stefan Duşan Berat, Avlonya ve Kanina'yı Bizans'tan aldı
+balkanlar	#377	kronoloji_sinir_halef_1923_2000.js:343	Herzeg-Bosna'nın HVO idaresi sona erdi; işlevleri Federasyon
+balkanlar	#423	kronoloji_sinir_halef_1923_2000.js:329	Bosna Sırp Cumhuriyeti (Srpska Cumhuriyeti) ilan edildi (Pal
+balkanlar	#432	kronoloji_sinir_halef_1923_2000.js:340	Bosna Sırp Cumhuriyeti Dayton Anlaşması'yla Bosna-Hersek'in 
+balkanlar	#584	kronoloji_sinir_halef_1923_2000.js:341	BM Doğu Slavonya Geçiş Yönetimi (UNTAES) kuruldu (Vukovar, B
+balkanlar	#590	kronoloji_sinir_halef_1923_2000.js:346	BM Doğu Slavonya Geçiş Yönetimi (UNTAES) görevini bitirdi; V
+balkanlar	#757	kronoloji_sinir_halef_1923_2000.js:323	Hırvat Herzeg-Bosna Topluluğu ilan edildi (Čapljina, Posušje
+balkanlar	#765	kronoloji_sinir_halef_1923_2000.js:342	Hırvat Herzeg-Bosna Cumhuriyeti Cenevre bildirgesiyle feshed
+balkanlar	#908	kronoloji_sinir_halef_1923_2000.js:318	Kosova Cumhuriyeti (gölge devlet) bağımsızlık ilan etti (Mit
+balkanlar	#1391	devletler.js:16697	Sırp Krajina Cumhuriyeti ilan edildi (Glina, Korenica, Benko
+balkanlar	#1403	devletler.js:16708	Sırp Krajina Cumhuriyeti Fırtına Harekâtı'yla çöktü (Glina, 
+balkanlar	#1606	?	Doğu Trakya'nın Yunan işgali — Bulgar sınırında fiilî taraf 
+balkanlar	#1679	kronoloji_sinir_halef_1923_2000.js:88	Yunan Komünistleri Geçici Demokratik Hükûmeti ilan etti (Vit
+balkanlar	#1683	devletler.js:16591	Grammos-Vitsi yenilgisiyle Geçici Demokratik Hükûmet fiilen 
+dogu-avrupa	#599	olaylar_gezginler.js:96	Aziz Nikola Körfezi – Kholmogory – Ustyug – Vologda – Moskov
+dogu-avrupa	#602	olaylar_gezginler.js:97	Moskova – Kolomna – Murom – Nizhny Novgorod – Kazan – Astrak
+dogu-avrupa	#679	olaylar_gezginler.js:119	Nijnekolimsk – Doğu Burnu (Dejnev Burnu) – Anadır (Dejnev se
+dogu-avrupa	#910	kronoloji_sinir_komsu.js:362	Şeki Hanlığı Rusya'ya ilhak edildi
+dogu-avrupa	#911	olaylar_gezginler.js:170	Kazan – Perm – Yekaterinburg – Tümen – Tobolsk (Cochrane, Si
+dogu-avrupa	#912	olaylar_gezginler.js:171	Tobolsk – İşim – Omsk – Semipalatinsk – Ust-Kamenogorsk – Zm
+dogu-avrupa	#913	olaylar_gezginler.js:172	Tomsk – Açinsk – Krasnoyarsk – Kansk – İrkutsk (Büyük Sibiry
+dogu-avrupa	#914	olaylar_gezginler.js:173	İrkutsk – Kirensk (Kirenga) – Vitim – Olekminsk – Yakutsk (L
+dogu-avrupa	#916	olaylar_gezginler.js:174	Yakutsk – Srednekolimsk – Nijnekolimsk (Cochrane, Kolıma yol
+dogu-avrupa	#917	olaylar_gezginler.js:175	Nijnekolimsk – Srednekolimsk – Ohotsk (Cochrane, Kolıma-Ohot
+dogu-avrupa	#1017	kronoloji_sinir_nokta2.js:67	Megrelya (Odişi) Prensliği'ne Rusya son verdi, Prens I. Niko
+dogu-avrupa	#1071	olaylar_gezginler.js:236	Tümen – Tobolsk – Tomsk (Lansdell, kara + vapur)
+dogu-avrupa	#1072	olaylar_gezginler.js:237	İrkutsk – Listvyanka (Baykal) – Verhneudinsk – Kyakhta (Lans
+dogu-avrupa	#1089	olaylar_gezginler.js:241	Perm – Yekaterinburg – Tümen (Kennan, Urallar'dan Sibirya'ya
+dogu-avrupa	#1090	olaylar_gezginler.js:242	Tümen – İşim – Omsk – Pavlodar – Semipalatinsk (Kennan, post
+dogu-avrupa	#1091	olaylar_gezginler.js:243	Tomsk – Açinsk – Krasnoyarsk (Kennan, Büyük Sibirya Yolu)
+dogu-avrupa	#1093	olaylar_gezginler.js:244	İrkutsk – Listvyanka (Baykal) – Selenginsk – Verhneudinsk – 
+dogu-avrupa	#1094	olaylar_gezginler.js:245	Çita – Nerçinsk – Stretensk (Kennan, Kara hapishanelerine gi
+dogu-avrupa	#1190	devletler.js:364	II. Nikolay tahttan çekildi, Rusya yönetimi Geçici Hükümet'e
+dogu-avrupa	#1237	kronoloji_sinir_nokta2.js:77	Transkafkasya Komiserliği kuruldu: Özel Transkafkasya Komite
+dogu-avrupa	#1354	kronoloji_sinir_nokta2.js:81	Gürcistan, Ermenistan ve Azerbaycan Sovyet cumhuriyetleri Za
+dogu-avrupa	#1548	kronoloji_sinir_nokta2.js:85	Mancukuo sona erdi: Pu Yi tahttan çekildi, Sovyet Kızıl Ordu
+dogu-avrupa	#1549	kronoloji_sinir_nokta2.js:86	Sovyet hava indirme birliği Harbin'e indi; Kızıl Ordu'nun Ha
+dogu-avrupa	#1551	kronoloji_sinir_nokta2.js:87	Kızıl Ordu Mukden, Cilin, Tsitsihar ve Sansing'i aldı; Puyi 
+dogu-avrupa	#1552	kronoloji_sinir_nokta2.js:88	Aihun istihkâm bölgesi Kızıl Ordu'ya teslim oldu; Sovyet ile
+dogu-avrupa	#1558	kronoloji_sinir_nokta2.js:89	Sovyet ordusu Mukden'i boşalttı
+dogu-avrupa	#1559	kronoloji_sinir_nokta2.js:90	Sovyet ordusu Changchun ve Cilin'den çekildi
+dogu-avrupa	#1560	kronoloji_sinir_nokta2.js:91	Sovyet ordusu Harbin'den çekildi; Tsitsihar da aynı günlerde
+dogu-avrupa	#1561	kronoloji_sinir_nokta2.js:92	Sovyetler Kuzeydoğu Çin'den (Port Arthur hariç) çekilmenin t
+dogu-avrupa	#1622	kronoloji_sinir_halef_1923_2000.js:298	Transdinyester (Pridnestrovie) Moldova'dan ayrı cumhuriyet i
