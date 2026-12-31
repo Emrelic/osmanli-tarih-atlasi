@@ -4648,8 +4648,6 @@ BILINEN_AYRI = {
      "Bolşevikler Kiev'i yeniden aldı"),  # no 152 AYRI: Kiev 1918 Direktuvar / sonraki Bolşevik alışı
     ("Bolşevikler Kiev'i yeniden ele geçirdi",
      "Bolşevikler Kiev'i yeniden aldı"),  # no 153 AYRI: Kiev 1919 / sonraki Bolşevik alışı
-    ("Saint-Germain Antlaşması yürürlüğe girdi — Güney Tirol ve Tarvis’in İtalya’ya geçişi kesinleşti",
-     "Güney Tirol'le birlikte eski Avusturya–İsviçre sınırının bir kesimi İtalya–İsviçre sınırı oldu"),  # no 155 PARCA: Saint-Germain (Güney Tirol / İsviçre sınırı)
     ('Hârizm Halk Cumhuriyeti ilân edildi',
      'Buhara Halk Sovyet Cumhuriyeti ilan edildi'),  # no 157 AYRI: Hârizm / Buhara cumhuriyetleri
     ("Filistin'de İngiliz sivil manda idaresi kuruldu — Osmanlı'dan alınan topraklarda askerî yönetimin sonu",
