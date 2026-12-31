@@ -1,0 +1,36 @@
+kuzey-amerika	#43	olaylar_gezginler.js:159	Lewis ve Clark Güzergâhı 1804-06 (Camp Dubois – St. Charles 
+kuzey-amerika	#67	olaylar_gezginler.js:199	Oregon Yolu — Parkman 1846 doğu kesimi (Westport – Big Blue 
+kuzey-amerika	#77	?	Komodor Perry'nin "Kara Gemileri" Uraga'ya demirledi
+kuzey-amerika	#98	devletler.js:19633	Amerika Konfedere Devletleri hükûmeti dağıldı: Jefferson Dav
+kuzey-amerika	#114	kronoloji_sinir_nokta2.js:72	ABD kuvvetleri Birinci Filipin Cumhuriyeti'nin başkenti Malo
+kuzey-amerika	#118	kronoloji_sinir_nokta2.js:73	Filipinler'de askerî yönetim sona erdi, Taft sivil vali oldu
+kuzey-amerika	#132	devletler.js:19658	Danimarka Batı Hint Adaları (Charlotte Amalie/St. Thomas, Ch
+kuzey-amerika	#688	olaylar_gezginler.js:109	Fransız Kanada nehir yolu — Champlain 1615 (Quebec – Sault S
+orta-amerika	#4	olaylar_gezginler.js:80	Cortés'in 1519 yürüyüşü (Cempoala – Tlaxcala – Cholula – Ten
+orta-amerika	#5	olaylar_gezginler.js:81	Cortés'in 1519 yürüyüşü — Bernal Díaz'ın anlatımı (Cempoala 
+orta-amerika	#19	kronoloji_sinir_nokta2.js:56	Dessalines Gonaïves'te Haiti'nin bağımsızlığını ilan etti; S
+orta-amerika	#61	olaylar_gezginler.js:192	Eski İspanyol Yolu — Fremont 1844 kesimi (Mojave Nehri – Las
+orta-amerika	#111	olaylar_gezginler.js:98	Legazpi: Barra de Navidad – Guam – Cebu (1564-65)
+orta-amerika	#148	olaylar_gezginler.js:88	Cortés'in Hibueras (Honduras) seferi (Mexico – Coatzacoalcos
+orta-amerika	#149	?	Mixteca İspanyol encomienda düzenine girdi (Yeni İspanya, Ge
+orta-amerika-karayip	#2	devletler.js:17229	Antigua ve Barbuda bağımsızlığını kazandı (Barbuda, Codringt
+orta-amerika-karayip	#25	kronoloji_sinir_halef_1923_2000.js:211	Barbados Britanya'dan bağımsızlığını kazandı (Speightstown, 
+orta-amerika-karayip	#41	kronoloji_sinir_halef_1923_2000.js:140	Batı Hint Federasyonu resmen kuruldu (Chaguaramas, Bridgetow
+orta-amerika-karayip	#49	kronoloji_sinir_halef_1923_2000.js:180	Batı Hint Federasyonu feshedildi (Chaguaramas, Bridgetown, C
+orta-amerika-karayip	#65	devletler.js:19658	Danimarka Batı Hint Adaları (Charlotte Amalie/St. Thomas, Ch
+orta-amerika-karayip	#87	kronoloji_sinir_halef_1923_2000.js:264	Dominika Britanya'dan bağımsız oldu (Portsmouth)
+orta-amerika-karayip	#106	kronoloji_sinir_halef_1923_2000.js:239	Grenada Britanya'dan bağımsız oldu (St. George's, Gouyave, G
+orta-amerika-karayip	#109	kronoloji_sinir_halef_1923_2000.js:267	Grenada'da Yeni Mücevher Hareketi darbesi: Halkın Devrimci H
+orta-amerika-karayip	#113	kronoloji_sinir_halef_1923_2000.js:284	ABD öncülüğündeki Grenada işgaliyle Devrimci Halk Hükümeti ç
+orta-amerika-karayip	#146	kronoloji_sinir_halef_1923_2000.js:131	Krallık Statüsü ile Hollanda Antilleri eşit ortak ülke oldu 
+orta-amerika-karayip	#280	kronoloji_sinir_halef_1923_2000.js:273	Panama Kanalı Bölgesi, Torrijos-Carter antlaşmalarının yürür
+orta-amerika-karayip	#299	kronoloji_sinir_nokta2.js:56	Dessalines Gonaïves'te Haiti'nin bağımsızlığını ilan etti; S
+orta-amerika-karayip	#301	kronoloji_sinir_halef_1923_2000.js:283	Saint Kitts ve Nevis bağımsızlığını kazandı (Nevis, Charlest
+orta-amerika-karayip	#310	kronoloji_sinir_halef_1923_2000.js:266	Saint Lucia Britanya'dan bağımsız oldu (Vieux Fort)
+orta-amerika-karayip	#316	devletler.js:17218	Saint Vincent ve Grenadinler Birleşik Krallık'tan bağımsızlı
+guney-amerika	#274	olaylar_gezginler.js:89	Pizarro seferi güzergâhı (San Miguel – Sechura – Motupe – La
+guney-amerika	#276	olaylar_gezginler.js:90	Hernando Pizarro seferi (Cajamarca – Huamachuco – Corongo – 
+guney-amerika	#450	kronoloji_sinir_nokta2.js:41	Portekiz kuvvetleri Palmares'in merkezi Cerca do Macaco'yu y
+guney-amerika	#467	kronoloji_sinir_nokta2.js:59	Dom Pedro Brezilya'nın Portekiz'den bağımsızlığını ilan etti
+guney-amerika	#475	kronoloji_sinir_nokta2.js:69	Racedo'nun 3. Seferi Birliği Sarmiento'dan Ranquel ülkesine 
+guney-amerika	#540	kronoloji_sinir_nokta2.js:60	Uruguay ordusu Salsipuedes'te Charrúa'ları bozguna uğratarak
