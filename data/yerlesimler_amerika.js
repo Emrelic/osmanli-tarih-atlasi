@@ -360,8 +360,8 @@ window.YERLESIMLER_AMERIKA = [
 // yalnız `bit:` bırakıldı — "burası kasten boş" DEĞİL "şehir artık yok".
 
 { ad:"Zaculeu", tur:"sehir", lat:15.3486, lon:-91.4886, g:0, k:2,
-  bit:"1525-01-01",
-  s:[{f:"1281-01-01",t:"1525-01-01",d:"maya-sehir-devletleri"}] },
+  bit:"1525-10-01",
+  s:[{f:"1281-01-01",t:"1525-10-01",d:"maya-sehir-devletleri",kesinlik:{t:"ay"},ic_not:"bitiş 1525-01-01 → 1525-10-01: m-010793, Ekim 1525 (ay hassasiyeti). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
   // Gonzalo de Alvarado 1525'te açlıkla teslim aldı.
 // kaynak: Tulane Univ. "Exhibits" (Zaculeu kazı tarihçesi).
 // k gerekçesi: bölgesel Mam krallığı başkenti, 1450'den beri K'iche'ye tâbi — k:2
@@ -1077,8 +1077,8 @@ window.YERLESIMLER_AMERIKA = [
 //         1865-03-03: Restorasyon Savaşı zaferi.
 // k gerekçesi: adanın ilk ve en büyük İspanyol şehri — k:1
 
-{ ad:"Baracoa", tur:"sehir", lat:20.3467, lon:-74.4958, g:0, k:3, kur:"1511-08-15",
-  s:[{f:"1511-08-15",t:"1898-12-10",d:"ispanya",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Baracoa kuruldu — Küba'nın İspanyol fethinin ilk kasabası» (1511-08-15, yer kolu) kaynağı — Irene A. Wright, The Early History of Cuba, 1492-1586 (New York: Macmillan, 1916) — Velázquez'in Küba yerleşimi üzerine standart inceleme · hassasiyet: YIL (1511) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
+{ ad:"Baracoa", tur:"sehir", lat:20.3467, lon:-74.4958, g:0, k:3, kur:"1511-01-01",
+  s:[{f:"1511-01-01",t:"1898-12-10",d:"ispanya",kesinlik:{f:"yil"},ic_not:"başlangıç 1511-08-15 → 1511-01-01: 15 Ağustos yalnız geleneksel yortu günü, kaynak yılı verir (m-010516). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Baracoa kuruldu — Küba'nın İspanyol fethinin ilk kasabası» (1511-08-15, yer kolu) kaynağı — Irene A. Wright, The Early History of Cuba, 1492-1586 (New York: Macmillan, 1916) — Velázquez'in Küba yerleşimi üzerine standart inceleme · hassasiyet: YIL (1511) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},
      {f:"1898-12-10",t:"1902-05-20",d:"abd"},
      {f:"1902-05-20",t:"2000-12-31",d:"kuba-cumhuriyeti"}] },
 // kaynak: peoplesworld.org (500. yıldönümü haberi) + Diego Velázquez biyografik girişi

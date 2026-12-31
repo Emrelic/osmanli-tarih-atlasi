@@ -1,0 +1,3489 @@
+{
+ "not": "DUZELT-AMERIKA-3112: metni, günü değişen ya da silinen maddeler; ceviri_* dosyalarına dokunulmadı.",
+ "maddeler": [
+  {
+   "kimlik": "m-008455",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "1350-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Grand Village'ın höyükleri Plaquemine döneminde, yaklaşık 1350'den itibaren inşa edildi. Alanın yaklaşık 1680'den itibaren Natchez şefliğinin ana kasabası ve başkenti olduğu kaydedilir."
+  },
+  {
+   "kimlik": "m-009666",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1450-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1350-1450 arası höyük inşası ve merkezî ritüel faaliyet azaldı, halk dağıldı; 15. yüzyıl ortasında Moundville tören merkezi olarak terk edildi. Tarih yaklaşıktır."
+  },
+  {
+   "kimlik": "m-009671",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1450-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Beş Ulus (Haudenosaunee) Konfederasyonu'nun kuruluşu (15. yüzyıl ortası)",
+   "d": "Beş Ulus (Haudenosaunee) Konfederasyonu'nun kuruluşu (15. yüzyıl ortası)."
+  },
+  {
+   "kimlik": "m-009938",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1470-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Chimu, Pachacuti Inca Yupanqui döneminde İnka'ya tabi kılındı",
+   "d": "Chimu, Pachacuti Inca Yupanqui döneminde İnka'ya tabi kılındı."
+  },
+  {
+   "kimlik": "m-010516",
+   "dosya": "data/olaylar_amerika_0920.js",
+   "t": "1511-01-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1511-08-15"
+  },
+  {
+   "kimlik": "m-010691",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1519-08-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Cempoala → Xico → Ixhuacan → Xocotla → Ixtacamaxtitlan → Tlaxcala → Cholula → Amecameca → Cuitlahuac → Iztapalapa → Tenochtitlan."
+  },
+  {
+   "kimlik": "m-010692",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1519-08-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Cempoala → Xalapa → Xico → Xocotla → Tlaxcala → Cholula → Tlalmanalco → Iztapalapa → Tenochtitlan."
+  },
+  {
+   "kimlik": "m-010718",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1521-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Tilantongo'da Mixtek krallığı dönemi sona erdi; sonraki yönetim belirsiz",
+   "d": "Tilantongo'da Mixtek krallığı yönetiminden sonra yerin kime bağlı olduğu belirsizdir."
+  },
+  {
+   "kimlik": "m-010736",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1521-08-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Üç ay süren kuşatmanın sonunda son Aztek hükümdarı Cuauhtémoc danışmanlarıyla görüşüp teslim olmaya karar verdi ve gölde yakalandı. Kuşatmayı İspanyollar, Tlaxcala ve Texcoco gibi yerli müttefiklerin gücüyle kazandı."
+  },
+  {
+   "kimlik": "m-010789",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1524-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Tenochtitlan → Coatzacoalcos → Acalan (Itzamkanac) → Taiza (Petén İtza) → Nito."
+  },
+  {
+   "kimlik": "m-010791",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1525-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Tilantongo, Cortés ve Audiencia dönemindeki Yeni İspanya yönetimine (1521-1535) girdi."
+  },
+  {
+   "kimlik": "m-010793",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1525-10-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1525-01-01"
+  },
+  {
+   "kimlik": "m-010906",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1532-09-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Piura (San Miguel) → Sechura → Motupe → La Ramada (Jequetepeque vadisi) → Cajamarca."
+  },
+  {
+   "kimlik": "m-010916",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1533-01-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Cajamarca → Huamachuco → Corongo → Huaraz → Huaura → Pachacamac."
+  },
+  {
+   "kimlik": "m-010960",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1535-04-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Tilantongo, doğrudan Cortés ve Audiencia yönetiminden (1521-1535) Yeni İspanya Genel Valiliği yönetimine geçti."
+  },
+  {
+   "kimlik": "m-011426",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1564-11-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Barra de Navidad → Guam → Cebu."
+  },
+  {
+   "kimlik": "m-011603",
+   "dosya": "data/kronoloji_cok_ince_kuzey_amerika.js",
+   "t": "1576-08-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1576-01-01"
+  },
+  {
+   "kimlik": "m-011628",
+   "dosya": "data/kronoloji_cok_orta_amerika.js",
+   "t": "1577-07-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kaptan Alberto del Canto, Coahuila'da Villa de Santiago del Saltillo'yu 1577'de kurdu; kuruluşun günü kesin değildir, Aziz Yakup günü olan 25 Temmuz'da kutlanır."
+  },
+  {
+   "kimlik": "m-012147",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1615-07-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Quebec → Sault Saint-Louis (Montréal) → Nipissing Gölü → Otoueacha (Huron köyü) → Carhagouha."
+  },
+  {
+   "kimlik": "m-012993",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1694-02-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Domingos Jorge Velho ve Bernardo Vieira de Melo komutasındaki topçulu ve yerli destekli Portekiz-Brezilya seferi, 42 günlük kuşatmanın ardından 6 Şubat 1694'te Palmares'in merkezi Cerca do Macaco'yu yok etti. Zumbi kaçıp direndi ve 20 Kasım 1695'te öldürüldü. Bazı anlatımlar Ocak 1694 der; 6 Şubat daha yaygındır."
+  },
+  {
+   "kimlik": "m-013268",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1717-05-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Bourbon idari reformuyla, V. Felipe'nin fermanıyla Bogotá merkezli Yeni Granada Valiliği kuruldu; Kolombiya, Panama, Ekvador ve Venezuela'yı kapsıyordu. Valilik 1723'te kaldırıldı, 1739'da kalıcı olarak yeniden kuruldu."
+  },
+  {
+   "kimlik": "m-013534",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1739-08-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Savaş ve kaçakçılık tehdidi karşısında 1723'te kaldırılan Yeni Granada Valiliği bir kraliyet fermanıyla kalıcı olarak yeniden kuruldu; başkent Santa Fe de Bogotá kaldı. Valilik 1810'a kadar sürdü."
+  },
+  {
+   "kimlik": "m-013677",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1756-02-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Madrid Antlaşması gereği Sete Povos misyonlarının Portekiz'e bırakılmasına direnen Guaraní birlikleri, İspanyol-Portekiz ortak ordusuna yenildi; Sepé Tiaraju günler önce öldürülmüştü. Yenilgi, Cizvit misyon sisteminin sonunu hızlandırdı. Muharebede yaklaşık 1.500 Guaraní öldürüldü."
+  },
+  {
+   "kimlik": "m-013879",
+   "dosya": "data/kronoloji_cok_ince_kuzey_amerika.js",
+   "t": "1774-07-01",
+   "alanlar": [
+    "t",
+    "d"
+   ],
+   "d": "Juan Pérez'in Santiago gemisiyle Kuzeybatı kıyısını keşfe gönderilen İspanyol seferi, bugünkü Haida Gwaii'nin en kuzey adası açıklarında Hayda kanolarıyla karşılaştı. Hayda, kürklerini kumaş, boncuk ve bakır parçalarıyla takas etmeye istekliydi. Bu, Hayda ile Avrupalılar arasındaki ilk belgelenmiş temastır.",
+   "eski_t": "1774-01-01"
+  },
+  {
+   "kimlik": "m-013885",
+   "dosya": "data/kronoloji_cok_kuzey_amerika.js",
+   "t": "1774-06-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiliz Parlamentosu 22 Haziran 1774 tarihli yasayla, 1763'te Fransa'dan alınan Quebec eyaletinde Fransız medeni hukukunu ve Katolik Kilisesi'nin haklarını tanıdı, eyalet sınırlarını Ohio Irmağı'na ve Büyük Göller'e doğru genişletti. On Üç Koloni bu yasayı Dayanılmaz Yasalar arasında saydı. Yasa 1 Mayıs 1775'te yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-013938",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1777-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İspanya ile Portekiz, Madrid Antlaşması'nın iptalinden sonra Río de la Plata'daki sınırı San Ildefonso'da yeniden çizdi: Colonia do Sacramento ve Sete Povos İspanya'ya, Santa Catarina ve Rio Grande do Sul kıyıları Portekiz'e kaldı."
+  },
+  {
+   "kimlik": "m-013980",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1780-11-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Cusco yakınında José Gabriel Condorcanqui, Túpac Amaru II adıyla Tinta'da bölge yöneticisi Arriaga'yı yakalayıp ayaklanmayı başlattı; isyan kısa sürede Cusco'dan Altiplano'ya yayıldı. Bourbon vergi ve mita baskısına karşı And toplumlarını birleştirdi. İsyan 1781-1783 arasında bastırıldı."
+  },
+  {
+   "kimlik": "m-014245",
+   "dosya": "data/kronoloji_cok_kuzey_amerika_k2.js",
+   "t": "1794-11-19",
+   "silindi": true,
+   "kalan": "m-038939"
+  },
+  {
+   "kimlik": "m-014338",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1798-04-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "15 Nisan'da kente giren Fransız birliklerinin gölgesinde ilhak antlaşması imzalandı; Cenevre ve çevresi Léman departmanı olarak Fransız Cumhuriyeti'ne katıldı."
+  },
+  {
+   "kimlik": "m-014440",
+   "dosya": "data/olaylar_kamerika.js",
+   "t": "1803-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1803'te James Körfezi'nin doğu kıyısında, La Grande (Big River) yöresinde Kuzeybatı Şirketi ile Hudson's Bay Company rekabete girdi: Nor'Wester Duncan McDougall bir post kurdu, HBC postasını ise 1803-1806 arasında George Atkinson yönetti. Kuzeybatı Şirketi sonunda bölgeden çekildi (1805 ya da 1806). HBC'nin Big River postası 1813'te kapandı; Fort George adlı kalıcı post 1837'de yerleşti."
+  },
+  {
+   "kimlik": "m-014452",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1803-07-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1803'te çıkan bir kraliyet kararıyla Guayaquil yönetimi askerî ve ticarî işlerde Yeni Granada Valiliği'nden alınıp Peru Valiliği'ne bağlandı."
+  },
+  {
+   "kimlik": "m-014458",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1804-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Jean-Jacques Dessalines 1 Ocak 1804'te Gonaïves'te Bağımsızlık Bildirgesi'ni okuttu; eski Fransız Saint-Domingue Haiti adıyla bağımsız oldu. Cap-Français ve Port-au-Prince 1803'te Fransız birliklerinin çekilmesiyle ele geçirilmişti."
+  },
+  {
+   "kimlik": "m-014469",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1804-05-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Camp River Dubois → St. Charles → Council Bluff → Fort Mandan → Great Falls (Missouri) → Three Forks (Missouri) → Travelers' Rest → Fort Clatsop."
+  },
+  {
+   "kimlik": "m-014492",
+   "dosya": "data/kronoloji_cok_ince_kuzey_amerika.js",
+   "t": "1805-08-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kıta Bölünme Hattı'nı geçmek için ata ihtiyaç duyan sefer, Lewis'in 13 Ağustos'ta Lemhi Geçidi'ni aşarak Lemhi Şoşonileriyle kurduğu temasla bunu sağladı. 17 Ağustos'ta Camp Fortunate'te seferin tercümanı Sacagawea, Şoşoni şefi Cameahwait'in kız kardeşi olduğunu anladı. Şoşoniler seferi atlar ve Bitterroot dağlarını aşacak bir kılavuzla donattı."
+  },
+  {
+   "kimlik": "m-014553",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1807-07-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "General Whitelocke komutasındaki büyük İngiliz kuvveti Buenos Aires'e saldırdı ve şehirdeki milislerin direnişi karşısında teslim olmak zorunda kaldı. Zafer, 1810 Mayıs Devrimi'ne giden özyönetim deneyimini pekiştirdi."
+  },
+  {
+   "kimlik": "m-014626",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1810-07-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Santa Fe de Bogotá'da bir kalabalık, sözde Llorente Vazo olayının ardından meclisi toplayıp Yeni Granada Yüksek Juntası'nı kurdu; İspanyol vali görevden alındı ve valilik dağılma sürecine girdi. Bu tarih Kolombiya'da bağımsızlık günü olarak anılır."
+  },
+  {
+   "kimlik": "m-014896",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1821-09-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Tilantongo, Yeni İspanya Genel Valiliği yönetiminden bağımsız Meksika'ya geçti. Iturbide'nin başındaki kuvvet Üç Garanti Ordusu'ydu (Trigarante)."
+  },
+  {
+   "kimlik": "m-014917",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1822-09-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Naip Dom Pedro 7 Eylül 1822'de Ipiranga'da Brezilya'nın Portekiz'den ayrıldığını ilan etti; 1 Aralık 1822'de imparator olarak taç giydi. Bağımsızlık günü olarak 7 Eylül geleneksel kabuldür; olayın ayrıntıları tarihçilerce tartışmalıdır."
+  },
+  {
+   "kimlik": "m-014975",
+   "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+   "t": "1826-01-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Chiloé, Şili anakarasının bağımsızlığından (1818) sonra da İspanyol kalmıştı; Tantauco Antlaşması'yla Şili'ye katıldı."
+  },
+  {
+   "kimlik": "m-014976",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1826-01-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Chiloé'deki son kralcı yönetim Tantauco Antlaşması ile Şili'ye devredildi; adalar 1826'da Şili'ye katıldı."
+  },
+  {
+   "kimlik": "m-015043",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1828-08-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Britanya'nın arabuluculuğuyla Rio de Janeiro'da imzalanan antlaşmada Brezilya ve Arjantin Banda Oriental üzerindeki haklarından vazgeçti; ülke Uruguay adıyla bağımsız devlet oldu. Britanya, bölgedeki ticaretini korumak için Brezilya ile Arjantin arasında bir tampon devlet istiyordu."
+  },
+  {
+   "kimlik": "m-015051",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1829-02-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sucre komutasındaki Gran Kolombiya kuvvetleri Tarqui'de Peru ordusunu yendi; Peru–Gran Kolombiya Savaşı (1828–29) böylece Kolombiya lehine sonlandı. Girón Antlaşması kısa süre sonra imzalandı."
+  },
+  {
+   "kimlik": "m-015067",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1829-09-22",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Guayaquil Antlaşması — Peru–Gran Kolombiya sınırı Tumbes–Marañón hattı olarak belirlendi"
+  },
+  {
+   "kimlik": "m-015115",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1831-04-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Cumhurbaşkanı Fructuoso Rivera komutasındaki Uruguay ordusu 11 Nisan 1831'de Salsipuedes Deresi kıyısında Charrúa'lara saldırdı; resmî rapora göre 40 ölü, 300 esir verildi. Olay Charrúa'nın ayrı siyasi varlığını fiilen bitirdi."
+  },
+  {
+   "kimlik": "m-015216",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1835-09-20",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Farroupilha Devrimi başladı — Rio Grande do Sul'da ayrılıkçı savaş"
+  },
+  {
+   "kimlik": "m-015376",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1844-04-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Mojave Nehri → Las Vegas → Las Vegas de Santa Clara → Sevier Nehri → Utah Gölü."
+  },
+  {
+   "kimlik": "m-015405",
+   "dosya": "data/olaylar_gezginler.js",
+   "t": "1846-05-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Güzergâh: Westport (Missouri sınırı) → Big Blue geçişi → Fort Laramie."
+  },
+  {
+   "kimlik": "m-015407",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1846-06-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1818'de ertelenen Oregon meselesi 1846'da çözüldü. Sınır Kayalık Dağlar'ın zirvesinden 49. paralel boyunca Georgia Boğazı'na, oradan Juan de Fuca Boğazı üzerinden Pasifik'e uzatıldı; Vancouver Adası'nın tamamı Britanya'da kaldı. ABD Senatosu antlaşmayı 18 Haziran 1846'da onayladı. Antlaşma 15 Haziran 1846'da Washington'da imzalandı."
+  },
+  {
+   "kimlik": "m-015408",
+   "dosya": "data/kronoloji_cok_kuzey_amerika.js",
+   "t": "1846-06-15",
+   "silindi": true,
+   "kalan": "m-015407"
+  },
+  {
+   "kimlik": "m-015433",
+   "dosya": "data/kronoloji_cok_kuzey_amerika_k2.js",
+   "t": "1848-01-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "James Marshall'ın Coloma'daki kereste değirmeninde bulduğu altın, Guadalupe Hidalgo Antlaşması'ndan günler önce Kaliforniya'ya büyük göç dalgası başlattı."
+  },
+  {
+   "kimlik": "m-015519",
+   "dosya": "data/kronoloji_cok_ince_kuzey_amerika.js",
+   "t": "1851-09-17",
+   "silindi": true,
+   "kalan": "m-015520"
+  },
+  {
+   "kimlik": "m-015520",
+   "dosya": "data/olaylar_kamerika.js",
+   "t": "1851-09-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "ABD ile Kuzey Ovalar halkları arasında imzalanan antlaşma, Lakota, Karga, Mandan, Hidatsa, Arikara, Şayen, Arapaho ve Assiniboine topraklarının sınırlarını ilk kez yazılı olarak tanımladı ve göçmen yollarının güvenliği karşılığında yıllık ödeme vaat etti. Horse Creek Antlaşması adıyla da anılır. Ova halklarının tarihteki en kalabalık buluşmasına 10.000'i aşkın kişi geldi; Oglala ve Brulé Lakotaları altı şef temsil etti. Antlaşmanın onayı tartışmalıdır: Senato'nun metni değiştirip 24 Mayıs 1852'de onayladığı da, hiç onaylamadığı da yazılır. Sınırlar kısa sürede aşıldı."
+  },
+  {
+   "kimlik": "m-015548",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1853-07-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "ABD Başkanı adına gelen Commodore Matthew Perry'nin dört buharlı savaş gemisi, iki buçuk asırlık sakoku'yu zorla sona erdirmek üzere Edo Körfezi'ne girdi; şogunluk, gemilerin ateş gücü karşısında müzakereyi kabul etmek zorunda kaldı ve ertesi yıl imzalanan Kanagawa Sözleşmesi Japonya'nın Batı'ya açılışının ilk adımı oldu."
+  },
+  {
+   "kimlik": "m-015642",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1858-04-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "15 Nisan 1858 tarihli antlaşmanın 2. maddesi iki ülke arasındaki sınırı tarif etti. Nikaragua antlaşmanın geçerliliğine sonradan itiraz etti; ABD Başkanı Cleveland'ın Mart 1888 hakem kararı antlaşmayı geçerli saydı. Hat, E. P. Alexander'ın 1897–1900 kararlarıyla arazide işaretlendi."
+  },
+  {
+   "kimlik": "m-015832",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1865-05-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Richmond 3 Nisan 1865'te düştü, Lee 9 Nisan'da teslim oldu; Davis'in Washington (Georgia) kasabasındaki son kabine toplantısında Konfedere hükümet fiilen dağıtıldı (4 ya da 5 Mayıs). Davis 10 Mayıs'ta yakalandı."
+  },
+  {
+   "kimlik": "m-015912",
+   "dosya": "data/olaylar_kamerika.js",
+   "t": "1868-07-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Doğu Şoşonileri ile Bannockların ABD ile imzaladığı antlaşma, Washakie önderliğindeki Şoşonilere Wind River havzasında bir rezervasyon tanıdı. Şoşoniler, ovalarda ABD'ye karşı savaşan öteki halkların aksine ittifak yolunu seçmiş ve yurtlarının bir bölümünü bu sayede elde tutmuştu. Antlaşma, Büyük Havza'nın kuzey kesimindeki Şoşoni topraklarının hukukî statüsünü belirledi. Bu, 1863'teki ilk antlaşmadan sonra yapılan ikinci Fort Bridger antlaşmasıydı."
+  },
+  {
+   "kimlik": "m-016054",
+   "dosya": "data/kronoloji_cok_ince_kuzey_amerika.js",
+   "t": "1874-09-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kanada hükümeti adına Vali Alexander Morris başkanlığındaki komisyon, Fort Qu'Appelle'de Kri, Saulteaux ve Assiniboine önderleriyle görüştü. Kri önderleri, görüşmelere geçmeden önce Hudson's Bay Company'nin bu toprakları nasıl satabildiğini sordu. Günlerce süren gerginlikten sonra on üç şef antlaşmaya imza koydu ve bugünkü güney Saskatchewan'ın büyük kısmı ile komşu toprakları kapsayan yaklaşık 195.000 km² Kanada'ya bırakıldı. Karşılığında rezerv toprağı, yıllık ödeme, okul ve tarım aletleri vaat edildi."
+  },
+  {
+   "kimlik": "m-016183",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1879-04-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Albay Eduardo Racedo komutasındaki 3. Seferi Birlik 1879 Nisan'ında Fuerte Sarmiento'dan Ranquel topraklarına (Mariano Rosas, Epumer, Baigorrita yurtları, Leubucó) girdi; Nisan-Ağustos 1879'da esirler Pitral Lauquen kampında toplandı. Ordu Leubucó'nun yanı sıra Poitahué'yi de ele geçirdi. Rudecindo Roca, Leubucó önderi Epumer'i esir aldı; Epumer 1880'de Martín García adasına hapsedildi. Teslimin kesin günü bilinmiyor."
+  },
+  {
+   "kimlik": "m-016200",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1879-11-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Pasifik Savaşı'nda Şili, 2 Kasım 1879'da Pisagua'ya çıkarma yaptı; Tarapacá bölgesi (Iquique dahil) izleyen haftalarda Şili idaresine girdi, devir 20 Ekim 1883 Ancón Antlaşması'yla kesinleşti."
+  },
+  {
+   "kimlik": "m-016257",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1882-09-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "27 Eylül 1882 tarihli antlaşmanın 1. maddesiyle Guatemala, Chiapas ve Soconusco üzerindeki iddialarından vazgeçti; 3. madde hattı sekiz kesim hâlinde tarif etti. 1883 protokolüyle kurulan sınır komisyonları hattı sütun ve anıtlarla işaretledi ve bu iş Mayıs 1899'da bitti. Salinas (Chixoy) kesimindeki belirsizliği 1 Nisan 1895 sözleşmesi giderdi."
+  },
+  {
+   "kimlik": "m-016272",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1883-10-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Peru ile Şili arasındaki savaşı bitiren Ancón Antlaşması 20 Ekim 1883'te imzalandı. Peru, Tarapacá eyaletini koşulsuz olarak Şili'ye bıraktı. Tacna ve Arica geçici olarak Şili yönetiminde kaldı; egemenliğin kime ait olacağını on yıl sonra yapılacak bir halk oylaması belirleyecekti. Oylama hiç yapılmadı ve mesele 1929 Lima Antlaşması'na kadar çözülemedi."
+  },
+  {
+   "kimlik": "m-016376",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1888-07-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Pasifik Savaşı'nda Bolivya'dan alınan Litoral, 12 Temmuz 1888'de Şili'nin Antofagasta ili olarak örgütlendi (üç departman: Tocopilla, Antofagasta, Taltal); Tocopilla bu tarihten itibaren Şili departmanı sayılmıştır (1879–1888 arası askerî işgal, 1884'te Valparaíso Mütarekesi)."
+  },
+  {
+   "kimlik": "m-016384",
+   "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+   "t": "1889-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1887 tarihli yasaya dayanan ve 17 Kasım 1888'de çıkarılan kraliyet kararıyla iki koloni 1 Ocak 1889'dan başlayarak Trinidad ve Tobago adıyla tek koloni oldu."
+  },
+  {
+   "kimlik": "m-016580",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1899-03-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "25 Mart 1899'da başlayan kuzey taarruzunun ardından General MacArthur komutasındaki Amerikan birlikleri 31 Mart 1899'da Malolos'u aldı; Filipin hükümeti 29 Mart'ta San Isidro'ya çekilmişti. Şehir geri çekilen Filipinli kuvvetlerce kısmen yakılmıştı."
+  },
+  {
+   "kimlik": "m-016620",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1901-07-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Başkan McKinley'in 21 Haziran 1901 tarihli yürütme emri, Filipinler'de sivil işlerdeki yürütme yetkisini askerî validen Filipin Komisyonu başkanına devretti; William H. Taft 4 Temmuz 1901'de ilk sivil vali olarak yemin etti. Askerî yetki isyanın sürdüğü bölgelerde kaldı."
+  },
+  {
+   "kimlik": "m-016968",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1914-08-04",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kanada Dominyonu, İngiltere Ağustos 1914'te savaşa girdiği anda kendiliğinden savaş haline geçti; ayrı bir savaş ilanı yapmadı. İngiltere'nin Almanya'ya savaş ilanı 4 Ağustos 1914'tür."
+  },
+  {
+   "kimlik": "m-017058",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1915-05-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiliz yolcu gemisi Lusitania 7 Mayıs 1915'te bir Alman denizaltısı tarafından batırıldı. ABD'nin 1917'de savaşa girmesinin başlıca sebebi Alman denizaltılarının Amerikan ticaret gemilerini batırmasıydı."
+  },
+  {
+   "kimlik": "m-017201",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1917-03-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "4 Ağustos 1916 antlaşması uyarınca Danimarka adaları 25 milyon dolar altın karşılığında ABD'ye bıraktı; onaylar 17 Ocak 1917'de teati edildi, ödeme ve fiilî devir 31 Mart 1917'de gerçekleşti. Adalar Virgin Islands adıyla Deniz Bakanlığı yönetimine girdi. Devir günü Transfer Day adıyla anılır."
+  },
+  {
+   "kimlik": "m-017205",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-04-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Panama, Almanya ile ilişkilerini 7 Nisan 1917'de kesti. Panama Avusturya-Macaristan'a 10 Aralık 1917'de savaş ilan etti."
+  },
+  {
+   "kimlik": "m-017207",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-04-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Brezilya, Almanya ile ilişkilerini 11 Nisan 1917'de kesti."
+  },
+  {
+   "kimlik": "m-017208",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-04-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Bolivya, Almanya ile ilişkilerini 13 Nisan 1917'de kesti."
+  },
+  {
+   "kimlik": "m-017212",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-04-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Guatemala, Almanya ile ilişkilerini 27 Nisan 1917'de kesti."
+  },
+  {
+   "kimlik": "m-017215",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-05-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Honduras, Almanya ile ilişkilerini 17 Mayıs 1917'de kesti."
+  },
+  {
+   "kimlik": "m-017216",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-05-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Nikaragua, Almanya ile ilişkilerini 19 Mayıs 1917'de kesti."
+  },
+  {
+   "kimlik": "m-017218",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-06-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Haiti, Almanya ile ilişkilerini 17 Haziran 1917'de kesti."
+  },
+  {
+   "kimlik": "m-017231",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-10-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Peru, Almanya ile ilişkilerini 6 Ekim 1917'de kesti."
+  },
+  {
+   "kimlik": "m-017232",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-10-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Uruguay, Almanya ile ilişkilerini 7 Ekim 1917'de kesti."
+  },
+  {
+   "kimlik": "m-017252",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-12-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ekvador, Almanya ile ilişkilerini 7 Aralık 1917'de kesti."
+  },
+  {
+   "kimlik": "m-017301",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1918-04-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İtilâf devletleri ortak başkomutanlık kurmaya karar verdi: 1917 Kasım'ında Yüksek Harp Kurulu oluşturuldu, 17 Nisan 1918'de de Fransız General Foch'un İtilâf orduları başkomutanı olmasında anlaşıldı."
+  },
+  {
+   "kimlik": "m-017327",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1918-07-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "15 Temmuz 1918'de Marne'da ikinci büyük muharebe başladı. Foch komutasındaki İtilâf karşı taarruzları yaz boyunca sürdü ve Almanlar geride hazırladıkları mevzilere çekildi."
+  },
+  {
+   "kimlik": "m-017382",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1918-11-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya 11 Kasım 1918'de Compiègne ormanında mütareke imzalayarak silah bıraktı. Dört yıl üç ay on bir gün süren savaşta İtilâf devletleri 5.152.115, Almanya ve müttefikleri 3.386.200 ölü verdi."
+  },
+  {
+   "kimlik": "m-017436",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1919-01-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Barış Konferansı 18 Ocak 1919'da Paris'te toplandı. Konferansta Almanya, Avusturya, Bulgaristan, Macaristan ve Osmanlı Devleti ile ayrı ayrı barış antlaşmaları hazırlandı; galipler Türkiye dışındaki yenik devletlere ağır barış şartları kabul ettirdi."
+  },
+  {
+   "kimlik": "m-017472",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1919-06-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanya Dışişleri Bakanı Hermann Müller 28 Haziran 1919'da Versay Antlaşması'nı imzaladı. Belçika bu antlaşmayla bağımsızlığına yeniden kavuştu ve Almanya'dan Malmedy ile çevresini aldı."
+  },
+  {
+   "kimlik": "m-017496",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1919-09-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "10 Eylül 1919'da Avusturya ile Saint-Germain Antlaşması imzalandı. Antlaşma Bukovina'nın Romanya'nın parçası olduğunu uluslararası alanda tanıdı."
+  },
+  {
+   "kimlik": "m-017813",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1926-11-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Londra'daki 1926 İmparatorluk Konferansı'nın Balfour komitesi, Britanya ile dominyonları (Kanada, Avustralya, Yeni Zelanda, Güney Afrika, İrlanda Serbest Devleti, Newfoundland) statüce eşit, birbirine bağımlı olmayan özerk topluluklar olarak tanımladı. Rapor konferansça tümüyle kabul edildi; dominyonların dış işlerinde bağımsızlaşmasının anayasal zemini oldu. Sınırlar değişmedi, egemenliğin niteliği değişti."
+  },
+  {
+   "kimlik": "m-017816",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1927-02-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Vincent Massey'in Kanada'nın ilk elçisi (Envoy Extraordinary) olarak güven mektubunu sunmasıyla ABD, Kanada'yı dış ilişkilerinde özerk bir devlet olarak tanıdı; 1 Haziran 1927'de Ottawa'da ABD elçiliği açıldı. 1926 Balfour Raporu'nun ilk somut dış yansımalarındandır."
+  },
+  {
+   "kimlik": "m-017829",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1928-08-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa ve ABD'nin öncülüğündeki pakt Paris'te on beş devlet tarafından imzalandı. Taraflar savaşı ulusal politika aracı olarak reddetti ve anlaşmazlıkları barışçı yollarla çözmeyi üstlendi. Doğrudan bir sınır değişikliği yaratmadı."
+  },
+  {
+   "kimlik": "m-017925",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1934-05-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Washington'da imzalanan İlişkiler Antlaşması, ABD'ye Küba'ya müdahale hakkı veren 22 Mayıs 1903 antlaşmasını yürürlükten kaldırdı; Küba'nın yarı-himaye statüsü sona erdi. Guantánamo deniz üssüne ilişkin kira hükümleri ise yürürlükte kaldı."
+  },
+  {
+   "kimlik": "m-017984",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1937-10-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1937-01-01"
+  },
+  {
+   "kimlik": "m-018147",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1941-10-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1941-01-01"
+  },
+  {
+   "kimlik": "m-018237",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1942-01-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Rio de Janeiro Protokolü ile Ekvador, tartışmalı Amazon topraklarını Peru'ya bıraktı (San Jose de los Nuevos Icaguates, San Miguel)",
+   "d": "Barış, Dostluk ve Sınırlar Protokolü Rio de Janeiro'da Peru ve Ekvador dışişleri bakanlarınca imzalandı; ABD, Brezilya, Şili ve Arjantin garantördü. Ekvador yaklaşık 200.000 km2 tartışmalı bölgeyi Peru'ya bıraktı; protokol 26 Şubat 1942'de yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-018262",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1942-11-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Eisenhower komutasındaki Amerikan ve İngiliz kuvvetleri Vichy yönetimindeki Fransız Kuzey Afrikası'na, Kazablanka, Oran ve Cezayir'e çıkarma yaptı. Kısa çatışmaların ardından Fas, Müttefik denetimine geçti; Vichy'nin Kuzey Afrika'daki otoritesi çöktü. Başbakan Laval aynı gün Vichy'nin ABD ile diplomatik ilişkileri kestiğini bildirdi. Üç gün sonra Almanya bütün Fransa'yı işgal etti."
+  },
+  {
+   "kimlik": "m-018263",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1942-11-08",
+   "silindi": true,
+   "kalan": "m-018262"
+  },
+  {
+   "kimlik": "m-018265",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1943-11-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1943-01-01"
+  },
+  {
+   "kimlik": "m-018267",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1943-01-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "ABD Başkanı Roosevelt ile İngiltere Başbakanı Churchill Kazablanka'da savaş stratejisini görüştü. Konferans sırasında Sultan V. Muhammed Roosevelt ile görüştü; sultanın Amerikalılar nezdindeki diplomatik girişimleri bu tarihten sonra sürdü."
+  },
+  {
+   "kimlik": "m-018372",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1944-09-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "ABD 5. Ordusu emrinde İtalya'ya gönderilen 25.000 kişilik Brezilya Seferî Kuvveti'nin (FEB) 6. Alay Muharebe Grubu Pisa'nın kuzeyinde Serchio vadisinde cepheye girdi. Brezilya, Avrupa'da savaşan tek Latin Amerika devleti oldu; FEB Mayıs 1945'e dek Gotik Hat'ta savaştı."
+  },
+  {
+   "kimlik": "m-018393",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1944-10-27",
+   "silindi": true,
+   "kalan": "m-029757"
+  },
+  {
+   "kimlik": "m-018423",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1945-02-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "24 Kasım-12 Aralık 1944 arasındaki dört başarısız saldırının ardından Brezilya Seferî Kuvveti beşinci hücumda Apeninler'deki Alman mevzii Monte Castello'yu aldı. FEB'in savaştaki en tanınmış zaferidir."
+  },
+  {
+   "kimlik": "m-018471",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-06-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Berlin Bildirgesi: Müttefikler Almanya'da yüksek otoriteyi üstlendi, ülke dört işgal bölgesine ayrıldı",
+   "d": "ABD, İngiltere, SSCB ve Fransa temsilcileri 5 Haziran 1945'te Berlin Bildirgesi ile Alman hükümetinin yerine geçerek Almanya'da en yüksek otoriteyi üstlendi; ülke dört işgal bölgesi ve Berlin'in dört sektöre bölünmesi kararlaştırıldı. Bu bildirgeyle 31 Aralık 1937 sınırları içindeki bütün Almanya (Hamburg, Münih, Dresden gibi Batı ve Doğu Alman şehirleri dahil) Müttefik işgal yönetimine geçti."
+  },
+  {
+   "kimlik": "m-018477",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1945-07-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "ABD, İngiltere ve SSCB hükûmet başkanları Truman, Churchill (sonra Attlee) ve Stalin işgal altındaki Almanya'nın geleceğini belirlemek üzere Potsdam'da toplandı. Almanya'nın yönetimi, Polonya'nın batı sınırı (Oder-Neisse) ve Doğu Prusya'nın Sovyetler Birliği ile Polonya arasında paylaşımı görüşüldü. Konferans 2 Ağustos'a kadar sürdü."
+  },
+  {
+   "kimlik": "m-018478",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-08-02",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Potsdam Anlaşması Königsberg'i (kuzey Doğu Prusya) Sovyetler Birliği'ne verdi"
+  },
+  {
+   "kimlik": "m-018496",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1945-09-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sovyet Kuril harekâtı 18 Ağustos'ta Şumşu'ya çıkarmayla başlamış, güney adalara 28 Ağustos-5 Eylül arasında ulaşmıştır. Ogasawara/Volkan adaları teslimden sonra ABD askerî idaresine, Hainan'daki Japon birlikleri teslimle Çin Cumhuriyeti'ne geçti. Bu teslimle birlikte Sovyet işgalindeki Etorofu adası (28 Ağustos-4 Eylül) Sovyetler Birliği denetimine geçti."
+  },
+  {
+   "kimlik": "m-018499",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-09-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "38. paralelin güneyindeki Japon kuvvetleri 9 Eylül 1945'te Seul'de Amerikan 24. Kolordusu komutanına teslim oldu; Kore Yarımadası'nın güneyi USAMGIK idaresine girdi."
+  },
+  {
+   "kimlik": "m-018522",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1946-07-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Filipinler bağımsızlığını kazandı: ABD ile Manila Antlaşması, Commonwealth yerine Filipinler Cumhuriyeti (Manila, Cebu, Jolo, Zamboanga)",
+   "d": "ABD, Treaty of General Relations ile 4 Temmuz 1946'da Filipin adalarındaki egemenliğini Filipinler Cumhuriyeti'ne devretti; Manuel Roxas ilk cumhurbaşkanı oldu. Bütün takımadalar devredildi. Bu bağımsızlıkla bütün takımada — Jolo, Kotabato, Iloilo, Vigan, Butuan, Naga, Batangas, Legazpi, Tuguegarao, Dagupan, Puerto Princesa ve Malolos — Filipinler Cumhuriyeti'ne geçti."
+  },
+  {
+   "kimlik": "m-018530",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-07-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Eski Japon manda adaları (Saipan, Pohnpei, Jaluit) ABD yönetiminde BM Pasifik Adaları Vesayet Bölgesi oldu",
+   "d": "BM Güvenlik Konseyi 2 Nisan 1947'de Pasifik Adaları Vesayet Anlaşması'nı onayladı; ABD Başkanı Truman anlaşmayı onaylayınca 18 Temmuz 1947'de yürürlüğe girdi. Marshall, Karolin ve Mariana adaları (Saipan, Pohnpei, Jaluit) ABD'ye vesayet olarak verildi. Bu olayla Tinian (House of Taga), Kolonia (Pohnpei) ve Koror (eski Japon manda adaları) ABD idaresindeki BM Pasifik Adaları Vesayet Toprağı'na geçti."
+  },
+  {
+   "kimlik": "m-018612",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1954-12-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Hollanda Krallığı Statüsü (Statuut voor het Koninkrijk) 15 Aralık 1954'te yürürlüğe girdi; Hollanda Antilleri (Curaçao-Willemstad, Bonaire-Kralendijk, Sint Maarten-Philipsburg, Sint Eustatius-Oranjestad ve Aruba-Oranjestad) ülke statüsü aldı."
+  },
+  {
+   "kimlik": "m-018633",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1958-01-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "British Caribbean Federation Act (1956) gereğince Batı Hint Federasyonu 3 Ocak 1958'de kuruldu."
+  },
+  {
+   "kimlik": "m-018676",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-05-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Jamaika'nın 1961 referandumuyla ayrılması ve Trinidad ile Tobago'nun çekilmesinin ardından West Indies Act uyarınca Federasyon 31 Mayıs 1962'de feshedildi."
+  },
+  {
+   "kimlik": "m-018705",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-05-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Britanya Guyanası Guyana adıyla bağımsız oldu (Georgetown, New Amsterdam, Kyk-over-al)",
+   "d": "Guyana Independence Act 1966 gereği 26 Mayıs 1966'dan itibaren Britanya Hükümeti sorumluluğu bıraktı, koloni Guyana adını aldı."
+  },
+  {
+   "kimlik": "m-018709",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-11-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Barbados Independence Act 1966 uyarınca 30 Kasım 1966 'atanmış gün' oldu; Britanya Barbados'un yönetiminden sorumlu olmaktan çıktı, Barbados Independence Order 1966 ile yeni anayasa yürürlüğe girdi. Speightstown ve Oistins yeni devletin toprağıdır."
+  },
+  {
+   "kimlik": "m-018739",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1973-07-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bahamalar Britanya'dan bağımsız oldu (Mangrove Cay)",
+   "d": "Bahamas Independence Act 1973 ile 10 Temmuz 1973'te tam bağımsızlık ve Commonwealth üyeliği."
+  },
+  {
+   "kimlik": "m-018740",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1974-02-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Grenada, Eric Gairy önderliğinde Britanya'dan bağımsızlığını kazandı (Gairy ilk başbakan). Ana ada ile Carriacou devletin toprağıdır."
+  },
+  {
+   "kimlik": "m-018766",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1978-11-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Dominika, 3 Kasım 1978'de Britanya'dan bağımsızlığını kazandı ve Commonwealth içinde cumhuriyet oldu; Patrick John ilk başbakandı. Portsmouth ülkenin kuzey kentidir. Bağımsızlıkla 1967'den beri süren ortak devlet statüsü sona erdi."
+  },
+  {
+   "kimlik": "m-018768",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-02-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Saint Lucia 22 Şubat 1979'da Britanya'dan bağımsız oldu (Kraliçe II. Elizabeth devlet başkanı kaldı); ilk başbakan John Compton, ilk genel vali Allen Montgomery Lewis. Vieux Fort ülkenin güney ucundadır. Bağımsızlıkla ortak devlet statüsü sona erdi."
+  },
+  {
+   "kimlik": "m-018769",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-03-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Maurice Bishop önderliğindeki New JEWEL Movement 13 Mart 1979'da kansız bir darbeyle Eric Gairy hükûmetini devirdi; Halkın Devrimci Hükûmeti ilan edildi, 1974 anayasası askıya alındı, ülke kararnameyle yönetildi. Grenada ve Carriacou bu yönetime geçti."
+  },
+  {
+   "kimlik": "m-018775",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1977 Panama Kanalı Antlaşması 1 Ekim 1979'da yürürlüğe girdi; ABD Kanal Bölgesi üzerindeki yargı yetkisini bıraktı, Kanal Bölgesi Hükümeti kaldırıldı, Panama Kanalı Şirketi yerine Panama Kanalı Komisyonu kuruldu."
+  },
+  {
+   "kimlik": "m-018776",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-10-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Saint Vincent ve Grenadinler 27 Ekim 1979'da Commonwealth içinde bağımsız devlet oldu. Grenadinlerin ana adası Bequia (Port Elizabeth) devlete dahildir. Bağımsızlıkla ortak devlet statüsü sona erdi."
+  },
+  {
+   "kimlik": "m-018785",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1981-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Antigua ve Barbuda 1 Kasım 1981'de Birleşik Krallık'tan bağımsız oldu; Barbuda (Codrington) devletin parçası olarak kaldı. Vere Bird ilk başbakan oldu."
+  },
+  {
+   "kimlik": "m-018789",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1983-09-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Saint Christopher ve Nevis federasyonu 19 Eylül 1983'te Birleşik Krallık'tan bağımsız oldu; Nevis (Charlestown) federasyonun parçasıdır. 1983 anayasası Nevis'e geniş özerklik ve ayrılma hakkı verdi."
+  },
+  {
+   "kimlik": "m-018790",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1983-10-26",
+   "alanlar": [
+    "d"
+   ],
+   "d": "25 Ekim 1983'te ABD ve Doğu Karayip devletleri Grenada'ya girdi; Vali Genel Paul Scoon yetkiyi üstlendi, Devrimci Askeri Konsey düştü ve Aralık 1983'te Brathwaite başkanlığında geçici hükümet kuruldu. Urgent Fury adlı harekât, Doğu Karayip Devletleri Örgütü'nün (OECS) çağrısıyla yapıldı."
+  },
+  {
+   "kimlik": "m-023870",
+   "dosya": "data/devletler.js",
+   "t": "1340-10-30",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Nasrî-Merînî müttefik kuvvetleri Río Salado'da Kastilya-Aragon-Portekiz ittifakına ağır yenildi; Tarîf kuşatması kaldırıldı; Cezîretülhadrâ 1344'te kaybedildi ve barış yapıldı"
+  },
+  {
+   "kimlik": "m-023950",
+   "dosya": "data/devletler.js",
+   "t": "1350-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Georgia'nın en büyük reisliği başkenti olan Etowah'ın yaklaşık 250 yıllık siyasi üstünlük dönemi (Orta Mississippi alt dönemi, 1100-1350) sona erer; bölgede ağırlık Coosawattee vadisindeki yeni reisliğe kayar."
+  },
+  {
+   "kimlik": "m-024349",
+   "dosya": "data/devletler.js",
+   "t": "1408-09-16",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Hvalsey kilisesinde Thorsteinn Ólafsson ile Sigríður Björnsdóttir'in evlenmesi Grönland Norselerinin son yazılı kaydı oldu (14 ya da 16 Eylül)."
+  },
+  {
+   "kimlik": "m-024463",
+   "dosya": "data/devletler.js",
+   "t": "1430-01-01",
+   "silindi": true,
+   "kalan": "m-009460"
+  },
+  {
+   "kimlik": "m-024499",
+   "dosya": "data/devletler.js",
+   "t": "1438-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Pachacuti Inca Yupanqui kardeşinden tahtı gasbetti"
+  },
+  {
+   "kimlik": "m-024550",
+   "dosya": "data/devletler.js",
+   "t": "1450-01-01",
+   "silindi": true,
+   "kalan": "m-009671"
+  },
+  {
+   "kimlik": "m-024555",
+   "dosya": "data/devletler.js",
+   "t": "1450-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Titicaca Havzası Pachacuti döneminde İnka fethine uğradı"
+  },
+  {
+   "kimlik": "m-024563",
+   "dosya": "data/devletler.js",
+   "t": "1450-01-01",
+   "silindi": true,
+   "kalan": "m-009666"
+  },
+  {
+   "kimlik": "m-024690",
+   "dosya": "data/devletler.js",
+   "t": "1470-01-01",
+   "silindi": true,
+   "kalan": "m-024691"
+  },
+  {
+   "kimlik": "m-024736",
+   "dosya": "data/devletler.js",
+   "t": "1478-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Aztek hükümdarı Axayacatl'ın ~32.000 kişilik ordusu, Taximaroa'da Purepecha kuvvetlerince ağır yenilgiye uğratıldı; bu zafer Purepecha topraklarına yönelik Aztek istilasını durdurdu."
+  },
+  {
+   "kimlik": "m-024810",
+   "dosya": "data/devletler.js",
+   "t": "1490-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Bacata (Bogota) zipası Saguamanchica'nın güney Muisca güçleri ile Hunza (Tunja) zaquesi Michua'nın kuzey Muisca güçleri Choconta'da çarpıştı; her iki lider de öldü, zipazgo galip geldi."
+  },
+  {
+   "kimlik": "m-024858",
+   "dosya": "data/devletler.js",
+   "t": "1500-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Taíno Şeflikleri (Cacicazgos): Capá üslubunun en geç sona erişi (yaklaşık 1500)"
+  },
+  {
+   "kimlik": "m-024867",
+   "dosya": "data/devletler.js",
+   "t": "1501-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Sierra Nevada kıyısında İspanyol temasıyla Tairona fetih savaşları dönemi başlar."
+  },
+  {
+   "kimlik": "m-024938",
+   "dosya": "data/devletler.js",
+   "t": "1511-01-01",
+   "silindi": true,
+   "kalan": "m-010516"
+  },
+  {
+   "kimlik": "m-025016",
+   "dosya": "data/devletler.js",
+   "t": "1521-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Bodley'nin genealojisi İspanyolların Oaxaca'yı istila ettiği 1520 dolaylarına kadar uzanır; Mixtek Postklasik dönemi 1521'de biter."
+  },
+  {
+   "kimlik": "m-025030",
+   "dosya": "data/devletler.js",
+   "t": "1521-08-13",
+   "silindi": true,
+   "kalan": "m-010736"
+  },
+  {
+   "kimlik": "m-025031",
+   "dosya": "data/devletler.js",
+   "t": "1521-08-13",
+   "silindi": true,
+   "kalan": "m-010736"
+  },
+  {
+   "kimlik": "m-025032",
+   "dosya": "data/devletler.js",
+   "t": "1521-08-13",
+   "silindi": true,
+   "kalan": "m-010736"
+  },
+  {
+   "kimlik": "m-025040",
+   "dosya": "data/devletler.js",
+   "t": "1522-07-25",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "25 Temmuz 1522'de Cristóbal de Olid Tzintzuntzan'a geldi; Kral II. Tangaxoan direnmeden İspanyol hâkimiyetini kabul etti.",
+   "eski_t": "1522-01-01"
+  },
+  {
+   "kimlik": "m-025123",
+   "dosya": "data/devletler.js",
+   "t": "1535-04-17",
+   "silindi": true,
+   "kalan": "m-010961"
+  },
+  {
+   "kimlik": "m-025127",
+   "dosya": "data/devletler.js",
+   "t": "1536-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Quesada 900 kişilik seferi Magdalena boyunca Chibcha ülkesine sürdü"
+  },
+  {
+   "kimlik": "m-025138",
+   "dosya": "data/devletler.js",
+   "t": "1537-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Quesada'nın seferi Chibcha (Muisca) siyasi yapısını çökertti"
+  },
+  {
+   "kimlik": "m-025156",
+   "dosya": "data/devletler.js",
+   "t": "1539-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fray Marcos de Niza'nın rehberi Estevanico, Hawikuh'a ulaşan ilk yerli olmayan kişi oldu ve orada öldürüldü; bu olay Coronado seferinin gerekçelerinden biri oldu."
+  },
+  {
+   "kimlik": "m-025175",
+   "dosya": "data/devletler.js",
+   "t": "1541-02-12",
+   "silindi": true,
+   "kalan": "m-011069"
+  },
+  {
+   "kimlik": "m-025209",
+   "dosya": "data/devletler.js",
+   "t": "1549-01-01",
+   "silindi": true,
+   "kalan": "m-011162"
+  },
+  {
+   "kimlik": "m-025234",
+   "dosya": "data/devletler.js",
+   "t": "1553-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Lautaro önderliğindeki Araukanlar Valdivia'yı yenip öldürdü"
+  },
+  {
+   "kimlik": "m-025264",
+   "dosya": "data/devletler.js",
+   "t": "1558-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Şef Caupolican'ın idamından sonra İspanyollar Mapuche'yi Biobio'nun güneyine itti"
+  },
+  {
+   "kimlik": "m-025323",
+   "dosya": "data/devletler.js",
+   "t": "1569-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Francisco de Toledo, Peru'nun dokuzuncu genel valisi olarak göreve başlar; genel teftiş ve kurumsal düzenlemeleriyle sömürge yönetiminin temelini atar."
+  },
+  {
+   "kimlik": "m-025346",
+   "dosya": "data/devletler.js",
+   "t": "1572-01-01",
+   "silindi": true,
+   "kalan": "m-011554"
+  },
+  {
+   "kimlik": "m-025492",
+   "dosya": "data/devletler.js",
+   "t": "1609-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Paraná-Uruguay havzasında ilk Cizvit Guaraní misyonu San Ignacio Guazú ile başlar."
+  },
+  {
+   "kimlik": "m-025591",
+   "dosya": "data/devletler.js",
+   "t": "1630-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Hollanda Batı Hindistan Şirketi Pernambuco'yu işgal eder; çatışma ortamında kaçan binlerce köle Palmares'e sığınır."
+  },
+  {
+   "kimlik": "m-025609",
+   "dosya": "data/devletler.js",
+   "t": "1635-06-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "L'Olive ve Duplessis Guadeloupe'a çıkar; Fransız yerleşimi başlar (Haziran 1635)",
+   "eski_t": "1635-01-01"
+  },
+  {
+   "kimlik": "m-025702",
+   "dosya": "data/devletler.js",
+   "t": "1647-01-01",
+   "silindi": true,
+   "kalan": "m-038804"
+  },
+  {
+   "kimlik": "m-025744",
+   "dosya": "data/devletler.js",
+   "t": "1654-05-31",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Vali Rising kuvvetsiz yolla Hollanda'nın Fort Casimir'ini aldı (31 Mayıs 1654).",
+   "eski_t": "1654-01-01"
+  },
+  {
+   "kimlik": "m-025807",
+   "dosya": "data/devletler.js",
+   "t": "1667-01-02",
+   "silindi": true,
+   "kalan": "m-012690"
+  },
+  {
+   "kimlik": "m-025879",
+   "dosya": "data/devletler.js",
+   "t": "1680-08-10",
+   "silindi": true,
+   "kalan": "m-012802"
+  },
+  {
+   "kimlik": "m-025933",
+   "dosya": "data/devletler.js",
+   "t": "1692-08-01",
+   "silindi": true,
+   "kalan": "m-025934"
+  },
+  {
+   "kimlik": "m-025939",
+   "dosya": "data/devletler.js",
+   "t": "1694-02-06",
+   "silindi": true,
+   "kalan": "m-012993"
+  },
+  {
+   "kimlik": "m-026007",
+   "dosya": "data/devletler.js",
+   "t": "1707-06-29",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1707-01-01"
+  },
+  {
+   "kimlik": "m-026063",
+   "dosya": "data/devletler.js",
+   "t": "1717-05-27",
+   "silindi": true,
+   "kalan": "m-013268"
+  },
+  {
+   "kimlik": "m-026084",
+   "dosya": "data/devletler.js",
+   "t": "1721-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Asuncion toprak sahipleri Cizvit ticaret ve emek tekeline karşı ayaklandı"
+  },
+  {
+   "kimlik": "m-026175",
+   "dosya": "data/devletler.js",
+   "t": "1739-08-20",
+   "silindi": true,
+   "kalan": "m-013534"
+  },
+  {
+   "kimlik": "m-026253",
+   "dosya": "data/devletler.js",
+   "t": "1754-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Birleşik İspanyol-Portekiz saldırısı misyon topraklarını bölmeye çalıştı"
+  },
+  {
+   "kimlik": "m-026267",
+   "dosya": "data/devletler.js",
+   "t": "1756-02-10",
+   "silindi": true,
+   "kalan": "m-013677"
+  },
+  {
+   "kimlik": "m-026394",
+   "dosya": "data/devletler.js",
+   "t": "1774-06-22",
+   "silindi": true,
+   "kalan": "m-013885"
+  },
+  {
+   "kimlik": "m-026395",
+   "dosya": "data/devletler.js",
+   "t": "1774-07-18",
+   "silindi": true,
+   "kalan": "m-013879"
+  },
+  {
+   "kimlik": "m-026409",
+   "dosya": "data/devletler.js",
+   "t": "1776-01-01",
+   "silindi": true,
+   "kalan": "m-013928"
+  },
+  {
+   "kimlik": "m-026423",
+   "dosya": "data/devletler.js",
+   "t": "1777-07-20",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Holston Irmağı'ndaki Long Island'da imzalanan antlaşmayla Overhill Cherokee'leri Mavi Sırt Dağları'nın doğusundaki topraklarını terk etti."
+  },
+  {
+   "kimlik": "m-026431",
+   "dosya": "data/devletler.js",
+   "t": "1778-10-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1778-01-01"
+  },
+  {
+   "kimlik": "m-026444",
+   "dosya": "data/devletler.js",
+   "t": "1780-01-01",
+   "silindi": true,
+   "kalan": "m-013980"
+  },
+  {
+   "kimlik": "m-026449",
+   "dosya": "data/devletler.js",
+   "t": "1781-03-16",
+   "silindi": true,
+   "kalan": "m-013987"
+  },
+  {
+   "kimlik": "m-026450",
+   "dosya": "data/devletler.js",
+   "t": "1781-05-18",
+   "silindi": true,
+   "kalan": "m-013989"
+  },
+  {
+   "kimlik": "m-026482",
+   "dosya": "data/devletler.js",
+   "t": "1785-11-28",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Hopewell Antlaşması, Cherokee'lerin French Broad ve Holston nehirleri boyunca uzanan geniş toprak parçalarını ABD'ye bırakmasını sağladı."
+  },
+  {
+   "kimlik": "m-026483",
+   "dosya": "data/devletler.js",
+   "t": "1786-02-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Komançi lideri Ecueracapa ile Yeni Meksika Valisi Anza barış antlaşması yaptı; Komançiler baskınları bırakıp İspanyollarla ticaret hakkı aldı (Şubat 1786).",
+   "eski_t": "1786-01-01"
+  },
+  {
+   "kimlik": "m-026546",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1792-10-21",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransız ordusu Mainz'a girdi",
+   "d": "Başpiskopos ile saray çevresi kaçınca General Custine komutasındaki Fransız birlikleri kaleyi savaşmadan aldı. Fransız işgali altında, Fransız Devrimi'ni örnek alan Mainz Cumhuriyeti kuruldu.",
+   "eski_t": "1792-01-01"
+  },
+  {
+   "kimlik": "m-026615",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1797-12-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Mainz, Campo Formio Barışı uyarınca Fransızlara teslim edildi",
+   "d": "Ekim 1797'deki Campo Formio Barışı, Andernach ile Basel arasında Ren'i Fransa'nın doğu sınırı saydı. Ren'in sol yakasındaki Mainz bu yüzden yıl sonunda Fransızlara bırakıldı; hukuken geçiş 1801'deki Lunéville Antlaşması'yla tamamlandı.",
+   "eski_t": "1797-01-01"
+  },
+  {
+   "kimlik": "m-026696",
+   "dosya": "data/devletler.js",
+   "t": "1801-01-01",
+   "silindi": true,
+   "kalan": "m-613003"
+  },
+  {
+   "kimlik": "m-026775",
+   "dosya": "data/devletler.js",
+   "t": "1804-01-01",
+   "silindi": true,
+   "kalan": "m-014458"
+  },
+  {
+   "kimlik": "m-026780",
+   "dosya": "data/devletler.js",
+   "t": "1804-01-01",
+   "silindi": true,
+   "kalan": "m-014458"
+  },
+  {
+   "kimlik": "m-026808",
+   "dosya": "data/devletler.js",
+   "t": "1805-08-13",
+   "silindi": true,
+   "kalan": "m-014492"
+  },
+  {
+   "kimlik": "m-026856",
+   "dosya": "data/devletler.js",
+   "t": "1807-07-05",
+   "silindi": true,
+   "kalan": "m-014553"
+  },
+  {
+   "kimlik": "m-026868",
+   "dosya": "data/devletler.js",
+   "t": "1808-01-01",
+   "silindi": true,
+   "kalan": "m-026869"
+  },
+  {
+   "kimlik": "m-026869",
+   "dosya": "data/devletler.js",
+   "t": "1808-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Portekiz sarayı Lizbon'dan Rio de Janeiro'ya taşındı",
+   "d": "Saray, Napolyon'un orduları 1807 sonunda Portekiz'i işgal edince sürgüne gitti."
+  },
+  {
+   "kimlik": "m-026911",
+   "dosya": "data/devletler.js",
+   "t": "1810-05-25",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Mayıs Devrimi — Buenos Aires'te kurulan cunta İspanyol yönetimini sona erdirdi"
+  },
+  {
+   "kimlik": "m-026915",
+   "dosya": "data/devletler.js",
+   "t": "1810-07-20",
+   "silindi": true,
+   "kalan": "m-014626"
+  },
+  {
+   "kimlik": "m-026923",
+   "dosya": "data/devletler.js",
+   "t": "1811-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Paraguay milisleri Belgrano'nun Arjantin ordusunu püskürttü"
+  },
+  {
+   "kimlik": "m-026924",
+   "dosya": "data/devletler.js",
+   "t": "1811-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Venezuela İspanya ile kopuşu açıkça ilan etti"
+  },
+  {
+   "kimlik": "m-026965",
+   "dosya": "data/devletler.js",
+   "t": "1813-10-12",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Francia'nın topladığı kongre Paraguay'ı resmen bağımsız cumhuriyet ilan etti"
+  },
+  {
+   "kimlik": "m-026996",
+   "dosya": "data/devletler.js",
+   "t": "1814-08-13",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Londra Sözleşmesi (Anglo-Dutch Convention 1814), Berbice/Demerara/Essequibo kolonilerinin İngiltere'ye kalıcı devrini onayladı; Hollanda Guyanası bu üç bölgeyi kalıcı kaybetti."
+  },
+  {
+   "kimlik": "m-027042",
+   "dosya": "data/devletler.js",
+   "t": "1816-07-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Tucuman kongresi bağımsızlığı ilan etti"
+  },
+  {
+   "kimlik": "m-027077",
+   "dosya": "data/devletler.js",
+   "t": "1818-04-05",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Maipu Muharebesi İspanya'yı Şili anakarasında kesin olarak yendi"
+  },
+  {
+   "kimlik": "m-027087",
+   "dosya": "data/devletler.js",
+   "t": "1819-03-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1819-01-01"
+  },
+  {
+   "kimlik": "m-027095",
+   "dosya": "data/devletler.js",
+   "t": "1819-08-07",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Boyaca Muharebesi — Bolivar Bogota'nın kralcı savunucularını ezdi"
+  },
+  {
+   "kimlik": "m-027121",
+   "dosya": "data/devletler.js",
+   "t": "1821-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Cucuta kurucu kongresi daha merkeziyetçi bir Gran Kolombiya kurdu"
+  },
+  {
+   "kimlik": "m-027124",
+   "dosya": "data/devletler.js",
+   "t": "1821-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Hudson Körfezi Şirketi ile Kuzeybatı Şirketi Londra'da birleşti; eski şirket kimliğini ve fermanını korudu, Kuzeybatı Şirketi'nin varlıklarını devraldı."
+  },
+  {
+   "kimlik": "m-027129",
+   "dosya": "data/devletler.js",
+   "t": "1821-06-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Carabobo zaferi Venezuela'nın kralcı ordudan kurtuluşunu sağlar"
+  },
+  {
+   "kimlik": "m-027130",
+   "dosya": "data/devletler.js",
+   "t": "1821-06-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Carabobo Muharebesi — ana kralcı ordu yenildi"
+  },
+  {
+   "kimlik": "m-027132",
+   "dosya": "data/devletler.js",
+   "t": "1821-09-15",
+   "silindi": true,
+   "kalan": "m-014894"
+  },
+  {
+   "kimlik": "m-027133",
+   "dosya": "data/devletler.js",
+   "t": "1821-09-15",
+   "silindi": true,
+   "kalan": "m-014894"
+  },
+  {
+   "kimlik": "m-027135",
+   "dosya": "data/devletler.js",
+   "t": "1821-09-27",
+   "silindi": true,
+   "kalan": "m-014896"
+  },
+  {
+   "kimlik": "m-027148",
+   "dosya": "data/devletler.js",
+   "t": "1822-09-07",
+   "silindi": true,
+   "kalan": "m-014917"
+  },
+  {
+   "kimlik": "m-027149",
+   "dosya": "data/devletler.js",
+   "t": "1822-09-07",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Dom Pedro bağımsızlığı ilan etti ve Brezilya'nın ilk imparatoru oldu"
+  },
+  {
+   "kimlik": "m-027151",
+   "dosya": "data/devletler.js",
+   "t": "1823-01-01",
+   "silindi": true,
+   "kalan": "m-014927"
+  },
+  {
+   "kimlik": "m-027152",
+   "dosya": "data/devletler.js",
+   "t": "1823-01-01",
+   "silindi": true,
+   "kalan": "m-039001"
+  },
+  {
+   "kimlik": "m-027153",
+   "dosya": "data/devletler.js",
+   "t": "1823-09-18",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Moultrie Creek Antlaşması: Seminoller orta Florida'da 4 milyon dönümlük bölgeye yerleştirildi (18 Eylül 1823).",
+   "eski_t": "1823-01-01"
+  },
+  {
+   "kimlik": "m-027158",
+   "dosya": "data/devletler.js",
+   "t": "1823-10-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Son kralcı kuvvetler Puerto Cabello'da teslim oldu"
+  },
+  {
+   "kimlik": "m-027159",
+   "dosya": "data/devletler.js",
+   "t": "1824-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ayacucho zaferi Peru'nun bağımsızlığını kesinleştirdi"
+  },
+  {
+   "kimlik": "m-027169",
+   "dosya": "data/devletler.js",
+   "t": "1824-12-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ayacucho — Güney Amerika bağımsızlık savaşlarının son büyük muharebesi"
+  },
+  {
+   "kimlik": "m-027172",
+   "dosya": "data/devletler.js",
+   "t": "1825-01-01",
+   "silindi": true,
+   "kalan": "m-014960"
+  },
+  {
+   "kimlik": "m-027191",
+   "dosya": "data/devletler.js",
+   "t": "1826-12-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1826-01-01"
+  },
+  {
+   "kimlik": "m-027212",
+   "dosya": "data/devletler.js",
+   "t": "1828-01-01",
+   "silindi": true,
+   "kalan": "m-015043"
+  },
+  {
+   "kimlik": "m-027223",
+   "dosya": "data/devletler.js",
+   "t": "1829-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Venezuela Gran Kolombiya'dan ayrılarak ayrı bir cumhuriyet oldu"
+  },
+  {
+   "kimlik": "m-027224",
+   "dosya": "data/devletler.js",
+   "t": "1829-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Otoriter kanat ordunun bir bölümüyle rakip hizipleri tasfiye edip cunta kurdu"
+  },
+  {
+   "kimlik": "m-027226",
+   "dosya": "data/devletler.js",
+   "t": "1829-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Morazán'ın Guatemala kuşatması; Arce devrilir"
+  },
+  {
+   "kimlik": "m-027227",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1829-06-06",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bilinen son Beothuk olan Shanawdithit St. John's'ta öldü",
+   "d": "Veremden ölen Shanawdithit, Newfoundland'ın yerli halkı Beothuk'un bilinen son üyesiydi."
+  },
+  {
+   "kimlik": "m-027233",
+   "dosya": "data/devletler.js",
+   "t": "1830-01-01",
+   "silindi": true,
+   "kalan": "m-015083"
+  },
+  {
+   "kimlik": "m-027238",
+   "dosya": "data/devletler.js",
+   "t": "1830-08-31",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1830-01-01"
+  },
+  {
+   "kimlik": "m-027249",
+   "dosya": "data/devletler.js",
+   "t": "1830-07-18",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Uruguay Doğu Devleti'nin anayasası onaylandı"
+  },
+  {
+   "kimlik": "m-027263",
+   "dosya": "data/devletler.js",
+   "t": "1831-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "General Jose Antonio Paez ilk kez cumhurbaşkanlığına geçti"
+  },
+  {
+   "kimlik": "m-027269",
+   "dosya": "data/devletler.js",
+   "t": "1831-04-07",
+   "alanlar": [
+    "b"
+   ],
+   "b": "I. Pedro tahttan indirildi, yerine oğlu II. Pedro geçti"
+  },
+  {
+   "kimlik": "m-027286",
+   "dosya": "data/devletler.js",
+   "t": "1832-02-12",
+   "silindi": true,
+   "kalan": "m-015134"
+  },
+  {
+   "kimlik": "m-027304",
+   "dosya": "data/devletler.js",
+   "t": "1833-10-09",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1833-01-01"
+  },
+  {
+   "kimlik": "m-027360",
+   "dosya": "data/devletler.js",
+   "t": "1837-06-01",
+   "silindi": true,
+   "kalan": "m-027355"
+  },
+  {
+   "kimlik": "m-027422",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1841-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "El Salvador, Orta Amerika Federasyonu'ndan ayrılıp egemen devlet oldu (Ocak 1841)"
+  },
+  {
+   "kimlik": "m-027444",
+   "dosya": "data/devletler.js",
+   "t": "1843-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Guerra Grande — Blanco'lar Montevideo'yu sekiz yıl kuşattı"
+  },
+  {
+   "kimlik": "m-027503",
+   "dosya": "data/devletler.js",
+   "t": "1847-11-29",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Cayuse'ların Whitman Misyonu'na saldırısı (Whitman Katliamı), Cayuse Savaşı'nı başlattı; 1848'de Umatilla savaşçıları da katıldı, savaş 1850'ye kadar sürdü."
+  },
+  {
+   "kimlik": "m-027633",
+   "dosya": "data/devletler.js",
+   "t": "1855-01-01",
+   "silindi": true,
+   "kalan": "m-027646"
+  },
+  {
+   "kimlik": "m-027748",
+   "dosya": "data/devletler.js",
+   "t": "1861-04-12",
+   "silindi": true,
+   "kalan": "m-015738"
+  },
+  {
+   "kimlik": "m-027773",
+   "dosya": "data/devletler.js",
+   "t": "1862-12-07",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Cornelio Saavedra komutasındaki Şili ordusu Malleco hattında Angol şehrini yeniden kurar (6 Aralık olarak da geçer)."
+  },
+  {
+   "kimlik": "m-027774",
+   "dosya": "data/devletler.js",
+   "t": "1863-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Prescott yerleşimi kuruldu (Fort Whipple 1864'te kuruldu); Yavapai avlakları madenci ve çiftçi işgaline açıldı."
+  },
+  {
+   "kimlik": "m-027775",
+   "dosya": "data/devletler.js",
+   "t": "1863-01-01",
+   "silindi": true,
+   "kalan": "m-027778"
+  },
+  {
+   "kimlik": "m-027782",
+   "dosya": "data/devletler.js",
+   "t": "1863-01-29",
+   "silindi": true,
+   "kalan": "m-015780"
+  },
+  {
+   "kimlik": "m-027800",
+   "dosya": "data/devletler.js",
+   "t": "1864-01-01",
+   "silindi": true,
+   "kalan": "m-027803"
+  },
+  {
+   "kimlik": "m-027802",
+   "dosya": "data/devletler.js",
+   "t": "1864-01-01",
+   "silindi": true,
+   "kalan": "m-027774"
+  },
+  {
+   "kimlik": "m-027805",
+   "dosya": "data/devletler.js",
+   "t": "1864-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Brezilya'nın müdahalesiyle Colorado Partisi Blanco yönetimini devirdi"
+  },
+  {
+   "kimlik": "m-027829",
+   "dosya": "data/devletler.js",
+   "t": "1865-05-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Arjantin, Brezilya ve Uruguay ile Üçlü İttifak'ı kurdu"
+  },
+  {
+   "kimlik": "m-027830",
+   "dosya": "data/devletler.js",
+   "t": "1865-05-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Brezilya, Arjantin ve Uruguay ile Üçlü İttifak'ı kurdu"
+  },
+  {
+   "kimlik": "m-027831",
+   "dosya": "data/devletler.js",
+   "t": "1865-05-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Arjantin Paraguay'a savaş ilan etti — Üçlü İttifak Savaşı"
+  },
+  {
+   "kimlik": "m-027832",
+   "dosya": "data/devletler.js",
+   "t": "1865-05-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Arjantin, Brezilya ve Uruguay Üçlü İttifak'ı kurup Paraguay'a savaş ilan etti"
+  },
+  {
+   "kimlik": "m-027833",
+   "dosya": "data/devletler.js",
+   "t": "1865-05-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Colorado yönetimindeki Uruguay, Arjantin ve Brezilya ile Üçlü İttifak'a katıldı"
+  },
+  {
+   "kimlik": "m-027865",
+   "dosya": "data/devletler.js",
+   "t": "1866-09-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Curupayty'de Paraguay zaferi müttefik taarruzunu bir yıl durdurdu"
+  },
+  {
+   "kimlik": "m-027886",
+   "dosya": "data/devletler.js",
+   "t": "1867-07-01",
+   "silindi": true,
+   "kalan": "m-015885"
+  },
+  {
+   "kimlik": "m-027908",
+   "dosya": "data/devletler.js",
+   "t": "1868-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Başkomutanlık Mitre'den Brezilyalı Caxias'a geçti"
+  },
+  {
+   "kimlik": "m-027910",
+   "dosya": "data/devletler.js",
+   "t": "1868-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Mızraklar Devrimi — dört yıl süren iç savaş"
+  },
+  {
+   "kimlik": "m-027913",
+   "dosya": "data/devletler.js",
+   "t": "1868-02-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Brezilya zırhlıları Humaita kalesini geçip Asuncion'u bombaladı"
+  },
+  {
+   "kimlik": "m-027922",
+   "dosya": "data/devletler.js",
+   "t": "1868-07-03",
+   "silindi": true,
+   "kalan": "m-015912"
+  },
+  {
+   "kimlik": "m-027950",
+   "dosya": "data/devletler.js",
+   "t": "1870-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Arjantin Misiones'in büyük kısmını ve Chaco'nun bir bölümünü ilhak etti"
+  },
+  {
+   "kimlik": "m-027952",
+   "dosya": "data/devletler.js",
+   "t": "1870-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Brezilya Mato Grosso eyaletini ilhak ettiği Paraguay toprağıyla genişletti"
+  },
+  {
+   "kimlik": "m-027953",
+   "dosya": "data/devletler.js",
+   "t": "1870-03-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Francisco Solano Lopez öldürülünce Paraguay'ın savaşı sona erdi"
+  },
+  {
+   "kimlik": "m-027954",
+   "dosya": "data/devletler.js",
+   "t": "1870-03-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Savaşın sonunda Arjantin ve Brezilya yaklaşık 140.000 km2 Paraguay toprağını ilhak etti"
+  },
+  {
+   "kimlik": "m-027987",
+   "dosya": "data/devletler.js",
+   "t": "1871-07-20",
+   "silindi": true,
+   "kalan": "m-015991"
+  },
+  {
+   "kimlik": "m-028009",
+   "dosya": "data/devletler.js",
+   "t": "1873-01-01",
+   "silindi": true,
+   "kalan": "m-039093"
+  },
+  {
+   "kimlik": "m-028016",
+   "dosya": "data/devletler.js",
+   "t": "1873-01-01",
+   "silindi": true,
+   "kalan": "m-027971"
+  },
+  {
+   "kimlik": "m-028032",
+   "dosya": "data/devletler.js",
+   "t": "1874-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Gözden geçirilmiş Şili-Bolivya antlaşması maden vergisi anlaşmazlığını yatıştırdı"
+  },
+  {
+   "kimlik": "m-028044",
+   "dosya": "data/devletler.js",
+   "t": "1874-09-15",
+   "silindi": true,
+   "kalan": "m-016054"
+  },
+  {
+   "kimlik": "m-028072",
+   "dosya": "data/devletler.js",
+   "t": "1876-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Uruguay silahlı kuvvetleri yönetime el koydu"
+  },
+  {
+   "kimlik": "m-028075",
+   "dosya": "data/devletler.js",
+   "t": "1876-06-25",
+   "silindi": true,
+   "kalan": "m-016093"
+  },
+  {
+   "kimlik": "m-028093",
+   "dosya": "data/devletler.js",
+   "t": "1878-07-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1878-01-01"
+  },
+  {
+   "kimlik": "m-028118",
+   "dosya": "data/devletler.js",
+   "t": "1879-01-01",
+   "silindi": true,
+   "kalan": "m-016183"
+  },
+  {
+   "kimlik": "m-028119",
+   "dosya": "data/devletler.js",
+   "t": "1879-07-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1879-01-01"
+  },
+  {
+   "kimlik": "m-028122",
+   "dosya": "data/devletler.js",
+   "t": "1879-02-14",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Şili kuvvetleri Antofagasta liman kentini işgal etti"
+  },
+  {
+   "kimlik": "m-028125",
+   "dosya": "data/devletler.js",
+   "t": "1879-04-05",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Şili Bolivya'ya savaş ilan etti — Pasifik Savaşı"
+  },
+  {
+   "kimlik": "m-028126",
+   "dosya": "data/devletler.js",
+   "t": "1879-04-05",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Şili Peru'ya savaş ilan etti — Pasifik Savaşı"
+  },
+  {
+   "kimlik": "m-028127",
+   "dosya": "data/devletler.js",
+   "t": "1879-04-05",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Şili hem Peru'ya hem Bolivya'ya savaş ilan etti"
+  },
+  {
+   "kimlik": "m-028133",
+   "dosya": "data/devletler.js",
+   "t": "1879-10-08",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Angamos deniz zaferi Şili'ye Peru'ya giden deniz yollarının denetimini verdi"
+  },
+  {
+   "kimlik": "m-028150",
+   "dosya": "data/devletler.js",
+   "t": "1881-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Şili kuvvetleri Peru başkenti Lima'yı işgal etti"
+  },
+  {
+   "kimlik": "m-028186",
+   "dosya": "data/devletler.js",
+   "t": "1883-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Savaşın bitiminde Peru'da yedi ay süren bir iç savaş başladı"
+  },
+  {
+   "kimlik": "m-028187",
+   "dosya": "data/devletler.js",
+   "t": "1883-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Şili ordusu kalan Araukanlar'ı bastırdı, antlaşmalarla rezervasyonlara yerleştirildiler",
+   "d": "Villarrica seferinin sonunda şehir yeniden kuruldu ve Mapuçe topraklarının Şili ordusunca işgali tamamlandı."
+  },
+  {
+   "kimlik": "m-028189",
+   "dosya": "data/devletler.js",
+   "t": "1883-01-01",
+   "silindi": true,
+   "kalan": "m-028187"
+  },
+  {
+   "kimlik": "m-028192",
+   "dosya": "data/devletler.js",
+   "t": "1883-10-20",
+   "silindi": true,
+   "kalan": "m-016272"
+  },
+  {
+   "kimlik": "m-028193",
+   "dosya": "data/devletler.js",
+   "t": "1883-10-20",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ancon Antlaşması — Peru Tarapaca eyaletini Şili'ye bıraktı"
+  },
+  {
+   "kimlik": "m-028194",
+   "dosya": "data/devletler.js",
+   "t": "1883-10-20",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Peru ile Şili Ancon Antlaşması'nı imzaladı"
+  },
+  {
+   "kimlik": "m-028195",
+   "dosya": "data/devletler.js",
+   "t": "1883-10-20",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Şili nitrat bakımından zengin Tarapaca'yı ilhak etti"
+  },
+  {
+   "kimlik": "m-028208",
+   "dosya": "data/devletler.js",
+   "t": "1884-01-01",
+   "silindi": true,
+   "kalan": "m-016295"
+  },
+  {
+   "kimlik": "m-028307",
+   "dosya": "data/devletler.js",
+   "t": "1889-01-01",
+   "silindi": true,
+   "kalan": "m-016384"
+  },
+  {
+   "kimlik": "m-028324",
+   "dosya": "data/devletler.js",
+   "t": "1889-11-15",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Askeri darbe imparatorluğu devirip cumhuriyeti kurdu"
+  },
+  {
+   "kimlik": "m-028326",
+   "dosya": "data/devletler.js",
+   "t": "1889-11-15",
+   "alanlar": [
+    "b"
+   ],
+   "b": "II. Pedro tahttan çekildi ve Avrupa'ya sürgüne gitti — imparatorluk sona erdi"
+  },
+  {
+   "kimlik": "m-028357",
+   "dosya": "data/devletler.js",
+   "t": "1890-12-29",
+   "silindi": true,
+   "kalan": "m-016423"
+  },
+  {
+   "kimlik": "m-028368",
+   "dosya": "data/devletler.js",
+   "t": "1891-01-01",
+   "silindi": true,
+   "kalan": "m-345101"
+  },
+  {
+   "kimlik": "m-028373",
+   "dosya": "data/devletler.js",
+   "t": "1891-02-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Yeni cumhuriyet anayasası ilan edildi"
+  },
+  {
+   "kimlik": "m-028380",
+   "dosya": "data/devletler.js",
+   "t": "1891-11-23",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fonseca istifaya zorlandı, yerine Floriano Peixoto geçti"
+  },
+  {
+   "kimlik": "m-028424",
+   "dosya": "data/devletler.js",
+   "t": "1894-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "İlk sivil cumhurbaşkanı Prudente de Morais göreve geldi"
+  },
+  {
+   "kimlik": "m-028526",
+   "dosya": "data/devletler.js",
+   "t": "1897-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "1897 Devrimi — Aparicio Saravia önderliğinde Blanco ayaklanması"
+  },
+  {
+   "kimlik": "m-028596",
+   "dosya": "data/devletler.js",
+   "t": "1899-10-03",
+   "silindi": true,
+   "kalan": "m-345001"
+  },
+  {
+   "kimlik": "m-028685",
+   "dosya": "data/devletler.js",
+   "t": "1903-11-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Antlaşmayla kıstağı boydan boya kesen 10 mil genişliğindeki Kanal Bölgesi ABD denetimine bırakıldı."
+  },
+  {
+   "kimlik": "m-028686",
+   "dosya": "data/devletler.js",
+   "t": "1903-11-18",
+   "silindi": true,
+   "kalan": "m-028685"
+  },
+  {
+   "kimlik": "m-028691",
+   "dosya": "data/devletler.js",
+   "t": "1904-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "1904 antlaşması Bolivya'nın kıyı kaybını kalıcı hale getirdi"
+  },
+  {
+   "kimlik": "m-028697",
+   "dosya": "data/devletler.js",
+   "t": "1904-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Blanco kırsal ayaklanması sekiz ay süren çarpışmalarla bastırıldı"
+  },
+  {
+   "kimlik": "m-028698",
+   "dosya": "data/devletler.js",
+   "t": "1904-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "1904 antlaşması Bolivya kıyısının Şili'ye geçişini kalıcı kıldı"
+  },
+  {
+   "kimlik": "m-028890",
+   "dosya": "data/devletler.js",
+   "t": "1915-01-01",
+   "silindi": true,
+   "kalan": "m-942005"
+  },
+  {
+   "kimlik": "m-028939",
+   "dosya": "data/devletler.js",
+   "t": "1917-03-31",
+   "silindi": true,
+   "kalan": "m-017201"
+  },
+  {
+   "kimlik": "m-029431",
+   "dosya": "data/devletler.js",
+   "t": "1927-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Privy Council, Labrador'un Newfoundland'a ait olduğunu onayladı"
+  },
+  {
+   "kimlik": "m-029757",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-10-27",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Alman birlikleri Banská Bystrica'yı aldı; Slovak Millî Ayaklanması'nın düzenli direnişi bitti",
+   "d": "Alman birlikleri 26 Ekim'de Zvolen'i, ertesi gün ayaklanmanın merkezi Banská Bystrica'yı ele geçirdi. General Viest orduya gerilla savaşına geçme emri verdi; dağlardaki partizan savaşı kurtuluşa kadar sürdü. Alman ordusu Slovakya'yı işgal etti."
+  },
+  {
+   "kimlik": "m-029829",
+   "dosya": "data/devletler.js",
+   "t": "1945-10-18",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Subaylar ve Demokratik Eylem Partisi darbesiyle Medina Angarita devrildi, Romulo Betancourt başkanlığındaki cunta yönetime geldi."
+  },
+  {
+   "kimlik": "m-029833",
+   "dosya": "data/devletler.js",
+   "t": "1945-10-29",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ordu Getulio Vargas'ı devirerek Estado Novo rejimine son verdi."
+  },
+  {
+   "kimlik": "m-029858",
+   "dosya": "data/devletler.js",
+   "t": "1946-02-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Juan Domingo Peron genel seçimi kazandı"
+  },
+  {
+   "kimlik": "m-029938",
+   "dosya": "data/devletler.js",
+   "t": "1947-03-07",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Paraguay İç Savaşı başladı, Colorado Partisi galip geldi"
+  },
+  {
+   "kimlik": "m-030039",
+   "dosya": "data/devletler.js",
+   "t": "1948-10-27",
+   "alanlar": [
+    "b"
+   ],
+   "b": "General Manuel Odria darbeyle Bustamante hükümetini devirdi"
+  },
+  {
+   "kimlik": "m-030040",
+   "dosya": "data/devletler.js",
+   "t": "1948-11-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Askeri darbeyle seçilmiş Başkan Romulo Gallegos devrildi."
+  },
+  {
+   "kimlik": "m-030163",
+   "dosya": "data/devletler.js",
+   "t": "1952-03-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "1951 anayasa değişikliğiyle yürütme dokuz üyeli ulusal yönetim kuruluna (colegiado) devredildi"
+  },
+  {
+   "kimlik": "m-030164",
+   "dosya": "data/devletler.js",
+   "t": "1952-03-10",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fulgencio Batista darbeyle yeniden yönetime el koydu."
+  },
+  {
+   "kimlik": "m-030168",
+   "dosya": "data/devletler.js",
+   "t": "1952-04-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ulusal Devrim: MNR ayaklanması hükümeti devirdi, Victor Paz Estenssoro iktidara geldi"
+  },
+  {
+   "kimlik": "m-030178",
+   "dosya": "data/devletler.js",
+   "t": "1952-10-31",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Büyük kalay madenleri kamulaştırıldı"
+  },
+  {
+   "kimlik": "m-030186",
+   "dosya": "data/devletler.js",
+   "t": "1953-06-13",
+   "alanlar": [
+    "b"
+   ],
+   "b": "General Gustavo Rojas Pinilla askeri darbeyle yönetime el koydu."
+  },
+  {
+   "kimlik": "m-030190",
+   "dosya": "data/devletler.js",
+   "t": "1953-07-26",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fidel Castro önderliğinde Moncada Kışlası'na saldırı düzenlendi."
+  },
+  {
+   "kimlik": "m-030197",
+   "dosya": "data/devletler.js",
+   "t": "1953-08-02",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Tarım reformu yasası çıkarıldı"
+  },
+  {
+   "kimlik": "m-030215",
+   "dosya": "data/devletler.js",
+   "t": "1954-05-05",
+   "alanlar": [
+    "b"
+   ],
+   "b": "General Alfredo Stroessner darbeyle iktidarı ele geçirdi"
+  },
+  {
+   "kimlik": "m-030217",
+   "dosya": "data/devletler.js",
+   "t": "1954-06-27",
+   "alanlar": [
+    "b"
+   ],
+   "b": "ABD destekli darbe sonucu Başkan Jacobo Arbenz istifa etti."
+  },
+  {
+   "kimlik": "m-030223",
+   "dosya": "data/devletler.js",
+   "t": "1954-08-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Başkan Getulio Vargas askeri baskıyla karşı karşıya kalınca intihar etti."
+  },
+  {
+   "kimlik": "m-030353",
+   "dosya": "data/devletler.js",
+   "t": "1958-01-03",
+   "silindi": true,
+   "kalan": "m-018633"
+  },
+  {
+   "kimlik": "m-030354",
+   "dosya": "data/devletler.js",
+   "t": "1958-01-23",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Genel grev ve ordu hareketiyle diktatör Marcos Perez Jimenez devrildi, demokrasiye dönüş başladı."
+  },
+  {
+   "kimlik": "m-030379",
+   "dosya": "data/devletler.js",
+   "t": "1958-08-07",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ulusal Cephe anlaşması uyarınca Liberal ve Muhafazakar partiler iktidarı dönüşümlü paylaşmaya başladı; Alberto Lleras Camargo göreve geldi."
+  },
+  {
+   "kimlik": "m-030394",
+   "dosya": "data/devletler.js",
+   "t": "1958-11-30",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Blanco Partisi yaklaşık doksan yıl sonra ilk kez seçimi kazandı"
+  },
+  {
+   "kimlik": "m-030396",
+   "dosya": "data/devletler.js",
+   "t": "1959-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Batista ülkeden kaçtı, Castro'nun devrimci kuvvetleri iktidarı ele geçirdi."
+  },
+  {
+   "kimlik": "m-030474",
+   "dosya": "data/devletler.js",
+   "t": "1960-11-13",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Genç subayların başarısız ayaklanması, 36 yıl sürecek iç savaşın başlangıcı sayılır."
+  },
+  {
+   "kimlik": "m-030487",
+   "dosya": "data/devletler.js",
+   "t": "1961-04-17",
+   "alanlar": [
+    "b"
+   ],
+   "b": "ABD destekli Küba sürgünleri Domuzlar Körfezi'ne çıkarma yaptı, kısa sürede püskürtüldü."
+  },
+  {
+   "kimlik": "m-030490",
+   "dosya": "data/devletler.js",
+   "t": "1961-05-30",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Otuz yıllık diktatör Rafael Trujillo suikastla öldürüldü."
+  },
+  {
+   "kimlik": "m-030538",
+   "dosya": "data/devletler.js",
+   "t": "1962-05-31",
+   "silindi": true,
+   "kalan": "m-018676"
+  },
+  {
+   "kimlik": "m-030551",
+   "dosya": "data/devletler.js",
+   "t": "1962-08-06",
+   "silindi": true,
+   "kalan": "m-018680"
+  },
+  {
+   "kimlik": "m-030553",
+   "dosya": "data/devletler.js",
+   "t": "1962-08-31",
+   "silindi": true,
+   "kalan": "m-018681"
+  },
+  {
+   "kimlik": "m-030563",
+   "dosya": "data/devletler.js",
+   "t": "1962-10-16",
+   "silindi": true,
+   "kalan": "m-039346"
+  },
+  {
+   "kimlik": "m-030591",
+   "dosya": "data/devletler.js",
+   "t": "1963-02-27",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Juan Bosch, Trujillo sonrası ilk serbest seçimle başkanlığa başladı."
+  },
+  {
+   "kimlik": "m-030648",
+   "dosya": "data/devletler.js",
+   "t": "1964-03-31",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Askeri darbeyle Başkan Joao Goulart devrildi, 21 yıl sürecek askeri rejim başladı."
+  },
+  {
+   "kimlik": "m-030664",
+   "dosya": "data/devletler.js",
+   "t": "1964-11-04",
+   "alanlar": [
+    "b"
+   ],
+   "b": "General Rene Barrientos darbeyle MNR hükümetini devirdi"
+  },
+  {
+   "kimlik": "m-030675",
+   "dosya": "data/devletler.js",
+   "t": "1965-04-28",
+   "alanlar": [
+    "b"
+   ],
+   "b": "İç savaş sırasında ABD, Santo Domingo'ya asker çıkararak ülkeyi işgal etti."
+  },
+  {
+   "kimlik": "m-030702",
+   "dosya": "data/devletler.js",
+   "t": "1966-05-26",
+   "silindi": true,
+   "kalan": "m-018705"
+  },
+  {
+   "kimlik": "m-030705",
+   "dosya": "data/devletler.js",
+   "t": "1966-07-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Joaquin Balaguer seçimi kazanıp başkanlığa başladı, ABD kuvvetleri çekilmeye başladı."
+  },
+  {
+   "kimlik": "m-030752",
+   "dosya": "data/devletler.js",
+   "t": "1967-10-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Che Guevara'nın gerillası Bolivya ordusunca bastırıldı, Guevara öldürüldü."
+  },
+  {
+   "kimlik": "m-030777",
+   "dosya": "data/devletler.js",
+   "t": "1968-10-03",
+   "alanlar": [
+    "b"
+   ],
+   "b": "General Juan Velasco Alvarado darbeyle Belaunde hükümetini devirdi"
+  },
+  {
+   "kimlik": "m-030778",
+   "dosya": "data/devletler.js",
+   "t": "1968-10-11",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ulusal Muhafız darbesiyle Başkan Arnulfo Arias devrildi, Omar Torrijos dönemi başladı."
+  },
+  {
+   "kimlik": "m-030788",
+   "dosya": "data/devletler.js",
+   "t": "1969-06-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Velasco hükümeti tarım reformu yasasını ilan etti"
+  },
+  {
+   "kimlik": "m-030821",
+   "dosya": "data/devletler.js",
+   "t": "1970-11-03",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Salvador Allende seçimle gelen ilk Marksist devlet başkanı olarak göreve başladı"
+  },
+  {
+   "kimlik": "m-030835",
+   "dosya": "data/devletler.js",
+   "t": "1971-07-11",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Büyük bakır madenlerinin kamulaştırılması anayasa değişikliğiyle onaylandı"
+  },
+  {
+   "kimlik": "m-030861",
+   "dosya": "data/devletler.js",
+   "t": "1972-02-15",
+   "alanlar": [
+    "b"
+   ],
+   "b": "General Guillermo Rodriguez Lara askeri darbeyle yönetime el koydu, Velasco Ibarra devrildi."
+  },
+  {
+   "kimlik": "m-030901",
+   "dosya": "data/devletler.js",
+   "t": "1973-06-27",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Başkan Bordaberry meclisi feshedip ordu destekli diktatörlüğe geçti"
+  },
+  {
+   "kimlik": "m-030912",
+   "dosya": "data/devletler.js",
+   "t": "1973-09-11",
+   "alanlar": [
+    "b"
+   ],
+   "b": "General Pinochet'nin askeri darbesi Allende hükümetini devirdi"
+  },
+  {
+   "kimlik": "m-030926",
+   "dosya": "data/devletler.js",
+   "t": "1974-02-07",
+   "silindi": true,
+   "kalan": "m-018740"
+  },
+  {
+   "kimlik": "m-031007",
+   "dosya": "data/devletler.js",
+   "t": "1975-11-25",
+   "silindi": true,
+   "kalan": "m-018755"
+  },
+  {
+   "kimlik": "m-031021",
+   "dosya": "data/devletler.js",
+   "t": "1976-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Petrol sanayii kamulaştırıldı ve devlet şirketi PDVSA işlemeye başladı."
+  },
+  {
+   "kimlik": "m-031028",
+   "dosya": "data/devletler.js",
+   "t": "1976-02-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Sosyalist devlet yapısını kuran yeni anayasa ilan edildi."
+  },
+  {
+   "kimlik": "m-031080",
+   "dosya": "data/devletler.js",
+   "t": "1977-09-07",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Torrijos-Carter Antlaşmaları imzalandı: kanalın Panama'ya devri ve tarafsızlığı öngörüldü."
+  },
+  {
+   "kimlik": "m-031101",
+   "dosya": "data/devletler.js",
+   "t": "1978-08-16",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Antonio Guzman göreve başladı; muhalefete barış içinde ilk iktidar devri gerçekleşti."
+  },
+  {
+   "kimlik": "m-031108",
+   "dosya": "data/devletler.js",
+   "t": "1978-11-03",
+   "silindi": true,
+   "kalan": "m-018766"
+  },
+  {
+   "kimlik": "m-031127",
+   "dosya": "data/devletler.js",
+   "t": "1979-02-22",
+   "silindi": true,
+   "kalan": "m-018768"
+  },
+  {
+   "kimlik": "m-031131",
+   "dosya": "data/devletler.js",
+   "t": "1979-03-13",
+   "silindi": true,
+   "kalan": "m-018769"
+  },
+  {
+   "kimlik": "m-031155",
+   "dosya": "data/devletler.js",
+   "t": "1979-08-10",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Jaime Roldos göreve başlayarak askeri yönetimin ardından sivil yönetime dönüş tamamlandı; yeni anayasa yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-031166",
+   "dosya": "data/devletler.js",
+   "t": "1979-10-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Antlaşmalar yürürlüğe girdi, Kanal Bölgesi lağvedildi ve toprakları Panama yönetimine geçti."
+  },
+  {
+   "kimlik": "m-031171",
+   "dosya": "data/devletler.js",
+   "t": "1979-10-27",
+   "silindi": true,
+   "kalan": "m-018776"
+  },
+  {
+   "kimlik": "m-031187",
+   "dosya": "data/devletler.js",
+   "t": "1980-04-04",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Mariel Göçü başladı; on binlerce Kübalı ABD'ye gitti."
+  },
+  {
+   "kimlik": "m-031190",
+   "dosya": "data/devletler.js",
+   "t": "1980-05-17",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Parlak Yol Chuschi'de ilk silahlı eylemini yaptı"
+  },
+  {
+   "kimlik": "m-031196",
+   "dosya": "data/devletler.js",
+   "t": "1980-07-28",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fernando Belaunde başkan oldu, sivil yönetime dönüş"
+  },
+  {
+   "kimlik": "m-031201",
+   "dosya": "data/devletler.js",
+   "t": "1980-09-11",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Plebisitle Pinochet anayasası onaylandı"
+  },
+  {
+   "kimlik": "m-031211",
+   "dosya": "data/devletler.js",
+   "t": "1980-11-30",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Askeri anayasa taslağı plebisitte reddedildi"
+  },
+  {
+   "kimlik": "m-031237",
+   "dosya": "data/devletler.js",
+   "t": "1981-09-21",
+   "silindi": true,
+   "kalan": "m-018784"
+  },
+  {
+   "kimlik": "m-031241",
+   "dosya": "data/devletler.js",
+   "t": "1981-11-01",
+   "silindi": true,
+   "kalan": "m-018785"
+  },
+  {
+   "kimlik": "m-031258",
+   "dosya": "data/devletler.js",
+   "t": "1982-03-23",
+   "alanlar": [
+    "b"
+   ],
+   "b": "General Efrain Rios Montt darbeyle yönetime el koydu."
+  },
+  {
+   "kimlik": "m-031262",
+   "dosya": "data/devletler.js",
+   "t": "1982-04-02",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Arjantin Falkland/Malvinas Adaları'nı işgal etti, İngiltere ile savaş başladı"
+  },
+  {
+   "kimlik": "m-031275",
+   "dosya": "data/devletler.js",
+   "t": "1982-06-14",
+   "silindi": true,
+   "kalan": "m-991014"
+  },
+  {
+   "kimlik": "m-031282",
+   "dosya": "data/devletler.js",
+   "t": "1982-10-10",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Askeri yönetim sona erdi, Hernan Siles Zuazo göreve başladı"
+  },
+  {
+   "kimlik": "m-031298",
+   "dosya": "data/devletler.js",
+   "t": "1983-09-19",
+   "silindi": true,
+   "kalan": "m-018789"
+  },
+  {
+   "kimlik": "m-031306",
+   "dosya": "data/devletler.js",
+   "t": "1983-10-25",
+   "silindi": true,
+   "kalan": "m-018790"
+  },
+  {
+   "kimlik": "m-031313",
+   "dosya": "data/devletler.js",
+   "t": "1983-12-10",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Raul Alfonsin başkan oldu, sivil yönetime dönüş"
+  },
+  {
+   "kimlik": "m-031340",
+   "dosya": "data/devletler.js",
+   "t": "1985-03-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Julio Maria Sanguinetti başkan oldu, sivil yönetime dönüş"
+  },
+  {
+   "kimlik": "m-031342",
+   "dosya": "data/devletler.js",
+   "t": "1985-03-15",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Jose Sarney'in göreve başlamasıyla askeri rejim sona erdi, sivil yönetime dönüldü."
+  },
+  {
+   "kimlik": "m-031351",
+   "dosya": "data/devletler.js",
+   "t": "1985-11-06",
+   "alanlar": [
+    "b"
+   ],
+   "b": "M-19 gerillaları Bogota'da Adalet Sarayı'nı bastı, ordu müdahalesiyle onlarca kişi öldü."
+  },
+  {
+   "kimlik": "m-031360",
+   "dosya": "data/devletler.js",
+   "t": "1986-02-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1986-01-01"
+  },
+  {
+   "kimlik": "m-031364",
+   "dosya": "data/devletler.js",
+   "t": "1986-01-14",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Vinicio Cerezo seçimle göreve başladı ve sivil yönetim geri döndü; 1985 anayasası yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-031418",
+   "dosya": "data/devletler.js",
+   "t": "1988-10-05",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Plebisitte Pinochet'nin iktidarının sürmesi reddedildi"
+  },
+  {
+   "kimlik": "m-031431",
+   "dosya": "data/devletler.js",
+   "t": "1989-02-27",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Caracazo: ekonomik önlemlere karşı başlayan toplu ayaklanma Karakas'ta şiddetle bastırıldı."
+  },
+  {
+   "kimlik": "m-031445",
+   "dosya": "data/devletler.js",
+   "t": "1989-08-18",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Başkan adayı Luis Carlos Galan uyuşturucu kartellerinin tetikçilerince öldürüldü."
+  },
+  {
+   "kimlik": "m-031463",
+   "dosya": "data/devletler.js",
+   "t": "1989-12-20",
+   "alanlar": [
+    "b"
+   ],
+   "b": "ABD Panama'yı işgal etti (Just Cause), Noriega rejimi yıkıldı."
+  },
+  {
+   "kimlik": "m-031480",
+   "dosya": "data/devletler.js",
+   "t": "1990-03-11",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Patricio Aylwin göreve başladı, demokrasiye dönüş"
+  },
+  {
+   "kimlik": "m-031536",
+   "dosya": "data/devletler.js",
+   "t": "1991-03-26",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Asuncion Antlaşması ile Mercosur kuruldu"
+  },
+  {
+   "kimlik": "m-031546",
+   "dosya": "data/devletler.js",
+   "t": "1991-07-04",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Kurucu Meclis'in hazırladığı yeni anayasa ilan edildi."
+  },
+  {
+   "kimlik": "m-031621",
+   "dosya": "data/devletler.js",
+   "t": "1992-02-04",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Yarbay Hugo Chavez önderliğinde Başkan Perez'e karşı darbe girişimi başarısız oldu."
+  },
+  {
+   "kimlik": "m-031643",
+   "dosya": "data/devletler.js",
+   "t": "1992-04-05",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fujimori kongreyi kapatıp yetkileri ele aldı (autogolpe)"
+  },
+  {
+   "kimlik": "m-031664",
+   "dosya": "data/devletler.js",
+   "t": "1992-06-20",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Yeni demokratik anayasa yürürlüğe girdi"
+  },
+  {
+   "kimlik": "m-031780",
+   "dosya": "data/devletler.js",
+   "t": "1994-07-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Plano Real ile yeni para birimi real dolaşıma girdi ve enflasyon düşürülmeye başlandı."
+  },
+  {
+   "kimlik": "m-031817",
+   "dosya": "data/devletler.js",
+   "t": "1995-01-26",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Cenepa Savaşı: Ekvador ve Peru arasındaki sınır anlaşmazlığı silahlı çatışmaya dönüştü."
+  },
+  {
+   "kimlik": "m-031886",
+   "dosya": "data/devletler.js",
+   "t": "1996-12-29",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Hükümet ve URNG arasında Kalıcı ve Kesin Barış Anlaşması imzalanarak iç savaş sona erdi."
+  },
+  {
+   "kimlik": "m-031953",
+   "dosya": "data/devletler.js",
+   "t": "1998-10-26",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Brasilia Başkanlık Belgesi ile Ekvador-Peru sınırı kesinleşti, uzun süren anlaşmazlık sona erdi."
+  },
+  {
+   "kimlik": "m-031954",
+   "dosya": "data/devletler.js",
+   "t": "1998-10-26",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Brasilia Barış Antlaşması ile Ekvador sınır anlaşmazlığı çözüldü"
+  },
+  {
+   "kimlik": "m-032008",
+   "dosya": "data/devletler.js",
+   "t": "1999-12-15",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Chavez'in onayladığı yeni (Bolivarcı) anayasa referandumla kabul edildi."
+  },
+  {
+   "kimlik": "m-032015",
+   "dosya": "data/devletler.js",
+   "t": "1999-12-31",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Panama Kanalı tam yönetimiyle Panama'ya devredildi."
+  },
+  {
+   "kimlik": "m-032019",
+   "dosya": "data/devletler.js",
+   "t": "2000-01-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Başkan Mahuad ekonomik krize karşı ABD dolarının resmi para birimi yapılmasını (dolarizasyon) açıkladı."
+  },
+  {
+   "kimlik": "m-038804",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1647-05-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1645'te WIC tarafından Kieft'in yerine seçilen Stuyvesant, 11 Mayıs 1647'de New Amsterdam'a vardı ve büyük bir coşkuyla karşılandı. Eylül 1647'de kendi yönetimine yardımcı olacak bir meclis atandı; Stuyvesant 1664'te koloninin İngilizlere teslimine kadar yönetimde kaldı ve Yeni Hollanda'nın son genel direktörü oldu."
+  },
+  {
+   "kimlik": "m-038939",
+   "dosya": "data/kronoloji_ingiltere_birlesik2.js",
+   "t": "1794-11-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Londra'da imzalanan Britanya-ABD antlaşmasıyla Britanya, 1783 barışıyla ABD sınırları içinde kalan karakollardaki garnizonlarını en geç 1 Haziran 1796'ya kadar çekmeyi kabul etti. Boşaltılacak kaleler Büyük Göller çevresindeydi; antlaşma ticaret hükümleri de içeriyordu."
+  },
+  {
+   "kimlik": "m-039151",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1895-12-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Britanya Guyanası-Venezuela sınır uyuşmazlığı (Orinoco ağzı yakını) kızışınca Venezuela'nın Washington temsilcisi Başkan Cleveland'ı davanın savunuculuğuna ikna etti; 18 Aralık 1895'te Cleveland ABD Kongresi'ne gönderdiği mesajla Britanya'nın tartışmalı toprağa el koyma girişimini Monroe Doktrini'ne aykırı saydığını bildirdi. Kriz 1899 tahkim kararıyla çözüldü."
+  },
+  {
+   "kimlik": "m-039286",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "t": "1945-07-17",
+   "silindi": true,
+   "kalan": "m-018477"
+  },
+  {
+   "kimlik": "m-039550",
+   "dosya": "data/devletler.js",
+   "t": "1765-08-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1765-01-01"
+  },
+  {
+   "kimlik": "m-039706",
+   "dosya": "data/kronoloji_bosluk1219_d.js",
+   "t": "1707-04-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "25 Nisan 1707'de Berwick Dükü komutasındaki Fransız-İspanyol ordusu Almansa'da İngiliz, Portekiz ve Habsburg yanlısı İspanyol birliklerinden oluşan Müttefik ordusunu bozdu. Arşidük Karl'ı destekleyen Valensiya bu yenilgiden sonra V. Felipe'ye geçti ve fuerolarını yitirdi."
+  },
+  {
+   "kimlik": "m-200155",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1930-08-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "17 Ağustos 1930'da Peru, Salomón–Lozano Antlaşması'nın (imza 24 Mart 1922; Peru onayı 20 Aralık 1927; teati 1928) hükmü uyarınca Leticia'yı ve Amazon üçgenini Kolombiya'ya teslim etti; Peru adına Albay Temístocles Molina, Kolombiya adına Albay Luis Acevedo."
+  },
+  {
+   "kimlik": "m-200191",
+   "dosya": "data/kronoloji_ispanya_b.js",
+   "t": "1898-10-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "18 Ekim 1898'de öğlen İspanyol kuvvetleri San Juan'dan çekildi; Tümgeneral Brooke adayı ABD askerî yönetimi altına aldı. Egemenliğin devri Paris Antlaşması'nın imzasıyladır (10 Aralık 1898; yürürlük 11 Nisan 1899) ve ayrı maddelerde anlatılır."
+  },
+  {
+   "kimlik": "m-200193",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1902-11-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "20 Kasım 1902'de İngiltere Kralı VII. Edward, Şili ile Arjantin arasındaki Andes sınırını hakem kararıyla belirledi (Hakem Mahkemesi raporu 19 Kasım 1902). Sahada işaretleme 1903 yazında Holdich komisyonuyla yapıldı."
+  },
+  {
+   "kimlik": "m-345001",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1899-10-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Paris'teki hakem mahkemesi iki ülke arasındaki sınırı kıyıdaki Playa Burnu'ndan Cuyuní ırmağına, oradan Roraima Dağı'na kadar belirledi. Tartışmalı bölgenin büyük kısmı İngiliz Guyanası'na kaldı. Haritada iç kesimler bu günden sonra sınırın iki yanındaki devletlerin rengini alır. Buralarda Pemón, Akawaio ve Ye'kuana toplulukları kendi köylerinde yaşamayı sürdürdü; devletlerin fiilî idaresi zayıftı."
+  },
+  {
+   "kimlik": "m-345101",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1891-05-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa ile Hollanda, Maroni ırmağının yukarı kolları arasındaki toprağı paylaşamıyordu. Hakem seçilen Rus İmparatoru III. Aleksandr, sınırın Awa (Lawa) ırmağı olduğuna karar verdi; tartışmalı altın bölgesini de kapsayan Awa-Tapanahoni arası Hollanda'da kaldı. Haritada Surinam'ın iç kesimi bu günden sonra Hollanda rengindedir; bölgedeki Oyana ve Trio toplulukları kendi köylerinde yaşamayı sürdürdü."
+  },
+  {
+   "kimlik": "m-613003",
+   "dosya": "data/kronoloji_sinir_almanya_1866.js",
+   "t": "1801-02-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Lunéville Antlaşması'yla Ren'in sol yakası Fransa'ya geçti; Mainz da doğrudan Fransa'ya bağlandı. Fransız birlikleri 1797 sonundan beri kentteydi; antlaşma bu durumu hukuken kesinleştirdi."
+  },
+  {
+   "kimlik": "m-942005",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1915-07-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Cumhurbaşkanının öldürülmesinin ardından ilk Amerikan denizci ve deniz piyadeleri 28 Temmuz 1915'te Port-au-Prince'e çıktı; birlikleri Başkan Woodrow Wilson göndermişti ve işgal 1934 Ağustos'una kadar sürdü."
+  },
+  {
+   "kimlik": "m-942006",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1916-11-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "29 Kasım 1916 tarihli bildiriyle ülke ABD askerî yönetimi altına alındı; egemenlik devri olmadı."
+  },
+  {
+   "kimlik": "m-991014",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1982-06-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Falkland Adaları'nın 2 Nisan'da başlayan Arjantin işgali 14 Haziran 1982'de sona erdi. Arjantin kuvvetleri o gün Port Stanley'de teslim oldu."
+  },
+  {
+   "kimlik": "m-991236",
+   "dosya": "data/devletler.js",
+   "t": "1819-08-10",
+   "silindi": true,
+   "kalan": "m-991230"
+  },
+  {
+   "kimlik": "m-991291",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1793-07-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Prusya ve Avusturya birlikleri Mainz'ı geri aldı",
+   "d": "Haftalarca topa tutulan kentteki Fransız garnizonu 23 Temmuz'da teslim oldu ve ertesi günlerde serbestçe çekildi. Mainz Cumhuriyeti sona erdi, kent yeniden başpiskoposun oldu.",
+   "yeni": true
+  }
+ ]
+}

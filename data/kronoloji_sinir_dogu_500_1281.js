@@ -10515,7 +10515,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "taraflar": [
    "tilantongo-mixtek"
   ],
-  "b": "Mixtek krallığı Tilantongo İspanyol egemenliğine girerken sahipsiz — Tilantongo",
+  "b": "Tilantongo'da Mixtek krallığı dönemi sona erdi; sonraki yönetim belirsiz",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10527,7 +10527,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Tilantongo yerleşiminin sahibi Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Tilantongo: Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo yönetiminden sonra yerin kime bağlı olduğu belirsiz; harita bu dönemi boş gösterir. Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Tilantongo yerleşiminin sahibi Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Tilantongo'da Mixtek krallığı yönetiminden sonra yerin kime bağlı olduğu belirsizdir.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Tilantongo’nun fetih/teslim yılı ve 1521–1525 arası sahibi. Pohl, J. M. D., «Mixtecs», Encyclopedia of Latin American History and Culture (encyclopedia.com, açıldı 22.10.2026): «At the time of the Spanish arrival in the region, Tilantongo had emerged as the highest-ranked of the Mixtec royal houses» ve «Between 1525 and 1530 many encomiendas had been awarded to conquistadores»; Terraciano (2001) açılmadı.",
   "kesinlik": "yil",
   "sinir_id": []
@@ -10550,7 +10550,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Tilantongo yerleşiminin sahibi boşluk (sahipsiz) iken Yeni İspanya — Genel Valilik Öncesi (Cortés ve Audiencia, 1521-1535) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Tilantongo, Cortés ve Audiencia dönemindeki Yeni İspanya yönetimine (1521-1535) girdi.",
   "kaynak": "Pohl, J. M. D., «Mixtecs» (encyclopedia.com, açıldı 22.10.2026): «Between 1525 and 1530 many encomiendas had been awarded to conquistadores» | BEYANLI YAKLAŞIKLIK: 1525 = encomienda dağıtımı döneminin ALT SINIRI (en erken tanık); Tilantongo’nun kendi teslim günü okunmadı.",
   "kesinlik": "yil",
   "sinir_id": []
@@ -10574,11 +10574,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Tilantongo yerleşiminin sahibi Yeni İspanya — Genel Valilik Öncesi (Cortés ve Audiencia, 1521-1535) iken Yeni İspanya Genel Valiliği oldu.",
+  "d": "Tilantongo, doğrudan Cortés ve Audiencia yönetiminden (1521-1535) Yeni İspanya Genel Valiliği yönetimine geçti.",
   "kaynak": "INAH, Lugares, «Sala de Virreyes», https://lugares.inah.gob.mx/en/pagina-de-elemento/2062 (açıldı 22.10.2026): «until finally, on April 17, 1535, Don Antonio de Mendoza took office as the first viceroy»",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Başka kaynaklar (Wikipedia özetleri, yardımcı) göreve başlayışı Ekim–Kasım 1535 yazar; 17 Nisan 1535 atama/komisyon günüyle çakışır — bu oturumda akademik kaynakla çözülemedi, INAH günü alındı."
+  "ic_not": "Başka kaynaklar (Wikipedia özetleri, yardımcı) göreve başlayışı Ekim–Kasım 1535 yazar; 17 Nisan 1535 atama/komisyon günüyle çakışır — bu oturumda akademik kaynakla çözülemedi, INAH günü alındı.", "ic_not_birlesim":"MUKERRER-3112, silinen mükerrer: m-025123 «İlk genel vali Antonio de Mendoza atanıp Yeni İspanya resmen kuruldu» (1535-04-17); kaynağı: yok"
  },
  { "kimlik":"m-014896","toprak":true, 
   "t": "1821-09-27",
@@ -10599,10 +10599,10 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Tilantongo yerleşiminin sahibi Yeni İspanya Genel Valiliği iken Meksika (Bağımsız Dönem) oldu.",
-  "kaynak": "Watanabe-O’Kelly, H., «Mexican independence from Spain and the first Mexican emperor», OUPblog, 30.06.2021, https://blog.oup.com/2021/06/mexican-independence-from-spain-and-the-first-mexican-emperor/ (açıldı 22.10.2026): «On 27 September 1821, Iturbide entered Mexico City.» «On the following day, amid general euphoria, the Act of Independence was signed.» | BEYANLI YAKLAŞIKLIK: Tilantongo’nun kendi devir günü yok, başkent girişi alınır; 1822–23 Birinci İmparatorluk ve 1864–67 İkinci İmparatorluk (Oaxaca’da fiilî değil) ayrı dilim açılmadı, Meksika çizgisinde bırakıldı.",
+  "d": "Tilantongo, Yeni İspanya Genel Valiliği yönetiminden bağımsız Meksika'ya geçti. Iturbide'nin başındaki kuvvet Üç Garanti Ordusu'ydu (Trigarante).",
+  "kaynak": "Watanabe-O’Kelly, H., «Mexican independence from Spain and the first Mexican emperor», OUPblog, 30.06.2021, https://blog.oup.com/2021/06/mexican-independence-from-spain-and-the-first-mexican-emperor/ (açıldı 22.10.2026): «On 27 September 1821, Iturbide entered Mexico City.» «On the following day, amid general euphoria, the Act of Independence was signed.» | BEYANLI YAKLAŞIKLIK: Tilantongo’nun kendi devir günü yok, başkent girişi alınır; 1822–23 Birinci İmparatorluk ve 1864–67 İkinci İmparatorluk (Oaxaca’da fiilî değil) ayrı dilim açılmadı, Meksika çizgisinde bırakıldı. · Library of Congress, Mexico: A Country Study (countrystudies.us/mexico/13.htm, okundu 31.12.2026)",
   "kesinlik": "gun",
-  "sinir_id": []
+  "sinir_id": [], "ic_not_birlesim":"MUKERRER-3112, silinen mükerrer: m-027135 «Trigarante Ordusu Mexico City'ye girdi, bağımsızlık kesinleşti» (1821-09-27); kaynağı: yok"
  },
  { "kimlik":"m-002909","toprak":true, 
   "t": "0820-01-01",

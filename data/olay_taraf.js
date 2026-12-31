@@ -2042,7 +2042,7 @@ window.OLAY_TARAF = {
  "1510-07-25|Trablusgarp'ın İspanyollar'ca işgali — Hafsî hâkimiyetinin sonu": ["ispanya","hafsi"],
  "1510-12-02|Merv Savaşı: Özbekler ağır yenilgiye uğradı, Merv ve Herat alındı": ["safevi","buhara"],
  "1511-08-24|Malaka'nın Portekizlilerce alınması": ["malaka-sultanligi","portekiz"],
- "1511-08-15|Baracoa kuruldu — Küba'nın İspanyol fethinin ilk kasabası": ["ispanya","ispanyol-kuba"],
+ "1511-01-01|Baracoa kuruldu — Küba'nın İspanyol fethinin ilk kasabası": ["ispanya","ispanyol-kuba"],
  "1513-09-03|Azemmûr'un alınışı — Ümmürrebî' ağzının denetimi": ["portekiz","merini"],
  "1514-01-01|Mazagan kalesinin kurulması — Fas'ta en uzun kalacak Portekiz mevzii": ["portekiz","merini"],
  "1514-08-01|Smolensk Moskova'ya teslim oldu — III. Vasili şehre girdi": ["moskova","litvanya-buyuk-dukalik"],

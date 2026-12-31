@@ -65,9 +65,9 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 { taraflar: ["ingiltere", "abd"], kimlik:"m-038939","toprak":true,  t:"1794-11-19", b:"Jay Antlaşması — Britanya Kuzeybatı karakollarını boşaltmayı kabul etti", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","ingiltere","konu-diplomasi"],
   yer_id:"Londra",
-  d:"Londra'da imzalanan Britanya-ABD antlaşmasıyla Britanya, 1783 barışıyla ABD sınırları içinde kalan karakollardaki garnizonlarını en geç 1 Haziran 1796'ya kadar çekmeyi kabul etti.",
+  d:"Londra'da imzalanan Britanya-ABD antlaşmasıyla Britanya, 1783 barışıyla ABD sınırları içinde kalan karakollardaki garnizonlarını en geç 1 Haziran 1796'ya kadar çekmeyi kabul etti. Boşaltılacak kaleler Büyük Göller çevresindeydi; antlaşma ticaret hükümleri de içeriyordu.",
   kaynak:"Avalon Project (Yale Law School), «Jay Treaty» https://avalon.law.yale.edu/18th_century/jay.asp — «Done at London, this Nineteenth Day of November, One thousand seven hundred and ninety Four»; Madde II: «This Evacuation shall take place on or before the first Day of June One thousand seven hundred and ninety six»",
-  ic_not:"Gün metnin kendisinden okundu (birincil belge). 1582 sonrası; Britanya'da 1752'den beri Gregoryen, çevrim yok." },
+  ic_not:"Gün metnin kendisinden okundu (birincil belge). 1582 sonrası; Britanya'da 1752'den beri Gregoryen, çevrim yok.", ic_not_birlesim:"MUKERRER-3112, silinen mükerrer: m-014245 «Jay Antlaşması — Britanya Kuzeybatı'daki kalelerini ABD'ye bırakmayı kabul etti» (1794-11-19); kaynağı: Avalon Project (Yale Law School), «Jay Treaty 1794», https://avalon.law.yale.edu/18th_century/jay.asp (okunan: «Done at London, this Nineteenth Day of November, … 1794»); sayfa 28 Ekim 2026'da açılıp okundu" },
 
 
 { taraflar: ["ingiltere", "abd"], kimlik:"m-038983","toprak":false,  t:"1814-12-24", b:"Gent Antlaşması — 1812 Britanya-ABD savaşı sona erdi", tur:"antlasma",

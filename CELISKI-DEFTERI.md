@@ -2973,3 +2973,9 @@ TDV «Nakşa»: 944-945 (1537-1538), gün yok · Miller 1908, s. 627 (okundu): 1
 
 ## Ç-KOSOVA-TABILIK — Sırp beyleri Osmanlı'ya ne zaman tâbi oldu (31 Aralık 2026, DUZELT-LISTELER-3112)
 TDV «Kosova»: I. Kosova Savaşı'yla (1389) · TDV «Kosova Savaşları» (F. Emecen): Çirmen'den (1371) sonra, I. Murad'ın baskısıyla. KARAR: m-008902'nin başlığından tâbiiyet çıktı, gövde Emecen'i izler; iki ifade ic_not_b'de. Üçüncü kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-LARAMIE-1851 — 1851 Fort Laramie Antlaşması'nın onayı (31 Aralık 2026, DUZELT-AMERIKA-3112)
+NPS «Horse Creek Treaty»: imzalandı, hiç onaylanmadı · University of North Dakota (Kappler c. II, s. 594-596): Senato metni değiştirip 24 Mayıs 1852'de onayladı. Maddede (m-015520) iki görüş de yazılı; günü imza günüdür (17 Eylül 1851). AÇIK.
+
+## Ç-BARACOA-1511 — Baracoa'nın kuruluş yılı (31 Aralık 2026, DUZELT-AMERIKA-3112)
+Wright, The Early History of Cuba (1916): 1511 · bağımsız denetimin bildirdiği karşı iddia: 1513 (kaynağı bu dalda okunmadı) · geleneksel gün 15 Ağustos yalnız yortu günü. m-010516 ve Baracoa kırılması 1511-01-01, yıl hassasiyeti. AÇIK.
