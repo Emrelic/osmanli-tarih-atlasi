@@ -1,0 +1,83 @@
+devlet	madde	gün	görünen	veride olan	hüküm	dosya:satır
+venedik	1311-01-01#1 (ve 1313-01-01#1)	1311-01-01	Nin/Zadar gerisi Venedik sarısı; Nin'in Venedik'e bağlanması kartı ise 1328	Nin 1281-1328 macaristan	eski koşu	data/yerlesimler_once1281_yt_avrupa.js:437
+venedik	1380-06-24#1 (ayrıca 1295-01-01#1, 1355-06-01#1, 1404-03-22#1)	1380-06-24	Venedik şehri Carrara/Padova boyasında; Venedik'e yalnız ince bir lagün şeridi düşüyor	Venedik 1281-1797 kesintisiz venedik	şüpheli (motor geometrisi/eski koşu)	data/yerlesimler.js:1179
+venedik	1388-01-01#1	1388-01-01	Argos Venedik sarısında; başlık Despot Theodoros ele geçirdi diyor	Argos 1388-01-01..1394-06-11 mora-despotlugu	eski koşu	data/yerlesimler_zincir64.js:271
+venedik	1396-04-14#1 ve #2	1396-04-14	İşkodra Zeta pembesinde/sınırında; Akçahisar Venedik sarısında	İşkodra 1396-04-14'ten venedik; Akçahisar 1392-1402 beyanlı boşluk	eski koşu	data/yerlesimler.js:535-536
+venedik	1397-01-01#1	1397-01-01	Argos Venedik sarısında; başlık Bayezid Argos'u aldı diyor	Argos 1394-1463 kesintisiz venedik; 1397 için kırılma yok (geçici sefer ise kart bunu söylemiyor)	şüpheli	data/yerlesimler_zincir64.js:271
+venedik	1409-07-09#1	1409-07-09	Rab, Lošinj, Pag çevresi Macar turuncusu; yalnız Zadar sarı	Pag 1409-07-09'dan venedik	eski koşu	data/yerlesimler.js:1902
+venedik	1420-06-06#1	1420-06-06	Udine Kutsal Roma yeşilinde; kart "6 Haziran'da Udine'ye girdi" diyor	Udine venedik 1420-06-07 (maddeden 1 gün sonra)	hata	data/yerlesimler_avrupa.js:631
+venedik	1453-05-29#1	1453-05-29	Kuzey Sporadlar sarı görünmüyor	İskiathos 1453-05-29'dan venedik	eski koşu	data/yerlesimler.js:1881
+venedik	1463-01-01#1	1463-01-01	Kartta açıklama metni yok (detay yok)	devletler.js künye maddesi yalnız başlık	metin	data/devletler.js:409
+venedik	1464-01-01#1	1464-01-01	Monemvasia Osmanlı kırmızısında	1464-01-01..1540-11-01 venedik	eski koşu	data/yerlesimler_once1281_yt_avrupa.js:953
+venedik	1464-01-01#2	1464-01-01	Limni Osmanlı kırmızısında	1464-01-01..1479-01-25 venedik	eski koşu	data/yerlesimler.js:618
+venedik	1466-01-01#2	1466-01-01	İmroz, Taşoz, Semadirek kırmızı	üçü de 1466-01-01'den venedik	eski koşu	data/yerlesimler.js:634-637
+venedik	1479-01-25#1	1479-01-25	Kartta açıklama metni yok	künye maddesi yalnız başlık	metin	data/devletler.js:410
+venedik	1479-01-25#2	1479-01-25	Kastri/Ermiyoni Osmanlı kırmızısında	Ermiyoni 1479-01-25..1537-09-14 venedik	eski koşu	data/yerlesimler.js:527
+venedik	1479-08-01#1	1479-08-01	Kefalonya, Zante, Ayamavra hâlâ Napoli pembesi	1479-08-01'den Osmanlı (d:)	eski koşu	data/yerlesimler.js:1654,1891
+venedik	1485-01-01#1	1485-01-01	Kamera z3.4, bütün Avrupa; Kefalonya seçilemiyor	Kefalonya odağı beklenir	kamera	data/kronoloji_sinir_avrupa_bati.js:899
+venedik	1489-02-26#1	1489-02-26	Açıklama yok; başlıkta özne yok ("Kıbrıs Krallığı'nı devraldı")	künye maddesi yalnız başlık	metin	data/devletler.js:411
+venedik	1345-01-01#2	1345-01-01	Muda (İskenderiye seferleri) kartında kamera Dalmaçya/Pag'da kalmış	Venedik-İskenderiye odağı beklenir	kamera	data/kronoloji_memluk.js:134
+venedik	1502-08-30#1	1502-08-30	Ayamavra Osmanlı kırmızısında	1502-08-30..1503-08-31 venedik	eski koşu	data/yerlesimler.js:1654
+venedik	1503-05-20#1	1503-05-20	Kart "bu muahede ile Ayamavra Osmanlı'ya döndü"; ayrı kart geri verilişi 1503-08-31'e koyuyor	Ayamavra 1503-08-31'e dek venedik	şüpheli (iki kart arasında metin çelişkisi)	data/kronoloji_venedik_1463_1503.js:51
+venedik	1797-04-17#1	1797-04-17	Kamera z3.7, bütün Avrupa-Akdeniz; Verona görünmüyor	Verona odağı beklenir	kamera	data/kronoloji_venedik_son_yuzyil_1718_1797.js:55
+venedik	1797-05-12#1	1797-05-12	Başlık 12 Mayıs'ta "Campo Formio ile Avusturya'ya bırakıldı" diyor (17 Ekim olayı); harita Fransız; açıklama yok	1797-05-12..10-17 fransa-cumhuriyet, sonra avusturya	metin	data/devletler.js:417
+venedik	1797-05-16#1	1797-05-16	Okura görünen metin ")" sonrası ";" ile yarım bitiyor	-	metin	data/kronoloji_venedik_son_yuzyil_1718_1797.js:87
+habsburg	1282-12-27#1/#2/#3	1282-12-27	Augsburg lehni için üç ayrı kart	aynı olay üç dosyada	mükerrer	data/kronoloji_sinir_nokta3.js:7; data/olaylar_avmac_a_1029.js:24; data/kronoloji_cok_habsburg.js:33
+habsburg	1282-12-27#1	1282-12-27	Türkçe harfsiz ve bozuk metin: "Reichstag'inda", "oglu", "lehenlendirdi", "gecti"	-	metin	data/kronoloji_sinir_nokta3.js:7
+habsburg	1282-12-27#2	1282-12-27	Başlık "... Habsburg lehninde" diye bozuk bitiyor	-	metin	data/olaylar_avmac_a_1029.js:24
+habsburg	1291-07-15#1	1291-07-15	Kamera Avusturya/Macaristan; Speyer gösterilmiyor	Speyer odağı beklenir	kamera	data/kronoloji_habsburg_a.js:34
+habsburg	1308-05-01#1	1308-05-01	Kamera Avusturya; Windisch (İsviçre) odakta değil	Windisch odağı beklenir	kamera	data/kronoloji_habsburg_a.js:44
+habsburg	1315-11-15#1	1315-11-15	Kamera Avusturya; Morgarten odakta değil	Morgarten odağı beklenir	kamera	data/kronoloji_habsburg_a.js:49
+habsburg	1324-01-01#1	1324-01-01	Pfirt/Sundgau Habsburg boyasında değil	Altkirch 1324'ten avusturya	eski koşu	data/yerlesimler_postit_661.js:5
+habsburg	1347-01-01#1	1347-01-01	Belfort Kutsal Roma yeşilinde	Belfort 1347'den avusturya	eski koşu	data/yerlesimler_postit_661.js:6
+habsburg	1363-01-26#1/#2	1363-01-26	Tirol devri için iki kart	aynı olay	mükerrer	data/kronoloji_cok_habsburg.js:40; data/olaylar_avmac_a_1029.js:25
+habsburg	1452-03-19#1	1452-03-19	Roma'daki taç giyme kartında kamera Orta Avrupa; Roma odakta değil	Roma odağı beklenir	kamera	data/kronoloji_habsburg_a.js:84
+habsburg	1469-05-09#1	1469-05-09	Rehin verilen Yukarı Alsace Habsburg boyasında kalıyor	Burgonya rehni (1469-1474) bilerek gösterilmemiş (beyanlı)	şüpheli	data/yerlesimler_postit_661.js:5
+habsburg	1490-08-01#1	1490-08-01	Okura iç not: "Gün bu kayıtta verilmiyor."	-	metin	data/kronoloji_sinir_avrupa_orta.js:103
+habsburg	1493-05-23#1	1493-05-23	Franş-Konte (Dole, Besançon) Habsburg boyasında değil	Dole 1493-05-23'ten habsburg (Besançon verisi 1654'e dek almanya)	eski koşu	data/yerlesimler_once1281_yt_avrupa.js:250
+habsburg	1493-08-19#1	1493-08-19	Okura açıklanmamış iç kısaltma: "EB, Friedrich'in ... anar."	-	metin	data/kronoloji_habsburg_a.js:96
+habsburg	1500-01-01#1 ve 1500-04-12#1	1500-01-01	Görz'ün geçişi iki kart; 01-01 yer tutucu kart Leonhard'ın ölümünden (12 Nisan) önce geliyor, harita Görz'ü o gün Habsburg gösteriyor	Görz avusturya f=1500-01-01 (yalnız yıl)	mükerrer	data/kronoloji_sinir_avrupa_bati.js:512; data/olaylar_avmac_a_1029.js:27; data/yerlesimler_avrupa.js:638
+habsburg	1516-12-04#1 (ayrıca 1519-01-12, 1520-10-23)	1516-12-04	Burgonya Hollandası ve Franş-Konte "İspanya" etiketli/pembe	habsburg-hollandasi (Brüksel vd.); Dole habsburg 1556'ya dek	eski koşu	data/yerlesimler_avrupa.js:521; data/yerlesimler_once1281_yt_avrupa.js:250
+habsburg	1519-04-07#1	1519-04-07	Württemberg ayrı dükalık renginde (1523'e dek de)	Stuttgart 1519-04-07..1534-05-13 habsburg	eski koşu	data/yerlesimler_avrupa.js:587
+habsburg	1914-12-14#1	1914-12-14	Kart "Sırplar Belgrad'ı geri aldı" (14 Aralık); haritada Belgrad'da Avusturya işgal taraması duruyor	Belgrad isg avusturya t=1914-12-15; madde 12-14: bir gün uyumsuz	hata	data/yerlesimler.js:543
+habsburg	1914-12-14#1	1914-12-14	Okura görünen metinde iç not: "(TDV Belgrad'ın düşüş gününü 29 Kasım veriyor; ... ayrı madde yazılmadı.)"	d alanında	metin	data/kronoloji_cok_1dunya_A.js:32
+habsburg	1813-10-13#1	1813-10-13	Metinde iç not: "Harita şehrin dönüşünü (13 Ekim) gösterir."	d alanında	metin	data/olaylar_napolyon_italya_1028.js:70
+habsburg	1859-06-04#1	1859-06-04	Metinde iç not: "Atlas Lombardiya'nın el değiştirmesini bu günle gösteriyor"	d alanında	metin	data/kronoloji_sinir_avrupa_bati.js:582
+habsburg	1908-10-07#1	1908-10-07	Metin "... ic_not: TDV 7 Ekim; ilan beyannamesi 5 Ekim ..." içeriyor (kare listesindeki detayda görülen kısım "Gün TDV'ye göredir"; ic_not ibaresi veri satırında aynı metnin devamında, ekranda doğrulanmadı)	ic_not ayrı alana değil metne yazılmış görünüyor	gerçek çıkmadı (koordinatör sınadı: görünen d alanında ic_not yok; ibare ic_not_ham_d alanında)	data/kronoloji_sinir_avrupa_orta.js:44
+habsburg	1916-12-22#1	1916-12-22	"kaynak Czernin'i 'hükümetin gerçek başı' diye anıyor" (araştırma dili)	d alanında	metin	data/kronoloji_habsburg_b.js:86
+habsburg	1878-07-13#1	1878-07-13	Başlık öznesiz: "Berlin Kongresi — Bosna-Hersek'i işgal/idare etti"; detay yok	künye kronolojisi m-028106	metin	data/devletler.js:254
+habsburg	1908-10-06#1	1908-10-06	Başlık öznesiz "Bosna-Hersek'i ilhak etti", detaysız; aynı olayın 3 kartı (10-06#1, 10-06#2, 10-07#1) ve gün 6/7 Ekim ikiliği	künye + olaylar + sınır kronolojisi	mükerrer	data/devletler.js:255; data/olaylar_ek.js:90; data/kronoloji_sinir_avrupa_orta.js:44
+habsburg	1805-12-26#2	1805-12-26	Pressburg iki kart (#1 ve #2); #2'de kamera Macaristan üzerinde, Tirol/Vorarlberg ekran dışı	iki ayrı kayıt	mükerrer	data/kronoloji_cok_senkron_0930.js:127; data/kronoloji_sinir_avrupa_orta.js:32
+habsburg	1805-12-26#2	1805-12-26	Kamera (17.96,48.57) Tirol ve Vorarlberg'i göstermiyor	-	kamera	data/kronoloji_sinir_avrupa_orta.js:32
+habsburg	1809-10-14#2	1809-10-14	#1 (Görz-Trieste-Villach) ile #2 (Adriyatik kıyısı/İlirya) aynı antlaşmanın aynı devri	iki kart	mükerrer	-
+habsburg	1859-06-04#2	1859-06-04	Magenta iki kart (#1, #2)	iki kart	mükerrer	data/kronoloji_sinir_avrupa_bati.js:580
+habsburg	1860-10-20#2	1860-10-20	Oktoberdiplom iki kart	-	mükerrer	-
+habsburg	1861-02-26#2	1861-02-26	Februarpatent / Şubat Patenti iki kart	-	mükerrer	-
+habsburg	1866-10-03#2	1866-10-03	Viyana Barışı iki kart	-	mükerrer	-
+habsburg	1867-05-29#2	1867-05-29	Ausgleich iki kart (#1 detaysız)	m-027884 ve m-027883	mükerrer	data/devletler.js:253; data/devletler.js:805
+habsburg	1881-06-18#2	1881-06-18	Üç İmparator ittifakı iki kart	-	mükerrer	-
+habsburg	1867-02-07#1	1867-02-07	Harita etiketi "AVUSTURYA-MACARİSTAN", Uzlaşma'dan (29 Mayıs) önce	ad_donem: 05-29'a kadar "Avusturya İmparatorluğu"; etiket üretilmiş haritadan olabilir (ölçülmedi)	şüpheli	data/devletler.js:238
+habsburg	1809-10-14#3	1809-10-14	Metin "Salzburg ... Bavyera'ya geçti"	Salzburg 1809-10-14..1810-09-19 fransa-cumhuriyet, bavyera 1810-09-19'dan	şüpheli	data/yerlesimler_once1281_avrupa.js:48; data/kronoloji_sinir_avrupa_orta.js:33
+habsburg	1809-10-14#3	1809-10-14	Kamera Bohemya-Macaristan; Lublin ve Tarnopol (Batı Galiçya) ekran dışı	-	kamera	data/kronoloji_sinir_avrupa_orta.js:33
+habsburg	1795-10-01#1	1795-10-01	Avusturya Hollandası ilhakı; kamera Avusturya'da, Belçika görünmüyor	-	kamera	-
+habsburg	1797-10-17#1	1797-10-17	Krk, Rab, Lošinj Macaristan renginde	Rab 1797-10-17..1806-01-01 avusturya	eski koşu	data/yerlesimler.js:1901
+habsburg	1814-04-28#1	1814-04-28	Lombardiya'da "MİLANO DUKALIĞI" etiketi/parçaları	Milano 1814-04-28..1859-06-04 avusturya	eski koşu	data/yerlesimler.js:1247
+habsburg	1859-06-04#2	1859-06-04	Milano'nun batısında sarı "MİLANO DUKALIĞI" parçası (#1'de de)	verinin incelenen satırlarında 1859'da milano-dukaligi süren dönem bulunmadı (tüm dosyalar taranmadı)	eski koşu	data/yerlesimler.js:1247
+habsburg	1814-06-03#1	1814-06-03	Salzburg yeşil "ALMANYA" (Bavyera kırmızısı değil)	Salzburg 1810-09-19..1816-04-14 bavyera	eski koşu	data/yerlesimler_once1281_avrupa.js:48
+habsburg	1805-12-26#1	1805-12-26	Innsbruck/Brixen/Bregenz Bavyera kırmızısı değil yeşil; Lienz Avusturya sarısı	Innsbruck bavyera 1805-12-26..1814-06-03; Lienz bavyera 1805-12-26..1810-02-28	eski koşu	data/yerlesimler_a78_avrupa.js:111,114
+habsburg	1893-07-21#1	1893-07-21	Ren/İsviçre sınırı maddesi; kamera Viyana-Macaristan, sınır ekran dışı	-	kamera	-
+habsburg	1914-08-07#1	1914-08-07	Karadağ savaş ilanı; Karadağ ekran dışı	-	kamera	-
+habsburg	1914-08-17#1	1914-08-17	Cer Muharebesi (batı Sırbistan); kamera Viyana/Bohemya	-	kamera	-
+habsburg	1914-11-06#1	1914-11-06	Sırbistan taarruzu; kamera Macaristan, Sırbistan/Belgrad ekran dışı	-	kamera	-
+habsburg	1914-12-03#1	1914-12-03	Kolubara; Sırbistan ekran dışı	-	kamera	-
+habsburg	1915-03-22#1	1915-03-22	Przemyśl teslimi: yer etiketi yok, Rus işgali görünmüyor	isg rusya 1915-03-22..06-03 veride var (30.12 eklendi)	eski koşu	data/yerlesimler_ukrayna_0916.js:32
+habsburg	1915-03-22#1	1915-03-22	Kamera uzak ve batıda; Przemyśl seçilemiyor	-	kamera	-
+habsburg	1915-06-03#1	1915-06-03	Przemyśl geri alınışı: aynı kadraj, yer seçilemiyor	-	kamera	-
+habsburg	1915-06-23#1	1915-06-23	Birinci Isonzo; kamera Viyana/Bohemya, Isonzo lejantın altında/kenarda	-	kamera	-
+habsburg	1916-01-11#1	1916-01-11	Lovćen/Karadağ işgali; kamera Viyana-Macaristan, Karadağ ekran dışı	-	kamera	-
+habsburg	1916-06-04#1	1916-06-04	Brusilov taarruzu; Doğu Galiçya/Volhinya ekran dışı	-	kamera	-
+habsburg	1916-08-04#1	1916-08-04	Gorizia Muharebesi; Gorizia lejant kutusunun arkasında	-	kamera	-
+habsburg	1916-08-27#1	1916-08-27	Romanya savaş ilanı; Romanya/Erdel ekran dışı	-	kamera	-
+habsburg	1917-07-01#1	1917-07-01	Kerenski taarruzu; Galiçya cephesi ekran dışı	-	kamera	-
+habsburg	1917-10-24#1	1917-10-24	Caporetto; kamera Viyana, İtalya cephesi ekran dışı	-	kamera	-
+habsburg	1917-12-07#1	1917-12-07	Focşani Mütarekesi; Romanya ekran dışı	-	kamera	-
