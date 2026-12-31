@@ -353,7 +353,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Compiègne Ateşkesi — Alsas-Loren'in tahliyesi ve Fransız işgali", tur:"ateskes", onem:5, dunya:4, kapsam:"dis", yer_id:"Strazburg",
   etiket:["sinir","ateskes","konu-siyasi","fransa-cumhuriyet","almanya"],
   d:"Almanya ile imzalanan ateşkesin ikinci maddesi Belçika, Fransa, Lüksemburg ve Alsas-Loren'in kısa bir süre içinde tahliyesini ve Müttefik birliklerince işgalini öngördü. Alsas-Loren böylece 1870 sınırına kadar fiilen Fransız idaresine geçti; Alsas'ın İsviçre ile, Lorraine'in Lüksemburg ile olan sınırları da yeniden Fransa'nın fiilî sınırı oldu. Hukukî devir Versay Antlaşması'nın yürürlüğünü bekledi; antlaşmanın 51. maddesi egemenliği geriye yürür biçimde ateşkes gününden başlattı. İşgalin fiilen tamamlandığı gün kaynakta yok.",
-  kaynak:"FRUS 1918 Supp. 1 c.1 d384 (şartlar, A.2) · d420 (11 Kasım 1918 imzası) · Versay md. 51 (Avalon)" },
+  kaynak:"FRUS 1918 Supp. 1 c.1 d384 (şartlar, A.2) · d420 (11 Kasım 1918 imzası) · Versay md. 51 (Avalon)", ic_not:"ORTAAVRUPA-3112: Versay md. 51 metni okundu (avalon.law.yale.edu/imt/partiii.asp): «restored to French sovereignty as from the date of the Armistice of November 11, 1918». Bu yüzden Alsas-Loren imza günü kuralının istisnasıdır (genel koordinatör, 31.12.2026); şehirlerin kırılması fiilî giriş günlerinde (17-21 Kasım 1918) kalır, BEYANLI YAKLAŞIKLIK." },
 
 { kimlik:"m-017525","toprak":true,  t:"1920-01-10", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","almanya"], sinir_id:"d1923-fr-de",
   b:"Versay Antlaşması yürürlüğe girdi — Alsas-Loren hukuken Fransa'ya döndü", tur:"toprak-kazanc", onem:5, dunya:5, kapsam:"dis", yer_id:"Strazburg",
