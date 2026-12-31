@@ -2131,7 +2131,7 @@ window.OLAY_TARAF = {
  "1610-05-14|IV. Henri'nin saltanatı sona erdi; XIII. Louis kral oldu": ["fransa"],
  "1611-01-01|Şah I. Abbas Mâzenderan'da Ferahâbâd şehrini kurdu": ["safevi"],
  "1611-06-13|Smolensk'in Lehistan-Litvanya'ya düşüşü — 20 aylık kuşatmanın sonu": ["lehistan","rusya"],
- "1611-07-16|Novgorod İsveç ordusunca alındı — Sıkıntılar Dönemi'nde Kuzeybatı Rusya İsveç denetimine girdi": ["isvec","rusya"],
+ "1611-07-26|Novgorod İsveç ordusunca alındı — Sıkıntılar Dönemi'nde Kuzeybatı Rusya İsveç denetimine girdi": ["isvec","rusya"],
  "1614-01-01|Mamûra'nın (Mehdiye) İspanyolların eline geçişi": ["ispanya","sadi"],
  "1616-01-01|Lehistan'ın Yedisan uç hattında Uman'ın belirmesi": ["lehistan"],
  "1617-03-09|Stolbova Antlaşması — Rusya Baltık kıyısını (İngriya) İsveç'e kaybetti": ["rusya","isvec"],
