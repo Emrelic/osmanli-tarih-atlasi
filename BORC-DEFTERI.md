@@ -4311,3 +4311,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-112 (01.01.2027, HAVVA, harita gezisi): m-024531 (Hexamilion, 1446): başlıkta "Aralık 1446", madde 1446-01-01'de; haraca bağlılık da veride bağlılık (v) olarak yok. Gün için dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-113 (01.01.2027, HAVVA, harita gezisi): m-032564 (Balyabadra, 1446): madde 1446-01-01'de, olay Aralık 1446 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-114 (01.01.2027, HAVVA, harita gezisi): m-024623 (Mora'nın ilhakı, 1460): künye 30 Mayıs, yerleşimler ve m-009821 29 Mayıs diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-115 (01.01.2027, HAVVA, harita gezisi): m-956040 (Menekşe'nin papalığa geçişi): karede görünmüyor; peteğin alansız mı, boyanın mı eski olduğu ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-116 (01.01.2027, HAVVA, harita gezisi): m-007970 ile data/devletler.js:1193 (Rodos, 1308): aynı olay iki ayrı günde. Hangisinin doğru olduğu için dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-117 (01.01.2027, HAVVA, harita gezisi): m-023685: "Bizans'a döndü" ifadesi "Bizans'a karşı döndü" anlamında mı? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-118 (01.01.2027, HAVVA, harita gezisi): Rodos Şövalyeleri 1344-10-28 (İzmir): Aydın çevresinde şövalye renginde kopuk dörtgen var; motor kusuru mu veri mi ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-119 (01.01.2027, HAVVA, harita gezisi): m-025043 (Rodos'un teslimi): madde 25 Aralık 1522, ikinci madde m-010759 21 Aralık diyor; ayrıca rodos-sovalyeleri 1522-12-25#1 sitede bulunamadı, karesine bakılmadı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-120 (01.01.2027, HAVVA, harita gezisi): Rodos Şövalyeleri 1551-08-15 (Trablusgarp): Turgut Reis'in "ilk yerel güç" olduğu ifadesi şüpheli. Dış kaynak denenmedi.
