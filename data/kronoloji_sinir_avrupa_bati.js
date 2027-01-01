@@ -550,7 +550,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   b:"Lucca Pisa hâkimiyetine girdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Lucca",
   etiket:["konu-siyasi","piza","lucca-cumhuriyeti"],
   d:"Lucca 1342'de Pisa'nın hâkimiyetine girdi ve 1369'a kadar Pisa'ya bağlı kaldı.",
-  kaynak:"C. Meek, The Commune of Lucca under Pisan Rule, 1342-1369 (Medieval Academy of America, 1980)" },
+  kaynak:"C. Meek, The Commune of Lucca under Pisan Rule, 1342-1369 (Medieval Academy of America, 1980)", ic_not:"Silinen m-023883’ün kaynağı: The Catholic Encyclopedia, «Lucca» (newadvent.org/cathen/09405a.htm), bu turda okunmadı." },
 
 { kimlik:"m-008651","toprak":true,  t:"1369-04-08", kesinlik:"gun", devlet:"lucca-cumhuriyeti", devletler:["lucca-cumhuriyeti","piza"], sinir_id:"",
   b:"İmparator IV. Karl Lucca'yı Pisa'dan kurtardı — cumhuriyet yeniden kuruldu", tur:"kurulus", onem:2, dunya:1, kapsam:"dis", yer_id:"Lucca",

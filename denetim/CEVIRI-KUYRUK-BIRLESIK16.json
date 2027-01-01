@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1152,
+  "madde": 1155,
   "silinen": 526,
   "kunye": 52
  },
@@ -896,6 +896,18 @@
     "BALKAN-DOGU-0101"
    ],
    "gun": "1399 yılı sonu"
+  },
+  {
+   "kimlik": "m-009057",
+   "dosya": "data/olaylar_ek15.js",
+   "t": "1400-01-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Dârfûr, Kutum"
   },
   {
    "kimlik": "m-009080",
@@ -3883,6 +3895,18 @@
    "d": "Ca'fer Kulı Han'ın oğlu İsmâil Han'ın ölümünden (1819) sonra Ermolov Şeki'yi ayrı bir eyalet olarak Rusya'ya ilhak etti; Şeki Hanlığı sona erdi. Hanlık arazisindeki Kabala ve Ereş de Rus idaresine geçti. İlhakın günü bilinmiyor."
   },
   {
+   "kimlik": "m-014850",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1820-01-08",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Ras el-Hayme (Cülfâr), Şârika, Acman, Abu Dabi"
+  },
+  {
    "kimlik": "m-014896",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1821-09-27",
@@ -4521,14 +4545,16 @@
    "t": "1884-11-06",
    "alanlar": [
     "d",
-    "gun"
+    "gun",
+    "yer"
    ],
    "dal": [
     "BIRLESIK16"
    ],
    "eski_t": "1884-01-01",
    "d": "Almanya'nın kuzey kıyısını ilhak ettiği aynı yıl, Britanya Yeni Gine'nin güney kıyısında (Hollanda sınırının doğusunda) bir himaye ilan etti (Commodore Erskine bildirisi, 6 Kasım 1884, Port Moresby); 1888'de doğrudan ilhak/sömürgeye çevrildi. Kesin bir sınır antlaşması 1895'e kadar beklendi.",
-   "gun": "6 Kasım 1884 (Erskine bildirisinin tarihi — çağdaş anlatım, Lyne 1885)"
+   "gun": "6 Kasım 1884 (Erskine bildirisinin tarihi — çağdaş anlatım, Lyne 1885)",
+   "yer": "Port Moresby, Samarai"
   },
   {
    "kimlik": "m-016302",
@@ -5227,7 +5253,7 @@
    "dal": [
     "TOPRAKSIZ-0101"
    ],
-   "d": "Bolşeviklerin çekildiği ve Alman ordusunun henüz girmediği arada Estonya Kurtuluş Komitesi Tallinn'de bağımsızlık bildirisini yayımladı. Manifesto 23 Şubat akşamı Pärnu'da, 24 Şubat'ta Tallinn'de okundu. Ertesi gün Alman kuvvetleri Tallinn'e girdi; Almanya yeni cumhuriyeti tanımadı ve ülke Kasım 1918'e kadar Alman işgalinde kaldı."
+   "d": "Bolşeviklerin çekildiği ve Alman ordusunun henüz girmediği arada Estonya Kurtuluş Komitesi Tallinn'de bağımsızlık bildirisini yayımladı. Manifesto 23 Şubat akşamı Pärnu'da, 24 Şubat'ta Tallinn'de okundu. Ertesi gün Alman kuvvetleri Tallinn'e girdi; Almanya yeni cumhuriyeti tanımadı ve ülke (Tartu, Narva ve Pärnu dahil) Kasım 1918'e kadar Alman işgalinde kaldı."
   },
   {
    "kimlik": "m-017281",
@@ -6795,6 +6821,18 @@
    ],
    "d": "Kışn ile Sokotra’yı elinde tutan Mahra Sultanlığı 30 Kasım 1967’de Güney Yemen’e katılarak sona erdi.",
    "yer": "Sokotra, Kışn"
+  },
+  {
+   "kimlik": "m-018733",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1971-12-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "d": "Britanya 1 Aralik 1971'de Korfez himaye antlasmalarini feshetti; 2 Aralik'ta alti emirlik BAE'yi ilan etti. Ras el-Hayme 10 Subat 1972'de katildi. Bu olayla Dubai, Acman ve Ummu'l-Kuveyn Birleşik Arap Emirlikleri'ne geçti."
   },
   {
    "kimlik": "m-018738",
@@ -12932,12 +12970,14 @@
    "dosya": "data/kronoloji_sinir_ortadogu.js",
    "t": "1913-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "BIRLESIK16"
    ],
-   "d": "İç Umman kabileleri 1913'te Maskat'taki sultana karşı ayaklandı ve kendi imamlarını (Salim b. Raşid el-Harusî) seçti. Merkezi Nizve olan imamlık 1955'e kadar iç bölgeyi sultandan ayrı yönetti."
+   "d": "İç Umman kabileleri 1913'te Maskat'taki sultana karşı ayaklandı ve kendi imamlarını (Salim b. Raşid el-Harusî) seçti. Merkezi Nizve olan imamlık 1955'e kadar iç bölgeyi sultandan ayrı yönetti.",
+   "yer": "Nizva, Izkî"
   },
   {
    "kimlik": "m-943380",
