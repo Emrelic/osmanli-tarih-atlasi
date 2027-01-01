@@ -170,14 +170,6 @@ window.KRONOLOJI_COK_HOLLANDA = [
   ic_not_d:"Künye önerisi batav-cumhuriyeti 1795-1810'u (Holland Krallığı dahil) tek künye sayar (KUNYE-DUNYA-0929 önerisi). Ayrı künye açılırsa bu madde ona taşınmalı.", ic_not_ikiz:"FRANSA-0101, silinen ikiz: m-014521 1806-06-05 «Louis Bonaparte Holland Kralı oldu» (data/kronoloji_cok_hollanda.js) || FRANSA-0101, silinen ikiz: m-038961 1806-06-05 «Lodewijk Napoleon Holland Krallığı'nın kralı oldu» (data/kronoloji_hollanda_b.js)" },
 
 
-{ kimlik:"m-014712","toprak":true,  t:"1813-11-30", b:"Willem Frederik Scheveningen'e çıktı — Fransız idaresinin sonu", tur:"hukumdar",
-  onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","kurulus","konu-siyasi"],
-  devlet:"hollanda", yer_id:"",
-  ic_not_ham_gun:"30 Kasım 1813 (Gregoryen; Canon van Nederland)", gun:"30 Kasım 1813",
-  yer_kon:[52.108,4.273],
-  d:"Fransız birliklerinin çekilmesi üzerine son stathouderin oğlu Willem Frederik on sekiz yıllık sürgünden İngiltere üzerinden dönerek Scheveningen'e çıktı ve Birleşik Felemenk'in egemenliğini üstlendi. Viyana Kongresi'nden sonra güney Felemenk'i de kapsayan krallığın başında I. Willem adıyla kral oldu.",
-  kaynak:"Canon van Nederland, kalender 1813-11-30 \"Willem Frederik van Oranje-Nassau komt aan in Scheveningen\" ve 'Neerlands verlossing van vreemde heerschappij' · TDV `hollanda`: Willem'in dönerek \"meşrutî Hollanda Krallığı’nı ilân etti (1814)\"",
-  ic_not_d:"Scheveningen yerleşim listesinde YOK — yer_id boş. Mevcut kronoloji_hollanda.js'teki 1815-03-16 krallık maddesi bunun devamıdır, tekrarı değil." },
 
 { kimlik:"m-014949","toprak":false,  t:"1825-01-01", b:"Zuylen van Nijevelt İstanbul'a büyükelçi — Mora meselesinde Hollanda diplomasisi", tur:"diplomasi",
   onem:2, dunya:1, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"],

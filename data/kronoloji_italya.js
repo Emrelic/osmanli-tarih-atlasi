@@ -196,10 +196,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Fransız Devrim orduları Roma'ya girip Papalık Devleti'ni ilga edip Roma Cumhuriyeti'ni ilan etti; Papa VI. Pius Fransa'ya sürgüne gönderildi ve orada öldü. Papalığın dünyevî iktidarı ilk kez bu kadar doğrudan bir işgalle askıya alındı.",
   kaynak:"Treccani, Enciclopedia dei Papi, Pio VI, https://www.treccani.it/enciclopedia/pio-vi_(Enciclopedia-dei-Papi)/ — okunan: 10 febbraio 1798 Fransızlar Roma'ya girer; 15 febbraio cumhuriyet ilanı" },
 
-{ kimlik:"m-014589","toprak":true,  devlet:"papalik", t:"1809-05-17", b:"Napolyon'un Papalık topraklarını ilhak etmesi", tur:"isgal", onem:5, dunya:3, kapsam:"dis", yer_id:"Roma",
-  etiket:["papalik","isgal","kriz","konu-askeri","konu-siyasi"],
-  d:"Napolyon, Papa VII. Pius'u aforoz etmesi üzerine Fransız kuvvetlerine papayı tutuklatıp 1814'e kadar hapsetti; Papalık toprakları doğrudan Fransız İmparatorluğu'na katıldı. Bu, papalığın kurumsal tarihindeki en uzun süreli tutsaklık dönemidir.",
-  kaynak:"data/devletler.js `papalik` embedded kronoloji: \"TDV kapsamıyor — akademik kaynak: Ambrogio Caiani, 'To Kidnap a Pope', Yale UP 2021\" (bu dosyanın tarihi oradan alındı, ayrıca doğrulanmadı)" },
 
 { kimlik:"m-014737","toprak":true,  devlet:"papalik", t:"1814-05-24", b:"Papalık Devleti'nin restorasyonu", tur:"kurulus", onem:4, dunya:2, kapsam:"dis", yer_id:"Roma",
   etiket:["papalik","diplomasi","konu-siyasi","konu-diplomasi"],
@@ -246,10 +242,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Aragon Kralı III. Peter, Sicilyalıların çağrısı üzerine adaya çıkıp Palermo'da kral ilan edildi; bu, İber yarımadasındaki bir hanedanın İtalya'da kalıcı bir taç kazandığı ilk büyük örnektir ve iki yüzyıl sürecek Aragon-İspanyol İtalya siyasetinin başlangıcıdır.",
   kaynak:"archive.org tam metin arama (FTS), Runciman, The Sicilian Vespers (CUP 1958) [id sicilianvespersh0000runc_r2x9] — okunan: 30 August 1282 Aragon ordusu Trapani'ye çıktı" },
 
-{ kimlik:"m-007903","toprak":true,  devlet:"napoli", t:"1302-08-31", b:"Caltabellotta Antlaşması — bölünmenin resmileşmesi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["napoli","antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Yirmi yıllık savaşın ardından imzalanan antlaşma, Sicilya Akşamı'nın fiilî bölünmesini hukuken tescil etti: ada (\"Trinacria Krallığı\") Aragon hanedanına, anakaradaki Napoli Krallığı Anjou hanedanına bırakıldı. İki ayrı Sicilya tacı fikri buradan doğdu ve bir buçuk asır sonra Alfonso V'in birleştirmesine kadar sürdü.",
-  kaynak:"Treccani, Enciclopedia Italiana on line, caltabellotta, https://www.treccani.it/enciclopedia/caltabellotta/ — okunan: 1302 · 30.12.2026 gün teyidi: Enc. Italiana «Caltabellotta», https://www.treccani.it/enciclopedia/caltabellotta_(Enciclopedia-Italiana)/ : barış 31 Ağustos 1302", yer_kon:[37.577,13.216] },
 
 { kimlik:"m-009595","toprak":true,  devlet:"napoli", t:"1442-06-02", b:"Alfonso V'in Napoli'yi fethedip iki tacı birleştirmesi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Napoli",
   etiket:["napoli","hanedan","toprak-kazanc","konu-askeri","konu-hanedan"],
@@ -384,8 +376,8 @@ window.KRONOLOJI_COK_ITALYA = [
 
 { kimlik:"m-015728","toprak":true,  devlet:"napoli", t:"1861-02-13", b:"Gaeta'nın düşüşü — Bourbon direnişinin sonu", tur:"son", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","son","konu-askeri","konu-siyasi"],
-  d:"II. Francesco'nun sığındığı son kale Gaeta, üç aylık kuşatmanın ardından İtalyan-Piyemonte kuvvetlerine teslim oldu; kral sürgüne çıktı. İki Sicilya Krallığı'nın altı yüzyıllık kesintisiz siyasî varlığı böylece fiilen sona erdi.",
-  kaynak:"Enciclopedia Italiana (1933), «Gaeta», Treccani, https://www.treccani.it/enciclopedia/gaeta_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 13 Şubat (1860-61 kuşatması)", yer_kon:[41.213,13.571], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: DBI: \"capitolazione, conclusa il 13 febbr. 1861\" cümlesi okundu; atlas günüyle uyumlu. Tek kaynak; ikinci kaynak okunmadı." },
+  d:"II. Francesco'nun sığındığı son kale Gaeta, üç aylık kuşatmanın ardından İtalyan-Piyemonte kuvvetlerine teslim oldu; kral sürgüne çıktı. Garibaldi'nin seferi ve Piyemonte ordusunun güneye inişiyle başlayan çöküş de tamamlandı; krallık 21 Ekim 1860 plebisitiyle Sardinya'ya ilhak edilmişti, toprakları 17 Mart 1861'de ilân edilen İtalya Krallığı'nın parçası oldu. İki Sicilya Krallığı'nın altı yüzyıllık kesintisiz siyasî varlığı böylece fiilen sona erdi.",
+  kaynak:"Enciclopedia Italiana (1933), «Gaeta», Treccani, https://www.treccani.it/enciclopedia/gaeta_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 13 Şubat (1860-61 kuşatması) · Treccani, Dizionario Biografico «Francesco II di Borbone» (capitolazione 13 febbr. 1861) · Treccani «Regno di Napoli» (plebisit 21 Ekim 1860; silinen ikiz m-027741'in dayanağı) · Lucy Riall, Risorgimento: The History of Italy from Napoleon to Nation-State (Basingstoke 2009) [sayfa açılmadı]", yer_kon:[41.213,13.571], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: DBI: \"capitolazione, conclusa il 13 febbr. 1861\" cümlesi okundu; atlas günüyle uyumlu. Tek kaynak; ikinci kaynak okunmadı.", ic_not_ikiz:"BA3-0101, silinen ikiz: m-027741 1861-02-13 «Gaeta teslim oldu; Bourbon krallığının son direnişi sona erdi (İtalya Krallığı Mart 1861'de kuruldu)» (data/devletler.js) || BA3-0101, silinen ikiz: m-015729 1861-02-13 «Gaeta'nın teslimi: Napoli Krallığı (İki Sicilya) sona erer, İtalya birliğine katılır» (data/kronoloji_cok_senkron_0930.js)" },
 
 // ══════════════════════════════════════════════════════════════════
 // III. CENOVA (CENEVİZ) CUMHURİYETİ (Cenova)
@@ -446,7 +438,7 @@ window.KRONOLOJI_COK_ITALYA = [
 { kimlik:"m-010852","toprak":false,  devlet:"cenova", t:"1528-09-12", b:"Andrea Doria'nın anayasa reformu", tur:"anayasa", onem:5, dunya:2, kapsam:"ic", yer_id:"Cenova",
   etiket:["ceneviz","anayasa","reform","islahat","konu-islahat","konu-hukuk"],
   d:"Amiral Andrea Doria, Fransız nüfuzundan koparıp İmparator V. Karl'la ittifaka giren cumhuriyette aristokratik bir anayasa reformu yaptı; iki yılda bir seçilen doge sistemiyle iç hizip çatışmalarını dizginleyen bu düzen, cumhuriyetin 1797'ye kadar sürecek son siyasî çerçevesi oldu.",
-  kaynak:"Dizionario Biografico degli Italiani, 'Doria, Andrea' (Treccani), https://www.treccani.it/enciclopedia/andrea-doria_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1528 (anayasa reformu yılı; 12 Eylül görülmedi) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: DBI «Doria, Andrea», Enc. Italiana «Doria» ve «Genova» (yalnız Doria'nın 9/13 Eylül 1528 girişi) arandı, gün bulunamadı", ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-51) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: Doria 9 Eylül 1528'de Cenova önüne geldi (EI Genova: 13'ünde şehri aldı); 12 Eylül ve reform günü görülmedi; \"il 9 settembre 1528\"; EI Andrea Doria, T andrea-doria_(Enciclopedia-Italiana)/ ; T genova_(Enciclopedia-Italiana)/ ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt" },
+  kaynak:"Dizionario Biografico degli Italiani, 'Doria, Andrea' (Treccani), https://www.treccani.it/enciclopedia/andrea-doria_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1528 (anayasa reformu yılı; 12 Eylül görülmedi) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: DBI «Doria, Andrea», Enc. Italiana «Doria» ve «Genova» (yalnız Doria'nın 9/13 Eylül 1528 girişi) arandı, gün bulunamadı · Enciclopedia Italiana (1933), «Genova», Treccani, https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu): 1528 (Doria 13 Eylül'de şehre girdi; anayasa yılı 1528) [yalnız yıl teyitli; gün teyitsiz]", ic_not:"16.12 MAC OKUYUCU K5 [celiski]: Mac okuyucu (K5, E-51) FARKLI GÜN/YIL, tek kaynak, çift teyit YOK: Doria 9 Eylül 1528'de Cenova önüne geldi (EI Genova: 13'ünde şehri aldı); 12 Eylül ve reform günü görülmedi; \"il 9 settembre 1528\"; EI Andrea Doria, T andrea-doria_(Enciclopedia-Italiana)/ ; T genova_(Enciclopedia-Italiana)/ ÖNERİ (uygulanmadı, karar KASA/Emre): atlas günü DEĞİŞTİRİLMEDİ (tek kaynak farkı → CELISKI-DEFTERI); ikinci bağımsız kaynak gelirse düzelt", ic_not_ikiz:"BA3-0101, silinen ikiz: m-025089 1528-09-12 «Andrea Doria, Fransız nüfuzunu kırıp aristokratik cumhuriyet anayasasını kurdu» (data/devletler.js)" },
 
 
 { kimlik:"m-012848","toprak":false,  devlet:"cenova", t:"1684-05-17", b:"Fransız donanmasının Cenova'yı bombalaması", tur:"kriz", onem:3, dunya:2, kapsam:"dis", yer_id:"Cenova",
@@ -466,8 +458,8 @@ window.KRONOLOJI_COK_ITALYA = [
 
 { kimlik:"m-014315","toprak":true,  devlet:"cenova", t:"1797-06-14", b:"Napolyon'un cumhuriyeti ilga etmesi — Ligurya Cumhuriyeti'nin kuruluşu", tur:"son", onem:5, dunya:3, kapsam:"dis", yer_id:"Cenova",
   etiket:["ceneviz","isgal","son","konu-askeri","konu-siyasi"],
-  d:"Napolyon'un İtalya Seferi sırasında Cenova, aristokratik anayasası feshedilip Fransız modelinde bir Ligurya Cumhuriyeti'ne dönüştürüldü; yedi yüzyıllık bağımsız Ceneviz Cumhuriyeti böylece resmen sona erdi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «ceneviz» (islamansiklopedisi.org.tr/ceneviz) · 30.12.2026 gün teyidi: Enc. Italiana «Genova», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ : yeni demokratik hükümet 14 Haziran (1797)" },
+  d:"Napolyon'un İtalya Seferi sırasında Cenova, 1576 aristokratik anayasası feshedilip doge makamı ile Altın Kitap soyluluğu kaldırılarak Fransız modelinde bir Ligurya Cumhuriyeti'ne dönüştürüldü; yedi yüzyıllık bağımsız Ceneviz Cumhuriyeti böylece resmen sona erdi. Venedik'ten yalnız bir buçuk ay sonra İtalya'nın iki büyük deniz cumhuriyeti aynı yaz aynı elden yıkılmış oldu.",
+  kaynak:"TDV İslâm Ansiklopedisi, «ceneviz» (islamansiklopedisi.org.tr/ceneviz) · 30.12.2026 gün teyidi: Enc. Italiana «Genova», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ : yeni demokratik hükümet 14 Haziran (1797) · TDV İslâm Ansiklopedisi, «italya» · A.-M. Graziani, Histoire de Gênes", ic_not_ikiz:"BA3-0101, silinen ikiz: m-014316 1797-06-14 «Cumhuriyetin ilgası — Ligurya Cumhuriyeti'nin kurulması» (data/kronoloji_italya_sehir.js) || BA3-0101, silinen ikiz: m-026622 1797-06-14 «Napolyon tarafından ilga edildi» (data/devletler.js)" },
 
 { kimlik:"m-014780","toprak":false,  devlet:"sardinya-piyemonte", t:"1815-06-09", b:"Viyana Kongresi — Cenova'nın Sardinya-Piyemonte'ye katılması", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Cenova",
   etiket:["ceneviz","diplomasi","konu-askeri","konu-diplomasi"],
@@ -827,10 +819,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Avusturya, Piyemonte'nin seferberliğini durdurmasını isteyen bir ültimatom verip reddedilince savaş ilan etti — tam olarak Cavour'un Plombières'te tasarladığı senaryoydu. Fransız-Piyemonte ordusu birkaç ay içinde Lombardiya'yı ele geçirecekti.",
   kaynak:"W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, Austrian ultimatum bölümü: 'At last, on the 29th, the vanguard and three army corps crossed the Ticino at Gravellone and two other corps at Bereguardo' (Gyulai, 29 Nisan 1859)", yer_id:"Torino" },
 
-{ kimlik:"m-015665","toprak":false,  devlet:"sardinya-piyemonte", t:"1859-06-04", b:"Magenta Savaşı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["piyemonte","askeri","konu-askeri"],
-  d:"Fransız-Piyemonte kuvvetleri Avusturya ordusunu Magenta'da yenip Milano yolunu açtı; savaş sırasında kullanılan koyu mor-kırmızı boya rengine bu zaferin adı verildi (magenta rengi).",
-  kaynak:"W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, Magenta bölümü: 'At eight o'clock on the morning of June 4 Mellinet's division of the Guard left Trecate, reached San Martino ... crossed' (savaş 4 Haziran 1859)", yer_kon:[45.465,8.879] },
 
 { kimlik:"m-015673","toprak":false,  devlet:"sardinya-piyemonte", t:"1859-06-24", b:"Solferino Savaşı", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["piyemonte","askeri","konu-askeri"],
