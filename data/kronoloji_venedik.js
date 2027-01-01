@@ -267,10 +267,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Fransız ordusu Adda'yı geçip Venedik ordusunu Vailate'de dağıttı. Tek bir muharebeyle yüz yılda kurulmuş kara imparatorluğu çözüldü; Venedik tarihyazımında Agnadello cumhuriyetin gördüğü en ağır askerî felakettir.",
   kaynak:"Treccani, 'Agnadello, battaglia di': \"Il 14 maggio 1509 le truppe veneziane subirono una clamorosa sconfitta\"; Fransız ordusu 10 Mayıs'ta Adda'yı geçti, 14'ünde Vailate'de bozguna uğrattı", yer_kon:[45.4167,9.6167] },
 
-{ kimlik:"m-010487","toprak":true,  t:"1509-07-17", b:"Padova'nın geri alınması — çöküşün durdurulması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Padova",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Agnadello'dan iki ay sonra Padova geri alındı ve imparator Trentino'da püskürtüldü. Cumhuriyetin yıkılmayıp ligi diplomasiyle dağıtması, Venedik anlatısında devletin dayanıklılığının kanıtı sayılır.",
-  kaynak:"Treccani, 'Cambrai, lega di': \"Nel luglio 1509 Padova tornò in mano veneziana e Massimiliano fu respinto nel Trentino (ottobre)\" · Dikkat: ayın GÜNÜ doğrulanmadı" },
 
 { kimlik:"m-010601","toprak":false,  t:"1516-03-29", b:"Ghetto'nun kurulması", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["din","reform","konu-din","konu-islahat"],
@@ -278,7 +274,7 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"Treccani, Storia di Venezia, 'Gli stranieri e la città', https://www.treccani.it/enciclopedia/gli-stranieri-e-la-citta_(Storia-di-Venezia)/ — «risale al 29 marzo 1516» (Senato kararı)",
   ic_not:"DOĞRULANDI (V9a, Treccani Storia di Venezia): 29 Mart 1516 (Venedik takvimi more veneto'da 1515 yazılabilir; kaynak Gregoryen yıl 1516 veriyor). | [01.01.2027: kaynak alanından taşınan çalışma notu] KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; birebir cümle; V9a ajan özeti tek başına sayılmadı): Treccani, Storia di Venezia, 'Gli stranieri e la città', https://www.treccani.it/enciclopedia/gli-stranieri-e-la-citta_(Storia-di-Venezia)/ — «risale al 29 marzo 1516» (Senato kararı)" },
 
-{ kimlik:"m-010623", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":true,  t:"1516-10-01", b:"Brescia'nın geri alınması — Terraferma'nın toparlanması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
+{ kimlik:"m-010623","gun":"26 Mayıs 1516", "ic_not": "Gün 1516-10-01 (doğrulanmamıştı) → 26 Mayıs 1516: Treccani, Dizionario Biografico, «Gritti, Andrea»: «è alla riconquista di Brescia del 26 maggio». Brescia'nın 1509-1516 el değiştirmeleri haritada yok (borç).","toprak":true,  t:"1516-05-26", b:"Brescia'nın geri alınması — Terraferma'nın toparlanması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
   etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Marignano zaferinin ardından Venedik Brescia'yı geri aldı ve kara toprakları büyük ölçüde yeniden kuruldu. Cumhuriyet bundan sonra İtalya'da yayılmacı değil, elindekini koruyan bir güç olarak davranacaktı.",
   kaynak:"Treccani, 'Cambrai, lega di': \"nel 1516 Venezia riprese Brescia\"; Marignano zaferi Eylül 1515 · gün doğrulanmadı" },
@@ -429,7 +425,7 @@ window.KRONOLOJI_VENEDIK = [
   d:"Francesco Morosini kumandasındaki büyük donanma Mora'ya çıkarma yaptı ve iki yıl içinde bütün yarımadayı ele geçirdi. Venedik iki yüz yıl sonra ilk kez Osmanlı'dan toprak alıyordu; Morosini'ye \"Peloponnesiacus\" unvanı verildi.",
   kaynak:"TDV `mora` (gövdesi okundu): \"1095 (1684) ile 1097 (1686) yılları arasındaki savaşlar sırasında Francesco Morosini kumandasındaki büyük bir donanma Mora'ya çıkarma yaparak bütün yarımadayı ele geçirdi\" · gün doğrulanmadı" },
 
-{ kimlik:"m-012902","toprak":true,  t:"1687-09-26", b:"Atina'nın alınması ve Parthenon'un patlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Atina",
+{ kimlik:"m-012902","toprak":true,  t:"1687-09-26", b:"Atina kuşatması: Parthenon patladı", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["askeri","kultur","konu-askeri","konu-kultur"],
   d:"Morosini'nin ordusu Atina'yı kuşattı; Akropolis'te cephanelik olarak kullanılan Parthenon bir Venedik humbarasıyla infilak etti. Askerî olarak küçük, kültürel olarak kalıcı bir olaydır ve Mora seferinin en çok anılan sahnesidir.",
   kaynak:"TDV İslâm Ansiklopedisi, 'ATİNA' (https://islamansiklopedisi.org.tr/atina) (özetten görüldü) «21 Eylül 1687'de Francesco Morosini idaresindeki Venedikliler Atina'yı kuşattıklarında» (kuşatmanın BAŞLANGICI) · «caminin orta kısmının tamamen yıkılarak harap olduğu bilinmektedir» (patlama günü verilmiyor).",
