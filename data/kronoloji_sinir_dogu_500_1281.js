@@ -4372,19 +4372,19 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Gün yok; Jambi'ye özgü fetih günü kaynakta yok. 1286 Amoghapasa yazıtı Dharmasraya'dadır (BEYAN).",
   "sinir_id": []
  },
- { "odak_yer": ["Urasoe Gusuku (Chuzan merkezi)"], "kimlik":"m-008093","toprak":true, 
+ { "odak_yer": ["Urasoe Gusuku (Chuzan merkezi)","Nakijin Gusuku (Hokuzan merkezi)","Shimajiri-Ōzato Gusuku (Nanzan merkezi, Itoman)","Nago","Naha"], "kimlik":"m-008093","toprak":true, 
   "t": "1322-01-01",
   "devlet": "sanzan",
   "taraflar": [
    "sanzan",
    "ryukyu-shunten-eiso"
   ],
-  "b": "Urasoe Gusuku: Okinawa üçe ayrıldı, Chuzan krallığı Sanzan döneminin bir kolu oldu (c.1322)",
+  "b": "Okinawa üç krallığa ayrıldı",
   "tur": "toprak-kazanc",
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Urasoe Gusuku (Chuzan merkezi)",
+  "yer": "Urasoe Gusuku, Nakijin Gusuku, Shimajiri-Ōzato Gusuku, Nago, Naha",
   "yer_id": "Urasoe Gusuku (Chuzan merkezi)",
   "etiket": [
    "toprak-degisimi",

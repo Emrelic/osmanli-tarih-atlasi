@@ -4989,7 +4989,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Ethiopia 20.htm http://countrystudies.us/ethiopia/20.htm (özet: geçici İngiliz-Habeş düzenlemesi Ocak 1942'de askerî sözleşme içeren yeni antlaşmayla değiştirildi)",
   ic_not_d:"Kaynak yalnız AY veriyor (Ocak 1942); kural gereği t=1942-01-01. 'bağımsız devlet olarak yeniden tanındı' ifadesi kaynağın özetinde açıkça yok — editör yumuşatabilir." },
 
-{ kimlik:"m-018233","toprak":true,  t:"1942-01-02",
+{ kimlik:"m-018233","ic_not_ikiz":"DOGU-ASYA3-0101: silinen ikiz m-029687 1942-01-02 «Japon kuvvetleri direnişsiz Manila'ya girdi; Filipinler'in Japon askerî işgali başladı (Bataan 9 Nisan, Corregidor 6 Mayıs 1942'de düştü).» (data/devletler.js)","toprak":true,  t:"1942-01-02",
   b:"Japonlar açık şehir ilan edilen Manila'yı işgal etti",
   tur:"isgal",
   onem:4,
@@ -5001,7 +5001,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Manila", yer_id:"Manila",
   yer_kon:[14.6, 120.98],
   d:"Yıkımdan korunmak için açık şehir ilan edilen Manila Japon ordusunca işgal edildi. Commonwealth yönetimi Corregidor'a, ardından sürgüne çekildi; Japonlar sivil işleri bir Devlet Konseyi aracılığıyla yürüttü.",
-  kaynak:"LoC Country Studies 'Philippines — World War II' http://countrystudies.us/philippines/21.htm : Manila 2 Ocak 1942'de Japonlarca işgal edildi (özet)",
+  kaynak:"LoC Country Studies 'Philippines — World War II' http://countrystudies.us/philippines/21.htm : Manila 2 Ocak 1942'de Japonlarca işgal edildi (özet) · L. Morton, The Fall of the Philippines (ABD Ordusu resmî tarihi), https://www.ibiblio.org/hyperwar/USA/USA-P-PI/USA-P-PI-14.html — \"Friday, 2 January 1942, the Japanese entered Manila\"",
   ic_not_d:"ÇELİŞKİ: Encyclopedia of Western Colonialism since 1450 (encyclopedia.com 'Southeast Asia, Japanese Occupation of') '4 Ocak 1942'ye kadar' der; Country Studies günü tutuldu." },
 
 { kimlik:"m-018234","toprak":true,  t:"1942-01-23",
