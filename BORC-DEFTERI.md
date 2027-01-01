@@ -6059,10 +6059,12 @@ Hüküm listesi: `denetim/DUZELTME-BATI3-0101.tsv` · motor işi: `denetim/MOTOR
 - [ ] B-BATI3-0101-09 (okunmadı): Gelre kentlerinin 1480-1492 Habsburg ve 1504-1506 dönemleri; Oversticht’in 1522-1528 Gelre yönetimi: kent günleri yok.
 - [ ] B-BATI3-0101-10 (okunmadı): Monako: 1317-1331 arasındaki kaybın yılı; 1341 satın alması ile 1331 anlatısının çelişmesi; 1918 Fransız himayesinin bitişi; m-028798 kaynağı.
 - [ ] B-BATI3-0101-11 (okunmadı): Konfederasyon dönemi (1642-1649): Tuam, Castlebar, Ennis, Tralee, Mullingar, Cavan, Monaghan, Sligo, Donegal, Omagh, Armagh; m-025668, 025698, 025699 eski takvim günleri ve kaynakları.
-- [ ] B-BATI3-0101-12 (okunmadı): 1792-93: Gent, Brugge, Ypres, Charleroi, Nieuwpoort, Hoogstraten işgal günleri; Leuven’e giriş, Mons ve Tournai’nin boşaltılma günü.
+- [ ] B-BATI3-0101-12 (okunmadı): 1792-93: Gent, Brugge, Ypres, Nieuwpoort, Charleroi, Hoogstraten işgal günleri (Chuquet, Jemappes s. 146-147 okundu: kentlerin alındığını yazar, gün vermez; Kerenveyer’in 15 Kasım 1792 mektubu ancak en geç günü verir, boşaltılma orada geçmez); Leuven’e giriş, Mons ve Tournai’nin boşaltılma günü.
 - [ ] B-BATI3-0101-13 (okunmadı): Avignon 1476-1483 ve 1536 Fransız işgallerinin günleri.
 - [ ] B-BATI3-0101-14 (okunmadı): Besançon’un 1668 teslimi 6 mı 7 Şubat mı (Rousset kapı önüne varışı 6 Şubat verir).
-- [ ] B-BATI3-0101-15 (bulunamadı): m-015117 (Leopold’ün yemini, 21 Temmuz 1831): Treccani «Belgio» günü vermiyor, Leopold maddesi boş döndü; Britannica ve Vikipedi kaynağı duruyor.
-- [ ] B-BATI3-0101-16 (okunmadı): m-013772: 10 Mayıs 1765 kraliyet onayı günü; manxnotebook sayfası yalnız yılı verir.
-- [ ] B-BATI3-0101-17 (okunmadı): Castell y Bere’nin 1404-1409 durumu Harlech’ten devralındı; kaleye özgü cümle yok.
-- [ ] B-BATI3-0101-18 (bulunamadı): Monako etiketinin anahtarı «Monako (Monaco-Ville Kayaligi)» Türkçe harfsiz; yeniden adlandırma motor girdisini de etkilediği için ayrı iş.
+- [ ] B-BATI3-0101-15 (okunmadı): Carpentras’a özgü 1663, 1664, 1688 ve 1689 günleri; günler Avignon’dan alındı.
+- [ ] B-BATI3-0101-16 (bulunamadı): m-009213: Harlech’in düştüğü yıl için akademik kaynak; Cadw sayfası açılamadı (403).
+- [ ] B-BATI3-0101-17 (denenmedi): m-015119 (On Gün Seferi) Britannica ve Vikipedi’ye dayanıyor; Pirenne VII s. 32: ateşkes 2 Ağustos’ta bozuldu, ordu iki gün sonra girdi.
+- [ ] B-BATI3-0101-18 (okunmadı): m-013772: 10 Mayıs 1765 kraliyet onayı günü; manxnotebook sayfası yalnız yılı verir.
+- [ ] B-BATI3-0101-19 (okunmadı): Castell y Bere’nin 1404-1409 durumu Harlech’ten devralındı; kaleye özgü cümle yok.
+- [ ] B-BATI3-0101-20 (bulunamadı): Monako etiketinin anahtarı «Monako (Monaco-Ville Kayaligi)» Türkçe harfsiz; yeniden adlandırma motor girdisini de etkilediği için ayrı iş.

@@ -73,12 +73,14 @@
   {
    "kimlik": "m-024729",
    "dosya": "data/devletler.js",
-   "t": "1477-01-01",
+   "t": "1477-08-19",
    "alanlar": [
-    "b"
+    "b",
+    "d"
    ],
-   "b": "Dükalık, Burgonyalı Marie'nin mirasıyla Habsburg hanedanına geçti",
-   "d": ""
+   "b": "Brabant'ın varisi Burgonyalı Marie, Habsburglu Maximilian'la evlendi",
+   "d": "Marie'nin babası Cesur Charles 5 Ocak 1477'de Nancy önünde ölmüştü. Fransa kralı mirasın bütününü almaya çalıştı, ama Burgonya dışında kalan topraklar bu evlilikle Habsburglara geçti.",
+   "eski_t": "1477-01-01"
   },
   {
    "kimlik": "m-025696",
@@ -140,7 +142,7 @@
     "d"
    ],
    "b": "I. Leopold Brüksel'de Belçikalıların Kralı olarak yemin etti",
-   "d": "Ulusal Kongre'nin seçtiği Saxe-Coburg'lu Leopold 21 Temmuz 1831'de Brüksel'de anayasaya yemin etti (bugünkü Belçika ulusal bayramı). Hollanda'nın 2-12 Ağustos 1831 'On Gün Seferi' ancak Fransız-İngiliz müdahalesiyle durdu."
+   "d": "Leopold, Place Royale'de kendisine okunan anayasaya yemin etti; yüz bir pare top atışı Belçikalılara bir kralları olduğunu duyurdu. Ulusal Kongre de aynı gün egemenliğini devretti. Hollanda kralı ağustos başında 50.000 kişilik orduyla saldırdı; Belçika'yı Fransız-İngiliz müdahalesi kurtardı."
   },
   {
    "kimlik": "m-008579",
@@ -263,7 +265,7 @@
     "d"
    ],
    "b": "Provence parlamentosu Avignon'un Fransa'ya katıldığını ilan etti",
-   "d": "Roma'da Fransız elçisi Créqui düküne yapılan saldırı XIV. Louis ile Papa'yı karşı karşıya getirmişti. Kral 1662'de Avignon'daki papalık garnizonunu kovdurdu, ertesi yıl kentin ilhakını ilan ettirdi."
+   "d": "Roma'da Fransız elçisi Créqui düküne yapılan saldırı XIV. Louis ile Papa'yı karşı karşıya getirmişti. Kral 1662'de Avignon'daki papalık garnizonunu kovdurdu, ertesi yıl kentin ilhakını ilan ettirdi. Carpentras'ın bağlı olduğu Comtat Venaissin'e de el koydu."
   },
   {
    "kimlik": "m-986051",
@@ -285,7 +287,7 @@
     "d"
    ],
    "b": "XIV. Louis'nin askerleri Avignon'u yeniden aldı",
-   "d": "Fransız elçisinin Roma'daki ayrıcalıkları yüzünden kral ile Papa yeniden çatıştı. La Trousse markisi, eylülde aldığı buyruk üzerine Avignon'a girdi ve papalık vekilini kentten çıkardı."
+   "d": "Fransız elçisinin Roma'daki ayrıcalıkları yüzünden kral ile Papa yeniden çatıştı. Provence parlamentosu Avignon ile Comtat Venaissin'in Fransa'ya katılmasına karar verdi. La Trousse markisi, eylülde aldığı buyruk üzerine Avignon'a girdi ve papalık vekilini kentten çıkardı."
   },
   {
    "kimlik": "m-986053",
@@ -317,8 +319,8 @@
     "b",
     "d"
    ],
-   "b": "Avignon üçüncü kez Papa'ya geri verildi",
-   "d": "Papa'nın Cizvit tarikatını kapatmayı kabul etmesinden sonra Fransız işgali sona erdi."
+   "b": "Avignon ve Comtat Venaissin üçüncü kez Papa'ya geri verildi",
+   "d": "Papa'nın Cizvit tarikatını kapatmayı kabul etmesinden sonra altı yıllık Fransız işgali sona erdi. Kiliselerin çoğunda kayıtlar yeniden Latince tutulmaya başladı."
   },
   {
    "kimlik": "m-986056",
@@ -495,17 +497,18 @@
     "d"
    ],
    "b": "Harlech düştü; Glyndŵr son kalesini yitirdi",
-   "d": "Aberystwyth ile Harlech'in yitirilmesi Glyndŵr'ün ayaklanmasını sona yaklaştırdı."
+   "d": "Aberystwyth ile Harlech'in yitirilmesi Glyndŵr'ün ayaklanmasını sona yaklaştırdı; Aberystwyth 1 Kasım'da prense teslim olmuştu. 1413'te karısı, bir kızı ve torunları da kralın eline düştü. 1412'den sonra Glyndŵr'den bir daha haber alınamadı."
   },
   {
    "kimlik": "m-023531",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
-   "t": "1282-03-22",
+   "t": "1282-03-21",
    "alanlar": [
     "b"
    ],
-   "b": "Dafydd ap Gruffudd Hawarden kalesine saldırdı; son Galler savaşı başladı",
-   "d": ""
+   "b": "Dafydd ap Gruffudd Hawarden Kalesi'ni ele geçirdi; son Galler savaşı başladı",
+   "d": "",
+   "eski_t": "1282-03-22"
   },
   {
    "kimlik": "m-023536",

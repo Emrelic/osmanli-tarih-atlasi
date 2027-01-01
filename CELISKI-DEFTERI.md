@@ -3504,7 +3504,7 @@ Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün ve
 Treccani «Avignone»: karar 9 Haziran, işgal «dall’11 dicembre seguente» · Joudou s. 413: «Louis XV s’étant emparé d’Avignon le 11 juin 1768». KARAR: 11 Haziran (karardan iki gün sonra; Treccani’de ay yanlışı olası). DURUM: AÇIK (üçüncü kaynak okunmadı).
 
 ## Ç-BATI3-0101-2 — Avignon’un ikinci işgali: 1668-1669 / 1688-1689 (1 Ocak 2027, DUZELT-BATI3-0101)
-Treccani «2 ottobre 1668 … 20 ottobre 1669» · Pastor XXXII: La Trousse 13 Eylül 1688’de buyruk aldı, Ekim 1688’de kenti aldı; anlatılan regalia ve elçilik çekişmesi 1688’dedir. KARAR: 1688-10 (ay) ve 1689-10-20. DURUM: KAPALI (yıl).
+Treccani «2 ottobre 1668 … 20 ottobre 1669» · Pastor XXXII: La Trousse 13 Eylül 1688’de buyruk aldı, Ekim 1688’de kenti aldı; anlatılan regalia ve elçilik çekişmesi 1688’dedir. KARAR: 1688-10 (ay) ve 1689-10-20. DURUM: KAPALI.
 
 ## Ç-BATI3-0101-3 — Ypres 1302’de ne zaman taraf değiştirdi (1 Ocak 2027, DUZELT-BATI3-0101)
 Pirenne I iki ayrı şey söyler: s. 419 (mayıs) zanaatkârlar kapıları Gui de Namur’a açtırdı; zafer anlatısında Ypres patriciyenin elindeydi, haber gelince zanaatkârlar yönetimi devirdi. KARAR: harita 11 Temmuz 1302’de kalır, madde Ypres’i anmaz. DURUM: AÇIK.
@@ -3517,3 +3517,6 @@ eski kayıt 20 Ekim (Vikipedi) · Pirenne III ve Treccani «Utrecht» 21 Ekim. K
 
 ## Ç-BATI3-0101-6 — Monako’nun Grimaldilere dönüşü: 1331 / 1341 (1 Ocak 2027, DUZELT-BATI3-0101)
 Treccani «Principato di Monaco»: 1317 ve 1331’de geri alındı · Treccani «Grimaldi»: Carlo 1341’de Spinola’lardan satın aldı. KARAR: 1317-1357 Grimaldi, beyanlı. DURUM: AÇIK.
+
+## Ç-BATI3-0101-7 — Avignon ve Comtat’ın geri verilmesi: 10 / 23 Nisan 1774 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Avignone»: işgal «durò sino al 10 aprile 1774» · B. Thomas, Éditions du CTHS, 2015 (books.openedition.org/cths/1263): «Avignon et le Comtat sont rendus au pape Clément XIV le 23 avril 1774». KARAR: Avignon 10 Nisan, Carpentras (Comtat) 23 Nisan; üçüncü kaynak okunmadı. DURUM: AÇIK.
