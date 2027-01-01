@@ -610,3 +610,15 @@ aro-konfederasyonu	1690-01-01#1	2027-01-01
 aro-konfederasyonu	1901-12-28#1	2027-01-01
 aro-konfederasyonu	1902-03-01#1	2027-01-01
 arma	1750-01-01#1	2027-01-01
+arma	1760-01-01#1	2027-01-01
+antemoro	1500-01-01#1	2027-01-01
+antemoro	1512-01-01#1	2027-01-01
+antemoro	1890-01-01#1	2027-01-01
+antemoro	1895-01-01#1	2027-01-01
+antemoro	1897-02-28#1	2027-01-01
+antandroy	1281-01-01#1	2027-01-01
+antandroy	1895-01-01#1	2027-01-01
+antandroy	1900-01-01#1	2027-01-01
+alman-guneybati-afrikasi	1884-08-07#1	2027-01-01
+alman-guneybati-afrikasi	1890-07-01#1	2027-01-01
+alman-guneybati-afrikasi	1904-01-12#1	2027-01-01

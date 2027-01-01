@@ -45,3 +45,4 @@ S-40	buganda	1900-03-10#1	kuşku	Antlaşma Kabaka'yı tanıyor, harita ise Bugan
 S-41	betsileo	1830-01-01#1	kuşku	Madde "Merina ilhakıyla sona erdi" diyor, harita 1830'da Ambositra'yı "Fransa Krallığı" gösteriyor (Fianarantsoa Merina). Veri 1830-1896 merina diyor; 29.12'de düzeltilmiş (98cdc67e9d), koşu 1228 yetişmemiş; sonraki tam koşuda sınanmalı.
 S-41	betsileo	1810-01-01#1	kuşku	Madde Radama I'in dört Betsileo krallığını fethettiğini söylüyor, harita ve veri 1830'a dek bağımsız Betsileo gösteriyor (maddenin kaynağı yılı 1810-1828 diye belirsiz beyan ediyor).
 S-41	bemba	1650-01-01#1	kuşku	Madde 1650'de Bemba hânedanının temelini anlatıyor, haritada Bemba yok (künye ve veri 1700'den başlıyor; çelişki maddenin kaynak alanında beyanlı).
+S-45	antemoro	1890-01-01#1	kuşku	Yan gözlem: 1890 ve 1895 karelerinde Ambositra "Fransa Cumhuriyeti" görünüyor (veri 1896-08-06'ya dek merina; eski koşu verisi, betsileo 1830 satırıyla aynı kök).
