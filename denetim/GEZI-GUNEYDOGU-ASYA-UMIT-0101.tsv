@@ -44,3 +44,7 @@ G-4	ternate-sultanligi	1570-01-01#1	tabanda-duzelmis	Aynı: sultanlık toprağı
 G-4	ternate-sultanligi	1574-01-01#1	tabanda-duzelmis	Madde Portekiz kalesinin alındığını anlatıyor, haritada hâlâ Portekiz; tabanda ternate-sultanligi.
 G-4	ternate-sultanligi	1663-01-01#1	kuşku	Harita (koşu 1228) o gün İspanya; tabanda Ternate/Manado/Gorontalo 1663'ten itibaren doğrudan hollanda-dogu-hint, oysa madde sultanlığın Hollanda üstünlüğünde sürdüğünü anlatıyor (tâbilik gösterimi yok).
 G-4	tidore-sultanligi	1801-06-21#1	kuşku	Madde sultanlıkların geçici bağımsızlığını anlatıyor, haritada Ternate ve kuzey Halmahera Hollanda Doğu Hint boyalı; tabanda da aynı.
+G-5	majapahit	1397-01-01#1	tabanda-duzelmis	Madde Palembang'ın Majapahit'e katıldığını anlatıyor, haritada o gün Palembang Sultanlığı ayrı boyalı; tabanda Palembang ve Muntok 1397-1478 majapahit.
+G-5	majapahit	1350-01-01#1	kuşku	Doğu Cava'da (yaklaşık 113.2 D, 8 G) Majapahit içinde kırmızı çizgili küçük bir kama/ada parçası; biçim artığı olabilir.
+G-5	timor-beylikleri	1769-10-10#1	kuşku	Harita bütün Doğu Timor'u Portekiz boyuyor; tabanda iç beylik noktaları (Niki-Niki, Maliana, Viqueque, Baucau vb.) 1769-10-10'dan 1859'a __BOSLUK__ (sonraki koşuda delik görünür), madde ise beyliklerin sömürge düzenine bağlandığını söylüyor.
+G-5	ava	1510-01-01#1	kuşku	Madde Toungoo'nun bağımsızlık ilanını anlatıyor, haritada o gün Toungoo hâlâ Ava; data Toungoo 1510-10-16'dan (madde günü ile kırılma 9 ay ayrık).
