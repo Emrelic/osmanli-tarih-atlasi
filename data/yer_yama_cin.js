@@ -94,14 +94,6 @@ window.YER_YAMA_CIN = [
  },
  {
   "dosya": "kronoloji_cin.js",
-  "t": "1392-08-05",
-  "b": "Goryeo çöktü, Joseon Kore kuruldu — Ming'e tâbi",
-  "yer_id": "Kaesong",
-  "not": "Goryeo'nun başkenti; Joseon'un kuruluşu burada ilan edildi",
-  "kaynak": "yerleşim havuzunda ad eşleşmesiyle doğrulandı (arac/girdi.py)"
- },
- {
-  "dosya": "kronoloji_cin.js",
   "t": "1406-01-01",
   "b": "Ming, Đại Ngu'yu (Vietnam) işgal etti",
   "kapsam_genis": true,
@@ -232,17 +224,6 @@ window.YER_YAMA_CIN = [
    "enlem": 42.5,
    "boylam": 117,
    "kaynak": "coğrafi konum: YAKLAŞIK — Hexigten/Duolun sınır bölgesi, kesin köy konumu standart kaynaklarda net değil (Cambridge History of China cilt 9)"
-  }
- },
- {
-  "dosya": "kronoloji_cin.js",
-  "t": "1691-05-30",
-  "b": "Halha Moğolları Dolonnor'da Qing'e tâbi oldu",
-  "eksik_nokta": {
-   "ad": "Dolonnor (Duolun, İç Moğolistan)",
-   "enlem": 42.18,
-   "boylam": 116.47,
-   "kaynak": "coğrafi konum: standart atlas"
   }
  },
  {

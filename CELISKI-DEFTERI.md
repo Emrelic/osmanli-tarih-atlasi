@@ -3491,6 +3491,9 @@ Kalgan: 26 Ağustos 1937 (IMTFE, haritanın dayanağı) · 27 Ağustos (Japan Ye
 ## Ç-POSTIT2-0101-2 — Çin 1945: işgalin bitişi genel teslim mi, bölge teslimi mi (1 Ocak 2027)
 Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık 1945 (中国受降档案, saac.gov.cn). KARAR: bölge töreninin günü yazıldı (Pekin, Jinan ve Qingdao’da kullanılan ölçüt); Xuzhou ve Jiujiang buna göre düzeldi. DURUM: KAPANDI.
 
+## Ç-POSTIT2-0101-6 — Kaifeng ve Anqing 1938’de ne gün alındı (1 Ocak 2027)
+Kaifeng: 6 Haziran 1938 öğleden sonra (China Year Book 1939, bl. XV) · 6 Haziran (The Japan Year Book 1939-40, günlük) · 5 Haziran (aynı yıllığın anlatı bölümü, s. 1072 yöresi). Anqing: 12 Haziran 1938 (China Year Book 1939) · 12 Haziran gecesi (The Japan Year Book 1939-40, anlatı) · 13 Haziran (aynı yıllığın günlüğü). Hepsi okundu; Japon yıllığı kendi içinde bir gün ayrılır. KARAR: China Year Book ile Japon yıllığının bir bölümünün birleştiği günler: Kaifeng 6, Anqing 12 Haziran; haritada ve m-385208’de gün değişmedi. DURUM: KAPANDI.
+
 ## Ç-POSTIT2-0101-5 — Bhamo 1942’de ne gün alındı (1 Ocak 2027)
 3 Mayıs 1942 (Royal Institute of International Affairs, Chronology of the Second World War, 1947, s. 123, İngiliz) · 3 Mayıs (The Japan Year Book 1942-43 günlüğü, Japon) · 4 Mayıs (M. H. Williams, Chronology 1941-1945, CMH Pub 11-1, ABD ordusu). Üçü de okundu. KARAR: birbirinden bağımsız iki kaynakla 3 Mayıs; Katha ve Namkham Bhamo’nun gününü izler. DURUM: KAPANDI.
 
@@ -3520,3 +3523,5 @@ Treccani «Principato di Monaco»: 1317 ve 1331’de geri alındı · Treccani �
 
 ## Ç-BATI3-0101-7 — Avignon ve Comtat’ın geri verilmesi: 10 / 23 Nisan 1774 (1 Ocak 2027, DUZELT-BATI3-0101)
 Treccani «Avignone»: işgal «durò sino al 10 aprile 1774» · B. Thomas, Éditions du CTHS, 2015 (books.openedition.org/cths/1263): «Avignon et le Comtat sont rendus au pape Clément XIV le 23 avril 1774». KARAR: Avignon 10 Nisan, Carpentras (Comtat) 23 Nisan; üçüncü kaynak okunmadı. DURUM: AÇIK.
+## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
+Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
