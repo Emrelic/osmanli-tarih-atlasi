@@ -4592,3 +4592,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-393 (01.01.2027, HAVVA, harita gezisi): m-027639 (Sahaptin, 1855): Wayám'ın devri 1 Ocak, m-027647 11 Haziran diyor; başlık da anlaşılmıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-394 (01.01.2027, HAVVA, harita gezisi): m-027891 (Kanada, 1867): "dört koloninin birleşmesi" deniyor; üç koloni birleşip dört eyalet olmuş olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-395 (01.01.2027, HAVVA, harita gezisi): "Indian Territory" çevirisi: data/devletler.js'te "Hint Bölgesi" diye çevrilmiş (rapora göre 4 yerde); ABD'deki Kızılderili Bölgesi kastediliyor. Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-396 (01.01.2027, HAVVA, harita gezisi): m-017021 (İngiliz Hindistanı, 1914-1916 Irak): açıklamada "TDV kendi içinde çelişiyor" diye bir çalışma notu okura görünüyor. Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-397 (01.01.2027, HAVVA, harita gezisi): m-029106 (Amritsar, 1919): "Cliyanvala Bağı" yazımı yanlış görünüyor (Calliyanvala olabilir), maddede kaynak alanı yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-398 (01.01.2027, HAVVA, harita gezisi): m-030135 (Nepal, 1951): Tribhuvan'ın dönüş günü 18 Şubat yalnız Vikipedi ve "genel bilgi"ye dayanıyor; dönüş ile ilan günü ayrılmalı. Dış kaynak denenmedi.
