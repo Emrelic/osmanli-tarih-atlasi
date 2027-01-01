@@ -549,10 +549,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"Magenta zaferinin ardından II. Vittorio Emanuele ve III. Napolyon, coşkuyla karşılandıkları Milano'ya birlikte girdi; Avusturya'nın kırk dört yıllık Lombardiya yönetimi burada fiilen sona erdi.",
   kaynak:"Treccani, \"Risorgimento\" https://www.treccani.it/enciclopedia/risorgimento/ — okunan: 1859-06-08" },
 
-{ kimlik:"m-015678","toprak":true,  devlet:"milano-dukaligi", t:"1859-11-10", b:"Zürih Antlaşması — Lombardiya'nın Sardinya-Piyemonte'ye bırakılması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", 
-  etiket:["milano","antlasma","son","konu-siyasi","konu-diplomasi"],
-  d:"II. Bağımsızlık Savaşı'nı resmen sonlandıran antlaşma, Avusturya'nın Lombardiya'dan (Venedik hariç) çekilmesini ve bölgenin Sardinya-Piyemonte'ye katılmasını tescil etti; Milano Dükalığı'nın bağımsız-taşra tarihi burada son buldu, şehir birleşecek İtalya'nın en büyük sanayi merkezi olacaktı.",
-  kaynak:"Dizionario Biografico degli Italiani, 'Paglia, Enrico' (Treccani), https://www.treccani.it/enciclopedia/enrico-paglia_(Dizionario-Biografico)/ · Dizionario di Storia (2010), 'Lombardo-Veneto, regno' (Treccani), https://www.treccani.it/enciclopedia/regno-lombardo-veneto_(Dizionario-di-Storia)/ (19.12.2026 okundu). Kaynağın verdiği: 10 Kasım 1859", yer_id:"Zürih", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-56) BULUNDU, tek kaynak, çift teyit YOK: 10 Kasım 1859; \"Le 10 novembre fut signée à Zurich la paix\"; HLS Autriche, https://hls-dhs-dss.ch/fr/articles/046995/" },
 
 // ══════════════════════════════════════════════════════════════════
 // V. FLORANSA CUMHURİYETİ / TOSKANA BÜYÜK DÜKALIĞI (Floransa) — Medici
@@ -806,10 +802,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"III. Napolyon, Prusya'nın müdahale tehdidinden ve savaşın beklenenden kanlı gitmesinden ürkerek Cavour'a danışmadan Avusturya ile ateşkes imzaladı; Fransa ile birlikte II. Bağımsızlık Savaşı'nda Avusturya'yı yenen Piyemonte yalnız Lombardiya'yı (merkezi Milano) aldı, Venedik Avusturya'da kaldı. Cavour öfkeyle istifa etti ama Lombardiya kazanımı kalıcı oldu.",
   kaynak:"Dizionario di Storia (2010), 'Villafranca, armistizio di' (Treccani), https://www.treccani.it/enciclopedia/armistizio-di-villafranca_(Dizionario-di-Storia)/ (19.12.2026 okundu). Kaynağın verdiği: 11 Temmuz 1859 (ön barış; ateşkes 8-11 Temmuz) · Enciclopedia Italiana (1933), «Italia», Treccani, https://www.treccani.it/enciclopedia/italia_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 11 Temmuz 1859 (Villafranca ateşkesi)", yer_kon:[45.352,10.845], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-69) BULUNDU, tek kaynak, çift teyit YOK: 11 Temmuz 1859 (ön barış; ateşkes 8-11 Temmuz); \"I preliminari di pace furono conclusi l'11 luglio\"; T armistizio-di-villafranca_(Dizionario-di-Storia)/ ODAK-3112 (künye ikizinden): kazanılan Lombardiya'nın merkezi Milano." },
 
-{ kimlik:"m-015689","toprak":true,  devlet:"sardinya-piyemonte", t:"1860-03-24", b:"Torino Antlaşması — Nice ve Savoya'nın Fransa'ya devri", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Torino",
-  etiket:["piyemonte","toprak-kayip","antlasma","konu-askeri","konu-diplomasi"],
-  d:"Plombières'teki gizli sözün gereği yerine getirildi: Piyemonte, Fransız desteğinin karşılığı olarak hanedanın kadim beşiği Savoya'yı ve Nice'i (Garibaldi'nin doğum yeri) Fransa'ya devretti — birleşme sürecinin İtalya'nın kendi eski topraklarından ödediği tek büyük bedeldi.",
-  kaynak:"W. R. Thayer, The Life and Times of Cavour, c. II (Boston 1914), archive.org lifetimesofcavou02thay, Nice-Savoy bölümü: Torino Antlaşması'nın 24 Mart'ta imzalandığı ('the Treaty on March 24'); Nice plebisiti 15 Nisan; ayrıca Bolton King, A History of Italian Unity 1814-1871 (London 1899), archive.org rshistoryofitali02kinguoft, s.~120 plebisitler 15-22 Nisan" },
 
 { kimlik:"m-015718","toprak":true,  devlet:"sardinya-piyemonte", t:"1860-11-04", b:"Orta İtalya plebisitlerinin sonuçlanması", tur:"birlesme", onem:4, dunya:4, kapsam:"ic", yer_id:"Torino",
   etiket:["piyemonte","milliyetcilik","anayasa","konu-siyasi","konu-islahat","konu-hukuk"],

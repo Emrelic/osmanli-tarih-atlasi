@@ -880,10 +880,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Elli yıllık saltanatının altın yıldönümü kutlamaları arifesinde, yeni fethedilen Selanik'te sıradan bir akşam yürüyüşü sırasında bir suikastçı tarafından sırtından vurularak öldürüldü. Yerine oğlu Konstantinos geçti.",
   kaynak:"TDV `yunanistan`: '1913'te Kral Georg, Yunan topraklarına yeni katılan Selânik'te bir suikast sonucu öldürüldü. Yerine oğlu Konstantinos kral oldu.' Tam gün TDV'de yok; dayanak: standart akademik kaynak." },
 
-{ kimlik:"m-016912","toprak":true,  odak_yer:["Enez","Vize","Hanya"], taraflar:["yunanistan"], t:"1913-05-30", b:"Londra Antlaşması", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
-  d:"Birinci Balkan Savaşı'nı resmen sona erdiren antlaşmayla Osmanlı Devleti, Midye-Enez hattının batısındaki bütün Avrupa topraklarını ve Girit üzerindeki haklarını Balkan devletlerine bıraktı.",
-  kaynak:"TDV `yunanistan`: '30 Mayıs 1913 Londra ve 10 Ağustos 1913 Bükreş antlaşmaları ile Yunanistan'ın kazanımları tanındı.'" },
 
 { taraflar: ["osmanli", "bulgaristan-kralligi", "romanya-kralligi"], kimlik:"m-016925","toprak":true,  t:"1913-08-10", b:"Bükreş Antlaşması", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","konu-diplomasi"], yer_id:"", kapsam_genis:true,
