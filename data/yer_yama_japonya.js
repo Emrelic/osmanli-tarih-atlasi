@@ -184,18 +184,6 @@ window.YER_YAMA_JAPONYA = [
  },
  {
   "dosya": "kronoloji_japonya.js",
-  "t": "1895-04-17",
-  "b": "Şimonoseki Antlaşması imzalandı — Tayvan Japonya'ya geçti",
-  "eksik_nokta": {
-   "ad": "Şimonoseki",
-   "enlem": 33.96,
-   "boylam": 130.94,
-   "kaynak": "bulunamadı — TDV `simonoseki-antlasmasi` slug'ı ÖLÇÜLDÜ: 302, madde yok. Dayanak: S. C. M. Paine, a.g.e."
-  },
-  "not": "İKİNCİL YER TUZAĞI: madde başlığı Tayvan'ın devrini söylüyor; olay mahalli TAYVAN DEĞİL, imzanın atıldığı Şimonoseki'dir."
- },
- {
-  "dosya": "kronoloji_japonya.js",
   "t": "1902-01-30",
   "b": "İngiliz-Japon İttifakı imzalandı",
   "yer_id": "Londra",

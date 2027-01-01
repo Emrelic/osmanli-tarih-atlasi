@@ -134,13 +134,6 @@ window.YER_YAMA_CIN = [
  },
  {
   "dosya": "kronoloji_cin.js",
-  "t": "1427-01-01",
-  "b": "Ming, Vietnam'dan çekildi — Lê hanedanı kuruldu",
-  "kapsam_genis": true,
-  "not": "Ming ordularının Vietnam'ın TAMAMINDAN çekilmesi ve Lê hanedanının ülke çapında kuruluşu — tek bir yere bağlı değil, ülke ölçekli bir olgu."
- },
- {
-  "dosya": "kronoloji_cin.js",
   "t": "1449-09-01",
   "b": "Tumu Krizi — Oyratlar Ming imparatorunu esir aldı",
   "eksik_nokta": {
@@ -229,13 +222,6 @@ window.YER_YAMA_CIN = [
   "b": "Dört gümrük limanı açıldı (Kanton · Xiamen · Ningbo · Şanghay)",
   "kapsam_genis": true,
   "not": "Madde metninin kendisi DÖRT ayrı limanı sayıyor (Kanton, Xiamen, Ningbo, Şanghay) — tek noktaya indirgemek üçünü dışlamak olurdu."
- },
- {
-  "dosya": "kronoloji_cin.js",
-  "t": "1689-09-06",
-  "b": "Nerçinsk Antlaşması — Rusya ile sınır çizildi",
-  "yer_id": "Nerçinsk",
-  "kaynak": "yerleşim havuzunda ad eşleşmesiyle doğrulandı (arac/girdi.py)"
  },
  {
   "dosya": "kronoloji_cin.js",
@@ -331,14 +317,6 @@ window.YER_YAMA_CIN = [
  },
  {
   "dosya": "kronoloji_cin.js",
-  "t": "1871-01-01",
-  "b": "İli Krizi — Rusya bölgeyi işgal etti",
-  "yer_id": "Gulca (Yining)",
-  "not": "İli vadisinin idari merkezi, Rus işgalinin odağı",
-  "kaynak": "yerleşim havuzunda ad eşleşmesiyle doğrulandı (arac/girdi.py)"
- },
- {
-  "dosya": "kronoloji_cin.js",
   "t": "1872-01-01",
   "b": "İlk Çinli öğrenci grubu Amerika'ya gönderildi",
   "yer_id": "Şanghay",
@@ -354,17 +332,6 @@ window.YER_YAMA_CIN = [
    "enlem": 37,
    "boylam": 126.28,
    "kaynak": "coğrafi konum: standart atlas — savaşı fiilen başlatan Pungdo deniz çarpışması ve Kowshing gemisinin batırılması tam bu tarihte (25 Temmuz 1894) oldu"
-  }
- },
- {
-  "dosya": "kronoloji_cin.js",
-  "t": "1895-04-17",
-  "b": "Şimonoseki Antlaşması imzalandı",
-  "eksik_nokta": {
-   "ad": "Şimonoseki (Japonya)",
-   "enlem": 33.949,
-   "boylam": 130.921,
-   "kaynak": "coğrafi konum: standart atlas"
   }
  },
  {

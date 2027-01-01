@@ -1,8 +1,8 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1155,
-  "silinen": 526,
+  "madde": 1252,
+  "silinen": 549,
   "kunye": 52
  },
  "maddeler": [
@@ -700,6 +700,34 @@
    "gun": "Ağustos 1366"
   },
   {
+   "kimlik": "m-008642",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-16",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Ming ordusu Xu Da komutasında Bianliang'a (Kaifeng) girdi; Yuan'ın Henan'daki komutanı Zuo Junbi teslim oldu. Batıdaki Zhengzhou on iki gün sonra teslim olacaktı."
+  },
+  {
+   "kimlik": "m-008646",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1368-11-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1368-09-14",
+   "eski_b": "Ming Hanedanı egemenliğine geçti — Leshou",
+   "b": "Ming, Hejian'a muhafız atadı; Leshou Ming'e geçti",
+   "d": "Dadu'dan güneye dönen Ming ordusu Baoding'den sonra Hejian'ı da aldı. Xu Da, Liu Ju'yu şehrin muhafızlığına gönderdi. Hejian'a bağlı Leshou böylece Ming idaresine girdi."
+  },
+  {
    "kimlik": "m-008651",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1369-04-08",
@@ -715,6 +743,51 @@
    "gun": "8 Nisan 1369"
   },
   {
+   "kimlik": "m-008655",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-01-09",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Xu Da Taiyuan'a gece baskını düzenledi; Köke Temür az sayıda atlıyla Gansu'ya kaçtı, ordusu teslim oldu. Yuan'ın Dadu'dan çekilmesinin ardından kuzey Çin'deki son büyük Yuan komutanı Shanxi'yi kaybetti. Pingyao da Taiyuan'la birlikte Ming'e geçti.",
+   "yer": "Taiyuan"
+  },
+  {
+   "kimlik": "m-008657",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-04-12",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Xu Da, Yuan'ın Shaanxi merkezi Fengyuan'a (bugünkü Xi'an) vardı; Zhang Sidao üç gün önce kaçmıştı ve binden fazla yaşlı orduyu karşılayıp teslim oldu. Çevredeki Xianyang ile Xingping de aynı geçişle Ming'e girdi.",
+   "yer": "Xi'an (Chang'an)"
+  },
+  {
+   "kimlik": "m-008661",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-09-22",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Haziran'da teslim olup yeniden ayaklanan Qingyang, üç aylık kuşatmanın sonunda Xu Da'nın eline geçti; şehri tutan Zhang Liangchen idam edildi. Shaanxi'deki Yuan direnişi böylece sona erdi.",
+   "yer": "Qingyang (Gansu)"
+  },
+  {
    "kimlik": "m-008666",
    "dosya": "data/kronoloji_cok_orta_asya2.js",
    "t": "1370-01-01",
@@ -725,6 +798,37 @@
     "GUNEY-ASYA-0101"
    ],
    "d": "Delhi Sultanı Fîrûz Şah Tuğluk, Tapti vadisindeki Talner ve Karvand bölgelerini Malik Raja'ya iktâ olarak verdi. Malik Raja bu topraklardan çevresini genişletti ve bölge sonradan Handeş adıyla anıldı. Verilişin kendisi bir vasallık ilişkisidir; bağımsızlık ayrı bir maddededir (1382)."
+  },
+  {
+   "kimlik": "m-008683",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-08-03",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1371-08-08",
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Tang He ile Liao Yongzhong Çongqing (Chongqing) önünde buluşunca Xia'nın genç hükümdarı Ming Sheng elleri bağlı olarak çıkıp teslim oldu. Sichuan'da on üç yıldır süren Xia yönetimi sona eriyordu; on sekiz gün sonra Chengdu da düştü.",
+   "yer": "Çongqing (Chongqing)"
+  },
+  {
+   "kimlik": "m-008684",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-08-21",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Fu Youde kuzeyden inerek Çengdu'yu (Chengdu) aldı; Sichuan'ın tamamına yakını Ming'e geçti. Kuzeydeki Langzhong beş hafta daha direndi.",
+   "yer": "Çengdu (Chengdu)"
   },
   {
    "kimlik": "m-008735",
@@ -749,6 +853,19 @@
     "BIRLESIK16"
    ],
    "d": "Savoya Kontu Amedeo'nun arabuluculuğuyla imzalanan barış, Cenova'nın lagüne girmesine rağmen savaşı kesin bir zaferle bitiremediğini tescil etti; iki cumhuriyet arasındaki üstünlük mücadelesi bundan sonra giderek Venedik lehine dönecekti. Barışta iki tarafın da uğruna savaştığı Bozcaada'nın tahkimatı yıkıldı ve ada boşaltıldı; Cenova Venedik'i Levant'tan atma hedefinden vazgeçti, antlaşma iki cumhuriyet arasındaki yüz yirmi yıllık büyük savaşlar çağını da kapattı."
+  },
+  {
+   "kimlik": "m-008799",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1382-01-02",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "yer": "Qujing"
   },
   {
    "kimlik": "m-008835",
@@ -1121,6 +1238,21 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Sırp despotu Stefan Lazareviç'in ölümü üzerine, Macar kralı Sigismund ile Stefan'ın varisi Georg Brankoviç arasında yapılan Tata Antlaşması gereği Belgrad kalesi Macaristan'a devredildi. Tuna ile Sava'nın birleştiği noktada duran kale, o güne kadar Sırp despotluğunun elindeydi ve Osmanlı için Orta Avrupa'ya açılan kapının kilidiydi. Bu devir, Belgrad'ı yüz yıl boyunca Osmanlı ilerleyişinin önündeki en sert engel hâline getirdi: 1440 ve 1456 kuşatmaları başarısız olacak, kale ancak 1521'de düşecekti."
+  },
+  {
+   "kimlik": "m-009437",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1427-11-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_b": "Wang Tong Giao Chỉ'yi terk etti ve Lê Lợi ile antlaşma yaptı: Hanoi (Đông Quan) Ming idaresinden çıktı",
+   "b": "Ming Vietnam'dan çekildi: Wang Tong, Lê Lợi ile anlaşıp Hanoi'yi bıraktı",
+   "d": "Lê Lợi önderliğindeki Lam Sơn ayaklanması karşısında tutunamayan general Wang Tong, Lê Lợi ile ahit yapıp Hanoi'yi (Đông Quan) ve bütün Jiaozhi'yi bıraktı; Ming memurları ve askerleri geri çağrıldı. Yirmi yıllık Ming idaresi sona erdi, yerine Lê hanedanı geldi. Yenilgi, Ming'in güneye doğru doğrudan ilhak siyasetinden vazgeçmesine yol açtı."
   },
   {
    "kimlik": "m-009447",
@@ -2369,6 +2501,49 @@
    "yer": "Udeypûr (Udaipur) · Çitor (Chittorgarh)"
   },
   {
+   "kimlik": "m-012148",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1616-02-17",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1616-01-01",
+   "gun": "17 Şubat 1616"
+  },
+  {
+   "kimlik": "m-012166",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1618-05-09",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Nurhaci, Ming'e karşı «Yedi Büyük Kin» bildirgesini okuyup sefere çıktı. Fushun'u savunan Li Yongfang teslim oldu. Surlar yıkıldı, halk Jin topraklarına götürüldü; bu, Jin'in Ming'den aldığı ilk şehirdi.",
+   "yer": "Fushun"
+  },
+  {
+   "kimlik": "m-012183",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1619-07-26",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Nurhaci Kaiyuan'a saldırıp şehri aldı, Ming komutanı Ma Lin çarpışmada öldü. Zafer, Sarhu savaşından yaklaşık üç buçuk ay sonra geldi; ertesi ay güneydeki Tieling de düştü.",
+   "yer": "Kaiyuan"
+  },
+  {
    "kimlik": "m-012215",
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1622-06-22",
@@ -2377,6 +2552,18 @@
     "GUNEY-ASYA-0101"
    ],
    "eski_t": "1622-06-01"
+  },
+  {
+   "kimlik": "m-012451",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1644-04-25",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen, sarayın arkasındaki tepede kendini astı. Ming'in üç asırlık hâkimiyeti, hem iç isyan hem malî çöküşün birleşimiyle böyle sona erdi. Güneyde Ming adına direniş 1662'ye dek sürdü."
   },
   {
    "kimlik": "m-012474",
@@ -2390,6 +2577,18 @@
    ],
    "eski_t": "1646-11-13",
    "gun": "15 Kasım 1646 (6 Şevval 1056)"
+  },
+  {
+   "kimlik": "m-012482",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1647-01-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Hooge komutasındaki Qing ordusu Nanbu’ya geldiğinde Zhang Xianzhong Xichong’da kamp kurmuştu. Oboi’nin öncü birlikleri onu bozguna uğrattı ve öldürdü. Qing birlikleri Chengdu’ya girip memur atadı; şehir yıl sonunda Güney Ming’e bağlı Yang Zhan’a geçti. Kuzey Sichuan'daki Langzhong ve Mianyang Qing'in kalıcı üssü oldu."
   },
   {
    "kimlik": "m-012493",
@@ -2531,6 +2730,19 @@
    "gun": "30 Ağustos 1657"
   },
   {
+   "kimlik": "m-012607",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1659-01-25",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cok_dogu_asya.js",
+   "d": "Qing, Güney Ming direnişinin sığındığı Yunnan'a 1658-59 kışında üç koldan girdi; Ming'den dönme general Wu Sangui bölgeyi ele geçirip sonradan buranın vasal prensi oldu. Yongli İmparatoru sınırı aşıp Birmanya'ya kaçtı; Wu 1661'de peşinden gidip onu getirtti (idamı 1662'de ayrı maddededir). Böylece Çin'in içinde Ming adına tutunan son toprak parçası Qing'e geçti. Kuzeydeki Zhaotong yöresi de Kunming'le birlikte el değiştirdi; Qujing bir ay önce, Dali'deki Ming ordusu altı hafta sonra yenildi. Chuxiong, Tonghai, Lin'an, Mengzi, Kaihua, Yuanjiang ve Mianning'in günü ayrıca bilinmiyor, harita onları Kunming'le birlikte gösterir."
+  },
+  {
    "kimlik": "m-012625",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1660-06-08",
@@ -2554,6 +2766,18 @@
    ],
    "eski_t": "1661-01-01",
    "gun": "Aralık 1661"
+  },
+  {
+   "kimlik": "m-012645",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1662-02-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Zeelandia Kalesi 12 Ocak 1662'de yeniden bombalandı; erzak tükenip takviye gelmeyince Coyett teslim şartlarını görüştü ve teslim 1 Şubat 1662'de tamamlandı. Hollandalılar kişisel eşyalarıyla ayrılabildi, Şirket malı kaldı; son personel 17 Şubat'ta adadan ayrıldı. Ada Koxinga'nın kurduğu Tungning Krallığı'nın merkezi oldu."
   },
   {
    "kimlik": "m-012719",
@@ -2595,6 +2819,23 @@
    "eski_t": "1673-07-01",
    "d": "XIV. Louis’nin ordusu Vauban’ın siperleriyle yürüttüğü kuşatmayı kentin teslimiyle bitirdi. Kuşatılanlar 30 Haziran sabahı görüşme istedi; garnizon 2 Temmuz’da çıktı. Maastricht, Fransa-Hollanda Savaşı’nın sonuna kadar Fransız işgalinde kaldı.",
    "gun": "30 Haziran 1673"
+  },
+  {
+   "kimlik": "m-012756",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1673-12-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1673-12-01",
+   "eski_b": "Üç Senyörlük İsyanı (San Fan) başladı",
+   "eski_dosya": "data/kronoloji_cin.js",
+   "b": "Üç Vasal İsyanı başladı: Wu Sangui Kunming'de ayaklandı",
+   "d": "Kangxi'nin güneydeki üç askerî beyliği kaldırma kararı üzerine Wu Sangui Kunming'de ayaklandı, Yunnan valisi Zhu Guozhi'yi öldürttü. Guizhou'nun komutanı Li Benshen ve valisi Cao Shenji ona katıldı; Yunnan'da Qujing, Guizhou'da Guiyang, Anshun ve Zunyi Qing'den koptu. Sekiz yıl süren isyanın bastırılması, Qing'in güneyi tam denetime alışının dönüm noktası oldu."
   },
   {
    "kimlik": "m-012760",
@@ -2691,6 +2932,18 @@
    "eski_b": "Bâbürlü İmparatorluğu Kalyani'yi Âdilşâhî (Bîcâpûr)'dan devraldı — Kalyani",
    "b": "Kalyani, Bîcâpur'un Âdilşâhî Sultanlığı'ndan Bâbürlü İmparatorluğu'na geçti",
    "d": "Evrengzîb'in Bîcâpur'u almasıyla Kalyani de Bâbürlü yönetimine girdi."
+  },
+  {
+   "kimlik": "m-012938",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1689-09-06",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Rusya ile Mançu İmparatorluğu arasındaki ilk sınır bu antlaşmayla kuruldu: hat Argun'u Şilka'ya kadar izledi, oradan kuzeye dönüp Yablonovıy ve Stanovoy sıradağlarının su ayrımıyla Pasifik'e uzandı. Mançular Rusları Amur'daki karakollarını bırakmaya zorladı; yine de Rusya yaklaşık 230.000 km² toprağın hakkını kazandı. Uda ırmağı ile dağlar arasındaki ırmakların aidiyeti açık bırakıldı. Bu, Rusya'nın Avrupa dışı bir güçle imzaladığı ilk büyük antlaşmaydı ve Uzak Doğu'daki yayılmasına ilk hukukî sınırı çizdi. Argun'un doğusundaki Hulunbuir (Hailar) Qing tarafında kaldı. Görüşmeleri Qing sarayındaki Cizvit tercümanlar yürüttü; Çin'in bir Avrupa devletiyle eşit hukuk temelinde imzaladığı ilk antlaşmaydı."
   },
   {
    "kimlik": "m-013045",
@@ -3158,6 +3411,18 @@
    "eski_b": "Plasi Savaşı: İngiliz Doğu Hindistan Şirketi Bengal'e hâkim oldu",
    "b": "Plasi Savaşı: İngiliz Doğu Hindistan Şirketi Bengal Nevabı Sirâceddevle'yi yenip Bengal'e hâkim oldu",
    "yer": "Murşidâbâd · Nadia (Navadvipa/Nabadwip) · Gaur (Lakhnautî) · Somapura Mahavihara (Paharpur) · Kalküta"
+  },
+  {
+   "kimlik": "m-013709",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1759-08-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "1759'da Çin Tarım havzasının tamamını işgal etti ve merkezi Yârkend olan mahallî bir yönetim kurdu; aynı yıl sürgüne gönderilen Hocalar, bir asır sürecek direnişin liderleri olacaklardı. Cungarların çöküşünden sonra Altışehir'in de alınmasıyla bölge «Xinjiang» («Yeni Sınır») adıyla imparatorluğa katıldı."
   },
   {
    "kimlik": "m-013750",
@@ -4142,11 +4407,12 @@
     "d"
    ],
    "dal": [
-    "BATI-0101"
+    "BATI-0101",
+    "DOGU-ASYA-0101"
    ],
    "eski_b": "Nanking Antlaşması: Hong Kong Adası İngiliz Kolonisi olarak Birleşik Krallık'a devredildi",
-   "b": "Nanking Antlaşması: Çin Hong Kong Adası’nı İngiltere’ye bıraktı",
-   "d": "Birinci Afyon Savaşı’nı bitiren antlaşmayla Qing imparatoru Hong Kong Adası’nı İngiltere’ye bıraktı. Karşıdaki Kowloon 1860’ta, Yeni Topraklar 1898’de eklenecekti."
+   "b": "Nanking Antlaşması: Qing Hong Kong Adası'nı İngiltere'ye bıraktı, beş limanı açtı",
+   "d": "Birinci Afyon Savaşı'nı bitiren antlaşma Nanking önünde, HMS Cornwallis gemisinde imzalandı. Qing, Hong Kong Adası'nı İngiltere'ye bıraktı; Kanton, Amoy, Fuzhou, Ningbo ve Şanghay limanlarını ticarete açtı, ağır bir savaş tazminatı ödemeyi kabul etti. Kanton'un ticaret tekeli sona erdi ve «eşit olmayan antlaşmalar» dönemi başladı. Karşıdaki Kowloon 1860'ta, Yeni Topraklar 1898'de eklenecekti."
   },
   {
    "kimlik": "m-015356",
@@ -4608,6 +4874,21 @@
    "d": "Kötü hasat ve devletin geç ve yetersiz müdahalesi, Volga havzasında yarım milyona yakın insanın ölümüyle sonuçlanan büyük bir kıtlığa yol açtı; Tolstoy ve birçok zemstvo gönüllüsünün de katıldığı sivil yardım seferberliği, hükümetin yetersizliğini kamuoyunda görünür kılarak 1890'ların radikalleşmesine katkıda bulundu."
   },
   {
+   "kimlik": "m-016494",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1895-04-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_b": "Şimonoseki Antlaşması ile Qing Hanedanı Tayvan'ı ve Penghu'yu Japonya'ya devretti (Zeelandia ve San Salvador kaleleri dahil)",
+   "b": "Şimonoseki Antlaşması: Qing Tayvan'ı, Penghu'yu ve Liaodong'u Japonya'ya bıraktı",
+   "d": "Çin-Japon Savaşı'nı bitiren antlaşmayı Qing adına Li Hongzhang 17 Nisan 1895'te imzaladı. Qing, Kore'nin bağımsızlığını tanıdı; Tayvan'ı, Penghu'yu ve Liaodong yarımadasını Japonya'ya bıraktı, ağır bir tazminat ödemeyi kabul etti. Rusya, Almanya ve Fransa'nın araya girmesiyle Liaodong geri verildi; bu Üçlü Müdahale Japon-Rus husumetinin tohumunu attı. Qing'in yenilgisi Avrupa devletlerinin Çin'de yeni imtiyaz yarışını başlattı. Antlaşma 8 Mayıs'ta yürürlüğe girdi; Taipei, Kaohsiung, Taichung, Yilan, Hualien ve Taitung Japonya'ya geçti."
+  },
+  {
    "kimlik": "m-016514",
    "dosya": "data/kronoloji_dogu_afrika.js",
    "t": "1896-03-01",
@@ -4726,9 +5007,10 @@
     "yer"
    ],
    "dal": [
-    "BATI-0101"
+    "BATI-0101",
+    "DOGU-ASYA-0101"
    ],
-   "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı.",
+   "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı. Kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da aynı gün Cumhuriyet'e geçti.",
    "yer": "Leshou, Nantou (Xin’an)"
   },
   {
@@ -6418,11 +6700,12 @@
     "d"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "DOGU-ASYA-0101"
    ],
    "eski_b": "Mancukuo sona erdi: Pu Yi tahttan çekildi, Sovyet Kızıl Ordusu Hsinking'i (Changchun) aldı ve bölge Çin Cumhuriyeti'ne iade edilecek biçimde Çin'e bağlandı",
    "b": "Mancukuo sona erdi: Pu Yi tahttan çekildi, bölge Çin Cumhuriyeti'ne iade edilecek biçimde Çin'e bağlandı, Sovyet Kızıl Ordusu birkaç gün içinde Hsinking'e (Changchun) girdi",
-   "d": "Mançukuo'nun dağılması 17 Ağustos 1945'te ilan edildi; Pu Yi'nin tahttan çekilmesini kaynaklar 16-18 Ağustos arasında verir (Danıştay başkanı Zang Shiyi 17 Ağustos'ta duyurdu); Kızıl Ordu 20 Ağustos 1945 dolayında Changchun'a girdi. 14 Ağustos 1945 Çin-Sovyet Dostluk ve İttifak Antlaşması bölgeyi Çin'e iade çerçevesini kurdu."
+   "d": "Mançukuo'nun dağılması 17 Ağustos 1945'te ilan edildi; Pu Yi'nin tahttan çekilmesini kaynaklar 16-18 Ağustos arasında verir (Danıştay başkanı Zang Shiyi 17 Ağustos'ta duyurdu); Kızıl Ordu 20 Ağustos 1945 dolayında Changchun'a girdi. 14 Ağustos 1945 Çin-Sovyet Dostluk ve İttifak Antlaşması bölgeyi Çin'e iade çerçevesini kurdu. Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da Çin Cumhuriyeti'ne bırakılan topraklardaydı."
   },
   {
    "kimlik": "m-018496",
@@ -6544,6 +6827,18 @@
    "b": "Kalyani, Haydarâbâd Nizamlığı'ndan Hindistan'a geçti",
    "d": "Haydarâbâd Nizamlığı Hindistan'a katılınca Kalyani de Hindistan toprağı oldu.",
    "yer": "Kalyani · Devagiri (Devletâbâd) · Varangal (Warangal) · Raycur (Raichur)"
+  },
+  {
+   "kimlik": "m-018582",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Mao Zedong 1 Ekim 1949'da Tiananmen'de ÇHC'nin kuruluşunu ilan etti. Çin Cumhuriyeti hükümeti Aralık 1949'da Tayvan'a çekildi; zincirdeki ana kara şehirleri fiilen komünist denetime geçti. Kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; kuzeydoğuda Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da bu günden sonra Halk Cumhuriyeti'nin parçası sayılır."
   },
   {
    "kimlik": "m-018583",
@@ -8729,6 +9024,16 @@
     "AMERIKA-0101"
    ],
    "eski_t": "1607-01-01"
+  },
+  {
+   "kimlik": "m-025521",
+   "dosya": "data/devletler.js",
+   "t": "1616-02-17",
+   "alanlar": [],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1616-01-01"
   },
   {
    "kimlik": "m-025574",
@@ -12507,6 +12812,18 @@
    "d": "İbrâhim Şah amcası Hacı Togay'ı öldürdü; Erzurum yöresindeki Sutaylı hâkimiyeti bununla dağıldı. Bundan sonra Erzurum, Pasinler (Hasankale) ve Aşkale'nin kimde olduğu kaynaklarda açık değildir."
   },
   {
+   "kimlik": "m-600003",
+   "dosya": "data/olaylar_p0057.js",
+   "t": "1356-04-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Zhu Yuanzhang 10 Nisan 1356'da Yuan'ın Jiqing şehrini (Nanking) aldı ve güneydeki rakiplerine karşı üs yaptı. Şehir on iki yıl sonra Ming hanedanının ilk başkenti oldu."
+  },
+  {
    "kimlik": "m-613033",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1349-01-01",
@@ -12881,6 +13198,54 @@
    "d": "Büyük Kuzey Savaşı'nda Riga ve Reval'in düştüğü 1710 yılında Binbaşı Orngeim'ın müfrezesi Ösel adasındaki Arensburg (Kuressaare) kalesini ele geçirdi; ada o tarihten sonra Rusya'da kaldı ve 1721 Nystad Barışı'yla hukuken Rusya'ya bırakıldı."
   },
   {
+   "kimlik": "m-940633",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1644-09-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Zhang Xianzhong’un ordusu Chengdu’ya saldırıp kenti aldı; Ming Cheng prensi Zhu Zhishu, Taiping prensi ve vali Long Wenguang öldü. Ardından kuvvetleri Xuzhou (Yibin) ile Luzhou’yu da ele geçirdi. Kuzeydeki Langzhong ve Mianyang da onun yönetimine girdi."
+  },
+  {
+   "kimlik": "m-940634",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1645-06-08",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Dodo'nun ordusu Nanjing'e vardı; Ming Fu prensi Zhu Yousong ve Ma Shiying Taiping'e kaçtı, Zhao Zhilong ve otuz bir kişi kenti teslim etti. Kuzeyde Haizhou da Qing yönetimine girdi. Ming yanlıları direnişi güneye, önce Fuzhou'ya sonra Kunming'e taşıdı."
+  },
+  {
+   "kimlik": "m-940635",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1680-02-03",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Qing komutanı Zhao Liangdong Long'an'ı geri aldı, Mianzhu'ya ilerledi; Wu Zhou'nun valisi teslim oldu ve Qing ordusu Chengdu'ya girdi. Aynı seferde Wang Jinbao Langzhong'u aldı; Mianyang da Qing'e döndü."
+  },
+  {
+   "kimlik": "m-940637",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1932-03-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "1 Mart 1932'de ilan edilen Mançukuo'da eski imparator Puyi 9 Mart 1932'de Changchun'da Devlet Başkanı (Chief Executive) olarak göreve başladı. Mukden, Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar yeni devletin sınırları içindeydi."
+  },
+  {
    "kimlik": "m-940640",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1650-09-13",
@@ -13046,6 +13411,18 @@
    "d": "Hokand hanlığı Çu vadisinde Pişpek’i ve Narın boyunda başka kaleleri kurup Kırgız boylarından vergi aldı."
   },
   {
+   "kimlik": "m-945302",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1674-04-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Fujian'ın Jingnan prensi Geng Jingzhong, Wu Sangui'nin ayaklanmasına katıldı; genel vali Fan Chengmo'yu hapsetti, eyalet valisi Liu Bingzheng de ona teslim oldu. Geng'in kuvvetleri içerideki Shaowu, Jian'ou ve Pucheng'i de aldı."
+  },
+  {
    "kimlik": "m-946214",
    "dosya": "data/olaylar_ek10.js",
    "t": "1854-12-13",
@@ -13111,6 +13488,18 @@
    "d": "Ankara Savaşı'ndan sonra Osmanlı tehlikesi hafifleyince Theodoros satış bedelini geri ödedi, şövalyelere Salona kontluğunu bıraktı ve 14 Haziran 1404'te Korint ile Kalavrita'yı geri aldı.",
    "gun": "14 Haziran 1404",
    "yer": "Gördüs (Korint), Kalavrita (Kalavryta)"
+  },
+  {
+   "kimlik": "m-949811",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1645-02-14",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Dodo'nun ordusu Xi'an'a ulaştı; Li Zicheng başşehrini bırakıp güneydoğuya, Shangzhou'ya kaçtı. Dashun'un Shaanxi'deki idaresi çöktü, kalan direnişi izleyen haftalarda Ajige temizledi. Qingyang, Pingliang, Tianshui ve Hanzhong da Dashun'dan koptu."
   },
   {
    "kimlik": "m-949819",
@@ -13308,6 +13697,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Argolis kıyısındaki Damala, 13. yüzyıldan beri Ahaya'ya bağlı bir Frank baronluğuydu. Önce De la Roche ailesinin Veligosti-Damala kolu, bu kol 1311'de sönünce Cenevizli Zaccaria ailesi yönetti; Martino Zaccaria burada kendi adına para bastırdı. 14. yüzyılın sonunda baronluk Mora Despotluğu'na geçti. 1391 dolayında düzenlenen bir listede, ayakta kalan eski baronluklar arasında Damala artık yer almaz."
+  },
+  {
+   "kimlik": "m-955005",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1659-07-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Yunnan seferinden dönen Wu Sangui’nin ordusu Mahu ile Xuzhou’ya (Yibin) vardı, komutan Chen Xixian teslim oldu. Du Zixiang ile Chen Jinxian Chengdu’yu teslim etti. Güney Ming’in Siçuan’daki son büyük şehirleri Qing’e geçti. Güneydeki Liangshan (Xichang) yöresi de Qing'e geçti."
   },
   {
    "kimlik": "m-959501",
@@ -16423,6 +16824,1171 @@
     "BIRLESIK16"
    ],
    "yer": "Tenochtitlan (Mexico City), Azcapotzalco"
+  },
+  {
+   "kimlik": "m-991500",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Yizhou Xu Da'ya kapılarını açtı; Ju, Haizhou ve Rizhao da Ming'e bağlandı",
+   "d": "Xu Da, Shandong seferinin ilk durağında Yizhou'yu kuşattı; şehri savunan Wang Xuan kapıları açıp teslim oldu. Komşu Ju, Haizhou ve Rizhao da art arda boyun eğdi. Haizhou, bugünkü Lianyungang'dır.",
+   "yer": "Rizhao"
+  },
+  {
+   "kimlik": "m-991501",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Xu Da Yidu'yu aldı; Linzi ve Jiaozhou Ming'e geçti",
+   "d": "Xu Da, Shandong'un Yuan savunma merkezi Yidu'yu hücumla aldı. Ardından Linzi, Changle, Weizhou ve Jiaozhou'yu da topladı. Jiaozhou'ya bağlı Jimo ve Gaomi ilçeleri bu geçişle birlikte Ming'e girdi.",
+   "yer": "Linzi"
+  },
+  {
+   "kimlik": "m-991502",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Kong Xixue Qufu'da Ming ordusunu karşıladı",
+   "d": "Konfüçyüs'ün 56. kuşaktan torunu Yansheng Dükü Kong Xixue, Qufu kaymakamıyla birlikte Ming generali Zhang Xingzu'nun karargâhına geldi. Yanzhou'nun doğusundaki ilçeler bunun üzerine teslim oldu.",
+   "yer": "Qufu"
+  },
+  {
+   "kimlik": "m-991503",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Jinan savaşmadan Ming'e teslim oldu",
+   "d": "Xu Da Jinan'a varınca Yuan komutanlarından bir bölümü halkı önüne katıp kaçtı, şehirde kalan Dorji Jinba kapıları açtı. Shandong'un merkezi Ming'e geçti.",
+   "yer": "Jinan"
+  },
+  {
+   "kimlik": "m-991504",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hu Tingrui Fujian'ın kuzey kapısı Shaowu'yu aldı",
+   "d": "Güneye inen Ming ordusu Shaowu'ya varınca Yuan generali Li Zongmao 5.460 askeriyle teslim oldu. Fujian'ı elinde tutan Chen Youding'in kara savunması bu şehirden açıldı.",
+   "yer": "Shaowu"
+  },
+  {
+   "kimlik": "m-991505",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Mizhou (Zhucheng) savunucusu Shao Li Xu Da'ya teslim oldu",
+   "d": "Mizhou'nun savunucusu Shao Li, Xu Da'nın ordugâhına gelip şehri bıraktı. Mizhou'nun merkez ilçesi Zhucheng böylece Ming'e geçti.",
+   "yer": "Zhucheng"
+  },
+  {
+   "kimlik": "m-991506",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-01-16",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Dengzhou ve Laizhou Ming'e teslim oldu; Yantai kıyısı el değiştirdi",
+   "d": "Yuan'ın Dengzhou ve Laizhou komutanları ile Fushan ilçesinin yöneticileri harita ve nüfus kayıtlarını Xu Da'ya gönderip teslim oldu. Bugünkü Yantai, Fushan ilçesinin kıyısındadır.",
+   "yer": "Yantai (Chefoo)"
+  },
+  {
+   "kimlik": "m-991507",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-01-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Tang He denizden gelip Fuzhou'yu aldı",
+   "d": "Tang He'nin donanması Ningbo'dan kuzeydoğu rüzgârıyla Min Nehri ağzına indi. Şehirden çıkan Yuan kuvveti bozuldu ve Fuzhou Ming'e geçti. Fuzhou kıyısındaki Matsu adaları da bu geçişle el değiştirdi.",
+   "yer": "Fuzhou"
+  },
+  {
+   "kimlik": "m-991508",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-01-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Laiyang Fu Youde'ye teslim oldu",
+   "d": "Fu Youde'nin birliği Shandong yarımadasındaki Laiyang'a varınca savunucu Shijia Bao ordugâha gelip teslim oldu.",
+   "yer": "Laiyang"
+  },
+  {
+   "kimlik": "m-991509",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-02-09",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming ordusu Jianning'i (Jian'ou) aldı",
+   "d": "Hu Tingmei'nin sıkıştırdığı Jianning'de savunucular gece gizlice teslim oldu. Merkez ilçesi bugünkü Jian'ou olan vilayet Ming'e geçti.",
+   "yer": "Jian'ou"
+  },
+  {
+   "kimlik": "m-991510",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-02-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Tingzhou ve Quanzhou'nun şehirleri Ming'e bağlandı",
+   "d": "Tingzhou'nun Yuan komutanı teslim olunca Zeytun (Quanzhou) ve ona bağlı ilçeler de art arda boyun eğdi. Amoy, Kinmen ve Penghu bu vilayetin parçasıydı. Komşu Zhangzhou'nun da bu günlerde geçtiği kabul edilir.",
+   "yer": "Zeytun (Quanzhou)"
+  },
+  {
+   "kimlik": "m-991511",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-09",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming donanması Chaozhou'ya vardı; He Zhen Guangdong'un mühürlerini gönderdi",
+   "d": "Liao Yongzhong'un donanması Chaozhou'ya yanaştı. Guangdong'u elinde tutan Yuan valisi He Zhen, mühürlerini ve bölgenin kayıtlarını buraya yolladı. Chaozhou ile kıyısındaki bugünkü Swatow Ming'e geçti.",
+   "yer": "Chaozhou"
+  },
+  {
+   "kimlik": "m-991512",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "He Zhen teslim oldu, Kanton ve Guangdong Ming'e geçti",
+   "d": "Liao Yongzhong Kanton'un doğusundaki Dongguan'a vardığında Yuan valisi He Zhen memurlarıyla onu karşıladı. Karadan gelen Lu Zhongheng de Yingde ile Lianzhou'yu alıp Kanton'a ulaştı. Delta kıyısındaki Makao da bu dalgada el değiştirdi.",
+   "yer": "Kanton (Guangzhou)"
+  },
+  {
+   "kimlik": "m-991513",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-05-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Junzhou, Xuzhou ve Chenzhou komutanları teslim oldu; Xinzheng Ming'e geçti",
+   "d": "Orta Henan'daki Junzhou, Xuzhou ve Chenzhou'nun Yuan komutanları Xu Da'ya elçi gönderip boyun eğdi. Xinzheng o dönemde Junzhou'ya bağlıydı.",
+   "yer": "Xinzheng"
+  },
+  {
+   "kimlik": "m-991514",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-05-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Wuzhou savaşmadan Ming'e kapılarını açtı",
+   "d": "Liao Yongzhong ile Zhu Liangzu Guangxi sınırındaki Wuzhou'ya vardı. Yuan darugaçisi Baizhu memurlar ve yaşlılarla birlikte orduyu karşıladı.",
+   "yer": "Wuzhou"
+  },
+  {
+   "kimlik": "m-991515",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-06-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hainan ve Leizhou'nun Yuan komutanları Ming'e bağlandı",
+   "d": "Yuan'ın güney kıyı ve Hainan komutanı Luo Fu elçi gönderip boyun eğdi, adadaki Chen Qianfu onu izledi. Hainan'da Qiongzhou, Danzhou, Wanzhou ve Yazhou, ana karada Leizhou ile Beihai kıyısı Ming'e geçti.",
+   "yer": "Qiongzhou (Haikou)"
+  },
+  {
+   "kimlik": "m-991516",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-07-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Yang Jing ile Zhu Liangzu Jingjiang'ı (Guilin) aldı",
+   "d": "İki koldan kuşatılan Jingjiang düştü; Yuan valisi Yesür Ni esir alındı, yardımcılarından birçoğu intihar etti. Guangxi'nin merkezi bugünkü Guilin'dir.",
+   "yer": "Guilin"
+  },
+  {
+   "kimlik": "m-991517",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-07-14",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Nanning Ming'e teslim edildi",
+   "d": "Liao Yongzhong yaklaşırken Yuan'ın tarım kolonisi komutanı Song Zhen, şehrin savunucularını yakalayıp Nanning'i Ming'e verdi.",
+   "yer": "Nanning"
+  },
+  {
+   "kimlik": "m-991518",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-08-15",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Kuzey seferi başladı: Ming öncüsü Weihui'yi aldı",
+   "d": "Xu Da'nın ordusu Kaifeng'den kuzeye çıktı. Öncü birlik Weihui'yi alınca Yuan komutanı Long Er Zhangde'ye kaçtı. Qi ilçesi (eski Zhaoge) Weihui'ye bağlıydı.",
+   "yer": "Qi İlçesi (Zhaoge)"
+  },
+  {
+   "kimlik": "m-991519",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-08-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Zhangde (Anyang) Xu Da'ya teslim oldu",
+   "d": "Xu Da Zhangde'ye varınca Long Er yine kaçtı, şehirde kalan yöneticiler ordugâha gelip teslim oldu. Şehir bugünkü Anyang'dır.",
+   "yer": "Anyang"
+  },
+  {
+   "kimlik": "m-991520",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-08-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming ordusu Handan'a girdi",
+   "d": "Dadu'ya yürüyen Xu Da'nın ordusu Cizhou'dan sonra Handan'a ulaştı; ertesi gün Guangping'e geçti.",
+   "yer": "Handan"
+  },
+  {
+   "kimlik": "m-991521",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-11-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Chang Yuchun Baoding'i aldı",
+   "d": "Dadu'nun alınmasından sonra güneybatıya dönen Chang Yuchun Baoding'i aldı ve Li Jie'yi şehrin başına bıraktı.",
+   "yer": "Baoding"
+  },
+  {
+   "kimlik": "m-991522",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-11-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Chang Yuchun Zhending'i (Zhengding) aldı",
+   "d": "Yuan komutanı Sun Keyi dağdaki bir kaleye çekilince Zhending Ming'e geçti. Hebei ovasında Yuan'a bağlı büyük şehir kalmadı.",
+   "yer": "Zhengding"
+  },
+  {
+   "kimlik": "m-991523",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-01-17",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Feng Sheng Pingyang'ı (Linfen) aldı",
+   "d": "Luzhou'dan batıya ilerleyen Feng Sheng, Yishi'yi aldıktan bir gün sonra Pingyang'a hücum edip şehri ele geçirdi. Güney Shanxi Ming denetimine girdi.",
+   "yer": "Pingyang (Linfen)"
+  },
+  {
+   "kimlik": "m-991524",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-03-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Chang Yuchun Datong'a girdi",
+   "d": "Chang Yuchun Datong'a varınca Yuan komutanı Zhu Zhen şehri bırakıp kaçtı. Çin'in kuzey sınırındaki bu büyük garnizon Ming'e geçti.",
+   "yer": "Datong"
+  },
+  {
+   "kimlik": "m-991525",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-04-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming ordusu Fengxiang'ı aldı; Li Siqi Lintao'ya kaçtı",
+   "d": "Xi'an'dan batıya dönen Ming ordusu Fengxiang'a yaklaşınca Yuan komutanı Li Siqi Lintao'ya çekildi ve şehir Ming'e geçti.",
+   "yer": "Fengxiang (Baoji)"
+  },
+  {
+   "kimlik": "m-991526",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-05-19",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Lanzhou Ming'e geçti",
+   "d": "Gansu'ya giren Ming kolları Yuan komutanı Li Siqi'yi Lintao'da sıkıştırırken Sarı Irmak geçidindeki Lanzhou da alındı.",
+   "yer": "Lanzhou"
+  },
+  {
+   "kimlik": "m-991527",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-06-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming kuvvetleri Pingliang ve Yan'an'ı aldı",
+   "d": "Xu Da Pingliang'a girerken Zhu Ming'in birliği kuzey Shaanxi'deki Yan'an'ı aldı ve şehrin savunmasını üstlendi. Pingliang da aynı gün Ming'e geçti.",
+   "yer": "Yan'an"
+  },
+  {
+   "kimlik": "m-991528",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1370-01-28",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ningxia Ming vilayeti oldu",
+   "d": "Sarı Irmak kıvrımındaki Ningxia (Yinchuan) Ming idaresine girdi ve 1370'te vilayet yapıldı. Aynı yılın nisanında şehirde Ming askeri bulunuyordu. Kesin gün bilinmiyor.",
+   "gun": "1370",
+   "yer": "Yinchuan (Ningxia)"
+  },
+  {
+   "kimlik": "m-991529",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1372-01-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Guizhou muhafızlığı kuruldu; Guiyang Ming düzenine girdi",
+   "d": "Ming sarayı Sichuan'ın alınmasından sonra bugünkü Guiyang'da Guizhou muhafızlığını kurdu. Bir ay sonra Yuan'ın son valisi Zheng Yanwen ile yerel bey Aicui saraya gelip bağlılık bildirdi ve eski görevlerinde bırakıldı.",
+   "yer": "Guiyang"
+  },
+  {
+   "kimlik": "m-991530",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1372-07-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Feng Sheng Gansu koridorunu açtı; Ganzhou (Zhangye) Ming'e geçti",
+   "d": "Feng Sheng'in ordusu Hexi koridorunda Kuzey Yuan birliklerini yenerek ilerledi. Gansu'daki Yuan komutanı Şangdulü teslim oldu ve Ganzhou (Zhangye) Ming'e geçti. Aynı yıl burada bir muhafızlık kuruldu.",
+   "yer": "Zhangye (Ganzhou)"
+  },
+  {
+   "kimlik": "m-991531",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1373-01-24",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Xining Ming muhafızlığı oldu",
+   "d": "Yuan'ın Xining vali yardımcısı Li Nange'nin bağlanmasından sonra Xining askerî muhafızlığa çevrildi ve başına Li Nange geçti. Doğudaki Nianbo (Leidu) kazası da bu düzene girdi.",
+   "gun": "Ocak 1373",
+   "yer": "Xining"
+  },
+  {
+   "kimlik": "m-991532",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1404-02-12",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming, Dunhuang'da Shazhou muhafızlığını kurdu",
+   "d": "Dunhuang yöresinin Moğol beyleri Kunjilai ile Maizhu halklarıyla birlikte Ming'e bağlandı. Yongle sarayı burada Shazhou muhafızlığını kurup ikisini başına geçirdi; idare beylerin elinde kaldı.",
+   "gun": "1404",
+   "yer": "Dunhuang"
+  },
+  {
+   "kimlik": "m-991533",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1358-01-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming Yuzhen Chongqing'i Yuan'dan aldı",
+   "d": "Kızıl Sarıklılardan Ming Yuzhen gemileriyle Yangzi'den yukarı çıkıp Chongqing'i baskınla aldı. Kısa sürede bütün Sichuan'a yayıldı ve 1362'de burada Xia hanedanını ilan etti.",
+   "yer": "Çongqing (Chongqing)"
+  },
+  {
+   "kimlik": "m-991534",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1358-03-11",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming Yuzhen'in ordusu Chengdu'yu Yuan'dan aldı",
+   "d": "Yuan valileri Jiading'de toplanıp Chongqing'i geri almaya hazırlanırken Ming Yuzhen'in komutanı Wan Sheng hafif birliklerle Chengdu'yu bastı. Jiading'in de düşmesiyle Sichuan'ın öteki şehirleri boyun eğdi. Kesin gün bilinmiyor. Kuzeydeki Langzhong ve Mianyang da bu dalgada el değiştirdi.",
+   "gun": "1358",
+   "yer": "Çengdu (Chengdu)"
+  },
+  {
+   "kimlik": "m-991535",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-09-14",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Dadu düştü; Shanxi, Shaanxi ve Gansu'daki Yuan komutanları direnmeyi sürdürdü",
+   "d": "Yuan sarayı Dadu'yu bırakıp bozkıra çekildiğinde Çin'in kuzeyi ve batısı hâlâ Yuan komutanlarındaydı. Hebei'de Baoding, Zhengding ve Leshou; Shanxi'de Taiyuan, Pingyao, Pingyang (Linfen) ve Datong direniyordu. Shaanxi'de Xi'an, Xianyang, Feiqiu, Fengxiang, Yan'an ve Hanzhong; Gansu'da Qingyang, Pingliang, Tianshui, Lanzhou, Yinchuan, Xining, Leidu, Zhangye ve Dunhuang Yuan'a bağlı kaldı. Güneybatıda Qujing, Anshun, Zunyi, Zhaotong ve Liangshan da Ming'e boyun eğmemişti.",
+   "yer": "Taiyuan"
+  },
+  {
+   "kimlik": "m-991536",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-05-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Xu Da Qinzhou'yu (Tianshui) aldı",
+   "d": "Xu Da'nın öncüleri Gansu'nun kapısı Qinzhou'ya yaklaşınca Yuan komutanı Lü De kaçtı ve peşine düşen süvariler onu yakaladı. Şehir bugünkü Tianshui'dir.",
+   "yer": "Tianshui (Qinzhou)"
+  },
+  {
+   "kimlik": "m-991537",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1370-06-17",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hanzhong savaşmadan Ming'e geçti",
+   "d": "Xu Da'nın iki kolu Qinling geçitlerinden inip Xingyuan'da (Hanzhong) buluştu. Yuan komutanları Liu Sizhong ve Jin Qingxiang orduyu karşılayıp teslim oldu. Sichuan'daki Xia devletinin kuzey kapısı Ming'e geçmişti.",
+   "yer": "Hanzhong"
+  },
+  {
+   "kimlik": "m-991538",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-05-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Fu Youde kuzeyden Sichuan'a girdi, Mianzhou'yu (Mianyang) aldı",
+   "d": "Xia ordusu Yangzi boğazlarını beklerken Fu Youde kuzeydeki dağ yolundan indi. Jiezhou, Wenzhou, Longzhou ve Mianzhou (Mianyang) art arda düştü; Chengdu yolu açıldı.",
+   "gun": "Mayıs 1371",
+   "yer": "Mianyang (Mianzhou)"
+  },
+  {
+   "kimlik": "m-991539",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-09-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Xia'nın son kalesi Baoning (Langzhong) düştü",
+   "d": "Chengdu'nun tesliminden sonra Wu Youren Baoning'de direnmeyi sürdürdü. Zhou Dexing şehri alınca Xia devletinden geriye tutunan yer kalmadı ve bütün Sichuan Ming'e geçti.",
+   "yer": "Langzhong (Baoning)"
+  },
+  {
+   "kimlik": "m-991540",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1372-02-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Bozhou (Zunyi) ve Puding (Anshun) beyleri Ming'e bağlandı",
+   "d": "Bozhou'nun beyi Yang Keng Yuan'dan aldığı altın ve gümüş mühürleri Ming sarayına teslim etti. Aynı günlerde Puding'in kadın yöneticisi Shi'er de saraya geldi. İkisi de yerel beylik haklarını korudu; toprakları bugünkü Zunyi ve Anshun'dur.",
+   "yer": "Zunyi (Bozhou)"
+  },
+  {
+   "kimlik": "m-991541",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1382-01-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming, Wumeng ve Jianchang'da vilayet kurdu",
+   "d": "Yunnan seferi sürerken Ming, kuzeydeki Yi beyliklerini de idare düzenine aldı. Wumeng (Zhaotong) ve Jianchang (Liangshan'da Xichang) 1382'nin ilk ayında vilayet yapıldı; yönetim yerel beylerde kaldı.",
+   "gun": "Ocak 1382",
+   "yer": "Kapsama 301 · Zhaotong (27.5°K 103.9°D)"
+  },
+  {
+   "kimlik": "m-991542",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1639-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Sunid ve Abaga boyları Qing'e katıldı",
+   "d": "Çahar hanı Ligdan'dan kaçıp Halha'ya sığınan Sunid ve Abaga beyleri halklarıyla güneye dönüp Hong Taiji'ye bağlandı. Otlakları bugünkü Şilingol bozkırı ile Erenhot çevresidir; Qing ilerleyen yıllarda beylere prenslik unvanı verdi.",
+   "gun": "1639",
+   "yer": "Kapsama 348 · Şilingol bozkırı (44.0°K 116.1°D)"
+  },
+  {
+   "kimlik": "m-991543",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1644-01-06",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Li Zicheng'in birlikleri Yulin, Ningxia ve Qingyang'ı aldı",
+   "d": "Xi'an'ı alan Li Zicheng kuzeye kol gönderdi. Yulin direndikten sonra düştü; ardından Ningxia (Yinchuan) ile Qingyang alındı, Qingyang'daki Ming prensi esir edildi. Çevredeki Pingliang ve Tianshui de bu dalgada Dashun denetimine girdi.",
+   "yer": "Yinchuan (Ningxia)"
+  },
+  {
+   "kimlik": "m-991544",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1644-04-25",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Pekin düşünce güneydeki Ming şehirleri direnişi sürdürdü",
+   "d": "Li Zicheng Pekin'i alıp Ming imparatoru intihar ettiğinde güneyin büyük bölümü hâlâ Ming memurlarındaydı. Kıyıda Haizhou, Qinling'in güneyinde Hanzhong, Sichuan'da Langzhong ve Mianyang; güneybatıda Zunyi, Anshun, Qujing, Zhaotong ve Liangshan Güney Ming'in parçası oldu.",
+   "yer": "Zunyi (Bozhou)"
+  },
+  {
+   "kimlik": "m-991545",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1644-08-02",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Li Zicheng'in birlikleri Hanzhong'u aldı",
+   "d": "Pekin'den çekilip Xi'an'a dönen Li Zicheng güneye bir kol gönderdi. Hanzhong'daki Ming generali Zhao Guangyuan teslim oldu; Langzhong'a yürüyen birlik ise Zhang Xianzhong karşısında geri döndü.",
+   "gun": "1644",
+   "yer": "Hanzhong"
+  },
+  {
+   "kimlik": "m-991546",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1658-06-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Guiyang'a girdi",
+   "d": "Luo Tuo ve Hong Chengchou komutasındaki Qing ordusu doğudan gelip Guiyang'ı aldı. Batıdaki Anshun da bu seferle Güney Ming'in elinden çıktı; Yunnan yolu açıldı.",
+   "yer": "Guiyang"
+  },
+  {
+   "kimlik": "m-991547",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1658-07-02",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Wu Sangui Zunyi'yi aldı",
+   "d": "Chongqing'den güneye inen Wu Sangui, Li Dingguo'nun komutanı Liu Zhengguo'yu Sanpo geçidinde yenip Zunyi'ye girdi.",
+   "yer": "Zunyi (Bozhou)"
+  },
+  {
+   "kimlik": "m-991548",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1658-12-25",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Qujing'i aldı, Yongli imparatoru batıya kaçtı",
+   "d": "Üç koldan ilerleyen Qing ordusu Yunnan'ın doğu kapısı Qujing'e girdi. Kunming'deki Yongli imparatoru haberi alınca başkenti bırakıp batıya çekildi. Kunming bir ay sonra düştü.",
+   "yer": "Qujing"
+  },
+  {
+   "kimlik": "m-991550",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1676-10-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Pucheng ve Jianning'i (Jian'ou) geri aldı",
+   "d": "Zhejiang'dan ilerleyen Qing ordusu Xianxia geçidini savaşmadan aştı. Pucheng'in ardından Jianning (Jian'ou) düştü; iki hafta içinde Geng Jingzhong barış istedi.",
+   "yer": "Pucheng (Fujian)"
+  },
+  {
+   "kimlik": "m-991551",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1677-01-04",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Shaowu Qing'e döndü",
+   "d": "Geng Jishan'ın bıraktığı Shaowu'yu önce Tayvan'daki Zheng kuvvetleri tuttu. Qing komutanı Muhelin saldırınca şehir teslim oldu.",
+   "gun": "Ocak 1677",
+   "yer": "Shaowu"
+  },
+  {
+   "kimlik": "m-991552",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1680-12-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Guiyang'ı geri aldı, Wu Shifan kaçtı",
+   "d": "Zhangtai'nin ordusu Pingyue'yi geçip Guiyang'a girdi. Wu Sangui'nin torunu Wu Shifan gece Yunnan'a kaçtı; Anshun ve komşu vilayetler de Qing'e döndü.",
+   "yer": "Guiyang"
+  },
+  {
+   "kimlik": "m-991553",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1681-03-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Laita'nın ordusu Qujing'e girdi",
+   "d": "Guangxi'den gelen Laita, Huangcaoba'da isyancıları yendikten sonra Qujing'e ulaştı. Kunming'e giden doğu yolu Qing'in eline geçti.",
+   "yer": "Qujing"
+  },
+  {
+   "kimlik": "m-991554",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1681-06-16",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Zunyi Qing'e döndü",
+   "d": "Zhou Bushi Zunyi'yi aldı, Wu Zhou'nun memuru Jin Shijun teslim oldu. Çevredeki Renhuai, Tongzi ve Suiyang da geri alındı.",
+   "yer": "Zunyi (Bozhou)"
+  },
+  {
+   "kimlik": "m-991555",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1681-08-27",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Zhao Liangdong Jianchang'ı (Xichang) geri aldı",
+   "d": "Zhao Liangdong'un komutanı Li Fangshu, Hu Guozhu'yu yenip Liangshan'ın merkezi Jianchang'a (Xichang) girdi. Ordu buradan Yunnan'a yürüdü.",
+   "yer": "Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)"
+  },
+  {
+   "kimlik": "m-991556",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1388-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming, Liaodong'da Fushun ve Kaiyuan garnizonlarını kurdu",
+   "d": "Ming, Liaodong'un iç kesimini asker yerleşimleriyle tuttu. Fushun'da bin kişilik bir garnizon kuruldu, Sanwan muhafızlığı ise Kaiyuan'a taşındı. Beş yıl sonra aralarındaki Tieling muhafızlığı bugünkü yerine geldi.",
+   "gun": "1388",
+   "yer": "Kaiyuan"
+  },
+  {
+   "kimlik": "m-991557",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1393-05-11",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Tieling muhafızlığı bugünkü yerine taşındı",
+   "d": "Ming, daha doğuda kurduğu Tieling muhafızlığını Kaiyuan ile Mukden arasındaki bugünkü yerine aldı. Şehir 1619'a dek Ming'in Jurçen sınırındaki dayanaklarından biri oldu.",
+   "gun": "Mayıs 1393",
+   "yer": "Tieling"
+  },
+  {
+   "kimlik": "m-991558",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1662-02-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Dartsedo (Kangding) beyi Qing'e bağlandı",
+   "d": "Ming'den unvan almış olan Mingzheng beyi, Kangxi'nin ilk yıllarında topraklarıyla Qing'e bağlandı. Merkezi Dartsedo (Kangding), Sichuan ile Tibet arasındaki çay ticaretinin kapısıydı.",
+   "gun": "1662 dolayları",
+   "yer": "Kangding (Dartsedo)"
+  },
+  {
+   "kimlik": "m-991559",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1718-01-31",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Litang beyi Qing'e bağlandı",
+   "d": "Cungarlar Lhasa'yı tutarken Qing ordusu Sichuan'dan batıya ilerledi. Yol üstündeki Litang'ın beyi Jiangbai Qing'e bağlandı ve unvan aldı; iki yıl sonra ordu buradan geçip Lhasa'ya girdi.",
+   "gun": "1718",
+   "yer": "Kapsama 357 · Litang çevresi"
+  },
+  {
+   "kimlik": "m-991560",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1755-06-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Turfan beyi Qing'e teslim oldu",
+   "d": "Qing orduları Cungarya'ya ilerlerken Turfan beyi Manggalik teslim oldu. İli'nin düşmesine dört hafta vardı.",
+   "yer": "Turfan"
+  },
+  {
+   "kimlik": "m-991561",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1755-06-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Amursana İli'nin alındığını bildirdi; Gulca Qing'e geçti",
+   "d": "Dawaçi Tekes yönüne kaçınca Amursana'nın öncülük ettiği Qing ordusu savaşmadan İli'ye girdi. Gulca, Almalık, Manas ve Cungarya havzası Qing'e geçti. Aynı yılın sonbaharında Amursana ayaklanacak, savaş 1757'ye dek sürecekti.",
+   "yer": "Gulca (Yining)"
+  },
+  {
+   "kimlik": "m-991562",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1382-04-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Lan Yu ve Mu Ying Dali'yi aldı",
+   "d": "Kunming'in düşmesinden üç ay sonra Lan Yu ile Mu Ying, Erhai gölü kıyısındaki Dali'ye yürüdü. Bir kol gece Cangshan dağını aşıp savunmanın arkasına indi, Mu Ying nehri atla geçti ve kale düştü; son Duan hükümdarı Duan Shi esir alındı. Kuzeydeki Lijiang da aynı günlerde Ming'e geçti.",
+   "yer": "Dali"
+  },
+  {
+   "kimlik": "m-991563",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1365-02-06",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Shaozhou (Şaoguan) savaşmadan Ming'e geçti",
+   "d": "Chang Yuchun güneye, Nan'an'a inince Nanling dağlarının ötesindeki şehirlere teslim çağrısı gönderdi. Shaozhou'yu (Şaoguan) savunan Zhang Bingyi askerini ve erzağını teslim etti, şehrin başında bırakıldı. Ming'in Guangdong'a açılan kapısı üç yıl önceden ele geçmişti.",
+   "yer": "Şaoguan"
+  },
+  {
+   "kimlik": "m-991564",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1365-02-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hu Shen Pucheng'i aldı",
+   "d": "Fujian'ın Yuan yöneticisi Chen Youding, Ming elindeki Chuzhou'ya saldırdı. Hu Shen onu püskürtüp dağ geçidinin ötesine kadar izledi ve Pucheng'i aldı. Ming, Fujian'ın kuzey kapısına üç yıl önceden yerleşmiş oldu.",
+   "yer": "Pucheng (Fujian)"
+  },
+  {
+   "kimlik": "m-991565",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Zhengzhou'nun Yuan komutanı teslim oldu",
+   "d": "Luoyang'ın düşmesinden üç gün sonra Zhengzhou ve Xingyang'ı tutan Yuan komutanı Chu Liang, Xu Da'ya elçi gönderip boyun eğdi. Kaifeng ile Luoyang arasındaki yol bütünüyle Ming'in eline geçti.",
+   "yer": "Zhengzhou"
+  },
+  {
+   "kimlik": "m-991566",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1674-03-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Sichuan Wu Sangui'ye katıldı",
+   "d": "General Wu Zhimao Sichuan'da ayaklandı; vali Luo Sen ile eyalet komutanı Zheng Jiaolin de ona uydu. Çengdu (Chengdu), Çongqing (Chongqing), Yibin, Luzhou, Langzhong, Mianyang ve Liangshan Qing'den koptu. Tarih, haberin Pekin'de kayda geçtiği gündür.",
+   "yer": "Çengdu (Chengdu)"
+  },
+  {
+   "kimlik": "m-991567",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1659-03-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming ordusu Dali'de yenildi, Yongli Birmanya sınırına kaçtı",
+   "d": "Kunming'in düşmesinden altı hafta sonra Qing ordusu batı Yunnan'daki Dali'de Ming kuvvetlerini bozdu. Yongli imparatoru ertesi gün Tengyue'ye, oradan Birmanya'ya kaçtı. Lijiang ve Jingdong beyleri batı seferinden sonra Qing'e boyun eğdi; teslim günleri bilinmediği için harita onları bu günde gösterir.",
+   "yer": "Dali"
   }
  ],
  "kunyeler": [
@@ -17190,6 +18756,15 @@
    "kalan": "m-008572"
   },
   {
+   "kimlik": "m-008532",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1356-04-10",
+   "b": "Zhu Yuanzhang Nanjing'i ele geçirdi",
+   "kalan": "m-600003"
+  },
+  {
    "kimlik": "m-008618",
    "dal": [
     "BIRLESIK16"
@@ -17349,6 +18924,15 @@
    "t": "1423-02-09",
    "b": "II. Mehmed Bey, Antalya'yı kuşatırken top güllesiyle öldü",
    "kalan": "m-009392"
+  },
+  {
+   "kimlik": "m-009429",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1427-01-01",
+   "b": "Ming, Vietnam'dan çekildi — Lê hanedanı kuruldu",
+   "kalan": "m-009437"
   },
   {
    "kimlik": "m-009693",
@@ -17576,6 +19160,15 @@
    "kalan": "m-012142"
   },
   {
+   "kimlik": "m-012461",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1645-06-08",
+   "b": "Nanjing düştü — Güney Ming direnişi güneye çekildi",
+   "kalan": "m-940634"
+  },
+  {
    "kimlik": "m-012567",
    "dal": [
     "BIRLESIK16"
@@ -17592,6 +19185,15 @@
    "t": "1678-08-10",
    "b": "Nijmegen Barışı — Fransa–Hollanda Savaşı sona erdi",
    "kalan": "m-012780"
+  },
+  {
+   "kimlik": "m-012939",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1689-09-06",
+   "b": "Nerçinsk Antlaşması — Rusya ile sınır çizildi",
+   "kalan": "m-012938"
   },
   {
    "kimlik": "m-013044",
@@ -17646,6 +19248,15 @@
    "t": "1757-06-23",
    "b": "Plassey Muharebesi: Bengal Nevabı Siraceddevle, Doğu Hindistan Şirketi'ne yenildi; Bengal (Nadia, Paharpur dahil) Şirket denetimine girdi",
    "kalan": "m-013690"
+  },
+  {
+   "kimlik": "m-013704",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1759-08-23",
+   "b": "Doğu Türkistan (Altışehir) fethi tamamlandı",
+   "kalan": "m-013709"
   },
   {
    "kimlik": "m-013725",
@@ -17756,6 +19367,15 @@
    "kalan": "m-015203"
   },
   {
+   "kimlik": "m-015353",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1842-08-29",
+   "b": "Nanking Antlaşması imzalandı",
+   "kalan": "m-015354"
+  },
+  {
    "kimlik": "m-015699",
    "dal": [
     "BIRLESIK16"
@@ -17783,6 +19403,15 @@
    "kalan": "m-015857"
   },
   {
+   "kimlik": "m-015967",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1871-01-01",
+   "b": "İli Krizi — Rusya bölgeyi işgal etti",
+   "kalan": "m-015969"
+  },
+  {
    "kimlik": "m-016312",
    "dal": [
     "BIRLESIK16"
@@ -17801,6 +19430,24 @@
    "kalan": "m-028539"
   },
   {
+   "kimlik": "m-016493",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1895-04-17",
+   "b": "Şimonoseki Antlaşması imzalandı",
+   "kalan": "m-016494"
+  },
+  {
+   "kimlik": "m-016496",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1895-04-17",
+   "b": "Şimonoseki Antlaşması imzalandı — Tayvan Japonya'ya geçti",
+   "kalan": "m-016494"
+  },
+  {
    "kimlik": "m-016512",
    "dal": [
     "BIRLESIK16"
@@ -17808,6 +19455,15 @@
    "t": "1896-03-01",
    "b": "Adwa Savaşı yenilgisi",
    "kalan": "m-016514"
+  },
+  {
+   "kimlik": "m-016558",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1898-07-01",
+   "b": "Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı",
+   "kalan": "m-016559"
   },
   {
    "kimlik": "m-016984",
@@ -18670,6 +20326,15 @@
    "t": "1405-01-01",
    "b": "Tuaregler tarafından Aïr Dağları'nda Agadez Sultanlığı kuruldu.",
    "kalan": "m-009165"
+  },
+  {
+   "kimlik": "m-024329",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1405-01-01",
+   "b": "Amiral Zheng He'nin büyük deniz seferleri başladı (1433'e dek)",
+   "kalan": "m-009178"
   },
   {
    "kimlik": "m-024334",
@@ -19849,6 +21514,15 @@
    "kalan": "m-012294"
   },
   {
+   "kimlik": "m-025625",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1636-05-15",
+   "b": "Hong Taiji, hanedan adını \"Qing\" olarak ilan etti",
+   "kalan": "m-012357"
+  },
+  {
    "kimlik": "m-025631",
    "dal": [
     "BIRLESIK16"
@@ -19865,6 +21539,24 @@
    "t": "1640-03-13",
    "b": "Hollandalılar Galle Kalesi'ni Portekiz'den aldı",
    "kalan": "m-025643"
+  },
+  {
+   "kimlik": "m-025679",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1644-04-25",
+   "b": "Li Zicheng'in köylü ordusu Pekin'i aldı, son imparator intihar etti (Güney Ming 1662'ye dek direndi)",
+   "kalan": "m-012451"
+  },
+  {
+   "kimlik": "m-025680",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1644-06-06",
+   "b": "Pekin'i alarak Çin'e hâkim oldu",
+   "kalan": "m-012453"
   },
   {
    "kimlik": "m-025689",
@@ -19939,6 +21631,24 @@
    "kalan": "m-012600"
   },
   {
+   "kimlik": "m-025788",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1662-01-01",
+   "b": "Yongli teslim alınıp idam edildi, Ming direnişi anakarada bitti",
+   "kalan": "m-012639"
+  },
+  {
+   "kimlik": "m-025789",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1662-02-01",
+   "b": "Hollandalılar Zeelandia Kalesi'ni teslim etti, ada krallığın merkezi oldu",
+   "kalan": "m-012645"
+  },
+  {
    "kimlik": "m-025823",
    "dal": [
     "BIRLESIK16"
@@ -19957,6 +21667,15 @@
    "kalan": "m-025836"
   },
   {
+   "kimlik": "m-025847",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1673-12-28",
+   "b": "Wu Sangui, Qing'e karşı ayaklanmasını ilan etti",
+   "kalan": "m-012756"
+  },
+  {
    "kimlik": "m-025883",
    "dal": [
     "BIRLESIK16"
@@ -19964,6 +21683,24 @@
    "t": "1681-01-01",
    "b": "Tibet-Ladakh-Moğol savaşı başladı, krallık Bâbürlü yardımıyla ayakta kaldı",
    "kalan": "m-012791"
+  },
+  {
+   "kimlik": "m-025885",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1681-12-07",
+   "b": "Qing orduları son direnişi kırdı, isyan tamamen bastırıldı",
+   "kalan": "m-012813"
+  },
+  {
+   "kimlik": "m-025897",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1683-10-19",
+   "b": "Penghu yenilgisinin ardından krallık Qing'e teslim oldu",
+   "kalan": "m-012826"
   },
   {
    "kimlik": "m-025900",
@@ -20009,6 +21746,15 @@
    "t": "1691-01-01",
    "b": "Berrâk'ın oğlu Muhammed, ölümüne (1691) kadar Necid'e akınlarını sürdürdü",
    "kalan": "m-012963"
+  },
+  {
+   "kimlik": "m-025928",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1691-05-30",
+   "b": "Kangxi Dolon Nor'da Halha yedi hoşununu Qing'in 49 bayrağıyla aynı düzene aldı: han, vang, beyle, taiji unvanları ve zasaklar verildi; Tüşetü Han ve Çeçen Han unvanları korundu",
+   "kalan": "m-012970"
   },
   {
    "kimlik": "m-025936",
@@ -20990,6 +22736,15 @@
    "kalan": "m-016534"
   },
   {
+   "kimlik": "m-028555",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1898-07-01",
+   "b": "Weihaiwei Kira Sözleşmesi imzalandı: Liugong Adası, körfez adaları ve kıyıda on millik şerit Britanya'ya kiralandı.",
+   "kalan": "m-016559"
+  },
+  {
    "kimlik": "m-028577",
    "dal": [
     "AFRIKA2-0101"
@@ -21053,6 +22808,15 @@
    "kalan": "m-016810"
   },
   {
+   "kimlik": "m-028809",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1911-10-10",
+   "b": "Wuchang ayaklanması: Qing hanedanına karşı devrim başladı",
+   "kalan": "m-016809"
+  },
+  {
    "kimlik": "m-028836",
    "dal": [
     "BIRLESIK16"
@@ -21069,6 +22833,15 @@
    "t": "1915-05-23",
    "b": "İtilaf Devletleri safında I. Dünya Savaşı'na girdi",
    "kalan": "m-017062"
+  },
+  {
+   "kimlik": "m-028917",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1916-06-06",
+   "b": "Yuan Shikai'nin ölümü: savaş ağaları dönemi başladı",
+   "kalan": "m-017134"
   },
   {
    "kimlik": "m-029004",

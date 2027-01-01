@@ -413,7 +413,7 @@ KRONOLOJI_BOSLUK1219_E	0268-01-01	Cezîme el-Ebraş Tedmür Kraliçesi Zenobia t
 KRONOLOJI_CIN	1402-07-13	Jingnan seferi bitti — Zhu Di Nanjing'e girdi	açıldı, okundu): 建文四年六月 «乙丑…至金川門，穀王橞、李景隆等開門納王，都城遂陷» → 乙丑 = Jülyen 1402-07-13
 KRONOLOJI_CIN	1402-07-17	Zhu Di Yongle unvanıyla tahta çıktı	açıldı, okundu): 建文四年六月 «己巳…詣奉天殿即皇帝位» → 己巳 = Jülyen 1402-07-17
 KRONOLOJI_CIN	1521-05-27	Jiajing İmparatoru tahta çıktı	açıldı, okundu): Zhengde 16. yıl 3. ay «丙寅，武宗崩»
-KRONOLOJI_CIN	1673-12-01	Üç Senyörlük İsyanı (San Fan) başladı	19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı
+KRONOLOJI_CIN	1616-02-17	Nurhaci "Sonraki Jin"i (Qing'in öncülü) ilan etti	01.01.2027 okundu): «天命元年丙辰春正月壬申朔，上卽位，建元天命，定國號曰金»
 KRONOLOJI_CIN	1799-02-07	Qianlong (Taishang Huang) öldü; Jiaqing fiilen tek başına yönetime geçti	açıldı, okundu): «四年正月壬戌崩，壽八十有九»
 KRONOLOJI_CIN	1799-02-07	Qianlong (Taishang Huang) öldü; Jiaqing fiilen tek başına yönetime geçti	j.16 «Renzong 1» (okundu): «春正月壬戌，太上皇帝崩，上始親政» → 壬戌 = Gregoryen 1799-02-07 (JDN)
 KRONOLOJI_CIN	1799-02-12	Heshen yolsuzlukla suçlanıp tutuklandı	açıldı, okundu): «丁卯，大學士和珅有罪，及尚書福長安俱下獄鞫訊» → 丁卯 = Gregoryen 1799-02-12 (JDN)
@@ -424,21 +424,11 @@ KRONOLOJI_CIN	1898-03-06	Almanya Jiaozhou Körfezi'ni (Qingdao) 99 yıllığına
 KRONOLOJI_CIN	1898-03-27	Rusya, Port Arthur (Lüshun) ve Dalian Körfezi'ni 25 yıllığına kiraladı	açıldı, okundu): «一八九八年三月二十七日，光緒二十四年三月初六日»
 KRONOLOJI_CIN	1898-03-27	Rusya, Port Arthur (Lüshun) ve Dalian Körfezi'ni 25 yıllığına kiraladı	1. madde «旅順口、大連灣暨附近水面»
 KRONOLOJI_CIN	1898-03-27	Rusya, Port Arthur (Lüshun) ve Dalian Körfezi'ni 25 yıllığına kiraladı	3. madde «定二十五年為限» (Gregoryen 1898-03-27
-KRONOLOJI_CIN	1898-07-01	Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı	açıldı, okundu): «光緒二十四年五月十三日，即西曆1898年7月1日»
-KRONOLOJI_CIN	1898-07-01	Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı	kira süresi «租期應按照俄國駐守旅順之期相同»
 KRONOLOJI_CIN	1900-06-20	Alman elçisi von Ketteler öldürüldü; Pekin'de elçilik mahallesi kuşatması başladı	açıldı, okundu): 光緒二十六年五月 «甲子，拳匪戕德使克林德於崇文門內» → 甲子 = Gregoryen 1900-06-20 (JDN)
-KRONOLOJI_CIN_MING_1115B	1369-01-09	Xu Da Taiyuan'ı aldı; Kuokuo Temür Gansu'ya kaçtı, Shanxi Ming denetimine girdi	WebFetch aracıyla okundu)
-KRONOLOJI_CIN_MING_1115B	1369-04-12	Xu Da Fengyuan'a (Xi'an) ulaştı, Yuan komutanı Zhang Sidao kaçtı	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1369-07-20	Chang Yuchun Kaiping'i (Shangdu) aldı, Yuan imparatoru kuzeye kaçtı	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1369-07-20	Chang Yuchun Kaiping'i (Shangdu) aldı, Yuan imparatoru kuzeye kaçtı	koordinat: Shangdu kalıntıları (standart coğrafî değer)
-KRONOLOJI_CIN_MING_1115B	1369-09-22	Xu Da Qingyang'ı aldı, Zhang Liangchen idam edildi, Shaanxi'nin geri kalanı Ming'e geçti	WebFetch aracıyla okundu)
-KRONOLOJI_CIN_MING_1115B	1369-09-22	Xu Da Qingyang'ı aldı, Zhang Liangchen idam edildi, Shaanxi'nin geri kalanı Ming'e geçti	koordinat: Qingyang (standart coğrafî değer)
 KRONOLOJI_CIN_MING_1115B	1370-05-23	Yuan imparatoru Toghon Temür Yingchang'da öldü, oğlu Ayushiridara geçti	WebFetch aracıyla okundu)
-KRONOLOJI_CIN_MING_1115B	1371-08-08	Tang He Chongqing'e vardı, Xia hükümdarı Ming Sheng teslim oldu	WebFetch aracıyla okundu)
-KRONOLOJI_CIN_MING_1115B	1371-08-21	Fu Youde Chengdu'yu aldı, Sichuan Ming denetimine girdi	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1381-09-18	Fu Youde Yunnan seferinin komutanı atandı; Lan Yu ve Mu Ying yardımcı komutan	WebFetch aracıyla okundu)
-KRONOLOJI_CIN_MING_1115B	1382-01-02	Fu Youde Baishi Nehri'nde Yuan ordusunu bozdu, Qujing'i aldı	WebFetch aracıyla okundu)
-KRONOLOJI_CIN_MING_1115B	1382-01-02	Fu Youde Baishi Nehri'nde Yuan ordusunu bozdu, Qujing'i aldı	koordinat: Qujing (standart coğrafî değer)
 KRONOLOJI_CIN_MING_1115B	1382-01-16	Qujing, Zhongqing (Kunming), Chengjiang ve Wuding Ming'e teslim oldu; Ming shi «Yunnan pasifize edildi» der	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1382-01-16	Qujing, Zhongqing (Kunming), Chengjiang ve Wuding Ming'e teslim oldu; Ming shi «Yunnan pasifize edildi» der	aynı yöntemle okundu)
 KRONOLOJI_CIN_MING_1115B	1399-08-06	Yan Prensi Zhu Di Beiping'de ayaklandı (Jingnan Seferi başladı)	WebFetch aracıyla okundu)
@@ -456,11 +446,6 @@ KRONOLOJI_CIN_MING_1115B	1592-04-19	Ningxia'da emekli komutan Bo Bai isyan edip 
 KRONOLOJI_CIN_MING_1115B	1592-04-19	Ningxia'da emekli komutan Bo Bai isyan edip şehri ele geçirdi	koordinat: Yinchuan/Ningxia (standart coğrafî değer)
 KRONOLOJI_CIN_MING_1115B	1598-12-14	Japonlar Ulsan'ı terk etti, Ming kuvvetleri iki koldan ilerledi	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1598-12-14	Japonlar Ulsan'ı terk etti, Ming kuvvetleri iki koldan ilerledi	koordinat: Ulsan (standart coğrafî değer)
-KRONOLOJI_CIN_MING_1115B	1618-05-09	Nurhaci Fushun'u aldı	WebFetch aracıyla okundu)
-KRONOLOJI_CIN_MING_1115B	1618-05-09	Nurhaci Fushun'u aldı	koordinat: Fushun (standart coğrafî değer)
-KRONOLOJI_CIN_MING_1115B	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	WebFetch aracıyla okundu)
-KRONOLOJI_CIN_MING_1115B	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	koordinat: Kaiyuan (Liaoning
-KRONOLOJI_CIN_MING_1115B	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	standart coğrafî değer)
 KRONOLOJI_CIN_MING_1115B	1620-08-18	Wanli İmparatoru öldü	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1626-02-19	Mançu ordusu Ningyuan'ı kuşattı; Man Gui ve Yuan Chonghuan savundu	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1626-02-19	Mançu ordusu Ningyuan'ı kuşattı; Man Gui ve Yuan Chonghuan savundu	koordinat: Ningyuan/Xingcheng (yaklaşık standart coğrafî değer)
@@ -3512,13 +3497,13 @@ KRONOLOJI_SINIR_ASYA_ZINCIR_1024	0977-01-01	Po-ni (Brunei) krallığı Song sara
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1135-01-19	Myocheong Seogyeong'de (Pyongyang) ayaklandı: Pyongyang Goryeo'dan koptu, Daewi isyan devleti başladı	«國號大爲，建元天開»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1407-06-16	Hồ Quý Ly ve oğlu yakalandı, Hồ hanedanı sona erdi: Hanoi (Đông Quan) Ming'in Giao Chỉ (Jiaozhi) idaresine geçti	«六月癸未：以安南平，詔天下。置交阯布政司»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1407-06-16	Hồ Quý Ly ve oğlu yakalandı, Hồ hanedanı sona erdi: Hanoi (Đông Quan) Ming'in Giao Chỉ (Jiaozhi) idaresine geçti	juan 321
-KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1427-11-12	Wang Tong Giao Chỉ'yi terk etti ve Lê Lợi ile antlaşma yaptı: Hanoi (Đông Quan) Ming idaresinden çıktı	juan 321: «通已棄交阯，由陸路還廣西»
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1427-11-12	Ming Vietnam'dan çekildi: Wang Tong, Lê Lợi ile anlaşıp Hanoi'yi bıraktı	juan 321: «通已棄交阯，由陸路還廣西»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1507-05-01	Zünnûn Argun'un ölümüyle Timurlu Kandehar valiliği sona erdi: Kandehar (Şehr-i Köhne) Argun idaresine geçti	«Argunlular»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1507-05-01	Zünnûn Argun'un ölümüyle Timurlu Kandehar valiliği sona erdi: Kandehar (Şehr-i Köhne) Argun idaresine geçti	«Kandehar»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1507-05-01	Zünnûn Argun'un ölümüyle Timurlu Kandehar valiliği sona erdi: Kandehar (Şehr-i Köhne) Argun idaresine geçti	hassasiyet: gun
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1522-09-06	Bâbür Kandehar'ı zaptetti: Kandehar (Şehr-i Köhne) Argunlular'dan Bâbürlüler'e geçti, Şah Şücâ' Bakkar'a çekildi	«Argunlular»: «Bâbürlüler 1522’de Kandehar’ı zaptedince»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1647-01-02	Zhang Xianzhong Xichong’da Qing ordusunca öldürüldü, Daxi devleti çöktü	12. ay: «展兵長驅至成都… 展復成都»
-KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1842-08-29	Nanking Antlaşması: Çin Hong Kong Adası’nı İngiltere’ye bıraktı	metin: Japonya Dışişleri Bakanlığı Antlaşmalar Dairesi neşri, s. 1-5 (worldjpn.net/documents/texts/pw/18420829.T1E.html)
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1842-08-29	Nanking Antlaşması: Qing Hong Kong Adası'nı İngiltere'ye bıraktı, beş limanı açtı	metin: Japonya Dışişleri Bakanlığı Antlaşmalar Dairesi neşri, s. 1-5 (worldjpn.net/documents/texts/pw/18420829.T1E.html)
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1896-07-01	Federe Malay Devletleri kuruldu: Perak, Selangor, Negeri Sembilan ve Pahang tek federal idareye bağlandı (başkent Kuala Lumpur)	ehm.my/about/history-of-malaysia
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1917-11-27	Hokand'da Türkistan (Hokand) Muhtariyeti ilan edildi: Hokand Sovyet Rusya'dan ayrıldı	«Hokand» md.: «Hokand özerk devletinin başşehri idi»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1918-01-31	Bolşevik kuvvetleri Türkistan (Hokand) Muhtariyeti'ni dağıttı: Hokand Sovyet Rusya'ya geçti	«Hokand» md. (Şubat 1918 saldırısı)
@@ -3794,6 +3779,109 @@ KRONOLOJI_SINIR_BURGUND_SEPTIMANIA	0750-08-05	Narbonne: Emevî Hilâfeti sona er
 KRONOLOJI_SINIR_BURGUND_SEPTIMANIA	0843-08-10	Narbonne: Verdun Antlaşması, Frank bütünlüğü sona erdi; sonrası haritada boş	künye frank (t 0843-08-10
 KRONOLOJI_SINIR_CIN_1115B	1898-07-01	Weihaiwei Kira Sözleşmesi imzalandı: Weihaiwei kıyı şeridi ve Liugong Adası Britanya'ya kiralandı	«所租之地系劉公島並在威海灣之群島及威海全灣沿岸以內之十英里地方»
 KRONOLOJI_SINIR_CIN_1115B	1930-10-01	Weihaiwei Çin'e iade edildi (kira sona erdi)	«the territory shall be restored in full sovereignty to China on the 1st October next»
+KRONOLOJI_SINIR_CIN_MS317	1367-12-03	Yizhou Xu Da'ya kapılarını açtı; Ju, Haizhou ve Rizhao da Ming'e bağlandı	01.01.2027 okundu): «甲申，乃開西門…宣命出降»
+KRONOLOJI_SINIR_CIN_MS317	1367-12-20	Xu Da Yidu'yu aldı; Linzi ve Jiaozhou Ming'e geçti	01.01.2027 okundu): «大將軍徐達師克益都…遂徇下壽光、臨淄、昌樂、高苑等縣，及濰膠、博興等州»
+KRONOLOJI_SINIR_CIN_MS317	1367-12-26	Kong Xixue Qufu'da Ming ordusunu karşıladı	01.01.2027 okundu): «孔希學，聞大軍至，率曲阜縣尹孔希章…迎見興祖於軍門…兗州以東州縣皆來降»
+KRONOLOJI_SINIR_CIN_MS317	1367-12-28	Jinan savaşmadan Ming'e teslim oldu	01.01.2027 okundu): «大將軍徐達至濟南…平章達朵兒只進巴等，以城降»
+KRONOLOJI_SINIR_CIN_MS317	1367-12-28	Hu Tingrui Fujian'ın kuzey kapısı Shaowu'yu aldı	01.01.2027 okundu): «征南將軍胡廷瑞至邵武，元將軍李宗茂以城降»
+KRONOLOJI_SINIR_CIN_MS317	1367-12-30	Mizhou (Zhucheng) savunucusu Shao Li Xu Da'ya teslim oldu	01.01.2027 okundu): «密州守將邵禮，詣徐達降»
+KRONOLOJI_SINIR_CIN_MS317	1368-01-16	Dengzhou ve Laizhou Ming'e teslim oldu; Yantai kıyısı el değiştirdi	01.01.2027 okundu): «元登州守將董卓…萊州守將安然遣李榮及福山等縣官，各奉圖、籍來降»
+KRONOLOJI_SINIR_CIN_MS317	1368-01-18	Tang He denizden gelip Fuzhou'yu aldı	01.01.2027 okundu): «庚午，征南將軍湯和率師克福州»
+KRONOLOJI_SINIR_CIN_MS317	1368-01-24	Laiyang Fu Youde'ye teslim oldu	01.01.2027 okundu): «參政傅友德兵至萊陽，世家寶詣軍門降»
+KRONOLOJI_SINIR_CIN_MS317	1368-02-09	Ming ordusu Jianning'i (Jian'ou) aldı	01.01.2027 okundu): «壬辰，克建寧。時征南將軍胡廷美督兵攻建寧益急»
+KRONOLOJI_SINIR_CIN_MS317	1368-02-20	Tingzhou ve Quanzhou'nun şehirleri Ming'e bağlandı	01.01.2027 okundu): «元汀州路守將陳國珍納款，泉州郡縣相繼降附»
+KRONOLOJI_SINIR_CIN_MS317	1368-04-09	Ming donanması Chaozhou'ya vardı; He Zhen Guangdong'un mühürlerini gönderdi	01.01.2027 okundu): «征南將軍廖永忠舟師至潮州，何真遣其都事劉克佐詣軍門，上其印章并所部圖籍»
+KRONOLOJI_SINIR_CIN_MS317	1368-04-18	He Zhen teslim oldu, Kanton ve Guangdong Ming'e geçti	01.01.2027 okundu): «征南將軍廖永忠至廣州之東莞縣，何真率官屬迎見»
+KRONOLOJI_SINIR_CIN_MS317	1368-04-18	He Zhen teslim oldu, Kanton ve Guangdong Ming'e geçti	01.01.2027 okundu): «辛丑…廖永忠師至廣州，元守臣何真降，廣東平»
+KRONOLOJI_SINIR_CIN_MS317	1368-05-07	Junzhou, Xuzhou ve Chenzhou komutanları teslim oldu; Xinzheng Ming'e geçti	01.01.2027 okundu): «元福昌守帥知院張興、鈞州守將哈剌魯、守許州右丞謝孚、陳州知院楊崇各遣人詣大將軍送款»
+KRONOLOJI_SINIR_CIN_MS317	1368-05-26	Wuzhou savaşmadan Ming'e kapılarını açtı	01.01.2027 okundu): «兵至梧州境，元達魯花赤拜住率官吏父老迎降»
+KRONOLOJI_SINIR_CIN_MS317	1368-06-20	Hainan ve Leizhou'nun Yuan komutanları Ming'e bağlandı	01.01.2027 okundu): «元海南、海北道元帥羅福等遣使來降，海南分府元帥陳乾富亦相繼歸附»
+KRONOLOJI_SINIR_CIN_MS317	1368-06-20	Hainan ve Leizhou'nun Yuan komutanları Ming'e bağlandı	01.01.2027 okundu): «六月…甲辰，海南、海北諸道降»
+KRONOLOJI_SINIR_CIN_MS317	1368-07-08	Yang Jing ile Zhu Liangzu Jingjiang'ı (Guilin) aldı	01.01.2027 okundu): «平章楊璟、參政朱亮祖等合兵攻靖江，克之，執元平章也兒吉尼»
+KRONOLOJI_SINIR_CIN_MS317	1368-07-08	Yang Jing ile Zhu Liangzu Jingjiang'ı (Guilin) aldı	01.01.2027 okundu): «壬戌，楊璟、朱亮祖克靖江»
+KRONOLOJI_SINIR_CIN_MS317	1368-07-14	Nanning Ming'e teslim edildi	01.01.2027 okundu): «征南將軍廖永忠進師至南寧，元上浪屯田千戶宋真執其守將平章咬住…遣使詣降»
+KRONOLOJI_SINIR_CIN_MS317	1368-08-15	Kuzey seferi başladı: Ming öncüsü Weihui'yi aldı	01.01.2027 okundu): «遣右丞薛顯、參政傅友德等取衛輝，元守將平章龍二棄城走彰德»
+KRONOLOJI_SINIR_CIN_MS317	1368-08-18	Zhangde (Anyang) Xu Da'ya teslim oldu	01.01.2027 okundu): «大將軍徐達師至彰德，元平章龍二復出走，同知陳某等詣軍門降»
+KRONOLOJI_SINIR_CIN_MS317	1368-08-21	Ming ordusu Handan'a girdi	01.01.2027 okundu): «明日，達師至邯鄲，元守將遁去» (1368-08-20 kaydının ertesi günü)
+KRONOLOJI_SINIR_CIN_MS317	1368-11-08	Chang Yuchun Baoding'i aldı	01.01.2027 okundu): «乙丑，遇春等下保定府，留指揮李傑守之»
+KRONOLOJI_SINIR_CIN_MS317	1368-11-12	Chang Yuchun Zhending'i (Zhengding) aldı	01.01.2027 okundu): «己巳，副將軍常遇春克真定，元平章孫克義遁入三門寨»
+KRONOLOJI_SINIR_CIN_MS317	1369-01-17	Feng Sheng Pingyang'ı (Linfen) aldı	01.01.2027 okundu): «至猗氏擒故元右丞賈成明日進攻平陽克之»
+KRONOLOJI_SINIR_CIN_MS317	1369-03-03	Chang Yuchun Datong'a girdi	01.01.2027 okundu): «副將軍常遇春率師至大同，故元守將竹貞等棄城走»
+KRONOLOJI_SINIR_CIN_MS317	1369-04-18	Ming ordusu Fengxiang'ı aldı; Li Siqi Lintao'ya kaçtı	01.01.2027 okundu): «副将军常遇春等师至凤翔李思齐惧率所部十余万西奔临洮遇春勒兵入城»
+KRONOLOJI_SINIR_CIN_MS317	1369-05-19	Lanzhou Ming'e geçti	01.01.2027 okundu): «都督副使顾时等兵克兰州以指挥韩温守之»
+KRONOLOJI_SINIR_CIN_MS317	1369-06-08	Ming kuvvetleri Pingliang ve Yan'an'ı aldı	01.01.2027 okundu): «丁酉，大将军徐达师出萧关，遂下平凉…指挥朱明克延安，遂以明守之»
+KRONOLOJI_SINIR_CIN_MS317	1370-01-28	Ningxia Ming vilayeti oldu	01.01.2027 okundu): «寧夏衛元寧夏府路，屬甘肅行省。洪武三年爲府»
+KRONOLOJI_SINIR_CIN_MS317	1370-01-28	Ningxia Ming vilayeti oldu	01.01.2027 okundu): «常寧夏軍士白金一萬三千七百餘兩» (1370-04-19: Ming askeri o tarihte Ningxia'dadır)
+KRONOLOJI_SINIR_CIN_MS317	1372-01-23	Guizhou muhafızlığı kuruldu; Guiyang Ming düzenine girdi	01.01.2027 okundu): «置永宁、贵州二卫»
+KRONOLOJI_SINIR_CIN_MS317	1372-01-23	Guizhou muhafızlığı kuruldu; Guiyang Ming düzenine girdi	01.01.2027 okundu): «故元贵州宣慰使郑彦文及土官宣慰司霭翠…来朝»
+KRONOLOJI_SINIR_CIN_MS317	1372-07-03	Feng Sheng Gansu koridorunu açtı; Ganzhou (Zhangye) Ming'e geçti	01.01.2027 okundu): «戊寅，征西将军冯胜…率师至甘肃，故元将上都驴降»
+KRONOLOJI_SINIR_CIN_MS317	1372-07-03	Feng Sheng Gansu koridorunu açtı; Ganzhou (Zhangye) Ming'e geçti	01.01.2027 okundu): «治甘州路。洪武五年十一月置甘肅衛»
+KRONOLOJI_SINIR_CIN_MS317	1373-01-24	Xining Ming muhafızlığı oldu	01.01.2027 okundu): «乃改西寧州為衛，以喃哥為指揮»
+KRONOLOJI_SINIR_CIN_MS317	1404-02-12	Ming, Dunhuang'da Shazhou muhafızlığını kurdu	01.01.2027 okundu): «元為沙州路…永樂二年，酋長困即來、買住率眾來歸。命置沙州衛，授二人指揮使»
+KRONOLOJI_SINIR_CIN_MS317	1369-01-09	Xu Da Taiyuan'ı aldı; Kuokuo Temür Gansu'ya kaçtı, Shanxi Ming denetimine girdi	WebFetch aracıyla okundu)
+KRONOLOJI_SINIR_CIN_MS317	1369-04-12	Xu Da Fengyuan'a (Xi'an) ulaştı, Yuan komutanı Zhang Sidao kaçtı	WebFetch aracıyla okundu)
+KRONOLOJI_SINIR_CIN_MS317	1369-09-22	Xu Da Qingyang'ı aldı, Zhang Liangchen idam edildi, Shaanxi'nin geri kalanı Ming'e geçti	WebFetch aracıyla okundu)
+KRONOLOJI_SINIR_CIN_MS317	1369-09-22	Xu Da Qingyang'ı aldı, Zhang Liangchen idam edildi, Shaanxi'nin geri kalanı Ming'e geçti	koordinat: Qingyang (standart coğrafî değer)
+KRONOLOJI_SINIR_CIN_MS317	1371-08-03	Tang He Chongqing'e vardı, Xia hükümdarı Ming Sheng teslim oldu	01.01.2027 okundu): «癸卯，湯和至重慶，明昇降»
+KRONOLOJI_SINIR_CIN_MS317	1371-08-03	Tang He Chongqing'e vardı, Xia hükümdarı Ming Sheng teslim oldu	01.01.2027 okundu): «癸卯，中山侯汤和至重庆会德庆侯廖永忠»
+KRONOLOJI_SINIR_CIN_MS317	1371-08-21	Fu Youde Chengdu'yu aldı, Sichuan Ming denetimine girdi	WebFetch aracıyla okundu)
+KRONOLOJI_SINIR_CIN_MS317	1358-01-26	Ming Yuzhen Chongqing'i Yuan'dan aldı	01.01.2027 okundu): «襲重慶，走完者都，執哈麻禿獻壽輝…至正十七年也»
+KRONOLOJI_SINIR_CIN_MS317	1358-01-26	Ming Yuzhen Chongqing'i Yuan'dan aldı	01.01.2027 okundu)
+KRONOLOJI_SINIR_CIN_MS317	1358-03-11	Ming Yuzhen'in ordusu Chengdu'yu Yuan'dan aldı	01.01.2027 okundu): «勝攻嘉定，半年不下。玉珍帥眾圍之，遣勝以輕兵襲陷成都»
+KRONOLOJI_SINIR_CIN_MS317	1358-03-11	Ming Yuzhen'in ordusu Chengdu'yu Yuan'dan aldı	01.01.2027 okundu): «戊戌春二月完者都复自果州率兵至嘉定…自是蜀中郡县相继下玉珍尽有川蜀之地»
+KRONOLOJI_SINIR_CIN_MS317	1368-09-14	Dadu düştü; Shanxi, Shaanxi ve Gansu'daki Yuan komutanları direnmeyi sürdürdü	01.01.2027 okundu): «擴廓乃北出雁門…思齊以臨洮降。思道走寧夏»
+KRONOLOJI_SINIR_CIN_MS317	1368-09-14	Dadu düştü; Shanxi, Shaanxi ve Gansu'daki Yuan komutanları direnmeyi sürdürdü	01.01.2027 okundu): «庚午，徐達入元都»
+KRONOLOJI_SINIR_CIN_MS317	1382-01-02	Fu Youde Baishi Nehri'nde Yuan ordusunu bozdu, Qujing'i aldı	WebFetch aracıyla okundu)
+KRONOLOJI_SINIR_CIN_MS317	1382-01-02	Fu Youde Baishi Nehri'nde Yuan ordusunu bozdu, Qujing'i aldı	koordinat: Qujing (standart coğrafî değer)
+KRONOLOJI_SINIR_CIN_MS317	1618-05-09	Nurhaci Fushun'u aldı	WebFetch aracıyla okundu)
+KRONOLOJI_SINIR_CIN_MS317	1618-05-09	Nurhaci Fushun'u aldı	koordinat: Fushun (standart coğrafî değer)
+KRONOLOJI_SINIR_CIN_MS317	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	WebFetch aracıyla okundu)
+KRONOLOJI_SINIR_CIN_MS317	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	koordinat: Kaiyuan (Liaoning
+KRONOLOJI_SINIR_CIN_MS317	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	standart coğrafî değer)
+KRONOLOJI_SINIR_CIN_MS317	1369-05-12	Xu Da Qinzhou'yu (Tianshui) aldı	01.01.2027 okundu): «大将军徐达师至秦州马跑泉元守将吕德张义等遁去»
+KRONOLOJI_SINIR_CIN_MS317	1370-06-17	Hanzhong savaşmadan Ming'e geçti	01.01.2027 okundu): «合兵攻興元。興元守將劉思中、知院金慶祥迎降»
+KRONOLOJI_SINIR_CIN_MS317	1371-05-18	Fu Youde kuzeyden Sichuan'a girdi, Mianzhou'yu (Mianyang) aldı	01.01.2027 okundu): «夏四月丙戌，傅友德克階州，文、隆、綿三州相繼下»
+KRONOLOJI_SINIR_CIN_MS317	1371-09-29	Xia'nın son kalesi Baoning (Langzhong) düştü	01.01.2027 okundu): «江夏侯周德兴等克保宁…惟吴友仁尚据保宁»
+KRONOLOJI_SINIR_CIN_MS317	1372-02-21	Bozhou (Zunyi) ve Puding (Anshun) beyleri Ming'e bağlandı	01.01.2027 okundu): «播州宣慰使杨铿…来朝，贡方物…普定府女总管适尔及其弟阿瓮等来朝»
+KRONOLOJI_SINIR_CIN_MS317	1382-01-15	Ming, Wumeng ve Jianchang'da vilayet kurdu	01.01.2027 okundu): «烏蒙軍民府元烏蒙路…洪武十五年正月爲府»
+KRONOLOJI_SINIR_CIN_MS317	1382-01-15	Ming, Wumeng ve Jianchang'da vilayet kurdu	01.01.2027 okundu): «元建昌路…洪武十五年正月爲府»
+KRONOLOJI_SINIR_CIN_MS317	1639-01-01	Sunid ve Abaga boyları Qing'e katıldı	01.01.2027 okundu): «冬，騰機思、叟塞各率屬自喀爾喀來歸»
+KRONOLOJI_SINIR_CIN_MS317	1639-01-01	Sunid ve Abaga boyları Qing'e katıldı	01.01.2027 okundu): «崇德四年，額齊格諾顏多爾濟自喀爾喀來歸»
+KRONOLOJI_SINIR_CIN_MS317	1644-01-06	Li Zicheng'in birlikleri Yulin, Ningxia ve Qingyang'ı aldı	01.01.2027 okundu): «丁巳，李自成陷榆林…寧夏、慶陽相繼陷»
+KRONOLOJI_SINIR_CIN_MS317	1644-04-25	Pekin düşünce güneydeki Ming şehirleri direnişi sürdürdü	01.01.2027 okundu): «自成歸西安，復遣賊陷漢中，降總兵趙光遠»
+KRONOLOJI_SINIR_CIN_MS317	1644-08-02	Li Zicheng'in birlikleri Hanzhong'u aldı	01.01.2027 okundu): «自成歸西安，復遣賊陷漢中，降總兵趙光遠，進略保寧»
+KRONOLOJI_SINIR_CIN_MS317	1658-06-28	Qing ordusu Guiyang'a girdi	01.01.2027 okundu): «甲子，官軍復沅靖，進取貴陽、平越、鎮遠等府»
+KRONOLOJI_SINIR_CIN_MS317	1658-06-28	Qing ordusu Guiyang'a girdi	01.01.2027 okundu): «兩軍會貴陽，進忠遁去»
+KRONOLOJI_SINIR_CIN_MS317	1658-07-02	Wu Sangui Zunyi'yi aldı	01.01.2027 okundu): «六月戊辰，吳三桂等敗李定國將劉正國於三坡，克遵義»
+KRONOLOJI_SINIR_CIN_MS317	1658-12-25	Qing ordusu Qujing'i aldı, Yongli imparatoru batıya kaçtı	01.01.2027 okundu): «When the Manchus occupied Ch‘ü-ching, Yunnan (December 25, 1658), Chu fled westward»
+KRONOLOJI_SINIR_CIN_MS317	1676-10-07	Qing ordusu Pucheng ve Jianning'i (Jian'ou) geri aldı	01.01.2027 okundu): «進攻仙霞關，賊將金應虎迎降，復浦城，連下建寧»
+KRONOLOJI_SINIR_CIN_MS317	1677-01-04	Shaowu Qing'e döndü	01.01.2027 okundu): «耿繼善棄邵武，海寇據之。副都統穆赫林擊之，賊將彭世勛以城降»
+KRONOLOJI_SINIR_CIN_MS317	1680-12-29	Qing ordusu Guiyang'ı geri aldı, Wu Shifan kaçtı	01.01.2027 okundu): «甲子，貝子彰泰進復平越，遂入貴陽。逆渠吳世璠及吳應麒等夜遁。安順、石阡、都勻三府皆下»
+KRONOLOJI_SINIR_CIN_MS317	1681-03-29	Laita'nın ordusu Qujing'e girdi	01.01.2027 okundu): «大破賊於黃草壩，復安籠，入曲靖»
+KRONOLOJI_SINIR_CIN_MS317	1681-06-16	Zunyi Qing'e döndü	01.01.2027 okundu): «五月癸丑朔，提督周卜世取遵義，降偽官金仕俊等»
+KRONOLOJI_SINIR_CIN_MS317	1681-08-27	Zhao Liangdong Jianchang'ı (Xichang) geri aldı	01.01.2027 okundu): «趙良棟遣總兵李芳述擊敗胡國柱，復建昌，入雲南»
+KRONOLOJI_SINIR_CIN_MS317	1388-01-01	Ming, Liaodong'da Fushun ve Kaiyuan garnizonlarını kurdu	01.01.2027 okundu): «撫順千戶所»
+KRONOLOJI_SINIR_CIN_MS317	1388-01-01	Ming, Liaodong'da Fushun ve Kaiyuan garnizonlarını kurdu	01.01.2027 okundu): «二十一年，府罷，徙衛於開元城»
+KRONOLOJI_SINIR_CIN_MS317	1393-05-11	Tieling muhafızlığı bugünkü yerine taşındı	01.01.2027 okundu): «二十六年四月遷於古嚚州之地，即今治也»
+KRONOLOJI_SINIR_CIN_MS317	1662-02-18	Dartsedo (Kangding) beyi Qing'e bağlandı	01.01.2027 okundu): «康熙初，明宣慰司以地歸附»
+KRONOLOJI_SINIR_CIN_MS317	1718-01-31	Litang beyi Qing'e bağlandı	01.01.2027 okundu): «里塘宣撫司，其先番目江擺，康熙五十七年，歸附，授職»
+KRONOLOJI_SINIR_CIN_MS317	1755-06-01	Turfan beyi Qing'e teslim oldu	01.01.2027 okundu): «乙丑，吐魯番伯克莽噶里克來降»
+KRONOLOJI_SINIR_CIN_MS317	1755-06-28	Amursana İli'nin alındığını bildirdi; Gulca Qing'e geçti	01.01.2027 okundu): «己丑，達瓦齊遁特克斯…壬辰，阿睦爾撒納奏克定伊犁»
+KRONOLOJI_SINIR_CIN_MS317	1382-04-07	Lan Yu ve Mu Ying Dali'yi aldı	01.01.2027 okundu): «閏月癸卯，藍玉、沐英克大理，分兵徇鶴慶、麗江、金齒，俱下»
+KRONOLOJI_SINIR_CIN_MS317	1382-04-07	Lan Yu ve Mu Ying Dali'yi aldı	01.01.2027 okundu): «繞出點蒼山後，攀木援崖而上»
+KRONOLOJI_SINIR_CIN_MS317	1365-02-06	Shaozhou (Şaoguan) savaşmadan Ming'e geçti	01.01.2027 okundu): «韶州守將同僉張秉彛…各籍其兵、糧來降»
+KRONOLOJI_SINIR_CIN_MS317	1365-02-06	Shaozhou (Şaoguan) savaşmadan Ming'e geçti	01.01.2027 okundu): «遂趨南安，招諭嶺南諸路，下韶州、南雄»
+KRONOLOJI_SINIR_CIN_MS317	1365-02-21	Hu Shen Pucheng'i aldı	01.01.2027 okundu): «二月己丑朔…深擊敗其眾，遂下浦城»
+KRONOLOJI_SINIR_CIN_MS317	1365-02-21	Hu Shen Pucheng'i aldı	01.01.2027 okundu): «二月己丑，福建行省平章陳友定侵處州，參軍胡深擊敗之，遂下浦城»
+KRONOLOJI_SINIR_CIN_MS317	1368-04-28	Zhengzhou'nun Yuan komutanı teslim oldu	01.01.2027 okundu): «辛亥，元鄭州、榮陽百尺川寨守將參政楚諒遣照磨尹敬祖等，詣大將軍送款»
+KRONOLOJI_SINIR_CIN_MS317	1674-03-01	Sichuan Wu Sangui'ye katıldı	01.01.2027 okundu): «己丑…總兵吳之茂以四川叛，巡撫羅森、提督鄭蛟麟降之»
+KRONOLOJI_SINIR_CIN_MS317	1674-03-01	Sichuan Wu Sangui'ye katıldı	01.01.2027 okundu): «提督鄭蛟麟，總兵譚弘、吳之茂反四川»
+KRONOLOJI_SINIR_CIN_MS317	1659-03-07	Ming ordusu Dali'de yenildi, Yongli Birmanya sınırına kaçtı	01.01.2027 okundu): «After the Ming troops were defeated at Tali, Yunnan (March 7), Chu Yu-lang fled the next day to T‘e
+KRONOLOJI_SINIR_CIN_MS317	1659-03-07	Ming ordusu Dali'de yenildi, Yongli Birmanya sınırına kaçtı	01.01.2027 okundu): «取騰越，追至南甸，乃振旅自永昌、大理、姚安還…及景東、蒙化、麗江、東川、鎮雄諸土司，先後來降»
+KRONOLOJI_SINIR_CIN_MS317	1659-01-25	Wu Sangui Yunnan'ı Qing adına aldı — Güney Ming'in son toprağı elden gitti	01.01.2027 okundu)
+KRONOLOJI_SINIR_CIN_MS317	1659-01-25	Wu Sangui Yunnan'ı Qing adına aldı — Güney Ming'in son toprağı elden gitti	01.01.2027 okundu): «庚子，多尼克雲南，以捷聞»
+KRONOLOJI_SINIR_CIN_MS317	1673-12-28	Üç Vasal İsyanı başladı: Wu Sangui Kunming'de ayaklandı	01.01.2027 okundu): «吳三桂反，殺雲南巡撫朱國治，貴州提督李本深、巡撫曹申吉俱降賊，總督甘文焜死之»
+KRONOLOJI_SINIR_CIN_MS317	1673-12-28	Üç Vasal İsyanı başladı: Wu Sangui Kunming'de ayaklandı	01.01.2027 okundu): «遣馬寶將兵前驅向貴陽，李本深謀應之»
 KRONOLOJI_SINIR_CIN_SANGUO	0025-11-05	Zhu Wei Luoyang'ı teslim etti: şehir Gengshi'den Doğu Han'a geçti	«冬十月癸丑，車駕入洛陽，幸南宮却非殿，遂定都焉。»
 KRONOLOJI_SINIR_CIN_SANGUO	0220-11-25	Han imparatorunun feragat fermanı: Fuzhou yöresi Sun Quan'ın Jiangdong rejimine kaldı	tarihçe kaydında okundu) — 「冬十月乙卯，皇帝遜位，魏王丕稱天子」
 KRONOLOJI_SINIR_CIN_SANGUO	0329-04-14	Liu Yao'nun oğulları Chang'an'ı bırakıp Shanggui'ye kaçtı: Chang'an Han-Zhao'dan çıktı	tarihçe kaydında okundu): 咸和四年 2. ay 壬寅 「劉曜太子毗…奔於上邽，關中大亂」
@@ -4124,9 +4212,8 @@ KRONOLOJI_SINIR_DOGU_500_1281	1213-12-30	Moğol İmparatorluğu (bölünmemiş) 
 KRONOLOJI_SINIR_DOGU_500_1281	1260-05-05	Yuan Hanedanı (Moğol Çin) egemenliğine geçti — Leshou	açıldı, okundu): «中統元年 春三月戊辰朔，車駕至開平…辛卯，帝即皇帝位»
 KRONOLOJI_SINIR_DOGU_500_1281	1260-05-05	Yuan Hanedanı (Moğol Çin) egemenliğine geçti — Leshou	açıldı, okundu): «河間路… 唐瀛州。宋河間府。元至元二年，置河間路總管府。»
 KRONOLOJI_SINIR_DOGU_500_1281	1260-05-05	Yuan Hanedanı (Moğol Çin) egemenliğine geçti — Leshou	açıldı, okundu): «獻府南。元獻州。洪武初，省州治樂壽縣入焉。» (Yuan’da Xian zhou, Hejian lu)
-KRONOLOJI_SINIR_DOGU_500_1281	1368-09-14	Ming Hanedanı egemenliğine geçti — Leshou	açıldı, okundu): «八月己巳，以應天為南京，開封為北京。庚午，徐達入元都»
-KRONOLOJI_SINIR_DOGU_500_1281	1368-09-14	Ming Hanedanı egemenliğine geçti — Leshou	açıldı, okundu): «遂入元都。別下保定、河間、真定。»
-KRONOLOJI_SINIR_DOGU_500_1281	1368-09-14	Ming Hanedanı egemenliğine geçti — Leshou	«獻 … 洪武初，省州治樂壽縣入焉。八年四月降爲縣。» | BEYANLI YAKLAŞIKLIK: Hejian’ın düşüşünün günü yok (Dadu’dan sonra, Hongwu 1/10’da fu kurul
+KRONOLOJI_SINIR_DOGU_500_1281	1368-11-11	Ming, Hejian'a muhafız atadı; Leshou Ming'e geçti	01.01.2027 okundu): «大將軍徐達遣廣武衛鎮撫劉聚守河間，尋兼領府事»
+KRONOLOJI_SINIR_DOGU_500_1281	1368-11-11	Ming, Hejian'a muhafız atadı; Leshou Ming'e geçti	01.01.2027 okundu): «遂入元都。別下保定、河間、真定»
 KRONOLOJI_SINIR_DOGU_500_1281	1644-04-25	Ming Hanedanı egemenliği sona erdi; yerin sahibi belirsiz — Leshou	açıldı, okundu): «五月戊子朔…己丑，大軍抵燕京…睿親王多爾袞入居武英殿。» (1644-06-06 Gregoryen) arasında Hejian/Leshou’nun fiilî sahibi (Li Zichen
 KRONOLOJI_SINIR_DOGU_500_1281	1644-06-06	Qing Hanedanı (Mançu) egemenliğine geçti — Leshou	açıldı, okundu): «己丑，大軍抵燕京，故明文武諸臣士庶郊迎五里外。睿親王多爾袞入居武英殿。»
 KRONOLOJI_SINIR_DOGU_500_1281	1644-06-06	Qing Hanedanı (Mançu) egemenliğine geçti — Leshou	«八月丙辰朔…戊辰，免景州、河間、阜城、青縣本年額賦。» (Hejian Shunzhi 1/8’de Qing idaresinde) | BEYANLI YAKLAŞIKLIK: Hejian’ın Qing’e geçiş günü 
@@ -4636,7 +4723,7 @@ KRONOLOJI_SINIR_NOKTA2	1607-07-01	IV. Henri'nin fermanıyla Foix Kontluğu dahil
 KRONOLOJI_SINIR_NOKTA2	1782-04-06	Chaophraya Chakri Siyam tahtına çıktı (I. Rama): Thonburi devrilip Chakri hanedanı kuruldu; Lan Na/Lamphun üzerindeki Siyam üstünlüğü Chakri hanedanına geçti	6 Nisan günü okunan metinde yok
 KRONOLOJI_SINIR_NOKTA2	1867-01-16	Megrelya (Odişi) Prensliği'ne Rusya son verdi, Prens I. Niko Dadiani tahttan çekilip Zugdidi ve Megrelya doğrudan Rusya'ya katıldı	çevrimiçi aktarım https://vostlit.narod.ru/Texts/Dokumenty/Gruz/XIX/1860-1880/Ukaz_04_01_1867/text.htm
 KRONOLOJI_SINIR_NOKTA2	1868-01-03	Meiji Restorasyonu: Edo bakufu'nun yerine imparatorluk yönetimi ilan edildi	kotobank '戊辰戦争' (https://kotobank.jp/word/戊辰戦争-133002): Kaitei Shinpan Sekai Daihyakka Jiten
-KRONOLOJI_SINIR_NOKTA2	1895-04-17	Şimonoseki Antlaşması ile Qing Hanedanı Tayvan'ı ve Penghu'yu Japonya'ya devretti (Zeelandia ve San Salvador kaleleri dahil)	açıldı, okundu)
+KRONOLOJI_SINIR_NOKTA2	1895-04-17	Şimonoseki Antlaşması: Qing Tayvan'ı, Penghu'yu ve Liaodong'u Japonya'ya bıraktı	açıldı, okundu)
 KRONOLOJI_SINIR_NOKTA2	1896-01-20	İngilizler Kumasi'ye girip Asante Kralı Prempeh I'i teslim aldı; Asante fiilen İngiliz denetimine girdi	«John and Albert Owusu Ansa were among those arrested by Maxwell at Kumasi on 20 January»
 KRONOLOJI_SINIR_NOKTA2	1896-01-20	İngilizler Kumasi'ye girip Asante Kralı Prempeh I'i teslim aldı; Asante fiilen İngiliz denetimine girdi	aynı bölüm: «Asante was not annexed in 1896, though a British Resident remained in Kumasi»
 KRONOLOJI_SINIR_NOKTA2	1896-01-20	İngilizler Kumasi'ye girip Asante Kralı Prempeh I'i teslim aldı; Asante fiilen İngiliz denetimine girdi	ilhak 26 Eylül 1901 tarihli Ashanti Order in Council (London Gazette 27360, s. 6382)
