@@ -917,13 +917,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Cumhuriyet, iki yüz yıllık İspanya bağlılığına rağmen savaşta taraf tutmayıp tarafsızlığını ilan etti ve limanını her iki tarafa da kapattı. Karar ticareti korudu ama Cenova'yı büyük güçlerin gözünde önemsizleştirdi. Tarafsızlık, güçlü olanın değil güçsüzün siyasetidir ve korunma garantisi getirmez — 1746 işgali bunu gösterecekti.",
   kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Graziani, Histoire de Gênes; Kirk, Genoa and the Sea; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
-{ kimlik:"m-013202","toprak":true,  taraflar:["cenova"], t:"1713-08-20",
-  b:"Finale Ligure'nin satın alınması — cumhuriyetin son toprak kazancı",
-  tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
-  etiket:["toprak-kazanc","finans","diplomasi","konu-askeri","konu-diplomasi","konu-ekonomi"],
-  yer_id:"Cenova",
-  d:"Cenova, Ligurya kıyısındaki İspanyol markiliği Finale'yi İmparator VI. Karl'dan büyük bir meblağ ödeyerek satın aldı ve kıyı hattındaki son boşluğu kapattı. Toprağın savaşla değil parayla alınması, cumhuriyetin geç dönemdeki karakterini özetler. Bu, Cenova'nın tarihindeki son toprak kazancıdır; bundan sonra yalnız kaybedecektir.",
-  kaynak:"Enciclopedia Italiana «FINALE LIGURE», https://www.treccani.it/enciclopedia/finale-ligure_(Enciclopedia-Italiana)/ · Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 20 Ağustos 1713 (satın alma) [atlas günü 1713-01-02 idi, kaynağa göre 1713-08-20 yapıldı]" },
 
 { kimlik:"m-013645","toprak":false,  taraflar:["cenova"], t:"1751-01-02",
   b:"Accademia Ligustica'nın kurulması — sanat eğitiminin kurumsallaşması",
@@ -1045,13 +1038,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Comacchio tuzlalarının işletilmesi yüzünden Venedik, Papa IV. Sixtus'la birleşip Ferrara'ya savaş açtı; şehir kuşatıldı, kırsalı yakıldı. Dük Ercole I ölümcül hastalanırken karısı Eleonora d'Aragona savunmayı yönetti. Bir tuz anlaşmazlığının bütün İtalya'yı savaşa sokması, yarımadanın denge sisteminin ne kadar kırılgan olduğunu gösterir.",
   kaynak:"Enciclopedia dei Papi «SISTO IV» (G. Lombardi, 2000), https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: Nisan 1482 (savaş başladı; Venedik+Roma Ferrara'ya karşı) [yalnız yıl ve ay teyitli; gün teyitsiz] · 30.12.2026: Enc. dei Papi «Sisto IV» arandı, gün bulunamadı · M. Mallett, «Venezia e la politica italiana: 1454-1530», Storia di Venezia (Treccani), https://www.treccani.it/enciclopedia/venezia-e-la-politica-italiana-1454-1530_(Storia-di-Venezia)/: «Il 1° maggio 1482 si scatenò su Ferrara l'attacco concertato di due armate» (okundu 31.12.2026) · DBI «Ercole I d'Este»: papanın Ferrara'yı Venedik'e önermesi ve Sanseverino'nun saldırısı, Mayıs 1482" },
 
-{ kimlik:"m-010148","toprak":true,  taraflar:["ferrara"], t:"1484-08-07",
-  b:"Bagnolo Barışı — Polesine'nin Venedik'e bırakılması",
-  tur:"antlasma", onem:5, dunya:2, kapsam:"dis",
-  etiket:["diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"Ferrara",
-  d:"Savaşı bitiren barışla Este devleti, Po'nun kuzeyindeki verimli Polesine bölgesini Venedik'e bıraktı. Toprak kaybı devletin tahıl üretim kapasitesini kalıcı olarak düşürdü. Ferrara bundan sonra genişlemeyi bırakıp bataklık kurutmaya ve kültürel prestije yatırım yapacaktır.",
-  kaynak:"Treccani DBI ERCOLE I d'Este; Enciclopedia Italiana BAGNOLO MELLA (https://www.treccani.it/enciclopedia/ercole-i-d-este-duca-di-ferrara-modena-e-reggio_(Dizionario-Biografico)/) — «Ercole d'Este dovette sacrificare il Polesine, cedendone il pieno possesso ai Veneziani; 'nella pace conclusa a Bagnolo il 7 agosto'» (KASA SALI kuyruğu L2-22; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV kapsamıyor; dayanak: Dean, Land and Power in Late Medieval Ferrara" },
 
 { kimlik:"m-010231","toprak":false,  taraflar:["ferrara"], t:"1492-09-02",
   b:"Addizione Erculea — Avrupa'nın ilk modern şehir genişletme planı",
@@ -1222,13 +1208,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Dükün önce desteklediği sonra ihanet ettiği liberal komplo bastırıldı; elebaşı Ciro Menotti tutuklanıp asıldı. Avusturya birlikleri düzeni yeniden kurdu. Menotti, İtalyan birleşme hareketinin ilk şehitlerinden sayıldı ve Garibaldi oğluna onun adını verdi.",
   kaynak:"Dizionario Biografico degli Italiani «MENOTTI, Ciro» (vol. 73, 2009), https://www.treccani.it/enciclopedia/ciro-menotti_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: Ayaklanma 3 Şubat 1831 akşamı başladı (Dük sabah birkaç komplocuyu tutuklatmıştı); Dük 5 Şubat'ta kaçtı; 9 Şubat'ta hükümetin düştüğü ilan edildi; Menotti 26 Mayıs 1831'de Modena kalesinde asıldı; madde ayaklanmanın başladığı günü tarihler [atlas günü 1831-02-04 idi, kaynağa göre 1831-02-03 yapıldı]" },
 
-{ taraflar: ["modena"], kimlik:"m-015669","toprak":true,  t:"1859-06-11",
-  b:"Son dükün kaçışı — Este devletinin sonu",
-  tur:"son", onem:5, dunya:2, kapsam:"ic",
-  etiket:["son","birlesme","konu-siyasi"],
-  yer_id:"Modena",
-  d:"II. Bağımsızlık Savaşı'nda Avusturya ordusu geri çekilince Dük V. Francesco başkenti terk etti ve geçici hükümet kuruldu; ertesi yıl halkoylamasıyla Sardinya-Piyemonte'ye katılım onaylandı. Este ailesinin Modena'da 1288'de başlayan, 1306-1336 arasında kesintiye uğrayan hâkimiyeti böylece bitti. Aile, İtalya dışında hânedan unvanını taşımayı sürdürdü.",
-  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/. 11 Haziran 1859 (Dük V. Francesco Modena'dan çekildi/Mantova'ya gitti); Mart 1860 plebisiti · Archivio di Stato di Modena, «Austro Estense Vienna» envanteri, https://asmo.cultura.gov.it/fileadmin/risorse/strumenti_di_corredo/Austro_Estense_Vienna.pdf: Francesco V 11 Haziran 1859'da Modena'dan ayrıldı · ilhak günü 1860-03-18 Modena yerleşim penceresinden (ITALYA-1115: kaynak yeniden okunmadı)", ic_not_d:"LAB2-3112 düzeltme: önceki «Altı yüz on dokuz yıllık Este»; dayanak: '619 yıl' 1240'tan (Ferrara'nın alınışı, DBI «Este, Azzo d'») sayılmış; bu Ferrara başlangıcıdır ve DBI gerçek signoria'nın daha sonra kurulduğunu söyler. Modena'da Este signoria'sı 1288'de başlar, 1306-1336 arası kesilir (EI «Modena»).", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 11 Haziran 1859 (Dük V. Francesco Modena'dan çekildi/Mantova'ya gitti); Mart 1860 plebisiti", ic_not:"ITALYA-0101: ikiz m-027709 (1859-06-11, «Savaş sırasında Dük V. Francesco Modena'dan ayrıldı; dükalık fiilen sona erdi (Sardinya-Pi») bu maddede birleştirildi" },
 
 /* ════════════════════════════════════════════════════════════════════════════
  * TUR 2b — SİENA CUMHURİYETİ  (künye `siena`, 1125-01-01 → 1555-04-17)
@@ -1425,12 +1404,5 @@ window.KRONOLOJI_ITALYA_SEHIR = [
 
 {"taraflar":["siena","ispanya"],"kimlik":"m-011278","toprak":true,"t":"1555-04-17","b":"Siena'nın teslim olması — bir cumhuriyetin sonu","tur":"son","onem":5,"dunya":3,"kapsam":"dis","etiket":["son","kusatma","toprak-kayip","konu-askeri","konu-siyasi","siena","askeri"],"yer_id":"Siena","d":"Açlık dayanılmaz hâle gelince şehir teslim oldu; kuşatma öncesi kırk bine yakın olan nüfus sekiz bine düşmüştü. Direnmek isteyen yaklaşık yedi yüz aile Montalcino'ya çekilip 'Montalcino'daki Siena Cumhuriyeti'ni kurdu ve dört yıl daha dayandı. İtalya'da ortaçağ komün cumhuriyetleri çağı burada kapanır.","kaynak":"Treccani, Enciclopedia Italiana «Siena» + DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/siena) — «teslim 17 Nisan 1555 (iki Treccani eseri aynı gün)» (KASA SALI kuyruğu L2-35; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History || Enciclopedia Italiana (1936), «Siena», Treccani, https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Nisan 1555","devlet":"siena","ic_not":"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-61) BULUNDU, tek kaynak, çift teyit YOK: 17 Nisan 1555; \"si arrese a C. I il 17 apr. 1555\"; DBI Cosimo I, T cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/ || Birleştirildi: m-011277 bu maddeye alındı (yinelenen kayıt)."},
 
-{ taraflar: ["toskana"], kimlik:"m-011365","toprak":true,  t:"1559-07-01", ic_not_t:"[yalnız ay teyitli: Enc. It. 'luglio 1559'; DBI Cateau-Cambrésis (nisan 1559) ile çelişki] Treccani, Enciclopedia Italiana 'Siena': 'fino al luglio 1559' — AY hassasiyeti (1559-07-01); eski gün 08-03 desteksiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)",
-  b:"Montalcino'daki son cumhuriyetin sona ermesi ve Siena'nın Floransa'ya devri",
-  tur:"son", onem:5, dunya:2, kapsam:"dis",
-  etiket:["son","birlesme","diplomasi","konu-siyasi","konu-diplomasi"],
-  yer_id:"Siena",
-  d:"Cateau-Cambrésis düzeninde İspanya, Siena'yı Floransa Dükü Cosimo I'e devretti; Montalcino'daki sürgün cumhuriyet de teslim oldu. Siena, Toskana Büyük Dükalığı'nın ikinci şehri olarak varlığını sürdürdü ama bir daha kendi dış siyasetini yapmadı. Şehrin bugünkü ortaçağ dokusunun bu kadar bozulmadan kalmasının sebebi, o tarihten sonra hiç zenginleşmemesidir.",
-  kaynak:"Enciclopedia Italiana «SIENA» (Mori, Bacci, Ciaranfi ve ark.; 1932-37), https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ · Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: Temmuz 1559 (Montalcino'daki cumhuriyetin sonu); Siena'nın Cosimo'ya devri ise 3 Temmuz 1557 (Philip II'nin patenti), fiilen 19 Temmuz 1557 [yalnız yıl ve ay teyitli; gün teyitsiz] · 30.12.2026: Enc. Italiana «Siena» (yalnız Temmuz 1559), «Montalcino» arandı, gün bulunamadı" },
 
 ];
