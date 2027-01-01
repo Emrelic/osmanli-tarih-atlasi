@@ -3741,3 +3741,6 @@ TDV (kayıttaki aktarım): plan 14 Ağustos 1947'de fiilen uygulandı · Indian 
 
 ## Ç-DEVLETSIZ2-0101-2 (Bălți ve Tuna kıyısı 1941, 1 Ocak 2027)
 Voyenizdat 1985 rehberi: Bălți 7 Temmuz, İsmail ve Reni 19 Temmuz · eski metin (RFE/RL, IPN; Rotaru'nun ikincil aktarımı): Bălți 9 Temmuz, İsmail ve Kili 22 Temmuz. KARAR: AÇIK; okunan tek kaynak rehber olduğu için onun günleri yazıldı, Romen kaynağı okunmadı.
+
+## Ç-DEVLETSIZ2-0101-3 (Truk'un teslim günü 1945, 1 Ocak 2027)
+U.S. Marine Corps tarihi c. V (böl. III-3) ve Cressman, Official Chronology: 2 Eylül 1945 · Chronik des Seekrieges (wlb-stuttgart.de): 3 Eylül. KARAR: 2 Eylül (iki ABD resmî tarihi); harita bu güne bağlı değil, Weno'da `isg:` bayrak günüyle (25 Kasım) başlar.

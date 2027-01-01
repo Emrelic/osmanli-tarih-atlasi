@@ -6447,3 +6447,4 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-DEVLETSIZ2-0101-6 (denenmedi): Reni noktasının 1991 öncesi dönemi yok (rehber: 19 Temmuz 1941 işgal, 26 Ağustos 1944 geri alınış okundu; 1918-1940 zinciri okunmadı). Kili'nin 1941 günü okunmadı.
 - [ ] B-DEVLETSIZ2-0101-7 (denenmedi): Varşova'da Rus garnizonunun şehri Prusya'ya bıraktığı gün okunmadı; işgal üçüncü taksim günüyle bitirildi.
 - [ ] B-DEVLETSIZ2-0101-8 (denenmedi): m-018194'ün eski 22 Temmuz 1941 günü ikincil aktarımdı; Romen akademik kaynağı okunmadı, rehberin 19 Temmuz günüyle karşılaştırılmalı. Bălți'de de rehber 7 Temmuz, eski metin 9 Temmuz der (Ç-DEVLETSIZ2-0101-2).
+- [ ] B-DEVLETSIZ2-0101-9 (denenmedi): Jaluit, Yap, Kosrae ve Pohnpei'de ABD `isg:` başlangıcı garnizonun teslim günüdür (4, 5, 7, 11 Eylül 1945); ABD birliğinin adaya çıktığı gün okunmadı. Pohnpei'nin günü tek kaynakta (MacArthur raporu). Bakılacak yer: CinCPac Report of Surrender and Occupation of Japan (11 Şubat 1946).
