@@ -623,3 +623,15 @@ alman-guneybati-afrikasi	1884-08-07#1	2027-01-01
 alman-guneybati-afrikasi	1890-07-01#1	2027-01-01
 alman-guneybati-afrikasi	1904-01-12#1	2027-01-01
 alman-guneybati-afrikasi	1904-08-11#1	2027-01-01
+alman-guneybati-afrikasi	1904-10-03#1	2027-01-01
+alman-dogu-afrikasi	1890-07-01#1	2027-01-01
+akwamu	1677-01-01#1	2027-01-01
+akwamu	1702-01-01#1	2027-01-01
+akwamu	1730-01-01#1	2027-01-01
+agadez-sultanligi	1405-01-01#1	2027-01-01
+agadez-sultanligi	1500-01-01#1	2027-01-01
+agadez-sultanligi	1591-01-01#1	2027-01-01
+agadez-sultanligi	1850-01-01#1	2027-01-01
+agadez-sultanligi	1903-01-01#1	2027-01-01
+agadez-sultanligi	1908-01-01#1	2027-01-01
+adamava	1809-01-01#1	2027-01-01
