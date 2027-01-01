@@ -12,3 +12,9 @@ A-20	ovambo	1917-02-06#1	kuşku	Krallığın sonunda Ondangva (Ondonga) "Britany
 A-21	rodezya-nyasaland-federasyonu	1953-09-07#1	tabanda-duzelmis	Federasyon karelerinde (1953-1959) Rufunsa (Zambiya) noktası yeşil "Portekiz Mozambiği" alanının içinde; tabanda (e38307f665) Rufunsa d:"rodezya-nyasaland-federasyonu" (yerlesimler_postit_357_360.js; harita koşusu bu noktayı henüz görmemiş görünüyor). Kare HAM.
 A-21	ruanda	1916-05-06#1	kuşku	Aynı günde Nyanza doğrudan "Belçika" (egemenlik boyası), hemen kuzeyindeki Kigali ise Alman Doğu Afrikası + Belçika işgal taraması: işgal iki komşu yerde iki farklı biçimde gösteriliyor. Tabanda (e38307f665) da Nyanza d:"belcika" 1916-05-06..1922-07-20, Kigali d:"alman-dogu-afrikasi" isg belcika 1919-06-28'e dek.
 A-23	seyseller	1976-06-29#1	kuşku	Yalnız Mahé boyalı (güney ucu krem); Praslin ve komşu adalar boyasız/krem görünüyor. Girdide Seyşeller'in tek noktası Victoria (e38307f665). Kare HAM; kıyı kırpması olabilir.
+A-24	somali-ulusal-gecis-hukumeti	2000-04-20#1	tabanda-duzelmis	Cibuti'deki Arta konferansı maddesinde kamera Yunanistan'daki Arta'ya gidiyor (22,14 / 38,84); tabanda (e38307f665) odak_yer "Obok".
+A-24	somali-ulusal-gecis-hukumeti	2000-08-26#1	tabanda-duzelmis	Aynı: kamera Yunanistan'daki Arta'da; tabanda odak_yer "Obok".
+A-24	somali-ulusal-gecis-hukumeti	2001-01-11#1	kamera	Kamera olay yerine gitmiyor, dünya ölçeğinde (0,0 z1) kalıyor; künyenin haritada hiç toprağı yok (tabanda da 0 kayıt). odak_yer tabanda "Obok", devlet odağı yolunda bu yere uçulmadı.
+A-24	somali-ulusal-gecis-hukumeti	2001-03-01#1	kamera	Aynı: kamera dünya ölçeğinde (0,0 z1); tabanda odak_yer "Mogadişu", toprak yok.
+A-24	somali-ulusal-gecis-hukumeti	2001-11-12#1	kamera	Aynı: kamera dünya ölçeğinde (0,0 z1); tabanda odak_yer "Mogadişu", toprak yok.
+A-24	somaliland-1960	1960-07-01#1	kuşku	Buhodle'nin güneyinde boyasız (krem) küçük bir alan var (delik görünümü; A-23 1977-07-23 karesinde de). Kare HAM, sınır biçimi hükmü verilmedi.
