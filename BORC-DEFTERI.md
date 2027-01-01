@@ -4919,3 +4919,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-720 (01.01.2027, HAVVA, harita gezisi): m-018560 (Akkâ ve Nâsıra, 1948): madde metni Akkâ için 17 Mayıs diyor, veride 14 Mayıs; iki şehrin alınış günleri kaynakla bulunmalı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-721 (01.01.2027, HAVVA, harita gezisi): m-029705 (Fizan, 1943): madde 1 Ocak'ta, işgal veride 23 Ocak'ta başlıyor; hangisi doğru. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-722 (01.01.2027, HAVVA, harita gezisi): m-017552 (Kiev, 1920): şehrin alınışı 6 Mayıs mı, 7 Mayıs mı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-723 (01.01.2027, HAVVA, harita gezisi): m-027084 (Kâbil, 1819): Dost Muhammed'in Kâbil'deki hükümdarlığı 1819'da mı, 1826'da mı başladı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-724 (01.01.2027, HAVVA, harita gezisi): Kandehar (1839-1842 ve 1879-1881): İngiliz işgali veride yok; şehrin işgal günleri kaynakla bulunmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-725 (01.01.2027, HAVVA, harita gezisi): m-627003 ve m-947016 (Herat, 1863): veride yalnız yıl var, bir kaynak notu Mayıs 1863 diyor; gün ya da ay bulunabilir mi. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-726 (01.01.2027, HAVVA, harita gezisi): Callao (1881-1883): Şili işgali veride yok; Lima'daki işgal de 1 Ekim 1883'te bitiyor, antlaşmadan 19 gün önce. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-727 (01.01.2027, HAVVA, harita gezisi): Guayaquil (1829): Peru işgali veride yok; giriş ve çıkış günleri bulunmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-728 (01.01.2027, HAVVA, harita gezisi): m-015662, m-028192, m-028193, m-028194, m-028195 (Peru, 1879-1883): dayanak ağırlıkla Britannica; akademik kaynakla teyit gerekli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-729 (01.01.2027, HAVVA, harita gezisi): m-943369 (Gondokoro ve Nâsir, 1885): veride 26 Ocak 1885'te sahipsiz kalıyor, madde Emin Paşa'nın çekilişini 18 Nisan'a koyuyor ve yalnız kuzey karakollarını anıyor; doğru gün kaynakla bulunmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-730 (01.01.2027, HAVVA, harita gezisi): Mehdî devletinin sonu (1898-1899): madde 2 Eylül 1898, veri 24 Kasım 1899 diyor; hangisi esas alınacak. Dış kaynak denenmedi.
