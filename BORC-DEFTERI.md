@@ -4846,3 +4846,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-647 (01.01.2027, HAVVA, harita gezisi): m-016922 (Gevgeli, 1913): Yunan-Sırp sınırı Bükreş'ten önceki ikili antlaşmayla belirlenmiş olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-648 (01.01.2027, HAVVA, harita gezisi): m-940101 (Florina, 1912) ve m-940102 (Kesriye, 1912): kaynakları yalnız belediye sitesi. Akademik teyit denenmedi.
 - [ ] B-GEZI-HAVVA-3112-649 (01.01.2027, HAVVA, harita gezisi): Drama ve Serez, 1916-1918: Bulgar işgali veride yok, başlangıç ve bitiş günleri okunmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-650 (01.01.2027, HAVVA, harita gezisi): m-027158 (Puerto Cabello, 1823): teslim günü Kasım olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-651 (01.01.2027, HAVVA, harita gezisi): m-014975 ve m-014976 (Chiloé, 1826): Tantauco Antlaşması 14 ve 15 Ocak diye iki gün yazılmış, doğrusu 18-19 Ocak olabilir; ilkinin kaynağı yalnız Britannica, ikincisinin sayfası doğrulanmamış. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-652 (01.01.2027, HAVVA, harita gezisi): m-039158 (Küba, 1899): kaynağı yalnız Britannica 1911, kurala göre sayılmaz. Akademik teyit denenmedi.
