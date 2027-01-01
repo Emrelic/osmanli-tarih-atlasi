@@ -1037,3 +1037,9 @@ filipin-malolos-cumhuriyeti	1899-01-23#1	2027-01-01
 filipin-malolos-cumhuriyeti	1899-02-06#1	2027-01-01
 filipin-malolos-cumhuriyeti	1899-03-31#1	2027-01-01
 filipin-malolos-cumhuriyeti	1901-03-23#1	2027-01-01
+amerikan-filipinleri	1901-07-04#1	2027-01-01
+amerikan-filipinleri	1902-07-01#1	2027-01-01
+amerikan-filipinleri	1916-01-01#1	2027-01-01
+amerikan-filipinleri	1934-03-24#1	2027-01-01
+amerikan-filipinleri	1935-11-15#1	2027-01-01
+federe-olmayan-malay-devletleri	1909-03-10#1	2027-01-01
