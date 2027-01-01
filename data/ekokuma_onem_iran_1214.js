@@ -96,7 +96,7 @@ window.EKOKUMA_ONEM_IRAN_1214 = [
 
 { id:"onem-iran-b-buhara-saray-kutuphanesi-ibn-sina", tur:"tartisma", yayin_adayi:false,
   baslik:"İbn Sînâ Sâmânî sarayının kütüphanesini yaktı mı? Rivayetin izi",
-  olay:["0999-01-01|Karahanlılar Buhara"],
+  olay:["0999-10-23|Karahanlı İlig Han Nasr Buhara'ya girdi; Sâmânî ailesi Özkent'e sürüldü, devlet fiilen sona erdi"],
   kisa:"İbn Sînâ otobiyografisinde Nûh b. Mansûr'un kütüphanesine girişini anlatır. Kütüphanenin yanmasını ve suçun ona yüklenmesini ise okunan kaynaklar bir yüzyıl sonraki biyografiye bağlar.",
   metin:"Otobiyografiye göre genç İbn Sînâ hükümdar Nûh b. Mansûr'u tedavi edince sarayın kütüphanesine girme izni aldı: çok odalı bir yapıydı, adını bile bilmediği, ne önce ne sonra göremediği kitaplar gördü, okudu, her bilimde kimin nereye vardığını kavradı (Gutas, SEP; Willinsky'nin çevirisi). Gutas otobiyografiyi hayatı için ‘en geniş kaynak’ sayar, bazı yeteneklerine dair haberleri ise abartılı ve menkıbevî bulur.\n\nYangın anlatısı başka yerdedir. İbn Fündük'ün 12. yüzyıl ortasındaki biyografisi, kütüphanenin yandığı konusunda görüş birliği olduğunu, bir hasmın da İbn Sînâ'nın bilimleri yalnız kendine saklamak için yaktığını söylediğini yazar. Reisman'a göre bu cümle büyük olasılıkla uydurmadır. Alıntılanan otobiyografi bölümünde yangın geçmez. Sâmânîler 999'da Karahanlıların Buhara'ya girmesiyle çöktü; İlig Han son emîr Abdülmelik'i ve hanedanı Özkent'e götürüp hapsetti (Duman).",
   kesinlik:"rivayet",
