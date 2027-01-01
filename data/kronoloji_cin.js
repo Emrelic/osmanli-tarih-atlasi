@@ -147,7 +147,7 @@ window.KRONOLOJI_CIN = [
 { kimlik:"m-008645", "yer": "Pekin (Hanbalık), Dandong (Andong)","toprak":true,  taraflar:["ming-hanedani"], t:"1368-09-14", b:"Ming orduları Pekin'i aldı, Yuan sarayı kuzeye çekildi", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri","konu-imar"],
   yer_id:"Pekin (Hanbalık)",
-  d:"Ming orduları Hanbalık'a (Pekin) girdi; son Yuan imparatoru Toghon Temür saray erkânıyla bozkıra çekilerek Kuzey Yuan hanlığını sürdürdü. Çin toprağının Moğol yönetiminden çıkışı bu günle tamamlandı.",
+  d:"Ming orduları Hanbalık'a (Pekin) girdi; son Yuan imparatoru Toghon Temür saray erkânıyla bozkıra çekilerek Kuzey Yuan hanlığını sürdürdü.",
   kaynak:"cin--ulke" },
 
 { kimlik:"m-008665","toprak":false,  odak_yer:["Nanking (Nanjing)"], taraflar:["ming-hanedani"], t:"1370-01-01", b:"İmparatorluk sınav sistemi Ming altında yeniden düzenlendi", tur:"idari",
@@ -336,11 +336,6 @@ window.KRONOLOJI_CIN = [
   d:"Maymun Kral Sun Wukong'un Budist kutsal metinlerini getirmek için çıktığı efsanevi yolculuğu anlatan Xiyou Ji, Ming'in dört büyük klasik romanından biri olarak yaygın basılı hâlde dolaşıma girdi. Eser, Çin popüler edebiyatının en kalıcı eserlerinden biri olacaktı.",
   kaynak:"The Cambridge History of China, cilt 8 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-011833","toprak":true,  odak_yer:["Pusan","Seul (Hanyang)","Pyongyang"], taraflar:["ming-hanedani"], t:"1592-05-23", b:"Japonya'nın Kore'yi işgali — Ming müdahale etti", tur:"savas",
-  onem:4, dunya:3, kapsam:"dis", etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
-  yer_id:"", odak_kimlik:["joseon"],
-  d:"Toyotomi Hideyoshi'nin Kore'yi işgal edip Ming'e yürüme niyetini açıklaması üzerine Ming orduları müttefik Joseon'u desteklemek için sefere çıktı. Altı yıl süren savaş (Imjin Savaşı), Ming hazinesini büyük ölçüde tüketen kanlı bir cephe açtı.",
-  kaynak:"The Cambridge History of China, cilt 8 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
 { kimlik:"m-011884","toprak":false,  taraflar:["ming-hanedani"], t:"1596-01-01", b:"Li Shizhen'in Bencao Gangmu'su yayımlandı", tur:"bilim",
   onem:4, dunya:2, kapsam:"ic", etiket:["bilim","tip","konu-bilim"],

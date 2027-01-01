@@ -455,11 +455,11 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"18 Nisan 1951'de Belçika, Hollanda, Lüksemburg, Fransa, Batı Almanya ve İtalya Paris'te AKÇT'yi kurdu; Benelüks 1948 gümrük birliğinden sonra Avrupa bütünleşmesinin kurucu ortağı oldu.",
   kaynak:"Britannica «European Coal and Steel Community» · ikincil · ECSC Paris Antlaşması 1951" },
 
-{ kimlik:"m-018629","toprak":false,  t:"1957-03-25", b:"Roma Antlaşması: Avrupa Ekonomik Topluluğu", tur:"antlasma",
+{ kimlik:"m-018629","toprak":false,  t:"1957-03-25", b:"Roma Antlaşmaları: Avrupa Ekonomik Topluluğu ve Euratom kuruldu", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","konu-siyasi","benelux"],
-  devlet:"belcika", devletler:["belcika","hollanda","luksemburg"], yer_id:"Brüksel",
+  devlet:"belcika", devletler:["belcika","hollanda","luksemburg"], 
   gun:"25 Mart 1957",
-  d:"25 Mart 1957'de altı kurucu (Benelüks üçlüsü dâhil) Roma'da AET ve Euratom'u kurdu; Brüksel topluluğun merkezi oldu.",
-  kaynak:"Britannica «Treaty of Rome» · ikincil" },
+  d:"Belçika, Federal Almanya, Fransa, Hollanda, İtalya ve Lüksemburg 25 Mart 1957'de Roma'da Avrupa Ekonomik Topluluğu'nu ve Avrupa Atom Enerjisi Topluluğu'nu (Euratom) kuran antlaşmaları imzaladı.",
+  kaynak:"Avrupa Birliği, «History of the European Union» (european-union.europa.eu/principles-countries-history/history-eu_en) · CVCE, Roma antlaşmalarının imzası, 25 Mart 1957 (cvce.eu/obj/…ea7af238-9389-4898-887f-fc2ca053e3b9.html)", odak_yer:["Roma"], ic_not_ikiz:"HAVVABOSLUK-0101: devletler.js 1957-03-25 «Roma Antlaşması'yla Avrupa Ekonomik Topluluğu'nun kurucu üyesi oldu» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://european-union.europa.eu/principles-countries-history/history-eu_en || HAVVABOSLUK-0101: devletler.js 1957-03-25 «Roma Antlaşması'yla AET'nin kurucu üyesi oldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Roma Antlaşması (EUR-Lex) || HAVVABOSLUK-0101: devletler.js 1957-03-25 «Belçika, Roma Antlaşmaları ile AET ve Euratom'un kurucu altı devletinden biri oldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://www.cvce.eu/obj/the_belgian_delegation_signs_the_rome_treaties_rome_25_march_1957-en-ea7af238-9389-4898-887f-fc2ca053e3b9.html || HAVVABOSLUK-0101: devletler.js 1957-03-25 «Lüksemburg, Roma Antlaşmaları ile AET'nin kurucu altı devletinden biri oldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://www.cvce.eu/obj/the_belgian_delegation_signs_the_rome_treaties_rome_25_march_1957-en-ea7af238-9389-4898-887f-fc2ca053e3b9.html || HAVVABOSLUK-0101: devletler.js 1957-03-25 «Roma Antlaşmaları imzalandı (AET, Euratom).» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Roma Antlaşması, 25 Mart 1957 (EUR-Lex) || HAVVABOSLUK-0101: devletler.js 1957-03-25 «Roma Antlaşması ile AET'nin kurucusu oldu» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: AB antlaşma metinleri (eur-lex) — web teyidi yapılamadı" },
 
 ];

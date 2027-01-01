@@ -57,11 +57,11 @@ window.EKOKUMA_ANTLASMA7 = [
   id: "antlasma7-bahcesaray-1681",
   baslik: "Bahçesaray Antlaşması (1681) — Çehrin seferlerinden sonra Rusya ile barış",
   tur: "antlasma",
-  olay: ["1681-02-13|Bahçesaray", "1681-01-01|Bahçesaray"],
+  olay: ["1681-02-13|Bahçesaray"],
   metin: "TDV'ye göre Çehrin seferlerinden (1677-1678) sonra barış görüşmeleri, Rusya'nın doğrudan İstanbul'u muhatap alma imtiyazına henüz erişmemesi yüzünden Kırım Hanlığı aracılığıyla sürdü ve iki yıl uzadı; 1680'de Ukrayna'ya yeni sefer hazırlığı başlayınca iki devlet arasındaki ilk resmî barış, Bahçesaray'da yirmi yıl süreli bir mütareke olarak akdedildi (TDV IV. Mehmed maddesi: 13 Şubat 1681; TDV Kara Mustafa Paşa maddesine göre Bahçesaray'da belirlenen şartları IV. Mehmed 11 Şubat 1681'de onayladı). Rusya, Özü (Dinyeper) nehrinin sınır kabul edilmesini Kırım hanı aracılığıyla önermişti. TDV 'Ukrayna' maddesine göre antlaşma Osmanlı hükümetince onaylandı ve Kiev dahil Sol Yaka Ukraynası Moskova'ya bırakıldı. Önemi: iki devlet arasındaki ilk resmî barıştır; TDV 'Kırım' maddesi hanlığın 1681 yılına kadar Osmanlı ile Rusya arasında aracı olma iddiasında bulunduğunu söyler. TDV 'Rusya' maddesine göre Rusya sonraki Büyük Türk savaşlarında (1683-1699) Osmanlı aleyhine kurulan ittifaka katıldı ve 6 Ağustos 1696'da Azak'ı aldı. Madde madde hükümler TDV'de verilmiyor.",
   kesinlik: "kesin",
   kaynak: "TDV: mehmed-iv (Bahçesaray'da yirmi yıllık antlaşma, 13 Şubat 1681) · TDV: merzifonlu-kara-mustafa-pasa (şartların 11 Şubat 1681'de onayı; Özü sınırı önerisi) · TDV: rusya (ilk resmî barış antlaşması, yirmi yıllık mütareke, kanal olarak Kırım Hanlığı) · TDV: ukrayna (Sol Yaka Ukraynası Moskova'ya) · TDV: kirim (1681'e kadar aracılık)",
-  ic_not: "olaylar_ek5 maddesi 13 Ekim 2026'da 1681-02-13'e düzeltildi (TDV mehmed-iv); 1681-01-01 (KRONOLOJI_KIRIM, KRONOLOJI_COK_UKRAYNA) hâlâ yazıyor, düzeltilmedi. 11 Şubat TDV Kara Mustafa maddesinde şartların onay günüdür."
+  ic_not: "olaylar_ek5 maddesi 13 Ekim 2026'da 1681-02-13'e düzeltildi (TDV mehmed-iv); yıl düzeyindeki iki ikizi HAVVABOSLUK-0101'de bu maddeye birleştirildi. 11 Şubat TDV Kara Mustafa maddesinde şartların onay günüdür."
 },
 
 // ── 1784 İSTANBUL: KIRIM'IN İLHAKININ TANINMASI ──────────────────────────

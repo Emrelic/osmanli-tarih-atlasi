@@ -3699,3 +3699,12 @@ Atlas: 6 Şubat 1917 · Shiweda (MA tezi, UWC 2005): «The actual occupation too
 
 ## Ç-AFRIKA1912D-0101-1 (Cezayir'in bağımsızlık günü, 1 Ocak 2027)
 3 Temmuz 1962: Fransa'nın tanıma bildirisi (JORF 4.7.1962, s. 6483; MJP, okundu) · 5 Temmuz 1962: Geçici Yürütme'nin millî bağımsızlık günü saydığı gün (LoC, okundu); IBS No. 96 (Cezayir-Mali) da 5 Temmuz der. KARAR: KAPANDI; sahiplik 3 Temmuz 1962'de değişir, 5 Temmuz metinde resmî bağımsızlık günü olarak anılır.
+
+## Ç-HAVVABOSLUK-0101-1 (Agadez kuşatmasının başlangıcı, 1 Ocak 2027)
+Eski kayıt: 1 Aralık 1916 · A. Salifou, «Kaoucen et le siège d'Agadès», Journal des Africanistes 42-2 (1972), s. 193 (okundu): «du 13 décembre 1916 au 3 mars 1917»; 1 Aralık aynı makalede karakol komutanının değiştiği gündür. KARAR: KAPANDI, 13 Aralık 1916.
+
+## Ç-HAVVABOSLUK-0101-2 (Kızıl Ordu'nun Minsk'e girişi, 1 Ocak 2027)
+A. S. Melnikova (Mogilev): 10 Aralık 1918 · Digithèque MJP: 1 Ocak 1919 · eski künye kaydı (Nasha Niva, akademik değil): 5 Ocak 1919. KARAR: AÇIK; harita 10 Aralık 1918'i izler, 5 Ocak metinden çıkarıldı, ikinci bağımsız kaynak aranmalı.
+
+## Ç-HAVVABOSLUK-0101-3 (Semarang'ın VOC'a geçişi, 1 Ocak 2027)
+Atlas: 1705 (kaynaksız) · D. G. E. Hall, A History of South-East Asia (1981, okundu): Ekim 1677'de Semarang limanı ve çevresi bırakıldı; 1705 antlaşması Semarang'ı anmaz. KARAR: KAPANDI, Ekim 1677 (ay).

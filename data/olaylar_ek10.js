@@ -390,11 +390,6 @@ window.OLAYLAR_EK10 = [
   d:"Jovanović komutasındaki 18. Tümen Dalmaçya’dan ilerleyerek Hersek’in merkezi Mostar’ı aldı. Berlin Antlaşması’na göre egemenlik Osmanlı’da kalıyor, yönetim Avusturya-Macaristan’a geçiyordu.",
   kaynak:"K.K. Kriegs-Archiv, Die Occupation Bosniens und der Hercegovina durch k. k. Truppen im Jahre 1878 (Wien 1879; archive.org/details/dieoccupationbo00austgoog)", duygu:["😔"], yer_kon:[43.34,17.81] },
 
-{ taraflar:["osmanli","avusturya"], kimlik:"m-950112","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1878-08-19", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
-  b:"Saraybosna sokak çatışmalarıyla işgal edildi",
-  yer:"Saraybosna", yer_id:"Saraybosna",
-  d:"Halk direnişine rağmen Filipović’in ordusu 19 Ağustos’ta Saraybosna’yı sokak sokak çarpışarak aldı. Bosna’daki direniş ekim ayına kadar sürdü.",
-  kaynak:"K.K. Kriegs-Archiv, Die Occupation Bosniens und der Hercegovina durch k. k. Truppen im Jahre 1878 (Wien 1879; archive.org/details/dieoccupationbo00austgoog)", duygu:["😔"], yer_kon:[43.86,18.41] },
 
 { taraflar:["osmanli","avusturya"], kimlik:"m-950113","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", tur:"isgal", kapsam:"ic", t:"1878-09-07", k:"isgal", etiket:["savas","toprak-kayip","konu-askeri"],
   b:"Trebinye Avusturya-Macaristan işgaline girdi",

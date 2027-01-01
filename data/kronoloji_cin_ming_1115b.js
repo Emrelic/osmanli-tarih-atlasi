@@ -16,7 +16,7 @@ window.KRONOLOJI_CIN_MING_1115B = [
 
 { kimlik:"m-008660","toprak":true,  taraflar:["ming-hanedani"], t:"1369-07-20", b:"Chang Yuchun Kaiping'i (Shangdu) aldı, Yuan imparatoru kuzeye kaçtı", tur:"fetih",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-degisimi","konu-askeri"], yer_id:"", yer_kon:[42.3586,116.1790],
-  d:"Hongwu 2'nin 6. ayında Chang Yuchun Yuan'ın yazlık başkenti Kaiping'i (Shangdu) aldı; Toghon Temür bozkıra, Yingchang'a doğru kaçtı. Bir yıl sonra orada öldü (1370-05-23).",
+  d:"Hongwu 2'nin 6. ayında Chang Yuchun Yuan'ın yazlık başkenti Kaiping'i (Shangdu) aldı; Toghon Temür bozkıra, Yingchang'a doğru kaçtı. Bir yıl sonra, 23 Mayıs 1370'te orada öldü.",
   kaynak:"Ming shi (明史) j.2 Taizu 2 — 洪武二年六月己卯: «常遇春克開平，元帝北走» (zh.wikisource.org/wiki/明史/卷2, okundu); koordinat: Shangdu kalıntıları (standart coğrafî değer)",
   kesinlik:"gun",
   ic_not:"Takvim: 洪武二年 6. ay 己卯 → Jülyen 1369-07-20 (ay başlangıcı 1369-07-04, 30 gün). İkinci akademik kaynak OKUNMADI. | [01.01.2027: kaynak alanından taşınan çalışma notu] Ming shi (明史) j.2 Taizu 2 — 洪武二年六月己卯: «常遇春克開平，元帝北走» (zh.wikisource.org/wiki/明史/卷2; WebFetch aracıyla okundu); koordinat: Shangdu kalıntıları (standart coğrafî değer)" },

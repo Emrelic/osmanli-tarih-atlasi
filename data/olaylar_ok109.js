@@ -264,16 +264,6 @@ window.OLAYLAR_OK109 = [
   // Kaynaklar `isg:` alanlarında duruyordu; hepsi bu oturumda YENİDEN OKUNDU (yalnız
   // Prekmurje hariç; notu maddede). Atlas kaydı DAYANAK olarak kullanılmadı (§4).
 
-  { kimlik:"m-017384","toprak":true,  dunya:3, bolge_onem:4, puan_s:"v2", tur:"kurulus", bolge:2,
-    t: "1918-11-11", k: "kurulus", etiket: ["siyaset", "konu-siyasi"],
-    kapsam:"dis", onem:4, b: "Polonya'nın bağımsızlığı — Naiplik Konseyi ordunun komutasını Piłsudski'ye verdi", yer_id:"Varşova",
-    gun: "11 Kasım 1918",
-    yer: "Varşova, Suwałki",
-    kisiler: "Józef Piłsudski",
-    d: "Józef Piłsudski 10 Kasım 1918'de Varşova'ya döndü. 11 Kasım'da Naiplik Konseyi ordunun komutasını ona verdi, Polonya'nın bağımsızlığı ilan edildi; birkaç gün sonra millî hükümeti kurma görevini de ona bıraktı.",
-    ic_not_d: "KARDEŞİ VAR, KUYRUK'ta: data/kronoloji_cok_senkron_0930.js 1918-11-11 'Polonya Cumhuriyeti bağımsızlığını kazanır: Alman işgal idaresi çöker' (Davies, God's Playground II — 'sayfa açılmadı'). Çekirdekte (olaylar*) olay YOKTU; bu madde onun çekirdekteki karşılığıdır, YENİ KAPSAM DEĞİL. TDV 'Polonya' (K. Beydilli, c. 34, 2007) devletin yeniden kuruluşunu Versay'a (29 Haziran 1919) bağlıyor, 11 Kasım gününü VERMİYOR (UMIT-W33b). · DUNYA-1102 hücre 6 (KASA, 2 Kasım 2026): teyit tek kaynak. Tarih (11 Kasım 1918) doğrulandı. Ancak oko.press (okunmadı, arama özeti) 'komutanın devri' gerekçesinin 1920'lerde kurulduğunu, sivil yetkinin 14 Kasım'da devredildiğini belirtiyor: 11 Kasım askerî komuta devrini tarihler, bağımsız devletin siyasi ilanını değil. Madde başlığı bu ayrımı korumalı. muzeumpilsudski.pl sayfası açıldı ama olay metni yoktu.",
-    kaynak: "Muzeum Józefa Piłsudskiego w Sulejówku (devlet müzesi), 'Józef Piłsudski 1867–1935' (muzeumpilsudski.pl) — 'Józef Piłsudski returned to Warsaw on November 10, 1918.' · 'On November 11, the Regency Council put Piłsudski in charge of the army, and a few days later entrusted him with the task of forming a National Government.' — nitelik notu: kurumsal (müze); akademik makale erişilemedi (1914-1918-online bot korumalı, Britannica 403) · Hrvatska enciklopedija, 'Poljska' (Leksikografski zavod Miroslav Krleža), https://www.enciklopedija.hr/clanak/poljska (19.12.2026 okundu). Kaynağın verdiği: 11 Kasım 1918 (Bağımsızlık Günü); hr: ilk hükûmet 7 Kasım Lublin", ic_not_ikiz:"IKIZ-3112: devletler.js 1918-11-11 «Piłsudski Varşova'ya dönüp bağımsızlığı ilan etti» kaydı bu maddeyle aynı olaydı, buraya birleştirildi."
-  },
 
   { kimlik:"m-017393","toprak":true,  dunya:1, bolge_onem:2, puan_s:"v2", tur:"isgal", bolge:2,
     t: "1918-11-14", k: "isgal", etiket: ["isgal", "konu-askeri"],

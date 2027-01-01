@@ -279,11 +279,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Milletvekili Władysław Siciński'nin tek itirazıyla meclis çalışmalarını tamamlayamadan dağıldı ve bu ilk kez bir yasama dönemini bütünüyle geçersiz kıldı. Polonya tarihyazımında liberum veto, soylu hürriyetinin devleti felç eden hâle dönüştüğü noktadır: sonraki yüzyılda sejmlerin çoğu bu yolla dağıtıldı ve devlet karar alamaz oldu.",
   kaynak:"el-kitabi" },
 
-{ kimlik:"m-012560","toprak":true,  t:"1654-01-18", b:"Pereyaslav Andı — Kazaklar Moskova himayesine geçti", tur:"toprak-kayip",
-  onem:5, dunya:4, kapsam:"dis", etiket:["toprak-kayip","diplomasi","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Hmelnitski ve Kazak meclisi Moskova çarına bağlılık yemini etti. Polonya için bu, Ukrayna'nın kaybının ve Rusya'nın Avrupa siyasetine kalıcı biçimde girişinin başlangıcıdır; sonraki üç yüzyılın kuzeydoğu meselesi buradan doğar.",
-  kaynak:"ukrayna", yer_kon:[50.0667,31.45] },
 
 { kimlik:"m-012571","toprak":true,  t:"1655-07-21", b:"Potop — İsveç Tufanı başladı", gun:"21 Temmuz 1655", ic_not_gun:"21 Temmuz 1655 — İsveç ordusunun sınırı geçişi (MHP) · eski t 1655-07-25 kaynaksızdı (Ujście kapitülasyonunun günü olabilir; bu turda onu yalnız Vikipedi veriyor, dayanak değil)", tur:"isgal",
   onem:5, dunya:3, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
