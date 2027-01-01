@@ -152,10 +152,6 @@ window.KRONOLOJI_HOLLANDA = [
   d:"Ateşkes yenilenmedi ve İspanya ile savaş yeniden başladı. Bu ikinci evrede cumhuriyet artık isyancı bir vilâyet değil, denizaşırı imparatorluğu olan bir deniz gücüydü.",
   kaynak:"Enciclopedia Italiana (1934), 'Olanda', https://www.treccani.it/enciclopedia/olanda_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1621 (yalnız yıl; 9 Nisan görülmedi) [yalnız yıl teyitli; gün teyitsiz] [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-80) KISMEN, tek kaynak, çift teyit YOK: (yıl); 1621; 9 Nisan görülmedi; \"Allo scadere della tregua nel 1621\"; EI Olanda, T olanda_(Enciclopedia-Italiana)/ [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
 
-{ kimlik:"m-012233","toprak":true,  t:"1625-06-05", b:"Breda'nın kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", etiket:["askeri","kusatma","konu-askeri"], yer_id:"", odak_yer:["Rotterdam","Anvers","Utrecht"],
-  gun:"5 Haziran 1625 Gregoryen",
-  d:"Spínola'nın uzun kuşatması Breda'yı düşürdü; Velázquez'in tablosu teslim sahnesini İspanyol zaferinin simgesi yaptı. Kale 1637'de geri alındı.",
-  kaynak:"Dizionario Biografico degli Italiani, 'Spinola, Ambrogio' (Treccani), https://www.treccani.it/enciclopedia/ambrogio-spinola_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 5 Haziran 1625", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-81) BULUNDU, tek kaynak, çift teyit YOK: 5 Haziran 1625; \"costrinse la città ... a capitolare, il 5 giugno 1625\"; DBI Ambrogio Spinola, T ambrogio-spinola_(Dizionario-Biografico)/" },
 
 { kimlik:"m-012262", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: yer_id BOŞ: Lahey yok","toprak":false,  t:"1629-04-14", b:"Christiaan Huygens'in doğumu", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","konu-kisiler","konu-bilim","konu-kultur"], yer_id:"", odak_yer:"Rotterdam",
   gun:"14 Nisan 1629 Gregoryen",

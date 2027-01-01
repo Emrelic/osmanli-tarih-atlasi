@@ -703,11 +703,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Prusya karşısındaki ağır yenilgi, Habsburg monarşisinin Almanya'daki üstünlüğünü bitirirken Viyana'yı Macaristan'la bir an önce anlaşmaya zorladı; savaş sonrası müzakereler sekiz ay içinde Ausgleich'ı doğurdu.",
   kaynak:"akademik: Kontler (2002), s. 238-239", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:4", yer_kon:[50.2092,15.8328] },
 
-{ kimlik:"m-015869","toprak":false,  t:"1867-02-17", devlet:"macaristan-habsburg", b:"Andrássy Gyula'nın Macaristan başbakanı olması", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","idari","konu-idari","konu-hanedan"],
-  yer_id:"Peşte",
-  d:"1849'da idam edilmiş bir Kuruc önderinin torunu ve gıyaben idama mahkûm edilmiş bir sürgün olan Andrássy, Ausgleich müzakerelerinin sonuçlanmasından hemen önce ilk anayasal Macar hükümetinin başına geçti; atanması, uzlaşmanın artık fiilen kesinleştiğinin işaretiydi.",
-  kaynak:"akademik: Kontler (2002), s. 239-240" },
 
 
 { kimlik:"m-015878","toprak":false,  t:"1867-06-08", devlet:"macaristan-habsburg", b:"I. Ferenc József'in Budin'de Macar kralı olarak taç giymesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",

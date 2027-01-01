@@ -428,11 +428,6 @@ window.KRONOLOJI_BIZANS = [
   d:"II. Manuel, Korint berzahını kapatan altı millik suru yeniden yaptırdı ve masrafını Moralı toprak sahiplerine yükledi. Sur otuz yıl sonra topla yıkılacaktı; Bizans'ın son büyük inşa hamlesi buydu.",
   kaynak:"A. A. Vasiliev, History of the Byzantine Empire 324–1453, University of Wisconsin Press 1952, «Manuel II (1391-1425) and the Turks» https://www.ellopos.net/elpenor/vasilief/manuel-ii.asp?pg=11 — «In 1415, Manuel himself visited the Peloponnesus, where his second son Theodore was Despot» ; el-kitabi" },
 
-{ kimlik:"m-009317","toprak":false,  t:"1416-05-29", b:"Venedik Gelibolu açıklarında Osmanlı donanmasını yendi", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"Gelibolu",
-  d:"Venedik filosu Osmanlı donanmasını ağır bir yenilgiye uğrattı ve Ege'de birkaç yıllık bir denge sağladı. Bizans bu zaferin tarafı değildi — kendi denizinde artık yalnız seyirciydi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mehmed I» https://islamansiklopedisi.org.tr/mehmed-i — «1 Rebîülâhir 819 / 29 Mayıs 1416» ; el-kitabi" },
 
 { kimlik:"m-009377","toprak":false,  t:"1421-06-25", b:"II. Murad tahta çıktı — Bizans 'şehzade kozu'nu oynadı", tur:"siyaset",
   onem:5, dunya:2, kapsam:"dis", etiket:["siyaset","savas","konu-askeri","konu-siyasi","konu-hanedan"],
@@ -442,11 +437,6 @@ window.KRONOLOJI_BIZANS = [
   ic_not_t:"eski gün 1421-05-26 TDV'de yok; iki TDV maddesi (ham metin 14 Ekim 2026 okundu) 23 Cemâziyelâhir 824 / 25 Haziran 1421 der (karşılık TDV'nin, çeviri yapılmadı). 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014); padisahlar.js I. Mehmed bitişi (1421-05 → 1421-06) birlikte düzeltildi." },
 
 
-{ kimlik:"m-009400","toprak":true,  t:"1423-09-14", b:"Selanik Venedik'e devredildi — savunulamayan şehrin satışı", tur:"toprak-kayip",
-  onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"Selanik",
-  d:"Despot Andronikos, savunamadığı şehri Venedik'e teslim etti. Bizans artık kendi şehirlerini koruyamadığı için başkalarına devrediyordu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Selânik» https://islamansiklopedisi.org.tr/selanik — «Selânik'teki Venedik idaresini (1423-1430) şehrin tarihinde görülen en kederli dönem diye nitelemiştir» [yalnız yıl teyitli; gün teyitsiz] ; el-kitabi" },
 
 { kimlik:"m-009408","toprak":true,  t:"1424-02-22", b:"Yeni tâbiyet antlaşması — haraç geri geldi", tur:"antlasma",
   onem:4, dunya:2, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],

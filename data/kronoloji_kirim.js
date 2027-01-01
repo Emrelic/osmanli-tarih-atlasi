@@ -239,11 +239,6 @@ window.KRONOLOJI_KIRIM = [
   yer_id:"",
   d:"1591 seferinin ardından Kırım ile Rusya arasında geçici bir barış dönemi başladı.",
   kaynak:"gazi-giray-ii (TDV)", kapsam_genis:true },
-{ kimlik:"m-011896","toprak":false,  t:"1596-10-26", b:"Kırım kuvvetleri Haçova (Mezőkeresztes) Meydan Savaşı'na katıldı; Gazi Giray savaş sonrası kısa süreliğine azledildi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","ittifak","darbe-askeri","konu-askeri","konu-diplomasi","konu-darbe"],
-  yer_id:"",
-  d:"Osmanlı-Habsburg cephesinde savaşın kaderini belirleyen Haçova Meydan Muharebesi'ne Kırım kuvvetleri de katıldı. Savaşın ardından Gazi Giray bir süre görevden alındıysa da üç ay içinde yeniden tahta çıktı.",
-  kaynak:"gazi-giray-ii (TDV)", ic_not_kaynak:"tarih data/kronoloji_habsburg.js:173 ile birebir", yer_kon:[47.82,20.72] },
 { kimlik:"m-011980","toprak":false,  t:"1602-01-01", b:"II. Gazi Giray, Peçuy'da kışlarken şiirler yazdı ve Peçuylu İbrahim'e hat sanatını öğretti", tur:"kultur", onem:2, dunya:1, kapsam:"ic",
   etiket:["edebiyat","kultur","konu-kultur"],
   

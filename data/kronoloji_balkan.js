@@ -353,16 +353,10 @@ window.KRONOLOJI_BALKAN = [
   d:"Patrik Evtimiy döneminde Tırnova, Ortodoks Slav dünyasının önde gelen bir edebiyat ve hattatlık merkezi hâline geldi; Evtimiy'in geliştirdiği yazım reformu ('Tırnova imlâ okulu') sonraki yüzyıllarda Sırbistan ve Rusya'daki Slav kilise edebiyatını da etkiledi. Bu kültürel zirve, çarlığın siyasi çöküşünün arifesinde yaşandı.", ic_not_d:"Gün akademik kaynakta net değil, YYYY-01-01.",
   kaynak:"Jean W. Sedlar, East Central Europe in the Middle Ages 1000-1500 (1994) archive.org/details/eastcentraleurop0003sedl: 'the monk Evtimii in 1375 became the last patriarch of the medieval Bulgarian church'; Cambridge History of Christianity vol. 5 (2014): 'appointment as Bulgarian patriarch in 1375' — okunan: 1375 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-008885","toprak":true,  taraflar:["bulgar-carligi"], t:"1388-01-01", b:"Şumnu Osmanlı'ya teslim oldu", tur:"toprak-kayip",
-  onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Şumnu",
-  d:"1388-1389 kışında yürütülen Osmanlı seferi sırasında Şumnu, halkının kale anahtarlarını teslim etmesiyle çatışmasız ele geçirildi; kumandan Çandarlı Ali Paşa'ydı.", ic_not_d:"Tarih yerlesimler.js'teki Şumnu kaydıyla (s: bulgaristan biter 1388-01-01) örtüşüyor.",
-  kaynak:"TDV `sumnu`: 790-791 (1388-1389) kışında şehrin kale anahtarlarının halk tarafından teslim edildiği, Çandarlı Ali Paşa'nın kaleyi savaşsız aldığı belirtiliyor." },
 
 { taraflar:["bulgar-carligi", "osmanli"], kimlik:"m-008963", toprak:true, t:"1393-06-17", b:"Tırnova'nın düşüşü — Bulgar Krallığı'na son verildi", tur:"toprak-kayip", ic_not_t:"eski gün 1393-07-17 TDV'de yok; TDV «Tırnova (Bulgaristan)» ve «Bayezid I» (ham metin 14 Ekim 2026 okundu) 17 Haziran 1393 der — 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014), yerleşim uçlarıyla birlikte kaydırıldı.", onem:5, dunya:4, kapsam:"dis", etiket:["askeri", "toprak-kayip", "konu-askeri"], yer_id:"Tırnova", d:"Yıldırım Bayezid'in kuşatmasıyla başkent Tırnova düştü ve İvan Şişman'ın çarlığı fiilen sona erdi; Vidin'de İvan Sratsimir'in yönetimindeki ikinci parça üç yıl daha direnecektir. TDV maddesi olayı doğrudan 'Bulgar Krallığı'na son verildi' diye özetliyor.", ic_not_d:"Tarih yerlesimler.js ve devletler.js'teki Tırnova kayıtlarıyla birebir eşleşiyor.", kaynak:"TDV İslâm Ansiklopedisi, «Tırnova (Bulgaristan)» https://islamansiklopedisi.org.tr/tirnova--bulgaristan — «şehri tekrar zaptetti (17 Haziran 1393)» ; TDV `bulgaristan`: 1393'te Tırnova düştü, Bulgar Krallığı'na son verildi.", odak_yer:["Tırnova"], ic_not_ikiz:"İKİZ-0101: aynı olayı anlatan maddeler birleştirildi. «Tırnova düştü» (m-024225, devletler.js, 1393-06-17) notu: eski gün 1393-07-17; 14 Ekim 2026 Emre kararıyla TDV gününe çekildi (TEYIT-KARAR-1014)" },
 
 
-{ taraflar:["osmanli", "macaristan", "vidin-carligi"], kimlik:"m-009013", toprak:false, t:"1396-09-25", b:"Niğbolu — Avrupa'nın son büyük haçlı seferi bozguna uğradı", tur:"savas", onem:5, dunya:4, kapsam:"dis", etiket:["askeri", "konu-askeri"], yer_id:"Niğbolu", d:"Macar Kralı Sigismund önderliğindeki uluslararası Haçlı ordusu, Vidin'e girdikten sonra Yıldırım Bayezid komutasındaki Osmanlı kuvvetlerine Niğbolu önlerinde ağır bir yenilgiye uğradı; bu zafer Osmanlı'nın Bulgar topraklarındaki hâkimiyetini kalıcılaştırdı. Zsigmond güçlükle kaçabildi. Bozgun, Osmanlı'nın Tuna sınırındaki ilerleyişini artık hiçbir koalisyonun tek seferde durduramayacağını gösterdi ve Macaristan'ı sürekli bir sınır savaşı devletine dönüştürdü.", ic_not_d:"Bu maddedeki dunya değeri kronoloji_bizans.js ile eşleştirildi (dunya:4); kronoloji_macaristan.js AYNI olaya dunya:3 veriyor — iki dosya arasında ÇELİŞKİ var, koordinatöre bildirilir.", kaynak:"TDV `nigbolu`: '21 Zilhicce 798 / 25 Eylül 1396' tarihinde Sigismund'un Haçlı ordusunun bozguna uğratıldığı belirtiliyor. · TDV `nigbolu`: Niğbolu Savaşı'nın Haçlı ordusunun bozgunuyla sonuçlandığı ve Zsigmond'un canını güçlükle kurtardığı anlatılır · TDV `nigbolu-savasi` (25 Eylül 1396)", odak_yer:["Niğbolu", "Vidin"], ic_not_ikiz:"İKİZ-0101: aynı olayı anlatan maddeler birleştirildi. «Niğbolu Savaşı — Haçlı ordusunun bozgunu» (m-009011, kronoloji_macaristan.js, 1396-09-25) metni: «Zsigmond'un çağrısıyla toplanan Avrupa haçlı ordusu, Yıldırım Bayezid karşısında Niğbolu'da ağır bir yenilgiye uğradı; Zsigmond kendisi güçlükle kaçabildi. Bozgun, Osmanlı'nın Tuna sınırındaki ilerleyişini artık hiçbir koalisyonun tek seferde durduramayacağını gösterdi ve Macaristan'ı sürekli bir sınır savaşı devletine dönüştürdü.» ‖ «Niğbolu Savaşı: Vidin'e giren Haçlılar, Yıldırım Bayezid'e yenildi» (m-024249, devletler.js, 1396-09-25) ‖ «Niğbolu Haçlı Seferi'ne öncülük etti» (m-024250, devletler.js, 1396-09-25)" },
 
 
 // ═══════════════════════════════════════════════════════════════════
@@ -382,11 +376,6 @@ window.KRONOLOJI_BALKAN = [
 
 
 
-{ taraflar: ["osmanli","bulgaristan-prensligi"], "kunye_disi":true, kimlik:"m-015947","toprak":false,  t:"1870-03-11", b:"Bulgar Eksarhlığı kuruldu — Bulgar kilisesi bağımsızlığını kazandı", tur:"din",
-  onem:5, dunya:3, kapsam:"dis", etiket:["din","sosyal","siyaset","konu-siyasi","konu-din","konu-sosyal"],
-  yer_id:"İstanbul",
-  d:"Sultan Abdülaziz'in fermanıyla Fener Rum Patrikhânesi'nden bağımsız bir Bulgar Ortodoks Eksarhlığı kuruldu; bu kurumsal ayrılık, sonraki sekiz yıl içinde siyasi bağımsızlık talebinin kültürel-dinî zeminini hazırladı ve Balkan milliyetçiliğinde bir dönüm noktası oldu. Osmanlı yönetimi Rusya'yı dengelemek amacıyla bu adımı destekledi.",
-  kaynak:"TDV `bulgaristan`: 'Ancak Gülhane Hatt-ı Hümâyunu’ndan da faydalanarak önce bir Bulgar papaz evi, 11 Mart 1870 tarihinde de müstakil Bulgar kilisesi kuruldu.'" },
 
 
 

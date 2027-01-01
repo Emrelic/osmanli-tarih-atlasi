@@ -12,7 +12,7 @@ window.EKOKUMA_OSMANLI_HAKEM = [
 
 { id:"tartisma-bagdat-1534-alinis-gunu-tdv-28-kasim", tur:"tartisma", yayin_adayi:true,
   baslik:"Bağdat'ın alınış günü: TDV 28 Kasım 1534 der",
-  olay:["1534-11-28|Bağdat Osmanlı'ya geçti","1534-11-28|Bağdat'ın fethi — Irakeyn Seferi"],
+  olay:["1534-11-28|Bağdat'ın fethi — Irakeyn Seferi","1534-11-28|Bağdat'ın fethi — Irakeyn Seferi"],
   kisa:"TDV'ye göre Bağdat kalesindeki Safevî muhafızı kaçınca şehir kolayca ele geçti (21 Cemâziyelevvel 941 / 28 Kasım 1534). Atlas da 28 Kasım yazar.",
   metin:"TDV 'Irakeyn Seferi' maddesine göre Osmanlı ordusu Hemedan ve Kasrışîrin üzerinden Bağdat'a yöneldi; yürüyüşte epey kayıp verdi. Ordu Bağdat önlerine geldiğinde kaledeki Safevî muhafızı Tekelü Mehmed Han şehri bırakıp Şîraz'a kaçtı ve şehir 'kolayca ele geçirildi (21 Cemâziyelevvel 941 / 28 Kasım 1534)'. Kanûnî Sultan Süleyman orada dört ay kaldı ve İmâm-ı Âzam Türbesi'ni cami, medrese, imaret, ribât ve hamam ilâvesiyle yeniden yaptırdı. İbrâhim Paşa Tebriz'e 25 Muharrem 941'de (6 Ağustos 1534) girmişti. TDV 'Bağdat' maddesi ise yalnız yılı verir: Kanûnî 1534'te Bağdat'a girdi.",
   kesinlik:"tartismali",

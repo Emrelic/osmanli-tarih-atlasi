@@ -1227,11 +1227,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Turnadağ Savaşı'nda Alâüddevle'nin ölümünün ardından Şehsuvaroğlu Ali Bey beyliğin başına geçti ve Osmanlı hâkimiyetini tanıyarak tâbi statüsünde yönetime devam etti. Bu, beyliğin bağımsızlığının fiilen sona erdiği ama tüzel varlığının yedi yıl daha sürdüğü bir dönemin başlangıcıydı.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-010615","toprak":false,  odak_yer:["Halep","Elbistan"], taraflar:["dulkadir"], t:"1516-08-24", b:"Ali Bey Mercidâbık Savaşı'na katıldı", tur:"savas",
-  onem:3, dunya:5, kapsam:"dis", etiket:["Mercidâbık", "Memlük", "Osmanlı", "konu-askeri"],
-  yer_id:"", kapsam_genis:true,
-  d:"Osmanlı'ya tâbi olan Şehsuvaroğlu Ali Bey, Yavuz Sultan Selim'in Memlüklere karşı yürüttüğü Mercidâbık Savaşı'na Osmanlı ordusu safında katıldı. Bu katılım, beyliğin Osmanlı'ya bağlılığının askerî bir kanıtıydı.",
-  kaynak:"dulkadirogullari" },
 
 
 { kimlik:"m-010682","toprak":false,  odak_yer:["Hattuşa","Kırşehir"], taraflar:["dulkadir"], t:"1519-01-01", b:"Bozoklu Şeyh Celâl isyanının bastırılmasına katkı", tur:"isyan",

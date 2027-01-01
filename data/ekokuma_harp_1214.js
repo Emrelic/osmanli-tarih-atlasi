@@ -24,7 +24,7 @@ window.EKOKUMA_HARP_1214 = [
 
 { id:"harp-memluk-ates-direnci", tur:"tartisma", yayin_adayi:false,
   baslik:"Memlükler ateşli silahı neden geç ve isteksiz benimsedi?",
-  olay:["1510-11-01|Kansu Gavri'nin tüfekçi birliği","1516-08-24|Mercidâbık Muharebesi"],
+  olay:["1510-11-01|Kansu Gavri'nin tüfekçi birliği","1516-08-24|Mercidabık Zaferi"],
   kisa:"Memlükler ateşli silahı çok önce tanıdı, ama atlı ve okçu kültürü onu ordu çekirdeğine sokmadı. Kansu Gavri 1510'da bir tüfekçi birliği kurdu, 1514'te dağıttı. Mercidâbık'ta topun payı kaynakta net değil.",
   harp:{ ad:"Atlı okçu/mızraklı memlük ordusu ve ateşli silahın geç benimsenmesi",
     tanim:"Memlük askerî düzeni: satın alınıp yetiştirilen atlı kölelerin (memlüklerin) süvari merkezli furusiyya geleneği.",

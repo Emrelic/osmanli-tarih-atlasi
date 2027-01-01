@@ -5,7 +5,7 @@ window.EKOKUMA_DENIZ_SAVAS_3 = [
 
 { id:"deniz-seferi-girit-1645", tur:"deniz-savasi",
   baslik:"Girit Seferi: donanmanın çıkışı ve Hanya'nın alınışı (1645)",
-  olay:["1645-06-23|Girit Savaşı başladı — Osmanlı donanması Aya Todori önüne geldi","1645-08-22|Hanya'nın fethi — elli dört günlük kuşatmanın sonu"],
+  olay:["1645-06-23|Girit Savaşı başladı — Osmanlı donanması Aya Todori önüne geldi","1645-08-22|Girit seferinin başlaması ve Hanya'nın fethi"],
   kisa:"Donanma 'Malta seferi' adıyla yola çıktı; Girit hedefi denizde, emir okununca açıklandı. Hanya 54 günlük kuşatmadan sonra sulhle teslim oldu.",
   metin:"Kâtib Çelebi'ye göre Kapudan Paşa, 'Malta seferi' adıyla donanmayla yola çıktı (30 Nisan 1645, neşredenin çevirisi). Sakız'da Anadolu, Termeş'te Rumeli askeri donanmaya katıldı; Avarin'de Tunus ve Trablus kadırgaları geldi. Limandan çıkılınca beyler ve kapudanlar toplanıp Girit'e me'mur olduklarını bildiren hatt-ı şerif okundu; Manya Burnu'na gidildi, Çuka adası yakınında yatılıp Girit kıyısına çıkıldı. Aya Todori adasındaki kale alındı (23 Haziran 1645, neşredenin çevirisi), ardından Hanya kuşatıldı. Kuşatmanın 54. gününde beyaz sancak dikildi; kale sulhle teslim oldu, Venedikliler gemilerle gitti. Kaynak teslim gününü 28 Cumâdelâhire (21 Ağustos 1645, neşredenin çevirisi) verir.",
   kesinlik:"tartismali",
@@ -23,7 +23,7 @@ window.EKOKUMA_DENIZ_SAVAS_3 = [
 
 { id:"deniz-seferi-kibris-1570", tur:"deniz-savasi",
   baslik:"Kıbrıs Çıkarması (1570): Limasol ve Tuzla (Larnaka)",
-  olay:["1570-07-02|Osmanlı ordusu Limasol'u ele geçirdi — Kıbrıs'taki ilk fetih"],
+  olay:["1570-07-02|Kıbrıs çıkarması: Limasol'un alınışı"],
   kisa:"Çıkarma günü kaynaklarda çelişir: BOA gemi jurnali Tuzla çıkarmasını 4 Temmuz 1570 verir, Kâtib Çelebi 24 Temmuz. Limasol'a 2 Temmuz'da varıldı.",
   metin:"Donanma 1570'te İstanbul'dan çıktı, Finike'de yaklaşık üç hafta bekledi. Arşiv jurnallerine göre Finike'den 30 Haziran'da ayrıldı, 2 Temmuz'da Limasol önüne geldi, askerler çıkıp kaleyi aldı ve donanma geceyi orada geçirdi; asıl çıkarma noktası Tuzla (Larnaka) idi. Tanrıvermiş, Tuzla'ya çıkarmaya 4 Temmuz 1570'te başlandığını yazar. Kâtib Çelebi ise donanmanın Beşiktaş'tan Mayıs 1570'te salıp Finike'de yirmi gün durduğunu, Kıbrıs'ın güneyinde Tuzla kıyısına 20 Safer 978'de (24 Temmuz 1570) demir attığını söyler. İki kaynak arasındaki yaklaşık yirmi günlük fark çözülmedi.",
   kesinlik:"tartismali",

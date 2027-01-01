@@ -3038,20 +3038,6 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Czech Republic 'Second Republic, 1938-39' https://countrystudies.us/czech-republic/29.htm : \"agreed on the establishment of an autonomous government, which was constituted on October 8, 1938.\"" },
 
 
-{ kimlik:"m-018027","toprak":true,  t:"1938-11-02",
-  b:"I. Viyana Hakemliği: Güney Slovakya Macaristan'a verildi",
-  tur:"toprak-kazanc",
-  onem:4,
-  dunya:3,
-  kapsam:"dis",
-  etiket:["toprak-kazanc", "hakemlik", "konu-diplomasi"],
-  taraflar:["macaristan-naiplik", "cekoslovakya", "almanya", "italya"],
-  gun:"2 Kasım 1938 (USHMM 1938 Key Dates; Avalon)",
-  yer:"Kassa (Košice)", yer_id:"Kassa (Košice)",
-  yer_kon:[48.72, 21.26],
-  d:"Münih'in ardından Almanya ve İtalya'nın hakemliğiyle Macaristan, Çekoslovakya'dan Güney Slovakya'yı ve Karpat-Rusya'nın güney ucunu aldı. Macaristan'ın 1938-41 arasındaki dört toprak kazanımının ilkidir.",
-  kaynak:"USHMM '1938 Key Dates' https://encyclopedia.ushmm.org/content/en/article/1938-key-dates : \"Hungary acquires southern Slovakia and a small part of southern Subcarpathian Rus from Czechoslovakia in an international agreement. This agreement is known as the First Vienna Award.\" · Avalon 'Armistice Agreement with Hungary' https://avalon.law.yale.edu/wwii/hungary.asp : \"The Vienna Arbitration Award of November 2, 1938\"",
-  ic_not_d:"Hakemlik Viyana'da verildi; yer_kon kazanılan bölgenin merkezi (temsilî). Çekoslovakya grubu da yazabilir — mükerrer denetimi. · İkinci tanıklık (ORTA-AVRUPA): USHMM '1938: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1938-key-dates (özet: \"First Vienna Award Grants Czechoslovak Territory to Hungary\" başlığı) · USHMM 'Czechoslovakia' https://encyclopedia.ushmm.org/content/en/article/czechoslovakia : \"Hungary annexed territory in southern Slovakia\"" },
 
 { kimlik:"m-018028","toprak":false,  t:"1938-11-09",
   b:"Kristallnacht: Almanya ve ilhak topraklarında Yahudilere karşı kitlesel şiddet",

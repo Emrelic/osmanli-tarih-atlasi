@@ -619,20 +619,6 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"20.000 kişilik Türk kuvveti karşısında Ağustos 1101’de Merzifon yakınlarında bozguna uğradılar." },
 
 
-{ kimlik:"m-005177","toprak":true,  t:"1104-01-01",
-  tur:"hukumdar",
-  b:"Gümüştegin Gazi Sivas'ta öldü, Malatya elden çıktı",
-  gun:"1104 (TDV yıl verir)",
-  yer:"Sivas", yer_id:"Sivas",
-  kisiler:"Gümüştegin Gazi, Emîr Gazi",
-  d:"Ağustos 1103'te Maraş yakınında I. Kılıcarslan'a yenilen Gümüştegin bir süre sonra öldü. Ölümü hânedanı sarstı; Malatya Selçuklulara teslim edildi ve taht kavgaları başladı; oğlu Emîr Gazi başa geçti.",
-  taraflar:["danismendli"],
-  etiket:["hanedan","konu-siyasi"],
-  onem:4,
-  dunya:1,
-  kapsam:"ic",
-  kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER)",
-  alinti:"Bu bozgundan bir süre sonra da Gümüştegin Sivas’ta vefat etti (1104). Onun ölümü ile Dânişmendliler büyük bir sarsıntı geçirdiler" },
 
 { kimlik:"m-005178","toprak":true,  t:"1104-01-01",
   tur:"tabi",
@@ -942,20 +928,6 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Ahmed on ay emirlik mevkiinde bulunduktan sonra öldü ve yerine altı yaşındaki yeğeni ve İbrâhim’in oğlu Sökmen geçti (1128-1185).",
   ic_not:"İbrâhim'in ölümü '1126 veya 1127' — TDV kararsız, ayrı madde açılmadı." },
 
-{ kimlik:"m-005444","toprak":true,  t:"1129-01-01",
-  tur:"toprak-kazanc",
-  b:"Dânişmendliler Ankara, Çankırı, Kastamonu ve Karadeniz kıyılarını denetimine aldı",
-  gun:"1129 (TDV yıl verir)",
-  yer:"Kastamonu", yer_id:"Kastamonu",
-  kisiler:"Emîr Gazi",
-  d:"Anadolu'nun en güçlü devleti hâline gelen Dânişmendliler kuzeyde Ankara'dan Karadeniz kıyılarına uzanan bölgeyi kontrol altına aldı. 1132'de Bizans'ın istilâ ettiği Kastamonu yöresini de geri aldılar.",
-  taraflar:["danismendli"],
-  etiket:["toprak-kazanc","konu-askeri"],
-  onem:4,
-  dunya:1,
-  kapsam:"dis",
-  kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER)",
-  alinti:"Anadolu’nun en güçlü devleti haline gelen Dânişmendliler 1129 yılında Ankara, Çankırı, Kastamonu ve Karadeniz sahillerini kontrol altına aldılar." },
 
 { kimlik:"m-005457","toprak":false,  t:"1130-01-01", yer_id:"Dvin",
   tur:"hukumdar",
@@ -1671,19 +1643,6 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
 
 
 
-{ kimlik:"m-006861","toprak":true,  odak_yer:["Tiflis"], t:"1232-01-01",
-  tur:"savas",
-  b:"Selçuklu kumandanları Gürcistan'a sefer yaptı; Rusudan barış isteyip kızını Selçuklu şehzadesine nikâhladı",
-  gun:"1232 (TDV yıl verir)",
-  kisiler:"Kemâleddin Kâmyâr, Mübârizüddin Çavlı, Kraliçe Rusudan, I. Alâeddin Keykubad",
-  d:"I. Alâeddin Keykubad devrinde Kemâleddin Kâmyâr ve Mübârizüddin Çavlı bazı Gürcü kalelerini aldı. Karşı koyamayan Kraliçe Rusudan barış istedi ve kızı Tamara'yı II. Gıyâseddin Keyhusrev'e vermeyi kabul etti.",
-  taraflar:["gurcistan","selcuklu"],
-  etiket:["savas","konu-askeri"],
-  onem:3,
-  dunya:2,
-  kapsam:"dis",
-  kaynak:"TDV: gurcistan (GÜRCİSTAN)",
-  alinti:"1232’de Kemâleddin Kâmyâr ile Mübârizüddin Çavlı Gürcistan’a sefer düzenlemiş ve bazı kaleleri ele geçirmişlerdi" },
 
 
 { kimlik:"m-006896","toprak":false,  t:"1235-01-01",
@@ -1748,21 +1707,6 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"Keyhusrev’in hükümdarlığının ilk yıllarında Âmid Selçuklu topraklarına katıldı (1240).",
   ic_not:"🟡 Âmid'in kimden alındığı TDV cümlesinde YOK. eyyubi-hisnikeyfa taraflığı ÇIKARIMDIR: eyyubiler tablosu kolu 'Hısnıkeyfâ ve Âmid Kolu' diye adlandırır ve el-Kâmil 1232'de Âmid'i almıştı. Kapıda doğrulanmadıysa taraf düşürülsün." },
 
-{ kimlik:"m-006986","toprak":false,  t:"1240-01-01", yer_id:"Malatya",
-  tur:"isyan",
-  b:"Baba İshak önderliğinde Türkmen ayaklanması",
-  gun:"1240 (TDV yıl verir)",
-  yer:"Malatya → Kırşehir (Malya ovası)",
-  kisiler:"Baba İshak, II. Gıyâseddin Keyhusrev",
-  d:"Moğol istilâsından kaçıp yoksulluk içinde kalan Malatya yöresi Türkmenleri Baba İshak'ın işaretiyle ayaklandı ve devlet kuvvetlerini yendi. Baba İshak asıldıktan sonra da süren ayaklanma Kırşehir'in Malya ovasında kanlı biçimde bastırıldı; ordunun zaafı ortaya çıktı.",
-  taraflar:["selcuklu"],
-  etiket:["isyan","konu-dini"],
-  onem:4,
-  dunya:2,
-  kapsam:"ic",
-  kaynak:"TDV: selcuklular (SELÇUKLULAR); TDV germiyanogullari (Germiyanlıların 1239'da isyan sırasında Malatya'da Selçuklu hizmetinde olduğu)",
-  alinti:"Malatya bölgesindeki Türkmenler 1240 yılında Horasanlı Baba İshak’ın işareti üzerine ayaklanıp devlet kuvvetlerini mağlûp ettiler",
-  ic_not:"🟡 germiyanogullari isyanı 1239'a koyar ('1239’da Baba İshak isyanı sırasında'); selcuklular 1240. selcuklular esas." },
 
 { kimlik:"m-007036","toprak":true,  t:"1243-01-01",
   tur:"tabi",

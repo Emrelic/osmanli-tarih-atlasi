@@ -9072,28 +9072,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "1001-01-01 yalnız \"11. yy ilk yılları\" demektir."
  },
- { "kimlik":"m-004195","toprak":true,  "odak_yer":["Gazne"], 
-  "t": "1010-01-01",
-  "b": "Gazneli Mahmud Sind'i tamamen ele geçirdi; Habbârî Emirliği bitti",
-  "tur": "toprak-kayip",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "toprak-degisimi"
-  ],
-  "yer": "Mansura (Sind)",
-  "taraflar": [
-   "gazneli",
-   "habbari"
-  ],
-  "d": "TDV'ye göre Gazneli Mahmud 1010'da Sind'i tamamen ele geçirdi. Majumdar V ise Mahmud'un Somnath dönüşünde (1026) Mansûre hükümdarı \"mürted Müslüman\" Khafif'i yendiğini anlatır; Majumdar VI Mahmud'un 1010'da Multan'ı aldığını, Mansûre'yi de muhtemelen denetlediğini söyler.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Sind» maddesi (Azmi Özcan), https://islamansiklopedisi.org.tr/sind (22.10.2026'da okundu), «Sind»: \"Gazneli Mahmud 1010’da Sind’i tamamen ele geçirdi\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Ghaznavid Invasion»: \"defeated its ruler Khafif, an apostate Muslim\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «Sind: The Sumras»: \"Sultan Mahmud established his authority over Multan in A. D. 1010\"",
-  "gun": "1010",
-  "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ (iki kaynak): TDV Sind 1010 (esas); Majumdar V Mansûre hükümdarı Khafif'in Mahmud tarafından 1025-26'da yenildiğini yazar. Habbârî t=1010 TDV'ye göre alındı, 1026 alternatifi burada beyan edilir."
- },
+ { "kimlik": "m-004195", "toprak": true, "odak_yer": ["Gazne"], "t": "1010-01-01", "b": "Gazneli Mahmud Sind'i tamamen ele geçirdi; Habbârî Emirliği bitti", "tur": "toprak-kayip", "onem": 4, "dunya": 2, "kapsam": "ic", "etiket": ["konu-siyasi", "toprak-degisimi", "konu-askeri"], "yer": "Mansura (Sind) · Multan", "taraflar": ["gazneli", "habbari"], "d": "Gazneli Mahmud, Mültan'da bıraktığı Suhpal'ın irtidad edip ayaklanması üzerine şehri 398/1008'de, Ebü'l-Fütûh'un tekrar ele geçirmesi üzerine 400/1010'da yeniden zaptetti; aynı yıl Sind'i tamamen ele geçirdi ve Mansûre'deki Habbârî Emirliği sona erdi. Mansûre'nin 1026'da, Somnath dönüşünde hükümdarı Khafif'in yenilmesiyle alındığı da yazılır.", "kaynak": "TDV İslâm Ansiklopedisi, «Sind» maddesi (Azmi Özcan), https://islamansiklopedisi.org.tr/sind (22.10.2026'da okundu), «Sind»: \"Gazneli Mahmud 1010’da Sind’i tamamen ele geçirdi\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Ghaznavid Invasion»: \"defeated its ruler Khafif, an apostate Muslim\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «Sind: The Sumras»: \"Sultan Mahmud established his authority over Multan in A. D. 1010\" · TDV: multan (MÜLTAN): 'Gazneli Mahmud, 398’de (1008) ve arkasından Ebü’l-Fütûh’un tekrar ele geçirmesi sebebiyle 400’de (1010) şehri zaptetti.' · TDV: sind (SİND): 'Gazneli Mahmud 1010’da Sind’i tamamen ele geçirdi.' · TDV İslâm Ansiklopedisi, «Sind» maddesi, https://islamansiklopedisi.org.tr/sind | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Arabs in India: Sindh» (Mansurah ve Multan iki bağımsız devlet) | R. C. Majumdar (ed.), The Hi", "gun": "400 (1010)", "kesinlik": "yil", "ic_not": "ÇELİŞKİ (iki kaynak): TDV Sind 1010 (esas); Majumdar V Mansûre hükümdarı Khafif'in Mahmud tarafından 1025-26'da yenildiğini yazar. Habbârî t=1010 TDV'ye göre alındı, 1026 alternatifi burada beyan edilir.", "yer_id": "Multan", "ic_not_ikiz": "İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «TDV'ye göre Gazneli Mahmud 1010'da Sind'i tamamen ele geçirdi. Majumdar V ise Mahmud'un Somnath dönüşünde (1026) Mansûre hükümdarı \"mürted Müslüman\" Khafif'i yendiğini anlatır; Majumdar VI Mahmud'un 1010'da Multan'ı aldığını, Mansûre'yi de muhtemelen denetlediğini söyler.» ‖ «Gazneli Mahmud Mültan'ı yeniden aldı ve Sind'i tamamen ele geçirdi» (m-004194, kronoloji_cok_once1281_hint_amerika.js, 1010-01-01 · 400/1010 (TDV yıl verir)) metni: «Mültan'da bıraktığı Suhpal'ın irtidad edip ayaklanması üzerine Mahmud şehri 398/1008'de, Ebü'l-Fütûh'un tekrar ele geçirmesi üzerine 400/1010'da yeniden zaptetti. TDV'nin 'sind' maddesine göre Mahmud aynı yıl Sind'i tamamen ele geçirdi.» ‖ «Habbârî (Hebbârî) Emirliği — Mansûre / Sind sona erdi» (m-021732, devletler.js, 1010-01-01) notu: (yalnız yılı biliniyor)" },
  { "kimlik":"m-004202","toprak":false,  "odak_yer":["Delhi"], 
   "t": "1011-01-01",
   "b": "Mahmud Taneşvar'a yürürken Delhi Racası Hindu şeflerini savunmaya çağırdı",
@@ -12630,28 +12609,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "96 (715)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005573","toprak":true,  "odak_yer":["Semerkant"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1141-01-01",
-  "b": "Karahıtaylar Fergana'ya hâkim oldu",
-  "tur": "isgal",
-  "taraflar": [
-   "karahitay",
-   "bati-karahanli"
-  ],
-  "yer": "Kâsân (Guishan)",
-  "d": "Fergana 1141'de (Katvan savaşı sonrası) Karahıtay hâkimiyetine girdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «1141’de burası Karahıtaylar’ın hâkimiyeti altına girdi»",
-  "gun": "1141",
-  "kesinlik": "yil",
-  "ic_not": "TDV Karahıtaylar: Katvan savaşı 5 Safer 536 / 9 Eylül 1141; Fergana'nın geçişi yıl hassasiyetiyle TDV Fergana'dan."
- },
  { "kimlik":"m-006551","toprak":true,  "odak_yer":["Semerkant"], 
   "onem": 2,
   "dunya": 1,
@@ -12762,29 +12719,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "191 (807)",
   "kesinlik": "yil",
   "ic_not": "Karluk'un Abbâsî'ye dönüş yılı TDV Taşkent'te verilmez. TDV Karluklar IX. yüzyıl için «Taşkent, Fergana ve Kâşgar’ı ilhak ederek» der (tarihsiz)."
- },
- { "kimlik":"m-005574","toprak":true,  "odak_yer":["Nîşâbur"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1141-01-01",
-  "b": "Karahıtaylar Katvan'da Sencer'i yenip Mâverâünnehir'e (Şâş dahil) hâkim oldu",
-  "tur": "savas",
-  "taraflar": [
-   "karahitay",
-   "buyuk-selcuklu",
-   "bati-karahanli"
-  ],
-  "yer": "Taşkent",
-  "d": "Katvan savaşında (5 Safer 536 / 9 Eylül 1141) Karahıtaylar Selçuklu Sultanı Sencer'i ağır bozguna uğrattı; Mâverâünnehir Karahıtay hâkimiyetine girdi, Batı Karahanlı Mahmud Han ülkeyi terk etti.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Karahıtaylar» md., https://islamansiklopedisi.org.tr/karahitaylar: «Yeh-lü Ta-şi daha sonra da Sultan Sencer’i Katvân savaşında ağır bir bozguna uğrattı (5 Safer 536 / 9 Eylül 1141).» · TDV İslâm Ansiklopedisi, «Endican» md., https://islamansiklopedisi.org.tr/endican: «1141’de Mâverâünnehir’in diğer bölgeleriyle birlikte Karahıtaylar’ın eline geçti.»",
-  "gun": "1141 (9 Eylül savaş günü; Şâş'ın geçişi için yıl)",
-  "kesinlik": "yil",
-  "ic_not": "Katvan 9 Eylül 1141 savaş günüdür; Şâş'ın Karahıtay'a geçiş günü TDV Taşkent'te verilmez (yıl hassasiyeti, TDV Endican/Fergana Mâverâünnehir genel cümlesi). BEYANLI YAKLAŞIKLIK: Şâş'a özel Karahıtay tanığı bulunamadı."
  },
  { "kimlik": "m-006523", "toprak": true, "odak_yer": ["Balasagun"], "onem": 3, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "t": "1210-01-01", "b": "Hârizmşah Alâeddin Muhammed İlâmış'ta Karahıtaylar'ı yendi, Mâverâünnehir'e hâkim oldu", "tur": "savas", "taraflar": ["harizmsah", "karahitay"], "yer": "Taşkent", "d": "Hârizmşah Alâeddin Muhammed Buhara'yı 1207'de aldı, 1210'da İlâmış sahrasında Karahıtay ordusunu yenip Endican ve çevresine hâkim oldu; Taşkent XIII. yüzyıl başlarında Hârizmşahlar'ın eline geçti.", "kaynak": "TDV İslâm Ansiklopedisi, «Hârizmşahlar» md., https://islamansiklopedisi.org.tr/harizmsahlar: «Sonuçta bunu başardı ve Buhara’yı zaptetti (1207); daha sonra da İlâmış sahrasında Karahıtay ordusunu tekrar yenerek Endican ve çevresine hâkim oldu (1210).» · TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «VII. (XIII.) yüzyılın başlarında Hârizmşahlar’ın eline geçen şehir 1220’de Cengiz Han tarafından istilâ edildi.»", "gun": "1210 (Taşkent için yıl TDV'de yok)", "kesinlik": "yil", "ic_not": "BEYANLI YAKLAŞIKLIK: TDV Taşkent yalnız «XIII. yüzyılın başlarında» der; 1210 TDV Hârizmşahlar/Endican'ın İlâmış zaferi yılıdır (Şâş'ın geçişi için komşudan alındı). Karahıtay künyesi t=1211 ile uyumlu. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + Barthold; [yalnız yıl teyitli; gün teyitsiz]. Barthold Ilamış zaferini 1210'a koyar ama aynı anlatıda 1211-12 tarihli ikinci bir zafer iddiasını (Juzjani) yalnız tek kaynakta bulur; atlasın 1210'u Barthold ile uyumlu. Kayıttaki 'beyanlı yaklaşıklık' notu hafifletilebilir. [k2: V. V. Barthold, Turkestan (London 1928), Chronological Summary: «1210 ... victory of the Khwarazm-shah in the plain of Ilamish» (ayrıca ana metin s. 383 civarı: Tayanku'nun Ilamish ovasında yenilmesi) — https://archive.org/details/in.ernet.dli.2015.282460]", "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Hârizmşah Alâeddin Muhammed İlâmış sahrasında Karahıtay ordusunu yendi, Mâverâünnehir elden çıktı» (m-023032, devletler.js, 1210-01-01)" },
  { "kimlik":"m-002030","toprak":false,  "odak_yer":["Xi'an"], 

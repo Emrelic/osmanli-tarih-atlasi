@@ -75,8 +75,8 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Gelibolu 1416: sahte ricat, iki ateş arasında kalan Osmanlı donanması",
   "olay": [
-   "1416-05-29|Venedik Gelibolu açıklarında Osmanlı donanmasını yendi",
-   "1416-05-29|Gelibolu deniz savaşı — Osmanlı donanmasının imhası"
+   "1416-05-29|Gelibolu deniz yenilgisi (Venedik)",
+   "1416-05-29|Gelibolu deniz yenilgisi (Venedik)"
   ],
   "kisa": "Pietro Loredan'ın Venedik filosu, Gelibolu'da Çalı Bey komutasındaki Osmanlı donanmasını yendi; Çalı Bey öldü.",
   "metin": "Çalı Bey komutasındaki Osmanlı donanması 1414'ten beri Kiklad Adaları'ndaki Venedik ticaret noktalarına (Paros, Andros, Milos) saldırıyordu. Karşılık olarak Venedik, Pietro Loredan komutasında bir filo gönderdi. Loredan'ın raporuna göre filo 24 Mayıs'ta Bozcaada'ya, 27 Mayıs'ta Gelibolu Boğazı'na vardı. Loredan önce bir elçiyle görüşmek istedi; Osmanlılar kıyıdan yoğun ok attı. Sonraki gün şafakta Loredan iki gemiyi sultanla görüşmeye yolladı, Osmanlılar bunlara saldırınca sahte ricat yaptı ve Girolamo Minotto'nun gemilerini Osmanlı donanmasının arkasına dolandırdı. İki ateş arasında kalan Osmanlı gemileri limana çekildi. Raporda çarpışma sabah sularında iki saat sürer. Çalı Bey öldü, Venedik galip geldi. Savaşı Aşıkpaşazade, Neşri ve Anonim Tevarih anmaz; ayrıntı Loredan'ın raporundan gelir.",
@@ -90,8 +90,8 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Gelibolu 1416: 15 mi 17 mi Venedik gemisi, 27 gemi ve 1100 esir",
   "olay": [
-   "1416-05-29|Venedik Gelibolu açıklarında Osmanlı donanmasını yendi",
-   "1416-05-29|Gelibolu deniz savaşı — Osmanlı donanmasının imhası"
+   "1416-05-29|Gelibolu deniz yenilgisi (Venedik)",
+   "1416-05-29|Gelibolu deniz yenilgisi (Venedik)"
   ],
   "kisa": "Venedik filosu kaynağa göre 15 ya da 17 gemiydi; Dukas'a göre 27 Osmanlı gemisi alındı, 1100 esir tutuldu.",
   "metin": "Venedik filosunun büyüklüğü kaynaklarda farklıdır. Çiftçi, Romanin'e dayanarak Loredan komutasında 15 gemilik bir donanmadan söz eder; Dukas'a göre ise Adriyatik'ten 10 gemi çıkmış, Eğriboz, Girit ve Kiklad Adaları'ndan 7 gemi daha katılmıştır, yani 17. Osmanlı tarafının gemi sayısı makalede verilmez. Dukas'a göre Venedikliler toplamda 27 Osmanlı gemisini ele geçirip Bozcaada limanına döndü. Romanin ve Cappelletti'ye dayanan dipnotta esir sayısı, Osmanlı safına geçmiş Venedikli Giorgio Calergi ile Katalan, Sicilyalı, Provanslı ve Cenevizliler dahil 1100 kişidir. Dukas'a göre esirlerin bir kısmı serbest bırakıldı, bir kısmı Bozcaada'da kazığa oturtuldu. Venedik amirali Loredan çok sayıda yara aldı; Osmanlı amirali Çalı Bey öldü. Asker, top, tüfek sayısı ve Osmanlı zayiatı kaynakta yoktur.",

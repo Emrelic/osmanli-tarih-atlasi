@@ -163,10 +163,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"On üç yıl sürecek savaş başladı; iki taraf da kesin sonuç alamadı ama Macaristan yıkıma uğradı. Savaş Habsburg maliyesini imparatorluk yardımlarına ve Alman prenslerine bağımlı hâle getirdi.",
   kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden savaş\"", ic_not_kaynak:"depo savaslar.js (savas_basi 1593-07-01)" },
 
-{ kimlik:"m-011895","toprak":true,  t:"1596-10-26", b:"Haçova bozgunu", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"Haçova'da Habsburg-Erdel ordusu ağır yenilgi aldı ve Eğri Osmanlı eline geçti. Yenilgi, Uzun Savaş'ın Habsburg tarafında beklentileri düşürdü.",
-  kaynak:"TDV İslâm Ansiklopedisi, «macaristan» ve «avusturya» arama özeti: Haçova meydan savaşı 1596 [yalnız yıl teyitli; gün 26 Ekim teyitsiz]", yer_kon:[47.82,20.72] },
 
 { kimlik:"m-011937", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI (kaynak 'in the years around 1600' diyor)","toprak":false,  t:"1600-01-01", b:"Tycho Brahe ve Kepler'in Prag sarayında buluşması", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","kultur","konu-bilim","konu-kultur","konu-imar","konu-kesif"], yer_id:"Prag",
   d:"II. Rudolf'un Prag sarayında astronomlar Tycho Brahe ile Johannes Kepler aynı anda görevliydi. Brahe'nin gözlem verileri Kepler'in eline geçti ve gezegen hareketleri yasalarının yolunu açtı; modern astronominin doğduğu masa bir Habsburg sarayındaydı.",

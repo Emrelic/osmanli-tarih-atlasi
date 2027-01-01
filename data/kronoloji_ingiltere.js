@@ -209,10 +209,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"II. Edward'ın büyük ordusu, Robert Bruce'un çok daha küçük İskoç kuvveti karşısında ağır bir bozguna uğradı; savaş, İskoç bağımsızlığının fiilen güvence altına alındığı dönüm noktası sayılır. Yenilgi II. Edward'ın iktidarını da derinden sarstı.",
   kaynak:"A Dictionary of World History (OUP), «Bannockburn, Battle of (24 June 1314)» https://www.oxfordreference.com/display/10.1093/acref/9780199685691.001.0001/acref-9780199685691-e-348 — «Bannockburn, Battle of (24 June 1314)» ; el-kitabi", yer_kon:[56.09,-3.91] },
 
-{ kimlik:"m-008160","toprak":true,  t:"1328-05-04", b:"Edinburgh-Northampton Antlaşması — İskoç bağımsızlığı tanındı", tur:"antlasma",
-  onem:5, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kayip","iskocya","ingiltere","konu-askeri","konu-diplomasi"],
-  d:"III. Edward'ın naipliği döneminde imzalanan antlaşmayla İngiltere, Robert Bruce'u İskoçya kralı ve İskoçya'nın bağımsızlığını resmen tanıdı. Barış kısa sürdü; III. Edward reşit olduktan sonra antlaşmayı tanımayıp savaşı yeniden başlattı.",
-  kaynak:"The Oxford Companion to British History (OUP), «Northampton, treaty of (1328)» https://www.oxfordreference.com/display/10.1093/acref/9780199677832.001.0001/acref-9780199677832-e-3107 — «On 4 May 1328 Edward III ... recognized Robert I (Bruce) as king» ; el-kitabi", yer_id:"Edinburg", ic_not_t:"eski gün 1328-05-01 yalnız güvensiz kaynakta (el-kitabi); Oxford Companion: 4 Mayıs 1328 (Northampton onayı; Edinburgh imzası 17 Mart 1328). 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014)" },
 
 // ═════════════ B) YÜZYIL SAVAŞLARI'NIN BAŞLANGICI (1327-1360) ═════════════
 
@@ -1134,11 +1130,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Disraeli'nin öncülük ettiği Berlin Kongresi, Ayastefanos Antlaşması'nın Rusya'ya tanıdığı aşırı kazanımları geriye çekerek Osmanlı topraklarının büyük bölümünü Osmanlı'da bıraktı; Disraeli bunu 'onurlu bir barış' olarak Britanya'ya sundu. Antlaşma, Balkanlar'ın sınırlarını yeniden çizerek 20. yüzyıl başına kadar sürecek bölgesel gerginliklerin de zeminini oluşturdu.",
   kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_rusya.js ve kronoloji_habsburg.js ile BİREBİR eşleştirildi" },
 
-{ kimlik:"m-016255","toprak":true,  t:"1882-09-13", b:"Tell el-Kebir Savaşı — Britanya Mısır'ı işgal etti", tur:"isgal",
-  onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","birlesik-krallik","konu-askeri"],
-  yer_id:"Kahire",
-  d:"Mısır'da Urabi Paşa önderliğindeki millî hareketin Britanya çıkarlarını tehdit etmesi üzerine Britanya kuvvetleri Tell el-Kebir'de Mısır ordusunu kesin biçimde yendi ve Kahire'ye girdi. İşgal fiilen kalıcı hâle geldi; Mısır'ın Osmanlı'ya bağlılığı nominal olarak 1914'e kadar sürdü.",
-  kaynak:"ingiltere (TDV) + misir (TDV)" },
 
 { kimlik:"m-016280","toprak":false,  t:"1884-01-01", b:"Uluslararası Meridyen Konferansı Greenwich'i başlangıç meridyeni kabul etti", tur:"bilim",
   onem:4, dunya:3, kapsam:"ic", etiket:["bilim","idari","birlesik-krallik","konu-idari","konu-diplomasi","konu-bilim"],

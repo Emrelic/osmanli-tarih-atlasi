@@ -101,10 +101,6 @@ window.KRONOLOJI_IRAN = [
   kaynak:"Encyclopaedia Iranica, madde: AQ QOYUNLU", yer_id:"Tebriz" },
 
 // === C) SAFEVÎ KURULUŞU VE YÜKSELİŞİ — ŞAH İSMAİL (1501-1524) ===============
-{ kimlik:"m-010368","toprak":true,  t:"1501-07-01", b:"Şah İsmail Tebriz'de tahta çıktı — Safevî Devleti kuruldu", gun:"907 / 1501", ic_not_gun:"907 / 1501 — TDV `safeviler` yalnız yıl veriyor; t = `safevi` künyesinin f günü (kaynak değil; devlet künyesinin başlangıç günü devralındı)", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
-  etiket:["kurulus","din","konu-siyasi","konu-hanedan","konu-din"],
-  d:"[Safevî] Erdebil tarikatının genç şeyhi İsmail, Kızılbaş Türkmen boylarının desteğiyle Akkoyunlu artıklarını yenip Tebriz'i ele geçirdi ve kendini şah ilan etti; aynı anda Şiî On İki İmam mezhebini devletin resmî mezhebi ilan etti. İran tarihyazımında bu, ülkenin 900 yıl sonra yeniden birleşik ve bağımsız bir İran devletine kavuşmasının ve bugüne kadar süren Şiî kimliğinin kuruluş anıdır — Kulikovo/1613 düzeyinde bir dönüm noktası.",
-  kaynak:"safeviler (TDV, doğrulanmış — data/olaylar*.js kullanıyor)", yer_id:"Tebriz" },
 { kimlik:"m-010372","toprak":false,  t:"1501-01-01", b:"On İki İmam Şiîliği resmî mezhep ilan edildi", gun:"1501 (yıl; gün kaynakta yok)", ic_not_gun:"17.12 P6: eski 1502-01-01 → 1501-01-01. Yıl 1501: TDV `safeviler` (D-IRAN-1213-3 okuması, Tebriz'e giriş akışı) + A. D. Tanrıverdi, ÇÜSBED 2023 (DOI 10.35379/cusosbil.1255563; Mitchell 2021 s.79-85 dayanağıyla: tahta çıkışın hemen ardından). Gün yok; 07-01 Tebriz'e giriş alt sınırıdır (beyanlı; m-010367 ile aynı).", tur:"din", onem:4, dunya:3, kapsam:"ic",
   etiket:["din","siyaset","konu-siyasi","konu-din"],
   d:"[Safevî] Şah İsmail, o güne dek çoğunlukla Sünni olan İran nüfusunu zorla ve kademeli olarak Şiîleştirme siyaseti başlattı; İran'ı çevresindeki Sünni Osmanlı ve Özbek devletlerinden dinî olarak ayıran bu karar, modern İran'ın mezhebî kimliğinin doğrudan kaynağıdır.",
@@ -127,10 +123,6 @@ window.KRONOLOJI_IRAN = [
   etiket:["askeri","savas","konu-askeri"],
   d:"[Safevî] Kanûnî Sultan Süleyman'ın Irakeyn Seferi'yle başlayan uzun savaş, Bağdat'ın Osmanlı'ya geçmesi (1534) ve yirmi yılı aşan aralıklı çatışmalarla sürdü; Amasya Antlaşması'yla (1555) sona erdi.",
   kaynak:"amasya-antlasmasi (TDV, doğrulanmış — data/olaylar*.js kullanıyor)", yer_id:"Bağdat" },
-{ kimlik:"m-010946","toprak":true,  t:"1534-11-28", b:"Bağdat Osmanlı'ya geçti", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
-  etiket:["askeri","kayip","konu-askeri"],
-  d:"[Safevî] Kanûnî'nin Irakeyn Seferi'nde Bağdat'ın alınması, Şah İsmail'in 1508'de kazandığı Mezopotamya topraklarının kalıcı olarak kaybedilmesi anlamına geliyordu; Bağdat bir daha (kısa 17. yy aralıkları dışında) İran'a dönmedi.",
-  kaynak:"amasya-antlasmasi (TDV, doğrulanmış)", yer_id:"Bağdat" },
 { kimlik:"m-011146","toprak":false,  t:"1548-01-01", b:"Başkent Tebriz'den Kazvin'e taşındı", gun:"1548", ic_not_gun:"1548 — yıl hassasiyeti · TDV `safeviler`, `ilhanlilar`, `kacarlar`, `zendler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"idari", onem:3, dunya:1, kapsam:"ic",
   etiket:["idari","siyaset","konu-siyasi","konu-idari"],
   d:"[Safevî] Osmanlı seferlerine sürekli maruz kalan Tebriz'in güvensizliği yüzünden I. Tahmasb, başkenti daha içeride, savunması kolay Kazvin'e taşıdı; bu, sınır bölgesindeki askerî baskının doğrudan idari sonucuydu.",

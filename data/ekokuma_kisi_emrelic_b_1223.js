@@ -1441,7 +1441,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-yezdicerd-3",
   "baslik": "III. Yezdicerd kimdir?",
   "olay": [
-   "0632-01-01|III. Yezdicerd çocuk yaşta tahta çıkarıldı",
+   "0632-01-01|III. Yezdicerd tahta çıktı; ilk Arap akınları başladı",
    "0651-01-01|III. Yezdicerd Merv'de öldürüldü: Sâsânî İmparatorluğu sona erdi"
   ],
   "kisa": "Taht kavgalarıyla zayıflamış devletin başına genç yaşta geçen son Sâsânî hükümdarı.",
@@ -1456,7 +1456,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-yezdicerd-3",
   "baslik": "III. Yezdicerd nasıl hatırlandı?",
   "olay": [
-   "0632-01-01|III. Yezdicerd çocuk yaşta tahta çıkarıldı",
+   "0632-01-01|III. Yezdicerd tahta çıktı; ilk Arap akınları başladı",
    "0651-01-01|III. Yezdicerd Merv'de öldürüldü: Sâsânî İmparatorluğu sona erdi"
   ],
   "kisa": "İslam tarihçilerince şeytanlaştırılmayan, ülkesini savunan bir hükümdar.",

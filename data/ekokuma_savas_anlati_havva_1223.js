@@ -84,7 +84,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-nigbolu-1396-seyir", tur:"savas-hikayesi",
   baslik:"Niğbolu 1396: kazık hattı, atsız kalan şövalyeler ve pusudaki Sırp süvarisi",
-  olay:["1396-09-25|Niğbolu — Avrupa'nın son büyük haçlı seferi bozguna uğradı"],
+  olay:["1396-09-25|Niğbolu Zaferi"],
   kisa:"Haçlı ordusu Niğbolu'da Bayezid'e yenildi; Fransız ağır süvarisi kazıklı savunma hattında durdu, Sigismund'un son saldırısı Sırp kuvvetleriyle püskürtüldü.",
   metin:"Haçlılar Orsova yakınında Tuna'yı aştı, Vidin'e girdi, Rahova'yı aldı ve Niğbolu'yu kuşattı (10 Eylül); kuşatma ablukaya döndü. Bayezid İstanbul ablukasını bırakıp Tırnova'da orduyu topladı, 24 Eylül'de Niğbolu yakınında ordugâh kurdu. Savaş 25 Eylül'de Haçlı saldırısıyla başladı: öne geçen Fransız ağır süvarisi Osmanlı öncüsünü kovaladı, ama sivriltilmiş kazıklı hattın önünde okçu ateşiyle durdu; atlar kaçınca atsız kalan şövalyeler tepeye çekilen askerleri yaya kovaladı ve çevrilip öldürüldü ya da esir alındı (Jean de Vienne ölenlerdendir). Sonra Sigismund'un kuvvetleri saldırdı; Osmanlı merkezinde karışıklık çıktı, Stefan Lazareviç'in Sırp kuvvetleri yetişince saldırı püskürtüldü, Sigismund küçük bir kayıkla kaçtı.",
   kesinlik:"kesin",
@@ -94,7 +94,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-nigbolu-1396-rakam", tur:"savas-hikayesi",
   baslik:"Niğbolu 1396: Haçlılar 100 bin dolayında, Osmanlı 60-80 bin; kronikler 130 bin ile 400 bin yazdı",
-  olay:["1396-09-25|Niğbolu — Avrupa'nın son büyük haçlı seferi bozguna uğradı"],
+  olay:["1396-09-25|Niğbolu Zaferi"],
   kisa:"TDV'ye göre müttefik Haçlı ordusu 100 bin dolayındaydı; Osmanlı ordusu 60-80 bin, Batı kaynaklarının 200-400 bini doğru değil.",
   metin:"Emecen'e göre Buda'da toplanan Haçlılar: Fransızlar 10.000 (1500 okçu, 6500 piyade, kalanı şövalye), Alman prensler 6000, İngilizler 1000, Leh, Bohemya, İtalyan, İspanyol şövalyeleri ve maceraperestler 13.000, Eflak Voyvodası Mircea 10.000, Macarlar 60.000; toplam 100.000 dolayı. İlk Osmanlı kaynakları 130.000 Haçlı yazar. Osmanlı ordusu 60-80.000'di (bir kısmı geç yetişmiş, yorgun); Batı kaynaklarının 200-400.000 rakamı doğru değildir, 80.000'e ulaşmadığı söylenebilir. İbnü'l-Cezerî, Bayezid'in yanında yalnız bir şehzadenin 12.000 kişilikle geldiğini, Haçlıların gerçekte 30.000'e ulaştığını tahmin ettiğini yazar. Zayiat: kesin rakam yok; tahminler Osmanlı için 30.000 dolayı, Haçlılar için daha fazla; Jean de Nevers, Boucicaut gibi asilzadeler esir alınıp fidyeyle döndü.",
   kesinlik:"tartismali",

@@ -40,7 +40,7 @@ window.EKOKUMA_MAC2_DEVLET_A_1215 = [
 
 { id:"tartisma-danismendli-gumustegin-oldu-1104-mu-1105-mi", tur:"tartisma",
   baslik:"Dânişmendli Gümüştegin ne zaman öldü? Atlas 1104, Lane-Poole'un listesinde Gâzî 1105'te başta",
-  olay:["1104-01-01|Gümüştegin Gazi Sivas'ta öldü, Malatya elden çıktı"],
+  olay:["1104-01-01|Gümüştegin Gazi Sivas'ta öldü; oğlu Emîr Gazi Dânişmendli hânedanının başına geçti"],
   kisa:"Lane-Poole hânedanı yaklaşık 1097-1165 arasına koyar; Gümüştegin'in oğlu Gâzî'yi H. 499/1105'te başa geçirir. Atlas ölümü 1104'e koyar; iki yıl farkı tek kaynakla çözülemez.",
   metin:"Lane-Poole, Selçukluların Anadolu'yu genişlettiği sırada Dânişmend'in oğlu Gümüştegin'in Kapadokya'da Sivas, Kayseri ve Malatya şehirleri üzerinde iktidar kurduğunu, Malatya yakınında Frenkleri ağır bir yenilgiye uğrattığını yazar. Ardıllarının Haçlı savaşlarında önemli rol oynadığını ama hânedanın yakında daha büyük Selçuklu komşusunda eridiğini ekler. Hânedan başlığı ‘c. 490-560 H./c. 1097-1165’ dir. Liste Gâzî b. Gümüştegin'i H. 499/1105'te, II. Muhammed'i H. 529/1134'te, Zü'n-nûn'u 1142'de, İbrâhim'i H. 560/1165'te yazar; Yağı (Yâkub) Arslan'ın tarihini vermez, Gümüştegin'in kendi yılını da vermez. Atlas, Gümüştegin'in ölümünü 1104'e (yıl hassasiyeti) koyar ve Emîr Gazi'nin ölümünü 1134'e koyar; ikincisi Lane-Poole'un 1134'ü ile uyuşur.",
   kesinlik:"tartismali",

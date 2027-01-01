@@ -18,7 +18,7 @@ window.EKOKUMA_ISLAM_E = [
 
 { id:"tartisma-seybani-han-herat-1507-timurlu-horasan-sonu", tur:"tartisma", yayin_adayi:true,
   baslik:"Şeybânî Han Herat'ı aldı (913/1507): TDV gün vermez, 'Horasan'daki Timurlu hânedanı'nın sonunu yazar",
-  olay:["1507-05-20|Şeybânî Han, Herat'ı aldı — Timurlu Devleti sona erdi"],
+  olay:["1507-05-20|Şeybânî Han'ın Herat'ı ve Horasan'ı Timurlulardan alışı"],
   kisa:"TDV'ye göre Hüseyin Baykara'nın ölümü (911/1506) üzerine Şeybânî Han Herat'a yürüdü ve 913'te (1507) şehri aldı; Horasan'daki Timurlu hânedanına son verdi. Gün TDV'de yoktur.",
   metin:"TDV 'Şeybânî Han' maddesine göre Hüseyin Baykara'nın Herat'tan ayrıldıktan kısa süre sonra ölmesi (911/1506) Şeybânî Han'ın Mâverâünnehir'deki durumunu sağlamlaştırdı. Han Ceyhun'u geçip Endehuy'u Şah Mansûr Bahşı'dan teslim aldı ve 913'te (1507) Herat'ı zaptetti; halka yüksek vergi koydu, yakaladığı Timurlu hânedanı mensuplarını öldürüp 'Horasan'daki Timurlu hânedanına son verdi'. Baykara'nın oğulları Muzaffer Hüseyin ve Bedîüzzaman Cürcân yönüne kaçtı. Şeybânî Kandehar'ı kuşatıp bir süre sonra kaldırdı ve aynı yıl Meşhed'i aldı. Bâbür, Şeybânî karşısında tek başına başarılı olamayacağını anlayıp Şah İsmâil'le birlikte hareket etmeye karar verdi; Amuderya Şeybânîler ile Safevîler arasında sınır oldu.",
   kesinlik:"tartismali",

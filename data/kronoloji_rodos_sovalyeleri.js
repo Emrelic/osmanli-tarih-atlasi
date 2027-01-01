@@ -122,10 +122,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Büyük Üstat Heredia'nın himayesinde Plutarkhos'un Paralel Hayatlar'ı ve Thukydides'in bölümleri Rodos'ta Yunancadan Aragon diline çevrildi. Bunlar, bu eserlerin bir Batı halk diline yapılan ilk çevirileri arasındadır ve İtalyan hümanizmine kaynaklık etti. Şövalye devletinin yalnız bir kale değil, Doğu-Batı arasında bir bilgi geçidi olduğunu gösteren en açık delildir.",
   kaynak:"Luttrell, 'Greek Histories translated and compiled for Juan Fernández de Heredia', Speculum 35 (1960) · yıl kesin, gün bilinmiyor" },
 
-{ kimlik:"m-009015", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:3` — macaristan dosyasıyla hizalandı","toprak":false,  odak_yer:["Niğbolu"], t:"1396-09-25", b:"Niğbolu Savaşı'na katılım ve büyük üstadın esaretten kurtuluşu", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
-  d:"Büyük Üstat Philibert de Naillac, Haçlı ordusuyla Niğbolu'ya katıldı; bozgundan sonra Tuna'dan gemiyle kaçarak kurtuldu. Naillac, esir düşen Haçlı soylularının fidyesinin toplanmasında aracılık etti. Yenilgi, tarikatı Balkan seferlerinden uzaklaştırıp deniz savunmasına yoğunlaştırdı.",
-  kaynak:"Setton, The Papacy and the Levant, c. I · TDV 'nigbolu-savasi' md. · macaristan dosyasıyla hizalandı" },
 
 { kimlik:"m-009122","toprak":true,  t:"1402-12-15", b:"Timur'un İzmir Kalesi'ni alması — Anadolu köprübaşının kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"İzmir",
   etiket:["askeri","toprak-kayip","konu-askeri","konu-imar","konu-ulastirma"],
