@@ -191,6 +191,52 @@
    "kimlik": "m-981090",
    "dosya": "olaylar_ek16.js",
    "t": "1917-10-28"
+  },
+  {
+   "kimlik": "m-012100",
+   "dosya": "kronoloji_rusya.js",
+   "t": "1610-10-01",
+   "eski_t": "1610-09-21"
+  },
+  {
+   "kimlik": "m-012318",
+   "dosya": "kronoloji_safevi.js",
+   "t": "1635-08-08",
+   "eski_t": "1633-01-01"
+  },
+  {
+   "kimlik": "m-011922",
+   "dosya": "kronoloji_safevi.js",
+   "t": "1598-08-01",
+   "eski_t": "1598-06-01"
+  },
+  {
+   "kimlik": "m-011752",
+   "dosya": "kronoloji_safevi.js",
+   "t": "1585-09-25",
+   "eski_t": "1585-09-21"
+  },
+  {
+   "kimlik": "m-011119",
+   "dosya": "kronoloji_safevi.js",
+   "t": "1545-01-01",
+   "eski_t": "1545-04-01"
+  },
+  {
+   "kimlik": "m-010401",
+   "dosya": "kronoloji_safevi.js",
+   "t": "1503-01-01",
+   "eski_t": "1503-06-01"
+  },
+  {
+   "kimlik": "m-981091",
+   "dosya": "olaylar_ek16.js",
+   "t": "1610-10-01"
+  },
+  {
+   "kimlik": "m-981092",
+   "dosya": "olaylar_ek16.js",
+   "t": "1612-11-06"
   }
  ]
 }

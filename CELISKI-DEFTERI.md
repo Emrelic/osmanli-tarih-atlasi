@@ -3753,3 +3753,6 @@ Principal Events 1914-1918: son Bulgar birlikleri 3 Aralık 1918'de çıktı · 
 
 ## Ç-SAVAS-ISGAL-0101-3 (Hırvatistan'daki Alman-İtalyan işgal hattı 1941, 1 Ocak 2027)
 Dizdar 2005: Samobor-Glina-Dvor-Jajce-Fojnica-Višegrad · DA Pam 20-243 (1954): Višegrad-Saraybosna-Banja Luka ve kuzeyi. KARAR: Dizdar'ın hattı (yer yer sayar); Saraybosna, Yayça, Bosna Novi'si ve Vişegrad hattın üzerinde sayılıp Alman bölgesinde gösterildi (beyanlı).
+
+## Ç-SAVAS-ISGAL-0101-4 (Moskova garnizonunun teslimi 1612, 1 Ocak 2027)
+Nisbet Bain 1908, s. 185: 22 Ekim 1612 (Jülyen; 1 Kasım) · Bol'shaya rossiyskaya entsiklopediya (arama özeti): 22 Ekim Kitay-gorod'un alınışı, garnizonun teslimi 27 Ekim (6 Kasım). KARAR: AÇIK; haritada 6 Kasım kaldı, üçüncü kaynak okunmadı.
