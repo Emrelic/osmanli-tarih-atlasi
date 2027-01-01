@@ -4752,3 +4752,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-553 (01.01.2027, HAVVA, harita gezisi): m-028863 (Buganda, 1914): metin Ağustos 1914 diyor, madde 1 Ocak'ta; kaynakları Vikipedi ve DACB. Akademik teyit denenmedi.
 - [ ] B-GEZI-HAVVA-3112-554 (01.01.2027, HAVVA, harita gezisi): m-031060 (Botsvana, 1977): metin Nisan 1977 diyor, madde 1 Ocak'ta. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-555 (01.01.2027, HAVVA, harita gezisi): m-030748, m-031194, m-031928, m-030704 (Afrika 1912 sonrası): tek kaynakları Britannica, kurala göre kaynak sayılmaz. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-556 (01.01.2027, HAVVA, harita gezisi): m-030610, m-030688, m-030881, m-030946, m-031010, m-031475, m-031534, m-031678, m-031968, m-031165, m-031590, m-031919, m-031173, m-031217 (Afrika 1912 sonrası): tek kaynakları Britannica, kurala göre kaynak sayılmaz. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-557 (01.01.2027, HAVVA, harita gezisi): m-031968 (Cibuti, 1999): 9 Nisan seçim günü; "Gouled'in yerini aldı" için göreve başlama günü ayrı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-558 (01.01.2027, HAVVA, harita gezisi): m-031534 (Benin, 1991): 24 Mart seçim günü; "Kérékou'nun yerine geçti" için göreve başlama günü ayrı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-559 (01.01.2027, HAVVA, harita gezisi): m-030688 (Dahomey, 1965): 29 Kasım "Soglo yönetime el koydu" diyor; Soglo yönetimi kendisi Aralık 1965'te almış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-560 (01.01.2027, HAVVA, harita gezisi): m-031753 dolayı (Çad, 1994): Libya'nın Aozou'dan çekilişi için (aday gün 30 Mayıs 1994) kronoloji maddesi yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-561 (01.01.2027, HAVVA, harita gezisi): m-031933 dolayı (Eritre, 2000): Etiyopya ilerleyişi (Barentu, Tessenei, Zalambessa) için işgal kaydı ve madde yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-562 (01.01.2027, HAVVA, harita gezisi): Dahomey, 1961: São João Baptista de Ajudá'nın Portekiz'den alınışı (aday gün 1 Ağustos 1961) veride yok. Dış kaynak denenmedi.
