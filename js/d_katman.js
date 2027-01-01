@@ -1559,10 +1559,11 @@ function _dYaslaSonraki(fn) {
 // hesaplanmış gövde ya da Worker) Emre'nin kararına sunuldu; bu arada kullanıcı ham
 // görüntünün GEÇİCİ olduğunu bilsin diye haritanın köşesinde bir gösterge yanar.
 // Kısa iş yazı yakmaz (01.01.2027, Emre: 1683 civarında yazı telefonda hep açıktı; her gün değişimi işi
-// yeniden başlatıyordu): yazı, son gün değişiminden `_D_YAZI_GEC_MS` sonra ekrandaki sınır hâlâ hamsa
-// yanar; günler art arda değişirken ya da oynatılırken eşik uzar. Yandıysa en az 1 sn durur (kırpışmasın).
+// yeniden başlatıyordu): yazı, ekrandaki sınır aralıksız `_D_YAZI_GEC_MS` ham kaldıysa yanar; günler art
+// arda değişirken ya da oynatılırken eşik uzar ama gün değişimi sayacı sıfırlamaz (uzun ham hâl gizlenmez).
+// Yandıysa en az 1 sn durur (kırpışmasın).
 var _D_YAZI_GEC_MS = 1500, _D_YAZI_AKIS_MS = 5000, _D_YAZI_EN_AZ_MS = 1000;
-var _dYazi = { ister: false, acildi: 0, zaman: null, gun: null, gunAni: 0, akis: false };
+var _dYazi = { ister: false, hamdan: 0, sondu: -1e9, acildi: 0, zaman: null, gun: null, gunAni: 0, akis: false };
 function _dYaziGun(gun) {
   if (gun === _dYazi.gun) return;
   var t = performance.now();
@@ -1570,11 +1571,15 @@ function _dYaziGun(gun) {
   _dYazi.gun = gun; _dYazi.gunAni = t;
 }
 function _dYaslaGosterge(acik) {
+  var t = performance.now();
+  // İş yenisiyle değişirken yazı aynı anda kapatılıp istenir: 50 ms'den kısa ara ham süreyi bölmez.
+  if (acik && !_dYazi.ister && t - _dYazi.sondu > 50) _dYazi.hamdan = t;
+  if (!acik && _dYazi.ister) _dYazi.sondu = t;
   _dYazi.ister = !!acik;
   clearTimeout(_dYazi.zaman); _dYazi.zaman = null;
   if (_dYazi.ister === !!_dYazi.acildi) return;
-  var t = performance.now(), oynar = typeof zamanlayici !== "undefined" && !!zamanlayici;
-  var an = acik ? Math.max(_dYazi.gunAni, _dYaslaOlcu.basla) + (_dYazi.akis || oynar ? _D_YAZI_AKIS_MS : _D_YAZI_GEC_MS)
+  var oynar = typeof zamanlayici !== "undefined" && !!zamanlayici;
+  var an = acik ? _dYazi.hamdan + (_dYazi.akis || oynar ? _D_YAZI_AKIS_MS : _D_YAZI_GEC_MS)
                 : _dYazi.acildi + _D_YAZI_EN_AZ_MS;
   if (an > t) { _dYazi.zaman = setTimeout(function () { _dYaslaGosterge(_dYazi.ister); }, an - t + 5); return; }
   _dYazi.acildi = acik ? t : 0;
@@ -1599,7 +1604,7 @@ function _dYaziCiz(acik) {
 function _dYaslaPlanla(gun) {
   if (typeof _atlama !== "undefined" && _atlama && _atlama.adim < 3) return;   // HIZ-3012: gövdeler henüz eski günün; kapı sonra planlar
   var plan = { gun: gun, tutulan: _dYaslaIsi && _dYaslaIsi.plan.yineleme ? _dYaslaIsi.plan.tutulan : null }, eskiBasla = _dYaslaIsi && _dYaslaIsi.plan.yineleme ? _dYaslaOlcu.basla : 0;
-  if (!eskiBasla) _dYaslaGorulen = { imza: null, ad: {} };   // kaynaklar ham yazılmış olabilir
+  plan.sifirdan = !eskiBasla;
   _dYaziGun(gun);
   var it = _dYaslaHazirla(gun, plan);
   if (!it) return;
@@ -1743,8 +1748,7 @@ function _dYaslaSur(is) {
   if (bitti) {
     if (_dYaslaIsi === is) { _dYaslaIsi = null; _dYaslaGosterge(false); }
     o.sure = performance.now() - o.basla;
-    clearTimeout(_dIsciBosZaman);
-    _dIsciBosZaman = setTimeout(_dIsciBosalt, 20000);
+    _dIsciBosaKur();
   } else if (is.hazir.length) _dYaslaKur(is);
 }
 function _dKolBeklet(is, kol, ms) {
@@ -1784,6 +1788,10 @@ var _D_ISCI_SINIR_MS = 10000, _D_SONDA_MS = 1000, _D_CAKISMA_BEKLE_MS = 20000;
 var _dTelefon = !!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches);   // bellek dar: işçi başına gövde kopyası; belleğini söylemeyen tarayıcı (Safari, Firefox) da dar sayılır
 var _D_ISCI_SAYISI = Math.max(1, Math.min(_dTelefon ? 2 : navigator.deviceMemory > 4 ? 6 : 3, (navigator.hardwareConcurrency || 4) - 2));
 var _dIsciler = [], _dIsciSira = [], _dIsciNo = 0, _dIsciBosZaman = 0;   // işçi: {w, kosan}
+function _dIsciBosaKur() {
+  clearTimeout(_dIsciBosZaman);
+  _dIsciBosZaman = setTimeout(_dIsciBosalt, 20000);
+}
 function _dIsciBosalt() {                      // boşta kalan işçiler belleği tutmasın (biri kalır)
   if (_dYaslaIsi) return;
   _dIsciler = _dIsciler.filter(function (i, n) { if (!n || i.kosan) return true; i.w.terminate(); return false; });
@@ -1964,7 +1972,10 @@ function _dYaslaHazirla(gun, plan) {             // plan: haritanın dilimli iş
   // `atlanan` güne bağlıdır (gövdesi o gün olmayan taraf) — önbellekten
   // dönen sonucun kendi listesi değil, BUGÜNÜN listesi yazılır; yamaya bağlı
   // atlamalar (kısa hat hariç, o yukarıda sayıldı) sonucun içinden eklenir.
-  if (hazir) { _dYaslaUygula(gun, hazir, atlanan.concat(hazir.yamaAtlanan)); return null; }
+  if (hazir) { _dYaslaUygula(gun, hazir, atlanan.concat(hazir.yamaAtlanan)); _dIsciBosaKur(); return null; }
+  // Yazılmış hatların kaydı yalnız yeni iş kurulurken silinir (kaynaklar ham yazılmış olabilir);
+  // süren işin imzasıyla gelen çağrı onu silerse oturmuş yerde yazı yeniden yanardı.
+  if (plan && plan.sifirdan) _dYaslaGorulen = { imza: null, ad: {} };
   if (plan) { plan.isler = isler; plan.imza = imza; plan.on = _dOnPlan(isler, imza); }
   return _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari, plan);
 }
