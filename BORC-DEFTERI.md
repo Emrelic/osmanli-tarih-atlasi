@@ -4585,3 +4585,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-386 (01.01.2027, HAVVA, harita gezisi): Kri, 1876-08-23 (Altı Numaralı Antlaşma): Pukatawagan ve Obedjiwan'ın o gün Kanada'ya geçmesi yanlış olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-387 (01.01.2027, HAVVA, harita gezisi): Métis, 1869-11-16: geçici hükûmetin ilan günü 16 Kasım olmayabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-388 (01.01.2027, HAVVA, harita gezisi): Métis, 1885-05-12: ayaklanma Batoche'un düştüğü gün bitmemiş olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-389 (01.01.2027, HAVVA, harita gezisi): m-027764 (Hayda, 1862): yüzde 90'lık nüfus düşüşünün tümü bu salgına bağlanmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-390 (01.01.2027, HAVVA, harita gezisi): m-027922 (Şoşoni, 1868): Batı Şoşoni, Timbisha, Camas ve Tukudeka'nın 3 Temmuz 1868'de ABD'ye geçmesi bu antlaşmaya dayanmıyor olabilir. Dış kaynak denenmedi.
