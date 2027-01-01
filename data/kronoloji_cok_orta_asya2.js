@@ -127,7 +127,6 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
   d:"Sambalpur Racası Narayan Singh'in erkek varis bırakmadan ölmesi üzerine Genel Vali Lord Dalhousie, «ölüm ilkesi»ni (doctrine of lapse) uygulayıp krallığı doğrudan Şirket idaresine kattı. Sambalpur, Satara'dan (1848) hemen sonra bu ilkeyle ilhak edilen devletlerdendir; Jhansi (1853), Nagpur (1854) ve Avad (1856) aynı çizgide gelecekti. Yerel direniş (Surendra Sai) uzun süre sürdü.",
   kaynak:"Barbara D. Metcalf & Thomas R. Metcalf, A Concise History of Modern India (Cambridge UP, 2. bs., 2006) · Britannica, «Doctrine of Lapse». Sayfa verilmedi (açılmadı; web özeti okundu).",
   gun:"1849", ic_not_gun:"1849 (yıl; Narayan Singh'in ölümü ve ilhak aynı yıl — gün bulunamadı)",
-  ic_not_d:"Haritadaki Sambalpur 1849-01-01 (boşluk→İngiliz Hindistanı) kırılmasını kapatır. Sambalpur'un 1797 (boşluk→maratha) ve 1817 (maratha→boşluk) kırılmaları için kaynak bulunamadı — ölçülemedi (Nagpur Bhonsle idaresinin Sambalpur'a uzanışı kaynaklı sınanmadı)." },
-
+  ic_not_d:"Haritadaki Sambalpur 1849-01-01 (boşluk→İngiliz Hindistanı) kırılmasını kapatır. Sambalpur'un 1797 (boşluk→maratha) ve 1817 (maratha→boşluk) kırılmaları için kaynak bulunamadı — ölçülemedi (Nagpur Bhonsle idaresinin Sambalpur'a uzanışı kaynaklı sınanmadı)." }
 
 ];

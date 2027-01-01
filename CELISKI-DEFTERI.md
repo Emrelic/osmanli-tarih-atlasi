@@ -3414,3 +3414,6 @@ UNESCO General History of Africa VII kendi içinde iki ay verir: s. 122 «in Apr
 
 ## Ç-HAVVA1850-0101-4 — Cerbe 1347-1360’lar kimindi (1 Ocak 2027, DUZELT-HAVVA1850-0101)
 TDV «Cerbe»: 1334’ten 1480’e dek Hafsî (haritanın dayanağı) · TDV «Ammâroğulları»: 1347’de Muhammed b. Sâbit adayı aldı (m-023926); aynı madde 1355’te «Kābis ve Cerbe hâkimi» İbn Mekkî’yi verir (m-594002) · E. Mercier, Histoire de l’Afrique septentrionale II: Hafsî komutanı adayı İbn Mekkî’den 1360’ların başında aldı (OCR’de yıl bozuk). KARAR: harita Hafsî kaldı (TDV’ye karşı iki bağımsız okunmuş kaynak yok). Sıradaki kaynak: İbn Haldûn, de Slane çevirisi. DURUM: AÇIK.
+
+## Ç-ASYA-GAMA-1498 — Vasco da Gama Kalikut'a ne gün vardı (1 Ocak 2027)
+Treccani EI «Gama, Vasco da»: 18 Mayıs 1498 · Hrvatska enciklopedija: 20 Mayıs 1498 (m-024842 kaynak notundan; bu oturumda yeniden okunmadı). DURUM: AÇIK (atlas Mayıs 1498, ay düzeyi).

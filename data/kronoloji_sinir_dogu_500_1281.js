@@ -4372,7 +4372,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Gün yok; Jambi'ye özgü fetih günü kaynakta yok. 1286 Amoghapasa yazıtı Dharmasraya'dadır (BEYAN).",
   "sinir_id": []
  },
- { "kimlik":"m-008093","toprak":true, 
+ { "odak_yer": ["Urasoe Gusuku (Chuzan merkezi)"], "kimlik":"m-008093","toprak":true, 
   "t": "1322-01-01",
   "devlet": "sanzan",
   "taraflar": [
@@ -4396,7 +4396,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Chūzan Seikan (1650) ja.wikisource.org/wiki/琉球國中山世鑑/卷一 ve /卷二 (okundu): «南宋淳熈十四年丁未舜天御即位» (1187); «大元延祐元年甲寅玉城王子御即位» (1314). BEYANLI YAKLAŞIKLIK: Urasoe'nin 1187'de Ryukyu başkenti olduğu yalnız XVII. yy. kroniğine dayanır; 1260 (Eiso) öncesi hanedan tarihselliği tartışmalıdır. Urasoe'nin ilk tarihli tanığı ayrı (mevcut kur: 1322) | Chūzan Seikan (1650) ja.wikisource.org/wiki/琉球國中山世鑑/卷二 (okundu): «此時ヨリ世衰ヘ政廢シテ朝覲會同ノ禮モ日ニ衰ヘ» · «國別レテ為三中山王山南王山北王トソ申ケル» (Tamagusuku'nun 1314'te tahta çıkışından sonra ülkenin üçe ayrılışı; yıl verilmez, hükümdarlık süresi 23 yıl) | BEYANLI YAKLAŞIKLIK: 1314-1322 arası aynı hükümdarlık (Tamagusuku) sürer; aksi hâlde 1314-1322 hayalet devlet olur.", "ic_not_kaynak":"(künye önerisi RAPOR.md) | sanzan künyesi f=1322 kaynaksızdır (Chūzan Seikan ayrılış yılını vermez). Çözüm: dilim 1187→1322 tek parça yazıldı | ryukyu-shunten-eiso künye t=1314 → 1322 GENİŞLETİLMELİ",
   "kesinlik": "yil",
   "gun": "1322",
-  "ic_not": "Yıl kaynaksız: Chūzan Seikan ayrılış yılını vermez; atlas sanzan künyesi f=1322.",
+  "ic_not": "Yıl kaynaksız: Chūzan Seikan ayrılış yılını vermez; atlas sanzan künyesi f=1322. | IKIZ-ASYA-0101: birleştirilen m-023757 (devletler.js, t 1322-01-01, b «Okinawa'nın üç bölgesi (Hokuzan, Chuzan, Nanzan) ayrı ayrı krallık ilan etti — Sanzan dönemi başladı»)",
   "sinir_id": []
  },
  { "kimlik":"m-001904","toprak":true, 
@@ -10092,32 +10092,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "1815 Kandy Sözleşmesi."
- },
- { "kimlik":"m-018553","toprak":true, 
-  "t": "1948-02-04",
-  "devlet": "sri-lanka",
-  "taraflar": [
-   "sri-lanka",
-   "ingiliz-seylan"
-  ],
-  "b": "Seylan/Sri Lanka Dambadeniya'yi İngiliz Seylanı'dan devraldı — Dambadeniya",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Dambadeniya",
-  "yer_id": "Dambadeniya",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000",
-   "kuyruk-dogrulandi"
-  ],
-  "d": "Dambadeniya yerleşiminin sahibi İngiliz Seylanı iken Seylan/Sri Lanka oldu. Bu olayla Kotte ve Sitavaka (Seylan) bağımsız Seylan'a geçti.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Seylan» (https://islamansiklopedisi.org.tr/seylan): “4 Şubat 1948 tarihinde Seylan (Ceylon) adıyla İngiliz Milletler Topluluğu çerçevesinde bağımsızlık verildi.” | t=2000-12-31 yalnız ufuk işareti · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Sri Lanka' (islamansiklopedisi.org.tr/sri-lanka) — açıldı, okundu",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "Ceylon Independence Act 1947 'appointed day'i Order in Council ile belirler (legislation.gov.uk Geo6/11-12/7 s.5); gün TDV'den."
  },
  { "kimlik":"m-008275","toprak":true, 
   "t": "1338-01-01",
