@@ -3780,3 +3780,6 @@ EIU «Друга Українська радянська армія»: 20 Nisan 
 
 ## Ç-UKRAYNA1917-0101-7 (Simferopol'e giriş 1918, 1 Ocak 2027)
 Encyclopedia of Ukraine «Simferopol» ve EIU «Сімферополь»: 24 Nisan · Encyclopedia of Ukraine «Crimea»: 25 Nisan. KARAR: AÇIK; haritada 24 Nisan.
+
+## Ç-UKRAYNA1917-0101-8 (Nikolayev'de İtilaf denetiminin başlangıcı, 1 Ocak 2027)
+EIU «Миколаїв»: Aralık 1918 · Kotlyar-Levçenko (UİJ 2019/5, s. 140): Ukrayna Halk Cumhuriyeti Ocak 1919 başında kenti yitirdi, İtilaf Ocak sonu-Şubat başında denetimi aldı. KARAR: AÇIK; haritada 1 Şubat 1919 (ay, beyanlı).
