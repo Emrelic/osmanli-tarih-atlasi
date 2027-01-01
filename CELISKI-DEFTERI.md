@@ -3678,3 +3678,6 @@ Kuruluş: 19 Ağustos 1887 (Gonçalves Fernandes vd., urbe 8/1, 2016) · 1891 (U
 
 ## Ç-AFRIKA1912C-0101-1 (Orta Afrika İmparatorluğu'nun sonu, 1 Ocak 2027)
 20 Eylül 1979 gecesi devrilme (ICG; MJP) · 21 Eylül 1979 tarihli anayasa yasası (MJP); ikisi okundu. KARAR: sahiplik 21 Eylül'de değişir.
+
+## Ç-AFRIKA1912C-0101-2 (Ondonga'nın işgali, 1 Ocak 2027)
+Atlas: 6 Şubat 1917 · Shiweda (MA tezi, UWC 2005): «The actual occupation took place in 1915»; aynı tez Kvanyama kralı Mandume'nin ölümünü 6 Şubat 1917'ye koyar. KARAR: AÇIK; 1915 için gün okunmadı, atlas günü beyanla kaldı (B-338).
