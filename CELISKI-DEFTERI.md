@@ -3239,7 +3239,6 @@ S. Imbert-Vier (CIEA7, Lizbon 2010), s. 9: 1928 · Académie des sciences d'outr
 
 ## Ç-BATI-0101-2 — Desterro (Florianópolis) hangi gün vila oldu (1 Ocak 2027, DUZELT-BATI-0101)
 A. L. Santos (doktora tezi, UFSC 2009) bir yerde 23 Mart, bir yerde 26 Mart 1726 verir. Üçüncü kaynak okunmadı; kayıtta yalnız yıl geçer, renk etkilenmez. DURUM: AÇIK
-Künye ve Addis Standard: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: 1891. DURUM: AÇIK (1897 elendi, yıl akademik teyit bekliyor).
 
 ## Ç-KAZAN-1552 — Kazan ne gün düştü (1 Ocak 2027, DUZELT-TOPRAKSIZ-0101)
 TDV kazan-hanligi: 15 Ekim 1552 · D. A. Kotlyarov (2012), H. Ertürk (MANAS 15/2, 2026): 2 Ekim 1552 (eski takvim; yeni takvimde 12 Ekim, TDV günü iki takvimle de tutmuyor). KARAR: 2 Ekim 1552 (MACAIR, m-011230). DURUM: AÇIK (TDV günü farkı açıklanmadı).

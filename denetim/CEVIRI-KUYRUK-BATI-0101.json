@@ -34,11 +34,13 @@
   {
    "kimlik": "m-012754",
    "dosya": "data/kronoloji_sinir_benelux.js",
-   "t": "1673-07-01",
+   "t": "1673-06-30",
    "alanlar": [
+    "t",
     "d"
    ],
-   "d": "XIV. Louis’nin ordusu Vauban’ın siperleriyle yürüttüğü kuşatmayı kentin teslimiyle bitirdi. Maastricht, Fransa-Hollanda Savaşı’nın sonuna kadar Fransız işgalinde kaldı."
+   "d": "XIV. Louis’nin ordusu Vauban’ın siperleriyle yürüttüğü kuşatmayı kentin teslimiyle bitirdi. Kuşatılanlar 30 Haziran sabahı görüşme istedi; garnizon 2 Temmuz’da çıktı. Maastricht, Fransa-Hollanda Savaşı’nın sonuna kadar Fransız işgalinde kaldı.",
+   "eski_t": "1673-07-01"
   },
   {
    "kimlik": "m-012760",
@@ -104,7 +106,7 @@
     "d"
    ],
    "b": "Fransızlar Zeeuws-Vlaanderen ile Avusturya Hollandası’nı boşalttı",
-   "d": "Aachen Barışı’nın (1748) ardından Terneuzen ile Hulst’taki Fransız işgali 28 Ocak’ta bitti. Avusturya Hollandası’nın boşaltılması 23 Ocak’ta başladı; Mons’tan son birlikler 24 Şubat’ta ayrıldı."
+   "d": "Aachen Barışı’nın (1748) ardından Terneuzen ile Hulst’taki Fransız işgali 28 Ocak’ta bitti. Avusturya Hollandası 23 Ocak’ta başlayan bir takvimle boşaltıldı: plana göre Brüksel 27 Ocak’ta, Gent ile Brugge 3 Şubat’ta, Tournai 6 Şubat’ta, Nieuwpoort 9 Şubat’ta, Namur ile Ypres 13 Şubat’ta bırakılacaktı. Mons’tan son birlikler 24 Şubat’ta ayrıldı."
   },
   {
    "kimlik": "m-014030",
@@ -138,6 +140,24 @@
     "d"
    ],
    "d": "Fransa, savaşta yitirdiği sömürgelerin çoğunu geri aldı, ama Saint Lucia ile Tobago’yu İngiltere’ye bıraktı. Onlarca kez el değiştirmiş olan Saint Lucia 1979’a kadar İngiliz yönetiminde kalacaktı."
+  },
+  {
+   "kimlik": "m-014790",
+   "dosya": "data/olaylar_ek17.js",
+   "t": "1815-11-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1797'de Fransa'ya geçen Ayamavra ve öteki İyon adaları, Napolyon'un kesin yenilgisinin ardından 5 Kasım 1815'te Paris'te İngiltere, Rusya, Avusturya ve Prusya arasında imzalanan özel antlaşmayla 'Yedi Ada Birleşik Devletleri' adı altında İngiliz himayesine bırakıldı — bu, 20 Kasım 1815'teki genel Paris Antlaşması'ndan ayrı bir belgedir. Himaye 1864'e kadar sürecek, sonra adalar Yunanistan'a devredilecekti. Karşı kıyıdaki Parga’da ise Osmanlı hakkı sürüyordu; kasabayı 1814’te alan İngiliz garnizonu 10 Mayıs 1819’a kadar kaldı."
+  },
+  {
+   "kimlik": "m-014917",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1822-09-07",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Naip Dom Pedro 7 Eylül 1822'de Ipiranga'da Brezilya'nın Portekiz'den ayrıldığını ilan etti; 1 Aralık 1822'de imparator olarak taç giydi. Bağımsızlık günü olarak 7 Eylül geleneksel kabuldür; olayın ayrıntıları tarihçilerce tartışmalıdır. Desterro, Paranaguá ve Vitória da yeni imparatorluğun parçası oldu."
   },
   {
    "kimlik": "m-014936",
@@ -182,6 +202,24 @@
    "eski_t": "1860-08-23"
   },
   {
+   "kimlik": "m-016405",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1889-11-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "15 Kasım 1889'daki darbe monarşiyi devirdi ve Brezilya Birleşik Devletleri Cumhuriyeti'ni ilan etti. Paraguay ile sınır değişmedi. Bu hat 1872 Loizaga–Cotegipe Antlaşması'yla çizilmiş ve 1874'te işaretlenmişti; Iguazú ağzından Apa ağzına uzanıyordu. Apa ağzı ile Bahía Negra arasındaki Paraguay nehri kesimi 1927'ye kadar antlaşmayla tanımlanmadı. Desterro, Paranaguá ve Vitória’nın bulunduğu eski imparatorluk eyaletleri de federasyonun eyaletleri oldu."
+  },
+  {
+   "kimlik": "m-016825",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1912-02-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı."
+  },
+  {
    "kimlik": "m-018496",
    "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
    "t": "1945-09-02",
@@ -189,6 +227,51 @@
     "d"
    ],
    "d": "Sovyet Kuril harekâtı 18 Ağustos'ta Şumşu'ya çıkarmayla başlamış, güney adalara 28 Ağustos-5 Eylül arasında ulaşmıştır. Ogasawara/Volkan adaları teslimden sonra ABD askerî idaresine, Hainan'daki Japon birlikleri teslimle Çin Cumhuriyeti'ne geçti. Bu teslimle birlikte Sovyet işgalindeki Etorofu adası (28 Ağustos-4 Eylül) Sovyetler Birliği denetimine geçti. Hollanda Doğu Hint Adaları’ndaki Japon işgali de bu teslimle hukuken sona erdi."
+  },
+  {
+   "kimlik": "m-018583",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1949-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Leshou yerleşiminin sahibi Çin Cumhuriyeti iken Çin Halk Cumhuriyeti oldu. Bu ilânla Pekin, Tiencin, Mukden, Şanghay, Nanking, Xi'an, Lanzhou ve Ürümçi dahil KKP denetimindeki Çin, Çin Halk Cumhuriyeti'ne geçti. Hong Kong sınırındaki Nantou da aynı zincirde yer alır."
+  },
+  {
+   "kimlik": "m-018588",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-12-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Lahey Yuvarlak Masa Konferansı sonucunda Kraliçe Juliana 27 Aralık 1949'da Amsterdam'da egemenliği Endonezya Birleşik Devletleri'ne devretti; Batı Yeni Gine Hollanda'da kaldı. Bu devirle Banda Açe, Medan, Palembang, Semarang, Bancarmasin, Makassar çevresi, Ambon ve Kupang dahil 69 yerleşim (Hollanda Doğu Hint Adaları) Endonezya'ya geçti. Timor’un kuzeydoğusundaki Wetar, Kisar ve Leti adaları da Endonezya’ya geçti."
+  },
+  {
+   "kimlik": "m-018714",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-11-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Son Britanya birlikleri 29 Kasım’da ayrıldı; 30 Kasım 1967’de Aden ve Güney Arabistan’dan oluşan Güney Yemen Halk Cumhuriyeti ilan edildi. Lahic ve Kemeran ile iç kesimdeki Beyhan, Yukarı Yâfi’ ve Nisâb da yeni devlete geçti."
+  },
+  {
+   "kimlik": "m-018717",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-11-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kışn ile Sokotra’yı elinde tutan Mahra Sultanlığı 30 Kasım 1967’de Güney Yemen’e katılarak sona erdi."
+  },
+  {
+   "kimlik": "m-018808",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1990-05-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kuzey (Yemen Arap Cumhuriyeti) ve Güney Yemen 22 Mayıs 1990'da birleşerek Yemen Cumhuriyeti'ni kurdu; Ali Abdullah Salih başkan, Ali Salim el-Beyd başkan yardımcısı oldu. Başkent Sana, Aden ekonomik başkent oldu. Bu olayla Lahic ve Seyûn (Güney Yemen) birleşik Yemen Cumhuriyeti'ne geçti. Güneyin iç kesimindeki Beyhan, Yukarı Yâfi’ ve Nisâb ile doğudaki Kışn da birleşik devlete geçti."
   },
   {
    "kimlik": "m-038873",
@@ -304,6 +387,15 @@
    ],
    "d": "Wellington’ın Burgos’tan çekilmesiyle Fransızlar 1 Kasım’da Madrid’e girmiş, 8 Kasım’da onu izlemek için çıkmıştı. Joseph Bonaparte 2 Aralık’ta başkente döndü.",
    "eski_t": "1812-12-01"
+  },
+  {
+   "kimlik": "m-953110",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1677-06-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1676 baharında Wu Sangui’ye katılan Shang Zhixin saf değiştirdi. İmparator unvanını geri verdi ve onu isyancılara karşı savaşa sürdü. Kanton’a bağlı Xin’an ilçesi de (Nantou ve Yuen Long) onunla birlikte Qing’e geçti."
   },
   {
    "kimlik": "m-959731",
@@ -983,7 +1075,33 @@
     "d"
    ],
    "b": "Hollanda Wetar’a yeniden görevli yerleştirdi",
-   "d": "18. yüzyılın sonunda çekilen Hollanda görevlisinin yerine 1882’de yenisi atandı; ada o arada Avrupa denetiminin dışında kalmıştı.",
+   "d": "1714’te adada bir Hollanda görevlisi ile iki asker bulunuyordu. Bu görevli 18. yüzyılın sonunda çekilmişti; 1882’de yerine yenisi atandı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959850",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1748-12-11",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Anvers’i boşalttı",
+   "d": "Aachen Barışı’ndan sonra ilk boşaltılan yerler Bergen op Zoom ile Anvers oldu. Hollandalılar 7 Aralık’ta Bergen op Zoom’u geri aldı; Avusturyalılar 11 Aralık’ta Anvers’e girdi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959851",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1664-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Wetar, Hollanda Doğu Hindistan Şirketi’nin müttefiki oldu",
+   "d": "Şirket adayı 1645’te tanımıştı. 1664’te kurulan ittifak 1674’te yenilendi ve genişletildi. Ertesi yıl adaya çıkan Portekizliler ağır kayıpla geri çekildi.",
    "yeni": true
   },
   {
