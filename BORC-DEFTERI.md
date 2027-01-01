@@ -4818,3 +4818,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-619 (01.01.2027, HAVVA, harita gezisi): m-017361 (Hudeyde, 1918): veride İngiliz işgali 30 Ekim'den başlıyor, fiilî çıkarma daha geç olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-620 (01.01.2027, HAVVA, harita gezisi): m-029340 (Büyük Taarruz, 1922): madde 26 Ağustos'ta başlangıçla Dumlupınar bozgununu birlikte anlatıyor, bozgun 30 Ağustos olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-621 (01.01.2027, HAVVA, harita gezisi): m-017665 (Ankara İtilafnamesi, 1921): Payas ve Nusaybin'de Fransız işgali kaynaksız olarak imza günü (20 Ekim) bitiyor; öteki Kilikya şehirleri Aralık 1921 - Ocak 1922'de boşaltılmış. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-622 (01.01.2027, HAVVA, harita gezisi): m-011314 (Makao, 1557): Ming'in verdiği yerleşim izni veride 1557'den Portekiz egemenliği olarak boyanıyor; doğru mu. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-623 (01.01.2027, HAVVA, harita gezisi): m-011833 (Kore, 1592-1598): Busan'daki Japon varlığı yalnız işgal yazılmış, 1768 öncesi garnizon kuralına göre sahiplik mi olmalı; ayrıca Ming müdahalesi işgalin gününe yazılmış. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-624 (01.01.2027, HAVVA, harita gezisi): m-012183 (Tieling, 1619): metin 3 Eylül, veri 10 Ağustos diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-625 (01.01.2027, HAVVA, harita gezisi): m-011834 (Kore, 1592): tek kaynağı Britannica 1911, kurala göre sayılmaz. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-626 (01.01.2027, HAVVA, harita gezisi): m-008645 (Ming, 1368): kaynak alanında yalnız "cin--ulke" yazıyor, hangi eser belli değil. Dış kaynak denenmedi.
