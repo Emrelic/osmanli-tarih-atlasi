@@ -4,6 +4,9 @@
 //   etiket "" ise yer o günden sonra haritada işaretlenmez (terk edilmiş yerleşim; toprağı kalır).
 // Okuyan: js/app.js yerAdiTarihte(). Yeni satır akademik ya da resmî kaynakla yazılır.
 window.YER_AD_DONEM = {
+  // TDV İslâm Ansiklopedisi «Van»: şehrin adı Van’dır; savaşta harap olan eski yerinde değil bugünkü yerinde yeniden
+  // kuruldu. 2 Nisan 1918 şehrin işgalden kurtulduğu gündür (TDV van); sonrası «Van» kaydıdır. TOPRAK2-0201.
+  "Eski Van (Tuşpa)": [["1281-01-01", "Van"], ["1918-04-02", "Eski Van"]],
   // BATI3-0101: ayraçtaki ülke eki kayıt anahtarını ayırt eder; Belçika 1830'dan önce yoktur, etikette yazılmaz.
   "Neufchâteau (Belçika)": [["1000-01-01", "Neufchâteau"]],
   // Ayraçtaki ek yalnız kayıt anahtarıdır (BATI3-0101).
