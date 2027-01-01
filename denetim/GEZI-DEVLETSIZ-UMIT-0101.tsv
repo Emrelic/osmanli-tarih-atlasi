@@ -66,3 +66,7 @@ D-11	KRONOLOJI_GURCISTAN:1479-01-01:0	1479-01-01	kesin	Acaristan/Batum'un 1479'd
 D-11	KRONOLOJI_GURCISTAN:1635-01-01:0	1635-01-01	kuşku	Ahıska'nın Safevîlerden geri alınması (1635) maddesi; veride Ahıska 1578'den 1829'a kesintisiz Osmanlı, öncesinde Safevî dönemi yok, haritada değişim görünmez.
 D-12	KRONOLOJI_GURCISTAN:1804-05-07:0	1804-05-07	kuşku	İmereti ve Guriya'nın Rusya ile birleşmesi (1804) maddesi; o gün yalnız Osmanlı tâbiliği kalkıyor, İmereti 1810-03-04'e dek ayrı boyalı, Rusya ya da himaye görünmüyor.
 D-12	KRONOLOJI_HABSBURG:1740-12-16:0	1740-12-16	kuşku	Prusya'nın Silezya'yı işgali (1740-12-16) maddesi; Breslau 1742-06-11'e dek Avusturya boyalı ve veride Prusya işgali (isg) yok, işgal hiç görünmüyor.
+D-13	KRONOLOJI_HABSBURG:1878-07-13:0	1878-07-13	kamera	Berlin Kongresi (Bosna-Hersek'in işgal ve idare yetkisi) maddesi; kamera Berlin'de oynamıyor, Bosna karede yok.
+D-13	KRONOLOJI_HOLLANDA_B:1942-01-11:0	1942-01-11	kamera	Japonya'nın Hollanda Doğu Hint Adaları'na saldırısı maddesi; kamera Cava/Batavia'da, ilk işgal edilen Tarakan ve Manado karede yok.
+D-14	KRONOLOJI_INGILTERE:1787-01-01:0	1787-01-01	kuşku	Sierra Leone'de özgür köleler için koloni (1787) maddesi; haritada Freetown'da İngiliz toprağı yok (veride İngiltere dönemi 1792-03-11'de başlıyor).
+D-14	KRONOLOJI_INGILTERE:1855-09-08:0	1855-09-08	kesin	Sivastopol düştü (1855-09-08) maddesi; Akyar düz Rusya boyalı, müttefik işgali gösterilmiyor (veride isg yok).
