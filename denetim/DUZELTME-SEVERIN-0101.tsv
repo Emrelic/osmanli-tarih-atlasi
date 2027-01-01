@@ -1,9 +1,13 @@
 konu	dosya	eski	yeni	dayanak (kısa alıntı)	hüküm	metin denetimi
-Turnu Severin	yerlesimler.js	1281-1330 Macaristan, 1330-1718 Eflak	1359/1376/1382/1387/1397/1419-11-12/1524-08 kırılmaları; 1419-1524 Macaristan	Iusztin s. 387: «1446 – 23 III 1458 vacant; 27 V 1459 Ladislau de Docz şi Ştefan de Mâtnic»; Pesty II s. 534: «a szörényi vár akkor is a magyarok birtokában volt» (1454)	uygulandı	m-995201..995207: 12 cümle doğrulandı, 0 çıktı
-Kladovo	yerlesimler_postit_312.js	kur 1882	kur 1396-10-01; Osmanlı, Avusturya 1689-90 ve 1718-39, Sırp 1810-13, Sırbistan 1833	Simić s. 115: «Први помен о Кладову потиче из 1502. године»; Apanović s. 72	uygulandı	m-995208: 3 cümle doğrulandı, 0 çıktı
+Turnu Severin	yerlesimler.js	1281-1330 Macaristan, 1330-1718 Eflak	1359/1376/1382/1387/1397/1419-11-12/1524-08 kırılmaları; 1419-1524 Macaristan	Iusztin s. 387: «1446 – 23 III 1458 vacant; 27 V 1459 Ladislau de Docz şi Ştefan de Mâtnic»; Pesty II s. 534: «a szörényi vár akkor is a magyarok birtokában volt» (1454)	uygulandı	m-997801..997807: 12 cümle doğrulandı, 0 çıktı
+Kladovo	yerlesimler_postit_312.js	kur 1882	kur 1396-10-01; Osmanlı, Avusturya 1689-90 ve 1718-39, Sırp 1810-13, Sırbistan 1833	Simić s. 115: «Први помен о Кладову потиче из 1502. године»; Apanović s. 72	uygulandı	m-997808: 3 cümle doğrulandı, 0 çıktı
 Negotin	yerlesimler_postit_312.js	kur 1882	kur 1530; Osmanlı, Avusturya 1718-39, Sırbistan 1833	Apanović s. 75: «In 1833, the regions of Eastern Serbia were annexed to the Principality of Serbia»	uygulandı	-
-Donji Milanovac, Majdanpek, Golubac	yerlesimler_postit_312.js	kur 1882	-	kaynak okunmadı	borç B-SEVERIN-0101-6	-
 Sarmizegetusa	yerlesimler_once1281_yt_avrupa.js	bit 1281	değişmedi; Haçeg noktası eklendi (Macaristan zinciri)	Lupescu s. 4: «Its central function was taken over by the castles of Hátszeg… and Déva»	uygulandı	-
 Tismana	yerlesimler_zincir64.js	yok	yeni nokta, 1385	Reșceanu s. 145: «Dan I's charter in 1385»	uygulandı	-
 Strehaia	yerlesimler_zincir64.js	yok	yeni nokta, 1419	Avram-Radu s. 107: «după mutarea de la Turnu Severin… şi-a avut reşedinţa la Strehaia»	uygulandı	-
 Sınır hattı (Cerna)	d_sinirlar	yok	-	belge niteliğinde hat bulunamadı	borç B-SEVERIN-0101-3	-
+Turnu Severin 1524-1718	yerlesimler.js	Eflak	Osmanlı 1524-08..1596 güzü, sonra Eflak (bitiş beyanlı)	Pesty II s. 539: «ki is vívták s őrsereget helyeztek bele»; s. 540-541: 1596 güzü, Turnul	uygulandı	m-997815: 2 cümle doğrulandı
+Kladovo 1717-1718	yerlesimler_postit_312.js	isg	s macaristan-habsburg 1717-08-27	Simić s. 116: 1717-1739	uygulandı	-
+Golubac	yerlesimler_postit_312.js	kur 1882	kur 1335; Macar, Osmanlı 1390, Despotluk 1404, Osmanlı 1427, Despotluk 1444, Osmanlı 1458-08-20; sonrası Pasarofça zinciri	Krstić tez s. 276: «Око 20. августа освојен је и Голубац»; s. 179, 184, 203, 240-241	uygulandı	m-997809, m-997810, m-997811, m-997814: 9 cümle doğrulandı, 0 çıktı
+Donji Milanovac	yerlesimler_postit_312.js	kur 1882	kur 1404 (görünme alt sınırı); Vişesav 1438/1458-05, Poreç 1807/1813/1830	Krstić tez s. 276 (Vişesav, Mayıs 1458); Saopštenja VIII s. 225-226	uygulandı	m-997812, m-997813: 3 cümle doğrulandı, 0 çıktı
+Majdanpek	yerlesimler_postit_312.js	kur 1882	-	yerleşim kanıtı bulunamadı	borç B-SEVERIN-0101-6	-
