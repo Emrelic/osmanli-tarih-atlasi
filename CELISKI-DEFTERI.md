@@ -3762,3 +3762,9 @@ m-995367: 23 Temmuz 1977 (silinen m-031079 da bu günü taşıyordu) · m-031077
 
 ## Ç-IKIZ4-0101-3 (Mervân b. Muhammed'in 732 Hazar seferinde 40.000 sayısı, 1 Ocak 2027)
 m-002534: 40.000 kişilik İslâm ordusu · m-002532: 40.000 kişilik Hazar kuvveti (10.000 ölü, 7.000 esir) · m-020729: Hazar hakanı bir İslâm ordusunu yener. KARAR: AÇIK; kaynak metni yeniden okunmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ5-0101-1 (Persepolis'in yakıldığı ay, 1 Ocak 2027)
+m-000697: Nisan 330 · m-019547: Mayıs MÖ 330 (m-000696'nın metni de Mayıs der; Briant yalnız «spring of 330» yazar). KARAR: AÇIK; hakem araştırması yapılmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ5-0101-2 (Muş'un Rus işgalinden ilk geri alınışı, 1 Ocak 2027)
+m-017151: 7 Ağustos 1916 (8 Ağustos da geçer) · m-017147: 26 Temmuz 1916. İki gün arasında 12-13 gün vardır; Rumî/Milâdî takvim farkı olabilir, doğrulanmadı. KARAR: AÇIK; kaynaklar bu turda açılmadı, maddeler birleştirilmedi.
