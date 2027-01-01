@@ -47,7 +47,7 @@ window.EKOKUMA_HAVVA_AVRUPA2_1215 = [
   ic_not:"Gün: Miller 1908, s. 627 (okundu 31.12.2026): 11 Kasım 1537; TDV yalniz yil (1537-1538), çelişki yok. Britannica (imzasiz) dukalik 1566'da Turklerce alindi der: dukalik sonu yaklasimi TDV'den (1566 Nasi) farkli vurgulanir, celiski degil. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): Emecen, TDV İslâm Ansiklopedisi, Nakşa (daha önce okunmuş; 1537-1538 sefer, 1540 antlaşma) — 23.12 HAVVA teyit. Atlas günü 1537-11-11." },
 { id:"sebep-sonuc-antakya-vasallik-1108", tur:"sebep-sonuc",
   baslik:"Bohemund neden Bizans imparatoruna Antakya için vasallık yemini etti?",
-  olay:["1108-01-01|Bohemund, Antakya için Bizans imparatoruna vasallık yemini etmek zorunda kaldı"],
+  olay:["1108-01-01|Bohemund Bizans İmparatoru Aleksios'a Deabolis (Devol) antlaşmasıyla Antakya için vasallık yemini etti; Tancred antlaşmayı tanımadı."],
   kisa:"Dyrrhakhion saldırısı başarısız olunca Bohemund 1108'de imparatora Antakya için vasallık yemini etmek zorunda kaldı.",
   metin:"TDV'de Işın Demirkent, Bohemund'un 1103'te serbest kaldıktan sonra 1104'teki Harran yenilgisinin ardından Avrupa'ya dönüp Papa II. Pascalis'i yeni bir Haçlı seferine ikna ettiğini yazar. Topladığı orduyla Bizans'ın Dyrrhakhion şehrine saldırdı, ama bu saldırı 1081 seferi gibi başarısız oldu. Sonuçta 1108'de imparatora Antakya için vasallık yemini etmek zorunda kaldı. İtalya'ya döndü ve 1111'de öldü. Antakya'yı yöneten Tankred ise yemini yok sayıp Bizans hâkimiyetini tanımadı.",
   kesinlik:"yaklasik",

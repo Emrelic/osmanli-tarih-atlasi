@@ -53,7 +53,7 @@ window.EKOKUMA_ONEM_BIZANS_1214 = [
 
 { id:"onem-biz-a-681-bulgaristan-kurulus-tarihi", tur:"tartisma", yayin_adayi:false,
   baslik:"Bulgaristan'ın doğum yılı 680 mi, 681 mi? Antlaşma iki Bizans kroniğine dayanır",
-  olay:["0681-01-01|Bizans, Asparuh'un Slav-Bulgar Devleti'ni tanıdı"],
+  olay:["0681-01-01|Bizans, Asparuh'un Slav-Bulgar devletini tanıdı ve vergi ödemeyi kabul etti; başkent Pliska"],
   kisa:"681 antlaşması Theophanes ve Nikephoros'un kısa anlatımından bilinir. Yıl, 6. Konsil'in öncesi mi sonrası mı sorusuyla 680/681 diye ayrışır.",
   metin:"Karatay'a göre Tuna Bulgar devletinin kuruluşuna ışık tutan “biricik kaynaklar” Theophanes ve Nikephoros'tur: Asparuh 679'da Bucak'a gelir; IV. Konstantinos'un kara ve deniz seferi başarısız olur, imparator hastalanıp döner, Bulgarlar Tuna'yı geçip Varna'ya ilerler, yedi Slav kabilesini bağımlı kılar; imparator onlarla anlaşıp haraç ödemeye başlar (681). Yıl tartışması Todorovski'nin özetine göre şöyledir: Theophanes'in kendi kronolojisi 679 verdiği için bu tarih düşmüştür (kronolojisinde 609/10-772/73 arasında hata bulunur). 680 savunucuları Bizans kroniklerinin antlaşmayı 7 Kasım 680'de toplanan 6. Konsil'den önceye koyduğunu, 681 savunucuları ise Apameialı Konstantinos'un konsilde Bulgar savaşına gönderme yaptığını öne sürer. Yerli kaynak Bulgar Hanları Listesi'nin tarihleri ise tutarsız bulunur.",
   kesinlik:"tartismali",

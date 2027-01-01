@@ -138,11 +138,7 @@ window.KRONOLOJI_CIN = [
   kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
 
-{ kimlik:"m-008641", "ic_not": "DOGUASYA4-0101: yeni nokta adları «yer» alanına eklendi · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", "yer": "Changde, Yueyang (Yuezhou)","toprak":true,  taraflar:["yuan-hanedani","ming-hanedani"], t:"1368-01-23", b:"Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi", tur:"kurulus",
-  onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","kurulus","konu-siyasi","konu-hanedan"],
-  yer_id:"Nanking (Nanjing)",
-  d:"Köylü kökenli isyan önderi Zhu Yuanzhang, Nanjing'de tahta çıkıp Ming hanedanını ilan etti ve Hongwu (\"Geniş Askerî Güç\") devrini başlattı. Devlet, Yuan-Moğol yönetiminden sonra Çin hanedanına geri dönüşü simgeliyordu.",
-  kaynak:"cin--ulke" },
+{ kimlik:"m-008641", ic_not:"DOGUASYA4-0101: yeni nokta adları «yer» alanına eklendi · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", yer:"Changde, Yueyang (Yuezhou)", toprak:true, taraflar:["yuan-hanedani", "ming-hanedani"], t:"1368-01-23", b:"Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi", tur:"kurulus", onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar", "kurulus", "konu-siyasi", "konu-hanedan"], yer_id:"Nanking (Nanjing)", d:"Köylü kökenli isyan önderi Zhu Yuanzhang, Nanjing'de tahta çıkıp Ming hanedanını ilan etti ve Hongwu (\"Geniş Askerî Güç\") devrini başlattı. Devlet, Yuan-Moğol yönetiminden sonra Çin hanedanına geri dönüşü simgeliyordu.", kaynak:"cin--ulke · Ming shi j.2 «Taizu 2» (zh.wikisource.org/wiki/明史/卷2; açıldı, okundu): 洪武元年 «春正月乙亥，祀天地於南郊，即皇帝位» → 乙亥 = Jülyen 1368-01-23 (JDN hesabı; sınama 乙卯=0220-11-25); gün Jülyen kalır. (ikinci akademik kaynak okunmadı)", odak_yer:["Pekin"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi» (m-024053, devletler.js, 1368-01-23) notu: [01.01.2027: kaynak alanından taşınan çalışma notu] Ming shi j.2 «Taizu 2» (zh.wikisource.org/wiki/明史/卷2; açıldı, okundu): 洪武元年 «春正月乙亥，祀天地於南郊，即皇帝位» → 乙亥 = Jülyen 1368-01-23 (JDN hesabı; sınama 乙卯=0220-11-25); gün Jülyen kalır. Teyit: tarih atlasın künye f'si ile aynı; ikinci akademik kaynak OKUNMADI." },
 
 { kimlik:"m-008645", "yer": "Pekin (Hanbalık), Dandong (Andong)","toprak":true,  taraflar:["ming-hanedani"], t:"1368-09-14", b:"Ming orduları Pekin'i aldı, Yuan sarayı kuzeye çekildi", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri","konu-imar"],
@@ -716,11 +712,6 @@ window.KRONOLOJI_CIN = [
   d:"Li Hongzhang'ın himayesinde kurulan Beiyang Filosu, Avrupa'dan satın alınan zırhlılarla Asya'nın en güçlü donanmalarından biri sayıldı. Filo altı yıl sonra Japonya karşısında beklenmedik bir çöküş yaşayacaktı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-016478","toprak":false,  taraflar:["qing-hanedani"], t:"1894-07-25", b:"Birinci Çin-Japon Savaşı başladı", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"",
-  d:"Kore üzerindeki nüfuz mücadelesi, Japon donanmasının Çin nakliyesini vurmasıyla açık savaşa dönüştü. Modernleşmiş Japon ordusu karşısında Qing kara ve deniz kuvvetleri art arda ağır yenilgiler aldı.",
-  kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[37,126.28] },
 
 
 { kimlik:"m-016555","toprak":false,  taraflar:["qing-hanedani"], t:"1898-06-11", b:"Yüz Gün Reformu başladı", tur:"reform",

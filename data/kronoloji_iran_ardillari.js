@@ -1101,11 +1101,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 //    BU TURDA BAKILMADI — "bulunamadı" değil, ARANMADI.
 // ═════════════════════════════════════════════════════════════════════
 
-{ taraflar: ["lur-i-buzurg"], kimlik:"m-005742","toprak":true,  t:"1155-01-01", b:"Lur-ı Büzürg Atabegliği (Hazaraspîler) kuruldu", gun:"1155", ic_not_gun:"1155 — yıl hassasiyeti · TDV `luristan`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kurulus",
-  onem:5, dunya:1, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"],
-  yer_id:"Şüşter",
-  d:"Luristan'ın güneydoğusunda Lur-ı Büzürg adıyla bir atabeglik kuruldu (1155). Bölge merkezli ilk emirlikler atabeglikler şeklinde gerçekleşmiştir.", ic_not_d:"`devletler.js` künyesinin `f:1155-01-01` tarihi TDV `luristan` maddesinin verdiği aralığın başlangıcıdır. Hânedan Hazaraspîler adıyla da anılır ve iki yüz altmış dokuz yıl yaşayacaktır — İlhanlı'dan önce kurulmuş, İlhanlı'dan sonra da devam etmiştir.",
-  kaynak:"luristan" },
 
 { taraflar: ["lur-i-kucek"], kimlik:"m-006083","toprak":true,  t:"1184-01-01", b:"Lur-ı Küçek Atabegliği kuruldu — Bersekiyân idaresinin sonu", gun:"1184", ic_not_gun:"1184 — yıl hassasiyeti · TDV `luristan`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kurulus",
   onem:4, dunya:1, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"],
@@ -1125,11 +1120,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Timur bir müddet Luristan bölgesine hâkim oldu ve Şûs şehrinde ikamet etti. Lur atabeglikleri bu işgali de atlatarak varlıklarını sürdürmüştür; dağ coğrafyası, fetihten çok itaat pazarlığına imkân veriyordu.", ic_not_d:"⚠️ TARİH HAKKINDA: kaynak yıl vermiyor; madde Timur'un Fars ve Hûzistan'da bulunduğu 1393 yılına konuldu ve bu bir BEYANDIR.",
   kaynak:"luristan" },
 
-{ taraflar: ["lur-i-buzurg"], kimlik:"m-009407","toprak":true,  t:"1424-01-01", b:"Lur-ı Büzürg Atabegliği sona erdi", gun:"1424", ic_not_gun:"1424 — yıl hassasiyeti · TDV `luristan`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"son",
-  onem:5, dunya:1, kapsam:"ic", etiket:["son","hanedan","konu-siyasi","konu-hanedan"],
-  yer_id:"Şüşter",
-  d:"Lur-ı Büzürg (Hazaraspî) atabegliği 1424'te sona erdi. İki yüz altmış dokuz yıllık hânedanın sonu, Timurlu Şahruh'un Fars ve Hûzistan'ı merkezî idareye bağladığı yıllara denk gelir.", ic_not_d:"🔴 KAYNAK SINIRI: TDV bu tarihin nasıl gerçekleştiğini ANLATMIYOR, yalnız aralığı veriyor — hânedanın sonunun ayrıntısı bu turda BULUNAMADI. · `devletler.js` künyesinin `t:1424-01-01` tarihi buna dayanır. · LAB2-3112 d’den taşındı: TDV'nin Luristan maddesinin verdiği aralığa göre",
-  kaynak:"luristan" },
+{ taraflar:["lur-i-buzurg"], kimlik:"m-009407", toprak:true, t:"1424-01-01", b:"Lur-ı Büzürg Atabegliği sona erdi", gun:"1424", ic_not_gun:"1424 — yıl hassasiyeti · TDV `luristan`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"son", onem:5, dunya:1, kapsam:"ic", etiket:["son", "hanedan", "konu-siyasi", "konu-hanedan"], yer_id:"Şüşter", d:"Lur-ı Büzürg (Hazaraspî) atabegliği 1424'te sona erdi. İki yüz altmış dokuz yıllık hânedanın sonu, Timurlu Şahruh'un Fars ve Hûzistan'ı merkezî idareye bağladığı yıllara denk gelir.", ic_not_d:"🔴 KAYNAK SINIRI: TDV bu tarihin nasıl gerçekleştiğini ANLATMIYOR, yalnız aralığı veriyor — hânedanın sonunun ayrıntısı bu turda BULUNAMADI. · `devletler.js` künyesinin `t:1424-01-01` tarihi buna dayanır. · LAB2-3112 d’den taşındı: TDV'nin Luristan maddesinin verdiği aralığa göre", kaynak:"luristan · TDV: luristan — «Luristan’ın güneydoğusunda Lur-ı Büzürg (1155-1424)»", odak_yer:["Ahvaz"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Atabeglik sona erdi» (m-024430, devletler.js, 1424-01-01) notu: eski b: Atabeglik sona erdi (TDV tarihi; sonun koşulları maddede ayrıntılı değil)" },
 
 { kimlik:"m-011797","toprak":true,  taraflar:["lur-i-kucek"], t:"1590-01-01", b:"İstanbul Antlaşması'yla Luristan Osmanlı idaresine bağlandı", gun:"H. 998 / 1590", ic_not_gun:"H. 998 / 1590 — yıl hassasiyeti · TDV `luristan`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak","diplomasi","konu-askeri","konu-diplomasi"],

@@ -1,5 +1,5 @@
 // ikiz_tara.js — aynı olayı anlatan kronoloji maddesi çifti ADAYLARI (yalnız okur; hüküm elle verilir).
-//   node arac/ikiz_tara.js [cikti.tsv]
+//   node arac/ikiz_tara.js [cikti.tsv] [obekler.json]
 // Puan = 0,6 başlık + 0,4 metin (IDF ağırlıklı 5 harfli kökler). Eşik: aynı gün 0,40 · ±1-3 gün 0,48 · 4-15 gün 0,60 · yıl hassasiyeti 0,62.
 // Sekme (künye) kurulumu js/app.js'in benzetimidir; sitede gizli maddeler sayılmaz.
 // yükleyici: canlı maddeler + sitede göründükleri sekmeler (js/app.js derinKronolojiBindir + cokTarafliKronolojiEkle benzetimi)
@@ -72,10 +72,36 @@ for(const y of Object.keys(byY)){const A=byY[y],B2=(byY[+y+1]||[]).filter(z=>!z.
   sonuc.push({p,a:kim(a.x),b:kim(b.x),fark,sk});
  }}
 sonuc.sort((x,y)=>y.p-x.p);
-const Mk=new Map(r.hepsi.map(x=>[x.o.kimlik,x.o]));
-const CIK=process.argv[2];if(CIK)fs.writeFileSync(CIK,"puan\tgun_farki\tortak_sekme\tkimlik_a\tgun_a\tbaslik_a\tkimlik_b\tgun_b\tbaslik_b\n"+sonuc.map(s=>[s.p.toFixed(2),s.fark,s.sk,s.a,Mk.get(s.a).t,Mk.get(s.a).b,s.b,Mk.get(s.b).t,Mk.get(s.b).b].join("\t")).join("\n")+"\n");
-const h={};sonuc.forEach(s=>{const k=(s.sk?"ayniSekme":"ayri")+" fark="+(s.fark===0?"0":s.fark==="y"?"yil":s.fark<=3?"1-3":"4-15");h[k]=(h[k]||0)+1;});
-console.log(sonuc.length,h);
-// öbek
-const u={};const bul=x=>{while(u[x]&&u[x]!==x)x=u[x];return x;};sonuc.filter(s=>s.sk).forEach(s=>{const a=bul(s.a),b=bul(s.b);if(a!==b)u[a]=b;});
-const ob={};sonuc.filter(s=>s.sk).forEach(s=>{const k=bul(s.a);(ob[k]=ob[k]||new Set()).add(s.a).add(s.b);});console.log("öbek",Object.keys(ob).length, Object.values(ob).map(s=>s.size).sort((a,b)=>b-a).slice(0,20).join());
+// ---- AYRI OLAY ELEMESI: «büyük olasılıkla ayrı olay» çiftleri ayıklar (gerekçe sütunu boşsa çift gerçekçi adaydır)
+//   ad: iki başlığın özel adları öteki maddede yok · yer: yer_id farklı · eylem: başlıktaki eylem türü farklı · gun/yil: tarih farkı + düşük benzerlik
+//   kaldi: daha önce okunup ayrı bırakılmış (denetim/IKIZ-*) · kunye-kunye: ortak sekmesi olmayan iki künye maddesi · sinir-sinir / ayni-dosya: aynı elden iki ayrı kayıt
+const kal=new Set();const key=(a,b)=>a<b?a+b:b+a;const oku2=f=>{try{return fs.readFileSync(path.resolve(__dirname,"../denetim",f),"utf8").split("\n").slice(1).map(l=>l.split("\t"));}catch(e){return[];}};
+for(const [f,a,b,c] of [["IKIZ-UYGULAMA-3112.tsv",2,6,1],["IKIZ-DOGU-ASYA-0101.tsv",0,1,2],["DUZELTME-UYGULAMA-IKIZ-IBERYA-ASYA-0101.tsv",2,4,6]])oku2(f).forEach(s=>{if(s[a]&&s[b]&&/kal/i.test(s[c]))kal.add(key(s[a],s[b]));});
+for(const s of oku2("IKIZ-ADAY-0101.tsv"))if(/okundu|CELISKI/.test(s[2]||"")){const g=s[4].split(",");g.forEach((a,i)=>g.slice(i+1).forEach(b=>kal.add(key(a,b))));}
+const M=new Map(r.hepsi.map(x=>[x.o.kimlik,x]));
+const nz=s=>String(s||"").toLocaleLowerCase("tr").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ı/g,"i").replace(/[’'ʿʾ‘`][a-z]*/g,"").replace(/w/g,"v").replace(/q/g,"k").replace(/x/g,"ks");
+const GEN=new Set("birinci ikinci ucuncu dorduncu osmanli devlet devleti krallik kralligi kral krali sultan sultani sultanligi imparator imparatorlugu imparatoru hukumdar antlasma antlasmasi anlasma anlasmasi savas savasi muharebe muharebesi baris barisi bagimsizlik cumhuriyet cumhuriyeti birlik birligi han hani hanligi bey beyi beyligi pasa prens prensligi duk duku dukaligi halife kale kalesi sehir sehri bati dogu kuzey guney buyuk kucuk yeni eski ingiliz fransiz ispanyol portekiz rus alman yunan turk arap tum butun ulke bolge eyalet vilayet ocak subat mart nisan mayis haziran temmuz agustos eylul ekim kasim aralik bm abd".split(" "));
+const ozel=(x)=>{const o=x.o;const s=String(o.b).replace(/\([^)]*\)/g," ");const a=s.split(/[^\p{L}\p{M}’'ʿʾ‘-]+/u).filter((w,i)=>/^\p{Lu}/u.test(w)&&w.length>2);return [...new Set(a.flatMap(w=>nz(w).split("-")).filter(w=>w.length>3&&!GEN.has(w)))];};
+const tam=x=>nz([x.o.b,x.o.d,x.o.yer,x.o.yer_id,typeof x.o.kisiler==="string"?x.o.kisiler:JSON.stringify(x.o.kisiler||""),(x.o.odak_yer||[]),x.o.gun].join(" "));
+const EYL=[["imza",/imzal|antlaşması$/],["onay",/onayla|tasdik|yürürlüğe/],["basla",/başla|ayaklan|isyan|ilan etti savaş|savaş ilan/],["bitis",/sona er|bitti|çekildi|boşalt|tahliye/],["olum",/öldü|ölüm|idam|suikast|vefat/],["tahta",/tahta (çık|geç|otur)|taç/],["kurul",/kuruld|kuruluş|bağımsız/],["zapt",/aldı|alındı|fethet|fethi|zapt|ele geçir|işgal|düştü|girdi/],["kusat",/kuşat/]];
+const ey=x=>EYL.filter(e=>e[1].test(String(x.o.b).toLocaleLowerCase("tr"))).map(e=>e[0]);
+const kokVar=(w,t)=>t.includes(w.slice(0,Math.max(4,Math.min(5,w.length-1))));
+// dönüş: ayrı sayılma gerekçesi ya da ""
+const ayri=(a,b,s)=>{const ta=tam(a),tb=tam(b);const ua=ozel(a).filter(w=>!kokVar(w,tb)),ub=ozel(b).filter(w=>!kokVar(w,ta));
+ if(ua.length&&ub.length)return "ad";
+ const ya=a.o.yer_id,yb=b.o.yer_id;if(ya&&yb&&nz(ya)!==nz(yb)&&!kokVar(nz(ya),tb)&&!kokVar(nz(yb),ta))return "yer";
+ const ea=ey(a),eb=ey(b);if(ea.length&&eb.length&&!ea.some(e=>eb.includes(e))&&s.p<.9)return "eylem";
+ if(s.fark!==0&&s.fark!=="y"&&s.p<.7&&(ua.length||ub.length))return "gun";
+ if(s.fark==="y"&&s.p<.8)return "yil";
+ return "";};
+
+for(const s of sonuc){const a=M.get(s.a),b=M.get(s.b);s.e=kal.has(key(s.a,s.b))?"kaldi":!s.sk&&!/[OSC]/.test(a.tur+b.tur)?"kunye-kunye":a.tur==="S"&&b.tur==="S"&&s.p<.8?"sinir-sinir":a.dosya===b.dosya&&a.tur!=="K"&&s.p<.8?"ayni-dosya":ayri(a,b,s);}
+const CIK=process.argv[2];if(CIK)fs.writeFileSync(CIK,"puan\tgun_farki\tortak_sekme\teleme\tkimlik_a\tgun_a\tbaslik_a\tkimlik_b\tgun_b\tbaslik_b\n"+sonuc.map(s=>{const a=M.get(s.a).o,b=M.get(s.b).o;return [s.p.toFixed(2),s.fark,s.sk,s.e,s.a,a.t,a.b,s.b,b.t,b.b].join("\t");}).join("\n")+"\n");
+const say={};sonuc.forEach(s=>say[s.e||"GERCEKCI"]=(say[s.e||"GERCEKCI"]||0)+1);console.log("çift",sonuc.length,JSON.stringify(say));
+// öbek: puan sırasıyla, en çok 8 madde
+const u={},boy={};const bul=x=>{if(!u[x])u[x]=x;while(u[x]!==x)x=u[x];return x;};const P=new Map();
+const G=sonuc.filter(s=>!s.e);G.forEach(s=>{const a=bul(s.a),b=bul(s.b);if(a===b)return;const n=(boy[a]||1)+(boy[b]||1);if(n>8)return;u[b]=a;boy[a]=n;});G.forEach(s=>{const k=bul(s.a);P.set(k,Math.max(P.get(k)||0,s.p));});
+const ob={};Object.keys(u).forEach(x=>{const k=bul(x);(ob[k]=ob[k]||[]).push(x);});
+const OB=Object.keys(ob).filter(k=>ob[k].length>1).map(k=>{const X=ob[k].map(i=>M.get(i));return {g:ob[k],p:P.get(k)||0,top:X.some(x=>x.o.toprak===true),on:Math.max(0,...X.map(x=>+x.o.onem||0))};});
+console.log("gerçekçi öbek",OB.length,"madde fazlası",OB.reduce((s,o)=>s+o.g.length-1,0),"| toprak ya da önem>=4:",OB.filter(o=>o.top||o.on>=4).length);
+if(process.argv[3])fs.writeFileSync(process.argv[3],JSON.stringify(OB));

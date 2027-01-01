@@ -49,11 +49,6 @@ window.KRONOLOJI_COK_500_1000 = [
     kaynak:"TDV: ziyadiler — 'dairevî Zebîd şehrini kurdu (204/820)'",
     taraflar:["ziyadi","abbasi"], etiket:["konu-siyasi"] },
 
-  { kimlik:"m-002964","toprak":true,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2", t:"0831-09-12", k:"fetih",tur:"fetih", b:"Palermo Ağlebî kuvvetlerine teslim oldu",
-    gun:"12 Eylül 831", yer:"Palermo", yer_id:"Palermo", kisiler:"III. Ziyâdetullah (I. Ziyâdetullah b. İbrâhim)",
-    d:"İfrîkıye kuvvetlerinin kuşattığı Palermo'nun Bizans valisi şehri müslümanlara teslim etti; beş ay sonra Sicilya emirliğine Ebû Fihr Muhammed getirildi.",
-    kaynak:"TDV: aglebiler — 'Palermo’yu kuşattı ve Bizans valisi şehri müslümanlara teslim etti (12 Eylül 831)'",
-    taraflar:["aglebi","bizans"], etiket:["toprak-kazanc","konu-askeri"] },
 
   { kimlik:"m-003017","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"0843-01-01", k:"fetih",tur:"fetih", b:"Messina Ağlebîler'e teslim oldu",
     gun:"843 (TDV yıl verir)", yer:"Messina", yer_id:"Messina", kisiler:"I. Muhammed",

@@ -817,10 +817,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"İskoç iktisatçı Adam Smith, serbest piyasa, işbölümü ve 'görünmez el' kavramlarını sistematik biçimde ortaya koyan An Inquiry into the Nature and Causes of the Wealth of Nations'ı yayımladı. Eser, modern iktisat biliminin kurucu metni sayılır.",
   kaynak:"University of St Andrews, University Collections blog, «William Creech and a new first edition of Adam Smith’s Wealth of Nations» https://university-collections.wp.st-andrews.ac.uk/2015/12/15/where-we-find-new-old-books-chapter-4-william-creech-and-a-new-first-edition-of-adam-smiths-wealth-of-nations/ — «published on 9 March 1776 in London in two quarto volumes» ; el-kitabi" },
 
-{ kimlik:"m-013925","toprak":true,  t:"1776-07-04", b:"Amerikan kolonileri bağımsızlığını ilan etti", tur:"toprak-kayip",
-  onem:5, dunya:5, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 4→5 — ABD'nin doğuşu — çağ açan dünya olayı; Emre 8 Kasım örneklerinden", kapsam:"dis", etiket:["siyaset","toprak-kayip","buyuk-britanya","konu-askeri","konu-siyasi"],
-  d:"On üç Britanya kolonisi, vergilendirme ve temsil anlaşmazlıklarının silahlı çatışmaya dönüşmesinin ardından bağımsızlığını ilan etti. İlan, yedi yıl sürecek bir savaşın ve İngiliz İmparatorluğu'nun Kuzey Amerika'daki en büyük kaybının başlangıcıydı.",
-  kaynak:"A Dictionary of British History (OUP), «Declaration of Independence» https://www.oxfordreference.com/display/10.1093/acref/9780191758027.001.0001/acref-9780191758027-e-1029 — «Congress on 4 July 1776 adopted the Declaration of Independence» ; el-kitabi", yer_id:"Philadelphia" },
 
 { kimlik:"m-013986","toprak":false,  t:"1781-03-13", b:"William Herschel Uranüs'ü keşfetti", tur:"bilim",
   onem:3, dunya:2, kapsam:"ic", etiket:["bilim","buyuk-britanya","konu-bilim","konu-kesif"],
@@ -924,11 +920,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Jane Austen'ın ilk yayımlanan romanı Sense and Sensibility, dönemin taşra centilmen sınıfının evlilik ve toplumsal ilişkilerini ince bir ironiyle ele alarak yayımlandı. Austen'ın eserleri, İngiliz roman geleneğinin en kalıcı klasikleri arasında sayılır.",
   kaynak:"el-kitabi · Jane Austen's House müzesi 'First edition: Sense and Sensibility' ve JASNA: 30 Ekim 1811" },
 
-{ kimlik:"m-014777","toprak":true,  t:"1815-06-09", b:"Viyana Kongresi sona erdi", tur:"antlasma",
-  onem:5, dunya:5, kapsam:"dis", etiket:["diplomasi","antlasma","birlesik-krallik","konu-diplomasi"],
-  yer_id:"Viyana",
-  d:"Dışişleri Bakanı Castlereagh'ın etkin katkısıyla şekillenen Viyana Kongresi Nihaî Senedi, Napolyon sonrası Avrupa'nın sınırlarını ve güçler dengesini yeniden çizdi. Britanya, kongrede deniz gücü ve sömürge kazanımlarını koruyarak kıta içi denge siyasetine öncülük eden bir konum edindi.",
-  kaynak:"Encyclopaedic Dictionary of International Law (OUP), «Vienna, Congress of, 1815» https://www.oxfordreference.com/display/10.1093/acref/9780195389777.001.0001/acref-9780195389777-e-2542 — «the final act of the Congress of Vienna, signed on 9 June 1815» ; el-kitabi" },
 
 { kimlik:"m-014786","toprak":false,  t:"1815-06-18", b:"Waterloo Savaşı — Napolyon kesin olarak yenildi", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","birlesik-krallik","konu-askeri"],
@@ -1139,11 +1130,6 @@ window.KRONOLOJI_INGILTERE = [
 
 // ═════════════ P) GEÇ VİKTORYA DÖNEMİ VE EMPERYAL YÜKSELİŞ (1869-1901) ═════════════
 
-{ kimlik:"m-015937","toprak":false,  t:"1869-11-17", b:"Süveyş Kanalı açıldı", tur:"ekonomi",
-  onem:5, dunya:4, kapsam:"dis", etiket:["ekonomi","ulasim","birlesik-krallik","imar","islahat","konu-ekonomi","konu-imar","konu-islahat","konu-ulastirma"],
-  yer_id:"Süveyş",
-  d:"Fransız mühendisliğiyle inşa edilen Süveyş Kanalı, Akdeniz ile Kızıldeniz'i birleştirerek Britanya'nın Hindistan yoluna denizden aylar süren Ümit Burnu güzergâhı yerine haftalar süren bir kısayol sağladı. Kanal, kısa sürede Britanya'nın en hayatî stratejik güzergâhlarından biri hâline geldi.",
-  kaynak:"Encyclopedia of Espionage, Intelligence, and Security (Gale), «Suez Canal» (encyclopedia.com) https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/suez-canal — «The canal opened with much ceremony on November 17, 1869» ; el-kitabi" },
 
 { kimlik:"m-015956","toprak":false,  t:"1870-08-09", b:"Eğitim Yasası — devlet okulları sistemi kuruldu", tur:"reform",
   onem:4, dunya:1, kapsam:"ic", etiket:["sosyal","reform","birlesik-krallik","konu-egitim","konu-islahat","konu-sosyal"],
@@ -1199,11 +1185,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Bismarck'ın çağrısıyla toplanan konferansta Avrupa güçleri, Afrika kıtasını yerel halklara danışmadan kendi aralarında nüfuz bölgelerine ayırdı; Britanya bu süreçte Mısır'dan Güney Afrika'ya uzanan geniş bir sömürge kuşağı üzerindeki iddialarını pekiştirdi. Konferans, 'Afrika için Yarış'ın kurumsal çerçevesini oluşturdu.",
   kaynak:"Encyclopedia of Modern Europe: Europe 1789–1914 (Gale), «Berlin Conference» (encyclopedia.com) https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/berlin-conference — «the conference, which extended from November 1884 to February 1885» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1884-11-15; güvenilir kaynağın tarihi: 1884-11; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-016320","toprak":true,  t:"1885-01-26", b:"General Gordon Hartum'un düşüşünde öldürüldü", tur:"kayip",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","birlesik-krallik","konu-askeri","konu-kisiler"],
-  yer_id:"Hartum",
-  d:"Sudan'da Mehdi hareketinin kuşattığı Hartum'u savunan General Charles Gordon, yardım kuvvetleri ulaşmadan iki gün önce şehrin düşmesiyle öldürüldü. Ölümü, Britanya kamuoyunda büyük bir infial yarattı ve on üç yıl sonraki Sudan'ın yeniden fethi kampanyasının psikolojik gerekçelerinden biri oldu.",
-  kaynak:"Encyclopedia of the Modern Middle East and North Africa (Gale), «Khartoum» (encyclopedia.com) https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/khartoum — «The Mahdiyya forces captured Khartoum on 26 January 1885» ; el-kitabi" },
 
 { kimlik:"m-016452","toprak":false,  t:"1893-01-01", b:"Bağımsız İşçi Partisi kuruldu", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","sosyal","birlesik-krallik","konu-siyasi","konu-sosyal"],
@@ -1324,11 +1305,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"General Maude komutasındaki Britanya kuvvetleri, 1916'daki Kut kuşatması yenilgisinin ardından yeniden düzenlenen bir kampanyayla Bağdat'ı ele geçirdi. Şehrin düşüşü, Mezopotamya Cephesi'nde Britanya lehine dönüşün ve Osmanlı'nın bölgedeki hâkimiyetinin sona erişinin başlangıcıydı.",
   kaynak:"The Oxford Companion to Military History (OUP), «Mesopotamian campaign» https://www.oxfordreference.com/display/10.1093/acref/9780198606963.001.0001/acref-9780198606963-e-818 — «Baghdad, which his main force entered on 11 March 1917» ; el-kitabi" },
 
-{ kimlik:"m-017237","toprak":false,  t:"1917-11-02", b:"Balfour Deklarasyonu yayımlandı", tur:"siyaset",
-  onem:5, dunya:4, kapsam:"dis", etiket:["diplomasi","din","birlesik-krallik","konu-siyasi","konu-diplomasi","konu-din"],
-  yer_id:"Londra",
-  d:"Dışişleri Bakanı Arthur Balfour, Filistin'de Yahudiler için bir 'millî yurt' kurulmasına Britanya hükümetinin desteğini bildiren bir mektubu Lord Rothschild'e gönderdi. Deklarasyon, sonraki bir asır boyunca Orta Doğu'nun siyasî tarihini derinden şekillendirecek bir taahhüt oldu.",
-  kaynak:"Avalon Project (Yale Law School), «Balfour Declaration November 2, 1917» https://avalon.law.yale.edu/20th_century/balfour.asp — «Balfour Declaration 1917 November 2nd, 1917 Dear Lord Rothschild» ; el-kitabi" },
 
 { kimlik:"m-017254","toprak":true,  t:"1917-12-09", b:"Britanya kuvvetleri Kudüs'e girdi", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","birlesik-krallik","konu-askeri"],

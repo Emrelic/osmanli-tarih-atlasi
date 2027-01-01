@@ -1418,7 +1418,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "yayin_adayi": false,
  "baslik": "Şeleneko 1887: Harar Emirliği tek muharebede nasıl yıkıldı?",
  "olay": [
-  "1887-01-07|Şeleneko"
+  "1887-01-07|Çelenko Savaşı — Harar Emirliği'nin sonu ve Habeş işgali"
  ],
  "kisa": "7 Ocak 1887'de Harar Emiri Abdullah, Menelik'in Habeş ordusuyla Şeleneko'da karşılaştı; yenileceğini anlayıp kaçtı ve Harar Emirliği sona erdi.",
  "metin": "■ NE ZAMAN / NEREDE — 7 Ocak 1887, Şeleneko (Chelenqo), Harar yakını, Doğu Etiyopya; meydan muharebesi.\n\n■ TARAFLAR — Harar Emirliği ↔ Şeva/Habeşistan ordusu (Menelik).\n\n■ KOMUTANLAR — Emir Abdullah ↔ Menelik'in kuvvetleri.\n\n■ KUVVET VE KAYIP — TDV 'Harar': Abdullah ~5.000 kişi; Habeş ordusu Kasım 1886'da Harar'a ~20.000 askerle yürüdü. Kayıp rakamı bulunamadı.\n\n■ SEBEP — Cildessa'da bir İtalyan birliğine saldırı ve İtalyan danışmanların Menelik'i Harar'ı işgale teşvik etmesi.\n\n■ SEYİR — Emir Abdullah Şeleneko'da Habeş ordusuyla karşılaştı; yenileceğini anlayınca Ogaden'e kaçtı.\n\n■ SONUÇ — Harar işgal edildi, emirlik bağımsızlığını yitirdi; Abdullah sonradan Harar'a dönüp maaş bağlandı ve 1930'da öldü.\n\n■ HARİTADA — Harar bölgesi Habeşistan'a (Şeva yönetimine) geçti.",

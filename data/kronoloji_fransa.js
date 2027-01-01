@@ -226,10 +226,6 @@ window.KRONOLOJI_FRANSA = [
   d:"I. François, Fransız Rönesansı'nın en görkemli hâmisi ve Kanûnî Sultan Süleyman'la ittifaka giden dış politikanın mimarı olarak tahta çıktı. Onun otuz iki yıllık saltanatı, sanat, mimari ve merkezî devlet inşasında bir dönüm noktasıdır.",
   kaynak:"Larousse, Encyclopédie, «Louis XII» https://www.larousse.fr/encyclopedie/personnage/Louis_XII/130424 — «Il meurt quelques semaines plus tard (1 er janvier 1515), laissant la couronne»" },
 
-{ kimlik:"m-010586", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Grande Encyclopédie (archive), «Suisse» https://www.larousse.fr/archives/grande-encyclopedie/page/13098 — «ils furent vaincus par François I er à Marignan les 13 et 14 septembre 1515» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1515-09-14", b:"Marignano Savaşı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","savas","konu-askeri"],
-  d:"I. François'nın kişisen komuta ettiği Fransız ordusu, İsviçre paralı askerlerini iki günlük çarpışmada bozguna uğratıp Milano'yu ele geçirdi. Zafer, genç kralın askerî prestijini pekiştirdi ve 1516 Fribourg 'Ebedî Barışı' ile İsviçre'yi Fransız müttefikine dönüştürdü.",
-  kaynak:"Larousse, Grande Encyclopédie (archive), «Suisse» https://www.larousse.fr/archives/grande-encyclopedie/page/13098 — «ils furent vaincus par François I er à Marignan les 13 et 14 septembre 1515»", yer_kon:[45.356,9.328] },
 
 { kimlik:"m-010610", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Dictionnaire de l'Histoire de France (2005), «concordat» https://www.larousse.fr/archives/histoire_de_france/page/289 — «concordat de Bologne, signé par François I er et Léon X le 18 août 1516» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1516-08-18", b:"Bologna Konkordatosu", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["din","idari","reform","konu-idari","konu-din","konu-islahat"],
@@ -603,10 +599,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Yirmi altı yaşındaki general Napolyon Bonapart, Direktuvar ordusunun İtalya kolunu devralıp Avusturya kuvvetlerine karşı bir dizi parlak zafer kazandı. Sefer, onu Fransa'nın en popüler askerî figürüne dönüştürerek üç yıl sonraki iktidar yürüyüşünün zeminini hazırladı.",
   kaynak:"Larousse, Encyclopédie, «campagne d'Italie» https://www.larousse.fr/encyclopedie/divers/campagne_d_Italie/125328 — «les batailles de Montenotte (12 avril 1796) et de Mondovi (22 avril)»", kapsam_genis:true },
 
-{ kimlik:"m-014326", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Fondation Napoléon (napoleon.org), «Le traité de Campoformio, 17 octobre 1797» https://www.napoleon.org/histoire-des-2-empires/articles/le-traite-de-campoformio-17-octobre-1797/ — «La signature du traité définitif eut lieu au château de Campoformio le 17 octobre» ; standart ders kitabı bilgisi","toprak":true,  t:"1797-10-17", b:"Campo Formio Antlaşması", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Napolyon'un bizzat müzakere ettiği antlaşma, Avusturya'yı savaş dışı bıraktı ve Venedik Cumhuriyeti'nin topraklarının Fransa-Avusturya arasında paylaşılmasını öngördü. Anlaşma, bin yıllık Venedik bağımsızlığının sonu ve Napolyon'un artık sivil hükümetten bağımsız hareket edebildiğinin ilk kanıtıydı.",
-  kaynak:"Fondation Napoléon (napoleon.org), «Le traité de Campoformio, 17 octobre 1797» https://www.napoleon.org/histoire-des-2-empires/articles/le-traite-de-campoformio-17-octobre-1797/ — «La signature du traité définitif eut lieu au château de Campoformio le 17 octobre»", ic_not_kaynak:"venedik dosyasındaki 1797-10-17 kaydıyla AYNI olay, dunya hizalaması için bkz. kronoloji_venedik.js", yer_kon:[46.017,13.167] },
 
 { kimlik:"m-014343", t:"1798-07-01", b:"Napolyon'un Mısır Seferi'nin başlaması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Kahire",
   etiket:["askeri","savas","isgal","konu-askeri"],
@@ -650,10 +642,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Napolyon, Notre-Dame Katedrali'nde Papa VII. Pius'un huzurunda tacı kendi eliyle başına koyarak Fransızların İmparatoru unvanını aldı; jest, otoritesinin kiliseden değil kendi gücünden geldiğini simgeliyordu. Taç giyme, Cumhuriyet'in fiilen bir imparatorluğa dönüştüğü ve Avrupa'nın yeni bir hanedanla tanıştığı andır.",
   kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa): Napolyon'u imparator kabul eden anayasayla imparatorluk dönemi başladı (1804-1814) [yalnız yıl teyitli; taç giyme günü 2 Aralık teyitsiz]" },
 
-{ kimlik:"m-014500", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «bataille d'Austerlitz» https://www.larousse.fr/encyclopedie/divers/bataille_d_Austerlitz/106786 — «bataille d'Austerlitz (2 décembre 1805)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1805-12-02", b:"Austerlitz Savaşı — 'Üç İmparator Muharebesi'", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["askeri","savas","konu-askeri"],
-  d:"Napolyon, sayıca üstün Avusturya-Rusya ortak ordusunu taktik bir başyapıtla ezici biçimde yendi; zafer, Üçüncü Koalisyon'u dağıttı ve Napolyon'un askerî dehasının doruk noktası sayılır. Muharebe, ertesi yıl Kutsal Roma-Germen İmparatorluğu'nun tasfiyesine giden yolu açtı.",
-  kaynak:"Larousse, Encyclopédie, «bataille d'Austerlitz» https://www.larousse.fr/encyclopedie/divers/bataille_d_Austerlitz/106786 — «bataille d'Austerlitz (2 décembre 1805)»", yer_kon:[49.152,16.882] },
 
 { kimlik:"m-014525","toprak":true,  t:"1806-08-06", b:"Kutsal Roma-Germen İmparatorluğu'nun sona ermesi", tur:"son", onem:4, dunya:5, kapsam:"dis", 
   etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
@@ -705,10 +693,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Wellington ve Blücher komutasındaki İngiliz-Prusya ortak kuvvetleri, bugünkü Belçika'da Napolyon'u kesin biçimde yendi; imparator dört gün sonra ikinci kez ve bu sefer nihai olarak feragat etti. Waterloo, çağdaş dilde 'kesin ve nihai yenilgi' anlamında bir deyim hâline gelecek kadar tarihe kazındı.",
   kaynak:"Larousse, Encyclopédie, «bataille de Waterloo» https://www.larousse.fr/encyclopedie/divers/bataille_de_Waterloo/149568 — «bataille de Waterloo (18 juin 1815)»", yer_kon:[50.717,4.4] },
 
-{ kimlik:"m-014778","toprak":true,  t:"1815-06-09", b:"Viyana Kongresi Nihaî Senedi'nin imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", yer_id:"Viyana",
-  etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Napolyon savaşlarını bitiren büyük düzenleme, Fransa'yı 1792 sınırlarına geri çekti ama büyük güç statüsünü korudu; Talleyrand'ın diplomatik becerisi, yenilen bir devletin masada tam bir taraf olarak yer almasını sağladı. Kongre'nin kurduğu 'güçler dengesi' düzeni, bir asra yakın büyük bir Avrupa savaşını önleyecekti.",
-  kaynak:"TDV İslâm Ansiklopedisi, «italya» ve «rusya» maddeleri: Viyana Kongresi 1815 [yalnız yıl teyitli; gün 9 Haziran teyitsiz]" },
 
 { kimlik:"m-014945", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Encyclopedia.com (Gale, Encyclopedia of World Biography), «Charles X» https://www.encyclopedia.com/people/history/french-history-biographies/charles-x — «On Sept. 16, 1824, Louis XVIII died, and Artois became Charles X» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1824-09-16", b:"X. Charles'ın tahta çıkışı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","konu-hanedan"],
@@ -806,10 +790,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Édouard Manet'nin 'Le Déjeuner sur l'herbe' tablosu resmi Salon'dan reddedilince, imparatorun izniyle açılan alternatif 'Reddedilenler Salonu'nda sergilendi ve büyük skandal yarattı. Olay, akademik resim geleneğine meydan okuyan modern sanatın sembolik başlangıç noktalarından biri sayılır.",
   kaynak:"EBSCO Research Starters, «Paris's Salon des Refusés Opens» https://www.ebsco.com/research-starters/history/pariss-salon-des-refuses-opens — «On May 15, 1863, two weeks after the official Salon opened its doors»" },
 
-{ kimlik:"m-015938", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] standart ders kitabı bilgisi ¦ dunya:5, küresel ticaret yollarını kalıcı biçimde değiştirmesi nedeniyle","toprak":false,  t:"1869-11-17", b:"Süveyş Kanalı'nın açılışı", tur:"ekonomi", onem:4, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["ekonomi","toprak-kazanc","ekonomi","imar","islahat","konu-askeri","konu-ekonomi","konu-imar","konu-islahat","konu-ulastirma"],
-  d:"Fransız diplomat ve mühendis Ferdinand de Lesseps'in yönettiği proje, Akdeniz'i Kızıldeniz'e bağlayarak Avrupa-Asya deniz ticaretini kökten değiştirdi. TDV maddesi kanalı Fransa-Osmanlı ilişkilerinin Mısır'daki mali-siyasî boyutunun merkezine yerleştirir; kanal sonraki on yıllarda İngiliz-Fransız rekabetinin de odağı olacaktı.",
-  kaynak:"standart ders kitabı bilgisi (bu madde için kaynak doğrudan görülmedi)", yer_kon:[31.265,32.302] },
 
 { kimlik:"m-015954", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «guerre franco-allemande» https://www.larousse.fr/encyclopedie/divers/guerre_franco-allemande/120175 — «Guerre franco-allemande (19 juillet 1870-28 janvier 1871)» ; standart ders kitabı bilgisi — dunya:5, Avrupa güç dengesini kalıcı biçimde değiştiren sonuçları nedeniyle","toprak":false,  t:"1870-07-19", b:"Fransa-Prusya Savaşı'nın başlaması", tur:"savas", onem:4, dunya:5, kapsam:"dis", 
   etiket:["askeri","savas","konu-askeri"],

@@ -431,11 +431,6 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Kurucunun oğlu Muhammed, emirliğin nüfuzunu iç Necid'e doğru akınlarla genişletmeye devam etti — Benî Hâlid'in bölgesel bir güç olarak konumunu pekiştiren bir dönem.",
   kaynak:"TDV İslâm Ansiklopedisi, «halid-beni-halid» (islamansiklopedisi.org.tr/halid-beni-halid) [yalnız yıl teyitli; gün teyitsiz]", ic_not:"1691 Muhammed b. Berrâk'ın ölüm yılıdır; Berrâk'ın ölümünden (1680) sonra Muhammed ölümüne kadar Necid'e sefer düzenledi (TDV halid-beni-halid). Tarih değiştirilmedi.", kapsam_genis:true },
 
-{ taraflar: ["suud-birinci"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] devletler.js `benihalid` künyesi; aynı olay devletler.js `suud-birinci` künyesinde de kurucu olay olarak kayıtlı (dunya değeri için çapraz bakılabilir, ayrıca ölçülmedi).", kimlik:"m-013588","toprak":false,  t:"1744-01-01", b:"Muhammed b. Abdülvehhâb'ın Dir'iye'ye sığınması — Suûdîlerle husumet başladı", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["din","siyaset","konu-askeri","konu-siyasi","konu-din"],
-  yer_id:"Dir'iye (Necid)",
-  d:"Vehhâbî hareketinin kurucusu Muhammed b. Abdülvehhâb'ın Dir'iye'de Muhammed b. Suûd'un himayesine sığınıp ittifak kurması, Benî Hâlid emirliği ile yükselen Suûdî-Vehhâbî hareketi arasındaki ölümcül husumetin başlangıç noktasıdır — elli bir yıl sonra bu husumet emirliğin ilk çöküşüyle sonuçlanacaktı.",
-  kaynak:"atlasın benihalid kaydı; aynı olay atlasın suud-birinci kaydınde de kurucu olay olarak kayıtlı." },
 
 { taraflar: ["benihalid"], kimlik:"m-013650","toprak":false,  t:"1752-01-01", b:"Süleyman el-Hamîdî tahttan indirildi — iç çekişmeler başladı", tur:"bolunme",
   onem:3, dunya:1, kapsam:"ic", etiket:["bolunme","siyaset","taht-kavgasi","konu-siyasi","konu-darbe","konu-hanedan"],

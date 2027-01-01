@@ -126,10 +126,6 @@ window.KRONOLOJI_ISPANYA = [
   ic_not_t:"gün 14 Ekim 2026 Emre kararıyla DBE'ye göre düzeltildi (eski: 1479-01-20, künyelerden devralınmıştı; o gün yalnız Vikipedi'de)", kapsam_genis:true },
 
 
-{ kimlik:"m-010221","toprak":false,  odak_yer:["Granada"], t:"1492-03-31", b:"Alhambra Fermanı — Yahudilerin sürgünü", tur:"din", onem:5, dunya:4, kapsam:"ic", yer_id:"", kapsam_genis:true,
-  etiket:["din","sosyal","kriz","konu-siyasi","konu-din","konu-sosyal","konu-demografi"],
-  d:"İsabel ve Fernando, hıristiyanlığa dönmeyen bütün Yahudilerin dört ay içinde ülkeyi terk etmesini emretti; 40.000-100.000 arası kişi (tahminler değişir) Portekiz, Kuzey Afrika ve Osmanlı topraklarına göç etti. Sultan II. Bayezid'in donanma göndererek göçmenleri taşıttığı rivayeti bu olayla aynı dalgaya aittir.",
-  kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714) — imparatorluk çapında ferman, tek bir yerleşime bağlanamaz" },
 
 { kimlik:"m-010223","toprak":false,  t:"1492-04-17", b:"Santa Fe Kapitülasyonları — Kolomb'un seferi için kraliyet onayı", tur:"antlasma", onem:4, dunya:3, ic_not_dunya:"KRON-DUNYA-BOLGE-1109: 5→3 — Kolomb'un 12 Ekim 1492 maddesi (5) olayın kendisi; hazırlık adımı 3", kapsam:"dis", yer_id:"",
   etiket:["antlasma","kesif","konu-diplomasi","konu-ekonomi","konu-kesif"],
@@ -188,10 +184,6 @@ window.KRONOLOJI_ISPANYA = [
 // II. ŞARLKEN (I. CARLOS) DÖNEMİ — İMPARATORLUK VE FETİH (1516-1556)
 // ───────────────────────────────────────────────────────────────────
 
-{ kimlik:"m-010688","toprak":false,  t:"1519-06-28", b:"Şarlken, Kutsal Roma İmparatoru seçildi", tur:"hanedan", onem:5, dunya:4, kapsam:"dis", 
-  etiket:["hanedan","diplomasi","konu-diplomasi","konu-hanedan"],
-  d:"Frankfurt'taki seçmenler kurulu, Fransa kralı I. François'ya karşı İspanya kralı Şarlken'i imparator seçti; böylece İspanya, Almanya, Hollanda, Burgonya ve İtalya'nın büyük kısmını kapsayan bir kişisel birliğin merkezi oldu. Seçim, Şarlken'in İspanya'dan uzun süre uzak kalmasına ve ağır vergi taleplerine yol açarak Comuneros isyanını tetikledi.",
-  kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)", yer_id:"Frankfurt" },
 
 { kimlik:"m-010703","toprak":false,  t:"1520-05-29", b:"Comuneros İsyanı başladı", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Toledo",
   etiket:["isyan","kriz","konu-siyasi","konu-isyan"],
@@ -257,10 +249,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Bugünkü Bolivya'da bulunan Potosí, kısa sürede dünyanın en büyük gümüş kaynağı hâline geldi; buradan çıkarılan gümüş, 16-17. yüzyıl Avrupa'sında \\\"Fiyat Devrimi\\\" olarak bilinen büyük enflasyonu tetikledi.", ic_not_d:"Potosí için yerleşim veritabanında eşleşen bir kayıt bulunamadı.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New, ekonomi bölümü) — dünya ekonomisini kalıcı biçimde değiştiren keşif", yer_id:"Potosí" },
 
-{ kimlik:"m-011303","toprak":false,  t:"1556-01-16", b:"Şarlken'in tahttan çekilmesi — İspanya tacı II. Felipe'ye geçti", tur:"hanedan", onem:5, dunya:3, kapsam:"ic", yer_id:"",
-  etiket:["hanedan","konu-hanedan"],
-  d:"Şarlken, 25 Ekim 1555'te Brüksel'de düzenlenen törenle Alçak Ülkeler'i, 16 Ocak 1556'da da İspanya tacını oğlu Felipe'ye devretti; imparatorluk unvanını ise kardeşi Ferdinand'a bıraktı. Bu ayrım, Habsburg hanedanının Avusturya ve İspanya kollarının bundan böyle ayrı yürüyeceğinin ilanıydı.",
-  kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714) · Treccani (Enciclopedia Italiana), «Filippo II re di Spagna»: 25 ottobre Fiandre, 16 gennaio 1556 Castiglia ve Aragona", yer_kon:[50.8466,4.3528] },
 
 // ───────────────────────────────────────────────────────────────────
 // III. II. FELİPE — ALTIN ÇAĞ VE AKDENİZ CEPHESİ (1556-1598)

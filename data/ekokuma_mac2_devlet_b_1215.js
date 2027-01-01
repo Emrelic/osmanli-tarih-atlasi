@@ -8,7 +8,7 @@ window.EKOKUMA_MAC2_DEVLET_B_1215 = [
 
 { id:"sebep-sonuc-gazneli-lahor-1186-cakra-deo-hokar", tur:"sebep-sonuc",
   baslik:"Gazneli'nin son kalesi Lahor neden düştü? Cammu rajasının daveti, Hokar ittifakı ve söz çiğneyen Muizzeddin",
-  olay:["1186-01-01|Gurlu Muizzeddin Lahor'u aldı, Hüsrev Melik'i tutsak etti; Gazneli hanedanı bitti"],
+  olay:["1186-03-24|Gurlular Lahor'u alıp Hüsrev Melik'i tutsak etti; Gazneli Devleti sona erdi"],
   kisa:"Haig'e göre Lahor, Cammu rajası Çakra Deo'nun daveti ve ittifak çekişmeleriyle zayıflamış Hüsrev Melik'in 1186'da sulh için çıkarken tutulmasıyla düştü; Lane-Poole hanedanın bitişini aynı yıla koyar.",
   metin:"Haig, Gazneli soyunun Hüsrev Şah'tan (ö. 1160) sonra yalnız Pencap'a sıkıştığını, oğlu Hüsrev Melik'in zevke düşkün ve zayıf olup valilerinin fiilen bağımsız davrandığını anlatır. Muizzeddin Muhammed 1181'de Lahor önüne gelip Melik'ten en iyi filini ve rehine olarak oğlunu aldı, Siyalkot kalesini kurdu. Melik'in desteklediği Hokarlar Cammu rajası Çakra Deo'ya karşı bağımsızlaştığı için raja Muhammed'i Pencap'a davet etmişti; Melik Muhammed çekilince Siyalkot'u kuşattı ama alamadı. 1186'da Muhammed ikinci kez gelince Çakra Deo'nun oğlu Vicaya Deo ona yardım etti; Hüsrev Melik emniyet sözüyle sulh görüşmesine çıkarken Muhammed sözünü bozup onu tuttu ve Lahor'u işgal etti, Lahor'a Ali Karmak atandı. Lane-Poole'un hanedan tablosu da Gazneli hanedanını 962-1186 (H. 351-582) ve son hükümdar Hüsrev Melik'i 1160-1186 olarak verir; Gurlu bölümünde Muhammed'in onları 'son sığınakları Lahor'da' ezdiğini yazar.",
   kesinlik:"yuksek",

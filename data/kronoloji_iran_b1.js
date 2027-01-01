@@ -28,11 +28,6 @@ window.KRONOLOJI_IRAN_B1 = [
   kaynak:"TDV İslâm Ansiklopedisi, «Bâbek» (https://islamansiklopedisi.org.tr/babek) — okundu: idam «3 Safer 223 (4 Ocak 838)»; isyanın başlangıcı «816 yılında».",
   ic_not:"Gün TDV’den (hicrî + mîlâdî). Isyanın başı 816 (yalnız yıl; 821 öncesi, bu dosyaya girmedi). Tek kaynak." },
 
-{ taraflar: ["samani", "abbasi"], kimlik:"m-038252","toprak":true,  t:"0874-10-16", b:"Halife Mu‘temid Mâverâünnehir idaresini Nasr b. Ahmed’e verdi", tur:"idari", onem:4, dunya:2, kapsam:"ic",
-  etiket:["siyaset","idari","konu-siyasi","konu-idari"], yer_id:"Semerkant",
-  d:"Abbâsî halifesi 261’de (874-75) Mâverâünnehir’in idaresini fermanla Sâmânî Nasr b. Ahmed’e bıraktı. Nasr Semerkant’ta, kardeşi İsmâil b. Ahmed ise aynı yıl Buhara’da vali oldu; Sâmânî devletinin fiilî doğuş çerçevesi budur.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Sâmânîler» (https://islamansiklopedisi.org.tr/samaniler) — okundu: «Halife Mu‘temid-Alellah, 261 (874-75) yılında Mâverâünnehir’in idaresini bir fermanla Nasr b. Ahmed’e verdi»; «Nasr, aynı yıl Buhara halkının isteği üzerine kardeşi İsmâil b. Ahmed’i bu şehre vali tayin etti.»",
-  ic_not:"Hicrî 261 (≈874-10-16 → 875-10-05) ∩ kaynağın mîlâdî '874-75' ifadesi; kural gereği kesişimin ilk günü 874-10-16 (tabular çeviri, ±2 gün). Gün değil YIL teyitli. devletler.js’te 0819 Sâmânhudât kaydı ayrı olaydır." },
 
 { taraflar: ["saffari", "abbasi"], kimlik:"m-038253","toprak":false,  t:"0876-04-01", b:"Ya‘kūb b. Leys Deyrülâkūl’de Abbâsîlere ilk kez yenildi", tur:"savas", onem:5, dunya:3, kapsam:"ic",
   etiket:["askeri","savas","konu-askeri"], yer_id:"Bağdat",
@@ -64,11 +59,6 @@ window.KRONOLOJI_IRAN_B1 = [
   kaynak:"TDV İslâm Ansiklopedisi, «Sâmânîler» (https://islamansiklopedisi.org.tr/samaniler) — okundu: «Nasr’ın ölümüyle (279/892) hâkimiyet İsmâil b. Ahmed’in eline geçti ve Buhara başşehir yapıldı.»",
   ic_not:"Hicrî 279 (≈892-04-03 → 893-03-22) ∩ 892 → ilk gün 892-04-03 (tabular, ±2 gün). Yalnız YIL teyitli; gün teyitsiz." },
 
-{ taraflar: ["samani", "karahanli"], kimlik:"m-038267","toprak":true,  t:"0893-03-23", b:"İsmâil b. Ahmed Talas’a (Tarâz) sefer düzenleyip şehri aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","toprak","konu-askeri"], yer_id:"Taraz (Evliya-Ata)",
-  d:"İsmâil b. Ahmed, tahta geçişinin ertesi yılı Seyhun ötesinde Tarâz’a (Talas) kadar uzanan bir sefer yaptı ve şehri ele geçirdi. Sefer, Sâmânîler’in kuzeydoğuda Türk bozkırına karşı sınır savunmasının ve gazâ siyasetinin başlangıcıdır.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Sâmânîler» (https://islamansiklopedisi.org.tr/samaniler) — okundu: Nasr’ın ölümünden «ertesi yıl» «Tarâz’a (Talas) kadar uzanan bir sefer düzenleyerek şehri ele geçirdi.»",
-  ic_not:"TDV 'ertesi yıl' der (279/892’den sonraki: 280/893); açık yıl rakamı bu metinde yok — YIL türetmedir. Hicrî 280 (≈893-03-23 → 894-03-12) ∩ 893 → 893-03-23. Gün teyitsiz. Bu oturumda ikinci bir kaynak okunmadı. KAMERA ODAĞI (KASA 09.12): atlasta 'Talas' noktası yok; odak en yakın kayıtlı yer 'Taraz (Evliya-Ata)'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { taraflar: ["samani"], kimlik:"m-038270","toprak":false,  t:"0907-10-13", b:"İsmâil b. Ahmed öldü; oğlu Ahmed geçti", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Buhara",
