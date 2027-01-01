@@ -6348,4 +6348,4 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-KASASON-0101-5 (açılamadı): Commonwealth of Australia Constitution Act 1900, md. 6 («including the northern territory of South Australia»): aph.gov.au 403, ausconstitution.peo.gov.au 503. Kuzey Bölgesi'nin 1901 geçişi tez ve m-016611 ile yazıldı.
 - [ ] B-KASASON-0101-6 (denenmedi): Okyanusya künyelerinde detayı olmayan maddeler (GEZI-OKYANUSYA-KASA-0101 satır 64); Larrakia ve Tiwi künyeleri (MOTOR-LISTE-KASA-SON-0101).
 - [ ] B-KASASON-0101-7 (koşu bekliyor): HAM kareler ve ada kıyılarındaki boyasız parçalar (GEZI-DOGU-ASYA-KASA satır 115, 124, 129; GEZI-OKYANUSYA-KASA satır 69, 70).
-- [ ] B-KASASON-0101-8 (denenmedi): Dinghai'nin 1949 öncesi ayrı tarihi (Güney Ming 1651'e dek, İngiliz işgali 1840-1846, Japon işgali 1939-1945); ada o dönemde Ningbo ile birlikte gösteriliyor.
+- [ ] B-KASASON-0101-8 (denenmedi): Dinghai'nin Ningbo'dan ayrıldığı dönemler: Lu prensinin Güney Ming idaresi (1651'e dek), İngiliz işgali 1840-1846. Japon işgali 23 Haziran 1939 yazıldı; Dinghai'den çıkış günü okunmadı, genel teslim günü beyanla yazıldı. Pingtan'ın zinciri Fuzhou'dan beyanlı.
