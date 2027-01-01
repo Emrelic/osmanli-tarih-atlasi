@@ -4875,3 +4875,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-676 (01.01.2027, HAVVA, harita gezisi): m-945016 (Meşhed, 1598): şehir Herat savaşından önce alınmış olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-677 (01.01.2027, HAVVA, harita gezisi): m-025071 (Peşte ve Temeşvar, 1528): başlık Osmanlı tâbiliğini 1528'e, veri 1529'a koyuyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-678 (01.01.2027, HAVVA, harita gezisi): m-010154 (Wiener Neustadt, 1487): Macar hâkimiyeti veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-679 (01.01.2027, HAVVA, harita gezisi): KARAR BEKLİYOR (genel koordinatör ya da Emre): 1768 kuralı isyancıların eline geçen yerlere de uygulanır mı? Mora İsyanı'nda (1821-1832) isyancıların aldığı şehirler veride doğrudan Yunanistan toprağı; kural harfiyen uygulanırsa 1832 antlaşmasına dek Osmanlı kalıp üstüne işgal yazılmalı. Öneri: antlaşmaya dek Osmanlı + işgal, çünkü 1912 Balkan Savaşı'nda böyle yazılmış.
+- [ ] B-GEZI-HAVVA-3112-680 (01.01.2027, HAVVA, harita gezisi): m-943721 (Bender Abbas, 1866): Umman'ın kirası 1866'da mı, 1868'de mi sona erdi; ayrıca kira haritada "işgal" diye görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-681 (01.01.2027, HAVVA, harita gezisi): m-948019 (Benefşe, 1821): teslim günü 3 Ağustos mu, 5 Ağustos mu. Dış kaynak denenmedi.
