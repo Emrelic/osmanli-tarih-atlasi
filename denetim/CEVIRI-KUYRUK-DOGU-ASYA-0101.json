@@ -1,0 +1,501 @@
+{
+ "not": "DUZELT-DOGU-ASYA-0101: metni değişen, yeni ve silinen maddeler; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-940633",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1644-09-09"
+  },
+  {
+   "kimlik": "m-949811",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1645-02-14"
+  },
+  {
+   "kimlik": "m-940634",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1645-06-08"
+  },
+  {
+   "kimlik": "m-940635",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1680-02-03"
+  },
+  {
+   "kimlik": "m-940637",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1932-03-09"
+  },
+  {
+   "kimlik": "m-012938",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1689-09-06"
+  },
+  {
+   "kimlik": "m-945302",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1674-04-21"
+  },
+  {
+   "kimlik": "m-955005",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1659-07-19"
+  },
+  {
+   "kimlik": "m-009437",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1427-11-12"
+  },
+  {
+   "kimlik": "m-012482",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1647-01-02"
+  },
+  {
+   "kimlik": "m-008642",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-16"
+  },
+  {
+   "kimlik": "m-991500",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-03",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991501",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-20",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991502",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-26",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991503",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-28",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991504",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-28",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991505",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-30",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991506",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-01-16",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991507",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-01-18",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991508",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-01-24",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991509",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-02-09",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991510",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-02-20",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991511",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-09",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991512",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-18",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991513",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-05-07",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991514",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-05-26",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991515",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-06-20",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991516",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-07-08",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991517",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-07-14",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991518",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-08-15",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991519",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-08-18",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991520",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-08-21",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991521",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-11-08",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991522",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-11-12",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991523",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-01-17",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991524",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-03-03",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991525",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-04-18",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991526",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-05-19",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991527",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-06-08",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991528",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1370-01-28",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991529",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1372-01-23",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991530",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1372-07-03",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991531",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1373-01-24",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991532",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1404-02-12",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-008655",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-01-09"
+  },
+  {
+   "kimlik": "m-008657",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-04-12"
+  },
+  {
+   "kimlik": "m-008661",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-09-22"
+  },
+  {
+   "kimlik": "m-008683",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-08-03",
+   "eski_t": "1371-08-08"
+  },
+  {
+   "kimlik": "m-008684",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-08-21"
+  },
+  {
+   "kimlik": "m-991533",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1358-01-26",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991534",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1358-03-11",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991535",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-09-14",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-012166",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1618-05-09"
+  },
+  {
+   "kimlik": "m-012183",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1619-07-26"
+  },
+  {
+   "kimlik": "m-991536",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-05-12",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991537",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1370-06-17",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991538",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-05-18",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991539",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-09-29",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991540",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1372-02-21",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991541",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1382-01-15",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991542",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1639-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991543",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1644-01-06",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991544",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1644-04-25",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991545",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1644-08-02",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991546",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1658-06-28",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991547",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1658-07-02",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991548",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1659-01-30",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991549",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1673-12-28",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991550",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1676-10-07",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991551",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1677-01-04",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991552",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1680-12-29",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991553",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1681-03-29",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991554",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1681-06-16",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991555",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1681-08-27",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991556",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1388-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991557",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1393-05-11",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991558",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1662-02-18",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991559",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1718-01-31",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991560",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1755-06-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991561",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1755-06-28",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991562",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1382-04-07",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-008646",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1368-11-11",
+   "eski_t": "1368-09-14"
+  },
+  {
+   "kimlik": "m-016825",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1912-02-12"
+  },
+  {
+   "kimlik": "m-018582",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-10-01"
+  },
+  {
+   "kimlik": "m-018489",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1945-08-17"
+  },
+  {
+   "kimlik": "m-009429",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1427-01-01",
+   "silindi": true
+  }
+ ]
+}

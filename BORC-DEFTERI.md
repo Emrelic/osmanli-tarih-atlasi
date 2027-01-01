@@ -5838,3 +5838,20 @@ Harita düzeltmeleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşud
 - [ ] B-AFRIKA3-0101-19 (denenmedi): Eksik noktalar: Alkalava, Kombo (Gambiya güneyi, 1889 öncesi), Albreda Fransız ticarethanesi (1857’ye dek).
 - [ ] B-AFRIKA3-0101-20 (bulunamadı): Metin satırları, okunan kaynakta cevap yok: m-025045, m-016385, m-028715, m-028814, m-031898, m-024955, m-010897, m-011471, m-016008, m-030348, m-028880, m-023767, m-016367, m-028861, m-018774, m-028279/m-028280 (Harar günü, ayrıca ikiz), m-031079, m-028449.
 - [ ] B-AFRIKA3-0101-BAMUM (1.01.2027, birlesik16): `bamum` künyesinin bitişi, m-028910 ve Fumban noktasının Fransız dönemi 1916-02-16’da; gün kaynaksız. K. J. Orosz (Cahiers d’études africaines 2015, par. 12 ve dipnot 17) İngilizlerin 1915’te Fumban’a girdiğini, ülkenin 1916 sonunda Fransız bölgesine geçtiğini yazar. Yalnız Alman himayesi etiketi 1915’e çekildi; 1915-1916 İngiliz işgali haritada yok. İkinci kaynak DENENMEDİ. Künye, madde ve nokta birlikte düzeltilmeli.
+- [ ] B-DOGUASYA-0101-01 (1.01.2027, DUZELT-DOGU-ASYA-0101; motor/künye kararı bekliyor): Xia (Ming Yuzhen) künyesi ve boyası yok; dört Sichuan noktası 1358-1371 beyanlı boşluk. Zhang Shicheng, Chen Youliang ve Fang Guozhen için de künye yok; 1351-1368 Yangzi şehirleri denenmedi. Liste: denetim/MOTOR-LISTE-DOGU-ASYA-0101.md.
+- [ ] B-DOGUASYA-0101-02 (denenmedi): Xinyang 1351-1368 ve 1644-1645 boşlukları; abi merkez kaynağı aranmadı. Daming ve Wagang'ın Ming'e geçiş günü Ming shi j.2 ve Shilu'da bulunamadı, 1368-09-14'te kaldı.
+- [ ] B-DOGUASYA-0101-03 (denenmedi): Tibet platosu (Changtang, Ngari) 1281-1354 ve sonrası; Sakya noktası ve sahipliği.
+- [ ] B-DOGUASYA-0101-04 (denenmedi): Guangyuan noktası (Langzhong ve Mianyang peteği karşılar). Hanzhong'da He Zhen ayaklanması (1645-1646) ve Üç Vasal işgali (1679-12-09'da geri alındı, Qing shi gao j.6) ile Pingliang'da Wang Fuchen ayaklanmasının (1674-1676) başlangıç günleri okunmadı; haritada yok.
+- [ ] B-DOGUASYA-0101-05 (denenmedi): Şilingol, Erenhot ve Dolon Nor'un 1635 öncesi Çahar dönemi, Sainşand yönündeki Güney Gobi. Uzak bozkıra kaynaksız toprak yazılmadı.
+- [ ] B-DOGUASYA-0101-06 (denenmedi): Dongchuan ve Bijie noktaları. Anshun, Qujing, Zunyi, Langzhong, Mianyang, Pingliang, Tianshui ve Haizhou'nun 1644-1673 uçlarının bir bölümü merkez şehrin zincirinden devralındı, kendi günleri okunmadı. Zhaotong'un Üç Vasal isyanındaki durumu okunmadı.
+- [ ] B-DOGUASYA-0101-07 (denenmedi): Mohe, Ergun noktaları; Qiqihar'ın 1689-1691 dönemi; Hailar'da Barga özerkliği (1912-1920).
+- [ ] B-DOGUASYA-0101-08 (kaynak okundu, cevap yok): Yanji ve Hunchun 1820 öncesi. Qing shi gao j.56 «清初，南荒圍場» der, sahiplik günü vermez; Changbai'nin kuzey yakası eksik.
+- [ ] B-DOGUASYA-0101-09 (denenmedi): Huangshan-Qimen ile Zhejiang-Jiangxi sınırında Taiping dönemi delikleri.
+- [ ] B-DOGUASYA-0101-10 (denenmedi): Batang (koordinat GeoNames listesinde bulunamadı; Kangxi 58), Derge (1909), Zhongdian. Kangding'in bağlanma yılı kaynakta yalnız «Kangxi başı»; 1662 yaklaşıktır.
+- [ ] B-DOGUASYA-0101-11 (denenmedi): Khanka gölü ve Ussuri-Tumen sınır hattı, 1860.
+- [ ] B-DOGUASYA-0101-12 (denenmedi): Lop Nur ve Kumtag çölü; sahipliği gösteren belge aranmadı.
+- [ ] B-DOGUASYA-0101-13 (denenmedi): Kırgız Tian Shan (Narın, Issık Göl) 1758-1864 sahipliği.
+- [ ] B-DOGUASYA-0101-14 (denenmedi): 1871-01-01 günlü İli maddesinin günü haritadaki 1871-07-04 ile uyuşmuyor.
+- [ ] B-DOGUASYA-0101-15 (denenmedi): Kobdo, Çöçek, Altay, Zaysan ve Ölgiy'in Cungar'dan Qing'e geçişi hâlâ 1755-01-01 yer tutucusunda.
+- [ ] B-DOGUASYA-0101-16 (bulunamadı): Genel koordinatörün istediği 27 Çin ikiz çifti: origin/duzelt-anadolu-bati-0101 denetim tablolarında (UYGULAMA-*-0101, IKIZ-UYGULAMA-3112) Çin listesi görülmedi; çiftler denenmedi.
+- [ ] B-DOGUASYA-0101-17 (okunmadı): m-018582 (1949) kaynağı Library of Congress Country Studies olarak kaldı, metni açılmadı; yeni noktaların 1949 girişleri ülke günüdür, şehir günleri okunmadı.
