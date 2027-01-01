@@ -15,13 +15,6 @@ window.KRONOLOJI_COK_INCE_AVRUPA_AMERIKA = [
     ic_not_t:"Kronik girdiyi A.M. 6677 (çevirmen başlığı A.D. 1169) altında verir; Mart-başlangıçlı yılda 6677 kışının Şubat'ı Ocak-başlangıçlı takvimde 1170'e düşer. Yıl bu dönüşümle yazıldı.",
     yer_id:"Novgorod",
     taraflar:["novgorod"], etiket:["konu-askeri"] },
-  { kimlik:"m-008433","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1348-08-06", k:"askeri",tur:"askeri", b:"İsveç Kralı Magnus Eriksson Orekhovets (Oreşek) kalesini aldı",
-    gun:"6 Ağustos 1348 — Başkalaşım Bayramı (Jülyen)", yer:"Orekhovets (Neva ağzı)", kisiler:"Magnus Eriksson · Tısyatski Avraam · Kuzma Tverdislav",
-    d:"Novgorod'a mezhep değişimini dayatan ve reddedilince sefere çıkan İsveç Kralı Magnus, Neva ağzındaki Orekhovets kalesini ele geçirdi; Novgorod elçileri Avraam ile Kuzma'yı sekiz boyarla birlikte esir aldı ve kalede garnizon bıraktı. Novgorodlular kaleyi sonbahardan itibaren kuşattı ve ertesi Paskalya öncesi geri aldı.",
-    kaynak:"Michell & Forbes (çev.), The Chronicle of Novgorod 1016–1471 (1914), s. 142-143, A.D. 1348 / A.M. 6856 girdisi: «King Magnush captured the town of Orekhovets on Transfiguration Day»",
-    ic_not_t:"Kronik günü bayram adıyla verir (Transfiguration Day = 6 Ağustos, sabit bayram). Geri alınış günü kronikte iki ayrı bayrama bağlanıyor ve çelişkili görünüyor — yazılmadı.",
-    yer_id:"Oreşek (Nöteborg)",
-    taraflar:["novgorod"], etiket:["konu-askeri"] },
   { kimlik:"m-009441","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1428-01-01", k:"askeri",tur:"askeri", b:"Litvanya Büyük Dükü Vytautas Porhov'a yürüdü; Novgorod ağır fidye ödedi",
     gun:"1428 (kaynak yıl verir)", yer:"Porhov", kisiler:"Vytautas (Vitovt) · Vladika Yevfimi",
     d:"Vytautas ordusuyla Porhov önüne geldi; Porhovlular kendileri için 5.000 gümüş ödemeyi kabul etti, ardından Vladika Yevfimi Novgorod elçileriyle gelip Vytautas'a 5.000 gümüş daha ve esirler için bir altıncı bin ödedi.",
@@ -306,13 +299,6 @@ window.KRONOLOJI_COK_INCE_AVRUPA_AMERIKA = [
     taraflar:["fransiz-guyanasi"], etiket:["konu-ekonomi"] },
 
   // ── krakow-serbest-sehri · Krakov Serbest Şehri ──
-  { kimlik:"m-015398","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", t:"1846-01-01", k:"siyasi",tur:"siyasi", b:"Krakov'da ayaklanma çıktı; şehir Avusturya birliklerince işgal edildi",
-    gun:"Şubat 1846 (gün bilinmiyor)", yer:"Krakov",
-    d:"Polonya'ya yayılmış bir komplonun uzantısı olduğu anlaşılan ayaklanmayı Krakov senatosu ve yetkilileri bastıramadı; onların isteğiyle şehir, halkın korunması için bir Avusturya kolordusunca işgal edildi. Rusya, Avusturya ve Prusya bunu serbest şehri ortadan kaldırmak için bahane yaptı.",
-    kaynak:"Encyclopædia Britannica, 11. baskı (1911), 'Cracow' — «In February 1846, however, an insurrection broke out in Cracow … the city was occupied by a corps of Austrian troops for the protection of the inhabitants. The three powers, Russia, Austria and Prussia, made this a pretext»",
-    ic_not_t:"Kaynak 'February 1846' der, gün yok ⇒ YYYY-01-01.",
-    yer_id:"Krakov",
-    taraflar:["krakow-serbest-sehri"], etiket:["konu-siyasi"], ic_not_ikiz:"IKIZ-3112: devletler.js 1846-02-20 «Krakov Ayaklanması başladı (21 Şubat-3 Mart 1846); ayaklanma Avusturya'nın şehrin bağımsızlığına son verme gerekçesi oldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın günü 1846-02-20 idi; gün kararı: birleşen kayıt: Britannica ve başlangıç gecesi 20 Şubat; bu madde gün bilinmiyor." },
 
   // ── dubrovnik · Dubrovnik (Ragusa) Cumhuriyeti ──
   // Kaynak (hepsi): TDV: dubrovnik (Şerafettin Turan, "DUBROVNİK")

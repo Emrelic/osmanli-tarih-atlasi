@@ -268,7 +268,7 @@ window.OLAYLAR_OK109 = [
     t: "1918-11-11", k: "kurulus", etiket: ["siyaset", "konu-siyasi"],
     kapsam:"dis", onem:4, b: "Polonya'nın bağımsızlığı — Naiplik Konseyi ordunun komutasını Piłsudski'ye verdi", yer_id:"Varşova",
     gun: "11 Kasım 1918",
-    yer: "Varşova",
+    yer: "Varşova, Suwałki",
     kisiler: "Józef Piłsudski",
     d: "Józef Piłsudski 10 Kasım 1918'de Varşova'ya döndü. 11 Kasım'da Naiplik Konseyi ordunun komutasını ona verdi, Polonya'nın bağımsızlığı ilan edildi; birkaç gün sonra millî hükümeti kurma görevini de ona bıraktı.",
     ic_not_d: "KARDEŞİ VAR, KUYRUK'ta: data/kronoloji_cok_senkron_0930.js 1918-11-11 'Polonya Cumhuriyeti bağımsızlığını kazanır: Alman işgal idaresi çöker' (Davies, God's Playground II — 'sayfa açılmadı'). Çekirdekte (olaylar*) olay YOKTU; bu madde onun çekirdekteki karşılığıdır, YENİ KAPSAM DEĞİL. TDV 'Polonya' (K. Beydilli, c. 34, 2007) devletin yeniden kuruluşunu Versay'a (29 Haziran 1919) bağlıyor, 11 Kasım gününü VERMİYOR (UMIT-W33b). · DUNYA-1102 hücre 6 (KASA, 2 Kasım 2026): teyit tek kaynak. Tarih (11 Kasım 1918) doğrulandı. Ancak oko.press (okunmadı, arama özeti) 'komutanın devri' gerekçesinin 1920'lerde kurulduğunu, sivil yetkinin 14 Kasım'da devredildiğini belirtiyor: 11 Kasım askerî komuta devrini tarihler, bağımsız devletin siyasi ilanını değil. Madde başlığı bu ayrımı korumalı. muzeumpilsudski.pl sayfası açıldı ama olay metni yoktu.",
