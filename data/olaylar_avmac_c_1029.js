@@ -96,13 +96,13 @@ window.OLAYLAR_AVMAC_C_1029 = [
   ic_not:"TDV avusturya 'Ülkenin Alman işgaline girdiği tarih 12 Mart'tır'; metin plebisit çağrısını '13 Mart 1938’de' diye yazar — oysa çağrı 9 Mart'ta yapılmıştı, 13 Mart ilhak yasasının günüdür (AVALON/USHMM, avusturya-cumhuriyet künyesinde). Bu madde 12 Mart'ı alır.",
   kaynak:"TDV avusturya (12 Mart 1938 işgal) · AVALON Yale imt/judaus (13 Mart 1938 yasa)" },
 
-{ taraflar: ["almanya", "macaristan-naiplik"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] USHMM (19 Mart 1944, devletler.js macaristan-naiplik kaydı)", kimlik:"m-018314","toprak":true,  bolge:2, t:"1944-03-19",
+{ taraflar: ["almanya", "macaristan-naiplik"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV macaristan ('19 Mart 1944’te Almanlar devreye girdiler') · USHMM (19 Mart 1944, devletler.js macaristan-naiplik kaydı)", kimlik:"m-018314","toprak":true,  bolge:2, t:"1944-03-19",
   b:"Almanya Macaristan'ı işgal etti (Margarethe Harekâtı)",
   tur:"isgal", onem:4, dunya:2, kapsam:"dis",
   etiket:["isgal","konu-askeri"],
   yer:"Budapeşte", yer_id:"Peşte", kisiler:"Miklós Horthy, Döme Sztójay",
   d:"Macaristan'ın Müttefiklerle ayrı barış arayışı üzerine Alman birlikleri 19 Mart 1944'te ülkeyi işgal etti; Sztójay hükûmeti kuruldu ve Macar Yahudilerinin sürgünü başladı. Horthy 15 Ekim 1944'te ateşkes ilânı girişimiyle devrildi, Ok-Haç iktidarı aldı.",
-  kaynak:"TDV macaristan ('19 Mart 1944’te Almanlar devreye girdiler') · USHMM" },
+  kaynak:"TDV macaristan ('19 Mart 1944’te Almanlar devreye girdiler') · USHMM (19 Mart 1944)" },
 
 { kimlik:"m-018443","toprak":true,  bolge:1, t:"1945-04-04",
   b:"Sovyet ordusu Macaristan'ı Alman denetiminden çıkardı — son Alman birlikleri ülkeden atıldı",

@@ -163,7 +163,7 @@ window.OLAYLAR_ARKEOLOJI_MEZOPOTAMYA = [
   "ic_not_ham_gun":"MÖ 3350 (ALT SINIR; donem-toplami MÖ 3350–3200)", "gun": "MÖ 3350 (en erken olası tarih)",
   "yer": "Warka / Unug",
   "d": "Eanna çevresinde ilk idari proto-çivi yazısı tabletleri (Uruk IV, ardından Uruk III); sayısal ve ideografik işaretlerle yazılan ilk yazı sistemi.",
-  "kaynak": "Englund, R. K. 2006, 'An Examination of the \"Textual\" Witnesses to Late Uruk World Systems' (CDLI yayın dosyası englund2006a.pdf), Uruk IVa tablosu · https://cdli.earth/files-up/publications/englund2006a.pdf",
+  "kaynak": "Englund, R. K. 2006, 'An Examination of the \"Textual\" Witnesses to Late Uruk World Systems' (CDLI yayın dosyası englund2006a.pdf; dergi/kitap bilgisi dosyada yok), Uruk IVa tablosu · https://cdli.earth/files-up/publications/englund2006a.pdf",
   "kesinlik": "yuzyil",
   "etiket": [
    "arkeoloji"

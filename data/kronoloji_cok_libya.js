@@ -51,7 +51,7 @@ window.KRONOLOJI_COK_LIBYA = [
 { kimlik:"m-943177","toprak":true,  t:"1550-01-01", b:"Fizan'da Evlâd-ı Muhammed sultanlığı (yaklaşık yıl)", tur:"kurulus", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyasi","konu-siyasi"], yer_id:"Murzuk (Fizan)", devlet:"fezzan", taraflar:["fezzan"],
   d:"Fizan'da Murzuk merkezli Evlâd-ı Muhammed (Fasîler) hanedanı hâkim oldu. Kuruluş yılı kesin değildir; yaklaşık 1550 gösterilir.",
-  kaynak:"UNESCO General History of Africa V (1992), M. H. Cherif, bl. 9 (archive.org/details/unesco_general_history_africa_v, tam metin okundu): Fizan'da yerli hanedan olarak Fasîler",
+  kaynak:"UNESCO General History of Africa V (1992), M. H. Cherif, bl. 9 (archive.org/details/unesco_general_history_africa_v, tam metin okundu): Fizan'da yerli hanedan olarak Fasîler (yıl bu kaynakta yok)",
   ic_not:"BEYANLI YAKLAŞIKLIK: 1550 hiçbir okunmuş akademik metinde yoktur (künye konvansiyonu). Martin, JAH 10 (1969) metni kapalı, özetinde ne yıl ne hanedan adı var. TDV fizan Evlâd-ı Muhammed'i XVI. yy başına koyar (devletler.js künyesindeki alıntı; bu oturumda okunmadı); çelişki açık. | [01.01.2027: kaynak alanından taşınan çalışma notu] UNESCO General History of Africa V (1992), M. H. Cherif, bl. 9 (archive.org/details/unesco_general_history_africa_v, tam metin okundu): Fizan'da yerli hanedan olarak Fasîler; YIL VERMEZ. 1550 yılı fezzan künyesinden alınmıştır, akademik metinde okunmadı." },
 
 { kimlik:"m-010681","toprak":true,  t:"1519-01-01", b:"Tâcûrâ heyeti İstanbul'da — Hadım Murad Ağa beylerbeyi unvanıyla gönderildi", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis",

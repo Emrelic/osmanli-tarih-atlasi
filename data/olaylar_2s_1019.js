@@ -92,7 +92,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Demirtaş",
   etiket:["siyaset", "toprak-kayip"],
   d:"İlhanlı Anadolu valisi Demirtaş'ın Mısır'a kaçmasından sonra Konya yeniden Karamanoğullarının eline geçti. Şehir 1350'de Eretna'ya geçecekti.",
-  kaynak:"TDV `konya` — AYNEN: \"Demirtaş’ın Mısır’a ilticasından sonra Konya tekrar Karamanoğulları’nın eline geçti (729/1328-29).\" · hicrî 729 ∩ 1328-29 → kesişimin ilk günü 1328-11-05 (tablo) · yalnız yıl bilinir" },
+  kaynak:"TDV `konya` — AYNEN: \"Demirtaş’ın Mısır’a ilticasından sonra Konya tekrar Karamanoğulları’nın eline geçti (729/1328-29).\" · hicrî 729 ∩ 1328-29 → kesişimin ilk günü 1328-11-05 (tablo) · kaynak yalnız yıl verir" },
 
 { kimlik:"m-008367","toprak":true,  bolge:2, t:"1345-09-25",
   k:"fetih",
@@ -120,7 +120,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"",
   etiket:["askeri", "toprak-kazanc"],
   d:"Kosova zaferinin ardından Dobruca kıyısındaki Balçık Osmanlı idaresine girdi. Bölgeyi hemen ardından Eflak voyvodası Mircea işgal edecek, Osmanlı hâkimiyeti 1393'te yeniden kurulacaktı.",
-  kaynak:"TDV `balcik` — AYNEN: \"Balçık bütün Dobruca ile birlikte Temmuz 1389’dan sonra Osmanlılar’ın idaresi altına girdi.\" · yalnız ay bilinir" },
+  kaynak:"TDV `balcik` — AYNEN: \"Balçık bütün Dobruca ile birlikte Temmuz 1389’dan sonra Osmanlılar’ın idaresi altına girdi.\" · kaynak yalnız ay verir" },
 
 { kimlik:"m-008949", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN","toprak":true,  bolge:1, t:"1392-10-26",
   k:"fetih",
@@ -179,7 +179,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"III. İvan",
   etiket:["askeri", "toprak-kazanc"],
   d:"1500-1503 Moskova-Litvanya savaşında Rus ordusu Bryansk'ı aldı ve şehir Moskova devletine katıldı; 1503 ateşkesi bu kazancı tanıdı.",
-  kaynak:"Visuotinė lietuvių enciklopedija 'Brianskas' — AYNEN: \"1500 užimtas Rusijos kariuomenės ir prijungtas prie Maskvos valstybės.\" · yalnız yıl bilinir" },
+  kaynak:"Visuotinė lietuvių enciklopedija 'Brianskas' — AYNEN: \"1500 užimtas Rusijos kariuomenės ir prijungtas prie Maskvos valstybės.\" · kaynak yalnız yıl verir" },
 
 { taraflar: ["osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: aralık, t üst sınır", kimlik:"m-010616","toprak":true,  t:"1516-08-24",
   k:"fetih",
@@ -223,7 +223,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Montfort-Feldkirch kontu Rudolf, III. Leopold",
   etiket:["siyaset", "toprak-kazanc"],
   d:"Montfort-Feldkirch kolunun son kontu Rudolf, 1375'te bütün mülkünü Avusturya dükleri Habsburglara sattı; devir 1379'da yapıldı, kont ölümüne (1390) kadar intifa hakkını korudu. Feldkirch, Vorarlberg'in Habsburg eline geçen ilk büyük parçası oldu.",
-  kaynak:"HLS 'Montfort' — AYNEN: \"veräusserte der Letzte seines Geschlechts, Rudolf, 1375 den gesamten Besitz des Zweiges an die Herzöge von Österreich\" · devir yılı: NDB 'Leopold III.' · yalnız yıl bilinir" },
+  kaynak:"HLS 'Montfort' — AYNEN: \"veräusserte der Letzte seines Geschlechts, Rudolf, 1375 den gesamten Besitz des Zweiges an die Herzöge von Österreich\" · devir yılı: NDB 'Leopold III.' · kaynak yalnız yıl verir" },
 
 { kimlik:"m-009689", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL (yeniden doğrulanmalı)","toprak":true,  bolge:1, t:"1451-01-01",
   k:"siyaset",
@@ -237,7 +237,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Hochberglu Elisabeth, Tirol arşidükü Sigismund",
   etiket:["siyaset", "toprak-kazanc"],
   d:"Montfort-Bregenz mirasçısı Hochberglu Elisabeth 1451'de Bregenz kontluğunun yarısını Habsburglara sattı; kalan yarı 1523'te alındı. Bregenz böylece Habsburg Vorarlberg'inin parçası oldu.",
-  kaynak:"Britannica 1911 'Bregenz' — 'acquired in 1451 and 1523' · yalnız yıl bilinir" },
+  kaynak:"Britannica 1911 'Bregenz' — 'acquired in 1451 and 1523' · kaynak yalnız yıl verir" },
 
 { kimlik:"m-010823", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN","toprak":true,  bolge:2, t:"1526-12-05",
   k:"siyaset",
@@ -265,7 +265,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Gustav Vasa (I. Gustav)",
   etiket:["siyaset"],
   d:"İsveç kralı Gustav Vasa 1550'de Vantaa ırmağının ağzında, Reval (Tallinn) ile Baltık ticaretinde rekabet etmesi için yeni bir ticaret şehri olarak Helsinki'yi kurdurdu. Şehir 1640'ta bugünkü yerine, denize doğru taşındı.",
-  kaynak:"historia.hel.fi '1550 – Founding Helsinki' — AYNEN: \"In 1550, the Swedish Crown founded a new city\" · yalnız yıl bilinir" },
+  kaynak:"historia.hel.fi '1550 – Founding Helsinki' — AYNEN: \"In 1550, the Swedish Crown founded a new city\" · kaynak yalnız yıl verir" },
 
 { kimlik:"m-012319", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL","toprak":true,  bolge:1, t:"1633-01-01",
   k:"fetih",
@@ -279,7 +279,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Nâsır b. Mürşid",
   etiket:["askeri", "toprak-kayip"],
   d:"Hürmüz'ün 1622'de düşmesinden sonra da Cülfâr'da tutunan Portekizliler, Umman Ya'rubî imamı Nâsır b. Mürşid'in 1633'teki zaptıyla bölgeden çıkarıldı.",
-  kaynak:"TDV `resulhayme` — AYNEN: \"Nâsır b. Mürşid'in 1633'te Culfâr'ı zaptetmesiyle\" · yalnız yıl bilinir" },
+  kaynak:"TDV `resulhayme` — AYNEN: \"Nâsır b. Mürşid'in 1633'te Culfâr'ı zaptetmesiyle\" · kaynak yalnız yıl verir" },
 
 { taraflar: ["osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", kimlik:"m-012882","toprak":true,  t:"1686-09-30",
   k:"kayip",
@@ -293,7 +293,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"",
   etiket:["askeri", "toprak-kayip"],
   d:"Mora Savaşı sırasında Venedik kuvvetleri 1686'da Dalmaçya iç kesimindeki Sin (Sinj) kalesini Osmanlılardan aldı; kale 1715 Osmanlı kuşatmasına da dayandı ve Venedik'te kaldı.",
-  kaynak:"Hrvatska enciklopedija 'Sinj' — AYNEN: \"God. 1524–1686. nalazio se pod osmanskom vlašću, potom su ga preoteli Mlečani\" · yalnız yıl bilinir" },
+  kaynak:"Hrvatska enciklopedija 'Sinj' — AYNEN: \"God. 1524–1686. nalazio se pod osmanskom vlašću, potom su ga preoteli Mlečani\" · kaynak yalnız yıl verir" },
 
 { taraflar: ["osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: AY", kimlik:"m-012899","toprak":true,  t:"1687-09-06",
   k:"kayip",
@@ -307,7 +307,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Sarı Süleyman Paşa, Câfer Paşa",
   etiket:["askeri", "toprak-kayip"],
   d:"Harşan bozgunundan çekilen Sarı Süleyman Paşa'nın ordusu 1 Eylül 1687'de Varadin'den geçti ve kaleyi Câfer Paşa'ya bıraktı; kısa süre sonra Varadin ile Bačka'daki Baç müttefik Habsburg kuvvetlerinin eline geçti. Karlofça'da Sava sınır kabul edilince Varadin Avusturya tarafında kaldı.",
-  kaynak:"TDV `varadin` — AYNEN: \"Ardından burası müttefik güçlerin kontrolüne girdi.\" · yalnız ay bilinir" },
+  kaynak:"TDV `varadin` — AYNEN: \"Ardından burası müttefik güçlerin kontrolüne girdi.\" · kaynak yalnız ay verir" },
 
 { taraflar: ["osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN", kimlik:"m-012903","toprak":true,  t:"1687-09-26",
   k:"kayip",
@@ -335,7 +335,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Girolamo Cornaro",
   etiket:["askeri", "toprak-kayip"],
   d:"Mora Savaşı sırasında Venedik donanması ve müttefikleri 1687'de Kotor körfezinin ağzındaki Herseknovi kalesini kuşatıp aldı; şehir 1797'de Venedik Cumhuriyeti yıkılana dek Venedik'te kaldı.",
-  kaynak:"Hrvatska enciklopedija 'Herceg Novi' — AYNEN: \"a 1687. opet je došao u mletački posjed\" · yalnız yıl bilinir" },
+  kaynak:"Hrvatska enciklopedija 'Herceg Novi' — AYNEN: \"a 1687. opet je došao u mletački posjed\" · kaynak yalnız yıl verir" },
 
 { kimlik:"m-014239", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: AY","toprak":true,  bolge:1, t:"1794-06-15",
   k:"siyaset",
@@ -349,7 +349,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Pasquale Paoli, Sir Gilbert Elliot, III. George",
   etiket:["siyaset", "toprak-kayip"],
   d:"İhtilal Fransası'na karşı ayaklanan Paoli, İngiliz donanmasının desteğiyle adayı Fransız garnizonlarından temizledi; Corte'de toplanan konsülta Korsika'yı İngiliz kralına bağlayan bir anayasa kabul etti. Ada iki yıl Anglo-Korsika Krallığı olarak İngiliz genel valisi Gilbert Elliot'ın idaresinde kaldı.",
-  kaynak:"TDV `korsika` — AYNEN: \"Ancak bu defa ada İngilizler’in eline geçmiş ve 1796’da tekrar Fransa’ya iade edilmiştir.\" · gün: Collectivité de Corse 'juin 1794' · yalnız ay bilinir" },
+  kaynak:"TDV `korsika` — AYNEN: \"Ancak bu defa ada İngilizler’in eline geçmiş ve 1796’da tekrar Fransa’ya iade edilmiştir.\" · gün: Collectivité de Corse 'juin 1794' · kaynak yalnız ay verir" },
 
 { kimlik:"m-014293", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: AY (ikincil kaynak), TDV YIL","toprak":true,  bolge:1, t:"1796-10-01",
   kesinlik:"ay",
@@ -364,7 +364,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Sir Gilbert Elliot, Napolyon Bonapart",
   etiket:["siyaset", "toprak-kayip"],
   d:"Bonapart'ın İtalya zaferleri ve İspanya'nın Fransa safına geçmesiyle Akdeniz'de sıkışan İngiltere, Korsika'yı tahliye etti. Anglo-Korsika Krallığı sona erdi ve ada yeniden Fransa'ya bağlandı.",
-  kaynak:"TDV `korsika` — AYNEN: \"... 1796’da tekrar Fransa’ya iade edilmiştir.\" · yalnız ay bilinir" },
+  kaynak:"TDV `korsika` — AYNEN: \"... 1796’da tekrar Fransa’ya iade edilmiştir.\" · kaynak yalnız ay verir" },
 
 { kimlik:"m-016704", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN","toprak":true,  tur:"savas", bolge:3, t:"1906-04-13",
   k:"fetih",
@@ -406,7 +406,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"",
   etiket:["askeri", "toprak-kayip"],
   d:"Kızıldeniz'de Yemen kıyısındaki Kemeran Adası I. Dünya Savaşı sırasında 1915'te İngilizlerce işgal edildi ve Aden'den yönetilmeye başlandı.",
-  kaynak:"Britannica 'Kamaran' — AYNEN: \"The British occupied the island in 1915, governing it from Aden.\" · yalnız yıl bilinir" },
+  kaynak:"Britannica 'Kamaran' — AYNEN: \"The British occupied the island in 1915, governing it from Aden.\" · kaynak yalnız yıl verir" },
 
 { taraflar: ["osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", kimlik:"m-017336","toprak":true,  t:"1918-09-21",
   k:"kayip",
@@ -420,7 +420,7 @@ window.OLAYLAR_2S1019 = [
   kisiler:"Allenby, Liman von Sanders",
   etiket:["askeri", "toprak-kayip"],
   d:"Eylül 1918'de Allenby'nin Filistin cephesindeki büyük taarruzu Osmanlı 7. ve 8. ordularını dağıttı; Nablus İngilizlerin eline geçti ve şehirde dört asırlık Osmanlı hâkimiyeti sona erdi. Şehir 1920'ye kadar İngiliz askerî idaresinde kaldı.",
-  kaynak:"TDV `nablus` — AYNEN: \"1918’de Filistin bölgesinin İngilizler’in eline geçmesiyle Nablus’ta Osmanlı hâkimiyeti sona erdi\" · yalnız yıl bilinir" },
+  kaynak:"TDV `nablus` — AYNEN: \"1918’de Filistin bölgesinin İngilizler’in eline geçmesiyle Nablus’ta Osmanlı hâkimiyeti sona erdi\" · kaynak yalnız yıl verir" },
 
 { taraflar: ["osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN", kimlik:"m-017374","toprak":true,  t:"1918-11-08",
   k:"kayip",

@@ -20,7 +20,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer:"Argos",
   d:"II. Demetrios'un ölümünden ve Romalıların Illyria'ya ilk geçişinden hemen sonra Argos tiranı Aristomakhos, Hermione ve Phlius tiranlarıyla birlikte Aratos'un baskısıyla tahttan çekildi ve şehir Akhaia Birliği'ne girdi.",
   ic_not_d:"BEYANLI YAKLAŞIKLIK: Polybios 2.44 olayı Romalıların Illyria'ya ilk geçişine (MÖ 229) bağlar ama yılı açık yazmaz; yıl bu bağdan çıkarılmıştır (aynı yıl: Roma Illyria'ya ilk sefer, -0228 maddesi). Plutarkhos Aratos okunmadı.",
-  kaynak:"Polybios, Historiai 2.44 (LacusCurtius/Thayer): «Aristomachus, tyrant of Argos, Xenon, tyrant of Hermione, and Cleonymus, tyrant of Phlius, also resigned» · yalnız yıl bilinir",
+  kaynak:"Polybios, Historiai 2.44 (LacusCurtius/Thayer): «Aristomachus, tyrant of Argos, Xenon, tyrant of Hermione, and Cleonymus, tyrant of Phlius, also resigned» · kaynak yalnız yıl verir",
   kesinlik:"yil",
   hassasiyet:"yil" },
 
@@ -37,7 +37,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer:"Artaksata (Artashat)",
   d:"Antiokhos III'ün eski generali Artaksias, Büyük Ermenistan'da krallığını kurdu ve Artaksiad hanedanının ilk kralı oldu; Strabon'a göre Artaksata onun için kuruldu ve ülkenin kral konutu oldu.",
   ic_not_d:"Tarih kaynaklarda oynar (Livius tablosu 189-164; başka kaynaklar 190/189-160/159); Livius yılı alındı, Strabon tarih vermez. Hanedan soy bağı (Zariadris'in oğlu) Livius'a göredir.",
-  kaynak:"Livius.org 'Artaxiads' (livius.org/articles/dynasty/artaxiads/): «Zariadris' son Artaxias (r.189-164), the first king of the Artaxiad dynasty» · Strabon, Geographika 11.14.5-6 (LacusCurtius/Thayer, okundu): Artaxias ve Zariadris Antiokhos III'ün eski generalleri; Artaxata «founded by Hannibal» · yalnız yıl bilinir",
+  kaynak:"Livius.org 'Artaxiads' (livius.org/articles/dynasty/artaxiads/): «Zariadris' son Artaxias (r.189-164), the first king of the Artaxiad dynasty» · Strabon, Geographika 11.14.5-6 (LacusCurtius/Thayer, okundu): Artaxias ve Zariadris Antiokhos III'ün eski generalleri; Artaxata «founded by Hannibal» · kaynak yalnız yıl verir",
   kesinlik:"yil",
   hassasiyet:"yil" },
 
@@ -54,7 +54,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer:"Semerkant",
   d:"Selevkos hâkimiyetindeki Semerkant, TDV'ye göre MÖ 189'da Grek-Baktria Krallığı'nın hükmü altına girdi; Grekler şehirde küçük bir idareci sınıf olarak kaldı.",
   ic_not_d:"BEYANLI: TDV cümlesi «girdiyse de» diye kayıtlıdır (kesin olmayan bir ifade); yalnız yıl var, gün yok. NOT: yerleşim kaydında bu kırılma şu an -0189-01-01'e (MÖ 190) yazılı; TDV'ye göre -0188-01-01 olmalıdır (C düzeltmesi UMIT'e iletildi). Düzeltme yapılana kadar bu madde kırılmadan 1 yıl uzaktır.",
-  kaynak:"TDV İslâm Ansiklopedisi 'Semerkant' (islamansiklopedisi.org.tr/semerkant): «Semerkant milâttan önce 189 yılında Grek-Baktria Krallığı'nın hükmü altına girdiyse de» · yalnız yıl bilinir",
+  kaynak:"TDV İslâm Ansiklopedisi 'Semerkant' (islamansiklopedisi.org.tr/semerkant): «Semerkant milâttan önce 189 yılında Grek-Baktria Krallığı'nın hükmü altına girdiyse de» · kaynak yalnız yıl verir",
   kesinlik:"yil",
   hassasiyet:"yil" },
 
@@ -71,7 +71,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer:"Charax Spasinou",
   d:"Partların Mezopotamya'yı işgalinden (MÖ 141) sonra Charax bağımsızlaştı; Hyspaosines şehre «Hyspaosines'in kalesi» anlamına gelen Charax Spasinou adını verdi ve Characene (Maişan, Mesene) adlı küçük devletin ilk kralı oldu.",
   ic_not_d:"Tek kaynak okundu (Livius); Iranica 'Characene and Charax' (Hansman) 403 verdi, okunmadı. Livius sayfasında MÖ/MS işareti yok, bağlamdan MÖ okundu.",
-  kaynak:"Livius.org 'Charax' (livius.org/articles/place/charax/): «After the Parthian invasion of Mesopotamia in 141, Charax became independent»; «Charax Spasinou, i.e., the Castle of Hyspaosines» · yalnız yıl bilinir",
+  kaynak:"Livius.org 'Charax' (livius.org/articles/place/charax/): «After the Parthian invasion of Mesopotamia in 141, Charax became independent»; «Charax Spasinou, i.e., the Castle of Hyspaosines» · kaynak yalnız yıl verir",
   kesinlik:"yil",
   hassasiyet:"yil" },
 
@@ -88,7 +88,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer:"Sais (Şā al Ḩajar), Memphis",
   d:"Pers Kralı Kambises Mısır'ı işgal etti; Saisli I. Psamtik'in MÖ 663'te kurduğu XXVI. hânedanın yönetimi sona erdi ve ülke MÖ 404'e kadar Pers hükümdarlarınca yönetildi.",
   ic_not_d:"TDV 26. hânedanın sonunu açıkça yazmaz; son, 525 Pers işgalinden okunur. Sais'in kendisine özgü teslim günü kaynakta yoktur; ülke çapında yıl alındı.",
-  kaynak:"TDV İslâm Ansiklopedisi 'Mısır' (islamansiklopedisi.org.tr/misir): «Mısır milâttan önce 525'te Pers Kralı Kambises tarafından işgal edildi»; «Sais Kralı I. Psamtik ... XXVI. hânedanı kurdu (m.ö. 663)» · yalnız yıl bilinir",
+  kaynak:"TDV İslâm Ansiklopedisi 'Mısır' (islamansiklopedisi.org.tr/misir): «Mısır milâttan önce 525'te Pers Kralı Kambises tarafından işgal edildi»; «Sais Kralı I. Psamtik ... XXVI. hânedanı kurdu (m.ö. 663)» · kaynak yalnız yıl verir",
   kesinlik:"yil",
   hassasiyet:"yil" },
 
@@ -141,7 +141,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer:"Zebîd, Tihâme (Yemen)",
   d:"Halife Me'mûn'un emriyle Muhammed b. Abdullah b. Ziyâd, Şâban 204'te (Şubat 820) Zebîd şehrini kurdu; saraylar yaptırdı ve kanallar açtırdı. Şehir Abbâsîler'e yarı bağımsız Ziyâdîler'in yönetim merkezi oldu.",
   ic_not_d:"Hicrî/mîlâdî: Şâban 204 ≈ 820-01-21..02-19 (tablo takvimi, Jülyen); TDV «Şubat 820» der, gün yok. Kesişimin ilk günü 0820-02-01, AY hassasiyeti (ayın 1'i gün kanıtı değildir). TDV bir sonraki yıl başlangıcı/bitiş tarihlerini vermez (818'de ordu sevki dışında).",
-  kaynak:"TDV İslâm Ansiklopedisi 'Zebîd' (islamansiklopedisi.org.tr/zebid): «Me'mûn'un emriyle Şâban 204'te (Şubat 820) Zebîd şehrini kurarak saraylar yaptırdı ve kanallar açtırdı.» · yalnız ay bilinir",
+  kaynak:"TDV İslâm Ansiklopedisi 'Zebîd' (islamansiklopedisi.org.tr/zebid): «Me'mûn'un emriyle Şâban 204'te (Şubat 820) Zebîd şehrini kurarak saraylar yaptırdı ve kanallar açtırdı.» · kaynak yalnız ay verir",
   kesinlik:"ay",
   hassasiyet:"ay" },
 
@@ -206,7 +206,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   etiket:["son","isgal","konu-askeri"],
   d:"Batu'nun Moğol orduları 1239'da Pereyaslavl'ı (Güney Pereyaslavl Knezliği'nin merkezi) yağmalayıp yıktı; knezlik bağımsızlığını yitirdi.",
   ic_not_d:"ayna: data/devletler.js (pereyaslavl-knezligi künyesi, odak_yer Pereyaslavl, t 1239-03-03). 3 Mart günü yalnız ikincil kaynaklarda (Vikipedi vb.); Encyclopedia of Ukraine «Batu Khan» yalnız yıl verir («In 1239 he sacked Pereiaslav and Chernihiv»). Gün akademik kaynakla doğrulanamadı: yıl hassasiyeti, t künye/dönem sınırına bağlı olduğu için 03-03 [yalnız yıl teyitli; gün teyitsiz] notuyla kalır.",
-  kaynak:"Encyclopedia of Ukraine «Batu Khan» (encyclopediaofukraine.com/pages\\B\\A\\BatuKhan.htm, 19.11.2026 okundu): «In 1239 he sacked Pereiaslav and Chernihiv.» · Encyclopedia of Ukraine «Pereiaslav principality»" },
+  kaynak:"Encyclopedia of Ukraine «Batu Khan» (encyclopediaofukraine.com/pages\\B\\A\\BatuKhan.htm, 19.11.2026 okundu): «In 1239 he sacked Pereiaslav and Chernihiv.» · Encyclopedia of Ukraine «Pereiaslav principality» (yeniden açılmadı)" },
 
 { taraflar: ["sicilya-aragon", "napoli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: TDV 'malta' yalnız '1284' yılını verir", kimlik:"m-007695","toprak":true,  t:"1283-06-08",
   kesinlik:"gun",
@@ -315,7 +315,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   d:"Orenburg seferi sırasında Albay Aleksey Tevkelev, Miass ırmağı kıyısındaki Çelyabi mevkiinde kale kurdu; kale Başkurt ayaklanmalarına karşı Ural ötesi yolunu korudu. Kuruluş günü Jülyen 2 Eylül 1736'dır; 18. yüzyılda Jülyen-Gregoryen farkı 11 gün olduğundan Gregoryen karşılığı 13 Eylül 1736'dır.",
   ic_not_d:"ayna: data/kronoloji_cok_rusya.js (aynı madde, t 1736-09-13). Takvim: Tevkelev raporu «2 (13) сентября 1736» (SUSU susu.ru/ru/news/2024/09/13; archive74.ru «История города Челябинска. 1736-1917»). Kronoloji maddesinin kendi kaynağı (natu.susu.ru) 401/403 ile açılamadı; yukarıdaki iki kaynak günü doğruluyor.",
   ikiz_cekirdek:"data/kronoloji_cok_rusya.js",
-  kaynak:"Tevkelev raporu «2 (13) сентября 1736» — SUSU susu.ru/ru/news/2024/09/13 ; archive74.ru «История города Челябинска. 1736-1917»",
+  kaynak:"Tevkelev raporu «2 (13) сентября 1736» — SUSU susu.ru/ru/news/2024/09/13; archive74.ru «История города Челябинска. 1736-1917»",
   hassasiyet:"gun" },
 
 { taraflar: ["suud-birinci", "benihalid"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", kimlik:"m-014252","toprak":true,  t:"1795-01-01",
@@ -332,7 +332,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   etiket:["toprak-kazanc","savas","konu-askeri"],
   d:"Suûd emîri Abdülazîz, 1792'den sonra Lahsâ ve Benî Hâlid üzerindeki baskısını artırdı ve 1795'te bölgeye hâkim olarak oraya kendine bağlı Necîm kabilesinden birini emîr tayin etti. Bölge ardından doğrudan Dir'iye'ye bağlandı. Katîf, Benî Hâlid'in elinden bu fetihle Birinci Suûdî Devleti'ne geçti.",
   ic_not_d:"TDV iki maddesinde yıl çelişiyor: halid-beni-halid «nihayet 1795'te bölgeye hâkim olarak…» ; lahsa «bölge doğrudan Dir'iye'ye bağlandı (1796)». 1795 alındı (fetih), 1796 doğrudan bağlanma. Gün yok ⇒ YYYY-01-01 + kesinlik yıl. Yerleşim kayıtlarındaki 1795-04-01 kırılması bu yıl-hassasiyetli maddeyle ±30 gün içinde DEĞİLDİR; kırılma 1795-01-01'e çekilmeli (UMIT'e C önerisi). Cübeyl ve Katar için TDV bu fetihte ad vermiyor, bu maddeye alınmadı.",
-  kaynak:"TDV `halid-beni-halid`: «Suûd emîri Abdülazîz, 1792'den sonra Lahsâ ve Benî Hâlid üzerindeki baskısını artırdı, nihayet 1795'te bölgeye hâkim olarak oraya kendine bağlı Necîm kabilesinden birini emîr tayin etti.» · TDV `lahsa`: «Bunun üzerine bölge doğrudan Dir'iye'ye bağlandı (1796).» · yalnız yıl bilinir",
+  kaynak:"TDV `halid-beni-halid`: «Suûd emîri Abdülazîz, 1792'den sonra Lahsâ ve Benî Hâlid üzerindeki baskısını artırdı, nihayet 1795'te bölgeye hâkim olarak oraya kendine bağlı Necîm kabilesinden birini emîr tayin etti.» · TDV `lahsa`: «Bunun üzerine bölge doğrudan Dir'iye'ye bağlandı (1796).» · kaynak yalnız yıl verir",
   ic_not_onem:"onem 2→5 (01.01.2027): birleşen kronoloji ikizi onem 5 taşıyordu (fark 3); madde Benî Hâlid emirliğinin ilk tasfiyesidir (benihalid için en yüksek ağırlık). dunya 1 korundu.",
   hassasiyet:"yil" },
 
@@ -598,7 +598,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   d:"Osmanlı kuvvetleri Asîr'den Ekim 1918 ile Şubat 1919 arasında çekilince bölgede bir otorite boşluğu doğdu. Dağlık kesimde eski Âiz ailesi hâkimiyeti ele geçirdi; kıyıdaki Muhammed b. Ali el-İdrîsî ile çekişmesi 1920'deki Suûdî seferine yol açtı.",
   ic_not_d:"LAB19 (UMIT'in Ebha yerleşim kırılması 1919-02-01 için): TDV 'Ebhâ' maddesi geçişi yalnız aralık olarak verir (Ekim 1918-Şubat 1919); geçiş günü kaynakta yoktur, aralığın sonu (Şubat 1919, ayın ilk günü) alınmıştır, ay hassasiyeti. İkinci akademik kaynak okunmadı.",
   ic_not_1230:"ÇELİŞKİ (CELISKI-DEFTERI): TDV Ebhâ İdrîsî'nin bölgeye hemen hâkim olduğunu yazar; Philby ve Survey 1925 Âiz ailesinin 1920'ye dek iç kesimde kaldığını yazar. Harita ikincisini izler · gezi-arap4 30.12.2026",
-  kaynak:"Philby, Arabia (Londra, 1930), s. 276; Toynbee, Survey of International Affairs 1925, c. I, s. 288 (OKUNDU) · önceki: TDV İslâm Ansiklopedisi, «Ebhâ» (https://islamansiklopedisi.org.tr/ebha): «Önce eski Âiz ailesi hâkimiyeti ele geçirdiyse de hemen arkasından Muhammed b. Ali el-İdrîsî bölgeye hâkim oldu»; Osmanlı çekilişi Ekim 1918-Şubat 1919 · yalnız ay bilinir" },
+  kaynak:"Philby, Arabia (Londra, 1930), s. 276; Toynbee, Survey of International Affairs 1925, c. I, s. 288 (OKUNDU) · önceki: TDV İslâm Ansiklopedisi, «Ebhâ» (https://islamansiklopedisi.org.tr/ebha): «Önce eski Âiz ailesi hâkimiyeti ele geçirdiyse de hemen arkasından Muhammed b. Ali el-İdrîsî bölgeye hâkim oldu»; Osmanlı çekilişi Ekim 1918-Şubat 1919 · kaynak yalnız ay verir" },
 
 { taraflar: ["suud-ucuncu", "aiz"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", kimlik:"m-017681","toprak":true,  t:"1920-06-21",
   kesinlik:"yil",
@@ -617,7 +617,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   d:"Osmanlı'nın çekilmesinden sonra Asîr'in dağlık kesimini yöneten Âiz ailesi, İdrîsî ile çekişmesinde İbn Suûd'a başvurmuştu. İbn Suûd'un oğlu Faysal 1920 yazında bir seferle Ebhâ'yı ve çevresini Necid'e kattı; kıyıdaki İdrîsî emirliği yerinde kaldı.",
   ic_not_d:"LAB19 (UMIT'in Ebha yerleşim kırılması 1922-01-01 için): TDV yalnız yıl verir (1922), 1 Ocak yıl-temsili uçtur. Asîr'in kesin Suûdî ilhakı 1934 Taif Antlaşması'ndadır; bu madde Ebhâ'da hâkimiyet ilânını anlatır. İkinci akademik kaynak okunmadı.",
   ic_not_1230:"gün 1922-01-01 → 1920-06-21 (yalnız 'yaz 1920'; gün temsilî). TDV Ebhâ 1922 verir (CELISKI-DEFTERI) · gezi-arap4 30.12.2026",
-  kaynak:"Philby, Arabia (Londra, 1930), s. 276; Toynbee, Survey of International Affairs 1925, c. I, s. 288 (OKUNDU) · önceki: TDV İslâm Ansiklopedisi, «Ebhâ» (https://islamansiklopedisi.org.tr/ebha): «Suûdîler'in emîri Abdülazîz, oğlu Faysal'ı bölgeye göndererek hâkimiyetini ilân etti (1922)» · yalnız yıl bilinir" },
+  kaynak:"Philby, Arabia (Londra, 1930), s. 276; Toynbee, Survey of International Affairs 1925, c. I, s. 288 (OKUNDU) · önceki: TDV İslâm Ansiklopedisi, «Ebhâ» (https://islamansiklopedisi.org.tr/ebha): «Suûdîler'in emîri Abdülazîz, oğlu Faysal'ı bölgeye göndererek hâkimiyetini ilân etti (1922)» · kaynak yalnız yıl verir" },
 
 { taraflar: ["eyyubi"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN", kimlik:"m-007066","toprak":true,  t:"1244-07-11",
   kesinlik:"gun",
@@ -653,7 +653,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer:"Kayseri",
   d:"II. Kılıcarslan Kayseri ve Zamantı'yı Dânişmendli Zünnûn'un elinden alarak Anadolu Selçuklu topraklarına kattı.",
   ic_not_d:"LAB19 (EMRELİC kararı, 19 Kasım 2026): 1178-06-19 tarihli özet madde («574'te (1178) Dânişmendli topraklarının Selçuklu topraklarına katılması», TDV Selçuklular, tek yıl) şehirlere bölündü; her şehir kendi TDV maddesinin yıl/gününe bağlandı, gün yoksa YYYY-01-01 ve yıl hassasiyeti. Amasya için TDV 'Amasya' geçiş yılı vermez (olaylar_t5_1000b.js maddesi TDV Selçuklular 574/1178 yıl düzeyinde kalır). TDV 'Dânişmendliler' aynı olayı başka rivayetlerle 1171 veya 1173 de verir (çelişki beyanlıdır); TDV 'Kayseri' ve 'II. Kılıcarslan' 564/1169 yazar, TDV 'Kayseri' esas alındı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Kayseri» (https://islamansiklopedisi.org.tr/kayseri, 19.11.2026 okundu): «Selçuklu Sultanı II. Kılıcarslan Kayseri ve civarını 564’te (1169) Selçuklu topraklarına kattı.» · TDV «II. Kılıcarslan» (https://islamansiklopedisi.org.tr/kilicarslan-ii): «564’te (1169) Kayseri ve Zamantı’yı Dânişmendli Zünnûn’un elinden alarak Selçuklu topraklarına kattı.» · TDV «Dânişmendliler» (https://islamansiklopedisi.org.tr/danismendliler): «1169’da, başka bazı rivayetlere göre 1171 veya 1173’te Kayseri ve Zamantı’da Dânişmendli hâkimiyetine son verdi.» · yalnız yıl bilinir" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Kayseri» (https://islamansiklopedisi.org.tr/kayseri, 19.11.2026 okundu): «Selçuklu Sultanı II. Kılıcarslan Kayseri ve civarını 564’te (1169) Selçuklu topraklarına kattı.» · TDV «II. Kılıcarslan» (https://islamansiklopedisi.org.tr/kilicarslan-ii): «564’te (1169) Kayseri ve Zamantı’yı Dânişmendli Zünnûn’un elinden alarak Selçuklu topraklarına kattı.» · TDV «Dânişmendliler» (https://islamansiklopedisi.org.tr/danismendliler): «1169’da, başka bazı rivayetlere göre 1171 veya 1173’te Kayseri ve Zamantı’da Dânişmendli hâkimiyetine son verdi.» · kaynak yalnız yıl verir" },
 
 { kimlik:"m-005976", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL","toprak":true,  t:"1175-01-01",
   kesinlik:"yil",
@@ -671,7 +671,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer:"Sivas, Tokat, Niksar",
   d:"II. Kılıcarslan 1175 yazında Sivas, Niksar, Komana ve Tokat dahil Dânişmendli ilini zapt etti; Dânişmendliler'in Sivas kolu ortadan kalktı.",
   ic_not_d:"LAB19 (EMRELİC kararı, 19 Kasım 2026): 1178-06-19 tarihli özet madde («574'te (1178) Dânişmendli topraklarının Selçuklu topraklarına katılması», TDV Selçuklular, tek yıl) şehirlere bölündü; her şehir kendi TDV maddesinin yıl/gününe bağlandı, gün yoksa YYYY-01-01 ve yıl hassasiyeti. Amasya için TDV 'Amasya' geçiş yılı vermez (olaylar_t5_1000b.js maddesi TDV Selçuklular 574/1178 yıl düzeyinde kalır). TDV 'Sivas' fetih yılı vermez; yıl TDV 'Dânişmendliler' (1175 yazı), TDV 'Tokat' (1175) ve TDV 'Niksar' («570’ten (1175) sonra») cümlelerinden alınmıştır. Gün yok.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Dânişmendliler» (https://islamansiklopedisi.org.tr/danismendliler, 19.11.2026 okundu): «Sivas, Niksar, Komana, Tokat ve diğer Dânişmendli topraklarını 1175 yazında zaptetti.» · TDV «Tokat» (https://islamansiklopedisi.org.tr/tokat): «Anadolu Selçuklu Sultanı II. Kılıcarslan 1175’te Dânişmendliler’i ortadan kaldırınca Tokat Selçuklu hâkimiyetine geçti.» · TDV «Niksar» (https://islamansiklopedisi.org.tr/niksar): «570’ten (1175) sonra Niksar Selçuklular’ın eline geçti.» · yalnız yıl bilinir" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Dânişmendliler» (https://islamansiklopedisi.org.tr/danismendliler, 19.11.2026 okundu): «Sivas, Niksar, Komana, Tokat ve diğer Dânişmendli topraklarını 1175 yazında zaptetti.» · TDV «Tokat» (https://islamansiklopedisi.org.tr/tokat): «Anadolu Selçuklu Sultanı II. Kılıcarslan 1175’te Dânişmendliler’i ortadan kaldırınca Tokat Selçuklu hâkimiyetine geçti.» · TDV «Niksar» (https://islamansiklopedisi.org.tr/niksar): «570’ten (1175) sonra Niksar Selçuklular’ın eline geçti.» · kaynak yalnız yıl verir" },
 
 { kimlik:"m-006014", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN","toprak":true,  t:"1178-10-25",
   kesinlik:"gun",
@@ -746,7 +746,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   yer:"Fas (Fez)",
   d:"Benî İfren'in 1033'te Fas'ı Mağrâve emîri Hamâme'nin elinden almasının ardından Vecde ve Tenes'e çekilen Hamâme dört yıl sonra Benî İfren emîri Temîm'i Fas'tan çıkardı; Fas, 1070'te Murâbıtlar'ın zaptına kadar Mağrâve Emirliği'nde kaldı.",
   ic_not_d:"LAB19 (19 Kasım 2026): TDV «Mağrâve» (İsmail Yiğit, EK-2, s. 169-171) metni «Benî İfren 424 (1033) yılında Fas şehrini onun elinden aldı. Vecde ve Tenes'e çekilen Hamâme dört yıl sonra Temîm'i Fas'tan çıkardı.» der; kesin yıl yazmaz, «dört yıl sonra» = 1037 BEYANLI YAKLAŞIKLIK (hicrî 424 ∩ 1033 ilk günü 1033-01-01 + 4). UMIT yerleşim kırılması: Fas (Fez) magrave-fas 1037-01-01 (ifraniler-tilimsan 1033-01-01 → 1037-01-01).",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mağrâve» (https://islamansiklopedisi.org.tr/magrave; İsmail Yiğit, EK-2 cildi, s. 169-171; 19.11.2026 okundu): «Vecde ve Tenes'e çekilen Hamâme dört yıl sonra Temîm'i Fas'tan çıkardı.» · yalnız yıl bilinir" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Mağrâve» (https://islamansiklopedisi.org.tr/magrave; İsmail Yiğit, EK-2 cildi, s. 169-171; 19.11.2026 okundu): «Vecde ve Tenes'e çekilen Hamâme dört yıl sonra Temîm'i Fas'tan çıkardı.» · kaynak yalnız yıl verir" },
 
 { taraflar: ["cezayir-fransiz", "abdulkadir"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN", kimlik:"m-015377","toprak":true,  t:"1844-05-08",
   kesinlik:"gun",
@@ -804,7 +804,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   kisiler:"Nâsır b. Mürşid",
   d:"Umman'ın Ya'rubî hânedanı lideri Nâsır b. Mürşid 7 Kasım 1643'te Suhâr'ı Portekizliler'den aldı. Garnizonun bir bölümü öldürüldü, kalanı esir düştü.",
   ic_not_d:"LAB19 (19 Kasım 2026): TDV «Basra Körfezi» (Mustafa L. Bilge, c.5, s.114-117): «1643’te Suhâr’ı». TDV «Uman» Suhâr'ın alınış tarihini vermez. Gün TDV'de yok. Sûr için TDV'de yıl bulunamadı (atlas yerleşim kaydı beyanlı kaldı).",
-  kaynak:"TDV İslâm Ansiklopedisi, «Basra Körfezi» (https://islamansiklopedisi.org.tr/basra-korfezi; 19.11.2026 okundu): «Ya‘rubîler’in lideri Nâsır b. Mürşid de 1643’te Suhâr’ı ve 1650’de Maskat’ı Portekizliler’den geri aldı.» · yalnız yıl bilinir · gün: Lorimer, Gazetteer of the Persian Gulf I/1 (1915), s. 401: Suhâr 7 Kasım 1643'te Araplarca alındı (OKUNDU)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Basra Körfezi» (https://islamansiklopedisi.org.tr/basra-korfezi; 19.11.2026 okundu): «Ya‘rubîler’in lideri Nâsır b. Mürşid de 1643’te Suhâr’ı ve 1650’de Maskat’ı Portekizliler’den geri aldı.» · kaynak yalnız yıl verir · gün: Lorimer, Gazetteer of the Persian Gulf I/1 (1915), s. 401: Suhâr 7 Kasım 1643'te Araplarca alındı (OKUNDU)" },
 
 { taraflar: ["yunanistan", "osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN", kimlik:"m-015055","toprak":true,  t:"1829-05-14",
   kesinlik:"gun",

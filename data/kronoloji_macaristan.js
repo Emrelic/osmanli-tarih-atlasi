@@ -559,7 +559,7 @@ window.KRONOLOJI_MACARISTAN = [
   etiket:["antlasma","isyan","konu-diplomasi","konu-isyan"],
   
   d:"Rákóczi'nin yokluğunda general Károlyi Sándor'un imzaladığı barış, Kuruc askerlerine genel af ve Macar anayasal ayrıcalıklarının (soylu vergi muafiyeti, Diyet'in yasama hakkı) tanınmasını sağladı; buna karşılık Habsburg hanedanının kalıtsal egemenliği kesinleşti. Barış, Habsburg-Macar ilişkilerini bir asır boyunca nispeten istikrarlı bir uzlaşmaya oturttu.",
-  kaynak:"Magyar Nemzeti Levéltár, 'A szatmári béke' (sayfa okundu): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" · \"a ratifikálásra pedig május 26-án Bécsben került sor\" · akademik: Kontler (2002), s. 172-173 · ikisi de ulusal arşivin gününe hizalandı", yer_id:"Szatmár (Satu Mare)" },
+  kaynak:"Magyar Nemzeti Levéltár, 'A szatmári béke' (sayfa okundu): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" · \"a ratifikálásra pedig május 26-án Bécsben került sor\" · akademik: Kontler (2002), s. 172-173 (sayfa okunmadı) — ikisi de ulusal arşivin gününe hizalandı", yer_id:"Szatmár (Satu Mare)" },
 
 { kimlik:"m-013184","toprak":false,  t:"1711-02-21", devlet:"macaristan-habsburg", b:"Rákóczi'nin sürgüne gitmesi", tur:"son", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","son","konu-siyasi","konu-hanedan","konu-demografi"],

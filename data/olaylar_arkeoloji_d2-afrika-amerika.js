@@ -122,7 +122,7 @@ window.OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA = [
   "gun": "MÖ 3083–2921 arası (orta nokta MÖ 3002)",
   "yer": "Lothagam North Pillar Site",
   "ic_not_ham_d":"Dogu Afrika'nin en eski ve en buyuk anitsal mezarligi: >=580 kisilik mezar boslugu (119.5 m2), tas cevrili platform; Turkana havzasinin ilk cobanlari.", "d": "Doğu Afrika'nın en eski ve en büyük anıtsal mezarlığı: >=580 kişilik mezar boşluğu (119.5 m2), taş çevrili platform; Turkana havzasının ilk çobanları.",
-  "kaynak": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6130363/",
+  "kaynak": "Hildebrand vd. 2018, A monumental cemetery built by eastern Africa's first herders near Lake Turkana, Kenya, PNAS 115(36):8942-8947: platform kullanimi en genis 5,033-4,154 cal BP, en dar 4,871-4,154 cal BP (OxCal 4.3.2, IntCal13); kur belirsizligi 5033-4871 cal BP = 3083-2921 MO · https://pmc.ncbi.nlm.nih.gov/articles/PMC6130363/",
   "kesinlik": "yuzyil",
   "etiket": [
    "arkeoloji"

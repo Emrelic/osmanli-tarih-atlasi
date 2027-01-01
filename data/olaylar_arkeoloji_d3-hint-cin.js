@@ -203,7 +203,7 @@ window.OLAYLAR_ARKEOLOJI_D3_HINT_CIN = [
   "kaynak_turu": "arkeoloji",
   "ic_not_d": "TEK DEĞER MÖ 1500 (kaynak aralık vermiyor) → orta nokta uygulanmaz. Kaynak sınıfı: akademik-ikincil (birincil kazı yayını okunmadı). Kaynaktan okunan: «the Shang period (ca. 1500–1046 BC)». ÇELİŞKİ: başlangıç 1600 (proje, önceki dalga kayıtları) vs ~1500 (Sci Rep 2018, Fang 2022 Zhengzhou 1509). Tek seçmedim. Li X.Q. 2002 J. East Asian Archaeol. 4:1-4 (doi:10.1163/156852302322454585) ve Qiu S.H. 2002 Chinese Archaeology 2:6 (doi:10.1515/char.2002.2.1.6) açık değil -> kutuphane_gerekli. Bitiş: 1046 (Li 2002) ile 1041 (Liu K. vd. 2020, %68) arası ~5 yıl - çift teyit değil, farklı yöntemler; ikisi de Liu K. vd.'nin metninden okundu (Li 2002 ikinci elden)."
  },
- { kimlik:"m-000226","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000226", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Kirk 1975 görüşü, Kanungo vd. 2024'ün aktarımıyla (ikincil); Lothal Geç Harappa (B) 14C zarfı için aşağıda ic_not","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-1999-01-01",
   "yer_id": "Lothal",
   "k": "kayip",
@@ -211,7 +211,7 @@ window.OLAYLAR_ARKEOLOJI_D3_HINT_CIN = [
   "gun": "MÖ 2000 civarı",
   "yer": "Lothal (લોથલ)",
   "d": "Gujarat kıyısında Harappa liman/üretim kenti; Rao'ya göre Harappalılar c. MÖ 2450'de buraya geldi; kalibre TF tarihleri Olgun Harappa evresini ~MÖ 2650-2200 arasına, Geç Harappa (B) evresini ~MÖ 2315-1865 arasına koyar.",
-  "kaynak": "Kirk 1975 görüşü, Kanungo vd. 2024'ün aktarımıyla (ikincil); Lothal Geç Harappa (B) 14C zarfı için aşağıda ic_not · https://doi.org/10.1017/RDC.2024.119",
+  "kaynak": "Kirk 1975 görüşü, Kanungo vd. 2024'ün aktarımıyla (ikincil) · https://doi.org/10.1017/RDC.2024.119",
   "kesinlik": "yuzyil",
   "etiket": [
    "arkeoloji"

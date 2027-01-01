@@ -313,7 +313,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
    "cin-sanguo"
   ],
   "d": "Wei imparatoru Cao Huan 266-02-04'te (壬戌) feragat fermanını yayımladı; Sima Yan 266-02-08'de (丙寅) güney banliyöde kurduğu sunakta tahta çıktı ve Batı Jin kuruldu. Luoyang Batı Jin'in başkenti oldu.",
-  "kaynak":"Fang Xuanling vd., Jin shu juan 3 (Wudi ji) — birincil metin, Wikisource neşri; Chen Shou, Sanguozhi, Wei zhi juan 4 (Chenliu Wang ji) (https://zh.wikisource.org/wiki/晉書/卷003) — «「冬十二月丙寅，設壇于南郊」; 「禮畢，即洛陽宮幸太極前殿」; Wei zhi: 「十二月壬戌，天祿永終，歷數在晉」» · Chen Shou, Sanguozhi, Wei zhi 4 (zh.wikisource.org/wiki/三國志/卷04, açıldı, okundu) — 「十二月壬戌，天祿永終，歷數在晉」 · Fang Xuanling vd., Jin shu 3 (zh.wikisource.org/wiki/晉書/卷003, açıldı, okundu) — 「冬十二月丙寅，設壇于南郊」",
+  "kaynak":"Fang Xuanling vd., Jin shu juan 3 (Wudi ji) — birincil metin, Wikisource neşri (basılı neşri ayrıca doğrulanamadı); Chen Shou, Sanguozhi, Wei zhi juan 4 (Chenliu Wang ji) (https://zh.wikisource.org/wiki/晉書/卷003) — «「冬十二月丙寅，設壇于南郊」; 「禮畢，即洛陽宮幸太極前殿」; Wei zhi: 「十二月壬戌，天祿永終，歷數在晉」» · Chen Shou, Sanguozhi, Wei zhi 4 (zh.wikisource.org/wiki/三國志/卷04, açıldı, okundu) — 「十二月壬戌，天祿永終，歷數在晉」 · Fang Xuanling vd., Jin shu 3 (zh.wikisource.org/wiki/晉書/卷003, açıldı, okundu) — 「冬十二月丙寅，設壇于南郊」",
   "ic_not_ham_gun":"8 Şubat 266 (Jülyen; ganzhi 丙寅)", "gun": "8 Şubat 266 (Jülyen takvimi)",
   "kesinlik": "gun",
   "sinir_id": [],

@@ -40,7 +40,7 @@ window.OLAYLAR_LAB19_BOS_1119_SIBIRYA = [
   kisiler:"Duhar",
   d:"İlk Bikatun ostrogu, kurulduğundan bir yıl sonra (1710) zaysan Duhar komutasındaki bir Zungar müfrezesince yakıldı.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Bobrov «спустя год» (1709'dan bir yıl sonra) der; 1710 türetilmiş yıldır, gün yok (BEYANLI). Zungar (Cungar) Hanlığı tarafı kaynakta müfreze düzeyinde anılır.",
-  kaynak:"Денис С. Бобров, «О роли Бийской крепости в российском колонизационном процессе на Алтае в первой половине XVIII в.», Вестник Кемеровского государственного университета 2018, № 4, s. 13 (https://sibscript.ru/jour/article/download/2566/2236; PDF metni 19.11.2026 okundu): «…спустя год оно было сожжено джунгарским отрядом во главе с зайсаном Духаром» · dil: Rusça · yalnız yıl bilinir" },
+  kaynak:"Денис С. Бобров, «О роли Бийской крепости в российском колонизационном процессе на Алтае в первой половине XVIII в.», Вестник Кемеровского государственного университета 2018, № 4, s. 13 (https://sibscript.ru/jour/article/download/2566/2236; PDF metni 19.11.2026 okundu): «…спустя год оно было сожжено джунгарским отрядом во главе с зайсаном Духаром» · dil: Rusça · kaynak yalnız yıl verir" },
 
 { taraflar: ["rusya"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", kimlik:"m-012279","toprak":true,  t:"1630-01-01",
   kesinlik:"yil",
@@ -58,7 +58,7 @@ window.OLAYLAR_LAB19_BOS_1119_SIBIRYA = [
   yer:"Kirensk",
   d:"Rus kazakları Lena kıyısında 1630'da Kirensk ostrogunu kurdu (İlimsk ile aynı yıl, Bratsk 1631); ostrog Tunguzların itaat altına alınması için kuruldu.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Dameşek yıl verir («Илимского (1630), Киренского (1630), Братского (1631)»); gün yok. Kuran kişi bu makalede anılmıyor, yazılmadı. Tek makale, ikinci kaynak aranmadı.",
-  kaynak:"Л. М. Дамешек, «Опорный край державы. К 75-летию образования Иркутской области», Известия Иркутского государственного университета, Серия «История» 2012, № 1 (2), s. 9–26 (https://izvestiahist.isu.ru/en/article/file?id=139; PDF metni 19.11.2026 okundu): «в ходе строительства Илимского (1630), Киренского (1630), Братского (1631)…» ‖ «Для подчинения тунгусов был основан Киренский острог» · dil: Rusça · yalnız yıl bilinir" },
+  kaynak:"Л. М. Дамешек, «Опорный край державы. К 75-летию образования Иркутской области», Известия Иркутского государственного университета, Серия «История» 2012, № 1 (2), s. 9–26 (https://izvestiahist.isu.ru/en/article/file?id=139; PDF metni 19.11.2026 okundu): «в ходе строительства Илимского (1630), Киренского (1630), Братского (1631)…» ‖ «Для подчинения тунгусов был основан Киренский острог» · dil: Rusça · kaynak yalnız yıl verir" },
 
 { taraflar: ["rusya"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", kimlik:"m-014437","toprak":false,  t:"1803-01-01",
   kesinlik:"yil",
@@ -76,5 +76,5 @@ window.OLAYLAR_LAB19_BOS_1119_SIBIRYA = [
   yer:"Kirensk",
   d:"1803'te İrkutsk guberniyası İrkutsk, Nijneudinsk, Verhneudinsk, Kirenski, Nerçinsk ve Yakutsk uyezdlerine bölündü; Kirenski bölümü sonra okrug olarak 19. yüzyıl sonuna kadar sürdü.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Dameşek: «разделение Иркутской губернии в 1803 г. на Иркутский, Нижнеудинский, Верхнеудинский, Киренский, Нерчинский и Якутский уезды»; sonraki okrug reformu kaynakta ayrıca anılır (Kirenski okrug «вплоть до конца XIX в.»). Gün yok.",
-  kaynak:"Л. М. Дамешек, «Опорный край державы. К 75-летию образования Иркутской области», Известия Иркутского государственного университета, Серия «История» 2012, № 1 (2), s. 9–26 (https://izvestiahist.isu.ru/en/article/file?id=139; PDF metni 19.11.2026 okundu): «разделение Иркутской губернии в 1803 г. на Иркутский, Нижнеудинский, Верхнеудинский, Киренский, Нерчинский и Якутский уезды» · dil: Rusça · yalnız yıl bilinir" },
+  kaynak:"Л. М. Дамешек, «Опорный край державы. К 75-летию образования Иркутской области», Известия Иркутского государственного университета, Серия «История» 2012, № 1 (2), s. 9–26 (https://izvestiahist.isu.ru/en/article/file?id=139; PDF metni 19.11.2026 okundu): «разделение Иркутской губернии в 1803 г. на Иркутский, Нижнеудинский, Верхнеудинский, Киренский, Нерчинский и Якутский уезды» · dil: Rusça · kaynak yalnız yıl verir" },
 ];

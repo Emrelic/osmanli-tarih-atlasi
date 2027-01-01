@@ -760,7 +760,7 @@ window.KRONOLOJI_ALMANYA = [
 { kimlik:"m-012716","toprak":false,  t:"1669-07-01", kesinlik:"ay", devlet:"hanse-birligi", b:"Son genel Hanse toplantısının (Hansetag) Lübeck'te yapılması", tur:"son", onem:3, dunya:2, kapsam:"ic", yer_id:"Lübeck",
   etiket:["ekonomi","son","hansa","konu-siyasi","konu-ekonomi"],
   d:"Bir zamanlar iki yüze yakın şehri kapsayan Hansa Birliği, son genel meclisini Lübeck'te topladı; katılım yalnız dokuz şehirle sınırlı kaldı. Otuz Yıl Savaşları'nın yıkımı, merkantilist ulus-devletlerin (İsveç, Hollanda, İngiltere) yükselişi ve iç rekabet, birliği fiilen işlevsiz bırakmıştı.",
-  kaynak:"Graßmann, «Ende der Hanse», Hanse-Lexikon (Uni Hamburg) — «fand der letzte Hansetag im Juli 1669 in Lübeck statt»; Schulze, Germany: A New History — son Hansetag'ın 1669'da toplanması, 'standart tarih Mayıs 1669' (OKUNMADI)",
+  kaynak:"Graßmann, «Ende der Hanse», Hanse-Lexikon (Uni Hamburg) — «fand der letzte Hansetag im Juli 1669 in Lübeck statt» (tam okundu, 9 Aralık 2026); Schulze, Germany: A New History — son Hansetag'ın 1669'da toplanması, 'standart tarih Mayıs 1669' (OKUNMADI)",
   ic_not:"Ay hassasiyeti: t günü 01 yer tutucudur (kesinlik:\"ay\"). ÇELİŞKİ: Graßmann (okundu) Temmuz 1669; Schulze Mayıs 1669 diyor (OKUNMADI). Tek okunmuş kaynak Graßmann; ay için ikinci bağımsız kaynak yok. Önceki değer 1669-05-01 idi. m-025820 (hanse-birligi künyesine gömülü, t 1669-01-01) aynı olaydır, mükerrer. | [01.01.2027: kaynak alanından taşınan çalışma notu] Graßmann, «Ende der Hanse», Hanse-Lexikon (Uni Hamburg) — «fand der letzte Hansetag im Juli 1669 in Lübeck statt» (tam okundu: LAB, 9 Aralık 2026; UMIT sayfayı okumadı); Schulze, Germany: A New History — son Hansetag'ın 1669'da toplanması, 'standart tarih Mayıs 1669' (OKUNMADI)" }
 
 ];

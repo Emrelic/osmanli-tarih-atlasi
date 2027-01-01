@@ -44,7 +44,7 @@ window.OLAYLAR_AMERIKA0920 = [
   gun:"1511", yer:"Baracoa", kisiler:"Diego Velázquez de Cuéllar",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Diego Velázquez de Cuéllar, Hispaniola'dan geçirdiği kuvvetle Küba'nın fethine 1511'de başladı ve adanın ilk İspanyol kasabası olan Nuestra Señora de la Asunción de Baracoa'yı kurdu. Baracoa, sonraki yirmi yılda Meksika'ya yönelecek seferlerin (Hernández de Córdoba, Grijalva, Cortés) üs bölgesi oldu.",
-  kaynak:"Irene A. Wright, The Early History of Cuba, 1492-1586 (New York: Macmillan, 1916) — Velázquez'in Küba yerleşimi üzerine standart inceleme · yalnız yıl bilinir",
+  kaynak:"Irene A. Wright, The Early History of Cuba, 1492-1586 (New York: Macmillan, 1916) — Velázquez'in Küba yerleşimi üzerine standart inceleme · kaynak yalnız yıl verir",
   ic_not_d:"GÜN DOĞRULANAMADI: 15 Ağustos, kasabanın adındaki Asunción (Meryem'in Göğe Kabulü) yortusudur; geleneksel kuruluş günüdür, basılı kaynaktan teyit edilmedi. Madde ve atlas kırılması birlikte 1511-01-01'e, yıl hassasiyetine alındı. Yıl da tartışmalıdır, bkz. CELISKI-DEFTERI Ç-BARACOA-1511. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", ic_not_birlesim:"MUKERRER-3112, silinen mükerrer: m-024938 «Diego Velázquez Baracoa'yı kurarak İspanyol Küba kolonisini başlatır.» (1511-01-01); kaynağı: SJSU Watkins 'Cuba' (https://www.sjsu.edu/faculty/watkins/cuba.htm)", kesinlik:"yil" },
 
 // ── 1519 · Tabasco ───────────────────────────────────────────────────
@@ -54,7 +54,7 @@ window.OLAYLAR_AMERIKA0920 = [
   kisiler:"Hernán Cortés, Chontal Maya beyleri",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Cortés'in Küba'dan yola çıkan filosu Grijalva ırmağı ağzındaki Chontal Maya kenti Potonchán'a çıktı. Centla ovasındaki muharebede süvari ve ateşli silah üstünlüğüyle kazanan İspanyollar, kentin yerine Santa María de la Victoria kasabasını kurdular. Bu, Meksika anakarasındaki ilk kalıcı İspanyol yerleşimidir; Cortés'e tercümanlık edecek Malintzin (doña Marina) burada verilen armağanlar arasındaydı.",
-  kaynak:"Ross Hassig, Mexico and the Spanish Conquest (London: Longman, 1994) · Bernal Díaz del Castillo'nun çağdaş tanıklığına dayanan akademik anlatımlar · yalnız ay bilinir",
+  kaynak:"Ross Hassig, Mexico and the Spanish Conquest (London: Longman, 1994) · Bernal Díaz del Castillo'nun çağdaş tanıklığına dayanan akademik anlatımlar · kaynak yalnız ay verir",
   ic_not_d:"İKİ TARİH AYRI: muharebe standart anlatımlarda 14 Mart 1519, kasabanın kuruluşu 25 Mart (Meryem Ana yortusu) olarak verilir. Atlas kırılması 1519-03-25'te (kuruluş) duruyor, madde o güne yazıldı. Gün ayrımı basılı kaynaktan teyit edilmedi; yıl ve ay kesin." },
 
 // ── 1520 · Tepeaca ───────────────────────────────────────────────────
@@ -63,7 +63,7 @@ window.OLAYLAR_AMERIKA0920 = [
   gun:"Eylül 1520", yer:"Tepeaca", kisiler:"Hernán Cortés, Tlaxcala beyleri",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Tenochtitlan'dan 30 Haziran 1520 gecesi (Noche Triste) ağır kayıpla çekilen Cortés, Tlaxcala'ya sığındıktan sonra ilk saldırısını Üçlü İttifak'a bağlı Tepeaca beyliğine yaptı. Kenti alıp Segura de la Frontera adıyla bir İspanyol kasabası kurdu; böylece Veracruz kıyısı ile Tlaxcala arasındaki yol güvenceye alındı ve başkent üzerine ikinci yürüyüşün üssü hazırlandı.",
-  kaynak:"Ross Hassig, Mexico and the Spanish Conquest (London: Longman, 1994) · Cortés'in Segura de la Frontera'dan yazdığı İkinci Mektup (30 Ekim 1520) çağdaş tanıklıktır · yalnız ay bilinir",
+  kaynak:"Ross Hassig, Mexico and the Spanish Conquest (London: Longman, 1994) · Cortés'in Segura de la Frontera'dan yazdığı İkinci Mektup (30 Ekim 1520) çağdaş tanıklıktır · kaynak yalnız ay verir",
   ic_not_d:"GÜN DOĞRULANAMADI: Tepeaca seferi standart anlatımlarda Ağustos sonu-Eylül 1520'ye konur; 4 Eylül günü basılı kaynaktan teyit edilmedi. Atlas kırılması 1520-09-04'te duruyor, madde o güne yazıldı." },
 
 // ── 1523 · Colima ────────────────────────────────────────────────────
@@ -92,7 +92,7 @@ window.OLAYLAR_AMERIKA0920 = [
   ic_not_ham_gun:"1545 (temsilî)", gun:"1545", yer:"Sotuta", kisiler:"Nachi Cocom, Francisco de Montejo (oğul)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Yucatán'ın içindeki en güçlü Maya beyliklerinden Sotuta, Cocom hanedanı altında İspanyol ilerleyişine uzun süre direndi. Mérida'nın 1542'de kurulmasından sonraki yıllarda beylik İspanyol hâkimiyetini kabul etti; 1546-47'deki büyük doğu isyanı bastırıldıktan sonra bu bağlılık kalıcılaştı.",
-  kaynak:"Robert S. Chamberlain, The Conquest and Colonization of Yucatan, 1517-1550 (Carnegie Institution of Washington, 1948) · Ralph L. Roys, The Indian Background of Colonial Yucatan (Carnegie Institution of Washington, 1943) — Sotuta'nın Cocom beyliği üzerine standart çalışmalar · yalnız yıl bilinir",
+  kaynak:"Robert S. Chamberlain, The Conquest and Colonization of Yucatan, 1517-1550 (Carnegie Institution of Washington, 1948) · Ralph L. Roys, The Indian Background of Colonial Yucatan (Carnegie Institution of Washington, 1943) — Sotuta'nın Cocom beyliği üzerine standart çalışmalar · kaynak yalnız yıl verir",
   ic_not_d:"TEMSİLÎ YIL: kaynaklar Sotuta'nın boyun eğişini tek bir güne bağlamaz, 1540'ların ortasına koyar. Atlas 1545-01-01'i temsilî yıl olarak taşır. Aynı güne düşen Berdiçev (Litvanya) kırılmasıyla İLGİSİ YOKTUR — yalnız yıl yuvarlaması ikisini aynı tarihe düşürmüştür." },
 
 // ── 1596 · Monterrey ─────────────────────────────────────────────────
@@ -121,7 +121,7 @@ window.OLAYLAR_AMERIKA0920 = [
   kisiler:"José de Escandón'un iskân ettiği Nuevo Santander kolonistleri",
   etiket:["siyasi","toprak-kazanc","konu-idari"],
   d:"José de Escandón'un 1740'lardan itibaren yürüttüğü Nuevo Santander iskân programı, Rio Grande'nin aşağı havzasını çiftlik ve kasabalarla doldurdu. Nuestra Señora del Refugio de los Esteros, ırmağın güney kıyısında bu programın son halkalarından biri olarak kuruldu; 19. yüzyılda Matamoros adını aldı.",
-  kaynak:"Peter Gerhard, The North Frontier of New Spain (Princeton University Press, 1982) — Nuevo Santander iskânının standart idarî coğrafyası · yalnız yıl bilinir",
+  kaynak:"Peter Gerhard, The North Frontier of New Spain (Princeton University Press, 1982) — Nuevo Santander iskânının standart idarî coğrafyası · kaynak yalnız yıl verir",
   ic_not_d:"TEMSİLÎ YIL: kuruluş günü kaynaklarda tek bir güne bağlanmaz. Aynı güne düşen Cumberland House (İngiliz Kuzey Amerikası) kırılmasıyla İLGİSİ YOKTUR — yalnız yıl yuvarlaması ikisini aynı tarihe düşürmüştür." },
 
 // ── 1821 · Orta Amerika ──────────────────────────────────────────────
@@ -140,7 +140,7 @@ window.OLAYLAR_AMERIKA0920 = [
   ic_not_ham_gun:"1839 (temsilî)", gun:"1839", yer:"Sutter's Fort (Sacramento)", kisiler:"John A. Sutter",
   etiket:["siyasi","toprak-kazanc","konu-idari"],
   d:"İsviçreli göçmen John Sutter, Meksika makamlarından aldığı izin ve toprak imtiyazıyla Sacramento ile American ırmaklarının birleştiği yerde Nueva Helvetia'yı kurdu. Müstahkem çiftlik, Meksika'nın Alta California'nın iç kesimlerindeki en ileri karakolu oldu; 1848'de altının bulunmasıyla California göçünün merkezine dönüşecektir.",
-  kaynak:"David J. Weber, The Mexican Frontier, 1821-1846: The American Southwest under Mexico (Albuquerque: University of New Mexico Press, 1982) — Meksika dönemi kuzey serhaddinin standart incelemesi · yalnız yıl bilinir",
+  kaynak:"David J. Weber, The Mexican Frontier, 1821-1846: The American Southwest under Mexico (Albuquerque: University of New Mexico Press, 1982) — Meksika dönemi kuzey serhaddinin standart incelemesi · kaynak yalnız yıl verir",
   ic_not_d:"TEMSİLÎ YIL: Sutter'ın vardığı ve yerleşmeye başladığı ay standart anlatımlarda 1839 yazıdır; atlas 1839-01-01'i temsilî yıl olarak taşır. Aynı güne düşen Armidale ve Port Lincoln (Avustralya) kırılmalarıyla İLGİSİ YOKTUR — yalnız yıl yuvarlaması ikisini aynı tarihe düşürmüştür." },
 
 // =====================================================================
@@ -193,7 +193,7 @@ window.OLAYLAR_AMERIKA0920 = [
   gun:"Ağustos 1537", yer:"Hunza (Tunja)", kisiler:"Gonzalo Jiménez de Quesada, zaque Quemuenchatocha",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Magdalena ırmağından yaylaya çıkan Gonzalo Jiménez de Quesada, Muisca Konfederasyonu'nun iki başından biri olan zacazgo'nun merkezi Hunza'yı bastı ve zaque Quemuenchatocha'yı esir aldı. Kentte ele geçirilen altın, El Dorado söylentisini besleyen asıl ganimet oldu; Muisca ülkesinin kuzey yarısı böylece İspanyol hâkimiyetine girdi.",
-  kaynak:"John Hemming, The Search for El Dorado (Michael Joseph, 1978) — zaque Quemuenchatocha ve Hunza baskını · yalnız ay bilinir",
+  kaynak:"John Hemming, The Search for El Dorado (Michael Joseph, 1978) — zaque Quemuenchatocha ve Hunza baskını · kaynak yalnız ay verir",
   ic_not_d:"HASSASİYET AY: kaynaklar baskını Ağustos 1537'ye koyar; atlas kırılması da ay hassasiyetinde (1537-08-01). Gün YAZILMADI — sahte kesinlik üretmemek için (§4)." },
 
 // ── 1537 · Asunción ──────────────────────────────────────────────────
@@ -271,7 +271,7 @@ window.OLAYLAR_AMERIKA0920 = [
   ic_not_ham_gun:"1619 (temsilî)", gun:"1619", yer:"Borja (Maynas)", kisiler:"Diego Vaca de Vega",
   etiket:["askeri","toprak-kazanc","konu-idari"],
   d:"Diego Vaca de Vega, Marañón ırmağının Pongo de Manseriche boğazının aşağısında San Francisco de Borja'yı kurarak Maynas bölgesini İspanyol yönetimine bağladı. Kasaba, yukarı Amazon'da sonraki yüzyıl boyunca sürecek Cizvit misyon ağının çıkış noktası oldu.",
-  kaynak:"Handbook of South American Indians, c. III (Washington: Smithsonian Institution, Bureau of American Ethnology, ed. Julian H. Steward, 1948) — Maynas bölgesinin standart etnotarihî başvurusu · yalnız yıl bilinir",
+  kaynak:"Handbook of South American Indians, c. III (Washington: Smithsonian Institution, Bureau of American Ethnology, ed. Julian H. Steward, 1948) — Maynas bölgesinin standart etnotarihî başvurusu · kaynak yalnız yıl verir",
   ic_not_d:"TEMSİLÎ YIL: kaynak yılı (1619) verir, günü vermez. Aynı güne düşen Yeniseysk (Sibirya) kırılmasıyla İLGİSİ YOKTUR — yalnız yıl yuvarlaması ikisini aynı tarihe düşürmüştür. Künye atlasın yerleşim kaydındaki kaynak satırından devralındı, basılı cilt bu oturumda okunmadı." }
 
 ];

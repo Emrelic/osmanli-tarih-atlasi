@@ -20,7 +20,7 @@ window.OLAYLAR_LAB19_BOS_1119_D = [
   yer:"Albazin",
   d:"Albazin kalesi 1665'te Kazak atamanı N. R. Çernigovski tarafından, 1651'de Habarov müfrezesince yıkılan müstahkem kışlıkların yerinde kuruldu; kışlıklar Daur beyi Albazi'nin topraklarındaki Yaksa kasabası arazisinde yükselmişti.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Nesterov yıl verir, gün yok; 1651 Rus ilk kuruluşu değil, mevcut kışlıkların yıkım yılıdır (kaynakta öyle). Tek makale, ikinci kaynak aranmadı (çift teyit yok). Takvim beyanı kaynakta yok.",
-  kaynak:"S. P. Nesterov, «Albazin, a Russian Town on the Amur: Population Size in the Late 1600s», Archaeology, Ethnology and Anthropology of Eurasia 45(2), 2017, s. 113–122, DOI 10.17746/1563-0110.2017.45.2.113-122 (https://journal.archaeology.nsc.ru/jour/article/download/274/359; PDF metni 19.11.2026 okundu): «Fort Albazin was built in 1665 by the Cossack ataman N.R. Chernigovsky, at the site of fortified winter quarters destroyed in 1651 (by a detachment commanded by E.P. Khabarov)…» · dil: İngilizce · yalnız yıl bilinir" },
+  kaynak:"S. P. Nesterov, «Albazin, a Russian Town on the Amur: Population Size in the Late 1600s», Archaeology, Ethnology and Anthropology of Eurasia 45(2), 2017, s. 113–122, DOI 10.17746/1563-0110.2017.45.2.113-122 (https://journal.archaeology.nsc.ru/jour/article/download/274/359; PDF metni 19.11.2026 okundu): «Fort Albazin was built in 1665 by the Cossack ataman N.R. Chernigovsky, at the site of fortified winter quarters destroyed in 1651 (by a detachment commanded by E.P. Khabarov)…» · dil: İngilizce · kaynak yalnız yıl verir" },
 
 { taraflar: ["rusya", "qing-hanedani"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: AY", kimlik:"m-012861","toprak":true,  t:"1685-06-01",
   kesinlik:"ay",
@@ -38,7 +38,7 @@ window.OLAYLAR_LAB19_BOS_1119_D = [
   yer:"Albazin",
   d:"Albazin kalesi, Mançu kuvvetlerinin ilk kuşatmasının ardından Haziran 1685'te yanarak yok oldu; kale 1685-1686'da aynı yerde yeniden inşa edildi.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Nesterov ay verir, gün vermez; kuşatmanın başlangıç/bitiş günü ve takvim (Jülyen/Gregoryen) kaynakta beyan edilmemiştir: Rus kaynak takvimi Jülyen olduğundan Gregoryen karşılığı 1685'te +10 gün farkla Haziran sonu-Temmuz başına kayabilir (gün yazılmadı). Kuşatma günü okunmadı.",
-  kaynak:"S. P. Nesterov, «Albazin, a Russian Town on the Amur: Population Size in the Late 1600s», Archaeology, Ethnology and Anthropology of Eurasia 45(2), 2017, s. 113–122, DOI 10.17746/1563-0110.2017.45.2.113-122 (https://journal.archaeology.nsc.ru/jour/article/download/274/359; PDF metni 19.11.2026 okundu): «…the fortress burned out in June 1685, after the first Manchu siege» ‖ «the fort, newly built in 1685–1686» · dil: İngilizce · yalnız ay bilinir" },
+  kaynak:"S. P. Nesterov, «Albazin, a Russian Town on the Amur: Population Size in the Late 1600s», Archaeology, Ethnology and Anthropology of Eurasia 45(2), 2017, s. 113–122, DOI 10.17746/1563-0110.2017.45.2.113-122 (https://journal.archaeology.nsc.ru/jour/article/download/274/359; PDF metni 19.11.2026 okundu): «…the fortress burned out in June 1685, after the first Manchu siege» ‖ «the fort, newly built in 1685–1686» · dil: İngilizce · kaynak yalnız ay verir" },
 
 { taraflar: ["rusya"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", kimlik:"m-013526","toprak":false,  t:"1739-01-01",
   kesinlik:"yil",
@@ -56,5 +56,5 @@ window.OLAYLAR_LAB19_BOS_1119_D = [
   yer:"Barnaul",
   d:"Demidov'un adamları 1739 sonbaharında Barnaul ırmağının ağzında göründü ve bakır eritme zavodunun inşasına başladı; zavodun yanında zavod yerleşimi doğdu.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Gün yok, mevsim (sonbahar) kaynaktadır. Aynı kaynak şehir tüzüğündeki resmî kuruluş yılı 1730'u (Barnaulka köyü) tartışır; atlas maddesi ağız mevkiindeki zavod inşasını (1739) yazar. Yazarı okunmadı; tek kaynak.",
-  kaynak:"Мир Алтая (zhurmir.ru), 2018 № 1, s. 32–35 (https://www.zhurmir.ru/sites/zhurmir/files/pdf/kak-2018-1-32-35.pdf; PDF metni 19.11.2026 okundu; yazar adı PDF metninde okunmadı, yazılmadı): «Люди известного горнопромышленника появились на устье реки Барнаул лишь осенью 1739 года, когда здесь началось строительство медеплавильного завода.» · dil: Rusça · yalnız yıl bilinir" },
+  kaynak:"Мир Алтая (zhurmir.ru), 2018 № 1, s. 32–35 (https://www.zhurmir.ru/sites/zhurmir/files/pdf/kak-2018-1-32-35.pdf; PDF metni 19.11.2026 okundu; yazar adı PDF metninde okunmadı, yazılmadı): «Люди известного горнопромышленника появились на устье реки Барнаул лишь осенью 1739 года, когда здесь началось строительство медеплавильного завода.» · dil: Rusça · kaynak yalnız yıl verir" },
 ];

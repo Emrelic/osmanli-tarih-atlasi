@@ -21,7 +21,7 @@ window.OLAYLAR_MOGOLISTAN1115 = [
   etiket:["savas","konu-askeri"],
   d:"Cungar hükümdarı Galdan Halha'ya saldırdı; Zasaktu Han'ın ülkesi Hangay'da çöktü, Tüsiyetü Han ve Jebtsundamba Erdene Zuu'dan kaçtı, Halha Moğolları Qing sınırı içine göç etti.",
   ic_not_d:"YIL hassasiyeti (kesinlik yıl): Qing Shi gao juan 7 Kangxi 27'nin 6. ayı 庚申 gününde Arani'nin Erdene Zuu'nun saldırıya uğradığını bildirdiğini yazar (rapor günüdür, saldırı günü değil); juan 521'de «二十七年，噶爾丹以兵三萬掠喀爾喀，至杭愛山» (Zasaktu Han bölümü). 1688-01-01 YIL işaretidir. 1682 MADDESİ İLE İLİŞKİ (HAKEMLİ KARAR): atlasın «1682 Galdan Kâşgar'ı ve ardından Moğolistan'ı fethetti» maddesi (TDV Kalmuklar: 1682) Tarim havzası için Qinding Huangyu Xiyu tuzhi juan 18 (Wikisource, bu oturumda okundu) «康熙二十一年…阿布都里什特為準噶爾所執» ile ÇİFT TEYİTLİDİR (iki bağımsız kaynak: 1682); bu yüzden 1682 DEĞİŞTİRİLMEDİ (Vikipedi/Batı literatürünün 1678-80'i Courant/Perdue okunmadığı için sayılmadı). Aynı maddenin «ardından bütün Moğolistan'ı fethetti» cümlesindeki Halha işgali ise Qing kaynaklarında 1688'dir; bu madde onu ayrı gün/yıl olarak yazar.",
-  kaynak:"Qing Shi gao juan 7 聖祖本紀二 (Wikisource 清史稿/卷7): «二十七年… 六月… 庚申，阿喇尼奏噶爾丹侵厄爾德尼招，哲卜尊丹巴、土謝圖汗遁» · Qing Shi gao juan 521 (Wikisource 清史稿/卷521): «二十七年，噶爾丹以兵三萬掠喀爾喀，至杭愛山，所部大潰» ve «二十七年，厄魯特噶爾丹掠喀爾喀» · yalnız yıl bilinir" },
+  kaynak:"Qing Shi gao juan 7 聖祖本紀二 (Wikisource 清史稿/卷7): «二十七年… 六月… 庚申，阿喇尼奏噶爾丹侵厄爾德尼招，哲卜尊丹巴、土謝圖汗遁» · Qing Shi gao juan 521 (Wikisource 清史稿/卷521): «二十七年，噶爾丹以兵三萬掠喀爾喀，至杭愛山，所部大潰» ve «二十七年，厄魯特噶爾丹掠喀爾喀» · kaynak yalnız yıl verir" },
 
 { kimlik:"m-013018", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN (Gregoryen çeviri)","toprak":false,  t:"1696-06-12",
   k:"savas",

@@ -248,7 +248,7 @@ window.KRONOLOJI_ARABISTAN = [
   onem:5, dunya:4, kapsam:"dis", etiket:["bagimsizlik","antlasma","konu-siyasi","konu-diplomasi"],
   yer_id:"Hudeyde",
   d:"Mondros Mütarekesi'nin ardından Osmanlı'nın Yemen'deki askerî-sivil bürokrasisi Hudeyde'de İngilizlere teslim oldu (5 Mart 1919'da tüm kadro tasfiye tamamlandı); Zeydî imamet, 283 yıl aradan sonra ikinci kez ve bu sefer kalıcı olarak tam bağımsızlığına kavuştu.", ic_not_d:"`dunya:4` değeri kronoloji_ingiltere.js'teki aynı olaydan devralındı (Osmanlı'nın topyekûn savaştan çekilişi).",
-  kaynak:"TDV `yemen`: '1918: Osmanlı askerî-sivil bürokrasisi Hudeyde'de İngilizler'e teslim oldu.'" },
+  kaynak:"TDV `yemen`: '1918: Osmanlı askerî-sivil bürokrasisi Hudeyde'de İngilizler'e teslim oldu.' · '5 Mart 1919: Yemen'de asker ve memur kadrosu İngilizler'e teslim oldu.' " },
 
 { kimlik:"m-017518","toprak":true,  taraflar:["yemen-zeydi"], t:"1920-01-01", b:"İmam Yahyâ, Mütevekkilî Krallığı'nı ilan etti", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
@@ -435,7 +435,7 @@ window.KRONOLOJI_ARABISTAN = [
   onem:3, dunya:2, kapsam:"dis", etiket:["din","siyaset","konu-askeri","konu-siyasi","konu-din"],
   yer_id:"Dir'iye (Necid)",
   d:"Vehhâbî hareketinin kurucusu Muhammed b. Abdülvehhâb'ın Dir'iye'de Muhammed b. Suûd'un himayesine sığınıp ittifak kurması, Benî Hâlid emirliği ile yükselen Suûdî-Vehhâbî hareketi arasındaki ölümcül husumetin başlangıç noktasıdır — elli bir yıl sonra bu husumet emirliğin ilk çöküşüyle sonuçlanacaktı.",
-  kaynak:"atlasın benihalid kaydı; aynı olay atlasın suud-birinci kaydınde de kurucu olay olarak kayıtlı (dunya değeri için çapraz bakılabilir, ayrıca ölçülmedi)." },
+  kaynak:"atlasın benihalid kaydı; aynı olay atlasın suud-birinci kaydınde de kurucu olay olarak kayıtlı." },
 
 { taraflar: ["benihalid"], kimlik:"m-013650","toprak":false,  t:"1752-01-01", b:"Süleyman el-Hamîdî tahttan indirildi — iç çekişmeler başladı", tur:"bolunme",
   onem:3, dunya:1, kapsam:"ic", etiket:["bolunme","siyaset","taht-kavgasi","konu-siyasi","konu-darbe","konu-hanedan"],
