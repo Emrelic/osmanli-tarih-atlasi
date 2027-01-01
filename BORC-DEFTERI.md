@@ -4539,3 +4539,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-340 (01.01.2027, HAVVA, harita gezisi): m-025767 (Yafna'nın teslimi): madde 24 Haziran, veri 21 Haziran, madde notunda 22 Haziran da geçiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-341 (01.01.2027, HAVVA, harita gezisi): m-027049 (Sikkim, Titalia Antlaşması): yalnız yıl yazılı, geri verilen toprak haritada değişmiyor, kaynağı akademik değil. Denenmedi.
 - [ ] B-GEZI-HAVVA-3112-342 (01.01.2027, HAVVA, harita gezisi): Kotte: nokta Kolombo'ya yaklaşık 3 km, karelerde kendi renginde görünmüyor. Koşu 1231'den sonra da sürerse petek sorunudur; ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-343 (01.01.2027, HAVVA, harita gezisi): m-951021 (Peru, 1820-1821): Tumbes, Cajamarca ve kuzey Peru bağımsızlığa bu yıllarda katılmış olabilir; veri 1824-12-09'a dek İspanyol. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-344 (01.01.2027, HAVVA, harita gezisi): m-025442 (Valdivia, 1599): şehir bu tarihten sonra terk edilmiş olabilir, veri kesintisiz İspanyol. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-345 (01.01.2027, HAVVA, harita gezisi): m-025264 (Ranquel Konfederasyonu): 16. yüzyılda henüz oluşmamış olabilir, künye 1281'den başlıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-346 (01.01.2027, HAVVA, harita gezisi): Lima (İspanyol Peru, 9-amerika-e16 kare 005): işgal bitince şehir eski rengine dönmüyor; eski koşu mu, site kusuru mu ölçülmedi.
