@@ -4705,3 +4705,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-506 (01.01.2027, HAVVA, harita gezisi): m-029783 (Trieste, 30 Nisan 1945): ayaklanma maddesi yalnız Vikipedi'ye dayanıyor. Akademik teyit denenmedi.
 - [ ] B-GEZI-HAVVA-3112-507 (01.01.2027, HAVVA, harita gezisi): m-029753 (Sırbistan, 1944): 4 Ekim günü Vikipedi'den alınmış; m-029754 ve harita 6 Ekim veriyor. Akademik teyit denenmedi.
 - [ ] B-GEZI-HAVVA-3112-508 (01.01.2027, HAVVA, harita gezisi): m-029665 (Arnavutluk, 1941): Vasil Laçi'nin suikast girişimi 18 değil 17 Mayıs olabilir (bakıcının bilgisi, kaynağı yok). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-509 (01.01.2027, HAVVA, harita gezisi): m-029825 (Kore, 1945-1953): Kaesong 38. paralelin güneyinde olduğu hâlde 1945-50'de Kuzey'de, Cheorwon kuzeyinde olduğu hâlde 1945-53'te Güney'de görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-510 (01.01.2027, HAVVA, harita gezisi): m-030122 (Kore, 15 Eylül 1950): Seul'ün geri alınışı İnçon çıkarmasının gününe yazılmış, 28 Eylül olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-511 (01.01.2027, HAVVA, harita gezisi): m-030124 (Kore, 19 Ekim 1950): Çin birliklerinin ilerleyişi durdurması bu günden sonra olmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-512 (01.01.2027, HAVVA, harita gezisi): m-031170 (Güney Kore, 26 Ekim 1979): Park'tan sonraki yönetimin anlatımı eksik, vekil başkan Choi Kyu-hah geçmiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-513 (01.01.2027, HAVVA, harita gezisi): Sokcho, Yangyang ve Dandong: 1945 sonrası Kore sınırı için yerleşim noktası yok. Nokta eklenmedi.
