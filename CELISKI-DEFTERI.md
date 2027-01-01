@@ -3417,3 +3417,18 @@ TDV «Cerbe»: 1334’ten 1480’e dek Hafsî (haritanın dayanağı) · TDV «A
 
 ## Ç-ASYA-GAMA-1498 — Vasco da Gama Kalikut'a ne gün vardı (1 Ocak 2027)
 Treccani EI «Gama, Vasco da»: 18 Mayıs 1498 · Hrvatska enciklopedija: 20 Mayıs 1498 (m-024842 kaynak notundan; bu oturumda yeniden okunmadı). DURUM: AÇIK (atlas Mayıs 1498, ay düzeyi).
+
+## Ç-BORC-AFRIKA-METIN-0101-91 (m-028014, 1 Ocak 2027)
+Yangala'nın Mbunza'nın yerine geçirilmesi: kayıt 1873 (Keim, Vikipedi/blog aktarımı, okunmadı); Lotar ve Coosemans, Biographie Coloniale Belge II (1951) col. 732-734: 1874. DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-BORC-AFRIKA-METIN-0101-170 (m-016390, 1 Ocak 2027)
+Derviş direnişinin başlangıcı: TDV «somali» ve atlas 1889; Library of Congress Somalia Country Study: 1899-1920. DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-BORC-AFRIKA-METIN-0101-152 (m-031124, 1 Ocak 2027)
+Denis Sassou-Nguesso'nun göreve başlaması: kaydın eski günleri 5 Şubat (Yhombi-Opango'nun görevden alınması) ve 8 Şubat 1979 (yalnız rulers.org, akademik değil); R. Bazenguissa-Ganga, Civilisations 63 (2014), tablo: 9 Şubat 1979. KARAR: 9 Şubat (okunan tek akademik kaynak); 5 Şubat'taki görevden alma okunmadı.
+
+## Ç-BORC-AFRIKA-METIN-0101-157 (m-032196, 1 Ocak 2027)
+Omar Bongo'nun ölümü: D. Ehazouambela, Cahiers d'études africaines 206-207 (2012), s. 665-686: 8 Haziran 2009, Barcelona; Treccani «Gabon»: Haziran 2009 · A. Augé, PUR 2015 (pur/62431): 3 Eylül 2009. KARAR: 8 Haziran 2009 (iki bağımsız kaynak Haziran'da birleşiyor).
+
+## Ç-BORC-AFRIKA-METIN-0101-169 (m-943203, 1 Ocak 2027)
+Balša III'ün mirası (1421): TDV «karadag»: Zeta'yı miras olarak Sırp despotuna bıraktı · D. Papović, Radovi ZHP 53/2 (2021), s. 47-67: Despot Stefan'ın vâris atandığına dair kesin dönem kaynağı yok. DURUM: AÇIK (başlık tarafsız yazıldı; iki görüş metinde duruyor).
