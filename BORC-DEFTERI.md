@@ -4606,3 +4606,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-407 (01.01.2027, HAVVA, harita gezisi): m-028624 (İspanyol Sahrası, 1900): sözleşmedeki sınıra göre güney kıyı 1900'de İspanyol olmalı mı? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-408 (01.01.2027, HAVVA, harita gezisi): m-028224 (Alman Güneybatı Afrikası, 1884): himaye ilanı 7 Ağustos yerine Nisan 1884 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-409 (01.01.2027, HAVVA, harita gezisi): m-027697 (Senûsîler, 1859): kurucunun ölüm yeri Cağbûb olabilir, kamera yeri Ounianga yazılı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-410 (01.01.2027, HAVVA, harita gezisi): m-572021 (Tekrûr, 1891): Segu ve Timbuktu bu tarihte Tekrûr'da görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-411 (01.01.2027, HAVVA, harita gezisi): m-028752 (Agadez): sultanlığın başlangıcı 1908, selefinin bitişi 1907; arada boşluk var. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-412 (01.01.2027, HAVVA, harita gezisi): m-027900 (Samori, 1868): tek kaynağı Britannica; şefliğin yeri ve yılı akademik kaynak istiyor. Denenmedi.
+- [ ] B-GEZI-HAVVA-3112-413 (01.01.2027, HAVVA, harita gezisi): m-027621 (Müntefik): Semâve veride 1545'ten beri Osmanlı, madde farklı anlatıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-414 (01.01.2027, HAVVA, harita gezisi): m-027656 (Müntefik): Sûkuşşüyûh'un sahiplik zinciri veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-415 (01.01.2027, HAVVA, harita gezisi): m-028012 (Lahic, 1873): "ilk Korunan Toprak" ifadesi ve yılı teyit istiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-416 (01.01.2027, HAVVA, harita gezisi): m-028266 (Mehre): anakara doğrudan İngiliz toprağı gibi boyanıyor; himaye olabilir. Dış kaynak denenmedi.
