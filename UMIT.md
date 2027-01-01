@@ -1,19 +1,12 @@
-# UMIT raporu — 31.12.2026 akşam — UMIT 31 ARALIK (makine koordinatörü)
-
-## Yapılan
-- Devir ölçümü: itilmemiş eski iş yok.
-- Harita gezisi (Sahra altı Afrika): 24 kare bakıldı (1 kesin, 8 kuşku, 2 kamera); bellek yetmediği için UMIT'te kapandı, kalan 1056 HAVVA'da.
-- Metin okuması BİTTİ: 2028 madde, 455 bulgu (348 kesin, 93 şüpheli, 14 yanlış alarm). denetim/GEZI-METIN-AFRIKA-3112.tsv. Veri değişmedi.
-- Sitede gizli madde süzgeci: denetim/ARAC-GEZI-GIZLI-3112.js (1281+ Sahra altı 288 gizli).
-
+# UMIT raporu — 01.01.2027 akşam — UMIT oturumu (harita gezisi)
+## Yapılan (dal worktree-gezi-afrika-umit-3112 @ 51fba143f8, itildi; main'e bir şey gitmedi)
+- Afrika 1281-1912 gezisi bitti; Güneydoğu Asya 602 maddenin 548'i bakıldı, 47'si elendi; Afrika 1912+ payı (satır 271-340, 64 madde) ve öbek 1 bitti.
+- Bulgular: denetim/GEZI-*-AFRIKA-3112.tsv, GEZI-GUNEYDOGU-ASYA-UMIT-0101.tsv, GEZI-AFRIKA1912-UMIT-0101.tsv. Kuşkular BORC-DEFTERI.md B-AFRIKA-UMIT-3112 (219 satır).
 ## Yapılmakta / yarım
-- Yok. Dal worktree-gezi-afrika-umit-3112 (uç 110595b14f, 7 commit) İTİLMEDİ, yalnız UMIT'te.
-
+- Yok. Güneydoğu Asya öbek 1'de 7 madde bakılmadı (sunda-pajajaran 1482, pagan 1287, poni 1370/1371/1405, campa ve hariphunchai satırları defterden ölçülür).
 ## Yapılacak
-- Metin bulgularının düzeltilmesi (sahibi genel koordinatör).
-
+- Kuşkuların açık erişimli akademik kaynakla araştırılması (yapılmadı). Yeni görev bekleniyor.
 ## Emre'den beklenen
-- Dalın itilmesi için onay (acil değil).
-
+- Yok.
 ## Ölçülemeyen
-- "kesin" hükümleri ajan hükmüdür, bağımsız göz bakmadı (1 örnek doğrulandı). Haftalık token payı ölçülemedi.
+- "tabanda-duzelmis" satırları yalnız veride doğrulandı; haritada koşudan sonra örneklem gerekir. Ajanların "kesin" bulgularının çoğu ayrıca doğrulanmadı.
