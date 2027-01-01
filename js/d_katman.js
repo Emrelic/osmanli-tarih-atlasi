@@ -1558,7 +1558,29 @@ function _dYaslaSonraki(fn) {
 // sürede ekranda HAM gövde duruyor — Emre'nin gördüğü kenar bu. Kalıcı çare (önceden
 // hesaplanmış gövde ya da Worker) Emre'nin kararına sunuldu; bu arada kullanıcı ham
 // görüntünün GEÇİCİ olduğunu bilsin diye haritanın köşesinde bir gösterge yanar.
+// Kısa iş yazı yakmaz (01.01.2027, Emre: 1683 civarında yazı telefonda hep açıktı; her gün değişimi işi
+// yeniden başlatıyordu): yazı, son gün değişiminden `_D_YAZI_GEC_MS` sonra ekrandaki sınır hâlâ hamsa
+// yanar; günler art arda değişirken ya da oynatılırken eşik uzar. Yandıysa en az 1 sn durur (kırpışmasın).
+var _D_YAZI_GEC_MS = 1500, _D_YAZI_AKIS_MS = 5000, _D_YAZI_EN_AZ_MS = 1000;
+var _dYazi = { ister: false, acildi: 0, zaman: null, gun: null, gunAni: 0, akis: false };
+function _dYaziGun(gun) {
+  if (gun === _dYazi.gun) return;
+  var t = performance.now();
+  _dYazi.akis = _dYazi.gun !== null && t - _dYazi.gunAni < _D_YAZI_AKIS_MS;
+  _dYazi.gun = gun; _dYazi.gunAni = t;
+}
 function _dYaslaGosterge(acik) {
+  _dYazi.ister = !!acik;
+  clearTimeout(_dYazi.zaman); _dYazi.zaman = null;
+  if (_dYazi.ister === !!_dYazi.acildi) return;
+  var t = performance.now(), oynar = typeof zamanlayici !== "undefined" && !!zamanlayici;
+  var an = acik ? Math.max(_dYazi.gunAni, _dYaslaOlcu.basla) + (_dYazi.akis || oynar ? _D_YAZI_AKIS_MS : _D_YAZI_GEC_MS)
+                : _dYazi.acildi + _D_YAZI_EN_AZ_MS;
+  if (an > t) { _dYazi.zaman = setTimeout(function () { _dYaslaGosterge(_dYazi.ister); }, an - t + 5); return; }
+  _dYazi.acildi = acik ? t : 0;
+  _dYaziCiz(acik);
+}
+function _dYaziCiz(acik) {
   try {
     var el = document.getElementById("d-yasla-gosterge");
     if (!acik) { if (el) el.style.display = "none"; return; }
@@ -1578,6 +1600,7 @@ function _dYaslaPlanla(gun) {
   if (typeof _atlama !== "undefined" && _atlama && _atlama.adim < 3) return;   // HIZ-3012: gövdeler henüz eski günün; kapı sonra planlar
   var plan = { gun: gun, tutulan: _dYaslaIsi && _dYaslaIsi.plan.yineleme ? _dYaslaIsi.plan.tutulan : null }, eskiBasla = _dYaslaIsi && _dYaslaIsi.plan.yineleme ? _dYaslaOlcu.basla : 0;
   if (!eskiBasla) _dYaslaGorulen = { imza: null, ad: {} };   // kaynaklar ham yazılmış olabilir
+  _dYaziGun(gun);
   var it = _dYaslaHazirla(gun, plan);
   if (!it) return;
   var is = { hazir: [{ it: it }], kurulu: false, plan: plan };
@@ -1590,11 +1613,13 @@ function _dYaslaPlanla(gun) {
 // GÖRÜNEN ALAN ÖNCE (HIZ2-0101): şeridi ekrana (+%10 pay) değen hatlar baştan sona işlenip haritaya
 // yazılır, kalanı arkadan gelir. Yama bir gövdeden kestiğini aynı yazmada ötekine verir ⇒ iki
 // komşu arasında delik ya da üst üste binme olmaz; işlenmemiş hat iki yanıyla ham durur.
-// Hatların çoğu (%70'ten çok) ekrandaysa ya da iş küçükse ayrı tur açılmaz.
+// Hatların çoğu (%70'ten çok) ekrandaysa ya da iş küçükse ilk tur bütün hatlarla koşar: çakışma
+// işçisini beklemeden yazar, bekleyen son tur aynı kesimleri önbellekten alır.
 var _D_ON_ORAN = 0.7, _D_ON_EN_AZ = 60;
 var _dYaslaGorulen = { imza: null, ad: {} };    // bu imzada haritaya yazılmış hatlar
 // Biten pay ve gövdeler (kaynak başına son 3): girdisi aynıysa kalan tur, kaydırma ve çakışma
-// düzeltmesiyle yeniden planlanan iş yeniden kesmez. Tam iş bitince boşalır.
+// düzeltmesiyle yeniden planlanan iş yeniden kesmez. Tam iş bitince kaynak başına sonuncusu kalır:
+// gün değişince yalnız değişen gövde yeniden birleştirilir, ötekilerin sonucu taşınır.
 var _dYaslaBellek = { pay: {}, govde: {} };
 function _dBellekBul(l, uyar) { return (l || []).filter(uyar)[0]; }
 function _dBellekKoy(o, k, v) { o[k] = [v].concat(o[k] || []).slice(0, 3); }
@@ -1615,16 +1640,29 @@ function _dYaslaGostergeTazele() {
   var gor = _dYaslaGorulen.imza === p.imza ? _dYaslaGorulen.ad : {}, ek = _dEkrandakiler(p.isler);
   _dYaslaGosterge(p.isler.some(function (x, i) { return ek[i] && !gor[x.kayit.id]; }));
 }
+// DAMGA: süren iş her an ekrandaki günün işidir. İmza değişince eski iş burada bırakılır (önbellekten
+// dönen günde de: yoksa eski günün işi arkada sürer, kaydırmada onun günüyle yeniden planlanırdı);
+// imza aynıysa yalnız günü tazelenir. Yazmadan önce `_dYaslaYazilir` günü bir kez daha sınar.
+function _dYaslaBirak() {
+  _dYaslaIsi = null; _dIsciSira = [];
+  _dYaslaGosterge(false);
+}
+function _dYaslaYazilir(plan, imza) {
+  if (_dYaslaImza !== imza) return false;
+  if (!plan || plan.gun === suanki) return true;
+  _dYaslaImza = null;                           // o günün planı yeniden kurulsun, sonuç önbellektedir
+  return false;
+}
 // İlk turun planı: {hat: işlenecek, sonuc: şeridi bitecek, kapsam: şeridi kurulacak} kimlik kümeleri
 function _dOnPlan(isler, imza) {
-  if (isler.length < _D_ON_EN_AZ) return null;
   var ek = _dEkrandakiler(isler), gor = _dYaslaGorulen.imza === imza ? _dYaslaGorulen.ad : {}, hat = {}, yeni = false;
   isler.forEach(function (x, i) {
     if (ek[i] && !gor[x.kayit.id]) yeni = true;
     if (ek[i] || gor[x.kayit.id]) hat[x.kayit.id] = 1;
   });
   var n = isler.filter(function (x) { return hat[x.kayit.id]; }).length;
-  if (!yeni || n > isler.length * _D_ON_ORAN) return null;
+  if (!yeni) return null;
+  if (isler.length < _D_ON_EN_AZ || n > isler.length * _D_ON_ORAN) isler.forEach(function (x) { hat[x.kayit.id] = 1; });
   function genislet(kume, sec) {                // kümeye + seçilenlere kutusu değen hatlar
     var out = Object.assign({}, kume);
     isler.forEach(function (x) {
@@ -1645,7 +1683,7 @@ function _dYaslaBakis() {
   if (_dYaslaIsi) _dYaslaGostergeTazele();
   _dBakisZaman = setTimeout(function () {
     var is = _dYaslaIsi, p = is && is.plan;
-    if (!p || !p.isler) return;
+    if (!p || !p.isler || p.gun !== suanki) return;
     var on = _dOnPlan(p.isler, p.imza);
     if (!on || (p.on && !Object.keys(on.hat).some(function (h) { return !p.on.hat[h]; }))) return;
     p.yineleme = true;
@@ -1915,7 +1953,11 @@ function _dYaslaHazirla(gun, plan) {             // plan: haritanın dilimli iş
   // düzeltmemiz silinmiştir — imzaya onlar da girer.
   var imza = isler.map(function (x) { return x.anahtar; }).join("+") +
     "|dv:" + (typeof devletImza === "undefined" ? "?" : devletImza) + "|dn:" + aktifDonem + "|dl:" + _dDolguImza() + "|ig:" + _dIsgalImza(gun);
-  if (imza === _dYaslaImza) return null;
+  if (imza === _dYaslaImza) {
+    if (_dYaslaIsi) _dYaslaIsi.plan.gun = gun;
+    return null;
+  }
+  if (_dYaslaIsi) _dYaslaBirak();
   _dYaslaImza = imza;
   var sonucAnahtari = isler.map(function (x) { return x.anahtar; }).join("+") + "|dl:" + _dDolguImza() + "|ig:" + _dIsgalImza(gun);
   var hazir = _dGovdeOnbellek[sonucAnahtari];
@@ -1978,17 +2020,17 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari, plan) {
   var sonuc = yield* _dYaslaSonAdim(gun, isler, kumeler, bellek);
   delete sonuc.eksik;
   _dGovdeOnbellekKoy(sonucAnahtari, sonuc);
-  if (_dYaslaBellek === bellek) _dYaslaBellek = { pay: {}, govde: {} };
+  [bellek.pay, bellek.govde].forEach(function (o) { Object.keys(o).forEach(function (k) { o[k].length = 1; }); });
   // Hesap sürerken başka bir imza devraldıysa (gün değişti) bu sonuç ekrana
   // YAZILMAZ — önbellekte kalır, o gün yeniden gelinirse anında uygulanır.
-  if (_dYaslaImza === imza) _dYaslaUygula(gun, sonuc, atlanan.concat(sonuc.yamaAtlanan));
+  if (_dYaslaYazilir(plan, imza)) _dYaslaUygula(plan ? plan.gun : gun, sonuc, atlanan.concat(sonuc.yamaAtlanan));
   function* bosTur() { }
   function* onTur(onIsler, onKume) {
     try {
       var r = yield* _dYaslaSonAdim(gun, onIsler, onKume, bellek, true);
       // Gövdesi birleştirilemeyen varsa yazılmaz: komşusu kesilmiş, kendisi ham kalırdı.
-      if (r.eksik || _dYaslaImza !== imza) return;
-      _dYaslaUygula(gun, r, atlanan.concat(r.yamaAtlanan));
+      if (r.eksik || !_dYaslaYazilir(plan, imza)) return;
+      _dYaslaUygula(plan.gun, r, atlanan.concat(r.yamaAtlanan));
       _dYaslaGorulen = { imza: imza, ad: on.hat };
       _dYaslaOlcu.gorunen = performance.now() - _dYaslaOlcu.basla;
       _dYaslaGostergeTazele();

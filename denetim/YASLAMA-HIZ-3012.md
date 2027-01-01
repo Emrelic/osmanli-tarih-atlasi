@@ -126,6 +126,27 @@ Aynı makine, 2 işçi, yük altında; sn, eski (ea2e7548b4) → yeni görünen 
 Son hâl 1453, 1683, 1914, 1951, 2000'de cb010e0169 ile birebir. İlk yazmanın ekran içi, son hâlden 0 (1914), 2,3 (1951), 2,3 km² (2000) farklı.
 Görünen alanın kalan süresinin çoğu çakışma işçisini beklemektir (1951: ilk tur 4,4 sn'de hazırdı, işçi 15,1 sn'de bitti).
 
+### Yazı, gün damgası, çakışma beklemesi (01.01.2027, d68d99f8c1 sonrası)
+Emre'nin 1683 bulgusu: yazı telefonda hep açıktı. İş asılı kalmıyordu; her gün değişiminde ve çakışma işçisi bitince baştan başlıyordu.
+Başsız Chrome, 2 işçi, 1683; yazının açık kaldığı sn / izlenen sn (telefon 412×915, işlemci 4x yavaş; gerçek telefon değil):
+| | ea2e7548b4 telefon | d68d99f8c1 telefon | yeni telefon | ea2e7548b4 masaüstü | yeni masaüstü |
+|---|---|---|---|---|---|
+| tek tarihte bekleme | 9,4 | 6,5 | 0 | 4,6 | 0 |
+| 15 adım, 2 sn arayla | 34,0 / 39,9 | 30,4 / 37,8 | 0 / 38,5 | 23,6 / 32,8 | 0 / 32,1 |
+| oynatma | 27,1 / 31,6 | 11,6 / 31,1 | 0 / 32,0 | 6,5 / 30,6 | 0 / 30,4 |
+Yeni sürümdeki 0'lar varsayılan kamerada, ekranda yaslanacak hat yokken ölçüldü; 1683'te hat ekrandayken ÖLÇÜLMEDİ. "Yeni" ölçümü
+gün damgasından önceki ara hâlindir, damgadan sonra yinelenmedi. Yazı artık yalnız ekrandaki hat hamsa ve gün değişiminden 1,5 sn
+(oynatırken, art arda günlerde 5 sn) sonra yanar; yandıysa en az 1 sn durur.
+Gün damgası: 1870 → 1873 → 1870 → 1871 → 0,3 sn sonra 1870 → kaydırma (işçi 400 ms geciktirildi): 06e616e807 1870 ekranına iki kez 1871
+yazdı ve harita bozuk kaldı; düzeltmeden sonra yanlış yazma yok, son hâl öncekiyle birebir.
+Kaydırma: 1951'de son birleştirme sürerken İber'e atlayınca d68 ham sınırı 6,5 sn yazısız gösterdi; 06e616e807'de yazı açık kaldı.
+İlk tur çakışma işçisini beklemez (bu Mac, 1951, 2 işçi): görünen alan 22,7 → 7,5 sn; 2000: 23,4 → 9,7. Toplam belirgin değişmedi (65 → 57, 89 → 85).
+Son hâl 06e616e807'de 1453, 1683, 1914, 1951, 2000 için d68 ile birebir; gün damgasından sonra bu karşılaştırma YİNELENMEDİ.
+Çakışma işçisinin süresi: 2000'de kesişim sınaması 9,8 ve farklar 9,3 sn. Kesişim kutuya kısaltıldı (28,1 → 13,8 sn, düğümde, çıktı birebir).
+Farkı kısaltmak çıktıyı değiştirdi, alınmadı.
+Kaydırma takılması: işçi mesajları değil. Profilde en uzun parça `kenarHesapla`nın ana parçacıktaki birleştirmesi (~0,8 sn), bellek temizliği
+(0,6-0,9 sn) ve haritanın kendi çizimi. Düzeltilmedi.
+
 ### Kalıcı çare: yaslanmış gövdeyi koşuda üretmek (yapılmadı, Emre kararı)
 1. Aynı hesap koşu sonunda her dönem için bir kez yapılır, gövdeler hatta oturmuş olarak yayınlanır; tarayıcıda kesim kalmaz.
 2. Gövde hem devlet dönemine hem o gün etkin hatlara bağlıdır: her hat başlangıç ve bitişi yeni bir gövde sürümü demektir, veri büyür (ölçülmedi).
