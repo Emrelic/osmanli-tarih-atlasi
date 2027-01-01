@@ -24,7 +24,7 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   b:"İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Sofya",
   etiket:["antlasma","sinir","konu-siyasi"],
   d:"Rusya'nın aracılığıyla İstanbul'da imzalanan protokolle Osmanlı Devleti Bulgaristan'ın bağımsızlığını tanıdı. Böylece Istranca'daki eski Osmanlı-Bulgar sınırı hukuken iki devlet arasındaki hat oldu; bu kesim bugün de Türkiye-Bulgaristan sınırının parçasıdır.",
-  kaynak:"Ş. Doğan, 'Rus Kaynakları Işığında Bulgaristan'ın Bağımsızlık İlanı', Balkan Araştırma Enstitüsü Dergisi 9/2 (2020) s.322 · IBS No. 49 s.9 · J. A. R. Marriott, The Eastern Question (Oxford 1917; archive.org, okundu), s. 372: «on April 19, 1909, the Turkish Parliament formally recognized the independence of Bulgaria»", ic_not:"BULGARTABI-0101: gün Marriott’la da teyitli." },
+  kaynak:"Ş. Doğan, 'Rus Kaynakları Işığında Bulgaristan'ın Bağımsızlık İlanı', Balkan Araştırma Enstitüsü Dergisi 9/2 (2020) s.322 · IBS No. 49 s.9 · W. Miller, The Ottoman Empire and its Successors 1801-1922 (1923; archive.org ottomanempireitsmill, okundu 01.01.2027), s. 485: «On April 19 the Porte recognised “the new political situation” of the kingdom» · J. A. R. Marriott, The Eastern Question (Oxford, Clarendon Press 1917; archive.org/details/easternquestionh0000marr, OCR metni okundu), s. 372: «on April 19, 1909, the Turkish Parliament formally recognized the independence of Bulgaria»", ic_not:"BULGARTABI-0101: gün Marriott’la da teyitli." },
 
 
 { kimlik:"m-016930", t:"1913-09-29", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1913-osm-bg-dogu",

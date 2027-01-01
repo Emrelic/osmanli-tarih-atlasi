@@ -1396,10 +1396,13 @@ window.DEVLETLER = [
 
 { id:"sirbistan-prensligi", ad:"Sırbistan Prensliği", tur:"prenslik", bolge:"balkanlar",
   f:"1804-02-14", t:"1882-03-06", baskent:"Belgrad", harita:"sirbistan",
-  tabi:[{f:"1817-01-01", t:"1878-07-13", ust:"osmanli"}],
+  tabi:[{f:"1830-10-17", t:"1878-07-13", ust:"osmanli"}],
   ic_not_f:"SIRPISYAN-0101: 1804-1813 isyan yönetimidir, haritada yalnız işgal taramasıyla görünür. Sahiplik (tâbi prenslik) 17 Ekim 1830 fermanıyla başlar; 1815 düzenlemesi sözlüydü.",
   ozet:"1804'te Kara Yorgi'nin başlattığı isyanla doğdu; isyan yönetimi 1813'te bastırıldı. 1815 isyanından sonra Miloş Obrenoviç başknez olarak tanındı. Ekim 1830 fermanı Sırbistan'ı Osmanlı Devleti'ne bağlı özerk bir prenslik yaptı, 1878 Berlin Kongresi bağımsızlığını tanıdı; 1882'de krallığa dönüştü.",
   kaynak:"sirbistan",
+  ad_donem:[
+    { f:"1804-02-14", t:"1813-10-07", ad:"Sırp isyan yönetimi", kaynak:"G. Yakschitch, L’Europe et la résurrection de la Serbie (1907; archive.org IA41552823_0002, okundu 01.01.2027), s. 47-313: isyancıların yönetimi, 1805'te kurulan Senato ve Kara Yorgi; prenslik 1830'da başlar" }
+  ], ad_donem_not:"BEYAN: «Sırp isyan yönetimi» tanımlayıcı addır, resmî ad değildir; 1804-1813 resmî adı okunmadı.",
   kronoloji:[
   ]
 },
@@ -1410,7 +1413,7 @@ window.DEVLETLER = [
   ad_donem:[
     { f:"1821-04-02", t:"1822-01-13", ad:"Yunan isyan yönetimi", kaynak:"G. Finlay, History of the Greek Revolution I (1861; archive.org historyofgreekre01finl, okundu 01.01.2027), s. 295-298: merkezî hükûmeti kuran Epidavros anayasası 13 Ocak 1822'de ilan edildi; önce yerel senatolar vardı" },
     { f:"1822-01-13", t:"1832-05-07", ad:"Yunan Devleti", kaynak:"W. A. Phillips, The War of Greek Independence (1897; archive.org warofgreekindepe00phil, okundu 01.01.2027): «in the name of the Greek State» (1824-25 yönetimi için); T. E. Holland, The European Concert in the Eastern Question (1885; okundu 01.01.2027), bölüm 2: belgelerde «Greek State», 7 Mayıs 1832 sözleşmesinde Otto'ya «King of Greece» unvanı" }
-  ], ad_donem_not:"Krallık adı 7 Mayıs 1832'den önce anakronizmdir; «isyan yönetimi» tanımlayıcı addır, resmî ad değildir.",
+  ], ad_donem_not:"Krallık adı 7 Mayıs 1832'den önce anakronizmdir; «Yunan isyan yönetimi» ve «Yunan Devleti» tanımlayıcı adlardır, resmî ad değildir; 1822-1832 resmî adı okunmadı. Phillips'in «Greek State» sözü yazarın anlatımıdır.",
   kronoloji:[
     { kimlik:"m-027127", odak_yer:["Atina"], t:"1821-04-02", tur:"isyan", b:"Mora İsyanı başladı", kaynak:"Encyclopaedia Britannica, 11. baskı (1911), madde: Greece, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Greece (19.12.2026 okundu). Kaynağın verdiği: 1821 (Yunan ayaklanması başladı) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Larousse «Grèce : histoire de la Grèce moderne» (yalnız Mart 1821 çağrısı) arandı, gün bulunamadı", ic_not:"TDV teyit 30.12.2026 (KASA okudu): mora, yunanistan — 1821 (yıl)" },
     { kimlik:"m-027210", "ic_not": "Kaynak Britannica yerine yenilendi; kaynakta karşılığı okunmayan cümleler çıkarıldı. · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", yer_kon:[36.913,21.696], ic_not_odak:"ODAK-3112: Navarin koyu · konum: atlasın m-015018 maddesi", t:"1827-10-20", tur:"savas", b:"Navarin'de müttefik donanma Osmanlı-Mısır filosunu yendi", kaynak:"William St Clair, That Greece Might Still Be Free, Open Book Publishers 2008, bölüm 29, parag. 67 (books.openedition.org/obp/732): 20 Ekim 1827'de Britanya, Fransa ve Rusya filoları Navarin koyunda Türk ve Mısır donanmalarını yok etti · https://books.openedition.org/obp/732 · «On 20 October 1827 the combined squadrons of Britain, France and Russia» (okundu)" },
@@ -1439,12 +1442,12 @@ window.DEVLETLER = [
   ]
 },
 { id:"bulgaristan-prensligi", ad:"Bulgaristan Prensliği", tur:"prenslik", bolge:"balkanlar",
-  f:"1878-07-13", t:"1909-04-19", ic_not_t:"BULGARTABI-0101: 1908-10-05 → 1909-04-19; bağımsızlık 5 Ekim 1908’de tek taraflı ilan edildi, tâbilik Osmanlı tanımasıyla bitti (Marriott 1917, s. 372; İstanbul Protokolü 6/19 Nisan 1909).", baskent:"Sofya", harita:"bulgaristan",
+  f:"1878-07-13", t:"1909-04-19", ic_not_t:"BULGARTABI-0101: 1908-10-05 → 1909-04-19; bağımsızlık 5 Ekim 1908’de tek taraflı ilan edildi, tâbilik Osmanlı tanımasıyla bitti (Miller 1923, s. 485; Marriott 1917, s. 372; İstanbul Protokolü 6/19 Nisan 1909).", baskent:"Sofya", harita:"bulgaristan",
   tabi:[{f:"1878-07-13", t:"1909-04-19", ust:"osmanli"}],
   ozet:"Bulgar devlet sürekliliğinin bir evresi (ülke sürekliliği): 93 Harbi sonrası Berlin Antlaşması'yla özerk prenslik doğdu, 5 Ekim 1908'de bağımsızlığını ilan etti. Osmanlı Devleti bu bağımsızlığı 19 Nisan 1909'da tanıdı.",
   kaynak:"bulgaristan",
   ad_donem:[
-    { f:"1908-10-05", t:"1909-04-19", ad:"Bulgaristan Krallığı", kaynak:"Ferdinand 5 Ekim 1908'de bağımsızlığı ve çar unvanını ilan etti (m-016743, m-016739 kaynakları); Osmanlı tanıması 19 Nisan 1909: J. A. R. Marriott, The Eastern Question (Oxford 1917; archive.org, okundu), s. 372: «on April 19, 1909, the Turkish Parliament formally recognized the independence of Bulgaria»" }
+    { f:"1908-10-05", t:"1909-04-19", ad:"Bulgaristan Krallığı", kaynak:"Ferdinand 5 Ekim 1908'de bağımsızlığı ve çar unvanını ilan etti (m-016743, m-016739 kaynakları); Osmanlı tanıması 19 Nisan 1909: W. Miller, The Ottoman Empire and its Successors 1801-1922 (1923; archive.org ottomanempireitsmill, okundu 01.01.2027), s. 485: «On April 19 the Porte recognised “the new political situation” of the kingdom»" }
   ],
   kronoloji:[
     { kimlik:"m-028178", odak_yer:["Tırnova"], t:"1883-01-01", tur:"siyaset", b:"Tırnova Anayasası Tsankov ile muhafazakârlar arasındaki anlaşmayla esas olarak yeniden yürürlüğe girdi.", ic_not_b:"(gün bilinmiyor)", kaynak:"Library of Congress Country Studies, Bulgaria, https://countrystudies.us/bulgaria/11.htm" },

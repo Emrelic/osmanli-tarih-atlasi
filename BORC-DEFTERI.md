@@ -6466,7 +6466,7 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 
 - [ ] B-SIRPISYAN-0101-1 (bulunamadı): Kragujevac, Orašac, Takova (Nisan 1804 sonu), Golubac (Pasarofça’nın günü), Hisarcık, Çaçak ve Ćuprija (1807 başı) için yerin kendi günü; işgal dilimleri bölge tanıklığıyla beyanlı.
 - [ ] B-SIRPISYAN-0101-2 (bulunamadı): Ağustos 1809’da alınan Pasarofça ve Yagodina’nın Ekim 1809’da boşaltıldığı gün; kaynak yalnız ayı ve ülkeyi söyler (Yakschitch s. 201). Golubac bu dilimi Pasarofça’dan alır.
-- [ ] B-SIRPISYAN-0101-3 (bulunamadı): Kladovo’nun 1813’te geri alındığı gün; Belgrad’ın 7 Ekim’i yazıldı. Böğürdelen’in 1813 günü de okunmadı: garnizon, Kara Yorgi’nin 3 Ekim’de geçtiği duyulunca bir gece kaleyi bıraktı.
+- [ ] B-SIRPISYAN-0101-3 (bulunamadı): Pasarofça, Golubac, Ćuprija ve Kladovo’nun 1813’te geri alındığı kendi günleri; 21 Eylül «en geç» olarak yazıldı (Yakschitch s. 310). Semendire 4 Ekim «en geç» (s. 311). Böğürdelen’in 1813 günü de okunmadı: garnizon, Kara Yorgi’nin 3 Ekim’de geçtiği duyulunca bir gece kaleyi bıraktı.
 - [ ] B-SIRPISYAN-0101-4 (denenmedi): Böğürdelen’in 30 Nisan 1804 teslimi (Yakschitch II. bölüm) ve kalenin 1806’ya dek yeniden Osmanlı garnizonuna geçişi; haritada yok.
 - [ ] B-SIRPISYAN-0101-5 (denenmedi): Alacahisar ile Paraćin’in Ocak-Şubat 1806’da isyancılara geçişi (Yakschitch s. 84; m-972853), Negotin’in Temmuz 1813 sonunda düşüşü, Užice ile Soko: 17 yerin dışında kaldıkları için `isg:` yazılmadı.
 - [ ] B-SIRPISYAN-0101-6 (açılamadı): TDV «sirbistan» (17 Ekim 1830) ve «bogurdelen» (26 Ocak 1806) bu turda kapalıydı; önceki atlas okuması kullanıldı. 1830 fermanının gününü veren ikinci bağımsız kaynak bulunamadı, yalnız ay teyitli.
@@ -6482,5 +6482,6 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 
 ## BULGARTABI-0101 (1 Ocak 2027; Bulgaristan tâbiliği 19 Nisan 1909’a dek)
 
-- [ ] B-BULGARTABI-0101-1 (denenmedi): Protokol metni (mjp.univ-perp.fr) bu turda yeniden açılmadı, önceki atlas okumasına dayanıldı; gün bu turda Marriott 1917, s. 372’de okundu (Marriott tanımayı Osmanlı meclisine bağlar, atlas protokole).
+- [ ] B-BULGARTABI-0101-1 (denenmedi): Protokol metni (mjp.univ-perp.fr) bu turda yeniden açılmadı, önceki atlas okumasına dayanıldı; gün Miller 1923, s. 485’te (Bâbıâli) ve Marriott 1917, s. 372’de (archive.org easternquestionh0000marr; denetçi easternquestionh00marr nüshasında bulamadı) okundu (Marriott tanımayı Osmanlı meclisine bağlar, atlas protokole).
 - [ ] B-BULGARTABI-0101-2 (denenmedi): 1908-10-05 öncesi ve sonrası ayrılan sınır hatları (kronoloji hat kayıtları, d1908-bg-bagimsiz-eski, g3-bg-ro-*-p3/p4, av-srb-bg-timok-*) ilan gününde bırakıldı; fiilî sınır kaydıdır, sahiplik değildir.
+- [ ] B-YUNANISYAN-0101-15 (bulunamadı): Rusların Navarin’i 1770’te bıraktığı gün; Finlay s. 314 yalnız mayıs sonundan sonra olduğunu gösterir, 1 Haziran ay hassasiyetiyle yazıldı. Arkadia, Kalamata, Mizistre ve Gastuni’deki kısa Rus varlığı (Iorga IV) haritaya işlenmedi: denenmedi.
