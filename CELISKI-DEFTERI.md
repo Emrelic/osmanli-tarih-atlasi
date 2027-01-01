@@ -3417,3 +3417,6 @@ TDV «Cerbe»: 1334’ten 1480’e dek Hafsî (haritanın dayanağı) · TDV «A
 
 ## Ç-ASYA-GAMA-1498 — Vasco da Gama Kalikut'a ne gün vardı (1 Ocak 2027)
 Treccani EI «Gama, Vasco da»: 18 Mayıs 1498 · Hrvatska enciklopedija: 20 Mayıs 1498 (m-024842 kaynak notundan; bu oturumda yeniden okunmadı). DURUM: AÇIK (atlas Mayıs 1498, ay düzeyi).
+
+## Ç-BORC-BALKAN-0101-56 (m-031610, 1 Ocak 2027)
+Bosna-Hersek bağımsızlık ilanı: 3 Mart 1992 (Prejudice in the Modern World Reference Library) ile 6 Mart (ICTY metni, arama özetinde; açılmadı). DURUM: AÇIK (atlas değiştirilmedi).
