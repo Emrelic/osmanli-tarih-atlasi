@@ -4552,3 +4552,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-353 (01.01.2027, HAVVA, harita gezisi): m-026409 (Río de la Plata Valiliği): 1776-01-01, m-013928 ise 1776-08-01. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-354 (01.01.2027, HAVVA, harita gezisi): m-026100 (Yeni Granada, 1723-1739): valilik bu arada kaldırılmıştı, harita sürdürüyor; ara dönemin sahibi kim? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-355 (01.01.2027, HAVVA, harita gezisi): m-025620 (Arraial do Bom Jesus): kamera yeri Piauí'deki Bom Jesus'a eşleşiyor olabilir. Yerin konumu için dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-356 (01.01.2027, HAVVA, harita gezisi): m-025393 (Koç Bihar, 1584): Bâbür'e tabiliğin başlangıcı Naranarayan'ın ölümüne bağlanmış, daha geç olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-357 (01.01.2027, HAVVA, harita gezisi): m-025386 (Kamata, 1581): devletin sonu, atlasın 1498-1502 yıkılışı ve 1515 Koç kuruluşuyla çelişiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-358 (01.01.2027, HAVVA, harita gezisi): m-023768 (Karnata Mithila, 1324): devlet bittikten sonra Simraungarh sahipsiz kalıyor; Delhi'ye ya da yerel bir yönetime geçmiş olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-359 (01.01.2027, HAVVA, harita gezisi): Sadiya: beyanlı boşluğun gerekçesi bayat, "chutiya" artık boya listesinde. Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-360 (01.01.2027, HAVVA, harita gezisi): m-024481: başlıkta "(atıf; açılmadı)" iç notu okura görünüyor. Düzeltilmedi.
