@@ -4730,3 +4730,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-531 (01.01.2027, HAVVA, harita gezisi): m-025684 (Dashun, 1644): Pekin'in bırakılışı 2 Haziran yazılı, 4 Haziran olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-532 (01.01.2027, HAVVA, harita gezisi): m-030923 (Makao, 1974): "Karanfil Devrimi'nin ardından" denen olay 1 Ocak 1974'e yazılı, devrim ise 25 Nisan 1974'te; gün yıl temsili olsa da sıralama bozuluyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-533 (01.01.2027, HAVVA, harita gezisi): m-029626 ve m-029759 (Nanjing'de Wang Jingwei yönetimi): ikisinin de tek kaynağı Britannica, kurala göre kaynak sayılmaz. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-534 (01.01.2027, HAVVA, harita gezisi): m-025701 (Dashun, 1645): 26 Temmuz, Li Zicheng'in ölüm günü değil raporun günü (maddenin notunda yazılı); ölüm günü belirsiz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-535 (01.01.2027, HAVVA, harita gezisi): m-023838 (Japonya, 1336): Minatogawa çarpışması ile Takauji'nin Kyoto'yu alışı aynı güne (4 Temmuz) yazılmış olabilir. Dış kaynak denenmedi.
