@@ -6050,3 +6050,21 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
 - [ ] B-ISG-0101D-1: Buşehr 1856-57 İngiliz işgali haritada yok (m-039054 toprak:false). Gereken: giriş ve tahliye günü okunmuş kaynaktan; sonra yerlesimler'e isg ingiltere.
+
+
+## METIN-A-0101 — okur metni denetiminde açık kalanlar (1.01.2027)
+- [ ] B-METINA-0101-01 (teyitsiz aday): Rwengabi savaşı, Bunyoro-Buganda, 1886 (silinen m-028259): yalnız Vikipedi aktarımı (Doyle 2006 s. 58, Okoth 2006 s. 33 atfıyla). UNESCO General History of Africa VI’da arandı, bulunamadı; Doyle ve Okoth denenmedi. Okununca yeni madde yazılır.
+- [ ] B-METINA-0101-02 (bulunamadı): m-025726 (Çiti Muluba’nın Luba ülkesinden göçü, yaklaşık 1650): UNESCO General History of Africa V’te arandı, bulunamadı. A. D. Roberts, A History of the Bemba (1973) denenmedi.
+- [ ] B-METINA-0101-03 (açılamadı): m-959705, m-029703: FRUS 1942 belge 418 (state.gov arşivi kapalı). Metin yalnız kayıttaki alıntıya dayanıyor.
+- [ ] B-METINA-0101-04 (açılamadı): m-991321 (Gümüşhane): TDV «gumushane» yerel önbellekte yok, site kapalı.
+- [ ] B-METINA-0101-05 (denenmedi): m-959507, m-027234 (Jonker Afrikaner, Windhoek): yerel metinlerde geçmiyor; dayanılan kaynak okunmadı.
+- [ ] B-METINA-0101-06 (açılamadı): m-959844 (Vitória, 1551): kaynağın metnine ulaşılamadı; cümle kayıttaki alıntıya indirildi.
+- [ ] B-METINA-0101-07 (bulunamadı): m-940502: Ivanović 2019 ve Šuica 2008 yerelde yok; ağdan aranmadı.
+- [ ] B-METINA-0101-08 (açılamadı): m-946222: Romsics (epa.oszk.hu 403 verdi; site kapalı listeye girdi).
+- [ ] B-METINA-0101-09 (açılamadı): m-970303: Treccani «Montenegro» boş gövde döndü; 3 Ekim 1941 alıntısı yalnız kayıttan. Karadağ’daki Alman işgali için Tomasevich 2001, s. 138-148 de açılamadı.
+- [ ] B-METINA-0101-10 (bulunamadı): m-015354 (antlaşmanın HMS Cornwallis’te imzalanması) ve m-015703’ün bir cümlesi: yerel metinlerde karşılığı bulunamadı.
+- [ ] B-METINA-0101-11 (denenmedi): m-028522: 1898 yılını veren kaynak okunmadı.
+- [ ] B-METINA-0101-12 (denenmedi): Terneuzen (Encyclopedie van Zeeland) ve Grenoble’a İtalyan girişi (Panicacci, 2. bölüm, 12 Kasım 1942): okunmadı.
+- [ ] B-METINA-0101-13 (bulunamadı): m-946243 (Temeşvar ve Csákóvár’ın Szapolyai’ye dönüşü): Bánlaky XIII yıl vermiyor; Mayıs 1529’da Temes beyi hâlâ Bálint Török. 1529 çıkarımdır, dönüşü tarihleyen kaynak gerekir.
+- [ ] B-METINA-0101-14 (bulunamadı): m-009165 (Agadez Sultanlığı 1405): yıl yalnız Minahan 2016’ya bağlı, o da okunmadı; okunan GHA V yalnız XV. yüzyıl der. Künye başı ve dört yerin ucu 1405’te bırakıldı, yüzyıl düzeyinde.
+- [ ] B-METINA-0101-15 (bulunamadı): m-949904, m-949905 (Karadağ): Cetinje ile Podgorica’ya Alman girişinin günü ve kentlerin kurtuluş günü okunmuş kaynakta yok; Eylül 1943 ve Ocak 1945 ülke düzeyinde yazıldı.

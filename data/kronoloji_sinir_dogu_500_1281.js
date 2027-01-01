@@ -8832,14 +8832,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 5,
   "dunya": 5,
   "kapsam": "dis",
-  "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin)",
+  "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin), Mukden (Şenyang), Nanking (Nanjing), Kanton (Guangzhou), Kaşgar, Qingyang (Gansu), Pingliang, Tianshui (Qinzhou), Hanzhong, Langzhong (Baoning), Mianyang (Mianzhou), Qujing, Anshun (Puding), Zunyi (Bozhou), Kangding (Dartsedo), Kapsama 357 · Litang çevresi, Haizhou (Lianyungang), Dolon Nor (Duolun), Fushun, Kaiyuan, Tieling, Hetu Ala (Xinbin), Hailar, Kobdo (Hovd), Ölgiy, Kapsama 348 · Uvs havzası (49.8°K 93.8°D)",
   "yer_id": "Pekin (Hanbalık)",
   "etiket": ["son","siyaset","toprak-degisimi","konu-siyasi","konu-hanedan","dogu-kuyruk-1281-2000"],
-  "d": "Altı yaşındaki imparator Puyi adına çıkarılan ferman, iki yüz altmış sekiz yıllık Qing hanedanına ve Çin'deki imparatorluk düzenine son verdi. Yönetim, Yuan Shikai önderliğindeki cumhuriyete devredildi. Qing'in elindeki bütün topraklar (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kuzeyde Leshou, Kanton'un güneyinde Nantou; kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da bu topraklar arasındaydı. Batı Moğolistan'da Kobdo, Ölgiy ve Uvs havzası, Ağustos 1912'de Moğolların eline geçene kadar Cumhuriyet'e bağlı sayıldı. İli'nin güneyindeki Tekes vadisi ve Yulduz havzası ile Tibet platosunun doğusundaki Madoi (Maduo) ve Maqên (Maqin) de cumhuriyete geçen topraklar arasındaydı.", "ic_not_d":"LAB-3112 d’den taşındı: dahil 119 yerleşim)",
-  "kaynak": "Qing hanedanı fermanı, «清帝遜位詔書» (zh.wikisource.org/wiki/清帝退位詔書; açıldı, okundu): «特率皇帝將統治權公諸全國，定為共和立憲國體» — «宣統三年十二月二十五日 中華民國元年（1912年）2月12日» | BEYANLI YAKLAŞIKLIK: 1937–45 Japon işgali (Geçici Hükûmet / Kuzey Çin yönetimleri) ve 1945–49 iç savaş (Hebei’nin fiilî denetimi) hanedan/cumhuriyet düzeyinde izlenmedi; Çin Cumhuriyeti adı yazıldı. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1912, ch. 11 China, giriş notu (https://history.state.gov/historicaldocuments/frus1912/ch11) ; Qing tahttan çekilme fermanı 清帝遜位詔書 (maddenin mevcut kaynağı)",
+  "d": "İmparatoriçe dulunun Puyi adına yayımladığı ferman yönetimi bütün ulusa bıraktı ve ülkenin cumhuriyet olmasını istedi. Geçici cumhuriyet hükûmetini kurma yetkisi Yuan Shikai’ye verildi. Ferman Mançu, Moğol, Han, Müslüman ve Tibet topraklarının tek bir Çin Cumhuriyeti’nde birleşmesini öngörüyordu. Puyi iktidarı bıraktı, imparator unvanını korudu.", "ic_not_d":"LAB-3112 d’den taşındı: dahil 119 yerleşim)",
+  "kaynak": "Qing hanedanı fermanı, «清帝遜位詔書» (zh.wikisource.org/wiki/清帝退位詔書; açıldı, okundu): «特率皇帝將統治權公諸全國，定為共和立憲國體» — «宣統三年十二月二十五日 中華民國元年（1912年）2月12日» | BEYANLI YAKLAŞIKLIK: 1937–45 Japon işgali (Geçici Hükûmet / Kuzey Çin yönetimleri) ve 1945–49 iç savaş (Hebei’nin fiilî denetimi) hanedan/cumhuriyet düzeyinde izlenmedi; Çin Cumhuriyeti adı yazıldı. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1912, ch. 11 China, giriş notu (https://history.state.gov/historicaldocuments/frus1912/ch11) ; Qing tahttan çekilme fermanı 清帝遜位詔書 (maddenin mevcut kaynağı) · Qing shi gao (清史稿), juan 25 (zh.wikisource, yerel metin okundu): «即由袁世凱以全權組織臨時共和政府 … 仍合滿、蒙、漢、回、藏五族完全領土為一大中華民國» ve «皇帝但卸政權，不廢尊號»",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "Ferman gün olarak Gregoryen 1912-02-12; Leshou için ayrı devir günü yok (ülke çapında). DOGU-ASYA-0101: yeni nokta ya da düzeltilen dönem ucu için yer adları eklendi. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."
+  "ic_not": "Ferman gün olarak Gregoryen 1912-02-12; Leshou için ayrı devir günü yok (ülke çapında). DOGU-ASYA-0101: yeni nokta ya da düzeltilen dönem ucu için yer adları eklendi. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. · METIN-A-0101: yer sayımı metinden yer: alanına taşındı; gün o yerler için ülke düzeyindedir (Kobdo, Ölgiy ve Uvs Ağustos 1912'ye kadar Cumhuriyet'e yazılı)"
  },
  { "kimlik":"m-018583","toprak":true, 
   "t": "1949-10-01",
@@ -8848,23 +8848,23 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "cin-halk-cumhuriyeti",
    "cin-cumhuriyeti"
   ],
-  "b": "Çin Halk Cumhuriyeti egemenliğine geçti — Leshou",
+  "b": "Çin Halk Cumhuriyeti kuruldu, başkenti Pekin oldu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Leshou, Nantou (Xin’an), Yulduz havzası",
+  "yer": "Leshou, Nantou (Xin’an), Yulduz havzası, Pekin (Hanbalık), Tiencin (Tianjin), Mukden (Şenyang), Şanghay, Nanking (Nanjing), Xi'an (Chang'an), Lanzhou, Ürümçi (Dihua)",
   "yer_id": "Leshou (Xianxian)",
   "etiket": [
    "toprak-degisimi",
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Çin Cumhuriyeti iken Çin Halk Cumhuriyeti oldu. Bu ilânla Pekin, Tiencin, Mukden, Şanghay, Nanking, Xi'an, Lanzhou ve Ürümçi dahil KKP denetimindeki Çin, Çin Halk Cumhuriyeti'ne geçti. Hong Kong sınırındaki Nantou da aynı zincirde yer alır.", "ic_not_d":"LAB-3112 d’den taşındı: önceki metin: «83 yerleşim (KKP denetimindeki Çin)»",
+  "d": "Merkezî Halk Hükûmeti 1 Ekim 1949 tarihli bildirisiyle Çin Halk Cumhuriyeti’nin kurulduğunu ve başkentin Pekin olduğunu duyurdu.", "ic_not_d":"LAB-3112 d’den taşındı: önceki metin: «83 yerleşim (KKP denetimindeki Çin)»",
   "kaynak": "«中華人民共和國中央人民政府公告» (zh.wikisource.org/wiki/中華人民共和國中央人民政府公告; açıldı, okundu): «一九四九年十月一日 … 宣告中華人民共和國的成立，並決定北京爲中華人民共和國的首都。» | BEYANLI YAKLAŞIKLIK: Hebei’nin fiilî KKP denetimi 1947–Ocak 1949 (Pekin); Hejian/Leshou için yer-özgü tarih açılan kaynaklarda yok, ilan günü işaret. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1949, Vol. VIII (The Far East: China), d619, Clubb'dan Dışişlerine, Peiping 1 Ekim 1949 (https://history.state.gov/historicaldocuments/frus1949v08/d619) ; FRUS 1949 Vol. VIII, bölüm VIII başlığı (7 Ekim–31 Aralık 1949) (https://history.state.gov/historicaldocuments/frus1949v08/ch8)",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "İlan günü 1949-10-01; Leshou’nun fiilî denetimi daha önce (Hebei, 1948–49) — yer-özgü tarih bulunamadı."
+  "ic_not": "İlan günü 1949-10-01; Leshou’nun fiilî denetimi daha önce (Hebei, 1948–49) — yer-özgü tarih bulunamadı. · METIN-A-0101: yer sayımı metinden yer: alanına taşındı; gün o yerler için ülke düzeyindedir (ilan günü)"
  },
  { "kimlik":"m-003010","toprak":true, 
   "t": "0842-01-01",
