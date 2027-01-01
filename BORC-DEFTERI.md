@@ -4901,3 +4901,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-702 (01.01.2027, HAVVA, harita gezisi): m-947013 (Sayram, 1517): veride şehir Kazaklardan Buhara'ya geçiyor, madde yalnız akın anlatıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-703 (01.01.2027, HAVVA, harita gezisi): m-027811 (San Luis de la Paz, 1864-1867): komşuları Meksika İmparatorluğu'na geçerken bu şehir geçmiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-704 (01.01.2027, HAVVA, harita gezisi): m-010795 (Merv, 1525) ve m-010860 (Herat, 1529): maddeler Ubeydullah Han'ın aldığını söylüyor, veride iki şehir de Safevî; kaç yıl elde tutulduğu kaynakla bulunmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-705 (01.01.2027, HAVVA, harita gezisi): m-013553 (Buhara ve Hîve, 1740): Nâdir Şah'tan sonra iki hanlık tâbi mi oldu, doğrudan mı yönetildi; veride Hîve Afşar, Buhara değişmiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-706 (01.01.2027, HAVVA, harita gezisi): m-945024 (Merv, 1820-1824): şehrin Hîve ile Buhara arasında el değiştirmesi veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-707 (01.01.2027, HAVVA, harita gezisi): m-026480 ve m-014045 (Merv, 1785): veride şehir aynı gün Buhara'ya geçiyor, maddeler Merv'i anmıyor; alınış yılı kaynakla bulunmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-708 (01.01.2027, HAVVA, harita gezisi): m-027149 (Brezilya, 1822): Dom Pedro'nun imparator oluşu yalnız Britannica'ya dayanıyor; akademik teyit gerekiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-709 (01.01.2027, HAVVA, harita gezisi): m-027952 ve m-027954 (Paraguay, 1870): toprağın Brezilya'ya katılışı yalnız Britannica'ya dayanıyor ve 1872 antlaşmasından önceye yazılmış. Dış kaynak denenmedi.
