@@ -62,3 +62,7 @@ D-10	KRONOLOJI_FRANSA:1659-11-07:0	1659-11-07	kamera	Pireneler Antlaşması madd
 D-10	KRONOLOJI_FRANSA:1763-02-10:0	1763-02-10	kamera	Yeni Fransa'nın kaybı maddesi; kamera Paris'te, Kanada karede yok.
 D-10	KRONOLOJI_FRANSA:1783-09-03:0	1783-09-03	kamera	Amerikan bağımsızlığının tanınması maddesi; kamera Paris'te, Amerika karede yok.
 D-10	KRONOLOJI_FRANSA:1809-05-17:0	1809-05-17	kamera	Papalık topraklarının Fransa'ya ilhakı maddesi; kamera Viyana çevresine gidiyor, Roma karede yok.
+D-11	KRONOLOJI_GURCISTAN:1479-01-01:0	1479-01-01	kesin	Acaristan/Batum'un 1479'da Osmanlı fethi maddesi; haritada Batum Gürcistan boyalı kalıyor (veride Osmanlı dönemi 1564-12-11'de başlıyor, Hulo 1574; 1479 için değişim yok).
+D-11	KRONOLOJI_GURCISTAN:1635-01-01:0	1635-01-01	kuşku	Ahıska'nın Safevîlerden geri alınması (1635) maddesi; veride Ahıska 1578'den 1829'a kesintisiz Osmanlı, öncesinde Safevî dönemi yok, haritada değişim görünmez.
+D-12	KRONOLOJI_GURCISTAN:1804-05-07:0	1804-05-07	kuşku	İmereti ve Guriya'nın Rusya ile birleşmesi (1804) maddesi; o gün yalnız Osmanlı tâbiliği kalkıyor, İmereti 1810-03-04'e dek ayrı boyalı, Rusya ya da himaye görünmüyor.
+D-12	KRONOLOJI_HABSBURG:1740-12-16:0	1740-12-16	kuşku	Prusya'nın Silezya'yı işgali (1740-12-16) maddesi; Breslau 1742-06-11'e dek Avusturya boyalı ve veride Prusya işgali (isg) yok, işgal hiç görünmüyor.
