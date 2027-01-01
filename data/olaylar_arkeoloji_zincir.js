@@ -50,20 +50,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Dura-Europos"
   ]
  },
- { kimlik:"m-000908", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Bergama, Pergamon noktalarında sahiplik Bergama (Attalos) Krallığı'dan Roma Cumhuriyeti'ya geçer.» · «Kaynak geçiş bilgisi: Strabon 13.4.2: 'The Romans proclaimed the country a province, calling it Asia'.»","toprak":true,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-0132-01-01",
-  "k": "diger",
-  "b": "Bergama, Pergamon: Bergama (Attalos) Krallığı → Roma Cumhuriyeti",
-  "gun": "MÖ 133",
-  "yer": "Bergama / Pergamon",
-  "d": "Bergama, Pergamon: Bergama (Attalos) Krallığı dönemi sona erdi, Roma Cumhuriyeti dönemi başladı.",
-  "kaynak": "Strabon 13.4.2: 'The Romans proclaimed the country a province, calling it Asia'.",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Bergama"
-  ]
- },
+ { kimlik:"m-000908", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Bergama, Pergamon noktalarında sahiplik Bergama (Attalos) Krallığı'dan Roma Cumhuriyeti'ya geçer.» · «Kaynak geçiş bilgisi: Strabon 13.4.2: 'The Romans proclaimed the country a province, calling it Asia'.»", toprak:true, onem:4, dunya:3, bolge_onem:4, puan_s:"v2", kapsam:"dis", bolge:1, t:"-0132-01-01", k:"diger", b:"III. Attalos krallığını Roma'ya vasiyet etti: Bergama Roma Cumhuriyeti'ne geçti", gun:"MÖ 133", yer:"Bergama / Pergamon", d:"III. Attalos, Bergama (Pergamon) Krallığı'nı Roma'ya vasiyet etti. MÖ 133'te Bergama (Attalos) Krallığı dönemi sona erdi, Roma Cumhuriyeti dönemi başladı.", kaynak:"Strabon 13.4.2: 'The Romans proclaimed the country a province, calling it Asia'. · EBSCO 'Pergamum transferred to Rome' · MÖ 133 = -0132", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Bergama"], taraflar:["osmanli", "roma-cumhuriyeti", "bergama"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Bergama, Pergamon: Bergama (Attalos) Krallığı dönemi sona erdi, Roma Cumhuriyeti dönemi başladı.» ‖ önceki başlık: «Bergama, Pergamon: Bergama (Attalos) Krallığı → Roma Cumhuriyeti» ‖ «III. Attalos krallığı Roma'ya vasiyet eder (MÖ 133).» (m-019767, devletler.js, -0132-01-01) kaynak sayılmayan atıf: Britannica 'Attalus III Philometor Euergetes' (britannica.com/print/article/42099)" },
  { kimlik:"m-000904", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Babil, Seleukeia (Dicle üzerinde), Uruk noktalarında sahiplik Selevkos İmparatorluğu'dan Part (Arsakid) İmparatorluğu'ya geçer.» · «Kaynak geçiş bilgisi: Mithradates I Temmuz 141'de Seleukeia'yı, Ekim 141'de Uruk'a ulaşır | Kaynak: Lendering, J., Livius.org: Mithradates I (Bagayasha sayfasi); dipnot: van der Spek 1997/8: 171 | https://livius.org/articles/person/bagayasha | «In July 141, he captured Seleucia and in October he reached Uruk in southern Babylonia.»»", toprak:true, onem:4, dunya:4, bolge_onem:4, puan_s:"v2", kapsam:"dis", bolge:1, t:"-0140-01-01", k:"diger", b:"I. Mithradates Seleukeia, Babil ve Uruk'u aldı: Selevkos İmparatorluğu'ndan Part (Arsakid) İmparatorluğu'na geçti", gun:"MÖ 141", yer:"Babil / Seleukeia (Dicle üzerinde) / Uruk / Ktesiphon · Selevkeia", d:"I. Mithradates Temmuz MÖ 141'de Selevkos başkenti Seleukeia'yı (Dicle üzerinde) aldı; Ekim'de güney Babilonia'daki Uruk'a ulaştı, Babil de Part (Arsakid) idaresine geçti. Böylece Selevkos'un Mezopotamya başkenti Part elindeydi; karşısındaki Ktesifon ileride Part-Sâsânî başkenti olacaktı.", kaynak:"Mithradates I Temmuz 141'de Seleukeia'yı, Ekim 141'de Uruk'a ulaşır | Kaynak: Lendering, J., Livius.org: Mithradates I (Bagayasha sayfasi); dipnot: van der Spek 1997/8: 171 | https://livius.org/articles/person/bagayasha | «In July 141, he captured Seleucia and in October he reached Uruk in southern Babylonia.» · Livius.org, 'Arsaces VI Mithradates I the Great' ve 'Parthian Empire': \"In July 141 Mithradates captured the Seleucid capital\"; Livius 'Demetrius II Nicator': \"July 141: Mithradates conquers Seleucia\"", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Babil", "Seleukeia", "Uruk (Warka)", "Ktesiphon"], taraflar:["osmanli", "selevkos", "part"], etiket:["askeri", "toprak", "part"], yer_id:"Selevkeia", ic_not_ikiz:"İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Babil, Seleukeia (Dicle üzerinde), Uruk: Selevkos İmparatorluğu dönemi sona erdi, Part (Arsakid) İmparatorluğu dönemi başladı.» ‖ önceki başlık: «Babil, Seleukeia (Dicle üzerinde), Uruk: Selevkos İmparatorluğu → Part (Arsakid) İmparatorluğu» ‖ «Mithradates I Seleukeia'yı (Dicle) ele geçirdi, Ekim'de Uruk'a ulaştı» (m-038159, kronoloji_iran_a2.js, -0140-01-01) metni: «Temmuz MÖ 141'de Mithradates, Selevkos başkenti Seleukeia'yı (Dicle kıyısında) aldı; Ekim'de güney Babilonia'daki Uruk'a ulaştı. Böylece Selevkos'un Mezopotamya başkenti Part elindeydi; karşısında Ktesifon ileride Part-Sâsânî başkenti olacaktı.» notu: DÜZELTME (EMRELİC, 9 Aralık 2026): ajan ay düzeyinde bilinen tarihi ayın 1'ine koymuştu (-0140-07-01); CLAUDE.md gereği gün yoksa YYYY-01-01 yazılır, bu yüzden t -0140-01-01 yapıldı (ay: 07 teyitli, gün yok). Yalnız AY teyitli (Temmuz); ayın 1'i konuldu. Uruk Ekim'de." },
  { kimlik:"m-000895", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ekbatana, Hemedan noktalarında sahiplik Selevkos İmparatorluğu'dan Part (Arsakid) İmparatorluğu'ya geçer.» · «Kaynak geçiş bilgisi: Mithradates I Medya'yı fetheder (148; Justinus 41.6.7 aktarımı) | Kaynak: Lendering, J., Livius.org: Mithradates I (Bagayasha sayfasi); dipnot: van der Spek 1997/8: 171 | https://livius.org/articles/person/bagayasha | «Mithradates conquered Media in 148 BCE and appointed Bacasis as governor»»","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0147-01-01",
@@ -816,34 +803,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Veii"
   ]
  },
- { kimlik:"m-000534", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye yahuda — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-0585-01-01",
-  "k": "diger",
-  "b": "Kudüs: Yahuda Krallığı dönemi sona erer",
-  "gun": "MÖ 586",
-  "yer": "Kudüs",
-  "d": "Kudüs: Yahuda Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («yahuda»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Kudüs"
-  ]
- },
- { kimlik:"m-000532", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye urartu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-0589-01-01",
-  "k": "diger",
-  "b": "Eski Van (Tuşpa), Tuşpa (Van Kalesi): Urartu Krallığı dönemi sona erer",
-  "gun": "MÖ 590",
-  "yer": "Eski Van (Tuşpa) / Tuşpa (Van Kalesi)",
-  "d": "Eski Van (Tuşpa), Tuşpa (Van Kalesi): Urartu Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («urartu»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Eski Van (Tuşpa)"
-  ]
- },
+ { kimlik:"m-000532", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye urartu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:true, onem:4, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"-0589-01-01", k:"diger", b:"Med fethi Urartu Krallığı'na son verdi: Eski Van (Tuşpa), Tuşpa (Van Kalesi)", gun:"MÖ 590", yer:"Eski Van (Tuşpa) / Tuşpa (Van Kalesi)", d:"Medlerin fethiyle Urartu'nun bağımsızlığı sona erdi (yaklaşık MÖ 590). Eski Van (Tuşpa) ve Van Kalesi için Urartu Krallığı dönemi bu tarihle kapanır.", kaynak:"Atlasın devlet kaydı («urartu»); maddeye özel kaynak yazılmadı · Zimansky 1985", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Eski Van (Tuşpa)"], taraflar:["osmanli", "urartu"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Eski Van (Tuşpa), Tuşpa (Van Kalesi): Urartu Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.» ‖ önceki başlık: «Eski Van (Tuşpa), Tuşpa (Van Kalesi): Urartu Krallığı dönemi sona erer» ‖ «Med fethiyle Urartu'nun bağımsızlığı sona erer (c. MÖ 590).» (m-019351, devletler.js, -0589-01-01) kaynak sayılmayan atıf: worldhistory.org/Urartu" },
  { kimlik:"m-000522", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye massalia — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:3, dunya:2, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0599-01-01",
   "k": "diger",

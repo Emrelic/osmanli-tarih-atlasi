@@ -1412,7 +1412,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "I. Erdeşîr kimdir?",
   "olay": [
    "0224-04-28|Hürmüzgân Savaşı: Erdeşîr Part hükümdarı V. Erdevân'ı yendi — Isfahan Sâsânî çekirdeğine girdi",
-   "0226-01-01|Erdeşîr Medâin'de şâhânşâh olarak taç giydi; Sâsânî İmparatorluğu kuruldu"
+   "0226-01-01|Erdeşîr I İran'ın mutlak hükümdarı olarak taç giydi, Ktesifon alındı"
   ],
   "kisa": "Fars eyaletinden çıkıp Part hâkimiyetini yıkan Sâsânî devletinin kurucusu.",
   "metin": "Erdeşîr, Fars'taki İstahr şehrinde dinî ve siyasî bakımdan güçlenen Sâsân ailesindendir; ailenin başında önce Sâsân, sonra Bâbek vardı ve ikisi de Part devletine bağlıydı. Devletleşme süreci Erdeşîr'in önderliğinde hız kazandı. Parta bağlı krallıkları birer birer etkisizleştirdikten sonra 224'te Hürmüzgân Muharebesi'nde Part şahı Ardavan'ı yendi; pek çok kaynak Sâsânî devletinin resmen bu zaferle kurulduğunu kaydeder. Toğay'a göre Part soyundan güçlü grupların direnişi sonrasında da sürdü; Ermenistan'ın onun döneminde Sâsânî denetimine girip girmediği ise tartışmalıdır.",
@@ -1427,7 +1427,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "I. Erdeşîr nasıl hatırlandı?",
   "olay": [
    "0224-04-28|Hürmüzgân Savaşı: Erdeşîr Part hükümdarı V. Erdevân'ı yendi — Isfahan Sâsânî çekirdeğine girdi",
-   "0226-01-01|Erdeşîr Medâin'de şâhânşâh olarak taç giydi; Sâsânî İmparatorluğu kuruldu"
+   "0226-01-01|Erdeşîr I İran'ın mutlak hükümdarı olarak taç giydi, Ktesifon alındı"
   ],
   "kisa": "Parlak bir şah; ama Part rekabetini sona erdiremeyen kurucu.",
   "metin": "Toğay'a göre Erdeşîr Sâsânî tarihinde parlak bir şah olarak görülür. Seleflerinin kazanımlarına dayanıp Part devletini ortadan kaldırmış, sonradan bu siyasî yapıyı Zerdüşt diniyle birleştirerek devleti içte ve dışta etkili kılmıştır. Kurduğu devlet dört yüz yıldan fazla yaşadı. Yazar öte yandan zaferin eksik yanını da vurgular: beş asırlık Part nüfuzu kolay kırılmadı ve Sâsânî-Part rekabeti devletin son dönemine kadar sürdü; Part soyundan Behram Çubin'in isyanını da bu rekabete bağlar.",

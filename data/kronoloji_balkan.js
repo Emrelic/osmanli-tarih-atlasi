@@ -342,7 +342,6 @@ window.KRONOLOJI_BALKAN = [
   kaynak:"Jean W. Sedlar, East Central Europe in the Middle Ages 1000-1500 (1994) archive.org/details/eastcentraleurop0003sedl: 'the monk Evtimii in 1375 became the last patriarch of the medieval Bulgarian church'; Cambridge History of Christianity vol. 5 (2014): 'appointment as Bulgarian patriarch in 1375' — okunan: 1375 (yıl) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 
-{ taraflar:["bulgar-carligi", "osmanli"], kimlik:"m-008963", toprak:true, t:"1393-06-17", b:"Tırnova'nın düşüşü — Bulgar Krallığı'na son verildi", tur:"toprak-kayip", ic_not_t:"eski gün 1393-07-17 TDV'de yok; TDV «Tırnova (Bulgaristan)» ve «Bayezid I» (ham metin 14 Ekim 2026 okundu) 17 Haziran 1393 der — 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014), yerleşim uçlarıyla birlikte kaydırıldı.", onem:5, dunya:4, kapsam:"dis", etiket:["askeri", "toprak-kayip", "konu-askeri"], yer_id:"Tırnova", d:"Yıldırım Bayezid'in kuşatmasıyla başkent Tırnova düştü ve İvan Şişman'ın çarlığı fiilen sona erdi; Vidin'de İvan Sratsimir'in yönetimindeki ikinci parça üç yıl daha direnecektir. TDV maddesi olayı doğrudan 'Bulgar Krallığı'na son verildi' diye özetliyor.", ic_not_d:"Tarih yerlesimler.js ve devletler.js'teki Tırnova kayıtlarıyla birebir eşleşiyor.", kaynak:"TDV İslâm Ansiklopedisi, «Tırnova (Bulgaristan)» https://islamansiklopedisi.org.tr/tirnova--bulgaristan — «şehri tekrar zaptetti (17 Haziran 1393)» ; TDV `bulgaristan`: 1393'te Tırnova düştü, Bulgar Krallığı'na son verildi.", odak_yer:["Tırnova"], ic_not_ikiz:"İKİZ-0101: aynı olayı anlatan maddeler birleştirildi. «Tırnova düştü» (m-024225, devletler.js, 1393-06-17) notu: eski gün 1393-07-17; 14 Ekim 2026 Emre kararıyla TDV gününe çekildi (TEYIT-KARAR-1014)" },
 
 
 
@@ -353,11 +352,6 @@ window.KRONOLOJI_BALKAN = [
 // Bulgar halkının önemli olayları d: metninde bu açıklamayla yazıldı.
 // ═══════════════════════════════════════════════════════════════════
 
-{ taraflar: ["osmanli", "macaristan"], kimlik:"m-009619","toprak":false,  t:"1444-11-10", b:"Varna Savaşı — Haçlı ordusu Bulgaristan topraklarında bozguna uğradı", tur:"savas",
-  onem:2, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
-  yer_id:"Varna",
-  d:"II. Murad, Macar-Leh Kralı Ulászló/Władysław önderliğindeki Haçlı ordusunu Varna önlerinde imha etti; kral savaş meydanında öldürüldü. Bu tarihte Bulgaristan'ın kendi devleti yoktur — savaş, Osmanlı'nın Balkanlar'daki Bulgar topraklarını içeren hâkimiyetinin kalıcılığını garanti etti. TDV maddesi bunu doğrudan 'Osmanlıların Bulgaristan'daki geleceğini garanti altına aldı' diye özetliyor.",
-  kaynak:"TDV `varna`: Osmanlı zaferinin 'Osmanlıların Bulgaristan'daki geleceğini garanti altına aldığı' belirtiliyor." },
 
 
 
@@ -374,11 +368,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Süleyman Paşa komutasındaki Osmanlı kuvvetleri Balkan sıradağlarının stratejik Şıpka Geçidi'ni geri almak için beş gün süren yoğun saldırılar düzenledi; geçidi savunan Rus birlikleri ve Bulgar gönüllü milisleri direnişi sürdürdü ve geçit elde tutuldu. 'Şıpka Destanı' modern Bulgar millî hafızasında Osmanlı'dan kurtuluşun simge sahnelerinden biridir.",
   kaynak:"TDV İslâm Ansiklopedisi 'Doksanüç Harbi' (islamansiklopedisi.org.tr/doksanuc-harbi) — okunan: 21 Ağustos 1877 (Osmanlı taarruzu Şıpka'yı geri almak için başladı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ taraflar: ["osmanli", "rusya"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `plevne`: 'Temmuz ve Aralık 1877 ayları arasında cereyan eden meşhur kuşatma' — TDV tam gün vermiyor, teslim tarihi akademik kaynaktan (Crampton, 2005) ve yerlesimler.js kaydından doğrulandı. | KAYNAKNOT2: kaynak alanından çıkan: ve ndan doğrulandı", kimlik:"m-016136","toprak":true,  t:"1877-12-10", b:"Plevne'nin düşüşü — Gazi Osman Paşa teslim oldu", tur:"toprak-kayip",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"],
-  yer_id:"Plevne",
-  d:"Osman Paşa'nın beş ay boyunca üç büyük Rus taarruzunu (20-21 Temmuz, 30 Temmuz, 11-12 Eylül 1877) püskürttüğü Plevne savunması, kuşatma altında erzağın tükenmesiyle sona erdi ve Osman Paşa teslim oldu; savunma, savaşın en uzun ve en çok kayıp verilen cephesiydi ve Rus ilerleyişini beş ay geciktirdi.", ic_not_d:"Tarih yerlesimler.js'teki Plevne kaydıyla (d: bulgaristan başlar 1877-12-10) birebir eşleşiyor.",
-  kaynak:"TDV `plevne`: 'Temmuz ve Aralık 1877 ayları arasında cereyan eden meşhur kuşatma' — TDV tam gün vermiyor, teslim tarihi akademik kaynaktan (Crampton, 2005) alındı." },
 
 
 // ═══════════════════════════════════════════════════════════════════
@@ -448,11 +437,6 @@ window.KRONOLOJI_BALKAN = [
   kaynak:"J. A. R. Marriott, A History of Europe from 1815 to 1939 (1931/1948), archive.org/details/in.ernet.dli.2015.260308 ve bwb_KV-423-211 (FTS parçası): 'Serbo-Bulgarian Alliance (March 13, 1912)'; Marriott, Europe and Beyond: 'Serbo-Bulgarian Alliance, 13th March, 1912' — okunan: 1912-03-13" },
 
 
-{ kimlik:"m-016862", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yerlesimler.js Kırklareli kaydı (1912-10-24) + akademik (Crampton, A Concise History of Bulgaria, 2005) — TDV müstakil ayrıntı vermiyor.","toprak":false,  taraflar:["bulgaristan-kralligi"], t:"1912-10-24", b:"Kırkkilise (Kırklareli) Savaşı — Bulgar ordusunun büyük zaferi", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],
-  yer_id:"Kırklareli",
-  d:"Bulgar I. ve III. orduları, Doğu Trakya'da Osmanlı kuvvetlerini Kırkkilise'de ağır bir yenilgiye uğrattı ve şehri ele geçirdi; bu zafer Bulgar ordusunun Çatalca hattına kadar ilerlemesinin önünü açtı.", ic_not_d:"Tarih yerlesimler.js'teki Kırklareli kaydıyla (s: bulgaristan başlar 1912-10-24) birebir eşleşiyor.",
-  kaynak:"akademik (Crampton, A Concise History of Bulgaria, 2005) — TDV müstakil ayrıntı vermiyor." },
 
 
 
@@ -706,10 +690,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Gazeteci Alexandros Pallis'in İncil'i halk diline (dimotiki) çevirip tefrika etmesi, 'kutsal metnin bayağılaştırıldığı' iddiasıyla büyük bir toplumsal öfkeye yol açtı. 'Kara Perşembe' olarak anılan gösterilerde sekiz kişi öldü; olay, Yunanistan'ın on yıllarca süren 'dil sorununun' (katharevousa/dimotiki) en şiddetli sahnesi oldu.",
   kaynak:"'The History of Greece' (2012, archive.org/details/historyofgreece0000thom): 'Evangelika (gospel) riots broke out in November 1901 after the poet Alexandros Pallis ...'; Strolling Through Athens (2004): 'first (Evangeliaka), in November 1901' — okunan: 1901-11 (ay) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-016745", "ic_not": "GÜN 1908-10-06 → 1908-10-07: TDV gün vermez, 6 Ekim'in dayanağı yoktu; m-028762 ile aynı olay. Yer Kandiye → Hanya · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":true,  taraflar:["yunanistan"], t:"1908-10-07", b:"Girit'in Yunanistan'a katıldığı (enosis) ilan edildi", tur:"siyaset",
-  onem:5, dunya:3, kapsam:"dis", etiket:["siyaset","toprak-kazanc","konu-askeri","konu-siyasi"], yer_id:"Hanya",
-  d:"Bulgaristan'ın bağımsızlık ilanı ve Bosna-Hersek'in ilhakıyla aynı haftada, 7 Ekim 1908'de Hanya'da adanın Yunanistan'a katıldığı ilan edildi; Girit Meclisi kararı 12 Ekim'de onayladı. Osmanlı topraklarında protestolar yapıldı. Ada hukuken 30 Mayıs 1913'e dek Osmanlı'ya bağlı kaldı.",
-  kaynak:"TDV `girit`: 'Girit Millî Meclisi, Bosna-Hersek'in Avusturya-Macaristan tarafından ilhakı ve Bulgaristan'ın istiklâlini ilân etmesi üzerine adanın Yunanistan Krallığı'na katılmasını resmen ilân edince buna karşı Osmanlı topraklarının her tarafından protestolar yağdırıldı.' · gün: C. Kerofilas, Eleftherios Venizelos (1915), s. 47-48 ve I. Foukaraki, Yunan Açık Üniversitesi tezi (2022), s. 50 (okundu)" },
+{ kimlik:"m-016745", ic_not:"GÜN 1908-10-06 → 1908-10-07: TDV gün vermez, 6 Ekim'in dayanağı yoktu; m-028762 ile aynı olay. Yer Kandiye → Hanya · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", toprak:true, taraflar:["yunanistan", "girit-devleti"], t:"1908-10-07", b:"Girit'in Yunanistan'a katıldığı (enosis) ilan edildi", tur:"siyaset", onem:5, dunya:3, kapsam:"dis", etiket:["siyaset", "toprak-kazanc", "konu-askeri", "konu-siyasi"], yer_id:"Hanya", d:"Bulgaristan'ın bağımsızlık ilanı ve Bosna-Hersek'in ilhakıyla aynı haftada, 7 Ekim 1908'de Hanya'da adanın Yunanistan'a katıldığı ilan edildi; Girit Meclisi kararı 12 Ekim'de onayladı. Osmanlı topraklarında protestolar yapıldı. Ada hukuken 30 Mayıs 1913'e dek Osmanlı'ya bağlı kaldı.", kaynak:"TDV `girit`: 'Girit Millî Meclisi, Bosna-Hersek'in Avusturya-Macaristan tarafından ilhakı ve Bulgaristan'ın istiklâlini ilân etmesi üzerine adanın Yunanistan Krallığı'na katılmasını resmen ilân edince buna karşı Osmanlı topraklarının her tarafından protestolar yağdırıldı.' · gün: C. Kerofilas, Eleftherios Venizelos (1915), s. 47-48 ve I. Foukaraki, Yunan Açık Üniversitesi tezi (2022), s. 50 (okundu) · C. Kerofilas, Eleftherios Venizelos, Londra 1915, s. 47-48 (archive.org): birlik 7 Ekim 1908'de Hanya'da ilan edildi, 12 Ekim'de Girit Meclisi kararı onayladı; I. Foukaraki, yüksek lisans tezi, Yunan Açık Üniversitesi 2022, s. 50: ilan 24 Eylül 1908 (eski takvim) · https://apothesis.eap.gr/archive/download/90d11792-041f-4971-9f19-3beaaa66135c.pdf · https://dn760108.eu.archive.org/0/items/eleftheriosveniz00kairrich/eleftheriosveniz00kairrich.pdf · «on October 12 the Assembly ratified the decision of the Cretan people» (okundu)", odak_yer:["Hanya"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Hanya'da Yunanistan'la birleşme ilan edildi; ada hukuken Osmanlı'ya bağlı kaldı» (m-028762, devletler.js, 1908-10-07) notu: GÜN 1908-10-12 → 1908-10-07 (hakemli karar): Kerofilas s. 47-48 ve Foukaraki s. 50 (24 Eylül eski takvim). 12 Ekim Girit Meclisi'nin onayıdır. Sahiplik değişmedi: egemenlik 30 Mayıs 1913'e dek Osmanlı'da. · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür." },
 
 { kimlik:"m-016766","toprak":false,  taraflar:["yunanistan"], t:"1909-08-28", b:"Gudi (Goudi) Darbesi", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","darbe","darbe-askeri","konu-siyasi","konu-darbe"], yer_id:"Atina",

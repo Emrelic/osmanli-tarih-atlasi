@@ -241,11 +241,6 @@ window.KRONOLOJI_GURCISTAN = [
 
 
 // === E) İMERETİ'NİN AYRI YAZGISI (1804-1810) =================================
-{ kimlik:"m-014463","toprak":true,  t:"1804-05-07", b:"İmereti ve Guriya'nın Rusya ile birleşmesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  yer_id:"Kutaisi",
-  d:"Kartli-Kaheti'nin tam ilhakından üç yıl sonra İmereti ve Guriya da Rusya ile bir himaye/birleşme anlaşması imzaladı; İmereti Kralı II. Solomon 7 Mayıs 1804'te Elaznauri Antlaşması ile Rus himayesini kabul etti; krallık 1810'daki ilhaka kadar sürdü.", ic_not_d:"(bkz. devletler.js imereti künyesi notu) · TDV gurcistan İmereti ve Guriya için yalnız 1804 der; 7 Mayıs günü yalnız İmereti'nindir (Elaznauri), Guriya'nın günü bu kaynaklarda geçmiyor.", ic_not_takvim:"Jülyen 25 Nisan 1804 sayıldı = Gregoryen 7 Mayıs 1804 (makaleler takvimi belirtmiyor; Rus eski takvimi kabulü, BEYANLI)",
-  kaynak:"gurcistan (TDV, madde: gurcistan — 'İmeretiya ve Guriya [1804]') · İmereti'nin günü: H. Ertürk, «1806-1812 Osmanlı-Rus Savaşı Sırasında İmereti Krallığı'nın Siyasi Durumu», Dünya İnsan Bilimleri Dergisi 2025/2, s.270 (Tsurtsumia 2018: 75 atfıyla), https://dergipark.org.tr/tr/download/article-file/4890805 · N. Gümüş, «Son Gürcü Kralı II. Solomon'un Ruslara Karşı Mücadelesi ve Osmanlı Devleti ile İlişkileri», SÜİFD 22 (2006), s.106, https://dergipark.org.tr/tr/download/article-file/184344" },
 
 { kimlik:"m-014615","toprak":true,  t:"1810-03-04", b:"İmereti Krallığı'nın kesin ilhakı — Kral II. Solomon tahttan indirildi", tur:"son", onem:5, dunya:3, kapsam:"dis",
   etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi","konu-darbe"],
@@ -262,11 +257,6 @@ window.KRONOLOJI_GURCISTAN = [
 
 
 // === G) BAĞIMSIZLIK VE SOVYET İŞGALİ (1918-1921) ==============================
-{ kimlik:"m-017315","toprak":true,  t:"1918-05-26", b:"Gürcistan Demokratik Cumhuriyeti'nin bağımsızlığını ilan etmesi", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
-  etiket:["siyaset","kurulus","konu-siyasi"],
-  yer_id:"Tiflis",
-  d:"Rusya İmparatorluğu'nun dağılmasıyla Transkafkasya Sejmi'nden ayrılan Gürcistan, 26 Mayıs 1918'de bağımsızlığını ilan etti; 117 yıllık doğrudan Rus idaresinin ardından ilk bağımsız Gürcü devletidir.",
-  kaynak:"gurcistan (TDV, madde: gurcistan)", ic_not_kaynak:"bkz. devletler.js gurcistan-demokratik-cumhuriyeti künyesi" },
 
 { kimlik:"m-017625","toprak":true,  t:"1921-02-25", b:"Sovyet Rusya ordularının Tiflis'i işgali", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isgal","konu-askeri"],

@@ -344,11 +344,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Ulászló'nun ölümüyle henüz çocuk yaştaki oğlu Lajos kral oldu; naiplik döneminde soylu hizipleri arasındaki çekişme devlet hazinesini ve savunma kapasitesini iyice zayıflattı — ülke on yıl sonra Mohaç'a bu çöküş içinde girecekti.",
   kaynak:"akademik: Engel (2001), s. 358-360" },
 
-{ kimlik:"m-010739","toprak":true,  t:"1521-08-29", devlet:"macaristan", b:"Nándorfehérvár'ın (Belgrad) Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Belgrad",
-  d:"Kanuni Sultan Süleyman'ın kişisel komutasındaki ordu, 1456'da Hunyadi'nin savunduğu Belgrad'ı altmış beş yıl sonra ele geçirdi; Macaristan'ın güney sınırındaki en güçlü kalesinin kaybı, Budin'e giden yolu açtı ve beş yıl sonraki Mohaç faciasının zeminini hazırladı.",
-  kaynak:"TDV `kanuni-sultan-suleyman`: 1521'de Belgrad'ın fethedildiği, bunun Macaristan seferlerinin önünü açtığı anlatılır" },
 
 
 // ══════════════════════════════════════════════════════════════════
@@ -648,11 +643,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Çar I. Nikolay'ın gönderdiği 200.000 kişilik Rus ordusunun da katılımıyla Macar direnişi çöktü; General Görgei Artúr ordusunu Rus kuvvetlerine (Habsburg'a değil) teslim etti. On bir ay süren bağımsızlık savaşı böyle son buldu ve ülkeyi on yıl sürecek bir neo-mutlakiyet dönemine soktu.",
   kaynak:"akademik: Kontler (2002), s. 231-232", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:3 (BİREBİR aynı)", yer_kon:[46.2667,21.6667] },
 
-{ kimlik:"m-015492","toprak":false,  t:"1849-10-06", devlet:"macaristan-habsburg", b:"Aradi Vértanúk — on üç Macar generalinin idamı", tur:"olum", onem:5, dunya:2, kapsam:"ic",
-  etiket:["darbe","olum","isyan","konu-kisiler","konu-isyan","konu-darbe"],
-  yer_id:"",
-  d:"Bağımsızlık savaşının on üç generali Arad'da idam edildi; aynı gün Peşte'de Başbakan Batthyány Lajos da kurşuna dizildi. Bu infazlar Macar millî hafızasında en derin travmalardan biri olarak kaldı ve tarih boyunca 6 Ekim yas günü olarak anılmaya devam etti.",
-  kaynak:"akademik: Kontler (2002), s. 232", yer_kon:[46.1866,21.3123] },
 
 // ══════════════════════════════════════════════════════════════════
 // XI. NEO-MUTLAKİYET VE AUSGLEICH (1849-1867)

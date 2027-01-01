@@ -94,12 +94,6 @@ window.KRONOLOJI_IRAN_A1 = [
   kaynak:"Livius.org, \"Gaugamela (331 BCE)\": \"On 20 September, immediately after sunset, Darius' soldiers watched the moon turn blood red and then go dark.\" (https://www.livius.org/articles/battle/gaugamela-331-bce/ — okundu).",
   ic_not:"MÖ 331 = astronomik -0330. Yeni gün-hassasiyetli madde; savaş günü (1 Ekim) mevcut -0330-10-01 maddesindedir. Livius'ta Astronomik Günlük savaşın sonucunu \"The troops abandoned their king\" diye verir, Arrianos ise Dareios'un \"ilk kaçan\" olduğunu söyler — çelişki beyan: bu maddeye yazılmadı." },
 
-{ taraflar: ["ahamenis", "iskender-imparatorlugu"], kimlik:"m-038152","toprak":false,  t:"-0329-01-01", b:"III. Dareios Khoara'da öldürüldü; Bessos kral ilan edildi", tur:"hukumdar", onem:5, dunya:4, kapsam:"dis",
-  etiket:["hukumdar","son","konu-kisiler","ahamenis"],
-  yer_id:"Dâmgan",
-  d:"Ekbatana'dan çekilen Dareios, kaçış sırasında Bessos'un darbesiyle Khoara'da öldü; Bessos kendini kral ilan etti. Bu ölümle Ahameniş hanedanının son hükümdarı da sona erdi ve imparatorluğun hukuki varlığı kalmadı.",
-  kaynak:"Livius.org, \"Darius III Codomannus\" zaman çizelgesi: \"330, June: Darius leaves Ecbatana\"; \"330, July: death of Darius III at Choara; Bessus king\" (https://www.livius.org/articles/person/darius-iii-codomannus/ — okundu).",
-  ic_not:"DÜZELTME (EMRELİC, 9 Aralık 2026): ajan ay düzeyinde bilinen tarihi ayın 1'ine koymuştu (-0329-07-01); CLAUDE.md gereği gün yoksa YYYY-01-01 yazılır, bu yüzden t -0329-01-01 yapıldı (ay: 07 teyitli, gün yok). Ay hassasiyeti (Temmuz 330); gün teyitsiz. Künye ic_not'unda (ahamenis) Livius başka bir yerde \"c.17 July\" verdiği not edilmiş; bu sayfada gün yoktur, 17 Temmuz'a ÇEKİLMEDİ. -0329-07-01 ay başı yer tutucudur (MÖ 330 = -0329). Künye ucu -0329-01-01 ile 6 aylık fark bilinen borçtur (künye notuna bkz.). KAMERA ODAĞI (KASA 09.12): atlasta 'Khoara' noktası yok; odak en yakın kayıtlı yer 'Dâmgan'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 ];
 // IRANICA DOĞRULAMA TURU (9 Aralık 2026): HTTP 403 — okunamadı, madde değişmedi:

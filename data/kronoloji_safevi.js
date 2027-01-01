@@ -162,10 +162,6 @@ window.KRONOLOJI_SAFEVI = [
   etiket:["siyaset","ic-karisiklik","darbe-askeri","konu-siyasi","konu-kisiler","konu-isyan","konu-darbe"],
   d:"Fiilî yönetimi elinde tutan Hayrünnisa Begüm'ün artan nüfuzundan rahatsız olan Kızılbaş emîrleri, sarayda bir darbeyle onu boğdurdu; bu olay 1578-1590 savaşının en kötü gittiği yıllarda merkezî otoritenin ne denli çökmüş olduğunu gösterir.",
   kaynak:"Encyclopaedia Iranica, madde: MAHD-E ʿOLYĀ", yer_id:"Kazvin" },
-{ kimlik:"m-011752","ic_not":"EMRELIC-481-530-0101: 21 Eylül'ün dayanağı kayıtta yoktu; harita kırılmasının (m-011753) gününe alındı. Sykes II yalnız yılı verir (993/1585); kesin gün borçta · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","gun":"Eylül 1585","toprak":true,  t:"1585-09-25", b:"Tebriz'in Osmanlı işgali ve kale inşası", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
-  etiket:["askeri","kayip","konu-askeri","konu-imar"],
-  d:"Osman Paşa komutasındaki Osmanlı ordusu, savaşın en ağır yıllarında Safevî'nin eski başkenti Tebriz'i işgal edip şehri koruyacak büyük bir kale inşa etti; şehir 1603'te Şah Abbas'ın geri alışına kadar on sekiz yıl Osmanlı elinde kaldı.",
-  kaynak:"Encyclopaedia Iranica, madde: OTTOMAN-PERSIAN RELATIONS", yer_id:"Tebriz" },
 
 // === F) I. ŞAH ABBAS — ASKERÎ TOPARLANMA (1588-1622) =========================
 { kimlik:"m-011787","toprak":false,  t:"1589-01-01", b:"Şah Abbas'ın önce Özbeklerle geçici barış yapması", gun:"1589", ic_not_gun:"1589 — yıl hassasiyeti · TDV `safeviler`, `abbas-i`, `sah-ismail` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"diplomasi", onem:3, dunya:1, kapsam:"dis",
@@ -176,10 +172,6 @@ window.KRONOLOJI_SAFEVI = [
   etiket:["askeri","konu-askeri"],
   d:"Şah Abbas'ın erken döneminde Kandehar valisi Mukīm Han'ın Bâbürlü baskısı altında kaleyi teslim etmesiyle şehir bu kez doğrudan Bâbürlü İmparatorluğu'na katıldı; Safevî bu kaybı ancak 1622'de bizzat Abbas'ın seferiyle telafi edebildi.",
   kaynak:"Encyclopaedia Iranica, madde: KANDAHAR", yer_id:"Eski Kandehar (Şehr-i Köhne)" },
-{ kimlik:"m-011984","toprak":true,  t:"1602-01-01", b:"Bahreyn'in Portekiz nüfuzundan alınması", gun:"1602", ic_not_gun:"1602 — yıl hassasiyeti · TDV `safeviler`, `abbas-i`, `sah-ismail` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","toprak","konu-askeri"],
-  d:"Safevî kuvvetleri, Basra Körfezi'ndeki inci ticareti açısından değerli Bahreyn Adası'nı yerel Portekiz destekli hânedandan alarak doğrudan Safevî idaresine bağladı; bu, Abbas'ın körfez ticaret yollarını denetim altına alma stratejisinin ilk somut adımıydı.",
-  kaynak:"Encyclopaedia Iranica, madde: BAHRAIN i. History", yer_id:"Manama (Bahreyn)" },
 { kimlik:"m-012008","toprak":true,  t:"1603-10-21", b:"Tebriz'in on sekiz yıl sonra geri alınması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak","konu-askeri"],
   d:"Şah Abbas'ın 1603'te başlattığı büyük sefer, önce Tebriz'i geri aldı; şehrin kalesindeki Osmanlı garnizonu teslim oldu. Bu zafer, 1590 Ferhad Paşa Antlaşması'yla kaybedilen toprakları geri alma seferinin ilk ve sembolik olarak en önemli adımıydı.",

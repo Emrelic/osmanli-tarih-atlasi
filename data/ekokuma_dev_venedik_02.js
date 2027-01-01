@@ -290,7 +290,7 @@ window.EKOKUMA_DEVVENEDIK02 = [
 { id:"venedik-antlasma-barbaro-1573", tur:"antlasma",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"DBI Marcantonio Barbaro (Gaeta, 1964) ve DBI Leonardo Donà (Cozzi, 1991) ham tam metinden okundu.",
   baslik:"Tutuklu bir elçi barışı nasıl pazarladı? Marcantonio Barbaro ve 1573",
-  olay:["1573-03-07|Kıbrıs'ın terki"],
+  olay:["1573-03-07|Venedik'le İstanbul Antlaşması — Kıbrıs'ın tanınması"],
   kisa:"Venedik'in İstanbul'daki temsilcisi savaş patlayınca tutsak edildi. Yine de görüşme kapısını açık tuttu. İnebahtı'dan sonra eline çok gizli bir görev verildi.",
   metin:"Venedik'in İstanbul'daki sürekli temsilcisine balyos denirdi. Marcantonio Barbaro bu göreve atandı ve 12 Mayıs 1568'de, ilişkilerin iyice gerginleştiği bir sırada yola çıktı. Daha önce Fransa'da elçilik yapmış, deneyimli bir diplomattı.\n\n" +
     "■ UYARAN BALYOS\n" +
@@ -459,7 +459,7 @@ window.EKOKUMA_DEVVENEDIK02 = [
 { id:"venedik-kimdir-ludovico-manin", tur:"kimdir",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"DBI Manin (Raines, 2007) ham tam metinden; olgular maddenin kendi anlatısı. Maddedeki dönem alıntıları karta alınmadı.",
   baslik:"Son doge Ludovico Manin yalnızca \"korkak\" bir adam mıydı?",
-  olay:["1789-03-09|Manin","1797-05-12|Büyük Konsey'in kendini feshi"],
+  olay:["1789-03-09|Manin","1797-05-12|Venedik Cumhuriyeti sona erdi: Büyük Konsey kendini feshetti"],
   kisa:"Adı bir cumhuriyetin sonuyla anılır, hakkında alaylı bir lakap bile var. Daha yeni araştırmalar ise başka bir yüz de görüyor.",
   metin:"Ludovico Manin 23 Haziran 1726'da Venedik'te doğdu. Ailesi soylular sınıfına 1651'de, hazineye 100.000 duka ödeyerek girmişti. Bologna'da Cizvit kolejinde okudu.\n\n" +
     "■ İYİ BİR YÖNETİCİ\n" +

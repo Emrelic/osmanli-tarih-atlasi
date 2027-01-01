@@ -68,7 +68,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "baslik": "IV. Haçlı Seferi: Mısır'a gidecek ordu neden İstanbul'u aldı?",
  "olay": [
   "1201-09-10|Bonifacio Soissons",
-  "1203-07-17|IV. Haçlı Seferi ordusu İstanbul'a"
+  "1203-07-17|Haçlılar İstanbul’a girdi; II. Isaakios ve IV. Aleksios tahta oturtuldu"
  ],
  "kisa": "Hedefi Mısır olan sefer, Venedik Dogesi Dandolo'nun etkisiyle Zara'yı (1202) ve İstanbul'u (1203-04) aldı; Latin İmparatorluğu kuruldu.",
  "metin": "■ NE ZAMAN/NEREDE\n1202-1204; Venedik, Zara, İstanbul.\n\n■ TARAFLAR VE İTTİFAKLAR\nHaçlılar + Venedik / Bizans.\n\n■ KOMUTANLAR/ÖNDERLER\nMontferrat'lı Boniface (komutayı Soissons'ta kabul etti), Venedik Dogesi Enrico Dandolo (fiilen yönlendirici).\n\n■ KUVVET VE KAYIP\nKaynakta sayı bulunamadı.\n\n■ SEBEP\nHedef Mısır'dı; nakliye borcu ve Bizans taht kavgası yönü değiştirdi.\n\n■ SEYİR\n1) Zara (1202). 2) İstanbul'a giriş ve II. İsaakios'un tahta çıkarılması (17 Temmuz 1203, atlas). 3) 13 Nisan 1204'te şehrin alınıp üç gün yağması.\n\n■ SONUÇ\nLatin İmparatorluğu kuruldu.\n\n■ HARİTADA\nİstanbul ve Bizans toprakları Latin devletlerine bölünür.",
@@ -471,7 +471,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
   "1914-11-02|Rusya Osmanlı",
   "1914-11-05|Britanya Kıbrıs",
   "1915-05-23|Avusturya-Macaristan'a savaş ilanı",
-  "1915-05-23|İtalya Avusturya",
+  "1915-05-23|Avusturya-Macaristan'a savaş ilanı",
   "1915-10-14|Bulgaristan Sırbistan'a savaş ilan ederek Merkezî Devletler yanında savaşa girdi",
   "1915-10-14|Bulgaristan Sırbistan'a",
   "1916-03-09|Portekiz",

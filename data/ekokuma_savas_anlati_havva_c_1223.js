@@ -37,7 +37,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_C_1223 = [
 
 { id:"sa-93-harbi-plevne-1877-seyir", tur:"savas-hikayesi",
   baslik:"93 Harbi, Plevne 1877: Osman Paşa'nın toprak siperleri üç Rus hücumunu durdurdu, huruç hareketi kuşatmayı yarmadı",
-  olay:["1877-12-10|Plevne'nin düşüşü — Gazi Osman Paşa teslim oldu"],
+  olay:["1877-12-10|Plevne'nin düşüşü: Tuna cephesinin çöküşü"],
   kisa:"Osman Paşa Plevne'yi tahkim edip Temmuz ve Eylül'deki Rus hücumlarını püskürttü; kuşatılınca 10 Aralık'ta çıkış denedi, yaralanıp teslim oldu.",
   metin:"Osman Paşa 7 Temmuz 1877'de Plevne'ye ulaştı; sahra istihkâmları ve avcı hendekleri kazdırıp topçusunu toprak siperlerin ardına yerleştirdi. Grandük Nikola, Krüdener'e saldırı emri verdi; General Schilder'in 8 Temmuz'daki ilk hücumu tahkimsiz sanılan birlikler üzerine yapıldı. İkinci Plevne Muharebesi 18 Temmuz sabahı başlayıp akşama kadar sürdü, Ruslar çekildi. Üçüncü muharebede, 7-11 Eylül'deki yoğun topçu ateşinin ardından 11 Eylül günü Rus genel hücumu da başarısız kaldı. Gurko Gorni Dubnik ve Teliş'i geri alınca Plevne tam kuşatıldı, komuta Totleben'e geçti. Erzak tükenince Osman Paşa 10 Aralık sabahı ordusunu ikiye bölüp huruca kalktı; birinci fırka üç büyük istihkâm ve on bir kadar top aldı, ihtiyattaki 20.000 kişi zamanında yetişemedi, Paşa şarapnelle bacağından yaralandı ve teslim oldu. TDV'ye göre Plevne düşünce Rusların İstanbul yolu açıldı.",
   kesinlik:"kesin",
@@ -47,7 +47,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_C_1223 = [
 
 { id:"sa-93-harbi-plevne-1877-rakam", tur:"savas-hikayesi",
   baslik:"Plevne 1877: 11 Eylül'de Rus zayiatı 15.550, Osmanlı 3-4 bin; kuşatma öncesi toplam Rus kaybı 50 bine yakın",
-  olay:["1877-12-10|Plevne'nin düşüşü — Gazi Osman Paşa teslim oldu"],
+  olay:["1877-12-10|Plevne'nin düşüşü: Tuna cephesinin çöküşü"],
   kisa:"TDV'ye göre II. muharebede Rus 60 bin, Osmanlı 33 bin muharip vardı; III. muharebede Rus zayiatı 15.550'yi buldu.",
   metin:"İkinci Plevne Muharebesi (18 Temmuz): TDV'ye göre Rusların yaklaşık 60.000 askeri ve 40-50 topu, Osman Paşa'nın 33.000 muharibi ve 58 topu vardı. Osman Paşa'nın kendi raporuna göre Rus kaybı 8.000'den fazla ölü ve bunun iki-üç katı yaralı, Osmanlı kaybı 100 şehit ve yaklaşık 300 yaralıydı (kendi ifadesi; bağımsız teyit okunmadı). Üçüncü muharebede (11 Eylül) Rumen ordusunun katılımıyla Rus süvari ve piyadesi 100.000'i aşıyor, 432 topu bulunuyordu; üç general, 350 subay ve 15.200 askerin ölümüyle Rus zayiatı 15.550 kişiyi buldu, Osmanlı tarafında 3-4.000 şehit ve yaralı vardı. Eylül ortasına kadar yalnız Plevne önündeki Rus zayiatı ölü ve yaralı olarak 50.000'e yaklaştı. 10 Aralık huruç hareketi ve teslim olan asker sayısı okunan kesitte yok.",
   kesinlik:"tartismali",

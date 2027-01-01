@@ -207,10 +207,6 @@ window.KRONOLOJI_IRAN = [
   etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   d:"[Zend] Kerim Han'ın ölümüyle Zend hânedanı içinde art arda kanlı taht kavgaları başladı; bu istikrarsızlık, kuzeyde güçlenmekte olan Kaçar boyu lideri Ağa Muhammed Han'a müdahale fırsatı verdi.",
   kaynak:"Encyclopaedia Iranica, madde: ZAND DYNASTY", yer_id:"Şiraz" },
-{ kimlik:"m-014231","toprak":true,  t:"1794-01-01", b:"Lütf Ali Han'ın yenilgisi — Zend hânedanı sona erdi", gun:"1794", ic_not_gun:"1794 — yıl hassasiyeti · TDV `zendler`, `ilhanlilar`, `safeviler`, `kacarlar` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"son", onem:4, dunya:2, kapsam:"ic",
-  etiket:["askeri","kayip","konu-askeri","konu-siyasi","konu-hanedan"],
-  d:"[Zend] Son Zend hükümdarı genç Lütf Ali Han, Kirman'da Kaçar kuvvetlerince yenilip ele geçirildi ve işkenceyle öldürüldü; Kirman şehri de misilleme olarak yağmalandı. Bu, Zend hânedanının sonu ve Kaçar birleşmesinin fiilî tamamlanışıydı.",
-  kaynak:"Encyclopaedia Iranica, madde: LOṬF ʿALI KHAN ZAND", yer_id:"Kirman" },
 
 // === I) KAÇAR KURULUŞU VE RUSYA SAVAŞLARI (1796-1834) ==========================
 { kimlik:"m-014280","toprak":true,  t:"1796-01-01", gun:"1796", ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz] TDV KAÇARLAR (Faruk Sümer, DİA c.24 s.51-53) 1796 verir, gün vermiyor; atlasın önceki 1796-03-21 günü hiçbir okunan kaynakta yok (LAB 0bf385eda). teyit_uygula --yil-karari kuralı (14 Ekim 2026): sınır kırılmasına/künye ucuna bağlı değil (kacar künyesi f 1789-03-21; 1796-03-21 günü bir dönem ucu değil) → YYYY-01-01; eski gün ic_not_t alanında.", ic_not_t:"önceki gün 1796-03-21 (kaynaksız)", b:"Ağa Muhammed Han taç giydi — Kaçar Devleti kuruldu", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
@@ -285,10 +281,6 @@ window.KRONOLOJI_IRAN = [
   etiket:["isyan","siyaset","konu-siyasi","konu-isyan","konu-islahat"],
   d:"[Kaçar] Şeker fiyatlarına zam ve keyfî cezalandırmalara tepki olarak başlayan protestolar, tüccar ve ulemânın camilere ve İngiliz elçiliği bahçesine (bast) toplu sığınmasıyla anayasal talebe dönüştü; İran tarihyazımında bu, Asya'nın ilk anayasal devrim hareketlerinden birinin başlangıcıdır.",
   kaynak:"mesrutiyet (TDV, doğrulanmış — data/olaylar*.js kullanıyor)", yer_id:"Tahran" },
-{ kimlik:"m-016733","toprak":false,  t:"1908-06-23", b:"Muhammed Ali Şah'ın Meclis'i bombalaması — küçük istibdat", tur:"darbe", onem:4, dunya:1, kapsam:"ic",
-  etiket:["siyaset","darbe","darbe-askeri","konu-siyasi","konu-darbe"],
-  d:"[Kaçar] Anayasaya karşı olan Muhammed Ali Şah, Rus subaylarının komutasındaki Kazak Tugayı'na Meclis binasını topa tutturdu ve anayasal düzeni geçici olarak askıya aldı; İran tarihyazımında \"küçük istibdat\" (istibdâd-ı sağîr) olarak anılan bu dönem, meşrutiyetçilerin bir yıl sonraki karşı-hareketiyle sona erdi.",
-  kaynak:"Encyclopaedia Iranica, madde: CONSTITUTIONAL REVOLUTION", yer_id:"Tahran" },
 { kimlik:"m-016764","toprak":false,  t:"1909-07-16", b:"Muhammed Ali Şah tahttan indirildi", tur:"son", onem:4, dunya:1, kapsam:"ic",
   etiket:["siyaset","devrim","darbe-siyasi","konu-siyasi","konu-darbe"],
   d:"[Kaçar] Tebriz, Reşt ve Isfahan'dan yürüyen meşrutiyetçi milis güçleri Tahran'ı ele geçirip Muhammed Ali Şah'ı tahttan indirdi; yerine on bir yaşındaki oğlu Ahmed Şah geçti. Bu, Meşrutiyet Devrimi'nin askerî zaferle taçlanması ve anayasal düzenin (kırılgan biçimde de olsa) yeniden tesisiydi.",

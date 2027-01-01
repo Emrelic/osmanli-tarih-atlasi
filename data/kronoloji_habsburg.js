@@ -220,10 +220,6 @@ window.KRONOLOJI_HABSBURG = [
 // III. TÜRK SAVAŞLARININ DÖNÜŞÜ VE MACARİSTAN'IN GERİ ALINIŞI (1648-1700)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-012654", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `uyvar` slug CANLI","toprak":true,  t:"1663-09-24", b:"Uyvar'ın kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Uyvar",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Osmanlı ordusu Uyvar'ı (Nové Zámky) aldı ve Habsburg savunma hattı Viyana'ya doğru geriledi. Kalenin düşüşü, Avrupa'da Türk tehdidinin geri döndüğü duygusunu canlandırdı.",
-  kaynak:"TDV `uyvar` madde CANLI · TDV `avusturya`: Avusturya \"Uyvar gibi önemli serhad kalelerinden bazılarını elden çıkarmak zorunda\" kaldı", ic_not_kaynak:"depo savaslar.js (1663-09-24)" },
 
 
 
@@ -247,10 +243,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Budin'in geri alınmasının hemen ardından toplanan Macar meclisinde Leopold'ün dokuz yaşındaki oğlu Joseph Macar kralı olarak taç giydi. Habsburg hanedanının Macaristan'daki hâkimiyeti, Türk savaşındaki başarıya dayanarak Macar meclisleri gözünde pekişti. Askerî zaferin anayasal karşılığı budur.",
   kaynak:"Die Welt der Habsburger, 'Joseph I: repository of the dynasty's hopes': 1687'de dokuz yaşındaki Joseph Macar kralı olarak taç giydi; Leopold Türk savaşındaki başarıları kullanıyordu, 1686'da Budin'in fethi Macar meclisleri gözünde Habsburg hâkimiyetini teyit etmişti · gün doğrulanmadı Dikkat: ÖNEM DÜŞÜRÜLDÜ (5 → 4): ilk yazımda tacın \"kalıtsal kabulü\" ve direnme hakkının kaldırılışı 1687'ye bağlanmıştı; okunan kaynak kalıtsallığın Macar meclislerince teyidini 1699 Karlofça SONRASINA yerleştiriyor. Kaynağın söylemediğini iddia etmemek için hem ifade hem önem geri çekildi — 5 vermek için 'dönüm noktası' hükmünü taşıyan bir kaynak gerekiyordu, bulunamadı" },
 
-{ kimlik:"m-012974","toprak":false,  t:"1691-08-19", b:"Salankamen zaferi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"Tuna ile Tisa arasında kazanılan zafer, Osmanlı'nın Macaristan'ı geri alma girişimini durdurdu. Savaş bundan sonra Sava ve Tuna hattına kaydı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «kopruluzade-fazil-mustafa-pasa» (islamansiklopedisi.org.tr/kopruluzade-fazil-mustafa-pasa)", yer_kon:[45.13,20.28] },
 
 { kimlik:"m-013033", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `zenta` slug CANLI","toprak":false,  t:"1697-09-11", b:"Zenta zaferi — Prens Eugen'in yükselişi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
@@ -279,10 +271,6 @@ window.KRONOLOJI_HABSBURG = [
   kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki, 'Karlskirche': \"The construction of the Karlskirche in Vienna began in 1714 according to plans by Johann Bernhard Fischer von Erlach\" · gün doğrulanmadı" },
 
 
-{ kimlik:"m-013270", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `belgrad` slug CANLI","toprak":true,  t:"1717-08-18", b:"Belgrad'ın alınması", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Belgrad",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Prens Eugen Belgrad'ı aldı; kale, Habsburg için Tuna'nın güneyine açılan kapıydı. Avusturya halk belleğinde bu sefer, Eugen'i konu alan türküler ve baskılarla uzun süre yaşadı.",
-  kaynak:"TDV `avusturya`: \"Belgrad tekrar Avusturya'nın eline geçmiştir\" · TDV `belgrad` madde CANLI", ic_not_kaynak:"depo savaslar.js (1717-08-18)" },
 
 
 { kimlik:"m-013292","toprak":false,  odak_yer:["Viyana","Prag","Bratislava"], t:"1720-01-01", b:"Pragmatik Yaptırım'ın eyalet meclislerince kabulü", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
@@ -409,10 +397,6 @@ window.KRONOLOJI_HABSBURG = [
   kaynak:"habsburger.net, 'Aux armes, citoyens', https://www.habsburger.net/de/kapitel/aux-armes-citoyens-zu-den-waffen-buerger — 20 Nisan 1792'de Fransa Avusturya-Prusya koalisyonuna savaş ilan etti; gün teyit", kapsam_genis:true },
 
 
-{ kimlik:"m-014472","toprak":true,  t:"1804-08-11", b:"Avusturya İmparatorluğu'nun ilanı", tur:"kurulus", onem:5, dunya:4, kapsam:"ic", yer_id:"Viyana",
-  etiket:["hanedan","anayasa","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
-  d:"İmparator Franz, Napolyon'un Fransızların imparatoru olarak taç giymesine karşılık bir ferman yayımlayarak Avusturya imparatoru unvanını aldı. Böylece kalıtsal Avusturya İmparatorluğu kuruldu ve Franz onun ilk imparatoru oldu. Bu, Habsburg ülkelerinin ilk kez tek bir devlet adı altında birleştirilmesidir.",
-  kaynak:"Die Welt der Habsburger, 'Gründung des Kaisertums Österreich 1804': \"On August 11, 1804, Emperor Franz issued a patent announcing his assumption of the title and dignity of Emperor of Austria in reaction to Napoleon's coronation\"" },
 
 
 
@@ -487,10 +471,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Carl Ritter von Ghega'nın inşa ettiği Semmering geçişi tamamlandı ve Gloggnitz-Mürzzuschlag bağlantısı açıldı. Bir dağ silsilesini normal açıklıklı rayla aşan ilk demiryoluydu; Viyana'yı Trieste limanına bağlayan hattın kilit halkasıydı ve imparatorluğun iç pazarını birleştirdi.",
   kaynak:"Wien Geschichte Wiki, 'Eisenbahn': \"Carl Ritter von Ghega constructed the first mountain railway in Europe crossing the Semmering, with the connection piece Gloggnitz-Mürzzuschlag completed on July 17, 1854\"", yer_kon:[47.6167,15.8333] },
 
-{ kimlik:"m-015609", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  t:"1856-03-30", b:"Paris Antlaşması — Osmanlı'nın toprak bütünlüğünün garanti edilmesi", tur:"antlasma", onem:3, dunya:4, kapsam:"dis", yer_id:"Paris",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  d:"Avusturya, öteki büyük güçlerle birlikte Osmanlı Devleti'nin bağımsızlığını ve toprak bütünlüğünü garanti etti. Üç asır savaştığı devletin koruyucuları arasına girmesi, Viyana dış siyasetindeki dönüşün en açık belgesidir.",
-  kaynak:"TDV `avusturya`: Avusturya \"Osmanlı Devleti'nin bağımsızlığını ve toprak bütünlüğünü garanti\" eder (1856 Paris) · gün doğrulanmadı" },
 
 { kimlik:"m-015635","toprak":false,  t:"1857-12-20", b:"Ringstrasse kararı — surların yıkılması", tur:"reform", onem:4, dunya:2, kapsam:"ic", etiket:["kultur","sosyal","ekonomi","konu-ekonomi","konu-kultur","konu-islahat","konu-sosyal"], yer_id:"Viyana",
   d:"İmparator Franz Joseph, şehir surlarının kaldırılmasını ve iç şehrin çevresine temsilî yapılar ile parkların sıralanacağı bir bulvar yapılmasını emretti. Ringstrasse çağı (1857-1914) imparatorluk başkentinin kendini yeniden kurduğu dönemdir; Parlamento, Belediye, Üniversite, Opera ve müzeler bu hat üzerinde yükseldi.",

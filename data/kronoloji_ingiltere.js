@@ -672,12 +672,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Fransa'ya karşı savaş masraflarını finanse etmek amacıyla özel bir konsorsiyum tarafından kurulan İngiltere Bankası, devlete borç verme karşılığında banknot çıkarma imtiyazı aldı. Kurum, modern merkez bankacılığının ve İngiliz kamu borçlanma sisteminin temelini attı.",
   kaynak:"Bank of England, «Our history» https://www.bankofengland.co.uk/about/history — «27 July 1694 Bank of England founded» ; el-kitabi" },
 
-{ kimlik:"m-013054","toprak":false,  t:"1699-01-26", b:"Karlofça Antlaşması — Lord Paget ara buluculuk yaptı", tur:"diplomasi",
-  onem:3, dunya:4, kapsam:"dis", etiket:["diplomasi","antlasma","ingiltere","konu-diplomasi"],
-  yer_id:"",
-  ic_not_ham3_gun:"26 Ocak 1699 = 24 Receb 1110 (TDV `karlofca`; Gregoryen — İngiliz takviminde 16 Ocak 1698/99)", gun:"26 Ocak 1699 = 24 Receb 1110 (TDV; Gregoryen — İngiliz takviminde 16 Ocak 1698/99)",
-  d:"İngiltere ve Hollanda elçileri, Osmanlı Devleti ile Kutsal İttifak (Avusturya, Lehistan, Venedik, Rusya) arasındaki barış görüşmelerinde ara buluculuk yaptı; İngiliz elçi Lord Paget bu süreçte etkin rol oynadı. Osmanlı-Habsburg ilişkilerinde dönüm noktası olan bu antlaşma, İngiltere'nin Osmanlı diplomasisindeki artan ağırlığını da gösterdi.",
-  kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_habsburg.js ve kronoloji_venedik.js ile BİREBİR eşleştirildi", yer_kon:[45.2058,19.9339] },
 
 // ═════════════ K) BİRLİK YASASI VE ERKEN HANOVER DÖNEMİ (1701-1763) ═════════════
 
@@ -839,11 +833,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Taşrada hekimlik yapan Edward Jenner, sığır çiçeğine yakalanan sağıcı kadınların insan çiçek hastalığına karşı bağışıklık kazandığı gözleminden yola çıkarak sekiz yaşındaki bir çocuğa deneysel bir aşı uyguladı. Yöntem hızla yaygınlaştı ve modern bağışıklama biliminin temelini attı.",
   kaynak:"Complete Dictionary of Scientific Biography (Gale), «Edward Jenner» (encyclopedia.com) https://www.encyclopedia.com/people/medicine/medicine-biographies/edward-jenner — «On 14 May 1796 Jenner inoculated James Phipps, an eight-year-old boy» ; el-kitabi", yer_kon:[51.689,-2.456] },
 
-{ kimlik:"m-014348","toprak":false,  t:"1798-08-01", b:"Nil Savaşı — Nelson Fransız donanmasını imha etti", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","buyuk-britanya","konu-askeri"],
-  yer_id:"İskenderiye",
-  d:"Amiral Nelson komutasındaki İngiliz filosu, Napolyon'un Mısır Seferi'ni destekleyen Fransız donanmasını Ebûkīr Körfezi'nde neredeyse tamamen imha etti. Zafer, Napolyon'un ordusunu Mısır'da tecrit ederek Doğu Akdeniz'deki Fransız stratejik planlarını çökertti.",
-  kaynak:"A Dictionary of World History (OUP), «Nile, Battle of the (1 August 1798)» https://www.oxfordreference.com/display/10.1093/acref/9780199685691.001.0001/acref-9780199685691-e-2621 — «Nile, Battle of the (1 August 1798) A naval battle fought at Aboukir Bay» ; el-kitabi" },
 
 { kimlik:"m-014365","odak_yer":["İstanbul"],"toprak":false,  t:"1799-01-05", antlasma_id:"ingiliz-ittifaki-1799", b:"Napolyon'un Mısır Seferi'ne karşı Osmanlı ile ittifak kuruldu", tur:"ittifak",
   onem:4, dunya:3, kapsam:"dis", etiket:["ittifak","askeri","buyuk-britanya","konu-askeri","konu-diplomasi"],
@@ -1041,11 +1030,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Yaklaşık bir yıl süren kuşatmanın ardından Britanya-Fransa-Osmanlı kuvvetleri, Rusya'nın Karadeniz'deki ana deniz üssü Sivastopol'u ele geçirdi. Şehrin düşüşü, savaşın fiilen sona ermesini ve barış görüşmelerinin başlamasını getirdi.",
   kaynak:"The Oxford Companion to Military History (OUP), «Sevastopol, sieges of (1854–55)» https://www.oxfordreference.com/display/10.1093/acref/9780198606963.001.0001/acref-9780198606963-e-1157 — «On 8 September 1855, after the fall of the Malakoff redoubt, Sevastopol was evacuated» ; el-kitabi", yer_kon:[44.6166,33.5254] },
 
-{ kimlik:"m-015611","toprak":false,  t:"1856-03-30", b:"Paris Antlaşması — Kırım Savaşı sona erdi", tur:"antlasma",
-  onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","birlesik-krallik","konu-diplomasi"],
-  yer_id:"Paris",
-  d:"Antlaşma, Karadeniz'i tarafsızlaştırıp Rusya'nın burada savaş donanması bulundurmasını yasakladı ve Osmanlı Devleti'nin toprak bütünlüğünü Avrupa güçlerinin ortak güvencesine bağladı. Britanya için antlaşma, Rusya'nın güneye yayılma stratejisini bir kuşak boyunca durdurma hedefinin diplomatik tescili oldu.",
-  kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_rusya.js ile BİREBİR eşleştirildi" },
 
 { kimlik:"m-015625","toprak":false,  t:"1857-05-10", b:"Hint Ayaklanması başladı", tur:"isyan",
   onem:5, dunya:4, kapsam:"dis", etiket:["isyan","askeri","birlesik-krallik","konu-askeri","konu-isyan"],
@@ -1216,11 +1200,6 @@ window.KRONOLOJI_INGILTERE = [
   kaynak:"el-kitabi" },
 
 
-{ kimlik:"m-017053","toprak":false,  t:"1915-04-25", b:"Gelibolu çıkarmaları başladı", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","birlesik-krallik","konu-askeri"],
-  yer_id:"Gelibolu",
-  d:"Çanakkale Boğazı'nı zorlayıp İstanbul'u ele geçirme planının parçası olarak Britanya, Anzak ve Fransız kuvvetleri Gelibolu yarımadasına çıkarma yaptı; Osmanlı savunması sarp arazi avantajıyla çıkarmayı kıyı şeridine hapsetti. Sekiz ay sürecek kampanya, Britanya İmparatorluğu tarihinin en maliyetli başarısızlıklarından biri olacaktı.",
-  kaynak:"ingiltere (TDV) + genel askeri tarih" },
 
 { kimlik:"m-017100","toprak":false,  t:"1916-01-09", b:"Gelibolu'dan tahliye tamamlandı", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","birlesik-krallik","konu-askeri"],

@@ -299,11 +299,6 @@ window.KRONOLOJI_ISVEC = [
   yer_id:"",
   d:"XII. Karl'ın kız kardeşi Ulrika Eleonora, kısa süren kendi saltanatının ardından tacı kocası Hessen-Kassel Prensi Fredrik'e devretti. I. Fredrik'in otuz bir yıllık saltanatı, gerçek gücün Riksdag'daki parti liderlerinde olduğu Hürriyet Çağı'nın simge hükümdarlığıdır.",
   kaynak:"Byron J. Nordstrom, Scandinavia since 1500", yer_kon:[59.3293,18.0686] },
-{ kimlik:"m-013320","toprak":true,  t:"1721-09-10", b:"Nystad Antlaşması — Baltık eyaletleri kaybedildi, büyük güç dönemi kapandı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis",
-  etiket:["toprak","antlasma","konu-askeri","konu-idari","konu-diplomasi"],
-  yer_id:"",
-  d:"Büyük Kuzey Savaşı'nı bitiren Nystad Antlaşması'yla İsveç, Livonya, Estonya, İngria ve güneydoğu Karelya'yı Rusya'ya kalıcı olarak bıraktı.", ic_not_d:"`dunya:4` değeri data/kronoloji_rusya.js:363 ile birebir alınmıştır; antlaşma bir asrı aşkın büyük güç statüsünün resmî sonu ve Rusya'nın Baltık'taki üstünlüğünün başlangıcıdır.",
-  kaynak:"Michael Roberts, The Swedish Imperial Experience 1560-1718", ic_not_kaynak:"dunya değeri kronoloji_rusya.js:363'ten alındı", yer_kon:[60.8065,21.4133] },
 
 // === G) HÜRRİYET ÇAĞI (1721-1772) ============================================
 { kimlik:"m-013392","toprak":false,  t:"1727-01-01", b:"Kozbekçi Mustafa Ağa, İsveç'e elçi gönderildi — Bender borçları talep edildi", tur:"diplomasi", onem:2, dunya:1, kapsam:"dis",

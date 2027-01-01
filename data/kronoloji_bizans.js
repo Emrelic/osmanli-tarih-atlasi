@@ -144,11 +144,6 @@ window.KRONOLOJI_BIZANS = [
   d:"II. Andronikos ile torunu III. Andronikos arasındaki taht kavgası yedi yıl sürdü ve imparatorluğun son askerî ve malî kaynaklarını tüketti. Bu yıllar, Osmanlı Beyliği'nin Bitinya şehirlerini rahatça kuşatabildiği yıllardır: Bizans'ın kaybı düşman yüzünden değil, kendi iç savaşı yüzünden hızlandı.",
   kaynak:"Foundation of the Hellenic World, Chronos «Politics in Late Byzantine Period» https://pegasos.fhw.gr/chronos/10/en/p/pb3/pb3c.html — «These began in 1321 and lasted, with a few intervals in between, until 1354.» ; el-kitabi" },
 
-{ kimlik:"m-008137","toprak":true,  t:"1326-04-06", b:"Bursa düştü — Osmanlı'nın ilk başşehri", tur:"toprak-kayip",
-  onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"Bursa",
-  d:"Uzun bir ablukanın ardından Bursa Orhan Gazi tarafından fethedildi ve Osmanlı Beyliği'nin başşehri oldu. Bizans, Anadolu'daki en büyük şehirlerinden birini kaybetti ve karşısındaki beylik ilk kez bir devlet merkezine kavuştu.",
-  kaynak:"bizans" },
 
 { kimlik:"m-008048","toprak":false,  t:"1317-01-01", b:"Bursa ablukası başladı — kuşatma değil, kuşatılmış şehir", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"],
@@ -238,11 +233,6 @@ window.KRONOLOJI_BIZANS = [
   d:"İç savaşta verdikleri yardımın karşılığı olarak Türkler Gelibolu yarımadasındaki Çimpe Kalesi'ni aldı. Bu, Osmanlıların Avrupa yakasındaki ilk kalıcı üssüdür; Bizans kendi müttefikini Rumeli'ye kendi eliyle yerleştirmiş oldu.",
   kaynak:"bizans" },
 
-{ kimlik:"m-008509","toprak":true,  t:"1354-03-02", b:"Gelibolu depremi — Osmanlılar Rumeli'ye yerleşti", tur:"toprak-kayip",
-  onem:5, dunya:4, kapsam:"dis", etiket:["toprak-kayip","konu-askeri","afet","afet-deprem"],
-  yer_id:"Gelibolu",
-  d:"Depremde surları yıkılan Gelibolu Süleyman Paşa tarafından zaptedildi ve Anadolu'dan getirilen nüfusla iskân edildi. Bizans tarihyazımında bu tarih, Osmanlıların Balkanlar'a geçişinin geri döndürülemez hâle geldiği gündür; imparatorluk artık iki yandan kuşatılmıştı.",
-  kaynak:"bizans" },
 
 { kimlik:"m-008503","toprak":false,  t:"1354-01-01", b:"VI. İoannis Kantakuzenos tahttan çekildi", tur:"son",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi"],
@@ -343,12 +333,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Sultan Bayezid başkenti aralıklarla on bir yıl sürecek bir ablukaya aldı. Şehir açlıkla boğuşurken imparator Manuel yardım aramak için Avrupa başkentlerini dolaştı; Bizans'ın ayakta kalması artık dışarıdan gelecek bir mucizeye bağlıydı.",
   kaynak:"bizans" },
 
-{ kimlik:"m-008962","toprak":true,  t:"1393-06-17", b:"Tırnova düştü — Bulgar Krallığı sona erdi", tur:"toprak-kayip",
-  onem:3, dunya:3, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"Tırnova",
-  d:"Bulgaristan'ın başkenti alındı ve devlet ortadan kalktı. Bizans'ın kuzeyinde tampon işlevi görebilecek son Ortodoks krallık da haritadan silinmişti.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Tırnova (Bulgaristan)» https://islamansiklopedisi.org.tr/tirnova--bulgaristan — «Yıldırım Bayezid uzun ve şiddetli geçen bir kuşatmanın arkasından şehri tekrar zaptetti (17 Haziran 1393)» ; TDV «Bayezid I» aynı ; el-kitabi",
-  ic_not_t:"eski gün 1393-07-17 TDV'de yok; iki TDV maddesi (ham metin 14 Ekim 2026 okundu) 17 Haziran 1393 der. 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014); olaylar_ek, kronoloji_balkan, devletler.js bulgaristan ve Tırnova/Plevne dönem uçları birlikte kaydırıldı." },
 
 { kimlik:"m-008969","toprak":false,  t:"1394-01-01", b:"Serez toplantısı — Hristiyan vasallar sultanın huzurunda", tur:"diplomasi",
   onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
@@ -442,11 +426,6 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"TDV İslâm Ansiklopedisi, «Mora» https://islamansiklopedisi.org.tr/mora — «1430'da Despot Konstantinos Patras'ı Franklar'dan geri aldı. Böylece Bizans'ın Mora'yı yeniden zaptı tamamlandı» ; el-kitabi",
   ic_not_t:"eski yıl 1428 TDV'de yok; TDV «Mora» (ham metin 14 Ekim 2026 okundu): Glarentza 1427, Patras 1430 ve «yeniden zaptı tamamlandı» ⇒ madde (son Latin topraklarının alınışı) 1430'dur; gün yok ⇒ 1430-01-01. 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014)." },
 
-{ kimlik:"m-009473","toprak":true,  t:"1430-03-29", b:"Selanik Osmanlı'ya düştü", tur:"toprak-kayip",
-  onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"Selanik",
-  d:"Venedik idaresindeki şehir hücumla alındı. Ege'nin kuzeyinde Bizans ya da Latin bir varlık kalmadı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «Sultan II. Murad şehri 29 Mart 1430'da bir hücumla aldı.» ; el-kitabi" },
 
 { kimlik:"m-009530","toprak":false,  t:"1437-01-01", b:"VIII. İoannis birlik görüşmeleri için İtalya'ya gitti", tur:"diplomasi",
   onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"],
@@ -461,11 +440,6 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"Cambridge Medieval History vol. VII (Decline of Empire and Papacy), Cambridge UP 1932; archive.org in.ernet.dli.2015.179600, Renaissance bölümü: Mart 1438'de Yunan heyeti Ferrara Konsili'ne geldi; Plethon ve Bessarion heyet üyesi, Bessarion İtalya'da kaldı — okunan: 1438 (Mart; konsil Ocak 1439'da Floransa'ya taşındı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 
-{ kimlik:"m-009616","toprak":false,  t:"1444-11-10", b:"Varna bozgunu — birliğin karşılığı olan haçlı seferi çöktü", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"Varna",
-  d:"Floransa Birliği'nin karşılığı olarak toplanan haçlı ordusu II. Murad karşısında yok edildi ve Lehistan-Macaristan kralı savaş alanında öldü. Bizans için bu, birlik uğruna ödenen bedelin boşa gittiğinin kanıtıydı: Batı yardımı bir daha gelmeyecekti.",
-  kaynak:"varna-muharebesi" },
 
 { kimlik:"m-009635","toprak":false,  odak_yer:["Karabiga"], t:"1446-12-10", b:"Hexamilion duvarı yıkıldı — Mora savunmasız kaldı", tur:"toprak-kayip",
   onem:4, dunya:1, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
@@ -492,11 +466,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Başkent, elinde tuttuğu Osmanlı şehzadesi Orhan için ödenen ödeneğin artırılmasını istedi ve örtülü biçimde onu tahta rakip çıkarmakla tehdit etti. Bizans kaynaklarının da kabul ettiği üzere bu, kuşatmanın en doğrudan bahanesi oldu: elinde gücü kalmayan bir devletin blöf yapması, yıkımını hızlandırdı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Mehmed II» https://islamansiklopedisi.org.tr/mehmed-ii — «Akşehir'e geldiği zaman Bizans elçileri arkasından yetişerek Orhan Çelebi'yi serbest bırakmakla tehdit ettiler» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1451-09-01; güvenilir kaynağın tarihi: 1451 (Mayıs'ta başlayan Karaman seferi sırasında); 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-009708","toprak":false,  t:"1452-08-31", kesinlik:"ay", gun:"Ağustos 1452 sonları", b:"Rumelihisarı tamamlandı — Boğaz kapandı", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer:"Rumeli Hisarı", yer_id:"Rumeli Hisarı",
-  d:"Boğaz'ın en dar yerine dört ayda inşa edilen hisar, Karadeniz'den gelecek tahılı ve yardımı kesti. Bizanslıların ona verdiği ad — \"Boğazkesen\" — hem boğazı hem de şehrin can damarını kesmesini anlatıyordu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mehmed II» https://islamansiklopedisi.org.tr/mehmed-ii — «Ağustos sonlarında tamamlanan Boğazkesen Hisarı» [yalnız yıl teyitli; gün teyitsiz] ; el-kitabi" },
 
 { kimlik:"m-009716","toprak":false,  t:"1452-12-12", b:"Ayasofya'da birlik ilan edildi — halk kiliseyi terk etti", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-din"],

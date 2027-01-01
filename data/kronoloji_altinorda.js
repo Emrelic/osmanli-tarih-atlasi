@@ -122,11 +122,6 @@ window.KRONOLOJI_ALTINORDA = [
   d:"Memlük ittifakı bir evlilikle mühürlendi. Hanedanlar arası evlilik bozkır diplomasisinde bir anlaşma metninden daha bağlayıcıdır; İslâm'ın kabulüyle aynı yıla düşmesi de tesadüf değildir — Altın Orda artık Memlük Mısır'ıyla yalnız siyasî değil dinî bir ortaklık da kuruyordu.",
   kaynak:"TDV, madde: ozbek-han (16 Mayıs 1320)" },
 
-{ kimlik:"m-008145","toprak":false,  t:"1327-01-01", b:"Tver isyanı bastırıldı, Moskova Knezi İvan Kalita 'büyük knez' yapıldı", tur:"isyan", onem:4, dunya:3, kapsam:"dis",
-  etiket:["askeri","siyaset","idari","konu-askeri","konu-siyasi","konu-idari","konu-isyan"],
-  yer_id:"Tver",
-  d:"Tver'de Altın Orda'ya karşı çıkan büyük isyan, Moskova'nın da katıldığı bir Moğol misillemesiyle bastırıldı ve Özbek Han büyük knezlik yarlığını İvan Danilovich'e (İvan Kalita) verdi.", ic_not_d:"🔴 Bu maddenin ağırlığı Altın Orda için değil, SONUCU içindir: han, Rus knezlikleri arasında Moskova'yı seçerek kendi eliyle ilerideki rakibini büyüttü. Moskova'nın Rus topraklarının siyasî merkezi hâline gelişi bu yarlıkla başlar (bkz. [[moskova]], [[rusya]]).",
-  kaynak:"TDV, madde: ozbek-han (1327 Tver isyanı, İvan Danilovich)", ic_not_kaynak:"data/devletler.js moskova künyesi" },
 
 { kimlik:"m-008208","toprak":false,  t:"1333-01-01", b:"İbn Battûta Saray'ı ve Kefe'yi gördü — hanlığın zirvesindeki şehir hayatının tanıklığı", tur:"kultur", onem:3, dunya:2, kapsam:"ic",
   etiket:["kultur","sosyal","ekonomi","konu-kisiler","konu-ekonomi","konu-kultur","konu-imar","konu-sosyal"],

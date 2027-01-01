@@ -15,7 +15,7 @@ window.EKOKUMA_PAPALIK_A = [
 
 { id:"tartisma-anagni-1303-bonifacius-esir-ve-istifa-talebi", tur:"tartisma", yayin_adayi:false,
   baslik:"Anagni 1303: Papa VIII. Bonifacius 'istifa etmek zorunda kaldı' mı, esir mi alındı?",
-  olay:["1303-09-07|Anagni Baskını — Papa VIII. Bonifacius'un tutuklanması","1303-09-07|Anagni Olayı — Fransız ajanlarının papayı tutuklaması"],
+  olay:["1303-09-07|Anagni Olayı — Fransız ajanlarının papayı tutuklaması","1303-09-07|Anagni Olayı — Fransız ajanlarının papayı tutuklaması"],
   kisa:"Abdurrahmanoğlu'na göre Bonifacius 7 Eylül 1303'te doğduğu şehirde esir alındı, istifayı reddetti, üç gün sonra halk tarafından kurtarıldı ve kısa süre sonra öldü; TDV ise 'istifa etmek zorunda kaldı' der.",
   metin:"Abdurrahmanoğlu'nun makalesinde Fransa kralı IV. Philippe'in hukukçusu Guillaume de Nogaret, Colonna ailesinden Sciarra Colonna ile birlikte 7 Eylül 1303 şafağında papanın Anagni'deki sarayını kuşattı. Sciarra papanın istifasını ve kardinal rütbesi elinden alınan Colonnaların eski yerine dönmesini istedi. Bonifacius kabul etmedi; kroniklere göre 'İşte boynum, işte başım' diyerek papa olarak öleceğini söyledi. Papa üç gün tutsak kaldı; Sciarra'nın partisi onun öldürülmesini ya da Fransa'ya götürülmesini tartışırken Anagni halkı 'çok yaşa papa' sloganlarıyla baskıncıları kovdu. Bonifacius Roma'ya gitti ve birkaç gün sonra öldü. TDV 'Papalık' maddesi ise kısaca Bonifacius'un kralla arası açılınca 'istifa etmek zorunda kaldığını' yazar.",
   kesinlik:"iddia",

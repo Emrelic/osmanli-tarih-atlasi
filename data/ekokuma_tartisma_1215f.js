@@ -142,7 +142,7 @@ window.EKOKUMA_TARTISMA_1215F = [
 {
   id: "tartisma-nizam-i-cedid-basarisizlik", tur: "tartisma-meselesi", yayin_adayi: true,
   baslik: "Nizâm-ı Cedîd neden yarım kaldı: 'irtica' mı, iktidar kavgası mı?",
-  olay: ["1789-04-07|III. Selim ve Nizâm-ı Cedîd"],
+  olay: ["1789-04-07|III. Selim tahta çıktı: Nizâm-ı Cedîd'in başlangıcı"],
   kisa: "III. Selim'in reformunun çöküşü 'ilerici-gerici' çatışması olarak anlatılır; okunan iki makale bu anlatıyı sorgular.",
   metin: "Klasik anlatıda Nizâm-ı Cedîd, Kabakçı Mustafa isyanına yenilen aydınlık bir tecdittir ve Selim'in yumuşak huyluluğu başarısızlık nedenidir; Şakul (2005) bunu Ahmed Cevdet'in Mahmud-Selim zıtlığından doğan bir kalıp sayarak eleştirir. Şakul'a göre program yalnız askerî değil, sosyo-ekonomik bir yeniden yapılanmadır; Yeniçeriler, Bektaşîler ve zimmî tüccarlar hedefe konmuş, saray bürokratları ile taşra rant paylaşımı dışında kalanlar ise siyasî bir komployla karşı çıkmıştır. Yılmaz (2024) ilerici-gerici ikiliğini yanıltıcı bulur; dönemi Selim'in mutlakiyetini kalemiye ve kısmen ayanla kurma girişimi, çöküşü de siyasî gerilim ve kamplaşma olarak okur. İki makale de modernleşme paradigmasının eleştirisini yapar. Kabakçı isyanı ve hal günleri bu kartta verilmiyor.",
   kesinlik: "tartismali",

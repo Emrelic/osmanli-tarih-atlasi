@@ -139,11 +139,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"788 (1386) yılında Kara Mehmed, Erzincan yakınlarında Akkoyunlular'ı mağlûp etti. İki Türkmen hanedanı arasındaki ve bir buçuk asır sürecek olan düşmanlığın erken ve belirleyici çarpışmalarından biridir; Karakoyunlu bu dönemde üstün taraftır.",
   kaynak:"karakoyunlular" },
 
-{ kimlik:"m-008868","toprak":true,  t:"1387-01-01", b:"Timur Erzurum'a kadar ilerledi", gun:"H. 789 / 1387", ic_not_gun:"H. 789 / 1387 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
-  onem:4, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kayip","timur","konu-askeri"],
-  yer_id:"Erzurum",
-  d:"789 (1387) yılında Timur, Doğu Anadolu'ya girerek Erzurum'a kadar olan toprakları ele geçirdi. Timur'un bölgeye gelişi Karakoyunlu tarihinin en uzun süreli dış tehdidini başlattı; hanedan bundan sonra otuz yıl boyunca varlığını Timurlu baskısı altında sürdürecektir.",
-  kaynak:"karakoyunlular" },
 
 { kimlik:"m-008884","toprak":true,  t:"1388-01-01", b:"Kara Mehmed Tebriz'e girdi", gun:"H. 790 / 1388", ic_not_gun:"H. 790 / 1388 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
   onem:5, dunya:2, kapsam:"dis", etiket:["askeri","toprak","baskent","konu-askeri","konu-idari"],
@@ -190,11 +185,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"798 (1396) yılında Timur Azerbaycan'a geri döndü. Bu dönüş, Kara Yûsuf'un bölgedeki tutunma çabasını sona erdirecek ve onu birkaç yıl içinde Anadolu'ya, oradan da Memlük topraklarına sürecek olan baskıyı başlattı.",
   kaynak:"karakoyunlular" },
 
-{ kimlik:"m-009061","toprak":false,  odak_yer:["Tebriz"], t:"1400-01-01", b:"Kara Yûsuf Osmanlı topraklarına sığındı", gun:"H. 802 / 1400", ic_not_gun:"H. 802 / 1400 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"siyaset",
-  onem:5, dunya:2, kapsam:"dis", etiket:["siyaset","surgun","osmanli","konu-siyasi","konu-demografi"],
-  yer_id:"",
-  d:"802 (1400) yılında Timur karşısında tutunamayan Kara Yûsuf, Osmanlı topraklarına sığındı. Yıldırım Bayezid'in Kara Yûsuf'u teslim etmeyi reddetmesi, Timur ile Osmanlı arasındaki gerginliğin ve iki yıl sonraki Ankara Savaşı'nın sebeplerinden biri sayılır — yani Karakoyunlu hükümdarının şahsî kaderi, çağın en büyük savaşının fitillerinden biri olmuştur.",
-  kaynak:"karakoyunlular" },
 
 { kimlik:"m-009105","toprak":true,  t:"1402-07-28", b:"Ankara Savaşı — Kara Yûsuf'un sığındığı Osmanlı devleti çöktü", tur:"savas",
   onem:4, dunya:4, kapsam:"dis", etiket:["askeri","savas","timur","osmanli","konu-askeri"],
@@ -237,11 +227,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"813 (1409) baharında Kara Yûsuf Akkoyunlu kuvvetlerini mağlûp etti ve aynı harekât sırasında Mardin'deki Artuklu hânedanına son verildi. Musul, Memlük idaresine bağlı el-Melikü's-Sâlih'e verildi. Doğu Anadolu'da üç asırlık bir hanedanın tasfiyesi, Türkmen devletlerinin bölgedeki kesin üstünlüğünü ilân eder.",
   kaynak:"karakoyunlular" },
 
-{ kimlik:"m-009241", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `karakoyunlular`: \"Tebriz civarındaki Esed köyünde onu ağır bir yenilgiye uğrattı (28 Rebîülâhir 813 / 30 Ağustos 1410).\"; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı","toprak":true,  t:"1410-08-30", b:"Esed zaferi — Celâyirli Sultan Ahmed idam edildi", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","celayirli","konu-askeri","konu-kisiler"],
-  yer_id:"Tebriz",
-  d:"28 Rebîülâhir 813 (30 Ağustos 1410) günü Kara Yûsuf, Celâyirli Sultan Ahmed'i Esed mevkiinde yenilgiye uğrattı ve Ahmed idam edildi. Bu, Karakoyunlu'nun altmış yıl boyunca hem tâbi olduğu hem savaştığı Celâyirli Devleti'ni fiilen ortadan kaldıran çarpışmadır.", ic_not_d:"⚠️ Esed mevkiinin atlas kaydı yoktur; `yer_id` çarpışmanın Tebriz civarında geçmesi sebebiyle Tebriz'e verildi.",
-  kaynak:"TDV `karakoyunlular`: \"Tebriz civarındaki Esed köyünde onu ağır bir yenilgiye uğrattı (28 Rebîülâhir 813 / 30 Ağustos 1410).\"", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı) | daha önce künyede 1410-01-01 yazılıydı, kaynaksızdı" },
 
 { kimlik:"m-009253","toprak":true,  t:"1411-04-25", b:"Pîr Budak sultan ilân edildi, Bağdat fethedildi", gun:"H. 814 / 1411", ic_not_gun:"H. 814 / 1411 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak","hukumdar","fetih","konu-askeri","konu-hanedan"],
@@ -458,11 +443,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
   ic_not_ham_d:"Cihan Şah'ın Uzun Hasan tarafından öldürüldüğü gün Gökmescid henüz tamamlanmamıştı ve inşaat yarım kaldı. Yapı ancak sonraki yıllarda, Akkoyunlu hükümdarı Ebû Muzaffer Yâkub Bahadır Han devrinde, hanımı ve kızı Sâliha Hatun'un katkılarıyla bitirilebildi. Karakoyunlu'nun en büyük eserinin kaderi, hükümdarın ölümüyle aynı andadır. 📌 Ve eseri bitiren, onu öldürenin oğludur.", d:"Cihan Şah'ın Uzun Hasan tarafından öldürüldüğü gün Gökmescid henüz tamamlanmamıştı ve inşaat yarım kaldı. Yapı ancak sonraki yıllarda, Akkoyunlu hükümdarı Ebû Muzaffer Yâkub Bahadır Han devrinde, hanımı ve kızı Sâliha Hatun'un katkılarıyla bitirilebildi. Karakoyunlu'nun en büyük eserinin kaderi, hükümdarın ölümüyle aynı andadır. Ve eseri bitiren, onu öldürenin oğludur.", ic_not_d:"Bu madde bilerek Bingöl baskınıyla aynı güne yazıldı.",
   kaynak:"gokmescid" },
 
-{ kimlik:"m-009907","toprak":false,  t:"1467-11-10", b:"Cihan Şah, Tebriz'de kendi yaptırdığı Muzafferiye Medresesi'ne gömüldü", tur:"kultur",
-  onem:3, dunya:1, kapsam:"ic", etiket:["mimari","kultur","din","imar","konu-din","konu-kultur","konu-imar","konu-egitim"],
-  yer_id:"Tebriz",
-  d:"Bingöl baskınında öldürülen Cihan Şah'ın cesedi Tebriz'e getirilerek kendi yaptırdığı Muzafferiye Medresesi'ne defnedildi. Külliyenin medrese kanadının banisinin türbesi hâline gelmesi, Karakoyunlu hükümdarlarının kendi eserleriyle kurdukları bağı gösterir.",
-  kaynak:"cihan-sah" },
 
 { kimlik:"m-009550","toprak":false,  t:"1438-04-19", b:"Cihan Şah'ın 'Hakîkî' mahlasıyla Türkçe divanı", tur:"kultur",
   onem:4, dunya:1, kapsam:"ic", etiket:["kultur","edebiyat","kultur","konu-kultur"],

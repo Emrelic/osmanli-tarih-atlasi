@@ -16,12 +16,6 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     kaynak:"TDV: abdulvadiler — '1359'da yeniden bağımsızlıklarını kazanan Abdülvâdîler, II. Mûsâ zamanında (1359-1389) nisbî bir hareket serbestliği kazandılar…'",
     ic_not_t:"TDV yalnız yıl verir.",
     taraflar:["zeyyani"], etiket:["konu-siyasi"] },
-  { kimlik:"m-010676","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1518-01-01", yer_id:"Tilimsan", k:"askeri",tur:"askeri", b:"Oruç Reis'in şehadetiyle Tilimsân yeniden Zeyyânî Mûsâ'ya geçti",
-    gun:"(kaynak yıl verir)", yer:"Tilimsân", kisiler:"Oruç Reis · Mûsâ (1517-1527)",
-    d:"Mûsâ, İspanyollardan sağladığı kuvvetlerle Tilimsân'ı geri almak için saldırdı. Oruç Reis şehri yedi ay savundu, Cezayir'e gitmek için yaptığı çıkışta şehit düşünce Tilimsân Türklerin elinden çıktı.",
-    kaynak:"TDV: abdulvadiler — 'Oruç Reis şehri yedi ay müdafaa ettiyse de … şehid düşünce (1518), Tilimsân Türkler'in elinden çıktı.'",
-    ic_not_t:"TDV yalnız yıl verir.",
-    taraflar:["zeyyani"], etiket:["konu-siyasi"] },
 
   // ── FUNC (Sennâr) ──
   { kimlik:"m-012014","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1604-01-01", yer_id:"Sennar", k:"siyasi",tur:"siyasi", b:"Func sultanı II. Abdülkādir Etiyopya hâkimiyetini kabul ettiği için tahttan indirildi",

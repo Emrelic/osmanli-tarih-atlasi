@@ -422,11 +422,6 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia · Riasanovsky & Steinberg, A History of Russia (OUP, 8. bs. 2010) — kitap, sayfa açılmadı [bilgi; teyit bekler]", ic_not_ikiz:"IKIZ-3112: kronoloji_cok_rusya.js 1855-03-02 «II. Aleksandr imparator oldu» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. ic_not_ham_gun: 2 Mart 1855 (Gregoryen; Jülyen 18 Şubat)" },
 
 // === J) II. ALEKSANDR — BÜYÜK REFORMLAR (1855-1881) ==========================
-{ kimlik:"m-015610", t:"1856-03-30", b:"Paris Antlaşması — Kırım Savaşı sona erdi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis",
-  etiket:["antlasma","kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"Paris",
-  d:"Antlaşma, Karadeniz'i tarafsızlaştırarak Rusya'nın (ve Osmanlı'nın) burada donanma ve tersane bulundurmasını yasakladı, Besarabya'nın güneyini geri aldırdı. Rus tarihyazımında bu, 1774'ten beri süren Karadeniz üstünlüğünün geçici de olsa kaybı ve millî bir aşağılanma olarak hatırlanır — 1871'de tek taraflı feshedilecekti.",
-  kaynak:"kirim-savasi (TDV, doğrulanmış)" },
 { kimlik:"m-015730","toprak":false,  t:"1861-03-03", gun:"3 Mart 1861 (Jülyen 19 Şubat)", ic_not_gun:"TAKVİM-PARTİSİ-1114-2: kaynak günü Jülyen (eski üslup; kaynak parantezde Gregoryen karşılığını da verir). 1582-10-15 sonrası atlas günü Gregoryen: 19 Şubat 1861 Jülyen = 3 Mart 1861 Gregoryen (+12). Kaynak: Rusya Devlet Başkanlığı Kütüphanesi (prlib.ru/history/619069) «19 февраля (3 марта) 1861 г. в Петербурге император Александр II подписал манифест» (cümle TAKVİM-1104 teslimindeki alıntıdan alındı, sayfa bu turda yeniden okunmadı). Hakemli ikinci kaynak OKUNMADI (kayıttaki kaynak Riasanovsky & Steinberg, sayfası okunmadı) ⇒ çift teyit yok. Gün imza günüdür (kamuoyuna ilan 5 (17) Mart 1861). Eski atlas günü 1861-02-19 Jülyen günüydü.", b:"Serfliğin kaldırılması", tur:"reform", onem:5, dunya:1, kapsam:"ic",
   etiket:["reform","ekonomi","konu-ekonomi","konu-islahat"],
   

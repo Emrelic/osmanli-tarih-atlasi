@@ -607,7 +607,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
 
 
 
-{ kimlik:"m-005178", toprak:true, t:"1104-01-01", tur:"tabi", b:"Harput Emîri Muhammed b. Çubuk, Muhammed Tapar'a tâbi", yer_id:"Harput", gun:"497/1104 (kaynak yıl verir)", yer:"Elazığ (Harput)", kisiler:"Muhammed b. Çubuk, Muhammed Tapar", d:"Berkyaruk ile Muhammed Tapar Büyük Selçuklu ülkesini paylaşınca Doğu Anadolu Tapar'ın payına düştü. Çubuk Bey'in oğlu Muhammed kaynaklarda ilk kez bu vesileyle, Tapar'a bağlı bir bey olarak anılır.", taraflar:["cubukogullari", "buyuk-selcuklu"], etiket:["tabi", "konu-siyasi"], onem:3, dunya:1, kapsam:"dis", kaynak:"Gülay Öğün Bezer, 'Harput'ta Bir Türkmen Beyliği Çubukoğulları', TTK Belleten LXI/230 (1997), s. 67-92, https://belleten.gov.tr/tam-metin/2413/tur · Belleten https://belleten.gov.tr/tam-metin/2413/tur", alinti:"497/1104 yılında, Büyük Selçuklu ülkesinin iki kardeş arasında taksimi vesilesi ile söz edilmektedir.", ic_not:"buyuk-selcuklu: taraf künyesi başka oturumdan (IRAN) bekleniyor. Aynı gün (1104-01-01) Dânişmendli maddesiyle çakışır ama farklı olay.", odak_yer:["Harput"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Çubuk oğlu Muhammed, Doğu Anadolu'yu elinde tutan Sultan Muhammed Tapar'a bağlıydı.» (m-022331, devletler.js, 1104-01-01)" },
+{ kimlik:"m-005178", toprak:true, t:"1104-01-01", tur:"tabi", b:"Harput Emîri Muhammed b. Çubuk, Muhammed Tapar'a tâbi", yer_id:"Harput", gun:"497/1104", yer:"Elazığ (Harput)", kisiler:"Muhammed b. Çubuk, Muhammed Tapar", d:"Berkyaruk ile Muhammed Tapar Büyük Selçuklu ülkesini paylaşınca Doğu Anadolu Tapar'ın payına düştü. Çubuk Bey'in oğlu Muhammed kaynaklarda ilk kez bu vesileyle, Tapar'a bağlı bir bey olarak anılır.", taraflar:["cubukogullari", "buyuk-selcuklu"], etiket:["tabi", "konu-siyasi"], onem:3, dunya:1, kapsam:"dis", kaynak:"Gülay Öğün Bezer, 'Harput'ta Bir Türkmen Beyliği Çubukoğulları', TTK Belleten LXI/230 (1997), s. 67-92, https://belleten.gov.tr/tam-metin/2413/tur · Belleten https://belleten.gov.tr/tam-metin/2413/tur", alinti:"497/1104 yılında, Büyük Selçuklu ülkesinin iki kardeş arasında taksimi vesilesi ile söz edilmektedir.", ic_not:"buyuk-selcuklu: taraf künyesi başka oturumdan (IRAN) bekleniyor. Aynı gün (1104-01-01) Dânişmendli maddesiyle çakışır ama farklı olay.", odak_yer:["Harput"], ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Çubuk oğlu Muhammed, Doğu Anadolu'yu elinde tutan Sultan Muhammed Tapar'a bağlıydı.» (m-022331, devletler.js, 1104-01-01)" },
 
 
 
@@ -1172,19 +1172,6 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"damadı Fahreddin Karaarslan kuşatmayı kaldırıp memleketine dönmeye mecbur oldu (Şâban 558 / Temmuz 1163).",
   ic_not:"Aynı yıl üç madde (1163-01-01) — ay düzeyinde sıralama gün alanında." },
 
-{ kimlik:"m-005850","toprak":false,  odak_yer:["Sivas"], t:"1164-08-04",
-  tur:"hukumdar",
-  b:"Dânişmendli Yağıbasan öldü; hânedan taht kavgasına düştü",
-  gun:"4 Ağustos 1164",
-  kisiler:"Yağıbasan, İsmâil, Cemâleddin Gazi",
-  d:"Sivas'ı kaybettikten sonra damadı Çankırı Meliki Şâhinşah'ın yanına sığınan Yağıbasan orada öldü ve Niksar'da gömüldü. Yerine kimin geçtiği tartışmalıdır; hânedan mensupları arasında mücadele başladı, Elbistan emîri bağımsızlığını ilan etti.",
-  taraflar:["danismendli"],
-  etiket:["hanedan","konu-siyasi"],
-  onem:4,
-  dunya:1,
-  kapsam:"ic",
-  kaynak:"TDV: danismendliler (DÂNİŞMENDLİLER)",
-  alinti:"Yağıbasan, yardım sağlamak için damadı Çankırı Selçuklu Meliki Şâhinşah’ın yanına gitti ve 4 Ağustos 1164 tarihinde orada öldü." },
 
 { kimlik:"m-005877","toprak":true,  t:"1168-01-01",
   tur:"tabi",
@@ -1332,20 +1319,6 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   ic_not:"İskeletteki 1199-01-06 taç maddesiyle AYNI olay değil (ayrı cümle, ayrı konu); gün bilinmiyor. · kilikya-ermeni tarafı çıkarıldı: 1199-01-01 künye f 1199-01-06 öncesi (TDV taç yılı 1198 — künye günü koordinatörde)" },
 
 
-{ kimlik:"m-006376","toprak":true,  t:"1203-07-17",
-  tur:"isgal",
-  b:"IV. Haçlı Seferi ordusu İstanbul'a girip II. İsaakios'u ve oğlunu tahta çıkardı",
-  gun:"17 Temmuz 1203",
-  yer:"İstanbul", yer_id:"İstanbul",
-  kisiler:"II. İsaakios Angelos, IV. Aleksios, Enrico Dandolo, Boniface de Montferrat",
-  d:"Venedik Doju Dandolo'nun etkisiyle hedefinden saptırılan Haçlı donanması, devrik imparatoru tahta döndürmek bahanesiyle İstanbul'a geldi ve II. İsaakios ile oğlu IV. Aleksios'u tahta çıkardı. Halkın bu hükümdarları öldürmesi ertesi yıl şehrin zaptına yol açtı.",
-  taraflar:["bizans","venedik"],
-  etiket:["savas","konu-siyasi"],
-  onem:4,
-  dunya:3,
-  kapsam:"dis",
-  kaynak:"TDV: bizans (BİZANS)",
-  alinti:"Haçlılar 17 Temmuz 1203’te İstanbul’da II. İsaakios ve oğlunu tahta çıkardılar." },
 
 { kimlik:"m-006420","toprak":true,  t:"1204-04-13",
   tur:"kurulus",
@@ -1363,7 +1336,7 @@ window.KRONOLOJI_COK_ONCE1281_ANADOLU = [
   alinti:"II. İsaakios’un kuzeni Mikhail Angelos merkezi Arta olmak üzere Epiros Devleti’ni tesis etti.",
   ic_not:"gün komşudan: İstanbul'un düşüşü · TDV haclilar. Kuruluş zapttan SONRADIR (Britannica 'effective control after 1204'); bu gün kuruluşun alt sınırıdır, kaynak günü değil (koordinatörün İznik kararıyla aynı yöntem). epir-despotlugu künyesinin kronolojisi boş olduğu için mükerrer değil." },
 
-{ kimlik:"m-006438", toprak:true, t:"1205-01-01", tur:"fetih", b:"Marco Sanudo Nakşa adasını ve çevresini ele geçirdi", gun:"1205 (TDV yıl verir)", yer:"Nakşa", yer_id:"Nakşa", kisiler:"Marco Sanudo", ic_not_ham_d:"İstanbul'da Latin İmparatorluğu kurulunca Venedikli Marco Sanudo sekiz gemiyle Nakşa'yı ve yakın adaları ele geçirdi. İki yıl sonra Latin imparatorundan dük unvanını aldı (künye iskeleti 1207).", d:"İstanbul'da Latin İmparatorluğu kurulunca Venedikli Marco Sanudo sekiz gemiyle Nakşa'yı ve yakın adaları ele geçirdi. İki yıl sonra Latin imparatorundan dük unvanını aldı (1207). Adayı Bizans muhafızlarından alan Sanudo'nun, dönüşü imkânsız kılmak için gemilerini yaktırdığı rivayet edilir. Kikladlar'daki Latin hâkimiyeti bu özel girişimle başladı.", taraflar:["naksa-dukaligi", "latin-imparatorlugu"], etiket:["kurulus", "konu-askeri", "askeri", "konu-siyasi"], onem:5, dunya:2, kapsam:"dis", kaynak:"TDV: naksa (NAKŞA) · TDV 'naksa' md.: Marco Sanudo conquered the island with eight ships (1205) · Lock, The Franks in the Aegean · gün bilinmiyor", alinti:"Venedikli Marco Sanudo 1205’te sekiz gemiyle adayı ve yakın çevresini ele geçirdi", ic_not:"⚠ künye f=1207-01-01; bu madde künye penceresinden ÖNCEDİR (dukalık unvanı öncesi fiilî zapt). Kapı pencere dışı maddeyi reddederse künye f'nin 1205'e çekilmesi koordinatör kararıdır (kunye_B notu). · 🔴 naksa-dukaligi f=1207 öncesi (TDV fiilî zapt 1205) — künye f→1205 genişletmesi koordinatöre soruldu", kunye_disi:true, ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Marco Sanudo'nun sekiz gemiyle Nakşa'yı fethi» (m-006446, kronoloji_naksa_dukaligi.js, 1205-01-01) metni: «Venedikli Marco Sanudo, dogesi olmayan bir özel teşebbüsle sekiz gemi donatıp Nakşa'ya çıktı ve adayı Bizans muhafızlarından aldı. Rivayete göre gemilerini yaktırarak dönüşü imkânsız kıldı. Kikladlar'daki Latin hâkimiyeti bu tek adamın girişimiyle başlar.»" },
+{ kimlik:"m-006438", toprak:true, t:"1205-01-01", tur:"fetih", b:"Marco Sanudo Nakşa adasını ve çevresini ele geçirdi", gun:"1205 (yalnız yıl biliniyor)", yer:"Nakşa", yer_id:"Nakşa", kisiler:"Marco Sanudo", ic_not_ham_d:"İstanbul'da Latin İmparatorluğu kurulunca Venedikli Marco Sanudo sekiz gemiyle Nakşa'yı ve yakın adaları ele geçirdi. İki yıl sonra Latin imparatorundan dük unvanını aldı (künye iskeleti 1207).", d:"İstanbul'da Latin İmparatorluğu kurulunca Venedikli Marco Sanudo sekiz gemiyle Nakşa'yı ve yakın adaları ele geçirdi. İki yıl sonra Latin imparatorundan dük unvanını aldı (1207). Adayı Bizans muhafızlarından alan Sanudo'nun, dönüşü imkânsız kılmak için gemilerini yaktırdığı rivayet edilir. Kikladlar'daki Latin hâkimiyeti bu özel girişimle başladı.", taraflar:["naksa-dukaligi", "latin-imparatorlugu"], etiket:["kurulus", "konu-askeri", "askeri", "konu-siyasi"], onem:5, dunya:2, kapsam:"dis", kaynak:"TDV: naksa (NAKŞA) · TDV 'naksa' md.: Marco Sanudo conquered the island with eight ships (1205) · Lock, The Franks in the Aegean · gün bilinmiyor", alinti:"Venedikli Marco Sanudo 1205’te sekiz gemiyle adayı ve yakın çevresini ele geçirdi", ic_not:"⚠ künye f=1207-01-01; bu madde künye penceresinden ÖNCEDİR (dukalık unvanı öncesi fiilî zapt). Kapı pencere dışı maddeyi reddederse künye f'nin 1205'e çekilmesi koordinatör kararıdır (kunye_B notu). · 🔴 naksa-dukaligi f=1207 öncesi (TDV fiilî zapt 1205) — künye f→1205 genişletmesi koordinatöre soruldu", kunye_disi:true, ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Marco Sanudo'nun sekiz gemiyle Nakşa'yı fethi» (m-006446, kronoloji_naksa_dukaligi.js, 1205-01-01) metni: «Venedikli Marco Sanudo, dogesi olmayan bir özel teşebbüsle sekiz gemi donatıp Nakşa'ya çıktı ve adayı Bizans muhafızlarından aldı. Rivayete göre gemilerini yaktırarak dönüşü imkânsız kıldı. Kikladlar'daki Latin hâkimiyeti bu tek adamın girişimiyle başlar.»" },
 
 
 

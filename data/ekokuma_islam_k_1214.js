@@ -18,7 +18,7 @@ window.EKOKUMA_ISLAM_K = [
 
 { id:"islam-k-alparslan-ve-melikshah-olum-1072-1092", tur:"sebep-sonuc", yayin_adayi:true,
   baslik:"İki ölüm, iki taht kavgası: Alparslan'ın hançerle yaralanması (1072) ve Melikşah'ın ölümü (1092)",
-  olay:["1072-11-24|Alparslan öldürüldü; Melikşah tahta geçti","1092-11-19|Melikşah öldü; taht kavgaları başladı"],
+  olay:["1072-11-24|Alparslan öldürüldü; Melikşah tahta geçti","1092-11-19|Melikşah Bağdat'ta öldü; imparatorluk Kâşgar'dan Ege'ye ve Yemen'e uzanıyordu"],
   kisa:"TDV'ye göre Alparslan Barzem Kalesi komutanı Yûsuf Hârizmî'nin hançerinden aldığı yaradan dört gün sonra 10 Rebîülevvel 465'te (24 Kasım 1072) öldü; Melikşah 16 Şevval 485'te (19 Kasım 1092), veziri Nizâmülmülk'ün öldürülmesinden yaklaşık bir ay sonra Bağdat'ta öldü.",
   metin:"TDV 'Alparslan' maddesine göre Alparslan Karahanlı topraklarında ilerlerken bir süre direnip teslim olan Barzem Kalesi komutanı Yûsuf Hârizmî tarafından çizmesine sakladığı küçük bir hançerle ağır yaralandı, dört gün sonra öldü (10 Rebîülevvel 465 / 24 Kasım 1072). TDV 'Selçuklular' maddesine göre Melikşah döneminde devlet sınırlarının en geniş hâline Kâşgar'dan Ege adalarına, Aral gölünden Yemen ve Aden'e kadar ulaştı; veziri Nizâmülmülk Bâtınîler tarafından öldürüldü (485/1092) ve sultan yaklaşık bir ay sonra Bağdat'ta vefat etti (16 Şevval 485 / 19 Kasım 1092). Ölümünün ardından hânedan mensupları arasında saltanat mücadelesi başladı; en büyük oğlu Berkyaruk 487'de (1094) halife tarafından sultan ilân edildi.",
   kesinlik:"kesin",

@@ -191,10 +191,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Kraliyet ordusu isyancı milisleri Villalar'da kesin biçimde yendi; isyan liderleri ertesi gün idam edildi. Yenilgi, Kastilya şehirlerinin siyasî özerklik iddialarını sona erdirdi ve kraliyet otoritesini pekiştirdi.",
   kaynak:"standart akademik kaynak (Kamen)", yer_kon:[41.6633,-5.05] },
 
-{ kimlik:"m-010737","toprak":true,  t:"1521-08-13", b:"Tenochtitlan'ın düşüşü — Aztek İmparatorluğu'nun sonu", tur:"toprak-kazanc", onem:5, dunya:5, kapsam:"dis", yer_id:"Tenochtitlan (Mexico City)",
-  etiket:["askeri","toprak-kazanc","kesif","konu-askeri","konu-kesif"],
-  d:"Hernán Cortés'in komutasındaki İspanyol kuvvetleri ve yerli müttefikleri, yaklaşık iki yıllık kuşatma ve savaşın ardından Aztek başkenti Tenochtitlan'ı ele geçirdi. Fetih, İspanya'yı bir gecede kıtasal bir imparatorluğa dönüştürdü ve sonraki üç asır boyunca Avrupa ekonomisini besleyecek Amerika gümüşünün yolunu açtı.",
-  kaynak:"standart akademik kaynak (Elliott, The Old World and the New) — çağ açan dünya olayı" },
 
 { kimlik:"m-010544","toprak":false,  t:"1513-09-25", b:"Balboa, Panama'yı geçerek Büyük Okyanus'a ulaştı", tur:"kesif", onem:3, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["kesif","konu-kesif"],
@@ -282,10 +278,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"İspanya, Venedik ve Papalık'ın oluşturduğu Kutsal İttifak donanması, Don Juan de Austria komutasında Osmanlı filosunu İnebahtı'da imha etti; İspanyol gemileri filonun en büyük tek unsuruydu. Savaş 7 Ekim 1571'de İnebahtı körfezinde gerçekleşti; zafer sembolik önemine rağmen Kıbrıs'ı geri kazandırmadı ve Osmanlı donanması bir yıl içinde yeniden inşa edildi.",
   kaynak:"TDV `inebahti-deniz-savasi` : 1571 yılının 7 Ekim günü İnebahtı körfezinde Osmanlı donanması ile müttefik Hıristiyan filoları arasında gerçekleşen deniz savaşı — Dikkat: TIRNAK KALDIRILDI (tırnak yalnız TDV gövdesinden birebir alıntıyı gösterir): bu ifade canlı gövdede BİREBİR YOK. Gövdenin tarih cümlesi: 'İki donanma 17 Cemâziyelevvel 979’da (7 Ekim 1571) İnebahtı körfezinde karşı karşıya geldi'.", ic_not_kaynak:"`data/kronoloji_venedik.js` ile BİREBİR hizalı (t ve dunya aynı)" },
 
-{ kimlik:"m-011578", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Emrah Naki, '1574 Tunus Seferi Üzerine Yeni Bir Bakış', OTAM 40 (Güz 2016), s.129-144, https://dergipark.org.tr/en/download/article-file/2160306 (19.12.2026 okundu). Kaynağın verdiği: 11 Ekim 1573 (Don Juan Tunus'u ele geçirdi; 8 Ekim Halkulvâd önü, 9 Ekim çıkarma) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]","toprak":true,  t:"1573-10-10", b:"İspanya Tunus'u yeniden ele geçirdi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Tunus",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Don Juan de Austria, İnebahtı zaferinin ardından bir sefer düzenleyerek Tunus'u Osmanlı'ya bağlı yönetimden aldı; ancak işgal kısa ömürlü oldu.", ic_not_d:"`data/yerlesimler.js` bu dönemi zaten kayıtlı tutuyor (f:1573-10-10, t:1574-08-25).",
-  kaynak:"Emrah Naki, '1574 Tunus Seferi Üzerine Yeni Bir Bakış', OTAM 40 (Güz 2016), s.129-144, https://dergipark.org.tr/en/download/article-file/2160306 (19.12.2026 okundu). Kaynağın verdiği: 11 Ekim 1573 (Don Juan Tunus'u ele geçirdi; 8 Ekim Halkulvâd önü, 9 Ekim çıkarma) [tarih çelişkili]" },
 
 { kimlik:"m-011591","toprak":true,  t:"1574-09-12", gun:"12 Eylül 1574 Tunus (TDV); Halkulvâdî 24 Ağustos 1574", b:"Osmanlı Tunus'u kesin olarak geri aldı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -446,10 +438,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Sevilla'daki nehir limanının Amerika ticareti için artan gemi boyutlarına elverişsiz hâle gelmesi üzerine, iki asırlık ticaret tekeli kurumu Cádiz'e nakledildi; bu, 18. yüzyıl İspanyol ticaret coğrafyasının yeniden şekillenmesinin ilk adımıydı.", ic_not_d:"Cádiz için yerleşim kaydı bulunamadı.",
   kaynak:"standart akademik kaynak (Elliott, Imperial Spain, ekonomi bölümü)", yer_id:"Cádiz" },
 
-{ kimlik:"m-013453","toprak":true,  t:"1734-05-25", b:"Bitonto Savaşı — Napoli ve Sicilya yeniden kazanıldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Lehistan Veraset Savaşı sırasında İspanyol kuvvetleri Bitonto'da Avusturya ordusunu yenerek Napoli ve Sicilya krallıklarını yeniden ele geçirdi; bu topraklar V. Felipe'nin oğlu (sonraki III. Carlos) için ayrı bir Bourbon krallığı olarak kuruldu.",
-  kaynak:"standart akademik kaynak (Kamen)", yer_kon:[41.1173,16.6884] },
 
 { kimlik:"m-013515","toprak":false,  t:"1738-04-18", gun:"18 Nisan 1738 kuruluş kararnamesi (Aranjuez); ilk tüzük 17 Haziran 1738", b:"Real Academia de la Historia'nın kuruluşu", tur:"bilim", onem:2, dunya:1, kapsam:"ic", yer_id:"Madrid",
   etiket:["bilim","kultur","konu-bilim","konu-kultur"],

@@ -156,11 +156,6 @@ window.KRONOLOJI_ARABISTAN = [
   d:"İmam el-Müeyyed Muhammed, 1619 antlaşmasını bozarak Osmanlı garnizonlarına karşı genel bir saldırıya geçti ve San'a'yı kuşattı; bu, imametin dokuz yıl sonra Osmanlı'yı Yemen'den tamamen çıkaracak son büyük seferberliğinin başlangıcıydı.",
   kaynak:"TDV `yemen`: '1036’da (1626) İmam Müeyyed ile barış bozulduğundan Zeydîler, San‘a’nın kuzey kesimini zaptettiler.'" },
 
-{ kimlik:"m-012258","toprak":true,  taraflar:["yemen-zeydi"], t:"1629-01-01", b:"Taiz imametin eline geçti", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"ic", etiket:["toprak-kazanc","konu-askeri"],
-  yer_id:"Taiz",
-  d:"Haydar Paşa'nın San'a'yı tutamayıp geri çekilmesiyle eş zamanlı olarak Taiz de imamet kuvvetlerinin eline geçti; Osmanlı idaresi artık yalnızca kıyı şeridine ve birkaç iç kaleye sıkışmıştı.", ic_not_d:"Tarih yerlesimler.js'teki Taiz kaydıyla (1629-01-01) birebir örtüşüyor.",
-  kaynak:"TDV `yemen`: 'Haydar Paşa 1038’de (1629) bir anlaşma ile San‘a’yı İmam Müeyyed’e bırakmak zorunda kaldı.'", ic_not_kaynak:"data/yerlesimler.js Taiz kaydıyla çapraz doğrulandı." },
 
 { kimlik:"m-012287","toprak":false,  odak_yer:["Sana","Zebîd"], taraflar:["yemen-zeydi"], t:"1630-08-01", b:"Kansu Paşa ile İmam Müeyyed arasında geçici anlaşma", tur:"antlasma",
   onem:2, dunya:1, kapsam:"ic", etiket:["antlasma","konu-diplomasi"],
@@ -398,11 +393,6 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Lahsa'nın idari statüsü beylerbeyiliğe yükseltildi ve yerel Âl-i Hamîd kabilesi yönetimde söz sahibi oldu — Osmanlı'nın bölgeyi doğrudan değil yerel aracılar üzerinden yönetme eğiliminin bir örneği; bu eğilim on yedi yıl sonra Benî Hâlid'in bağımsızlığını ilan etmesini kolaylaştıracaktı.",
   kaynak:"TDV `lahsa`: 1553 sonrası: Lahsâ beylerbeyiliğe yükseltildi; Âl-i Hamîd kabilesi yönetimde.", yer_id:"Lahsa" },
 
-{ taraflar: ["benihalid"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] devletler.js `benihalid` künyesi (TDV `lahsa` + akademik kaynak karışımı, künyenin kendi notunda belirtilmiş); TDV `lahsa` maddesi bu spesifik olayı doğrudan içermiyor (taneciklik boşluğu).", kimlik:"m-012724","toprak":true,  t:"1670-01-01", b:"Berrâk b. Guraybir, Hufuf'u alarak Benî Hâlid emirliğini kurdu", tur:"kurulus",
-  onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","toprak-kazanc","konu-askeri","konu-siyasi"],
-  
-  d:"Berrâk b. Guraybir, Lahsa'nın merkezi Hufuf'u ele geçirip Osmanlı idaresine son vererek bedevi Benî Hâlid emirliğini kurdu.", ic_not_d:"bu, devletler.js'teki `benihalid` künyesinin f: alanıdır. TDV'nin `lahsa` maddesinde bu kuruluş olayı doğrudan anlatılmıyor — devletler.js'in kendi araştırdığı bilgiye güvenilerek DEVRALINDI.",
-  kaynak:"atlasın benihalid kaydı (TDV `lahsa` + akademik kaynak karışımı); TDV `lahsa` maddesi bu spesifik olayı doğrudan içermiyor (taneciklik boşluğu).", yer_id:"Lahsa" },
 
 { taraflar: ["benihalid"], kimlik:"m-012963","toprak":false,  t:"1691-01-01", b:"Muhammed b. Berrâk, Necid'e akınlarını sürdürdü", tur:"toprak-kazanc",
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],

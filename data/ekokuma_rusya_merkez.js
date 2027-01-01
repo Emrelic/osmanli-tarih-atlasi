@@ -49,7 +49,7 @@ window.EKOKUMA_RUSYA_MERKEZ = [
 
 { id:"rusya-yaroslav-lyubech-parcalanma", tur:"sebep-sonuc",
   baslik:"Yaroslav'dan Lyubech'e: Kiev Rus'u Nasıl Prenslikler Mozaiğine Dönüştü (1036-1235)",
-  olay:["1036-01-01|Kiev","1097-01-01|Lyubech","1169-01-01|Kiev"],
+  olay:["1036-01-01|Mstislav'ın ölümüyle Yaroslav tek hükümdar oldu; Peçenekler ağır yenilgiye uğratıldı","1097-01-01|Lyubech","1169-01-01|Kiev"],
   kisa:"Yaroslav 1036'da bütün ülkenin başına geçti, kanun kitabı çıkardı ve Kiev'i en büyük oğluna bıraktı. 1097 Lyubech toplantısı ise her prensliği hanedanın bir koluna miras kıldı; bu, parçalanmanın hukukî çerçevesi oldu.",
   metin:"YAROSLAV. Kardeşi Mstislav'ın ölümüyle 1036'da bütün Kiev Rus'unun hâkimi oldu. Russkaya Pravda kanun kitabını yürürlüğe koydu; kaynağa göre bu metin, değişikliklerle birlikte Kiev Rus'u çağı boyunca geçerli kaldı. Vasiyetnamesinde Kiev'i en büyük oğlu İzyaslav'a bıraktı. Ölüm yılı okunan kaynakta verilmiyor.\n\nLYUBECH (1097). Hanedan içi çekişmelere son vermek için toplanan prensler, her prensliğin hanedanın belirli bir kolunun babadan oğula geçen malı olacağını kararlaştırdı. Kaynak, bu düzenin Galiçya, Volınya, Smolensk, Rostov-Suzdal gibi ayrı prensliklerin oluşmasına zemin hazırladığını belirtir.\n\nSONUÇ. Çekişmeler sürdü: Kiev 1169'da, 1203'te ve 1235'te yağmalandı. Ansiklopedi, bu yüzden Kiev Rus'unun Moğol istilasından önce etkili savunmasız kaldığı sonucuna varır.\n\nOKUMA. Parçalanma bir 'çöküş anı' olarak değil, yüzyıllık bir sürecin hukukî ve fiilî sonucu olarak okunmalıdır: ne 1036 bir bütünlüğün zirvesi, ne 1097 bir kopuş günüdür; haritadaki sınır değişimi bu zincirin halkalarını izler.",
   kesinlik:"kesin",

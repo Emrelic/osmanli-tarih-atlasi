@@ -174,7 +174,6 @@ window.KRONOLOJI_COK_LEHISTAN = [
   d:"Savaşa gitmek için asker toplayabilmek isteyen kral, bölge meclislerinin onayını almak zorunda kaldı. Polonya tarihyazımı bunu, soyluların devlet üzerindeki denetiminin kurumsallaştığı an olarak okur.",
   kaynak:"Treccani, Enciclopedia Italiana (1931), J. Dąbrowski, «CASIMIRO IV, Iagellone, re di Polonia» https://www.treccani.it/enciclopedia/casimiro-iv-iagellone-re-di-polonia_(Enciclopedia-Italiana)/ — «alcune concessioni alla piccola nobiltà (statuti di Nieszawa 1454)» ; el-kitabi", yer_kon:[52.8676,18.6994],
   devlet:"polonya-erken", tasindi:"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)" },
-{"kimlik":"m-010143","toprak":true,"t":"1484-07-15","b":"Kili'nin Osmanlılarca alınması","tur":"toprak-kayip","onem":3,"dunya":2,"kapsam":"dis","etiket":["savas","konu-askeri"],"yer_id":"Kili","d":"Tuna ağzındaki liman Osmanlı eline geçti. Polonya'nın Karadeniz ticaretine açılan yolu daralmaya başladı.","kaynak":"kili","devlet":"polonya-erken","tasindi":"kronoloji_lehistan.js → KRONO-KUZEY-0929 (künye penceresi dışı; M-5416)","gun":"15 Temmuz 1484","ic_not":"Gün TDV kili (20 Cemâziyelâhir 889 / 15 Temmuz 1484; m-010144'teki alıntı); eski gün 14 Temmuz harita kırılmasından bir gün önceydi · duzelt-mora-3112"},
 { kimlik:"m-010191","toprak":false,  t:"1489-03-22", b:"İlk Osmanlı-Lehistan barış antlaşması", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"],
   

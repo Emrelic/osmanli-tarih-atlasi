@@ -25,21 +25,7 @@
 // YENİDEN YAZMASIN — `olaylar_ek8.js`de zaten var.
 // ---------------------------------------------------------------------------
 window.OLAYLAR_EK22 = [
-  { kimlik:"m-014230","toprak":true,  bolge:4,
-    t: "1794-01-01",
-    b: "Zend hânedanının sonu — İran'da Kaçar hâkimiyeti", yer_kon:[30.28,57.08],
-    k: "siyaset",
-    onem: 4,
-    dunya: 1,
-    kapsam: "dis",
-    etiket: ["devlet-kurulus", "hanedan", "konu-siyasi", "konu-hanedan"],
-    yer: "Kirman",
-    kisiler: "Ağa Muhammed Han · Lutf Ali Han",
-    d: "Zend hânedanının son hükümdarı Lutf Ali Han'ın yenilgisiyle 1751'de kurulan hânedan sona erdi ve İran'ın tamamı Ağa Muhammed Han'ın eline geçti. Kaçar Devleti'nin resmen kuruluşu iki yıl sonraya, Ağa Muhammed Han'ın Tahran'da şehinşahlık tacını giymesine (1796) tarihlenir; ancak tasarruf 1794'te devrolmuştur.", ic_not_d:"Atlas tasarrufu esas aldığı için Derbend'den Ahvaz'a kadar İran ve Kafkasya kayıtlarında Zend dönemi bu günde biter.",
-    gun:"1794", ic_not_gun:"1794 (TDV gün vermiyor — yıl hassasiyeti)",
-    kaynak: "zendler",
-    duygu: ["😔", "⚔️"]
-  },
+  { kimlik:"m-014230", toprak:true, bolge:4, t:"1794-01-01", b:"Zend hânedanının sonu — İran'da Kaçar hâkimiyeti", yer_kon:[30.28, 57.08], k:"siyaset", onem:4, dunya:2, kapsam:"dis", etiket:["devlet-kurulus", "hanedan", "konu-siyasi", "konu-hanedan", "askeri", "kayip", "konu-askeri"], yer:"Kirman", kisiler:"Ağa Muhammed Han · Lutf Ali Han", d:"Zend hânedanının son hükümdarı Lutf Ali Han'ın yenilgisiyle 1751'de kurulan hânedan sona erdi ve İran'ın tamamı Ağa Muhammed Han'ın eline geçti. Kaçar Devleti'nin resmen kuruluşu iki yıl sonraya, Ağa Muhammed Han'ın Tahran'da şehinşahlık tacını giymesine (1796) tarihlenir; ancak tasarruf 1794'te devrolmuştur. Genç Lutf Ali Han Kirman'da Kaçar kuvvetlerince yenilip ele geçirilmiş ve işkenceyle öldürülmüştü; Kirman şehri de misilleme olarak yağmalandı.", ic_not_d:"Atlas tasarrufu esas aldığı için Derbend'den Ahvaz'a kadar İran ve Kafkasya kayıtlarında Zend dönemi bu günde biter.", gun:"1794", ic_not_gun:"1794 (TDV gün vermiyor — yıl hassasiyeti)", kaynak:"zendler · Encyclopaedia Iranica, madde: LOṬF ʿALI KHAN ZAND", duygu:["😔", "⚔️"], kunye_disi:true, taraflar:["osmanli", "zend", "kacar", "iran"], yer_id:"Kirman", ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «Lütf Ali Han'ın yenilgisi — Zend hânedanı sona erdi» (m-014231, kronoloji_iran.js, 1794-01-01 · 1794) metni: «[Zend] Son Zend hükümdarı genç Lütf Ali Han, Kirman'da Kaçar kuvvetlerince yenilip ele geçirildi ve işkenceyle öldürüldü; Kirman şehri de misilleme olarak yağmalandı. Bu, Zend hânedanının sonu ve Kaçar birleşmesinin fiilî tamamlanışıydı.» notu: 1794 — yıl hassasiyeti · TDV `zendler`, `ilhanlilar`, `safeviler`, `kacarlar` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)" },
   { "taraflar": ["osmanli"], "kimlik":"m-017741","toprak":false, 
     "bolge": 3,
     "t": "1923-07-24",

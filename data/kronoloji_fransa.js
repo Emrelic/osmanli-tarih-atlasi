@@ -89,10 +89,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Philippe le Bel, kraliyet bürokrasisini ve merkezî otoriteyi güçlendiren, papalıkla ve Tapınak Şövalyeleri ile çatışacak bir hükümdarlık dönemi başlattı. Fransız krallığının Ortaçağ'ın sonuna doğru Avrupa'nın en güçlü merkezî devletine dönüşmesinin temeli bu dönemde atıldı.",
   kaynak:"standart ders kitabı bilgisi (Colin Jones, 'Cambridge Illustrated History of France') — bu madde için kaynak doğrudan görülmedi" },
 
-{ kimlik:"m-007920", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Grande Encyclopédie (archive), «Boniface VIII» https://www.larousse.fr/archives/grande-encyclopedie/page/1986 — «du 7 septembre 1303, où le pape fut insulté par Sciarra Colonna» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1303-09-07", b:"Anagni Baskını — Papa VIII. Bonifacius'un tutuklanması", tur:"kriz", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["din","siyaset","kriz","konu-siyasi","konu-din"],
-  d:"Philippe le Bel'in adamı Guillaume de Nogaret, papalık vergilendirme yetkisini kraliyete bağlamak isteyen Bonifacius'u İtalya'da bastırıp kısa süre tutsak etti; Papa bir ay sonra öldü. Olay, kilise ile krallık arasındaki üstünlük dengesinin krallık lehine döndüğü dönüm noktası sayılır.",
-  kaynak:"Larousse, Grande Encyclopédie (archive), «Boniface VIII» https://www.larousse.fr/archives/grande-encyclopedie/page/1986 — «du 7 septembre 1303, où le pape fut insulté par Sciarra Colonna»", yer_kon:[41.746,13.152] },
 
 { kimlik:"m-007973", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «papes d'Avignon» https://www.larousse.fr/encyclopedie/groupe-personnage/papes_d_Avignon/106906 — «de 1309 à 1376, firent d'Avignon la capitale de la papauté» ; standart ders kitabı bilgisi — gün bilinmiyor, YYYY-01-01","toprak":false,  t:"1309-01-01", b:"Papalığın Avignon'a taşınması", tur:"din", onem:3, dunya:3, kapsam:"dis", yer_id:"Avignon",
   etiket:["din","siyaset","konu-siyasi","konu-din"],
@@ -169,10 +165,6 @@ window.KRONOLOJI_FRANSA = [
   d:"V. Henry'nin sayıca çok daha küçük İngiliz ordusu, çamura saplanan Fransız şövalye kuvvetini neredeyse tamamen imha etti; Fransız soylularının büyük bölümü öldü ya da esir düştü. Bozgun, savaşın en karanlık on yılını başlattı ve beş yıl sonra Troyes Antlaşması'na giden yolu açtı.",
   kaynak:"Larousse, Encyclopédie, «bataille d'Azincourt» https://www.larousse.fr/encyclopedie/divers/bataille_d_Azincourt/106999 — «bataille d'Azincourt (25 octobre 1415)»", yer_kon:[50.467,2.133] },
 
-{ kimlik:"m-009358", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «traité de Troyes» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Troyes/147556 — «traité de Troyes (21 mai 1420)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", t:"1420-05-21", b:"Troyes Antlaşması — İngiliz veraset iddiasının tescili", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", 
-  etiket:["antlasma","hanedan","toprak-kayip","konu-askeri","konu-diplomasi","konu-hanedan"],
-  d:"VI. Charles, kızı Catherine'i V. Henry ile evlendirerek İngiliz kralını kendi vârisi ve naibi ilan etti; öz oğlu Dauphin Charles veraset dışı bırakıldı. Antlaşma iki tacı fiilen birleştirdi ve Fransa'nın bağımsız varlığını en kırılgan anına taşıdı.",
-  kaynak:"Larousse, Encyclopédie, «traité de Troyes» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Troyes/147556 — «traité de Troyes (21 mai 1420)»", yer_id:"Troyes" },
 
 { kimlik:"m-009454", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «sainte Jeanne d'Arc» https://www.larousse.fr/encyclopedie/personnage/sainte_Jeanne_dArc/125788 — «après quelques assauts, les Anglais lèvent le siège le 8 mai» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1429-05-08", b:"Jeanne d'Arc'ın Orléans kuşatmasını kaldırması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Orléans",
   etiket:["askeri","savas","din","konu-askeri","konu-din"],
@@ -437,10 +429,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa, asırlık düşmanı Habsburg Avusturya ile ittifak kurarak Prusya-İngiltere bloğuna karşı savaşa girdi; savaş Avrupa'da olduğu kadar Kuzey Amerika ve Hindistan'da da sürdü. Yedi yıl sonra imzalanacak Paris Antlaşması, Fransa'yı Kuzey Amerika sömürge imparatorluğunun neredeyse tamamından mahrum bırakacaktı.",
   kaynak:"Larousse, Encyclopédie, «Louis XV» https://www.larousse.fr/encyclopedie/personnage/Louis_XV/130430 — «en 1756, rompant avec la traditionnelle entente franco-prussienne, le roi opère le renversement des alliances»", kapsam_genis:true },
 
-{ kimlik:"m-013748","odak_yer":["Quebec","Montreal (Ville-Marie)"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Dictionnaire de l'Histoire de France (2005), «Paris (traité de) [1763]» https://www.larousse.fr/archives/histoire_de_france/page/923 — «confirmés par le traité de Paris le 10 février 1763» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":true,  t:"1763-02-10", b:"Paris Antlaşması — Yeni Fransa'nın kaybı", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", 
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Yedi Yıl Savaşları'nı bitiren antlaşmayla Fransa, Kanada'yı ve Mississippi'nin doğusundaki bütün topraklarını İngiltere'ye devretti; Fransız sömürge imparatorluğu Karayipler ve birkaç Hindistan mevkiine küçüldü. Yenilgi, mali ve askerî reform ihtiyacını görünür kılarak on beş yıl sonra Amerikan Bağımsızlık Savaşı'na müdahaleyi motive edecekti.",
-  kaynak:"Larousse, Dictionnaire de l'Histoire de France (2005), «Paris (traité de) [1763]» https://www.larousse.fr/archives/histoire_de_france/page/923 — «confirmés par le traité de Paris le 10 février 1763»", yer_id:"Paris" },
 
 { kimlik:"m-013884", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Louis XV» https://www.larousse.fr/encyclopedie/personnage/Louis_XV/130430 — «Le 10 mai 1774, il succombe à la petite vérole» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1774-05-10", b:"XVI. Louis'nin tahta çıkışı", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","konu-hanedan"],
@@ -468,10 +456,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Toplantı salonundan dışlanan Üçüncü Zümre temsilcileri, bir tenis kortunda toplanıp Fransa'ya yeni bir anayasa yazılana kadar dağılmayacaklarına yemin etti. Yemin, kendini 'Millet Meclisi' ilan eden zümrenin kraliyet otoritesine açık meydan okuyuşuydu.",
   kaynak:"Larousse, Encyclopédie, «serment du Jeu de paume» https://www.larousse.fr/encyclopedie/divers/serment_du_Jeu_de_paume/125894 — «serment du Jeu de paume (20 juin 1789)»" },
 
-{ kimlik:"m-014106", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Révolution française» https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733 — «14 juillet. Prise de la Bastille.» ; standart ders kitabı bilgisi — 14 Temmuz 1789 tarihi tartışmasız kabul görür","toprak":false,  t:"1789-07-14", b:"Bastille'in düşmesi", tur:"isyan", onem:5, dunya:5, kapsam:"ic", yer_id:"Paris",
-  etiket:["isyan","kriz","askeri","konu-askeri","konu-siyasi","konu-isyan"],
-  d:"Paris halkı, kraliyet cephaneliği ve siyasî tutukevi olarak simgeleşen Bastille kalesini bastı; olay bugün de Fransa'nın millî bayramı olarak kutlanır. Düşüş, İhtilâl'in soyut anayasal tartışmadan sokak eylemine, geri dönüşü olmayan bir devrime dönüştüğü andır.",
-  kaynak:"Larousse, Encyclopédie, «Révolution française» https://www.larousse.fr/encyclopedie/divers/R%C3%A9volution_fran%C3%A7aise/140733 — «14 juillet. Prise de la Bastille.» — 14 Temmuz 1789 tarihi tartışmasız kabul görür" },
 
 { kimlik:"m-014109", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «nuit du 4 août 1789» https://www.larousse.fr/encyclopedie/divers/nuit_du_4_ao%C3%BBt_1789/105784 — «Commencée le 4 août 1789, à 6 heures du soir» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1789-08-04", b:"Feodal İmtiyazların Kaldırılması Gecesi", tur:"reform", onem:4, dunya:4, kapsam:"ic", yer_id:"Paris",
   etiket:["reform","kanun","sosyal","konu-islahat","konu-sosyal","konu-hukuk"],

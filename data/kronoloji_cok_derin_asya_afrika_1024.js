@@ -112,12 +112,6 @@ window.KRONOLOJI_COK_DERIN_ASYA_AFRIKA_1024 = [
   kaynak:"Coedès, The Indianized States of Southeast Asia (1968) · Wolters, Early Indonesian Commerce (1967). Sayfa verilmedi.",
   taraflar:["tarumanagara"], etiket:["konu-siyasi"],
   ic_not_kaynak:"Hafızadan; To-lo-mo = Taruma özdeşliği yoruma dayanır, sayfa sınanmadı."},
-{ kimlik:"m-002287","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"0669-01-01", k:"siyasi", tur:"son", b:"To-lo-mo'nun Tang'a son elçiliği - Tarumanagara kaynaklardan kayboldu",
-  gun:"669 (yıl)", kisiler:"",
-  d:"669'daki elçilikten sonra Çin kaynaklarında To-lo-mo anılmaz; Batı Cava'nın siyasi merkezi sonraki yüzyıllarda Sunda ve Srivijaya etkisine girer.",
-  kaynak:"Coedès, The Indianized States of Southeast Asia (1968) · Cambridge History of Southeast Asia I (1992). Sayfa verilmedi.",
-  taraflar:["tarumanagara"], etiket:["konu-siyasi"],
-  ic_not_kaynak:"Hafızadan; 'sona erdi' sonucu kaynak sessizliğinden çıkarımdır."},
 
 // -- MELAYU (JAMBI) ----------------------------------------------------
 { kimlik:"m-002170","toprak":false,  onem:2, dunya:1, bolge_onem:1, puan_s:"v2", t:"0644-01-01", k:"siyasi", tur:"diplomasi", b:"Mo-lo-yu (Melayu) Tang sarayına elçi gönderdi",

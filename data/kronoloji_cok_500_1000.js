@@ -11,11 +11,6 @@
 // Haritada bugün GÖRÜNMEZ: motor ufku 1281 (arac/girdi.py UFUK) — kusur değil.
 // ============================================================================
 window.KRONOLOJI_COK_500_1000 = [
-  { kimlik:"m-002122","toprak":true,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2", t:"0637-02-02", k:"fetih",tur:"fetih", b:"Halep ve Kuzey Suriye şehirleri müslümanlara geçti",
-    gun:"16 H. / 637 (TDV yıl verir)", yer:"Halep", yer_id:"Halep",
-    d:"Yermük zaferinden sonra Suriye Bizans'ın elinden çıktı; 637'de Şeyzer, Kınnesrîn ve Halep, bir yıl sonra Antakya alındı.",
-    kaynak:"TDV: hulefa-yi-rasidin — '16’da (637) Şeyzer, Kınnesrîn, Halep, bir yıl sonra Antakya'",
-    taraflar:["hulefa-yi-rasidin","bizans"], etiket:["toprak-kazanc","konu-askeri"] },
 
 
   { kimlik:"m-002222","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"0652-01-01", k:"savas",tur:"savas", b:"Selmân b. Rebîa Derbend'i aşıp Hazar başşehri Belencer'e kadar ilerledi",
@@ -46,18 +41,7 @@ window.KRONOLOJI_COK_500_1000 = [
 
 
 
-  { kimlik:"m-003125","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"0870-01-01", k:"idari",tur:"idari", b:"Ahmed b. Tolun Katâi'yi kurup idare merkezini oraya taşıdı",
-    gun:"256 H. / 870 (TDV yıl verir)", yer:"Katâi (Fustat'ın kuzeydoğusu)", yer_id:"Kahire", kisiler:"Ahmed b. Tolun",
-    d:"Ordusu 100.000'i aşınca Ahmed b. Tolun, Fustat'ın kuzeydoğusunda Yeşkür dağı eteğinde Sâmerrâ benzeri Katâi semtini kurdu ve sarayını oraya taşıdı.",
-    kaynak:"TDV: tolunogullari — 'Katâi semtini tesis etti ve idare merkezini orada yaptırdığı saraya taşıdı (256/870)'",
-    ic_not_yer:"Fustat ve Katâi havuzda yok; ikisi de bugünkü Kahire'nin içinde ⇒ yer_id Kahire (kamera odağı).",
-    taraflar:["tolunogullari"], etiket:["konu-siyasi"] },
 
-  { kimlik:"m-003279","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"0896-01-01", k:"hukumdar",tur:"hukumdar", b:"Humâreveyh Dımaşk'ta öldürüldü; yerine oğlu Ceyş geçti",
-    gun:"282 H. / 896 (TDV yıl verir)", yer:"Dımaşk", yer_id:"Şam", kisiler:"Humâreveyh · Ebü'l-Asâkir Ceyş",
-    d:"Tolunoğulları'nın en parlak devrini yaşatan Humâreveyh, Dımaşk'ta uyurken hizmetçilerince öldürüldü; devlet adamları büyük oğlu Ceyş'e biat etti ve hânedan yıkılış sürecine girdi.",
-    kaynak:"TDV: tolunogullari — 'Dımaşk’ta bulunduğu sırada hizmetçileri tarafından geceleyin uyurken öldürüldü (282/896)'",
-    taraflar:["tolunogullari"], etiket:["konu-siyasi"] },
 
   { kimlik:"m-003406","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"0911-01-01", k:"toprak-kayip", tur:"siyasi", b:"Sâmânîler Zerenc'i aldı; Saffârîler'in Leysî kolu sona erdi",
     gun:"Receb 298 / Mart 911 (gün bilinmiyor)", yer:"Zerenc", yer_id:"Zerenc (Sîstan)",

@@ -500,10 +500,6 @@ window.KRONOLOJI_ALMANYA = [
   kaynak:"Blackbourn — Bismarck'ın 23 Eylül 1862 başbakanlık ataması" },
 
 
-{ kimlik:"m-015854","toprak":false,  t:"1866-08-23", devlet:"prusya", b:"Prag Barışı — Avusturya'nın Alman meselesinden çekilmesi", tur:"antlasma", onem:5, dunya:4, kapsam:"ic", yer_id:"Prag",
-  etiket:["diplomasi","bolunme","brandenburg-prusya","konu-siyasi","konu-diplomasi"],
-  d:"Königgrätz'deki askerî yenilginin ardından imzalanan Prag Barışı, Avusturya'yı Alman Konfederasyonu'ndan tamamen çıkardı ve Prusya'nın Kuzey Almanya'da tartışmasız önderliğini kabul ettirdi. Üç asırdır süren Avusturya-Prusya rekabeti bu antlaşmayla Prusya lehine kesin olarak sonuçlandı.",
-  kaynak:"Blackbourn — Prag Barışı'nın 23 Ağustos 1866 imzası, Königgrätz'in (3 Temmuz) siyasî sonucu" },
 
 { kimlik:"m-015872","toprak":true,  odak_yer:["Berlin"], t:"1867-04-16", devlet:"prusya", b:"Kuzey Alman Konfederasyonu Anayasası'nın kabulü", tur:"anayasa", onem:5, dunya:3, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["idari","siyaset","brandenburg-prusya","islahat","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],

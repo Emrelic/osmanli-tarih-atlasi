@@ -428,12 +428,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Kılıcarslan, keşiş Pierre l'Ermite idaresindeki köylü ve maceracılardan oluşan Halk Haçlı Seferi ordusunu 1 Zilkade 489 / 21 Ekim 1096'da hemen hemen tamamen imha etti.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-005076","toprak":true,  ayni:"m-005075", taraflar:["selcuklu"], t:"1097-06-19", b:"I. Haçlı Seferi: İznik Bizans'a teslim edildi, başkent Konya'ya taşındı", tur:"toprak-kayip",
-  onem:5, dunya:4, kapsam:"dis", etiket:["İznik", "I. Haçlı Seferi", "başkent", "konu-askeri", "konu-idari"],
-  yer_id:"İznik",
-  d:"I. Haçlı Seferi ordusunun kuşattığı İznik'te yardım ümidi kalmayan Selçuklu garnizonu, Bizans kumandanı Manuel Butumites'le anlaşarak şehri 19 Haziran 1097'de Bizans'a teslim etti; şehir Haçlılara değil Bizans'a geçti. Başkentini kaybeden I. Kılıcarslan, devletin merkezini Orta Anadolu'da Konya'ya taşımak zorunda kaldı — bu, Selçuklu tarihinin en kalıcı stratejik dönüşümlerinden biridir.",
-  kaynak:"selcuklular",
-  ic_not_kaynak:"IZNIK-1097-1010: başlık 'I. Haçlı Seferi İznik'i aldı' idi — TDV'ye göre şehir Haçlılara DEĞİL Bizans'a teslim edildi (D206). TDV `iznik` gövdesi GET 200 (10 Ekim 2026), birebir: \"… gören Türkler, Bizans Kumandanı Manuel Butumites’le anlaşarak şehri ona teslim ettiler (19 Haziran 1097).\" · TDV `haclilar`: \"Yardım alma ümidi kalmayan İznik garnizonu da şehri Bizans imparatoruna teslim etmeyi tercih etti (19 Haziran 1097). İznik’i ele geçirip yağmalayamayan Haçlılar bir hafta sonra …\" · TDV `selcuklular` (kaynak alanı) yalnız ay verir: \"… İznik kaybedildi (Haziran 1097) …\"; gün iznik/haclilar'dan. · TDV `konya`: \"Selçuklular’ın İznik’i 19 Haziran 1097’de Bizans’a teslim etmesi üzerine Selçuklu hükümdar ailesi tarafından Konya başşehir olarak seçildi.\"" },
 
 
 { kimlik:"m-005147","toprak":false,  taraflar:["selcuklu"], t:"1101-01-01", b:"Niksar'da Haçlı ordusunun yok edilmesi", tur:"savas",
@@ -512,11 +506,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Bizans İmparatoru I. Manuel Komnenos, Selçuklu başkenti Konya'yı ele geçirmek amacıyla düzenlediği büyük seferde Frigya'daki Myriokephalon (Miryokefalon) geçidinde II. Kılıçarslan'a ağır bir yenilgiye uğradı (17 Eylül 1176). Bizans'ın Anadolu içlerine yönelik son büyük askerî girişimi olan bu bozgun, Anadolu'nun Türkleşmesinin artık geri döndürülemez olduğunu tescil etti — çağdaşları bu zaferi ikinci bir Malazgirt olarak andı.",
   kaynak:"selcuklular", yer_kon:[38.2967,29.735] },
 
-{ kimlik:"m-006008","toprak":true,  taraflar:["selcuklu"], t:"1178-01-01", b:"Danişmendli topraklarının Selçuklu Devleti'ne ilhakı", tur:"toprak-kazanc",
-  onem:5, dunya:2, kapsam:"ic", etiket:["Danişmendliler", "ilhak", "Kayseri", "Malatya", "konu-askeri", "konu-siyasi"],
-  yer_id:"Kayseri",
-  d:"574'te (1178) Kayseri, Sivas, Niksar, Tokat, Amasya ve Malatya'yı elinde tutan Danişmendli topraklarının Selçuklu topraklarına katılmasıyla hem siyasî-millî birlik kuruldu hem de Anadolu Selçuklu Devleti büyük bir devlet durumuna yükseldi.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-006080","toprak":true,  taraflar:["selcuklu"], t:"1184-01-01", b:"II. Kılıcarslan'ın ülkeyi on bir oğlu arasında taksimi", tur:"bolunme",
   onem:4, dunya:2, kapsam:"ic", etiket:["taksim", "şehzadeler", "konu-siyasi"],
@@ -600,11 +589,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. İzzeddin Keykâvus Şevval 616 (Ocak 1220) içinde Viranşehir yakınında öldü; kardeşi I. Alâeddin Keykubad Sivas'ta sultan ilân edilip ardından Konya'da halifenin de tasdikiyle tahta oturdu.",
   kaynak:"keykubad-i" },
 
-{ kimlik:"m-006705","toprak":true,  taraflar:["selcuklu"], t:"1222-01-01", b:"Alanya (Kalonoros)'ın fethi ve tersanenin kuruluşu", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Alanya","tersane","Akdeniz","imar","islahat","konu-askeri","konu-imar","konu-islahat"],
-  yer_id:"Alanya",
-  d:"I. Alâeddin Keykubad, Antalya'nın doğusundaki Kalonoros Kalesi'ni 619 (1222) yılında alıp yeniden inşa ettirerek Alâiye adını verdi; burada bir tersane kurdurdu.",
-  kaynak:"keykubad-i" },
 
 { kimlik:"m-006720","toprak":false,  odak_yer:["Antalya","Alanya"], taraflar:["selcuklu"], t:"1223-01-01", b:"Venedik ve Kıbrıs Frankları ile ticarî antlaşmalar", tur:"idari",
   onem:2, dunya:1, kapsam:"dis", etiket:["Venedik", "Kıbrıs", "ticaret antlaşması", "konu-idari", "konu-diplomasi"],
@@ -1240,11 +1224,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Aydınoğulları donanması Ege'deki deniz gücünü göstererek Sakız adasına akın düzenledi. Bu, beyliğin erken dönem deniz seferlerinden biridir.",
   kaynak:"aydinogullari" },
 
-{ taraflar: ["aydin", "bizans"], kimlik:"m-008171","toprak":true,  t:"1329-01-01", b:"İzmir Liman Kalesi'nin (Aşağı Kale) fethi", tur:"toprak-kazanc",
-  onem:5, dunya:2, kapsam:"dis", etiket:["İzmir", "liman", "Martino Zaccaria", "Ceneviz", "konu-askeri", "konu-ulastirma"],
-  yer:"İzmir, Urla", yer_id:"İzmir",
-  d:"Aydınoğulları, Umur Bey'in kuşatmasıyla İzmir'in liman kesimini (Aşağı Kale) Ceneviz beyi Martino Zaccaria'dan aldı; şehrin yukarı kalesi (Kadifekale) 1317'den beri Aydınoğulları'ndaydı. İzmir kısa sürede beyliğin donanma üssü ve fiilî başkenti hâline geldi.",
-  kaynak:"aydinogullari · H. Arslan, İnsan ve Toplum Bilimleri Araştırmaları Dergisi 5/2 (2016) · F. Adıtatar, Tarih Araştırmaları Dergisi 39/68 (2020), s. 183 ve 199" },
 
 { kimlik:"m-008228","toprak":false,  taraflar:["aydin"], t:"1334-01-01", b:"Mehmed Bey'in ölümü, Umur Bey'in cülûsu", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["Umur Bey", "cülus", "hükümdar", "konu-kisiler", "konu-hanedan"],
