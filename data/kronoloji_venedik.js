@@ -105,10 +105,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"14-15 Haziran 1310'da patrisyenler Baiamonte Tiepolo ve Marco Querini rejimi devirmeye kalkıştı ve başarısız oldu. Sonucunda Onlar Konseyi kuruldu, 15 Haziran Aziz Vitus günü olarak devlet bayramı ilan edildi. Konsey cumhuriyetin en korkulan ve en uzun ömürlü kurumu olacaktı.",
   kaynak:"Treccani, 'Le istituzioni della repubblica' / 'Politica e giustizia': \"congiura del 14-15 giugno 1310\"; Onlar Konseyi'nin kuruluşu ve 15 Haziran'ın devlet bayramı ilanı" },
 
-{ kimlik:"m-008290","toprak":true,  t:"1339-01-24", b:"Treviso'nun alınması — ilk Terraferma tecrübesi", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis", yer_id:"",
-  etiket:["toprak-kazanc","konu-askeri"],
-  d:"Mastino della Scala'ya karşı Floransa ile ittifak hâlinde yürütülen savaş, Treviso'nun işgaliyle sonuçlandı ve şehir Venedik'in doğal art bölgesi sayıldı. 1339-1381 arasındaki Treviso hâkimiyeti, cumhuriyetin ilk mütevazı toprak devleti tecrübesidir.",
-  kaynak:"Treccani, 'La conquista della terraferma': 1336-1339 savaşı Treviso'nun işgaliyle sonuçlandı, şehir Venedik'in doğal \"contado\"su sayıldı; \"La dominazione veneziana di Treviso tra il 1339 e il 1381 rappresenta la prima modesta esperienza di dominio territoriale\" · Dikkat: GÜN DOĞRULANMADI", yer_kon:[45.6669,12.2431] },
 
 { kimlik:"m-008423","toprak":false,  t:"1348-01-01", b:"Kara Ölüm", tur:"kriz", onem:4, dunya:3, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","ekonomi","konu-siyasi","konu-ekonomi","afet","afet-salgin"],
@@ -134,18 +130,6 @@ window.KRONOLOJI_VENEDIK = [
   etiket:["askeri","konu-askeri"],
   d:"Ceneviz, Macaristan ve Padova ile birleşerek Venedik'i kuşatma altına aldı. Cumhuriyetin varlığı, kurulduğundan beri hiç olmadığı kadar tehdit altındaydı.",
   kaynak:"Treccani, Enciclopedia Italiana, 'Chioggia' (arama özeti: savaş 1378-1381, Torino Barışı ile biter; sayfa AÇILMADI) · yalnız yıl teyitli (1378); gün (1 Temmuz) DOĞRULANMADI" },
-
-{ kimlik:"m-008758","toprak":true,  t:"1379-08-16", b:"Chioggia'nın düşüşü — düşman lagünün içinde", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Venedik",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Ceneviz donanması Chioggia'yı alarak lagünün içine kadar girdi; Venedik tarihinde düşmanın şehre bu kadar yaklaştığı başka bir an yoktur. Cumhuriyet bütün servetini seferber edip donanmasını yeniden kurdu.",
-  kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; birebir cümle; V9a ajan özeti tek başına sayılmadı): Treccani, Storia di Venezia, 'La lotta contro Genova', https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ — «s'impadroniscono di Chioggia (16 agosto 1379)» · Treccani DBI 'DANDOLO, Leonardo': «quando era già caduta in mano genovese (16 agosto)»",
-  ic_not:"DOĞRULANDI (V9a, Treccani Storia di Venezia + DBI Dandolo): 16 Ağustos 1379." },
-
-{ kimlik:"m-008768","toprak":true,  t:"1380-06-24", b:"Chioggia'nın geri alınması — kuşatanın kuşatılması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Venedik",
-  etiket:["askeri","konu-askeri"],
-  d:"Vettor Pisani ve Carlo Zeno'nun donanmaları Chioggia'daki Ceneviz filosunu kanallara hapsedip teslim aldı. Venedik belleğinde bu, kaybedilmiş sayılan bir savaşın halkın seferberliğiyle kazanılmasının simgesidir.",
-  kaynak:"KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; birebir cümle; V9a ajan özeti tek başına sayılmadı): Treccani, Dizionario Biografico degli Italiani, 'DANDOLO, Leonardo', https://www.treccani.it/enciclopedia/leonardo-dandolo_(Dizionario-Biografico)/ — «riconquista di Chioggia (24 giugno 1380)» · Treccani Storia di Venezia 'La lotta contro Genova': «nel giugno 1380 i Genovesi sono costretti ad arrendersi»",
-  ic_not:"DOĞRULANDI (V9a, Treccani DBI Dandolo; Storia di Venezia ay düzeyinde uyumlu): 24 Haziran 1380." },
 
 { kimlik:"m-008786", t:"1381-08-08", b:"Torino Barışı — Ceneviz rekabetinin kırılması ve otuz ailenin konseye alınması", tur:"antlasma", onem:5, dunya:2, kapsam:"dis", yer_id:"Torino",
   etiket:["antlasma","anayasa","konu-diplomasi","konu-islahat","konu-hukuk"],

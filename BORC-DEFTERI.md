@@ -5838,6 +5838,71 @@ Harita düzeltmeleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşud
 - [ ] B-AFRIKA3-0101-19 (denenmedi): Eksik noktalar: Alkalava, Kombo (Gambiya güneyi, 1889 öncesi), Albreda Fransız ticarethanesi (1857’ye dek).
 - [ ] B-AFRIKA3-0101-20 (bulunamadı): Metin satırları, okunan kaynakta cevap yok: m-025045, m-016385, m-028715, m-028814, m-031898, m-024955, m-010897, m-011471, m-016008, m-030348, m-028880, m-023767, m-016367, m-028861, m-018774, m-028279/m-028280 (Harar günü, ayrıca ikiz), m-031079, m-028449.
 - [ ] B-AFRIKA3-0101-BAMUM (1.01.2027, birlesik16): `bamum` künyesinin bitişi, m-028910 ve Fumban noktasının Fransız dönemi 1916-02-16’da; gün kaynaksız. K. J. Orosz (Cahiers d’études africaines 2015, par. 12 ve dipnot 17) İngilizlerin 1915’te Fumban’a girdiğini, ülkenin 1916 sonunda Fransız bölgesine geçtiğini yazar. Yalnız Alman himayesi etiketi 1915’e çekildi; 1915-1916 İngiliz işgali haritada yok. İkinci kaynak DENENMEDİ. Künye, madde ve nokta birlikte düzeltilmeli.
+
+## DUZELT-ITALYA-0101 (KASA’nın İtalya bulguları, 1 Ocak 2027, MAC alt ajanı)
+Hüküm listesi: `denetim/DUZELTME-ITALYA-0101.tsv` · motor işleri: `denetim/MOTOR-LISTE-ITALYA-0101.md`
+- [ ] B-ITALYA-0101-01 (denenmedi): satır 1 (t#1) — Korsika’nın 1281-1284 sahibi okunmadı.
+- [ ] B-ITALYA-0101-02 (denenmedi): satır 3 (t#1) — Midilli 1333 ve Foça’nın Ceneviz dönemi.
+- [ ] B-ITALYA-0101-03 (denenmedi): satır 7 (t#1) — Trablus 1355: m-594002 maddesi var; haritada kısa Ceneviz işgali için gün ve bitiş okunmadı.
+- [ ] B-ITALYA-0101-04 (denenmedi): satır 9 (t#1) — Magosa’nın 1373/74-1464 Ceneviz dönemi.
+- [ ] B-ITALYA-0101-05 (denenmedi): satır 19 (m-013462) — 1755-68 Paoli yönetimi: Corte ve iç kesim noktası, gün ve koordinat.
+- [ ] B-ITALYA-0101-06 (denenmedi): satır 28 (m-032506) — İyon adaları ve İnebahtı 1294-1362 sahipleri.
+- [ ] B-ITALYA-0101-07 (denenmedi): satır 32 (m-010267) — 1495 ve 1501-03 Fransız işgalinin Napoli dışındaki şehirleri.
+- [ ] B-ITALYA-0101-08 (denenmedi): satır 35 (m-014367) — Partenopea’nın Napoli dışındaki şehirleri.
+- [ ] B-ITALYA-0101-09 (denenmedi): satır 46 (m-009155) — Verona 1404 Nisan-Mayıs Scaligeri dönüşü: künye uzatımı okunmadı.
+- [ ] B-ITALYA-0101-10 (denenmedi): satır 48 (m-010322) — 1499-1512 Fransız işgalinin Milano dışı şehirleri.
+- [ ] B-ITALYA-0101-11 (denenmedi): satır 52 (m-010585) — Parma-Piacenza 1515-21 Fransız yönetimi.
+- [ ] B-ITALYA-0101-12 (denenmedi): satır 57 (m-014283) — 1796-1859 Lombardiya’nın antlaşma/işgal ayrımı (Campo Formio, Zürih): bütün şehir grubunu birlikte taşımak gerekir.
+- [ ] B-ITALYA-0101-13 (denenmedi): satır 58 (m-015441) — 1848 Milano geçici hükümeti: EI «milano» https://www.treccani.it/enciclopedia/milano_(Enciclopedia-Italiana)/ 18-22 Mart ve 6 Ağustos’u veriyor; künye/renk yok.
+- [ ] B-ITALYA-0101-14 (denenmedi): satır 63 (m-012294) — Castro Dükalığı 1537-1649: nokta, künye ve renk yok.
+- [ ] B-ITALYA-0101-15 (denenmedi): satır 67 (m-976003) — Avusturya garnizonları Ancona, Bologna, Ferrara 1849-59: bitiş günleri okunmadı.
+- [ ] B-ITALYA-0101-16 (denenmedi): satır 70 (m-951011) — Umbria-Marche 1860: dilimler ele geçirme gününde; 17 Aralık kararnamesine taşımak bütün şehir grubunu ister.
+- [ ] B-ITALYA-0101-17 (denenmedi): satır 72 — Bologna/Ferrara 1796-97: Tolentino öncesi isg ayrımı.
+- [ ] B-ITALYA-0101-18 (denenmedi): satır 77 (m-023992) — Faucigny/Gex 1355 öncesi sahipleri.
+- [ ] B-ITALYA-0101-19 (denenmedi): satır 79 (t#1) — Gex/Thonon/Annemasse 16 Ocak 1536 ve Chambéry günleri.
+- [ ] B-ITALYA-0101-20 (denenmedi): satır 87 (m-014356) — Savoya-Nice Eylül 1792 işgal günleri.
+- [ ] B-ITALYA-0101-21 (denenmedi): satır 89 (m-015689) — Nice-Savoya: imza 24 Mart 1860, s: 14 Haziran; imza gününe taşımak 10+ şehri ve Fransız maddelerini etkiler.
+- [ ] B-ITALYA-0101-22 (denenmedi): satır 103 (m-014287) — satır 72 ile aynı.
+- [ ] B-ITALYA-0101-23 (denenmedi): satır 104 (m-024695 / m-025438) — Ferrara’nın papalık vekilliği, Modena-Reggio’nun imparatorluk bağı: tabi günleri.
+- [ ] B-ITALYA-0101-24 (bulunamadı): satır 106 (m-024030 / m-200083) — 26 Ocak 1363 günü okunmadı; maddeler yıl hassasiyetinde bırakıldı. EI «tirolo» https://www.treccani.it/enciclopedia/tirolo_(Enciclopedia-Italiana)/ yalnız 1363.
+- [ ] B-ITALYA-0101-25 (bulunamadı): satır 108 (m-026609) — Trento 1796-97 işgalinin bitiş günleri okunan maddede yok.
+- [ ] B-ITALYA-0101-26 (denenmedi): satır 113 (m-991019) — Trapani ve Siraküza’nın 1734-35 teslim günleri.
+- [ ] B-ITALYA-0101-27 (denenmedi): satır 129 (m-011527) — Ülgün noktası (20 km Bar; aynı gün el değişir).
+- [ ] B-ITALYA-0101-28 (denenmedi): satır 134 (m-974003) — Girit/Morea savaşları: s: ile isg: ayrımı (1645-69, 1684-99) büyük şehir grubunu ister.
+- [ ] B-ITALYA-0101-29 (denenmedi): satır 135 — Venedik künyesi 12 Mayıs 1797, Dalmaçya-Korfu 17 Ekim: EI «dalmazia» https://www.treccani.it/enciclopedia/dalmazia_(Enciclopedia-Italiana)/ Mayıs sonrası başsızlık ve Ağustos Avusturya işgalini veriyor; künyesiz ara dönem için karar gerekir.
+- [ ] B-ITALYA-0101-30 (denenmedi): satır 146 (m-026902) — Trento 1809-10 Bavyera/İtalya sınırı.
+- [ ] B-ITALYA-0101-31 (denenmedi): satır 147 (m-940648) — 16-28 Nisan 1814 Lombardiya: Milano m-014729’a (28 Nisan) göre; Bergamo-Brescia-Mantova günleri.
+- [ ] B-ITALYA-0101-32 (denenmedi): satır 150 (m-990101) — 1799-07-28..1800-06-04 künye kesintisi.
+- [ ] B-ITALYA-0101-33 (denenmedi): satır 154 (m-008295, m-008329) — Bellinzona, Locarno 1340/42 öncesi Rusca.
+- [ ] B-ITALYA-0101-34 (denenmedi): satır 161 (m-940670) — mantua künyesi 1708-06-30’da bitiyor, harita kırılması 1707-03-13’te (Milano sözleşmesi): Mantova kaydıyla künye arasında 15 ay fark var.
+- [ ] B-ITALYA-0101-35 (bulunamadı): satır 164 (m-025231, m-011220) — Siena’da İspanyol garnizonunun başlangıcı okunan maddede yok; m-025231→m-011220.
+- [ ] B-ITALYA-0101-36 (denenmedi): satır 170 (m-026661) — Lucca-Piombino Prensliği: künye rengi yok, MOTOR-LISTE.
+- [ ] B-ITALYA-0101-37 (denenmedi): satır 174 (m-023720) — ikiz künye: boya anahtarı gerektirir, MOTOR-LISTE.
+- [ ] B-ITALYA-0101-38 (denenmedi): satır 185 (m-025236) — korsika-cumhuriyeti toprağı: satır 19.
+- [ ] B-ITALYA-0101-39 (bulunamadı): satır 202 — 1588 Savoya işgalinin günü okunan maddede yok.
+- [ ] B-ITALYA-0101-40 (denenmedi): satır 204 (m-023583) — Montefeltro 1281-1474 komşu noktaları.
+- [ ] B-ITALYA-0101-41 (bulunamadı): satır 206 — 1460-63 kazanımı EI «san-marino» https://www.treccani.it/enciclopedia/san-marino_(Enciclopedia-Italiana)/ : «accrebbe il suo territorio» yıl düzeyinde; 1503 işgali okunan metinde yok.
+- [ ] B-ITALYA-0101-42 (denenmedi): satır 226 (m-026694) — 1801/1802 Ligurya anayasası günü okunmadı.
+- [ ] B-ITALYA-0101-43 (denenmedi): satır 230 (m-023609, m-024857) — Malatesta Rimini ayrı renk: boya anahtarı, MOTOR-LISTE; m-023609 tabanda.
+- [ ] B-ITALYA-0101-44 (denenmedi): satır 231 (m-027527, m-027538) — 1848 Veneto şehirleri (Padova, Treviso, Udine).
+- [ ] B-ITALYA-0101-45 (denenmedi): satır 235 (m-024244) — Cuneo dilimi visconti’ye taşındı; künye silme boya anahtarı ister, MOTOR-LISTE.
+- [ ] B-ITALYA-0101-46 (denenmedi): Cenova tabi: 1311, 1318, 1353-56 Giovanni Visconti, 1458-61, 1488, 1499-1528 yabancı senyörlük uçları.
+- [ ] B-ITALYA-0101-47 (denenmedi): Yeni nokta adayları: Sanremo, Imperia, Albenga, Sarzana, Tortona, Trino, Alba, Acqui, Mistra, Corte, Calvi.
+- [ ] B-ITALYA-0101-48 (denenmedi): Aquileia 1077 yalnız yıl (3 Nisan günü okunan kaynakta yok, kaldırıldı); Trento 31 Mayıs 1027 günü künyedeki okumadan.
+- [ ] B-ITALYA-0101-49 (denenmedi): Treviso 1329-1339 (Della Scala), Reggio nell’Emilia 1290-1306 (Este) ve 1335-1404 (Gonzaga, Visconti) sahipleri yazılmadı; noktalar 1339 ve 1409’da başlıyor.
+- [ ] B-ITALYA-0101-50 (denenmedi): Sicilya şehirlerinin 1718-07-01 İspanyol işgali başlangıcını anan madde yok (Palermo, Messina, Katanya, Sirakuza, Trapani, Agrigento).
+- [ ] B-ITALYA-0101-51 (denenmedi): Ancona 1799-09-30 Fransız işgali başlangıcını adıyla anan madde yok.
+- [ ] B-ITALYA-0101-52 (denenmedi): Parma ve Piacenza 1814-02-14 Avusturya girişini adıyla anan madde yok.
+- [ ] B-ITALYA-0101-53 (denenmedi): Piacenza 1745-09-05 İspanyol girişini adıyla anan madde yok.
+- [ ] B-ITALYA-0101-54 (denenmedi): Novara 1499-09-06 ve 1500-02-03 Fransız işgal uçlarını adıyla anan madde yok.
+- [ ] B-ITALYA-0101-55 (denenmedi): Roma’da 1867-1870 Fransız garnizonu; dönüş ve çekiliş günü.
+- [ ] B-ITALYA-0101-56 (denenmedi): Yeni Toskana ve Piyemonte noktalarında (Livorno, Montalcino) 1799 ve 1800-01, Arezzo’da 1799 Fransız işgali yazılmadı; EI «Livorno» bu günleri vermiyor.
+- [ ] B-ITALYA-0101-57 (denenmedi): Yeni noktaların 1797 sonrası zinciri aynı devletin komşu şehrinden alındı (Padova, Modena, Floransa, Cenova, Torino, Siena); EI ile sınananlar: Vicenza, Treviso, Reggio, Arezzo (tutuyor), Livorno (maddede gün yok). Ötekiler, Reggio 1799-1800, Treviso 1848 ve Chioggia 1848-49 okunmadı.
+- [ ] B-ITALYA-0101-58 (bulunamadı): Arezzo 1384 satışının, Livorno 1421 satışının, Savona 1528’in günü; yıl düzeyinde yazıldı.
+- [ ] B-ITALYA-0101-59 (denenmedi): Bolonya 1354-60 Oleggio ve 1360-1506 papalık üst egemenliği ayrı gösterilmedi.
+- [ ] B-ITALYA-0101-60 (denenmedi): Volterra’nın 1281-1361 ve Parma’nın 1303-16, 1330-35 (Rossi), 1341-44 (Da Correggio) dönemleri beyanlı boşluk; künye ve renk yok; papalığın Parma’daki bitiş günü belgesiz.
+- [ ] B-ITALYA-0101-61 (denenmedi): Gezinin aynı konudaki satırları (B-GEZI-KASA-3112-ITALYA-*, dal gezi-kafkas-3112, 92 satır) bu listeyle kapatılır; birleşirken iki kez sayılmasın.
+- [ ] B-ITALYA-0101-62 (okunmadı): TDV, DergiPark, HLS ve JSTOR kapalı; TDV’ye karşı değişiklik yapılmadı.
 - [ ] B-GENELKUSUR-0101-1 (1.01.2027, birlesik16): Pirlepe, 1410-02-13 ve 1411-02-17 — Fetret kırılmaları Manastır zincirinden devralındı, kaynaklar şehri adıyla anmaz; m-009232 ve m-009252 olayı Pirlepe’ye bağlamaz, kameradan çıkarıldı — şehre özgü kaynak DENENMEDİ.
 - [ ] B-GENELKUSUR-0101-2 (1.01.2027, birlesik16): Belfort, 1944-08-20 — gün Reims kaydından devralındı; kent Kasım 1944’e kadar Alman işgalindeydi, m-018350 Belfort’u kapsamaz, ad eklenmedi — kaynak DENENMEDİ.
 - [ ] B-GENELKUSUR-0101-3 (1.01.2027, birlesik16): Dongola, 1504-01-01 — Nûbe’den Func’a geçiş günü kaynaksız; m-937005 Alve’nin (Soba) sonunu anlatır, Dongola’yı kapsamaz, ad eklenmedi — kaynak DENENMEDİ.

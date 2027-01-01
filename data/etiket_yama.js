@@ -5814,11 +5814,6 @@ window.ETIKET_YAMA = {
     "sebep": "etiketi VAR, baslikta ve govdede yapim isareti YOK"
    },
    {
-    "t": "1348-01-01",
-    "b": "Kara Ölüm'ün Siena'yı vurması — katedral genişletme projesinin terki",
-    "sebep": "etiketi VAR, baslikta ve govdede yapim isareti YOK"
-   },
-   {
     "t": "1419-10-20",
     "b": "Jacopo della Quercia'nın Fonte Gaia'sı — Campo'nun anıtsal çeşmesi",
     "sebep": "etiketi VAR, baslikta ve govdede yapim isareti YOK"
@@ -6746,14 +6741,6 @@ window.ETIKET_YAMA = {
    },
    {
     "dosya": "kronoloji_italya.js",
-    "t": "1348-01-01",
-    "b": "Kara Ölüm'ün Siena'yı vurması — katedral genişletme projesinin terki",
-    "etiket_oneri": [
-     "afet-salgin"
-    ]
-   },
-   {
-    "dosya": "kronoloji_italya.js",
     "t": "1908-12-28",
     "b": "Messina Depremi",
     "etiket_oneri": [
@@ -6803,7 +6790,7 @@ window.ETIKET_YAMA = {
    },
    {
     "dosya": "kronoloji_italya_sehir.js",
-    "t": "1348-06-01",
+    "t": "1348-01-01",
     "b": "Kara Ölüm'ün Siena'yı vurması — Dokuzlar rejiminin can damarının kesilmesi",
     "etiket_oneri": [
      "afet-salgin"
