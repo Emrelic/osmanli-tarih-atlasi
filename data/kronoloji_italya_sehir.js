@@ -724,13 +724,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Keman tekniğini kökten değiştirecek olan Paganini, cumhuriyetin son on beş yılında Cenova'da doğdu. Şehir bugün onun 'Il Cannone' adlı Guarneri kemanını belediye mülkü olarak saklar. Siyasî olarak sönen cumhuriyet, kültürel olarak son büyük ismini yetiştirdi.",
   kaynak:"Niccolo Paganini: celebre violinista genovese (Italyanca biyografi, archive.org tam metin, ~1903) https://archive.org/details/niccolopaganini00brungoog - kitapta Vico Fosse del Colle 38 Cenova'daki dogum evi kitabesi: 'il giorno XXVII di ottobre dell'anno MDCCLXXXII nacque Niccolo Paganini' - 27 Ekim 1782 teyit (yazar adi okunmadi; kitabe alintisi)" },
 
-{ taraflar: ["cenova"], kimlik:"m-014316","toprak":true,  t:"1797-06-14",
-  b:"Cumhuriyetin ilgası — Ligurya Cumhuriyeti'nin kurulması",
-  tur:"son", onem:5, dunya:3, kapsam:"ic",
-  etiket:["son","isgal","anayasa","konu-askeri","konu-siyasi","konu-islahat","konu-hukuk"],
-  yer_id:"Cenova",
-  d:"Napolyon'un baskısıyla 1576 anayasası kaldırıldı, doge ve Altın Kitap soyluluğu ilga edildi; yerine Fransız modeline göre Ligurya Cumhuriyeti kuruldu. Yedi yüz doksan iki yıllık Cenova Cumhuriyeti böylece sona erdi. Venedik'ten yalnız bir buçuk ay sonra, İtalya'nın iki büyük deniz cumhuriyeti aynı yaz aynı elden yıkıldı.",
-  kaynak:"TDV 'italya'; Graziani, Histoire de Gênes" },
 
 { taraflar: ["ligurya-cumhuriyeti", "fransa-cumhuriyet"], kimlik:"m-014486", ic_not:"Gün: Treccani Enciclopedia Italiana «Napoleone I»: «riunì Genova all'impero (4 giugno 1805)» — ilhak tasarrufu; Apennins, Gênes ve Montenotte departmanlarının düzenlenmesi 4 Ekim 1805'tedir ve ayrı bir olaydır (Treccani'nin iki maddesi iki ayrı olayı tarihliyor).","toprak":true,  t:"1805-06-04",
   b:"Ligurya'nın Fransa'ya ilhakı — devlet olarak varlığın bitişi",
