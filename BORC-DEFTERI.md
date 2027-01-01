@@ -6154,3 +6154,32 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-KUTSAL-0101-3 (gün DENENMEDİ): Butrint 1716 Osmanlı dönemi `isg:`, uçları yıl sınırı; aynı seferdeki Ayamavra ve Çuha `s:`. Gün okununca `s:` olmalı.
 - [ ] B-KUTSAL-0101-4 (gün açık makalede BULUNAMADI): Bar (Podolya) haritada 1672-1699 kesintisiz Osmanlı. Zapadenko - Leskiv 2022: Aralık 1673’te Bar hâlâ Osmanlı’daydı; Ekim 1676’da Leh garnizonundaydı, Haziran 1678’de çıkma emri aldı; 1684 sonrasında Osmanlı Kamaniçe dışındaki Podolya’yı fiilen elinde tutmuyordu. Lehlere geçiş (1674-76 arası) ve çıkış günü yazmıyor; Kołodziejczyk 1994 okunmalı. Aynı makale Yazlofça’nın Aralık 1673 başında Osmanlılarca boşaltıldığını, Lehlerin Zinkiv, Sataniv ve Yahilnytsia’yı geri aldığını da yazar; kayıtlarla karşılaştırılmadı.
 - [ ] B-KUTSAL-0101-5 (gün DENENMEDİ): Meciboj’un 1672-08-27 günü Kamaniçe’nin günüdür; aynı makale Osmanlı’nın kaleye 1673 başında yerleştiğini yazar.
+
+
+## METIN-A-0101 — okur metni denetiminde açık kalanlar (1.01.2027)
+- [ ] B-METINA-0101-01 (teyitsiz aday): Rwengabi savaşı, Bunyoro-Buganda, 1886 (silinen m-028259): yalnız Vikipedi aktarımı (Doyle 2006 s. 58, Okoth 2006 s. 33 atfıyla). UNESCO General History of Africa VI’da arandı, bulunamadı; Doyle ve Okoth denenmedi. Okununca yeni madde yazılır.
+- [ ] B-METINA-0101-02 (bulunamadı): m-025726 (Çiti Muluba’nın Luba ülkesinden göçü, yaklaşık 1650): UNESCO General History of Africa V’te arandı, bulunamadı. A. D. Roberts, A History of the Bemba (1973) denenmedi.
+- [ ] B-METINA-0101-03 (açılamadı): m-959705, m-029703: FRUS 1942 belge 418 (state.gov arşivi kapalı). Metin yalnız kayıttaki alıntıya dayanıyor.
+- [x] B-METINA-0101-04: KAPANDI 1.01.2027: m-991321 (Gümüşhane): TDV «Gümüşhane» yerelde var (denetim/NOKTA-KAFKAS-0077-tdv-onbellek/gumushane.html): «1467’de Gümüşhane yöresi Akkoyunlular tarafından ele geçirildi».
+- [ ] B-METINA-0101-05 (denenmedi): m-959507, m-027234 (Jonker Afrikaner, Windhoek): yerel metinlerde geçmiyor; dayanılan kaynak okunmadı.
+- [ ] B-METINA-0101-06 (açılamadı): m-959844 (Vitória, 1551): kaynağın metnine ulaşılamadı; cümle kayıttaki alıntıya indirildi.
+- [ ] B-METINA-0101-07 (bulunamadı): m-940502: Ivanović 2019 ve Šuica 2008 yerelde yok; ağdan aranmadı.
+- [ ] B-METINA-0101-08 (açılamadı): m-946222: Romsics (epa.oszk.hu 403 verdi; site kapalı listeye girdi).
+- [ ] B-METINA-0101-09 (açılamadı): m-970303: Treccani «Montenegro» boş gövde döndü; 3 Ekim 1941 alıntısı yalnız kayıttan. Karadağ’daki Alman işgali için Tomasevich 2001, s. 138-148 de açılamadı.
+- [ ] B-METINA-0101-10 (bulunamadı): m-015703’ün bir cümlesi: yerel metinlerde karşılığı bulunamadı. (m-015354’ün HMS Cornwallis kısmı KAPANDI 1.01.2027: worldjpn antlaşma metni gemi adını verir.)
+- [ ] B-METINA-0101-11 (denenmedi): m-028522: 1898 yılını veren kaynak okunmadı.
+- [ ] B-METINA-0101-12 (denenmedi): Terneuzen (Encyclopedie van Zeeland) ve Grenoble’a İtalyan girişi (Panicacci, 2. bölüm, 12 Kasım 1942): okunmadı.
+- [ ] B-METINA-0101-13 (bulunamadı): m-946243 (Temeşvar ve Csákóvár’ın Szapolyai’ye dönüşü): Bánlaky XIII yıl vermiyor; Mayıs 1529’da Temes beyi hâlâ Bálint Török. 1529 çıkarımdır, dönüşü tarihleyen kaynak gerekir.
+- [ ] B-METINA-0101-14 (bulunamadı): m-009165 (Agadez Sultanlığı 1405): yıl yalnız Minahan 2016’ya bağlı, o da okunmadı; okunan GHA V yalnız XV. yüzyıl der. Künye başı ve dört yerin ucu 1405’te bırakıldı, yüzyıl düzeyinde.
+- [ ] B-METINA-0101-15 (bulunamadı): m-949904, m-949905 (Karadağ): Cetinje ile Podgorica’ya Alman girişinin günü ve kentlerin kurtuluş günü okunmuş kaynakta yok; Eylül 1943 ve Ocak 1945 ülke düzeyinde yazıldı.
+- [ ] B-METINA-0101-16 (bulunamadı): m-028147 (Futa Toro 1881): dayanılan TDV «Senegal» metninde 1881 yok, yalnız «1880’lerde iç kesime» deniyor; GHA VI-VII’de de bulunamadı. Yılı veren okunmuş kaynak gerekir.
+- [ ] B-METINA-0101-17 (çelişki, araştırılmadı): m-028578 ve Zinder kırılması 1902: TDV «Bornu» Zinder’i anmıyor; Orr (1911, s. 102) 1900 başında bir Fransız kolunun Zinder’den yürüdüğünü yazar. Zinder’in Fransız yönetimine giriş yılı daha erken olabilir (A. Salifou, Le Damagaram, 1971: denenmedi).
+- [ ] B-METINA-0101-18 (çelişki, araştırılmadı): m-038521 Kolomna 1301: Ekzemplyarskiy 1301’de yalnız Konstantin’in esir alındığını, Kolomna’nın 1306’da Yuri’de kaldığını, Borzakovskiy 1305’te tutulduğunu yazar. Martin 1995 ve Crummey 1987 okunmadı; gün değiştirilmedi.
+- [ ] B-METINA-0101-19 (okunmadı): METIN-A-0101.tsv’de «yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı» yazılı cümleler: kaynak metni yerelde yok, kapalı ya da yerel metinde cümlenin bir kısmı bulunamadı.
+- [ ] B-METINA-0101-20 (çelişki, araştırılmadı): m-959844 Vitória: atlas 1551; N. Saletto, Donatários, colonos, índios e jesuítas (ape.es.gov.br), s. 15-16 merkezin adaya taşınmasını ve Vitória adını 1550’ye, s. 88 Cizvitlerin gelişini 1551 başına koyar (KUSUR-A denetimi). Yerin kur günü 1550 mi, araştırılacak.
+- [ ] B-METINA-0101-21 (açılamadı): m-014520 (TDV «Dubrovnik»), m-014731 (De Smet, dbnl.org) ve m-014259 (V. Willem’in kaçışı 18 Ocak 1795; Parlement.com gövdesi boş) kaynak metni okunamadı; m-014259’da gün metinden çıkarıldı, m-014520’ye Hrvatska enciklopedija eklendi.
+- [ ] B-METINA-0101-22 (okunmadı): m-025819 Siré Sawa Lamu’nun satigi oluşu: O. Kane 2004 okunmadı; iddia başlıktan çıkarıldı.
+- [ ] B-METINA-0101-23 (bulunamadı): m-008049 V. Philippe’in Reims’te taç giydiği gün: 9 Ocak 1317 yalnız Britannica’daydı (kaynak olamaz); Treccani «gennaio 1317» der. Madde ay düzeyine indirildi.
+- [ ] B-METINA-0101-24 (okunmadı): m-029384 Tanca Sözleşmesi onaylarının 14 Mayıs 1924 günü okunan kaynakta görülmedi.
+- [ ] B-METINA-0101-25 (kısmen çözüldü): m-959708 Ajaccio günü 9 Eylül 1943 (Musée de la Résistance en ligne, expo 74, «2. La libération de la Corse»; aynı bölümün girişi 8 Eylül akşamı der). Alt sayfanın tam adresi kaydedilmedi, bağımsız ikinci kaynak okunmadı.
+- [ ] B-METINA-0101-26 (okunmadı): m-009165 Agadez Sultanlığı 1405: kaynak yalnız XV. yüzyılı verir; Agadez, İn Gall, Fachi, Arlit kırılmaları ve iki künye yüzyıl düzeyinde beyanlı. Arlit’in o devirde yerleşim olup olmadığı sorulmadı.

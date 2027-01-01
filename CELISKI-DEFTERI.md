@@ -3211,7 +3211,7 @@ Nagy M. (1986): 10 Aralık 1918'de 20-25 kişilik konaklama müfrezesi geldi · 
 Kókai: 28 Mayıs 1919'da General de Tournadre yönetimi devretti · Moscovici 2018: 14 Temmuz 1919'da Fransız garnizonu şehirdeydi · iki yerel gazete: Romen ordusu 22 Temmuz 1919'da girdi. KARAR: 22 Temmuz 1919 (askerî giriş). DURUM: AÇIK (akademik gün tanığı yok).
 
 ## Ç-KARADAG-1944 — Karadağ'da Alman işgali ne zaman bitti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
-Atlas künyesi: 15 Aralık 1944 (akademik kaynak yok) · Hrvatska enciklopedija: çarpışmalar Ocak 1945'te bitti (ülke geneli). KARAR: 15 Aralık 1944 kaldı. DURUM: AÇIK.
+Atlas künyesi: 15 Aralık 1944 (akademik kaynak yok) · Hrvatska enciklopedija: çarpışmalar Ocak 1945'te bitti (ülke geneli). KARAR: 15 Aralık 1944 kaldı. DURUM: KAPALI, yerine Ç-METINA-0101-3 geçti.
 
 ## Ç-PIRLEPE-1382 — Pirlepe Osmanlı'ya ne zaman geçti (1 Ocak 2027, TOPRAKSIZ-DUZELT-0101)
 TDV «murad-i» ve «istip»: Timurtaş Paşa I. Murad zamanında aldı (Hoca Sâdeddin'e göre 784/1382; «istip» maddesi aynı seferin İştip için verdiği tarihi reddeder) · Hrvatska enciklopedija: Marko 1371-1395 arasında Osmanlı'ya bağlı olarak Prilep'te hüküm sürdü · TDV «ohri» ve «gorice»: bölge 1395'te ya da hemen sonra Osmanlı'ya geçti. KARAR: 1371-1395 bağlı prenslik, 1395'ten sonra doğrudan Osmanlı. DURUM: KAPALI.
@@ -3561,3 +3561,12 @@ Tibet Özerk Bölgesi Hazırlık Komitesi: ICJ 1959 raporunun kronolojisi açıl
 
 ## Ç-DOGUASYA3-0101-4 (m-991845, 1 Ocak 2027)
 Batı Tibet'in Lhasa'ya bağlanması: Petech 1678-1683 (savaş 1681-1683) · Z. Ahmad 1679-1684 (Petech dipnotundan) · Snellgrove-Richardson kronolojisi 1684. KARAR: 1683, yıl düzeyi.
+
+## Ç-METINA-0101-1 — Brüksel'in Fransızlara teslimi, 1746 (m-959817, 1 Ocak 2027)
+Pajol, Les guerres sous Louis XV, c. III: 20 Şubat · M. Neel'in 1746 baskısı («La prise de Bruxelles… le 20 février 1746», yalnız başlığı okundu): 20 Şubat · Skrine, Fontenoy (1906), s. 306: 30 Ocak'ta kuşatıldı, üç haftada düştü · Pirenne, Histoire de Belgique V: teslim belgesi 21 Şubat'ta imzalandı, birlikler dört gün sonra girdi. KARAR: 20 Şubat 1746. DURUM: KAPALI.
+
+## Ç-METINA-0101-2 — Mons'un Fransızlara teslimi, 1746 (m-959819, 1 Ocak 2027)
+Pajol c. III (günlük çizelge): 10 Temmuz · Skrine, Fontenoy (1906): 10 Temmuz · Pirenne V: 11 Temmuz. KARAR: 10 Temmuz 1746 (iki bağımsız kaynak). DURUM: KAPALI.
+
+## Ç-METINA-0101-3 — Karadağ'da Alman işgalinin sonu (m-949905, 1 Ocak 2027; Ç-KARADAG-1944'ün yerine geçer)
+Atlas künyesi: 15 Aralık 1944 (kaynaksız) · Hrvatska enciklopedija: savaş Ocak 1945'te, partizanlar bütün ülkeye hâkim olunca bitti. KARAR: Ocak 1945 (ay düzeyi); madde, künye ve kendi günü okunmayan Pljevlja taşındı. Cetinje (13 Kasım 1944) ve Podgorica (18 Aralık 1944) kendi kurtuluş gününde biter: Hronologija narodnooslobodilačkog rata (Beograd 1964), PDF s. 957, 990. DURUM: AÇIK (ülke geneli için ikinci kaynak okunmadı).

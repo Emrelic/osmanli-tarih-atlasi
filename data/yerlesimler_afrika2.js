@@ -135,7 +135,7 @@ window.YERLESIMLER_AFRIKA2 = [
 
 { ad:"Arlit", tur:"sehir", lat:18.7400, lon:7.3900, g:0, k:0,
   kur:"1405-01-01",
-  s:[{f:"1405-01-01",t:"1906-01-01",d:"tuareg-air",kesinlik:{t:"yil"}},
+  s:[{f:"1405-01-01",t:"1906-01-01",d:"tuareg-air",kesinlik:{f:"yuzyil",t:"yil"}},
      {f:"1906-01-01",t:"1960-08-03",d:"fransa-cumhuriyet",kesinlik:{f:"yil"},kaynak:"ABİ MERKEZ: Agadez (TDV nijer: «Fransızlar, Agâdes’i işgal edip … (1906)»; Aïr bölgesi ABİ MERKEZ Agadez’den devralındı)"},{f:"1960-08-03",t:"2000-12-31",d:"nijer",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı" },
 
@@ -151,7 +151,7 @@ window.YERLESIMLER_AFRIKA2 = [
 
 { ad:"Fachi", tur:"sehir", lat:18.1100, lon:11.5600, g:0, k:0,
   kur:"1405-01-01",
-  s:[{f:"1405-01-01",t:"1906-01-01",d:"tuareg-air",kesinlik:{t:"yil"}},
+  s:[{f:"1405-01-01",t:"1906-01-01",d:"tuareg-air",kesinlik:{f:"yuzyil",t:"yil"}},
      {f:"1906-01-01",t:"1960-08-03",d:"fransa-cumhuriyet",kesinlik:{f:"yil"},kaynak:"ABİ MERKEZ: Agadez (TDV nijer: «Fransızlar, Agâdes’i işgal edip … (1906)»; Aïr bölgesi ABİ MERKEZ Agadez’den devralındı)"},{f:"1960-08-03",t:"2000-12-31",d:"nijer",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı" },
 
@@ -175,7 +175,7 @@ window.YERLESIMLER_AFRIKA2 = [
 
 { ad:"In Gall", tur:"sehir", lat:16.7900, lon:6.9300, g:0, k:0,
   kur:"1405-01-01",
-  s:[{f:"1405-01-01",t:"1906-01-01",d:"tuareg-air",kesinlik:{t:"yil"}},
+  s:[{f:"1405-01-01",t:"1906-01-01",d:"tuareg-air",kesinlik:{f:"yuzyil",t:"yil"}},
      {f:"1906-01-01",t:"1960-08-03",d:"fransa-cumhuriyet",kesinlik:{f:"yil"},kaynak:"ABİ MERKEZ: Agadez (TDV nijer: «Fransızlar, Agâdes’i işgal edip … (1906)»; Aïr bölgesi ABİ MERKEZ Agadez’den devralındı)"},{f:"1960-08-03",t:"2000-12-31",d:"nijer",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı" },
 

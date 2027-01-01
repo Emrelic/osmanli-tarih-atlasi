@@ -1,0 +1,1454 @@
+{
+ "not": "METIN-A-0101: metni değişen maddeler; ceviri_* dosyalarına dokunulmadı.",
+ "silinen": [
+  "m-028259"
+ ],
+ "maddeler": [
+  {
+   "kimlik": "m-023448",
+   "dosya": "data/devletler.js",
+   "t": "1281-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Krallıkların en eski siyasî merkezi, Fada Ngurma’nın güneydoğusundaki Lompotangu’ydu."
+  },
+  {
+   "kimlik": "m-023453",
+   "dosya": "data/devletler.js",
+   "t": "1281-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Kvararafa krallığı yazılı kayıtlarda ilk kez XIV. yüzyılın ikinci yarısında, Kano ile savaşırken geçer"
+  },
+  {
+   "kimlik": "m-025592",
+   "dosya": "data/devletler.js",
+   "t": "1630-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Portekizlilerin Ndongo’dan çıkardığı Njinga, 1630’ların başında aldığı Matamba’yı Portekiz’e karşı savaşının üssü yaptı."
+  },
+  {
+   "kimlik": "m-027405",
+   "dosya": "data/devletler.js",
+   "t": "1840-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Yol boyunca katılanlarla topluluk büyümüştü. Zvangendaba yaylada öldü, Ngoniler buradan kollar hâlinde dağıldı."
+  },
+  {
+   "kimlik": "m-026630",
+   "dosya": "data/devletler.js",
+   "t": "1798-10-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kazembe krallığı, Portekizlilerin Tete’den gönderdiği bu heyetin günlüğüyle yazılı kayıtlara geçti."
+  },
+  {
+   "kimlik": "m-027234",
+   "dosya": "data/devletler.js",
+   "t": "1830-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Orlam reisi Jonker Afrikaner Nama ülkesinde güç kazandı"
+  },
+  {
+   "kimlik": "m-023941",
+   "dosya": "data/devletler.js",
+   "t": "1361-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Mankup (Theodoro) bir yazıtta ilk kez anıldı"
+  },
+  {
+   "kimlik": "m-024435",
+   "dosya": "data/devletler.js",
+   "t": "1425-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Aleksios Kalamita’da (İnkirman) liman kurdu"
+  },
+  {
+   "kimlik": "m-025359",
+   "dosya": "data/devletler.js",
+   "t": "1575-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Paulo Dias de Novais Angola kıyısına çıktı"
+  },
+  {
+   "kimlik": "m-024601",
+   "dosya": "data/devletler.js",
+   "t": "1456-01-24",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Osmanlı kuvvetleri Enez'i, Taşoz'u ve Limni'yi alır; Midilli'den gelen Gattilusio birliği Limnililerle çarpışır"
+  },
+  {
+   "kimlik": "m-029384",
+   "dosya": "data/devletler.js",
+   "t": "1924-05-14",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Tanca için yapılan Paris Sözleşmesi’nin onayları tamamlandı"
+  },
+  {
+   "kimlik": "m-025819",
+   "dosya": "data/devletler.js",
+   "t": "1669-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Nâsırüddin’in dinî hareketi Futa Toro’ya da yayıldı"
+  },
+  {
+   "kimlik": "m-010072",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1479-01-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İstanbul Antlaşması'yla (1479) uzun kuşatmanın ardından Venedik, İşkodra'yı Osmanlı'ya bıraktı."
+  },
+  {
+   "kimlik": "m-010276",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1496-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Đurađ Crnojević, kardeşi Stefan’ın planlarını Osmanlılara bildirmesi üzerine ülkesini bırakıp Venedik’e gitti. Stefan 1499’a kadar Zeta’yı Osmanlı’ya bağlı olarak yönetti."
+  },
+  {
+   "kimlik": "m-014517",
+   "dosya": "data/kronoloji_cok_hollanda.js",
+   "t": "1806-06-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Napolyon Mart’ta kardeşi Louis’yi Hollanda kralı yapmaya karar vermişti; 5 Haziran 1806’da Paris’te onu kral atadı ve Batav Cumhuriyeti krallığa dönüştü."
+  },
+  {
+   "kimlik": "m-014936",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1824-03-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiltere ve Hollanda, Boğaz’ın kuzeyindeki Malay yarımadasını İngiliz, güneydeki adalar dünyasını (Sumatra, Riau-Lingga, Cava) Hollanda etki alanı kabul eden bir antlaşma imzaladı. Hollanda Malaka’yı, İngiltere de Bencoolen ile Sumatra’daki mülklerini bıraktı; kentlerin teslimi 1 Mart 1825’e kondu."
+  },
+  {
+   "kimlik": "m-011512",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1570-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1570’te yaptırılan Mandhry Camii, Mombasa’daki tarihî eserlerin en eskisidir."
+  },
+  {
+   "kimlik": "m-013045",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1698-12-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fort Jesus düştü: Mombasa Umman'ın eline geçti",
+   "d": "Yaklaşık üç yıllık kuşatmanın ardından Umman kuvvetleri Mombasa’daki Fort Jesus’u aldı. Mozambik dışındaki şehir devletleri Portekiz’in elinden çıktı; Makdişu da kısa süre Ummanlıların eline geçti."
+  },
+  {
+   "kimlik": "m-009727",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1453-06-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "II. Mehmed'in İstanbul'u fethiyle, Haliç karşısındaki Ceneviz kolonisi Galata (Pera) tarafsızlığını koruyamayıp teslim oldu; Osmanlı yönetimi kolonizasyon ayrıcalıklarının çoğunu tanısa da, cumhuriyetin Boğaz'daki bağımsız siyasî varlığı fiilen sona erdi. Podesta Angelo Lomellino anahtarları padişaha elçilerle gönderip şehri savaşmadan bıraktı; Zağanos Paşa Galata’da II. Mehmed’in hâkimiyetini ilan etti."
+  },
+  {
+   "kimlik": "m-013821",
+   "dosya": "data/kronoloji_kirim.js",
+   "t": "1770-08-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Savaşın ikinci yılında Rus kuvvetleri, Kırım Hanlığı’nın batı ucundaki Bucak bozkırını işgal etti. İsmail 6 Ağustos’ta düştü; Kili, Akkirman ve Bender onu izledi."
+  },
+  {
+   "kimlik": "m-038765",
+   "dosya": "data/kronoloji_romanya_a.js",
+   "t": "1601-08-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Eflak, Boğdan ve Erdel'i kısa süre tek elde birleştiren Cesur Mihai, Gorosló zaferinden sonra imparatorluk komutanı Basta ile başkomutanlık yüzünden bozuştu ve Basta'nın subayları tarafından öldürüldü. Erdel Habsburgların elinde kaldı. Báthory ancak daha sonra, Osmanlı ve Tatar desteğiyle geri döndü."
+  },
+  {
+   "kimlik": "m-038521",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "t": "1301-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Daniil Aleksandroviç 1301’de Ryazan’a yürüyüp knez Konstantin’i esir etti. Oğlu Yuri birkaç yıl sonra Konstantin’i öldürttü ve Kolomna’yı elinde tuttu. Ryazan şehri Ryazan knezliğinde kaldı; Moskova 1303’te Mojaysk’ı da aldı."
+  },
+  {
+   "kimlik": "m-018496",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1945-09-02",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Japonya'nın genel teslimi: Kuril, Ogasawara ve Volkan adaları ile Hainan Japonya'nın elinden çıktı",
+   "d": "Sovyet birlikleri Ağustos sonu ile Eylül başında Kuril adalarını işgal etti. Ogasawara/Volkan adaları teslimden sonra ABD askerî idaresine, Hainan'daki Japon birlikleri teslimle Çin Cumhuriyeti'ne geçti. Hollanda Doğu Hint Adaları’ndaki Japon işgali de bu teslimle hukuken sona erdi."
+  },
+  {
+   "kimlik": "m-028114",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1879-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Portekiz, Gine’deki topraklarını Yeşil Burun Adaları sömürgesinden ayırdı. İçerideki Gabu ve Kansala yöresinde fiilî denetim çok daha sonra kuruldu."
+  },
+  {
+   "kimlik": "m-028147",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1881-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransızlar 1880’lerde iç kesime doğru yeniden ilerledi; Senegal nehri boyundaki almamilik Fransız Senegali’ne katıldı."
+  },
+  {
+   "kimlik": "m-025858",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1681-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Nyanoase merkezli Akwamu, Ga krallığına karşı yürüttüğü savaşı kazanıp kıyıya ulaştı. 1689’da batıdaki Agona’yı da aldı."
+  },
+  {
+   "kimlik": "m-959503",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1742-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Aşanti orduları Akyem Kotoku ile Akyem Abuakwa’yı yendi. Abuakwa’nın elindeki Birim-Densu havzası da böylece Aşanti’ye geçti."
+  },
+  {
+   "kimlik": "m-028629",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1909-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Songhay soyundan beylerin yönettiği Dendi yöresi, 19. yüzyıl sonundaki sömürge seferlerinde bölünmüştü. Gaya’daki karakol, kentin çevresini Niamey bölgesine bağladı."
+  },
+  {
+   "kimlik": "m-028043",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1874-07-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kraliyet fermanı Altın Sahili ile Lagos’u Batı Afrika Yerleşimleri’nden ayırıp tek koloni yaptı."
+  },
+  {
+   "kimlik": "m-028578",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1902-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bornu Fransa, İngiltere ve Almanya arasında paylaşıldı: kuzeybatısı Fransa’ya kaldı",
+   "d": "Kânim ile Damergu Fransız, merkezî Bornu İngiliz, Dikva ile güney kesimi Alman yönetimine bağlandı."
+  },
+  {
+   "kimlik": "m-016534",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1893-02-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Menelik, Wuchale Antlaşması’ndan (1889) sonraki yıllarda güneye yöneldi. Ateşli silahlardaki üstünlüğüyle Kaffa, Vollayta ve Bale gibi Sidamo’yu da topraklarına kattı. Gofa da bu yıllarda imparatorluğa bağlandı."
+  },
+  {
+   "kimlik": "m-959507",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1840-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Orlam yerleşimi, Jonker’in 1861’deki ölümüne kadar Afrikaner kaptanlığının merkeziydi."
+  },
+  {
+   "kimlik": "m-017727",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1923-12-18",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Paris’te imzalanan sözleşmeyle şehir, büyük devletlerin temsil edildiği bir meclisin yönetimine bırakıldı. Düzen 1 Haziran 1925’te yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-959508",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1915-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Portekiz yönetimi Angola’nın iç kesimlerine yayıldı",
+   "d": "Birinci Dünya Savaşı’nın arifesinde Angola’nın geniş iç bölgeleri Portekiz’e yalnız sözde bağlıydı. Kuzeydeki direniş 1915’e kadar sürdü."
+  },
+  {
+   "kimlik": "m-959920",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1881-08-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Pretoria Konvansiyonu’yla İngiltere, 1877’de ilhak ettiği Transvaal’ı Kraliçe’nin metbûluğu altında Boerlere geri verdi. İngilizlerin 1879’da yendiği Pedi krallığının ülkesi de Transvaal yönetimine geçti."
+  },
+  {
+   "kimlik": "m-028545",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1898-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Transvaal kuvvetleri 1898’de Dzata çevresindeki Venda krallığına girdi. Venda, 1867’de Soutpansberg’deki Boerleri bölgeden çıkarmıştı."
+  },
+  {
+   "kimlik": "m-959921",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1902-05-31",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Vereeniging Antlaşması: Boer cumhuriyetleri İngiliz idaresine geçti",
+   "d": "Transvaal ile Oranj Hür Devleti, savaşı bitiren antlaşmayla bağımsızlıklarını yitirdi ve İngiliz yönetimine girdi."
+  },
+  {
+   "kimlik": "m-959922",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1885-02-27",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Almanya, Usagara ve çevresini himayesine aldı",
+   "d": "Carl Peters 1884 sonunda Usagara, Nguru, Useguha ve Ukami’deki yerel önderlerle antlaşmalar yaptı. İmparator I. Wilhelm 27 Şubat 1885’te verdiği koruma mektubuyla bu toprakları Alman himayesine aldı."
+  },
+  {
+   "kimlik": "m-028354",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1890-07-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "İngiliz-Alman Antlaşması: Tanganyika’nın iç bölgeleri Alman alanında kaldı"
+  },
+  {
+   "kimlik": "m-027063",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1818-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Seku Ahmedu Mâsînâ devletini kurdu"
+  },
+  {
+   "kimlik": "m-028145",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1880-10-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Makoko 10 Eylül 1880’de antlaşmayı imzalamıştı; toprağın teslim alınması 3 Ekim’de Malebo Havuzu kıyısındaki Ncouna’da belgelendi."
+  },
+  {
+   "kimlik": "m-959926",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1890-06-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İngiltere, Beçuanalend himayesini Zambezi’ye dek genişletti",
+   "d": "1885 himayesi 22. güney paralelinin güneyinde kalıyordu. 30 Haziran 1890 tarihli kraliyet kararnamesi, Alman himayesinin doğusunda ve Zambezi’nin güneyinde kalan ülkeyi de İngiliz yönetimine bağladı."
+  },
+  {
+   "kimlik": "m-028522",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1898-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mpezeni Ngonileri 1870 dolayında Çipata çevresindeki yaylada bir devlet kurmuştu."
+  },
+  {
+   "kimlik": "m-344002",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1900-12-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa, Guyana’nın iç kesiminde Rio Branco’ya kadar uzanan bir şerit istiyordu. İsviçre Federal Konseyi bu isteği reddetti; sınırı Oyapok ırmağı ile Tumuc-Humac dağlarının su bölümü çizdi. Şeridin güneyi Brezilya’da, sırtın kuzeyi Fransız Guyanası’nda kaldı."
+  },
+  {
+   "kimlik": "m-345101",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1891-05-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa ile Hollanda, Maroni ırmağının yukarı kolları arasındaki toprağı paylaşamıyordu. Hakem seçilen Rus İmparatoru III. Aleksandr sınırı Awa (Lawa) ırmağına koydu. Tartışmalı altın bölgesini de kapsayan batı yakası Hollanda’da, Maripasoula yöresinin bulunduğu doğu yakası Fransa’da kaldı."
+  },
+  {
+   "kimlik": "m-015703",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1859-04-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Lizbon Antlaşması: Timor’da Hollanda–Portekiz sınırı",
+   "d": "Lizbon’da imzalanan sınır ve toprak değişimi antlaşması Timor’u batıda Hollanda, doğuda Portekiz arasında böldü. Onaylar Ağustos 1860’ta değişildi."
+  },
+  {
+   "kimlik": "m-953110",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1677-06-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1676 baharında Wu Sangui’ye katılan Shang Zhixin saf değiştirdi. İmparator unvanını geri verdi ve ordusuyla birlikte isyancılara karşı savaşmasını buyurdu. Babasının prenslik unvanı da ona geçti."
+  },
+  {
+   "kimlik": "m-015354",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1842-08-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Birinci Afyon Savaşı'nı bitiren antlaşma Nanking önünde, HMS Cornwallis gemisinde imzalandı. Qing, Hong Kong Adası'nı İngiltere'ye bıraktı; Kanton, Amoy, Fuzhou, Ningbo ve Şanghay limanlarını ticarete açtı, milyonlarca dolar tazminat ödemeyi kabul etti."
+  },
+  {
+   "kimlik": "m-014622",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1810-07-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kıta Ablukası’nı gevşek uygulayan Louis Bonaparte ağabeyiyle çatışınca 1 Temmuz 1810’da tahtı bıraktı. Napolyon 9 Temmuz’da Rambouillet’de imzaladığı kararnameyle krallığı doğrudan imparatorluğa kattı."
+  },
+  {
+   "kimlik": "m-014720",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1814-02-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Terneuzen’de 1794’te başlayan Fransız yönetimi 2 Şubat 1814’te bitti."
+  },
+  {
+   "kimlik": "m-023880",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1348-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Stefan Duşan, Bizans'taki iç savaştan yararlanarak Epir'e ilerledi. Yanya 1346 ile 1348 arasında, en geç 1348 sonunda Sırp yönetimine girdi. Arta 1349'da alındı."
+  },
+  {
+   "kimlik": "m-012754",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1673-06-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "XIV. Louis’nin bizzat yönettiği kuşatma kentin 30 Haziran’da teslimiyle bitti. Maastricht, Fransa-Hollanda Savaşı’nın sonuna kadar Fransız işgalinde kaldı."
+  },
+  {
+   "kimlik": "m-012780",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1678-08-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa ile Hollanda Cumhuriyeti 10 Ağustos’ta Nijmegen’de barış yaptı ve Fransa işgal ettiği Hollanda topraklarını, Maastricht dahil, boşalttı. Hollanda’nın müttefikleri barışı sonradan ayrıca yaptı."
+  },
+  {
+   "kimlik": "m-014733",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1814-05-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Anvers’i boşalttı",
+   "d": "Anvers kalesi Napolyon’un tahttan çekilmesinden sonra 18 Nisan’da beyaz bayrak çekti. Fransızlar 5 Mayıs 1814’e kadar bütün Belçika’yı boşalttı."
+  },
+  {
+   "kimlik": "m-014782",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1815-06-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "9 Haziran 1815 Viyana Kongresi Nihai Senedi, Paris Antlaşması’nın açık bıraktığı Meuse boyunu da Hollanda Kralı I. Willem’e verdi."
+  },
+  {
+   "kimlik": "m-949004",
+   "dosya": "data/kronoloji_sinir_beylik3012.js",
+   "t": "1404-06-14",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ankara Savaşı'ndan sonra Osmanlı tehlikesi hafifleyince Theodoros satış bedelini geri ödedi, şövalyelere Salona kontluğunu bıraktı ve 1404'te Korint ile Kalavrita'yı geri aldı."
+  },
+  {
+   "kimlik": "m-016825",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1912-02-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İmparatoriçe dulunun Puyi adına yayımladığı ferman yönetimi bütün ulusa bıraktı ve ülkenin cumhuriyet olmasını istedi. Geçici cumhuriyet hükûmetini kurma yetkisi Yuan Shikai’ye verildi. Ferman Mançu, Moğol, Han, Müslüman ve Tibet topraklarının tek bir Çin Cumhuriyeti’nde birleşmesini öngörüyordu. Puyi iktidarı bıraktı, imparator unvanını korudu."
+  },
+  {
+   "kimlik": "m-018583",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1949-10-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Çin Halk Cumhuriyeti kuruldu, başkenti Pekin oldu",
+   "d": "Merkezî Halk Hükûmeti 1 Ekim 1949 tarihli bildirisiyle Çin Halk Cumhuriyeti’nin kurulduğunu ve başkentin Pekin olduğunu duyurdu."
+  },
+  {
+   "kimlik": "m-009165",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1405-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Aïr Tuareglerinin Agadez Sultanlığı ortaya çıktı",
+   "d": "Aïr dağlarındaki Tuaregler bir sultanlık altında birleşti. XV. yüzyılda Agadez, Takedda’nın yerini alarak Sahra kervanlarının merkezi oldu."
+  },
+  {
+   "kimlik": "m-011160",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1549-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kayor önderi Amari Ngoone, Danki’de Jolof hükümdarını yendi. Kıyıdaki Valo ve Bawol birlikten koptu, Sin ve Salum da XVI. yüzyılda ayrıldı; Jolof iç kesimde küçüldü."
+  },
+  {
+   "kimlik": "m-018588",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-12-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Lahey Yuvarlak Masa Konferansı sonucunda Kraliçe Juliana 27 Aralık 1949'da Amsterdam'da egemenliği Endonezya Birleşik Devletleri'ne devretti; Batı Yeni Gine Hollanda'da kaldı. Bu devirle Banda Açe, Medan, Palembang, Semarang, Bancarmasin, Makassar çevresi, Ambon ve Kupang dahil 69 yerleşim (Hollanda Doğu Hint Adaları) Endonezya'ya geçti."
+  },
+  {
+   "kimlik": "m-018658",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız Orta Kongosu, Kongo Cumhuriyeti (Brazzaville) adıyla bağımsız oldu",
+   "d": "Kongo Cumhuriyeti (Brazzaville) 15 Ağustos 1960'ta Fransa'dan bağımsız oldu."
+  },
+  {
+   "kimlik": "m-018714",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-11-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Son Britanya birlikleri 29 Kasım’da ayrıldı; 30 Kasım 1967’de Aden ve Güney Arabistan’dan oluşan Güney Yemen Halk Cumhuriyeti ilan edildi."
+  },
+  {
+   "kimlik": "m-018808",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1990-05-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kuzey (Yemen Arap Cumhuriyeti) ve Güney Yemen 22 Mayıs 1990'da birleşerek Yemen Cumhuriyeti'ni kurdu; Ali Abdullah Salih başkan, Ali Salim el-Beyd başkan yardımcısı oldu. Bu olayla Lahic ve Seyûn (Güney Yemen) birleşik Yemen Cumhuriyeti'ne geçti."
+  },
+  {
+   "kimlik": "m-014740",
+   "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+   "t": "1814-05-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa, savaşta yitirdiği sömürgelerin çoğunu geri aldı, ama Saint Lucia ile Tobago’yu İngiltere’ye bıraktı. Saint Lucia 1979’a kadar İngiliz yönetiminde kaldı."
+  },
+  {
+   "kimlik": "m-949903",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1843-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Osmanlı idaresi Cebel-i Lübnan'ı iki kaymakamlığa ayırdı. Kuzeye Mârûnî Haydar Ebü'l-Lâm, güneye Dürzî Ahmed Arslan atandı."
+  },
+  {
+   "kimlik": "m-970303",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1941-10-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Karadağ'ı işgal eden İtalya, Temmuz 1941 ayaklanmasının ardından ülkeyi bir valiliğe dönüştürdü."
+  },
+  {
+   "kimlik": "m-970306",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1918-11-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mütarekeden sonra ilerleyen Sırp ordusu üç haftada Maros ırmağına ve doğuda Orsova, Karánsebes, Lugos çizgisine vardı. 1 Aralık 1918'de Sırbistan'ın yerini Sırp-Hırvat-Sloven Krallığı aldı."
+  },
+  {
+   "kimlik": "m-970307",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1919-01-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransızlar, Romen ve Sırp birliklerini ayırmak için Orsova, Lugos ve Lippa'dan geçen çizginin batısında bir tampon bölge kurdu. 300 Fransız askeri Lugos'a gelince bölge tamamlandı."
+  },
+  {
+   "kimlik": "m-970302",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1919-08-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Romen ordusu Budapeşte'ye yaklaşırken Béla Kun hükûmeti çekildi, önderleri Avusturya'ya kaçtı; aynı gün Gyula Peidl hükûmeti kuruldu. Ülke yeniden Macar hükûmetine bağlandı."
+  },
+  {
+   "kimlik": "m-949904",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1943-09-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İtalya Eylül 1943'te teslim olunca Lim ile Zeta arasındaki topraklar partizanların eline geçti. Almanlar ülkenin geri kalanında kendi denetimlerinde bir idare kurdu."
+  },
+  {
+   "kimlik": "m-949905",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1945-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Partizan birlikleri Ocak 1945'te bütün Karadağ'a hâkim oldu. Ülke yeniden Yugoslavya'nın parçası oldu."
+  },
+  {
+   "kimlik": "m-970154",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1579-08-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "II. Selim'in 1566'da Nakşa dükü yaptığı Yasef Nasi, Ağustos 1579'da vâris bırakmadan öldü. Adalar o zamana kadar sultana yıllık haraç ödeyen bir dukalıktı ve Nasi'nin vekili Francesco Coronello eliyle yönetiliyordu. Nakşa ve çevresindeki adalar bundan sonra bir sancak yapıldı."
+  },
+  {
+   "kimlik": "m-008223",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1334-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Sırplar Pirlepe'yi (Prilep) aldı",
+   "d": "Duşan 1334 seferinde Bizans'ın elindeki Pirlepe'yi (Prilep) aldı."
+  },
+  {
+   "kimlik": "m-010048",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1478-01-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "III. İvan’ın kuşattığı Novgorod teslim oldu. Halk meclisi (veçe) kaldırıldı, veçe çanı Moskova’ya götürüldü. Novgorod toprağı, güneydeki Torjok ile birlikte Moskova Büyük Knezliği’ne geçti."
+  },
+  {
+   "kimlik": "m-024639",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1463-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Büyük knezin kâtibi Aleksey Poluyektov’un girişimiyle Yaroslavl knezleri 1463’te topraklarını Moskova’ya devretti. Son knez Aleksandr Fyodoroviç 17 Nisan 1471’de Yaroslavl’da öldü."
+  },
+  {
+   "kimlik": "m-010013",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1475-12-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Gedik Ahmed Paşa Kefe’yi Haziran 1475’te aldıktan sonra Sudak ve Azak’ı fethetti ve Mankup’u kuşattı. Mankup aynı yıl düştü, limanı İnkirman (Kalamita) da Osmanlı idaresine geçti."
+  },
+  {
+   "kimlik": "m-007962",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1308-11-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Töton Şövalyeleri 12-13 Kasım 1308 gecesi Gdańsk’a saldırıp kaleyi ve şehri ele geçirdi."
+  },
+  {
+   "kimlik": "m-951005",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1781-05-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "9 Mart’ta başlayan kuşatma 8 Mayıs’ta sonuçlandı. Bölge 1783 barışıyla hukuken de İspanya’ya geçti."
+  },
+  {
+   "kimlik": "m-014030",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1783-09-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Amerikan Bağımsızlık Savaşı’nda Fransa’nın yanında savaşan İspanya, 1763’te yitirdiği Florida’yı ve 1713’te İngiltere’ye bıraktığı Menorka’yı geri aldı. Mobile, Pensacola ve Menorka zaten İspanyol kuvvetlerinin elindeydi. Cebelitarık ise kuşatmaya karşın İngiltere’de kaldı."
+  },
+  {
+   "kimlik": "m-038958",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1802-03-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Britanya, Fransa, İspanya ve Batav Cumhuriyeti arasındaki kesin barışla Britanya İspanya'dan Trinidad'ı, Batav Cumhuriyeti'nden Hollanda'nın Seylan'daki mülklerini tam mülkiyetle aldı; Malta'yı ise boşaltmayı üstlendi. Tobago ve öteki sömürgeler Fransa’ya geri verildi."
+  },
+  {
+   "kimlik": "m-015984",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1871-05-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa-Prusya Savaşı’nı bitiren antlaşmayla Alsace ile Lorraine’in büyük kısmı, Metz dahil, Almanya’ya geçti. Fransa ayrıca beş milyar frank savaş tazminatı ödeyecekti."
+  },
+  {
+   "kimlik": "m-959702",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1940-06-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Bretagne’a girdi, son İngiliz birlikleri Cherbourg’dan ayrıldı",
+   "d": "Brest ve Nantes 19 Haziran’da, Vannes 21 Haziran’da Alman denetimine girdi. Son İngiliz gemisi Cherbourg’dan 18 Haziran’da ayrılmıştı."
+  },
+  {
+   "kimlik": "m-959703",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1940-06-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Alman birlikleri 19 Haziran 1940’ta Strasbourg’a girdi. Alsace ardından Alman sivil idaresine verilerek fiilen ilhak edildi."
+  },
+  {
+   "kimlik": "m-959704",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1940-06-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kısa Fransa-İtalya savaşında İtalyan birlikleri Alpler’de birkaç köyü ve kıyıda Menton’u aldı. Mütarekeden sonra bu yerler üç yıl İtalyan işgalinde kaldı."
+  },
+  {
+   "kimlik": "m-959705",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1942-11-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Müttefiklerin Kuzey Afrika’ya çıkmasının ardından Alman birlikleri sınır hattını geçip Vichy’nin yönettiği güney bölgesine girdi."
+  },
+  {
+   "kimlik": "m-959706",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1942-11-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Almanlar güney bölgesine girerken İtalyan 4. Ordusu da güneydoğuda on bir ili işgal etti. Bir İtalyan kolordusu 11 Kasım’dan başlayarak Korsika’ya çıktı."
+  },
+  {
+   "kimlik": "m-959707",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1943-09-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İtalya’nın Müttefiklerle mütarekesi 8 Eylül’de duyuldu. Chambéry, Grenoble ve Gap’ta İtalyan birlikleriyle Almanlar çatıştı; güneydoğudaki İtalyan işgali birkaç günde sona erdi."
+  },
+  {
+   "kimlik": "m-959708",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1943-09-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İtalyan mütarekesi 8 Eylül akşamı duyulunca direnişçiler ayaklanma çağrısı yaptı; ertesi gün Ajaccio’da halk sokağa çıktı ve kent kurtuldu. Cezayir’den gelen Fransız birlikleri 13 Eylül’den sonra çıktı. Bastia ve doğu kıyısında Almanlarla 4 Ekim’e kadar savaşıldı. Korsika, ana vatan Fransa’nın kurtulan ilk toprağı oldu."
+  },
+  {
+   "kimlik": "m-959709",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-06-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Amerikan birlikleri Normandiya’nın büyük limanını kuşattı; kentteki cephanelik 27 Haziran’da teslim oldu. Limanın son kaleleri 29 Haziran’a kadar dayandı, liman tesisleri yıkılmıştı."
+  },
+  {
+   "kimlik": "m-959711",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-04",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Bretagne kurtuldu: Rennes ve Vannes"
+  },
+  {
+   "kimlik": "m-959716",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Direnişçiler Limoges’u 21 Ağustos’ta garnizonundan aldı. Almanlar Clermont-Ferrand’ı 25 Ağustos’ta boşalttı."
+  },
+  {
+   "kimlik": "m-959717",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Alman 19. Ordusu Rhône’a doğru çekilirken Akdeniz kıyısındaki kentler birbiri ardına boşaldı. Montpellier 21, Béziers 22 Ağustos’ta kurtuldu; Nîmes’in merkezi olduğu Gard ili 28 Ağustos’ta tümüyle kurtulmuştu."
+  },
+  {
+   "kimlik": "m-959719",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-08-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "15 Ağustos’ta Provence’a çıkan Fransız ve Amerikan birlikleri Rhône ağzına yöneldi. Avignon’a 25 Ağustos’ta girildi; Marsilya ve Toulon’daki Alman direnişi 28 Ağustos’a kadar kırıldı, Nice aynı gün bir ayaklanmayla kurtuldu."
+  },
+  {
+   "kimlik": "m-959722",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İngiliz ve Kanada orduları Rouen ve Amiens’i kurtardı",
+   "d": "Rouen 30, Amiens 31 Ağustos’ta kurtuldu. İngiliz zırhlıları Arras ve Lille’in yanından geçip kuzey Fransa’nın sanayi bölgesini aştı ve Belçika’ya girdi."
+  },
+  {
+   "kimlik": "m-959724",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Provence’tan Rhône boyunca ilerleyen Fransız birlikleri 3 Eylül’de Lyon’a girdi, Amerikan birlikleri kentin doğusundan geçti. Bourg-en-Bresse ertesi gün alındı."
+  },
+  {
+   "kimlik": "m-959725",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Provence çıkarmasının ardından İtalya sınırındaki Menton 6 Eylül’de kurtuldu. Cephe kış boyunca hemen arkadaki dağlarda kaldı."
+  },
+  {
+   "kimlik": "m-959726",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Amerikan birlikleri 8 Eylül’de Besançon’u, Fransızlar aynı gün Baume’u, 11 Eylül’de Dijon’u aldı. Bu günlerde güneyden ve Normandiya’dan gelen ordular birleşti."
+  },
+  {
+   "kimlik": "m-959727",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1944-09-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Moselle’i zorlukla aşan 3. Ordu 15 Eylül’de Nancy’ye girdi. Metz’e son hücum ancak Kasım’da yapılacaktı."
+  },
+  {
+   "kimlik": "m-014259",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1795-05-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kışın donmuş ırmakları geçen Fransız ordusu ülkeyi işgal etmiş, V. Willem İngiltere’ye kaçmıştı. Fransa antlaşmayla Hollanda’yı bağımsız bir devlet olarak tanıdı, ama onu fiilen kendine bağladı. Hollanda ayrıca Zeeuws-Vlaanderen’i (Terneuzen, Hulst), Maastricht’i ve Venlo’yu Fransa’ya bıraktı."
+  },
+  {
+   "kimlik": "m-959747",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1803-06-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Amiens Barışı bozulunca İngilizler Saint Lucia’nın ardından Tobago’ya yöneldi. 30 Haziran 1803’te karaya çıkan birlikler kente yürüdü; General César Berthier iki yüz kişilik garnizonuyla hemen teslim oldu. Ada 1814 barışıyla İngiltere’de kaldı."
+  },
+  {
+   "kimlik": "m-959801",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1337-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dumfries’te İngiliz idaresi işlemez oldu",
+   "d": "İngiltere’nin üç yıl önce devraldığı kontlukta düzenli idare kurulamadı. Şerif Eustace Maxwell 1337’de Bruce tarafına geçti; o yıl için İngiliz şerif hesabı yoktur."
+  },
+  {
+   "kimlik": "m-959811",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1709-10-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Eylül’deki kanlı Malplaquet savaşı Müttefikleri durduramadı. Kuşatılan Mons 20 Ekim’de teslim oldu; Güney Felemenk’teki büyük kalelerden yalnız Namur Fransızların elinde kaldı."
+  },
+  {
+   "kimlik": "m-959829",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1853-12-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa’nın Sahra’daki halifesi Si Hamza, Vargla’yı elinde tutan ve kendini sultan ilân ettirmiş olan şerifi kumullarda yenip vahaya girdi. Ertesi yıl Tuggurt ile Sûf vahaları da Fransız idaresine geçti."
+  },
+  {
+   "kimlik": "m-038873",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1706-05-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İspanya Veraset Savaşı’nda Marlborough Dükü komutasındaki müttefik ordu Ramillies’te Fransızları bozdu. Brabant ile Flandre kentleri birbiri ardına düştü, Anvers 6 Haziran’da alındı. Ülke Habsburg adayı III. Karl adına ele geçirildi, ama yönetimi İngiliz ve Hollandalı temsilciler elinde tuttu."
+  },
+  {
+   "kimlik": "m-959836",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1812-08-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Endülüs’ten genel çekilme sırasında Ronda garnizonu Ağustos’un ikinci yarısında istihkâmları havaya uçurup şehirden ayrıldı."
+  },
+  {
+   "kimlik": "m-959843",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1778-07-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1 Ekim 1777’deki San Ildefonso Antlaşması adanın iadesini öngörüyordu. İspanyollar adada 24 Şubat 1777’den 31 Temmuz 1778’e kadar kaldı."
+  },
+  {
+   "kimlik": "m-959844",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1551-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Cizvitler 1551’de Espírito Santo kaptanlığındaki Vitória’da ilk evlerini kurdu."
+  },
+  {
+   "kimlik": "m-959845",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1648-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Körfezdeki Portekiz yerleşmesi kasaba (vila) ilân edildi."
+  },
+  {
+   "kimlik": "m-959847",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1665-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Timor’un doğusundaki Leti’nin beyleri şirketle bağlılık sözleşmesi yaptı ve bunu 1674’te yeniledi. 1668’de adayı basıp köle almak isteyen Portekizliler geri püskürtüldü."
+  },
+  {
+   "kimlik": "m-959848",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1668-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Timor’un kuzeydoğusundaki Kisar’la 1665’te yapılan sözleşme 1668’de yenilendi; beyler şirketin tebaası olduklarını bildirdi ve adada Vollenhoven kalesi kuruldu."
+  },
+  {
+   "kimlik": "m-013207",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1713-04-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa ile Prusya arasındaki antlaşmayla Prusya Kralı prenslikteki haklarından vazgeçti ve Orange Fransa’ya katıldı. Prusya prens unvanını korudu; karşılığında Neuchâtel’i ve Yukarı Gelre’nin bir bölümünü aldı."
+  },
+  {
+   "kimlik": "m-014253",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1795-01-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransız ordusunun ilerlemesi üzerine Stadtholder V. Willem İngiltere’ye kaçtı. Fransa’nın desteklediği Yurtseverler Ocak 1795’te yönetimi ele aldı; Birleşik Eyaletler’in yerini Batav Cumhuriyeti aldı."
+  },
+  {
+   "kimlik": "m-014917",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1822-09-07",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dom Pedro Brezilya'nın Portekiz'den bağımsızlığını ilan etti (Ipiranga)",
+   "d": "Naip Dom Pedro 7 Eylül 1822'de Ipiranga'da Brezilya'nın Portekiz'den ayrıldığını ilan etti; 1 Aralık 1822'de imparator olarak taç giydi. Bağımsızlık günü olarak 7 Eylül geleneksel kabuldür; olayın ayrıntıları tarihçilerce tartışmalıdır."
+  },
+  {
+   "kimlik": "m-014202",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1792-09-22",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti",
+   "d": "Cumhuriyetin ilânıyla krallığa bağlı şehirler Fransa Cumhuriyeti’nin oldu."
+  },
+  {
+   "kimlik": "m-970156",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1571-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Gozzadini ailesi Sifnos'a döndü ve Osmanlı'ya haraç ödeyerek yerinde kaldı"
+  },
+  {
+   "kimlik": "m-025140",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1537-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kanunî'nin Korfu seferi sırasında Ayas Paşa bölgedeki Arnavut isyanını bastırdı. Delvine alındı ve sancak merkezi yapıldı."
+  },
+  {
+   "kimlik": "m-012719",
+   "dosya": "data/olaylar.js",
+   "t": "1669-09-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1645'te başlayan Girit savaşında Kandiye kuşatmasını Fâzıl Ahmed Paşa sonuçlandırdı; Venedik komutanı Morosini şehri antlaşmayla teslim etti. Abluka ve kuşatma yaklaşık yirmi üç yıl sürmüştü. Adanın kuzey kıyısındaki üç küçük kayalık kale — Suda, Spinalonga ve Granbosa — henüz Venedik'te kaldı; bunlar ayrı adacıklar üzerinde kuruluydu. Anlaşma 6 Eylül'de yapıldı, şehir 27 Eylül'de teslim edildi."
+  },
+  {
+   "kimlik": "m-016907",
+   "dosya": "data/olaylar.js",
+   "t": "1913-05-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "I. Balkan Savaşı'nı bitiren Londra Antlaşması'yla Midye-Enez hattının batısındaki bütün topraklar kaybedildi. Arnavutluk’un sınırları ile Ege adalarının ve Aynaroz’un geleceği büyük devletlere bırakıldı. Edirne, II. Balkan Savaşı'nda geri alındı. Midye-Enez hattının batısında kalan şu yerler elden çıktı: Üsküp, Kumanova, Köprülü (Veles), İştip (Štip), Ustrumca, Doyran, Gevgili (Gevgelija), Manastır, Pirlepe (Prilep), Ohri, Debre (Dibra), Prizren, Priştine, Peç (Pejë), Yenipazar (Novi Pazar), Pljevlja (Taşlıca), Kosova Ovası (Kosovo Polje); Serez, Drama, Kavala, Petriç, Nevrokop, İskeçe, Gümülcine, Dedeağaç, Dimetoka, Çirmen, Ferecik (Feres), Sofulu (Soufli), Orestiada (Kumçiftliği), Praviște (Eleftheroupoli), Stérna, Távri, Umur Fakih (Fakia), Malak Dervent (Lalkovo), Mustafapaşa (Svilengrad), Malko Tırnova, Ahtapolu (Ahtopol), Rezve (Rezovo), Kırcaali; Yunan işgalindeki Selanik, Yanya, Parga, Preveze, Kesendire (Kassandra), Lanzaka (Lagkadas), Alasonya (Elassona), Aydonat (Paramythia), Margiliç (Margariti), Souli (Sûli), İgumenitsa (Gomenice), Filat (Filiates), Kılkış (Avrathisar), Vodina (Edessa), Karaferye (Veria), Yenice-i Vardar, Kesriye (Kastoria), Filorina (Florina); Girit'te Hanya, Kandiye, Resmo, Sitiye (Sitia) ve İsfakiye (Sfakia)."
+  },
+  {
+   "kimlik": "m-017135",
+   "dosya": "data/olaylar.js",
+   "t": "1916-06-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mekke Emiri Şerif Hüseyin, İngilizlerle yürüttüğü gizli yazışmaların ardından bağımsız Arap krallığı vaadiyle ayaklandı; Hicaz demiryolu akınlara hedef oldu. Mekke 10 Haziran'da başlayan ayaklanmada isyancıların eline geçti, Ecyad Kalesi'ndeki son garnizon 7 Temmuz'a kadar dayandı; Tâif'teki Osmanlı garnizonu Eylül'e, Medine'deki 10 Ocak 1919'a kadar dayandı. Fahreddin Paşa'nın Medine'yi mütarekeden sonrasına dek süren savunması isyanın en uzun direnişi oldu."
+  },
+  {
+   "kimlik": "m-017443",
+   "dosya": "data/olaylar_avmac_c_1029.js",
+   "t": "1919-03-21",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Antant'ın Vix notası (20 Mart) Macar birliklerinin geri çekilmesini isteyince Károlyi hükûmeti çekildi; Sosyal Demokratlarla birleşen komünistler 21 Mart 1919'da Sovyet Cumhuriyeti'ni kurdu. Ülkenin güneyi o sırada Sırp-Hırvat-Sloven, Segedin Fransız işgalindeydi. Cumhuriyet 1 Ağustos 1919'a kadar sürdü."
+  },
+  {
+   "kimlik": "m-010070",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1479-01-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "16 yıllık Osmanlı-Venedik savaşı bitti; İşkodra ve Arnavutluk kıyıları Osmanlı'da kaldı. Limni'nin Osmanlı'ya ait olduğu da kabul edildi. İşkodra kalesi barışla bırakıldı ve martta teslim edildi."
+  },
+  {
+   "kimlik": "m-010821",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1526-11-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Mohaç'ta kralın ölümüyle boşalan Macar tahtına soyluların bir kısmı Erdel voyvodası János Szapolyai'yi seçti; Szapolyai İstolni Belgrad'da taç giydi. Budin'i boşaltan Osmanlılar bekledi; Szapolyai'nin krallığı ancak 1528'deki ahidnameyle Osmanlı'ya tâbi oldu."
+  },
+  {
+   "kimlik": "m-016858",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1912-10-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Osmanlı Şark Ordusu 23 Ekim 1912'de Bulgar ordusuna yenildi; Lüleburgaz'ın da kaybedilmesiyle İstanbul'un batısındaki Çatalca hattına kadar çekildi; başşehir savaşın ilk ayında doğrudan tehdit altına girdi. Aynı günlerde Garp Ordusu 23-24 Ekim'de Kumanova'da Sırplar'a yenildi. Tahsin Paşa da 8 Kasım'da 35.000 kişilik ordusuyla Selânik'te Yunanlılar'a teslim oldu. Bu bozgunlar üzerine 29 Ekim'de Gazi Ahmed Muhtar Paşa kabinesi istifa etti; Selânik'te sürgün hayatı süren II. Abdülhamid 1 Kasım'da İstanbul'a nakledildi."
+  },
+  {
+   "kimlik": "m-011497",
+   "dosya": "data/olaylar_ek13.js",
+   "t": "1570-01-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Şarlken 1535'te Tunus'u aldığında şehri kendisi yönetmemiş, Hafsî sultanı Mevlây Hasan'ı tahta geri oturtmuştu; Tunus şehri 1569'a kadar İspanyol himayesinde, son olarak III. Mevlây Ahmed'in idaresinde kaldı. 1568'de Cezayir beylerbeyi olan Uluç Ali Ekim 1569'da karadan Tunus üzerine yürüdü, Beja yakınında Hafsî sultanını yendi ve 19 Ocak 1570'te direnişle karşılaşmadan şehre girdi; Mevlây Ahmed İspanyol presidiosu Halkulvâdî'ye sığındı. Böylece körfez ikiye bölündü — şehir Osmanlı, liman kalesi İspanyol — ve bu bölünme dört yıl sürdü."
+  },
+  {
+   "kimlik": "m-011393",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1561-11-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Livonya Savaşı sırasında Rus baskısı altında dağılan Livonya Konfederasyonu'nun son büyük üstadı Gotthard Kettler, 28 Kasım 1561'de Vilnius'ta imzalanan antlaşmayla (Pacta Subiectionis) Litvanya Büyük Knezi ve Lehistan Kralı II. Zygmunt August'un himayesine girdi; Riga şehri hariç Livonya'nın büyük kısmı Lehistan-Litvanya'ya bağlandı, Kettler ise Kurland Dukalığı'nın ilk dükü oldu."
+  },
+  {
+   "kimlik": "m-014774",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1815-06-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Napolyon Savaşları'nı sona erdiren büyük devletler (Avusturya, Rusya, Prusya, İngiltere, Fransa) arasında imzalanan Viyana Kongresi Nihai Senedi 9 Haziran 1815'te (Waterloo'dan 9 gün önce) kabul edildi: eski İspanyol/Avusturya Hollandası ile Birleşik Eyaletler 'Birleşik Hollanda Krallığı' altında birleşti, Ceneviz Cumhuriyeti Sardinya-Piyemonte Krallığı'na katıldı, Varşova Dükalığı'nın büyük kısmı 'Kongre Polonyası' adıyla Rusya'ya bağlandı ve İsveç Pomeranyası (Stralsund) Prusya'ya geçti. Bu senetle Łódź, Częstochowa, Kielce, Radom, Lublin, Chełm ve Zamość (Varşova Dükalığı) Rusya'ya bağlı Polonya Krallığı'na, Poznań (Posen Büyük Dükalığı) Prusya'ya, Maastricht ve Roermond Hollanda Krallığı'na geçti. Suwałki ve Marijampolė de Kongre Polonyası’nda kaldı."
+  },
+  {
+   "kimlik": "m-008315",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1341-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Altın Orda 1341'de Nijni Novgorod'u Suzdal prensi Konstantin Vasilyeviç'e verdi ve büyük knezlik böyle doğdu. Knezlik 1392'de I. Vasili tarafından Moskova'ya katıldı. Yeni knezlik Gorodets’i de içine aldı."
+  },
+  {
+   "kimlik": "m-010156",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1485-09-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Moskova ordusu 8 Eylül 1485’te Tver önüne geldi. Son büyük knez Mihail Borisoviç 11 Eylül’ü 12’sine bağlayan gece kaçtı, şehir 12 Eylül’de kapılarını açtı; III. İvan 15 Eylül’de Tver’e girdi."
+  },
+  {
+   "kimlik": "m-008939",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1392-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "I. Vasili 16 Temmuz 1392’de Orda’ya gitti ve Toktamış’tan büyük bir bedelle Nijni Novgorod yarlığını satın aldı. Hanın elçisiyle gönderdiği boyarları knez Boris’i çarpışmasız tahttan indirdi; Vasili 6 Kasım’da şehre girdi. Suzdal ve belki Gorodets yerel knezlere bırakıldı, ama knezler Orda ile kendi başlarına ilişki kurma hakkını yitirip Moskova’ya bağlandı."
+  },
+  {
+   "kimlik": "m-014790",
+   "dosya": "data/olaylar_ek17.js",
+   "t": "1815-11-05",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1797'de Fransa'ya geçen Ayamavra ve öteki İyon adaları, Napolyon'un kesin yenilgisinin ardından 5 Kasım 1815'te Paris'te İngiltere, Rusya, Avusturya ve Prusya arasında imzalanan özel antlaşmayla 'Yedi Ada Birleşik Devletleri' adı altında İngiliz himayesine bırakıldı — bu, 20 Kasım 1815'teki genel Paris Antlaşması'ndan ayrı bir belgedir. Himaye 1864'e kadar sürecek, sonra adalar Yunanistan'a devredilecekti. Karşı kıyıdaki Parga’da ise Osmanlı hakkı sürüyordu; kasabayı 1814’te alan İngiliz garnizonu 1819’a kadar kaldı."
+  },
+  {
+   "kimlik": "m-009891",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1467-11-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Akkoyunlu hükümdarı Uzun Hasan, 1467'de üzerine yürüyen Karakoyunlu hükümdarı Cihan Şah'ı gafil avlayarak yendi. 1438'den beri hüküm süren Cihan Şah'ın ortadan kalkmasının ardından Van ve çevresi Karakoyunlu'dan Akkoyunlu idaresine geçti; Çölemerik (Hakkâri) de XV. yüzyılın ikinci yarısında Akkoyunlu hâkimiyetindeydi. Uzun Hasan aynı yıl Erzurum'u da aldı. Bu zafer Karakoyunlu Devleti'nin çöküşünü başlattı; Uzun Hasan altı yıl sonra Otlukbeli'de (1473) Osmanlı ile karşılaştı. Hakkâri'deki 1472 tarihli Meydan Medresesi Akkoyunlu döneminden kalmadır."
+  },
+  {
+   "kimlik": "m-991320",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1467-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Akkoyunlu hükümdarı Uzun Hasan hicrî 871'de (1467) Kars'ı Karakoyunlular'dan aldı."
+  },
+  {
+   "kimlik": "m-991321",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1467-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Gümüşhane yöresi 1467'de Akkoyunlular tarafından ele geçirildi. Akkoyunlu hâkimiyeti, Uzun Hasan'ın 1473'te Otlukbeli'de Fâtih Sultan Mehmed'e yenilmesiyle sona erecek, şehir Osmanlı idaresine geçecekti."
+  },
+  {
+   "kimlik": "m-991322",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1467-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Van yöresi ile Erzurum Akkoyunlu hâkimiyetine girdi",
+   "d": "Uzun Hasan 1467'de Karakoyunlular'ı yenince Van yöresi ile Erzurum Akkoyunlu hâkimiyetine girdi."
+  },
+  {
+   "kimlik": "m-991323",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1469-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Karakoyunlu Devleti'nin yıkılmasından sonra Uzun Hasan Kirman ve Bağdat'ı ele geçirirken Anadolu'da da Muş yöresi Akkoyunlu hânedanından Pilten Bey oğlu Halil tarafından alındı. Muş ve çevresi 1473'teki Otlukbeli yenilgisinden sonra da Akkoyunlu idaresinde kaldı."
+  },
+  {
+   "kimlik": "m-991324",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1473-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Karakoyunlu Devleti'nin yıkılmasından sonra yerel beylerin elinde kalan Bitlis, on yedi aylık bir kuşatmanın sonunda 1473'te Biçenoğlu Süleyman Bey tarafından Akkoyunlular adına alındı. Şehrin hâkimi İbrâhim Bey üzerine daha önce gönderilen ilk orduyla barış yapılmıştı."
+  },
+  {
+   "kimlik": "m-009236",
+   "dosya": "data/olaylar_ek3.js",
+   "t": "1410-06-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Bizans desteğiyle İstanbul surları önünde yapılan savaşta Süleyman Çelebi kardeşi Musa'yı yendi; ancak Rumeli'deki desteği hızla erimeye başlamıştı. Musa, müttefiki Sırp Despotu Stefan Lazareviç'in yanına çekildi; Rumeli yeniden Süleyman'a geçti."
+  },
+  {
+   "kimlik": "m-015337",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1841-05-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Padişah fermanı valiliği hanedan içinde babadan oğula geçecek şekilde tanıdı; buna karşılık ordu mevcudu on sekiz bine indirildi, vergi İstanbul'a bağlandı, para basma ve antlaşma yapma yetkisi kaldırıldı. Mısır bir vilayet olarak kaldı ama artık ayrı bir hanedanın ülkesiydi."
+  },
+  {
+   "kimlik": "m-009902",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1467-11-10",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Uzun Hasan üzerine çıktığı seferden kışın bastırması yüzünden dönerken baskına uğrayan Karakoyunlu hükümdarı Cihan Şah, Bingöl ile Kiğı arasında kaçarken öldürüldü. Bu darbeden sonra devlet toparlanamadı; son hükümdar Hasan Ali 1469'da Uzun Hasan'ın oğlu Uğurlu Mehmed tarafından esir alınıp öldürüldü. Doğu Anadolu, Azerbaycan ve Irak'ta bir asra yakın hüküm süren Karakoyunlu hâkimiyeti böylece Akkoyunlulara geçti."
+  },
+  {
+   "kimlik": "m-010054",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1478-06-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İskender Bey'in ölümünden on yıl sonra, uzun süre abluka altında tutulan Akçahisar'ın Venedik garnizonu teslim oldu. Aynı yıl Drivasto (1 Eylül), Leş (5 Eylül) ve Jabyak'ın alınmasıyla Arnavutluk'un fethi büyük ölçüde tamamlandı. Geriye kalan İşkodra ise ertesi yıl imzalanacak İstanbul Antlaşması ile Osmanlı'ya bırakılacaktı."
+  },
+  {
+   "kimlik": "m-012582",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1656-07-08",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Venedik amirali Mocenigo'nun Haziran 1656'da Çanakkale Boğazı önünde kazandığı deniz zaferinin ardından 8 Temmuz'da Bozcaada, ağustosta Limni işgal edildi. Boğazın Venedik ablukasına girmesiyle İstanbul'da yiyecek fiyatları fırladı ve başkente saldırı korkusu yayıldı. Köprülü Mehmed Paşa Eylül 1656'da sadrazamlığa getirildi."
+  },
+  {
+   "kimlik": "m-012591",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1657-08-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Köprülü Mehmed Paşa'nın seferber ettiği donanma 17-19 Temmuz 1657'de Boğaz'dan çıkmak için Venedik filosuyla savaştı; Venedik başkomutanı Mocenigo muharebede öldü ve filo Bozcaada'ya çekildi. Osmanlı kuvvetleri ağustos sonunda Bozcaada'ya çıktı, Venedikliler 30 Ağustos'ta adayı boşalttı. Kasım ayında Limni de kurtarılarak Çanakkale ablukası kırıldı ve İstanbul'un iaşe yolu yeniden açıldı. Köprülü bizzat adaya geçerek tahkimatları onarttı."
+  },
+  {
+   "kimlik": "m-013830",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1770-08-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Çeşme'de donanmanın yakılmasından üç hafta sonra, Tuna boyundaki ana Osmanlı ordusu Kartal ovasında Mareşal Rumyantsev'in birlikleri karşısında dağıldı. Bozgunun ardından Kili, Akkirman, İsmail ve Bender birbiri ardına düştü. İsmail 6 Ağustos’ta Repnin’in kuvvetine teslim oldu."
+  },
+  {
+   "kimlik": "m-011113",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1544-09-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Estergon ve İstolni Belgrad alındıktan sonra Budin beylerbeyi, başkenti çevreleyen kale halkasını tamamlamak üzere padişah seferi olmaksızın harekete geçti. Tuna dirseğindeki Vaç ile Alföld'ün kapısı Hatvan alındı."
+  },
+  {
+   "kimlik": "m-946222",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1529-08-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Viyana seferi sırasında Osmanlı kuvvetleri Kalocsa'yı aldı, ama şehirde kalmadı. Başpiskopos Ferenc Frangepán, János Szapolyai'nin yanındaydı."
+  },
+  {
+   "kimlik": "m-946223",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1530-05-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Tolna yöresi Szapolyai'nin tarafına geçti",
+   "d": "Ferdinand yanlısı Pál Bakics'in Máré kalesindeki kâhyası, 20 Mayıs 1530'dan önce yazdığı mektupta çevresindeki soyluların ve din adamlarının János Szapolyai'nin tarafına geçtiğini, kendisinin yalnız kaldığını bildirdi. Tolna ilinin kâtibi de ona karşı János'a başvurmuştu."
+  },
+  {
+   "kimlik": "m-946224",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1542-03-11",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Mohaç sancağı kuruldu"
+  },
+  {
+   "kimlik": "m-946226",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1528-02-29",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ferdinand'ın ülkeden çıkardığı János Szapolyai, elçisi Hieronym Łaski'yi İstanbul'a gönderdi. Łaski 27 Ocak 1528'de krallığı padişaha sundu; Kanunî ülkeyi kılıç hakkıyla kendinin sayıp Szapolyai'ye verdi. 29 Şubat'ta hazırlanan ahidnamede ona Ferdinand'a karşı yardım sözü verildi, vergi istenmedi. O sırada Erdel'in çoğu Ferdinand'ı tanıyordu."
+  },
+  {
+   "kimlik": "m-946242",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1528-11-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Lehistan'dan dönen János Szapolyai kışı Temeşvar'da geçirmek istedi, ama Bálint Török'ün kale komutanı Endre Szokolyi şehri vermedi. Kral, kapılarını açan Lippa'ya yerleşti. Yakındaki Világos da ona direndi."
+  },
+  {
+   "kimlik": "m-946243",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1529-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kasım 1528'de Szapolyai'ye kapılarını açmayan Temeşvar sonra onun tarafına geçti. Temes yöresini onun adına Péter Petrovics yönetti."
+  },
+  {
+   "kimlik": "m-938001",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1656-08-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Venedik Limni'yi aldı",
+   "d": "Bozcaada'yı alan Venedik donanması ağustosta Limni'yi kuşattı ve ada ay içinde düştü. Limni 12 Kasım 1657'ye kadar Venedik'te kaldı."
+  },
+  {
+   "kimlik": "m-014520",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1806-05-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Pojun Antlaşması'yla (1805) Dalmaçya'yı alan Fransızlar, 27 Mayıs 1806'da Dubrovnik'i direnişsiz teslim aldı. Dubrovnik 1458'den beri Osmanlı'ya haraç ödüyordu. Marmont 31 Ocak 1808'de Senato'yu dağıtıp cumhuriyetin bağımsızlığını kaldırdı."
+  },
+  {
+   "kimlik": "m-008049",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1317-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "X. Louis’nin ardından kardeşi Philippe yönetimi aldı; Ocak 1317’de Reims’te taç giydi. Bir ay sonra Paris’te toplanan meclis durumu onayladı."
+  },
+  {
+   "kimlik": "m-017417",
+   "dosya": "data/olaylar_ok109.js",
+   "t": "1918-12-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Avusturya-Macaristan'ın dağılmasıyla imparatorluktan ayrılan Slavların Sırbistan'la birleşmesi sonucu 1 Aralık 1918'de Prens Naibi Aleksandar Belgrad'da Sırp-Hırvat-Sloven Krallığı'nı ilan etti; krallık yaklaşık 250.000 km² toprak ve 12.000.000 nüfusa sahipti. Temeli 20 Temmuz 1917 Korfu Bildirgesi'nde atılmış, sonbaharda yerel meclisler katılma kararı almıştı. Aynı gün Transilvanya, Bukovina ve Besarabya'nın kendi halklarının kararıyla katılmasıyla Büyük Romanya oluştu. Krallığın kuruluşuyla Sırbistan Krallığı'nın bütün toprakları (Niş, Üsküp, Manastır, Pirlepe, Ohri, Priştine, Prizren, Peç vd.) Sırp-Hırvat-Sloven Krallığı'na geçti."
+  },
+  {
+   "kimlik": "m-938003",
+   "dosya": "data/olaylar_postit_589.js",
+   "t": "1919-02-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Merkezi Kars'ta bulunan yerli hükûmete bağlı Müslüman birlikler Ahıska'yı 2 Şubat 1919'da Gürcülerden geri aldı. Şehir sonraki haftalarda birkaç kez el değiştirdi ve nisanda yeniden Gürcü işgaline girdi."
+  }
+ ]
+}

@@ -103,7 +103,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-010072","toprak":true,  taraflar:["zeta", "arvanid-sancagi"], t:"1479-01-25", b:"İşkodra Venedik'ten Osmanlı'ya geçti — Zeta'nın güney komşusu değişti", tur:"siyaset",
   onem:2, dunya:2, kapsam:"dis", etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"], yer_id:"İşkodra",
-  d:"İstanbul Antlaşması'yla (1479) uzun kuşatmanın ardından Venedik, İşkodra'yı Osmanlı'ya bıraktı. Zeta'nın en büyük komşu şehri artık doğrudan Osmanlı elindeydi; bu, Osmanlı'nın Zeta'yı kıskaca alan son adımlarından biriydi ve sonraki fethin zeminini hazırladı.",
+  d:"İstanbul Antlaşması'yla (1479) uzun kuşatmanın ardından Venedik, İşkodra'yı Osmanlı'ya bıraktı.",
   kaynak:"TDV «İşkodra»: 1396'dan beri Venedik'te olan şehir Osmanlı'ya antlaşmayla geçti, Osmanlı dönemi 1479-1912 (depodaki önbellek metni) · gün: İstanbul Antlaşması, 25 Ocak 1479 (m-010070)", "ic_not_ikiz":"IKIZ-BALKAN-HARITA-0101: devletler.js 1479-01-01 «İşkodra Osmanlılarca alındı.» (m-024747) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, ARNAVUTLUK maddesi, https://islamansiklopedisi.org.tr/arnavutluk" },
 
 { taraflar: ["crnojevic-zetasi", "zeta"], kimlik:"m-010118","toprak":false,  t:"1482-01-01", b:"İvan Crnojević merkezi Cetine'ye taşıdı", tur:"baskent",
@@ -138,8 +138,8 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-010276","toprak":true,  odak_yer:["Cetinje","Venedik"], taraflar:["zeta"], t:"1496-01-01", b:"Đurađ Crnojević Venedik'e kaçtı, yerine kardeşi Stefan Osmanlı'nın onayıyla geçti", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi","konu-hanedan"], yer_id:"", kapsam_genis:true,
-  d:"Osmanlı beyi Firuz Bey'in güçlü bir kuvvetle Zeta'ya girmesi üzerine Đurađ Crnojević direnmekten vazgeçip Venedik'e sığındı; yerine geçen kardeşi Stefan, fiilen Osmanlı'nın onayıyla hüküm süren bir yönetici konumuna düştü.",
-  kaynak:"Hrvatska enciklopedija, CRNOJEVIĆI (https://enciklopedija.hr/clanak/crnojevici) — «Za njegova boravka u Mlecima u Zeti je vladao (1496–99) Stefan kao osman. eksponent.» (KASA SALI kuyruğu L2-26; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV bu ayrıntıyı vermiyor, yalnız 'Fâtih Sultan Mehmed döneminin son yıllarında tesis edilen ilk Osmanlı idaresi'nden bahsediyor; dayanak: standart akademik kaynak." },
+  d:"Đurađ Crnojević, kardeşi Stefan’ın planlarını Osmanlılara bildirmesi üzerine ülkesini bırakıp Venedik’e gitti. Stefan 1499’a kadar Zeta’yı Osmanlı’ya bağlı olarak yönetti.",
+  kaynak:"Hrvatska enciklopedija, «Crnojevići» (https://enciklopedija.hr/clanak/crnojevici, 1.01.2027 okundu): «Za njegova boravka u Mlecima u Zeti je vladao (1496–99) Stefan kao osman. eksponent.»" },
 
 { kimlik:"m-010314","toprak":true,  taraflar:["zeta", "crnojevic-zetasi"], t:"1499-01-01", b:"Zeta İşkodra Sancağı'na bağlandı", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","idari","konu-askeri","konu-idari"], yer_id:"İşkodra",
