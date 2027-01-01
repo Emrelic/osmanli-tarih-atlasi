@@ -6233,3 +6233,9 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-DOGUASYA5-0101-11 (açılamadı): Yeni Zelanda'nın 1840-1841'de Yeni Güney Galler'e bağlılığı ve ayrı koloni günü: nzhistory.govt.nz, teara.govt.nz ve nma.gov.au 403 verdi; Reeves'te (Gutenberg) bulunamadı.
 - [ ] B-DOGUASYA5-0101-12 (açılamadı): Norfolk ve Lord Howe adalarının yerleşim ve idare günleri: infrastructure.gov.au ve kingston.norfolkisland.gov.au bağlantı vermedi.
 - [ ] B-DOGUASYA5-0101-13 (açılamadı): Papua Yeni Gine maddelerinin metni: un.org 403 verdi; eldeki kaynaklar (rulers.org, haber siteleri) yetersiz.
+
+### AMASRA-0101 (1 Ocak 2027)
+- [ ] B-AMASRA-0101-1 (gün BULUNAMADI): Amasra'nın teslim günü. Okunan en dar aralık Eylül-Ekim 1459 (Korobeinikov 2021, s. 188); haritada 1459-09-09 alt sınırı yazılı.
+- [ ] B-AMASRA-0101-2 (Bartın 1461, kaynak ZAYIF): Bartın'ın 1461'de Candaroğulları'ndan geçtiğini adıyla söyleyen okunmuş kaynak yok. Dilmaç (Bartın Üniv. YL tezi), Yakupoğlu'nun Bartın Vakıfları s. 30'undan, İsfendiyar Bey'in Bartın'ın batısındaki Ulugeçit köyünde vakıf tanıdığını aktarır; aynı tez s. 18'de Bartın'ın Amasra'nın alınmasıyla Osmanlı'ya katıldığını kaynaksız yazar. Yakupoğlu'nun kitabı açık erişimde BULUNAMADI. Harita değişmedi.
+- [ ] B-AMASRA-0101-4 (Eflani, DENENMEDİ): Âşıkpaşazâde s. 234 ve Neşrî II s. 741, 1459'da «İflakan/Iflagan ucunda» padişahın bir hisarı olduğunu, halkının Amasra'ya getirildiğini yazar; Neşrî neşri bunu soru işaretiyle Eflani sayar. Haritada Eflani 1461-06-01'e kadar Candaroğlu. Yerin kimliği ayrıca araştırılmalı.
+- [ ] B-AMASRA-0101-3 (AÇILAMADI): Babinger, Mehmed the Conqueror (archive.org ödünç kısıtlı). Tursun Bey, Yücel, Imber, Balard, Pistarino, Hopf DENENMEDİ.
