@@ -4498,3 +4498,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-299 (01.01.2027, HAVVA, harita gezisi): m-023693 (Pandya, 1308): Kulasekara'nın ölüm yılı 1310 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-300 (01.01.2027, HAVVA, harita gezisi): Cavnpur'un düşüşü: veride 1479, iki maddede 1482 (m-024761) ve 1483 (m-024777). Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-301 (01.01.2027, HAVVA, harita gezisi): Devagiri (m-023725): madde 1313, veride 1318'e dek Yâdava. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-302 (01.01.2027, HAVVA, harita gezisi): m-013762 (St. Louis, 1764): veride New Orleans "ispanya", St. Louis "yeni-ispanya"; İspanyol Louisiana'sı hangisine bağlıydı, 1764'te fiilî İspanyol idaresi var mıydı? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-303 (01.01.2027, HAVVA, harita gezisi): Mayapan Birliği künyesi (1100-1450): Mayapán 1281-1441 arası "maya-sehir-devletleri"nde olduğu için künye o dönemde topraksız (data/yerlesimler_amerika.js:302). Düzeltilmedi.
