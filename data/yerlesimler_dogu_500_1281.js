@@ -14,7 +14,7 @@ window.YERLESIMLER_DOGU_500_1281 = [
   "not": "kur YAZILMADI (Yarlung vadisinin ilk tarihli tanığı yok). Seçim: Yarlung vadisinin ana yerleşimi (Nêdong/Tsetang, 29.25N 91.78E). Chingwa Taktse (Chongye vadisi, ~12 km GB) ve Yumbu Lagang kalesi vadiye aittir, ayrı nokta açılmadı."
  },
  {
-  "ad": "Leshou (Xianxian)",
+  "ad": "Leshou (Xianxian)","ic_not":"SAVAS-ISGAL-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","isg":[{"f":"1938-01-01","t":"1945-10-10","d":"meiji-japonya","kaynak":"China Year Book 1939, bl. XV (archive.org/details/china-year-book-1939, okundu): Japonlar 1938 başında Hebei'yi elinde tutuyordu; BEYANLI YAKLAŞIKLIK: yerin kendi günü okunmadı, tanıklığın tarihi yazıldı · bitiş GÜN KOMŞUDAN: Baoding (BEYANLI YAKLAŞIKLIK) · bitiş: Çin Devlet Arşivleri İdaresi, 中国受降档案, https://www.saac.gov.cn/zt/2014-09/01/content_64981.htm (Kuzey Çin teslimi, 10 Ekim 1945) · BEYANLI YAKLAŞIKLIK: bitiş günü bölge teslim töreninden (Pekin)","kesinlik":{"f":"yil","t":"gun"}}],
   "tur": "sehir",
   "lat": 38.1902,
   "lon": 116.1205,
