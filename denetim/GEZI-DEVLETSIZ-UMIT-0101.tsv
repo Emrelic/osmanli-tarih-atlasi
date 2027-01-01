@@ -58,3 +58,7 @@ D-9	KRONOLOJI_COK_HOLLANDA:1940-05-28:0	1940-05-28	kamera	Belçika ordusunun tes
 D-9	KRONOLOJI_COK_INCE_GUNEY_ASYA:1947-01-01:0	1947-01-01	kuşku	Bahâvelpûr'un Pakistan'a katılması maddesinde (1947-01-01) harita hâlâ İngiltere himayesinde nevvâblık gösteriyor (veri: bahavelpur 1955'e kadar ayrı; madde yalnız yıl).
 D-9	KRONOLOJI_COK_ISKANDINAVYA:1940-04-09:0	1940-04-09	kesin	Almanya'nın Norveç'i işgali maddesinde ve 04-15'te Oslo'da işgal gösterimi yok (veri: Oslo kaydında 1940-45 işgal dönemi yok).
 D-6	KRONOLOJI_COK_1923_1945:1940-06-14:0	1940-06-14	tabanda-duzelmis	Alman ordusunun Paris'e girişi maddesinde Paris'te işgal taraması yok; e38307f665 verisinde isg almanya 1940-06-14'ten var.
+D-10	KRONOLOJI_FRANSA:1659-11-07:0	1659-11-07	kamera	Pireneler Antlaşması maddesi; kamera Bayonne kıyısında, Roussillon ve Artois (el değiştiren topraklar) karede yok.
+D-10	KRONOLOJI_FRANSA:1763-02-10:0	1763-02-10	kamera	Yeni Fransa'nın kaybı maddesi; kamera Paris'te, Kanada karede yok.
+D-10	KRONOLOJI_FRANSA:1783-09-03:0	1783-09-03	kamera	Amerikan bağımsızlığının tanınması maddesi; kamera Paris'te, Amerika karede yok.
+D-10	KRONOLOJI_FRANSA:1809-05-17:0	1809-05-17	kamera	Papalık topraklarının Fransa'ya ilhakı maddesi; kamera Viyana çevresine gidiyor, Roma karede yok.
