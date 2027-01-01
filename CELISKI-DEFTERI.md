@@ -3729,3 +3729,9 @@ m-006821: TDV «Eyyûbîler» (kayıttaki alıntı): 24 Şubat 1229 · m-023141 
 
 ## Ç-IKIZ-0101-5 (İzladi Derbendi muharebesi: gün ve sonuç, 1 Ocak 2027)
 m-009605 (Osmanlı listesi): Osmanlı savunması geçitte tutundu; TDV «Murad II» (kayıttaki alıntı) haçlıların durdurulduğunu, 24 Kasım 1443 gününü verir · m-024522 (macaristan künyesi): Osmanlı kuvvetleri bozguna uğradı; kayıttaki dayanak TDV «İzladi» ve «Macaristan», gün 12 Aralık 1443 (Cîmpeanu 2024, Babinger). KARAR: AÇIK; gün önceki hakemle 12 Aralık, sonuç anlatısı çelişik olduğu için birleştirilmedi.
+
+## Ç-DEVLETSIZ1-0101-1 (Harkov'un yeniden işgali, 1 Ocak 2027)
+Encyclopedia of Ukraine: 15 Mart 1943 · Voyenizdat 1985 rehberi «Освобождение городов»: 16 Mart 1943. KARAR: AÇIK; haritada 15 Mart kaldı, üçüncü kaynak okunmadı.
+
+## Ç-DEVLETSIZ1-0101-2 (Verona'nın Venedik'e dönüşü, 1 Ocak 2027)
+m-038683: 17 Ocak 1517 · Treccani, Dizionario Biografico, «Gritti, Andrea»: 7 Ocak 1517 · Enciclopedia Italiana «Verona»: yalnız 1509-17. KARAR: AÇIK; harita maddenin günüyle (17 Ocak) çizildi, üçüncü kaynak okunmadı.
