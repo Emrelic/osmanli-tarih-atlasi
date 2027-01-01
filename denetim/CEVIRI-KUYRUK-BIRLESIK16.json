@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1852,
-  "silinen": 799,
-  "kunye": 77
+  "madde": 1903,
+  "silinen": 812,
+  "kunye": 89
  },
  "maddeler": [
   {
@@ -427,6 +427,23 @@
    "d": "Delhi Sultanlığı'nın Gucerât seferiyle Vaghela hâkimiyeti sona erdi; Wadhwan, bölgenin merkezi Patan'la birlikte Delhi yönetimine girdi."
   },
   {
+   "kimlik": "m-007836",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1297-01-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_b": "Francois Grimaldi ve Guelf'ler, Cenova Cumhuriyeti'nin elindeki Monako Kayaligi'ni (Monaco-Ville) ele gecirip Grimaldi Monako'sunu kurdular.",
+   "b": "Francesco Grimaldi Cenova'nın elindeki Monako'yu ele geçirdi",
+   "d": "Cenova'dan sürülen Guelf yanlısı Grimaldiler Monako'ya yerleşti. Kayalık, Cenova'yı yöneten Gibellinlere karşı akınların üssü oldu. Monako'nun tarihi bu andan sonra Grimaldi ailesine bağlandı.",
+   "yer": "Monako"
+  },
+  {
    "kimlik": "m-007838",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1297-09-11",
@@ -840,12 +857,14 @@
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1339-03-19",
    "alanlar": [
+    "d",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "BATI3-0101"
    ],
-   "yer": "Nijmegen, Arnhem, Venlo"
+   "d": "Gelre kontu II. Reinald, İngiltere'ye verdiği destek yüzünden 1339'da imparatorca dük yapıldı. Kontluk böylece dükalık oldu.",
+   "yer": "Nijmegen, Arnhem, Venlo, Roermond"
   },
   {
    "kimlik": "m-008315",
@@ -1001,12 +1020,17 @@
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1354-03-13",
    "alanlar": [
-    "d"
+    "b",
+    "d",
+    "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "BATI3-0101"
    ],
-   "d": "IV. Karl 13 Mart 1354'te Lüksemburg kontluğunu dükalığa çevirdi ve üvey kardeşi Wenceslaus'a verdi. Wenceslaus ilk dük oldu. Bu olayda ilgili yerleşimler: Lüksemburg, Arlon, Wiltz, Clervaux, Bastogne, Virton, Neufchâteau, St. Vith (Sankt Vith)."
+   "eski_b": "Lüksemburg Kontluğu dükalığa yükseltildi (Lüksemburg, Arlon, Wiltz, Clervaux, Bastogne, Virton, Neufchâteau)",
+   "b": "Lüksemburg Kontluğu dükalığa yükseltildi",
+   "d": "IV. Karl 13 Mart 1354'te Lüksemburg kontluğunu dükalığa çevirdi ve üvey kardeşi Wenceslaus'a verdi. Wenceslaus ilk dük oldu.",
+   "yer": "Lüksemburg, Arlon, Wiltz, Clervaux, Bastogne, Virton, Neufchâteau (Belçika), St. Vith (Sankt Vith)"
   },
   {
    "kimlik": "m-008517",
@@ -1061,6 +1085,37 @@
    "eski_b": "Merînî harekâtı başarısız kaldı, Abdülvâdîler kalıcı bağımsızlığını kazandı",
    "b": "Merînî harekâtı başarısız kaldı, Abdülvâdîler bağımsızlığını geri kazandı",
    "d": "Ebû İnân’ın ölümünden sonra Merînîlerin Orta Mağrib’deki yeni harekâtından sonuç çıkmadı, Abdülvâdî toprakları Merînî hâkimiyetinden çıktı. Merînîler 1370-1372 arasında Tilimsan’ı bir kez daha alacaktı."
+  },
+  {
+   "kimlik": "m-008579",
+   "dosya": "data/kronoloji_fransa.js",
+   "t": "1360-05-08",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "d": "Ön anlaşma, Fransa'nın güneybatıdaki geniş topraklarını tam egemenlikle İngiltere'ye bırakıyordu. Kral II. Jean'ın fidyesi üç milyon altın kuron olarak belirlendi. Hukukça bağlayıcı metin, 24 Ekim'de Calais'te onaylanan antlaşmadır.",
+   "yer": "Brétigny (Chartres yakını)"
+  },
+  {
+   "kimlik": "m-008580",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1360-10-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_b": "Calais Antlaşması: Brétigny şartları onaylandı, Poitou ve Aquitaine İngiltere'ye devredildi: Poitiers",
+   "b": "Calais Antlaşması: Poitou, Quercy ve komşu bölgeler İngiltere'ye bırakıldı",
+   "d": "8 Mayıs'ta Brétigny'de varılan ön anlaşma, 24 Ekim 1360'ta Calais'te bağlayıcı antlaşmaya dönüştü. Poitou, Saintonge, Agenais, Périgord, Limousin, Quercy, Angoumois, Rouergue ve Bigorre İngiltere kralına bırakıldı. La Rochelle aylarca direndi; Cahors'un konsülleri ağlayarak boyun eğdi. Edward toprakların çoğunu ancak iki yıl sonra teslim alabildi.",
+   "yer": "Poitiers, Limoges, Périgueux, La Rochelle, Cahors, Auch"
   },
   {
    "kimlik": "m-008602",
@@ -1617,6 +1672,21 @@
    "d": "Gian Galeazzo'nun ölümüyle (Eylül 1402) Pisa vasiyetle gayrimeşru oğlu Gabriele Maria Visconti'ye geçti; bu Pisa'nın kısa süreli bağımsızlığıydı. Gabriele Maria 27 Ağustos 1405'te haklarını Floransa'ya sattı, şehir Ekim 1406'da fethedildi. Dükalığın kurucusu vebadan öldü; ölümü Milano'nun genişlemesini durdurdu ve genç varisleri döneminde toprakların büyük bölümü elden çıktı."
   },
   {
+   "kimlik": "m-009149",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1404-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_dosya": "data/kronoloji_ingiltere.js",
+   "d": "Owain Glyndŵr'ün bu iki kaleyi alması onu denizden denize batı Galler'in hâkimi yaptı.",
+   "yer": "Harlech, Aberystwyth, Castell y Bere"
+  },
+  {
    "kimlik": "m-009165",
    "dosya": "data/kronoloji_sinir_guney_g8.js",
    "t": "1405-01-01",
@@ -1657,6 +1727,24 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "1406-1408 savaşının sonunda Ugra ırmağı kıyısında karşılaşan ordular çarpışmadan barış yaptı; Ugra, 16. yüzyıla kadar iki devletin sınırı kaldı. Barış Eylül 1408'de yapıldı."
+  },
+  {
+   "kimlik": "m-009213",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1409-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_b": "Harlech Kalesi İngilizlerce geri alındı; Glyndŵr son toprağını yitirdi",
+   "eski_dosya": "data/kronoloji_ingiltere.js",
+   "b": "Harlech düştü; Glyndŵr son kalesini yitirdi",
+   "d": "Aberystwyth ile Harlech'in yitirilmesi Glyndŵr'ün ayaklanmasını sona yaklaştırdı; Aberystwyth 1 Kasım 1407'de prense teslim olmuştu. 1413'te karısı, bir kızı ve torunları da kralın eline düştü. 1412'den sonra Glyndŵr'ün izi neredeyse silindi.",
+   "yer": "Harlech, Castell y Bere"
   },
   {
    "kimlik": "m-009232",
@@ -1910,12 +1998,16 @@
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1443-11-22",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "BATI3-0101",
     "LAB3-0101"
    ],
-   "d": "Görlitzli Elisabeth'in mirasçı Burgonya Dükü III. Philippe'e (İyi Philip) devir anlaşmasının ardından Burgonya kuvvetleri Ağustos 1443'te Saksonya dükü Wilhelm'i destekleyen muhalefete karşı dükalığa girdi ve 22 Kasım 1443'te bir gece baskınıyla Lüksemburg şehrini aldı; Saksonyalı kale garnizonu kısa süre sonra teslim oldu ve Lüksemburg Dükalığı Burgonya Hollandası'na katıldı (1482'den itibaren Habsburg). Bu olayda ilgili yerleşimler: Lüksemburg, Arlon, Bastogne, Neufchâteau, Virton, Wiltz, Clervaux, St. Vith."
+   "eski_b": "Lüksemburg Dükalığı Burgonya Dükü İyi Philip'e geçti (Lüksemburg, Arlon, Bastogne, Neufchâteau, Virton, Wiltz, Clervaux, St. Vith)",
+   "b": "Lüksemburg Dükalığı Burgonya Dükü İyi Philip'e geçti",
+   "d": "Philip, dükalık üzerindeki hakları Görlitzli Elisabeth'ten satın almıştı; Saksonya dükü de hak iddia ediyordu. Burgonya kuvvetleri Lüksemburg kentini 21 Kasım'ı 22 Kasım'a bağlayan gece bir baskınla aldı. Dükalığın meclisi 1451'de yeni hükümdara yemin etti."
   },
   {
    "kimlik": "m-009650",
@@ -2170,7 +2262,7 @@
    "eski_dosya": "data/kronoloji_fransa.js",
    "b": "Nancy Savaşı: Cesur Charles öldü, Burgonya mirası parçalandı",
    "d": "Burgonya Dükü Cesur Charles Nancy surları önünde Lorraine Dükü II. René'ye yenilerek öldü. René dükalığını geri aldı. Erkek vâris kalmadığı için Fransa kralı XI. Louis dört gün sonra Burgonya'nın işgalini emretti: Dijon, Mâcon ve Auxerre krallığa döndü. Alçak Ülkeler ise kızı Marie'nin evliliğiyle Habsburglara gidecekti.",
-   "yer": "Nancy, Dijon, Mâcon, Auxerre, Nijmegen, Arnhem, Wageningen, Épinal"
+   "yer": "Nancy, Dijon, Mâcon, Auxerre, Nijmegen, Arnhem, Wageningen, Épinal, Venlo, Roermond"
   },
   {
    "kimlik": "m-010048",
@@ -2578,6 +2670,24 @@
    "d": "Biyâne yakınlarındaki Hânüvâ'da Mevar racası Rânâ Sangâ önderliğinde toplanan Racput konfederasyonu, Bâbür'ün ateşli silah ve araba istihkâmına dayalı düzeni karşısında dağıldı. Pânîpet Delhi'yi verdi, Hânüvâ Hindistan'ı verdi: bu yenilgiden sonra Racput devletleri bir daha ortak bir imparatorluk iddiası taşıyamadı. Savaş alanı bugünkü Bharatpûr çevresindedir."
   },
   {
+   "kimlik": "m-010846",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1528-03-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1528-01-01",
+   "eski_b": "Utrecht piskoposu Overijssel'i (Twente, Enschede) V. Karl'a devretti",
+   "b": "Overijssel V. Karl'ı hükümdar tanıdı (Enschede)",
+   "d": "Gelre dükü Karel, Kampen ile Zwolle'nin geçiş vergisi kavgasını fırsat bilip bölgeye karışmış ve 1522'de Oversticht'in efendisi olarak tanınmıştı. V. Karl'la savaşı yitirince Overijssel imparatorun topraklarına katıldı.",
+   "yer": "Enschede"
+  },
+  {
    "kimlik": "m-010847",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1528-01-01",
@@ -2600,6 +2710,24 @@
     "ITALYA-0101"
    ],
    "d": "Fransız hizmetinden ayrılıp V. Karl'ın yanına geçen amiral Andrea Doria, Fransızları kovdu ve şehre yeni bir düzen verdi: doge iki yıllığına seçilecek, bütün soylu ve zengin aileler yirmi sekiz 'albergo' altında toplanacaktı. Cumhuriyet, 1746'daki üç aylık Avusturya işgali dışında, 1797'ye kadar bu düzenle yaşadı. Doria kendisi hiç doge olmadı — gücünü makamdan değil donanmadan aldı."
+  },
+  {
+   "kimlik": "m-010857",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1528-10-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1528-10-20",
+   "eski_b": "Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devretti (Utrecht)",
+   "b": "Utrecht piskoposluğu dünyevî egemenliğini yitirdi; V. Karl tanındı",
+   "d": "Kentinden kaçan Piskopos Heinrich, V. Karl'la antlaşma yapıp topraklarını rehin bıraktı. Utrecht 21 Ekim 1528'de baskınla alındı ve eyalet meclisi Karl'ı hükümdar tanıdı. Gelre dükü daha 3 Ekim'de Gorcum Antlaşması'yla bölgeden vazgeçmişti. Piskopos bundan sonra yalnız ruhanî bir önderdi.",
+   "yer": "Utrecht, Dorestad (Wijk bij Duurstede)"
   },
   {
    "kimlik": "m-010862",
@@ -4074,6 +4202,18 @@
    "d": "Fransa ile Hollanda Cumhuriyeti 10 Ağustos’ta Nijmegen’de barış yaptı ve Fransa işgal ettiği Hollanda topraklarını, Maastricht dahil, boşalttı. İspanya ile barış ertesi ay ayrıca imzalandı."
   },
   {
+   "kimlik": "m-012785",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1678-09-17",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Besançon, Dole"
+  },
+  {
    "kimlik": "m-012794",
    "dosya": "data/kronoloji_guney_asya.js",
    "t": "1679-04-02",
@@ -4760,6 +4900,18 @@
    "b": "Paris Antlaşması: Dominika, Grenada, Saint Vincent ve Tobago İngiltere’ye bırakıldı",
    "d": "Yedi Yıl Savaşları sonunda Grenada Fransa’dan alındı, o güne dek tarafsız sayılan Dominika, Saint Vincent ve Tobago da tam mülkiyetle Britanya’ya bırakıldı. Saint Lucia Fransa’da kaldı.",
    "yer": "Roseau, Kingstown, St. George's, Scarborough (Tobago)"
+  },
+  {
+   "kimlik": "m-013772",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1765-05-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "d": "Westminster parlamentosunun yasası, adanın hükümranlık haklarını Atholl ailesinden 70.000 sterline geri aldı. Amaçlardan biri adanın kaçakçılık üssü olmasını önlemekti. Aile toprak mülkiyetini, malikâne mahkemelerini ve piskoposluk atama hakkını elinde tuttu; 1826'da kalan ayrıcalıklarını da sattı."
   },
   {
    "kimlik": "m-013778",
@@ -6071,6 +6223,18 @@
    "b": "Hasselt, Sint-Truiden, Huy, Dinant ve Tongeren Belçika'ya katıldı",
    "d": "Bağımsızlık ilanıyla Liège, Limburg ve Namur eyaletlerinin kentleri de Birleşik Hollanda Krallığı'ndan ayrıldı: Hasselt, Sint-Truiden, Huy, Dinant ve Tongeren yeni Belçika devletinde kaldı.",
    "yer": "Hasselt, Sint-Truiden, Huy, Dinant, Tongeren, Venlo"
+  },
+  {
+   "kimlik": "m-015117",
+   "dosya": "data/kronoloji_cok_hollanda.js",
+   "t": "1831-07-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "d": "Leopold, Place Royale'de kendisine okunan anayasaya yemin etti; yüz bir pare top atışı Belçikalılara bir kralları olduğunu duyurdu. Ulusal Kongre de aynı gün egemenliğini devretti. Hollanda kralı ağustos başında 50.000 kişilik orduyla saldırdı; Belçika'yı Fransız-İngiliz müdahalesi kurtardı."
   },
   {
    "kimlik": "m-015135",
@@ -10820,6 +10984,66 @@
    "b": "Occaneechi topluluğu Roanoke Irmağı'ndaki adada"
   },
   {
+   "kimlik": "m-023531",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1282-03-21",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1282-03-22",
+   "eski_b": "Dafydd ap Gruffudd Hawarden Kalesi'ne saldırarak Galler ayaklanmasını başlatır.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Dafydd ap Gruffudd Hawarden Kalesi'ni ele geçirdi; son Galler savaşı başladı"
+  },
+  {
+   "kimlik": "m-023536",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1282-12-11",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_b": "Llywelyn ap Gruffudd Cilmeri'de İngiliz askerlerince öldürülür.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Gwynedd prensi Llywelyn ap Gruffudd İngiliz askerlerince öldürüldü"
+  },
+  {
+   "kimlik": "m-023547",
+   "dosya": "data/devletler.js",
+   "t": "1284-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "d": "Evlilik iki egemenliği tek kişide birleştirdi. 17 Mayıs 1284 tarihli antlaşma Jeanne'ı kontluğun sahibi yapmıştı; on altı ay sonra Fransa kraliçesi oldu. Champagne özerkliğini bir süre daha korudu, krallığa 1364'te kesin olarak katıldı."
+  },
+  {
+   "kimlik": "m-023608",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1294-03-22",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1294-05-19",
+   "eski_b": "IV. Philippe Guyenne'i müsadere eder; Gaskon Savaşı başlar.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Fransızlar Bordo'ya girip Guyenne'e el koydu",
+   "d": "IV. Philippe ile I. Edward arasındaki uzlaşma, dükalığın kısa süre için Fransızlara bırakılmasını öngörüyordu. Nevers kontu ordusuyla Bordo'ya geldi ve bütün dükalığın koşulsuz teslimini istedi. Edward'ın görevlileri, ellerindeki buyruk yüzünden karşı koyamadı. İki kral arasında savaş başladı.",
+   "yer": "Bordo, Bayonne"
+  },
+  {
    "kimlik": "m-023657",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1300-01-01",
@@ -10847,12 +11071,13 @@
     "yer"
    ],
    "dal": [
-    "BATI2-0101"
+    "BATI2-0101",
+    "BATI3-0101"
    ],
    "eski_b": "Brugge Matinleri: Brugge halkı Fransız garnizonunu kırar; Flandre'da Fransız yönetimine karşı genel ayaklanma başlar.",
    "eski_dosya": "data/devletler.js",
    "b": "Brugge Matinleri: kent halkı Fransız garnizonunu kırdı",
-   "d": "17 Mayıs'ta Vali Châtillon büyük bir askerî güçle Brugge'ye girdi; halk sonunun geldiğini sandı. Gece, kentten yeni ayrılmış kaçaklar geri çağrıldı, yarı yıkık surları aşıp nöbetçileri öldürdü. Uykuda yakalanan Fransızlar kırıldı, vali kaçtı. Kıyı köylüleri ve Ypres de ayaklandı; yalnız Gent krala bağlı kaldı.",
+   "d": "17 Mayıs'ta Vali Châtillon büyük bir askerî güçle Brugge'ye girdi; halk sonunun geldiğini sandı. Gece, kentten yeni ayrılmış kaçaklar geri çağrıldı, yarı yıkık surları aşıp nöbetçileri öldürdü. Uykuda yakalanan Fransızlar kırıldı, vali kaçtı. Kıyı köylüleri de ayaklandı; Gent krala bağlı kaldı.",
    "yer": "Brugge, Nieuwpoort"
   },
   {
@@ -10872,6 +11097,24 @@
    "b": "Giberto da Correggio Parma'nın senyörü oldu: komün yönetimi kesildi",
    "d": "Giberto da Correggio 1303'te halkın ve soyluların desteğiyle Parma'nın yönetimini eline aldı. Parmalılar onu 1316'da kovup komünü yeniden kurdu.",
    "yer": "Parma"
+  },
+  {
+   "kimlik": "m-023678",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1303-05-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_b": "Paris Antlaşması (1303): Guyenne I. Edward'a geri verilir.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Paris Antlaşması: Guyenne I. Edward'a geri verildi",
+   "d": "İki kral Paris'te sürekli barış ve dostluk sözü verdi. Gaskonya geri verildi; Edward ya da oğlunun bu topraklar için Fransa kralına bağlılık yemini etmesi kararlaştırıldı. Edward dükalığı kendi gücünden çok, rakibinin zor durumda olması sayesinde geri aldı.",
+   "yer": "Bordo"
   },
   {
    "kimlik": "m-023682",
@@ -10916,6 +11159,21 @@
    "b": "Galeazzo Visconti Piacenza'nın senyörü ilan edildi: komün dönemi sona erdi",
    "d": "Galeazzo Visconti 1313'te Ghibellinleri destekleyip Alberto Scotti'yi devirdi ve kendini Piacenza senyörü ilan ettirdi.",
    "yer": "Piacenza"
+  },
+  {
+   "kimlik": "m-023730",
+   "dosya": "data/devletler.js",
+   "t": "1314-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_b": "Jeanne'ın oğlu X. Louis Fransa kralı olur; Champagne kraliyet domainine katılır",
+   "b": "Jeanne'ın oğlu X. Louis Fransa kralı oldu",
+   "d": "Champagne, Fransa kralıyla aynı hükümdarın elinde kaldı. Başta kişisel olan bu birlik sırasında kral gücü kontlukta giderek arttı; Champagne 1364'te krallığa kesin olarak katıldı."
   },
   {
    "kimlik": "m-023742",
@@ -10999,6 +11257,18 @@
    ],
    "eski_b": "Musunuri nâyakları Ma'ber Sultanlığı'na karşı Telingana'yı geri aldı",
    "b": "Musunuri nâyakları Telingana'yı Delhi Sultanlığı'ndan geri aldı"
+  },
+  {
+   "kimlik": "m-023846",
+   "dosya": "data/devletler.js",
+   "t": "1337-05-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "d": "Edward, İmparator Ludwig ve onun Alçak Ülkeler'deki vasallarıyla Valenciennes'de ittifak kurmuştu. VI. Philippe Gaskonya ile Ponthieu'ye el konulduğunu ilan etti; Fransızlar bu toprakların üzerine hemen yürüdü."
   },
   {
    "kimlik": "m-023849",
@@ -11096,6 +11366,22 @@
    "b": "Mankup (Theodoro) bir yazıtta ilk kez anıldı; Altın Orda gerilerken çevresinde ayrı bir prenslik belirdi"
   },
   {
+   "kimlik": "m-023985",
+   "dosya": "data/devletler.js",
+   "t": "1356-01-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1354-01-01",
+   "eski_b": "III. Jan Brabant halkına Joyeuse Entrée haklar fermanını verdi.",
+   "b": "Brabant'ta Joyeuse Entrée andı içildi",
+   "d": "Dük Wenceslas'ın içtiği ant, ülkenin hükümdara karşı haklarını güvence altına aldı. Devlet bölünmeyecek, görevlere yalnız Brabantlılar atanacaktı."
+  },
+  {
    "kimlik": "m-024001",
    "dosya": "data/devletler.js",
    "t": "1356-08-05",
@@ -11109,6 +11395,18 @@
    "eski_b": "Kral Gongmin Yuan yanlısı Gi ailesini tasfiye etti; Yi Seong-gye ve babasının desteğiyle Ssangseong ve Dongnyeong kuzey prefektörlükleri geri alındı.",
    "b": "Kral Gongmin, Ssangseong'u alıp kuzeydoğuyu Yuan'dan kurtardı",
    "d": "Gongmin önce sarayda Yuan yanlısı Gi ailesini tasfiye etti. Ardından komutan Yu In-u, yerli beylerden Yi Ja-chun ile oğlu Yi Seong-gye'nin desteğiyle Ssangseong'u aldı; Hamhung ve Wonsan çevresi Goryeo'ya döndü. Kuzeybatıdaki Pyongyang bölgesi daha 1290'da geri verilmişti."
+  },
+  {
+   "kimlik": "m-024002",
+   "dosya": "data/devletler.js",
+   "t": "1356-09-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "d": "Kara Prens'in ordusu Poitiers'nin birkaç mil güneydoğusunda, Nouaillé manastırının kuzeyinde savaştı. Bir kardinal savaştan önce araya girip barış aradı, önerileri geri çevrildi."
   },
   {
    "kimlik": "m-024014",
@@ -11702,7 +12000,7 @@
    "eski_dosya": "data/devletler.js",
    "b": "Cesur Charles, rehin aldığı Gelre Dükalığı'nı Nijmegen'i üç haftalık kuşatmayla düşürerek ele geçirdi.",
    "d": "Gelre dükü Arnold ile oğlu Adolf'un çekişmesine karışan Cesur Charles, Adolf'u hapsetti ve ülkeyi Arnold'dan rehin aldı. Arnold 23 Şubat 1473'te ölünce sefere çıktı. Burgonyalı olmak istemeyen Nijmegen üç hafta kuşatmaya dayandı; onun teslimiyle bütün ülke boyun eğdi.",
-   "yer": "Nijmegen, Arnhem, Wageningen"
+   "yer": "Nijmegen, Arnhem, Wageningen, Venlo, Roermond"
   },
   {
    "kimlik": "m-024725",
@@ -11739,6 +12037,22 @@
    "b": "Dük II. René Nancy'yi Burgonya'dan geri aldı",
    "d": "Cesur Charles 1476'da İsviçrelilere arka arkaya yenilmişti; Lorraine Dükü René de İsviçrelilerin yanında savaşmıştı. Burgonyalıların bir yıldır elinde tuttuğu Nancy kapılarını ona açtı. Charles 5 Ocak 1477'de aynı kentin surları önünde öldü.",
    "yer": "Nancy"
+  },
+  {
+   "kimlik": "m-024729",
+   "dosya": "data/devletler.js",
+   "t": "1477-08-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1477-01-01",
+   "eski_b": "Burgonyalı Mary'nin çeyiziyle dükalık Habsburg Hanedanı'na geçti.",
+   "b": "Brabant'ın varisi Burgonyalı Marie, Habsburglu Maximilian'la evlendi",
+   "d": "Marie'nin babası Cesur Charles 5 Ocak 1477'de Nancy önünde ölmüştü. Fransa kralı mirasın bütününü almaya çalıştı, ama Burgonya dışında kalan topraklar bu evlilikle Habsburglara geçti."
   },
   {
    "kimlik": "m-024753",
@@ -11838,6 +12152,22 @@
    "eski_t": "1488-01-01",
    "eski_b": "Çılgın Savaş'ta Fransa'ya yenilip vasal duruma düştü",
    "b": "Le Verger Antlaşması: Saint-Aubin yenilgisinin ardından Dük II. François, kızlarını kralın izni olmadan evlendirmemeyi ve Saint-Malo ile Fougères'i Fransa'ya bırakmayı kabul etti."
+  },
+  {
+   "kimlik": "m-024819",
+   "dosya": "data/devletler.js",
+   "t": "1492-03-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1492-01-01",
+   "eski_b": "Egmondlu Charles, Gelre vatandaşlarınca fidyeyle kurtarılır ve dük olarak tanınır; Fransa desteğiyle Habsburglara direnir",
+   "b": "Yandaşlarının fidyeyle kurtardığı Egmondlu Karel Roermond'a girdi",
+   "d": "Karel, Burgonya sarayında büyümüş ve Béthune savaşında Fransızlara tutsak düşmüştü. Yandaşları onu fidyeyle kurtarıp başlarına geçirdi; Karel kısa sürede birçok kenti aldı."
   },
   {
    "kimlik": "m-024830",
@@ -11975,6 +12305,19 @@
    ],
    "eski_b": "Muhammad Kanta, Kanta Kuta'nın ardından Kebbi hükümdarı oldu (c. 1523-24).",
    "b": "Muhammad Kanta, Kanta Kuta'nın ardından Kebbi hükümdarı oldu (yaklaşık 1523-24)."
+  },
+  {
+   "kimlik": "m-025050",
+   "dosya": "data/devletler.js",
+   "t": "1524-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_b": "Pfalz/Bavyera'lı Henry Utrecht piskoposu olur (1524-1528; piskoposluk listesi 1529'a dek gösterir).",
+   "b": "Bavyeralı Heinrich Utrecht piskoposu oldu"
   },
   {
    "kimlik": "m-025063",
@@ -12439,6 +12782,69 @@
    "b": "Hollanda Doğu Hindistan Şirketi Galle Kalesi'ni Portekiz'den aldı"
   },
   {
+   "kimlik": "m-025656",
+   "dosya": "data/devletler.js",
+   "t": "1641-09-14",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_b": "Péronne Antlaşması: Honoré II ile XIII. Louis; Fransız himayesi, Monako egemenliğinin teyidi ve Fransa'da arazi karşılığı.",
+   "b": "Péronne Antlaşması: Monako Fransa'nın korumasına geçti",
+   "d": "II. Honoré, İspanya'nın tutmadığı mali sözler yüzünden Richelieu'yle gizlice görüştü. Antlaşma Monako'ya bir Fransız garnizonu yerleştirdi, Grimaldilerin Menton ve Roquebrune üzerindeki egemenliğini tanıdı. 17 Eylül'deki bir baskınla İspanyol koruması sona erdi."
+  },
+  {
+   "kimlik": "m-025670",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1642-11-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1642-10-24",
+   "eski_b": "İlk Genel Meclis Kilkenny'de toplanıp geçici hükümeti kurdu.",
+   "eski_dosya": "data/devletler.js",
+   "b": "İrlandalı Katolikler Kilkenny'de kendi yönetimini kurdu",
+   "d": "Genel Meclis Kilkenny'de toplandı ve yaklaşık bir ay çalıştı. Para bastırdı, Leinster için asker yazdı; Yüksek Konsey egemen bir hükümet gibi davrandı. Paraların bir yüzünde Kral Charles vardı. Bu yönetim güneydoğu dışında gerçek bir yetki kuramadı.",
+   "yer": "Kilkenny"
+  },
+  {
+   "kimlik": "m-025674",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1643-09-25",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1643-09-15",
+   "eski_b": "Konfederasyonlar ile Ormonde (kral yanlıları) arasında Ateşkes (Cessation).",
+   "eski_dosya": "data/devletler.js",
+   "b": "Konfederasyon ile Ormonde bir yıllık ateşkes yaptı",
+   "d": "Her taraf elinde tuttuğu yerleri bir yıl boyunca koruyacaktı. Kralın temsilcisi Ormonde Dublin'den Belfast'a uzanan kıyıyı elinde tuttu; Cork çevresi, Derry ve Enniskillen de Protestanlardaydı. Adanın geri kalanı konfederasyonun elindeydi.",
+   "yer": "Waterford, Wexford, Limerick, Galway"
+  },
+  {
+   "kimlik": "m-025696",
+   "dosya": "data/devletler.js",
+   "t": "1646-04-07",
+   "alanlar": [],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1646-03-28"
+  },
+  {
    "kimlik": "m-025724",
    "dosya": "data/devletler.js",
    "t": "1712-01-01",
@@ -12590,6 +12996,25 @@
    "yer": "New Amsterdam (New York), Fort Orange (Albany), Fort Christina (Wilmington, Delaware)"
   },
   {
+   "kimlik": "m-025812",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1668-02-06",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1668-02-08",
+   "eski_b": "Fransız ordusu Besançon'u ele geçirir (Devolusyon Savaşı); bölge kısa süre Fransız işgalinde.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Condé'nin ordusu Besançon'u teslim aldı",
+   "d": "Condé prensi Fransız ordusuyla Franş-Konte'ye girdi ve Besançon'u teslime çağırdı. Kent, eski imparatorluk ayrıcalıklarını gösterdi; prens bunları dinlemedi ve saldırı beklenirken Besançon boyun eğdi. Salins de aynı gün Lüksemburg düküne teslim oldu.",
+   "yer": "Besançon"
+  },
+  {
    "kimlik": "m-025819",
    "dosya": "data/devletler.js",
    "t": "1669-01-01",
@@ -12663,6 +13088,25 @@
    ],
    "eski_b": "François Martin Pondicherry'yi Fransız ticaret merkezi yaptı",
    "b": "François Martin Pondişeri'ye yerleşti; karakol onun yönetiminde Fransızların ticaret merkezi oldu"
+  },
+  {
+   "kimlik": "m-025851",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1674-05-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_t": "1674-05-22",
+   "eski_b": "Besançon kuşatması sona erer; XIV. Louis Franche-Comté'yi kalıcı olarak fetheder.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Besançon kuşatma sonunda XIV. Louis'ye teslim oldu",
+   "d": "Enghien dükü, Vauban'ın yardımıyla kenti 25 Nisan'da çembere aldı. Kral gelince 2 Mayıs'ta kuşatma işleri başladı, 6 Mayıs'ta ilk toplar atıldı. Besançon 21 Mayıs'ta teslim oldu, ordu birkaç gün sonra Dole'e saldırdı.",
+   "yer": "Besançon"
   },
   {
    "kimlik": "m-025857",
@@ -14347,6 +14791,21 @@
    "eski_b": "Tumlong Antlaşması: Sikkim İngiliz himayesine girdi",
    "b": "Tumlong Antlaşması: Sikkim İngilizlere serbest ticaret, geçiş ve yol yapımı hakkı verdi",
    "d": "İki kaçırma olayından sonra Albay Gawler’in kuvveti, elçi Ashley Eden’le birlikte Tumlong’a yürüdü. Raca zararı ödedi ve antlaşmayı imzaladı. İngiliz himayesi 1890 sözleşmesiyle resmen tanınacaktı."
+  },
+  {
+   "kimlik": "m-027738",
+   "dosya": "data/devletler.js",
+   "t": "1861-02-02",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "eski_b": "III. Charles Menton ve Roquebrune'u Fransa'ya devretti; Monako'nun bağımsızlığı kesinleşti.",
+   "b": "Monako Menton ve Roquebrune'u Fransa'ya bıraktı",
+   "d": "İki kasaba Grimaldilere karşı ayaklanıp özgür kent ilan edilmişti; prenslik fiilen Monako'dan ibaret kalmıştı. Devirle birlikte Sardinya koruması da sona erdi."
   },
   {
    "kimlik": "m-027739",
@@ -22919,6 +23378,18 @@
    "d": "Havran'ın güneyindeki Dürzî dağı Fransızlarla varılan anlaşmayla Süveyde merkezli ayrı bir birim oldu; Süveyde'de törenle ilan edilen yönetimin başına Salim el-Atraş geçti. 1923'te Fransız mandasındaki beş birimden biri olarak sayılır."
   },
   {
+   "kimlik": "m-980670",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1668-05-02",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Dole, Besançon"
+  },
+  {
    "kimlik": "m-983001",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1349-02-24",
@@ -25178,6 +25649,363 @@
    "yer": "Tournai"
   },
   {
+   "kimlik": "m-986047",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1295-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Bayonne kapılarını İngilizlere açtı",
+   "d": "Gaskonya'ya gönderilen İngiliz kuvveti ikiye ayrıldı; John of St John, daha önce seneşal olarak sevildiği Bayonne'a yürüdü. İngiliz donanması 31 Aralık'ta limana zorla girdi, ertesi gün halk kapıları açtı. Kaleye çekilen Fransız garnizonu yaklaşık bir hafta sonra teslim oldu.",
+   "yer": "Bayonne"
+  },
+  {
+   "kimlik": "m-986048",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1302-12-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Bordo ayaklanıp Fransızları kovdu",
+   "d": "Bordo, Noel'e doğru Fransız yönetimini attı ve İngilizleri çağırdı. O sırada IV. Philippe Papa'yla ağır bir çekişme içindeydi. Kentin ayaklanması, dükalığın ertesi mayısta Edward'a geri verilmesini kolaylaştırdı.",
+   "yer": "Bordo"
+  },
+  {
+   "kimlik": "m-986049",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1369-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Cahors ve Quercy Fransa'ya döndü",
+   "d": "Kara Prens Paris'e çağrılır çağrılmaz Cahors Fransa'dan yana çıktı. Quercy ile Rouergue İngiliz yönetimine ilk başkaldıran bölgelerdi. 1369 sonunda bütün Quercy V. Charles'ı tanımıştı.",
+   "yer": "Cahors"
+  },
+  {
+   "kimlik": "m-986050",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1663-07-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Provence parlamentosu Avignon'un Fransa'ya katıldığını ilan etti",
+   "d": "Roma'da Fransız elçisi Créqui düküne yapılan saldırı XIV. Louis ile Papa'yı karşı karşıya getirmişti. Kral 1662'de Avignon'daki papalık garnizonunu kovdurdu, ertesi yıl kentin ilhakını ilan ettirdi. Carpentras'ın bağlı olduğu Comtat Venaissin'e de el koydu.",
+   "yer": "Avignon, Carpentras"
+  },
+  {
+   "kimlik": "m-986051",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1664-07-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Avignon Papa'ya geri verildi",
+   "d": "Kral ile Papa 12 Şubat 1664'te anlaştı; Avignon temmuzda Kutsal Makam'a döndü.",
+   "yer": "Avignon, Carpentras"
+  },
+  {
+   "kimlik": "m-986052",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1688-10-02",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "XIV. Louis'nin askerleri Avignon'u yeniden aldı",
+   "d": "Fransız elçisinin Roma'daki ayrıcalıkları yüzünden kral ile Papa yeniden çatıştı. Provence parlamentosu Avignon ile Comtat Venaissin'in Fransa'ya katılmasına karar verdi. La Trousse markisi, eylülde aldığı buyruk üzerine Avignon'a girdi ve papalık vekilini kentten çıkardı.",
+   "yer": "Avignon, Carpentras"
+  },
+  {
+   "kimlik": "m-986053",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1689-10-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Avignon ikinci kez Papa'ya döndü",
+   "d": "Fransa ile papalık arasındaki anlaşma üzerine kent geri verildi. Fransız mahkeme kararları ise papalık egemenliğini hukuka aykırı saymayı sürdürdü.",
+   "yer": "Avignon, Carpentras"
+  },
+  {
+   "kimlik": "m-986054",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1768-06-11",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "XV. Louis Avignon'a el koydu",
+   "d": "Papalık, Parma dükünün kilise karşıtı buyruklarını protesto etmişti. XV. Louis bunu gerekçe yaptı; Provence parlamentosu 9 Haziran'da birleşme kararı verdi. Krallıktan kovulan birçok Cizvit o sırada Avignon'a sığınmıştı.",
+   "yer": "Avignon, Carpentras"
+  },
+  {
+   "kimlik": "m-986055",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1774-04-10",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Avignon ve Comtat Venaissin üçüncü kez Papa'ya geri verildi",
+   "d": "Papa'nın Cizvit tarikatını kapatmayı kabul etmesinden sonra altı yıllık Fransız işgali sona erdi. Kiliselerin çoğunda kayıtlar yeniden Latince tutulmaya başladı.",
+   "yer": "Avignon, Carpentras"
+  },
+  {
+   "kimlik": "m-986056",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1302-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Grimaldiler Monako'yu geri vermek zorunda kaldı",
+   "d": "Cenova ile Anjoulu II. Charles'ın barışı, Monako'nun geri verilmesini de kapsıyordu. Kral kaleyi Ughetto Spinola'nın eline bıraktı; Grimaldiler Cenova'ya dönebilecekti.",
+   "yer": "Monako"
+  },
+  {
+   "kimlik": "m-986057",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1317-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Grimaldiler Monako'yu yeniden ele geçirdi",
+   "d": "Cenova'da partilerin sık sık el değiştirmesi Monako'ya da yansıyordu. Grimaldiler kayalığı 1317'de ve 1331'de yeniden aldı; Büyük Carlo zamanında burası gerçek bir beyliğe dönüştü.",
+   "yer": "Monako"
+  },
+  {
+   "kimlik": "m-986058",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1357-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Cenova Monako'yu geri aldı",
+   "d": "Doç Simone Boccanegra, Büyük Carlo Grimaldi'nin ölümünden iki ay sonra kayalığı yeniden Cenova'ya kattı. Monako 1395'e kadar Cenova'nın elinde kaldı.",
+   "yer": "Monako"
+  },
+  {
+   "kimlik": "m-986059",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1395-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Beuil kolundan Grimaldiler Monako'yu aldı",
+   "d": "Giovanni ile Luigi Grimaldi, Cenova'daki iç çekişmelerden yararlanıp Monako'ya yerleşti.",
+   "yer": "Monako"
+  },
+  {
+   "kimlik": "m-986060",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1401-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Cenova valisi Boucicault Monako'yu aldı",
+   "d": "Cenova'yı yöneten Boucicault, kaleyi Beuil kolundan Grimaldilerin elinden aldı.",
+   "yer": "Monako"
+  },
+  {
+   "kimlik": "m-986061",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1409-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Boucicault kovulunca Monako özerk kaldı",
+   "d": "Kale on yıl kadar Anjoulu Louis'nin koruması altında kendi kendini yönetti. 1419'da Provence kraliçesi Yolande'la varılan anlaşma Monako'yu kesin olarak Grimaldilere verdi.",
+   "yer": "Monako"
+  },
+  {
+   "kimlik": "m-986062",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1649-01-27",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Kilkenny barışıyla konfederasyon dağıldı",
+   "d": "Ormonde ile yapılan barış, 1646'daki antlaşmaya çok benziyordu. Din ve öteki konular altı ay içinde toplanacak özgür bir parlamentoya bırakıldı. Konfederasyon dağıldı; yetkisi on iki kişilik bir kurula geçti. Dokuz piskopos halka barışı kabul etmesini öğütledi.",
+   "yer": "Kilkenny, Waterford, Wexford, Limerick, Galway"
+  },
+  {
+   "kimlik": "m-986063",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1792-11-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Jemappes zaferinden sonra Fransızlar Mons'a girdi",
+   "d": "Dumouriez savaşın ertesi günü Mons'a girdi. Halk askerleri kurtarıcı diye karşıladı; imparatorluk kartalının yerine özgürlük başlığı asıldı. Kentte ertesi gün geçici yöneticiler atandı. Aynı ay başka bir kol Tournai'yi aldı.",
+   "yer": "Mons, Tournai"
+  },
+  {
+   "kimlik": "m-986064",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1792-11-14",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Fransızlar Brüksel'e girdi",
+   "d": "Fransız birlikleri top atışları ve çan sesleri arasında Brüksel'e girdi. 18.000 kişiye inen Avusturya ordusu yavaş yavaş çekildi; Fransızlar onu Leuven üzerinden Liège'e kadar izledi.",
+   "yer": "Brüksel, Leuven"
+  },
+  {
+   "kimlik": "m-986065",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1792-11-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Anvers ve Namur kaleleri Fransızlara teslim oldu",
+   "d": "Anvers kalesi dört gün direndikten sonra General Miranda'ya kapılarını açtı. Namur kalesi 2 Aralık'ta Valence'a teslim oldu. Avusturya bayrağı artık yalnız Lüksemburg kalesinde dalgalanıyordu.",
+   "yer": "Anvers (Antwerpen), Namur"
+  },
+  {
+   "kimlik": "m-986066",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1793-03-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Fransızlar Brüksel'i ve bütün ülkeyi boşalttı",
+   "d": "Dumouriez 18 Mart'ta Neerwinden'de, birkaç gün sonra Leuven önünde yenildi. Bozulan ordu 24 Mart'ta Brüksel'den geçip sınıra çekildi. Namur ertesi gün boşaltıldı, Anvers 26 Mart'ta teslim oldu.",
+   "yer": "Brüksel, Leuven, Mons, Tournai, Anvers (Antwerpen), Namur"
+  },
+  {
+   "kimlik": "m-986067",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1283-04-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI3-0101"
+   ],
+   "yeni": true,
+   "b": "Castell y Bere İngilizlere teslim oldu",
+   "d": "Dağlarda kuşatılmaktan korkan Gwynedd prensi Dafydd, denize inen ıssız bir vadideki Bere kalesine çekilmişti. William of Valence güneyden gelip kaleyi teslim aldı. Dafydd kuşatma başlamadan kaçtı, ama artık ordusu yoktu.",
+   "yer": "Castell y Bere"
+  },
+  {
    "kimlik": "m-991002",
    "dosya": "data/olaylar_kamerika.js",
    "t": "1780-03-14",
@@ -26969,7 +27797,8 @@
    "alanlar": [
     "b",
     "d",
-    "gun"
+    "gun",
+    "yer"
    ],
    "dal": [
     "BORC-0101D"
@@ -26977,7 +27806,8 @@
    "yeni": true,
    "b": "Emîr II. Şeref Cizre'yi Akkoyunlulardan aldı",
    "d": "Emîr II. Şeref Cizre'yi Akkoyunlulardan aldı ve şehirdeki mahallî yönetimi yeniden kurdu.",
-   "gun": "1508 (yalnız yıl)"
+   "gun": "1508 (yalnız yıl)",
+   "yer": "Cizre, Silopi"
   },
   {
    "kimlik": "m-993101",
@@ -27318,6 +28148,13 @@
      "kaynak": "Enciclopedia Italiana «Napoli» (https://www.treccani.it/enciclopedia/napoli_(Enciclopedia-Italiana)/): Avusturya 1707 – 10 Mayıs 1734"
     }
    ]
+  },
+  {
+   "kunye": "hollanda",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "İspanya'dan bağımsızlığını ilan eden ticaret cumhuriyeti; 1612'de Osmanlı'dan kapitülasyon aldı."
   },
   {
    "kunye": "evfat",
@@ -27729,6 +28566,125 @@
    ]
   },
   {
+   "kunye": "monako",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Grimaldi ailesi kayalığı ilk kez Ocak 1297'de ele geçirdi; 1419'a kadar birkaç kez yitirip geri aldı. Monako sırayla İspanya'nın, Fransa'nın ve Sardinya'nın koruması altında kaldı.",
+   "tabi": [
+    {
+     "f": "1524-01-01",
+     "t": "1641-09-14",
+     "ust": "ispanya",
+     "tur": "himaye",
+     "yazi": "İspanya himayesinde",
+     "kesinlik": {
+      "f": "yil",
+      "t": "gun"
+     },
+     "kaynak": "Treccani, Enciclopedia Italiana «Principato di Monaco» (https://www.treccani.it/enciclopedia/principato-di-monaco_(Enciclopedia-Italiana)/, okundu 01.01.2027): Tordesillas (1524) Monako’yu İspanyol siyasetine bağladı; 1605’te garnizon, «piena soggezione alla Spagna»"
+    },
+    {
+     "f": "1641-09-14",
+     "t": "1792-09-22",
+     "ust": "fransa",
+     "tur": "himaye",
+     "yazi": "Fransa himayesinde",
+     "kaynak": "Treccani, Enciclopedia Italiana «Principato di Monaco» (https://www.treccani.it/enciclopedia/principato-di-monaco_(Enciclopedia-Italiana)/, okundu 01.01.2027): Péronne, 14 Eylül 1641"
+    },
+    {
+     "f": "1792-09-22",
+     "t": "1793-01-03",
+     "ust": "fransa-cumhuriyet",
+     "tur": "himaye",
+     "yazi": "Fransa himayesinde",
+     "kaynak": "Treccani, Enciclopedia Italiana «Principato di Monaco» (https://www.treccani.it/enciclopedia/principato-di-monaco_(Enciclopedia-Italiana)/, okundu 01.01.2027): koruma 3 Ocak 1793’e dek sürdü; 22 Eylül 1792 Fransa’da cumhuriyetin başladığı gündür"
+    },
+    {
+     "f": "1817-11-08",
+     "t": "1861-02-02",
+     "ust": "sardinya-piyemonte",
+     "tur": "himaye",
+     "yazi": "Sardinya himayesinde",
+     "kaynak": "Treccani, Enciclopedia Italiana «Principato di Monaco» (https://www.treccani.it/enciclopedia/principato-di-monaco_(Enciclopedia-Italiana)/, okundu 01.01.2027): «trattato di Stupinigi (8 novembre 1817)»; Viyana Antlaşması korumayı Sardinya’ya vermişti · Treccani, Enciclopedia Italiana «Mentone» (https://www.treccani.it/enciclopedia/mentone_(Enciclopedia-Italiana)/, okundu 01.01.2027): 2 Şubat 1861"
+    }
+   ]
+  },
+  {
+   "kunye": "man-adasi",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Atholl Dükü'nün feodal hakları 1765 tarihli yasayla Taç'a satın alındı; düke kalan haklar 1826'da devredildi."
+  },
+  {
+   "kunye": "akitanya-dukaligi",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Güneybatı Fransa'da, İngiltere kralının Fransa kralına bağlı olarak elinde tuttuğu dükalık. 1453'teki Castillon yenilgisinden sonra Fransa'ya katıldı. Haritada İngiltere'nin renginde gösterilir.",
+   "tabi": [
+    {
+     "f": "1259-12-04",
+     "t": "1453-10-19",
+     "ust": "ingiltere",
+     "kaynak": "T. F. Tout, The Political History of England III, 1216-1377 (1905; archive.org in.ernet.dli.2015.81662, okundu 01.01.2027): Paris Antlaşması (1259) Henry'yi Akitanya dükü olarak tanıdı, Gaskonya Fransız tacının fiefiydi; son uç künyenin t: ucudur"
+    }
+   ]
+  },
+  {
+   "kunye": "franche-comte",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Kutsal Roma İmparatorluğu içinde, başkenti Dole olan kontluk. Burgonya düklerinden Habsburglara geçti; 1678'deki Nijmegen Barışı'yla Fransa'ya katıldı.",
+   "tabi": [
+    {
+     "f": "1384-01-30",
+     "t": "1479-01-01",
+     "ust": "burgonya",
+     "kesinlik": {
+      "f": "gun",
+      "t": "yil"
+     },
+     "kaynak": "H. Pirenne, Histoire de Belgique II (archive.org histoiredebelgiq02pireuoft, okundu 01.01.2027), s. 447 (soy tablosu): Louis de Male 9 Mayıs 1382’de Franche-Comté’yi miras aldı, 30 Ocak 1384’te öldü; s. 200: damadı Philippe le Hardi «la Franche-Comté de Bourgogne»yi devraldı · bitiş: Treccani «Dôle» (1479)"
+    },
+    {
+     "f": "1479-01-01",
+     "t": "1493-05-23",
+     "ust": "fransa",
+     "kesinlik": {
+      "f": "yil",
+      "t": "gun"
+     },
+     "kaynak": "Treccani «Dôle» (1479) · Treccani, Enciclopedia Italiana «Franca Contea» (https://www.treccani.it/enciclopedia/franca-contea_(Enciclopedia-Italiana)/, okundu 01.01.2027): «la pace di Senlis (1493) gli restituì tutta la provincia»"
+    },
+    {
+     "f": "1493-05-23",
+     "t": "1556-01-01",
+     "ust": "habsburg",
+     "kesinlik": {
+      "f": "gun",
+      "t": "yil"
+     },
+     "kaynak": "Treccani, Enciclopedia Italiana «Franca Contea» (https://www.treccani.it/enciclopedia/franca-contea_(Enciclopedia-Italiana)/, okundu 01.01.2027): Senlis sonrası Maximilian, sonra V. Karl"
+    },
+    {
+     "f": "1556-01-01",
+     "t": "1678-09-17",
+     "ust": "ispanya",
+     "kesinlik": {
+      "f": "yil",
+      "t": "gun"
+     },
+     "kaynak": "Treccani, Enciclopedia Italiana «Franca Contea» (https://www.treccani.it/enciclopedia/franca-contea_(Enciclopedia-Italiana)/, okundu 01.01.2027): II. Felipe’ye kaldı · Nijmegen Antlaşması, md. XI"
+    }
+   ]
+  },
+  {
    "kunye": "lorraine-dukaligi",
    "alanlar": [
     "tabi"
@@ -27746,6 +28702,34 @@
    ]
   },
   {
+   "kunye": "brabant-dukaligi",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Aşağı Lotaringya'dan doğan dükalık; Henry I 1190'da dük unvanını aldı. 1430'da Burgonya dükünün eline geçti, kendi meclisini ve ayrıcalıklarını koruyarak 1 Ekim 1795'teki Fransız ilhakına kadar sürdü.",
+   "tabi": [
+    {
+     "f": "1430-08-04",
+     "t": "1482-03-27",
+     "ust": "burgonya",
+     "kaynak": "H. Pirenne, Histoire de Belgique II (archive.org histoiredebelgiq02pireuoft, okundu 01.01.2027), s. 228-229: Saint-Pol 4 Ağustos 1430’da öldü, Philip Brabant’ın mirasını aldı; dükalık kendi meclisini ve ayrıcalıklarını korudu · Treccani, Enciclopedia Italiana «Brabante» (https://www.treccani.it/enciclopedia/brabante_(Enciclopedia-Italiana)/, okundu 01.01.2027)"
+    },
+    {
+     "f": "1482-03-27",
+     "t": "1714-03-07",
+     "ust": "habsburg-hollandasi",
+     "kaynak": "Burgonyalı Marie’nin ölümü (27 Mart 1482); H. Pirenne, Histoire de Belgique III (archive.org histoiredebelgiq03pireuoft, okundu 01.01.2027)"
+    },
+    {
+     "f": "1714-03-07",
+     "t": "1795-10-01",
+     "ust": "avusturya-hollandasi",
+     "kaynak": "Rastatt Antlaşması: Treccani, Enciclopedia Italiana «Rastatt»; bitiş Fransız ilhakı, 1 Ekim 1795 (mjp.univ-perp.fr/france/d1795belgique.htm)"
+    }
+   ]
+  },
+  {
    "kunye": "anglo-korsika-krallik",
    "alanlar": [
     "ozet",
@@ -27758,6 +28742,22 @@
      "f": "1794-01-01",
      "t": "1796-10-01",
      "kaynak": "m-014239 (İngiliz tacına bağlı krallık)"
+    }
+   ]
+  },
+  {
+   "kunye": "ingiltere-irlanda-krallik",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Dublin'deki parlamento 1541'de VIII. Henry'yi İrlanda kralı olarak tanıdı. Krallık İngiltere kralının şahsına bağlıydı; 1 Ocak 1801'de Birleşme Yasası'yla Birleşik Krallık'a katıldı. Haritada İngiltere'nin renginde gösterilir.",
+   "tabi": [
+    {
+     "f": "1541-06-18",
+     "t": "1801-01-01",
+     "ust": "ingiltere",
+     "kaynak": "Letters and Papers, Henry VIII, c. 16, no. 901 ve 926: İngiltere kralı İrlanda kralı unvanını aldı; 1720 tarihli yasa krallığın İngiliz parlamentosuna bağlılığını belirtir (House of Lords Journal XXI)"
     }
    ]
   },
@@ -27834,6 +28834,29 @@
     "ozet"
    ],
    "ozet": "23 Ocak 1799'da ilan edildi; Bourbon karşı devrimi Haziran 1799'da çökertti."
+  },
+  {
+   "kunye": "elsass-lothringen",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "10 Mayıs 1871 Frankfurt Antlaşması'yla Almanya'ya geçen ve doğrudan imparatorluğa bağlanan bölge. 1911'de kendi anayasasını aldı, 1918'de Fransa'ya döndü. Haritada Almanya'nın renginde gösterilir.",
+   "tabi": [
+    {
+     "f": "1871-05-10",
+     "t": "1918-11-11",
+     "ust": "almanya",
+     "kaynak": "Treccani, Enciclopedia Italiana «Alsazia» (https://www.treccani.it/enciclopedia/alsazia_(Enciclopedia-Italiana)/, okundu 01.01.2027): «La pace di Francoforte (10 maggio 1871) sancì la cessione dell’Alsazia all’Impero tedesco, eccettuato Belfort»"
+    }
+   ]
+  },
+  {
+   "kunye": "kilkenny-konfederasyonu",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "1641 ayaklanmasından doğan, Kilkenny merkezli Katolik yönetim. Kral Charles'a bağlılığını bildirdi, ama kendi meclisi, konseyi, parası ve ordusu vardı. 1649'da Ormonde'la yapılan barışla dağıldı."
   },
   {
    "kunye": "kraliyet-prusyasi",
@@ -27924,6 +28947,74 @@
     "ozet"
    ],
    "ozet": "Cizre merkezli Kürt emirliği; son mîri Bedirhan Bey 1821'de başa geçti, 30 Haziran 1847'de teslim olup İstanbul'a, sonra Girit'e sürüldü."
+  },
+  {
+   "kunye": "avignon-venaissin",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1274-01-01",
+     "t": "1663-07-26",
+     "ust": "papalik",
+     "kesinlik": {
+      "f": "yil",
+      "t": "gun"
+     },
+     "kaynak": "künye kaynağı: Comtat 1274’te papalığa bırakıldı · Treccani, Enciclopedia Italiana «Avignone» (https://www.treccani.it/enciclopedia/avignone_(Enciclopedia-Italiana)/, okundu 01.01.2027)"
+    },
+    {
+     "f": "1664-07-21",
+     "t": "1688-10-02",
+     "ust": "papalik",
+     "kesinlik": {
+      "f": "gun",
+      "t": "ay"
+     },
+     "kaynak": "Treccani, Enciclopedia Italiana «Avignone» (https://www.treccani.it/enciclopedia/avignone_(Enciclopedia-Italiana)/, okundu 01.01.2027)"
+    },
+    {
+     "f": "1689-10-20",
+     "t": "1768-06-11",
+     "ust": "papalik",
+     "kaynak": "Treccani, Enciclopedia Italiana «Avignone» (https://www.treccani.it/enciclopedia/avignone_(Enciclopedia-Italiana)/, okundu 01.01.2027)"
+    },
+    {
+     "f": "1774-04-10",
+     "t": "1791-09-14",
+     "ust": "papalik",
+     "kaynak": "Treccani, Enciclopedia Italiana «Avignone» (https://www.treccani.it/enciclopedia/avignone_(Enciclopedia-Italiana)/, okundu 01.01.2027)"
+    }
+   ]
+  },
+  {
+   "kunye": "hainaut-kontlugu",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Mons merkezli kontluk; 1433'te Burgonya, 1477'de Habsburg; Ekim 1795'te Fransa'ya katılıp Jemappes departmanına dönüştü.",
+   "tabi": [
+    {
+     "f": "1433-04-12",
+     "t": "1482-03-27",
+     "ust": "burgonya",
+     "kaynak": "H. Pirenne, Histoire de Belgique II (archive.org histoiredebelgiq02pireuoft, okundu 01.01.2027): «Le 12 avril 1433, Philippe échange son titre de Ruwaert contre celui de comte» · Treccani, Enciclopedia Italiana «Hainaut» (https://www.treccani.it/enciclopedia/hainaut_(Enciclopedia-Italiana)/, okundu 01.01.2027)"
+    },
+    {
+     "f": "1482-03-27",
+     "t": "1714-03-07",
+     "ust": "habsburg-hollandasi",
+     "kaynak": "Burgonyalı Marie’nin ölümü (27 Mart 1482); H. Pirenne, Histoire de Belgique III (archive.org histoiredebelgiq03pireuoft, okundu 01.01.2027)"
+    },
+    {
+     "f": "1714-03-07",
+     "t": "1795-10-01",
+     "ust": "avusturya-hollandasi",
+     "kaynak": "Rastatt Antlaşması: Treccani, Enciclopedia Italiana «Rastatt»; bitiş Fransız ilhakı, 1 Ekim 1795 (mjp.univ-perp.fr/france/d1795belgique.htm)"
+    }
+   ]
   },
   {
    "kunye": "trento-piskoposlugu",
@@ -28134,6 +29225,26 @@
      "t": "1698-12-13",
      "ust": "portekiz",
      "kaynak": "G. M. Theal, Records of South-Eastern Africa V (Londra, 1901), s. 491-493 (okundu) · A. I. Salim, böl. 25, UNESCO, General History of Africa V (ed. B. A. Ogot, 1992), PDF s. 785 (sahistory.org.za/archive nüshası, okundu 01.01.2027): garnizon 1512’de çekildi, hükümdar sözde Portekiz’e bağlı kaldı · bitiş BEYANLI YAKLAŞIKLIK"
+    }
+   ]
+  },
+  {
+   "kunye": "champagne-kontlugu",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Blois ve Champagne kontluklarının 1125'te birleşmesiyle Fransa kralının en güçlü vasallarından biri oldu; fuarları Avrupa ticaretinin merkeziydi. Mirasçı Jeanne'ın 1284'te geleceğin kralı IV. Philippe ile evlenmesi kontluğu kralla kişisel birliğe soktu; 1364'te krallığa kesin olarak katıldı.",
+   "tabi": [
+    {
+     "f": "1284-01-01",
+     "t": "1314-01-01",
+     "ust": "fransa",
+     "kesinlik": {
+      "f": "yil",
+      "t": "yil"
+     },
+     "kaynak": "Treccani, Enciclopedia Italiana «Champagne» (https://www.treccani.it/enciclopedia/champagne_(Enciclopedia-Italiana)/, okundu 01.01.2027): 1284 evliliği iki egemenliği tek kişide birleştirdi · H. d'Arbois de Jubainville, Histoire des ducs et des comtes de Champagne IV/2 (archive.org, okundu 01.01.2027), s. 571 ve sonrası"
     }
    ]
   },
@@ -28416,6 +29527,15 @@
    "t": "1356-04-10",
    "b": "Zhu Yuanzhang Nanjing'i ele geçirdi",
    "kalan": "m-600003"
+  },
+  {
+   "kimlik": "m-008571",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1360-01-01",
+   "b": "Brétigny Antlaşması",
+   "kalan": "m-008579"
   },
   {
    "kimlik": "m-008618",
@@ -29707,6 +30827,15 @@
    "kalan": "m-018616"
   },
   {
+   "kimlik": "m-023530",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1282-03-22",
+   "b": "Dafydd ap Gruffudd Hawarden'e saldırır; son Galler savaşı başlar",
+   "kalan": "m-023531"
+  },
+  {
    "kimlik": "m-023532",
    "dal": [
     "BIRLESIK16"
@@ -29723,6 +30852,15 @@
    "t": "1282-03-30",
    "b": "Sicilya Vesperleri: ada Anjou yönetiminden kopar",
    "kalan": "m-007675"
+  },
+  {
+   "kimlik": "m-023535",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1282-12-11",
+   "b": "Llywelyn ap Gruffudd Irfon Köprüsü'nde öldürülür",
+   "kalan": "m-023536"
   },
   {
    "kimlik": "m-023555",
@@ -30319,6 +31457,15 @@
    "kalan": "m-624002"
   },
   {
+   "kimlik": "m-023989",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1354-03-13",
+   "b": "IV. Karl Lüksemburg'u dükalığa yükseltir; Wenceslaus ilk dük olur",
+   "kalan": "m-008510"
+  },
+  {
    "kimlik": "m-023990",
    "dal": [
     "BIRLESIK16"
@@ -30362,6 +31509,15 @@
    "t": "1360-01-01",
    "b": "Vestribygð (Batı Yerleşimi) terk edildi",
    "kalan": "m-008572"
+  },
+  {
+   "kimlik": "m-024019",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1360-05-08",
+   "b": "Brétigny Antlaşması: III. Edward Akitanya'yı tam egemenlikle elde eder, Fransa tacı iddiasından vazgeçer.",
+   "kalan": "m-008579"
   },
   {
    "kimlik": "m-024031",
@@ -30697,6 +31853,15 @@
    "kalan": "m-009135"
   },
   {
+   "kimlik": "m-024322",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1404-01-01",
+   "b": "Glyndŵr Aberystwyth ve Harlech kalelerini alır; batı Galler onun eline geçer",
+   "kalan": "m-009149"
+  },
+  {
    "kimlik": "m-024325",
    "dal": [
     "BIRLESIK16"
@@ -30758,6 +31923,15 @@
    "t": "1407-01-01",
    "b": "Zafer Han, Muzaffer Şah unvanıyla bağımsızlığını ilân etti",
    "kalan": "m-009193"
+  },
+  {
+   "kimlik": "m-024351",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1409-01-01",
+   "b": "Harlech İngilizlerce geri alınır; Glyndŵr son toprağını yitirir",
+   "kalan": "m-009213"
   },
   {
    "kimlik": "m-024352",
@@ -30931,6 +32105,15 @@
    "kalan": "m-009487"
   },
   {
+   "kimlik": "m-024480",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1433-04-12",
+   "b": "Jacqueline haklarını devretti; Hainaut Burgonya Hollandası'na katıldı.",
+   "kalan": "m-009497"
+  },
+  {
    "kimlik": "m-024481",
    "dal": [
     "BIRLESIK16"
@@ -30983,6 +32166,15 @@
    "t": "1441-01-01",
    "b": "Muhammed b. Felâh'ın Müşa'şa'î hareketi Hüveyze'yi ele geçirir ve devlet merkezi yapar.",
    "kalan": "m-009592"
+  },
+  {
+   "kimlik": "m-024519",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1443-01-01",
+   "b": "Görlitzli Elisabeth Lüksemburg'u Burgonya dükü III. Philippe'e devreder; 1477'de Habsburglara geçer",
+   "kalan": "m-009602"
   },
   {
    "kimlik": "m-024521",
@@ -31172,6 +32364,15 @@
    "t": "1475-06-06",
    "b": "Gedik Ahmed Paşa Kefe'yi fetheder; Ceneviz Kefe'si sona erer.",
    "kalan": "m-010007"
+  },
+  {
+   "kimlik": "m-024730",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1477-01-01",
+   "b": "Cesur Charles'ın Nancy'de ölümüyle Burgonya hâkimiyeti sona erer; Mary ve Maximilian dönemi başlar",
+   "kalan": "m-010033"
   },
   {
    "kimlik": "m-024732",
@@ -32371,6 +33572,15 @@
    "kalan": "m-012645"
   },
   {
+   "kimlik": "m-025814",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1668-05-02",
+   "b": "Aix-la-Chapelle Antlaşması: Franche-Comté İspanyol Habsburglara iade edilir.",
+   "kalan": "m-980670"
+  },
+  {
    "kimlik": "m-025823",
    "dal": [
     "BIRLESIK16"
@@ -32396,6 +33606,15 @@
    "t": "1673-12-28",
    "b": "Wu Sangui, Qing'e karşı ayaklanmasını ilan etti",
    "kalan": "m-012756"
+  },
+  {
+   "kimlik": "m-025864",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1678-01-01",
+   "b": "Nijmegen Barışı ile Franche-Comté resmen Fransa'ya geçer.",
+   "kalan": "m-012785"
   },
   {
    "kimlik": "m-025883",
@@ -34016,6 +35235,15 @@
    "t": "1889-01-01",
    "b": "İmparator Yohannes IV Mart 1889'da Mahdîlerle savaşta öldü (Metemma/Gallabat); Menelik'in imparatorluğunun yolu açıldı.",
    "kalan": "m-016396"
+  },
+  {
+   "kimlik": "m-028355",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1890-11-23",
+   "b": "III. Willem'in ölümüyle Hollanda tacından ayrılıp Nassau-Weilburg koluna geçti",
+   "kalan": "m-016420"
   },
   {
    "kimlik": "m-028356",

@@ -1924,7 +1924,7 @@ window.OLAY_TARAF = {
  "1358-02-18|Zadar Antlaşması — Dubrovnik, Venedik'ten Macaristan himayesine geçti": ["macaristan","venedik","dubrovnik"],
  "1359-01-01|Mar'aşî Seyyidleri Âmül'ü aldı — Mazenderan'da seyyid hâkimiyeti": ["mazenderan-marasi"],
  "1360-01-01|Dulkadirli Halil Bey sınırlarını Zamantı'ya kadar genişletti": ["dulkadir","eretna"],
- "1360-10-24|Calais Antlaşması: Brétigny şartları onaylandı, Poitou ve Aquitaine İngiltere'ye devredildi: Poitiers": ["ingiltere","fransa"],
+ "1360-10-24|Calais Antlaşması: Poitou, Quercy ve komşu bölgeler İngiltere'ye bırakıldı": ["ingiltere","fransa"],
  "1362-01-01|Kiev Litvanya'ya geçti: Gediminoğulları'nın Kiev Knezliği (Volodymyr Olgerdoviç)": ["litvanya-buyuk-dukalik","kiev-knezligi-litvanya"],
  "1363-01-01|Charles Thopia Kruya'ya hâkim oldu": ["topia"],
  "1363-01-26|Margarete Maultasch Tirol'ü Habsburglara devretti: Innsbruck ve Landeck Habsburg toprağı oldu": ["tirol-kontlugu","habsburg"],
