@@ -520,3 +520,17 @@ colof	1890-01-01#1	2027-01-01
 cimma-sultanligi	1830-01-01#1	2027-01-01
 cimma-sultanligi	1855-01-01#1	2027-01-01
 cimma-sultanligi	1859-01-01#1	2027-01-01
+cimma-sultanligi	1882-01-01#1	2027-01-01
+cape-ingiliz	1802-03-25#1	2027-01-01
+cape-ingiliz	1814-08-13#1	2027-01-01
+cape-ingiliz	1910-05-31#1	2027-01-01
+cape-hollanda	1652-04-06#1	2027-01-01
+cape-hollanda	1658-03-28#1	2027-01-01
+cape-hollanda	1659-05-19#1	2027-01-01
+cape-hollanda	1679-11-08#1	2027-01-01
+cape-hollanda	1688-04-13#1	2027-01-01
+cape-hollanda	1713-04-08#1	2027-01-01
+cape-hollanda	1795-06-17#1	2027-01-01
+cape-hollanda	1795-09-16#1	2027-01-01
+burundi	1680-01-01#1	2027-01-01
+burundi	1860-01-01#1	2027-01-01

@@ -28,3 +28,9 @@ S-30	herero	1884-01-01#1	kuşku	Gobabis çevresi "Hollanda" boyalı (koşu 1228)
 S-31	herero	1885-01-01#1	kuşku	Valvis Körfezi boyası kıyı boyunca kuzeye (Swakopmund ve ötesi) taşıyor, 1885 karesinde Herero'nun batısındaki kıyı Britanya görünüyor; veride Swakopmund noktası 1890-07-01'den başlıyor, öncesi komşu peteğe (Valvis, Britanya) emiliyor.
 S-32	griqua	1862-01-01#1	kesin	Madde (ve 1860 maddesi) Kok Griqualarının Philippolis'i bırakıp No Man's Land'e vardığını anlatıyor, harita Philippolis'i hâlâ Griqua boyuyor ve Kokstad yöresinde Griqua yok; veride Philippolis 1804-1878 griqua, Kokstad 1863'ten ingiltere (atlas içi çelişki). [veride teyitli]
 S-32	griqua	1871-10-27#1	kuşku	Madde Waterboer'in devletinin İngiliz himayesine alındığını söylüyor, harita yalnız Kimberley tarafını Britanya yapıyor; Griquatown bağımsız Griqua boyalı kalıyor (veride 1878-01-01'e dek griqua, himaye/tabi izi yok).
+S-38	cape-ingiliz	1802-03-25#1	kamera	Amiens maddesinde kamera Fransa'ya (Amiens) gidiyor; Kap'ın iadesi hiç görünmüyor.
+S-38	cape-ingiliz	1814-08-13#1	kamera	Kap'ın İngiltere'ye bırakılması maddesinde kamera Hollanda'ya gidiyor; Kap görünmüyor.
+S-38	cape-hollanda	1652-04-06#1	kuşku	VOC ikmal üssünün kurulduğu gün harita Kap yarımadasından çok geniş bir güneybatı bölgesini Hollanda boyuyor (tek noktanın peteği; o tarihte denetim Table Bay çevresiyle sınırlı, kaynakla sınanmalı).
+S-38	cape-hollanda	1659-05-19#1	kamera	Kap'taki Khoikhoi baskınları maddesinde kamera Hollanda'ya gidiyor (odak_yer "Hollanda").
+S-38	cape-hollanda	1795-06-17#1	kamera	Swellendam ayaklanması maddesinde kamera Graaff-Reinet'e gidiyor (odak_yer "Graaff-Reinet"), Svellendam kadrajda ortada değil.
+S-38	cape-hollanda	1795-09-16#1	kuşku	Teslim gününde yalnız kıyı şeridi Britanya oluyor, Stellenbosch ve iç bölge Hollanda kalıyor (harita koşu 1228); veride 29.12'den beri Stellenbosch, Svellendam, Graaff-Reinet 1795-09-16'dan ingiltere, sonraki koşuda düzelmeli.
