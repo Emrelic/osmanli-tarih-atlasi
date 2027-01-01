@@ -13,7 +13,7 @@
  "ikincil": 4408,
  "kaynakliMadde": 0,
  "madde": 21959,
- "kaynak": 16789,
+ "kaynak": 16790,
  "hashCarpisma": 1,
  "cipak": 894,
  "tdv": 1526,
