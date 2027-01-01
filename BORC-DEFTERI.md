@@ -4463,3 +4463,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-264 (01.01.2027, HAVVA, harita gezisi): Kahnawake (data/yerlesimler_kamerika.js:990): 1667-1777 arası Haudenosaunee sahipliği şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-265 (01.01.2027, HAVVA, harita gezisi): m-026419 (Haudenosaunee, 1777): bütün ülkenin 1 Ocak 1777'de Britanya'ya geçmesi maddede yok, gün künyeden devralınmış. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-266 (01.01.2027, HAVVA, harita gezisi): Powhatan 1614-04-05 karesi: Doğu Yakası'nda boya düz ve çapraz kesiliyor, nedeni ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-267 (01.01.2027, HAVVA, harita gezisi): m-024668 (Orissa, 1467): Kondavidu ve kuzey Andhra kaybı sonraki hükümdarın dönemine ait olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-268 (01.01.2027, HAVVA, harita gezisi): m-013661 (Sind): başlık "ele geçirdi" diyor, metin yalnız haraca bağlı tâbiliği anlatıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-269 (01.01.2027, HAVVA, harita gezisi): m-015274 (Karaçi, 1839): madde 1 Şubat, veri 3 Şubat; maddenin kaynağında gün yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-270 (01.01.2027, HAVVA, harita gezisi): m-011482 (Orissa/Keşmir öbeği): maddenin tek kaynağı Britannica, akademik kaynak gerekiyor. Denenmedi.
