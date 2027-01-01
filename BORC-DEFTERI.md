@@ -4892,3 +4892,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-693 (01.01.2027, HAVVA, harita gezisi): m-009791 (Kasrüssagīr, 1458): yerleşim noktası yok; konum ve sahip dönemleri kaynakla eklenmeli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-694 (01.01.2027, HAVVA, harita gezisi): m-027134 (Acaponeta, Tepehuanes, Arteaga, 1821): ilk anılış günü kuruluş sayıldığı için harita boş; yerler 1821'de var mıydı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-695 (01.01.2027, HAVVA, harita gezisi): m-038997 (Chiapas 1821-1824, Guatemala 1822-1823): Meksika'ya katılış günleri ve sahibi. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-696 (01.01.2027, HAVVA, harita gezisi): m-943313 (el-Vech, 1917): madde 1 Ocak'ta duruyor, şehir 23-25 Ocak'ta alınmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-697 (01.01.2027, HAVVA, harita gezisi): m-028924 (Mekke, 1916): Şerif Hüseyin'in krallık ilanı 29 Ekim ya da 2 Kasım olabilir; "Ekim" okunan kaynakta yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-698 (01.01.2027, HAVVA, harita gezisi): m-029389 (Mekke, 1924): Hüseyin'in tahttan çekilişi 3 Ekim ile 6 Ekim arasında değişiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-699 (01.01.2027, HAVVA, harita gezisi): Yaunde, 1916: işgal veride 16 Şubat'ta başlıyor, şehir Ocak başında alınmış olabilir; maddesi de yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-700 (01.01.2027, HAVVA, harita gezisi): m-029123, m-029389, m-028874, m-028942: kaynakları yalnız Vikipedi, Britannica ya da blog; akademik teyit gerekiyor. Dış kaynak denenmedi.
