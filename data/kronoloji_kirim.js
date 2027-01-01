@@ -400,7 +400,7 @@ window.KRONOLOJI_KIRIM = [
 { kimlik:"m-013821","ic_not_dogu0101":"DOGU-0101: t 1770-01-01 → 1770-08-06.","gun":"Ağustos-Ekim 1770","toprak":true,  odak_yer:["Akkirman","Bender","İsmail","Kili"], t:"1770-08-06", b:"Rus orduları Bucak bölgesini işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"],
   yer_id:"",
-  d:"Savaşın ikinci yılında Rus kuvvetleri, Kırım Hanlığı’nın batı ucundaki Bucak bozkırını işgal etti. İsmail 6 Ağustos’ta, Kili 30 Ağustos’ta, Bender 27 Eylül’de düştü.",
+  d:"Savaşın ikinci yılında Rus kuvvetleri, Kırım Hanlığı’nın batı ucundaki Bucak bozkırını işgal etti. İsmail 6 Ağustos’ta düştü; Kili, Akkirman ve Bender onu izledi.",
   kaynak:"Военная энциклопедия (Sytin), «Измаил», ru.wikisource.org · N. Iorga, Geschichte des Osmanischen Reiches IV (Gotha 1911), s. 497 · kirim (TDV)", kapsam_genis:true },
 { kimlik:"m-013838","toprak":true,  t:"1771-01-01", b:"Prens Dolgorukov idaresindeki Rus kuvvetleri Kırım yarımadasını istila etti", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isgal","konu-askeri"],

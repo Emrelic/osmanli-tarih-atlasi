@@ -35,7 +35,7 @@ m-959743	3	3	0	0	FRANSA
 m-959744	3	3	0	0	FRANSA
 m-959745	3	3	0	0	FRANSA
 m-959746	2	2	0	0	FRANSA
-m-959747	3	2	1	0	FRANSA
+m-959747	3	1	2	0	FRANSA
 m-959748	3	3	0	0	FRANSA
 m-959749	3	3	0	0	FRANSA
 m-959750	3	3	0	0	FRANSA
@@ -59,17 +59,17 @@ m-959756	3	3	0	0	FRANSA
 m-959757	3	3	0	0	FRANSA
 m-029703	1	0	0	1	FRANSA; eski madde, yalnız değişen cümleler; Açılamadı: FRUS 1942 d418 (state.gov kapalı)
 m-039261	3	0	0	0	FRANSA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-014517	3	0	0	0	FRANSA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-014517	3	0	1	0	FRANSA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-344002	2	1	1	0	FRANSA; eski madde, yalnız değişen cümleler
 m-014622	3	1	2	0	FRANSA; eski madde, yalnız değişen cümleler
-m-013750	3	0	0	0	FRANSA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-038958	2	0	0	0	FRANSA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-013750	3	3	0	0	FRANSA; eski madde, yalnız değişen cümleler
+m-038958	2	0	1	0	FRANSA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-015984	2	1	1	0	FRANSA; eski madde, yalnız değişen cümleler
-m-014253	3	0	0	0	FRANSA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-014253	3	0	1	0	FRANSA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-014720	3	1	2	0	FRANSA; eski madde, yalnız değişen cümleler
 m-014721	4	0	0	0	FRANSA; eski madde, yalnız değişen cümleler; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-014733	1	0	1	0	FRANSA; eski madde, yalnız değişen cümleler
-m-014782	3	0	0	0	FRANSA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-014782	3	0	1	0	FRANSA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-014259	2	0	2	0	FRANSA; eski madde, yalnız değişen cümleler
 m-014726	3	3	0	0	FRANSA; eski madde, yalnız değişen cümleler
 m-014731	1	0	0	0	FRANSA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
@@ -118,8 +118,8 @@ m-959840	3	3	0	0	BATI
 m-959841	2	2	0	0	BATI
 m-959842	3	3	0	0	BATI
 m-959843	3	2	1	0	BATI
-m-959844	2	0	0	2	BATI; Açılamadı: kaynak metni yerelde bulunamadı
-m-959845	2	2	0	0	BATI
+m-959844	2	0	1	1	BATI; Açılamadı: kaynak metni yerelde bulunamadı
+m-959845	2	1	1	0	BATI
 m-959846	3	3	0	0	BATI
 m-959847	3	2	1	0	BATI
 m-959848	2	1	1	0	BATI
@@ -127,14 +127,14 @@ m-959849	4	4	0	0	BATI
 m-959850	3	3	0	0	BATI
 m-959851	4	4	0	0	BATI
 m-013594	4	4	0	0	BATI; eski madde, yalnız değişen cümleler
-m-014936	3	0	0	0	BATI; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-014936	3	0	1	0	BATI; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-012760	4	4	0	0	BATI; eski madde, yalnız değişen cümleler
 m-940640	2	2	0	0	BATI; eski madde, yalnız değişen cümleler
 m-013624	4	0	0	0	BATI; eski madde, yalnız değişen cümleler; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-012754	3	0	0	0	BATI; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-012780	3	0	0	0	BATI; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-012754	3	0	2	0	BATI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-012780	3	2	1	0	BATI; eski madde, yalnız değişen cümleler
 m-013161	2	2	0	0	BATI; eski madde, yalnız değişen cümleler
-m-976006	3	0	0	0	BATI; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-976006	3	3	0	0	BATI; eski madde, yalnız değişen cümleler
 m-940641	3	3	0	0	BATI; eski madde, yalnız değişen cümleler
 m-014740	2	1	1	0	BATI; eski madde, yalnız değişen cümleler
 m-951044	3	3	0	0	BATI; eski madde, yalnız değişen cümleler
@@ -145,11 +145,11 @@ m-038873	4	3	1	0	BATI; eski madde, yalnız değişen cümleler
 m-013207	4	3	1	0	BATI; eski madde, yalnız değişen cümleler
 m-014203	3	3	0	0	BATI; eski madde, yalnız değişen cümleler
 m-011965	3	3	0	0	BATI; eski madde, yalnız değişen cümleler
-m-991002	1	0	0	0	BATI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-018496	2	0	0	0	BATI; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-991002	1	1	0	0	BATI; eski madde, yalnız değişen cümleler
+m-018496	2	0	1	0	BATI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-345101	2	1	1	0	BATI; eski madde, yalnız değişen cümleler
-m-015703	4	0	0	1	BATI; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı; yerel metinde bulunamadı
-m-015354	5	0	0	1	BATI; eski madde, yalnız değişen cümleler; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı; HMS Cornwallis adı yerel metinde bulunamadı
+m-015703	4	0	2	1	BATI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı; yerel metinde bulunamadı
+m-015354	5	1	3	1	BATI; eski madde, yalnız değişen cümleler; HMS Cornwallis adı yerel metinde bulunamadı
 m-952038	2	2	0	0	BATI; eski madde, yalnız değişen cümleler
 m-012497	1	1	0	0	BATI; eski madde, yalnız değişen cümleler
 m-015684	2	2	0	0	BATI; eski madde, yalnız değişen cümleler
@@ -162,10 +162,10 @@ m-018588	1	0	1	0	BATI; eski madde, yalnız değişen cümleler
 m-018714	2	1	1	0	BATI; eski madde, yalnız değişen cümleler
 m-018717	1	0	0	0	BATI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-018808	1	0	1	0	BATI; eski madde, yalnız değişen cümleler
-m-014917	1	0	0	0	BATI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-014790	1	0	0	0	BATI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-014917	1	0	1	0	BATI; eski madde, yalnız değişen cümleler
+m-014790	1	0	1	0	BATI; eski madde, yalnız değişen cümleler
 m-991320	3	1	2	0	OSMANLI
-m-991321	3	0	0	3	OSMANLI; Açılamadı: TDV gumushane (kapalı, yerel kopya yok)
+m-991321	3	0	1	2	OSMANLI; Açılamadı: TDV gumushane (kapalı, yerel kopya yok)
 m-991322	4	0	4	0	OSMANLI
 m-991323	3	2	1	0	OSMANLI
 m-991324	3	2	1	0	OSMANLI
@@ -178,27 +178,27 @@ m-991401	5	5	0	0	OSMANLI
 m-009044	3	3	0	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-010555	1	1	0	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-016122	1	1	0	0	OSMANLI; eski madde, yalnız değişen cümleler
-m-016858	1	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-009891	4	2	2	0	OSMANLI; eski madde, yalnız değişen cümleler
-m-009902	1	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-016858	1	0	1	0	OSMANLI; eski madde, yalnız değişen cümleler
+m-009891	4	1	3	0	OSMANLI; eski madde, yalnız değişen cümleler
+m-009902	1	0	1	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-012345	1	1	0	0	OSMANLI; eski madde, yalnız değişen cümleler
-m-014520	2	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-008049	3	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-014520	2	0	2	0	OSMANLI; eski madde, yalnız değişen cümleler
+m-008049	3	0	3	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-027623	1	1	0	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-024294	1	1	0	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-039681	1	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-961017	1	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-011497	1	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-011497	1	0	1	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-012582	2	1	1	0	OSMANLI; eski madde, yalnız değişen cümleler
-m-012591	1	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-012591	1	0	1	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-345018	3	3	0	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-032546	2	2	0	0	OSMANLI; eski madde, yalnız değişen cümleler
-m-038765	2	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-038765	2	1	1	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-949003	2	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-949004	2	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-949004	2	0	1	0	OSMANLI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-009756	6	6	0	0	OSMANLI; eski madde, yalnız değişen cümleler
-m-017135	1	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-015337	1	0	0	0	OSMANLI; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-017135	1	0	1	0	OSMANLI; eski madde, yalnız değişen cümleler
+m-015337	1	0	1	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-017591	1	1	0	0	OSMANLI; eski madde, yalnız değişen cümleler
 m-949903	4	3	1	0	TOPRAKSIZ
 m-970303	3	1	2	0	TOPRAKSIZ; Treccani Montenegro sayfası okunamadı (boş gövde); gün kaynak alanındaki alıntıdan
@@ -212,26 +212,26 @@ m-949904	3	1	2	0	TOPRAKSIZ; TARİH: ay düzeyine indirildi (Eylül 1943)
 m-949905	3	1	2	0	TOPRAKSIZ; TARİH: ay düzeyine indirildi (Ocak 1945)
 m-970304	3	3	0	0	TOPRAKSIZ
 m-970305	3	3	0	0	TOPRAKSIZ
-m-008223	4	0	0	0	TOPRAKSIZ; eski madde, yalnız değişen cümleler; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-008223	4	0	4	0	TOPRAKSIZ; eski madde, yalnız değişen cümleler
 m-016907	1	0	0	0	TOPRAKSIZ; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-017443	2	0	2	0	TOPRAKSIZ; eski madde, yalnız değişen cümleler
-m-017417	3	0	0	0	TOPRAKSIZ; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-017417	3	0	1	0	TOPRAKSIZ; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-959501	3	3	0	0	AFRIKA
 m-959502	3	0	0	0	AFRIKA; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-959503	3	2	1	0	AFRIKA
 m-959504	3	3	0	0	AFRIKA
 m-959505	3	3	0	0	AFRIKA
 m-959506	3	3	0	0	AFRIKA
-m-959507	2	0	0	2	AFRIKA; Açılamadı: Jonker/Windhoek kaynağı yerelde yok
+m-959507	2	0	1	1	AFRIKA; Açılamadı: Jonker/Windhoek kaynağı yerelde yok
 m-959508	4	2	2	0	AFRIKA
 m-959920	3	2	1	0	AFRIKA
 m-959921	3	0	3	0	AFRIKA
-m-959922	4	3	1	0	AFRIKA
+m-959922	4	2	2	0	AFRIKA
 m-959923	3	3	0	0	AFRIKA
 m-959924	3	3	0	0	AFRIKA
 m-959925	2	2	0	0	AFRIKA
 m-959926	4	2	2	0	AFRIKA
-m-025819	1	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-025819	1	0	1	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025994	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025411	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025412	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
@@ -239,14 +239,14 @@ m-025427	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025447	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025257	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027385	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-027438	3	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-027452	3	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-027438	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
+m-027452	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-026946	4	4	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027635	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027823	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025133	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027872	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-028114	3	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-028114	3	0	1	0	AFRIKA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-024947	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-026408	4	4	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-028147	3	1	2	0	AFRIKA; eski madde, yalnız değişen cümleler
@@ -254,8 +254,8 @@ m-025858	4	3	1	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-026131	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-024975	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-026799	4	4	0	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-028629	4	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-028043	3	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-028629	4	0	1	0	AFRIKA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-028043	3	0	1	0	AFRIKA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-026073	5	5	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025724	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025592	2	1	1	0	AFRIKA; eski madde, yalnız değişen cümleler
@@ -264,17 +264,17 @@ m-028365	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027326	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027402	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027405	3	2	1	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-026630	3	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-026630	3	0	2	0	AFRIKA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-025726	1	0	0	1	AFRIKA; eski madde, yalnız değişen cümleler; kaydın okunmuş akademik kaynağı yok; kaynak aranmalı
-m-027234	2	0	0	2	AFRIKA; eski madde, yalnız değişen cümleler; Açılamadı: Jonker/Windhoek kaynağı yerelde yok
+m-027234	2	0	1	1	AFRIKA; eski madde, yalnız değişen cümleler; Açılamadı: Jonker/Windhoek kaynağı yerelde yok
 m-027141	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-026906	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027241	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025362	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-026866	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-025359	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-011512	2	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-013045	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
+m-025359	3	2	1	0	AFRIKA; eski madde, yalnız değişen cümleler
+m-011512	2	0	1	0	AFRIKA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-013045	3	2	1	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-012839	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-572020	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-028512	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
@@ -289,7 +289,7 @@ m-027509	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-026686	4	4	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-025836	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-028560	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-009165	3	1	2	0	AFRIKA; eski madde, yalnız değişen cümleler; TARİH: 1405 yılının okunmuş kaynağı yok
+m-009165	3	0	3	0	AFRIKA; eski madde, yalnız değişen cümleler; TARİH: 1405 yılının okunmuş kaynağı yok
 m-011160	3	1	2	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-011161	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-023446	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
@@ -322,11 +322,11 @@ m-023472	4	4	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-023473	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-023474	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-023475	2	2	0	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-029384	2	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-029384	2	0	1	0	AFRIKA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-011785	1	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-028065	4	4	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-028680	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-017727	3	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-017727	3	0	1	0	AFRIKA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-952125	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-026241	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-028274	1	1	0	0	AFRIKA; eski madde, yalnız değişen cümleler
@@ -338,11 +338,11 @@ m-017174	4	4	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027991	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027722	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-028094	3	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-028545	3	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-028545	3	0	2	0	AFRIKA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-027188	4	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-028226	4	0	0	0	AFRIKA; eski madde, yalnız değişen cümleler; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-028354	3	2	1	0	AFRIKA; eski madde, yalnız değişen cümleler
-m-028522	2	0	0	1	AFRIKA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı; 1898 yılının akademik kaynağı okunmadı
+m-028522	2	0	1	1	AFRIKA; eski madde, yalnız değişen cümleler; 1898 yılının akademik kaynağı okunmadı
 m-026220	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-027063	3	2	1	0	AFRIKA; eski madde, yalnız değişen cümleler
 m-028718	3	3	0	0	AFRIKA; eski madde, yalnız değişen cümleler
@@ -361,7 +361,7 @@ m-946236	3	3	0	0	MOHAC
 m-946221	3	3	0	0	MOHAC
 m-946222	3	2	1	0	MOHAC; Açılamadı: Romsics makalesi (epa.oszk.hu 403)
 m-946223	3	0	3	0	MOHAC
-m-946224	4	4	0	0	MOHAC
+m-946224	4	3	1	0	MOHAC
 m-946225	4	4	0	0	MOHAC
 m-946237	5	5	0	0	MOHAC
 m-946238	4	4	0	0	MOHAC
@@ -375,7 +375,7 @@ m-946230	3	3	0	0	MOHAC
 m-946242	4	3	1	0	MOHAC
 m-946243	3	1	2	0	MOHAC; TARİH: Temeşvar'ın geçiş yılı (1529) okunan kaynakta yok
 m-010844	1	1	0	0	MOHAC; eski madde, yalnız değişen cümleler
-m-011113	2	0	0	0	MOHAC; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-011113	2	0	1	0	MOHAC; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-010824	2	2	0	0	MOHAC; eski madde, yalnız değişen cümleler
 m-010873	5	5	0	0	MOHAC; eski madde, yalnız değişen cümleler
 m-025071	1	1	0	0	MOHAC; eski madde, yalnız değişen cümleler
@@ -385,7 +385,7 @@ m-970153	4	4	0	0	BALKANHARITA
 m-970152	4	0	0	0	BALKANHARITA; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-970150	3	3	0	0	BALKANHARITA
 m-970151	4	4	0	0	BALKANHARITA
-m-970156	3	3	0	0	BALKANHARITA
+m-970156	3	2	1	0	BALKANHARITA
 m-970157	3	3	0	0	BALKANHARITA
 m-970155	4	4	0	0	BALKANHARITA
 m-023685	1	0	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
@@ -395,10 +395,10 @@ m-024753	1	1	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler
 m-024387	1	1	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler
 m-024657	1	1	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler
 m-024468	1	1	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler
-m-024601	1	0	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-024601	1	0	1	0	BALKANHARITA; eski madde, yalnız değişen cümleler
 m-026991	1	0	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-010072	2	2	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler
-m-010276	1	0	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-010072	2	1	1	0	BALKANHARITA; eski madde, yalnız değişen cümleler
+m-010276	1	1	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler
 m-009252	2	2	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler
 m-009727	1	0	1	0	BALKANHARITA; eski madde, yalnız değişen cümleler
 m-008383	3	3	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler
@@ -415,7 +415,7 @@ m-010070	2	1	1	0	BALKANHARITA; eski madde, yalnız değişen cümleler
 m-008984	2	0	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-014392	1	0	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-014554	1	0	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-010054	2	0	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-010054	2	0	1	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-014354	1	0	0	0	BALKANHARITA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-983002	4	4	0	0	DOGUAVRUPA
 m-983003	3	3	0	0	DOGUAVRUPA
@@ -423,32 +423,32 @@ m-983001	3	3	0	0	DOGUAVRUPA
 m-983004	3	3	0	0	DOGUAVRUPA
 m-983005	3	3	0	0	DOGUAVRUPA
 m-024264	1	1	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
-m-023941	1	1	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
-m-024435	1	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-023941	1	0	1	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
+m-024435	1	0	1	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-026165	1	1	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-023858	1	1	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-024782	1	1	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-026354	1	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-013821	2	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-013821	2	0	1	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-038521	3	0	3	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-945025	1	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-010048	3	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-010048	3	0	1	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-024237	3	3	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
-m-024187	3	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-024639	3	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-024187	3	3	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
+m-024639	3	1	2	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-025764	3	3	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-025781	4	4	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-026959	3	3	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-015398	3	3	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-027482	3	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-014271	3	3	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
-m-010013	2	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-007962	3	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-011393	2	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-010013	2	0	2	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
+m-007962	3	0	2	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-011393	2	0	2	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-014774	1	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-008315	4	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-010156	3	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
-m-008939	4	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 4 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-008315	4	0	1	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 3 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
+m-010156	3	0	3	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
+m-008939	4	2	2	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler
 m-014558	2	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 2 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-013830	1	0	0	0	DOGUAVRUPA; eski madde, yalnız değişen cümleler; 1 cümle yalnız kaynak alanındaki okuma kaydı/alıntıyla karşılaştırıldı
 m-014202	2	0	2	0	EK; eski madde, yalnız değişen cümleler

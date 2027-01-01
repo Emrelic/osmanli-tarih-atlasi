@@ -631,10 +631,10 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Devrim savaşlarında Fransız birlikleri 23 Ekim 1794'te Terneuzen ve Hulst'a girdi. 1795 Lahey Antlaşması Staats-Vlaanderen'i Fransa'ya bıraktı; Terneuzen'deki işgal 2 Şubat 1814'e kadar sürdü.",
   kaynak:"Encyclopedie van Zeeland «Terneuzen» ve «Hulst»", ic_not_d:"LAB2-3112 düzeltme: önceki «»; dayanak: EvZ 2 Şubat 1814'ü yalnız Terneuzen için verir; EvZ «Hulst» maddesinde 1813/1814 geçmez. Staats-Vlaanderen'in hukukî dönüşü 29 Mart 1814 Anayasası md. 54 (EvZ «Zeeuws-Vlaanderen»); Hulst'taki fiilî tahliye günü bulunamadı. Tek kaynak (Encyclopedie van Zeeland)." },
 
-{ kimlik:"m-014720","toprak":true,  t:"1814-02-02", devlet:"hollanda", devletler:["hollanda","fransa-cumhuriyet"], sinir_id:"",
+{ kimlik:"m-014720", ic_not: "Encyclopedie van Zeeland yalnız Fransız döneminin sonunu verir; sonraki idareyi yazmaz.","toprak":true,  t:"1814-02-02", devlet:"hollanda", devletler:["hollanda","fransa-cumhuriyet"], sinir_id:"",
   b:"Terneuzen’de Fransız idaresi sona erdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Terneuzen",
   etiket:["konu-siyasi","hollanda","fransa-cumhuriyet"],
-  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"Fransız yönetimi 2 Şubat 1814’te bitti, Terneuzen yeniden kurulan Hollanda devletinin denetimine girdi.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.»",
+  ic_not_ham_d:"1794'ten beri süren Fransız işgali ve ilhakı 2 Şubat 1814'te bitti; Terneuzen yeniden kurulan Hollanda devletine katıldı. Komşu Hulst'un Hollanda'ya dönüşü atlasta 30 Mayıs 1814 Paris Barışı ile gösterilir.", d:"Terneuzen’de 1794’te başlayan Fransız yönetimi 2 Şubat 1814’te bitti.", ic_not_d:"LAB-3112 d’den taşındı: önceki metin: «Hulst'un Hollanda'ya dönüşü haritada 30 Mayıs 1814 Paris Barışı ile gösterilir.»",
   kaynak:"Encyclopedie van Zeeland «Terneuzen»" },
 
 
