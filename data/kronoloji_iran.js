@@ -55,10 +55,6 @@
 window.KRONOLOJI_IRAN = [
 
 // === A) İLHANLI SONRASI FETRET VE TİMURLULAR (1281-1447) ====================
-{ kimlik:"m-007812","toprak":false,  t:"1295-06-19", b:"Gazan Han İslâm'ı kabul etti", ic_not_ham_gun:"19 Haziran 1295 (TDV `gazan-han`: Lâr vadisinde müslüman oldu)", gun:"19 Haziran 1295", tur:"din", onem:4, dunya:2, kapsam:"ic",
-  etiket:["din","siyaset","konu-siyasi","konu-din"],
-  d:"[İlhanlı] Gazan Han'ın tahta çıkışıyla birlikte İslâm'ı resmen kabul etmesi, Moğol İlhanlı hânedanının İran'da kalıcı biçimde İslâmlaşmasının ve Fars-İslâm bürokratik geleneğine (Reşîdüddin'in vezirliği) yeniden dönüşün başlangıcı sayılır.",
-  kaynak:"ilhanlilar (TDV, doğrulanmış — data/olaylar*.js kullanıyor) · gazan-han (TDV: \"Elburz'da Lâr vadisinde müslüman oldu ve Mahmud adını aldı (19 Haziran 1295)\")", yer_id:"Tebriz" },
 { kimlik:"m-008243","toprak":true,  t:"1335-11-30", b:"Ebû Said'in ölümü — İlhanlı Devleti'nin fiilen dağılması", ic_not_ham_gun:"13 Rebîülâhir 736 / 30 Kasım 1335 (TDV `ebu-said-bahadir-han`)", gun:"13 Rebîülâhir 736 / 30 Kasım 1335", tur:"kayip", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","kayip","konu-askeri","konu-siyasi","konu-kisiler"],
   d:"[İlhanlı] Son güçlü İlhanlı hükümdarı Ebû Said'in vâris bırakmadan ölümüyle merkezî otorite çöktü; İran toprakları Celâyirliler, Çobanîler, Muzafferîler, Kertler ve Serbedarîler gibi yerel hânedanlar arasında parçalandı. Rus tarihyazımındaki 1598 Godunov krizine benzer biçimde, İran tarihyazımında bu, bir buçuk yüzyıl sürecek \"fetret\" döneminin başlangıç tarihidir.",
@@ -443,10 +439,6 @@ window.KRONOLOJI_IRAN = [
   etiket:["diger","ekonomi","konu-ekonomi","afet","afet-kitlik"],
   d:"[Kaçar] Savaşın yol açtığı ticaret kesintisi, ordu ikmali için el konulan tahıl stokları ve kuraklığın birleşmesiyle İran, tahminen nüfusunun beşte birini kaybettiği bir kıtlık yaşadı; bu felaket İran tarihyazımında modern dönemin en ağır insani felaketlerinden biri olarak, merkezî devletin savaş yıllarındaki tam çöküşünün kanıtı sayılır.",
   kaynak:"Encyclopaedia Iranica, madde: FAMINE ii. IN THE QAJAR PERIOD", kapsam_genis:true },
-{ kimlik:"m-017558","toprak":true,  t:"1920-06-05", b:"Gîlân Sovyet Cumhuriyeti ilan edildi (Cengelî hareketi)", tur:"isyan", onem:4, dunya:2, kapsam:"ic",
-  etiket:["isyan","siyaset","konu-siyasi","konu-isyan"],
-  d:"[Kaçar] Mirza Kuçek Han önderliğindeki Cengelî (Jangalî) hareketi, Sovyet Rusya'nın desteğiyle Gîlân eyaletinde bir Sovyet cumhuriyeti ilan etti; hareket bir yıl içinde hem iç bölünmelerle hem de Rıza Han'ın merkezî ordusunun müdahalesiyle çöktü — merkezî devletin savaş sonrası otoritesini yeniden nasıl tesis ettiğinin ilk büyük sınavıydı.",
-  kaynak:"Encyclopaedia Iranica, madde: JANGALI MOVEMENT", yer_id:"Reşt" },
 { kimlik:"m-017675","toprak":false,  odak_yer:["Muhammere","Urmiye","Selmâs (Dilman)"], t:"1922-01-01", b:"Şeyh Hazal ve Simko Kürt isyanlarının bastırılması", gun:"1922", ic_not_gun:"1922 — yıl hassasiyeti · TDV `kacarlar`, `ilhanlilar`, `safeviler`, `zendler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"isyan", onem:3, dunya:1, kapsam:"ic",
   etiket:["isyan","askeri","konu-askeri","konu-isyan","konu-din"],
   d:"[Kaçar] Rıza Han'ın komutasındaki yeni merkezî ordu, Huzistan'da yarı bağımsız Şeyh Hazal'ı ve kuzeybatıda Simko Şikak'ın Kürt isyanını bastırarak eyaletler üzerindeki merkezî denetimi yeniden kurdu; bu askerî başarılar Rıza Han'ın 1921 darbesinden sonraki iktidarını pekiştiren temel dayanaklardan biriydi.",

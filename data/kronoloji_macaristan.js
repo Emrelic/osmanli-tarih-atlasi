@@ -248,11 +248,6 @@ window.KRONOLOJI_MACARISTAN = [
   kaynak:"akademik: Engel (2001), s. 293-295", yer_id:"Peşte" },
 
 
-{ kimlik:"m-009776","toprak":false,  t:"1456-07-22", devlet:"macaristan", b:"Nándorfehérvár (Belgrad) Kuşatmasının püskürtülmesi", tur:"savas", onem:5, dunya:4, kapsam:"dis",
-  etiket:["askeri","kusatma","konu-askeri"],
-  yer_id:"Belgrad",
-  d:"Hunyadi János ile Capestranolu Giovanni'nin (Kapisztrán János) topladığı köylü-haçlı ordusu, II. Mehmed'in bizzat yönettiği kuşatmayı Belgrad önünde durdurdu; sultan yaralanarak geri çekildi. Zafer Macaristan'ı yetmiş yıl boyunca Osmanlı'nın büyük çaplı bir Tuna seferinden koruyacak, Katolik dünyasında öğle çanlarının çalınması bu zaferi anmak için başlatılacaktı.",
-  kaynak:"TDV `belgrad`: 1456 kuşatmasının Hunyadi János önderliğindeki savunmayla püskürtüldüğü, II. Mehmed'in yaralandığı anlatılır" },
 
 { kimlik:"m-009777","toprak":false,  t:"1456-08-11", devlet:"macaristan", b:"Hunyadi János'un veba salgınında ölümü", tur:"olum", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","salgin","konu-kisiler","konu-hanedan","afet","afet-salgin"],
@@ -484,11 +479,6 @@ window.KRONOLOJI_MACARISTAN = [
 // VIII. RÁKÓCZİ BAĞIMSIZLIK SAVAŞI VE HABSBURG UZLAŞMASI (1697-1740)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-013034","toprak":false,  t:"1697-09-11", devlet:"macaristan-habsburg", b:"Zenta zaferi", tur:"savas", onem:3, dunya:3, kapsam:"dis",
-  etiket:["askeri","konu-askeri"],
-  yer_id:"",
-  d:"Prens Eugen komutasındaki Habsburg ordusu, Osmanlı ordusunu Tisza Nehri geçişi sırasında ağır biçimde yendi; zafer Karlofça müzakerelerinde Habsburg'un elini güçlendirdi ve Osmanlı'nın Macaristan'daki nihaî çekilişini kesinleştirdi.",
-  kaynak:"akademik: Kontler (2002), s. 167", yer_kon:[45.93,20.09] },
 
 
 { kimlik:"m-013105","toprak":false,  t:"1703-06-07", devlet:"macaristan-habsburg", b:"II. Rákóczi Ferenc'in Brezán Manifestosu — bağımsızlık savaşının başlaması", tur:"isyan", onem:5, dunya:2, kapsam:"ic",
@@ -627,11 +617,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Kölcsey Ferenc'in 1823 tarihli şiiri, Erkel Ferenc'in açtığı bir yarışmayı kazanan bestesiyle müziğe uyarlandı; eser 1903'te resmen millî marş kabul edilecek, bugün de Macaristan'ın millî marşı olarak kullanılmaya devam edecekti.",
   kaynak:"akademik: Kontler (2002), s. 219" },
 
-{ kimlik:"m-015438","toprak":false,  t:"1848-03-15", devlet:"macaristan-habsburg", b:"Pest Devrimi — 12 Nokta ve basın özgürlüğü", tur:"isyan", onem:5, dunya:4, kapsam:"ic",
-  etiket:["isyan","kanun","kultur","konu-isyan","konu-kultur","konu-hukuk"],
-  yer_id:"Peşte",
-  d:"Petőfi Sándor ve genç radikallerin önderliğinde Pest sokaklarına dökülen kalabalık, sansürsüz bir matbaadan '12 Nokta' bildirisini bastı ve basın özgürlüğünü fiilen ilan etti; aynı gün Viyana'daki devrimin haberiyle birleşen bu hareket, Macaristan'ı Habsburg tarihinin en köklü anayasal dönüşümüne sürükledi.",
-  kaynak:"akademik: Kontler (2002), s. 224-226", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` 1848-03-13 Viyana Mart Devrimi (dunya:4), Pest 03-15 ayrı ve bağımsız bir olay" },
 
 { kimlik:"m-015444","toprak":false,  t:"1848-04-11", devlet:"macaristan-habsburg", b:"Nisan Yasaları'nın (April Laws) onaylanması", tur:"kanun", onem:5, dunya:4, kapsam:"ic",
   etiket:["kanun","reform","konu-islahat","konu-hukuk"],

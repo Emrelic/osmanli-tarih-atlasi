@@ -178,10 +178,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Bizans'ın sonu, Venedik'in iki buçuk asırdır üzerine kurulu olduğu Doğu Akdeniz düzenini ortadan kaldırdı; şehirdeki Venedik kolonisi ağır kayıp verdi ve balyos idam edildi. Cumhuriyet bundan sonra ticaretini imparatorluğun mirasçısıyla anlaşarak sürdürmek zorunda kalacaktı.",
   kaynak:"Dikkat: Okunan TDV `venedik` maddesi 1453'ü Venedik açısından İŞLEMİYOR; tarih ortak listeden alındı. Venedik'e ETKİSİ için ayrı kaynak açılamadı — `bulunamadı`" },
 
-{ kimlik:"m-009751","toprak":false,  t:"1454-04-09", b:"Lodi Barışı — İtalya'da güçler dengesi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  d:"Milano ve Venedik delegeleri arasında iki taraflı görüşülen barış Lombardiya'da statükoyu kurdu: Venedik Polesine'i Ferrara'ya bıraktı, Milano'dan Crema'yı aldı ve Francesco Sforza'nın dukalık unvanını tanıdı. Bu barış İtalya'da kırk yıl sürecek beş devletli denge sisteminin temeli sayılır.",
-  kaynak:"Treccani, 'Venezia e la politica italiana: 1454-1530': \"La pace di Lodi fu negoziata bilateralmente tra delegati milanesi e veneziani nell'aprile 1454\"; Polesine Ferrara'ya, Crema Milano'dan, Sforza'nın unvanı tanındı · Dikkat: ayın GÜNÜ doğrulanmadı", yer_kon:[45.3142,9.5034] },
 
 // ══════════════════════════════════════════════════════════════════
 // III. OSMANLI İLE İLK BÜYÜK SAVAŞ VE OKYANUS DARBESİ (1463-1503)
@@ -275,10 +271,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Venedik tek başına barış yaparak Nauplia ve Malvasia ile Ege'deki son mevzilerinden bazılarını bıraktı ve tazminat ödedi. Müttefiklerinden ayrı barış yapması, ticaret çıkarını ittifak dayanışmasının önünde tutmasının açık örneğidir.",
   kaynak:"TDV `venedik`: 1537-1540 çatışma dönemi · gün doğrulanmadı", yer_id:"İstanbul" },
 
-{ kimlik:"m-011519","toprak":true,  t:"1570-09-09", b:"Lefkoşa'nın düşüşü", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Lefkoşa",
-  etiket:["askeri","kusatma","toprak-kayip","konu-askeri"],
-  d:"Kıbrıs'ın fethi Lefkoşa'nın alınmasıyla başladı; şehir yağmalandı ve savunma çöktü. Ada, Girit'ten sonra Venedik'in en büyük denizaşırı varlığıydı.",
-  kaynak:"TDV `kibris` (gövdesi okundu): \"8 Rebîülâhir 978'de (9 Eylül 1570) Lefkoşe'nin fethiyle başlamış\"", ic_not_kaynak:"depo `savaslar.js` (1570-07-25 kuşatma başı)" },
 
 { kimlik:"m-011534","toprak":false,  t:"1571-05-20", b:"Kutsal Birlik'in kurulması", tur:"ittifak", onem:4, dunya:3, kapsam:"dis", yer_id:"Roma",
   etiket:["ittifak","diplomasi","din","konu-diplomasi","konu-din"],
@@ -383,10 +375,6 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"TDV `mora` (gövdesi okundu): \"1095 (1684) ile 1097 (1686) yılları arasındaki savaşlar sırasında Francesco Morosini kumandasındaki büyük bir donanma Mora'ya çıkarma yaparak bütün yarımadayı ele geçirdi\" · gün doğrulanmadı" },
 
 
-{ kimlik:"m-012924", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] depo `data/savaslar.js` (1688-10-20, 'Eğriboz savunması')","toprak":false,  t:"1688-10-20", b:"Eğriboz kuşatmasının başarısızlığı", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Eğriboz",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Morosini'nin Eğriboz'u geri alma girişimi savunma karşısında kırıldı ve ordu salgınla eridi. Venedik'in Ege'deki en değerli kaybını telafi etme umudu burada bitti.",
-  kaynak:"atlasın savaş kaydı (1688-10-20)" },
 
 
 

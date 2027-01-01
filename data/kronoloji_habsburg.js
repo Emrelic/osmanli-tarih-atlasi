@@ -164,10 +164,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"II. Rudolf'un Prag sarayında astronomlar Tycho Brahe ile Johannes Kepler aynı anda görevliydi. Brahe'nin gözlem verileri Kepler'in eline geçti ve gezegen hareketleri yasalarının yolunu açtı; modern astronominin doğduğu masa bir Habsburg sarayındaydı.",
   kaynak:"Die Welt der Habsburger, 'Ein Roboter in Prag und Lebenselixier für Rudolf II.': Rudolf'un Prag sarayında astronomlar Tycho Brahe ve Johannes Kepler görevliydi; Prag 1600 civarında 'sihir şehri' imgesini bu saraya borçludur · gün doğrulanmadı (kaynak 'in the years around 1600' diyor)" },
 
-{ kimlik:"m-011961", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `kanije` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"anlaşma yoluyla 11 Rebîülâhir 1009'da (20 Ekim 1600) Osmanlılar'a teslim edildi\" ¦ yerin kendi maddesi esas alındı; önceki gün (22 Ekim, TDV tiryaki-hasan-pasa · mehmed-iii'ye dayandırılmıştı) çekirdekteki olaylar_ek.js 1600-10-20 kaydıyla da çelişiyordu","toprak":true,  t:"1600-10-20", gun:"20 Ekim 1600 (11 Rebîülâhir 1009)", b:"Kanije'nin kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Kanije",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Kanije kalesi Osmanlı eline geçti ve Habsburg savunma hattında güneybatıya açılan bir gedik oluştu. Ertesi yıl kaleyi geri alma girişimi de başarısız oldu.", ic_not_d:"eski kaynak: depo savaslar.js (1600-10-22)",
-  kaynak:"TDV `kanije` (sayfa okundu): \"anlaşma yoluyla 11 Rebîülâhir 1009'da (20 Ekim 1600) Osmanlılar'a teslim edildi\" · yerin kendi maddesi esas alındı; önceki gün (22 Ekim, TDV tiryaki-hasan-pasa · mehmed-iii'ye dayandırılmıştı) atlastaki başka kayıtla da çelişiyordu" },
 
 { kimlik:"m-012023", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün komşudan: kronoloji_macaristan.js ¦ akademik: Kontler (2002), s. 154-155 (ayaklanmanın başlangıcı 15 Ekim 1604) — önceki yıl damgası (1604-01-01) KRONO-ORTA-AVRUPA-0929 ile değiştirildi","toprak":false,  odak_yer:["Debrecen","Kassa (Košice)"], t:"1604-10-15", gun:"15 Ekim 1604 (Álmosd çatışması) — gün komşudan (Macaristan kronolojisi · Kontler)", b:"Bocskai ayaklanması — Macar soylularının isyanı", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["isyan","din","milliyetcilik","konu-siyasi","konu-isyan","konu-din"],
@@ -242,10 +238,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Lehistan Kralı Sobieski ile imparatorluk kuvvetlerinin ortak taarruzu kuşatmayı kaldırdı ve Osmanlı ordusu bozguna uğradı. Avusturya ulusal anlatısında 1683, Türk tehdidinin kırıldığı ve Habsburg'un taarruza geçtiği andır. TDV de bunu, Hıristiyan dünyasının Türklere karşı ittifak etmesine vesile olan olay diye anlatır.",
   kaynak:"TDV `avusturya`: \"II. Viyana Kuşatması ile başlayan… savaşlar, hıristiyan dünyasının Türkler'e karşı ittifak etmesine vesile teşkil etti\" · Die Welt der Habsburger: 1529 ve 1683 Türk savaşlarının iki dönüm noktası", ic_not_kaynak:"depo savaslar.js" },
 
-{ kimlik:"m-012835", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `estergon` slug CANLI","toprak":true,  t:"1683-10-09", b:"Parkan zaferi ve Estergon'un geri alınışı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Estergon",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Viyana bozgununun ardından takip harekâtı Parkan'da Osmanlı artçısını dağıttı ve Estergon geri alındı. Habsburg taarruzunun ilk somut toprak kazancıdır.",
-  kaynak:"TDV `estergon` madde CANLI", ic_not_kaynak:"depo savaslar.js (1683-10-09)" },
 
 
 

@@ -313,7 +313,6 @@ window.KRONOLOJI_KIRIM = [
   yer_id:"Or Kapı (Ferahkirman)",
   d:"Golitsyn'in iki yıl sonraki ikinci seferi de aynı bozkır taktiğiyle durduruldu; Kırım Hanlığı 1690'ların sonuna kadar Rus istilasına karşı kendi topraklarını savunmayı başardı.",
   kaynak:"kirim (TDV)" },
-{"kimlik":"m-013022","toprak":true,"t":"1696-08-06","b":"I. Petro Azak Kalesi'ni zaptetti","tur":"toprak-kayip","onem":4,"dunya":3,"kapsam":"dis","etiket":["askeri","toprak-kayip","konu-askeri"],"yer_id":"Azak","d":"Genç Çar I. Petro'nun bizzat yönettiği ikinci Azak seferi başarıyla sonuçlandı ve kale İstanbul Antlaşması ile Rusya'nın elinde kaldı — Kırım'ın kuzeydoğu sınırındaki en önemli kale ilk kez kalıcı olarak kaybedildi (1711'de geri alınacaktır).","kaynak":"kirim (TDV)","ic_not_kaynak":"data/yerlesimler.js:524 ile tarih birebir örtüşüyor","gun":"7 Muharrem 1108 / 6 Ağustos 1696","ic_not":"gün → 6 Ağustos 1696: TDV mustafa-ii ve azak 7 Muharrem 1108 (depodaki alıntı, bugün açılmadı); haritanın günü budur. 18-19 Temmuz Rus kaynaklarının çevrilmemiş Jülyen günüdür (Gregoryen 28-29 Temmuz). Çelişki açık: Ç-OSMANLI3-3012-1 · GEZI-OSMANLI3-3012"},
 { kimlik:"m-013189","toprak":false,  t:"1711-07-08", b:"II. Devlet Giray, Prut Seferi'nde Osmanlı ordusuna katıldı", tur:"ittifak", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   

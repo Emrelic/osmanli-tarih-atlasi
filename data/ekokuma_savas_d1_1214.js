@@ -538,7 +538,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "yayin_adayi": false,
  "baslik": "Hindiçini Savaşı: Dien Bien Phu'ya giden sekiz yıl",
  "olay": [
-  "1946-12-19|Hanoi ayaklanması"
+  "1946-12-19|Hanoi'de çarpışma başladı; Fransızlar kentin merkezini aldı"
  ],
  "kisa": "1946-54'te Fransa, Ho Şi Minh'in Viet Minh'ine karşı savaştı; 1954'te Dien Bien Phu yenilgisi ve Cenevre Anlaşmaları Vietnam'ı kuzey-güney bölerek Fransız yönetimini bitirdi.",
  "metin": "■ NE ZAMAN/NEREDE\nKasım 1946 (Haiphong, 20 Kasım) - Temmuz 1954; Vietnam, Laos, Kamboçya.\n\n■ TARAFLAR VE İTTİFAKLAR\nFransa ↔ Viet Minh (Ho Şi Minh). ABD Fransa'ya teçhizat ve teknik destek verdi.\n\n■ KOMUTANLAR/ÖNDERLER\nFransız: d'Argenlieu, Leclerc, Valluy, de Lattre de Tassigny, Salan, Navarre. Viet Minh: Võ Nguyên Giáp.\n\n■ KUVVET VE KAYIP\nToplam kuvvet kaynakta yok. Dien Bien Phu (Mart-Mayıs 1954): Fransız 2.200 ölü, yaklaşık 5.200 yaralı, 11.800 esir; Viet Minh 7.950 ölü, 15.000 yaralı. 1946-76 arasında (iki savaş) 3 milyondan fazla Vietnamlı öldü.\n\n■ SEBEP\nFontainebleau görüşmelerindeki belirsizlik, Mart 1946 Sainteny-Ho anlaşmasının Fransa'since bozulması, Kochinçin Cumhuriyeti ilanı, 20 Kasım 1946 Haiphong olayı.\n\n■ SEYİR\n1) 1946 sonu: Haiphong'dan Hanoi'ye şehir savaşı; Giáp 19 Aralık 1946'da savaş ilan etti. 2) 1947-53: Fransa şehirleri, Viet Minh kırsalı elinde tuttu. 3) 1954: Navarre'ın Dien Bien Phu planı çöktü.\n\n■ SONUÇ\nCenevre Anlaşmaları (1954): Vietnam komünist Kuzey ve Fransız yönetimindeki Güney olarak bölündü; 1956 birleşme gerçekleşmedi.\n\n■ HARİTADA\nFransız Hindiçini'nin sonu; Vietnam'ın iki devlete ayrılması.",

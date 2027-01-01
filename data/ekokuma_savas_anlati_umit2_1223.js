@@ -555,7 +555,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Morosini Eğriboz'da tıkandı: 40 toplu Karababa'yı almayan Venedik kuşatmayı bıraktı",
   "olay": [
-   "1688-10-20|Eğriboz kuşatmasının başarısızlığı"
+   "1688-10-20|Venedik'in Eğriboz kuşatmasının püskürtülmesi"
   ],
   "kisa": "Venedik, 1688 Temmuz'unda Eğriboz'u kuşattı; Karababa Kalesi'ni almayı göze alamadı, 12 Ekim'deki son saldırı da boşa gitti ve Morosini 20 Ekim'de kuşatmayı kaldırdı.",
   "metin": "Mora'yı ele geçiren Venedik'in asıl hedefi Eğriboz'du; harekât 1687'de mevsim yüzünden ertelenmişti ve Venedik kuşatmaya 1688 Temmuz'unda başladı. Osmanlılar boğazı gören Karababa Kalesi'ni yapmış, 40 topla donatmıştı. Kara ordusu komutanı Königsmark kaleyi küçüklüğü yüzünden almak istedi; susuzluk ve Livadiye'de bekleyen serasker Koca Arnavud Halil Paşa'nın kuvveti Venedik'i bundan caydırdı. Kuşatma uzadıkça Venedik saflarında kayıp arttı, Daniel Delfino ve Königsmark sıtmadan öldü. Morosini 12 Ekim'de Eğriboz Kalesi'ne son bir saldırı yaptı ve başarısız oldu; 20 Ekim'de kuşatmayı kaldırıp bölgeden ayrıldı. Makale, Karababa'yı almamayı stratejik hata sayar.",
@@ -580,7 +580,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Eğriboz 1688: 40 top, 191 muhafız ve Venedik'in 20 bin kaybı",
   "olay": [
-   "1688-10-20|Eğriboz kuşatmasının başarısızlığı"
+   "1688-10-20|Venedik'in Eğriboz kuşatmasının püskürtülmesi"
   ],
   "kisa": "Kul'a göre Karababa Kalesi 40 topluydu ve Haziran 1688 defterinde 191 askeri vardı; Venedik'in kuşatmadaki kaybı Zinkeisen'e atfen 20 bin asker olarak verilir.",
   "metin": "Karababa Kalesi 40 topla donatılmıştı. İnşasından sonra kaleye müstahfız, topçu ve cebecilerden oluşan 250 kişilik kuvvet yerleştirilmişti; kuşatmadan yaklaşık bir ay önceki, Haziran 1688 tarihli nefer defterinde asker sayısı 191'e düşmüştü. Venedik tarafında Morosini'nin son büyük savaşı, Zinkeisen'e atfen, donanmanın neredeyse üçte birine tekabül eden 20 bin askerine mal olmuştur. Eğriboz kalesindeki asker sayısı, Venedik ordusunun mevcudu, top, tüfek ve süvari sayıları ile Osmanlı zayiatı makalede verilmez.",

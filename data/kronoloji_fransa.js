@@ -452,10 +452,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa, İngiltere'ye karşı on üç koloniyle resmî ittifak imzalayarak Amerikan Bağımsızlık Savaşı'na askerî ve mali destek verdi; bu müdahale 1763 yenilgisinin rövanşı olarak görüldü. Ancak savaşın maliyeti, zaten kırılgan olan devlet hazinesini iflasın eşiğine getirdi.",
   kaynak:"Larousse, Encyclopédie, «guerre de l'Indépendance américaine» https://www.larousse.fr/encyclopedie/divers/guerre_de_l_Ind%C3%A9pendance_am%C3%A9ricaine/124905 — «après la signature du traité de Paris, le 6 février 1778»", yer_id:"Paris" },
 
-{ kimlik:"m-014029","odak_yer":["Philadelphia","Boston (Massachusetts)"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «traité de Versailles» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Versailles/148668 — «traité de Versailles (3 septembre 1783)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":true,  t:"1783-09-03", b:"Paris Antlaşması — Amerikan bağımsızlığının tanınması", tur:"antlasma", onem:3, dunya:5, kapsam:"dis", yer_id:"Paris",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  d:"Amerikan Bağımsızlık Savaşı'nı bitiren antlaşmalar Paris'te imzalandı; Fransa askerî zafer kazandı ama savaşın mali yükü devlet borcunu sürdürülemez düzeye taşıdı. Bu borç krizi, altı yıl sonra Etats-Généraux'nun toplanmasının doğrudan sebebi olacaktı.",
-  kaynak:"Larousse, Encyclopédie, «traité de Versailles» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Versailles/148668 — «traité de Versailles (3 septembre 1783)»" },
 
 { kimlik:"m-014031", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «les frères de Montgolfier» https://www.larousse.fr/encyclopedie/groupe-personnage/les_fr%C3%A8res_de_Montgolfier/133850 — «le premier vol humain, qu'accomplissent le 21 novembre 1783, au-dessus de Paris» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1783-11-21", b:"Montgolfier Kardeşler'in insanlı balon uçuşu", tur:"bilim", onem:3, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["bilim","konu-bilim"],

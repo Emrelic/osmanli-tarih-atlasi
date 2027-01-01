@@ -15,7 +15,7 @@ window.EKOKUMA_ONEM_ROMA_1214 = [
 
 { id:"onem-roma-a-0106-trajan-sutunu-kaynak", tur:"tartisma",
   baslik:"Trajan Sütunu: Dak Savaşları'nın taş kroniği ne kadar güvenilir?",
-  olay:["0106-01-01|Trajan Sarmizegetusa'yı ikinci kez aldı"],
+  olay:["0106-01-01|Trajanus Dakya'yı fethetti: Sarmizegetusa düştü, Decebalus öldü, Dacia eyaleti kuruldu"],
   kisa:"Dak savaşlarının anlatı kaynakları kayıp; sütun kabartması en zengin görsel tanıktır, ama savaşı seçerek ve arındırarak gösterir. Decebalus'un ölümü dev bir meşenin altında verilir.",
   metin:"Trajan'ın kendi savaş anlatısı (Dacica) kaybolduğu için sütun, Dak savaşları için başlıca görsel tanıktır. Davies, sütundaki dağ savaşı sahnesinin Dio'nun anlatımıyla uyuştuğunu, ama sütunun savaşın resmî tasvirinin kaçınılmaz biçimde eksik kaldığını yazar. Fox ise kabartmanın bir belgeden çok kurulmuş bir imge olduğunu gösterir: Dak ormanı Roma'nın düzenli yapılarına karşıt kültürel zemin olarak çizilir, ağaçlar sahneye göre ayarlanır. Fox'un aktardığına göre Ferris sütunun savaşı “arındırdığını” söyler; Trajan'ın kayıp Dacica'sının sütunun genel niyetini etkilediği yaygın bir kabuldür. Decebalus'un son sahnesi (CXLV) kralı meşe altında, ölçeği büyütülmüş biçimde gösterir. Yani sütun hem değerli tanık hem de bir propaganda metnidir; bu yüzden ayrıntıları başka kaynakla sınanarak kullanılır.",
   kesinlik:"tartismali",

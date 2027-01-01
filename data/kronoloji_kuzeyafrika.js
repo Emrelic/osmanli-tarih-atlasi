@@ -351,10 +351,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 // V. TRABLUSGARP OCAĞI (KARAMANLI HANEDANI, 1551-1911)
 // ══════════════════════════════════════════════════════════════════
 
-{ taraflar: ["osmanli", "rodos-sovalyeleri"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] devletler.js'teki mevcut kayıt Turgut Reis'i öne çıkarıyordu, TDV'nin asıl kumandanı (Sinan Paşa) ile birlikte verildi", kimlik:"m-011201","toprak":true,  t:"1551-08-15", b:"Sinan Paşa'nın donanması Trablus'u fethetti", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Trablus",
-  etiket:["askeri","toprak-kazanc","konu-askeri","konu-siyasi"],
-  d:"Kaptan-ı derya Sinan Paşa kumandasındaki Osmanlı donanması, Malta Şövalyeleri'nin elindeki Trablus'u ele geçirdi; sefere katılan Turgut Reis, fetih sonrası bölgenin ilk yerel gücü oldu. Kuzey Afrika'daki üçüncü ve en doğudaki Osmanlı ocağının kuruluşu. Kayıp, şövalyelerin Kuzey Afrika'daki yükümlülüğünü bitirdi ve Malta'yı Osmanlı'nın bir sonraki hedefi yaptı.",
-  kaynak:"TDV `trablusgarp`: \"Kaptanıderyâ Sinan Paşa kumandasındaki Osmanlı donanması şehri ele geçirdi (12 Şâban 958/15 Ağustos 1551)\" · TDV'nin asıl kumandanı (Sinan Paşa) ile birlikte verildi · TDV 'trablusgarp' md. · TDV 'turgut-reis' md. · Mallia-Milanes (ed.), Hospitaller Malta 1530-1798", ic_not_ikiz:"IKIZ-3112: kronoloji_rodos_sovalyeleri.js 1551-08-15 «Trablusgarp'ın kaybı — Şarlken'in şartının çöküşü» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-011298","toprak":false,  taraflar:["trablusgarp-ocagi"], t:"1556-01-01", b:"Turgut Reis beylerbeyi atandı", tur:"idari", onem:4, dunya:1, kapsam:"ic", yer_id:"Trablus",
   etiket:["reform","konu-idari","konu-islahat"],

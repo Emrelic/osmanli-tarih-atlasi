@@ -235,7 +235,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-gazan-han",
   "baslik": "Gazan Han kimdir?",
   "olay": [
-   "1295-06-19|Gazan Han İslâm'ı kabul etti"
+   "1295-06-19|Gāzân Han Lâr vadisinde müslüman oldu ve Mahmud adını aldı"
   ],
   "kisa": "1295-1304 arasında hüküm süren, Müslüman olan ve yönetimi Reşîdüddin ile yeniden kuran İlhanlı hükümdarı.",
   "metin": "Gazan, Argun'un oğludur; babası Abaka adına doğuyu yönetirken Mazenderan'da doğdu, sonra Emîr Nevrûz'la birlikte doğu eyaletlerine vali oldu. Argun'un 1291'de ölümünden sonra doğuda merkezle yarışan bir saray kurdu; Baydu yakalanıp öldürülünce 1295'te iktidarı aldı. İslâm'ı kabul etti. İlk yılı karışıklık ve hizip kavgasıyla geçti; rakip gördüğü şehzadeler ve emîrler ortadan kaldırıldı. Güçlü Nevrûz 1297'de gözden düşünce Gazan bağımsız bir hükümdar olarak öne çıktı. 1298'de yönetimin başına Sa'düddin Sâvecî ile Reşîdüddin'i getirdi; bu dönem Moğol İran'ının en hareketli yönetim dönemi oldu. Suriye'ye yaptığı seferler kalıcı sonuç vermedi. 1304'te öldü, yerine Olcaytu geçti.",
@@ -249,7 +249,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-gazan-han",
   "baslik": "Gazan Han nasıl hatırlandı?",
   "olay": [
-   "1295-06-19|Gazan Han İslâm'ı kabul etti"
+   "1295-06-19|Gāzân Han Lâr vadisinde müslüman oldu ve Mahmud adını aldı"
   ],
   "kisa": "Veziri Reşîdüddin'in tarihinde ideal ve kutlu hükümdar; modern araştırma bu portrenin nasıl kurulduğunu inceler.",
   "metin": "Gazan'ın hatırasını en çok veziri Reşîdüddin'in Târîh-i Mübârek-i Gâzânî'si biçimlendirdi. Eser hükümdarını iffetli, güzel konuşan, sebatlı, dürüst, cömert ve dindar gösterir; ıslahat programını da dönemin Kübrevî tasavvuf ve siyaset ahlâkındaki ideal hükümdar ölçüsüne oturtur. Ölümünde İran şehirlerinde minarelerin çul örtülerle sarıldığını, yaşlı genç herkesin yas tuttuğunu anlatır. Stefan Kamola'ya göre Reşîdüddin, hamilerinin Cengiz soyuna dayanan Moğol geleneğini de içeren bir 'kutlu hükümdarlık' modelini temsil ettiği bir İlhanlı tarihi anlatısını kalıcılaştırmıştır. Yani bu parlak portre, hükümdarın hizmetindeki bir tarihçinin eseridir.",

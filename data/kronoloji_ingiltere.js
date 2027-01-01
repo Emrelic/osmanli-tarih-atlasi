@@ -807,11 +807,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Amatör gökbilimci William Herschel, Bath'taki kendi teleskobuyla yaptığı gözlemlerde daha önce bilinmeyen bir gezegen olan Uranüs'ü keşfetti. Keşif, antik çağdan beri bilinen beş gezegen dışında bir gezegenin bulunduğu ilk örnekti ve Herschel'e kraliyet gökbilimcisi unvanını kazandırdı.",
   kaynak:"The Oxford Companion to the History of Modern Science (OUP), «planet» https://www.oxfordreference.com/display/10.1093/acref/9780195112290.001.0001/acref-9780195112290-e-0582 — «Herschel's discovery of Uranus on the night of 13 March 1781» ; el-kitabi", yer_kon:[51.381,-2.359] },
 
-{ kimlik:"m-014028","toprak":true,  t:"1783-09-03", b:"Paris Antlaşması — Amerikan bağımsızlığı tanındı", tur:"toprak-kayip",
-  onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","toprak-kayip","buyuk-britanya","konu-askeri","konu-diplomasi"],
-  yer_id:"Paris",
-  d:"Yorktown'daki askerî yenilginin ardından Britanya, Amerika Birleşik Devletleri'nin bağımsızlığını resmen tanıyan antlaşmayı imzaladı. Antlaşma, modern devletler sisteminde bağımsızlık yoluyla kurulan ilk büyük cumhuriyeti tescilleyerek uluslararası düzende kalıcı bir emsal yarattı.",
-  kaynak:"Avalon Project (Yale Law School), «The Paris Peace Treaty of 1783» https://avalon.law.yale.edu/18th_century/paris.asp — «Done at Paris, this third day of September … one thousand seven hundred and eighty-three» ; el-kitabi" },
 
 { kimlik:"m-014043","toprak":false,  t:"1785-01-01", b:"Cartwright güçlü dokuma tezgâhını patentledi", tur:"bilim",
   onem:3, dunya:2, kapsam:"ic", etiket:["teknoloji","buyuk-britanya","imar","islahat","konu-bilim","konu-imar","konu-islahat","konu-sanayi","konu-kesif"],

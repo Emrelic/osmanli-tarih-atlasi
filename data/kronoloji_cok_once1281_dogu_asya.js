@@ -440,11 +440,6 @@ window.KRONOLOJI_COK_ONCE1281_DOGU_ASYA = [
   ic_not_ham_gun:"1030 (yazıtın Saka yılından; gün kaynaktan alınmadı)", gun:"1030 (yalnız yıl biliniyor)",
   ic_not_t:"sunda-pajajaran künyesinin iskeletinde 1482 öncesi madde YOK; künyenin f:669 ile ilk maddesi arasında 800 yıl boş." },
 
-{ kimlik:"m-004433","toprak":true,  odak_yer:["Surabaya"], t:"1037-01-01", b:"Airlangga Doğu Cava'yı yeniden birleştirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Kahuripan (Doğu Cava)", taraflar:["kahuripan"],
-  d:"Pralaya'dan sonra küçük bir bölgede tahta çıkan Airlangga, 1030'larda Wurawari'yi ve öteki yerel güçleri yenerek Doğu Cava'yı yeniden tek yönetim altında topladı ve sarayını Kahuripan'a kurdu. Srivicaya'nın 1025 Çola darbesiyle zayıflaması ona deniz ticaretinde de alan açtı.",
-  kaynak:"Britannica, «Erlangga» (britannica.com/biography/Erlangga): «Military actions between 1028 and about 1035 gave him effective control of eastern Java.»", ic_not_kaynak:"② gövde tarayıcıyla AÇILDI ve okundu (KAYNAK-DOGRULA-DOGUASYA 01.10.2026, tarayıcı turu; betik 403 veriyordu). Alıntı yalnız editör paragrafından (p.topic-paragraph), Britannica YZ özet/soru-cevap kutuları HARİÇ; tarayıcıda birebir doğrulandı. ⚠️ YIL FARKI: Britannica Doğu Cava hâkimiyetini 'about 1035'e koyar, madde t:1037. t KALDI (bkz. ic_not_t). ‖ ÖNCEKİ TUR: ③ dayanak açılmadı (KAYNAK-DOGRULA-DOGUASYA 01.10.2026). Denenen: TDV cava 200 (XII-XIII. yy yalnız Srivijaya/Kediri genel) · endonezya 200 (Singasari yalnız XVI. yy İslâmlaşma bağlamında) · sumatra 200. Açılmayan eski atıf (kitap sayfası açılmadı, dayanak DEĞİL): George Coedès, The Indianized States of Southeast Asia (1968).", ic_not_t:"⚠️ İKİ OKUMA: madde 1037 diyor; Britannica «Erlangga» 'Military actions between 1028 and about 1035 gave him effective control of eastern Java.' 1037'nin dayanağı açılmamış kitap (Coedès 1968). t KALIR; hüküm kaynak açılınca. [KAYNAK-DOGRULA-DOGUASYA 01.10.2026, tarayıcı turu]",
-  ic_not_ham_gun:"1037 (yıl; gün kaynaktan alınmadı)", gun:"1037 (yalnız yıl biliniyor)" },
 
 { kimlik:"m-007460","toprak":false,  odak_yer:["Bojonegoro"], t:"1268-01-01", b:"Kertanagara Singhasari tahtına çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Singhasari (Tumapel)", taraflar:["singhasari"],

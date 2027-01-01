@@ -696,7 +696,7 @@ window.OLAY_TARAF = {
  "0043-01-01|Claudius Britannia'yı işgal etti": ["roma-imp"],
  "0046-01-01|Roma Trakya'yı eyalet yaptı: Odris hanedanı sona erdi": ["odris","roma-imp"],
  "0069-07-01|Vespasianus İskenderiye'de imparator ilan edildi: Mısır'ın tahıl kaynağı iç savaşın kaderini belirledi": ["roma-imp"],
- "0106-01-01|Petra: Nabatiye Krallığı → Roma İmparatorluğu (Prinkipat-Dominat, birleşik)": ["nabatiye","roma-imp"],
+ "0106-01-01|Roma Nabatiye Krallığı'nı ilhak etti: Petra Roma İmparatorluğu'na geçti, Arabia Petraea eyaleti kuruldu": ["nabatiye","roma-imp"],
  "0106-01-01|Trajanus Dakya'yı fethetti: Sarmizegetusa düştü, Decebalus öldü, Dacia eyaleti kuruldu": ["dakya","roma-imp"],
  "0115-01-01|Mısır'da, Kirene'de ve Kıbrıs'ta Yahudi isyanı: Trajanus iktidarında Roma bölgeyi güçlükle bastırdı": ["roma-imp"],
  "0122-01-01|Hadrianus Britannia'da kuzey sınırına Duvar yapımına başladı": ["roma-imp"],

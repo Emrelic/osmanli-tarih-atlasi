@@ -435,26 +435,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 583-04-15."
  },
- { "kimlik":"m-001960","toprak":false,  "odak_yer":["Yangzhou"], 
-  "t": "0618-04-11",
-  "b": "Yangdi Jiangdu'da Yuwen Huaji tarafından öldürüldü",
-  "tur": "hukumdar",
-  "onem": 5,
-  "dunya": 3,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Jiangdu (Yangzhou)",
-  "taraflar": [
-   "sui"
-  ],
-  "d": "Sui'nin güney başkenti Jiangdu'da muhafız komutanı Yuwen Huaji ayaklanıp \"Taishang Huang\" Yangdi'yi öldürdü ve Qin Prensi Yang Hao'yu kukla imparator yaptı. Sui'nin fiilî sonu budur.",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji» (義寧二年): «三月丙辰，右屯衛將軍宇文化及弒隋太上皇於江都宮，立秦王浩為帝，自稱大丞相» — https://zh.wikisource.org/wiki/舊唐書/卷1 | Sui shu juan 4: «二年三月，右屯衞將軍宇文化及，司馬德戡、元禮，監門直閣裴虔通 … » — https://zh.wikisource.org/wiki/隋書/卷04",
-  "gun": "義寧二年三月丙辰",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 618-04-11 (Jülyen)."
- },
  { "kimlik":"m-001869","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0589-03-21",
   "b": "Chen Hou Zhu Chang'an'a götürüldü; Chen devleti tarihe karıştı",
@@ -1011,25 +991,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Weiqiao akını 626 (Taizong'un tahta çıkışı); metin tarih vermez, yıl çıkarımı."
  },
  { "kimlik": "m-002044", "toprak": true, "odak_yer": ["Xiazhou"], "t": "0628-05-28", "b": "Liang Shidu amcaoğlu Luoren tarafından öldürüldü; Shuofang Tang'a geçti, Xiazhou kuruldu", "tur": "son", "onem": 3, "dunya": 2, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Shuofang (Xiazhou)", "taraflar": ["sui-liang-liang-shidu", "tang"], "d": "Tang Taizong'un yeni emriyle Chai Shao ve Xue Wanjun Shuofang'ı kuşattı; Liang Shidu'nun amcaoğlu Luoren onu öldürüp şehri teslim etti. Shidu'nun on iki yıllık \"Liang\"ı bitti ve bölge Xiazhou oldu.", "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 2 «Taizong shang» (貞觀二年): «夏四月己卯 … 丙申，契丹內屬。初詔天下州縣並置義倉。夏州賊帥梁師都為其從父弟洛仁所殺，以城降» — https://zh.wikisource.org/wiki/舊唐書/卷2 | Jiu Tang shu juan 56: «其從父弟洛仁斬師都，詣紹降 … 師都自起至滅，凡十二歲。以其地為夏州» — https://zh.wikisource.org/wiki/舊唐書/卷56 · Jiu Tang shu juan 2 ve 56 — okundu", "gun": "貞觀二年四月 (丙申'den sonra)", "kesinlik": "ay", "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙申 → 628-05-28; olay satırı 丙申'den sonra ve 5. aydan önce; 628-05-28 alt sınır olarak kullanıldı (hassasiyet ay).", "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Liang Shidu amcaoğlu Luoren tarafından öldürüldü; Shuofang Tang'a geçti» (m-020517, devletler.js, 0628-05-28)" },
- { "kimlik":"m-001959","toprak":true,  "odak_yer":["Jingzhou (Jiangling)"], 
-  "t": "0618-01-01",
-  "b": "Xiao Xian başkentini Jiangling'e taşıyıp imparatorluk ilan etti",
-  "tur": "hukumdar",
-  "onem": 3,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Jiangling",
-  "taraflar": [
-   "sui-liang-xiao-xian"
-  ],
-  "d": "Xiao Xian, Yiqing 2. yılında (618) kendini imparator ilan edip Liang geleneğine uyan memur düzeni kurdu ve başkenti Jiangling'e taşıyıp ata mabetlerini onarttı. Yangtze ortası ve güneyi onun denetimine geçti.",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 56 «Xiao Xian»: «義寧二年，僭稱皇帝，署置百官，一准梁故事 … 武德元年，遷都江陵，修復園廟» — https://zh.wikisource.org/wiki/舊唐書/卷56",
-  "gun": "義寧二年/武德元年 = 618 (ay/gün yok)",
-  "kesinlik": "yil"
- },
  { "kimlik":"m-001964","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0618-06-18",
   "b": "Li Yuan Taiji Salonu'nda imparator ilan edildi: Tang kuruldu",
@@ -1970,28 +1931,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianxian 1 1. ay 己巳 = 926-02-26 (Gregoryen 926-03-03). Astronomik tabloda 1. ay \"artık ay\" görünür; Liao shi’nin 丁亥朔 çapası kullanıldı."
  },
- { "kimlik":"m-003532","toprak":true,  "odak_yer":["Datong"], 
-  "t": "0926-04-04",
-  "b": "Liao Balhae’yi Dongdan adıyla vasal krallığa çevirdi",
-  "tur": "kurulus",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Sanggyeong (Longquanfu)",
-  "taraflar": [
-   "dongdan",
-   "balhae",
-   "liao-hanedani"
-  ],
-  "d": "Abaoji Balhae devletinin adını Dongdan (Doğu Dan) yaptı, Hulhan kentine Tianfu adını verdi ve veliaht Yelü Bei’yi \"İnsan Kral\" (Renhuang Wang) olarak başına geçirdi.",
-  "kaynak": "Liao shi, juan 2 (okundu): «丙午，改渤海國為東丹，忽汗城為天福。冊皇太子倍為人皇王以主之。»",
-  "gun": "926 (Tianxian 1), 1./2. ay, ganzhi 丙午 (Jülyen 926-04-04)",
-  "kesinlik": "gun",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 丙午 = 926-04-04 (Gregoryen 926-04-09); DEVLET_LISTESI de 4 Nisan 926 verir (bağımsız çevrim). Balhae’nin 辛未 teslimi ile 丙午 arası 35 gün Liao askerî işgalidir (BEYANLI: liao-hanedani)."
- },
  { "kimlik":"m-003534","toprak":false,  "odak_yer":["Luoyang"], 
   "t": "0926-05-15",
   "b": "Wang Yan ve ailesi Luoyang yolunda Qinchuan’da öldürüldü",
@@ -2918,27 +2857,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Mevcut 0527-01-01 «Iwai isyanı» maddesi (yıl hassasiyeti) isyanın başlangıcıdır; bu madde sonuç gününü ekler. Nihon Shoki Yamato sarayının sonradan derlenmiş (720) resmî kroniğidir; Iwai olayının Nihon Shoki dışında çağdaş yazılı kaynağı yoktur.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (甲子) ile ay başı (ortalama yeniay hesabı: 528-11-27, ±1) kesiştirilerek Jülyen 528-12-07 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
- },
- { "kimlik":"m-001699","toprak":false,  "odak_yer":["Hakata"], 
-  "t": "0536-06-05",
-  "b": "Senka: Chikushi'de Nanotsu (Hakata) limanına devlet ambarı yapılması emri",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Nanotsu (Hakata)",
-  "taraflar": [
-   "yamato"
-  ],
-  "d": "İmparator Senka, Chikushi'nin dış dünyaya açılan kapı olduğunu belirtip çeşitli eyaletlerin ambar tahılını taşıtarak «Nanotsu'nun ağzında» devlet ambarı (miyake) yaptırmayı buyurdu. Hakata Körfezi'ndeki bu liman Yamato'nun Kyūshū ve Kore kapısı oldu.",
-  "kaynak": "Nihon Shoki j.18, Senka 1 (536) (zh.wikisource.org/wiki/日本書紀/卷第十八, okundu): 「夏五月辛丑朔。詔曰。…夫筑紫國者遐迩之所朝届。去來之所關門。…修造官家那津之口。」 …「是年也太歳丙辰。」",
-  "gun": "Senka 1/5/1 (辛丑朔)",
-  "kesinlik": "gun",
-  "ic_not": "Nanotsu = Hakata limanı özdeşleştirmesi tarihçilikte yaygındır ama bu oturumda ayrı akademik kaynakla açılmadı (atıf). Senka yılı «太歳丙辰» ibaresiyle 536 olarak kaynağın kendisinden doğrulandı.",
-  "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛丑 (ay başı)) ile ay başı (ortalama yeniay hesabı: 536-06-05, ±1) kesiştirilerek Jülyen 536-06-05 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
  { "kimlik":"m-001899","toprak":false,  "odak_yer":["Asuka"], 
   "t": "0604-05-06",
@@ -4151,29 +4069,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "Bunji 1. yıl 11. ay (büyük) 12. gün (辛卯)",
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 辛卯 -> Jülyen 1185-12-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1185-12-12"
- },
- { "kimlik":"m-006129","toprak":false,  "odak_yer":["Kamakura"], 
-  "t": "1185-12-22",
-  "b": "Saray, Kamakura'nın ülke çapında shugo ve jitō atama talebini kabul etti",
-  "tur": "siyaset",
-  "onem": 5,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Kyoto",
-  "taraflar": [
-   "kamakura",
-   "heian-japonya"
-  ],
-  "d": "İmparatorluk sarayı (Kyoto), Tokimasa'nın istediği shugo-jitō ve asker pirinci düzenini onayladı; Kamakura bakufusu böylece bütün ülkede askerî-mali yetki kazandı (KOJA_REF.json: kurumsal başlangıç).",
-  "kaynak": "Azuma Kagami j.5 — zh.wikisource.org/wiki/吾妻鏡/卷005 (okundu): «文治元年(1185)十一月大廿九日戊申。北條殿所被申之諸國守護地頭兵粮米事。早任申請可有御沙汰之由被仰下之間。師中納言被傳勅於北條殿云々。»",
-  "gun": "Bunji 1. yıl 11. ay 29. gün (戊申)",
-  "kesinlik": "gun",
-  "ic_not": "Saray (Heian) egemenliği Kyoto'da sürer; Kamakura-Heian çift iktidar yapısı beyan edilmiştir. Bu madde sinir_dogu_koja2 dosyasındaki 4 yerleşim kırılmasının (Kamakura, Kyoto, Nara, Hakata) ortak dayanağıdır.",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 戊申 -> Jülyen 1185-12-22 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1185-12-29"
  },
  { "kimlik":"m-001598","toprak":false,  "odak_yer":["Ceccu"], 
   "t": "0498-01-01",

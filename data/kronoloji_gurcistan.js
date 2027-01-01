@@ -260,11 +260,6 @@ window.KRONOLOJI_GURCISTAN = [
   d:"Rus İmparatorluğu, ilhaktan on yıl sonra bin yılı aşkın süredir bağımsız olan Gürcü Ortodoks Kilisesi'nin otosefalisini kaldırıp Rus Ortodoks Kilisesi'ne bağladı; Gürcü kimliğinin dinî boyutunun da doğrudan Rus idaresine tâbi kılındığı bir dönüm noktasıdır.",
   kaynak:"ESBE (Brockhaus-Efron) «Грузинский экзархат», https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%93%D1%80%D1%83%D0%B7%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9_%D1%8D%D0%BA%D0%B7%D0%B0%D1%80%D1%85%D0%B0%D1%82 (19.12.2026 okundu). Kaynağın verdiği: 1811 (katolikos Antoni II görevden alındı, katolikos unvanı kaldırıldı; 1783'ten beri kilise Sinod'a bağlıydı) [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-015065","toprak":true,  t:"1829-09-14", b:"Edirne Antlaşması — Ahıska ve Ahılkelek Rusya'ya terkedildi", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"Ahıska",
-  d:"1578 Çıldır zaferinden beri Osmanlı idaresinde olan ve Çıldır Eyaleti'nin merkezliğini yapan Ahıska, 1828-1829 savaşının sonunda imzalanan Edirne Antlaşması'yla Ahılkelek'le birlikte Rusya'ya terkedildi; eyalet beş kazaya küçülüp sonunda Erzurum'a bağlı bir sancak hâline geldi. Şehrin elden çıkışı Osmanlı Gürcüleri arasında derin bir üzüntü yarattı ve pek çok ağıda konu oldu.",
-  kaynak:"ahiska (TDV) + cildir-eyaleti (TDV — 'Ahıska ve Ahılkelek Rusya'ya terkedildi... eyalet beş kazaya düştü')", ic_not_kaynak:"bkz. data/olaylar_ek7.js" },
 
 // === G) BAĞIMSIZLIK VE SOVYET İŞGALİ (1918-1921) ==============================
 { kimlik:"m-017315","toprak":true,  t:"1918-05-26", b:"Gürcistan Demokratik Cumhuriyeti'nin bağımsızlığını ilan etmesi", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",

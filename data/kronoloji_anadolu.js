@@ -225,11 +225,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Süleyman Bey'in kendi akrabaları tarafından suikaste kurban gitmesinin ardından Alâeddin Bey iktidarı ele geçirdi; Alâeddin Bey'in 37 yıl sürecek uzun hükümdarlığı böyle başladı.",
   kaynak:"karamanogullari", odak_kimlik:["karaman"], kapsam_genis:true },
 
-{ taraflar: ["karaman"], kimlik:"m-008626","toprak":true,  t:"1366-01-01", b:"Alâeddin Bey, Konya'yı kalıcı olarak ele geçirip başkent yaptı", tur:"toprak-kazanc",
-  onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","idari","konu-askeri","konu-idari"],
-  yer_id:"Konya",
-  d:"Alâeddin Bey, önceki dönemlerde el değiştirmeyi sürdüren Konya'yı 1366-67'de kalıcı olarak ele geçirdi ve şehri beyliğin başkenti yaptı; Karamanoğulları'nın Selçuklu mirasının en meşru vârisi olma iddiası bu şehirle somutlaştı.",
-  kaynak:"karamanogullari" },
 
 { kimlik:"m-008715","toprak":true,  taraflar:["karaman"], t:"1375-01-01", b:"Ermeni Krallığı'nın Memlüklere düşmesiyle Çukurova'ya doğru genişledi", tur:"toprak-kazanc",
   onem:3, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","konu-askeri"],
@@ -426,11 +421,6 @@ window.KRONOLOJI_ANADOLU = [
 
 
 
-{ kimlik:"m-005010","toprak":false,  ayni:"m-005024", sonra:["m-005015"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan»", taraflar:["selcuklu"], t:"1093-01-01", ic_not:"Post-it #227: 1092-01-01 Melikşah'ın ölümünden (19.11.1092) önceye düşüyordu; metin '1092 sonu - 1093 başı' diyor, m-005024 ile aynı yıl alındı.", b:"I. Kılıcarslan'ın İznik'e dönüp tahta çıkışı", tur:"hukumdar",
-  onem:3, dunya:2, kapsam:"ic", etiket:["Kılıcarslan", "tahta çıkış", "konu-hanedan"],
-  yer_id:"İznik",
-  d:"Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan, Yâvegiyye Türkmenleri'nden kalabalık bir topluluğu yanına alarak İznik'e döndü ve 1092 sonu - 1093 başında şehri Ebü'l-Kāsım'ın kardeşi Ebü'l-Gāzî'den teslim aldı.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-005058","toprak":false,  taraflar:["selcuklu"], t:"1096-10-21", b:"Halk Haçlı Seferi'nin (Pierre l'Ermite) imhası", tur:"savas",
   onem:3, dunya:3, kapsam:"dis", etiket:["Haçlı Seferi", "Pierre l'Ermite", "konu-askeri"],
@@ -466,11 +456,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Büyük Selçuklu Sultanı Muhammed Tapar, Anadolu'daki otorite boşluğu üzerine I. Kılıcarslan'ın büyük oğlu Melikşah'ı (Şâhinşah) Konya'ya gönderdi; Melikşah 503 (1110) yılında tahta oturdu.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-005297","toprak":false,  taraflar:["selcuklu"], t:"1116-01-01", b:"I. Mesud'un kardeşinden tahtı alması", tur:"hukumdar",
-  onem:3, dunya:2, kapsam:"ic", etiket:["Mesud", "taht kavgası", "Danişmendliler", "konu-hanedan"],
-  yer_id:"Konya",
-  d:"Kayınpederi Danişmendli Emîr Gazi'nin desteğiyle Mesud, hükümdarlığı ağabeyi Melikşah'ın elinden aldı (510/1116); Melikşah'ın gözlerine mil çekildi ve ertesi yıl öldürüldü.",
-  kaynak:"mesud-i" },
+{ kimlik:"m-005297", toprak:false, taraflar:["selcuklu", "danismendli"], t:"1116-01-01", b:"I. Mesud'un kardeşinden tahtı alması", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic", etiket:["Mesud", "taht kavgası", "Danişmendliler", "konu-hanedan", "hanedan", "konu-siyasi"], yer_id:"Konya", d:"Kayınpederi Danişmendli Emîr Gazi'nin desteğiyle Mesud, hükümdarlığı ağabeyi Melikşah'ın elinden aldı (510/1116); Melikşah'ın gözlerine mil çekildi ve ertesi yıl öldürüldü. Mesud, I. Kılıcarslan'ın oğluydu; bu destek Danişmendlileri yeniden önemli bir siyasî güç hâline getirdi.", kaynak:"mesud-i · TDV: selcuklular (SELÇUKLULAR); TDV: danismendliler", gun:"510 / 1116 (yalnız yıl biliniyor)", kisiler:"I. Mesud, Melikşah (Şâhinşah), Emîr Gazi", ic_not_alinti:"Kardeşi Mesud, dirayetli bir hükümdar olan kayınpederi Dânişmendli Emîr Gazi’nin yardımıyla hükümdarlığı Melikşah’ın elinden aldı (510/1116).", ic_not_ikiz:"İKİZ7-0101: aynı olayı anlatan maddeler birleştirildi. «I. Mesud, kayınpederi Dânişmendli Emîr Gazi'nin desteğiyle Selçuklu tahtını aldı» (m-005294, kronoloji_cok_once1281_anadolu.js, 1116-01-01 · 510/1116 (TDV yıl verir)) metni: «Kılıcarslan'ın oğlu Mesud, ağabeyi Melikşah'ı Dânişmendli Emîr Gazi'nin yardımıyla tahttan indirdi. Bu sayede Dânişmendliler yeniden önemli bir siyasî güç hâline geldi.» notu: Melikşah'ın tahta çıkışı 503/1110 ayrı madde açılmadı (15 madde tavanı)." },
 
 { kimlik:"m-005501","toprak":true,  taraflar:["selcuklu"], t:"1134-01-01", b:"Emîr Gazi'nin ölümü, Ankara ve Kastamonu'nun ilhakı", tur:"toprak-kazanc",
   onem:2, dunya:1, kapsam:"ic", etiket:["Danişmendliler", "Ankara", "Kastamonu", "konu-askeri", "konu-kisiler"],

@@ -495,7 +495,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "kimdir-vespasianus",
   "baslik": "Vespasianus kimdir?",
   "olay": [
-   "0069-07-01|Vespasianus İskenderiye ve Yahudiye'de ordular tarafından imparator ilan edildi"
+   "0069-07-01|Vespasianus İskenderiye'de imparator ilan edildi: Mısır'ın tahıl kaynağı iç savaşın kaderini belirledi"
   ],
   "kisa": "Vespasianus, 69 iç savaşından imparator olarak çıkan ve Flavius hanedanını kuran komutandır.",
   "metin": "17 Kasım 9'da Sabina'da Reate yakınında mütevazı bir ailede doğdu. Claudius döneminde Britannia'da başarılar kazandı, Africa'da valilik yaptı. Nero onu Yahudi isyanını bastırmakla görevlendirdi. 1 Temmuz 69'da Mısır'da orduları ona bağlılık yemini etti; Senato 22 Aralık'ta tanıdı. Hazineyi düzene soktu, Tito ve Domitianus'u vâris yaptı, censorluk üstlendi. Sınırları tahkim etti, Barış Tapınağı'nı ve Flavius amfitiyatrosunu (Colosseum) yaptırmaya girişti. 24 Haziran 79'da Cutilia'da öldü; son ana kadar devlet işleriyle uğraştı.",
@@ -509,7 +509,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "hatirlandi-vespasianus",
   "baslik": "Vespasianus nasıl hatırlandı?",
   "olay": [
-   "0069-07-01|Vespasianus İskenderiye ve Yahudiye'de ordular tarafından imparator ilan edildi"
+   "0069-07-01|Vespasianus İskenderiye'de imparator ilan edildi: Mısır'ın tahıl kaynağı iç savaşın kaderini belirledi"
   ],
   "kisa": "Mali önlemleri yüzünden cimrilikle anıldı; modern madde ise onu barış ve düzeni geri getiren imparator sayar.",
   "metin": "Bersanetti'ye göre Vespasianus'un mali önlemleri ona eleştiri, taşlama ve açgözlülük-cimrilik ünü getirdi; yazar ise sonuçların amaca ulaştığını, kendisi için tutumlu olan imparatorun devlet çıkarı söz konusu olunca cömert davrandığını savunur. Aynı madde onu Roma'nın barışı, düzeni ve güveni borçlu olduğu büyük imparator diye över; Helvidius Priscus gibi karşıtlarını ve Kinik filozofları geçmişe saplanmış sayar. Son anda \"bir imparator ayakta ölmeli\" diyerek doğrulmaya çalıştığı aktarılır.",
