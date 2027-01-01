@@ -635,10 +635,6 @@ window.KRONOLOJI_ALMANYA = [
 // VIII. DÜNYA SAVAŞI VE ÇÖKÜŞ (1914-1923)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-016958","toprak":false,  t:"1914-08-02", devlet:"almanya", b:"Osmanlı-Alman gizli ittifak antlaşması", tur:"ittifak", onem:5, dunya:4, kapsam:"dis", 
-  etiket:["ittifak","diplomasi","alman-imparatorlugu","konu-diplomasi"],
-  d:"Sırbistan'a savaş ilanından beş gün sonra, Osmanlı Devleti ile Almanya arasında savunma amaçlı gizli bir ittifak antlaşması imzalandı. Antlaşma, Osmanlı'nın üç ay sonra Almanya'nın yanında savaşa girmesinin hukukî temelini oluşturdu.",
-  kaynak:"TDV `almanya`: \"2 Ağustos 1914’te iki devlet arasında imzalanan gizli bir antlaşma ile Osmanlı Devleti savaşa girdi.\" — okundu", ic_not_kaynak:"devletler.js `almanya` künyesindeki 1914-08-02 tarihiyle BİREBİR örtüşüyor", yer_id:"İstanbul" },
 
 { kimlik:"m-016966","toprak":true,  odak_yer:["Liège","Brüksel","Aachen"], t:"1914-08-04", devlet:"almanya", b:"Almanya'nın Belçika'yı işgali ve İngiltere'nin savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["askeri","siyaset","alman-imparatorlugu","konu-askeri","konu-siyasi"],
@@ -650,10 +646,6 @@ window.KRONOLOJI_ALMANYA = [
   d:"Hindenburg ve Ludendorff komutasındaki Alman 8. Ordusu, Doğu Prusya'ya giren Rus 2. Ordusu'nu Tannenberg'de neredeyse tamamen imha etti. Zafer, savaşın en büyük Alman askerî başarılarından biri olarak Hindenburg'u ulusal kahraman ilan etti ve 1925'te onu cumhurbaşkanlığına taşıyacak itibarın temelini attı.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/tannenberg_(Enciclopedia-Italiana)/) — okunan: 26-30 Ağustos 1914", yer_kon:[53.4917,20.1889] },
 
-{ kimlik:"m-017108","toprak":false,  t:"1916-02-21", devlet:"almanya", b:"Verdun Muharebesi'nin başlaması", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["askeri","alman-imparatorlugu","konu-askeri"],
-  d:"Alman Genelkurmay Başkanı Falkenhayn'ın Fransız ordusunu \"kansız bırakma\" stratejisiyle başlattığı Verdun taarruzu, on ay süren ve yaklaşık 700.000 kayıpla sonuçlanan Batı Cephesi'nin en kanlı muharebesine dönüştü. Muharebe hiçbir tarafa kesin üstünlük sağlamadan Alman güç kaybının simgesi hâline geldi.",
-  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/verdun_(Enciclopedia-Italiana)/) — okunan: 21 Şubat 1916 (bombardıman başlangıcı)", yer_kon:[49.1585,5.3822] },
 
 { kimlik:"m-017132","toprak":false,  t:"1916-05-31", devlet:"almanya", b:"Skagerrak (Jutland) Deniz Muharebesi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Kiel",
   etiket:["askeri","alman-imparatorlugu","konu-askeri"],
@@ -670,10 +662,6 @@ window.KRONOLOJI_ALMANYA = [
   d:"Almanya'nın sınırsız denizaltı savaşını yeniden başlatması ve Zimmermann Telgrafı'nın ifşasının ardından ABD Kongresi, Almanya'ya savaş ilan etti. Amerikan askerî ve ekonomik gücünün savaşa girişi, Almanya'nın nihai yenilgisinde belirleyici etkenlerden biri oldu.",
   kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/guerra-mondiale_(Enciclopedia-Italiana)/) 'Guerra mondiale' maddesi — okunan: 6 Nisan 1917", yer_kon:[38.9072,-77.0369] },
 
-{ kimlik:"m-017289","toprak":false,  odak_yer:["Arras","Amiens"], t:"1918-03-21", devlet:"almanya", b:"Alman Bahar Taarruzu'nun (Kaiserschlacht) başlaması", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","alman-imparatorlugu","konu-askeri"],
-  d:"Rusya'nın savaştan çekilmesiyle Doğu Cephesi'nden serbest kalan tümenleri Batı'ya kaydıran Ludendorff, Amerikan takviyeleri tam güce ulaşmadan kesin zafer aramak için büyük bir taarruz başlattı. İlk haftalarda önemli topraklar kazanılsa da taarruz Temmuz'da tükendi ve Müttefiklerin karşı saldırısına zemin hazırladı.",
-  kaynak:"Treccani, Enciclopedia Italiana (treccani.it/enciclopedia/guerra-mondiale_(Enciclopedia-Italiana)/) 'Guerra mondiale' maddesi — okunan: 21 Mart 1918", kapsam_genis:true },
 
 { kimlik:"m-017375","toprak":true,  t:"1918-11-09", devlet:"almanya", b:"II. Wilhelm'in tahttan çekilmesi ve Cumhuriyet ilanı", tur:"son", onem:5, dunya:5, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","son","alman-imparatorlugu","konu-siyasi"],

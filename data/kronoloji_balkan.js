@@ -523,10 +523,6 @@ window.KRONOLOJI_BALKAN = [
   kaynak:"TDV `bosna-hersek`: '...I. Tvrtko... ayrı bir krallık...' · gün akademik kaynaklarda tartışmalı (Ekim 1377 civarı öne sürülüyor ama kesin gün birincil doğrulanamadı). · Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: bosna-i-hercegovina, https://www.enciklopedija.hr/clanak/bosna-i-hercegovina (19.12.2026 okundu). Kaynağın verdiği: 1377 sonbaharı (Tvrtko kraliyet tacını aldı) [yalnız yıl teyitli; gün teyitsiz]", ic_not_ikiz:"IKIZ-3112: devletler.js 1377-01-01 «Tvrtko I tarafından krallık ilan edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 
-{ kimlik:"m-008890","toprak":false,  odak_yer:["Yayça"], taraflar:["bosna-kralligi"], t:"1388-08-27", b:"Bileća Meydan Savaşı — Osmanlı akınının ilk büyük yenilgisi", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
-  d:"Osmanlı akıncı kuvvetleri Hersek bölgesine düzenlediği bir seferde, Vlatko Vuković komutasındaki Bosna kuvvetleri tarafından Bileća'da ağır bir yenilgiye uğratıldı — Osmanlı'nın Balkanlar'da aldığı ilk büyük meydan yenilgilerinden biri.",
-  kaynak:"Hasan Yılmazyaşar – Gültekin Teoman, «Karacahisar Kalesi'nde Bulunan Bir Sikkenin İzinde: Ramazan 790 Tarihli I. Murad Sikkeleri», Belleten 87/309 (2023), s. 489-525, https://belleten.gov.tr/tam-metin/3733/tur — Ragusa Kroniği'ne dayanarak Bileća bozgunu 27 Ağustos 1388 (tam metin okundu 30.12.2026). Atlas verisi dayanak değildir." },
 
 { kimlik:"m-008901", ic_not_umit_3012:"30.12.2026: gün teyidi YAPILAMADI — Serbian Orthodox Fundamentals (CEU Press 2003) için yalnız arama parçası görüldü, tam metin erişime kapalı; teyit sayılmaz.","toprak":false,  odak_yer:["Yayça"], taraflar:["bosna-kralligi"], t:"1389-06-15", b:"I. Kosova Savaşı'na katılım — Balkan ittifakının çöküşü", tur:"savas",
   onem:3, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
@@ -633,10 +629,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Mora'daki Rum isyancıların müslüman ahaliye yönelik katliamlarına misilleme olarak Osmanlı kuvvetleri Sakız adasındaki Rum nüfusa yönelik büyük bir katliam gerçekleştirdi; on binlerce kişi öldürüldü, on binlercesi köle olarak satıldı.",
   kaynak:"TDV `yunanistan`: 'Mora'daki isyancıların müslümanları katletmesine misilleme olarak Osmanlı kuvvetlerinin Sakız adasında Rumlar'a karşı yaptığı katliam Avrupa'da büyük yankı uyandırdı.' Gün TDV'de yok; dayanak: standart akademik kaynak (başlangıç ~2 Nisan 1822, kesin gün kaynaklar arası değişir)." },
 
-{ kimlik:"m-014959", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] data/savaslar.js:255 ('Tripoliçe'nin geri alınışı', 1825-06-22, galip: misir-kavalali) — zaten doğrulanmış kayıt; TDV `navarin`de de bağlam teyit edildi.","toprak":true,  odak_yer:["Mora (Tripoliçe)"], taraflar:["yunanistan"], t:"1825-06-22", b:"Tripoliçe'nin Mısır kuvvetlerince geri alınması", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
-  d:"İbrâhim Paşa kumandasındaki Mısır ordusu, 1821'de isyancıların ele geçirdiği Mora'nın eski eyalet merkezi Tripoliçe'yi geri aldı; Mısır seferinin isyanı bastırmadaki en önemli askerî kazanımlarından biriydi.",
-  kaynak:"zaten doğrulanmış kayıt; TDV `navarin`de de bağlam teyit edildi." },
 
 { kimlik:"m-014986","toprak":true,  odak_yer:["Missolonghi"], ic_not_odak:"ODAK-3112: Missolonghi düştü", taraflar:["yunanistan"], t:"1826-04-22", b:"Missolonghi'nin düşüşü", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","kayip","konu-askeri"], yer_id:"",
@@ -822,10 +814,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Mustafa Kemal Paşa önderliğindeki Türk ordusunun Afyon-Dumlupınar hattında başlattığı taarruz, üç haftada Yunan cephesini tamamen çökertti. Yunanistan için savaşın kaderini belirleyen dönüm noktasıydı.",
   kaynak:"Güzin Çaykıran, 'Büyük Taarruz’un Kalpgâhı: 4’üncü Kolordu (26-30 Ağustos 1922)', Askerî Tarih Araştırmaları Dergisi 34 (2022), s.257-285, https://dergipark.org.tr/en/download/article-file/2535329 (19.12.2026 okundu). Kaynağın verdiği: 26 Ağustos 1922", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-48) BULUNDU, tek kaynak, çift teyit YOK: 26 Ağustos 1922; \"26 Ağustos 1922 sabahı ... emir verdi\"; Atatürk Ansiklopedisi, https://ataturkansiklopedisi.gov.tr/detay/4929/Büyük-Taarruz" },
 
-{ kimlik:"m-017711", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] data/olaylar.js:183 ile aynı olay — Türk perspektifinden zaten doğrulanmış tarih, Yunanistan perspektifine uyarlandı. TDV `yunanistan`: '...yüz binlerce Rum... Yunanistan'a kaçmak zorunda kaldı... Bu \"felâket\"le megali idea politikası fiilen sona erdi.'","toprak":true,  taraflar:["yunanistan"], t:"1922-09-09", b:"İzmir'in Türk ordusunca geri alınması — 'Küçükasya Felâketi'", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"], yer_id:"İzmir",
-  d:"Yunan ordusunun Anadolu'dan tamamen çekilmesiyle Türk ordusu İzmir'e girdi. Yunan tarih yazımında 'Mikrasiatiki katastrofi' (Küçükasya felâketi) diye anılan bu yenilgi, 'Megali İdea' siyasetini fiilen sona erdirdi ve Anadolu'daki yüz binlerce Rum'un Yunanistan'a kaçışını başlattı.",
-  kaynak:"Türk perspektifinden zaten doğrulanmış tarih, Yunanistan perspektifine uyarlandı. TDV `yunanistan`: '...yüz binlerce Rum... Yunanistan'a kaçmak zorunda kaldı... Bu \"felâket\"le megali idea politikası fiilen sona erdi.'" },
 
 { kimlik:"m-017713","toprak":false,  taraflar:["yunanistan"], t:"1922-09-27", b:"Kral Konstantin'in ikinci kez tahttan çekilmesi", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","darbe","darbe-askeri","konu-siyasi","konu-darbe"], yer_id:"Atina",

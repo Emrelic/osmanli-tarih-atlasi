@@ -170,12 +170,6 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   taraflar:["goryeo","ming-hanedani"], etiket:["konu-siyasi","konu-askeri"] },
 
 // ── KAMAKURA ŞOGUNLUĞU ─────────────────────────────────────────────
-{ kimlik:"m-006688","toprak":false,  onem:4, dunya:1, bolge_onem:2, puan_s:"v2", t:"1221-01-01", k:"askeri",tur:"askeri", b:"Jōkyū Savaşı — emekli imparator Go-Toba'nın şogunluğa karşı ayaklanması bastırıldı",
-  gun:"1221 (yıl; yaz, Japon ay takvimi)", yer:"Kyoto", yer_id:"Kyoto", kisiler:"Go-Toba, Hōjō Yoshitoki",
-  d:"Emekli İmparator Go-Toba, Kamakura'nın naibi Hōjō Yoshitoki'yi devirmek için 1221'de orduyu çağırdı; şogunluk birlikleri haftalar içinde Kyoto'yu aldı, imparatoru ve iki oğlunu sürgüne gönderdi. Bu zaferle Kamakura, sarayın mallarını ve veraset kararlarını denetleyerek iktidarını pekiştirdi.",
-  kaynak:"John Whitney Hall & Jeffrey P. Mass (eds.), Medieval Japan: Essays in Institutional History (Yale UP, 1974) · Thomas D. Conlan, In Little Need of Divine Intervention (Cornell East Asia Series, 2001). Sayfa verilmedi.",
-  taraflar:["kamakura"], etiket:["konu-askeri","konu-siyasi"],
-  ic_not_t:"Yıl kaynaklı; gün ay takvimidir, çevrim uydurulmadı." },
 
 { kimlik:"m-007549","toprak":true,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2", t:"1274-01-01", k:"askeri",tur:"askeri", b:"Birinci Moğol (Bun'ei) seferi — Hakata Körfezi'ne çıkarma",
   gun:"1274 (yıl; sonbahar, Japon ay takvimi)", yer:"Hakata", yer_id:"Hakata (Fukuoka)",

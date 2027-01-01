@@ -2757,28 +2757,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Song shi 491 kuruluş yılı vermez; ms1 künyesindeki f=0938 bu sayfada doğrulanmadı — 970 ilk tarihli tanıktır."
  },
- { "kimlik":"m-003942","toprak":true,  "odak_yer":["Kaifeng"], 
-  "t": "0978-06-09",
-  "b": "Wuyue kralı Qian Chu Zhejiang vilayetlerini Song'a bıraktı",
-  "tur": "birlesme",
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Hangzhou",
-  "taraflar": [
-   "song",
-   "wuyue"
-  ],
-  "d": "Qian Chu 13 vilayet, 1 askeri bölge, 86 ilçe, 550.680 hane ve 115.036 askerden oluşan Wuyue topraklarını Song'a teslim etti; Hangzhou (Wuyue başkenti) Song'a geçti.",
-  "kaynak": "Tuotuo vd., Song shi, juan 4 «Taizong ben ji 1» (zh.wikisource.org/wiki/宋史/卷004, okundu): 「夏四月乙卯朔……五月乙酉，赦漳、泉，仍給復一年。錢俶獻其兩浙諸州，凡得州十三、軍一、縣八十六、戶五十五萬六百八十、兵一十一萬五千三十六。」",
-  "gun": "Taiping Xingguo 3. yıl 5. ay 乙酉 günü",
-  "kesinlik": "gun",
-  "ic_not": "Güney Song'un 1127'de Hangzhou'yu başkent yapması ayrı bir olay.",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙酉 → Jülyen 0978-06-09 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0978-06-14; 1582 öncesi gün Jülyen kalır"
- },
  { "kimlik":"m-003955","toprak":true,  "odak_yer":["Taiyuan"], 
   "t": "0979-06-15",
   "b": "Song, Taiyuan şehrini yaktı ve halkı Yuci'deki yeni Bingzhou'ya taşıdı",
@@ -2943,28 +2921,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "Zhenghe 7. yıl 2. ay (1117); ay bilinir, gün yok",
   "kesinlik": "yil",
   "ic_not": "Çin ay-güneş takvimi: 2. ayın Jülyen karşılığı ay başı bilinmediği için YYYY-01-01 + beyan (yıl hassasiyeti)."
- },
- { "kimlik":"m-005417","toprak":true,  "odak_yer":["Kaifeng"], 
-  "t": "1127-04-20",
-  "b": "Jin, Zhang Bangchang'ı Kaifeng'de «Da Chu» imparatoru ilan etti",
-  "tur": "kurulus",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Kaifeng",
-  "taraflar": [
-   "da-chu-zhang-bangchang",
-   "jin-hanedani"
-  ],
-  "d": "Jin ordusu Kaifeng'i kuşatıp Song imparatorlarını esir aldıktan sonra Song vezirlerinden Zhang Bangchang'a mühür ve ferman verip «Chu» adlı bir kukla devletin imparatoru yaptı; başkent olarak Jinling düşünülüyordu.",
-  "kaynak": "Tuotuo vd., Song shi, juan 475 «Pan chen 1: Zhang Bangchang» (zh.wikisource.org/wiki/宋史/卷475, okundu): 「金人奉冊寶至，邦昌北向拜舞受冊，即偽位，僭號大楚，擬都金陵。」; 「邦昌尋遣謝克家獻大宋受命寶，復降手書請元祐皇后垂簾聽政，以俟復辟。」; 「異姓建邦四十餘日」(Li Gang) · Tuotuo vd., Song shi, juan 23 «Qinzong ben ji», Jingkang 2 (zh.wikisource.org/wiki/宋史/卷023, okundu): 「三月辛卯朔，帝在青城。丁酉，金人立張邦昌為楚帝。」 · Tuotuo vd., Song shi, juan 24 «Gaozong ben ji 1» (zh.wikisource.org/wiki/宋史/卷024, okundu): 「三月丁酉，金人立張邦昌為帝，稱大楚。」; 「夏四月，……癸亥，邦昌尊元祐皇后為宋太后」; 「五月庚寅朔，帝登壇受命，……即位於府治。改元建炎。」",
-  "gun": "Jingkang 2. yıl 3. ay 丁酉 günü",
-  "kesinlik": "gun",
-  "ic_not": "MS1 künyesindeki f=1127-03-01 «ay» düzeyinde ve lunar 3. ayı Jülyen mart sanıyor; ganzhi→Jülyen hesabında 3. ay başı (辛卯朔) 1127-04-14, 丁酉 = 1127-04-20. Ay hizası, Gaozong'un 庚寅 = 1127-06-12 günüyle sınandı.",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 1127-04-20 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1127-04-27; 1582 öncesi gün Jülyen kalır"
  },
  { "kimlik":"m-005420","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "1127-05-16",
@@ -3363,27 +3319,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "KOJA_RAPOR2 madde 4: Nagaoka (784-794) ayrı polity/dönem mi sorusu Emre kararıdır; bu madde yalnız taşınma gününü verir. Nagaoka-kyō atlasta yerleşim kaydı olmadığından sinir maddesi yazılmadı.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (戊申 = 戊戌朔 + 10) ile ay başı (ortalama yeniay hesabı: 784-12-17, ±1) kesiştirilerek Jülyen 784-12-27 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-002808","toprak":false,  "odak_yer":["Kyoto"], 
-  "t": "0794-11-18",
-  "b": "Kammu sarayı Heian-kyō'ya (Kyoto) taşıdı; Heian dönemi başladı",
-  "tur": "baskent",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Kyoto (Heian-kyō)",
-  "taraflar": [
-   "heian-japonya"
-  ],
-  "d": "Enryaku 13. yılın 10. ayında imparatorun arabası yeni başkente girdi; şehir Katsurano'daki Yamashiro bölgesinde kuruldu. Sarayın ikamet ettiği bu şehir 1868'e kadar imparatorluk başkenti kaldı.",
-  "kaynak": "Nihon Kōki j.3, Enryaku 13 (794) (zh.wikisource.org/wiki/日本後紀/卷第三, okundu): 「十月…辛酉。車駕遷于新京。」 · 「丁丑。詔。…宜改山背国、為山城国。又子来之民、謳歌之輩、異口同辞、号曰平安京。」",
-  "gun": "Enryaku 13/10 (辛酉)",
-  "kesinlik": "gun",
-  "ic_not": "Mevcut 0794-01-01 maddesinin gün düzeltmesi. Aynı kaynakta 794-12-04 (11. ay 丁丑) «Heian-kyō» adı verildi.",
-  "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛酉 (10. ay içi; ≈ 21-22. gün)) ile ay başı (ortalama yeniay hesabı: 794-10-29, ±1) kesiştirilerek Jülyen 794-11-18 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
- },
+ { "kimlik": "m-002808", "toprak": false, "odak_yer": ["Kyoto"], "t": "0794-11-18", "b": "Kammu sarayı Heian-kyō'ya (Kyoto) taşıdı; Heian dönemi başladı", "tur": "baskent", "onem": 4, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Kyoto (Heian-kyō)", "taraflar": ["heian-japonya"], "d": "Enryaku 13. yılın 10. ayında imparatorun arabası yeni başkente girdi; şehir Katsurano'daki Yamashiro bölgesinde kuruldu. Sarayın ikamet ettiği bu şehir 1868'e kadar imparatorluk başkenti kaldı.", "kaynak": "Nihon Kōki j.3, Enryaku 13 (794) (zh.wikisource.org/wiki/日本後紀/卷第三, okundu): 「十月…辛酉。車駕遷于新京。」 · 「丁丑。詔。…宜改山背国、為山城国。又子来之民、謳歌之輩、異口同辞、号曰平安京。」 · TDV: japonya", "gun": "Enryaku 13/10 (辛酉)", "kesinlik": "gun", "ic_not": "Mevcut 0794-01-01 maddesinin gün düzeltmesi. Aynı kaynakta 794-12-04 (11. ay 丁丑) «Heian-kyō» adı verildi.", "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛酉 (10. ay içi; ≈ 21-22. gün)) ile ay başı (ortalama yeniay hesabı: 794-10-29, ±1) kesiştirilerek Jülyen 794-11-18 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi).", "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Başkent Heian'a (Kyoto) taşındı, Heian dönemi başladı» (m-020854, devletler.js, 0794-11-18)" },
  { "kimlik":"m-002809","toprak":false,  "odak_yer":["Kyoto"], 
   "t": "0794-12-04",
   "b": "Yamashiro eyaletinin adı değişti, yeni başkent «Heian-kyō» adını aldı",
@@ -3447,28 +3383,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛卯 = 癸酉朔 + 18) ile ay başı (ortalama yeniay hesabı: 866-09-13, ±1) kesiştirilerek Jülyen 866-10-01 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
  { "kimlik": "m-006036", "toprak": false, "odak_yer": ["Kamakura"], "t": "1180-11-04", "b": "Minamoto no Yoritomo Kamakura'ya girdi", "tur": "isyan", "onem": 4, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi", "dogu-500-1281"], "yer": "Kamakura", "taraflar": ["heian-japonya", "kamakura"], "d": "Izu'da ayaklanan Yoritomo, Sagami'ye girdikten sonra Jishō 4. yılın 10. ayının 15. günü Kamakura'daki konağa yerleşti; tamir işini Kageyoshi yürütmüştü. Kantō'da Heian sarayına karşı fiilî bir yönetim burada kuruldu.", "kaynak": "Azuma Kagami j.1, Jishō 4 (1180) (zh.wikisource.org/wiki/吾妻鏡/卷001, okundu): 「十月小十五日甲午。武衛始入御鎌倉御亭。此間爲景義奉行所令修理也。」 · Azuma Kagami j.1 — ja.wikisource.org/wiki/吾妻鏡/第一 (okundu): «治承四年「庚子」十月小十五日甲午。武衛始入御鎌倉御亭。此間為景義奉行所令修理也。»", "gun": "Jishō 4/10/15 (甲午)", "kesinlik": "gun", "ic_not": "KOJA_RAPOR2 madde 3: Kamakura (şogunluk) f için 1180-11-04 «fiilî», 1185-12-22 «kurumsal» başlangıç öneridir; Emre kararı bekler. Yerleşim zinciri bu madde için de Heian ile açılır (BEYAN: Yoritomo'nun Kantō yönetimi hukuken saray yetkisine dayanıyordu; kamakura künyesi 1185'ten önce yoktur).", "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (甲午 = 10. ay 15. gün (ay başı 1180-10-21)) ile ay başı (ortalama yeniay hesabı: 1180-10-21, ±1) kesiştirilerek Jülyen 1180-11-04 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi).", "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Minamoto no Yoritomo Kamakura'daki konutuna girdi» (m-006037, kronoloji_cok_dogu_500_1281.js, 1180-11-04 · Jishō 4. yıl 10. ay (küçük) 15. gün (甲午)) metni: «Yoritomo Kamakura'ya girip burada onarılan konutuna yerleşti; bölge bakufunun fiilî merkezi oldu.» notu: KOJA_REF.json: Kamakura'nın fiilî başlangıcı 1180-11-04, kurumsal başlangıcı 1185-12-22. Künye f=1185-12-22; bu madde fiilî erken tarihi kaydeder. / Ay-günes takvimi gün adı (ganzhi) 甲午 -> Jülyen 1180-11-04 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1180-11-11" },
- { "kimlik":"m-006128","toprak":false,  "odak_yer":["Kamakura"], 
-  "t": "1185-12-22",
-  "b": "Yoritomo'ya ülke çapında shugo ve jitō atama yetkisi tanındı",
-  "tur": "siyaset",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Kyoto (Heian-kyō)",
-  "taraflar": [
-   "kamakura",
-   "heian-japonya"
-  ],
-  "d": "Bunji 1. yılın 11. ayının 28-29. günlerinde Hōjō Tokimasa'nın Kyoto'da yaptığı başvuru üzerine saray, bütün eyaletlerde shugo ve jitō atanmasını ve tahıl vergisi toplanmasını onayladı. Bu, Heian sarayının fiilî yönetim tekelinin kaybı ve Kamakura bakufu hukukî temelinin atıldığı gün sayılır.",
-  "kaynak": "Azuma Kagami j.5, Bunji 1 (1185) (zh.wikisource.org/wiki/吾妻鏡/卷005, okundu): 「十一月大廿八日丁未。補任諸國平均守護地頭。不論權門勢家庄公。」 · 「十一月大廿九日戊申。北條殿所被申之諸國守護地頭兵粮米事。早任申請可有御沙汰之由。被仰下之間。師中納言被傳勅於北條殿云々。」",
-  "gun": "Bunji 1/11/28 (丁未) başvuru; 11/29 (戊申) saray onayı",
-  "kesinlik": "gun",
-  "ic_not": "KOJA_REF.json: heian-japonya t = kamakura f = 1185-12-22 önerisinin kaynak maddesi. Saray bu günden sonra da 1868'e kadar sürer (RAPOR2 madde 2): atlasta Kyoto/Nara/Osaka/Hakata'nın 1185-12-22'den sonraki sahibi «kamakura» yazılması BEYANLI YAKLAŞIKLIKTIR.",
-  "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (戊申 = 11. ay 29. gün (ay başı 1185-11-24)) ile ay başı (ortalama yeniay hesabı: 1185-11-24, ±1) kesiştirilerek Jülyen 1185-12-22 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
- },
  { "kimlik":"m-003651","toprak":true,  "odak_yer":["Kyoto"], 
   "t": "0940-01-01",
   "b": "Masakado Shimotsuke ve Kōzuke valiliklerini ele geçirdi, kendi valilerini atadı",
@@ -4518,28 +4432,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "Bunji 1. yıl 11. ay (büyük) 12. gün (辛卯)",
   "kesinlik": "gun",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 辛卯 -> Jülyen 1185-12-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1185-12-12"
- },
- { "kimlik":"m-006122","toprak":false,  "odak_yer":["Kyoto"], 
-  "t": "1185-12-21",
-  "b": "Hōjō Tokimasa Kyoto'da ülke çapında shugo-jitō atanması için dilekçe verdi",
-  "tur": "siyaset",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Kyoto",
-  "taraflar": [
-   "kamakura",
-   "heian-japonya"
-  ],
-  "d": "Hōjō Tokimasa gece Fujiwara no Tsunefusa'ya başvurarak bütün eyaletlere shugo ve jitō atanmasını, malikâneler dahil her tan için 5 shō asker pirinci toplanmasını istedi.",
-  "kaynak": "Azuma Kagami j.5 — zh.wikisource.org/wiki/吾妻鏡/卷005 (okundu): «文治元年(1185)十一月大廿八日丁未。補任諸國平均守護地頭。不論權門勢家庄公。可宛課兵粮米段別五升之由。今夜。北條殿謁申藤中納言經房卿云々。»",
-  "gun": "Bunji 1. yıl 11. ay 28. gün (丁未)",
-  "kesinlik": "gun",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁未 -> Jülyen 1185-12-21 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1185-12-28"
  },
  { "kimlik":"m-006129","toprak":false,  "odak_yer":["Kamakura"], 
   "t": "1185-12-22",
@@ -6815,27 +6707,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Efsanevi anlatımın tarihi; yalnız yıl."
  },
- { "kimlik":"m-006832","toprak":false,  "odak_yer":["Palembang"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1230-01-01",
-  "tur": "siyaset",
-  "b": "Tambralinga kralı Chandrabhanu Chaiya'da bağımsız egemen gibi yazıt diktirdi (1230)",
-  "taraflar": [
-   "tambralinga",
-   "srivijaya"
-  ],
-  "yer": "Nakhon Si Thammarat",
-  "d": "Coedès: 1230'da 'lotus ailesi'nden Tambralinga (Ligor) kralı Dharmaraja Chandrabhanu, kısa süre önce ilhak edilmiş olması gereken Grahi'nin eski yeri Chaiya'da yazıt diktirdi; yazıt bağımsız bir hükümdardan gelir görünür.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XI-7: «King of Tambralinga (Ligor), belonging to the \"family of the lotus\"» · «This inscription shows every sign of emanating from an independent sovereign.»",
-  "gun": "1230 (yıl)",
-  "kesinlik": "yil"
- },
  { "kimlik":"m-007097","toprak":false,  "odak_yer":["Nakhon Si Thammarat"], 
   "onem": 2,
   "dunya": 1,
@@ -8166,26 +8037,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Çağ yorumu tartışmalı: Levi 595 başlangıçlı Tibet kökenli çağ, Basak Harşa çağı (638-651) öne sürer; Majumdar Saka çağını tercih eder."
  },
- { "kimlik":"m-001914","toprak":false,  "odak_yer":["Banavasi"], 
-  "t": "0610-01-01",
-  "b": "Pulakesin II Banavasi'yi kuşattı; Bhogivarman öldü",
-  "tur": "son",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Banavasi",
-  "taraflar": [
-   "kadamba-banavasi"
-  ],
-  "d": "Bhogivarman (c.606-610) hanedanın bağımsızlığını yeniden kurmaya çalıştı ama Aihole yazıtında anılan kuşatmayla Pulakesin II tarafından ezildi; Bhogivarman ve oğlu öldü, Kadamba hanedanı bitti.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Dynasties of South India»: \"tried to re-establish the independence of his dynasty, but was overpowered by Pulakesin II, who besieged Banavasi\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Dynasties of South India»: \"The Kadamba dynasty came to an end with the death, probably in battle, of Bhogi-varman and of his son.\"",
-  "gun": "c. 606-610 (Majumdar III)",
-  "kesinlik": "onyil",
-  "ic_not": "Chalukya devleti atlas kimliği bu kümede yok."
- },
+ { "kimlik": "m-001914", "toprak": false, "odak_yer": ["Banavasi"], "t": "0610-01-01", "b": "Pulakesin II Banavasi'yi kuşattı; Bhogivarman öldü", "tur": "son", "onem": 4, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi"], "yer": "Banavasi", "taraflar": ["kadamba-banavasi"], "d": "Bhogivarman (c.606-610) hanedanın bağımsızlığını yeniden kurmaya çalıştı ama Aihole yazıtında anılan kuşatmayla Pulakesin II tarafından ezildi; Bhogivarman ve oğlu öldü, Kadamba hanedanı bitti.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Dynasties of South India»: \"tried to re-establish the independence of his dynasty, but was overpowered by Pulakesin II, who besieged Banavasi\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Dynasties of South India»: \"The Kadamba dynasty came to an end with the death, probably in battle, of Bhogi-varman and of his son.\"", "gun": "c. 606-610 (Majumdar III)", "kesinlik": "onyil", "ic_not": "Chalukya devleti atlas kimliği bu kümede yok.", "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Bhogivarman Pulakesin II karşısında öldü; Kadamba hanedanı bitti» (m-020466, devletler.js, 0610-01-01)" },
  { "kimlik":"m-001974","toprak":false,  "odak_yer":["Karnasuvarna (Rajbadidanga)"], 
   "t": "0619-01-01",
   "b": "Sailodbhava Madhavaraja II Sasanka'nın üstünlüğünü tanıyor (Ganjam bakır levha, 619)",
@@ -10307,28 +10159,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Üst sınır: 1189'da ya da öncesinde (1189 Majumdar'ın Bellary/Shimoga için son bilinen Chalukya tarihidir)."
  },
- { "kimlik":"m-006215","toprak":true,  "odak_yer":["Delhi"], 
-  "t": "1192-01-01",
-  "b": "II. Tarain: Prithviraja yenildi, Delhi Gurlu hâkimiyetine girdi",
-  "tur": "savas",
-  "onem": 5,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "toprak-degisimi"
-  ],
-  "yer": "Delhi",
-  "taraflar": [
-   "gurlu",
-   "cahamana"
-  ],
-  "d": "Gurlu Muizzeddin Muhammed, Chahamana Prithviraja III'ü 1192'deki ikinci Tarain savaşında yendi; bu savaş Majumdar'a göre tarihin dönüm noktasıdır ve Delhi'yi de içeren Chahamana topraklarının Gurlulara geçişini başlattı.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Foreword»: \"lost the second Battle of Tarain in 1192\"",
-  "gun": "1192",
-  "kesinlik": "yil",
-  "ic_not": "Gün bu kaynakta yok (TDV/başka kaynak taranmadı); Delhi'de Gurlu hâkimiyeti 1193 fethiyle pekişir."
- },
  { "kimlik":"m-006264","toprak":true,  "odak_yer":["Multan"], 
   "t": "1196-01-01",
   "b": "Müslümanlar bir yıl süren saldırılardan sonra Gwalior'u aldı (1196)",
@@ -10371,26 +10201,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "\"at least up to A.D. 1198\"",
   "kesinlik": "yil",
   "ic_not": "Goa'nın 1281 sonrası Yadava zinciri (mevcut atlas kaydı: yadava 1281-1318) ile Goa Kadambalarının Yadava VASALI olarak sürmesi ARASINDA çelişki var (BEYAN): mevcut zincir suzeren sahibi, MS1 künye ise t=1310 ile vasal devleti sayıyor. Majumdar Goa Kadambalarının sonunu vermez."
- },
- { "kimlik":"m-006331", "odak_yer":["Katmandu"], 
-  "t": "1201-01-01",
-  "b": "Arimalladeva: Malla hanedanının kurucusu olması muhtemel kral (1201-1216)",
-  "tur": "hukumdar",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Katmandu",
-  "taraflar": [
-   "nepal"
-  ],
-  "d": "Nepal kralları Amritadeva (1176), Ratnadeva (1183), Gunakamadeva II (1187), Lakshmikamadeva (1193), Vijayakamadeva (1196-97) ardından Arimalladeva (1201, 1216) tahttadır; Majumdar Arimalla'nın Nepal'deki Malla hanedanının kurucusu olduğunu muhtemel bulur.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Nepal»: \"Arimalladeva (A.D. 1201, 1216)\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Nepal»: \"It is probable that Arimalla referred to above, was the founder of the Malla dynasty in Nepal\"",
-  "gun": "1201 (bilinen tarih)",
-  "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: hanedan değişim günü bilinmez; 1201 Arimalla'nın bilinen ilk tarihidir. Girdi künye t=1200; `nepal` kimliğine devir 1201-01-01."
  },
  { "kimlik":"m-006522","toprak":true,  "odak_yer":["Polonnaruwa"], 
   "t": "1210-01-01",
@@ -12367,27 +12177,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "729",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002525","toprak":true,  "odak_yer":["Kûfe"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "t": "0730-01-01",
-  "b": "Cerrâh b. Abdullah Belencer’i fethetti; Hazarlar 730 savaşlarında onu yenip Azerbaycan’a püskürttü",
-  "tur": "savas",
-  "taraflar": [
-   "hazar",
-   "emevi"
-  ],
-  "yer": "Belencer",
-  "d": "Halife Yezîd b. Abdülmelik’in İrmîniye valisi yaptığı Cerrâh b. Abdullah el-Hakemî Derbend’in 6 fersah kuzeyinde Hazarlar’ı ağır yenilgiye uğratıp Tarki ve başşehir Belencer’i aldı; ancak 730 savaşlarında mağlup olarak Azerbaycan’a çekildi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Hazarlar» md., https://islamansiklopedisi.org.tr/hazarlar: «Hakemî, Hazar topraklarında ilerleyerek Derbend’in 6 fersah kuzeyinde Hazarlar’ı ağır bir yenilgiye uğrattı ve Tarki ile başşehir Belencer’i fethetti. Ancak 730 yılındaki savaşlarda mağlûp olarak Azerbaycan’a geri çekildi»",
-  "gun": "730",
-  "kesinlik": "yil",
-  "ic_not": "Belencer’in fethi yılı TDV’de verilmez; mağlubiyet 730. Yıl hassasiyeti."
- },
+ { "kimlik": "m-002525", "toprak": true, "odak_yer": ["Kûfe"], "onem": 3, "dunya": 2, "kapsam": "dis", "etiket": ["konu-siyasi", "konu-askeri", "savas"], "t": "0730-01-01", "b": "Cerrâh b. Abdullah Belencer’i fethetti; Hazarlar 730 savaşlarında onu yenip Azerbaycan’a püskürttü", "tur": "savas", "taraflar": ["hazar", "emevi", "hazar-kaganligi"], "yer": "Belencer · Derbend kuzeyi – Belencer – Azerbaycan", "d": "Halife Yezîd b. Abdülmelik’in İrmîniye valisi yaptığı Cerrâh b. Abdullah el-Hakemî Derbend’in 6 fersah kuzeyinde Hazarlar’ı ağır yenilgiye uğratıp Tarki ve başşehir Belencer’i aldı; ancak 730 savaşlarında mağlup olarak Azerbaycan’a çekildi, Hazarlar Gence dolaylarına kadar akın yaptı.", "kaynak": "TDV İslâm Ansiklopedisi, «Hazarlar» md., https://islamansiklopedisi.org.tr/hazarlar: «Hakemî, Hazar topraklarında ilerleyerek Derbend’in 6 fersah kuzeyinde Hazarlar’ı ağır bir yenilgiye uğrattı ve Tarki ile başşehir Belencer’i fethetti. Ancak 730 yılındaki savaşlarda mağlûp olarak Azerbaycan’a geri çekildi» · TDV: hazarlar — \"Ancak 730 yılındaki savaşlarda mağlûp olarak Azerbaycan’a geri çekildi.\"", "gun": "730", "kesinlik": "yil", "ic_not": "Belencer’in fethi yılı TDV’de verilmez; mağlubiyet 730. Yıl hassasiyeti.", "kisiler": "Cerrâh b. Abdullah el-Hakemî", "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Halife Yezîd b. Abdülmelik’in İrmîniye valisi yaptığı Cerrâh b. Abdullah el-Hakemî Derbend’in 6 fersah kuzeyinde Hazarlar’ı ağır yenilgiye uğratıp Tarki ve başşehir Belencer’i aldı; ancak 730 savaşlarında mağlup olarak Azerbaycan’a çekildi.» ‖ «Cerrâh b. Abdullah el-Hakemî Belencer’i aldı, 730 savaşlarında yenilip Azerbaycan’a çekildi» (m-002522, kronoloji_cok_ms1_1000_ortadogu.js, 0730-01-01 · 730 (yalnız yıl biliniyor)) metni: «İrmîniye valisi Cerrâh, Derbend’in kuzeyinde Hazarlar’ı ağır yenilgiye uğratıp Tarki ve Belencer’i aldı; ancak 730’daki savaşlarda mağlûp olarak Azerbaycan’a çekildi. Hazarlar Gence dolaylarına kadar akın yaptı.» notu: yalnız yıl (730) teyitli; gün bilinmiyor / Cerrâh’ın Belencer zaferinin yılı TDV’de açıkça verilmez; yalnız 730 yenilgisi tarihli." },
  { "kimlik":"m-002534", "odak_yer":["Kûfe"], 
   "onem": 4,
   "dunya": 2,
@@ -14707,28 +14497,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Aralık verilmiş; aralığın başı onyıl hassasiyetiyle yazıldı."
  },
  { "kimlik": "m-004823", "toprak": true, "odak_yer": ["Merakeş"], "t": "1076-01-01", "b": "Gāne’nin düşüşü üzerine Susu hâkimleri bağımsızlıklarını ilân etti", "tur": "bolunme", "onem": 3, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi", "dogu-500-1281"], "taraflar": ["murabitlar", "wagadu-gane-erken", "susu-kralligi"], "d": "Gāne’nin 1076’da düşmesi üzerine uzun yıllar Gāne’ye vergi ödeyen Susu hâkimleri bağımsızlıklarını ilân etti; Gāne Mema Tunkara, Susu Kante, Hingui Niakhaté ve Diara adlı dört küçük krallığa ayrıldı.", "kaynak": "TDV İslâm Ansiklopedisi «GĀNE» (https://islamansiklopedisi.org.tr/gane) — okundu: «Gāne’nin 1076’da düşmesi üzerine daha önce uzun yıllar Gāne Devleti’ne vergi ödeyen Susu hâkimleri bağımsızlıklarını ilân etti» | TDV İslâm Ansiklopedisi «MALİ» (https://islamansiklopedisi.org.tr/mali) — okundu: «Mema Tunkara, Susu Kante, Hingui Niakhaté ve Diara adlı dört küçük krallığa ayrılan Gāne» · TDV «Gāne»: 1076 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani, Enciclopedia Italiana «Sudan» — 1076'da Gana'nın alınışı [yıl teyitli]", "gun": "1076", "kesinlik": "yil", "ic_not": "TDV gane/mali düşüş yılını 1076 (469/1076-77) verir.", "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Gāne'nin düşmesi üzerine Susu hâkimleri bağımsızlıklarını ilân etti» (m-022122, devletler.js, 1076-01-01) notu: [01.01.2027: kaynak alanından taşınan çalışma notu] yıl künyeden: TDV «Gāne»: 1076 [yalnız yıl teyitli; gün teyitsiz]" },
- { "kimlik":"m-006990","toprak":true,  "odak_yer":["Niani"], 
-  "t": "1240-01-01",
-  "b": "Mali İmparatorluğu Gāne topraklarının tamamını ele geçirdi",
-  "tur": "siyaset",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Kumbî Sâlih (Gāne)",
-  "taraflar": [
-   "mali-imparatorlugu",
-   "wagadu-gane-erken"
-  ],
-  "d": "Dört küçük krallığa bölünmüş olan Gāne, 1240’ta Mali İmparatorluğu’nun topraklarının tamamını ele geçirmesiyle tarih sahnesinden silindi.",
-  "kaynak": "TDV İslâm Ansiklopedisi «MALİ» (https://islamansiklopedisi.org.tr/mali) — okundu: «Mema Tunkara, Susu Kante, Hingui Niakhaté ve Diara adlı dört küçük krallığa ayrılan Gāne, 1240 yılında Mali İmparatorluğu tarafından topraklarının tamamının ele geçirilmesiyle tarih sahnesinden silindi»",
-  "gun": "1240",
-  "kesinlik": "yil",
-  "ic_not": "Kumbî Sâlih yerleşiminin zincirinde 1240 bir kuyruk başlangıcıdır (kuyruk_gerekli); bu madde zincir kırılması değil, kuyruk işçisi için işarettir."
- },
  { "kimlik":"m-003419","toprak":false,  "odak_yer":["Awdaghust"], 
   "t": "0912-08-18",
   "b": "Evdeguşt merkezli Sanhâce devleti karışık bir döneme girdi (300-420/912-1029)",
@@ -14793,29 +14561,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "244 H (858-59)",
   "kesinlik": "yil",
   "ic_not": "ZAYIF KAYNAK: yalnız ikincil özet üzerinden atıf; yıl çevirisi (858/859) çelişkili — 859 işaret değeri. TDV berberiler Nekor’u yalnız «Rif’te Nakūr Emirliği» diye anar. Nekor yerleşimi çift tanık bulunamadığı için YAZILMADI."
- },
- { "kimlik":"m-002740","toprak":false,  "odak_yer":["Kûfe"], 
-  "t": "0765-02-27",
-  "b": "Yıfrenî Ebû Kurre kendisini imam ilân etti",
-  "tur": "isyan",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "yer": "Tilimsan",
-  "taraflar": [
-   "ifraniler-tilimsan",
-   "abbasi"
-  ],
-  "d": "Sufriyye Hâricîleri’nin liderlerinden Ebû Kurre Abbâsîler’le savaştıktan sonra Orta Mağrib’in büyük kısmını hâkimiyeti altına aldı ve 148’de (765) kendisini imam ilân etti; Abbâsî ordusu karşısında Mağrib-i Aksâ’ya kaçtı.",
-  "kaynak": "TDV İslâm Ansiklopedisi «İFREN (Benî İfren)» (https://islamansiklopedisi.org.tr/ifren-beni-ifren) — okundu: «Ebû Kurre bir süre Abbâsîler’le savaştıktan sonra Orta Mağrib’in büyük kısmını hâkimiyeti altına aldı ve kendisini imam ilân etti (148/765)» · «Fakat üzerine gönderilen Abbâsî ordusu karşısında tutunamayıp Mağrib-i Aksâ’ya kaçtı»",
-  "gun": "148/765",
-  "kesinlik": "yil",
-  "ic_not": "Kaynak hicrî+miladî; gün yok.",
-  "ic_not_takvim": "Hicrî 148 yılı (Jülyen 0765-02-27 … 0766-02-15; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 765 → kesişimin ilk günü 0765-02-27; gün KAYNAKTA YOK, alt sınırdır"
  },
  { "kimlik":"m-002749","toprak":false,  "odak_yer":["Trablus"], 
   "t": "0772-01-01",

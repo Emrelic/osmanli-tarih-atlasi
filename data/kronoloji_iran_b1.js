@@ -75,11 +75,6 @@ window.KRONOLOJI_IRAN_B1 = [
   kaynak:"TDV İslâm Ansiklopedisi, «Ziyârîler» (https://islamansiklopedisi.org.tr/ziyariler) — okundu: 402/1012’de Menûçihr’in geçişi; «Kābûs da âsi askerler tarafından öldürüldü».",
   ic_not:"Yalnız yıl teyitli; gün/ay yok. Hicrî 402 (≈1011-08-06 → 1012-07-24) ∩ 1012 → 1012-01-01. Gazneli tâbiiyetinin tarihi bu metinde AÇIK YIL yok (404/1013-14 seferi anılır ama bağ kurulmaz); 'Gaznelilere tâbi kıldı' cümlesi yıl iddiası taşımaz." },
 
-{ taraflar: ["gazneli", "caulukya"], kimlik:"m-038347","toprak":true,  t:"1026-01-08", b:"Mahmud Somnât kalesini aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","toprak","konu-askeri"], yer_id:"Somnât (Sûmenât)",
-  d:"Mahmud’un Gucerat kıyısındaki Somnât kalesine düzenlediği son büyük Hindistan seferi, 16 Zilkade 416’da kalenin alınmasıyla sonuçlandı. Sefer, Gazneli ordusunun Hindistan’daki en uzak ve en tanınmış seferidir; İslam dünyasında şöhreti büyük oldu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mahmûd-ı Gaznevî» (https://islamansiklopedisi.org.tr/mahmud-i-gaznevi) — okundu: Somnath kalesi «16 Zilkade 416 (8 Ocak 1026)» alındı; «Gazneliler»: «416-417’deki (1025-1026) Somnât (Sûmenât) seferi».",
-  ic_not:"Gün TDV’den (Mahmud maddesi). Mevcut devletler.js kaydı (1025-01-01, '1024-25; bazı kaynaklar 1026') yalnız-yıl kaydıdır; bu kayıt TDV’nin gün-hassas değerini 1026-01-08 olarak verir — çelişki yıl düzeyinde (1025 ↔ 1026), TDV Mahmud maddesi esastır. Sefer yola çıkışı 1025 sonbaharıdır (okunmadı). Gün tarihi Jülyen (1582 öncesi)." },
 
 
 { taraflar: ["gazneli"], kimlik:"m-038350","toprak":false,  t:"1035-06-29", b:"Hisâr-ı Tâk Savaşı: Selçuklular Gazneliler’i yendi", tur:"savas", onem:4, dunya:3, kapsam:"ic",

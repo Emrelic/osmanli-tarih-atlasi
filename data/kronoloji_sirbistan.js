@@ -147,11 +147,6 @@ window.KRONOLOJI_SIRBISTAN = [
   kaynak:"atlasın sirp-despotlugu kaydı + TDV `semendire`.", ic_not_ikiz:"IKIZ-3112: devletler.js 1444-08-15 «Segedin Antlaşması ile Semendire ve despotluk toprakları geri verildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 
-{ taraflar: ["sirp-despotlugu", "osmanli"], kimlik:"m-009812","toprak":true,  t:"1459-06-20", b:"Semendire'nin düşüşü — Sırp Despotluğu'nun sonu", tur:"son",
-  onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kayip","son","konu-askeri","konu-siyasi"],
-  yer_id:"Semendire",
-  d:"Fâtih Sultan Mehmed'in kuşatmasıyla Semendire teslim oldu ve Sırp Despotluğu ortadan kalktı; Sırbistan bir Osmanlı sancağı hâline geldi.", ic_not_d:"Bu tarihten 1804'e (Birinci Sırp Ayaklanması) kadar 345 yıl boyunca ayrı bir Sırp devleti YOKTUR — devletler.js'in kendi ifadesiyle 'modern Sırbistan'la 4 asırlık kopukluk var.'",
-  kaynak:"TDV `sirbistan`: '1459'da Smederevo'nun (Semendire) ele geçirilişiyle Sırp Despotluğu ortadan kaldırıldı.'", kunye:["sirp-despotlugu"], ic_not_ikiz:"IKIZ-3112: devletler.js 1459-06-20 «Smederevo'nun düşüşüyle despotluk sona erdi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: srbija, https://www.enciklopedija.hr/clanak/srbija (19.12.2026 okundu). Kaynağın verdiği: 1459 (Sırp Despotluğu'nun kalan toprakları Osmanlıca alındı; gün verilmiyor) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Smederevo» (yalnız 1459) arandı, gün bulunamadı ic_not: TDV teyit 30.12.2026 (KASA okudu): semendire — 20 Haziran 1459" },
 
 // ───────────────────────── OSMANLI DOĞRUDAN İDARESİ (1459-1804) — ayrı Sırp devleti YOK
 

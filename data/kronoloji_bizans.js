@@ -540,11 +540,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Osmanlı ordusu surların önünde mevzilendi ve o güne kadar görülmemiş büyüklükte toplarla ateşe başladı. Şehri savunanların sayısı yedi bin dolayındaydı; on dört kilometrelik surlar için bu, her yüz metreye elli kişi demekti.",
   kaynak:"TDV İslâm Ansiklopedisi, «Mehmed II» https://islamansiklopedisi.org.tr/mehmed-ii — «26 Rebîülevvel - 20 Cemâziyelevvel 857 (6 Nisan - 29 Mayıs 1453)» ; el-kitabi" },
 
-{ kimlik:"m-009722","toprak":false,  t:"1453-04-22", b:"Gemiler karadan Haliç'e indirildi", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"İstanbul",
-  d:"Zincirle kapatılmış Haliç'i aşmak için donanmanın bir kısmı karadan yürütülerek içeri sokuldu. Savunmanın en güvendiği hat böylece etkisiz kaldı ve savunulacak sur uzunluğu arttı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «İstanbul» https://islamansiklopedisi.org.tr/istanbul — «21 Nisan'ı 22 Nisan'a bağlayan gece» ; el-kitabi" },
 
 { kimlik:"m-009723","toprak":false,  t:"1453-05-23", b:"Beklenen Batı filosu yok — son umut kesildi", tur:"savas",
   onem:5, dunya:2, kapsam:"ic", etiket:["savas","diplomasi","konu-askeri","konu-diplomasi"],

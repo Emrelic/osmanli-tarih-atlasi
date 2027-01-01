@@ -298,13 +298,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Ponza esirlerinin elden çıkmasına öfkelenen Cenovalılar Visconti valisini kovdu ve cumhuriyeti yeniden kurdu. Bu, Cenova'nın kendi zaferinin meyvesini yiyemediği için isyan ettiği tek örnektir. Bağımsızlık bu kez yirmi iki yıl sürecekti.",
   kaynak:"Epstein, Genoa and the Genoese · Treccani DBI «Fregoso (Campofregoso), Pietro» (G. Olgiati): 11 Mayıs 1458 Fransa'ya bağlılık yemini", ic_not_d:"LAB2-3112 düzeltme: önceki «altı»; dayanak: Süre DBI «Fregoso, Pietro»dan hesaplandı: Visconti'nin kovuluşu (1435 sonu / DBI: 1436), Fransa'ya bağlılık yemini 11 Mayıs 1458; aralık ~22 yıl. 'Yirmi altı yıl' hiçbir kaynakta yok. Tek kaynak." },
 
-{ kimlik:"m-009645","toprak":true,  taraflar:["cenova"], t:"1447-08-13",
-  b:"Ambrosian Cumhuriyeti'nin ilanı sırasında Cenova'nın Milano'dan kopması",
-  tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
-  etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],
-  yer_id:"Milano",
-  d:"Son Visconti dükünün ölümüyle Milano'da cumhuriyet ilan edilince, Cenova kuzeydeki baskıdan geçici olarak kurtuldu. Fakat Francesco Sforza'nın 1450'de Milano'yu ele geçirmesi tehdidi geri getirdi. Cenova'nın iç istikrarı her zaman Milano'daki iktidarın gücüne ters orantılıdır.",
-  kaynak:"Epstein, Genoa and the Genoese" },
 
 { kimlik:"m-009688","toprak":false,  taraflar:["cenova"], t:"1451-01-01",
   b:"Kristof Kolomb'un Cenova'da doğması",
@@ -472,13 +465,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Andrea Doria'nın kadırgaları V. Karl'ın Tunus seferinin omurgasını oluşturdu; Barbaros Hayreddin Paşa'nın üssü alındı. Ceneviz gemileri artık cumhuriyetin ticaretini değil İspanya'nın savaşını taşıyordu. Kadırga kiralamak, XVI. yüzyılda Cenova'nın en istikrarlı gelir kalemlerindendir.",
   kaynak:"Kirk, Genoa and the Sea; TDV 'ceneviz'" },
 
-{ kimlik:"m-011028","toprak":false,  taraflar:["cenova"], t:"1538-09-28",
-  b:"Preveze'de Doria'nın çekilmesi — Akdeniz'in Osmanlı'ya bırakılması",
-  tur:"savas", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","denizcilik","osmanli","konu-askeri"],
-  yer_id:"Cenova",
-  d:"Kutsal İttifak donanmasının başında bulunan Andrea Doria, Barbaros Hayreddin Paşa karşısında meydan savaşına girmekten kaçındı ve filoyu geri çekti. Venedik onu ihanetle suçladı; Doria kendi kadırgalarını riske atmamayı tercih etmişti, çünkü gemiler devletin değil onun mülküydü. Özel mülk donanmanın stratejik mahzuru bu savaşta görüldü.",
-  kaynak:"Kirk, Genoa and the Sea; TDV 'venedik'" },
 
 { kimlik:"m-011095","toprak":false,  taraflar:["cenova"], t:"1543-01-01",
   b:"Lanterna'nın yeniden inşası — Akdeniz'in en yüksek deniz fenerinin dikilmesi",
@@ -672,13 +658,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Geri dönen Avusturya-Piyemonte ordusu şehri yeniden kuşattı, ancak Fransız yardımı ve halkın direnişiyle kuşatma kırıldı. Aix-la-Chapelle Barışı Cenova'nın toprak bütünlüğünü tanıdı. Bu, cumhuriyetin kendi başına kazandığı son askerî başarıdır.",
   kaynak:"Graziani, Histoire de Gênes" },
 
-{ kimlik:"m-013672","toprak":true,  taraflar:["cenova"], t:"1755-11-18",
-  b:"Paoli'nin Korsika Cumhuriyeti ve anayasası",
-  tur:"anayasa", onem:4, dunya:3, kapsam:"dis",
-  etiket:["koloni","anayasa","isyan","islahat","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"],
-  yer_id:"Bastia (Korsika)",
-  d:"Pasquale Paoli, Korsika'da genel oy ve kuvvetler ayrılığı ilkelerine dayanan bir anayasa yürürlüğe koydu; Rousseau ve Aydınlanma çevreleri bunu örnek olarak andı. Cenova ada üzerindeki hâkimiyetini fiilen tamamen kaybetti. Cumhuriyet, kendi sömürgesinde kendisinden daha modern bir anayasanın doğuşunu seyretti.",
-  kaynak:"Dizionario Biografico degli Italiani «PAOLI, Pasquale», https://www.treccani.it/enciclopedia/pasquale-paoli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 16-18 Kasım 1755" },
+{ kimlik:"m-013672", toprak:true, taraflar:["cenova", "korsika-cumhuriyeti"], t:"1755-11-18", b:"Paoli'nin Korsika Cumhuriyeti ve anayasası", tur:"anayasa", onem:4, dunya:3, kapsam:"dis", etiket:["koloni", "anayasa", "isyan", "islahat", "konu-siyasi", "konu-isyan", "konu-islahat", "konu-hukuk"], yer_id:"Bastia (Korsika)", d:"Pasquale Paoli, Korsika'da genel oy ve kuvvetler ayrılığı ilkelerine dayanan bir anayasa yürürlüğe koydu; Rousseau ve Aydınlanma çevreleri bunu örnek olarak andı. Cenova ada üzerindeki hâkimiyetini fiilen tamamen kaybetti. Cumhuriyet, kendi sömürgesinde kendisinden daha modern bir anayasanın doğuşunu seyretti.", kaynak:"Dizionario Biografico degli Italiani «PAOLI, Pasquale», https://www.treccani.it/enciclopedia/pasquale-paoli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 16-18 Kasım 1755 · https://www.visit-corsica.com/en/Explore-Corsica/Our-inspirations/Cultural-inspirations/In-the-footsteps-of-Pasquale-Pascal-Paoli-in-Corsica", odak_yer:["Bastia"], ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Korsika Anayasası kabul edildi; İtalyanca yazılan ilk anayasa, Corte başkent olmak üzere Paoli cumhuriyetini düzenledi.» (m-026262, devletler.js, 1755-11-18) kaynak sayılmayan atıf: https://en.wikipedia.org/wiki/Corsican_Republic (Carrington 1973)" },
 
 
 { kimlik:"m-014012","toprak":false,  taraflar:["cenova"], t:"1782-10-27",
@@ -690,13 +670,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   kaynak:"Niccolo Paganini: celebre violinista genovese (Italyanca biyografi, archive.org tam metin, ~1903) https://archive.org/details/niccolopaganini00brungoog - kitapta Vico Fosse del Colle 38 Cenova'daki dogum evi kitabesi: 'il giorno XXVII di ottobre dell'anno MDCCLXXXII nacque Niccolo Paganini' - 27 Ekim 1782 teyit (yazar adi okunmadi; kitabe alintisi)" },
 
 
-{ taraflar: ["ligurya-cumhuriyeti", "fransa-cumhuriyet"], kimlik:"m-014486", ic_not:"Gün: Treccani Enciclopedia Italiana «Napoleone I»: «riunì Genova all'impero (4 giugno 1805)» — ilhak tasarrufu; Apennins, Gênes ve Montenotte departmanlarının düzenlenmesi 4 Ekim 1805'tedir ve ayrı bir olaydır (Treccani'nin iki maddesi iki ayrı olayı tarihliyor).","toprak":true,  t:"1805-06-04",
-  b:"Ligurya'nın Fransa'ya ilhakı — devlet olarak varlığın bitişi",
-  tur:"son", onem:4, dunya:2, kapsam:"ic",
-  etiket:["isgal","son","konu-askeri","konu-siyasi"],
-  yer_id:"Cenova",
-  d:"Napolyon, sekiz yıllık Ligurya Cumhuriyeti'ni de kaldırıp toprakları doğrudan Fransa İmparatorluğu'na kattı; Cenova bir Fransız departmanının merkezi oldu. Şehrin kendi adına hiçbir siyasî organı kalmadı. Bin yıllık kesintisiz devlet geleneği burada kapanır.",
-  kaynak:"Graziani, Histoire de Gênes · Treccani, Enciclopedia Italiana, «Napoleone I»: «riunì Genova all'impero (4 giugno 1805)»" },
 
 { taraflar: ["sardinya-piyemonte"], kimlik:"m-014785","toprak":true,  t:"1815-06-09",
   b:"Viyana Kongresi senedi: Cenova'nın Sardinya-Piyemonte'ye verilmesi onaylandı",
@@ -1178,13 +1151,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Fransız ordusu dükalığı işgal etti, dük kaçtı ve topraklar aynı yıl Cispadan Cumhuriyeti'ne katıldı; İtalyan üç renkli bayrağı ilk kez bu cumhuriyette kabul edildi. Este devleti beş yüz elli altı yıl sonra ilk kez ortadan kalktı. Napolyon Este koleksiyonlarının bir bölümünü Paris'e taşıttı.", ic_not_d:"LAB-3112 düzeltme: «ertesi» → «aynı»; dayanak: k: Cispadana birliği oylaması 16 Ekim 1796 (işgal 6 Ekim 1796)",
   kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: Dük Ercole III 7 Mayıs 1796'da Venedik'e kaçtı; Fransız işgali 6 Ekim 1796; Bonaparte kararnamesi 4 Ekim; Cispadana birliği oylaması 16 Ekim 1796 [atlas günü 1796-06-19 idi, kaynağa göre 1796-10-06 yapıldı]" },
 
-{ kimlik:"m-014746","toprak":true,  taraflar:["ferrara"], t:"1814-07-15",
-  b:"Este-Habsburg hânedanının Modena'da restorasyonu",
-  tur:"kurulus", onem:4, dunya:1, kapsam:"ic",
-  etiket:["restorasyon","hanedan","konu-siyasi","konu-hanedan","konu-imar"],
-  yer_id:"Modena",
-  d:"Viyana düzeniyle dükalık yeniden kuruldu ama tahta bu kez Avusturya arşidükü IV. Francesco geçti — eski Este soyu kadın hattından Habsburglara bağlanmıştı. Yeni dük İtalya'nın en sert muhafazakâr yöneticilerinden oldu. Bağımsız görünen dükalık artık fiilen bir Avusturya uydusuydu.",
-  kaynak:"Enciclopedia Italiana «MODENA» (Longhena, Fava, Sorbelli ve ark.; 1934), https://www.treccani.it/enciclopedia/modena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 19 Temmuz 1814 (Francesco IV Modena'ya coşkuyla girdi); Avusturyalılar 7 Şubat 1814'te Modena'yı işgal edip onu ilan etti; buna karşı DBI «FRANCESCO IV d'Austria-Este» ve Enciclopedia Italiana'nın IV. Francesco maddesi şehre girişi 15 Temmuz 1814'e koyar, atlas günü bu iki kaynakla korunur (https://www.treccani.it/enciclopedia/francesco-iv-d-austria-este-duca-di-modena-e-reggio_(Dizionario-Biografico)/)" },
 
 { kimlik:"m-015113","toprak":false,  taraflar:["ferrara"], t:"1831-02-03",
   b:"Modena ayaklanması ve Ciro Menotti'nin idamı",

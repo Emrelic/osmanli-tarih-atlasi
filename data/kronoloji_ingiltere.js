@@ -1138,11 +1138,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Disraeli hükümetinin çıkardığı yasayla Kraliçe Victoria'ya Hindistan İmparatoriçesi unvanı verildi; unvan resmen 1 Ocak 1877'de Delhi'de düzenlenen büyük bir törenle ilan edildi. Unvan, Britanya'nın Hindistan üzerindeki hâkimiyetini sembolik olarak da pekiştirdi.",
   kaynak:"el-kitabi" },
 
-{ kimlik:"m-016156","toprak":false,  t:"1878-06-04", antlasma_id:"kibris-1878", b:"Kıbrıs Sözleşmesi — adanın idaresi Britanya'ya devredildi", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","toprak-kazanc","birlesik-krallik","konu-askeri","konu-diplomasi"],
-  yer_id:"Lefkoşa",
-  d:"Berlin Kongresi öncesinde imzalanan gizli sözleşmeyle Osmanlı Devleti, Rusya'ya karşı Britanya desteği karşılığında Kıbrıs'ın idaresini (egemenlik Osmanlı'da kalmak üzere) Britanya'ya devretti. Ada, 1914'te Osmanlı'nın Almanya yanında savaşa girmesiyle resmen ilhak edilecekti.",
-  kaynak:"ingiltere (TDV)" },
 
 { kimlik:"m-016162","toprak":true,  t:"1878-07-13", b:"Berlin Antlaşması", tur:"antlasma",
   onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","diplomasi","birlesik-krallik","konu-diplomasi"],
@@ -1486,11 +1481,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"'Son Llywelyn' olarak anılan Galler Prensi Llywelyn ap Gruffudd, I. Edward'ın istilası sırasında Powys'te bir pusuda öldürüldü. Ölümü, yüzyıllardır süren Galler prensliklerinin bağımsız siyasî varlığının fiilî sonu sayılır.",
   kaynak:"Dictionary of Welsh Biography, «LLYWELYN ap GRUFFYDD ('Llywelyn the Last')» https://biography.wales/article/s-LLYW-APG-1200.html — «Llywelyn was killed on 11 December 1282» ; el-kitabi", yer_kon:[52.098,-3.552] },
 
-{ kimlik:"m-007696", t:"1283-10-03", b:"Dafydd ap Gruffudd idam edildi", tur:"son",
-  onem:4, dunya:1, kapsam:"dis", etiket:["siyaset","galler","konu-siyasi","konu-kisiler"],
-  gun:"3 Ekim 1283 (Jülyen) — Shrewsbury",
-  d:"Llywelyn'in kardeşi ve ardılı Dafydd ap Gruffudd, direnişi birkaç ay daha sürdürdükten sonra yakalanıp Shrewsbury'de vatana ihanetten idam edildi — bu ceza yöntemi (asılıp bağırsakları çıkarılıp parçalanma) İngiliz hukukunda ilk kez böyle üst düzey bir mahkûma uygulandı. İdamıyla bağımsız Galler hanedan hattı fiilen tükendi.",
-  kaynak:"el-kitabi · Dictionary of Welsh Biography (Llyfrgell Genedlaethol Cymru), 'Dafydd ap Gruffydd': \"on 3 October 1283\" idam; Haziran 1283'e kadar direndi", yer_id:"Shrewsbury" },
 
 { kimlik:"m-007891","toprak":false,  t:"1301-02-07", b:"Galler Prensi unvanı ilk kez İngiliz veliahtına verildi", tur:"idari",
   onem:4, dunya:1, kapsam:"dis", etiket:["idari","siyaset","galler","konu-siyasi","konu-idari"],

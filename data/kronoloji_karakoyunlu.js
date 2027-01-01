@@ -385,11 +385,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"851 (1447) yılında Timurlu hükümdarı Şâhruh'un ölümü üzerine Cihan Şah, Timurlu vesâyetinden tamamen kurtularak Sultâniye ve Kazvin'i topraklarına kattı. Otuz yıldır Karakoyunlu'yu bağlayan Timurlu üstünlüğü böylece sona erdi; Cihan Şah bundan sonra İran'ın en güçlü hükümdarıdır.", ic_not_d:"⚠️ `dunya:1` değeri var olan kronoloji dosyalarından DEVRALINDI.",
   kaynak:"karakoyunlular · cihan-sah · TDV `timurlular`: \"Şâhruh, 1446’da kendisine karşı ayaklanan torunu Sultan Muhammed üzerine gittiği sırada Rey yakınında öldü (12 Mart 1447).\"", ic_not_kaynak:"daha önce künyede 1447-01-01 yazılıydı, kaynaksızdı" },
 
-{ kimlik:"m-009676","toprak":true,  t:"1450-01-01", b:"Erzincan Karakoyunlu'ya geçti", gun:"H. 854 / 1450", ic_not_gun:"H. 854 / 1450 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular`, `cihan-sah` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak","fetih","akkoyunlu","konu-askeri"],
-  yer_id:"Erzincan",
-  d:"854 (1450) yılında Cihan Şah Erzincan'ı ele geçirdi. Akkoyunlu nüfuz sahasındaki bu şehrin alınması, iki hanedan arasındaki mücadeleyi yeniden alevlendirdi ve genç Uzun Hasan'ın yükselişine giden krizi başlattı.",
-  kaynak:"akkoyunlular · uzun-hasan" },
 
 { kimlik:"m-009786","toprak":false,  t:"1457-06-01", b:"Tarhanoğlu Rüstem, Uzun Hasan'a Âmid önünde yenildi", ic_not_ham_gun:"Receb 861 / Haziran 1457 — ay hassasiyeti · ay TDV'de var, gün yok (`karakoyunlular`, `uzun-hasan`, `cihan-sah`, `akkoyunlular`)", gun:"Receb 861 / Haziran 1457 (günü bilinmiyor)", tur:"kayip",
   onem:5, dunya:2, kapsam:"dis", etiket:["askeri","savas","akkoyunlu","konu-askeri"],

@@ -114,12 +114,6 @@ window.KRONOLOJI_POLONYA = [
   kaynak:"USHMM Encyclopedia, 'Invasion of Poland, Fall 1939' (encyclopedia.ushmm.org/content/en/article/invasion-of-poland-fall-1939): \"On September 1, 1939, Germany invaded Poland... at dawn on September 1, 1939, with an advance force consisting of more than 2,000 tanks supported by nearly 900 bombers and over 400 fighter planes\"",
   ic_not:"Gün USHMM ve German-Soviet Pact maddesinde tutarlı (1 Eylül 1939). İngiltere-Fransa savaş ilanı (3 Eylül) bu maddeye yazılmadı (okunmadı).", yer:"Varşova, Suwałki" },
 
-{ kimlik:"m-039250","toprak":true,  t:"1939-09-17", b:"Sovyetler Birliği Polonya'ya doğudan girdi", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis",
-  etiket:["askeri","sovyet","polonya","dunya-savasi"],
-  yer_id:"Lvov",
-  d:"Polonya batıdan Alman saldırısı altındayken Sovyetler Birliği 17 Eylül 1939'da doğudan istila etti ve Polonya'nın kaderini mühürledi. Riga Barışı sınırı fiilen kalktı; Eylül sonunda Almanya ile Sovyetler Polonya'yı Bug nehri hattında paylaştı.",
-  kaynak:"USHMM Encyclopedia, 'Invasion of Poland, Fall 1939': \"On September 17, 1939, the Soviet Union invaded eastern Poland, sealing Poland's fate\"; USHMM 'German-Soviet Pact': \"Germany and the Soviet Union partitioned Poland on September 29, 1939. The demarcation line was along the Bug River\"; Library of Congress Poland study: \"invading from the east on September 17\"; Encyclopedia of Ukraine 'Riga, Peace Treaty of': Riga sınırı \"remained valid until 17 September 1939\"",
-  ic_not:"ÇİFT/ÜÇLÜ TEYİT: USHMM + LoC + Encyclopedia of Ukraine (17 Eylül 1939). yer_id Lviv simgeseldir (doğu Galiçya); asıl alan Batı Ukrayna/Batı Belarus." },
 
 { kimlik:"m-039269","toprak":false,  t:"1943-04-19", b:"Varşova Gettosu Ayaklanması başladı", tur:"isyan", onem:4, dunya:4, kapsam:"ic",
   etiket:["direnis","yahudi","polonya","dunya-savasi"],

@@ -1699,7 +1699,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "kimdir-valerianus",
   "baslik": "Valerianus kimdir?",
   "olay": [
-   "0260-01-01|Edessa Savaşı: I. Şâpûr Roma imparatoru Valerianus'u yenip esir aldı"
+   "0260-01-01|Edessa Savaşı: Şapur I Roma imparatoru Valerianus’u yakalayıp esir aldı"
   ],
   "kisa": "Valerianus, imparatorluğu oğlu Gallienus ile paylaşan ve Sasanilere esir düşen Roma imparatorudur.",
   "metin": "Soylu bir aileden gelen Valerianus, Decius döneminde yönetimde önemli bir yer tuttu. 253'te Raetia'daki askerler onu imparator ilan etti, Senato da tanıdı. Sınırlar aynı anda birçok yerden zorlandığı için oğlu Gallienus'u ortak yaptı; Batı'yı ona bırakıp Doğu'yu üstlendi. Sasani hükümdarı I. Şapur'a karşı Suriye'de başarılar kazandı. 257 ve 258 fermanlarıyla Hristiyanlara karşı kovuşturma başlattı; ikinci ferman din adamlarına ölüm cezası getirdi. Ordusu salgınla sarsılmışken Edessa'nın yardımına gitti ve 260 dolayında esir düştü; ömrü esarette bitti. Yakalanışının ayrıntısı belli değildir.",

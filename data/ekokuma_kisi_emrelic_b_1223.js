@@ -391,7 +391,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-sapur-1",
   "baslik": "I. Şâpûr kimdir?",
   "olay": [
-   "0260-01-01|Edessa Savaşı: I. Şâpûr Roma imparatoru Valerianus'u yenip esir aldı",
+   "0260-01-01|Edessa Savaşı: Şapur I Roma imparatoru Valerianus’u yakalayıp esir aldı",
    "0272-01-01|I. Şâpûr öldü"
   ],
   "kisa": "Sâsânî devletinin ikinci hükümdarı; Roma imparatoru Valerianus'u esir alan şah.",
@@ -406,7 +406,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-sapur-1",
   "baslik": "I. Şâpûr nasıl hatırlandı?",
   "olay": [
-   "0260-01-01|Edessa Savaşı: I. Şâpûr Roma imparatoru Valerianus'u yenip esir aldı",
+   "0260-01-01|Edessa Savaşı: Şapur I Roma imparatoru Valerianus’u yakalayıp esir aldı",
    "0272-01-01|I. Şâpûr öldü"
   ],
   "kisa": "Kendi anıtlarında muzaffer kral; Romalı ve Hristiyan yazarlarda hile ve ilahi ceza anlatıları.",

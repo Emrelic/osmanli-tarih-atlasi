@@ -40,7 +40,7 @@ window.EKOKUMA_ITALYA_BIRLIK_1214 = [
 
 { id:"itb14-roma-cumhuriyeti-fransa-1849", tur:"tartisma",
   baslik:"Cumhuriyetle yönetilen Fransa, Roma Cumhuriyeti'ni neden yıktı?",
-  olay:["1849-07-03|Fransız müdahalesiyle Roma Cumhuriyeti"],
+  olay:["1849-07-03|Fransız ordusu Roma'ya girdi: Roma Cumhuriyeti sona erdi, Papalık yönetimi geri geldi"],
   kisa:"Louis Napolyon hem Katolik muhafazakârların desteğini istiyor hem de Avusturya'nın İtalya'da güçlenmesini önlemeye çalışıyordu.",
   metin:"Papa IX. Pius Kasım 1848'de ayaklanan Roma'dan kaçtı, Şubat 1849'da şehirde cumhuriyet ilan edildi. Papa Katolik devletlerden yardım istedi. Fransa da o sırada bir cumhuriyetti, ama Cumhurbaşkanı Louis Napolyon içeride Katolik muhafazakârların desteğini arıyor, İtalya'yı Avusturya'ya bırakmak da istemiyordu. General Oudinot'nun askerleri direniş beklemiyordu; 30 Nisan'da Garibaldi'nin de savaştığı surların önünde geri püskürtüldüler. Roma ancak 3 Temmuz'da düştü. Aynı saatlerde cumhuriyetin meclisi, son bir meydan okumayla yeni anayasasını ilan ediyordu.",
   kesinlik:"kesin",

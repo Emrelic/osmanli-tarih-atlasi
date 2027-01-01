@@ -167,10 +167,6 @@ window.KRONOLOJI_PORTEKIZ = [
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Cartaz sisteminin 1502'de Vasco da Gama'nın ikinci seferiyle başlatılması — çoklu akademik özet kaynak)" },
 
 
-{ kimlik:"m-010425","toprak":false,  t:"1505-08-14", b:"Mombasa'nın top ateşiyle yağmalanması", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Mombasa",
-  etiket:["askeri","konu-askeri"],
-  d:"Kilve'den sonra Mombasa'ya gelen Almeida filosu, vasallık teklifini reddeden şehri top ateşine tutup işgal etti; şehir yağmalandı. Doğu Afrika kıyısındaki bu sert gösteri, Portekiz'in Hint Okyanusu deniz yolunu her iki kıyıdan da denetleme stratejisinin bir parçasıydı.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama ('Battle of Mombasa (1505)' — akademik özet kaynak)" },
 
 { kimlik:"m-010465","toprak":false,  t:"1508-03-01", b:"Chaul Deniz Savaşı — Hint Okyanusu'nda ilk Portekiz yenilgisi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Çaul (Chaul)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -457,10 +453,6 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Yeni cumhuriyet, Katolik Kilisesi'nin devlet üzerindeki tarihî nüfuzunu kırmak için kilise ile devleti ayıran, dinî eğitimi kamu okullarından çıkaran ve din adamlarının maaşlarını kesen kapsamlı bir laiklik yasası çıkardı. Reform, muhafazakâr köylü kesimlerle cumhuriyetçi kentli seçkinler arasındaki ayrışmayı derinleştirdi.",
   kaynak:"Assembleia da República (parlamento.pt), 'Lei da Separação do Estado das Igrejas': Afonso Costa'nın 20 Nisan 1911 tarihli kanun hükmünde kararnamesi" },
 
-{ kimlik:"m-017117","toprak":false,  t:"1916-03-09", b:"Almanya, Portekiz'e savaş ilan etti — I. Dünya Savaşı'na giriş", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Lizbon",
-  etiket:["askeri","diplomasi","konu-askeri","konu-diplomasi"],
-  d:"İngiltere'nin talebiyle Lizbon limanındaki otuz altı Alman ve Avusturya-Macaristan gemisine el konulması üzerine Almanya, Portekiz'e resmen savaş ilan etti; Portekiz karşılık verip müttefiklere katıldı. Angola ve Mozambik sınırlarında Almanlarla çatışmalar 1914'ten beri sürüyordu; savaş ilanı bunu resmî bir cepheye dönüştürdü.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Almanya'nın Portekiz'e savaş ilanı, 9 Mart 1916)" },
 
 { kimlik:"m-017186","toprak":false,  odak_yer:["Lizbon"], t:"1917-02-01", b:"Portekiz Seferi Kolordusu Batı Cephesi'ne gönderildi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],

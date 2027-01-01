@@ -271,13 +271,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   gun:"gün komşudan: murabitlar (TDV murabitlar '12 Receb 479 / 23 Ekim 1086') · TDV tekrur yalnız yıl verir",
   ic_not_t:"Savaşın kendisi ONCE1281-AVRUPA dosyasında (murabitlar tarafıyla); bu madde yalnız TEKRÛR'un katılımıdır, taraf olarak yalnız tekrur-kralligi verildi — mükerrer olmasın." },
 
-{ kimlik:"m-006988","toprak":true,  t:"1240-01-01", b:"Mali İmparatorluğu Gāne'nin son bakiyelerini ele geçirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Batı Sudan (eski Gāne toprakları)", taraflar:["mali-imparatorlugu"],
-  odak_yer:["Nema","Tişît"],
-  d:"Murâbıt fethinden sonra Mema Tunkara, Susu Kante, Hingui Niakhaté ve Diara adlı dört küçük krallığa ayrılmış olan eski Gāne toprakları, Kirina zaferinden beş yıl sonra tamamen Mali İmparatorluğu'nun eline geçti.",
-  kaynak:"TDV: mali (MALİ) — 'Gāne, 1240 yılında Mali İmparatorluğu tarafından topraklarının tamamının ele geçirilmesiyle tarih sahnesinden silindi'",
-  gun:"1240 — TDV yıl verir",
-  ic_not_t:"gane künyesi t:1076 (başşehrin Murâbıtlarca alınışı = devletin sonu) ⇒ bu madde gane'ye BAĞLANMADI. 1076 ile 1240 İKİ AYRI OLAYDIR (KUNYE.json gane ic_not_t)." },
 
 { kimlik:"m-007223","toprak":false,  t:"1255-01-01", b:"Suncata Keita öldü; Mali tahtına oğlu Mense Vâli geçti", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Niani", taraflar:["mali-imparatorlugu"],

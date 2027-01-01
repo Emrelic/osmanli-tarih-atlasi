@@ -725,7 +725,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-verdun-1916-seyir", tur:"savas-hikayesi",
   baslik:"Verdun 1916: Alman üstünlüğüyle başlayan, Pétain'in direnişiyle dönen savaş",
-  olay:["1916-02-21|Verdun Savaşı'nın başlaması"],
+  olay:["1916-02-21|Verdun Muharebesi başladı"],
   kisa:"Verdun'de savaş Almanya lehine başladı, Pétain komutasında Fransız direnişi önce durdurdu, sonunda iki taraf siperlerine döndü.",
   metin:"Norman Stone'un Birinci Dünya Savaşı kitabına yazılan bir değerlendirmeye göre (Tarih Kritik 8/1, 2022), Verdun Savaşı 1916'nın en önemli muharebelerindendir; Almanya'nın savaşı bir an önce bitirme çabalarından biridir ve başta Almanların lehine seyreder. Sonradan Fransız ulusal kahramanı olan General Philippe Pétain önderliğindeki Fransız ordusu direnerek savaşı kazanır; iki taraf siperlerine geri döner. Ardından Müttefiklerin karşı saldırıları ve Somme Savaşı gelir, yüz binlerce asker ölür. Başlangıç günü (21 Şubat 1916) bu kaynakta yoktur; kronolojiden alınmıştır. Muharebenin ayrıntılı seyri, mevzi adları ve gün gün gelişmesi okunan kaynaklarda yer almaz.",
   kesinlik:"yaklaşık",
@@ -735,7 +735,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-verdun-1916-rakam", tur:"savas-hikayesi",
   baslik:"Verdun 1916: 'yaklaşık 500.000 ölü' iddiası ve eksik rakamlar",
-  olay:["1916-02-21|Verdun Savaşı'nın başlaması"],
+  olay:["1916-02-21|Verdun Muharebesi başladı"],
   kisa:"Bir kitap değerlendirmesi Verdun'de 500.000 civarında insanın öldüğünü yazar; tarafların ayrı kayıpları okunan kaynakta yok.",
   metin:"Sosyal ve Kültürel Araştırmalar Dergisi'nde (SKAD, cilt I, sayı 2, 2015, s.187-196) yayımlanan bir kitap değerlendirmesi, Verdun için Marne muharebeleriyle birlikte anlatılan eserden şöyle aktarır: Verdun, 'bu ismin hakkını veren' bir çarpışmaydı ve 500.000 civarında insan yaşamını yitirdi; Almanlar İngiliz ve Fransızları bu savaşta 'adeta gaza boğmuştu'. Yazar, kaybın Almanya ve Fransa arasındaki dağılımını, yaralı ve esir sayısını vermez. Bu rakam muharebe boyunca (Şubat-Aralık 1916) toplam ölü iddiasıdır; kitap değerlendirmesinden alındığı için ikincil bir aktarımdır ve kesin sayı olarak okunmamalıdır. Tarafların ordu büyüklükleri kaynakta yok.",
   kesinlik:"yaklaşık",

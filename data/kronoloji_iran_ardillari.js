@@ -732,11 +732,7 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   ic_not_ham3_d:"Azerbaycan'ı da hâkimiyeti altına almak amacıyla Tebriz'i istilâ eden Mübârizüddin şehri elinde tutmaya muvaffak olamadı ve bölge Celâyirli Şeyh Üveys'in eline geçti. TDV `tebriz` maddesinin verdiği el değiştirme sırasının (Çobanlı → Altın Orda → Muzafferî → Celâyirli) üçüncü halkası budur ve süresi bir mevsimden kısadır.", d:"Azerbaycan'ı da hâkimiyeti altına almak amacıyla Tebriz'i istilâ eden Mübârizüddin şehri elinde tutmaya muvaffak olamadı ve bölge Celâyirli Şeyh Üveys'in eline geçti. Tebriz'in el değiştirme sırasının (Çobanlı → Altın Orda → Muzafferî → Celâyirli) üçüncü halkası budur ve süresi bir mevsimden kısadır.",
   kaynak:"muzafferiler", ic_not_d:"LAB2-3112 d’den taşındı: DV maddesinin verdiği" },
 
-{ taraflar: ["muzafferi"], kimlik:"m-008553","toprak":false,  t:"1358-01-01", b:"Şah Şücâ' babasını hal'edip gözlerine mil çektirdi", gun:"H. 759 / 1358", ic_not_gun:"H. 759 / 1358 — yıl hassasiyeti · eski t 1358-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `muzafferiler`, `ilhanlilar`, `celayirliler`, `serbedariler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"hukumdar",
-  onem:5, dunya:1, kapsam:"ic", etiket:["hukumdar","ic-savas","siyaset","taht-kavgasi","konu-askeri","konu-siyasi","konu-isyan","konu-hanedan"],
-  yer_id:"Isfahan",
-  d:"Mübârizüddin 759'da (1358) İsfahan'a geldiğinde oğlu Şah Şücâ' tarafından hal'edilerek gözlerine mil çektirildi; önce Fars'taki Kal'a-i Sefîd'e, taraftarlarının onu tekrar tahta çıkarma girişimleri üzerine Kal'a-i Bûm'a sürüldü ve oradaki zindanda öldü (765/1364). Muzafferî hânedanının bütün tarihi bu sahnenin tekrarıdır: iktidar hep aileden birine karşı kazanılır.",
-  kaynak:"muzafferiler" },
+{ taraflar:["muzafferi"], kimlik:"m-008553", toprak:false, t:"1358-01-01", b:"Şah Şücâ' babasını hal'edip gözlerine mil çektirdi", gun:"H. 759 / 1358", ic_not_gun:"H. 759 / 1358 — yıl hassasiyeti · eski t 1358-06-01'in AYI kaynakta YOK (d ve TDV yalnız yıl veriyor; TDV `muzafferiler`, `ilhanlilar`, `celayirliler`, `serbedariler` …) → yıla indirildi (KRONO-DOGU-ISLAM-0929)", tur:"hukumdar", onem:5, dunya:1, kapsam:"ic", etiket:["hukumdar", "ic-savas", "siyaset", "taht-kavgasi", "konu-askeri", "konu-siyasi", "konu-isyan", "konu-hanedan"], yer_id:"Isfahan", d:"Mübârizüddin 759'da (1358) İsfahan'a geldiğinde oğlu Şah Şücâ' tarafından hal'edilerek gözlerine mil çektirildi; önce Fars'taki Kal'a-i Sefîd'e, taraftarlarının onu tekrar tahta çıkarma girişimleri üzerine Kal'a-i Bûm'a sürüldü ve oradaki zindanda öldü (765/1364). Muzafferî hânedanının bütün tarihi bu sahnenin tekrarıdır: iktidar hep aileden birine karşı kazanılır.", kaynak:"muzafferiler", odak_yer:["Şiraz"], ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Mübârizüddin, kendi oğlu Şah Şücâ‘ tarafından tahttan indirilip gözlerine mil çektirildi (759)» (m-024008, devletler.js, 1358-01-01)" },
 
 { kimlik:"m-008567","toprak":false,  taraflar:["muzafferi"], t:"1359-01-01", b:"Şah Şücâ' Şîraz'ı merkez yaptı ve kardeşlerini valiliklere dağıttı", gun:"1359", ic_not_gun:"1359 — yıl hassasiyeti · TDV `muzafferiler`, `ilhanlilar`, `celayirliler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"idari",
   onem:3, dunya:1, kapsam:"ic", etiket:["idari","siyaset","konu-siyasi","konu-idari"],
@@ -1064,11 +1060,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
 // ═════════════════════════════════════════════════════════════════════
 
 
-{ taraflar: ["lur-i-kucek"], kimlik:"m-006083","toprak":true,  t:"1184-01-01", b:"Lur-ı Küçek Atabegliği kuruldu — Bersekiyân idaresinin sonu", gun:"1184", ic_not_gun:"1184 — yıl hassasiyeti · TDV `luristan`, `ilhanlilar`, `celayirliler`, `muzafferiler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kurulus",
-  onem:4, dunya:1, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"],
-  yer_id:"", odak_yer:"Luristan",
-  d:"Selçuklular zamanında Bersekiyân adlı bir Türk aşireti Luristan'da yönetimi ele geçirmiş ve hâkimiyetini Lur-ı Kûçek hânedanı zamanına (1184-1597) kadar sürdürmüştü. Luristan'ın kuzey ve batısında kurulan bu atabeglik dört yüz on üç yıl yaşamış, İlhanlı'yı, Timurlu'yu ve Akkoyunlu'yu görmüş, ancak Safevîler'in merkezîleşmesine dayanamamıştır.", ic_not_d:"🔴 YER HAKKINDA: Lur-ı Kûçek'in merkezi Hürremâbâd'dır ve BU AD VERİDE KAYITLI DEĞİLDİR (2610 yerleşim adı tarandı, eşleşme yok). Uydurma yapılmadı, `yer_id` boş bırakıldı ve eksik koordinatöre sayıyla bildirildi.",
-  kaynak:"luristan" },
 
 { kimlik:"m-007883","toprak":true,  taraflar:["lur-i-buzurg"], t:"1300-01-01", b:"Lur atabeglikleri zaman zaman İlhanlı vilâyeti statüsüne girdi", gun:"İlhanlı devri", tur:"idari",
   onem:3, dunya:1, kapsam:"dis", etiket:["idari","itaat","siyaset","konu-siyasi","konu-idari"],

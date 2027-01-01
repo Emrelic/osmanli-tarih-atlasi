@@ -186,7 +186,7 @@ window.OLAY_TARAF = {
  "-0315-01-01|Kassandros Thebai'yi yeniden kurdurdu": ["makedonya-krallik"],
  "-0315-01-01|Çengdu (Chengdu): Qin Devleti dönemi başlar": ["qin-devleti"],
  "-0319-01-01|Triparadeisos Düzenlemesi: Antigonos Monophthalmos Asya stratejosu oldu": ["makedonya-krallik"],
- "-0320-01-01|Maurya İmparatorluğu: Maurya İmparatorluğu: Chandragupta dönemi başlar": ["maurya"],
+ "-0320-01-01|Chandragupta Maurya İmparatorluğu'nu kurdu": ["maurya"],
  "-0320-01-01|Perdikkas'ın Mısır seferi Nil geçişinde başarısız oldu; Perdikkas ordusunun elinde öldü": ["ptolemai"],
  "-0321-01-01|Ptolemaios Kirene'yi (Kyrenaika) Mısır'a kattı": ["ptolemai"],
  "-0321-09-05|Krannon: Lamia Savaşı kaybedildi; Atina'ya Makedon garnizonu girdi, demokrasi askıya alındı": ["makedonya-krallik"],

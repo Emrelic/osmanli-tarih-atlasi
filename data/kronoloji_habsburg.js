@@ -245,10 +245,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Osmanlı ordusu Uyvar'ı (Nové Zámky) aldı ve Habsburg savunma hattı Viyana'ya doğru geriledi. Kalenin düşüşü, Avrupa'da Türk tehdidinin geri döndüğü duygusunu canlandırdı.",
   kaynak:"TDV `uyvar` madde CANLI · TDV `avusturya`: Avusturya \"Uyvar gibi önemli serhad kalelerinden bazılarını elden çıkarmak zorunda\" kaldı", ic_not_kaynak:"depo savaslar.js (1663-09-24)" },
 
-{ kimlik:"m-012659","toprak":false,  t:"1664-08-01", b:"Sen Gotar (St. Gotthard) zaferi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"Montecuccoli komutasındaki imparatorluk ordusu Raab nehri kıyısında Osmanlı ordusunu yendi. Bu, Habsburg'un Osmanlı'ya karşı kazandığı ilk büyük meydan muharebesidir ve Avusturya askerî anlatısında bir dönüşün işareti sayılır.",
-  kaynak:"TDV İslâm Ansiklopedisi, «avusturya» ve «macaristan»: Montecuccoli St. Gotthard'da Köprülüzâde Fâzıl Ahmed Paşa'yı yendi, Vasvár Antlaşması 1664 (9 Ağustos 1664) [yalnız yıl teyitli; savaş günü 1 Ağustos teyitsiz]", yer_kon:[46.94,16.27] },
 
 
 { kimlik:"m-012731","toprak":false,  t:"1671-04-30", b:"Wesselényi tertibinin bastırılması ve Macar anayasasının askıya alınması", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Viyana",
@@ -256,10 +252,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Vasvár'a öfkelenen Macar büyüklerinin tertibi açığa çıkarıldı ve önderleri idam edildi. Viyana bunun ardından Macaristan'da anayasal düzeni askıya alıp doğrudan idare kurdu; bu, Thököly ayaklanmasına ve Macar muhaliflerin Osmanlı'ya sığınmasına yol açtı.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Hungary», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hungary (19.12.2026 okundu). Kaynağın verdiği: 30 Nisan 1671 (Zrinyi ve üç soylunun idamı); anayasal hükümetin askıya alınması EB'de 3 Mart 1673 patent" },
 
-{ kimlik:"m-012825","toprak":false,  t:"1683-07-14", b:"II. Viyana Kuşatmasının başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Viyana",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Merzifonlu Kara Mustafa Paşa'nın ordusu Viyana'yı kuşattı; imparator şehri terk etti ve savunma Starhemberg'in elinde iki ay dayandı. Kuşatma, Avrupa'da Kutsal İttifak'ın kurulmasına giden süreci hızlandırdı.",
-  kaynak:"TDV `avusturya`", ic_not_kaynak:"depo savaslar.js (savas_basi 1683-07-14)" },
 
 { kimlik:"m-012829","toprak":false,  t:"1683-09-12", b:"Viyana'nın kurtarılması — Kahlenberg Muharebesi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Viyana",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],

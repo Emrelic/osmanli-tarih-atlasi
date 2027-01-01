@@ -433,11 +433,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Süleyman Şah Çukurova'ya düzenlediği seferle Tarsus, Adana, Aynizerbâ ve Misis şehir ve kalelerini fethetti (1082-1083).",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-004909","toprak":true,  taraflar:["selcuklu"], t:"1084-12-12", b:"Antakya'nın fethi", tur:"toprak-kazanc",
-  onem:4, dunya:3, kapsam:"dis", etiket:["Antakya", "fetih", "konu-askeri"],
-  yer_id:"Antakya",
-  d:"Antakya halkının şehri teslim edeceği haberi üzerine I. Süleyman Şah oğulları Kılıcarslan ve Dâvud ile birlikte Antakya'ya gitti ve şehri 12 Aralık 1084'te (477) kolayca ele geçirdi.",
-  kaynak:"selcuklular" },
 
 { taraflar: ["selcuklu", "suriye-selcuklu"], kimlik:"m-004941","toprak":false,  t:"1086-06-04", b:"Süleyman Şah'ın Ayn Seylem'de ölümü", tur:"son",
   onem:4, dunya:2, kapsam:"dis", etiket:["Süleyman Şah", "Tutuş", "ölüm", "konu-siyasi", "konu-kisiler"],
@@ -580,17 +575,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Gıyâseddin Keyhusrev, kardeşi II. Süleyman Şah tarafından tahttan indirildi (593/1196); Süleyman Şah kardeşlerinin topraklarını da ele geçirerek ülkenin siyasî birliğini yeniden kurmaya çalıştı.",
   kaynak:"keyhusrev-i" },
 
-{ kimlik:"m-006349","toprak":false,  odak_yer:["Erzurum","Tiflis"], taraflar:["selcuklu"], t:"1202-01-01", b:"II. Süleyman Şah'ın Gürcistan seferi", tur:"savas",
-  onem:2, dunya:1, kapsam:"dis", etiket:["Gürcistan", "sefer", "konu-askeri"],
-  yer_id:"",
-  d:"II. Süleyman Şah 1202'de Gürcistan'a düzenlediği seferden bir netice elde edemedi.",
-  kaynak:"selcuklular", kapsam_genis:true },
 
-{ kimlik:"m-006399","toprak":false,  taraflar:["selcuklu"], t:"1204-01-01", b:"II. Süleyman Şah'ın ölümü, III. Kılıcarslan'ın tahta çıkışı", tur:"hukumdar",
-  onem:2, dunya:1, kapsam:"ic", etiket:["veraset", "III. Kılıcarslan", "konu-kisiler", "konu-hanedan"],
-  yer_id:"Konya",
-  d:"II. Süleyman Şah 1204'te vefat etti; yerine geçen oğlu III. Kılıcarslan'ın yedi sekiz ay süren hükümdarlığı sırasında Isparta yöresi fethedildi.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-006428","toprak":false,  taraflar:["selcuklu"], t:"1204-06-01", b:"I. Keyhusrev'in İstanbul'a sığınması", tur:"vassal",
   onem:2, dunya:2, kapsam:"dis", etiket:["Bizans", "İstanbul", "sürgün", "IV. Haçlı Seferi", "konu-siyasi", "konu-demografi"],
@@ -1475,11 +1460,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Anadolu'da yazılan ilk Türkçe tıp kitaplarının müellifi Hacı Paşa, uzun yıllar bağlı kaldığı Birgi'de vefat etti (827/1424). Mezarı üzerine 1935'te bir mermer anıt dikildi.",
   kaynak:"haci-pasa" },
 
-{ kimlik:"m-009420","toprak":true,  odak_yer:["Aydın","Kuşadası"], taraflar:["aydin"], t:"1426-01-01", kesinlik:"yil", ic_not_t:"1425-06-01 → 1426-01-01: 829 (13 Kasım 1425-1 Kasım 1426) ile TDV cuneyd-bey’in 1426’sının kesişimi, m-009423 ile aynı gün (yıl düzeyi). 1 Haziran 1425 İzmir ve çevresinin alınışıdır (m-009419) · DUZELT-MACAR-3112", b:"Cüneyd Bey'in yakalanıp idam edilmesi, kesin Osmanlı ilhakı", tur:"son",
-  onem:5, dunya:3, kapsam:"ic", etiket:["Cüneyd Bey", "idam", "ilhak", "II. Murad", "konu-siyasi", "konu-kisiler"],
-  yer_id:"", kapsam_genis:true,
-  d:"Cüneyd Bey, Akhisar yakınında uğradığı askerî yenilgi, Ceneviz donanmasının deniz ablukası ve beklediği Karamanoğlu desteğinin gelmemesi üzerine İpsili'de teslim oldu. II. Murad onu yakalatıp bütün ailesiyle birlikte idam ettirdi (829/1425-26); Aydınoğulları toprakları kesin olarak Osmanlı Devleti'ne katıldı.", ic_not_d:"TDV maddesi kesin ayı/günü vermediği için yıl aralığı (1425-26) not düşülmüştür.",
-  ic_not:"M. Adak, «İzmiroğlu Cüneyd Bey», Tarih Araştırmaları Dergisi 41/71 (2022), s. 259 (okundu 30.12.2026): Cüneyd 1425’te yenilip İpsili’ye çekildi, teslimi 1425-26 · Doukas, bölüm 28 (Bonn 1834, s. 192-196; okundu 30.12.2026): Halil Bey, Cüneyd’in oğlunu yendikten sonra Nif’e ve Ayasuluk’a girdi ve bölge kendisine verildi; Cüneyd İpsili’de sonra kuşatıldı · DUZELT-MACAR-3112", kaynak:"cuneyd-bey" },
 
 
 // ═══════════════════ KİLİKYA ERMENİ KRALLIĞI (1199-1375) ═══════════════════
