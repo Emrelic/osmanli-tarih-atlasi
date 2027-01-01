@@ -4458,3 +4458,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-259 (01.01.2027, HAVVA, harita gezisi): m-944102 (Bangalor): Bîcâpûr'un alışı 1644 değil 1638 olabilir; kayıttaki tek dayanak Imperial Gazetteer 1908. Başka kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-260 (01.01.2027, HAVVA, harita gezisi): Bîcâpûr (data/devletler.js:7402) ve Golkonda (m-012351), 1636 Bâbürlü tâbiliği: künyede tâbilik yazılı değil, haritada gösterilip gösterilmeyeceği belirsiz; Golkonda'nın kaynağı (Richards 1993) açılmamış. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-261 (01.01.2027, HAVVA, harita gezisi): Hampi'nin batısı (Bîcâpûr kareleri 011-017): kısmi boyasız alan var, yerleşim noktası eksik mi ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-262 (01.01.2027, HAVVA, harita gezisi): Etowah (data/yerlesimler_kamerika.js:1358): 1733'te İngiltere'ye, 1783'te ABD'ye geçiyor; yöre o dönemde Çeroki yurdu olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-263 (01.01.2027, HAVVA, harita gezisi): m-026811, m-026490 ve m-026994: "dönüm" yazan sayılar gerçekte akre olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-264 (01.01.2027, HAVVA, harita gezisi): Kahnawake (data/yerlesimler_kamerika.js:990): 1667-1777 arası Haudenosaunee sahipliği şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-265 (01.01.2027, HAVVA, harita gezisi): m-026419 (Haudenosaunee, 1777): bütün ülkenin 1 Ocak 1777'de Britanya'ya geçmesi maddede yok, gün künyeden devralınmış. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-266 (01.01.2027, HAVVA, harita gezisi): Powhatan 1614-04-05 karesi: Doğu Yakası'nda boya düz ve çapraz kesiliyor, nedeni ölçülmedi.
