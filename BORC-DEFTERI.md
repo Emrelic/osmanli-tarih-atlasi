@@ -6045,3 +6045,24 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-POSTIT2-0101-09 (1.01.2027, denenmedi): #501 için Crawford, The Fung Kingdom of Sennar okunmadı; kalan leke B-MAC-3012-501 (motor).
 - [ ] B-POSTIT2-0101-10 (1.01.2027): #639 ve #647 yeni künye ve boya bekler: denetim/MOTOR-LISTE-POSTIT2-0101.md. Minsk, Vilnius, Grodno, Šiauliai 1243 için bu turda yeni arama yapılmadı.
 - [ ] B-POSTIT2-0101-11 (1.01.2027): #737 Gwadar’ın 8 Eylül 1958 günü tek dergi makalesine dayanır; UK Treaties kaydı 6739 HTTP 500 verdi: açılamadı. Çâhbahâr’ın Umman dönemi (1792 sonrası, Lorimer s. 603) araştırılmadı.
+
+## DUZELT-BATI3-0101 (KASA’nın Batı Avrupa 2 bulguları, satır 67-113; 1 Ocak 2027, dal duzelt-bati3-0101)
+Hüküm listesi: `denetim/DUZELTME-BATI3-0101.tsv` · motor işi: `denetim/MOTOR-LISTE-BATI3-0101.md`
+- [ ] B-BATI3-0101-01 (denenmedi): satır 76 (habsburg-hollandasi) — Den Briel noktası yok; Hollanda ve Zeeland kentlerinin 1572-1581 isyan dönemi için kent kent gün okunmadı.
+- [ ] B-BATI3-0101-02 (okunmadı): satır 84 (monako) — Ventimiglia, Sanremo, Imperia noktası: Treccani «Ventimiglia» 1505’e dek sık el değişimi anlatır, dilimler gün/yılla yazılamadı.
+- [ ] B-BATI3-0101-03 (denenmedi): satır 88 (luksemburg-kontlugu) — m-023726 kaynağı Vikipedi; akademik kaynak bu turda aranmadı.
+- [ ] B-BATI3-0101-04 (okunmadı): satır 99 (avusturya-hollandasi) — Belçika Birleşik Devletleri’nin künyesi ve boyası yok (MOTOR-LISTE-BATI3-0101).
+- [ ] B-BATI3-0101-05 (okunmadı): Yeni nokta adayları: Agen, Saintes, Angoulême, Rodez, Tarbes (1360-1369), Zutphen, Deventer, Zwolle.
+- [ ] B-BATI3-0101-06 (denenmedi): Guyenne’e 1324-1327 Fransız el koyması; m-024575 ve m-024579 (1451-1452) için akademik kaynak.
+- [ ] B-BATI3-0101-07 (okunmadı): m-023846: 24 Mayıs 1337 gününün dayanağı Sumption açılmadı; Tout yalnız yaz der.
+- [ ] B-BATI3-0101-08 (denenmedi): m-024107, m-025150 (Gelre 1379, 1538), m-024836 (Utrecht 1496), m-024450, m-024496, m-024772, m-025775, m-025868 (Hainaut) Vikipedi’ye dayanıyor.
+- [ ] B-BATI3-0101-09 (okunmadı): Gelre kentlerinin 1480-1492 Habsburg ve 1504-1506 dönemleri; Oversticht’in 1522-1528 Gelre yönetimi: kent günleri yok.
+- [ ] B-BATI3-0101-10 (okunmadı): Monako: 1317-1331 arasındaki kaybın yılı; 1341 satın alması ile 1331 anlatısının çelişmesi; 1918 Fransız himayesinin bitişi; m-028798 kaynağı.
+- [ ] B-BATI3-0101-11 (okunmadı): Konfederasyon dönemi (1642-1649): Tuam, Castlebar, Ennis, Tralee, Mullingar, Cavan, Monaghan, Sligo, Donegal, Omagh, Armagh; m-025668, 025698, 025699 eski takvim günleri ve kaynakları.
+- [ ] B-BATI3-0101-12 (okunmadı): 1792-93: Gent, Brugge, Ypres, Charleroi, Nieuwpoort, Hoogstraten işgal günleri; Leuven’e giriş, Mons ve Tournai’nin boşaltılma günü.
+- [ ] B-BATI3-0101-13 (okunmadı): Avignon 1476-1483 ve 1536 Fransız işgallerinin günleri.
+- [ ] B-BATI3-0101-14 (okunmadı): Besançon’un 1668 teslimi 6 mı 7 Şubat mı (Rousset kapı önüne varışı 6 Şubat verir).
+- [ ] B-BATI3-0101-15 (bulunamadı): m-015117 (Leopold’ün yemini, 21 Temmuz 1831): Treccani «Belgio» günü vermiyor, Leopold maddesi boş döndü; Britannica ve Vikipedi kaynağı duruyor.
+- [ ] B-BATI3-0101-16 (okunmadı): m-013772: 10 Mayıs 1765 kraliyet onayı günü; manxnotebook sayfası yalnız yılı verir.
+- [ ] B-BATI3-0101-17 (okunmadı): Castell y Bere’nin 1404-1409 durumu Harlech’ten devralındı; kaleye özgü cümle yok.
+- [ ] B-BATI3-0101-18 (bulunamadı): Monako etiketinin anahtarı «Monako (Monaco-Ville Kayaligi)» Türkçe harfsiz; yeniden adlandırma motor girdisini de etkilediği için ayrı iş.

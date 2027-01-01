@@ -284,7 +284,7 @@ window.KRONOLOJI_COK_HOLLANDA = [
   onem:3, dunya:2, kapsam:"dis", etiket:["hukumdar","konu-siyasi","benelux"],
   devlet:"belcika", devletler:["belcika"], yer_id:"Brüksel",
   gun:"21 Temmuz 1831",
-  d:"Ulusal Kongre'nin seçtiği Saxe-Coburg'lu Leopold 21 Temmuz 1831'de Brüksel'de anayasaya yemin edip taç giydi (bugünkü Belçika ulusal bayramı). Hollanda'nın 2-12 Ağustos 1831 'On Gün Seferi' ancak Fransız-İngiliz müdahalesiyle durdu.",
+  d:"Ulusal Kongre'nin seçtiği Saxe-Coburg'lu Leopold 21 Temmuz 1831'de Brüksel'de anayasaya yemin etti (bugünkü Belçika ulusal bayramı). Hollanda'nın 2-12 Ağustos 1831 'On Gün Seferi' ancak Fransız-İngiliz müdahalesiyle durdu.",
   kaynak:"Britannica «Leopold I (king of Belgium)»; Wikipedia «Leopold I of Belgium» · ikincil kaynak" },
 
 { kimlik:"m-018098","toprak":false,  t:"1940-05-14", b:"Rotterdam bombalandı", tur:"savas",

@@ -3499,3 +3499,21 @@ Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık
 
 ## Ç-POSTIT2-0101-3 — Ural ve Sibirya 1919-1920 günleri (1 Ocak 2027)
 Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün veren okunmuş kaynak yok, tek kaynaklı. Perm: 3 Temmuz 1919 (Stewart) · 1 Temmuz (Başkurt Ansiklopedisi, KASA okuması 30.12.2026). Çita: partizanlar 20-21 Ekim 1920 gecesi girdi (Stewart) · haritada 10 Kasım 1920. KARAR: Perm 3 Temmuz; Çita değişmedi, ikinci kaynak bulunamadı. DURUM: AÇIK.
+
+## Ç-BATI3-0101-1 — Avignon’un 1768 işgali: 11 Haziran / 11 Aralık (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Avignone»: karar 9 Haziran, işgal «dall’11 dicembre seguente» · Joudou s. 413: «Louis XV s’étant emparé d’Avignon le 11 juin 1768». KARAR: 11 Haziran (karardan iki gün sonra; Treccani’de ay yanlışı olası). DURUM: AÇIK (üçüncü kaynak okunmadı).
+
+## Ç-BATI3-0101-2 — Avignon’un ikinci işgali: 1668-1669 / 1688-1689 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «2 ottobre 1668 … 20 ottobre 1669» · Pastor XXXII: La Trousse 13 Eylül 1688’de buyruk aldı, Ekim 1688’de kenti aldı; anlatılan regalia ve elçilik çekişmesi 1688’dedir. KARAR: 1688-10 (ay) ve 1689-10-20. DURUM: KAPALI (yıl).
+
+## Ç-BATI3-0101-3 — Ypres 1302’de ne zaman taraf değiştirdi (1 Ocak 2027, DUZELT-BATI3-0101)
+Pirenne I iki ayrı şey söyler: s. 419 (mayıs) zanaatkârlar kapıları Gui de Namur’a açtırdı; zafer anlatısında Ypres patriciyenin elindeydi, haber gelince zanaatkârlar yönetimi devirdi. KARAR: harita 11 Temmuz 1302’de kalır, madde Ypres’i anmaz. DURUM: AÇIK.
+
+## Ç-BATI3-0101-4 — Champagne’ın Fransa tacına katılması: 1284 / 1314 / 1364 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Champagne»: 1284 kişisel birlik, kesin katılım 1364 · eski madde 1314 (özet sayfa). KARAR: renk 1284’ten Fransa, metinde 1364. DURUM: KAPALI.
+
+## Ç-BATI3-0101-5 — Utrecht’in V. Karl’a geçişi: 20 / 21 Ekim 1528 (1 Ocak 2027, DUZELT-BATI3-0101)
+eski kayıt 20 Ekim (Vikipedi) · Pirenne III ve Treccani «Utrecht» 21 Ekim. KARAR: 21 Ekim, çift teyit. DURUM: KAPALI.
+
+## Ç-BATI3-0101-6 — Monako’nun Grimaldilere dönüşü: 1331 / 1341 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Principato di Monaco»: 1317 ve 1331’de geri alındı · Treccani «Grimaldi»: Carlo 1341’de Spinola’lardan satın aldı. KARAR: 1317-1357 Grimaldi, beyanlı. DURUM: AÇIK.

@@ -145,9 +145,9 @@ window.KRONOLOJI_FRANSA = [
   kaynak:"Larousse, Encyclopédie, «jacquerie» https://www.larousse.fr/encyclopedie/divers/jacquerie/62999 — «Le premier effroi des Jacques se produit à Saint-Leu-d'Esserent ... le 28 mai 1358» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", kapsam_genis:true },
 
 { kimlik:"m-008579","toprak":true,  t:"1360-05-08", b:"Brétigny Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Fransa, Aquitaine'in tam egemenliğini İngiltere'ye bırakmayı ve Kral II. Jean için ağır bir fidye ödemeyi kabul etti; buna karşılık Edward Fransa tacı üzerindeki iddiasından vazgeçti. Antlaşma savaşı yalnız geçici olarak durdurdu; on yıl içinde çatışmalar yeniden başladı.",
-  kaynak:"Larousse, Encyclopédie, «traité de Brétigny» https://www.larousse.fr/encyclopedie/divers/Br%c3%a9tigny/110149 — «traité de Brétigny (8 mai 1360)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_kon:[48.47,1.47] },
+  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi","toprak-kazanc","ingiltere"],
+  d:"Ön anlaşma, Fransa'nın güneybatıdaki geniş topraklarını tam egemenlikle İngiltere'ye bırakıyordu. Kral II. Jean'ın fidyesi üç milyon altın kuron olarak belirlendi. Hukukça bağlayıcı metin, 24 Ekim'de Calais'te onaylanan antlaşmadır.",
+  kaynak:"T. F. Tout, The Political History of England III, 1216-1377 (1905; archive.org in.ernet.dli.2015.81662, okundu 01.01.2027), s. 396-400", yer_kon:[48.47,1.47], taraflar:["akitanya-dukaligi"], ic_not:"BATI3-0101: ikiz m-024019 (1360-05-08, «Brétigny Antlaşması: III. Edward Akitanya'yı tam egemenlikle elde eder, Fransa tacı iddias») bu maddede birleştirildi; düşen zayıf/boş kaynak: Wikipedia 'Treaty of Brétigny' https://en.wikipedia.org/wiki/Treaty_of_Br%C3%A9tigny · BATI3-0101: ikiz m-008571 (1360-01-01, «Brétigny Antlaşması») bu maddede birleştirildi", kesinlik:"gun", yer:"Brétigny (Chartres yakını)", konum:[48.43,1.49] },
 
 { kimlik:"m-008611","toprak":false,  t:"1364-04-08", b:"V. Charles'ın tahta çıkışı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic", yer_id:"Reims",
   etiket:["hukumdar","idari","konu-idari","konu-hanedan"],
