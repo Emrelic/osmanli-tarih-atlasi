@@ -2,18 +2,18 @@
 
 ```
 {
- "toplam": 22736,
+ "toplam": 22737,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 87,
  "guvensiz": 51,
- "taninmayan": 3789,
+ "taninmayan": 3790,
  "guvenli": 14248,
  "ikincil": 4559,
  "kaynakliMadde": 0,
- "madde": 22298,
- "kaynak": 17371,
+ "madde": 22299,
+ "kaynak": 17373,
  "hashCarpisma": 1,
  "cipak": 908,
  "tdv": 1534,

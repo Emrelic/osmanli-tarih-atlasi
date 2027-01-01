@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1903,
+  "madde": 1914,
   "silinen": 812,
   "kunye": 89
  },
@@ -4139,6 +4139,18 @@
    "yer": "Spanish Town (Villa de la Vega), Port Royal, George Town (Cayman)"
   },
   {
+   "kimlik": "m-012741",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1672-08-27",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Kamaniçe (Kamianets-Podilskyi), Podolya, Meciboj (Mejibuji)"
+  },
+  {
    "kimlik": "m-012754",
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1673-06-30",
@@ -4267,6 +4279,18 @@
    "d": "XVII. yüzyılın sonlarında Changamire Dombo önderliğindeki Rozviler yükseldi ve Zimbabve platosunda Torva’nın yerini aldı. Doğudaki Mutapa devleti küçülerek sürdü."
   },
   {
+   "kimlik": "m-012871",
+   "dosya": "data/olaylar_ki117.js",
+   "t": "1686-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KUTSAL-0101"
+   ],
+   "d": "Podolya'daki Meciboj kalesi 1686'da Osmanlı tarafından boşaltıldı; çekilirken kaleyi havaya uçurmaya çalıştılar. Leh garnizonu kaleye döndü. Meciboj 1672-1673 ve 1678-1686 arasında, toplam yaklaşık sekiz yıl Osmanlı'da kalmıştı."
+  },
+  {
    "kimlik": "m-012880",
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1686-09-22",
@@ -4342,9 +4366,10 @@
     "d"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "KUTSAL-0101"
    ],
-   "d": "Karlofça Antlaşması'yla (26 Ocak 1699) Osmanlı Devleti Podolya'yı, Kamaniçe'yi ve Sağ Yaka Ukrayna'yı (Bar, Braslav (Bratslav) dahil) Lehistan'a geri verdi; Bucaş (1672) ile alınan topraklar kaybedildi. Kamaniçe tahliye edilip istihkâmı yıkıldı, Kazak hatmanlığı lağvedildi; Boğdan'daki Suçeva, Roman, Nemçe, Soroka ve Kampulek kaleleri Osmanlıya döndü. Antlaşma günü Kamaniçe'de hâlâ Osmanlı askeri vardı; şehir 22 Eylül 1699'da teslim edildi; Kamaniçe, Bar ve Meciboj o gün Lehistan'a geçmiş sayılır."
+   "d": "Karlofça Antlaşması'yla (26 Ocak 1699) Osmanlı Devleti Podolya'yı, Kamaniçe'yi ve Sağ Yaka Ukrayna'yı (Bar, Braslav (Bratslav) dahil) Lehistan'a geri verdi; Bucaş (1672) ile alınan topraklar kaybedildi. Kamaniçe tahliye edilip istihkâmı yıkıldı, Kazak hatmanlığı lağvedildi; Boğdan'daki Suçeva, Roman, Nemçe, Soroka ve Kampulek kaleleri Osmanlıya döndü. Antlaşma günü Kamaniçe'de hâlâ Osmanlı askeri vardı; şehir 22 Eylül 1699'da teslim edildi; Kamaniçe ve Bar o gün Lehistan'a geçmiş sayılır."
   },
   {
    "kimlik": "m-013123",
@@ -4704,6 +4729,43 @@
    "eski_b": "Maratha Thane'yi Portekiz'dan devraldı — Thane",
    "b": "Marathalar Thane'yi Portekiz'den aldı",
    "d": "Thane, Portekiz'in Bassein çevresindeki topraklarıyla birlikte Maratha hâkimiyetine girdi."
+  },
+  {
+   "kimlik": "m-013535",
+   "dosya": "data/olaylar_p0056.js",
+   "t": "1739-08-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KUTSAL-0101"
+   ],
+   "d": "1739 seferinde Rus ana ordusu Mareşal Münnich komutasında Lehistan toprağından geçerek Boğdan'a girdi ve Hotin yakınındaki Stavuçani'de Serasker Veli Paşa'nın ordusunu ağır bir yenilgiye uğrattı. Bu savaşın hemen ardından Hotin kalesi Ruslara teslim oldu ve Rus kuvvetleri Eylül başında Yaş'a girdi. Ancak Avusturya'nın ayrı barış yapması üzerine savaş, Eylül'de imzalanan Belgrad Antlaşması ile sona erdi; Hotin Osmanlı'ya geri verildi."
+  },
+  {
+   "kimlik": "m-013538",
+   "dosya": "data/kronoloji_kirim.js",
+   "t": "1739-09-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KUTSAL-0101"
+   ],
+   "d": "1711 Prut Antlaşması ile Osmanlı'ya dönen Azak, 1736'da yeniden Rusların eline geçmişti. Belgrad Antlaşması'nın 3. maddesine göre kale yıkılacak, arazisi iki devletin de tasarrufundan çıkarılıp aralarında boş bir ara bölge olarak kalacaktı; Taganrog kalesi de yeniden yapılmayacaktı. TDV bunu kalenin yıkılmak şartıyla Rusya'ya terki olarak anlatır. Ruslar Azak'ı 1769'da yeniden aldı."
+  },
+  {
+   "kimlik": "m-013544",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1739-12-12",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "KUTSAL-0101"
+   ],
+   "eski_b": "Özi Rus işgalinden döndü: 1739 barışıyla kale yıkıldıktan sonra teslim edildi",
+   "b": "Özi Osmanlı'ya döndü: 1739 barışıyla kale yıkıldıktan sonra teslim edildi"
   },
   {
    "kimlik": "m-013563",
@@ -5644,6 +5706,18 @@
    "yer": "Amsterdam, Rotterdam, Lahey (Den Haag), Utrecht, Groningen, Leeuwarden, Enschede, Haarlem, Dordrecht, Leiden, Delft, Arnhem"
   },
   {
+   "kimlik": "m-014625",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1810-07-11",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KUTSAL-0101"
+   ],
+   "d": "1806-1812 Osmanlı-Rus savaşında Rus donanması Doğu Karadeniz kıyısına yöneldi ve Abhazya'da Osmanlı hâkimiyetinin dayandığı Sohumkale'yi aldı. Kale, Kafkas kabileleriyle bağlantının ve kıyı ticaretinin merkeziydi. 1809’da Poti’yi de alan Rusya, 1812 Bükreş Antlaşması’ndan sonra da Sohum’dan çekilmedi; Osmanlı kaleyi uzun süre geri istedi ve kaybı 1826’da Akkirman Antlaşması’yla kabul etti. Osmanlı’nın Kafkas kıyısındaki dayanağı Anapa kaldı. Poti ise 1812’de geri verildi."
+  },
+  {
    "kimlik": "m-014633",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1810-11-12",
@@ -6164,6 +6238,20 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Yunan direnişinin sembol kalelerinden Missolonghi, uzun bir kuşatmanın ardından Osmanlı-Mısır kuvvetlerinin eline geçti; halkın büyük bölümü açlıktan öldü ya da bir çıkış harekâtı sırasında kırıldı. Lord Byron'ın daha önce burada ölmüş olması olayın Avrupa'daki sempatiyi artırmasında etkili oldu."
+  },
+  {
+   "kimlik": "m-014996",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1826-10-07",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "KUTSAL-0101"
+   ],
+   "d": "Yeniçeri Ocağı'nın kaldırılmasının hemen ardından ordusuz kalan Osmanlı Devleti, Rusya'nın ültimatomu karşısında ağır şartlı bir antlaşmayı kabul etmek zorunda kaldı. Sırbistan'a vaad edilen özerklik teyit edildi, Eflak ve Boğdan voyvodalarının Rus onayı olmadan azledilemeyeceği kabul edildi, Rus ticaret gemilerine Boğazlar'da tam serbestlik tanındı. Osmanlı Devleti, Rusların 1810'dan beri elinde tuttuğu Sohum'un Rusya'ya geçtiğini de kabul etti. Bâbıâli iki yıl sonra Yunan meselesi yüzünden antlaşmayı tanımadığını ilân edince, Rusya bunu savaş gerekçesi sayacaktı.",
+   "yer": "Akkirman (Belgorod-Dnestrovski), Sohum"
   },
   {
    "kimlik": "m-015011",
@@ -19440,6 +19528,25 @@
    "yer": "Zhanjiang (Guangzhouwan)"
   },
   {
+   "kimlik": "m-385284",
+   "dosya": "data/olaylar_p0057.js",
+   "t": "1678-09-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KUTSAL-0101"
+   ],
+   "yeni": true,
+   "b": "Lehistan Meciboj'u Osmanlı'ya bıraktı",
+   "d": "Ekim 1676'daki Jurawno Antlaşması Meciboj ile Bar'ın Osmanlı'ya verilmesini öngörüyordu, ama Leh garnizonu Meciboj'u ancak Eylül 1678'de boşalttı. Osmanlı aynı yıl Meciboj sancağını kurdu.",
+   "gun": "Eylül 1678",
+   "yer": "Meciboj (Mejibuji)"
+  },
+  {
    "kimlik": "m-572003",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1795-09-16",
@@ -20335,6 +20442,33 @@
    "yer": "Aksu (Tarım), Yulduz havzası"
   },
   {
+   "kimlik": "m-948013",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1689-10-21",
+   "alanlar": [
+    "b",
+    "yer"
+   ],
+   "dal": [
+    "KUTSAL-0101"
+   ],
+   "eski_b": "Avusturya kuvvetleri Priştine'de — Kosova'nın işgali",
+   "b": "Avusturya kuvvetleri Priştine'de — Kosova Habsburg eline geçti",
+   "yer": "Priştine, Kosova Ovası (Kosovo Polje)"
+  },
+  {
+   "kimlik": "m-948016",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1690-01-02",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Kaçanik, Priştine, Prizren, Kosova Ovası (Kosovo Polje)"
+  },
+  {
    "kimlik": "m-949002",
    "dosya": "data/kronoloji_sinir_beylik3012.js",
    "t": "1322-01-01",
@@ -20394,6 +20528,18 @@
     "DOGU-ASYA-0101"
    ],
    "d": "Dodo'nun ordusu Xi'an'a ulaştı; Li Zicheng başşehrini bırakıp güneydoğuya, Shangzhou'ya kaçtı. Dashun'un Shaanxi'deki idaresi çöktü, kalan direnişi izleyen haftalarda Ajige temizledi. Qingyang, Pingliang, Tianshui ve Hanzhong da Dashun'dan koptu."
+  },
+  {
+   "kimlik": "m-949814",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1673-10-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KUTSAL-0101"
+   ],
+   "d": "Kale 1672'de Podolya ile birlikte Osmanlı'ya geçmişti. Garnizon 17-18 Ekim 1673'te Sieniawski'ye teslim oldu. Kale Eylül 1678'e kadar Lehistan'ın elinde kaldı."
   },
   {
    "kimlik": "m-949819",
