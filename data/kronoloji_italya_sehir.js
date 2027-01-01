@@ -468,13 +468,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"V. Karl'ın İspanyol-Alman kuvvetleri Fransız yanlısı yönetimi devirmek için şehre girdi ve günlerce yağmaladı; zenginliğiyle ünlü Cenova'nın kiliseleri ve sarayları soyuldu. Yağma, beş yıl sonraki Roma yağmasının provası sayılır. Cenovalı bankerler bu tarihten sonra İspanya'ya karşı çıkmanın bedelini öğrendiler.",
   kaynak:"Epstein, Genoa and the Genoese; Thomas Allison Kirk, Genoa and the Sea (Johns Hopkins UP, 2005)" },
 
-{ taraflar: ["cenova"], kimlik:"m-010853","toprak":true,  t:"1528-09-12",
-  b:"Andrea Doria'nın anayasası — oligarşik cumhuriyetin doğuşu",
-  tur:"anayasa", onem:5, dunya:2, kapsam:"ic",
-  etiket:["anayasa","kurulus","idari","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"],
-  yer_id:"Cenova",
-  d:"Fransız hizmetinden ayrılıp V. Karl'ın yanına geçen amiral Andrea Doria, Fransızları kovdu ve şehre yeni bir düzen verdi: doge iki yıllığına seçilecek, bütün soylu ve zengin aileler yirmi sekiz 'albergo' altında toplanacaktı. Cenova bir daha kimseye teslim olmadı ve 1797'ye kadar bu anayasayla yaşadı. Doria kendisi hiç doge olmadı — gücünü makamdan değil donanmadan aldı.",
-  kaynak:"Kirk, Genoa and the Sea; Epstein, Genoa and the Genoese" },
 
 { kimlik:"m-010854","toprak":false,  taraflar:["cenova"], t:"1528-09-13",
   b:"İspanya ile fiilî ittifak — Ceneviz sermayesinin Habsburg maliyesine bağlanması",

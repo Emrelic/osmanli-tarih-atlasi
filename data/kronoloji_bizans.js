@@ -222,7 +222,7 @@ window.KRONOLOJI_BIZANS = [
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Altı yıllık savaşın ardından VI. İoannis Kantakuzenos ortak imparator olarak tahta oturdu. Kazanan taraf bile harabeye dönmüş bir ülke devralmıştı.",
-  kaynak:"Foundation of the Hellenic World, Chronos «Ascension of Kantakouzenos to the throne - End of civil war» https://pegasos.fhw.gr/chronos/10/en/p/pb5/pb5a6.html — «Late in the night of 2 February 1347, Kantakouzenos entered Constantinople» · Encyclopaedia Britannica, «John VI Cantacuzenus» https://www.britannica.com/biography/John-VI-Cantacuzenus — «He regained Constantinople in February 1347 with Turkish help» ; el-kitabi" },
+  kaynak:"Foundation of the Hellenic World, Chronos «Ascension of Kantakouzenos to the throne - End of civil war» https://pegasos.fhw.gr/chronos/10/en/p/pb5/pb5a6.html — «Late in the night of 2 February 1347, Kantakouzenos entered Constantinople» ; el-kitabi" },
 
 { kimlik:"m-008388","toprak":false,  t:"1347-01-01", b:"Kara Ölüm İstanbul'a ulaştı", tur:"son",
   onem:5, dunya:4, kapsam:"ic", etiket:["siyaset","konu-siyasi","afet","afet-salgin"],
