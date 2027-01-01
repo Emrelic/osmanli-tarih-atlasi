@@ -4864,3 +4864,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-665 (01.01.2027, HAVVA, harita gezisi): m-030364 (Tarfaya, 1958): sahip 10 Nisan'daki devirde değişiyor, antlaşmanın imza günü 1 Nisan olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-666 (01.01.2027, HAVVA, harita gezisi): m-017809 (Musul, 1926): madde 1926 antlaşmasını anlatıyor, veride sahip 1923'ten beri değişmiş. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-667 (01.01.2027, HAVVA, harita gezisi): Nuhayb ve es-Selmân (Irak), 1921-1932: veride sahipsiz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-668 (01.01.2027, HAVVA, harita gezisi): m-009858 (Yayça, 1463): teslim günü 16 Aralık mı, 25-26 Aralık mı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-669 (01.01.2027, HAVVA, harita gezisi): m-024522 ve m-009605 (İzladi, 1443): biri Osmanlı bozgunu, öteki Osmanlı'nın tutunduğunu söylüyor; hangisi doğru. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-670 (01.01.2027, HAVVA, harita gezisi): m-007753 (Trablusşam, 1289): şehrin yeniden kuruluşu fetih gününe yazılmış. Dış kaynak denenmedi.
