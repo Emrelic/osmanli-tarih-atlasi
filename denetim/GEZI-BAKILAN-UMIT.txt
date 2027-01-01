@@ -622,3 +622,4 @@ antandroy	1900-01-01#1	2027-01-01
 alman-guneybati-afrikasi	1884-08-07#1	2027-01-01
 alman-guneybati-afrikasi	1890-07-01#1	2027-01-01
 alman-guneybati-afrikasi	1904-01-12#1	2027-01-01
+alman-guneybati-afrikasi	1904-08-11#1	2027-01-01
