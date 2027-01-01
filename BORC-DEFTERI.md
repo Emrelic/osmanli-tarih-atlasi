@@ -5718,3 +5718,25 @@ Harita düzeltmeleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşud
 - [ ] B-LAB-AB-0101-6 (1.01.2027): m-010857 (20/21 Ekim 1528) — gün için akademik dayanak yok; kaynakta yalnız Vikipedi ve adsız ikincil kaynak kaldı — DENENMEDİ
 - [ ] B-LAB-AB-0101-7 (1.01.2027): m-018512 (1946) — `taraflar`da fransa (krallık künyesi) yazılı, fransa-cumhuriyet olmalı — düzeltilmedi
 - [ ] B-LAB-AB-0101-8 (1.01.2027): denetim/UYGULAMA-BATIAVRUPA-2-KISMI-0101.tsv — Batı Avrupa ikiz listesinin 2. parçasında «bekliyor» satırları işlenmedi (koordinatör durdurdu) — işlenecekse önce kayıtlar yeniden ölçülmeli: bir kısmı başka paketlerde birleşti
+
+## DUZELT-DOGU-AVRUPA-0101 (KASA’nın Doğu Avrupa bulguları, 1 Ocak 2027, MAC alt ajanı)
+Harita düzeltmeleri Koşu 1231b’ye yetişmedi; 1231b’den sonraki ilk tam koşuda görünür. Ayrıntı: `denetim/DUZELTME-DOGU-AVRUPA-0101.tsv`.
+- [ ] B-DOGU-0101-01 (İlek ve Buzuluk): kalelerin kuruluş yılı DENENMEDİ; kur: yazılmadı, adlar 1447’den beri görünüyor.
+- [ ] B-DOGU-0101-02 (Beldjamen ve Ukek): şehirlerin terk tarihi DENENMEDİ; noktalar 1917’ye dek yaşıyor.
+- [ ] B-DOGU-0101-03 (Derbend ve Bakü iadesi): 1732 Reşt mi 1735 Gence mi (Ç-DOGU-0101-5). Üçüncü kaynak DENENMEDİ.
+- [ ] B-DOGU-0101-04 (çizim soruları): Yayık boyunca boyasız şerit (satır 12), Kulunda göl halkaları (13), 1478 ilhakında petek kenarları (65) ÖLÇÜLMEDİ: taze harita çıktısı ister. Motor değişikliği gereği saptanmadı, motor listesi açılmadı.
+- [ ] B-DOGU-0101-05 (Fort Ross): Rus-Amerikan Şirketi’nin fiilî alanı ve iç vadideki yerli yerleşim DENENMEDİ; petek içeri taşıyor.
+- [ ] B-DOGU-0101-06 (James Adası (Gambiya)): Kurland kalesi: NDB «Jakob Kettler» 25 Ekim 1651’i ve Mart 1661’e kadar sürdüğünü veriyor; adanın sonraki zinciri DENENMEDİ, nokta eklenmedi.
+- [ ] B-DOGU-0101-07 (1711 Bucak): Petro’nun Bucak’ı işgali için akademik kaynak DENENMEDİ; işgal yazılmadı, m-026024 değişmedi.
+- [ ] B-DOGU-0101-08 (Hetmanlık 1648-1649): Zboriv öncesi fiilî denetimin şehir günleri DENENMEDİ; isg: yazılmadı.
+- [ ] B-DOGU-0101-09 (yalnız Vikipedi’ye dayanan maddeler): m-023971 (Pskov vebası 1352), m-024406 (1417), m-024778 (Tver 1483), yaroslavl 1299, kiev 1394 ve 1471 maddeleri için akademik kaynak DENENMEDİ; kiev yılları EoU ile uyumlu.
+- [ ] B-DOGU-0101-10 (Gdańsk 1577 ve 1734): m-039687 (16 Aralık 1577) ve m-039712 (30 Haziran 1734) günleri: Maćkowski, Studia Historica Gedanensia XVI (2025) okundu, 1577 günü BULUNAMADI. gedanopedia.pl AÇILAMADI (zaman aşımı). K. Lepszy, Rocznik Gdański 6 (1935) OKUNMADI.
+- [ ] B-DOGU-0101-11 (Krakov Serbest Şehri sınırı): Skowron «dar toprak» diyor; Vistül’ün güneyindeki yerler (Tarnów, Bochnia, Nowy Sącz, Wadowice) haritada yok, petek Karpatlara uzanıyor. 1815 ek antlaşmasının sınır tarifi DENENMEDİ.
+- [ ] B-DOGU-0101-12 (21 Kasım 1764): hetman makamının kaldırılış günü: Encyclopedia of Ukraine yalnız 1764 der; gün için akademik dayanak BULUNAMADI, m-013766 yıl düzeyinde.
+- [ ] B-DOGU-0101-13 (İli’nin iadesi): 22 Mart 1882 devir günü için okunmuş kaynak yok (DENENMEDİ); Gulca ve Almalık işgali bu günde biter, evrende maddesi yok (tabanda da yoktu).
+- [ ] B-DOGU-0101-14 (Riga başpiskoposluğu): 1330-1561 toprakları (Koknese, Limbaži) DENENMEDİ; dspace.ut.ee AÇILAMADI (zaman aşımı).
+- [ ] B-DOGU-0101-15 (Riga çevresi): 1561-1581 şehir toprağı ve Salaspils, Koknese noktaları DENENMEDİ.
+- [ ] B-DOGU-0101-16 (Narva): Tartu ile aynı desen: 1558-1581 Rus idaresi s: olarak yazılı, isg: olmalı; gezide yoktu, İsveç ve Lehistan iddiaları çakışıyor, DENENMEDİ.
+- [ ] B-DOGU-0101-17 (Theodoro başlangıcı): künye f 1349’un dayanağı BULUNAMADI; Vasiliev 1936 s. 186 ilk tanığı 1361-1362 yazıtı sayar. Haritadaki 1349 dilimi değişmedi.
+- [ ] B-DOGU-0101-18 (Vyazma 1941-1943): Alman işgalinin günleri DENENMEDİ; yeni noktada yazılmadı.
+- [ ] B-DOGU-0101-19 (Kurland 28 Mart 1795): gün için okunmuş kaynak yok; m-026585 yıl düzeyinde teyitli. vle.lt kapalı, istek gönderilmedi.

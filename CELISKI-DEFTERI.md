@@ -3316,3 +3316,18 @@ TDV «Müşa'şa'lar»: ilhak 1135'te İsfahan'ın düşüşüyle birlikte anıl
 
 ## Ç-IRAN-0101-4 — Zâhir el-Ömer'in Osman Paşa'ya karşı zaferi: 1765 / 1771 (1 Ocak 2027, DUZELT-IRAN-0101)
 TDV «Zâhir el-Ömer» (önbellek, okundu): oğlu Ali ile birleşip Şam valisi Osman Paşa'nın birliklerini püskürttü (1765) · Volney II (1787) s. 105-114: iki zafer de 1771'de (Şam önü, Hula gölü); 1765'i yalnız idarî bağlama yılı sayar. KARAR: m-026331 1765'te kaldı; TDV bu çarpışmayı ayrı bir olay olarak verir, Volney'in 1771 baskını ayrı olaydır (borçta). AÇIK.
+
+## Ç-DOGU-0101-1 — Nijni Novgorod’un Moskova’ya geçişi: 1391 / 1392 (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
+Cambridge History of Russia I s. 168 (EMRELİC notundan): 1391 · Kuçkin 1984 s. 230-231 (okundu): yarlık 1392’de alındı, Vasili 6 Kasım 1392’de şehre girdi · BSE: 1392. KARAR: 1392, yıl düzeyi; künye, harita ve madde aynı yılda. KAPANDI.
+
+## Ç-DOGU-0101-2 — Pskov’un Moskova’ya bağlanması: 1399 / 1401 (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
+Eski madde 1399 (Vikipedi) · ESBE «Псковское княжество» (okundu): 1401’den itibaren knez, Moskova’nın naibi. KARAR: 1401, yıl düzeyi; ikinci akademik kaynak okunmadı. AÇIK.
+
+## Ç-DOGU-0101-3 — Oreşek’in geri alınışı: 24 Şubat 1349 / Paskalya öncesi (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
+Novgorod Yıllığı (Michell-Forbes 1914) s. 143: salı, Vaftizci Yahya’nın başının bulunuşu yortusu (24 Şubat); çeviri «Paskalya öncesi hafta» diyor. 24 Şubat 1349 (Jülyen) salıdır, Paskalya 12 Nisan’dı. KARAR: 24 Şubat 1349; «öncesi hafta» büyük orucun başı olmalı. KAPANDI.
+
+## Ç-DOGU-0101-4 — Krakov’a girişler, 1846: 3 / 4 Mart (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
+Encyclopedia of Revolutions of 1848 (okundu): Ruslar 4 Mart dolayında girdi, ayaklanmacılar 4 Mart’ta silah bıraktı · eski künye maddesi: 3 Mart (Britannica, Vikipedi). KARAR: 4 Mart. KAPANDI.
+
+## Ç-DOGU-0101-5 — Derbend ve Bakü’nün İran’a iadesi: 1732 / 1735 (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
+TDV «Dağıstan»: Reşt ile (1732) · TDV «Derbend»: 1735 Gence ile (ikisi de m-013433 notundan, bu turda açılmadı). KARAR: harita 1735’te kaldı. AÇIK (B-DOGU-0101-03).

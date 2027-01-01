@@ -1,0 +1,516 @@
+{
+ "not": "DUZELT-DOGU-AVRUPA-0101: metni ya da günü değişen ve yeni maddeler; özeti değişen künyeler. ceviri_* dosyalarına dokunulmadı.",
+ "silinen": [
+  "m-024743",
+  "m-024788",
+  "m-024787",
+  "m-025948",
+  "m-023658",
+  "m-026324",
+  "m-024212",
+  "m-010046"
+ ],
+ "maddeler": [
+  {
+   "kimlik": "m-024264",
+   "dosya": "data/devletler.js",
+   "t": "1401-01-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Pskov, Moskova büyük knezinin naibini knez olarak kabul etti; sonraki knezler onun onayıyla göreve geldi.",
+   "eski_t": "1399-01-01"
+  },
+  {
+   "kimlik": "m-023941",
+   "dosya": "data/devletler.js",
+   "t": "1361-01-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Mankup (Theodoro) bir yazıtta ilk kez anıldı; Altın Orda gerilerken çevresinde ayrı bir prenslik belirdi",
+   "eski_t": "1349-01-01"
+  },
+  {
+   "kimlik": "m-024435",
+   "dosya": "data/devletler.js",
+   "t": "1425-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Aleksios Kalamita’da (İnkirman) liman kurdu, Ceneviz’in kıyı tekeline rakip oldu"
+  },
+  {
+   "kimlik": "m-026380",
+   "dosya": "data/devletler.js",
+   "t": "1772-08-05",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1772-01-01"
+  },
+  {
+   "kimlik": "m-025318",
+   "dosya": "data/devletler.js",
+   "t": "1569-07-01",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1569-01-01"
+  },
+  {
+   "kimlik": "m-026165",
+   "dosya": "data/devletler.js",
+   "t": "1737-06-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Ferdinand’ın ölümünden bir ay sonra Kurland soyluları Ernst Johann von Biron’u dük seçti.",
+   "eski_t": "1737-01-01"
+  },
+  {
+   "kimlik": "m-024589",
+   "dosya": "data/devletler.js",
+   "t": "1454-03-06",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1454-01-01"
+  },
+  {
+   "kimlik": "m-026554",
+   "dosya": "data/devletler.js",
+   "t": "1793-01-23",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1793-01-01"
+  },
+  {
+   "kimlik": "m-023858",
+   "dosya": "data/devletler.js",
+   "t": "1339-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Roman Mihayloviç yıllıklarda Beloozero knezi olarak anıldı; Kalita’nın Orda’dan yarlıkla aldığı knezlik yerel hanedana dönmüştü."
+  },
+  {
+   "kimlik": "m-024782",
+   "dosya": "data/devletler.js",
+   "t": "1484-08-04",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "II. Bayezid 15 Temmuz’da Kili’yi, 4 Ağustos’ta Akkirman’ı aldı; Akkirman çevresinde Tatar yerleşimi başladı",
+   "eski_t": "1484-01-01"
+  },
+  {
+   "kimlik": "m-025148",
+   "dosya": "data/devletler.js",
+   "t": "1538-09-21",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1538-01-01"
+  },
+  {
+   "kimlik": "m-025839",
+   "dosya": "data/devletler.js",
+   "t": "1672-10-18",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1672-01-01"
+  },
+  {
+   "kimlik": "m-026354",
+   "dosya": "data/devletler.js",
+   "t": "1770-08-06",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Rusya İsmail, Kili, Bender ve Akkirman’ı ele geçirdi; Küçük Kaynarca (1774) ile geri verdi",
+   "eski_t": "1768-01-01"
+  },
+  {
+   "kimlik": "m-026500",
+   "dosya": "data/devletler.js",
+   "t": "1790-12-22",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1787-01-01"
+  },
+  {
+   "kimlik": "m-026827",
+   "dosya": "data/devletler.js",
+   "t": "1806-11-30",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1806-01-01"
+  },
+  {
+   "kimlik": "m-013821",
+   "dosya": "data/kronoloji_kirim.js",
+   "t": "1770-08-06",
+   "alanlar": [
+    "t",
+    "d"
+   ],
+   "d": "Savaşın ikinci yılında Rus kuvvetleri, Kırım Hanlığı’nın batı ucundaki Bucak bozkırını işgal etti. İsmail 6 Ağustos’ta, Kili 30 Ağustos’ta, Bender 27 Eylül’de düştü.",
+   "eski_t": "1770-01-01"
+  },
+  {
+   "kimlik": "m-038521",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "t": "1301-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Daniil Aleksandroviç Ryazan ordusunu yenip knez Konstantin’i esir etti ve Kolomna’yı aldı. Ryazan şehri Ryazan knezliğinde kaldı. Bu, Moskova’nın ilk büyük toprak kazancıydı; 1303’te Mojaysk eklendi."
+  },
+  {
+   "kimlik": "m-945025",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1825-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Hokand hanlığı Çu vadisinde Pişpek’i ve Narın boyunda başka kaleleri kurup Kırgız boylarından vergi aldı."
+  },
+  {
+   "kimlik": "m-010048",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1478-01-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "III. İvan’ın kuşattığı Novgorod teslim oldu. Halk meclisi (veçe) kaldırıldı, veçe çanı Moskova’ya götürüldü. Baltık’tan Beyaz Deniz’e ve Urallar’a uzanan Novgorod toprağı, güneydeki Torjok ile birlikte Moskova Büyük Knezliği’ne geçti."
+  },
+  {
+   "kimlik": "m-024237",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1395-09-12",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Vytautas Smolensk’i ele geçirdi, şehre naiplerini koydu",
+   "d": "Litvanya büyük dükü Vytautas 12 Eylül 1395’te Smolensk’i hileyle aldı, knezlerin çoğunu esir etti ve şehre naiplerini yerleştirdi. Smolensk 1401’de eski knezine kapılarını açtı, 1404’te kesin olarak Litvanya’ya geçti.",
+   "eski_t": "1395-01-01"
+  },
+  {
+   "kimlik": "m-983002",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1401-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Smolensk Litvanya naibini öldürüp knez Yuri’yi geri aldı",
+   "d": "Ryazan knezi Oleg damadı Yuri ile Smolensk önüne geldi. Litvanya karşıtları ağır bastı, şehir kapılarını açtı. Yuri, Vytautas’ın naibi Roman Mihayloviç’i öldürttü ve üç yıl daha Smolensk’te hüküm sürdü."
+  },
+  {
+   "kimlik": "m-983003",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1403-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Vyazma Litvanya’ya geçti",
+   "d": "Smolensk topraklarındaki Vyazma 1403’te Litvanya hâkimiyetine girdi. Şehir 1494 barışında Moskova’ya bırakılana dek Litvanya’da kaldı."
+  },
+  {
+   "kimlik": "m-983001",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1349-02-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Novgorod Oreşek’i İsveç’ten geri aldı",
+   "d": "Novgorodlular, Ağustos 1348’de İsveç kralı Magnus’un aldığı Neva ağzındaki Oreşek’i sonbahardan beri kuşatıyordu. Kuşatma makineleriyle saldırdılar ve 24 Şubat 1349 şafağında kaleyi geri aldılar."
+  },
+  {
+   "kimlik": "m-024187",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1389-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dmitri Donskoy Belozersk’i (Beloozero) vasiyetiyle oğlu Andrey’e bıraktı",
+   "d": "Beloozero knezleri 1380’de Kulikovo’da öldükten sonra knezlik Moskova’nın denetimine girdi. Dmitri Donskoy 1389 vasiyetinde Beloozero’yu üçüncü oğlu Andrey’e verdi; küçük yerel knezler kendi topraklarında bir süre daha kaldı."
+  },
+  {
+   "kimlik": "m-024639",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1463-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Yaroslavl knezleri topraklarını III. İvan’a bıraktı",
+   "d": "Büyük knezin kâtibi Aleksey Poluyektov’un girişimiyle Yaroslavl knezleri 1463’te topraklarını karşılığını alarak Moskova’ya devretti. Son knez Aleksandr Fyodoroviç 1471’de Yaroslavl’da öldü."
+  },
+  {
+   "kimlik": "m-025764",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1658-09-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İsveç mareşali Douglas Mitau’yu bastı, Dük Jacob’u esir aldı",
+   "d": "Douglas 19 Eylül’de Kurland’a güvence veren bir antlaşma yaptı, 30 Eylül 1658’de dükün konağını bastı. Jacob ve ailesi önce Riga’ya, sonra İvangorod’a götürüldü; dükalık İsveç işgaline girdi.",
+   "eski_t": "1658-01-01"
+  },
+  {
+   "kimlik": "m-025781",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1660-07-08",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Oliva Barışı’ndan sonra Dük Jacob Kurland’a döndü",
+   "d": "İsveç Mayıs 1660’taki Oliva Barışı’yla Kurland’ı bıraktı. Jacob iki yıllık esaretten sonra 8 Temmuz’da yıkılmış ülkesine, Mitau’ya döndü. Brandenburg elektörü Friedrich Wilhelm barışı kız kardeşinin dükalığının iadesine bağlamıştı.",
+   "eski_t": "1660-01-01"
+  },
+  {
+   "kimlik": "m-983004",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1809-04-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Polonya ordusu Varşova’yı Avusturya’ya bıraktı",
+   "d": "Raszyn muharebesinden sonra 21 Nisan 1809’da imzalanan sözleşmeyle Poniatowski şehri 48 saatte boşaltmayı kabul etti. Polonya ordusu 23 Nisan’da Vistül’ün sağ yakasına geçti, Varşova Avusturya işgaline girdi."
+  },
+  {
+   "kimlik": "m-983005",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1809-06-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Avusturya ordusu Varşova’dan çekildi",
+   "d": "Poniatowski’nin Batı Galiçya’daki başarıları Avusturya’yı Varşova’yı boşaltmaya zorladı; şehir 1 Haziran 1809’da bırakıldı. Ertesi gün kurtarılan topraklar için geçici bir merkezî hükûmet kuruldu."
+  },
+  {
+   "kimlik": "m-026959",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1813-02-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Rus ordusu Varşova’yı işgal etti",
+   "d": "Napolyon’un Rusya seferi çöktükten sonra ilerleyen Rus ordusu 8 Şubat 1813’te Varşova’yı tuttu. Dukalık fiilen sona erdi; hukukî varlığı 9 Haziran 1815’te Viyana’da bitti."
+  },
+  {
+   "kimlik": "m-015398",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1846-02-18",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Avusturya Krakov’a asker soktu; ayaklanma birlikleri dört günde çıkardı",
+   "d": "Ayaklanma hazırlığını önlemek isteyen Avusturya 18-19 Şubat 1846’da Krakov Serbest Şehri’ni işgal etti. Ayaklanma 20 Şubat’ta başladı; General Collin 22 Şubat’ta Podgórze’ye çekildi ve şehirde bir Ulusal Hükûmet kuruldu.",
+   "eski_t": "1846-01-01"
+  },
+  {
+   "kimlik": "m-027482",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1846-03-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Krakov ayaklanması bitti, şehir üç devletin işgaline girdi",
+   "d": "Tyssowski’nin yaklaşık 1.500 kişilik kuvveti 4 Mart 1846’da Prusya sınırında silah bıraktı, Krakov’a Rus birlikleri girdi. Şehir Kasım’daki ilhaka dek Avusturya, Rusya ve Prusya’nın ortak işgalinde kaldı."
+  },
+  {
+   "kimlik": "m-014271",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1795-10-24",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kościuszko ayaklanmasının bastırılmasının ardından Rusya, Prusya ve Avusturya 24 Ekim 1795'te Lehistan'ın kalan topraklarını paylaştı ve devlet haritadan silindi: Rusya Brest-Litovsk, Grodno ve Vilnius'u; Prusya Varşova, Białystok (1807'ye dek) ve Częstochowa'yı; Avusturya Krakov, Lublin, Radom ve Kielce'yi aldı. Kral Stanisław August 25 Kasım 1795'te tahttan çekildi. Lehistan 123 yıl boyunca haritada yer almayacaktı. Rusya Kurlandiya ile Batı Volinya'yı da aldı; paylaşım XIX. yüzyıl boyunca sürecek Polonya isyanlarının tohumunu ekti. Suwałki ile Marijampolė de Prusya’nın Yeni Doğu Prusya eyaletine girdi."
+  },
+  {
+   "kimlik": "m-010013",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1475-12-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Gedik Ahmed Paşa Kefe’yi 6 Haziran 1475’te aldıktan sonra Sudak ve Azak’ı fethetti ve Mankup’u kuşattı. Üç aydan uzun süren abluka şehri aç bıraktı; Mankup Aralık 1475 sonunda teslim oldu, limanı İnkirman (Kalamita) da Osmanlı idaresine geçti."
+  },
+  {
+   "kimlik": "m-007962",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1308-11-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Töton Şövalyeleri 12-13 Kasım 1308 gecesi Gdańsk’a saldırıp kaleyi ve şehri ele geçirdi. Şehir 1454 ayaklanmasına dek Töton Devleti’nde kaldı. Toruń ve Elbląg ise kuruluşlarından (XIII. yüzyıl) beri tarikat şehirleriydi."
+  },
+  {
+   "kimlik": "m-011393",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1561-11-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Livonya Savaşı sırasında Rus baskısı altında dağılan Livonya Konfederasyonu'nun son büyük üstadı Gotthard Kettler, 28 Kasım 1561'de Vilnius'ta imzalanan antlaşmayla (Pacta Subiectionis) Litvanya Büyük Knezi ve Lehistan Kralı II. Zygmunt August'un himayesine girdi; Riga şehri hariç Livonya'nın büyük kısmı Lehistan-Litvanya'ya bağlandı, Kettler ise Kurland Dukalığı'nın ilk dükü oldu. Bu, laik dükalığa çevrilen ve başkenti Mitau olan Livonya Şövalye Tarikatı'nın Orta Çağ'dan Yeniçağ'a geçişteki son perdesiydi. Tartu (Dorpat) o sırada Rus işgalindeydi."
+  },
+  {
+   "kimlik": "m-014774",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1815-06-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Napolyon Savaşları'nı sona erdiren büyük devletler (Avusturya, Rusya, Prusya, İngiltere, Fransa) arasında imzalanan Viyana Kongresi Nihai Senedi 9 Haziran 1815'te (Waterloo'dan 9 gün önce) kabul edildi ve kıtanın haritasını topluca yeniden çizdi: eski İspanyol/Avusturya Hollandası ile Birleşik Eyaletler 'Birleşik Hollanda Krallığı' altında birleşti, Ceneviz Cumhuriyeti Sardinya-Piyemonte Krallığı'na katıldı, Varşova Dükalığı'nın büyük kısmı 'Kongre Polonyası' adıyla Rusya'ya bağlandı ve İsveç Pomeranyası (Stralsund) Prusya'ya geçti. Bu tek gün, savaş sonrası Avrupa dengesinin (Concert of Europe) resmî başlangıcı sayılır. Bu senetle Łódź, Częstochowa, Kielce, Radom, Lublin, Chełm ve Zamość (Varşova Dükalığı) Rusya'ya bağlı Polonya Krallığı'na, Poznań (Posen Büyük Dükalığı) Prusya'ya, Maastricht ve Roermond Hollanda Krallığı'na geçti. Suwałki ve Marijampolė de Kongre Polonyası’nda kaldı."
+  },
+  {
+   "kimlik": "m-008315",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1341-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Altın Orda 1341'de Nijni Novgorod'u Suzdal prensi Konstantin Vasilyeviç'e verdi ve büyük knezlik böyle doğdu. Knezlik Moskova'nın rakibi oldu, 1392'de I. Vasili tarafından Moskova'ya katıldı. Yeni knezlik Gorodets’i de içine aldı."
+  },
+  {
+   "kimlik": "m-010156",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1485-09-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Moskova ordusu 8 Eylül 1485’te Tver önüne geldi, 10 Eylül’de dış mahalleler yakıldı. Ertesi gün Tverli beylerin çoğu III. İvan’ın hizmetine geçti. Son büyük knez Mihail Borisoviç o gece Litvanya’ya kaçtı, şehir 12 Eylül’de kapılarını açtı; III. İvan 15 Eylül’de girip Tver’i oğluna verdi."
+  },
+  {
+   "kimlik": "m-008939",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1392-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "I. Vasili 16 Temmuz 1392’de Orda’ya gitti ve Toktamış’tan büyük bir bedelle Nijni Novgorod yarlığını satın aldı; yarlık Gorodets’i de kapsıyordu. Hanın elçisiyle gönderdiği boyarları knez Boris’i çarpışmasız tahttan indirdi. Vasili 6 Kasım’da şehre girdi; Suzdal da Moskova’ya bağlandı."
+  },
+  {
+   "kimlik": "m-014558",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1807-07-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Jena-Auerstedt bozgunundan sonra Prusya, Napolyon ile Tilsit'te ağır bir barışı kabul etmek zorunda kaldı (9 Temmuz 1807). Elbe'nin batısındaki bütün toprakları ile 1793 ve 1795 paylaşımlarında aldığı Polonya topraklarını bıraktı; bu ikincilerden Varşova Dukalığı kuruldu ve Białystok çevresi Rusya'ya verildi. Prusya nüfusunun ve toprağının yaklaşık yarısını yitirdi, ordusu 42.000 ile sınırlandı. Poznan ve Toruń bu günden itibaren Varşova Dukalığı'na, Białystok ise Rusya'ya geçti. Bu antlaşmayla Łódź ve Częstochowa (1772 sonrası Prusya'ya geçen Polonya eyaletleri) Varşova Dukalığı'na geçti; Gdańsk (Danzig) bağımsız serbest şehir oldu. Suwałki ve Marijampolė yöresi dukalığın Łomża departmanı oldu."
+  },
+  {
+   "kimlik": "m-013830",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1770-08-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Çeşme'de donanmanın yakılmasından üç hafta sonra, Tuna boyundaki ana Osmanlı ordusu Kartal ovasında Mareşal Rumyantsev'in sayıca çok daha küçük ama disiplinli birlikleri karşısında dağıldı. Ordugâh, ağırlıklar ve yüzlerce top düşman eline geçti; kaçan birlikler Tuna'yı geçerken büyük kayıp verdi. Aynı yaz içinde hem donanmanın hem kara ordusunun imhası, Kili, Akkirman, İsmail ve Bender'in birbiri ardına düşmesine ve Kırım'ın işgaline yol açtı. İsmail 6 Ağustos’ta Repnin’in kuvvetine teslim oldu."
+  }
+ ],
+ "kunyeler": [
+  {
+   "id": "pskov",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Novgorod'un bir uzantısı olarak başlayıp Bolotovo Antlaşması ile ayrı bir şehir cumhuriyetine dönüşen, Livonya Tarikatı'na karşı sınır savunmasıyla tanınan devlet; III. Vasili'nin Moskova kuvvetlerine veçe çanının indirilmesiyle son buldu."
+  },
+  {
+   "id": "tver",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "İskender Nevski'nin kardeşi Yaroslav Yaroslaviç'in kurduğu, uzun süre Moskova'nın büyük knezlik unvanı için başlıca rakibi olan hanedanlık; III. İvan'ın kuşatmasıyla son büyük knez Litvanya'ya kaçtı, knezlik Moskova'ya katıldı."
+  },
+  {
+   "id": "ryazan",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Çernigov'dan ayrılarak kurulan, Moskova'dan önce Altın Orda'nın ilk hedeflerinden olan (1237'de Batu Han'ın yaktığı ilk büyük Rus şehri) eski knezlik; uzun süre Moskova'ya rakip kaldı, III. Vasili döneminde son knez Ivan İvanoviç tahttan indirilerek ilhak edildi."
+  },
+  {
+   "id": "varsova-dukaligi",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Napolyon'un Tilsit sonrasında Prusya'nın aldığı Polonya topraklarından kurduğu tampon devlet; 1809'da Schönbrunn ile Avusturya'dan Batı Galiçya'yı aldı, 1813'te Rus işgaliyle fiilen çöktü ve Viyana Kongresi'nin 9 Haziran 1815 tarihli nihaî senediyle hukuken dağıtıldı. Bkz. [[lehistan]] (1795'te sona erdi) ve [[polonya]] (1918)."
+  },
+  {
+   "id": "teodoro",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Kırım'ın güneybatı dağlarında Bizans mirasını sürdüren küçük Ortodoks prensliği; Ceneviz limanlarıyla kıyı için çekişti, Mankup kalesi aylarca direndikten sonra Gedik Ahmed Paşa'ya düştü."
+  },
+  {
+   "id": "kraliyet-prusyasi",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "II. Toruń Antlaşması (19 Ekim 1466) ile Töton Tarikatı'ndan Polonya'ya geçti, kendi diyeti ve idaresini korudu; 1772 I. Bölüşüm'de Prusya aldı (Gdańsk hariç, 1793)."
+  },
+  {
+   "id": "kurland-dukaligi",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Livonya Tarikatı'nın dağılması (1561) ile Kettler'e verildi; 1795 III. Bölüşüm'de Rusya'ya geçti."
+  },
+  {
+   "id": "kazak-hetmanligi",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Bohdan Hmelnitski’nin 1648 ayaklanmasıyla Dinyeper boyunda kurulan Kazak devleti. 1654’te Moskova çarına bağlandı; Rusya 1764’te son hetman Kirilo Rozumovski’yi istifaya zorlayıp hetman makamını kaldırdı, kalan alay düzeni 1782’ye kadar sürdü."
+  },
+  {
+   "id": "kalmuk-hanligi",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Oyratların bir kolu olan Kalmukların aşağı İdil boyunda kurduğu hanlık. Rusya’ya bağlandı; halkın büyük bölümü Ocak 1771’de Cungarya’ya göç edince hanlık sona erdi."
+  },
+  {
+   "id": "beloozero-knezligi",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Rostov’dan 1238’de ayrılan Gleb Vasilkoviç knezliği. XIV. yüzyılda küçük kollara bölündü; 1380’lerde Moskova’nın denetimine girdi ve Dmitri Donskoy 1389’da burayı oğlu Andrey’e bıraktı."
+  }
+ ]
+}
