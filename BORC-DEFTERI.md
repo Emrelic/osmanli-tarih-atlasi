@@ -4870,3 +4870,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-671 (01.01.2027, HAVVA, harita gezisi): Halep, 1920: Fransızların girişi 23 Temmuz olabilir, veride 25 Temmuz. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-672 (01.01.2027, HAVVA, harita gezisi): m-029136 (Aşkabat, 1919): şehrin boşaltılması 9 Temmuz olabilir, veride 15 Temmuz. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-673 (01.01.2027, HAVVA, harita gezisi): Lübnan, 23 Mayıs 1926: boya "Büyük Lübnan"dan genel manda rengine dönüyor; cumhuriyetin ilanıyla uygun mu. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-674 (01.01.2027, HAVVA, harita gezisi): m-991006 (Kirman ve Yezd, 1722-1729): veride Hotakî dönemi yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-675 (01.01.2027, HAVVA, harita gezisi): m-970107 (Şiraz, 1729): Hotakîlerin çıkışı Ocak 1730 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-676 (01.01.2027, HAVVA, harita gezisi): m-945016 (Meşhed, 1598): şehir Herat savaşından önce alınmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-677 (01.01.2027, HAVVA, harita gezisi): m-025071 (Peşte ve Temeşvar, 1528): başlık Osmanlı tâbiliğini 1528'e, veri 1529'a koyuyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-678 (01.01.2027, HAVVA, harita gezisi): m-010154 (Wiener Neustadt, 1487): Macar hâkimiyeti veride yok. Dış kaynak denenmedi.
