@@ -7,6 +7,20 @@
   "alan": "b"
  },
  {
+  "kimlik": "m-991264",
+  "dosya": "data/devletler.js",
+  "t": "1113-01-01",
+  "b": "Papa II. Paschalis Kudüs'teki hastane tarikatını tanıyıp himayesine aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-128202",
+  "dosya": "data/devletler.js",
+  "t": "1282-04-28",
+  "b": "Messina da ayaklanıp Anjou yönetimini attı.",
+  "alan": "b"
+ },
+ {
   "kimlik": "m-039659",
   "dosya": "data/kronoloji_bosluk1219_c.js",
   "t": "1271-01-01",
@@ -28,6 +42,34 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-012451",
+  "dosya": "data/kronoloji_cin.js",
+  "t": "1644-04-25",
+  "b": "Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen sarayın arkasındaki tepede canına kıydı. Güneyde Ming adına direniş 1662'ye dek sürdü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009487",
+  "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+  "t": "1433-09-22",
+  "b": "İmparator Sigismund 22 Eylül 1433'te Gianfrancesco Gonzaga'ya marki unvanını bizzat verdi. Gonzaga unvanı 12.000 florine satın almıştı; berat bir yıl önce Parma'da düzenlenmişti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012244",
+  "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+  "t": "1627-12-26",
+  "b": "Ana Gonzaga kolunun son iki dükü 29 Ekim 1626'da ve 26 Aralık 1627'de öldü. II. Vincenzo'nun yerine, vasiyetinde adını verdiği Gonzaga-Nevers kolundan Charles (I. Carlo) geçti. Charles dukalık tahtına ancak kanlı bir mücadeleden sonra sahip olabildi; toprakları yabancı ordularla harap oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016805",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1911-10-05",
+  "b": "3-4 Ekim'deki bombardımanın ardından Trablus garnizonu şehirden çekildi; 5 Ekim'de Cagni komutasındaki 1.700 denizci karaya çıkıp şehri işgal etti. Ekim sonuna kadar Tobruk, Derne, Bingazi ve Humus da alındı. Osmanlı Devleti ile barış 18 Ekim 1912'de Lozan'da imzalandı.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-612001",
   "dosya": "data/kronoloji_sinir_almanya_1866.js",
   "t": "1815-06-09",
@@ -38,7 +80,7 @@
   "kimlik": "m-940633",
   "dosya": "data/kronoloji_sinir_asya.js",
   "t": "1644-09-09",
-  "b": "Zhang Xianzhong’un ordusu Chengdu’ya saldırıp kenti aldı; Ming Cheng prensi Zhu Zhishu, Taiping prensi ve vali Long Wenguang öldü. Ardından kuvvetleri Xuzhou (Yibin) ile Luzhou’yu da ele geçirdi.",
+  "b": "Zhang Xianzhong’un ordusu Chengdu’ya saldırıp kenti aldı; Ming Cheng prensi Zhu Zhishu, Taiping prensi ve vali Long Wenguang öldü. Ardından komutanlarını bölgeye dağıttı ve Sichuan’ın hemen bütün şehirlerini ele geçirdi.",
   "alan": "d"
  },
  {
@@ -52,7 +94,7 @@
   "kimlik": "m-940634",
   "dosya": "data/kronoloji_sinir_asya.js",
   "t": "1645-06-08",
-  "b": "Dodo'nun ordusu Nanjing'e vardı; Ming Fu prensi Zhu Yousong ve Ma Shiying Taiping'e kaçtı, Zhao Zhilong ve otuz bir kişi kenti teslim etti. Ming yanlıları direnişi güneye, önce Fuzhou'ya sonra Kunming'e taşıdı.",
+  "b": "Dodo'nun ordusu Nanjing'e vardı; Ming Fu prensi Zhu Yousong ve Ma Shiying Taiping'e kaçtı, aralarında Zhao Zhilong’un da bulunduğu otuz bir kişi kenti teslim etti. Ming yanlıları direnişi güneye, önce Fuzhou'ya sonra Kunming'e taşıdı.",
   "alan": "d"
  },
  {
@@ -66,14 +108,14 @@
   "kimlik": "m-940637",
   "dosya": "data/kronoloji_sinir_asya.js",
   "t": "1932-03-09",
-  "b": "1 Mart 1932'de ilan edilen Mançukuo'da eski imparator Puyi 9 Mart 1932'de Changchun'da Devlet Başkanı (Chief Executive) olarak göreve başladı.",
+  "b": "Mançukuo'nun kuruluşu 1 Mart 1932'de ilan edildi. Eski imparator Puyi 9 Mart'ta Changchun'da devlet başkanı (Chief Executive) olarak göreve başladı.",
   "alan": "d"
  },
  {
   "kimlik": "m-012938",
   "dosya": "data/kronoloji_sinir_asya.js",
   "t": "1689-09-06",
-  "b": "Rusya ile Mançu İmparatorluğu arasındaki ilk sınır bu antlaşmayla kuruldu: hat Argun'u Şilka'ya kadar izledi, oradan kuzeye dönüp Yablonovıy ve Stanovoy sıradağlarının su ayrımıyla Pasifik'e uzandı. Mançular Rusları Amur'daki karakollarını bırakmaya zorladı; yine de Rusya yaklaşık 230.000 km² toprağın hakkını kazandı. Uda ırmağı ile dağlar arasındaki ırmakların aidiyeti açık bırakıldı. Bu, Rusya'nın Avrupa dışı bir güçle imzaladığı ilk büyük antlaşmaydı ve Uzak Doğu'daki yayılmasına ilk hukukî sınırı çizdi. Görüşmeleri Qing sarayındaki Cizvit tercümanlar yürüttü; Çin'in bir Avrupa devletiyle eşit hukuk temelinde imzaladığı ilk antlaşmaydı.",
+  "b": "Rusya ile Mançu İmparatorluğu arasındaki ilk sınır bu antlaşmayla kuruldu: hat Argun'u Şilka'ya kadar izledi, oradan kuzeye dönüp Yablonovıy ve Stanovoy sıradağlarının su ayrımıyla Pasifik'e uzandı. Mançular Rusları Amur'daki karakollarını bırakmaya zorladı; yine de Rusya yaklaşık 230.000 km² toprağın hakkını kazandı. Uda ırmağı ile dağlar arasındaki ırmakların aidiyeti açık bırakıldı.",
   "alan": "d"
  },
  {
@@ -84,10 +126,38 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-012813",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1681-12-07",
+  "b": "Qing ordularının aylarca kuşattığı Kunming 7 Aralık 1681’de düştü; Wu Sangui'nin torunu Wu Shifan canına kıydı. Böylece Yunnan Qing yönetimine geçti ve sekiz yıllık isyan sona erdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013709",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1759-08-23",
+  "b": "Qing Tarım havzasını aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-013709",
+  "dosya": "data/kronoloji_sinir_asya.js",
+  "t": "1759-08-23",
+  "b": "Hocaların Kaşgar ve Yârkend'i bırakıp kaçmasının ardından Qing komutanı Zhaohui iki şehrin teslim olduğunu bildirdi. Tarım havzası böylece Qing'e geçti; şehirlerin başına yerli beyler atandı, Yârkend'de bir Qing temsilcisi görevlendirildi.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-955005",
   "dosya": "data/kronoloji_sinir_asya.js",
   "t": "1659-07-19",
-  "b": "Yunnan seferinden dönen Wu Sangui’nin ordusu Mahu ile Xuzhou’ya (Yibin) vardı, komutan Chen Xixian teslim oldu. Du Zixiang ile Chen Jinxian Chengdu’yu teslim etti. Güney Ming’in Siçuan’daki son büyük şehirleri Qing’e geçti.",
+  "b": "Yunnan seferinden dönen Wu Sangui’nin ordusu Mahu ile Xuzhou’ya (Yibin) vardı, komutan Chen Xixian teslim oldu. Du Zixiang ile Chen Jinxian Chengdu’yu teslim etti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009437",
+  "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+  "t": "1427-11-12",
+  "b": "Lê Lợi önderliğindeki Lam Sơn ayaklanması karşısında tutunamayan general Wang Tong, Lê Lợi ile ahit yapıp Hanoi'yi (Đông Quan) ve bütün Jiaozhi'yi bıraktı; Ming memurları ve askerleri geri çağrıldı. Yirmi yıllık Ming idaresi sona erdi, yerine Lê hanedanı geldi.",
   "alan": "d"
  },
  {
@@ -95,6 +165,13 @@
   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
   "t": "1647-01-02",
   "b": "Hooge komutasındaki Qing ordusu Nanbu’ya geldiğinde Zhang Xianzhong Xichong’da kamp kurmuştu. Oboi’nin öncü birlikleri onu bozguna uğrattı ve öldürdü. Qing birlikleri Chengdu’ya girip memur atadı; şehir yıl sonunda Güney Ming’e bağlı Yang Zhan’a geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015354",
+  "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+  "t": "1842-08-29",
+  "b": "Birinci Afyon Savaşı'nı bitiren antlaşma Nanking önünde, HMS Cornwallis gemisinde imzalandı. Qing, Hong Kong Adası'nı İngiltere'ye bıraktı; Kanton, Amoy, Fuzhou, Ningbo ve Şanghay limanlarını ticarete açtı, 21 milyon dolar ödemeyi kabul etti. Kanton'da dış ticareti elinde tutan tüccar loncasının tekeli de kalktı.",
   "alan": "d"
  },
  {
@@ -119,10 +196,73 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-949820",
+  "dosya": "data/kronoloji_sinir_beylik3012.js",
+  "t": "1455-10-31",
+  "b": "Yeni Foça Osmanlı’ya geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-949820",
+  "dosya": "data/kronoloji_sinir_beylik3012.js",
+  "t": "1455-10-31",
+  "b": "Osmanlılar 31 Ekim 1455’te Cenevizlilerin elindeki Yeni Foça’yı aldı. Buradan çıkan şap kumaş boyamada kullanılıyordu; 1462’de Papalık topraklarındaki Tolfa’da şap yatakları bulundu. Gattilusio ailesinin elindeki Eski Foça 24 Aralık’ta alındı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991500",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1367-12-03",
+  "b": "Xu Da Yizhou'yu kuşattı; şehri savunan Wang Xuan kapıları açıp teslim oldu. Komşu Ju, Haizhou ve Rizhao da art arda boyun eğdi.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-991501",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1367-12-20",
-  "b": "Xu Da, Shandong'un Yuan savunma merkezi Yidu'yu hücumla aldı. Ardından Linzi, Changle, Weizhou ve Jiaozhou'yu da topladı.",
+  "b": "Xu Da Yidu'yu hücumla aldı; Yuan valisi Laobao esir düştü. Ardından Linzi, Changle, Weizhou ve Jiaozhou da Ming'e geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991503",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1367-12-28",
+  "b": "Xu Da Jinan'a varınca Yuan komutanlarından bir bölümü halkı önüne katıp kaçtı, şehirde kalan Dorji Jinba kapıları açtı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991504",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1367-12-28",
+  "b": "Hu Tingrui Shaowu'yu aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-991504",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1367-12-28",
+  "b": "Hu Tingrui'nin ordusu Shaowu'ya varınca Yuan generali Li Zongmao 5.460 kadar askeriyle teslim oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991505",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1367-12-30",
+  "b": "Mizhou'nun savunucusu Shao Li, Xu Da'nın ordugâhına gelip şehri bıraktı. Mizhou'nun merkez ilçesi Zhucheng'di.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991506",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1368-01-16",
+  "b": "Dengzhou ve Laizhou Ming'e teslim oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-991506",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1368-01-16",
+  "b": "Yuan'ın Dengzhou ve Laizhou komutanları ile Fushan ilçesinin yöneticileri harita ve nüfus kayıtlarını Xu Da'ya gönderip teslim oldu.",
   "alan": "d"
  },
  {
@@ -130,6 +270,13 @@
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1368-01-18",
   "b": "Tang He'nin donanması Ningbo'dan kuzeydoğu rüzgârıyla Min Nehri ağzına indi. Şehirden çıkan Yuan kuvveti bozuldu ve Fuzhou Ming'e geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991509",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1368-02-09",
+  "b": "Hu Tingmei'nin sıkıştırdığı Jianning'de savunucular gece gizlice teslim oldu. Ertesi sabah Ming ordusu yağma yapmadan şehre girdi.",
   "alan": "d"
  },
  {
@@ -154,10 +301,38 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-991513",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1368-05-07",
+  "b": "Junzhou, Xuzhou ve Chenzhou komutanları Ming'e teslim oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-991514",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1368-05-26",
+  "b": "Liao Yongzhong ile Zhu Liangzu Wuzhou'ya vardı. Yuan darugaçisi Baizhu memurlar ve yaşlılarla birlikte orduyu karşıladı.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-991515",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1368-06-20",
   "b": "Yuan'ın güney kıyı ve Hainan komutanı Luo Fu elçi gönderip boyun eğdi, adadaki Chen Qianfu onu izledi. Böylece Hainan ile karşısındaki kıyı Ming'e geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991516",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1368-07-08",
+  "b": "İki koldan kuşatılan Jingjiang düştü; Yuan valisi Yesür Ni esir alındı, yardımcılarından birçoğu intihar etti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991519",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1368-08-18",
+  "b": "Xu Da Zhangde'ye varınca Long Er yine kaçtı, şehirde kalan yöneticiler ordugâha gelip teslim oldu.",
   "alan": "d"
  },
  {
@@ -196,6 +371,27 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-012166",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1618-05-09",
+  "b": "Nurhaci Fushun'u aldı ve şehri savunan Li Yongfang teslim oldu. Li, Mançulara boyun eğen ilk Ming subayıydı; Mançularla Çinlilerin ilk çatışması da burada yaşandı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012183",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1619-07-26",
+  "b": "Nurhaci'nin ordusu Kaiyuan'ı aldı, Ming komutanı Ma Lin çarpışmada öldü. Güneydeki Tieling de 3 Eylül'de düştü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991538",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1371-05-18",
+  "b": "Fu Youde kuzeyden ilerledi. Jiezhou, Wenzhou, Longzhou ve Mianzhou (Mianyang) art arda düştü.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-991542",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1639-01-01",
@@ -213,21 +409,119 @@
   "kimlik": "m-991544",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1644-04-25",
-  "b": "Li Zicheng Pekin'i alıp Ming imparatoru intihar ettiğinde güneyin büyük bölümü hâlâ Ming memurlarındaydı. Sonraki aylarda burada Güney Ming saltanatları kuruldu.",
+  "b": "Pekin düştü; güneydeki Ming toprakları Güney Ming'e kaldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-991544",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1644-04-25",
+  "b": "Li Zicheng Pekin'i aldı ve Ming imparatoru canına kıydı. Fu Prensi Zhu Yousong 19 Haziran 1644'te Nanjing'de tahta çıkarıldı; Güney Ming onunla başladı.",
   "alan": "d"
  },
  {
   "kimlik": "m-991546",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1658-06-28",
-  "b": "Luo Tuo ve Hong Chengchou komutasındaki Qing ordusu doğudan gelip Guiyang'ı aldı. Aynı seferde Pingyue ve Zhenyuan da alındı; Yunnan yolu açıldı.",
+  "b": "Luo Tuo'nun komutasındaki Qing ordusu doğudan gelip Guiyang'ı aldı. Aynı seferde Pingyue ve Zhenyuan da alındı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991547",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1658-07-02",
+  "b": "Sichuan'dan güneye inen Wu Sangui, Li Dingguo'nun komutanı Liu Zhengguo'yu Sanpo geçidinde yenip Zunyi'ye girdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991548",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1658-12-25",
+  "b": "Qing ordusu doğu Yunnan'daki Qujing'e girdi. Yongli imparatoru bunun üzerine batıya kaçtı. Kunming bir ay sonra düştü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991550",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1676-10-07",
+  "b": "Zhejiang'dan ilerleyen Qing ordusu Xianxia geçidine gelince oradaki komutan teslim oldu. Pucheng'in ardından Jianning (Jian'ou) düştü. Fujian'ın asi beyi Geng Jingzhong 9 Kasım 1676'da teslim oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991552",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1680-12-29",
+  "b": "Zhangtai'nin ordusu Pingyue'yi geçip Guiyang'a girdi. Wu Sangui'nin torunu Wu Shifan gece kaçtı; Anshun, Shiqian ve Duyun da Qing'e döndü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991553",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1681-03-29",
+  "b": "Guangxi'den gelen Laita, Huangcaoba'da isyancıları yendikten sonra Qujing'e ulaştı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991555",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1681-08-27",
+  "b": "Zhao Liangdong'un komutanı Li Fangshu, Hu Guozhu'yu yenip Jianchang'a (Xichang) girdi. Ordu buradan Yunnan'a yürüdü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991556",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1388-01-01",
+  "b": "Fushun'da bin kişilik bir garnizon kuruldu, Sanwan muhafızlığı ise Kaiyuan'a taşındı. Beş yıl sonra Tieling muhafızlığı bugünkü yerine geldi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991557",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1393-05-11",
+  "b": "Ming, 1388'de güneydoğudaki eski Tieling şehrinde kurduğu muhafızlığı bugünkü Tieling'e taşıdı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991558",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1662-02-18",
+  "b": "Ming'den unvan almış olan bölge beyi, Kangxi'nin ilk yıllarında topraklarıyla Qing'e bağlandı. Qing 1729'da Dartsedo'da (Kangding) bir yönetim merkezi kurdu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991559",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1718-01-31",
+  "b": "Litang'ın yerli beyi Jiangbai 1718'de Qing'e bağlandı ve kendisine bölgenin yönetim unvanı verildi.",
   "alan": "d"
  },
  {
   "kimlik": "m-991561",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1755-06-28",
-  "b": "Dawaçi Tekes yönüne kaçınca Amursana'nın öncülük ettiği Qing ordusu savaşmadan İli'ye girdi. Böylece Cungar Hanlığı'nın merkezi Qing'e geçti. Aynı yılın sonbaharında Amursana ayaklanacak, savaş 1757'ye dek sürecekti.",
+  "b": "Amursana'nın da komuta ettiği Qing orduları savaşmadan İli'ye girdi; Cungar hanı Dawaçi Tekes yönüne kaçtı. Amursana sonra Qing'e karşı ayaklandı; ayaklanma 1757'de bastırıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991563",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1365-02-06",
+  "b": "Chang Yuchun güneye, Nan'an'a inince Nanling dağlarının ötesindeki şehirlere teslim çağrısı gönderdi. Shaozhou'yu (Şaoguan) savunan Zhang Bingyi askerini ve erzağını teslim etti, şehrin başında bırakıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991564",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1365-02-21",
+  "b": "Fujian'ın Yuan yöneticisi Chen Youding, Ming elindeki Chuzhou'ya saldırdı. Hu Shen yaklaşınca çekildi; Hu Shen onu Pucheng'e kadar izledi, şehrin savunucusunu yenip Pucheng'i aldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991565",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1368-04-28",
+  "b": "Luoyang'ın düşmesinden üç gün sonra Zhengzhou ve Xingyang'ı tutan Yuan komutanı Chu Liang, Xu Da'ya elçi gönderip boyun eğdi.",
   "alan": "d"
  },
  {
@@ -248,14 +542,21 @@
   "kimlik": "m-012607",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1659-01-25",
-  "b": "Qing, Güney Ming direnişinin sığındığı Yunnan'a 1658-59 kışında üç koldan girdi; Ming'den dönme general Wu Sangui bölgeyi ele geçirip sonradan buranın vasal prensi oldu. Yongli İmparatoru sınırı aşıp Birmanya'ya kaçtı; Wu 1661'de peşinden gidip onu getirtti (idamı 1662'de ayrı maddededir). Böylece Çin'in içinde Ming adına tutunan son toprak parçası Qing'e geçti. Dali'deki Ming ordusu altı hafta sonra yenildi.",
+  "b": "Qing ordusu Kunming'i aldı, Yunnan Qing idaresine geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-012607",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1659-01-25",
+  "b": "Qing orduları 1658'de Guizhou'ya üç koldan girdi, ardından Yunnan'a yürüdü ve 25 Ocak 1659'da Kunming'i aldı. Yongli İmparatoru batıya, oradan Birmanya'ya kaçtı. Yunnan'ın yönetimi Wu Sangui'ye bırakıldı. Dali'deki Ming ordusu altı hafta sonra yenildi.",
   "alan": "d"
  },
  {
   "kimlik": "m-012756",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1673-12-28",
-  "b": "Kangxi'nin güneydeki üç askerî beyliği kaldırma kararı üzerine Wu Sangui Kunming'de ayaklandı, Yunnan valisi Zhu Guozhi'yi öldürttü. Guizhou'nun komutanı Li Benshen ve valisi Cao Shenji ona katıldı. Sekiz yıl süren isyanın bastırılması, Qing'in güneyi tam denetime alışının dönüm noktası oldu.",
+  "b": "Kangxi'nin güneydeki üç askerî beyliği kaldırma kararı üzerine Wu Sangui Kunming'de ayaklandı, Yunnan valisi Zhu Guozhi'yi öldürttü. Guizhou'nun komutanı Li Benshen ve valisi Cao Shenji ona katıldı. İsyan sekiz yıl sonra, 1681'de bastırıldı.",
   "alan": "d"
  },
  {
@@ -268,15 +569,15 @@
  {
   "kimlik": "m-018475",
   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
-  "t": "1945-07-05",
+  "t": "1945-08-02",
   "b": "Odra-Neisse'nin doğusundaki Alman toprakları Polonya idaresine geçti",
   "alan": "b"
  },
  {
   "kimlik": "m-018475",
   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
-  "t": "1945-07-05",
-  "b": "Polonya yönetimi 1945 yazında Odra ve Neisse'nin doğusundaki Alman topraklarına yerleşti. 2 Ağustos 1945'te biten Potsdam Konferansı, barış antlaşmasına kadar bu toprakları ve Doğu Prusya'nın güneyini Polonya devletinin idaresine bıraktı.",
+  "t": "1945-08-02",
+  "b": "Polonya yönetimi 1945 yazında Odra ve Neisse'nin doğusundaki Alman topraklarına yerleşti; Szczecin'i 5 Temmuz'da kesin olarak devraldı. 2 Ağustos 1945'te biten Potsdam Konferansı, barış antlaşmasına kadar bu toprakları ve Doğu Prusya'nın güneyini Polonya devletinin idaresine bıraktı.",
   "alan": "d"
  },
  {
@@ -318,7 +619,7 @@
   "kimlik": "m-018582",
   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
   "t": "1949-10-01",
-  "b": "Mao Zedong 1 Ekim 1949'da Tiananmen'de ÇHC'nin kuruluşunu ilan etti. Çin Cumhuriyeti hükümeti Aralık 1949'da Tayvan'a çekildi.",
+  "b": "Mao Zedong 1 Ekim 1949'da Pekin'de Çin Halk Cumhuriyeti'nin kuruluşunu ilan etti. Yenilen milliyetçiler Tayvan'a çekildi ve Çan Kay-şek orada kendi hükûmetini kurdu.",
   "alan": "d"
  },
  {
@@ -343,10 +644,17 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-985103",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1318-01-01",
+  "b": "1318’de Modena’dan çıkarılan Passerino Bonacolsi’nin yerini bir yıldan biraz uzun süre Francesco Pico aldı.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-985109",
   "dosya": "data/kronoloji_sinir_italya_1115b.js",
   "t": "1799-06-01",
-  "b": "Fransız ordusu Lombardiya’dan çekilince Avusturya birlikleri Haziran 1799’da Modena’ya girdi. Şehir bir yıl sonra yeniden Cisalpin Cumhuriyeti’ne döndü.",
+  "b": "Avusturya birlikleri Haziran 1799’da Modena’ya girdi.",
   "alan": "d"
  },
  {
@@ -357,6 +665,48 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-985120",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1361-01-01",
+  "b": "Floransalılar 1361’de Volterra’nın kalesini ele geçirdi, komünün başına kendi yurttaşlarından bir komutan koydu ve Volterralıları görevlerden uzak tuttu. Şehrin 1472’de yağmalanması kalan özerkliğini de bitirdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985124",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1403-01-01",
+  "b": "Gian Galeazzo’nun güçsüz halefleri 1403’te Bolonya’yı ve Perugia’yı papaya bıraktı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985131",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1404-01-01",
+  "b": "Gian Galeazzo Visconti’nin ölümüyle dükalık dağılırken Vicenza, eski rakibi Padova’nın eline düşmemek için 1404’te Venedik egemenliğini seçti. Şehir 1509-1515 arasındaki imparatorluk işgali dışında 1797’ye kadar Venedik’te kaldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985133",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1381-01-01",
+  "b": "Chioggia Savaşı’nı izleyen karışık dönemde Treviso 1381’de Avusturya dükü Leopold’un eline geçti ve üç yıl onda kaldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985140",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1421-01-01",
+  "b": "Cenova 1421’de Livorno’yu ve Porto Pisano’yu 100.000 altın florine Floransa’ya sattı. Floransa, Arno’nun aşağı havzasından yararlanmak için bu kıyıya ihtiyaç duyuyordu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985143",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1631-01-01",
+  "b": "Piyemonte’deki Pinerolo 1631’de yeniden Fransa’ya geçti ve uzun süre Fransız egemenliğinde kaldı. Şehir daha önce 1536-1574 arasında da Fransızların elindeydi.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-010148",
   "dosya": "data/kronoloji_sinir_italya_1115b.js",
   "t": "1484-08-07",
@@ -364,10 +714,31 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-015669",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1859-06-11",
+  "b": "II. Bağımsızlık Savaşı sırasında Dük V. Francesco başkenti terk etti; Modena ve Reggio nell'Emilia'da geçici yönetim kuruldu; ertesi yıl halkoylamasıyla Sardinya-Piyemonte'ye katılım onaylandı. Este ailesinin Modena'da 1288'de başlayan, 1306-1336 arasında kesintiye uğrayan hâkimiyeti böylece bitti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985175",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1813-11-01",
+  "b": "Napolyon’un İtalya Krallığı çökerken Avusturya askerleri 1 Kasım 1813’te Treviso’ya döndü. Şehir, 1848’deki kısa ara dışında 1866’ya kadar Avusturya’da kaldı.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-985181",
   "dosya": "data/kronoloji_sinir_italya_1115b.js",
-  "t": "1631-09-20",
+  "t": "1631-09-01",
   "b": "İmparatorluk ordusunun 1630’da yağmaladığı Mantova’ya dük Carlo I Eylül 1631’de döndü. Nüfus dörtte bire inmiş, tarlalar ekilmeden kalmıştı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985191",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1866-12-01",
+  "b": "Fransa, İtalya ile yaptığı 1864 tarihli Eylül Sözleşmesi uyarınca 1849’dan beri Roma’da duran askerini 1866 sonunda çekti. Fransız birlikleri sonra geri dönecekti.",
   "alan": "d"
  },
  {
@@ -378,10 +749,17 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-940642",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1381-02-09",
+  "b": "Kadı Burhâneddin önce çocuk hükümdar Mehmed’in nâibi Kılıç Arslan’ı öldürdü ve nâibliğe seçildi. Ardından Mehmed’i tahttan indirip 9 Şubat 1381’de hükümdarlığını ilan etti. Aynı yılın sonunda Hacı Şadgeldi’yi yenince adına hutbe okuttu ve sikke kestirdi.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-940646",
   "dosya": "data/kronoloji_sinir_komsu.js",
   "t": "1420-06-06",
-  "b": "Tristano Savorgnan 6 Haziran 1420'de Venedik adına Udine'ye zaferle girdi; Gemona 5 Temmuz'da, Venzone 15'inde, San Daniele ve Carnia 16'sında, Marano ve Monfalcone 18 Temmuz'da teslim oldu. Cividale bir yıl önce, 13 Temmuz 1419'da Venedik'e boyun eğmişti.",
+  "b": "Udine 6 Haziran 1420'de Venedik'e teslim oldu; Tristano Savorgnan Venedik adına şehre döndü. Ardından Gemona, San Daniele, Venzone, Carnia, Marano ve Monfalcone Haziran ve Temmuz 1420'de teslim oldu.",
   "alan": "d"
  },
  {
@@ -392,17 +770,31 @@
   "alan": "d"
  },
  {
-  "kimlik": "m-946207",
+  "kimlik": "m-014647",
   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
-  "t": "1814-07-16",
-  "b": "Kralcılar Caracas'ı aldı: ikinci cumhuriyet düştü",
+  "t": "1811-07-05",
+  "b": "Venezuela bağımsızlığını ilan etti",
   "alan": "b"
+ },
+ {
+  "kimlik": "m-014647",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1811-07-05",
+  "b": "Caracas'taki Genel Kongre 5 Temmuz 1811'de bağımsızlığı ilan etti. Maracaibo, Coro ve Guayana krala bağlı kaldı. 25 Temmuz 1812'de San Mateo'da imzalanan teslim anlaşması silahlı çatışmaya son verdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-946202",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1812-05-03",
+  "b": "Miranda'nın boşalttığı Valencia, Monteverde'nin birliklerine direnmeden geçti. Miranda'nın durumu giderek umutsuz hâle geldi; ayaklanan köleler Caracas'ı tehdit ediyordu.",
+  "alan": "d"
  },
  {
   "kimlik": "m-946207",
   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
   "t": "1814-07-16",
-  "b": "Bolívar Caracas'ı bırakıp halkın büyük bölümüyle doğuya çekildi. Kralcılar Caracas'a yerleşti, Valencia da birkaç gün içinde teslim oldu.",
+  "b": "Bolívar 6 Temmuz'da Caracas'ı bırakıp doğuya, Barselona'ya çekildi. Boves 10 Temmuz'da Valencia'ya, 16 Temmuz'da Caracas'a girdi.",
   "alan": "d"
  },
  {
@@ -437,7 +829,14 @@
   "kimlik": "m-966109",
   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
   "t": "1948-01-04",
-  "b": "Birmanya bağımsız olurken İngiltere'nin Karenni beylikleriyle yaptığı antlaşmalar da hükümden düştü. Karenni, eyalet olarak Birmanya Birliği'ne katıldı.",
+  "b": "Karenni bağımsız Birmanya Birliği'ne katıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-966109",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1948-01-04",
+  "b": "Karenni temsilcileri Eylül 1947'de Kurucu Meclis'e katılınca Karenni eyaleti kuruldu. Birmanya 4 Ocak 1948'de bağımsız olunca eyalet birliğin parçası oldu; yerel beylerin özerkliği ve on yıl sonra ayrılma hakkı güvenceye alındı.",
   "alan": "d"
  },
  {
@@ -511,10 +910,31 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-959314",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1810-12-13",
+  "b": "Napolyon, Kuzey Denizi kıyısını Elbe'ye kadar imparatorluğa kattı. Oldenburg dükü ülkesini yitirdi, Lauenburg Hannover'den koparıldı. İkisi de Napolyon'un yenilgisinden sonra eski sahiplerine döndü.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-959316",
   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
   "t": "1337-01-01",
   "b": "Tarikat 1332'de Kruszwica ile Inowrocław'ı almıştı; ikisini beş yıl sonra bıraktı. Kujawy'nin doğu kesimini 1343'teki Kalisz Barışı'na kadar elinde tuttu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-959317",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1348-01-01",
+  "b": "Töton Tarikatı'nın kurduğu Allenstein, Ermland (Varmiya) piskoposunun idaresindeydi. 1466'da Varmiya'yla birlikte Polonya'ya bağlandı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-959318",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1814-01-01",
+  "b": "Napolyon'un Almanya'daki düzeni çökünce Lauenburg yeniden Hannover'e bağlandı. Oldenburg dükü ülkesine döndü; dönüş 1815'te grandük unvanıyla tanındı.",
   "alan": "d"
  },
  {
@@ -536,6 +956,13 @@
   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
   "t": "1640-01-01",
   "b": "Pite Laponyası Piteå'dan kesin olarak ayrıldı ve dört papazlığa bölündü: Arjeplog, Arvidsjaur, Nasafjäll ve Silbojokk. Nasafjäll'de 1634'te gümüş bulunmuştu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-959322",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1648-01-01",
+  "b": "Ångerman Laponyası'ndaki Åsele Lycksele'den ayrılıp bağlı bir cemaat oldu.",
   "alan": "d"
  },
  {
@@ -564,6 +991,13 @@
   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
   "t": "1880-06-29",
   "b": "V. Pomare ile Fransız temsilcisi 29 Haziran 1880’de, Tahiti tacına bağlı bütün toprakların egemenliğini Fransa’ya bırakan bildirileri imzaladı. 1842’de başlayan himaye sona erdi; Tahiti ve ona bağlı bütün topraklar Fransa’ya geçti. 30 Aralık 1880 tarihli yasa devri onayladı, adaları sömürge ilan etti ve kralın eski uyruklarına Fransız uyrukluğu verdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012645",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1662-02-01",
+  "b": "Koxinga'nın kuvvetleri 30 Nisan 1661'de Zeelandia Kalesi'nin önüne geldi ve kaleyi dokuz ay kuşattı. Hollanda valisi Frederick Coyett 1 Şubat 1662'de teslim antlaşmasını imzaladı; Hollandalılar adadan ayrılıp Batavia'ya çekildi. Koxinga adada bir başkent, sivil ve askerî bir yönetim kurdu.",
   "alan": "d"
  },
  {
@@ -598,7 +1032,14 @@
   "kimlik": "m-018489",
   "dosya": "data/kronoloji_sinir_nokta2.js",
   "t": "1945-08-17",
-  "b": "Mançukuo'nun dağılması 17 Ağustos 1945'te ilan edildi; Pu Yi'nin tahttan çekilmesini kaynaklar 16-18 Ağustos arasında verir (Danıştay başkanı Zang Shiyi 17 Ağustos'ta duyurdu); Kızıl Ordu 20 Ağustos 1945 dolayında Changchun'a girdi. 14 Ağustos 1945 Çin-Sovyet Dostluk ve İttifak Antlaşması bölgeyi Çin'e iade çerçevesini kurdu.",
+  "b": "Mançukuo sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-018489",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1945-08-17",
+  "b": "Sovyetler Birliği'nin Ağustos 1945'te savaşa girmesiyle Mançukuo çöktü; Japonya'nın teslim olmasının ardından 17 Ağustos'ta dağıldığı ilan edildi.",
   "alan": "d"
  },
  {
@@ -630,6 +1071,13 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-009033",
+  "dosya": "data/olaylar_ek.js",
+  "t": "1398-07-01",
+  "b": "Yıldırım Bayezid 1398'de Canik bölgesine girip Samsun’u Kubadoğlu Cüneyd Bey’den aldı. Bölgenin öteki beyleri de Osmanlı egemenliğini tanıdı. Aynı yıl Kadı Burhâneddin, Akkoyunlu beyi Karayülük Osman'a yenilip öldürüldü ve toprakları da Osmanlı sınırlarına katıldı.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-301211",
   "dosya": "data/olaylar_ek10.js",
   "t": "1479-01-01",
@@ -644,10 +1092,24 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-946254",
+  "dosya": "data/olaylar_ek10.js",
+  "t": "1858-06-26",
+  "b": "Brezilya hükümeti, Tietê ırmağının Paraná'ya döküldüğü yerin yakınında, Itapura çağlayanında askerî bir koloni kurdu. Donanma bakanlığına bağlı koloni donanma için de bir üs olacaktı.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-946210",
   "dosya": "data/olaylar_ek10.js",
   "t": "1214-01-01",
   "b": "I. Theodoros Laskaris, David Komnenos'un Sinop'un batısındaki Karadeniz topraklarını 1214'e kadar adım adım İznik İmparatorluğu'na kattı. Ereğli ve Amasra da bu topraklar arasındaydı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-946211",
+  "dosya": "data/olaylar_ek10.js",
+  "t": "1282-04-28",
+  "b": "Palermo'da başlayan ayaklanma 28 Nisan'da Messina'ya yayıldı; şehir Anjou yönetimini attı ve Palermo gibi kiliseye bağlandığını ilan etti.",
   "alan": "d"
  },
  {
@@ -686,6 +1148,13 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-010903",
+  "dosya": "data/olaylar_ek2.js",
+  "t": "1532-04-27",
+  "b": "27 Nisan 1532'de yayımlanan yeni anayasa Floransa'daki cumhuriyet düzenini kaldırdı. Alessandro de' Medici kalıtsal olarak Floransa Cumhuriyeti Dükü unvanını aldı; iki yüz kişilik meclis ve kırk sekiz kişilik senato kuruldu. Cumhuriyetin elindeki Arezzo ve Livorno da dükün yönetimine girdi.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-009770",
   "dosya": "data/olaylar_ek5.js",
   "t": "1456-01-24",
@@ -707,6 +1176,34 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-014299",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1796-12-27",
+  "b": "Reggio kongresinde Modena, Reggio nell'Emilia, Bologna ve Ferrara birleşip Cispadan Cumhuriyeti'ni ilan etti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014313",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1797-05-12",
+  "b": "Büyük Konsey 12 Mayıs 1797'de yetkisini bıraktı ve cumhuriyet sona erdi. Son doç Ludovico Manin'di. Venedik'in kaderi aynı yıl Campoformio Antlaşması'nda belirlendi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014320",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1797-07-09",
+  "b": "Cisalpin Cumhuriyeti Milano'da törenle kuruldu: Cispadan toprakları da katıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014320",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1797-07-09",
+  "b": "Cumhuriyet 29 Haziran 1797'de eski Milano dükalığının büyük bölümü, Bergamo, Cremona ve Modena'dan kuruldu. Bonaparte, Modena, Reggio nell'Emilia, Bologna ve Ferrara'yı içeren Cispadan Cumhuriyeti'ni de buna kattı; açılış töreni 9 Temmuz'da Milano'da yapıldı. Brescia, Mantova ve Valtellina, Campoformio Antlaşması'yla eklendi.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-014357",
   "dosya": "data/olaylar_napolyon_italya_1028.js",
   "t": "1798-12-09",
@@ -718,6 +1215,13 @@
   "dosya": "data/olaylar_napolyon_italya_1028.js",
   "t": "1800-06-04",
   "b": "Napolyon Milano'da Cisalpin Cumhuriyeti'ni yeniden kurdu. Modena 25 Haziran'da cumhuriyete döndü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014432",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1802-10-09",
+  "b": "Parma Dükü Ferdinando 9 Ekim 1802'de Fontevivo'da öldü. Aranjuez Antlaşması (21 Mart 1801) dükalığını elinden alıp Fransa'ya bırakmıştı; ölümünden sonra kurulan naiplik Fransız idaresini önleyemedi. Parma ve Piacenza 1808'de Fransa İmparatorluğu'na katıldı. Guastalla ise Kuzey İtalya’daki cumhuriyete bağlandı.",
   "alan": "d"
  },
  {
@@ -749,10 +1253,52 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-014728",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1814-04-11",
+  "b": "Napolyon'un feragatiyle Parma, Piacenza ve Guastalla eşi Marie-Louise'e verildi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014736",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1814-05-20",
+  "b": "Torino ve Pinerolo dahil Piyemonte'nin Fransız yönetimi sona erdi; I. Vittorio Emanuele Sardinya'dan Torino'ya dönüp eski krallık yasalarını yeniden yürürlüğe koydu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014745",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1814-07-15",
+  "b": "Napolyon'un İtalya Krallığı dağılınca Modena ve Reggio nell'Emilia Dükalığı Habsburg-Este hanedanına (IV. Francesco) iade edildi. Yeni dük 15 Temmuz 1814'te şehre girdi.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-991007",
   "dosya": "data/olaylar_napolyon_italya_1028.js",
   "t": "1814-05-01",
   "b": "Napoli birliklerinin Şubat 1814'te girmesiyle Fransız yönetimi sona eren Toskana'da, Rospigliosi 1 Mayıs'ta Palazzo Vecchio'da III. Ferdinando adına yönetimi devraldı. Büyük Dük Floransa'ya Eylül'de döndü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-600003",
+  "dosya": "data/olaylar_p0057.js",
+  "t": "1356-04-10",
+  "b": "Zhu Yuanzhang 10 Nisan 1356'da Yuan'ın Jiqing şehrini (Nanking) aldı; memurlara ve halka yerlerinde kalabileceklerini bildirdi. Şehir on iki yıl sonra Ming hanedanının başkenti oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-993690",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1419-07-01",
+  "b": "Cividale Venedik'e boyun eğdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-993690",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1419-07-01",
+  "b": "Cividale komün düzenini ve ayrıcalıklarını koruyarak Temmuz 1419'da Venedik'in egemenliğini kabul etti ve İmparator Sigismund'a karşı yardım sözü verdi.",
   "alan": "d"
  }
 ]

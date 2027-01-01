@@ -3513,4 +3513,4 @@ Németh-Papo: 11 Temmuz 1419 · Enciclopedia Italiana «Friuli»: 13 Temmuz 1419
 Enciclopedia Italiana «Mantova» ve «Carlo I»: 20 Eylül 1631 · DBI «Carlo I Gonzaga Nevers» ve «Eleonora Gonzaga Nevers»: 21 Eylül. KARAR: ay hassasiyeti (Eylül 1631); m-985181 ve Mantova'nın işgal dönemi. DURUM: AÇIK.
 
 ## Ç-METINC-0101-4 — Samsun, Kadı Burhâneddin'in ölümünden önce mi sonra mı alındı (1 Ocak 2027)
-Karakök (2018, s. 195, 211, okundu): Samsun 1398 baharında, Kadı Burhâneddin'in yazın ölümünden önce alındı · eski metin sonra derdi. TDV kapalı, açılamadı. KARAR: metin Karakök'e göre düzeltildi (m-009033). DURUM: AÇIK.
+Karakök (2018, s. 195, 211, okundu): Samsun 1398 baharında, Kadı Burhâneddin'in yazın ölümünden önce alındı · eski metin sonra derdi. TDV kapalı, açılamadı. KARAR: metin Karakök'e göre düzeltildi (m-009033). Samsun kırılması 1398-07-01 günündedir; okunan kaynak gün vermez, değiştirilmedi. DURUM: AÇIK.

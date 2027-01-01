@@ -1,9 +1,9 @@
 paket	kimlik	cümle sayısı	doğrulanan	çıkan/düzeltilen	açılamadı	not
-MOTOR	m-128201	1	1	0	0	
-MOTOR	m-128202	1	1	0	0	
+MOTOR	m-128201	1	0	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır
+MOTOR	m-128202	1	0	1	0	
 MOTOR	m-128203	1	1	0	0	
-MOTOR	m-129401	1	1	0	0	
-MOTOR	m-129402	1	1	0	0	
+MOTOR	m-129401	1	0	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır
+MOTOR	m-129402	1	0	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır
 MOTOR	m-129403	1	0	1	0	
 MOTOR	m-156701	1	1	0	0	
 MOTOR	m-156702	1	1	0	0	
@@ -16,7 +16,7 @@ MOTOR	m-156714	1	1	0	0
 MOTOR	m-185413	1	1	0	0	
 MOTOR	m-185414	1	1	0	0	
 MOTOR	m-185711	1	1	0	0	
-MOTOR	m-185721	1	1	0	0	
+MOTOR	m-185721	1	0	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır
 MOTOR	m-185722	1	1	0	0	
 MOTOR	m-188211	1	1	0	0	
 MOTOR	m-188212	1	1	0	0	
@@ -24,27 +24,27 @@ MOTOR	m-301211	2	1	1	0
 MOTOR	m-301212	3	3	0	0	
 MOTOR	m-301213	3	3	0	0	
 MOTOR	m-601001	1	1	0	0	
-MOTOR	m-601002	1	1	0	0	
-MOTOR	m-627001	1	1	0	0	kaynak eklendi/değişti
-MOTOR	m-627002	1	1	0	0	kaynak eklendi/değişti
-MOTOR	m-627003	1	1	0	0	kaynak eklendi/değişti
+MOTOR	m-601002	1	0	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır
+MOTOR	m-627001	1	0	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır · kaynak eklendi/değişti
+MOTOR	m-627002	1	0	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır · kaynak eklendi/değişti
+MOTOR	m-627003	1	0	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır · kaynak eklendi/değişti
 MOTOR	m-649001	1	1	0	0	
-MOTOR	m-649002	1	1	0	0	
+MOTOR	m-649002	1	0	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır
 MOTOR	m-649003	1	1	0	0	
 MOTOR	m-649011	1	1	0	0	
 MOTOR	m-649012	1	1	0	0	
 MOTOR	m-649013	1	1	0	0	
 MOTOR	m-945005	2	2	0	0	
 MOTOR	m-946201	3	3	0	0	
-MOTOR	m-946202	3	3	0	0	
+MOTOR	m-946202	3	2	1	0	kaynak eklendi/değişti
 MOTOR	m-946203	2	2	0	0	
 MOTOR	m-946204	3	3	0	0	
 MOTOR	m-946205	3	3	0	0	
 MOTOR	m-946206	2	2	0	0	
-MOTOR	m-946207	3	0	3	0	GÜN KUSURU: 16 Temmuz 1814 okunan kaynakta (Petre) yok; kralcılar 9 Temmuz’da Caracas’taydı
+MOTOR	m-946207	3	1	2	0	gün: 16 Temmuz 1814 Petre s. 139’da okundu, kaldı · kaynak eklendi/değişti
 MOTOR	m-946208	3	3	0	0	
 MOTOR	m-946210	3	2	1	0	
-MOTOR	m-946211	2	2	0	0	kaynak eklendi/değişti
+MOTOR	m-946211	2	1	1	0	kaynak eklendi/değişti
 MOTOR	m-946212	5	2	3	0	
 MOTOR	m-946213	2	2	0	0	
 MOTOR	m-946214	2	2	0	0	
@@ -63,12 +63,12 @@ MOTOR	m-966103	2	2	0	0
 MOTOR	m-966104	3	3	0	0	
 MOTOR	m-966105	2	1	1	0	
 MOTOR	m-966106	2	0	2	0	kaynak eklendi/değişti
-MOTOR	m-966107	3	3	0	0	
-MOTOR	m-966108	3	3	0	0	
-MOTOR	m-966109	3	1	1	1	yasa metni açılamadı; Burma Country Study ile teyit edildi · kaynak eklendi/değişti
+MOTOR	m-966107	3	2	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır
+MOTOR	m-966108	3	2	0	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır
+MOTOR	m-966109	3	0	3	0	Burma Country Study okundu; yasa metni açılamadı, dayanaktan çıktı · kaynak eklendi/değişti
 ITALYA	m-985101	4	4	0	0	
 ITALYA	m-985102	2	2	0	0	
-ITALYA	m-985103	2	2	0	0	
+ITALYA	m-985103	2	1	1	0	
 ITALYA	m-985104	2	2	0	0	
 ITALYA	m-985105	3	3	0	0	
 ITALYA	m-985106	3	3	0	0	
@@ -82,25 +82,25 @@ ITALYA	m-985113	3	3	0	0
 ITALYA	m-985114	3	3	0	0	
 ITALYA	m-985115	3	3	0	0	
 ITALYA	m-985116	4	4	0	0	
-ITALYA	m-985120	3	3	0	0	
+ITALYA	m-985120	3	1	2	0	
 ITALYA	m-985121	2	2	0	0	
 ITALYA	m-985122	3	3	0	0	
 ITALYA	m-985123	3	3	0	0	
-ITALYA	m-985124	3	3	0	0	
+ITALYA	m-985124	3	2	1	0	
 ITALYA	m-985125	2	2	0	0	
 ITALYA	m-985130	4	4	0	0	
-ITALYA	m-985131	3	3	0	0	
-ITALYA	m-985133	2	2	0	0	
+ITALYA	m-985131	3	2	1	0	
+ITALYA	m-985133	2	1	1	0	
 ITALYA	m-985134	2	2	0	0	
 ITALYA	m-985135	2	2	0	0	
-ITALYA	m-985136	3	3	0	0	
+ITALYA	m-985136	3	3	0	0	kaynak eklendi/değişti
 ITALYA	m-985137	4	4	0	0	
 ITALYA	m-985138	3	3	0	0	
 ITALYA	m-985139	2	2	0	0	
-ITALYA	m-985140	3	3	0	0	
+ITALYA	m-985140	3	2	1	0	
 ITALYA	m-985141	3	3	0	0	
 ITALYA	m-985142	3	3	0	0	
-ITALYA	m-985143	3	3	0	0	
+ITALYA	m-985143	3	2	1	0	
 ITALYA	m-985144	4	4	0	0	
 ITALYA	m-985150	3	3	0	0	
 ITALYA	m-985151	3	3	0	0	
@@ -111,13 +111,13 @@ ITALYA	m-985171	4	4	0	0
 ITALYA	m-985172	3	3	0	0	
 ITALYA	m-985173	3	3	0	0	
 ITALYA	m-985174	3	3	0	0	
-ITALYA	m-985175	3	3	0	0	
+ITALYA	m-985175	3	2	1	0	
 ITALYA	m-985176	3	3	0	0	
 ITALYA	m-985177	3	3	0	0	
 ITALYA	m-985178	3	3	0	0	
 ITALYA	m-985179	2	2	0	0	
 ITALYA	m-985180	3	3	0	0	
-ITALYA	m-985181	3	2	1	0	GÜN KUSURU: DBI 21 Eylül 1631, kayıt 20 Eylül
+ITALYA	m-985181	3	2	1	0	gün: 20/21 Eylül çelişkisi, ay hassasiyetine indi (madde ve uç)
 ITALYA	m-985182	3	3	0	0	
 ITALYA	m-985183	3	3	0	0	
 ITALYA	m-985184	4	4	0	0	
@@ -127,7 +127,7 @@ ITALYA	m-985187	4	4	0	0
 ITALYA	m-985188	3	3	0	0	
 ITALYA	m-985189	3	3	0	0	
 ITALYA	m-985190	4	4	0	0	
-ITALYA	m-985191	3	3	0	0	
+ITALYA	m-985191	3	2	1	0	
 ITALYA	m-985192	3	3	0	0	
 ITALYA	m-985194	3	3	0	0	
 KUZEY	m-959300	3	1	2	0	
@@ -136,23 +136,23 @@ KUZEY	m-959302	4	1	3	0
 KUZEY	m-959303	4	3	1	0	yer alanına: Cēsis (Wenden)
 KUZEY	m-959304	3	2	1	0	
 KUZEY	m-959305	3	1	2	0	
-KUZEY	m-959306	3	2	0	1	Hämeenlinna 7 Mart: tez metni bu turda açılmadı, özeti okundu (savaşın başından bir hafta sonra)
+KUZEY	m-959306	3	2	0	1	Hämeenlinna 7 Mart: tez metni açılamadı (403), özeti okundu
 KUZEY	m-959307	4	2	2	0	yer alanına: Pori, Tampere, Vaasa, Kokkola, Jyväskylä, Mikkeli, Kuopio, Iisalmi, Nurmes
 KUZEY	m-959308	3	3	0	0	
 KUZEY	m-959309	5	4	1	0	yer alanına: Niebüll, Tønder, Haderslev
-KUZEY	m-959310	4	4	0	0	GÜN: lex.dk Kolding için 17 Şubat, Hering cildi 18 Şubat 1864
+KUZEY	m-959310	4	4	0	0	gün: 18 Şubat 1864 kaldı, üçüncü kaynak okundu · kaynak eklendi/değişti
 KUZEY	m-959311	3	2	1	0	yer alanına: Ribe, Esbjerg, Varde, Nymindegab, Hvide Sande, Skjern, Tarm, Videbæk, Ulfborg, Holstebro
 KUZEY	m-959312	3	1	2	0	
 KUZEY	m-959313	3	3	0	0	
-KUZEY	m-959314	4	4	0	0	
+KUZEY	m-959314	4	3	1	0	
 KUZEY	m-959315	4	4	0	0	
 KUZEY	m-959316	3	1	2	0	
-KUZEY	m-959317	3	3	0	0	
-KUZEY	m-959318	3	3	0	0	
+KUZEY	m-959317	3	2	1	0	
+KUZEY	m-959318	3	2	1	0	
 KUZEY	m-959319	4	1	3	0	
 KUZEY	m-959320	2	1	1	0	
 KUZEY	m-959321	3	1	2	0	
-KUZEY	m-959322	2	2	0	0	
+KUZEY	m-959322	2	1	1	0	
 KUZEY	m-959323	2	1	1	0	
 KUZEY	m-959324	2	1	1	0	
 KUZEY	m-959325	4	4	0	0	kaynak eklendi/değişti
@@ -160,86 +160,86 @@ KUZEY	m-959326	4	2	2	0	GÜN: kaynakta kent 6 Ocak akşamı kurtuldu (kayıt gün
 KUZEY	m-959327	3	3	0	0	
 KUZEY	m-959328	3	3	0	0	
 KUZEY	m-959329	3	3	0	0	
-DOGUASYA	m-991500	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991501	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Jimo, Gaomi, Jiaozhou (Kiaochow)
-DOGUASYA	m-991502	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991503	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991504	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991505	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991506	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991507	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Matsu (Nangan)
-DOGUASYA	m-991508	2	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991509	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991510	4	yalnız yer listesi	2	0	yer listesi kaynağa göre düzeltildi · yer alanına: Amoy (Xiamen), Kinmen (Jincheng / Quemoy), Penghu (Pescadores), Zhangzhou
-DOGUASYA	m-991511	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Swatow (Shantou)
-DOGUASYA	m-991512	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Makao (Macau)
-DOGUASYA	m-991513	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991514	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991515	3	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Danzhou (Zhonghe), Wanzhou (Wancheng), Yazhou (Yacheng), Leizhou, Beihai (Pakhoi)
-DOGUASYA	m-991516	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991517	2	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991518	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991519	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991520	2	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991521	2	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991522	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991523	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991524	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991525	2	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991526	2	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991527	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991528	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991529	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991530	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991531	3	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Leidu (Nianbo)
-DOGUASYA	m-991532	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991533	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991534	5	yalnız yer listesi	2	0	yer listesi kaynağa göre düzeltildi · yer alanına: Langzhong (Baoning), Mianyang (Mianzhou)
-DOGUASYA	m-991535	5	yalnız yer listesi	3	0	yer listesi kaynağa göre düzeltildi · yer alanına: Baoding, Zhengding, Leshou (Xianxian), Pingyao, Pingyang (Linfen), Datong, Xi'an (Chang'an), Xianyang, Feiqiu (Xingping), Fengxiang (Baoji), Yan'an, Hanzhong, Qingyang (Gansu), Pingliang, Tianshui (Qinzhou), Lanzhou, Yinchuan (Ningxia), Xining, Leidu (Nianbo), Zhangye (Ganzhou), Dunhuang, Qujing, Anshun (Puding), Zunyi (Bozhou), Kapsama 301 · Zhaotong (27.5°K 103.9°D), Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)
-DOGUASYA	m-991536	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991537	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991538	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991539	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991540	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991541	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991542	3	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Kapsama 348 · Erenhot çevresi (43.3°K 112.0°D)
-DOGUASYA	m-991543	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Pingliang, Tianshui (Qinzhou)
-DOGUASYA	m-991544	3	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Haizhou (Lianyungang), Hanzhong, Langzhong (Baoning), Mianyang (Mianzhou), Anshun (Puding), Qujing, Kapsama 301 · Zhaotong (27.5°K 103.9°D), Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)
-DOGUASYA	m-991545	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991546	3	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Anshun (Puding)
-DOGUASYA	m-991547	2	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991548	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991550	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991551	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991552	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991553	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991554	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991555	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991556	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991557	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991558	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991559	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991560	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991561	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Almalık (Almalığ), Manas (Cungarya), Cungarya havzası
-DOGUASYA	m-991562	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991563	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991564	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991565	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA	m-991566	4	yalnız yer listesi	2	0	yer listesi kaynağa göre düzeltildi · yer alanına: Çongqing (Chongqing), Yibin (Xuzhou), Luzhou, Langzhong (Baoning), Mianyang (Mianzhou), Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)
-DOGUASYA	m-991567	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Yongchang (Baoshan)
+DOGUASYA	m-991500	4	2	2	0	
+DOGUASYA	m-991501	4	1	3	0	yer alanına: Jimo, Gaomi, Jiaozhou (Kiaochow) · kaynak eklendi/değişti
+DOGUASYA	m-991502	3	3	0	0	
+DOGUASYA	m-991503	3	2	1	0	
+DOGUASYA	m-991504	3	0	3	0	
+DOGUASYA	m-991505	3	2	1	0	kaynak eklendi/değişti
+DOGUASYA	m-991506	3	1	2	0	
+DOGUASYA	m-991507	4	3	1	0	yer alanına: Matsu (Nangan)
+DOGUASYA	m-991508	2	2	0	0	
+DOGUASYA	m-991509	3	2	1	0	
+DOGUASYA	m-991510	4	2	2	0	yer alanına: Amoy (Xiamen), Kinmen (Jincheng / Quemoy), Penghu (Pescadores), Zhangzhou
+DOGUASYA	m-991511	4	3	1	0	yer alanına: Swatow (Shantou)
+DOGUASYA	m-991512	4	3	1	0	yer alanına: Makao (Macau)
+DOGUASYA	m-991513	3	2	1	0	kaynak eklendi/değişti
+DOGUASYA	m-991514	3	2	1	0	
+DOGUASYA	m-991515	3	2	1	0	yer alanına: Danzhou (Zhonghe), Wanzhou (Wancheng), Yazhou (Yacheng), Leizhou, Beihai (Pakhoi)
+DOGUASYA	m-991516	3	2	1	0	
+DOGUASYA	m-991517	2	2	0	0	
+DOGUASYA	m-991518	4	4	0	0	kaynak eklendi/değişti
+DOGUASYA	m-991519	3	2	1	0	
+DOGUASYA	m-991520	2	2	0	0	
+DOGUASYA	m-991521	2	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991522	3	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991523	3	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991524	3	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991525	2	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991526	2	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991527	3	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991528	4	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991529	3	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991530	4	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991531	3	0	1	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9 · yer alanına: Leidu (Nianbo)
+DOGUASYA	m-991532	3	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991533	3	3	0	0	
+DOGUASYA	m-991534	5	3	2	0	yer alanına: Langzhong (Baoning), Mianyang (Mianzhou)
+DOGUASYA	m-991535	5	0	3	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9 · yer alanına: Baoding, Zhengding, Leshou (Xianxian), Pingyao, Pingyang (Linfen), Datong, Xi'an (Chang'an), Xianyang, Feiqiu (Xingping), Fengxiang (Baoji), Yan'an, Hanzhong, Qingyang (Gansu), Pingliang, Tianshui (Qinzhou), Lanzhou, Yinchuan (Ningxia), Xining, Leidu (Nianbo), Zhangye (Ganzhou), Dunhuang, Qujing, Anshun (Puding), Zunyi (Bozhou), Kapsama 301 · Zhaotong (27.5°K 103.9°D), Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)
+DOGUASYA	m-991536	3	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991537	4	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991538	3	1	2	0	
+DOGUASYA	m-991539	3	3	0	0	
+DOGUASYA	m-991540	4	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991541	3	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991542	3	2	1	0	yer alanına: Kapsama 348 · Erenhot çevresi (43.3°K 112.0°D)
+DOGUASYA	m-991543	4	3	1	0	yer alanına: Pingliang, Tianshui (Qinzhou)
+DOGUASYA	m-991544	3	0	3	0	yer alanına: Haizhou (Lianyungang), Hanzhong, Langzhong (Baoning), Mianyang (Mianzhou), Anshun (Puding), Qujing, Kapsama 301 · Zhaotong (27.5°K 103.9°D), Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D) · kaynak eklendi/değişti
+DOGUASYA	m-991545	3	3	0	0	
+DOGUASYA	m-991546	3	1	2	0	yer alanına: Anshun (Puding)
+DOGUASYA	m-991547	2	1	1	0	kaynak eklendi/değişti
+DOGUASYA	m-991548	4	2	2	0	
+DOGUASYA	m-991550	3	1	2	0	kaynak eklendi/değişti
+DOGUASYA	m-991551	3	3	0	0	kaynak eklendi/değişti
+DOGUASYA	m-991552	3	2	1	0	
+DOGUASYA	m-991553	3	2	1	0	
+DOGUASYA	m-991554	3	3	0	0	
+DOGUASYA	m-991555	3	2	1	0	
+DOGUASYA	m-991556	4	2	2	0	
+DOGUASYA	m-991557	3	1	2	0	
+DOGUASYA	m-991558	3	1	2	0	
+DOGUASYA	m-991559	3	1	2	0	
+DOGUASYA	m-991560	3	3	0	0	
+DOGUASYA	m-991561	4	1	3	0	yer alanına: Almalık (Almalığ), Manas (Cungarya), Cungarya havzası · kaynak eklendi/değişti
+DOGUASYA	m-991562	4	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA	m-991563	4	3	1	0	
+DOGUASYA	m-991564	4	2	2	0	
+DOGUASYA	m-991565	3	2	1	0	
+DOGUASYA	m-991566	4	2	2	0	yer alanına: Çongqing (Chongqing), Yibin (Xuzhou), Luzhou, Langzhong (Baoning), Mianyang (Mianzhou), Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)
+DOGUASYA	m-991567	4	3	1	0	yer alanına: Yongchang (Baoshan)
 DIGER	m-946250	2	2	0	0	
 DIGER	m-946251	3	3	0	0	
 DIGER	m-946252	4	4	0	0	
 DIGER	m-946253	3	2	1	0	
-DIGER	m-946254	3	3	0	0	
+DIGER	m-946254	3	1	2	0	
 DIGER	m-977001	4	4	0	0	
 DIGER	m-977002	2	2	0	0	
-DIGER	m-977003	2	1	0	1	Stacey (ibiblio) bu turda açılmadı; sayfa kayıtta
+DIGER	m-977003	2	2	0	0	Stacey s. 592-594 okundu
 DIGER	m-977004	3	2	1	0	
-DIGER	m-991261	3	2	0	1	Hazrecî s. 55 bu turda okunmadı; cilt ve sayfa kayıtta
+DIGER	m-991261	3	3	0	0	Hazrecî c. II okundu
 DIGER	m-991262	3	3	0	0	
 DIGER	m-991263	3	3	0	0	
-DIGER	m-991264	1	1	0	0	
+DIGER	m-991264	1	0	1	0	
 DIGER	m-991265	1	1	0	0	
 DIGER	m-991266	1	1	0	0	
 DIGER	m-991400	3	3	0	0	
@@ -249,9 +249,9 @@ DIGER	m-992702	3	3	0	0
 DIGER	m-992703	5	4	1	0	
 DIGER	m-992704	5	5	0	0	
 DIGER	m-992705	4	4	0	0	
-MOTOR (eski)	m-009033	5	4	0	1	TDV kapalı: TDV dayanaklı kısım açılamadı
-MOTOR (eski)	m-014647	4	4	0	0	
-MOTOR (eski)	m-940642	5	5	0	0	
+MOTOR (eski)	m-009033	5	1	4	0	
+MOTOR (eski)	m-014647	4	0	4	0	
+MOTOR (eski)	m-940642	5	3	1	1	kaynak metni açılamadı; cümle ilk kaydın okumasına dayanır
 MOTOR (eski)	m-945008	3	3	0	0	
 MOTOR (eski)	m-015087	6	5	0	1	TDV kapalı: TDV dayanaklı kısım açılamadı
 ITALYA (eski)	m-015687	5	4	1	0	yer alanına: Floransa, Pisa, Siena, Arezzo, Livorno, Montalcino, Lucca, Elba, Parma, Piacenza, Modena, Piombino, Orbetello, Bolonya, Ravenna, Rimini, Guastalla, Ferrara
@@ -265,27 +265,27 @@ ITALYA (eski)	m-991046	4	4	0	0
 ITALYA (eski)	m-991047	4	4	0	0	
 ITALYA (eski)	m-011915	4	2	2	0	
 ITALYA (eski)	m-023932	3	3	0	0	
-ITALYA (eski)	m-015669	6	6	0	0	
+ITALYA (eski)	m-015669	6	4	2	0	
 ITALYA (eski)	m-940648	3	1	2	0	yer alanına: Vicenza, Treviso, Rovigo, Chioggia, Modena, Reggio nell'Emilia · kaynak eklendi/değişti
 ITALYA (eski)	m-951028	4	4	0	0	
 ITALYA (eski)	m-015713	8	6	2	0	yer alanına: Salerno, Melfi, L'Aquila, Palermo, Messina
 ITALYA (eski)	m-018454	3	0	3	0	yer alanına: Salo, Milano, Torino, Cenova, Venedik, Verona, Bolonya, Pinerolo, Savona, Finale Ligure, La Spezia, Chioggia, Vicenza, Treviso, Rovigo, Reggio nell'Emilia
 ITALYA (eski)	m-013305	4	4	0	0	
 ITALYA (eski)	m-014323	4	2	2	0	yer alanına: Chioggia, Vicenza, Treviso, Rovigo · kaynak eklendi/değişti
-ITALYA (eski)	m-010903	5	5	0	0	
+ITALYA (eski)	m-010903	5	2	3	0	kaynak eklendi/değişti
 ITALYA (eski)	m-930203	3	2	1	0	yer alanına: Savona, Finale Ligure, La Spezia
 ITALYA (eski)	m-930204	3	2	1	0	yer alanına: Savona, Finale Ligure, La Spezia
-ITALYA (eski)	m-014299	2	2	0	0	
-ITALYA (eski)	m-014313	2	2	0	0	
-ITALYA (eski)	m-014320	2	2	0	0	
+ITALYA (eski)	m-014299	2	1	1	0	
+ITALYA (eski)	m-014313	2	1	1	0	yer alanına: Chioggia, Vicenza, Treviso, Rovigo · kaynak eklendi/değişti
+ITALYA (eski)	m-014320	2	0	2	0	yer alanına: Ravenna, Rimini · kaynak eklendi/değişti
 ITALYA (eski)	m-014357	2	1	1	0	yer alanına: Pinerolo, Saluzzo, Alessandria, Novara, Domodossola
 ITALYA (eski)	m-014393	3	2	1	0	yer alanına: Modena, Reggio nell'Emilia
 ITALYA (eski)	m-014487	3	2	1	0	yer alanına: Cenova, Savona, Finale Ligure, La Spezia
 ITALYA (eski)	m-018292	3	2	1	0	yer alanına: Venedik, Torino, Cenova, Verona, Bolonya, Chioggia, Vicenza, Treviso, Rovigo, Reggio nell'Emilia, Pinerolo, Savona, Finale Ligure, La Spezia
 ITALYA (eski)	m-014505	2	1	1	0	yer alanına: Vicenza, Treviso, Rovigo, Chioggia · kaynak eklendi/değişti
 ITALYA (eski)	m-014563	3	1	2	0	yer alanına: Floransa, Arezzo, Livorno, Montalcino · kaynak eklendi/değişti
-ITALYA (eski)	m-014736	3	3	0	0	
-ITALYA (eski)	m-014745	3	3	0	0	GÜN KUSURU: Modena’ya giriş EI 19 Temmuz, DBI 15 Temmuz 1814
+ITALYA (eski)	m-014736	3	2	1	0	
+ITALYA (eski)	m-014745	3	3	0	0	gün: 15 Temmuz 1814 iki kaynakla kaldı · kaynak eklendi/değişti
 ITALYA (eski)	m-991007	5	4	1	0	yer alanına: Floransa, Arezzo, Livorno, Montalcino
 ITALYA (eski)	m-023675	3	3	0	0	
 ITALYA (eski)	m-023724	2	2	0	0	
@@ -294,18 +294,18 @@ ITALYA (eski)	m-024167	3	3	0	0
 ITALYA (eski)	m-010148	5	3	2	0	
 ITALYA (eski)	m-014804	4	3	1	0	yer alanına: Messina, Katanya, Sirakuza, Trapani, Agrigento, Gela, Lentini, Taormina, Mazara del Vallo, Misilmeri, Pantelerya
 ITALYA (eski)	m-010900	4	4	0	0	
-ITALYA (eski)	m-009487	2	2	0	0	
+ITALYA (eski)	m-009487	2	1	1	0	
 ITALYA (eski)	m-014276	3	3	0	0	
 ITALYA (eski)	m-012275	3	3	0	0	
-ITALYA (eski)	m-012244	6	6	0	0	
+ITALYA (eski)	m-012244	6	4	2	0	
 ITALYA (eski)	m-011906	5	5	0	0	
-ITALYA (eski)	m-016805	2	2	0	0	
+ITALYA (eski)	m-016805	2	1	1	0	kaynak eklendi/değişti
 ITALYA (eski)	m-008373	2	2	0	0	
 ITALYA (eski)	m-032506	3	3	0	0	
-ITALYA (eski)	m-949820	5	5	0	0	
+ITALYA (eski)	m-949820	5	0	5	0	
 ITALYA (eski)	m-991035	2	2	0	0	
 ITALYA (eski)	m-940663	2	2	0	0	
-ITALYA (eski)	m-940646	3	2	1	0	GÜN KUSURU: Cividale 13 Temmuz 1419’da teslim oldu; Udine günü EI 16 Haziran 1420, Zannini 6 Haziran · yer alanına: Aquileia, Cividale · kaynak eklendi/değişti
+ITALYA (eski)	m-940646	3	1	2	0	gün: Udine 6 Haziran 1420 (uç da); Cividale ayrı maddeye ayrıldı (m-993690) · yer alanına: Aquileia · kaynak eklendi/değişti
 ITALYA (eski)	m-951047	3	3	0	0	
 ITALYA (eski)	m-015734	3	3	0	0	
 ITALYA (eski)	m-015692	3	3	0	0	
@@ -314,8 +314,8 @@ ITALYA (eski)	m-015735	2	2	0	0
 ITALYA (eski)	m-014314	6	5	1	0	yer alanına: Savona, Finale Ligure, La Spezia · kaynak eklendi/değişti
 ITALYA (eski)	m-009770	5	2	2	1	TDV kapalı: TDV dayanaklı cümleler açılamadı · kaynak eklendi/değişti
 ITALYA (eski)	m-014376	3	3	0	0	
-ITALYA (eski)	m-014432	3	3	0	0	
-ITALYA (eski)	m-014728	2	2	0	0	
+ITALYA (eski)	m-014432	3	2	1	0	kaynak eklendi/değişti
+ITALYA (eski)	m-014728	2	1	1	0	
 ITALYA (eski)	m-613031	4	4	0	0	
 ITALYA (eski)	m-007676	4	3	1	0	
 ITALYA (eski)	m-026326	3	3	0	0	
@@ -323,44 +323,45 @@ ITALYA (eski)	m-008290	4	4	0	0
 ITALYA (eski)	m-009051	5	3	2	0	yer alanına: Montalcino
 KUZEY (eski)	m-039659	4	2	2	0	
 KUZEY (eski)	m-039667	4	4	0	0	
-KUZEY (eski)	m-039692	5	4	0	1	Holterman (Nisan 1602) metni açılmadı; yıl öteki kaynaklarda
+KUZEY (eski)	m-039692	5	5	0	0	Holterman okundu
 KUZEY (eski)	m-039714	4	4	0	0	
 KUZEY (eski)	m-039729	3	2	1	0	
 KUZEY (eski)	m-039721	4	3	1	0	
 KUZEY (eski)	m-039728	4	4	0	0	
 KUZEY (eski)	m-612001	3	2	1	0	
 KUZEY (eski)	m-018471	5	1	4	0	yer alanına: Hamburg, Münih, Dresden, Bielefeld, Braunschweig, Darmstadt, Hamm, Ingolstadt, Landshut, Marburg, Minden, Straubing, Wiesbaden, Xanten, Oldenburg, Delmenhorst, Lauenburg, Ratzeburg, Görlitz, Halberstadt, Salzwedel, Stendal, Wartburg, Weimar, Wismar, Köslin (Koszalin)
-KUZEY (eski)	m-018475	4	0	4	0	GÜN KUSURU: 5 Temmuz 1945 okunan kaynakta yok · yer alanına: Breslau (Wrocław), Stettin (Szczecin), Oppeln (Opole), Glatz (Kłodzko), Gleiwitz (Gliwice), Elbing (Elbląg), Liegnitz (Legnica), Olsztyn, Braniewo, Bartoszyce, Kętrzyn, Szczytno, Giżycko, Ełk, Gołdap
+KUZEY (eski)	m-018475	4	0	4	0	gün: 2 Ağustos 1945’e alındı · yer alanına: Breslau (Wrocław), Stettin (Szczecin), Oppeln (Opole), Glatz (Kłodzko), Gleiwitz (Gliwice), Elbing (Elbląg), Liegnitz (Legnica), Olsztyn, Braniewo, Bartoszyce, Kętrzyn, Szczytno, Giżycko, Ełk, Gołdap · kaynak eklendi/değişti
 KUZEY (eski)	m-018576	6	0	6	0	yer alanına: Hamburg, Münih, Frankfurt, Köln, Stuttgart, Bremen, Kiel, Hannover, Düsseldorf, Mainz, Nürnberg, Kaiserslautern, Speyer, Bielefeld, Braunschweig, Darmstadt, Hamm, Ingolstadt, Landshut, Marburg, Minden, Straubing, Wiesbaden, Xanten, Oldenburg, Delmenhorst, Lauenburg, Ratzeburg
 KUZEY (eski)	m-039713	5	5	0	0	
 KUZEY (eski)	m-009888	6	5	1	0	yer alanına: Bartoszyce, Kętrzyn, Szczytno, Giżycko, Ełk, Gołdap
-DOGUASYA (eski)	m-940633	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Langzhong (Baoning), Mianyang (Mianzhou)
-DOGUASYA (eski)	m-949811	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Qingyang (Gansu), Pingliang, Tianshui (Qinzhou), Hanzhong
-DOGUASYA (eski)	m-940634	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Haizhou (Lianyungang)
-DOGUASYA (eski)	m-940635	3	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Mianyang (Mianzhou) · kaynak eklendi/değişti
-DOGUASYA (eski)	m-940637	3	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Fushun, Kaiyuan, Tieling, Hetu Ala (Xinbin), Hailar
-DOGUASYA (eski)	m-012938	7	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Hailar
-DOGUASYA (eski)	m-945302	3	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Pucheng (Fujian) · kaynak eklendi/değişti
-DOGUASYA (eski)	m-955005	5	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)
-DOGUASYA (eski)	m-009437	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-012482	5	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Langzhong (Baoning), Mianyang (Mianzhou)
-DOGUASYA (eski)	m-008642	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-008655	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Pingyao
-DOGUASYA (eski)	m-008657	3	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Xianyang, Feiqiu (Xingping)
-DOGUASYA (eski)	m-008661	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-008683	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-008684	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-012166	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-012183	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-018582	5	yalnız yer listesi	4	0	yer listesi kaynağa göre düzeltildi · yer alanına: Qingyang (Gansu), Pingliang, Tianshui (Qinzhou), Hanzhong, Langzhong (Baoning), Mianyang (Mianzhou), Qujing, Anshun (Puding), Zunyi (Bozhou), Kangding (Dartsedo), Kapsama 357 · Litang çevresi, Haizhou (Lianyungang), Dolon Nor (Duolun), Fushun, Kaiyuan, Tieling, Hetu Ala (Xinbin), Hailar, Zhanjiang (Guangzhouwan), Pekin (Hanbalık), Tiencin (Tianjin), Şanghay, Nanking (Nanjing)
-DOGUASYA (eski)	m-018489	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Fushun, Kaiyuan, Tieling, Hetu Ala (Xinbin), Hailar
-DOGUASYA (eski)	m-012451	4	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-012813	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-013709	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-015354	5	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-012607	6	yalnız yer listesi	2	0	yer listesi kaynağa göre düzeltildi · yer alanına: Kapsama 301 · Zhaotong (27.5°K 103.9°D), Chuxiong, Tonghai, Lin'an (Jianshui), Mengzi, Kaihua (Wenshan), Yuanjiang, Mianning (Lincang), Kunming, Qujing
-DOGUASYA (eski)	m-012756	4	yalnız yer listesi	1	0	yer listesi kaynağa göre düzeltildi · yer alanına: Qujing, Guiyang, Anshun (Puding), Zunyi (Bozhou)
-DOGUASYA (eski)	m-012645	4	yalnız yer listesi	0	1	Dayanak blog ve Vikipedi; akademik kaynak bu turda aranmadı · yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-016494	7	yalnız yer listesi	2	0	yer listesi kaynağa göre düzeltildi · yer alanına: Taipei, Kaohsiung (Takao / Dagou), Taichung (Dadun), Yilan (Kavalan / Gamalan), Hualien, Taitung (Beinan / Pi-lam), Lüşun (Port Arthur), Fenghuangcheng (Fengcheng)
-DOGUASYA (eski)	m-012970	5	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
-DOGUASYA (eski)	m-600003	3	yalnız yer listesi	0	0	yalnız yer adı listesi taşıyan cümleler bakıldı
+DOGUASYA (eski)	m-940633	4	2	2	0	yer alanına: Langzhong (Baoning), Mianyang (Mianzhou), Yibin (Xuzhou), Luzhou · kaynak eklendi/değişti
+DOGUASYA (eski)	m-949811	4	3	1	0	yer alanına: Qingyang (Gansu), Pingliang, Tianshui (Qinzhou), Hanzhong
+DOGUASYA (eski)	m-940634	4	2	2	0	yer alanına: Haizhou (Lianyungang) · kaynak eklendi/değişti
+DOGUASYA (eski)	m-940635	3	2	1	0	yer alanına: Mianyang (Mianzhou) · kaynak eklendi/değişti
+DOGUASYA (eski)	m-940637	3	1	2	0	yer alanına: Fushun, Kaiyuan, Tieling, Hetu Ala (Xinbin), Hailar · kaynak eklendi/değişti
+DOGUASYA (eski)	m-012938	7	4	3	0	yer alanına: Hailar
+DOGUASYA (eski)	m-945302	3	2	1	0	yer alanına: Pucheng (Fujian) · kaynak eklendi/değişti
+DOGUASYA (eski)	m-955005	5	3	2	0	yer alanına: Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)
+DOGUASYA (eski)	m-009437	4	3	1	0	
+DOGUASYA (eski)	m-012482	5	4	1	0	yer alanına: Langzhong (Baoning), Mianyang (Mianzhou)
+DOGUASYA (eski)	m-008642	3	3	0	0	
+DOGUASYA (eski)	m-008655	4	0	1	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9 · yer alanına: Pingyao
+DOGUASYA (eski)	m-008657	3	0	1	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9 · yer alanına: Xianyang, Feiqiu (Xingping)
+DOGUASYA (eski)	m-008661	3	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA (eski)	m-008683	3	3	0	0	
+DOGUASYA (eski)	m-008684	3	3	0	0	
+DOGUASYA (eski)	m-012166	4	1	3	0	kaynak eklendi/değişti
+DOGUASYA (eski)	m-012183	3	1	2	0	kaynak eklendi/değişti
+DOGUASYA (eski)	m-018582	5	0	5	0	yer alanına: Qingyang (Gansu), Pingliang, Tianshui (Qinzhou), Hanzhong, Langzhong (Baoning), Mianyang (Mianzhou), Qujing, Anshun (Puding), Zunyi (Bozhou), Kangding (Dartsedo), Kapsama 357 · Litang çevresi, Haizhou (Lianyungang), Dolon Nor (Duolun), Fushun, Kaiyuan, Tieling, Hetu Ala (Xinbin), Hailar, Zhanjiang (Guangzhouwan), Pekin (Hanbalık), Tiencin (Tianjin), Şanghay, Nanking (Nanjing)
+DOGUASYA (eski)	m-018489	4	0	4	0	yer alanına: Fushun, Kaiyuan, Tieling, Hetu Ala (Xinbin), Hailar, Hsinking (Changchun)
+DOGUASYA (eski)	m-012451	4	2	2	0	kaynak eklendi/değişti
+DOGUASYA (eski)	m-012813	3	1	2	0	kaynak eklendi/değişti
+DOGUASYA (eski)	m-013709	3	0	3	1	TDV kapalı, açılamadı; ona dayanan cümleler çıkarıldı
+DOGUASYA (eski)	m-015354	5	2	3	0	
+DOGUASYA (eski)	m-012607	6	0	6	0	yer alanına: Kapsama 301 · Zhaotong (27.5°K 103.9°D), Chuxiong, Tonghai, Lin'an (Jianshui), Mengzi, Kaihua (Wenshan), Yuanjiang, Mianning (Lincang), Kunming, Qujing · kaynak eklendi/değişti
+DOGUASYA (eski)	m-012756	4	2	2	0	yer alanına: Qujing, Guiyang, Anshun (Puding), Zunyi (Bozhou)
+DOGUASYA (eski)	m-012645	4	1	3	0	Hummel ve antlaşma metni okundu · kaynak eklendi/değişti
+DOGUASYA (eski)	m-016494	7	0	2	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9 · yer alanına: Taipei, Kaohsiung (Takao / Dagou), Taichung (Dadun), Yilan (Kavalan / Gamalan), Hualien, Taitung (Beinan / Pi-lam), Lüşun (Port Arthur), Fenghuangcheng (Fengcheng)
+DOGUASYA (eski)	m-012970	5	0	0	0	başka yazarın maddesi (Kuzey Yuan/Meiji): bu turda dokunulmadı, bulgular B-METINC-0101-9
+DOGUASYA (eski)	m-600003	3	1	2	0	
+EK	m-993690	2	2	0	0	yeni madde: Cividale, Temmuz 1419 (Németh-Papo ve EI okundu)
