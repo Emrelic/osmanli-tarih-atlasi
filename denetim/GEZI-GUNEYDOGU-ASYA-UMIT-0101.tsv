@@ -77,3 +77,10 @@ G-9	banten-sultanligi	1651-01-01#1	tabanda-duzelmis	Bogor çevresi Hollanda Doğ
 G-10	ispanyol-filipinler	1662-01-01#1	tabanda-duzelmis	Madde Zamboanga'nın boşaltıldığını anlatıyor, haritada Zamboanga hâlâ İspanyol; data: 1662-01-01'den __BOSLUK__.
 G-10	ispanyol-filipinler	1565-01-01#1	kuşku	Madde ilk İspanyol yerleşimini anlatıyor, haritada Cebu Filipin Racalıkları; data Cebu 1565-04-27'den İspanyol (madde günü yıl hassasiyetinde).
 G-10	nguyen-beyligi	1777-01-01#1	kuşku	Tây Sơn'un bey ailesini ortadan kaldırdığı günde Quy Nhơn kuzeyi (Quang Ngai, Hội An) Lê Hanedanı boyalı; tabanda da le-hanedani, Tây Sơn üssüne bitişik bu şeridin sahipliği sınanmalı.
+G-11	mataram-sultanligi	1587-01-01#1	tabanda-duzelmis	Yayında bütün Doğu Cava ve Madura Mataram boyalı (1601, 1613, 1615 karelerinde de); tabanda Surabaya (1625'e), Madura (1624'e), Pasuruan (1616'ya) __BOSLUK__, sonraki koşuda delik görünür.
+G-11	mataram-sultanligi	1639-01-01#1	tabanda-duzelmis	Blambangan'ın alındığı gün Banyuwangi hâlâ Bali; data: 1639-01-01'den mataram-sultanligi.
+G-11	mataram-sultanligi	1755-02-13#1	kuşku	Giyanti ikiye bölünmeyi anlatıyor, haritada yalnız Surakarta var, Yogyakarta yok; data Yogyakarta 1755-10-07'den.
+G-11	hollanda-dogu-hint	1767-03-29#1	tabanda-duzelmis	Blambangan zaferi gününde Banyuwangi Bali boyalı; data: 1767-03-29'dan hollanda-dogu-hint.
+G-11	hollanda-dogu-hint	1619-01-01#1	kamera	Batavia maddesinde kamera bütün Güneydoğu Asya'yı ve Avustralya'yı gösteriyor (z3.7); olay yeri seçilemiyor.
+G-11	bima-sultanligi	1621-02-07#1	kesin	Bima Sultanlığı haritada hiçbir karede yok (1640, 1669, 1765 de); data'da Bima noktasında bima-sultanligi dönemi hiç yok (__BOSLUK__, gova-makassar, hollanda-dogu-hint).
+G-11	bima-sultanligi	1669-01-01#1	tabanda-duzelmis	Sumbawa Bali Krallıkları boyalı (1765 karesinde de); data: 1667-11-18'den hollanda-dogu-hint.
