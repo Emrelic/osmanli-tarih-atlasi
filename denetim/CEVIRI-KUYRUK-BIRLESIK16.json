@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3805,
+  "madde": 3853,
   "silinen": 1407,
   "kunye": 121
  },
@@ -14757,6 +14757,21 @@
    "d": "Sırp hâkimiyetindeki Avlonya ve çevresi 1378'den sonra İşkodralı Balşa beylerine geçti. Berat ve Hımara'nın bu yıllarda tam ne zaman el değiştirdiği bilinmiyor; bağlı oldukları merkez Avlonya ile birlikte hareket ettikleri varsayılır (1417'de üçü birlikte Osmanlı'ya geçti). Berat'ın bir süre yerel bir Arnavut prensliğinin (Muzaka) elinde olduğu biliniyor, ama yılı bilinmiyor."
   },
   {
+   "kimlik": "m-008737",
+   "dosya": "data/kronoloji_akkoyunlu.js",
+   "t": "1378-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "eski_b": "Pîr Hüseyin Bey öldü, Erzincan ve Bayburt Eretna'ya geçti",
+   "b": "Pîr Hüseyin Bey öldü, Erzincan ve Bayburt Eretna emîri Mutahharten'e geçti",
+   "d": "Pîr Hüseyin Bey'in ölümüyle Erzincan ve Bayburt, Eretna emîrlerinden Mutahharten'in eline geçti. On altı yılda kazanılan kuzey toprakları tek bir ölümle kaybedildi."
+  },
+  {
    "kimlik": "m-008760",
    "dosya": "data/kronoloji_sinir_italya_1115b.js",
    "t": "1379-08-16",
@@ -16447,6 +16462,19 @@
     "ITALYA-0101"
    ],
    "d": "Yeni Fransa Kralı I. François, iki gün süren kanlı bir savaşta İsviçreli paralı askerleri yendi. Zafer Milano yolunu açtı; dükalık sonbaharda yeniden Fransız kontrolüne girdi. Savaş, dönemin en ağır kayıplı çarpışmalarından biri olarak \"devlerin savaşı\" diye anıldı."
+  },
+  {
+   "kimlik": "m-010623",
+   "dosya": "data/kronoloji_venedik.js",
+   "t": "1516-05-26",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "eski_t": "1516-10-01",
+   "gun": "26 Mayıs 1516"
   },
   {
    "kimlik": "m-010657",
@@ -18842,6 +18870,19 @@
    "eski_b": "Bâbürlü İmparatorluğu Kalyani'yi Âdilşâhî (Bîcâpûr)'dan devraldı — Kalyani",
    "b": "Kalyani, Bîcâpur'un Âdilşâhî Sultanlığı'ndan Bâbürlü İmparatorluğu'na geçti",
    "d": "Evrengzîb'in Bîcâpur'u almasıyla Kalyani de Bâbürlü yönetimine girdi."
+  },
+  {
+   "kimlik": "m-012902",
+   "dosya": "data/kronoloji_venedik.js",
+   "t": "1687-09-26",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "eski_b": "Atina'nın alınması ve Parthenon'un patlaması",
+   "b": "Atina kuşatması: Parthenon patladı"
   },
   {
    "kimlik": "m-012935",
@@ -25823,6 +25864,19 @@
    "d": "Başbakan Paul Reynaud 16 Haziran 1940'ta istifa ederek yerini Mareşal Philippe Pétain'e bıraktı. Pétain Almanya'dan ateşkes şartlarını istedi; bu adım 22 Haziran ateşkesine ve Temmuz'da III. Cumhuriyet'in fiilen sona ermesine giden yolu açtı. Cumhurbaşkanı Albert Lebrun Pétain'i atamıştı; hükûmet Tours ve Bordeaux üzerinden sonunda Vichy'ye taşındı."
   },
   {
+   "kimlik": "m-018111",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1940-06-17",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cok_1923_1945.js",
+   "yer": "Tallinn (Reval)"
+  },
+  {
    "kimlik": "m-018114",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1940-06-28",
@@ -26113,6 +26167,19 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Reichskommissariat Ukraine 1 Eylül 1941'de resmen kuruldu (başkent Rivne; Volhynia, Polisia, Sağ Yaka Ukrayna ve Poltava bölgesinin bir kısmı; Reichskommissar Erich Koch). Kiev (19 Eylül 1941'de alındı), Bila Tserkva (Belaya Tserkov), Berdiçev (Berdychiv) ve Vinnitsa (Vinnytsia) bu idarede yer alır; sivil idare kurulmadan önce, Temmuz-Ağustos 1941'de bölge askerî idare altındaydı."
+  },
+  {
+   "kimlik": "m-018215",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-11-04",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "eski_t": "1941-11-03",
+   "gun": "4 Kasım 1941"
   },
   {
    "kimlik": "m-018217",
@@ -26567,6 +26634,19 @@
    ],
    "d": "Alman askerî yenilgisinin ardından NDH ortadan kalktı; devlet kurumları 6 Mayıs'a kadar işledi, o gün Zagreb'in boşaltılması başladı. Yugoslav birlikleri şehre 8 Mayıs'ta girdi.",
    "yer": "Zagreb"
+  },
+  {
+   "kimlik": "m-018465",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1945-05-08",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cok_1923_1945.js",
+   "d": "Almanların teslim belgesi 8 Mayıs 1945'te Sömbeki'de (Symi) imzalandı ve Oniki Ada'da İngiliz idaresi kuruldu. Adaların egemenliği 10 Şubat 1947 Paris Antlaşması ile Yunanistan'a geçti; idare 31 Mart 1947'de düzenlenen törenlerle devredildi."
   },
   {
    "kimlik": "m-018467",
@@ -27772,6 +27852,18 @@
    "yer": "Johannesburg"
   },
   {
+   "kimlik": "m-018669",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1961-06-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "d": "Kuveyt ile Birleşik Krallık arasında 19 Haziran 1961'de teati edilen notalarla 1899 antlaşması ve o tarihten beri süren İngiliz himayesi sona erdi; Kuveyt tam bağımsız oldu."
+  },
+  {
    "kimlik": "m-018679",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1962-07-03",
@@ -27975,6 +28067,18 @@
    "yer": "Suva, Levuka, Rotuma"
   },
   {
+   "kimlik": "m-018731",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1971-09-03",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "d": "Büyük Britanya ile yapılan antlaşmaların sona erdiği tarihten sonra Katar 3 Eylül 1971'de bağımsızlığını ilan etti. Ülke daha önce İngiliz himayesindeydi."
+  },
+  {
    "kimlik": "m-018733",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1971-12-02",
@@ -27985,6 +28089,18 @@
     "BIRLESIK16"
    ],
    "d": "Britanya 1 Aralik 1971'de Korfez himaye antlasmalarini feshetti; 2 Aralik'ta alti emirlik BAE'yi ilan etti. Ras el-Hayme 10 Subat 1972'de katildi. Bu olayla Dubai, Acman ve Ummu'l-Kuveyn Birleşik Arap Emirlikleri'ne geçti."
+  },
+  {
+   "kimlik": "m-018734",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1971-12-16",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "d": "Korgeneral A.A.K. Niazi, Dakka Ramna Yarisi Alani'nda Hint-Banglades muttefik kuvvetleri komutani Aurora'ya teslim belgesini imzaladi; yaklasik 93.000 Pakistanli esir alindi, Banglades fiilen kuruldu. Bu olayla Sonârgâon ve Çatgam (Doğu Pakistan) bağımsız Bengladeş'e geçti. Sylhet, Rajshahi, Khulna ve Jessore de Dakka ile birlikte yeni devletin topraklarında kaldı."
   },
   {
    "kimlik": "m-018736",
@@ -46386,6 +46502,747 @@
     "BIRLESIK16"
    ],
    "yer": "Dole, Besançon"
+  },
+  {
+   "kimlik": "m-981000",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-06-28",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Kaunas, Minsk ve Riga'yı aldı",
+   "d": "22 Haziran 1941'de başlayan Alman saldırısında Litvanya, Letonya, Estonya'nın güneyi ve Belarus şehirleri günler içinde işgal edildi: Marijampolė (22 Haziran), Kaunas (23 Haziran), Daugavpils (26 Haziran), Šiauliai (26 Haziran), Liepāja (27 Haziran), Ventspils (27 Haziran), Minsk (28 Haziran), Bobruysk (28 Haziran), Jelgava (29 Haziran), Riga (1 Temmuz), Cēsis (4 Temmuz), Rēzekne (4 Temmuz), Abrene (5 Temmuz), Pärnu (9 Temmuz), Võru (10 Temmuz), Petseri (10 Temmuz).",
+   "gun": "28 Haziran 1941",
+   "yer": "Minsk"
+  },
+  {
+   "kimlik": "m-981001",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-07-16",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Dinyeper'in batısındaki Ukrayna şehirlerini aldı: Jitomir, Vinnitsa, Uman",
+   "d": "Temmuz 1941'de Sağ Yaka Ukrayna ve Podolya Alman işgaline girdi: Berdiçev (7 Temmuz), Starokostiantyniv (8 Temmuz), Jitomir (9 Temmuz), Kamaniçe (11 Temmuz), Bila Tserkva (16 Temmuz), Bar (16 Temmuz), Vinnitsa (21 Temmuz), Fastov (21 Temmuz), Uman (30 Temmuz).",
+   "gun": "16 Temmuz 1941",
+   "yer": "Bila Tserkva (Belaya Tserkov)"
+  },
+  {
+   "kimlik": "m-981002",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-07-24",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Polotsk, Porhov, Staraya Russa ve Tartu'yu aldı",
+   "d": "Temmuz-Ağustos 1941'de Leningrad yolundaki şehirler ve Yukarı Dvina işgal edildi; Soltsı ile Velikiye Luki ilk alınışlarından birkaç gün sonra kısa süreliğine geri alındı. İşgal edilenler: Porhov (11 Temmuz), Soltsı (13 Temmuz), Polotsk (16 Temmuz), Velikiye Luki (19 Temmuz), Soltsı (22 Temmuz), Tartu (24 Temmuz), Staraya Russa (9 Ağustos), Yam (Kingisepp, 16 Ağustos). Geri alınanlar: Soltsı (16 Temmuz), Velikiye Luki (21 Temmuz).",
+   "gun": "24 Temmuz 1941",
+   "yer": "Tartu (Dorpat)"
+  },
+  {
+   "kimlik": "m-981003",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-08-17",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Aşağı Dinyeper'e ulaştı: Nikolayev, Herson, Dnipropetrovsk düştü",
+   "d": "Ağustos 1941'de Ukrayna'nın güneyi ve Belarus'un güneydoğusu işgal edildi: Yelisavetgrad (Kirovograd, 4 Ağustos), Balta (4 Ağustos), Kaniv (16 Ağustos), Nikolayev (17 Ağustos), Nikopol (17 Ağustos), Herson (19 Ağustos), Özi (21 Ağustos), Çerkasi (22 Ağustos), Mozır (22 Ağustos), Velikiye Luki (25 Ağustos), Yekaterinoslav (Dnipropetrovsk, 25 Ağustos), Novgorod-Seversk (26 Ağustos), Kızıkermen (Berislav, 29 Ağustos).",
+   "gun": "17 Ağustos 1941",
+   "yer": "Nikolayev (Mikolayiv)"
+  },
+  {
+   "kimlik": "m-981004",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-08-30",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Transnistria Romen idaresine verildi: Balta, Bratslav, Özi",
+   "d": "Almanlar, Dinyester ile Boh ırmakları arasındaki toprağı 30 Ağustos 1941'de geçici olarak Romen sivil idaresine bıraktı. Balta, Tulçin ve Özi (Oçakov) bu idarenin on üç ilçesi arasındaydı; merkez Tiraspol, sonra Odessa oldu.",
+   "gun": "30 Ağustos 1941",
+   "yer": "Balta"
+  },
+  {
+   "kimlik": "m-981005",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-09-13",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Çernigov ve Poltava'yı aldı",
+   "d": "Eylül 1941'de Dinyeper'in doğusundaki Ukrayna şehirleri işgal edildi: Kremençuk (8 Eylül), Çernigov (9 Eylül), Hluhiv (9 Eylül), Putivl (11 Eylül), Lubnı (13 Eylül), Poltava (18 Eylül).",
+   "gun": "13 Eylül 1941",
+   "yer": "Lubnı"
+  },
+  {
+   "kimlik": "m-981006",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-10-13",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Moskova önünde Kaluga, Tver ve Mojaysk'ı aldı",
+   "d": "Ekim 1941'de Moskova'nın batısındaki ve kuzeybatısındaki şehirler işgal edildi: Vyazma (7 Ekim), Kaluga (13 Ekim), Tver (Kalinin, 17 Ekim), Mojaysk (18 Ekim), Volokolamsk (27 Ekim).",
+   "gun": "13 Ekim 1941",
+   "yer": "Kaluga"
+  },
+  {
+   "kimlik": "m-981007",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-10-10",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Zaporojye, Mariupol, Taganrog ve Belgorod'u aldı",
+   "d": "Ekim 1941'de Azak Denizi'nin kuzey kıyısı ve Ukrayna'nın doğusu işgal edildi: Zaporojye (4 Ekim), Melitopol (6 Ekim), Berdyansk (7 Ekim), Mariupol (8 Ekim), Sumı (10 Ekim), Taganrog (17 Ekim), Belgorod (24 Ekim), Çuguyev (30 Ekim).",
+   "gun": "10 Ekim 1941",
+   "yer": "Sumı"
+  },
+  {
+   "kimlik": "m-981008",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-11-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Kırım'ı aldı; Sivastopol direndi",
+   "d": "Ekim sonu ve Kasım 1941'de Kırım şehirleri işgal edildi; Sivastopol 3 Temmuz 1942'ye kadar alınamadı: Gözleve (31 Ekim), Akmescid (1 Kasım), Bahçesaray (1 Kasım), Eski Kırım (2 Kasım), Karasubazar (3 Kasım), Kefe (3 Kasım), Aluşta (4 Kasım), Yalta (8 Kasım), Kerç (16 Kasım).",
+   "gun": "1 Kasım 1941",
+   "yer": "Akmescid"
+  },
+  {
+   "kimlik": "m-981009",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-11-21",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Tihvin ve Rostov kısa süre Alman işgalinde kaldı",
+   "d": "Kızıl Ordu Rostov'u sekiz gün, Tihvin'i bir ay sonra geri aldı; aynı ay işgal edilen Bahmut (Artyomovsk) 5 Eylül 1943'e kadar işgalde kaldı. İşgal edilenler: Bahmut (1 Kasım), Tihvin (8 Kasım), Rostov (21 Kasım). Geri alınanlar: Rostov (29 Kasım), Tihvin (9 Aralık).",
+   "gun": "21 Kasım 1941",
+   "yer": "Rostov (Don)"
+  },
+  {
+   "kimlik": "m-981010",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-12-30",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Moskova önünde Tver, Kaluga ve Mojaysk'ı geri aldı",
+   "d": "Aralık 1941 ve Ocak 1942'de Moskova çevresindeki şehirler Alman işgalinden çıktı: Tver (Kalinin, 16 Aralık), Volokolamsk (20 Aralık), Kaluga (30 Aralık), Mojaysk (20 Ocak 1942).",
+   "gun": "30 Aralık 1941",
+   "yer": "Kaluga"
+  },
+  {
+   "kimlik": "m-981011",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-12-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Kefe ve Kerç'i geri aldı; Kefe 18 Ocak'ta yeniden düştü",
+   "d": "Aralık 1941 sonunda Kırım'ın doğusundaki iki liman Alman işgalinden çıktı. İşgal edilenler: Kefe (18 Ocak 1942). Geri alınanlar: Kefe (29 Aralık), Kerç (30 Aralık).",
+   "gun": "29 Aralık 1941",
+   "yer": "Kefe"
+  },
+  {
+   "kimlik": "m-981012",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1942-05-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kerç yeniden Alman işgaline girdi",
+   "d": "Kerç 15 Mayıs 1942'de ikinci kez işgal edildi; bu kez 11 Nisan 1944'e kadar işgalde kaldı.",
+   "gun": "15 Mayıs 1942",
+   "yer": "Kerç"
+  },
+  {
+   "kimlik": "m-981013",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1942-07-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Sivastopol düştü",
+   "d": "Kırım'ın öteki şehirlerinden aylar sonra, 3 Temmuz 1942'de Alman işgaline girdi ve 9 Mayıs 1944'e kadar işgalde kaldı.",
+   "gun": "3 Temmuz 1942",
+   "yer": "Akyar (Sivastopol)"
+  },
+  {
+   "kimlik": "m-981014",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1942-07-22",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Don boyunu aldı: Rostov, Azak ve Novoçerkask düştü",
+   "d": "Haziran sonundan Temmuz 1942 sonuna kadar Doğu Ukrayna ve Don boyu işgal edildi: İzyum (24 Haziran), Oskol (2 Temmuz), Ostrogojsk (5 Temmuz), Novoçerkask (22 Temmuz), Rostov (24 Temmuz), Azak (27 Temmuz).",
+   "gun": "22 Temmuz 1942",
+   "yer": "Novoçerkask"
+  },
+  {
+   "kimlik": "m-981015",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1942-08-12",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Kuban ve Kuzey Kafkasya'yı aldı: Krasnodar, Maykop, Stavropol",
+   "d": "Ağustos 1942'de Kuban, Stavropol ve Terek boyu işgal edildi: Stavropol (5 Ağustos), Maykop (10 Ağustos), Yekaterinodar (Krasnodar, 12 Ağustos), Temrük (24 Ağustos), Mozdok (25 Ağustos), Anapa (31 Ağustos).",
+   "gun": "12 Ağustos 1942",
+   "yer": "Kuban (Yekaterinodar)"
+  },
+  {
+   "kimlik": "m-981016",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1942-10-28",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Nalçik ve Alagir'i aldı",
+   "d": "Alman işgali 1942 sonbaharında Kabartay ve Kuzey Osetya'ya uzandı: Nalçik (28 Ekim), Alagir (1 Kasım).",
+   "gun": "28 Ekim 1942",
+   "yer": "Kabartay (Nalçik)"
+  },
+  {
+   "kimlik": "m-981017",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-01-21",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Kuzey Kafkasya'yı geri aldı: Mozdok, Nalçik, Stavropol, Maykop",
+   "d": "Aralık 1942 sonundan Ocak 1943 sonuna kadar Kafkasya, Sal bozkırı ve Yukarı Don şehirleri Alman işgalinden çıktı; kuzeyde Velikiye Luki de geri alındı: Alagir (24 Aralık 1942), Mozdok (3 Ocak), Nalçik (4 Ocak), Velikiye Luki (17 Ocak), Ostrogojsk (20 Ocak), Stavropol (21 Ocak), Maykop (29 Ocak).",
+   "gun": "21 Ocak 1943",
+   "yer": "Stavropol (Kafkas)"
+  },
+  {
+   "kimlik": "m-981018",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-02-14",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Rostov, Krasnodar ve Belgorod'u geri aldı",
+   "d": "Şubat 1943'te Don, Kuban ve Kuzey Donets boyundaki şehirler Alman işgalinden çıktı. Geri alınanlar: İzyum (5 Şubat), Oskol (5 Şubat), Azak (7 Şubat), Belgorod (9 Şubat), Çuguyev (10 Şubat), Yekaterinodar (Krasnodar, 12 Şubat), Novoçerkask (13 Şubat), Rostov (14 Şubat).",
+   "gun": "14 Şubat 1943",
+   "yer": "Rostov (Don)"
+  },
+  {
+   "kimlik": "m-981019",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-03-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Vyazma kurtuldu; Çuguyev ve Belgorod yeniden Alman işgaline girdi",
+   "d": "Mart 1943'te Vyazma Alman işgalinden çıktı, Kuzey Donets boyundaki iki şehir yeniden işgal edildi. İşgal edilenler: Çuguyev (15 Mart), Belgorod (18 Mart). Geri alınanlar: Vyazma (12 Mart).",
+   "gun": "15 Mart 1943",
+   "yer": "Çuguyev"
+  },
+  {
+   "kimlik": "m-981020",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-08-05",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Belgorod ve Çuguyev'i geri aldı",
+   "d": "Ağustos 1943'te bu iki şehir ikinci Alman işgalinden çıktı: Belgorod (5 Ağustos), Çuguyev (11 Ağustos).",
+   "gun": "5 Ağustos 1943",
+   "yer": "Belgorod"
+  },
+  {
+   "kimlik": "m-981021",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-09-10",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Taganrog, Mariupol ve Berdyansk'ı geri aldı",
+   "d": "Ağustos sonu ve Eylül 1943'te Donbas ve Azak kıyısı Alman işgalinden çıktı: Taganrog (30 Ağustos), Bahmut (5 Eylül), Mariupol (10 Eylül), Berdyansk (17 Eylül).",
+   "gun": "10 Eylül 1943",
+   "yer": "Mariupol"
+  },
+  {
+   "kimlik": "m-981022",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-09-21",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Anapa ve Temrük'ü geri aldı",
+   "d": "Eylül 1943'te Kuban ağzı Alman işgalinden çıktı: Anapa (21 Eylül), Temrük (27 Eylül).",
+   "gun": "21 Eylül 1943",
+   "yer": "Anapa"
+  },
+  {
+   "kimlik": "m-981023",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-09-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Çernigov, Poltava ve Sumı'yı geri aldı",
+   "d": "Ağustos sonundan Eylül 1943 sonuna kadar Dinyeper'in doğusundaki Ukrayna şehirleri Alman işgalinden çıktı: Hluhiv (30 Ağustos), Putivl (2 Eylül), Sumı (2 Eylül), Novgorod-Seversk (16 Eylül), Lubnı (18 Eylül), Çernigov (21 Eylül), Pereyaslavl (21 Eylül), Poltava (23 Eylül), Kremençuk (29 Eylül).",
+   "gun": "18 Eylül 1943",
+   "yer": "Lubnı"
+  },
+  {
+   "kimlik": "m-981024",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-10-23",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Zaporojye, Melitopol ve Dnipropetrovsk'u geri aldı",
+   "d": "Ekim 1943'te Dinyeper dirseği ve Azak bozkırı Alman işgalinden çıktı: Zaporojye (14 Ekim), Melitopol (23 Ekim), Yekaterinoslav (Dnipropetrovsk, 25 Ekim).",
+   "gun": "23 Ekim 1943",
+   "yer": "Melitopol"
+  },
+  {
+   "kimlik": "m-981025",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-11-12",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Fastov ve Jitomir'i geri aldı; Jitomir bir hafta sonra yeniden düştü",
+   "d": "Kasım 1943'te Kiev'in güneybatısındaki ve batısındaki iki şehir Alman işgalinden çıktı; Jitomir'in ikinci işgali 31 Aralık'a kadar sürdü. İşgal edilenler: Jitomir (19 Kasım). Geri alınanlar: Fastov (7 Kasım), Jitomir (12 Kasım).",
+   "gun": "12 Kasım 1943",
+   "yer": "Jitomir (Zhytomyr)"
+  },
+  {
+   "kimlik": "m-981026",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-12-14",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Çerkasi'yi, ardından Jitomir'i geri aldı",
+   "d": "Aralık 1943'te Orta Dinyeper'in batı yakası Alman işgalinden çıkmaya başladı: Çerkasi (14 Aralık), Jitomir (31 Aralık).",
+   "gun": "14 Aralık 1943",
+   "yer": "Çerkasi (Cherkasy)"
+  },
+  {
+   "kimlik": "m-981027",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-01-14",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Kirovograd, Mozır ve Nikopol'ü geri aldı",
+   "d": "Ocak-Şubat 1944'te Ukrayna'nın ortası ve Belarus'un güneyi Alman işgalinden çıktı: Yelisavetgrad (Kirovograd, 8 Ocak), Mozır (14 Ocak), Kaniv (30 Ocak), Nikopol (8 Şubat).",
+   "gun": "14 Ocak 1944",
+   "yer": "Mozır (Mazyr)"
+  },
+  {
+   "kimlik": "m-981028",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-02-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Staraya Russa ve Porhov'u geri aldı",
+   "d": "Şubat 1944'te Leningrad'ın güneyindeki şehirler Alman işgalinden çıktı: Yam (Kingisepp, 1 Şubat), Staraya Russa (18 Şubat), Soltsı (21 Şubat), Porhov (26 Şubat).",
+   "gun": "18 Şubat 1944",
+   "yer": "Staraya Russa"
+  },
+  {
+   "kimlik": "m-981029",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-03-13",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Uman, Herson, Nikolayev ve Özi'yi geri aldı",
+   "d": "Mart 1944'te Güney Ukrayna ve Podolya Alman ve Romen işgalinden çıktı: Starokostiantyniv (9 Mart), Uman (10 Mart), Kızıkermen (Berislav, 11 Mart), Herson (13 Mart), Bar (25 Mart), Kamaniçe (26 Mart), Nikolayev (28 Mart), Balta (29 Mart), Özi (30 Mart).",
+   "gun": "13 Mart 1944",
+   "yer": "Herson"
+  },
+  {
+   "kimlik": "m-981030",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-04-13",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Kırım'ı geri aldı",
+   "d": "Nisan 1944'te Kırım şehirleri Alman işgalinden çıktı; son kalan Sivastopol 9 Mayıs'ta alındı: Kerç (11 Nisan), Gözleve (13 Nisan), Akmescid (13 Nisan), Eski Kırım (13 Nisan), Karasubazar (13 Nisan), Kefe (13 Nisan), Bahçesaray (14 Nisan), Aluşta (15 Nisan), Yalta (15 Nisan), Sivastopol (9 Mayıs).",
+   "gun": "13 Nisan 1944",
+   "yer": "Akmescid"
+  },
+  {
+   "kimlik": "m-981031",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-07-22",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Bobruysk, Polotsk ve Petseri'yi geri aldı",
+   "d": "1944 yazında Belarus ve Pskov'un batısı Alman işgalinden çıktı: Bobruysk (29 Haziran), Polotsk (4 Temmuz), Abrene (22 Temmuz), Petseri (11 Ağustos).",
+   "gun": "22 Temmuz 1944",
+   "yer": "Abrene (Pıtalovo)"
+  },
+  {
+   "kimlik": "m-981040",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1940-05-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Güney Norveç'teki Norveç kuvvetleri teslim oldu",
+   "d": "Trondheim'ın güneyindeki Norveç kuvvetleri 3 Mayıs 1940 sabahı saat beşte teslim belgesini imzaladı; kuzeyindeki kuvvetler de aynı gün, ertesi gün saat 14'ten geçerli olmak üzere teslim oldu. Savaş bundan sonra Narvik çevresinde sürdü.",
+   "gun": "3 Mayıs 1940",
+   "yer": "Trondheim"
+  },
+  {
+   "kimlik": "m-981041",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1940-06-10",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Kuzey Norveç'teki Norveç kuvvetleri teslim oldu: bütün ülke Alman işgalinde",
+   "d": "Müttefikler Fransa'daki Alman saldırısı yüzünden Kuzey Norveç'ten çekilince Norveç kuvvetleri 10 Haziran 1940'ta teslim oldu. Kral ve hükûmet üç gün önce Londra'ya gitmiş, orada sürgün hükûmeti kurulmuştu.",
+   "gun": "10 Haziran 1940",
+   "yer": "Narvik"
+  },
+  {
+   "kimlik": "m-981042",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-10-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Sovyet birlikleri Finnmark'a girdi: Norveç'in kurtuluşu Kirkenes'ten başladı",
+   "d": "Sovyet birlikleri 18 Ekim 1944'te Finnmark'a girdi ve Kirkenes'teki Alman kuvvetlerini yendi; Tana ırmağında durdular. Almanlar Finnmark'ın geri kalanını ve Kuzey Troms'u yakıp yıktı, halkın çoğunu zorla güneye götürdü.",
+   "gun": "18 Ekim 1944",
+   "yer": "Kirkenes"
+  },
+  {
+   "kimlik": "m-981043",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1947-03-31",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Oniki Ada'da İngiliz idaresi sona erdi; adalar Yunan idaresine devredildi",
+   "d": "İdarenin devri ve teslimi için 31 Mart 1947'de bütün adalarda tören yapıldı. Egemenlik 10 Şubat 1947 Paris Antlaşması ile Yunanistan'a geçmişti; 1945'te başlayan İngiliz idaresi bu törenlerle bitti.",
+   "gun": "31 Mart 1947",
+   "yer": "Rodos"
+  },
+  {
+   "kimlik": "m-981044",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-07-09",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "ABD kuvvetleri Saipan'ı aldı",
+   "d": "15 Haziran 1944'te başlayan çıkarmanın ardından Amiral Turner adanın ele geçirildiğini 9 Temmuz 1944'te saat 16.15'te ilan etti. Bu resmî ilandan sonra da adada küçük çarpışmalar sürdü.",
+   "gun": "9 Temmuz 1944",
+   "yer": "Garapan (Saipan)"
+  },
+  {
+   "kimlik": "m-981045",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1976-02-22",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "İsrail kuvvetleri Sina'nın kuzeybatısından çekildi",
+   "d": "Mısır ile İsrail arasındaki 4 Eylül 1975 tarihli ikinci Sina anlaşmasının protokolü, kuzey kesimdeki İsrail çekilmesini 12 Ocak-22 Şubat 1976 günlerine koydu. Süveyş Kanalı'nın doğusundaki Katye yöresi böylece en geç 22 Şubat 1976'da İsrail işgalinden çıktı.",
+   "gun": "22 Şubat 1976",
+   "yer": "Katye"
+  },
+  {
+   "kimlik": "m-981046",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1509-06-05",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DEVLETSIZ1-0101"
+   ],
+   "yeni": true,
+   "b": "Verona, Padova ve Vicenza imparatorun eline geçti",
+   "d": "Agnadello yenilgisinden sonra Verona Haziran 1509'un ilk günlerinde teslim oldu. Venedikli yöneticiler 5 Haziran'da Padova'yı bıraktı; aynı gün Leonardo Trissino imparator adına Vicenza'ya direniş görmeden girdi. Padova'yı Venedik altı hafta sonra, 17 Temmuz'da geri aldı.",
+   "gun": "5 Haziran 1509",
+   "yer": "Padova"
   },
   {
    "kimlik": "m-983001",

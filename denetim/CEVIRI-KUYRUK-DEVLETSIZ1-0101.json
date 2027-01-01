@@ -1,0 +1,297 @@
+{
+ "not": "duzelt-devletsiz1-0101: yeni, metni/günü değişen ya da dosyası taşınan maddeler",
+ "maddeler": [
+  {
+   "kimlik": "m-008737",
+   "dosya": "kronoloji_akkoyunlu.js",
+   "t": "1378-01-01"
+  },
+  {
+   "kimlik": "m-018734",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1971-12-16"
+  },
+  {
+   "kimlik": "m-010623",
+   "dosya": "kronoloji_venedik.js",
+   "t": "1516-05-26",
+   "eski_t": "1516-10-01"
+  },
+  {
+   "kimlik": "m-012902",
+   "dosya": "kronoloji_venedik.js",
+   "t": "1687-09-26"
+  },
+  {
+   "kimlik": "m-018215",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-11-04",
+   "eski_t": "1941-11-03"
+  },
+  {
+   "kimlik": "m-018669",
+   "dosya": "olaylar_ek16.js",
+   "t": "1961-06-19"
+  },
+  {
+   "kimlik": "m-018731",
+   "dosya": "olaylar_ek16.js",
+   "t": "1971-09-03"
+  },
+  {
+   "kimlik": "m-981000",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-06-28"
+  },
+  {
+   "kimlik": "m-981001",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-07-16"
+  },
+  {
+   "kimlik": "m-981002",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-07-24"
+  },
+  {
+   "kimlik": "m-981003",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-08-17"
+  },
+  {
+   "kimlik": "m-981004",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-08-30"
+  },
+  {
+   "kimlik": "m-981005",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-09-13"
+  },
+  {
+   "kimlik": "m-981006",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-10-13"
+  },
+  {
+   "kimlik": "m-981007",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-10-10"
+  },
+  {
+   "kimlik": "m-981008",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-11-01"
+  },
+  {
+   "kimlik": "m-981009",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-11-21"
+  },
+  {
+   "kimlik": "m-981010",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-12-30"
+  },
+  {
+   "kimlik": "m-981011",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-12-29"
+  },
+  {
+   "kimlik": "m-981012",
+   "dosya": "olaylar_ek16.js",
+   "t": "1942-05-15"
+  },
+  {
+   "kimlik": "m-981013",
+   "dosya": "olaylar_ek16.js",
+   "t": "1942-07-03"
+  },
+  {
+   "kimlik": "m-981014",
+   "dosya": "olaylar_ek16.js",
+   "t": "1942-07-22"
+  },
+  {
+   "kimlik": "m-981015",
+   "dosya": "olaylar_ek16.js",
+   "t": "1942-08-12"
+  },
+  {
+   "kimlik": "m-981016",
+   "dosya": "olaylar_ek16.js",
+   "t": "1942-10-28"
+  },
+  {
+   "kimlik": "m-981017",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-01-21"
+  },
+  {
+   "kimlik": "m-981018",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-02-14"
+  },
+  {
+   "kimlik": "m-981019",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-03-15"
+  },
+  {
+   "kimlik": "m-981020",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-08-05"
+  },
+  {
+   "kimlik": "m-981021",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-09-10"
+  },
+  {
+   "kimlik": "m-981022",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-09-21"
+  },
+  {
+   "kimlik": "m-981023",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-09-18"
+  },
+  {
+   "kimlik": "m-981024",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-10-23"
+  },
+  {
+   "kimlik": "m-981025",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-11-12"
+  },
+  {
+   "kimlik": "m-981026",
+   "dosya": "olaylar_ek16.js",
+   "t": "1943-12-14"
+  },
+  {
+   "kimlik": "m-981027",
+   "dosya": "olaylar_ek16.js",
+   "t": "1944-01-14"
+  },
+  {
+   "kimlik": "m-981028",
+   "dosya": "olaylar_ek16.js",
+   "t": "1944-02-18"
+  },
+  {
+   "kimlik": "m-981029",
+   "dosya": "olaylar_ek16.js",
+   "t": "1944-03-13"
+  },
+  {
+   "kimlik": "m-981030",
+   "dosya": "olaylar_ek16.js",
+   "t": "1944-04-13"
+  },
+  {
+   "kimlik": "m-981031",
+   "dosya": "olaylar_ek16.js",
+   "t": "1944-07-22"
+  },
+  {
+   "kimlik": "m-018090",
+   "dosya": "olaylar_ek16.js",
+   "t": "1940-04-09",
+   "eski_dosya": "kronoloji_cok_iskandinavya.js"
+  },
+  {
+   "kimlik": "m-018466",
+   "dosya": "olaylar_ek16.js",
+   "t": "1945-05-08",
+   "eski_dosya": "kronoloji_cok_iskandinavya.js"
+  },
+  {
+   "kimlik": "m-981040",
+   "dosya": "olaylar_ek16.js",
+   "t": "1940-05-03"
+  },
+  {
+   "kimlik": "m-981041",
+   "dosya": "olaylar_ek16.js",
+   "t": "1940-06-10"
+  },
+  {
+   "kimlik": "m-981042",
+   "dosya": "olaylar_ek16.js",
+   "t": "1944-10-18"
+  },
+  {
+   "kimlik": "m-018096",
+   "dosya": "olaylar_ek16.js",
+   "t": "1940-05-10",
+   "eski_dosya": "kronoloji_cok_1923_1945.js"
+  },
+  {
+   "kimlik": "m-018189",
+   "dosya": "olaylar_ek16.js",
+   "t": "1941-07-07",
+   "eski_dosya": "kronoloji_cok_1923_1945.js"
+  },
+  {
+   "kimlik": "m-018111",
+   "dosya": "olaylar_ek16.js",
+   "t": "1940-06-17",
+   "eski_dosya": "kronoloji_cok_1923_1945.js"
+  },
+  {
+   "kimlik": "m-018112",
+   "dosya": "olaylar_ek16.js",
+   "t": "1940-06-17",
+   "eski_dosya": "kronoloji_cok_1923_1945.js"
+  },
+  {
+   "kimlik": "m-018465",
+   "dosya": "olaylar_ek16.js",
+   "t": "1945-05-08",
+   "eski_dosya": "kronoloji_cok_1923_1945.js"
+  },
+  {
+   "kimlik": "m-981043",
+   "dosya": "olaylar_ek16.js",
+   "t": "1947-03-31"
+  },
+  {
+   "kimlik": "m-017791",
+   "dosya": "olaylar_ek16.js",
+   "t": "1925-08-14",
+   "eski_dosya": "kronoloji_cok_1923_1945.js"
+  },
+  {
+   "kimlik": "m-981044",
+   "dosya": "olaylar_ek16.js",
+   "t": "1944-07-09"
+  },
+  {
+   "kimlik": "m-981045",
+   "dosya": "olaylar_ek16.js",
+   "t": "1976-02-22"
+  },
+  {
+   "kimlik": "m-981046",
+   "dosya": "olaylar_ek16.js",
+   "t": "1509-06-05"
+  },
+  {
+   "kimlik": "m-010487",
+   "dosya": "olaylar_ek16.js",
+   "t": "1509-07-17",
+   "eski_dosya": "kronoloji_venedik.js"
+  },
+  {
+   "kimlik": "m-038683",
+   "dosya": "olaylar_ek16.js",
+   "t": "1517-01-17",
+   "eski_dosya": "kronoloji_venedik_cambrai_1573.js"
+  }
+ ]
+}

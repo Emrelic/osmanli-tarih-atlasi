@@ -3735,3 +3735,9 @@ m-004098 14 Ekim, m-004094 1 Ekim (ikisi de ay yer tutucusu) · TDV «Karahanlı
 
 ## Ç-IKIZ-0101-7 (Château-Gaillard'ın düşüşü, 1 Ocak 2027)
 m-006411 metni: kuşatma Nisan 1204'te bitti · silinen m-006390 (kayıttaki dayanak yalnız Britannica): Mart 1204. KARAR: AÇIK; akademik kaynak okunmadı, kalan metin değişmedi.
+
+## Ç-DEVLETSIZ1-0101-1 (Harkov'un yeniden işgali, 1 Ocak 2027)
+Encyclopedia of Ukraine: 15 Mart 1943 · Voyenizdat 1985 rehberi «Освобождение городов»: 16 Mart 1943. KARAR: AÇIK; haritada 15 Mart kaldı, üçüncü kaynak okunmadı.
+
+## Ç-DEVLETSIZ1-0101-2 (Verona'nın Venedik'e dönüşü, 1 Ocak 2027)
+m-038683: 17 Ocak 1517 · Treccani, Dizionario Biografico, «Gritti, Andrea»: 7 Ocak 1517 · Enciclopedia Italiana «Verona»: yalnız 1509-17. KARAR: AÇIK; harita maddenin günüyle (17 Ocak) çizildi, üçüncü kaynak okunmadı.

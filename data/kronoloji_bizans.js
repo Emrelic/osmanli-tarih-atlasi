@@ -261,7 +261,7 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"Encyclopaedia Britannica, «John VI Cantacuzenus» https://www.britannica.com/biography/John-VI-Cantacuzenus — «succeeded in retaking Constantinople in 1354. Cantacuzenus was forced to abdicate» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1354-11-22; güvenilir kaynağın tarihi: 1354; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
 // ═══════════ IV. TÂBİYET YILLARI (1355-1402) ═══════════
-{ kimlik:"m-008522","toprak":true,  odak_yer:["Karabiga"], t:"1355-12-20", b:"Stefan Dušan öldü — Sırp imparatorluğu dağıldı", tur:"son",
+{ kimlik:"m-008522","toprak":true,  odak_yer:["Üsküp","Serez"], t:"1355-12-20", b:"Stefan Dušan öldü — Sırp imparatorluğu dağıldı", tur:"son",
   onem:4, dunya:2, kapsam:"dis", etiket:["siyaset","konu-siyasi","konu-kisiler"],
   yer_id:"",
   d:"Balkanlar'da Bizans'ın yerini almaya en yakın gücün ani ölümüyle Sırp devleti parçalandı. Bizans bu ölümden bir nefes aldı ama boşluğu dolduran Sırbistan değil, Rumeli'ye yeni geçmiş Osmanlılar oldu.",
@@ -471,7 +471,7 @@ window.KRONOLOJI_BIZANS = [
   d:"Elli yılını imparatorluğu ayakta tutmaya harcamış, Avrupa'yı dolaşmış ve yazdığı ilahiyat metinleriyle de tanınan imparator öldü. Oğluna bıraktığı öğüt kayıtlara geçti: Osmanlı'yla açık çatışmadan kaçın, birlik pazarlığını sürekli sürüncemede tut ama asla sonuçlandırma.",
   kaynak:"Encyclopaedia Britannica, «Manuel II Palaeologus» https://www.britannica.com/biography/Manuel-II-Palaeologus — «Manuel II Palaeologus (born July 27, 1350—died July 21, 1425)» ; el-kitabi" },
 
-{ kimlik:"m-009457","toprak":true,  odak_yer:["Karabiga"], t:"1430-01-01", b:"Mora'da son Latin toprakları geri alındı", tur:"toprak-kazanc",
+{ kimlik:"m-009457","toprak":true,  odak_yer:["Mora","Balyabadra (Patras)"], t:"1430-01-01", b:"Mora'da son Latin toprakları geri alındı", tur:"toprak-kazanc",
   onem:4, dunya:1, kapsam:"dis", etiket:["toprak-kazanc","konu-askeri"],
   yer_id:"",
   d:"Despotlar Konstantinos ve Thomas, Frank prensliğinden kalan yerleri alarak Mora'yı neredeyse bütünüyle Bizans idaresinde birleştirdi. İmparatorluğun son toprak kazancı budur — ve başkentte değil, yarımadada gerçekleşti.",
@@ -569,7 +569,7 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"TDV İslâm Ansiklopedisi 'İstanbul' maddesi (kuşatma anlatısı) — okunan: 23 Mayıs 1453 (II. Mehmed şehre elçi gönderdi; kuşatma yedi haftadır sürüyor, yardım umudu zayıflıyor) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 
-{ kimlik:"m-009823","toprak":true,  odak_yer:["Karabiga"], t:"1460-05-30", b:"Mora Despotluğu ilhak edildi — son Bizans toprağı", tur:"son",
+{ kimlik:"m-009823","toprak":true,  odak_yer:["Mora","Monemvasia"], t:"1460-05-30", b:"Mora Despotluğu ilhak edildi — son Bizans toprağı", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri","konu-siyasi"],
   yer_id:"",
   d:"Başkentin düşüşünden yedi yıl sonra Palaiologos hanedanının elindeki son toprak da Osmanlı'ya katıldı.", ic_not_d:"⚠️ Bu madde dosyanın 1281-1453 kapsamının DIŞINDADIR; anlatı kapanmadan bitmesin diye epilog olarak kondu. Trabzon Rum İmparatorluğu (1461) AYRI bir künyedir ve bu dosyaya alınmadı.",
@@ -657,7 +657,7 @@ window.KRONOLOJI_BIZANS = [
   d:"Bilgin ve astronom Gregoras, kendi çağını da içine alan otuz yedi kitaplık bir tarih yazdı; ayrıca takvim reformu önerdi ve güneş tutulmalarını hesapladı. Hesykhast tartışmasında yenilen taraftaydı ve eseri bu yüzden hem tarih hem savunma metnidir.",
   kaynak:"The Oxford Dictionary of Byzantium (Oxford UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-009446","toprak":true,  odak_yer:["Karabiga"], t:"1428-05-01", b:"Mistra Mora'nın merkezi oldu — son Bizans canlanması", tur:"kultur",
+{ kimlik:"m-009446","toprak":true,  odak_yer:["Mora","Monemvasia"], t:"1428-05-01", b:"Mistra Mora'nın merkezi oldu — son Bizans canlanması", tur:"kultur",
   onem:3, dunya:1, kapsam:"ic", etiket:["kultur","idari","konu-idari","konu-kultur"],
   yer_id:"",
   d:"Palaiologos hanedanının Mora'daki despotluğu, Latin beyliklerini tasfiye ederek yarımadanın büyük kısmını birleştirdi ve Mistra bir saray, kilise ve felsefe merkezi hâline geldi. İmparatorluk başkentte küçülürken taşrada kısa bir kültürel yükseliş yaşandı.",

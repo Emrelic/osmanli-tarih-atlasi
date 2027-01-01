@@ -207,7 +207,7 @@ window.KRONOLOJI_VENEDIK = [
   d:"Akıncı birlikleri Isonzo'yu geçip Friuli'yi yaktı; yangınlar Venedik'in çan kulesinden görüldü. Savaşın cumhuriyetin kendi kara topraklarına dayanması, barış talebini kaçınılmaz kıldı.",
   kaynak:"Treccani, DBI 'MALVEZZI, Ludovico' (özetten görüldü) https://www.treccani.it/enciclopedia/ludovico-malvezzi_(Dizionario-Biografico)/ — «il 30 ottobre quattro squadre di uomini d'arme di Venezia si scontrarono a Gradisca d'Isonzo con i Turchi» · atlas günü 30 Ekim ile örtüşür; kaynak Gradisca çarpışmasını tarihler (akının tamamını değil)" },
 
-{ kimlik:"m-010071", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] depo `data/savaslar.js` (1479-01-25, 'İstanbul (Venedik)'; topraklar: İşkodra ve Arnavutluk kıyısı Osmanlı'ya, Ege'de bazı adalar)","toprak":true,  t:"1479-01-25", b:"İstanbul Antlaşması — birinci savaşın sonu", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-010071","odak_yer":["İşkodra"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] depo `data/savaslar.js` (1479-01-25, 'İstanbul (Venedik)'; topraklar: İşkodra ve Arnavutluk kıyısı Osmanlı'ya, Ege'de bazı adalar)","toprak":true,  t:"1479-01-25", b:"İstanbul Antlaşması — birinci savaşın sonu", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["antlasma","toprak-kayip","ekonomi","konu-askeri","konu-diplomasi","konu-ekonomi"],
   d:"Venedik İşkodra ile Arnavutluk kıyısını ve Ege'deki bazı adalarını bıraktı; karşılığında yıllık ödeme koşuluyla ticaret imtiyazlarını ve Galata'daki balyosunu geri aldı. Cumhuriyetin kalıcı formülü burada belirdi: toprak verip ticareti korumak.",
   kaynak:"atlasın savaş kaydı (1479-01-25, 'İstanbul (Venedik)'; topraklar: İşkodra ve Arnavutluk kıyısı Osmanlı'ya, Ege'de bazı adalar) · TDV `venedik`" },
@@ -248,7 +248,7 @@ window.KRONOLOJI_VENEDIK = [
 
 {"kimlik":"m-010355","toprak":true,"t":"1500-08-10","b":"Modon ve Koron'un kaybı — \"cumhuriyetin iki gözü\"","tur":"toprak-kayip","onem":4,"dunya":2,"kapsam":"dis","yer_id":"Modon","etiket":["askeri","toprak-kayip","konu-askeri"],"d":"Mora'nın güneyindeki iki liman beş gün arayla düştü: Modon 10 Ağustos'ta, Koron 15 Ağustos'ta. Venedikliler bu iki kaleye \"cumhuriyetin iki gözü\" derdi, çünkü Doğu'ya giden bütün gemiler oradan su alırdı; kayıpları Levant seferlerinin güvenliğini kalıcı olarak zayıflattı.","kaynak":"TDV «Modon»: «14 Muharrem 906'da (10 Ağustos 1500) … Modon'u ele geçirdi» · Koron günü: (TDV «II. Bayezid», 15 Ağustos) · W. Miller, The Latins in the Levant (1908; archive.org cu31924028238297, okundu), s. 496-497","gun":"Modon 10 Ağustos, Koron 15 Ağustos 1500","odak_yer":["Modon"],"ic_not":"Koron'un kendi günü m-038654'tedir (15 Ağustos); harita iki şehri kendi gününde değiştirir. Modon için 9 Ağustos diyen kaynaklar: Ç-LAB-1216-71; W. Miller, The Latins in the Levant (1908; archive.org cu31924028238297, okundu), s. 496 da 9 Ağustos Pazar der · duzelt-mora-3112 · Çelişki: Ç-MODON-1500 | [01.01.2027: kaynak alanından taşınan çalışma notu] TDV «Modon» (depo önbelleği KRONO-ITALYA-0929, okundu): «14 Muharrem 906'da (10 Ağustos 1500) … Modon'u ele geçirdi» ¦ Koron günü: m-038654 (TDV «II. Bayezid», 15 Ağustos)"},
 
-{ kimlik:"m-010387", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: hem GÜN hem YIL kesinliği DOĞRULANMADI (TDV 1502, yaygın adlandırma 1503)","toprak":true,  t:"1503-01-01", b:"İkinci savaşın sonu", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", 
+{ kimlik:"m-010387","odak_yer":["Modon","Koron","İnebahtı"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: hem GÜN hem YIL kesinliği DOĞRULANMADI (TDV 1502, yaygın adlandırma 1503)","toprak":true,  t:"1503-01-01", b:"İkinci savaşın sonu", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", 
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Barış Mora'daki kayıpları tescil etti ve Venedik'in Osmanlı karşısındaki geri çekilişinin ikinci halkası oldu. Ticaret imtiyazları yine korundu.",
   kaynak:"TDV `venedik`: 1499-1502 savaş dönemi · Dikkat: hem GÜN hem YIL kesinliği doğrulanmadı (TDV 1502, yaygın adlandırma 1503)", yer_id:"İstanbul" },
@@ -267,10 +267,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Fransız ordusu Adda'yı geçip Venedik ordusunu Vailate'de dağıttı. Tek bir muharebeyle yüz yılda kurulmuş kara imparatorluğu çözüldü; Venedik tarihyazımında Agnadello cumhuriyetin gördüğü en ağır askerî felakettir.",
   kaynak:"Treccani, 'Agnadello, battaglia di': \"Il 14 maggio 1509 le truppe veneziane subirono una clamorosa sconfitta\"; Fransız ordusu 10 Mayıs'ta Adda'yı geçti, 14'ünde Vailate'de bozguna uğrattı", yer_kon:[45.4167,9.6167] },
 
-{ kimlik:"m-010487","toprak":true,  t:"1509-07-17", b:"Padova'nın geri alınması — çöküşün durdurulması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Padova",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Agnadello'dan iki ay sonra Padova geri alındı ve imparator Trentino'da püskürtüldü. Cumhuriyetin yıkılmayıp ligi diplomasiyle dağıtması, Venedik anlatısında devletin dayanıklılığının kanıtı sayılır.",
-  kaynak:"Treccani, 'Cambrai, lega di': \"Nel luglio 1509 Padova tornò in mano veneziana e Massimiliano fu respinto nel Trentino (ottobre)\" · Dikkat: ayın GÜNÜ doğrulanmadı" },
 
 { kimlik:"m-010601","toprak":false,  t:"1516-03-29", b:"Ghetto'nun kurulması", tur:"reform", onem:3, dunya:2, kapsam:"ic", yer_id:"Venedik",
   etiket:["din","reform","konu-din","konu-islahat"],
@@ -278,10 +274,10 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"Treccani, Storia di Venezia, 'Gli stranieri e la città', https://www.treccani.it/enciclopedia/gli-stranieri-e-la-citta_(Storia-di-Venezia)/ — «risale al 29 marzo 1516» (Senato kararı)",
   ic_not:"DOĞRULANDI (V9a, Treccani Storia di Venezia): 29 Mart 1516 (Venedik takvimi more veneto'da 1515 yazılabilir; kaynak Gregoryen yıl 1516 veriyor). | [01.01.2027: kaynak alanından taşınan çalışma notu] KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; birebir cümle; V9a ajan özeti tek başına sayılmadı): Treccani, Storia di Venezia, 'Gli stranieri e la città', https://www.treccani.it/enciclopedia/gli-stranieri-e-la-citta_(Storia-di-Venezia)/ — «risale al 29 marzo 1516» (Senato kararı)" },
 
-{ kimlik:"m-010623", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":true,  t:"1516-10-01", b:"Brescia'nın geri alınması — Terraferma'nın toparlanması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
+{ kimlik:"m-010623","gun":"26 Mayıs 1516", "ic_not": "Gün 1516-10-01 (doğrulanmamıştı) → 26 Mayıs 1516: Treccani, Dizionario Biografico, «Gritti, Andrea»: «è alla riconquista di Brescia del 26 maggio». Brescia'nın 1509-1516 el değiştirmeleri haritada yok (borç). Kaynak alanındaki eski «gün doğrulanmadı» notu 01.01.2027'de buraya alındı.","toprak":true,  t:"1516-05-26", b:"Brescia'nın geri alınması — Terraferma'nın toparlanması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Brescia",
   etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
   d:"Marignano zaferinin ardından Venedik Brescia'yı geri aldı ve kara toprakları büyük ölçüde yeniden kuruldu. Cumhuriyet bundan sonra İtalya'da yayılmacı değil, elindekini koruyan bir güç olarak davranacaktı.",
-  kaynak:"Treccani, 'Cambrai, lega di': \"nel 1516 Venezia riprese Brescia\"; Marignano zaferi Eylül 1515 · gün doğrulanmadı" },
+  kaynak:"Treccani, Dizionario Biografico degli Italiani, «Gritti, Andrea»: «è alla riconquista di Brescia del 26 maggio» · Treccani, «Cambrai, lega di»: «nel 1516 Venezia riprese Brescia»" },
 
 { kimlik:"m-010770","toprak":false,  t:"1523-05-20", b:"Andrea Gritti'nin doge seçilmesi ve \"renovatio urbis\"", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","kultur","konu-hanedan","konu-kultur","konu-islahat","konu-hukuk"],
@@ -305,7 +301,7 @@ window.KRONOLOJI_VENEDIK = [
   d:"Andrea Doria komutasındaki Haçlı donanması Preveze'de Barbaros Hayreddin Paşa karşısında bozguna uğradı. Yenilgi, Akdeniz'in doğu yarısında üstünlüğün Osmanlı'ya geçtiği an olarak okunur ve Venedik'i iki yıl içinde tek başına barışa zorladı.",
   kaynak:"Atlasın kendi kaydı; maddeye özel kaynak yazılmadı", ic_not_kaynak:"depo `data/savaslar.js` (1538-09-28) | ölçüldü, CLAUDE.md §4'te de kayıtlı" },
 
-{ kimlik:"m-011055", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":true,  t:"1540-10-02", b:"Üçüncü savaşın sonu — Ege mevzilerinin bırakılması", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", 
+{ kimlik:"m-011055","odak_yer":["Anabolu (Nauplion)","Monemvasia"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":true,  t:"1540-10-02", b:"Üçüncü savaşın sonu — Ege mevzilerinin bırakılması", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", 
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Venedik tek başına barış yaparak Nauplia ve Malvasia ile Ege'deki son mevzilerinden bazılarını bıraktı ve tazminat ödedi. Müttefiklerinden ayrı barış yapması, ticaret çıkarını ittifak dayanışmasının önünde tutmasının açık örneğidir.",
   kaynak:"TDV `venedik`: 1537-1540 çatışma dönemi · gün doğrulanmadı", yer_id:"İstanbul" },
@@ -328,7 +324,7 @@ window.KRONOLOJI_VENEDIK = [
   d:"Kutsal Birlik donanması İnebahtı'da Osmanlı donanmasını imha etti; Venedik kadırgaları filonun en büyük tek unsuruydu. Zafer Avrupa'da çağ açan bir olay gibi kutlandı, ama Kıbrıs geri alınamadı ve Osmanlı donanması bir yıl içinde yeniden kuruldu — Venedik tarihyazımı bu tezadı özellikle işler.",
   kaynak:"TDV `inebahti` madde CANLI (gövdesi OKUNMADI)", ic_not_kaynak:"depo `data/savaslar.js` (1571-10-07)" },
 
-{ kimlik:"m-011570","toprak":true,  t:"1573-03-07", b:"Osmanlı-Venedik Antlaşması — Kıbrıs'ın terki", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-011570","odak_yer":["Lefkoşa","Magosa"],"toprak":true,  t:"1573-03-07", b:"Osmanlı-Venedik Antlaşması — Kıbrıs'ın terki", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["antlasma","toprak-kayip","ekonomi","konu-askeri","konu-diplomasi","konu-ekonomi"],
   d:"Venedik Kıbrıs'ı Osmanlılara terk etmeyi ve 300.000 duka tazminat ödemeyi kabul etti. İnebahtı zaferinden bir buçuk yıl sonra imzalanan bu antlaşma, deniz zaferinin siyasî olarak nasıl sonuçsuz kalabildiğinin belgesidir; müttefikleri Venedik'i ayrı barış yapmakla suçladı.",
   kaynak:"TDV `kibris` (gövdesi okundu): \"3 Zilkade 980 (7 Mart 1573) tarihli Osmanlı-Venedik Antlaşması ile ... Venedik Kıbrıs'ı Osmanlılar'a terketmeyi ve 300.000 duka tazminat ödemeyi kabul etmiştir\"" },
@@ -429,7 +425,7 @@ window.KRONOLOJI_VENEDIK = [
   d:"Francesco Morosini kumandasındaki büyük donanma Mora'ya çıkarma yaptı ve iki yıl içinde bütün yarımadayı ele geçirdi. Venedik iki yüz yıl sonra ilk kez Osmanlı'dan toprak alıyordu; Morosini'ye \"Peloponnesiacus\" unvanı verildi.",
   kaynak:"TDV `mora` (gövdesi okundu): \"1095 (1684) ile 1097 (1686) yılları arasındaki savaşlar sırasında Francesco Morosini kumandasındaki büyük bir donanma Mora'ya çıkarma yaparak bütün yarımadayı ele geçirdi\" · gün doğrulanmadı" },
 
-{ kimlik:"m-012902","toprak":true,  t:"1687-09-26", b:"Atina'nın alınması ve Parthenon'un patlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Atina",
+{ kimlik:"m-012902","toprak":true,  t:"1687-09-26", b:"Atina kuşatması: Parthenon patladı", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["askeri","kultur","konu-askeri","konu-kultur"],
   d:"Morosini'nin ordusu Atina'yı kuşattı; Akropolis'te cephanelik olarak kullanılan Parthenon bir Venedik humbarasıyla infilak etti. Askerî olarak küçük, kültürel olarak kalıcı bir olaydır ve Mora seferinin en çok anılan sahnesidir.",
   kaynak:"TDV İslâm Ansiklopedisi, 'ATİNA' (https://islamansiklopedisi.org.tr/atina) (özetten görüldü) «21 Eylül 1687'de Francesco Morosini idaresindeki Venedikliler Atina'yı kuşattıklarında» (kuşatmanın BAŞLANGICI) · «caminin orta kısmının tamamen yıkılarak harap olduğu bilinmektedir» (patlama günü verilmiyor).",
@@ -452,7 +448,7 @@ window.KRONOLOJI_VENEDIK = [
 
 {"kimlik":"m-013007","toprak":true,"t":"1695-02-22","b":"Sakız'ın geri kaybedilmesi","tur":"toprak-kayip","onem":3,"dunya":1,"kapsam":"dis","yer_id":"Sakız","etiket":["askeri","toprak-kayip","konu-askeri"],"d":"Osmanlı donanması adayı geri aldı ve Venedik çekilmek zorunda kaldı. Kaybın sorumluları Venedik'te yargılandı; cumhuriyetin komutanlarını hesaba çekme geleneğinin son örneklerindendir.","kaynak":"TDV İslâm Ansiklopedisi, 'SAKIZ ADASI' (https://islamansiklopedisi.org.tr/sakiz-adasi) «Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı»: «Ancak Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı.»","ic_not":"TEYİTLİ: 22 Şubat 1695 = asker çıkarma ve kalenin alınışı (MACAIR Mac okuması); atlas 9 Şubat ile çelişki gerçek; ikinci bağımsız kaynak yok → tek TDV; t değişmedi. ÇELİŞKİ (V9c; t DEĞİŞTİRİLMEDİ): atlas t=1695-02-09; TDV 22 Şubat 1695 (çıkarma ve kalenin alınışı). Fark 13 gün; 1695 Jülyen/Rumî-Gregoryen (10 gün) kayması tek başına açıklamaz. TDV 'AHMED II' maddesinde 21 Eylül 1695 geçen ayrı bir ifade var (Malta/Papalık gemileri; farklı olay, okunmadı). Mac'te ikinci bağımsız kaynakla hakemli karar gerekir; teyit çıkmazsa TDV günü esastır. | [01.01.2027: kaynak alanından taşınan çalışma notu] TDV İslâm Ansiklopedisi, 'SAKIZ ADASI' (https://islamansiklopedisi.org.tr/sakiz-adasi) — KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; TDV «Sakız Adası», Ali Fuat Örenç, birebir): «Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı»: «Ancak Osmanlı filosunun karşı harekâtı sonucu 22 Şubat 1695'te adaya asker çıkarıldı ve kale kolayca alındı.»","ic_not_t":"Eski gün 1695-02-09. İkinci bağımsız kaynak bulundu: K. M. Setton, Venice, Austria, and the Turks in the Seventeenth Century (1991) (OKUNDU 30.12.2026): Venedikliler Sakız’ı 21 Şubat 1695 gecesi boşalttı; TDV çıkarma ve alınış için 22 Şubat der. Dilimle hizalandı. Koşu 1228’e yetişmedi; 1228’den sonraki ilk tam koşuda görünür · DENIZ-KOMSU-3012"},
 
-{ kimlik:"m-013052", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `karlofca` slug CANLI ¦ `dunya:4` — Habsburg kronolojisiyle birebir aynı","toprak":true,  t:"1699-01-26", b:"Karlofça Antlaşması — Mora'nın Venedik'e bırakılması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013052","odak_yer":["Mora","Anabolu (Nauplion)"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `karlofca` slug CANLI ¦ `dunya:4` — Habsburg kronolojisiyle birebir aynı","toprak":true,  t:"1699-01-26", b:"Karlofça Antlaşması — Mora'nın Venedik'e bırakılması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Antlaşmayla Mora yarımadası Venedik'te kaldı; cumhuriyet iki yüz yıl sonra ilk kez Osmanlı'dan toprak kazanarak bir savaştan çıktı. Bu kazanç Venedik'te büyük gurur kaynağı oldu ama yalnız on altı yıl sürdü.",
   kaynak:"TDV `karlofca` madde CANLI · Habsburg kronolojisiyle birebir aynı", ic_not_kaynak:"depo `data/savaslar.js` (1699-01-26)", yer_kon:[45.2019,19.9339] },

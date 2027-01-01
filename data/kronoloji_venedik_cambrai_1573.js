@@ -30,11 +30,6 @@ window.KRONOLOJI_VENEDIK_CAMBRAI_1573 = [
   kaynak:"AÇILDI/OKUNDU: Treccani, Enciclopedia Italiana «Cambrai» (treccani.it/enciclopedia/cambrai_(Enciclopedia-Italiana)/) — «formò la lega detta santa (v.), pubblicata a Roma il 5 ottobre 1511»",
   ic_not:"Tek akademik referans (Treccani, Storia di Venezia girişi yalnız 'ottobre' der, çelişmez). Jülyen (kaynak günü). Gün 'pubblicata' (ilan) günüdür; müzakere/imza günü değildir." },
 
-{ kimlik:"m-038683","toprak":true,  t:"1517-01-17", devlet:"venedik", b:"Venedik birlikleri Verona'ya girdi — Cambrai savaşlarının toprak kaybı kapandı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Verona",
-  etiket:["askeri","konu-askeri","konu-siyasi"],
-  d:"Noyon ve Brüksel anlaşmaları sonrasında Venedik birlikleri 17 Ocak 1517'de Verona'ya girdi; Cambrai savaşlarında Habsburg ve Fransız işgaline uğrayan Terraferma'nın büyük bölümü geri alınmış oldu.",
-  kaynak:"AÇILDI/OKUNDU: Treccani, Storia di Venezia, «Venezia e la politica italiana: 1454-1530» (treccani.it/enciclopedia/venezia-e-la-politica-italiana-1454-1530_(Storia-di-Venezia)/) — «Il 17 gennaio 1517 le truppe veneziane entravano in Verona»",
-  ic_not:"Jülyen (kaynak günü). Tek akademik kaynak. 'Terraferma'nın büyük bölümü' çıkarımı metnin bağlamına aittir; madde yalnız Verona girişini tarihler (Brescia 1516 atlasta m-010623'te ayrı)." },
 
 { kimlik:"m-038711","toprak":false,  t:"1537-05-17", devlet:"osmanli", devletler:["osmanli","venedik"], b:"Osmanlı donanması Korfu seferi için denize açıldı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"İstanbul",
   etiket:["askeri","konu-askeri"],

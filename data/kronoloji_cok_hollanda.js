@@ -294,14 +294,14 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"14 Mayıs 1940'ta Alman bombardıman uçakları Rotterdam şehir merkezini yıktı (tahmini 650-900 ölü; yaklaşık 80.000 kişi evsiz kaldı); diğer şehirlerin de bombalanması tehdidiyle Hollanda yüksek komutanlığı ertesi gün teslim oldu.",
   kaynak:"Britannica «Netherlands — World War II»; Wikipedia «Rotterdam Blitz» · ikincil kaynak · Canon van Nederland, «Nazi-Duitsland valt Nederland binnen» (canonvannederland.nl/nl/kalender/05/1940-05-10)", ic_not:"ÇELİŞKİ (aynı Canon sayfası): görsel altyazı teslimi 14 Mayıs, gövde metni 15 Mayıs verir; atlasta teslim 1940-05-15. Bu madde yalnız bombardıman günüdür (14 Mayıs, iki metinde de aynı). Teslim günü için ikinci akademik kaynak okunmadı." },
 
-{ kimlik:"m-018100","toprak":true,  t:"1940-05-15", b:"Hollanda ordusu teslim oldu — Alman işgali başladı", tur:"isgal",
+{ kimlik:"m-018100","odak_yer":["Amsterdam","Rotterdam"],"toprak":true,  t:"1940-05-15", b:"Hollanda ordusu teslim oldu — Alman işgali başladı", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
   devlet:"hollanda", devletler:["hollanda","almanya"], yer_id:"",
   gun:"15 Mayıs 1940",
   d:"15 Mayıs 1940'ta General Winkelman Hollanda kara kuvvetlerinin teslimini bildirdi (Zeeland'daki birlikler 17 Mayıs'a dek direndi); Kraliçe Wilhelmina 13 Mayıs'ta Londra'ya gitmişti. 10 Mayıs'ta başlayan Alman saldırısının Hollanda ayağı beş günde bitti.",
   kaynak:"Britannica «Netherlands — World War II»; Wikipedia «Battle of the Netherlands» · ikincil kaynak" },
 
-{ kimlik:"m-018105","toprak":true,  t:"1940-05-28", b:"Belçika ordusu teslim oldu", tur:"isgal",
+{ kimlik:"m-018105","odak_yer":["Brüksel","Brüj (Brugge)"],"toprak":true,  t:"1940-05-28", b:"Belçika ordusu teslim oldu", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
   devlet:"belcika", devletler:["belcika","almanya"], yer_id:"",
   gun:"28 Mayıs 1940",

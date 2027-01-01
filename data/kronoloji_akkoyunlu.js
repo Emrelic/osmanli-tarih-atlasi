@@ -119,10 +119,10 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"Şebinkarahisar hâkimi Pîr Hüseyin Bey, Erzincan ve Bayburt'u ele geçirdi. Akkoyunlu, bu fetihlerle Diyarbekir bölgesindeki çekirdeğinden kuzeye, Karadeniz'e açılan yollara doğru genişledi.",
   kaynak:"akkoyunlular" },
 
-{ kimlik:"m-008737","toprak":true,  t:"1378-01-01", b:"Pîr Hüseyin Bey öldü, Erzincan ve Bayburt Eretna'ya geçti", gun:"1378", ic_not_gun:"1378 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
+{ kimlik:"m-008737","ic_not_b":"01.01.2027: «Eretna'ya geçti» başlığı haritayla çelişiyordu (1378'den Mutahharten). Dayanak: TDV «akkoyunlular» ve «erzincan» alıntıları (Erzincan kaydında; TDV bu oturumda kapalı, yeniden açılmadı).","toprak":true,  t:"1378-01-01", b:"Pîr Hüseyin Bey öldü, Erzincan ve Bayburt Eretna emîri Mutahharten'e geçti", gun:"1378", ic_not_gun:"1378 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["olum","toprak-kayip","konu-askeri","konu-kisiler"],
   yer_id:"Erzincan",
-  d:"Pîr Hüseyin Bey'in ölümüyle Erzincan ve Bayburt Eretna emîrlerinin eline geçti. On altı yılda kazanılan kuzey toprakları tek bir ölümle kaybedildi; erken Akkoyunlu'nun toprak tutamama sorunu bu vakada açıkça görünür.",
+  d:"Pîr Hüseyin Bey'in ölümüyle Erzincan ve Bayburt, Eretna emîrlerinden Mutahharten'in eline geçti. On altı yılda kazanılan kuzey toprakları tek bir ölümle kaybedildi.",
   kaynak:"akkoyunlular" },
 
 { kimlik:"m-008748","toprak":true,  t:"1379-01-01", b:"Ahmed Bey, Eretna kuvvetlerini Erzincan'da yendi", gun:"1379", ic_not_gun:"1379 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas",

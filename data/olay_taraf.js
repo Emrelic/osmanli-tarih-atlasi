@@ -2462,7 +2462,7 @@ window.OLAY_TARAF = {
  "1941-08-28|Tallinn Alman 18. Ordusu'nca alındı": ["almanya","sovyet-rusya","ostland"],
  "1941-10-03|Orel Alman Ordusu'nca alındı": ["almanya","sovyet-rusya"],
  "1941-10-06|Bryansk Alman Ordusu'nca alındı": ["almanya","sovyet-rusya"],
- "1941-11-03|Kursk Alman Ordusu'nca alındı": ["almanya","sovyet-rusya"],
+ "1941-11-04|Kursk Alman Ordusu'nca alındı": ["almanya","sovyet-rusya"],
  "1943-02-08|Kursk Kızıl Ordu'ca kurtarıldı": ["almanya","sovyet-rusya"],
  "1943-08-05|Orel Kızıl Ordu'ca geri alındı — Kursk'tan sonra ilk Sovyet selamı": ["almanya","sovyet-rusya"],
  "1943-09-17|Bryansk Kızıl Ordu'ca geri alındı": ["almanya","sovyet-rusya"],
