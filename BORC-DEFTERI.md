@@ -4454,3 +4454,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-255 (01.01.2027, HAVVA, harita gezisi): m-009666 (Moundville, 1450): terk günü Çoktav'a boyanıyor; Çoktav Konfederasyonu 1450'de var mıydı, devri gösteren kaynak yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-256 (01.01.2027, HAVVA, harita gezisi): m-024553 ve m-009670 (Spiro, 1450): terk edilen ülkenin Wiçita'ya ait olduğu kaynaksız. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-257 (01.01.2027, HAVVA, harita gezisi): m-026472 (1791 Anayasa Yasası karesi): 1763-1796 batı karakolları (Detroit, Michilimackinac) "ingiltere", Montreal "ingiliz-kuzey-amerika" kimliğinde; bilinçli mi, tutarsızlık mı belli değil. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-258 (01.01.2027, HAVVA, harita gezisi): m-025373 (Bîcâpûr): II. İbrâhim'in tahta çıkışı 1579 değil 1580 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-259 (01.01.2027, HAVVA, harita gezisi): m-944102 (Bangalor): Bîcâpûr'un alışı 1644 değil 1638 olabilir; kayıttaki tek dayanak Imperial Gazetteer 1908. Başka kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-260 (01.01.2027, HAVVA, harita gezisi): Bîcâpûr (data/devletler.js:7402) ve Golkonda (m-012351), 1636 Bâbürlü tâbiliği: künyede tâbilik yazılı değil, haritada gösterilip gösterilmeyeceği belirsiz; Golkonda'nın kaynağı (Richards 1993) açılmamış. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-261 (01.01.2027, HAVVA, harita gezisi): Hampi'nin batısı (Bîcâpûr kareleri 011-017): kısmi boyasız alan var, yerleşim noktası eksik mi ölçülmedi.
