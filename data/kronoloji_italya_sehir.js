@@ -1306,13 +1306,6 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Bir boyacının kızı olan Caterina Benincasa, Avignon'a giderek Papa XI. Gregory'yi Roma'ya dönmeye ikna eden çevrenin başında yer aldı. Okuma yazması sınırlı bir kadının Avrupa siyasetinin en üst düzeyinde etkili olması çağı için olağanüstüdür. Mektupları İtalyan nesrinin klasikleri arasındadır; 1461'de aziz, 1970'te kilise doktoru ilan edildi.",
   kaynak:"Dizionario Biografico degli Italiani «CATERINA da Siena, santa», https://www.treccani.it/enciclopedia/caterina-da-siena-santa_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1377 (papa 17 Ocak 1377'de Roma'ya girdi) · 30.12.2026 gün teyidi: Enc. dei Papi «Gregorio XI», https://www.treccani.it/enciclopedia/gregorio-xi_(Enciclopedia-dei-Papi)/ : papanın Roma'ya girişi 17 Ocak 1377 [atlas günü 1377-01-02 → 1377-01-17]" },
 
-{ kimlik:"m-009051","toprak":true,  taraflar:["siena"], t:"1399-09-06", ic_not_t:"Treccani DBI 'Gian Galeazzo Visconti': 'il 6 settembre seguente fu la volta di Siena, datasi al duca di Milano' — eski gün 11 Eylül desteksiz. (KASA SALI kuyruğu L2-13; KASA PAZAR 4 Kasım 2026)",
-  b:"Şehrin Milano dükü Gian Galeazzo Visconti'ye teslim olması",
-  tur:"idari", onem:4, dunya:2, kapsam:"dis",
-  etiket:["siyaset","isgal","konu-askeri","konu-siyasi","konu-idari"],
-  yer_id:"Siena",
-  d:"Floransa baskısından bunalan Siena, kendi kendini yönetmekten vazgeçip Milano dükünün himayesine girdi. Visconti 1402'de ölünce Siena onun haleflerine bağlı kaldı; 1404'te yeni bir hükümet kurup kendi yönetimine döndü. Küçük cumhuriyetlerin büyük bir efendi seçerek hayatta kalma taktiği Cenova'da olduğu gibi burada da denendi.",
-  kaynak:"Dizionario Biografico degli Italiani «GIAN GALEAZZO Visconti», https://www.treccani.it/enciclopedia/gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/. 6 Eylül 1399 · Treccani Enciclopedia Italiana «Siena»", ic_not_d:"LAB2-3112 düzeltme: önceki «Visconti'nin 1402'de ölmesiyle şehir bağımsızlığını geri aldı»; dayanak: Treccani EI «Siena»: Visconti öldükten sonra Siena halefleri altında 1404'e dek kaldı, 1404'te yeni Balìa hükümeti kuruldu. İki Treccani metni aynı yayınevinden: tek kaynak.", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: Dizionario Biografico degli Italiani «GIAN GALEAZZO Visconti», https://www.treccani.it/enciclopedia/gian-galeazzo-visconti-duca-di-milano_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 6 Eylül 1399 · Treccani Enciclopedia Italiana «Siena»" },
 
 { kimlik:"m-009342","toprak":false,  taraflar:["siena"], t:"1419-10-20",
   b:"Jacopo della Quercia'nın Fonte Gaia'sı — Campo'nun anıtsal çeşmesi",

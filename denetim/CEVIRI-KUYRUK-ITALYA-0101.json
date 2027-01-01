@@ -63,13 +63,6 @@
   "alan": "b"
  },
  {
-  "kimlik": "m-026326",
-  "dosya": "data/devletler.js",
-  "t": "1764-08-06",
-  "b": "İkinci Compiègne Antlaşması: Fransa, Korsika'nın başlıca kalelerinde Cenova adına garnizon tutma hakkını aldı.",
-  "alan": "b"
- },
- {
   "kimlik": "m-025206",
   "dosya": "data/devletler.js",
   "t": "1548-08-01",
@@ -910,20 +903,6 @@
   "alan": "d"
  },
  {
-  "kimlik": "m-985132",
-  "dosya": "data/kronoloji_sinir_italya_1115b.js",
-  "t": "1339-01-24",
-  "b": "Treviso Venedik’e geçti",
-  "alan": "b"
- },
- {
-  "kimlik": "m-985132",
-  "dosya": "data/kronoloji_sinir_italya_1115b.js",
-  "t": "1339-01-24",
-  "b": "Della Scala ailesi 24 Ocak 1339 Venedik Barışı’yla Treviso’yu Venedik’e bırakmak zorunda kaldı. Şehir beş yıl sonra törenle bağlılık bildirdi; özgür komün hayatı böylece sona erdi.",
-  "alan": "d"
- },
- {
   "kimlik": "m-985133",
   "dosya": "data/kronoloji_sinir_italya_1115b.js",
   "t": "1381-01-01",
@@ -1124,20 +1103,6 @@
   "dosya": "data/kronoloji_sinir_italya_1115b.js",
   "t": "1077-01-01",
   "b": "1077’de Friuli’de Aquileia patriğinin yönettiği bir devlet kuruldu. Aquileia, Cividale ve Udine çevresindeki bu kilise devleti 1420’de Venedik’in fethine kadar sürdü.",
-  "alan": "d"
- },
- {
-  "kimlik": "m-985152",
-  "dosya": "data/kronoloji_sinir_italya_1115b.js",
-  "t": "1399-09-06",
-  "b": "Siena yönetimini Gian Galeazzo Visconti’ye verdi",
-  "alan": "b"
- },
- {
-  "kimlik": "m-985152",
-  "dosya": "data/kronoloji_sinir_italya_1115b.js",
-  "t": "1399-09-06",
-  "b": "Siena 1399’da, korunmak için yanaştığı Milano dükü Gian Galeazzo Visconti’ye senyörlüğünü verdi. Siena’ya bağlı Montalcino da onun yönetimine girdi; bu durum 1404’e kadar sürdü.",
   "alan": "d"
  },
  {
@@ -1354,7 +1319,7 @@
   "kimlik": "m-985182",
   "dosya": "data/kronoloji_sinir_italya_1115b.js",
   "t": "1309-08-28",
-  "b": "Bir yıl önce Fresco d’Este’den Ferrara’yı devralan Venedik, 28 Ağustos 1309’da ağır bir yenilgiye uğradı ve girişimden vazgeçti. Şehir papalığın vekillerine kaldı.",
+  "b": "Bir yıl önce Fresco d’Este’den Ferrara’yı devralan Venedik, 28 Ağustos 1309’da ağır bir yenilgiye uğradı ve girişimden vazgeçti. Ferrara 1317’ye kadar papalığın vekillerince yönetildi.",
   "alan": "d"
  },
  {
@@ -1498,17 +1463,45 @@
   "alan": "d"
  },
  {
-  "kimlik": "m-985193",
+  "kimlik": "m-026326",
   "dosya": "data/kronoloji_sinir_italya_1115b.js",
   "t": "1764-08-06",
   "b": "İkinci Compiègne Antlaşması: Fransız askeri Bastia’ya yerleşti",
   "alan": "b"
  },
  {
-  "kimlik": "m-985193",
+  "kimlik": "m-026326",
   "dosya": "data/kronoloji_sinir_italya_1115b.js",
   "t": "1764-08-06",
   "b": "Korsika ayaklanmasını bastıramayan Cenova, 6 Ağustos 1764’te adanın önemli kalelerini kendi adına koruması için Fransa’yla anlaştı. General Marbeuf aynı yıl Bastia’yı işgal etti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008290",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1339-01-24",
+  "b": "Floransa ile ittifak kuran Venedik, Mastino della Scala’ya karşı savaşı kazandı; 24 Ocak 1339 Venedik Barışı’yla Treviso’yu aldı. Şehir beş yıl sonra törenle bağlılık bildirdi. 1381’e kadar süren bu yönetim, cumhuriyetin anakaradaki ilk mütevazı toprak deneyimiydi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009051",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1399-09-06",
+  "b": "Floransa baskısından bunalan Siena, kendi kendini yönetmekten vazgeçip Milano dükünün himayesine girdi. Visconti 1402'de ölünce Siena onun haleflerine bağlı kaldı; 1404'te yeni bir hükümet kurup kendi yönetimine döndü. Küçük cumhuriyetlerin büyük bir efendi seçerek hayatta kalma taktiği Cenova'da olduğu gibi burada da denendi. Siena’ya bağlı Montalcino da bu beş yılı Milano yönetiminde geçirdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985194",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1317-08-15",
+  "b": "Ferrara halkı papalık vekilini kovdu, Este ailesi geri döndü",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985194",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1317-08-15",
+  "b": "15 Ağustos 1317’de ayaklanan Ferrara halkı papalık adına şehri yöneten Roberto d’Angiò’nun idaresine son verdi ve Este kardeşlerini senyör ilan etti. Papalık bu durumu 1332’de resmen kabul etti.",
   "alan": "d"
  },
  {

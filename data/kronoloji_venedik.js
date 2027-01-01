@@ -105,10 +105,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"14-15 Haziran 1310'da patrisyenler Baiamonte Tiepolo ve Marco Querini rejimi devirmeye kalkıştı ve başarısız oldu. Sonucunda Onlar Konseyi kuruldu, 15 Haziran Aziz Vitus günü olarak devlet bayramı ilan edildi. Konsey cumhuriyetin en korkulan ve en uzun ömürlü kurumu olacaktı.",
   kaynak:"Treccani, 'Le istituzioni della repubblica' / 'Politica e giustizia': \"congiura del 14-15 giugno 1310\"; Onlar Konseyi'nin kuruluşu ve 15 Haziran'ın devlet bayramı ilanı" },
 
-{ kimlik:"m-008290","toprak":true,  t:"1339-01-24", b:"Treviso'nun alınması — ilk Terraferma tecrübesi", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis", yer_id:"",
-  etiket:["toprak-kazanc","konu-askeri"],
-  d:"Mastino della Scala'ya karşı Floransa ile ittifak hâlinde yürütülen savaş, Treviso'nun işgaliyle sonuçlandı ve şehir Venedik'in doğal art bölgesi sayıldı. 1339-1381 arasındaki Treviso hâkimiyeti, cumhuriyetin ilk mütevazı toprak devleti tecrübesidir.",
-  kaynak:"Treccani, 'La conquista della terraferma': 1336-1339 savaşı Treviso'nun işgaliyle sonuçlandı, şehir Venedik'in doğal \"contado\"su sayıldı; \"La dominazione veneziana di Treviso tra il 1339 e il 1381 rappresenta la prima modesta esperienza di dominio territoriale\" · Dikkat: GÜN DOĞRULANMADI", yer_kon:[45.6669,12.2431] },
 
 { kimlik:"m-008423","toprak":false,  t:"1348-01-01", b:"Kara Ölüm", tur:"kriz", onem:4, dunya:3, kapsam:"ic", yer_id:"Venedik",
   etiket:["kriz","ekonomi","konu-siyasi","konu-ekonomi","afet","afet-salgin"],
