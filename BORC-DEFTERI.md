@@ -6303,3 +6303,14 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-OKYANUSYA-0101-10 (denenmedi): m-031347 (Haruo Remeliik, kaynağı «Web araması» idi) ve rarotonga künyesinin yaklaşık 1250 yerleşimi ile beş ariki yapısı (kaynağı Vikipedi ve CIA Factbook idi) için akademik kaynak.
 - [ ] B-OKYANUSYA-0101-11 (denenmedi): Aotea'yı (Great Barrier) Kuzey Adası zincirine bağlayan kaynak ve merkez iwi · 27 Ocak 1916 kararnamesinin Western Pacific High Commission Gazette'te ilan edildiği, yani yürürlüğe girdiği gün (m-995332) · Hagåtña'nın 16 Haziran 1668 günü (Journal of Pacific Archaeology 2020) · Waitangi için OUP sözlük maddesi (m-015309).
 - [ ] B-OKYANUSYA-0101-12 (denenmedi): dünya çapında kaynağı atlas kaydı, «Web araması» ya da yalnız Britannica olan kayıtlar: `denetim/KAYNAK-ZAYIF-0101.tsv` (betik taraması, elle doğrulanmadı; düzeltme yapılmadı).
+
+## KASA-SON-0101 (1 Ocak 2027, dal duzelt-kasa-son-0101)
+
+- [ ] B-KASASON-0101-1 (bulunamadı): Pingtan'ın (Haitan) 1949'da alındığı gün. Genel bilgi 16 Eylül 1949 der; thenewslens.com 403 verdi, başka akademik metin çıkmadı. Nokta 1949-10-01'den beyanlı başlıyor.
+- [ ] B-KASASON-0101-2 (denenmedi): Japon işgal günü okunmayan Mançurya noktaları: Tonghua, Linjiang, Hetu Ala, Jolbon, Sanxing, Mergen, Aigun, Hailar, Büyük Hingan, Ningguta, Chifeng, Cehol. Bunlara tarama yazılmadı.
+- [ ] B-KASASON-0101-3 (denenmedi): Changchun'a Hsinking adının verildiği gün; etiket şimdilik Mançukuo'nun ömrünü (1932-03-09 - 1945-08-17) izliyor.
+- [ ] B-KASASON-0101-4 (denenmedi): Ungern'in Urga'yı Şubat 1921'de alışı; atlas Urga'yı 1921-07-11'e dek Çin'de tutar (IBS 173 yıl ortasını verir). Kobdo 26 Mart 1921'de ayrıldı.
+- [ ] B-KASASON-0101-5 (açılamadı): Commonwealth of Australia Constitution Act 1900, md. 6 («including the northern territory of South Australia»): aph.gov.au 403, ausconstitution.peo.gov.au 503. Kuzey Bölgesi'nin 1901 geçişi tez ve m-016611 ile yazıldı.
+- [ ] B-KASASON-0101-6 (denenmedi): Okyanusya künyelerinde detayı olmayan maddeler (GEZI-OKYANUSYA-KASA-0101 satır 64); Larrakia ve Tiwi künyeleri (MOTOR-LISTE-KASA-SON-0101).
+- [ ] B-KASASON-0101-7 (koşu bekliyor): HAM kareler ve ada kıyılarındaki boyasız parçalar (GEZI-DOGU-ASYA-KASA satır 115, 124, 129; GEZI-OKYANUSYA-KASA satır 69, 70).
+- [ ] B-KASASON-0101-8 (denenmedi): Dinghai'nin 1949 öncesi ayrı tarihi (Güney Ming 1651'e dek, İngiliz işgali 1840-1846, Japon işgali 1939-1945); ada o dönemde Ningbo ile birlikte gösteriliyor.

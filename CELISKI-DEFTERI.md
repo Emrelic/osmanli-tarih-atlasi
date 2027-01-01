@@ -3648,3 +3648,6 @@ Başlangıç: 14 Kasım 1899 (The Statesman's Year-Book özeti; Alman-İngiliz a
 
 ## Ç-OKYANUSYA-0101-5 (m-995343 Finschhafen, 1 Ocak 2027)
 Geri alınış: 2 Ekim 1943 (Miller, Cartwheel) · 3 Ekim 1943 (USMC tarihi); ikisi okundu. KARAR: 2 Ekim; kasabayı alan kara harekâtının kendi tarihi.
+
+## Ç-KASASON-0101-1 (Moğolistan'ın bağımsızlık günü, 1 Ocak 2027)
+Bağımsızlık ilanı 1 Aralık 1911 (LoC Country Studies; EMSCAT 2687) · Bogd Han'ın tahta çıkışı 28 Aralık 1911 (LoC) · atlas 29 Aralık 1911 (m-348001; okunan akademik dayanağı yok). KARAR: gün değişmedi; 29 Aralık'ı destekleyen ikinci kaynak aranmadı. AÇIK.

@@ -1,0 +1,113 @@
+{
+ "not": "KASA-SON-0101: metni değişen, yeni ve silinen maddeler; ayrıca kuzey-bolgesi-sa adı ve özeti, mogolistan tabi yazısı, 4 yeni nokta adı ve yer_ad_donem etiketleri. Çeviri yapılmadı.",
+ "maddeler": [
+  {
+   "kimlik": "m-030100",
+   "dosya": "data/devletler.js",
+   "t": "1949-12-07",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-031394",
+   "dosya": "data/devletler.js",
+   "t": "1987-07-15",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-031863",
+   "dosya": "data/devletler.js",
+   "t": "1996-03-23",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-032025",
+   "dosya": "data/devletler.js",
+   "t": "2000-03-18",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-029386",
+   "dosya": "data/devletler.js",
+   "t": "1924-05-20",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-348001",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-12-29",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-348002",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1919-11-22",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-029451",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1931-09-18",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-995601",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1931-11-19",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-995602",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1932-02-05",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-995603",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1932-04-03",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-995604",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1921-03-26",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-995605",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-05-17",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-016611",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1901-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028795",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1911-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028811",
+   "dosya": "data/devletler.js",
+   "t": "1911-12-29",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-029155",
+   "dosya": "data/devletler.js",
+   "t": "1919-11-22",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-029284",
+   "dosya": "data/devletler.js",
+   "t": "1921-07-11",
+   "islem": "silindi"
+  }
+ ]
+}
