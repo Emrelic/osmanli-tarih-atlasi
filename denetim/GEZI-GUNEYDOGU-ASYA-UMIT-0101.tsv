@@ -91,3 +91,9 @@ G-12	laos-kralliklari	1831-01-01#1	tabanda-duzelmis	Vietnam'ın Xieng Khouang'ı
 G-12	vientiane-krallik	1828-01-01#1	tabanda-duzelmis	Madde Vientiane Krallığı'nın sonunu anlatıyor, haritada Vientiane Laos Krallıkları; data: 1828-01-01'den siyam-chakri.
 G-12	konbaung	1765-01-01#1	tabanda-duzelmis	Mergui'nin alındığı maddede Mergui Ayutthaya boyalı; data: 1765-01-01'den konbaung.
 G-12	konbaung	1885-11-29#1	kuşku	Mandalay'ın düştüğü gün işgal taraması içinde Shwebo-Halin yanında taranmamış küçük bir Konbaung adacığı kalıyor.
+G-13	yogyakarta	1812-08-01#1	tabanda-duzelmis	Yayında Yogyakarta ve Surakarta toprakları Britanya boyalı, sultanlık haritada yok (1814 ve mangkunegaran 1812-06-19 karelerinde de); data: 1811-1816 yogyakarta / surakarta.
+G-13	yogyakarta	1755-02-13#1	kuşku	Sultanın ilanı gününde haritada Yogyakarta yok; data 1755-10-07'den.
+G-13	mangkunegaran	1757-03-17#2	kuşku	Mangkunegaran beyliği hiçbir karede ayrı gösterilmiyor (1808, 1812 de); tabanda da mangkunegaran dönemi yok (Surakarta içinde).
+G-13	tonburi	1767-12-28#1	tabanda-duzelmis	Taksin'in krallığını ilan ettiği gün bütün Siyam (Phitsanulok dahil) Tonburi boyalı; data: Phitsanulok 1770-08-19'a dek __BOSLUK__.
+G-13	tonburi	1782-04-06#1	tabanda-duzelmis	Taksin'in devrildiği gün Nakhon Pathom çevresi Tonburi adacığı olarak kalıyor; data: 1782-04-06'dan siyam-chakri.
+G-13	tay-son	1778-01-01#1	kuşku	Tây Sơn'un güneyi elinde tuttuğu maddede Quy Nhơn ile Saygon arasında (Nha Trang kuzeyi) Lê Hanedanı boyalı; 1777 bulgusuyla aynı şerit.
