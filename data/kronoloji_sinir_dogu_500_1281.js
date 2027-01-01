@@ -2407,7 +2407,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30",
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 27 Wonjong 12 + Yuanshi 208 (至元八年五月 Jindo alındı)."
  },
- { "kimlik":"m-001632", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Jambi: Kan-t'o-li'nin son tarihli tanığından sonra sahip kaynaklarda kaybolur (519)»; atlasın boşluğu okur metnine tarihî iddia olarak yazılmaz",
+ { "kimlik":"m-001632", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metindeki «519-644 arası Jambi'ye dair kaynak yoktur» çıkarıldı; atlasın boşluğu iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Jambi: Kan-t'o-li'nin son tarihli tanığından sonra sahip kaynaklarda kaybolur (519)»; atlasın boşluğu okur metnine tarihî iddia olarak yazılmaz",
   "t": "0519-01-01",
   "devlet": "__BOSLUK__",
   "taraflar": [
@@ -2425,7 +2425,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Kan-t'o-li'nin Jambi merkezli olduğu varsayımı (Coedès 'may have') ve son tarihli tanık 519 (Vijayavarman'ın elçiliği); 519-644 arası Jambi'ye dair kaynak yoktur.",
+  "d": "Vijayavarman 519 yılında Çin'e elçi gönderdi; bu, Kan-t'o-li Krallığı'nın bilinen son tarihli kaydıdır. Krallığın merkezinin Jambi olduğu bir varsayımdır (Coedès).",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IV-3: «His son, Vijayavarman, sent an embassy to China in 519.»",
   "gun": "519 (yıl)",
   "kesinlik": "yil",
