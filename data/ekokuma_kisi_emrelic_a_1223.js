@@ -1741,7 +1741,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "kimdir-honorius",
   "baslik": "Honorius kimdir?",
   "olay": [
-   "0410-01-01|Britannia: Roma idaresi sona erdi (Honorius'un 410 kararı), şehirler için sonrası haritada boş"
+   "0410-01-01|Britannia: Roma idaresi sona erdi (Honorius'un 410 kararı)"
   ],
   "kisa": "Honorius, Batı Roma'nın ilk ayrı imparatoru olarak Stilicho'nun gölgesinde büyüyen ve Roma'nın 410 yağmasını gören hükümdardır.",
   "metin": "Theodosius'un küçük oğlu Honorius 9 Eylül 384'te Konstantinopolis'te doğdu; 393'te augustus oldu ve 395'te on bir yaşında Batı'nın başına geçti. Yönetim önce general Stilicho'daydı; imparator onun kızlarıyla art arda evlendi. Saray çevresiyle anlaşmazlık Stilicho'nun öldürülmesine yol açtı. Alarik ile görüşmeler sonuçsuz kalınca Gotlar 24 Ağustos 410'da Roma'yı aldı ve yağmaladı. Sonraki yıllarda komutan Constantius öne çıktı; 421'de ortak augustus yapıldı, birkaç ay sonra öldü. Honorius 15 Ağustos 423'te Ravenna'da öldü.",
@@ -1755,7 +1755,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "hatirlandi-honorius",
   "baslik": "Honorius nasıl hatırlandı?",
   "olay": [
-   "0410-01-01|Britannia: Roma idaresi sona erdi (Honorius'un 410 kararı), şehirler için sonrası haritada boş"
+   "0410-01-01|Britannia: Roma idaresi sona erdi (Honorius'un 410 kararı)"
   ],
   "kisa": "Zayıf ve kararsız bir imparator sayılır; yine de iyi niyetli olduğu ve fena olmayan yasalar çıkardığı belirtilir.",
   "metin": "Treccani maddesi Honorius'u iyi niyetlerle dolu olmasına rağmen zayıf ve kararsız bir imparator diye değerlendirir. Ona göre Honorius fena olmayan yasalar çıkardı; bunlar İtalya'nın ekonomik toparlanmasını ve Alarik yağmasından sonra Roma'nın yeniden canlanmasını kolaylaştırdı. Çok daha zor zamanlarda babasının çok gerisinde kalan bir hükümdar oldu, yine de onun siyasetini sürdürdü. Aynı maddeye göre saltanatının ilk döneminde sahneye bütünüyle general Stilicho'nun kişiliği egemendi; 410'da Roma'nın düşmesi ise bütün uygar dünyada yıkım duygusu uyandırdı.",
