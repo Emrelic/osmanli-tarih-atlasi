@@ -4451,3 +4451,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-252 (01.01.2027, HAVVA, harita gezisi): İngiliz Hindistanı 1805-01-01: Kolam 1795'ten beri doğrudan İngiliz görünüyor, Travankur toprağı olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-253 (01.01.2027, HAVVA, harita gezisi): İngiliz Hindistanı 1843-03-24: Sind'in sahipliği fethin tamamlandığı günden 36 gün önce, Miyânî savaşı gününde değişiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-254 (01.01.2027, HAVVA, harita gezisi): Sûr hanedanı 1538-04-06: metinde Bâbürlü çöküşü 1576 ilhakından önce anılıyor, sıra karışmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-255 (01.01.2027, HAVVA, harita gezisi): m-009666 (Moundville, 1450): terk günü Çoktav'a boyanıyor; Çoktav Konfederasyonu 1450'de var mıydı, devri gösteren kaynak yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-256 (01.01.2027, HAVVA, harita gezisi): m-024553 ve m-009670 (Spiro, 1450): terk edilen ülkenin Wiçita'ya ait olduğu kaynaksız. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-257 (01.01.2027, HAVVA, harita gezisi): m-026472 (1791 Anayasa Yasası karesi): 1763-1796 batı karakolları (Detroit, Michilimackinac) "ingiltere", Montreal "ingiliz-kuzey-amerika" kimliğinde; bilinçli mi, tutarsızlık mı belli değil. Dış kaynak denenmedi.
