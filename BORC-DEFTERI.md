@@ -4448,3 +4448,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-249 (01.01.2027, HAVVA, harita gezisi): m-027173 (Klamath, 1825): 42. enlemde boyasız ince şerit var, sınır kıymığı olabilir. Ölçülmedi.
 - [ ] B-GEZI-HAVVA-3112-250 (01.01.2027, HAVVA, harita gezisi): m-027503 (Sahaptin, 1847): güneydeki boyasız Oregon şeridi nokta eksiği ya da dolgu açığı olabilir. Ölçülmedi.
 - [ ] B-GEZI-HAVVA-3112-251 (01.01.2027, HAVVA, harita gezisi): m-023516 (Occaneechi): 1676 öncesi yurt Roanoke Irmağı adaları iken nokta Hillsborough'da olabilir; 1676'da İngiltere'ye geçiş erken olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-252 (01.01.2027, HAVVA, harita gezisi): İngiliz Hindistanı 1805-01-01: Kolam 1795'ten beri doğrudan İngiliz görünüyor, Travankur toprağı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-253 (01.01.2027, HAVVA, harita gezisi): İngiliz Hindistanı 1843-03-24: Sind'in sahipliği fethin tamamlandığı günden 36 gün önce, Miyânî savaşı gününde değişiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-254 (01.01.2027, HAVVA, harita gezisi): Sûr hanedanı 1538-04-06: metinde Bâbürlü çöküşü 1576 ilhakından önce anılıyor, sıra karışmış olabilir. Dış kaynak denenmedi.
