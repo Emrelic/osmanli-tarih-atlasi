@@ -2011,7 +2011,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-nasruddevle",
   "baslik": "Nasrüddevle (Mervânî) kimdir?",
   "olay": [
-   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğe kattı",
+   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğine kattı",
    "1061-01-01|Nasrüddevle öldü, yerine oğlu Nizâmeddin Nasr geçti"
   ],
   "kisa": "Meyyâfârikîn merkezli Mervânî emirliğinin uzun süre hüküm süren emîri (1011-1061).",
@@ -2026,7 +2026,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-nasruddevle",
   "baslik": "Nasrüddevle nasıl hatırlandı?",
   "olay": [
-   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğe kattı",
+   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğine kattı",
    "1061-01-01|Nasrüddevle öldü, yerine oğlu Nizâmeddin Nasr geçti"
   ],
   "kisa": "Hayırseverliği, imar işleri ve şehrin refahıyla anılır.",

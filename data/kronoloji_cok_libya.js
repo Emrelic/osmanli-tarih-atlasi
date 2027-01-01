@@ -74,12 +74,6 @@ window.KRONOLOJI_COK_LIBYA = [
   kaynak:"TDV `turgut-reis`: \"24 Zilkade 972’de (23 Haziran 1565) Malta’daki Santarma (Saint Elmo) Kalesi’nin fethedildiği gün bu yara sebebiyle öldü\"",
   gun:"23 Haziran 1565" },
 
-{ kimlik:"m-011637","toprak":true,  t:"1578-01-01", b:"Bingazi kesin olarak Osmanlı yönetimine katıldı — Trablusgarp'ın sancağı oldu", tur:"idari", onem:3, dunya:1, kapsam:"ic",
-  etiket:["idari","konu-idari"], yer_id:"Bingazi", taraflar:["trablusgarp-ocagi"],
-  d:"1551 Trablusgarp seferiyle Berka bölgesi Osmanlı hâkimiyetine girmişti; Bingazi şehri ise 1578'de kesin olarak Osmanlı yönetimine katıldı. Bundan sonra Bingazi, Trablusgarp eyaletinin bir sancağı olarak önce dayıların, sonra Karamanlı ailesinin idaresinde kaldı.",
-  kaynak:"TDV `bingazi`: \"1551 Trablusgarp seferi sırasında Berka bölgesinin Osmanlı hâkimiyetine girmesinden sonra Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578)\"",
-  gun:"1578 (TDV gün vermez)",
-  ic_not_d:"Harita Bingazi'yi 1551-08-15'ten beri OSMANLI gösteriyor; TDV 'kesin olarak' ifadesini 1578 için kullanıyor. Harita değişikliği ÖNERİLMİYOR (1551 seferi Berka'yı almıştı), yalnız CAKISMA'ya yazıldı." },
 
 { kimlik:"m-011993","toprak":true,  t:"1603-01-01", b:"Trablusgarp'ta dayılar dönemi başladı — yeniçeri reisleri yönetime hâkim oldu", tur:"siyaset", onem:5, dunya:2, kapsam:"ic",
   etiket:["siyasi","konu-siyasi","konu-idari"], yer_id:"Trablus", taraflar:["trablusgarp-ocagi"],

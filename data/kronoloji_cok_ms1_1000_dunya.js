@@ -33,11 +33,6 @@ window.KRONOLOJI_COK_MS1_1000_DUNYA = [
   kaynak:"TDV: hazarlar — '705’te Bizans tahtına ikinci defa çıkmayı başaran' II. Iustinianos (695'te sürgünde Hazar hakanına sığınmıştı)",
   gun:"705 — TDV yıl verir; gün yok" },
 
-{ kimlik:"m-002468","toprak":true,  t:"0714-01-01", yer_id:"Derbend", b:"Mesleme b. Abdülmelik Derbend geçidini aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Derbend (Bâbülebvâb)", taraflar:["emevi","hazar-kaganligi"],
-  d:"Halife I. Velîd dönemi Kafkasya seferlerinde Emevî komutanı Mesleme b. Abdülmelik 708'de bazı şehirleri, 714'te ise Derbend geçidini ele geçirdi; geçit Hazar-Arap sınırının anahtarıydı.",
-  kaynak:"TDV: hazarlar — 'Mesleme b. Abdülmelik ... 714'te Derbend geçidini'",
-  gun:"714 — TDV yıl verir; gün yok" },
 
 { kimlik:"m-002532","toprak":false,  odak_yer:["Derbend"], t:"0732-01-01", b:"Mervân b. Muhammed Derbend'i geçip Belencer'de 40.000 kişilik Hazar kuvvetini yendi; barış yapıldı", tur:"savas", onem:3, dunya:1, kapsam:"ic",
   etiket:["savas","antlasma","konu-askeri"], yer:"Belencer (Kuzey Kafkasya)", taraflar:["emevi","hazar-kaganligi"],

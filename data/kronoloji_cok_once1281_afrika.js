@@ -105,13 +105,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: muvahhidler — 'Ebû Ya‘kūb Yûsuf b. Abdülmü’min (1163-1184)'; TDV: hafsiler — Abdülmü'min dönemi '(1130-1163)'",
   gun:"1163 — TDV yalnız saltanat aralığı verir; gün yok" },
 
-{ kimlik:"m-006091","toprak":true,  t:"1184-04-14", b:"Benî Gāniye Mağrib'e geçip Bicâye, Cezayir, Milyâne ve Tunus'u istilâ etti", tur:"toprak-kayip", onem:3, dunya:1, kapsam:"ic",
-  etiket:["toprak-kayip","konu-askeri"], yer:"Bicâye · Cezayir · Tunus", taraflar:["muvahhidler"],
-  yer_id:"Bicâye", odak_yer:["Bicâye","Cezayir","Tunus"],
-  d:"Murâbıtlar'ın devamı olarak Balear adalarını elinde tutan Benî Gāniye, Ebû Ya'kūb Yûsuf'un Portekiz seferinde aldığı yarayla ölmesinden cesaret aldı. Abbâsîler'e bağlandıktan sonra Mağrib'e geçerek Bicâye, Cezayir, Milyâne ve Tunus'u ele geçirdi; İfrîkıye'deki mücadele yarım asır sürdü.",
-  kaynak:"TDV: muvahhidler — 'Benî Gāniye, Abbâsîler’e bağlandıktan sonra Mağrib’e geçerek Bicâye, Cezayir, Milyâne ve Tunus’u istilâ etti (580/1184)'",
-  gun:"580 (1184-85) — TDV '1184' verir",
-  ic_not_t:"Benî Gāniye künyesi YOK; merkezi Balear ⇒ ONCE1281-AVRUPA kapsamı. Açılırsa taraflara eklenmeli." },
 
 { kimlik:"m-006079","toprak":false,  t:"1184-01-01", b:"Ebû Yûsuf el-Mansûr Muvahhid tahtına çıktı", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Merakeş", taraflar:["muvahhidler"],
@@ -134,13 +127,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: muvahhidler — 'Muhammed Nâsır-Lidînillâh (1199-1213) babasından gücünün zirvesinde bir devlet teslim aldı'",
   gun:"1199 — TDV yalnız saltanat aralığı verir; gün yok" },
 
-{ kimlik:"m-006796","toprak":true,  t:"1228-06-29", b:"Ebû Zekeriyyâ Yahyâ el-Hafsî Muvahhidler adına Tunus'a girip İfrîkıye'nin tamamına hâkim oldu", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-siyasi"], yer:"Tunus", taraflar:["muvahhidler"],
-  yer_id:"Tunus",
-  d:"Kābis valisi Ebû Zekeriyyâ Tunus üzerine yürüyerek kardeşi Ebû Muhammed Abdullah'ı şehirden uzaklaştırdı ve İfrîkıye'nin tamamına hâkim oldu. Henüz Muvahhidler adına hareket ediyordu; bir buçuk yıl sonra bağlılığı koparıp Hafsî hânedanını kuracaktı.",
-  kaynak:"TDV: hafsiler (HAFSÎLER) — '24 Receb 625 (29 Haziran 1228) tarihinde şehre girip … İfrîkıye’nin tamamına hâkim oldu'",
-  gun:"24 Receb 625 / 29 Haziran 1228 — GÜN kaynaktan",
-  ic_not_t:"hafsi künyesi f:1229-01-01 ⇒ bu madde hafsi'ye BAĞLANMADI (pencere öncesi); bağımsızlık 1229 künye iskeletinde." },
 
 // ─── MAĞRİB: Merînîler — Muvahhid tasfiyesi ─────────────────────────
 

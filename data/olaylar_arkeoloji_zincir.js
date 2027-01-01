@@ -209,20 +209,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Veii"
   ]
  },
- { kimlik:"m-000630", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Memphis (Men-nefer / Mit Rahina) noktalarında sahiplik Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği)'dan sahipsiz aralık'ya geçer.» · «Kaynak geçiş bilgisi: Pelusium savasi 525; Kambises ayin sonunda Misir kralı ilan edildi; 1. Pers hakimiyeti ~402'de bitti; \"Egypt was governed from Memphis by a satrap\" [Bresciani, Iranica Egypt i; Dandamayev, Iranica Cambyses]» | DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönemi sona erdi; sonraki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «→ sahipsiz aralık» | DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) → belirsiz dönem»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-0403-01-01",
-  "k": "diger",
-  "b": "Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönemi sona erdi",
-  "gun": "MÖ 404",
-  "yer": "Memphis (Men-nefer / Mit Rahina)",
-  "d": "Mısır'daki birinci Pers hâkimiyeti yaklaşık MÖ 402'de sona erdi. Pers döneminde ülkeyi Memphis'te oturan bir satrap yönetiyordu.",
-  "kaynak": "Pelusium savasi 525; Kambises ayin sonunda Misir kralı ilan edildi; 1. Pers hakimiyeti ~402'de bitti; \"Egypt was governed from Memphis by a satrap\" [Bresciani, Iranica Egypt i; Dandamayev, Iranica Cambyses]",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Memphis"
-  ]
- },
+ { kimlik:"m-000630", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Memphis (Men-nefer / Mit Rahina) noktalarında sahiplik Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği)'dan sahipsiz aralık'ya geçer.» · «Kaynak geçiş bilgisi: Pelusium savasi 525; Kambises ayin sonunda Misir kralı ilan edildi; 1. Pers hakimiyeti ~402'de bitti; \"Egypt was governed from Memphis by a satrap\" [Bresciani, Iranica Egypt i; Dandamayev, Iranica Cambyses]» | DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönemi sona erdi; sonraki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", ic_not_b_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «→ sahipsiz aralık» | DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) → belirsiz dönem»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", toprak:true, onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"-0403-01-01", k:"diger", b:"Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönemi sona erdi", gun:"MÖ 404", yer:"Memphis (Men-nefer / Mit Rahina)", d:"Mısır'daki birinci Pers hâkimiyeti yaklaşık MÖ 402'de sona erdi. Pers döneminde ülkeyi Memphis'te oturan bir satrap yönetiyordu.", kaynak:"Pelusium savasi 525; Kambises ayin sonunda Misir kralı ilan edildi; 1. Pers hakimiyeti ~402'de bitti; \"Egypt was governed from Memphis by a satrap\" [Bresciani, Iranica Egypt i; Dandamayev, Iranica Cambyses] · Livius.org (J. Lendering), «Amyrtaeus» https://www.livius.org/articles/person/amyrtaeus/ — «an Egyptian insurrection that started in 404»", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Memphis"], taraflar:["osmanli", "ahamenis-misir", "misir-28-30-hanedan"], ic_not_ikiz:"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Misir Pers egemenliginden cikti; 27. Hanedan sona erdi (MO 404)» (m-019450, devletler.js, -0403-01-01) kaynak sayılmayan atıf: https://www.worldhistory.org/Late_Period_of_Ancient_Egypt/" },
  { kimlik:"m-000480", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ekbatana, Hemedan noktalarında sahiplik sahipsiz aralık'dan Medya (Med) Krallığı'ya geçer.» · «Kaynak geçiş bilgisi: Herodotos geleneği: Ekbatana Med başkenti olarak 8. yy sonlarında Deiokes'çe seçilir (Iranica: daha eski iskân için tarihsel/arkeolojik kanıt yok) | Kaynak: Brown, S. C., \"Ecbatana\", Encyclopaedia Iranica VIII/1, 1997 (rev. 2011) | https://web.archive.org/web/2025/https://www.iranicaonline.org/articles/ecbatana | «Ecbatana was chosen as the Median capital in the late 8th century B.C.E. by Deioces»» | DOGUASYA4-0101 düzeltme: önceki metin «Ekbatana, Hemedan: Medya (Med) Krallığı dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Ekbatana, Hemedan: belirsiz dönem → Medya (Med) Krallığı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0677-01-01",
   "k": "diger",
@@ -265,18 +252,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Samiriye"
   ]
  },
- { kimlik:"m-000442", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Şam noktalarında sahiplik Aram-Sam (Dimask) Krallığı'dan Yeni Asur İmparatorluğu'ya geçer.» · «Kaynak geçiş bilgisi: ayni kaynak»","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-0731-01-01",
-  "k": "diger",
-  "b": "Şam: Aram-Sam (Dimask) Krallığı → Yeni Asur İmparatorluğu",
-  "gun": "MÖ 732",
-  "yer": "Şam / Megiddo",
-  "d": "Şam: Aram-Sam (Dimask) Krallığı dönemi sona erdi, Yeni Asur İmparatorluğu dönemi başladı.",
-  "kaynak": "ayni kaynak",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "yer_id": "Şam"
- },
+ { kimlik:"m-000442", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Şam noktalarında sahiplik Aram-Sam (Dimask) Krallığı'dan Yeni Asur İmparatorluğu'ya geçer.» · «Kaynak geçiş bilgisi: ayni kaynak»", toprak:true, onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"dis", bolge:1, t:"-0731-01-01", k:"diger", b:"III. Tiglat-pileser Dımaşk'ı aldı: Aram-Şam Krallığı Asur eyaleti oldu", gun:"MÖ 732", yer:"Şam / Megiddo", d:"III. Tiglat-pileser MÖ 732'de Dımaşk'ı (Şam) aldı; Rezin dönemi sona erdi ve Aram-Şam Krallığı Yeni Asur İmparatorluğu'nun eyaleti oldu.", kaynak:"ayni kaynak · Pitard 1987, Ancient Damascus; Kuhrt", kaynak_turu:"yazili", kesinlik:"yil", yer_id:"Şam", taraflar:["osmanli", "yeni-asur", "aram-sam"], odak_yer:["Şam"], ic_not_ikiz:"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Şam: Aram-Sam (Dimask) Krallığı dönemi sona erdi, Yeni Asur İmparatorluğu dönemi başladı.» ‖ önceki başlık: «Şam: Aram-Sam (Dimask) Krallığı → Yeni Asur İmparatorluğu» ‖ «III. Tiglat-pileser Dımaşk'ı aldı, Rezin dönemi sona erdi; Aram-Şam Asur eyaleti oldu (MÖ 732).» (m-019258, devletler.js, -0731-01-01)" },
  { kimlik:"m-000390", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Aşşur noktalarında sahiplik sahipsiz aralıktan Yeni Asur İmparatorluğu'na geçer.» · «Kaynak geçiş bilgisi: Aşşur-uballit I (ca. 1364-1328) ve Šuppiluliuma Mitanni'ye saldırır; Asur bağımsızlığını yeniden kazanır (Livius özeti) | Kaynak: Lendering, J., Livius.org: Assur | https://www.livius.org/articles/place/assur/ | «Assyria regained its independence»» | DOGUASYA4-0101 düzeltme: önceki metin «Aşşur: Yeni Asur İmparatorluğu dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Aşşur: belirsiz dönem → Yeni Asur İmparatorluğu»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0910-01-01",
   "k": "diger",
