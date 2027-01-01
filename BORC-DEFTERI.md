@@ -4715,3 +4715,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-516 (01.01.2027, HAVVA, harita gezisi): m-018596 (Tibet, 1950-51): Çamdo 23 Mayıs 1951'de geçiyor; 19 Ekim 1950'de alınmış olmalı, bunun maddesi de yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-517 (01.01.2027, HAVVA, harita gezisi): m-029944 (Japonya, 1947): orta Honşu'da boyasız bir blok var (d-dogu-asya-m02 029 karesi); eski boyadan mı motordan mı geldiği ölçülmedi.
 - [ ] B-GEZI-HAVVA-3112-518 (01.01.2027, HAVVA, harita gezisi): Kwangju, Tawang ve Aksai Chin: 1980 ayaklanması ile 1962 Çin-Hint savaşı için yerleşim noktası yok. Nokta eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-519 (01.01.2027, HAVVA, harita gezisi): m-027632 (Pingnan, 1855-56): Dali'nin alınışı maddede ve künyede 1855, haritada 1856. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-520 (01.01.2027, HAVVA, harita gezisi): m-028022 (Pingnan, 1873): Dali'nin düşüş günü 15 Ocak 1873; yeni verideki nota göre Atwill'de bu gün yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-521 (01.01.2027, HAVVA, harita gezisi): m-027597 (Taiping, 1853): Wuchang veride hep Qing; eklenecek Taiping döneminin başlangıç ve bitiş günleri belirsiz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-522 (01.01.2027, HAVVA, harita gezisi): Kowloon, Hong Kong Yeni Bölgeleri, Jintian ve Yong'an: 1851-1898 maddeleri için yerleşim noktası yok. Nokta eklenmedi.
