@@ -2,7 +2,7 @@
 // data/kronoloji_sinir_cin_ms317.js — SINIR KRONOLOJISI · CIN MS 317-960 (Doğu Jin, Güney/Kuzey Hanedanları, On Altı Krallık, Sui, Tang, Beş Hanedan) · 24 Ekim 2026
 // Her madde bir yerleşimin s: kırılmasını kapatır; gün standart tarih metinlerinden (zh.wikisource neşirleri), ay-güneş günleri ganzhi gün adından JDN ile Jülyen'e çevrildi; atlas dayanak DEĞİL.
 window.KRONOLOJI_SINIR_CIN_MS317 = [
- { "kimlik":"m-001291","toprak":true, 
+ { "kimlik":"m-001291", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 6 Nisan 317 (Jülyen; ganzhi 辛卯). Nanjing (Jiankang), Changsha, Fuzhou: Batı Jin Hanedanı → Doğu Jin Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0317-04-06",
   "devlet": "dogu-jin",
   "taraflar": [
@@ -21,7 +21,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 6 Nisan 317 (Jülyen; ganzhi 辛卯). Nanjing (Jiankang), Changsha, Fuzhou: Batı Jin Hanedanı → Doğu Jin Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Nanjing (Jiankang), Changsha, Fuzhou: Batı Jin Hanedanı → Doğu Jin Hanedanı.",
   "kaynak": "晉書 卷6 元帝紀, https://zh.wikisource.org/wiki/晉書/卷006; 宋書 卷3 武帝紀下, https://zh.wikisource.org/wiki/宋書/卷3 ; Jin Shu 5 (Mindi ji), zh.wikisource.org/wiki/晉書/卷005 ; Song Shu 3 (Wudi ji xia), zh.wikisource.org/wiki/宋書/卷3 ; Song Shu 3 (Wu di ji xia) https://zh.wikisource.org/wiki/宋書/卷3 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"6 Nisan 317 (Jülyen; ganzhi 辛卯)", "gun": "6 Nisan 317 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -29,7 +29,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛卯 → Jülyen 0317-04-06 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0317-04-07; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001316","toprak":true, 
+ { "kimlik":"m-001316", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 17 Şubat 351 (Jülyen; ganzhi 辛丑). Chang'an (Xi'an): Sonraki Zhao (後趙) → Önceki Qin (前秦). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0351-02-17",
   "devlet": "onceki-qin",
   "taraflar": [
@@ -48,7 +48,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 17 Şubat 351 (Jülyen; ganzhi 辛丑). Chang'an (Xi'an): Sonraki Zhao (後趙) → Önceki Qin (前秦). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Chang'an (Xi'an): Sonraki Zhao (後趙) → Önceki Qin (前秦).",
   "kaynak": "Jin shu 105 · Jin shu 106 · Jin shu 107 · Jin shu 112 — https://zh.wikisource.org/wiki/晉書/卷106 ; Jin shu 112 (苻健載記) · Jin shu 8 · Jin shu 9 — https://zh.wikisource.org/wiki/晉書/卷112 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"17 Şubat 351 (Jülyen; ganzhi 辛丑)", "gun": "17 Şubat 351 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -56,7 +56,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛丑 → Jülyen 0351-02-17 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0351-02-18; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001344","toprak":true, 
+ { "kimlik":"m-001344", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; yalnız ay biliniyor; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0385-07-24",
   "devlet": "bati-yan",
   "taraflar": [
@@ -75,14 +75,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; ay hassasiyeti; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; yalnız ay biliniyor; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; ay hassasiyeti; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong).",
   "kaynak": "Jin shu 112 (苻健載記) · Jin shu 8 · Jin shu 9 — https://zh.wikisource.org/wiki/晉書/卷112 ; Jin shu 9 · Jin shu 116 (姚萇載記) · Zizhi tongjian 106 (資治通鑑/卷106) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"Temmuz 385 (Jülyen; ay hassasiyeti; gün 24 kaynaktaki ay-günden)", "gun": "Temmuz 385 (günü bilinmiyor)",
   "kesinlik": "ay",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001346","toprak":true, 
+ { "kimlik":"m-001346", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Mayıs 386 (Jülyen; yalnız ay biliniyor; gün 15 kaynaktaki ay-günden). Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0386-05-15",
   "devlet": "sonraki-qin",
   "taraflar": [
@@ -101,14 +101,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Mayıs 386 (Jülyen; ay hassasiyeti; gün 15 kaynaktaki ay-günden). Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: Mayıs 386 (Jülyen; yalnız ay biliniyor; gün 15 kaynaktaki ay-günden). Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Mayıs 386 (Jülyen; ay hassasiyeti; gün 15 kaynaktaki ay-günden). Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı).",
   "kaynak": "Jin shu 9 · Jin shu 116 (姚萇載記) · Zizhi tongjian 106 (資治通鑑/卷106) ; Jin shu 116 · Zizhi tongjian 106 · Song shu 2 (宋書/卷2) · Jin shu 10 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"Mayıs 386 (Jülyen; ay hassasiyeti; gün 15 kaynaktaki ay-günden)", "gun": "Mayıs 386 (günü bilinmiyor)",
   "kesinlik": "ay",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001443","toprak":true, 
+ { "kimlik":"m-001443", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Ağustos 417 (Jülyen; yalnız ay biliniyor; gün 28 kaynaktaki ay-günden). Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Doğu Jin Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0417-08-28",
   "devlet": "dogu-jin",
   "taraflar": [
@@ -127,14 +127,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ağustos 417 (Jülyen; ay hassasiyeti; gün 28 kaynaktaki ay-günden). Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Dogu Jin Hanedani. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: Ağustos 417 (Jülyen; yalnız ay biliniyor; gün 28 kaynaktaki ay-günden). Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Doğu Jin Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ağustos 417 (Jülyen; ay hassasiyeti; gün 28 kaynaktaki ay-günden). Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Dogu Jin Hanedani. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Doğu Jin Hanedanı.",
   "kaynak": "Jin shu 116 · Zizhi tongjian 106 · Song shu 2 (宋書/卷2) · Jin shu 10 ; Song shu 2 · Jin shu 10 (晉書/卷010) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"Ağustos 417 (Jülyen; ay hassasiyeti; gün 28 kaynaktaki ay-günden)", "gun": "Ağustos 417 (günü bilinmiyor)",
   "kesinlik": "ay",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001446","toprak":true, 
+ { "kimlik":"m-001446", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Aralık 418 (Jülyen; yalnız ay biliniyor; gün 14 kaynaktaki ay-günden). Chang'an (Xi'an): Doğu Jin Hanedanı → Hu Xia (胡夏). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0418-12-14",
   "devlet": "hu-xia",
   "taraflar": [
@@ -153,14 +153,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Aralık 418 (Jülyen; ay hassasiyeti; gün 14 kaynaktaki ay-günden). Chang'an (Xi'an): Dogu Jin Hanedani → Hu Xia (胡夏). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: Aralık 418 (Jülyen; yalnız ay biliniyor; gün 14 kaynaktaki ay-günden). Chang'an (Xi'an): Doğu Jin Hanedanı → Hu Xia (胡夏). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Aralık 418 (Jülyen; ay hassasiyeti; gün 14 kaynaktaki ay-günden). Chang'an (Xi'an): Dogu Jin Hanedani → Hu Xia (胡夏). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Doğu Jin Hanedanı → Hu Xia (胡夏).",
   "kaynak": "Song shu 2 · Jin shu 10 (晉書/卷010) ; Jin shu 130 (赫連勃勃載記) · Wei shu 4上 (魏書/卷4上) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"Aralık 418 (Jülyen; ay hassasiyeti; gün 14 kaynaktaki ay-günden)", "gun": "Aralık 418 (günü bilinmiyor)",
   "kesinlik": "ay",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001448","toprak":true, 
+ { "kimlik":"m-001448", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 10 Temmuz 420 (Jülyen; ganzhi 丁卯). Nanjing (Jiankang), Changsha, Fuzhou: Doğu Jin Hanedanı → Liu Song. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0420-07-10",
   "devlet": "liu-song",
   "taraflar": [
@@ -179,7 +179,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 10 Temmuz 420 (Jülyen; ganzhi 丁卯). Nanjing (Jiankang), Changsha, Fuzhou: Doğu Jin Hanedanı → Liu Song. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Nanjing (Jiankang), Changsha, Fuzhou: Doğu Jin Hanedanı → Liu Song.",
   "kaynak": "晉書 卷6 元帝紀, https://zh.wikisource.org/wiki/晉書/卷006; 宋書 卷3 武帝紀下, https://zh.wikisource.org/wiki/宋書/卷3 ; 宋書 卷3 武帝紀下, https://zh.wikisource.org/wiki/宋書/卷3; 南齊書 卷2 高帝紀下, https://zh.wikisource.org/wiki/南齊書/卷2 ; Jin Shu 5 (Mindi ji), zh.wikisource.org/wiki/晉書/卷005 ; Song Shu 3 (Wudi ji xia), zh.wikisource.org/wiki/宋書/卷3 ; Song Shu 3 (Wudi ji xia), zh.wikisource.org/wiki/宋書/卷3 ; Nan Qi Shu 2 (Gaodi ji xia), zh.wikisource.org/wiki/南齊書/卷2 ; Song Shu 3 (Wu di ji xia) https://zh.wikisource.org/wiki/宋書/卷3 ; Nan Qi Shu 2 (Gao di ji xia) https://zh.wikisource.org/wiki/南齊書/卷2 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"10 Temmuz 420 (Jülyen; ganzhi 丁卯)", "gun": "10 Temmuz 420 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -187,7 +187,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁卯 → Jülyen 0420-07-10 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0420-07-11; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001453","toprak":true, 
+ { "kimlik":"m-001453", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Ocak 427 (Jülyen; yalnız ay biliniyor; gün 14 kaynaktaki ay-günden). Chang'an (Xi'an): Hu Xia (胡夏) → Kuzey Wei (Tuoba/Tabgaç) Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0427-01-14",
   "devlet": "kuzey-wei",
   "taraflar": [
@@ -206,14 +206,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ocak 427 (Jülyen; ay hassasiyeti; gün 14 kaynaktaki ay-günden). Chang'an (Xi'an): Hu Xia (胡夏) → Kuzey Wei (Tuoba/Tabgaç) Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: Ocak 427 (Jülyen; yalnız ay biliniyor; gün 14 kaynaktaki ay-günden). Chang'an (Xi'an): Hu Xia (胡夏) → Kuzey Wei (Tuoba/Tabgaç) Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ocak 427 (Jülyen; ay hassasiyeti; gün 14 kaynaktaki ay-günden). Chang'an (Xi'an): Hu Xia (胡夏) → Kuzey Wei (Tuoba/Tabgaç) Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Hu Xia (胡夏) → Kuzey Wei (Tuoba/Tabgaç) Hanedanı.",
   "kaynak": "Jin shu 130 (赫連勃勃載記) · Wei shu 4上 (魏書/卷4上) ; Wei shu 4上 · Zhou shu 1 (周書/卷01) — https://zh.wikisource.org/wiki/周書/卷01 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"Ocak 427 (Jülyen; ay hassasiyeti; gün 14 kaynaktaki ay-günden)", "gun": "Ocak 427 (günü bilinmiyor)",
   "kesinlik": "ay",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001561","toprak":true, 
+ { "kimlik":"m-001561", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 29 Mayıs 479 (Jülyen; ganzhi 甲午). Nanjing (Jiankang), Changsha, Fuzhou: Liu Song → Güney Qi. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0479-05-29",
   "devlet": "guney-qi",
   "taraflar": [
@@ -232,7 +232,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 29 Mayıs 479 (Jülyen; ganzhi 甲午). Nanjing (Jiankang), Changsha, Fuzhou: Liu Song → Güney Qi. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Nanjing (Jiankang), Changsha, Fuzhou: Liu Song → Güney Qi.",
   "kaynak": "宋書 卷3 武帝紀下, https://zh.wikisource.org/wiki/宋書/卷3; 南齊書 卷2 高帝紀下, https://zh.wikisource.org/wiki/南齊書/卷2 ; 南齊書 卷2 高帝紀下, https://zh.wikisource.org/wiki/南齊書/卷2; 梁書 卷2 武帝紀中, https://zh.wikisource.org/wiki/梁書/卷02 ; Song Shu 3 (Wudi ji xia), zh.wikisource.org/wiki/宋書/卷3 ; Nan Qi Shu 2 (Gaodi ji xia), zh.wikisource.org/wiki/南齊書/卷2 ; Nan Qi Shu 2 (Gaodi ji xia), zh.wikisource.org/wiki/南齊書/卷2 ; Liang Shu 2 (Wudi ji zhong), zh.wikisource.org/wiki/梁書/卷02 ; Nan Qi Shu 2 (Gao di ji xia) https://zh.wikisource.org/wiki/南齊書/卷2 ; Liang Shu 2 (Wu di ji zhong) https://zh.wikisource.org/wiki/梁書/卷02 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"29 Mayıs 479 (Jülyen; ganzhi 甲午)", "gun": "29 Mayıs 479 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -240,7 +240,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲午 → Jülyen 0479-05-29 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0479-05-30; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001610","toprak":true, 
+ { "kimlik":"m-001610", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 30 Nisan 502 (Jülyen; ganzhi 丙寅). Nanjing (Jiankang), Changsha, Fuzhou: Güney Qi → Liang (Güney Hanedanı). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0502-04-30",
   "devlet": "liang-guney",
   "taraflar": [
@@ -259,7 +259,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 30 Nisan 502 (Jülyen; ganzhi 丙寅). Nanjing (Jiankang), Changsha, Fuzhou: Güney Qi → Liang (Güney Hanedanı). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Nanjing (Jiankang), Changsha, Fuzhou: Güney Qi → Liang (Güney Hanedanı).",
   "kaynak": "Xiao Zixian, Nan Qi shu, juan 8 «Hedi ji» (zh.wikisource.org/wiki/南齊書/卷8; Jiangling Liang topraklarına katıldı: Jiangling için özgü devir kaydı yok, devlet düzeyi BEYANLI YAKLAŞIKLIK) ; 南齊書 卷2 高帝紀下, https://zh.wikisource.org/wiki/南齊書/卷2; 梁書 卷2 武帝紀中, https://zh.wikisource.org/wiki/梁書/卷02 ; 梁書 卷2 武帝紀中, https://zh.wikisource.org/wiki/梁書/卷02; 陳書 卷2 高祖紀下, https://zh.wikisource.org/wiki/陳書/卷2 ; Nan Qi Shu 2 (Gaodi ji xia), zh.wikisource.org/wiki/南齊書/卷2 ; Liang Shu 2 (Wudi ji zhong), zh.wikisource.org/wiki/梁書/卷02 ; Liang Shu 2 (Wudi ji zhong), zh.wikisource.org/wiki/梁書/卷02 ; Chen Shu 2 (Gaozu ji xia), zh.wikisource.org/wiki/陳書/卷2 ; Liang Shu 2 (Wu di ji zhong) https://zh.wikisource.org/wiki/梁書/卷02 ; Chen Shu 2 (Gao zu xia) https://zh.wikisource.org/wiki/陳書/卷2 ; Chen Shu 35 (Chen Baoying zhuan) https://zh.wikisource.org/wiki/陳書/卷35 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"30 Nisan 502 (Jülyen; ganzhi 丙寅)", "gun": "30 Nisan 502 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -267,7 +267,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 → Jülyen 0502-04-30 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0502-05-02; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001694","toprak":true, 
+ { "kimlik":"m-001694", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Ocak 535 (Jülyen; yalnız ay biliniyor; gün 20 kaynaktaki ay-günden). Chang'an (Xi'an): Kuzey Wei (Tuoba/Tabgaç) Hanedanı → Batı Wei Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0535-01-20",
   "devlet": "bati-wei",
   "taraflar": [
@@ -286,21 +286,21 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ocak 535 (Jülyen; ay hassasiyeti; gün 20 kaynaktaki ay-günden). Chang'an (Xi'an): Kuzey Wei (Tuoba/Tabgaç) Hanedanı → Batı Wei Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: Ocak 535 (Jülyen; yalnız ay biliniyor; gün 20 kaynaktaki ay-günden). Chang'an (Xi'an): Kuzey Wei (Tuoba/Tabgaç) Hanedanı → Batı Wei Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ocak 535 (Jülyen; ay hassasiyeti; gün 20 kaynaktaki ay-günden). Chang'an (Xi'an): Kuzey Wei (Tuoba/Tabgaç) Hanedanı → Batı Wei Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Kuzey Wei (Tuoba/Tabgaç) Hanedanı → Batı Wei Hanedanı.",
   "kaynak": "Wei shu 4上 · Zhou shu 1 (周書/卷01) — https://zh.wikisource.org/wiki/周書/卷01 ; Zhou shu 1 · Zhou shu 3 (周書/卷03) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"Ocak 535 (Jülyen; ay hassasiyeti; gün 20 kaynaktaki ay-günden)", "gun": "Ocak 535 (günü bilinmiyor)",
   "kesinlik": "ay",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001770", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-001769 «Chen Baxian tahta çıktı: Jiankang Chen'in başkenti oldu» — Yao Silian, Chen shu (636), juan 2 «Gaozu xia»: «永定元年 冬十月乙亥，高祖即皇帝位于南郊» — https://zh.wikisource.org/wiki/陳書/卷2 | gün: 乙亥 = 557-11-16","toprak":true, 
+ { "kimlik":"m-001770", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Hanedan/rejim değişimi — Nanjing (Jiankang), Fuzhou: Liang (Güney Hanedanı) → Chen Hanedanı; Changsha: Liang (Güney Hanedanı) hâkimiyeti sona erdi; sonrası kaynakta okunamadı (haritada boş)»", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 16 Kasım 557 (Jülyen; ganzhi 乙亥). Nanjing (Jiankang), Fuzhou: Liang (Güney Hanedanı) → Chen Hanedanı; Changsha: Liang (Güney Hanedanı) hâkimiyeti sona erdi; sonrası kaynakta okunamadı (haritada boş). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»", "ic_not_birlesim":"MUKERRER-1227, silinen mükerrer: m-001769 «Chen Baxian tahta çıktı: Jiankang Chen'in başkenti oldu» — Yao Silian, Chen shu (636), juan 2 «Gaozu xia»: «永定元年 冬十月乙亥，高祖即皇帝位于南郊» — https://zh.wikisource.org/wiki/陳書/卷2 | gün: 乙亥 = 557-11-16","toprak":true, 
   "t": "0557-11-16",
   "devlet": "chen",
   "taraflar": [
    "liang-guney",
    "chen"
   ],
-  "ic_not_ham_b":"Hanedan/rejim değişimi — Nanjing (Jiankang), Fuzhou: Liang (Guney Hanedani) → Chen Hanedani; Changsha: Liang (Guney Hanedani) hâkimiyeti sona erdi; sonrası kaynakta okunamadı (beyanlı boşluk)", "b": "Hanedan/rejim değişimi — Nanjing (Jiankang), Fuzhou: Liang (Güney Hanedanı) → Chen Hanedanı; Changsha: Liang (Güney Hanedanı) hâkimiyeti sona erdi; sonrası kaynakta okunamadı (haritada boş)",
+  "ic_not_ham_b":"Hanedan/rejim değişimi — Nanjing (Jiankang), Fuzhou: Liang (Guney Hanedani) → Chen Hanedani; Changsha: Liang (Guney Hanedani) hâkimiyeti sona erdi; sonrası kaynakta okunamadı (beyanlı boşluk)", "b": "Hanedan/rejim değişimi — Nanjing (Jiankang), Fuzhou: Liang (Güney Hanedanı) → Chen Hanedanı; Changsha: Liang (Güney Hanedanı) hâkimiyeti sona erdi",
   "tur": "siyaset",
   "onem": 2,
   "dunya": 2,
@@ -312,7 +312,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 16 Kasım 557 (Jülyen; ganzhi 乙亥). Nanjing (Jiankang), Fuzhou: Liang (Guney Hanedani) → Chen Hanedani; Changsha: Liang (Guney Hanedani) hâkimiyeti sona erdi; sonrası kaynakta okunamadı (beyanlı boşluk). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: 16 Kasım 557 (Jülyen; ganzhi 乙亥). Nanjing (Jiankang), Fuzhou: Liang (Güney Hanedanı) → Chen Hanedanı; Changsha: Liang (Güney Hanedanı) hâkimiyeti sona erdi; sonrası kaynakta okunamadı (haritada boş). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 16 Kasım 557 (Jülyen; ganzhi 乙亥). Nanjing (Jiankang), Fuzhou: Liang (Guney Hanedani) → Chen Hanedani; Changsha: Liang (Guney Hanedani) hâkimiyeti sona erdi; sonrası kaynakta okunamadı (beyanlı boşluk). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Nanjing (Jiankang), Fuzhou: Liang (Güney Hanedanı) → Chen Hanedanı; Changsha: Liang (Güney Hanedanı) hâkimiyeti sona erdi.",
   "kaynak": "梁書 卷2 武帝紀中, https://zh.wikisource.org/wiki/梁書/卷02; 陳書 卷2 高祖紀下, https://zh.wikisource.org/wiki/陳書/卷2 ; 陳書 卷2 高祖紀下, https://zh.wikisource.org/wiki/陳書/卷2; 隋書 卷2 高祖紀下, https://zh.wikisource.org/wiki/隋書/卷02 ; Liang Shu 2 (Wudi ji zhong), zh.wikisource.org/wiki/梁書/卷02 ; Chen Shu 2 (Gaozu ji xia), zh.wikisource.org/wiki/陳書/卷2 ; Chen Shu 2 (Gaozu ji xia), zh.wikisource.org/wiki/陳書/卷2 ; Chen Shu 3 (Shizu ji), zh.wikisource.org/wiki/陳書/卷3 ; Chen Shu 2 (Gao zu xia) https://zh.wikisource.org/wiki/陳書/卷2 ; Chen Shu 35 (Chen Baoying zhuan) https://zh.wikisource.org/wiki/陳書/卷35 ; Chen Shu 3 (Shi zu ji) https://zh.wikisource.org/wiki/陳書/卷3 ; Sui Shu 2 (Gao zu xia) https://zh.wikisource.org/wiki/隋書/卷02 ; Sui Shu 31 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"16 Kasım 557 (Jülyen; ganzhi 乙亥)", "gun": "16 Kasım 557 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -320,13 +320,13 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙亥 → Jülyen 0557-11-16 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0557-11-18; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001781","toprak":true, 
+ { "kimlik":"m-001781", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Hâkimiyet değişimi — Changsha: Chen Hanedanı hâkimiyeti başladı (öncesi haritada boş)»", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 24 Şubat 561 (Jülyen; ganzhi 辛未). Changsha: Chen Hanedanı hâkimiyeti başladı (öncesi haritada boş). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0561-02-24",
   "devlet": "chen",
   "taraflar": [
    "chen"
   ],
-  "ic_not_ham_b":"Hâkimiyet değişimi — Changsha: Chen Hanedani hâkimiyeti başladı (öncesi beyanlı boşluk)", "b": "Hâkimiyet değişimi — Changsha: Chen Hanedanı hâkimiyeti başladı (öncesi haritada boş)",
+  "ic_not_ham_b":"Hâkimiyet değişimi — Changsha: Chen Hanedani hâkimiyeti başladı (öncesi beyanlı boşluk)", "b": "Hâkimiyet değişimi — Changsha: Chen Hanedanı hâkimiyeti başladı",
   "tur": "siyaset",
   "onem": 1,
   "dunya": 1,
@@ -338,7 +338,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 24 Şubat 561 (Jülyen; ganzhi 辛未). Changsha: Chen Hanedani hâkimiyeti başladı (öncesi beyanlı boşluk). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: 24 Şubat 561 (Jülyen; ganzhi 辛未). Changsha: Chen Hanedanı hâkimiyeti başladı (öncesi haritada boş). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 24 Şubat 561 (Jülyen; ganzhi 辛未). Changsha: Chen Hanedani hâkimiyeti başladı (öncesi beyanlı boşluk). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Changsha: Chen Hanedanı hâkimiyeti başladı.",
   "kaynak": "Chen Shu 2 (Gaozu ji xia), zh.wikisource.org/wiki/陳書/卷2 ; Chen Shu 3 (Shizu ji), zh.wikisource.org/wiki/陳書/卷3 ; Chen Shu 3 (Shizu ji), zh.wikisource.org/wiki/陳書/卷3 ; Chen Shu 28 (Gaozong zhu zi zhuan, Yueyang wang Shushen), zh.wikisource.org/wiki/陳書/卷28 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"24 Şubat 561 (Jülyen; ganzhi 辛未)", "gun": "24 Şubat 561 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -346,7 +346,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛未 → Jülyen 0561-02-24 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0561-02-26; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001847","toprak":true, 
+ { "kimlik":"m-001847", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 4 Mart 581 (Jülyen; ganzhi 甲子). Chang'an (Xi'an): Kuzey Zhou Hanedanı → Sui Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0581-03-04",
   "devlet": "sui",
   "taraflar": [
@@ -365,7 +365,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 4 Mart 581 (Jülyen; ganzhi 甲子). Chang'an (Xi'an): Kuzey Zhou Hanedanı → Sui Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Chang'an (Xi'an): Kuzey Zhou Hanedanı → Sui Hanedanı.",
   "kaynak": "Zhou shu 3 · Sui shu 1 (隋書/卷01) ; Sui shu 1 · Jiu Tang shu 1 (舊唐書/卷1) — https://zh.wikisource.org/wiki/隋書/卷01 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"4 Mart 581 (Jülyen; ganzhi 甲子)", "gun": "4 Mart 581 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -373,7 +373,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲子 → Jülyen 0581-03-04 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0581-03-06; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001867","toprak":true, 
+ { "kimlik":"m-001867", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 2 Şubat 589 (Jülyen; ganzhi 丙子). Nanjing (Jiankang), Changsha, Fuzhou: Chen Hanedanı → Sui Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0589-02-02",
   "devlet": "sui",
   "taraflar": [
@@ -392,7 +392,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 2 Şubat 589 (Jülyen; ganzhi 丙子). Nanjing (Jiankang), Changsha, Fuzhou: Chen Hanedanı → Sui Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Nanjing (Jiankang), Changsha, Fuzhou: Chen Hanedanı → Sui Hanedanı.",
   "kaynak": "陳書 卷2 高祖紀下, https://zh.wikisource.org/wiki/陳書/卷2; 隋書 卷2 高祖紀下, https://zh.wikisource.org/wiki/隋書/卷02 ; 隋書 卷2 高祖紀下, https://zh.wikisource.org/wiki/隋書/卷02; 隋書 卷31 地理志下, https://zh.wikisource.org/wiki/隋書/卷31; 資治通鑑 卷177 (Sima Guang, 1084), https://zh.wikisource.org/wiki/資治通鑑/卷177 ; Chen Shu 3 (Shizu ji), zh.wikisource.org/wiki/陳書/卷3 ; Chen Shu 28 (Gaozong zhu zi zhuan, Yueyang wang Shushen), zh.wikisource.org/wiki/陳書/卷28 ; Sui Shu 2 (Gaozu ji xia; kaynak sayfası wikisource 隋書/卷02), zh.wikisource.org/wiki/隋書/卷02 ; Sui Shu 48 (Yang Su zhuan), zh.wikisource.org/wiki/隋書/卷48 ; Chen Shu 28 (Gaozong zhu zi zhuan, Yueyang wang Shushen), zh.wikisource.org/wiki/陳書/卷28 ; Chen Shu 3 (Shi zu ji) https://zh.wikisource.org/wiki/陳書/卷3 ; Sui Shu 2 (Gao zu xia) https://zh.wikisource.org/wiki/隋書/卷02 ; Sui Shu 31 ; Sui Shu 31 (Dili zhi) https://zh.wikisource.org/wiki/隋書/卷31 ; Jiu Tang Shu 1 (Gao zu) https://zh.wikisource.org/wiki/舊唐書/卷1 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"2 Şubat 589 (Jülyen; ganzhi 丙子)", "gun": "2 Şubat 589 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -400,7 +400,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙子 → Jülyen 0589-02-02 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0589-02-04; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001938","toprak":true, 
+ { "kimlik":"m-001938", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 617. Changsha: Sui Hanedanı → Xiao Xian'ın Liang'ı (梁, Jiangling). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0617-01-01",
   "devlet": "xiao-xian-liang",
   "taraflar": [
@@ -419,20 +419,20 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 617. Changsha: Sui Hanedanı → Xiao Xian'ın Liang'ı (梁, Jiangling). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Changsha: Sui Hanedanı → Xiao Xian'ın Liang'ı (梁, Jiangling).",
   "kaynak": "Sui Shu 2 (Gaozu ji xia; kaynak sayfası wikisource 隋書/卷02), zh.wikisource.org/wiki/隋書/卷02 ; Sui Shu 48 (Yang Su zhuan), zh.wikisource.org/wiki/隋書/卷48 ; Chen Shu 28 (Gaozong zhu zi zhuan, Yueyang wang Shushen), zh.wikisource.org/wiki/陳書/卷28 ; Jiu Tang Shu 56 (Xiao Xian zhuan), zh.wikisource.org/wiki/舊唐書/卷56 ; Jiu Tang Shu 1 (Gaozu ji), zh.wikisource.org/wiki/舊唐書/卷1 (standart tarih metinleri, zh.wikisource neşirleri)",
   "gun": "617",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001956","toprak":true, 
+ { "kimlik":"m-001956", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Hâkimiyet değişimi — Nanjing (Jiankang): Sui Hanedanı hâkimiyeti sona erdi; sonrası kaynakta okunamadı (haritada boş)»", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 618. Nanjing (Jiankang): Sui Hanedanı hâkimiyeti sona erdi; sonrası kaynakta okunamadı (haritada boş). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0618-01-01",
   "devlet": "sui",
   "taraflar": [
    "sui"
   ],
-  "ic_not_ham_b":"Hâkimiyet değişimi — Nanjing (Jiankang): Sui Hanedani hâkimiyeti sona erdi; sonrası kaynakta okunamadı (beyanlı boşluk)", "b": "Hâkimiyet değişimi — Nanjing (Jiankang): Sui Hanedanı hâkimiyeti sona erdi; sonrası kaynakta okunamadı (haritada boş)",
+  "ic_not_ham_b":"Hâkimiyet değişimi — Nanjing (Jiankang): Sui Hanedani hâkimiyeti sona erdi; sonrası kaynakta okunamadı (beyanlı boşluk)", "b": "Hâkimiyet değişimi — Nanjing (Jiankang): Sui Hanedanı hâkimiyeti sona erdi",
   "tur": "siyaset",
   "onem": 1,
   "dunya": 1,
@@ -444,14 +444,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 618. Nanjing (Jiankang): Sui Hanedani hâkimiyeti sona erdi; sonrası kaynakta okunamadı (beyanlı boşluk). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: 618. Nanjing (Jiankang): Sui Hanedanı hâkimiyeti sona erdi; sonrası kaynakta okunamadı (haritada boş). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 618. Nanjing (Jiankang): Sui Hanedani hâkimiyeti sona erdi; sonrası kaynakta okunamadı (beyanlı boşluk). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Nanjing (Jiankang): Sui Hanedanı hâkimiyeti sona erdi.",
   "kaynak": "隋書 卷2 高祖紀下, https://zh.wikisource.org/wiki/隋書/卷02; 隋書 卷31 地理志下, https://zh.wikisource.org/wiki/隋書/卷31; 資治通鑑 卷177 (Sima Guang, 1084), https://zh.wikisource.org/wiki/資治通鑑/卷177 ; 舊唐書 卷56 (杜伏威·輔公祏·沈法興·李子通傳), https://zh.wikisource.org/wiki/舊唐書/卷56; 舊唐書 卷40 地理志三, https://zh.wikisource.org/wiki/舊唐書/卷40 (standart tarih metinleri, zh.wikisource neşirleri)",
   "gun": "618",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001963","toprak":true, 
+ { "kimlik":"m-001963", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 18 Haziran 618 (Jülyen; ganzhi 甲子). Fuzhou: Sui Hanedanı → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0618-06-18",
   "devlet": "tang",
   "taraflar": [
@@ -470,7 +470,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 18 Haziran 618 (Jülyen; ganzhi 甲子). Fuzhou: Sui Hanedanı → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Fuzhou: Sui Hanedanı → Tang Hanedanı.",
   "kaynak": "Sui Shu 31 (Dili zhi) https://zh.wikisource.org/wiki/隋書/卷31 ; Jiu Tang Shu 1 (Gao zu) https://zh.wikisource.org/wiki/舊唐書/卷1 ; Jiu Tang Shu 40 (Dili zhi) https://zh.wikisource.org/wiki/舊唐書/卷40 ; Xin Tang Shu 41 https://zh.wikisource.org/wiki/新唐書/卷041 ; Jiu Tang Shu 6 (Wu hou) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"18 Haziran 618 (Jülyen; ganzhi 甲子)", "gun": "18 Haziran 618 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -478,13 +478,13 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲子 → Jülyen 0618-06-18 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0618-06-21; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001977","toprak":true, 
+ { "kimlik":"m-001977", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Hâkimiyet değişimi — Nanjing (Jiankang): Tang Hanedanı hâkimiyeti başladı (öncesi haritada boş)»", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 620. Nanjing (Jiankang): Tang Hanedanı hâkimiyeti başladı (öncesi haritada boş). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0620-01-01",
   "devlet": "tang",
   "taraflar": [
    "tang"
   ],
-  "ic_not_ham_b":"Hâkimiyet değişimi — Nanjing (Jiankang): Tang Hanedani hâkimiyeti başladı (öncesi beyanlı boşluk)", "b": "Hâkimiyet değişimi — Nanjing (Jiankang): Tang Hanedanı hâkimiyeti başladı (öncesi haritada boş)",
+  "ic_not_ham_b":"Hâkimiyet değişimi — Nanjing (Jiankang): Tang Hanedani hâkimiyeti başladı (öncesi beyanlı boşluk)", "b": "Hâkimiyet değişimi — Nanjing (Jiankang): Tang Hanedanı hâkimiyeti başladı",
   "tur": "siyaset",
   "onem": 1,
   "dunya": 1,
@@ -496,14 +496,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 620. Nanjing (Jiankang): Tang Hanedani hâkimiyeti başladı (öncesi beyanlı boşluk). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: 620. Nanjing (Jiankang): Tang Hanedanı hâkimiyeti başladı (öncesi haritada boş). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 620. Nanjing (Jiankang): Tang Hanedani hâkimiyeti başladı (öncesi beyanlı boşluk). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Nanjing (Jiankang): Tang Hanedanı hâkimiyeti başladı.",
   "kaynak": "舊唐書 卷56 (杜伏威·輔公祏·沈法興·李子通傳), https://zh.wikisource.org/wiki/舊唐書/卷56; 舊唐書 卷40 地理志三, https://zh.wikisource.org/wiki/舊唐書/卷40 ; 舊唐書 卷40 地理志三, https://zh.wikisource.org/wiki/舊唐書/卷40; 舊唐書 卷1 高祖紀, https://zh.wikisource.org/wiki/舊唐書/卷1; 新五代史 卷61 吳世家, https://zh.wikisource.org/wiki/新五代史/卷61 (standart tarih metinleri, zh.wikisource neşirleri)",
   "gun": "620",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-001993","toprak":true, 
+ { "kimlik":"m-001993", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 10 Kasım 621 (Jülyen; ganzhi 乙巳). Changsha: Xiao Xian'ın Liang'ı (梁, Jiangling) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0621-11-10",
   "devlet": "tang",
   "taraflar": [
@@ -522,7 +522,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 10 Kasım 621 (Jülyen; ganzhi 乙巳). Changsha: Xiao Xian'ın Liang'ı (梁, Jiangling) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Changsha: Xiao Xian'ın Liang'ı (梁, Jiangling) → Tang Hanedanı.",
   "kaynak": "Jiu Tang Shu 56 (Xiao Xian zhuan), zh.wikisource.org/wiki/舊唐書/卷56 ; Jiu Tang Shu 1 (Gaozu ji), zh.wikisource.org/wiki/舊唐書/卷1 ; Jiu Tang Shu 1 (Gaozu ji), zh.wikisource.org/wiki/舊唐書/卷1 ; Jiu Tang Shu 6 (Wu Zetian ji), zh.wikisource.org/wiki/舊唐書/卷6 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"10 Kasım 621 (Jülyen; ganzhi 乙巳)", "gun": "10 Kasım 621 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -530,7 +530,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙巳 → Jülyen 0621-11-10 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0621-11-13; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-002365","toprak":true, 
+ { "kimlik":"m-002365", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 16 Ekim 690 (Jülyen; ganzhi 壬午). Changsha, Fuzhou, Chang'an (Xi'an): Tang Hanedanı → Wu Zhou (Wu Zetian). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0690-10-16",
   "devlet": "wu-zhou",
   "taraflar": [
@@ -549,7 +549,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 16 Ekim 690 (Jülyen; ganzhi 壬午). Changsha, Fuzhou, Chang'an (Xi'an): Tang Hanedanı → Wu Zhou (Wu Zetian). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Changsha, Fuzhou, Chang'an (Xi'an): Tang Hanedanı → Wu Zhou (Wu Zetian).",
   "kaynak": "Jiu Tang Shu 1 (Gaozu ji), zh.wikisource.org/wiki/舊唐書/卷1 ; Jiu Tang Shu 6 (Wu Zetian ji), zh.wikisource.org/wiki/舊唐書/卷6 ; Jiu Tang Shu 6 (Wu Zetian ji), zh.wikisource.org/wiki/舊唐書/卷6 ; Jiu Tang Shu 7 (Zhongzong ji), zh.wikisource.org/wiki/舊唐書/卷7 ; Jiu Tang Shu 40 (Dili zhi) https://zh.wikisource.org/wiki/舊唐書/卷40 ; Xin Tang Shu 41 https://zh.wikisource.org/wiki/新唐書/卷041 ; Jiu Tang Shu 6 (Wu hou) ; Jiu Tang Shu 6 ; Jiu Tang Shu 7 (Zhong zong) https://zh.wikisource.org/wiki/舊唐書/卷7 ; Jiu Tang shu 1 · Jiu Tang shu 6 (舊唐書/卷6) ; Jiu Tang shu 6 · Jiu Tang shu 7 (舊唐書/卷7) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"16 Ekim 690 (Jülyen; ganzhi 壬午)", "gun": "16 Ekim 690 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -557,7 +557,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 壬午 → Jülyen 0690-10-16 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0690-10-19; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-002414","toprak":true, 
+ { "kimlik":"m-002414", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 3 Mart 705 (Jülyen; ganzhi 甲寅). Changsha, Fuzhou, Chang'an (Xi'an): Wu Zhou (Wu Zetian) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0705-03-03",
   "devlet": "tang",
   "taraflar": [
@@ -576,7 +576,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 3 Mart 705 (Jülyen; ganzhi 甲寅). Changsha, Fuzhou, Chang'an (Xi'an): Wu Zhou (Wu Zetian) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Changsha, Fuzhou, Chang'an (Xi'an): Wu Zhou (Wu Zetian) → Tang Hanedanı.",
   "kaynak": "Jiu Tang Shu 6 (Wu Zetian ji), zh.wikisource.org/wiki/舊唐書/卷6 ; Jiu Tang Shu 7 (Zhongzong ji), zh.wikisource.org/wiki/舊唐書/卷7 ; Jiu Tang Shu 7 (Zhongzong ji), zh.wikisource.org/wiki/舊唐書/卷7 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Jiu Tang Shu 6 ; Jiu Tang Shu 7 (Zhong zong) https://zh.wikisource.org/wiki/舊唐書/卷7 ; Xin Wudai Shi 68 (Min shijia) https://zh.wikisource.org/wiki/新五代史/卷68 ; Jiu Tang shu 6 · Jiu Tang shu 7 (舊唐書/卷7) ; Jiu Tang shu 7 · Jiu Tang shu 9 (舊唐書/卷9) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"3 Mart 705 (Jülyen; ganzhi 甲寅)", "gun": "3 Mart 705 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -584,7 +584,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲寅 → Jülyen 0705-03-03 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0705-03-07; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-002676","toprak":true, 
+ { "kimlik":"m-002676", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 14 Temmuz 756 (Jülyen; ganzhi 乙未). Chang'an (Xi'an): Tang Hanedanı → Yan (An Lushan, 大燕). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0756-07-14",
   "devlet": "an-lushan-yan",
   "taraflar": [
@@ -603,7 +603,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 14 Temmuz 756 (Jülyen; ganzhi 乙未). Chang'an (Xi'an): Tang Hanedani → an-lushan-yan. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: 14 Temmuz 756 (Jülyen; ganzhi 乙未). Chang'an (Xi'an): Tang Hanedanı → Yan (An Lushan, 大燕). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: 14 Temmuz 756 (Jülyen; ganzhi 乙未). Chang'an (Xi'an): Tang Hanedani → an-lushan-yan. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Tang Hanedanı → Yan (An Lushan, 大燕).",
   "kaynak": "Jiu Tang shu 7 · Jiu Tang shu 9 (舊唐書/卷9) ; ZZTJ 218 (資治通鑑/卷218) · Jiu Tang shu 10 (舊唐書/卷10) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"14 Temmuz 756 (Jülyen; ganzhi 乙未)", "gun": "14 Temmuz 756 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -611,7 +611,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0756-07-14 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0756-07-18; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003197","toprak":true, 
+ { "kimlik":"m-003197", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 20 Mayıs 883 (Jülyen; ganzhi 丙午). Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0883-05-20",
   "devlet": "tang",
   "taraflar": [
@@ -630,7 +630,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 20 Mayıs 883 (Jülyen; ganzhi 丙午). Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı.",
   "kaynak": "Jiu Tang shu 200下 · Xin Tang shu 9 (新唐書/卷009) ; Xin Tang shu 10 (新唐書/卷010) · Xin Wudai shi 2 (新五代史/卷02) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"20 Mayıs 883 (Jülyen; ganzhi 丙午)", "gun": "20 Mayıs 883 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -638,7 +638,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙午 → Jülyen 0883-05-20 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0883-05-24; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003236","toprak":true, 
+ { "kimlik":"m-003236", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 892. Fuzhou: Tang Hanedanı → Min Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0892-01-01",
   "devlet": "min-krallik",
   "taraflar": [
@@ -657,14 +657,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 892. Fuzhou: Tang Hanedanı → Min Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Fuzhou: Tang Hanedanı → Min Krallığı.",
   "kaynak": "Xin Wudai Shi 68 (Min shijia) https://zh.wikisource.org/wiki/新五代史/卷68 ; Xin Wudai Shi 68 https://zh.wikisource.org/wiki/新五代史/卷68 ; Xin Wudai Shi 62 (Nan Tang shijia) https://zh.wikisource.org/wiki/新五代史/卷62 (standart tarih metinleri, zh.wikisource neşirleri)",
   "gun": "892",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-003263","toprak":true, 
+ { "kimlik":"m-003263", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 894. Changsha: Tang Hanedanı → Chu (Ma Chu) Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0894-01-01",
   "devlet": "chu-ma",
   "taraflar": [
@@ -683,14 +683,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 894. Changsha: Tang Hanedanı → Chu (Ma Chu) Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Changsha: Tang Hanedanı → Chu (Ma Chu) Krallığı.",
   "kaynak": "Jiu Tang Shu 7 (Zhongzong ji), zh.wikisource.org/wiki/舊唐書/卷7 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Sima Guang, Zizhi Tongjian 259, zh.wikisource.org/wiki/資治通鑑/卷259 ; Sima Guang, Zizhi Tongjian 276, zh.wikisource.org/wiki/資治通鑑/卷276 (standart tarih metinleri, zh.wikisource neşirleri)",
   "gun": "894",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-003320","toprak":true, 
+ { "kimlik":"m-003320", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 902. Nanjing (Jiankang): Tang Hanedanı → Wu (Yang Wu) Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0902-01-01",
   "devlet": "yang-wu",
   "taraflar": [
@@ -709,14 +709,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 902. Nanjing (Jiankang): Tang Hanedanı → Wu (Yang Wu) Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Nanjing (Jiankang): Tang Hanedanı → Wu (Yang Wu) Krallığı.",
   "kaynak": "舊唐書 卷40 地理志三, https://zh.wikisource.org/wiki/舊唐書/卷40; 舊唐書 卷1 高祖紀, https://zh.wikisource.org/wiki/舊唐書/卷1; 新五代史 卷61 吳世家, https://zh.wikisource.org/wiki/新五代史/卷61 ; 資治通鑑 卷263 (Sima Guang, 1084), https://zh.wikisource.org/wiki/資治通鑑/卷263; 新五代史 卷61 吳世家, https://zh.wikisource.org/wiki/新五代史/卷61; 資治通鑑 卷281 (Sima Guang, 1084), https://zh.wikisource.org/wiki/資治通鑑/卷281 (standart tarih metinleri, zh.wikisource neşirleri)",
   "gun": "902",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-003499","toprak":true, 
+ { "kimlik":"m-003499", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 31 Aralık 923 (Jülyen; ganzhi 辛酉). Chang'an (Xi'an): Sonraki Liang (Beş Hanedan) → Sonraki Tang (Shatuo, Beş Hanedan). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0923-12-31",
   "devlet": "sonraki-tang-5hanedan",
   "taraflar": [
@@ -735,7 +735,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 31 Aralık 923 (Jülyen; ganzhi 辛酉). Chang'an (Xi'an): Sonraki Liang (Beş Hanedan) → Sonraki Tang (Shatuo, Beş Hanedan). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Chang'an (Xi'an): Sonraki Liang (Beş Hanedan) → Sonraki Tang (Shatuo, Beş Hanedan).",
   "kaynak": "Xin Wudai shi 2 · Xin Wudai shi 60 (新五代史/卷60) · ZZTJ 266/267/272 ; ZZTJ 272 · Xin Wudai shi 60 · Xin Wudai shi 7 (新五代史/卷7) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"31 Aralık 923 (Jülyen; ganzhi 辛酉)", "gun": "31 Aralık 923 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -743,7 +743,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛酉 → Jülyen 0923-12-31 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0924-01-05; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003635","toprak":true, 
+ { "kimlik":"m-003635", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 11 Ocak 937 (Jülyen; ganzhi 辛巳). Chang'an (Xi'an): Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0937-01-11",
   "devlet": "sonraki-jin-5hanedan",
   "taraflar": [
@@ -762,7 +762,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 11 Ocak 937 (Jülyen; ganzhi 辛巳). Chang'an (Xi'an): Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Chang'an (Xi'an): Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan).",
   "kaynak": "ZZTJ 272 · Xin Wudai shi 60 · Xin Wudai shi 7 (新五代史/卷7) ; Xin Wudai shi 60 · Xin Wudai shi 8 (新五代史/卷08) · Jiu Wudai shi 99 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"11 Ocak 937 (Jülyen; ganzhi 辛巳)", "gun": "11 Ocak 937 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -770,7 +770,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛巳 → Jülyen 0937-01-11 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0937-01-16; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003703","toprak":true, 
+ { "kimlik":"m-003703", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Ağustos 946 (Jülyen; yalnız ay biliniyor; gün 30 kaynaktaki ay-günden). Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0946-08-30",
   "devlet": "weiwu-li-rengda",
   "taraflar": [
@@ -789,14 +789,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ağustos 946 (Jülyen; ay hassasiyeti; gün 30 kaynaktaki ay-günden). Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Standart tarih metinlerinde tanıklı gün: Ağustos 946 (Jülyen; yalnız ay biliniyor; gün 30 kaynaktaki ay-günden). Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ağustos 946 (Jülyen; ay hassasiyeti; gün 30 kaynaktaki ay-günden). Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou).",
   "kaynak": "Xin Wudai Shi 68 https://zh.wikisource.org/wiki/新五代史/卷68 ; Xin Wudai Shi 62 (Nan Tang shijia) https://zh.wikisource.org/wiki/新五代史/卷62 ; Xin Wudai Shi 62 (Nan Tang shijia); Xin Wudai Shi 68 (Min shijia); Xin Wudai Shi 67 (Wuyue shijia) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"Ağustos 946 (Jülyen; ay hassasiyeti; gün 30 kaynaktaki ay-günden)", "gun": "Ağustos 946 (günü bilinmiyor)",
   "kesinlik": "ay",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-003705","toprak":true, 
+ { "kimlik":"m-003705", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 947. Fuzhou: Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou) → Wuyue Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0947-01-01",
   "devlet": "wuyue",
   "taraflar": [
@@ -815,14 +815,14 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 947. Fuzhou: Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou) → Wuyue Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Fuzhou: Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou) → Wuyue Krallığı.",
   "kaynak": "Xin Wudai Shi 62 (Nan Tang shijia); Xin Wudai Shi 68 (Min shijia); Xin Wudai Shi 67 (Wuyue shijia) ; Xin Wudai Shi 67 (Wuyue shijia) https://zh.wikisource.org/wiki/新五代史/卷67 ; Song Shi 480 https://zh.wikisource.org/wiki/宋史/卷480 ; Song Shi 4 https://zh.wikisource.org/wiki/宋史/卷4 (standart tarih metinleri, zh.wikisource neşirleri)",
   "gun": "947",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
  },
- { "kimlik":"m-003713","toprak":true, 
+ { "kimlik":"m-003713", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 10 Mart 947 (Jülyen; ganzhi 辛未). Chang'an (Xi'an): Sonraki Jin (Shatuo, Beş Hanedan) → Sonraki Han (Shatuo, Beş Hanedan). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0947-03-10",
   "devlet": "sonraki-han-5hanedan",
   "taraflar": [
@@ -841,7 +841,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 10 Mart 947 (Jülyen; ganzhi 辛未). Chang'an (Xi'an): Sonraki Jin (Shatuo, Beş Hanedan) → Sonraki Han (Shatuo, Beş Hanedan). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Chang'an (Xi'an): Sonraki Jin (Shatuo, Beş Hanedan) → Sonraki Han (Shatuo, Beş Hanedan).",
   "kaynak": "Xin Wudai shi 60 · Xin Wudai shi 8 (新五代史/卷08) · Jiu Wudai shi 99 ; Xin Wudai shi 60 · Xin Wudai shi 10 (新五代史/卷10) · Jiu Wudai shi 100 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"10 Mart 947 (Jülyen; ganzhi 辛未)", "gun": "10 Mart 947 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -849,7 +849,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛未 → Jülyen 0947-03-10 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0947-03-15; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003743","toprak":true, 
+ { "kimlik":"m-003743", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 13 Şubat 951 (Jülyen; ganzhi 丁卯). Chang'an (Xi'an): Sonraki Han (Shatuo, Beş Hanedan) → Sonraki Zhou (Beş Hanedan). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0951-02-13",
   "devlet": "sonraki-zhou-5hanedan",
   "taraflar": [
@@ -868,7 +868,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 13 Şubat 951 (Jülyen; ganzhi 丁卯). Chang'an (Xi'an): Sonraki Han (Shatuo, Beş Hanedan) → Sonraki Zhou (Beş Hanedan). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Chang'an (Xi'an): Sonraki Han (Shatuo, Beş Hanedan) → Sonraki Zhou (Beş Hanedan).",
   "kaynak": "Xin Wudai shi 60 · Xin Wudai shi 10 (新五代史/卷10) · Jiu Wudai shi 100 ; Xin Wudai shi 60 · Xin Wudai shi 11 · Song shi 1 (宋史/卷1) (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"13 Şubat 951 (Jülyen; ganzhi 丁卯)", "gun": "13 Şubat 951 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -876,7 +876,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁卯 → Jülyen 0951-02-13 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0951-02-18; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003747","toprak":true, 
+ { "kimlik":"m-003747", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 17 Kasım 951 (Jülyen; ganzhi 甲辰). Changsha: Chu (Ma Chu) Krallığı → Güney Tang (Nan Tang) Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0951-11-17",
   "devlet": "guney-tang",
   "taraflar": [
@@ -895,7 +895,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 17 Kasım 951 (Jülyen; ganzhi 甲辰). Changsha: Chu (Ma Chu) Krallığı → Güney Tang (Nan Tang) Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Changsha: Chu (Ma Chu) Krallığı → Güney Tang (Nan Tang) Krallığı.",
   "kaynak": "Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Sima Guang, Zizhi Tongjian 259, zh.wikisource.org/wiki/資治通鑑/卷259 ; Sima Guang, Zizhi Tongjian 276, zh.wikisource.org/wiki/資治通鑑/卷276 ; Sima Guang, Zizhi Tongjian 290, zh.wikisource.org/wiki/資治通鑑/卷290 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Sima Guang, Zizhi Tongjian 291, zh.wikisource.org/wiki/資治通鑑/卷291 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"17 Kasım 951 (Jülyen; ganzhi 甲辰)", "gun": "17 Kasım 951 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -903,7 +903,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲辰 → Jülyen 0951-11-17 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0951-11-22; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003749","toprak":true, 
+ { "kimlik":"m-003749", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 4 Kasım 952 (Jülyen; ganzhi 丁酉). Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0952-11-04",
   "devlet": "hunan-wuping-rejimi",
   "taraflar": [
@@ -922,7 +922,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 4 Kasım 952 (Jülyen; ganzhi 丁酉). Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng).",
   "kaynak": "Sima Guang, Zizhi Tongjian 290, zh.wikisource.org/wiki/資治通鑑/卷290 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Sima Guang, Zizhi Tongjian 291, zh.wikisource.org/wiki/資治通鑑/卷291 ; Sima Guang, Zizhi Tongjian 291, zh.wikisource.org/wiki/資治通鑑/卷291 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Song Shi 1 (Taizu ji 1), zh.wikisource.org/wiki/宋史/卷001 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"4 Kasım 952 (Jülyen; ganzhi 丁酉)", "gun": "4 Kasım 952 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -930,7 +930,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 0952-11-04 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0952-11-09; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003820","toprak":true, 
+ { "kimlik":"m-003820", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 10 Mart 963 (Jülyen; ganzhi 乙未). Changsha: Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng) → Song Hanedanı (Çin). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0963-03-10",
   "devlet": "song",
   "taraflar": [
@@ -949,7 +949,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
    "konu-askeri",
    "cin-ms317"
   ],
-  "d": "Standart tarih metinlerinde tanıklı gün: 10 Mart 963 (Jülyen; ganzhi 乙未). Changsha: Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng) → Song Hanedanı (Çin). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.",
+  "d": "Changsha: Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng) → Song Hanedanı (Çin).",
   "kaynak": "Sima Guang, Zizhi Tongjian 291, zh.wikisource.org/wiki/資治通鑑/卷291 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Song Shi 1 (Taizu ji 1), zh.wikisource.org/wiki/宋史/卷001 (standart tarih metinleri, zh.wikisource neşirleri)",
   "ic_not_ham_gun":"10 Mart 963 (Jülyen; ganzhi 乙未)", "gun": "10 Mart 963 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -1038,7 +1038,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "BOLGE-cin 1368-04-01 incelemesi (15 Kasım 2026): DOGU-ASYA-0101: yerleşim ucu bu güne çekildi (Tongguan). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 (洪武元年 四月) → Jülyen 1368-05-13 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13; ay sınırı 八月朔 己巳 = 1368-09-13'ten geri sayıldı); 1582 öncesi gün Jülyen kalır"
  },
-{"kimlik":"m-991500","toprak":true,"t":"1367-12-03","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Yizhou Xu Da'ya kapılarını açtı; Ju, Haizhou ve Rizhao da Ming'e bağlandı","d":"Xu Da, Shandong seferinin ilk durağında Yizhou'yu kuşattı; şehri savunan Wang Xuan kapıları açıp teslim oldu. Komşu Ju, Haizhou ve Rizhao da art arda boyun eğdi. Haizhou, bugünkü Lianyungang'dır.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Rizhao","yer_id":"Rizhao","odak_yer":["Rizhao","Haizhou (Lianyungang)"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.27 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷027; 01.01.2027 okundu): «甲申，乃開西門…宣命出降»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Rizhao. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. DOGU-ASYA-0101: yeni nokta ya da düzeltilen dönem ucu için yer adları eklendi. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 甲申 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
+{"kimlik":"m-991500","toprak":true,"t":"1367-12-03","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Yizhou Xu Da'ya kapılarını açtı; Ju, Haizhou ve Rizhao da Ming'e bağlandı","d":"Xu Da, Shandong seferinin ilk durağında Yizhou'yu kuşattı; şehri savunan Wang Xuan kapıları açıp teslim oldu. Komşu Ju, Haizhou ve Rizhao da art arda boyun eğdi. Haizhou, bugünkü Lianyungang'dır.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Rizhao, Huai'an, Yancheng","yer_id":"Rizhao","odak_yer":["Rizhao","Haizhou (Lianyungang)"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.27 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷027; 01.01.2027 okundu): «甲申，乃開西門…宣命出降»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Rizhao. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. DOGU-ASYA-0101: yeni nokta ya da düzeltilen dönem ucu için yer adları eklendi. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGUASYA4-0101: yeni nokta adları «yer» alanına eklendi · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 甲申 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
 {"kimlik":"m-991501","toprak":true,"t":"1367-12-20","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Xu Da Yidu'yu aldı; Linzi ve Jiaozhou Ming'e geçti","d":"Xu Da, Shandong'un Yuan savunma merkezi Yidu'yu hücumla aldı. Ardından Linzi, Changle, Weizhou ve Jiaozhou'yu da topladı. Jiaozhou'ya bağlı Jimo ve Gaomi ilçeleri bu geçişle birlikte Ming'e girdi.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Linzi","yer_id":"Linzi","odak_yer":["Linzi","Jiaozhou (Kiaochow)","Jimo","Gaomi"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.27 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷027; 01.01.2027 okundu): «大將軍徐達師克益都…遂徇下壽光、臨淄、昌樂、高苑等縣，及濰膠、博興等州»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Linzi, Jiaozhou (Kiaochow), Jimo, Gaomi. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 辛丑 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
 {"kimlik":"m-991502","toprak":true,"t":"1367-12-26","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Kong Xixue Qufu'da Ming ordusunu karşıladı","d":"Konfüçyüs'ün 56. kuşaktan torunu Yansheng Dükü Kong Xixue, Qufu kaymakamıyla birlikte Ming generali Zhang Xingzu'nun karargâhına geldi. Yanzhou'nun doğusundaki ilçeler bunun üzerine teslim oldu.","tur":"fetih","onem":2,"dunya":2,"kapsam":"dis","yer":"Qufu","yer_id":"Qufu","odak_yer":["Qufu"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.28 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷028; 01.01.2027 okundu): «孔希學，聞大軍至，率曲阜縣尹孔希章…迎見興祖於軍門…兗州以東州縣皆來降»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Qufu. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 丁未 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
 {"kimlik":"m-991503","toprak":true,"t":"1367-12-28","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Jinan savaşmadan Ming'e teslim oldu","d":"Xu Da Jinan'a varınca Yuan komutanlarından bir bölümü halkı önüne katıp kaçtı, şehirde kalan Dorji Jinba kapıları açtı. Shandong'un merkezi Ming'e geçti.","tur":"fetih","onem":3,"dunya":1,"kapsam":"dis","yer":"Jinan","yer_id":"Jinan","odak_yer":["Jinan"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.28 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷028; 01.01.2027 okundu): «大將軍徐達至濟南…平章達朵兒只進巴等，以城降»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Jinan. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 己酉 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
@@ -1052,7 +1052,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
 {"kimlik":"m-991511","toprak":true,"t":"1368-04-09","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Ming donanması Chaozhou'ya vardı; He Zhen Guangdong'un mühürlerini gönderdi","d":"Liao Yongzhong'un donanması Chaozhou'ya yanaştı. Guangdong'u elinde tutan Yuan valisi He Zhen, mühürlerini ve bölgenin kayıtlarını buraya yolladı. Chaozhou ile kıyısındaki bugünkü Swatow Ming'e geçti.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Chaozhou","yer_id":"Chaozhou","odak_yer":["Chaozhou","Swatow (Shantou)"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.31 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷031; 01.01.2027 okundu): «征南將軍廖永忠舟師至潮州，何真遣其都事劉克佐詣軍門，上其印章并所部圖籍»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Chaozhou, Swatow (Shantou). İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 壬辰 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
 {"kimlik":"m-991512","toprak":true,"t":"1368-04-18","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"He Zhen teslim oldu, Kanton ve Guangdong Ming'e geçti","d":"Liao Yongzhong Kanton'un doğusundaki Dongguan'a vardığında Yuan valisi He Zhen memurlarıyla onu karşıladı. Karadan gelen Lu Zhongheng de Yingde ile Lianzhou'yu alıp Kanton'a ulaştı. Delta kıyısındaki Makao da bu dalgada el değiştirdi.","tur":"fetih","onem":3,"dunya":2,"kapsam":"dis","yer":"Kanton (Guangzhou)","yer_id":"Kanton (Guangzhou)","odak_yer":["Kanton (Guangzhou)","Makao (Macau)"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.31 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷031; 01.01.2027 okundu): «征南將軍廖永忠至廣州之東莞縣，何真率官屬迎見»; Ming shi j.2 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷2; 01.01.2027 okundu): «辛丑…廖永忠師至廣州，元守臣何真降，廣東平»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Kanton (Guangzhou), Makao (Macau). İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. DOGU-ASYA-0101 (2. tur): Şaoguan kendi maddesine ayrıldı (1365-02-06).","ic_not_takvim":"Çin ay-güneş takvimi gün adı 辛丑 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
 {"kimlik":"m-991513","toprak":true,"t":"1368-05-07","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Junzhou, Xuzhou ve Chenzhou komutanları teslim oldu; Xinzheng Ming'e geçti","d":"Orta Henan'daki Junzhou, Xuzhou ve Chenzhou'nun Yuan komutanları Xu Da'ya elçi gönderip boyun eğdi. Xinzheng o dönemde Junzhou'ya bağlıydı.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Xinzheng","yer_id":"Xinzheng","odak_yer":["Xinzheng"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.31 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷031; 01.01.2027 okundu): «元福昌守帥知院張興、鈞州守將哈剌魯、守許州右丞謝孚、陳州知院楊崇各遣人詣大將軍送款»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Xinzheng. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 庚申 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
-{"kimlik":"m-991514","toprak":true,"t":"1368-05-26","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Wuzhou savaşmadan Ming'e kapılarını açtı","d":"Liao Yongzhong ile Zhu Liangzu Guangxi sınırındaki Wuzhou'ya vardı. Yuan darugaçisi Baizhu memurlar ve yaşlılarla birlikte orduyu karşıladı.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Wuzhou","yer_id":"Wuzhou","odak_yer":["Wuzhou"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.32 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷032; 01.01.2027 okundu): «兵至梧州境，元達魯花赤拜住率官吏父老迎降»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Wuzhou. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 己卯 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
+{"kimlik":"m-991514","toprak":true,"t":"1368-05-26","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Wuzhou savaşmadan Ming'e kapılarını açtı","d":"Liao Yongzhong ile Zhu Liangzu Guangxi sınırındaki Wuzhou'ya vardı. Yuan darugaçisi Baizhu memurlar ve yaşlılarla birlikte orduyu karşıladı.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Wuzhou, Guiping (Xunzhou), Hezhou (Babu)","yer_id":"Wuzhou","odak_yer":["Wuzhou"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.32 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷032; 01.01.2027 okundu): «兵至梧州境，元達魯花赤拜住率官吏父老迎降»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Wuzhou. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGUASYA4-0101: yeni nokta adları «yer» alanına eklendi · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 己卯 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
 {"kimlik":"m-991515","toprak":true,"t":"1368-06-20","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Hainan ve Leizhou'nun Yuan komutanları Ming'e bağlandı","d":"Yuan'ın güney kıyı ve Hainan komutanı Luo Fu elçi gönderip boyun eğdi, adadaki Chen Qianfu onu izledi. Hainan'da Qiongzhou, Danzhou, Wanzhou ve Yazhou, ana karada Leizhou ile Beihai kıyısı Ming'e geçti.","tur":"fetih","onem":3,"dunya":1,"kapsam":"dis","yer":"Qiongzhou (Haikou)","yer_id":"Qiongzhou (Haikou)","odak_yer":["Qiongzhou (Haikou)","Danzhou (Zhonghe)","Yazhou (Yacheng)","Wanzhou (Wancheng)","Leizhou","Beihai (Pakhoi)"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.32 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷032; 01.01.2027 okundu): «元海南、海北道元帥羅福等遣使來降，海南分府元帥陳乾富亦相繼歸附»; Ming shi j.2 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷2; 01.01.2027 okundu): «六月…甲辰，海南、海北諸道降»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Qiongzhou (Haikou), Danzhou (Zhonghe), Yazhou (Yacheng), Wanzhou (Wancheng), Leizhou, Beihai (Pakhoi). İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 甲辰 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
 {"kimlik":"m-991516","toprak":true,"t":"1368-07-08","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Yang Jing ile Zhu Liangzu Jingjiang'ı (Guilin) aldı","d":"İki koldan kuşatılan Jingjiang düştü; Yuan valisi Yesür Ni esir alındı, yardımcılarından birçoğu intihar etti. Guangxi'nin merkezi bugünkü Guilin'dir.","tur":"fetih","onem":3,"dunya":1,"kapsam":"dis","yer":"Guilin","yer_id":"Guilin","odak_yer":["Guilin"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.32 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷032; 01.01.2027 okundu): «平章楊璟、參政朱亮祖等合兵攻靖江，克之，執元平章也兒吉尼»; Ming shi j.2 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷2; 01.01.2027 okundu): «壬戌，楊璟、朱亮祖克靖江»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Guilin. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 壬戌 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
 {"kimlik":"m-991517","toprak":true,"t":"1368-07-14","kesinlik":"gun","devlet":"ming-hanedani","taraflar":["yuan-hanedani","ming-hanedani"],"b":"Nanning Ming'e teslim edildi","d":"Liao Yongzhong yaklaşırken Yuan'ın tarım kolonisi komutanı Song Zhen, şehrin savunucularını yakalayıp Nanning'i Ming'e verdi.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Nanning","yer_id":"Nanning","odak_yer":["Nanning"],"etiket":["toprak-degisimi","konu-askeri","cin-ming-1368"],"kaynak":"Ming Taizu Shilu j.32 (zh.wikisource.org/wiki/大明太祖高皇帝實錄/卷032; 01.01.2027 okundu): «征南將軍廖永忠進師至南寧，元上浪屯田千戶宋真執其守將平章咬住…遣使詣降»","ic_not":"DOGU-ASYA-0101: eyalete tek gün yazan toplu kayıt şehir şehir ayrıldı. Yerler: Nanning. İkinci bağımsız akademik kaynak (Cambridge History of China c.7) okunmadı (abonelik). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş takvimi gün adı 戊辰 → Jülyen karşılığı (ganzhi/JDN hesabı; 庚午 = 1368-09-14 ile sınandı); 1582 öncesi gün Jülyen kalır"},
@@ -1090,7 +1090,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
 {"kimlik":"m-991541","toprak":true,"t":"1382-01-15","gun":"Ocak 1382","kesinlik":"ay","devlet":"ming-hanedani","taraflar":["kuzey-yuan","ming-hanedani"],"b":"Ming, Wumeng ve Jianchang'da vilayet kurdu","d":"Yunnan seferi sürerken Ming, kuzeydeki Yi beyliklerini de idare düzenine aldı. Wumeng (Zhaotong) ve Jianchang (Liangshan'da Xichang) 1382'nin ilk ayında vilayet yapıldı; yönetim yerel beylerde kaldı.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Kapsama 301 · Zhaotong (27.5°K 103.9°D)","yer_id":"Kapsama 301 · Zhaotong (27.5°K 103.9°D)","odak_yer":["Kapsama 301 · Zhaotong (27.5°K 103.9°D)","Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)"],"etiket":["toprak-degisimi","konu-askeri"],"kaynak":"Ming shi j.43 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷43; 01.01.2027 okundu): «烏蒙軍民府元烏蒙路…洪武十五年正月爲府»; Ming shi j.43 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷43; 01.01.2027 okundu): «元建昌路…洪武十五年正月爲府»","ic_not":"DOGU-ASYA-0101. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"洪武十五年正月辛巳朔 = Jülyen 1382-01-15; ay hassasiyeti"},
 {"kimlik":"m-991542","toprak":true,"t":"1639-01-01","gun":"1639","kesinlik":"yil","devlet":"qing-hanedani","taraflar":["qing-hanedani"],"b":"Sunid ve Abaga boyları Qing'e katıldı","d":"Çahar hanı Ligdan'dan kaçıp Halha'ya sığınan Sunid ve Abaga beyleri halklarıyla güneye dönüp Hong Taiji'ye bağlandı. Otlakları bugünkü Şilingol bozkırı ile Erenhot çevresidir; Qing ilerleyen yıllarda beylere prenslik unvanı verdi.","tur":"toprak-degisimi","onem":3,"dunya":1,"kapsam":"dis","yer":"Kapsama 348 · Şilingol bozkırı (44.0°K 116.1°D)","yer_id":"Kapsama 348 · Şilingol bozkırı (44.0°K 116.1°D)","odak_yer":["Kapsama 348 · Şilingol bozkırı (44.0°K 116.1°D)","Kapsama 348 · Erenhot çevresi (43.3°K 112.0°D)"],"etiket":["toprak-degisimi","konu-askeri"],"kaynak":"Qing shi gao j.519 (zh.wikisource.org/wiki/清史稿/卷519; 01.01.2027 okundu): «冬，騰機思、叟塞各率屬自喀爾喀來歸»; Qing shi gao j.519 (zh.wikisource.org/wiki/清史稿/卷519; 01.01.2027 okundu): «崇德四年，額齊格諾顏多爾濟自喀爾喀來歸»","ic_not":"DOGU-ASYA-0101. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"崇德四年 = 1639; yıl hassasiyeti"},
 {"kimlik":"m-991543","toprak":true,"t":"1644-01-06","kesinlik":"gun","devlet":"dashun","taraflar":["ming-hanedani","dashun"],"b":"Li Zicheng'in birlikleri Yulin, Ningxia ve Qingyang'ı aldı","d":"Xi'an'ı alan Li Zicheng kuzeye kol gönderdi. Yulin direndikten sonra düştü; ardından Ningxia (Yinchuan) ile Qingyang alındı, Qingyang'daki Ming prensi esir edildi. Çevredeki Pingliang ve Tianshui de bu dalgada Dashun denetimine girdi.","tur":"fetih","onem":3,"dunya":1,"kapsam":"dis","yer":"Yinchuan (Ningxia)","yer_id":"Yinchuan (Ningxia)","odak_yer":["Yinchuan (Ningxia)","Qingyang (Gansu)","Pingliang","Tianshui (Qinzhou)"],"etiket":["toprak-degisimi","konu-askeri"],"kaynak":"Ming shi j.24 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷24; 01.01.2027 okundu): «丁巳，李自成陷榆林…寧夏、慶陽相繼陷»","ic_not":"DOGU-ASYA-0101. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"崇禎十六年十一月丁巳 = Gregoryen 1644-01-06"},
-{"kimlik":"m-991544","toprak":true,"t":"1644-04-25","kesinlik":"gun","devlet":"guney-ming","taraflar":["ming-hanedani","guney-ming"],"b":"Pekin düşünce güneydeki Ming şehirleri direnişi sürdürdü","d":"Li Zicheng Pekin'i alıp Ming imparatoru intihar ettiğinde güneyin büyük bölümü hâlâ Ming memurlarındaydı. Kıyıda Haizhou, Qinling'in güneyinde Hanzhong, Sichuan'da Langzhong ve Mianyang; güneybatıda Zunyi, Anshun, Qujing, Zhaotong ve Liangshan Güney Ming'in parçası oldu.","tur":"toprak-degisimi","onem":3,"dunya":1,"kapsam":"dis","yer":"Zunyi (Bozhou)","yer_id":"Zunyi (Bozhou)","odak_yer":["Zunyi (Bozhou)","Qujing","Hanzhong"],"etiket":["toprak-degisimi","konu-askeri"],"kaynak":"Ming shi j.309 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷309; 01.01.2027 okundu): «自成歸西安，復遣賊陷漢中，降總兵趙光遠»; Ming shi j.24 (Pekin'in düşüşü)","ic_not":"DOGU-ASYA-0101. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş günü ganzhi/JDN hesabıyla çevrildi; 1582 öncesi Jülyen, sonrası Gregoryen"},
+{"kimlik":"m-991544","toprak":true,"t":"1644-04-25","kesinlik":"gun","devlet":"guney-ming","taraflar":["ming-hanedani","guney-ming"],"b":"Pekin düşünce güneydeki Ming şehirleri direnişi sürdürdü","d":"Li Zicheng Pekin'i alıp Ming imparatoru intihar ettiğinde güneyin büyük bölümü hâlâ Ming memurlarındaydı. Kıyıda Haizhou, Qinling'in güneyinde Hanzhong, Sichuan'da Langzhong ve Mianyang; güneybatıda Zunyi, Anshun, Qujing, Zhaotong ve Liangshan Güney Ming'in parçası oldu.","tur":"toprak-degisimi","onem":3,"dunya":1,"kapsam":"dis","yer":"Zunyi (Bozhou), Changde, Guiping (Xunzhou), Hezhou (Babu), Huai'an, Yancheng, Yueyang (Yuezhou)","yer_id":"Zunyi (Bozhou)","odak_yer":["Zunyi (Bozhou)","Qujing","Hanzhong"],"etiket":["toprak-degisimi","konu-askeri"],"kaynak":"Ming shi j.309 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷309; 01.01.2027 okundu): «自成歸西安，復遣賊陷漢中，降總兵趙光遠»; Ming shi j.24 (Pekin'in düşüşü)","ic_not":"DOGU-ASYA-0101. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGUASYA4-0101: yeni nokta adları «yer» alanına eklendi · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş günü ganzhi/JDN hesabıyla çevrildi; 1582 öncesi Jülyen, sonrası Gregoryen"},
 {"kimlik":"m-991545","toprak":true,"t":"1644-08-02","gun":"1644","kesinlik":"yil","devlet":"dashun","taraflar":["guney-ming","dashun"],"b":"Li Zicheng'in birlikleri Hanzhong'u aldı","d":"Pekin'den çekilip Xi'an'a dönen Li Zicheng güneye bir kol gönderdi. Hanzhong'daki Ming generali Zhao Guangyuan teslim oldu; Langzhong'a yürüyen birlik ise Zhang Xianzhong karşısında geri döndü.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Hanzhong","yer_id":"Hanzhong","odak_yer":["Hanzhong"],"etiket":["toprak-degisimi","konu-askeri"],"kaynak":"Ming shi j.309 (zh.wikisource.org/wiki/明史_(維基文庫點校本)/卷309; 01.01.2027 okundu): «自成歸西安，復遣賊陷漢中，降總兵趙光遠，進略保寧»","ic_not":"DOGU-ASYA-0101. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. DOGU-ASYA-0101 (2. tur): ay kaynakta yok; yıl hassasiyetine indirildi, 1644-08-02 yer tutucu gündür (haritadaki uçla birlikte).","ic_not_takvim":"順治元年 / 崇禎十七年 = 1644; yıl hassasiyeti"},
 {"kimlik":"m-991546","toprak":true,"t":"1658-06-28","kesinlik":"gun","devlet":"qing-hanedani","taraflar":["guney-ming","qing-hanedani"],"b":"Qing ordusu Guiyang'a girdi","d":"Luo Tuo ve Hong Chengchou komutasındaki Qing ordusu doğudan gelip Guiyang'ı aldı. Batıdaki Anshun da bu seferle Güney Ming'in elinden çıktı; Yunnan yolu açıldı.","tur":"fetih","onem":3,"dunya":1,"kapsam":"dis","yer":"Guiyang","yer_id":"Guiyang","odak_yer":["Guiyang","Anshun (Puding)"],"etiket":["toprak-degisimi","konu-askeri"],"kaynak":"Qing shi gao j.5 (zh.wikisource.org/wiki/清史稿/卷5; 01.01.2027 okundu): «甲子，官軍復沅靖，進取貴陽、平越、鎮遠等府»; Qing shi gao j.224 (zh.wikisource.org/wiki/清史稿/卷224; 01.01.2027 okundu): «兩軍會貴陽，進忠遁去»","ic_not":"DOGU-ASYA-0101. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş günü ganzhi/JDN hesabıyla çevrildi; 1582 öncesi Jülyen, sonrası Gregoryen"},
 {"kimlik":"m-991547","toprak":true,"t":"1658-07-02","kesinlik":"gun","devlet":"qing-hanedani","taraflar":["guney-ming","qing-hanedani"],"b":"Wu Sangui Zunyi'yi aldı","d":"Chongqing'den güneye inen Wu Sangui, Li Dingguo'nun komutanı Liu Zhengguo'yu Sanpo geçidinde yenip Zunyi'ye girdi.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Zunyi (Bozhou)","yer_id":"Zunyi (Bozhou)","odak_yer":["Zunyi (Bozhou)"],"etiket":["toprak-degisimi","konu-askeri"],"kaynak":"Qing shi gao j.5 (zh.wikisource.org/wiki/清史稿/卷5; 01.01.2027 okundu): «六月戊辰，吳三桂等敗李定國將劉正國於三坡，克遵義»","ic_not":"DOGU-ASYA-0101. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Çin ay-güneş günü ganzhi/JDN hesabıyla çevrildi; 1582 öncesi Jülyen, sonrası Gregoryen"},
@@ -1115,13 +1115,13 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
 {"kimlik":"m-991567","toprak":true,"t":"1659-03-07","kesinlik":"gun","devlet":"qing-hanedani","taraflar":["guney-ming","qing-hanedani"],"b":"Ming ordusu Dali'de yenildi, Yongli Birmanya sınırına kaçtı","d":"Kunming'in düşmesinden altı hafta sonra Qing ordusu batı Yunnan'daki Dali'de Ming kuvvetlerini bozdu. Yongli imparatoru ertesi gün Tengyue'ye, oradan Birmanya'ya kaçtı. Qing birlikleri onu kovalarken Yongchang'ı da aldı; şehrin alındığı gün bilinmediği için harita onu bu günde gösterir.","tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","yer":"Dali","yer_id":"Dali","odak_yer":["Dali","Dali Eski Kenti","Yongchang (Baoshan)"],"etiket":["toprak-degisimi","konu-askeri"],"kaynak":"A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period I (Washington 1943), «Chu Yu-lang», s. 193-194 (archive.org in.ernet.dli.2015.280001; 01.01.2027 okundu): «After the Ming troops were defeated at Tali, Yunnan (March 7), Chu Yu-lang fled the next day to T‘eng-yueh» · Qing shi gao j.474 (zh.wikisource.org/wiki/清史稿/卷474; 01.01.2027 okundu): «取騰越，追至南甸，乃振旅自永昌、大理、姚安還…及景東、蒙化、麗江、東川、鎮雄諸土司，先後來降»","ic_not":"DOGU-ASYA-0101 (2. tur): 7 Mart muharebenin günüdür, şehrin alındığı gün değil. Lijiang ve Jingdong için bu gün en erken sınırdır. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGU-ASYA2-0101: Lijiang ve Jingdong 1659-04-22'ye ayrıldı (m-991806); Yongchang buraya alındı.","ic_not_takvim":"Kaynak Gregoryen gün verir"},
 {"kimlik":"m-012607","toprak":true,"t":"1659-01-25","b":"Wu Sangui Yunnan'ı Qing adına aldı — Güney Ming'in son toprağı elden gitti","tur":"fetih","onem":4,"dunya":2,"kapsam":"ic","etiket":["fetih","konu-askeri","konu-siyasi","yunnan"],"yer_id":"Kunming","taraflar":["qing-hanedani","guney-ming"],"d":"Qing, Güney Ming direnişinin sığındığı Yunnan'a 1658-59 kışında üç koldan girdi; Ming'den dönme general Wu Sangui bölgeyi ele geçirip sonradan buranın vasal prensi oldu. Yongli İmparatoru sınırı aşıp Birmanya'ya kaçtı; Wu 1661'de peşinden gidip onu getirtti (idamı 1662'de ayrı maddededir). Böylece Çin'in içinde Ming adına tutunan son toprak parçası Qing'e geçti. Kuzeydeki Zhaotong yöresi de Kunming'le birlikte el değiştirdi; Qujing bir ay önce, Dali'deki Ming ordusu altı hafta sonra yenildi. Chuxiong, Tonghai, Lin'an, Mengzi, Kaihua, Yuanjiang ve Mianning'in günü ayrıca bilinmiyor, harita onları Kunming'le birlikte gösterir.","kaynak":"Lynn A. Struve, The Southern Ming, 1644–1662 (Yale UP, 1984) · Frederic Wakeman Jr., The Great Enterprise (California UP, 1985). · A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period I (Washington 1943), s. 193-194: «On January 25 Yunnanfu also fell to the Manchus» (archive.org in.ernet.dli.2015.280001; 01.01.2027 okundu) · Qing shi gao j.5 (zh.wikisource.org/wiki/清史稿/卷5; 01.01.2027 okundu): «庚子，多尼克雲南，以捷聞»","gun":"25 Ocak 1659","ic_not_gun":"1659 (gün bulunamadı; ay bile doğrulanamadı — sefer 1658 sonu–1659 başı) · LAB2-3112: önceki gün etiketi «1659»","ic_not_d":"Haritadaki Chuxiong · Jingdong · Kaihua · Lijiang · Lin'an · Mengzi (1659-01-07) ve Shunning · Tengchong · Baoshan (1659-04-22) kırılmalarını kapatır; iki ayrı günün ikisi de bu tek olaydan türer. 1646-48 arası Güney Ming'den Qing'e geçen Ganzhou · Hengyang · Chenzhou · Ji'an günleri kaynaksız kaldı — ölçülemedi.","ic_not_t":"LAB2-3112: t 1659-01-01 → 1659-01-25; dayanak: Tek kaynak: Hummel I (1943) «Chu Yu-lang» s. 193-194 — Ch'ü-ching 25 Aralık 1658, Yunnanfu 25 Ocak 1659, Tali 7 Mart 1659 Qing eline geçti; Yongli ertesi gün Tengyue'ye, oradan Birmanya'ya kaçtı. Struve 1984 ve Wakeman 1985 sayfaları açılmadı.","ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: Lynn A. Struve, The Southern Ming, 1644–1662 (Yale UP, 1984) · Frederic Wakeman Jr., The Great Enterprise (California UP, 1985). Sayfa verilmedi (açılmadı). · A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period I (Washington 1943), s. 193-194: «On January 25 Yunnanfu also fell to the Manchus»","ic_not":"DOGU-ASYA-0101 (2. tur): m-991548'in Kunming ve Zhaotong bölümü bu maddeye katıldı; madde haritanın kırılma evrenindeki dosyaya taşındı. Haritadaki 1659-01-30 uçları 1659-01-25'e çekildi; 01-30 haberin saraya vardığı gündür. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. Lijiang ve Jingdong m-991567'ye taşındı."},
 {"kimlik":"m-012756","toprak":true,"taraflar":["qing-hanedani","san-fan"],"t":"1673-12-28","b":"Üç Vasal İsyanı başladı: Wu Sangui Kunming'de ayaklandı","tur":"isyan","onem":4,"dunya":2,"kapsam":"ic","etiket":["isyan","askeri","konu-askeri","konu-isyan","toprak-degisimi"],"yer_id":"Kunming","d":"Kangxi'nin güneydeki üç askerî beyliği kaldırma kararı üzerine Wu Sangui Kunming'de ayaklandı, Yunnan valisi Zhu Guozhi'yi öldürttü. Guizhou'nun komutanı Li Benshen ve valisi Cao Shenji ona katıldı; Yunnan'da Qujing, Guizhou'da Guiyang, Anshun ve Zunyi Qing'den koptu. Sekiz yıl süren isyanın bastırılması, Qing'in güneyi tam denetime alışının dönüm noktası oldu.","kaynak":"Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «吳三桂反，殺雲南巡撫朱國治，貴州提督李本深、巡撫曹申吉俱降賊，總督甘文焜死之»; Qing shi gao j.474 (zh.wikisource.org/wiki/清史稿/卷474; 01.01.2027 okundu): «遣馬寶將兵前驅向貴陽，李本深謀應之» · The Cambridge History of China, cilt 9 (Cambridge UP)","kesinlik":"gun","devlet":"san-fan","odak_yer":["Kunming","Qujing","Guiyang"],"ic_not":"DOGU-ASYA-0101 (2. tur): üç ikiz birleşti: m-012756 (1673-12-01, gün yer tutucuydu), m-991549 ve m-025847 (künye kaydı, 1673-12-28). Sichuan ayrıldı (1674-03-01). Eski kaynak notu: bulunamadı — arandı, yok (\"toga-timur\" ve San Fan/Wu Sangui'ye özgü TDV maddesi bulunamadı). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"1673-12-28 isyanın günüdür (künye günüyle aynı); Qing shi gao j.6 olayı 12. ayın haberleri arasında anar"},
-{"kimlik":"m-991801","toprak":true,"tur":"fetih","onem":3,"dunya":1,"kapsam":"dis","etiket":["toprak-degisimi","konu-askeri"],"t":"1674-03-26","kesinlik":"gun","devlet":"san-fan","taraflar":["san-fan","qing-hanedani"],"b":"Wu Sangui Changsha'yı aldı","d":"Wu Sangui'nin ordusu Hunan'ın merkezi Changsha'yı aldı; şehirdeki Qing subayı Huang Zhengqing ona katıldı. Güneydeki Hengyang ve Chenzhou da isyancıların eline geçti.","yer":"Changsha","yer_id":"Changsha","odak_yer":["Changsha","Hengyang (Hengzhou)","Chenzhou (Hunan)"],"kaynak":"Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «甲寅，吳三桂陷長沙，副將黃正卿叛應之，旁陷衡州»","ic_not_takvim":"Kangxi 13, 2. ay 甲寅 = 1674-03-26 (Gregoryen)","ic_not":"DOGU-ASYA2-0101: Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
+{"kimlik":"m-991801","toprak":true,"tur":"fetih","onem":3,"dunya":1,"kapsam":"dis","etiket":["toprak-degisimi","konu-askeri"],"t":"1674-03-26","kesinlik":"gun","devlet":"san-fan","taraflar":["san-fan","qing-hanedani"],"b":"Wu Sangui Changsha'yı aldı","d":"Wu Sangui'nin ordusu Hunan'ın merkezi Changsha'yı aldı; şehirdeki Qing subayı Huang Zhengqing ona katıldı. Güneydeki Hengyang ve Chenzhou da isyancıların eline geçti.","yer":"Changsha, Changde, Yueyang (Yuezhou)","yer_id":"Changsha","odak_yer":["Changsha","Hengyang (Hengzhou)","Chenzhou (Hunan)"],"kaynak":"Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «甲寅，吳三桂陷長沙，副將黃正卿叛應之，旁陷衡州»","ic_not_takvim":"Kangxi 13, 2. ay 甲寅 = 1674-03-26 (Gregoryen)","ic_not":"DOGU-ASYA2-0101: Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGUASYA4-0101: yeni nokta adları «yer» alanına eklendi · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
 {"kimlik":"m-991802","toprak":true,"tur":"isyan","onem":3,"dunya":1,"kapsam":"dis","etiket":["toprak-degisimi","konu-askeri"],"t":"1674-04-02","kesinlik":"gun","devlet":"san-fan","taraflar":["san-fan","qing-hanedani"],"b":"Sun Yanling Guangxi'yi Qing'e karşı ayaklandırdı","d":"Guilin'deki Qing komutanı Sun Yanling, Wu Sangui'nin yanına geçti; komutan Wang Yongnian'ı öldürdü, vali Ma Xiongzhen'i hapsetti. Guangxi'nin başlıca şehirleri Guilin ve Nanning isyancıların eline geçti.","yer":"Guilin","yer_id":"Guilin","odak_yer":["Guilin","Nanning"],"kaynak":"Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «辛酉…孫延齡以廣西叛，殺都統王永年，執巡撫馬雄鎮幽之»","ic_not":"DOGU-ASYA2-0101: Nanning için ayrı gün bulunamadı; eyalet günü yazıldı. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Kangxi 13, 2. ay 辛酉 = 1674-04-02 (Gregoryen)"},
-{"kimlik":"m-991803","toprak":true,"tur":"fetih","onem":3,"dunya":1,"kapsam":"dis","etiket":["toprak-degisimi","konu-askeri"],"t":"1679-03-10","kesinlik":"gun","devlet":"qing-hanedani","taraflar":["san-fan","qing-hanedani"],"b":"Qing ordusu Changsha'yı geri aldı","d":"Prens Yolo, Wu Sangui'nin ölümünden birkaç ay sonra Changsha'yı geri aldı. İki hafta sonra Hengyang ve Chenzhou da Qing'e döndü; Hunan'daki isyan cephesi çöktü.","yer":"Changsha","yer_id":"Changsha","odak_yer":["Changsha","Hengyang (Hengzhou)","Chenzhou (Hunan)"],"kaynak":"Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «甲子，岳樂復長沙» · Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «戊寅，簡親王喇布遣前鋒統領希佛復衡州»","ic_not_takvim":"Kangxi 18, 1. ay 甲子 = 1679-03-10 (Gregoryen)","ic_not":"DOGU-ASYA2-0101: Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
+{"kimlik":"m-991803","toprak":true,"tur":"fetih","onem":3,"dunya":1,"kapsam":"dis","etiket":["toprak-degisimi","konu-askeri"],"t":"1679-03-10","kesinlik":"gun","devlet":"qing-hanedani","taraflar":["san-fan","qing-hanedani"],"b":"Qing ordusu Changsha'yı geri aldı","d":"Prens Yolo, Wu Sangui'nin ölümünden birkaç ay sonra Changsha'yı geri aldı. İki hafta sonra Hengyang ve Chenzhou da Qing'e döndü; Hunan'daki isyan cephesi çöktü.","yer":"Changsha, Changde, Yueyang (Yuezhou)","yer_id":"Changsha","odak_yer":["Changsha","Hengyang (Hengzhou)","Chenzhou (Hunan)"],"kaynak":"Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «甲子，岳樂復長沙» · Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «戊寅，簡親王喇布遣前鋒統領希佛復衡州»","ic_not_takvim":"Kangxi 18, 1. ay 甲子 = 1679-03-10 (Gregoryen)","ic_not":"DOGU-ASYA2-0101: Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGUASYA4-0101: yeni nokta adları «yer» alanına eklendi · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
 {"kimlik":"m-991804","toprak":false,"tur":"savas","onem":2,"dunya":1,"kapsam":"dis","etiket":["konu-askeri"],"t":"1679-08-28","kesinlik":"gun","devlet":"qing-hanedani","taraflar":["san-fan","qing-hanedani"],"b":"Nanning kuşatması kırıldı","d":"Wuzhou'da yenilen Wu Shicong, baharda Qing'e teslim olan Nanning'i kuşattı; şehir düşmek üzereydi. Manggitu hasta yatağından kalkıp ordusunu yetiştirdi, Echu öncü birlikle düşman hattını yardı. Ağır yaralanan Wu Shicong birkaç on atlıyla dağlara kaçtı.","yer":"Nanning","yer_id":"Nanning","odak_yer":["Nanning"],"kaynak":"Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «乙卯，額楚敗吳世琮於南寧，世琮遁» · Qing shi gao j.254 (daizhige.org 清史稿/卷254; 01.01.2027 okundu): «城幾陷…世琮負重傷，以數十騎越山遁。南寧圍解»","ic_not_takvim":"Kangxi 18, 7. ay 乙卯 = 1679-08-28 (Gregoryen)","ic_not":"DOGU-ASYA2-0101: Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
 {"kimlik":"m-991805","toprak":true,"tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","etiket":["toprak-degisimi","konu-askeri"],"t":"1679-03-12","kesinlik":"ay","devlet":"qing-hanedani","taraflar":["san-fan","qing-hanedani"],"b":"Qing Guilin'i geri aldı, Nanning teslim oldu","d":"Wu Sangui'nin kardeş torunu Wu Shicong, Wuzhou'ya saldırdı ama Manggitu ile Fu Honglie'nin ordularına yenildi. Qing bu zaferden sonra Guilin'i geri aldı; Wu'nun komutanlarından Ma Chengyin de Nanning'i Qing'e teslim etti. Kaynak yalnız mevsimi verir (1679 baharı). Kangxi sonbaharda Prens Labu'yu Guilin'i korumakla görevlendirdi.","yer":"Guilin","yer_id":"Guilin","odak_yer":["Guilin","Nanning"],"kaynak":"Qing shi gao j.254 (daizhige.org 清史稿/卷254; 01.01.2027 okundu): «十八年春…世琮犯梧州…與戰，賊敗去，遂復桂林» · Qing shi gao j.254 (daizhige.org 清史稿/卷254; 01.01.2027 okundu): «三桂將馬承廕以南寧來降，世琮自梧州敗歸，併力攻南寧» · Qing shi gao j.6 (zh.wikisource.org/wiki/清史稿/卷6; 01.01.2027 okundu): «二月丙寅，傅弘烈戰吳世琮於梧州，賊遁»","ic_not_takvim":"Kangxi 18, 2. ay 丙寅 = 1679-03-12 (Gregoryen): Wuzhou muharebesi, en erken sınır","ic_not":"DOGU-ASYA2-0101: Guilin ve Nanning'in kendi günü bulunamadı. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
 {"kimlik":"m-991806","toprak":true,"tur":"toprak-kazanc","onem":2,"dunya":1,"kapsam":"dis","etiket":["toprak-degisimi","konu-askeri"],"t":"1659-04-22","kesinlik":"ay","devlet":"qing-hanedani","taraflar":["guney-ming","qing-hanedani"],"b":"Batı Yunnan'ın yerli beyleri Qing'e boyun eğdi","d":"Jingdong beyi Tao Dou teslim oldu; Lijiang, Menghua, Dongchuan ve Zhenxiong beyleri de Qing'e bağlandı. Shunning'in teslim günü bilinmiyor. Kaynak yalnız ayı verir (Nisan-Mayıs 1659).","yer":"Lijiang, Jingdong, Shunning","yer_id":"Lijiang","odak_yer":["Lijiang","Jingdong","Shunning (Fengqing)"],"kaynak":"Xu Mingji shi benmo (續明紀事本末) j.12 (zh.wikisource.org; 01.01.2027 okundu): «閏三月，尚善、吳三桂下姚安諸府…景東土知府陶斗降，蒙化、麗江、東川、鎮雄諸土司皆降»","ic_not":"DOGU-ASYA2-0101: Shunning'e özgü cümle bulunamadı; aynı seferin ayı yazılıdır. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Shunzhi 16, artık 3. ayın ilk günü = 1659-04-22 (Gregoryen)"},
-{"kimlik":"m-991807","toprak":true,"tur":"antlasma","onem":4,"dunya":3,"kapsam":"dis","etiket":["antlasma","toprak-degisimi","konu-diplomasi"],"t":"1895-11-08","kesinlik":"gun","devlet":"qing-hanedani","taraflar":["meiji-japonya","qing-hanedani"],"b":"Japonya Liaodong yarımadasını Çin'e geri verdi","d":"Pekin'de imzalanan antlaşmayla Japonya, Şimonoseki'de aldığı güney Fengtian'ı 30 milyon tael karşılığında Qing'e iade etti. Lüşun (Port Arthur), Fenghuangcheng, Haicheng ve Yingkou yeniden Çin'in oldu. Japon birlikleri ödemeden sonra üç ay içinde çekilecekti.","yer":"Liaodong","yer_id":"Lüşun (Port Arthur)","odak_yer":["Lüşun (Port Arthur)","Fenghuangcheng (Fengcheng)"],"kaynak":"J. V. A. MacMurray (ed.), Treaties and Agreements with and concerning China 1894-1919, c. I (New York 1921; archive.org treatiesagreemen01macm, 01.01.2027 okundu), no. 1895/10, s. 50-52: «Japan retrocedes to China in perpetuity and full sovereignty the southern portion of the Province of Feng-Tien … Done at Peking, this 8th day of the 11th month»","ic_not":"DOGU-ASYA2-0101: Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
+{"kimlik":"m-991807","toprak":true,"tur":"antlasma","onem":4,"dunya":3,"kapsam":"dis","etiket":["antlasma","toprak-degisimi","konu-diplomasi"],"t":"1895-11-08","kesinlik":"gun","devlet":"qing-hanedani","taraflar":["meiji-japonya","qing-hanedani"],"b":"Japonya Liaodong yarımadasını Çin'e geri verdi","d":"Pekin'de imzalanan antlaşmayla Japonya, Şimonoseki'de aldığı güney Fengtian'ı 30 milyon tael karşılığında Qing'e iade etti. Lüşun (Port Arthur), Fenghuangcheng, Haicheng ve Yingkou yeniden Çin'in oldu. Japon birlikleri ödemeden sonra üç ay içinde çekilecekti.","yer":"Liaodong, Dandong (Andong)","yer_id":"Lüşun (Port Arthur)","odak_yer":["Lüşun (Port Arthur)","Fenghuangcheng (Fengcheng)"],"kaynak":"J. V. A. MacMurray (ed.), Treaties and Agreements with and concerning China 1894-1919, c. I (New York 1921; archive.org treatiesagreemen01macm, 01.01.2027 okundu), no. 1895/10, s. 50-52: «Japan retrocedes to China in perpetuity and full sovereignty the southern portion of the Province of Feng-Tien … Done at Peking, this 8th day of the 11th month»","ic_not":"DOGU-ASYA2-0101: Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
 {"kimlik":"m-991808","toprak":true,"tur":"antlasma","onem":3,"dunya":2,"kapsam":"dis","etiket":["antlasma","toprak-degisimi","konu-diplomasi"],"t":"1898-04-10","kesinlik":"gun","devlet":"fransa-cumhuriyet","taraflar":["qing-hanedani","fransa-cumhuriyet"],"b":"Fransa Guangzhouwan'ı 99 yıllığına kiraladı","d":"Qing hükûmeti, Leizhou yarımadasının doğusundaki Guangzhouwan körfezini deniz üssü ve kömür deposu kurması için Fransa'ya kiraladı; anlaşma 10 Nisan 1898'de karşılıklı notalarla yapıldı. Sınırları belirleyen ayrıntılı sözleşme 16 Kasım 1899'da imzalandı, Çin bunu 1900'de onayladı. Körfezin kıyısında bugün Zhanjiang şehri vardır.","yer":"Guangzhouwan (Zhanjiang)","yer_id":"Zhanjiang (Guangzhouwan)","odak_yer":["Zhanjiang (Guangzhouwan)","Leizhou"],"kaynak":"J. V. A. MacMurray (ed.), Treaties and Agreements with and concerning China 1894-1919, c. I (New York 1921; archive.org treatiesagreemen01macm, 01.01.2027 okundu), no. 1898/7: «The Chinese Government, in consideration of its friendship for France, leases the bay of Kuang-chou-wan, for 99 years, to the French Government» · J. V. A. MacMurray (ed.), Treaties and Agreements with and concerning China 1894-1919, c. I (New York 1921; archive.org treatiesagreemen01macm, 01.01.2027 okundu), no. 1898/10, s. 128-129: «The territory shall be governed and administered during the 99 years of the lease by France alone» · Convention du 18 août 1945 (Digithèque MJP, mjp.univ-perp.fr/constit/ktw.htm; 01.01.2027 okundu): «La Convention franco-chinoise du 16 novembre 1899 est abrogée» — bölgenin Çin yönetimine dönüşü, uygulama 20 Kasım 1945","ic_not":"DOGU-ASYA2-0101: Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
 {"kimlik":"m-991809","toprak":true,"tur":"antlasma","onem":2,"dunya":1,"kapsam":"dis","etiket":["antlasma","toprak-degisimi","konu-diplomasi"],"t":"1945-08-18","kesinlik":"gun","devlet":"cin-cumhuriyeti","taraflar":["fransa-cumhuriyet","cin-cumhuriyeti","meiji-japonya"],"b":"Fransa Guangzhouwan'ı Çin'e geri verdi","d":"Fransa ile Çin, 18 Ağustos 1945'te kira sözleşmesini sona erdiren bir antlaşma imzaladı. Japonya'nın 1943'te işgal ettiği bölge Çin yönetimine döndü; devir 20 Kasım 1945'te tamamlandı. Burada Zhanjiang şehri kuruldu.","yer":"Zhanjiang","yer_id":"Zhanjiang (Guangzhouwan)","odak_yer":["Zhanjiang (Guangzhouwan)"],"kaynak":"Convention du 18 août 1945 (Digithèque MJP, mjp.univ-perp.fr/constit/ktw.htm; 01.01.2027 okundu): «La Convention franco-chinoise du 16 novembre 1899 est abrogée» — bölgenin Çin yönetimine dönüşü, uygulama 20 Kasım 1945 · kotobank.jp/word/広州湾 (改訂新版 世界大百科事典) (01.01.2027 okundu): «43年日本が占領した。日中戦争の終結後回収され，湛江市が置かれた»","ic_not":"DOGU-ASYA2-0101: Nihon Kokugo Daijiten iadeyi 1946'ya koyar; imza günü esas alındı. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."},
 {"kimlik":"m-991821","toprak":true,"tur":"fetih","onem":2,"dunya":1,"kapsam":"dis","etiket":["toprak-degisimi","konu-askeri"],"t":"1878-01-01","kesinlik":"ay","devlet":"qing-hanedani","taraflar":["yakub-beg","qing-hanedani"],"b":"Hotan ve Keriya Qing'e teslim oldu","d":"Kaşgar'ın düşmesinden sonra Hotan'daki Müslüman yönetim direnmeden boyun eğdi; doğusundaki Keriya da onunla birlikte Qing'e geçti. Haber Pekin'de 22 Şubat 1878'de kayda girdi; teslimin günü bilinmiyor.","yer":"Hotan","yer_id":"Hotan","odak_yer":["Hotan","Keriya (Yutian)"],"kaynak":"Qing shi gao j.23 (zh.wikisource.org/wiki/清史稿/卷23; 01.01.2027 okundu): «辛未…西軍復葉爾羌、喀什噶爾，和闐回眾降» · BEYAN: bu, haberin saraya kayıt günüdür (22 Şubat 1878); teslimin günü bilinmiyor, kış başı yazıldı","ic_not":"DOGU-ASYA2-0101: Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}

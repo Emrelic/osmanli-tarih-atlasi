@@ -138,13 +138,13 @@ window.KRONOLOJI_CIN = [
   kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
 
-{ kimlik:"m-008641","toprak":true,  taraflar:["yuan-hanedani","ming-hanedani"], t:"1368-01-23", b:"Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi", tur:"kurulus",
+{ kimlik:"m-008641", "ic_not": "DOGUASYA4-0101: yeni nokta adları «yer» alanına eklendi · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", "yer": "Changde, Yueyang (Yuezhou)","toprak":true,  taraflar:["yuan-hanedani","ming-hanedani"], t:"1368-01-23", b:"Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","kurulus","konu-siyasi","konu-hanedan"],
   yer_id:"Nanking (Nanjing)",
   d:"Köylü kökenli isyan önderi Zhu Yuanzhang, Nanjing'de tahta çıkıp Ming hanedanını ilan etti ve Hongwu (\"Geniş Askerî Güç\") devrini başlattı. Devlet, Yuan-Moğol yönetiminden sonra Çin hanedanına geri dönüşü simgeliyordu.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-008645","toprak":true,  taraflar:["ming-hanedani"], t:"1368-09-14", b:"Ming orduları Pekin'i aldı, Yuan sarayı kuzeye çekildi", tur:"toprak-kazanc",
+{ kimlik:"m-008645", "yer": "Pekin (Hanbalık), Dandong (Andong)","toprak":true,  taraflar:["ming-hanedani"], t:"1368-09-14", b:"Ming orduları Pekin'i aldı, Yuan sarayı kuzeye çekildi", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri","konu-imar"],
   yer_id:"Pekin (Hanbalık)",
   d:"Ming orduları Hanbalık'a (Pekin) girdi; son Yuan imparatoru Toghon Temür saray erkânıyla bozkıra çekilerek Kuzey Yuan hanlığını sürdürdü. Çin toprağının Moğol yönetiminden çıkışı bu günle tamamlandı.",
@@ -396,13 +396,13 @@ window.KRONOLOJI_CIN = [
   d:"Ming valisi, kuşatmacı Li Zicheng kuvvetlerini boğmak için Sarı Nehir seddini bilerek patlattı; taşkın hem şehri hem kuşatmacıları vurup on binlerce sivilin ölümüne yol açtı. Felaket, çöküş sürecindeki Ming devletinin çaresizliğini simgeliyordu.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ taraflar: ["dashun", "ming-hanedani"], kimlik:"m-012451","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025679 1644-04-25 «Li Zicheng'in köylü ordusu Pekin'i aldı, son imparator intihar etti (Güney Ming 1662'ye dek direndi)» (data/devletler.js)","toprak":true,  t:"1644-04-25", b:"Li Zicheng Pekin'i aldı, son Ming imparatoru intihar etti", tur:"son",
+{ taraflar: ["dashun", "ming-hanedani"], "yer": "Pekin (Hanbalık), Datong, Kalgan (Zhangjiakou)", "ic_not": "DOGUASYA4-0101: silinen ikiz m-025678 1644-04-25 «Pekin'i ele geçirdi, Ming hanedanı sona erdi» (devletler.js); kaynağı: None · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGUASYA4-0101: önceki d'nin kaynaksız cümleleri çıkarıldı (Ming'in çöküş sebepleri, 1662'ye dek direniş); yeni metin Hummel, «Chu Yu-chien» ve «Chiang Hsiang» maddelerinden · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", kimlik:"m-012451","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025679 1644-04-25 «Li Zicheng'in köylü ordusu Pekin'i aldı, son imparator intihar etti (Güney Ming 1662'ye dek direndi)» (data/devletler.js)","toprak":true,  t:"1644-04-25", b:"Li Zicheng Pekin'i aldı, son Ming imparatoru intihar etti", tur:"son",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi"],
   yer_id:"Pekin (Hanbalık)",
-  d:"Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen, sarayın arkasındaki tepede kendini astı. Ming'in üç asırlık hâkimiyeti, hem iç isyan hem malî çöküşün birleşimiyle böyle sona erdi. Güneyde Ming adına direniş 1662'ye dek sürdü.",
-  kaynak:"cin--ulke" },
+  d:"Li Zicheng'in orduları 23 Nisan 1644'te Pekin'i kuşattı. Şehir düşerken son Ming imparatoru Chongzhen 25 Nisan'da Kömür Tepesi'nde kendini astı; Pekin haziran başına dek Li'nin elinde kaldı. Yol üstündeki Xuanhua'nın komutanı Jiang Xiang Li'ye teslim olmuştu; Datong da Li'nin yandaşlarının elindeydi.",
+  kaynak:"A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period (Washington 1943-44; archive.org in.ernet.dli.2015.280001-2, okundu), «Chiang Hsiang»: Hsüan-hua komutanı Li'nin Pekin yürüyüşünde teslim oldu; üç ay sonra «to attack Li's adherents in Shansi and to capture the city of Ta-t'ung» · eski alan: cin--ulke" },
 
-{ taraflar: ["qing-hanedani", "dashun"], kimlik:"m-012453","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025680 1644-06-06 «Pekin'i alarak Çin'e hâkim oldu» (data/devletler.js)","toprak":true,  t:"1644-06-06", b:"Qing orduları Pekin'i aldı, Dorgon nâip oldu", tur:"toprak-kazanc",
+{ taraflar: ["qing-hanedani", "dashun"], "yer": "Pekin (Hanbalık), Kalgan (Zhangjiakou)", kimlik:"m-012453","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025680 1644-06-06 «Pekin'i alarak Çin'e hâkim oldu» (data/devletler.js)","toprak":true,  t:"1644-06-06", b:"Qing orduları Pekin'i aldı, Dorgon nâip oldu", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Pekin (Hanbalık)",
   d:"Ming generali Wu Sangui'nin Şanhaiguan geçidini açmasıyla Qing orduları Pekin'e girip Li Zicheng'i kovdu. Nâip Dorgon, küçük yaştaki Shunzhi İmparatoru adına fiilî yönetimi ele aldı ve Çin'in tamamına yayılacak fetih başladı.",
@@ -682,7 +682,7 @@ window.KRONOLOJI_CIN = [
   d:"Zongli Yamen'e bağlı olarak açılan Tongwen Guan, diplomatlar ve tercümanlar yetiştirmek üzere Batı dilleri ve fen bilimleri öğretti. Okul, Çin'in modern eğitim kurumlarının ilk örneklerinden biri oldu.",
   kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-015812","toprak":true,  taraflar:["qing-hanedani"], t:"1864-07-19", b:"Nanjing geri alındı — Taiping İsyanı bastırıldı", tur:"son",
+{ kimlik:"m-015812", "yer": "Nanking (Nanjing), Wuhu","toprak":true,  taraflar:["qing-hanedani"], t:"1864-07-19", b:"Nanjing geri alındı — Taiping İsyanı bastırıldı", tur:"son",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi","konu-isyan"],
   yer_id:"Nanking (Nanjing)",
   d:"Zeng Guofan'ın Hunan ordusu on bir yıllık kuşatmanın ardından Tianjing'i (Nanjing) geri aldı; şehir düşerken sistematik bir katliam yaşandı. On dört yıl süren isyan, tahminen yirmi milyonu aşkın can kaybıyla insanlık tarihinin en kanlı iç savaşlarından biri olarak kapandı.",

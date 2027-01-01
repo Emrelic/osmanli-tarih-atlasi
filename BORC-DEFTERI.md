@@ -6050,3 +6050,19 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
 - [ ] B-ISG-0101D-1: Buşehr 1856-57 İngiliz işgali haritada yok (m-039054 toprak:false). Gereken: giriş ve tahliye günü okunmuş kaynaktan; sonra yerlesimler'e isg ingiltere.
+
+### DUZELT-DOGUASYA4-0101 (1.01.2027)
+- [ ] B-DOGUASYA4-0101-01 (koşu): bu paketteki harita değişiklikleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. Tam denetle, paketle ve damga koşturulmadı.
+- [ ] B-DOGUASYA4-0101-02 (motor/künye kararı bekliyor): 1 Ekim 1949'dan önce alınan Çin şehirleri (Shenyang 2.11.1948, Nanking 23.04, Taiyuan 24.04, Hangzhou 3.05, Wuhan 16-17.05, Xi'an 20.05, Nanchang 22.05, Şanghay 27.05, Changsha 4.08, Fuzhou 17.08, Lanzhou 26.08, Xining 5.09, Yinchuan 23.09.1949) haritada 1 Ekim'de geçiyor; öncesi için künye ve boya yok: denetim/MOTOR-LISTE-DOGUASYA4-0101.md. Pekin'in kendi günü okunmadı.
+- [ ] B-DOGUASYA4-0101-03 (bulunamadı/okunmadı): Port Arthur'dan Sovyet çekilmesinin 1955'teki günü (Treccani ve Mypedia yalnız yıl verir); 1945'teki Sovyet girişinin günü. Harita 2 Eylül 1945 - 1 Ocak 1955 gösteriyor, yani 1955 ayları eksik kalabilir.
+- [ ] B-DOGUASYA4-0101-04 (denenmedi): Çin Sovyet Cumhuriyeti'nin 1934-37 toprağı (Bao'an, Yan'an) ve Kuomintang'ın Ruijin'e giriş günü. Ruijin 10 Ekim 1934'te geçiyor.
+- [ ] B-DOGUASYA4-0101-05 (denenmedi; zh.wikisource kapalı): Dashun'un Baoding, Zhengding, Luoyang, Kaifeng, Datong ve Kalgan günleri. Datong ve Kalgan için 25 Nisan 1644 en geç uçtur (Hummel, «Chiang Hsiang»).
+- [ ] B-DOGUASYA4-0101-06 (denenmedi): 1962 Çin-Hint savaşında Tawang ve Aksai Chin için nokta ve isg; GeoNames cities500'de Tawang yok, ülke dosyası indirilmedi. 20 Ekim günü okunan kaynakta yok (yalnız Ekim 1962).
+- [ ] B-DOGUASYA4-0101-07 (bulunamadı): Yibin (Xuzhou) 1645 sonunda yeniden Daxi'ye geçti, 1646 baharında alındı (m-955002 notu); iki gün de kaynakta yok, harita kesintisiz Güney Ming.
+- [ ] B-DOGUASYA4-0101-08 (denenmedi): Taichung, Yilan ve Hualien'in Hollanda devrindeki sahipliği; boşluk duruyor.
+- [ ] B-DOGUASYA4-0101-09 (denenmedi): m-030923 (Makao 1974) yalnız yıl; Chan 2003 okunmadı.
+- [ ] B-DOGUASYA4-0101-10 (okunmadı): gün eski kayıttan kaldı, okunan kaynak yalnız yıl ya da ay verir: m-029759 (10 Kasım 1944), m-031170 (26 Ekim 1979), m-029101 (11 Nisan 1919), m-030844 (25 Ekim 1971), m-030123 (19 Ekim 1950).
+- [ ] B-DOGUASYA4-0101-11 (bulunamadı): yeni noktaların zinciri abi merkezden alındı, kendi günleri okunmadı: Gwangju, Daejeon, Jinju, Sokcho, Dandong, Tamsui, Yoshino, Matsumoto, Yueyang, Changde, Hezhou, Guiping, Huai'an, Yancheng. Yueyang, Changde, Huai'an ve Yancheng'in 1938-45 Japon işgali yazılmadı; Hezhou ile Guiping'in 1652'de Qing'e geçişinin maddesi yok (Wuzhou'da da yok).
+- [ ] B-DOGUASYA4-0101-12 (okunmadı): Wuhu'nun Taiping dönemi (19 Mart 1853 - 19 Temmuz 1864) ve Shaoxing'in 1861-63 Taiping dönemi.
+- [ ] B-DOGUASYA4-0101-13 (açık): okura görünen editör notu taşıyan öteki maddeler (çoğu Doğu Asya dışında) denetim/EDITOR-NOTU-LISTE-DOGUASYA4-0101.tsv'de; düzeltilmedi.
+- [ ] B-DOGUASYA4-0101-14 (açılamadı): history.army.mil ve jds.cssn.cn 403 verdi; ikinci istek gönderilmedi. Kuzeydoğu Çin'de Tsitsihar, Changchun ve Cilin'in Sovyet çekilme günleri için jilinlib ve Keesing metinleri bu oturumda okunmadı, alıntılar eski kayıttan.

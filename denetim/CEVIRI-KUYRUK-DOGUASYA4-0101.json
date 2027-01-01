@@ -1,0 +1,993 @@
+{
+ "not": "DOGUASYA4-0101: b/d/t tabana (e2765ce70c) karşı farktan üretildi; silinen kayıtların çevirisi kaldırılır",
+ "maddeler": [
+  {
+   "kimlik": "m-025787",
+   "dosya": "data/devletler.js",
+   "t": "1661-04-30",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-023820",
+   "dosya": "data/devletler.js",
+   "t": "1334-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-027632",
+   "dosya": "data/devletler.js",
+   "t": "1856-01-01",
+   "islem": "degisti",
+   "eski_t": "1855-01-01"
+  },
+  {
+   "kimlik": "m-029759",
+   "dosya": "data/devletler.js",
+   "t": "1944-11-10",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-029101",
+   "dosya": "data/devletler.js",
+   "t": "1919-04-11",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-025560",
+   "dosya": "data/devletler.js",
+   "t": "1624-08-26",
+   "islem": "degisti",
+   "eski_t": "1624-01-01"
+  },
+  {
+   "kimlik": "m-025739",
+   "dosya": "data/devletler.js",
+   "t": "1652-09-08",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028476",
+   "dosya": "data/devletler.js",
+   "t": "1895-08-28",
+   "islem": "degisti",
+   "eski_t": "1895-08-27"
+  },
+  {
+   "kimlik": "m-023834",
+   "dosya": "data/devletler.js",
+   "t": "1337-01-03",
+   "islem": "degisti",
+   "eski_t": "1336-01-01"
+  },
+  {
+   "kimlik": "m-030123",
+   "dosya": "data/devletler.js",
+   "t": "1950-10-19",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-030564",
+   "dosya": "data/devletler.js",
+   "t": "1962-10-20",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-030844",
+   "dosya": "data/devletler.js",
+   "t": "1971-10-25",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-030117",
+   "dosya": "data/devletler.js",
+   "t": "1950-06-25",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-030122",
+   "dosya": "data/devletler.js",
+   "t": "1950-09-15",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-030192",
+   "dosya": "data/devletler.js",
+   "t": "1953-07-27",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-031170",
+   "dosya": "data/devletler.js",
+   "t": "1979-10-26",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-030008",
+   "dosya": "data/devletler.js",
+   "t": "1948-04-19",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-012451",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1644-04-25",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-011832",
+   "dosya": "data/kronoloji_cin_ming_1115b.js",
+   "t": "1592-04-19",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002275",
+   "dosya": "data/kronoloji_cok_ms1_1000_asya.js",
+   "t": "0665-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003006",
+   "dosya": "data/kronoloji_cok_ms1_1000_asya.js",
+   "t": "0840-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001330",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "0370-12-11",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001635",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "0520-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-016497",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1895-05-23",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-994001",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-06-28",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994002",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-07-20",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994003",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-07-31",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994004",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-09-28",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994005",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-10-10",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994006",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-10-19",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994007",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-11-21",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994008",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-12-05",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994009",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-12-24",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994010",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1951-01-04",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994011",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1951-02-10",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994012",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1951-03-15",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994013",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1951-04-11",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994014",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1951-06-11",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994015",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1853-02-09",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994016",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1854-06-26",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994017",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1854-10-14",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994018",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1855-04-03",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994019",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1853-04-01",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994020",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1853-12-27",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994021",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1856-04-05",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994022",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1858-10-09",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994023",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1861-12-09",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994024",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1862-05-06",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994025",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1949-10-14",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994026",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1949-10-17",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994027",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1949-11-15",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994028",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1949-11-22",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994029",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1949-11-30",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994030",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1949-12-04",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994031",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1949-12-09",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994032",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1949-12-27",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994033",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1955-01-01",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994034",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1945-09-02",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994035",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1946-04-15",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-994036",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1647-01-01",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-001291",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0317-04-06",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001316",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0351-02-17",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001344",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0385-07-24",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001346",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0386-05-15",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001443",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0417-08-28",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001446",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0418-12-14",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001448",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0420-07-10",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001453",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0427-01-14",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001561",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0479-05-29",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001610",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0502-04-30",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001694",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0535-01-20",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001770",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0557-11-16",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001781",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0561-02-24",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001847",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0581-03-04",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001867",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0589-02-02",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001938",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0617-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001956",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0618-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001963",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0618-06-18",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001977",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0620-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001993",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0621-11-10",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002365",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0690-10-16",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002414",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0705-03-03",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002676",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0756-07-14",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003197",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0883-05-20",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003236",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0892-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003263",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0894-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003320",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0902-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003499",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0923-12-31",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003635",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0937-01-11",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003703",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0946-08-30",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003705",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0947-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003713",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0947-03-10",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003743",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0951-02-13",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003747",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0951-11-17",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003749",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0952-11-04",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003820",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "0963-03-10",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001074",
+   "dosya": "data/kronoloji_sinir_cin_sanguo.js",
+   "t": "0025-08-05",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001079",
+   "dosya": "data/kronoloji_sinir_cin_sanguo.js",
+   "t": "0030-05-28",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001282",
+   "dosya": "data/kronoloji_sinir_cin_sanguo.js",
+   "t": "0313-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002413",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0705-03-03",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-001962",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0618-06-18",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002725",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0762-11-20",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003318",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0902-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003367",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0907-06-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003497",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0923-11-19",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003520",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0925-12-08",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003691",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0945-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003736",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0951-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003810",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0963-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003891",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0971-02-28",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-004436",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1038-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-005301",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1116-06-12",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003640",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0937-11-10",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003709",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0947-01-10",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003742",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0951-02-13",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003784",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0960-02-04",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003837",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0965-02-17",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003919",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0976-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003941",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0978-06-09",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-005404",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1126-11-29",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-007567",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1275-05-03",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-005402",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1126-09-26",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003777",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0958-04-09",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-007582",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1276-08-23",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003704",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0947-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-007618",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1278-12-29",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-003748",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0952-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-007579",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1276-01-18",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-006595",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1215-10-24",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-005479",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1131-01-31",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-006673",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1220-10-20",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-012452",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1644-04-25",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-018583",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1949-10-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-018499",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-09-09",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-018500",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-09-09",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-018566",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-08-15",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-018568",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-09-09",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-018582",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-10-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-012645",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1662-02-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-016494",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1895-04-17",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-032010",
+   "dosya": "data/devletler.js",
+   "t": "1999-12-20",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-030843",
+   "dosya": "data/devletler.js",
+   "t": "1971-10-25",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-023840",
+   "dosya": "data/devletler.js",
+   "t": "1336-12-10",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-025678",
+   "dosya": "data/devletler.js",
+   "t": "1644-04-25",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-027439",
+   "dosya": "data/devletler.js",
+   "t": "1842-08-29",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-031904",
+   "dosya": "data/devletler.js",
+   "t": "1997-07-01",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-028286",
+   "dosya": "data/devletler.js",
+   "t": "1887-12-01",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-032009",
+   "dosya": "data/devletler.js",
+   "t": "1999-12-20",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-029102",
+   "dosya": "data/devletler.js",
+   "t": "1919-04-11",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-029818",
+   "dosya": "data/devletler.js",
+   "t": "1945-09-09",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-025561",
+   "dosya": "data/devletler.js",
+   "t": "1624-01-01",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-025785",
+   "dosya": "data/devletler.js",
+   "t": "1661-01-01",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-025790",
+   "dosya": "data/devletler.js",
+   "t": "1662-02-01",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-025667",
+   "dosya": "data/devletler.js",
+   "t": "1642-01-01",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-028477",
+   "dosya": "data/devletler.js",
+   "t": "1895-10-21",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-025681",
+   "dosya": "data/devletler.js",
+   "t": "1644-09-09",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-025704",
+   "dosya": "data/devletler.js",
+   "t": "1647-01-02",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-025705",
+   "dosya": "data/devletler.js",
+   "t": "1647-01-02",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-024210",
+   "dosya": "data/devletler.js",
+   "t": "1392-01-01",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-031905",
+   "dosya": "data/devletler.js",
+   "t": "1997-07-01",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-030565",
+   "dosya": "data/devletler.js",
+   "t": "1962-10-20",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-030124",
+   "dosya": "data/devletler.js",
+   "t": "1950-10-19",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-030191",
+   "dosya": "data/devletler.js",
+   "t": "1953-07-27",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-012644",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1662-02-01",
+   "islem": "silindi"
+  }
+ ]
+}
