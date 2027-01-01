@@ -6154,3 +6154,13 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-KUTSAL-0101-3 (gün DENENMEDİ): Butrint 1716 Osmanlı dönemi `isg:`, uçları yıl sınırı; aynı seferdeki Ayamavra ve Çuha `s:`. Gün okununca `s:` olmalı.
 - [ ] B-KUTSAL-0101-4 (gün açık makalede BULUNAMADI): Bar (Podolya) haritada 1672-1699 kesintisiz Osmanlı. Zapadenko - Leskiv 2022: Aralık 1673’te Bar hâlâ Osmanlı’daydı; Ekim 1676’da Leh garnizonundaydı, Haziran 1678’de çıkma emri aldı; 1684 sonrasında Osmanlı Kamaniçe dışındaki Podolya’yı fiilen elinde tutmuyordu. Lehlere geçiş (1674-76 arası) ve çıkış günü yazmıyor; Kołodziejczyk 1994 okunmalı. Aynı makale Yazlofça’nın Aralık 1673 başında Osmanlılarca boşaltıldığını, Lehlerin Zinkiv, Sataniv ve Yahilnytsia’yı geri aldığını da yazar; kayıtlarla karşılaştırılmadı.
 - [ ] B-KUTSAL-0101-5 (gün DENENMEDİ): Meciboj’un 1672-08-27 günü Kamaniçe’nin günüdür; aynı makale Osmanlı’nın kaleye 1673 başında yerleştiğini yazar.
+
+### DUZELT-SEVERIN-0101 (1 Ocak 2027) — Severin, Kladovo, Haçeg
+- [ ] B-SEVERIN-0101-1 (çizilmedi, gün eksik): Severin Kalesi 1419-1427 arasında kısa kesintilerle el değiştirdi (Iusztin 2016, s. 387-388: Osmanlı 31 Mayıs-Kasım 1419, 1420 yazı-1421, 1423-Temmuz 1424; II. Radu 1421-22; II. Dan 1426). Haritada 12 Kasım 1419'dan 1524'e kadar Macaristan.
+- [ ] B-SEVERIN-0101-2 (bulunamadı): yıkılan Severin Kalesi'nin yerinin 1524 sonrası sahibi. Eflak yazıldı, beyanlı.
+- [ ] B-SEVERIN-0101-3 (bulunamadı): Eflak ile Macaristan arasındaki sınırın 15. yüzyıl için belge niteliğinde hattı. Iusztin s. 381 «Cerna vadisi» ve s. 385 «Orşova» der, hat vermez; d_sinirlar'a satır eklenmedi. Denenmedi: Achim 2006/2014, Țeicu, Feneșan'ın belge neşri, TIB.
+- [ ] B-SEVERIN-0101-4 (okunmadı): Kladovo yöresinin 1281-1396 sahibi (Apanović s. 72: Vidin; 1291'de Dragutin) ve Novigrad'ın kuruluşu. Kayıt 1396'da başlar. Aranacak: J. Tomić, Novigrad-Kladovo-Fetislam (1906); M. Dinić, Srpske zemlje (1978), s. 101.
+- [ ] B-SEVERIN-0101-5 (gün okunmadı): Negotin 1807-1813'te el değiştirdi; Kladovo 1788-1790'da Avusturya'daydı; Kladovo'nun 1810 teslim günü. Çizilmedi ya da ay düzeyi.
+- [ ] B-SEVERIN-0101-6 (denenmedi): Donji Milanovac, Majdanpek ve Golubac da 1882'de başlıyor; ortaçağ ve Osmanlı zinciri yok. Toprakları önceki yıllarda komşu peteklere emilir.
+- [ ] B-SEVERIN-0101-7 (bulunamadı): Strehaia'nın ilk belge yılı ve banlığın Severin'den oraya taşınma günü. Haçeg için 1526-1556 arası kendi günleri (zincir Szászsebes'ten).
+- [ ] B-SEVERIN-0101-8 (açılamadı): doctorate.ulbsibiu.ro (Bănuț tezi, bağlantı yok), old.cimec.ro (Udrea, ad çözülmedi), library.hungaricana.hu (Mediaevalia Transilvanica 2001-2002, 403). TDV fethulislam/vidin bugün denenmedi (kapalı).

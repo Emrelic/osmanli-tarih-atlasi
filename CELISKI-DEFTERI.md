@@ -3561,3 +3561,6 @@ Tibet Özerk Bölgesi Hazırlık Komitesi: ICJ 1959 raporunun kronolojisi açıl
 
 ## Ç-DOGUASYA3-0101-4 (m-991845, 1 Ocak 2027)
 Batı Tibet'in Lhasa'ya bağlanması: Petech 1678-1683 (savaş 1681-1683) · Z. Ahmad 1679-1684 (Petech dipnotundan) · Snellgrove-Richardson kronolojisi 1684. KARAR: 1683, yıl düzeyi.
+
+## Ç-SEVERIN-0101 — Severin Kalesi'nin sahibi, 1359-1524 (1 Ocak 2027)
+Pesty II (1878), s. 525-530: Eflak eli 1368-1376; 1390-1393 Macar; 1420 dolayında kısa Osmanlı; 1424'ten 1524'e Macar · Iusztin (2016), s. 387-388: Eflak 1359-1375, 1382-1386, 1397-1419; Macar 1376, 1387-1393, 12 Kasım 1419 ve 1424-1524 · Drăghici-Vasilescu (Princeton 2025): Eflak 1357-1376, 1419'dan sonra Macar, Ağustos 1524 düşüş. KARAR: belgeye dayalı tablo (Iusztin); 1419-1524 Macaristan'da üç kaynak birleşir. 1458'de kale Macar'dır, çevresi Eflak'tır.
