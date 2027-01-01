@@ -1,0 +1,49 @@
+sira	kimlik	tarih	derece	bulgu	kaynak
+1027	OLAYLAR_FRANSA_KONTROL_1027:1940-08-02:0	1940-08-02	kuşku	1940-08-02 karesinde Strazburg ve çevresindeki vurgulanan Alsace parçaları hâlâ Fransa boyasında; tabanda Strazburg/Metz/Mulhouse o gün Almanya. Neden (boya/D katmanı mı, veri mi) ölçülmedi; ikinci çekim boyasız geldi	
+1026	OLAYLAR_EK8:1924-10-27:0	1924-10-27	kuşku	Maddeyle ilgisiz: Aral batısında (Üstyurt) ve doğuda küçük bir parçada boyasız alan. Buhara değişimi görünüyor (ilk kare boyasızdı, ikinci boyalı)	
+1025	OLAYLAR_EK8:1924-01-01:0	1924-01-01	kesin	1924-01-01 (yalnız yıl) maddesi iki cumhuriyetin sonunu anlatıyor ama o gün haritada hiçbir şey değişmiyor: Hîve hâlâ Harezm HSC, Buhara hâlâ Buhara HSC (tabanda değişim 1924-10-27 ve 11-30). Yanlış olan harita değil maddenin günü	madde kaynağı, sayfa açılmadı (maddenin ic_not u süreci Eylül-Ekim 1924 diye veriyor; m-232838: 27 Ekim 1924)
+1023	OLAYLAR_EK6:1944-10-24:0	1944-10-24	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); 's-Hertogenbosch için ayrı odaklanma yok	
+1021	OLAYLAR_EK6:1929-11-30:0	1929-11-30	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Koblenz için ayrı odaklanma yok	
+1020	OLAYLAR_EK6:1926-01-31:0	1926-01-31	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Köln için ayrı odaklanma yok	
+1019	OLAYLAR_EK16:1971-09-03:0	1971-09-03	kesin	Madde "Doha daki İngiliz katmanı bu günde biter" diyor; haritada ve tabanda İngiliz katmanı yok, Katar 1916 dan beri aynı boyada: o gün hiçbir toprak değişmiyor	madde kaynağı, sayfa açılmadı (history.state.gov/countries/qatar, kapalı site)
+1018	OLAYLAR_EK16:1961-06-19:0	1961-06-19	kesin	Madde "Kuveyt teki İngiliz katmanı bu günde biter" diyor; haritada ve tabanda İngiliz katmanı yok, Kuveyt 1899 dan beri aynı boyada	madde kaynağı, sayfa açılmadı (history.state.gov/countries/kuwait, kapalı site)
+1018	OLAYLAR_EK16:1961-06-19:0	1961-06-19	kuşku	Kuveyt Körfezi nin kuzeyi (Ümmü Kasr ın güneyi) Irak Cumhuriyeti boyasında; tabanda orada Kuveyt e ait nokta yok (yalnız Abdalî), Ümmü Kasr peteği iniyor	
+1015	OLAYLAR_EK16:1945-01-28:0	1945-01-28	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Klaipėda (Memel) için ayrı odaklanma yok	
+1014	OLAYLAR_EK16:1944-09-22:0	1944-09-22	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Tallinn (Reval) için ayrı odaklanma yok	
+1013	OLAYLAR_EK16:1944-08-25:0	1944-08-25	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Tartu (Dorpat) için ayrı odaklanma yok	
+1012	OLAYLAR_EK16:1944-08-01:0	1944-08-01	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Kaunas için ayrı odaklanma yok	
+1011	OLAYLAR_EK16:1944-07-27:2	1944-07-27	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Šiauliai için ayrı odaklanma yok	
+1010	OLAYLAR_EK16:1944-07-27:1	1944-07-27	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Daugavpils (Dünaburg) için ayrı odaklanma yok	
+1009	OLAYLAR_EK16:1944-07-27:0	1944-07-27	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Rēzekne (Rositten) için ayrı odaklanma yok	
+1008	OLAYLAR_EK16:1944-07-26:0	1944-07-26	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Narva için ayrı odaklanma yok	
+1007	OLAYLAR_EK16:1944-07-23:0	1944-07-23	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Pskov için ayrı odaklanma yok	
+1006	OLAYLAR_EK16:1944-07-13:0	1944-07-13	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Vilnius için ayrı odaklanma yok	
+1005	OLAYLAR_EK16:1944-07-03:0	1944-07-03	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Minsk için ayrı odaklanma yok	
+1004	OLAYLAR_EK16:1944-06-28:0	1944-06-28	kuşku	1944-06-28: Bobruysk tabanda Sovyet (1917-1991); Alman elinden 29 Haziran 1944 te çıktığı genel bilgi, kaynak okunmadı; 1941-44 işgali hiç işlenmemiş	
+1004	OLAYLAR_EK16:1944-06-28:0	1944-06-28	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Mogilev (Mahilyow) için ayrı odaklanma yok	
+1003	OLAYLAR_EK16:1944-06-26:0	1944-06-26	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Vitebsk için ayrı odaklanma yok	
+1002	OLAYLAR_EK16:1944-01-20:0	1944-01-20	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Novgorod için ayrı odaklanma yok	
+1001	OLAYLAR_EK16:1943-11-26:0	1943-11-26	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Gomel (Homel) için ayrı odaklanma yok	
+1000	OLAYLAR_EK16:1943-09-25:0	1943-09-25	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Smolensk için ayrı odaklanma yok	
+999	OLAYLAR_EK16:1943-09-17:0	1943-09-17	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Bryansk için ayrı odaklanma yok	
+997	OLAYLAR_EK16:1943-02-08:0	1943-02-08	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Kursk için ayrı odaklanma yok	
+996	OLAYLAR_EK16:1941-11-03:0	1941-11-03	kuşku	Alman işgali kopuk adalar: Bobruysk, Çernigov, Novgorod-Seversk, Hluhiv, Putivl, Sumi Sovyet boyasında (996 da ayrıca Poltava, Belgorod tarihine göre denetlenmeli); tabanda (Sumi ölçülmedi) 1941 de sovyet-rusya, isg yok	
+995	OLAYLAR_EK16:1941-10-06:0	1941-10-06	kuşku	Alman işgali kopuk adalar: Bobruysk, Çernigov, Novgorod-Seversk, Hluhiv, Putivl, Sumi Sovyet boyasında (996 da ayrıca Poltava, Belgorod tarihine göre denetlenmeli); tabanda (Sumi ölçülmedi) 1941 de sovyet-rusya, isg yok	
+995	OLAYLAR_EK16:1941-10-06:0	1941-10-06	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Bryansk için ayrı odaklanma yok	
+994	OLAYLAR_EK16:1941-10-03:0	1941-10-03	kuşku	Alman işgali kopuk adalar: Bobruysk, Çernigov, Novgorod-Seversk, Hluhiv, Putivl, Sumi Sovyet boyasında (996 da ayrıca Poltava, Belgorod tarihine göre denetlenmeli); tabanda (Sumi ölçülmedi) 1941 de sovyet-rusya, isg yok	
+994	OLAYLAR_EK16:1941-10-03:0	1941-10-03	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Orel için ayrı odaklanma yok	
+992	OLAYLAR_EK16:1941-08-19:1	1941-08-19	kuşku	1941-08-19: Bobruysk, Pinsk, Mozir Sovyet boyasında, Gomel-Mogilev adası ile Ostland arasında; Bobruysk tabanda sürüyor	
+991	OLAYLAR_EK16:1941-08-19:0	1941-08-19	kuşku	1941-08-19: Porhov ve Staraya Russa Sovyet boyasında, Pskov ve Novgorod kopuk Alman adaları; tabanda ikisi de 1917-1991 sovyet-rusya (işgal yok)	
+990	OLAYLAR_EK16:1941-08-17:0	1941-08-17	arastirilamadi	Kare iki çekimde de tamamen boyasız ve etiketsiz (Narva, 1941-08-17); harita denetlenemedi	
+990	OLAYLAR_EK16:1941-08-17:0	1941-08-17	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); kare boyasız olduğu için yer doğrulanamadı	
+989	OLAYLAR_EK16:1941-07-28:0	1941-07-28	arastirilamadi	Kare iki çekimde de tamamen boyasız ve etiketsiz (Riga/Ostland, 1941-07-28); harita denetlenemedi	
+989	OLAYLAR_EK16:1941-07-28:0	1941-07-28	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); kare boyasız olduğu için yer doğrulanamadı	
+988	OLAYLAR_EK16:1941-07-26:0	1941-07-26	kesin	Kaunas, Vilnius, Minsk (ve Baltık ile batı Belarus un kalanı) hâlâ Sovyet boyasında; Almanlar Haziran 1941 sonunda almıştı. Tabanda sürüyor: 1941-07-28 e (Ostland) dek s sovyet-rusya, isg yok (kaynak yalnız Kaunas için okundu)	USHMM Holocaust Encyclopedia «Kovno» (okundu): «By June 25, 1941, the German military had taken control of Kovno», https://encyclopedia.ushmm.org/content/en/article/kovno
+988	OLAYLAR_EK16:1941-07-26:0	1941-07-26	kuşku	Bobruysk ve Mozir (1941-07-26) Sovyet boyasında; Alman elinde olmalı. Bobruysk tabanda sürüyor (1917-1991 sovyet-rusya)	
+987	OLAYLAR_EK16:1941-07-16:0	1941-07-16	kesin	Kaunas, Vilnius, Minsk (ve Baltık ile batı Belarus un kalanı) hâlâ Sovyet boyasında; Almanlar Haziran 1941 sonunda almıştı. Tabanda sürüyor: 1941-07-28 e (Ostland) dek s sovyet-rusya, isg yok (kaynak yalnız Kaunas için okundu)	USHMM Holocaust Encyclopedia «Kovno» (okundu): «By June 25, 1941, the German military had taken control of Kovno», https://encyclopedia.ushmm.org/content/en/article/kovno
+987	OLAYLAR_EK16:1941-07-16:0	1941-07-16	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Smolensk için ayrı odaklanma yok	
+986	OLAYLAR_EK16:1941-07-11:0	1941-07-11	kesin	Kaunas, Vilnius, Minsk (ve Baltık ile batı Belarus un kalanı) hâlâ Sovyet boyasında; Almanlar Haziran 1941 sonunda almıştı. Tabanda sürüyor: 1941-07-28 e (Ostland) dek s sovyet-rusya, isg yok (kaynak yalnız Kaunas için okundu)	USHMM Holocaust Encyclopedia «Kovno» (okundu): «By June 25, 1941, the German military had taken control of Kovno», https://encyclopedia.ushmm.org/content/en/article/kovno
+986	OLAYLAR_EK16:1941-07-11:0	1941-07-11	kamera	KAMERA OYNAMADI (önceki maddeyle aynı görünüm); Vitebsk için ayrı odaklanma yok	
+985	OLAYLAR_EK16:1941-07-09:0	1941-07-09	kesin	Kaunas, Vilnius, Minsk (ve Baltık ile batı Belarus un kalanı) hâlâ Sovyet boyasında; Almanlar Haziran 1941 sonunda almıştı. Tabanda sürüyor: 1941-07-28 e (Ostland) dek s sovyet-rusya, isg yok (kaynak yalnız Kaunas için okundu)	USHMM Holocaust Encyclopedia «Kovno» (okundu): «By June 25, 1941, the German military had taken control of Kovno», https://encyclopedia.ushmm.org/content/en/article/kovno
+982	OLAYLAR_BK_ZINCIR_1024:1945-05-06:0	1945-05-06	kuşku	05-06 maddesinde o gün Zagreb değişmiyor (tabanda 05-08; maddenin ic_not u da öyle diyor); ayrıca eski NDH alanı karede Yugoslavya Krallığı yeşilinde	
+981	OLAYLAR_BK_ZINCIR_1024:1941-04-10:0	1941-04-10	tabanda-duzelmis	1941-04-10: NDH yalnız Zagreb ve Banaluka çevresinde küçük lekeler; Karlovac, Sisak, Bihaç, Gospić, Bosanski Novi Slovenya ile aynı Yugoslavya rengini taşıyor (piksel ölçüldü). Tabanda hepsi o gün hirvatistan-bagimsiz; sitedeki boyanın nedeni ölçülmedi	
