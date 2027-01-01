@@ -4626,3 +4626,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-427 (01.01.2027, HAVVA, harita gezisi): m-029992 (Kharan): yerleşim noktası yok; Washuk 15 Ağustos 1947'den beri Pakistan, Kharan'a bağlılığı sınanmalı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-428 (01.01.2027, HAVVA, harita gezisi): m-030056 (Kolhapur, 1949): başlıkta devredilen devletin adı yok. Düzeltilmedi.
 - [ ] B-GEZI-HAVVA-3112-429 (01.01.2027, HAVVA, harita gezisi): Boyasız alan (8-a-guney-asya-m02 kare 009 ve 013): Las Bela'nın batısındaki güney kıyı ve Doğu Bhutan boyasız görünüyor; nedeni ölçülmedi, kareler sınır oturmadan çekildi.
+- [ ] B-GEZI-HAVVA-3112-430 (01.01.2027, HAVVA, harita gezisi): m-015753 (Romanya): tek hükümeti "Romanya adı altında" Abdülmecid'in onayladığı cümlesi şüpheli; Abdülmecid 1861'de öldü. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-431 (01.01.2027, HAVVA, harita gezisi): m-039114 (Bulgaristan/Romanya): 26 Nisan meclisin toplanma günü olabilir, onay günü ayrı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-432 (01.01.2027, HAVVA, harita gezisi): m-016172 (Güney Besarabya, 1878): fiilî devir günü, verideki 13 Temmuz ve maddedeki 3 Ağustos'tan farklı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-433 (01.01.2027, HAVVA, harita gezisi): m-028730 (Girit, 1906): başlık "Ekim 1906" diyor, madde günü 1 Ocak. Ay için dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-434 (01.01.2027, HAVVA, harita gezisi): m-028772 (Girit): indirilen direğin Yunan bayrağına ait olduğu başlıkta yazmıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-435 (01.01.2027, HAVVA, harita gezisi): m-027560 (Samos): "prenslik dönemi sona erer" ve "1913'e kadar" ifadeleri künyedeki 1912-11-11 bitişiyle çelişiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-436 (01.01.2027, HAVVA, harita gezisi): Güney Besarabya etiketi: haritada ad yerine iç açıklama cümlesi görünüyor ("Boğdan Voyvodalığı (Cenûbî Besarabya — Paris Antlaşması'yla…)"); yer: yer_yama_vassal_kid_0906.js satır 133, 397, 398. Düzeltilmedi.
