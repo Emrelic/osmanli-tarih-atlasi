@@ -147,7 +147,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Şah Cû Risâlo adlı divanıyla Sindî'yi bir edebiyat dili hâline getiren mutasavvıf şair, halk destanlarını tasavvufî bir dille yeniden yazdı. Sind kimliğinin bugün de en güçlü ortak zemini onun şiiridir — bir dilin klasiği, çoğu zaman bir devletten uzun yaşar.", ic_not_d:"yer_id boş: Bhit Şah atlasın yerleşim kayıtlarında yok. · LAB-3112 d’den taşındı: [Sind]",
   kaynak:"Annemarie Schimmel, Sindhi Literature (A History of Indian Literature, Wiesbaden 1974; archive.org SindhiLiterature-AnnemarieSchimmel tam metin okundu): Şâh Abdüllatîf 1689 doğumlu, 'there he died in 1752' (Bhit); H. T. Sorley, Shah Abdul Latif of Bhit: His Poetry, Life and Times (Oxford UP 1940; archive.org shahabdullatifofbhit) s.1689-1752 ve zaman çizelgesi '1752 Death of Abdul Latif Shah at Bhit'" },
 
-{ kimlik:"m-013661","toprak":true,  taraflar:["sind"], t:"1754-01-01", b:"Ahmed Şah Dürrânî Sind'i ele geçirdi", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-013661","toprak":true,  taraflar:["sind"], t:"1754-01-01", b:"Ahmed Şah Dürrânî Sind'i vergiye bağladı", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","tabiiyet","konu-askeri","konu-siyasi"], yer_id:"Şikârpûr",
   d:"Afgan hükümdarı, Nâdir Şah'ın mirasını devralarak Kalhora idaresini kendine bağladı; Sind bundan sonra Kâbil'e vergi ödeyen bir tâbi bölge sayıldı. Şikârpûr, Afgan-Hint ticaretinin ve Sindî sarraflarının merkezi olarak yükseldi.", ic_not_d:"LAB-3112 d’den taşındı: [Sind]",
   kaynak:"sind (TDV); ahmed-sah-durrani (TDV)" },

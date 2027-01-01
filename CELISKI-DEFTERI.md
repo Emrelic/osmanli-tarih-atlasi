@@ -3343,3 +3343,18 @@ Stankiewicz 2022 s. 44 dn. 7 (okundu): «8 lutego 1813 roku Warszawa była już 
 
 ## Ç-DOGU-0101-9 — Litvanya-Moskova ateşkesi 1537: 17 / 18 Şubat (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
 Kolankowski 1936 s. 232 (okundu): 17 Şubat · Temushev 2009 s. 138-139 (önceki oturum okudu): 18 Şubat. KARAR: 18 Şubat kaldı (konuya özel monografi); üçüncü kaynak DENENMEDİ. AÇIK.
+
+## Ç-GASYA-0101-1 — Fârûkîler'in bağımsızlığı: 1370 / 1382 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+TDV: 772 H. / 1370 · W. Haig, Cambridge History of India III (1928) s. 294 (okundu): 1382. KARAR: TDV günü kaldı (TDV'ye karşı tek kaynak); m-008664, m-008792 metni iki aşamayı ayrı anlatır. Üçüncü kaynak DENENMEDİ. AÇIK.
+
+## Ç-GASYA-0101-2 — Deogaon Antlaşması: 15 / 17 Aralık 1803 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+H. H. Dodwell (ed.), Cambridge History of India V (1929) s. 374 (okundu): 15 Aralık · atlas maddesi m-026770: 17 Aralık (önceki kaynağı Britannica idi). KARAR: 17 Aralık geçici olarak kaldı; antlaşma metni (Aitchison) DENENMEDİ. AÇIK.
+
+## Ç-GASYA-0101-3 — Cavnpur'un Lûdîlere geçişi: 1479 / 1481-82 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+W. Haig, Cambridge History of India III s. 234, 257-258, 677 (okundu): 1479 · TDV «Şarkî Sultanlığı»: 886/1481 Sirsa yenilgisi, ertesi yıl başkent. KARAR: veride zaten yazılı olan 1479 kaldı, madde yıl düzeyinde ona uyduruldu; ikinci bağımsız kaynak DENENMEDİ. AÇIK.
+
+## Ç-GASYA-0101-4 — Şîr Şah'ın ölümü: 22 / 23 Mayıs 1545 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+W. Haig – R. Burn (eds.), Cambridge History of India IV s. 55 (okundu): 22 Mayıs · TDV: 11 Rebîülevvel 952 / 23 Mayıs. KARAR: TDV günü kaldı. AÇIK.
+
+## Ç-GASYA-0101-5 — Ma'ber (Madurai) Sultanlığı'nın başlangıcı: 734/1334 / 735 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+P. Jackson 2010 s. 117: 734/1334 (m-008225'in önceki okuması) · Cambridge History of India III s. 148-149 (okundu): 735 H. (1 Eylül 1334 - 20 Ağustos 1335), sultan isyan üzerine 5 Ocak 1335'te yola çıktı. KARAR: 1334, yıl düzeyi; iki kaynak 1334 sonbaharında kesişir. KAPANDI.
