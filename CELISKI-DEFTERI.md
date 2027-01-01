@@ -3879,3 +3879,27 @@ UNESCO V, s.43: 1594-95 · aynı eser s.62: 1595. KARAR: 1595 yazıldı.
 
 ## Ç-KUSUR6-0101-1 (Hafsî Ebû Fâris'in Fas yürüyüşü, 1 Ocak 2027)
 TDV «Merînîler» (kayıttaki alıntı): 812/1409 · Mercier, Histoire de l'Afrique septentrionale II, s.398 (okundu; el-Kayrevânî'den): Merînî ülkesine giriş ve Fas sultanının boyun eğişi 1431 Tilimsan seferine bağlı. KARAR: AÇIK; m-009218 TDV yılında kaldı, sınır değişmiyor. Üçüncü kaynak (Brunschvig) okunmadı.
+
+## Ç-UKRAYNA1917-0101-1 (Melitopol yakınındaki çarpışma 1918, 1 Ocak 2027)
+Encyclopedia of Ukraine «Melitopol»: 18 Haziran 1918 · EIU «Мелітополь»: şehir Mayıs-Kasım 1918'de Ukrayna Devleti'nde; EIU «Сімферополь»: aynı kol 24 Nisan'da Simferopol'de. KARAR: AÇIK; haritada 18 Nisan 1918 (ay yazım hatası sayıldı, beyanlı).
+
+## Ç-UKRAYNA1917-0101-2 (Lubnı'nın Denikin birliklerince alınışı 1919, 1 Ocak 2027)
+EIU «Лубни»: Haziran sonu · Енциклопедія Української революції «Білий рух»: 20 Ağustos. Poltava 29-30 Temmuz'da alındı. KARAR: AÇIK; haritada 20 Ağustos 1919.
+
+## Ç-UKRAYNA1917-0101-3 (Poltava'nın alınışı 1919, 1 Ocak 2027)
+EIU «Полтава»: 30 Temmuz · «Білий рух»: 29 Temmuz. KARAR: AÇIK; haritada 30 Temmuz.
+
+## Ç-UKRAYNA1917-0101-4 (Sumı'nın alınışı 1919, 1 Ocak 2027)
+EIU «Суми»: 14 Ağustos · «Білий рух»: 15 Ağustos. KARAR: AÇIK; haritada 14 Ağustos.
+
+## Ç-UKRAYNA1917-0101-5 (Hryhoriv'in Herson ve Nikolayev'i alışı 1919, 1 Ocak 2027)
+Herson: EIU 9 Mart, Encyclopedia of Ukraine 8 Mart · Nikolayev: Kotlyar-Levçenko (UİJ 2019/5) 14 Mart, EIU 15 Mart. KARAR: AÇIK; haritada 9 ve 14 Mart.
+
+## Ç-UKRAYNA1917-0101-6 (Sivastopol'ün Kızıl Ordu'ca alınışı 1919, 1 Ocak 2027)
+EIU «Друга Українська радянська армія»: 20 Nisan · Encyclopedia of Ukraine «Sevastopol»: Mayıs. KARAR: AÇIK; haritada 20 Nisan.
+
+## Ç-UKRAYNA1917-0101-7 (Simferopol'e giriş 1918, 1 Ocak 2027)
+Encyclopedia of Ukraine «Simferopol» ve EIU «Сімферополь»: 24 Nisan · Encyclopedia of Ukraine «Crimea»: 25 Nisan. KARAR: AÇIK; haritada 24 Nisan.
+
+## Ç-UKRAYNA1917-0101-8 (Nikolayev'de İtilaf denetiminin başlangıcı, 1 Ocak 2027)
+EIU «Миколаїв»: Aralık 1918 · Kotlyar-Levçenko (UİJ 2019/5, s. 140): Ukrayna Halk Cumhuriyeti Ocak 1919 başında kenti yitirdi, İtilaf Ocak sonu-Şubat başında denetimi aldı. KARAR: AÇIK; haritada 1 Şubat 1919 (ay, beyanlı).
