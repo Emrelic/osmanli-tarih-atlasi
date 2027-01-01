@@ -4823,3 +4823,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-624 (01.01.2027, HAVVA, harita gezisi): m-012183 (Tieling, 1619): metin 3 Eylül, veri 10 Ağustos diyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-625 (01.01.2027, HAVVA, harita gezisi): m-011834 (Kore, 1592): tek kaynağı Britannica 1911, kurala göre sayılmaz. Akademik teyit denenmedi.
 - [ ] B-GEZI-HAVVA-3112-626 (01.01.2027, HAVVA, harita gezisi): m-008645 (Ming, 1368): kaynak alanında yalnız "cin--ulke" yazıyor, hangi eser belli değil. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-627 (01.01.2027, HAVVA, harita gezisi): m-015832 (Richmond, 1865): metin şehrin 3 Nisan'da düştüğünü söylüyor, veride işgal kaydı ve ayrı madde yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-628 (01.01.2027, HAVVA, harita gezisi): Algeciras (Cezîretülhadrâ), 1333: veride 1 Ocak 1333'te Merînîlere geçiyor, bunu anlatan madde bulunamadı; günü de sınanmalı. Dış kaynak denenmedi.
