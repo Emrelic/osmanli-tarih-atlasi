@@ -1,0 +1,54 @@
+{
+ "not": "YUNANISYAN-0101: metni, günü ya da yer alanı değişen ve yeni maddeler; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-972848",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1830-04-24"
+  },
+  {
+   "kimlik": "m-972849",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1829-03-17"
+  },
+  {
+   "kimlik": "m-015053",
+   "dosya": "data/kronoloji_fransa.js",
+   "t": "1830-04-24"
+  },
+  {
+   "kimlik": "m-015105",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1833-04-12"
+  },
+  {
+   "kimlik": "m-015130",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1832-08-30"
+  },
+  {
+   "kimlik": "m-015147",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1832-07-21"
+  },
+  {
+   "kimlik": "m-015169",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1833-04-12"
+  },
+  {
+   "kimlik": "m-015007",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1827-06-05"
+  },
+  {
+   "kimlik": "m-957008",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1828-10-05"
+  }
+ ],
+ "silinen": [],
+ "kunyeler": [
+  "yunanistan"
+ ]
+}

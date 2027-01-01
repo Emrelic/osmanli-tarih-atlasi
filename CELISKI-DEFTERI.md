@@ -3735,3 +3735,9 @@ TDV: 11 Kasım 1912 · W. Miller (1923, XVIII. bölüm sonu, okundu): ada meclis
 
 ## Ç-TOPLUKURAL-0101-9 (Gazne garnizonunun iç kaleyi boşaltması, 1 Ocak 2027)
 J. W. Kaye III, s. 160: Kandehar’a gelen ilk haberde 8 Mart 1842 · aynı eser, s. 163: 6 Mart 1842 (anlatı). KARAR: KAPANDI, 6 Mart; ilk haber yerli ulaktandır.
+
+## Ç-YUNANISYAN-0101-1 (Yunanistan’ın Osmanlı sahipliğinden çıktığı gün, 1 Ocak 2027)
+3 Şubat 1830: Londra protokolü, Osmanlı imzacı değil (Holland; Phillips s. 331) · 24 Nisan 1830: Bâbıâli’nin kabulü (Mendelssohn Bartholdy II, s. 202; Driault-Lhéritier II, s. 12; ikisi de okundu) · 21 Temmuz 1832: sultan krallığı tanıdı ve hâlâ elinde olan yerleri bıraktı (Finlay II; Holland) · TDV «fransa» 24 Nisan 1829 (önceki okuma). 30 Ağustos 1832 protokolü Bâbıâli’nin 1830 protokolüne katıldığını açıkça yazar. KARAR: KAPANDI; 1830 hattının güneyi 24 Nisan 1830, Vonitsa 21 Temmuz 1832, İzdin 30 Ağustos 1832. TDV’nin 1829’u yıl yanlışıdır: anlattığı protokol Şubat 1830 tarihlidir.
+
+## Ç-YUNANISYAN-0101-2 (Eğriboz’un boşaltılması, 1 Ocak 2027)
+TDV «egriboz»: 1831 (önceki okuma) · Mendelssohn Bartholdy II, s. 221 (okundu): Kapodistrias’ın başkanlığında (Ekim 1831’e dek) tamamlanmadı · 21 Temmuz 1832 düzenlemesi md. 4-5 (Holland, okundu): önceden bırakılıp hâlâ Osmanlı elinde olan yerler 31 Aralık 1832’ye dek boşaltılacak. KARAR: 1831 bırakıldı; gün okunmadığı için Atina’nın 12 Nisan 1833 günü beyanla yazıldı. Gün için AÇIK.

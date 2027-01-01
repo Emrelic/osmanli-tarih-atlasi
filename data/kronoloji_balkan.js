@@ -732,7 +732,7 @@ window.KRONOLOJI_BALKAN = [
 { kimlik:"m-015147","toprak":true,  odak_yer:["Arta","Golos (Volos)","Anabolu (Nauplion)"], taraflar:["yunanistan"], t:"1832-07-21", antlasma_id:"arta-volos-1832", b:"İstanbul Antlaşması — Arta-Volos sınırının çizilmesi", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
   d:"Osmanlı Devleti, büyük güçlerle imzaladığı antlaşmayla yeni Yunan Krallığı'nı resmen tanıdı ve kuzey sınırını Arta-Volos hattı olarak belirledi.",
-  kaynak:"TDV `yunanistan`: 'Ülkenin ilk çekirdeği, Mora yarımadasından Golos (Volos) ve Arta körfezleri boyunca çekilecek bir çizginin güney kısmı ile Eğriboz ve Kiklad adalarını kapsar.' Antlaşmanın tam tarihi TDV'de yok; dayanak: standart akademik kaynak." },
+  kaynak:"İstanbul düzenlemesi, 21 Temmuz 1832: T. E. Holland, The European Concert in the Eastern Question (1885), bölüm 2 (en.wikisource.org, okundu 01.01.2027); G. Finlay, History of the Greek Revolution II (1861; archive.org india.history.resource.77246, okundu 01.01.2027): sultan krallığı tanıdı ve sınırlar içindeki yerleri bıraktı · TDV «yunanistan» (sınırın güneyi)", ic_not:"YUNANISYAN-0101: Finlay ve Holland okundu; Vonitsa yer alanına eklendi.", yer:"Vonitsa, Arta, Volos, Anabolu" },
 
 { kimlik:"m-015167","toprak":false,  odak_yer:["Atina"], taraflar:["yunanistan"], t:"1833-02-06", b:"Otto'nun Yunanistan'a gelişi", tur:"siyaset",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi"], yer_id:"",

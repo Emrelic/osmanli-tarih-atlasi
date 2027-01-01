@@ -728,10 +728,10 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa, İngiltere ve Rusya'nın birleşik donanması, Yunan bağımsızlık ayaklanmasını bastırmaya çalışan Osmanlı-Mısır donanmasını Navarin Körfezi'nde imha etti. TDV maddesinde de anılan bu müdahale, Fransa'nın Osmanlı'ya karşı ilk kez doğrudan silahlı harekâta katıldığı andır.",
   kaynak:"TDV `fransa` maddesi (canlı) — 1827 (Navarin): müttefik donanmasının Osmanlı donanmasını yakması", yer_kon:[36.91,21.68] },
 
-{ kimlik:"m-015053","toprak":true,  t:"1829-04-24", b:"Yunanistan bağımsızlığının Bâbıâli'ye kabul ettirilmesi", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-015053","toprak":true,  t:"1830-04-24", b:"Yunanistan bağımsızlığının Bâbıâli'ye kabul ettirilmesi", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
-  d:"Fransa'nın da içinde bulunduğu büyük güçler baskısıyla Osmanlı, Yunan bağımsızlığını fiilen kabul etmek zorunda kaldı. TDV maddesi bu tarihi Fransa-Osmanlı ilişkilerinin gerginleştiği bir dönüm noktası olarak kaydeder.",
-  kaynak:"TDV `fransa` maddesi (canlı) — \"Müttefik devletler Londra’da imzaladıkları yeni bir protokolle bağımsız Yunanistan’ın sınırlarını belirlediler; bu karar 24 Nisan 1829’da Bâbıâli’ye zorla kabul ettirildi.\"" },
+  d:"Fransa, İngiltere ve Rusya 3 Şubat 1830’da Londra’da Yunanistan’ı bağımsız bir devlet yapan protokolü imzalamıştı. Osmanlı Devleti 24 Nisan 1830’da bu protokole katıldı.",
+  kaynak:"Mendelssohn Bartholdy, Geschichte Griechenlands II (1874; archive.org 11007215bsb, okundu 01.01.2027), s. 202: Bâbıâli’nin Şubat protokolüne onayı «am 1. Zilkade 1245 d. H., 24. April 1830» · Driault ve Lhéritier, Histoire diplomatique de la Grèce II (1925; archive.org, okundu 01.01.2027), s. 12: «le 24 avril, la Porte adhéra purement et simplement au protocole» · gün için TDV «fransa» 24 Nisan 1829 yazar", ic_not:"YUNANISYAN-0101: gün 24 Nisan 1829 → 1830. TDV «fransa» 1829 yazar, ama aynı cümle şubat protokolünü anlatır ve TDV «oniki-ada» 24 Nisan 1830 der (önceki atlas okuması, bu turda açılmadı) (Ç-YUNANISYAN-0101-1). «TDV maddesi bu tarihi…» cümlesi çıkarıldı." },
 
 { kimlik:"m-015086","toprak":true,  t:"1830-06-14", b:"Fransa'nın Cezayir'i işgali", tur:"isgal", onem:5, dunya:4, kapsam:"dis", yer_id:"Cezayir",
   etiket:["isgal","toprak-kazanc","askeri","konu-askeri"],

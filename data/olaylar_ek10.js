@@ -338,11 +338,11 @@ window.OLAYLAR_EK10 = [
   kaynak:"romanya · Yer teyidi: TDV İslâm Ansiklopedisi, 'Romanya', https://islamansiklopedisi.org.tr/romanya", ic_not_osmanli3112:"d değişti; dayanak: Kayıt içi aritmetik; madde sırası 2378", duygu:["😔"] },
   // PAKET-0076-BITIR-1004 · 0076/H-0037 — TDV romanya: "9 Mayıs 1877 tarihinde bağımsızlığını ilân etti" (taslak: denetim/SINIR-CIZGI-0076-YAMA-olaylar.js ①)
 
-{ taraflar: ["osmanli"], kimlik:"m-015130","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1832-01-01", k:"kayip", etiket:["toprak-kayip","diplomasi","konu-diplomasi"],
+{ taraflar: ["osmanli"], kimlik:"m-015130","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1832-08-30", k:"kayip", etiket:["toprak-kayip","diplomasi","konu-diplomasi"],
   b:"İzdin (Lamia) Yunanistan sınırları içinde kaldı — Arta-Volos hattı",
-  gun:"1832", yer:"İzdin (Lamia)", yer_id:"İzdin (Lamia)",
-  d:"Bağımsız Yunan devletinin kuzey sınırı 1832'de Arta körfezinden Volos körfezine uzanan hatta çizildi. 1424-1832 arasında Osmanlı elinde kalan ve sonradan Eğriboz sancağına bağlı bir kaza merkezi olan İzdin, bu hattın güneyinde kaldığı için Yunanistan'a geçti; Tesalya'nın geri kalanı (Yenişehir, Tırhala) 1881'e kadar Osmanlı'da kaldı.",
-  kaynak:"izdin", ic_not_osmanli3112:"d değişti; dayanak: kayit ici (madde sırası 2113, 1470)", duygu:["😔"] },
+  gun:"30 Ağustos 1832", yer:"İzdin (Lamia)", yer_id:"İzdin (Lamia)",
+  d:"21 Temmuz 1832 İstanbul düzenlemesi, Sperhios’un kuzeyindeki Zeytun (İzdin) bölgesinin kimde kalacağını Londra Konferansı’na bıraktı. Konferans 30 Ağustos 1832’de bölgeyi Yunanistan’a veren hattı seçti. İzdin böylece Yunanistan’a geçti; Yenişehir ve Tırhala 1881’e kadar Osmanlı’da kaldı.",
+  kaynak:"Londra Konferansı protokolü, 30 Ağustos 1832 (T. E. Holland, The European Concert in the Eastern Question (1885), bölüm 2 (en.wikisource.org, okundu 01.01.2027)): Sperhios’un kuzeyindeki Zeytun bölgesini Yunanistan’a veren hat seçildi · TDV «izdin» (1832, yıl)", ic_not_osmanli3112:"d değişti; dayanak: kayit ici (madde sırası 2113, 1470)", duygu:["😔"], ic_not:"YUNANISYAN-0101: gün 1832 (yıl) → 30 Ağustos 1832.", kesinlik:"gun" },
   // PAKET-0076-BITIR-1004 · 0076/H-0045 — TDV izdin (M. Kiel): "Osmanlılar zamanında (1424-1832)" · "1832'de Yunanlılar bağımsız bir devlet olarak ortaya çıktıktan sonra İzdin bu devletin sınırları içinde kaldı". Gün kaynakta YOK ⇒ YYYY-01-01 (D210).
 
 { taraflar: ["osmanli"], kimlik:"m-016125","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1877-06-27", k:"kayip", etiket:["savas","toprak-kayip","konu-askeri"],

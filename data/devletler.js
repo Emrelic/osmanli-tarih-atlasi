@@ -1403,8 +1403,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"yunanistan", ad:"Yunanistan Krallığı", tur:"krallik", bolge:"balkanlar",
-  f:"1821-03-25", t:"1973-06-01", ic_not_t:"pencere ucu, ölçüm değil (D210): devlet 1945 ufkundan sonra da sürdü — bugün de mevcut", baskent:"Nafplion → Atina", harita:"yunanistan",
-  ozet:"Mora isyanıyla başlayıp Londra Protokolü'yle bağımsızlığa ulaşan, sonraki yüzyılda Osmanlı'dan toprak almaya devam eden devlet. (1945 ufkundan sonra da sürdü — t: pencere ucu. Künye ÜLKE sürekliliğidir: 25 Mart 1924 cumhuriyet, 1935 krallığın iadesi — TDV yunanistan.)",
+  f:"1821-04-02", ic_not_f:"YUNANISYAN-0101: 1821-03-25 → 1821-04-02. 25 Mart Jülyen anma günüdür; ilk silahlı eylem Kalavrita’da 2 Nisan (Gregoryen), m-014882. 24 Nisan 1830’a dek isyan yönetimidir, haritada yalnız işgal taramasıyla görünür; sahiplik Bâbıâli’nin kabulüyle başlar (m-972848).", t:"1973-06-01", ic_not_t:"pencere ucu, ölçüm değil (D210): devlet 1945 ufkundan sonra da sürdü — bugün de mevcut", baskent:"Nafplion → Atina", harita:"yunanistan",
+  ozet:"1821 Mora isyanıyla doğan, 1830 Londra Protokolü'yle bağımsız olan ve aynı yıl 24 Nisan'da Osmanlı Devleti'nce tanınan, sonraki yüzyılda Osmanlı'dan toprak almaya devam eden devlet. (1945 ufkundan sonra da sürdü — t: pencere ucu. Künye ÜLKE sürekliliğidir: 25 Mart 1924 cumhuriyet, 1935 krallığın iadesi — TDV yunanistan.)",
   kaynak:"yunanistan",
   kronoloji:[
     { kimlik:"m-027127", odak_yer:["Atina"], t:"1821-04-02", tur:"isyan", b:"Mora İsyanı başladı", kaynak:"Encyclopaedia Britannica, 11. baskı (1911), madde: Greece, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Greece (19.12.2026 okundu). Kaynağın verdiği: 1821 (Yunan ayaklanması başladı) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Larousse «Grèce : histoire de la Grèce moderne» (yalnız Mart 1821 çağrısı) arandı, gün bulunamadı", ic_not:"TDV teyit 30.12.2026 (KASA okudu): mora, yunanistan — 1821 (yıl)" },
