@@ -32,3 +32,10 @@ G-3	luwu	1365-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1); olay Güney
 G-3	luwu	1470-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
 G-3	luwu	1500-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
 G-3	luwu	1605-02-04#1	kamera	Kamera dünya görünümünde (0,0 z1).
+G-4	pagaruyung	1685-01-01#1	kesin	Pagaruyung haritada yok: tabanda da pagaruyung dönemli yerleşimler (Padang, Painan, Indrapura, Bengkulu) en geç 1663'te bitiyor, iç yayla (Minangkabau) noktası yok ve Doğu Sumatra Sultanlıkları boyanıyor; devlet 1833'e dek yaşıyor.
+G-4	pagaruyung	1803-01-01#2	kesin	Aynı: Pagaruyung haritada yok (iç yayla noktası yok).
+G-4	pagaruyung	1833-01-01#1	kesin	Aynı: Pagaruyung haritada yok.
+G-4	palembang-sultanligi	1440-01-01#1	tabanda-duzelmis	Haritada Palembang Sultanlığı; data: 1397-1478 Majapahit (maddenin 1440'ta İslâm'a giriş anlatısıyla birlikte sınanmalı).
+G-4	palembang-sultanligi	1812-01-01#1	tabanda-duzelmis	Madde Bangka ve Belitung'un İngiltere'ye bırakıldığını anlatıyor, haritada Bangka Palembang; data: Muntok ve Tanjung Pandan 1812-01-01'de ingiltere.
+G-4	samudra-pasai	1281-01-01#1	kesin	Madde 1281'de Samudra Pasai'nin kuruluşunu anlatıyor, haritada o gün yok; data: Samudra Pasai 1292'den (madde günü ile veri çelişiyor).
+G-4	san-devletleri	1557-01-01#1	kuşku	Madde Bayinnaung'un Şan beyliklerini Toungoo'ya bağladığını anlatıyor, haritada Şan Beylikleri ayrı boyalı; data: Lashio 1281-1886 san-devletleri (tâbilik gösterimi yok).
