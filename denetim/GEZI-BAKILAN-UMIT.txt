@@ -411,3 +411,16 @@ ingiliz-uganda-himayesi	1897-01-01#1	2027-01-01
 ingiliz-uganda-himayesi	1900-01-01#1	2027-01-01
 ingiliz-siyera-leon	1808-01-01#1	2027-01-01
 ingiliz-siyera-leon	1863-01-01#1	2027-01-01
+ingiliz-siyera-leon	1896-08-01#1	2027-01-01
+ingiliz-siyera-leon	1898-01-01#1	2027-01-01
+ingiliz-nyasaland	1891-05-14#1	2027-01-01
+ingiliz-nyasaland	1896-01-01#1	2027-01-01
+ingiliz-nyasaland	1907-01-01#1	2027-01-01
+ingiliz-mauritius	1814-05-30#1	2027-01-01
+ingiliz-kuzey-rodezya	1890-01-01#1	2027-01-01
+ingiliz-kuzey-rodezya	1911-08-17#1	2027-01-01
+ingiliz-guney-rodezya	1890-09-12#1	2027-01-01
+ingiliz-gambiya	1889-08-10#1	2027-01-01
+ingiliz-gambiya	1891-01-01#1	2027-01-01
+ingiliz-gambiya	1900-01-01#1	2027-01-01
+ingiliz-becuanaland	1885-09-30#1	2027-01-01
