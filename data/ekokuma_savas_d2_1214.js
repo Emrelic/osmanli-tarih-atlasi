@@ -650,7 +650,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "yayin_adayi": false,
  "baslik": "Ferrara 1308: Venedik papaya karşı bir şehri neden tuttu, neden bırakmak zorunda kaldı?",
  "olay": [
-  "1308-01-01|Ferrara Savaşı"
+  "1308-10-10|Ferrara Savaşı"
  ],
  "kisa": "Azzo VIII d'Este'nin Ocak 1308'de ölümüyle Venedik Ferrara'yı işgal etti; papa V. Clemens Venedik'i aforoz etti, Ağustos 1309'da garnizon yenildi.",
  "metin": "■ NE ZAMAN / NEREDE — Ocak 1308'den 1313'e (Ağustos 1309'da Venedik garnizonunun çöküşü); Ferrara ve Po havzası; işgal ve kuşatma savaşı.\n\n■ TARAFLAR — Venedik Cumhuriyeti (Fresco/Francesco'nun gayrimeşru oğlu Fresco'yu destekledi) ↔ Papalık (V. Clemens) + Azzo'nun kardeşi Francesco d'Este.\n\n■ KOMUTANLAR — Marco Querini (Venedik yardım filosu komutanı, yenildi) ↔ papalık komutanları.\n\n■ KUVVET VE KAYIP — Kaynakta sayı bulunamadı.\n\n■ SEBEP — Azzo'nun ölümünde Este mirası; papalığın Ferrara'yı papalık fiefi sayması.\n\n■ SEYİR — Papa legatları Venedik'e Ferrara'yı yıllık 20.000 duka karşılığı fief olarak vermeyi önerdi; Büyük Meclis reddetti. 27 Mart 1309'da aforoz ve interdict; Venedik garnizonu yenilgi ve salgınla çöktü (28 Ağustos 1309).\n\n■ SONUÇ — Antlaşma 1313'te (bir kaynakta 1311, uç değer): Venedik Ferrara'yı papalığa bıraktı, Po kullanımı kısıtlandı; yaklaşık 90.000 florin karşılığı af.\n\n■ HARİTADA — Ferrara kısa süre Venedik denetiminde, sonra papalık toprağı.",

@@ -4572,7 +4572,7 @@ BILINEN_AYRI = {
      'Harran: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 90 AYRI: Harran başlangıç / son
     ('Harran: ilhanlı devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)',
      'Harran: ilhanlı devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 93 AYRI: Harran başlangıç / son
-    ('Mazara del Vallo, Taormina: Sicilya Krallığı (Norman Sicilya Kontluğu dahil) hâkimiyeti sona erdi',
+    ('Sicilya Akşamı: ada Anjou yönetiminden çıktı',
      'Mazara del Vallo, Taormina: Sicilya Krallığı (Aragon/Trinacria) hâkimiyeti başladı'),  # no 94 AYRI: Sicilya Vesprosu / Aragon başlangıcı (153 gün)
     ('Karagve krallığı kuruldu',
      "Torva krallığı Khami'de kuruldu"),  # no 99 AYRI: Karagve / Torva
