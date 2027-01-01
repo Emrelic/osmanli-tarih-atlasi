@@ -4183,3 +4183,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-AFRIKA-UMIT-3112-218: seyseller 1976-06-29#1 (harita gezisi) — kuşku: Yalnız Mahé boyalı (güney ucu krem); Praslin ve komşu adalar boyasız/krem görünüyor. Girdide Seyşeller'in tek noktası Victoria (e38307f665). Kare HAM; kıyı kırpması olabilir. Arandı: yayın haritası (koşu 1228) ve data/*.js; akademik kaynak aranmadı (denenmedi).
 - [ ] B-AFRIKA-UMIT-3112-219: somaliland-1960 1960-07-01#1 (harita gezisi) — kuşku: Buhodle'nin güneyinde boyasız (krem) küçük bir alan var (delik görünümü; A-23 1977-07-23 karesinde de). Kare HAM, sınır biçimi hükmü verilmedi. Arandı: yayın haritası (koşu 1228) ve data/*.js; akademik kaynak aranmadı (denenmedi).
 <!-- UMIT-AFRIKA-3112 son -->
+- [ ] B-GEZI-DEVLETSIZ-EMRELIC-1: denetim/GEZI-DEVLETSIZ-EMRELIC-0101.tsv içindeki 65 «kuşku» satırının kaynağı okunmadı.
+- [ ] B-GEZI-DEVLETSIZ-EMRELIC-2: aynı tabloda 25 «arastirilamadi» satırı (çoğu boyasız kare) yeniden çekilmeli.
