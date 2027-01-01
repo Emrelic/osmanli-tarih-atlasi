@@ -1,5 +1,5 @@
 {
- "not": "HAVVABOSLUK-0101: metni, günü ya da yer alanı değişen, yeni ve silinen maddeler; polonya, polonya-genel-hukumeti ve danzig-serbest-sehri künyelerinin özeti de değişti; çeviri yapılmadı",
+ "not": "HAVVABOSLUK-0101: metni, günü ya da yer alanı değişen, yeni ve silinen maddeler; polonya, polonya-halk, polonya-genel-hukumeti ve danzig-serbest-sehri künyelerinin özeti de değişti; çeviri yapılmadı",
  "maddeler": [
   {
    "kimlik": "m-008645",
@@ -339,7 +339,7 @@
   {
    "kimlik": "m-972709",
    "dosya": "data/kronoloji_sinir_nokta2.js",
-   "t": "1865-04-02"
+   "t": "1865-04-03"
   },
   {
    "kimlik": "m-972710",
@@ -360,6 +360,16 @@
    "kimlik": "m-972713",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1941-06-24"
+  },
+  {
+   "kimlik": "m-972714",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-07-24"
+  },
+  {
+   "kimlik": "m-972715",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-10-24"
   },
   {
    "kimlik": "m-991213",
@@ -637,6 +647,7 @@
  "kunyeler": [
   "danzig-serbest-sehri",
   "polonya",
-  "polonya-genel-hukumeti"
+  "polonya-genel-hukumeti",
+  "polonya-halk"
  ]
 }

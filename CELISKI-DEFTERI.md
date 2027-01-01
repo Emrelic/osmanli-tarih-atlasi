@@ -3708,3 +3708,9 @@ A. S. Melnikova (Mogilev): 10 Aralık 1918 · Digithèque MJP: 1 Ocak 1919 · es
 
 ## Ç-HAVVABOSLUK-0101-3 (Semarang'ın VOC'a geçişi, 1 Ocak 2027)
 Atlas: 1705 (kaynaksız) · D. G. E. Hall, A History of South-East Asia (1981, okundu): Ekim 1677'de Semarang limanı ve çevresi bırakıldı; 1705 antlaşması Semarang'ı anmaz. KARAR: KAPANDI, Ekim 1677 (ay).
+
+## Ç-HAVVABOSLUK-0101-4 (Bucaş Antlaşması'nın günü, 1 Ocak 2027)
+Encyclopedia of Ukraine, «Buchach Peace Treaty» (okundu): 16 Ekim 1672 · TDV «Kamaniçe» (atlastaki alıntı; TDV kapalı, doğrudan görülmedi): 18 Ekim 1672. KARAR: AÇIK; iki bağımsız kaynak TDV'ye karşı aynı günü vermediği için 18 Ekim kalır, atlasın bütün Bucaş kayıtları aynı gündedir.
+
+## Ç-HAVVABOSLUK-0101-5 (Lublin'in Almanlardan alınışı, 1 Ocak 2027)
+Encyclopaedia Judaica, «Lublin» (okundu): 24 Temmuz 1944 · IPN Przystanek Historia, «Wróg przed nami, wróg za nami» (no. 124927, okundu): şehir «ostatecznie zajęty 25 lipca». KARAR: AÇIK; 24 Temmuz kullanıldı, fark bir gün (çarpışma 22-25 Temmuz arasında sürdü).
