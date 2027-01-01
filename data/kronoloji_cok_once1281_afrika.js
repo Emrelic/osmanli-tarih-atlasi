@@ -92,12 +92,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: murabitlar — '537’de (1143) ölen Ali b. Yûsuf’un yerine tahta çıkan oğlu Tâşfîn iki yıl kadar süren hükümdarlık dönemini Muvahhidler’le savaşarak geçirdi'",
   gun:"537 (1142-43) — TDV '1143' verir" },
 
-{ kimlik:"m-005605","toprak":true,  t:"1144-01-01", b:"Abdülmü'min el-Kûmî komutasındaki Muvahhidler Murâbıtlar'a ağır bir darbe vurdu", tur:"savas", onem:3, dunya:1, kapsam:"ic",
-  etiket:["savas","toprak-kayip","konu-askeri"], yer:"Merakeş güneyi (Atlas dağları)", taraflar:["murabitlar","muvahhidler"],
-  odak_yer:["Merakeş","Tilimsan"],
-  d:"Merakeş'in güneyindeki dağlık bölgeyi ele geçiren Muvahhidler, Abdülmü'min el-Kûmî liderliğinde kazandıkları zaferle Murâbıtlar'ı ağır yenilgiye uğrattı. Tâşfîn b. Ali Tilimsân yakınlarında iki ay direndikten sonra Vehrân'a çekilmek zorunda kaldı.",
-  kaynak:"TDV: murabitlar — 'Abdülmü’min el-Kûmî liderliğindeki Muvahhidler 538 (1144) yılında kazandıkları zaferle Murâbıtlar’a ağır bir darbe vurdular'",
-  gun:"538 (1143-44) — TDV '1144' verir" },
 
 { kimlik:"m-005617","toprak":false,  t:"1145-01-01", b:"Tâşfîn b. Ali Vehrân'da kaçarken uçurumdan düşerek öldü; Merakeş'te taht kavgası başladı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Vehrân (Oran)", taraflar:["murabitlar","muvahhidler"],
@@ -309,13 +303,7 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: hammadiler — 'Mehdiye’ye karşı kara ve deniz harekâtı başlatıldıysa da başarı sağlanamadı (529/1135)'",
   gun:"529 (1134-35) — TDV '1135' verir" },
 
-{ kimlik:"m-005525","toprak":true,  t:"1136-01-01", b:"Sicilya Kralı II. Ruggero Zîrîler'in elindeki Cerbe adasını ele geçirdi", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kayip","konu-askeri"], yer:"Cerbe", taraflar:["ziriler"],
-  yer_id:"Cerbe (Djerba)",
-  d:"Zîrî donanmasının akınlarına karşı Kuzey Afrika kıyılarına yönelen Sicilya Kralı II. Ruggero, Cerbe adasını aldı; Zîrî Emîri Hasan b. Ali bunu engelleyemedi. Adanın kaybı, 1148'de Mehdiye'nin düşüşüyle sonuçlanacak Norman ilerleyişinin ilk halkasıydı.",
-  kaynak:"TDV: ziriler — 'Zîrîler, II. Ruggero’nun 530 (1136) veya 531 (1137) yılında Cerbe’yi ele geçirmesini de engelleyemediler'",
-  gun:"530 (1136) veya 531 (1137) — TDV İKİ yıl verir; erken olan yazıldı",
-  ic_not_t:"Sicilya/Norman künyesi devletler.js'te YOK (ölçüldü)." },
+{ kimlik:"m-005525", toprak:true, t:"1136-01-01", b:"Sicilya Kralı II. Ruggero Zîrîler'in elindeki Cerbe adasını ele geçirdi", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"ic", etiket:["toprak-kayip", "konu-askeri"], yer:"Cerbe", taraflar:["ziriler"], yer_id:"Cerbe (Djerba)", d:"Zîrî donanmasının akınlarına karşı Kuzey Afrika kıyılarına yönelen Sicilya Kralı II. Ruggero, Cerbe adasını aldı; Zîrî Emîri Hasan b. Ali bunu engelleyemedi. Adanın kaybı, 1148'de Mehdiye'nin düşüşüyle sonuçlanacak Norman ilerleyişinin ilk halkasıydı.", kaynak:"TDV: ziriler — 'Zîrîler, II. Ruggero’nun 530 (1136) veya 531 (1137) yılında Cerbe’yi ele geçirmesini de engelleyemediler' · https://islamansiklopedisi.org.tr/ziriler", gun:"530 (1136) veya 531 (1137) — TDV İKİ yıl verir; erken olan yazıldı", ic_not_t:"Sicilya/Norman künyesi devletler.js'te YOK (ölçüldü).", odak_yer:["Cerbe"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «II. Ruggero Cerbe adasını ele geçirdi.» (m-022515, devletler.js, 1136-01-01) notu: (kaynakta 530/1136 veya 531/1137)" },
 
 // ─── BATI SUDAN: Tekrûr · Gāne · Mali ───────────────────────────────
 

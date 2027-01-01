@@ -189,10 +189,6 @@ window.KRONOLOJI_IRAN = [
   etiket:["askeri","toprak","konu-askeri"],
   d:"[Safevî] Şah Abbas, İngiliz Doğu Hindistan Şirketi donanmasının desteğiyle Hürmüz Boğazı'ndaki Portekiz kalesini ele geçirdi; Basra Körfezi ticaret yolları üzerindeki Avrupalı tekel bu şekilde kırıldı ve İran'ın deniz ticaretindeki konumu güçlendi.",
   kaynak:"Encyclopaedia Iranica, madde: HORMUZ ii. Islamic period", yer_id:"Hürmüz Adası" },
-{ kimlik:"m-012259","toprak":false,  t:"1629-01-19", b:"Şah Abbas öldü", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
-  etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
-  d:"[Safevî] Kırk iki yıllık saltanatının ardından Şah Abbas'ın ölümü, Safevî devletinin zirve döneminin kapanışı sayılır; yerine geçen torunu Şah Safi'nin dönemiyle birlikte yavaş ama kesintisiz bir gerileyiş süreci başladı.",
-  kaynak:"Encyclopaedia Iranica, madde: ʿABBĀS I", yer_kon:[36.69,52.7767] },
 
 // === F) SAFEVÎ GERİLEYİŞİ VE ÇÖKÜŞÜ (1629-1722) ===============================
 { kimlik:"m-012386","toprak":true,  t:"1638-12-24", b:"Bağdat Osmanlı'ya kesin olarak kaybedildi", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis",

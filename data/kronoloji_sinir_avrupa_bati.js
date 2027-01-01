@@ -390,11 +390,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"İmparator VII. Henri, 13 Temmuz 1311'de Matteo Visconti'yi Milano'nun imparatorluk vikarı yaptı. Visconti ailesi bundan sonra şehrin fiilî efendisi oldu ve dükalık unvanına kadar (1395) Milano'yu senyörlük olarak yönetti.", ic_not_d:"LAB-3112 d’den taşındı: Haritada Milano bu tarihten itibaren Visconti rengindedir.",
   kaynak:"Treccani, Dizionario Biografico «Visconti, Matteo»" },
 
-{ kimlik:"m-008203","toprak":true,  t:"1332-06-01", kesinlik:"ay", devlet:"della-scala", devletler:["della-scala","brescia-komunu"], sinir_id:"",
-  b:"Mastino II della Scala Brescia'yı fethetti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Brescia",
-  etiket:["konu-siyasi","della-scala","brescia-komunu"],
-  d:"Verona senyörü Mastino II della Scala, 1332 yazında (Haziran-Temmuz) Brescia'yı fethetti ve şehrin komün dönemi sona erdi. Brescia 1337 sonbaharında Visconti'lere geçti.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yalnız ay aralığını veriyor; haritada aralığın ilk günü kullanıldı.",
-  kaynak:"Treccani, Dizionario Biografico «Della Scala, Mastino»" },
+{ kimlik:"m-008203", toprak:true, t:"1332-06-01", kesinlik:"ay", devlet:"della-scala", devletler:["della-scala", "brescia-komunu"], sinir_id:"", b:"Mastino II della Scala Brescia'yı fethetti", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Brescia", etiket:["konu-siyasi", "della-scala", "brescia-komunu"], d:"Verona senyörü Mastino II della Scala, 1332 yazında (Haziran-Temmuz) Brescia'yı fethetti ve şehrin komün dönemi sona erdi. Brescia 1337 sonbaharında Visconti'lere geçti.", ic_not_d:"LAB-3112 d’den taşındı: Kaynak yalnız ay aralığını veriyor; haritada aralığın ilk günü kullanıldı.", kaynak:"Treccani, Dizionario Biografico «Della Scala, Mastino» · Dizionario Biografico (Treccani) «Della Scala, Mastino»", odak_yer:["Brescia"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Mastino II della Scala Brescia'yı fethetti (Haziran-Temmuz 1332)» (m-023811, devletler.js, 1332-06-01)" },
 
 { kimlik:"m-008219","toprak":true,  t:"1333-09-20", devlet:"visconti", devletler:["visconti","bergamo-komunu"], sinir_id:"",
   b:"Azzone Visconti Bergamo'yu aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"dis", yer_id:"Bergamo",

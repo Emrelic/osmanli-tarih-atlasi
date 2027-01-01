@@ -7723,25 +7723,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Cebu'ya varış günü bu oturumda okunan kaynaklarda yok."
  },
- { "kimlik":"m-011438","ic_not_ikiz":"GD-ASYA-0101: silinen ikiz m-025287 1565-01-01 «Legazpi seferi Cebu'da ilk İspanyol yerleşimini kurdu.» (data/devletler.js) · GD-ASYA-0101: silinen ikiz m-025298 1565-04-27 «Miguel López de Legazpi, Cebu'ya çıkarıp Filipinler'deki ilk kalıcı İspanyol yerleşimini kurdu — Maynila'dan 6 yıl önceki ilk adım» (data/devletler.js)","toprak":true,  "odak_yer":["Legazpi","Cebu"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1565-04-27",
-  "tur": "isgal",
-  "b": "Legazpi Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu",
-  "taraflar": ["ispanya","cebu-racaligi","ispanyol-filipinler","filipin-racaliklari"],
-  "yer": "Cebu",
-  "d": "Miguel Lopez de Legaspi 1564 sonunda Meksika'dan yola çıktı ve izleyen Nisan'da Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu; 1572'deki ölümünden önce Cebu, Leyte, Panay, Mindoro ve Luzon ovasında İspanyol denetimini yaydı.",
-  "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm İspanyollar Filipinler'de: «late in 1564, Miguel Lopez de Legaspi» · «landed on Cebu and planted the first Spanish settlement there» · R. E. Dolan (ed.), Philippines: A Country Study (Library of Congress, 1991/1993; DTIC ADA264998, okundu), bl. 1: 1565 (gün yazmaz)",
-  "gun": "1565-04-27 (Cuma)",
-  "kesinlik": "gun",
-  "ic_not": "UMIT-1115 maritim: gün Legazpi'nin kendi seyir raporundan (Blair & Robertson, The Philippine Islands 1493-1803, cilt 2, Project Gutenberg #13280: «we reached the port of Çibu on Friday, April 27, 1565») ve aynı ciltteki Legazpi seferi anlatısından («did not reach their destination until the twenty-seventh and thirtieth of April»); iki ayrı belge, tam metin okundu. Hall yalnız 'Nisan' der, TDV filipinler yalnız 1565. Cebu kasabasının ele geçirilişi 28 Nisan (aynı cilt, özet)."
- },
+ { "kimlik": "m-011438", "ic_not_ikiz": "GD-ASYA-0101: silinen ikiz m-025287 1565-01-01 «Legazpi seferi Cebu'da ilk İspanyol yerleşimini kurdu.» (data/devletler.js) · GD-ASYA-0101: silinen ikiz m-025298 1565-04-27 «Miguel López de Legazpi, Cebu'ya çıkarıp Filipinler'deki ilk kalıcı İspanyol yerleşimini kurdu — Maynila'dan 6 yıl önceki ilk adım» (data/devletler.js) | İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Legazpi Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu» (m-025290, devletler.js, 1565-01-01)", "toprak": true, "odak_yer": ["Legazpi", "Cebu"], "onem": 2, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "t": "1565-04-27", "tur": "isgal", "b": "Legazpi Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu", "taraflar": ["ispanya", "cebu-racaligi", "ispanyol-filipinler", "filipin-racaliklari"], "yer": "Cebu", "d": "Miguel Lopez de Legaspi 1564 sonunda Meksika'dan yola çıktı ve izleyen Nisan'da Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu; 1572'deki ölümünden önce Cebu, Leyte, Panay, Mindoro ve Luzon ovasında İspanyol denetimini yaydı.", "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm İspanyollar Filipinler'de: «late in 1564, Miguel Lopez de Legaspi» · «landed on Cebu and planted the first Spanish settlement there» · R. E. Dolan (ed.), Philippines: A Country Study (Library of Congress, 1991/1993; DTIC ADA264998, okundu), bl. 1: 1565 (gün yazmaz) · Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm İspanyollar Filipinler'de: «landed on Cebu and planted the first Spanish settlement there»", "gun": "1565-04-27 (Cuma)", "kesinlik": "gun", "ic_not": "UMIT-1115 maritim: gün Legazpi'nin kendi seyir raporundan (Blair & Robertson, The Philippine Islands 1493-1803, cilt 2, Project Gutenberg #13280: «we reached the port of Çibu on Friday, April 27, 1565») ve aynı ciltteki Legazpi seferi anlatısından («did not reach their destination until the twenty-seventh and thirtieth of April»); iki ayrı belge, tam metin okundu. Hall yalnız 'Nisan' der, TDV filipinler yalnız 1565. Cebu kasabasının ele geçirilişi 28 Nisan (aynı cilt, özet).", "kunye_disi": true },
  { "kimlik":"m-003900","toprak":false,  "odak_yer":["Kaifeng"], 
   "onem": 2,
   "dunya": 1,
@@ -13733,28 +13715,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1202 (ay-gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006371","toprak":false,  "odak_yer":["Burkhan Khaldun (Hentey, vekil)"], 
-  "t": "1203-01-01",
-  "b": "Timuçin Kerâyit ülkesini yağmaladı; Ong Han ve Senggün kaçtı",
-  "tur": "savas",
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-askeri",
-   "konu-siyasi"
-  ],
-  "yer": "Kerâyit ülkesi (Ong Han yurdu)",
-  "taraflar": [
-   "kamag-mogol",
-   "kerait"
-  ],
-  "d": "Camoha-Seçen, Ong Han ve oğlu Senggün Timuçin'e suikast tertipleyince Timuçin âni baskınla Ong Han'ın yurdunu ve Kerâyit ülkesini yağmaladı; Ong Han ile oğlu kaçtı. Müttefikler düşman oldu, Kerâyit hanlığı dağılma yoluna girdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, Mustafa Kafalı, \"Cengiz Han\" md., 1993, https://islamansiklopedisi.org.tr/cengiz-han («Büyük han ilân edilen Camoha-Seçen ile Ong Han ve oğlu Senggün 1203’te Timuçin’e suikast tertiplediler. Fakat bunu önceden haber alan Timuçin âni bir baskınla Ong Han’ın yurdunu ve Kerayit ülkesini yağmaladı. Ong Han ile oğlu kaçtılar.»)",
-  "gun": "1203 (ay-gün yok)",
-  "kesinlik": "yil",
-  "ic_not": "Kerâyit hanlığının sonu için ayrıca yıl veren kaynak bulunamadı (TDV md. yok): künye t=1203 bu olaya dayanır. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Çetin Kaya, Temüçin Ne Zaman Çinggis Kagan/Han Ünvanını Aldı?, Journal of Universal History Studies 7(2), 2024, 312-324 (https://dergipark.org.tr/tr/pub/juhis/article/1440864): 1203te Temüçin Kereyid hanı Ong Hanı yendi."
- },
+ { "kimlik": "m-006371", "toprak": false, "odak_yer": ["Burkhan Khaldun (Hentey, vekil)"], "t": "1203-01-01", "b": "Timuçin Kerâyit ülkesini yağmaladı; Ong Han ve Senggün kaçtı", "tur": "savas", "onem": 4, "dunya": 2, "kapsam": "ic", "etiket": ["konu-askeri", "konu-siyasi"], "yer": "Kerâyit ülkesi (Ong Han yurdu)", "taraflar": ["kamag-mogol", "kerait", "kerayit"], "d": "Camoha-Seçen, Ong Han ve oğlu Senggün Timuçin'e suikast tertipleyince Timuçin âni baskınla Ong Han'ın yurdunu ve Kerâyit ülkesini yağmaladı; Ong Han ile oğlu kaçtı. Müttefikler düşman oldu, Kerâyit hanlığı dağılma yoluna girdi.", "kaynak": "TDV İslâm Ansiklopedisi, Mustafa Kafalı, \"Cengiz Han\" md., 1993, https://islamansiklopedisi.org.tr/cengiz-han («Büyük han ilân edilen Camoha-Seçen ile Ong Han ve oğlu Senggün 1203’te Timuçin’e suikast tertiplediler. Fakat bunu önceden haber alan Timuçin âni bir baskınla Ong Han’ın yurdunu ve Kerayit ülkesini yağmaladı. Ong Han ile oğlu kaçtılar.») · TDV İslâm Ansiklopedisi, Mustafa Kafalı, \"Cengiz Han\" md., 1993, https://islamansiklopedisi.org.tr/cengiz-han («Daha sonra Ong Han ve Senggün’e Salciyutlar başta olmak üzere bazı iltihaklar olmuşsa da Timuçin bunların üzerine yürüyerek onları dağıttı.») · TDV İslâm Ansiklopedisi, Cengiz Han maddesi, https://islamansiklopedisi.org.tr/cengiz-han", "gun": "1203 (ay-gün yok)", "kesinlik": "yil", "ic_not": "Kerâyit hanlığının sonu için ayrıca yıl veren kaynak bulunamadı (TDV md. yok): künye t=1203 bu olaya dayanır. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Çetin Kaya, Temüçin Ne Zaman Çinggis Kagan/Han Ünvanını Aldı?, Journal of Universal History Studies 7(2), 2024, 312-324 (https://dergipark.org.tr/tr/pub/juhis/article/1440864): 1203te Temüçin Kereyid hanı Ong Hanı yendi.", "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Timuçin Kerâyit ülkesini yağmaladı, Ong Han kaçtı» (m-022969, devletler.js, 1203-01-01) ‖ «Timuçin Kerâyit ülkesini yağmalayıp Ong Han ve Senggün'ü kaçırdı: hanlık dağıldı» (m-022967, devletler.js, 1203-01-01) ‖ «Camoha-Seçen, Ong Han ve oğlu Senggün Timuçin'e suikast tertipledi; ittifak çöktü.» (m-022971, devletler.js, 1203-01-01)" },
  { "kimlik":"m-006394", "odak_yer":["Kobdo (Hovd)"], 
   "t": "1204-01-01",
   "b": "Timuçin Nayman Tayang Han ve Merkit müttefiklerini dağıttı",
@@ -13797,27 +13758,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1208 kışı (ay-gün yok)",
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: TDV Cengiz Han md. Küçlüğ'ün Gür Han'ı «öldürdüğünü», TDV Karahıtaylar md. «kayınpederi Ch’e-lu-ku’yu esir ederek bu devlete son verdiğini (1211)» yazar; ikisi de TDV, olayın biçimi için Karahıtaylar md. esas alınır (kuclug-karahitay künyesi 1211). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + Barthold; [yalnız yıl teyitli; gün teyitsiz]. Kayıttaki mevcut ÇELİŞKİ notu (Küçlüğ'ün Gürhan'ı öldürüp öldürmediği) bu turda ele alınmadı; Barthold gürhanın öldürülmediğini, bir-iki yıl sonra öldüğünü söyler (m-006536 ile aynı not). [k2: V. V. Barthold, Turkestan (London 1928), Chronological Summary: «1208 Flight of Kuchluk and the Naimans to the territories of the Qara-Khitays» — https://archive.org/details/in.ernet.dli.2015.282460]"
- },
- { "kimlik":"m-006529","toprak":true, 
-  "t": "1210-06-25",
-  "yer_id": "Kaşgar",
-  "b": "Doğu Karahanlı son hükümdarı III. Muhammed Kâşgar yolunda öldürüldü; Küçlüğ Kâşgar'ı aldı, Doğu Karahanlılar sona erdi",
-  "tur": "son",
-  "onem": 3,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "konu-askeri"
-  ],
-  "yer": "Kâşgar",
-  "taraflar": ["kuclug-karahitay", "dogu-karahanli", "karahitay"],
-  "d": "Küçlüğ Han, Gürhan'ı esir alınca Doğu Karahanlı Ebü'l-Feth III. Muhammed'i Kâşgar tahtına oturtmak üzere yolladı; fakat şehrin ileri gelenleri ve beyler isyan edip hânedanın son temsilcisini yolda öldürdü (607/1210-11). Küçlüğ Kâşgar'ı alıp isyancıları öldürttü; Doğu Karahanlılar sona erdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, Abdülkerim Özaydın, \"Karahanlılar\" md., 2001, https://islamansiklopedisi.org.tr/karahanlilar («Fakat şehrin ileri gelenleri ve beyler isyan edip Karahanlılar’ın bu son temsilcisini daha Kâşgar’a varmadan yolda öldürdüler (607/1210-11). Bunun üzerine Güçlüg Han Kâşgar’ı da ele geçirip isyancıları öldürttü. Doğu Karahanlılar da bu şekilde sona ermiş oldu.»)",
-  "gun": "607/1210-11",
-  "kesinlik": "yil",
-  "ic_not": "TDV hicrî 607 yılını «1210-11» diye verir; hicrî 607 ∩ (1210-1211) = tüm hicrî yıl, ilk günü alındı (yıl hassasiyeti). Atlas künyesi dogu-karahanli t=1210-01-01 ve Kâşgar zincirinde __BOSLUK__ 1211-1218 (kuclug-karahitay künyesi hazır) — düzeltme önerisi RAPOR.md.",
-  "ic_not_takvim": "Hicrî tarih tabloyla (aritmetik hicrî takvim, Jülyen) çevrildi; ±1 gün belirsizdir. Kaynak yalnız hicrî yıl/ay ve milâdî yıl/ay verdiği için hicrî aralık ∩ kaynağın milâdî ayı kesişiminin ilk günü alındı."
  },
  { "kimlik":"m-006313","toprak":true,  "odak_yer":["Nîşâbur","Serahs","Merv"], 
   "t": "1200-01-01",

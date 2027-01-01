@@ -3689,33 +3689,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": []
  },
  { "kimlik": "m-006915", "toprak": true, "t": "1236-01-01", "devlet": "mogol-imparatorlugu", "taraflar": ["mogol-imparatorlugu", "idil-bulgar"], "b": "Batu Han İdil Bulgar ülkesini yakıp yıktı: Bulgar Moğol idaresine geçti", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Bulgar", "yer_id": "Bulgar (Bolgar)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "1223'te Kalka dönüşü Moğol ordusunu yenen İdil Bulgarlarından intikam almak isteyen Batu Han uzun bir hazırlıktan sonra 1236'da ülkeye saldırdı. Başta Bulgar şehri olmak üzere bütün şehirler yakılıp yıkıldı, halkın çoğu öldürüldü; Bulgarlar sonradan Altın Orda'ya tâbi olarak toparlandı.", "kaynak": "TDV İslâm Ansiklopedisi, Nuri Yüce, \"Bulgar\" md., 1992, https://islamansiklopedisi.org.tr/bulgar («Nitekim Batu Han’ın emriyle Moğollar uzun bir hazırlıktan sonra 1236’da Bulgarlar’a saldırdılar ve bütün şehirlerini yakıp yıktılar, halkı da kılıçtan geçirdiler.») · TDV — 'İDİL BULGAR HANLIĞI' — https://islamansiklopedisi.org.tr/idil-bulgar-hanligi — alıntı: 'Batu Han bu yenilginin intikamını almak için 1236’da İdil Bulgarları’nın üzerine sefere çıkarak ülkeyi baştan başa yakıp yıktı.' · TDV — 'BULGAR' — https://islamansiklopedisi.org.tr/bulgar", "gun": "yıl", "kesinlik": "yil", "sinir_id": [], "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Bulgar + Özkan, Akademik Tarih ve Düşünce Dergisi 12/3 (2025) s. 285-305: 1236 da Moğollar İdil-Bulgar topraklarında, aynı yıl fetih.", "kisiler": "Batu Han", "odak_yer": ["Bulgar (Bolgar)"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Batu Han'ın emriyle Moğollar uzun hazırlıktan sonra 1236'da Bulgarlar'a saldırdı, bütün şehirlerini yakıp yıktı; Bulgarlar Altın Orda'ya tâbi toparlandı.» ‖ «Batu Han İdil Bulgar ülkesini yakıp yıktı; Bulgar şehri yağmalandı» (m-006917, kronoloji_cok_once1281_avrupa.js, 1236-01-01 · 1236 (TDV yalnız yıl verir; EU '1237–8' der)) metni: «1223'te Kalka dönüşü Moğol ordusunu yenen İdil Bulgarlarından intikam almak için Batu Han uzun bir hazırlıktan sonra ülkeye saldırdı. Başta Bulgar şehri olmak üzere bütün şehirler yakılıp yıkıldı, halkın çoğu öldürüldü.» notu: ⚠️ Künyenin kendi kronolojisinde 1236 'yikilis' satırı var; olay dosyalarında (kronoloji_cok_once1281_iran.js) 1236 maddesi YOK — mükerrer değil ama koordinatör denetlesin. ÇELİŞKİ: EU 'Tatars' — 'Batu subdued the Volga Bulgars in 1237–8'. / ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: İDİL BULGAR HANLIĞI + Paşaoğlu, Karadeniz Araştırmaları Enstitüsü Dergisi 9/18 (2023) s.141 ve Ayçiçek (2019) dn.24, 1236'da Batu Han Bulgar'ı yakıp yıktı. ‖ «Batu Han İdil Bulgar ülkesini yakıp yıktı» (m-023181, devletler.js, 1236-01-01)" },
- { "kimlik":"m-007271","toprak":true, 
-  "t": "1258-01-01",
-  "devlet": "delhi-sultanligi",
-  "taraflar": [
-   "delhi-sultanligi",
-   "parihara-gwalior"
-  ],
-  "b": "Balaban Gwalior'u fethedip Malik Nusrâteddin'e verdi (1258)",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Gvalyar (Gwalior)",
-  "yer_id": "Gvalyar (Gwalior)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "kuyruk2b"
-  ],
-  "d": "Balaban 1258'de Gwalior'u aldı ve Malik Nusrâteddin'i başına atadı; aynı yıl Şîr Hân Kol ve Gwalior vilayetlerine nakledildi.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kachchhapaghatas»: «Balban conquered Gwalior in A.D. 1258 and placed Malik Nusrat-ud-din in charge of it.» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Mamluk Sultans of Delhi»: «in A.D. 1258, Balban transferred Sher Khan to the interior provinces of Kol and Gwalior from the frontier area of Bhatinda» | Kaynaklar ayrışıyor: M5 başka yerde Balban'ın 1251 seferinin «temporary capture of Narwar and Gwalior» ile sonuçlandığını ve Jajapella kayıtlarında bu yerlerin 1298'e dek «uninterruptedly» anıldığını söyler; 1258 Delhi valiliği (Sher Khan'ın Gwalior'a atanması) iki ayrı yerde teyitli olduğu için alındı. 1281 mevcut zincir başı delhi-sultanligi.", "ic_not_kaynak":"(ic_not)",
-  "kesinlik": "yil",
-  "gun": "1258-01-01",
-  "ic_not": "Kaynak 1251 seferinde de geçici bir alış anar; 1258 iki ayrı yerde teyitli. | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: M5 başka yerde Balban'ın 1251 seferinin «temporary capture of Narwar and Gwalior» ile sonuçlandığını ve Jajapella kayıtlarında bu yerlerin 1298'e dek «uninterruptedly» anıldığını söyler; 1258 Delhi valiliği (Sher Khan'ın Gwalior'a atanması) iki ayrı yerde teyitli olduğu için alındı. 1281 mevcut zincir başı delhi-sultanligi.",
-  "sinir_id": []
- },
+ { "kimlik": "m-007271", "toprak": true, "t": "1258-01-01", "devlet": "delhi-sultanligi", "taraflar": ["delhi-sultanligi", "parihara-gwalior"], "b": "Balaban Gwalior'u fethedip Malik Nusrâteddin'e verdi (1258)", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Gvalyar (Gwalior)", "yer_id": "Gvalyar (Gwalior)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "kuyruk2b"], "d": "Balaban 1258'de Gwalior'u aldı ve Malik Nusrâteddin'i başına atadı; aynı yıl Şîr Hân Kol ve Gwalior vilayetlerine nakledildi.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kachchhapaghatas»: «Balban conquered Gwalior in A.D. 1258 and placed Malik Nusrat-ud-din in charge of it.» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Mamluk Sultans of Delhi»: «in A.D. 1258, Balban transferred Sher Khan to the interior provinces of Kol and Gwalior from the frontier area of Bhatinda» | Kaynaklar ayrışıyor: M5 başka yerde Balban'ın 1251 seferinin «temporary capture of Narwar and Gwalior» ile sonuçlandığını ve Jajapella kayıtlarında bu yerlerin 1298'e dek «uninterruptedly» anıldığını söyler; 1258 Delhi valiliği (Sher Khan'ın Gwalior'a atanması) iki ayrı yerde teyitli olduğu için alındı. 1281 mevcut zincir başı delhi-sultanligi.", "ic_not_kaynak": "(ic_not)", "kesinlik": "yil", "gun": "1258-01-01", "ic_not": "Kaynak 1251 seferinde de geçici bir alış anar; 1258 iki ayrı yerde teyitli. | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: M5 başka yerde Balban'ın 1251 seferinin «temporary capture of Narwar and Gwalior» ile sonuçlandığını ve Jajapella kayıtlarında bu yerlerin 1298'e dek «uninterruptedly» anıldığını söyler; 1258 Delhi valiliği (Sher Khan'ın Gwalior'a atanması) iki ayrı yerde teyitli olduğu için alındı. 1281 mevcut zincir başı delhi-sultanligi.", "sinir_id": [], "odak_yer": ["Gvalyar"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Balaban Gwalior'u fethetti» (m-023299, devletler.js, 1258-01-01)" },
  { "kimlik":"m-002194","toprak":true, 
   "t": "0647-01-01",
   "devlet": "harsha",
@@ -6448,32 +6422,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "ic_not_takvim: Hicrî 584 yılı (Jülyen 1188-03-02 … 1189-02-18; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1188 → kesişimin ilk günü 1188-03-02; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-006181","toprak":true, 
-  "t": "1190-01-01",
-  "devlet": "eyyubi",
-  "taraflar": [
-   "eyyubi",
-   "zawila-hattabiler"
-  ],
-  "b": "Zevîle: Eyyûbî kumandanı Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Zevîle (Zawila)",
-  "yer_id": "Zevîle (Zawila)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Mısır’dan gelen Eyyûbî kumandanlarından Şerefeddin Karakuş 1190’da Benî Hattâb hâkimiyetine son verdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi «FİZAN» (https://islamansiklopedisi.org.tr/fizan) — okundu: «1190’da Mısır’dan gelen Eyyûbî kumandanlarından Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi»",
-  "gun": "1190 (yıl)",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "TDV iç çelişkisi: aynı madde Hattâbîler’in «XII. yüzyıl başlarına kadar» hüküm sürdüğünü de söyler; açık yıl veren cümle (1190) esas alındı; girdi taslağı t=1172 (Vikipedi; kaynaksız) kullanılmadı | [01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: TDV iç çelişkisi: aynı madde Hattâbîler’in «XII. yüzyıl başlarına kadar» hüküm sürdüğünü de söyler; açık yıl veren cümle (1190) esas alındı; girdi taslağı t=1172 (Vikipedi; kaynaksız) kullanılmadı"
- },
+ { "kimlik": "m-006181", "toprak": true, "t": "1190-01-01", "devlet": "eyyubi", "taraflar": ["eyyubi", "zawila-hattabiler"], "b": "Zevîle: Eyyûbî kumandanı Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Zevîle (Zawila)", "yer_id": "Zevîle (Zawila)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Mısır’dan gelen Eyyûbî kumandanlarından Şerefeddin Karakuş 1190’da Benî Hattâb hâkimiyetine son verdi.", "kaynak": "TDV İslâm Ansiklopedisi «FİZAN» (https://islamansiklopedisi.org.tr/fizan) — okundu: «1190’da Mısır’dan gelen Eyyûbî kumandanlarından Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi»", "gun": "1190 (yıl)", "kesinlik": "yil", "sinir_id": [], "ic_not": "TDV iç çelişkisi: aynı madde Hattâbîler’in «XII. yüzyıl başlarına kadar» hüküm sürdüğünü de söyler; açık yıl veren cümle (1190) esas alındı; girdi taslağı t=1172 (Vikipedi; kaynaksız) kullanılmadı | [01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: TDV iç çelişkisi: aynı madde Hattâbîler’in «XII. yüzyıl başlarına kadar» hüküm sürdüğünü de söyler; açık yıl veren cümle (1190) esas alındı; girdi taslağı t=1172 (Vikipedi; kaynaksız) kullanılmadı", "odak_yer": ["Zevîle (Zawila)"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Eyyûbî kumandanı Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi» (m-022875, devletler.js, 1190-01-01)" },
  { "kimlik":"m-006782","toprak":true, 
   "t": "1228-01-01",
   "devlet": "hafsi",
