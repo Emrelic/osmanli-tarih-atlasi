@@ -47,12 +47,12 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz; yaklaşık] IGI XIII s.118 «about 1279». Krallığın kuruluş tarihi kaynakta YOK (Rajmala ilk bölümü efsanevî); f ilk kaynaklı tanıktır. Agartala 1279'da başkent DEĞİLDİ — bölge merkezi vekili (yerleşim kaydında beyanlı).",
   kaynak:"The Imperial Gazetteer of India, XIII (Oxford 1908) «Hill Tippera» s.118: «bestowed first on Raja Ratnapha, by the king of Gaur, about 1279» (archive.org TheImperialGazetteerOfIndiaVolXIII, okundu)", sinif:"D" },
 
-{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-030092 (devletler.js, t 1949-10-15, b «Tripura Hindistan'a katıldı; Part C devleti oldu») notları: ic_not_odak: GUNEY-ASYA-1101: Agartala BÖLGE MERKEZİ VEKİL noktadır (kamera Hill Tippera'ya bakar); olayın tam yeri kaynakta yok. | ic_not_b: #580: b'den tasinan kaynak/calisma notu: (gün tek ikincil kaynaktan)", "odak_yer": ["Agartala"], kimlik:"m-018586","toprak":true,  t:"1949-10-15", devlet:"hindistan-cumhuriyeti", taraflar:["tripura-manikya","hindistan-cumhuriyeti"],
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-030092 (devletler.js, t 1949-10-15, b «Tripura Hindistan'a katıldı; Part C devleti oldu») notları: ic_not_odak: GUNEY-ASYA-1101: Agartala BÖLGE MERKEZİ VEKİL noktadır (kamera Hill Tippera'ya bakar); olayın tam yeri kaynakta yok. | ic_not_b: #580: b'den tasinan kaynak/calisma notu: (gün tek ikincil kaynaktan) · Y1912-0101: «Part C devleti» ibaresi çıkarıldı: Part C sınıfı 26 Ocak 1950 Anayasasıyla geldi (m-030107).", "odak_yer": ["Agartala"], kimlik:"m-018586","toprak":true,  t:"1949-10-15", devlet:"hindistan-cumhuriyeti", taraflar:["tripura-manikya","hindistan-cumhuriyeti"],
   b:"Tripura (Hill Tippera) Hindistan'a katıldı: Manikya krallığı sona erdi, Agartala Hindistan'a geçti.",
   tur:"son", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","tripura-manikya","hindistan-cumhuriyeti"],
   yer_id:"Agartala", yer:"Agartala", gun:"15 Ekim 1949",
-  d:"İngiliz tescilli prenslik olan Tripura (Hill Tippera) 15 Ekim 1949'da Hindistan'a katıldı ve Part C devleti oldu.",
+  d:"İngiliz tescilli prenslik olan Tripura (Hill Tippera) 15 Ekim 1949'da Hindistan'a katıldı.",
   ic_not_gun:"Gün tek ikincil kaynaktan (Britannica «Tripura» arama özeti, madde açılamadı); akademik teyit yok — tripura-manikya künyesi t=1949-10-15 ile aynı.",
   kaynak:"tripura-manikya künyesi (devletler.js) t=1949-10-15 · IGI XIII «Hill Tippera» s.118 (1808'den beri İngiliz tescili)", sinif:"D" },
 

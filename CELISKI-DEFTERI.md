@@ -3485,3 +3485,18 @@ Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık
 
 ## Ç-POSTIT2-0101-3 — Ural ve Sibirya 1919-1920 günleri (1 Ocak 2027)
 Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün veren okunmuş kaynak yok, tek kaynaklı. Perm: 3 Temmuz 1919 (Stewart) · 1 Temmuz (Başkurt Ansiklopedisi, KASA okuması 30.12.2026). Çita: partizanlar 20-21 Ekim 1920 gecesi girdi (Stewart) · haritada 10 Kasım 1920. KARAR: Perm 3 Temmuz; Çita değişmedi, ikinci kaynak bulunamadı. DURUM: AÇIK.
+
+## Ç-Y1912-0101-1 — León’un ayaklananlara geçişi: 19 / 20 Temmuz 1936 (1 Ocak 2027, DUZELT-Y1912-0101)
+Sevilla Üniversitesi kronolojisi 19 · León Üniversitesi yayını 20 Temmuz. KARAR: 20 Temmuz (yerel çalışma). DURUM: AÇIK.
+
+## Ç-Y1912-0101-2 — Málaga’nın düşüşü: 7 / 8 Şubat 1937 (1 Ocak 2027, DUZELT-Y1912-0101)
+Aynı kitap iki günü de verir (giriş 7, işgal 8). KARAR: 8 Şubat. DURUM: AÇIK.
+
+## Ç-Y1912-0101-3 — Menorka’nın teslimi: 8 / 9 / 11 Şubat 1939 (1 Ocak 2027, DUZELT-Y1912-0101)
+Santacreu · Balear Adaları Üniversitesi yayını. KARAR: 9 Şubat. DURUM: AÇIK.
+
+## Ç-Y1912-0101-4 — Son Alman birliklerinin Yunanistan’dan çıkışı: 1 / 2 Kasım 1944 (1 Ocak 2027, DUZELT-Y1912-0101)
+Woodhouse (Balkan Studies) 1 Kasım · DA Pam 20-243 «On 2 November the last organized German units to evacuate Greece crossed the border». KARAR: 1 Kasım; fark bir gün, madde notunda beyanlı. DURUM: AÇIK.
+
+## Ç-Y1912-0101-5 — Zanella’nın başkanlığı: 5 / 8 Ekim 1921 (1 Ocak 2027, DUZELT-Y1912-0101)
+Eski kayıt 5 Ekim (Vikipedi) · Treccani DBI: 5 Ekim Kurucu Meclisin açılışı, 8 Ekim başkanlık. KARAR: 8 Ekim. DURUM: KAPALI.
