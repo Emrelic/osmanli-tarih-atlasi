@@ -2144,7 +2144,7 @@ function atlamaBasla(once, simdi) {
   ATLAMA_RENK.concat(ATLAMA_CIZGI).forEach(function (ad) { a.gizli[ad] = 1; });
   // Eski günün süren yaslaması, renkler yazıldıktan sonra bitip yeni günün gövdelerine yazmasın.
   if (typeof _dYaslaIsi !== "undefined") {
-    if (_dYaslaIsi) { _dYaslaIsi = null; _dYaslaGosterge(false); }
+    if (_dYaslaIsi) _dYaslaBirak();
     _dYaslaImza = null;
   }
   harita.getContainer().classList.add("atlamada");

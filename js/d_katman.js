@@ -1521,8 +1521,7 @@ function _dVassalKaynaginiYaz(geo) {
 // EŞZAMANLI giriş — denetim/ölçüm betikleri bunu çağırıp sonucu HEMEN okur
 // (SINIR-D-*-0077-olc.js). Davranışı 24 Eylül öncesiyle aynıdır.
 function _dYaslaGuncelle(gun) {
-  _dYaslaIsi = null;                       // sürmekte olan dilimli iş varsa bırakılır
-  _dYaslaGosterge(false);
+  _dYaslaBirak();                          // sürmekte olan dilimli iş varsa bırakılır
   var is = _dYaslaHazirla(gun);
   if (is) _dSur(is);
 }
@@ -1596,16 +1595,17 @@ function _dYaziBak() {
 function _dYaziCiz(kip) {                      // null | "simge" | "yazi"
   try {
     var el = document.getElementById("d-yasla-gosterge");
-    if (!kip) { if (el) { el.style.display = "none"; el.classList.remove("acik"); } return; }
+    if (!kip) { if (el) { el.style.display = "none"; el.classList.remove("acik"); el.setAttribute("aria-expanded", "false"); } return; }
     if (!el) {
-      var acik = "Renkler belgeli (D) sınır hatlarına yaslanıyor", kisa = "Sınırlar oturuyor";
+      // İki metin de çeviri sözlüğünün anahtarıdır: her biri tek düğümde, harfi harfine durur.
       el = document.createElement("button");
       el.type = "button";
       el.id = "d-yasla-gosterge";
-      el.title = acik + ". Bu sürede sınır renkleri hatta henüz oturmamış (ham) görünür; hesap bitince kendiliğinden düzelir.";
-      el.setAttribute("aria-label", el.title);
-      el.innerHTML = '<span aria-hidden="true">◐</span><span class="uzun"> ' + acik + '…</span><span class="kisa"> ' + kisa + '…</span>';
-      el.addEventListener("click", function () { el.classList.toggle("acik"); });
+      el.title = "Bu sürede sınır renkleri hatta henüz oturmamış (ham) görünür; hesap bitince kendiliğinden düzelir.";
+      el.innerHTML = '<span class="im" aria-hidden="true">◐</span><span class="uzun"></span>';
+      el.lastChild.textContent = "◐ Renkler belgeli (D) sınır hatlarına yaslanıyor…";
+      el.setAttribute("aria-expanded", "false");
+      el.addEventListener("click", function () { el.setAttribute("aria-expanded", String(el.classList.toggle("acik"))); });
       harita.getContainer().appendChild(el);
     }
     el.className = "d-yasla-gosterge" + (kip === "simge" ? " simge" : "") + (el.classList.contains("acik") ? " acik" : "");
@@ -1627,18 +1627,18 @@ function _dTutulaniYaz(t) {
 }
 // `ciz` app.js'in kaynakları yazan çağrısıdır; `tut`: aynı günün yenilenmesi, ham hâl ekrana basılmasın.
 function _dCizSarmala(ciz, tut) {
-  var o = _dOturan, r, sok = [], tutulan = {}, n = 0;
+  var o = _dOturan, r, sok = [], tutulan = {}, n = 0, eski = (_dYaslaIsi && _dYaslaIsi.plan.tutulan) || {};
   tut = tut && o && o.gun === suanki;
   if (o) [["devlet", _dDevletDegisti], ["osmanli", _dOsmDegisti], ["vassal", _dVasDegisti], ["dolgu", _dDolguDegisti]].forEach(function (q) {
-    var k = q[1] && harita.getSource(q[0]);
+    var k = (q[1] || eski[q[0]]) && harita.getSource(q[0]);
     if (!k) return;
     var oz = Object.prototype.hasOwnProperty.call(k, "setData"), asil = k.setData;
-    k.setData = function (v) { n++; if (tut) { tutulan[q[0]] = v; return k; } return asil.apply(k, arguments); };
+    k.setData = function (v) { n++; if (tut) { tutulan[q[0]] = v; return k; } delete eski[q[0]]; return asil.apply(k, arguments); };
     sok.push(function () { if (oz) k.setData = asil; else delete k.setData; });
   });
   try { r = ciz(); } finally { sok.forEach(function (f) { f(); }); }
   if (o && !n) o.gun = suanki;                 // kaynaklara dokunulmadı: oturmuş gövdeler duruyor
-  else if (!tut) _dOturan = null;
+  else if (!tut) { _dOturan = null; _dTutulaniYaz(eski); if (_dYaslaIsi) _dYaslaIsi.plan.tutulan = null; }   // yeni günün yazmadığı kaynak da hama döner
   return { r: r, tutulan: tut && n ? tutulan : null };
 }
 function _dYaslaYenidenPlanla(tutulan) {
@@ -1653,7 +1653,7 @@ function _dYaslaYenidenPlanla(tutulan) {
 }
 function _dYaslaPlanla(gun) {
   if (typeof _atlama !== "undefined" && _atlama && _atlama.adim < 3) return;   // HIZ-3012: gövdeler henüz eski günün; kapı sonra planlar
-  var plan = { gun: gun, tutulan: _dYaslaIsi && _dYaslaIsi.plan.yineleme ? _dYaslaIsi.plan.tutulan : null }, eskiBasla = _dYaslaIsi && _dYaslaIsi.plan.yineleme ? _dYaslaOlcu.basla : 0;
+  var plan = { gun: gun, tutulan: _dYaslaIsi && _dYaslaIsi.plan.tutulan }, eskiBasla = _dYaslaIsi && _dYaslaIsi.plan.yineleme ? _dYaslaOlcu.basla : 0;
   plan.sifirdan = !eskiBasla;
   plan.oturan = _dOturan && _dOturan.gun === gun ? _dOturan.ad : {};
   _dYaziGun(gun);
@@ -1699,7 +1699,9 @@ function _dYaslaGostergeTazele() {
 // DAMGA: süren iş her an ekrandaki günün işidir. İmza değişince eski iş burada bırakılır (önbellekten
 // dönen günde de: yoksa eski günün işi arkada sürer, kaydırmada onun günüyle yeniden planlanırdı);
 // imza aynıysa yalnız günü tazelenir. Yazmadan önce `_dYaslaYazilir` günü bir kez daha sınar.
-function _dYaslaBirak() {
+function _dYaslaBirak(devir) {                  // devir: tutulan ham hâli devralan yeni plan; yoksa yazılır
+  var t = !devir && _dYaslaIsi && _dYaslaIsi.plan.tutulan;
+  if (t) { _dTutulaniYaz(t); _dOturan = null; }
   _dYaslaIsi = null; _dIsciSira = [];
   _dYaslaGosterge(false);
 }
@@ -1774,10 +1776,8 @@ function _dYaslaSur(is) {
     if (hata || r.done) {
       is.hazir.pop();
       if (kol.bitti) { kol.bitti(hata ? { h: hata } : { v: r.value }); continue; }
-      if (hata) {
-        console.warn("D YASLAMA: dilimli hesap düştü:", hata);
-        if (is.plan.tutulan && _dYaslaIsi === is) { _dTutulaniYaz(is.plan.tutulan); _dOturan = null; }
-      }
+      if (hata) console.warn("D YASLAMA: dilimli hesap düştü:", hata);
+      if (is.plan.tutulan && _dYaslaIsi === is) { _dTutulaniYaz(is.plan.tutulan); _dOturan = null; is.plan.tutulan = null; }   // yazamadan bitti
       bitti = true;
     } else if (r.value) {
       is.hazir.pop();
@@ -2007,7 +2007,7 @@ function _dYaslaHazirla(gun, plan) {             // plan: haritanın dilimli iş
     if (_dYaslaIsi) _dYaslaIsi.plan.gun = gun;
     return null;
   }
-  if (_dYaslaIsi) _dYaslaBirak();
+  if (_dYaslaIsi) _dYaslaBirak(plan);
   _dYaslaImza = imza;
   var sonucAnahtari = isler.map(function (x) { return x.anahtar; }).join("+") + "|dl:" + _dDolguImza() + "|ig:" + _dIsgalImza(gun);
   var hazir = _dGovdeOnbellek[sonucAnahtari];
@@ -2076,7 +2076,10 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari, plan) {
   [bellek.pay, bellek.govde].forEach(function (o) { Object.keys(o).forEach(function (k) { o[k].length = 1; }); });
   // Hesap sürerken başka bir imza devraldıysa (gün değişti) bu sonuç ekrana
   // YAZILMAZ — önbellekte kalır, o gün yeniden gelinirse anında uygulanır.
-  if (_dYaslaYazilir(plan, imza)) _dYaslaYaz(plan ? plan.gun : gun, sonuc, atlanan.concat(sonuc.yamaAtlanan), _dAdlar(isler));
+  if (_dYaslaYazilir(plan, imza)) {
+    _dYaslaYaz(plan ? plan.gun : gun, sonuc, atlanan.concat(sonuc.yamaAtlanan), _dAdlar(isler));
+    if (plan) plan.tutulan = null;
+  }
   function* bosTur() { }
   function* onTur(onIsler, onKume) {
     try {
@@ -2553,7 +2556,7 @@ function _dDolguKaynaginiYaz(kesik) {
 var _dGovdeOnbellek = {}, _dGovdeSira = [];
 function _dGovdeOnbellekKoy(a, v) {
   _dGovdeOnbellek[a] = v; _dGovdeSira.push(a);
-  if (_dGovdeSira.length > 24) delete _dGovdeOnbellek[_dGovdeSira.shift()];
+  if (_dGovdeSira.length > (_dTelefon ? 6 : 24)) delete _dGovdeOnbellek[_dGovdeSira.shift()];
 }
 // 4) kaynaklara yaz — değişmeyenler app.js'in kendi nesneleriyle
 function _dYaslaUygula(gun, sonuc, atlanan) {
