@@ -115,14 +115,14 @@ window.OLAYLAR_ARKEOLOJI_D2_AFRIKA_AMERIKA = [
   },
   "ic_not_d": "ARALIK→ORTA NOKTA: MÖ 2910–2760 (kaynağın verdiği uçlar); orta nokta MÖ 2835 = astronomik -2834. Harita bu tek günü gösterir, aralık kullanıcıya «~» ile açılır. Güven düzeyi: 95. Kaynaktan okunan: «2910–2760 B.C.E., midpoint 2835 B.C.E.». Kaynak ic tutarsizligi: Sonuc bolumu Faz 2 sonunu 6300, ana metin 6200 veriyor (her ikisi kaynakta). Faz 3 'Orta Holosen' 5200-2500 MO donem toplami, en genc gomu 2910-2760 MO; geç Tenerean cömlek/ocak 390-190 cal MO (Faz 4 malzemesi). Hiatus 6200-5200 MO 'olasi bir bin yil'. En eski gomu 7730-7580 (orta 7655); en genc Kiffian gomu 6380-6210. OSL tarihleri BP-2000 ile yaklasik MO'ya cevrilmis - kalibre degildir."
  },
- { kimlik:"m-000123","toprak":false,  onem:3, dunya:2, bolge_onem:2, puan_s:"v2", tur:"kurulus","kapsam": "dis", "bolge": 1,  "odak_yer":["Lothagam North"], 
+ { kimlik:"m-000123", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Hildebrand vd. 2018, A monumental cemetery built by eastern Africa's first herders near Lake Turkana, Kenya, PNAS 115(36):8942-8947: platform kullanimi en genis 5,033-4,154 cal BP, en dar 4,871-4,154 cal BP (OxCal 4.3.2, IntCal13); cal BP-1950 = MO bu oturumda: kur belirsizligi 5033-4871 cal BP = 3083-2921 MO","toprak":false,  onem:3, dunya:2, bolge_onem:2, puan_s:"v2", tur:"kurulus","kapsam": "dis", "bolge": 1,  "odak_yer":["Lothagam North"], 
   "t": "-3001-01-01",
   "k": "kurulus",
   "b": "Lothagam North Pillar Site (Turkana Gölü, Kenya): anıtsal mezarlık platformu kullanımı başlar",
   "gun": "MÖ 3083–2921 arası (orta nokta MÖ 3002)",
   "yer": "Lothagam North Pillar Site",
   "ic_not_ham_d":"Dogu Afrika'nin en eski ve en buyuk anitsal mezarligi: >=580 kisilik mezar boslugu (119.5 m2), tas cevrili platform; Turkana havzasinin ilk cobanlari.", "d": "Doğu Afrika'nın en eski ve en büyük anıtsal mezarlığı: >=580 kişilik mezar boşluğu (119.5 m2), taş çevrili platform; Turkana havzasının ilk çobanları.",
-  "kaynak": "Hildebrand vd. 2018, A monumental cemetery built by eastern Africa's first herders near Lake Turkana, Kenya, PNAS 115(36):8942-8947: platform kullanimi en genis 5,033-4,154 cal BP, en dar 4,871-4,154 cal BP (OxCal 4.3.2, IntCal13); cal BP-1950 = MO bu oturumda: kur belirsizligi 5033-4871 cal BP = 3083-2921 MO · https://pmc.ncbi.nlm.nih.gov/articles/PMC6130363/",
+  "kaynak": "Hildebrand vd. 2018, A monumental cemetery built by eastern Africa's first herders near Lake Turkana, Kenya, PNAS 115(36):8942-8947: platform kullanimi en genis 5,033-4,154 cal BP, en dar 4,871-4,154 cal BP (OxCal 4.3.2, IntCal13); kur belirsizligi 5033-4871 cal BP = 3083-2921 MO · https://pmc.ncbi.nlm.nih.gov/articles/PMC6130363/",
   "kesinlik": "yuzyil",
   "etiket": [
    "arkeoloji"

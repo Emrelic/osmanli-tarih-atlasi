@@ -143,11 +143,11 @@ window.KRONOLOJI_COK_SIRBISTAN = [
   d:"1766'dan beri doğrudan İstanbul Rum Ortodoks Patrikhanesi'ne bağlı olan Sırp kiliseleri, özerk prensliğin içinde kendi başpiskoposluklarına kavuştu. Siyasal özerkliği dinî özerklik izledi; tam bağımsız Sırp kilisesi bağımsızlıktan sonra gelecektir.",
   kaynak:"TDV `sirbistan`: 'Sırplar'ın Fener Rum Ortodoks Patrikhânesi'ne bağlılığı 1832 yılına kadar devam edecek, bu tarihte özerk bir Sırp kilisesi ortaya çıkacaktır.'" },
 
-{ kimlik:"m-015162","toprak":true,  t:"1833-01-01", b:"Altı nahiye özerk Sırbistan'a katıldı", tur:"toprak-kazanc",
+{ kimlik:"m-015162", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] M. B. Petrovich, A History of Modern Serbia (1976). TDV `sirbistan` bu ilhaka ayrıca değinmiyor. Dikkat: Gün doğrulanmadı — YYYY-01-01.","toprak":true,  t:"1833-01-01", b:"Altı nahiye özerk Sırbistan'a katıldı", tur:"toprak-kazanc",
   onem:4, dunya:1, kapsam:"dis", etiket:["toprak-kazanc","ozerklik","konu-idari"],
   yer:"Negotin, Kladovo", yer_id:"", odak_yer:"Kragujevac", ic_not_yer:"Negotin ve Kladovo yöresi (Krajina, Ključ): Z. Apanović, «Migration and Population Origin of Negotin Municipality…», Zbornik radova Geografskog fakulteta Beograd 67/2 (2019), DOI 10.5937/zrgfub1902069A (okundu), s. 75 · duzelt-severin-0101", devlet:"sirbistan-prensligi", ic_not_ham_gun:"1833 (hatt-ı şerifin günü bu turda doğrulanmadı)", gun:"1833",
   d:"1830 fermanının öngördüğü sınır düzenlemesiyle, Birinci İsyan sırasında Sırpların elinde bulunan ama 1813'te geri alınan altı nahiye özerk prensliğe bağlandı. Prensliğin toprağı böylece aşağı yukarı iki katına çıktı ve güneyde Timok ile Drina arasına yayıldı.",
-  kaynak:"M. B. Petrovich, A History of Modern Serbia (1976). TDV `sirbistan` bu ilhaka ayrıca değinmiyor. Dikkat: Gün doğrulanmadı — YYYY-01-01." },
+  kaynak:"M. B. Petrovich, A History of Modern Serbia (1976). TDV `sirbistan` bu ilhaka ayrıca değinmiyor. Dikkat: Gün doğrulanmadı." },
 
 { kimlik:"m-015212","toprak":false,  t:"1835-02-15", b:"Sretenje Anayasası ilan edildi ve birkaç hafta içinde askıya alındı", tur:"anayasa",
   onem:3, dunya:1, kapsam:"ic", etiket:["anayasa","reform","konu-siyasi","konu-hukuk"],

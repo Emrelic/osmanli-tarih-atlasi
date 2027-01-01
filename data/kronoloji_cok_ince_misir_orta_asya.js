@@ -32,10 +32,10 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     taraflar:["funj"], etiket:["konu-siyasi"] },
 
   // ── DÂRFÛR (Keira) ──
-  { kimlik:"m-016263","toprak":true,  sonra:["m-016275"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü»", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1883-12-01", kesinlik:"ay", yer_id:"El-Fâşir", k:"siyasi",tur:"siyasi", b:"Dârfûr, Mısır valisince Mehdî kuvvetlerine teslim edildi",
+  { kimlik:"m-016263", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  sonra:["m-016275"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü»", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1883-12-01", kesinlik:"ay", yer_id:"El-Fâşir", k:"siyasi",tur:"siyasi", b:"Dârfûr, Mısır valisince Mehdî kuvvetlerine teslim edildi",
     gun:"Aralık 1883 (gün bilinmiyor)", yer:"Fâşir", kisiler:"Muhammed Ahmed el-Mehdî",
     d:"Hicks ordusunun Şeyhân'da yok edilmesinin (5 Kasım 1883) ardından Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü; Dârfûr Aralık 1883'te Avrupalı valisince Mehdî kuvvetlerine teslim edildi. Keira soyundan Dûd Bence taht iddiasıyla Mehdî'nin yanına gitti.",
-    kaynak:"F. R. Wingate, Mahdiism and the Egyptian Sudan (London 1891), s. 99: Dara Aralık 1883'te Zogal'a teslim oldu (OKUNDU); ay düzeyi · gezi-arap4 30.12.2026 · önceki: TDV: muhammed-ahmed-el-mehdi — 'Dârfûr ve Bahrülgazâl de Aralık 1883 ve Nisan 1884'te Avrupalı valilerce Mehdî kuvvetlerine teslim edildi.' · TDV: darfur",
+    kaynak:"F. R. Wingate, Mahdiism and the Egyptian Sudan (London 1891), s. 99: Dara Aralık 1883'te Zogal'a teslim oldu (OKUNDU); ay düzeyi · önceki: TDV: muhammed-ahmed-el-mehdi — 'Dârfûr ve Bahrülgazâl de Aralık 1883 ve Nisan 1884'te Avrupalı valilerce Mehdî kuvvetlerine teslim edildi.' · TDV: darfur",
     ic_not_t:"Ay düzeyi (Aralık 1883).",
     taraflar:["darfur","mehdi"], etiket:["konu-siyasi"] },
 
@@ -66,10 +66,10 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     d:"Hindistan'dan dönen General William Hicks'in Mısırlı askerlerden oluşan ordusu Kordofan'a ilerlerken Şeyhân'da yenildi; Hicks başta olmak üzere 250 civarında İngiliz ve Mısırlı subay öldürüldü. Bu zaferle Dârfûr ve Bahrülgazâl'de Mısır idaresi çöktü, Mehdî Sudan'ın batısının hâkimi oldu.",
     kaynak:"TDV: mehdiler--sudan — '…ancak Şeyhân'da yenildi (5 Kasım 1883).' · TDV: muhammed-ahmed-el-mehdi — '…250 civarında İngiliz ve Mısırlı subay öldürüldü (5 Kasım 1883).'",
     taraflar:["mehdi"], etiket:["konu-siyasi"] },
-  { kimlik:"m-016286","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1884-05-20", kesinlik:"gun", yer_id:"Berber", k:"askeri",tur:"askeri", b:"Berber ensar eline geçti; Hartum'un Mısır yolu kesildi",
+  { kimlik:"m-016286", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Gleichen (ed.), The Anglo-Egyptian Sudan I (HMSO, 1905), s. 248-249: Berber'in düşüşü 20 Mayıs 1884 (OKUNDU); ÇELİŞKİ: aynı kitap başka yerde ve Wingate 1891 tanık anlatısı 26 Mayıs der ¦ gezi-arap4 30.12.2026","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1884-05-20", kesinlik:"gun", yer_id:"Berber", k:"askeri",tur:"askeri", b:"Berber ensar eline geçti; Hartum'un Mısır yolu kesildi",
     gun: "20 Mayıs 1884", yer:"Berber", kisiler:"Osman Dikne · Gordon Paşa",
     d:"Osman Dikne'nin kuvvetleri Nil'i Kızıldeniz'e bağlayan yolu tuttu; Nil kıyısındaki Berber'in Mayıs 1884'te Mehdî'ye bağlı kuvvetlerce alınmasıyla Hartum'un Nil boyunca kuzeye, Mısır'a giden ana yolu da kesildi.",
-    kaynak:"Gleichen (ed.), The Anglo-Egyptian Sudan I (HMSO, 1905), s. 248-249: Berber'in düşüşü 20 Mayıs 1884 (OKUNDU); ÇELİŞKİ: aynı kitap başka yerde ve Wingate 1891 tanık anlatısı 26 Mayıs der · gezi-arap4 30.12.2026 · önceki: TDV: muhammed-ahmed-el-mehdi — '…Berber'in Mayıs 1884'te ensar tarafından ele geçirilmesiyle Nil'in Mısır yönü de kesilmişti.' · TDV: mehdiler--sudan",
+    kaynak:"Gleichen (ed.), The Anglo-Egyptian Sudan I (HMSO, 1905), s. 248-249: Berber'in düşüşü 20 Mayıs 1884 (OKUNDU); Kaynaklar ayrışıyor: aynı kitap başka yerde ve Wingate 1891 tanık anlatısı 26 Mayıs der · önceki: TDV: muhammed-ahmed-el-mehdi — '…Berber'in Mayıs 1884'te ensar tarafından ele geçirilmesiyle Nil'in Mısır yönü de kesilmişti.' · TDV: mehdiler--sudan",
     ic_not_t:"Gün Gleichen 1905'ten; önceki: yıl başı.",
     taraflar:["mehdi"], etiket:["konu-siyasi"] },
   { kimlik:"m-016403","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1889-08-03", yer_id:"İbrim", k:"askeri",tur:"askeri", b:"Tuşkî: Teâyişî'nin Mısır'a yolladığı ordu Vâdîhalfâ kuzeyinde yok edildi",

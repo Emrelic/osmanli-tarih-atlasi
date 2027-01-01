@@ -4,7 +4,7 @@
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_BOS_1119. index.html'e <script> satırı gerekir.
 // =====================================================================
 window.OLAYLAR_LAB19_BOS_1119 = [
-{ kimlik:"m-009631", "kunye_disi":true,"toprak":true,  t:"1446-01-01",
+{ kimlik:"m-009631", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", "kunye_disi":true,"toprak":true,  t:"1446-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",
@@ -21,9 +21,9 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   kisiler:"Mâni' b. Rebîa",
   d:"Kaynaklara göre Dir'iye'nin ilk kuruluşu 850 (1446-47) yılındadır: Hacer el-Yemâme b. Dir', civardaki Asîbe ve Müleyyebid'i akrabası Mâni' b. Rebîa'ya verdi.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Kaynak hicrî 850'yi «1446-47» ile verir; hicrî 850 iki mîlâdî yıla yayılır, gün yok: yıl temsili 1446-01-01, gün teyitsiz. Tek TDV maddesi; ikinci bağımsız akademik kaynak aranmadı (çift teyit yok).",
-  kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Kaynaklara göre Dir‘iye ilk defa 850 (1446-47) yılında, civardaki Asîbe ve Müleyyebid’in Hacer el-Yemâme b. Dir‘ tarafından akrabası Mâni‘ b. Rebîa’ya veril…» · dil: Türkçe · hassasiyet: YIL" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Kaynaklara göre Dir‘iye ilk defa 850 (1446-47) yılında, civardaki Asîbe ve Müleyyebid’in Hacer el-Yemâme b. Dir‘ tarafından akrabası Mâni‘ b. Rebîa’ya veril…» · dil: Türkçe · kaynak yalnız yıl verir" },
 
-{ "taraflar": ["suud-birinci"], "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: suud-birinci (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-013389","toprak":true,  t:"1726-01-01",
+{ "taraflar": ["suud-birinci"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", "ic_not_gece": "gece kararı (18.12.2026, devletsiz): taraf eklendi: suud-birinci (madde metnindeki taraf, künye penceresi içinde).", kimlik:"m-013389","toprak":true,  t:"1726-01-01",
   kesinlik:"yil",
   k:"siyaset",
   tur:"siyaset",
@@ -40,10 +40,10 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   kisiler:"Muhammed b. Suûd",
   d:"Muhammed b. Suûd, Mâni' b. Rebîa'nın soyundan gelen ve bugünkü Suûdî hânedanına adını veren emir olarak 1726'da Dir'iye ve çevresinde bağımsız hükmetmeye başladı.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): TDV iç çelişkisi BEYANLI: «Dir‘iye» maddesi 1726; «Riyad» maddesi «Dir‘iye Emirliği 1136 (1724) (veya 1139/1727) yılında Suûdîler’in eline geçti» der. Dir'iye maddesi yerin kendi maddesi olduğundan 1726 esas alındı; 1724-1727 aralığı açıktır. Gün yok.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1726’da … Muhammed b. Suûd, Dir‘iye ve çevresinde bağımsız bir emîr olarak hükmetmeye başladı.» ‖ TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Dir‘iye Emirliği 1136 (1724) (veya 1139/1727) yılında Suûdîler’in eline geçti.» · dil: Türkçe · hassasiyet: YIL" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Dir‘iye» (https://islamansiklopedisi.org.tr/diriye; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1726’da … Muhammed b. Suûd, Dir‘iye ve çevresinde bağımsız bir emîr olarak hükmetmeye başladı.» ‖ TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Dir‘iye Emirliği 1136 (1724) (veya 1139/1727) yılında Suûdîler’in eline geçti.» · dil: Türkçe · kaynak yalnız yıl verir" },
 
 
-{ taraflar: ["suud-birinci"], kimlik:"m-013774","toprak":false,  t:"1765-09-16",
+{ taraflar: ["suud-birinci"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN", kimlik:"m-013774","toprak":false,  t:"1765-09-16",
   kesinlik:"gun",
   k:"hukumdar",
   tur:"hukumdar",
@@ -60,9 +60,9 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   kisiler:"Muhammed b. Suûd",
   d:"Suûdî hânedanının kurucusu Muhammed b. Suûd 30 Rebîülevvel 1179'da (16 Eylül 1765) Dir'iye'de öldü ve orada defnedildi.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Mîlâdî karşılık maddenin kendi çevrimidir; ayrı takvim hesabı yapılmadı. Tek TDV maddesi, ikinci bağımsız kaynak aranmadı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Muhammed b. Suûd» (https://islamansiklopedisi.org.tr/muhammed-b-suud; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Muhammed b. Suûd 30 Rebîülevvel 1179’da (16 Eylül 1765) Dir‘iye’de öldü ve orada defnedildi.» · dil: Türkçe · hassasiyet: GÜN" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Muhammed b. Suûd» (https://islamansiklopedisi.org.tr/muhammed-b-suud; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Muhammed b. Suûd 30 Rebîülevvel 1179’da (16 Eylül 1765) Dir‘iye’de öldü ve orada defnedildi.» · dil: Türkçe" },
 
-{ kimlik:"m-012914","toprak":false,  t:"1688-01-01",
+{ kimlik:"m-012914", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL","toprak":false,  t:"1688-01-01",
   kesinlik:"yil",
   k:"siyaset",
   tur:"siyaset",
@@ -78,9 +78,9 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   yer:"Riyad",
   d:"Riyad, 1099'dan (1688) itibaren Benî Hanîfe'den Ebû Zer'a ailesinin yönetimindeydi; komşusu Dir'iye emirliği ise Suûdîler'e geçti.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): «1099’dan (1688) itibaren» ifadesi yönetim dönemini başlatır; hicrî 1099 iki mîlâdî yıla yayılır, gün yok: 1688-01-01 yıl temsilidir. Tek TDV maddesi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Riyad ise 1099’dan (1688) itibaren Benî Hanîfe’den Ebû Zer‘a ailesinin yönetimindeydi.» · dil: Türkçe · hassasiyet: YIL" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Riyad ise 1099’dan (1688) itibaren Benî Hanîfe’den Ebû Zer‘a ailesinin yönetimindeydi.» · dil: Türkçe · kaynak yalnız yıl verir" },
 
-{ taraflar: ["suud-birinci"], kimlik:"m-013602","toprak":false,  t:"1746-01-01",
+{ taraflar: ["suud-birinci"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL (aralık başı)", kimlik:"m-013602","toprak":false,  t:"1746-01-01",
   kesinlik:"yil",
   k:"savas",
   tur:"savas",
@@ -97,9 +97,9 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   kisiler:"Dehhâm b. Devvâs",
   d:"Riyad emiri Dehhâm b. Devvâs ile Suûd ailesine bağlı kuvvetler 1746-1773 arasında otuz beş kez karşı karşıya geldi; mücadelenin sonunda Riyad Suûdîler'in eline geçti.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): TDV mücadeleyi «1746-1773 yılları arasında» verir; madde aralığın başı olan 1746'ya konuldu, Riyad'ın Suûdîler'e geçişinin kesin yılı kaynakta yok (en geç 1773). Gün yok.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «O sırada Riyad emîri olan Dehhâm b. Devvâs ile Suûd ailesine bağlı kuvvetlerin 1746-1773 yılları arasında otuz beş defa karşı karşıya geldikleri mücadelenin sonunda Riyad Suûdîler’in eline geçti.» · dil: Türkçe · hassasiyet: YIL (aralık başı)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «O sırada Riyad emîri olan Dehhâm b. Devvâs ile Suûd ailesine bağlı kuvvetlerin 1746-1773 yılları arasında otuz beş defa karşı karşıya geldikleri mücadelenin sonunda Riyad Suûdîler’in eline geçti.» · dil: Türkçe · kaynak yalnız yıl verir" },
 
-{ kimlik:"m-009943","toprak":false,  t:"1470-01-01",
+{ kimlik:"m-009943", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL (tahmin)","toprak":false,  t:"1470-01-01",
   kesinlik:"yil",
   k:"kurulus",
   tur:"kurulus",
@@ -115,9 +115,9 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   yer:"Bingazi",
   d:"Bizans'ın son döneminde terk edilen Bingazi'nin yeniden bir yerleşim merkezi olarak ortaya çıkışının 1470 yıllarına rastladığı tahmin edilmektedir.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): BEYANLI YAKLAŞIKLIK: kaynak kesin yıl vermez, «tahmin edilmektedir» der; 1470 bir tahmin merkezidir. Tek TDV maddesi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Şehrin tekrar bir yerleşim merkezi olarak ortaya çıkmasının 1470 yıllarına rastladığı tahmin edilmektedir.» · dil: Türkçe · hassasiyet: YIL (tahmin)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Şehrin tekrar bir yerleşim merkezi olarak ortaya çıkmasının 1470 yıllarına rastladığı tahmin edilmektedir.» · dil: Türkçe · kaynak yalnız yıl verir" },
 
-{ taraflar: ["osmanli"], kimlik:"m-011194","toprak":true,  t:"1551-08-15",
+{ taraflar: ["osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", kimlik:"m-011194","toprak":true,  t:"1551-08-15",
   kesinlik:"yil",
   k:"fetih",
   tur:"fetih",
@@ -133,9 +133,9 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   yer:"Bingazi, Berka, Merc, Beyzâ (Kirene), Tulmeyse, Ecdâbiye, Ayn el-Ğazâle (Bomba)",
   d:"1551 Trablusgarp seferi sırasında Berka bölgesi Osmanlı hâkimiyetine girdi.",
   ic_not_d:"MAC-3012 (30.12.2026): t 1551-01-01 → 1551-08-15 [yalnız yıl teyitli; gün teyitsiz]. Madde sınıra bağlıdır (Bingazi, Derne, Merc 1551-08-15); gün komşudan: Trablus un fethi, TDV trablusgarp «12 Şâban 958/15 Ağustos 1551». ÇELİŞKİ: TDV berka, bölgenin Mısır ın Osmanlılar tarafından fethinden sonra o idareye bağlandığını yazar (CELISKI-DEFTERI) · LAB19-F2 (19 Kasım 2026): Bingazi'nin kendisi bu aşamada değil, 1578'de kesin olarak katıldı (ayrı madde). Gün TDV Bingazi maddesinde yok. Tek TDV maddesi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1551 Trablusgarp seferi sırasında Berka bölgesinin Osmanlı hâkimiyetine girmesinden sonra Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578).» · dil: Türkçe · hassasiyet: YIL" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1551 Trablusgarp seferi sırasında Berka bölgesinin Osmanlı hâkimiyetine girmesinden sonra Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578).» · dil: Türkçe · kaynak yalnız yıl verir" },
 
-{ taraflar: ["osmanli"], kimlik:"m-011641","toprak":true,  t:"1578-01-01",
+{ taraflar: ["osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL", kimlik:"m-011641","toprak":true,  t:"1578-01-01",
   kesinlik:"yil",
   k:"fetih",
   tur:"fetih",
@@ -151,6 +151,6 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   yer:"Bingazi",
   d:"Berka'nın 1551'de Osmanlı hâkimiyetine girmesinden sonra Bingazi 1578'de kesin olarak Osmanlı yönetimine katıldı; sonra Trablusgarp eyaletinin bir sancağı olarak XVII. yüzyılda dayıların, XVIII. yüzyılda Karamanlı ailesinin idaresinde kaldı.",
   ic_not_d:"LAB19-F2 (19 Kasım 2026): Gün yok; atlas yerleşim kaydındaki Bingazi Osmanlı günü (1551-08-15) bu maddeyle çelişir: UMIT yerleşim tarafı bu TDV «kesin katılım 1578» yılıyla karşılaştırmalıdır (yerleşim kaydında seçim yorumu mevcut). Tek TDV maddesi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578). Bu tarihten itibaren … XVII. yüzyılda dayıların, XVIII. yüzyılda da Karamanlı ailesinin idaresinde kaldı.» · dil: Türkçe · hassasiyet: YIL" },
-  { "kimlik":"m-991004","taraflar": ["suud-birinci"], "toprak": true, "t": "1773-01-01", "kesinlik": "yil", "k": "diger", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "bolge_onem": 2, "puan_s": "v2", "kapsam": "dis", "etiket": ["konu-siyasi", "toprak-kazanc"], "yer_id": "Riyad", "yer": "Riyad (Necid)", "b": "Riyad Suûdîler'in eline geçti", "gun": "1773 (yalnız yıl biliniyor)", "kisiler": "Dehhâm b. Devvâs", "d": "Riyad emîri Dehhâm b. Devvâs ile Dir‘iye'deki Suûdîler arasında 1746'dan beri süren mücadele sona erdi ve Riyad Suûdî devletine katıldı.", "kaynak": "TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 okuması, bkz. 1746 maddesi): «…1746-1773 yılları arasında otuz beş defa karşı karşıya geldikleri mücadelenin sonunda Riyad Suûdîler’in eline geçti.» · hassasiyet: YIL"},
+  kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578). Bu tarihten itibaren … XVII. yüzyılda dayıların, XVIII. yüzyılda da Karamanlı ailesinin idaresinde kaldı.» · dil: Türkçe · kaynak yalnız yıl verir" },
+  { "kimlik":"m-991004", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: YIL","taraflar": ["suud-birinci"], "toprak": true, "t": "1773-01-01", "kesinlik": "yil", "k": "diger", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "bolge_onem": 2, "puan_s": "v2", "kapsam": "dis", "etiket": ["konu-siyasi", "toprak-kazanc"], "yer_id": "Riyad", "yer": "Riyad (Necid)", "b": "Riyad Suûdîler'in eline geçti", "gun": "1773 (yalnız yıl biliniyor)", "kisiler": "Dehhâm b. Devvâs", "d": "Riyad emîri Dehhâm b. Devvâs ile Dir‘iye'deki Suûdîler arasında 1746'dan beri süren mücadele sona erdi ve Riyad Suûdî devletine katıldı.", "kaynak": "TDV İslâm Ansiklopedisi, «Riyad» (https://islamansiklopedisi.org.tr/riyad; 19.11.2026 okuması, bkz. 1746 maddesi): «…1746-1773 yılları arasında otuz beş defa karşı karşıya geldikleri mücadelenin sonunda Riyad Suûdîler’in eline geçti.» · kaynak yalnız yıl verir"},
 ];

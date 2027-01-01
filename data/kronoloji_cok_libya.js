@@ -51,8 +51,8 @@ window.KRONOLOJI_COK_LIBYA = [
 { kimlik:"m-943177","toprak":true,  t:"1550-01-01", b:"Fizan'da Evlâd-ı Muhammed sultanlığı (yaklaşık yıl)", tur:"kurulus", onem:2, dunya:1, kapsam:"ic",
   etiket:["siyasi","konu-siyasi"], yer_id:"Murzuk (Fizan)", devlet:"fezzan", taraflar:["fezzan"],
   d:"Fizan'da Murzuk merkezli Evlâd-ı Muhammed (Fasîler) hanedanı hâkim oldu. Kuruluş yılı kesin değildir; yaklaşık 1550 gösterilir.",
-  kaynak:"UNESCO General History of Africa V (1992), M. H. Cherif, bl. 9 (archive.org/details/unesco_general_history_africa_v, tam metin okundu): Fizan'da yerli hanedan olarak Fasîler; YIL VERMEZ. 1550 yılı fezzan künyesinden alınmıştır, akademik metinde okunmadı.",
-  ic_not:"BEYANLI YAKLAŞIKLIK: 1550 hiçbir okunmuş akademik metinde yoktur (künye konvansiyonu). Martin, JAH 10 (1969) metni kapalı, özetinde ne yıl ne hanedan adı var. TDV fizan Evlâd-ı Muhammed'i XVI. yy başına koyar (devletler.js künyesindeki alıntı; bu oturumda okunmadı); çelişki açık." },
+  kaynak:"UNESCO General History of Africa V (1992), M. H. Cherif, bl. 9 (archive.org/details/unesco_general_history_africa_v, tam metin okundu): Fizan'da yerli hanedan olarak Fasîler (yıl bu kaynakta yok)",
+  ic_not:"BEYANLI YAKLAŞIKLIK: 1550 hiçbir okunmuş akademik metinde yoktur (künye konvansiyonu). Martin, JAH 10 (1969) metni kapalı, özetinde ne yıl ne hanedan adı var. TDV fizan Evlâd-ı Muhammed'i XVI. yy başına koyar (devletler.js künyesindeki alıntı; bu oturumda okunmadı); çelişki açık. | [01.01.2027: kaynak alanından taşınan çalışma notu] UNESCO General History of Africa V (1992), M. H. Cherif, bl. 9 (archive.org/details/unesco_general_history_africa_v, tam metin okundu): Fizan'da yerli hanedan olarak Fasîler; YIL VERMEZ. 1550 yılı fezzan künyesinden alınmıştır, akademik metinde okunmadı." },
 
 { kimlik:"m-010681","toprak":true,  t:"1519-01-01", b:"Tâcûrâ heyeti İstanbul'da — Hadım Murad Ağa beylerbeyi unvanıyla gönderildi", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi","konu-siyasi"], yer_id:"Trablus", taraflar:["ispanya"],
@@ -322,10 +322,10 @@ window.KRONOLOJI_COK_LIBYA = [
   gun:"23 Ekim 1911",
   ic_not_d:"trablusgarp-ocagi künyesi 1911-10-09'da bitiyor; taraf italya yazıldı." },
 
-{ kimlik:"m-016821","toprak":false,  t:"1912-03-01", ic_not_gun:"LAB-3112c: önceki etiket: Mart 1912 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1912-01-01 → 1912-03-01; dayanak: Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak · LAB-3112c (sayfa görülmedi, geri dönüş): t 1912-03-01 → 1912-01-01 (eski yıl günü); aday: Mart 1912; TDV/senusi-ahmed-serif denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\" · OSMANLI-0101-2 (01.01.2027): t 1912-01-01 → 1912-03-01, ay düzeyi. Gaibi Bingazi önündeki İki Hurma çarpışmasını 12 Mart 1912’ye koyar ama Senûsîleri anmaz; aynı olay olduğu çıkarımdır, gün yazılmadı. Koşu 1231b’ye yetişmedi; 1231b’den sonraki ilk tam koşuda görünür", kesinlik:"ay", b:"Senûsî ihvanı Bingazi'ye saldırdı — İtalyanlar zor durumda kaldı", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-016821", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] OSMANLI-0101-2 (01.01.2027): A. Gaibi, «Due Palme», Enciclopedia Italiana (1932), treccani.it (ARASTIRMA-MAC-2-0101’de okundu)","toprak":false,  t:"1912-03-01", ic_not_gun:"LAB-3112c: önceki etiket: Mart 1912 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1912-01-01 → 1912-03-01; dayanak: Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak · LAB-3112c (sayfa görülmedi, geri dönüş): t 1912-03-01 → 1912-01-01 (eski yıl günü); aday: Mart 1912; TDV/senusi-ahmed-serif denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\" · OSMANLI-0101-2 (01.01.2027): t 1912-01-01 → 1912-03-01, ay düzeyi. Gaibi Bingazi önündeki İki Hurma çarpışmasını 12 Mart 1912’ye koyar ama Senûsîleri anmaz; aynı olay olduğu çıkarımdır, gün yazılmadı. Koşu 1231b’ye yetişmedi; 1231b’den sonraki ilk tam koşuda görünür", kesinlik:"ay", b:"Senûsî ihvanı Bingazi'ye saldırdı — İtalyanlar zor durumda kaldı", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Bingazi", taraflar:["senusi","italya"],
   d:"Ahmed Şerîf'in cihad çağrısıyla toplanan ve Osmanlı subaylarınca eğitilen Senûsî ihvanı İtalyan işgalindeki Bingazi'ye saldırdı. Aynı dönemde Enver Bey kumandasındaki birlikler Derne'ye büyük bir saldırı düzenledi. İtalyanlar kıyı şeridine hapsolmuş durumdaydı.",
-  kaynak:"TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\" · OSMANLI-0101-2 (01.01.2027): A. Gaibi, «Due Palme», Enciclopedia Italiana (1932), treccani.it (ARASTIRMA-MAC-2-0101’de okundu)",
+  kaynak:"TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\" · A. Gaibi, «Due Palme», Enciclopedia Italiana (1932), treccani.it",
   gun:"Mart 1912" },
 
 { kimlik:"m-016849","toprak":true,  t:"1912-10-15", b:"Padişah fermanıyla Trablusgarp ve Bingazi'ye kâğıt üzerinde muhtariyet verildi", tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
@@ -354,10 +354,10 @@ window.KRONOLOJI_COK_LIBYA = [
   gun:"1914",
   ic_not_d:"Harita 1912-10-18'den beri Fizan'ı italya gösteriyor — CAKISMA." },
 
-{ kimlik:"m-017039","toprak":true,  t:"1915-11-01", b:"Osmanlı-Senûsî kuvvetleri Mısır'a saldırıp Sellûm'u aldı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
+{ kimlik:"m-017039", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap5 30.12.2026","toprak":true,  t:"1915-11-01", b:"Osmanlı-Senûsî kuvvetleri Mısır'a saldırıp Sellûm'u aldı", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Sellûm", taraflar:["senusi","ingiltere"],
   d:"Osmanlı ve Alman subaylarının ısrarıyla Ahmed Şerîf, Mısır'daki İngilizlere saldırı emri verdi; Nûri Bey Alman denizaltısıyla gelmişti. Başlangıçta başarılı olan Osmanlı-Senûsî kuvvetleri Kasım 1915'te sınırdaki Sellûm'u ele geçirdi. Hedef Süveyş'i tehdit ederek İngiliz ordusunu iki ateş arasında bırakmaktı.",
-  kaynak:"A. P. Wavell, The Palestine Campaigns (1928), s. 36: çatışma Kasım 1915'te başladı, Sellûm boşaltıldı (OKUNDU) · gezi-arap5 30.12.2026 · önceki: TDV `senusi-ahmed-serif`: \"Osmanlı-Senûsî kuvvetleri başlangıçta başarılı oldu, 1915 Kasımında Sellûm ele geçirildi\"",
+  kaynak:"A. P. Wavell, The Palestine Campaigns (1928), s. 36: çatışma Kasım 1915'te başladı, Sellûm boşaltıldı (OKUNDU) · önceki: TDV `senusi-ahmed-serif`: \"Osmanlı-Senûsî kuvvetleri başlangıçta başarılı oldu, 1915 Kasımında Sellûm ele geçirildi\"",
   gun:"Kasım 1915 (TDV gün vermez)",
   ic_not_d:"Haritada Sellûm Senûsî işgali olarak yazıldı; Koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür","kesinlik":"ay"},
 
@@ -379,10 +379,10 @@ window.KRONOLOJI_COK_LIBYA = [
   kaynak:"TDV `senusi-ahmed-serif`: \"Ancak İngilizler 24 Mart 1916’da Sellûm’u geri aldılar\"",
   gun:"24 Mart 1916" },
 
-{ kimlik:"m-017181", t:"1917-04-01", ic_not_gun:"LAB-3112c: önceki etiket: Nisan 1917 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1917-01-01 → 1917-04-01; dayanak: 1917 yılı Nisan ayında · LAB-3112c (sayfa görülmedi, geri dönüş): t 1917-04-01 → 1917-01-01 (eski yıl günü); aday: Nisan 1917; TDV/senusiyye denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\" · OSMANLI-0101 (01.01.2027): t 1917-01-01 → 1917-04-01 (ay düzeyi, ayın ilk günü).", kesinlik:"ay", b:"Akrama Antlaşması — Muhammed İdrîs İngiliz ve İtalyanlarla uzlaştı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-017181", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] «Cirenaica», Enciclopedia Italiana, treccani.it: «el-Àcroma, aprile 1917» (ARASTIRMA-MAC-0101’de okundu)", t:"1917-04-01", ic_not_gun:"LAB-3112c: önceki etiket: Nisan 1917 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1917-01-01 → 1917-04-01; dayanak: 1917 yılı Nisan ayında · LAB-3112c (sayfa görülmedi, geri dönüş): t 1917-04-01 → 1917-01-01 (eski yıl günü); aday: Nisan 1917; TDV/senusiyye denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\" · OSMANLI-0101 (01.01.2027): t 1917-01-01 → 1917-04-01 (ay düzeyi, ayın ilk günü).", kesinlik:"ay", b:"Akrama Antlaşması — Muhammed İdrîs İngiliz ve İtalyanlarla uzlaştı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["antlasma","konu-diplomasi"], yer_id:"Tobruk", taraflar:["senusi","italya","ingiltere"],
   d:"Tarikatın başına geçen Muhammed İdrîs, Mısır'daki İngilizler ve İtalyanlarla görüşerek Tobruk yakınındaki Akrama'da bir antlaşma imzaladı. Bingazi ve çevresinin sahibi kabul edilen İdrîs, İtalyan işgalini kısmen tanımış oldu. Antlaşma Ahmed Şerîf ile İdrîs arasındaki ayrılığı açığa çıkardı.",
-  kaynak:"TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\" · «Cirenaica», Enciclopedia Italiana, treccani.it: «el-Àcroma, aprile 1917» (ARASTIRMA-MAC-0101’de okundu)",
+  kaynak:"TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\" · «Cirenaica», Enciclopedia Italiana, treccani.it: «el-Àcroma, aprile 1917»",
   gun:"Nisan 1917" },
 
 { kimlik:"m-017332","toprak":false,  t:"1918-08-30", b:"Ahmed Şerîf es-Senûsî Libya'dan ayrılıp İstanbul'a geldi", tur:"siyaset", onem:4, dunya:2, kapsam:"dis",

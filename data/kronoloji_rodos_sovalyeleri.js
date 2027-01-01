@@ -71,20 +71,20 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
 
 
 
-{ kimlik:"m-007771","toprak":true,  odak_yer:["Akkâ"], t:"1291-05-18", b:"Akkâ'nın düşüşü — tarikatın Kutsal Topraklar'dan çıkışı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-007771", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: `dunya:3` — venedik dosyasındaki değerle hizalandı; memluk dosyası 5 diyor, AYRIŞMA BENİM DEĞİL, kayda geçirdim","toprak":true,  odak_yer:["Akkâ"], t:"1291-05-18", b:"Akkâ'nın düşüşü — tarikatın Kutsal Topraklar'dan çıkışı", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kayip","konu-askeri","konu-din"],
   d:"Memlük kuşatmasıyla Akkâ düştü ve Hospitalier tarikatı Filistin'deki son üssünü kaybederek Kıbrıs'a çekildi. Bu, tarikatın kara ordusu olmaktan çıkıp bir deniz gücüne dönüşmesinin başlangıcıdır. Rodos'un sonradan seçilmesinin sebebi de budur: bir ada, sürgün edilemeyecek bir devlet demekti.",
-  kaynak:"Jonathan Riley-Smith, The Knights Hospitaller in the Levant c.1070-1309 (Palgrave, 2012) · Dikkat: `dunya:3` — venedik dosyasındaki değerle hizalandı; memluk dosyası 5 diyor, AYRIŞMA BENİM DEĞİL, kayda geçirdim" },
+  kaynak:"Jonathan Riley-Smith, The Knights Hospitaller in the Levant c.1070-1309 (Palgrave, 2012) · venedik dosyasındaki değerle hizalandı; memluk dosyası 5 diyor, AYRIŞMA BENİM DEĞİL, kayda geçirdim" },
 
 { kimlik:"m-007950", t:"1306-06-27", b:"Foulques de Villaret'nin Rodos'a çıkarması", tur:"sefer", onem:5, dunya:2, kapsam:"dis", yer_id:"Rodos",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Büyük Üstat Foulques de Villaret, Cenevizli korsan Vignolo de' Vignoli ile anlaşarak Rodos'a çıktı. Ada Bizans'ındı ve şehir dışındaki bölgeler hızla ele geçirildi, ama Rodos şehri dört yıl direndi. Tarikatın Kıbrıs'ta Lüzinyan kralına tâbi bir konuk olmaktan kurtulup kendi devletini kurma teşebbüsüdür.",
   kaynak:"Anthony Luttrell, 'Notes on Foulques de Villaret, Master of the Hospital 1305-1319', The Hospitallers of Rhodes and their Mediterranean World (Variorum, 1992)" },
 
-{ kimlik:"m-007989","toprak":true,  t:"1310-08-15", b:"Rodos şehrinin düşüşü — Şövalye Devleti'nin kuruluşu", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Rodos",
+{ kimlik:"m-007989", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] 🟢 `dunya:3` — külliyatta bu gün YOK, değeri BEN kuruyorum","toprak":true,  t:"1310-08-15", b:"Rodos şehrinin düşüşü — Şövalye Devleti'nin kuruluşu", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Rodos",
   etiket:["toprak-kazanc","askeri","konu-askeri","konu-siyasi"],
   d:"Dört yıllık direnişten sonra Rodos şehri teslim oldu ve tarikat merkezini adaya taşıdı. Bundan sonra Hospitalier tarikatı yalnız bir dinî-askerî düzen değil, kendi parasını basan, elçi kabul eden egemen bir devlettir. Bu hâl 1798'e kadar 488 yıl sürecektir.",
-  kaynak:"Anthony Luttrell, The Hospitaller State on Rhodes and its Western Provinces 1306-1462 (Variorum, 1999) · TDV 'rodos' md.: \"Saint Jean şövalyelerinin (Hospitalier/İsbitâriyye) eline geçişine kadar\" · 🟢 `dunya:3` — külliyatta bu gün YOK, değeri BEN kuruyorum" },
+  kaynak:"Anthony Luttrell, The Hospitaller State on Rhodes and its Western Provinces 1306-1462 (Variorum, 1999) · TDV 'rodos' md.: \"Saint Jean şövalyelerinin (Hospitalier/İsbitâriyye) eline geçişine kadar\"" },
 
 { kimlik:"m-008011","toprak":false,  odak_yer:["Rodos"], t:"1312-05-03", b:"Tapınak Şövalyeleri'nin mallarının tarikata devri", tur:"ekonomi", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["ekonomi","din","konu-ekonomi","konu-din"],
@@ -97,10 +97,10 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   kaynak:"Luttrell, 'Notes on Foulques de Villaret' (Variorum, 1992)" },
 
 
-{ kimlik:"m-008377","toprak":false,  t:"1346-01-01", b:"Hélion de Villeneuve'ün ölümü, Dieudonné de Gozon'un seçilmesi", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic", yer_id:"Rodos",
+{ kimlik:"m-008377", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün bilinmiyor, YYYY-01-01 yazıldı","toprak":false,  t:"1346-01-01", b:"Hélion de Villeneuve'ün ölümü, Dieudonné de Gozon'un seçilmesi", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic", yer_id:"Rodos",
   etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
   d:"Yirmi yedi yıllık üstatlığın ardından Villeneuve öldü ve yerine Dieudonné de Gozon geçti. Gozon, tarikatın malî düzenini toparlayan ve Rodos'un tahkimatını ilerleten üstat olarak anılır. Adına bağlanan 'ejderha katili' menkıbesi sonraki yüzyılların edebî eklentisidir, çağdaş kayıtlarda yoktur.",
-  kaynak:"Luttrell, The Hospitaller State on Rhodes 1306-1462 · gün bilinmiyor, YYYY-01-01 yazıldı" },
+  kaynak:"Luttrell, The Hospitaller State on Rhodes 1306-1462" },
 
 { kimlik:"m-008422","toprak":false,  t:"1348-01-01", b:"Kara Ölüm'ün Rodos'a ulaşması", tur:"salgin", onem:4, dunya:4, kapsam:"ic", yer_id:"Rodos", kapsam_genis:false,
   etiket:["sosyal","salgin","konu-sosyal","afet","afet-salgin"],
@@ -122,10 +122,10 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Büyük Üstat Heredia'nın himayesinde Plutarkhos'un Paralel Hayatlar'ı ve Thukydides'in bölümleri Rodos'ta Yunancadan Aragon diline çevrildi. Bunlar, bu eserlerin bir Batı halk diline yapılan ilk çevirileri arasındadır ve İtalyan hümanizmine kaynaklık etti. Şövalye devletinin yalnız bir kale değil, Doğu-Batı arasında bir bilgi geçidi olduğunu gösteren en açık delildir.",
   kaynak:"Luttrell, 'Greek Histories translated and compiled for Juan Fernández de Heredia', Speculum 35 (1960) · yıl kesin, gün bilinmiyor" },
 
-{ kimlik:"m-009015","toprak":false,  odak_yer:["Niğbolu"], t:"1396-09-25", b:"Niğbolu Savaşı'na katılım ve büyük üstadın esaretten kurtuluşu", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-009015", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:3` — macaristan dosyasıyla hizalandı","toprak":false,  odak_yer:["Niğbolu"], t:"1396-09-25", b:"Niğbolu Savaşı'na katılım ve büyük üstadın esaretten kurtuluşu", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"Büyük Üstat Philibert de Naillac, Haçlı ordusuyla Niğbolu'ya katıldı; bozgundan sonra Tuna'dan gemiyle kaçarak kurtuldu. Naillac, esir düşen Haçlı soylularının fidyesinin toplanmasında aracılık etti. Yenilgi, tarikatı Balkan seferlerinden uzaklaştırıp deniz savunmasına yoğunlaştırdı.",
-  kaynak:"Setton, The Papacy and the Levant, c. I · TDV 'nigbolu-savasi' md. · `dunya:3` — macaristan dosyasıyla hizalandı" },
+  kaynak:"Setton, The Papacy and the Levant, c. I · TDV 'nigbolu-savasi' md. · macaristan dosyasıyla hizalandı" },
 
 { kimlik:"m-009122","toprak":true,  t:"1402-12-15", b:"Timur'un İzmir Kalesi'ni alması — Anadolu köprübaşının kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"İzmir",
   etiket:["askeri","toprak-kayip","konu-askeri","konu-imar","konu-ulastirma"],
@@ -152,10 +152,10 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Memlük ordusu adaya asker çıkarıp Rodos şehrini kuşattı; Büyük Üstat Jean de Lastic'in savunması karşısında kırk günün sonunda çekilmek zorunda kaldı. Bu başarı, tarikatın Avrupa'daki itibarını tazeledi ve bağışların artmasını sağladı. Rodos'un 'alınamaz' şöhreti buradan doğar.",
   kaynak:"TDV 'rodos' md. · Setton, The Papacy and the Levant, c. II · Luttrell, The Hospitaller State on Rhodes" },
 
-{ kimlik:"m-009733","toprak":true,  t:"1453-05-29", b:"İstanbul'un fethi — Rodos'un Doğu'da yalnız kalması", tur:"siyaset", onem:5, dunya:5, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-009733", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:5` — venedik ve italya dosyalarıyla BİREBİR hizalandı","toprak":true,  t:"1453-05-29", b:"İstanbul'un fethi — Rodos'un Doğu'da yalnız kalması", tur:"siyaset", onem:5, dunya:5, kapsam:"dis", yer_id:"İstanbul",
   etiket:["siyaset","kriz","konu-siyasi"],
   d:"Bizans'ın ortadan kalkmasıyla tarikat, Doğu Akdeniz'de Osmanlı ile arasında tampon devlet kalmayan bir konuma düştü. Büyük Üstat Jean de Lastic Batı'ya arka arkaya yardım çağrıları gönderdi. Rodos bundan sonra bir Haçlı köprübaşı değil, kuşatılmayı bekleyen bir ileri karakoldur.",
-  kaynak:"Setton, The Papacy and the Levant, c. II · `dunya:5` — venedik ve italya dosyalarıyla BİREBİR hizalandı" },
+  kaynak:"Setton, The Papacy and the Levant, c. II · venedik ve italya dosyalarıyla BİREBİR hizalandı" },
 
 { kimlik:"m-009749","toprak":true,  t:"1454-01-01", b:"Osmanlı'ya yıllık haraç ödenmesinin kabulü", tur:"antlasma", onem:4, dunya:1, kapsam:"dis", yer_id:"Rodos",
   etiket:["diplomasi","ekonomi","konu-diplomasi","konu-ekonomi"],
@@ -221,10 +221,10 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"İtalyan del Carretto büyük üstat oldu ve Rodos surlarını topçu çağına göre baştan düzenletti; İtalyan mühendis Basilio dalla Scuola'yı getirtti. Kalın, alçak ve eğimli yeni burçlar, gülle darbesini emmek üzere tasarlandı. Bu tahkimat 1522'de altı ay dayanacak ve Osmanlı'ya çok ağır kayıp verdirecektir.",
   kaynak:"Vatin (1994) · Nicholson, The Knights Hospitaller · gün bilinmiyor" },
 
-{ kimlik:"m-010658","toprak":false,  odak_yer:["Rodos"], t:"1517-04-13", b:"Memlük Devleti'nin sona ermesi — tarikatın tek düşmanının kalması", tur:"siyaset", onem:4, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010658", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:5` — memluk dosyasıyla BİREBİR hizalandı","toprak":false,  odak_yer:["Rodos"], t:"1517-04-13", b:"Memlük Devleti'nin sona ermesi — tarikatın tek düşmanının kalması", tur:"siyaset", onem:4, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["siyaset","kriz","konu-siyasi","konu-din"],
   d:"Memlük Sultanlığı'nın Osmanlı'ya katılmasıyla Doğu Akdeniz'de tek bir büyük güç kaldı. Şövalyeler, iki Müslüman devlet arasındaki rekabetten faydalanma imkânını tamamen yitirdiler. Rodos'un ömrünün beş yıl sonra dolmasının stratejik sebebi budur.",
-  kaynak:"TDV 'memlukler' md. · Vatin (1994) · `dunya:5` — memluk dosyasıyla BİREBİR hizalandı" },
+  kaynak:"TDV 'memlukler' md. · Vatin (1994) · memluk dosyasıyla BİREBİR hizalandı" },
 
 { kimlik:"m-010725","toprak":false,  t:"1521-01-22", b:"Philippe Villiers de L'Isle-Adam'ın son Rodos üstadı seçilmesi", tur:"hukumdar", onem:5, dunya:1, kapsam:"ic", yer_id:"Rodos",
   etiket:["siyaset","konu-siyasi","konu-hanedan"],
@@ -275,10 +275,10 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   kaynak:"Mallia-Milanes (ed.), Hospitaller Malta 1530-1798 · Setton, The Papacy and the Levant, c. IV" },
 
 
-{ kimlik:"m-011440","toprak":false,  t:"1565-05-18", b:"Büyük Malta Kuşatması'nın başlaması", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Malta",
+{ kimlik:"m-011440", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:3` — ispanya dosyasıyla BİREBİR hizalandı","toprak":false,  t:"1565-05-18", b:"Büyük Malta Kuşatması'nın başlaması", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Malta",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Mustafa Paşa ve Piyale Paşa kumandasındaki Osmanlı donanması Malta'ya ulaştı ve karaya asker çıkarıldı. Kuvvet yaklaşık iki yüz kırk gemi ve otuz beş bin askerdi; tarikatın elinde ise yardımcılarla birlikte dokuz bin kadar savaşçı vardı. Kuşatma dört ay sürecek ve tarikatın kaderini belirleyecektir.",
-  kaynak:"TDV 'malta' md.: 18 Şevval 972 / 19 May 1565 adaya varış; sefer 26 Şâban 972 / 29 Mart 1565'te İstanbul'dan hareket · `dunya:3` — ispanya dosyasıyla BİREBİR hizalandı" },
+  kaynak:"TDV 'malta' md.: 18 Şevval 972 / 19 May 1565 adaya varış; sefer 26 Şâban 972 / 29 Mart 1565'te İstanbul'dan hareket · ispanya dosyasıyla BİREBİR hizalandı" },
 
 { kimlik:"m-011443","toprak":true,  t:"1565-06-23", b:"Saint Elmo Kalesi'nin düşüşü", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Malta",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -310,10 +310,10 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Kuşatmanın galibi ve yeni başkentin kurucusu öldü; adını taşıyan şehrin henüz tamamlanmamış kilisesine gömüldü. Ölümü, tarikatın kahramanlık çağının kapanışı sayılır. Bundan sonraki üstatlar askerî değil idarî ve mimarî işlerle anılacaktır.",
   kaynak:"Mallia-Milanes (ed.), Hospitaller Malta 1530-1798" },
 
-{ kimlik:"m-011545","toprak":false,  t:"1571-10-07", b:"İnebahtı Deniz Savaşı'na Kutsal İttifak donanmasında katılım", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"İnebahtı",
+{ kimlik:"m-011545", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV 'inebahti-deniz-savasi' md. (eski slug 'inebahti-savasi' ölü/302 — UMIT-W49 6 Ekim 2026) ¦ `dunya:4` — venedik ve ispanya dosyalarıyla BİREBİR hizalandı","toprak":false,  t:"1571-10-07", b:"İnebahtı Deniz Savaşı'na Kutsal İttifak donanmasında katılım", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"İnebahtı",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
   d:"Tarikat, sağ kanatta yer alan üç kadırgasıyla Kutsal İttifak donanmasına katıldı ve tarikat kadırgası ağır kayıp verdi. Sayıca küçük olan katkı, tarikatın Katolik dünyasının ortak savunmasındaki sembolik yerini pekiştirdi. Zafer Akdeniz'de Osmanlı ilerleyişinin durduğu an olarak anıldı.",
-  kaynak:"TDV 'inebahti-deniz-savasi' md. (eski slug 'inebahti-savasi' ölü/302 — UMIT-W49 6 Ekim 2026) · Setton, The Papacy and the Levant, c. IV · `dunya:4` — venedik ve ispanya dosyalarıyla BİREBİR hizalandı" },
+  kaynak:"TDV 'inebahti-deniz-savasi' md. · Setton, The Papacy and the Levant, c. IV · venedik ve ispanya dosyalarıyla BİREBİR hizalandı" },
 
 { kimlik:"m-011567","toprak":false,  t:"1573-01-01", b:"Saint John Ortak Katedrali'nin inşasına başlanması", tur:"mimari", onem:4, dunya:2, kapsam:"ic", yer_id:"Malta",
   etiket:["mimari","din","kultur","imar","konu-din","konu-kultur","konu-imar"],
@@ -360,20 +360,20 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Tarikatın izniyle adada ilk baskı makinesi çalıştırıldı ve Malta'da basılan ilk kitap yayımlandı. Ancak Engizisyon ve papalık temsilcisinin itirazlarıyla matbaa kısa süre sonra kapatıldı; kalıcı matbaa ancak 1756'da kurulabildi. Tarikat devletinde dinî denetimin idarî iradeyi sınırladığı açık bir vakadır.",
   kaynak:"Mallia-Milanes (ed.), Hospitaller Malta 1530-1798 · William Zammit, Printing in Malta 1642-1839 (Gutenberg, 2008) · gün bilinmiyor" },
 
-{ kimlik:"m-012468","toprak":false,  t:"1645-08-22", b:"Girit Savaşı'nın başlaması — tarikat filosunun tetikleyici baskını", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Hanya",
+{ kimlik:"m-012468", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:3` — venedik dosyasıyla hizalandı","toprak":false,  t:"1645-08-22", b:"Girit Savaşı'nın başlaması — tarikat filosunun tetikleyici baskını", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Hanya",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi","konu-din"],
   d:"Tarikat kadırgalarının 1644'te bir Osmanlı hac konvoyunu basıp esir alması, Osmanlı'nın Venedik Girit'ine sefer açması için gerekçe oldu ve savaş Hanya'nın kuşatılmasıyla başladı. Şövalyeler savaş boyunca Venedik'e kadırga desteği verdiler. Bir tarikat baskınının yirmi dört yıllık bir savaşı başlatması, corso'nun siyasî bedelini gösterir.",
-  kaynak:"TDV 'girit' md. · Setton, Venice, Austria and the Turks in the Seventeenth Century (American Philosophical Society, 1991) · `dunya:3` — venedik dosyasıyla hizalandı" },
+  kaynak:"TDV 'girit' md. · Setton, Venice, Austria and the Turks in the Seventeenth Century (American Philosophical Society, 1991) · venedik dosyasıyla hizalandı" },
 
 { kimlik:"m-012634","toprak":false,  t:"1661-01-01", b:"Mattia Preti'nin Saint John tonozunu boyamaya başlaması", tur:"kultur", onem:4, dunya:3, kapsam:"ic", yer_id:"Malta",
   etiket:["kultur","kultur","din","konu-din","konu-kultur"],
   d:"İtalyan ressam Mattia Preti, katedralin beşik tonozunu Vaftizci Yahya'nın hayatını anlatan sahnelerle boyamaya girişti ve iş beş yılda tamamlandı. Preti ölümüne kadar Malta'da kaldı ve adanın resim geleneğini kurdu. Barok resmin en geniş ölçekli tonoz programlarından biridir.",
   kaynak:"Keith Sciberras, Caravaggio to Mattia Preti: Baroque Painting in Malta (Midsea, 2015) · gün bilinmiyor" },
 
-{ kimlik:"m-012721","toprak":true,  t:"1669-09-06", b:"Kandiye'nin düşüşü — Doğu Akdeniz'deki son Latin kalesinin kaybı", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
+{ kimlik:"m-012721", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:3` — venedik dosyasıyla hizalandı","toprak":true,  t:"1669-09-06", b:"Kandiye'nin düşüşü — Doğu Akdeniz'deki son Latin kalesinin kaybı", tur:"toprak-kayip", onem:3, dunya:3, kapsam:"dis", yer_id:"Kandiye (Girit)",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Yirmi bir yıllık kuşatmanın ardından Kandiye teslim oldu; savunmada tarikat şövalyeleri de yer almıştı. Girit'in kaybıyla Doğu Akdeniz'de Latin varlığı fiilen Malta'ya indi. Tarikat, artık savunacak bir cephe değil, akın yapacak bir deniz bulmaktadır.",
-  kaynak:"TDV 'girit' md. · Setton, Venice, Austria and the Turks in the Seventeenth Century · `dunya:3` — venedik dosyasıyla hizalandı" },
+  kaynak:"TDV 'girit' md. · Setton, Venice, Austria and the Turks in the Seventeenth Century · venedik dosyasıyla hizalandı" },
 
 { kimlik:"m-012769","toprak":false,  t:"1676-01-01", b:"Anatomi ve Cerrahi Mektebi'nin kurulması", tur:"bilim", onem:4, dunya:3, kapsam:"ic", yer_id:"Malta",
   etiket:["bilim","sosyal","konu-bilim","konu-egitim","konu-sosyal"],

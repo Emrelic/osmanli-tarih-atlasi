@@ -155,7 +155,7 @@ window.OLAYLAR_ARKEOLOJI_MEZOPOTAMYA = [
   },
   "ic_not_d": "donem-toplami aralığı (MÖ 3200–3000) sürenin kendisini gösterir, oluş-zamanı belirsizliği DEĞİL → orta nokta ALINMADI; en eski uç (ALT SINIR) yazıldı. Kaynak sınıfı: akademik-ikincil (birincil kazı yayını okunmadı). Kaynaktan okunan: «Uruk IVa 3350-3200». kur = Uruk IVa evresi (3350-3200), bit = Uruk III evresi (3200-3000); ikisi de 'tabaka-dönem' aralığıdır, tablet yazımının tek olay tarihi DEĞİL. Alt sınır çelişkisi: Egberts vd. 2023 (Radiocarbon 65(4), Tablo 1) Geç Uruk 3400-3100, Jemdet Nasr 3100-2900 verir; sınırlar Englund'dan ~50-100 yıl farklı. Englund: tabletler dolgu tabakalarından geldiği için kesin bağlam yok (CDLI wiki, açılmadı; bu cümle web arama özetinden). Uruk'un çok daha eski varlığı: Egberts Tablo 1'de Erken Uruk 4200-3900."
  },
- { kimlik:"m-000112","toprak":false,  onem:4, dunya:4, bolge_onem:4, puan_s:"v2", tur:"kurulus","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000112", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Englund, R. K. 2006, 'An Examination of the \"Textual\" Witnesses to Late Uruk World Systems' (CDLI yayın dosyası englund2006a.pdf; dergi/kitap künyesi PDF'ten okunamadı), Uruk IVa tablosu","toprak":false,  onem:4, dunya:4, bolge_onem:4, puan_s:"v2", tur:"kurulus","kapsam": "dis", "bolge": 1, 
   "t": "-3349-01-01",
   "yer_id": "Uruk (Warka)",
   "k": "kurulus",
@@ -163,7 +163,7 @@ window.OLAYLAR_ARKEOLOJI_MEZOPOTAMYA = [
   "ic_not_ham_gun":"MÖ 3350 (ALT SINIR; donem-toplami MÖ 3350–3200)", "gun": "MÖ 3350 (en erken olası tarih)",
   "yer": "Warka / Unug",
   "d": "Eanna çevresinde ilk idari proto-çivi yazısı tabletleri (Uruk IV, ardından Uruk III); sayısal ve ideografik işaretlerle yazılan ilk yazı sistemi.",
-  "kaynak": "Englund, R. K. 2006, 'An Examination of the \"Textual\" Witnesses to Late Uruk World Systems' (CDLI yayın dosyası englund2006a.pdf; dergi/kitap künyesi PDF'ten okunamadı), Uruk IVa tablosu · https://cdli.earth/files-up/publications/englund2006a.pdf",
+  "kaynak": "Englund, R. K. 2006, 'An Examination of the \"Textual\" Witnesses to Late Uruk World Systems' (CDLI yayın dosyası englund2006a.pdf; dergi/kitap bilgisi dosyada yok), Uruk IVa tablosu · https://cdli.earth/files-up/publications/englund2006a.pdf",
   "kesinlik": "yuzyil",
   "etiket": [
    "arkeoloji"

@@ -104,11 +104,11 @@ window.OLAYLAR_P0055 = [
   d:"Mısır'ı işgal eden Fransız ordusu Suriye'ye yürürken Sina kıyısındaki Arîş'i ele geçirdi.",
   kaynak:"aris", duygu:["😔"] },
 
-{ taraflar: ["osmanli"], kimlik:"m-014386","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", tur:"savas", t:"1799-12-28", kesinlik:"gun", k:"kazanc", kapsam:"ic", etiket:["savas","kurtulus","konu-askeri"],
+{ taraflar: ["osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: aris (TDV) 17 Kasım 1799 diyor (TDV kendi içinde çelişiyor; Aralık sonunu iki kaynak veriyor, 17 Kasım bu maddeden çıkarıldı) ¦ denetim/YAMA-SEFER-NAPOLYON-0918.json", kimlik:"m-014386","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", tur:"savas", t:"1799-12-28", kesinlik:"gun", k:"kazanc", kapsam:"ic", etiket:["savas","kurtulus","konu-askeri"],
   b:"Arîş'in Fransızlardan geri alınması",
   gun:"28 Aralık 1799",
   yer:"El-Arîş, Sina", yer_id:"El-Arîş",
   d:"Napolyon'un Şubat 1799'da işgal ettiği Arîş, aynı yılın Aralık sonunda Sadrazam Yûsuf Ziyâ Paşa'nın ordusunca geri alındı.",
-  kaynak:"yusuf-ziya-pasa (TDV): sadrazam 28 Aralık 1799'da Arîş'in muhasarasını zaferle sonuçlandırdı · Fondation Napoléon, Chronologie de la Correspondance générale de Napoléon Bonaparte t.2 (napoleon.org): 29-30 DÉCEMBRE « Les Turcs prennent le fort d'El-Arich » · ÇELİŞKİ: aris (TDV) 17 Kasım 1799 diyor (TDV kendi içinde çelişiyor; Aralık sonunu iki kaynak veriyor, 17 Kasım bu maddeden çıkarıldı) · denetim/YAMA-SEFER-NAPOLYON-0918.json", duygu:["🎉"] },
+  kaynak:"yusuf-ziya-pasa (TDV): sadrazam 28 Aralık 1799'da Arîş'in muhasarasını zaferle sonuçlandırdı · Fondation Napoléon, Chronologie de la Correspondance générale de Napoléon Bonaparte t.2 (napoleon.org): 29-30 DÉCEMBRE « Les Turcs prennent le fort d'El-Arich » · Kaynaklar ayrışıyor: aris (TDV) 17 Kasım 1799 diyor (TDV kendi içinde çelişiyor; Aralık sonunu iki kaynak veriyor, 17 Kasım bu maddeden çıkarıldı)", duygu:["🎉"] },
 
 ];

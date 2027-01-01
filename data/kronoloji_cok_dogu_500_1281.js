@@ -13424,10 +13424,10 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Ranthambore",
   "taraflar": ["delhi-sultanligi","ranthambore-cauhan","racput"],
   "d": "Alâeddin Halacî Ulugh Han ve Nusret Han'ı gönderdi, kuşatma Nusret Han'ın ölümüyle bozuldu; sultan bizzat gelip kuşatmayı sürdürdü. Kıtlık ve vezir Ranmal'ın ihaneti sonrası kadınlar cevher yaktı, Hammira Rajputlarıyla savaşarak öldü ve kale 11 Temmuz 1301'de teslim oldu. Ranthambore böylece Delhi Sultanlığı'nın eline geçti.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"Hamir Deva with his Raiputs died fighting; and the fort capitulated on July 11, 1301\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"the asylum given to the Mongol rebels by its ruler Hamir Deva\" · Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\" · TARİH (30.12.2026 HAVVA, ay düzeyi): Elliot & Dowson, History of India III (archive.org), Tarih-i Alai: 3 Zilkade 700 = Temmuz 1301 · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"the fort capitulated on July 11, 1301\"",
+  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"Hamir Deva with his Raiputs died fighting; and the fort capitulated on July 11, 1301\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"the asylum given to the Mongol rebels by its ruler Hamir Deva\" · Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\" · TARİH: Elliot & Dowson, History of India III (archive.org), Tarih-i Alai: 3 Zilkade 700 = Temmuz 1301 · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"the fort capitulated on July 11, 1301\"",
   "gun": "11 Temmuz 1301 (Majumdar VI)",
   "kesinlik": "gun",
-  "ic_not": "Majumdar VI Ranthambhor kuşatmasının başka bir yerde (Mithila bölümü) 1300 olarak anıldığını, Barani'nin ise 699 H (1299-1300) verdiğini aktarır; teslim günü VI'nın ana anlatısından alındı. | IKIZ-ASYA-0101: birleştirilen m-023663 (devletler.js, t 1301-07-11, b «Ranthambhor kalesi Alâeddin Halacî'ye teslim oldu; Hammiradeva öldü»)","ic_not_gasya0101":"GASYA-0101: ikizleri m-007888 bu maddeye birleştirildi. Silinen metinler: m-007888 (1301-07-01): «Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü» — Bir yıl süren kuşatmanın ardından düşen Ranthambor, Delhi Sultanlığı'nın Racputana'ya ilk büyük darbesidir. Kale düşerken kadınların toplu olarak ateşe atlaması (cevher), Racput destan geleneğinin kurucu sahnelerinden biri oldu."
+  "ic_not": "Majumdar VI Ranthambhor kuşatmasının başka bir yerde (Mithila bölümü) 1300 olarak anıldığını, Barani'nin ise 699 H (1299-1300) verdiğini aktarır; teslim günü VI'nın ana anlatısından alındı. | IKIZ-ASYA-0101: birleştirilen m-023663 (devletler.js, t 1301-07-11, b «Ranthambhor kalesi Alâeddin Halacî'ye teslim oldu; Hammiradeva öldü») | [01.01.2027: kaynak alanından taşınan çalışma notu] TARİH (30.12.2026 HAVVA, ay düzeyi): Elliot & Dowson, History of India III (archive.org), Tarih-i Alai: 3 Zilkade 700 = Temmuz 1301","ic_not_gasya0101":"GASYA-0101: ikizleri m-007888 bu maddeye birleştirildi. Silinen metinler: m-007888 (1301-07-01): «Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü» — Bir yıl süren kuşatmanın ardından düşen Ranthambor, Delhi Sultanlığı'nın Racputana'ya ilk büyük darbesidir. Kale düşerken kadınların toplu olarak ateşe atlaması (cevher), Racput destan geleneğinin kurucu sahnelerinden biri oldu."
  },
  { "kimlik":"m-008198","toprak":false,  "odak_yer":["Sibsâgar (Rangpûr)"], 
   "t": "1332-01-01",
@@ -13505,10 +13505,10 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "yer": "Sadiya",
   "taraflar": ["ahom","chutiya"],
   "d": "Suhungmung 1513-1523 arası on yılı aşan savaşta kimi geri çekilmelere rağmen galip gelip bütün Chutiya ülkesini ilhak etti; Sadiya'ya on iki şefle üç yüz Ahom ailesi yerleştirildi, Chutiya hanedanı ve soyluları Bakariguri'ye götürüldü. Chutiya başkenti Sadiya Ahom yönetimine geçti.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Then followed a prolonged war with the Chutiyas which lasted for more than ten years (1513 to 1523).\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Suhungmung ultimately triumphed and annexed the whole of the Chutiyia country\" · R. C. Majumdar (ed.), The History and Culture of the Indian People VI: The Delhi Sultanate (Bombay 1960), s. 392: Ahom savaşı 1513-1523 · E. A. Gait, A History of Assam, Calcutta 1906 (archive.org historyofassam0000edwa): “The whole Chutiya country was now annexed, and a new officer of State, who was called the Sadiya Khowa Gohain, was appointed to administer it.” ; “the Sadiya Khowa Gohain, who ruled at Sadiya, and whose appointment dates from the overthrow of the Chutiya kingdom in 1523” | BEYANLI YAKLAŞIKLIK: 1817-1825 Birmanya işgali Sadiya'yı da etkiledi (Gait: “Their bands ... shut up the Sadiya Khowa Gohain within his stockades”); Sadiya Khowa Gohain Ahom hâkimiyeti adına yönetmeyi sürdürdü",
+  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Then followed a prolonged war with the Chutiyas which lasted for more than ten years (1513 to 1523).\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Suhungmung ultimately triumphed and annexed the whole of the Chutiyia country\" · R. C. Majumdar (ed.), The History and Culture of the Indian People VI: The Delhi Sultanate (Bombay 1960), s. 392: Ahom savaşı 1513-1523 · E. A. Gait, A History of Assam, Calcutta 1906 (archive.org historyofassam0000edwa): “The whole Chutiya country was now annexed, and a new officer of State, who was called the Sadiya Khowa Gohain, was appointed to administer it.”; “the Sadiya Khowa Gohain, who ruled at Sadiya, and whose appointment dates from the overthrow of the Chutiya kingdom in 1523” | Yaklaşık: 1817-1825 Birmanya işgali Sadiya'yı da etkiledi (Gait: “Their bands ... shut up the Sadiya Khowa Gohain within his stockades”); Sadiya Khowa Gohain Ahom hâkimiyeti adına yönetmeyi sürdürdü",
   "gun": "A.D. 1513-1523 (Majumdar VI)",
   "kesinlik": "yil",
-  "ic_not": "Savaşın bitiş yılı (1523) alındı; Majumdar kronoloji tablosunda 'End of the Ahom-Chutiya war' 1523'tür. Chutiya künyesi t=1501 ('16. yy başı' yüzyıl hassasiyetli) ile çelişir: öneri t=1523.","ic_not_gasya0101":"GASYA-0101: ikizleri m-024868, m-010761 bu maddeye birleştirildi. Silinen metinler: m-024868 (1523-01-01): «Chutiya Krallığı sona erdi» | m-010761 (1523-01-01): «Sadiya, Chutiya Krallığı'ndan Ahom Krallığı'na geçti» — Ahomlar Chutiya Krallığı'nın ülkesini ilhak etti; başkent Sadiya Ahom toprağı oldu."
+  "ic_not": "Savaşın bitiş yılı (1523) alındı; Majumdar kronoloji tablosunda 'End of the Ahom-Chutiya war' 1523'tür. Chutiya künyesi t=1501 ('16. yy başı' yüzyıl hassasiyetli) ile çelişir: öneri t=1523. | [01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: 1817-1825 Birmanya işgali Sadiya'yı da etkiledi (Gait: “Their bands ... shut up the Sadiya Khowa Gohain within his stockades”); Sadiya Khowa Gohain Ahom hâkimiyeti adına yönetmeyi sürdürdü","ic_not_gasya0101":"GASYA-0101: ikizleri m-024868, m-010761 bu maddeye birleştirildi. Silinen metinler: m-024868 (1523-01-01): «Chutiya Krallığı sona erdi» | m-010761 (1523-01-01): «Sadiya, Chutiya Krallığı'ndan Ahom Krallığı'na geçti» — Ahomlar Chutiya Krallığı'nın ülkesini ilhak etti; başkent Sadiya Ahom toprağı oldu."
  },
  { "kimlik":"m-010832","toprak":false,  "odak_yer":["Sibsâgar (Rangpûr)"], 
   "t": "1527-01-01",
@@ -17958,12 +17958,12 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "wari"
   ],
   "d": "Radyokarbon tarihleri Moquegua'daki Wari kolonisinin yaklaşık 800'de ikiye bölünen iki evreli bir işgal geçirdiğini, o sıralarda geniş bir mimari yeniden düzenleme yapıldığını gösterir.",
-  "kaynak": "Moseley, M. E., Nash, D. J., Williams, P. R., deFrance, S. D., Miranda, A., Ruales, M., 'Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baul, Peru', PNAS 102(48), 2005 (PMC1297684; WebFetch ile okundu) | «Radiocarbon dates suggest a two-phase colonial occupation divided at ca. A.D. 800.»",
+  "kaynak": "Moseley, M. E., Nash, D. J., Williams, P. R., deFrance, S. D., Miranda, A., Ruales, M., 'Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baul, Peru', PNAS 102(48), 2005 (PMC1297684) | «Radiocarbon dates suggest a two-phase colonial occupation divided at ca. A.D. 800.»",
   "gun": "ca. A.D. 800",
   "kesinlik": "yuzyil",
   "yer": "Cerro Baúl",
   "kaynak_turu": "arkeoloji",
-  "ic_not": "TEK DEGER ('ca. A.D. 800'): aralik yazilmadi; kalibre aralik Moseley Tablo 1'de, acilmadi."
+  "ic_not": "TEK DEGER ('ca. A.D. 800'): aralik yazilmadi; kalibre aralik Moseley Tablo 1'de, acilmadi. | [01.01.2027: kaynak alanından taşınan çalışma notu] Moseley, M. E., Nash, D. J., Williams, P. R., deFrance, S. D., Miranda, A., Ruales, M., 'Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baul, Peru', PNAS 102(48), 2005 (PMC1297684; WebFetch ile okundu)"
  },
  { "kimlik":"m-004117","toprak":false,  "odak_yer":["Tiwanaku"], 
   "t": "1000-01-01",
@@ -17982,12 +17982,12 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "tiwanaku-devleti"
   ],
   "d": "Moseley ve arkadaşlarına göre Orta Ufuk'taki iki imparatorluk, Wari ve Tiwanaku, 'bilinmeyen nedenlerle' yaklaşık 1000'de gerilemeye girdi; Cerro Baúl kolonisi aynı sıralarda terk edildi.",
-  "kaynak": "Moseley, M. E., Nash, D. J., Williams, P. R., deFrance, S. D., Miranda, A., Ruales, M., 'Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baul, Peru', PNAS 102(48), 2005 (PMC1297684; WebFetch ile okundu) | «For unknown reasons, Wari and Tiwanaku entered decline ca. A.D. 1000.» · «Before the Inca reigned, two empires held sway over the central Andes from anno Domini 600 to 1000.»",
+  "kaynak": "Moseley, M. E., Nash, D. J., Williams, P. R., deFrance, S. D., Miranda, A., Ruales, M., 'Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baul, Peru', PNAS 102(48), 2005 (PMC1297684) | «For unknown reasons, Wari and Tiwanaku entered decline ca. A.D. 1000.» · «Before the Inca reigned, two empires held sway over the central Andes from anno Domini 600 to 1000.»",
   "gun": "ca. A.D. 1000",
   "kesinlik": "yuzyil",
   "yer": "Huari",
   "kaynak_turu": "arkeoloji",
-  "ic_not": "Nash & Williams (2017) Cerro Baul'u ~1050'de terk edilmis verir (arama ozeti; makale acilmadi, kullanilmadi). Kaynaklar 1000 / 1050 arasinda; Moseley 2005 esas alindi."
+  "ic_not": "Nash & Williams (2017) Cerro Baul'u ~1050'de terk edilmis verir (arama ozeti; makale acilmadi, kullanilmadi). Kaynaklar 1000 / 1050 arasinda; Moseley 2005 esas alindi. | [01.01.2027: kaynak alanından taşınan çalışma notu] Moseley, M. E., Nash, D. J., Williams, P. R., deFrance, S. D., Miranda, A., Ruales, M., 'Burning down the brewery: Establishing and evacuating an ancient imperial colony at Cerro Baul, Peru', PNAS 102(48), 2005 (PMC1297684; WebFetch ile okundu)"
  },
  { "kimlik":"m-003053","toprak":false,  "odak_yer":["Pueblo Bonito"], 
   "t": "0850-01-01",
@@ -18081,7 +18081,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "xochicalco"
   ],
   "d": "UNESCO'ya göre Xochicalco, Teotihuacan, Monte Albán, Palenque ve Tikal gibi büyük Mezoamerika devletlerinin dağılmasını izleyen 650-900 arası çalkantılı dönemin tahkimli siyasi, dinî ve ticari merkezidir.",
-  "kaynak": "UNESCO WHC 939 'Archaeological Monuments Zone of Xochicalco', https://whc.unesco.org/en/list/939/ (curl ile okundu) | «Xochicalco is an exceptionally well-preserved example of a fortified political, religious and commercial centre from the troubled period of 650–900 that followed the break-up of the great Mesoamerican states such as Teotihuacan, Monte Albán, Palenque and Tikal.»",
+  "kaynak": "UNESCO WHC 939 'Archaeological Monuments Zone of Xochicalco', https://whc.unesco.org/en/list/939/ (okundu) | «Xochicalco is an exceptionally well-preserved example of a fortified political, religious and commercial centre from the troubled period of 650–900 that followed the break-up of the great Mesoamerican states such as Teotihuacan, Monte Albán, Palenque and Tikal.»",
   "gun": "650-900",
   "kesinlik": "yuzyil",
   "yer": "Xochicalco",
@@ -18092,7 +18092,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "guven": "belirsiz",
    "tur": "donem-toplami"
   },
-  "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. Atlas kunyesi f=0700 (Hirth 1984/1995, Epiklasik 700-900; kunye kaynagi, acilmadi) <-> UNESCO 650: CELISKI beyan; UNESCO 'donem' der, sehrin kendi kurulusu degil. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (650 alt uç): UNESCO + Nagao (yazar adı/yılı tam okunmadı; Estudios Indiana 13). Dönem toplamı beyanı doğru; INAH 650/700-900/1000 verir, künyedeki 700 ile 650 arası fark kaynakların alt uç farkıdır (Hirth 700-950 dönemleme). Orta nokta alınmamış, t=en eski uç beyanlı. [k2: Nagao, \"Xochicalco ...\" Estudios Indiana 13 / Ibero-Amerikanisches Institut Berlin (https://publications.iai.spk-berlin.de/servlets/MCRFileNodeServlet/iai_derivate_00000024/EI-13_Nagao.pdf): \"Epiclassic (AD 650-900) city of Xochicalco\"; ayrıca INAH Arqueología Mexicana makalesi: yerleşim ~400 yıl (650/700-900/1000) (revistas.inah.gob.mx, açıldı özetten)]"
+  "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. Atlas kunyesi f=0700 (Hirth 1984/1995, Epiklasik 700-900; kunye kaynagi, acilmadi) <-> UNESCO 650: CELISKI beyan; UNESCO 'donem' der, sehrin kendi kurulusu degil. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (650 alt uç): UNESCO + Nagao (yazar adı/yılı tam okunmadı; Estudios Indiana 13). Dönem toplamı beyanı doğru; INAH 650/700-900/1000 verir, künyedeki 700 ile 650 arası fark kaynakların alt uç farkıdır (Hirth 700-950 dönemleme). Orta nokta alınmamış, t=en eski uç beyanlı. [k2: Nagao, \"Xochicalco ...\" Estudios Indiana 13 / Ibero-Amerikanisches Institut Berlin (https://publications.iai.spk-berlin.de/servlets/MCRFileNodeServlet/iai_derivate_00000024/EI-13_Nagao.pdf): \"Epiclassic (AD 650-900) city of Xochicalco\"; ayrıca INAH Arqueología Mexicana makalesi: yerleşim ~400 yıl (650/700-900/1000) (revistas.inah.gob.mx, açıldı özetten)] | [01.01.2027: kaynak alanından taşınan çalışma notu] UNESCO WHC 939 'Archaeological Monuments Zone of Xochicalco', https://whc.unesco.org/en/list/939/ (curl ile okundu)"
  },
  { "kimlik":"m-002829","toprak":false,  "odak_yer":["El Tajín"], 
   "t": "0800-01-01",
@@ -18110,7 +18110,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "el-tajin"
   ],
   "d": "UNESCO'ya göre eskiden üç evreli (MÖ 100-MS 1200) sanılan El Tajín iskânının, yeni araştırmalarda yalnız bir evresi olduğu ve bunun 800-1200 arası sürdüğü anlaşıldı.",
-  "kaynak": "UNESCO WHC 631 'El Tajin, Pre-Hispanic City', https://whc.unesco.org/en/list/631/ (curl ile okundu) | «It was previously thought that occupation of the El Tajín pre-Hispanic settlement took place in three phases, between 100 B.C. and 1200 A.D. However, recent research has shown that there was only one phase of occupation lasting from 800 to 1200 A.D.»",
+  "kaynak": "UNESCO WHC 631 'El Tajin, Pre-Hispanic City', https://whc.unesco.org/en/list/631/ (okundu) | «It was previously thought that occupation of the El Tajín pre-Hispanic settlement took place in three phases, between 100 B.C. and 1200 A.D. However, recent research has shown that there was only one phase of occupation lasting from 800 to 1200 A.D.»",
   "gun": "800-1200",
   "kesinlik": "yuzyil",
   "yer": "El Tajín",
@@ -18121,7 +18121,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "guven": "belirsiz",
    "tur": "yerlesim-suresi"
   },
-  "ic_not": "yerlesim-suresi: ORTA NOKTA ALINMADI, t = alt sinir. CELISKI: ms1 kunyesi (Diehl, FAMSI) iskan 100-1100, cicekleme 10.-11. yy; UNESCO 800-1200. Kunye f=0600."
+  "ic_not": "yerlesim-suresi: ORTA NOKTA ALINMADI, t = alt sinir. CELISKI: ms1 kunyesi (Diehl, FAMSI) iskan 100-1100, cicekleme 10.-11. yy; UNESCO 800-1200. Kunye f=0600. | [01.01.2027: kaynak alanından taşınan çalışma notu] UNESCO WHC 631 'El Tajin, Pre-Hispanic City', https://whc.unesco.org/en/list/631/ (curl ile okundu)"
  },
  { kimlik:"m-006315", odak_yer:["El Tajín"],
   "t": "1200-01-01",
@@ -18139,12 +18139,12 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "el-tajin"
   ],
   "d": "UNESCO, El Tajín'in 1200'den sonra, bölgenin 'güçlü Aztek İmparatorluğu'nun egemenliğine girdiği sırada terk edildiğini ve kısmen yıkıldığını yazar.",
-  "kaynak": "UNESCO WHC 631 'El Tajin, Pre-Hispanic City', https://whc.unesco.org/en/list/631/ (curl ile okundu) | «El Tajín was abandoned and partly destroyed after 1200 A.D., when the region came under the rule of the powerful Aztec empire.»",
+  "kaynak": "UNESCO WHC 631 'El Tajin, Pre-Hispanic City', https://whc.unesco.org/en/list/631/ (okundu) | «El Tajín was abandoned and partly destroyed after 1200 A.D., when the region came under the rule of the powerful Aztec empire.»",
   "gun": "after 1200",
   "kesinlik": "yuzyil",
   "yer": "El Tajín",
   "kaynak_turu": "arkeoloji",
-  "ic_not": "UNESCO'nun gerekcesi tartisilir: Aztek (Mexica) hakimiyeti 15. yy'dadir; ms1 kunyesi t=1100 (Diehl). 'After 1200' alt sinir; t=1200 yuzyil hassasiyeti. Kunye t (1100) ile CELISKI - rapora yazildi."
+  "ic_not": "UNESCO'nun gerekcesi tartisilir: Aztek (Mexica) hakimiyeti 15. yy'dadir; ms1 kunyesi t=1100 (Diehl). 'After 1200' alt sinir; t=1200 yuzyil hassasiyeti. Kunye t (1100) ile CELISKI - rapora yazildi. | [01.01.2027: kaynak alanından taşınan çalışma notu] UNESCO WHC 631 'El Tajin, Pre-Hispanic City', https://whc.unesco.org/en/list/631/ (curl ile okundu)"
  },
  { kimlik:"m-001603", "kunye_disi":true,"toprak":false,  odak_yer:["Chichén Itzá"],
   "t": "0501-01-01",
@@ -18162,7 +18162,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "chichen-itza"
   ],
   "d": "UNESCO'ya göre Chichén Viejo'daki Nunnery, Church, Akab Dzib, Chichan Chob, Panellerin Tapınağı ve Geyik Tapınağı gibi anıtlar 6. ile 10. yüzyıllar arasında Puuc tepelerinde yaygın Maya üslubunda inşa edildi.",
-  "kaynak": "UNESCO WHC 483 'Pre-Hispanic City of Chichen-Itza', https://whc.unesco.org/en/list/483/ (curl ile okundu) | «They were constructed between the 6th and the 10th centuries in the characteristic Maya style then popular both in the northern and southern areas of the Puuc hills.»",
+  "kaynak": "UNESCO WHC 483 'Pre-Hispanic City of Chichen-Itza', https://whc.unesco.org/en/list/483/ (okundu) | «They were constructed between the 6th and the 10th centuries in the characteristic Maya style then popular both in the northern and southern areas of the Puuc hills.»",
   "gun": "6.-10. yüzyıl",
   "kesinlik": "yuzyil",
   "yer": "Chichén Itzá",
@@ -18173,7 +18173,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "guven": "belirsiz",
    "tur": "donem-toplami"
   },
-  "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. UNESCO ayrica yerlesimin kurulusunu yerel kaynaklara gore 415-35 ya da 455 verir (anlatisal, tarihlenmemis gelenek) - kullanilmadi."
+  "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. UNESCO ayrica yerlesimin kurulusunu yerel kaynaklara gore 415-35 ya da 455 verir (anlatisal, tarihlenmemis gelenek) - kullanilmadi. | [01.01.2027: kaynak alanından taşınan çalışma notu] UNESCO WHC 483 'Pre-Hispanic City of Chichen-Itza', https://whc.unesco.org/en/list/483/ (curl ile okundu)"
  },
  { "kimlik":"m-003847","toprak":true,  "odak_yer":["Chichén Itzá"], 
   "t": "0967-01-01",
@@ -18191,11 +18191,11 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "chichen-itza"
   ],
   "d": "UNESCO'ya göre Chichén Itzá'nın ikinci yerleşimi, 10. yüzyılda Meksika platosundan güneye göç eden Toltek savaşçılarla ilgilidir; en yaygın anlatıya göre Tula kralı Ce Acatl Topiltzin Quetzalcoatl (Mayacası Kukulkan) şehri 967 ile 987 arasında aldı.",
-  "kaynak": "UNESCO WHC 483 'Pre-Hispanic City of Chichen-Itza', https://whc.unesco.org/en/list/483/ (curl ile okundu) | «According to the most common version, the King of Tula, Ce Acatl Topiltzin Quetzalcoatl, or Kukulkan as the Maya translated the name, reportedly took the city between 967 A.D. and 987 A.D.»",
+  "kaynak": "UNESCO WHC 483 'Pre-Hispanic City of Chichen-Itza', https://whc.unesco.org/en/list/483/ (okundu) | «According to the most common version, the King of Tula, Ce Acatl Topiltzin Quetzalcoatl, or Kukulkan as the Maya translated the name, reportedly took the city between 967 A.D. and 987 A.D.»",
   "gun": "967-987 arası (geleneksel anlatı)",
   "kesinlik": "onyil",
   "yer": "Chichén Itzá",
-  "ic_not": "GELENEKSEL ANLATI (kronik/gelenek), arkeolojik tarihleme degil; 'reportedly'. Alt sinir 967 alindi (aralik ORTA NOKTA kurali burada uygulanmadi: kaynak 'between 967 and 987' der, tarihleme araligi degil gelenek tarihidir). Toprak degisimi olarak atlas zincirine YAZILMADI (zincir etkisi kaynakta yok)."
+  "ic_not": "GELENEKSEL ANLATI (kronik/gelenek), arkeolojik tarihleme degil; 'reportedly'. Alt sinir 967 alindi (aralik ORTA NOKTA kurali burada uygulanmadi: kaynak 'between 967 and 987' der, tarihleme araligi degil gelenek tarihidir). Toprak degisimi olarak atlas zincirine YAZILMADI (zincir etkisi kaynakta yok). | [01.01.2027: kaynak alanından taşınan çalışma notu] UNESCO WHC 483 'Pre-Hispanic City of Chichen-Itza', https://whc.unesco.org/en/list/483/ (curl ile okundu)"
  },
  { kimlik:"m-002398", odak_yer:["Uxmal"],
   "t": "0700-01-01",
@@ -18213,7 +18213,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "uxmal"
   ],
   "d": "UNESCO'nun Uxmal özeti şehrin 700 dolaylarında kurulduğunu, yapılarının 700 ile 1000 arasında inşa edildiğini söyler; aynı sayfanın İngilizce metni ana yapıların 8.-10. yy'da inşa edildiğini, Chilam Balam'ın kuruluşu 10. yy sonuna tarihlediğini yazar.",
-  "kaynak": "UNESCO WHC 791 'Pre-Hispanic Town of Uxmal', https://whc.unesco.org/en/list/791/ (curl ile okundu, Ispanyolca ozet + English Brief synthesis) | «la ciudad maya de Uxmal fue fundada hacia el año 700 y llegó a contar con cerca de 25.000 habitantes. La disposición de sus edificios, construidos entre los años 700 y 1000» · EN: «main structures ... were built between the 8th and 10th century A.D.»",
+  "kaynak": "UNESCO WHC 791 'Pre-Hispanic Town of Uxmal', https://whc.unesco.org/en/list/791/ (okundu, Ispanyolca ozet + English Brief synthesis) | «la ciudad maya de Uxmal fue fundada hacia el año 700 y llegó a contar con cerca de 25.000 habitantes. La disposición de sus edificios, construidos entre los años 700 y 1000» · EN: «main structures ... were built between the 8th and 10th century A.D.»",
   "gun": "hacia el año 700",
   "kesinlik": "yuzyil",
   "yer": "Uxmal",
@@ -18224,7 +18224,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "guven": "belirsiz",
    "tur": "donem-toplami"
   },
-  "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. CELISKI: ms1 kunyesi f=0800 (Martin & Grube, atif; acilmadi); UNESCO ES 700; EN 8.-10. yy; Chilam Balam gelenegi 10. yy sonu. Kunye f=0800 ile 0700 arasinda yuzyil farki - atlas kunyesi icin duzeltme ONERISI (f<=0700) degil, beyan."
+  "ic_not": "donem-toplami: ORTA NOKTA ALINMADI, t = en eski uc. CELISKI: ms1 kunyesi f=0800 (Martin & Grube, atif; acilmadi); UNESCO ES 700; EN 8.-10. yy; Chilam Balam gelenegi 10. yy sonu. Kunye f=0800 ile 0700 arasinda yuzyil farki - atlas kunyesi icin duzeltme ONERISI (f<=0700) degil, beyan. | [01.01.2027: kaynak alanından taşınan çalışma notu] UNESCO WHC 791 'Pre-Hispanic Town of Uxmal', https://whc.unesco.org/en/list/791/ (curl ile okundu, Ispanyolca ozet + English Brief synthesis)"
  },
  { "kimlik":"m-002544","toprak":true,  "odak_yer":["Ceibal"], 
   "t": "0735-01-01",
@@ -18241,11 +18241,11 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "dos-pilas-petexbatun"
   ],
   "d": "Inomata ve arkadaşlarına göre Ceibal'in Klasik dönem gerilemesi, Dos Pilas-Aguateca hanedanı tarafından 735'te yenilmesiyle başladı.",
-  "kaynak": "Inomata, T. ve ark., 'High-precision radiocarbon dating of political collapse and dynastic origins at the Maya site of Ceibal, Guatemala', PNAS 114(6), 2017, 1293-1298 (PMC5307461; WebFetch ile okundu) | «the Classic-Period decline of Ceibal started with its defeat by the Dos Pilas-Aguateca dynasty in AD 735.»",
+  "kaynak": "Inomata, T. ve ark., 'High-precision radiocarbon dating of political collapse and dynastic origins at the Maya site of Ceibal, Guatemala', PNAS 114(6), 2017, 1293-1298 (PMC5307461) | «the Classic-Period decline of Ceibal started with its defeat by the Dos Pilas-Aguateca dynasty in AD 735.»",
   "gun": "AD 735",
   "kesinlik": "yil",
   "yer": "Dos Pilas",
-  "ic_not": "Makale radyokarbon aralik vermez; Klasik donem tarihleri yazitlardan (Inomata). Ceibal atlasta yerlesim degil: toprak degisimi maddesi YAZILMADI."
+  "ic_not": "Makale radyokarbon aralik vermez; Klasik donem tarihleri yazitlardan (Inomata). Ceibal atlasta yerlesim degil: toprak degisimi maddesi YAZILMADI. | [01.01.2027: kaynak alanından taşınan çalışma notu] Inomata, T. ve ark., 'High-precision radiocarbon dating of political collapse and dynastic origins at the Maya site of Ceibal, Guatemala', PNAS 114(6), 2017, 1293-1298 (PMC5307461; WebFetch ile okundu)"
  },
  { kimlik:"m-002869", "kunye_disi":true,"toprak":false,  odak_yer:["Dos Pilas"],
   "t": "0810-01-01",
@@ -18262,11 +18262,11 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "dos-pilas-petexbatun"
   ],
   "d": "Inomata ve arkadaşları, Aguateca, Cancuen, Yaxchilan, Piedras Negras ve Palenque'nin kısa sürede gerilediğini ya da terk edildiğini, yaklaşık 810'da büyük bir siyasi çözülme dalgası yaşandığını yazar; Dos Pilas 761'de yenilmişti.",
-  "kaynak": "Inomata, T. ve ark., 'High-precision radiocarbon dating of political collapse and dynastic origins at the Maya site of Ceibal, Guatemala', PNAS 114(6), 2017, 1293-1298 (PMC5307461; WebFetch ile okundu) | «a major wave of political disintegration occurred around AD 810.» · «Following the defeat of Ceibal in AD 735, Dos Pilas was also vanquished in AD 761.»",
+  "kaynak": "Inomata, T. ve ark., 'High-precision radiocarbon dating of political collapse and dynastic origins at the Maya site of Ceibal, Guatemala', PNAS 114(6), 2017, 1293-1298 (PMC5307461) | «a major wave of political disintegration occurred around AD 810.» · «Following the defeat of Ceibal in AD 735, Dos Pilas was also vanquished in AD 761.»",
   "gun": "around AD 810",
   "kesinlik": "onyil",
   "yer": "Dos Pilas",
-  "ic_not": "Aguateca'nin tam terk yili makalede 'around 810' dalga olarak verilir; Dos Pilas'in 761 yenilgisi ms1 kunyesinde son maddesi olarak HAZIR (yeniden yazilmadi)."
+  "ic_not": "Aguateca'nin tam terk yili makalede 'around 810' dalga olarak verilir; Dos Pilas'in 761 yenilgisi ms1 kunyesinde son maddesi olarak HAZIR (yeniden yazilmadi). | [01.01.2027: kaynak alanından taşınan çalışma notu] Inomata, T. ve ark., 'High-precision radiocarbon dating of political collapse and dynastic origins at the Maya site of Ceibal, Guatemala', PNAS 114(6), 2017, 1293-1298 (PMC5307461; WebFetch ile okundu)"
  },
  { "kimlik":"m-001924","toprak":false,  "odak_yer":["Cobá"],
   "t": "0613-05-07",

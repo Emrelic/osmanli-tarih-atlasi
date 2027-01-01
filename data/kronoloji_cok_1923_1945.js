@@ -121,7 +121,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Thomas G. Chase, The Story of Lithuania (New York: Stratford House, 1946), bölüm XXVIII https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Lithuania/_Topics/history/_Texts/CHASOL/28*.html (özet: Klaipeda Sözleşmesi 8 Mayıs 1924'te Paris'te imzalandı) · LOC Lithuania http://countrystudies.us/lithuania/2.htm : \"In 1923 Lithuanians organized an insurrection and took over the Klaipeda region.\"",
   ic_not_d:"Chase 1946 bir sürgün dönemi genel tarih kitabıdır (akademik değil ama yayımlanmış monografi); gün yalnız ondan. Taraflara Büyükelçiler Konferansı güçleri yazıldı — sözleşmeyi imzalayan devletler açılan sayfada tek tek sayılmadı, gözden geçirin." },
 
-{ kimlik:"m-017776","toprak":true,  t:"1924-09-08",
+{ kimlik:"m-017776", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  t:"1924-09-08",
   b:"Suudi kuvvetleri Tâif'i baskınla ele geçirdi",
   tur:"toprak-kayip",
   onem:4,
@@ -133,7 +133,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Tâif", yer_id:"Tâif",
   yer_kon:[21.27, 40.42],
   d:"Şerif Hüseyin'in halifelik ilânı üzerine Abdülazîz b. Suûd Hicaz'a yürüdü ve Tâif'i âni bir baskınla aldı. Hicaz Krallığı'nın yıkılış süreci başladı.",
-  kaynak: "Toynbee, Survey of International Affairs 1925, c. I: The Islamic World (Oxford, 1927), s. 298: Vehhâbîler 29 Ağustos'ta sınırı geçti, halk 5 Eylül'de kapıları açtı (OKUNDU); Philby, Arabia (1930): Eylül başı (OKUNDU). Gün TDV'den: 5 Eylül'ü veren tek bağımsız kaynak var · gezi-arap4 30.12.2026 · önceki: TDV İslâm Ansiklopedisi 'ABDÜLAZÎZ b. SUÛD' https://islamansiklopedisi.org.tr/abdulaziz-b-suud : \"Türkiye’de hilâfetin ilgasından sonra, 6 Mart 1924’te Şerif Hüseyin’in kendisini halife ilân etmesi üzerine de 8 Eylül’de Tâif’i âni bir baskınla ele geçirdi.\"", ic_not_d: "ÇELİŞKİ: TDV 8 Eylül 1924, Survey 1925 5 Eylül 1924. İkinci bağımsız kaynak bulunmadı, TDV günü kaldı." },
+  kaynak: "Toynbee, Survey of International Affairs 1925, c. I: The Islamic World (Oxford, 1927), s. 298: Vehhâbîler 29 Ağustos'ta sınırı geçti, halk 5 Eylül'de kapıları açtı (OKUNDU); Philby, Arabia (1930): Eylül başı (OKUNDU). Gün TDV'den: 5 Eylül'ü veren tek bağımsız kaynak var · önceki: TDV İslâm Ansiklopedisi 'ABDÜLAZÎZ b. SUÛD' https://islamansiklopedisi.org.tr/abdulaziz-b-suud : \"Türkiye’de hilâfetin ilgasından sonra, 6 Mart 1924’te Şerif Hüseyin’in kendisini halife ilân etmesi üzerine de 8 Eylül’de Tâif’i âni bir baskınla ele geçirdi.\"", ic_not_d: "ÇELİŞKİ: TDV 8 Eylül 1924, Survey 1925 5 Eylül 1924. İkinci bağımsız kaynak bulunmadı, TDV günü kaldı." },
 
 { kimlik:"m-017777","toprak":false,  t:"1924-09-08",
   b:"Şili'de ordunun baskısıyla Cumhurbaşkanı Alessandri istifa etti",
@@ -210,7 +210,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İslâm Ansiklopedisi 'SURİYE' https://islamansiklopedisi.org.tr/suriye : \"Ancak Sultan Atraş liderliğinde Temmuz 1925’te Cebelidürûz’da başlayan isyan sonunda Fransızlar mağlûp oldu.\" ; \"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baharına kadar sürdü.\"",
   ic_not_d:"Ay kaynakta (Temmuz), gün yok. TDV cümlesi 'Fransızlar mağlûp oldu' diyor, sonraki cümle isyanın 1927'de bastırıldığını söylüyor — TDV'nin kendi içindeki gerilim (ilk evre / sonuç), bildirildi." },
 
-{ kimlik:"m-017784","toprak":true,  t: "1925-03-27",
+{ kimlik:"m-017784", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  t: "1925-03-27",
   b:"İmam Yahyâ Hudeyde'yi ele geçirdi",
   tur:"toprak-kazanc",
   onem:3,
@@ -222,7 +222,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Hudeyde", yer_id:"Hudeyde",
   yer_kon:[14.8, 42.95],
   d: "Muhammed el-İdrîsî'nin 1923'teki ölümünden sonra Asîr İdrîsî emirliğinde çıkan taht kavgasından yararlanan İmam Yahyâ Hudeyde'nin çevresini kesti. İdrîsî garnizonu 27 Mart 1925'te şehirden çekildi, İmam'ın kuvvetleri Nisan ayında girdi. Yemen denize açılan başlıca kapısını kazandı.",
-  kaynak: "Toynbee, Survey of International Affairs 1925, c. I: The Islamic World (Oxford, 1927), s. 322: İdrîsî garnizonu 27 Mart 1925'te Hudeyde'den çekildi, İmam'ın kuvvetleri Nisan'da girdi (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV İslâm Ansiklopedisi 'MÜTEVEKKİL-ALELLAH YAHYÂ HAMÎDÜDDİN' https://islamansiklopedisi.org.tr/mutevekkil-alellah-yahya-hamiduddin : \"Yahyâ, 1923 yılında Muhammed el-İdrîsî’nin ölümünden sonra ortaya çıkan taht kavgasından yararlanarak Aden’in batısında kalan bölgeye saldırılar düzenledi ve 1925’te Hudeyde’yi ele geçirdi.\" · TDV 'YEMEN' https://islamansiklopedisi.org.tr/yemen",
+  kaynak: "Toynbee, Survey of International Affairs 1925, c. I: The Islamic World (Oxford, 1927), s. 322: İdrîsî garnizonu 27 Mart 1925'te Hudeyde'den çekildi, İmam'ın kuvvetleri Nisan'da girdi (OKUNDU) · önceki: TDV İslâm Ansiklopedisi 'MÜTEVEKKİL-ALELLAH YAHYÂ HAMÎDÜDDİN' https://islamansiklopedisi.org.tr/mutevekkil-alellah-yahya-hamiduddin : \"Yahyâ, 1923 yılında Muhammed el-İdrîsî’nin ölümünden sonra ortaya çıkan taht kavgasından yararlanarak Aden’in batısında kalan bölgeye saldırılar düzenledi ve 1925’te Hudeyde’yi ele geçirdi.\" · TDV 'YEMEN' https://islamansiklopedisi.org.tr/yemen",
   ic_not_d: "Gün garnizonun çekildiği gündür; İmam'ın girişi yalnız Nisan 1925." },
 
 { kimlik:"m-017785","toprak":true,  t:"1925-01-31",
@@ -387,7 +387,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"İngiliz hükûmeti, İrlanda Serbest Devleti ve Kuzey İrlanda hükûmeti temsilcileri üçlü bir anlaşma imzaladı. 1921 antlaşmasının XII. maddesindeki sınır komisyonu yetkileri kaldırıldı ve Kuzey İrlanda'nın sınırı 1920 yasasındaki hâliyle sabitlendi. Serbest Devlet, antlaşmanın V. maddesinden doğan bir mali yükümlülükten de kurtuldu.",
   kaynak:"Hansard, 'Prime Minister's Announcement' (HC Deb 3 Dec 1925) https://api.parliament.uk/historic-hansard/commons/1925/dec/03/prime-ministers-announcement : anlaşma bir saat önce imzalandı, 3 Aralık 1925 tarihli (özet)" },
 
-{ kimlik:"m-017797","toprak":true,  t:"1925-12-05",
+{ kimlik:"m-017797", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  t:"1925-12-05",
   b:"Medine Suudiler'e teslim oldu",
   tur:"toprak-kayip",
   onem:3,
@@ -399,7 +399,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Medine", yer_id:"Medine",
   yer_kon:[24.47, 39.61],
   d:"Ürdün ve Irak sınırları konusunda İngilizler'le anlaştıktan sonra Abdülazîz, Hâşimîler'in elinde kalan Medine'yi aldı.",
-  kaynak: "Toynbee, Survey of International Affairs 1925, c. I: The Islamic World (Oxford, 1927), s. 306: Medine 5 Aralık 1925'te teslim oldu (OKUNDU); aynı serinin Chronology eki s. 6: 6 Aralık · gezi-arap4 30.12.2026 · önceki: TDV İslâm Ansiklopedisi 'ABDÜLAZÎZ b. SUÛD' https://islamansiklopedisi.org.tr/abdulaziz-b-suud : \"Ürdün ve Irak sınırları ile ilgili olarak İngilizler’le anlaşmalar yaptıktan sonra, Hâşimîler’in elinde kalan şehirlerden Medine (5 Aralık 1925) ve Cidde’yi de (22 Aralık) aldı.\"", ic_not_d: "Çift teyit: TDV ve Survey 1925 aynı günü verir." },
+  kaynak: "Toynbee, Survey of International Affairs 1925, c. I: The Islamic World (Oxford, 1927), s. 306: Medine 5 Aralık 1925'te teslim oldu (OKUNDU); aynı serinin Chronology eki s. 6: 6 Aralık · önceki: TDV İslâm Ansiklopedisi 'ABDÜLAZÎZ b. SUÛD' https://islamansiklopedisi.org.tr/abdulaziz-b-suud : \"Ürdün ve Irak sınırları ile ilgili olarak İngilizler’le anlaşmalar yaptıktan sonra, Hâşimîler’in elinde kalan şehirlerden Medine (5 Aralık 1925) ve Cidde’yi de (22 Aralık) aldı.\"", ic_not_d: "Çift teyit: TDV ve Survey 1925 aynı günü verir." },
 
 { kimlik:"m-017798","toprak":false,  t:"1925-12-17",
   b:"Türk-Sovyet Dostluk ve Saldırmazlık Antlaşması imzalandı",
@@ -1940,7 +1940,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"TDV İA 'Bulgaristan' https://islamansiklopedisi.org.tr/bulgaristan : \"19 Mayıs 1934’te ... Zveno adlı faşizan kuruluşla birlikte eyleme geçerek bir darbe yaptı\" · LoC Country Study Bulgaria 'The Crises of the 1930s' http://countrystudies.us/bulgaria/16.htm (özet)",
   ic_not_d:"1935 kraliyet diktatörlüğü yalnız YIL olarak var (USHMM 'In 1935, Boris established a royal dictatorship') — ayrı madde yazılmadı." },
 
-{ kimlik:"m-017923","toprak":true,  t:"1934-05-20",
+{ kimlik:"m-017923", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  t:"1934-05-20",
   b:"Tâif Antlaşması: Suudi-Yemen savaşı bitti, Necran ve Cîzân Suudi kaldı",
   tur:"antlasma",
   onem:4,
@@ -1952,7 +1952,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Tâif", yer_id:"Tâif",
   yer_kon:[21.27, 40.42],
   d:"1934 Suudi-Yemen savaşından sonra Abdülazîz ile İmam Yahyâ arasında imzalanan antlaşma savaş hâlini sona erdirdi ve sınırı çizdi; Necran ve Cîzân Suudi Arabistan'a katıldı, Suudi kuvvetleri işgal ettikleri Hudeyde'den çekildi. Antlaşma 22 Haziran 1934'te onayların değişimiyle yürürlüğe girdi.",
-  kaynak: "UN Treaty Collection kaydı 30.12.2026'da yeniden açıldı: Cidde, 20 Mayıs 1934 · Western Arabia and the Red Sea (B.R. 527, 1946), s. 302: savaş Şubat 1934'te başladı, Mayıs'taki antlaşmayla ihtilaflı şerit Suûdî krallığına katıldı (OKUNDU) · gezi-arap4 30.12.2026 · önceki: UN Treaty Collection 'Treaty of Islamic friendship and Arab brotherhood (Treaty of Taif) between the Kingdom of Saudi Arabia and the Kingdom of Yemen' https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800667a7 (özet: 'Jeddah, 20 May 1934'; yürürlük '22 June 1934') · TDV 'SUUDİ ARABİSTAN' https://islamansiklopedisi.org.tr/suudi-arabistan (özet: 1934 Tâif Antlaşması'yla Necran ve Cîzân Suudi topraklarına katıldı) · Encyclopedia of the Modern Middle East and North Africa, 'Ta'if, Treaty of al-' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/taif-treaty-al (özet: Hudeyde'den çekilme, Mayıs 1934)",
+  kaynak: "UN Treaty Collection kaydı 30.12.2026'da yeniden açıldı: Cidde, 20 Mayıs 1934 · Western Arabia and the Red Sea (B.R. 527, 1946), s. 302: savaş Şubat 1934'te başladı, Mayıs'taki antlaşmayla ihtilaflı şerit Suûdî krallığına katıldı (OKUNDU) · önceki: UN Treaty Collection 'Treaty of Islamic friendship and Arab brotherhood (Treaty of Taif) between the Kingdom of Saudi Arabia and the Kingdom of Yemen' https://treaties.un.org/Pages/showDetails.aspx?objid=08000002800667a7 (özet: 'Jeddah, 20 May 1934'; yürürlük '22 June 1934') · TDV 'SUUDİ ARABİSTAN' https://islamansiklopedisi.org.tr/suudi-arabistan (özet: 1934 Tâif Antlaşması'yla Necran ve Cîzân Suudi topraklarına katıldı) · Encyclopedia of the Modern Middle East and North Africa, 'Ta'if, Treaty of al-' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/taif-treaty-al (özet: Hudeyde'den çekilme, Mayıs 1934)",
   ic_not_d:"UNTC kaydı akit yerini 'Jeddah' veriyor; antlaşmanın adı ve Encyclopedia.com Tâif diyor — yer çelişkisi, kamera Tâif'e kondu. Savaşın başlama günü kaynakta bulunamadı, ayrı madde yazılmadı." },
 
 { kimlik:"m-017924","toprak":true,  t:"1934-05-24",
@@ -6110,7 +6110,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Greek National Documentation Centre (EKT) searchculture.gr 'Liberation' https://www.searchculture.gr/aggregator/portal/thematicCollections/liberation?language=en : \"On October 12, 1944, at 11 a.m., Athens was liberated from the German Occupation.\" · TDV İA 'Yunanistan': \"Alman orduları Ekim 1944’te Yunanistan’ı terketti\"",
   ic_not_d:"Anakaranın tamamen boşaltılma günü açılan akademik kaynakta yok." },
 
-{ kimlik:"m-018387","toprak":false,  t:"1944-10-18",
+{ kimlik:"m-018387", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] EKT searchculture.gr 'Liberation' https://www.searchculture.gr/aggregator/portal/thematicCollections/liberation?language=en : fotoğraf künyesi (özet): 18 Ekim, Papandreu Akropolis'e bayrak çekiyor","toprak":false,  t:"1944-10-18",
   b:"Papandreu hükümeti Atina'ya döndü, Akropolis'e bayrak çekildi",
   tur:"siyaset",
   onem:2,
@@ -6122,7 +6122,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Atina", yer_id:"Atina",
   yer_kon:[37.97, 23.73],
   d:"Sürgündeki Yunan hükümeti Başbakan Georgios Papandreu ile Atina'ya döndü; kurtuluş kutlamalarında Akropolis'e Yunan bayrağı çekildi. Yasal hükümetin başkente dönüşü işgal döneminin idarî sonudur.",
-  kaynak:"EKT searchculture.gr 'Liberation' https://www.searchculture.gr/aggregator/portal/thematicCollections/liberation?language=en : fotoğraf künyesi (özet): 18 Ekim, Papandreu Akropolis'e bayrak çekiyor",
+  kaynak:"EKT searchculture.gr 'Liberation' https://www.searchculture.gr/aggregator/portal/thematicCollections/liberation?language=en : fotoğraf devlet kaydı (özet): 18 Ekim, Papandreu Akropolis'e bayrak çekiyor",
   ic_not_d:"Hükümetin dönüş günü yalnız fotoğraf künyesinden; ayrı akademik teyit bulunamadı." },
 
 { kimlik:"m-018388","toprak":false,  t:"1944-10-19",
@@ -6510,7 +6510,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Encyclopedia of Latin American History and Culture 'Arévalo Bermejo, Juan José (1904–1990)' https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/arevalo-bermejo-juan-jose-1904-1990 : 15 Mart 1945 göreve başladı (özet) · ELAHC 'Guatemala, Constitutions' : Mart 1945 anayasa (özet)",
   ic_not_d:"Anayasanın yürürlük günü (arama özetinde 13 Mart) açılan sayfada gün olarak yok; d'de yalnız 'Mart 1945' yazıldı." },
 
-{ kimlik:"m-018435","toprak":false,  t:"1945-03-22",
+{ kimlik:"m-018435", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV İslâm Ansiklopedisi 'ARAP BİRLİĞİ' https://islamansiklopedisi.org.tr/arap-birligi : \"Birliğin amacı 25 Eylül 1944’te imzalanan İskenderiye Protokolü ile ortaya konulmuş ve 22 Mart 1945’te yirmi esas ve üç ek maddeden oluşan Arap Birliği Antlaşması imzalanmıştır.\" ; kurucu üyeler TDV Lübnan maddesinin ilişkili madde künyesinden (özet)","toprak":false,  t:"1945-03-22",
   b:"Arap Birliği Antlaşması imzalandı",
   tur:"antlasma",
   onem:4,
@@ -6522,7 +6522,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Kahire", yer_id:"Kahire",
   yer_kon:[30.04, 31.24],
   d:"25 Eylül 1944 İskenderiye Protokolü'nün ardından Mısır, Suudi Arabistan, Irak, Ürdün, Suriye, Lübnan ve Yemen Arap Birliği Antlaşması'nı imzaladı. Suriye ve Lübnan hâlâ Fransız askerî varlığı altındayken bağımsız devlet olarak kurucu üyeler arasında yer aldı.",
-  kaynak:"TDV İslâm Ansiklopedisi 'ARAP BİRLİĞİ' https://islamansiklopedisi.org.tr/arap-birligi : \"Birliğin amacı 25 Eylül 1944’te imzalanan İskenderiye Protokolü ile ortaya konulmuş ve 22 Mart 1945’te yirmi esas ve üç ek maddeden oluşan Arap Birliği Antlaşması imzalanmıştır.\" ; kurucu üyeler TDV Lübnan maddesinin ilişkili madde künyesinden (özet) · https://countrystudies.us/jordan/9.htm",
+  kaynak:"TDV İslâm Ansiklopedisi 'ARAP BİRLİĞİ' https://islamansiklopedisi.org.tr/arap-birligi : \"Birliğin amacı 25 Eylül 1944’te imzalanan İskenderiye Protokolü ile ortaya konulmuş ve 22 Mart 1945’te yirmi esas ve üç ek maddeden oluşan Arap Birliği Antlaşması imzalanmıştır.\"; kurucu üyeler TDV Lübnan maddesinin ilişkili madde devlet kaydından (özet) · https://countrystudies.us/jordan/9.htm",
   ic_not_d:"İmza yeri (Kahire) TDV cümlesinde yok. Yemen imzayı Mayıs 1945'te atmış olabilir — ölçülmedi; TDV Yemen maddesi yalnız '1945'te üye oldu' der." },
 
 { kimlik:"m-018436","toprak":false,  t:"1945-03-27",

@@ -70,10 +70,10 @@ window.KRONOLOJI_COK_FAS = [
   ic_not_ham_gun:"946/1539 (TDV gün vermez; `fas` \"1539-1540\" der)", gun:"946/1539 (yalnız yıl biliniyor)",
   ic_not_d:"ODAK: Sâdî merkezi (Merakeş · Sûs) — odak bölge temsilidir (TDV olay yerini şehir adıyla vermez)" },
 
-{ kimlik:"m-011116","toprak":true,  t: "1545-09-01", b:"Vâdidernâ Savaşı: Vattâsî sultanı Sâdîlere esir düştü", tur:"savas", onem:4, dunya:1, kapsam:"ic",
+{ kimlik:"m-011116", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  t: "1545-09-01", b:"Vâdidernâ Savaşı: Vattâsî sultanı Sâdîlere esir düştü", tur:"savas", onem:4, dunya:1, kapsam:"ic",
   etiket:["savas","hanedan","konu-askeri"], yer_id: "Benî Mellâl", taraflar:["merini","sadi"],
   d: "1536 sınır antlaşması kısa sürdü; Sâdîler Fas'ın tamamını almak için yeniden saldırdı. Tâdlâ'daki Vâdidernâ'da yenilen Vattâsî sultanı Ebü'l-Abbas Ahmed esir alındı, Tâdlâ kaleleri Sa'dîlere geçti ve Vattâsîler iki yıllık bir fetret yaşadı. Bu yenilgi 1549'da Fas şehrinin düşüşünün önünü açtı.",
-  kaynak: "Castries, Les Sources inédites de l'Histoire du Maroc, Espagne I (Paris, 1921), s. 124 n.: Vâdidernâ savaşı Eylül 1545 (OKUNDU); Cour 1904: savaş Fiştâle yakınında oldu, ardından bütün Tâdlâ kaleleri teslim oldu (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV `vattasiler`: \"Vâdidernâ’da meydana gelen savaşta yenilgiye uğrayan Ebü’l-Abbas Ahmed, Sa‘dî Sultanı Mevlây Muhammed eş-Şeyh el-Mehdî’ye esir düştü (952/1545).\"",
+  kaynak: "Castries, Les Sources inédites de l'Histoire du Maroc, Espagne I (Paris, 1921), s. 124 n.: Vâdidernâ savaşı Eylül 1545 (OKUNDU); Cour 1904: savaş Fiştâle yakınında oldu, ardından bütün Tâdlâ kaleleri teslim oldu (OKUNDU) · önceki: TDV `vattasiler`: \"Vâdidernâ’da meydana gelen savaşta yenilgiye uğrayan Ebü’l-Abbas Ahmed, Sa‘dî Sultanı Mevlây Muhammed eş-Şeyh el-Mehdî’ye esir düştü (952/1545).\"",
   gun: "Eylül 1545 (yalnız ay)",
   ic_not_d: "Vâdidernâ Tâdlâ'dadır (Fiştâle yakını); önceki odak Dr'a vadisi yanlıştı.", kesinlik: "ay" },
 
@@ -83,10 +83,10 @@ window.KRONOLOJI_COK_FAS = [
   kaynak:"TDV `fas`: \"Tilimsân şehrini zaptedip (1550) buradaki Türkler’i Cezayir’e sürdü.\"",
   gun:"1550 (TDV gün vermez)" },
 
-{ kimlik:"m-011699","toprak":true,  odak_yer:["Merakeş","Advâr (Tuvât)"], t: "1581-02-05", b: "Ahmed el-Mansûr Tuvât ve Gûrâre'yi fethetti", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
+{ kimlik:"m-011699", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap4 30.12.2026","toprak":true,  odak_yer:["Merakeş","Advâr (Tuvât)"], t: "1581-02-05", b: "Ahmed el-Mansûr Tuvât ve Gûrâre'yi fethetti", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
   etiket:["toprak-kazanc","konu-askeri"], yer_id: "Advâr (Tuvât)", odak_kimlik:"sadi", taraflar:["sadi"],
   d: "Fas'tan dönen Ahmed el-Mansûr, bir süredir hiçbir düzenli iktidara bağlı olmayan Tuvât ve Gûrâre vahalarına ordu gönderdi. Merakeş'ten yetmiş günde varan birlikler birkaç günlük çarpışmadan sonra halkı boyun eğdirdi. Bu sefer, on yıl sonraki Sudan (Songay) seferinin ön adımı oldu.",
-  kaynak: "el-Ufrânî, Nozhet-elhâdi (çev. Houdas, 1889), s. 154-155: Tuvât ve Tîgûrârîn 989'da alındı (OKUNDU) · gezi-arap4 30.12.2026 · önceki: TDV `ahmed-el-mansur`: \"Sahra üzerine büyük bir ordu sevkederek burayı hâkimiyeti altına alması (1581)\"",
+  kaynak: "el-Ufrânî, Nozhet-elhâdi (çev. Houdas, 1889), s. 154-155: Tuvât ve Tîgûrârîn 989'da alındı (OKUNDU) · önceki: TDV `ahmed-el-mansur`: \"Sahra üzerine büyük bir ordu sevkederek burayı hâkimiyeti altına alması (1581)\"",
   gun: "989 / 1581 (yalnız yıl)",
   ic_not_d: "Gün: hicrî 989 ile 1581'in kesişiminin ilk günü. Tîdîkelt, Reggân ve Sâvre haritada Tuvât'a bağlanır (beyanlı).", kesinlik: "yil" },
 
@@ -129,8 +129,8 @@ window.KRONOLOJI_COK_FAS = [
 { kimlik:"m-012713","toprak":true,  t:"1668-07-01", b:"Mevlây Reşîd Merakeş'i Şebbâne kabilesinden aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
   etiket:["toprak-kazanc","konu-askeri"], yer_id:"Merakeş", taraflar:["fas"],
   d:"Son Sâdî sultanını 1659'da öldürüp Merakeş'e yerleşen Şebbâne kabilesinin yönetimine Reşîd son verdi. Güneyin başşehri de alınınca Fas ile Merakeş, Sâdîler'in bölünmesinden beri ilk kez aynı hükümdarın eline geçti.",
-  kaynak:"KARAR (koordinatör, 30.12.2026; hakemli karar): 1668. E. Mercier, Histoire de l'Afrique septentrionale III (Paris, 1891), s. 270-271: Reşîd Dilâ'yı aldıktan sonra (24 Haziran 1668) Merakeş'e yürüdü, şehre savaşsız girdi, Fas'a dönüp yıl sonunda yeniden sefere çıktı; Meakin, The Moorish Empire (Londra, 1899), s. 138: 1668; el-İfrânî, Nozhet-Elhâdi (çev. Houdas, 1889), böl. 75 ve 79: 1079 H. (11.06.1668-31.05.1669), Dilâ'dan hemen sonra (OKUNDU). Gün ve ay metinlerde yok: Temmuz 1668, Dilâ'dan sonraki ilk ay başıdır (BEYANLI). TDV 1080/1669 verir (CELISKI-DEFTERI) · gezi-arap5 30.12.2026 · önceki: TDV `mevlay-resid`: \"1080’de (1669) Şebbâne kabilesinin yönetimindeki Merakeş üzerine giderek bu önemli şehri de ele geçirdi\"",
-  gun:"1668 (Haziran sonundan sonra; gün ve ay bilinmiyor)","kesinlik":"yil","ic_not":"Çelişki: TDV 1080/1669; Mercier III s. 271, Meakin s. 138 ve Nozhet (1079 H.) 1668. Karar 1668. Üç kaynağın birbirinden bağımsızlığı tam değil: Mercier Nozhet'i kullanır."},
+  kaynak:"KARAR (hakemli karar): 1668. E. Mercier, Histoire de l'Afrique septentrionale III (Paris, 1891), s. 270-271: Reşîd Dilâ'yı aldıktan sonra (24 Haziran 1668) Merakeş'e yürüdü, şehre savaşsız girdi, Fas'a dönüp yıl sonunda yeniden sefere çıktı; Meakin, The Moorish Empire (Londra, 1899), s. 138: 1668; el-İfrânî, Nozhet-Elhâdi (çev. Houdas, 1889), böl. 75 ve 79: 1079 H. (11.06.1668-31.05.1669), Dilâ'dan hemen sonra (OKUNDU). Gün ve ay metinlerde yok: Temmuz 1668, Dilâ'dan sonraki ilk ay başıdır. TDV 1080/1669 verir · önceki: TDV `mevlay-resid`: \"1080’de (1669) Şebbâne kabilesinin yönetimindeki Merakeş üzerine giderek bu önemli şehri de ele geçirdi\"",
+  gun:"1668 (Haziran sonundan sonra; gün ve ay bilinmiyor)","kesinlik":"yil","ic_not":"Çelişki: TDV 1080/1669; Mercier III s. 271, Meakin s. 138 ve Nozhet (1079 H.) 1668. Karar 1668. Üç kaynağın birbirinden bağımsızlığı tam değil: Mercier Nozhet'i kullanır. | [01.01.2027: kaynak alanından taşınan çalışma notu] KARAR (koordinatör, 30.12.2026; hakemli karar): 1668. E. Mercier, Histoire de l'Afrique septentrionale III (Paris, 1891), s. 270-271: Reşîd Dilâ'yı aldıktan sonra (24 Haziran 1668) Merakeş'e yürüdü, şehre savaşsız girdi, Fas'a dönüp yıl sonunda yeniden sefere çıktı; Meakin, The Moorish Empire (Londra, 1899), s. 138: 1668; el-İfrânî, Nozhet-Elhâdi (çev. Houdas, 1889), böl. 75 ve 79: 1079 H. (11.06.1668-31.05.1669), Dilâ'dan hemen sonra (OKUNDU). Gün ve ay metinlerde yok: Temmuz 1668, Dilâ'dan sonraki ilk ay başıdır (BEYANLI). TDV 1080/1669 verir (CELISKI-DEFTERI) ¦ gezi-arap5 30.12.2026"},
 
 { kimlik:"m-012723","toprak":true,  odak_yer:["Tarûdant","Merakeş"], t:"1670-01-01", b:"Sûs'un alınmasıyla bütün Mağrib-i Aksâ Mevlây Reşîd'in elinde birleşti", tur:"birlesme", onem:5, dunya:2, kapsam:"ic",
   etiket:["birlesme","toprak-kazanc","konu-siyasi"], yer_id:"", odak_kimlik:"fas", taraflar:["fas"],
@@ -292,17 +292,17 @@ window.KRONOLOJI_COK_FAS = [
   kaynak:"TDV `abdulaziz-el-alevi`: \"Ancak, 7 Nisan 1906 tarihli konferans kararlarının Avrupa devletlerinin arzularına boyun eğmek şeklinde yorumlanmış olması\" · TDV `fas`: \"İspanya’nın Algeciras (Cezîretülhadrâ) şehrinde toplanan konferansta büyük bir zafer kazandı (Ocak 1906).\"",
   gun:"7 Nisan 1906 (kararların tarihi; konferans Ocak 1906'da toplandı)" },
 
-{ kimlik:"m-016714","toprak":true,  t:"1907-03-30", b:"Fransa Vecde'yi işgal etti", tur:"isgal", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-016714", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap5 30.12.2026","toprak":true,  t:"1907-03-30", b:"Fransa Vecde'yi işgal etti", tur:"isgal", onem:4, dunya:2, kapsam:"dis",
   etiket:["isgal","konu-askeri"], yer_id:"Vecde (Oujda)", taraflar:["fas"],
   d:"Merakeş'te bir Fransız doktorunun öldürülmesini bahane eden Fransa, birkaç gün içinde Cezayir sınırındaki Vecde'yi işgal etti. Bu, Algeciras sonrasında Fas topraklarına yapılan ilk doğrudan Fransız askerî müdahalesiydi.",
-  kaynak:"Augustin Bernard, Le Maroc (3. bs., Paris, 1916), s. 332: Vecde Mart 1907'de işgal edildi; Morel, Morocco in Diplomacy (1912): 30 Mart 1907 tarihli Fransız beyanı işgalden sonradır (OKUNDU). Gün en geç sınırdır · gezi-arap5 30.12.2026 · önceki: TDV `fas`: \"Bir Fransız doktorunun öldürülmesini (19 Mart 1907) fırsat bilen Fransa olaydan birkaç gün sonra Vücde şehrini işgal etti\"",
+  kaynak:"Augustin Bernard, Le Maroc (3. bs., Paris, 1916), s. 332: Vecde Mart 1907'de işgal edildi; Morel, Morocco in Diplomacy (1912): 30 Mart 1907 tarihli Fransız beyanı işgalden sonradır (OKUNDU). Gün en geç sınırdır · önceki: TDV `fas`: \"Bir Fransız doktorunun öldürülmesini (19 Mart 1907) fırsat bilen Fransa olaydan birkaç gün sonra Vücde şehrini işgal etti\"",
   gun:"Mart 1907 — 19 Mart'taki cinayetten 'birkaç gün sonra' (TDV işgal gününü vermez)",
   ic_not_d:"işgal katmanı bu dalda yazıldı; Koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür" },
 
-{ kimlik:"m-016717","toprak":true,  t:"1907-08-05", b:"Fransa Dârülbeyzâ'yı (Kazablanka) bombalayıp işgal etti", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-016717", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap5 30.12.2026","toprak":true,  t:"1907-08-05", b:"Fransa Dârülbeyzâ'yı (Kazablanka) bombalayıp işgal etti", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","konu-askeri"], yer_id:"Dârülbeyzâ (Anfa)", taraflar:["fas"],
   d:"Liman işlerinde çalışan Avrupalı işçilerle Şâviye kabilesi mensupları arasındaki çatışmada dokuz Avrupalının öldürülmesi üzerine Fransa şehri bombaladı ve karaya asker çıkardı. Fransızlar oradan güneye yayılarak Şâviye topraklarını fiilen işgal etti; işgal 1912 himayesine bağlandı.",
-  kaynak:"Augustin Bernard, Le Maroc (3. bs., Paris, 1916), s. 336: dokuz Avrupalı 30 Temmuz 1907'de öldürüldü, deniz birliği 5 Ağustos'ta karaya çıktı, General Drude şehri 7 Ağustos'ta kurtardı (OKUNDU). TDV'nin 30 Temmuz'u cinayetin günüdür · gezi-arap5 30.12.2026 · önceki: TDV `abdulaziz-el-alevi`: \"Kazablanka’da ise dokuz Avrupalı işçinin öldürülmesini bahane ederek Kazablanka’yı işgal ettiler (30 Temmuz 1907).\"",
+  kaynak:"Augustin Bernard, Le Maroc (3. bs., Paris, 1916), s. 336: dokuz Avrupalı 30 Temmuz 1907'de öldürüldü, deniz birliği 5 Ağustos'ta karaya çıktı, General Drude şehri 7 Ağustos'ta kurtardı (OKUNDU). TDV'nin 30 Temmuz'u cinayetin günüdür · önceki: TDV `abdulaziz-el-alevi`: \"Kazablanka’da ise dokuz Avrupalı işçinin öldürülmesini bahane ederek Kazablanka’yı işgal ettiler (30 Temmuz 1907).\"",
   gun:"5 Ağustos 1907",
   celiski:"TDV `abdulaziz-el-alevi`: \"Kazablanka’yı işgal ettiler (30 Temmuz 1907)\" || TDV `fas`: \"Nisan 1907’den itibaren Dârülbeyzâ civarında bulunan Fransızlar güneye doğru yayılarak\"",
   ic_not_d:"işgal katmanı bu dalda yazıldı; Koşu 1228'e yetişmedi, 1228'den sonraki ilk tam koşuda görünür" },
@@ -347,10 +347,10 @@ window.KRONOLOJI_COK_FAS = [
   gun:"7 Eylül 1912",
   ic_not_d:"HARİTADA KARŞILIĞI YOK (OCAK_NOTU)." },
 
-{ kimlik:"m-016889","toprak":true,  t:"1913-02-19", b:"İspanya Tıtvân ve çevresini işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-016889", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap5 30.12.2026","toprak":true,  t:"1913-02-19", b:"İspanya Tıtvân ve çevresini işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
   etiket:["isgal","konu-askeri"], yer_id:"Tıtvân (Tetuan)", taraflar:["fas"],
   d:"İspanya, himaye antlaşmasıyla kendisine bırakılan kuzey bölgesinin merkezi Tıtvân'ı ve çevresini işgal etti. Aynı yıl şehir, sultanın Kuzey Mağrib vekili Mevlây Mehdî b. İsmâil'in idaresine verildi; İspanyol bölgesinin merkezi olarak 1956'ya dek kaldı.",
-  kaynak:"Augustin Bernard, Le Maroc (3. bs., Paris, 1916), s. 367: General Alfau 19 Şubat 1913'te Tıtvân'a çatışmasız girdi (OKUNDU) · gezi-arap5 30.12.2026 · önceki: TDV `titvan`: \"İspanya 1913’te Tıtvân dahil bölgeyi tekrar işgal etti.\"",
+  kaynak:"Augustin Bernard, Le Maroc (3. bs., Paris, 1916), s. 367: General Alfau 19 Şubat 1913'te Tıtvân'a çatışmasız girdi (OKUNDU) · önceki: TDV `titvan`: \"İspanya 1913’te Tıtvân dahil bölgeyi tekrar işgal etti.\"",
   gun:"19 Şubat 1913",
   ic_not_d:"Himaye bölgesi 27 Kasım 1912'den beri haritada İspanyol; bu gün şehre giriştir." }
 

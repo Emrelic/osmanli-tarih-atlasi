@@ -6337,3 +6337,4 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-AFRIKA1912B-0101-10 (açılamadı): m-030943, 21 Ekim 1974 Lourenço Marques olayları ve ölü sayısı; Cahen makalesi (impactum-journals.uc.pt) bağlantı vermedi.
 - [ ] B-AFRIKA1912B-0101-11 (bulunamadı): Fulbert Youlou'nun ilk devlet başkanlığı bilgisi silinen m-030460'taydı; kaynağı zayıf olduğundan m-018658'e taşınmadı.
 - [ ] B-AFRIKA1912B-0101-12 (gelmedi): EMRELIC 341-425 ve UMIT 271-340; bu pakette yok.
+- [ ] B-KAYNAKNOT-0101-PREVEZE (denenmedi): m-011026 (Preveze, 28 Eylül 1538) maddeye özel kaynak taşımıyor; TDV preveze-deniz-muharebesi, 02.01 00:30 sonrası okunacak.

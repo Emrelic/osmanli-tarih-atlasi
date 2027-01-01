@@ -70,11 +70,11 @@ window.KRONOLOJI_GURCISTAN = [
   d:"IV. David, Kıpçak müttefikleriyle birlikte Tiflis yakınlarındaki Didgori'de büyük bir Selçuklu-Türkmen koalisyon ordusunu ağır bir yenilgiye uğrattı. Gürcü tarihyazımında bu zafer \"Tanrısal Zafer\" (Dzlevai Sakvirveli) olarak anılır ve krallığın bölgesel bir güce dönüşmesinin dönüm noktasıdır.",
   kaynak:"TDV İslâm Ansiklopedisi, «gurcistan» (islamansiklopedisi.org.tr/gurcistan): Gürcüler 12 Ağustos 1121'de Didgori yakınında savaştı" },
 
-{ kimlik:"m-005363","toprak":true,  t:"1122-01-01", b:"Tiflis'in alınıp başkent yapılması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-005363", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] devletler.js gurcistan künyesi (TDV)","toprak":true,  t:"1122-01-01", b:"Tiflis'in alınıp başkent yapılması", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Tiflis",
   d:"Didgori zaferinin ardından IV. David, dört buçuk asırdır Müslüman bir emirliğin elinde bulunan Tiflis'i alarak şehri Gürcistan Krallığı'nın başkenti yaptı; şehir bundan böyle krallığın idari ve dinî merkezi olarak kalacaktı.",
-  kaynak:"devletler.js gurcistan künyesi (TDV)" },
+  kaynak:"atlasın gurcistan kaydı (TDV)" },
 
 { kimlik:"m-006082","toprak":true,  t:"1184-01-01", b:"Kraliçe Tamar tahta çıktı — altın çağ başladı", tur:"hukumdar", onem:5, dunya:3, kapsam:"ic",
   etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"],
@@ -143,21 +143,21 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["siyaset","kurulus","konu-siyasi"],
   yer_id:"Kutaisi",
   d:"Gürcistan Krallığı'nın bölünmesiyle Kutaisi merkezli batı Gürcü krallığı İmereti ayrı bir siyasi varlık olarak doğdu; Kartli-Kaheti'nin aksine 1810'a kadar bağımsızlığını (giderek zayıflayan biçimde) sürdürecekti.",
-  kaynak:"devletler.js imereti künyesi (bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak)", ic_not:"17.12 EMRELIC K5-KALAN [teyit]: İlk kaynak üç krallığa bölünmenin 1490-91'de kesinleştiğini, Iranica 15. yüzyıl sonunda Kartli, Kaheti, İmereti'ye bölündüğünü yazıyor; atlas yılı uyumlu. İlk maddenin yayın adı sayfadan doğrulanmadı. [k2: Encyclopaedia Iranica, 'Georgia ii. History of Iranian-Georgian Relations', https://www.iranicaonline.org/articles/georgia-ii-history/]" },
+  kaynak:"atlasın imereti kaydı (bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak)", ic_not:"17.12 EMRELIC K5-KALAN [teyit]: İlk kaynak üç krallığa bölünmenin 1490-91'de kesinleştiğini, Iranica 15. yüzyıl sonunda Kartli, Kaheti, İmereti'ye bölündüğünü yazıyor; atlas yılı uyumlu. İlk maddenin yayın adı sayfadan doğrulanmadı. [k2: Encyclopaedia Iranica, 'Georgia ii. History of Iranian-Georgian Relations', https://www.iranicaonline.org/articles/georgia-ii-history/] | [01.01.2027: kaynak alanından taşınan çalışma notu] devletler.js imereti künyesi (bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak)" },
 
-{"kimlik":"m-011281","toprak":true,"odak_yer":["Amasya","Kutaisi","Tiflis"],"t":"1555-05-29","b":"Amasya Antlaşması — Gürcistan'ın Osmanlı-Safevî nüfuz bölgelerine bölünmesi","tur":"antlasma","onem":5,"dunya":3,"kapsam":"dis","etiket":["antlasma","diplomasi","toprak","konu-askeri","konu-diplomasi"],"yer_id":"","kapsam_genis":true,"devletler":["OSMANLI","safevi","imereti","megrelya-prensligi","guria-prensligi","gurcistan"],"d":"Osmanlı ile Safevî arasındaki ilk resmî barış antlaşması Gürcistan'ı da taksim etti: batısı (İmereti, Megrelya/Dadyan, Güryel ve Kartli'nin bir kısmı) Osmanlı, doğusu (Kaheti ve Kartli'nin çoğu) Safevî nüfuz bölgesi sayıldı. Gürcü tarafının hiç katılmadığı bu taksim, ülkenin kendi rızası dışında iki imparatorluk arasında paylaşılmasının ilk resmî belgesidir.","kaynak":"amasya-antlasmasi (TDV, zaten doğrulanmış — bkz. data/kronoloji_iran.js)","ic_not_birlesim":"KIRIM-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-025250 1555-05-29 «Amasya Barışı ile Osmanlı-Safevî nüfuz bölgelerine bölündü» (devletler.js)"},
+{"kimlik":"m-011281", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] amasya-antlasmasi (TDV, zaten doğrulanmış — bkz. data/kronoloji_iran.js)","toprak":true,"odak_yer":["Amasya","Kutaisi","Tiflis"],"t":"1555-05-29","b":"Amasya Antlaşması — Gürcistan'ın Osmanlı-Safevî nüfuz bölgelerine bölünmesi","tur":"antlasma","onem":5,"dunya":3,"kapsam":"dis","etiket":["antlasma","diplomasi","toprak","konu-askeri","konu-diplomasi"],"yer_id":"","kapsam_genis":true,"devletler":["OSMANLI","safevi","imereti","megrelya-prensligi","guria-prensligi","gurcistan"],"d":"Osmanlı ile Safevî arasındaki ilk resmî barış antlaşması Gürcistan'ı da taksim etti: batısı (İmereti, Megrelya/Dadyan, Güryel ve Kartli'nin bir kısmı) Osmanlı, doğusu (Kaheti ve Kartli'nin çoğu) Safevî nüfuz bölgesi sayıldı. Gürcü tarafının hiç katılmadığı bu taksim, ülkenin kendi rızası dışında iki imparatorluk arasında paylaşılmasının ilk resmî belgesidir.","kaynak":"amasya-antlasmasi (TDV)","ic_not_birlesim":"KIRIM-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-025250 1555-05-29 «Amasya Barışı ile Osmanlı-Safevî nüfuz bölgelerine bölündü» (devletler.js)"},
 
-{ kimlik:"m-011652","toprak":false,  t:"1578-08-09", b:"Çıldır Zaferi — Osmanlı ordusu Safevî kuvvetlerini yendi", tur:"savas", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-011652", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] cildir-savasi (TDV, zaten doğrulanmış — bkz. data/olaylar_ek2.js) + ahiska (TDV — 'Ahıska atabegleri, Lala Mustafa Paşa’nın Çıldır Savaşı (1578) sonunda Osmanlı idaresine girdiler')","toprak":false,  t:"1578-08-09", b:"Çıldır Zaferi — Osmanlı ordusu Safevî kuvvetlerini yendi", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"],
   yer_id:"Ardahan",
   d:"Lala Mustafa Paşa ve Özdemiroğlu Osman Paşa komutasındaki Osmanlı ordusu Safevî kuvvetlerini Çıldır'da ağır bir yenilgiye uğrattı. Bu zafer Kafkasya'nın kapılarını Osmanlı'ya açtı; on beş gün içinde Tiflis'in fethi ve Ahıska atabegliğinin Osmanlı idaresine girmesiyle sonuçlandı.",
-  kaynak:"cildir-savasi (TDV, zaten doğrulanmış — bkz. data/olaylar_ek2.js) + ahiska (TDV — 'Ahıska atabegleri, Lala Mustafa Paşa’nın Çıldır Savaşı (1578) sonunda Osmanlı idaresine girdiler')" },
+  kaynak:"cildir-savasi (TDV) + ahiska (TDV — 'Ahıska atabegleri, Lala Mustafa Paşa’nın Çıldır Savaşı (1578) sonunda Osmanlı idaresine girdiler')" },
 
-{ kimlik:"m-011655","toprak":true,  t:"1578-08-24", b:"Tiflis'in Lala Mustafa Paşa tarafından fethi", tur:"fetih", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-011655", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `gurcistan`: \"24 Ağustos’ta Tiflis şehrini savaşsız ele geçirdiler\" (künyedeki mükerrer maddeden taşındı; birebirliği sınandı; önceki tırnaklı özetleme TDV gövdesinde birebir YOKTU, kaldırıldı); D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı","toprak":true,  t:"1578-08-24", b:"Tiflis'in Lala Mustafa Paşa tarafından fethi", tur:"fetih", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","fetih","konu-askeri"],
   yer_id:"Tiflis",
   d:"Çıldır zaferinden on beş gün sonra Lala Mustafa Paşa'nın kuvvetleri Tiflis'e girdi; şehir 1603'e kadar sürecek yirmi beş yıllık bir Osmanlı idaresine girdi. Bu, Ferhad Paşa Antlaşması'na (1590) giden on iki yıllık savaşın açılış hamlesidir.",
-  kaynak:"TDV `tiflis`: \"Lala Mustafa Paşa kumandasındaki Osmanlı ordusu 24 Ağustos’ta Tiflis’e ulaştı ve boşaltılmış kaleyi ele geçirdi.\" (1578) · TDV `gurcistan`: \"24 Ağustos’ta Tiflis şehrini savaşsız ele geçirdiler\" (künyedeki mükerrer maddeden taşındı; birebirliği sınandı; önceki tırnaklı özetleme TDV gövdesinde birebir YOKTU, kaldırıldı); D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı", ic_not_kaynak:"daha önce künyede 1578-01-01 yazılıydı, kaynaksızdı" },
+  kaynak:"TDV `tiflis`: \"Lala Mustafa Paşa kumandasındaki Osmanlı ordusu 24 Ağustos’ta Tiflis’e ulaştı ve boşaltılmış kaleyi ele geçirdi.\" (1578) · TDV `gurcistan`: \"24 Ağustos’ta Tiflis şehrini savaşsız ele geçirdiler\" (birebirliği sınandı; önceki tırnaklı özetleme TDV gövdesinde birebir YOKTU, kaldırıldı)", ic_not_kaynak:"daha önce künyede 1578-01-01 yazılıydı, kaynaksızdı" },
 
 { kimlik:"m-011657","toprak":false,  t:"1578-08-29", b:"Tiflis'te iki kilisenin camiye çevrilmesi", tur:"din", onem:2, dunya:1, kapsam:"ic",
   etiket:["din","imar","konu-din","konu-imar"],
@@ -185,17 +185,17 @@ window.KRONOLOJI_GURCISTAN = [
   d:"1623-1624'te patlak veren, yerel asker-yönetici Giorgi Saakadze önderliğindeki Safevî karşıtı ayaklanma bastırıldı; Kartli'nin Safevî idaresine bağlılığı bir süre daha pekişti.",
   kaynak:"tiflis (TDV)" },
 
-{ kimlik:"m-012306","toprak":false,  t:"1632-01-01", b:"İhtida eden Rostom'un Kartli'ye (Tiflis vilayeti) vali tayini", tur:"idari", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-012306", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gurcistan (TDV; eski atıf `tiflis` — alıntı `tiflis` gövdesinde yok, `gurcistan` gövdesinde BİREBİR, UMIT-W49 6 Ekim 2026 — '1632'de Tiflis vilâyeti olarak tekrar Osmanlı idaresiyle birleştirilmiş ve ihtida etmiş olan Rostom buraya vali tayin edilmişti')","toprak":false,  t:"1632-01-01", b:"İhtida eden Rostom'un Kartli'ye (Tiflis vilayeti) vali tayini", tur:"idari", onem:4, dunya:2, kapsam:"dis",
   etiket:["idari","siyaset","konu-siyasi","konu-idari"],
   yer_id:"Tiflis",
   d:"Safevî idaresi Kartli'yi Tiflis vilayeti olarak yeniden örgütleyip İslam'a geçmiş Rostom'u vali tayin etti. Bununla başlayan, İslam'a geçmiş Kartli hükümdarları düzeni 1711'e kadar sürdü — Gürcü tahtının Safevî sarayına bağımlılığının kurumsallaştığı dönemdir.",
-  kaynak:"gurcistan (TDV; eski atıf `tiflis` — alıntı `tiflis` gövdesinde yok, `gurcistan` gövdesinde BİREBİR, UMIT-W49 6 Ekim 2026 — '1632'de Tiflis vilâyeti olarak tekrar Osmanlı idaresiyle birleştirilmiş ve ihtida etmiş olan Rostom buraya vali tayin edilmişti')" },
+  kaynak:"gurcistan (TDV; eski atıf `tiflis` — alıntı `tiflis` gövdesinde yok, `gurcistan` gövdesinde BİREBİR — '1632'de Tiflis vilâyeti olarak tekrar Osmanlı idaresiyle birleştirilmiş ve ihtida etmiş olan Rostom buraya vali tayin edilmişti')" },
 
-{ kimlik:"m-012338","toprak":true,  t:"1635-01-01", b:"Ahıska'nın Osmanlı tarafından Safevîlerden geri alınması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-012338", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] ahiska (TDV — '1635'te Osmanlılar tarafından Safevîlerden geri alındı' [TDV slug: ahiska (alıntı doğrulanmadı)])","toprak":true,  t:"1635-01-01", b:"Ahıska'nın Osmanlı tarafından Safevîlerden geri alınması", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Ahıska",
   d:"IV. Murad döneminin doğu seferleri sırasında Ahıska, geçici bir Safevî ara döneminin ardından yeniden Osmanlı idaresine geçti; şehir 1829'a kadar Çıldır Eyaleti'nin merkezi olarak kalacaktı.",
-  kaynak:"ahiska (TDV — '1635'te Osmanlılar tarafından Safevîlerden geri alındı' [TDV slug: ahiska (alıntı doğrulanmadı)])" },
+  kaynak:"ahiska (TDV — '1635'te Osmanlılar tarafından Safevîlerden geri alındı' [TDV: ahiska (alıntı doğrulanmadı)])" },
 
 { kimlik:"m-012435","toprak":false,  t:"1643-01-01", b:"Rüstem Han'ın Tiflis kalesini tahkim etmesi", tur:"idari", onem:2, dunya:1, kapsam:"ic",
   etiket:["idari","konu-idari"],
@@ -209,17 +209,17 @@ window.KRONOLOJI_GURCISTAN = [
   d:"Kral Vahtang VI'nın girişimiyle Tiflis'te ilk Gürcü matbaası kuruldu; Kafkasya'daki ilk yerli matbaalardan biri olarak Gürcüce dinî ve hukuki metinlerin basımını mümkün kıldı.",
   kaynak:"TDV İslâm Ansiklopedisi, 'Gürcüler' maddesi, https://islamansiklopedisi.org.tr/gurculer — Kral VI. Vahtang'ın Tiflis'te ilk matbaayı kurduğu (1709) teyit; yalnız yıl veriliyor" },
 
-{ kimlik:"m-013181","toprak":false,  t:"1711-01-01", b:"İhtida etmiş Kartli hükümdarları düzeninin sona ermesi", tur:"siyaset", onem:3, dunya:1, kapsam:"ic",
+{ kimlik:"m-013181", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] tiflis (TDV — 'ihtida etmiş olan Rostom... 1711 yılına kadar' [TDV slug: tiflis (alıntı doğrulanmadı)] süren düzen)","toprak":false,  t:"1711-01-01", b:"İhtida etmiş Kartli hükümdarları düzeninin sona ermesi", tur:"siyaset", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","konu-siyasi"],
   yer_id:"Tiflis",
   d:"1632'den beri süren, Safevî sarayınca tayin edilmiş İslam'a geçmiş Kartli hükümdarları düzeni 1711'de sona erdi; ardından Vahtang VI'nın kanunname çalışmaları ve on üç yıl sonraki Osmanlı müdahalesiyle (1724) yeni bir siyasi evre başladı.",
-  kaynak:"tiflis (TDV — 'ihtida etmiş olan Rostom... 1711 yılına kadar' [TDV slug: tiflis (alıntı doğrulanmadı)] süren düzen)" },
+  kaynak:"tiflis (TDV — 'ihtida etmiş olan Rostom... 1711 yılına kadar' [TDV: tiflis (alıntı doğrulanmadı)] süren düzen)" },
 
-{ kimlik:"m-013352","toprak":true,  t:"1723-06-24", b:"Osmanlı'nın Tiflis'i son kez alması — Tiflis Beylerbeyiliği kuruldu", tur:"fetih", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-013352", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] tiflis (TDV — 'Osmanlılar 23-24 Haziran 1723'te şehre girdi' [TDV slug: tiflis (alıntı doğrulanmadı)]) + ahmed-iii (TDV, zaten doğrulanmış — bkz. data/olaylar_ek5.js; aynı harekât, data/kronoloji_iran.js'in 1723-06-24 kaydıyla aynı dunya puanı)","toprak":true,  t:"1723-06-24", b:"Osmanlı'nın Tiflis'i son kez alması — Tiflis Beylerbeyiliği kuruldu", tur:"fetih", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","fetih","idari","konu-askeri","konu-idari"],
   yer_id:"Tiflis",
   d:"Safevî Devleti'nin Afgan istilâsıyla çökmesi ve Rusya'nın Hazar kıyılarına inmesi üzerine Osmanlı ordusu 23-24 Haziran 1723'te Tiflis'e girdi ve şehri yeni bir beylerbeyilik olarak örgütledi. On üç yıl sürecek son büyük Osmanlı işgalinin başlangıcıdır.",
-  kaynak:"tiflis (TDV — 'Osmanlılar 23-24 Haziran 1723'te şehre girdi' [TDV slug: tiflis (alıntı doğrulanmadı)]) + ahmed-iii (TDV, zaten doğrulanmış — bkz. data/olaylar_ek5.js; aynı harekât, data/kronoloji_iran.js'in 1723-06-24 kaydıyla aynı dunya puanı)" },
+  kaynak:"tiflis (TDV — 'Osmanlılar 23-24 Haziran 1723'te şehre girdi' [TDV: tiflis (alıntı doğrulanmadı)]) + ahmed-iii (TDV)" },
 
 { kimlik:"m-013362","toprak":true,  t:"1724-01-01", b:"Kartli Çarı Vahtang'ın oğlu İbrahim'in Osmanlı tarafından Kartli'ye tayini", tur:"siyaset", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyaset","konu-siyasi"],
@@ -230,16 +230,16 @@ window.KRONOLOJI_GURCISTAN = [
 { kimlik:"m-013369","toprak":true,  t:"1724-06-24", b:"İstanbul Mukâsemenâmesi — Gürcistan'ın Osmanlı-Rusya arasında paylaşılması", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis",
   etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],
   yer_id:"", kapsam_genis:true, odak_yer:["Tiflis"],
-  ic_not:"odak_yer YALNIZ kamera içindir: antlaşma İstanbul'da imzalandı, konusu Gürcistan'ın paylaşımıdır; Tiflis Osmanlı'nın 1723'te aldığı Gürcü başkentidir. Künyenin 1723-06-15..1735-08-12 arası gövdesi olmadığı için sekme gövdeye uçamıyordu.",
+  ic_not:"odak_yer YALNIZ kamera içindir: antlaşma İstanbul'da imzalandı, konusu Gürcistan'ın paylaşımıdır; Tiflis Osmanlı'nın 1723'te aldığı Gürcü başkentidir. Künyenin 1723-06-15..1735-08-12 arası gövdesi olmadığı için sekme gövdeye uçamıyordu. | [01.01.2027: kaynak alanından taşınan çalışma notu] ahmed-iii (TDV, zaten doğrulanmış — bkz. data/olaylar_ek5.js)",
   d:"Çöken Safevî ülkesi üzerinde Osmanlı ile Rusya'nın karşı karşıya gelmesini önlemek için imzalanan taksim antlaşmasıyla Gürcistan, Şirvan ve Azerbaycan Osmanlı'ya, Hazar'ın batı-güney kıyıları Rusya'ya bırakıldı. Gürcistan'ın kendi rızası olmaksızın iki büyük gücün masasında paylaşılması, ülkenin 18. yüzyıldaki konumunu özetleyen bir andır.",
-  kaynak:"ahmed-iii (TDV, zaten doğrulanmış — bkz. data/olaylar_ek5.js)" },
+  kaynak:"ahmed-iii (TDV)" },
 
 { kimlik:"m-013493","toprak":true,  t:"1736-09-01", b:"İstanbul Antlaşması — Osmanlı'nın on üç yıllık işgalin ardından Gürcistan'dan çekilmesi", tur:"siyaset", onem:4, dunya:3, kapsam:"dis",
   etiket:["antlasma","siyaset","konu-siyasi","konu-diplomasi"],
   yer_id:"", kapsam_genis:true, odak_yer:["Tiflis"],
-  ic_not:"odak_yer YALNIZ kamera içindir (1724-06-24 maddesiyle aynı gerekçe): antlaşma İstanbul'da imzalandı, konusu Osmanlı'nın Gürcistan'dan çekilmesidir; Tiflis Gürcü başkentidir. KOŞU 25 yayın kapısı 'SEKME SESSİZ GERİLEDİ' dedi (1736-09-01 × sekme gurcistan): kapsam_genis + odaksız madde kamerayı o günün Osmanlı sınırına uçuruyor, künye sekmesinde kıpırdamıyordu. 15 Ekim 2026.",
+  ic_not:"odak_yer YALNIZ kamera içindir (1724-06-24 maddesiyle aynı gerekçe): antlaşma İstanbul'da imzalandı, konusu Osmanlı'nın Gürcistan'dan çekilmesidir; Tiflis Gürcü başkentidir. KOŞU 25 yayın kapısı 'SEKME SESSİZ GERİLEDİ' dedi (1736-09-01 × sekme gurcistan): kapsam_genis + odaksız madde kamerayı o günün Osmanlı sınırına uçuruyor, künye sekmesinde kıpırdamıyordu. 15 Ekim 2026. | [01.01.2027: kaynak alanından taşınan çalışma notu] osmanlilar (TDV, zaten doğrulanmış — bkz. data/olaylar_ek5.js)",
   d:"Nadir Şah'ın zaferleriyle sonuçlanan ikinci İran savaşını bitiren antlaşmayla Osmanlı, 1723'ten beri elinde tuttuğu bütün Güney Kafkasya topraklarından, dolayısıyla Gürcistan'dan da çekildi; ülke yeniden İran nüfuz alanına girdi.",
-  kaynak:"osmanlilar (TDV, zaten doğrulanmış — bkz. data/olaylar_ek5.js)" },
+  kaynak:"osmanlilar (TDV)" },
 
 // === D) NADİR ŞAH DÖNEMİ VE KARTLİ-KAHETİ BİRLEŞMESİ (1744-1801) =============
 
@@ -311,6 +311,6 @@ window.KRONOLOJI_GURCISTAN = [
   etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"Batum",
   d:"Direnişin son kalesi Batum'un düşüşüyle Gürcistan Demokratik Cumhuriyeti kesin olarak sona erdi; ülke Gürcistan Sovyet Sosyalist Cumhuriyeti'ne dönüştürüldü ve 1991'e kadar sürecek Sovyet dönemi başladı.",
-  kaynak:"devletler.js gurcistan-demokratik-cumhuriyeti künyesi (TDV)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-77) KISMEN, tek kaynak, çift teyit YOK: 16 Mart 1921 Moskova Antlaşması'nın günü; şehrin düşüş günü görülmedi (madde \"düşüş\" diyor); \"16 Mart 1921'de ... Moskova Antlaşması\"; TDV Batum, https://islamansiklopedisi.org.tr/batum [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" }
+  kaynak:"atlasın gurcistan-demokratik-cumhuriyeti kaydı (TDV)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-77) KISMEN, tek kaynak, çift teyit YOK: 16 Mart 1921 Moskova Antlaşması'nın günü; şehrin düşüş günü görülmedi (madde \"düşüş\" diyor); \"16 Mart 1921'de ... Moskova Antlaşması\"; TDV Batum, https://islamansiklopedisi.org.tr/batum [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] | [01.01.2027: kaynak alanından taşınan çalışma notu] devletler.js gurcistan-demokratik-cumhuriyeti künyesi (TDV)" }
 
 ];

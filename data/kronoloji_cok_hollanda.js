@@ -216,12 +216,12 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"25 Ekim 1555'te Brüksel'deki törende V. Karl Alçak Ülkeler'in hükümdarlığını oğlu Felipe'ye devretti (Ocak 1556'da İspanya tacını da bıraktı). Böylece on yedi eyalet İspanyol Habsburg hanedanının mülkü oldu; Seksen Yıl Savaşları'na giden merkezîleşme siyaseti bu devirle başlar.",
   kaynak:"Britannica «Charles V (Holy Roman emperor)»; Wikipedia «Abdication of Charles V» · ikincil kaynak" },
 
-{ kimlik:"m-011461","toprak":false, yer_id:"Steenvoorde",  t:"1566-08-10", b:"İkon kırma (Beeldenstorm) Steenvoorde'de başladı", tur:"isyan",
+{ kimlik:"m-011461", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] ikincil kaynak; Steenvoorde yerleşim listesinde YOK — yer_id boş","toprak":false, yer_id:"Steenvoorde",  t:"1566-08-10", b:"İkon kırma (Beeldenstorm) Steenvoorde'de başladı", tur:"isyan",
   onem:3, dunya:2, kapsam:"dis", etiket:["isyan","konu-siyasi","benelux"],
   devlet:"habsburg-hollandasi", devletler:["habsburg-hollandasi","ispanya"], 
   gun:"10 Ağustos 1566",
   d:"10 Ağustos 1566'da Steenvoorde yakınlarında Kalvinist kalabalıklar kilise ve manastırları basıp heykel ve resimleri kırdı; hareket birkaç haftada Flandre, Brabant ve Hollanda eyaletlerine yayıldı. İspanyol hükûmetinin sert tepkisi (Alba'nın gönderilmesi) isyanı doğurdu.",
-  kaynak:"Britannica «Dutch Revolt»; Parker, The Dutch Revolt (1977), 2. bölüm · ikincil kaynak; Steenvoorde yerleşim listesinde YOK — yer_id boş" },
+  kaynak:"Britannica «Dutch Revolt»; Parker, The Dutch Revolt (1977), 2. bölüm · ikincil kaynak; Steenvoorde yerleşim listesinde YOK." },
 
 { kimlik:"m-011491","toprak":false,  t:"1568-06-05", b:"Egmont ve Hoorn Kontları Brüksel'de idam edildi", tur:"olum",
   onem:3, dunya:2, kapsam:"dis", etiket:["olum","konu-siyasi","benelux"],
@@ -230,12 +230,12 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Alba Dükü'nün Kanlı Divan'ı (Raad van Beroerten) Egmont ve Hoorn kontlarını 5 Haziran 1568'de Brüksel Grand-Place'ta idam ettirdi. Soylu muhalefetin liderlerinin ölümü Willem van Oranje'nin silâhlı isyanını (Heiligerlee, 23 Mayıs 1568'den sonra) geri dönülmez kıldı.",
   kaynak:"Britannica «Lamoral, count of Egmond»; Parker, The Dutch Revolt (1977) · ikincil kaynak" },
 
-{ kimlik:"m-011593", odak_yer:["Leiden"],"toprak":false, yer_id:"Leiden",  t:"1574-10-03", b:"Leiden kuşatması kaldırıldı", tur:"savas",
+{ kimlik:"m-011593", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] ikincil kaynak; Leiden yerleşim listesinde YOK — yer_id boş", odak_yer:["Leiden"],"toprak":false, yer_id:"Leiden",  t:"1574-10-03", b:"Leiden kuşatması kaldırıldı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"hollanda", devletler:["hollanda","ispanya"], 
   gun:"3 Ekim 1574",
   d:"Dikleri yarıp araziyi sular altında bırakan Su Dilencileri 3 Ekim 1574'te Leiden'e ulaştı ve aylardır süren İspanyol kuşatmasını kaldırttı. Şehir ödül olarak Leiden Üniversitesi'ni aldı.", ic_not_d:"LAB-3112 d’den taşındı: aldı (8 Şubat 1575 maddesine bkz.).",
-  kaynak:"Britannica «Siege of Leiden»; Wikipedia «Siege of Leiden» · ikincil kaynak; Leiden yerleşim listesinde YOK — yer_id boş" },
+  kaynak:"Britannica «Siege of Leiden»; Wikipedia «Siege of Leiden» · ikincil kaynak; Leiden yerleşim listesinde YOK." },
 
 { kimlik:"m-011664", odak_yer:["Arras"],"toprak":false,  t:"1579-01-06", b:"Arras Birliği — Katolik güney eyaletleri İspanya'ya sadık kaldı", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","konu-siyasi","benelux"],
@@ -315,12 +315,12 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"3 Eylül 1944'te İngiliz Muhafız Zırhlı Tümeni Brüksel'e girdi; ertesi gün Anvers limanı (4 Eylül) ele geçti.",
   kaynak:"Britannica «Belgium — World War II»; Wikipedia «Liberation of Brussels» · ikincil kaynak" },
 
-{ kimlik:"m-018373","toprak":false,  t:"1944-09-17", b:"Market Garden Harekâtı başladı", tur:"savas",
+{ kimlik:"m-018373", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] ikincil kaynak; Arnhem yerleşim listesinde YOK — yer_id boş","toprak":false,  t:"1944-09-17", b:"Market Garden Harekâtı başladı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"hollanda", devletler:["hollanda","almanya"], yer_id:"",
   gun:"17 Eylül 1944",
   d:"17 Eylül 1944'te Müttefik hava indirme birlikleri Eindhoven, Nijmegen ve Arnhem köprülerini almak için indi; Arnhem köprüsü ele geçirilemedi, Hollanda'nın kuzeyi 1945 Mayısı'na dek işgal altında kaldı.",
-  kaynak:"Britannica «Operation Market-Garden»; Wikipedia «Operation Market Garden» · ikincil kaynak; Arnhem yerleşim listesinde YOK — yer_id boş" },
+  kaynak:"Britannica «Operation Market-Garden»; Wikipedia «Operation Market Garden» · ikincil kaynak; Arnhem yerleşim listesinde YOK." },
 
 { kimlik:"m-018402","toprak":false,  t:"1944-12-16", b:"Ardenler Taarruzu başladı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
@@ -343,21 +343,21 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Londra'da 5 Eylül 1944'te sürgündeki üç hükûmetin imzaladığı gümrük sözleşmesi 1 Ocak 1948'de yürürlüğe girdi; Belçika, Hollanda ve Lüksemburg arasında ortak dış tarife kuruldu — sonraki Avrupa bütünleşmesinin öncülü.",
   kaynak:"Britannica «Benelux»; Wikipedia «Benelux» · ikincil kaynak" },
 
-{ kimlik:"m-000964", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Atlas bölgesine adını veren Gallia Belgica'nın başlangıcıdır.»","toprak":true,  t:"-0057-01-01", b:"Caesar Sabis'te Belgae'yi yendi — Gallia Belgica'nın fethi", tur:"savas",
+{ kimlik:"m-000964", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl hassasiyeti", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Atlas bölgesine adını veren Gallia Belgica'nın başlangıcıdır.»","toprak":true,  t:"-0057-01-01", b:"Caesar Sabis'te Belgae'yi yendi — Gallia Belgica'nın fethi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"roma-cumhuriyeti", devletler:["roma-cumhuriyeti"], yer_id:"",
   gun:"MÖ 57 (yıl)",
   kesinlik:"yil",
   d:"Julius Caesar MÖ 57'de Sabis (Selle) Muharebesi'nde Nervii öncülüğündeki Belga kabileler koalisyonunu yendi; Belgica'nın Roma'ya katılışı MÖ 51'e dek tamamlandı.",
-  kaynak:"Britannica «Belgae», «Gallic Wars» · yıl hassasiyeti · ikincil" },
+  kaynak:"Britannica «Belgae», «Gallic Wars» · yıl düzeyinde · ikincil" },
 
-{ kimlik:"m-001113","toprak":false,  t:"0069-01-01", b:"Batav isyanı (Civilis) başladı", tur:"isyan",
+{ kimlik:"m-001113", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl hassasiyeti","toprak":false,  t:"0069-01-01", b:"Batav isyanı (Civilis) başladı", tur:"isyan",
   onem:3, dunya:2, kapsam:"dis", etiket:["isyan","konu-siyasi","benelux"],
   devlet:"roma-imp", devletler:["roma-imp"], yer_id:"Nijmegen",
   gun:"MS 69 (yıl)",
   kesinlik:"yil",
   d:"Roma ordusunda yardımcı birlik subayı Julius Civilis önderliğinde Batavlar MS 69'da Aşağı Ren'de ayaklandı; Noviomagus (Nijmegen) 70'te yıkıldı, isyan 70'te bastırıldı.",
-  kaynak:"Britannica «Batavi»; Wikipedia «Revolt of the Batavi» · yıl hassasiyeti · ikincil" },
+  kaynak:"Britannica «Batavi»; Wikipedia «Revolt of the Batavi» · yıl düzeyinde · ikincil" },
 
 { kimlik:"m-001431","toprak":true,  t:"0406-12-31", b:"Vandal, Alan ve Süevler Ren'i geçti — Galya (Belgica dâhil) çöktü", tur:"isgal",
   onem:3, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
@@ -373,13 +373,13 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Anglo-Sakson misyoner Willibrord 22 Kasım 695'te Roma'da Papa I. Sergius tarafından Frizyalıların başpiskoposu atandı; Utrecht'teki kilisesi Hollanda'nın Hıristiyanlaşmasının ve sonraki Utrecht piskoposluğunun çekirdeği oldu.",
   kaynak:"Britannica «Saint Willibrord»; Wikipedia «Willibrord» · ikincil" },
 
-{ kimlik:"m-002975","toprak":false, yer_id:"Dorestad (Wijk bij Duurstede)",  t:"0834-01-01", b:"Vikinglerin Dorestad baskınları başladı", tur:"isgal",
+{ kimlik:"m-002975", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl hassasiyeti","toprak":false, yer_id:"Dorestad (Wijk bij Duurstede)",  t:"0834-01-01", b:"Vikinglerin Dorestad baskınları başladı", tur:"isgal",
   onem:3, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
   devlet:"frank", devletler:["frank"], 
   gun:"834 (yıl)",
   kesinlik:"yil",
   d:"834'te Vikingler Frizya'nın en büyük ticaret limanı Dorestad'ı (Wijk bij Duurstede) bastı; baskınlar 837'ye dek yinelendi ve limanın çöküşünü başlattı.",
-  kaynak:"Britannica «Viking»; Wikipedia «Dorestad» · yıl hassasiyeti · ikincil" },
+  kaynak:"Britannica «Viking»; Wikipedia «Dorestad» · yıl düzeyinde · ikincil" },
 
 
 { kimlik:"m-009447","toprak":true,  t:"1428-07-03", b:"Delft Barışı — Philip Hollanda'nın vârisi", tur:"antlasma",

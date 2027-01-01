@@ -189,13 +189,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Visconti valisinin kovulmasıyla cumhuriyet yeniden kuruldu ve Simone Boccanegra ikinci kez doge oldu. İkinci dogeliğinde soylu aileleri sistemin dışında tutan sert bir çizgi izledi. 1363'te bir ziyafette zehirlenerek öldü; Verdi'nin operası bu ölümü ölümsüzleştirmiştir.",
   kaynak:"Petti Balbi, Simon Boccanegra e la Genova del '300" },
 
-{ kimlik:"m-008703","toprak":true,  taraflar:["cenova"], t:"1373-10-01", kesinlik:"yil", gun:"1373 (en erken 1 Ekim)", ic_not_t:"EN ERKEN, YIL düzeyi: 1 Ekim 1373 donanmanın Baf’a vardığı gündür, Magosa’nın alındığı gün değildir (Ç-MAGOSA-1373) · DUZELT-MACAR-3112",
+{ kimlik:"m-008703", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Balard, La Romanie génoise; Epstein, Genoa and the Genoese (bu turda okunmadı)","toprak":true,  taraflar:["cenova"], t:"1373-10-01", kesinlik:"yil", gun:"1373 (en erken 1 Ekim)", ic_not_t:"EN ERKEN, YIL düzeyi: 1 Ekim 1373 donanmanın Baf’a vardığı gündür, Magosa’nın alındığı gün değildir (Ç-MAGOSA-1373) · DUZELT-MACAR-3112",
   b:"Magosa'nın ele geçirilmesi — Kıbrıs'ın ticaret kapısının alınması",
   tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
   etiket:["koloni","askeri","ticaret","konu-askeri","konu-siyasi","konu-ekonomi"],
   yer_id:"Magosa",
   d:"Kıbrıs kralının taç töreninde Cenevizli ve Venedikli tüccarlar arasında çıkan kavga bahane edildi; Cenova bir donanma gönderip adayı çiğnedi ve Doğu Akdeniz'in en zengin limanı Magosa'yı aldı. Şehir 1464'e kadar Ceneviz elinde kaldı. Lusignan Kıbrıs'ı bu darbeden sonra bir daha toparlanamadı ve yavaşça Venedik'in kucağına düştü.",
-  kaynak:"F. Bustron, Chronique de l’île de Chypre (ed. R. de Mas Latrie, Paris 1886; archive.org chroniquedelle00bustuoft, okundu 30.12.2026): donanma 1 Ekim 1373’te Baf önünde; Magosa’ya giriş günü metinden okunamadı (yıl düzeyi) · Balard, La Romanie génoise; Epstein, Genoa and the Genoese (bu turda okunmadı)" },
+  kaynak:"F. Bustron, Chronique de l’île de Chypre (ed. R. de Mas Latrie, Paris 1886; archive.org chroniquedelle00bustuoft, okundu 30.12.2026): donanma 1 Ekim 1373’te Baf önünde; Magosa’ya giriş günü metinden okunamadı (yıl düzeyi) · Balard, La Romanie génoise; Epstein, Genoa and the Genoese (okunmadı)" },
 
 { kimlik:"m-008725","toprak":false,  taraflar:["cenova"], t:"1376-01-01",
   b:"Andronikos'un Ceneviz yardımıyla tahta çıkarılması",
@@ -373,13 +373,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Osmanlı donanması Midilli'yi kuşattı ve Cenevizli Gattilusio hânedanının son beyi teslim oldu. Kuzey Ege'de Ceneviz bayrağı taşıyan tek yer kalmadı. Sakız, Maona'nın haraç ödeme siyaseti sayesinde yüz yıl daha yaşayacaktı.",
   kaynak:"TDV 'ceneviz' · Leonardus Chiensis, De Lesbo a Turcis capta (ed. C. Hopf, 1866; görgü tanığı; archive.org leonardichiensi00hopfgoog, okundu 30.12.2026), s. 12-13 · W. Miller, Essays on the Latin Orient (Cambridge UP, 1921), s. 345-348 (okundu 30.12.2026)", ic_not:"Gün hesaptır: halk, şehrin alınışından sonraki ikinci günde, 17 Eylül’de sultanın önünden geçirildi (Leonardus; Miller). Buna göre teslim 15 Eylül 1462’dir (Jülyen; en geç 16 Eylül); Hopf da teslim görüşmesini 15 Eylül’e koyar. Eski gün 17 Eylül teslimin değil, bu geçişin günüydü (m-009848 ve haritayla aynı) · DUZELT-MACAR-3112" },
 
-{ kimlik:"m-009959","toprak":false,  taraflar:["cenova"], t:"1471-01-01",
+{ kimlik:"m-009959", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Enciclopedia dei Papi «SISTO IV», https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: Sisto IV 'XV. yy'da' Collegi'ye derece verme yetkisi; yıl verilmiyor; Sisto IV 9 Ağu 1471'de seçildi (t=1471-01-01 ondan önce) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]","toprak":false,  taraflar:["cenova"], t:"1471-01-01",
   b:"Cenova'da yüksek öğretimin kurumsallaşması",
   tur:"bilim", onem:3, dunya:2, kapsam:"ic",
   etiket:["egitim","bilim","kurulus","konu-siyasi","konu-bilim","konu-egitim"],
   yer_id:"Cenova",
   d:"Ligurya asıllı Papa IV. Sixtus'un beratıyla şehirde ilâhiyat derecesi verme yetkisi tanındı; Cenova Üniversitesi kuruluşunu bu tarihe bağlar. Cumhuriyet uzun süre kendi hukukçularını Bologna ve Pavia'ya göndermişti. Ticaret şehri, geç de olsa kendi eğitim kurumunu kurdu.",
-  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ · Enciclopedia dei Papi «SISTO IV», https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: Sisto IV 'XV. yy'da' Collegi'ye derece verme yetkisi; yıl verilmiyor; Sisto IV 9 Ağu 1471'de seçildi (t=1471-01-01 ondan önce) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ · Enciclopedia dei Papi «SISTO IV», https://www.treccani.it/enciclopedia/sisto-iv_(Enciclopedia-dei-Papi)/ (19.12.2026 okundu). Kaynağın verdiği: Sisto IV 'XV. yy'da' Collegi'ye derece verme yetkisi; yıl verilmiyor; Sisto IV 9 Ağu 1471'de seçildi (t=1471-01-01 ondan önce) [tarih çelişkili]" },
 
 
 { kimlik:"m-010058","toprak":true,  taraflar:["cenova"], t:"1478-11-01",
@@ -512,13 +512,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Turgut Reis ve Sinan Paşa komutasındaki Osmanlı donanması, Ponza açıklarında Andrea Doria'nın kadırgalarını bozguna uğrattı ve yedi gemisini aldı. Ceneviz kadırgalarının Osmanlı'ya karşı üstün olmadığı açıkça görüldü. Cumhuriyetin kıyıları bundan sonra her yaz korsan akınına açıktı.",
   kaynak:"Kirk, Genoa and the Sea; TDV 'ceneviz'" },
 
-{ kimlik:"m-011341","toprak":false,  taraflar:["cenova"], t:"1558-01-01",
+{ kimlik:"m-011341", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dizionario Biografico degli Italiani «ALESSI, Galeazzo», https://www.treccani.it/enciclopedia/galeazzo-alessi_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1550 (plan uygulamaya konuldu); 1558 Cantone dilekçesi [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]","toprak":false,  taraflar:["cenova"], t:"1558-01-01",
   b:"Strada Nuova'nın açılması — Avrupa'nın ilk planlı saray caddesi",
   tur:"mimari", onem:5, dunya:4, kapsam:"ic",
   etiket:["mimari","sehircilik","kultur","imar","konu-kultur","konu-imar"],
   yer_id:"Cenova",
   d:"Cumhuriyet, en zengin ailelerin saraylarını tek bir eksende toplamak için Galeazzo Alessi'nin planına göre yeni bir cadde açtı; bugünkü Via Garibaldi. Cadde, bir şehrin soylu konutlarını devlet eliyle planladığı ilk Avrupa örneğidir ve Rubens'in 1622'de yayımladığı albümle bütün kıtaya yayıldı. Saraylar, resmî konuk ağırlama sırasına göre kayda geçirildi — 'Rolli' sistemi.",
-  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ · Dizionario Biografico degli Italiani «ALESSI, Galeazzo», https://www.treccani.it/enciclopedia/galeazzo-alessi_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1550 (plan uygulamaya konuldu); 1558 Cantone dilekçesi [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ · Dizionario Biografico degli Italiani «ALESSI, Galeazzo», https://www.treccani.it/enciclopedia/galeazzo-alessi_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1550 (plan uygulamaya konuldu); 1558 Cantone dilekçesi [tarih çelişkili]" },
 
 
 { kimlik:"m-011380","toprak":false,  taraflar:["cenova"], t:"1560-11-25",
@@ -743,13 +743,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Sakız ve Kıbrıs'ta öğrenilen şekerkamışı işletmeciliği, Cenevizli tüccarların parası ve teknik adamlarıyla önce Madeira'ya sonra Kanarya'ya taşındı. Plantasyon + köle emeği + uzak pazar birleşimi burada denendi ve sonra Atlantik'in öbür yakasına geçti. Cenova, sömürge plantasyon iktisadının patent sahibi olmasa da mucididir.",
   kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Fernández-Armesto, Before Columbus; Cambridge Economic History of Europe, c. IV; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
-{ kimlik:"m-009768","toprak":false,  taraflar:["cenova"], t:"1456-01-01",
+{ kimlik:"m-009768", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dizionario Biografico degli Italiani «ANTONIO da Noli», https://www.treccani.it/enciclopedia/antonio-da-noli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1460 Portekiz'e varış; 19 Eyl 1462 carta regia adalara keşif atfı [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]","toprak":false,  taraflar:["cenova"], t:"1456-01-01",
   b:"Antonio da Noli'nin Yeşilburun Adaları'na ulaşması",
   tur:"bilim", onem:3, dunya:3, kapsam:"dis",
   etiket:["kesif","denizcilik","konu-askeri","konu-bilim","konu-kesif"],
   yer_id:"Cenova",
   d:"Cenevizli kaptan Antonio da Noli, Portekiz hizmetinde Atlantik'e açılıp Yeşilburun (Cabo Verde) adalarını buldu ve adaların ilk valisi oldu. Cenevizli denizciler Portekiz keşiflerinin her aşamasında vardı ama hiçbirinde kendi cumhuriyetlerinin bayrağını taşımadılar. Cenova insanını ihraç etti, seferini değil.",
-  kaynak:"Dizionario Biografico degli Italiani «ANTONIO da Noli», https://www.treccani.it/enciclopedia/antonio-da-noli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1460 Portekiz'e varış; 19 Eyl 1462 carta regia adalara keşif atfı [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Dizionario Biografico degli Italiani «ANTONIO da Noli», https://www.treccani.it/enciclopedia/antonio-da-noli_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 1460 Portekiz'e varış; 19 Eyl 1462 carta regia adalara keşif atfı [tarih çelişkili]" },
 
 { kimlik:"m-009782","toprak":false,  taraflar:["cenova"], t:"1457-01-02",
   b:"Cenova dünya haritası — Asya'nın Batı'da yeniden çizilmesi",
@@ -759,13 +759,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Bugün Floransa'da saklanan ve 'Cenova haritası' diye anılan dünya haritası, Niccolò de' Conti'nin Hint Okyanusu anlatısını kullanarak Afrika'nın güneyden dolaşılabileceğini gösterdi. Harita, Ptolemaios'un kapalı Hint Okyanusu tasavvurunu terk eden ilk örneklerdendir. Kolomb kuşağının coğrafî hayal gücü bu tür haritalarla beslendi.",
   kaynak:"bulunamadı — TDV bu taneciği kapsamıyor; dayanak: Campbell, The History of Cartography, c. I; 19.12.2026: Treccani (Enciclopedia Italiana, Dizionario Biografico) ve EB1911'de arandı, bulunamadı" },
 
-{ kimlik:"m-009963","toprak":false,  taraflar:["cenova"], t:"1471-06-01",
+{ kimlik:"m-009963", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1471-73 Anversli Antonio Mathia Cenova'da faal; bilinen ilk kesin basma kitap 1474 (Summa Pisanella) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]","toprak":false,  taraflar:["cenova"], t:"1471-06-01",
   b:"Cenova'da matbaanın kurulması",
   tur:"bilim", onem:3, dunya:3, kapsam:"ic",
   etiket:["teknoloji","kultur","bilim","imar","islahat","konu-bilim","konu-kultur","konu-imar","konu-islahat"],
   yer_id:"Cenova",
   d:"Alman gezgin basımcılar Ligurya'ya gelip ilk baskıları yaptı; şehir Venedik'in gerisinde kalsa da matbaayı erken tanıdı. Cenova'nın basım hayatı ticarî oldu: kanun derlemeleri, hesap kitapları, deniz hukuku metinleri. Edebî yayıncılıkta hiçbir zaman Venedik'e yaklaşamadı.",
-  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1471-73 Anversli Antonio Mathia Cenova'da faal; bilinen ilk kesin basma kitap 1474 (Summa Pisanella) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Enciclopedia Italiana (1932) «GENOVA», https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1471-73 Anversli Antonio Mathia Cenova'da faal; bilinen ilk kesin basma kitap 1474 (Summa Pisanella) [tarih çelişkili]" },
 
 { kimlik:"m-010227","toprak":false,  taraflar:["cenova"], t:"1492-08-02",
   b:"İspanya'dan sürülen Yahudilerin Cenova limanına gelmesi",
@@ -1220,13 +1220,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Şehir, iki ayda bir değişen dokuz kişilik bir kurul tarafından yönetilmeye başlandı; büyük soylu aileler ve en yoksul zanaatkârlar kurulun dışında tutuldu, yönetim orta tabaka tüccarlara bırakıldı. Altmış sekiz yıl süren bu rejim Siena'nın en istikrarlı ve en yaratıcı dönemidir. Katedral, Campo meydanı ve büyük fresk döngüleri hep bu hükümetin eseridir.",
   kaynak:"Treccani Enciclopedia on line «Siena», https://www.treccani.it/enciclopedia/siena/ · Encyclopaedia Britannica 11th ed. «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 1287 (EB1911: 1285 ve 1287) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani «Siena» (yalnız 1287) arandı, gün bulunamadı · William M. Bowsky, A Medieval Italian Commune: Siena under the Nine, 1287-1355, Univ. of California Press · Bowsky, 'The Impact of the Black Death', https://eclass.uth.gr/modules/document/file.php/HA_U_537/Bowsky_The_Impact_of_the_Black_Death.pdf", ic_not:"Gün: 1287-01-02 yıl düzeyinde yer tutucudur; kaynaklar (Treccani, EB1911, Bowsky) yalnız yıl verir. Birleşmede 01-01'e indirilmişti, 01.01.2027'de geri alındı: kaynakça bağı (t+b anahtarı) bu güne bağlı ve ayrım bilinçli olabilir [yalnız yıl teyitli; gün teyitsiz]." },
 
-{ kimlik:"m-007850","toprak":false,  taraflar:["siena"], t:"1298-10-01",
+{ kimlik:"m-007850", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Enciclopedia Italiana «SIENA», https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 8 Ağustos 1298 (kriz); EI Siena 'fallimento' 1309 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]","toprak":false,  taraflar:["siena"], t:"1298-10-01",
   b:"Gran Tavola'nın iflası — ortaçağın en büyük bankasının çöküşü",
   tur:"ekonomi", onem:5, dunya:3, kapsam:"dis",
   etiket:["finans","kriz","ticaret","konu-siyasi","konu-ekonomi"],
   yer_id:"Siena",
   d:"Bonsignori ailesinin bankası, Fransa kralına ve papalığa açtığı krediler geri dönmeyince ödemelerini durdurdu. Avrupa'nın en büyük finans kuruluşunun batışı Siena'nın uluslararası bankacılıktaki üstünlüğünü bitirdi ve o üstünlük Floransa'ya geçti. Siena bundan sonra bir finans merkezi değil, bir bölge devleti olarak yaşayacaktır.",
-  kaynak:"Dizionario Biografico degli Italiani «BONSIGNORI, Giuliano» (G. Catoni, vol. 12, 1971), https://www.treccani.it/enciclopedia/bonsignori_(Dizionario-Biografico)/ · Enciclopedia Italiana «SIENA», https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 8 Ağustos 1298 (kriz); EI Siena 'fallimento' 1309 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Dizionario Biografico degli Italiani «BONSIGNORI, Giuliano» (G. Catoni, vol. 12, 1971), https://www.treccani.it/enciclopedia/bonsignori_(Dizionario-Biografico)/ · Enciclopedia Italiana «SIENA», https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 8 Ağustos 1298 (kriz); EI Siena 'fallimento' 1309 [tarih çelişkili]" },
 
 { kimlik:"m-007981","toprak":false,  taraflar:["siena"], t:"1309-11-02",
   b:"1309 Costituto'su — halkın okuyabilmesi için İtalyanca yazılan ilk devlet anayasası",
@@ -1349,13 +1349,13 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Sürgünden dönen Petrucci ailesi rakip hizipleri tasfiye etti ve Pandolfo, cumhuriyet kurumlarını kaldırmadan şehrin fiilî efendisi oldu. Machiavelli onu, gücünü gizlemeyi bilen hükümdar örneği olarak anar. Siena, adı cumhuriyet kalan bir senyörlüğe dönüştü.",
   kaynak:"Dizionario Biografico degli Italiani «PETRUCCI, Pandolfo» (M. Camaioni, vol. 82, 2015), https://www.treccani.it/enciclopedia/pandolfo-petrucci_(Dizionario-Biografico)/ · Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 22 Temmuz 1487 (Petrucci ve noveschi sürgünden Siena'ya döndü)" },
 
-{ kimlik:"m-010378","toprak":false,  taraflar:["siena"], t:"1502-01-02",
+{ kimlik:"m-010378", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Enciclopedia Italiana «PINTURICCHIO» (Bertini-Calosso, Bisi-Gaudenzi; 1935), https://www.treccani.it/enciclopedia/pinturicchio_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1505 (Pinturicchio Piccolomini Kütüphanesi fresklerine 1505'te başladı; 1506'da duomo zemin kartonu) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]","toprak":false,  taraflar:["siena"], t:"1502-01-02",
   b:"Pinturicchio'nun Piccolomini Kütüphanesi freskleri",
   tur:"kultur", onem:3, dunya:2, kapsam:"ic",
   etiket:["kultur","kultur","din","konu-din","konu-kultur"],
   yer_id:"Siena",
   d:"Katedrale bitişik kütüphanenin duvarlarına, II. Pius'un hayatı on panoda resmedildi; canlı renkleri ve altın yaldızıyla geç Rönesans'ın en gösterişli fresk döngülerindendir. Genç Raphael'in tasarım aşamasına katkıda bulunduğu kabul edilir. Siena, Floransa'nın gölgesinde kendi resim üslubunu sürdürmeye devam etti.",
-  kaynak:"Enciclopedia Italiana «PINTURICCHIO» (Bertini-Calosso, Bisi-Gaudenzi; 1935), https://www.treccani.it/enciclopedia/pinturicchio_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1505 (Pinturicchio Piccolomini Kütüphanesi fresklerine 1505'te başladı; 1506'da duomo zemin kartonu) [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
+  kaynak:"Enciclopedia Italiana «PINTURICCHIO» (Bertini-Calosso, Bisi-Gaudenzi; 1935), https://www.treccani.it/enciclopedia/pinturicchio_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 1505 (Pinturicchio Piccolomini Kütüphanesi fresklerine 1505'te başladı; 1506'da duomo zemin kartonu) [tarih çelişkili]" },
 
 { kimlik:"m-010811","toprak":false,  taraflar:["siena"], t:"1526-07-25",
   b:"Camollia Muharebesi — küçük cumhuriyetin Papalık ordusunu yenmesi",
@@ -1381,7 +1381,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   d:"Floransa Dükü Cosimo I'in İspanyol destekli ordusu, Gian Giacomo Medici komutasında gece Porta Camollia kalesini ele geçirip şehri kuşattı; kadınlar surlarda çalıştı, kuşatma boyunca nüfusun büyük kısmı açlıktan ya da hastalıktan öldü. Savunmayı Fransız hizmetindeki Piero Strozzi yönetti. Kuşatma, Rönesans İtalyası'nın son bağımsız cumhuriyetinin son direnişidir.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena · Enciclopedia Italiana «SIENA» (Mori, Bacci, Ciaranfi ve ark.; 1932-37), https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 26 Ocak 1554 (Marignano Porta Camollia tahkimatını alıp şehri kuşattı); EI Siena kuşatmanın başlangıcını Mart 1554 gösteriyor" },
 
-{"taraflar":["siena","ispanya"],"kimlik":"m-011278","toprak":true,"t":"1555-04-17","b":"Siena'nın teslim olması — bir cumhuriyetin sonu","tur":"son","onem":5,"dunya":3,"kapsam":"dis","etiket":["son","kusatma","toprak-kayip","konu-askeri","konu-siyasi","siena","askeri"],"yer_id":"Siena","d":"Açlık dayanılmaz hâle gelince şehir teslim oldu; kuşatma öncesi kırk bine yakın olan nüfus sekiz bine düşmüştü. Direnmek isteyen yaklaşık yedi yüz aile Montalcino'ya çekilip 'Montalcino'daki Siena Cumhuriyeti'ni kurdu ve dört yıl daha dayandı. İtalya'da ortaçağ komün cumhuriyetleri çağı burada kapanır.","kaynak":"Treccani, Enciclopedia Italiana «Siena» + DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/siena) — «teslim 17 Nisan 1555 (iki Treccani eseri aynı gün)» (KASA SALI kuyruğu L2-35; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History || Enciclopedia Italiana (1936), «Siena», Treccani, https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Nisan 1555","devlet":"siena","ic_not":"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-61) BULUNDU, tek kaynak, çift teyit YOK: 17 Nisan 1555; \"si arrese a C. I il 17 apr. 1555\"; DBI Cosimo I, T cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/ || Birleştirildi: m-011277 bu maddeye alındı (yinelenen kayıt)."},
+{"taraflar":["siena","ispanya"],"kimlik":"m-011278","toprak":true,"t":"1555-04-17","b":"Siena'nın teslim olması — bir cumhuriyetin sonu","tur":"son","onem":5,"dunya":3,"kapsam":"dis","etiket":["son","kusatma","toprak-kayip","konu-askeri","konu-siyasi","siena","askeri"],"yer_id":"Siena","d":"Açlık dayanılmaz hâle gelince şehir teslim oldu; kuşatma öncesi kırk bine yakın olan nüfus sekiz bine düşmüştü. Direnmek isteyen yaklaşık yedi yüz aile Montalcino'ya çekilip 'Montalcino'daki Siena Cumhuriyeti'ni kurdu ve dört yıl daha dayandı. İtalya'da ortaçağ komün cumhuriyetleri çağı burada kapanır.","kaynak":"Treccani, Enciclopedia Italiana «Siena» + DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/siena) — «teslim 17 Nisan 1555 (iki Treccani eseri aynı gün)» · önceki: bulunamadı — TDV kapsamıyor; dayanak: Hook, Siena: A City and Its History · Enciclopedia Italiana (1936), «Siena», Treccani, https://www.treccani.it/enciclopedia/siena_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 17 Nisan 1555","devlet":"siena","ic_not":"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-61) BULUNDU, tek kaynak, çift teyit YOK: 17 Nisan 1555; \"si arrese a C. I il 17 apr. 1555\"; DBI Cosimo I, T cosimo-i-de-medici-duca-di-firenze-granduca-di-toscana_(Dizionario-Biografico)/ || Birleştirildi: m-011277 bu maddeye alındı (yinelenen kayıt). | [01.01.2027: kaynak alanından taşınan çalışma notu] Treccani, Enciclopedia Italiana «Siena» + DBI «Cosimo I de' Medici» (https://www.treccani.it/enciclopedia/siena) — «teslim 17 Nisan 1555 (iki Treccani eseri aynı gün)» (KASA SALI kuyruğu L2-35; KASA PAZAR 4 Kasım 2026)"},
 
 
 ];
