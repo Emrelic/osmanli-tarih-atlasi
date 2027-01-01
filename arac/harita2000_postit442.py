@@ -94,7 +94,7 @@ AT, CZ, SK = ("avusturya-ikinci-cumhuriyet", "1945-04-27"), ("cekya", "1993-01-0
 DE, HU = ("almanya-birlesik", "1990-10-03"), ("macaristan-cumhuriyeti", "1989-10-23")
 MD, UA = ("moldova", "1991-08-27"), ("ukrayna", "1991-08-24")
 TD = ("transdinyester", "1990-09-02")
-DZ, TN = ("cezayir", "1962-07-05"), ("tunus", "1957-07-25")
+DZ, TN = ("cezayir", "1962-07-03"), ("tunus", "1957-07-25")
 MR, ML = ("moritanya", "1960-11-28"), ("mali", "1960-09-22")
 
 NOKTA = [

@@ -3683,4 +3683,4 @@ Kuruluş: 19 Ağustos 1887 (Gonçalves Fernandes vd., urbe 8/1, 2016) · 1891 (U
 Atlas: 6 Şubat 1917 · Shiweda (MA tezi, UWC 2005): «The actual occupation took place in 1915»; aynı tez Kvanyama kralı Mandume'nin ölümünü 6 Şubat 1917'ye koyar. KARAR: AÇIK; 1915 için gün okunmadı, atlas günü beyanla kaldı (B-338).
 
 ## Ç-AFRIKA1912D-0101-1 (Cezayir'in bağımsızlık günü, 1 Ocak 2027)
-3 Temmuz 1962: Fransa'nın tanıma bildirisi (JORF 4.7.1962, s. 6483; MJP, okundu) · 5 Temmuz 1962: atlasın sahiplik günü (ilan ve kutlama günü). KARAR: AÇIK (B-AFRIKA1912D-0101-3).
+3 Temmuz 1962: Fransa'nın tanıma bildirisi (JORF 4.7.1962, s. 6483; MJP, okundu) · 5 Temmuz 1962: Geçici Yürütme'nin millî bağımsızlık günü saydığı gün (LoC, okundu). KARAR: KAPANDI; sahiplik 3 Temmuz 1962'de değişir, 5 Temmuz metinde resmî bağımsızlık günü olarak anılır.
