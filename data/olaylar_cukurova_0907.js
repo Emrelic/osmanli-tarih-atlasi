@@ -95,7 +95,7 @@ window.OLAYLAR_CUKUROVA_0907 = [
     yer: "Adana",
     yer_id: "Adana",
     kaynak: "adana",
-    d:"Fransız kuvvetleri Adana'yı terketti ve Çukurova'nın tahliyesi tamamlandı. Şehir 21 Aralık 1918'den beri Fransız işgali altındaydı. Bu tarih bugün Adana'nın kurtuluş günü olarak kutlanmaktadır.", ic_not_d:"TDV `adana`: \"I. Dünya Savaşı sonunda 24 Aralık 1918'de Fransızlar tarafından işgal edilen Adana\" · \"5 Ocak 1922'de Fransızlar, şehri, kendilerine yardımcı olan Ermeniler'le birlikte terketmişlerdir.\" · OSMANLI-0101-2 (01.01.2027): 24 → 21 Aralık 1918, harita ve m-943420 ile aynı. Hakemli karar: Günay (TÜBA) ve Bozkurt 2018 21 Aralık, TDV «Adana» 24 Aralık."
+    d:"Fransız kuvvetleri Adana'yı terketti ve Çukurova'nın tahliyesi tamamlandı. Şehir 24 Aralık 1918'den beri Fransız işgali altındaydı. Bu tarih bugün Adana'nın kurtuluş günü olarak kutlanmaktadır.", ic_not_d:"TDV `adana`: \"I. Dünya Savaşı sonunda 24 Aralık 1918'de Fransızlar tarafından işgal edilen Adana\" · \"5 Ocak 1922'de Fransızlar, şehri, kendilerine yardımcı olan Ermeniler'le birlikte terketmişlerdir.\" · OSMANLI-0101-3 (01.01.2027): metin TDV gününde kaldı. Çelişki açık (Ç-ADANA-1918-2): TDV «Adana» 24 Aralık; Günay (TÜBA böl. 9, okundu) 21 Aralık; Bozkurt 2018’in alıntısı kayıtta yok, ikinci tanık sayılmaz. Harita isg: katmanı ve m-943420 21 Aralık’tadır."
   }
 
 ];

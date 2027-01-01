@@ -3035,9 +3035,9 @@ OSMANLI-0101-2, 1.01.2027: Gabrieli 1937 ve Watson 1866 okundu, gün ve ay vermi
 TDV «Reşîdîler» ve «Abdülazîz b. Suûd»: 1906 savaşından sonra · harita: 1904 (Philby künyesi, okunmadı). KARAR: metin TDV ile kaldı; harita 1904'te, sınanmadı. DURUM: AÇIK.
 OSMANLI-0101-2, 1.01.2027: East Anglia tezi AÇILAMADI (ueaeprints.uea.ac.uk robot doğrulaması). AÇIK.
 
-## Ç-ADANA-1918-2 — Adana'nın Fransızlarca işgali (aynı konu: Ç-ADANA-1918) (31 Aralık 2026, DUZELT-OSMANLI-3112) — KAPALI
+## Ç-ADANA-1918-2 — Adana'nın Fransızlarca işgali (aynı konu: Ç-ADANA-1918) (31 Aralık 2026, DUZELT-OSMANLI-3112)
 TDV «Adana»: 24 Aralık 1918 · harita işgal katmanı: 21 Aralık 1918. İki bağımsız kaynak gösterilmedi. KARAR: metin TDV günüyle kaldı.
-OSMANLI-0101-2, 1.01.2027: Günay (TÜBA böl. 9): 21 Aralık, ikindi. Bozkurt 2018 (KASA3-3012’de okundu) aynı günü verir; iki ayrı yazar TDV’nin 24’üne karşı. KARAR: 21 Aralık 1918; m-017683 metni düzeldi. KAPALI.
+OSMANLI-0101-3, 1.01.2027: YENİDEN AÇILDI. TDV 24 Aralık · Günay (TÜBA böl. 9, okundu) 21 Aralık · Bozkurt 2018 kayıtta alıntısız, sayılmadı. m-017683 metni 24 Aralık’ta; harita isg: katmanı ve m-943420 21 Aralık’ta kaldı. DURUM: AÇIK.
 
 ## Ç-RAGUSA-HIMAYE — Dubrovnik ne zamandan beri haraç öder (31 Aralık 2026, DUZELT-OSMANLI-3112)
 TDV: 1365 himayesi · yabancı kaynak: XV. yüzyıl ortası (1458). TDV «Dubrovnik» önbellekte yok, okunmadı. KARAR: TDV kaldı (m-014719). DURUM: AÇIK.
