@@ -4511,3 +4511,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-312 (01.01.2027, HAVVA, harita gezisi): m-024513 (Mayapan, 1441): Maya boyasında ince boyasız kamalar var, nedeni ölçülmedi.
 - [ ] B-GEZI-HAVVA-3112-313 (01.01.2027, HAVVA, harita gezisi): Tututepec iki künyede: tututepec (1100-1522) ve tututepec-krallik (1281-1522) aynı devlet. Birleştirme kararı gerekiyor, düzeltilmedi.
 - [ ] B-GEZI-HAVVA-3112-314 (01.01.2027, HAVVA, harita gezisi): Azcapotzalco: yerleşim noktası veride yok. Eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-315 (01.01.2027, HAVVA, harita gezisi): m-027197 (Bharatpur, 1826): İngiliz himayesindeki prens devleti, künyede himaye etiketi yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-316 (01.01.2027, HAVVA, harita gezisi): m-026853 (Cunagadh, 1807): İngiliz üstünlüğü kabul ediliyor, künyede himaye etiketi yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-317 (01.01.2027, HAVVA, harita gezisi): m-010391 (Koçin, 1503): veri şehri doğrudan Portekiz yapıyor, madde racanın izninden söz ediyor. Dış kaynak denenmedi.
