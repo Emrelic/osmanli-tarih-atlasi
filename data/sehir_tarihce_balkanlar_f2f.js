@@ -364,7 +364,7 @@ window.SEHIR_TARIHCE_BALKANLAR_F2F = [
  {
   "id": "tirana-al",
   "ad": "Tirana",
-  "atlas_ad": null,
+  "atlas_ad": "Tiran",
   "lat": 41.3274,
   "lon": 19.8187,
   "kat1900": 3,

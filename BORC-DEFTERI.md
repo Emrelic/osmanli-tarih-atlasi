@@ -6006,16 +6006,16 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-BATI2-0101-23 (okunmadı): Metin denetiminde «tabandan kalan» sayılan cümleler: kaynak kaydı var, bu turda yeniden açılmadı (DUZELTME-BATI2-0101.tsv son sütun).
 ### DUZELT-DOGU-ASYA2-0101 (1.01.2027)
 
-- [ ] B-DOGUASYA2-0101-01 (denenmedi): 1900 Sekiz Devlet işgali (Pekin, Tiencin), 1900 Mançurya Rus işgali, 1904 Lhasa, 1894-95 ve 1904-05 Liaodong işgalleri `isg` almadı. Asakawa (1904) s. 154-155 okundu: Qiqihar, Cilin ve Ninguta Ağustos sonu, Liaoyang Eylül sonu, Mukden Ekim başı, Fengcheng ve Andong Aralık 1900; gün ve bitiş yok.
+- [ ] B-DOGUASYA2-0101-01 (denenmedi): 1900 Sekiz Devlet işgali (Pekin, Tiencin), 1900 Mançurya Rus işgali, 1904 Lhasa, 1894-95 ve 1904-05 Liaodong işgalleri `isg` almadı. Asakawa (1904) s. 154-155 okundu: Qiqihar, Cilin ve Ninguta Ağustos sonu, Liaoyang Eylül sonu, Mukden Ekim başı, Fengcheng ve Andong Aralık 1900; gün ve bitiş yok. (DOGU-ASYA3-0101: 1904 Lhasa yapıldı; ötekiler açık.)
 - [ ] B-DOGUASYA2-0101-02 (Emre kararı): kira bölgeleri (Qingdao, Lüşun, Weihaiwei, Zhanjiang) tam egemenlik rengiyle boyanıyor; kira için ayrı gösterim yok. Varsayılan: değişmedi.
 - [x] B-DOGUASYA2-0101-03 (KAPANDI 1.01.2027: iade sözleşmesi 18 Ağustos 1945, Digithèque MJP ktw.htm okundu; uç 1945-08-18): Guangzhouwan iadesinin günü: Daijisen 1945, Nihon Kokugo Daijiten 1946 (kotobank 広州湾, okundu). 1945-09-02 en erken sınır olarak yazıldı; 1898 sözleşmesinin son imza günü de okunmadı.
-- [ ] B-DOGUASYA2-0101-04 (denenmedi): Kobdo, Ölgiy ve Uvs 1912-08-20 kırılmasının maddesi ve okunmuş günü yok (tabanda da yoktu). 1912-02-12–08-20 Cumhuriyet dilimi yere özgü tanık taşımaz.
+- [x] B-DOGUASYA2-0101-04 (denenmedi): Kobdo, Ölgiy ve Uvs 1912-08-20 kırılmasının maddesi ve okunmuş günü yok (tabanda da yoktu). 1912-02-12–08-20 Cumhuriyet dilimi yere özgü tanık taşımaz. **KAPANDI 1.01.2027 (DOGU-ASYA3-0101):** m-991853 yazıldı; gün teyitsiz, kalan B-DOGUASYA3-0101-18.
 - [ ] B-DOGUASYA2-0101-05 (denenmedi): 1911 devriminde eyaletlerin bağımsızlık ilan günleri; yalnız Wuhan ve Hengyang ayrı gün taşıyor.
-- [ ] B-DOGUASYA2-0101-06 (bulunamadı): Galdan'ın Halha işgali 1688-1690 `isg` olarak yazılmadı: Qing shi gao j.7 işgali anlatır, bitiş günü vermez.
+- [ ] B-DOGUASYA2-0101-06 (bulunamadı): Galdan'ın Halha işgali 1688-1690 `isg` olarak yazılmadı: Qing shi gao j.7 işgali anlatır, bitiş günü vermez. (DOGU-ASYA3-0101: HCCA V okundu, bitiş yine yok; B-DOGUASYA3-0101-17.)
 - [ ] B-DOGUASYA2-0101-07 (denenmedi): Güney Sarayı'nın elindeki yerler ve günleri; MOTOR-LISTE-DOGU-ASYA2-0101.
 - [ ] B-DOGUASYA2-0101-08 (açılamadı): Kaesong'un 1362 başındaki geri alınış günü: Goryeosa j.40 (zh.wikisource 429 verdi). Kızıl Sarıklı künyesi yok.
 - [ ] B-DOGUASYA2-0101-09 (açılamadı): 1434 öncesi Tumen havzasının sahibi ve altı garnizonun günleri; Kore Ulusal Tarih Kurumu sitesi (history.go.kr) otomatik erişimi engelledi.
-- [ ] B-DOGUASYA2-0101-10 (denenmedi): Joseon'un Ming/Qing tâbiliği ve Ryukyu (1609'dan Satsuma + Ming/Qing) `tabi:` dönemleri yazılmadı; çifte tâbilik biçimi belirsiz. Joseon'un 1905-1910 Japon himayesi yazıldı.
+- [ ] B-DOGUASYA2-0101-10 (denenmedi): Joseon'un Ming/Qing tâbiliği ve Ryukyu (1609'dan Satsuma + Ming/Qing) `tabi:` dönemleri yazılmadı; çifte tâbilik biçimi belirsiz. Joseon'un 1905-1910 Japon himayesi yazıldı. (DOGU-ASYA3-0101: Ryukyu bölümü yapıldı, 1609-1879 bağlılık dönemleri künyede; Joseon açık.)
 - [ ] B-DOGUASYA2-0101-11 (denenmedi): Aizu-Wakamatsu, Niigata ve kuzeydoğu beyliklerinin 1868 teslim günleri (9. ay, kotobank 奥羽越列藩同盟 okundu; Aizu 9/22); hâlâ 1868-01-03'te Japonya İmparatorluğu. Matsumae ve Hakodate de aynı.
 - [ ] B-DOGUASYA2-0101-12 (Emre/motor kararı): yerleşimlerde `ad_donem` yok: «Gifu» adı 1567'de verildi (kotobank 岐阜, okundu: «1567年織田信長が入城して岐阜と改め»), öncesi Inokuchi; «Hiraizumi (Ōshū Fujiwara başkenti)» adı da bütün dönemlerde görünüyor.
 - [ ] B-DOGUASYA2-0101-13 (bulunamadı): Guilin'in ve Nanning'in 1679 baharında Qing'e döndüğü gün (yazılan 1679-03-12 en erken sınır, Qing shi gao j.254), Yongchang'ın 1659'da alındığı gün (yazılan 1659-03-07 en erken sınır), Nanning'in 1674'te isyana katıldığı gün (eyalet günü). Chuxiong, Mengzi ve Mianning'in 1659 günü hâlâ Kunming'den devralma (denenmedi).
@@ -6046,6 +6046,79 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-POSTIT2-0101-10 (1.01.2027): #639 ve #647 yeni künye ve boya bekler: denetim/MOTOR-LISTE-POSTIT2-0101.md. Minsk, Vilnius, Grodno, Šiauliai 1243 için bu turda yeni arama yapılmadı.
 - [ ] B-POSTIT2-0101-11 (1.01.2027): #737 Gwadar’ın 8 Eylül 1958 günü tek dergi makalesine dayanır; UK Treaties kaydı 6739 HTTP 500 verdi: açılamadı. Çâhbahâr’ın Umman dönemi (1792 sonrası, Lorimer s. 603) araştırılmadı.
 
+## DUZELT-BATI3-0101 (KASA’nın Batı Avrupa 2 bulguları, satır 67-113; 1 Ocak 2027, dal duzelt-bati3-0101)
+Hüküm listesi: `denetim/DUZELTME-BATI3-0101.tsv` · motor işi: `denetim/MOTOR-LISTE-BATI3-0101.md`
+- [ ] B-BATI3-0101-01 (denenmedi): satır 76 (habsburg-hollandasi) — Den Briel noktası yok; Hollanda ve Zeeland kentlerinin 1572-1581 isyan dönemi için kent kent gün okunmadı.
+- [ ] B-BATI3-0101-02 (okunmadı): satır 84 (monako) — Ventimiglia, Sanremo, Imperia noktası: Treccani «Ventimiglia» 1505’e dek sık el değişimi anlatır, dilimler gün/yılla yazılamadı.
+- [ ] B-BATI3-0101-03 (denenmedi): satır 88 (luksemburg-kontlugu) — m-023726 kaynağı Vikipedi; akademik kaynak bu turda aranmadı.
+- [ ] B-BATI3-0101-04 (okunmadı): satır 99 (avusturya-hollandasi) — Belçika Birleşik Devletleri’nin künyesi ve boyası yok (MOTOR-LISTE-BATI3-0101).
+- [ ] B-BATI3-0101-05 (okunmadı): Yeni nokta adayları: Agen, Saintes, Angoulême, Rodez, Tarbes (1360-1369), Zutphen, Deventer, Zwolle.
+- [ ] B-BATI3-0101-06 (denenmedi): Guyenne’e 1324-1327 Fransız el koyması; m-024575 ve m-024579 (1451-1452) için akademik kaynak.
+- [ ] B-BATI3-0101-07 (okunmadı): m-023846: 24 Mayıs 1337 gününün dayanağı Sumption açılmadı; Tout yalnız yaz der.
+- [ ] B-BATI3-0101-08 (denenmedi): m-024107, m-025150 (Gelre 1379, 1538), m-024836 (Utrecht 1496), m-024450, m-024496, m-024772, m-025775, m-025868 (Hainaut) Vikipedi’ye dayanıyor.
+- [ ] B-BATI3-0101-09 (okunmadı): Gelre kentlerinin 1480-1492 Habsburg ve 1504-1506 dönemleri; Oversticht’in 1522-1528 Gelre yönetimi: kent günleri yok.
+- [ ] B-BATI3-0101-10 (okunmadı): Monako: 1317-1331 arasındaki kaybın yılı; 1341 satın alması ile 1331 anlatısının çelişmesi; 1918 Fransız himayesinin bitişi; m-028798 kaynağı.
+- [ ] B-BATI3-0101-11 (okunmadı): Konfederasyon dönemi (1642-1649): Tuam, Castlebar, Ennis, Tralee, Mullingar, Cavan, Monaghan, Sligo, Donegal, Omagh, Armagh; m-025668, 025698, 025699 eski takvim günleri ve kaynakları.
+- [ ] B-BATI3-0101-12 (okunmadı): 1792-93: Gent, Brugge, Ypres, Nieuwpoort, Charleroi, Hoogstraten işgal günleri (Chuquet, Jemappes s. 146-147 okundu: kentlerin alındığını yazar, gün vermez; Kerenveyer’in 15 Kasım 1792 mektubu ancak en geç günü verir, boşaltılma orada geçmez); Leuven’e giriş, Mons ve Tournai’nin boşaltılma günü.
+- [ ] B-BATI3-0101-13 (okunmadı): Avignon 1476-1483 ve 1536 Fransız işgallerinin günleri.
+- [ ] B-BATI3-0101-14 (okunmadı): Besançon’un 1668 teslimi 6 mı 7 Şubat mı (Rousset kapı önüne varışı 6 Şubat verir).
+- [ ] B-BATI3-0101-15 (okunmadı): Carpentras’a özgü 1663, 1664, 1688 ve 1689 günleri; günler Avignon’dan alındı.
+- [ ] B-BATI3-0101-16 (bulunamadı): m-009213: Harlech’in düştüğü yıl için akademik kaynak; Cadw sayfası açılamadı (403).
+- [ ] B-BATI3-0101-17 (denenmedi): m-015119 (On Gün Seferi) Britannica ve Vikipedi’ye dayanıyor; Pirenne VII s. 32: ateşkes 2 Ağustos’ta bozuldu, ordu iki gün sonra girdi.
+- [ ] B-BATI3-0101-18 (okunmadı): m-013772: 10 Mayıs 1765 kraliyet onayı günü; manxnotebook sayfası yalnız yılı verir.
+- [ ] B-BATI3-0101-19 (okunmadı): Castell y Bere’nin 1404-1409 durumu Harlech’ten devralındı; kaleye özgü cümle yok.
+- [ ] B-BATI3-0101-20 (bulunamadı): Monako etiketinin anahtarı «Monako (Monaco-Ville Kayaligi)» Türkçe harfsiz; yeniden adlandırma motor girdisini de etkilediği için ayrı iş.
+## DUZELT-Y1912-0101 (HAVVA gezisi 1912 sonrası, 1 Ocak 2027, dal duzelt-1912-0101)
+Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
+- [ ] B-Y1912-0101-01 (açılamadı): satır balkan-2 (girit-devleti 1912-10-10#1 · Yunanistan Girit'teki iki meclisin birleştirilmesin) — Girit isg:yunanistan 1912-10-26..1913-05-30 adayı; 26 Ekim günü yalnız TDV kaydında, site kapalı.
+- [ ] B-Y1912-0101-02 (denenmedi): satır balkan-4 (oniki-ada-italyan 1923-07-24#1 · Lozan Antlaşması'nın 15. maddesi hiç değişikliğ) — künye adı «İtalya’nın Oniki Ada İşgali» 1923 sonrası için ad dönemi ister; karar ve çeviri işi, yapılmadı.
+- [ ] B-Y1912-0101-03 (denenmedi): satır balkan-21 (romanya-kralligi 1917-12-07#1 · Focşani Mütarekesi — Romanya savaşı durdurdu) — Fokşani Mütarekesi’nin günü (7/9 Aralık 1917) için kaynak bu turda aranmadı.
+- [ ] B-Y1912-0101-04 (denenmedi): satır balkan-30 (yugoslavya 1920-01-01#1 · Neuilly Antlaşması'nın Bulgaristan–SHS sınırı: Bosileg) — Bosilegrad ve Dimitrovgrad noktalarının 1992 öncesi dönemleri yazılmadı (1878-1920 Bulgar zinciri kaynak ister).
+- [ ] B-Y1912-0101-05 (okunmadı): satır balkan-43 (arnavutluk-halk-cumhuriyeti 1976-12-28#1 · Yeni anayasayla ülke 'Halk Sosyalist) — ad sırası (Halk Sosyalist / Sosyalist Halk) için anayasa metni okunmadı.
+- [ ] B-Y1912-0101-06 (denenmedi): satır balkan-44 (arnavutluk-halk-cumhuriyeti 1961-01-01#1 · SSCB Arnavutluk'la diplomatik ilişkil) — iki noktanın çağa göre adı (DSE üssü) yazılmadı.
+- [ ] B-Y1912-0101-07 (bulunamadı): satır balkan-46 (bulgaristan-halk 1989-11-10#1 · Todor Jivkov parti ve devlet görevlerinden istif) — Jivkov’un devlet başkanlığından ayrılış günü bulunamadı; enciklopedija.hr/clanak/zivkov-todor yalnız 1989 der.
+- [ ] B-Y1912-0101-08 (okunmadı): satır balkan-47 (arnavutluk-cumhuriyeti 1997-01-15#1 · Güney Arnavutluk'ta ilk büyük piramit yatı) — 2 milyon sayısının dayanağı okunmadı (denenmedi).
+- [ ] B-Y1912-0101-09 (denenmedi): satır balkan-48 (arnavutluk-cumhuriyeti 1997-07-23#1 · Haziran-Temmuz 1997 seçimlerinde Demokrati) — Meidani’nin seçim günü 23/24 Temmuz 1997 (denenmedi).
+- [ ] B-Y1912-0101-10 (denenmedi): satır balkan-55 (yunanistan-cumhuriyeti 1973-11-25#1 · Ioannidis Papadopoulos'u devirdi; Gizikis) — m-030920 ve m-030939 için akademik kaynak bu turda aranmadı.
+- [ ] B-Y1912-0101-11 (denenmedi): satır balkan-57 (hirvatistan 1993-01-22#1 · Maslenica Harekâtı: Hırvat ordusu Zadar çevresi ve ku) — Maslenica noktası ve 22 Ocak 1993 cephe değişimi yazılmadı.
+- [ ] B-Y1912-0101-12 (okunmadı): satır balkan-58 (hirvatistan 1991-11-18#1 · Vukovar düştü; üç aylık kuşatma sona erdi) — Beli Manastir ve Ilok’un 1991-1996 dönemi yazılmadı (gün okunmadı).
+- [ ] B-Y1912-0101-13 (denenmedi): satır balkan-63 (herzeg-bosna 1991-11-18#1 · Hırvat Topluluğu Herzeg-Bosna ilan edildi.) — Grude noktası eklenmedi.
+- [ ] B-Y1912-0101-14 (okunmadı): satır balkan-70 (carnaro-naiplik 1920-11-12#1 · Rapallo Antlaşması Fiume'yi bağımsız devlet saydı) — Krk ve Cres’in Kasım 1920 işgali için okunmuş kaynak yok.
+- [ ] B-Y1912-0101-15 (okunmadı): satır balkan-71 (fiume-serbest-devleti 1922-03-17#1 · Düzenin yeniden kurulması istemi üzerine İt) — 17 Mart 1922 sonrası İtalyan varlığının hukukî niteliği okunmadı.
+- [ ] B-Y1912-0101-16 (bulunamadı): satır balkan-78 (ozak 1945-04-30#1 · Trieste'de birkaç bin CLN gönüllüsü Alman idaresine karşı ay) — m-029783 için ikinci kaynak bulunamadı.
+- [ ] B-Y1912-0101-17 (denenmedi): satır balkan-81 (arnavutluk-italyan-koruma 1941-05-18#1 · Vasil Laçi, Tiran ziyareti sırasında II) — Laçi suikast girişimi 17/18 Mayıs 1941: kaynak bu turda aranmadı.
+- [ ] B-Y1912-0101-18 (denenmedi): satır iberya-1 (ispanya-milliyetci · Franco'nun birlikleri Vinaròs'ta Akdeniz'e ulaşıp Cumhuriye) — Vinaròs noktası eklenmedi; Castellón ve çevresinin günleri yazıldı.
+- [ ] B-Y1912-0101-19 (denenmedi): satır iberya-10 (cebelitarik-ingiliz · Ortak egemenlik önerisi referandumda reddedildi) — m-032091 atlas ufkunun (2000-12-31) dışında; silinmesi karar ister.
+- [ ] B-Y1912-0101-20 (okunmadı): satır iran-5 (iran 1971-11-30#1 · Ebu Musa ve Büyük/Küçük Tunb (kare 004-005, m-035651, m-0356) — Ebu Musa ve Tunb noktaları eklenmedi (koordinat ve zincir okunmadı).
+- [ ] B-Y1912-0101-21 (okunmadı): satır iran-8 (guney-arabistan-federasyonu 1959-02-11#1 · Altı Aden Himayesi devleti Güney Arap) — federasyona üye sultanlıkların katılım günleri okunmadı; künye 1959-1963 topraksız.
+- [ ] B-Y1912-0101-22 (açılamadı): satır amerika-3 (newfoundland-dominyonu 1927-01-01#1 · Privy Council Labrador kararı (m-029431)) — Labrador kararının günü: heritage.nf.ca yanıt vermedi (açılamadı).
+- [ ] B-Y1912-0101-23 (denenmedi): satır amerika-14 (kosta-rika-cumhuriyeti 1949-11-07#1 · Orduyu kalıcı kurum olarak kaldıran (12. m) — m-030094: Ulate’nin göreve başlama günü için akademik kaynak aranmadı.
+- [ ] B-Y1912-0101-24 (denenmedi): satır guney-4 (ingiliz-hindistani 1922-02-06#1 · Kabil Antlaşması yürürlükte — Torham Afganista) — Torham noktası eklenmedi.
+- [ ] B-Y1912-0101-25 (okunmadı): satır guney-12 (kalat-hanligi 1948-03-18#1 · Kharan, Las Bela ve Mekran Pakistan'a katıldı) — Kharan noktası ve Washuk’un bağlılığı okunmadı.
+- [ ] B-Y1912-0101-26 (denenmedi): satır guney-14 (portekiz-hindistani-goa 1954-08-02#1 · Gönüllüler Dadra'dan sonra Nagar Haveli'y) — Silvassa ve Dadra noktaları eklenmedi.
+- [ ] B-Y1912-0101-27 (okunmadı): satır guney-19 (swat-devleti 1915-04-24#1 · Swat devleti yeniden kuruldu (Abdul Jabbar Şah)) — Kalam ve Madyan’ın Swat’a giriş günleri okunmadı.
+- [ ] B-Y1912-0101-28 (denenmedi): satır guney-21 (swat-devleti 1969-07-28#1 · Swat, Dir ve Chitral Pakistan'a tam entegre edildi) — Dir ve Chitral noktaları ve künyeleri yok.
+- [ ] B-Y1912-0101-29 (okunmadı): satır guney-22 (swat-devleti 1918-01-01#1 · Miangul Abdul Wadud loya jirga ile Badşah seçildi) — bkz. satır 19; Wadud’un seçiliş günü okunmadı.
+- [ ] B-Y1912-0101-30 (denenmedi): satır guney-24 (maldivler-cumhuriyeti 1965-07-26#1 · Maldivler İngiltere ile imzalanan anlaşmayl) — iki atolün sultanlık dönemi yazılmadı.
+- [ ] B-Y1912-0101-31 (bulunamadı): İspanya İç Savaşı’nda kendi günü bulunamayan yerler: Ceuta, Bâdis, Hüseyme, İfni, Cabo Juby, Cádiz, Córdoba, Granada, Algeciras, Tarifa, Écija, Simancas, Jaca, Astorga, Vigo, Antequera, Ronda (giriş), Almuñécar, Ainsa, Sort, Vielha, Motril, Bellver, Arjona, Consuegra, Dénia, Mojácar, Villa Cisneros; kayıtlarda beyanlı. Albarracín 1936-1939 boşluk kaldı.
+- [ ] B-Y1912-0101-32 (okunmadı): Dalmaçya adaları Krk, Rab, Korçula, Vis, Mliyet, Uzunada: Eylül 1943 sonrası partizan ve Alman dönemleri yazılmadı (isg İtalya’nın teslimiyle biter, kurtuluş günleri Krk 16-17 Nisan 1945, Rab Nisan 1945).
+- [ ] B-Y1912-0101-33 (okunmadı): Yunanistan 1941-1944: bölge ayrımı ve boşaltma ülke düzeyinde okundu, şehirlerin kendi günleri yaklaşık (kayıtlarda beyanlı). Girit’te Alman garnizonunun teslim günü ve Kandiye, Resmo’nun 1944 boşaltılması okunmadı.
+- [ ] B-Y1912-0101-34 (okunmadı): Yugoslavya 1941-1945 yaklaşık günler: Kumanova, Ston, Brač, Hvar, Metković, Mokro, Pljevlja, Žabljak, Baç, Celje; Zvornik ve Travnik’in 1944 geçici alınışları yazılmadı; Kalkandelen, Gostivar, Mitroviça, Gilan kontrol edilmedi.
+- [ ] B-Y1912-0101-35 (okunmadı): Sırbistan’da kendi kurtuluş günü okunmayan yerler (Rudnik, Kurşunlu, Ürküp, Mali Zvornik, Ljubovija, Bajina Bašta, Kladovo, Donji Milanovac, Majdanpek, Golubac, Orašac, Takova, Hisarcık): isg almanya 1944-10-06 (ay) ile biter; NDH yerlerinin 1941 Nisan giriş günleri de (Trebinye ve Bileća dışında) ilan gününe bağlı, ay düzeyi.
+- [ ] B-Y1912-0101-36 (okunmadı): Kosova noktalarında (Prizren, Peç, Priştine, Debre, Kosova Ovası) Alman idaresinin başlangıcı Eylül 1943, ay düzeyi; Hronologija s. 521 Debre’nin o günlerde partizanlarda olduğunu yazar.
+- [ ] B-Y1912-0101-37 (bulunamadı): Udine’de Mayıs 1945 sonrası Yugoslav ya da Müttefik idaresinin kaynağı; encyclopedia.1914-1918-online.net ve archiviodistatoudine.cultura.gov.it yanıt vermedi.
+- [ ] B-Y1912-0101-38 (denenmedi): Trieste, Görz ve Pula’da 12 Haziran 1945’ten 1947/1954’e dek Müttefik askerî idaresi (A bölgesi) ayrı işgal olarak yazılmadı; bölgenin yöneticisi iki devletli, gösterim kararı ister.
+- [ ] B-Y1912-0101-39 (okunmadı): Ronda’nın alınış günü: kaynak yalnız 16 Eylül 1936 planını ve gecikmeyi verir; Nikarya ve Fornoz’un 1943 günü Sisam’dan; Livno, Ljubuški, Široki Brijeg’de Herzeg-Bosna fiilî idaresinin başlangıcı ilan gününden.
+- [ ] B-Y1912-0101-40 (okunmadı): Tiran: Kasım 1912 - Mayıs 1913 Sırp varlığı, 1916-1918 Avusturya uçlarının günü (Akçahisar’dan) ve 1918-1920 arası.
+- [ ] B-Y1912-0101-41 (okunmadı): Milos’taki Alman garnizonunun kendi teslim günü: kaynak (M. Kavala, s. 16) yalnız Almanya’nın 8 Mayıs 1945 genel teslimini verir; kayıt ay düzeyinde.
+- [ ] B-Y1912-0101-42 (EMRE KARARI): Kukla devletler (NDH, Nedić Sırbistanı, Salò, Quisling Norveçi, Vichy): toprak `s:` ile mi, işgal taraması `isg:` ile mi gösterilsin? Varsayılan: `s:` + işgal taraması (Nedić yerlerinde isg almanya var; NDH’de Alman/İtalyan idaresi kaynakta açık değil, isg yazılmadı).
+- [ ] B-Y1912-0101-43 (denenmedi): Norveç’te Quisling hükûmeti (1942-1945) atlasta künye ve dönem olarak yok; yukarıdaki karara bağlı.
+- [ ] B-Y1912-0101-44 (denenmedi): kronoloji_sira.json silinen kimlikleri taşıyabilir; paket/sıra yeniden üretilince düşmeli, kapıda sınanmalı.
+- [ ] B-Y1912-0101-45 (okunmadı): Mostar 1992-1996 bölünmüş şehir olarak gösterilemiyor; Bosanski Brod (Ekim 1992 sonrası), Bosanska Krupa (Nisan 1992 - Eylül 1995), Jajce (Ekim 1992 - Eylül 1995) Sırp denetimi yazılmadı.
+- [ ] B-Y1912-0101-46 (okunmadı): Banaluka, Trebinye, Bileća ve Bosna Dubiçası’nda Sırp yönetiminin günü Nisan 1992 başı diye beyanlı; Udine’nin 1945 günü Trieste’den.
+- [ ] B-Y1912-0101-47 (açılamadı): jmc.web.uah.es, e-revistas.uc3m.es, revistas.uvigo.es, raco.cat 403 verdi; paperspast.natlib.govt.nz engelledi; heritage.nf.ca, hcsmuseum.nic.in, digibug.ugr.es, archivo.casamemorialasauceda.es, revistes.iec.cat yanıt vermedi; ikinci turda repositorioinstitucional.ceu.es, www.iris.unina.it, elocus.lib.uoc.gr 403, revistes.udg.edu 503. İkinci istek gönderilmedi.
+- [ ] B-Y1912-0101-48 (okunmadı): m-029149 (Saint-Germain) için kaynak; metin denetiminde «tabandan kalan» sayılan cümleler bu turda yeniden açılmadı.
+
 ## BORC-0101D — örtüsüz kırılma günleri (1.01.2027)
 - [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
@@ -6066,3 +6139,33 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-DOGUASYA4-0101-12 (okunmadı): Wuhu'nun Taiping dönemi (19 Mart 1853 - 19 Temmuz 1864) ve Shaoxing'in 1861-63 Taiping dönemi.
 - [x] B-DOGUASYA4-0101-13 (kapandı 01.01.2027): okura görünen editör notları bütün dünyada çıkarılıp ic_not alanlarına taşındı; liste ve 10 yanlış eşleşme denetim/EDITOR-NOTU-LISTE-DOGUASYA4-0101.tsv'de. Kalan cümlelerin kaynağı bu işte okunmadı (yalnız çıkarma).
 - [ ] B-DOGUASYA4-0101-14 (açılamadı): history.army.mil ve jds.cssn.cn 403 verdi; ikinci istek gönderilmedi. Kuzeydoğu Çin'de Tsitsihar, Changchun ve Cilin'in Sovyet çekilme günleri için jilinlib ve Keesing metinleri bu oturumda okunmadı, alıntılar eski kayıttan.
+### DUZELT-DOGU-ASYA3-0101 (1.01.2027)
+
+- [ ] B-DOGUASYA3-0101-01 (motor): Hokuzan, Çuzan ve Nanzan 1322-1429 tek kimlikle (sanzan) boyanıyor; MOTOR-LISTE-DOGU-ASYA3-0101.
+- [ ] B-DOGUASYA3-0101-02 (bulunamadı): Sibirya seferi: Çita, Blagoveşçensk ve Habarovsk'un Japon işgal günleri, Nikolayevsk'in Haziran 1920'deki ikinci işgalinin bitişi (Norton 1923 okundu).
+- [ ] B-DOGUASYA3-0101-03 (bulunamadı): Dili (Doğu Timor) işgal başlangıcı: Williams istilayı 20 Şubat 1942 verir, atlasın başlangıcı 24 Şubat; şehrin alınış günü okunmadı.
+- [ ] B-DOGUASYA3-0101-04 (bulunamadı): m-029691 Rangun'un alınışı: Williams yalnız 6-7 Mart 1942 tahliyesini verir, akademik gün yok.
+- [ ] B-DOGUASYA3-0101-05 (bulunamadı): Wake Adası: ABD'nin alış günü ve 1945'te Japon garnizonunun teslim günü; nokta 1941-12-08'den başlıyor.
+- [ ] B-DOGUASYA3-0101-06 (bulunamadı): Rota'nın Alman ve Japon dönemini adıyla anan cümle; zincir Saipan'dan (ABİ MERKEZ, beyanlı).
+- [ ] B-DOGUASYA3-0101-07 (bulunamadı): Hualien ve Taitung'un fiilî Japon denetimi Haziran 1896 (Takekoshi); gün yok, harita 1895 devrini izliyor. m-028467–m-028471 Formosa künye maddeleri hâlâ Vikipedi kaynaklı (denenmedi).
+- [ ] B-DOGUASYA3-0101-08 (motor kararı): «San Salvador Kalesi», «Zeelandia Kalesi», «Nakijin Gusuku» adları kaleler bittikten sonra da etiket olarak görünüyor; dönemli ad alanı yok.
+- [ ] B-DOGUASYA3-0101-09 (bulunamadı): Kikai adası noktası: indirilen GeoNames cities500 kümesinde koordinat yok; 1609 ayrılması m-944105'te anılıyor.
+- [ ] B-DOGUASYA3-0101-10 (bulunamadı): Satsuma ordusunun 1609'da Okinawa'dan ayrıldığı gün; işgal taraması bu yüzden yazılmadı.
+- [ ] B-DOGUASYA3-0101-11 (bulunamadı): Tholing, Burang, Amdo, Nyingchi'nin 1642-1912 sahipliği ve Nyima, Xainza, Nagqu, Saga, Ngamring'i adıyla 1642'de anan kaynak; son beşi beyanlı yaklaşıklık. Gar ve Rutog'un 1683 öncesi (Guge, Ladakh) boş.
+- [ ] B-DOGUASYA3-0101-12 (teyitsiz aday): silinen m-030413: 29 Nisan 1959 sürgün idaresi kuruluşu yalnız Vikipedi aynasındaydı, ICJ 1959 raporunda bulunamadı.
+- [ ] B-DOGUASYA3-0101-13 (Emre bilgisi): 1720-1912 arasında Lhasa, Şigatse, Gyantse, Yarlung ve Sakya artık Qing değil Tibet renginde, Qing himayesi bağlılık olarak. Kayıttaki «KARAR-UYG-1015 (Emre #13: Sakya Lhasa modeline)» notunun tam metni bulunamadı; Sakya Lhasa'yı izlemeyi sürdürüyor. Geri istenirse tek dilim değişir.
+- [ ] B-DOGUASYA3-0101-14 (bulunamadı): Tawang'ın 1951 öncesi sahipliği; nokta eklenmedi.
+- [ ] B-DOGUASYA3-0101-15 (bulunamadı): İç Moğolistan (Ordos, Tümed, Çahar, Şilingol) 1368-1636: Sainshand, Erenhot, Xilinhot, Bayanhot noktalarının zinciri; HCCA V kabileleri anar, yerleri günle vermez.
+- [ ] B-DOGUASYA3-0101-16 (motor): 15. yüzyıl Oyrat gücünün künyesi ve yurdu.
+- [ ] B-DOGUASYA3-0101-17 (bulunamadı): Galdan'ın Halha işgali (1688): HCCA V başlangıcı ve 1690, 1696 muharebelerini verir; Karakurum ve Urga'nın ne zaman boşaltıldığını vermez.
+- [ ] B-DOGUASYA3-0101-18 (bulunamadı): Kobdo'nun alındığı gün: okunan kaynak yalnız Ağustos 1912 der, 20 Ağustos teyitsiz. Uvs noktasının «Kapsama 348» teknik adı haritada gizlidir (js/app.js teknikNoktaMi), okunmuş kaynakta yer adı bulunmadığı için değiştirilmedi; 2s satırı açık kalır.
+- [ ] B-DOGUASYA3-0101-19 (bulunamadı): Çamdo ve Markam'ın 1909 sonunda alındığı gün (harita 1909-12-01 kullanıyor, yıl düzeyi, beyanlı), Derge beyliğinin 1727-1908 bağlılık biçimi, 1950-10-19 dışında Doğu Tibet yerlerinin işgal günleri.
+- [ ] B-DOGUASYA3-0101-20 (bulunamadı): sanzan künyesine `tabi:` yazılmadı. Okunan kaynaklar (kotobank 南山, 北山, 琉球王国) Ming'in üç kralı ayrı yıllarda tanıdığını (冊封; 1372 haraç, 1380, 1383) söyler, himaye ya da egemenlik devri demez; tek kimlik üç krallığı taşıdığı için gün de tek değil.
+- [ ] B-DOGUASYA3-0101-21 (koşu sonrası ölçülecek): Wake Adası motorun kara dosyasında yok (motor_kara.geojson; denetim ölçümü), nokta kıyının 1,35 km dışında. Koşudan sonra boyanıp boyanmadığına bakılsın. Rota ve Saipan'da meiji-japonya ucu 1947-07-18, künye 1947-05-03'te bitiyor; ikisi birlikte ele alınmalı.
+## KUTSAL-0101 — işgal mi sahiplik mi (1 Ocak 2027, dal duzelt-kutsal-0101)
+- [x] B-KUTSAL-0101-1: KAPANDI 1.01.2027 (koordinatör kararı): 1736-39’da Niş, Azak, Özi, Hotin `s:`; Or Kapı, Yaş, Karasubazar kısa baskın/geçiş, `isg:`.
+- [x] B-KUTSAL-0101-2: KAPANDI 1.01.2027 (koordinatör kararı): Poti 1809-12 ve 1828-29 `isg:`, sahip Edirne 1829’da değişir. Sohum 1810’dan Akkerman’a (1826-10-07) dek `isg:`: Bükreş md. 6 iadeyi öngördü, Rusya vermedi, Osmanlı kaybı 1826’da kabul etti. Adakale ayrı sebep notuyla `s:` kaldı.
+- [ ] B-KUTSAL-0101-KARAR (Emre onayı bekliyor; koordinatör önerisi): "1768 öncesi kendi idaresine katılan yer `s:`; 1768 sonrası sahip barışla değişir, öncesi `isg:`". Öneriye göre yazıldı: Meciboj, Priştine, Prizren, Kosova Ovası, Niş 1737, Azak 1736-39, Özi 1737-39, Hotin 1739 (`s:`); Poti 1809-12 ve 1828-29, Sohum 1810-26 (`isg:`). Niş, Azak, Özi ve Hotin’de kale alındı, garnizon kondu; idareye katıldığı okunmadı, `s:` yalnız tutarlılık içindir. Onaylanmazsa geri çevrilir.
+- [ ] B-KUTSAL-0101-3 (gün DENENMEDİ): Butrint 1716 Osmanlı dönemi `isg:`, uçları yıl sınırı; aynı seferdeki Ayamavra ve Çuha `s:`. Gün okununca `s:` olmalı.
+- [ ] B-KUTSAL-0101-4 (gün açık makalede BULUNAMADI): Bar (Podolya) haritada 1672-1699 kesintisiz Osmanlı. Zapadenko - Leskiv 2022: Aralık 1673’te Bar hâlâ Osmanlı’daydı; Ekim 1676’da Leh garnizonundaydı, Haziran 1678’de çıkma emri aldı; 1684 sonrasında Osmanlı Kamaniçe dışındaki Podolya’yı fiilen elinde tutmuyordu. Lehlere geçiş (1674-76 arası) ve çıkış günü yazmıyor; Kołodziejczyk 1994 okunmalı. Aynı makale Yazlofça’nın Aralık 1673 başında Osmanlılarca boşaltıldığını, Lehlerin Zinkiv, Sataniv ve Yahilnytsia’yı geri aldığını da yazar; kayıtlarla karşılaştırılmadı.
+- [ ] B-KUTSAL-0101-5 (gün DENENMEDİ): Meciboj’un 1672-08-27 günü Kamaniçe’nin günüdür; aynı makale Osmanlı’nın kaleye 1673 başında yerleştiğini yazar.

@@ -3503,6 +3503,50 @@ Kaifeng: 6 Haziran 1938 öğleden sonra (China Year Book 1939, bl. XV) · 6 Hazi
 ## Ç-POSTIT2-0101-3 — Ural ve Sibirya 1919-1920 günleri (1 Ocak 2027)
 Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün veren okunmuş kaynak yok, tek kaynaklı. Perm: 3 Temmuz 1919 (Stewart) · 1 Temmuz (Başkurt Ansiklopedisi, KASA okuması 30.12.2026). Çita: partizanlar 20-21 Ekim 1920 gecesi girdi (Stewart) · haritada 10 Kasım 1920. KARAR: Perm 3 Temmuz; Çita değişmedi, ikinci kaynak bulunamadı. DURUM: AÇIK.
 
+## Ç-BATI3-0101-1 — Avignon’un 1768 işgali: 11 Haziran / 11 Aralık (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Avignone»: karar 9 Haziran, işgal «dall’11 dicembre seguente» · Joudou s. 413: «Louis XV s’étant emparé d’Avignon le 11 juin 1768». KARAR: 11 Haziran (karardan iki gün sonra; Treccani’de ay yanlışı olası). DURUM: AÇIK (üçüncü kaynak okunmadı).
+
+## Ç-BATI3-0101-2 — Avignon’un ikinci işgali: 1668-1669 / 1688-1689 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «2 ottobre 1668 … 20 ottobre 1669» · Pastor XXXII: La Trousse 13 Eylül 1688’de buyruk aldı, Ekim 1688’de kenti aldı; anlatılan regalia ve elçilik çekişmesi 1688’dedir. KARAR: 1688-10 (ay) ve 1689-10-20. DURUM: KAPALI.
+
+## Ç-BATI3-0101-3 — Ypres 1302’de ne zaman taraf değiştirdi (1 Ocak 2027, DUZELT-BATI3-0101)
+Pirenne I iki ayrı şey söyler: s. 419 (mayıs) zanaatkârlar kapıları Gui de Namur’a açtırdı; zafer anlatısında Ypres patriciyenin elindeydi, haber gelince zanaatkârlar yönetimi devirdi. KARAR: harita 11 Temmuz 1302’de kalır, madde Ypres’i anmaz. DURUM: AÇIK.
+
+## Ç-BATI3-0101-4 — Champagne’ın Fransa tacına katılması: 1284 / 1314 / 1364 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Champagne»: 1284 kişisel birlik, kesin katılım 1364 · eski madde 1314 (özet sayfa). KARAR: renk 1284’ten Fransa, metinde 1364. DURUM: KAPALI.
+
+## Ç-BATI3-0101-5 — Utrecht’in V. Karl’a geçişi: 20 / 21 Ekim 1528 (1 Ocak 2027, DUZELT-BATI3-0101)
+eski kayıt 20 Ekim (Vikipedi) · Pirenne III ve Treccani «Utrecht» 21 Ekim. KARAR: 21 Ekim, çift teyit. DURUM: KAPALI.
+
+## Ç-BATI3-0101-6 — Monako’nun Grimaldilere dönüşü: 1331 / 1341 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Principato di Monaco»: 1317 ve 1331’de geri alındı · Treccani «Grimaldi»: Carlo 1341’de Spinola’lardan satın aldı. KARAR: 1317-1357 Grimaldi, beyanlı. DURUM: AÇIK.
+
+## Ç-BATI3-0101-7 — Avignon ve Comtat’ın geri verilmesi: 10 / 23 Nisan 1774 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Avignone»: işgal «durò sino al 10 aprile 1774» · B. Thomas, Éditions du CTHS, 2015 (books.openedition.org/cths/1263): «Avignon et le Comtat sont rendus au pape Clément XIV le 23 avril 1774». KARAR: Avignon 10 Nisan, Carpentras (Comtat) 23 Nisan; üçüncü kaynak okunmadı. DURUM: AÇIK.
+## Ç-Y1912-0101-1 — León’un ayaklananlara geçişi: 19 / 20 Temmuz 1936 (1 Ocak 2027, DUZELT-Y1912-0101)
+Sevilla Üniversitesi kronolojisi 19 · León Üniversitesi yayını 20 Temmuz. KARAR: 20 Temmuz (yerel çalışma). DURUM: AÇIK.
+
+## Ç-Y1912-0101-2 — Málaga’nın düşüşü: 7 / 8 Şubat 1937 (1 Ocak 2027, DUZELT-Y1912-0101)
+Aynı kitap iki günü de verir (giriş 7, işgal 8). KARAR: 8 Şubat. DURUM: AÇIK.
+
+## Ç-Y1912-0101-3 — Menorka’nın teslimi: 8 / 9 / 11 Şubat 1939 (1 Ocak 2027, DUZELT-Y1912-0101)
+Santacreu · Balear Adaları Üniversitesi yayını. KARAR: 9 Şubat. DURUM: AÇIK.
+
+## Ç-Y1912-0101-4 — Son Alman birliklerinin Yunanistan’dan çıkışı: 1 / 2 Kasım 1944 (1 Ocak 2027, DUZELT-Y1912-0101)
+Woodhouse (Balkan Studies) 1 Kasım · DA Pam 20-243 «On 2 November the last organized German units to evacuate Greece crossed the border». KARAR: 1 Kasım; fark bir gün, madde notunda beyanlı. DURUM: AÇIK.
+
+## Ç-Y1912-0101-5 — Zanella’nın başkanlığı: 5 / 8 Ekim 1921 (1 Ocak 2027, DUZELT-Y1912-0101)
+Eski kayıt 5 Ekim (Vikipedi) · Treccani DBI: 5 Ekim Kurucu Meclisin açılışı, 8 Ekim başkanlık. KARAR: 8 Ekim. DURUM: KAPALI.
+
+## Ç-Y1912-0101-6 — Motril’in alınışı: Ocak / Şubat 1937 (1 Ocak 2027, DUZELT-Y1912-0101)
+Labrador Sierra (Cuadernos de Arte 55, 2024, s. 5; Gil Bracero 2004’ten) 10 Ocak 1937 · atlas kaydı Málaga’nın (8 Şubat) ardına koyar. KARAR: kayıt ay düzeyinde, beyanlı. DURUM: AÇIK.
+
+## Ç-Y1912-0101-7 — Tiran’ın başkent oluşu: 1920 / 1923 (1 Ocak 2027, DUZELT-Y1912-0101)
+Hrvatska enciklopedija 1920 · Treccani (1937) 1923. KARAR: 1920 (yıl). DURUM: AÇIK.
+
+## Ç-Y1912-0101-8 — Selanik’in boşaltılması: 30 / 31 Ekim 1944 (1 Ocak 2027, DUZELT-Y1912-0101)
+Hnilicka s. 41 «erst am 30. 10. 44 geräumt», s. 44 31 Ekim · Hronologija s. 898 çekilişi 31 Ekim altında anar. KARAR: 30 Ekim. DURUM: AÇIK.
+
 ## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
 Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
 
@@ -3521,3 +3565,14 @@ Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republ
 ## Ç-DOGUASYA4-0101-5 — Güney Kore anayasasının günü (m-018566, 1 Ocak 2027)
 
 - **Açık.** Appleman, South to the Naktong, bl. 1 (okundu): kabul 12 Temmuz 1948, ilan ertesi gün. Maddenin eski metni 17 Temmuz diyordu; o günün kaynağı bu oturumda okunmadı. Metinde yalnız "temmuzda" yazıyor; harita etkilenmez.
+## Ç-DOGUASYA3-0101-1 (m-018244, 1 Ocak 2027)
+Hollanda Doğu Hint Adaları'nın teslimi: Ricklefs ve Canon van Nederland 8 Mart 1942 · Nationaal Archief ve LoC Indonesia Country Study 9 Mart. KARAR: 9 Mart 1942.
+
+## Ç-DOGUASYA3-0101-2 (Lhasa, Tibet 1720-1912; m-013309, 1 Ocak 2027)
+Qing'in Tibet'teki konumu: TDV «tibet» 1720'den sonra doğrudan yönetim, 1751'de vasal devlet · Petech 1972 s. 260 himaye (1751-1912), 1721-1723 daha sıkı himaye · Snellgrove-Richardson 1968 üst hükümdarlık, antlaşmasız · Teichman 1922 s. 2-7 üst egemenlik altında Dalay Lama yönetimi, içişlerinde özerk. KARAR: üç bağımsız kaynakla himaye; yerleşimler Tibet'te, bağlılık künyede.
+
+## Ç-DOGUASYA3-0101-3 (m-030280, 1 Ocak 2027)
+Tibet Özerk Bölgesi Hazırlık Komitesi: ICJ 1959 raporunun kronolojisi açılışı 1 Ekim 1955'e koyar; aktardığı iki resmî metin «On April 22, 1956 … formally inaugurated» der. KARAR: 22 Nisan 1956, ikinci kaynak okunmadı.
+
+## Ç-DOGUASYA3-0101-4 (m-991845, 1 Ocak 2027)
+Batı Tibet'in Lhasa'ya bağlanması: Petech 1678-1683 (savaş 1681-1683) · Z. Ahmad 1679-1684 (Petech dipnotundan) · Snellgrove-Richardson kronolojisi 1684. KARAR: 1683, yıl düzeyi.

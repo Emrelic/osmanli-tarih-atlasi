@@ -127,7 +127,7 @@ window.YER_YAMA_CIN = [
  {
   "dosya": "kronoloji_cin.js",
   "t": "1449-09-01",
-  "b": "Tumu Krizi — Oyratlar Ming imparatorunu esir aldı",
+  "b": "Tumu Muharebesi: Oyratlar Ming imparatorunu esir aldı",
   "eksik_nokta": {
    "ad": "Tumu (Huailai yakını, Hebei)",
    "enlem": 40.354,

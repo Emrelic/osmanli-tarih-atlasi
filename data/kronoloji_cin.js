@@ -232,11 +232,11 @@ window.KRONOLOJI_CIN = [
   kaynak:"cin--ulke" },
 
 
-{ kimlik:"m-009662","toprak":false,  taraflar:["ming-hanedani"], t:"1449-09-01", b:"Tumu Krizi — Oyratlar Ming imparatorunu esir aldı", tur:"savas",
+{ kimlik:"m-009662","ic_not":"DOGU-ASYA3-0101: 8. ayın 15'i = 1 Eylül 1449 Jülyen.","ic_not_ikiz":"DOGU-ASYA3-0101: silinen ikiz m-024545 1449-09-01 «Tumu'da Oyratlar Ming imparatorunu esir aldı» (data/devletler.js)","toprak":false,  taraflar:["kuzey-yuan","ming-hanedani"], t:"1449-09-01", b:"Tumu Muharebesi: Oyratlar Ming imparatorunu esir aldı", tur:"savas",
   onem:5, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"],
   yer_id:"",
-  d:"Esen Han önderliğindeki Oyrat Moğolları, Tumu'da Ming ordusunu bozguna uğratıp bizzat Zhengtong İmparatoru'nu esir aldı. Felaket, Ming savunma sisteminin ve saray eünuh gücünün ciddi biçimde sorgulanmasına yol açtı.",
-  kaynak:"cin--ulke", yer_kon:[40.354,115.487] },
+  d:"Oyrat önderi Esen Tayşi 1449'da 20 bin atlıyla Çin'e girdi, Ming ordusunu yendi ve imparator Yingzong'u esir aldı. Pekin'e yürüdü ama kenti alamadı. Ertesi yıl barış yapıldı ve imparator ülkesine döndü.",
+  kaynak:"History of Civilizations of Central Asia, Vol. V (ed. C. Adle, I. Habib, K. M. Baipakov; UNESCO, Paris 2003; 01.01.2027 okundu): «In 1449 Esen Taishi entered China with 20,000 cavalry … the emperor was taken prisoner» · 世界大百科事典, «土木の変» (kotobank.jp; okundu): 1449, 8. ayın 15'i", yer_kon:[40.354,115.487] },
 
 { kimlik:"m-009783","toprak":false,  taraflar:["ming-hanedani"], t:"1457-02-11", b:"Tianshun restorasyonu — Zhengtong tahta geri döndü", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","hukumdar","konu-siyasi","konu-hanedan"],
@@ -470,11 +470,6 @@ window.KRONOLOJI_CIN = [
   d:"Kırk yedi bin küsur karakteri kapsayan Kangxi Zidian, imparatorun emriyle derlenip Çin sözlükçülüğünün standart referansı hâline geldi. Sözlüğün karakter sıralaması, yirminci yüzyıla dek Çince sözlüklerin temel çatısı olarak kullanıldı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-013307","toprak":true,  taraflar:["qing-hanedani"], t:"1720-09-24", ic_not:"AMDZ2-3012: gun 09-01 idi; Petech s.68: 23/VIII = 24 Eylul 1720 (okundu). Mukerrer: m-013309.", b:"Qing kuvvetleri Lhasa'ya girdi — Tibet himayeye alındı", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Lhasa",
-  d:"Cungarların Tibet'i işgaline karşılık Kangxi'nin gönderdiği ordu Lhasa'ya girip Cungarları kovdu. Qing bu tarihten sonra Tibet'te kalıcı bir himaye (amban valiliği) sistemi kurdu.",
-  kaynak:"L. Petech, China and Tibet in the Early XVIIIth Century (2. bs., Brill 1972), s.68 (archive.org tam metin)" },
 
 { kimlik:"m-013340","toprak":false,  taraflar:["qing-hanedani"], t:"1722-12-20", b:"Kangxi öldü, Yongzheng tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
@@ -828,11 +823,6 @@ window.KRONOLOJI_CIN = [
   d:"Qing ordusunun en güçlü komutanı Yuan Shikai, feragati sağlamasının karşılığında Sun Yat-sen'den cumhurbaşkanlığını devraldı. Yuan'ın giderek otoriterleşen yönetimi, cumhuriyetin ilk yıllarını istikrarsızlaştıracaktı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ taraflar: ["mogolistan", "tibet-ganden-phodrang", "cin-cumhuriyeti"], kimlik:"m-016872","toprak":true,  t:"1912-11-01", b:"Dış Moğolistan ve Tibet fiilî bağımsızlıklarını ilan etti", tur:"toprak-kayip",
-  onem:3, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"Lhasa",
-  d:"Qing'in çöküşünden yararlanan Dış Moğolistan ve Tibet, merkezî otoritenin zayıflığından yararlanarak kendi bağımsızlıklarını ilan etti. Genç cumhuriyet, iki bölge üzerindeki egemenlik iddiasını sürdürse de fiilî denetimi yeniden kuramadı.",
-  kaynak:"cin--ulke" },
 
 { kimlik:"m-016917","toprak":false,  taraflar:["cin-cumhuriyeti"], t:"1913-07-12", b:"İkinci Devrim — Yuan Shikai'ye karşı ayaklanma bastırıldı", tur:"isyan",
   onem:3, dunya:1, kapsam:"ic", etiket:["isyan","siyaset","konu-siyasi","konu-isyan"],

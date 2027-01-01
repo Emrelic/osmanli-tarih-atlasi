@@ -4372,19 +4372,19 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Gün yok; Jambi'ye özgü fetih günü kaynakta yok. 1286 Amoghapasa yazıtı Dharmasraya'dadır (BEYAN).",
   "sinir_id": []
  },
- { "odak_yer": ["Urasoe Gusuku (Chuzan merkezi)"], "kimlik":"m-008093","toprak":true, 
+ { "odak_yer": ["Urasoe Gusuku (Chuzan merkezi)","Nakijin Gusuku (Hokuzan merkezi)","Shimajiri-Ōzato Gusuku (Nanzan merkezi, Itoman)","Nago","Naha"], "kimlik":"m-008093","toprak":true, 
   "t": "1322-01-01",
   "devlet": "sanzan",
   "taraflar": [
    "sanzan",
    "ryukyu-shunten-eiso"
   ],
-  "b": "Urasoe Gusuku: Okinawa üçe ayrıldı, Chuzan krallığı Sanzan döneminin bir kolu oldu (c.1322)",
+  "b": "Okinawa üç krallığa ayrıldı",
   "tur": "toprak-kazanc",
   "onem": 3,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Urasoe Gusuku (Chuzan merkezi)",
+  "yer": "Urasoe Gusuku, Nakijin Gusuku, Shimajiri-Ōzato Gusuku, Nago, Naha",
   "yer_id": "Urasoe Gusuku (Chuzan merkezi)",
   "etiket": [
    "toprak-degisimi",
@@ -8832,7 +8832,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 5,
   "dunya": 5,
   "kapsam": "dis",
-  "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin), Dandong (Andong), Yueyang (Yuezhou), Changde, Hezhou (Babu), Guiping (Xunzhou), Huai'an, Yancheng",
+  "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin), Kobdo, Ölgiy, Uvs havzası, Dandong (Andong), Yueyang (Yuezhou), Changde, Hezhou (Babu), Guiping (Xunzhou), Huai'an, Yancheng",
   "yer_id": "Pekin (Hanbalık)",
   "etiket": ["son","siyaset","toprak-degisimi","konu-siyasi","konu-hanedan","dogu-kuyruk-1281-2000"],
   "d": "Altı yaşındaki imparator Puyi adına çıkarılan ferman, iki yüz altmış sekiz yıllık Qing hanedanına ve Çin'deki imparatorluk düzenine son verdi. Yönetim, Yuan Shikai önderliğindeki cumhuriyete devredildi. Qing'in elindeki bütün topraklar (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kuzeyde Leshou, Kanton'un güneyinde Nantou; kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da bu topraklar arasındaydı. Batı Moğolistan'da Kobdo, Ölgiy ve Uvs havzası, Ağustos 1912'de Moğolların eline geçene kadar Cumhuriyet'e bağlı sayıldı. İli'nin güneyindeki Tekes vadisi ve Yulduz havzası ile Tibet platosunun doğusundaki Madoi (Maduo) ve Maqên (Maqin) de cumhuriyete geçen topraklar arasındaydı.", "ic_not_d":"LAB-3112 d’den taşındı: dahil 119 yerleşim)",
@@ -8913,56 +8913,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "sinir_id": [],
   "ic_not": "Sakya başlangıcı: 1249 (Sa-skya Pandit Mogol Genel Valisi) ile Kublai’nin 1260’lardaki desteği arasında; 1264 künye değeri, onyıl hassasiyeti."
- },
- { "kimlik":"m-008506","toprak":true, 
-  "t": "1354-01-01",
-  "devlet": "tibet",
-  "taraflar": [
-   "tibet",
-   "sakya"
-  ],
-  "b": "Tibet (Phagmodrupa · Rinpungpa · Tsangpa) egemenliğine geçti — Yarlung",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Yarlung",
-  "yer_id": "Yarlung (Nêdong/Tsetang)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000"
-  ],
-  "d": "Yarlung yerleşiminin sahibi Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) iken Tibet (Phagmodrupa · Rinpungpa · Tsangpa) oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
-  "kaynak": "Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «in 1354 he triumphed over all his enemies, even attacking and occupying Sa-skya itself»; kronoloji: «1358 Byang-chub rGyal-mtshan of Phag-mo-gru (1302-1364) formally takes over power from Sa-skya.»",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "1354 fiilî zafer, 1358 resmî iktidar devri (Snellgrove & Richardson); 1354 seçildi."
- },
- { "kimlik":"m-018597","toprak":true, 
-  "t": "1951-05-23",
-  "devlet": "cin-halk-cumhuriyeti",
-  "taraflar": [
-   "cin-halk-cumhuriyeti",
-   "tibet-ganden-phodrang"
-  ],
-  "b": "Çin Halk Cumhuriyeti egemenliğine geçti — Yarlung",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Yarlung",
-  "yer_id": "Yarlung (Nêdong/Tsetang)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000"
-  ],
-  "d": "Yarlung yerleşiminin sahibi Tibet (Dalai Lama Hükûmeti, Ganden Phodrang) iken Çin Halk Cumhuriyeti oldu. Bu olayla Sakya Manastırı (Tibet) Çin Halk Cumhuriyeti egemenliğine geçti.",
-  "kaynak": "Ohio State Univ. Origins, J. Y. Lama, «The Seventeen Point Agreement: China’s Occupation of Tibet» (origins.osu.edu/milestones/seventeen-point-agreement-seventy-years-china-s-occupation-tibet; açıldı, okundu): «On May 23rd 1951, the \"Seventeen Point Agreement of the Central People’s Government and the Local Government of Tibet on Measures for the Peaceful Liberation of Tibet\" was signed.» | BEYANLI YAKLAŞIKLIK: Dalai Lama’nın onayı 24 Ekim 1951, PLA Lhasa’ya Eylül 1951’de; atlas künyesi tibet-ganden-phodrang t=1959-03-28 (Ganden Phodrang yerel hükûmeti 1959’a dek sürdü); sözleşme imza günü işaret. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): J. Y. Lama, 'The Seventeen Point Agreement: China's Occupation of Tibet', Origins (Ohio State Univ.) — açıldı, okundu",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "Egemenlik devri 17 Madde imza günü (1951-05-23) olarak yazıldı; Tibet yerel hükûmeti 1959’a dek yaşadı (künye ile çakışan ömür). Dalai Lama telgrafla onay 24 Ekim 1951."
  },
  { "kimlik":"m-008468","toprak":true, 
   "t": "1351-01-01",
