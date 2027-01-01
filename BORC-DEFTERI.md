@@ -6534,3 +6534,4 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-IKIZ4-0101-7 (denenmedi): Ç-IKIZ4-0101-1, -2 ve -3 için hakem araştırması yapılmadı.
 - [ ] B-BIRLESIK16-0101-1 (denenmedi): m-018100 (Hollanda'nın teslimi, 15 Mayıs 1940) metninden iki okunmamış ayrıntı çıkarıldı: Zeeland'daki birliklerin 17 Mayıs'a dek direnmesi ve Kraliçe Wilhelmina'nın 13 Mayıs'ta Londra'ya gidişi. Akademik kaynakta okunursa geri konur.
 - [ ] B-BIRLESIK16-0101-2 (açılamadı): TDV «Kılıcarslan I» sayfası 1 Ocak 2027'de 403 verdi; m-005080'in 1 Temmuz 1097 günü depodaki önceki okumaya dayanıyor, sayfa açılınca yeniden okunmalı.
+- [ ] B-BIRLESIK16-0101-3 (denenmedi): silinen m-038628'in yalnız EB1911'e dayanan ayrıntıları m-200133 metnine alınmadı: Mátyás'ı Katolik soyluların ilan etmesi, Moravya'nın büyük kısmını alması, Poděbrad'ın 1471'deki ölümüyle savaşın durması, tacın Brno'da giyilmesi. Akademik kaynak aranmadı.

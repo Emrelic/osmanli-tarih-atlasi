@@ -2,7 +2,7 @@
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
   "madde": 4273,
-  "silinen": 2643,
+  "silinen": 2644,
   "kunye": 125
  },
  "maddeler": [
@@ -86984,6 +86984,15 @@
    "t": "1267-09-29",
    "b": "Montgomery Barışı ve Marlborough Statüsü — Llywelyn Galler Prensi olarak tanındı; krallık sükûnete erdi",
    "kalan": "m-007457"
+  },
+  {
+   "kimlik": "m-038628",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1469-05-03",
+   "b": "Katolik soylular Olomouc'ta Macar Kralı Matthias'ı Bohemya kralı ilan etti",
+   "kalan": "m-200133"
   },
   {
    "kimlik": "m-038638",
