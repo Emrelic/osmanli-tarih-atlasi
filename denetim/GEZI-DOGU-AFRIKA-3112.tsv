@@ -30,3 +30,6 @@ S-24	kilva-sultanligi	1505-01-01#1	kamera	Kilve'nin Portekizce işgali maddesind
 S-28	ingiliz-uganda-himayesi	1896-06-30#1	kuşku	Himayenin genişletilmesi maddesinde Bunyoro, Toro, Nkore hâlâ bağımsız krallık boyalı (harita koşu 1228); veride 30.12'den beri üçü 1896-06-30'dan himaye, sonraki koşuda düzelmeli.
 S-29	ingiliz-nyasaland	1891-05-14#1	kuşku	Himaye ilanında Nyasa gölünün kuzeybatısı (Karonga) "Umman-Zengibar" boyalı; veride Karonga 1880-1895 umman-zengibar, o yöre için Zengibar sahipliği kuşkulu.
 S-29	ingiliz-mauritius	1814-05-30#1	kamera	Mauritius'un devri maddesinde kamera Fransa'ya (Paris, 48.86K) gidiyor; Mauritius hiç görünmüyor.
+S-33	fransiz-komorlari	1886-01-01#1	kuşku	Mohéli adasının yaklaşık kuzey yarısı boyasız (çapraz kesik), madde üç adanın tamamını himayeye alındı diyor (sebep ölçülmedi).
+S-33	fipa-nyakyusa	1281-01-01#1	kesin	Madde "1281 teşekkül etti" diyor; devletler.js ic_not_f f=1281'in epok damgası olduğunu, kuruluş tarihi olmadığını beyan ediyor (hata madde metninde).
+S-33	fipa-nyakyusa	1840-01-01#1	kuşku	Madde Fipa yaylasının Ngonilerce ele geçirildiğini söylüyor, haritada hiçbir değişim yok (veride Sumbawanga 1281-1890 kesintisiz fipa-nyakyusa; Ngoni hâkimiyetinin kalıcılığı kaynakla sınanmalı).

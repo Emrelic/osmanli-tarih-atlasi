@@ -46,3 +46,5 @@ S-29	ingiliz-gambiya	1891-01-01#1	kuşku	Aynı kök: nehrin güneyinde Kolda ve 
 S-32	gyaaman	1895-01-01#1	kuşku	Madde Fransız himayesine girişi 1895'e koyuyor, haritada ve veride Bondoukou 1893-07-12'den Fransız; değişim madde gününden yaklaşık 18 ay önce görünüyor (metin ile veri tarihi uyuşmuyor, kaynakla sınanmalı).
 S-32	gurma	1281-01-01#1	kesin	Madde "1281 Gurma krallığı teşekkül etti" diyor; devletler.js ic_not_f f=1281'in epok damgası olduğunu, kuruluş tarihi olmadığını beyan ediyor (hata madde metninde).
 S-32	gurma	1896-01-01#1	kuşku	Madde 1896'da Fransız işgalini anlatıyor, harita o gün Gurma'yı hâlâ bağımsız boyuyor (veride Fada Ngurma 1897-01-01'e dek gurma). [veride teyitli] Ayrıca "Yukarı Volta kolonisi" anakronik görünüyor (koloni 1919; kaynakla sınanmadı).
+S-33	gonja	1899-01-01#1	kuşku	1899 karesinde Aşanti hâlâ bağımsız boyalı (harita koşu 1228); veride Kumasi 1896-01-20'den ingiltere, sonraki koşuda düzelmeli.
+S-33	gambiya-mandinka	1894-01-01#1	kuşku	Gambiya gövdesi nehrin güneyinde Kolda ve Diouloulou yörelerine taşıyor ve Britanya parçaları kopuk duruyor; S-29'daki aynı kök (veride 30.12'den beri fransa-cumhuriyet, sonraki koşuda düzelmeli).
