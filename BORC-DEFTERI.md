@@ -4557,3 +4557,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-358 (01.01.2027, HAVVA, harita gezisi): m-023768 (Karnata Mithila, 1324): devlet bittikten sonra Simraungarh sahipsiz kalıyor; Delhi'ye ya da yerel bir yönetime geçmiş olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-359 (01.01.2027, HAVVA, harita gezisi): Sadiya: beyanlı boşluğun gerekçesi bayat, "chutiya" artık boya listesinde. Düzeltilmedi.
 - [ ] B-GEZI-HAVVA-3112-360 (01.01.2027, HAVVA, harita gezisi): m-024481: başlıkta "(atıf; açılmadı)" iç notu okura görünüyor. Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-361 (01.01.2027, HAVVA, harita gezisi): Okura görünen iç notlar: 23 maddenin başlığında ya da açıklamasında "okunmadı", "açılmadı", "teyitsiz" gibi çalışma notu var (15'i açıklamada "okunmadı"). Liste: denetim/GEZI-IC-NOT-HAVVA-0101.tsv. Adaydır, tek tek okunmadı; metinler düzeltilmedi.
