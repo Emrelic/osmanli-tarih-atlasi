@@ -5851,7 +5851,8 @@ Harita düzeltmeleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşud
 - [ ] B-DOGUASYA-0101-11 (denenmedi): Khanka gölü ve Ussuri-Tumen sınır hattı, 1860.
 - [ ] B-DOGUASYA-0101-12 (denenmedi): Lop Nur ve Kumtag çölü; sahipliği gösteren belge aranmadı.
 - [ ] B-DOGUASYA-0101-13 (denenmedi): Kırgız Tian Shan (Narın, Issık Göl) 1758-1864 sahipliği.
-- [ ] B-DOGUASYA-0101-14 (denenmedi): 1871-01-01 günlü İli maddesinin günü haritadaki 1871-07-04 ile uyuşmuyor.
+- [x] B-DOGUASYA-0101-14: 1871-01-01 günlü İli maddesi m-015967, 1871-07-04 günlü m-015969 ile birleşti.
 - [ ] B-DOGUASYA-0101-15 (denenmedi): Kobdo, Çöçek, Altay, Zaysan ve Ölgiy'in Cungar'dan Qing'e geçişi hâlâ 1755-01-01 yer tutucusunda.
-- [ ] B-DOGUASYA-0101-16 (bulunamadı): Genel koordinatörün istediği 27 Çin ikiz çifti: origin/duzelt-anadolu-bati-0101 denetim tablolarında (UYGULAMA-*-0101, IKIZ-UYGULAMA-3112) Çin listesi görülmedi; çiftler denenmedi.
+- [ ] B-DOGUASYA-0101-16 (denenmedi): LAB'ın Çin ikiz listesi (origin/worktree-gezi-metin-ortaasya-3112, IKIZ-HUKUM-LAB-3112.tsv, bölge ASYA) işlendi: denetim/IKIZ-DOGU-ASYA-0101.tsv. Açık kalan: başkentin Pekin'e taşınması 1420 mi 1421 mi (m-009347, m-024422), Ejei'nin teslimi (m-025617, m-012343); kaynak aranmadı.
 - [ ] B-DOGUASYA-0101-17 (okunmadı): m-018582 (1949) kaynağı Library of Congress Country Studies olarak kaldı, metni açılmadı; yeni noktaların 1949 girişleri ülke günüdür, şehir günleri okunmadı.
+- [ ] B-DOGUASYA-0101-18 (denenmedi): Changsha, Guilin, Nanning ve batı Yunnan'ın Üç Vasal başlangıcı hâlâ 1673-12-28 (isyanın genel günü). Qing shi gao j.6, 康熙十三年正月丁亥 (1674-02-27) kaydında «偏沅巡撫盧震棄長沙遁» der; şehir şehir düzeltilmedi. Lijiang, Chuxiong, Mengzi ve komşularının 1659 günü Kunming'den devralmadır.

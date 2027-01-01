@@ -137,11 +137,6 @@ window.KRONOLOJI_CIN = [
   d:"Başbakan Toqto'a, taşkınları önlemek için Sarı Nehir'i eski yatağına (Jia Lu) döndürecek dev bir angarya projesi başlattı. Yüz binlerce köylünün zorla çalıştırılması, biriken hoşnutsuzluğu isyana çeviren kıvılcımlardan biri oldu.",
   kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-008532","toprak":true,  taraflar:["yuan-hanedani"], t:"1356-04-10", b:"Zhu Yuanzhang Nanjing'i ele geçirdi", tur:"savas",
-  onem:4, dunya:1, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Nanking (Nanjing)",
-  d:"İsyancı önder Zhu Yuanzhang, güneydeki rakiplerine karşı üs olarak Nanjing'i (o zamanki adıyla Jiqing) aldı. Şehir, on iki yıl sonra ilan edeceği Ming hanedanının ilk başkenti olacaktı.",
-  kaynak:"The Cambridge History of China, cilt 7 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
 { kimlik:"m-008641","toprak":true,  taraflar:["yuan-hanedani","ming-hanedani"], t:"1368-01-23", b:"Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["hukumdar","kurulus","konu-siyasi","konu-hanedan"],
@@ -211,7 +206,7 @@ window.KRONOLOJI_CIN = [
   d:"Hồ hanedanının Ming'e karşı taht gasbı bahane edilerek Ming orduları Vietnam'ı işgal edip doğrudan eyalet olarak ilhak etti. İşgal, 1427'de Lê Lợi'nin direnişiyle geri püskürtülene dek yirmi yıl sürdü.",
   kaynak:"The Cambridge History of China, cilt 7 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-009178","toprak":false,  taraflar:["ming-hanedani"], t:"1405-07-11", b:"Zheng He'nin ilk deniz seferi başladı", tur:"kultur",
+{ kimlik:"m-009178","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-024329 1405-01-01 «Amiral Zheng He'nin büyük deniz seferleri başladı (1433'e dek)» (data/devletler.js)","toprak":false,  taraflar:["ming-hanedani"], t:"1405-07-11", b:"Zheng He'nin ilk deniz seferi başladı", tur:"kultur",
   onem:5, dunya:3, kapsam:"dis", etiket:["kesif","ticaret","diplomasi","konu-diplomasi","konu-ekonomi","konu-kultur","konu-kesif"],
   yer_id:"",
   d:"Müslüman amiral Zheng He, yüzlerce gemi ve yirmi sekiz bin kişilik dev bir filoyla Güneydoğu Asya ve Hint Okyanusu'na ilk seferini başlattı. 1433'e dek sürecek yedi seferden ilki, Ming Çin'inin deniz gücünü çağının hiçbir devletinin ulaşamadığı ölçekte sergiledi.",
@@ -376,11 +371,11 @@ window.KRONOLOJI_CIN = [
   d:"Matteo Ricci ile âlim-devlet adamı Xu Guangqi, Öklid'in Elementler'inin ilk altı kitabını Çinceye çevirip Batı geometrisini Çin bilim çevrelerine tanıttı. Çeviri, Cizvit-Çin bilimsel işbirliğinin en kalıcı ürünlerinden biri oldu.",
   kaynak:"The Cambridge History of China, cilt 8 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-012148","odak_yer":["Hetu Ala (Xinbin)"],"toprak":true,  taraflar:["ming-hanedani"], t:"1616-01-01", kesinlik:"yil", gun:"1616", ic_not_gun:"DENETIM-CIN-MOGOL-1028: eski t 1616-05-15 kaynaksızdı (1636 Qing ilan gününün kopyası görünüyor; kaynak yalnız 1616 yılını veriyor). Gün Qing Taizu shilu / Çin takvimi tablosuyla doğrulanamadı ⇒ yıl hassasiyeti (CLAUDE.md: tarih uydurma).", b:"Nurhaci \"Sonraki Jin\"i (Qing'in öncülü) ilan etti", tur:"kurulus",
+{ kimlik:"m-012148","ic_not_takvim":"天命元年正月壬申朔 = Gregoryen 1616-02-17 (ganzhi/JDN hesabı)","odak_yer":["Hetu Ala (Xinbin)"],"toprak":true,  taraflar:["qing-hanedani","ming-hanedani"], t:"1616-02-17", kesinlik:"gun", gun:"17 Şubat 1616", ic_not_gun:"DENETIM-CIN-MOGOL-1028: eski t 1616-05-15 kaynaksızdı (1636 Qing ilan gününün kopyası görünüyor; kaynak yalnız 1616 yılını veriyor). Gün Qing Taizu shilu / Çin takvimi tablosuyla doğrulanamadı ⇒ yıl hassasiyeti (CLAUDE.md: tarih uydurma). · DOGU-ASYA-0101 (2. tur): gün Qing shi gao j.1'de okundu, yıl yerine yazıldı.", b:"Nurhaci \"Sonraki Jin\"i (Qing'in öncülü) ilan etti", tur:"kurulus",
   onem:4, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"Hetu Ala (Xinbin)",
   d:"Mançu boylarını Sekiz Sancak sistemi altında birleştiren Nurhaci, kendisini han ilan edip \"Sonraki Jin\" hanedanını kurdu. Bu devlet, oğlu Hong Taiji'nin 1636'da Qing adını almasıyla imparatorluğa dönüşecekti.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+  kaynak:"Qing shi gao j.1 (zh.wikisource.org/wiki/清史稿/卷1; 01.01.2027 okundu): «天命元年丙辰春正月壬申朔，上卽位，建元天命，定國號曰金»; The Cambridge History of China, cilt 9 (Cambridge UP)" },
 
 { kimlik:"m-012180","toprak":false,  taraflar:["ming-hanedani"], t:"1619-04-14", b:"Sarhu Muharebesi — Ming, Nurhaci karşısında ağır yenilgi aldı", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -394,7 +389,7 @@ window.KRONOLOJI_CIN = [
   d:"Cizvit bilgin Adam Schall von Bell, Batı astronomi yöntemleriyle Çin takvimini düzeltme komisyonuna katıldı. Çalışma, Qing döneminde Shixian takvimi olarak resmîleşecek reformun temelini attı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ taraflar: ["qing-hanedani"], kimlik:"m-012357","toprak":false,  t:"1636-05-15", b:"Hong Taiji hanedan adını \"Qing\" ilan etti", tur:"kurulus",
+{ taraflar: ["qing-hanedani"], kimlik:"m-012357","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025625 1636-05-15 «Hong Taiji, hanedan adını \"Qing\" olarak ilan etti» (data/devletler.js)","toprak":false,  t:"1636-05-15", b:"Hong Taiji hanedan adını \"Qing\" ilan etti", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"Mukden (Şenyang)",
   d:"Nurhaci'nin oğlu Hong Taiji, Moğol ve Han Çinli tebaayı da kapsayan genişlemiş devletine \"Qing\" (\"Berrak\") adını verdi. İlan, Mançu devletinin bölgesel bir hanlıktan Çin'i hedefleyen bir imparatorluğa dönüştüğünü gösteriyordu.",
@@ -406,13 +401,13 @@ window.KRONOLOJI_CIN = [
   d:"Ming valisi, kuşatmacı Li Zicheng kuvvetlerini boğmak için Sarı Nehir seddini bilerek patlattı; taşkın hem şehri hem kuşatmacıları vurup on binlerce sivilin ölümüne yol açtı. Felaket, çöküş sürecindeki Ming devletinin çaresizliğini simgeliyordu.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ taraflar: ["dashun", "ming-hanedani"], kimlik:"m-012451","toprak":true,  t:"1644-04-25", b:"Li Zicheng Pekin'i aldı, son Ming imparatoru intihar etti", tur:"son",
+{ taraflar: ["dashun", "ming-hanedani"], kimlik:"m-012451","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025679 1644-04-25 «Li Zicheng'in köylü ordusu Pekin'i aldı, son imparator intihar etti (Güney Ming 1662'ye dek direndi)» (data/devletler.js)","toprak":true,  t:"1644-04-25", b:"Li Zicheng Pekin'i aldı, son Ming imparatoru intihar etti", tur:"son",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi"],
   yer_id:"Pekin (Hanbalık)",
-  d:"Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen, sarayın arkasındaki tepede kendini astı. Ming'in üç asırlık hâkimiyeti, hem iç isyan hem malî çöküşün birleşimiyle böyle sona erdi.",
+  d:"Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen, sarayın arkasındaki tepede kendini astı. Ming'in üç asırlık hâkimiyeti, hem iç isyan hem malî çöküşün birleşimiyle böyle sona erdi. Güneyde Ming adına direniş 1662'ye dek sürdü.",
   kaynak:"cin--ulke" },
 
-{ taraflar: ["qing-hanedani", "dashun"], kimlik:"m-012453","toprak":true,  t:"1644-06-06", b:"Qing orduları Pekin'i aldı, Dorgon nâip oldu", tur:"toprak-kazanc",
+{ taraflar: ["qing-hanedani", "dashun"], kimlik:"m-012453","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025680 1644-06-06 «Pekin'i alarak Çin'e hâkim oldu» (data/devletler.js)","toprak":true,  t:"1644-06-06", b:"Qing orduları Pekin'i aldı, Dorgon nâip oldu", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"Pekin (Hanbalık)",
   d:"Ming generali Wu Sangui'nin Şanhaiguan geçidini açmasıyla Qing orduları Pekin'e girip Li Zicheng'i kovdu. Nâip Dorgon, küçük yaştaki Shunzhi İmparatoru adına fiilî yönetimi ele aldı ve Çin'in tamamına yayılacak fetih başladı.",
@@ -424,11 +419,6 @@ window.KRONOLOJI_CIN = [
   d:"Qing yönetimi, bütün Han Çinli erkeklere Mançu saç örgüsünü ve giyim tarzını benimsemeyi zorunlu kıldı; \"saçını kes, başını kaybet\" sloganıyla dayatılan ferman şiddetli direnişle karşılandı. Uygulama, Qing egemenliğinin toplumsal simgesi ve iki buçuk asır boyunca sürecek bir zorunluluk hâline geldi.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-012461","toprak":true,  taraflar:["qing-hanedani"], t:"1645-06-08", b:"Nanjing düştü — Güney Ming direnişi güneye çekildi", tur:"toprak-kayip",
-  onem:3, dunya:2, kapsam:"ic", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Nanking (Nanjing)",
-  d:"Qing kuvvetleri Nanjing'de kurulu Hongguang sarayını devirip şehri aldı. Ming loyalistleri direnişi güneye, sırasıyla Fuzhou ve Kunming'e taşıyarak sürdürdü.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
 { kimlik:"m-012631","toprak":false,  taraflar:["qing-hanedani"], t:"1661-01-01", b:"Kangxi İmparatoru tahta çıktı", tur:"hukumdar",
   ic_not:"KASA KARARI (15 Kasım 2026): gün kaynakla desteklenmediği için YIL hassasiyetine inildi (1661-01-01 = 'yıl biliniyor'; gün teyitsiz). İki gün beyanı: Qing shi gao j.5 丁巳 = 1661-02-05 (Şunzhi ölümü), j.6 丙辰 = 1661-02-04 (aynı cümlede ölüm + tahta çıkış); ganzhi→JDN çevirisi atlasın yöntemiyle (sınama 乙卯=0220-11-25, 丁酉=0311-07-13; Academia Sinica/NAOJ tablosu bu ortamda okunamadı, JDN hesabı kullanıldı). Eski değer 1661-02-05 ölüm günüydü (atlas tahta çıkış diyordu), önceki ÇELİŞKİ notu: Qing shi gao j.5 «Shizu 2» (zh.wikisource.org/wiki/清史稿/卷5; okundu): 順治十八年正月 «丁巳，崩於養心殿» → 丁巳 = Gregoryen 1661-02-05 (Şunzhi'nin ÖLÜMÜ; metin: veliaht 27 gün yas tutup sonra tahta çıkar). Qing shi gao j.6 «Shengzu 1» (okundu): «正月丙辰，世祖崩，帝即位» → 丙辰 = 1661-02-04, yani ölümü bir gün önceye koyuyor — iki juan birbiriyle çelişir. İkincil kaynaklar tahta çıkışı 7 Şubat 1661 (己未) verir; birincil metinde 己未 OKUNMADI. Atlas günü 02-05 olsa olsa hükümdarlık değişiminin başladığı gün (ölüm); tahta çıkış günü teyitsiz. Değer değiştirilmedi.",
@@ -437,7 +427,7 @@ window.KRONOLOJI_CIN = [
   d:"Yedi yaşındaki Xuanye, naiplerin vesayeti altında Kangxi unvanıyla tahta çıktı. Altmış bir yıl sürecek saltanatı, Qing'in konsolidasyonunun ve toprak genişlemesinin altın çağı olacaktı.",
   kaynak:"cin--ulke" },
 
-{ taraflar: ["qing-hanedani", "guney-ming"], kimlik:"m-012639","toprak":true,  t:"1662-01-01", b:"Yongli yakalanıp idam edildi — Güney Ming direnişi bitti", tur:"son",
+{ taraflar: ["qing-hanedani", "guney-ming"], kimlik:"m-012639","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025788 1662-01-01 «Yongli teslim alınıp idam edildi, Ming direnişi anakarada bitti» (data/devletler.js)","toprak":true,  t:"1662-01-01", b:"Yongli yakalanıp idam edildi — Güney Ming direnişi bitti", tur:"son",
   onem:4, dunya:2, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi","konu-kisiler"],
   yer_id:"Kunming",
   d:"Ming'in son sarayının imparatoru Yongli, sığındığı Birmanya'dan Wu Sangui'nin kuvvetlerince teslim alınıp Kunming'de idam edildi. Ming hanedan direnişi böylece anakarada kesin olarak sona erdi.",
@@ -449,11 +439,6 @@ window.KRONOLOJI_CIN = [
   d:"Ming loyalisti Zheng Chenggong (Koxinga), Hollanda Doğu Hindistan Şirketi'nin Tayvan'daki kalesini kuşatıp adayı ele geçirdi. Zheng ailesi, adada 1683'e dek Qing'e karşı bağımsız bir üs sürdürecekti.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-012756","toprak":false,  taraflar:["qing-hanedani"], t:"1673-12-01", b:"Üç Senyörlük İsyanı (San Fan) başladı", tur:"isyan",
-  onem:4, dunya:2, kapsam:"ic", etiket:["isyan","askeri","konu-askeri","konu-isyan"],
-  yer_id:"Kunming",
-  d:"Qing'e fetihte yardım eden üç Han Çinli senyör (Wu Sangui başta), Kangxi'nin senyörlükleri kaldırma kararına karşı ayaklandı. Sekiz yıl süren isyan Kunming merkezliydi ve bastırılması Qing'in güneyi tam denetime alışının kesin dönüm noktası oldu.",
-  kaynak:"bulunamadı — arandı, yok (\"toga-timur\" ve San Fan/Wu Sangui'ye özgü TDV maddesi bulunamadı); dayanak: The Cambridge History of China, cilt 9 (Cambridge UP); 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
 
 
@@ -463,11 +448,6 @@ window.KRONOLOJI_CIN = [
   d:"Tayvan'ın fethiyle deniz güvenliği sağlanınca Kangxi, dört limanı yabancı ticarete resmen açtı. Karar, sonraki yüzyılın Kanton sistemine evrilecek dış ticaret düzeninin başlangıcıydı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-012939","toprak":true,  taraflar:["qing-hanedani"], t:"1689-09-06", ic_not_takvim:"Jülyen 27 Ağustos 1689 (Rus kaynakları; en.wikipedia Treaty of Nerchinsk, prlib.ru) = Gregoryen 6 Eylül 1689 (+10 gün); ÇELİŞKİ BEYANI: Çince kaynaklar (康熙二十八年七月二十四日 = 7 Eylül 1689; 163.com, udn blog — akademik değil) 7 Eylül verir; Rus Jülyen 27 Ağustos+10 = 6 Eylül. 1 günlük fark çözülemedi; yerleşim s: sınırlarıyla (09-06) birleştirildi, Çin akademik teyidi (Qing Shilu/Zhongguo Dang'an) aranacak", b:"Nerçinsk Antlaşması — Rusya ile sınır çizildi", tur:"antlasma",
-  onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"],
-  
-  d:"Qing ve Rus İmparatorluğu, Cizvit tercümanların arabuluculuğuyla Amur havzasındaki sınırı belirleyen Nerçinsk Antlaşması'nı imzaladı. Antlaşma, Çin'in Avrupa devletiyle eşit hukuk temelinde imzaladığı ilk modern andlaşmaydı.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor", ic_not_kaynak:"WebSearch ile tarih doğrulandı", yer_id:"Nerçinsk" },
 
 { kimlik:"m-012955","toprak":false,  taraflar:["qing-hanedani"], t:"1690-09-03", b:"Ulan Butung Muharebesi — Galdan'a karşı ilk büyük zafer", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -547,7 +527,6 @@ window.KRONOLOJI_CIN = [
   d:"Qianlong, Avrupalı tüccarların bütün deniz ticaretini yalnızca Kanton limanıyla ve tekelci hong tüccarları aracılığıyla sınırladı. Sistem, seksen beş yıl kadar sürecek ve Batılı devletlerin serbest ticaret taleplerinin (Macartney'den Afyon Savaşı'na) odağı olacaktı.", ic_not_d:"LAB-3112 düzeltme: «sekiz asır» → «seksen beş yıl kadar»; dayanak: madde t=1757; 1842 Nanking maddeleri sistemin 1842'de sona erdiğini yazar (1842-1757=85)",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{"kimlik":"m-013704","toprak":true,"taraflar":["qing-hanedani"],"t":"1759-08-23","b":"Doğu Türkistan (Altışehir) fethi tamamlandı","tur":"toprak-kazanc","onem":4,"dunya":2,"kapsam":"dis","etiket":["askeri","toprak-kazanc","konu-askeri"],"yer_id":"Kaşgar","d":"Cungarların çöküşünün ardından Qing orduları Tarım Havzası'ndaki müslüman Altışehir (Kaşgar başta) şehirlerini de ele geçirip bölgeyi \"Xinjiang\" (\"Yeni Sınır\") adıyla imparatorluğa kattı. Fetih, Qing'in tarihindeki en büyük tek toprak genişlemesiydi.","kaynak":"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor","ic_not":"Gün: Kaşgar ve Yarkent’in teslimi (Qing shi gao, juan 12; m-013709), 23 Ağustos 1759. Eski gün 1759-01-01 yalnız yıldı; Hotan 1758-10-28, Keriya 1758-12-18, Taşkurgan 1759-10-13 kendi maddelerindedir · AY-TAKVIMI2-3012"},
 
 { kimlik:"m-013705","toprak":false,  taraflar:["qing-hanedani"], t:"1759-01-01", b:"Flint Olayı — ticaret kısıtlamaları sıkılaştırıldı", tur:"ekonomi",
   onem:2, dunya:2, kapsam:"dis", etiket:["ticaret","konu-ekonomi"],
@@ -642,11 +621,6 @@ window.KRONOLOJI_CIN = [
   d:"Britanya donanması Kanton açıklarını abluka altına alıp Çin kıyılarını bombalamaya başladı. Modern buharlı savaş gemileri karşısında Qing donanması ve kıyı tahkimatı çaresiz kaldı; savaş iki yıl sürecekti.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-015353","toprak":true,  taraflar:["qing-hanedani"], t:"1842-08-29", b:"Nanking Antlaşması imzalandı", tur:"antlasma",
-  onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","toprak-kayip","ticaret","konu-askeri","konu-diplomasi","konu-ekonomi"],
-  yer_id:"Nanking (Nanjing)",
-  d:"HMS Cornwallis güvertesinde imzalanan antlaşmayla Qing, Hong Kong adasını Britanya'ya bıraktı, beş limanı (Kanton, Amoy, Fuzhou, Ningbo, Şanghay) serbest ticarete açtı ve ağır bir savaş tazminatı ödemeyi kabul etti. Antlaşma, Çin tarihinde \"eşit olmayan antlaşmalar\" döneminin ilkiydi ve Kanton tekel sistemini kalıcı olarak sona erdirdi.", ic_not_d:"LAB-3112 d’den taşındı: (bu johrun)",
-  kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP)", ic_not_kaynak:"WebSearch ile tarih doğrulandı (1842-08-29)" },
 
 { kimlik:"m-015496","toprak":false,  taraflar:["qing-hanedani"], t:"1850-01-01", b:"Xianfeng İmparatoru tahta çıktı", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"],
@@ -735,11 +709,6 @@ window.KRONOLOJI_CIN = [
   d:"Li Hongzhang'ın öncülüğünde Şanghay'da kurulan Jiangnan Tersanesi, Batı tipi buharlı gemi ve silah üretimini Çin topraklarında başlattı. Tesis, Kendini Güçlendirme Hareketi'nin en büyük sınaî yatırımlarından biriydi.",
   kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-015967","toprak":true,  taraflar:["qing-hanedani"], t:"1871-01-01", b:"İli Krizi — Rusya bölgeyi işgal etti", tur:"toprak-kayip",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  
-  d:"Doğu Türkistan'daki Yakup Bey isyanının doğurduğu istikrarsızlıktan yararlanan Rusya, İli vadisini \"düzeni korumak\" bahanesiyle işgal etti. On yıl sürecek diplomatik kriz, 1881 St. Petersburg Antlaşması'yla bölgenin büyük kısmının Qing'e iadesiyle çözülecekti.",
-  kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Gulca (Yining)" },
 
 { kimlik:"m-016001","toprak":false,  taraflar:["qing-hanedani"], t:"1872-01-01", b:"İlk Çinli öğrenci grubu Amerika'ya gönderildi", tur:"bilim",
   onem:2, dunya:1, kapsam:"dis", etiket:["egitim","bilim","konu-bilim","konu-egitim"],
@@ -783,11 +752,6 @@ window.KRONOLOJI_CIN = [
   d:"Kore üzerindeki nüfuz mücadelesi, Japon donanmasının Çin nakliyesini vurmasıyla açık savaşa dönüştü. Modernleşmiş Japon ordusu karşısında Qing kara ve deniz kuvvetleri art arda ağır yenilgiler aldı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[37,126.28] },
 
-{ kimlik:"m-016493","toprak":true,  taraflar:["qing-hanedani"], t:"1895-04-17", b:"Şimonoseki Antlaşması imzalandı", tur:"antlasma",
-  onem:5, dunya:5, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Li Hongzhang'ın imzaladığı antlaşmayla Qing, Kore'nin bağımsızlığını tanıdı, Tayvan ve Liaodong yarımadasını Japonya'ya bıraktı ve ağır bir tazminat ödemeyi kabul etti. Yenilgi, Çin'in kendi bölgesinde bile artık büyük bir güç sayılmadığını Avrupa devletlerine gösterip yeni bir imtiyaz yarışını (scramble for concessions) tetikledi.",
-  kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP)", ic_not_kaynak:"WebSearch ile tarih doğrulandı (1895-04-17)", yer_kon:[33.949,130.921] },
 
 { kimlik:"m-016555","toprak":false,  taraflar:["qing-hanedani"], t:"1898-06-11", b:"Yüz Gün Reformu başladı", tur:"reform",
   onem:5, dunya:2, kapsam:"ic", etiket:["reform","siyaset","konu-siyasi","konu-islahat"],
@@ -814,12 +778,6 @@ window.KRONOLOJI_CIN = [
   kaynak:"旅大租地條約 (zh.wikisource.org/wiki/旅大租地條約; açıldı, okundu): «一八九八年三月二十七日，光緒二十四年三月初六日»; 1. madde «旅順口、大連灣暨附近水面»; 3. madde «定二十五年為限» (Gregoryen 1898-03-27; Rus takvimi 15 Mart)",
   ic_not:"Takvim: kaynak Batı karşılığını (27 Mart 1898) kendisi veriyor (Gregoryen); Rus Jülyen günü 15 Mart (kaynakta). Sözleşme imza günü; fiilî Rus işgali 1898-03-27 sonrası (yerleşim `s:` ucu 1898-03-27). Dalian (Dalny) için atlas yerleşimi YOK (kuyruk). İkinci bağımsız akademik kaynak OKUNMADI." },
 
-{ kimlik:"m-016558","toprak":true,  taraflar:["qing-hanedani","ingiltere"], t:"1898-07-01", b:"Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı", tur:"toprak-kayip",
-  onem:2, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-diplomasi"],
-  yer_id:"", yer_kon:[37.5,122.1],
-  d:"Rusya'nın Port Arthur kirasına karşılık Britanya, Shandong'un doğu ucundaki Weihaiwei limanını, Rusya Port Arthur'da kaldığı sürece kiraladı; kira bölgesi 1930'a dek İngiliz idaresinde kaldı.",
-  kaynak:"訂租威海衛專條 (zh.wikisource.org/wiki/訂租威海衛專條; açıldı, okundu): «光緒二十四年五月十三日，即西曆1898年7月1日»; kira süresi «租期應按照俄國駐守旅順之期相同»",
-  ic_not:"Takvim: kaynak Batı karşılığını (1 Temmuz 1898) veriyor (Gregoryen). Kira bitişi (1930-10-01) bu turda birincil metinle OKUNMADI (ikincil: Vikipedi türevi; sayılmadı) — yazılmadı. Weihaiwei yerleşimi/künyesi atlasta YOK (kuyruk); yer_kon koordinatı yaklaşık liman konumu (37.5N 122.1E), yer_id boş (var olmayan yerleşim adı yazılmadı)." },
 
 { kimlik:"m-016583","toprak":false,  taraflar:["qing-hanedani"], t:"1899-10-18", b:"Boksör Ayaklanması yayılmaya başladı", tur:"isyan",
   onem:5, dunya:4, kapsam:"ic", etiket:["isyan","din","konu-isyan","konu-din"],
@@ -871,7 +829,7 @@ window.KRONOLOJI_CIN = [
   d:"Qing hükümetinin yerel yatırımcıların elindeki demiryolu hatlarını yabancı kredili merkezî bir projeye devretme kararı, Sichuan'da geniş bir protesto dalgası (Baolu Yundong) başlattı. Protesto, beş ay sonra Wuchang'daki askerî isyanın dolaylı fitili olacaktı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Çengdu (Chengdu)" },
 
-{ taraflar: ["qing-hanedani", "cin-cumhuriyeti"], kimlik:"m-016809","toprak":false,  t:"1911-10-10", b:"Wuchang Ayaklanması — Xinhai Devrimi başladı", tur:"isyan",
+{ taraflar: ["qing-hanedani", "cin-cumhuriyeti"], kimlik:"m-016809","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-028809 1911-10-10 «Wuchang ayaklanması: Qing hanedanına karşı devrim başladı» (data/devletler.js)","toprak":false,  t:"1911-10-10", b:"Wuchang Ayaklanması — Xinhai Devrimi başladı", tur:"isyan",
   onem:5, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Xinhai Devrimi — iki bin yıllık Çin imparatorluk düzeninin sonu", kapsam:"ic", etiket:["isyan","kurulus","konu-siyasi","konu-isyan"],
   yer_id:"Wuchang (Wuhan)",
   d:"Devrimci subayların Wuchang garnizonundaki plansız bir bomba kazasının ardından harekete geçmesi, hızla bütün eyaletlere yayılan bir isyan zincirine dönüştü. Wuchang Ayaklanması, iki bin yıllık imparatorluk sistemini üç ay içinde çökertecek Xinhai Devrimi'nin fitilini ateşledi.",
@@ -913,7 +871,7 @@ window.KRONOLOJI_CIN = [
   d:"Yuan Shikai, monarşiyi \"Hongxian\" devri adıyla yeniden kurma girişiminde bulundu; karar hem eski cumhuriyetçilerden hem kendi generallerinden şiddetli tepki gördü. Yaygın isyan tehdidi karşısında Yuan, ilanından seksen üç gün sonra girişimden vazgeçmek zorunda kaldı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ taraflar: ["cin-cumhuriyeti"], kimlik:"m-017134","toprak":false,  t:"1916-06-06", b:"Yuan Shikai öldü — savaş ağaları dönemi başladı", tur:"son",
+{ taraflar: ["cin-cumhuriyeti"], kimlik:"m-017134","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-028917 1916-06-06 «Yuan Shikai'nin ölümü: savaş ağaları dönemi başladı» (data/devletler.js)","toprak":false,  t:"1916-06-06", b:"Yuan Shikai öldü — savaş ağaları dönemi başladı", tur:"son",
   onem:5, dunya:3, kapsam:"ic", etiket:["siyaset","son","konu-siyasi","konu-kisiler"],
   yer_id:"Pekin (Hanbalık)",
   d:"İtibarını yitirmiş biçimde ölen Yuan Shikai'nin ardından merkezî otorite fiilen çöktü; ülke bölgesel askerî valilerin (savaş ağaları) denetimindeki parçalı bir düzene girdi. Bu dönem, cumhuriyetin adı var kendisi yok bir merkezî hükümetle 1920'lerin sonuna dek sürecekti.",

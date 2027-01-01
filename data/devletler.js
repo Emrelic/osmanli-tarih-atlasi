@@ -5448,9 +5448,7 @@ window.DEVLETLER = [
   kaynak:"cin--ulke",
   kronoloji:[
     { kimlik:"m-024053", odak_yer:["Pekin"], t:"1368-01-23", tur:"kurulus", b:"Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi", kaynak:"Ming shi j.2 «Taizu 2» (zh.wikisource.org/wiki/明史/卷2; açıldı, okundu): 洪武元年 «春正月乙亥，祀天地於南郊，即皇帝位» → 乙亥 = Jülyen 1368-01-23 (JDN hesabı; sınama 乙卯=0220-11-25); gün Jülyen kalır. Teyit: tarih atlasın künye f'si ile aynı; ikinci akademik kaynak OKUNMADI." },
-    { kimlik:"m-024329", odak_yer:["Nanking (Nanjing)"], t:"1405-01-01", tur:"antlasma", b:"Amiral Zheng He'nin büyük deniz seferleri başladı (1433'e dek)" },
-    { kimlik:"m-024422", odak_yer:["Pekin"], t:"1421-01-01", tur:"hukumdar", b:"Başkent Nanjing'den Pekin'e taşındı" },
-    { kimlik:"m-025679", odak_yer:["Pekin"], t:"1644-04-25", tur:"son", b:"Li Zicheng'in köylü ordusu Pekin'i aldı, son imparator intihar etti (Güney Ming 1662'ye dek direndi)" }
+    { kimlik:"m-024422", odak_yer:["Pekin"], t:"1421-01-01", tur:"hukumdar", b:"Başkent Nanjing'den Pekin'e taşındı" }
   ]
 },
 { id:"xi-liang-li-gao", ad:"Batı Liang (Li Gao, 西涼)", tur:"krallik", bolge:"dogu-asya",
@@ -5479,9 +5477,7 @@ window.DEVLETLER = [
   ozet:"Mançu Nurhaci'nin 1616'da kurduğu Sonraki Jin (Hou Jin) devletinin, oğlu Hong Taiji'nin 15 Mayıs 1636'da Qing adını almasıyla sürdüğü, Ming'in yıkılışından yararlanıp Çin'e hâkim olan son imparatorluk hanedanı; Afyon Savaşları ve Batı baskısıyla zayıflayıp 1911 Devrimi'yle sona erdi. [DENETIM-CIN-MOGOL 1028: künye aşımı sınıfı «aynı polity sürüyor ⇒ künyeyi GENİŞLET»; Mukden/Liaoyang/Lüşun 1621-1636 dilimleri Sonraki Jin dönemidir; f=1616 yıl hassasiyeti, gün doğrulanamadı.]",
   kaynak:"cin--ulke · The Cambridge History of China, cilt 9 (Cambridge UP): Nurhaci 1616'da han ilan etti, devlet adı Jin (Hou Jin); 1636'da Qing",
   kronoloji:[
-    { kimlik:"m-025521", odak_yer:["Hetu Ala (Xinbin)"], t:"1616-01-01", tur:"kurulus", b:"Nurhaci Sonraki Jin (Hou Jin) devletini kurdu — Qing'in öncülü", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (günü doğrulanamadı, yıl) · LAB-3112 b’den taşındı: öncülü, aynı polity", kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP)" },
-    { kimlik:"m-025625", odak_yer:["Mukden"], t:"1636-05-15", tur:"kurulus", b:"Hong Taiji, hanedan adını \"Qing\" olarak ilan etti" },
-    { kimlik:"m-025680", odak_yer:["Pekin"], t:"1644-06-06", tur:"toprak-kazanc", b:"Pekin'i alarak Çin'e hâkim oldu" },
+    { kimlik:"m-025521", odak_yer:["Hetu Ala (Xinbin)"], t:"1616-02-17", tur:"kurulus", b:"Nurhaci Sonraki Jin (Hou Jin) devletini kurdu — Qing'in öncülü", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (günü doğrulanamadı, yıl) · LAB-3112 b’den taşındı: öncülü, aynı polity", kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP)" },
     { kimlik:"m-027388", odak_yer:["Kanton (Guangzhou)"], t:"1839-11-03", tur:"savas", b:"Birinci Afyon Savaşı'nın ilk çatışması Chuanbi'de yaşandı; savaş Çin'in kapılarını Batı'ya zorla açacaktı", ic_not_t:"LAB2-3112: t 1839-01-01 → 1839-11-03; dayanak: Çift teyit (gün): Chuanbi çatışması 3 Kasım 1839 (Treccani; Chang s. 205-206). Chang savaşın 'resmen' Haziran 1840 Kanton ablukasıyla başladığını yazar (s. 209: 'a blockade of Canton was declared ... the Opium War formally began') — kronoloji_cin m-015311 1840-06-01 bu ikinci anlamdır; iki madde farklı olayları tarihler.", ic_not_b:"LAB2-3112 düzeltme: önceki «Savaşı başladı, Batı'ya kapılar zorla açıld»; dayanak: t notunda", kaynak:"Treccani, Dizionario di Storia, «oppio, guerre dell'»: 3 Kasım 1839 · Chang Hsin-pao, Commissioner Lin and the Opium War (Harvard UP 1964), s. 205-209" },
     { kimlik:"m-028608", odak_yer:["Mukden"], t:"1900-01-01", tur:"isyan", b:"Boksör Ayaklanması sekiz ülkenin müdahalesiyle bastırıldı" },
     { kimlik:"m-028817", odak_yer:["Mukden"], t:"1912-02-12", tur:"son", b:"Son imparator Puyi tahttan feragat etti, Çin Cumhuriyeti ilan edildi", ic_not:"Kaynak bu oturumda okunmadı; gün eski kayıttandır (BORC-DEFTERI B-GEZI-GDA3-3012-10)." },
@@ -5497,7 +5493,6 @@ window.DEVLETLER = [
   kaynak:"Qing Shilu (Shengzu shilu) juan 150, Kangxi 30 (1691) 5. ay 戊子 (Wikisource 清實錄/聖祖仁皇帝實錄/卷之150, bu oturumda okundu): «將爾等與朕四十九旗一例編設 … 土謝圖汗車臣汗名號俱著仍舊存留 … 去其濟農諾顏之名，皆封為多羅郡王» · Qing Shi gao juan 521 藩部四 (Wikisource 清史稿/卷521, bu oturumda okundu): «自是始稱土謝圖汗部», «雍正三年，上以所部系出賽因諾顏 … 別為一部 … 喀爾喀有四部自此始», «乾隆二十七年，於是部中旗汗山北之庫倫置辦事大臣», «宣統三年 … 十一月，哲布尊丹巴稱尊號於庫倫»",
   ic_not:"UMIT-1115b-mogolistan · doğrulama: okundu (Qing Shilu juan 150, Qing Shi gao juan 521). f GÜN: 戊子 = 1691-05-30 (Çin ay-güneş → Gregoryen, 1691>1582; 干支 sayımı: 丙戌=05-28, 丁亥=05-29, 戊子=05-30). Gün çelişkisi/ayrım: Shilu aynı toplantıyı 乙酉 (05-27, varış) · 丁亥 (05-29, Tüşetü Han ve Jebtsundamba'nın huzura kabulü) · 戊子 (05-30, ikinci ziyafet ve «49 bayrakla aynı sırada düzenleme» fermanı, rütbe/zasak dağıtımı) olarak ayrı günlere koyar; künye f, Halha'nın Qing idarî düzenine ALINDIĞI gün olan 戊子 (05-30) seçildi (Dolon Nor buluşmasının huzur günü 05-29 ayrı maddedir). t: Qing Shi gao juan 521 (Çeçen Han bölümü) yalnız «宣統三年 … 十一月» (Xuantong 3, 11. ay ≈ 1911-12-21..1912-01-19) yazar; gün teyitsiz, 1911-12-29 komşu künye (mogolistan f) ile hizalıdır (gün komşudan: mogolistan künyesi; o künyenin kaynağı «bulunamadı», kesinlik t=ay). Bağlı birimler: Kobdo/Uriyanhay/Uliastay generalliği ve İç Moğolistan (Çahar, Ordos, Tümed) bu künyede DEĞİL, qing-hanedani'nda kalır (kaynakta aymak olarak okunmadı). Yerleşim penceresi: 8 mevcut yerleşimin 1691-05-30→1911-12-29 dilimi bu künyeye bağlandı (Urga, Kerulen, Halhın Gol, Öndörhaan, Bulgan, Mörön, Gobi-Altay, Bayanhongor).",
   kronoloji:[
-    { kimlik:"m-025928", odak_yer:["Urga (Ulan Batur)","Öndörhaan (Hentiy)","Kerulen (Çoybalsan)"], t:"1691-05-30", tur:"kurulus", b:"Kangxi Dolon Nor'da Halha yedi hoşununu Qing'in 49 bayrağıyla aynı düzene aldı: han, vang, beyle, taiji unvanları ve zasaklar verildi; Tüşetü Han ve Çeçen Han unvanları korundu", kaynak:"Qing Shilu juan 150 (Wikisource) 5. ay 戊子; Qing Shi gao juan 521 «自是始稱土謝圖汗部»" },
     { kimlik:"m-026107", odak_yer:["Bulgan","Bayanhongor"], t:"1725-01-01", tur:"siyaset", ic_not_ham_b:"Yongzheng 3: Tüşetü Han aymağından 19 zasak ayrılıp Sain Noyan aymağı kuruldu; Halha dört aymağa çıktı [gün teyitsiz: yalnız yıl okundu]", b:"Yongzheng 3: Tüşetü Han aymağından 19 zasak ayrılıp Sain Noyan aymağı kuruldu; Halha dört aymağa çıktı", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (yalnız yılı doğrulanabildi; günü doğrulanamadı)", kaynak:"Qing Shi gao juan 521 (Wikisource): «雍正三年 … 別為一部，以其祖賽因諾顏號冠之，稱喀爾喀中路，不復隸土謝圖汗部。喀爾喀有四部自此始»" },
     { kimlik:"m-026300", odak_yer:["Urga (Ulan Batur)"], t:"1762-01-01", tur:"siyaset", ic_not_ham_b:"Qianlong 27: Tüşetü Han aymağı içinde Kulun'da (Urga) Qing Kulun amban (辦事大臣) makamı kuruldu [gün teyitsiz: yalnız yıl okundu]", b:"Qianlong 27: Tüşetü Han aymağı içinde Kulun'da (Urga) Qing Kulun amban (辦事大臣) makamı kuruldu", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (yalnız yılı doğrulanabildi; günü doğrulanamadı)", kaynak:"Qing Shi gao juan 521 (Wikisource): «乾隆二十七年，於是部中旗汗山北之庫倫置辦事大臣»" },
     { kimlik:"m-028812", odak_yer:["Urga (Ulan Batur)"], t:"1911-12-29", kesinlik:"ay", tur:"son", b:"Jebtsundamba Khutughtu Kulun'da hükümdarlık unvanı aldı; Halha aymakları Qing'den ayrılıp Bogd Hanlık'a bağlandı", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (günü doğrulanamadı; kaynakta yalnız ay veriliyor)", kaynak:"Qing Shi gao juan 521 (Wikisource): «宣統三年 … 十一月，哲布尊丹巴稱尊號於庫倫，脅是部王、公、扎薩克等附之»" }
@@ -7569,8 +7564,7 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-025677", odak_yer:["Nanking","Pekin"], t:"1644-06-19", tur:"kurulus", b:"Pekin düşüp Chongzhen canına kıyınca Nanking'de Hongguang sarayı kuruldu", kaynak:"Hummel (ed.), Eminent Chinese of the Ch'ing Period (1943), Chu Yu-sung: 7 Haziran 監國, 19 Haziran 1644 imparator unvanı" },
     { kimlik:"m-025690", odak_yer:["Nanking"], t:"1645-06-08", tur:"toprak-kayip", b:"Qing kuvvetleri Nanking'i aldı, direniş güneye çekildi" },
-    { kimlik:"m-025776", odak_yer:["Nanking"], t:"1659-01-07", tur:"toprak-kayip", b:"Yongli imparatoru Yunnan'ı bırakıp Birmanya'ya sığındı" },
-    { kimlik:"m-025788", odak_yer:["Nanking"], t:"1662-01-01", tur:"son", b:"Yongli teslim alınıp idam edildi, Ming direnişi anakarada bitti" }
+    { kimlik:"m-025776", odak_yer:["Nanking"], t:"1659-01-07", tur:"toprak-kayip", b:"Yongli imparatoru Yunnan'ı bırakıp Birmanya'ya sığındı" }
   ]
 },
 { id:"nguyen-beyligi", ad:"Nguyễn Beyleri (Đàng Trong)", tur:"beylik", bolge:"guneydogu-asya",
@@ -7607,9 +7601,7 @@ window.DEVLETLER = [
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
     { kimlik:"m-025729", odak_yer:["Amoy"], t:"1650-01-01", tur:"kurulus", b:"Zheng Chenggong (Koxinga) Amoy'u üs edinip Ming direnişini denizde sürdürdü" },
-    { kimlik:"m-025787", odak_yer:["Amoy"], t:"1661-04-30", tur:"savas", b:"Tayvan seferi başladı, Hollanda Formosası kuşatıldı" },
-    { kimlik:"m-025789", odak_yer:["Zeelandia Kalesi"], t:"1662-02-01", tur:"toprak-kazanc", b:"Hollandalılar Zeelandia Kalesi'ni teslim etti, ada krallığın merkezi oldu" },
-    {"kimlik":"m-025897","odak_yer":["Penghu"],"t":"1683-10-19","tur":"son","b":"Penghu yenilgisinin ardından krallık Qing'e teslim oldu"}
+    { kimlik:"m-025787", odak_yer:["Amoy"], t:"1661-04-30", tur:"savas", b:"Tayvan seferi başladı, Hollanda Formosası kuşatıldı" }
   ]
 },
 
@@ -7678,10 +7670,8 @@ window.DEVLETLER = [
   ozet:"Wuchang ayaklanmasıyla Qing hanedanı devrildi ve Çin Cumhuriyeti kuruldu; atlasın ufkunda (1923) ülke merkezî otoritesi zayıf, savaş ağalarının bölüştüğü bir dönemdedir. TDV kapsamı dışında (Doğu Asya), standart akademik kaynağa göre yazıldı. ⚠️ `cin` slug'ı TDV'de CİNLER maddesidir, Çin ülkesi değil. (1945 ufkundan sonra da sürdü — t: pencere ucu. İşgal altı yapılar: [[mancukuo]] · [[nanjing-wang-jingwei]].)",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   taninma:[{ durum:"kismi", f:"1971-10-25", kaynak:"BM Genel Kurulu 2758 (XXVI), 25 Ekim 1971 ; T. J. Shattuck, FPRI (25 Ekim 2021), https://www.fpri.org/article/2021/10/a-new-type-of-diplomacy-taiwan-50-years-after-un-expulsion/", ic_not:"hukuki alanı bilerek boş: adanın hukukî aidiyeti tartışmalı. Dilim BM temsilinin Pekin'e geçtiği günden başlar; tanıyanların BM üyelerinin yarısının altına indiği gün ölçülmedi. Yıl yıl sayı: T. S. Rich, ICPSR 30802 (açılmadı)" }], kronoloji:[
-    { kimlik:"m-028809", odak_yer:["Wuchang"], t:"1911-10-10", tur:"kurulus", b:"Wuchang ayaklanması: Qing hanedanına karşı devrim başladı" },
     { kimlik:"m-028816", odak_yer:["Nanking"], t:"1912-02-12", tur:"siyaset", b:"Son imparator Puyi tahttan çekildi, Qing hanedanı sona erdi" },
     { kimlik:"m-028829", odak_yer:["Nanking"], t:"1912-11-01", tur:"toprak-kayip", b:"Dış Moğolistan ve Tibet fiilî bağımsızlıklarını ilân etti" },
-    { kimlik:"m-028917", odak_yer:["Nanking"], t:"1916-06-06", tur:"siyaset", b:"Yuan Shikai'nin ölümü: savaş ağaları dönemi başladı" },
     { kimlik:"m-029451", odak_yer:["Nanking"], t:"1931-09-18", tur:"isgal", b:"Japonya Mançurya'yı işgal etti", kaynak:"USHMM-KD: 'September 18, 1931 Japan invades Manchuria.'" },
     { kimlik:"m-030100", odak_yer:["Taipei"], t:"1949-12-07", tur:"baskent", b:"İç savaşı kaybeden Çin Cumhuriyeti hükûmeti anakaradan çekilip Taipei'yi geçici başkent ilan etti.", kaynak:"https://en.wikipedia.org/wiki/History_of_Taiwan_(1945%E2%80%93present) ; Taipei Times yukarıda (1949 yılı kaynaklı; 7 Aralık günü genel bilgi)" },
     { kimlik:"m-030843", odak_yer:["Pekin"], t:"1971-10-25", tur:"siyaset", b:"BM'de Çin temsili Pekin'e geçti (2758 sayılı karar); Çin Cumhuriyeti BM'den çıktı.", kaynak:"https://taipeitimes.com/News/local/archives/1999/12/31/0000017830 (Taipei Times, ROC'nin protestoyla çekildiğini yazar; Vikipedi 'çıkarıldı' der: çelişki)" },
@@ -7852,10 +7842,8 @@ window.DEVLETLER = [
   ozet:"Wu Sangui önderliğindeki üç eski Ming generalinin (güneybatı Çin'de Qing'e vasal) ayaklanması; sekiz yıllık savaştan sonra Qing tarafından bastırıldı. İSYAN/GEÇİCİ İSYAN DEVLETİ kimliğidir, kalıcı bir ülke sürekliliği değil. TDV'de ayrı maddesi yok; tarihler standart akademik kaynağa göredir.",
   kaynak:"bulunamadı — arandı, yok (canonik \"uc-feodal-beylik-isyani\" boş, \"cin--ulke\" genel maddesi Qing kuruluş döneminden bahsediyor ama San Fan/Wu Sangui isimlerini içermiyor); dayanak: standart akademik kaynak",
   kronoloji:[
-    { kimlik:"m-025847", odak_yer:["Changsha"], t:"1673-12-28", tur:"isyan", b:"Wu Sangui, Qing'e karşı ayaklanmasını ilan etti" },
     { kimlik:"m-025866", ic_not:"GEZI AY-TAKVIMI 30.12.2026: atlas 1678-03-01 ay takvimi günüydü (3. ayın 1. günü) = 23 Mart 1678 Gregoryen. Qingshi gao q. 474: «遂以三月朔稱帝».", odak_yer:["Changsha"], t:"1678-03-23", tur:"isyan", b:"Wu Sangui, Hengzhou'da kendini 'Büyük Zhou' (Wu Zhou) hanedanının imparatoru ilan edip kendi sarayını kurdu", ic_not_b:"eski b: Wu Sangui, Hengzhou'da kendini 'Büyük Zhou' (Wu Zhou) hanedanının imparatoru ilan edip kendi sarayını kurdu (Britannica 'Wu Sangui' + Berkshire Encyclopedia of China; gün yok)" },
-    { kimlik:"m-025867", odak_yer:["Changsha"], t:"1678-10-02", tur:"hukumdar", b:"Wu Sangui Hengzhou'da hastalıktan öldü; imparatorluk unvanı torunu Wu Shifan'a geçti, isyanın liderliği zayıfladı", ic_not_b:"eski b: Wu Sangui Hengzhou'da hastalıktan öldü; imparatorluk unvanı torunu Wu Shifan'a geçti, isyanın liderliği zayıfladı (Britannica 'Wu Sangui')" },
-    { kimlik:"m-025885", odak_yer:["Changsha"], t:"1681-12-07", tur:"son", b:"Qing orduları son direnişi kırdı, isyan tamamen bastırıldı" }
+    { kimlik:"m-025867", odak_yer:["Changsha"], t:"1678-10-02", tur:"hukumdar", b:"Wu Sangui Hengzhou'da hastalıktan öldü; imparatorluk unvanı torunu Wu Shifan'a geçti, isyanın liderliği zayıfladı", ic_not_b:"eski b: Wu Sangui Hengzhou'da hastalıktan öldü; imparatorluk unvanı torunu Wu Shifan'a geçti, isyanın liderliği zayıfladı (Britannica 'Wu Sangui')" }
   ]
 },
 { id:"dashun", ad:"Dashun (Li Zicheng)", tur:"isyan", bolge:"dogu-asya",
@@ -15352,7 +15340,6 @@ window.DEVLETLER = [
     { kimlik:"m-031904", odak_yer:["Hong Kong"], t:"1997-07-01", tur:"son", b:"Hong Kong Çin'e devredildi; özel idari bölge oldu.", kaynak:"Sino-British Joint Declaration (1984); Tsang (2004)" }
   ] },
 { id:"weihaiwei-ingiliz", ad:"Weihaiwei (İngiliz Kira Bölgesi)", tur:"somurge", bolge:"dogu-asya", harita:"ingiltere", f:"1898-07-01", t:"1930-10-01", baskent:"Weihaiwei", ozet:"1 Temmuz 1898 Pekin sözleşmesiyle Liugong Adası, Weihai Körfezi adaları ve körfez kıyısında on millik şerit Britanya'ya kiralandı (kira süresi Rusya'nın Lüşun'daki varlığına bağlı); 1 Ekim 1930'da Çin'e iade edildi.", kaynak:"訂租威海衛專條, Pekin 1 Temmuz 1898 (zh.wikisource.org/wiki/訂租威海衛專條, okundu); Hansard, Avam Kamarası 5 Mayıs 1930 'Wei-hai-wei (Rendition)' (okundu). İkinci akademik kaynak (Atwell; Johnston) okunmadı.", ic_not:"UMIT bölge-Çin ikinci dalga (15 Kasım 2026). f = sözleşme imza günü (fiilî İngiliz devralma günü okunmadı); t = Hansard'ın bildirdiği iade günü («1st October next»). Renk: harita:ingiltere (BOYALAR'da var).", kronoloji:[
-    { kimlik:"m-028555", odak_yer:["Weihaiwei"], t:"1898-07-01", tur:"kurulus", b:"Weihaiwei Kira Sözleşmesi imzalandı: Liugong Adası, körfez adaları ve kıyıda on millik şerit Britanya'ya kiralandı.", kaynak:"訂租威海衛專條 (1 Temmuz 1898; zh.wikisource.org/wiki/訂租威海衛專條, okundu)" },
     { kimlik:"m-029444", odak_yer:["Weihaiwei"], t:"1930-10-01", tur:"son", b:"Weihaiwei tam egemenlikle Çin'e iade edildi; kira sona erdi.", kaynak:"Hansard, Avam Kamarası, 5 Mayıs 1930, 'Wei-hai-wei (Rendition)' (okundu): iki belge 18 Nisan 1930'da Nanjing'de imzalandı, iade 1 Ekim 1930" }
   ] },
 { id:"makao-portekiz", ad:"Makao (Portekiz İdaresi)", tur:"somurge", bolge:"dogu-asya", harita:"portekiz", f:"1887-12-01", t:"1999-12-20", baskent:"Makao", ozet:"Pekin Antlaşması (1 Aralık 1887; yürürlük 28 Nisan 1888) Portekiz yönetimini tanıdı; fiilî yerleşim 1557. 20 Aralık 1999 devir.", kaynak:"Sino-Portuguese Treaty of Peking 1887; Porter, Macau (1996)", kronoloji:[
