@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3373,
+  "madde": 3376,
   "silinen": 896,
   "kunye": 99
  },
@@ -14902,6 +14902,20 @@
    "d": "Kitâbesine göre Rumeli Hisarı Receb 856'da (Temmuz-Ağustos 1452) tamamlandı. Kronik geleneği ise tamamlanma günü olarak 31 Ağustos 1452'yi verir."
   },
   {
+   "kimlik": "m-009708",
+   "dosya": "data/kronoloji_bizans.js",
+   "t": "1452-08-31",
+   "alanlar": [
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "gun": "Ağustos 1452 sonları",
+   "yer": "Rumeli Hisarı"
+  },
+  {
    "kimlik": "m-009727",
    "dosya": "data/kronoloji_italya.js",
    "t": "1453-06-01",
@@ -16649,6 +16663,21 @@
     "BIRLESIK16"
    ],
    "yer": "Tatta (Thatta) · Sehvan (Sehwan)"
+  },
+  {
+   "kimlik": "m-011828",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1592-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_b": "Pilim, Berezov ve Surgut kuruldu — kale hattı kuzeye uzandı",
+   "b": "Pilim ve Surgut kuruldu — kale hattı kuzeye uzandı",
+   "d": "Ruslar 1592'de Pilim ve Surgut gibi yeni şehirlerin inşasına başladı. Bu, bölgede Küçüm'e karşı stratejik konumlarının güçlenmesi anlamına geliyordu; kürk ticaretinin kuzey kolu böylece doğrudan devlet kontrolüne girdi."
   },
   {
    "kimlik": "m-011832",
@@ -48611,6 +48640,25 @@
    "d": "Surabaya uzun bir direnişten sonra 1625'te Mataram'a boyun eğdi. Ardından Sultan Agung denetimini batıya, Batavia'nın güneyine yaydı; burası Pajajaran'ın yıkılışından sonra ıssızlaşmıştı. Sıradaki hedefi Banten'di.",
    "gun": "1625 (yıl)",
    "yer": "Pakuan Pajajaran, Surabaya"
+  },
+  {
+   "kimlik": "m-995322",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1593-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yeni": true,
+   "b": "Berezov kuruldu, Ruslar aşağı Ob boyuna yerleşti",
+   "d": "Voyvoda Nikifor Trahaniotov ile Knez Mihail Volkonski, Pilim'den sonra 1593'te bir Hantı (Ostyak) kasabasının yerinde Berezov'u kurdu. Kent, Batı Sibirya'nın kuzeyindeki başlıca Rus merkezi oldu.",
+   "gun": "1593 (yıl)",
+   "yer": "Berezov"
   },
   {
    "kimlik": "m-997801",

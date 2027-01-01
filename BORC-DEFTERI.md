@@ -6283,3 +6283,9 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-GDASYA-0101-27 (denenmedi): m-025041, m-025026, m-025260, m-025902'nin kaynak alanı tabandan boş; okunmuş akademik kaynak eklenmeli.
 - [ ] B-GDASYA-0101-28 (bulunamadı): Pakuan'ın düşüşü için 1579 yılı (Hall yalnız 1570'ler; aramada çıkan 8 Mayıs 1579 blog ve haber kaynaklı, kullanılmadı); Bogor'un Mataram'a geçiş yılı (1625 Surabaya'nın düşüşüdür); Bogor'un Pasundan dönemi.
 - [ ] B-GDASYA-0101-29 (beklemede): dünyada kur/bit ile çelişen etkisiz dilimler (denetim/KUR-BIT-CELISKI-0101.tsv); öteki paketlerdekiler sahiplerine dağıtılacak. Samudra Pasai 1281-1292 (GD-39): m-023520'nin dayanağı TDV metni açılamadı, nokta 1292'de başlar.
+
+### KURBIT-0101 (1 Ocak 2027)
+- [ ] B-KURBIT-0101-1 (bulunamadı): Selenginsk'in kuruluş günü; eski kur 27 Eylül 1665'in kaynağı depoda ve aramada yok, yıl düzeyine indi.
+- [ ] B-KURBIT-0101-2 (bulunamadı): Gordion'un MÖ 329 sonrası kent sürekliliği; bit Pers döneminin sonunda kaldı, Roma ve Bizans dilimleri yalnız petek devri içindir.
+- [ ] B-KURBIT-0101-3 (denenmedi): Surgut'un kuruluş yılı (TDV 1592, Forsyth 1594; noktada 1592); La Centinela'nın İspanyol fethinden sonraki yerleşimi (okunan makale 1532'de durur).
+- [ ] B-KURBIT-0101-4 (denenmedi): Tûs 1389, Karakurum 1380, Gaur 1575, Köhne Ürgenç 1646 bit günlerinin kaynak metni bu turda açılmadı; günler değişmedi, bilinçli ölü nokta diye işaretlendi.

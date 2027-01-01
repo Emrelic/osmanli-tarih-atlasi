@@ -538,9 +538,9 @@ window.KRONOLOJI_BIZANS = [
   d:"Başkent, elinde tuttuğu Osmanlı şehzadesi Orhan için ödenen ödeneğin artırılmasını istedi ve örtülü biçimde onu tahta rakip çıkarmakla tehdit etti. Bizans kaynaklarının da kabul ettiği üzere bu, kuşatmanın en doğrudan bahanesi oldu: elinde gücü kalmayan bir devletin blöf yapması, yıkımını hızlandırdı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Mehmed II» https://islamansiklopedisi.org.tr/mehmed-ii — «Akşehir'e geldiği zaman Bizans elçileri arkasından yetişerek Orhan Çelebi'yi serbest bırakmakla tehdit ettiler» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1451-09-01; güvenilir kaynağın tarihi: 1451 (Mayıs'ta başlayan Karaman seferi sırasında); 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-009708","toprak":false,  t:"1452-08-31", b:"Rumelihisarı tamamlandı — Boğaz kapandı", tur:"savas",
+{ kimlik:"m-009708","toprak":false,  t:"1452-08-31", kesinlik:"ay", gun:"Ağustos 1452 sonları", b:"Rumelihisarı tamamlandı — Boğaz kapandı", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"İstanbul",
+  yer:"Rumeli Hisarı", yer_id:"Rumeli Hisarı",
   d:"Boğaz'ın en dar yerine dört ayda inşa edilen hisar, Karadeniz'den gelecek tahılı ve yardımı kesti. Bizanslıların ona verdiği ad — \"Boğazkesen\" — hem boğazı hem de şehrin can damarını kesmesini anlatıyordu.",
   kaynak:"TDV İslâm Ansiklopedisi, «Mehmed II» https://islamansiklopedisi.org.tr/mehmed-ii — «Ağustos sonlarında tamamlanan Boğazkesen Hisarı» [yalnız yıl teyitli; gün teyitsiz] ; el-kitabi" },
 
