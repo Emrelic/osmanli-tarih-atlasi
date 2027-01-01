@@ -4561,3 +4561,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-362 (01.01.2027, HAVVA, harita gezisi): m-200036 (Mevar, 1578): Kumbhalgarh'ın düşüşü metindeki "Ekim 1578"den önce (Nisan 1578) olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-363 (01.01.2027, HAVVA, harita gezisi): m-200035 (Mevar, 1572): tahta çıkışın yeri Çitor yazılı, şehir o gün Bâbürlü'de; tören yeri Gogunda olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-364 (01.01.2027, HAVVA, harita gezisi): guhila-mevar künyesi: 1311'den sonra Mevar kendi boyası yerine "racput" ile gösteriliyor; bilinçli tercih mi, veride gerekçesi aranmadı.
+- [ ] B-GEZI-HAVVA-3112-365 (01.01.2027, HAVVA, harita gezisi): m-027382 (Peru-Bolivya Konfederasyonu): Bulnes'in Lima'ya girişi için işgal dönemi gerekebilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-366 (01.01.2027, HAVVA, harita gezisi): m-025745 (Hollanda'nın Brezilya'dan atılışı): madde 1654-01-01, veri 1654-01-26. Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-367 (01.01.2027, HAVVA, harita gezisi): m-025875 (Palmares): Ganga Zumba'nın yerleşmesi ve ölümü 1680 yerine 1678 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-368 (01.01.2027, HAVVA, harita gezisi): Yanlış kamera yeri, toplu düzeltme: m-027350, m-027361, m-027366 ve 1839-01-06 Buin maddesinde "San Clemente" yazılmış; olayların yeriyle ilgisi yok. Düzeltilmedi.
