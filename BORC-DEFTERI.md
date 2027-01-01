@@ -4803,3 +4803,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-604 (01.01.2027, HAVVA, harita gezisi): m-940618 (Brest-Litovsk, 1919-1920): Polonya denetimi veride hiç yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-605 (01.01.2027, HAVVA, harita gezisi): m-039220 (Białystok, 1920): Sovyet işgali veride yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-606 (01.01.2027, HAVVA, harita gezisi): m-017457 (Polonya, 1919): okura görünen metinde iç not ve "Britannica/EU" ifadesi var; metin düzeltilmeli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-607 (01.01.2027, HAVVA, harita gezisi): m-012226 (Penghu ve Tayvan, 1624): 26 Ağustos gününün tek dayanağı ikincil bir zaman çizelgesi ("Timeline of Taiwanese history"). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-608 (01.01.2027, HAVVA, harita gezisi): m-014867 (Palembang, 1821-1825): madde işgal diyor, veride işgal kaydı yok; 1825 ucu da sınanmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-609 (01.01.2027, HAVVA, harita gezisi): m-930108 (Priangan, 1705): Semarang'ın aynı yıl devri maddede anılmıyor, kaynağı da yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-610 (01.01.2027, HAVVA, harita gezisi): m-039007 (Hollanda Doğu Hint, 1830): Kotawaringin'in aynı gün Banjar'dan Hollanda'ya geçişini anlatan madde yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-611 (01.01.2027, HAVVA, harita gezisi): m-012552 (Timor, 1653): Alor ve Rote'nin aynı yıl VOC'a geçtiği şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-612 (01.01.2027, HAVVA, harita gezisi): m-038840 (Bongaya, 1667): Makassar, Bantaeng ve Sumbawa'nın doğrudan VOC toprağı sayılması şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-613 (01.01.2027, HAVVA, harita gezisi): m-014061 (Banjar, 1787): antlaşmanın yeri Batavia mı; haritada tâbilik gösterilmiyor. Dış kaynak denenmedi.
