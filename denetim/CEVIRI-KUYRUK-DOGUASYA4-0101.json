@@ -172,6 +172,12 @@
    "islem": "degisti"
   },
   {
+   "kimlik": "m-005257",
+   "dosya": "data/kronoloji_cok_once1281_amerika2.js",
+   "t": "1111-01-01",
+   "islem": "degisti"
+  },
+  {
    "kimlik": "m-015362",
    "dosya": "data/kronoloji_guney_asya.js",
    "t": "1843-03-24",
@@ -1864,6 +1870,12 @@
    "islem": "degisti"
   },
   {
+   "kimlik": "m-000997",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "-0029-01-01",
+   "islem": "degisti"
+  },
+  {
    "kimlik": "m-001330",
    "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
    "t": "0370-12-11",
@@ -2890,9 +2902,27 @@
    "islem": "degisti"
   },
   {
+   "kimlik": "m-003455",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0918-07-25",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002309",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0676-02-24",
+   "islem": "degisti"
+  },
+  {
    "kimlik": "m-003301",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0900-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002375",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0694-01-01",
    "islem": "degisti"
   },
   {
@@ -2929,6 +2959,12 @@
    "kimlik": "m-004605",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1057-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-004238",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1016-01-01",
    "islem": "degisti"
   },
   {
@@ -3109,6 +3145,12 @@
    "kimlik": "m-002373",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0692-12-08",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002629",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0751-01-01",
    "islem": "degisti"
   },
   {
@@ -3622,9 +3664,21 @@
    "islem": "degisti"
   },
   {
+   "kimlik": "m-009452",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1429-01-01",
+   "islem": "degisti"
+  },
+  {
    "kimlik": "m-013895",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1774-12-28",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-014765",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1815-03-02",
    "islem": "degisti"
   },
   {
@@ -4315,6 +4369,12 @@
    "kimlik": "m-005092",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1098-03-10",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-006932",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1236-11-01",
    "islem": "degisti"
   },
   {
@@ -5629,6 +5689,12 @@
    "kimlik": "m-006647",
    "dosya": "data/olaylar_ortacag_iran_turan.js",
    "t": "1219-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-002916",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0820-06-17",
    "islem": "degisti"
   },
   {

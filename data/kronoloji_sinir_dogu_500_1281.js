@@ -1215,13 +1215,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yil",
   "sinir_id": []
  },
- { "kimlik":"m-003558", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003558", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Surabaya: medang egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Kral Sindok'un bilinen ilk belgesi 929 tarihlidir. Onun tahta çıkışıyla başkent kesin olarak Doğu Cava'ya taşındı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0929-01-01",
   "devlet": "medang",
   "taraflar": [
    "medang"
   ],
-  "b": "Surabaya: medang egemenliği başladı",
+  "b": "Surabaya: Medang başkenti Doğu Cava'ya taşındı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -1480,7 +1480,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Künye f=0951-02-24 ile örtüşür.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 戊寅 → Jülyen 0951-02-24 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0951-03-01; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003784", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « Zhou iken Song oldu. ‖ Yangzhou yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Changsha yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Luoyang yerleşiminin sahibi Sonraki Zhou iken Song oldu.»","toprak":true, 
+ { "kimlik":"m-003784", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « Zhou iken Song oldu. ‖ Yangzhou yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Changsha yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Luoyang yerleşiminin sahibi Sonraki Zhou iken Song oldu.» | DOGUASYA4-0101 düzeltme: önceki metin «imi sona erdi, Song yönetimi başladı. ‖ Yangzhou: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Changsha: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Luoyang: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0960-02-04",
   "devlet": "song",
   "taraflar": [
@@ -1501,7 +1501,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Zhou imparatorunun tahttan çekilmesinin ertesi günü Zhao Kuangyin genel af çıkarıp ülke adını Song koydu; başkent Kaifeng Song'un oldu. ‖ Leshou: boşluk (sahipsiz) yönetimi sona erdi, Song Hanedanı (Çin) yönetimi başladı. ‖ Zhao Kuangyin Song'u ilan ettiğinde Luoyang (Batı Başkent) Zhou'dan Song'a geçti. ‖ Xi'an (Chang'an): Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Zhengding: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Yangzhou: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Changsha: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Luoyang: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı.",
+  "d": "Zhou imparatorunun tahttan çekilmesinin ertesi günü Zhao Kuangyin genel af çıkarıp ülke adını Song koydu; başkent Kaifeng Song'un oldu. ‖ Leshou: Song Hanedanı yönetimi başladı. ‖ Zhao Kuangyin Song'u ilan ettiğinde Luoyang (Batı Başkent) Zhou'dan Song'a geçti. ‖ Xi'an (Chang'an): Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Zhengding: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Yangzhou: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Changsha: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Luoyang: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı.",
   "kaynak": "Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001, okundu): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Ouyang Xiu, Xin Wudai shi, juan 12 «Zhou Gong-di ben ji» (zh.wikisource.org/wiki/新五代史/卷12, okundu): 「七年春正月甲辰，遜于位。宋興。」 ‖ Takvim: 乙巳 (Song shi) → Jülyen 0960-02-04 | Song shi j.1 «Taizu 1» (zh.wikisource.org/wiki/宋史/卷001; açıldı, okundu): «建隆元年 春正月乙巳，大赦，改元，定有天下之號曰宋。»; Song shi j.86 «Dili 2» (zh.wikisource.org/wiki/宋史/卷086; açıldı, okundu), 河間府: «樂壽，望。至道三年，自深州來隸。» (Leshou Song idaresinde: önce Shen zhou’ya, 997’den Hejian fu’ya bağlı) | BEYANLI YAKLAŞIKLIK: Hejian çevresi Song–Liao sınırının Song tarafında; Leshou’ya özgü 960’taki devir günü yok, Song’un ilan günü işaret. ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001, okundu): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) ‖ BİTİŞ: Tuotuo vd., Jin shi, juan 3 «Taizong ji» (zh.wikisource.org/wiki/金史/卷3): 「十月丙子朔，京兆府降。」 (天會七年 10. ay 丙子朔 = 1129-11-14 Jülyen); önceki giriş: 「宗翰復遣婁室攻下同、華、京兆、鳳翔，擒宋經制使傅亮。」 (天會六年 2. ay) — BEYAN: 1128'deki ilk fetih ile 1129-10 'teslim' arasındaki Song geri alımı kaynakta ayrıca okunmadı; kalıcı Jin devri 1129-11-14. Song'un Chang'an (Yongxing jun lu / Jingzhao fu) egemenliği Song shi coğrafya bölümünden okunmadı (Song shi 87; açılmadı) — Jin shi'nin 'Song valisi Fu Liang esir' ifadesi Song egemenliğini dolaylı teyit eder. ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) ‖ BİTİŞ: Jin shi, juan 3 (zh.wikisource.org/wiki/金史/卷3): 「辛未，宗望破…克真定，殺其守李邈。」 (天會四年 9. ay 辛未 = 1126-09-26 Jülyen; 『克真定』; metindeki 井陘 sentence'ı «辛未，宗望破宋…師閔于井陘，取天威軍»). Song egemenliği (Zhending fu / Hebei) bu kümede Song shi coğrafyasından okunmadı. ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) ‖ BİTİŞ: Yuan shi, juan 9 «Shizu ji 6» (zh.wikisource.org/wiki/元史/卷009): 「秋七月乙未，行中書省…乙巳，朱煥以揚州降」 (至元十三年 7. ay 乙巳 = 1276-08-23 Jülyen) ; 「乙亥，斬宋淮東制置使李庭芝、都統姜才于揚州市」. Song egemenliği (Yangzhou, Huainan) Song shi 47'de 「庚午，大元兵至揚子橋，揚州都撥發官雷大震出戰死」 (德祐元年 4. ay) gibi ifadelerden dolaylı görülür; Song shi coğrafya bölümü açılmadı. ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) · Xin Wudai shi 66: 「建隆三年，行逢病，…行逢卒，子保權立。」 (Zhou Xingfeng 962 ölümü; Song idaresi 963'te tamamlanır — Song shi 483; açılmadı) ‖ BİTİŞ: Song shi, juan 47 (zh.wikisource.org/wiki/宋史/卷047): 「德祐二年春正月丁卯朔，大元兵自元年十月圍潭州，湖南安撫兼知州李芾拒守三月，大小戰數十合，力盡將破，芾闔門死」 · Yuan shi, juan 9: 「十三年春正月丁卯朔，克潭州，宋安撫使李芾盡室自焚死」 (至元十三年 1. ay 丁卯 = 1276-01-18 Jülyen; iki kaynak aynı gün). ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) ‖ BİTİŞ: Tuotuo vd., Jin shi, juan 3 «Taizong ji» (zh.wikisource.org/wiki/金史/卷3): 「十一月甲子，宗翰自太原趨汴。…乙亥，宗翰克隆德府。活女渡盟津。西京、永安軍、鄭州皆降。」 (天會四年 11. ay 乙亥 = 1126-11-29 Jülyen; 『西京』 = Song Xijing/Henan fu = Luoyang; 乙亥–庚辰 arası 1126-11-29..12-04 ±5 gün belirsizlik) · BEYAN: Jin shi 3 (天會六年 2. ay) 「遷洛陽、襄陽、穎昌、汝、鄭、均、房、唐、鄧、陳、蔡之民于河北」 — 1127-1128 Song/Jin aralığı ve Qi (Liu Yu, 1130-1137) dönemi Jin'e yazıldı; da-qi-liu-yu kimliği atlas'ta yok — BEYANLI YAKLAŞIKLIK.", "ic_not_kaynak":"(cin3 künyesinde)",
   "gun": "Jianlong 1. yıl 1. ay 乙巳 günü",
   "kesinlik": "gun",
@@ -1908,7 +1908,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "BEYANLI YAKLAŞIKLIK: Gung Ye bölgeyi 896-900 arasında fiilen aldı (SS50: 896 Songak/Sungryeong/Imgang, 897 Songak başkent, 898 Yangju-Gyeon, 900 Gwangju-Chungju); Taebong künye f = 901 (天復元年 自稱王) olduğu için dilim 901'de başlatıldı. Gün yok: yıl. | BEYANLI YAKLAŞIKLIK: Chungju 900'de Wang Geon (Gung Ye adına) tarafından alındı; 892'den beri Yang Gil/Buk-won komutanlığı bölgede etkindi (SS50: «取國原等三十餘城有之»): 'taebong' künye f 901 olduğundan dilim 901'de başlatıldı."
  },
- { "kimlik":"m-003455","toprak":true, 
+ { "kimlik":"m-003455", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «esong Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Pyongyang Tang'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Kongcu (Gongju): Taebong hâkimiyeti sona erdi (yeni sahip yok, boşluk)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0918-07-25",
   "devlet": "taebong",
   "taraflar": [
@@ -1916,7 +1916,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "goryeo",
    "tang"
   ],
-  "b": "Kongcu (Gongju): Taebong hâkimiyeti sona erdi (yeni sahip yok, boşluk)",
+  "b": "Kongcu (Gongju): Taebong hâkimiyeti sona erdi",
   "tur": "toprak-kayip",
   "onem": 3,
   "dunya": 1,
@@ -1929,7 +1929,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281",
    "kuyruk2b"
   ],
-  "d": "Kongcu (Gongju) Taebong hâkimiyetini kaybetti; yeni sahip kaynakta yok. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Wang Geon 918'de tahta çıkıp Goryeo'yu kurdu; Pyongyang'ın harap olduğunu görüp çevre illerden halk yerleştirerek şehri Büyük Genel Valilik yaptı. ‖ Çungcu (Chungju) Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ İnçon (Incheon) Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Seul (Hanyang) Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Ganghwa Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Kaesong Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Pyongyang Tang'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti.",
+  "d": "Kongcu (Gongju) Taebong hâkimiyetini kaybetti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Wang Geon 918'de tahta çıkıp Goryeo'yu kurdu; Pyongyang'ın harap olduğunu görüp çevre illerden halk yerleştirerek şehri Büyük Genel Valilik yaptı. ‖ Çungcu (Chungju) Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ İnçon (Incheon) Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Seul (Hanyang) Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Ganghwa Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Kaesong Taebong'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti. ‖ Pyongyang Tang'dan Goryeo'e geçti. Wang Geon Taebong'u devirip Goryeo'yu kurdu; Gung Ye'nin toprakları Goryeo'ya geçti.",
   "kaynak": "Goryeosa (Jeong Inji vd.) 卷一 (zh.wikisource.org/wiki/高麗史/卷一, okundu): «至六月乙卯，騎將洪儒、裴玄慶、申崇謙、卜智謙等密謀，夜詣太祖第，共言推戴之意。太祖固拒不許，夫人柳氏手提甲領被太祖，諸將扶擁而出。令人馳且呼曰：「王公已擧義旗矣！」於是，奔走來赴者，不可勝記，先至宮門，鼓譟以待者，亦萬餘人。裔聞之驚駭曰：「王公得之，吾事已矣！」乃不知所圖，以微服，出自北門亡去，內人淸宮以迎。裔遁于巖谷，信宿飢甚，偸截麥穗而食，尋爲斧壤民所害。» · Goryeosa (Jeong Inji vd.) 卷一 (zh.wikisource.org/wiki/高麗史/卷一, okundu): «元年夏六月丙辰，卽位于布政殿，國號高麗，改元天授。» · BOŞLUK BEYANI: arandı, bulunamadı: Gongju'nun 918-07-25 ile 936-09 arasındaki sahibi (Goryeosa j.1-2 ve Samguk sagi j.50'de 'Gongju' yalnız 904 teslimi ve Goryeosa j.56 'Taejo 23 (940) yeniden adlandırdı' kayıtlarında geçer; Hubaekje/Goryeo hâkimiyeti dönemi okunmadı). ‖ Goryeosa (Jeong Inji vd.) 卷一 (zh.wikisource.org/wiki/高麗史/卷一, okundu): «至六月乙卯，騎將洪儒、裴玄慶、申崇謙、卜智謙等密謀，夜詣太祖第，共言推戴之意。太祖固拒不許，夫人柳氏手提甲領被太祖，諸將扶擁而出。令人馳且呼曰：「王公已擧義旗矣！」於是，奔走來赴者，不可勝記，先至宮門，鼓譟以待者，亦萬餘人。裔聞之驚駭曰：「王公得之，吾事已矣！」乃不知所圖，以微服，出自北門亡去，內人淸宮以迎。裔遁于巖谷，信宿飢甚，偸截麥穗而食，尋爲斧壤民所害。» · Goryeosa (Jeong Inji vd.) 卷一 (zh.wikisource.org/wiki/高麗史/卷一, okundu): «元年夏六月丙辰，卽位于布政殿，國號高麗，改元天授。» · Kim Busik, Samguk sagi 卷50 (zh.wikisource.org/wiki/三國史記/卷50, okundu): «徃者新羅請兵於唐，以破高勾麗，故平壤舊都，鞠為茂草。» · Goryeosa (Jeong Inji vd.) 卷五十八 (zh.wikisource.org/wiki/高麗史/卷五十八, okundu): «太祖元年，以平壤荒廢，量徙鹽、白、黃、海、鳳諸州民，以實之，爲大都護府。» ‖ Goryeosa (Jeong Inji vd.) 卷一 (zh.wikisource.org/wiki/高麗史/卷一, okundu): «至六月乙卯，騎將洪儒、裴玄慶、申崇謙、卜智謙等密謀，夜詣太祖第，共言推戴之意。太祖固拒不許，夫人柳氏手提甲領被太祖，諸將扶擁而出。令人馳且呼曰：「王公已擧義旗矣！」於是，奔走來赴者，不可勝記，先至宮門，鼓譟以待者，亦萬餘人。裔聞之驚駭曰：「王公得之，吾事已矣！」乃不知所圖，以微服，出自北門亡去，內人淸宮以迎。裔遁于巖谷，信宿飢甚，偸截麥穗而食，尋爲斧壤民所害。» · Goryeosa (Jeong Inji vd.) 卷一 (zh.wikisource.org/wiki/高麗史/卷一, okundu): «元年夏六月丙辰，卽位于布政殿，國號高麗，改元天授。» ‖ Goryeosa (Jeong Inji vd.) 卷一 (zh.wikisource.org/wiki/高麗史/卷一, okundu): «至六月乙卯，騎將洪儒、裴玄慶、申崇謙、卜智謙等密謀，夜詣太祖第，共言推戴之意。太祖固拒不許，夫人柳氏手提甲領被太祖，諸將扶擁而出。令人馳且呼曰：「王公已擧義旗矣！」於是，奔走來赴者，不可勝記，先至宮門，鼓譟以待者，亦萬餘人。裔聞之驚駭曰：「王公得之，吾事已矣！」乃不知所圖，以微服，出自北門亡去，內人淸宮以迎。裔遁于巖谷，信宿飢甚，偸截麥穗而食，尋爲斧壤民所害。» · Goryeosa (Jeong Inji vd.) 卷一 (zh.wikisource.org/wiki/高麗史/卷一, okundu): «元年夏六月丙辰，卽位于布政殿，國號高麗，改元天授。» · Kim Busik, Samguk sagi 卷50 (zh.wikisource.org/wiki/三國史記/卷50, okundu): «徃者新羅請兵於唐，以破高勾麗，故平壤舊都，鞠為茂草。» · Goryeosa (Jeong Inji vd.) 卷五十八 (zh.wikisource.org/wiki/高麗史/卷五十八, okundu): «太祖元年，以平壤荒廢，量徙鹽、白、黃、海、鳳諸州民，以實之，爲大都護府。» · DÖNEM KIRPILDI (676-02-24 → 918-07-25): şehir terk edilmişti (SS50: Gung Ye, 901: «平壤舊都，鞠為茂草»; Goryeosa j.58: «太祖元年，以平壤荒廢»); Goryeo 918'de nüfus yerleştirip yeniden kurdu. Dilim, Taejo'nun tahta çıkış gününden başlatıldı (yeniden kuruluş günü yok: Taejo 1)",
   "ic_not_ham_gun":"0918-07-25 (gün hassasiyeti)", "gun": "0918-07-25",
   "kesinlik": "gun",
@@ -1991,14 +1991,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "KORE-JAPONYA 29 Ekim 2026: gün 0660-08-01 (ay başı) → 0660-08-29: Samguk sagi 武烈王 7/7/18 Uija'nın teslimi [O] (Silla 元嘉曆, ±1 gün); Jiu Tangshu 顯慶5/8/庚辰 = 660-09-21 Tang sarayına haber günüdür [O] (çelişki beyanı). Samguk sagi Taejong 7 (660) 7. ay 13-18 (ay-güneş; 7. ay başı ≈ 660-08-11): Uija 13'ünde Ungjin'e kaçtı, 18'inde teslim oldu; Jiu Tangshu 4 haberi 八月庚辰 (= 660-09-21) tarihler. Künye t = 0660-08-01 (ay). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Samguk sagi juan 5 + Hanguk Minjok Munhwa Daebaekgwa Sajeon «Ungjin Dodokbu» md. (encykorea E0040554): 660'ta 7. ayda Uija-wang teslim olunca Tang eski Baekje topraklarında 5 dodokbu kurdu.",
   "ic_not_takvim": "Ay hassasiyeti: 660 Ağustos (7/18 ≈ 660-08-28 ±1; gün seçilmedi)"
  },
- { "kimlik":"m-002309","toprak":true, 
+ { "kimlik":"m-002309", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «i Pyongyang'dan Liaodong'a, Ungjin Valiliğini Jian'a çekti; Tang yarımadadan çekildi. ‖ Concu (Jeonju) Tang'dan Silla'e geçti. Tang, Andong Genel Valiliğini Pyongyang'dan Liaodong'a, Ungjin Valiliğini Jian'a çekti; Tang yarımadadan çekildi.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Kaesong: Tang hâkimiyeti sona erdi (yeni sahip yok, boşluk)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0676-02-24",
   "devlet": "tang",
   "taraflar": [
    "tang",
    "silla"
   ],
-  "b": "Kaesong: Tang hâkimiyeti sona erdi (yeni sahip yok, boşluk)",
+  "b": "Kaesong: Tang hâkimiyeti sona erdi",
   "tur": "toprak-kayip",
   "onem": 3,
   "dunya": 1,
@@ -2011,7 +2011,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281",
    "kuyruk2b"
   ],
-  "d": "Kaesong Tang hâkimiyetini kaybetti; yeni sahip kaynakta yok. Tang, Andong Genel Valiliğini Pyongyang'dan Liaodong'a, Ungjin Valiliğini Jian'a çekti; Tang yarımadadan çekildi. ‖ Tang 儀鳳元年 ikinci ayında Andong Koruyucu Genel Valiliği'ni Pyongyang'dan Liaodong eski kentine taşıdı; şehir kaynaklara göre terk edilip yabanıl otlarla örtüldü (Samguk sagi, Goryeosa). ‖ Kongcu (Gongju) Tang'dan Silla'e geçti. Tang, Andong Genel Valiliğini Pyongyang'dan Liaodong'a, Ungjin Valiliğini Jian'a çekti; Tang yarımadadan çekildi. ‖ Concu (Jeonju) Tang'dan Silla'e geçti. Tang, Andong Genel Valiliğini Pyongyang'dan Liaodong'a, Ungjin Valiliğini Jian'a çekti; Tang yarımadadan çekildi.",
+  "d": "Kaesong Tang hâkimiyetini kaybetti. Tang, Andong Genel Valiliğini Pyongyang'dan Liaodong'a, Ungjin Valiliğini Jian'a çekti; Tang yarımadadan çekildi. ‖ Tang 儀鳳元年 ikinci ayında Andong Koruyucu Genel Valiliği'ni Pyongyang'dan Liaodong eski kentine taşıdı; şehir kaynaklara göre terk edilip yabanıl otlarla örtüldü (Samguk sagi, Goryeosa). ‖ Kongcu (Gongju) Tang'dan Silla'e geçti. Tang, Andong Genel Valiliğini Pyongyang'dan Liaodong'a, Ungjin Valiliğini Jian'a çekti; Tang yarımadadan çekildi. ‖ Concu (Jeonju) Tang'dan Silla'e geçti. Tang, Andong Genel Valiliğini Pyongyang'dan Liaodong'a, Ungjin Valiliğini Jian'a çekti; Tang yarımadadan çekildi.",
   "kaynak": "Jiu Tangshu 卷5 (zh.wikisource.org/wiki/舊唐書/卷5, okundu): «二月甲戌，移安東都護府於遼東。» · Sima Guang, Zizhi tongjian 卷202 (zh.wikisource.org/wiki/資治通鑑/卷202, okundu): «二月，甲戌，徙安東都護府於遼東故城» · Sima Guang, Zizhi tongjian 卷202 (zh.wikisource.org/wiki/資治通鑑/卷202, okundu): «徙熊津都督府於建安故城» · BOŞLUK BEYANI: arandı, bulunamadı: Songak'ın 676-02-24 (Tang'ın Andong'dan çekilişi) ile 694 (Silla'nın Songak kalesini inşası) arası sahibi (Samguk sagi j.5-8 ve Goryeosa j.56'da bu aralık için Songak'a atıf yok). ‖ BOŞLUK BEYANI: arandı, bulunamadı: Pyongyang'ın 676-918 arası sahibi YOK — şehir terk edilmişti: Kim Busik, Samguk sagi 卷50 (zh.wikisource.org/wiki/三國史記/卷50, okundu): «徃者新羅請兵於唐，以破高勾麗，故平壤舊都，鞠為茂草。» (Gung Ye'nin 901 sözü) · Goryeosa 卷五十八 (zh.wikisource.org/wiki/高麗史/卷五十八, okundu): «太祖元年，以平壤荒廢，量徙鹽、白、黃、海、鳳諸州民，以實之，爲大都護府。» | KARAR NOTU: Yerleşim bu dönemde fiilen YOK sayılabilir; ama yama aracı sürekli önek ister, bu yüzden `__BOSLUK__` + beyan olarak yazıldı — motor «delik» çizer, doğru görünüm budur. Emre'ye soru: 676-918 aralığı kırpılsın mı (yerleşim bu aralıkta sahneden çıksın), `__BOSLUK__` mu kalsın? (koja1 RAPOR da aynı soruyu sordu.) Silla'nın 735'te Tang'dan aldığı Paegang (Taedong) güneyi Pyongyang'ı kapsamaz: kaynak okunmadı (atıf; açılmadı). ‖ Jiu Tangshu 卷5 (zh.wikisource.org/wiki/舊唐書/卷5, okundu): «二月甲戌，移安東都護府於遼東。» · Sima Guang, Zizhi tongjian 卷202 (zh.wikisource.org/wiki/資治通鑑/卷202, okundu): «二月，甲戌，徙安東都護府於遼東故城» · Sima Guang, Zizhi tongjian 卷202 (zh.wikisource.org/wiki/資治通鑑/卷202, okundu): «徙熊津都督府於建安故城» · Kim Busik, Samguk sagi 卷36 (zh.wikisource.org/wiki/三國史記/卷36, okundu): «新羅文武王取其地有之，神文王改爲熊川州» ‖ Jiu Tangshu 卷5 (zh.wikisource.org/wiki/舊唐書/卷5, okundu): «二月甲戌，移安東都護府於遼東。» · Sima Guang, Zizhi tongjian 卷202 (zh.wikisource.org/wiki/資治通鑑/卷202, okundu): «二月，甲戌，徙安東都護府於遼東故城» · Sima Guang, Zizhi tongjian 卷202 (zh.wikisource.org/wiki/資治通鑑/卷202, okundu): «徙熊津都督府於建安故城» · Kim Busik, Samguk sagi 卷36 (zh.wikisource.org/wiki/三國史記/卷36, okundu): «全州，本百濟完山，眞興王十六年爲州，二十六年州廢，神文王五年復置完山州，景德王十六年改名» · BEYANLI YAKLAŞIKLIK (ABİ MERKEZ: Ungjin): Wansan'ın Silla'ya geçiş günü kaynakta ayrı yok; Tang'ın Ungjin'den çekildiği gün (676-02-24) alındı; Wansan-ju 685'te (Sinmun 5) Silla eyaleti olarak yeniden kuruldu (SS36).", "ic_not_kaynak":"(CLAUDE.md: yoksa dönemi kırp)",
   "ic_not_ham_gun":"0676-02-24 (gün hassasiyeti)", "gun": "0676-02-24",
   "kesinlik": "gun",
@@ -2071,13 +2071,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Samguk sagi j.50: 892'de Mujin'e girdi ama krallık ilan etmedi; 光化三年 (900) Wansan'da 後百濟王. Künye f 900 (KOJA_REF)."
  },
- { "kimlik":"m-003301", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003301", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Manila: tondo egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Tondo adı olduğu düşünülen Tundun, 900 tarihli Laguna Bakır Levha yazıtında geçer. Bu, şehrin kuruluşu değil, bilinen ilk yazılı kaydıdır.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0900-01-01",
   "devlet": "tondo",
   "taraflar": [
    "tondo"
   ],
-  "b": "Manila: tondo egemenliği başladı",
+  "b": "Manila: Tondo'nun bilinen ilk yazılı kaydı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -2121,13 +2121,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Jiu Tangshu 5 Zongzhang 1 9. ay 癸巳 ve Zizhi tongjian 201 aynı gün; Samguk sagi Silla kayıtlarında 9/21 (KOJA_RAPOR2). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 5 + Samguk sagi 6 Munmu 8 (9. ay 21. gün Silla kaydı; Xin Tangshu 220 Pyongyang kuşatması ve Bojang esiri).",
   "ic_not_takvim": "Jülyen: 總章元年 9. ay 癸巳 = 668-10-22; Jülyen; sexagenary gün işareti + ortalama yeniay hesabı (±1 gün), KOJA_RAPOR2.md ile aynı sonuç"
  },
- { "kimlik":"m-002375","toprak":true, 
+ { "kimlik":"m-002375", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Kaesong sahipsiz (boşluk)'dan Silla'e geçti. Silla Songak (Kaesong) kalesini inşa etti.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Kaesong: sahipsiz (boşluk) → Silla»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0694-01-01",
   "devlet": "silla",
   "taraflar": [
    "silla"
   ],
-  "b": "Kaesong: sahipsiz (boşluk) → Silla",
+  "b": "Kaesong: Silla hâkimiyeti başladı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -2139,7 +2139,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Kaesong sahipsiz (boşluk)'dan Silla'e geçti. Silla Songak (Kaesong) kalesini inşa etti.",
+  "d": "Silla, Songak (Kaesong) kalesini inşa etti.",
   "kaynak": "Kim Busik, Samguk sagi 卷08 (zh.wikisource.org/wiki/三國史記/卷08, okundu): «冬，築松岳、牛岑二城。» · Kim Busik, Samguk sagi 卷35 (zh.wikisource.org/wiki/三國史記/卷35, okundu): «松岳郡，本高句麗扶蘇岬，孝昭王三年築城»",
   "gun": "yıl hassasiyeti (gün yok)",
   "kesinlik": "yil",
@@ -2846,13 +2846,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "sinir_id": []
  },
- { "kimlik":"m-005113", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-005113", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Etowah: etowah egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Etowah XII. yüzyılda iskân edilmişti; birçok arkeolog yerleşimi en az iki yüzyıl daha eskiye götürür. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1100-01-01",
   "devlet": "etowah",
   "taraflar": [
    "etowah"
   ],
-  "b": "Etowah: etowah egemenliği başladı",
+  "b": "Etowah: kentin bilinen ilk dönemi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -2869,13 +2869,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Lewis Larson, «Etowah Mounds», New Georgia Encyclopedia, 2002 (son düzenleme 13 Ekim 2021), georgiaencyclopedia.org/articles/history-archaeology/etowah-mounds/ (sayfa okundu): \"The town was settled by the twelfth century; many archaeologists date the settlement at least two centuries earlier.\"; kaynak daha erken tarih (≥2 yüzyıl öncesi) anar — çelişki beyanı, erken ucu YAZILMADI (daha ince kesinlik kaynakta yok).", "ic_not_kaynak":"f=1100: atlas künyesi etowah f",
   "sinir_id": []
  },
- { "kimlik":"m-005114", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-005114", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Mayapán: Mayapan Birligi (Mayapan Ligi) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Siyasî başkent Mayapán yaklaşık 1100'den 1450'ye dek hüküm sürdü; başlangıç yılı kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1100-01-01",
   "devlet": "mayapan-birligi",
   "taraflar": [
    "mayapan-birligi"
   ],
-  "ic_not_ham_b":"Mayapán: mayapan-birligi egemenliği başladı", "b": "Mayapán: Mayapan Birligi (Mayapan Ligi) egemenliği başladı",
+  "ic_not_ham_b":"Mayapán: mayapan-birligi egemenliği başladı", "b": "Mayapán: Mayapán Birliği'nin yükselişi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -2892,13 +2892,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Kennett D. J. ve ark., «Drought-induced civil conflict among the ancient Maya», Nature Communications 13, 3911 (2022), doi:10.1038/s41467-022-31522-x (Europe PMC PMC9296624 tam metin okundu): \"But northern and coastal Maya populations subsequently recovered quickly and the political capital of Mayapan arose and governed from at least 1100 to 1450 cal. CE\" | BEYANLI ÇELİŞKİ: aynı makale '(1200–1450 cal. CE)' de yazar", "ic_not_kaynak":"f=1100 'en az' alt sınırı ve atlas künyesi f=1100.",
   "sinir_id": [], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: m-005125 ile aynı: Mayapán egemenliğinin başlangıcı 1100 (alt sınır) ↔ 1200 ↔ geleneksel 1263. [k2: Milbrath & Peraza Lope 2003] ÖNERİ (uygulanmadı, karar KASA/Emre): m-005125 ile aynı"
  },
- { "kimlik":"m-005115", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-005115", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Chucuito: Altiplano Aymara Krallıkları (Colla/Lupaqa) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Tiwanaku yaklaşık 1100'de başlayan uzun kuraklıkla çöktü; ardından göl çevresinde Lupaka ve Colla gibi krallıklar ortaya çıktı. Chucuito için yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1100-01-01",
   "devlet": "aymara-senyorlukler",
   "taraflar": [
    "aymara-senyorlukler"
   ],
-  "ic_not_ham_b":"Chucuito: aymara-senyorlukler egemenliği başladı", "b": "Chucuito: Altiplano Aymara Krallıkları (Colla/Lupaqa) egemenliği başladı",
+  "ic_not_ham_b":"Chucuito: aymara-senyorlukler egemenliği başladı", "b": "Chucuito: Titikaka çevresindeki Aymara krallıkları",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -2915,13 +2915,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Michael E. Moseley, The Incas and Their Ancestors, rev. ed., Thames & Hudson, 2001, böl. 1 'Introduction' (archive.org: the-incas-and-their-ancestors-second-revised-edition-michael-edward-moseley-z-lib.org, OCR metin; bölüm 9 gövdesi bu metinde YOK, okunamadı): \"Tiwanaku’s agrarian fortunes were undone by the aD 1100 onset of pro- tracted drought that ultimately dropped lake levels by some 12 m\" | Michael E. Moseley, The Incas and Their Ancestors, rev. ed., Thames & Hudson, 2001, böl. 1 'Introduction' (archive.org: the-incas-and-their-ancestors-second-revised-edition-michael-edward-moseley-z-lib.org, OCR metin; bölüm 9 gövdesi bu metinde YOK, okunamadı): \"Credited with subjugating the Lupaka, Colla, and other kingdoms around Lake Titicaca\" | BEYANLI YAKLAŞIKLIK: Chucuito'nun bu tarihte merkez olduğuna dair doğrudan tanık YOK (Moseley bölüm 9 açılamadı); Lupaka 'krallık'ı 16. yy etiketi. ‖ Michael E. Moseley, The Incas and Their Ancestors, rev. ed., Thames & Hudson, 2001, böl. 1 'Introduction' (archive.org: the-incas-and-their-ancestors-second-revised-edition-michael-edward-moseley-z-lib.org, OCR metin; bölüm 9 gövdesi bu metinde YOK, okunamadı): \"Tiwanaku’s agrarian fortunes were undone by the aD 1100 onset of pro- tracted drought that ultimately dropped lake levels by some 12 m\" | Michael E. Moseley, The Incas and Their Ancestors, rev. ed., Thames & Hudson, 2001, böl. 1 'Introduction' (archive.org: the-incas-and-their-ancestors-second-revised-edition-michael-edward-moseley-z-lib.org, OCR metin; bölüm 9 gövdesi bu metinde YOK, okunamadı): \"Credited with subjugating the Lupaka, Colla, and other kingdoms around Lake Titicaca\" | BEYANLI YAKLAŞIKLIK: Hatuncolla'nın Colla başkenti olduğu ms1 künyesinde (Moseley bölüm 9; açılamadı); doğrudan tanık yok.", "ic_not_kaynak":"(ms1 ic_not) | f=1100 Tiwanaku sonrası ms1 künye f'sidir",
   "sinir_id": []
  },
- { "kimlik":"m-005116", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-005116", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Tututepec: tututepec egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Tututepec, dağlık bölgeden gelen Mixteklerin yaklaşık 1100'de aşağı Verde vadisine yerleşmesiyle kuruldu.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1100-01-01",
   "devlet": "tututepec",
   "taraflar": [
    "tututepec"
   ],
-  "b": "Tututepec: tututepec egemenliği başladı",
+  "b": "Tututepec: kentin kuruluşu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -3430,7 +3430,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Bağımsızlığın kesin günü yazıtın tarihi (1230); Srivijaya'dan kopuş süreci daha eski olabilir."
  },
- { "kimlik":"m-004238","toprak":true, 
+ { "kimlik":"m-004238", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Medang/Doğu Cava krallığı 1016 çöküşünde yıkıldı; Airlangga 1019'a dek hüküm kuramadı. Kazanan yok: Surabaya sahipsizdir (BOŞLUK). ‖ Medang/Doğu Cava krallığı 1016 çöküşünde yıkıldı; Malang 1037'ye dek sahipsiz kalır (BOŞLUK).»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -3448,7 +3448,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   "b": "Surabaya: Pralaya ile Doğu Cava krallığı çöktü (1016)",
   "tur": "toprak-kayip",
-  "d": "Medang/Doğu Cava krallığı 1016 çöküşünde yıkıldı; Airlangga 1019'a dek hüküm kuramadı. Kazanan yok: Surabaya sahipsizdir (BOŞLUK). ‖ Medang/Doğu Cava krallığı 1016 çöküşünde yıkıldı; Malang 1037'ye dek sahipsiz kalır (BOŞLUK).",
+  "d": "Medang/Doğu Cava krallığı 1016 çöküşünde yıkıldı; Airlangga 1019'a dek hüküm kuramadı.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-4: «it took its revenge in 1016 for the Javanese invasion of 992» · «as it was called by the Javanese inscription that tells about the events of 1016» ‖ Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-4: «as it was called by the Javanese inscription that tells about the events of 1016»",
   "gun": "1016 (yıl)",
   "kesinlik": "yil",
@@ -3875,7 +3875,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Ay hassasiyeti: Ocak 1206’nın ilk günü yazıldı"
  },
- { "kimlik":"m-006465", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006465", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101 düzeltme: önceki metin «Karakurum yerleşiminin sahibi yokken Moğol İmparatorluğu oldu.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1206-01-01",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -3893,7 +3893,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Karakurum yerleşiminin sahibi yokken Moğol İmparatorluğu oldu.",
+  "d": "Karakurum: Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md., https://islamansiklopedisi.org.tr/cengiz-han (22.10.2026'da okundu): «Timuçin 1206 yılında, Nayman Tayang Han, Ong Han ve Kutuku-Beki başta olmak üzere bütün bozkır hükümdarlarını hâkimiyeti altında toplamıştı.» | TDV İslâm Ansiklopedisi, «Karakorum» md., https://islamansiklopedisi.org.tr/karakorum (22.10.2026'da okundu): «Karakorum adını taşıyan ikinci şehir ise Cengiz Han tarafından 1220’de Orhon nehrinin sağ kıyısında ilk şehrin güneyinde kurulmuştur.» · «Moğol İmparatorluğu’nun başşehri olan Karakorum devrin kaynaklarında zaman zaman Ordubalık resmî adıyla zikredilmiştir» | f=1206-01-01 yıl", "ic_not_kaynak":"t=1260-01-01 mogol künye t (Kubilay).",
   "ic_not_ham_gun":"1206-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1206 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -4216,13 +4216,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK / ZAYIF: devir günü bilinmiyor; 0500-0700 dilimi __BOSLUK__ (kimin elinde olduğu okunmadı). || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Bkz. CD m-002395: aynı kaynak zinciri; teyit. [k2: McCafferty 2001 (Cotsen/UCLA) Tlachihualtepetl 700-1200 CE]"
  },
- { "kimlik":"m-002396", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-002396", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Lopburi: lavo egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Lopburi'de VIII. yüzyıla ait Mon yazıtları bulundu. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0700-01-01",
   "devlet": "lavo",
   "taraflar": [
    "lavo"
   ],
-  "b": "Lopburi: lavo egemenliği başladı",
+  "b": "Lopburi: bilinen ilk Mon yazıtları (Lavo)",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -5147,7 +5147,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "ay"
  },
- { "kimlik":"m-001763", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « yerleşiminin sahibi Eftalit (Beyaz Hun) Krallığı iken Sâsânî İmparatorluğu oldu. ‖ Belh Sâsânî İmparatorluğu egemenliğine geçti: Eftalit devletinin yıkılışı sonrası Belh Sâsânî merzübânlığında kaldı.»","toprak":true, 
+ { "kimlik":"m-001763", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « yerleşiminin sahibi Eftalit (Beyaz Hun) Krallığı iken Sâsânî İmparatorluğu oldu. ‖ Belh Sâsânî İmparatorluğu egemenliğine geçti: Eftalit devletinin yıkılışı sonrası Belh Sâsânî merzübânlığında kaldı.» | DOGUASYA4-0101 düzeltme: önceki metin «nmeyen duruma geçti. ‖ Herat yerleşiminin sahibi Eftalit (Beyaz Hun) Krallığı iken Sâsânî İmparatorluğu yönetimi başladı. ‖ Belh Sâsânî İmparatorluğu egemenliğine geçti: Eftalit devletinin yıkılışı sonrası Belh Sâsânî merzübânlığında kaldı.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0557-01-01",
   "devlet": "eftalit",
   "taraflar": [
@@ -5166,7 +5166,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Gazne: Eftalit (Beyaz Hun) Krallığı yönetimi sona erdi, sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Herat yerleşiminin sahibi Eftalit (Beyaz Hun) Krallığı iken Sâsânî İmparatorluğu yönetimi başladı. ‖ Belh Sâsânî İmparatorluğu egemenliğine geçti: Eftalit devletinin yıkılışı sonrası Belh Sâsânî merzübânlığında kaldı.",
+  "d": "Gazne: Eftalit (Beyaz Hun) Krallığı yönetimi sona erdi, yöre yerel yönetimlere kaldı. ‖ Herat: Eftalit (Beyaz Hun) Krallığı yönetimi sona erdi, Sâsânî İmparatorluğu yönetimi başladı. ‖ Belh Sâsânî İmparatorluğu egemenliğine geçti: Eftalit devletinin yıkılışı sonrası Belh Sâsânî merzübânlığında kaldı.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Gazne 557-869 sahibi: TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Gazne mahallî siyasî teşekküllerce idare edildi.» · «VIII. yüzyıl başında Gazne’yi ziyaret eden Huei-ch’ao burada birçok ibadethânenin bulunduğunu, şehrin Sha-Tarkan adlı bir Türk tarafından yönetildiğini söyler.» | TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Zemindâver ve Zâbülistan hâkimi Zunbil’in yanına kaçtı.» | Yerel teşekküller (Sha-Tarkan, Zunbiller/Zâbülistan hâkimleri) için atlas kimliği ve künyesi yok; Kâbil’in Türkşâhî kimliğini bu dilime taşımak kaynaksız yaklaşıklık olur → boşluk. t=0869-01-01: Ya‘kūb’un Gazne’yi alışı (255/869). ‖ BEYANLI YAKLAŞIKLIK: TDV Herat Eftalit sonrası ve fetih arası egemeni adıyla söylemez; ABİ MERKEZ: Belh (Horasan marzbanlığı) — TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh (22.10.2026'da okundu): «Sâsânîler döneminde (226-651) burada Horasan» | TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Hz. Osman’ın Basra valisi Abdullah b. Âmir’in gönderdiği Ahnef b. Kays idaresindeki ordu Horasan’ı 31 (652) yılında fethedince Herat da sulh yoluyla müslümanların eline geçti» | BEYAN: fetih TDV Herat’ta 31 (652); sasani künyesi t=0651-01-01 olduğundan t=651-01-01 (künye düzeltme önerisi: Herat için 652). hulefa-yi-rasidin künyesi f=0632-06-08 t=0661-07-29; sasani künyesi t=0651-01-01 (Yezdicerd III ölümü) → 651-01-01 yıl hassasiyetiyle alındı. ‖ TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh: «Sâsânîler döneminde (226-651) burada Horasan merzübânlarından biri kalırdı» | BEYAN: TDV Tohâristan 558’den sonra Batı Göktürk yöneticilerinin Tohâristan’a Tong Şad Tseki’yi gönderdiğini söyler; TDV Belh Sâsânî merzübânını esas aldı (Belh Ceyhun’un güneyinde); Göktürk idaresi ikincil/kuzey Tohâristan olarak okundu. 557 yıl hassasiyetli (ay/gün yok).",
   "ic_not_ham_gun":"0557-01-01 (kaynak ifadesine göre yüzyıl düzeyi)", "gun": "557 (yalnız yıl biliniyor)",
   "kesinlik": "yuzyil",
@@ -5221,14 +5221,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002216", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; yeni sahibi kaynakta belirsiz: Sâsânî düşüşünden Arap fethine kadar Belh’in sahibi kaynakta tek devlete bağlanamadı.» · «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «n Hulefâ-yi Râşidîn Devri oldu. ‖ Serahs yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu. ‖ Herat yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu.»","toprak":true, 
+ { "kimlik":"m-002216", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Sâsânî düşüşünden Arap fethine kadar Belh’in sahibi kaynakta tek devlete bağlanamadı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; yeni sahibi kaynakta belirsiz: Sâsânî düşüşünden Arap fethine kadar Belh’in sahibi kaynakta tek devlete bağlanamadı.» · «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «n Hulefâ-yi Râşidîn Devri oldu. ‖ Serahs yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu. ‖ Herat yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu.» | DOGUASYA4-0101 düzeltme: önceki metin «mi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Serahs: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Herat: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0651-01-01",
   "devlet": "sasani",
   "taraflar": [
    "sasani",
    "hulefa-yi-rasidin"
   ],
-  "b": "Sâsânî düşüşünden Arap fethine kadar Belh’in sahibi kaynakta tek devlete bağlanamadı",
+  "b": "Sâsânî Devleti yıkıldı: Belh, Merv, Nîşâbur, Serahs ve Herat Sâsânî egemenliğinden çıktı",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -5240,7 +5240,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Belh Sâsânî İmparatorluğu egemenliğinden çıktı; Arap fethine kadar kime bağlı olduğu belirsizdir. ‖ Merv (Mari): Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Nîşâbur: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Serahs: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Herat: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı.",
+  "d": "Belh Sâsânî İmparatorluğu egemenliğinden çıktı. ‖ Merv (Mari): Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Nîşâbur: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Serahs: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Herat: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: TDV Belh «İslâm egemenliğine hangi tarihte girdiği kesin olarak belli değildir» (653 Ahnef b. Kays 700.000 dirhem haraç; 662-63 veya 664 fetih); TDV Tohâristan yabguluğunun merkezini 656-660’ta Kunduz güneyindeki Vervâlîz’e koyar. Abi merkez adayları (Merv, Kunduz) Belh’in kaderini paylaştığını gösteren kaynak bulunamadı ‖ TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Hz. Osman’ın Basra valisi, Horasan emîri ve sâhibü’l-ceyşi olan Abdullah b. Âmir’in emrindeki kuvvetlerin gerçekleştirdiği fetih harekâtı sırasında ele geçirilen Merv’in merzübânı 2.200.000 dirhemlik bir haraç karşılığında Araplar’la anlaşma yoluna gitmişti» | TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «Hz. Osman devrinde Basra Valisi Abdullah b. Âmir’in emrinde İran ve Horasan’daki fetihlere kumandan olarak katılan Abdullah b. Hâzim tarafından fethedildi (31/651-52).» | hulefa-yi-rasidin künyesi f=0632-06-08 t=0661-07-29; sasani künyesi t=0651-01-01 (Yezdicerd III ölümü) → 651-01-01 yıl hassasiyetiyle alındı. ‖ TDV İslâm Ansiklopedisi, «Nîşâbûr» md., https://islamansiklopedisi.org.tr/nisabur--iran (22.10.2026'da okundu): «Nîşâbur, Sâsânî Hükümdarı III. Yezdicerd’in İslâm orduları karşısında yenilmesinin ardından Vali Kanâreng’in teslim olmasıyla 30 veya 31 (651-652) yılında Basra Valisi Abdullah b. Âmir’in eline geçti.» | hulefa-yi-rasidin künyesi f=0632-06-08 t=0661-07-29; sasani künyesi t=0651-01-01 (Yezdicerd III ölümü) → 651-01-01 yıl hassasiyetiyle alındı. BEYAN: Hz. Ali-Muâviye mücadelesindeki isyanla kontrolden çıkıp Muâviye zamanında 42 (662) yeniden itaat altına alındı (kısa kesinti). ‖ TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «Hz. Osman devrinde Basra Valisi Abdullah b. Âmir’in emrinde İran ve Horasan’daki fetihlere kumandan olarak katılan Abdullah b. Hâzim tarafından fethedildi (31/651-52).» | hulefa-yi-rasidin künyesi f=0632-06-08 t=0661-07-29; sasani künyesi t=0651-01-01 (Yezdicerd III ölümü) → 651-01-01 yıl hassasiyetiyle alındı. ‖ TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Hz. Osman’ın Basra valisi Abdullah b. Âmir’in gönderdiği Ahnef b. Kays idaresindeki ordu Horasan’ı 31 (652) yılında fethedince Herat da sulh yoluyla müslümanların eline geçti; ancak Emevîler’in ilk zamanlarında meydana gelen iç savaşlar sırasında elden çıktı ve 41’de (661) yeniden fethedildi.» | f=0651-01-01 yıl yaklaşımı (fetih 31/652); t=0661-07-29 hulefa künye t (TDV: 41/661’de yeniden fethedildi; “elden çıktı” dönemi ayrı dilim yapılmadı — BEYAN).",
   "sinir_id": [],
   "kesinlik": "yil"
@@ -5316,13 +5316,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002327", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-002327", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Ecmîr: cahamana egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "TDV'ye göre Ecmîr'i yöneten prens 682'de Lahor racasıyla akrabalık kurdu. Bu, şehrin kuruluşu değil, tarihi bilinen ilk kayıttır.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0682-01-01",
   "devlet": "cahamana",
   "taraflar": [
    "cahamana"
   ],
-  "b": "Ecmîr: cahamana egemenliği başladı",
+  "b": "Ecmîr: şehir için bilinen ilk tarihli kayıt (Çahamana)",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -5339,7 +5339,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "«Ecmîr», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/ecmir (22.10.2026'da okundu), «Ecmîr»: \"yönetici prensin 682 yılında Lahor racasıyla akrabalık tesis ettiğini\" | «Ecmîr», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/ecmir (22.10.2026'da okundu), «Ecmîr»: \"Racpûtlar’ın Cauhan kabilesinin dinî ve siyasî merkezi olarak kurulmuştur (II. yüzyıl)\" | «Ecmîr», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/ecmir (22.10.2026'da okundu), «Ecmîr»: \"Şehir 1192’de Muhammed Gūrî tarafından fethedilerek İslâm hâkimiyeti altına alındı.\" | BEYANLI YAKLAŞIKLIK: f=0682 TDV'nin şehir için verdiği ilk TARİHLİ bilgidir (Târîḫ-i Firişte kaydı), kuruluş değil; TDV 987 ve 1008'de prensin Hindu birliklerine yardımını ve Gazneli Mahmud'un 1024'te şehri yağmalamasını da anar. ÇELİŞKİ: Majumdar V Ajayameru'yu Ajayaraja'nın kurduğunu söyler (Arnoraja 1133'ten önce tahtta, yani 12. yy başı); TDV (esas) şehrin II. yüzyılda kurulduğunu söyler. `cahamana` künyesi f=1000 'kuşak ucu' → f≤0682 genişletme önerisi.",
   "sinir_id": []
  },
- { "kimlik":"m-002393", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002393", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101 düzeltme: önceki metin «Taraz (Evliya-Ata) yerleşiminin sahibi yokken Türgiş Kağanlığı oldu. ‖ Suyab/Ak-Beşim Türgiş Kağanlığı egemenliğine geçti: Türgiş (Sarı/Kara) kağanlığı Suyab-Tokmok merkezli yükseldi.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0699-01-01",
   "devlet": "turges",
   "taraflar": [
@@ -5357,7 +5357,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Taraz (Evliya-Ata) yerleşiminin sahibi yokken Türgiş Kağanlığı oldu. ‖ Suyab/Ak-Beşim Türgiş Kağanlığı egemenliğine geçti: Türgiş (Sarı/Kara) kağanlığı Suyab-Tokmok merkezli yükseldi.",
+  "d": "Taraz (Evliya-Ata): Türgiş Kağanlığı yönetimi başladı. ‖ Suyab/Ak-Beşim Türgiş Kağanlığı egemenliğine geçti: Türgiş (Sarı/Kara) kağanlığı Suyab-Tokmok merkezli yükseldi.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Karluklar» md., https://islamansiklopedisi.org.tr/karluklar (22.10.2026'da okundu): «Daha sonra da yıkılma sürecine giren Kara Türgiş Kağanlığı’nın iki büyük idare merkezi Tokmok ve Talas’ı zaptederek 766 yılında burada başşehri Balasagun yakınlarındaki Kara-ordu olan bir devlet kurdular.» | BEYAN: turges künyesi f=0699-01-01, t=0766-01-01; f/t künyeden alındı (TDV yıl vermez; “Kara Türgiş Kağanlığı’nın iki büyük idare merkezi Tokmak ve Talas”). Talas Savaşı (751) Tang-Abbâsî çatışmasının şehre etkisi okunmadı. ‖ TDV İslâm Ansiklopedisi, «Karluklar» md., https://islamansiklopedisi.org.tr/karluklar: «yıkılma sürecine giren Kara Türgiş Kağanlığı’nın iki büyük idare merkezi Tokmok ve Talas» | BEYANLI YAKLAŞIKLIK: Ak-Beşim = Suyab (= Tokmok yöresi; Barthold/Clauson özdeşliği, açılmadı); atlasın etiketi «Balasagun»dur. f=0699 künye turges f (Golden, BOZKIR_RAPOR2).",
   "ic_not_ham_gun":"0699-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "699 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -5436,13 +5436,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002554", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-002554", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Dali: nanzhao egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Tang sarayı 738'de Piluoge'ye Yunnan kralı unvanını verdi. Dali yöresinin Nanzhao'ya geçtiği yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0738-01-01",
   "devlet": "nanzhao",
   "taraflar": [
    "nanzhao"
   ],
-  "b": "Dali: nanzhao egemenliği başladı",
+  "b": "Dali: Nanzhao'nun Tang tarafından tanınması",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -5686,7 +5686,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "gun",
   "sinir_id": []
  },
- { "kimlik":"m-004097", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Semerkant'ın el değiştirmesi için Buhara'nın tarihi esas alındı (yaklaşık bilgi).» · «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-004097", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Semerkant'ın el değiştirmesi için Buhara'nın tarihi esas alındı (yaklaşık bilgi).» · «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101 düzeltme: önceki metin «erini tayin etti; Sâmânî devleti fiilen sona erdi. ‖ Cizzah Sâmânîlerden Karahanlılara geçti. ‖ İlig Han Nasr hiçbir mukavemetle karşılaşmadan Sâmânî başşehri Buhara'yı zaptetti (Zilkade 389 / Ekim 999); hânedan mensupları Özkent'e sürüldü.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0999-10-14",
   "devlet": "karahanli",
   "taraflar": [
@@ -5705,7 +5705,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "ic_not_ham_d":"İlig Han Nasr Buhara'yı alıp bölgeye kendi valilerini tayin etti; Sâmânî devleti fiilen sona erdi. Semerkant'ın devri Buhara'dan devralınmış (ABİ MERKEZ) beyanlı yaklaşıklıktır. ‖ Cizzah yerleşiminin sahibi Sâmânîler iken Karahanlılar oldu. Gerekçe ve kaynak aşağıdadır. ‖ İlig Han Nasr hiçbir mukavemetle karşılaşmadan Sâmânî başşehri Buhara'yı zaptetti (Zilkade 389 / Ekim 999); hânedan mensupları Özkent'e sürüldü.", "d": "İlig Han Nasr Buhara'yı alıp bölgeye kendi valilerini tayin etti; Sâmânî devleti fiilen sona erdi. ‖ Cizzah Sâmânîlerden Karahanlılara geçti. ‖ İlig Han Nasr hiçbir mukavemetle karşılaşmadan Sâmânî başşehri Buhara'yı zaptetti (Zilkade 389 / Ekim 999); hânedan mensupları Özkent'e sürüldü.",
+  "ic_not_ham_d":"İlig Han Nasr Buhara'yı alıp bölgeye kendi valilerini tayin etti; Sâmânî devleti fiilen sona erdi. Semerkant'ın devri Buhara'dan devralınmış (ABİ MERKEZ) beyanlı yaklaşıklıktır. ‖ Cizzah yerleşiminin sahibi Sâmânîler iken Karahanlılar oldu. Gerekçe ve kaynak aşağıdadır. ‖ İlig Han Nasr hiçbir mukavemetle karşılaşmadan Sâmânî başşehri Buhara'yı zaptetti (Zilkade 389 / Ekim 999); hânedan mensupları Özkent'e sürüldü.", "d": "İlig Han Nasr Buhara'yı alıp bölgeye kendi valilerini tayin etti; Sâmânî devleti fiilen sona erdi. Semerkant'ın günü kesin değil, Buhara'nın tarihi esas alındı. ‖ Cizzah Sâmânîlerden Karahanlılara geçti. ‖ İlig Han Nasr hiçbir mukavemetle karşılaşmadan Sâmânî başşehri Buhara'yı zaptetti (Zilkade 389 / Ekim 999); hânedan mensupları Özkent'e sürüldü.",
   "kaynak": "TDV İslâm Ansiklopedisi, Abdülkerim Özaydın, \"Karahanlılar\" md., 2001, https://islamansiklopedisi.org.tr/karahanlilar («Hânedan mensuplarını Özkent’e sürdü, bölgeye kendi valilerini tayin edip Özkent’e döndü.») ‖ TDV İslâm Ansiklopedisi, «Üsrûşene» md., https://islamansiklopedisi.org.tr/usrusene (22.10.2026'da okundu): «Üsrûşene daha sonra Karahanlılar’ın hâkimiyeti altına girerek Buhara, Semerkant, Soğd ve Serahs gibi bir İslâmî ilimler merkezi haline getirildi» | TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant (22.10.2026'da okundu): «Semerkant 389’da (999) tekrar Karahanlılar’ın eline geçti.» | BEYANLI YAKLAŞIKLIK: Üsrûşene’nin Karahanlı’ya geçiş günü doğrudan yok; ABİ MERKEZ (Buhara 999-10-14, TDV Sâmânîler).Semerkant — Üsrûşene Semerkant’ın doğusundadır, Mâverâünnehir’de aynı egemenler zincirinde yer alır: ‖ TDV İslâm Ansiklopedisi, Abdülkerim Özaydın, \"Karahanlılar\" md., 2001, https://islamansiklopedisi.org.tr/karahanlilar («iki yıl sonra hiçbir mukavemetle karşılaşmadan Sâmânî başşehri Buhara’yı zaptetti (389/999).») | TDV İslâm Ansiklopedisi, Aydın Usta, \"Sâmânîler\" md., 2009, https://islamansiklopedisi.org.tr/samaniler («Karahanlılar’ın Buhara’yı işgaliyle son buldu (Zilkade 389 / Ekim 999).»)",
   "gun": "ay (gün çevrilmiş)",
   "kesinlik": "ay",
@@ -5971,7 +5971,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 6 ve 198 + Salman, Belleten 54/211 (1990) ss. 921-934: 692 de Wang Xiaojie nin zaferi ve Dört Garnizon un yeniden tesisi. | HAKEM 17.12 (HAVVA): gün 0692-11-14 -> 0692-12-08. Kaynak: Xin Tangshu 4 (十月丙戌); Zizhi tongjian 205 (冬十月丙戌).",
   "sinir_id": []
  },
- { "kimlik":"m-002629","toprak":true, 
+ { "kimlik":"m-002629", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «en çıktı; kalıcı sahip belirsiz: Talas sonrası Fergana'da Çin hâkimiyeti sona erdi; kalıcı sahip belirsiz (BOŞLUK). ‖ Taşkent Abbâsî Hilâfeti egemenliğine geçti: Talas sonrası Çaç (Taşkent) Abbâsî himayesine girdi; Çin hâkimiyeti sona erdi.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Talas sonrası Fergana'da Çin hâkimiyeti sona erdi; kalıcı sahip belirsiz (BOŞLUK)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0751-01-01",
   "devlet": "tang",
   "taraflar": [
@@ -5979,7 +5979,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "abbasi",
    "cac-tudun"
   ],
-  "b": "Talas sonrası Fergana'da Çin hâkimiyeti sona erdi; kalıcı sahip belirsiz (BOŞLUK)",
+  "b": "Talas sonrası Fergana'da Çin hâkimiyeti sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -5991,7 +5991,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Endican Tang Hanedanı egemenliğinden çıktı; kalıcı sahip belirsiz: Talas sonrası Fergana'da Çin hâkimiyeti sona erdi; kalıcı sahip belirsiz (BOŞLUK). ‖ Hokand Tang Hanedanı egemenliğinden çıktı; kalıcı sahip belirsiz: Talas sonrası Fergana'da Çin hâkimiyeti sona erdi; kalıcı sahip belirsiz (BOŞLUK). ‖ Taşkent Abbâsî Hilâfeti egemenliğine geçti: Talas sonrası Çaç (Taşkent) Abbâsî himayesine girdi; Çin hâkimiyeti sona erdi.",
+  "d": "Endican ve Hokand: Talas sonrasında Fergana'da Çin hâkimiyeti sona erdi. Bölgede Abbâsîler, Karluklar ve yerel hükümdar çekişti; kalıcı bir hâkimiyet kurulmadı. ‖ Taşkent Abbâsî Hilâfeti egemenliğine geçti: Talas sonrası Çaç (Taşkent) Abbâsî himayesine girdi; Çin hâkimiyeti sona erdi.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: TDV Fergana: Abbâsî Mansûr (754-775) döneminde sıkıştırılan Fergana hükümdarı Kâşgar'a sığındı; Mehdî (775-785) devrinde Ahmed b. Es‘ad Kâsân'ı aldı; Hârûnürreşîd (786-809) devrinde Karluk yabgusuna karşı sefer; ayaklanma Me'mûn devrinde (813-833) bastırıldı — Abbâsî/Karluk/yerel hükümdar arasında kalıcı bir sahip yok («İslâm hâkimiyeti ancak IX. yüzyılda kesin olarak kurulabildi»). TDV Karluklar IX. yüzyılda Fergana'nın ilhakını tarihsiz anar. Abi merkez (Kâsân) kendisi de aynı belirsizlikte. | BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ BOŞLUK BEYANI: arandı, bulunamadı: TDV Fergana: Abbâsî Mansûr (754-775) döneminde sıkıştırılan Fergana hükümdarı Kâşgar'a sığındı; Mehdî (775-785) devrinde Ahmed b. Es‘ad Kâsân'ı aldı; Hârûnürreşîd (786-809) devrinde Karluk yabgusuna karşı sefer; ayaklanma Me'mûn devrinde (813-833) bastırıldı — Abbâsî/Karluk/yerel hükümdar arasında kalıcı bir sahip yok («İslâm hâkimiyeti ancak IX. yüzyılda kesin olarak kurulabildi»). TDV Karluklar IX. yüzyılda Fergana'nın ilhakını tarihsiz anar. Abi merkez (Kâsân) kendisi de aynı belirsizlikte. | BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «Hükümdarın oğlu Araplar’dan yardım istedi. Ebû Müslim-i Horasânî, Ziyâd b. Sâlih’i bölgeye gönderdi. Zilhicce 133 (Temmuz 751) tarihinde Talas nehri kenarında yapılan savaşta Türkler Araplar’ın desteğiyle Çinliler’i mağlûp ettiler.» · «Abbâsîler devrinde Şâş bölgesi Türkler’e karşı bir müdafaa hattı teşkil ediyordu. … Taşkent’in etrafı 159 (776) yılında Horasan Valisi Abdullah b. Humeyd b. Kahtabe tarafından surlarla çevrildi.» | BEYAN: yerel Türk hükümdarın oğlu Abbâsî himayesinde; surların Abbâsî valisince yapılması (776) Abbâsî kontrolünü gösterir (TDV doğrudan «Abbâsî hâkimiyeti» demez, çıkarım).",
   "sinir_id": [],
   "kesinlik": "yil"
@@ -6882,7 +6882,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "TDV bu olayı YILLANDIRMAZ; 1053 yalnız ikincil (MS1 künyesi, «Vikipedi») — yıl doğrulanamadı, BEYANLI; TDV «bir asırdan fazla» ve 1159 ile 1053 uyumludur"
  },
- { "kimlik":"m-004577", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-004577", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101 düzeltme: önceki metin «Astrahan yerleşiminin sahibi yokken Kıpçaklar (Kumanlar) — Deşt-i Kıpçak oldu.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1054-01-01",
   "devlet": "kipcak",
   "taraflar": [
@@ -6900,7 +6900,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Astrahan yerleşiminin sahibi yokken Kıpçaklar (Kumanlar) — Deşt-i Kıpçak oldu.",
+  "d": "Astrahan: Kıpçaklar (Kumanlar) — Deşt-i Kıpçak yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Kıpçaklar» md., https://islamansiklopedisi.org.tr/kipcaklar (22.10.2026'da okundu): «Rus yıllıklarında ilk defa 1054 yılında “Polovtsı” adıyla zikredilen Kıpçaklar bu dönemde hâkimiyet sahalarını Dinyeper’e kadar genişlettiler.» · «Hâkimiyetlerini, 1080’lerde Don-Dinyester havzaları başta olmak üzere Balkaş gölü-Talas yöresinden Tuna ağzına kadar yaydılar.» · «Doğu Avrupa-Batı Sibirya bozkır bölgelerinin tamamını kapsayan Kuman-Kıpçak sahası o zamandan itibaren İslâm kaynaklarında “Deşt-i Kıpçak” (Kıpçak Bozkırı) adıyla anılmıştır.» | BEYANLI YAKLAŞIKLIK: TDV Astrahan/İdil ağzını adıyla anmaz; Deşt-i Kıpçak’ın Volga aşağı havzasını kapsadığı sonucu (İdil üzerinden batıya yönelme, 1054 ilk anış) yaklaşıklıktır. f=1054 İdil ağzına varış tarihi DEĞİL, Kıpçakların kaynaklı ilk anış yılıdır.",
   "ic_not_ham_gun":"1054-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1054 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -7193,13 +7193,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Kesin cokus yili YOK (ms1 kunye ic_not: 1200 ya da 1221 tartismali). 1200-1281 arasi BOSLUK BEYANI; Chichen Itza dini/hac merkezi olarak surmustur (atlas k gerekcesi), sahip kaynakta okunmadi."
  },
- { "kimlik":"m-006309", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-006309", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Chan Chan: Chimu Krallığı (Chimor) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Chimú, Moche ve Sicán kültürlerinin ardından yaklaşık 1200'de ortaya çıktı ve Peru kıyısının büyük bölümünü aldı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1200-01-01",
   "devlet": "chimu-krallik",
   "taraflar": [
    "chimu-krallik"
   ],
-  "ic_not_ham_b":"Chan Chan: chimu-krallik egemenliği başladı", "b": "Chan Chan: Chimu Krallığı (Chimor) egemenliği başladı",
+  "ic_not_ham_b":"Chan Chan: chimu-krallik egemenliği başladı", "b": "Chan Chan: Chimú Krallığı'nın ortaya çıkışı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -7216,13 +7216,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Olah G. ve ark., «Ancient DNA and spatial modeling reveal a pre-Inca trans-Andean parrot trade», Nature Communications 17, 2117 (2026), doi:10.1038/s41467-026-69167-9 (Europe PMC PMC12976122 tam metin okundu; Chimú cümlesi kendi atıflarına [53,54,115] dayanır, onlar açılmadı): \"The Chimú Empire (1200–1470 CE) succeeded the Moche and Sicán cultures and conquered much of the Peruvian coast before it was conquered by the Incas\" | q: 'Chan Chan is the vast capital of the Chimú Empire' (aynı kaynak) | f=1200: BU kaynağın başlangıcı (künye chimu-krallik f=1000: Store norske 'ca. 1000-1470', açılmadı) → 1000-1200 arası BEYANLI BOŞLUK DEĞİL, yamada YAZILMADI (devam_gerekli kapsamı dışı: 0500→1200 başka işçi/kaynak).",
   "sinir_id": []
  },
- { "kimlik":"m-006310", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-006310", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Cusco: Kuzco Krallığı (Hurin-Hanan, Inka öncesi/erken) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Arkeolojik veriler İnka siyasî gelişiminin 1000'den kısa süre sonra ağır ağır başladığını gösterir. Cusco'daki krallığın başlangıç yılı kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1200-01-01",
   "devlet": "kuzco-krallik",
   "taraflar": [
    "kuzco-krallik"
   ],
-  "ic_not_ham_b":"Cusco: kuzco-krallik egemenliği başladı", "b": "Cusco: Kuzco Krallığı (Hurin-Hanan, Inka öncesi/erken) egemenliği başladı",
+  "ic_not_ham_b":"Cusco: kuzco-krallik egemenliği başladı", "b": "Cusco: İnka siyasî gelişiminin ilk dönemi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -7681,13 +7681,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003828", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003828", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Astrahan: İtil’in 965’te düşmesiyle İdil ağzındaki yöre sahipsiz kaldı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101 düzeltme: önceki metin «Astrahan yerleşiminin sahibi Hazar Kağanlığı iken sahibi kaynaklarda bilinmeyen duruma geçti.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0965-01-01",
   "devlet": "hazar",
   "taraflar": [
    "hazar"
   ],
-  "b": "Astrahan: İtil’in 965’te düşmesiyle İdil ağzındaki yöre sahipsiz kaldı",
+  "b": "Astrahan: İtil’in 965’te düşmesiyle İdil ağzında Hazar hâkimiyeti sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -7699,7 +7699,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Astrahan yerleşiminin sahibi Hazar Kağanlığı iken sahibi kaynaklarda bilinmeyen duruma geçti.",
+  "d": "Astrahan yöresinde Hazar Kağanlığı yönetimi sona erdi. Yörenin sonrasında kime bağlı olduğu bilinmiyor.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: İdil ağzı (Astrahan yöresi) 965-1054 sahibi: TDV İslâm Ansiklopedisi, «Hazarlar» md., https://islamansiklopedisi.org.tr/hazarlar (22.10.2026'da okundu): «Hazarlar’ın X. yüzyılda Ruslar karşısında güç duruma düşmeleri ve 965’te hakanın Hârizmliler’e sığınması» | TDV İslâm Ansiklopedisi, «Hazarlar» md., https://islamansiklopedisi.org.tr/hazarlar (22.10.2026'da okundu): «860 yılından sonraki akınlarıyla Don ve Dinyeper nehirleri arasındaki araziyi ele geçiren Peçenek ve Uzlar Hazar Devleti’ni iyice zayıflattılar.» | TDV İslâm Ansiklopedisi, «Kıpçaklar» md., https://islamansiklopedisi.org.tr/kipcaklar (22.10.2026'da okundu): «Önlerindeki Uz (Oğuz) kitlelerinin 1048’de Balkanlar’a çekilmesi üzerine de Güney Rusya’ya geldiler.» | Peçenek/Uz/Kıpçak göçleri İdil ağzındaki bu şehir noktasını adıyla ya da tek devletle bağlamıyor; ABİ MERKEZ İtil 965’te yok olduğundan zincir sürdürülemedi → boşluk. f=0965-01-01: hakanın Harezm’e sığınma yılı (TDV Hazarlar); t=1054-01-01: TDV Kıpçaklar’da Rus yıllıklarındaki ilk Polovtsı anışı (yıl).",
   "ic_not_ham_gun":"0965-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "965 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -7865,7 +7865,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003113", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kâbil yerleşiminin sahibi Hindu Şâhîler iken Saffârîler oldu. ‖ Bâmiyan yerleşiminin sahibi yokken Saffârîler oldu. ‖ Gazne yerleşiminin sahibi yokken Saffârîler oldu.»","toprak":true, 
+ { "kimlik":"m-003113", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kâbil yerleşiminin sahibi Hindu Şâhîler iken Saffârîler oldu. ‖ Bâmiyan yerleşiminin sahibi yokken Saffârîler oldu. ‖ Gazne yerleşiminin sahibi yokken Saffârîler oldu.» | DOGUASYA4-0101 düzeltme: önceki metin «Kâbil: Hindu Şâhîler yönetimi sona erdi, Saffârîler yönetimi başladı. ‖ Bâmiyan yerleşiminin sahibi yokken Saffârîler oldu. ‖ Gazne yerleşiminin sahibi yokken Saffârîler oldu.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0869-01-01",
   "devlet": "saffari",
   "taraflar": [
@@ -7884,7 +7884,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Kâbil: Hindu Şâhîler yönetimi sona erdi, Saffârîler yönetimi başladı. ‖ Bâmiyan yerleşiminin sahibi yokken Saffârîler oldu. ‖ Gazne yerleşiminin sahibi yokken Saffârîler oldu.",
+  "d": "Kâbil: Hindu Şâhîler yönetimi sona erdi, Saffârîler yönetimi başladı. ‖ Bâmiyan: Saffârîler yönetimi başladı. ‖ Gazne: Saffârîler yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Kâbil» md., https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu): «Müslümanların Kâbil ve civarında tam hâkimiyet kurmaları Sicistan’daki Saffârîler dönemine rastlar.» | TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Ya‘kūb bu sırada Gazne’yi aldı, Zâbülistan’ı ele geçirip Gerdiz’i haraca bağladı ve Kâbil’e kadar ilerledi (255/869).» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «İsmâil b. Ahmed, Amr’ı Belh yakınında mağlûp ve esir etti (15 Rebîülâhir 287 / 19 Nisan 900).» | BEYAN: hint1’deki 0850-0869 Hindu Şâhî dilimi 869’da biter (Majumdar 870); Saffârî egemenliğinin Kâbil’de ne kadar sürdüğü TDV’de yok; t=900-04-19 Saffârîlerin Horasan’ı yitirdiği gün (yaklaşıklık). ‖ TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «hâkimiyet sahasını Gazne, Gerdiz ve Kabûl-Bâmiyân bölgesine kadar genişletti» | TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Ya‘kūb bu sırada Gazne’yi aldı, Zâbülistan’ı ele geçirip Gerdiz’i haraca bağladı ve Kâbil’e kadar ilerledi (255/869).» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «İsmâil b. Ahmed, Amr’ı Belh yakınında mağlûp ve esir etti (15 Rebîülâhir 287 / 19 Nisan 900).» | BEYANLI YAKLAŞIKLIK: Bâmiyân’ın Saffârî’ye geçiş yılı doğrudan okunmadı; 255/869 seferi (Gazne, Kâbil) sonrası bölge Saffârî genişlemesinde sayıldı; 255 H ∩ 869 → 869-01-01. t = Amr’ın Belh yakınında esir düştüğü gün (TDV Saffârîler). ‖ TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Ya‘kūb bu sırada Gazne’yi aldı, Zâbülistan’ı ele geçirip Gerdiz’i haraca bağladı ve Kâbil’e kadar ilerledi (255/869).» | TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «IX. yüzyılda ise Saffârî nüfuzu Gazne kapılarına kadar yayıldı.» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «İsmâil b. Ahmed, Amr’ı Belh yakınında mağlûp ve esir etti (15 Rebîülâhir 287 / 19 Nisan 900).» | 255 H ∩ 869 → 869-01-01 (255 H 868-12-20→869-12-09). t: Amr’ın esir düştüğü gün.",
   "ic_not_ham_gun":"0869-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "869 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -8019,7 +8019,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Gazne» md. (abi merkez) + Juvaini, History of the World-Conqueror (Boyle 1958) I, s. 132: Bamiyan'ın Cengiz Han'ca zaptı ve yıkımı «618/1221-22» yılında (Mu'u-Baligh 'Kötü Şehir').",
   "sinir_id": []
  },
- { "kimlik":"m-002314", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002314", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101 düzeltme: önceki metin «Cizzah yerleşiminin sahibi yokken Üsrûşana Afşinleri oldu.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0680-01-01",
   "devlet": "usrusana-afsin",
   "taraflar": [
@@ -8037,7 +8037,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Cizzah yerleşiminin sahibi yokken Üsrûşana Afşinleri oldu.",
+  "d": "Cizzah: Üsrûşana Afşinleri yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Üsrûşene» md. (Aydın Usta, 2012), https://islamansiklopedisi.org.tr/usrusene: «İslâm fetihlerinin başladığı dönemde Üsrûşene’nin yönetimi Afşin unvanı taşıyan … ve Türk soyundan gelen bir ailenin elindeydi.» | «Afşinler, Abbâsîler’e bağlı olarak bölgeyi yönetmeye devam ettiler.» | «280 (893) yılında Sâmânî topraklarına katılan Üsrûşene» | «Dîzek şehrinin verimli tarım arazileri vardı.» | f=0680-01-01 KURULUŞ DEĞİL, ilk TARİHLİ Arap teması (Selm b. Ziyâd 680-81); BEYAN: Emevî ve Abbâsî dönemlerinde Afşin ailesi vasal olarak yönettiği için tek dilim (739 Nasr b. Seyyâr «kısmen itaat», 822 «Abbâsîler’e bağlı») | BEYANLI YAKLAŞIKLIK: atlasın «Cizzah» noktası (40.115 K, 67.842 D, Jizzakh) Üsrûşene’nin batı ucundaki Dîzek/Cîzek’i temsil eder; TDV Dîzek ile Cîzek’i açıkça özdeşleştirmez, md. her iki adı da bölge şehri olarak sayar (Dîzek Fergana–Hucend yolu üzerindeki Zâmîn ile birlikte anılır)",
   "ic_not_ham_gun":"0680-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "680 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -8253,7 +8253,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-002800", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ynaklarda bilinmeyen duruma geçti. ‖ Kuça (Kuqa) yerleşiminin sahibi Tang Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Uygur Kağanlığı oldu.»","toprak":true, 
+ { "kimlik":"m-002800", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ynaklarda bilinmeyen duruma geçti. ‖ Kuça (Kuqa) yerleşiminin sahibi Tang Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Uygur Kağanlığı oldu.» | DOGUASYA4-0101 düzeltme: önceki metin «önetimi sona erdi, sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Kuça (Kuqa) yerleşiminin sahibi Tang Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Uygur Kağanlığı yönetimi başladı.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0791-01-01",
   "devlet": "tang",
   "taraflar": [
@@ -8272,7 +8272,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Karaşar (Yanqi): Tang Hanedanı yönetimi sona erdi, sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Kuça (Kuqa) yerleşiminin sahibi Tang Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Uygur Kağanlığı yönetimi başladı.",
+  "d": "Karaşar (Yanqi) ve Kuça (Kuqa): Tang Hanedanı yönetimi sona erdi. ‖ Hotan: Tang Hanedanı yönetimi sona erdi, Uygur Kağanlığı yönetimi başladı.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Karaşar 791-911 sahibi: 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Diğer kabileler Doğu Türkistan’a göç edip Turfan, Kuça, Karaşar şehirlerine ve civarına yerleştiler.» · «911’de bağımsız hale gelen Uygur Devleti güneyde Tibet, Batı Türkistan’da Karluk bölgesiyle sınırlıydı.» | Tibet (790’lardan) / Uygur Kağanlığı / Kansu-Turfan Uygurları dönemi için Karaşar adıyla tek sahip okunmadı → boşluk. t=911-01-01 TDV Uygurlar. ‖ BOŞLUK BEYANI: arandı, bulunamadı: Kuça 791-911 sahibi: 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Diğer kabileler Doğu Türkistan’a göç edip Turfan, Kuça, Karaşar şehirlerine ve civarına yerleştiler.» | Tibet (790’lardan) / Uygur dönemi için Kuça adıyla tek sahip okunmadı → boşluk (Karaşar zinciriyle aynı). t=911-01-01 koco-uygur künye f / TDV Uygurlar. ‖ TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «744 yılında kurulan Büyük Uygur Kağanlığı sınırlarına dahil olan Hoten, bu devirde ve özellikle bu devletin 840 yılında Kırgızlar tarafından yıkılması üzerine bölgenin yoğun biçimde Uygur göçmenlerince iskân edilmesinden sonra tamamen Türkleşti» | ÇELİŞKİ BEYANI: TDV Hoten 744-840 boyunca Hoten’i Uygur Kağanlığı içinde sayar; Çin kaynakları (Jiu Tang) 744-791 Tang Anxi garnizonunu, 791 sonrası Anxi kopukluğunu anlatır ve Tibet idaresini sayfalarda açmaz. TDV esas alındı: 791-840 Uygur Kağanlığı; 744-791 Tang yazıldı (Tang 198/6 Anxi garnizonu). Tibet’in 791-840 Hotan idaresi (Çin/Tibet kaynakları) okunmadı.", "ic_not_kaynak":"(koco-uygur künye f)",
   "ic_not_ham_gun":"0791-01-01 (kaynak ifadesine göre yüzyıl düzeyi)", "gun": "791 (yalnız yıl biliniyor)",
   "kesinlik": "yuzyil",
@@ -8357,13 +8357,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003466", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003466", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Bulgar: İdil (Volga) Bulgar Hanlığı egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "TDV'ye göre Bulgar hanı Almış 920'de Bağdat'a, halifeye elçi göndererek din bilginleri ile cami ve kale yapacak mimarlar istedi.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0920-01-01",
   "devlet": "idil-bulgar",
   "taraflar": [
    "idil-bulgar"
   ],
-  "ic_not_ham_b":"Bulgar: idil-bulgar egemenliği başladı", "b": "Bulgar: İdil (Volga) Bulgar Hanlığı egemenliği başladı",
+  "ic_not_ham_b":"Bulgar: idil-bulgar egemenliği başladı", "b": "Bulgar: Almış Han Bağdat'a elçi gönderdi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -8380,7 +8380,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, Nuri Yüce, \"Bulgar\" md., 1992, https://islamansiklopedisi.org.tr/bulgar («Bulgar Hanı Yaltavar oğlu Almış Han müslüman oldu ve 920’de Bağdat’a halifeye elçi göndererek Bulgar halkına İslâm dinini öğretecek din bilginleri ile cami ve kale yapacak mimarlar istedi.») | TDV İslâm Ansiklopedisi, Nuri Yüce, \"Bulgar\" md., 1992, https://islamansiklopedisi.org.tr/bulgar («Bulgar, Biler, Suvar, Oşal, Tetiş gibi önemli kültür ve ticaret merkezleri kuruldu.»)",
   "sinir_id": []
  },
- { "kimlik":"m-005391", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-005391", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101 düzeltme: önceki metin «Karakurum yerleşiminin sahibi Liao Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1125-01-01",
   "devlet": "liao-hanedani",
   "taraflar": [
@@ -8398,14 +8398,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Karakurum yerleşiminin sahibi Liao Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti.",
+  "d": "Karakurum yöresinde Liao Hanedanı yönetimi sona erdi. Yörenin sonrasında kime bağlı olduğu bilinmiyor.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Orhun/Karakurum bölgesi 1125-1206 sahibi: TDV İslâm Ansiklopedisi, «Cengiz Han» md., https://islamansiklopedisi.org.tr/cengiz-han (22.10.2026'da okundu): «Kerayit Hükümdarı Ong Han’a (Tuğrul) hediye olarak takdim edildi.» | TDV İslâm Ansiklopedisi, «Kırgızlar» md., https://islamansiklopedisi.org.tr/kirgizlar (22.10.2026'da okundu): «Cengiz Han, Merkit ve Naymanlar’la olan savaşları sırasında Kırgızlar’ı da itaat altına aldı (1207).» | Kerayit/Nayman/Tatar/Kamag Moğol konfederasyonları 1125-1206 arası bu vadiyi paylaşıyor; TDV (Cengiz Han, Karahıtaylar, Kırgızlar) Orhun vadisini adıyla tek bir konfederasyona bağlamıyor → boşluk. t=1206-01-01: TDV Cengiz Han 1206 kurultayı.",
   "ic_not_ham_gun":"1125-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1125 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003402", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003402", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101 düzeltme: önceki metin «Karaşar (Yanqi) yerleşiminin sahibi yokken Koço (Turfan) Uygur Devleti — İdikutlar oldu. ‖ Kuça (Kuqa) yerleşiminin sahibi yokken Koço (Turfan) Uygur Devleti — İdikutlar oldu.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0911-01-01",
   "devlet": "koco-uygur",
   "taraflar": [
@@ -8423,7 +8423,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Karaşar (Yanqi) yerleşiminin sahibi yokken Koço (Turfan) Uygur Devleti — İdikutlar oldu. ‖ Kuça (Kuqa) yerleşiminin sahibi yokken Koço (Turfan) Uygur Devleti — İdikutlar oldu.",
+  "d": "Karaşar (Yanqi): Koço (Turfan) Uygur Devleti — İdikutlar yönetimi başladı. ‖ Kuça (Kuqa): Koço (Turfan) Uygur Devleti — İdikutlar yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «911’de bağımsız hale gelen Uygur Devleti güneyde Tibet, Batı Türkistan’da Karluk bölgesiyle sınırlıydı.» · «Diğer kabileler Doğu Türkistan’a göç edip Turfan, Kuça, Karaşar şehirlerine ve civarına yerleştiler.» | BEYANLI YAKLAŞIKLIK: Karaşar’ın Koço (Turfan) Uygur Devleti’ne bağlı olduğu TDV’de doğrudan söylenmez; Uygurların Turfan, Kuça, Karaşar’a yerleşmesi ve Karahıtaylar’ın “Beşbalık’tan başlayarak Turfan, Karaşar ve Kuça’da oturan Uygur Türkleri”ne tâbi saymasından çıkarım. Karahanlı’nın 1006 sonrası doğu ilerleyişi (Hoten) Karaşar’a ulaştı mı okunmadı. ‖ TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «911’de bağımsız hale gelen Uygur Devleti güneyde Tibet, Batı Türkistan’da Karluk bölgesiyle sınırlıydı.» · «Diğer kabileler Doğu Türkistan’a göç edip Turfan, Kuça, Karaşar şehirlerine ve civarına yerleştiler.» | BEYANLI YAKLAŞIKLIK: Kuça’nın Koço Uygur Devleti’ne bağlı olduğu TDV’de doğrudan yok; Uygurların Kuça’ya yerleşmesinden çıkarım (Karaşar ile aynı). Karahanlı’nın doğuya ilerleyişi (Kâşgar/Hoten 1006) Kuça’ya ulaştı mı okunmadı.",
   "ic_not_ham_gun":"0911-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "911 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -8890,7 +8890,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Langdarma suikastı «about 842» (Snellgrove & Richardson)."
  },
- { "kimlik":"m-007412", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Yarlung yerleşiminin sahibi boşluk (sahipsiz) iken Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) oldu. Tarih on yıl hassasiyetindedir.»","toprak":true, 
+ { "kimlik":"m-007412", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Yarlung yerleşiminin sahibi boşluk (sahipsiz) iken Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) oldu. Tarih on yıl hassasiyetindedir.» | DOGUASYA4-0101 düzeltme: önceki metin «Yarlung: boşluk (sahipsiz) yönetimi sona erdi, Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) yönetimi başladı. Tarih on yıl hassasiyetindedir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1264-01-01",
   "devlet": "sakya",
   "taraflar": [
@@ -8908,7 +8908,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Yarlung: boşluk (sahipsiz) yönetimi sona erdi, Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) yönetimi başladı. Tarih on yıl hassasiyetindedir.",
+  "d": "Yarlung: Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) başladı. Tarih on yıl düzeyinde yaklaşıktır.",
   "kaynak": "Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «’Phags-pa (1235-80) so won the confidence of Kublai Khan (soon to be chief of all the Mongols and Emperor of China), that he became in effect the Mongol’s vassal-ruler of Tibet»; kronoloji: «1249 Sa-skya Pandit is appointed Tibetan Viceroy by the Mongols.» | BEYANLI YAKLAŞIKLIK: Sakya idaresinin Yarlung (Nêdong) çevresine fiilî erişimi ve başlangıç yılı kaynakta 1249–1260’lar arası; künye f=1264 ile uyumlu seçildi, kesin yıl teyitsiz.",
   "kesinlik": "onyil",
   "sinir_id": [],
@@ -8938,13 +8938,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "KASA HAKEMLİ KARARI (UMIT-1115 ikinci tur): gün TEK KAYNAK: Baker-Pasuk, A History of Ayutthaya (CUP 2017) «equivalent to March 4, 1351» (Luang Prasoet kroniği, hesaplanan hafta günü Cuma ✓) — ikinci bağımsız akademik kaynak bulunamadı: Vickery JSS 67 (1979) tam metni okundu, yalnız «cula 712, traditional date» / «1351» yılını verir, gün yok ve aynı kronik geleneğine dayanır (Baker-Pasuk'tan bağımsız gün teyidi sayılmaz); Charnvit JSS 80 (1992) yalnız 1351; Wyatt/Coedès-Fr/Cushman okunmadı. Bu yüzden künye f yıl hassasiyetinde 1351-01-01. YIL 1351 üç kaynakta (Baker-Pasuk, Vickery, Charnvit) TDV/Coedès/Wood 1350'ye karşı. Gün adayı 4 Mart 1351 yalnız Ayutthaya'nın kendi yerleşim penceresinde (1351-03-04) ve Lopburi geçişinde kalır. | ÖNCEKİ TUR (geçersiz kılındı): HAKEMLİ KARAR (UMIT-1115 Çinhindi denetimi): Ayutthaya kuruluşu 1350 → 1351-03-04 (Jülyen; 1582 öncesi kaynak günü). Çelişen kaynaklar: TDV «Tayland» (1350, yalnız yıl), G. Coedès, The Indianized States of Southeast Asia (1968) (1350), W. A. R. Wood, A History of Siam (1924) (1350). Teyit edenler (üç bağımsız akademik kaynak, açıldı, okundu): (1) Chris Baker & Pasuk Phongpaichit, A History of Ayutthaya (Cambridge University Press, 2017), böl. 2 «Ayutthaya Rising»: «The date of establishing the city in the chronicle is equivalent to March 4, 1351» ve «The Thai chronicles report that Ayutthaya was founded … in 1351»; (2) Michael Vickery, review article, Journal of the Siam Society 67/2 (1979): «Ayudhya … suddenly founded in 1351» ve «cula 712, traditional date of the founding of Ayudhya» (712 = 1351); (3) Charnvit Kasetsiri, «Ayudhya: Capital-Port of Siam and its Chinese Connection», Journal of the Siam Society 80/1 (1992): «Ayudhya, founded in 1351»; «King Uthong ruled … (1351-1369)». Gün: Luang Prasoet kroniği «712 … Friday, the sixth waning day of the fifth month» = Jülyen 4 Mart 1351; hesaplanan hafta günü Cuma ✓ (kronik metniyle tutarlı). Gün tek kaynakta açık yazıyor (Baker-Pasuk); yıl üç kaynakta. Gerekçe: TDV günü yalnız yıl veriyor, üç bağımsız akademik kaynak 1351'de birleşiyor ve atlasın kendi Ayutthaya yerleşim penceresi zaten 1351-03-04 idi; önceki künye genişletmesi (f 1350) yalnız Nakhon Pathom penceresine uymak içindi. (Nakhon Pathom penceresi Ayutthaya çekirdek bölgesi sayıldı, BEYANLI YAKLAŞIKLIK.) ESKİ NOT (geçersiz): Kaynak Ayutthaya’nın kuruluşunu 1350 verir (Coedès; Wood); künye düzeltme önerisi 1350.",
  },
- { "kimlik":"m-008453", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-008453", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Thane: Delhi Sultanlığı hâkimiyeti sona erdi, sahibi kaynakta bulunamayan boşluk — Thane»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir» | DOGUASYA4-0101 düzeltme: önceki metin «Thane: Delhi Sultanlığı yönetiminden sonra yerin sahibi kaynakta bulunamadı.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1350-01-01",
   "devlet": "delhi-sultanligi",
   "taraflar": [
    "delhi-sultanligi"
   ],
-  "b": "Thane: Delhi Sultanlığı hâkimiyeti sona erdi, sahibi kaynakta bulunamayan boşluk — Thane",
+  "b": "Thane: Delhi Sultanlığı hâkimiyeti sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -8957,7 +8957,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Thane yerleşiminin sahibi Delhi Sultanlığı iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Thane: Delhi Sultanlığı yönetiminden sonra yerin sahibi kaynakta bulunamadı.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Thane yerleşiminin sahibi Delhi Sultanlığı iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Thane: Delhi Sultanlığı yönetimi sona erdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Thana'nın 1350-1429 arası sahibi. Gazetteer of the Bombay Presidency, vol. XIII part II: Thana, Bombay 1882, ch. VII «History» (archive.org in.ernet.dli.2015.531207): “Musalman supremacy can have been little more than a name.” ; “Some parts of the Thana coast may in name have remained subordinate to Gujarat.” ; “It appears from a stone dated A.D. 1464, that the Hindu chief of Bhiwndi had power to make land-grants.” ; Bahmanîler 'Thana'ya pek ilgi göstermedi (aynı bölüm). Yerel Hindu beyleri için atlas kimliği yok, abi merkez (Gucerat/Dekken) bağı tarihli değil",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9613,13 +9613,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "17 Eylül: ordunun teslimi; Hindistan egemenliğinin hukukî katılışı sonraki günler (BEYANLI)."
  },
- { "kimlik":"m-009452","toprak":true, 
+ { "kimlik":"m-009452", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Thane, haritadaki boş dönemden sonra Gucerat Sultanlığı hâkimiyetine girdi.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Thane: boşluktan sonra Gucerat Sultanlığı hâkimiyeti — Thane»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1429-01-01",
   "devlet": "gucerat-sultanligi",
   "taraflar": [
    "gucerat-sultanligi"
   ],
-  "b": "Thane: boşluktan sonra Gucerat Sultanlığı hâkimiyeti — Thane",
+  "b": "Thane: Gucerat Sultanlığı hâkimiyeti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9632,7 +9632,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Thane yerleşimi beyanlı boşluktan sonra Gucerat Sultanlığı hâkimiyetine girdi. Tarih yıl hassasiyetindedir.", "d": "Thane, haritadaki boş dönemden sonra Gucerat Sultanlığı hâkimiyetine girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Thane yerleşimi beyanlı boşluktan sonra Gucerat Sultanlığı hâkimiyetine girdi. Tarih yıl hassasiyetindedir.", "d": "Thane, Gucerat Sultanlığı hâkimiyetine girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. XIII part II: Thana, Bombay 1882, ch. VII «History» (archive.org in.ernet.dli.2015.531207): “In 1429, apparently as a regular outpost and not as a new possession, they had a garrison under a captain, Kutb Khan, at Mahim near Bombay, and another garrison overruling Thana.” ; The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “finally assumed the title of king in 1407” | BEYANLI YAKLAŞIKLIK: 1429 garnizonun GÖRÜLDÜĞÜ yıldır; Gucerat hâkimiyetinin başlangıcı daha eskiye gidebilir. Aynı yıl Bahmanî veziri Malik-ul-Tujar Mahim ve Salsette'yi geçici aldı, Ahmed Şah geri aldı",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9997,13 +9997,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Kandy 1815-03-02'ye kadar hâkim olduğu için uç kaynaklı; ortası beyanlı boşluk. · GASYA-0101: «sahibi bulunamayan boşluk» metni bayattı; dilim artık kotte-krallik."
  },
- { "kimlik":"m-014765","toprak":true, 
+ { "kimlik":"m-014765", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Dambadeniya, haritadaki boş dönemden sonra İngiliz Seylanı hâkimiyetine girdi.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Dambadeniya: boşluktan sonra İngiliz Seylanı hâkimiyeti — Dambadeniya»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1815-03-02",
   "devlet": "ingiliz-seylan",
   "taraflar": [
    "ingiliz-seylan"
   ],
-  "b": "Dambadeniya: boşluktan sonra İngiliz Seylanı hâkimiyeti — Dambadeniya",
+  "b": "Dambadeniya: İngiliz Seylanı hâkimiyeti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10016,7 +10016,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Dambadeniya yerleşimi beyanlı boşluktan sonra İngiliz Seylanı hâkimiyetine girdi.", "d": "Dambadeniya, haritadaki boş dönemden sonra İngiliz Seylanı hâkimiyetine girdi.",
+  "ic_not_ham_d":"Dambadeniya yerleşimi beyanlı boşluktan sonra İngiliz Seylanı hâkimiyetine girdi.", "d": "Dambadeniya, İngiliz Seylanı hâkimiyetine girdi.",
   "kaynak": "J. E. Tennent, Ceylon: An Account of the Island, vol. II, London 1859, Part VI «Modern History» ve Part X «The Ruined Cities» (archive.org in.ernet.dli.2015.47867): “on the 2nd March, 1815, a solemn convention of the chiefs assembled in the audience hall of the palace of Kandy, at which a treaty was concluded formally deposing the king and vesting his dominions in the British Crown” | BEYANLI YAKLAŞIKLIK: Dambadeniya'nın Kandy ülkesi içinde olduğu 1803 harekâtı anlatısından çıkarıldı (Tennent)",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -10351,7 +10351,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "ÇELİŞKİ: ham dosyada 25 Temmuz 1957 (kaynaksız, açılmamıştı) ↔ TDV 27 Temmuz 1957; TDV esas."
  },
- { "kimlik":"m-006984", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kumbî Sâlih yerleşiminin sahibi boşluk (sahipsiz) iken Mali İmparatorluğu oldu. Tarih yıl hassasiyetindedir.»","toprak":true, 
+ { "kimlik":"m-006984", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kumbî Sâlih yerleşiminin sahibi boşluk (sahipsiz) iken Mali İmparatorluğu oldu. Tarih yıl hassasiyetindedir.» | DOGUASYA4-0101 düzeltme: önceki metin «Kumbî Sâlih: boşluk (sahipsiz) yönetimi sona erdi, Mali İmparatorluğu yönetimi başladı. Tarih yıl hassasiyetindedir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1240-01-01",
   "devlet": "mali-imparatorlugu",
   "taraflar": [
@@ -10369,7 +10369,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kumbî Sâlih: boşluk (sahipsiz) yönetimi sona erdi, Mali İmparatorluğu yönetimi başladı. Tarih yıl hassasiyetindedir.",
+  "d": "Kumbî Sâlih: Mali İmparatorluğu yönetimi başladı. Yalnız yıl biliniyor.",
   "kaynak": "TDV İslâm Ansiklopedisi «Mali», https://islamansiklopedisi.org.tr/mali (açıldı 22.10.2026): «Mema Tunkara, Susu Kante, Hingui Niakhaté ve Diara adlı dört küçük krallığa ayrılan Gāne, 1240 yılında Mali İmparatorluğu tarafından topraklarının tamamının ele geçirilmesiyle tarih sahnesinden silindi»; TDV İslâm Ansiklopedisi «Gâne», https://islamansiklopedisi.org.tr/gane: «Yeri tartışmalı olmakla birlikte … Kumbîsâlih harabelerinin bu şehre ait olduğu sanılmaktadır» | BEYANLI YAKLAŞIKLIK: TDV Kumbîsâlih’i yalnız Gāne başşehri olarak «sanır» ve 1240’ı ülke düzeyinde verir; kentin kendi teslim günü okunmadı; 1240–1400 arası Mali çizgisinde ara el değişimi tanığı yok.",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10470,13 +10470,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "gun",
   "sinir_id": [], "ic_not_birlesim":"MUKERRER-3112, silinen mükerrer: m-027135 «Trigarante Ordusu Mexico City'ye girdi, bağımsızlık kesinleşti» (1821-09-27); kaynağı: yok"
  },
- { "kimlik":"m-002909", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-002909", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Copán hanedanı sona erdi (~820); kent terk edilene kadar sahipsiz — Copán»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
   "t": "0820-01-01",
   "devlet": "copan",
   "taraflar": [
    "copan"
   ],
-  "b": "Copán hanedanı sona erdi (~820); kent terk edilene kadar sahipsiz — Copán",
+  "b": "Copán hanedanı sona erdi (~820); kent sonra terk edildi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10493,13 +10493,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "sinir_id": []
  },
- { "kimlik":"m-002818", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-002818", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Palenque hanedanı sona erdi (799); kent terk edilene kadar sahipsiz — Palenque»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
   "t": "0799-01-01",
   "devlet": "palenque-baak",
   "taraflar": [
    "palenque-baak"
   ],
-  "b": "Palenque hanedanı sona erdi (799); kent terk edilene kadar sahipsiz — Palenque",
+  "b": "Palenque hanedanı sona erdi (799); kent sonra terk edildi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10539,13 +10539,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "sinir_id": []
  },
- { "kimlik":"m-003045", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003045", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Sfaks: aglebi egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "TDV'ye göre Sfaks, Ağlebî hükümdarı I. Muhammed zamanında 235'te (849) iki eski Roma yerleşmesinin yakınında kuruldu. Gün kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0849-07-26",
   "devlet": "aglebi",
   "taraflar": [
    "aglebi"
   ],
-  "b": "Sfaks: aglebi egemenliği başladı",
+  "b": "Sfaks: Ağlebîler şehri kurdu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10562,13 +10562,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "gün KAYNAKTA YOK, alt sınırdır | TDV İslâm Ansiklopedisi «SEFÂKUS» (https://islamansiklopedisi.org.tr/sefakus) — okundu: «Bugünkü Sefâkus, Ağlebî Hükümdarı I. Muhammed zamanında 235’te (849), Roma dönemi yerleşim merkezlerinden Tâbârûra ve Tîne köylerinin yıkıntılarının bulunduğu yerde kuruldu»", "ic_not_kaynak":"ic_not_takvim: Hicrî 235 yılı (Jülyen 0849-07-26 … 0850-07-14; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 849 → kesişimin ilk günü 0849-07-26",
   "sinir_id": []
  },
- { "kimlik":"m-003477", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003477", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Mehdiye: fatimi egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Adını ilk Fâtımî halifesi Ubeydullah el-Mehdî'den alan şehrin yapımı 8 Şevval 308'de (20 Şubat 921) tamamlandı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0921-02-20",
   "devlet": "fatimi",
   "taraflar": [
    "fatimi"
   ],
-  "b": "Mehdiye: fatimi egemenliği başladı",
+  "b": "Mehdiye: Fâtımî başkentinin yapımı tamamlandı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10585,13 +10585,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi «MEHDİYE» (https://islamansiklopedisi.org.tr/mehdiye--tunus) — okundu: «Adını ilk Fâtımî halifesi Ubeydullah el-Mehdî’den alır» · «İnşası 8 Şevval 308 (20 Şubat 921) tarihinde tamamlanan şehir Şiîler için güvenli bir sığınak olmuştu» | f=kur: inşa tamamlanma günü (kaynak Jülyen 20 Şubat 921 verir; atlas 1582 öncesi Jülyen tutar, çevrilmedi)",
   "sinir_id": []
  },
- { "kimlik":"m-002834", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-002834", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Gao: Kevkev (Gao) — Erken Dönem egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "TDV'ye göre Kevkev Krallığı IX. yüzyılda ortaya çıktı ve merkezi Gao idi. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0801-01-01",
   "devlet": "kevkev-erken",
   "taraflar": [
    "kevkev-erken"
   ],
-  "ic_not_ham_b":"Gao: kevkev-erken egemenliği başladı", "b": "Gao: Kevkev (Gao) — Erken Dönem egemenliği başladı",
+  "ic_not_ham_b":"Gao: kevkev-erken egemenliği başladı", "b": "Gao: Kevkev Krallığı'nın ortaya çıkışı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10608,13 +10608,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi «GAO» (https://islamansiklopedisi.org.tr/gao) — okundu: «Muhtemelen VII. yüzyılın son yıllarında Songaylar’ın Kukia’dan (Gugia) çıkardıkları Sorko-Fârân balıkçıları tarafından kurulan Gao, kervan yolları üzerinde bulunmasından dolayı kısa zamanda önemli bir ticaret merkezi haline geldi ve bu durum, IX. yüzyılda ortaya çıkan Kevkev Krallığı’nın bölgedeki diğer krallıkları kendine bağlayacak kadar güçlenmesinde rol oynadı» · «Devletin idare merkezi olan Gao» | f=0801-01-01: «IX. yüzyıl» yüzyıl hassasiyeti; Gao’nun daha eski (VII. yy sonu) kuruluşu için erken sahip adlandırılmadı",
   "sinir_id": []
  },
- { "kimlik":"m-004544", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-004544", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Cahokia: cahokia egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Cahokia yaklaşık 1050'de bugünkü Meksika'nın kuzeyindeki en büyük kent olarak ortaya çıktı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1050-01-01",
   "devlet": "cahokia",
   "taraflar": [
    "cahokia"
   ],
-  "b": "Cahokia: cahokia egemenliği başladı",
+  "b": "Cahokia: kentin büyümesi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10631,13 +10631,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Kessler N. V., Benson E. M., Pauketat T. R., Kirk J. D., Therrell M. D., «Age and origin of a Cahokian wooden monument at the Mitchell site, Illinois, USA», PLOS ONE 20, e0333783 (2025), doi:10.1371/journal.pone.0333783 (Europe PMC PMC12494245 tam metin okundu): \"Cahokia emerged spectacularly as the largest city north of modern-day Mexico around 1050 CE\" | Kessler N. V., Benson E. M., Pauketat T. R., Kirk J. D., Therrell M. D., «Age and origin of a Cahokian wooden monument at the Mitchell site, Illinois, USA», PLOS ONE 20, e0333783 (2025), doi:10.1371/journal.pone.0333783 (Europe PMC PMC12494245 tam metin okundu): \"By around 1100 CE, Cahokia was the preeminent political and administrative center in the “Mississippian” midcontinent and Southeast, but its population and influence began to decline before 1200 CE\" | f=1050: atlas künyesi cahokia f (kaynak 'around 1050'); 1050 öncesi bölge sahipsiz (Cahokia yok).",
   "sinir_id": []
  },
- { "kimlik":"m-005346", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-005346", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Moundville: moundville egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Moundville yaklaşık 1120'de Black Warrior Irmağı kıyısında kuruldu.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1120-01-01",
   "devlet": "moundville",
   "taraflar": [
    "moundville"
   ],
-  "b": "Moundville: moundville egemenliği başladı",
+  "b": "Moundville: kentin kuruluşu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10654,13 +10654,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "«Moundville», Alabama Legacy Moments, Alabama Public Television, Haziran 2017 (alabamalegacy.org/moundville; sayfa okundu): \"Founded around 1120, Moundville was located on the banks of the Black Warrior River 14 miles south of present day Tuscaloosa.\" | f=1120: atlas künyesi moundville f (kaynak 'around 1120').",
   "sinir_id": []
  },
- { "kimlik":"m-003472", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003472", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Köhne Ürgenç: Afrigoğulları (Hârizmşahlar, Kât) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "İbn Fadlân Gürgenç'ten 922'de Volga'ya doğru yola çıktı. Hârizm bu sırada Afrigoğulları'nın idaresindeydi; Gürgenç'in onlara ne zaman bağlandığı kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0921-01-01",
   "devlet": "afrigoglu-harezm",
   "taraflar": [
    "afrigoglu-harezm"
   ],
-  "ic_not_ham_b":"Köhne Ürgenç: afrigoglu-harezm egemenliği başladı", "b": "Köhne Ürgenç: Afrigoğulları (Hârizmşahlar, Kât) egemenliği başladı",
+  "ic_not_ham_b":"Köhne Ürgenç: afrigoglu-harezm egemenliği başladı", "b": "Köhne Ürgenç: Afrigoğulları dönemine ait bilinen ilk kayıt",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10677,13 +10677,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "ABİ MERKEZ: Kât (Kâs) — TDV Hârizm: «Hârizm’de “hârizmşah” unvanıyla hüküm süren ilk hânedan Afrigoğulları’dır (305-995)»; Gürgenç Hârizm’in ikinci büyük şehri: «İbn Fadlân … Kâs’tan nehir yoluyla Gürgenç’e geçtiği ve … 3 Mart 922’de bozkır üzerinden Volga’ya hareket ettiği bilinmektedir» (https://islamansiklopedisi.org.tr/harizm). BEYANLI YAKLAŞIKLIK: TDV Sâmânîlerin Gürgenç’i ayrı vilâyet yaptığını (ilk vali Me’mûn b. Muhammed) söyler ama tarih vermez; Afrigoğulları sahibi alındı. f=0921-01-01 = ilk TARİHLİ tanık (İbn Fadlân 921-22 kışı), kuruluş değil; öncesinde şehrin varlığı kaynakta okunmadı → kırpıldı.",
   "sinir_id": []
  },
- { "kimlik":"m-003262", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003262", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Zhangye: Ganzhou Uygur Krallığı (Hexi) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Ganzhou Uygurları'nın bu yöredeki hâkimiyetinin başlangıç yılı kesin değil; Song sarayına 977 ve 980'de elçi gönderip alan hükümdarları bilinir.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0894-01-01",
   "devlet": "ganzhou-uygur",
   "taraflar": [
    "ganzhou-uygur"
   ],
-  "ic_not_ham_b":"Zhangye: ganzhou-uygur egemenliği başladı", "b": "Zhangye: Ganzhou Uygur Krallığı (Hexi) egemenliği başladı",
+  "ic_not_ham_b":"Zhangye: ganzhou-uygur egemenliği başladı", "b": "Zhangye: Ganzhou Uygur Krallığı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10700,13 +10700,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Song shi, juan 490 «Huihu» (zh.wikisource.org/wiki/宋史/卷490; okundu): «太平興國二年冬，遣殿直張璨齎詔諭甘、沙州回鶻可汗外甥，…五年，甘、沙州回鶻可汗夜落紇密禮遏遣使裴溢的等四人，…來獻。» ‖ BAŞLANGIÇ 0894-01-01 künye f’sinden alındı: kaynakta okunmadı (BEYANLI); ilk kaynaklı tanık 977/980", "ic_not_kaynak":"atlas künyesi referans değildir.",
   "sinir_id": []
  },
- { "kimlik":"m-004395", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-004395", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Xining: tsongkha egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Tibetli önder Gusiluo, 1032-1033 dolaylarında rakibini öldürtüp Qingtang'a (Xining) yerleşti.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1032-01-01",
   "devlet": "tsongkha",
   "taraflar": [
    "tsongkha"
   ],
-  "b": "Xining: tsongkha egemenliği başladı",
+  "b": "Xining: Gusiluo Qingtang'a yerleşti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10723,7 +10723,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Tuotuo vd., Song shi, juan 492 «Waiguo 8: Tubo Gusiluo» (zh.wikisource.org/wiki/宋史/卷492, okundu): 「元符二年七月，贍取邈川。八月，瞎征自青唐脫身來降。……九月，贍軍至青唐，隴拶出降。以邈川為湟州，青唐為鄯州。」; 「閏九月，……贍棄青唐歸」; 「崇寧元年，卒。三年，王厚復湟、鄯。」; 「明道初，……廝囉集兵殺逋奇，徙居青唐。」 · BEYAN: Qingtang Tsongkha başkenti olarak 明道初 (1032-1033) — yıl 1032 alt sınır; Qingtang'ın 1032 öncesi sahibi (Tubo/Tang) bu kümede YOK. kur YAZILMADI.",
   "sinir_id": []
  },
- { "kimlik":"m-001609", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-001609", "d": "Hanoi, Güney Çin'de kurulan Liang Hanedanı'na bağlandı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0502-04-30",
   "gun": "30 Nisan 502 (Jülyen; 天監元年四月丙寅)",
   "ic_not": "KASA-KIRILMA (2 Kasım 2026): t 0502-01-01 → 0502-04-30 TAŞINDI, Hanoi yerleşiminin liang-guney f ucu ve liang-guney künye f'si birlikte. Gün: Liang shu 卷2 «天監元年夏四月丙寅，高祖卽皇帝位於南郊» → arac/cin_gun.py 502 4 丙寅 = 0502-04-30 (ayın 8. günü). Hanoi'nin kendi devir günü kaynakta yok: BEYANLI YAKLAŞIKLIK, hanedan kuruluşuna bağlandı (Jiankang ile aynı gün).",
@@ -10748,13 +10748,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Sima Guang, Zizhi tongjian, juan 158 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷158, okundu), Datong 7 (541): Jiaozhou valisi Liang'dan Wulin Hou Xiao Zi: 「會交州刺史武林侯諮以刻暴失眾心」; ayaklanma sonrası Xiao Zi Guangzhou'ya kaçtı → Liang'ın fiilî hâkimiyeti 541-544 arasında Li Ben'e geçti ama 'Yue imparatoru' ilanı 544'tür (ZZ 158, Datong 10 ilk ay: 「春，正月，李賁自稱越帝」). BEYANLI YAKLAŞIKLIK: 541-544 arası isyanın fiilî kontrolü; resmî devlet kimliği (van-xuan f=0544) 544'te başlar. Liang 502'de kurulur", "ic_not_kaynak":"(devletler.js)",
   "sinir_id": []
  },
- { "kimlik":"m-003429", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003429", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Bali: Bali Krallığı (Warmadewa Hanedanı) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "914 tarihli bir yazıt Bali'de Sri Kesarivarma adlı bir hükümdarı anar.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0914-01-01",
   "devlet": "bali-warmadewa",
   "taraflar": [
    "bali-warmadewa"
   ],
-  "ic_not_ham_b":"Bali: bali-warmadewa egemenliği başladı", "b": "Bali: Bali Krallığı (Warmadewa Hanedanı) egemenliği başladı",
+  "ic_not_ham_b":"Bali: bali-warmadewa egemenliği başladı", "b": "Bali: Kesarivarma'nın yazıtı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10771,13 +10771,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VIII-3: «that of 914 is in the name of the adhipati Sri Kesarivarma» · «These inscriptions reveal an Indo-Balinese society that was independent of Java» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-6: «After establishing his authority in Sumatra, Kritanagara turned toward Bali, whose king he brought back as a prisoner in 1284.» | BEYANLI YAKLAŞIKLIK: Klungkung güneydoğu Bali'dir; Bali'nin tek siyasi merkezi olduğu varsayımı (Bedulu-Pejeng); yerel yazıt gösterilmedi. ÇELİŞKİ/ÖNERİ: Kritanagara fethi 1284 (Coedès) → mevcut zincirdeki 'singhasari 1281' başlangıcı 1284'e ertelenmeli, 1281-1284 arası bali-warmadewa (yama bu dilimi 1281'de bitiriyor: 1284'e uzatılması mevcut zincire dokunur).",
   "sinir_id": []
  },
- { "kimlik":"m-003039", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003039", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Pagan: pagan egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Vakayinamelere göre kral Pyinbya 849'da Pagan'ın surlarını yaptırdı; şehrin tarihi bu kayıtla başlar.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0849-01-01",
   "devlet": "pagan",
   "taraflar": [
    "pagan"
   ],
-  "b": "Pagan: pagan egemenliği başladı",
+  "b": "Pagan: kral Pyinbya şehir surlarını yaptırdı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10794,13 +10794,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «In 849, Pagan entered definitively into history, if not in epigraphy at least in the annals, with the construction of its city walls by the king Pyinbya.» | BEYANLI YAKLAŞIKLIK: f=0849 kronik tarihidir (surlar); Pagan'ın daha eski varlığı kroniklerde (2. yy) efsanevidir. Coedès 849-1000 arası Pagan krallarının kronik listelerini \"doğrulanamaz\" der (VIII-5).",
   "sinir_id": []
  },
- { "kimlik":"m-007379", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-007379", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Chiang Rai: Lan Na Krallığı egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Mangrai 1261'de babasının yerine geçti; ertesi yıl başkentini güneye taşıyıp Chiang Rai'yi kurdu.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1262-01-01",
   "devlet": "lan-na",
   "taraflar": [
    "lan-na"
   ],
-  "ic_not_ham_b":"Chiang Rai: lan-na egemenliği başladı", "b": "Chiang Rai: Lan Na Krallığı egemenliği başladı",
+  "ic_not_ham_b":"Chiang Rai: lan-na egemenliği başladı", "b": "Chiang Rai: Mangrai şehri kurdu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10817,13 +10817,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-5: «The following year, moving his capital south, he founded Chiangrai» | Mangrai Ngoen Yang prenslerinin sonuncusudur; 1261'de babasının yerine geçti (Coedès). Lan Na künyesi (atlas) f=1262 ile aynı yıl.",
   "sinir_id": []
  },
- { "kimlik":"m-004138", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-004138", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Butuan: butuan egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Çin kayıtlarına göre Butuan'dan gelen elçiler 17 Mart 1001'de Song sarayına ulaştı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1001-03-17",
   "devlet": "butuan",
   "taraflar": [
    "butuan"
   ],
-  "b": "Butuan: butuan egemenliği başladı",
+  "b": "Butuan: Çin'e giden ilk elçiliğin kaydı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10840,13 +10840,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Scott, W. H., \"Filipinos in China before 1500\", Asian Studies 21 (1983), s. 1-19; asj.upd.edu.ph/mediabox/archive/ASJ-21-1983/scott.pdf (PDF tam metni okundu), s. 3, Ek I: «come from Butuan on 17 March 1001» · «It has had mutual relations with Champa, but not much communication with China» | Butuan'ın 1011'den sonraki (1011-1281) sahibi için yeni elçilik tanığı okunmadı (Scott: Butuan 1420 Ağustos dilekçesi); polity butuan 1281 epok sınırına dek taşındı. | BEYANLI YAKLAŞIKLIK: 1011-1281 arası sürekliliği için doğrudan tanık yok", "ic_not_kaynak":"Butuan künyesi epok sınırı t=1281.",
   "sinir_id": []
  },
- { "kimlik":"m-002546", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-002546", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Delhi: tomara egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Geleneğe göre Tomaralar Delhi'yi 736'da kurdu.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0736-01-01",
   "devlet": "tomara",
   "taraflar": [
    "tomara"
   ],
-  "b": "Delhi: tomara egemenliği başladı",
+  "b": "Delhi: Tomaralar'a verilen kuruluş tarihi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10863,13 +10863,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Tomaras»: \"founded Delhi in A.D. 736\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Tomaras»: \"The Tomaras continued to rule the Hariyana country till the middle of the twelfth century\" | f=0736 GELENEK tarihi (yüzyıl hassasiyeti), 0500 UFUK işareti değil: Delhi'nin 736 öncesi sahibi yazılmadı (kaynak yok). 1011'de Delhi Racası: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Punjab under the Yamini Dynasty / Ghaznavid Invasion»: \"the Raja of Delhi, in whose kingdom Thaneswar was situat\" | t=1153 üst/alt sınır (IV. Vigraharaja'nın bilinen tarihleri 1153-1163; BEYANLI YAKLAŞIKLIK).",
   "sinir_id": []
  },
- { "kimlik":"m-003329", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003329", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Multan: Multan Emirliği (Munebbihî / Karmatî) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Saffârî hâkimiyeti 903'te sona erince Sind'de Multan ve Mansûre adlı iki ayrı devlet ortaya çıktı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0903-01-01",
   "devlet": "multan-emirligi",
   "taraflar": [
    "multan-emirligi"
   ],
-  "ic_not_ham_b":"Multan: multan-emirligi egemenliği başladı", "b": "Multan: Multan Emirliği (Munebbihî / Karmatî) egemenliği başladı",
+  "ic_not_ham_b":"Multan: multan-emirligi egemenliği başladı", "b": "Multan: Saffârî hâkimiyetinden sonra ayrı emirlik",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10886,13 +10886,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «Sind: The Sumras»: \"domination of the Saffarids (A.D. 872-903) in Sind and the rise of two separate States, namely, Multan and Mansurah, after the fall of that dynasty\" | TDV İslâm Ansiklopedisi, «Mültan» maddesi, https://islamansiklopedisi.org.tr/multan (22.10.2026'da okundu), «Mültan»: \"375 (985) yılında şehri gören Muhammed b. Ahmed el-Makdisî, buraya İsmâilîler’in hâkim bulunduğunu\" | TDV İslâm Ansiklopedisi, «Mültan» maddesi, https://islamansiklopedisi.org.tr/multan (22.10.2026'da okundu), «Mültan»: \"Gazneli Mahmud Mültan’ı yedi günlük bir muhasaradan sonra zaptetti (396/1006)\" | f=903 Saffârî sonu (yıl); t: 396/1006 hicrî∩milâdî ilk gün = 1006-01-01. ÇELİŞKİ: Majumdar VI 1010, TDV 396/1006 + yeniden zaptlar 1008/1010: TDV esas.",
   "sinir_id": []
  },
- { "kimlik":"m-005284", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-005284", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Ratanpur: Kalachuri Hanedanı — Ratnapura (Ratanpur) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Ratanpur Kalaçurileri 1114'te bağımsız oldu.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1114-01-01",
   "devlet": "kalacuri-ratnapura",
   "taraflar": [
    "kalacuri-ratnapura"
   ],
-  "ic_not_ham_b":"Ratanpur: kalacuri-ratnapura egemenliği başladı", "b": "Ratanpur: Kalachuri Hanedanı — Ratnapura (Ratanpur) egemenliği başladı",
+  "ic_not_ham_b":"Ratanpur: kalacuri-ratnapura egemenliği başladı", "b": "Ratanpur: Kalaçuriler bağımsız oldu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10909,13 +10909,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"in A.D. 1114, became independent during the latter part of Yasahkarna\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"He reigned at least up to A.D. 1218, but nothing definitely is known of his successor\" | f=1114 bağımsızlık (yazıt); 1218-1281 sürekliliği için tanık YOK: BEYANLI SÜREKLİLİK. Ratanpur'un 1079'dan itibaren ikinci başkent oluşu: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"It was probably during his reign that Ratanpur was made the second capital of his family\"", "ic_not_kaynak":"(künye t=null)",
   "sinir_id": []
  },
- { "kimlik":"m-004328", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-004328", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Sonârgâon: Varman Hanedanı (Vikramapura, Doğu Bengal) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Varmanlar XI. yüzyılın ikinci çeyreğinde Doğu Bengal'de başa geçti; başkentleri Vikramapura'ydı. Sonârgâon'un onlara bağlandığı yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1026-01-01",
   "devlet": "varman-vanga",
   "taraflar": [
    "varman-vanga"
   ],
-  "ic_not_ham_b":"Sonârgâon: varman-vanga egemenliği başladı", "b": "Sonârgâon: Varman Hanedanı (Vikramapura, Doğu Bengal) egemenliği başladı",
+  "ic_not_ham_b":"Sonârgâon: varman-vanga egemenliği başladı", "b": "Sonârgâon: Doğu Bengal'de Varman Hanedanı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10932,13 +10932,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Yadavas of Vanga»: \"came to power in East Ben- gal, in the second quarter of the eleventh century\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Yadavas of Vanga»: \"Jatavarman issued an inscription from Vikramapura which appears to have been the capital of the Varmans\" | BEYANLI YAKLAŞIKLIK: Sonârgâon'a özgü Varman tanığı yok; Varmanlar 'Doğu Bengal'e egemen' ve başkentleri Vikramapura — Majumdar V Sonargaon'u Narayanganj bölgesinde bir pargana olarak anar. f=1026 'ikinci çeyrek' için çeyrek başı (YÜZYIL). ‖ R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Yadavas of Vanga»: \"came to power in East Ben- gal, in the second quarter of the eleventh century\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Yadavas of Vanga»: \"Jatavarman issued an inscription from Vikramapura which appears to have been the capital of the Varmans\" | BEYANLI YAKLAŞIKLIK: Dakka'ya özgü Varman tanığı yok; Vikramapura'nın (Munshiganj) ≈30 km kuzeyindeki Doğu Bengal toprağı. f=1026 'ikinci çeyrek' çeyrek başı (YÜZYIL).",
   "sinir_id": []
  },
- { "kimlik":"m-003975", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-003975", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Lahor: Multan Emirliği (Munebbihî / Karmatî) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "372'de (982) yazılan Hudûdü'l-âlem, Lahor'un Mültan emîrinin hâkimiyetinde olduğunu yazar. Bu, hâkimiyetin başlangıcı değil, bilinen ilk kaydıdır.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0982-06-26",
   "devlet": "multan-emirligi",
   "taraflar": [
    "multan-emirligi"
   ],
-  "ic_not_ham_b":"Lahor: multan-emirligi egemenliği başladı", "b": "Lahor: Multan Emirliği (Munebbihî / Karmatî) egemenliği başladı",
+  "ic_not_ham_b":"Lahor: multan-emirligi egemenliği başladı", "b": "Lahor: Mültan emîrine bağlılığın bilinen ilk kaydı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10955,13 +10955,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "«Lahor», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/lahor (22.10.2026'da okundu), «Lahor»: \"372’de (982) yazılan Ḥudûdü’l-ʿâlem ’de de Lahor’un Mültan emîrinin hâkimiyetinde bulunduğu kaydedilir.\" | BEYANLI YAKLAŞIKLIK: f=0982-06-26: hicrî 372 (982-06-26 … 983-06-14 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 982 kesişiminin ilk günü; Ḥudûdü'l-ʿâlem tarihlemesinin (982) başladığı gün değil tanıklık yılı — alt sınırdır. 'Hâkimiyet' vasallık düzeyinde olabilir. t=0991: TDV 'Şehir 991’den sonra Hindûşâhîler’in … eline geçti' (alt sınır).",
   "sinir_id": []
  },
- { "kimlik":"m-006149", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-006149", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Urasoe Gusuku: Ryukyu Shunten ve Eiso (Urasoe) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "1650 tarihli Chūzan Seikan, Shunten'in 1187'de tahta çıktığını yazar. Bu dönemin tarihselliği tartışmalıdır.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1187-01-01",
   "devlet": "ryukyu-shunten-eiso",
   "taraflar": [
    "ryukyu-shunten-eiso"
   ],
-  "ic_not_ham_b":"Urasoe Gusuku: ryukyu-shunten-eiso egemenliği başladı", "b": "Urasoe Gusuku: Ryukyu Shunten ve Eiso (Urasoe) egemenliği başladı",
+  "ic_not_ham_b":"Urasoe Gusuku: ryukyu-shunten-eiso egemenliği başladı", "b": "Urasoe Gusuku: Shunten'in tahta çıkışı (vakayinameye göre)",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10978,13 +10978,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Chūzan Seikan (1650) ja.wikisource.org/wiki/琉球國中山世鑑/卷一 ve /卷二 (okundu): «南宋淳熈十四年丁未舜天御即位» (1187); «大元延祐元年甲寅玉城王子御即位» (1314). BEYANLI YAKLAŞIKLIK: Urasoe'nin 1187'de Ryukyu başkenti olduğu yalnız XVII. yy. kroniğine dayanır; 1260 (Eiso) öncesi hanedan tarihselliği tartışmalıdır. Urasoe'nin ilk tarihli tanığı ayrı (mevcut kur: 1322) | Chūzan Seikan (1650) ja.wikisource.org/wiki/琉球國中山世鑑/卷二 (okundu): «此時ヨリ世衰ヘ政廢シテ朝覲會同ノ禮モ日ニ衰ヘ» · «國別レテ為三中山王山南王山北王トソ申ケル» (Tamagusuku'nun 1314'te tahta çıkışından sonra ülkenin üçe ayrılışı; yıl verilmez, hükümdarlık süresi 23 yıl) | BEYANLI YAKLAŞIKLIK: 1314-1322 arası aynı hükümdarlık (Tamagusuku) sürer; aksi hâlde 1314-1322 hayalet devlet olur.", "ic_not_kaynak":"(künye önerisi RAPOR.md) | sanzan künyesi f=1322 kaynaksızdır (Chūzan Seikan ayrılış yılını vermez). Çözüm: dilim 1187→1322 tek parça yazıldı | ryukyu-shunten-eiso künye t=1314 → 1322 GENİŞLETİLMELİ",
   "sinir_id": []
  },
- { "kimlik":"m-001944", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-001944", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Leshou: Xia (Dou Jiande, 夏) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Dou Jiande 617'nin ilk ayında Leshou'da bir sunak kurup kendini Changle kralı ilan etti; şehri başkent yaptı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0617-02-10",
   "devlet": "sui-xia-dou-jiande",
   "taraflar": [
    "sui-xia-dou-jiande"
   ],
-  "ic_not_ham_b":"Leshou: sui-xia-dou-jiande egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Leshou: Xia (Dou Jiande, 夏) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "ic_not_ham_b":"Leshou: sui-xia-dou-jiande egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Leshou: Dou Jiande kendini kral ilan etti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11001,13 +11001,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip sui-xia-dou-jiande (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"sui-xia-dou-jiande\" geri yazılır) · Jiu Tang shu juan 54: «十三年正月，築壇場於河間樂壽界中，自稱長樂王 … 始都樂壽，號曰金城宮，自是郡縣多下之» (Leshou Dou Jiande'nin başkenti) — https://zh.wikisource.org/wiki/舊唐書/卷54",
   "sinir_id": []
  },
- { "kimlik":"m-001883", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-001883", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Nakhon Pathom: dvaravati egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Dvaravati'nin bilinen en eski başkenti Nakhon Pathom'dur; burada yaklaşık 600 yılına ait bir Mon yazıtı bulundu.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0600-01-01",
   "devlet": "dvaravati",
   "taraflar": [
    "dvaravati"
   ],
-  "b": "Nakhon Pathom: dvaravati egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Nakhon Pathom: Dvaravati'nin bilinen ilk yazıtı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11024,13 +11024,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip dvaravati (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"dvaravati\" geri yazılır) · Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «Its earliest known capital was at Nakorn Pat’om, thirty miles west of modern Bangkok. Here a Mon inscription of c. 600 has been discovered; it is the earliest so far known to archaeologists.» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-4: «The inscriptions of Phra Pathom and of Lopburi, in archaic Mon language, prove that the population was basically Mon.» · «the lower basin of the Menam, from Lopburi in the north to Ratburi in the west and to Prachin in the east, contains archaeological and epigraphical remains of Buddhist origin ... vestiges of the same state: the kingdom of Dvaravati.»",
   "sinir_id": []
  },
- { "kimlik":"m-001051", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-001051", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Halin: halin egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Karbon tarihlemesi, Pyu kentleri Beikthano, Halin ve Srikshetra'nın MS I. yüzyılda var olduğunu gösterir. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0001-01-01",
   "devlet": "halin",
   "taraflar": [
    "halin"
   ],
-  "b": "Halin: halin egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Halin: Pyu kentinin bilinen ilk dönemi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11047,13 +11047,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip halin (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"halin\" geri yazılır) · Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «carbon tests of the three Pyu city sites of Beikthanomyo, Halin and Srikshetra show them to have been in existence as early as the first century A.D.» · «One of the routes passed through the Pyu capital—presumably this was Halin» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «In 832, it abducted three thousand Pyus from the population of the capital Ha-lin» | BEYAN: Coedès «During the entire first half of the ninth century, Nanchao was master of Upper Burma» — Halin'in 757-832 arasındaki statüsü Nanzhao üst egemenliği altında bir Pyu başkenti olabilir (Hall 'may have subdued')",
   "sinir_id": []
  },
- { "kimlik":"m-005052", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-005052", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Phayao: phayao egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Küçük bağımsız Tay devleti Phayao'nun 1096'da var olduğu kabul edilir.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "1096-01-01",
   "devlet": "phayao",
   "taraflar": [
    "phayao"
   ],
-  "b": "Phayao: phayao egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Phayao: bağımsız Tay beyliğinin bilinen ilk tarihi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11070,13 +11070,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip phayao (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"phayao\" geri yazılır) · Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7: «the small independent T’ai state of P’ayao came into existence as early as 1096» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-5: «Ngam Miiang, chief of Phayao, and Mangrai, chief of Chiangrai, who in 1287» | BEYANLI YAKLAŞIKLIK: Hall devletin 1096'dan önce var olduğunu söyler, başkent şehir adını vermez; Phayao şehri devletin merkezi sayıldı. 1281 epok sınırı; Phayao'nun sonrası (1287 pakt, 1338/1411 öncesi bağımsızlık) kuyruğa bırakıldı. ‖ D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed), ch. 7: “the small independent T’ai state of P’ayao came into existence as early as 1096”; “In 1287 Mangrai, Rama Khamheng and Ngam Muong, the Chief of P’ayao, met together and concluded a firm pact of friendship.” | BEYANLI YAKLAŞIKLIK: bitiş yılı 1338 (Lan Na'ya katılış) Hall'da yok; atlas phayao künyesi t=1338 (Wyatt'a dayandığı söylenen ham kayıt) — Wyatt, Thailand: A Short History archive.org'da kilitli, açılamadı",
   "sinir_id": []
  },
- { "kimlik":"m-003728", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-003728", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Chamba: chamba egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Chamba'yı kuran hükümdar başkentini buraya taşıdı; kendisi X. yüzyılın ortalarında öldü. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0950-01-01",
   "devlet": "chamba",
   "taraflar": [
    "chamba"
   ],
-  "b": "Chamba: chamba egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Chamba: kentin başkent oluşu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11093,13 +11093,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip chamba (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"chamba\" geri yazılır) · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Central and Western India (The Hill States of Chamba)»: \"According to Dr. Vogel, Sajjana- varman founded the city of Chanpaka (Chamba) and transferred his capital there.\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Kashmir (Ananta and Kalasa)»: \"Asata of Champa (Chamba)\" | f=0950: Sahilla-varman 10. yüzyıl ortasında öldü; oğlu ve torunu yazıtlarını Chanpaka'dan verdi (ONYIL, Chanpaka'nın kuruluş yılı kaynakta yok). t=1281-01-01 EPOK SINIRI: 1087'den sonra hanedan sürekliliği kaynaklanmadı — BEYANLI YAKLAŞIKLIK. ‖ The Imperial Gazetteer of India, X, «Chamba State» md. (Oxford 1908; archive.org rbanms.742.imperialgazettee0000henr_i1c4; açıldı, okundu): «The State maintained its independence, acknowledging at times a nominal submission to Kashmir, until the Mughal conquest of India. Under the Mughals it became tributary to the empire, but its internal administration was not interfered with, and it escaped almost unscathed from Sikh aggression. The State first came under British influence in 1846.» | BEYANLI YAKLAŞIKLIK: Mughal (1641), Sih ve İngiliz (1846/48) üstünlükleri iç egemenliği kaldırmadı (IGI); Chamba rajaları yazıldı.", "ic_not_kaynak":"(künye chamba 0550-1948)",
   "sinir_id": []
  },
- { "kimlik":"m-004251", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-004251", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Polonnaruwa: cola egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Çolalar Polonnaruva'yı üs edinip Kuzey Seylan'a hâkim oldu; güneyi 1017'de ya da az önce aldılar. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "1017-01-01",
   "devlet": "cola",
   "taraflar": [
    "cola"
   ],
-  "b": "Polonnaruwa: cola egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Polonnaruwa: Çola hâkimiyeti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11116,13 +11116,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Ceylon»: \"With Pulatthinagara (modern Polonnaruva) as their base, the Cholas held complete sway over Rajarashtra or North Ceylon\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Ceylon»: \"in or shortly before A.D. 1017\" | f=1017: güney Seylan'ın Rajendra tarafından alınışı (\"in or shortly before 1017\"); kuzey Seylan Rajaraja'da (≤1014) Çola'ya geçmişti, Polonnaruva ilk Çola üssü olarak anılır (alt sınır, ONYIL).",
   "sinir_id": []
  },
- { "kimlik":"m-004343", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-004343", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Kalyani: Batı Çalukya (Kalyani Çalukyaları) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "1028 ve sonraki yıllara ait yazıtlar II. Jayasimha'nın Kalyani'den hüküm sürdüğünü gösterir.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "1028-01-01",
   "devlet": "bati-calukya",
   "taraflar": [
    "bati-calukya"
   ],
-  "ic_not_ham_b":"Kalyani: bati-calukya egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Kalyani: Batı Çalukya (Kalyani Çalukyaları) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "ic_not_ham_b":"Kalyani: bati-calukya egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Kalyani: Batı Çalukya başkentinin bilinen ilk yazıtları",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11139,13 +11139,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Later Chalukyas and Kalachuris of Kalyana»: \"Several inscriptions, dated in A.D. 1028 and subsequent years, prove that Jayasimha II ruled from his capital Kalyana or Kalyani\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Later Chalukyas and Kalachuris of Kalyana»: \"ascended the throne of the Deccan in A D. 1156 and occupied Kalyana before A.D. 1160\" | f=1028 ilk TARİHLİ yazıt (başkent 993 sonrası Manyakheta'dan taşındı); t=1160 \"before A.D. 1160\" üst sınırı (BEYANLI YAKLAŞIKLIK).",
   "sinir_id": []
  },
- { "kimlik":"m-003047", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-003047", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Thane: silahara egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Silahara Hanedanı IX. yüzyılın ortalarında kuruldu. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0850-01-01",
   "devlet": "silahara",
   "taraflar": [
    "silahara"
   ],
-  "b": "Thane: silahara egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Thane: Silahara Hanedanı'nın kuruluşu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11162,13 +11162,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip silahara (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"silahara\" geri yazılır) · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Appendix: The Silaharas»: \"founded about the middle of the ninth century A.D.\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Yadavas of Devagiri»: \"who ruled the Thana, Alibag, and Ratnagiri Districts, and the southern part of the Surat District\" | f=850 \"9. yy ortası\" (YÜZYIL); 997 Satyasraya seferi ve vasallık dönemleri (Chalukya) sahibi değiştirmedi: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Later Chalukyas and Kalachuris of Kalyana»: \"Satyasraya burnt the city of Amsunagara in the kingdom of the Silaharas\" | Thana'nın bu kolun merkezi olduğu Majumdar'da açık yazılı değil (girdi başkenti Thane); bölge \"Thana District\" tanıklıdır: BEYANLI YAKLAŞIKLIK.",
   "sinir_id": []
  },
- { "kimlik":"m-002835", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-002835", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Wadhwan: Chapa (Chavotaka) Hanedanı — Vardhamana (Wadhwan) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Chapa Hanedanı'nın IX. yüzyılın ilk çeyreğinde hüküm süren bir hükümdarı bilinir. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0801-01-01",
   "devlet": "chapa-vardhamana",
   "taraflar": [
    "chapa-vardhamana"
   ],
-  "ic_not_ham_b":"Wadhwan: chapa-vardhamana egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Wadhwan: Chapa (Chavotaka) Hanedanı — Vardhamana (Wadhwan) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "ic_not_ham_b":"Wadhwan: chapa-vardhamana egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Wadhwan: Chapa Hanedanı'nın bilinen ilk hükümdarları",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11185,13 +11185,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip chapa-vardhamana (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"chapa-vardhamana\" geri yazılır) · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Minor Dynasties of Gujarat and Kathiawar: The Chapas»: \"who ruled in the first quarter of the ninth cen\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Minor Dynasties of Gujarat and Kathiawar: The Chapas»: \"was ruling in A.D. 914 as a vassal of the Pratlhara Mahipala I\" | f=801: \"9. yy ilk çeyreği\" (YÜZYIL); Vardhamana'nın (Wadhwan) 783'te anıldığı da Majumdar IV'te: \"Jayavaraha ... ruling in A.D. 783 in the territories of the Sauryas to the west of Vardha\" (783-801 arası sahip yazılmadı).",
   "sinir_id": []
  },
- { "kimlik":"m-006656", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-006656", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Dambadeniya: Seylan Sinhala Krallıkları (Portekiz Öncesi) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Seylan kralı III. Vijayabâhu yaklaşık 1220'de Dambadeniya'yı başkent yaptı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "1220-01-01",
   "devlet": "seylan-sinhala",
   "taraflar": [
    "seylan-sinhala"
   ],
-  "ic_not_ham_b":"Dambadeniya: seylan-sinhala egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Dambadeniya: Seylan Sinhala Krallıkları (Portekiz Öncesi) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "ic_not_ham_b":"Dambadeniya: seylan-sinhala egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Dambadeniya: Seylan'ın başkenti oldu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11208,13 +11208,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "H. W. Codrington, A Short History of Ceylon, Macmillan, London 1926 (archive.org: in.ernet.dli.2015.208024, tam metin okundu), «Chapter V: The Dambadeniya and Gampola Kings»: \"The Sinhalese king, who had attained the sovereignty well on in life, made his capital at Dambadeniya in Kurunegala District\" | H. W. Codrington, A Short History of Ceylon, Macmillan, London 1926 (archive.org: in.ernet.dli.2015.208024, tam metin okundu), «Chapter V: The Dambadeniya and Gampola Kings»: \"thereafter he lived for a few years at Dam-\" | f=1220: III. Vijayabâhu'nun (c. 1220-1224) başkent seçişi (ONYIL; kuruluş değil ilk kaynaklı tanık). BEYANLI YAKLAŞIKLIK: 1271'den birkaç yıl sonra I. Bhuvanaikabâhu başkenti Yapahuva'ya taşıdı; 1281'e dek kentin sahibi atlasın `seylan-sinhala` kimliği (künye f=1070 'Polonnaruva → Dambadeniya → Yapahuva…' sınıf ② ardıllığı) alındı, ayrı Dambadeniya künyesi YAZILMADI. ‖ W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols), ch. XXII: “Bhuvaneka-Bahu I of Yapavu on the throne of Dambadeniya. He ruled for about eleven years (A.D. 1268-79)” ; devamı: başkent Kurunegala (Parakkama-Bahu IV c.1291-1326), Gampola (Bhuvaneka-Bahu IV 1346-52), Kotte (Bhuvaneka-Bahu V 1374-90 ...) | BEYANLI YAKLAŞIKLIK: Dambadeniya 1279'dan sonra başkent değil; çevresindeki Sinhala krallıklarının (Kurunegala-Gampola-Kotte) iç bölgesinde kaldığı varsayıldı, yerleşim adıyla 1281-1518 arası tanık açılmadı",
   "sinir_id": []
  },
- { "kimlik":"m-006004", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-006004", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Dholka: caulukya egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "II. Bhima döneminde (yazıtları 1178-1239) yönetimi üstlenen Lavanaprasada merkezini Dholka'da kurdu. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "1178-01-01",
   "devlet": "caulukya",
   "taraflar": [
    "caulukya"
   ],
-  "b": "Dholka: caulukya egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Dholka: Çaulukya vezirinin merkezi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11231,13 +11231,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «The Chaulukyas of Gujarat»: \"He fixed his headquarters at Dholka, the chief city in Khetaka, modern Kaira\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «The Chaulukyas of Gujarat»: \"Bhima II’s inscriptions, the dates of which extend from A.D. 1178 to 1239\" | f=1178 ALT SINIR İŞARETİDİR: Bhima II 1178'de tahta çıktı ve Lavanaprasada onun adına yönetimi üstlenip merkezini Dholka'ya kurdu (tam yıl kaynakta yok). BEYANLI YAKLAŞIKLIK: Dholka Vaghela vezirlerinin fiilî merkeziydi, hukuken Çaulukya Bhima II'nin.",
   "sinir_id": []
  },
- { "kimlik":"m-006582", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-006582", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Sadiya: chutiya egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "XIII. yüzyılın başında Ahomlar Assam'a girdiğinde Çutiyalar Sadiya'yı başkent edinmişti. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "1215-01-01",
   "devlet": "chutiya",
   "taraflar": [
    "chutiya"
   ],
-  "b": "Sadiya: chutiya egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Sadiya: Çutiya Krallığı'nın bilinen ilk dönemi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11254,13 +11254,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip chutiya (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"chutiya\" geri yazılır) · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — General Political Condition»: \"They were ruling with their capital at Sadiya at the beginning of the thirteenth century A.D. when the Ahoms entered the province\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Then followed a prolonged war with the Chutiyas which lasted for more than ten years (1513 to 1523).\" | f=1215 ALT SINIR İŞARETİDİR (13. yy başı 'Ahomlar vilayete girerken'; Ahomların Maulung'dan çıkışı 1215); t=1523 Ahom-Chutiya savaşının sonu ve Chutiya ülkesinin ilhakı (Majumdar VI). Majumdar'a göre Ahomlar 16. yy başında 'kesin boyun eğdirdi'; Chutiya künyesi t=1501 ile çelişir.",
   "sinir_id": []
  },
- { "kimlik":"m-002401", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-002401", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Kumbî Sâlih: Wagadu (Gāne) — Erken Dönem egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "TDV'nin aktardığı bir rivayete göre Gāne'nin idaresi VIII. yüzyılda Soninke soyundan bir aileye geçti. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0701-01-01",
   "devlet": "wagadu-gane-erken",
   "taraflar": [
    "wagadu-gane-erken"
   ],
-  "ic_not_ham_b":"Kumbî Sâlih: wagadu-gane-erken egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Kumbî Sâlih: Wagadu (Gāne) — Erken Dönem egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "ic_not_ham_b":"Kumbî Sâlih: wagadu-gane-erken egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Kumbî Sâlih: Gāne'de Soninke hanedanı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11277,13 +11277,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip wagadu-gane-erken (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"wagadu-gane-erken\" geri yazılır) · TDV İslâm Ansiklopedisi «GĀNE» (https://islamansiklopedisi.org.tr/gane) — okundu: «Başşehri, devlete de adını veren ve harabeleri bugün Moritanya’nın güneydoğusunda bulunan Gāne idi» · «Bir rivayete göre Gāne’de idare VIII. yüzyılda beyazlardan Soninke soyuna mensup Sudanlı bir aileye geçmiş ve 469 (1076-77) yılına kadar devam etmiştir» | f=0701-01-01: «VIII. yüzyıl» yüzyıl hassasiyeti (yüzyılın ilk günü)",
   "sinir_id": []
  },
- { "kimlik":"m-001256", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-001256", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Tikal: Mutul (Tikal) Krallığı egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Tikal'de çağdaş tarih taşıyan bilinen ilk anıt, 292 yılına ait Stel 29'dur.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0292-01-01",
   "devlet": "tikal-mutul",
   "taraflar": [
    "tikal-mutul"
   ],
-  "ic_not_ham_b":"Tikal: tikal-mutul egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Tikal: Mutul (Tikal) Krallığı egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "ic_not_ham_b":"Tikal: tikal-mutul egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Tikal: bilinen ilk tarihli anıt (Stel 29)",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11300,13 +11300,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip tikal-mutul (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"tikal-mutul\" geri yazılır) · Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Tikal»: \"the first contemporary date, on Stela 29, does not appear until 292\" … \"this was an appropriate setting for the city's final sculpture\"", "ic_not_kaynak":"(en son stel, atlas künyesi dayanak değil; 869-08-13 künye günü yıl hassasiyetine indirildi) | bitiş = künye tikal-mutul t'si",
   "sinir_id": []
  },
- { "kimlik":"m-001450", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-001450", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Copán: copan egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Copán hanedanının kurucusu 5 Eylül 426'da başa geçti.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0426-09-05",
   "devlet": "copan",
   "taraflar": [
    "copan"
   ],
-  "b": "Copán: copan egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Copán: hanedanın kuruluşu",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11323,13 +11323,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip copan (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"copan\" geri yazılır) · Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Copan»: \"On 5 September 426 the founder\"; Gregoryen'e çevrilmedi. Bitiş = künye copan t'si.", "ic_not_kaynak":"(devletler.js 0820-01-01; girdi 0822-02-01 — ikisinin dar olanı alındı) | ic_not_takvim: M&G'nin verdiği gün olduğu gibi yazıldı (Uzun Sayım → Jülyen, GMT korelasyonu 584285 ile uyumlu: 9.4.11.8.16 = 11 Şubat 526, 8.19.10.11.0 = 8 Eylül 426 elle hesapla sınandı; 584283 ile 2 gün önce)",
   "sinir_id": []
  },
- { "kimlik":"m-001461", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-001461", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Palenque: Palenque (Bakʼ) Krallığı egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Palenque'nin bilinen ilk hükümdarının saltanatı 431'de başladı ve 435'e dek sürdü.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0431-03-08",
   "devlet": "palenque-baak",
   "taraflar": [
    "palenque-baak"
   ],
-  "ic_not_ham_b":"Palenque: palenque-baak egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Palenque: Palenque (Bakʼ) Krallığı egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "ic_not_ham_b":"Palenque: palenque-baak egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Palenque: bilinen ilk hükümdar başa geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11347,13 +11347,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "16.12 MAYA KONVANSİYONU: GMT 584283 (Thompson), Jülyen; Martin-Skidmore 584285 ile fark 2 gün; eski t 0431-03-10 → yeni t 0431-03-08; Uzun Sayım 8.19.15.3.4 1 K'an 2 K'ayab (Mesoweb; M&G '10 Mart 431' = 584285 Jülyen, hesapla birebir) — m-001462 ile aynı gün. Bağlı Palenque yerleşimi kur/f 0431-03-10 kaldı (fark 2 gün, ±30 içinde; borç). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: m-001462 ile aynı olay/gün: 10 Mart 431 = 584285 Jülyen; GMT 584283 ile 8 Mart. Konvansiyon beyanı eksik. [k2: Mesoweb Palenque Rulers (yukarıdaki aynı kaynak)] ÖNERİ (uygulanmadı, karar KASA/Emre): ic_not beyanı (m-001462 ile aynı)",
   "sinir_id": []
  },
- { "kimlik":"m-001451", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-001451", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Quiriguá: quirigua egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Quiriguá Krallığı'nın başlangıcı 8 Eylül 426'ya verilir; Copán hanedanının kuruluşundan üç gün sonradır.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0426-09-08",
   "devlet": "quirigua",
   "taraflar": [
    "quirigua"
   ],
-  "b": "Quiriguá: quirigua egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Quiriguá: krallığın bilinen ilk tarihi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11370,13 +11370,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip quirigua (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"quirigua\" geri yazılır) · Simon Martin & Nikolai Grube, Chronicle of the Maya Kings and Queens, 2. bsk., Thames & Hudson, Londra 2008 (archive.org: chronicle-2008-martin-grube-ocr, OCR tam metin okundu; alıntılar OCR metninde birebir sınandı), «Quirigua»: \"8 September 426\" … \"The Quirigua kingdom was thus from its very inception\" … \"June 810\" | BEYANLI YAKLAŞIKLIK: 426-738 arası Copán hegemonyası altında müşteri krallık (kendi kralı vardı; M&G); harita sahibi quirigua bırakıldı, Copán'a ait sayılmadı.",
   "sinir_id": []
  },
- { "kimlik":"m-002604", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-002604", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Batán Grande: sican egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Sicán kültürü, Moche kültürünün yaklaşık 700-750'deki sonundan sonra Batán Grande yöresinde ortaya çıktı. Yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0750-01-01",
   "devlet": "sican",
   "taraflar": [
    "sican"
   ],
-  "b": "Batán Grande: sican egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "b": "Batán Grande: Sicán kültürünün ortaya çıkışı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11393,13 +11393,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip sican (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"sican\" geri yazılır) · Encyclopedia.com, 'Sican', https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/sican (curl ile okundu; yazar sayfada dogrulanmadi) | «The term Sican has been adopted to refer to the archaeological culture that emerged in the Batan Grande region following the demise of the Moche culture around 700-750 ce.» · «The culture's preeminence came to an end around 1050 ce. Temples at the capital of Sican were burned» ‖ Trafficking Culture Encyclopedia (Univ. of Glasgow), «Batán Grande», https://traffickingculture.org/encyclopedia/case-studies/batan-grande/ (açıldı 22.10.2026): «Batán Grande was largely abandoned between 1050 and 1100 AD, the result of thirty years of severe drought» (metin kaynak göstermiyor; Shimada açılmadı); Atwood, R., «The Rape of Batán Grande», Archaeology 60(4), 2007 (AIA arşiv özeti): «a civilization known as Sicán that lasted from A.D. 800 to 1375 in northern Peru» | devam: Sicán çizgisi sürüyor (aynı sahip)",
   "sinir_id": []
  },
- { "kimlik":"m-003729", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-003729", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Tilantongo: Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Mixtekler yaklaşık 950'den sonra güney Meksika'da güç kazandı. Tilantongo'nun ilk hanedanının yılı kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0950-01-01",
   "devlet": "tilantongo-mixtek",
   "taraflar": [
    "tilantongo-mixtek"
   ],
-  "ic_not_ham_b":"Tilantongo: tilantongo-mixtek egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Tilantongo: Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "ic_not_ham_b":"Tilantongo: tilantongo-mixtek egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Tilantongo: Mixteklerin yükselişi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -11416,13 +11416,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "BOŞLUK BEYANI: sahip tilantongo-mixtek (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"tilantongo-mixtek\" geri yazılır) · Pohl, J., 'Mixtec Group Codices', FAMSI, https://www.famsi.org/research/pohl/jpcodices/pohlmixtec1.html (curl ile okundu) | «The Mixtecs rose to power in southern México during Mesoamerica's PostClassic period between A.D. 950-1521.» · «genealogy for the first dynasty of Tilantongo» (tarihsiz)",
   "sinir_id": []
  },
- { "kimlik":"m-002825", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
+ { "kimlik":"m-002825", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «El Tajín: El Tajín (Totonak) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "El Tajín'de yaklaşık 800'den 1200'e dek süren tek bir iskân dönemi saptandı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0800-01-01",
   "devlet": "el-tajin",
   "taraflar": [
    "el-tajin"
   ],
-  "ic_not_ham_b":"El Tajín: el-tajin egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "El Tajín: El Tajín (Totonak) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
+  "ic_not_ham_b":"El Tajín: el-tajin egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "El Tajín: kentin bilinen iskân döneminin başı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,

@@ -536,7 +536,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "BEYANLI YAKLAŞIKLIK: fiilî Han-Zhao yönetimi 309'dan; dönem başı vali kaçışı gününe bağlandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲辰 (永嘉二年 7. ay) → Jülyen 0308-08-04 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0308-08-05; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001280", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «okunan kaynaklarda yok; harita burada boş döneme girer»","toprak":true, 
+ { "kimlik":"m-001280", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «okunan kaynaklarda yok; harita burada boş döneme girer» | DOGUASYA4-0101 düzeltme: önceki metin «Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi bilinmiyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0311-07-13",
   "devlet": "han-zhao",
   "taraflar": [
@@ -555,7 +555,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
    "konu-askeri",
    "cin-sanguo"
   ],
-  "ic_not_ham_d":"Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi okunan kaynaklarda yok → zincir burada beyanlı boşluğa girer.", "d": "Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi bilinmiyor.",
+  "ic_not_ham_d":"Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi okunan kaynaklarda yok → zincir burada beyanlı boşluğa girer.", "d": "Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü.",
   "kaynak": "Jin shu 5 (晉書/卷005, açıldı, okundu): 「六月癸未，劉曜、王彌、石勒同寇洛川…丁酉、劉曜、王彌入京師」 ; Zizhi tongjian 87 (zh.wikisource.org/wiki/資治通鑑/卷087, okundu): 「丁酉，王彌、呼延晏克宣陽門，入南宮，升太極前殿，縱兵大掠」 ; 「帝出華林園門，欲奔長安，漢兵追執之，幽於端門」",
   "ic_not_ham_gun":"13 Temmuz 311 (Jülyen; ganzhi 丁酉)", "gun": "13 Temmuz 311 (Jülyen takvimi)",
   "kesinlik": "gun",

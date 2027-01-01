@@ -6139,6 +6139,8 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-DOGUASYA4-0101-12 (okunmadı): Wuhu'nun Taiping dönemi (19 Mart 1853 - 19 Temmuz 1864) ve Shaoxing'in 1861-63 Taiping dönemi.
 - [x] B-DOGUASYA4-0101-13 (kapandı 01.01.2027): okura görünen editör notları bütün dünyada çıkarılıp ic_not alanlarına taşındı; liste ve 10 yanlış eşleşme denetim/EDITOR-NOTU-LISTE-DOGUASYA4-0101.tsv'de. Kalan cümlelerin kaynağı bu işte okunmadı (yalnız çıkarma).
 - [ ] B-DOGUASYA4-0101-14 (açılamadı): history.army.mil ve jds.cssn.cn 403 verdi; ikinci istek gönderilmedi. Kuzeydoğu Çin'de Tsitsihar, Changchun ve Cilin'in Sovyet çekilme günleri için jilinlib ve Keesing metinleri bu oturumda okunmadı, alıntılar eski kayıttan.
+- [ ] B-DOGUASYA4-0101-15 (denenmedi): dünya genelinde 101 maddede başlık hâlâ «(öncesi kaynakta belirsiz)», gövde «sahibi kaynakta belirsiz → X» diyor; bu, atlasın henüz kaynaklanmamış dönemini tarihî iddiaya çevirir. Editör notu işinin listesinde değildi, dokunulmadı. Öneri: başlık «Y: X hâkimiyeti başladı», gövde «Y: X yönetimi başladı.».
+- [ ] B-DOGUASYA4-0101-16 (denenmedi): dokuz arkeoloji zinciri maddesi (m-000875, 000756, 000709, 000635, 000363, 000355, 000340, 000165, 000160) tarihî olay değil, atlastaki kaynaksız aralığın ucudur; okura böyle söylendi. Her ucun gerçek olayı kaynakla bulunmalı ya da madde kaldırılmalı.
 ### DUZELT-DOGU-ASYA3-0101 (1.01.2027)
 
 - [ ] B-DOGUASYA3-0101-01 (motor): Hokuzan, Çuzan ve Nanzan 1322-1429 tek kimlikle (sanzan) boyanıyor; MOTOR-LISTE-DOGU-ASYA3-0101.
