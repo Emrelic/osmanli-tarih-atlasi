@@ -3459,3 +3459,18 @@ Bohtan: TDV «Cizre» Bedirhan Bey'in Cizre mütesellimliğini 1830'dan başlat�
 
 ## Ç-BORC-IBERYA-ASYA-0101-15 (m-011860, 1 Ocak 2027)
 Lovek'in düşüşü: atlas Temmuz 1594 (Hall); Nhim Sotheavin 1593-94 kışı. Kuşatma: atlas metni «uzun ve çetin» diyordu; Nhim Sotheavin başkente «easily, without any strong resistance» girildiğini yazar (ibare metinden çıkarıldı). DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-POSTIT2-0101-1 — Çin 1937-38: şehirlerin düştüğü gün (1 Ocak 2027)
+Kalgan: 26 Ağustos 1937 (IMTFE, haritanın dayanağı) · 27 Ağustos (Japan Year Book 1939-40, metin ve günlük). Amoy: çıkarma 10 Mayıs, alınış 11 Mayıs 1938 (Japan Year Book) · tamamı 13 Mayıs (China Year Book). Jinan: 26 Aralık 1937 (China Year Book) · 27 Aralık (FRUS, haritada). Wuhan: Wuchang 26 Ekim (China Year Book) · üç şehrin tamamı 27 Ekim 1938 (Japan Year Book). KARAR: haritada Kalgan 26.8, Amoy 11.5, Jinan 27.12, Wuchang 26.10. Her biri iki kaynakla sınırlı. DURUM: AÇIK.
+
+## Ç-POSTIT2-0101-2 — Çin 1945: işgalin bitişi genel teslim mi, bölge teslimi mi (1 Ocak 2027)
+Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık 1945 (中国受降档案, saac.gov.cn). KARAR: bölge töreninin günü yazıldı (Pekin, Jinan ve Qingdao’da kullanılan ölçüt); Xuzhou ve Jiujiang buna göre düzeldi. DURUM: KAPANDI.
+
+## Ç-POSTIT2-0101-5 — Bhamo 1942’de ne gün alındı (1 Ocak 2027)
+3 Mayıs 1942 (Royal Institute of International Affairs, Chronology of the Second World War, 1947, s. 123, İngiliz) · 3 Mayıs (The Japan Year Book 1942-43 günlüğü, Japon) · 4 Mayıs (M. H. Williams, Chronology 1941-1945, CMH Pub 11-1, ABD ordusu). Üçü de okundu. KARAR: birbirinden bağımsız iki kaynakla 3 Mayıs; Katha ve Namkham Bhamo’nun gününü izler. DURUM: KAPANDI.
+
+## Ç-POSTIT2-0101-4 — Veracruz’un 1867’de teslimi (1 Ocak 2027)
+27 Haziran (La guerre du Mexique, s. 198-199) · 28 Haziran (Niox, bölüm özeti). KARAR: madde 27 Haziran; haritada dönem imparatorluk künyesinin son günü 21 Haziran’da kapanır. DURUM: AÇIK.
+
+## Ç-POSTIT2-0101-3 — Ural ve Sibirya 1919-1920 günleri (1 Ocak 2027)
+Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün veren okunmuş kaynak yok, tek kaynaklı. Perm: 3 Temmuz 1919 (Stewart) · 1 Temmuz (Başkurt Ansiklopedisi, KASA okuması 30.12.2026). Çita: partizanlar 20-21 Ekim 1920 gecesi girdi (Stewart) · haritada 10 Kasım 1920. KARAR: Perm 3 Temmuz; Çita değişmedi, ikinci kaynak bulunamadı. DURUM: AÇIK.
