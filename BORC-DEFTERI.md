@@ -5982,3 +5982,4 @@ Hüküm listesi: `denetim/DUZELTME-ITALYA-0101.tsv` · motor işleri: `denetim/M
 ## BORC-0101D — örtüsüz kırılma günleri (1.01.2027)
 - [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
+- [ ] B-ISG-0101D-1: Buşehr 1856-57 İngiliz işgali haritada yok (m-039054 toprak:false). Gereken: giriş ve tahliye günü okunmuş kaynaktan; sonra yerlesimler'e isg ingiltere.

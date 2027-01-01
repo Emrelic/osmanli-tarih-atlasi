@@ -984,10 +984,10 @@ window.KRONOLOJI_FRANSA = [
   d:"Konferans, Sykes-Picot'nun öngördüğü paylaşımı Milletler Cemiyeti manda sistemi çerçevesinde resmîleştirdi: Suriye ve Lübnan Fransız, Filistin ve Irak İngiliz mandası oldu. TDV maddesi bu tarihi doğrudan kaydeder; karar, bugünkü Suriye-Lübnan sınırlarının uluslararası hukuktaki temelidir.",
   kaynak:"TDV `fransa` maddesi (canlı) — 25 Nisan 1920: San Remo Antlaşması · dunya:4, Ortadoğu manda düzenini kesinleştirmesi nedeniyle", yer_kon:[43.817,7.776] },
 
-{ kimlik:"m-017572","toprak":true,  t:"1920-07-24", b:"Meysalun Savaşı — Fransa'nın Şam'ı işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ "ic_not": "BORC-0101D: aynı gün aynı savaşı anlatan m-039215 bu maddeye birleştirildi (silinen başlık «Meysalun (Han Meyselûn): Fransızlar Suriyelileri yendi, Faysal dönemi sona erdi»; ikinci kaynağı TDV «Suriye»).", kimlik:"m-017572","toprak":true,  t:"1920-07-24", b:"Meysalun Savaşı — Fransa'nın Şam'ı işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["isgal","askeri","konu-askeri"],
   d:"Fransız kuvvetleri, Kral Faysal'ın kısa ömürlü Arap Krallığı'nın direnişini Meysalun'da kırıp Şam'a girdi; Suriye mandası böylece fiilen kuruldu. Zafer, San Remo kararlarının silah zoruyla hayata geçirilmesiydi ve Fransız-Arap ilişkilerinde uzun vadeli bir güvensizliğin başlangıcı oldu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «HÂŞİMÎLER (Hasan)» https://islamansiklopedisi.org.tr/hasimiler--hasan — «24 Temmuz’da cereyan eden Meyselûn Savaşı’nın ardından Fransızlar Şam’ı işgal edip» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_kon:[33.53,36.06] },
+  kaynak:"Elizabeth F. Thompson, How the West Stole Democracy from the Arabs, Atlantic Monthly Press, 2020 (LSE'deki giriş bölümü, PDF s. 2), https://researchonline.lse.ac.uk/id/eprint/124999/1/Thompson_a_democratic_constitution_for_christians_and_muslims_published.pdf — «On July 24, the invading French defeated the Syrian army at the battle of Maysalun.» · TDV İslâm Ansiklopedisi, «HÂŞİMÎLER (Hasan)» https://islamansiklopedisi.org.tr/hasimiler--hasan — «24 Temmuz’da cereyan eden Meyselûn Savaşı’nın ardından Fransızlar Şam’ı işgal edip»", yer_kon:[33.53,36.06] },
 
 { kimlik:"m-017581","toprak":true,  t:"1920-08-10", b:"Sevr Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],

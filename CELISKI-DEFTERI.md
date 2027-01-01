@@ -3447,3 +3447,6 @@ Omar Bongo'nun ölümü: D. Ehazouambela, Cahiers d'études africaines 206-207 (
 
 ## Ç-BORC-AFRIKA-METIN-0101-169 (m-943203, 1 Ocak 2027)
 Balša III'ün mirası (1421): TDV «karadag»: Zeta'yı miras olarak Sırp despotuna bıraktı · D. Papović, Radovi ZHP 53/2 (2021), s. 47-67: Despot Stefan'ın vâris atandığına dair kesin dönem kaynağı yok. DURUM: AÇIK (başlık tarafsız yazıldı; iki görüş metinde duruyor).
+
+## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
+Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
