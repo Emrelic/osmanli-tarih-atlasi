@@ -4810,3 +4810,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-611 (01.01.2027, HAVVA, harita gezisi): m-012552 (Timor, 1653): Alor ve Rote'nin aynı yıl VOC'a geçtiği şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-612 (01.01.2027, HAVVA, harita gezisi): m-038840 (Bongaya, 1667): Makassar, Bantaeng ve Sumbawa'nın doğrudan VOC toprağı sayılması şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-613 (01.01.2027, HAVVA, harita gezisi): m-014061 (Banjar, 1787): antlaşmanın yeri Batavia mı; haritada tâbilik gösterilmiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-614 (01.01.2027, HAVVA, harita gezisi): m-039277 (Fransa, 1944): Paris, Lyon, Marsilya ve Bordo veride Vichy'den 20 Ağustos'ta çıkıyor, Paris'in kurtuluşu 25 Ağustos. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-615 (01.01.2027, HAVVA, harita gezisi): m-017339 (Makedonya, 1918): metin Köprülü ve İştip'e 26 Eylül'de girildiğini söylüyor, veride işgal 29 Eylül'de bitiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-616 (01.01.2027, HAVVA, harita gezisi): m-200151 (Libya sınırı, 1919): "Fransa İtalya'ya toprak bıraktı" iddiasının veride karşılığı yok; Cezayir çölündeki noktalar 1962'ye dek sahipsiz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-617 (01.01.2027, HAVVA, harita gezisi): m-031623 (Maastricht, 1992): Avrupa Birliği'nin kuruluşu imza gününe yazılmış, yürürlük günü 1 Kasım 1993 için madde yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-618 (01.01.2027, HAVVA, harita gezisi): m-017154 (Timor, 1916): Noemuti veride 1 Ocak'ta, maddede 17 Ağustos'ta el değiştiriyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-619 (01.01.2027, HAVVA, harita gezisi): m-017361 (Hudeyde, 1918): veride İngiliz işgali 30 Ekim'den başlıyor, fiilî çıkarma daha geç olabilir. Dış kaynak denenmedi.
