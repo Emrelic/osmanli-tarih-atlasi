@@ -3976,6 +3976,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-KAYNAK-TEMIZLIK-3012-10 (30.12.2026): TDV/Iranica’ya başlıklı istek atan 7 alt ajandan beşi (a186, a22b, a564, a1e5, a73c) yalnız 403 aldı; metin okuyan ikisi a62e ve ad96. Onlara dayanan 14 kayıt denetim/TDV-YENIDEN-OKU-3112.tsv’de: 8’i eski önbellekte teyitli, 1’i TDV (bayezid-ii), 5’i Iranica yeniden okunacak.
 - [ ] B-KAYNAK-TEMIZLIK-3012-11 (30.12.2026): m-013938 gezi-gda3-3012 dalında kronoloji_cok_guney_amerika.js içinde de encyclopedia.com'a dayanıyor; buradaki değişikliğin aynısı (Souza Torres 2003, 1 Ekim 1777) orada yapılmadı.
 - [ ] B-KAYNAK-TEMIZLIK-3012-12 (30.12.2026): Andrusovo 30 Ocak’ın Jülyen olduğunu iki günüyle veren kaynak okunmadı.
+- [ ] B-KIYI-KARO-0101 (01.01.2027, MAC): su maskesi (`data/kiyi/`) bazı karolarda karayı deniz boyuyordu; `kiyi-su` tolerance 0 ile z5'te 18 → 0, z4'te 14 → 3. Kalan (z4 3 · z6 2 · z7 4 · z8 13 karo; en büyüğü 8/111/50, Doğu Grönland, karonun %18'i) karo sadeleştirmesinden bağımsız. Olası sebep, sınanmadı: ızgaraya yuvarlanan 2062 çokgenden 232'si geçersiz; çare `arac/kiyi_uret.py`de yuvarlamadan sonra `make_valid` ve yeniden üretim. z9 ve üstü ölçülmedi.
 - [x] B-KAYNAK-TEMIZLIK-3012-13 (30.12.2026): Andrusovo ikizleri birleşti: m-012691, m-012693, m-012694 → m-012696; m-012697 (Sağ Yaka) ayrı kaldı. kronoloji_sira.json ve paketler birleştirmede yeniden üretilmeli; m-012696 metni değişti, çeviri bekler.
 ## B-GEZI-KOMSU-3012 — komşu gezisinden açık kalanlar (dal gezi-komsu-3012, 30.12.2026)
 
