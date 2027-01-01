@@ -188,6 +188,22 @@ MACAIR 23.12, Emre'ye bildirilecek):
   çağdaşların fiilen kabulü (antlaşma, haraç, tanıma, rıza). Tarihsel kayıtlar bu kararla
   değişmez.
 
+🔴 **SAVAŞTA EL DEĞİŞTİREN YER — 1768 sınırı** (Emre kararı 1 Ocak 2027; yukarıdaki ölçütün
+devletler arası savaşlara uygulanışı, ilk kapsamı Osmanlı savaşları):
+- **1768 öncesi** (Kutsal İttifak 1683-99, 1710-18, 1736-39…): kale teslim alınıp garnizon
+  konduysa ele geçirmedir, **`s:`/`d:`**; aynı savaşta bir yer `isg:`, öteki `s:` yazılmaz.
+- **1768 ve sonrası** (1768-74, 1787-92, 1806-12, 1828-29, 1877-78…): sahip **antlaşmanın imza
+  günü** değişir, o güne dek **`isg:`**. Antlaşmayla geri verilen yerde sahip hiç değişmez.
+- Kısa baskın ya da ordunun geçişi her dönemde `isg:` (Or Kapı 1736, Karasubazar 1737, Yaş 1739).
+- Antlaşma dışı bir sebeple ayrılan yer (Adakale 1878) sebebi `ic_not`ta yazılarak ayrı kalır.
+
+🔴 **KUKLA DEVLETLER** (Emre kararı 1 Ocak 2027): 1932 sonrasında işgalcinin kurduğu ve haritada
+künyesi olan kukla devlet (Mançukuo, NDH, Nedić Sırbistanı, Salò, Vichy, Slovakya…) **kendi
+rengiyle (`s:`)** kalır, üstüne işgalcinin **`isg:`** taraması biner. Bu, 1932 tek ölçütünün
+istisnasıdır; tanınma anlamına gelmez, künyede `tabi:` ve metinde kukla niteliği yazılır. Tarama yalnız
+işgalcisi ve günleri okunmuş kaynakta olan yere yazılır. Haritada ayrı sahip YAPILMAYANLAR:
+Wang Jingwei'nin Nanking yönetimi ve Mengjiang (Emre, 27 Aralık 2026, #532: yalnız işgal taraması).
+
 🔴 **Osmanlı için somut sınavı vardır: TAHRİR DEFTERİNE GİRDİ Mİ, bir sancağa
 bağlandı mı.** Girdiyse fetihtir. Bu ölçütün değeri belgeye dayanmasıdır:
 "tahrirde var mı" sorusunun cevabı kaynakta yazar, yorumda değil — ve bu
