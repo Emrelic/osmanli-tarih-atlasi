@@ -1,5 +1,5 @@
 {
- "not": "OKYANUSYA-0101: metni ya da günü değişen, yeni ve silinen maddeler; palau ve tonga-kralligi özetleri, hawaii-cumhuriyeti ad_donem adları ve 19 yeni nokta adı da çevrilmeli; çeviri yapılmadı",
+ "not": "OKYANUSYA-0101: metni ya da günü değişen, yeni ve silinen maddeler; palau ve tonga-kralligi özetleri, hawaii-cumhuriyeti ad_donem adları ve 19 yeni nokta adı da çevrilmeli; çeviri yapılmadı; rarotonga özeti de değişti",
  "maddeler": [
   {
    "kimlik": "m-030812",
@@ -255,6 +255,11 @@
    "kimlik": "m-995345",
    "dosya": "data/kronoloji_sinir_okyanusya.js",
    "t": "1945-09-06"
+  },
+  {
+   "kimlik": "m-017003",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1914-10-14"
   }
  ],
  "silinen": [

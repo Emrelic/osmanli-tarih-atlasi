@@ -78,3 +78,14 @@ HAVVA-37	gezi-iberya-kalan-3112	rapa-nui 1722-04-05#1 · Roggeveen adayı görd�
 HAVVA-38	gezi-iberya-kalan-3112	chamorro 1698-01-01#1 · künyenin toprağı 1695'te bitiyor, maddeleri ve ömrü 1698'e uzanıyor (001, 002)	1698-01-01	gerekçeli ret	1695-1698 yalnız noktasız kuzey adaları (Hezel); künyede beyan		001, 002: odak kamerası kurulamadı (kare Guam, Saipan, Tinian'ı gösteriyor, hepsi İspanya)
 HAVVA-39	gezi-iberya-kalan-3112	yeni-zelanda 1840-02-06#1 · Kuzey Adası'nda koyu kırmızı kamalar (016, 017)	1840-02-06	borç	geometri, MOTOR-LISTE		016, 017: Coromandel, batı kıyısı ve doğu iç kesimde koyu kırmızı sivri üçgen ve düz çizgi parçaları, Yeni Zelanda boyasının üstünde
 HAVVA-40	gezi-iberya-kalan-3112	yeni-zelanda 1840-02-06#1 · Great Barrier (Aotea) adası boyasız (014-017)	1840-02-06	uygulandı	Aotea noktası, Kuzey Adası zinciri (beyanlı)		015, 016: anakaranın hemen açığındaki büyük ada (Great Barrier) boyasız; 017'de de seçiliyor
+DENETIM-1	duzelt-okyanusya-0101	m-028251 + Majuro	1885-10-22	uygulandı	Ratak şeflerinin katılımı yazıldı, Majuro kırılması 22 Ekim	doğrulanan 3 / çıkan 1	okyanusya-denetim/KUSUR.tsv
+DENETIM-2	duzelt-okyanusya-0101	m-017003	1914-10-14	uygulandı	«tamamladı» çıktı, Angaur 31 Ekim	doğrulanan 2 / çıkan 1	okyanusya-denetim/KUSUR.tsv
+DENETIM-3	duzelt-okyanusya-0101	m-015309	1840-02-06	uygulandı	OUP kaynağı taşındı, atlas atfı silindi		okyanusya-denetim/KUSUR.tsv
+DENETIM-4	duzelt-okyanusya-0101	Rotuma	1970-10-10	uygulandı	Britannica yerine m-018729 kaynağı		okyanusya-denetim/KUSUR.tsv
+DENETIM-5	duzelt-okyanusya-0101	Neiafu, Pangai, Niuatoputapu	1845-12-04	uygulandı	Britannica ibaresi silindi		okyanusya-denetim/KUSUR.tsv
+DENETIM-6	duzelt-okyanusya-0101	m-031347		uygulandı	kaynak bulunamadı, borç 10		okyanusya-denetim/KUSUR.tsv
+DENETIM-7	duzelt-okyanusya-0101	m-012709	1668-06 (ay)	uygulandı	ay düzeyi		okyanusya-denetim/KUSUR.tsv
+DENETIM-8	duzelt-okyanusya-0101	Lae		uygulandı	BEYANLI YAKLAŞIKLIK eklendi		okyanusya-denetim/KUSUR.tsv
+DENETIM-9	duzelt-okyanusya-0101	Aotea		uygulandı	uydurma abi merkez silindi, borç 11		okyanusya-denetim/KUSUR.tsv
+DENETIM-10	duzelt-okyanusya-0101	rarotonga, Avarua, Aitutaki	1888-10-26	uygulandı	çalışma notu kalıntıları silindi, Aitutaki beyanlı		okyanusya-denetim/KUSUR.tsv
+DENETIM-11	duzelt-okyanusya-0101	m-995332	1916-01-27	uygulandı	Gazette 29588, s. 4967; borç 11		okyanusya-denetim/KUSUR.tsv
