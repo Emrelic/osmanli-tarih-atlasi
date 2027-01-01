@@ -2967,11 +2967,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
  },
  { "kimlik":"m-007643","toprak":true, 
   "t": "1281-01-01",
-  "devlet": "sukhothai",
-  "taraflar": [
-   "sukhothai",
-   "angkor-kmer"
-  ],
+  "devlet": "lavo",
+  "taraflar": ["lavo","angkor-kmer"],
   "ic_not_ham_b":"Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu); mevcut atlas zinciri 1281'de 'sukhothai'", "b": "Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu)",
   "tur": "siyaset",
   "onem": 2,
@@ -2989,7 +2986,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "13. yy sonu; 1281 epok sınırı",
   "kesinlik": "yuzyil",
   "sinir_id": [],
-  "ic_not": "ÇELİŞKİ: mevcut zincir 'sukhothai 1281-01-01' (yerlesimler_gdasya); Coedès'e göre Lavo ne Sukhothai'dedir ne Khmer'de — bağımsız (Lavo künyesi ms1 dalında t=1388). Yama aracı bu uç için 'lavo' önerisini değerlendirmeli."
+  "ic_not": "ÇELİŞKİ: mevcut zincir 'sukhothai 1281-01-01' (yerlesimler_gdasya); Coedès'e göre Lavo ne Sukhothai'dedir ne Khmer'de — bağımsız (Lavo künyesi ms1 dalında t=1388). Yama aracı bu uç için 'lavo' önerisini değerlendirmeli. | GD-ASYA-0101: harita Lopburi'yi artık 1281-1351 arasında lavo ile boyar (eski: sukhothai). Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."
  },
  { "kimlik":"m-005615","toprak":true, 
   "onem": 2,
@@ -8914,8 +8911,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Sakya başlangıcı: 1249 (Sa-skya Pandit Mogol Genel Valisi) ile Kublai’nin 1260’lardaki desteği arasında; 1264 künye değeri, onyıl hassasiyeti."
  },
- { "kimlik":"m-008468","toprak":true, 
-  "t": "1351-01-01",
+ { "kimlik":"m-008468","gun":"4 Mart 1351","toprak":true, 
+  "t": "1351-03-04",
   "devlet": "ayutthaya",
   "taraflar": [
    "ayutthaya"
@@ -8934,9 +8931,9 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   "d": "Nakhon Pathom, Ayutthaya Krallığı (Siyam) egemenliğine geçti.",
   "kaynak": "G. Coedès, The Indianized States of Southeast Asia (East-West Center Press, Honolulu 1968; archive.org george-coedes-the-indianized-states-of-southeast-asia-east-west-center-press-1968; açıldı, okundu): «Ayutthaya … founded in 1350, and Bangkok, founded in 1782. We will see later that Ayutthaya was founded following the abandonment of a town situated in the region of Suphan»; W. A. R. Wood, A History of Siam (1924; archive.org in.ernet.dli.2015.505353; açıldı, okundu; OCR gürültüsü alıntıda düzeltildi), Ayutthaya’nın düşüşü: «on Tuesday, April 7th, 1767, a tremendous effort was made by the besiegers … the Burmese fought their way in, and the city fell into their hands» | BEYANLI YAKLAŞIKLIK: Nakhon Pathom için 1350–1767 yer-özgü tanık yok; Coedès’deki gelenek Phra Pathom’u U Thong/Ayutthaya kurucusunun akrabalık çevresine bağlar; Ayutthaya çekirdek bölgesi sayıldı.",
-  "kesinlik": "yil",
+  "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "KASA HAKEMLİ KARARI (UMIT-1115 ikinci tur): gün TEK KAYNAK: Baker-Pasuk, A History of Ayutthaya (CUP 2017) «equivalent to March 4, 1351» (Luang Prasoet kroniği, hesaplanan hafta günü Cuma ✓) — ikinci bağımsız akademik kaynak bulunamadı: Vickery JSS 67 (1979) tam metni okundu, yalnız «cula 712, traditional date» / «1351» yılını verir, gün yok ve aynı kronik geleneğine dayanır (Baker-Pasuk'tan bağımsız gün teyidi sayılmaz); Charnvit JSS 80 (1992) yalnız 1351; Wyatt/Coedès-Fr/Cushman okunmadı. Bu yüzden künye f yıl hassasiyetinde 1351-01-01. YIL 1351 üç kaynakta (Baker-Pasuk, Vickery, Charnvit) TDV/Coedès/Wood 1350'ye karşı. Gün adayı 4 Mart 1351 yalnız Ayutthaya'nın kendi yerleşim penceresinde (1351-03-04) ve Lopburi geçişinde kalır. | ÖNCEKİ TUR (geçersiz kılındı): HAKEMLİ KARAR (UMIT-1115 Çinhindi denetimi): Ayutthaya kuruluşu 1350 → 1351-03-04 (Jülyen; 1582 öncesi kaynak günü). Çelişen kaynaklar: TDV «Tayland» (1350, yalnız yıl), G. Coedès, The Indianized States of Southeast Asia (1968) (1350), W. A. R. Wood, A History of Siam (1924) (1350). Teyit edenler (üç bağımsız akademik kaynak, açıldı, okundu): (1) Chris Baker & Pasuk Phongpaichit, A History of Ayutthaya (Cambridge University Press, 2017), böl. 2 «Ayutthaya Rising»: «The date of establishing the city in the chronicle is equivalent to March 4, 1351» ve «The Thai chronicles report that Ayutthaya was founded … in 1351»; (2) Michael Vickery, review article, Journal of the Siam Society 67/2 (1979): «Ayudhya … suddenly founded in 1351» ve «cula 712, traditional date of the founding of Ayudhya» (712 = 1351); (3) Charnvit Kasetsiri, «Ayudhya: Capital-Port of Siam and its Chinese Connection», Journal of the Siam Society 80/1 (1992): «Ayudhya, founded in 1351»; «King Uthong ruled … (1351-1369)». Gün: Luang Prasoet kroniği «712 … Friday, the sixth waning day of the fifth month» = Jülyen 4 Mart 1351; hesaplanan hafta günü Cuma ✓ (kronik metniyle tutarlı). Gün tek kaynakta açık yazıyor (Baker-Pasuk); yıl üç kaynakta. Gerekçe: TDV günü yalnız yıl veriyor, üç bağımsız akademik kaynak 1351'de birleşiyor ve atlasın kendi Ayutthaya yerleşim penceresi zaten 1351-03-04 idi; önceki künye genişletmesi (f 1350) yalnız Nakhon Pathom penceresine uymak içindi. (Nakhon Pathom penceresi Ayutthaya çekirdek bölgesi sayıldı, BEYANLI YAKLAŞIKLIK.) ESKİ NOT (geçersiz): Kaynak Ayutthaya’nın kuruluşunu 1350 verir (Coedès; Wood); künye düzeltme önerisi 1350.",
+  "ic_not": "KASA HAKEMLİ KARARI (UMIT-1115 ikinci tur): gün TEK KAYNAK: Baker-Pasuk, A History of Ayutthaya (CUP 2017) «equivalent to March 4, 1351» (Luang Prasoet kroniği, hesaplanan hafta günü Cuma ✓) — ikinci bağımsız akademik kaynak bulunamadı: Vickery JSS 67 (1979) tam metni okundu, yalnız «cula 712, traditional date» / «1351» yılını verir, gün yok ve aynı kronik geleneğine dayanır (Baker-Pasuk'tan bağımsız gün teyidi sayılmaz); Charnvit JSS 80 (1992) yalnız 1351; Wyatt/Coedès-Fr/Cushman okunmadı. Bu yüzden künye f yıl hassasiyetinde 1351-01-01. YIL 1351 üç kaynakta (Baker-Pasuk, Vickery, Charnvit) TDV/Coedès/Wood 1350'ye karşı. Gün adayı 4 Mart 1351 yalnız Ayutthaya'nın kendi yerleşim penceresinde (1351-03-04) ve Lopburi geçişinde kalır. | ÖNCEKİ TUR (geçersiz kılındı): HAKEMLİ KARAR (UMIT-1115 Çinhindi denetimi): Ayutthaya kuruluşu 1350 → 1351-03-04 (Jülyen; 1582 öncesi kaynak günü). Çelişen kaynaklar: TDV «Tayland» (1350, yalnız yıl), G. Coedès, The Indianized States of Southeast Asia (1968) (1350), W. A. R. Wood, A History of Siam (1924) (1350). Teyit edenler (üç bağımsız akademik kaynak, açıldı, okundu): (1) Chris Baker & Pasuk Phongpaichit, A History of Ayutthaya (Cambridge University Press, 2017), böl. 2 «Ayutthaya Rising»: «The date of establishing the city in the chronicle is equivalent to March 4, 1351» ve «The Thai chronicles report that Ayutthaya was founded … in 1351»; (2) Michael Vickery, review article, Journal of the Siam Society 67/2 (1979): «Ayudhya … suddenly founded in 1351» ve «cula 712, traditional date of the founding of Ayudhya» (712 = 1351); (3) Charnvit Kasetsiri, «Ayudhya: Capital-Port of Siam and its Chinese Connection», Journal of the Siam Society 80/1 (1992): «Ayudhya, founded in 1351»; «King Uthong ruled … (1351-1369)». Gün: Luang Prasoet kroniği «712 … Friday, the sixth waning day of the fifth month» = Jülyen 4 Mart 1351; hesaplanan hafta günü Cuma ✓ (kronik metniyle tutarlı). Gün tek kaynakta açık yazıyor (Baker-Pasuk); yıl üç kaynakta. Gerekçe: TDV günü yalnız yıl veriyor, üç bağımsız akademik kaynak 1351'de birleşiyor ve atlasın kendi Ayutthaya yerleşim penceresi zaten 1351-03-04 idi; önceki künye genişletmesi (f 1350) yalnız Nakhon Pathom penceresine uymak içindi. (Nakhon Pathom penceresi Ayutthaya çekirdek bölgesi sayıldı, BEYANLI YAKLAŞIKLIK.) ESKİ NOT (geçersiz): Kaynak Ayutthaya’nın kuruluşunu 1350 verir (Coedès; Wood); künye düzeltme önerisi 1350. | GD-ASYA-0101: 1351-01-01 → 1351-03-04 (künye ayutthaya hakem kararı; gün tek kaynak)",
  },
  { "kimlik":"m-008453","toprak":true, 
   "t": "1350-01-01",

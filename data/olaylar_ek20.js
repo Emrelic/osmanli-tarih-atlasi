@@ -494,19 +494,19 @@ window.OLAYLAR_EK20 = [
   d:"Üç yıllık yönetimin ardından Danimarka 1715'te Bremen ve Verden dükalıklarını para karşılığında Hannover Elektörlüğü'ne devretti. İsveç devri 1719'da Hannover ile yaptığı barışla kabul etti.",
   kaynak:"Niedersächsisches Landesarchiv, Abt. Stade, Arcinsys, Rep. 5a „Schwedisches Regierungsarchiv“ bestand tanıtımı (https://www.arcinsys.niedersachsen.de/arcinsys/detailAction?detailid=b4192, okundu 30.12.2026): 1645 ilkbaharında İsveç fethi ve Stade'de hükümet; 1648 Osnabrück ile İsveç'e; 1712 yazında Danimarka fethi; 1715'te bedel karşılığı Hannover'e; 1719 barışlarıyla kesinleşme" },
 // gezi-b 30.12.2026: Batı Cava
-{ kimlik:"m-930104","toprak":true, bolge:3, t:"1579-01-01", gun:"1579", kesinlik:"yil", taraflar:["sunda-pajajaran", "banten-sultanligi"],
+{ kimlik:"m-930104","odak_yer":["Pakuan Pajajaran (Bogor)","Bandung"],"ic_not":"GD-ASYA-0101: Pakuan Pajajaran, Ciaruteun yazıtı yer alanına eklendi (aynı kırılma); metinde anılmayabilirler. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":true, bolge:3, t:"1579-01-01", gun:"1579", kesinlik:"yil", taraflar:["sunda-pajajaran", "banten-sultanligi"],
   b:"Banten Pakuan'ı aldı; Sunda (Pajajaran) Krallığı sona erdi",
   tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis",
   etiket:["konu-siyasi"],
-  yer:"Bandung", yer_id:"Bandung",
+  yer:"Bandung, Pakuan Pajajaran, Ciaruteun yazıtı", yer_id:"Bandung",
   d:"Banten hükümdarı Molana Yusuf 1579 dolaylarında Pajajaran'ın başkenti Dayeuh Pakuan'ı aldı; Sunda Krallığı ortadan kalktı. Priangan yaylasında Sumedang Larang beyliği kaldı.",
   kaynak:"devletler.js sunda-pajajaran künyesi (Ricklefs, A History of Modern Indonesia since c.1200; TDV bentem) · D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 302-303: Panembahan Yusuf (1570-1580) Pajajaran hanedanına son verdi" },
 
-{ kimlik:"m-930105","toprak":true, bolge:3, t:"1620-01-01", gun:"1620", kesinlik:"yil", taraflar:["mataram-sultanligi"],
+{ kimlik:"m-930105","ic_not":"GD-ASYA-0101: Pakuan Pajajaran, Ciaruteun yazıtı yer alanına eklendi (aynı kırılma); metinde anılmayabilirler. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":true, bolge:3, t:"1620-01-01", gun:"1620", kesinlik:"yil", taraflar:["mataram-sultanligi"],
   b:"Sumedang hükümdarı Mataram'a tabi oldu; Priangan Mataram'a bağlandı",
   tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis",
   etiket:["konu-siyasi"],
-  yer:"Bandung", yer_id:"Bandung",
+  yer:"Bandung, Pakuan Pajajaran, Ciaruteun yazıtı", yer_id:"Bandung",
   d:"Sumedang hükümdarı Raden Suriadiwangsa 1620'de Sultan Agung'a tabi oldu. Bandung'dan Tasikmalaya'ya uzanan Priangan yaylası böylece Mataram Sultanlığı'na bağlandı.",
   kaynak:"AMERTA (BRIN) 40/2, 2022, s.179-192 (ejournal.brin.go.id/amerta/article/download/119/569/4060): Priangan'da Mataram devri Sumedang hükümdarı Suriadiwangsa'nın 1620'de Sultan Agung'a tabi olmasıyla başlar" },
 
