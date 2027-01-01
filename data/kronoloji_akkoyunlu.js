@@ -472,11 +472,6 @@ window.KRONOLOJI_AKKOYUNLU = [
 
 // ───────────────────────── SON ON ÜÇ YIL (1501-1514)
 
-{ kimlik:"m-010392","toprak":false,  t:"1503-01-01", b:"Murad, Hemedan yakınında yenildi", gun:"H. 909 / 1503", ic_not_gun:"H. 909 / 1503 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
-  onem:4, dunya:1, kapsam:"dis", etiket:["askeri","savas","safevi","toprak-kayip","konu-askeri"],
-  yer_id:"Hemedan",
-  d:"909 (1503) yılında Akkoyunlu hükümdarı Murad, Hemedan yakınlarında Safevîler karşısında yenildi. Batı İran'daki son direniş kırıldı; hanedan artık yalnız Irak'ta tutunabiliyordu.",
-  kaynak:"akkoyunlular" },
 
 { kimlik:"m-010420","toprak":false,  t:"1505-01-01", b:"Elvend öldü", gun:"H. 911 / 1505", ic_not_gun:"H. 911 / 1505 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["olum","hanedan","konu-kisiler","konu-hanedan"],

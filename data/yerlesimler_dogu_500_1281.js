@@ -14,7 +14,7 @@ window.YERLESIMLER_DOGU_500_1281 = [
   "not": "kur YAZILMADI (Yarlung vadisinin ilk tarihli tanığı yok). Seçim: Yarlung vadisinin ana yerleşimi (Nêdong/Tsetang, 29.25N 91.78E). Chingwa Taktse (Chongye vadisi, ~12 km GB) ve Yumbu Lagang kalesi vadiye aittir, ayrı nokta açılmadı."
  },
  {
-  "ad": "Leshou (Xianxian)",
+  "ad": "Leshou (Xianxian)","ic_not":"SAVAS-ISGAL-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","isg":[{"f":"1938-01-01","t":"1945-10-10","d":"meiji-japonya","kaynak":"China Year Book 1939, bl. XV (archive.org/details/china-year-book-1939, okundu): Japonlar 1938 başında Hebei'yi elinde tutuyordu; BEYANLI YAKLAŞIKLIK: yerin kendi günü okunmadı, tanıklığın tarihi yazıldı · bitiş GÜN KOMŞUDAN: Baoding (BEYANLI YAKLAŞIKLIK) · bitiş: Çin Devlet Arşivleri İdaresi, 中国受降档案, https://www.saac.gov.cn/zt/2014-09/01/content_64981.htm (Kuzey Çin teslimi, 10 Ekim 1945) · BEYANLI YAKLAŞIKLIK: bitiş günü bölge teslim töreninden (Pekin)","kesinlik":{"f":"yil","t":"gun"}}],
   "tur": "sehir",
   "lat": 38.1902,
   "lon": 116.1205,
@@ -336,7 +336,7 @@ window.YERLESIMLER_DOGU_500_1281 = [
   "kaynak": "koordinat çift tanık: GeoNames (cities1000.txt) geonameid 1608534 Nakhon Pathom 13.81960, 100.04427 + OpenStreetMap Nominatim node 1564681078 'นครปฐม' 13.83415, 100.05028 (aralarında ~1,9 km); Pleiades'te kapsam yok. Antik merkez (Phra Pathom Chedi) bugünkü şehirle aynı kabul edildi."
  },
  {
-  "ad": "Halin (Hanlin)","isg":[{"f":"1885-11-28","t":"1886-01-01","d":"ingiltere","kaynak":"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), bl. 34: Mandalay'ın düşüşünden 1 Ocak 1886 ilhakına dek işgal · 28 Kasım 1885 Mandalay'ın günüdür, bu yere varış günü okunmadı · BEYANLI YAKLAŞIKLIK · gezi 30.12.2026"}],
+  "ad": "Halin (Hanlin)","ic_not":"SAVAS-ISGAL-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","isg":[{"f":"1885-11-28","t":"1886-01-01","d":"ingiltere","kaynak":"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), bl. 34: Mandalay'ın düşüşünden 1 Ocak 1886 ilhakına dek işgal · 28 Kasım 1885 Mandalay'ın günüdür, bu yere varış günü okunmadı · BEYANLI YAKLAŞIKLIK · gezi 30.12.2026"},{"f":"1942-05-02","t":"1945-01-10","d":"meiji-japonya","kaynak":"GÜN KOMŞUDAN: Shwebo (BEYANLI YAKLAŞIKLIK) · M. H. Williams, Chronology 1941-1945 (U.S. Army in World War II; ibiblio.org/hyperwar, okundu), 10 Ocak 1945: «Shwebo falls»"}],
   "tur": "sehir",
   "lat": 22.4506,
   "lon": 95.8125,

@@ -3813,3 +3813,18 @@ m-000697: Nisan 330 · m-019547: Mayıs MÖ 330 (m-000696'nın metni de Mayıs d
 
 ## Ç-IKIZ5-0101-2 (Muş'un Rus işgalinden ilk geri alınışı, 1 Ocak 2027)
 m-017151: 7 Ağustos 1916 (8 Ağustos da geçer) · m-017147: 26 Temmuz 1916. İki gün arasında 12-13 gün vardır; Rumî/Milâdî takvim farkı olabilir, doğrulanmadı. KARAR: AÇIK; kaynaklar bu turda açılmadı, maddeler birleştirilmedi.
+
+## Ç-SAVAS-ISGAL-0101-1 (Laon'un işgali 1914, 1 Ocak 2027)
+Principal Events 1914-1918 (HMSO 1922): 30 Ağustos 1914 · kayıttaki il idaresi günü: 2 Eylül 1914. Bitişte (13 Ekim 1918) ikisi birleşir. KARAR: AÇIK; haritada 2 Eylül kaldı, üçüncü kaynak okunmadı.
+
+## Ç-SAVAS-ISGAL-0101-2 (Bulgarların Dobruca'dan çıkışı 1918, 1 Ocak 2027)
+Principal Events 1914-1918: son Bulgar birlikleri 3 Aralık 1918'de çıktı · FRUS 1919 (kayıttaki aktarım): idare en geç Köstence 8, Silistre 18, Dobriç 23 Aralık'ta çekilecek (son süre). KARAR: AÇIK; haritada son süre günleri kaldı (askerin çıkışı ile idarenin devri ayrı olabilir).
+
+## Ç-SAVAS-ISGAL-0101-3 (Hırvatistan'daki Alman-İtalyan işgal hattı 1941, 1 Ocak 2027)
+Dizdar 2005: Samobor-Glina-Dvor-Jajce-Fojnica-Višegrad · DA Pam 20-243 (1954): Višegrad-Saraybosna-Banja Luka ve kuzeyi. KARAR: Dizdar'ın hattı (yer yer sayar); Saraybosna, Yayça, Bosna Novi'si ve Vişegrad hattın üzerinde sayılıp Alman bölgesinde gösterildi (beyanlı).
+
+## Ç-SAVAS-ISGAL-0101-4 (Moskova garnizonunun teslimi 1612, 1 Ocak 2027)
+Nisbet Bain 1908, s. 185: 22 Ekim 1612 (Jülyen; 1 Kasım) · Bol'shaya rossiyskaya entsiklopediya (arama özeti): 22 Ekim Kitay-gorod'un alınışı, garnizonun teslimi 27 Ekim (6 Kasım). KARAR: AÇIK; haritada 6 Kasım kaldı, üçüncü kaynak okunmadı.
+
+## Ç-SAVAS-ISGAL-0101-5 (Yueyang'ın alınışı 1938, 1 Ocak 2027)
+Japan Year Book 1939-40, günlük: 11 Kasım 1938 · China Year Book 1939: 12 Kasım. KARAR: AÇIK; haritada 11 Kasım kaldı, üçüncü kaynak okunmadı.

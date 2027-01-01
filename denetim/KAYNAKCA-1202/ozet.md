@@ -2,18 +2,18 @@
 
 ```
 {
- "toplam": 22229,
+ "toplam": 22262,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 87,
  "guvensiz": 55,
- "taninmayan": 3895,
- "guvenli": 13669,
- "ikincil": 4521,
+ "taninmayan": 3926,
+ "guvenli": 13665,
+ "ikincil": 4527,
  "kaynakliMadde": 0,
- "madde": 21987,
- "kaynak": 18393,
+ "madde": 22020,
+ "kaynak": 18418,
  "hashCarpisma": 1,
  "cipak": 961,
  "tdv": 1561,
@@ -27,7 +27,7 @@ En çok geçen 25 kaynak:
 1. TDV İslâm Ansiklopedisi, «selcuklular» — 193 parça
 2. archive.org/details/theindianizedstatesofsoutheastasia — 164 parça
 3. Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968) — 143 parça
-4. Riasanovsky & Steinberg, A History of Russia — 140 parça
+4. Riasanovsky & Steinberg, A History of Russia — 138 parça
 5. TDV İslâm Ansiklopedisi, «bizans» — 136 parça
 6. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 — 113 parça
 7. Cambridge Medieval History III (1922), Germany and the Western Empire — 99 parça

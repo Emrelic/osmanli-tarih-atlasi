@@ -2712,6 +2712,7 @@ KRONOLOJI_RUSYA_SSCB	1999-10-01	Rus kara birlikleri Çeçenistan'a girdi (İkinc
 KRONOLOJI_RUSYA_SSCB	2022-09-30	Rusya dört Ukrayna bölgesini ilhak ettiğini ilan etti	okundu): Kremlin'in St. George Salonu'nda dört bölgenin katılım töreni
 KRONOLOJI_RUSYA_SSCB	2022-09-30	Rusya dört Ukrayna bölgesini ilhak ettiğini ilan etti	kınamalar 30 Eylül'de
 KRONOLOJI_SAFEVI	1507-01-01	Diyarbekir ve yöresi Safevîlere bağlandı — Dulkadıroğlu Alâüddevle Bey'e karşı sefer	daha önce devlet kaydında 1503-01-01 "Diyarbekir, Bağdat ve Musul ele geçirildi" yazılıydı, kaynaksız, YILI yanlıştı
+KRONOLOJI_SAFEVI	1545-01-01	Hümâyun Safevî desteğiyle Kandehar'ı aldı	noktanın kaydındaki alıntı)
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1622-01-01	VOC Penghu'yu (Pescadores) ele geçirip Fengguiwei'de kale kurdu; Ming'den Fujian limanlarını ticarete açmasını istedi	ikincil arama özetleri yalnız yönlendirme
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1622-01-01	VOC Penghu'yu (Pescadores) ele geçirip Fengguiwei'de kale kurdu; Ming'den Fujian limanlarını ticarete açmasını istedi	gün bulunamadı.
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1680-01-01	Zheng kuvvetleri Xiamen ve Kinmen'den çekildi; iki ada Qing'e geçti, Tungning Tayvan'la sınırlı kaldı	akademik teyit aranacak
@@ -3442,12 +3443,8 @@ KRONOLOJI_SINIR_BENELUX	1944-09-09	Alman işgalinin sonu: Hasselt kurtarıldı	�
 KRONOLOJI_SINIR_BENELUX	1944-09-09	Alman işgalinin sonu: Hasselt kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-09-08	Alman işgalinin sonu: Liège, Sint-Truiden kurtarıldı	«De bevrijding, een wedren 2-12 september 1944» (Belçika Savunma Bakanlığı yayını
 KRONOLOJI_SINIR_BENELUX	1944-09-08	Alman işgalinin sonu: Liège, Sint-Truiden kurtarıldı	SINIR-BENELUX
-KRONOLOJI_SINIR_BENELUX	1944-09-11	Eupen kurtarıldı	ikincil
-KRONOLOJI_SINIR_BENELUX	1944-09-11	Eupen kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-09-12	Alman işgalinin sonu: Brugge kurtarıldı	«De bevrijding, een wedren 2-12 september 1944» (Belçika Savunma Bakanlığı yayını
 KRONOLOJI_SINIR_BENELUX	1944-09-12	Alman işgalinin sonu: Brugge kurtarıldı	SINIR-BENELUX
-KRONOLOJI_SINIR_BENELUX	1944-09-12	Malmedy kurtarıldı	ikincil
-KRONOLOJI_SINIR_BENELUX	1944-09-12	Malmedy kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-09-14	Alman işgalinin sonu: Maastricht kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-09-20	Alman işgalinin sonu: Nijmegen kurtarıldı	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1944-11-06	Alman işgalinin sonu: Middelburg kurtarıldı	SINIR-BENELUX
@@ -5536,6 +5533,8 @@ OLAYLAR_EK16	1945-05-08	Norveç'teki Alman kuvvetleri teslim oldu; kral 7 Hazira
 OLAYLAR_EK16	1945-05-08	Oniki Ada'da İngiliz askerî idaresi kuruldu	/394
 OLAYLAR_EK16	1945-05-08	Oniki Ada'da İngiliz askerî idaresi kuruldu	/395)
 OLAYLAR_EK16	1794-11-04	Praga katliamı — Varşova'nın düşüşü	dzieje.pl (PAP ve Muzeum Historii Polski), «Czerwona od krwi Wisła. 230 lat temu wojska rosyjskie dokonały rzezi warszaw
+OLAYLAR_EK16	1945-05-05	Danimarka'daki Alman işgali sona erdi; Bornholm'u Sovyetler aldı	aynı eser, Mayıs 1945 (45-05.htm, okundu)
+OLAYLAR_EK16	1945-03-09	Japonya Çinhindi'nde Fransız yönetimini devirdi	kaydı Saygon ve Hanoi dilimlerinde), bl. 1: Japonlar 9 Mart 1945’te Fransız yönetimini silahsızlandırıp idareye el koydu
 OLAYLAR_EK17	1534-06-01	Kars'ın kuzeyi ve doğusu: Arpaçay ve Digor Osmanlı idaresinde	kars (Şüregel
 OLAYLAR_EK17	1534-06-01	Kars'ın kuzeyi ve doğusu: Arpaçay ve Digor Osmanlı idaresinde	940/1534 adıyla
 OLAYLAR_EK17	1534-06-01	Kars'ın kuzeyi ve doğusu: Arpaçay ve Digor Osmanlı idaresinde	irakeyn-seferi (ay)

@@ -1,8 +1,8 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 4484,
-  "silinen": 3160,
+  "madde": 4528,
+  "silinen": 3166,
   "kunye": 125
  },
  "maddeler": [
@@ -21578,6 +21578,18 @@
    "d": "TDV İslâm Ansiklopedisi'nin Safevîler ve Akkoyunlular maddelerine göre Erdebil tekkesinin genç şeyhi İsmail, Anadolu'daki Kızılbaş müridlerinden kurduğu orduyla Temmuz–Ağustos 1501'de Nahcıvan yöresindeki Şerur'da Akkoyunlu Sultanı Elvend'i ağır bir yenilgiye uğrattı; Elvend Diyarbekir'e kaçıp orada hüküm sürmeyi sürdürdü, İsmail, Akkoyunlu'nun başkenti ve Azerbaycan'ın merkezi Tebriz'e girip tahta oturdu ve on iki imam Şiîliğini resmî mezhep ilan etti. Böylece hem Akkoyunlu hâkimiyeti hem de bölgenin İlhanlı-sonrası beylikler dönemi kapandı; iki asrı aşkın sürecek Safevî Devleti kuruldu."
   },
   {
+   "kimlik": "m-010386",
+   "dosya": "data/olaylar_ek11.js",
+   "t": "1503-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "d": "Akkoyunlu tahtının ikinci iddiacısı Sultan Murad, Şah İsmâil'e karşı Hemedan yakınlarında yapılan savaşta ağır bir yenilgiye uğradı ve Bağdat'a kaçtı. Bu tek savaşla Irâk-ı Acem, Fars ve Kirman bölgeleri Safevî idaresine girdi. Akkoyunlu Devleti'nin çözülüşünün en büyük tek adımı budur — Tebriz'in kaybı hânedanı başkentsiz bırakmıştı, Hemedan yenilgisi İran'daki topraklarını da elinden aldı; Akkoyunlu kolları Diyarbekir'de ve Bağdat'ta birkaç yıl daha tutundu."
+  },
+  {
    "kimlik": "m-010426",
    "dosya": "data/kronoloji_dogu_afrika.js",
    "t": "1505-08-14",
@@ -22350,14 +22362,21 @@
   {
    "kimlik": "m-011119",
    "dosya": "data/kronoloji_safevi.js",
-   "t": "1545-04-01",
+   "t": "1545-01-01",
    "alanlar": [
-    "d"
+    "b",
+    "d",
+    "gun"
    ],
    "dal": [
+    "SAVAS-ISGAL-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Hümâyun'a verilen askerî destek karşılığında Kandehar kalesi Bâbürlü hâkimiyetine bırakıldı; şehir bundan sonraki bir asır içinde Safevî-Bâbürlü arasında birkaç kez daha el değiştirecekti."
+   "eski_t": "1545-04-01",
+   "eski_b": "Kandehar'ın Bâbürlülere devri",
+   "b": "Hümâyun Safevî desteğiyle Kandehar'ı aldı",
+   "d": "Hümâyun, Şah Tahmasb'ın verdiği orduyla 952 (1545) yılında Kandehar'ı aldı. Yardımın karşılığı olarak kenti Safevîlere bıraktı, kısa süre sonra geri aldı; kent Bâbürlülerde kaldı.",
+   "gun": "1545"
   },
   {
    "kimlik": "m-011138",
@@ -22990,6 +23009,19 @@
    "d": "Kendi generallerinden Akechi Mitsuhide'nin ani baskınında Nobunaga, kaldığı Honnō-ji tapınağını ateşe verip intihar etti; mirası ve birleşme sürecinin liderliği kısa sürede en yetenekli komutanı Toyotomi Hideyoshi'ye geçecekti."
   },
   {
+   "kimlik": "m-011752",
+   "dosya": "data/kronoloji_safevi.js",
+   "t": "1585-09-25",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "eski_t": "1585-09-21",
+   "gun": "Eylül 1585"
+  },
+  {
    "kimlik": "m-011755",
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1586-10-15",
@@ -23573,6 +23605,18 @@
    ],
    "d": "Üçüncü şogun Iemitsu'nun 1635'te yenilenen buke shohatto ile getirdiği bu sistem, bütün daimyoları yılın belirli sürelerini Edo'da geçirmeye ve ailelerini orada rehin bırakmaya zorladı. Daimyoların hem iktisadi gücünü (sürekli yol ve konaklama masrafı) hem de isyan kapasitesini kırdı; Edo-eyalet yolları boyunca büyük bir iç ticaret ve konaklama ekonomisi doğurdu.",
    "yer": "Edo"
+  },
+  {
+   "kimlik": "m-012345",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1635-08-08",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "d": "28 Mart 1635'te İstanbul'dan hareket eden IV. Murad, 28-29 Temmuz'da Revan'ı kuşattı ve 8 Ağustos'ta kaleyi teslim aldı; ardından boşaltılmış Tebriz'e girerek şehri tahrip ettirdi. Padişah, zaferin anısına Topkapı Sarayı'nda Revan Köşkü'nü inşa ettirdi. Seferde orduya padişahın kendisi kumanda etti. Osmanlı ordusu çekilince Şah Safî Revan'ı kuşattı ve 1636 baharında geri aldı."
   },
   {
    "kimlik": "m-012367",
@@ -33198,21 +33242,26 @@
     "d"
    ],
    "dal": [
+    "SAVAS-ISGAL-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Müttefikler 11 Eylül 1944'te Eupen'i kurtardı (Malmedy 12 Eylül); bölge Belçika yönetimine döndü."
+   "d": "Amerikan 3. Zırhlı Tümeni 11 Eylül 1944'te Eupen'i aldı. 1940'ta Almanya'ya katılan bölge Belçika yönetimine döndü."
   },
   {
    "kimlik": "m-018369",
    "dosya": "data/kronoloji_sinir_benelux.js",
-   "t": "1944-09-12",
+   "t": "1944-09-11",
    "alanlar": [
-    "d"
+    "d",
+    "gun"
    ],
    "dal": [
+    "SAVAS-ISGAL-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Malmedy 12 Eylül 1944'te kurtarıldı (Ocak 1945'te Ardennes taarruzundan sonra ikinci kez)."
+   "eski_t": "1944-09-12",
+   "d": "Amerikan 4. Süvari Grubu Eylül 1944'te, en geç ayın 11'inde Malmedy'yi aldı.",
+   "gun": "en geç 11 Eylül 1944"
   },
   {
    "kimlik": "m-018374",
@@ -33408,11 +33457,12 @@
     "d"
    ],
    "dal": [
+    "SAVAS-ISGAL-0101",
     "BALKAN-DOGU-0101"
    ],
    "eski_b": "Bratislava'nin Sovyetlerce alinmasiyla Slovak Cumhuriyeti coktu, Slovakya Cekoslovakya'ya dondu (Kosice hukumeti)",
    "b": "Bratislava'nın Sovyetlerce alınmasıyla Slovak Cumhuriyeti çöktü, Slovakya Çekoslovakya'ya döndü (Košice hükûmeti)",
-   "d": "Kızıl Ordu 4 Nisan 1945'te Bratislava'yı aldı; Košice'de kurulan Beneš hükûmeti 5 Nisan'da programını ilan ederek Slovakya'yı Çekoslovak devletine geri bağladı. Komárno, Nitra, Levice, Prešov gibi merkezler de Nisan'da Slovak Devleti'nin elinden çıktı."
+   "d": "Kızıl Ordu 4 Nisan 1945'te Bratislava'yı aldı ve Slovak Devleti çöktü. Nitra 31 Mart'ta, Trnava 1 Nisan'da kurtarılmıştı; kuzeyde Žilina 30 Nisan'a dek Alman elinde kaldı."
   },
   {
    "kimlik": "m-018445",
@@ -33443,6 +33493,18 @@
    "b": "Mussolini yakalanıp idam edildi; Salò Cumhuriyeti çöktü",
    "d": "25 Nisan 1945 genel ayaklanma sonrası Salò Cumhuriyeti çözüldü; Mussolini 28 Nisan'da partizanlarca idam edildi, Alman kuvvetleri 29 Nisan'da Caserta'da teslim oldu (2 Mayıs'ta yürürlük), Cumhuriyetin savunma bakanı Graziani 1 Mayıs'ta kalan güçlere silah bırakmayı emretti. Salò Cumhuriyeti'nin çöküşüyle Salò, Milano, Torino, Cenova, Venedik, Verona, Bolonya ve öteki kuzey İtalya şehirleri İtalya'ya döndü.",
    "yer": "Salo, Milano, Torino, Cenova, Venedik, Verona, Bolonya, Pinerolo, Savona, Finale Ligure, La Spezia, Chioggia, Vicenza, Treviso, Rovigo, Reggio nell'Emilia"
+  },
+  {
+   "kimlik": "m-018455",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1945-04-30",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "d": "Moravya-Ostrava harekâtında Kızıl Ordu 22 Nisan 1945'te ağır hasarlı Opava'yı, 30 Nisan'da Ostrava'yı, 3 Mayıs'ta Karviná'yı aldı. Çek Silezyası yeniden Çekoslovakya'ya bağlandı; Zaolzie 1920 sınırına döndü. Slovakya'da Žilina da 30 Nisan'da kurtarıldı."
   },
   {
    "kimlik": "m-018462",
@@ -50564,6 +50626,18 @@
    "d": "Plevne’nin düşüşünden sonra yeniden savaşa giren Sırbistan, Aralık 1877’de Niş’i kuşattı. Çevredeki tabyaları yitiren Halil Paşa kapitülasyonu imzaladı; Sırplar 11 Ocak 1878’de kaleye girdi, garnizon silahlarını bırakıp ayrıldı. Sırp birlikleri 19 Ocak’ta Kurşunlu’ya, 31 Ocak’ta İvranye’ye yerleşti. Şehirler hukuken Berlin Antlaşması’yla Sırbistan’a geçti."
   },
   {
+   "kimlik": "m-959167",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1945-03-30",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "d": "Tuna'nın kuzeyindeki bu kentler 1938'den beri Macaristan'daydı. Uyvar bir gün önce alınmıştı; Bratislava yönündeki ilerleyiş Somorja'nın bulunduğu ovadan geçti ve 4 Nisan'da kente ulaştı. Slovak Devleti'ndeki Nitra 31 Mart'ta alındı."
+  },
+  {
    "kimlik": "m-959300",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1704-07-24",
@@ -55777,6 +55851,747 @@
    "d": "Kanada 2. Tümeni 2 Ekim 1944'te Anvers'in kuzeyinde taarruza geçti. 6. Tugay 4 Ekim'de Kapellen'i aldı; 5 Ekim'de Putte düştü ve birlikler Hollanda sınırını geçti. Kalmthout'un kuzeyindeki Dorp köyü 8 Ekim akşamı ele geçti.",
    "gun": "4 Ekim 1944",
    "yer": "Kapellen"
+  },
+  {
+   "kimlik": "m-981057",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1940-04-09",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Almanya Danimarka'yı işgal etti",
+   "d": "Alman donanmasının taşıdığı birlikler 9 Nisan 1940'ta Kopenhag, Esbjerg, Nyborg, Korsør ve Middelfart'a çıktı. Bornholm ertesi gün işgal edildi.",
+   "gun": "9 Nisan 1940",
+   "yer": "Kopenhag, Ribe, Viborg (Jutland), Aarhus, Aalborg, Odense, Kolding, Nykøbing (Falster), Padborg, Aabenraa, Sønderborg, Haderslev, Tønder, Læsø (Byrum), Anholt, Hvide Sande, Skjern, Tarm, Nymindegab, Ulfborg, Videbæk, Varde, Esbjerg, Holstebro, Rønne (Bornholm)"
+  },
+  {
+   "kimlik": "m-981058",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1945-05-05",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Danimarka'daki Alman işgali sona erdi; Bornholm'u Sovyetler aldı",
+   "d": "Kuzeybatı Almanya, Hollanda ve Danimarka'daki Alman kuvvetleri 4 Mayıs 1945'te Mareşal Montgomery'ye teslim oldu; teslim 5 Mayıs sabahı yürürlüğe girdi. Bornholm'daki garnizon Rønne ve Nexø'nün bombalanmasının ardından 9 Mayıs'ta Sovyet birliklerine teslim oldu.",
+   "gun": "5 Mayıs 1945",
+   "yer": "Kopenhag, Ribe, Viborg (Jutland), Aarhus, Aalborg, Odense, Kolding, Nykøbing (Falster), Padborg, Aabenraa, Sønderborg, Haderslev, Tønder, Læsø (Byrum), Anholt, Hvide Sande, Skjern, Tarm, Nymindegab, Ulfborg, Videbæk, Varde, Esbjerg, Holstebro, Rønne (Bornholm)"
+  },
+  {
+   "kimlik": "m-981059",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1946-04-05",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Son Sovyet askerleri Bornholm'dan ayrıldı",
+   "d": "Danimarka'nın adaya kendi birliklerini göndermesi üzerine Sovyetler Mart 1946'da çekilmeyi kabul etti. Son Sovyet askerleri 5 Nisan 1946'da Rønne limanından ayrıldı.",
+   "gun": "5 Nisan 1946",
+   "yer": "Rønne (Bornholm)"
+  },
+  {
+   "kimlik": "m-981060",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-04-17",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Hırvatistan ve Bosna Alman ve İtalyan işgal bölgelerine ayrıldı",
+   "d": "Yugoslavya 17 Nisan 1941'de teslim oldu. Hitler aynı ay Alman ve İtalyan işgal kuvvetlerinin bölgelerini Samobor, Glina, Dvor, Jajce, Fojnica ve Višegrad'dan geçen bir hatla ayırdı. Hattın kuzeyi Alman, güneyi İtalyan işgal bölgesi oldu.",
+   "gun": "17 Nisan 1941",
+   "yer": "Zagreb, Saraybosna, Banaluka, Ösek (Osijek), Varadin (Petrovaradin), Travnik, İzvornik (Zvornik), Yayça (Jajce), Srebrenik, Visoko, Varasd (Varaždin), Sisak, Kostayniçe (Kostajnica), Bosna Dubiçası (Bosanska Dubica), Bosna Novi'si (Bosanski Novi), Jasenovaç (Jasenovac), Bosna Brod'u (Bosanski Brod), Dimitrofça (Sremska Mitrovica), Bijeljina, Orašje, Vişegrad, Tuzla (Bosna), Karlofça, Salankamen, Mostar, Pag (Pago), Brakya (Brač), Hvar (Lesina), Foça (Foča), Livno (İhlevne), Dubrovnik, Knin, Sin (Sinj), Bihaç (Bihać), Koniçe (Konjic), Karlovac, Krupa (Bosanska Krupa), Ostrovica (Stara Ostrovica, Kulen Vakuf), Udbina, Gospić, Cetin (Cetingrad), Drežnik (Drežnik Grad), Metković, Imotski, Ston, Mokro, Kraljevica (Portorè), Trebinye, Bileća, Blagay, Ljubljana, Sušak (Rijeka doğu yakası), Kastav (Castua), Bakar (Buccari)"
+  },
+  {
+   "kimlik": "m-981061",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-08-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Slovak ayaklanması başladı, Alman birlikleri Slovakya'yı işgal etti",
+   "d": "Slovak direnişi 29 Ağustos 1944'te Tiso yönetimine karşı ayaklandı. Slovak makamları ayaklanmayı bastıramayınca Alman birlikleri ülkeye girdi. Ayaklanma ekim sonunda ezildi.",
+   "gun": "29 Ağustos 1944",
+   "yer": "Bratislava, Žilina (Zsolna), Eperjes (Prešov), Nitra (Nyitra), Trencsén (Trenčín), Poprad, Spišská Nová Ves"
+  },
+  {
+   "kimlik": "m-981062",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-10-23",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Hoogstraten kurtarıldı",
+   "d": "Almanlar 23 Ekim 1944'te Hoogstraten'ı bırakıp kuzeye çekildi. Gözetleme yeri olarak kullandıkları Azize Katerina Kilisesi'nin kulesini çekilirken havaya uçurdular.",
+   "gun": "23 Ekim 1944",
+   "yer": "Hoogstraten"
+  },
+  {
+   "kimlik": "m-981063",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-12-19",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Ardenler taarruzu: Almanlar Wiltz ve St. Vith'i geri aldı",
+   "d": "Alman taarruzu karşısında Amerikan 28. Tümeni 19 Aralık 1944'te Wiltz'i, 7. Zırhlı Tümen birlikleri 21 Aralık gecesi St. Vith'i bıraktı.",
+   "gun": "19 Aralık 1944",
+   "yer": "Wiltz, Winseler, St. Vith (Sankt Vith)"
+  },
+  {
+   "kimlik": "m-981064",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1945-01-22",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Wiltz yeniden kurtarıldı",
+   "d": "Amerikan 26. Tümeni ile 6. Süvari Grubu 21 Ocak 1945'te Wiltz'e girdi; kasabanın temizlenmesi ertesi gün bitti.",
+   "gun": "22 Ocak 1945",
+   "yer": "Wiltz, Winseler"
+  },
+  {
+   "kimlik": "m-981065",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-09-08",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Almanya İtalya'yı işgal etti",
+   "d": "İtalya'nın Müttefiklerle mütarekesi 8 Eylül 1943'te duyuldu. Alman birlikleri aynı gün İtalya'yı işgale başladı ve İtalyan ordusunu silahsızlandırdı.",
+   "gun": "8 Eylül 1943",
+   "yer": "Roma, Venedik, Milano, Torino, Cenova, Verona, Padova, Brescia, Bergamo, Sondrio, Chiavenna, Bormio, Mantova, Parma, Piacenza, Ferrara, Modena, Bolonya, Novara, Domodossola, Cuneo, Vicenza, Treviso, Rovigo, Reggio nell'Emilia, Savona, La Spezia, Finale Ligure, Pinerolo, Chioggia, Legnano, Salo, Pavia, Asti, Cremona, Vercelli, Ivrea, Casale, Alessandria, Salerno, Melfi, Foggia, Avellino, Napoli, Nola (Kampanya), Benevento, Aversa, Campobasso, Gaeta, Pontecorvo, Aricia (Ariccia), Tarquinia, Orbetello, L'Aquila, Volsinii (Orvieto), Spoleto, Elba, Perugia, Piombino, Siena, Montalcino, Volterra, Arezzo, Ancona, Sentinum (Sassoferrato), Livorno, Floransa, Sena Gallica (Senigallia), Urbino, Pisa, Lucca, Rimini, Zadar (Zara), Ravenna, Guastalla, Como, Brixen (Bressanone), Aosta, Belluno, Feltre, Trento, Cortina d'Ampezzo, Saluzzo, Tirol Kalesi (Tirolo)"
+  },
+  {
+   "kimlik": "m-981066",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-10-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Müttefikler Napoli'ye girdi",
+   "d": "Salerno çıkarmasının ardından Salerno 10 Eylül 1943'te alındı. Almanlar 27 Eylül'de Foggia'yı boşalttı. Avellino 30 Eylül'de, Napoli 1 Ekim'de, Benevento 3 Ekim'de, Campobasso 14 Ekim'de Müttefiklerin eline geçti.",
+   "gun": "1 Ekim 1943",
+   "yer": "Napoli, Salerno, Melfi, Foggia, Avellino, Nola (Kampanya), Benevento, Aversa, Campobasso"
+  },
+  {
+   "kimlik": "m-981067",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-06-04",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Müttefikler Roma'ya girdi",
+   "d": "Gaeta 19 Mayıs, Pontecorvo 24 Mayıs 1944'te alındı. Amerikan birlikleri 4 Haziran'da Roma'ya girdi. Tarquinia 9, Orvieto 14, Perugia 20 Haziran'da Almanlardan çıktı.",
+   "gun": "4 Haziran 1944",
+   "yer": "Roma, Gaeta, Pontecorvo, Aricia (Ariccia), Tarquinia, Orbetello, L'Aquila, Volsinii (Orvieto), Spoleto, Elba, Perugia"
+  },
+  {
+   "kimlik": "m-981068",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-07-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Müttefikler Siena, Arezzo, Ancona ve Livorno'yu aldı",
+   "d": "Piombino 25 Haziran, Siena 3 Temmuz, Arezzo 16 Temmuz 1944'te alındı. Polonya 2. Kolordusu 18 Temmuz'da Ancona'ya ulaştı; Livorno ertesi gün düştü. 13. Kolordu 4 Ağustos'ta Floransa'nın güney kesimine girdi.",
+   "gun": "18 Temmuz 1944",
+   "yer": "Ancona, Piombino, Siena, Montalcino, Volterra, Arezzo, Sentinum (Sassoferrato), Livorno, Floransa, Sena Gallica (Senigallia)"
+  },
+  {
+   "kimlik": "m-981069",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-09-05",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Müttefikler Pisa ve Lucca'yı aldı, Gotik Hat'ta çarpışmalar başladı",
+   "d": "Pisa 2 Eylül 1944'te, Lucca 5 Eylül'de alındı. Adriyatik kıyısında Yunan 3. Dağ Tugayı 21 Eylül'de Almanların çekildiği Rimini'ye girdi.",
+   "gun": "5 Eylül 1944",
+   "yer": "Pisa, Urbino, Lucca, Rimini"
+  },
+  {
+   "kimlik": "m-981070",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-12-04",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Kanada birlikleri Ravenna'yı aldı",
+   "d": "Kanada 1. Kolordusu 4 Aralık 1944'te Ravenna'yı aldı ve Lamone ırmağına ulaştı.",
+   "gun": "4 Aralık 1944",
+   "yer": "Ravenna"
+  },
+  {
+   "kimlik": "m-981071",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1945-04-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "İtalya'daki Alman orduları teslim oldu",
+   "d": "Müttefikler 21 Nisan 1945'te Bologna'ya, 26 Nisan'da Verona'ya, 27 Nisan'da Cenova'ya, 29 Nisan'da Venedik'e girdi; Milano partizanların elindeydi. İtalya'daki Alman ordularının temsilcileri 29 Nisan'da Caserta'da kayıtsız şartsız teslim belgesini imzaladı. Teslim 2 Mayıs'ta yürürlüğe girdi.",
+   "gun": "29 Nisan 1945",
+   "yer": "Milano, Bolonya, Modena, Ferrara, Guastalla, Reggio nell'Emilia, Parma, Verona, Cenova, Padova, Brescia, Piacenza, Vicenza, Alessandria, Como, Venedik, Torino, Treviso, Bergamo, Sondrio, Chiavenna, Bormio, Mantova, Novara, Domodossola, Cuneo, Rovigo, Savona, La Spezia, Finale Ligure, Pinerolo, Chioggia, Legnano, Salo, Pavia, Asti, Cremona, Vercelli, Ivrea, Casale, Brixen (Bressanone), Aosta, Belluno, Feltre, Trento, Cortina d'Ampezzo, Saluzzo, Tirol Kalesi (Tirolo)"
+  },
+  {
+   "kimlik": "m-981072",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-11-07",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Japonlar Çin Tepeleri'nde Falam ve Haka'yı aldı",
+   "d": "Japon birlikleri Burma'nın batısındaki Çin Tepeleri'nde 7 Kasım 1943'te Falam'ı, 11 Kasım'da Haka'yı aldı.",
+   "gun": "7 Kasım 1943",
+   "yer": "Falam, Haka (Hakha)"
+  },
+  {
+   "kimlik": "m-981073",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-10-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Hint tümeni Tiddim'e girdi, Çin Tepeleri geri alındı",
+   "d": "5. Hint Tümeni, yolu üzerindeki çarpışmaların ardından 18 Ekim 1944'te Tiddim'e direnişle karşılaşmadan girdi.",
+   "gun": "18 Ekim 1944",
+   "yer": "Tiddim, Falam, Haka (Hakha)"
+  },
+  {
+   "kimlik": "m-981074",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1945-07-31",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Müttefikler Taunggyi'yi aldı",
+   "d": "Şan Devletleri'nin merkezi Taunggyi'nin alındığı Temmuz 1945 sonunda bildirildi. Japonlar kenti 24 Nisan 1942'de almış, Çinliler ertesi gün geri almış, ama kent sonunda Japon işgalinde kalmıştı.",
+   "gun": "Temmuz 1945 sonu",
+   "yer": "Taunggyi, Kalaw"
+  },
+  {
+   "kimlik": "m-981075",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1945-03-09",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Japonya Çinhindi'nde Fransız yönetimini devirdi",
+   "d": "Japonlar 9 Mart 1945'te Çinhindi'ndeki Fransız garnizonlarını silahsızlandırıp yönetime el koydu. Japon komutanlığı Fransız birliklerinin olası bir Amerikan çıkarmasına katılmasından çekiniyordu.",
+   "gun": "9 Mart 1945",
+   "yer": "Phnom Penh, Angkor (Siem Reap), Oudong, Lovek (Longvek), Kratie, Kampot, Pursat, Kompong Cham, Stung Treng, Takeo, Kompong Thom, Svay Rieng, Luang Prabang, Vientiane, Xieng Khouang, Savannakhet, Muang Sing, Attapeu, Cao Bằng, Lạng Sơn, Nam Dinh, Son Tay, Ninh Binh, Bac Giang, Bac Ninh (Vu Ninh / Long Bien bolgesi)"
+  },
+  {
+   "kimlik": "m-981076",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1945-09-02",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Kamboçya ve Laos'ta Japon işgali sona erdi",
+   "d": "Japonya 2 Eylül 1945'te teslim belgesini imzaladı; Çinhindi'ndeki Japon kuvvetlerinin işgali de sona erdi.",
+   "gun": "2 Eylül 1945",
+   "yer": "Phnom Penh, Angkor (Siem Reap), Oudong, Lovek (Longvek), Kratie, Kampot, Pursat, Kompong Cham, Stung Treng, Takeo, Kompong Thom, Svay Rieng, Luang Prabang, Vientiane, Xieng Khouang, Savannakhet, Muang Sing, Attapeu"
+  },
+  {
+   "kimlik": "m-981077",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1938-01-19",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Japonlar Shandong demiryolunu ele geçirdi",
+   "d": "Tsinan ve Tsingtao'dan ilerleyen Japon kolları 19 Ocak 1938'de Shandong demiryolu üzerinde birleşti. 1938 başında Hebei'nin kentleri de Japonların elindeydi.",
+   "gun": "19 Ocak 1938",
+   "yer": "Jimo, Linzi, Daming, Leshou (Xianxian)"
+  },
+  {
+   "kimlik": "m-981078",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1938-02-17",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Japonlar Shanxi'nin güneyine indi ve Sarı Irmak'a ulaştı",
+   "d": "Japonlar Pekin-Hankou hattında 17 Şubat 1938'de Zhengzhou yakınında Sarı Irmak'ın kuzey kıyısına vardı. Başka kollar Shanxi'nin güneyinde ve batısında ırmağın doğusundaki kentlerin çoğunu aldı.",
+   "gun": "17 Şubat 1938",
+   "yer": "Pingyang (Linfen), Pingyao, Qi İlçesi (Zhaoge)"
+  },
+  {
+   "kimlik": "m-981079",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1938-11-11",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Japonlar Yueyang'ı (Yochow) aldı",
+   "d": "Wuhan'ın düşmesinin ardından ırmak boyunca ilerleyen Japonlar Dongting Gölü'nün girişindeki Yueyang'ı aldı.",
+   "gun": "11 Kasım 1938",
+   "yer": "Yueyang (Yuezhou)"
+  },
+  {
+   "kimlik": "m-981080",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1942-05-11",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Japonlar Yunnan'da Tengchong'u aldı",
+   "d": "Burma Yolu boyunca ilerleyen Japonlar 11 Mayıs 1942'de Yunnan'daki Tengchong'u (Tengyue) aldı.",
+   "gun": "11 Mayıs 1942",
+   "yer": "Tengyue (Tengchong)"
+  },
+  {
+   "kimlik": "m-981081",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1943-12-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Japonlar Changde'yi aldı, altı gün sonra yitirdi",
+   "d": "Japonlar 25 Kasım 1943'te Changde'ye girdi; sokak çarpışmalarının ardından kenti 3 Aralık'ta ele geçirdi. Çin birlikleri 9 Aralık'ta geri aldı.",
+   "gun": "3 Aralık 1943",
+   "yer": "Changde"
+  },
+  {
+   "kimlik": "m-981082",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-09-14",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Çin birlikleri Tengchong'u geri aldı",
+   "d": "Çin birlikleri 4 Ağustos 1944'te Tengchong surlarını aşıp kente girdi; kentin alınması 14 Eylül'de tamamlandı.",
+   "gun": "14 Eylül 1944",
+   "yer": "Tengyue (Tengchong)"
+  },
+  {
+   "kimlik": "m-981083",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1914-08-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Almanlar kuzey Fransa'yı işgal etti",
+   "d": "Longwy, Noyon, Cambrai ve Douai 26 Ağustos 1914'te Almanların eline geçti. Fransızlar 29 Ağustos'ta Arras'ı boşalttı; Almanlar 31 Ağustos'ta Amiens'e, 1 Eylül'de Soissons'a, 5 Eylül'de Reims'e girdi.",
+   "gun": "29 Ağustos 1914",
+   "yer": "Longwy, Douai, Noyon, Arras, Rethel, Amiens, Soissons, Reims"
+  },
+  {
+   "kimlik": "m-981084",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1914-09-13",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Almanlar Amiens, Soissons ve Reims'i boşalttı",
+   "d": "Marne Muharebesi'nin ardından Fransızlar 13 Eylül 1914'te Soissons ile Amiens'e döndü; Almanlar ertesi gün Reims'i boşalttı. Noyon 21 Eylül'de geri alındı, 25 Eylül'de yeniden düştü. Fransızlar 30 Eylül'de Arras'a girdi.",
+   "gun": "13 Eylül 1914",
+   "yer": "Amiens, Soissons, Reims, Noyon, Arras"
+  },
+  {
+   "kimlik": "m-981085",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1914-10-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Alman süvarisi Ypres'e girdi",
+   "d": "Alman süvarisi 3 Ekim 1914'te Ypres'e girdi. Gent'ten çekilen Müttefik birlikleri kente 13 Ekim'de yeniden yerleşti.",
+   "gun": "3 Ekim 1914",
+   "yer": "Ypres"
+  },
+  {
+   "kimlik": "m-981086",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1917-03-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Müttefikler Noyon ve Péronne'u aldı",
+   "d": "Almanlar geri çekilirken Müttefikler 18 Mart 1917'de Péronne ile Noyon'a girdi.",
+   "gun": "18 Mart 1917",
+   "yer": "Noyon"
+  },
+  {
+   "kimlik": "m-981087",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1918-03-25",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Almanlar Noyon'u yeniden aldı",
+   "d": "Alman taarruzunda Bapaume ve Péronne 24 Mart 1918'de, Noyon 25 Mart'ta düştü.",
+   "gun": "25 Mart 1918",
+   "yer": "Noyon"
+  },
+  {
+   "kimlik": "m-981088",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1918-05-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Almanlar Soissons'u yeniden aldı",
+   "d": "27 Mayıs 1918'de başlayan Aisne taarruzunda Almanlar 29 Mayıs'ta Soissons'a girdi; iki gün sonra Marne'a ulaştı.",
+   "gun": "29 Mayıs 1918",
+   "yer": "Soissons"
+  },
+  {
+   "kimlik": "m-981089",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1918-08-02",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Müttefikler Soissons'u geri aldı",
+   "d": "Müttefikler 2 Ağustos 1918'de Soissons'u, 29 Ağustos'ta Noyon'u geri aldı.",
+   "gun": "2 Ağustos 1918",
+   "yer": "Soissons, Noyon"
+  },
+  {
+   "kimlik": "m-981090",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1917-10-28",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Avusturya-Alman kuvvetleri Udine'yi aldı",
+   "d": "Avusturya-Alman kuvvetleri 28 Ekim 1917'de Udine ile Gorizia'yı aldı ve 11 Kasım'da Piave ırmağına ulaştı.",
+   "gun": "28 Ekim 1917",
+   "yer": "Udine, Cividale, Belluno, Feltre"
+  },
+  {
+   "kimlik": "m-981091",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1610-10-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Boyarlar Polonya askerini Kremlin'e aldı",
+   "d": "Klushino yenilgisinden sonra Çar Şuyskiy tahttan indirildi ve boyarlar Polonya kralının oğlu Władysław'a bağlılık bildirdi. 20-21 Eylül (30 Eylül-1 Ekim) gecesi Polonya askerini Kremlin'e aldılar. Hetman Żółkiewski kentten ayrılırken birkaç bin kişilik garnizonu Gosiewski'ye bıraktı. Garnizon 1612'ye dek kentte kaldı; 1611 ayaklanmasından sonra yalnız surların içini elinde tutabildi.",
+   "gun": "1 Ekim 1610",
+   "yer": "Moskova"
+  },
+  {
+   "kimlik": "m-981092",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1612-11-06",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Minin ve Pojarski Moskova'yı kurtardı: Polonya garnizonu teslim oldu",
+   "d": "Hetman Chodkiewicz garnizona erzak ulaştıramayıp geri çekildi. Aç kalan garnizon, Kuzma Minin ile Prens Dmitri Pojarski'nin gönüllü ordusuna teslim oldu; Moskova yeniden Rus yönetimine geçti.",
+   "gun": "6 Kasım 1612",
+   "yer": "Moskova"
+  },
+  {
+   "kimlik": "m-981093",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1940-11-22",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Yunan ordusu Korçë'ye girdi",
+   "d": "İtalyan saldırısını durduran Yunan ordusu karşı taarruza geçerek Arnavutluk'a girdi ve Korçë'yi aldı. Kasım sonunda Pogradec'e, 4 Aralık'ta Përmet'e ulaştı.",
+   "gun": "22 Kasım 1940",
+   "yer": "Görice (Korçë)"
+  },
+  {
+   "kimlik": "m-981094",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1940-12-08",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Yunan ordusu Ergiri'ye girdi",
+   "d": "Yunan birlikleri aralık başında kıyıda Sarandë'yi, 8 Aralık'ta Ergiri'yi aldı; Delvinë de ele geçti. Ayın 23'ünde Himarë'ye girdiler.",
+   "gun": "8 Aralık 1940",
+   "yer": "Ergiri (Ergirikasrı), Delvine, Ayasaranda (Sarandë), Butrint (Butrinto), Hımara (Himarë)"
+  },
+  {
+   "kimlik": "m-981095",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1941-04-20",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "yeni": true,
+   "b": "Arnavutluk'taki Yunan ordusu teslim oldu",
+   "d": "Alman ilerleyişi arkasını kesince Yunan Birinci Ordusu 13 Nisan'da Arnavutluk'tan çekilmeye başladı ve 20 Nisan'da Almanlara teslim oldu. Güney Arnavutluk yeniden İtalyan işgaline girdi.",
+   "gun": "20 Nisan 1941",
+   "yer": "Görice (Korçë), Ayasaranda (Sarandë), Butrint (Butrinto), Ergiri (Ergirikasrı), Delvine, Hımara (Himarë)"
   },
   {
    "kimlik": "m-983001",
@@ -71783,6 +72598,24 @@
    "kalan": "m-010367"
   },
   {
+   "kimlik": "m-010392",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1503-01-01",
+   "b": "Murad, Hemedan yakınında yenildi",
+   "kalan": "m-010386"
+  },
+  {
+   "kimlik": "m-010401",
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "t": "1503-06-01",
+   "b": "Hemedan Muharebesi — Akkoyunlu'nun tasfiyesi tamamlandı",
+   "kalan": "m-010386"
+  },
+  {
    "kimlik": "m-010424",
    "dal": [
     "AFRIKA2-0101"
@@ -72170,6 +73003,15 @@
    "kalan": "m-011834"
   },
   {
+   "kimlik": "m-011922",
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "t": "1598-06-01",
+   "b": "Rabat-ı Pâriyân Muharebesi — Horasan Özbeklerden geri alındı",
+   "kalan": "m-945016"
+  },
+  {
    "kimlik": "m-011965",
    "dal": [
     "IKIZ5-0101",
@@ -72214,6 +73056,24 @@
    "t": "1606-11-11",
    "b": "Zitvatorok Antlaşması",
    "kalan": "m-012052"
+  },
+  {
+   "kimlik": "m-012100",
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "t": "1610-09-21",
+   "b": "Polonya kuvvetleri Moskova'yı işgal etti",
+   "kalan": "m-981091"
+  },
+  {
+   "kimlik": "m-012119",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1612-11-06",
+   "b": "Minin ve Pojarski Moskova'yı kurtardı",
+   "kalan": "m-981092"
   },
   {
    "kimlik": "m-012121",
@@ -72277,6 +73137,15 @@
    "t": "1629-01-19",
    "b": "Şah Abbas öldü",
    "kalan": "m-012260"
+  },
+  {
+   "kimlik": "m-012318",
+   "dal": [
+    "SAVAS-ISGAL-0101"
+   ],
+   "t": "1633-01-01",
+   "b": "Erivan'ın Osmanlı'ya kısa süreli kaybı",
+   "kalan": "m-012345"
   },
   {
    "kimlik": "m-012323",
