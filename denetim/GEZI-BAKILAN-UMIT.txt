@@ -424,3 +424,17 @@ ingiliz-gambiya	1889-08-10#1	2027-01-01
 ingiliz-gambiya	1891-01-01#1	2027-01-01
 ingiliz-gambiya	1900-01-01#1	2027-01-01
 ingiliz-becuanaland	1885-09-30#1	2027-01-01
+ingiliz-becuanaland	1895-01-01#1	2027-01-01
+ingiliz-basutoland	1868-03-12#1	2027-01-01
+ingiliz-basutoland	1870-03-11#1	2027-01-01
+ingiliz-basutoland	1871-11-03#1	2027-01-01
+ingiliz-basutoland	1880-09-13#1	2027-01-01
+ingiliz-altin-kiyisi	1874-07-24#1	2027-01-01
+ingiliz-altin-kiyisi	1901-01-01#1	2027-01-01
+ingiliz-altin-kiyisi	1902-01-01#1	2027-01-01
+ibadan	1829-01-01#1	2027-01-01
+ibadan	1840-01-01#1	2027-01-01
+ibadan	1862-01-01#1	2027-01-01
+ibadan	1893-08-15#1	2027-01-01
+herero	1281-01-01#1	2027-01-01
+herero	1884-01-01#1	2027-01-01
