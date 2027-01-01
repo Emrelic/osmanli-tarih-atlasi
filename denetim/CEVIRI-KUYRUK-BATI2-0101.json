@@ -1,0 +1,866 @@
+{
+ "not": "BATI2-0101: metni ya da tarihi değişen ve yeni maddeler; silinenlerin çevirisi düşer",
+ "silinen": [
+  "m-025388",
+  "m-024817",
+  "m-024732",
+  "m-028757",
+  "m-026835",
+  "m-023686",
+  "m-024059",
+  "m-024474",
+  "m-024733",
+  "m-026342",
+  "m-028004",
+  "m-008058",
+  "m-015095",
+  "m-016422",
+  "m-012323",
+  "m-009496",
+  "m-010123",
+  "m-009512",
+  "m-010030"
+ ],
+ "maddeler": [
+  {
+   "kimlik": "m-024799",
+   "dosya": "data/devletler.js",
+   "t": "1488-08-19",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Le Verger Antlaşması: Saint-Aubin yenilgisinin ardından Dük II. François, kızlarını kralın izni olmadan evlendirmemeyi ve Saint-Malo ile Fougères'i Fransa'ya bırakmayı kabul etti.",
+   "d": "",
+   "eski_t": "1488-01-01"
+  },
+  {
+   "kimlik": "m-026520",
+   "dosya": "data/devletler.js",
+   "t": "1789-08-18",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Liège Devrimi başladı: halk prens-piskoposu 1684 düzenini kaldırmaya zorladı",
+   "d": ""
+  },
+  {
+   "kimlik": "m-008820",
+   "dosya": "data/kronoloji_cok_fransa.js",
+   "t": "1384-01-30",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Flandre mirası: Artois ve komşu kontluklar Burgonya'ya geçti",
+   "d": "Flandre Kontu Louis de Male'in ölümüyle Cesur Philippe, eşi Marguerite adına Artois'nın da efendisi oldu; Arras dükalığın kuzey kentleri arasına girdi. Aynı miras Franche-Comté, Nevers ve Rethel kontluklarını da getirdi. Böylece Burgonya, Fransa ile İmparatorluk arasında biri güneyde biri kuzeyde iki ayrı toprak öbeğine sahip oldu."
+  },
+  {
+   "kimlik": "m-009971",
+   "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+   "t": "1472-02-20",
+   "alanlar": [],
+   "b": "Orkney ve Shetland adaları İskoç tacına ilhak edildi",
+   "d": "1468-69'da Danimarka-Norveç Kralı I. Christian'ın ödenmemiş çeyiz karşılığında rehin bıraktığı Orkney ve Shetland adaları, rehin hiç çözülmeyince 1472'de İskoç tacına katıldı ve o günden beri İskoçya'da kaldı.",
+   "eski_t": "1472-02-01"
+  },
+  {
+   "kimlik": "m-013778",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1766-02-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Stanislas öldü: Lorraine ve Bar Fransa'ya katıldı",
+   "d": "Kayınpederini Polonya tahtında tutamayan XV. Louis, ona Lorraine ve Bar dükalıklarını ömür boyu verdirmişti. Stanislas Leszczyński Lunéville'de ölünce iki dükalık anlaşma gereği Fransa krallığının bir eyaleti oldu; Nancy, Lunéville, Épinal ve Bar-le-Duc Fransız yönetimine geçti. Eski kurumların bir bölümü yaşamayı sürdürdü."
+  },
+  {
+   "kimlik": "m-015093",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1830-10-04",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Belçika'nın bağımsızlık ilanı — Fransa sınırı fiilen Belçika'nın oldu",
+   "d": "Brüksel'deki geçici hükûmet Belçika'nın Birleşik Hollanda Krallığı'ndan ayrıldığını ilan etti. Birleşik Hollanda'nın Fransa ile 1820'de çizilen sınırı fiilen yeni devletin sınırı oldu. Hukukî sınır ve uluslararası kabul 1839 Londra Antlaşması'yla geldi. Ağustos ayaklanmasının ardından gelen bu ilanla Brugge, Gent, Ypres, Anvers, Leuven, Mons, Tournai ve Roermond yeni devletin oldu. Anvers kalesi, Maastricht ve Lüksemburg Hollandalıların elinde kaldı."
+  },
+  {
+   "kimlik": "m-010033",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1477-01-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Nancy Savaşı: Cesur Charles öldü, Burgonya mirası parçalandı",
+   "d": "Burgonya Dükü Cesur Charles Nancy surları önünde Lorraine Dükü II. René'ye yenilerek öldü. René dükalığını geri aldı. Erkek vâris kalmadığı için Fransa kralı XI. Louis dört gün sonra Burgonya'nın işgalini emretti: Dijon, Mâcon ve Auxerre krallığa döndü. Alçak Ülkeler ise kızı Marie'nin evliliğiyle Habsburglara gidecekti."
+  },
+  {
+   "kimlik": "m-008659",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1369-06-19",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Cesur Philippe, Flandre vârisi Marguerite ile evlendi",
+   "d": "Burgonya Dükü Cesur Philippe, Flandre Kontu Louis de Male'in tek kızı Marguerite ile Gent'te evlendi. Marguerite Flandre, Nevers, Rethel, Artois ve Burgonya kontluklarının vârisiydi; Fransa Kralı V. Charles, İngiliz bir prensin Flandre'ye yerleşmesini önlemek için papadan dispens engeli çıkartıp bu evliliği sağlamıştı. Karşılığında Lille ve Douai Flandre kontuna geri verildi. Evlilik, Valois Burgonya'sını Alçak Ülkeler'e taşıyan büyümenin temelidir."
+  },
+  {
+   "kimlik": "m-986001",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1463-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "XI. Louis Amiens ve Somme kentlerini Burgonya'dan geri satın aldı",
+   "d": "Arras Antlaşması 1435'te Somme boyundaki kentleri Burgonya'ya rehin bırakmıştı. XI. Louis, dükün güvendiği Croy ailesini gizlice kendi yanına çekti ve kentlerin geri satın alınmasını onların aracılığıyla görüştü. Dük Philippe'in razı olması Burgonyalıları şaşkına çevirdi: ülke elverişli bir askerî sınırı yitiriyordu. Amiens iki yıl sonra yeniden el değiştirecekti."
+  },
+  {
+   "kimlik": "m-986002",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1465-10-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Conflans Antlaşması: Amiens ve Somme kentleri Burgonya'ya döndü",
+   "d": "Burgonya vârisi Charles, babası yönetimi ona bırakır bırakmaz Fransa'nın büyük vasallarıyla birleşip krala karşı Kamu Yararı Savaşı'nı başlattı. 16 Temmuz'daki Montlhéry zaferinden sonra XI. Louis Conflans'da barışa razı oldu. Somme kentleri, bu kez miras yoluyla geçmek üzere, Charles'a döndü. Amiens 31 Ocak 1471'de kapılarını Fransız garnizonuna açtı."
+  },
+  {
+   "kimlik": "m-986003",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1513-09-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "VIII. Henry Tournai'yi aldı",
+   "d": "İngiltere kralı VIII. Henry ile İmparator Maximilian, 16 Ağustos'ta Fransızları Guinegate'te yendi, 23 Ağustos'ta Thérouanne'ı, ardından Tournai'yi aldı. Henry kenti 1518'de Fransa'ya geri verince Alçak Ülkeler'in hükümdarı Karl buna çok kızdı; 1521 seferinde ordusunun asıl hedefi Tournai oldu."
+  },
+  {
+   "kimlik": "m-986004",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1378-04-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bretanya dükü Brest'i İngiltere kralına bıraktı",
+   "d": "Bretonlar, İngilizlere bağlılığı yüzünden Dük IV. Jean'ı ülkeden uzaklaştırmıştı. Elinde yalnız Derval kalesi ile Brest kalmıştı; Brest'i de savaş sürdükçe elinde tutmak üzere İngiltere kralına verdi. Dük ülkesine döndükten sonra 1386-1387'de Brest'i kuşattı ama alamadı. Kent ancak 12 Haziran 1397'de, Fransa kralının araya girmesiyle geri verildi."
+  },
+  {
+   "kimlik": "m-986005",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1488-08-14",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Saint-Malo Fransız ordusuna teslim oldu",
+   "d": "Saint-Aubin-du-Cormier yenilgisinden sonra La Trémoille, ele geçirilemez sayılan liman kentini teslim aldı ve halka ağır bir savaş vergisi yükledi. Ordu yeniden kurulabilirdi ama bu kale geri alınamazdı. Dük II. François savaşı bıraktı ve beş gün sonra Le Verger'de barışı kabul etti."
+  },
+  {
+   "kimlik": "m-986006",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1491-03-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Alain d'Albret Nantes'ı Fransızlara açtı",
+   "d": "Düşes Anne'dan umduğunu bulamayan Alain d'Albret, para ve bağışlanma karşılığında Nantes'ı VIII. Charles'a satmayı kabul etti. 19-20 Mart gecesi, adamlarının tuttuğu kaleye Fransız birliklerini soktu. Kral 4 Nisan'da törenle kente girdi. Bretanya'nın iki büyük dayanağından biri düşmüş, geriye yalnız Anne'ın bulunduğu Rennes kalmıştı."
+  },
+  {
+   "kimlik": "m-986007",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1807-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Curaçao'yu ikinci kez ele geçirdi",
+   "d": "Batı Hint Adaları'ndaki Hollanda toprakları 1803-1806 arasında birer birer İngilizlerin eline geçmişti; geriye yalnız Curaçao kalmıştı. 1807'nin ilk günü o da düştü. İngiltere 1808'de köle ticaretini yasaklayınca adanın gönenci sona erdi."
+  },
+  {
+   "kimlik": "m-986008",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1637-08-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Hollandalılar Elmina kalesini Portekiz'den aldı",
+   "d": "Portekizlilerin 1482'de yaptığı São Jorge da Mina kalesine yürüyen Hollanda kuvveti, önce Elmina halkının savunduğu San Jago tepesi için savaştı. Tepeye çıkarılan iki top ve bir havanla kale ateş altına alındı. Portekizliler teslim oldu. Elmina, Hollanda şirketinin Altın Kıyısı'ndaki ana yerleşimi, altın ve köle ticaretinin merkezi oldu."
+  },
+  {
+   "kimlik": "m-986009",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1871-02-25",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Hollanda, Elmina ile Altın Kıyısı'ndaki kalelerini İngiltere'ye bırakmayı kabul etti",
+   "d": "İki ülkenin temsilcileri Lahey'de devir sözleşmesini imzaladı. Onay bir yıl gecikti, çünkü Aşanti kralı Elmina üzerinde hak iddia ediyordu. Hollandalılar mayısta Kumasi'ye bir görevli gönderip kralı ikna etmeye çalıştı. Kale ancak 6 Nisan 1872'de teslim edildi."
+  },
+  {
+   "kimlik": "m-986010",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1872-04-06",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Elmina kalesi İngilizlere teslim edildi",
+   "d": "Kalenin meclis salonundaki törende Hollandalı vali Fergusson, kent önderlerine devre itirazları olup olmadığını sordu. Önderler kendi aralarında görüşmek istedi; vali, Elmina'yı İngilizlere çoktan teslim ettiğini söyleyip izin vermedi. Hollanda valilerinin simgesi olan, Amiral de Ruyter'den kalma altın ve fildişi asa da törende yer aldı. İngilizler 13 Haziran 1873'te kentin kral mahallesini topa tuttu."
+  },
+  {
+   "kimlik": "m-986011",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1908-04-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Klungkung puputanı: son bağımsız Bali krallığı düştü",
+   "d": "Klungkung, Bali'nin sömürge öncesi düzeninin son kalesiydi. Badung'un hükümdar aileleri ve yandaşları 20 Eylül 1906'da törenle Hollanda ateşine yürüyerek ölmüştü; buna 'son' anlamına gelen puputan denir. İkinci puputan Klungkung'da yaşandı. Bali'nin bağımsızlığı bitti ve adanın tamamı sömürge yönetimine girdi."
+  },
+  {
+   "kimlik": "m-986012",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1672-06-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Utrecht savaşmadan Fransızlara teslim oldu",
+   "d": "XIV. Louis'nin ordusu 12 Haziran'da Ren'i geçip hızla Utrecht'e yöneldi. Kent yönetimi direnmedi ve belediye sarayında kentin anahtarlarını General Rochefort'a sundu. Arnhem ve Nijmegen de Fransızların eline geçti. Hollanda'nın su hattı ilerleyişi durdurdu; Fransız birlikleri Utrecht'te 1673 Kasım'ına kadar kaldı."
+  },
+  {
+   "kimlik": "m-986013",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1789-08-27",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Prens-piskopos Hoensbroech Liège'den gizlice ayrıldı",
+   "d": "18 Ağustos'ta ayaklananlar prens-piskoposu Seraing şatosundan Liège'e getirip 1684 düzeninin kaldırılışını imzalatmıştı. Hoensbroech sekiz gün sonra, 26 Ağustos'u 27'sine bağlayan gece ortadan kayboldu. Masasında, sağlık nedeniyle ayrıldığını bildiren bir kâğıt bırakmıştı."
+  },
+  {
+   "kimlik": "m-986014",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1791-01-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Avusturya ordusu Liège'e girdi, prens-piskoposluk geri kuruldu",
+   "d": "Liège yönetimi İmparator II. Leopold'un arabuluculuğunu umdu, ama imparator temsilcilerini kabul etmedi. 12 Ocak'ta kent meclisinin üyeleri Fransa yolunu tuttu, aynı gün Avusturyalılar direnişsiz kente girdi. Prens-piskopos Hoensbroech 12 Şubat'ta döndü; Avusturya'nın ısrarına karşın genel af ilan edilmedi."
+  },
+  {
+   "kimlik": "m-986015",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1301-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bar kontu, Meuse'ün batısındaki toprakları için Fransa kralına tâbi oldu",
+   "d": "İngiltere kralının damadı olan Bar kontu III. Henri, 1297'de Fransızlara yenilip tutsak düşmüştü. Müttefiklerince terk edilince Brugge'de ağır koşulları kabul etti: kimseye bağlı olmadan tuttuğu Meuse'ün sol yakasındaki topraklar için Fransa kralının vasalı oldu. Bu kesime sonradan 'Barrois mouvant' dendi."
+  },
+  {
+   "kimlik": "m-986016",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1431-01-25",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Lorraine Dükü II. Charles öldü: Lorraine ile Bar René d'Anjou'da birleşti",
+   "d": "Lorraine tacı, dükün kızı Isabelle ile damadı, Bar dükü René d'Anjou'ya geçti; uzun süre birbirine düşman kalmış iki ülke birleşti. Dükün yeğeni Antoine de Vaudémont, dükalığın kadınlara geçemeyeceğini öne sürüp savaş açtı. Burgonya'nın desteğiyle Bulgnéville'de René'yi yenip tutsak aldırdı, ama dük olarak tanınmadı."
+  },
+  {
+   "kimlik": "m-986017",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1466-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Épinal Lorraine Dükalığı'na katıldı",
+   "d": "Metz piskoposunun yönetiminden kurtulmak isteyen Épinal, 1444'te Fransa kralının korumasına girmişti. XI. Louis kenti önce bir Burgonya soylusuna, sonra Lorraine Dükü II. Jean'a bıraktı. Jean'ın oğlu Nicolas 1466'da kenti babası adına teslim aldı; Metz piskoposlarının itirazlarına karşın Épinal Lorraine'de kaldı."
+  },
+  {
+   "kimlik": "m-986018",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1715-11-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Engel Antlaşması: Avusturya, Venlo'yu Hollanda'ya verdi",
+   "d": "Elli iki oturum süren görüşmelerin sonunda imparator, Yukarı Gelre'deki Venlo ile Stevensweert'i Hollanda'ya bıraktı. Hollanda ayrıca Namur, Tournai ve Ypres gibi Avusturya kalelerinde garnizon bulundurma hakkı kazandı. Bu garnizonların gideri için Güney Alçak Ülkeler'in gelirinden her yıl ödeme yapılacaktı."
+  },
+  {
+   "kimlik": "m-986019",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1333-08-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "III. Edward Man Adası'nı William de Montacute'a verdi: ada İngiltere'ye geçti",
+   "d": "Halidon Hill zaferi İngiliz üstünlüğünü yeniden kurunca III. Edward 30 Mayıs'ta Man'ın alınmasını emretti. Ada 8 Haziran'da Montacute'un gözetimine, 9 Ağustos'ta bütün haklarıyla mülkiyetine verildi. İskoçlar adadan vazgeçmedi, ama 1346'daki Neville's Cross yenilgisinden sonra bir daha ciddi bir girişimde bulunmadı."
+  },
+  {
+   "kimlik": "m-986020",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1290-02-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Man Adası I. Edward'ın elinde",
+   "d": "İskoçya tahtı küçük yaştaki Norveçli Margaret'e kalmıştı ve ülkeyi naipler yönetiyordu. I. Edward daha Margaret ölmeden Man'ı eline almıştı: 1290 Şubat'ında adadaki görevlilerine emir veriyor, haziranda oraya kendi yöneticisini atıyordu. Ada 1293 başında İskoçya kralı John Balliol'a teslim edildi."
+  },
+  {
+   "kimlik": "m-986021",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1293-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Man Adası John Balliol'a geri verildi",
+   "d": "I. Edward'ın emriyle adadaki İngiliz yönetici Man'ı İskoçya kralı John Balliol'a teslim etti. Edward üst egemenlik haklarını saklı tuttu. Balliol 1296'da ona karşı ayaklanıp teslim olunca İskoçya el konmuş bir toprak sayıldı; Man da büyük olasılıkla onunla birlikte İngiliz yönetimine döndü."
+  },
+  {
+   "kimlik": "m-986022",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1313-05-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Robert Bruce Man Adası'na çıktı",
+   "d": "Bruce 18 Mayıs'ta büyük bir donanmayla Ramsey'e geldi, geceyi Douglas'taki manastırda geçirdi ve Castletown'daki Rushen Kalesi'ni kuşattı. Kale 12 Haziran'da düştü. Ada böylece İskoçya'ya döndü, ama sonraki yirmi yılda kimin elinde olduğu her zaman açık değildir. III. Edward 1333'te adayı yeniden aldı."
+  },
+  {
+   "kimlik": "m-024710",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1473-02-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Cesur Charles, rehin aldığı Gelre Dükalığı'nı Nijmegen'i üç haftalık kuşatmayla düşürerek ele geçirdi.",
+   "d": "Gelre dükü Arnold ile oğlu Adolf'un çekişmesine karışan Cesur Charles, Adolf'u hapsetti ve ülkeyi Arnold'dan rehin aldı. Arnold 23 Şubat 1473'te ölünce sefere çıktı. Burgonyalı olmak istemeyen Nijmegen üç hafta kuşatmaya dayandı; onun teslimiyle bütün ülke boyun eğdi.",
+   "eski_t": "1473-01-01"
+  },
+  {
+   "kimlik": "m-986023",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1300-05-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Flandre kontu Gui teslim oldu, Fransa kontluğu ilhak etti",
+   "d": "Kont Gui de Dampierre 1297'de İngiltere'yle birleşip derebeyi olan IV. Philippe'e meydan okumuştu. Ocak 1300'de başlayan Fransız saldırısına Ypres mayısa kadar dayandı; kont, oğlu Robert'le birlikte teslim oldu ve Paris'e tutsak götürüldü. Philippe Flandre'yi doğrudan krallığa bağladı ve başına bir vali gönderdi."
+  },
+  {
+   "kimlik": "m-023666",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1302-05-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Brugge Matinleri: kent halkı Fransız garnizonunu kırdı",
+   "d": "17 Mayıs'ta Vali Châtillon büyük bir askerî güçle Brugge'ye girdi; halk sonunun geldiğini sandı. Gece, kentten yeni ayrılmış kaçaklar geri çağrıldı, yarı yıkık surları aşıp nöbetçileri öldürdü. Uykuda yakalanan Fransızlar kırıldı, vali kaçtı. Kıyı köylüleri ve Ypres de ayaklandı; yalnız Gent krala bağlı kaldı."
+  },
+  {
+   "kimlik": "m-986024",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1466-08-25",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Burgonya ordusu Dinant'ı aldı ve yıktı",
+   "d": "Bakır işçiliğiyle zengin Dinant, Liège prensliğiyle yapılan barışın dışında bırakılmıştı. 18 Ağustos'ta surların önüne gelen Burgonya ordusunun topları karşısında kent yedi günde koşulsuz teslim oldu. Charles ibret olsun diye Dinant'ı yaktırdı; sedyeyle getirilen yaşlı babası Dük Philippe yangını seyretti."
+  },
+  {
+   "kimlik": "m-024672",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1467-10-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Brustem Savaşı: Cesur Charles Liège ordusunu yendi",
+   "d": "Dinant'ın yıkılmasından bir yıl sonra Liègeliler yeniden ayaklandı. Charles yalnız öncü birliğiyle kent milislerini dağıttı; bataklıklar kaçanları kırımdan kurtardı. Tongeren ile Sint-Truiden aynı gün teslim oldu. Dük kasımda Liège'e girip prensliğin özgürlüklerini kaldıracaktı."
+  },
+  {
+   "kimlik": "m-986025",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1467-11-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Cesur Charles Liège'in özgürlüklerini kaldırdı",
+   "d": "Brustem'de yenilen Liège direnmeden teslim oldu; dük kente surda açılan gedikten girdi. Hükmüyle bütün kurumları kaldırdı, kent özgürlüğünün simgesi olan anıtı Brugge'ye taşıttı ve surların yıkılmasını emretti. Prensliği onun adına Humbercourt yönetti; 1468'deki yeni ayaklanma kentin yıkımıyla sonuçlandı."
+  },
+  {
+   "kimlik": "m-986026",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1477-03-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Burgonyalı Marie, Liège üzerindeki haklarından vazgeçti",
+   "d": "Babası Cesur Charles'ın ocakta ölmesiyle dört yandan sıkışan Marie, onun fethettiği Liège'i elde tutamazdı. Prenslik üzerindeki bütün haklarından vazgeçti. Liègeliler hemen eski anayasalarını geri getirdi ve Louis de Bourbon'un prens-piskoposluğu altında yaşamaya başladı."
+  },
+  {
+   "kimlik": "m-986027",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1475-11-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Cesur Charles Nancy'yi aldı, Lorraine Burgonya'nın eline geçti",
+   "d": "Lorraine, Burgonya dükünün kuzeydeki Alçak Ülkeler'i ile güneydeki Burgonya'sı arasındaki boşluğu dolduruyordu; Nancy de Fransa'ya karşı iyi bir üs olacaktı. Dük II. René'nin savaş ilanı Charles'a aradığı fırsatı verdi ve ordusu Lorraine'i kolayca ele geçirdi. Charles ertesi yıl İsviçrelilere yenilince René ülkesini geri aldı."
+  },
+  {
+   "kimlik": "m-024727",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1476-10-06",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dük II. René Nancy'yi Burgonya'dan geri aldı",
+   "d": "Cesur Charles 1476'da İsviçrelilere arka arkaya yenilmişti; Lorraine Dükü René de İsviçrelilerin yanında savaşmıştı. Burgonyalıların bir yıldır elinde tuttuğu Nancy kapılarını ona açtı. Charles 5 Ocak 1477'de aynı kentin surları önünde öldü."
+  },
+  {
+   "kimlik": "m-025606",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1633-09-21",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "XIII. Louis Nancy'yi aldı, Lorraine Fransız işgaline girdi",
+   "d": "Dük IV. Charles, Richelieu'yü oyalamaya çalışırken 20 Eylül'de Charmes'da yeni bir antlaşma imzaladı. Nancy önündeki kral karargâhına gidince fiilen tutsak düştü ve kentin kapılarının açılmasını emretmek zorunda kaldı. XIII. Louis törenle başkente girdi. Fransızlar Nancy'de 1663 Ağustos'una kadar, otuz yıl kaldı.",
+   "eski_t": "1633-09-25"
+  },
+  {
+   "kimlik": "m-986028",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1663-08-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Nancy'yi boşalttı",
+   "d": "1661 Vincennes Antlaşması dükalığı IV. Charles'a geri vermiş, fakat Nancy'nin surlarının yıkılmasını şart koşmuştu. Fransızlar kentte 1663 Ağustos'una kadar kaldı; Nancy'nin işgali otuz yıl sürmüştü. 1670'te yeniden geleceklerdi."
+  },
+  {
+   "kimlik": "m-025831",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1670-08-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "XIV. Louis Lorraine'i işgal etti",
+   "d": "Hollanda'ya saldırmaya hazırlanan XIV. Louis, düşmanlarıyla görüşen Dük IV. Charles'ı yakalatmak ve ülkesini işgal etmek istedi. Fransız süvarileri ansızın Nancy'ye girdi; dük birkaç saat önce haber alıp kaçmıştı. Eylül sonunda bütün dükalık işgal altındaydı ve 1697'ye kadar öyle kaldı.",
+   "eski_t": "1670-01-01"
+  },
+  {
+   "kimlik": "m-025958",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1697-10-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Ryswick Antlaşması: Lorraine Dük Leopold'a geri verildi",
+   "d": "XIV. Louis, imparatorla yaptığı barışta Lorraine ile Bar'ı Dük Leopold'a geri verdi; Longwy ile Sarrelouis Fransa'da kaldı. Nancy'nin çevresine yapılan surlar yıkılacaktı. Dük, yıkım bitince 16 Ağustos 1698'de başkentine girdi. Metz, Toul, Verdun ve Alsas'ı elinde tutan Fransa, dükalığı çepeçevre sarıyordu."
+  },
+  {
+   "kimlik": "m-986029",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1789-11-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Prusya birlikleri Liège'e girdi",
+   "d": "Prusya arabuluculuk yaptığını söylüyordu; asıl amacı imparatorun Liège'e müdahale etmesini önlemekti. Liège devrimi, Kral II. Friedrich Wilhelm'in Avusturya'ya karşı hesaplarına yarıyordu. Birlikler kentte 1790 Nisan'ına kadar kaldı."
+  },
+  {
+   "kimlik": "m-986030",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1790-04-16",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Prusyalılar Liège'i boşalttı",
+   "d": "Uzlaşma umudu kalmamış, Belçika'daki demokratların yenilmesiyle Liège'de kalmanın yararı da bitmişti. Prusya birlikleri ülkeyi boşalttı. İmparatorluk mahkemesinin devrime karşı hükmü hâlâ geçerliydi; buna karşın Liègeli yurtseverler geri adım atmadı."
+  },
+  {
+   "kimlik": "m-026551",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1792-11-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dumouriez'nin Fransız ordusu Liège'e girdi",
+   "d": "Liège, 1791'de geri gelen prens-piskopos yönetiminden çıktı. Prenslik 1793'te Fransa'ya katıldı; Neerwinden Muharebesi'nden sonra prens-piskoposluk kısa bir süre için geri döndü."
+  },
+  {
+   "kimlik": "m-986031",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1793-03-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Neerwinden yenilgisi: Fransızlar Liège'den çekildi",
+   "d": "Prenslik 1793'te, Belçika'nın ilk fethinin ardından Fransa'ya katılmıştı. Neerwinden Muharebesi'nden sonra kısa bir süre için son prens-piskopos Méan'ın yönetimine döndü. Fransızlar 1794'te Liège'i yeniden aldı; 1795'teki ikinci katılımla prenslik ortadan kalktı."
+  },
+  {
+   "kimlik": "m-986032",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1487-06-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Vannes Fransızlara teslim oldu",
+   "d": "Dük II. François, Fransa tahtının naibiyle çekişen Orléans dükünü ve öteki Fransız soylularını barındırıyordu. Ploërmel'i üç günde düşüren Fransız ordusu Vannes'a yürüdü; dük Nantes'a çekildi, zayıf garnizon dayanamadı. Fransızlar 19 Haziran'da Nantes'ı kuşattı. Bretonlar Vannes'ı dokuz ay sonra geri aldı."
+  },
+  {
+   "kimlik": "m-986033",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1488-03-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bretonlar Vannes'ı Fransızlardan geri aldı",
+   "d": "Fransızlarla bozuşup dükün yanına dönen Mareşal de Rieux, orduyu kışın yeniden kurdu. Onun ve Orléans dükünün yönettiği kuşatma 25 Şubat'ta başladı; Breton topları altında Vannes altı günde teslim oldu ve Fransız komutan tutsak düştü. Yenilgiyle sarsılan Fransız sarayı ilkbaharda daha iyi örgütlenmiş bir ordu hazırladı."
+  },
+  {
+   "kimlik": "m-986034",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1397-06-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İngiltere Brest'i Bretanya düküne geri verdi",
+   "d": "Dük IV. Jean kaleyi 1378'de savaş boyunca İngiltere kralına bırakmış, 1386-1387'de kuşattığı hâlde geri alamamıştı. Fransa kralı VI. Charles, kızı Isabelle'le evlenen II. Richard'dan Brest'i dükün eline vermesini istedi. Richard söz verdi ve kale haziranda Bretanya'ya döndü."
+  },
+  {
+   "kimlik": "m-986035",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1800-09-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Curaçao İngilizlerin eline geçti",
+   "d": "Ticaretin durduğu, gönencin gerilediği Batav Cumhuriyeti'nde Curaçao'nun 1800 Eylül'ünde yitirilmesi yeni bir düş kırıklığı yarattı. Ardından St. Eustatius da elden çıktı."
+  },
+  {
+   "kimlik": "m-986036",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1673-11-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Utrecht'ten çekildi",
+   "d": "İmparatorluk ve İspanya ordularının Hollanda'nın yanında savaşa girmesiyle Fransızlar yurtlarından kopma tehlikesine düştü. Louvois'nın emriyle Utrecht'teki ve Lek ile IJssel boyundaki kaleler birer birer boşaltıldı. Kentteki işgal on yedi ay sürmüştü. Aralık ortasında Fransızların elinde yalnız Meuse ve Ren boyundaki yerler kalmıştı."
+  },
+  {
+   "kimlik": "m-986037",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1674-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Nijmegen ve Arnhem'i boşalttı",
+   "d": "1673 sonunda Utrecht'i bırakan Fransızlar Ren boyundaki kentleri biraz daha elde tuttu. Turenne'in 1672'de kolayca aldığı Arnhem'de ve Nijmegen'de işgal iki yıl sürdü."
+  },
+  {
+   "kimlik": "m-986038",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1300-01-06",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Charles de Valois'nın ordusu Flandre'ye girdi",
+   "d": "Fransa ile Flandre kontu arasındaki ateşkes 6 Ocak'ta bitti ve Charles de Valois komutasındaki ordu hemen ülkeye girdi. Kontun elinde artık gerçek bir ordu yoktu; kentlerdeki kral yanlıları yeniden baş kaldırmıştı. Yalnız Ypres ile Damme direndi."
+  },
+  {
+   "kimlik": "m-986039",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1304-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İskoç soyluları I. Edward'a boyun eğdi",
+   "d": "Edward, Forth'un güneyinden sonra İskoçya'nın kuzeydoğu ovalarını da ele geçirdi. Ülkenin baş naibi Comyn teslim oldu; koşullara göre yalnız William Wallace'ın canı bağışlanmayacaktı. 1305'te bütün kaleler İngilizlerin elindeydi ve Wallace da Edward'a teslim edildi."
+  },
+  {
+   "kimlik": "m-986040",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1308-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Robert Bruce Aberdeen'i İngilizlerden aldı",
+   "d": "I. Edward 1307'de İskoçya'ya ordu götürürken ölmüştü. Ertesi yıl Bruce Aberdeen'i ve çevresini ele geçirdi, Lorn'a girip Dunstaffnage kalesini aldı; kardeşi Edward da kendisine düşman olan Galloway'i ona bağladı."
+  },
+  {
+   "kimlik": "m-986041",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1313-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bruce Perth ve Dumfries'i geri aldı",
+   "d": "1311'den başlayarak İngiliz garnizonları art arda düştü: önce Linlithgow, ardından Perth, Roxburgh, Dumfries ve Edinburgh. Bruce artık yalnız adıyla değil, gerçekten de ülkesinin efendisiydi. İngilizlerin elinde kalan tek önemli kale Stirling'di; Kasım 1313'te onu da kralın kardeşi Edward Bruce kuşatmıştı."
+  },
+  {
+   "kimlik": "m-986042",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1471-01-31",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Amiens kapılarını Fransız garnizonuna açtı",
+   "d": "XI. Louis, Burgonya dükü Cesur Charles'ı asi bir vasal sayıp mahkemeye çağırmış, Somme kentlerinde de gizlice yandaş edinmişti. Amiens'in taraf değiştirmesiyle şubatta savaş başladı. Picardie'ye giren Charles kentlerin direnişini kıramadı."
+  },
+  {
+   "kimlik": "m-986043",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1795-09-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Yafna’yı direnişsiz aldı",
+   "d": "İngiliz kuvvetleri Seylan'daki Hollanda kalelerine doğudan başladı. Trincomalee ağustos sonunda topa tutulduktan sonra, Batticaloa 18 Eylül'de düştü. Yafna on gün sonra direnmeden teslim oldu. Hollandalılar askerlerini Kolombo'da topladı."
+  },
+  {
+   "kimlik": "m-986044",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1302-08-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Lille ve Douai Flamanlara teslim oldu",
+   "d": "Kortrijk zaferinden sonra Flaman ordusu temmuz sonunda Lille'i kuşattı. Kent halkının desteğini yitiren Fransız komutan, ağustos ortasına kadar yardım gelmezse teslim olmaya söz verdi; Douai'de de aynısı oldu. Kral bu sürede yeni ordu toplayamadı ve iki kent teslim edildi. Bütün Flandre geri alınmıştı."
+  },
+  {
+   "kimlik": "m-986045",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1791-02-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Prens-piskopos Hoensbroech Liège’e döndü",
+   "d": "Avusturyalıların 12 Ocak'ta girdiği ülkeyi bir ay boyunca bir imparatorluk komisyonu yönetti. Dönen prens-piskopos genel af çıkarmadı. 10 Ağustos'ta yayımlanan temel ferman anayasayı hükümdarın yetkileri lehine değiştirdi."
+  },
+  {
+   "kimlik": "m-008052",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1318-04-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Berwick İskoçlarca geri alındı",
+   "d": "Robert Bruce'un kuvvetleri 1315'ten beri abluka altında tuttukları Berwick'i Nisan 1318'de ele geçirdi; 1296'dan beri İngiliz elinde olan kent İskoçya'ya döndü. Bannockburn'den sonra İngiltere'ye indirilen en ağır darbe buydu.",
+   "eski_t": "1318-01-01"
+  },
+  {
+   "kimlik": "m-008826",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1384-01-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Louis de Male öldü: Flandre Burgonya Dükü'ne geçti",
+   "d": "Flandre kontu Louis de Male 30 Ocak 1384'te, oğul bırakmadan öldü. Kontluk, kızı Marguerite'in kocası Burgonya Dükü Cesur Philippe'e geçti. Brugge, Gent ve Ypres gibi dokuma kentlerinin yanı sıra Lille, Douai, Hulst ve Terneuzen çevresi de Burgonya'nın oldu. Gent hâlâ ayaklanma hâlindeydi; yeni kontla ertesi yıl barıştı."
+  },
+  {
+   "kimlik": "m-009497",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1433-04-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Lahey Antlaşması: Hollanda, Zeeland ve Hainaut Burgonya Dükü'ne geçti",
+   "d": "Wittelsbach'lı Jacoba, 12 Nisan 1433 Lahey Antlaşması'yla Hollanda, Zeeland ve Hainaut kontluklarını Burgonya Dükü Philip'e bıraktı. 1428 Delft Antlaşması'yla düke vâris ve fiilî efendi olarak boyun eğen kontes, izinsiz evlenme yasağını bir Zeeland soylusuyla evlenerek çiğneyince unvanlarından vazgeçmek zorunda kalmıştı; Frizya üzerindeki hakları da düke geçti ve Burgonya Alçak Ülkeler'in büyük kısmına hâkim oldu. Haarlem ve Dordrecht de Hollanda kontluğuyla birlikte el değiştirdi."
+  },
+  {
+   "kimlik": "m-010124",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1482-03-27",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Burgonyalı Marie öldü: Alçak Ülkeler Habsburg Hollandası'na geçti",
+   "d": "Cesur Charles'ın kızı ve varisi Burgonya Düşesi Marie 27 Mart 1482'de at kazasında öldü. Oğlu Philip, babası ve naibi Habsburglu Maximilian'ın vesayetinde Alçak Ülkeler'in başına geçti ve Burgonya Hollandası Habsburg mirasına girdi. Güney Alçak Ülkeler ve Lüksemburg da aynı mirasa girdi (1516'dan itibaren İspanya tacı). Amsterdam, Rotterdam, Leiden, Delft, Haarlem, Dordrecht, Middelburg, Brüksel, Anvers, Gent, Brugge, Ypres, Namur, Mons, Leuven, Arras, Lille, Douai, Lüksemburg, Arlon, Bastogne, Virton, St. Vith, 's-Hertogenbosch ve Breda bu mirasın kentleri arasındaydı. Asıl Burgonya dükalığını ise Fransa beş yıl önce ele geçirmişti."
+  },
+  {
+   "kimlik": "m-011708",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1581-07-26",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Vazgeçme Yasası: Leiden, Delft ve Arnhem Birleşik Eyaletler'e geçti",
+   "d": "26 Temmuz 1581'de Genel Meclis, II. Felipe'nin hükümdarlığını tanımadığını ilan etti. Holland eyaletindeki Leiden ve Delft ile Gelderland'daki Arnhem bu kararla İspanya kralının yönetiminden çıkıp Birleşik Eyaletler'e katıldı. Güneyde isyancıların elindeki Tournai, Ypres ve Nieuwpoort da bu sırada Birleşik Eyaletler'in yanındaydı."
+  },
+  {
+   "kimlik": "m-011861",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1594-07-22",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Groningen'in teslimi: Maurits şehri İspanyollardan alıp Birleşik Eyaletler'e kattı (Reductie van Groningen)",
+   "d": "Groningen 1580'de Rennenberg'in saf değiştirmesiyle İspanya kralı II. Felipe'nin tarafına dönmüştü. 19 Mayıs 1594'te başlayan kuşatmanın sonunda kent Maurits'e teslim oldu ve kesin olarak Birleşik Eyaletler'e katıldı."
+  },
+  {
+   "kimlik": "m-012707",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1668-05-02",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Aix-la-Chapelle Antlaşması: Lille, Douai ve Tournai Fransa'ya bırakıldı",
+   "d": "Devolüsyon Savaşı'nı bitiren 2 Mayıs 1668 Aix-la-Chapelle Antlaşması'yla İspanya, Haziran 1667'de Fransızlarca alınan Tournai'yi (Lille, Douai ve Charleroi ile) XIV. Louis'e bıraktı. Güney Hollanda–Fransa sınırı 1659, 1668, 1678 ve 1697 barışlarıyla defalarca değişti."
+  },
+  {
+   "kimlik": "m-015094",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1830-10-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Hasselt, Sint-Truiden, Huy, Dinant ve Tongeren Belçika'ya katıldı",
+   "d": "Bağımsızlık ilanıyla Liège, Limburg ve Namur eyaletlerinin kentleri de Birleşik Hollanda Krallığı'ndan ayrıldı: Hasselt, Sint-Truiden, Huy, Dinant ve Tongeren yeni Belçika devletinde kaldı."
+  },
+  {
+   "kimlik": "m-016420",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1890-11-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "III. Willem öldü: Lüksemburg Hollanda tacından ayrıldı",
+   "d": "III. Willem 23 Kasım 1890'da erkek vâris bırakmadan öldü. Hollanda tahtına kızı Wilhelmina çıktı; Lüksemburg'da ise hanedan kuralları gereği Nassau-Weilburg'lu Adolphe büyük dük oldu. Hollanda ile hükümdar birliği bitti; Lüksemburg, Wiltz ve Clervaux bağımsız büyük dükalığın kentleri oldu."
+  },
+  {
+   "kimlik": "m-012326",
+   "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+   "t": "1634-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Hollanda Batı Hindistan Şirketi Curaçao'yu İspanya'dan aldı",
+   "d": "Hollanda Batı Hindistan Şirketi 1634'te Curaçao'yu İspanyollardan ele geçirdi. Ada, İspanyol sömürgelerine yönelik kaçak köle ticaretinin merkezi oldu."
+  },
+  {
+   "kimlik": "m-038958",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1802-03-25",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Amiens Barışı — Britanya Trinidad ve Seylan'ı aldı",
+   "d": "Britanya, Fransa, İspanya ve Batav Cumhuriyeti arasındaki kesin barışla Britanya İspanya'dan Trinidad'ı, Batav Cumhuriyeti'nden Hollanda'nın Seylan'daki mülklerini (Kolombo, Yafna, Kotte ve Sitavaka) tam mülkiyetle aldı; Malta'yı ise boşaltmayı üstlendi. Tobago ve öteki sömürgeler Fransa’ya geri verildi. Barış yalnız bir yıl sürdü."
+  },
+  {
+   "kimlik": "m-014279",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1796-02-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kolombo teslim oldu: İngilizler Hollanda Seylanı'nı işgal etti",
+   "d": "Albay James Stuart'ın kuvvetleri Kolombo'yu ve Hollanda'nın Seylan'da kalan topraklarını teslim aldı; Vali van Angelbeek teslim belgesini 15 Şubat 1796'da imzaladı. Kotte ve Sitavaka (Avissawella) çevresi de İngiliz yönetimine girdi. Adanın hukuken Britanya’ya bırakılması 1802 Amiens Antlaşması’nı bekleyecekti."
+  },
+  {
+   "kimlik": "m-007939",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1305-06-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Athis-sur-Orge Antlaşması: Lille, Douai ve Béthune rehin olarak Fransa kralına kaldı",
+   "d": "Flandre kontu Robert de Béthune, IV. Philippe ile barışmak için dört yılda 400.000 livre ödemeyi ve kentlerin surlarını yıkmayı kabul etti. Kral, koşullar yerine gelene kadar Lille, Douai ve Béthune kastellanlıklarını rehin olarak elinde tutacaktı; devir 1320'de kesinleşti. Lille ile Douai 1369'daki Burgonya evliliğiyle Flandre'ye dönecekti.",
+   "eski_t": "1305-01-01"
+  },
+  {
+   "kimlik": "m-010032",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1477-01-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "XI. Louis Artois'yı ve Arras'ı işgal etti",
+   "d": "Cesur Charles'ın 5 Ocak 1477'de Nancy'de ölmesinin ardından Fransa kralı XI. Louis 11 Ocak'ta kuzeye kuvvet gönderdi. Fransız ordusu ilerlerken Arras arkasında ayaklandı; kral halkı kentten sürdü ve Arras'ın adını 'Franchise' yaptı. Artois hukuken ancak 23 Aralık 1482 Arras Antlaşması'yla, Marguerite'in çeyizi olarak Fransa'ya geçti.",
+   "eski_t": "1477-01-01"
+  },
+  {
+   "kimlik": "m-009521",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1435-09-21",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Arras Antlaşması: Somme kentleri, Mâcon ve Auxerre Burgonya'ya bırakıldı",
+   "d": "VII. Charles ile Burgonya Dükü İyi Philippe arasında 21 Eylül 1435'te imzalanan Arras Antlaşması Burgonya'yı İngiliz ittifakından kopardı. Karşılığında Somme kasabaları (Amiens dahil), Mâcon ve Mâconnais ile Auxerre ve Auxerrois Burgonya dükalığına bırakıldı (Somme kasabaları geri satın alınabilir şartıyla)."
+  },
+  {
+   "kimlik": "m-986046",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1518-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "VIII. Henry Tournai'yi Fransa'ya geri verdi",
+   "d": "Alçak Ülkeler'de, İngiltere kralının topraklarından uzak ve kendisine yararsız olan bu kenti er geç bırakacağı umuluyordu. Henry ise Tournai'yi Fransa'ya verdi ve bu, ülkenin hükümdarı Karl'ı çok kızdırdı. Karl'ın ordusu 1521'de asıl gücünü bu kente yöneltti; Tournai o tarihten sonra Alçak Ülkeler'de kaldı."
+  }
+ ]
+}

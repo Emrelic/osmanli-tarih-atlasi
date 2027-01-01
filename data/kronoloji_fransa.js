@@ -209,20 +209,12 @@ window.KRONOLOJI_FRANSA = [
   d:"Sorbonne'daki üç Alman matbaacı (Ulrich Gering ve ortakları), Fransa'da ilk basılı kitapları üretti. Gelişme, hümanist metinlerin ve hukuk kaynaklarının yayılma hızını Ortaçağ standartlarına göre kökten değiştirdi.",
   kaynak:"Larousse, Encyclopédie, «imprimerie» https://www.larousse.fr/encyclopedie/divers/imprimerie/60327 — «qui furent accueillis en 1470 dans le collège de la Sorbonne» ; standart ders kitabı bilgisi — gün bilinmiyor, YYYY-01-01" },
 
-{ kimlik:"m-010033","toprak":true,  t:"1477-01-05", b:"Nancy Savaşı — Cesur Charles'ın ölümü ve Burgonya'nın parçalanması", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Nancy",
-  etiket:["askeri","toprak-kazanc","hanedan","konu-askeri","konu-kisiler","konu-hanedan"],
-  d:"Burgonya Dükü Cesur Charles, Lorraine-İsviçre ittifakına karşı verdiği son savaşta öldü; mirasının büyük bölümü XI. Louis tarafından ilhak edildi, geri kalanı (Flanders, Franche-Comté) Habsburglara miras kaldı. Bu bölünme, sonraki üç yüzyıl Fransa-Habsburg rekabetinin coğrafî temelini kurdu.",
-  kaynak:"Larousse, Encyclopédie, «Louis XI» https://www.larousse.fr/encyclopedie/personnage/Louis_XI/130423 — «exploite aussitôt la mort du Téméraire, le 5 janvier 1477, devant Nancy» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
 { kimlik:"m-010138","toprak":false,  t:"1483-08-30", b:"VIII. Charles'ın tahta çıkışı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","konu-hanedan"],
   d:"On üç yaşında tahta çıkan VIII. Charles adına kız kardeşi Anne de Beaujeu naiplik yaptı; dönemin en önemli siyasî başarısı 1488 Verger Savaşı sonrası Bretanya'nın fiilen kraliyet nüfuzuna girmesiydi. Kralın kendisi 1494'te İtalya'ya sefer düzenleyerek yeni bir çağın kapısını açacaktı.",
   kaynak:"Larousse, Grande Encyclopédie (archive), «Charles VIII» https://www.larousse.fr/archives/grande-encyclopedie/page/2866 — «Placé à la mort de son père, le 30 août 1483, sous la tutelle» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-010213","toprak":true,  t:"1491-12-06", b:"VIII. Charles - Anne de Bretagne evliliği — Bretanya'nın birleşmesi", tur:"evlilik", onem:5, dunya:2, kapsam:"ic", yer_id:"Nantes",
-  etiket:["hanedan","toprak-kazanc","konu-askeri","konu-hanedan"],
-  d:"Kralın Bretanya Düşesi Anne ile evliliği, Fransa'nın son büyük bağımsız feodal beyliğini fiilen krallığa bağladı; birlik 1532'de resmî ilhakla tamamlanacaktı. Bugünkü Fransa'nın altıgen coğrafyası büyük ölçüde bu evlilikle şekillendi.",
-  kaynak:"Larousse, Grande Encyclopédie (archive), «Charles VIII» https://www.larousse.fr/archives/grande-encyclopedie/page/2866 — «il épouse alors la jeune Anne à Langeais le 6 décembre 1491» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
 { kimlik:"m-010260","toprak":true,  odak_yer:["Milano","Floransa","Roma","Napoli"], t:"1494-09-02", b:"İtalyan Savaşları'nın başlaması — VIII. Charles'ın Napoli seferi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","savas","konu-askeri"],
@@ -984,10 +976,10 @@ window.KRONOLOJI_FRANSA = [
   d:"Konferans, Sykes-Picot'nun öngördüğü paylaşımı Milletler Cemiyeti manda sistemi çerçevesinde resmîleştirdi: Suriye ve Lübnan Fransız, Filistin ve Irak İngiliz mandası oldu. TDV maddesi bu tarihi doğrudan kaydeder; karar, bugünkü Suriye-Lübnan sınırlarının uluslararası hukuktaki temelidir.",
   kaynak:"TDV `fransa` maddesi (canlı) — 25 Nisan 1920: San Remo Antlaşması · dunya:4, Ortadoğu manda düzenini kesinleştirmesi nedeniyle", yer_kon:[43.817,7.776] },
 
-{ kimlik:"m-017572","toprak":true,  t:"1920-07-24", b:"Meysalun Savaşı — Fransa'nın Şam'ı işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ "ic_not": "BORC-0101D: aynı gün aynı savaşı anlatan m-039215 bu maddeye birleştirildi (silinen başlık «Meysalun (Han Meyselûn): Fransızlar Suriyelileri yendi, Faysal dönemi sona erdi»; ikinci kaynağı TDV «Suriye»).", kimlik:"m-017572","toprak":true,  t:"1920-07-24", b:"Meysalun Savaşı — Fransa'nın Şam'ı işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"", devlet:"fransa-cumhuriyet",
   etiket:["isgal","askeri","konu-askeri"],
-  d:"Fransız kuvvetleri, Kral Faysal'ın kısa ömürlü Arap Krallığı'nın direnişini Meysalun'da kırıp Şam'a girdi; Suriye mandası böylece fiilen kuruldu. Zafer, San Remo kararlarının silah zoruyla hayata geçirilmesiydi ve Fransız-Arap ilişkilerinde uzun vadeli bir güvensizliğin başlangıcı oldu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «HÂŞİMÎLER (Hasan)» https://islamansiklopedisi.org.tr/hasimiler--hasan — «24 Temmuz’da cereyan eden Meyselûn Savaşı’nın ardından Fransızlar Şam’ı işgal edip» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_kon:[33.53,36.06] },
+  d:"Fransız kuvvetleri, Kral Faysal'ın kısa ömürlü Arap Krallığı'nın direnişini Beyrut-Şam arasında, Han Meyselûn'da kırıp Şam'a girdi; Suriye mandası böylece fiilen kuruldu. Zafer, San Remo kararlarının silah zoruyla hayata geçirilmesiydi ve Fransız-Arap ilişkilerinde uzun vadeli bir güvensizliğin başlangıcı oldu.",
+  kaynak:"Elizabeth F. Thompson, How the West Stole Democracy from the Arabs, Atlantic Monthly Press, 2020 (LSE'deki giriş bölümü, PDF s. 2), https://researchonline.lse.ac.uk/id/eprint/124999/1/Thompson_a_democratic_constitution_for_christians_and_muslims_published.pdf — «On July 24, the invading French defeated the Syrian army at the battle of Maysalun.» · TDV İslâm Ansiklopedisi, «HÂŞİMÎLER (Hasan)» https://islamansiklopedisi.org.tr/hasimiler--hasan — «24 Temmuz’da cereyan eden Meyselûn Savaşı’nın ardından Fransızlar Şam’ı işgal edip» · TDV İslâm Ansiklopedisi, «Suriye» (Cengiz Tomar) — «Han Meyselûn'da Fransızlar'ın Suriyeliler'i ağır bir yenilgiye uğratması»", yer_kon:[33.53,36.06] },
 
 { kimlik:"m-017581","toprak":true,  t:"1920-08-10", b:"Sevr Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],

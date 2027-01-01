@@ -166,8 +166,8 @@ window.KRONOLOJI_COK_HOLLANDA = [
   devlet:"batav-cumhuriyeti", devletler:["batav-cumhuriyeti","fransa-cumhuriyet"], yer_id:"Amsterdam",
   gun:"5 Haziran 1806",
   d:"Napolyon Mart’ta kardeşi Louis’yi Hollanda kralı yapmaya karar vermişti; 5 Haziran 1806’da Paris’te onu kral atadı ve Batav Cumhuriyeti krallığa dönüştü. İmparatorluğa bağlı krallık Kasım’da Kıta Ablukası’na katıldı, ama Louis’nin Hollanda’nın çıkarlarını gözeten tutumu kısa sürede ağabeyiyle çatışmaya yol açtı.",
-  kaynak:"Parlement.com, 'De eerste koning: Koning Lodewijk Napoleon 1806-1810': \"Op 11 maart 1806 nam keizer Napoleon het besluit dat zijn broer, Louis, koning zou worden van Holland\" · TDV `hollanda`: Holland Krallığı'nın kuruluşu \"(1806)\" · Nationaal Archief, 2.01.01.07 Staatssecretarie Lodewijk Napoleon dizini: «Op 5 juni 1806 werd Lodewijk Napoleon Bonaparte … tot koning van het Koninkrijk Holland gekroond» · Canon van Nederland, 'Lodewijk Napoleon wordt ingehuldigd als vorst van het koninkrijk Holland' (canonvannederland.nl/nl/kalender/06/1806-06-05): «Zo wordt Lodewijk Napoleon op 5 juni 1806 in Parijs benoemd tot vorst van het Koninkrijk Holland.»; Parlement.com 'Koninkrijk Holland (1806-1810)': benoemt hij in 1806 zijn broer Lodewijk tot koning; «In november 1806 wordt het Continentaal Stelsel ingevoerd»",
-  ic_not_d:"Künye önerisi batav-cumhuriyeti 1795-1810'u (Holland Krallığı dahil) tek künye sayar (KUNYE-DUNYA-0929 önerisi). Ayrı künye açılırsa bu madde ona taşınmalı.", ic_not_ikiz:"FRANSA-0101, silinen ikiz: m-014521 1806-06-05 «Louis Bonaparte Holland Kralı oldu» (data/kronoloji_cok_hollanda.js) || FRANSA-0101, silinen ikiz: m-038961 1806-06-05 «Lodewijk Napoleon Holland Krallığı'nın kralı oldu» (data/kronoloji_hollanda_b.js)" },
+  kaynak:"Parlement.com, 'De eerste koning: Koning Lodewijk Napoleon 1806-1810': \"Op 11 maart 1806 nam keizer Napoleon het besluit dat zijn broer, Louis, koning zou worden van Holland\" · TDV `hollanda`: Holland Krallığı'nın kuruluşu \"(1806)\" · Nationaal Archief, 2.01.01.07 Staatssecretarie Lodewijk Napoleon dizini: «Op 5 juni 1806 werd Lodewijk Napoleon Bonaparte … tot koning van het Koninkrijk Holland gekroond» · Canon van Nederland, 'Lodewijk Napoleon wordt ingehuldigd als vorst van het koninkrijk Holland' (canonvannederland.nl/nl/kalender/06/1806-06-05): «Zo wordt Lodewijk Napoleon op 5 juni 1806 in Parijs benoemd tot vorst van het Koninkrijk Holland.»; Parlement.com 'Koninkrijk Holland (1806-1810)': benoemt hij in 1806 zijn broer Lodewijk tot koning; «In november 1806 wordt het Continentaal Stelsel ingevoerd» · Canon van Nederland, «Lodewijk Napoleon wordt ingehuldigd als vorst van het koninkrijk Holland» (canonvannederland.nl/nl/kalender/06/1806-06-05)",
+  ic_not_d:"Künye önerisi batav-cumhuriyeti 1795-1810'u (Holland Krallığı dahil) tek künye sayar (KUNYE-DUNYA-0929 önerisi). Ayrı künye açılırsa bu madde ona taşınmalı.", ic_not_ikiz:"FRANSA-0101, silinen ikiz: m-014521 1806-06-05 «Louis Bonaparte Holland Kralı oldu» (data/kronoloji_cok_hollanda.js) || FRANSA-0101, silinen ikiz: m-038961 1806-06-05 «Lodewijk Napoleon Holland Krallığı'nın kralı oldu» (data/kronoloji_hollanda_b.js)", ic_not:"BATI2-0101: ikiz m-026835 (1806-06-05, «Cumhuriyet kaldırıldı; Napolyon'un kardeşi Louis Bonaparte'ın Holland Krallığı ilan edildi») bu maddede birleştirildi", yer:"Amsterdam, Dordrecht" },
 
 
 
@@ -381,12 +381,6 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"834'te Vikingler Frizya'nın en büyük ticaret limanı Dorestad'ı (Wijk bij Duurstede) bastı; baskınlar 837'ye dek yinelendi ve limanın çöküşünü başlattı.",
   kaynak:"Britannica «Viking»; Wikipedia «Dorestad» · yıl hassasiyeti · ikincil" },
 
-{ kimlik:"m-007899","toprak":false,  t:"1302-07-11", b:"Altın Mahmuz Muharebesi (Kortrijk)", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
-  devlet:"flandre", devletler:["flandre","fransa"], yer_id:"Brüj (Brugge)",
-  gun:"11 Temmuz 1302",
-  d:"11 Temmuz 1302'de Flandre şehir milisleri Kortrijk yakınında Robert d'Artois komutasındaki Fransız şövalye ordusunu ağır bir bozguna uğrattı; Flandre kontlarının Fransa karşısındaki özerkliği korundu, şehirlerin siyasî ağırlığı arttı.",
-  kaynak:"Britannica «Battle of the Golden Spurs»; Wikipedia «Battle of the Golden Spurs» · ikincil" },
 
 { kimlik:"m-009447","toprak":true,  t:"1428-07-03", b:"Delft Barışı — Philip Hollanda'nın vârisi", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","konu-siyasi","benelux"],

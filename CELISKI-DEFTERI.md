@@ -3448,6 +3448,20 @@ Omar Bongo'nun ölümü: D. Ehazouambela, Cahiers d'études africaines 206-207 (
 ## Ç-BORC-AFRIKA-METIN-0101-169 (m-943203, 1 Ocak 2027)
 Balša III'ün mirası (1421): TDV «karadag»: Zeta'yı miras olarak Sırp despotuna bıraktı · D. Papović, Radovi ZHP 53/2 (2021), s. 47-67: Despot Stefan'ın vâris atandığına dair kesin dönem kaynağı yok. DURUM: AÇIK (başlık tarafsız yazıldı; iki görüş metinde duruyor).
 
+## Ç-BATI2-0101-1 — Nancy’nin ilk Fransız işgalinin sonu: 1661 / 1663 (1 Ocak 2027, DUZELT-BATI2-0101)
+1661 Vincennes Antlaşması dükalığı iade etti · Parisot II s. 56: Fransızlar Nancy’de «jusqu’au mois d’août 1663» kaldı. KARAR: isg bitişi 1663-08 (fiilî boşaltma), antlaşma metinde. DURUM: KAPALI.
+
+## Ç-BATI2-0101-2 — Elmina’nın İngiltere’ye geçişi: 1871 / 1872 (1 Ocak 2027, DUZELT-BATI2-0101)
+Claridge: sözleşme 25 Şubat 1871, onay 17 Şubat 1872, teslim 6 Nisan 1872. Hollanda bayrağı devir törenine dek kaledeydi. KARAR: sahiplik 6 Nisan 1872 teslimiyle geçer; imza ayrı madde. DURUM: KAPALI.
+
+## Ç-BATI2-0101-3 — Perth ve Dumfries’in geri alınışı: 1312 / 1313 (1 Ocak 2027, DUZELT-BATI2-0101)
+Hume Brown I s. 127: 1311 Linlithgow’dan sonra Perth, Roxburgh, Dumfries, Edinburgh «in rapid succession», yıl ayrılmaz. KARAR: 1313 (yıl, beyanlı); ikinci kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-BATI2-0101-4 — Brustem Muharebesi: 28 / 29 Ekim 1467 (1 Ocak 2027, DUZELT-BATI2-0101)
+Treccani 28 Ekim · Pirenne II s. 283: düşmanla karşılaşma 28 Ekim, savaş «le lendemain», Tongeren ile Sint-Truiden’in teslimi aynı gün. KARAR: madde günü 28’de kalır, iki kentin isg başlangıcı 29 Ekim. DURUM: AÇIK (ikinci bağımsız kaynak okunmadı).
+
+## Ç-BATI2-0101-5 — XIII. Louis’nin Nancy’ye girişi: 21 / 25 Eylül 1633 (1 Ocak 2027, DUZELT-BATI2-0101)
+Tabandaki 25 Eylül’ün okunmuş dayanağı yoktu · Parisot II s. 56: «le 21 Septembre, son entrée solennelle». KARAR: 21 Eylül. DURUM: AÇIK (ikinci kaynak okunmadı).
 ## Ç-DOGUASYA2-0101-1 (m-991809, 1 Ocak 2027)
 Guangzhouwan'ın Çin'e iadesi: iade sözleşmesi 18 Ağustos 1945, uygulama 20 Kasım 1945 (Digithèque MJP) · Dijital Daijisen 1945 · Nihon Kokugo Daijiten 1946. KARAR: 18 Ağustos 1945 (imza günü).
 
@@ -3476,6 +3490,9 @@ Kalgan: 26 Ağustos 1937 (IMTFE, haritanın dayanağı) · 27 Ağustos (Japan Ye
 
 ## Ç-POSTIT2-0101-2 — Çin 1945: işgalin bitişi genel teslim mi, bölge teslimi mi (1 Ocak 2027)
 Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık 1945 (中国受降档案, saac.gov.cn). KARAR: bölge töreninin günü yazıldı (Pekin, Jinan ve Qingdao’da kullanılan ölçüt); Xuzhou ve Jiujiang buna göre düzeldi. DURUM: KAPANDI.
+
+## Ç-POSTIT2-0101-6 — Kaifeng ve Anqing 1938’de ne gün alındı (1 Ocak 2027)
+Kaifeng: 6 Haziran 1938 öğleden sonra (China Year Book 1939, bl. XV) · 6 Haziran (The Japan Year Book 1939-40, günlük) · 5 Haziran (aynı yıllığın anlatı bölümü, s. 1072 yöresi). Anqing: 12 Haziran 1938 (China Year Book 1939) · 12 Haziran gecesi (The Japan Year Book 1939-40, anlatı) · 13 Haziran (aynı yıllığın günlüğü). Hepsi okundu; Japon yıllığı kendi içinde bir gün ayrılır. KARAR: China Year Book ile Japon yıllığının bir bölümünün birleştiği günler: Kaifeng 6, Anqing 12 Haziran; haritada ve m-385208’de gün değişmedi. DURUM: KAPANDI.
 
 ## Ç-POSTIT2-0101-5 — Bhamo 1942’de ne gün alındı (1 Ocak 2027)
 3 Mayıs 1942 (Royal Institute of International Affairs, Chronology of the Second World War, 1947, s. 123, İngiliz) · 3 Mayıs (The Japan Year Book 1942-43 günlüğü, Japon) · 4 Mayıs (M. H. Williams, Chronology 1941-1945, CMH Pub 11-1, ABD ordusu). Üçü de okundu. KARAR: birbirinden bağımsız iki kaynakla 3 Mayıs; Katha ve Namkham Bhamo’nun gününü izler. DURUM: KAPANDI.
@@ -3509,3 +3526,5 @@ Hrvatska enciklopedija 1920 · Treccani (1937) 1923. KARAR: 1920 (yıl). DURUM: 
 
 ## Ç-Y1912-0101-8 — Selanik’in boşaltılması: 30 / 31 Ekim 1944 (1 Ocak 2027, DUZELT-Y1912-0101)
 Hnilicka s. 41 «erst am 30. 10. 44 geräumt», s. 44 31 Ekim · Hronologija s. 898 çekilişi 31 Ekim altında anar. KARAR: 30 Ekim. DURUM: AÇIK.
+## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
+Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).

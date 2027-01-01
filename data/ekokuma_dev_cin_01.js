@@ -167,7 +167,7 @@ window.EKOKUMA_DEVCIN01 = [
 
 { id:"cin-zuo-zongtang-borcla-sefer", tur:"sebep-sonuc",
   baslik:"Doğu Türkistan seferi hangi parayla yapıldı?",
-  olay:["1878-03-16|Zuo Zongtang"],
+  olay:["1877-12-18|Qing orduları Kaşgar'ı geri aldı — Doğu Türkistan yeniden Qing'in oldu"],
   kisa:"General Zuo Zongtang'ın seferi askerî bir başarı diye anlatılır. Perde arkasında tedarik ofisi, yüksek faizli tüccar kredileri ve bir İngiliz bankası vardı.",
   metin:"Taiping İsyanı Qing hazinesini tüketmişti. Zuo Zongtang önce Shaanxi ve Gansu'daki Müslüman isyanlarını bastırmakla görevlendirildi. Saray ona kaynak olarak bazı liman gümrüklerinin ve eyalet vergilerinin bir payını ayırdı, ama para gecikiyor ve eksik geliyordu.\n\n" +
     "Zuo, tüccar Hu Guangyong'a dayandı. 1867'de Şanghay'da Hu'nun yönettiği bir tedarik ve lojistik ofisi kuruldu; buradan silah alındı, erzak taşındı, borç bulundu. Önce yerel tüccarlardan köprü krediler, unvan satışından gelen gelir, sonra yabancı tüccar kredileri devreye girdi. 1867-1868 kredilerinde faiz aylık yüzde 1,5'e kadar çıkıyordu; yani basit hesapla yılda yüzde 18. Teminat çoğunlukla liman gümrükleriydi. O gümrükler ise 1854'te Şanghay'da başlayan ve sonra yabancı bir genel müfettişin yönetimine giren bir sisteme bağlanmıştı. 1877'de Zuo'nun ordusunun ihtiyaç duyduğu krediyi HSBC sağladı.\n\n" +

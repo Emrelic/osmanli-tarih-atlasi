@@ -398,7 +398,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "kimdir-yi-seong-gye",
   "baslik": "Joseon Kralı Taejo (Yi Seong-gye) kimdir?",
   "olay": [
-   "1388-01-01|Yi Seong-gye Wihwa Adası'ndan geri döndü — Goryeo'yu devirmenin eşiği"
+   "1388-06-26|Yi Seong-gye Wihwa Adası'ndan geri döndü — Goryeo'yu devirmenin eşiği"
   ],
   "kisa": "Wihwa Adası'ndan dönüp iktidarı alan, 1392'de Joseon hanedanını kuran komutan.",
   "metin": "Yi Seong-gye, Hwaryeong'da (bugünkü Yeongheung) doğdu ve çetin savaşlarda, özellikle Hamheung ovasındaki zaferiyle ün kazandı. Ming'in Cheollyeong'da bir komutanlık kurma bildirimi üzerine Goryeo Liaodong seferine çıktı; sefere karşı olan Yi, Wihwa Adası'ndan ordusunu geri çevirdi, başkente yürüdü ve Kral U ile Choe Yeong'u devirdi. 1392 Temmuz'unda Kral Gongyang'ı uzaklaştırıp yeni hanedanın kurucusu olarak tahta çıktı; devletin adını Joseon yaptı ve başkenti Hanyang'a taşıdı. Oğulları arasında veraset kavgası çıkınca tahtı Yi Bang-gwa'ya bıraktı; 1408'de Changdeok Sarayı'nda öldü.",
@@ -412,7 +412,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "hatirlandi-yi-seong-gye",
   "baslik": "Joseon Kralı Taejo (Yi Seong-gye) nasıl hatırlandı?",
   "olay": [
-   "1388-01-01|Yi Seong-gye Wihwa Adası'ndan geri döndü — Goryeo'yu devirmenin eşiği"
+   "1388-06-26|Yi Seong-gye Wihwa Adası'ndan geri döndü — Goryeo'yu devirmenin eşiği"
   ],
   "kisa": "Yeni hanedanın temellerini atan kurucu; aynı zamanda hükümdarını deviren bir komutan.",
   "metin": "Kore akademik ansiklopedisinin Taejo maddesi onu yeni hanedanın temelini ve ana siyasetlerini hazırlayan kurucu olarak değerlendirir. Aynı ansiklopedinin Wihwa Adası maddesi ise dönüşü hanedan değişiminin başlangıcı sayar: seferden tek başına dönen komutan başkente saldırmış, Kral U ile Choe Yeong'u devirmiştir. Yani bu olay bir yandan yeni bir düzenin doğuşu, öte yandan meşru Goryeo yönetimine karşı silahlı bir müdahaledir. Saltanatı da oğulları arasındaki şiddetli veraset mücadelesiyle gölgelenmiş, kendisi tahtı bırakıp emekli kral olmuştur.",
