@@ -102,7 +102,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 { kimlik:"m-008264","toprak":true,  taraflar:["merini","zeyyani"], t:"1337-01-01", b:"Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti (geçici) sona erdi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   ic_not_ham_d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti (bkz. [[zeyyani]]).", d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti.",
-  kaynak:"TDV `meriniler`: 737/1337'de Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti sona erdirildi", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_kuzeyafrika.js dosyasındaki 1337-01-01 «Merînîler Tilimsan'ı ele geçirdi» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV `tilimsan`: Merînî fethi (1337) · bkz. TDV `meriniler`. ic_not_d: LAB2-3112 d’den taşındı: bkz. [[merini]] — aynı olay, dunya değeri o dosyayla tutarlı." },
+  kaynak:"TDV `meriniler`: 737/1337'de Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti sona erdirildi", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_kuzeyafrika.js dosyasındaki 1337-01-01 «Merînîler Tilimsan'ı ele geçirdi» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV `tilimsan`: Merînî fethi (1337) · bkz. TDV `meriniler`. ic_not_d: LAB2-3112 d’den taşındı: bkz. [[merini]] — aynı olay, dunya değeri o dosyayla tutarlı. || HAVVA1850-0101: 1337-01-01 «Merinîler Tilimsan'ı kısa süreliğine ele geçirdi» kaydı aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-008396","toprak":true,  taraflar:["merini"], t:"1347-09-15", b:"Tunus'a girilip Hafsî toprakları alındı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -352,9 +352,9 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Merînî hükümdarı Ebû İnân, Tilimsan'ı ikinci kez ele geçirerek Abdülvâdîlerin ikinci hükümranlık dönemine son verdi. Abdülvâdî (Zeyyânî) devletinde böylece ikinci bir fetret devri başladı.",
   kaynak:"TDV «Tilimsân» · TDV «Merînîler»: \"759/1358'de Ebû İnân Tilimsân'a girdi\" · TDV İslâm Ansiklopedisi, «Abdülvâdîler» md.: 1352", ic_not_d:"LAB2-3112 d’den taşındı: bkz. [[merini]].", kisiler:"Ebû İnân", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_cok_ince_misir_orta_asya.js dosyasındaki 1352-01-01 «Merinî Ebû İnân Tilimsân'ı yeniden aldı — ikinci fetret» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV: abdulvadiler — 'Merînîler'den Ebû İnân tarafından 1352'de Tilimsân'ın tekrar zaptedilmesi ile Abdülvâdîler Devleti'nde ikinci bir fetret devri başladı.'. ic_not_t: TDV yalnız yıl verir.", ic_not_kaynak:"LAB2-3112 (denetim): önceki kaynak alanı: TDV `tilimsan` · TDV `meriniler`: \"759/1358'de Ebû İnân Tilimsân'a girdi\" · TDV İslâm Ansiklopedisi, «Abdülvâdîler» md.: 1352" },
 
-{ kimlik:"m-008576","toprak":true,  taraflar:["zeyyani"], t:"1360-01-01", b:"Merînî harekâtı başarısız kaldı, Abdülvâdîler kalıcı bağımsızlığını kazandı", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
+{ kimlik:"m-008576","ic_not":"önceki metin «kalıcı bağımsızlık … bir asır daha (1554)» diyordu; 1370-1372 Merînî işgaliyle çelişiyordu · HAVVA1850-0101","toprak":true,  taraflar:["zeyyani"], t:"1360-01-01", b:"Merînî harekâtı başarısız kaldı, Abdülvâdîler bağımsızlığını geri kazandı", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Ebû İnân'ın ölümünden sonra Merînîlerin Mağrib-i Evsat'taki (Orta Mağrib) yeni harekâtından sonuç alınamadı; Abdülvâdîler bu kez kalıcı olarak bağımsızlığını kazandı ve hanedan bir asır daha (1554'e kadar) sürecekti.",
+  d:"Ebû İnân’ın ölümünden sonra Merînîlerin Orta Mağrib’deki yeni harekâtından sonuç çıkmadı, Abdülvâdî toprakları Merînî hâkimiyetinden çıktı. Merînîler 1370-1372 arasında Tilimsan’ı bir kez daha alacaktı.",
   kaynak:"TDV `tilimsan` · TDV `meriniler`: \"Ebû Sâlim, 761 (1360) yılında Mağrib-i Evsat’ta gerçekleştirdiği harekâttan bir netice alamadı ve Abdülvâdîler’in toprakları Merînî hâkimiyetinden çıktı.\"", ic_not_d:"LAB2-3112 d’den taşındı: bkz. [[merini]]." },
 
 { kimlik:"m-009467","toprak":false,  taraflar:["zeyyani"], t:"1430-01-01", b:"İç kale surları yeniden yaptırıldı", tur:"kultur", onem:2, dunya:1, kapsam:"ic", yer_id:"Tilimsan",
@@ -362,20 +362,20 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Ebü'l-Abbas Ahmed, Tilimsan'ın iç kale surlarını yeniden yaptırdı.",
   kaynak:"TDV `tilimsan`: Surların onarımı (1430-1431)" },
 
-{ kimlik:"m-010511","toprak":true,  taraflar:["zeyyani"], t:"1511-01-01", b:"Şehir İspanyollar tarafından ele geçirildi", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
+{ kimlik:"m-010511","ic_not":"başlık «Şehir İspanyollar tarafından ele geçirildi» idi. TDV «işgal» (1511) der, Mercier yalnız vasallık (1512) verir; haritada İspanyol dilimi açılmadı (Ç-HAVVA1850-0101-1) · HAVVA1850-0101","kesinlik":"yil","toprak":true,  taraflar:["zeyyani"], t:"1511-01-01", b:"Tilimsan’daki Zeyyânîler İspanya’ya bağımlı oldu", tur:"vassal", onem:5, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"İspanya, Reconquista sonrası Kuzey Afrika kıyılarına yayılma siyasetinin bir parçası olarak Tilimsan'ı ele geçirdi; Zeyyânî hanedanı fiilen İspanyol vesayetine girdi.",
-  kaynak:"TDV `tilimsan`: İspanyol işgali (1511)" },
+  d:"İspanya, Oran ve Mersalkebir’i aldıktan sonra Zeyyânî emîrini vergiye bağladı. Hanedan Tilimsan’da kaldı, ama fiilen İspanyol vesayetine girdi.",
+  kaynak:"E. Mercier, Histoire de l’Afrique septentrionale III (1891, okundu 1.01.2027), hükümdar tablosu: emîr 1512’de «devient vassal de l’Espagne» · TDV `tilimsan`: İspanyol işgali (1511)" },
 
 { kimlik:"m-010639","toprak":true,  taraflar:["zeyyani"], t:"1517-01-01", b:"Oruç Reis şehri İspanyol işgalinden kurtardı", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","konu-askeri"],
   d:"Osmanlı hizmetindeki denizci Oruç Reis (Barbaros'un ağabeyi), Tilimsan'ı İspanyol işgalinden kurtardı — Osmanlı korsan-denizcilerinin Orta Mağrib'e ilk büyük müdahalesi ve Cezayir Ocaklığı'nın doğuşuna giden sürecin bir parçası. Halk onu coşkuyla karşıladı.",
   kaynak:"TDV «Tilimsân»: \"923'te (1517) şehri İspanyol işgalinden kurtardı\" · TDV İslâm Ansiklopedisi, «Abdülvâdîler» md.: 1517", kisiler:"Oruç Reis", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_cok_ince_misir_orta_asya.js dosyasındaki 1517-01-01 «Oruç Reis Tilimsân'ı zaptetti» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV: abdulvadiler — '…1517'de Tilimsân'ı zaptetti.' · TDV: tilimsan — 'Oruç Reis 923'te (1517) şehri İspanyol işgalinden kurtardı…'. ic_not_t: TDV yalnız yıl verir. ic_not_d: LAB2-3112 d’den taşındı: TDV Tilimsân maddesine göre", ic_not_kaynak:"LAB2-3112 (denetim): önceki kaynak alanı: TDV `tilimsan`: \"923'te (1517) şehri İspanyol işgalinden kurtardı\" · TDV İslâm Ansiklopedisi, «Abdülvâdîler» md.: 1517" },
 
-{ kimlik:"m-010862","toprak":true,  taraflar:["zeyyani"], t:"1529-01-01", b:"Hızır Reis (Barbaros) şehri zaptedip yerel hanedana bıraktı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
+{ kimlik:"m-010862","kisiler":"Hızır Reis (Barbaros Hayreddin)","kesinlik":"yil","ic_not_ikiz":"HAVVA1850-0101: 1529-01-01 «Hızır Reis (Barbaros) Tilimsân'ı zaptedip Zeyyânî emîrini nüfuzuna aldı» kaydı aynı olaydı, buraya birleştirildi. Eski metni: Hızır Reis Tilimsân'ı zaptetti ve idaresini bir Zeyyânî emîrine bırakarak şehri Cezayir'in nüfuzu altına aldı. 1534'te Tunus'ta İspanyollara yenilmesinin ardından Tilimsân emîri İspanyollarla hareket etmeye başladı. Birleşen kaydın kaynağı: TDV: tilimsan — 'Hızır Reis (Barbaros Hayreddin) 1529'da Tilimsân'ı zaptedip buranın idaresini II. …'. ic_not_t: TDV yalnız yıl verir. ⚠️ Hanedanın sonu: abdulvadiler 1550 der, tilimsan 960/1553 'kesin biçimde ele geçirildi' der; künye 1553'ü kullanıyor — iki TDV maddesi çelişiyor, bildirildi..","bolge_onem":3,"toprak":true,  taraflar:["zeyyani"], t:"1529-01-01", b:"Hızır Reis (Barbaros) Tilimsan’ı alıp Zeyyânî emîrini Cezayir’in nüfuzuna bağladı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","konu-askeri","konu-hanedan"],
-  d:"Barbaros Hayreddin Paşa (Hızır Reis) şehri zaptedip II. Ebû Muhammed Abdullah'a bıraktı; Zeyyânîler artık fiilen Osmanlı-İspanya çekişmesinin bir tampon bölgesiydi.",
-  kaynak:"TDV `tilimsan`: Hızır Reis'in müdahalesi (1529)" },
+  d:"Barbaros Hayreddin (Hızır Reis) şehri aldı ve idaresini II. Ebû Muhammed Abdullah’a bıraktı. Tilimsan bundan sonra Osmanlı ile İspanya arasında el değiştiren bir tampon bölge oldu; 1534’te Tunus’ta yenilgiye uğrayınca emîr yeniden İspanyollara yaklaştı.",
+  kaynak:"TDV `tilimsan`: Hızır Reis'in müdahalesi (1529) · E. Mercier, Histoire de l’Afrique septentrionale III (1891, okundu 1.01.2027): emîr 1529’dan (Peñon’un alınışı) sonra Hayreddin’e boyun eğdi" },
 
 { kimlik:"m-011067","toprak":false,  taraflar:["zeyyani"], t:"1541-01-01", b:"Taht kavgası, İspanya müdahale etti", tur:"isyan", onem:3, dunya:2, kapsam:"ic", yer_id:"Tilimsan",
   etiket:["isyan","konu-isyan"],

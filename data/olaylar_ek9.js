@@ -207,7 +207,7 @@ window.OLAYLAR_EK9 = [
 // doğuda Ahmed Bey'in beyliği, batıda Emîr Abdülkādir'in devletiydi.
 // Bu madde, düzeltmenin ihtiyaç duyduğu kırılmayı önceden açar.
 
-{ kimlik:"m-015155","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:2, t:"1832-11-22", k:"fetih", etiket:["isyan","konu-askeri","konu-isyan"],
+{ kimlik:"m-015155","taraflar":["abdulkadir"],"ic_not_ikiz":"HAVVA1850-0101: 1832-11-22 «Batı Cezayir kabileleri tarafından emîrü'l-mü'minîn ilan edildi» kaydı aynı olaydı, buraya birleştirildi.","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:2, t:"1832-11-22", k:"fetih", etiket:["isyan","konu-askeri","konu-isyan"],
   b:"Emîr Abdülkādir'in devletinin kuruluşu — batı Cezayir'de direnişin merkezîleşmesi",
   gun:"22 Kasım 1832", yer:"Muaskar, Tagdempt, batı ve orta Cezayir", kisiler:"Abdülkādir el-Cezâirî, Muhyiddin el-Hasenî",
   d:"Cezayir'in düşüşünden sonra dağılan direniş, Kādirî şeyhi Muhyiddin'in oğlu genç Abdülkādir etrafında toplandı; 22 Kasım 1832'de Muaskar yakınlarında kabile reisleri ona 'emîrü'l-mü'minîn' sıfatıyla biat etti. Kurduğu yapı bir kabile ittifakı değil düzenli bir devletti: darphanesi, barut imalâthanesi, vergi düzeni ve Tagdempt'te bir başkenti vardı. Fransa 1837 Tâfnâ Antlaşması'yla hâkimiyetini resmen tanıdı. Abdülkādir Osmanlı'ya değil Fas sultanı Abdurrahman'ın metbûiyetine sığındı; yani bu topraklar 1832'den sonra Osmanlı tâbiiyeti değildir. 23 Aralık 1847'de teslim oldu ve Osmanlı Devleti de aynı yıl Cezayir üzerindeki haklarının sona erdiğini ilân etti.",

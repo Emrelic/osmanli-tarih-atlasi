@@ -22,12 +22,6 @@ window.KRONOLOJI_COK_INCE_MISIR_ORTA_ASYA = [
     kaynak:"TDV: abdulvadiler — 'Oruç Reis şehri yedi ay müdafaa ettiyse de … şehid düşünce (1518), Tilimsân Türkler'in elinden çıktı.'",
     ic_not_t:"TDV yalnız yıl verir.",
     taraflar:["zeyyani"], etiket:["konu-siyasi"] },
-  { kimlik:"m-010859","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1529-01-01", yer_id:"Tilimsan", k:"askeri",tur:"askeri", b:"Hızır Reis (Barbaros) Tilimsân'ı zaptedip Zeyyânî emîrini nüfuzuna aldı",
-    gun:"(kaynak yıl verir)", yer:"Tilimsân", kisiler:"Hızır Reis (Barbaros Hayreddin)",
-    d:"Hızır Reis Tilimsân'ı zaptetti ve idaresini bir Zeyyânî emîrine bırakarak şehri Cezayir'in nüfuzu altına aldı. 1534'te Tunus'ta İspanyollara yenilmesinin ardından Tilimsân emîri İspanyollarla hareket etmeye başladı.",
-    kaynak:"TDV: tilimsan — 'Hızır Reis (Barbaros Hayreddin) 1529'da Tilimsân'ı zaptedip buranın idaresini II. …'",
-    ic_not_t:"TDV yalnız yıl verir. ⚠️ Hanedanın sonu: abdulvadiler 1550 der, tilimsan 960/1553 'kesin biçimde ele geçirildi' der; künye 1553'ü kullanıyor — iki TDV maddesi çelişiyor, bildirildi.",
-    taraflar:["zeyyani"], etiket:["konu-siyasi"] },
 
   // ── FUNC (Sennâr) ──
   { kimlik:"m-012014","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1604-01-01", yer_id:"Sennar", k:"siyasi",tur:"siyasi", b:"Func sultanı II. Abdülkādir Etiyopya hâkimiyetini kabul ettiği için tahttan indirildi",
