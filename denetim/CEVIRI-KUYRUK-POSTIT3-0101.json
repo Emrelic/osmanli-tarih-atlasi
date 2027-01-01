@@ -52,6 +52,13 @@
    "alan": "d"
   },
   {
+   "kimlik": "m-014801",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1816-06-26",
+   "d": "Birleşik Hollanda Krallığı ile Prusya Aachen'de sınırlarını belirledi. Üzerinde anlaşılamayan Moresnet çevresi iki devletin ortak yönetimine bırakıldı (Tarafsız Moresnet). Antlaşma sınırı Mook yakınına kadar çizdi; kuzeyi 7 Ekim 1816'da Kleve'de belirlendi. Güneydeki kesim 1839'da Belçika'ya geçti.",
+   "alan": "d"
+  },
+  {
    "kimlik": "m-011708",
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1581-07-26",
@@ -62,21 +69,21 @@
    "kimlik": "m-010657",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1517-04-13",
-   "d": "21 Rebîülevvel 923'te (13 Nisan 1517) Tomanbay, yakalanışından yalnızca on dört gün sonra Kahire'de Bâbüzüveyle kapısında asılarak idam edildi. Bu infazla birlikte 1382'den beri süren Burcî Memlük Sultanlığı sona erdi; Mısır, Suriye ve Hicaz Osmanlı hakimiyetine girdi ve halifeliğin sembolik merkezi Kahire'den İstanbul'a taşındı. Memlüklere gevşek biçimde bağlı Berka kentleri de sahipsiz kaldı: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye, Derne, Ayn el-Ğazâle (Bomba).",
+   "d": "21 Rebîülevvel 923'te (13 Nisan 1517) Tomanbay, yakalanışından yalnızca on dört gün sonra Kahire'de Bâbüzüveyle kapısında asılarak idam edildi. Bu infazla birlikte 1382'den beri süren Burcî Memlük Sultanlığı sona erdi; Mısır, Suriye ve Hicaz Osmanlı hakimiyetine girdi ve halifeliğin sembolik merkezi Kahire'den İstanbul'a taşındı. Memlüklere gevşek biçimde bağlı Berka kentlerinin (Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye, Derne, Ayn el-Ğazâle (Bomba)) Osmanlı'ya ne zaman bağlandıkları kesin değil.",
    "alan": "d"
   },
   {
    "kimlik": "m-003112",
    "dosya": "data/olaylar_ortacag_ortadogu.js",
    "t": "0868-09-15",
-   "d": "Ahmed b. Tolun vali vekili olarak Mısır'a girdi; Tolunoğulları'nın temelleri atıldı Mısır'a bağlı Berka kentleri de onun idaresini izledi: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
+   "d": "Ahmed b. Tolun vali vekili olarak Mısır'a girdi; Tolunoğulları'nın temelleri atıldı. Mısır'a bağlı Berka kentleri de onun idaresini izledi: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
    "alan": "d"
   },
   {
    "kimlik": "m-003351",
    "dosya": "data/olaylar_ortacag_ortadogu.js",
    "t": "0905-01-11",
-   "d": "Şeybân b. Ahmed teslim oldu, Abbâsî ordusu Fustat'a girdi; Tolunoğulları yıkıldı (Ocak 905) Mısır'a bağlı Berka kentleri de yeniden Abbâsî idaresine girdi: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
+   "d": "Şeybân b. Ahmed teslim oldu, Abbâsî ordusu Fustat'a girdi; Tolunoğulları yıkıldı (Ocak 905). Mısır'a bağlı Berka kentleri de yeniden Abbâsî idaresine girdi: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
    "alan": "d"
   },
   {
@@ -139,7 +146,7 @@
    "kimlik": "m-993108",
    "dosya": "data/olaylar_postit_665.js",
    "t": "1805-10-26",
-   "b": "Prusyalılar Hannover'i Fransızların boşalttığı başkentte devraldı",
+   "b": "Hannover'de Fransız işgali bitti",
    "d": "Fransız ordusu Avusturya seferi için ülkeden çekildi; Prusya birlikleri 26 Ekim 1805'te Hannover şehrine girdi.",
    "alan": "b+d"
   },
@@ -173,14 +180,6 @@
    "t": "1807-07-09",
    "b": "Cottbus Prusya'dan Saksonya'ya geçti",
    "d": "Tilsit'te Prusya ile imzalanan barışın 12. maddesi, Aşağı Lausitz'deki Cottbus çevresini Saksonya kralına bıraktı.",
-   "alan": "b+d"
-  },
-  {
-   "kimlik": "m-993113",
-   "dosya": "data/olaylar_postit_665.js",
-   "t": "1813-01-01",
-   "b": "Cottbus yeniden Prusya'nın elinde",
-   "d": "1813'te Napolyon'a karşı açılan savaşta Prusya, Saksonya'ya bıraktığı Cottbus çevresini geri aldı. Hak 1815'te Viyana'da tanındı.",
    "alan": "b+d"
   },
   {

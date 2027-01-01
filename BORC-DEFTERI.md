@@ -5912,12 +5912,12 @@ Harita düzeltmeleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşud
 - [ ] B-BIRLESIK16-0101-HETUALA (1.01.2027): 2s açığı, Hetu Ala (Xinbin) 1616-02-17. Maddesi var (m-012148, ikizi m-025521), ama `kronoloji_cin.js` Değişmez 2 evreninde değil. Madde evrendeki bir dosyaya taşınmalı ya da evren genişletilmeli; yapılmadı.
 
 ## POSTIT3-0101 (1 Ocak 2027, duzelt-postit3-0101)
-- [ ] B-POSTIT3-0101-01 (#749, EMRE KARARI): Berka kentleri 1517-04-13 → 1551-08-15 boş bırakıldı. TDV «Berka» bölgenin Mısır'ın fethinden sonra bu idareye bağlandığını söyler (TDV kapalı, bu işte AÇILAMADI). Soru: Osmanlı 1517'den mi, 1551'den mi? Seçilen varsayılan: boşluk.
-- [ ] B-POSTIT3-0101-02 (#749): Berka zinciri bölge tanığına dayanır; kente özgü tanık BULUNAMADI. Ecdâbiye'nin 978 öncesi ve Derne ile Ayn el-Ğazâle'nin 1281 öncesi DENENMEDİ. Bubtana, Durham tezi: site kapalı, AÇILAMADI.
+- [ ] B-POSTIT3-0101-01 (#749, TDV BEKLİYOR): Berka kentleri 1517-04-13 → 1551-08-15 boşluk KALIR (koordinatör kararı, 01.01.2027). TDV «Berka» maddesi AÇILAMADI (kapalı site); açılınca bölge cümlesi yeniden okunacak.
+- [ ] B-POSTIT3-0101-02 (#749): Berka zinciri bölgeyi anlatan kaynağa dayanır; kente özgü tanık BULUNAMADI. Ecdâbiye'nin 978 öncesi ile Derne ve Ayn el-Ğazâle'nin 1281 öncesi DENENMEDİ. Ecdâbiye'nin Zîrîlerden çıkış günü BULUNAMADI (1051, Berka'dan). Bubtana, Durham tezi: site kapalı, AÇILAMADI.
 - [ ] B-POSTIT3-0101-03 (#670): Hulst'un Farnese'ye geçişi 1583 sonbaharı (Pirenne IV s. 187); gün BULUNAMADI, kayıt değişmedi.
 - [ ] B-POSTIT3-0101-04 (#698): Hannover şehri dışındaki kentlerin 1803, 1805 ve 1806 işgal günleri BULUNAMADI (Heinemann ve Thimme yalnız ülke genelini verir). Stade, Verden, Lüneburg'un 1813 kurtuluş günleri DENENMEDİ; 4 Kasım ülke genelidir. Baden etiketi DENENMEDİ.
-- [ ] B-POSTIT3-0101-05 (#697): Cottbus'un 1813'te Prusya'ya fiilî dönüşünün günü DENENMEDİ (yıl eski kayıttan, EB1911; akademik teyit gerekir). Lübben'in 1368 öncesi BULUNAMADI.
-- [ ] B-POSTIT3-0101-06 (#734): Tekes ve Yulduz uçları abi merkezden; vadiye özgü gün BULUNAMADI. Tekes'in Ruslarca boşaltıldığı gün okunmadı (isg sonu 1881-08-19 onay günü; Gulca 1882-03-22). 1634 öncesi DENENMEDİ.
+- [ ] B-POSTIT3-0101-05 (#697): Cottbus'un Prusya'ya fiilen dönüşü (1813?) yazılmadı; günü DENENMEDİ, yıl yalnız EB1911'de. 1462 ucu da yalnız EB1911'e dayanır. Lübben'in 1368 öncesi BULUNAMADI.
+- [ ] B-POSTIT3-0101-06 (#734): Tekes ve Yulduz uçları abi merkezden; vadiye özgü gün BULUNAMADI. Tekes işgal sonu Gulca ile aynı (1882-03-22); gün kaynakta okunmadı ve ±30 günde Tekes'i anan madde yok. 1634 öncesi DENENMEDİ.
 - [ ] B-POSTIT3-0101-07 (#689): 1889'da São Paulo'nun en batısında yerleşim BULUNAMADI (Avanhandava kolonisi için IBGE yalnız 1904'ten başlar). Conceição de Monte Alegre DENENMEDİ.
 - [ ] B-POSTIT3-0101-08 (#699): 8 Ağustos - 5 Kasım 1930 notalarının metni taranmış görüntüdür, OKUNMADI (başlık okundu). Smith 1961 bu oturumda yeniden açılmadı.
 - [ ] B-POSTIT3-0101-09: Tam denetle, paketle ve damga KOŞULMADI (kural); veri kendi betiğiyle tabana karşı sınandı. Yeni sınır kayıtlarına tarayıcıda bakılmadı.
