@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1713,
-  "silinen": 755,
-  "kunye": 73
+  "madde": 1851,
+  "silinen": 799,
+  "kunye": 77
  },
  "maddeler": [
   {
@@ -361,6 +361,19 @@
    "gun": "19 Temmuz 1296"
   },
   {
+   "kimlik": "m-007827",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1296-08-28",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+   "yer": "Berwick, Peel (Man), Castletown (Man), Glasgow, Perth (İskoçya), Aberdeen, Inverness, Dumfries"
+  },
+  {
    "kimlik": "m-007830",
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1299-01-01",
@@ -392,6 +405,19 @@
    "eski_b": "Delhi Sultanlığı Wadhwan'yi Çaulukya'dan devraldı — Wadhwan",
    "b": "Gucerât'ın alınışıyla Wadhwan Vaghela'dan Delhi Sultanlığı'na geçti",
    "d": "Delhi Sultanlığı'nın Gucerât seferiyle Vaghela hâkimiyeti sona erdi; Wadhwan, bölgenin merkezi Patan'la birlikte Delhi yönetimine girdi."
+  },
+  {
+   "kimlik": "m-007838",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1297-09-11",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_dosya": "data/kronoloji_ingiltere.js",
+   "yer": "Stirling, Glasgow, Perth (İskoçya), Aberdeen, Inverness, Dumfries"
   },
   {
    "kimlik": "m-007854",
@@ -439,15 +465,18 @@
   },
   {
    "kimlik": "m-007899",
-   "dosya": "data/kronoloji_cok_hollanda.js",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1302-07-11",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "BIRLESIK16"
    ],
-   "d": "11 Temmuz 1302'de Flandre şehir milisleri Kortrijk yakınında Robert d'Artois komutasındaki Fransız şövalye ordusunu ağır bir bozguna uğrattı; Flandre kontlarının Fransa karşısındaki özerkliği korundu, şehirlerin siyasî ağırlığı arttı."
+   "eski_dosya": "data/kronoloji_cok_hollanda.js",
+   "d": "11 Temmuz 1302'de Flandre şehir milisleri Kortrijk yakınında Robert d'Artois komutasındaki Fransız şövalye ordusunu ağır bir bozguna uğrattı; Flandre kontlarının Fransa karşısındaki özerkliği korundu, şehirlerin siyasî ağırlığı arttı.",
+   "yer": "Kortrijk, Gent, Ypres, Steenvoorde"
   },
   {
    "kimlik": "m-007904",
@@ -508,6 +537,24 @@
     "BIRLESIK16"
    ],
    "yer": "Uccayn (Ujjain) · Dhâr · Mandu (Mândû)"
+  },
+  {
+   "kimlik": "m-007939",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1305-06-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_t": "1305-01-01",
+   "eski_b": "Flandre kontu Valon Flandre'ı (Lille, Douai, Béthune) Fransa kralı IV. Philippe'e bıraktı: Lille",
+   "b": "Athis-sur-Orge Antlaşması: Lille, Douai ve Béthune rehin olarak Fransa kralına kaldı",
+   "d": "Flandre kontu Robert de Béthune, IV. Philippe ile barışmak için dört yılda 400.000 livre ödemeyi ve kentlerin surlarını yıkmayı kabul etti. Kral, koşullar yerine gelene kadar Lille, Douai ve Béthune kastellanlıklarını rehin olarak elinde tutacaktı; devir 1320'de kesinleşti. Lille ile Douai 1369'daki Burgonya evliliğiyle Flandre'ye dönecekti.",
+   "yer": "Lille, Douai, Béthune"
   },
   {
    "kimlik": "m-007960",
@@ -592,6 +639,22 @@
    "d": "Saint Jean şövalyeleri Rodos'a yerleştikten sonra İstanköy'ü de alarak (1315) yeni kaleler yaptı. Ada böylece 1523'e kadar süren şövalye hâkimiyetine girdi. 1310'da Rodos şehrinin düşmesinden sonra Kos'u kimin yönettiği ise ayrıntılı bilinmiyor."
   },
   {
+   "kimlik": "m-008052",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1318-04-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_t": "1318-01-01",
+   "eski_dosya": "data/kronoloji_ingiltere.js",
+   "d": "Robert Bruce'un kuvvetleri 1315'ten beri abluka altında tuttukları Berwick'i Nisan 1318'de ele geçirdi; 1296'dan beri İngiliz elinde olan kent İskoçya'ya döndü. Bannockburn'den sonra İngiltere'ye indirilen en ağır darbe buydu.",
+   "yer": "Berwick-upon-Tweed"
+  },
+  {
    "kimlik": "m-008054",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1318-01-01",
@@ -648,6 +711,21 @@
    "d": "Stefan Deçanski 1330'da Bizans'ın elindeki İştip'i ve Köprülü'yü (Veles) Sırp devletine kattı. Köprülü'nün alınışı 28 Temmuz 1330'daki Velbujd Savaşı'nın ardından gerçekleşti."
   },
   {
+   "kimlik": "m-008212",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1333-07-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_b": "Kamakura kuşatması sona erdi: Nitta Yoshisada Kamakura'yı aldı, Hojo Takatoki intihar etti, Kamakura bakufu yıkılıp yerini Kenmu yönetimine bıraktı",
+   "b": "Kamakura düştü, şogunluk yıkıldı; iktidar İmparator Go-Daigo'ya döndü",
+   "d": "Go-Daigo'nun isyanı, Ashikaga Takauji ile Nitta Yoshisada'nın taraf değiştirmesiyle başarıya ulaştı. Nitta Yoshisada Kamakura'yı kuşatıp aldı; son önder Hōjō Takatoki, ailesi ve adamlarıyla Tōshō-ji'de intihar etti. Yüz elli yıllık ilk şogunluk sona erdi, kısa ömürlü Kenmu yönetimi başladı. Oki Adası da bu yönetime geçti."
+  },
+  {
    "kimlik": "m-008223",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1334-01-01",
@@ -700,9 +778,10 @@
     "d"
    ],
    "dal": [
-    "ASYA-METIN-0101"
+    "ASYA-METIN-0101",
+    "DOGU-ASYA2-0101"
    ],
-   "d": "Go-Daigo'nun saray soylularını kayıran reformlarına küsen Takauji, Minatogawa zaferinin ve Kyoto'da Go-Daigo güçlerini yenmesinin ardından rakip imparator Kōmyō'yu tahta çıkardı ve 17 maddelik Kenmu Shikimoku ile yeni askerî yönetimin ilkelerini bildirdi. Muromachi bakufunun fiilî kuruluşu bu tarih sayılır; Takauji şogun unvanını 1338'de aldı. Go-Daigo ise güneydeki Yoşino'ya kaçarak kendi sarayını sürdürdü ve 56 yıl sürecek Kuzey ve Güney Saraylar (Nanboku-chō) bölünmesi başladı."
+   "d": "Go-Daigo'nun saray soylularını kayıran reformlarına küsen Takauji, Minatogawa zaferinin ve Kyoto'da Go-Daigo güçlerini yenmesinin ardından rakip imparator Kōmyō'yu tahta çıkardı ve 17 maddelik Kenmu Shikimoku ile yeni askerî yönetimin ilkelerini bildirdi. Muromachi bakufunun fiilî kuruluşu bu tarih sayılır; Takauji şogun unvanını 1338'de aldı. Go-Daigo ise güneydeki Yoşino'ya kaçarak kendi sarayını sürdürdü ve 56 yıl sürecek Kuzey ve Güney Saraylar (Nanboku-chō) bölünmesi başladı. Oki Adası da yeni şogunluğa bağlandı."
   },
   {
    "kimlik": "m-008274",
@@ -735,6 +814,18 @@
    "eski_dosya": "data/kronoloji_venedik.js",
    "d": "Floransa ile ittifak kuran Venedik, Mastino della Scala’ya karşı savaşı kazandı; 24 Ocak 1339 Venedik Barışı’yla Treviso’yu aldı. Şehir beş yıl sonra törenle bağlılık bildirdi. 1381’e kadar süren bu yönetim, cumhuriyetin anakaradaki ilk mütevazı toprak deneyimiydi.",
    "yer": "Treviso"
+  },
+  {
+   "kimlik": "m-008291",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1339-03-19",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Nijmegen, Arnhem, Venlo"
   },
   {
    "kimlik": "m-008315",
@@ -1068,6 +1159,21 @@
    "yer": "Xi'an (Chang'an)"
   },
   {
+   "kimlik": "m-008659",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1369-06-19",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cok_fransa.js",
+   "d": "Burgonya Dükü Cesur Philippe, Flandre Kontu Louis de Male'in tek kızı Marguerite ile Gent'te evlendi. Marguerite Flandre, Nevers, Rethel, Artois ve Burgonya kontluklarının vârisiydi; Fransa Kralı V. Charles, İngiliz bir prensin Flandre'ye yerleşmesini önlemek için papadan dispens engeli çıkartıp bu evliliği sağlamıştı. Karşılığında Lille ve Douai Flandre kontuna geri verildi. Evlilik, Valois Burgonya'sını Alçak Ülkeler'e taşıyan büyümenin temelidir.",
+   "yer": "Gent, Lille, Douai"
+  },
+  {
    "kimlik": "m-008661",
    "dosya": "data/kronoloji_sinir_cin_ms317.js",
    "t": "1369-09-22",
@@ -1189,6 +1295,35 @@
    "yer": "Qujing"
   },
   {
+   "kimlik": "m-008820",
+   "dosya": "data/kronoloji_cok_fransa.js",
+   "t": "1384-01-30",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "d": "Flandre Kontu Louis de Male'in ölümüyle Cesur Philippe, eşi Marguerite adına Artois'nın da efendisi oldu; Arras dükalığın kuzey kentleri arasına girdi. Aynı miras Franche-Comté, Nevers ve Rethel kontluklarını da getirdi. Böylece Burgonya, Fransa ile İmparatorluk arasında biri güneyde biri kuzeyde iki ayrı toprak öbeğine sahip oldu."
+  },
+  {
+   "kimlik": "m-008826",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1384-01-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Louis de Male öldü — Brugge, Gent ve Ypres Burgonya Dükü Philippe'e geçti",
+   "b": "Louis de Male öldü: Flandre Burgonya Dükü'ne geçti",
+   "d": "Flandre kontu Louis de Male 30 Ocak 1384'te, oğul bırakmadan öldü. Kontluk, kızı Marguerite'in kocası Burgonya Dükü Cesur Philippe'e geçti. Brugge, Gent ve Ypres gibi dokuma kentlerinin yanı sıra Lille, Douai, Hulst ve Terneuzen çevresi de Burgonya'nın oldu. Gent hâlâ ayaklanma hâlindeydi; yeni kontla ertesi yıl barıştı.",
+   "yer": "Brüj (Brugge), Gent, Ypres, Terneuzen, Hulst, Lille, Douai"
+  },
+  {
    "kimlik": "m-008835",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1385-01-01",
@@ -1213,6 +1348,19 @@
    "d": "Antonio Della Scala 18 Ekim 1387'ye kadar direnebildi ve o gün teslim olmak zorunda kaldı; Verona ile Vicenza Gian Galeazzo Visconti'nin eline geçti. Şehir 1405'te Venedik'e bağlandı. Teslim 17-18 Ekim gecesi gerçekleşti."
   },
   {
+   "kimlik": "m-008883",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1388-06-26",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_t": "1388-01-01",
+   "gun": "26 Haziran 1388"
+  },
+  {
    "kimlik": "m-008939",
    "dosya": "data/olaylar_ek16.js",
    "t": "1392-01-01",
@@ -1225,6 +1373,23 @@
    ],
    "d": "I. Vasili 9 Ocak 1391’de Vytautas’ın kızı Sofya ile evlenip Litvanya ile yakınlaşmıştı. 16 Temmuz 1392’de Orda’ya gitti ve Toktamış’tan büyük bir bedelle Nijni Novgorod yarlığını satın aldı. Hanın elçisiyle gönderdiği boyarları knez Boris’i çarpışmasız tahttan indirdi; Vasili 6 Kasım’da şehre girdi. Suzdal ve belki Gorodets yerel knezlere bırakıldı, ama knezler Orda ile kendi başlarına ilişki kurma hakkını yitirip Moskova’ya bağlandı.",
    "gun": "1392, şehre giriş 6 Kasım"
+  },
+  {
+   "kimlik": "m-008948",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1392-08-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_b": "Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong",
+   "b": "Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu",
+   "d": "General Yi Seong-gye, Goryeo'nun başkenti Kaesong'da tahta çıktı ve 1910'a kadar sürecek Joseon hanedanını kurdu. Yeni kral eski memurları görevde bıraktı; bütün Goryeo toprakları tek seferde Joseon'a geçti: Seul, Kaesong, Pyongyang, Uiju, Goryeong, Gimhae, Jindo, Sabi, Jeju ve doğudaki Ulleungdo Adası. Joseon kısa süre sonra Ming'e haraç veren bir krallık oldu.",
+   "yer": "Kaesong"
   },
   {
    "kimlik": "m-008972",
@@ -1658,12 +1823,18 @@
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1433-04-12",
    "alanlar": [
-    "d"
+    "b",
+    "d",
+    "yer"
    ],
    "dal": [
+    "BATI2-0101",
     "LAB3-0101"
    ],
-   "d": "Wittelsbach'lı Jacoba, 12 Nisan 1433 Lahey Antlaşması'yla Hollanda, Zeeland ve Hainaut kontluklarını Burgonya Dükü Philip'e bıraktı. 1428 Delft Antlaşması'yla düke vâris ve fiilî efendi olarak boyun eğen kontes, izinsiz evlenme yasağını bir Zeeland soylusuyla evlenerek çiğneyince unvanlarından vazgeçmek zorunda kalmıştı; Frizya üzerindeki hakları da düke geçti ve Burgonya Alçak Ülkeler'in büyük kısmına hâkim oldu. Bu olayda ilgili yerleşimler: Amsterdam, Rotterdam, Leiden, Delft, Middelburg, Mons, Lahey (Den Haag)."
+   "eski_b": "Amsterdam, Rotterdam, Leiden, Delft, Middelburg ve Mons Burgonya Dükü'ne geçti — Lahey Antlaşması",
+   "b": "Lahey Antlaşması: Hollanda, Zeeland ve Hainaut Burgonya Dükü'ne geçti",
+   "d": "Wittelsbach'lı Jacoba, 12 Nisan 1433 Lahey Antlaşması'yla Hollanda, Zeeland ve Hainaut kontluklarını Burgonya Dükü Philip'e bıraktı. 1428 Delft Antlaşması'yla düke vâris ve fiilî efendi olarak boyun eğen kontes, izinsiz evlenme yasağını bir Zeeland soylusuyla evlenerek çiğneyince unvanlarından vazgeçmek zorunda kalmıştı; Frizya üzerindeki hakları da düke geçti ve Burgonya Alçak Ülkeler'in büyük kısmına hâkim oldu. Haarlem ve Dordrecht de Hollanda kontluğuyla birlikte el değiştirdi.",
+   "yer": "Amsterdam, Rotterdam, Leiden, Delft, Haarlem, Dordrecht, Middelburg, Mons, Lahey (Den Haag)"
   },
   {
    "kimlik": "m-009503",
@@ -1676,6 +1847,21 @@
     "BIRLESIK16"
    ],
    "yer": "Kattak (Cuttack) · Kalinganagara"
+  },
+  {
+   "kimlik": "m-009521",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1435-09-21",
+   "alanlar": [
+    "b",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Arras Antlaşması: Somme kasabaları ve Mâconnais Burgonya'ya bırakıldı: Amiens, Mâcon",
+   "b": "Arras Antlaşması: Somme kentleri, Mâcon ve Auxerre Burgonya'ya bırakıldı",
+   "yer": "Amiens, Mâcon, Auxerre"
   },
   {
    "kimlik": "m-009541",
@@ -1884,6 +2070,16 @@
    "d": "Papa, Este hanedanının beyliğini resmen dükalık statüsüne yükseltti; Ferrara sarayı bu dönemde İtalya'nın en zengin edebiyat ve müzik merkezlerinden birine dönüşecekti. Aile böylece hem imparatorluk hem papalık tarafından hükümdar sayıldı; iki efendiye birden bağlı olmak Este'nin hem gücü hem kırılganlığıydı. Borso törenden birkaç ay sonra öldü ve yerine kardeşi Ercole geçti."
   },
   {
+   "kimlik": "m-009971",
+   "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+   "t": "1472-02-20",
+   "alanlar": [],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_t": "1472-02-01"
+  },
+  {
    "kimlik": "m-010000",
    "dosya": "data/olaylar_ek5.js",
    "t": "1475-01-01",
@@ -1921,6 +2117,40 @@
    ],
    "d": "Gedik Ahmed Paşa Kefe’yi 6 Haziran 1475’te aldıktan sonra Sudak ve Azak’ı fethetti ve Mankup’u kuşattı. Üç aydan uzun süren abluka şehri aç bıraktı; Mankup Aralık 1475 sonunda teslim oldu, limanı İnkirman (Kalamita) da Osmanlı idaresine geçti.",
    "gun": "Aralık 1475 sonu (günü bilinmiyor)"
+  },
+  {
+   "kimlik": "m-010032",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1477-01-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_t": "1477-01-01",
+   "eski_b": "XI. Louis Artois'yı (Arras) Burgonya mirasından aldı",
+   "b": "XI. Louis Artois'yı ve Arras'ı işgal etti",
+   "d": "Cesur Charles'ın 5 Ocak 1477'de Nancy'de ölmesinin ardından Fransa kralı XI. Louis 11 Ocak'ta kuzeye kuvvet gönderdi. Fransız ordusu ilerlerken Arras arkasında ayaklandı; kral halkı kentten sürdü ve Arras'ın adını 'Franchise' yaptı. Artois hukuken ancak 23 Aralık 1482 Arras Antlaşması'yla, Marguerite'in çeyizi olarak Fransa'ya geçti."
+  },
+  {
+   "kimlik": "m-010033",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1477-01-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Nancy Savaşı — Cesur Charles'ın ölümü ve Burgonya'nın parçalanması",
+   "eski_dosya": "data/kronoloji_fransa.js",
+   "b": "Nancy Savaşı: Cesur Charles öldü, Burgonya mirası parçalandı",
+   "d": "Burgonya Dükü Cesur Charles Nancy surları önünde Lorraine Dükü II. René'ye yenilerek öldü. René dükalığını geri aldı. Erkek vâris kalmadığı için Fransa kralı XI. Louis dört gün sonra Burgonya'nın işgalini emretti: Dijon, Mâcon ve Auxerre krallığa döndü. Alçak Ülkeler ise kızı Marie'nin evliliğiyle Habsburglara gidecekti.",
+   "yer": "Nancy, Dijon, Mâcon, Auxerre, Nijmegen, Arnhem, Wageningen, Épinal"
   },
   {
    "kimlik": "m-010048",
@@ -2017,16 +2247,21 @@
    "gun": "3 Ağustos 1480 (donanmanın ayrılışı)"
   },
   {
-   "kimlik": "m-010123",
-   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "kimlik": "m-010124",
+   "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1482-03-27",
    "alanlar": [
-    "d"
+    "b",
+    "d",
+    "yer"
    ],
    "dal": [
-    "LAB3-0101"
+    "BATI2-0101"
    ],
-   "d": "Maria 27 Mart 1482'de atından düşerek öldü; mirası oğlu Philip'e (Yakışıklı) kaldı, Maximilian vasi oldu. Burgonya Mirası Savaşı'nı 23 Aralık 1482 Arras Antlaşması sonlandırdı; Flandre Maximilian'da kaldı; antlaşma asıl Burgonya dükalığının Fransa'da kaldığını da teyit etti. Bu olayda ilgili yerleşimler: Dordrecht, Haarlem."
+   "eski_b": "Burgonyalı Marie'nin ölümü: Alçak Ülkeler (Amsterdam, Rotterdam, Leiden, Delft, Middelburg, Brüksel, Gent, Anvers, Lüksemburg…) Habsburg Hollandası'na geçti",
+   "b": "Burgonyalı Marie öldü: Alçak Ülkeler Habsburg Hollandası'na geçti",
+   "d": "Cesur Charles'ın kızı ve varisi Burgonya Düşesi Marie 27 Mart 1482'de at kazasında öldü. Oğlu Philip, babası ve naibi Habsburglu Maximilian'ın vesayetinde Alçak Ülkeler'in başına geçti ve Burgonya Hollandası Habsburg mirasına girdi. Güney Alçak Ülkeler ve Lüksemburg da aynı mirasa girdi (1516'dan itibaren İspanya tacı). Amsterdam, Rotterdam, Leiden, Delft, Haarlem, Dordrecht, Middelburg, Brüksel, Anvers, Gent, Brugge, Ypres, Namur, Mons, Leuven, Arras, Lille, Douai, Lüksemburg, Arlon, Bastogne, Virton, St. Vith, 's-Hertogenbosch ve Breda bu mirasın kentleri arasındaydı. Asıl Burgonya dükalığını ise Fransa beş yıl önce ele geçirmişti.",
+   "yer": "Amsterdam, Rotterdam, Leiden, Delft, Middelburg, Brüksel, Anvers (Antwerpen), Gent, Brüj (Brugge), Ypres, Namur, Mons, Lüksemburg, Arlon, Bastogne, Neufchâteau (Belçika), Virton, Wiltz, Clervaux, St. Vith (Sankt Vith), Leuven, 's-Hertogenbosch, Breda, Lahey (Den Haag), Eupen, Haarlem, Dordrecht, Arras, Lille, Douai"
   },
   {
    "kimlik": "m-010148",
@@ -2069,6 +2304,19 @@
    "d": "Behmenî Sultanlığı parçalanırken Kalyani, Bîcâpur'daki Âdilşâhî Sultanlığı'nın payına düştü."
   },
   {
+   "kimlik": "m-010213",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1491-12-06",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_dosya": "data/kronoloji_fransa.js",
+   "yer": "Rennes, Nantes, Saint-Malo"
+  },
+  {
    "kimlik": "m-010254",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1494-01-04",
@@ -2104,6 +2352,19 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Karadeniz limanlarını geri almak için çıkılan sefer felaketle bitti ve Polonya Osmanlı üstünlüğünü fiilen tanıdı. \"Kral Jan Olbracht zamanında soylular kırıldı\" sözü bu seferin hafızasıdır."
+  },
+  {
+   "kimlik": "m-010453",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1507-05-19",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "1507-05-01",
+   "gun": "19 Mayıs 1507"
   },
   {
    "kimlik": "m-010504",
@@ -2578,12 +2839,14 @@
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1543-09-07",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "BIRLESIK16"
    ],
-   "d": "Jülich-Kleve-Berg Dükü Wilhelm 7 Eylül 1543'te Venlo Antlaşması'yla Gelre ve Zutphen üzerindeki iddiasını V. Karl'a bıraktı, Jülich'i ise korudu; Gelre savaşları sona erdi."
+   "d": "Jülich-Kleve-Berg Dükü Wilhelm 7 Eylül 1543'te Venlo Antlaşması'yla Gelre ve Zutphen üzerindeki iddiasını V. Karl'a bıraktı, Jülich'i ise korudu; Gelre savaşları sona erdi.",
+   "yer": "Nijmegen, Arnhem, Roermond, Wageningen, Venlo"
   },
   {
    "kimlik": "m-011138",
@@ -2976,15 +3239,18 @@
    "t": "1573-08-15",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "gun"
    ],
    "dal": [
-    "ASYA-METIN-0101"
+    "ASYA-METIN-0101",
+    "DOGU-ASYA2-0101"
    ],
    "eski_t": "1573-01-01",
    "eski_b": "Nobunaga, Makishima'da Ashikaga Yoshiaki'yi surgun ederek Muromachi bakufusunu fiilen sona erdirdi (Azuchi-Momoyama donemi baslangici)",
-   "b": "Nobunaga, Makishima'da Ashikaga Yoshiaki'yi sürgün ederek Muromachi bakufusunu fiilen sona erdirdi (Azuchi-Momoyama döneminin başlangıcı)",
-   "d": "1568'de Nobunaga'nın desteğiyle şogun olan Ashikaga Yoshiaki zamanla hamisiyle çatışmaya düştü. 1573'te Oda Nobunaga, Makishima Kalesi'ndeki Yoshiaki'yi yenip Kyoto'dan sürdü; gelenek bunu 1338'den beri süren Ashikaga (Muromachi) şogunluğunun sonu sayar. Yoshiaki unvanından resmen vazgeçmedi."
+   "b": "Oda Nobunaga son şogun Yoshiaki'yi sürdü: Muromachi dönemi sona erdi",
+   "d": "Yoshiaki, Nobunaga'ya karşı Kyoto'nun güneyindeki Makişima'da ayaklandı ama yenildi; şogunluğu elinden alındı. Nobunaga ülkenin en güçlü beyi olarak kaldı ve Azuchi-Momoyama dönemi başladı. Dönem değişimi bütün Japonya için bu günden sayılır: Kyoto, Osaka, Sakai, Nara, Himeji ve Okayama; Gifu, Kanazawa, Niigata, Sunpu, Odawara, Kamakura, Edo, Aizu-Wakamatsu ve Hiraizumi; Yamaguchi, Oki, Hakata, Dazaifu, Nagazaki, Kumamoto, Funai, Kagoşima ve Tsuşima; kuzeyde Matsumae ve Hakodate. Uzak beylikler gerçekte Nobunaga'ya bu tarihte bağlanmadı.",
+   "gun": "15 Ağustos 1573 (Genki 4, 7. ay 18. gün)"
   },
   {
    "kimlik": "m-011612",
@@ -3024,9 +3290,10 @@
    ],
    "dal": [
     "POSTIT3-0101",
+    "BATI2-0101",
     "LAB3-0101"
    ],
-   "d": "26 Temmuz 1581'de Genel Meclis Plakkaat van Verlatinghe ile II. Felipe'nin hükümdarlığından çekildi; Holland eyaleti (Leiden, Delft, Gelderland: Arnhem) bağımsız Birleşik Eyaletler'in çekirdeği oldu. Bu olayda ilgili yerleşimler: Leiden, Delft, Arnhem, Lahey (Den Haag). Güneyde isyancıların elindeki Tournai, Ypres ve Nieuwpoort da bu sırada Birleşik Eyaletler'in yanındaydı.",
+   "d": "26 Temmuz 1581'de Genel Meclis, II. Felipe'nin hükümdarlığını tanımadığını ilan etti. Holland eyaletindeki Leiden ve Delft ile Gelderland'daki Arnhem bu kararla İspanya kralının yönetiminden çıkıp Birleşik Eyaletler'e katıldı. Güneyde isyancıların elindeki Tournai, Ypres ve Nieuwpoort da bu sırada Birleşik Eyaletler'in yanındaydı.",
    "yer": "Leiden, Delft, Arnhem, Lahey (Den Haag), Tournai, Ypres, Nieuwpoort"
   },
   {
@@ -3114,6 +3381,18 @@
     "BORC-0101C"
    ],
    "d": "Naresuan Avut'ya'yı Birmanya baskısından kurtardıktan sonra 1593'te üç Siyam ordusu Kamboçya'ya girdi; Lovek Temmuz 1594'te alındı. Krallık ilhak edilmedi, binlerce esir Siyam'ın kuzey illerine yerleştirildi. 1587 tarihli bir yazıt Lovek'in 'düşüşünü' ansa da Siyam'ın şehri 1594'ten önce aldığına dair kanıt yoktur. Şehir yağmalandı ve krallık uzun süre Siyam'a bağımlı hale geldi; Kamboçya bundan sonra başkentini Oudong dolayına taşıdı. Kralın kardeşi Srei Suriyopor ve hanedanın öteki üyeleri Ayutthaya'ya rehin götürüldü."
+  },
+  {
+   "kimlik": "m-011861",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1594-07-22",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "d": "Groningen 1580'de Rennenberg'in saf değiştirmesiyle İspanya kralı II. Felipe'nin tarafına dönmüştü. 19 Mayıs 1594'te başlayan kuşatmanın sonunda kent Maurits'e teslim oldu ve kesin olarak Birleşik Eyaletler'e katıldı."
   },
   {
    "kimlik": "m-011882",
@@ -3236,9 +3515,25 @@
     "d"
    ],
    "dal": [
-    "ASYA-METIN-0101"
+    "ASYA-METIN-0101",
+    "DOGU-ASYA2-0101"
    ],
-   "d": "İmparator Go-Yōzei, Tokugawa Ieyasu'ya Keichō 8'in 2. ayının 12. gününde Seii Taishōgun unvanını verdi; bu tarih Gregoryen takvimde 24 Mart 1603'e denk gelir. Ieyasu, küçük bir balıkçı köyü olan Edo'yu merkez yaparak 265 yıl sürecek Tokugawa düzenini başlattı. Aynı yıl Kyoto'da Izumo no Okuni'nin sahnelediği danslar Kabuki tiyatrosunun doğuşu sayılır."
+   "d": "İmparator Go-Yōzei, Tokugawa Ieyasu'ya Keichō 8'in 2. ayının 12. gününde Seii Taishōgun unvanını verdi; bu tarih Gregoryen takvimde 24 Mart 1603'e denk gelir. Ieyasu, küçük bir balıkçı köyü olan Edo'yu merkez yaparak 265 yıl sürecek Tokugawa düzenini başlattı. Aynı yıl Kyoto'da Izumo no Okuni'nin sahnelediği danslar Kabuki tiyatrosunun doğuşu sayılır. Oki Adası da dahil bütün ülke yeni şogunluğa bağlandı."
+  },
+  {
+   "kimlik": "m-012078",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1609-05-04",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_t": "1609-01-01",
+   "d": "Satsuma beyi Shimazu, Edo şogunluğunun onayıyla üç bin kişilik bir orduyu Ryukyu'ya gönderdi. Kral Shō Nei teslim oldu, başkent Şuri'nin kalesi boşaltıldı ve kral Kagoşima'ya götürüldü. Krallık adıyla sürdü ama Satsuma'ya vergi verdi; Ming'e, sonra Qing'e bağlılığını da koruyarak iki tarafa birden tâbi oldu.",
+   "gun": "4 Mayıs 1609 (Keichō 14, 4. ay 1. gün)"
   },
   {
    "kimlik": "m-012099",
@@ -3275,6 +3570,18 @@
     "BIRLESIK16"
    ],
    "yer": "Udeypûr (Udaipur) · Çitor (Chittorgarh)"
+  },
+  {
+   "kimlik": "m-012146",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1615-06-04",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "d": "Tokugawa Ieyasu, Osaka Kalesi'nde oturan Toyotomi Hideyori'yi 1614 kışında ve 1615 yazında kuşattı. Kale 3 Haziran'da yandı, Hideyori ile annesi ertesi gün intihar etti. Toyotomi ailesi tükendi, şogunluğun karşısında örgütlü rakip kalmadı; iki buçuk yüzyıllık Tokugawa barışı başladı."
   },
   {
    "kimlik": "m-012148",
@@ -3369,6 +3676,19 @@
     "LAB3-0101"
    ],
    "d": "Son dük Francesco Maria II 28 Nisan 1631'de öldü; Papa VIII. Urbanus devoluzione ile dükalığı Kilise Devleti'ne kattı."
+  },
+  {
+   "kimlik": "m-012326",
+   "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+   "t": "1634-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cok_orta_amerika_2.js",
+   "d": "Hollanda Batı Hindistan Şirketi 1634'te Curaçao'yu İspanyollardan ele geçirdi. Ada, İspanyol sömürgelerine yönelik kaçak köle ticaretinin merkezi oldu."
   },
   {
    "kimlik": "m-012344",
@@ -3623,6 +3943,21 @@
    "d": "Zeelandia Kalesi 12 Ocak 1662'de yeniden bombalandı; erzak tükenip takviye gelmeyince Coyett teslim şartlarını görüştü ve teslim 1 Şubat 1662'de tamamlandı. Hollandalılar kişisel eşyalarıyla ayrılabildi, Şirket malı kaldı; son personel 17 Şubat'ta adadan ayrıldı. Ada Koxinga'nın kurduğu Tungning Krallığı'nın merkezi oldu."
   },
   {
+   "kimlik": "m-012707",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1668-05-02",
+   "alanlar": [
+    "b",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Aix-la-Chapelle Antlaşması: Tournai Fransa'ya bırakıldı",
+   "b": "Aix-la-Chapelle Antlaşması: Lille, Douai ve Tournai Fransa'ya bırakıldı",
+   "yer": "Tournai, Lille, Douai, Charleroi"
+  },
+  {
    "kimlik": "m-012719",
    "dosya": "data/olaylar.js",
    "t": "1669-09-06",
@@ -3806,6 +4141,21 @@
    "d": "Rusya ile Mançu İmparatorluğu arasındaki ilk sınır bu antlaşmayla kuruldu: hat Argun'u Şilka'ya kadar izledi, oradan kuzeye dönüp Yablonovıy ve Stanovoy sıradağlarının su ayrımıyla Pasifik'e uzandı. Mançular Rusları Amur'daki karakollarını bırakmaya zorladı; yine de Rusya yaklaşık 230.000 km² toprağın hakkını kazandı. Uda ırmağı ile dağlar arasındaki ırmakların aidiyeti açık bırakıldı. Bu, Rusya'nın Avrupa dışı bir güçle imzaladığı ilk büyük antlaşmaydı ve Uzak Doğu'daki yayılmasına ilk hukukî sınırı çizdi. Argun'un doğusundaki Hulunbuir (Hailar) Qing tarafında kaldı. Görüşmeleri Qing sarayındaki Cizvit tercümanlar yürüttü; Çin'in bir Avrupa devletiyle eşit hukuk temelinde imzaladığı ilk antlaşmaydı."
   },
   {
+   "kimlik": "m-012970",
+   "dosya": "data/olaylar_mogolistan_1115b.js",
+   "t": "1691-05-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_b": "Qing Halha yedi hoşununu 49 Moğol bayrağıyla aynı düzene aldı: Halha han, vang, beyle ve zasaklarla Qing idaresine bağlandı",
+   "b": "Dolon Nor toplantısı: Halha hanları Qing'e bağlandı",
+   "d": "Galdan'ın 1688'deki işgalinden sonra Halha beyleri Qing sınırına çekilmişti. Kangxi, Mayıs 1691 sonunda Dolon Nor'da Tüşetü Han'ı ve Jebtsundamba Hutuktu'yu kabul etti; 30 Mayıs'ta Halha'yı 49 Moğol bayrağıyla aynı düzene aldı. Eski unvanların yerine vang, beyle ve taiji rütbeleri verildi, Tüşetü Han ile Çeçen Han unvanlarını korudu. Karakurum, Urga ve bütün Dış Moğolistan böylece Qing'e bağlandı."
+  },
+  {
    "kimlik": "m-013045",
    "dosya": "data/kronoloji_dogu_afrika.js",
    "t": "1698-12-13",
@@ -3960,6 +4310,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Prut Savaşı'nda Çar Petro'ya yardım ettiği öne sürülerek İstanbul'a getirilen Brâncoveanu dört oğluyla idam edildi; büyük servetine el koymak isteyenler kalabalıktı. Şikâyette etkili olan Kantemir'in kendisi aslında Prut'ta Petro'ya yardım etmişti."
+  },
+  {
+   "kimlik": "m-013222",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1714-03-07",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Milano, Brüksel, Anvers (Antwerpen), Gent, Brüj (Brugge), Namur, Mons, Tournai, Ypres, Lüksemburg, Roermond, Venlo"
   },
   {
    "kimlik": "m-013240",
@@ -4373,6 +4735,23 @@
    "yer": "Roseau, Kingstown, St. George's, Scarborough (Tobago)"
   },
   {
+   "kimlik": "m-013778",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1766-02-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Lorraine Fransa'ya katıldı — Stanislas'ın ölümü",
+   "b": "Stanislas öldü: Lorraine ve Bar Fransa'ya katıldı",
+   "d": "Kayınpederini Polonya tahtında tutamayan XV. Louis, ona Lorraine ve Bar dükalıklarını ömür boyu verdirmişti. Stanislas Leszczyński Lunéville'de ölünce iki dükalık anlaşma gereği Fransa krallığının bir eyaleti oldu; Nancy, Lunéville, Épinal ve Bar-le-Duc Fransız yönetimine geçti. Eski kurumların bir bölümü yaşamayı sürdürdü.",
+   "yer": "Nancy, Lunéville, Épinal, Bar-le-Duc"
+  },
+  {
    "kimlik": "m-013795",
    "dosya": "data/kronoloji_italya.js",
    "t": "1768-05-15",
@@ -4603,7 +4982,7 @@
    ],
    "eski_dosya": "data/kronoloji_cok_hollanda.js",
    "d": "Aralık 1794 - Ocak 1795 kışında donmuş nehirleri geçen Fransız ordusu ülkeyi işgal etmiş, V. Willem 18 Ocak'ta İngiltere'ye kaçmıştı. Lahey Antlaşması'yla yeni Batav Cumhuriyeti Fransa'ya bağlandı: Fransa ile ittifak, ağır savaş tazminatı ve 25.000 kişilik Fransız işgal ordusunun kabulü şart koşuldu; ülke fiilen Fransız nüfuzuna girdi. Hollanda ayrıca Zeeuws-Vlaanderen’i (Terneuzen, Hulst) ve Maastricht’i Fransa’ya bıraktı.",
-   "yer": "Lahey, Maastricht, Terneuzen, Hulst"
+   "yer": "Lahey, Maastricht, Terneuzen, Hulst, Venlo"
   },
   {
    "kimlik": "m-014271",
@@ -4658,11 +5037,12 @@
     "yer"
    ],
    "dal": [
-    "GUNEY-ASYA-0101"
+    "GUNEY-ASYA-0101",
+    "BATI2-0101"
    ],
    "eski_b": "Ingilizler, Colombo'nun teslimiyle Kotte (Sri Jayawardenapura Kotte) dahil Hollanda Seylani'ni ele gecirdi.",
-   "b": "Kolombo'nun teslimiyle Kotte ve Hollanda Seylanı İngilizlere geçti",
-   "d": "Albay James Stuart'ın kuvvetleri Kolombo'yu ve Hollanda'nın Seylan'da kalan topraklarını teslim aldı; Vali van Angelbeek teslim belgesini 15 Şubat 1796'da imzaladı. Kotte ve Sitavaka (Avissawella) çevresi de İngiliz yönetimine girdi.",
+   "b": "Kolombo teslim oldu: İngilizler Hollanda Seylanı'nı işgal etti",
+   "d": "Albay James Stuart'ın kuvvetleri Kolombo'yu ve Hollanda'nın Seylan'da kalan topraklarını teslim aldı; Vali van Angelbeek teslim belgesini 15 Şubat 1796'da imzaladı. Kotte ve Sitavaka (Avissawella) çevresi de İngiliz yönetimine girdi. Adanın hukuken Britanya’ya bırakılması 1802 Amiens Antlaşması’nı bekleyecekti.",
    "gun": "15 Şubat 1796",
    "yer": "Kotte (Sri Jayawardenapura Kotte) · Kolombo · Yafna (Jaffna) · Sitavaka (Avissawella)"
   },
@@ -4961,7 +5341,8 @@
    "alanlar": [
     "b",
     "d",
-    "gun"
+    "gun",
+    "yer"
    ],
    "dal": [
     "FRANSA-0101"
@@ -4970,7 +5351,8 @@
    "eski_b": "Napolyon kardeşi Louis'yi Holland kralı yapmaya karar verdi — Holland Krallığı",
    "b": "Louis Bonaparte Hollanda kralı oldu: Batav Cumhuriyeti’nin yerini Hollanda Krallığı aldı",
    "d": "Napolyon Mart’ta kardeşi Louis’yi Hollanda kralı yapmaya karar vermişti; 5 Haziran 1806’da Paris’te onu kral atadı ve Batav Cumhuriyeti krallığa dönüştü. İmparatorluğa bağlı krallık Kasım’da Kıta Ablukası’na katıldı, ama Louis’nin Hollanda’nın çıkarlarını gözeten tutumu kısa sürede ağabeyiyle çatışmaya yol açtı.",
-   "gun": "5 Haziran 1806"
+   "gun": "5 Haziran 1806",
+   "yer": "Amsterdam, Dordrecht"
   },
   {
    "kimlik": "m-014539",
@@ -5632,6 +6014,38 @@
    "d": "1826–1828 savaşını bitiren Türkmençay Antlaşması (md. IV) ile Revan ve Nahçıvan hanlıkları Rusya'ya geçti. Aras nehri Hazar'ın batısında iki devletin sınırı oldu. Rusya'ya Abbasabad karşısında Aras'ın sağ kıyısında bir köprübaşı bırakıldı; burası 1893'e kadar Rusya'da kaldı. Antlaşma 22 Şubat 1828'de imzalandı (Rus takvimiyle 10 Şubat). Bugünkü hat 1954–1970 değişiklikleri yüzünden 1828 hattını göstermez."
   },
   {
+   "kimlik": "m-015093",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1830-10-04",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "d": "Brüksel'deki geçici hükûmet Belçika'nın Birleşik Hollanda Krallığı'ndan ayrıldığını ilan etti. Birleşik Hollanda'nın Fransa ile 1820'de çizilen sınırı fiilen yeni devletin sınırı oldu. Hukukî sınır ve uluslararası kabul 1839 Londra Antlaşması'yla geldi. Ağustos ayaklanmasının ardından gelen bu ilanla Brugge, Gent, Ypres, Anvers, Leuven, Mons, Tournai ve Roermond yeni devletin oldu. Anvers kalesi, Maastricht ve Lüksemburg Hollandalıların elinde kaldı.",
+   "yer": "Brüksel, Brugge, Gent, Ypres, Anvers, Leuven, Mons, Tournai, Roermond, Wiltz, Clervaux"
+  },
+  {
+   "kimlik": "m-015094",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1830-10-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101",
+    "LAB3-0101"
+   ],
+   "eski_b": "Belçika bağımsızlığını ilan etti: Hasselt, Sint-Truiden, Huy ve Dinant Belçika'da",
+   "b": "Hasselt, Sint-Truiden, Huy, Dinant ve Tongeren Belçika'ya katıldı",
+   "d": "Bağımsızlık ilanıyla Liège, Limburg ve Namur eyaletlerinin kentleri de Birleşik Hollanda Krallığı'ndan ayrıldı: Hasselt, Sint-Truiden, Huy, Dinant ve Tongeren yeni Belçika devletinde kaldı.",
+   "yer": "Hasselt, Sint-Truiden, Huy, Dinant, Tongeren, Venlo"
+  },
+  {
    "kimlik": "m-015135",
    "dosya": "data/olaylar_ek6.js",
    "t": "1832-03-01",
@@ -5739,6 +6153,18 @@
    ],
    "eski_t": "1839-02-01",
    "gun": "3 Şubat 1839"
+  },
+  {
+   "kimlik": "m-015275",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1839-04-19",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Roermond, Venlo"
   },
   {
    "kimlik": "m-015276",
@@ -6365,9 +6791,10 @@
     "d"
    ],
    "dal": [
-    "ASYA-METIN-0101"
+    "ASYA-METIN-0101",
+    "DOGU-ASYA2-0101"
    ],
-   "d": "Kyoto sarayında Satsuma-Chōshū koalisyonunun genç İmparator Meiji adına yayımladığı 'imparatorluk yönetiminin restorasyonu' fermanıyla 675 yıllık şogunluk sistemi ve Tokugawa bakufu kaldırıldı, siyasi otorite imparatora geçti. Boşin Savaşı'nın (1868-1869) ardından kesinleşen bu değişim, Japonya'yı bir nesil içinde sanayileşmiş bir dünya gücüne dönüştürecek reform dalgasının başlangıcıydı."
+   "d": "Kyoto sarayında Satsuma-Chōshū koalisyonunun genç İmparator Meiji adına yayımladığı 'imparatorluk yönetiminin restorasyonu' fermanıyla 675 yıllık şogunluk sistemi ve Tokugawa bakufu kaldırıldı, siyasi otorite imparatora geçti. Boşin Savaşı'nın (1868-1869) ardından kesinleşen bu değişim, Japonya'yı bir nesil içinde sanayileşmiş bir dünya gücüne dönüştürecek reform dalgasının başlangıcıydı. Edo (Tokyo) ise kalenin Mayıs 1868'deki teslimine kadar Tokugawaların elinde kaldı. Oki Adası yeni yönetime geçti."
   },
   {
    "kimlik": "m-015952",
@@ -6435,6 +6862,18 @@
     "BORC-0101C"
    ],
    "eski_t": "1877-02-27"
+  },
+  {
+   "kimlik": "m-016138",
+   "dosya": "data/kronoloji_cok_orta_asya2.js",
+   "t": "1877-12-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "d": "Zuo Zongtang'ın generali Liu Jintang komutasındaki Qing orduları, Yâkub Bey'in ölümünün ardından Tarım havzasını hızla geri aldı. Kaşgar Aralık 1877'de düştü; Hotan ve Keriya kış içinde teslim oldu. On üç yıllık Kaşgar Emirliği sona erdi, toprakları Qing'e katıldı. Bölge 1884'te Sinkiang (Xinjiang) adıyla eyalet yapıldı."
   },
   {
    "kimlik": "m-016142",
@@ -6674,12 +7113,16 @@
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1890-11-23",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "BATI2-0101",
     "LAB3-0101"
    ],
-   "d": "III. Willem 23 Kasım 1890'da erkek varissiz öldü; Hollanda tahtına kızı Wilhelmina çıktı, Lüksemburg'da Salik kuralı ve Nassau hanedan antlaşması gereği Nassau-Weilburg'lu Adolphe büyük dük oldu ve Hollanda ile şahsî birlik sona erdi. Bu olayda ilgili yerleşimler: Lüksemburg, Wiltz, Clervaux."
+   "eski_b": "III. Willem öldü — Lüksemburg, Wiltz ve Clervaux Nassau-Weilburg'lu Adolphe'un bağımsız Lüksemburg'una geçti",
+   "b": "III. Willem öldü: Lüksemburg Hollanda tacından ayrıldı",
+   "d": "III. Willem 23 Kasım 1890'da erkek vâris bırakmadan öldü. Hollanda tahtına kızı Wilhelmina çıktı; Lüksemburg'da ise hanedan kuralları gereği Nassau-Weilburg'lu Adolphe büyük dük oldu. Hollanda ile hükümdar birliği bitti; Lüksemburg, Wiltz ve Clervaux bağımsız büyük dükalığın kentleri oldu."
   },
   {
    "kimlik": "m-016425",
@@ -6736,14 +7179,17 @@
    "t": "1895-04-17",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
-    "DOGU-ASYA-0101"
+    "DOGU-ASYA-0101",
+    "DOGU-ASYA2-0101"
    ],
    "eski_b": "Şimonoseki Antlaşması ile Qing Hanedanı Tayvan'ı ve Penghu'yu Japonya'ya devretti (Zeelandia ve San Salvador kaleleri dahil)",
    "b": "Şimonoseki Antlaşması: Qing Tayvan'ı, Penghu'yu ve Liaodong'u Japonya'ya bıraktı",
-   "d": "Çin-Japon Savaşı'nı bitiren antlaşmayı Qing adına Li Hongzhang 17 Nisan 1895'te imzaladı. Qing, Kore'nin bağımsızlığını tanıdı; Tayvan'ı, Penghu'yu ve Liaodong yarımadasını Japonya'ya bıraktı, ağır bir tazminat ödemeyi kabul etti. Rusya, Almanya ve Fransa'nın araya girmesiyle Liaodong geri verildi; bu Üçlü Müdahale Japon-Rus husumetinin tohumunu attı. Qing'in yenilgisi Avrupa devletlerinin Çin'de yeni imtiyaz yarışını başlattı. Antlaşma 8 Mayıs'ta yürürlüğe girdi; Taipei, Kaohsiung, Taichung, Yilan, Hualien ve Taitung Japonya'ya geçti."
+   "d": "Çin-Japon Savaşı'nı bitiren antlaşmayı Qing adına Li Hongzhang 17 Nisan 1895'te imzaladı. Qing, Kore'nin bağımsızlığını tanıdı; Tayvan'ı, Penghu'yu ve Liaodong yarımadasını Japonya'ya bıraktı, ağır bir tazminat ödemeyi kabul etti. Rusya, Almanya ve Fransa'nın araya girmesiyle Liaodong geri verildi; bu Üçlü Müdahale Japon-Rus husumetinin tohumunu attı. Qing'in yenilgisi Avrupa devletlerinin Çin'de yeni imtiyaz yarışını başlattı. Antlaşma 8 Mayıs'ta yürürlüğe girdi; Taipei, Kaohsiung, Taichung, Yilan, Hualien ve Taitung Japonya'ya geçti. Liaodong'da Lüşun (Port Arthur) ve Fenghuangcheng, 8 Kasım 1895'teki iadeye kadar Japonya'ya ait sayıldı.",
+   "yer": "Tayvan, Penghu, Liaodong"
   },
   {
    "kimlik": "m-016497",
@@ -6858,6 +7304,23 @@
    "d": "Avusturya-Macaristan, 1878'den beri işgal ve idaresinde tuttuğu Bosna-Hersek'i Ekim 1908'de ilhak etti; Bosna'nın Sırbistan ve Karadağ ile sınırları böylece doğrudan Avusturya-Macaristan'ın devletlerarası sınırı oldu. Bosna-Hersek 7 Ekim 1908'de resmen Avusturya-Macaristan toprağı ilan edildi; ilan beyannamesi 5 Ekim tarihliydi ve 6 Ekim'de yayımlandı. Bu yüzden ilhak 5 ya da 6 Ekim olarak da tarihlenir. Bu ilhakla Bosna-Hersek'in tamamı (Bihaç, Bosna Dubiçası, Bosna Novi'si, Bosna Brod'u, Krupa, Bijeljina, Orašje vd.) resmen Avusturya-Macaristan toprağı oldu. İlhak dışarıda devletlerarası antlaşmaları çiğneyen bir adım olarak görüldü; Sırbistan ve Rusya bunu tahrik saydı, savaş tehdidinde bulundu. Saraybosna suikastını hazırlayan örgüt de bu krizin doğurduğu radikalleşmenin ürünüdür."
   },
   {
+   "kimlik": "m-016777",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1910-08-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_b": "Japon Kore'si (Chōsen Genel Valiliği) egemenliğine geçti — Goryeong",
+   "b": "Japonya Kore'yi ilhak etti",
+   "d": "1905'ten beri Japon himayesindeki Kore, imparatorun bütün egemenlik haklarını devrettiği antlaşmayla Japonya'ya katıldı; antlaşma 22 Ağustos'ta imzalandı, 29 Ağustos'ta yürürlüğe girdi. Kore'nin tamamı (Seul, Kaesong, Pyongyang, Pusan, İnçon, Taegu, Concu, Hamhung, Wonsan, Goryeong, Gimhae, Jindo, Sabi, Ceccu (Jeju) ve Ulleungdo) Japonya'nın Chōsen Genel Valiliği'ne geçti. Japon yönetimi 1945'e kadar sürdü.",
+   "yer": "Seul"
+  },
+  {
    "kimlik": "m-016782",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1911-01-01",
@@ -6927,15 +7390,19 @@
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1912-02-12",
    "alanlar": [
+    "b",
     "d",
     "yer"
    ],
    "dal": [
     "BATI-0101",
-    "DOGU-ASYA-0101"
+    "DOGU-ASYA-0101",
+    "DOGU-ASYA2-0101"
    ],
-   "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı. Kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da aynı gün Cumhuriyet'e geçti.",
-   "yer": "Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin)"
+   "eski_b": "Çin Cumhuriyeti egemenliğine geçti — Leshou",
+   "b": "Son imparator Puyi tahttan çekildi: Qing hanedanı sona erdi, Çin Cumhuriyeti'ne geçildi",
+   "d": "Altı yaşındaki imparator Puyi adına çıkarılan ferman, iki yüz altmış sekiz yıllık Qing hanedanına ve Çin'deki imparatorluk düzenine son verdi. Yönetim, Yuan Shikai önderliğindeki cumhuriyete devredildi. Qing'in elindeki bütün topraklar (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kuzeyde Leshou, Kanton'un güneyinde Nantou; kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da bu topraklar arasındaydı. Batı Moğolistan'da Kobdo, Ölgiy ve Uvs havzası, Ağustos 1912'de Moğolların eline geçene kadar Cumhuriyet'e bağlı sayıldı. İli'nin güneyindeki Tekes vadisi ve Yulduz havzası ile Tibet platosunun doğusundaki Madoi (Maduo) ve Maqên (Maqin) de cumhuriyete geçen topraklar arasındaydı.",
+   "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin)"
   },
   {
    "kimlik": "m-016869",
@@ -7816,6 +8283,18 @@
    "d": "12 Haziran 1920'de Bolşevikler Kiev'i yeniden işgal etti; Riga barışı (18 Mart 1921) sonrası Sovyet idaresi kalıcı oldu. Bu tarih Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak geçerlidir."
   },
   {
+   "kimlik": "m-017572",
+   "dosya": "data/kronoloji_fransa.js",
+   "t": "1920-07-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "d": "Fransız kuvvetleri, Kral Faysal'ın kısa ömürlü Arap Krallığı'nın direnişini Beyrut-Şam arasında, Han Meyselûn'da kırıp Şam'a girdi; Suriye mandası böylece fiilen kuruldu. Zafer, San Remo kararlarının silah zoruyla hayata geçirilmesiydi ve Fransız-Arap ilişkilerinde uzun vadeli bir güvensizliğin başlangıcı oldu."
+  },
+  {
    "kimlik": "m-017575",
    "dosya": "data/kronoloji_sinir_avrupa_orta.js",
    "t": "1920-07-28",
@@ -8103,6 +8582,19 @@
    "d": "Rus Komünist Partisi'nin 12 Haziran 1924'te ilân ettiği karar doğrultusunda Türkistan'ın sınır ayrımı 27 Ekim'de tamamlandı. Buhara ve Harezm halk cumhuriyetleri ortadan kalktı; yerlerinde Özbek ve Türkmen sosyalist cumhuriyetleri ile Kazak, Kırgız, Karakalpak ve Tacik birimleri ortaya çıktı. Böylece Orta Asya'nın eski hanlık/emirlik sınırları yerini Sovyet cumhuriyet sınırlarına bıraktı."
   },
   {
+   "kimlik": "m-017783",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1925-07-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "1925-01-01",
+   "gun": "Temmuz 1925 (yalnız ay biliniyor)"
+  },
+  {
    "kimlik": "m-017799",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1925-12-22",
@@ -8273,6 +8765,18 @@
     "BIRLESIK16"
    ],
    "d": "14 Mayıs 1940'ta Alman bombardıman uçakları Rotterdam şehir merkezini yıktı (tahmini 650-900 ölü; yaklaşık 80.000 kişi evsiz kaldı); diğer şehirlerin de bombalanması tehdidiyle Hollanda yüksek komutanlığı ertesi gün teslim oldu."
+  },
+  {
+   "kimlik": "m-018099",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1940-05-15",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Amsterdam, Utrecht, Leiden, Delft, Nijmegen, Arnhem, Groningen, Leeuwarden, Enschede, Venlo"
   },
   {
    "kimlik": "m-018110",
@@ -8828,9 +9332,10 @@
     "d"
    ],
    "dal": [
-    "ASYA-METIN-0101"
+    "ASYA-METIN-0101",
+    "DOGU-ASYA2-0101"
    ],
-   "d": "38. paralelin güneyindeki Japon kuvvetleri 9 Eylül 1945'te Seul'de Amerikan 24. Kolordusu komutanına teslim oldu; Japon Kore Genel Valisi Abe Nobuyuki teslim belgesini Tümgeneral Hodge'a imzaladı. Kore Yarımadası'nın güneyi USAMGIK idaresine girdi."
+   "d": "38. paralelin güneyindeki Japon kuvvetleri 9 Eylül 1945'te Seul'de Amerikan 24. Kolordusu komutanına teslim oldu; Japon Kore Genel Valisi Abe Nobuyuki teslim belgesini Tümgeneral Hodge'a imzaladı. Kore Yarımadası'nın güneyi USAMGIK idaresine girdi. Doğudaki Ulleungdo Adası da bu idareye girdi."
   },
   {
    "kimlik": "m-018503",
@@ -8916,11 +9421,12 @@
     "d"
    ],
    "dal": [
-    "ASYA-METIN-0101"
+    "ASYA-METIN-0101",
+    "DOGU-ASYA2-0101"
    ],
    "eski_b": "Japonya'da Meiji Anayasasi yerine yeni Anayasa yururluge girdi, Japonya Devleti donemi basladi",
    "b": "Japonya'da Meiji Anayasası yerine yeni Anayasa yürürlüğe girdi, Japonya Devleti dönemi başladı",
-   "d": "3 Kasım 1946'da ilan edilen Japonya Anayasası 3 Mayıs 1947'de yürürlüğe girdi; egemenlik halka geçti, imparator devletin ve halkın birliğinin simgesi oldu, 9. madde savaştan feragat etti ve devlet parlamenter sisteme geçti. Okinawa dışındaki bütün Japonya, işgal altında olmakla birlikte, bu tarihte Japonya Devleti dönemine geçti."
+   "d": "3 Kasım 1946'da ilan edilen Japonya Anayasası 3 Mayıs 1947'de yürürlüğe girdi; egemenlik halka geçti, imparator devletin ve halkın birliğinin simgesi oldu, 9. madde savaştan feragat etti ve devlet parlamenter sisteme geçti. Okinawa dışındaki bütün Japonya, işgal altında olmakla birlikte, bu tarihte Japonya Devleti dönemine geçti. Oki Adası da bu düzenin içindedir."
   },
   {
    "kimlik": "m-018541",
@@ -9034,9 +9540,10 @@
     "d"
    ],
    "dal": [
-    "ASYA-METIN-0101"
+    "ASYA-METIN-0101",
+    "DOGU-ASYA2-0101"
    ],
-   "d": "10 Mayıs 1948 seçimleri ve 17 Temmuz anayasasından sonra Syngman Rhee hükümeti 15 Ağustos 1948'de Seul'de resmen ilan edildi; Rhee ilk cumhurbaşkanı oldu. ABD Ordu Askerî Hükümeti (USAMGIK) yönetimi devretti ve Hodge'un askerî vali görevi sona erdi. 38. paralelin güneyi Güney Kore'ye geçti."
+   "d": "10 Mayıs 1948 seçimleri ve 17 Temmuz anayasasından sonra Syngman Rhee hükümeti 15 Ağustos 1948'de Seul'de resmen ilan edildi; Rhee ilk cumhurbaşkanı oldu. ABD Ordu Askerî Hükümeti (USAMGIK) yönetimi devretti ve Hodge'un askerî vali görevi sona erdi. 38. paralelin güneyi Güney Kore'ye geçti. Ulleungdo Adası da yeni cumhuriyetin parçası oldu."
   },
   {
    "kimlik": "m-018570",
@@ -9078,9 +9585,10 @@
     "d"
    ],
    "dal": [
-    "DOGU-ASYA-0101"
+    "DOGU-ASYA-0101",
+    "DOGU-ASYA2-0101"
    ],
-   "d": "Mao Zedong 1 Ekim 1949'da Tiananmen'de ÇHC'nin kuruluşunu ilan etti. Çin Cumhuriyeti hükümeti Aralık 1949'da Tayvan'a çekildi; zincirdeki ana kara şehirleri fiilen komünist denetime geçti. Kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; kuzeydoğuda Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da bu günden sonra Halk Cumhuriyeti'nin parçası sayılır."
+   "d": "Mao Zedong 1 Ekim 1949'da Tiananmen'de ÇHC'nin kuruluşunu ilan etti. Çin Cumhuriyeti hükümeti Aralık 1949'da Tayvan'a çekildi; zincirdeki ana kara şehirleri fiilen komünist denetime geçti. Kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; kuzeydoğuda Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da bu günden sonra Halk Cumhuriyeti'nin parçası sayılır. Güney kıyısındaki Zhanjiang da Halk Cumhuriyeti'ne katıldı."
   },
   {
    "kimlik": "m-018583",
@@ -10303,6 +10811,24 @@
    "yer": "Mesa Verde"
   },
   {
+   "kimlik": "m-023666",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1302-05-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Brugge Matinleri: Brugge halkı Fransız garnizonunu kırar; Flandre'da Fransız yönetimine karşı genel ayaklanma başlar.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Brugge Matinleri: kent halkı Fransız garnizonunu kırdı",
+   "d": "17 Mayıs'ta Vali Châtillon büyük bir askerî güçle Brugge'ye girdi; halk sonunun geldiğini sandı. Gece, kentten yeni ayrılmış kaçaklar geri çağrıldı, yarı yıkık surları aşıp nöbetçileri öldürdü. Uykuda yakalanan Fransızlar kırıldı, vali kaçtı. Kıyı köylüleri ve Ypres de ayaklandı; yalnız Gent krala bağlı kaldı.",
+   "yer": "Brugge, Nieuwpoort"
+  },
+  {
    "kimlik": "m-023675",
    "dosya": "data/kronoloji_sinir_italya_1115b.js",
    "t": "1303-01-01",
@@ -10448,6 +10974,22 @@
    "b": "Musunuri nâyakları Telingana'yı Delhi Sultanlığı'ndan geri aldı"
   },
   {
+   "kimlik": "m-023849",
+   "dosya": "data/devletler.js",
+   "t": "1338-09-24",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_t": "1338-01-01",
+   "eski_b": "Ashikaga Takauji, Kuzey Hanedanı'ndan imparator Kōmyō'yu tahta çıkarıp şogun unvanını aldı; Go-Daigo Yoshino'ya çekilip rakip Güney Sarayı'nı kurdu (Nanbokuchō).",
+   "b": "Ashikaga Takauji şogun unvanını aldı",
+   "d": "Kyoto'daki Kuzey Sarayı, iki yıldır fiilen ülkeyi yöneten Takauji'yi şogun atadı. Yoshino'ya çekilen İmparator Go-Daigo'nun Güney Sarayı ise bu unvanı tanımadı; iki saray 1392'ye kadar yan yana sürdü."
+  },
+  {
    "kimlik": "m-023858",
    "dosya": "data/devletler.js",
    "t": "1339-01-01",
@@ -10527,6 +11069,21 @@
    "b": "Mankup (Theodoro) bir yazıtta ilk kez anıldı; Altın Orda gerilerken çevresinde ayrı bir prenslik belirdi"
   },
   {
+   "kimlik": "m-024001",
+   "dosya": "data/devletler.js",
+   "t": "1356-08-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_b": "Kral Gongmin Yuan yanlısı Gi ailesini tasfiye etti; Yi Seong-gye ve babasının desteğiyle Ssangseong ve Dongnyeong kuzey prefektörlükleri geri alındı.",
+   "b": "Kral Gongmin, Ssangseong'u alıp kuzeydoğuyu Yuan'dan kurtardı",
+   "d": "Gongmin önce sarayda Yuan yanlısı Gi ailesini tasfiye etti. Ardından komutan Yu In-u, yerli beylerden Yi Ja-chun ile oğlu Yi Seong-gye'nin desteğiyle Ssangseong'u aldı; Hamhung ve Wonsan çevresi Goryeo'ya döndü. Kuzeybatıdaki Pyongyang bölgesi daha 1290'da geri verilmişti."
+  },
+  {
    "kimlik": "m-024014",
    "dosya": "data/devletler.js",
    "t": "1359-11-13",
@@ -10548,6 +11105,22 @@
    ],
    "eski_b": "Dmitri Konstantinoviç, damadı Dmitri Donskoy'dan Vladimir büyük knezliği unvanını aldı (1360-1363).",
    "b": "Dmitri Konstantinoviç Vladimir büyük knezliği unvanını aldı (1360-1363)."
+  },
+  {
+   "kimlik": "m-024023",
+   "dosya": "data/devletler.js",
+   "t": "1361-12-21",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_t": "1361-01-01",
+   "eski_b": "Kızıl Sarıklılar Goryeo'yu istila edip Kaesong'u kısa süre ele geçirdi; generaller şehri geri aldı.",
+   "b": "Kızıl Sarıklılar Goryeo'nun başkenti Kaesong'u aldı",
+   "d": "Yuan'a karşı ayaklanan Kızıl Sarıklıların yüz bin kişilik bir kolu Yalu'yu geçip Kaesong'u aldı. Kral Gongmin beş gün önce güneye kaçmıştı. Goryeo generalleri şehri 1362 başında geri aldı."
   },
   {
    "kimlik": "m-024037",
@@ -10573,6 +11146,19 @@
     "BIRLESIK16"
    ],
    "d": "Kıbrıs Krallığı'nın başında I. Petro'nun (Pierre de Lusignan) yönettiği bir Haçlı filosu Rodos'tan hareketle İskenderiye önlerine geldi ve şehri üç gün boyunca ele geçirip ağır biçimde yağmaladı; müslüman, hıristiyan ve yahudi ahali ayrım gözetmeksizin katliama uğradı. Haçlılar'ın Mısır'a yaptıkları seferlerin sonuncusu sayılan bu baskın, Memlük donanmasının Akdeniz'deki zafiyetini açıkça gösterdi ve Avrupa'yla ticari ilişkilerde uzun süreli bir güvensizlik yarattı."
+  },
+  {
+   "kimlik": "m-024063",
+   "dosya": "data/devletler.js",
+   "t": "1370-08-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "1370-01-01",
+   "gun": "Ağustos 1370 (yalnız ay biliniyor)"
   },
   {
    "kimlik": "m-024089",
@@ -10872,6 +11458,18 @@
    "b": "Yanya, Sinan Paşa'ya teslim oldu; despotluk Arta'da Tocco ailesinin elinde 1449'a kadar sürdü"
   },
   {
+   "kimlik": "m-024525",
+   "dosya": "data/devletler.js",
+   "t": "1444-01-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "d": "Kral Sejong, yirmi sekiz harflik yeni yazıyı kendi eliyle hazırladı. Kaynak yalnız ayı verir. Harfler 1446'da halka duyuruldu."
+  },
+  {
    "kimlik": "m-024531",
    "dosya": "data/devletler.js",
    "t": "1446-01-01",
@@ -11043,6 +11641,43 @@
    "b": "Purushottama Deva Orissa tahtına çıktı; Kondavidu ve kuzey Andhra'yı Vijayanagara'ya kaptırdı"
   },
   {
+   "kimlik": "m-024672",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1467-10-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Brustem Savaşı: Cesur Charles Liège isyancılarını yener.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Brustem Savaşı: Cesur Charles Liège ordusunu yendi",
+   "d": "Dinant'ın yıkılmasından bir yıl sonra Liègeliler yeniden ayaklandı. Charles yalnız öncü birliğiyle kent milislerini dağıttı; bataklıklar kaçanları kırımdan kurtardı. Tongeren ile Sint-Truiden aynı gün teslim oldu. Dük kasımda Liège'e girip prensliğin özgürlüklerini kaldıracaktı.",
+   "yer": "Sint-Truiden, Tongeren"
+  },
+  {
+   "kimlik": "m-024710",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1473-02-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_t": "1473-01-01",
+   "eski_b": "Arnold'un ölümüyle Burgonya dükü Cesur Charles Gelre'yi Burgonya Hollanda'sına ekler",
+   "eski_dosya": "data/devletler.js",
+   "b": "Cesur Charles, rehin aldığı Gelre Dükalığı'nı Nijmegen'i üç haftalık kuşatmayla düşürerek ele geçirdi.",
+   "d": "Gelre dükü Arnold ile oğlu Adolf'un çekişmesine karışan Cesur Charles, Adolf'u hapsetti ve ülkeyi Arnold'dan rehin aldı. Arnold 23 Şubat 1473'te ölünce sefere çıktı. Burgonyalı olmak istemeyen Nijmegen üç hafta kuşatmaya dayandı; onun teslimiyle bütün ülke boyun eğdi.",
+   "yer": "Nijmegen, Arnhem, Wageningen"
+  },
+  {
    "kimlik": "m-024725",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1476-01-01",
@@ -11059,6 +11694,24 @@
    "b": "Chincha Krallığı savaşmadan İnka egemenliğine girdi",
    "d": "Güney kıyısındaki zengin Chincha Krallığı İnka'ya kan dökülmeden boyun eğdi.",
    "yer": "La Centinela"
+  },
+  {
+   "kimlik": "m-024727",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1476-10-06",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "II. René, Burgonya dükü Cesur Charles'ın elindeki Nancy'yi geri alır.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Dük II. René Nancy'yi Burgonya'dan geri aldı",
+   "d": "Cesur Charles 1476'da İsviçrelilere arka arkaya yenilmişti; Lorraine Dükü René de İsviçrelilerin yanında savaşmıştı. Burgonyalıların bir yıldır elinde tuttuğu Nancy kapılarını ona açtı. Charles 5 Ocak 1477'de aynı kentin surları önünde öldü.",
+   "yer": "Nancy"
   },
   {
    "kimlik": "m-024753",
@@ -11144,6 +11797,20 @@
    "b": "Savoya dükü I. Carlo Saluzzo’yu işgal etti",
    "d": "Marki II. Ludovico’nun sınırdaki akınları üzerine Savoya dükü I. Carlo Aralık 1486’da markizliği işgal etti. Ludovico Alpleri aşıp Fransa’ya sığındı ve topraklarını ancak dükün 1490’daki ölümünden sonra geri aldı.",
    "yer": "Saluzzo"
+  },
+  {
+   "kimlik": "m-024799",
+   "dosya": "data/devletler.js",
+   "t": "1488-08-19",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_t": "1488-01-01",
+   "eski_b": "Çılgın Savaş'ta Fransa'ya yenilip vasal duruma düştü",
+   "b": "Le Verger Antlaşması: Saint-Aubin yenilgisinin ardından Dük II. François, kızlarını kralın izni olmadan evlendirmemeyi ve Saint-Malo ile Fougères'i Fransa'ya bırakmayı kabul etti."
   },
   {
    "kimlik": "m-024830",
@@ -11438,6 +12105,18 @@
    "eski_t": "1565-05-18"
   },
   {
+   "kimlik": "m-025315",
+   "dosya": "data/devletler.js",
+   "t": "1568-10-16",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "d": "Owari beyi Oda Nobunaga, ağabeyi öldürülen Yoshiaki'yi yanına alıp Kyoto'ya girdi; Yoshiaki üç hafta sonra şogun atandı. Gerçek güç Nobunaga'nın elindeydi."
+  },
+  {
    "kimlik": "m-025318",
    "dosya": "data/devletler.js",
    "t": "1569-07-01",
@@ -11557,6 +12236,18 @@
    "b": "Askia Nuh, Songhay direnişini Dendi’ye taşıdı"
   },
   {
+   "kimlik": "m-025423",
+   "dosya": "data/devletler.js",
+   "t": "1592-05-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "d": "Japonya'yı birleştiren Toyotomi Hideyoshi, Ming'e giden yolu açmak için yüz elli bini aşkın askeri Kore'ye gönderdi. Ordu Pusan'a çıktı, iki hafta içinde güneyin başlıca şehirlerini, Haziran'da Seul'ü aldı. Savaş Hideyoshi'nin 1598'deki ölümüne kadar sürdü."
+  },
+  {
    "kimlik": "m-025427",
    "dosya": "data/devletler.js",
    "t": "1594-01-01",
@@ -11655,6 +12346,39 @@
    "eski_b": "Ndongo hükümdarı Nzinga Mbande, Portekiz müttefiki rakiplerince sürülünce 1630-32'de Matamba'yı fethedip Portekiz'e karşı savaşının üssü yaptı.",
    "b": "Njinga Matamba’yı ele geçirip Ndongo ile Matamba’nın hükümdarı oldu",
    "d": "Portekizlilerin ve rakibi Ngola a Hari’nin Ndongo’dan çıkardığı Njinga, 1630’ların başında aldığı Matamba’yı Portekiz’e karşı savaşının üssü yaptı."
+  },
+  {
+   "kimlik": "m-025606",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1633-09-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_t": "1633-09-25",
+   "eski_b": "XIII. Louis'nin ordusu Nancy'yi ele geçirir; Lorraine Fransız denetimine girer.",
+   "eski_dosya": "data/devletler.js",
+   "b": "XIII. Louis Nancy'yi aldı, Lorraine Fransız işgaline girdi",
+   "d": "Dük IV. Charles, Richelieu'yü oyalamaya çalışırken 20 Eylül'de Charmes'da yeni bir antlaşma imzaladı. Nancy önündeki kral karargâhına gidince fiilen tutsak düştü ve kentin kapılarının açılmasını emretmek zorunda kaldı. XIII. Louis törenle başkente girdi. Fransızlar Nancy'de 1663 Ağustos'una kadar, otuz yıl kaldı.",
+   "yer": "Nancy"
+  },
+  {
+   "kimlik": "m-025607",
+   "dosya": "data/devletler.js",
+   "t": "1634-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "d": "Yeni hanlığın toprakları arasında İli'nin güneyindeki Tekes vadisi ile Yulduz havzası da vardı.",
+   "yer": "Gulca, Tekes vadisi, Yulduz havzası"
   },
   {
    "kimlik": "m-025633",
@@ -11852,6 +12576,25 @@
    "b": "Siré Sawa Lamu satigi oldu; Nâsırüddin’in dinî hareketi Futa Toro’ya da yayıldı"
   },
   {
+   "kimlik": "m-025831",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1670-08-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_t": "1670-01-01",
+   "eski_b": "XIV. Louis Lorraine'i işgal eder; Dük Charles IV sürgüne gider.",
+   "eski_dosya": "data/devletler.js",
+   "b": "XIV. Louis Lorraine'i işgal etti",
+   "d": "Hollanda'ya saldırmaya hazırlanan XIV. Louis, düşmanlarıyla görüşen Dük IV. Charles'ı yakalatmak ve ülkesini işgal etmek istedi. Fransız süvarileri ansızın Nancy'ye girdi; dük birkaç saat önce haber alıp kaçmıştı. Eylül sonunda bütün dükalık işgal altındaydı ve 1697'ye kadar öyle kaldı.",
+   "yer": "Nancy, Épinal, Lunéville, Bar-le-Duc"
+  },
+  {
    "kimlik": "m-025836",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1671-01-01",
@@ -11980,6 +12723,24 @@
    "gun": "6 Eylül 1693"
   },
   {
+   "kimlik": "m-025958",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1697-10-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Ryswick Antlaşması: Lorraine, Dük Leopold'a geri verilir.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Ryswick Antlaşması: Lorraine Dük Leopold'a geri verildi",
+   "d": "XIV. Louis, imparatorla yaptığı barışta Lorraine ile Bar'ı Dük Leopold'a geri verdi; Longwy ile Sarrelouis Fransa'da kaldı. Nancy'nin çevresine yapılan surlar yıkılacaktı. Dük, yıkım bitince 16 Ağustos 1698'de başkentine girdi. Metz, Toul, Verdun ve Alsas'ı elinde tutan Fransa, dükalığı çepeçevre sarıyordu.",
+   "yer": "Nancy, Épinal, Lunéville, Bar-le-Duc"
+  },
+  {
    "kimlik": "m-025967",
    "dosya": "data/devletler.js",
    "t": "1699-01-26",
@@ -12072,6 +12833,18 @@
    ],
    "eski_b": "Asuncion toprak sahipleri Cizvit ticaret ve emek tekeline karşı ayaklandı",
    "b": "Asunción toprak sahipleri Cizvit ticaret ve emek tekeline karşı ayaklandı"
+  },
+  {
+   "kimlik": "m-026107",
+   "dosya": "data/devletler.js",
+   "t": "1725-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "d": "Yongzheng döneminde Tüşetü Han aymağından 19 zasak ayrıldı ve Sain Noyan aymağı kuruldu. Halha o tarihten sonra dört aymaktan oluştu."
   },
   {
    "kimlik": "m-026131",
@@ -12228,6 +13001,18 @@
    ],
    "eski_b": "Racah Suraj Mal, saltanatının zirvesinde Babür başkenti Agra'yı ele geçirdi; hükümdarlığı (1755-1763) boyunca krallık bugünkü Rajastan-Haryana-batı Uttar Pradeş-Delhi çevresini kapsayacak şekilde genişledi",
    "b": "Bharatpûr Racası Suraj Mal, Bâbürlü başkenti Agra'yı ele geçirdi"
+  },
+  {
+   "kimlik": "m-026300",
+   "dosya": "data/devletler.js",
+   "t": "1762-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "d": "Qing, Tüşetü Han aymağının içindeki Kulun'a (Urga, bugünkü Ulan Batur) bir amban atadı. Bu görevli, kuzeydeki bayrakların işlerini hanedan adına denetledi."
   },
   {
    "kimlik": "m-026314",
@@ -12476,6 +13261,37 @@
     "DOGU-AVRUPA-0101"
    ],
    "eski_t": "1787-01-01"
+  },
+  {
+   "kimlik": "m-026520",
+   "dosya": "data/devletler.js",
+   "t": "1789-08-18",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Liège Devrimi başlar (prens-piskoposun kaçışı ve Liège Cumhuriyeti sonraki günlerin olaylarıdır).",
+   "b": "Liège Devrimi başladı: halk prens-piskoposu 1684 düzenini kaldırmaya zorladı"
+  },
+  {
+   "kimlik": "m-026551",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1792-11-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "eski_b": "Fransız ordusu Dumouriez komutasında Liège'e girer.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Dumouriez'nin Fransız ordusu Liège'e girdi",
+   "d": "Liège, 1791'de geri gelen prens-piskopos yönetiminden çıktı. Prenslik 1793'te Fransa'ya katıldı; Neerwinden Muharebesi'nden sonra prens-piskoposluk kısa bir süre için geri döndü.",
+   "yer": "Liège"
   },
   {
    "kimlik": "m-026554",
@@ -14424,6 +15240,18 @@
    "yer": "Kong"
   },
   {
+   "kimlik": "m-028541",
+   "dosya": "data/devletler.js",
+   "t": "1897-10-12",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "d": "Kral Gojong imparator unvanını aldı ve ülkenin adını Kore İmparatorluğu (Daehan) yaptı. Amaç, Çin'e bağlılık geleneğinden ayrılan, tam bağımsız bir devlet kurmaktı."
+  },
+  {
    "kimlik": "m-028545",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1898-01-01",
@@ -14483,6 +15311,22 @@
    "d": "Bornu ülkesi Fransa, İngiltere ve Almanya arasında paylaşıldı; Zinder’in bulunduğu kuzeybatı kesimi Fransa’ya kaldı.",
    "gun": "en geç 1902",
    "yer": "Zinder"
+  },
+  {
+   "kimlik": "m-028608",
+   "dosya": "data/devletler.js",
+   "t": "1900-08-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "eski_t": "1900-01-01",
+   "eski_b": "Boksör Ayaklanması sekiz ülkenin müdahalesiyle bastırıldı",
+   "b": "Sekiz devletin ordusu Pekin'e girdi, Boksör Ayaklanması bastırıldı",
+   "d": "İngiltere, Amerika, Almanya, Fransa, Rusya, Japonya, İtalya ve Avusturya-Macaristan'ın birlikleri Temmuz ortasında Tiencin'i, Ağustos ortasında Pekin'i aldı ve kuşatma altındaki elçilikleri kurtardı. Barış 1901'de Boksör Protokolü'yle kuruldu. Rusya bu sırada Mançurya'yı da işgal etti."
   },
   {
    "kimlik": "m-028611",
@@ -14668,6 +15512,18 @@
    "d": "Dört devlet son askerlerini 26 Temmuz 1909’da adadan çekince Giritliler Hanya limanının girişindeki kaleye Yunan bayrağı çekti. Osmanlı Devleti protesto etti. Adada bayrağı indirecek kimse bulunamayınca dört devlet karaya birer bölük denizci çıkardı ve 18 Ağustos’ta direği kesti."
   },
   {
+   "kimlik": "m-028812",
+   "dosya": "data/devletler.js",
+   "t": "1911-12-29",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "d": "Urga'daki Budist önder Jebtsundamba Hutuktu, Qing'de devrim sürerken hükümdarlık unvanı aldı. Halha vangları ve zasakları ona bağlandı; Dış Moğolistan Qing'den ayrıldı."
+  },
+  {
    "kimlik": "m-028824",
    "dosya": "data/devletler.js",
    "t": "1912-10-18",
@@ -14692,6 +15548,22 @@
    ],
    "eski_b": "Maritz isyanı (Boer isyanı): Batı Transvaal'daki asi Beyers kuvvetleri yenildi, Beyers Vaal Nehri'nde boğuldu; isyan bastırıldı.",
    "b": "Maritz isyanı (Boer isyanı): Batı Transvaal'daki asi Beyers kuvvetleri yenildi; Beyers 8 Aralık 1914'te Vaal Nehri'nde boğuldu; isyan bastırıldı."
+  },
+  {
+   "kimlik": "m-028887",
+   "dosya": "data/devletler.js",
+   "t": "1915-04-30",
+   "alanlar": [
+    "b",
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "1915-01-01",
+   "eski_b": "Muhammed el-İdrisî 1915'te İngiltere ile dostluk antlaşması imzalayarak Osmanlı'ya karşı İtilaf safına geçti.",
+   "b": "Muhammed el-İdrisî İngiltere ile dostluk antlaşması imzalayarak Osmanlı'ya karşı İtilaf safına geçti.",
+   "gun": "30 Nisan 1915"
   },
   {
    "kimlik": "m-028891",
@@ -14838,6 +15710,22 @@
    "eski_b": "18 Aralık 1923 Paris Sözleşmesi'nin onay belgeleri değiştirilir; Tanca uluslararası bölge rejimi yürürlüğe girer.",
    "b": "Tanca için yapılan Paris Sözleşmesi’nin onay belgeleri verildi",
    "d": "Uluslararası yönetim 1 Haziran 1925’te işlemeye başladı."
+  },
+  {
+   "kimlik": "m-029400",
+   "dosya": "data/devletler.js",
+   "t": "1925-11-01",
+   "alanlar": [
+    "b",
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "1925-01-01",
+   "eski_b": "Sultan el-Atraş'ın kardeşi Zeyd komutasındaki isyancılar 1925'te Vâdî't-Teym'e girip Kevkeba'yı yağmaladı ve Raşeyya'yı kuşattı; Hıristiyan köylüler kaçtı.",
+   "b": "Sultan el-Atraş'ın kardeşi Zeyd komutasındaki isyancılar Kasım 1925'te Vâdî't-Teym'e girdi.",
+   "gun": "Kasım 1925 (yalnız ay biliniyor)"
   },
   {
    "kimlik": "m-029647",
@@ -15537,6 +16425,19 @@
    "b": "Badme'de sınırlı silahlı çatışma: Eritre-Etiyopya sınır gerginliği kan dökülmesine yol açtı."
   },
   {
+   "kimlik": "m-032018",
+   "dosya": "data/devletler.js",
+   "t": "2000-09-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "2000-01-01",
+   "gun": "Eylül 2000 (yalnız ay biliniyor)"
+  },
+  {
    "kimlik": "m-032056",
    "dosya": "data/devletler.js",
    "t": "2001-02-01",
@@ -15574,6 +16475,22 @@
    ],
    "eski_b": "Sınır Komisyonu nihai kararını açıkladı; Badme Eritre'ye verildi, Etiyopya reddetti.",
    "b": "Eritre-Etiyopya Sınır Komisyonu kararını açıkladı."
+  },
+  {
+   "kimlik": "m-032092",
+   "dosya": "data/devletler.js",
+   "t": "2003-07-01",
+   "alanlar": [
+    "b",
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "2003-01-01",
+   "eski_b": "Danışma niteliğinde Irak Yönetim Konseyi atandı (Barzani, Talabani dahil).",
+   "b": "Danışma niteliğinde Irak Yönetim Konseyi atandı.",
+   "gun": "Temmuz 2003 (yalnız ay biliniyor)"
   },
   {
    "kimlik": "m-032095",
@@ -15639,6 +16556,32 @@
    ],
    "eski_b": "IŞİD Sincar ve Zummar'ı aldı; binlerce Ezidî kaçtı (2-3 Ağustos).",
    "b": "IŞİD 2-3 Ağustos'ta Sincar ve Zummar'ı aldı; binlerce Ezidî kaçtı."
+  },
+  {
+   "kimlik": "m-032316",
+   "dosya": "data/devletler.js",
+   "t": "2025-03-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "2025-01-01",
+   "gun": "Mart 2025 (yalnız ay biliniyor)"
+  },
+  {
+   "kimlik": "m-032318",
+   "dosya": "data/devletler.js",
+   "t": "2025-10-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "2025-01-01",
+   "gun": "Ekim 2025 (yalnız ay biliniyor)"
   },
   {
    "kimlik": "m-032506",
@@ -15819,10 +16762,11 @@
     "yer"
    ],
    "dal": [
-    "FRANSA-0101"
+    "FRANSA-0101",
+    "BATI2-0101"
    ],
-   "d": "Britanya, Fransa, İspanya ve Batav Cumhuriyeti arasındaki kesin barışla Britanya İspanya'dan Trinidad'ı, Batav Cumhuriyeti'nden Hollanda'nın Seylan'daki mülklerini tam mülkiyetle aldı; Malta'yı ise boşaltmayı üstlendi. Tobago ve öteki sömürgeler Fransa’ya geri verildi. Barış yalnız bir yıl sürdü.",
-   "yer": "Port of Spain, San José de Oruña, Scarborough (Tobago)"
+   "d": "Britanya, Fransa, İspanya ve Batav Cumhuriyeti arasındaki kesin barışla Britanya İspanya'dan Trinidad'ı, Batav Cumhuriyeti'nden Hollanda'nın Seylan'daki mülklerini (Kolombo, Yafna, Kotte ve Sitavaka) tam mülkiyetle aldı; Malta'yı ise boşaltmayı üstlendi. Tobago ve öteki sömürgeler Fransa’ya geri verildi. Barış yalnız bir yıl sürdü.",
+   "yer": "Port of Spain, San José de Oruña, Scarborough (Tobago), Kolombo, Kotte, Yafna (Jaffna), Sitavaka (Avissawella), Willemstad"
   },
   {
    "kimlik": "m-038982",
@@ -15836,7 +16780,7 @@
     "BATI-0101"
    ],
    "d": "İngiltere ile Birleşik Hollanda Prensliği’nin imzaladığı sözleşmeyle İngiltere, 1803 başında Hollanda’nın elinde olan sömürgelerin çoğunu geri vermeyi kabul etti; Surinam da bunların arasındaydı. Kap Kolonisi ile Güney Amerika’daki Demerara, Essequibo ve Berbice ise İngiltere’de kaldı.",
-   "yer": "Londra, Kap (Cape Town), Stellenbosch, Svellendam, Graaff-Reinet, Georgetown (Stabroek), New Amsterdam (Berbice), Kyk-over-al (Essequibo)"
+   "yer": "Londra, Kap (Cape Town), Stellenbosch, Svellendam, Graaff-Reinet, Georgetown (Stabroek), New Amsterdam (Berbice), Kyk-over-al (Essequibo), Willemstad"
   },
   {
    "kimlik": "m-039004",
@@ -15851,6 +16795,19 @@
    "d": "Yogyakarta Prensi Diponegoro'nun topraklarından yol geçirilmesi ve kiralama anlaşmaları halkı ayaklandırdı. Rezident Smissaert'in 20 Temmuz 1825'teki çağrısını reddeden Diponegoro'nun üzerine kuvvet gönderildi; Tegalrejo yıkıldı, Diponegoro Selarong'a çekilip beş yıl sürecek savaşı yönetti. Ayaklanmaya, yolun Diponegoro'nun babasının mezar arazisinden izinsiz geçirilmesi ve saraydaki artan Hollanda nüfuzu da yol açtı."
   },
   {
+   "kimlik": "m-039054",
+   "dosya": "data/kronoloji_cok_iran_c.js",
+   "t": "1856-12-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "1856-01-01",
+   "gun": "Aralık 1856 (yalnız ay biliniyor)"
+  },
+  {
    "kimlik": "m-039058",
    "dosya": "data/kronoloji_ingiltere_birlesik2.js",
    "t": "1857-12-06",
@@ -15861,6 +16818,19 @@
     "HAVVA1850-0101"
    ],
    "d": "Sir Colin Campbell’ın ordusu Tatya Tope’un yeniden işgal ettiği Kanpur’u (Cawnpore) geri aldı; ağır deniz topları belirleyici oldu. Ayaklanma ertesi yıl, haziran 1858’deki Gvalyar yenilgisiyle fiilen sona erdi."
+  },
+  {
+   "kimlik": "m-039059",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1858-12-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "1858-01-01",
+   "gun": "Aralık 1858 (yalnız ay biliniyor)"
   },
   {
    "kimlik": "m-039114",
@@ -15977,7 +16947,7 @@
    ],
    "eski_dosya": "data/kronoloji_cok_fransa_c.js",
    "d": "Keitel ve Huntziger imzalı sözleşmenin 2. maddesi Cenevre-Dôle-Bourges-Tours-Mont-de-Marsan-Orthez hattının kuzey ve batısındaki toprağı Alman işgaline bıraktı; 18. madde işgal ordusunun masrafını Fransa'ya yükledi; 23. madde yürürlüğü İtalya ile ayrı ateşkese bağladı. Ateşkes 25 Haziran'da yürürlüğe girdi. Kuzey Fransa ile İspanya sınırına kadar bütün Atlantik kıyısı, Bordeaux, Dijon, Orléans, Tours ve Nancy gibi kentlerle birlikte işgal bölgesine girdi; güneyi Vichy hükümetine bırakıldı. Almanya Alsas ve Loren'i fiilen ilhak etti.",
-   "yer": "Saumur, Quimper, Saint-Malo, Caen, Troyes, Orléans, Tours, Bourges, Angers, Le Mans, Poitiers, La Rochelle, Bayonne, Bordo, Dijon, Besançon, Toul, Nancy, Longwy, Dole, Melun, Fontainebleau, Vendôme, Auxerre, Verdun, Autun, Chalon-sur-Saône, Beaune, Belfort, Gex"
+   "yer": "Saumur, Quimper, Saint-Malo, Caen, Troyes, Orléans, Tours, Bourges, Angers, Le Mans, Poitiers, La Rochelle, Bayonne, Bordo, Dijon, Besançon, Toul, Nancy, Longwy, Dole, Melun, Fontainebleau, Vendôme, Auxerre, Verdun, Autun, Chalon-sur-Saône, Beaune, Belfort, Gex, Épinal, Lunéville, Bar-le-Duc, Douai"
   },
   {
    "kimlik": "m-039277",
@@ -16046,6 +17016,19 @@
    "eski_b": "Eze Nri Enweleana tahta çıktı (c. 1795-1888); Nri hegemonyası köle ticareti altında daraldı",
    "b": "Eze Nri Enweleana tahta çıktı (yaklaşık 1795-1888); Nri hegemonyası köle ticareti altında daraldı",
    "d": "Ewenetem'den sonra yaklaşık 1795-1888 arasında hüküm süren Eze Nri (Enweleana), Nri tarihinde dörtlü gerileme döneminin üçüncü ismidir; 1889'da Obalike'nin tahta çıkışından önce Nri hegemonyası yalnız Nri'nin hemen çevresindeki yerlerle sınırlıydı. Enweleana'nın saltanat eşyaları İç Savaş sonrası bulunup Nri'deki Odinani Müzesi'nde korunur."
+  },
+  {
+   "kimlik": "m-039671",
+   "dosya": "data/kronoloji_bosluk1219_c.js",
+   "t": "1508-05-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_t": "1508-01-01",
+   "gun": "Mayıs 1508 (yalnız ay biliniyor)"
   },
   {
    "kimlik": "m-039681",
@@ -16242,6 +17225,18 @@
     "BIRLESIK16"
    ],
    "d": "Çekiliş 6-7 Mart 1957'de yapıldı; BM Acil Durum Gücü (UNEF) 7 Mart'ta sivil işlerin sorumluluğunu üstlendi ve Mısır idaresi ardından geri döndü."
+  },
+  {
+   "kimlik": "m-232838",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1924-10-27",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "d": "SSCB Merkez İcra Komitesi 27 Ekim 1924'te Türkistan, Buhara ve Hârizm cumhuriyetlerinin topraklarının yeniden paylaştırılmasını ve yeni cumhuriyetlerin kurulmasını onayladı. Buhara toprakları başlıca yeni Özbek SSC'ye geçti."
   },
   {
    "kimlik": "m-232973",
@@ -18083,6 +19078,18 @@
    "d": "Viyana'da alınan karar üzerine geçici Cenova hükümeti 26 Aralık 1814'te protestoyla çekildi; şehri elinde tutan İngiliz komutan Dalrymple yönetimi 7 Ocak 1815'te Sardinya Krallığı'na devretti. Savona, Finale Ligure ve La Spezia da Cenova'yla birlikte geçti."
   },
   {
+   "kimlik": "m-930207",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1945-03-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Roermond, Venlo"
+  },
+  {
    "kimlik": "m-937001",
    "dosya": "data/kronoloji_sinir_asya.js",
    "t": "1335-12-01",
@@ -18991,6 +19998,45 @@
    "d": "Wellington’ın Burgos’tan çekilmesiyle Fransızlar 1 Kasım’da Madrid’e girmiş, 8 Kasım’da onu izlemek için çıkmıştı. Joseph Bonaparte 2 Aralık’ta başkente döndü."
   },
   {
+   "kimlik": "m-952065",
+   "dosya": "data/kronoloji_sinir_iberya3012.js",
+   "t": "1812-09-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "d": "Wellington'ın ilerleyişi karşısında Fransızlar iç kalede bir garnizon bırakıp çekildi, müttefikler şehre girdi. İç kale kuşatması bir ay sürdü ve başarısız oldu."
+  },
+  {
+   "kimlik": "m-952067",
+   "dosya": "data/kronoloji_sinir_iberya3012.js",
+   "t": "1813-06-13",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "d": "Wellington'ın kuzeyden dolanan yürüyüşü üzerine Kral Joseph Burgos'u boşalttı. Kale sabahın erken saatinde patlatıldı; Vitoria Savaşı bir hafta sonra yapıldı."
+  },
+  {
+   "kimlik": "m-952102",
+   "dosya": "data/kronoloji_sinir_iberya3012.js",
+   "t": "1809-01-06",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "eski_b": "Napoleon karargâhını Valladolid'e taşıdı",
+   "b": "Napolyon karargâhını Valladolid'e taşıdı",
+   "d": "İngiliz ordusunun peşini mareşallerine bırakan Napolyon 6 Ocak 1809'da Valladolid'e yerleşti. 18 Ocak'ta Paris'e dönmek üzere yola çıktı; şehir Fransızların elinde kaldı."
+  },
+  {
    "kimlik": "m-952125",
    "dosya": "data/kronoloji_sinir_iberya3012.js",
    "t": "1512-01-01",
@@ -19624,7 +20670,7 @@
    "yeni": true,
    "b": "Reims ve Verdun kurtuldu",
    "d": "Marne’ı aşan Amerikan orduları hızla kuzeydoğuya ilerledi. Soissons 28, Châlons 29, Reims ve Laon 30, Verdun 31 Ağustos’ta alındı.",
-   "yer": "Reims, Catalaunum (Châlons) (Châlons-en-Champagne), Soissons, Laon, Rethel, Verdun, Senlis, Noyon"
+   "yer": "Reims, Catalaunum (Châlons) (Châlons-en-Champagne), Soissons, Laon, Rethel, Verdun, Senlis, Noyon, Bar-le-Duc"
   },
   {
    "kimlik": "m-959722",
@@ -19641,7 +20687,7 @@
    "yeni": true,
    "b": "İngiliz ve Kanada orduları Rouen, Amiens, Arras ve Lille’i kurtardı",
    "d": "Rouen 30, Amiens 31 Ağustos’ta kurtuldu. İngiliz zırhlıları 1 Eylül’de Arras’a, 3 Eylül’de Lille’e girip Belçika sınırını geçti.",
-   "yer": "Rouen, Amiens, Arras, Lille, Steenvoorde"
+   "yer": "Rouen, Amiens, Arras, Lille, Steenvoorde, Douai"
   },
   {
    "kimlik": "m-959723",
@@ -19726,7 +20772,7 @@
    "yeni": true,
    "b": "Nancy kurtuldu",
    "d": "Moselle’i zorlukla aşan 3. Ordu 15 Eylül’de Nancy’ye girdi. Metz kaleleri ise Kasım sonuna kadar dayandı.",
-   "yer": "Nancy, Toul, Longwy"
+   "yer": "Nancy, Toul, Longwy, Épinal, Lunéville"
   },
   {
    "kimlik": "m-959728",
@@ -19864,7 +20910,7 @@
    "yeni": true,
    "b": "Paris Antlaşması’nın gizli maddesi Belçika’yı Hollanda’ya verdi",
    "d": "Büyük devletler Fransa’ya karşı güçlü bir komşu istiyordu. Antlaşmanın gizli maddesi deniz, Fransa sınırı ve Meuse arasındaki toprakları temelli olarak Hollanda’ya bağladı; ırmağın doğusu sonraya bırakıldı.",
-   "yer": "Namur, Brüksel, Gent, Charleroi, Liège, Hoogstraten, Anvers (Antwerpen), Nieuwpoort, Ypres, Brüj (Brugge), Mons, Tournai, Leuven, Hasselt, Sint-Truiden, Tongeren, Terneuzen, Maastricht"
+   "yer": "Namur, Brüksel, Gent, Charleroi, Liège, Hoogstraten, Anvers (Antwerpen), Nieuwpoort, Ypres, Brüj (Brugge), Mons, Tournai, Leuven, Hasselt, Sint-Truiden, Tongeren, Terneuzen, Maastricht, Venlo"
   },
   {
    "kimlik": "m-959736",
@@ -23255,6 +24301,788 @@
    "yer": "Goa"
   },
   {
+   "kimlik": "m-986001",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1463-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "XI. Louis Amiens ve Somme kentlerini Burgonya'dan geri satın aldı",
+   "d": "Arras Antlaşması 1435'te Somme boyundaki kentleri Burgonya'ya rehin bırakmıştı. XI. Louis, dükün güvendiği Croy ailesini gizlice kendi yanına çekti ve kentlerin geri satın alınmasını onların aracılığıyla görüştü. Dük Philippe'in razı olması Burgonyalıları şaşkına çevirdi: ülke elverişli bir askerî sınırı yitiriyordu. Amiens iki yıl sonra yeniden el değiştirecekti.",
+   "yer": "Amiens"
+  },
+  {
+   "kimlik": "m-986002",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1465-10-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Conflans Antlaşması: Amiens ve Somme kentleri Burgonya'ya döndü",
+   "d": "Burgonya vârisi Charles, babası yönetimi ona bırakır bırakmaz Fransa'nın büyük vasallarıyla birleşip krala karşı Kamu Yararı Savaşı'nı başlattı. 16 Temmuz'daki Montlhéry zaferinden sonra XI. Louis Conflans'da barışa razı oldu. Somme kentleri, bu kez miras yoluyla geçmek üzere, Charles'a döndü. Amiens 31 Ocak 1471'de kapılarını Fransız garnizonuna açtı.",
+   "yer": "Amiens"
+  },
+  {
+   "kimlik": "m-986003",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1513-09-19",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "VIII. Henry Tournai'yi aldı",
+   "d": "İngiltere kralı VIII. Henry ile İmparator Maximilian, 16 Ağustos'ta Fransızları Guinegate'te yendi, 23 Ağustos'ta Thérouanne'ı, ardından Tournai'yi aldı. Henry kenti 1518'de Fransa'ya geri verince Alçak Ülkeler'in hükümdarı Karl buna çok kızdı; 1521 seferinde ordusunun asıl hedefi Tournai oldu.",
+   "yer": "Tournai"
+  },
+  {
+   "kimlik": "m-986004",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1378-04-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Bretanya dükü Brest'i İngiltere kralına bıraktı",
+   "d": "Bretonlar, İngilizlere bağlılığı yüzünden Dük IV. Jean'ı ülkeden uzaklaştırmıştı. Elinde yalnız Derval kalesi ile Brest kalmıştı; Brest'i de savaş sürdükçe elinde tutmak üzere İngiltere kralına verdi. Dük ülkesine döndükten sonra 1386-1387'de Brest'i kuşattı ama alamadı. Kent ancak 12 Haziran 1397'de, Fransa kralının araya girmesiyle geri verildi.",
+   "yer": "Brest"
+  },
+  {
+   "kimlik": "m-986005",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1488-08-14",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Saint-Malo Fransız ordusuna teslim oldu",
+   "d": "Saint-Aubin-du-Cormier yenilgisinden sonra La Trémoille, ele geçirilemez sayılan liman kentini teslim aldı ve halka ağır bir savaş vergisi yükledi. Ordu yeniden kurulabilirdi ama bu kale geri alınamazdı. Dük II. François savaşı bıraktı ve beş gün sonra Le Verger'de barışı kabul etti.",
+   "yer": "Saint-Malo"
+  },
+  {
+   "kimlik": "m-986006",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1491-03-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Alain d'Albret Nantes'ı Fransızlara açtı",
+   "d": "Düşes Anne'dan umduğunu bulamayan Alain d'Albret, para ve bağışlanma karşılığında Nantes'ı VIII. Charles'a satmayı kabul etti. 19-20 Mart gecesi, adamlarının tuttuğu kaleye Fransız birliklerini soktu. Kral 4 Nisan'da törenle kente girdi. Bretanya'nın iki büyük dayanağından biri düşmüş, geriye yalnız Anne'ın bulunduğu Rennes kalmıştı.",
+   "yer": "Nantes"
+  },
+  {
+   "kimlik": "m-986007",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1807-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "İngilizler Curaçao'yu ikinci kez ele geçirdi",
+   "d": "Batı Hint Adaları'ndaki Hollanda toprakları 1803-1806 arasında birer birer İngilizlerin eline geçmişti; geriye yalnız Curaçao kalmıştı. 1807'nin ilk günü o da düştü. İngiltere 1808'de köle ticaretini yasaklayınca adanın gönenci sona erdi.",
+   "yer": "Willemstad"
+  },
+  {
+   "kimlik": "m-986008",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1637-08-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Hollandalılar Elmina kalesini Portekiz'den aldı",
+   "d": "Portekizlilerin 1482'de yaptığı São Jorge da Mina kalesine yürüyen Hollanda kuvveti, önce Elmina halkının savunduğu San Jago tepesi için savaştı. Tepeye çıkarılan iki top ve bir havanla kale ateş altına alındı. Portekizliler teslim oldu. Elmina, Hollanda şirketinin Altın Kıyısı'ndaki ana yerleşimi, altın ve köle ticaretinin merkezi oldu.",
+   "yer": "Elmina"
+  },
+  {
+   "kimlik": "m-986009",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1871-02-25",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Hollanda, Elmina ile Altın Kıyısı'ndaki kalelerini İngiltere'ye bırakmayı kabul etti",
+   "d": "İki ülkenin temsilcileri Lahey'de devir sözleşmesini imzaladı. Onay bir yıl gecikti, çünkü Aşanti kralı Elmina üzerinde hak iddia ediyordu. Hollandalılar mayısta Kumasi'ye bir görevli gönderip kralı ikna etmeye çalıştı. Kale ancak 6 Nisan 1872'de teslim edildi.",
+   "yer": "Elmina"
+  },
+  {
+   "kimlik": "m-986010",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1872-04-06",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Elmina kalesi İngilizlere teslim edildi",
+   "d": "Kalenin meclis salonundaki törende Hollandalı vali Fergusson, kent önderlerine devre itirazları olup olmadığını sordu. Önderler kendi aralarında görüşmek istedi; vali, Elmina'yı İngilizlere çoktan teslim ettiğini söyleyip izin vermedi. Hollanda valilerinin simgesi olan, Amiral de Ruyter'den kalma altın ve fildişi asa da törende yer aldı. İngilizler 13 Haziran 1873'te kentin kral mahallesini topa tuttu.",
+   "yer": "Elmina"
+  },
+  {
+   "kimlik": "m-986011",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1908-04-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Klungkung puputanı: son bağımsız Bali krallığı düştü",
+   "d": "Klungkung, Bali'nin sömürge öncesi düzeninin son kalesiydi. Badung'un hükümdar aileleri ve yandaşları 20 Eylül 1906'da törenle Hollanda ateşine yürüyerek ölmüştü; buna 'son' anlamına gelen puputan denir. İkinci puputan Klungkung'da yaşandı. Bali'nin bağımsızlığı bitti ve adanın tamamı sömürge yönetimine girdi.",
+   "yer": "Klungkung"
+  },
+  {
+   "kimlik": "m-986012",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1672-06-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Utrecht savaşmadan Fransızlara teslim oldu",
+   "d": "XIV. Louis'nin ordusu 12 Haziran'da Ren'i geçip hızla Utrecht'e yöneldi. Kent yönetimi direnmedi ve belediye sarayında kentin anahtarlarını General Rochefort'a sundu. Arnhem ve Nijmegen de Fransızların eline geçti. Hollanda'nın su hattı ilerleyişi durdurdu; Fransız birlikleri Utrecht'te 1673 Kasım'ına kadar kaldı.",
+   "yer": "Utrecht, Arnhem, Nijmegen"
+  },
+  {
+   "kimlik": "m-986013",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1789-08-27",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Prens-piskopos Hoensbroech Liège'den gizlice ayrıldı",
+   "d": "18 Ağustos'ta ayaklananlar prens-piskoposu Seraing şatosundan Liège'e getirip 1684 düzeninin kaldırılışını imzalatmıştı. Hoensbroech sekiz gün sonra, 26 Ağustos'u 27'sine bağlayan gece ortadan kayboldu. Masasında, sağlık nedeniyle ayrıldığını bildiren bir kâğıt bırakmıştı.",
+   "yer": "Liège"
+  },
+  {
+   "kimlik": "m-986014",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1791-01-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Avusturya ordusu Liège'e girdi, prens-piskoposluk geri kuruldu",
+   "d": "Liège yönetimi İmparator II. Leopold'un arabuluculuğunu umdu, ama imparator temsilcilerini kabul etmedi. 12 Ocak'ta kent meclisinin üyeleri Fransa yolunu tuttu, aynı gün Avusturyalılar direnişsiz kente girdi. Prens-piskopos Hoensbroech 12 Şubat'ta döndü; Avusturya'nın ısrarına karşın genel af ilan edilmedi.",
+   "yer": "Liège"
+  },
+  {
+   "kimlik": "m-986015",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1301-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Bar kontu, Meuse'ün batısındaki toprakları için Fransa kralına tâbi oldu",
+   "d": "İngiltere kralının damadı olan Bar kontu III. Henri, 1297'de Fransızlara yenilip tutsak düşmüştü. Müttefiklerince terk edilince Brugge'de ağır koşulları kabul etti: kimseye bağlı olmadan tuttuğu Meuse'ün sol yakasındaki topraklar için Fransa kralının vasalı oldu. Bu kesime sonradan 'Barrois mouvant' dendi.",
+   "yer": "Bar-le-Duc"
+  },
+  {
+   "kimlik": "m-986016",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1431-01-25",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Lorraine Dükü II. Charles öldü: Lorraine ile Bar René d'Anjou'da birleşti",
+   "d": "Lorraine tacı, dükün kızı Isabelle ile damadı, Bar dükü René d'Anjou'ya geçti; uzun süre birbirine düşman kalmış iki ülke birleşti. Dükün yeğeni Antoine de Vaudémont, dükalığın kadınlara geçemeyeceğini öne sürüp savaş açtı. Burgonya'nın desteğiyle Bulgnéville'de René'yi yenip tutsak aldırdı, ama dük olarak tanınmadı.",
+   "yer": "Nancy, Bar-le-Duc"
+  },
+  {
+   "kimlik": "m-986017",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1466-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Épinal Lorraine Dükalığı'na katıldı",
+   "d": "Metz piskoposunun yönetiminden kurtulmak isteyen Épinal, 1444'te Fransa kralının korumasına girmişti. XI. Louis kenti önce bir Burgonya soylusuna, sonra Lorraine Dükü II. Jean'a bıraktı. Jean'ın oğlu Nicolas 1466'da kenti babası adına teslim aldı; Metz piskoposlarının itirazlarına karşın Épinal Lorraine'de kaldı.",
+   "yer": "Épinal"
+  },
+  {
+   "kimlik": "m-986018",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1715-11-15",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Engel Antlaşması: Avusturya, Venlo'yu Hollanda'ya verdi",
+   "d": "Elli iki oturum süren görüşmelerin sonunda imparator, Yukarı Gelre'deki Venlo ile Stevensweert'i Hollanda'ya bıraktı. Hollanda ayrıca Namur, Tournai ve Ypres gibi Avusturya kalelerinde garnizon bulundurma hakkı kazandı. Bu garnizonların gideri için Güney Alçak Ülkeler'in gelirinden her yıl ödeme yapılacaktı.",
+   "yer": "Venlo"
+  },
+  {
+   "kimlik": "m-986019",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1333-08-09",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "III. Edward Man Adası'nı William de Montacute'a verdi: ada İngiltere'ye geçti",
+   "d": "Halidon Hill zaferi İngiliz üstünlüğünü yeniden kurunca III. Edward 30 Mayıs'ta Man'ın alınmasını emretti. Ada 8 Haziran'da Montacute'un gözetimine, 9 Ağustos'ta bütün haklarıyla mülkiyetine verildi. İskoçlar adadan vazgeçmedi, ama 1346'daki Neville's Cross yenilgisinden sonra bir daha ciddi bir girişimde bulunmadı.",
+   "yer": "Peel (Man), Castletown (Man)"
+  },
+  {
+   "kimlik": "m-986020",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1290-02-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Man Adası I. Edward'ın elinde",
+   "d": "İskoçya tahtı küçük yaştaki Norveçli Margaret'e kalmıştı ve ülkeyi naipler yönetiyordu. I. Edward daha Margaret ölmeden Man'ı eline almıştı: 1290 Şubat'ında adadaki görevlilerine emir veriyor, haziranda oraya kendi yöneticisini atıyordu. Ada 1293 başında İskoçya kralı John Balliol'a teslim edildi.",
+   "yer": "Peel (Man), Castletown (Man)"
+  },
+  {
+   "kimlik": "m-986021",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1293-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Man Adası John Balliol'a geri verildi",
+   "d": "I. Edward'ın emriyle adadaki İngiliz yönetici Man'ı İskoçya kralı John Balliol'a teslim etti. Edward üst egemenlik haklarını saklı tuttu. Balliol 1296'da ona karşı ayaklanıp teslim olunca İskoçya el konmuş bir toprak sayıldı; Man da büyük olasılıkla onunla birlikte İngiliz yönetimine döndü.",
+   "yer": "Peel (Man), Castletown (Man)"
+  },
+  {
+   "kimlik": "m-986022",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1313-05-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Robert Bruce Man Adası'na çıktı",
+   "d": "Bruce 18 Mayıs'ta büyük bir donanmayla Ramsey'e geldi, geceyi Douglas'taki manastırda geçirdi ve Castletown'daki Rushen Kalesi'ni kuşattı. Kale 12 Haziran'da düştü. Ada böylece İskoçya'ya döndü, ama sonraki yirmi yılda kimin elinde olduğu her zaman açık değildir. III. Edward 1333'te adayı yeniden aldı.",
+   "yer": "Peel (Man), Castletown (Man)"
+  },
+  {
+   "kimlik": "m-986023",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1300-05-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Flandre kontu Gui teslim oldu, Fransa kontluğu ilhak etti",
+   "d": "Kont Gui de Dampierre 1297'de İngiltere'yle birleşip derebeyi olan IV. Philippe'e meydan okumuştu. Ocak 1300'de başlayan Fransız saldırısına Ypres mayısa kadar dayandı; kont, oğlu Robert'le birlikte teslim oldu ve Paris'e tutsak götürüldü. Philippe Flandre'yi doğrudan krallığa bağladı ve başına bir vali gönderdi.",
+   "yer": "Brugge, Gent, Ypres, Lille, Douai, Nieuwpoort, Steenvoorde"
+  },
+  {
+   "kimlik": "m-986024",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1466-08-25",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Burgonya ordusu Dinant'ı aldı ve yıktı",
+   "d": "Bakır işçiliğiyle zengin Dinant, Liège prensliğiyle yapılan barışın dışında bırakılmıştı. 18 Ağustos'ta surların önüne gelen Burgonya ordusunun topları karşısında kent yedi günde koşulsuz teslim oldu. Charles ibret olsun diye Dinant'ı yaktırdı; sedyeyle getirilen yaşlı babası Dük Philippe yangını seyretti.",
+   "yer": "Dinant"
+  },
+  {
+   "kimlik": "m-986025",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1467-11-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Cesur Charles Liège'in özgürlüklerini kaldırdı",
+   "d": "Brustem'de yenilen Liège direnmeden teslim oldu; dük kente surda açılan gedikten girdi. Hükmüyle bütün kurumları kaldırdı, kent özgürlüğünün simgesi olan anıtı Brugge'ye taşıttı ve surların yıkılmasını emretti. Prensliği onun adına Humbercourt yönetti; 1468'deki yeni ayaklanma kentin yıkımıyla sonuçlandı.",
+   "yer": "Liège, Huy, Hasselt"
+  },
+  {
+   "kimlik": "m-986026",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1477-03-19",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Burgonyalı Marie, Liège üzerindeki haklarından vazgeçti",
+   "d": "Babası Cesur Charles'ın ocakta ölmesiyle dört yandan sıkışan Marie, onun fethettiği Liège'i elde tutamazdı. Prenslik üzerindeki bütün haklarından vazgeçti. Liègeliler hemen eski anayasalarını geri getirdi ve Louis de Bourbon'un prens-piskoposluğu altında yaşamaya başladı.",
+   "yer": "Liège, Huy, Dinant, Tongeren, Sint-Truiden, Hasselt"
+  },
+  {
+   "kimlik": "m-986027",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1475-11-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Cesur Charles Nancy'yi aldı, Lorraine Burgonya'nın eline geçti",
+   "d": "Lorraine, Burgonya dükünün kuzeydeki Alçak Ülkeler'i ile güneydeki Burgonya'sı arasındaki boşluğu dolduruyordu; Nancy de Fransa'ya karşı iyi bir üs olacaktı. Dük II. René'nin savaş ilanı Charles'a aradığı fırsatı verdi ve ordusu Lorraine'i kolayca ele geçirdi. Charles ertesi yıl İsviçrelilere yenilince René ülkesini geri aldı.",
+   "yer": "Nancy, Épinal"
+  },
+  {
+   "kimlik": "m-986028",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1663-08-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Fransızlar Nancy'yi boşalttı",
+   "d": "1661 Vincennes Antlaşması dükalığı IV. Charles'a geri vermiş, fakat Nancy'nin surlarının yıkılmasını şart koşmuştu. Fransızlar kentte 1663 Ağustos'una kadar kaldı; Nancy'nin işgali otuz yıl sürmüştü. 1670'te yeniden geleceklerdi.",
+   "yer": "Nancy"
+  },
+  {
+   "kimlik": "m-986029",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1789-11-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Prusya birlikleri Liège'e girdi",
+   "d": "Prusya arabuluculuk yaptığını söylüyordu; asıl amacı imparatorun Liège'e müdahale etmesini önlemekti. Liège devrimi, Kral II. Friedrich Wilhelm'in Avusturya'ya karşı hesaplarına yarıyordu. Birlikler kentte 1790 Nisan'ına kadar kaldı.",
+   "yer": "Liège"
+  },
+  {
+   "kimlik": "m-986030",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1790-04-16",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Prusyalılar Liège'i boşalttı",
+   "d": "Uzlaşma umudu kalmamış, Belçika'daki demokratların yenilmesiyle Liège'de kalmanın yararı da bitmişti. Prusya birlikleri ülkeyi boşalttı. İmparatorluk mahkemesinin devrime karşı hükmü hâlâ geçerliydi; buna karşın Liègeli yurtseverler geri adım atmadı.",
+   "yer": "Liège"
+  },
+  {
+   "kimlik": "m-986031",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1793-03-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Neerwinden yenilgisi: Fransızlar Liège'den çekildi",
+   "d": "Prenslik 1793'te, Belçika'nın ilk fethinin ardından Fransa'ya katılmıştı. Neerwinden Muharebesi'nden sonra kısa bir süre için son prens-piskopos Méan'ın yönetimine döndü. Fransızlar 1794'te Liège'i yeniden aldı; 1795'teki ikinci katılımla prenslik ortadan kalktı.",
+   "yer": "Liège"
+  },
+  {
+   "kimlik": "m-986032",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1487-06-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Vannes Fransızlara teslim oldu",
+   "d": "Dük II. François, Fransa tahtının naibiyle çekişen Orléans dükünü ve öteki Fransız soylularını barındırıyordu. Ploërmel'i üç günde düşüren Fransız ordusu Vannes'a yürüdü; dük Nantes'a çekildi, zayıf garnizon dayanamadı. Fransızlar 19 Haziran'da Nantes'ı kuşattı. Bretonlar Vannes'ı dokuz ay sonra geri aldı.",
+   "yer": "Vannes"
+  },
+  {
+   "kimlik": "m-986033",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1488-03-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Bretonlar Vannes'ı Fransızlardan geri aldı",
+   "d": "Fransızlarla bozuşup dükün yanına dönen Mareşal de Rieux, orduyu kışın yeniden kurdu. Onun ve Orléans dükünün yönettiği kuşatma 25 Şubat'ta başladı; Breton topları altında Vannes altı günde teslim oldu ve Fransız komutan tutsak düştü. Yenilgiyle sarsılan Fransız sarayı ilkbaharda daha iyi örgütlenmiş bir ordu hazırladı.",
+   "yer": "Vannes"
+  },
+  {
+   "kimlik": "m-986034",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1397-06-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "İngiltere Brest'i Bretanya düküne geri verdi",
+   "d": "Dük IV. Jean kaleyi 1378'de savaş boyunca İngiltere kralına bırakmış, 1386-1387'de kuşattığı hâlde geri alamamıştı. Fransa kralı VI. Charles, kızı Isabelle'le evlenen II. Richard'dan Brest'i dükün eline vermesini istedi. Richard söz verdi ve kale haziranda Bretanya'ya döndü.",
+   "yer": "Brest"
+  },
+  {
+   "kimlik": "m-986035",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1800-09-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Curaçao İngilizlerin eline geçti",
+   "d": "Ticaretin durduğu, gönencin gerilediği Batav Cumhuriyeti'nde Curaçao'nun 1800 Eylül'ünde yitirilmesi yeni bir düş kırıklığı yarattı. Ardından St. Eustatius da elden çıktı.",
+   "yer": "Willemstad"
+  },
+  {
+   "kimlik": "m-986036",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1673-11-13",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Fransızlar Utrecht'ten çekildi",
+   "d": "İmparatorluk ve İspanya ordularının Hollanda'nın yanında savaşa girmesiyle Fransızlar yurtlarından kopma tehlikesine düştü. Louvois'nın emriyle Utrecht'teki ve Lek ile IJssel boyundaki kaleler birer birer boşaltıldı. Kentteki işgal on yedi ay sürmüştü. Aralık ortasında Fransızların elinde yalnız Meuse ve Ren boyundaki yerler kalmıştı.",
+   "yer": "Utrecht"
+  },
+  {
+   "kimlik": "m-986037",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1674-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Fransızlar Nijmegen ve Arnhem'i boşalttı",
+   "d": "1673 sonunda Utrecht'i bırakan Fransızlar Ren boyundaki kentleri biraz daha elde tuttu. Turenne'in 1672'de kolayca aldığı Arnhem'de ve Nijmegen'de işgal iki yıl sürdü.",
+   "yer": "Nijmegen, Arnhem"
+  },
+  {
+   "kimlik": "m-986038",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1300-01-06",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Charles de Valois'nın ordusu Flandre'ye girdi",
+   "d": "Fransa ile Flandre kontu arasındaki ateşkes 6 Ocak'ta bitti ve Charles de Valois komutasındaki ordu hemen ülkeye girdi. Kontun elinde artık gerçek bir ordu yoktu; kentlerdeki kral yanlıları yeniden baş kaldırmıştı. Yalnız Ypres ile Damme direndi.",
+   "yer": "Brugge, Gent"
+  },
+  {
+   "kimlik": "m-986039",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1304-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "İskoç soyluları I. Edward'a boyun eğdi",
+   "d": "Edward, Forth'un güneyinden sonra İskoçya'nın kuzeydoğu ovalarını da ele geçirdi. Ülkenin baş naibi Comyn teslim oldu; koşullara göre yalnız William Wallace'ın canı bağışlanmayacaktı. 1305'te bütün kaleler İngilizlerin elindeydi ve Wallace da Edward'a teslim edildi.",
+   "yer": "Perth (İskoçya), Aberdeen, Dumfries"
+  },
+  {
+   "kimlik": "m-986040",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1308-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Robert Bruce Aberdeen'i İngilizlerden aldı",
+   "d": "I. Edward 1307'de İskoçya'ya ordu götürürken ölmüştü. Ertesi yıl Bruce Aberdeen'i ve çevresini ele geçirdi, Lorn'a girip Dunstaffnage kalesini aldı; kardeşi Edward da kendisine düşman olan Galloway'i ona bağladı.",
+   "yer": "Aberdeen"
+  },
+  {
+   "kimlik": "m-986041",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1313-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Bruce Perth ve Dumfries'i geri aldı",
+   "d": "1311'den başlayarak İngiliz garnizonları art arda düştü: önce Linlithgow, ardından Perth, Roxburgh, Dumfries ve Edinburgh. Bruce artık yalnız adıyla değil, gerçekten de ülkesinin efendisiydi. İngilizlerin elinde kalan tek önemli kale Stirling'di; Kasım 1313'te onu da kralın kardeşi Edward Bruce kuşatmıştı.",
+   "yer": "Perth (İskoçya), Dumfries"
+  },
+  {
+   "kimlik": "m-986042",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1471-01-31",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Amiens kapılarını Fransız garnizonuna açtı",
+   "d": "XI. Louis, Burgonya dükü Cesur Charles'ı asi bir vasal sayıp mahkemeye çağırmış, Somme kentlerinde de gizlice yandaş edinmişti. Amiens'in taraf değiştirmesiyle şubatta savaş başladı. Picardie'ye giren Charles kentlerin direnişini kıramadı.",
+   "yer": "Amiens"
+  },
+  {
+   "kimlik": "m-986043",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1795-09-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "İngilizler Yafna’yı direnişsiz aldı",
+   "d": "İngiliz kuvvetleri Seylan'daki Hollanda kalelerine doğudan başladı. Trincomalee ağustos sonunda topa tutulduktan sonra, Batticaloa 18 Eylül'de düştü. Yafna on gün sonra direnmeden teslim oldu. Hollandalılar askerlerini Kolombo'da topladı.",
+   "yer": "Yafna"
+  },
+  {
+   "kimlik": "m-986044",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1302-08-15",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Lille ve Douai Flamanlara teslim oldu",
+   "d": "Kortrijk zaferinden sonra Flaman ordusu temmuz sonunda Lille'i kuşattı. Kent halkının desteğini yitiren Fransız komutan, ağustos ortasına kadar yardım gelmezse teslim olmaya söz verdi; Douai'de de aynısı oldu. Kral bu sürede yeni ordu toplayamadı ve iki kent teslim edildi. Bütün Flandre geri alınmıştı.",
+   "yer": "Lille, Douai"
+  },
+  {
+   "kimlik": "m-986045",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1791-02-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "Prens-piskopos Hoensbroech Liège’e döndü",
+   "d": "Avusturyalıların 12 Ocak'ta girdiği ülkeyi bir ay boyunca bir imparatorluk komisyonu yönetti. Dönen prens-piskopos genel af çıkarmadı. 10 Ağustos'ta yayımlanan temel ferman anayasayı hükümdarın yetkileri lehine değiştirdi.",
+   "yer": "Liège"
+  },
+  {
+   "kimlik": "m-986046",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1518-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "BATI2-0101"
+   ],
+   "yeni": true,
+   "b": "VIII. Henry Tournai'yi Fransa'ya geri verdi",
+   "d": "Alçak Ülkeler'de, İngiltere kralının topraklarından uzak ve kendisine yararsız olan bu kenti er geç bırakacağı umuluyordu. Henry ise Tournai'yi Fransa'ya verdi ve bu, ülkenin hükümdarı Karl'ı çok kızdırdı. Karl'ın ordusu 1521'de asıl gücünü bu kente yöneltti; Tournai o tarihten sonra Alçak Ülkeler'de kaldı.",
+   "yer": "Tournai"
+  },
+  {
    "kimlik": "m-991002",
    "dosya": "data/olaylar_kamerika.js",
    "t": "1780-03-14",
@@ -24585,12 +26413,370 @@
     "yer"
    ],
    "dal": [
-    "DOGU-ASYA-0101"
+    "DOGU-ASYA-0101",
+    "DOGU-ASYA2-0101"
    ],
    "yeni": true,
    "b": "Ming ordusu Dali'de yenildi, Yongli Birmanya sınırına kaçtı",
-   "d": "Kunming'in düşmesinden altı hafta sonra Qing ordusu batı Yunnan'daki Dali'de Ming kuvvetlerini bozdu. Yongli imparatoru ertesi gün Tengyue'ye, oradan Birmanya'ya kaçtı. Lijiang ve Jingdong beyleri batı seferinden sonra Qing'e boyun eğdi; teslim günleri bilinmediği için harita onları bu günde gösterir.",
+   "d": "Kunming'in düşmesinden altı hafta sonra Qing ordusu batı Yunnan'daki Dali'de Ming kuvvetlerini bozdu. Yongli imparatoru ertesi gün Tengyue'ye, oradan Birmanya'ya kaçtı. Qing birlikleri onu kovalarken Yongchang'ı da aldı; şehrin alındığı gün bilinmediği için harita onu bu günde gösterir.",
    "yer": "Dali"
+  },
+  {
+   "kimlik": "m-991801",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1674-03-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Wu Sangui Changsha'yı aldı",
+   "d": "Wu Sangui'nin ordusu Hunan'ın merkezi Changsha'yı aldı; şehirdeki Qing subayı Huang Zhengqing ona katıldı. Güneydeki Hengyang ve Chenzhou da isyancıların eline geçti.",
+   "yer": "Changsha"
+  },
+  {
+   "kimlik": "m-991802",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1674-04-02",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Sun Yanling Guangxi'yi Qing'e karşı ayaklandırdı",
+   "d": "Guilin'deki Qing komutanı Sun Yanling, Wu Sangui'nin yanına geçti; komutan Wang Yongnian'ı öldürdü, vali Ma Xiongzhen'i hapsetti. Guangxi'nin başlıca şehirleri Guilin ve Nanning isyancıların eline geçti.",
+   "yer": "Guilin"
+  },
+  {
+   "kimlik": "m-991803",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1679-03-10",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Changsha'yı geri aldı",
+   "d": "Prens Yolo, Wu Sangui'nin ölümünden birkaç ay sonra Changsha'yı geri aldı. İki hafta sonra Hengyang ve Chenzhou da Qing'e döndü; Hunan'daki isyan cephesi çöktü.",
+   "yer": "Changsha"
+  },
+  {
+   "kimlik": "m-991804",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1679-08-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Nanning kuşatması kırıldı",
+   "d": "Wuzhou'da yenilen Wu Shicong, baharda Qing'e teslim olan Nanning'i kuşattı; şehir düşmek üzereydi. Manggitu hasta yatağından kalkıp ordusunu yetiştirdi, Echu öncü birlikle düşman hattını yardı. Ağır yaralanan Wu Shicong birkaç on atlıyla dağlara kaçtı.",
+   "yer": "Nanning"
+  },
+  {
+   "kimlik": "m-991805",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1679-03-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Qing Guilin'i geri aldı, Nanning teslim oldu",
+   "d": "Wu Sangui'nin kardeş torunu Wu Shicong, Wuzhou'ya saldırdı ama Manggitu ile Fu Honglie'nin ordularına yenildi. Qing bu zaferden sonra Guilin'i geri aldı; Wu'nun komutanlarından Ma Chengyin de Nanning'i Qing'e teslim etti. Kaynak yalnız mevsimi verir (1679 baharı). Kangxi sonbaharda Prens Labu'yu Guilin'i korumakla görevlendirdi.",
+   "yer": "Guilin"
+  },
+  {
+   "kimlik": "m-991806",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1659-04-22",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Batı Yunnan'ın yerli beyleri Qing'e boyun eğdi",
+   "d": "Jingdong beyi Tao Dou teslim oldu; Lijiang, Menghua, Dongchuan ve Zhenxiong beyleri de Qing'e bağlandı. Shunning'in teslim günü bilinmiyor. Kaynak yalnız ayı verir (Nisan-Mayıs 1659).",
+   "yer": "Lijiang, Jingdong, Shunning"
+  },
+  {
+   "kimlik": "m-991807",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1895-11-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Japonya Liaodong yarımadasını Çin'e geri verdi",
+   "d": "Pekin'de imzalanan antlaşmayla Japonya, Şimonoseki'de aldığı güney Fengtian'ı 30 milyon tael karşılığında Qing'e iade etti. Lüşun (Port Arthur), Fenghuangcheng, Haicheng ve Yingkou yeniden Çin'in oldu. Japon birlikleri ödemeden sonra üç ay içinde çekilecekti.",
+   "yer": "Liaodong"
+  },
+  {
+   "kimlik": "m-991808",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1898-04-10",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Fransa Guangzhouwan'ı 99 yıllığına kiraladı",
+   "d": "Qing hükûmeti, Leizhou yarımadasının doğusundaki Guangzhouwan körfezini deniz üssü ve kömür deposu kurması için Fransa'ya kiraladı; anlaşma 10 Nisan 1898'de karşılıklı notalarla yapıldı. Sınırları belirleyen ayrıntılı sözleşme 16 Kasım 1899'da imzalandı, Çin bunu 1900'de onayladı. Körfezin kıyısında bugün Zhanjiang şehri vardır.",
+   "yer": "Guangzhouwan (Zhanjiang)"
+  },
+  {
+   "kimlik": "m-991809",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1945-08-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Fransa Guangzhouwan'ı Çin'e geri verdi",
+   "d": "Fransa ile Çin, 18 Ağustos 1945'te kira sözleşmesini sona erdiren bir antlaşma imzaladı. Japonya'nın 1943'te işgal ettiği bölge Çin yönetimine döndü; devir 20 Kasım 1945'te tamamlandı. Burada Zhanjiang şehri kuruldu.",
+   "yer": "Zhanjiang"
+  },
+  {
+   "kimlik": "m-991810",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1290-05-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Yuan, Pyongyang ve kuzeybatı şehirlerini Goryeo'ya geri verdi",
+   "d": "Kubilay Han, 1270'ten beri Pyongyang'dan yönetilen Dongnyeong idaresini kaldırdı. Pyongyang, Uiju ve kuzeybatıdaki öteki şehirler Goryeo'ya döndü; idarenin merkezi Liaoyang'a taşındı. Kuzeydoğudaki Ssangseong ise 1356'ya kadar Yuan'da kaldı.",
+   "yer": "Pyongyang"
+  },
+  {
+   "kimlik": "m-991811",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1357-02-25",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Jeju Adası Goryeo'ya bağlandı",
+   "d": "Adadaki Moğol çobanlar birkaç ay önce Goryeo'ya karşı ayaklanmıştı; Jeju Şubat 1357'de boyun eğdi. Goryeo'nun adadaki yönetimi sağlam değildi: çobanların direnişi ancak 1374 seferiyle kırıldı.",
+   "yer": "Jeju"
+  },
+  {
+   "kimlik": "m-991812",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1374-10-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Choe Yeong, Jeju'daki Moğol çobanların direnişini kırdı",
+   "d": "Choe Yeong komutasındaki Goryeo ordusu adaya çıktı, büyük bir savaştan sonra üç önderi öldürdü ve Jeju'yu denetim altına aldı.",
+   "yer": "Jeju"
+  },
+  {
+   "kimlik": "m-991813",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1592-07-09",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Japon ordusu Pyongyang'ı aldı",
+   "d": "Konişi Yukinaga'nın kolu Kaesong'u geçip Pyongyang'a girdi; Katō Kiyomasa'nın kolu kuzeydoğuya ilerledi. Kral Seonjo, Ming sınırındaki Uiju'ya sığınıp yardım istedi. Kaynak yalnız ayı verir (Temmuz 1592).",
+   "yer": "Pyongyang"
+  },
+  {
+   "kimlik": "m-991814",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1593-02-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Ming ve Joseon orduları Pyongyang'ı geri aldı",
+   "d": "Li Rusong komutasındaki Ming ordusu, Joseon birlikleriyle birlikte Konişi Yukinaga'yı Pyongyang'dan çıkardı; on bir gün sonra Kaesong da kurtarıldı. İlerleyiş Seul'ün kuzeyindeki Byeokjegwan'da durdu.",
+   "yer": "Pyongyang"
+  },
+  {
+   "kimlik": "m-991815",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1419-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Joseon, korsan yatağı saydığı Tsuşima'ya çıkarma yaptı",
+   "d": "Kore kıyılarını yağmalayan korsanlara karşı Joseon, 227 gemi ve on yedi bin askerle Tsuşima'ya çıktı. Adanın beyi Sō Sadamori direndi; Joseon ordusu kısa süre sonra çekildi. Ada Japonya'da kaldı.",
+   "yer": "Tsuşima"
+  },
+  {
+   "kimlik": "m-991816",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1627-02-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Mançular Joseon'a ilk kez saldırdı",
+   "d": "Hong Taiji, Amin komutasındaki orduyu Joseon'un üzerine gönderdi. Mançular Uiju, Anju ve Pyongyang'ı geçti; kral Injo Ganghwa Adası'na çekildi. Taraflar ilkbaharda antlaştı ve Joseon, Mançularla kardeşlik ilişkisi kurdu.",
+   "yer": "Uiju, Pyongyang"
+  },
+  {
+   "kimlik": "m-991817",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1637-02-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Joseon kralı Injo, Samjeondo'da Qing'e boyun eğdi",
+   "d": "Hong Taiji Aralık 1636 sonunda Joseon'a yürüdü; iki hafta sonra Seul kuşatıldı. Injo'nun sığındığı Namhan kalesi düşmek üzereydi, ailesi Ganghwa'da esir alındı. Kral Han Irmağı kıyısındaki Samjeondo'da teslim oldu, Ming'den aldığı mührü verdi ve iki oğlunu rehin bıraktı. Joseon bundan sonra Qing'e haraç verdi.",
+   "yer": "Samjeondo"
+  },
+  {
+   "kimlik": "m-991818",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1876-02-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Ganghwa Antlaşması Joseon'u dışa açtı",
+   "d": "Japonya, bir yıl önceki Ganghwa olayını bahane ederek Joseon'a antlaşma imzalattı. Joseon bağımsız devlet sayıldı, Pusan'dan başka iki liman açıldı, Japonlara kendi konsolosluk mahkemelerinde yargılanma hakkı verildi. Bu, Qing'in Kore üzerindeki üstünlüğüne ilk darbeydi.",
+   "yer": "Ganghwa"
+  },
+  {
+   "kimlik": "m-991819",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1905-11-17",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Kore Japonya'nın himayesine girdi",
+   "d": "Rusya'yı yenen Japonya, Kore hükûmetine himaye antlaşmasını zorla kabul ettirdi. Kore'nin dış ilişkilerini artık Japonya yürütecekti; ülke beş yıl sonra ilhak edildi.",
+   "yer": "Seul"
+  },
+  {
+   "kimlik": "m-991820",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1868-05-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Edo Kalesi savaşsız teslim edildi, Tokugawa yönetimi bitti",
+   "d": "Saigō Takamori ile Katsu Kaishū'nun görüşmesi, Edo'yu (bugünkü Tokyo) bir saldırıdan kurtardı. Son şogun Yoshinobu boyun eğdi ve kale imparatorluk ordusuna bırakıldı. Kuzeydoğuda Sendai ve Aizu sonbaharda teslim oldu; Hakodate'deki Tokugawa yanlıları 1869'a kadar direndi.",
+   "yer": "Edo"
+  },
+  {
+   "kimlik": "m-991821",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1878-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "yeni": true,
+   "b": "Hotan ve Keriya Qing'e teslim oldu",
+   "d": "Kaşgar'ın düşmesinden sonra Hotan'daki Müslüman yönetim direnmeden boyun eğdi; doğusundaki Keriya da onunla birlikte Qing'e geçti. Haber Pekin'de 22 Şubat 1878'de kayda girdi; teslimin günü bilinmiyor.",
+   "yer": "Hotan"
   },
   {
    "kimlik": "m-992701",
@@ -24678,6 +26864,23 @@
    "b": "Fransa Markiz Adaları’nı ilhak etti; Nuku Hiva haziranda alındı",
    "d": "Amiral Dupetit-Thouars Mayıs 1842’de takımadanın güneyini, haziranda Nuku Hiva’nın bulunduğu kuzeybatı grubunu Fransa adına aldı. Taiohae koyuna bir kale yapıldı. Yerli halkın direnişi nedeniyle adalarda 1859’a kadar asker tutuldu.",
    "yer": "Taiohae (Nuku Hiva)"
+  },
+  {
+   "kimlik": "m-992706",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1508-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101D"
+   ],
+   "yeni": true,
+   "b": "Emîr II. Şeref Cizre'yi Akkoyunlulardan aldı",
+   "d": "Emîr II. Şeref Cizre'yi Akkoyunlulardan aldı ve şehirdeki mahallî yönetimi yeniden kurdu.",
+   "gun": "1508 (yalnız yıl)"
   },
   {
    "kimlik": "m-993101",
@@ -25180,6 +27383,20 @@
    "baskent": "Occaneechi adası (Roanoke Irmağı)"
   },
   {
+   "kunye": "joseon",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1905-11-17",
+     "t": "1910-08-29",
+     "ust": "meiji-japonya",
+     "kaynak": "kotobank.jp/word/日韓保護条約 (改訂新版 世界大百科事典) (01.01.2027 okundu): «1905年11月17日に締結した条約…この条約によって韓国は日本の〈保護国〉とされ»"
+    }
+   ]
+  },
+  {
    "kunye": "buganda",
    "alanlar": [
     "tabi"
@@ -25193,6 +27410,23 @@
      "yazi": "İngiliz himayesinde",
      "kaynak": "H. A. Mwanzi, böl. 7, UNESCO, General History of Africa VII (ed. A. Adu Boahen, 1985), PDF s. 184 (sahistory.org.za/archive nüshası, okundu 01.01.2027): Buganda 1894’te İngiliz himayesi ilân edildi; s. 681: 1900 antlaşması özerkliği korudu · gün: London Gazette 26523 (19 Haziran 1894), s. 3509 · bitiş: R. M. Byrnes (ed.), Uganda: A Country Study, Library of Congress 1992: bağımsızlık 9 Ekim 1962",
      "ic_not": "London Gazette günü Mengo kaydından alındı"
+    }
+   ]
+  },
+  {
+   "kunye": "bretanya",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1365-01-01",
+     "t": "1532-08-13",
+     "kesinlik": {
+      "f": "yil"
+     },
+     "ust": "fransa",
+     "kaynak": "A. de La Borderie, Histoire de Bretagne IV (archive.org laborderiehistoiredebretag4, okundu 01.01.2027): Guérande Antlaşması: Montfort dükalık için «en fasse hommage au roi de France»; öncesindeki bağ burada tarihlenmedi"
     }
    ]
   },
@@ -25346,6 +27580,20 @@
    "ozet": "I. Haçlı Seferi'nin 1099'da Kudüs'ü Fâtımîlerden almasıyla kurulan Latin krallığı; 1187 Hıttîn'den sonra Akkâ merkezli kıyı devletine dönüştü, 1291'de Memlükler Akkâ'yı alınca çöktü ve son kalesi Atlit ağustosta boşaltıldı."
   },
   {
+   "kunye": "flandre",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1281-01-01",
+     "t": "1384-01-30",
+     "ust": "fransa",
+     "kaynak": "H. Pirenne, Histoire de Belgique I (5. bs.; archive.org HistoireDeBelgique15ed, okundu 01.01.2027): Flandre kontu Fransa kralının vasalıydı; 1300’de kont kralın tutsağı oldu"
+    }
+   ]
+  },
+  {
    "kunye": "tanca-uluslararasi-bolge",
    "alanlar": [
     "ozet"
@@ -25372,6 +27620,23 @@
      "tur": "himaye",
      "yazi": "İngiltere himayesinde",
      "kaynak": "TDV «Maldivler» (C. Avcı; m-016352 kaydındaki alıntı): «Maldivler 1887’de İngiltere’nin himayesini resmen kabul etti»; yalnız yıl · bitiş: bağımsızlık, 26 Temmuz 1965 (m-030679)"
+    }
+   ]
+  },
+  {
+   "kunye": "lorraine-dukaligi",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1281-01-01",
+     "t": "1542-01-01",
+     "kesinlik": {
+      "t": "yil"
+     },
+     "ust": "almanya",
+     "kaynak": "R. Parisot, Histoire de Lorraine I (archive.org parisothistoiredelorraine1, okundu 01.01.2027), s. 370: 1542 Nuremberg antlaşmasıyla Lorraine «presque indépendant» devlet sayıldı; Treccani, Enciclopedia Italiana «Lorena»: «riconoscimento dell’indipendenza della Lorena dall’impero»"
     }
    ]
   },
@@ -25949,6 +28214,15 @@
    "kalan": "m-008066"
   },
   {
+   "kimlik": "m-008058",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1318-01-01",
+   "b": "Robert Bruce Berwick'i İngilizlerden geri aldı",
+   "kalan": "m-008052"
+  },
+  {
    "kimlik": "m-008068",
    "dal": [
     "BIRLESIK16"
@@ -25974,6 +28248,15 @@
    "t": "1322-01-01",
    "b": "Gazi Çelebi Cenevizlilerin Sinop saldırısını püskürttü",
    "kalan": "m-023761"
+  },
+  {
+   "kimlik": "m-008213",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1333-07-04",
+   "b": "Kamakura Şogunluğu yıkıldı, İmparator Go-Daigo doğrudan iktidara döndü",
+   "kalan": "m-008212"
   },
   {
    "kimlik": "m-008255",
@@ -26102,6 +28385,15 @@
    "kalan": "m-008788"
   },
   {
+   "kimlik": "m-008947",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1392-08-05",
+   "b": "Goryeo çöktü, Joseon Kore kuruldu — Ming'e tâbi",
+   "kalan": "m-008948"
+  },
+  {
    "kimlik": "m-008996",
    "dal": [
     "BIRLESIK16"
@@ -26228,6 +28520,15 @@
    "kalan": "m-009437"
   },
   {
+   "kimlik": "m-009496",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1433-04-12",
+   "b": "Lahey Antlaşması: Jacoba Hollanda ve Zeeland haklarını Burgonya Dükü Philip'e bıraktı (Haarlem, Dordrecht)",
+   "kalan": "m-009497"
+  },
+  {
    "kimlik": "m-009498",
    "dal": [
     "LAB3-0101"
@@ -26235,6 +28536,15 @@
    "t": "1433-04-12",
    "b": "Lahey Antlaşması — Hainaut, Hollanda, Zeeland ve Frizya Burgonya'ya katıldı",
    "kalan": "m-009497"
+  },
+  {
+   "kimlik": "m-009512",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1435-01-01",
+   "b": "Auxerre: Burgonya Dükalığı (Valois) hâkimiyeti başladı",
+   "kalan": "m-009521"
   },
   {
    "kimlik": "m-009603",
@@ -26345,6 +28655,15 @@
    "kalan": "m-010007"
   },
   {
+   "kimlik": "m-010030",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1477-01-01",
+   "b": "Auxerre: Burgonya Dükalığı (Valois) → Fransa Krallığı",
+   "kalan": "m-010033"
+  },
+  {
    "kimlik": "m-010046",
    "dal": [
     "BIRLESIK16"
@@ -26370,6 +28689,15 @@
    "t": "1480-01-01",
    "b": "Alâüddevle Bozkurt Bey, kardeşi Şahbudak'ı yenerek tahta çıktı",
    "kalan": "m-010077"
+  },
+  {
+   "kimlik": "m-010123",
+   "dal": [
+    "LAB3-0101"
+   ],
+   "t": "1482-03-27",
+   "b": "Burgonya Düşesi Maria'nın ölümüyle Haarlem ve Dordrecht'in de içinde olduğu Hollanda Burgonya mirası oğlu Philip'e, vasi Maximilian yönetiminde Habsburglara geçti",
+   "kalan": "m-010124"
   },
   {
    "kimlik": "m-010172",
@@ -26552,6 +28880,15 @@
    "kalan": "m-012001"
   },
   {
+   "kimlik": "m-012139",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1615-01-01",
+   "b": "Osaka Kalesi düştü — Toyotomi hanedanı sona erdi, Tokugawa'nın karşısında rakip kalmadı",
+   "kalan": "m-012146"
+  },
+  {
    "kimlik": "m-012140",
    "dal": [
     "BIRLESIK16"
@@ -26559,6 +28896,15 @@
    "t": "1615-01-01",
    "b": "Mevar-Babürlü antlaşması - Amar Singh Cihangir'in üstünlüğünü kabul etti",
    "kalan": "m-012142"
+  },
+  {
+   "kimlik": "m-012323",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1634-01-01",
+   "b": "Hollanda Batı Hindistan Şirketi Curaçao'yu İspanya'dan alır",
+   "kalan": "m-012326"
   },
   {
    "kimlik": "m-012337",
@@ -26613,6 +28959,24 @@
    "t": "1689-09-06",
    "b": "Nerçinsk Antlaşması — Rusya ile sınır çizildi",
    "kalan": "m-012938"
+  },
+  {
+   "kimlik": "m-012968",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1691-05-29",
+   "b": "Dolon Nor toplantısı: Halha hanları Kangxi'ye bağlandı; Kuzey Yuan (Halha) toprakları Qing'e geçti",
+   "kalan": "m-012970"
+  },
+  {
+   "kimlik": "m-012969",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1691-05-30",
+   "b": "Halha Moğolları Dolonnor'da Qing'e tâbi oldu",
+   "kalan": "m-012970"
   },
   {
    "kimlik": "m-013044",
@@ -26849,6 +29213,15 @@
    "kalan": "m-014804"
   },
   {
+   "kimlik": "m-015095",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1830-10-04",
+   "b": "Belçika geçici hükûmeti bağımsızlığı ilan etti",
+   "kalan": "m-015093"
+  },
+  {
    "kimlik": "m-015204",
    "dal": [
     "BIRLESIK16"
@@ -26977,6 +29350,15 @@
    "kalan": "m-015969"
   },
   {
+   "kimlik": "m-016153",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1878-03-16",
+   "b": "Zuo Zongtang Doğu Türkistan'ı yeniden fethetti",
+   "kalan": "m-016138"
+  },
+  {
    "kimlik": "m-016312",
    "dal": [
     "BIRLESIK16"
@@ -26992,6 +29374,15 @@
    ],
    "t": "1890-11-23",
    "b": "III. Willem'in ölümü: Lüksemburg Hollanda ile şahsî birlikten ayrılır",
+   "kalan": "m-016420"
+  },
+  {
+   "kimlik": "m-016422",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1890-11-23",
+   "b": "Lüksemburg'un ayrılması",
    "kalan": "m-016420"
   },
   {
@@ -27056,6 +29447,24 @@
    "t": "1905-09-05",
    "b": "Portsmouth Antlaşması Rus-Japon Savaşı'nı sona erdirdi",
    "kalan": "m-016689"
+  },
+  {
+   "kimlik": "m-016778",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1910-08-29",
+   "b": "Japonya Kore'yi ilhak etti",
+   "kalan": "m-016777"
+  },
+  {
+   "kimlik": "m-016824",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1912-02-12",
+   "b": "Puyi tahttan feragat etti — Qing hanedanı sona erdi",
+   "kalan": "m-016825"
   },
   {
    "kimlik": "m-016984",
@@ -27391,6 +29800,15 @@
    "kalan": "m-007915"
   },
   {
+   "kimlik": "m-023686",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1305-06-23",
+   "b": "Athis-sur-Orge Antlaşması: IV. Philippe ile Robert de Béthune barışı; Lille, Douai ve Béthune Fransa tacına bırakılır, ağır tazminat ödenir.",
+   "kalan": "m-007939"
+  },
+  {
    "kimlik": "m-023690",
    "dal": [
     "BIRLESIK16"
@@ -27490,13 +29908,22 @@
    "kalan": "m-008171"
   },
   {
+   "kimlik": "m-023816",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1333-07-04",
+   "b": "Kamakura Şogunluğu devrildi, İmparator Go-Daigo doğrudan yönetimi geri aldı",
+   "kalan": "m-008212"
+  },
+  {
    "kimlik": "m-023817",
    "dal": [
     "BIRLESIK16"
    ],
    "t": "1333-07-04",
    "b": "Kenmu Restorasyonu ile şogunluk yıkıldı, imparator kısa süreliğine doğrudan iktidara döndü",
-   "kalan": "m-008213"
+   "kalan": "m-008212"
   },
   {
    "kimlik": "m-023818",
@@ -27542,6 +29969,15 @@
    "t": "1336-01-01",
    "b": "Harihara ve Bukka kardeşler, Vijayanagara'yı kurdu",
    "kalan": "m-008247"
+  },
+  {
+   "kimlik": "m-023839",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1336-12-10",
+   "b": "Ashikaga Takauji, Kyoto'da yeni şogunluğu kurdu",
+   "kalan": "m-008254"
   },
   {
    "kimlik": "m-023841",
@@ -27841,6 +30277,15 @@
    "kalan": "m-008651"
   },
   {
+   "kimlik": "m-024059",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1369-06-19",
+   "b": "Flandre varisi Marguerite de Male, Gent'te Burgonya dükü Philippe le Hardi ile evlenir; Flandre'nin Burgonya'ya geçişinin yolu açılır.",
+   "kalan": "m-008659"
+  },
+  {
    "kimlik": "m-024062",
    "dal": [
     "BIRLESIK16"
@@ -27922,6 +30367,15 @@
    "kalan": "m-008879"
   },
   {
+   "kimlik": "m-024180",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1388-06-26",
+   "b": "Yi Seong-gye, Ming'e saldırı emriyle gönderildiği Wihwa Adası'ndan ordusunu geri çevirip darbe yaptı (26 Haziran-6 Temmuz); Kral U devrildi.",
+   "kalan": "m-008883"
+  },
+  {
    "kimlik": "m-024182",
    "dal": [
     "BIRLESIK16"
@@ -27983,6 +30437,24 @@
    "t": "1392-01-01",
    "b": "I. Vasili Litvanya ile ittifak yaptı (Sophia ile evlilik); kaynaklarda Nijni Novgorod'un ilhakı bu yıl veya 1393 olarak anılır",
    "kalan": "m-008939"
+  },
+  {
+   "kimlik": "m-024214",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1392-08-05",
+   "b": "Yi Seong-gye, Joseon hanedanını kurdu",
+   "kalan": "m-008948"
+  },
+  {
+   "kimlik": "m-024215",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1392-08-05",
+   "b": "General Yi Seong-gye darbeyle tahtı ele geçirip Joseon'u kurdu",
+   "kalan": "m-008948"
   },
   {
    "kimlik": "m-024224",
@@ -28336,6 +30808,15 @@
    "kalan": "m-009474"
   },
   {
+   "kimlik": "m-024474",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1431-01-25",
+   "b": "Dük II. Charles ölür; kızı Isabelle'in kocası René d'Anjou dük olur.",
+   "kalan": "m-986016"
+  },
+  {
    "kimlik": "m-024477",
    "dal": [
     "BIRLESIK16"
@@ -28588,6 +31069,24 @@
    "kalan": "m-010007"
   },
   {
+   "kimlik": "m-024732",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1477-01-05",
+   "b": "Nancy Savaşı'nda Cesur Charles öldürüldü, veraset krizi başladı",
+   "kalan": "m-010033"
+  },
+  {
+   "kimlik": "m-024733",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1477-01-05",
+   "b": "Nancy Savaşı: Cesur Charles ölür, II. René Lorraine'i geri alır.",
+   "kalan": "m-010033"
+  },
+  {
    "kimlik": "m-024739",
    "dal": [
     "BIRLESIK16"
@@ -28666,7 +31165,7 @@
    ],
    "t": "1482-03-27",
    "b": "Düşes Mary öldü (27 Mart 1482); miras Habsburg (Hollanda/Flandre) ve Fransa (asıl Burgonya) arasında paylaşıldı, aynı yıl Arras Antlaşması Fransa'nın dükalık topraklarındaki hâkimiyetini teyit etti",
-   "kalan": "m-010123"
+   "kalan": "m-010124"
   },
   {
    "kimlik": "m-024787",
@@ -28685,6 +31184,15 @@
    "t": "1485-09-08",
    "b": "III. İvan'ın ordusu Tver'i kuşattı; boyarların çoğu Moskova'ya geçti.",
    "kalan": "m-010156"
+  },
+  {
+   "kimlik": "m-024817",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1491-12-06",
+   "b": "Anne de Bretagne, Langeais'de VIII. Charles ile evlenir; Bretanya Fransa tacına yaklaşır.",
+   "kalan": "m-010213"
   },
   {
    "kimlik": "m-024825",
@@ -29407,6 +31915,15 @@
    "kalan": "m-970154"
   },
   {
+   "kimlik": "m-025388",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1581-07-26",
+   "b": "Bağımsızlık ilanı (İspanya'dan ayrılış)",
+   "kalan": "m-011706"
+  },
+  {
    "kimlik": "m-025389",
    "dal": [
     "LAB3-0101"
@@ -29506,6 +32023,15 @@
    "kalan": "m-011964"
   },
   {
+   "kimlik": "m-025471",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1603-03-24",
+   "b": "İmparatordan şogun unvanını alarak Edo'da şogunluğunu kurdu",
+   "kalan": "m-012001"
+  },
+  {
    "kimlik": "m-025482",
    "dal": [
     "BIRLESIK16"
@@ -29531,6 +32057,15 @@
    "t": "1615-01-01",
    "b": "Mevar, Bâbürlülerle uzlaşarak özerkliğini koruyan bir düzene geçti",
    "kalan": "m-012142"
+  },
+  {
+   "kimlik": "m-025519",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1615-06-04",
+   "b": "Osaka Kalesi düştü, Toyotomi evi tükendi; dönem kapandı",
+   "kalan": "m-012146"
   },
   {
    "kimlik": "m-025543",
@@ -30181,6 +32716,15 @@
    "kalan": "m-013772"
   },
   {
+   "kimlik": "m-026342",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1766-02-23",
+   "b": "Stanislas Leszczyński ölür; Lorraine Fransa'ya katılır.",
+   "kalan": "m-013778"
+  },
+  {
    "kimlik": "m-026356",
    "dal": [
     "BIRLESIK16"
@@ -30530,6 +33074,15 @@
    "t": "1806-03-30",
    "b": "Napolyon'un ordusu krallığı işgal etti, Bourbon hanedanını Sicilya'ya sürüp ağabeyi Joseph Bonaparte'ı (sonra Joachim Murat'ı) tahta oturttu; krallık Fransız vasal devletine dönüştü",
    "kalan": "m-014518"
+  },
+  {
+   "kimlik": "m-026835",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1806-06-05",
+   "b": "Cumhuriyet kaldırıldı; Napolyon'un kardeşi Louis Bonaparte'ın Holland Krallığı ilan edildi.",
+   "kalan": "m-014517"
   },
   {
    "kimlik": "m-026857",
@@ -31153,6 +33706,24 @@
    "kalan": "m-027844"
   },
   {
+   "kimlik": "m-027911",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1868-01-03",
+   "b": "Meiji Restorasyonu ilan edildi, imparator fiilî iktidara döndü",
+   "kalan": "m-015902"
+  },
+  {
+   "kimlik": "m-027912",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1868-01-03",
+   "b": "Meiji Restorasyonu ilan edildi, şogunluk kaldırıldı (Boshin Savaşı 1869'a dek sürdü)",
+   "kalan": "m-015902"
+  },
+  {
    "kimlik": "m-027917",
    "dal": [
     "HAVVA1850-0101"
@@ -31214,6 +33785,24 @@
    "t": "1871-01-01",
    "b": "Redif Paşa'nın seferiyle Osmanlı doğrudan idareyi yeniden kurdu, emirlik bir mutasarrıflığa dönüştü",
    "kalan": "m-015965"
+  },
+  {
+   "kimlik": "m-028004",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1872-04-06",
+   "b": "1870-71 Anglo-Hollanda antlaşmaları gereği Hollanda Altın Kıyısı, Elmina dahil, İngiltere'ye devredildi.",
+   "kalan": "m-986010"
+  },
+  {
+   "kimlik": "m-028096",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1878-03-16",
+   "b": "Çin orduları Doğu Türkistan'ı tamamen yeniden fethetti",
+   "kalan": "m-016138"
   },
   {
    "kimlik": "m-028103",
@@ -31369,6 +33958,24 @@
    "kalan": "m-028384"
   },
   {
+   "kimlik": "m-028463",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1895-04-17",
+   "b": "Shimonoseki Antlaşması ile Tayvan Çin'den Japonya'ya bırakıldı.",
+   "kalan": "m-016494"
+  },
+  {
+   "kimlik": "m-028464",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1895-04-17",
+   "b": "Birinci Çin-Japon Savaşı'nı kazanıp Tayvan'ı aldı",
+   "kalan": "m-016494"
+  },
+  {
    "kimlik": "m-028466",
    "dal": [
     "BIRLESIK16"
@@ -31513,13 +34120,40 @@
    "kalan": "m-028711"
   },
   {
+   "kimlik": "m-028757",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1908-04-28",
+   "b": "Klungkung puputanı ile son bağımsız Bali krallığı düştü",
+   "kalan": "m-986011"
+  },
+  {
+   "kimlik": "m-028787",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1910-08-29",
+   "b": "Japonya Kore'yi resmen ilhak edip Chōsen Genel Valiliği'ni kurdu.",
+   "kalan": "m-016777"
+  },
+  {
    "kimlik": "m-028788",
    "dal": [
     "BIRLESIK16"
    ],
    "t": "1910-08-29",
    "b": "Japonya Kore'yi resmen ilhak etti",
-   "kalan": "m-016778"
+   "kalan": "m-016777"
+  },
+  {
+   "kimlik": "m-028789",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1910-08-29",
+   "b": "Kore'yi ilhak etti",
+   "kalan": "m-016777"
   },
   {
    "kimlik": "m-028805",
@@ -31547,6 +34181,24 @@
    "t": "1911-10-10",
    "b": "Wuchang ayaklanması: Qing hanedanına karşı devrim başladı",
    "kalan": "m-016809"
+  },
+  {
+   "kimlik": "m-028816",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1912-02-12",
+   "b": "Son imparator Puyi tahttan çekildi, Qing hanedanı sona erdi",
+   "kalan": "m-016825"
+  },
+  {
+   "kimlik": "m-028817",
+   "dal": [
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1912-02-12",
+   "b": "Son imparator Puyi tahttan feragat etti, Çin Cumhuriyeti ilan edildi",
+   "kalan": "m-016825"
   },
   {
    "kimlik": "m-028836",
@@ -32528,6 +35180,15 @@
    "t": "1871-05-10",
    "b": "Frankfurt Antlaşması: Fransa-Prusya savaşı sona erdi",
    "kalan": "m-015984"
+  },
+  {
+   "kimlik": "m-039215",
+   "dal": [
+    "BORC-0101D"
+   ],
+   "t": "1920-01-01",
+   "b": "Meysalun (Han Meyselûn): Fransızlar Suriyelileri yendi, Faysal dönemi sona erdi",
+   "kalan": "m-017572"
   },
   {
    "kimlik": "m-039221",

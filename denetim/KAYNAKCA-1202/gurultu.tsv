@@ -194,6 +194,7 @@ KRONOLOJI_ATINA_DUKALIGI	1394-09-25	Nerio I'in ölümü ve Partenon'un gümüşl
 KRONOLOJI_ATINA_DUKALIGI	1395-01-01	Venedik'in Atina'yı geçici olarak yönetmeye başlaması	gün bilinmiyor
 KRONOLOJI_ATINA_DUKALIGI	1402-01-01	Antonio I Acciaiuoli'nin Atina'yı Venedik'ten geri alması	gün bilinmiyor
 KRONOLOJI_ATINA_DUKALIGI	1435-01-01	Antonio I'in ölümü ve hanedan içi çekişmenin başlaması	gün bilinmiyor
+KRONOLOJI_ATINA_DUKALIGI	1456-06-04	Turahanoğlu Ömer Bey'in Atina'yı alması	«On June 4, 1456, the town fell into the hands of the Turks»
 KRONOLOJI_ATINA_DUKALIGI	1456-06-04	Turahanoğlu Ömer Bey'in Atina'yı alması	Dikkat: TDV 'Mayıs 1456' diyor
 KRONOLOJI_ATINA_DUKALIGI	1458-08-01	Fâtih'in Atina'yı ziyareti ve şehre imtiyaz vermesi	gün yaklaşıktır
 KRONOLOJI_ATINA_DUKALIGI	1225-01-01	Daphni Manastırı'nın Sistersiyen tarikatına verilmesi	yıl yaklaşıktır
@@ -451,7 +452,7 @@ KRONOLOJI_CIN_MING_1115B	1629-12-11	Mançu ordusu Daan Geçidi'nden Ming sınır
 KRONOLOJI_CIN_MING_1115B	1630-01-13	Yuan Chonghuan Pingtai'da yeniden çağrıldı ve zindana atıldı	WebFetch aracıyla okundu)
 KRONOLOJI_CIN_MING_1115B	1630-09-22	Yuan Chonghuan idam edildi	WebFetch aracıyla okundu)
 KRONOLOJI_COK_1923_1945	1924-09-08	Suudi kuvvetleri Tâif'i baskınla ele geçirdi	gezi-arap4 30.12.2026
-KRONOLOJI_COK_1923_1945	1925-01-01	Suriye'de Sultan Atraş önderliğinde Büyük Dürzî İsyanı başladı	"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baha
+KRONOLOJI_COK_1923_1945	1925-07-01	Suriye'de Sultan Atraş önderliğinde Büyük Dürzî İsyanı başladı	"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baha
 KRONOLOJI_COK_1923_1945	1925-03-27	İmam Yahyâ Hudeyde'yi ele geçirdi	gezi-arap4 30.12.2026
 KRONOLOJI_COK_1923_1945	1925-02-13	Şeyh Said isyanı başladı	"Şeyh Said geri çekildiyse de 15 Nisan’da Muş ile Varto arasındaki Çarınçur köyünde yakalandı."
 KRONOLOJI_COK_1923_1945	1925-12-05	Medine Suudiler'e teslim oldu	aynı serinin Chronology eki s. 6: 6 Aralık
@@ -889,7 +890,6 @@ KRONOLOJI_COK_FRANSA_C	1904-07-30	Fransa-Vatikan diplomatik ilişkileri kesildi	
 KRONOLOJI_COK_FRANSA_C	1914-09-06	Birinci Marne Muharebesi başladı	ansiklopedi, destek düzeyi
 KRONOLOJI_COK_FRANSA_C	1914-09-06	Birinci Marne Muharebesi başladı	okundu), «bataille de la Marne»: «6 au 13 septembre»
 KRONOLOJI_COK_FRANSA_C	1914-09-06	Birinci Marne Muharebesi başladı	taksiler 5 Eylül
-KRONOLOJI_COK_FRANSA_C	1920-01-01	Meysalun (Han Meyselûn): Fransızlar Suriyelileri yendi, Faysal dönemi sona erdi	okundu): «Han Meyselûn'da Fransızlar'ın Suriyeliler'i ağır bir yenilgiye uğratması»
 KRONOLOJI_COK_FRANSA_C	1920-04-25	San Remo Konferansı: Suriye ve Lübnan Fransa mandasına verildi	okundu): «25 Nisan 1920: San Remo Antlaşması»
 KRONOLOJI_COK_FRANSA_C	1922-07-24	Milletler Cemiyeti Konseyi Suriye-Lübnan mandasını Fransa'ya verdi	birincil metin neşri
 KRONOLOJI_COK_FRANSA_C	1922-07-24	Milletler Cemiyeti Konseyi Suriye-Lübnan mandasını Fransa'ya verdi	okundu), «Mandat de la SDN, Syrie, Liban, 1922»: «24 juillet 1922»
@@ -1103,7 +1103,6 @@ KRONOLOJI_COK_HOLLANDA	0406-12-31	Vandal, Alan ve Süevler Ren'i geçti — Galy
 KRONOLOJI_COK_HOLLANDA	0695-11-22	Willibrord Frizyalıların başpiskoposu oldu — Utrecht piskoposluğunun temeli	ikincil
 KRONOLOJI_COK_HOLLANDA	0834-01-01	Vikinglerin Dorestad baskınları başladı	yıl hassasiyeti
 KRONOLOJI_COK_HOLLANDA	0834-01-01	Vikinglerin Dorestad baskınları başladı	ikincil
-KRONOLOJI_COK_HOLLANDA	1302-07-11	Altın Mahmuz Muharebesi (Kortrijk)	ikincil
 KRONOLOJI_COK_HOLLANDA	1428-07-03	Delft Barışı — Philip Hollanda'nın vârisi	ikincil
 KRONOLOJI_COK_HOLLANDA	1500-02-24	Gent'te V. Karl doğdu	ikincil
 KRONOLOJI_COK_HOLLANDA	1567-08-22	Alba Dükü Brüksel'e girdi	ikincil
@@ -1130,6 +1129,8 @@ KRONOLOJI_COK_INCE_BATI_AFRIKA	1900-01-01	Yaa Asantewaa savaşı — Aşantiler 
 KRONOLOJI_COK_INCE_DG_AFRIKA	1884-01-01	Portekiz birlikleri Angola'dan Lunda topraklarına girdi	okundu 1.01.2027), s. 189: Mushidi’nin ayaklanması 1905-1909
 KRONOLOJI_COK_INCE_GD_ASYA	1862-06-05	Saigon Antlaşması — Fransa Cochinchina'nın üç eyaletini aldı	birincil metin neşri
 KRONOLOJI_COK_INCE_GD_ASYA	1862-06-05	Saigon Antlaşması — Fransa Cochinchina'nın üç eyaletini aldı	okundu), «Cochinchine, Vietnam, traité de Saigon, 1862» sayfası (tarih listesi)
+KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi	kotobank.jp/word/琉球征服 (改訂新版 世界大百科事典) (01.01.2027 okundu): «09年3月樺山久高を大将に3000余を出兵。4月1日尚寧が降伏，同4日首里城を開城した»
+KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi	01.01.2027): 慶長14年4月1日 = 1609-05-04
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1576-08-01	Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması	beş adamın kaybı
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1576-08-01	Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması	yakalanan İnuk'un Londra'da ölümü
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1870-07-15	Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi	devir "15 July 1870"
@@ -1531,12 +1532,12 @@ KRONOLOJI_COK_ORTA_AMERIKA_2	1878-02-10	Zanjón Antlaşması — On Yıl Savaş�
 KRONOLOJI_COK_ORTA_AMERIKA_2	1878-02-10	Zanjón Antlaşması — On Yıl Savaşı sona erdi	1895 İspanyol basınında Martínez Campos belgesi 'Zanjón 10 de Febrero de 1878'. PARES sayfası açılamadı.
 KRONOLOJI_COK_ORTA_AMERIKA_2	1898-02-15	USS Maine Havana limanında battı	sebep (mayın/iç patlama) tartışmalıdır, yazılmadı
 KRONOLOJI_COK_ORTA_AMERIKA_2	1798-09-10	St. George's Caye Muharebesi — Baymen İspanyol filosunu geri püskürttü	ikisi de ay/gün vermiyor. Gün 10 Eylül 1798 (3-10 Eylül çatışmalarının kesin günü) yalnız arama özetlerinde (yerel basın
-KRONOLOJI_COK_ORTA_AMERIKA_2	1634-01-01	Hollanda Batı Hindistan Şirketi Curaçao'yu İspanya'dan aldı	yıl düzeyi, gün bulunamadı
 KRONOLOJI_COK_ORTA_AMERIKA_2	1916-05-05	ABD Deniz Piyadeleri Santo Domingo'ya çıktı — Dominik işgali başladı	403 verdi, arama özetinde okundu): ilk çıkarma 5 Mayıs 1916
 KRONOLOJI_COK_ORTA_ASYA2	1370-01-01	Firuz Şah Tuğluk, Malik Raja'ya Talner ve Karvand iktâlarını verdi — Fârûkîler'in Handeş'teki başlangıcı	madde sayfası açılmadı, web özeti okundu).
 KRONOLOJI_COK_ORTA_ASYA2	1382-01-01	Malik Raja bağımsız hükümdar oldu — Handeş (Fârûkî) Sultanlığı	madde sayfası açılmadı)
 KRONOLOJI_COK_ORTA_ASYA2	1859-05-01	Dost Muhammed Han Kunduz ve Bedahşan'ı Afgan idaresine kattı	1843–63)»
 KRONOLOJI_COK_ORTA_ASYA2	1865-01-01	Yâkub Bey Hokand'dan Kaşgar'a girdi — Doğu Türkistan'da yeni iktidarın başlangıcı	m-015830'un dayanağı)
+KRONOLOJI_COK_ORTA_ASYA2	1877-12-18	Qing orduları Kaşgar'ı geri aldı — Doğu Türkistan yeniden Qing'in oldu	01.01.2027 okundu): «辛未…西軍復葉爾羌、喀什噶爾，和闐回眾降»
 KRONOLOJI_COK_ORTA_ASYA2	1883-01-01	Abdurrahman Han Şugnan ve Roşan'ı ele geçirdi — Afgan hâkimiyeti Pamir'e uzandı	kitaplar açılmadı).
 KRONOLOJI_COK_ORTA_ASYA2	1819-01-01	Sih İmparatorluğu Dera Gazi Han'ı Durranîlerden aldı (Dera İsmail Han 1821)	web özeti okundu).
 KRONOLOJI_COK_ORTA_ASYA2	1849-01-01	Sambalpur «ölüm ilkesiyle» İngiliz Hindistanı'na katıldı	web özeti okundu).
@@ -1710,9 +1711,7 @@ KRONOLOJI_FRANSA	1445-01-01	Compagnies d'ordonnance — daimî kraliyet ordusunu
 KRONOLOJI_FRANSA	1453-07-17	Castillon Savaşı — Yüzyıl Savaşları'nın fiilen sona ermesi	standart ders kitabı bilgisi — WebFetch ile doğrulanmadı
 KRONOLOJI_FRANSA	1461-07-22	XI. Louis'nin tahta çıkışı	standart ders kitabı bilgisi — WebFetch ile doğrulanmadı
 KRONOLOJI_FRANSA	1470-01-01	Fransa'nın ilk matbaasının Sorbonne'da kurulması	standart ders kitabı bilgisi — gün bilinmiyor, YYYY-01-01
-KRONOLOJI_FRANSA	1477-01-05	Nancy Savaşı — Cesur Charles'ın ölümü ve Burgonya'nın parçalanması	standart ders kitabı bilgisi — WebFetch ile doğrulanmadı
 KRONOLOJI_FRANSA	1483-08-30	VIII. Charles'ın tahta çıkışı	standart ders kitabı bilgisi — WebFetch ile doğrulanmadı
-KRONOLOJI_FRANSA	1491-12-06	VIII. Charles - Anne de Bretagne evliliği — Bretanya'nın birleşmesi	standart ders kitabı bilgisi — WebFetch ile doğrulanmadı
 KRONOLOJI_FRANSA	1494-09-02	İtalyan Savaşları'nın başlaması — VIII. Charles'ın Napoli seferi	standart ders kitabı bilgisi — WebFetch ile doğrulanmadı
 KRONOLOJI_FRANSA	1515-01-01	I. François'nın tahta çıkışı	standart ders kitabı bilgisi — gün belirsiz, YYYY-01-01
 KRONOLOJI_FRANSA	1515-09-14	Marignano Savaşı	standart ders kitabı bilgisi — WebFetch ile doğrulanmadı
@@ -1846,7 +1845,6 @@ KRONOLOJI_FRANSA	1918-11-11	Compiègne Ateşkesi — I. Dünya Savaşı'nın Bat
 KRONOLOJI_FRANSA	1918-11-11	Compiègne Ateşkesi — I. Dünya Savaşı'nın Batı Cephesi'nde sona ermesi	dunya:5 — Habsburg kronolojisiyle birebir aynı (Cihan Harbi'nin sonu)
 KRONOLOJI_FRANSA	1919-06-28	Versay Antlaşması'nın imzalanması	standart ders kitabı bilgisi — dunya:5, sonraki yirmi yılın dünya düzenini belirlemesi nedeniyle
 KRONOLOJI_FRANSA	1920-04-25	San Remo Konferansı — manda paylaşımının kesinleşmesi	dunya:4, Ortadoğu manda düzenini kesinleştirmesi nedeniyle
-KRONOLOJI_FRANSA	1920-07-24	Meysalun Savaşı — Fransa'nın Şam'ı işgali	standart ders kitabı bilgisi — WebFetch ile doğrulanmadı
 KRONOLOJI_FRANSA	1923-07-24	Lozan Antlaşması'nın imzalanması	dunya:5, iki taraflı bir barışın ötesinde yeni bir devletin uluslararası tanınmasını sağlaması nedeniyle
 KRONOLOJI_GUNEY_ASYA	1333-09-12	İbn Battûta İndus'u geçerek Sind'e girdi	er-Riḥle, Sind ve Multan bölümleri
 KRONOLOJI_GUNEY_ASYA	1461-01-01	Câm Nizâmeddin (Câm Nindo) Semmâ tahtına çıktı	19.12.2026: EB1911'de arandı, tarih bulunamadı
@@ -2082,7 +2080,6 @@ KRONOLOJI_HINDISTAN	1367-01-01	Behmenî Sultanı I. Muhammed, Kavthal Zaferi'nin
 KRONOLOJI_HINDISTAN	1506-01-01	Delhi Sultanlığı'nın merkezi Delhi'den Agra'ya taşındı (İskender-i Lûdî)	gün teyitsiz]
 KRONOLOJI_HINDISTAN	1738-06-01	Nâdir Şah Kâbil'i işgal etti	gün teyitsiz]
 KRONOLOJI_HINDISTAN	1857-05-11	Delhi'de patlak veren ayaklanmaya II. Bahadır Şah zoraki ön ayak oldu	gün teyitsiz]
-KRONOLOJI_HINDISTAN	1858-01-01	Son Bâbürlü hükümdarı II. Bahadır Şah Rangun'a sürüldü	gün teyitsiz]
 KRONOLOJI_HINDISTAN	1320-04-01	Hüsrev Han, Kutbüddin Mübârek Şah'ı öldürüp tahta çıktı; kısa süre sonra yakalanıp idam edildi	gün teyitsiz
 KRONOLOJI_HINDISTAN	1345-05-01	Halife Hâkim-Biemrillâh'ın yeni hil'atı Muhammed bin Tuğluk'a takdim edildi	gün teyitsiz
 KRONOLOJI_HINDISTAN	1398-07-01	Mallu İkbâl Han, Mahmûd Şah'ı Delhi sultanı yaptı	gün teyitsiz
@@ -2141,9 +2138,7 @@ KRONOLOJI_HOLLANDA	1677-02-21	Spinoza'nın ölümü ve Etika'nın yayımlanması
 KRONOLOJI_HOLLANDA	1799-12-31	VOC'nin tasfiyesi	Dikkat: GÜN DOĞRULANMADI (kaynak 1800 diyor, tasfiye kararı 1799)
 KRONOLOJI_HOLLANDA	1815-03-16	Hollanda Krallığı'nın kurulması	Dikkat: GÜN DOĞRULANMADI
 KRONOLOJI_HOLLANDA	1830-08-25	Brüksel ayaklanması — Belçika Devrimi'nin başlaması	Dikkat: GÜN DOĞRULANMADI
-KRONOLOJI_HOLLANDA	1830-10-04	Belçika geçici hükûmeti bağımsızlığı ilan etti	Dikkat: ikincil kaynak, TDV bu günü vermez
 KRONOLOJI_HOLLANDA	1839-04-19	Belçika bağımsızlığının tanınması	Dikkat: GÜN DOĞRULANMADI
-KRONOLOJI_HOLLANDA	1890-11-23	Lüksemburg'un ayrılması	Dikkat: GÜN DOĞRULANMADI
 KRONOLOJI_HOLLANDA	1914-08-01	I. Dünya Savaşı'nda tarafsızlık	Dikkat: GÜN DOĞRULANMADI
 KRONOLOJI_HOLLANDA_B	1806-01-08	Blaauwberg Muharebesi: İngilizler Kap'ta Batav kuvvetlerini yendi	dayanak Muller (ed.) 1981, Five Hundred Years, s.116): «On 8 January 1806 the Battle of Blaauwberg takes place, and part
 KRONOLOJI_HOLLANDA_B	1830-01-01	Van den Bosch Java'ya vali olarak geldi: Kültür Sistemi (Cultivation System) başladı	he made him governor general and sent him to Java in 1830.»
@@ -2160,7 +2155,6 @@ KRONOLOJI_INGILTERE	1284-01-01	Rhuddlan Statüsü — Galler İngiliz hukuk sist
 KRONOLOJI_INGILTERE	1290-07-18	Yahudilerin İngiltere'den sürülmesi (Expulsion Fermanı)	el-kitabi
 KRONOLOJI_INGILTERE	1295-01-01	Model Parlamento toplandı	el-kitabi
 KRONOLOJI_INGILTERE	1296-01-01	Berwick'in yağmalanması — İskoçya'yı fetih seferi başladı	el-kitabi
-KRONOLOJI_INGILTERE	1297-09-11	Stirling Köprüsü Savaşı — Wallace İngilizleri yendi	el-kitabi
 KRONOLOJI_INGILTERE	1298-07-22	Falkirk Savaşı — I. Edward Wallace'ı yendi	el-kitabi
 KRONOLOJI_INGILTERE	1306-03-25	Robert Bruce İskoç kralı olarak taç giydi	el-kitabi
 KRONOLOJI_INGILTERE	1314-06-24	Bannockburn Savaşı — İskoç zaferi	el-kitabi
@@ -2642,6 +2636,7 @@ KRONOLOJI_JAPONYA	1592-05-23	Hideyoshi Kore'yi işgal etti — Ming müdahale et
 KRONOLOJI_JAPONYA	1592-05-23	Hideyoshi Kore'yi işgal etti — Ming müdahale etti (Imjin Savaşı)	atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]
 KRONOLOJI_JAPONYA	1614-01-28	Tokugawa şogunluğu Hıristiyanlığı tamamen yasakladı	madde 28 Ocak. NDL Nichiran çizelgesi: 1613 ülke çapında yasak [tarih çelişkili
 KRONOLOJI_JAPONYA	1614-01-28	Tokugawa şogunluğu Hıristiyanlığı tamamen yasakladı	atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]
+KRONOLOJI_JAPONYA	1615-06-04	Osaka Kalesi düştü, Toyotomi hanesi tükendi	01.01.2027): 慶長20年5月8日 = 1615-06-04
 KRONOLOJI_JAPONYA	1635-08-03	Sankin-kōtai (dönüşümlü ikamet) sistemi resmileştirildi	madde 1635 [tarih çelişkili
 KRONOLOJI_JAPONYA	1635-08-03	Sankin-kōtai (dönüşümlü ikamet) sistemi resmileştirildi	atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]
 KRONOLOJI_JAPONYA	1641-06-25	Hollanda ticaret istasyonu Nagazaki'deki Dejima adacığına taşındı	gün yok) [yalnız yıl teyitli
@@ -3489,9 +3484,9 @@ KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1135-01-19	Myocheong Seogyeong'de (Pyongyang) a
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1407-06-16	Hồ Quý Ly ve oğlu yakalandı, Hồ hanedanı sona erdi: Hanoi (Đông Quan) Ming'in Giao Chỉ (Jiaozhi) idaresine geçti	«六月癸未：以安南平，詔天下。置交阯布政司»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1407-06-16	Hồ Quý Ly ve oğlu yakalandı, Hồ hanedanı sona erdi: Hanoi (Đông Quan) Ming'in Giao Chỉ (Jiaozhi) idaresine geçti	juan 321
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1427-11-12	Ming Vietnam'dan çekildi: Wang Tong, Lê Lợi ile anlaşıp Hanoi'yi bıraktı	juan 321: «通已棄交阯，由陸路還廣西»
-KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1507-05-01	Zünnûn Argun'un ölümüyle Timurlu Kandehar valiliği sona erdi: Kandehar (Şehr-i Köhne) Argun idaresine geçti	«Argunlular»
-KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1507-05-01	Zünnûn Argun'un ölümüyle Timurlu Kandehar valiliği sona erdi: Kandehar (Şehr-i Köhne) Argun idaresine geçti	«Kandehar»
-KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1507-05-01	Zünnûn Argun'un ölümüyle Timurlu Kandehar valiliği sona erdi: Kandehar (Şehr-i Köhne) Argun idaresine geçti	hassasiyet: gun
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1507-05-19	Zünnûn Argun'un ölümüyle Timurlu Kandehar valiliği sona erdi: Kandehar (Şehr-i Köhne) Argun idaresine geçti	«Argunlular»
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1507-05-19	Zünnûn Argun'un ölümüyle Timurlu Kandehar valiliği sona erdi: Kandehar (Şehr-i Köhne) Argun idaresine geçti	«Kandehar»
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1507-05-19	Zünnûn Argun'un ölümüyle Timurlu Kandehar valiliği sona erdi: Kandehar (Şehr-i Köhne) Argun idaresine geçti	hassasiyet: gun
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1522-09-06	Bâbür Kandehar'ı zaptetti: Kandehar (Şehr-i Köhne) Argunlular'dan Bâbürlüler'e geçti, Şah Şücâ' Bakkar'a çekildi	«Argunlular»: «Bâbürlüler 1522’de Kandehar’ı zaptedince»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1647-01-02	Zhang Xianzhong Xichong’da Qing ordusunca öldürüldü, Daxi devleti çöktü	12. ay: «展兵長驅至成都… 展復成都»
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1842-08-29	Nanking Antlaşması: Qing Hong Kong Adası'nı İngiltere'ye bıraktı, beş limanı açtı	metin: Japonya Dışişleri Bakanlığı Antlaşmalar Dairesi neşri, s. 1-5 (worldjpn.net/documents/texts/pw/18420829.T1E.html)
@@ -3507,6 +3502,7 @@ KRONOLOJI_SINIR_AVRUPA_BATI	1650-09-13	Dunbar Muharebesi: Cromwell'in zaferi gü
 KRONOLOJI_SINIR_AVRUPA_BATI	1650-09-13	Dunbar Muharebesi: Cromwell'in zaferi güney İskoçya'yı açtı	3 Ocak 1651) teslim oldu
 KRONOLOJI_SINIR_AVRUPA_BATI	1810-07-09	Hollanda Krallığı Fransa’ya ilhak edildi (Rambouillet Kararnamesi)	ikincil
 KRONOLOJI_SINIR_AVRUPA_BATI	1810-07-09	Hollanda Krallığı Fransa’ya ilhak edildi (Rambouillet Kararnamesi)	SINIR-BENELUX
+KRONOLOJI_SINIR_AVRUPA_BATI	1830-10-04	Belçika'nın bağımsızlık ilanı — Fransa sınırı fiilen Belçika'nın oldu	«Sauf la citadelle d’Anvers, Maestricht et Luxembourg»
 KRONOLOJI_SINIR_AVRUPA_BATI	1879-06-24	İsviçre–Almanya sınır antlaşması — Untersee ve Konstanz kesimi	fedlex SR 0.132.136.3 (1964 antlaşmasının önceki antlaşmalara atfı)
 KRONOLOJI_SINIR_AVRUPA_BATI	1918-11-03	Villa Giusti Ateşkesi — Güney Tirol'ün Brenner'e kadar İtalyan işgaline bırakılması	d373 (imza bildirimi)
 KRONOLOJI_SINIR_AVRUPA_BATI	1918-11-11	Compiègne Ateşkesi — Alsas-Loren'in tahliyesi ve Fransız işgali	d420 (11 Kasım 1918 imzası)
@@ -3547,6 +3543,15 @@ KRONOLOJI_SINIR_AVRUPA_BATI	1798-05-05	Uri teslim oldu ve Helvetik Cumhuriyeti'n
 KRONOLOJI_SINIR_AVRUPA_BATI	1798-03-20	Ancona Roma Cumhuriyeti’ne katıldı	storiacostituzionale.altervista.org, okundu 30.12.2026)
 KRONOLOJI_SINIR_AVRUPA_BATI	1813-10-06	Avusturya Görz’e (Gorizia) döndü	okundu 31.12.2026)
 KRONOLOJI_SINIR_AVRUPA_BATI	1813-10-06	Avusturya Görz’e (Gorizia) döndü	yıl: F. Cecotti, Qualestoria 2012/1
+KRONOLOJI_SINIR_AVRUPA_BATI	1477-01-05	Nancy Savaşı: Cesur Charles öldü, Burgonya mirası parçalandı	VERI-MS1-1281
+KRONOLOJI_SINIR_AVRUPA_BATI	1513-09-19	VIII. Henry Tournai'yi aldı	«Il l’avait pourtant restituée à la France en 1518 au grand dépit de Charles-Quint»
+KRONOLOJI_SINIR_AVRUPA_BATI	1378-04-05	Bretanya dükü Brest'i İngiltere kralına bıraktı	iade 12 Haziran 1397
+KRONOLOJI_SINIR_AVRUPA_BATI	1473-02-23	Cesur Charles, rehin aldığı Gelre Dükalığı'nı Nijmegen'i üç haftalık kuşatmayla düşürerek ele geçirdi.	fethin günü verilmez
+KRONOLOJI_SINIR_AVRUPA_BATI	1302-05-18	Brugge Matinleri: kent halkı Fransız garnizonunu kırdı	kıyım o gece («le fait dou venredi de Bruges»)
+KRONOLOJI_SINIR_AVRUPA_BATI	1633-09-21	XIII. Louis Nancy'yi aldı, Lorraine Fransız işgaline girdi	s. 56: «le roi fit, le 21 Septembre, son entrée solennelle»
+KRONOLOJI_SINIR_AVRUPA_BATI	1670-08-26	XIV. Louis Lorraine'i işgal etti	eylül sonunda bütün dükalık işgal altındaydı
+KRONOLOJI_SINIR_AVRUPA_BATI	1297-09-11	Stirling Köprüsü Savaşı — Wallace İngilizleri yendi	el-kitabi
+KRONOLOJI_SINIR_AVRUPA_BATI	1791-02-12	Prens-piskopos Hoensbroech Liège’e döndü	«Un Édit fondamental publié le 10 août, remania la constitution en faveur des prérogatives princières»
 KRONOLOJI_SINIR_AVRUPA_ORTA	1348-01-01	Namysłów barışı: Polonya Silezya'daki Çek egemenliğini tanıdı	dzieje.pl — Visegrád 1335
 KRONOLOJI_SINIR_AVRUPA_ORTA	1408-09-01	Ugra barışı: Litvanya-Moskova sınırı Ugra ırmağı oldu	1449-08-31 barışı (nüfuz alanı)
 KRONOLOJI_SINIR_AVRUPA_ORTA	1435-12-31	Brześć Kujawski barışı	dzieje.pl — Kalisz 1343 (8 Temmuz dzieje.pl ↔ 8 Ağustos muzhp — ÇELİŞKİ)
@@ -3683,8 +3688,6 @@ KRONOLOJI_SINIR_BENELUX	1528-10-20	Utrecht Prens-Piskoposluğu dünyevî yetkiyi
 KRONOLOJI_SINIR_BENELUX	1528-10-20	Utrecht Prens-Piskoposluğu dünyevî yetkiyi V. Karl'a devretti (Utrecht)	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1536-12-10	Grave Antlaşması: Groningen ve Ommelanden V. Karl'ın oldu	ikincil
 KRONOLOJI_SINIR_BENELUX	1536-12-10	Grave Antlaşması: Groningen ve Ommelanden V. Karl'ın oldu	SINIR-BENELUX
-KRONOLOJI_SINIR_BENELUX	1581-07-26	Vazgeçme Yasası: Leiden, Delft ve Arnhem Birleşik Eyaletler'e geçti	ikincil
-KRONOLOJI_SINIR_BENELUX	1581-07-26	Vazgeçme Yasası: Leiden, Delft ve Arnhem Birleşik Eyaletler'e geçti	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1590-03-04	Breda Turfschip hilesiyle Hollanda eline geçti	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1585-03-16	Nijmegen İspanya kralının tarafına geçti	okundu), s. 158 dipnot 16, s. 160
 KRONOLOJI_SINIR_BENELUX	1591-10-21	Maurits Nijmegen'i İspanyollardan aldı	okundu)
@@ -3713,9 +3716,7 @@ KRONOLOJI_SINIR_BENELUX	1814-05-04	Carnot Anvers’i Müttefiklere teslim etti	i
 KRONOLOJI_SINIR_BENELUX	1814-05-04	Carnot Anvers’i Müttefiklere teslim etti	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1814-05-30	Paris Antlaşması: Kuzey Brabant Fransız yönetiminden çıktı	napoleon-empire.org, First Peace of Paris tam metin
 KRONOLOJI_SINIR_BENELUX	1814-05-30	Paris Antlaşması: Kuzey Brabant Fransız yönetiminden çıktı	historion.iovan.net (Blok) — «Done at Paris, the 30th of May, in the year of our Lord 1814. / Holland, placed under the 
-KRONOLOJI_SINIR_BENELUX	1830-10-04	Belçika bağımsızlığını ilan etti: Hasselt, Sint-Truiden, Huy ve Dinant Belçika'da	ikincil
-KRONOLOJI_SINIR_BENELUX	1830-10-04	Belçika bağımsızlığını ilan etti: Hasselt, Sint-Truiden, Huy ve Dinant Belçika'da	SINIR-BENELUX
-KRONOLOJI_SINIR_BENELUX	1890-11-23	III. Willem öldü — Lüksemburg, Wiltz ve Clervaux Nassau-Weilburg'lu Adolphe'un bağımsız Lüksemburg'una geçti	monarchie.lu (Luxembourg Grand-Ducal Court), 'History of the Nassau dynasty' — «until 1890, when the Grand Ducal crown r
+KRONOLOJI_SINIR_BENELUX	1890-11-23	III. Willem öldü: Lüksemburg Hollanda tacından ayrıldı	monarchie.lu (Luxembourg Grand-Ducal Court), 'History of the Nassau dynasty' — «until 1890, when the Grand Ducal crown r
 KRONOLOJI_SINIR_BENELUX	1914-08-20	Brüksel Alman işgaline girdi	atlas kronolojisi 1914-08-20
 KRONOLOJI_SINIR_BENELUX	1914-08-20	Brüksel Alman işgaline girdi	ikincil
 KRONOLOJI_SINIR_BENELUX	1914-08-20	Brüksel Alman işgaline girdi	SINIR-BENELUX
@@ -3875,6 +3876,21 @@ KRONOLOJI_SINIR_CIN_MS317	1659-01-25	Wu Sangui Yunnan'ı Qing adına aldı — G
 KRONOLOJI_SINIR_CIN_MS317	1659-01-25	Wu Sangui Yunnan'ı Qing adına aldı — Güney Ming'in son toprağı elden gitti	01.01.2027 okundu): «庚子，多尼克雲南，以捷聞»
 KRONOLOJI_SINIR_CIN_MS317	1673-12-28	Üç Vasal İsyanı başladı: Wu Sangui Kunming'de ayaklandı	01.01.2027 okundu): «吳三桂反，殺雲南巡撫朱國治，貴州提督李本深、巡撫曹申吉俱降賊，總督甘文焜死之»
 KRONOLOJI_SINIR_CIN_MS317	1673-12-28	Üç Vasal İsyanı başladı: Wu Sangui Kunming'de ayaklandı	01.01.2027 okundu): «遣馬寶將兵前驅向貴陽，李本深謀應之»
+KRONOLOJI_SINIR_CIN_MS317	1674-03-26	Wu Sangui Changsha'yı aldı	01.01.2027 okundu): «甲寅，吳三桂陷長沙，副將黃正卿叛應之，旁陷衡州»
+KRONOLOJI_SINIR_CIN_MS317	1674-04-02	Sun Yanling Guangxi'yi Qing'e karşı ayaklandırdı	01.01.2027 okundu): «辛酉…孫延齡以廣西叛，殺都統王永年，執巡撫馬雄鎮幽之»
+KRONOLOJI_SINIR_CIN_MS317	1679-03-10	Qing ordusu Changsha'yı geri aldı	01.01.2027 okundu): «甲子，岳樂復長沙»
+KRONOLOJI_SINIR_CIN_MS317	1679-03-10	Qing ordusu Changsha'yı geri aldı	01.01.2027 okundu): «戊寅，簡親王喇布遣前鋒統領希佛復衡州»
+KRONOLOJI_SINIR_CIN_MS317	1679-08-28	Nanning kuşatması kırıldı	01.01.2027 okundu): «乙卯，額楚敗吳世琮於南寧，世琮遁»
+KRONOLOJI_SINIR_CIN_MS317	1679-08-28	Nanning kuşatması kırıldı	01.01.2027 okundu): «城幾陷…世琮負重傷，以數十騎越山遁。南寧圍解»
+KRONOLOJI_SINIR_CIN_MS317	1679-03-12	Qing Guilin'i geri aldı, Nanning teslim oldu	01.01.2027 okundu): «十八年春…世琮犯梧州…與戰，賊敗去，遂復桂林»
+KRONOLOJI_SINIR_CIN_MS317	1679-03-12	Qing Guilin'i geri aldı, Nanning teslim oldu	01.01.2027 okundu): «三桂將馬承廕以南寧來降，世琮自梧州敗歸，併力攻南寧»
+KRONOLOJI_SINIR_CIN_MS317	1679-03-12	Qing Guilin'i geri aldı, Nanning teslim oldu	01.01.2027 okundu): «二月丙寅，傅弘烈戰吳世琮於梧州，賊遁»
+KRONOLOJI_SINIR_CIN_MS317	1659-04-22	Batı Yunnan'ın yerli beyleri Qing'e boyun eğdi	01.01.2027 okundu): «閏三月，尚善、吳三桂下姚安諸府…景東土知府陶斗降，蒙化、麗江、東川、鎮雄諸土司皆降»
+KRONOLOJI_SINIR_CIN_MS317	1898-04-10	Fransa Guangzhouwan'ı 99 yıllığına kiraladı	01.01.2027 okundu): «La Convention franco-chinoise du 16 novembre 1899 est abrogée» — bölgenin Çin yönetimine dönüşü, uy
+KRONOLOJI_SINIR_CIN_MS317	1945-08-18	Fransa Guangzhouwan'ı Çin'e geri verdi	01.01.2027 okundu): «La Convention franco-chinoise du 16 novembre 1899 est abrogée» — bölgenin Çin yönetimine dönüşü, uy
+KRONOLOJI_SINIR_CIN_MS317	1945-08-18	Fransa Guangzhouwan'ı Çin'e geri verdi	kotobank.jp/word/広州湾 (改訂新版 世界大百科事典) (01.01.2027 okundu): «43年日本が占領した。日中戦争の終結後回収され，湛江市が置かれた»
+KRONOLOJI_SINIR_CIN_MS317	1878-01-01	Hotan ve Keriya Qing'e teslim oldu	01.01.2027 okundu): «辛未…西軍復葉爾羌、喀什噶爾，和闐回眾降»
+KRONOLOJI_SINIR_CIN_MS317	1878-01-01	Hotan ve Keriya Qing'e teslim oldu	teslimin günü bilinmiyor, kış başı yazıldı
 KRONOLOJI_SINIR_CIN_SANGUO	0025-11-05	Zhu Wei Luoyang'ı teslim etti: şehir Gengshi'den Doğu Han'a geçti	«冬十月癸丑，車駕入洛陽，幸南宮却非殿，遂定都焉。»
 KRONOLOJI_SINIR_CIN_SANGUO	0220-11-25	Han imparatorunun feragat fermanı: Fuzhou yöresi Sun Quan'ın Jiangdong rejimine kaldı	tarihçe kaydında okundu) — 「冬十月乙卯，皇帝遜位，魏王丕稱天子」
 KRONOLOJI_SINIR_CIN_SANGUO	0329-04-14	Liu Yao'nun oğulları Chang'an'ı bırakıp Shanggui'ye kaçtı: Chang'an Han-Zhao'dan çıktı	tarihçe kaydında okundu): 咸和四年 2. ay 壬寅 「劉曜太子毗…奔於上邽，關中大亂」
@@ -4178,18 +4194,18 @@ KRONOLOJI_SINIR_DOGU_500_1281	1164-01-01	Herat: Ay Tegin’in ölümüyle halk H
 KRONOLOJI_SINIR_DOGU_500_1281	0791-01-01	Karaşar: Beiting düşünce haberleşme kesildi, Yanqi’nin sahibi bilinmez oldu	744-791 Tang yazıldı (Tang 198/6 Anxi garnizonu). Tibet’in 791-840 Hotan idaresi (Çin/Tibet kaynakları) okunmadı.
 KRONOLOJI_SINIR_DOGU_500_1281	1270-01-01	Hotan: 1270’lerde Hoten Kubilay Han’a, Yârkend Kaydu Han’a bağlı idi	başlangıç ve bitiş günü yok (f=1270-01-01 onyıl başı). yuan-hanedani künyesi f=1260-01-01. Mevcut zincir cagatay 1281-01
 KRONOLOJI_SINIR_DOGU_500_1281	1187-03-13	Nîşâbur: Tekiş 583 baharında Nîşâbur’u ele geçirdi	«20 Ramazan 596 (4 Temmuz 1200) tarihinde Nesâ civarında vefat etti.» | f: 583 H ilk günü (bahar)
-KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong	açıldı, okundu): «十七日丙申, 太祖 卽位于 壽昌宮»
-KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong	«乃敎前朝中外大小臣僚, 仍舊視事» (eski hanedanın merkez ve taşra memurları görevde kaldı: ülke çapında devir). Takvim: ay-güneş (Kore)
-KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong	açıldı, okundu): «十七日丙申, 太祖 卽位于 壽昌宮»
-KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong	«乃敎前朝中外大小臣僚, 仍舊視事» (eski hanedanın merkez ve taşra memurları görevde kaldı: ülke çapında devir). Takvim: ay-güneş (Kore)
-KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong	açıldı, okundu): «十七日丙申, 太祖 卽位于 壽昌宮»
-KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong	«乃敎前朝中外大小臣僚, 仍舊視事» (eski hanedanın merkez ve taşra memurları görevde kaldı: ülke çapında devir). Takvim: ay-güneş (Kore)
-KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong	açıldı, okundu): «十七日丙申, 太祖 卽位于 壽昌宮»
-KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong	«乃敎前朝中外大小臣僚, 仍舊視事» (eski hanedanın merkez ve taşra memurları görevde kaldı: ülke çapında devir). Takvim: ay-güneş (Kore)
-KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Joseon Hanedanı (Kore) egemenliğine geçti — Goryeong	yer-özgü ek tanık açılmadı).
-KRONOLOJI_SINIR_DOGU_500_1281	1910-08-29	Japon Kore'si (Chōsen Genel Valiliği) egemenliğine geçti — Goryeong	açıldı, okundu): «第一條 韓國皇帝陛下ハ韓國全部ニ關スル一切ノ統治權ヲ完全且永久ニ日本國皇帝陛下ニ讓與ス»
-KRONOLOJI_SINIR_DOGU_500_1281	1910-08-29	Japon Kore'si (Chōsen Genel Valiliği) egemenliğine geçti — Goryeong	açıldı, okundu): «韓国併合ニ関スル条約の発効（千九百十年八月二十九日）»
-KRONOLOJI_SINIR_DOGU_500_1281	1910-08-29	Japon Kore'si (Chōsen Genel Valiliği) egemenliğine geçti — Goryeong	imza 22 Ağustos 1910 («千九百十年八月二十二日以前»).
+KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu	açıldı, okundu): «十七日丙申, 太祖 卽位于 壽昌宮»
+KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu	«乃敎前朝中外大小臣僚, 仍舊視事» (eski hanedanın merkez ve taşra memurları görevde kaldı: ülke çapında devir). Takvim: ay-güneş (Kore)
+KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu	açıldı, okundu): «十七日丙申, 太祖 卽位于 壽昌宮»
+KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu	«乃敎前朝中外大小臣僚, 仍舊視事» (eski hanedanın merkez ve taşra memurları görevde kaldı: ülke çapında devir). Takvim: ay-güneş (Kore)
+KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu	açıldı, okundu): «十七日丙申, 太祖 卽位于 壽昌宮»
+KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu	«乃敎前朝中外大小臣僚, 仍舊視事» (eski hanedanın merkez ve taşra memurları görevde kaldı: ülke çapında devir). Takvim: ay-güneş (Kore)
+KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu	açıldı, okundu): «十七日丙申, 太祖 卽位于 壽昌宮»
+KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu	«乃敎前朝中外大小臣僚, 仍舊視事» (eski hanedanın merkez ve taşra memurları görevde kaldı: ülke çapında devir). Takvim: ay-güneş (Kore)
+KRONOLOJI_SINIR_DOGU_500_1281	1392-08-05	Yi Seong-gye tahta çıktı: Goryeo sona erdi, Joseon kuruldu	yer-özgü ek tanık açılmadı).
+KRONOLOJI_SINIR_DOGU_500_1281	1910-08-29	Japonya Kore'yi ilhak etti	açıldı, okundu): «第一條 韓國皇帝陛下ハ韓國全部ニ關スル一切ノ統治權ヲ完全且永久ニ日本國皇帝陛下ニ讓與ス»
+KRONOLOJI_SINIR_DOGU_500_1281	1910-08-29	Japonya Kore'yi ilhak etti	açıldı, okundu): «韓国併合ニ関スル条約の発効（千九百十年八月二十九日）»
+KRONOLOJI_SINIR_DOGU_500_1281	1910-08-29	Japonya Kore'yi ilhak etti	imza 22 Ağustos 1910 («千九百十年八月二十二日以前»).
 KRONOLOJI_SINIR_DOGU_500_1281	1945-09-09	Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) egemenliğine geçti — Goryeong	açıldı, okundu): «Signed at SEOUL, KOREA, at 1630 hours on the 9th day of September 1945. NOBUYUKI ABE»
 KRONOLOJI_SINIR_DOGU_500_1281	1945-09-09	Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) egemenliğine geçti — Goryeong	«the Commanding General, UNITED STATES ARMY FORCES IN KOREA, is the duly authorized representative of the Commander-in-C
 KRONOLOJI_SINIR_DOGU_500_1281	1945-09-09	Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) egemenliğine geçti — Goryeong	38. paralel güneyinde yetki devri bu belgeyle 9 Eylül 1945’te
@@ -4210,7 +4226,7 @@ KRONOLOJI_SINIR_DOGU_500_1281	1368-11-11	Ming, Hejian'a muhafız atadı; Leshou 
 KRONOLOJI_SINIR_DOGU_500_1281	1644-04-25	Ming Hanedanı egemenliği sona erdi; yerin sahibi belirsiz — Leshou	açıldı, okundu): «五月戊子朔…己丑，大軍抵燕京…睿親王多爾袞入居武英殿。» (1644-06-06 Gregoryen) arasında Hejian/Leshou’nun fiilî sahibi (Li Zichen
 KRONOLOJI_SINIR_DOGU_500_1281	1644-06-06	Qing Hanedanı (Mançu) egemenliğine geçti — Leshou	açıldı, okundu): «己丑，大軍抵燕京，故明文武諸臣士庶郊迎五里外。睿親王多爾袞入居武英殿。»
 KRONOLOJI_SINIR_DOGU_500_1281	1644-06-06	Qing Hanedanı (Mançu) egemenliğine geçti — Leshou	«八月丙辰朔…戊辰，免景州、河間、阜城、青縣本年額賦。» (Hejian Shunzhi 1/8’de Qing idaresinde) | BEYANLI YAKLAŞIKLIK: Hejian’ın Qing’e geçiş günü 
-KRONOLOJI_SINIR_DOGU_500_1281	1912-02-12	Çin Cumhuriyeti egemenliğine geçti — Leshou	açıldı, okundu): «特率皇帝將統治權公諸全國，定為共和立憲國體» — «宣統三年十二月二十五日 中華民國元年（1912年）2月12日» | BEYANLI YAKLAŞIKLIK: 1937–45 Japon işgali 
+KRONOLOJI_SINIR_DOGU_500_1281	1912-02-12	Son imparator Puyi tahttan çekildi: Qing hanedanı sona erdi, Çin Cumhuriyeti'ne geçildi	açıldı, okundu): «特率皇帝將統治權公諸全國，定為共和立憲國體» — «宣統三年十二月二十五日 中華民國元年（1912年）2月12日» | BEYANLI YAKLAŞIKLIK: 1937–45 Japon işgali 
 KRONOLOJI_SINIR_DOGU_500_1281	1949-10-01	Çin Halk Cumhuriyeti egemenliğine geçti — Leshou	açıldı, okundu): «一九四九年十月一日 … 宣告中華人民共和國的成立，並決定北京爲中華人民共和國的首都。» | BEYANLI YAKLAŞIKLIK: Hebei’nin fiilî KKP denetimi 1947–O
 KRONOLOJI_SINIR_DOGU_500_1281	0842-01-01	Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz — Yarlung	açıldı, okundu): «from the death of Srong-brtsan-sgam-po in 650 until the murder of Glang-dar-ma about 842 there was a s
 KRONOLOJI_SINIR_DOGU_500_1281	0842-01-01	Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz — Yarlung	«Within a short time Ral-pa-can’s brother and successor, Glang-dar-ma … suffered the same fate. There was no acknowledge
@@ -4549,7 +4565,6 @@ KRONOLOJI_SINIR_ITALYA_1115B	1339-01-24	Treviso'nun alınması — ilk Terraferm
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1627-01-01	Saint Kitts Fransız-İngiliz paylaşımı: Fransız sektör Basse-Terre	atlas 1627
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1655-05-20	İngiliz ordusu Jamaika'ya çıktı; Santiago de la Vega teslim oldu	s. 36 dn. — «The treaty was signed on May 17»
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1632-01-01	İngiliz yerleşimi: Antigua ve Montserrat	gün teyitsiz]
-KRONOLOJI_SINIR_KARAYIP_ADALAR	1634-01-01	Hollanda Batı Hindistan Şirketi Curaçao'yu İspanya'dan alır	gün teyitsiz]
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1636-01-01	Hollanda yönetimi Bonaire, Aruba ve Sint Eustatius'ta	atlas 1636 [tarih çelişkili
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1636-01-01	Hollanda yönetimi Bonaire, Aruba ve Sint Eustatius'ta	atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1648-03-23	Concordia Antlaşması: Sint Maarten Fransa ve Hollanda arasında paylaşılır	metin nakli: axl.cefan.ulaval.ca/amsudant/traite_1648_stmartin.htm
@@ -4733,13 +4748,18 @@ KRONOLOJI_SINIR_MARITIM_1115B	1068-01-01	Chola kralı Virarajendra Kadaram'ı (K
 KRONOLOJI_SINIR_MARITIM_1115B	1293-04-26	Jayakatwang Kadiri'si sona erdi, Majapahit İmparatorluğu devraldı (Raden Vijaya, Moğol seferi)	gün tek kaynaklıdır.
 KRONOLOJI_SINIR_NOKTA2	1076-12-13	Salerno şehri Robert Guiscard'a teslim oldu; Gisulf II kaleye çekildi (Salerno Prensliği, Apulya ve Calabria Dükalığı (Norman))	ikincil, gün teyidi yalnız bu kaynaklarda
 KRONOLOJI_SINIR_NOKTA2	1203-01-01	Fransa Kralı II. Philippe Auguste Anjou Kontluğu'nu (Saumur kalesi dahil) Plantagenet hükümdarı John'dan aldı	akademik kaynağa ulaşılamadı, zayıf
+KRONOLOJI_SINIR_NOKTA2	1333-07-04	Kamakura düştü, şogunluk yıkıldı; iktidar İmparator Go-Daigo'ya döndü	kotobank.jp/word/北条高時 (日本大百科全書) (01.01.2027 okundu): «5月22日一門、御内の者とともに北条氏ゆかりの東勝寺に入って自害、鎌倉幕府も滅亡した»
+KRONOLOJI_SINIR_NOKTA2	1333-07-04	Kamakura düştü, şogunluk yıkıldı; iktidar İmparator Go-Daigo'ya döndü	01.01.2027): 元弘3年5月22日 = 1333-07-04
 KRONOLOJI_SINIR_NOKTA2	1498-01-01	I. Maximilian, Saksonya Dükü Albrecht'i Frizya'nın kalıtsal potestatı atadı; Leeuwarden ve Stavoren Saksonya yönetimine geçti	birincil/akademik kaynak yeniden doğrulanmalı)
+KRONOLOJI_SINIR_NOKTA2	1573-08-15	Oda Nobunaga son şogun Yoshiaki'yi sürdü: Muromachi dönemi sona erdi	01.01.2027): 元亀4年7月18日 = 1573-08-15
 KRONOLOJI_SINIR_NOKTA2	1857-09-21	Delhi İngilizlerin eline geçti: II. Bahadır Şah teslim oldu, Bâbürlü hükümdarlığı fiilen sona erdi	«the last king of the house of Timour gave up his arms to an English subaltern» — 21 Eylül bununla ikinci kaynaktan teyi
 KRONOLOJI_SINIR_NOKTA2	1857-09-21	Delhi İngilizlerin eline geçti: II. Bahadır Şah teslim oldu, Bâbürlü hükümdarlığı fiilen sona erdi	6 Kasım 1862’de öldü (13 Cemâziyelevvel 1279)
 KRONOLOJI_SINIR_NOKTA2	1607-07-01	IV. Henri'nin fermanıyla Foix Kontluğu dahil kişisel mülkleri Fransa tacına bağlandı	aynı eser XVI, n° 93: Navarra ve Béarn, 19 Ekim 1620
 KRONOLOJI_SINIR_NOKTA2	1782-04-06	Chaophraya Chakri Siyam tahtına çıktı (I. Rama): Thonburi devrilip Chakri hanedanı kuruldu; Lan Na/Lamphun üzerindeki Siyam üstünlüğü Chakri hanedanına geçti	6 Nisan günü okunan metinde yok
 KRONOLOJI_SINIR_NOKTA2	1867-01-16	Megrelya (Odişi) Prensliği'ne Rusya son verdi, Prens I. Niko Dadiani tahttan çekilip Zugdidi ve Megrelya doğrudan Rusya'ya katıldı	çevrimiçi aktarım https://vostlit.narod.ru/Texts/Dokumenty/Gruz/XIX/1860-1880/Ukaz_04_01_1867/text.htm
 KRONOLOJI_SINIR_NOKTA2	1868-01-03	Meiji Restorasyonu: Edo bakufu'nun yerine imparatorluk yönetimi ilan edildi	kotobank '戊辰戦争' (https://kotobank.jp/word/戊辰戦争-133002): Kaitei Shinpan Sekai Daihyakka Jiten
+KRONOLOJI_SINIR_NOKTA2	1895-04-17	Şimonoseki Antlaşması: Qing Tayvan'ı, Penghu'yu ve Liaodong'u Japonya'ya bıraktı	from thence to Haicheng
+KRONOLOJI_SINIR_NOKTA2	1895-04-17	Şimonoseki Antlaşması: Qing Tayvan'ı, Penghu'yu ve Liaodong'u Japonya'ya bıraktı	from thence to Ying-kow … The places above named are included in the ceded territory»
 KRONOLOJI_SINIR_NOKTA2	1895-04-17	Şimonoseki Antlaşması: Qing Tayvan'ı, Penghu'yu ve Liaodong'u Japonya'ya bıraktı	açıldı, okundu)
 KRONOLOJI_SINIR_NOKTA2	1896-01-20	İngilizler Kumasi'ye girip Asante Kralı Prempeh I'i teslim aldı; Asante fiilen İngiliz denetimine girdi	«John and Albert Owusu Ansa were among those arrested by Maxwell at Kumasi on 20 January»
 KRONOLOJI_SINIR_NOKTA2	1896-01-20	İngilizler Kumasi'ye girip Asante Kralı Prempeh I'i teslim aldı; Asante fiilen İngiliz denetimine girdi	aynı bölüm: «Asante was not annexed in 1896, though a British Resident remained in Kumasi»
@@ -4751,6 +4771,22 @@ KRONOLOJI_SINIR_NOKTA2	1948-03-27	Kalat Han'ı Ahmed Yar Han, Kalat'ı Pakistan'
 KRONOLOJI_SINIR_NOKTA2	1948-03-27	Kalat Han'ı Ahmed Yar Han, Kalat'ı Pakistan'a bağlayan katılma belgesini imzaladı	ikincil
 KRONOLOJI_SINIR_NOKTA2	1898-06-12	Aguinaldo Kawit'te Filipinler'in bağımsızlığını ilan etti	hakemli/resmî kaynak ham OKUNAMADI (resmî Gazete robots yasağı, Senato PDF'i 403). Gün WebSearch özetlerinde (NHCP Kawit
 KRONOLOJI_SINIR_NOKTA2	1898-06-12	Aguinaldo Kawit'te Filipinler'in bağımsızlığını ilan etti	ham okunmadı)
+KRONOLOJI_SINIR_NOKTA2	1290-05-04	Yuan, Pyongyang ve kuzeybatı şehirlerini Goryeo'ya geri verdi	01.01.2027 okundu): «帝詔，罷東寧府，復歸我西北諸城»
+KRONOLOJI_SINIR_NOKTA2	1290-05-04	Yuan, Pyongyang ve kuzeybatı şehirlerini Goryeo'ya geri verdi	kotobank.jp/word/東寧府 (日本大百科全書) (01.01.2027 okundu): «90年、たび重なる高麗の要請を受け入れた元は当地方を高麗に返還し、東寧府は遼東地方の遼陽に移動した»
+KRONOLOJI_SINIR_NOKTA2	1357-02-25	Jeju Adası Goryeo'ya bağlandı	01.01.2027 okundu): «濟州來降»
+KRONOLOJI_SINIR_NOKTA2	1374-10-04	Choe Yeong, Jeju'daki Moğol çobanların direnişini kırdı	01.01.2027 okundu): «崔瑩領諸軍，至耽羅，奮擊大敗之遂斬賊魁三人…耽羅平»
+KRONOLOJI_SINIR_NOKTA2	1592-07-09	Japon ordusu Pyongyang'ı aldı	kotobank.jp/word/文禄慶長の役 (改訂新版 世界大百科事典) (01.01.2027 okundu): «5月初めには漢城…を，6月には平壌や咸鏡道を占領した»
+KRONOLOJI_SINIR_NOKTA2	1593-02-08	Ming ve Joseon orduları Pyongyang'ı geri aldı	01.01.2027 okundu): «六日，次平壤…十九日，如柏遂復開城»
+KRONOLOJI_SINIR_NOKTA2	1419-01-01	Joseon, korsan yatağı saydığı Tsuşima'ya çıkarma yaptı	kotobank.jp/word/応永の外寇 (改訂新版 世界大百科事典) (01.01.2027 okundu): «この年6月，兵船227隻，軍兵1万7285人からなる大軍が…対馬島に殺到した»
+KRONOLOJI_SINIR_NOKTA2	1627-02-23	Mançular Joseon'a ilk kez saldırdı	01.01.2027 okundu): «天聰元年春正月丙子，命二貝勒阿敏…率兵征朝鮮»
+KRONOLOJI_SINIR_NOKTA2	1627-02-23	Mançular Joseon'a ilk kez saldırdı	kotobank.jp/word/丙子胡乱 (01.01.2027 okundu): «27年朝鮮に侵入した。…このとき朝鮮は後金と兄弟の約を結んで事なきを得た»
+KRONOLOJI_SINIR_NOKTA2	1637-02-24	Joseon kralı Injo, Samjeondo'da Qing'e boyun eğdi	01.01.2027 okundu): «庚午，朝鮮國王李倧率其子…朝服出降於漢江東岸三田渡，獻明所給敕印»
+KRONOLOJI_SINIR_NOKTA2	1876-02-26	Ganghwa Antlaşması Joseon'u dışa açtı	kotobank.jp/word/日朝修好条規 (改訂新版 世界大百科事典) (01.01.2027 okundu): «1876年2月26日に，朝鮮の江華府で結ばれた»
+KRONOLOJI_SINIR_NOKTA2	1905-11-17	Kore Japonya'nın himayesine girdi	kotobank.jp/word/日韓保護条約 (改訂新版 世界大百科事典) (01.01.2027 okundu): «1905年11月17日に締結した条約…この条約によって韓国は日本の〈保護国〉とされ»
+KRONOLOJI_SINIR_NOKTA2	1868-05-03	Edo Kalesi savaşsız teslim edildi, Tokugawa yönetimi bitti	kotobank.jp/word/江戸開城 (改訂新版 世界大百科事典) (01.01.2027 okundu): «4月11日，江戸城は開城し，21日，大総督宮…が入城し，接収を完了した»
+KRONOLOJI_SINIR_NOKTA2	1868-05-03	Edo Kalesi savaşsız teslim edildi, Tokugawa yönetimi bitti	01.01.2027): 慶応4年4月11日 = 1868-05-03
+KRONOLOJI_SINIR_NOKTA2	1868-05-03	Edo Kalesi savaşsız teslim edildi, Tokugawa yönetimi bitti	kotobank.jp/word/奥羽越列藩同盟 (日本大百科全書) (01.01.2027 okundu): «9月に入ると仙台、会津が降伏し、列藩同盟は名実ともに崩壊した»
+KRONOLOJI_SINIR_NOKTA2	1868-05-03	Edo Kalesi savaşsız teslim edildi, Tokugawa yönetimi bitti	kotobank.jp/word/戊辰戦争 (共同通信ニュース用語解説): «翌69年、北海道・函館の五稜郭に立てこもっていた榎本武揚率いる旧幕府軍が降伏し、終結した»
 KRONOLOJI_SINIR_NOKTA3	1276-11-21	Viyana Baris'i ile Bohemya Krali II. Ottokar Avusturya'yi birakti; Wiener Neustadt Avusturya Dukaligi'nden Kutsal Roma / Almanya'ya (Kral I. Rudolf) gecti.	gun: Almanca kaynak ozeti, dogrudan sayfa cekimiyle dogrulanmadi
 KRONOLOJI_SINIR_NOKTA3	1840-11-19	Taberiye Osmanlı idaresine döndü	gezi-arap6 30.12.2026
 KRONOLOJI_SINIR_NOKTA3	1801-04-12	Ranjit Singh Lahor'da Maharaca ilan edildi; Sih misl'leri konfederasyonu Sih İmparatorluğu'na dönüştü.	gün 11/12 okunaksız)
@@ -5416,9 +5452,6 @@ KRONOLOJI_SINIR_ONCE1281_GERIYE	1946-06-18	Mazara del Vallo: İtalya Cumhuriyeti
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1946-06-18	Mazara del Vallo: İtalya Cumhuriyeti hâkimiyeti başladı	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1422-01-01	Meaux: Fransa Krallığı → İngiltere Krallığı	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1439-01-01	Meaux: İngiltere Krallığı → Fransa Krallığı	VERI-MS1-1281
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1435-01-01	Auxerre: Burgonya Dükalığı (Valois) hâkimiyeti başladı	1477 = Fransa Tacı’na geçiş yılı.
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1435-01-01	Auxerre: Burgonya Dükalığı (Valois) hâkimiyeti başladı	VERI-MS1-1281
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1477-01-01	Auxerre: Burgonya Dükalığı (Valois) → Fransa Krallığı	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1331-01-01	Laon: Fransa Krallığı hâkimiyeti başladı	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1173-01-01	Senlis: fransa krallığı hâkimiyeti başladı (öncesi kaynakta belirsiz)	«ripresa e restituita al re definitivamente nel 1429». BEYANLI: 1413-1429 Burgonya/Orléans el değiştirmesi aynı krallık 
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1173-01-01	Senlis: fransa krallığı hâkimiyeti başladı (öncesi kaynakta belirsiz)	VERI-MS1-1281
@@ -6930,7 +6963,8 @@ OLAYLAR_EK8	1916-12-06	Bükreş düştü; İttifak işgali başladı	kitap okunm
 OLAYLAR_EK8	1918-11-11	Alman kuvvetleri mütareke üzerine Eflak'ı boşalttı	kitap okunmadı, SCIA 2024 tanıtımı)
 OLAYLAR_FRANSA_KONTROL_1027	1481-12-11	III. Charles'ın ölümüyle Provence, vasiyeti uyarınca Fransa kralı XI. Louis'ye geçti: Aix-en-Provence, Marsilya, Arles, Toulon	drouot.com 19722743 (vasiyet 10 Aralık 1481, Marsilya)
 OLAYLAR_FRANSA_KONTROL_1027	1552-01-01	II. Henri'nin Üç Piskoposluk seferi: Toul Fransa'ya katıldı	ortaçağ boyunca imparatorluğa bağlı piskoposlar)
-OLAYLAR_FRANSA_KONTROL_1027	1305-01-01	Flandre kontu Valon Flandre'ı (Lille, Douai, Béthune) Fransa kralı IV. Philippe'e bıraktı: Lille	«La cessione fu definitiva solo nel 1320»
+OLAYLAR_FRANSA_KONTROL_1027	1305-06-23	Athis-sur-Orge Antlaşması: Lille, Douai ve Béthune rehin olarak Fransa kralına kaldı	«La cessione fu definitiva solo nel 1320»
+OLAYLAR_FRANSA_KONTROL_1027	1305-06-23	Athis-sur-Orge Antlaşması: Lille, Douai ve Béthune rehin olarak Fransa kralına kaldı	«le roi retiendra en gage les châtellenies de Lille, de Douai, de Béthune»
 OLAYLAR_FRANSA_KONTROL_1027	1360-10-24	Calais Antlaşması: Brétigny şartları onaylandı, Poitou ve Aquitaine İngiltere'ye devredildi: Poitiers	devredilen bölgeler listesi
 OLAYLAR_FRANSA_KONTROL_1027	1322-01-03	V. Philippe öldü; IV. Charles Fransa kralı oldu	'Charles IV.' (1322 başı)
 OLAYLAR_FRANSA_KONTROL_1027	1918-11-17	Fransız birlikleri Mulhouse'a girdi: Alsace'ın dönüşü başladı	arama özeti)
@@ -6938,6 +6972,8 @@ OLAYLAR_FRANSA_KONTROL_1027	1798-03-15	Mulhouse Cumhuriyeti Fransa Cumhuriyeti'n
 OLAYLAR_FRANSA_KONTROL_1027	1798-03-15	Mulhouse Cumhuriyeti Fransa Cumhuriyeti'ne katıldı (Réunion)	«Dopo la pace di Basilea (1795) Mulhouse volontariamente si unì alla Francia»
 OLAYLAR_FRANSA_KONTROL_1027	1861-02-02	Fransa-Monako antlaşması: Monako, Menton (ve Roquebrune) üzerindeki haklarından 4 milyon frank karşılığı vazgeçti; Menton Fransa'ya geçti	yalnız yıl)
 OLAYLAR_FRANSA_KONTROL_1027	1861-02-02	Fransa-Monako antlaşması: Monako, Menton (ve Roquebrune) üzerindeki haklarından 4 milyon frank karşılığı vazgeçti; Menton Fransa'ya geçti	gün 2 Şubat 1861 Fransa-Monako antlaşması
+OLAYLAR_FRANSA_KONTROL_1027	1435-09-21	Arras Antlaşması: Somme kentleri, Mâcon ve Auxerre Burgonya'ya bırakıldı	1477 = Fransa Tacı’na geçiş yılı.
+OLAYLAR_FRANSA_KONTROL_1027	1435-09-21	Arras Antlaşması: Somme kentleri, Mâcon ve Auxerre Burgonya'ya bırakıldı	VERI-MS1-1281
 OLAYLAR_FRANSA_KONTROL_1027	1795-07-22	Basel Antlaşması: İspanya Hispaniola'nın doğusunu (Santo Domingo) Fransa'ya bıraktı: Santo Domingo	standart akademik kaynak
 OLAYLAR_GEZGINLER	0414-01-01	Faxian Seylan ve Java üzerinden Çin kıyısına dönüyor	kapanış 'fifteen years in all'
 OLAYLAR_GEZGINLER	0629-01-01	Xuanzang güzergâhı (Taksila – Keşmir – Poonch – Rajauri – Jalandhar – Kullu – Mathura – Thanesar – Kannauj)	'güneybatıya … Punach', 'güneydoğuya … Rajapuri', 'güneydoğuya … Takka')
@@ -7271,12 +7307,13 @@ OLAYLAR_MISIR1801	1801-06-27	Kahire'nin Fransızlardan teslim alınması — Bel
 OLAYLAR_MISIR1801	1801-08-31	İskenderiye'nin Fransızlardan teslim alınması — Menou'nun kapitülasyonu	21 août (3 fructidor): « Les Anglais prennent le fort du Marabout, près d'Alexandrie. »
 OLAYLAR_MISIR1801	1801-08-31	İskenderiye'nin Fransızlardan teslim alınması — Menou'nun kapitülasyonu	31 août (13 fructidor): « À Alexandrie, Menou signe la capitulation de l'armée d'Orient. »
 OLAYLAR_MISIR1801	1801-08-31	İskenderiye'nin Fransızlardan teslim alınması — Menou'nun kapitülasyonu	2 septembre (15 fructidor): « Début du rapatriement en France de l'armée d'Orient. »
-OLAYLAR_MOGOLISTAN1115	1691-05-29	Dolon Nor toplantısı: Halha hanları Kangxi'ye bağlandı; Kuzey Yuan (Halha) toprakları Qing'e geçti	«丁亥、上命土謝圖汗、澤卜尊丹巴胡土克圖進行幄朝見»
-OLAYLAR_MOGOLISTAN1115	1691-05-29	Dolon Nor toplantısı: Halha hanları Kangxi'ye bağlandı; Kuzey Yuan (Halha) toprakları Qing'e geçti	hassasiyet: GÜN (Gregoryen çeviri)
 OLAYLAR_MOGOLISTAN1115	1688-01-01	Galdan Han Halha'yı işgal etti; Erdene Zuu çevresinde Halha hanlıkları dağıldı, Halha beyleri Qing sınırına çekildi	hassasiyet: YIL
 OLAYLAR_MOGOLISTAN1115	1696-06-12	Zuunmod (Jao Modo) Muharebesi: Qing ordusu Galdan'ın Cungar ordusunu bozguna uğrattı	«至是捷報至。果於是日破噶爾丹»
 OLAYLAR_MOGOLISTAN1115	1696-06-12	Zuunmod (Jao Modo) Muharebesi: Qing ordusu Galdan'ın Cungar ordusunu bozguna uğrattı	hassasiyet: GÜN (Gregoryen çeviri)
-OLAYLAR_MOGOLISTAN1115B	1691-05-30	Qing Halha yedi hoşununu 49 Moğol bayrağıyla aynı düzene aldı: Halha han, vang, beyle ve zasaklarla Qing idaresine bağlandı	hassasiyet: GÜN (Gregoryen çeviri)
+OLAYLAR_MOGOLISTAN1115B	1691-05-30	Dolon Nor toplantısı: Halha hanları Qing'e bağlandı	01.01.2027 okundu): «喀爾喀為噶爾丹攻破，徙近邊內»
+OLAYLAR_MOGOLISTAN1115B	1691-05-30	Dolon Nor toplantısı: Halha hanları Qing'e bağlandı	hassasiyet: GÜN (Gregoryen çeviri)
+OLAYLAR_MOGOLISTAN1115B	1691-05-30	Dolon Nor toplantısı: Halha hanları Qing'e bağlandı	«丁亥、上命土謝圖汗、澤卜尊丹巴胡土克圖進行幄朝見»
+OLAYLAR_MOGOLISTAN1115B	1691-05-30	Dolon Nor toplantısı: Halha hanları Qing'e bağlandı	hassasiyet: GÜN (Gregoryen çeviri)
 OLAYLAR_MOGOLISTAN1115B	1635-07-11	Çahar Hanlığı'nın son hanı Ejei, annesiyle Qing'e teslim oldu; Ligdan'ın hanlığı sona erdi	hassasiyet: GÜN (Gregoryen çeviri)
 OLAYLAR_NAPOLYON_ITALYA_1028	1797-05-12	Venedik Cumhuriyeti sona erdi: Büyük Konsey kendini feshetti	künye venedik (devletler.js, son 1797-05-12
 OLAYLAR_NAPOLYON_ITALYA_1028	1797-05-12	Venedik Cumhuriyeti sona erdi: Büyük Konsey kendini feshetti	kronoloji_venedik.js)
