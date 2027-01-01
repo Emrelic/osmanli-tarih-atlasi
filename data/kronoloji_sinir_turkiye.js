@@ -17,8 +17,8 @@ window.KRONOLOJI_SINIR_TURKIYE = [
 { kimlik:"m-016740","toprak":true,  t:"1908-10-05", devlet:"bulgaristan-kralligi", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1908-bg-bagimsiz-eski",
   b:"Bulgaristan bağımsızlığını ilan etti — Osmanlı-Bulgar hattı fiilen devletler arası sınır oldu", tur:"bolunme", onem:3, dunya:3, kapsam:"dis", yer_id:"Sofya",
   etiket:["bagimsizlik","sinir","konu-siyasi"],
-  d:"Tâbi Bulgaristan Prensliği bağımsızlığını ilan etti; Prens Ferdinand çar unvanını aldı. Berlin Antlaşması'ndan kalan Osmanlı-Bulgar sınırı yerinde kaldı, ama hat artık iki bağımsız devlet arasında fiilî bir sınırdı. Osmanlı bağımsızlığı henüz tanımamıştı.",
-  kaynak:"TDV bulgaristan (Nazif Kuyucuklu): 'Bulgaristan 5 Ekim 1908 tarihinde bağımsızlığını ilân ettikten sonra'" },
+  d:"Tâbi Bulgaristan Prensliği bağımsızlığını ilan etti; Prens Ferdinand çar unvanını aldı. Berlin Antlaşması'ndan kalan Osmanlı-Bulgar sınırı yerinde kaldı, ama hat fiilen iki devlet arasındaki sınıra dönüştü. Osmanlı Devleti bağımsızlığı 19 Nisan 1909'da tanıdı.",
+  kaynak:"TDV bulgaristan (Nazif Kuyucuklu): 'Bulgaristan 5 Ekim 1908 tarihinde bağımsızlığını ilân ettikten sonra'", ic_not:"BULGARTABI-0101: tanıma günü eklendi." },
 
 
 

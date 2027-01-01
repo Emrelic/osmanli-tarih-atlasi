@@ -188,8 +188,8 @@ window.KRONOLOJI_SINIR_KOMSU = [
 { kimlik:"m-016741","toprak":true,  t:"1908-10-05", devlet:"bulgaristan-kralligi", devletler:["bulgaristan-kralligi","romanya-kralligi"], sinir_id:"g3-bg-ro-dobruca-p4",
   b:"Bulgaristan bağımsızlığını ilan etti — Romanya ile sınırı artık bağımsız krallığın sınırı", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Sofya",
   etiket:["sinir","konu-siyasi","bulgaristan-kralligi","romanya-kralligi","bagimsizlik"],
-  d:"Bulgaristan 5 Ekim 1908'de bağımsızlığını ilan etti ve hükümdarı çar unvanını aldı. Berlin'den beri Osmanlı'ya tâbi bir prenslik olan devletin Romanya ile Tuna ve Dobruca sınırı değişmeden bağımsız krallığın sınırı oldu.",
-  kaynak:"TDV bulgaristan ('Bulgaristan 5 Ekim 1908 tarihinde bağımsızlığını ilân ettikten sonra') · IBS No. 53" },
+  d:"Bulgaristan 5 Ekim 1908'de bağımsızlığını ilan etti ve hükümdarı çar unvanını aldı. Berlin'den beri Osmanlı'ya tâbi bir prenslik olan devletin Romanya ile Tuna ve Dobruca sınırı değişmedi. Osmanlı Devleti bağımsızlığı 19 Nisan 1909'da tanıdı.",
+  kaynak:"TDV bulgaristan ('Bulgaristan 5 Ekim 1908 tarihinde bağımsızlığını ilân ettikten sonra') · IBS No. 53", ic_not:"BULGARTABI-0101: tanıma günü eklendi." },
 
 { kimlik:"m-016921", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `bulgaristan`: '10 Ağustos 1913: Bükreş Barış Antlaşması imzalandı; Güney Dobruca Romanya'ya bırakıldı.' — kronoloji_sirbistan.js (1913-08-10, dunya:3).","toprak":true,  t:"1913-08-10", devlet:"romanya-kralligi", devletler:["romanya-kralligi","bulgaristan-kralligi"], sinir_id:"g3-bg-ro-dobruca-p4",
   b:"Bükreş Antlaşması: Güney Dobruca Romanya'ya geçti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Hacıoğlupazarcığı (Dobrich)",

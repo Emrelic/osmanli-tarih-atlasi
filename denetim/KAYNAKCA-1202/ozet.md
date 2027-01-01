@@ -2,20 +2,20 @@
 
 ```
 {
- "toplam": 21997,
+ "toplam": 22013,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 87,
  "guvensiz": 55,
- "taninmayan": 3891,
- "guvenli": 13489,
- "ikincil": 4473,
+ "taninmayan": 3906,
+ "guvenli": 13488,
+ "ikincil": 4475,
  "kaynakliMadde": 0,
- "madde": 21767,
- "kaynak": 18562,
+ "madde": 21783,
+ "kaynak": 18585,
  "hashCarpisma": 1,
- "cipak": 971,
+ "cipak": 973,
  "tdv": 1567,
  "okunmadi": 232,
  "kaynaksizBorc": 204
@@ -47,5 +47,5 @@ En çok geçen 25 kaynak:
 21. TDV İslâm Ansiklopedisi, «yemen» — 59 parça
 22. Britannica, «History of China: The Sui dynasty» — 57 parça
 23. TDV İslâm Ansiklopedisi, «eyyubiler» — 56 parça
-24. TDV İslâm Ansiklopedisi, «bosna-hersek» — 50 parça
+24. TDV İslâm Ansiklopedisi, «bosna-hersek» — 49 parça
 25. TDV İslâm Ansiklopedisi, «cezayir» — 49 parça

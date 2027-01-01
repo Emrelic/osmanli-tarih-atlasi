@@ -1253,16 +1253,24 @@ window.DEVLETLER = [
 
 { id:"sirbistan-prensligi", ad:"Sırbistan Prensliği", tur:"prenslik", bolge:"balkanlar",
   f:"1804-02-14", t:"1882-03-06", baskent:"Belgrad", harita:"sirbistan",
-  tabi:[{f:"1817-01-01", t:"1878-07-13", ust:"osmanli"}],
-  ozet:"Sırp devlet sürekliliğinin bir evresi (ülke sürekliliği): 1804 Karacorce isyanı, 1830 özerklik fermanı ve 1878 Berlin Kongresi bağımsızlığıyla ilerledi; 1882'de krallığa dönüştü.",
+  tabi:[{f:"1830-10-17", t:"1878-07-13", ust:"osmanli"}],
+  ic_not_f:"SIRPISYAN-0101: 1804-1813 isyan yönetimidir, haritada yalnız işgal taramasıyla görünür. Sahiplik (tâbi prenslik) 17 Ekim 1830 fermanıyla başlar; 1815 düzenlemesi sözlüydü.",
+  ozet:"1804'te Kara Yorgi'nin başlattığı isyanla doğdu; isyan yönetimi 1813'te bastırıldı. 1815 isyanından sonra Miloş Obrenoviç başknez olarak tanındı. Ekim 1830 fermanı Sırbistan'ı Osmanlı Devleti'ne bağlı özerk bir prenslik yaptı, 1878 Berlin Kongresi bağımsızlığını tanıdı; 1882'de krallığa dönüştü.",
   kaynak:"sirbistan",
+  ad_donem:[
+    { f:"1804-02-14", t:"1813-10-07", ad:"Sırp isyan yönetimi", kaynak:"G. Yakschitch, L’Europe et la résurrection de la Serbie (1907; archive.org IA41552823_0002, okundu 01.01.2027), s. 47-313: isyancıların yönetimi, 1805'te kurulan Senato ve Kara Yorgi; prenslik 1830'da başlar" }
+  ], ad_donem_not:"BEYAN: «Sırp isyan yönetimi» tanımlayıcı addır, resmî ad değildir; 1804-1813 resmî adı okunmadı.",
   kronoloji:[
   ]
 },
 { id:"yunanistan", ad:"Yunanistan Krallığı", tur:"krallik", bolge:"balkanlar",
-  f:"1821-03-25", t:"1973-06-01", ic_not_t:"pencere ucu, ölçüm değil (D210): devlet 1945 ufkundan sonra da sürdü — bugün de mevcut", baskent:"Nafplion → Atina", harita:"yunanistan",
-  ozet:"Mora isyanıyla başlayıp Londra Protokolü'yle bağımsızlığa ulaşan, sonraki yüzyılda Osmanlı'dan toprak almaya devam eden devlet. (1945 ufkundan sonra da sürdü — t: pencere ucu. Künye ÜLKE sürekliliğidir: 25 Mart 1924 cumhuriyet, 1935 krallığın iadesi — TDV yunanistan.)",
+  f:"1821-04-02", ic_not_f:"YUNANISYAN-0101: 1821-03-25 → 1821-04-02. 25 Mart Jülyen anma günüdür; ilk silahlı eylem Kalavrita’da 2 Nisan (Gregoryen), m-014882. 24 Nisan 1830’a dek isyan yönetimidir, haritada yalnız işgal taramasıyla görünür; sahiplik Bâbıâli’nin kabulüyle başlar (m-972848).", t:"1973-06-01", ic_not_t:"pencere ucu, ölçüm değil (D210): devlet 1945 ufkundan sonra da sürdü — bugün de mevcut", baskent:"Nafplion → Atina", harita:"yunanistan",
+  ozet:"1821 Mora isyanıyla doğan, 1830 Londra Protokolü'yle bağımsız olan ve aynı yıl 24 Nisan'da Osmanlı Devleti'nce tanınan, sonraki yüzyılda Osmanlı'dan toprak almaya devam eden devlet. (1945 ufkundan sonra da sürdü — t: pencere ucu. Künye ÜLKE sürekliliğidir: 25 Mart 1924 cumhuriyet, 1935 krallığın iadesi — TDV yunanistan.)",
   kaynak:"yunanistan",
+  ad_donem:[
+    { f:"1821-04-02", t:"1822-01-13", ad:"Yunan isyan yönetimi", kaynak:"G. Finlay, History of the Greek Revolution I (1861; archive.org historyofgreekre01finl, okundu 01.01.2027), s. 295-298: merkezî hükûmeti kuran Epidavros anayasası 13 Ocak 1822'de ilan edildi; önce yerel senatolar vardı" },
+    { f:"1822-01-13", t:"1832-05-07", ad:"Yunan Devleti", kaynak:"W. A. Phillips, The War of Greek Independence (1897; archive.org warofgreekindepe00phil, okundu 01.01.2027): «in the name of the Greek State» (1824-25 yönetimi için); T. E. Holland, The European Concert in the Eastern Question (1885; okundu 01.01.2027), bölüm 2: belgelerde «Greek State», 7 Mayıs 1832 sözleşmesinde Otto'ya «King of Greece» unvanı" }
+  ], ad_donem_not:"Krallık adı 7 Mayıs 1832'den önce anakronizmdir; «Yunan isyan yönetimi» ve «Yunan Devleti» tanımlayıcı adlardır, resmî ad değildir; 1822-1832 resmî adı okunmadı. Phillips'in «Greek State» sözü yazarın anlatımıdır.",
   kronoloji:[
     { kimlik:"m-027127", odak_yer:["Atina"], t:"1821-04-02", tur:"isyan", b:"Mora İsyanı başladı", kaynak:"Encyclopaedia Britannica, 11. baskı (1911), madde: Greece, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Greece (19.12.2026 okundu). Kaynağın verdiği: 1821 (Yunan ayaklanması başladı) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Larousse «Grèce : histoire de la Grèce moderne» (yalnız Mart 1821 çağrısı) arandı, gün bulunamadı", ic_not:"TDV teyit 30.12.2026 (KASA okudu): mora, yunanistan — 1821 (yıl)" },
     { kimlik:"m-029382", odak_yer:["Atina"], t:"1924-03-25", tur:"siyaset", b:"Cumhuriyet ilan edildi (II. Yunan Cumhuriyeti)", kaynak:"TDV: yunanistan (özet, alıntı değil): 25 Mart 1924" },
@@ -1288,10 +1296,13 @@ window.DEVLETLER = [
   ]
 },
 { id:"bulgaristan-prensligi", ad:"Bulgaristan Prensliği", tur:"prenslik", bolge:"balkanlar",
-  f:"1878-07-13", t:"1908-10-05", baskent:"Sofya", harita:"bulgaristan",
-  tabi:[{f:"1878-07-13", t:"1908-10-05", ust:"osmanli"}],
-  ozet:"Bulgar devlet sürekliliğinin bir evresi (ülke sürekliliği): 93 Harbi sonrası Berlin Antlaşması'yla özerk prenslik doğdu, 5 Ekim 1908'de bağımsızlığını ilan etti.",
+  f:"1878-07-13", t:"1909-04-19", ic_not_t:"BULGARTABI-0101: 1908-10-05 → 1909-04-19; bağımsızlık 5 Ekim 1908’de tek taraflı ilan edildi, tâbilik Osmanlı tanımasıyla bitti (Miller 1923, s. 485; Marriott 1917, s. 372; İstanbul Protokolü 6/19 Nisan 1909).", baskent:"Sofya", harita:"bulgaristan",
+  tabi:[{f:"1878-07-13", t:"1909-04-19", ust:"osmanli"}],
+  ozet:"Bulgar devlet sürekliliğinin bir evresi (ülke sürekliliği): 93 Harbi sonrası Berlin Antlaşması'yla özerk prenslik doğdu, 5 Ekim 1908'de bağımsızlığını ilan etti. Osmanlı Devleti bu bağımsızlığı 19 Nisan 1909'da tanıdı.",
   kaynak:"bulgaristan",
+  ad_donem:[
+    { f:"1908-10-05", t:"1909-04-19", ad:"Bulgaristan Krallığı", kaynak:"Ferdinand 5 Ekim 1908'de bağımsızlığı ve çar unvanını ilan etti (m-016743, m-016739 kaynakları); Osmanlı tanıması 19 Nisan 1909: W. Miller, The Ottoman Empire and its Successors 1801-1922 (1923; archive.org ottomanempireitsmill, okundu 01.01.2027), s. 485: «On April 19 the Porte recognised “the new political situation” of the kingdom»" }
+  ],
   kronoloji:[
     { kimlik:"m-028178", odak_yer:["Tırnova"], t:"1883-01-01", tur:"siyaset", b:"Tırnova Anayasası Tsankov ile muhafazakârlar arasındaki anlaşmayla esas olarak yeniden yürürlüğe girdi.", ic_not_b:"(gün bilinmiyor)", kaynak:"Library of Congress Country Studies, Bulgaria, https://countrystudies.us/bulgaria/11.htm" },
     { kimlik:"m-028254", odak_yer:["Sofya"], t:"1885-11-14", tur:"savas", b:"Sırbistan'ın saldırısıyla Sırp-Bulgar Savaşı başladı (14-28 Kasım 1885)", kaynak:"Radio Bulgaria (BNR), Unification of Bulgaria, https://old-news.bnr.bg/en/post/101014831/unification-of-bulgaria-a-real-historical-legend", ic_not:"TOPLUKURAL-0101: savaşın sonucu başlıktan çıkarıldı." },
@@ -1310,8 +1321,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"bosna-isgal", ad:"Bosna-Hersek (Avusturya İşgali)", tur:"gecici-isgal", bolge:"balkanlar",
-  f:"1878-07-13", t:"1908-10-06", baskent:"Saraybosna",
-  ozet:"Berlin Kongresi'nin Osmanlı'ya nominal egemenlik bırakıp Avusturya'ya idareyi verdiği geçiş dönemi; 1908'de kesin ilhakla sona erdi.",
+  f:"1878-07-13", t:"1909-02-26", ic_not_t:"BOSNATANIMA-0101: 1908-10-06 → 1909-02-26; ilhak 5 Ekim 1908’de ilan edildi, Osmanlı Devleti 26 Şubat 1909 protokolüyle tanıdı (Miller 1923, s. 483; Gönenç Öz 2021).", baskent:"Saraybosna",
+  ozet:"Berlin Kongresi'nin Osmanlı'ya nominal egemenlik bırakıp Avusturya'ya idareyi verdiği geçiş dönemi; 5 Ekim 1908'de ilhak ilan edildi, Osmanlı Devleti ilhakı 26 Şubat 1909'da tanıdı.",
   kaynak:"bosna-hersek",
   kronoloji:[
     { kimlik:"m-028573", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV: bosna-hersek — \"1899’da Mostar müftüsü Ali Fehmi Câbiç liderliğinde, Bosna-Hersek’teki bütün müslümanlar için dinî sahada ve eğitimde otonomi verilmesi yolunda kararlı bir mücadele başlatıldı.\". Gün YOK, YYYY-01-01 kaba.", odak_yer:["Saraybosna"], t:"1899-01-01", tur:"siyaset", b:"Müftü Ali Fehmi Câbiç liderliğinde, Avusturya-Macaristan idaresine karşı dinî özerklik (millet sistemi hakları) için bir mücadele başlatıldı", kaynak:"TDV: bosna-hersek — \"1899’da Mostar müftüsü Ali Fehmi Câbiç liderliğinde, Bosna-Hersek’teki bütün müslümanlar için dinî sahada ve eğitimde otonomi verilmesi yolunda kararlı bir mücadele başlatıldı.\"." },
@@ -1427,7 +1438,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"bulgaristan-kralligi", ad:"Bulgaristan Krallığı (Çarlık)", tur:"krallik", bolge:"balkanlar",
-  f:"1908-10-05", t:"1946-09-15", ic_not_t:"OH bulgaria: 15 Eylül 1946 Halk Cumhuriyeti ilanı · TDV bulgaristan: 8 Eylül 1946 halk oylaması (ÇELİŞKİ DEĞİL: oylama 8, ilan 15)", baskent:"Sofya", harita:"bulgaristan",
+  f:"1908-10-05", ic_not_f:"BULGARTABI-0101: künye ilan gününde başlar; haritada sahiplik Osmanlı tanımasıyla, 19 Nisan 1909’da başlar (m-016758). Arada tâbi prenslik künyesi görünür.", t:"1946-09-15", ic_not_t:"OH bulgaria: 15 Eylül 1946 Halk Cumhuriyeti ilanı · TDV bulgaristan: 8 Eylül 1946 halk oylaması (ÇELİŞKİ DEĞİL: oylama 8, ilan 15)", baskent:"Sofya", harita:"bulgaristan",
   ozet:"Bulgaristan Prensliği'nin (bkz. [[bulgaristan-prensligi]]) bağımsızlığını ilan edip Çar unvanı almasıyla doğan krallık. (15 Eylül 1946'da Halk Cumhuriyeti ilanıyla monarşi sona erdi — OH bulgaria; halk oylaması 8 Eylül — TDV bulgaristan.)",
   kaynak:"bulgaristan",
   kronoloji:[

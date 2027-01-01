@@ -696,10 +696,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa, İngiltere ve Rusya'nın birleşik donanması, Yunan bağımsızlık ayaklanmasını bastırmaya çalışan Osmanlı-Mısır donanmasını Navarin Körfezi'nde imha etti. TDV maddesinde de anılan bu müdahale, Fransa'nın Osmanlı'ya karşı ilk kez doğrudan silahlı harekâta katıldığı andır.",
   kaynak:"TDV `fransa` maddesi (canlı) — 1827 (Navarin): müttefik donanmasının Osmanlı donanmasını yakması", yer_kon:[36.91,21.68] },
 
-{ kimlik:"m-015053","toprak":true,  t:"1829-04-24", b:"Yunanistan bağımsızlığının Bâbıâli'ye kabul ettirilmesi", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis", yer_id:"İstanbul",
-  etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
-  d:"Fransa'nın da içinde bulunduğu büyük güçler baskısıyla Osmanlı, Yunan bağımsızlığını fiilen kabul etmek zorunda kaldı. TDV maddesi bu tarihi Fransa-Osmanlı ilişkilerinin gerginleştiği bir dönüm noktası olarak kaydeder.",
-  kaynak:"TDV `fransa` maddesi (canlı) — \"Müttefik devletler Londra’da imzaladıkları yeni bir protokolle bağımsız Yunanistan’ın sınırlarını belirlediler; bu karar 24 Nisan 1829’da Bâbıâli’ye zorla kabul ettirildi.\"" },
 
 { kimlik:"m-015086","toprak":true,  t:"1830-06-14", b:"Fransa'nın Cezayir'i işgali", tur:"isgal", onem:5, dunya:4, kapsam:"dis", yer_id:"Cezayir",
   etiket:["isgal","toprak-kazanc","askeri","konu-askeri"],

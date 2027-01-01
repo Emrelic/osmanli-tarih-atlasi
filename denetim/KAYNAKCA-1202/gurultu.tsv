@@ -250,7 +250,6 @@ KRONOLOJI_BALKAN	1450-01-01	Gümüş madenciliği ve Dubrovnik ticareti — kral
 KRONOLOJI_BALKAN	1459-01-01	Bosna Kilisesi'nin tasfiyesi — Papalık baskısıyla zorunlu ihtida	standart akademik kaynak (Paweł Cholewicki, akademik makale, 1459 Purge).
 KRONOLOJI_BALKAN	1821-04-22	Patrik V. Grigorios'un idamı	dayanak: standart akademik kaynak (Cambridge Core, Byzantine and Modern Greek Studies).
 KRONOLOJI_BALKAN	1822-04-02	Sakız katliamı	dayanak: standart akademik kaynak (başlangıç ~2 Nisan 1822, kesin gün kaynaklar arası değişir).
-KRONOLOJI_BALKAN	1832-07-21	İstanbul Antlaşması — Arta-Volos sınırının çizilmesi	dayanak: standart akademik kaynak.
 KRONOLOJI_BALKAN	1833-02-06	Otto'nun Yunanistan'a gelişi	dayanak: standart akademik kaynak (Royal Museums Greenwich arşiv kaydı).
 KRONOLOJI_BALKAN	1833-07-25	Yunan Kilisesi'nin özerkliğini ilan etmesi	dayanak: standart akademik kaynak.
 KRONOLOJI_BALKAN	1837-05-15	Atina Üniversitesi'nin kuruluşu	gün kaynakta okunmadı — atlas günü teyitsiz]
@@ -1574,7 +1573,6 @@ KRONOLOJI_FRANSA	1598-04-13	Nantes Fermanı — Din Savaşları'nın hukuken son
 KRONOLOJI_FRANSA	1648-01-30	Fronde isyanının başlaması	standart ders kitabı bilgisi (bu madde için kaynak doğrudan görülmedi)
 KRONOLOJI_FRANSA	1804-12-02	Napolyon Notre-Dame'da taç giydi	taç giyme günü 2 Aralık teyitsiz]
 KRONOLOJI_FRANSA	1806-08-06	Kutsal Roma-Germen İmparatorluğu'nun sona ermesi	standart ders kitabı bilgisi
-KRONOLOJI_FRANSA	1829-04-24	Yunanistan bağımsızlığının Bâbıâli'ye kabul ettirilmesi	bu karar 24 Nisan 1829’da Bâbıâli’ye zorla kabul ettirildi."
 KRONOLOJI_FRANSA	1854-03-27	Fransa Rusya'ya savaş ilan etti — Kırım Savaşı'na Osmanlı yanında giriş	Dikkat: eski kaynak alanındaki tırnaklı TDV cümlesi TDV'de BİREBİR YOK, kaldırıldı
 KRONOLOJI_FRANSA	1882-03-28	Jules Ferry Yasası — ilköğretim zorunlu ve laik oldu	parasızlık Loi du 16 juin 1881
 KRONOLOJI_FRANSA	1889-05-06	Eyfel Kulesi'nin açılışı	standart ders kitabı bilgisi (bu madde için kaynak doğrudan görülmedi)
@@ -4765,6 +4763,7 @@ KRONOLOJI_SIRBISTAN	1355-12-20	Duşan'ın ani ölümü, imparatorluğun parçala
 KRONOLOJI_SIRBISTAN	1402-01-01	Sırp Despotluğu'nun kuruluşu (Stefan Lazareviç)	yıl-gün verilmiyor [olay teyitli
 KRONOLOJI_SIRBISTAN	1402-01-01	Sırp Despotluğu'nun kuruluşu (Stefan Lazareviç)	tarih teyitsiz]
 KRONOLOJI_SIRBISTAN	1444-08-15	Edirne-Segedin Antlaşması ile Semendire ve despotluk toprakları iade edildi	atlasın sirp-despotlugu kaydı
+KRONOLOJI_SIRBISTAN	1830-10-17	Özerklik fermanı (Hatt-ı Şerif) yayımlandı	tören: G. Yakschitch, L’Europe et la résurrection de la Serbie (1907
 KRONOLOJI_SIRBISTAN	1903-06-11	Mayıs Darbesi — Obrenović hanedanının sonu, Karađorđević'e geçiş	suikast gecenin ilk saatlerinde)
 KRONOLOJI_TIMURLU	1401-06-01	Bağdat'ın ikinci yağması	19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı
 KRONOLOJI_TIMURLU	1420-01-01	Uluğ Bey Rasathanesi'nin inşaatı başladı	standart akademik kronoloji (1420 başlangıç, ~1428 tamamlanma — çoklu akademik özet kaynak)
@@ -5402,6 +5401,7 @@ OLAYLAR_EK10	1499-08-26	İnebahtı'nın teslimi — Korint körfezinin ağzı Ve
 OLAYLAR_EK10	1499-08-26	İnebahtı'nın teslimi — Korint körfezinin ağzı Venedik'ten alınıyor	«1499 yılına kadar hemen hemen bir asır boyunca Venedikliler hâkim oldu»
 OLAYLAR_EK10	1595-08-23	Kalûgerân Muharebesi — Koca Sinan Paşa'nın Eflak seferi	gün: History of Transylvania, c. I (ed. B. Köpeczi, MTA), s. 118
 OLAYLAR_EK10	1912-11-05	Albay Mitov Ustrumca'da sıkıyönetim ilân etti	'1913’ten 1919 yılına kadar … Bulgaristan Devleti’ne katıldı'
+OLAYLAR_EK10	1807-02-07	Böğürdelen Kalesi’nin Kara Yorgi’ye teslimi	1867)
 OLAYLAR_EK10	1879-07-28	Rus ordusu Şarkî Rumeli’den çekildi	okundu 30.12.2026)
 OLAYLAR_EK10	1879-08-04	Son Rus birliği Bulgaristan’dan ayrıldı	okundu 30.12.2026)
 OLAYLAR_EK10	1912-10-28	Nevrokop’un Bulgar işgali	okundu 30.12.2026)
@@ -5627,6 +5627,7 @@ OLAYLAR_EK5	1775-05-07	Bukovina'nın (Kuzey Boğdan) Avusturya'ya terki	ibn.idsi
 OLAYLAR_EK5	1795-09-01	Mühendishâne-i Berrî-i Hümâyun'un açılışı	'5 Zilhicce 1207'de (14 Temmuz 1793) başlanmış ve Safer 1210'da (Eylül 1795) tamamlanmıştır.'
 OLAYLAR_EK5	1795-09-01	Mühendishâne-i Berrî-i Hümâyun'un açılışı	'1210'da (1795) Hasköy'de açılmıştır.' ⇒ kaynak HAZİRAN DEMİYOR
 OLAYLAR_EK5	1795-09-01	Mühendishâne-i Berrî-i Hümâyun'un açılışı	eski t:"1795-06-15" kaynaksızdı
+OLAYLAR_EK5	1804-04-30	Şumadya Sırp isyancıların eline geçti	s. 35-36: Yagodina
 OLAYLAR_EK5	1869-11-17	Süveyş Kanalı'nın açılışı: Mısır üzerinden Hint yolunun kısalması	el-kitabi
 OLAYLAR_EK5	1869-11-17	Süveyş Kanalı'nın açılışı: Mısır üzerinden Hint yolunun kısalması	standart ders kitabı bilgisi (bu madde için kaynak doğrudan görülmedi)
 OLAYLAR_EK5	1878-03-03	Ayastefanos Antlaşması: Büyük Bulgaristan tasarısı	başlık/gövde düzeltmesi
@@ -5646,6 +5647,8 @@ OLAYLAR_EK5	1180-05-28	II. Kılıcarslan Dorylaion (Eskişehir) ve Kütahya'yı 
 OLAYLAR_EK5	1097-06-19	İznik Bizans'a teslim edildi; Selçuklu merkezi Konya'ya çekildi, Bizans batı Anadolu'yu geri almaya başladı	«İznik»: «şehri ona teslim ettiler (19 Haziran 1097)»
 OLAYLAR_EK5	1097-06-19	İznik Bizans'a teslim edildi; Selçuklu merkezi Konya'ya çekildi, Bizans batı Anadolu'yu geri almaya başladı	«Haçlılar»
 OLAYLAR_EK5	1622-04-23	Hürmüz'ün Portekizlilerden alınması	standart akademik kronoloji, çapraz doğrulama (Hürmüz'ün 23 Nisan 1622'de Safevî-İngiliz ortak seferiyle alınması)
+OLAYLAR_EK5	1806-02-01	Sırp isyancılar Poreç, Paraćin ve Alacahisar’ı aldı	«Crkva Svetog Nikole u Porečkoj Adi», Saopštenja VIII (1969, okundu), s. 226
+OLAYLAR_EK5	1809-08-23	Osmanlı kuvvetleri Pasarofça ve Yagodina’yı geri aldı	«En octobre, le pays était délivré»
 OLAYLAR_EK5	1689-10-21	Avusturya kuvvetleri Priştine'de — Kosova Habsburg eline geçti	okundu), s. 246
 OLAYLAR_EK5	1690-01-02	Kaçanik zaferi — Kosova geri alındı	okundu), s. 246
 OLAYLAR_EK5	1715-09-07	Benefşe'nin (Monemvasia) geri alınışı	okundu 30.12.2026): «am 7. September»
@@ -5654,6 +5657,9 @@ OLAYLAR_EK595	1596-01-01	Safevîler Mâzenderan’ı almaya başladı	başka kay
 OLAYLAR_EK595	1596-01-01	Safevîler Mâzenderan’ı almaya başladı	gün teyitsiz)
 OLAYLAR_EK595	1857-05-02	İran Herat üzerindeki iddiasından vazgeçti	gün Paris Antlaşması'nın onay günüdür
 OLAYLAR_EK595	1857-05-02	İran Herat üzerindeki iddiasından vazgeçti	çekilme günü okunmadı
+OLAYLAR_EK6	1770-04-21	Ruslar Navarin Kalesi’ni aldı	«Наварин» (aynı ansiklopedi, okundu)
+OLAYLAR_EK6	1770-04-21	Ruslar Navarin Kalesi’ni aldı	okundu 01.01.2027), s. 310
+OLAYLAR_EK6	1770-06-01	Ruslar Navarin’i bırakıp Mora’dan çekildi	okundu 01.01.2027), s. 314: mayıs sonunda Elphinstone’un filosu gelince Orlov Navarin’i aceleyle bıraktı
 OLAYLAR_EK6	1806-05-27	Dubrovnik Cumhuriyeti'nin sonu — Fransız işgali	dalmacya (Campo Formio ile Avusturya'ya, 1805'te Fransa'ya)
 OLAYLAR_EK6	1810-07-11	Sohum'un Ruslara kaybı — Doğu Karadeniz kıyısının açılması	önceki kayıt ay düzeyindeydi.
 OLAYLAR_EK6	1821-04-02	Argos'un Rum isyancıların eline geçmesi	birebir okundu, 21 Kasım 2026
@@ -5664,9 +5670,12 @@ OLAYLAR_EK6	1821-05-15	Ahmed Kihaya Argos'ta Tripoliçe Müslümanlarıyla birle
 OLAYLAR_EK6	1821-05-15	Ahmed Kihaya Argos'ta Tripoliçe Müslümanlarıyla birleşip Tripoliçe'ye yürüdü	tek kaynaklı)
 OLAYLAR_EK6	1822-07-24	Dramalı Mahmud Paşa karargâhını Argos'ta kurdu	birebir okundu, 21 Kasım 2026)
 OLAYLAR_EK6	1822-08-06	Dramalı Mahmud Paşa Argos'tan geri çekilmeye başladı	birebir okundu, 21 Kasım 2026)
+OLAYLAR_EK6	1833-04-12	Osmanlı kuvvetleri Eğriboz’dan çekildi — ada (Karistos, Oreoi) Yunan idaresine geçti	devir yılını 1831 verir)
+OLAYLAR_EK6	1833-04-12	Osmanlı kuvvetleri Eğriboz’dan çekildi — ada (Karistos, Oreoi) Yunan idaresine geçti	okundu 01.01.2027), s. 221
 OLAYLAR_EK6	1832-03-01	Annaba'nın (Bône) işgali	d’Armandy 26 Mart’tan sonra otuz denizciyle iç kaleye girip Fransız bayrağını çekti
 OLAYLAR_EK6	1885-01-26	Hartum'un düşüşü — Sudan'ın tamamının kaybı	el-kitabi
 OLAYLAR_EK6	1912-05-04	Rodos'un İtalyan işgali	gün teyitsiz]
+OLAYLAR_EK6	1822-01-26	Gördüs'ün (Korint) Yunan isyancılara geçmesi	«On the 26th of January the Greek troops took possession of the Acrocorinth»
 OLAYLAR_EK6	1821-10-05	Tripoliçe isyancıların eline geçti	çevrimiçi metin cristoraul.org, sayfa numarası yok)
 OLAYLAR_EK6	1822-06-21	Atina Akropolisi isyancılara teslim oldu	çevrimiçi metin cristoraul.org, sayfa numarası yok)
 OLAYLAR_EK6	1828-10-01	Patras hisarı teslim edildi, Osmanlı birlikleri çekildi	çevrimiçi metin cristoraul.org, sayfa numarası yok)
@@ -5684,6 +5693,8 @@ OLAYLAR_EK8	1509-02-03	Diu Deniz Savaşı — Portekiz'in Hint Okyanusu'nda üst
 OLAYLAR_EK8	1554-08-22	Şehrizor'un fethi — Zalm Kalesi'nin alınışı	'…Osman Paşa'nın vefatı üzerine Bağdat beylerbeyi olan Baltacı Mehmed Paşa tarafından zaptedildi (23 Ramazan 961 / 22 Ağ
 OLAYLAR_EK8	1554-08-22	Şehrizor'un fethi — Zalm Kalesi'nin alınışı	'Bölge sancak haline getirilerek Murad Bey'e verildi.'
 OLAYLAR_EK8	1577-03-20	Fizan sancağının Trablusgarp'a bağlanışı — Murzuk ve Sahra kervan kavşağı	hicrî: tabular, Perşembe epoch
+OLAYLAR_EK8	1830-04-24	Bâbıâli Yunanistan’ın bağımsızlığını kabul etti	çekilmenin gecikmesi: Mendelssohn Bartholdy II, s. 220-221
+OLAYLAR_EK8	1830-04-24	Bâbıâli Yunanistan’ın bağımsızlığını kabul etti	okundu 01.01.2027), bölüm 2, dipnot: «the Protocol was accepted by the Porte on 24th April. See Annexes C and F to Proto
 OLAYLAR_EK8	1819-11-01	ʻAi Noa — Hawaii'de geleneksel kapu sisteminin sona erdirilmesi	yeniden okuma 26.11.2026: Marin Oʻahu'da yaşadığı için 7 Kasım kaydı Kailua ziyafetinin günü sayılmadı
 OLAYLAR_EK8	1819-11-01	ʻAi Noa — Hawaii'de geleneksel kapu sisteminin sona erdirilmesi	'ʻai noa'nın tam günü kaynakta açıkça yazılı DEĞİL, yalnız Marin'in 7 Kasım günlük kaydı vardır [gün teyitsiz].
 OLAYLAR_EK8	1840-10-08	Hawaii'nin ilk yazılı anayasası ilan edildi	metni UNL sayfasındaki aktarımdan okudum, 1842 baskının kendi taramasını açmadım). Ayrıca Hawaii Eyalet Muhasebe ve Gene
@@ -6273,6 +6284,7 @@ OLAYLAR_P0917DUNYA	1921-02-25	Kızıl Ordu'nun Tiflis'e girişi: Gürcistan Demo
 OLAYLAR_P0917DUNYA	1917-12-06	Hânekîn İngiliz hattına girdi	15 Ocak 1918 'One brigade group was distributed between Qasr-i-Shirin, Khaniqin and Mirjana'
 OLAYLAR_P0917KOSU13	1864-03-04	Ruslar Tuapse'deki eski Velyaminovski kalesini yeniden aldı	21-29 Şubat Jülyen = 4-12 Mart 1864, aralığın ilk günü yazıldı, yaklaşık (makale takvim belirtmez, Jülyen varsayımdır
 OLAYLAR_P0917KOSU13	1864-03-04	Ruslar Tuapse'deki eski Velyaminovski kalesini yeniden aldı	kalenin adını vermez)
+OLAYLAR_P0917TARAF	1909-04-19	İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı	«Protocole de Constantinople du 6/19 avril 1909» (Annuaire metni
 OLAYLAR_POSTIT_665	1384-01-30	Franş-Konte Burgonya Dükü Cesur Philippe'in eline geçti	gün: (30 Ocak 1384, Louis de Male'in ölümü
 OLAYLAR_POSTIT_665	1930-11-05	Norveç Sverdrup Adaları'nda Kanada egemenliğini tanıdı	başlık okundu, metin taranmış görüntü)
 OLAYLAR_SEHIR_ILK	1779-01-01	Kırım'dan gelen Rumlar Azak kıyısında Mariupol'ü kurdu	назначен в 1784 г. уездн. г. Екатеринославского наместничества'

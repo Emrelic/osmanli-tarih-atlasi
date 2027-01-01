@@ -1,0 +1,244 @@
+{
+ "not": "YUNANISYAN-0101 ve SIRPISYAN-0101, BULGARTABI-0101, BOSNATANIMA-0101: metni, günü ya da yer alanı değişen ve yeni maddeler; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-972848",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1830-04-24"
+  },
+  {
+   "kimlik": "m-972849",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1829-03-17"
+  },
+  {
+   "kimlik": "m-015105",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1833-04-12"
+  },
+  {
+   "kimlik": "m-015130",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1832-08-30"
+  },
+  {
+   "kimlik": "m-015147",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1832-07-21"
+  },
+  {
+   "kimlik": "m-015169",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1833-04-12"
+  },
+  {
+   "kimlik": "m-015007",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1827-06-05"
+  },
+  {
+   "kimlik": "m-957008",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1828-10-05"
+  },
+  {
+   "kimlik": "m-972850",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1804-03-18"
+  },
+  {
+   "kimlik": "m-972851",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1804-04-30"
+  },
+  {
+   "kimlik": "m-972852",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1804-05-31"
+  },
+  {
+   "kimlik": "m-972853",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1806-02-01"
+  },
+  {
+   "kimlik": "m-972854",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1809-08-23"
+  },
+  {
+   "kimlik": "m-972855",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1809-10-01"
+  },
+  {
+   "kimlik": "m-948003",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1805-11-20"
+  },
+  {
+   "kimlik": "m-948004",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1806-12-12"
+  },
+  {
+   "kimlik": "m-014513",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1807-01-06"
+  },
+  {
+   "kimlik": "m-014515",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1807-02-07"
+  },
+  {
+   "kimlik": "m-014700",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1813-10-07"
+  },
+  {
+   "kimlik": "m-015097",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1830-10-17"
+  },
+  {
+   "kimlik": "m-015098",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1830-10-17"
+  },
+  {
+   "kimlik": "m-972856",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-04-07"
+  },
+  {
+   "kimlik": "m-972857",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-04-28"
+  },
+  {
+   "kimlik": "m-972858",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-06-02"
+  },
+  {
+   "kimlik": "m-972859",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-08-19"
+  },
+  {
+   "kimlik": "m-972860",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1822-07-17"
+  },
+  {
+   "kimlik": "m-972861",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1823-11-07"
+  },
+  {
+   "kimlik": "m-972862",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1825-05-21"
+  },
+  {
+   "kimlik": "m-014901",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1822-01-26"
+  },
+  {
+   "kimlik": "m-014881",
+   "dosya": "data/olaylar.js",
+   "t": "1821-04-02"
+  },
+  {
+   "kimlik": "m-015044",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1828-10-05"
+  },
+  {
+   "kimlik": "m-013240",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1715-08-17"
+  },
+  {
+   "kimlik": "m-038862",
+   "dosya": "data/kronoloji_venedik_mora_1684_1718.js",
+   "t": "1686-06-14"
+  },
+  {
+   "kimlik": "m-015015",
+   "dosya": "data/olaylar.js",
+   "t": "1827-10-20"
+  },
+  {
+   "kimlik": "m-016739",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-016743",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-016741",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-016740",
+   "dosya": "data/kronoloji_sinir_turkiye.js",
+   "t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-016758",
+   "dosya": "data/olaylar_p0917taraf.js",
+   "t": "1909-04-19"
+  },
+  {
+   "kimlik": "m-972863",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1770-04-21"
+  },
+  {
+   "kimlik": "m-972864",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1770-06-01"
+  },
+  {
+   "kimlik": "m-014516",
+   "dosya": "data/olaylar_ilirya_0072.js",
+   "t": "1806-02-01"
+  },
+  {
+   "kimlik": "m-016754",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1909-02-26"
+  },
+  {
+   "kimlik": "m-016177",
+   "dosya": "data/kronoloji_cok_bosna.js",
+   "t": "1878-10-20"
+  },
+  {
+   "kimlik": "m-016747",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1908-10-07"
+  },
+  {
+   "kimlik": "m-965001",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1879-04-21"
+  }
+ ],
+ "silinen": [
+  "m-015053"
+ ],
+ "kunyeler": [
+  "yunanistan",
+  "sirbistan-prensligi",
+  "bulgaristan-prensligi",
+  "bosna-isgal"
+ ]
+}

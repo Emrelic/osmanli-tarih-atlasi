@@ -75,8 +75,8 @@ window.KRONOLOJI_COK_BOSNA = [
 { "taraflar": ["bosna-isgal","habsburg"], kimlik:"m-016177","toprak":true,  t:"1878-10-20", b:"Bosna-Hersek'in işgali tamamlandı", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-askeri"],
   yer_id:"", odak_yer:"Saraybosna", devletler:["bosna-isgal","habsburg"],
-  d:"Üç ay süren çatışmalardan sonra son direniş odakları da bastırıldı ve Avusturya-Macaristan bütün Bosna-Hersek'i denetimine aldı. Hukuken Osmanlı egemenliği 1908 ilhakına kadar sürdü; fiilî idare ise Viyana'ya geçmişti.",
-  kaynak:"TDV `bosna-hersek`: '29 Temmuz'da başlayan işgal 20 Ekim 1878'de tamamlandı.' · TDV İslâm Ansiklopedisi, BOSNA-HERSEK maddesi, https://islamansiklopedisi.org.tr/bosna-hersek · TDV bosna-hersek: «29 Temmuz’da başlayan işgal 20 Ekim 1878’de tamamlandı.»", ic_not_ikiz:"HAVVABOSLUK-0101: devletler.js 1878-10-20 «Avusturya-Macaristan işgali tamamlandı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV bosna-hersek: «29 Temmuz’da başlayan işgal 20 Ekim 1878’de tamamlandı.»" },
+  d:"Üç ay süren çatışmalardan sonra son direniş odakları da bastırıldı ve Avusturya-Macaristan bütün Bosna-Hersek'i denetimine aldı. Hukuken Osmanlı egemenliği, ilhakın 26 Şubat 1909’da tanınmasına kadar sürdü; fiilî idare ise Viyana'ya geçmişti.",
+  kaynak:"TDV `bosna-hersek`: '29 Temmuz'da başlayan işgal 20 Ekim 1878'de tamamlandı.' · TDV İslâm Ansiklopedisi, BOSNA-HERSEK maddesi, https://islamansiklopedisi.org.tr/bosna-hersek · TDV bosna-hersek: «29 Temmuz’da başlayan işgal 20 Ekim 1878’de tamamlandı.»", ic_not_ikiz:"HAVVABOSLUK-0101: devletler.js 1878-10-20 «Avusturya-Macaristan işgali tamamlandı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV bosna-hersek: «29 Temmuz’da başlayan işgal 20 Ekim 1878’de tamamlandı.»", ic_not:"BOSNATANIMA-0101: egemenlik ucu tanıma gününe bağlandı." },
 
 { kimlik:"m-016184","toprak":true,  t:"1879-04-21", b:"İstanbul Sözleşmesi — işgalin şartları ve Yenipazar garnizonları", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
@@ -98,11 +98,6 @@ window.KRONOLOJI_COK_BOSNA = [
 
 // ───────────────────────── İLHAKTAN SONRA (habsburg)
 
-{ kimlik:"m-016754","toprak":true,  t:"1909-02-26", b:"Osmanlı-Avusturya protokolü — ilhak tazminat karşılığı tanındı", tur:"antlasma",
-  onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-diplomasi"],
-  yer_id:"", odak_yer:"Saraybosna", devlet:"habsburg",
-  d:"Babıâli, Avusturya-Macaristan'ın Bosna-Hersek'i ilhakını tanıyan protokolü imzaladı; karşılığında Viyana Yenipazar sancağındaki garnizonlarını çekti ve Osmanlı'ya vakıf ve kamu malları için tazminat ödedi. Bosna-Hersek üzerindeki otuz yıllık hukukî Osmanlı egemenliği böylece sona erdi.",
-  kaynak:"B. Jelavich, History of the Balkans II (1983) — Şubat 1909 protokolü. TDV `bosna-hersek`: Osmanlı haklarının 1908 ilhakına kadar resmen sürdüğü." },
 
 { kimlik:"m-016753","toprak":false,  t:"1909-01-01", b:"Bosna Müslümanlarına din, vakıf ve maarif özerkliği statüsü", tur:"din",
   onem:2, dunya:1, kapsam:"ic", etiket:["din","kanun","konu-din","konu-hukuk"],

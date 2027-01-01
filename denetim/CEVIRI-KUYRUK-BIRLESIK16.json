@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 4772,
-  "silinen": 3728,
-  "kunye": 125
+  "madde": 4809,
+  "silinen": 3729,
+  "kunye": 129
  },
  "maddeler": [
   {
@@ -27280,13 +27280,18 @@
    "dosya": "data/olaylar_ek5.js",
    "t": "1715-08-17",
    "alanlar": [
-    "gun"
+    "d",
+    "gun",
+    "yer"
    ],
    "dal": [
+    "YUNAN-ISYAN-0101",
     "OSMANLI-0101"
    ],
    "eski_t": "1715-08-11",
-   "gun": "17 Ağustos 1715"
+   "d": "Anabolu'nun düşmesinden sonra Mora'nın güneybatı ucundaki Modon kalesi, karadan ordu denizden donanma tarafından kuşatıldı ve kısa sürede teslim oldu. Venedik'in Doğu Akdeniz seferlerinde iki yüz yıl boyunca kullandığı bu liman, gemilerin su ve erzak aldığı zorunlu uğrak noktasıydı. Kaybı Venedik donanmasının Ege'deki hareket kabiliyetini bitirdi. Venedikliler Navarin’i daha önce boşaltmış, garnizonunu Modon’a çekmişti.",
+   "gun": "17 Ağustos 1715",
+   "yer": "Modon (Methoni), Navarin (Pylos), Mora"
   },
   {
    "kimlik": "m-013254",
@@ -28962,14 +28967,53 @@
   {
    "kimlik": "m-014513",
    "dosya": "data/kronoloji_sirbistan.js",
-   "t": "1807-01-01",
+   "t": "1807-01-06",
    "alanlar": [
-    "d"
+    "b",
+    "d",
+    "gun",
+    "yer"
    ],
    "dal": [
+    "YUNAN-ISYAN-0101",
     "BALKAN-DOGU-0101"
    ],
-   "d": "Kara Yorgi'nin kuvvetleri Belgrad kalesini ele geçirdi; şehirdeki Müslüman halka karşı büyük bir katliama girişildi. Belgrad'ın alınışı isyanın zirvesini oluşturdu, ama Osmanlı-Rus savaşının (1806-1812) gölgesinde kaldı."
+   "eski_t": "1807-01-01",
+   "eski_b": "Belgrad'ın Sırp isyancılarca ele geçirilmesi",
+   "b": "Belgrad Kalesi’nin Sırp isyancılarca ele geçirilmesi",
+   "d": "Guşanç Ali’nin teslim olup gitmesinden sonra Süleyman Paşa Belgrad Kalesi’nin kapılarını yeniden kapattı. Kuşatmayı yenileyen isyancıların bir kolu 6 Ocak 1807’de ansızın kaleye girip onu ele geçirdi; 300 top isyancılara kaldı. Yıl başında Užice ve Soko kaleleri dışında bütün Belgrad paşalığı isyancıların elindeydi. Mart ayında şehirdeki Türkler toplu hâlde öldürüldü.",
+   "gun": "6 Ocak 1807",
+   "yer": "Belgrad Kalesi, Hisarcık, Çaçak, Ćuprija"
+  },
+  {
+   "kimlik": "m-014515",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1807-02-07",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "eski_t": "1806-01-26",
+   "eski_b": "Böğürdelen'in Kara Yorgi'ye teslimi — Birinci Sırp İsyanı'nda ilk kale",
+   "b": "Böğürdelen Kalesi’nin Kara Yorgi’ye teslimi",
+   "d": "Mişar bozgunundan sonra beş paşa ve birçok Bosnalı Türk Böğürdelen Kalesi’ne sığınmıştı. Belgrad düşünce isyancılar kaleyi kuşatmaya hazırlandı; Bosna valisinin izniyle 6 Şubat 1807’de teslim senedi imzalandı. Ertesi gün Türkler Bosna’ya çekildi, Kara Yorgi kaleye girip 1000 kişilik bir garnizon bıraktı. İsyan 1813’te bastırılınca kale Osmanlı idaresine döndü. 1830 fermanından sonra da Osmanlı garnizonu kalede kaldı ve 1867’de çekildi.",
+   "gun": "7 Şubat 1807"
+  },
+  {
+   "kimlik": "m-014516",
+   "dosya": "data/olaylar_ilirya_0072.js",
+   "t": "1806-02-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yer": "Zadar (Zara), Split (Spalato), Şibenik (Sebenico), Knin, Nadin, Vrana (Urana), Sin (Sinj), Klis, Pag (Pago), Uzunada (Dugi Otok), Brakya (Brač), Hvar (Lesina), Vis (Lissa), Korçula (Kurzola), Mliyet (Mljet), Trogir (Traù), Dalmaçya, Imotski, Metković, Mokro, Nin"
   },
   {
    "kimlik": "m-014517",
@@ -29271,14 +29315,20 @@
   {
    "kimlik": "m-014700",
    "dosya": "data/olaylar_ek5.js",
-   "t": "1813-10-05",
+   "t": "1813-10-07",
    "alanlar": [
+    "d",
+    "gun",
     "yer"
    ],
    "dal": [
+    "YUNAN-ISYAN-0101",
     "SEVERIN-0101"
    ],
-   "yer": "Belgrad ve Semendire sancağı, Kladovo, Golubac, Donji Milanovac"
+   "eski_t": "1813-10-05",
+   "d": "Bükreş Antlaşması'yla Rus desteğinden yoksun kalan Sırp isyancıları, Bosna, Niş ve Vidin'den gelen Osmanlı kuvvetlerine dayanamadı. 21 Eylül'de Tuna üzerindeki Poreç adası düştü. Morava'nın doğusu (Pasarofça, Golubac, Ćuprija, Kladovo) o gün bütünüyle Osmanlıların elindeydi. Ardından ırmak geçildi ve ekim başında Semendire alındı. Kara Yorgi 3 Ekim'de Avusturya'ya kaçtı; Receb Paşa 7 Ekim 1813'te Belgrad'a girdi. Semendire sancağı yeniden doğrudan Osmanlı idaresine bağlandı. İki yıl sonra Miloş Obrenoviç'in önderliğinde ikinci isyan çıkacaktı.",
+   "gun": "7 Ekim 1813",
+   "yer": "Belgrad ve Semendire sancağı: Belgrad, Belgrad Kalesi, Semendire, Böğürdelen, Hisarcık, Pasarofça, Golubac, Donji Milanovac, Kladovo, Valjevo, Rudnik, Takova, Orašac, Kragujevac, Yagodina, Ćuprija, Çaçak"
   },
   {
    "kimlik": "m-014707",
@@ -29797,6 +29847,18 @@
    "yer": "St. Augustine, Pensacola, Mobile, Biloxi, Los Adaes"
   },
   {
+   "kimlik": "m-014881",
+   "dosya": "data/olaylar.js",
+   "t": "1821-04-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "d": "Prut geçişinin ardından isyan Mora'ya sıçradı: Kalavrita'da (Jülyen 21 Mart) başlayan silahlı eylemi Patras, Kalamata ve Mani'deki hareketler izledi; Mora kısa sürede genel bir ayaklanmaya dönüştü ve Osmanlı idaresi yarımadanın büyük bölümünü kaybetti. Aynı tarihte elden çıkan diğer yerleşimler: Eleusis (Attika)."
+  },
+  {
    "kimlik": "m-014887",
    "dosya": "data/olaylar_ek4.js",
    "t": "1821-06-14",
@@ -29833,6 +29895,23 @@
    ],
    "d": "Iturbide, Üç Garanti Ordusu'nun (Trigarante) başında 27 Eylül 1821'de Mexico City'ye girdi; ertesi gün bağımsızlık bildirgesi imzalandı. Kısa ömürlü I. Meksika İmparatorluğu (Iturbide) kuruldu. Tilantongo, Yeni İspanya Genel Valiliği yönetiminden bağımsız Meksika'ya geçti.",
    "yer": "Tilantongo, Azcapotzalco"
+  },
+  {
+   "kimlik": "m-014901",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1822-01-26",
+   "alanlar": [
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "eski_t": "1822-01-01",
+   "d": "Akrokorint’teki Türkler 22 Ocak 1822’de silahlarını ve mallarını bırakarak teslim oldu, Yunan kuvvetleri 26 Ocak’ta kaleye girdi. Kâmil Bey esir alındı. Kenhries’te gemi bekleyen Türkler saldırıya uğrayıp öldürüldü.",
+   "gun": "26 Ocak 1822",
+   "yer": "Gördüs (Korint), Sikyon, Mora"
   },
   {
    "kimlik": "m-014902",
@@ -30019,6 +30098,18 @@
    "yer": "Akkirman (Belgorod-Dnestrovski), Sohum"
   },
   {
+   "kimlik": "m-015007",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1827-06-05",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yer": "Atina, Eleusis"
+  },
+  {
    "kimlik": "m-015011",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1827-07-08",
@@ -30041,6 +30132,7 @@
     "d"
    ],
    "dal": [
+    "YUNAN-ISYAN-0101",
     "IKIZ-0101"
    ],
    "d": "Yunan isyanını bastırmakta olan Osmanlı-Mısır donanması, savaş ilanı olmaksızın limana giren İngiliz-Fransız-Rus birleşik filosu tarafından Navarin'de yakıldı; altmışa yakın gemi ve binlerce denizci kaybedildi. Avrupa diplomasisinde 'talihsiz olay' diye geçiştirilen baskın, Yunan bağımsızlığını fiilen garanti altına aldı ve 1828–29 Osmanlı-Rus savaşının yolunu açtı. Mısır için bu, on yıllık askerî yatırımın bir günde küle dönmesiydi — Mehmed Ali'nin filosunun yeniden inşası yıllar alacak, Navarin'in siyasi bedeli ise bir yıl sonra Mora'nın tamamen elden çıkmasıyla ödenecekti."
@@ -30089,12 +30181,15 @@
    "dosya": "data/olaylar_ek4.js",
    "t": "1828-10-05",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "YUNAN-ISYAN-0101",
     "IKIZ4-0101"
    ],
-   "d": "Son birlikler gemilere bindirildi; yarımada fiilen elden çıktı ve 1830 Londra Protokolü'yle bağımsız Yunanistan'ın çekirdeği oldu. Mehmed Ali ise vaad edilen Mora valiliğini alamamış, karşılığında büyük bir donanma ve ordu kaybetmişti; seferden eli boş dönülmesi, sonraki yıllarda Suriye talebinin arkasındaki gerekçelerden biri olacaktı. Aynı tarihte elden çıkan diğer yerleşimler: Modon, Koron."
+   "d": "Son birlikler gemilere bindirildi; yarımada fiilen elden çıktı ve 1830 Londra Protokolü'yle bağımsız Yunanistan'ın çekirdeği oldu. Mehmed Ali ise vaad edilen Mora valiliğini alamamış, karşılığında büyük bir donanma ve ordu kaybetmişti; seferden eli boş dönülmesi, sonraki yıllarda Suriye talebinin arkasındaki gerekçelerden biri olacaktı. Aynı tarihte elden çıkan diğer yerleşimler: Navarin, Modon, Koron.",
+   "yer": "Mora, Navarin (Pylos)"
   },
   {
    "kimlik": "m-015079",
@@ -30174,10 +30269,23 @@
     "yer"
    ],
    "dal": [
+    "YUNAN-ISYAN-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Edirne Antlaşması'nın Sırbistan'a dair hükmü gereği çıkarılan hatt-ı hümâyun, Miloš Obrenović'i irsî knez tanıdı ve Sırbistan'ı iç işlerinde serbest, dışta Osmanlı'ya bağlı özerk bir prenslik hâline getirdi. Hükümler: knezlik babadan oğula geçecek, yıllık vergi maktû ödenecek, Sırp meclisi kendi iç idaresini kuracak, kilise özerk olacak; buna karşılık Belgrad, Semendire, Şabac, Böğürdelen ve Fethülislâm kalelerinde Osmanlı garnizonları kalacaktı. Bu ikili yapı 1867'de garnizonların çekilmesine kadar sürdü. Belgrad şehri özerk Sırbistan'a katıldı; Kalemegdan kalesi 1867'ye kadar Osmanlı garnizonunda kaldı.",
-   "yer": "Belgrad, Golubac, Donji Milanovac"
+   "d": "Edirne Antlaşması'nın Sırbistan'a dair hükmü gereği çıkarılan hatt-ı hümâyun, Miloš Obrenović'i irsî knez tanıdı ve Sırbistan'ı iç işlerinde serbest, dışta Osmanlı'ya bağlı özerk bir prenslik hâline getirdi. Hükümler: knezlik babadan oğula geçecek, yıllık vergi maktû ödenecek, Sırp meclisi kendi iç idaresini kuracak, kilise özerk olacak; buna karşılık Belgrad, Semendire, Böğürdelen (Šabac) ve Fethülislâm kalelerinde Osmanlı garnizonları kalacaktı. Bu ikili yapı 1867'de garnizonların çekilmesine kadar sürdü. Belgrad şehri özerk Sırbistan'a katıldı; Kalemegdan kalesi 1867'ye kadar Osmanlı garnizonunda kaldı.",
+   "yer": "Belgrad, Semendire, Hisarcık, Pasarofça, Golubac, Donji Milanovac, Valjevo, Rudnik, Takova, Orašac, Kragujevac, Yagodina, Ćuprija, Çaçak"
+  },
+  {
+   "kimlik": "m-015098",
+   "dosya": "data/kronoloji_sirbistan.js",
+   "t": "1830-10-17",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "d": "Osmanlı Devleti'nin verdiği imtiyaz fermanıyla Sırbistan, Osmanlı'ya bağlı ama kendi prensi (Miloš Obrenović, kalıtsal unvanla) ve kendi idaresiyle yönetilen özerk bir prenslik hâline geldi. Ferman 12 Aralık 1830’da Belgrad’da, Miloş ile Hüseyin Paşa’nın önünde Türkçe ve Sırpça okundu."
   },
   {
    "kimlik": "m-015099",
@@ -30191,6 +30299,24 @@
     "DOGUASYA4-0101"
    ],
    "d": "Mora kaybının telâfisi olarak Girit valiliği Mehmed Ali'ye verildi. Ada on yıl boyunca Kahire'den yönetildi. Mısır'ın nüfuz alanı Ege'nin ortasına kadar genişledi, ama bu tazminat Mehmed Ali'yi tatmin etmekten uzaktı. Aynı tarihte katılan öteki yerler: Kandiye (Girit)."
+  },
+  {
+   "kimlik": "m-015105",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1833-04-12",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "eski_t": "1831-01-01",
+   "eski_b": "Eğriboz'un Yunanistan'a verilmesi — ada (Karistos, Oreoi) ile birlikte",
+   "b": "Osmanlı kuvvetleri Eğriboz’dan çekildi — ada (Karistos, Oreoi) Yunan idaresine geçti",
+   "d": "Savaş boyunca Osmanlı elinde kalan Eğriboz’u 1830 protokolü Yunanistan’a bıraktı, ama boşaltma yıllarca uzadı. 21 Temmuz 1832 düzenlemesi, Osmanlı elinde kalan bütün yerlerin yıl sonuna dek boşaltılmasını şart koştu. Şehrin müslüman halkı mallarını çok ucuza satarak topluca Osmanlı topraklarına göç etti; Alman seyyah Fallmerayer 1842’de burayı bir hayalet şehir olarak niteledi.",
+   "gun": "1833 (günü bilinmiyor)"
   },
   {
    "kimlik": "m-015117",
@@ -30215,6 +30341,21 @@
     "IKIZ3-0101"
    ],
    "d": "Napolyon'u 1799'da durduran kale, altı ay boyunca direndi. Kuşatma, Mısır ordusunun modern topçusunun ilk büyük sınavıydı; Mısır'ın artık bölgenin en güçlü kara ordusuna sahip olduğunu gösterdi."
+  },
+  {
+   "kimlik": "m-015130",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1832-08-30",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "eski_t": "1832-01-01",
+   "d": "21 Temmuz 1832 İstanbul düzenlemesi, Sperhios’un kuzeyindeki Zeytun (İzdin) bölgesinin kimde kalacağını Londra Konferansı’na bıraktı. Konferans 30 Ağustos 1832’de bölgeyi Yunanistan’a veren hattı seçti. İzdin böylece Yunanistan’a geçti; Yenişehir ve Tırhala 1881’e kadar Osmanlı’da kaldı.",
+   "gun": "30 Ağustos 1832"
   },
   {
    "kimlik": "m-015135",
@@ -30275,6 +30416,18 @@
     "IKIZ5-0101"
    ],
    "d": "Suriye'yi kurtarmak için gönderilen Osmanlı ordusu açık arazide Mısır kuvvetlerine yenilip bozguna uğradı. Yeniçeriliğin kaldırılmasından altı yıl sonra kurulan yeni ordunun henüz hazır olmadığı, modern eğitim görmüş Mısır ordusu karşısında ortaya çıktı."
+  },
+  {
+   "kimlik": "m-015147",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1832-07-21",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yer": "Vonitsa, Arta, Volos, Anabolu"
   },
   {
    "kimlik": "m-015148",
@@ -30348,6 +30501,18 @@
     "IKIZ5-0101"
    ],
    "d": "İbrâhim Paşa İstanbul'a üç konak mesafedeki Kütahya'da durdu. İleri gitmemesi askerî değil siyasîydi: Rus müdahalesi ve Avrupa'nın tepkisi hesaba katılmıştı. Mısır, elindeki askerî üstünlüğü İstanbul'u fiilen ele geçirmek için değil, masada daha güçlü bir konum elde etmek için kullanmayı tercih etti."
+  },
+  {
+   "kimlik": "m-015169",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1833-04-12",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "d": "1456'dan beri Osmanlı olan Atina, Yunan istiklâl savaşı boyunca birkaç kez el değiştirmiş, Akropolis'teki garnizon 1827'de yeniden Osmanlı denetimine geçmişti. 1830 protokolü Attika'yı Yunanistan'a bıraktı, ama Osmanlı garnizonu Akropolis'te kaldı ve ancak 1833'te çekildi. Haritada esas alınan gün, Bavyera birliklerinin Akropolis'i teslim aldığı gündür; Osmanlı garnizonunun fiilen çıkışı birkaç gün sonra gerçekleşti (St Clair, Who Saved the Parthenon?, Open Book Publishers, 2022, böl. 13; Finlay, Journals and Letters, c. I, s. 67). Ertesi yıl Atina, Anabolu'nun yerine Yunanistan'ın başşehri ilan edildi."
   },
   {
    "kimlik": "m-015171",
@@ -31857,6 +32022,18 @@
    "d": "Berlin Kongresi'nin verdiği işgal yetkisiyle 29 Temmuz'da sınırı geçen Avusturya-Macaristan ordusu, yerli Müslümanların örgütlediği direnişi kırarak 19 Ağustos'ta Saraybosna'ya girdi; General Filipović'in birlikleri şehri sokak sokak çarpışarak aldı. Bosna'daki direniş başkentin düşüşünden sonra da iki ay sürdü."
   },
   {
+   "kimlik": "m-016177",
+   "dosya": "data/kronoloji_cok_bosna.js",
+   "t": "1878-10-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "d": "Üç ay süren çatışmalardan sonra son direniş odakları da bastırıldı ve Avusturya-Macaristan bütün Bosna-Hersek'i denetimine aldı. Hukuken Osmanlı egemenliği, ilhakın 26 Şubat 1909’da tanınmasına kadar sürdü; fiilî idare ise Viyana'ya geçmişti."
+  },
+  {
    "kimlik": "m-016182",
    "dosya": "data/kronoloji_sinir_nokta3.js",
    "t": "1879-03-27",
@@ -32755,6 +32932,54 @@
    "d": "1906 Akabe-Taba bunalımının ardından Osmanlı ve Hidiv komiserleri Refah'ta bir idarî ayırma hattı üzerinde anlaştı; hat Akabe Körfezi'ndeki Ras Taba'dan kuzeybatıya, adlı tepeler üzerinden Refah'taki iki sütunun ortasına ve oradan Akdeniz'e uzanıyordu. Karma heyet 31 Aralık 1906 ile 9 Şubat 1907 arasında hat boyunca doksan bir kâgir sütun dikti. Bu hat bugünkü Mısır-İsrail ve Mısır-Gazze sınırıdır."
   },
   {
+   "kimlik": "m-016739",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1908-10-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "d": "Meşrutiyet karmaşasında Prens Ferdinand Bulgaristan'ın bağımsızlığını ilan edip «çar» unvanını aldı, Avusturya-Macaristan Bosna-Hersek'i ilhak ettiğini duyurdu. Osmanlı Devleti iki kararı da hemen tanımadı. Bosna-Hersek’in ilhakını 26 Şubat 1909’da tanıdı; Bulgaristan hukuken 19 Nisan 1909’daki protokole kadar Osmanlı’ya tâbi kaldı."
+  },
+  {
+   "kimlik": "m-016740",
+   "dosya": "data/kronoloji_sinir_turkiye.js",
+   "t": "1908-10-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "d": "Tâbi Bulgaristan Prensliği bağımsızlığını ilan etti; Prens Ferdinand çar unvanını aldı. Berlin Antlaşması'ndan kalan Osmanlı-Bulgar sınırı yerinde kaldı, ama hat fiilen iki devlet arasındaki sınıra dönüştü. Osmanlı Devleti bağımsızlığı 19 Nisan 1909'da tanıdı."
+  },
+  {
+   "kimlik": "m-016741",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1908-10-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "d": "Bulgaristan 5 Ekim 1908'de bağımsızlığını ilan etti ve hükümdarı çar unvanını aldı. Berlin'den beri Osmanlı'ya tâbi bir prenslik olan devletin Romanya ile Tuna ve Dobruca sınırı değişmedi. Osmanlı Devleti bağımsızlığı 19 Nisan 1909'da tanıdı."
+  },
+  {
+   "kimlik": "m-016743",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1908-10-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "d": "Ferdinand, Tırnova'daki Kırk Şehitler Kilisesi'nde Bulgaristan'ın Osmanlı'ya olan otuz yıllık tâbiiyetine son verdiğini duyurdu, ülkenin tam bağımsızlığını ve kendi 'çar' unvanını ilan etti. Prenslik 1878'den beri özerkti. Osmanlı Devleti bağımsızlığı 19 Nisan 1909'da tanıdı."
+  },
+  {
    "kimlik": "m-016745",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1908-10-07",
@@ -32778,10 +33003,43 @@
     "d"
    ],
    "dal": [
+    "YUNAN-ISYAN-0101",
     "IKIZ-0101",
     "BALKAN-DOGU-0101"
    ],
-   "d": "Avusturya-Macaristan, 1878'den beri işgal ve idaresinde tuttuğu Bosna-Hersek'i Ekim 1908'de ilhak etti; Bosna'nın Sırbistan ve Karadağ ile sınırları böylece doğrudan Avusturya-Macaristan'ın devletlerarası sınırı oldu. Bosna-Hersek 7 Ekim 1908'de resmen Avusturya-Macaristan toprağı ilan edildi; ilan beyannamesi 5 Ekim tarihliydi ve 6 Ekim'de yayımlandı. Bu yüzden ilhak 5 ya da 6 Ekim olarak da tarihlenir. İlhak Bosna-Hersek'in tamamını (Bihaç, Bosna Dubiçası, Bosna Novi'si, Bosna Brod'u, Krupa, Bijeljina, Orašje vd.) kapsıyordu. İlhak dışarıda devletlerarası antlaşmaları çiğneyen bir adım olarak görüldü; Sırbistan ve Rusya bunu tahrik saydı. Sırbistan, Rusya'nın desteğiyle seferberlik ilan edip savaş tehdidinde bulundu, ancak Rusya'nın 1905 sonrası zayıflığı nedeniyle geri adım atmak zorunda kaldı. 1914'teki Saraybosna suikastını hazırlayan örgüt de bu krizin doğurduğu radikalleşmenin ürünüdür."
+   "d": "Avusturya-Macaristan, 1878'den beri işgal ve idaresinde tuttuğu Bosna-Hersek'i Ekim 1908'de ilhak etti; Bosna'nın Sırbistan ve Karadağ ile sınırları böylece doğrudan Avusturya-Macaristan'ın devletlerarası sınırı oldu. Bosna-Hersek 7 Ekim 1908'de resmen Avusturya-Macaristan toprağı ilan edildi; ilan beyannamesi 5 Ekim tarihliydi ve 6 Ekim'de yayımlandı. Bu yüzden ilhak 5 ya da 6 Ekim olarak da tarihlenir. İlhak Bosna-Hersek'in tamamını (Bihaç, Bosna Dubiçası, Bosna Novi'si, Bosna Brod'u, Krupa, Bijeljina, Orašje vd.) kapsıyordu. İlhak dışarıda devletlerarası antlaşmaları çiğneyen bir adım olarak görüldü; Sırbistan ve Rusya bunu tahrik saydı. Sırbistan, Rusya'nın desteğiyle seferberlik ilan edip savaş tehdidinde bulundu, ancak Rusya'nın 1905 sonrası zayıflığı nedeniyle geri adım atmak zorunda kaldı. 1914'teki Saraybosna suikastını hazırlayan örgüt de bu krizin doğurduğu radikalleşmenin ürünüdür. Osmanlı Devleti ilhakı 26 Şubat 1909’da tanıdı. Osmanlı Devleti ilhakı 26 Şubat 1909’da tanıdı."
+  },
+  {
+   "kimlik": "m-016754",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1909-02-26",
+   "alanlar": [
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cok_bosna.js",
+   "d": "Babıâli ile Avusturya-Macaristan 26 Şubat 1909’da İstanbul’da bir protokol imzaladı. Osmanlı Devleti, 5 Ekim 1908’de ilan edilen Bosna-Hersek ilhakını resmen tanıdı ve buradaki devlet arazisi karşılığında 2,5 milyon Osmanlı lirası aldı. Viyana, askerini 28 Ekim 1908’de çektiği Yenipazar sancağındaki bütün haklarından vazgeçti. Bosna-Hersek üzerindeki Osmanlı egemenliği böylece hukuken sona erdi.",
+   "gun": "26 Şubat 1909",
+   "yer": "İstanbul, Bosna-Hersek: Saraybosna, Mostar, Banaluka, Travnik, İzvornik, Foça, Livno, Yayça, Srebrenik, Bihaç, Koniçe, Visoko, Bosna Dubiçası, Bosna Novi'si, Bosna Brod'u, Krupa, Ostrovica, Bijeljina, Orašje, Trebinye, Vişegrad, Tuzla, Bileća, Blagay"
+  },
+  {
+   "kimlik": "m-016758",
+   "dosya": "data/olaylar_p0917taraf.js",
+   "t": "1909-04-19",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101",
+    "IKIZ2-0101"
+   ],
+   "d": "Rusya'nın aracılığıyla İstanbul'da imzalanan protokolle Osmanlı Devleti, altı ay önce tek taraflı ilan edilen Bulgaristan bağımsızlığını resmen tanıdı. Böylece Istranca'daki eski Osmanlı-Bulgar sınırı hukuken de iki bağımsız devlet arasındaki hat oldu; bu kesim bugün de Türkiye-Bulgaristan sınırının parçasıdır. Bulgaristan’ın Osmanlı Devleti’ne tâbiliği bu günde hukuken sona erdi.",
+   "yer": "İstanbul, Eski Zağra, Tatarpazarcığı, İhtiman, Köstendil, Filibe, Sofya, Vidin, Tırnova, Varna, Şumnu, Silistre, Niğbolu, Rusçuk, Plevne, Elhova, Prevadi, Balçık, Hacıoğlupazarcığı, Lofça, İslimye, Ziştovi, Rahova, Tutrakan, Hasköy, Burgaz, Aydos, Preslav, Klokotnitsa, Gabrovo, Küçük Kaynarca, Yanbolu, Kozluca"
   },
   {
    "kimlik": "m-016762",
@@ -53312,16 +53570,37 @@
    "d": "Kâbil emiri Dost Muhammed Han, ölümünden kısa süre önce Herat’ı ülkesine kattı; ayrı Herat yönetimi sona erdi. Şehir uzun süre ayrı bir emirlikti; İran ile Britanya onun üzerinde çekişmişti."
   },
   {
+   "kimlik": "m-948003",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1805-11-20",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "eski_t": "1805-12-01",
+   "gun": "20 Kasım 1805 dolayları"
+  },
+  {
    "kimlik": "m-948004",
    "dosya": "data/olaylar_ek5.js",
-   "t": "1807-01-01",
+   "t": "1806-12-12",
    "alanlar": [
+    "b",
+    "d",
+    "gun",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "YUNAN-ISYAN-0101"
    ],
-   "yer": "Belgrad ve Semendire sancağı, Golubac, Donji Milanovac"
+   "eski_t": "1807-01-01",
+   "eski_b": "Belgrad'ın Sırp isyancılara kaybı",
+   "b": "Belgrad şehrinin Sırp isyancılara kaybı",
+   "d": "Kara Yorgi’nin adamları 12 Aralık 1806’da gün doğmadan siperleri aşıp kapıyı içeriden açtı ve Belgrad şehrini aldı. İç kaleyi tutan Guşanç Ali ay sonunda teslim olup gemilerle Vidin’e çekildi. Kale ocak başında düştü; Belgrad muhafızı Süleyman Paşa 7 Mart 1807’de kentten ayrılırken yolda pusuya düşürülüp maiyetiyle öldürüldü.",
+   "gun": "12 Aralık 1806",
+   "yer": "Belgrad"
   },
   {
    "kimlik": "m-948013",
@@ -53796,6 +54075,18 @@
    "eski_b": "Venedik Ayamavra’yı yeniden aldı",
    "b": "Venedik Butrint’i ve Ayamavra’yı yeniden aldı",
    "d": "Korfu kuşatması başarısız olunca Schulenburg komutasındaki Venedik kuvvetleri önce Korfu’nun karşı kıyısındaki Butrint’i, ardından Ayamavra’yı geri aldı. Pasarofça Antlaşması iki yıl sonra ikisini de Venedik’e bıraktı."
+  },
+  {
+   "kimlik": "m-957008",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1828-10-05",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yer": "Livadya, İstefe (Tebai), Eleusis"
   },
   {
    "kimlik": "m-958001",
@@ -56305,6 +56596,18 @@
    "d": "Yunan donanması Çanakkale Boğazı’nın önündeki adaları birer birer aldı. Averof’un da bulunduğu üç gemi 31 Ekim’de İmroz’a asker çıkardı. Bozcaada 7 Kasım’da Yunanların eline geçti; ada muhrip üssü olarak kullanıldı. İki ada Lozan’dan sonra, 1923’te geri alındı."
   },
   {
+   "kimlik": "m-965001",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1879-04-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "d": "İstanbul’da imzalanan sözleşme, Berlin Antlaşması’nın 25. maddesinin uygulanışını belirledi. Avusturya-Macaristan sancağa asker gönderebilecek, Osmanlı memurları, mahkemeleri ve askeri yerinde kalacaktı. Garnizonlar Eylül 1879’da Taşlıca, Prijepolje ve Priboj’a yerleşti, 28 Ekim 1908’de çekildi. Bosna-Hersek’ten farklı olarak burada idare Osmanlı’da kaldı."
+  },
+  {
    "kimlik": "m-966101",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1801-08-12",
@@ -58015,6 +58318,307 @@
    "b": "Ruslar Dilman’ı geri aldı",
    "d": "Rus birlikleri kışın bölgeyi boşaltmış, Kürt akıncılar Urmiye çevresine yayılmıştı. General Nazarbekov 1 Mart 1915’te Dilman’ı aldı; akıncılar sınırın ötesine, Başkale yöresine çekildi.",
    "yer": "Selmâs (Dilman)"
+  },
+  {
+   "kimlik": "m-972848",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1830-04-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Bâbıâli Yunanistan’ın bağımsızlığını kabul etti",
+   "d": "Osmanlı Devleti, üç devletin 3 Şubat’ta Londra’da imzaladığı protokole 24 Nisan 1830’da katıldı. Protokol Yunanistan’ı bağımsız bir devlet yapıyor, kuzey sınırını Aspropotamos ağzından Sperhios ağzına çekiyor, Eğriboz, İskiros ve Kiklad adalarını da yeni devlete bırakıyordu. Osmanlı kuvvetleri Attika ile Eğriboz’dan hemen çekilmedi.",
+   "yer": "Mora, Tripoliçe, Anabolu, Atina, Nakşa, Modon, Balyabadra, Gördüs, Vostitsa, Kalavrita, Damala, Methana, Ermiyoni, Kranidi, İnebahtı, Eğriboz, İstefe, Livadya, Andros, İskiros, İskopelos, İstendil, Santorini, Koron, Paros, Değirmenlik, Kimolos, Murted, Termiye, Koçbaba, Sifnos, Sire, Mikonos, Nio, Yamurgi, Namfi, Folegandros, İskiathos, Alonisos, Kulluk, Egina, Çamlıca, Karistos, Oreoi, Elafonisos, Geraki, Bodonitsa, Andravida, Salona, Chalandritsa, Karytaina, Arkadia, Monemvasia, Missolonghi, Sikyon, Argos, Eleusis, Navarin (Pylos), Spetses"
+  },
+  {
+   "kimlik": "m-972849",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1829-03-17",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Vonitsa Kalesi Yunan kuvvetlerine teslim oldu",
+   "d": "Arta Körfezi kıyısındaki Vonitsa kenti 29 Aralık 1828’de Yunanların eline geçti. Hemen hemen savunmasız kalan Venedik yapısı kale ise 17 Mart 1829’a dek teslim olmadı.",
+   "yer": "Vonitsa"
+  },
+  {
+   "kimlik": "m-972850",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1804-03-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Sırp isyancılar Rudnik ve Valjevo’yu aldı",
+   "d": "Kara Yorgi’nin adamları Rudnik üzerine yürüdü; kasabanın ağası kaçınca yer hemen teslim oldu. Aynı gün batıdaki isyancılar Valjevo’yu alıp yaktı. Bu başarıdan cesaret alan isyancılar Böğürdelen’e saldırmaya hazırlandı.",
+   "yer": "Rudnik, Valjevo"
+  },
+  {
+   "kimlik": "m-972851",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1804-04-30",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Şumadya Sırp isyancıların eline geçti",
+   "d": "Kara Yorgi, Yagodina’ya yerleşen dayı Küçük Ali’ye saldırdı. İlk hücum ağır kayıpla püskürtüldü, ama sonunda kasaba düştü ve Küçük Ali birkaç adamıyla Belgrad’a kaçtı. Nisan sonuna doğru bütün Şumadya isyancıların elindeydi.",
+   "gun": "Nisan 1804 sonu",
+   "yer": "Yagodina, Kragujevac, Orašac, Takova"
+  },
+  {
+   "kimlik": "m-972852",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1804-05-31",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Pasarofça Sırp isyancılara teslim oldu",
+   "d": "Milenko Stoykoviç ile Petar Dobrnjac, mayıs başında paşalığın doğusundaki kırları ele geçirip Pasarofça’yı kuşattı. Birkaç gün sonra kentteki Türkler yalnız Kara Yorgi’ye teslim olmak istedi. O gelince kent teslim oldu, Türklerin Vidin’e çekilmesine izin verildi.",
+   "gun": "Mayıs 1804 sonu",
+   "yer": "Pasarofça, Golubac"
+  },
+  {
+   "kimlik": "m-972853",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1806-02-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Sırp isyancılar Poreç, Paraćin ve Alacahisar’ı aldı",
+   "d": "İsyancılar 1806’nın ilk iki ayında doğuda Tuna üzerindeki Poreç’i, güneyde Paraćin ile Alacahisar’ı ele geçirdi. Poreç adası bugünkü Donji Milanovac’ın öncülüdür.",
+   "gun": "Ocak-Şubat 1806",
+   "yer": "Donji Milanovac"
+  },
+  {
+   "kimlik": "m-972854",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1809-08-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Osmanlı kuvvetleri Pasarofça ve Yagodina’yı geri aldı",
+   "d": "İlerleyen Osmanlı kuvvetleri 23 Ağustos 1809’da Guşanç Ali’nin birlikleriyle Pasarofça’yı, 25 Ağustos’ta 6000 kişilik bir kolla Yagodina’yı aldı. Morava’nın iki yakası da ellerine geçti ve Belgrad yolu açıldı. Ülkede büyük bir panik çıktı, ama ordu Belgrad’a yürümedi.",
+   "yer": "Pasarofça, Golubac, Yagodina"
+  },
+  {
+   "kimlik": "m-972855",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1809-10-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Osmanlı kuvvetleri Sırbistan’dan çekildi",
+   "d": "Eylülde Morava’yı iki kez geçmeye çalışan Osmanlı kuvvetleri püskürtüldü. Rus ordusu Tuna’da üstünlük kurunca sadrazam Sırbistan’daki birliklerini geri çağırdı. Ekimde Pasarofça ve Yagodina yeniden isyancıların elindeydi.",
+   "gun": "Ekim 1809",
+   "yer": "Pasarofça, Golubac, Yagodina"
+  },
+  {
+   "kimlik": "m-972856",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-04-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Spetses adası Yunan isyanına katıldı",
+   "d": "7 Nisan 1821’de adada bütün halkın katıldığı bir toplantı yapıldı ve limandaki en yüksek direğe bağımsız Yunanistan bayrağı çekildi. Mora kıyılarında dolaşmak üzere hemen sekiz gemi donatıldı. Spetses, denizci adaların isyana ilk katılanıydı.",
+   "yer": "Spetses"
+  },
+  {
+   "kimlik": "m-972857",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-04-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Hidra adası Yunan isyanına katıldı",
+   "d": "Adanın ileri gelenleri gemilerini masraflı ve tehlikeli bir işe sokmak istemiyordu. İşsiz kaptan Antonios Ekonomos’un başlattığı halk ayaklanması onları yönetimden uzaklaştırdı. 28 Nisan 1821’de adanın bağımsızlığı ve Yunan devletine katıldığı ilan edildi.",
+   "yer": "Çamlıca (Hidra)"
+  },
+  {
+   "kimlik": "m-972858",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-06-02",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Misolongi Yunan isyanına katıldı",
+   "d": "Kentteki az sayıda Arnavut asker 1 Haziran 1821’de çekildi. Ertesi gün Misolongi ve komşusu Anatoliko halkı bağımsız Yunanistan’a katıldığını ilan etti. Batı Yunanistan’da isyana ilk katılan yer burasıydı.",
+   "yer": "Missolonghi"
+  },
+  {
+   "kimlik": "m-972859",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-08-19",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Navarin Kalesi Yunan isyancılara teslim oldu",
+   "d": "Kaledekiler açlık yüzünden 19 Ağustos 1821’de teslim oldu. Anlaşmaya göre giysi ve ev eşyalarını yanlarına alacak, Mısır’a ya da Tunus’a götürüleceklerdi. Anlaşmaya uyulmadı, teslim olanlar öldürüldü.",
+   "yer": "Navarin (Pylos)"
+  },
+  {
+   "kimlik": "m-972860",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1822-07-17",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Dramalı Mahmud Paşa Korint’i geri aldı",
+   "d": "Dramalı’nın ordusu yaklaşınca Akrokorint’teki Yunan kumandan elindeki Türk tutsakları öldürttü ve erzakı bol olan kaleyi bırakıp gitti. Paşa 17 Temmuz 1822’de karargâhını Korint’te kurdu, Yusuf Paşa da Balyabadra’dan gelip ona katıldı.",
+   "yer": "Gördüs (Korint)"
+  },
+  {
+   "kimlik": "m-972861",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1823-11-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Korint Kalesi ikinci kez Yunan isyancılara teslim oldu",
+   "d": "Akrokorint’teki Osmanlı garnizonu 7 Kasım 1823’te teslim oldu. Niketas’ın ve askerlerinin kararlı tutumu yeni bir kıyımı önledi, yine de Kenhries yolunda birkaç Türk öldürüldü.",
+   "yer": "Gördüs (Korint)"
+  },
+  {
+   "kimlik": "m-972862",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1825-05-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "İbrâhim Paşa Navarin’i aldı",
+   "d": "Navarin’deki Yunan garnizonu silahlarını ve mallarını bırakarak teslim oldu. Askerler 21 Mayıs 1825’te kaleden çıkıp tarafsız gemilerle Kalamata’ya götürüldü. Yalnız üst rütbeli subaylar kılıçlarını koruyabildi.",
+   "yer": "Navarin (Pylos)"
+  },
+  {
+   "kimlik": "m-972863",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1770-04-21",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Ruslar Navarin Kalesi’ni aldı",
+   "d": "Akdeniz’e gelen Rus donanmasından ayrılan iki kalyon ve bir firkateyn, küçük bir çıkarma birliğiyle Navarin’i kuşattı. Topçu tuğgenerali İvan Hannibal’ın yönettiği kuşatma sonunda kale teslim oldu. Aleksey Orlov kuvvetlerini burada topladı.",
+   "gun": "21 Nisan 1770",
+   "yer": "Navarin (Pylos)"
+  },
+  {
+   "kimlik": "m-972864",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1770-06-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "yeni": true,
+   "b": "Ruslar Navarin’i bırakıp Mora’dan çekildi",
+   "d": "Tripoliçe ve Modon önündeki yenilgilerden sonra karada başarı umudu kalmayan Aleksey Orlov, Elphinstone’un filosuna katılmak için Navarin’i aceleyle boşalttı. Ruslara katılan Rumların yalnız birkaç ileri geleni gemilere alındı. Surların çevresinde on binden çok kişi kaldı.",
+   "gun": "Mayıs-Haziran 1770",
+   "yer": "Navarin (Pylos)"
   },
   {
    "kimlik": "m-976004",
@@ -68849,6 +69453,50 @@
    ]
   },
   {
+   "kunye": "sirbistan-prensligi",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "1804'te Kara Yorgi'nin başlattığı isyanla doğdu; isyan yönetimi 1813'te bastırıldı. 1815 isyanından sonra Miloş Obrenoviç başknez olarak tanındı. Ekim 1830 fermanı Sırbistan'ı Osmanlı Devleti'ne bağlı özerk bir prenslik yaptı, 1878 Berlin Kongresi bağımsızlığını tanıdı; 1882'de krallığa dönüştü.",
+   "tabi": [
+    {
+     "f": "1830-10-17",
+     "t": "1878-07-13",
+     "ust": "osmanli"
+    }
+   ]
+  },
+  {
+   "kunye": "yunanistan",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "1821 Mora isyanıyla doğan, 1830 Londra Protokolü'yle bağımsız olan ve aynı yıl 24 Nisan'da Osmanlı Devleti'nce tanınan, sonraki yüzyılda Osmanlı'dan toprak almaya devam eden devlet. (1945 ufkundan sonra da sürdü — t: pencere ucu. Künye ÜLKE sürekliliğidir: 25 Mart 1924 cumhuriyet, 1935 krallığın iadesi — TDV yunanistan.)"
+  },
+  {
+   "kunye": "bulgaristan-prensligi",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Bulgar devlet sürekliliğinin bir evresi (ülke sürekliliği): 93 Harbi sonrası Berlin Antlaşması'yla özerk prenslik doğdu, 5 Ekim 1908'de bağımsızlığını ilan etti. Osmanlı Devleti bu bağımsızlığı 19 Nisan 1909'da tanıdı.",
+   "tabi": [
+    {
+     "f": "1878-07-13",
+     "t": "1909-04-19",
+     "ust": "osmanli"
+    }
+   ]
+  },
+  {
+   "kunye": "bosna-isgal",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Berlin Kongresi'nin Osmanlı'ya nominal egemenlik bırakıp Avusturya'ya idareyi verdiği geçiş dönemi; 5 Ekim 1908'de ilhak ilan edildi, Osmanlı Devleti ilhakı 26 Şubat 1909'da tanıdı."
+  },
+  {
    "kunye": "hollanda",
    "alanlar": [
     "ozet"
@@ -79278,6 +79926,15 @@
    "t": "1828-10-05",
    "b": "Mısır kuvvetlerinin Mora'yı boşaltması",
    "kalan": "m-015044"
+  },
+  {
+   "kimlik": "m-015053",
+   "dal": [
+    "YUNAN-ISYAN-0101"
+   ],
+   "t": "1829-04-24",
+   "b": "Yunanistan bağımsızlığının Bâbıâli'ye kabul ettirilmesi",
+   "kalan": "m-972848"
   },
   {
    "kimlik": "m-015074",

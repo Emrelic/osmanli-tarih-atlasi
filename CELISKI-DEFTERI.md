@@ -3840,3 +3840,24 @@ m-006360: 15 Kasım 1202 (TDV Haçlılar) · m-038448: 18 Kasım 1202 (Božilov 
 
 ## Ç-IKIZ6-0101-4 (Rus ordusunun 1806'da Dinyester'i geçtiği gün, 1 Ocak 2027)
 m-014531: 23 Kasım 1806 (Jülyen 11 Kasım; gün teyitsiz) · m-014534: 30 Kasım 1806 (TDV Akkirman). KARAR: AÇIK; geçiş günü ile Akkirman'ın alınışı ayrı olabilir, maddeler birleştirilmedi.
+
+## Ç-YUNANISYAN-0101-1 (Yunanistan’ın Osmanlı sahipliğinden çıktığı gün, 1 Ocak 2027)
+3 Şubat 1830: Londra protokolü, Osmanlı imzacı değil (Holland; Phillips s. 331) · 24 Nisan 1830: Bâbıâli’nin kabulü (Mendelssohn Bartholdy II, s. 202; Driault-Lhéritier II, s. 12; ikisi de okundu) · 21 Temmuz 1832: sultan krallığı tanıdı ve hâlâ elinde olan yerleri bıraktı (Finlay II; Holland) · TDV «fransa» 24 Nisan 1829 (önceki okuma). 30 Ağustos 1832 protokolü Bâbıâli’nin 1830 protokolüne katıldığını açıkça yazar. KARAR: KAPANDI; 1830 hattının güneyi 24 Nisan 1830, Vonitsa 21 Temmuz 1832, İzdin 30 Ağustos 1832. TDV’nin 1829’u yıl yanlışıdır: anlattığı protokol Şubat 1830 tarihlidir.
+
+## Ç-YUNANISYAN-0101-2 (Eğriboz’un boşaltılması, 1 Ocak 2027)
+TDV «egriboz»: 1831 (önceki okuma) · Mendelssohn Bartholdy II, s. 221 (okundu): Kapodistrias’ın başkanlığında (Ekim 1831’e dek) tamamlanmadı · 21 Temmuz 1832 düzenlemesi md. 4-5 (Holland, okundu): önceden bırakılıp hâlâ Osmanlı elinde olan yerler 31 Aralık 1832’ye dek boşaltılacak. KARAR: 1831 bırakıldı; gün okunmadığı için Atina’nın 12 Nisan 1833 günü beyanla yazıldı. Gün için AÇIK.
+
+## Ç-SIRPISYAN-0101-1 (Sırbistan özerklik fermanının günü, 1 Ocak 2027)
+TDV «sirbistan»: 17 Ekim 1830 (önceki okuma) · Yakschitch 1907, s. 475-476: 2 Ekim’de görüşme sürüyordu, iki belge «entre le 20 et le 22 octobre» imzalandı · Hertslet II, no. 150 (İngiliz Parlamentosu çevirisi): «Constantinople, October, 1830» · ferman metninin Fransızca çevirisi: 7 Rebîülevvel 1246, «29 août 1830» (Cunibert 1855, Noradounghian II no. 63, Yakschitch eki; üçü aynı çeviri, tek tanık) · Miller 1923: Miloş’un beratı 3 Ağustos 1830 · 12 Aralık 1830 Belgrad’da okunuş (Yakschitch s. 478) · 1815: Maraşlı Ali Paşa’nın sözlü düzenlemesi, Divan onaylamadı (Ranke XVIII). KARAR: tâbi prenslik 17 Ekim 1830’da başlar. Ekim ayını TDV’den bağımsız iki kaynak doğrular; 20-22 Ekim’in ikinci tanığı yok, TDV günü kalır. 29 Ağustos, eylül ve ekimde süren görüşmelerle bağdaşmaz. 1815 hukukî devir değildir.
+
+## Ç-SIRPISYAN-0101-2 (Böğürdelen’in isyancılara teslimi, 1 Ocak 2027)
+TDV «bogurdelen»: 26 Ocak 1806 (önceki okuma) · Yakschitch 1907, s. 112-113: senet 6 Şubat 1807, giriş ertesi gün · Ranke IX: Belgrad’ın düşüşünden sonra, Şubat (1807). Ağustos 1806’daki Mişar Savaşı’nda kale Osmanlı elindeydi (Ranke IX). KARAR: KAPANDI, 7 Şubat 1807. 26 Ocak, Jülyen takvimde aynı gündür; TDV’de yıl yanlış.
+
+## Ç-SIRPISYAN-0101-3 (Belgrad Kalesi’nin alınışı, 1 Ocak 2027)
+Aslantaş: Ocak 1807 · Yakschitch 1907, s. 112: 6 Ocak 1807 · Ranke s. 177-178: Süleyman Paşa iç kalede kaldı, 7 Mart 1807’de ayrıldı. KARAR: kale 6 Ocak 1807 (ay Aslantaş’la teyitli); 7 Mart paşanın gidişi ve kıyımdır. Şehir 12 Aralık 1806 (Ranke ve Yakschitch).
+
+## Ç-SIRPISYAN-0101-4 (Belgrad’ın geri alınışı, 1 Ocak 2027)
+Atlas 5 Ekim 1813 (kaynaksız), kente giren Hurşid Ahmed Paşa · Yakschitch 1907, s. 312: 7 Ekim 1813, Receb Paşa · Aslantaş: Ekim 1813. KARAR: 7 Ekim 1813, Receb Paşa.
+
+## Ç-YUNANISYAN-0101-3 (Benefşe’nin isyancılara teslimi, 1 Ocak 2027)
+Finlay I (1861): 5 Ağustos 1821 · Gordon I ve Prokesch-Osten: 3 Ağustos 1821. KARAR: 3 Ağustos kalır (iki kaynak; m-948019).

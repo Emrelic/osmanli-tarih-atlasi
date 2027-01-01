@@ -213,7 +213,7 @@ window.EKOKUMA_ANTLASMA2 = [
   metin: "Özerklik hükmü hemen yerine getirilmedi: daha geniş haklar isteyen Sırpların isyanı 1813'te bastırıldı, Belgrad geri alındı ve isyanın lideri Karadjordje Avusturya'ya kaçtı. Ama 1815'te Miloş Obrenoviç'in önderliğinde ikinci Sırp isyanı çıktı; o da aynı yıl bastırılmasına rağmen bu tarihten sonra Sırplara tanınan imtiyazlar genişletilmeye başlandı ve mesele 1826 Akkerman Antlaşması'yla yeniden masaya geldi.",
   kesinlik: "kesin",
   zincir: [],
-  olay: ["1804-02-14", "1806-12-22", "1812-05-28", "1813-10-05", "1815-04-23"],
+  olay: ["1804-02-14", "1806-12-22", "1812-05-28", "1813-10-07", "1815-04-23"],
   kaynak: "TDV: rusya · sirbistan · bogdan",
   ic_not:"ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV rusya, sirbistan, bogdan + Fehmi İsmail, Bükreş Andlaşmasının Müzakeresi 1811-1812, Belleten 46/181, 1982, 73-120, belleten.gov.tr/tam-metin/1705."
 },
