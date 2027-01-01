@@ -167,10 +167,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Yedi dilde şiir söylediği rivayet edilen mutasavvıf şair, vahdet-i vücûd düşüncesini halk diline taşıdı. Şah Abdüllatîf'ten sonra Sindî edebiyatının ikinci büyük adıdır.", ic_not_d:"yer_id boş: Daraza atlasın yerleşim kayıtlarında yok. · LAB-3112 d’den taşındı: [Sind — Talpur]",
   kaynak:"bulunamadı — TDV'de müstakil madde bulunamadı; dayanak: Annemarie Schimmel, Pearls from the Indus; 19.12.2026: yeni kaynak okunmadı" },
 
-{ kimlik:"m-015274","toprak":true,  taraflar:["sind"], t:"1839-02-01", b:"İngiliz kuvvetleri Karaçi'yi işgal etti", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-015274","toprak":true,  taraflar:["sind"], t:"1839-02-03", b:"İngiliz kuvvetleri Karaçi'yi işgal etti", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","liman","konu-askeri","konu-ulastirma"], yer_id:"Karaçi",
   d:"Birinci Afgan Savaşı'na giden ordunun ikmal hattını güvenceye almak için donanma Karaçi'yi topa tuttu ve şehri aldı. Talpur mîrleri, İndus'un serbest seyrüseferini ve İngiliz garnizonunu kabul eden bir antlaşmaya zorlandı.", ic_not_d:"LAB-3112 d’den taşındı: [Sind — Talpur]",
-  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.22 Sind s.400-401: 1839'da Bombay'dan gönderilen yedek kuvvet Karaçi yakınında Manora kalesini işgal etti; c.15 Karachi madde: 1838 nüfus 14.000, Talpur dönemi" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.22 Sind s.400-401: 1839'da Bombay'dan gönderilen yedek kuvvet Karaçi yakınında Manora kalesini işgal etti; c.15 Karachi madde: 1838 nüfus 14.000, Talpur dönemi", kesinlik:"yil", ic_not_gasya0101:"GASYA-0101: haritadaki kırılma gününe alındı; Imperial Gazetteer yalnız 1839 der." },
 
 { kimlik:"m-015361","toprak":true,  taraflar:["sind","ingiliz-hindistani"], t:"1843-02-17", b:"Miyânî Muharebesi: Talpur ordusu Napier karşısında bozguna uğradı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","yenilgi","son","konu-askeri","konu-siyasi"], yer_id:"Haydarâbâd (Sind)",
@@ -441,10 +441,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Maratha akınlarının Racputana'ya yayılması üzerine bütün racalar bir araya geldi ve ortak savunma sözü verdi. Karar kâğıt üstünde kaldı; birkaç yıl içinde devletler ayrı ayrı Marathalarla anlaşmayı tercih etti. (Hurda, Ecmîr'in güneyindedir.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı · LAB-3112 d’den taşındı: [Racput]",
   kaynak:"bulunamadı — dayanak: Satish Chandra, Parties and Politics at the Mughal Court; Cambridge History of India, IV; 19.12.2026: EB1911'de arandı, tarih bulunamadı" },
 
-{ kimlik:"m-014822","toprak":true,  taraflar:["racput"], t:"1818-01-06", b:"Mevâr İngilizler'le tâbilik antlaşması imzaladı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-014822","toprak":true,  taraflar:["racput"], t:"1818-01-13", b:"Mevâr İngilizler'le tâbilik antlaşması imzaladı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","tabiiyet","somurge","konu-siyasi","konu-diplomasi"], yer_id:"Udeypûr (Udaipur)",
   d:"Maratha ve Pindârî yağmalarından bunalan Mevâr, dış siyasetini Doğu Hindistan Şirketi'ne devretti ve koruma karşılığında vergi ödemeyi kabul etti. Aynı yıl içinde Mârvâr, Bîkâner, Caypûr ve Caysalmer de benzer antlaşmalar imzaladı; Racputana bir bütün olarak İngiliz himayesine girdi.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mevâr]",
-  kaynak:"C. U. Aitchison, Treaties… c.III (Rajputana), Udaipur No. I (https://archive.org/download/india.history.resource.84884/84884_djvu.txt) — ««Done at Delhi, this 13th day of January»» (KASA SALI kuyruğu L2-89; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV'de Racput maddesi yok. Dayanak: Cambridge History of India, V; C. U. Aitchison, Treaties, Engagements and Sanads (Racputana cildi)", ic_not_kaynak:"(EMRELİC okuması)" },
+  kaynak:"C. U. Aitchison, A Collection of Treaties, Engagements and Sanads III (Rajputana; archive.org india.history.resource.84884, okundu), Udaipur No. I, md. 10 ve imza satırı: «Done at Delhi, this 13th day of January»", ic_not_kaynak:"(EMRELİC okuması)", kesinlik:"gun", gun:"13 Ocak 1818" },
 
 { kimlik:"m-015626","toprak":false,  taraflar:["racput"], t:"1857-06-01", b:"Racput devletleri Hindistan ayaklanmasında İngiliz idaresine bağlı kaldı", tur:"siyaset", onem:4, dunya:3, kapsam:"dis",
   etiket:["siyaset","isyan","konu-siyasi","konu-isyan"], yer_id:"Ecmîr (Ajmer)",
