@@ -920,7 +920,7 @@ window.SEHIR_TARIHCE_GUNEY_AMERIKA_AND2 = [
   "sahip": [
    {
     "f": "1525-01-01",
-    "t": "1525-07-29",
+    "t": "1526-07-29",
     "d": "ispanya",
     "kesinlik": "yil",
     "kaynak": "Encyclopaedia Britannica, «Santa Marta», https://www.britannica.com/place/Santa-Marta (makale metni tarayıcıda okundu, 17 Kasım 2026)"
@@ -955,8 +955,8 @@ window.SEHIR_TARIHCE_GUNEY_AMERIKA_AND2 = [
     "tanik": "where he died near Santa Marta on December 17, 1830"
    }
   ],
-  "dikis_beyan": "Atlas başlangıcı 1525-07-29 (atlas ilk sahibi 'ispanya' = zincirdeki sahip): Britannica yalnız 1525 yılını verir, 29 Temmuz günü bu kaynakta yok; olay yazılmadı.",
-  "ic_not": "Tek kaynak (Britannica; Colombia makalesi ayrıca 'The actual conquest of Colombia began in 1525 when Bastidas founded Santa Marta'). Santa Marta makalesi tanığı özneyi 'it' ile verir (başlık şehirdir). Atlas 29 Temmuz 1525 (aynı yıl) → gün doğrulanmadı. Tek dönem: İspanyol hâkimiyeti (atlasla aynı sahip). Bolívar'ın ölümü Britannica Santa Marta sayfasında 'in 1830', Colombia makalesinde gün (17 Aralık 1830) verilir; gün Colombia makalesinden."
+  "dikis_beyan": "Atlas başlangıcı 1526-07-29 (Gómara neşri, Casa de Velázquez, böl. 71 not 1; atlas ilk sahibi 'ispanya' = zincirdeki sahip): Britannica 1525 der; çelişki Ç-BRITANNICA1-0101-2.",
+  "ic_not": "Tek kaynak (Britannica; Colombia makalesi ayrıca 'The actual conquest of Colombia began in 1525 when Bastidas founded Santa Marta'). Santa Marta makalesi tanığı özneyi 'it' ile verir (başlık şehirdir). Atlas 1526 yazar (yıl farkı beyanlı). Tek dönem: İspanyol hâkimiyeti (atlasla aynı sahip). Bolívar'ın ölümü Britannica Santa Marta sayfasında 'in 1830', Colombia makalesinde gün (17 Aralık 1830) verilir; gün Colombia makalesinden."
  },
  {
   "id": "trujillo-pe",

@@ -71,8 +71,8 @@ window.YER_YAMA_ITALYA = [
   eksik_nokta:{ ad:"Anagni", enlem:41.735, boylam:13.152 },
   kaynak:"Olay Anagni'deki papalik sarayinda gecti — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
-{ dosya:"kronoloji_italya.js", t:"1309-03-09",
-  b:"Avignon Papalığı'nın başlaması",
+{ dosya:"kronoloji_italya.js", t:"1309-03-01",
+  b:"Papa V. Clement Avignon'a geldi — Avignon Papalığı'nın başlangıcı",
   yer_id:"Avignon",
   kaynak:"Papalik makaminin Avignon'a tasinmasi — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
@@ -232,7 +232,7 @@ window.YER_YAMA_ITALYA = [
   kaynak:"Muharebe Pavia onundeki Visconti parkinda — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
 { dosya:"kronoloji_italya.js", t:"1559-04-03",
-  b:"Cateau-Cambrésis Antlaşması — İspanyol Milano'sunun teyidi",
+  b:"Cateau-Cambrésis Antlaşması — İtalya Savaşları sona erdi",
   eksik_nokta:{ ad:"Le Cateau-Cambrésis", enlem:50.101, boylam:3.545 },
   kaynak:"IMZA YERI Le Cateau; metin Milano'yu anlatir (ikincil yer tuzagi) — standart akademik cografi referans + maddenin kendi kaynak alani" },
 

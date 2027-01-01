@@ -364,7 +364,7 @@
   {
    "kimlik": "m-038859",
    "dosya": "data/kronoloji_isvec_a.js",
-   "t": "1682-12-19",
+   "t": "1682-01-01",
    "islem": "degisti"
   },
   {
@@ -400,7 +400,7 @@
   {
    "kimlik": "m-007977",
    "dosya": "data/kronoloji_italya.js",
-   "t": "1309-03-09",
+   "t": "1309-03-01",
    "islem": "degisti"
   },
   {
@@ -473,6 +473,18 @@
    "kimlik": "m-016745",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1908-10-07",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-995610",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1651-10-15",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-025060",
+   "dosya": "data/devletler.js",
+   "t": "1526-07-29",
    "islem": "degisti"
   }
  ]
