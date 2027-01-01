@@ -87,3 +87,10 @@ D-18	KRONOLOJI_KARAKOYUNLU:1428-01-01:0	1428-01-01	kesin	Zencan ve Kazvin ilhak�
 D-18	KRONOLOJI_KARAKOYUNLU:1440-01-01:0	1440-01-01	kuşku	Cihan Şah Tiflis'i fethetti (1440) maddesi; Tiflis Gürcistan boyalı, değişim görünmüyor (veride Gürcistan 1490'a dek).
 D-18	KRONOLOJI_KARAKOYUNLU:1447-03-12:0	1447-03-12	kesin	Şâhruh'un ölümü, Sultâniye ve Kazvin'in ilhakı (1447-03-12) maddesi; Kazvin Timurlu boyalı kalıyor (veride 1452'ye dek), Sultâniye zaten 1408'den Karakoyunlu.
 D-18	KRONOLOJI_KIRIM:1552-01-01:0	1552-01-01	kuşku	IV. İvan'ın Kazan'ı işgali (1552-01-01) maddesi; o gün Kazan Hanlığı boyalı, veride değişim 1552-10-02 (madde günü ile kırılma ayrı).
+D-19	KRONOLOJI_KIRIM:1739-09-18:0	1739-09-18	kuşku	Belgrad Antlaşması (Azak yıkılacak, çevresi boş ara bölge, 1739-09-18) maddesi; veride Azak o günden __BOSLUK__ iken haritada Rusya boyalı (1739-10-10 nokta ölçümü).
+D-19	KRONOLOJI_KIRIM:1771-01-01:0	1771-01-01	kuşku	Dolgorukov'un Kırım'ı istilası (1771-01-01) maddesi; o gün yarımadada işgal yok, veride isg Or Kapı 1771-06-26, Bahçesaray 07-01 (madde günü ile kırılma ayrı).
+D-19	KRONOLOJI_KIRIM:1782-10-01:0	1782-10-01	kuşku	Potemkin'in Kırım'ın fiilî işgalini başlatması (1782-10-01) maddesi; yalnız Or Kapı işgal taralı (1776'dan), yarımadanın kalanında işgal görünmüyor.
+D-19	KRONOLOJI_LEHISTAN:1618-12-11:0	1618-12-11	kamera	Deulino Mütarekesi (Smolensk ve Çernigov kazanıldı) maddesi; kamera Moskova çevresinde, Smolensk ve Çernigov karede yok.
+D-19	KRONOLOJI_LEHISTAN:1655-07-21:0	1655-07-21	kuşku	Potop, İsveç istilasının başlaması (1655) maddesi; İsveç işgali görünmüyor, Poznan ve Varşova veride düz Lehistan (isg yok).
+D-19	KRONOLOJI_LEHISTAN:1794-11-04:0	1794-11-04	kesin	Praga katliamı, Varşova'nın düşüşü (1794-11-04) maddesi; Varşova düz Lehistan boyalı, Rus işgali gösterilmiyor (veride isg yok).
+D-20	KRONOLOJI_POLONYA:1921-03-18:0	1921-03-18	kamera	Riga Barışı (Polonya doğu sınırı, 1921) maddesi; kamera Letonya üzerinde, Polonya-Sovyet sınırı karede yok.
