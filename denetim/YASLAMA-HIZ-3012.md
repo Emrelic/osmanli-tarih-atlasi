@@ -107,5 +107,28 @@ Aynı makine, 2 işçi, yük altında (eski · yeni, sn): 1951 72,1/66,2/69,7 ·
 Çıktı: 1453 ve 1683 birebir; 1914, 1951, 2000'de birebir DEĞİL (toplam simetrik fark 19, 456, 350 km², iki taraf ayrı sayılır). Büyük farklar
 eskinin kütüphane hatası: Walcheren (164 km²) Belçika'daydı, Negev'de 64 km² Mısır'daydı; yenide Hollanda ve İsrail'de.
 Kalan pay: gövde birleştirme (22 sn, 15'i düşen ve yeniden denenen kesimler), şerit kurulumu (17 sn), şerit engelleri (10 sn).
-Yapılmadı: görünen alan önce (şerit yalnız kutusu değen hatlara bağlıdır, mümkün; yaslama sırası yeniden yazılır), koşuda önceden hesap.
 İşçi mesajlarını düz diziye paketlemek denendi: %1-5, alınmadı.
+
+### Çıktı farklarının örneklemi
+1914, 1951, 2000: 0,005 km²'den büyük 229 fark parçası, toplam 432 km². Büyükler (Walcheren, Negev) dışından rastgele 15'i
+(tohum 20270101), ölçüt en yakın hattın yanı ve parçanın kaç sahibi olduğu: 11'i düzelme, 4'ü kötüleşme (0,014-0,088 km²).
+Kötüleşen dördü aynı tür: eskide hattın yanlış yanındaki renk, yenide hat boyunca boş kıl. Bütün 229 parçada üst üste binme
+80 → 21 (32,1 → 0,8 km²), boş kıl 23 → 97 (1,7 → 4,6 km²; en büyüğü 0,3 km²).
+
+### Görünen alan önce
+Şeridi ekrana (+%10) değen hatlar baştan sona işlenip yazılır, kalanı arkadan gelir; son birleştirme ilk turun gövdelerini yeniden kullanır.
+Hatların %70'inden çoğu ekrandaysa ya da 60'tan az hat varsa tek tur. Kaydırmada yeni görünen hat varsa sıra 250 ms sonra yeniden kurulur.
+Aynı makine, 2 işçi, yük altında; sn, eski (ea2e7548b4) → yeni görünen / yeni toplam:
+| | 1951 | 2000 |
+|---|---|---|
+| 1920×911 z5.5 | 73,2 · 78,8 → 19,5 · 19,7 / 48,8 · 49,7 | 94,7 · 93,7 → 19,5 · 17,7 / 69,1 · 64,7 |
+| telefon 412×915 (tek ölçüm) | 69,7 → 16,9 / 44,4 | 86,1 → 17,2 / 61,6 |
+Son hâl 1453, 1683, 1914, 1951, 2000'de cb010e0169 ile birebir. İlk yazmanın ekran içi, son hâlden 0 (1914), 2,3 (1951), 2,3 km² (2000) farklı.
+Görünen alanın kalan süresinin çoğu çakışma işçisini beklemektir (1951: ilk tur 4,4 sn'de hazırdı, işçi 15,1 sn'de bitti).
+
+### Kalıcı çare: yaslanmış gövdeyi koşuda üretmek (yapılmadı, Emre kararı)
+1. Aynı hesap koşu sonunda her dönem için bir kez yapılır, gövdeler hatta oturmuş olarak yayınlanır; tarayıcıda kesim kalmaz.
+2. Gövde hem devlet dönemine hem o gün etkin hatlara bağlıdır: her hat başlangıç ve bitişi yeni bir gövde sürümü demektir, veri büyür (ölçülmedi).
+3. Yalnız değişen gövdeyi fark olarak saklamak büyümeyi sınırlar; hukukî/fiilî görünüm iki ayrı sonuç ister.
+4. Hat verisi değişince yaslama adımı yeniden koşar; petek koşusundan ayrı, kısa bir adım olabilir (süresi ölçülmedi).
+5. Motor dosyalarına dokunmadan, koşu çıktısını okuyan ayrı bir betikle bir yılda denenip boyut ve süre ölçülmeli.
