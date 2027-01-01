@@ -92,12 +92,6 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"Avalon Project (Yale Law School), «Webster-Ashburton Treaty» https://avalon.law.yale.edu/19th_century/br-1842.asp — «Done, in duplicate, at Washington, the ninth day of August, Anno Domini one thousand eight hundred and forty-two»; Madde I (sınır tarifi)",
   ic_not:"Gün metnin kapanış satırından okundu. Aynı gün kronoloji_sinir_amerika.js'te ABD yönüyle var." },
 
-{ taraflar: ["ingiltere", "qing-hanedani"], kimlik:"m-039026","toprak":true,  t:"1842-08-29", b:"Nanking Antlaşması — Çin Hong Kong'u Britanya'ya bıraktı", tur:"toprak-kazanc",
-  onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kazanc","ingiltere","cin","konu-diplomasi"],
-  yer_id:"Hong Kong",
-  d:"Birinci Afyon Savaşı'nı bitiren antlaşma HMS Cornwallis gemisinde imzalandı; Çin İmparatoru Hong Kong adasını Britanya Kraliçesi'ne devretti. Ratifikasyonlar 26 Haziran 1843'te Hong Kong'da değiştirildi.",
-  kaynak:"«Treaty of Nanking», Wikisource (metin) https://en.wikisource.org/wiki/Treaty_of_Nanking — Madde III: Çin «cedes to Her Majesty … the Island of Hong-Kong»; imza günü 29 Ağustos 1842, HMS Cornwallis; «Ratifications were exchanged in Hong Kong on 26 June 1843»",
-  ic_not:"Gün Wikisource transkripsiyonunda okundu (imza günü; Çin takvimiyle Daoguang 22. yıl 7. ay 24. gün). Aynı gün kronoloji_cin.js ve devletler.js'te kayıtlı; bu madde İngiliz yönüdür." },
 
 { taraflar: ["ingiltere", "abd"], kimlik:"m-039032","toprak":true,  t:"1846-06-15", b:"Oregon Antlaşması — Britanya-ABD sınırı 49. paralel olarak belirlendi", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kayip","ingiltere","kanada","konu-diplomasi"],

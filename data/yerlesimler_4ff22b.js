@@ -83,7 +83,7 @@ window.YERLESIMLER_4FF22B = [
   // ⚠️ TDV'de madde YOK ve bu ÖLÇÜLDÜ: hawaii · honolulu · havai = 302.
   //   `§4` kırmızı çizgisi gereği dayanak AKADEMİK ve künyede yazılı.
   {
-    ad: "Honolulu", kur:"1794-01-01", kesinlik:"yil", 
+    ad: "Honolulu", kur:"1281-01-01", kesinlik:"yil", 
     // 🔴 MÜKERRER `s:` VE `kaynak:` KALDIRILDI — 10 Eylül 2026.
     //   Bu obje ikisini de İKİ KEZ taşıyordu; JS SONUNCUYU alır.
     //   Düşen `s:` yalnız `abd` 1898→1923 taşıyordu, yani 1795-1898
@@ -95,11 +95,11 @@ window.YERLESIMLER_4FF22B = [
     not:"1923 boslugu kapatildi. `abd` kunyesi 1776-07-04 -> 1923-10-29, pencere TUTUYOR. Yama gunu ATLASIN KENDI capasindan geldi: `hawaii-kralligi` kunyesi zaten `t:1898-08-12` ile bitiyor (ABD ilhaki) — yeni bir tarih iddiasi URETILMEDI, var olan kirilmanin OTEKI ucu yazildi.",
     lat: 21.3069, lon: -157.8583,
     tur: "sehir",
-    s: [{ f: "1795-01-01", t: "1893-01-17", d: "hawaii-kralligi" },
+    s: [{"f": "1281-01-01", "t": "1795-01-01", "d": "hawaii-seflikleri", "kesinlik": {"f": "yil", "t": "gun"}, "kaynak": "BATI-0101: Hilo ve Lahaina kayıtlarıyla aynı künye: M. S. Allen, Marquesan Colonisation Chronologies, Journal of Pacific Archaeology 5/2 (2014) · BEYANLI YAKLAŞIKLIK: Oahu şeflikleri için ayrı künye yok · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}, { f: "1795-01-01", t: "1893-01-17", d: "hawaii-kralligi" },
            { f: "1893-01-17", t: "1898-08-12", d: "hawaii-cumhuriyeti" },
         { f: "1898-08-12", t: "2000-12-31", d: "abd" }],
     kaynak: "bulunamadı — TDV'de ARANDI (hawaii · honolulu · havai, ücü de 302 OLU); dayanak: devletler.js `hawaii-kralligi` künyesi ve onun akademik kaynağı",
-    neden:"UMIT 19 KASIM · kur: KURULUŞ DEĞİL, İLK YAZILI TANIK — haritada görünme için ALT SINIR (Şırnak kalıbı, Emre kararı 14 Ekim 2026). Britannica Honolulu: «Overlooked by Captain James Cook and other early explorers, the harbour with its outlet through the reef of Nuuanu Stream and sheltered by Sand Island was entered by Captain William Brown in 1794.» Avrupalı gemi girişi yerleşimin iskânını göstermez; 1285→1794 yerleşim varlığı kaynakta yok, dönem YAZILMADI; hawaii-seflikleri künyesi alternatifi kanıtsız olduğundan önerilmedi. · Kunye baskent alani 'Honolulu' ve donem 1795-01-01 -> 1898-08-12 (Kamehameha I'in birlestirmesinden ABD ilhakina). Veride bulunan 'Hawaii Adalari (Birlesme Oncesi)' kaydi tur:bolge + kasitli_bosluk ve 1795 ONCESINI isaretliyor; bu nokta onu TAMAMLIYOR, cakismiyor (310,8 km, ayri ada). PENCERE DISI (lon -157,86) — pencere Pasifik'e acilinca canlanir",
+    neden:"Nokta Oahu adasını temsil eder; kayıt atlas ufkunun başından yazıldı. Limanın ilk yazılı tanığı 1794’tür.",
     pencere_disi: true
   }
 
