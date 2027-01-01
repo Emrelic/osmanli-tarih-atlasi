@@ -127,13 +127,6 @@ window.KRONOLOJI_COK_ORTA_ASYA2 = [
   d:"Sambalpur Racası Narayan Singh'in erkek varis bırakmadan ölmesi üzerine Genel Vali Lord Dalhousie, «ölüm ilkesi»ni (doctrine of lapse) uygulayıp krallığı doğrudan Şirket idaresine kattı. Sambalpur, Satara'dan (1848) hemen sonra bu ilkeyle ilhak edilen devletlerdendir; Jhansi (1853), Nagpur (1854) ve Avad (1856) aynı çizgide gelecekti. Yerel direniş (Surendra Sai) uzun süre sürdü.",
   kaynak:"Barbara D. Metcalf & Thomas R. Metcalf, A Concise History of Modern India (Cambridge UP, 2. bs., 2006) · Britannica, «Doctrine of Lapse». Sayfa verilmedi (açılmadı; web özeti okundu).",
   gun:"1849", ic_not_gun:"1849 (yıl; Narayan Singh'in ölümü ve ilhak aynı yıl — gün bulunamadı)",
-  ic_not_d:"Haritadaki Sambalpur 1849-01-01 (boşluk→İngiliz Hindistanı) kırılmasını kapatır. Sambalpur'un 1797 (boşluk→maratha) ve 1817 (maratha→boşluk) kırılmaları için kaynak bulunamadı — ölçülemedi (Nagpur Bhonsle idaresinin Sambalpur'a uzanışı kaynaklı sınanmadı)." },
-
-{ kimlik:"m-015557","toprak":true,  odak_yer:["Kalküta"], t:"1853-12-11", b:"III. Raghuji Bhonsle varissiz öldü — Nagpur «ölüm ilkesiyle» İngiliz Hindistanı'na katıldı", tur:"idari", onem:3, dunya:1, kapsam:"ic",
-  etiket:["idari","toprak-kazanc","hanedan","konu-siyasi","hindistan"], yer_id:"", taraflar:["ingiliz-hindistani","nagpur-bhonsle"],
-  d:"Marathaların Nagpur kolunun hükümdarı III. Raghuji 11 Aralık 1853'te erkek evlat ya da onaylanmış evlatlık bırakmadan öldü; Lord Dalhousie krallığı «ölüm ilkesi» gereği ilhak etti (biçimsel katılım 1854). Nagpur'la birlikte Orta Hindistan'daki Chhattisgarh (Raipur, Ratanpur) da doğrudan İngiliz idaresine girdi. Bu ilhak 1857 ayaklanmasının nedenleri arasında sayılır.",
-  kaynak:"Barbara D. Metcalf & Thomas R. Metcalf, A Concise History of Modern India (Cambridge UP, 2. bs., 2006) · Britannica, «Doctrine of Lapse». Sayfa verilmedi (açılmadı; web özeti okundu).",
-  gun:"11 Aralık 1853 (III. Raghuji'nin ölümü)", ic_not_gun:"11 Aralık 1853 = III. Raghuji'nin ölümü (web özeti (çoğunlukla Vikipedi)). İlhakın biçimsel günü ölçülemedi (kaynaklarda 1853/1854).",
-  ic_not_d:"Nagpur Bhonsle Krallığı için künye YOK (`maratha` künyesi 1818-06-03'te bitiyor; Nagpur o tarihten sonra da İngiliz himayesinde krallık olarak sürdü): `nagpur-bhonsle` önerisi KUNYE.md'de. Haritadaki Raipur · Ratanpur 1853-01-01 (boşluk→İngiliz) bu madde ile eşleşir; harita günü 11 ay ERKEN görünüyor (madde Aralık 1853): YERLESIM-ONERI.md." }
+  ic_not_d:"Haritadaki Sambalpur 1849-01-01 (boşluk→İngiliz Hindistanı) kırılmasını kapatır. Sambalpur'un 1797 (boşluk→maratha) ve 1817 (maratha→boşluk) kırılmaları için kaynak bulunamadı — ölçülemedi (Nagpur Bhonsle idaresinin Sambalpur'a uzanışı kaynaklı sınanmadı)." }
 
 ];

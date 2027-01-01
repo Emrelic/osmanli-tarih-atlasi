@@ -29,7 +29,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz; yaklaşık] E. A. Gait «rose to power about 1515»; IGI X s.381 devleti 1510'da Chandan'ın kurduğunu yerel anlatı olarak verir — çelişki koch-bihar künyesi ic_not'unda beyanlı, Gait esas.",
   kaynak:"E. A. Gait, A History of Assam (Calcutta 1906) s.46-47 «He rose to power about 1515 A.D.» (archive.org historyofassam00gait) · The Imperial Gazetteer of India, X (Oxford 1908) «Cooch Behar State» s.381 · E. A. Gait, A History of Assam (Calcutta 1906) s. 46-47: «He rose to power about 1515 A.D.»", sinif:"D", ic_not_gasya0101:"GASYA-0101: ikizleri m-024969 bu maddeye birleştirildi. Silinen metinler: m-024969 (1515-01-01): «Biswa Singha Karatoya ile Barnadi arasında iktidara yükseldi; Koch krallığı kuruldu»" },
 
-{ kimlik:"m-018572","toprak":true,  t:"1949-01-01", devlet:"hindistan-cumhuriyeti", taraflar:["koch-bihar","hindistan-cumhuriyeti"],
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-030049 (devletler.js, t 1949-01-01, b «Koch Bihar Hindistan'a katıldı») notları: ic_not_b: (yalnız yılı biliniyor)", "odak_yer": ["Koç Bihar (Cooch Behar)"], kimlik:"m-018572","toprak":true,  t:"1949-01-01", devlet:"hindistan-cumhuriyeti", taraflar:["koch-bihar","hindistan-cumhuriyeti"],
   b:"Koç Bihar (Cooch Behar) Hindistan'a katıldı: Koch Bihar prensliği sona erdi.",
   tur:"son", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","koch-bihar","hindistan-cumhuriyeti"],
@@ -47,14 +47,14 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz; yaklaşık] IGI XIII s.118 «about 1279». Krallığın kuruluş tarihi kaynakta YOK (Rajmala ilk bölümü efsanevî); f ilk kaynaklı tanıktır. Agartala 1279'da başkent DEĞİLDİ — bölge merkezi vekili (yerleşim kaydında beyanlı).",
   kaynak:"The Imperial Gazetteer of India, XIII (Oxford 1908) «Hill Tippera» s.118: «bestowed first on Raja Ratnapha, by the king of Gaur, about 1279» (archive.org TheImperialGazetteerOfIndiaVolXIII, okundu)", sinif:"D" },
 
-{ kimlik:"m-018586","toprak":true,  t:"1949-10-15", devlet:"hindistan-cumhuriyeti", taraflar:["tripura-manikya","hindistan-cumhuriyeti"],
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-030092 (devletler.js, t 1949-10-15, b «Tripura Hindistan'a katıldı; Part C devleti oldu») notları: ic_not_odak: GUNEY-ASYA-1101: Agartala BÖLGE MERKEZİ VEKİL noktadır (kamera Hill Tippera'ya bakar); olayın tam yeri kaynakta yok. | ic_not_b: #580: b'den tasinan kaynak/calisma notu: (gün tek ikincil kaynaktan)", "odak_yer": ["Agartala"], kimlik:"m-018586","toprak":true,  t:"1949-10-15", devlet:"hindistan-cumhuriyeti", taraflar:["tripura-manikya","hindistan-cumhuriyeti"],
   b:"Tripura (Hill Tippera) Hindistan'a katıldı: Manikya krallığı sona erdi, Agartala Hindistan'a geçti.",
   tur:"son", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","tripura-manikya","hindistan-cumhuriyeti"],
   yer_id:"Agartala", yer:"Agartala", gun:"15 Ekim 1949",
   d:"İngiliz tescilli prenslik olan Tripura (Hill Tippera) 15 Ekim 1949'da Hindistan'a katıldı ve Part C devleti oldu.",
   ic_not_gun:"Gün tek ikincil kaynaktan (Britannica «Tripura» arama özeti, madde açılamadı); akademik teyit yok — tripura-manikya künyesi t=1949-10-15 ile aynı.",
-  kaynak:"tripura-manikya künyesi (devletler.js) t=1949-10-15 · Britannica «Tripura» (arama özeti; madde açılamadı) · IGI XIII «Hill Tippera» s.118 (1808'den beri İngiliz tescili)", sinif:"D" },
+  kaynak:"tripura-manikya künyesi (devletler.js) t=1949-10-15 · IGI XIII «Hill Tippera» s.118 (1808'den beri İngiliz tescili)", sinif:"D" },
 
 { kimlik:"m-011360","toprak":true,  t:"1559-02-02", devlet:"portekiz-hindistani-goa", taraflar:["portekiz-hindistani-goa"],
   b:"Portekizliler Daman'ı Gucerât'tan aldı: Daman, Portekiz Hindistanı'na (Goa-Daman-Diu) katıldı.",

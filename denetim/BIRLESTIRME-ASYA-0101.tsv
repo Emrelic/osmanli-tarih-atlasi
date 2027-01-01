@@ -1,0 +1,101 @@
+no	devlet	kalan	diger	sonuc	yeni_t	neden
+1	abd-ordu-askeri-hukumeti-kore,japon-kore	m-018499	m-029817	birlesti		Aynı teslim ve ABD askerî idaresinin kuruluşu, aynı gün.
+2	abd-ordu-askeri-hukumeti-kore	m-018566	m-030029	birlesti		Aynı gün askerî hükümet sona erdi; Hodge görevi bunun sonucu. NO 3 ile ortak d.
+3	abd-ordu-askeri-hukumeti-kore	m-018566	m-030028	birlesti		Aynı cumhuriyet ilanı. NO 2 ile ortak d.
+4	azuchi-momoyama	m-011495	m-025314	birlesti		Aynı Kyoto'ya giriş ve Yoshiaki'nin şogun yapılışı.
+5	azuchi-momoyama,muromachi	m-011564	m-011563	birlesti		Aynı sürgün ve şogunluğun sonu, yıl düzeyi.
+6	azuchi-momoyama	m-011723	m-025392	birlesti		Aynı Honnō-ji olayı.
+7	azuchi-momoyama	m-011962	m-025458	birlesti		Aynı Sekigahara Savaşı.
+8	babur-imparatorlugu	m-010837	m-010836	birlesti		Aynı Hânüvâ (Khanwa) savaşı.
+9	babur-imparatorlugu	m-012794	m-012793	birlesti		Aynı cizye kararı.
+10	babur-imparatorlugu	m-015632	m-027669	birlesti		Aynı teslim, aynı gün. Silinenin Holmes kaynağı (21 Eylül) kalana taşınmaya değer.
+11	babur-kabil	m-946015	m-200181	ikisi-kalsin		Bâmiyan'a varış ile Kâbil-Gazne'nin alınması ayrı eylemler; yalnız ay ortak.
+12	bahavelpur	m-018616	m-018613	birlesti		Aynı birleşme ve devletin sonu. Pencap/Tek Birim ifadesi çelişkili, d'ye alınmadı; gün kalanda.
+13	baroda	m-018575	m-030072	birlesti		Aynı katılım, aynı gün.
+14	behmeni	m-009414	m-024434	birlesti		Aynı başkent taşınması.
+15	behmeni	m-010102	m-024760	birlesti		Aynı idam. Kalanın 5 Nisan günü için iki kayıtta da kaynak cümlesi yok.
+16	bengal-nevabligi	m-013263	m-026059	birlesti		Aynı Murşid Kulı Han valiliği, yıl düzeyi.
+17	bengal-sultanligi	m-008296	m-023863	birlesti		Aynı Bengal'in Delhi'den ayrılışı.
+18	bharatpur-cat	m-018556	m-029993	birlesti		Aynı Matsya Birliği kuruluşu.
+19	bhopal-eyaleti-1949	m-018626	m-030318	birlesti		Aynı 1956 birleşmesi.
+20	cavnpur-sultanligi	m-008972	m-024228	birlesti		Aynı Şarkî sultanlığının doğuşu.
+21	cin-cumhuriyeti,cin-halk-cumhuriyeti	m-018582	m-030089	birlesti		Aynı ÇHC ilanı.
+22	cin-halk-cumhuriyeti	m-018596	m-030140	birlesti		Aynı On Yedi Madde Anlaşması.
+23	cin-halk-cumhuriyeti	m-018875	m-032011	birlesti		Aynı Makao devri.
+24	cin-sovyet-cumhuriyeti	m-017934	m-029491	birlesti		Aynı gün Ruijin'in boşaltılması, Uzun Yürüyüş başlangıcı.
+25	cunagadh	m-018543	m-018544	birlesti		Aynı Cunagadh devralınması.
+26	edo-bakufu	m-012002	m-025471	atlandi: kimlik uyumsuz		Aynı kuruluş. NO 27 m-012002'yi sildiği için kalan zincirle m-012001.
+27	edo-bakufu	m-012001	m-012002	birlesti		Aynı şogunluk kuruluşu.
+28	edo-bakufu	m-012344	m-012337	birlesti		Aynı sankin-kōtai kararı. 3 Ağustos günü için kaynak cümlesi yok; kalanda çelişki notu var.
+29	edo-bakufu	m-012395	m-025638	birlesti		Aynı Sakoku fermanı.
+30	edo-bakufu	m-012413	m-038795	birlesti		Aynı Dejima'ya taşınma. Silinen yalnız yıl veriyor; 25 Haziran günü teyitsiz.
+31	edo-bakufu	m-015548	m-027615	birlesti		Aynı Perry gelişi.
+32	edo-bakufu	m-015649	m-015650	birlesti		Aynı 1858 antlaşması.
+33	edo-bakufu	m-015862	m-015892	birlesti		Aynı Taisei Hōkan, iki kayıtta da 9 Kasım.
+34	edo-bakufu,meiji-japonya	m-015902	m-015903	birlesti		Aynı restorasyon fermanı.
+35	farukiler	m-011964	m-025459	birlesti		Aynı Asîrgarh'ın alınışı ve Fârûkîlerin sonu.
+36	formosa-cumhuriyeti	m-016497	m-028466	birlesti		Aynı cumhuriyet ilanı.
+37	formosa-cumhuriyeti	m-016501	m-028478	birlesti		Aynı Tainan'ın düşüşü.
+38	gucerat-sultan	m-009247	m-024364	birlesti		Aynı yeni başkent olayı. Silinendeki 26 Şubat kaynakta okunmamış; gün alınmadı.
+39	gvalyar	m-014008	m-026456	birlesti		Aynı Salbai Antlaşması. Garantörlük bilgisi yalnız zayıf kaynaklı kayıtta, eklenmedi.
+40	hindistan-cumh	m-018541	m-029961	birlesti		Aynı katılım belgesi.
+41	hindistan-cumh	m-018564	m-030018	birlesti		Aynı Madhya Bharat'a katılım.
+42	hollanda-formo	m-012349	m-025616	ikisi-kalsin		Mattau yenilgisi (1635) ile köylerin 1636 toprak devri ayrı olaylar.
+43	ingiliz-hindis,nagpur-bhonsle	m-015556	m-027618	birlesti		Aynı ölüm ve ilhak.
+44	ispanyol-formosa	m-012425	m-025669	birlesti		Aynı kalenin alınışı.
+45	japonya-devleti	m-018529	m-029943	birlesti		Aynı anayasanın yürürlüğe girişi.
+46	japonya-devleti	m-991048	m-030169	birlesti		Aynı yürürlüğe giriş.
+47	kalat-hanligi	m-018557	m-029995	birlesti		Aynı katılma belgesi.
+48	kalikut	m-024842	m-024843	birlesti		Aynı varış. Silinen kaynaksız, 20 Mayıs t verilmedi; kalanın 1 Mayıs'ı ay temsili, ayrıca düzeltilmeli.
+49	kamakura	m-008213	m-023817	birlesti		Aynı şogunluğun yıkılışı.
+50	kesmir	m-009348	m-024418	birlesti		Silinen aynı tahta çıkış tarihinde dönem özeti; içerik kalanda var.
+51	koch-bihar	m-018572	m-030049	birlesti		Aynı katılım, 1949. Kalanın kaynağı IGI; silinenin kaynağı bulunamamış.
+52	kolhapur	m-013427	m-026138	birlesti		Aynı Varna Antlaşması, 1731. Kalan Gordon monografisine dayanıyor; silinen Vikipedi.
+53	kolhapur	m-018573	m-030056	birlesti		Aynı Bombay'a katılım. Silinendeki 1 Şubat 1949 anlaşma tarihi kaynaksız, doğrulanmadı; eklenmedi.
+54	maldivler-cumhuriyeti	m-018724	m-039577	birlesti		Aynı cumhuriyet ilanı, 11 Kasım 1968. Kalan TDV ve resmî kaynakla günlü.
+55	mancukuo	m-940637	m-029456	birlesti		Aynı göreve başlama, 9 Mart 1932; ikisi de FRUS belge 746.
+56	mancukuo	m-018489	m-029805	birlesti		Aynı dağılma ilanı, 17 Ağustos 1945; kalan daha zengin ve alıntılı.
+57	manipur	m-013264	m-026065	birlesti		Aynı resmî din ilanı. Ekim 1717 yalnız kalanın kaynağında; silinen kaynaksız, t verilmedi.
+58	manipur	m-014835	m-027085	birlesti		Aynı Birmanya işgali, 1819; kalan Kamei kaynaklı ve gövdeli.
+59	manipur	m-016440	m-028378	birlesti		Aynı idam, 13 Ağustos 1891; kalan Kamei kaynaklı.
+60	meiji-japonya	m-016689	m-016690	birlesti		Aynı antlaşma, 5 Eylül 1905; kalanın sınır bilgisi ile silinenin savaş bağlamı birleştirildi.
+61	meiji-japonya	m-016778	m-028788	birlesti		Aynı ilhak, 29 Ağustos 1910. Silmeden önce silinenin Joseon künye bitişiyle bağı kontrol edilmeli.
+62	meiji-japonya	m-018497	m-029814	birlesti		Aynı teslim imzası, 2 Eylül 1945; kalan gövdeli, Avalon ve LoC.
+63	meysur	m-013722	m-026291	birlesti		Aynı iktidarı ele geçirme, 1761; kalan kaynaklı ve ay hassasiyetli.
+64	meysur	m-014013	m-026459	birlesti		Aynı ölüm ve halefiyet, 7 Aralık 1782. Gün iki kayıtta da teyitsiz; ay TDV.
+65	meysur	m-014051	m-026499	birlesti		Aynı elçilik, 1786. Silinende Choudhury'ye göre Mart'ta yola çıkış var; alıntı cümlesi yok, t verilmedi.
+66	meysur-racaligi	m-015109	m-027276	birlesti		Aynı yönetime el koyma, 1831. 19 Ekim yalnız Vikipedi dayanaklı; t verilmedi.
+67	meysur-racaligi	m-028159	m-028158	birlesti		Aynı iade töreni, 25 Mart 1881; kalanda Hansard alıntısı var. Temsilciler Meclisi ayrıntısı okunmamış.
+68	mogolistan	m-348004	m-029392	birlesti		Aynı cumhuriyet ilanı, 1924. 26 Kasım günü iki kayıtta da teyitsiz.
+69	multan-langah	m-010828	m-025079	birlesti		Aynı hanedana son verme, 1527; kalan TDV kaynaklı.
+70	muromachi	m-008254	m-008255	birlesti		Aynı bakufu kuruluşu, 10 Aralık 1336; silinendeki saray bölünmesi bilgisi taşındı.
+71	muromachi	m-008951	m-024209	birlesti		Aynı saray birleşmesi, 1392. Kalandaki 19 Kasım günü kendi kaynak alanında teyitsiz.
+72	muromachi	m-009082	m-024287	birlesti		Aynı Ming ticaretinin başlatılması, 1401; kalan gövdeli ve Sansom dayanaklı.
+73	muromachi	m-009899	m-024670	birlesti		Aynı Ōnin Savaşı başlangıcı, 1467; kalan günlü ve TDV.
+74	muromachi	m-011564	m-025352	birlesti		Aynı sürgün, 1573. Silinendeki 15 Ağustos için kaynak alanı yok; t verilmedi, gün ayrıca doğrulanmalı.
+75	nagpur-bhonsle	m-015556	m-015557	birlesti		Aynı ilhak, 11 Aralık 1853; silinendeki Chhattisgarh ve 1857 bilgisi taşındı.
+76	nanjing-wang-jingwei	m-018143	m-029648	birlesti		Aynı antlaşma, 30 Kasım 1940; ortak bildiri bilgisi eklendi.
+77	nepal	m-013799	m-026357	birlesti		Aynı Katmandu'nun alınışı, 25 Eylül 1768; başkent taşınması bilgisi eklendi.
+78	nepal	m-014797	m-027036	birlesti		Aynı antlaşmanın yürürlüğü, 4 Mart 1816; kalan Aitchison ve TDV.
+79	nepal	m-015410	m-027487	birlesti		Aynı Kot Katliamı. 14/15 Eylül farkı; alıntılanan TDV cümlesi yalnız 1846 diyor.
+80	nepal	m-015606	m-015607	birlesti		Aynı antlaşma, Mart 1856; silinendeki hükümler taşındı. 24/25 Mart çelişkisi defterde.
+81	nepal	m-015717	m-944107	birlesti		Aynı toprak iadesi, 1860; kalan Aitchison ile günlü, silinen yalnız yıl.
+82	nepal	m-017765	m-017763	birlesti		Aynı 1923 antlaşması; silinen müzakere yer tutucusu. Kalanın günü 29 Ekim 1923 ufkunun ötesinde.
+83	portekiz-hindistani-goa	m-018674	m-030522	birlesti		Aynı teslim, 19 Aralık 1961. Silinenin künye bitişiyle bağı kontrol edilmeli.
+84	ranthambore-cauhan	m-007892	m-023663	birlesti		Aynı kale teslimi, 11 Temmuz 1301, aynı Majumdar. Silinenin 'son' türü kalana bağlanmalı.
+85	ryukyu	m-012078	m-025496	birlesti		Aynı Satsuma işgali, 1609. Silinendeki 4 Mayıs için kaynak yok; t verilmedi.
+86	ryukyu	m-016182	m-028124	birlesti		Aynı ilga, 27 Mart 1879; kalan alıntılı ansiklopedi kaynağı taşıyor.
+87	ryukyu-abd-idaresi	m-018438	m-029775	birlesti		Aynı çıkarma ve idare kuruluşu, 1 Nisan 1945; muharebe başlangıcı eklendi.
+88	ryukyu-abd-idaresi	m-018737	m-030870	birlesti		Aynı iade, 15 Mayıs 1972; kalan evrende, kaynakları resmî.
+89	sanzan	m-008093	m-023757	birlesti		Aynı üçe bölünme, 1322; kalan gövdeli ve yıl beyanlı.
+90	sih-imparatorlugu	m-015286	m-027394	birlesti		Aynı ölüm, 27 Haziran 1839; kalan Grewal kaynaklı.
+91	sikkim-krallik	m-018748	m-030969	birlesti		Aynı katılım, 16 Mayıs 1975. İki kaydın kaynakları da zayıf; akademik teyit gerekir.
+92	sind	m-011250	m-011253	birlesti		Aynı hanedan geçişi, 1554; Îsâ Han adı kalana taşındı.
+93	sind	m-015361	m-027448	birlesti		Aynı Miyânî Muharebesi, 17 Şubat 1843; kalan TDV dayanaklı.
+94	sri-lanka	m-018552	m-029986	birlesti		Aynı bağımsızlık. Üçlü küme (#95): m-029986 bir kez silinir; m-018553 ile m-018552 ayrıca değerlendirilmeli.
+95	sri-lanka	m-018552	m-029986	birlesti		Aynı bağımsızlık, 4 Şubat 1948. Başlıkta Türkçe harfler düzeltildi; d de harfsiz, ayrıca düzeltilmeli.
+96	swat-devleti	m-018725	m-030793	birlesti		Aynı entegrasyon duyurusu, 28 Temmuz 1969; Dir ve Chitral kalanın metninde var.
+97	tibet-ganden-phodrang	m-018640	m-030410	birlesti		Aynı fesih emri, 28 Mart 1959; kalan evrende ve gövdeli.
+98	tripura-manikya	m-018586	m-030092	birlesti		Aynı katılım, 15 Ekim 1949; kalan gövdeli.
+99	vijayanagara	m-008247	m-023832	birlesti		Aynı kuruluş, 1336; kalan TDV kaynaklı.
+100	yadava	m-008053	m-023745	birlesti		Aynı ilhak, 1318; kalan TDV kaynaklı ve gövdeli.

@@ -17,19 +17,19 @@
 
 window.KRONOLOJI_COK_1923_1945 = [
 
-{ kimlik:"m-017765","toprak":true,  t:"1923-12-21",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-017763 (kronoloji_guney_asya.js, t 1923-10-29, b «Nepal, İngiltere ile tam bağımsızlığını tanıyan antlaşmayı müzakere ediyordu») notları: ic_not_d: Atlasın ufku 29 Ekim 1923'te bittiği için madde bu güne yerleştirildi; antlaşmanın gerçek tarihi metinde açıkça yazılıdır. · LAB-3112 d’den taşındı: [Nepal — Rana]", kimlik:"m-017765","toprak":true,  t:"1923-12-21",
   b:"İngiltere-Nepal Dostluk Antlaşması: Nepal'in bağımsızlığı teyit edildi",
   tur:"bagimsizlik",
-  onem:4,
-  dunya:2,
+  onem:5,
+  dunya:3,
   kapsam:"dis",
-  etiket:["antlasma", "bagimsizlik", "konu-diplomasi"],
+  etiket:["antlasma","bagimsizlik","konu-diplomasi","diplomasi","konu-siyasi"],
   taraflar:["nepal", "ingiltere", "ingiliz-hindistani"],
   gun:"21 Aralık 1923 (Gurkha Museum)",
   yer:"Katmandu (Singha Durbar)", yer_id:"Katmandu",
   yer_kon:[27.7, 85.32],
-  d:"Rana başbakanı Çandra Şumşer ile İngiliz elçisi William O'Connor Katmandu'daki Singha Durbar'da Sürekli Barış ve Dostluk Antlaşması'nı imzaladı. Antlaşma Nepal'in bağımsızlığını ve İngiliz Hindistanı ile özel ilişkisini teyit etti; Nepal böylece Hint prensliklerinden ayrı bir devlet olarak tanındı.",
-  kaynak:"The Gurkha Museum (Winchester), 'The Anglo-Nepal Treaty of 1923' https://thegurkhamuseum.co.uk/blog/the-anglo-nepal-treaty-of-1923/ : \"The Treaty of Friendship was signed with the UK on 21 December 1923 at the Singha Durbar (Lion's Palace) in Kathmandu.\" · LOC Nepal 'The Ranas' http://countrystudies.us/nepal/15.htm : \"A Treaty of Perpetual Peace and Friendship signed in 1923 confirmed the independence of Nepal and its special relationship with British India.\" · TDV 'Nepal' https://islamansiklopedisi.org.tr/nepal : \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923).\"",
+  d:"Rana başbakanı Çandra Şumşer ile İngiliz elçisi William O'Connor Katmandu'daki Singha Durbar'da Sürekli Barış ve Dostluk Antlaşması'nı imzaladı. Antlaşma, I. Dünya Savaşı'nda İngiltere'ye verilen asker desteğinin karşılığı olarak Nepal'in bağımsızlığını ve İngiliz Hindistanı ile özel ilişkisini teyit etti; Nepal böylece Hint prensliklerinden ayrı bir devlet olarak tanındı.",
+  kaynak:"The Gurkha Museum (Winchester), 'The Anglo-Nepal Treaty of 1923' https://thegurkhamuseum.co.uk/blog/the-anglo-nepal-treaty-of-1923/ : \"The Treaty of Friendship was signed with the UK on 21 December 1923 at the Singha Durbar (Lion's Palace) in Kathmandu.\" · LOC Nepal 'The Ranas' http://countrystudies.us/nepal/15.htm : \"A Treaty of Perpetual Peace and Friendship signed in 1923 confirmed the independence of Nepal and its special relationship with British India.\" · TDV 'Nepal' https://islamansiklopedisi.org.tr/nepal : \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923).\" · nepal (TDV): \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923)\"",
   ic_not_d:"Kaynak: Gurkha Müzesi (kurumsal müze, sayfa 'blog' bölümünde ama müzenin kendi yayını)." },
 
 { kimlik:"m-017768","toprak":true,  t:"1924-01-11",
@@ -4212,7 +4212,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"USHMM '1941: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1941-key-dates : \"Hungary (November 20), Romania (November 23), and Slovakia (November 24) signed the Tripartite Pact and became Axis partners in 1940.\" · USHMM 'The Holocaust in Slovakia' https://encyclopedia.ushmm.org/content/en/article/the-holocaust-in-slovakia (özet)",
   ic_not_d:"İmza yeri kaynakta yok; yer_kon Berlin temsilî." },
 
-{ kimlik:"m-018143","toprak":false,  t:"1940-11-30",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-029648 (devletler.js, t 1940-11-30, b «Japonya Nanjing hükûmetini tanıdı; Japonya-Mançukuo-Çin ortak bildirisiyle resmî ilişkiler kuruldu (Temel İlişkiler Antlaşması).»)", "odak_yer": ["Nanking (Nanjing)"], kimlik:"m-018143","toprak":false,  t:"1940-11-30",
   b:"Japonya, Wang Jingwei'nin Nanking hükûmetini temel ilişkiler antlaşmasıyla tanıdı",
   tur:"antlasma",
   onem:4,
@@ -4223,7 +4223,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   gun:"30 Kasım 1940 (FRUS 1931-41 Japan c. II, d. 73)",
   yer:"Nanking", yer_id:"Nanking (Nanjing)",
   yer_kon:[32.06, 118.8],
-  d:"General Nobuyuki Abe ile Wang Jingwei Nanking'de Japonya-Çin Temel İlişkiler Antlaşması'nı ve ek anlaşmaları imzaladı. Japonya işgal altındaki Çin'deki kukla hükûmeti resmen tanıdı ve askerî varlığını antlaşmaya bağladı.",
+  d:"General Nobuyuki Abe ile Wang Jingwei Nanking'de Japonya-Çin Temel İlişkiler Antlaşması'nı ve ek anlaşmaları imzaladı. Japonya işgal altındaki Çin'deki kukla hükûmeti resmen tanıdı ve askerî varlığını antlaşmaya bağladı. Japonya-Mançukuo-Çin ortak bildirisiyle de resmî ilişkiler kuruldu.",
   kaynak:"FRUS Japan 1931–1941 c. II d. 73 'Treaty and Agreements Between Japan and the Wang Ching-wei Regime in Japanese-occupied China, Signed at Nanking, November 30, 1940' https://history.state.gov/historicaldocuments/frus1931-41v02/d73 (özet)" },
 
 { kimlik:"m-018144","toprak":true,  t:"1941-01-01",
@@ -7007,7 +7007,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Studies 'Indonesia — The National Revolution, 1945-50' http://countrystudies.us/indonesia/16.htm : 17 Ağustos ilanını izleyen gün yeni bir anayasa ilan edildi; Müttefikler Eylül sonuna kadar Cava'ya çıkmadı (özet); FRUS 1945 c. VI d. 852 https://history.state.gov/historicaldocuments/frus1945v06/d852 : Soekarno cumhuriyeti kendisi başkan, Hatta başkan yardımcısı olarak ilan etti (özet)",
   ic_not_d:"ÇELİŞKİ: FRUS d. 852 (8 Ekim 1945 memorandumu) Sukarno-Hatta ilanını 19 Ağustos 1945 diye verir; Country Studies anayasayı 18 Ağustos'a koyar ama başkanlık seçimine gün vermez. Başkanlık seçiminin 18 Ağustos olduğu Endonezya resmî kaynaklarıyla doğrulanamadı (dpr.go.id 403, mpr.go.id 500)." },
 
-{ kimlik:"m-018497","toprak":false,  t:"1945-09-02",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-029814 (devletler.js, t 1945-09-02, b «Japon İmparatorluğu Tokyo Körfezi'nde teslim belgesini imzaladı, Müttefik işgali başladı.») notları: ic_not: KAYNAK EKSİĞİ BEYANI: Vikipedi dayanağı kaldırıldı; 2 Eylül 1945 teslim günü bu gezide ayrıca akademik metinden okunmadı.", "odak_yer": ["Edo (Tokyo)"], kimlik:"m-018497","toprak":false,  t:"1945-09-02",
   b:"Japonya Tokyo Körfezi'nde USS Missouri'de teslimiyet belgesini imzaladı",
   tur:"son",
   onem:5,
@@ -7019,7 +7019,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer:"Tokyo Körfezi",
   yer_kon:[35.35, 139.75],
   d:"İmparator ve Japon hükûmeti adına imzalanan teslimiyet belgesiyle Japonya Potsdam Bildirisi'ni kabul etti ve Müttefik Devletlere teslim oldu. İkinci Dünya Savaşı sona erdi; Japonya Müttefik işgaline girdi.",
-  kaynak:"Avalon Project 'Instrument of Surrender' https://avalon.law.yale.edu/wwii/j4.asp : Tokyo Körfezi'nde 2 Eylül 1945'te imzalandı; 26 Temmuz 1945 Potsdam Bildirisi'nin şartları kabul edildi (özet); LoC Country Studies Japan http://countrystudies.us/japan/33.htm : USS Missouri'de imzalandı (özet)",
+  kaynak:"Avalon Project 'Instrument of Surrender' https://avalon.law.yale.edu/wwii/j4.asp : Tokyo Körfezi'nde 2 Eylül 1945'te imzalandı; 26 Temmuz 1945 Potsdam Bildirisi'nin şartları kabul edildi (özet); LoC Country Studies Japan http://countrystudies.us/japan/33.htm : USS Missouri'de imzalandı (özet) · Yale Avalon, Instrument of Surrender, https://avalon.law.yale.edu/wwii/j4.asp — \"on the SECOND day of SEPTEMBER, 1945\"",
   ic_not_d:"Künye t = 1945-09-02 pencere ucudur (D210); tur 'son' Japon İmparatorluğu'nun savaş dönemi rejiminin bitişini işaretler, künyenin kendisi 1947 anayasasına kadar sürdü." }
 
 ];

@@ -203,12 +203,6 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     kaynak:"TDV: bahavelpur (BAHÂVELPÛR)",
     ic_not_t:"katılma belgesinin günü TDV'de yok; gün yazılmadı",
     taraflar:["bahavelpur"], etiket:["konu-siyasi"] },
-  { kimlik:"m-018613","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1955-01-01", k:"siyasi",tur:"siyasi", b:"Bahâvelpûr Pencap eyaletine katıldı, nevvâblık sona erdi",
-    gun:"(kaynak yıl verir)", yer:"Bahâvelpûr", yer_id:"Bahâvelpûr",
-    d:"Bahâvelpûr toprakları komşu idarî birimlerle birleştirilerek Pakistan'ın Pencap eyaletine katıldı; nevvâblığın ayrı devlet olarak varlığı böylece bitti.",
-    kaynak:"TDV: bahavelpur (BAHÂVELPÛR)",
-    ic_not_t:"künye t:1955-10-14 günü bu maddeye dayanak yapılmadı (künye günü kaynak değildir); TDV yıl verir",
-    taraflar:["bahavelpur"], etiket:["konu-siyasi"] },
 
 // === AHOM (ahom) ====================================================
   { kimlik:"m-012642","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1662-01-01", k:"savas",tur:"savas", b:"Bâbürlü valisi Mîr Cümle Assam'ı istila edip Ahom başşehri Garhgaon'u aldı",
@@ -325,7 +319,7 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     taraflar:["karnatik"], etiket:["konu-siyasi"] },
 
 // === KOLHAPUR (kolhapur) =============================================
-  { kimlik:"m-013427","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1731-01-01", k:"antlasma",tur:"antlasma", b:"Varna Antlaşması: Kolhapur ile Satara arasında Maratha tahtı bölüşüldü",
+  { "ic_not": "IKIZ-ASYA-0101: birleştirilen m-026138 (devletler.js, t 1731-01-01, b «Varna Antlaşması: Kolhapur Racası Sambhaji ile Satara Şahu'su iki ayrı Bhonsle merkezini resmîleştirdi.») notları: ic_not_b: #580: b'den tasinan kaynak/calisma notu: (gün yok)", "odak_yer": ["Kolhapûr"], kimlik:"m-013427","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1731-01-01", k:"antlasma",tur:"antlasma", b:"Varna Antlaşması: Kolhapur ile Satara arasında Maratha tahtı bölüşüldü",
     gun:"(kaynak yıl verir)", yer:"Varna", yer_id:"Kolhapûr",
     kisiler:"Şâhû · II. Sambhâcî",
     d:"Satara'daki Şâhû ile Kolhapur'daki II. Sambhâcî, Varna'da yaptıkları antlaşmayla iki ayrı Maratha tahtını karşılıklı tanıdı; Varna nehrinin güneyi Kolhapur'a bırakıldı ve Kolhapur ayrı bir devlet olarak kaldı.",
@@ -359,7 +353,7 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     taraflar:["indor"], etiket:["konu-siyasi"] },
 
 // === GVALYAR (gvalyar) ===============================================
-  { kimlik:"m-014008","toprak":false,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1782-05-17", k:"antlasma",tur:"antlasma", b:"Salbai Antlaşması: Mahâdcî Sindiya'nın arabuluculuğuyla Birinci Anglo-Maratha Savaşı bitti",
+  { "ic_not": "IKIZ-ASYA-0101: birleştirilen m-026456 (devletler.js, t 1782-05-17, b «Salbai Antlaşması ile Birinci Anglo-Maratha Savaşı bitti; Mahadji Sindiya antlaşmanın karşılıklı garantörü oldu.»)", "odak_yer": ["Gvalyar (Gwalior)"], kimlik:"m-014008","toprak":false,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1782-05-17", k:"antlasma",tur:"antlasma", b:"Salbai Antlaşması: Mahâdcî Sindiya'nın arabuluculuğuyla Birinci Anglo-Maratha Savaşı bitti",
     gun:"17 Mayıs 1782", yer:"Salbai", yer_id:"Gvalyar (Gwalior)",
     kisiler:"Mahâdcî Sindiya",
     d:"Gvalyar hükümdarı Mahâdcî Sindiya'nın arabuluculuğuyla imzalanan Salbai Antlaşması Birinci Anglo-Maratha Savaşı'nı bitirdi; Sindiya'nın Hindistan siyasetindeki ağırlığı arttı, Salsette İngilizlerde kaldı.",
@@ -382,16 +376,9 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     ic_not_kaynak:"eser bu oturumda açılmadı",
     ic_not_t:"ilan 15 Ağustos, Pakistan'ın kabulü Eylül 1947 olarak bilinir; iki gün ayrışabildiği için yıl yazıldı",
     taraflar:["cunagadh"], etiket:["konu-siyasi"] },
-  { kimlik:"m-018544","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1947-11-09", k:"siyasi",tur:"siyasi", b:"Hindistan Cunagadh'ın idaresini devraldı",
-    gun:"9 Kasım 1947", yer:"Cunagadh", yer_id:"Cûnâgadh",
-    kisiler:"III. Mahabet Han",
-    d:"Nevabın Karaçi'ye kaçmasından sonra devlet divanının çağrısıyla Hindistan hükümeti Cunagadh'ın idaresini devraldı; Şubat 1948'deki halk oylamasıyla katılma kesinleşti.",
-    kaynak:"V. P. Menon, The Story of the Integration of the Indian States (Longmans, 1956)",
-    ic_not_kaynak:"eser bu oturumda açılmadı; gün standart literatürde ihtilafsız",
-    taraflar:["cunagadh"], etiket:["konu-siyasi"] },
 
 // === MEYSÛR RACALIĞI (meysur-racaligi) ===============================
-  { kimlik:"m-015109","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1831-01-01", k:"siyasi",tur:"siyasi", b:"İngilizler Meysûr racalığının yönetimini doğrudan üstlendi",
+  { "ic_not": "IKIZ-ASYA-0101: birleştirilen m-027276 (devletler.js, t 1831-10-19, b «Kötü yönetim gerekçesiyle İngilizler Mysore'u doğrudan yönetime aldı, Mysore Komisyonu'nu kurdu») notları: ic_not_b: LAB-3112 b’den taşındı: kurdu (Bentinck bildirisi 21 Ekim; komisyon başlangıcı 19 Ekim olarak da verilir).", "odak_yer": ["Seringapatam (Şrirangapatnam)"], kimlik:"m-015109","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1831-01-01", k:"siyasi",tur:"siyasi", b:"İngilizler Meysûr racalığının yönetimini doğrudan üstlendi",
     gun:"(kaynak yıl verir)", yer:"Meysûr", yer_id:"Meysûr (Mysore)",
     kisiler:"III. Krişnaraca Vodeyar",
     d:"Nagar bölgesindeki köylü ayaklanması ve mâlî kötü yönetim gerekçesiyle Genel Vali Bentinck, III. Krişnaraca Vodeyar'ı yönetimden uzaklaştırdı; Meysûr elli yıl İngiliz komiserlerince yönetildi ve 1881'de hanedana iade edildi.",

@@ -22,11 +22,6 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   taraflar:["edo-bakufu","azuchi-momoyama"], etiket:["konu-askeri","konu-siyasi"],
   ic_not_t:"Yıl kaynaklı; gün ay takvimidir, çevrim uydurulmadı." },
 
-{ kimlik:"m-012337","toprak":false,  onem:4, dunya:1, bolge_onem:2, puan_s:"v2", t:"1635-01-01", k:"siyasi",tur:"siyasi", b:"Sankin-kotai (nöbetleşe Edo ikameti) zorunlu hale geldi — daimyo'lar Edo'ya bağlandı",
-  gun:"1635 (yıl)", yer:"Edo", yer_id:"Edo (Tokyo)", kisiler:"Tokugawa Iemitsu",
-  d:"Üçüncü şogun Iemitsu, 1635'te yenilenen «buke shohatto» (savaşçı hanedan yasaları) ile daimyo'ların yılın yarısını Edo'da geçirmesini ve ailelerini orada bırakmasını zorunlu kıldı. Bu düzen daimyo'ları borçlandırarak şogunluğa bağımlı kıldı ve yolların, konaklama şehirlerinin gelişmesini sağladı.",
-  kaynak:"Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000) · John Whitney Hall (ed.), The Cambridge History of Japan, cilt 4 (Cambridge UP, 1991). Sayfa verilmedi.",
-  taraflar:["edo-bakufu"], etiket:["konu-siyasi","konu-idari"] },
 
 { kimlik:"m-012375","toprak":false,  onem:4, dunya:2, bolge_onem:2, puan_s:"v2", odak_yer:["Kyoto"], t:"1638-01-01", k:"askeri",tur:"askeri", b:"Shimabara İsyanı bastırıldı — Hıristiyanlık yasağı ve ülkenin kapanması pekişti",
   ic_not_ham_gun:"Nisan 1638 (Japon ay takvimi; isyan 1637 sonunda başlamıştı, Gregoryen çevrim sınanmadı)", gun:"Nisan 1638", yer:"Shimabara",
@@ -42,17 +37,17 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   kaynak:"Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000) · William G. Beasley, The Meiji Restoration (Stanford UP, 1972). Sayfa verilmedi.",
   taraflar:["edo-bakufu"], etiket:["konu-diplomasi","konu-siyasi"] },
 
-{ kimlik:"m-015649","toprak":false,  onem:4, dunya:3, bolge_onem:3, puan_s:"v2", t:"1858-07-29", k:"siyasi",tur:"siyasi", b:"Harris Antlaşması — eşitsiz ticaret antlaşmaları dönemi başladı",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-015650 (kronoloji_japonya.js, t 1858-07-29, b «ABD ile \"eşitsiz\" Ansei Ticaret Antlaşması imzalandı») notları: ic_not_d: LAB-3112 d’den taşındı: [Edo Şogunluğu]", "yer_kon": [35.44,139.64], kimlik:"m-015649","toprak":false,  onem:4, dunya:3, bolge_onem:3, puan_s:"v2", t:"1858-07-29", k:"siyasi",tur:"siyasi", b:"Harris Antlaşması — eşitsiz ticaret antlaşmaları dönemi başladı",
   gun:"29 Temmuz 1858", yer:"Edo", yer_id:"Edo (Tokyo)", kisiler:"Townsend Harris, Ii Naosuke",
-  d:"Amerikan konsolosu Townsend Harris ile imzalanan ticaret antlaşması, yeni limanları (Kanagawa, Nagasaki, Niigata, Hyōgo) ticarete açtı, yabancılara konsolosluk yargısı ve düşük gümrük verdi. Hükûmet imparatorun onayını almadan imzaladığı için karşı çıkanlar şogunluğu gayrimeşru ilan etti ve Sonnō jōi hareketi güçlendi.",
-  kaynak:"William G. Beasley, The Meiji Restoration (Stanford UP, 1972) · Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000). Sayfa verilmedi.",
-  taraflar:["edo-bakufu"], etiket:["konu-diplomasi","konu-siyasi"] },
+  d:"Amerikan konsolosu Townsend Harris ile imzalanan ticaret antlaşması, yeni limanları (Kanagawa, Nagasaki, Niigata, Hyōgo) ticarete açtı, yabancılara konsolosluk yargısı ve düşük gümrük verdi. Kısa sürede Hollanda, Rusya, İngiltere ve Fransa'yla benzerleri imzalandı; bu eşitsiz antlaşmalar zinciri Meiji döneminin başlıca dış politika hedeflerinden birini doğurdu. Hükûmet imparatorun onayını almadan imzaladığı için karşı çıkanlar şogunluğu gayrimeşru ilan etti ve Sonnō jōi hareketi güçlendi.",
+  kaynak:"William G. Beasley, The Meiji Restoration (Stanford UP, 1972) · Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000). Sayfa verilmedi. · National Diet Library, Modern Japan in archives, Chronological Table, https://www.ndl.go.jp/modern/e/utility/chronology.html",
+  taraflar:["edo-bakufu"], etiket:["konu-diplomasi","konu-siyasi","antlasma","ekonomi","sömürgecilik","konu-ekonomi"] },
 
-{ kimlik:"m-015862","toprak":true,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", t:"1867-11-09", k:"siyasi",tur:"siyasi", b:"Tokugawa Yoshinobu yönetimi imparatora geri verdi (Taisei Hōkan)",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-015892 (kronoloji_japonya.js, t 1867-11-09, b «Şogun Yoshinobu iktidarı imparatora iade etti (Taisei Hōkan)») notları: ic_not_d: LAB-3112 d’den taşındı: [Edo Şogunluğu] … (bkz. altta)", kimlik:"m-015862","toprak":true,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", t:"1867-11-09", k:"siyasi",tur:"siyasi", b:"Tokugawa Yoshinobu yönetimi imparatora geri verdi (Taisei Hōkan)",
   ic_not_ham_gun:"Kasım 1867 (Japon ay takvimi; Gregoryen çevrim sınanmadı)", gun:"9 Kasım 1867", yer:"Kyoto", yer_id:"Kyoto", kisiler:"Tokugawa Yoshinobu",
-  ic_not_ham_d:"Son şogun Yoshinobu, Satsuma ve Chōshū'nun darbe hazırlığı karşısında 1867 sonbaharında yönetimi imparatora iade etti ve şogunluk devlet işlerinden fiilen çekildi. Bu, ocak 1868'deki Meiji Restorasyonu ilanından (künyenin bitiş günü) önceki son adımdır; Boshin Savaşı yine de çıkmıştır.", d:"Son şogun Yoshinobu, Satsuma ve Chōshū'nun darbe hazırlığı karşısında 1867 sonbaharında yönetimi imparatora iade etti ve şogunluk devlet işlerinden fiilen çekildi. Bu, ocak 1868'deki Meiji Restorasyonu ilanından önceki son adımdır; Boshin Savaşı yine de çıkmıştır.",
-  kaynak:"William G. Beasley, The Meiji Restoration (Stanford UP, 1972) · Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000). Sayfa verilmedi. · W. G. Beasley, The Meiji Restoration (Stanford UP 1972), s. 280-281: 9 Kasım 1867",
-  taraflar:["edo-bakufu"], etiket:["konu-siyasi"],
+  ic_not_ham_d:"Son şogun Yoshinobu, Satsuma ve Chōshū'nun darbe hazırlığı karşısında 1867 sonbaharında yönetimi imparatora iade etti ve şogunluk devlet işlerinden fiilen çekildi. Bu, ocak 1868'deki Meiji Restorasyonu ilanından (künyenin bitiş günü) önceki son adımdır; Boshin Savaşı yine de çıkmıştır.", d:"Son şogun Yoshinobu, Satsuma ve Chōshū'nun darbe hazırlığı karşısında 1867 sonbaharında yönetimi imparatora iade etti ve şogunluk devlet işlerinden fiilen çekildi. Bu, Ocak 1868'deki Meiji Restorasyonu ilanından önceki son adımdır; Boshin Savaşı yine de çıkmış ve 1869'a kadar sürmüştür.",
+  kaynak:"William G. Beasley, The Meiji Restoration (Stanford UP, 1972) · Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000). Sayfa verilmedi. · W. G. Beasley, The Meiji Restoration (Stanford UP 1972), s. 280-281: 9 Kasım 1867 · National Diet Library, Modern Japan in archives, Chronological Table, https://www.ndl.go.jp/modern/e/utility/chronology.html (19.12.2026 okundu). Kaynağın verdiği: 9 Kasım 1867 (Japon: Keio 3/10/14)",
+  taraflar:["edo-bakufu"], etiket:["konu-siyasi","siyaset","son"],
   ic_not_t:"Yıl kaynaklı; gün ay takvimidir, çevrim uydurulmadı. · LAB2-3112: t 1867-01-01 → 1867-11-09; dayanak: Taisei Hōkan dilekçesi 9 Kasım 1867'de (Gregoryen; Keiō 3, 10. ay 14. gün) imparatora sunuldu, 10 Kasım'da saray kabul etti (Beasley 1972, s. ~280-281; tek akademik kaynak). Beasley Gregoryen gün verir, ay takvimi çevrimi yapılmadı. 'Kasım 1867' gün metni '9 Kasım 1867' olmalı.", ic_not_gun:"LAB2-3112: önceki gün etiketi «Kasım 1867»" },
 
 // ── TİMOR BEYLİKLERİ ───────────────────────────────────────────────
@@ -251,7 +246,7 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 
 
 // ── RYUKYU KRALLIĞI ────────────────────────────────────────────────
-{ kimlik:"m-012078","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Kyoto"], t:"1609-01-01", k:"askeri",tur:"askeri", b:"Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-025496 (devletler.js, t 1609-05-04, b «Japon Satsuma Hanı adayı işgal edip haraca bağladı (Çin'e bağlılık da sürdü)») notları: ic_not_takvim: Keichō 14/4/1 (ay-güneş) = Gregoryen 1609-05-04 Naha barışı (世界大百科事典 [O], NAOJ); sefer çıkışı 3/4 = 1609-04-08. Eski 1609-01-01 yıl-temsiliydi", kimlik:"m-012078","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Kyoto"], t:"1609-01-01", k:"askeri",tur:"askeri", b:"Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi",
   gun:"1609 (yıl; ilkbahar)", yer:"Shuri", kisiler:"Shimazu Iehisa, Shō Nei",
   d:"Satsuma han'ı (Shimazu ailesi) Edo şogunluğunun onayıyla 1609'da Ryukyu'ya asker çıkarıp kralı Shō Nei'yi esir aldı. Krallık adıyla bağımsız kaldı ama Satsuma'ya vergi verdi; aynı zamanda Ming ve sonra Qing'e bağlılığını sürdürerek iki devlete birden tâbi oldu.",
   kaynak:"Gregory Smits, Visions of Ryukyu: Identity and Ideology in Early-Modern Thought and Politics (University of Hawai'i Press, 1999) · George H. Kerr, Okinawa: The History of an Island People (Tuttle, 1958). Sayfa verilmedi.",
