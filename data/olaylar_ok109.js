@@ -133,7 +133,7 @@ window.OLAYLAR_OK109 = [
     gun: "1 Aralık 1918",
     yer: "Belgrad, Zagreb, Saraybosna, Erdel, Suçava, Çernovitz",
     kisiler: "Karadordević hânedanı, I. Ferdinand",
-    d: "Avusturya-Macaristan'ın dağılmasıyla imparatorluktan ayrılan Slavların Sırbistan'la birleşmesi sonucu 1 Aralık 1918'de Prens Naibi Aleksandar Belgrad'da Sırp-Hırvat-Sloven Krallığı'nı ilan etti; krallık yaklaşık 250.000 km² toprak ve 12.000.000 nüfusa sahipti. Temeli 20 Temmuz 1917 Korfu Bildirgesi'nde atılmış, 28 Ekim'de Bosna-Hersek, 25 Kasım'da Novi Sad, 26 Kasım'da Podgorica meclisleri katılma kararı almıştı. Aynı gün Transilvanya, Bukovina ve Besarabya'nın kendi halklarının kararıyla katılmasıyla Büyük Romanya oluştu. Krallığın kuruluşuyla Sırbistan Krallığı'nın bütün toprakları (Niş, Üsküp, Manastır, Ohri, Priştine, Prizren, Peç vd.) Sırp-Hırvat-Sloven Krallığı'na geçti.", ic_not_d:"eski ifade: Atlasta otuz yerleşim Sırbistan Krallığı'ndan Yugoslavya'ya geçer.",
+    d: "Avusturya-Macaristan'ın dağılmasıyla imparatorluktan ayrılan Slavların Sırbistan'la birleşmesi sonucu 1 Aralık 1918'de Prens Naibi Aleksandar Belgrad'da Sırp-Hırvat-Sloven Krallığı'nı ilan etti; krallık yaklaşık 250.000 km² toprak ve 12.000.000 nüfusa sahipti. Temeli 20 Temmuz 1917 Korfu Bildirgesi'nde atılmış, 28 Ekim'de Bosna-Hersek, 25 Kasım'da Novi Sad, 26 Kasım'da Podgorica meclisleri katılma kararı almıştı. Aynı gün Transilvanya, Bukovina ve Besarabya'nın kendi halklarının kararıyla katılmasıyla Büyük Romanya oluştu. Krallığın kuruluşuyla Sırbistan Krallığı'nın bütün toprakları (Niş, Üsküp, Manastır, Pirlepe, Ohri, Priştine, Prizren, Peç vd.) Sırp-Hırvat-Sloven Krallığı'na geçti.", ic_not_d:"eski ifade: Atlasta otuz yerleşim Sırbistan Krallığı'ndan Yugoslavya'ya geçer.",
     kaynak: "yugoslavya · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): TDV İslâm Ansiklopedisi, 'Yugoslavya', https://islamansiklopedisi.org.tr/yugoslavya · Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: jugoslavija, https://www.enciklopedija.hr/clanak/jugoslavija (19.12.2026 okundu). Kaynağın verdiği: 1 Aralık 1918 (Sırbistan ve Karadağ krallıklarının birleşmesiyle SHS Krallığı)"
   },
 
@@ -338,7 +338,7 @@ window.OLAYLAR_OK109 = [
     yer: "Temeşvar (Timișoara)",
     d: "14 Kasım 1918'de Sırp, Aralık başında da Fransız birliklerinin girdiği Timișoara'ya 3 Ağustos 1919 sabahı Albay Virgil Economu komutasındaki Romen ordusunun ilk birlikleri girdi ve şehirde Romen idaresi kuruldu.",
     ic_not_d: "Temeşvar'ın 1918-11-14 → 1919-08-03 Sırp işgali yerleşim kaydına P84-BRASSO-TEMESVAR-1006 KOORD diff'iyle öneriliyor (sirbistan-kralligi → 1918-12-01 → yugoslavya, Peçuy emsali); başlangıcı 1918-11-14 maddesi karşılar. Fransız birliklerinin ortak varlığı modellenmedi.",
-    kaynak: "Ziua de Vest (gazete, 02.08.2024; 'Ziua Timișoarei', Timișoara belediye meclisi kararı HCL 217/1999) — 'La 14 noiembrie 1918, în Timişoara au intrat unităţile militare sârbe, iar, la începutul lunii decembrie 1918, ele au fost urmate de cele franceze' · 'la 3 august, prin intrarea în oraş a primelor unităţi ale armatei operative române, conduse de colonelul Virgil Economu' — nitelik notu: gazete; gün belediye kararıyla resmî anma günü"
+    kaynak: "Ziua de Vest (gazete, 02.08.2024; 'Ziua Timișoarei', Timișoara belediye meclisi kararı HCL 217/1999) — 'La 14 noiembrie 1918, în Timişoara au intrat unităţile militare sârbe, iar, la începutul lunii decembrie 1918, ele au fost urmate de cele franceze' · 'la 3 august, prin intrarea în oraş a primelor unităţi ale armatei operative române, conduse de colonelul Virgil Economu' — nitelik notu: gazete; gün belediye kararıyla resmî anma günü", "odak_yer":["Temeşvar", "Adakale"], "ic_not":"TOPRAKSIZ-DUZELT-0101: Adakale (Orsova önündeki ada) aynı gün Romen idaresine geçmiş sayılır, BEYANLI YAKLAŞIKLIK."
   },
 
   { taraflar: ["yugoslavya", "macaristan-naiplik"], kimlik:"m-017492","toprak":true,  dunya:1, bolge_onem:2, puan_s:"v2", tur:"isgal", bolge:2,
@@ -459,13 +459,13 @@ window.OLAYLAR_OK109 = [
     kaynak: "J. Gibney, 'The castle has fallen: the transfer of power', RTÉ/UCC Century Ireland 2021 (rte.ie/history/2021/1208/1265508): 16.01.1922 Geçici Hükûmet iktidarı aldı · UCC The Irish Revolution, 'The British military withdrawal from southern Ireland, 1922' (ucc.ie/en/theirishrevolution): 16 Ocak yetki devri; çekilme 20 Ocak'ta başladı, Aralık 1922'ye sürdü"
   },
 
-  { kimlik:"m-200196", taraflar: ["estonya", "almanya"], "toprak":true,  onem:3, dunya:2, bolge_onem:4, puan_s:"v2", tur:"siyaset", bolge:2,
+  { "ic_not": "ZAYIF-KAYNAK-0101 (sil-zayif): Estonya Ulusal Arşivi blogu (Tooming): «handed over power to the Estonian Provisional Government in Riga on November 19»", kimlik:"m-200196", taraflar: ["estonya", "almanya"], "toprak":true,  onem:3, dunya:2, bolge_onem:4, puan_s:"v2", tur:"siyaset", bolge:2,
     t: "1918-11-19", k: "siyaset", etiket: ["siyaset", "konu-siyasi"],
     kapsam:"dis", b: "Alman makamları Estonya'da yetkiyi Geçici Hükûmet'e devretti", yer_id:"Tallinn (Reval)",
     gun: "19 Kasım 1918",
     yer: "Tallinn, Riga",
     d: "Almanya'nın mütarekesinden sonra Konstantin Päts başkanlığındaki Geçici Hükûmet ülkede idareyi eline aldı; Alman temsilcisi 19 Kasım 1918'de Riga'da imzalanan anlaşmayla yetkiyi resmen devretti. Şubat 1918'den beri süren Alman işgali sona erdi. Saaremaa ve Kärdla'nın bulunduğu adalar da Estonya yönetimine geçti.",
-    kaynak: "K. Tooming, Estonya Ulusal Arşivi, 2018 (blog.ra.ee) · K. Brüggemann - H. Rifk, Zapiski Historyczne 89/2 (2024), s.94: 11 Kasım mütarekesinden sonra ülkeyi Geçici Hükûmet devraldı · https://archontology.org/nations/estonia/00_1918_19_pg.php · https://uca.edu/politicalscience/dadm-project/europerussiacentral-asia-region/russiaestonia-1905-1920", ic_not_ikiz:"IKIZ-3112: devletler.js 1918-11-19 «Almanya yenilgisi sonrası Alman makamları iktidarı Päts başkanlığındaki Estonya Geçici Hükûmeti'ne resmen devretti.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi."
+    kaynak: "K. Tooming, Estonya Ulusal Arşivi, 2018 (blog.ra.ee) · K. Brüggemann - H. Rifk, Zapiski Historyczne 89/2 (2024), s.94: 11 Kasım mütarekesinden sonra ülkeyi Geçici Hükûmet devraldı · https://archontology.org/nations/estonia/00_1918_19_pg.php", ic_not_ikiz:"IKIZ-3112: devletler.js 1918-11-19 «Almanya yenilgisi sonrası Alman makamları iktidarı Päts başkanlığındaki Estonya Geçici Hükûmeti'ne resmen devretti.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi."
   },
 
   { kimlik:"m-200207", taraflar: ["litvanya", "almanya"], "toprak":true,  onem:3, dunya:2, bolge_onem:4, puan_s:"v2", tur:"siyaset", bolge:2,

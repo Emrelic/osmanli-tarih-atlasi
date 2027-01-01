@@ -16,14 +16,14 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 
 { taraflar: ["ingiltere", "fransa"], kimlik:"m-038875","toprak":false,  t:"1708-07-11", b:"Oudenarde Savaşı — Marlborough ve Eugene Fransızları yendi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri"],
-  yer_id:"",
+  yer_id:"", odak_yer:["Gent"],
   d:"İspanya Veraset Savaşı'nda Marlborough ile Savoyalı Eugene Oudenarde'da Fransız ordusunu yenilgiye uğrattı; Fransızlar çekilmek zorunda kaldı.",
   kaynak:"National Army Museum, «War of the Spanish Succession» https://www.nam.ac.uk/explore/spanish-succession — «Oudenarde, 11 July 1708»; Fransızlar çekilmek zorunda kaldı",
   ic_not:"Gün tek kaynakta okundu; kıta tarihi (Gregoryen). Kayıp sayıları yazılmadı." },
 
 { taraflar: ["ingiltere", "fransa"], kimlik:"m-038876","toprak":true,  t:"1709-09-11", b:"Malplaquet Savaşı — müttefik 'Pirus zaferi'", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri"],
-  yer_id:"",
+  yer_id:"", odak_yer:["Mons"],
   d:"Marlborough ve Eugene Malplaquet'te Fransız ordusunu yenip Mons'u aldı, ancak çok ağır kayıp verdiklerinden Paris üzerine yürüyemediler. Savaş stratejik olarak Fransa lehine sayılır.",
   kaynak:"National Army Museum, «War of the Spanish Succession» https://www.nam.ac.uk/explore/spanish-succession — «Malplaquet, 11 September 1709»; müttefikler Mons'u aldı ama kayıplar yüzünden Paris'e yürüyemedi, «a strategic victory for France»",
   ic_not:"Gün tek kaynakta okundu; kıta tarihi (Gregoryen)." },
@@ -66,7 +66,7 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 
 { taraflar: ["ingiltere", "abd"], kimlik:"m-038983","toprak":false,  t:"1814-12-24", b:"Gent Antlaşması — 1812 Britanya-ABD savaşı sona erdi", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","ingiltere","konu-diplomasi"],
-  yer_id:"",
+  yer_id:"Gent",
   d:"Britanya ile ABD arasındaki 1812 Savaşı'nı bitiren barış antlaşması Gent'te üç nüsha olarak imzalandı.",
   kaynak:"Avalon Project (Yale Law School), «Treaty of Ghent» https://avalon.law.yale.edu/19th_century/ghent.asp — «Done in triplicate at Ghent the twenty fourth day of December one thousand eight hundred and fourteen»",
   ic_not:"Gün metnin kapanış satırından okundu ('Done in triplicate at Ghent'); Doğrulama turu: Avalon metni yeniden okundu: önsöz 'desirous of terminating the war which has unhappily subsisted between the two Countries'; Madde I 'There shall be a firm and universal Peace'; Madde XI: yürürlük iki tarafın onayı ve onay belgelerinin Washington'da değişimiyle (imza günü ≠ yürürlük günü; ratifikasyon yazılmadı). Gün doğrulandı. devletler.js künyesinde aynı gün kayıtlı." },
@@ -87,7 +87,7 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 
 { taraflar: ["ingiltere", "abd"], kimlik:"m-039025","toprak":true,  t:"1842-08-09", b:"Webster-Ashburton Antlaşması — Maine/New Brunswick sınırı çizildi", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","ingiltere","kanada","konu-diplomasi"],
-  yer_id:"",
+  yer_id:"", odak_yer:["Madawaska (Maliseet)"],
   d:"Britanya ile ABD arasında Washington'da imzalanan antlaşma, Maine ile Britanya Kuzey Amerikası (New Brunswick) arasındaki sınırı St. Croix'dan Saint-Laurent'e uzanan hatla belirledi.",
   kaynak:"Avalon Project (Yale Law School), «Webster-Ashburton Treaty» https://avalon.law.yale.edu/19th_century/br-1842.asp — «Done, in duplicate, at Washington, the ninth day of August, Anno Domini one thousand eight hundred and forty-two»; Madde I (sınır tarifi)",
   ic_not:"Gün metnin kapanış satırından okundu. Aynı gün kronoloji_sinir_amerika.js'te ABD yönüyle var." },
@@ -95,7 +95,7 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 
 { taraflar: ["ingiltere", "abd"], kimlik:"m-039032","toprak":true,  t:"1846-06-15", b:"Oregon Antlaşması — Britanya-ABD sınırı 49. paralel olarak belirlendi", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kayip","ingiltere","kanada","konu-diplomasi"],
-  yer_id:"",
+  yer_id:"", odak_yer:["Victoria (Fort Victoria)","Fort Langley","Fort Colvile"],
   d:"Washington'da imzalanan antlaşmayla Oregon sorunu çözüldü: sınır 49. paralel boyunca Vancouver Adası'nı ayıran kanalın ortasına, oradan Juan de Fuca Boğazı yoluyla Pasifik'e uzandı. Vancouver Adası Britanya'da kaldı.",
   kaynak:"Avalon Project (Yale Law School), «Oregon Treaty» https://avalon.law.yale.edu/19th_century/br-1846.asp — Madde I (49. paralel; «the middle of the channel which separates the continent from Vancouver's Island»); «Done at Washington, the fifteenth day of June … one thousand eight hundred and forty-six»",
   ic_not:"Gün metnin kapanış satırından okundu. Aynı gün kronoloji_sinir_amerika.js'te ABD yönüyle var." },

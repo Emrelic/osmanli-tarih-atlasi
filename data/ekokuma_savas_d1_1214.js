@@ -394,7 +394,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "yayin_adayi": false,
  "baslik": "Birinci Osmanlı-Venedik Savaşı: Eğriboz ve İşkodra nasıl kaybedildi?",
  "olay": [
-  "1463-01-01|Birinci Osmanlı-Venedik Savaşı"
+  "1463-07-28|On altı yıllık Osmanlı-Venedik Savaşı"
  ],
  "kisa": "1463–1479: Mehmed II'nin Mora ve Arnavutluk'ta Venedik'e karşı yürüttüğü savaş; 1479 İstanbul Antlaşması ile İşkodra ve Eğriboz'un devrini getirdi.",
  "metin": "■ NE ZAMAN/NEREDE: 1463–1479 (savaş 28 Temmuz 1463'te açıldı; Venedik Mora'yı geri almak istedi); Mora, Eğriboz, Arnavutluk, Ege.\n\n■ TARAFLAR VE İTTİFAKLAR: Osmanlı Devleti ve Venedik; Arnavut direnişi (Kruja) Venedik'in yanında.\n\n■ KOMUTANLAR/ÖNDERLER: II. Mehmed.\n\n■ KUVVET VE KAYIP: kaynakta sayı bulunamadı.\n\n■ SEBEP: Morea'nın Osmanlı eline geçişi sonrası Venedik'in Mora'yı geri alma girişimi; Ege ve Arnavutluk'ta rekabet.\n\n■ SEYİR: (1) 1463 Argos, Mora çarpışmaları; (2) Eğriboz'un kaybı (1470); Kruja'nın düşüşü; (3) İşkodra kuşatması.\n\n■ SONUÇ: 25 Ocak 1479 İstanbul Antlaşması: Venedik İşkodra, Limni ve Mani'yi bıraktı, Eğriboz ve Kruja kaybını kabul etti; yıllık 10.000 düka vergi karşılığında ticaret ayrıcalıkları döndü.\n\n■ HARİTADA: Arnavutluk (İşkodra), Eğriboz ve Limni Osmanlı'ya.",

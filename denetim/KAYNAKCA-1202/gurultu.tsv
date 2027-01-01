@@ -194,7 +194,6 @@ KRONOLOJI_ATINA_DUKALIGI	1260-01-01	IX. Louis'nin Guy I de la Roche'a duka unvan
 KRONOLOJI_ATINA_DUKALIGI	1259-09-01	Pelagonia Savaşı ve Guy I'in esareti	gün yaklaşıktır
 KRONOLOJI_ATINA_DUKALIGI	1280-01-01	Tebai'de ipek dokumacılığının Latin himayesinde gelişmesi	yıl yaklaşıktır
 KRONOLOJI_ATINA_DUKALIGI	1308-10-05	Brienne'li Gautier'nin duka olması	gün yaklaşıktır
-KRONOLOJI_ATINA_DUKALIGI	1379-01-01	Navarra Kumpanyası'nın Tebai'yi alması	gün bilinmiyor
 KRONOLOJI_ATINA_DUKALIGI	1394-09-25	Nerio I'in ölümü ve Partenon'un gümüşlerinin vasiyeti	gün yaklaşıktır
 KRONOLOJI_ATINA_DUKALIGI	1395-01-01	Venedik'in Atina'yı geçici olarak yönetmeye başlaması	gün bilinmiyor
 KRONOLOJI_ATINA_DUKALIGI	1402-01-01	Antonio I Acciaiuoli'nin Atina'yı Venedik'ten geri alması	gün bilinmiyor
@@ -210,6 +209,7 @@ KRONOLOJI_ATINA_DUKALIGI	1380-01-01	Latin Atina'sında nüfusun ve şehrin küç
 KRONOLOJI_ATINA_DUKALIGI	1436-01-01	Ciriaco d'Ancona'nın Atina'yı gezip antik yapıları kaydetmesi	yıl yaklaşıktır
 KRONOLOJI_BALKAN	1451-01-01	Crnojević ailesi Zeta'nın başına geçti	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_BALKAN	1465-01-01	İvan Crnojević Zeta hükümdarı oldu	gün kaynakta okunmadı — atlas günü teyitsiz]
+KRONOLOJI_BALKAN	1479-01-25	İşkodra Venedik'ten Osmanlı'ya geçti — Zeta'nın güney komşusu değişti	gün: İstanbul Antlaşması, 25 Ocak 1479 (m-010070)
 KRONOLOJI_BALKAN	1482-01-01	İvan Crnojević merkezi Cetine'ye taşıdı	yıl vermiyor [olay teyitli
 KRONOLOJI_BALKAN	1482-01-01	İvan Crnojević merkezi Cetine'ye taşıdı	1482 yılı teyitsiz]
 KRONOLOJI_BALKAN	1482-06-01	Stanko Crnojević İstanbul'a gönderildi, İslam'a girip İskender Bey oldu	dayanak: standart akademik kaynak (Crnojević hanedanı literatürü).
@@ -217,7 +217,7 @@ KRONOLOJI_BALKAN	1484-01-01	Cetinje Manastırı kuruldu	dayanak: standart akadem
 KRONOLOJI_BALKAN	1490-01-01	Đurađ Crnojević babasının yerine geçti	dayanak: standart akademik kaynak.
 KRONOLOJI_BALKAN	1493-01-01	Đurađ Crnojević, Balkanlar'ın ilk Kiril matbaasını Cetine'de kurdu	'do početka 1493' hazırlık
 KRONOLOJI_BALKAN	1493-01-01	Đurađ Crnojević, Balkanlar'ın ilk Kiril matbaasını Cetine'de kurdu	gün kaynakta okunmadı — atlas günü teyitsiz]
-KRONOLOJI_BALKAN	1496-01-01	Đurađ Crnojević Venedik'e kaçtı, kardeşi Stefan Osmanlı'nın eline geçti	dayanak: standart akademik kaynak.
+KRONOLOJI_BALKAN	1496-01-01	Đurađ Crnojević Venedik'e kaçtı, yerine kardeşi Stefan Osmanlı'nın onayıyla geçti	dayanak: standart akademik kaynak.
 KRONOLOJI_BALKAN	1528-01-01	İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu	sancak sonu) [yalnız yıl/ay teyitli
 KRONOLOJI_BALKAN	1528-01-01	İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_BALKAN	1697-01-01	Danilo I Petrović-Njegoš vladika seçildi — kalıtsal piskopos-prenslik başladı	madde 1697 [tarih çelişkili
@@ -297,8 +297,6 @@ KRONOLOJI_BIZANS	1285-01-01	Donanma dağıtıldı — denizde İtalyan cumhuriye
 KRONOLOJI_BIZANS	1290-01-01	Anadolu sınırı çözüldü — akritai düzeninin sonu	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_BIZANS	1296-01-01	Venedik-Ceneviz savaşı Boğaz'a taşındı, Galata yakıldı	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_BIZANS	1305-04-30	Roger de Flor öldürüldü — Katalan İntikamı başladı	el-kitabi
-KRONOLOJI_BIZANS	1311-03-15	Katalanlar Atina Düklüğü'nü ele geçirdi	gün teyitsiz]
-KRONOLOJI_BIZANS	1311-03-15	Katalanlar Atina Düklüğü'nü ele geçirdi	el-kitabi
 KRONOLOJI_BIZANS	1321-01-01	Birinci iç savaş başladı — dede ile torun karşı karşıya	el-kitabi
 KRONOLOJI_BIZANS	1317-01-01	Bursa ablukası başladı — kuşatma değil, kuşatılmış şehir	el-kitabi
 KRONOLOJI_BIZANS	1328-01-01	III. Andronikos tahta çıktı — iç savaş sona erdi	el-kitabi
@@ -336,7 +334,6 @@ KRONOLOJI_BIZANS	1394-01-01	Abluka sıkılaştı — Anadoluhisarı yaptırıld�
 KRONOLOJI_BIZANS	1396-09-25	Niğbolu — son büyük haçlı seferi bozguna uğradı	el-kitabi
 KRONOLOJI_BIZANS	1399-01-01	II. Manuel yardım aramak için Batı'ya gitti	el-kitabi
 KRONOLOJI_BIZANS	1400-12-01	II. Manuel Londra'da — bir Bizans imparatoru İngiltere'de	gün kaynakta okunmadı — atlas günü teyitsiz]
-KRONOLOJI_BIZANS	1403-01-01	Gelibolu Antlaşması — Selanik geri alındı, haraç kalktı	el-kitabi
 KRONOLOJI_BIZANS	1408-01-01	Mora Despotluğu güçlendi — Mistra'nın yükselişi	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_BIZANS	1411-01-01	Musa Çelebi İstanbul'u kuşattı	el-kitabi
 KRONOLOJI_BIZANS	1413-07-05	Çelebi Mehmed birliği sağladı — Bizans'ın kazandığı alan daraldı	el-kitabi
@@ -395,7 +392,7 @@ KRONOLOJI_BOSLUK1219_A	0800-01-01	Pala istilasından sonra Salambha (Pralambha) 
 KRONOLOJI_BOSLUK1219_B	1227-04-01	Metz piskoposu, Saint-Trond (Sint-Truiden) kentini takasla Liège kilisesine bıraktı	envanter özeti okundu)
 KRONOLOJI_BOSLUK1219_B	1897-01-04	Phillips heyeti pusuya düşürüldü: Başkonsolos vekili ve altı Avrupalı öldürüldü	4 Ocak'ta ikisi dışında bütün beyazlar ve 124 Afrikalı öldürüldü (FO 403/248 No. 125)
 KRONOLOJI_BOSLUK1219_B	1897-01-04	Phillips heyeti pusuya düşürüldü: Başkonsolos vekili ve altı Avrupalı öldürüldü	yürüyen 9, kurtulan 2 (Boisragon, Locke)
-KRONOLOJI_BOSLUK1219_C	1569-01-01	Uluç Ali Paşa Tunus şehrini aldı; yalnız Halkülvâd İspanyol elinde kaldı, Hafsî sultanı kaleye sığındı	«Uluç Ali Paşa 1569'ta Tunus'u 40 yıllık İspanyol idaresinden kurtarıp»
+KRONOLOJI_BOSLUK1219_C	1570-01-19	Uluç Ali Paşa Tunus şehrini aldı; yalnız Halkülvâd İspanyol elinde kaldı, Hafsî sultanı kaleye sığındı	«Uluç Ali Paşa 1569'ta Tunus'u 40 yıllık İspanyol idaresinden kurtarıp»
 KRONOLOJI_BOSLUK1219_C	1664-05-03	Teviot Kontu Tanca önünde Gaylan'ın Fas kuvvetlerine karşı öldü	dipnot: «killed at Tangier on 4th May 1664 (Dalton, Army Lists)»
 KRONOLOJI_BOSLUK1219_C	1680-03-25	Fas kuvvetleri Tanca'yı kuşatmaya başladı (Büyük Kuşatma, 1680)	'A HUMILIATING TRUCE' bölümü
 KRONOLOJI_BOSLUK1219_C	1380-01-01	İzlanda Norveç'le birlikte Danimarka krallarının yönetimine girdi	nordics.info (Aarhus Universitet), «History of Iceland, Vikings to early 19th century»
@@ -544,7 +541,6 @@ KRONOLOJI_COK_ANADOLU2	1391-01-01	Hamîdoğulları Beyliği sona erdi — Eğird
 KRONOLOJI_COK_ANADOLU2	1402-07-28	Germiyanoğlu Yâkub Bey Timur'dan eski topraklarını geri aldı	'1402'de Ankara Savaşı'ndan sonra eski toprakları kendilerine verilen Anadolu beylerinden biri de Yâkub Bey idi')
 KRONOLOJI_COK_ANTIK_SUMER	-2073-01-01	Şulgi: ilk yirmi yıl iç reformlar ve kral tanrılaştırılması; ardından Zagros-Asur seferleri evresi	yaşarken tanrılaştırıldı)
 KRONOLOJI_COK_ARABISTAN2	1659-01-01	Zeydî İmamı Mütevekkil-Alellah Hadramut'u istila etti — Kesîrî Sultanlığı Yemen imametine bağlandı	'XVIII. yüzyılın ilk yarısında Yemen imamlarının ve Kesîrîler'in nüfuzunun zaafa uğramasıyla Hadramut'nın idaresi mahall
-KRONOLOJI_COK_ARABISTAN2	1835-01-01	Abdullah b. Reşîd Hâil emirliğini İbn Ali ailesinden aldı — Şammar (Reşîdî) Emirliği kuruldu	'kardeşi Ubeyd ile birlikte İbn Ali ailesine karşı başlattığı mücadele 1835'te Abdullah b. Reşîd'in Hâil emirliğini ele 
 KRONOLOJI_COK_ARNAVUT	1912-12-20	Yunan ordusu Korçë'ye girdi	himara.gr almanak: 7 Aralık 1912 (Jülyen).
 KRONOLOJI_COK_ARNAVUT	1756-01-01	Buşatlı ailesinin İşkodra hâkimiyeti başladı	'Kurşunlu Cami'yi yaptırdı (1187/1773).'
 KRONOLOJI_COK_ARNAVUT	1831-04-21	Buşatlı Mustafa Paşa Babuna'da yenildi — Buşatlı paşalığının sonu	'İşkodra Kalesi'ne kapandıysa da kale kuşatma altına alınınca çaresiz kalıp eman diledi.'
@@ -836,7 +832,7 @@ KRONOLOJI_COK_FAS	1907-03-30	Fransa Vecde'yi işgal etti	gezi-arap5 30.12.2026
 KRONOLOJI_COK_FAS	1907-08-05	Fransa Dârülbeyzâ'yı (Kazablanka) bombalayıp işgal etti	gezi-arap5 30.12.2026
 KRONOLOJI_COK_FAS	1908-08-21	Abdülazîz tahttan feragat etti, Abdülhafîz tek sultan oldu	ulemânın da baskısıyla 21 Ağustos 1908’de tahtını bıraktı."
 KRONOLOJI_COK_FAS	1913-02-19	İspanya Tıtvân ve çevresini işgal etti	gezi-arap5 30.12.2026
-KRONOLOJI_COK_FRANSA	1396-01-01	Niğbolu Haçlı ordusunun Fransız-Burgonya kolu Dijon'da toplandı	esaret ve fidye)
+KRONOLOJI_COK_FRANSA	1396-04-01	Niğbolu Haçlı ordusunun Fransız-Burgonya kolu Dijon'da toplandı	esaret ve fidye)
 KRONOLOJI_COK_FRANSA	1451-06-30	Bordeaux'nun Fransa'ya teslimi — Dunois Gaskonya başkentine girdi	12 Haziran antlaşması: M. G. A. Vale, English Gascony 1399-1453 (1970) — AÇILMADI, gün yalnız ikincil sayfalarda görüldü
 KRONOLOJI_COK_FRANSA	1451-06-30	Bordeaux'nun Fransa'ya teslimi — Dunois Gaskonya başkentine girdi	iki bağımsız kaynak 30 Haziran'da birleşir, 12/23/29 Haziran varyantları bu kaynaklarda yok.
 KRONOLOJI_COK_FRANSA	1809-10-14	Schönbrunn Barışı ve İlirya Eyaletleri'nin kuruluşu — Fransa Adriyatik'in kuzey kıyısını aldı	'prijašnje francuske posjede na Jadranu: Dubrovnik, bivšu mletačku Dalmaciju i mletačku Istru'
@@ -1611,7 +1607,6 @@ KRONOLOJI_COK_RUSYA	1824-01-01	Karkaralı ve Kökçetav dış okrugları açıld
 KRONOLOJI_COK_RUSYA	1864-10-04	Çimkent Rus ordusunca alındı — Hokand'ın sınır kaleleri düştü	gün vermez)
 KRONOLOJI_COK_RUSYA	1866-06-05	Hucend fırtınayla alındı — Hokand'ın son büyük kalesi	gün: P. L. Grossul-Tolstoy, Dela russkogo oruji i politiki v Sredney Azii (militera.lib.ru) — sayfa açılamadı (401/403),
 KRONOLOJI_COK_RUSYA	1893-01-01	Pamir Postu kuruldu — Rusya Pamir'e yerleşti	"Первый российский форпост на «Крыше мира»", CyberLeninka akademik makale (cyberleninka.ru) — sayfa açılamadı (401/403),
-KRONOLOJI_COK_RUSYA	1918-02-16	Litvanya Konseyi (Taryba) bağımsızlık ilan etti	aynı madde Taryba bildirisini 18 Şubat diye de yazıyor
 KRONOLOJI_COK_RUSYA	1855-02-07	Şimoda Antlaşması — Kuriller'de sınır Etorofu-Uruppu arasından geçti, Sahalin bölünmedi	yerleşim kaynaklarında zaten atıflı) — sayfa okunamadı, yerleşim kaydındaki atıftan alındı
 KRONOLOJI_COK_RUSYA	1855-02-07	Şimoda Antlaşması — Kuriller'de sınır Etorofu-Uruppu arasından geçti, Sahalin bölünmedi	ikinci bağımsız akademik teyit YOK [özet]
 KRONOLOJI_COK_RUSYA	1945-08-25	Güney Sahalin Harekâtı sona erdi — Kızıl Ordu Toyohara'yı aldı (harekât 11 Ağustos'ta başlamıştı)	booksite.ru ansiklopedik maddeler (Южно-Сахалинская наступательная операция) — akademik monografi teyidi BULUNAMADI
@@ -2714,7 +2709,6 @@ KRONOLOJI_KATALAN	1312-01-01	Sicilya Aragon hanedanının hükümranlığının 
 KRONOLOJI_KATALAN	1319-01-01	Neopatras Dukalığı'nın ilhakı	gün bilinmiyor
 KRONOLOJI_KATALAN	1331-08-01	Brienne'li Gautier VI'nın geri alma seferinin başarısızlığı	gün yaklaşıktır
 KRONOLOJI_KATALAN	1370-01-01	Katalan idaresinde Atina için imtiyaz fermanları (Capitula Athenarum)	yıl yaklaşıktır
-KRONOLOJI_KATALAN	1379-01-01	Navarra Kumpanyası'nın Tebai'yi alması — çöküşün başlaması	gün bilinmiyor
 KRONOLOJI_KIRIM	1502-06-01	Mengli Giray, Saray şehrini tahrip ederek Büyük Orda'ya son darbeyi vurdu	yer Sula ırmağı
 KRONOLOJI_KIRIM	1571-05-24	Devlet Giray, Oka Nehri savunma hattını yararak Moskova önlerine ulaştı ve şehri ateşe verdi — "Taht-algan" unvanı verildi	gün: Serkan Acar, "Kırım Hanı Devlet Giray’ın 1571 Rusya Seferi ve Moskova Yangını", Karadeniz Araştırmaları (2013), İng
 KRONOLOJI_KIRIM	1571-05-24	Devlet Giray, Oka Nehri savunma hattını yararak Moskova önlerine ulaştı ve şehri ateşe verdi — "Taht-algan" unvanı verildi	mükerrer olarak kaldırıldı
@@ -2890,9 +2884,6 @@ KRONOLOJI_OZBEK	1842-06-24	Nasrullah Han, İngiliz subayları Stoddart ve Conoll
 KRONOLOJI_OZBEK	1868-07-05	Buhara Emirliği Rus himayesine girdi	kronoloji_rusya.js ile çapraz doğrulandı
 KRONOLOJI_OZBEK	1910-01-01	Buhara ulemasının Osmanlı'ya yardım çağrısı	standart akademik kaynak ('Diplomatical Relations between the Emirate of Bukhara and Turkey' başlıklı akademik makalenin
 KRONOLOJI_OZBEK	1910-01-01	Buhara ulemasının Osmanlı'ya yardım çağrısı	makalenin tam metni okunmadı, yalnız özeti)
-KRONOLOJI_OZBEK	1920-09-02	Kızıl Ordu Buhara şehrine girdi, son emir tahttan uzaklaştırıldı	«The Red Army took Dushanbe on 21 February 1921
-KRONOLOJI_OZBEK	1920-09-02	Kızıl Ordu Buhara şehrine girdi, son emir tahttan uzaklaştırıldı	the amir fled farther east and eventually reached Afghanistan.»
-KRONOLOJI_OZBEK	1920-09-02	Kızıl Ordu Buhara şehrine girdi, son emir tahttan uzaklaştırıldı	önceki d: 'Afganistan'a kaçtı' emirin önce Düşenbe'ye çekildiğini atlıyordu)
 KRONOLOJI_OZBEK	1873-08-24	Hîve Hanlığı Rus himayesine girdi	kronoloji_rusya.js ile çapraz doğrulandı
 KRONOLOJI_OZBEK	1873-01-01	Osmanlı'nın Hîve'ye ittifak girişimi	standart akademik kaynak ('Diplomatical Relations between the Emirate of Bukhara and Turkey' başlıklı akademik makalenin
 KRONOLOJI_OZBEK	1920-02-02	Son Han Seyyid Abdullah'ın tahttan çekilmesi	gövde okundu 15 Kasım 2026): Kongirat Hanı Seyyid Abdullah'ın 2 Şubat 1920'de tahttan çekildiği
@@ -2975,7 +2966,6 @@ KRONOLOJI_RODOS_SOVALYELERI	1481-01-01	Caoursin'in kuşatma anlatısının Avrup
 KRONOLOJI_RODOS_SOVALYELERI	1489-01-01	Rodos'ta yeni Hastane'nin (Nuovo Ospedale) tamamlanması	tamamlanış yılı yaklaşıktır
 KRONOLOJI_RODOS_SOVALYELERI	1510-08-01	Ayaslug (Ayazluk) açıklarında Memlük-Osmanlı yardım filosunun dağıtılması	gün yaklaşıktır
 KRONOLOJI_RODOS_SOVALYELERI	1513-01-01	Fabrizio del Carretto'nun seçilmesi ve surların modernleştirilmesi	gün bilinmiyor
-KRONOLOJI_RODOS_SOVALYELERI	1522-12-21	Rodos'un teslim şartlarının kabulü — 212 yıllık devletin sonu	neden: iki kaynak iki gün veriyor, tek seçilmez (§4 ⑥)
 KRONOLOJI_RODOS_SOVALYELERI	1524-01-01	Rodos'a 1343 kişilik Osmanlı muhafız kuvvetinin yerleştirilmesi	gün bilinmiyor
 KRONOLOJI_RODOS_SOVALYELERI	1531-01-01	Modon baskını — Malta'dan ilk büyük deniz harekâtı	gün bilinmiyor
 KRONOLOJI_RODOS_SOVALYELERI	1565-05-18	Büyük Malta Kuşatması'nın başlaması	sefer 26 Şâban 972 / 29 Mart 1565'te İstanbul'dan hareket
@@ -4479,6 +4469,8 @@ KRONOLOJI_SINIR_KARAYIP_ADALAR	1832-02-12	Ekvador Galápagos Adaları'nı ilhak 
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1826-01-14	Tantauco Antlaşması: Chiloé, İspanyol Realistlerden Şili'ye geçer	14 Ocak EB'de yok [yalnız yıl teyitli
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1826-01-14	Tantauco Antlaşması: Chiloé, İspanyol Realistlerden Şili'ye geçer	gün teyitsiz]
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1750-01-01	İspanya Juan Fernández Adaları'nda kalıcı yerleşim kurar	gün teyitsiz]
+KRONOLOJI_SINIR_KOMSU	1918-12-30	Fransız birlikleri Arad ve Szeged'i işgal etti	metni okundu)
+KRONOLOJI_SINIR_KOMSU	1920-03-01	Fransızlar Szeged'in (Segedin) yönetimini Macarlara devretti	metni okundu)
 KRONOLOJI_SINIR_KOMSU	1534-05-13	Lauffen Muharebesi: Dük Ulrich Württemberg'i Habsburglardan geri aldı	«Schon am 15. wurde Stuttgart zur Uebergabe aufgefordert»
 KRONOLOJI_SINIR_KOMSU	1534-05-13	Lauffen Muharebesi: Dük Ulrich Württemberg'i Habsburglardan geri aldı	«Der Kaadener Friede vom 29. Juni 1534»
 KRONOLOJI_SINIR_KOMSU	1707-03-13	Milano antlaşmaları: Mantova düklüğü İmparatorluğa geçti	«negli accordi stipulati a Milano il 13 marzo … già s'anticipava il passaggio del Mantovano all'Impero»
@@ -4495,6 +4487,8 @@ KRONOLOJI_SINIR_KOMSU	1717-05-27	Yeni Granada Valiliği kuruldu — İspanyol Am
 KRONOLOJI_SINIR_KOMSU	1836-10-28	Peru–Bolivya Konfederasyonu kuruldu	tarih standart tarihyazımı düzeyinde.
 KRONOLOJI_SINIR_KOMSU	1396-04-14	Đurađ II Stracimirović İşkodra'yı Venedik'e bıraktı	gün: M. Premović, Radovi HAZU Zadar 60 (2018) s. 111 (hrcak.srce.hr/file/308511)
 KRONOLOJI_SINIR_KOMSU	1867-06-20	Kolozsvár diyeti feshedildi: Erdel Macaristan'a katıldı	«Act XLIII, 1868»
+KRONOLOJI_SINIR_KOMSU	1579-08-01	Yasef Nasi öldü; Nakşa Dukalığı doğrudan Osmanlı idaresine geçti	«Duke Nasi of Naxos died … in August 1579»
+KRONOLOJI_SINIR_KOMSU	1378-01-01	Navarra Kumpanyası İstefe (Tebai) ve Livadya'yı Katalanlardan aldı	«1378’de … Grand Compagnie of Navarra tarafından zaptedildiyse de birkaç yıl sonra Floransalı Acciajuoli ailesine teslim
 KRONOLOJI_SINIR_KOMSU	1388-05-02	Nerio Acciaiuoli Atina'yı aldı: Katalan Dukalığı sona erdi, Floransalı dukalar devri başladı	iki kaynak iki yıl veriyor, tek seçilmez (§4 ⑥)
 KRONOLOJI_SINIR_KOMSU	1388-05-02	Nerio Acciaiuoli Atina'yı aldı: Katalan Dukalığı sona erdi, Floransalı dukalar devri başladı	mükerrer olarak kaldırıldı
 KRONOLOJI_SINIR_KOMSU	1375-04-01	Memlûk fethiyle krallık sona erdi	kolofonlarda 12 ve 16 Nisan)
@@ -4516,6 +4510,8 @@ KRONOLOJI_SINIR_KOMSU	1893-06-08	Tahran Sözleşmesi: Rus-İran sınırı Afgan 
 KRONOLOJI_SINIR_KOMSU	1893-06-08	Tahran Sözleşmesi: Rus-İran sınırı Afgan üçlü noktasına uzatıldı, Abbasabad köprübaşı İran'a döndü	'Firyuza … which the Russians had received in 1893')
 KRONOLOJI_SINIR_KOMSU	1330-07-28	Velbujd Savaşı: Sırplar Bulgarları yendi, Bulgar Çarı Mihail öldü	'Sırp hâkimiyetinde kalmış olmalıdır')
 KRONOLOJI_SINIR_KOMSU	1345-01-01	Stefan Duşan Berat, Avlonya ve Kanina'yı Bizans'tan aldı	yılsız)
+KRONOLOJI_SINIR_KOMSU	1371-09-26	Marko, Pirlepe'de (Prilep) Osmanlı'ya bağlı hükümdar oldu	17 Mayıs 1395'te Rovine'de öldü
+KRONOLOJI_SINIR_KOMSU	1395-05-17	Kral Marko Rovine'de öldü, Pirlepe (Prilep) doğrudan Osmanlı idaresine geçti	17 Mayıs 1395'te Rovine'de öldü
 KRONOLOJI_SINIR_KOMSU	1378-01-01	Avlonya, Kanina, Berat ve Hımara İşkodralı Balşa beylerinin eline geçti	'1417'de Osmanlılar ülkenin iç kesimindeki Berat şehri ve Kanina Kalesi ile birlikte')
 KRONOLOJI_SINIR_KOMSU	1796-12-24	Rimski-Korsakov Gence'yi işgal etti	o kitap okunmadı)
 KRONOLOJI_SINIR_KOMSU	1797-01-01	Nahçıvan Hanlığı İran'a (Kaçar) bağlandı	hanlık ise yine Kengerli ulusunun ileri gelenleri tarafından idare edildi.»
@@ -4562,6 +4558,7 @@ KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1378-01-01	Galiçya Macar valilerine veril
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1454-03-06	Prusya'nın krallığa katılma fermanı — On Üç Yıl Savaşı başladı	el-kitabi
 KRONOLOJI_SINIR_LEVANT3012	1920-09-01	Fransız mandası bölündü: Büyük Lübnan ilan edildi, Şam ve Halep ayrı hükûmetler oldu	yalnız ay)
 KRONOLOJI_SINIR_LEVANT3012	1925-01-01	Şam ve Halep devletleri birleşti: Suriye Devleti	gün: 5.12.1924 tarihli 2980 sayılı karar, yürürlük 1.1.1925 (Yamaç dn. 15, künye sam-devleti)
+KRONOLOJI_SINIR_LEVANT3012	1746-01-01	Zâhir el-Ömer Akkâ'yı nüfuzu altına aldı	önbellek 29.09.2026): «1746’da onun Akkâ’yı nüfuzu altına aldığına dair bilgiler vardır» … «kendisinden Akkâ mültezimi d
 KRONOLOJI_SINIR_MADDESIZ3012	1298-01-01	Mayorka Krallığı, Aragon'a vasal olma şartıyla II. Jaume'ye geri verildi	okundu: «el regne de Mallorca fou tornat a Jaume II (1298), amb la condició de reconèixer-se feudatari»
 KRONOLOJI_SINIR_MADDESIZ3012	1341-01-01	William Douglas Edinburgh Kalesi'ni İngilizlerden geri aldı	1341'de kralın dönüşü güvenli sayıldı
 KRONOLOJI_SINIR_MADDESIZ3012	1345-01-01	Pag yeniden Venedik hâkimiyetini tanıdı	1244: «kralj Bela IV. dodijelio status slobodnoga kraljevskoga grada»
@@ -5735,6 +5732,9 @@ KRONOLOJI_SINIR_TURKIYE	1913-09-29	İstanbul Antlaşması — Osmanlı-Bulgar s�
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1368-01-01	Charles Thopia Draç'ı ele geçirdi (1368)	hassasiyet: yıl
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1392-01-01	Kruya'da Thopia hâkimiyeti sona erdi: George'un ölümüyle kasaba Helena'ya kaldı	hassasiyet: yıl
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1402-01-01	Nikola Thopia Kruya'yı ailesi adına geri aldı	hassasiyet: yıl
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1478-09-01	Osmanlılar Drivasto'yu ve dört gün sonra Leş'i Venedik'ten aldı	30.12.2026 okundu, m-010054 kaynağı): Drivasto 1 Eylül 1478
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1571-01-01	Gozzadini ailesi Sifnos'a döndü; Osmanlı'ya haraç ödeyen son Latin beyliği	aile Osmanlı'ya haraç ödeyerek yedi adada (Sifnos, Termiye, Kimolos, Polinos, Folegandros, Gyaros, Sikinos) sürdü, 1617'
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1617-01-01	Gozzadini ailesinin Kiklad adaları Osmanlı yönetimine alındı	aile Osmanlı'ya haraç ödeyerek yedi adada (Sifnos, Termiye, Kimolos, Polinos, Folegandros, Gyaros, Sikinos) sürdü, 1617'
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1415-01-01	Nikola Thopia öldü; Kruya'nın idaresi Osmanlı vasalı Gjon Kastrioti'ye geçti	hassasiyet: yıl
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1507-05-19	Zünnûn Argun Özbekler'ce öldürüldü; oğlu Şah Şücâ' Kandehar'da Argun idaresini sürdürdü	hassasiyet: gun
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1968-11-11	Maldivler'de cumhuriyet yeniden ilân edildi: İbrâhim Nâsır ilk cumhurbaşkanı oldu	gün: Maldivler Cumhurbaşkanlığı Ofisi (presidency.gov.mv/PO/FormerPresident/6): «Ibrahim Nasir was sworn in as the first
@@ -5817,7 +5817,6 @@ KRONOLOJI_VENEDIK	1441-11-20	Cremona Barışı — Milano ile sınırın çizilm
 KRONOLOJI_VENEDIK	1453-05-29	İstanbul'un fethi — Levant düzeninin çöküşü	Dikkat: Okunan TDV `venedik` maddesi 1453'ü Venedik açısından İŞLEMİYOR
 KRONOLOJI_VENEDIK	1453-05-29	İstanbul'un fethi — Levant düzeninin çöküşü	tarih ve `dunya:5` ortak çapa listesinden alındı. Venedik'e ETKİSİ için ayrı kaynak açılamadı — `bulunamadı`
 KRONOLOJI_VENEDIK	1454-04-09	Lodi Barışı — İtalya'da güçler dengesi	Dikkat: ayın GÜNÜ doğrulanmadı
-KRONOLOJI_VENEDIK	1463-01-01	Birinci Osmanlı-Venedik Savaşı'nın başlaması	Dikkat: gün DOĞRULANMADI
 KRONOLOJI_VENEDIK	1470-07-12	Eğriboz'un (Negroponte) kaybı	Dikkat: GÜN DOĞRULANMADI
 KRONOLOJI_VENEDIK	1477-10-30	Osmanlı akıncılarının Friuli'ye ulaşması	atlas günü 30 Ekim ile örtüşür
 KRONOLOJI_VENEDIK	1477-10-30	Osmanlı akıncılarının Friuli'ye ulaşması	kaynak Gradisca çarpışmasını tarihler (akının tamamını değil)
@@ -5878,13 +5877,10 @@ KRONOLOJI_VENEDIK	1797-05-12	Büyük Konsey'in kendini feshi — cumhuriyetin so
 KRONOLOJI_VENEDIK	1797-05-12	Büyük Konsey'in kendini feshi — cumhuriyetin sonu	Dikkat: GÜN DOĞRULANMADI (kaynak 'Mayıs 1797' diyor)
 KRONOLOJI_VENEDIK	1797-10-17	Campoformio Antlaşması — Venedik'in Avusturya'ya verilmesi	değer ötekiler için REFERANSTIR
 KRONOLOJI_VENEDIK_1463_1503	1474-07-15	Hadım Süleyman Paşa İşkodra'yı kuşattı	gün vermez
-KRONOLOJI_VENEDIK_1463_1503	1479-08-01	Gedik Ahmed Paşa Kefalonya, Zanta ve Ayamavra'yı zaptetti	«prensi III. Leonardo Tocco … bölgeyi terkedip Napoli’ye döndüler»
 KRONOLOJI_VENEDIK_1463_1503	1499-08-26	İnebahtı Venedik'ten Osmanlı'ya teslim oldu	«1499 yazında burayı kuşatma altına aldı»
 KRONOLOJI_VENEDIK_1463_1503	1499-08-26	İnebahtı Venedik'ten Osmanlı'ya teslim oldu	«1499 yılına kadar hemen hemen bir asır boyunca Venedikliler hâkim oldu»
 KRONOLOJI_VENEDIK_1463_1503	1503-05-20	Doge Loredan 1502 antlaşmasını onayladı — Osmanlı-Venedik savaşı resmen bitti	bibliyografyada «1503 Tarihli Türk-Venedik Andlaşması»
 KRONOLOJI_VENEDIK_CAMBRAI_1573	1537-09-06	Korfu kuşatması kaldırıldı — ada Venedik'te kaldı	«kuşatma kaldırıldı (30 Rebîülevvel / 6 Eylül)»
-KRONOLOJI_VENEDIK_CAMBRAI_1573	1566-11-01	Naksa dükü Giacomo IV adadan ayrıldı — düklük Yasef Nasi'ye geçti	«düklük Yasef Nasi’ye verildi (974/1566)»
-KRONOLOJI_VENEDIK_CAMBRAI_1573	1566-11-01	Naksa dükü Giacomo IV adadan ayrıldı — düklük Yasef Nasi'ye geçti	gün yok)
 KRONOLOJI_VENEDIK_CAMBRAI_1573	1569-05-31	Marcantonio Bragadin Kıbrıs kaptanı seçildi	«Quando il B. raggiunse Famagosta, non prima del mese di settembre»
 KRONOLOJI_VENEDIK_CAMBRAI_1573	1570-07-02	Osmanlı ordusu Limasol'u ele geçirdi — Kıbrıs'taki ilk fetih	m-232334)
 KRONOLOJI_VENEDIK_CAMBRAI_1573	1571-08-17	Marcantonio Bragadin'in idamı (Magosa)	«Il giorno dopo, 1º agosto, furono sottoscritti i capitoli»
@@ -7045,7 +7041,7 @@ OLAYLAR_LAB19_2S_P1	0820-02-01	Zebîd'in kuruluşu: Tihâme'de Ziyâdîler'in y�
 OLAYLAR_LAB19_2S_P1	0855-09-29	Prüm bölüşümü: Lyon ve Provence-Burgonya Rhône toprakları I. Lothar'ın küçük oğlu Karl'ın payına düştü	«Am 23.9.855 ließ L. sich als Mönch in Prüm aufnehmen und starb dort sechs Tage später.»
 OLAYLAR_LAB19_2S_P1	0855-09-29	Prüm bölüşümü: Lyon ve Provence-Burgonya Rhône toprakları I. Lothar'ın küçük oğlu Karl'ın payına düştü	hassasiyet: GÜN
 OLAYLAR_LAB19_2S_P1	1324-06-19	Cagliari kalesi teslim oldu — Pisa ile ilk barış	yeniden açılmadı)
-OLAYLAR_LAB19_2S_P1	1402-08-20	Emîr Süleyman Ankara yenilgisinden sonra Bursa'dan Gelibolu'ya geçti	«Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»
+OLAYLAR_LAB19_2S_P1	1402-08-20	Emîr Süleyman Gelibolu'ya geçti; Rumeli onun yönetimine girdi	«Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»
 OLAYLAR_LAB19_2S_P1	1451-06-30	Bordeaux'nun Fransa'ya teslimi — Dunois Gaskonya başkentine girdi	çift teyit: iki bağımsız kaynak 30 Haziran'da birleşir (okuma: kronoloji_cok_fransa.js maddesi, 14.11.2026)
 OLAYLAR_LAB19_2S_P1	1451-06-30	Bordeaux'nun Fransa'ya teslimi — Dunois Gaskonya başkentine girdi	hassasiyet: GÜN
 OLAYLAR_LAB19_2S_P1	1736-09-13	Çelyabinsk kalesi kuruldu — Başkurt yurdunda Orenburg seferi	archive74.ru «История города Челябинска. 1736-1917»
@@ -7058,6 +7054,7 @@ OLAYLAR_LAB19_2S_P1	1860-06-14	Savoya ve Nice'in resmen Fransa'ya teslimi	hassas
 OLAYLAR_LAB19_2S_P1	1896-09-01	Fransa Vagadugu'yu aldı: Mossi Krallığı Fransız hâkimiyetine girdi	arama özetinden görüldü)
 OLAYLAR_LAB19_2S_P1	1896-09-01	Fransa Vagadugu'yu aldı: Mossi Krallığı Fransız hâkimiyetine girdi	hassasiyet: GÜN (teyitsiz)
 OLAYLAR_LAB19_2S_P1	1918-02-16	Litvanya Konseyi (Taryba) Vilnius'ta bağımsızlık senedini imzaladı	hassasiyet: GÜN
+OLAYLAR_LAB19_2S_P1	1918-02-16	Litvanya Konseyi (Taryba) Vilnius'ta bağımsızlık senedini imzaladı	aynı madde Taryba bildirisini 18 Şubat diye de yazıyor
 OLAYLAR_LAB19_2S_P1	1918-10-07	Fransız kuvvetlerinin Beyrut'a çıkması — Lübnan kıyısında Fransız idaresinin başlangıcı	hassasiyet: GÜN
 OLAYLAR_LAB19_2S_P1	1920-02-02	Tartu Antlaşması: Sovyet Rusya Estonya'nın bağımsızlığını tanıdı, Petseri Estonya'da kaldı	sınır Petseri (Pechory) dahil
 OLAYLAR_LAB19_2S_P1	1920-02-02	Tartu Antlaşması: Sovyet Rusya Estonya'nın bağımsızlığını tanıdı, Petseri Estonya'da kaldı	hassasiyet: GÜN

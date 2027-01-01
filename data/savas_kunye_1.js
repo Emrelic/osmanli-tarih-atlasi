@@ -126,11 +126,11 @@ window.SAVAS_KUNYE_1 = [
   ],
   kaynak:"TDV: murad-i · TDV: cirmen", bag_ekokuma:"savas-cirmen-1371" },
 
-{ id:"kunye-rovine-1395", savas_ad:"Rovine", savas_t:"1394-10-10", tur:"meydan",
+{ id:"kunye-rovine-1395", savas_ad:"Rovine", savas_t:"1395-05-17", tur:"meydan",
   baslik:"Rovine (Argeş) Savaşı (17 Mayıs 1395)",
   tarih_metin:"17 Mayıs 1395 (TDV I. Bayezid maddesi) · TDV Eflak maddesi 1394 der",
-  uyari:"iki TDV maddesi (bayezid-i · eflak) savaşın yılında ayrılıyor (1395/1394); taraf seçilmedi (EKOKUMA_SAVAS3'ün kendi notu).",
-  celiski:"TDV'nin iki maddesi savaşın yılında ayrışıyor: bayezid-i 17 Mayıs 1395, eflak 1394. Biri seçilmedi.",
+  uyari:"iki TDV maddesi (bayezid-i · eflak) savaşın yılında ayrılıyor (1395/1394); hakem kararı 17 Mayıs 1395.",
+  celiski:"TDV'nin iki maddesi savaşın yılında ayrışıyor: bayezid-i 17 Mayıs 1395, eflak 1394. Hakem kararıyla 17 Mayıs 1395 seçildi (Czamańska 2024, Aleksić 2012, Ostrogorsky).",
   taraflar:[
     { ad:"Osmanlı Devleti", devlet_id:"osmanli", komutan:"Yıldırım Bayezid", mevcut_toplam:"bilinmiyor", piyade:"bilinmiyor", suvari:"bilinmiyor", top:"bilinmiyor", tufek:"bilinmiyor", gemi:"yok" },
     { ad:"Eflak Voyvodalığı", devlet_id:"eflak", komutan:"Voyvoda Mircea ('Koca Mircea'; Osmanlı kaynaklarında 'Mirci', 1386-1418)", mevcut_toplam:"bilinmiyor", piyade:"bilinmiyor", suvari:"bilinmiyor", top:"bilinmiyor", tufek:"bilinmiyor", gemi:"yok" }

@@ -1,0 +1,270 @@
+{
+ "not": "Türkçe metni değişen ve yeni maddeler; çeviri yapılmadı. kunyeler: özeti değişenler. silinen: birleştirilen ikizler.",
+ "maddeler": [
+  {
+   "kimlik": "m-027623",
+   "dosya": "devletler.js",
+   "t": "1855-11-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Kırım Harbi'nde Ömer Paşa'nın ordusu Megrelya'ya girdi ve Zugdidi'yi aldı; işgal Kasım-Aralık 1855'te sürdü."
+  },
+  {
+   "kimlik": "m-024294",
+   "dosya": "devletler.js",
+   "t": "1402-12-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Timur, Aralık 1402'de İzmir kalesini kuşatıp Rodos Şövalyelerinden aldı."
+  },
+  {
+   "kimlik": "m-027407",
+   "dosya": "devletler.js",
+   "t": "1840-07-15",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "15 Temmuz 1840"
+  },
+  {
+   "kimlik": "m-039681",
+   "dosya": "kronoloji_bosluk1219_c.js",
+   "t": "1570-01-19",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "d": "Cezayir beylerbeyi Uluç Ali Ekim 1569'da yola çıktı, 19 Ocak 1570'te Tunus şehrini zorlanmadan aldı ve Cezayir'e bağladı; Hafsî sultanı Halkülvâd'daki İspanyol kalesine sığındı. Böylece İspanyollar Tunus'ta yalnız Halkülvâd'ı elinde tuttu.",
+   "gun": "19 Ocak 1570"
+  },
+  {
+   "kimlik": "m-017802",
+   "dosya": "kronoloji_cok_1923_1945.js",
+   "t": "1926-02-01",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "Şubat 1926"
+  },
+  {
+   "kimlik": "m-010878",
+   "dosya": "kronoloji_cok_cezayir.js",
+   "t": "1529-05-27",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "27 Mayıs 1529"
+  },
+  {
+   "kimlik": "m-009005",
+   "dosya": "kronoloji_cok_fransa.js",
+   "t": "1396-04-01",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "Nisan 1396"
+  },
+  {
+   "kimlik": "m-016821",
+   "dosya": "kronoloji_cok_libya.js",
+   "t": "1912-03-01",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "Mart 1912"
+  },
+  {
+   "kimlik": "m-017181",
+   "dosya": "kronoloji_cok_libya.js",
+   "t": "1917-04-01",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "Nisan 1917"
+  },
+  {
+   "kimlik": "m-032546",
+   "dosya": "kronoloji_cok_roma_r5_mora.js",
+   "t": "1397-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bayezid'in kuvvetleri Hexamilion'u aşıp Argos'a akın yaptı",
+   "d": "Yıldırım Bayezid'in birlikleri Berzah'ı geçerek yarımadaya girdi ve Argos'u savaşsız ele geçirdi; kaleyi yakıp halkın büyük bölümünü köle olarak götürdü, ardından geri çekildi. Sefer Balyabadra'ya kadar ulaşmadı."
+  },
+  {
+   "kimlik": "m-038765",
+   "dosya": "kronoloji_romanya_a.js",
+   "t": "1601-08-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Eflak, Boğdan ve Erdel'i kısa süre tek elde birleştiren Cesur Mihai, Gorosló zaferinden sonra imparatorluk komutanı Basta ile başkomutanlık yüzünden bozuştu ve Basta'nın ayarladığı suikastla öldürüldü. Ölümüyle Eflak'ta Șerban tahta çıkarıldı; Erdel ise Habsburgların elinde kaldı. Báthory ancak daha sonra, Osmanlı ve Tatar desteğiyle geri döndü."
+  },
+  {
+   "kimlik": "m-949003",
+   "dosya": "kronoloji_sinir_beylik3012.js",
+   "t": "1400-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Despot Theodoros Korint ve Kalavrita'yı Rodos şövalyelerine sattı",
+   "d": "Osmanlı baskısı karşısında yardım bulamayan I. Theodoros, Mistra, Kalavryta ve Korint'i Aziz Yuhanna Şövalyelerine sattı. Şövalyeler Korint'e ve Kalavrita'ya yerleşti; Mistra halkı ise elçilerini kovdu."
+  },
+  {
+   "kimlik": "m-949004",
+   "dosya": "kronoloji_sinir_beylik3012.js",
+   "t": "1404-06-14",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Korint ve Kalavrita şövalyelerden Mora Despotluğu’na döndü",
+   "d": "Ankara Savaşı'ndan sonra Osmanlı tehlikesi hafifleyince Theodoros satış bedelini geri ödedi, şövalyelere Salona kontluğunu bıraktı ve 14 Haziran 1404'te Korint ile Kalavrita'yı geri aldı.",
+   "gun": "14 Haziran 1404"
+  },
+  {
+   "kimlik": "m-017779",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1924-10-13",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "13 Ekim 1924"
+  },
+  {
+   "kimlik": "m-015011",
+   "dosya": "kronoloji_sinir_komsu.js",
+   "t": "1827-07-08",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "8 Temmuz 1827"
+  },
+  {
+   "kimlik": "m-961017",
+   "dosya": "olaylar_ek10.js",
+   "t": "1912-10-31",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Yunan donanması Çanakkale Boğazı’nın önündeki adaları birer birer aldı. Averof’un da bulunduğu üç gemi 31 Ekim’de İmroz’a asker çıkardı. Bozcaada 7 Kasım’da Yunanların eline geçti; ada muhrip üssü olarak kullanıldı. İki ada Lozan’dan sonra, 1923’te geri alındı."
+  },
+  {
+   "kimlik": "m-011497",
+   "dosya": "olaylar_ek13.js",
+   "t": "1570-01-19",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "d": "Şarlken 1535'te Tunus'u aldığında şehri kendisi yönetmemiş, Hafsî sultanı Mevlây Hasan'ı tahta geri oturtmuştu; TDV'nin ifadesiyle Tunus şehri \"1569'daki Osmanlılar'ın ikinci müdahalesine kadar İspanyollar'ın himayesinde ve III. Mevlây Ahmed'in idaresinde\" kaldı. 27 Haziran 1568'de Cezayir beylerbeyiliğine getirilen Uluç Ali Ekim 1569'da karadan Tunus üzerine yürüdü, Beja'da Hafsî sultanını yenerek 19 Ocak 1570'te şehre girdi; Mevlây Ahmed İspanyol presidiosu Halkulvâdî'ye sığındı. Böylece körfez ikiye bölündü — şehir Osmanlı, liman kalesi İspanyol — ve bu bölünme dört yıl sürdü.",
+   "gun": "19 Ocak 1570"
+  },
+  {
+   "kimlik": "m-012582",
+   "dosya": "olaylar_ek5.js",
+   "t": "1656-07-08",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Çanakkale bozgunu ve Bozcaada'nın kaybı",
+   "d": "Venedik amirali Mocenigo'nun Haziran 1656'da Çanakkale Boğazı önünde kazandığı büyük deniz zaferi Osmanlı donanmasını neredeyse tamamen imha etti; ardından 8 Temmuz'da Bozcaada, ağustosta Limni ve Semadirek işgal edildi. Boğazın Venedik ablukasına girmesiyle İstanbul'da yiyecek fiyatları fırladı ve başkente saldırı korkusu yayıldı. Bu felaket, Eylül 1656'da Köprülü Mehmed Paşa'nın şartlı ve olağanüstü yetkilerle sadrazamlığa getirilmesinin doğrudan sebebi oldu.",
+   "gun": "8 Temmuz 1656"
+  },
+  {
+   "kimlik": "m-012591",
+   "dosya": "olaylar_ek5.js",
+   "t": "1657-08-30",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "d": "Köprülü Mehmed Paşa'nın seferber ettiği donanma 19 Temmuz 1657'de Boğaz önünde Venedik filosunu bozguna uğrattı; ardından Kurd Paşa kumandasındaki kuvvetler 25 Ağustos'ta Bozcaada'ya çıkıp kaleyi kuşattı ve 30 Ağustos'ta Venedikliler adayı boşalttı. Kasım ayında Limni de kurtarılarak Çanakkale ablukası kırıldı ve İstanbul'un iaşe yolu yeniden açıldı. Köprülü bizzat adaya geçerek tahkimatları onarttı; bu başarı Köprülüler devrinin ilk büyük askerî kazancıdır.",
+   "gun": "30 Ağustos 1657"
+  },
+  {
+   "kimlik": "m-013240",
+   "dosya": "olaylar_ek5.js",
+   "t": "1715-08-17",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "17 Ağustos 1715"
+  },
+  {
+   "kimlik": "m-938001",
+   "dosya": "olaylar_ek5.js",
+   "t": "1656-08-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Venedik Limni ve Semadirek'i aldı",
+   "d": "Bozcaada'yı alan Venedik donanması ağustosta Limni'yi kuşattı ve ada ay içinde düştü. Semadirek de aynı harekâtta elden çıktı. İki ada Kasım 1657'ye kadar Venedik'te kaldı.",
+   "gun": "Ağustos 1656"
+  },
+  {
+   "kimlik": "m-938004",
+   "dosya": "olaylar_ek5.js",
+   "t": "1828-11-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Salona Yunanlara teslim edildi",
+   "d": "Salona Kalesi'nin garnizon kumandanı Mehmed Devoli, Yunan kuvvetleriyle anlaşarak kaleyi teslim etti. Şehir bundan sonra Yunan idaresinde kaldı.",
+   "gun": "29 Kasım 1828 (eski takvimle 17 Kasım)"
+  },
+  {
+   "kimlik": "m-345018",
+   "dosya": "olaylar_postit_589.js",
+   "t": "1919-04-13",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Gürcistan Ahıska’yı yeniden işgal etti"
+  },
+  {
+   "kimlik": "m-938002",
+   "dosya": "olaylar_postit_589.js",
+   "t": "1918-12-04",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Osmanlı ordusu Ahıska'dan çekildi, Gürcüler şehri işgal etti",
+   "d": "Mondros Mütarekesi'nin ardından Osmanlı birlikleri 4 Aralık 1918'de Ahıska'dan ayrıldı. Gürcü kuvvetleri boşalan şehre girdi.",
+   "gun": "4 Aralık 1918"
+  },
+  {
+   "kimlik": "m-938003",
+   "dosya": "olaylar_postit_589.js",
+   "t": "1919-02-02",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Yerli Müslüman kuvvetler Ahıska'yı Gürcülerden geri aldı",
+   "d": "Ahıska'nın Müslüman halkı şehri 2 Şubat 1919'da Gürcülerden geri aldı. Sancak merkezi Kars'ta bulunan yerli hükûmete bağlandı. Şehir sonraki haftalarda birkaç kez el değiştirdi ve nisanda yeniden Gürcü işgaline girdi.",
+   "gun": "2 Şubat 1919"
+  }
+ ],
+ "kunyeler": [],
+ "yerler": [],
+ "silinen": [
+  "m-025093",
+  "m-027206"
+ ]
+}

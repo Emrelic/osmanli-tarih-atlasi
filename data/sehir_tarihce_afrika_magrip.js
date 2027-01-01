@@ -74,11 +74,11 @@ window.SEHIR_TARIHCE_AFRIKA_MAGRIP = [
     "ic_not": "Geri alış yılı TDV'de 'yaklaşık üç yıl sonra' (≈1527), ayrıca yazılmadı."
    },
    {
-    "t": "1530-01-01",
-    "gun": "1530",
+    "t": "1529-05-27",
+    "gun": "27 Mayıs 1529",
     "k": "fetih",
     "b": "Barbaros şehir önündeki küçük adadaki Peñón kalesini aldı ve karayla bağlayan bir mendirek yaptırarak korunaklı liman oluşturdu.",
-    "kaynak": "TDV İslâm Ansiklopedisi, 'CEZAYİR', https://islamansiklopedisi.org.tr/cezayir"
+    "kaynak": "J. Le Goualher, ABPO 129-4 (2022), dn. 11 (gün) · N. Vatin, Annuaire EPHE 146 (2015) (yıl) · TDV İslâm Ansiklopedisi, 'CEZAYİR', https://islamansiklopedisi.org.tr/cezayir"
    },
    {
     "t": "1534-01-01",
@@ -1558,11 +1558,11 @@ window.SEHIR_TARIHCE_AFRIKA_MAGRIP = [
     "ic_not": "Gün verilmez."
    },
    {
-    "t": "1569-01-01",
-    "gun": "1569",
+    "t": "1570-01-19",
+    "gun": "19 Ocak 1570",
     "k": "fetih",
     "b": "Osmanlılar şehri yeniden aldı.",
-    "kaynak": "TDV İslâm Ansiklopedisi, 'TUNUS', https://islamansiklopedisi.org.tr/tunus"
+    "kaynak": "G. Benzoni, «Galeni, Gian Dionigi», DBI 51 (1998) (gün) · E. Naki, OTAM 40 (2016), s. 133 (Ocak 1570) · TDV İslâm Ansiklopedisi, 'TUNUS', https://islamansiklopedisi.org.tr/tunus"
    },
    {
     "t": "1573-10-10",

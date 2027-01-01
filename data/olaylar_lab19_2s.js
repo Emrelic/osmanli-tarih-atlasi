@@ -250,7 +250,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
 
 
 
-{ taraflar: ["osmanli"], kimlik:"m-009116","toprak":true,  t:"1402-08-20",
+{ taraflar: ["osmanli", "fetret-suleyman"], kimlik:"m-009116","toprak":true,  t:"1402-08-20",
   kesinlik:"gun",
   hassasiyet:"gun",
   k:"siyasi",
@@ -260,15 +260,15 @@ window.OLAYLAR_LAB19_2S_P1 = [
   bolge_onem:3,
   kapsam:"ic",
   yer_id:"Gelibolu",
-  odak_yer:["Gelibolu"],
-  yer:"Gelibolu",
-  b:"Emîr Süleyman Ankara yenilgisinden sonra Bursa'dan Gelibolu'ya geçti",
+  odak_yer:["Gelibolu", "Edirne", "Ahtapolu (Ahtopol)", "Alasonya (Elassona)", "Aydos (Aytos)", "Babaeski", "Bolayır", "Burgaz (Burgas)", "Debre (Dibra)", "Demirköy", "Dereköy (Kırklareli)", "Dimetoka", "Doyran", "Drama", "Dömeke", "Elhova (Elhovo)", "Eski Zağra (Stara Zagora)", "Ferecik (Feres)", "Filibe", "Filorina (Florina)", "Gabrovo", "Gelibolu yarımadası güneyi (Kilitbahir yöresi)", "Gevgili (Gevgelija)", "Golos (Volos)", "Görice (Korçë)", "Gümülcine", "Hasköy (Haskovo)", "Havsa", "Kalabaka (Kalambaka)", "Karaferye (Veria)", "Kardiçe (Karditsa)", "Karpuzlu (Yenikarpuzlu)", "Kavala", "Kesriye (Kastoria)", "Keşan", "Klokotnitsa", "Kofçaz", "Kozluca", "Kumanova", "Köprülü (Veles)", "Köstendil", "Küfkaynapınarı (Azatlı)", "Kılkış (Avrathisar)", "Kırklareli", "Lalapaşa", "Lanzaka (Lagkadas)", "Lofça (Loveč)", "Lüleburgaz", "Malak Dervent (Lalkovo)", "Malkara", "Malko Tırnova", "Manastır", "Maydos (Eceabat)", "Meriç (İpsala kuzeyi)", "Mustafapaşa (Svilengrad)", "Nevrokop (Gotse Delçev)", "Niğbolu", "Niş", "Ohri", "Orestiada (Kumçiftliği)", "Petriç", "Pharsalus (Tesalya)", "Plevne", "Praviște (Eleftheroupoli)", "Preslav", "Prevadi (Provadia)", "Rahova (Oryahovo)", "Rezve (Rezovo)", "Rusçuk", "Saroz kuzey kıyısı", "Selanik", "Serez", "Sofulu (Soufli)", "Sofya", "Stérna", "Tekirdağ", "Távri", "Tırhala", "Tırnova", "Uluköy (Akçadam)", "Umur Fakih (Fakia)", "Ustrumca (Strumica)", "Varna", "Vidin", "Vize", "Vodina (Edessa)", "Yanbolu (Yambol)", "Yenice-i Vardar", "Yenişehir (Larissa)", "Ziştovi (Svishtov)", "Çimpe", "Çirmen", "Çorlu", "Üsküp", "İhtiman", "İpsala", "İskeçe", "İslimye (Sliven)", "İzdin (Lamia)", "İğneada", "İştip (Štip)", "Şarköy", "Şehirköy (Pirot)", "Şumnu", "Pirlepe (Prilep, Makedonya)"],
+  yer:"Gelibolu, Edirne, Rumeli",
+  b:"Emîr Süleyman Gelibolu'ya geçti; Rumeli onun yönetimine girdi",
   gun:"20 Ağustos 1402",
   etiket:["siyaset","hanedan","konu-siyasi","konu-kisiler"],
   kisiler:"Emîr Süleyman Çelebi",
   d:"Ankara Savaşı'nın ardından Timur'un torunu Muhammed Sultan'ın kendisini yakalamak istediğini duyan Süleyman Çelebi, kardeşi Kasım, kız kardeşi Fatma ve hazineden alabildiklerini yanına alarak Bursa'dan ayrılıp Gelibolu'ya geçti. Balkanlardaki gelişmeler yüzünden 1404 başına kadar Anadolu'ya dönemedi; Rumeli'deki Osmanlı toprakları onun payı olarak kaldı. Devlet hazinesini ve arşivini Rumeli'ye taşıyan Süleyman, Edirne'de hükümdarlığını ilân etti; böylece Osmanlı ağırlık merkezi bir süre Balkanlar'a kaydı.",
-  ic_not_d:"TDV miladî günü verir, takvim türünü belirtmez; çeviri yapılmadı. Rumeli yerleşimlerinin suleyman-celebi dilimi f'si kayıtlarda 1402-07-28 (Ankara günü) yazılıdır; bu madde 08-20'dir — dilim ucu yerleşim ucunda (UMIT) düzeltilecektir.",
-  kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»" },
+  ic_not_d:"TDV miladî günü verir, takvim türünü belirtmez; çeviri yapılmadı. Rumeli yerleşimlerinin dilimleri ve künye 28 Temmuz'dan 20 Ağustos 1402'ye alındı. BALKAN-HARITA2-0101",
+  kaynak:"TDV İslâm Ansiklopedisi «Süleyman Çelebi, Emîr» (https://islamansiklopedisi.org.tr/suleyman-celebi-emir, 19.11.2026 okundu): 20 Ağustos 1402'de Süleyman Çelebi Bursa'dan ayrılıp Gelibolu'ya geçti; «Balkanlardaki gelişmeler yüzünden Anadolu'ya 1404 başına kadar dönemedi»", "ic_not_ikiz":"IKIZ-BALKAN-HARITA2-0101: kronoloji_cok_ince_avrupa_amerika.js 1402-08-20 «Emîr Süleyman Anadolu'yu terk edip Gelibolu'ya geçti, Rumeli'ye yerleşti» (m-009115) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV: suleyman-celebi-emir (SÜLEYMAN ÇELEBİ, Emîr) — gövdede: «20 Ağustos 1402'de Anadolu topraklarını terkedip Gelibolu'ya ulaştı» · IKIZ-BALKAN-HARITA2-0101: devletler.js 1402-07-28 «Ankara Savaşı sonrası Rumeli'nin fiilî hükümdarı oldu (20 Ağustos 1402'de Gelibolu'ya geçti)» (m-024299) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, «Süleyman Çelebi, Emîr» (suleyman-celebi-emir): «20 Ağustos 1402'de Anadolu topraklarını terkedip Gelibolu'ya ulaştı» (alıntı m-009115 kaydından)" },
 // =====================================================================
 // OLAYLAR_LAB19_2S_P3 — LAB19 Değişmez 2s kapsam borcu, parti 3
 // (denetim/LAB19-2s-acik-157.txt satır 53-78) · 21 Kasım 2026 · alt ajan (Sonnet)
@@ -437,7 +437,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   ic_not_d:"ayna: kronoloji_cok_senkron_0930.js (t 1916-05-23). Gün: London Gazette (kaydın kaynağı) ve TDV darfur 'Mayıs 1916'da düşmesi'; O'Fahey 2008 okunmadı. Dârfûr'un öteki yerleşimleri (Cenîne, Nyala vb.) bu maddeye BAĞLANMADI: sultanlık 6 Kasım 1916'ya dek Cebel Merre'de sürdü (olaylar_p0917dunya.js).",
   kaynak:"London Gazette suppl. 30102 (29 Mayıs 1917), Wingate'in Darfur raporu · TDV darfur — Ali Dînâr 'Sudan hükümetinin gönderdiği kuvvetler tarafından 6 Kasım 1916'da öldürüldü', Fâşir'in Mayıs 1916'da düşmesi · R. S. O'Fahey, The Darfur Sultanate (2008)", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_cok_senkron_0930.js dosyasındaki 1916-05-23 «İngiliz ordusu El-Fâşir'e girer: Darfur Sultanlığı düşer» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: R. S. O'Fahey, The Darfur Sultanate: A History (London 2008). ic_not_k: Künyeyle anıldı; sayfa açılmadı.", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: London Gazette suppl. 30102 (29 Mayıs 1917), Wingate'in Darfur raporu (El-Fâşir kaydının kaynağı; açılmadı) · TDV darfur — Ali Dînâr 'Sudan hükümetinin gönderdiği kuvvetler tarafından 6 Kasım 1916'da öldürüldü', Fâşir'in Mayıs 1916'da düşmesi (olaylar_p0917dunya.js maddesinin kaynak notundan) · R. S. O'Fahey, The Darfur Sultanate (2008) · hassasiyet: GÜN" },
 
-{ taraflar: ["litvanya"], kimlik:"m-017272","toprak":true,  t:"1918-02-16",
+{ "ic_not_ikiz0101": "IKIZ-0101 (MACAIR kararı ⑮): m-017270 (data/kronoloji_cok_rusya.js, t 1918-02-16, puan 4/2) bu maddeye birleştirildi. Silinenin notları: ic_not_ham_gun: 16 Şubat 1918 (Gregoryen) | ic_not_ikiz: IKIZ-3112: devletler.js 1918-02-16 «Vilnius'ta \"16 Şubat Bildirgesi\" ile bağımsızlık ilan edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi.", taraflar: ["litvanya"], kimlik:"m-017272","toprak":true,  t:"1918-02-16",
   k:"kurulus",
   tur:"kurulus",
   onem:4,
@@ -450,11 +450,11 @@ window.OLAYLAR_LAB19_2S_P1 = [
   b:"Litvanya Konseyi (Taryba) Vilnius'ta bağımsızlık senedini imzaladı",
   ic_not_ham_gun:"16 Şubat 1918 (Gregoryen)", gun:"16 Şubat 1918",
   yer:"Vilnius, Kaunas, Šiauliai",
-  d:"1915'ten beri Alman işgali altındaki Litvanya'da, Alman askerî denetiminde çalışan Litvanya Konseyi Vilnius'ta bağımsızlık senedini imzaladı. Almanya Brest-Litovsk görüşmeleri sırasında bu adımı teşvik etmişti; gerçek egemenlik Kasım 1918'deki Alman çekilişine kadar gelmedi. Kaunas ve Šiauliai de aynı tarihte yeni devletin parçası sayıldı.",
+  d:"1915'ten beri Alman işgali altındaki Litvanya'da, Alman askerî denetiminde çalışan Litvanya Konseyi Vilnius'ta «16 Şubat Bildirgesi» diye anılan bağımsızlık senedini imzaladı. Almanya Brest-Litovsk görüşmeleri sırasında bu adımı teşvik etmişti; gerçek egemenlik Kasım 1918'deki Alman çekilişine kadar gelmedi. Kaunas ve Šiauliai de aynı tarihte yeni devletin parçası sayıldı.",
   devletler:["litvanya"],
   ikiz_cekirdek:"kronoloji_cok_rusya.js",
   ic_not_d:"ayna: kronoloji_cok_rusya.js (t 1918-02-16) ve kronoloji_cok_senkron_0930.js. BEYANLI YAKLAŞIKLIK: bildiri günüdür, fiilî egemenlik değil (madde kendisi Kasım 1918'i söyler); Kaunas ve Šiauliai bu güne bildiri kapsamı olarak bağlandı. Kaynaklar (EBSCO, Britannica) arama özetinden okundu, sayfaları açılamadı.",
-  kaynak:"EBSCO Research Starters, 'Baltic States Gain Independence'; Encyclopaedia Britannica, 'Baltic states — Independence' — sayfa açılamadı (401/403), arama özetinden okundu [özet] · hassasiyet: GÜN" },
+  kaynak:"EBSCO Research Starters, 'Baltic States Gain Independence'; Encyclopaedia Britannica, 'Baltic states — Independence' — sayfa açılamadı (401/403), arama özetinden okundu [özet] · hassasiyet: GÜN · Hrvatska enciklopedija, 'Litva' (Leksikografski zavod Miroslav Krleža), https://www.enciklopedija.hr/clanak/litva (19.12.2026 okundu). Kaynağın verdiği: 16 Şubat 1918 (Bağımsızlık Günü); aynı madde Taryba bildirisini 18 Şubat diye de yazıyor" },
 
 { kimlik:"m-017347","toprak":true,  t:"1918-10-07",
   k:"isgal",
@@ -483,10 +483,10 @@ window.OLAYLAR_LAB19_2S_P1 = [
 // 132, 133, 147, 148, 149, 151, 152, 154, 155 — bkz. oturum raporu.
 // =====================================================================
 
-{ taraflar: ["estonya", "sovyet-rusya"], kimlik:"m-017533","toprak":true,  t:"1920-02-02",
+{ "ic_not_ikiz0101": "IKIZ-0101 (MACAIR kararı ⑮): m-017531 (data/kronoloji_cok_senkron_0930.js, t 1920-02-02, puan 4/2) bu maddeye birleştirildi. Puan elle: kalan 2, silinen 4; bağımsızlığın tanınması için 3 verildi. Narva sınırı ayrıntısı Raun atfından (okunmadı). Silinenin notları: ic_not_k: Künyeyle anıldı; sayfa açılmadı.", taraflar: ["estonya", "sovyet-rusya"], kimlik:"m-017533","toprak":true,  t:"1920-02-02",
   k:"antlasma",
   tur:"antlasma",
-  onem:2,
+  onem:3,
   dunya:2,
   bolge_onem:2,
   puan_s:"v2",
@@ -496,7 +496,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   b:"Tartu Antlaşması: Sovyet Rusya Estonya'nın bağımsızlığını tanıdı, Petseri Estonya'da kaldı",
   gun:"2 Şubat 1920",
   yer:"Tartu, Petseri (Peçori)",
-  d:"Estonya Kurtuluş Savaşı'nı bitiren antlaşmayla Sovyet Rusya Estonya'nın bağımsızlığını tanıdı. Çizilen sınır bugünkü sınırın bir miktar doğusundan geçti ve güneydoğuda Petseri'yi (Pechory) Estonya'da bıraktı.",
+  d:"Estonya Kurtuluş Savaşı'nı bitiren antlaşmayla Sovyet Rusya Estonya'nın bağımsızlığını tanıdı. Çizilen sınır bugünkü sınırın bir miktar doğusundan geçti ve güneydoğuda Petseri'yi (Pechory) Estonya'da bıraktı. Sınır Narva'nın doğusundan geçirildi.",
   ikiz_cekirdek:"kronoloji_cok_senkron_0930.js",
   ic_not_d:"ayna: kronoloji_cok_senkron_0930.js (t 1920-02-02). Aslın kaynağı Raun, Estonia and the Estonians (Stanford 2001) okunmadı. Bu oturumda ERR (news.err.ee/1608872618) okundu: imza 'February 2, 1920', sınır Petseri'yi içerir. Yürürlük 30 Mart 1920 (belge değişimi, arama özeti) — bu madde imza gününü taşır. Narva doğusu ERR sayfasında anılmadığından yer alanına yazılmadı.",
   kaynak:"ERR, 'Estonia commemorates 103rd anniversary of Tartu Peace Treaty' (news.err.ee/1608872618): 'February 2, 1920'; sınır Petseri (Pechory) dahil · Toivo U. Raun, Estonia and the Estonians (Stanford 2001), aslın atfı, okunmadı · hassasiyet: GÜN" },

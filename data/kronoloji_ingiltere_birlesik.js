@@ -42,7 +42,7 @@ window.KRONOLOJI_INGILTERE_BIRLESIK = [
 
 { taraflar: ["ingiltere", "fransa"], kimlik:"m-038911","toprak":true,  t:"1748-10-18", b:"Aachen (Aix-la-Chapelle) Barışı — Britanya Louisbourg'u Fransa'ya geri verdi", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","ingiltere","konu-diplomasi"],
-  yer_id:"",
+  yer_id:"Aachen",
   d:"Avusturya Veraset Savaşı'nı bitiren barışta fetihler büyük ölçüde iade edildi: Britanya 1745'te New England'lıların aldığı Louisbourg'u Fransa'ya geri verdi, Fransa Avusturya Hollandası'ndan çekildi; Prusya'nın Silezya hakimiyeti tanındı.",
   kaynak:"Encyclopedia.com, «Aix-La-Chapelle, Treaty of» (Oxford/Gale) https://www.encyclopedia.com/history/modern-europe/treaties-and-alliances/treaty-aix-la-chapelle — «signed on 18 October 1748»; «The British handed back Louisbourg in America to France and the French withdrew from the Austrian Netherlands»",
   ic_not:"Habsburg dosyasında aynı barış 1748-10-01 (ön barış/hazırlık günü) kayıtlı; bu madde 18 Ekim imza gününü İngiliz yönüyle verir. Madras'ın İngiltere'ye iadesi bu sayfada okunmadı, yazılmadı." },

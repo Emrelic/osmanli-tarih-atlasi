@@ -1,0 +1,336 @@
+{
+ "not": "Türkçe metni değişen ve yeni maddeler; çeviri yapılmadı. kunyeler: özeti değişenler. silinen: birleştirilen ikizler.",
+ "maddeler": [
+  {
+   "kimlik": "m-024627",
+   "dosya": "devletler.js",
+   "t": "1465-01-01",
+   "alanlar": [
+    "b",
+    "gun"
+   ],
+   "b": "Muhammed b. Felâh öldü; yerine oğlu Sultan Muhsin geçti.",
+   "gun": "870 (1465)"
+  },
+  {
+   "kimlik": "m-026221",
+   "dosya": "devletler.js",
+   "t": "1749-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ahmed Paşa'nın azatlı kölesi ve damadı Süleyman Paşa Bağdat valisi oldu."
+  },
+  {
+   "kimlik": "m-027055",
+   "dosya": "devletler.js",
+   "t": "1817-02-01",
+   "alanlar": [
+    "gun"
+   ],
+   "gun": "Şubat 1817"
+  },
+  {
+   "kimlik": "m-025574",
+   "dosya": "devletler.js",
+   "t": "1627-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Cizre beyi IV. Mehmed, IV. Murad tarafından emirlikten uzaklaştırıldı"
+  },
+  {
+   "kimlik": "m-027117",
+   "dosya": "devletler.js",
+   "t": "1821-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Azîzân ailesinden Bedirhan Bey 1821'de Cizre merkezli emirliğin başına geçti. Hakkâri mîri Nûrullah Bey ve Müküslü Mahmud Han'la ittifak kurdu."
+  },
+  {
+   "kimlik": "m-937005",
+   "dosya": "kronoloji_sinir_afrika.js",
+   "t": "1504-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Func Sultanlığı kuruldu, Alve Krallığı'nın yerini aldı",
+   "d": "Amara Dunkas Sennâr'da Func Sultanlığı'nı kurdu. Func, başşehri Soba olan eski Hristiyan Alve Krallığı'ndan geriye kalanın yerini aldı ve Mavi Nil boyuna yayıldı.",
+   "gun": "1504 (yalnız yıl biliniyor)"
+  },
+  {
+   "kimlik": "m-937001",
+   "dosya": "kronoloji_sinir_asya.js",
+   "t": "1335-12-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "İlhanlı dağıldı, Sîstan melikleri Kertlere bağlandı",
+   "d": "Ebû Said Bahadır Han'ın ölümüyle İlhanlı Devleti çözüldü. Sîstan'ı yerinde yöneten Mihribânî melikleri, Horasan'ın bir kısmını elinde tutan Herat'taki Kert hânedanına bağlandı.",
+   "gun": "1335 (yalnız yıl biliniyor)"
+  },
+  {
+   "kimlik": "m-937002",
+   "dosya": "kronoloji_sinir_asya.js",
+   "t": "1383-03-06",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Timur Sîstan'ı aldı, Zerenc'i yağmalattı",
+   "d": "Timur çetin bir kuşatmadan sonra Zerenc'e girdi ve şehri üç gün yağmaya bıraktı. Su bentleri ve sulama kanalları yıkıldı, bölge iktisadî çöküşe girdi.",
+   "gun": "785 (1383)"
+  },
+  {
+   "kimlik": "m-937003",
+   "dosya": "kronoloji_sinir_asya.js",
+   "t": "1509-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Şah İsmâil Sîstan'ı Safevî Devleti'ne kattı",
+   "d": "Sîstan Safevî ülkesine bağlandı. Mihribânî melikleri yerlerinde bırakıldı; son melik Sultan Mahmûd'un 1543'te ölümünden sonra bölgeyi şahın gönderdiği valiler yönetti.",
+   "gun": "914 (1509)"
+  },
+  {
+   "kimlik": "m-937004",
+   "dosya": "kronoloji_sinir_asya.js",
+   "t": "1598-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "I. Abbas Bâdüsbânîlerin Kucur ve Nur kollarına son verdi",
+   "d": "Bâdüsbânîler Taberistan'ın batısındaki dağlık Rûyân'ı yüzyıllarca yönetmiş, XV. yüzyılda Kucur ve Nur kollarına ayrılmıştı. Şah I. Abbas iki kolu da kaldırıp bölgeyi Safevî idaresine kattı.",
+   "gun": "1598 (yalnız yıl biliniyor)"
+  },
+  {
+   "kimlik": "m-952003",
+   "dosya": "kronoloji_sinir_iberya3012.js",
+   "t": "1291-08-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Akkâ'nın düşüşünden sonra Tapınak Şövalyeleri Tartus'u (Antartus) tutamadı; şehir 3 Ağustos 1291'de Memlûklerin eline geçti. 14 Ağustos'ta Atlit de boşaltılınca Suriye-Filistin kıyısında Haçlı şehri kalmadı."
+  },
+  {
+   "kimlik": "m-937009",
+   "dosya": "kronoloji_sinir_levant3012.js",
+   "t": "1291-08-14",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Haçlılar son kaleleri Atlit'i boşalttı, Kudüs Krallığı sona erdi",
+   "d": "Akkâ'nın düşüşünden sonra kıyı şehirleri birer birer bırakılmıştı. Tapınak Şövalyeleri Hayfa'nın güneyindeki Atlit'i de terk etti, Memlükler kaleyi yıktı. Suriye-Filistin kıyısında Haçlı şehri kalmadı; yalnız Tartus açığındaki Ruad adası on iki yıl daha elde tutuldu.",
+   "gun": "14 Ağustos 1291"
+  },
+  {
+   "kimlik": "m-937006",
+   "dosya": "kronoloji_sinir_levant3012.js",
+   "t": "1746-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Zâhir el-Ömer Akkâ'yı nüfuzu altına aldı",
+   "d": "Benî Zeydân şeyhi Zâhir el-Ömer Taberiye'deki yurdundan Akkâ'ya indi, surları onardı ve pamuk ticaretini eline aldı. Bölge hukuken Osmanlı toprağı kaldı; Bâbıâli 1764'te onu Akkâ mültezimi saydı.",
+   "gun": "1746 (yalnız yıl biliniyor)"
+  },
+  {
+   "kimlik": "m-937007",
+   "dosya": "kronoloji_sinir_levant3012.js",
+   "t": "1762-10-20",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Zâhir el-Ömer Hayfa iskelesini denetimine aldı",
+   "d": "Zâhir el-Ömer Hayfa iskelesini denetlemek için yakınına kale yaptırıp adamlarını yerleştirdi, Tantûre'yi de berkitti. Bâbıâli onu yeniden itaate getirmesi için Şam valisine emir yolladı.",
+   "gun": "Ekim 1762"
+  },
+  {
+   "kimlik": "m-937008",
+   "dosya": "kronoloji_sinir_levant3012.js",
+   "t": "1775-08-10",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Cezayirli Gazi Hasan Paşa Hayfa'yı aldı",
+   "d": "Osmanlı donanması Zâhir el-Ömer'e karşı Filistin kıyısına geldi ve önce Hayfa'yı aldı. Bir hafta sonra Akkâ denizden ve karadan kuşatıldı.",
+   "gun": "10 Ağustos 1775"
+  },
+  {
+   "kimlik": "m-937010",
+   "dosya": "kronoloji_sinir_levant3012.js",
+   "t": "1727-10-04",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Hemedan barışıyla Huzistan'da Havîza Osmanlı'ya bağlandı",
+   "d": "İsfahan'ın düşüşünden sonra Müşa'şa' valisi Seyyid Muhammed, 1723'ten beri Osmanlı desteğiyle Havîza'yı elinde tutuyordu. Afgan hükümdarı Eşref'le yapılan barış Huzistan'ı Osmanlı'ya bıraktı; Müşa'şa' ailesi yerinde kaldı.",
+   "gun": "4 Ekim 1727"
+  },
+  {
+   "kimlik": "m-937011",
+   "dosya": "kronoloji_sinir_levant3012.js",
+   "t": "1730-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Nâdir Havîza'yı geri aldı",
+   "d": "İsfahan'ı Afganlardan kurtaran Nâdir, Şah Tahmasb adına Havîza'yı yeniden Safevî idaresine bağladı. Osmanlı Havîza'dan vazgeçtiğini 1732 antlaşmasıyla kabul etti.",
+   "gun": "1142 (1729-1730)"
+  },
+  {
+   "kimlik": "m-013917",
+   "dosya": "kronoloji_sinir_nokta3.js",
+   "t": "1775-08-23",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Zâhir el-Ömer'in Akkâ-Celile şeyhliği yıkıldı; Akkâ ve Tiberya yeniden doğrudan Osmanlı idaresine geçti",
+   "d": "Osmanlı kuvvetleri 17 Ağustos'ta Akkâ'yı kuşattı; Zâhir el-Ömer kaçarken vurulup öldürüldü. İlk üssü Tiberya ile bütün Celile Osmanlı yönetimine, Cezzâr Ahmed Paşa'nın valiliğine girdi.",
+   "gun": "23 Ağustos 1775"
+  },
+  {
+   "kimlik": "m-007775",
+   "dosya": "kronoloji_sinir_once1281_yerlesim_asya_iran.js",
+   "t": "1291-05-19",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Memlükler Sûr'u aldı (Tyre)",
+   "d": "Akkâ'nın 18 Mayıs 1291'de düştüğü akşam Sûr'daki Hristiyanlar şehri bırakıp denize açıldı. Memlük birlikleri ertesi gün girdi, şehir yıkıldı.",
+   "gun": "19 Mayıs 1291"
+  },
+  {
+   "kimlik": "m-014828",
+   "dosya": "olaylar_ek4.js",
+   "t": "1818-09-09",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Altı ay süren kuşatmanın ardından Dir'iye teslim oldu ve yıkıldı. Emîr Abdullah b. Suûd İstanbul'a gönderilerek idam edildi. Osmanlı bayrağı Arabistan'ın içlerinde ilk defa bu kadar derine ulaştı; Necid garnizonu 1824'e kadar kaldı. Cebelişemmer de Suûdî hâkimiyetinden çıktı; Hâil’i İbn Ali ailesi yönetti."
+  },
+  {
+   "kimlik": "m-010664",
+   "dosya": "olaylar_ek5.js",
+   "t": "1517-07-06",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Yavuz Sultan Selim önce Mekke ve çevresinin zaptı için asker sevketmeyi düşünmüş, fakat Mekke Emîri Şerîf Berekât'ın itaatini bildirmesi üzerine bundan vazgeçmişti. Berekât'ın on iki yaşındaki oğlu Ebû Nümeyy, babasının hediyeleri ve Mekke'nin anahtarlarıyla Kahire'ye gelerek padişahın huzuruna kabul edildi. Böylece Hicaz, Ridâniye'nin otomatik bir sonucu olarak değil, beş buçuk ay sonra ve tek kurşun atılmadan, sulhen ve bîat yoluyla Osmanlı'ya katılmış oldu. Aynı tarihte katılan öteki yerler: Medine, Tâif, Hurma (Tâif doğusu), Râbiğ, Bedir."
+  },
+  {
+   "kimlik": "m-015272",
+   "dosya": "olaylar_ek5.js",
+   "t": "1839-01-19",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiltere, 1802'de Lehic sultanı Ahmed b. Abdülkerîm ile imzaladığı ticaret ve dostluk anlaşmasına dayanarak Aden limanına asker çıkardı ve şehri denetimine aldı. Abdâlî sultanı Lahic'e çekildi ve Haziran'da İngilizlerle dostluk senedi imzaladı. Kızıldeniz'in ağzını tutan bu liman, Hindistan yolunun kömür ikmal üssü olarak İngiliz imparatorluk stratejisinin kilit noktasına dönüştü. Osmanlı Devleti'nin Yemen üzerindeki iddiası kâğıt üzerinde sürse de, güney sahilindeki fiilî hâkimiyeti bu tarihten sonra bir daha geri gelmedi."
+  },
+  {
+   "kimlik": "m-588004",
+   "dosya": "olaylar_postit_596.js",
+   "t": "1338-07-16",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Çobanlı Şeyh Hasan 16 Temmuz 1338’de Alatağ’da Celâyirli Şeyh Hasan’ın tarafını yendi; Azerbaycan ve Arran Çobanlı idaresine girdi. 1335-1338 arasındaki fiilî sahiplik belirsizdir. Çobanlı Hasan, İlhanlı hanedanından Sâtî Bek’i tahta çıkarıp Tebriz’e yerleşti."
+  }
+ ],
+ "kunyeler": [
+  {
+   "id": "musasa",
+   "alan": "ozet",
+   "ozet": "Muhammed b. Felâh'ın kurduğu aşırı Şiî Müşa'şa' hareketi Ocak 1442'de Hüveyze'ye yerleşip burayı merkez yaptı; Safevîler'in 1508'de bölgeyi bağlamasından sonra hânedan vali olarak sürdü."
+  },
+  {
+   "id": "bagdat-memlukleri",
+   "alan": "ozet",
+   "ozet": "Gürcü asıllı Hasan Paşa'nın 1704'te Bağdat valiliğine atanmasıyla başlayan; oğlu Ahmed Paşa (ö. 1747), onun damadı Süleyman Paşa (1749) ve kölemen valiler Büyük Süleyman Paşa (1779-1802), Said ve Dâvud Paşa (1817-1831) ile fiilen özerk yönetilen Osmanlı Bağdat eyaleti. Ali Rızâ Paşa'nın Eylül 1831'de Bağdat'a girmesiyle sona erdi."
+  },
+  {
+   "id": "cizre-botan",
+   "alan": "ozet",
+   "ozet": "Cizre merkezli Kürt emirliği; son mîri Bedirhan Bey 1821'de başa geçti, 30 Haziran 1847'de teslim olup İstanbul'a, sonra Girit'e sürüldü."
+  },
+  {
+   "id": "kudus-kralligi",
+   "alan": "ozet",
+   "ozet": "I. Haçlı Seferi'nin 1099'da Kudüs'ü Fâtımîlerden almasıyla kurulan Latin krallığı; 1187 Hıttîn'den sonra Akkâ merkezli kıyı devletine dönüştü, 1291'de Memlükler Akkâ'yı alınca çöktü ve son kalesi Atlit ağustosta boşaltıldı."
+  }
+ ],
+ "yerler": [
+  "Atlit (Château Pèlerin)",
+  "Kucur (Rûyân)",
+  "Soba"
+ ],
+ "silinen": [
+  "m-027081",
+  "m-027064",
+  "m-027330",
+  "m-027325",
+  "m-024273",
+  "m-024268",
+  "m-025924",
+  "m-025943",
+  "m-025941",
+  "m-024894",
+  "m-025436",
+  "m-023591",
+  "m-023555",
+  "m-023710",
+  "m-023884",
+  "m-024591",
+  "m-024986",
+  "m-027118",
+  "m-027499",
+  "m-027099",
+  "m-023848",
+  "m-023891",
+  "m-024004",
+  "m-026122",
+  "m-027386",
+  "m-024511",
+  "m-024917",
+  "m-026090",
+  "m-027265",
+  "m-026200",
+  "m-026405",
+  "m-026407",
+  "m-026290",
+  "m-027102",
+  "m-024144",
+  "m-024925",
+  "m-027125",
+  "m-027498",
+  "m-027501",
+  "m-015204",
+  "m-007776"
+ ]
+}

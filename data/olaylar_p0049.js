@@ -102,7 +102,7 @@ window.OLAYLAR_P0049 = [
 { taraflar: ["osmanli"], kimlik:"m-943420","toprak":true,  onem:3, dunya:1, bolge_onem:2, kapsam:"ic", t:"1918-12-21", k:"kayip", etiket:["isgal","toprak-kayip","konu-askeri"],
   b:"Adana'nın Fransız işgali",
   gun:"21 Aralık 1918",
-  ic_not_gun:"KASA3-3012: çift teyit (Günay, TÜBA ch09; Bozkurt 2018). T. İdem, Atatürk Araştırma Merkezi Dergisi S. 102 (2020) kendi içinde iki gün verir: girişte 19 Aralık, ileride 21 Aralık.",
+  ic_not_gun:"KASA3-3012: çift teyit (Günay, TÜBA ch09; Bozkurt 2018). T. İdem, Atatürk Araştırma Merkezi Dergisi S. 102 (2020) kendi içinde iki gün verir: girişte 19 Aralık, ileride 21 Aralık. · OSMANLI-0101-3 (01.01.2027): Çelişki açık (Ç-ADANA-1918-2): TDV «Adana» 24 Aralık; Günay (TÜBA böl. 9, okundu) 21 Aralık; Bozkurt 2018’in alıntısı kayıtta yok, ikinci tanık sayılmaz. Madde ve harita isg: katmanı 21 Aralık’ta kaldı; m-017683 metni 24 Aralık der.",
   yer:"Adana", yer_id:"Adana", kisiler:"",
   d:"Mondros Mütarekesi'nin ardından Fransız komutasındaki birlikler, Ermeni lejyon taburlarıyla birlikte 21 Aralık 1918'de Adana'ya girdi.",
   kaynak:"N. Günay, «Adana’nın İşgali ve Kurtuluşu», Millî Mücadele’nin Yerel Tarihi (TÜBA), doi 10.53478/TUBA.978-625-8352-66-5.ch09 (OKUNDU) · İ. Bozkurt, «İşgal Yıllarında Mersin (1918-1922)», Atatürk Üniversitesi Sosyal Bilimler Enstitüsü Dergisi 22/1 (2018), s. 407-435 (dergipark article-file/456082, OKUNDU)" },

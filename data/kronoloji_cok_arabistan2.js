@@ -30,12 +30,5 @@ window.KRONOLOJI_COK_ARABISTAN2 = [
   ic_not_d:"Harita Seyûn'u 1700-01-01'de yemen-zeydi→kesiri-sultanligi geri çeviriyor; TDV bunun için yalnız 'XVIII. yüzyılın ilk yarısında' diyor — YIL YOK, 1700 temsilî değer kaynaksız (YERLESIM-ONERI Ö8). Hicrî 1069 yılı 1658 sonbaharından 1659 sonbaharına uzanır; t:1659-01-01 bu aralığın içindedir (gün değil, yıl işaretidir).",
   kaynak:"TDV hadramut ('1069'da (1658-59) Zeydî imamı Mütevekkil-Alellah bir ordu gönderip Hadramut'u istilâ etti'; 'XVIII. yüzyılın ilk yarısında Yemen imamlarının ve Kesîrîler'in nüfuzunun zaafa uğramasıyla Hadramut'nın idaresi mahallî kabilelerin eline geçti')" },
 
-{ kimlik:"m-015204","toprak":true,  t:"1835-01-01", devlet:"sammar", devletler:["sammar","hail-ibn-ali"],
-  b:"Abdullah b. Reşîd Hâil emirliğini İbn Ali ailesinden aldı — Şammar (Reşîdî) Emirliği kuruldu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
-  etiket:["siyaset","kurulus","konu-siyasi"],
-  yer_id:"Hâil", gun:"1835 (TDV residiler gün vermez)",
-  d:"Şemmer kabilesinin en büyük kolu Abde'ye mensup Abdullah b. Reşîd, kardeşi Ubeyd ile birlikte Hâil'i yöneten İbn Ali ailesine karşı başlattığı mücadeleyi 1835'te kazanarak emirliği ele geçirdi. Hâil, Mezopotamya-Hicaz ticaret ve hac yolu üzerindeki konumuyla Reşîdîlerin 1921'e kadar sürecek Cebelişemmer hâkimiyetinin merkezi oldu.",
-  ic_not_d:"Harita bu devri 1836-01-01'e koyuyor (Hâil, Cevf, Teymâ, Nefud); TDV ve künye sammar f:1835-01-01 1835 diyor ⇒ harita bir yıl geç — YERLESIM-ONERI Ö7. Bu madde 1836 kırılmasını KAPATMAZ (bilerek).",
-  kaynak:"TDV residiler ('Hâil (Hâyil) merkez olmak üzere Cebelişemmer bölgesinin yönetimini ellerinde bulunduran Reşîdîler, Şemmer kabilesinin dört kolundan en büyüğü olan Abde'ye mensuptur'; 'kardeşi Ubeyd ile birlikte İbn Ali ailesine karşı başlattığı mücadele 1835'te Abdullah b. Reşîd'in Hâil emirliğini ele geçirmesiyle sonuçlandı')" }
 
 ];

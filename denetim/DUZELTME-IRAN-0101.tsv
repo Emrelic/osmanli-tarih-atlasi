@@ -1,0 +1,76 @@
+kaynak_liste	satir	kimlik	hukum	sonuc	eski	yeni	dayanak	borc_durumu
+GEZI-IRAN-ORTADOGU-HAVVA-3112	2	kutlughanli 1291-01-01#1 · Soyurgatmış azledildi, Pâdişah Hatun Kirman hükümdarı (001-006 aynı biçim, kare 002-006)	ADAY	borç			Geometri; veriden açıklanamadı	B-IRAN-0101-1
+GEZI-IRAN-ORTADOGU-HAVVA-3112	3	musasa 1461-01-01#1 · Muhammed b. Felâh ölür (kare 021-025 aynı biçim)	ADAY	borç			Geometri; veriden açıklanamadı	B-IRAN-0101-1
+GEZI-IRAN-ORTADOGU-HAVVA-3112	4	kutlughanli 1306-01-01#2 · II. Kutbüddin Olcaytu Han tarafından görevden alındı	KESIN HATA	geçersiz			Tabanda tek: künye ikizi m-007944’e daha önce birleştirilmiş	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	5	badusbani 1302-01-01#1 · Fahrüddevle Şah Gazi öldü (kare 009-013)	EKSIK NOKTA	uygulandı	Rûyân’da nokta yok	Kucur (Rûyân) 36.384, 51.7286: badusbani 1281-01-01..1598-01-01, safevi…; m-937004 (m-025436 birleşti)	TDV «Bâdüsbânîler» (önbellek) · GeoNames 126853	B-IRAN-0101-3
+GEZI-IRAN-ORTADOGU-HAVVA-3112	6	cobaniler 1338-01-01#1 · Hasan Küçek sahte Temürtaş'ı reddeder	KESIN HATA	uygulandı	m-023848 1338-01-01	m-588004 (1338-07-16) içinde	Iranica atfı (kayıtlı)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	7	cobaniler 1342-01-01#1 · Hasan Küçek Pîr Hüseyin'i yener	ADAY	borç			Iranica 403	B-IRAN-0101-2
+GEZI-IRAN-ORTADOGU-HAVVA-3112	8	cobaniler 1342-01-01#1 · Hasan Küçek Pîr Hüseyin'i yener (Kapan boyası, kare 015-016)	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	9	cobaniler 1343-01-01#1 · Hasan Küçek ölür	KESIN HATA	uygulandı	m-023891	m-008344 içinde	aynı olay	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	10	cobaniler 1357-01-01#2 · Canı Beg Tebriz'i aldı	KESIN HATA	uygulandı	m-024004	m-008514 içinde	aynı olay	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	11	cobaniler 1360-01-01#1 · Ahicuk idam edildi; Arran Celâyirlilere geçti	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	12	cobaniler 1360-01-01#1 · Ahicuk idam edildi; Arran Celâyirlilere geçti (mükerrer)	KESIN HATA	geçersiz			Tabanda tek (m-954004)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	13	musasa 1441-01-01#1 · Muhammed b. Felâh Hüveyze'yi ele geçirir	KESIN HATA	uygulandı	m-024511 1441-01-01	m-009592 (1442-01-16) içinde; künye özeti düzeltildi	TDV musasalar	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	14	musasa 1457-01-01#1 · Mevlâ Ali Kuhgîlûye'de öldürüldü	KESIN HATA	uygulandı	m-024627 1461-01-01 «yerine Mevlâ Alî geçer»	1465-01-01 «yerine oğlu Sultan Muhsin geçti»; m-024606 değişmedi	EI1 Suppl. (1938) s. 160-162	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	15	musasa 1508-01-01#1 · Şah İsmâil bağımsız Müşa'şa'î yönetimine son verir	KESIN HATA	uygulandı	m-024917 1508-01-01	m-010468 (1508-05-02) içinde	TDV musasalar	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	16	musasa 1541-01-01#1 · Bedrân b. Felâh öldü	KESIN HATA	geçersiz			Not tabanda ic_not_b’de	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	17	musasa 1584-01-01#1 · Seyyid Seccâd b. Bedrân öldü	KESIN HATA	geçersiz			Not tabanda ic_not_b’de	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	18	musasa 1616-01-01#1 · Seyyid Mübârek b. Muttalib öldü	KESIN HATA	geçersiz			Not tabanda ic_not_b’de	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	19	musasa 1722-01-01#1 · Huzistan Osmanlılar tarafından ilhak edildi	KESIN HATA	uygulandı	m-026090 1722-01-01; Havîza safevi 1508..1736	m-937010 1727-10-04, m-937011 1730-01-01; Havîza v: Osmanlı’ya bağlı 1727-10-04..1730-01-01	EI1 Suppl. (1938) s. 160-162 · Longrigg 1925	B-IRAN-0101-5 · Ç-IRAN-0101-3
+GEZI-IRAN-ORTADOGU-HAVVA-3112	20	sistan-mihribani 1383-03-06#1 · Timur Sistan'ı aldı	KESIN HATA	uygulandı	Zerenc, Zâbol serbedariler 1337-09-09..1386-01-01	sistan-mihribani 1335-12-01..1383-03-06, sonra timurlu; m-937001, m-937002 (m-024144 birleşti)	TDV «Sîstan» (önbellek)	B-IRAN-0101-4
+GEZI-IRAN-ORTADOGU-HAVVA-3112	21	sistan-mihribani 1509-01-01#1 · Şah İsmâil Sistan'ı kattı	KESIN HATA	uygulandı	buhara..1510-12-02	safevi 1509-01-01’den; m-937003 (m-024925 birleşti)	TDV «Sîstan» (önbellek)	B-IRAN-0101-4
+GEZI-IRAN-ORTADOGU-HAVVA-3112	22	sistan-mihribani 1543-01-01#1 · Son melik öldü, hanedan sona erdi	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	23	kudus-kralligi 1291-07-14#1 · Sûr'u aldı; Kudüs Krallığı sona erdi	ADAY	geçersiz			Harita doğru: Beyrut 22 Temmuz 1291	Ç-IRAN-0101-2
+GEZI-IRAN-ORTADOGU-HAVVA-3112	24	kudus-kralligi 1291-07-14#2 · Sûr teslim oldu (mükerrer)	KESIN HATA	uygulandı	m-023591, m-007776 1291-07-14; Sûr dilimi 1291-07-14	m-007775 1291-05-19 içinde; Sûr dilimi 1291-05-19; kudus-kralligi t 1291-08-14	Stevenson 1907 s. 354-355 · Runciman, Setton II s. 598	Ç-IRAN-0101-1
+GEZI-IRAN-ORTADOGU-HAVVA-3112	25	kudus-kralligi 1291-08-03#1 · Haçlılar Tartus'u boşalttı	ADAY	uygulandı	Tartus 1291-07-22	1291-08-03; Atlit noktası ve m-937009 (1291-08-14) eklendi	Stevenson · Runciman	B-IRAN-0101-6
+GEZI-IRAN-ORTADOGU-HAVVA-3112	26	trablus-kontlugu 1281-01-01#1 · Kalavun on bir yıllık ateşkes	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	27	trablus-kontlugu 1285-05-25#1 · Kalavun Merkab'ı aldı	KESIN HATA	uygulandı	m-023555 (aynı metinli künye ikizi)	m-007725 içinde; odak tabanda Margat’a bağlı	aynı olay	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	28	eyyubi-hama 1310-10-03#2 · Hama Eyyûbî emirliği yeniden kuruldu (mükerrer)	KESIN HATA	uygulandı	m-023710	m-624005 içinde	aynı olay	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	29	eyyubi-hama 1312-08-30#1 · Ebü'l-Fidâ Hama meliki oldu	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	30	eyyubi-hama 1342-01-01#2 · Hama Eyyûbî emirliği sona erdi (mükerrer)	KESIN HATA	uygulandı	m-023884	m-624006 içinde	aynı olay	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	31	eyyubi-hama 1342-01-01#1 · Hama Eyyûbî beyliği sona erdi	ADAY	borç		1342 kaldı	TDV eyyubiler; Bauer 2008; EI1 (742)	Ç-HAMA-SON
+GEZI-IRAN-ORTADOGU-HAVVA-3112	32	zahir-el-omer-seyhligi 1746-01-01#1 · Zâhir el-Ömer Akka'yı nüfuzu altına alır	KESIN HATA	uygulandı	Akkâ d: (şeyhlik yok); Tiberya s: bağımsız	Akkâ, Tiberya, Nâsıra v: Zâhir 1746-01-01..1775-08-23, Osmanlı sınırı içinde; m-937006 (m-026200 birleşti)	TDV «Zâhir el-Ömer», «Akkâ» (önbellek)	B-IRAN-0101-7
+GEZI-IRAN-ORTADOGU-HAVVA-3112	33	zahir-el-omer-seyhligi 1765-01-01#1 · Osman Paşa'nın ordusu püskürtüldü	ADAY	geçersiz		m-026331 1765’te kaldı	TDV (önbellek) 1765’i açıkça verir	B-IRAN-0101-8 · Ç-IRAN-0101-4
+GEZI-IRAN-ORTADOGU-HAVVA-3112	34	zahir-el-omer-seyhligi 1775-08-10#1 · Cezayirli Gazi Hasan Paşa Hayfa'yı alır	KESIN HATA	uygulandı	Hayfa d:; m-026405 puansız	Hayfa v: Zâhir 1762-10-20..1775-08-10; m-937007, m-937008	TDV (önbellek)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	35	zahir-el-omer-seyhligi 1775-08-17#1 · Akka kara ve denizden kuşatılır	KESIN HATA	uygulandı	Akkâ kuşatma günü doğrudan Osmanlı	Akkâ 1775-08-23’e dek Zâhir rengi	TDV (önbellek)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	36	zahir-el-omer-seyhligi 1775-08-23#2 · Zahir el-Omer'in Akka-Celile seyhliginin yikilmasiyla Tiberya	KESIN HATA	uygulandı	m-013917 ASCII metin	Türkçe harfli metin; m-026407 birleşti	TDV (önbellek)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	37	bagdat-memlukleri 1749-01-01#1 · Süleyman Paşa (Büyük) Bağdat'ta yönetime gelir	ADAY	uygulandı	m-026221 «Süleyman Paşa (Büyük)»	«Ahmed Paşa’nın azatlı kölesi ve damadı Süleyman Paşa»; künye özeti	TDV bagdat (önbellek)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	38	bagdat-memlukleri 1817-01-01#1 · Dâvud Paşa Bağdat valiliğini ele geçirir	ADAY	uygulandı	m-027055 1817-01-01	1817-02-01 (ay)	TDV davud-pasa-kolemen (kayıtlı)	B-IRAN-0101-15
+GEZI-IRAN-ORTADOGU-HAVVA-3112	39	bagdat-memlukleri 1831-01-01#1 · Ali Rıza Paşa Bağdat'a girer, Kölemen yönetimi biter	KESIN HATA	uygulandı	m-027265 1831-01-01	m-015122 (1831-09-14) içinde	TDV (kayıtlı)	B-IRAN-0101-15
+GEZI-IRAN-ORTADOGU-HAVVA-3112	40	baban-emirligi 1821-01-01#1 · Süleymaniye İranlılarca işgal edildi	KESIN HATA	uygulandı	m-027125 1821-01-01	m-014870 (1821-10-23) içinde; Şehrizor doğrudan Osmanlı kaldı	Azap 2020 (kayıtlı)	B-IRAN-0101-9
+GEZI-IRAN-ORTADOGU-HAVVA-3112	41	baban-emirligi 1842-01-01#1 · Süleymaniye ikinci kez İranlılarca işgal edildi	ADAY	borç			Gün yok	B-IRAN-0101-9
+GEZI-IRAN-ORTADOGU-HAVVA-3112	42	cizre-emirligi 1627-01-01#1 · Son Cizre beyi IV. Mehmed emirlikten uzaklaştırıldı	ADAY	uygulandı	m-025574 «Son Cizre beyi»	«Cizre beyi»	TDV «Cizre» ve «Kürtler» (kayıtlı)	B-IRAN-0101-10
+GEZI-IRAN-ORTADOGU-HAVVA-3112	43	bohtan-emirligi 1821-01-01#1 · Bedirhan Bey Hükûmet-i Cezîre'nin başına geçti	KESIN HATA	uygulandı	m-027118	m-027117 içinde (puanlandı)	TDV «Kürtler» (kayıtlı)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	44	bohtan-emirligi 1847-06-29#1 · Orak kalesinde üç günlük kuşatmadan sonra Bedirhan Bey can ve mal güvencesiyle teslim oldu (Saydam/Doğan tarihi)	KESIN HATA	uygulandı	m-027498, m-027499, m-027501; künyeler t 1847-07-29	m-039725 (1847-06-30) içinde; iki künye t 1847-06-30	Doğan 2010 · Saydam 2023 (kayıtlı)	Ç-VIKI-MADDE-3112-5 kapandı
+GEZI-IRAN-ORTADOGU-HAVVA-3112	45	muntefik-basra 1694-08-22#1 · Şeyh Mâni' es-Sa'dûn Basra'yı ele geçirdi	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	46	afrasiyabiler 1612-03-04#1 · Basra eyaletinin yönetimi Afrâsiyâb'a ocaklık olarak devredildi	ADAY	borç		Basra doğrudan Osmanlı kaldı	Ocaklık; Baban kararıyla aynı mantık	B-IRAN-0101-11
+GEZI-IRAN-ORTADOGU-HAVVA-3112	47	hail-ibn-ali 1818-01-01#1 · Mehmed Ali Paşa güçleri Dir'iyye'yi aldı; Cebel Şemmer bölgesi Suudî hâkimiyetinden çıktı	KESIN HATA	uygulandı	m-027064 1818-01-01, m-027081	m-014828 (1818-09-09) içinde; Hâil yer listesinde	TDV residiler (kayıtlı)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	48	hail-ibn-ali 1835-01-01#1 · Abdullah b. Reşîd, kardeşi Ubeyd ile İbn Ali ailesiyle savaşıp Hâil emirliğini aldı; Reşîdîler dönemi başladı	KESIN HATA	geçersiz			Odak tabanda Hâil	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	49	hail-ibn-ali 1835-01-01#2 · Abdullah b. Reşîd Hâil emirliğini İbn Ali ailesinden aldı — Şammar (Reşîdî) Emirliği kuruldu	KESIN HATA	uygulandı	m-027325, m-027330, m-015204	m-015203 içinde	aynı olay	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	50	hail-ibn-ali 1835-01-01#2 · Abdullah b. Reşîd Hâil emirliğini İbn Ali ailesinden aldı — Şammar (Reşîdî) Emirliği kuruldu	ADAY	uygulandı	Nefud çölü 1836-01-01	1835-01-01	TDV residiler (kayıtlı); ABİ MERKEZ Hâil	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	51	resuli 1296-01-01#1 · el-Eşref Ömer II öldü, kardeşi el-Müeyyed Davud sultan oldu.	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	52	resuli 1396-01-01#1 · Kesîrîler Zufâr'ı Resûlîlerden aldı	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	53	resuli 1396-01-01#1 · Kesîrîler Zufâr'ı Resûlîlerden aldı	ADAY	borç			Kaynak yok	B-IRAN-0101-12
+GEZI-IRAN-ORTADOGU-HAVVA-3112	54	resuli 1400-01-01#1 · en-Nâsır Ahmed sultan oldu (tablo 1400, metin 1401 verir).	KESIN HATA	geçersiz			Not tabanda ic_not_b’de	B-IRAN-0101-14
+GEZI-IRAN-ORTADOGU-HAVVA-3112	55	resuli 1454-01-01#1 · Tâhirîler Aden'i alıp Resûlî hâkimiyetine son verdi; el-Mes'ûd Ebü'l-Kâsım tahtı Âmir b. Tâhir'e bırakıp Mekke'ye çekildi.	KESIN HATA	uygulandı	m-024591 odak Mekke, Aden	odak Aden		
+GEZI-IRAN-ORTADOGU-HAVVA-3112	56	medine-emirligi 1481-01-01#1 · Mescid-i Nebevî'de çıkan yangının ardından Memlük Sultanı Kayıtbay camiyi yeniletti (886).	ADAY	borç			Kaynak yok	B-IRAN-0101-12
+GEZI-IRAN-ORTADOGU-HAVVA-3112	57	medine-emirligi 1517-01-01#1 · Yavuz Sultan Selim'in Mısır'ı fethiyle Memlük hâkimiyeti sona erdi, Medine Osmanlı hâkimiyetine girdi.	KESIN HATA	uygulandı	m-024986 1517-01-01	m-010664 (1517-07-06) içinde; yer listesine Medine	TDV medine (kayıtlı)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	58	lahic-sultanligi 1729-01-01#1 · Abdâlî sultanlığı Sana imamlarına tâbilikten ayrılır	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	59	lahic-sultanligi 1729-01-01#1 · Abdâlî sultanlığı Sana imamlarına tâbilikten ayrılır	ADAY	uygulandı	m-026122 (yalnız Britannica)	m-943338 içinde	TDV Lehic (kayıtlı) · B.R. 527 (1946) s. 256	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	60	lahic-sultanligi 1839-01-01#1 · İngilizler Aden'i alır; Abdâlî sultanı Lahic'e çekilir, Haziran'da dostluk senedi imzalar	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	61	lahic-sultanligi 1839-01-01#1 · İngilizler Aden'i alır; Abdâlî sultanı Lahic'e çekilir, Haziran'da dostluk senedi imzalar	ADAY	uygulandı	m-027386 1839-01-01	m-015272 (1839-01-19) içinde	aynı olay	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	62	ebuzabi-seyhligi 1761-01-01#2 · Benî Yâs kabilesi Ebûzabî adasına yerleşti	ADAY	borç			Ada geometrisi (motor listesi)	B-IRAN-0101-1
+GEZI-IRAN-ORTADOGU-HAVVA-3112	63	ebuzabi-seyhligi 1820-01-01#1 · Şeyh Tahnûn b. Şahbût şeyhlerle İngilizler arasında genel barış antlaşmasına ön ayak oldu (himaye değil)	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	64	ebuzabi-seyhligi 1820-01-01#1 · Şeyh Tahnûn b. Şahbût şeyhlerle İngilizler arasında genel barış antlaşmasına ön ayak oldu (himaye değil)	ADAY	uygulandı	m-027102 1820-01-01, m-027099	m-014850 (1820-01-08) içinde	Lorimer I/1 s. 671-672 (kayıtlı)	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	65	ebuzabi-seyhligi 1835-01-01#1 · Şeyh Halîfe b. Şahbût şeyhlikler arası ilk deniz ateşkesine (maritime truce) katıldı	ESKI KOSU	geçersiz			Eski koşu	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	66	dacu 1400-01-01#1 · Hâkimiyet Tunciler'e (Tunjur) geçti	KESIN HATA	uygulandı	m-024273, m-024268	m-009057 içinde	TDV darfur	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	67	tunciler 1690-01-01#1 · Bûmû el-Kasîr'in istilâsıyla gelen karışıklığın ardından Tunciler'in hâkimiyeti Süleyman Solonc önderliğindeki Kîrâ (Fûr) sülâlesince ele geçirildi (XVII. yüzyılın sonları)	KESIN HATA	uygulandı	m-025924 1690-01-01	m-013001 (1695-01-01) içinde	TDV darfur	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	68	tunciler 1695-01-01#1 · Süleyman Solonc'un saltanatıyla Keira/Fur hanedanı hâkimiyeti konsolide etti	KESIN HATA	uygulandı	m-025943, m-025941	m-013001 içinde	TDV darfur	
+GEZI-IRAN-ORTADOGU-HAVVA-3112	69	nube 1504-01-01#1 · Func Sultanlığı, Soba'yı alarak Alve Krallığı'na son verdi	EKSIK NOKTA	uygulandı	Soba noktası yok	Soba 15.505, 32.69: nube 1281..1504, funj…; m-937005 (m-024894 birleşti)	TDV nube · LoC Sudan · Princeton Geniza	B-IRAN-0101-13
+GEZI-IRAN-ORTADOGU-HAVVA-3112	70	ebuzabi-seyhligi 1761-01-01#2 · Benî Yâs kabilesi Ebûzabî adasına yerleşti	KESIN HATA	uygulandı	m-026290	m-013723 içinde	aynı olay	
+ARASTIRMA-GEZI-HAVVA-0101	B-169	m-026090	ek girdi	uygulandı	1722	1727-10-04 / 1730	EI1 Suppl. 1938	satır 19
+ARASTIRMA-GEZI-HAVVA-0101	B-163	m-024627	ek girdi	uygulandı	1461	1465, halef Muhsin	EI1 Suppl. 1938	satır 14
+ARASTIRMA-GEZI-HAVVA-0101	B-165	m-007775	ek girdi	uygulandı	1291-07-14	1291-05-19	Stevenson · Runciman	satır 24
+ARASTIRMA-GEZI-HAVVA-0101	B-166	m-952003, Atlit	ek girdi	uygulandı	1291-07-22	1291-08-03 / 1291-08-14	Stevenson · Runciman	satır 25
+ARASTIRMA-GEZI-HAVVA-0101	B-168	m-026331	ek girdi	geçersiz		1765 kaldı	TDV önbellek	Ç-IRAN-0101-4
+ARASTIRMA-GEZI-HAVVA-0101	B-167	m-023884	ek girdi	borç		1342 kaldı	Bauer tek kaynak	Ç-HAMA-SON

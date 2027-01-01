@@ -132,7 +132,7 @@ window.EKOKUMA_TARTISMA_1215G = [
 {
   id: "tartisma-ceneviz-galata-cift-tutum-1453", tur: "tartisma-meselesi", yayin_adayi: true,
   baslik: "Galata 1453'te iki tarafı da mı tuttu? 'İhanet' hükmü neden verilmez?",
-  olay: ["1453-05-29|Galata"],
+  olay: ["1453-06-01|Galata"],
   kisa: "Galata Cenevizlilerinin 1453'teki tutumu 'çift taraflı davranış' olarak anlatılır; okunan iki çalışma 'ihanet' hükmü vermez.",
   metin: "Özden Mercan (2021), Peralıların fetihten bir ay önce Edirne'ye elçi gönderip dostluklarını yenilediğini (Doukas), Sultan'ın onlara yardım etmemelerini uyardığını, kuşatmada 'iki tarafı da tuttuklarını' yazar: Lomellino ve Giustiniani Longo savunmaya yardım etmiş, bazıları Osmanlı'ya yardım etmiş ya da casusluk yapmıştır (Barbaro'nun suçlaması). Pera kuşatılmamış, anahtarlar teslim edilmiş ve ahidname alınmıştır. Olgiati (Türkçesi Şakiroğlu), Ceneviz hükümetinin Sultan'ı ikna etmek için 'saygılı ve dengeli davranış' tavsiye ettiğini, Galata'nın Cenova temsilcisinin katılmadığı bir görüşmeyle antlaşma yaptığını aktarır. Barbaro Venedikli ve taraflıdır. Lomellino'nun mektubu 23 Haziran 1453, Franco Giustiniani'nin mektubu 27 Eylül 1453'tür; ahidname günü burada verilmiyor.",
   kesinlik: "tartismali",

@@ -201,8 +201,8 @@ window.YER_YAMA_ITALYA = [
   yer_id:"İstanbul",
   kaynak:"TDV galata — Galata/Pera Istanbul icindedir" },
 
-{ dosya:"kronoloji_italya.js", t:"1346-06-15",
-  b:"Sakız Adası'nın Maona şirketi idaresine geçmesi",
+{ dosya:"olaylar_bk_zincir_1024.js", t:"1346-06-15",
+  b:"Sakız Cenova Maona'sının idaresine girdi (Vignosi'nin çıkarması)",
   yer_id:"Sakız",
   kaynak:"TDV sakiz-adasi" },
 
@@ -216,8 +216,8 @@ window.YER_YAMA_ITALYA = [
   yer_id:"Kefe",
   kaynak:"TDV kefe" },
 
-{ dosya:"kronoloji_italya.js", t:"1566-04-14",
-  b:"Sakız Adası'nın Osmanlı'ya ilhakı — son Ege kolonisinin kaybı",
+{ dosya:"olaylar_ek5.js", t:"1566-04-14",
+  b:"Sakız'ın Cenevizlilerden alınışı",
   yer_id:"Sakız",
   kaynak:"TDV sakiz-adasi" },
 

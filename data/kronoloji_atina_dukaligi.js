@@ -51,13 +51,9 @@ window.KRONOLOJI_ATINA_DUKALIGI = [
 { kimlik:"m-007970","toprak":false,  t:"1308-10-05", b:"Brienne'li Gautier'nin duka olması", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic", yer_id:"Atina",
   etiket:["hanedan","siyaset","konu-siyasi","konu-hanedan"],
   d:"de la Roche hanedanının erkek kolu tükenince dukalık, evlilik yoluyla Brienne ailesine geçti ve Gautier V duka oldu. Yeni duka, kuzeydeki Epir ve Tesalya güçlerine karşı genişleme siyaseti güttü. Bu siyaset onu üç yıl sonra Katalan Kumpanyası'nı kiralamaya götürecektir.",
-  kaynak:"Setton, Catalan Domination of Athens 1311-1388, rev. ed. (Variorum, 1975) · Lock, The Franks in the Aegean · gün yaklaşıktır" },
+  kaynak:"Setton, Catalan Domination of Athens 1311-1388, rev. ed. (Variorum, 1975) · Lock, The Franks in the Aegean · gün yaklaşıktır · W. Miller, The Latins in the Levant (1908), okundu: II. Guy 5 Ekim 1308'de öldü", "ic_not_ikiz":"IKIZ-BALKAN-HARITA-0101: devletler.js 1308-01-01 «II. Guy'nin çocuksuz ölmesiyle la Roche hanedanı sona erdi; Brienneli V. Gautier (Walter) dük oldu.» (m-023694) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Treccani, Enciclopedia Italiana, «Atene» https://www.treccani.it/enciclopedia/atene_(Enciclopedia-Italiana)/ — «Ma nel 1308 il giovane duca ... venne a morte» ; https://www.worldhistory.org/Duchy_of_Athens/ (gün bilinmiyor)", "gun":"5 Ekim 1308" },
 
 
-{ kimlik:"m-008750","toprak":true,  t:"1379-01-01", b:"Navarra Kumpanyası'nın Tebai'yi alması", tur:"savas", onem:4, dunya:1, kapsam:"dis", yer_id:"İstefe (Tebai)",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Bir başka paralı asker topluluğu olan Navarra Kumpanyası, Katalanlar'ın elindeki idarî merkez Tebai'yi ele geçirdi. Dukalığın ağırlık merkezi böylece Atina'ya kaydı. Yunanistan'ın bir paralı asker şirketinden ötekine el değiştirmesi, 14. yüzyıl Latin Yunanistan'ının çürümesinin özeti sayılır.",
-  kaynak:"Setton, Catalan Domination of Athens 1311-1388 · gün bilinmiyor" },
 
 
 { kimlik:"m-008982","toprak":false,  t:"1394-09-25", b:"Nerio I'in ölümü ve Partenon'un gümüşlerinin vasiyeti", tur:"olum", onem:4, dunya:1, kapsam:"ic", yer_id:"Atina",
@@ -68,7 +64,7 @@ window.KRONOLOJI_ATINA_DUKALIGI = [
 { kimlik:"m-008992","toprak":true,  t:"1395-01-01", b:"Venedik'in Atina'yı geçici olarak yönetmeye başlaması", tur:"idari", onem:3, dunya:1, kapsam:"dis", yer_id:"Atina",
   etiket:["idari","siyaset","konu-siyasi","konu-idari"],
   d:"Miras kavgası sırasında Venedik şehri koruma bahanesiyle idareye el koydu ve yedi yıl yönetti. Venedik idaresi vergileri ağırlaştırdı ve halkın tepkisini çekti. Bu kısa devir, Atina'nın kendi başına ayakta duramayacak kadar küçüldüğünü gösterir.",
-  kaynak:"Setton, The Papacy and the Levant, c. I · Lock, The Franks in the Aegean · gün bilinmiyor" },
+  kaynak:"Setton, The Papacy and the Levant, c. I · Lock, The Franks in the Aegean · gün bilinmiyor", "ic_not_ikiz":"IKIZ-BALKAN-HARITA-0101: devletler.js 1397-01-01 «Venedikliler, Nerio'nun vasiyetindeki maddeyi gerekçe göstererek Atina Akropolisi'ni ele geçirdi.» (m-024256) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Vakfı Hellenic World, Frankokratia: Floransalı Acciaiuoli dönemi, https://www.fhw.gr/chronos/projects/fragokratia/en/webpages/ath_flo_gen.html (gün bilinmiyor) · Birleşen kayıt 1397 diyordu; haritanın günü ve Treccani «Atene» 1395-1402 Venedik idaresi der." },
 
 { kimlik:"m-009090","toprak":true,  t:"1402-01-01", b:"Antonio I Acciaiuoli'nin Atina'yı Venedik'ten geri alması", tur:"toprak-kazanc", onem:4, dunya:1, kapsam:"dis", yer_id:"Atina",
   etiket:["toprak-kazanc","hanedan","konu-askeri","konu-hanedan"],
@@ -83,7 +79,7 @@ window.KRONOLOJI_ATINA_DUKALIGI = [
 { kimlik:"m-009773","toprak":true,  t:"1456-06-04", b:"Turahanoğlu Ömer Bey'in Atina'yı alması", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Osmanlı kuvvetleri Atina şehrini ele geçirdi; son duka Francesco II Acciaiuoli Akropolis'e çekilerek iki yıl daha direndi. Şehrin alınması, Latin Yunanistan'ın anakaradaki merkezinin sonudur. Latin başpiskoposu şehri terk etti.",
-  kaynak:"TDV 'atina' md.: \"Mayıs 1456'da şehri ele geçirdi\" (Turahan Bey) · Setton, The Papacy and the Levant, c. II · Dikkat: TDV 'Mayıs 1456' diyor", ic_not_kaynak:"dizin künyesi 1456-06-04 tutuyor, künyeyle hizalandım | 🟢 `dunya:2` referansı BEN kuruyorum" },
+  kaynak:"TDV 'atina' md.: \"Mayıs 1456'da şehri ele geçirdi\" (Turahan Bey) · Setton, The Papacy and the Levant, c. II · Dikkat: TDV 'Mayıs 1456' diyor", ic_not_kaynak:"dizin künyesi 1456-06-04 tutuyor, künyeyle hizalandım | 🟢 `dunya:2` referansı BEN kuruyorum", "ic_not_ikiz":"IKIZ-BALKAN-HARITA-0101: devletler.js 1456-05-01 «Tırhala sancak beyi Turahan Bey Atina şehrini ele geçirdi; Akropolis Acciaiuoli elinde kaldı.» (m-024603) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, 'Atina', https://islamansiklopedisi.org.tr/atina ('Mayıs 1456'; gün yok)", "ic_not_t":"TDV atina «Mayıs 1456» ve Turahan Bey der; 4 Haziran 1456 W. Miller 1908 ve Treccani «Atene»dendir (Ç-BOS-1219-23). BALKAN-HARITA-0101" },
 
 { kimlik:"m-009798","toprak":true,  t:"1458-06-04", b:"Akropolis'in teslimi — Atina Dukalığı'nın sonu", tur:"son", onem:5, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["son","toprak-kayip","konu-askeri","konu-siyasi"],

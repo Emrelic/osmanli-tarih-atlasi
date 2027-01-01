@@ -3721,7 +3721,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Song shi 475 Li Gang metni «異姓建邦四十餘日» der (ay-hesabı); gün hesabıyla 04-20→05-16 = 26 gün — iki ifade çelişir; seçilen son günü Gaozong ben ji'deki 癸亥 (邦昌尊元祐皇后為宋太后) tarihine dayanır, 06-12 (Gaozong tahta çıkışı) bitiş olarak ALINMADI.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 癸亥 → Jülyen 1127-05-16 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1127-05-23; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-005421","toprak":true,  "odak_yer":["Kang"], 
+ { "kimlik":"m-005421","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "1127-06-12",
   "b": "Kang Wang Zhao Gou Nanjing'de (Yingtianfu) tahta çıktı: Güney Song",
   "tur": "hukumdar",
@@ -8182,7 +8182,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Ay Sung Hui Yao Kao'dan (Temmuz/Ağustos); gün yok.",
   "ic_not_takvim": "Aylar Scott'un Batı karşılığıdır."
  },
- { "kimlik":"m-004201","toprak":false,  "odak_yer":["Bata"], 
+ { "kimlik":"m-004201","toprak":false,  "odak_yer":["Butuan"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -18019,7 +18019,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak_turu": "arkeoloji",
   "ic_not": "Nash & Williams (2017) Cerro Baul'u ~1050'de terk edilmis verir (arama ozeti; makale acilmadi, kullanilmadi). Kaynaklar 1000 / 1050 arasinda; Moseley 2005 esas alindi."
  },
- { "kimlik":"m-003053","toprak":false,  "odak_yer":["Bonito"], 
+ { "kimlik":"m-003053","toprak":false,  "odak_yer":["Pueblo Bonito"], 
   "t": "0850-01-01",
   "b": "Pueblo Bonito, Una Vida ve Peñasco Blanco büyük evleri inşa edilir (800'lerin ortası-sonu)",
   "tur": "siyaset",

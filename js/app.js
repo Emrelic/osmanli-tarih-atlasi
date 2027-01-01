@@ -17466,6 +17466,15 @@ var sonUcusZamani = 0;
 //      atlas yerleşimlerinin kutusu + 0,35° pay. En az 2 yerleşim şart.
 //      Ölçüm 1594-10-05: 24 yerleşim · kutu [21.74, 44.33, 28.82, 48.51]
 //      (Eflak 11 · Boğdan 10 · kid'siz Erdel Prensliği 3).
+// Boylamların [batı, doğu] ucu. Uçlar 180°'den genişse noktalar 180. boylamın iki yanındadır
+// (Çukotka–Alaska): batı boylamları +360 alınır, kutu bütün dünyayı kaplamaz (post-it #687).
+function odakBoylamUclari(b) {
+  var a = Math.min.apply(null, b), c = Math.max.apply(null, b);
+  if (c - a <= 180) return [a, c];
+  var k = b.map(function (x) { return x < 0 ? x + 360 : x; });
+  var a2 = Math.min.apply(null, k), c2 = Math.max.apply(null, k);
+  return c2 - a2 < c - a ? [a2, c2] : [a, c];
+}
 function maddeOdakKutusu(o) {
   if (!o) return null;
   if (o.odak_kutu_kaynak) {
@@ -17497,12 +17506,12 @@ function maddeOdakKutusu(o) {
   var oyer = o.odak_yer;
   if (oyer && !Array.isArray(oyer)) oyer = [oyer];
   if (oyer && oyer.length) {
-    var ox0 = 180, oy0 = 90, ox1 = -180, oy1 = -90, oyn = 0, oyYok = [];
+    var obl = [], oy0 = 90, oy1 = -90, oyn = 0, oyYok = [];
     oyer.forEach(function (ad) {
       var bul = adKonumBul(ad, o);         // ODAK-MEKANIZMA-0080: kamera havuzu
       if (!bul) { oyYok.push(ad); return; }
       oyn++;
-      if (bul.lon < ox0) ox0 = bul.lon; if (bul.lon > ox1) ox1 = bul.lon;
+      obl.push(bul.lon);
       if (bul.lat < oy0) oy0 = bul.lat; if (bul.lat > oy1) oy1 = bul.lat;
     });
     if (oyYok.length) {
@@ -17510,8 +17519,8 @@ function maddeOdakKutusu(o) {
                    " (sessiz geçilmedi — atlasta o adda yerleşim yok)");
     }
     if (oyn >= 1) {
-      var oypay = 0.35;
-      return { kutu: [ox0 - oypay, oy0 - oypay, ox1 + oypay, oy1 + oypay],
+      var oypay = 0.35, oxu = odakBoylamUclari(obl);
+      return { kutu: [oxu[0] - oypay, oy0 - oypay, oxu[1] + oypay, oy1 + oypay],
                anahtar: "odaky:" + oyer.join(","), n: oyn, yer: true };
     }
   }
@@ -17519,17 +17528,17 @@ function maddeOdakKutusu(o) {
   if (ids && !Array.isArray(ids)) ids = [ids];
   if (ids && ids.length && window.SUZGEC && SUZGEC.sahipKimlikte) {
     var gs = _khGunStr(o.gi), kix = _cDevletIx(), n = 0;
-    var x0 = 180, y0 = 90, x1 = -180, y1 = -90;
+    var bl = [], y0 = 90, y1 = -90;
     (window.YERLESIMLER || []).forEach(function (y) {
       if (typeof y.lat !== "number" || typeof y.lon !== "number") return;
       if (!SUZGEC.sahipKimlikte(SUZGEC.sahipAnahtari(y, gs), SUZGEC.aktifVAdi(y, gs), ids, kix)) return;
       n++;
-      if (y.lon < x0) x0 = y.lon; if (y.lon > x1) x1 = y.lon;
+      bl.push(y.lon);
       if (y.lat < y0) y0 = y.lat; if (y.lat > y1) y1 = y.lat;
     });
     if (n >= 2) {
-      var pay = 0.35;
-      return { kutu: [x0 - pay, y0 - pay, x1 + pay, y1 + pay], anahtar: "odakk:" + ids.join(",") + "@" + o.gi, n: n };
+      var pay = 0.35, xu = odakBoylamUclari(bl);
+      return { kutu: [xu[0] - pay, y0 - pay, xu[1] + pay, y1 + pay], anahtar: "odakk:" + ids.join(",") + "@" + o.gi, n: n };
     }
     console.warn("[odak_kimlik] " + o.t + " " + ids.join(",") + " → " + n + " yerleşim; kutu kurulamadı (sessiz geçilmedi)");
   }
