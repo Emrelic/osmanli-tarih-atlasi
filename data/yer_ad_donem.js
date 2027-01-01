@@ -91,8 +91,8 @@ window.YER_AD_DONEM = {
   // adı iddiası değildir; etiket bütün dönemde gizlenir.
   "Ciaruteun yazıtı (Bogor çevresi)": [["1281-01-01", ""]],
   // KASA-SON-0101: kent 1800'de Changchun adıyla kuruldu (Wu Xiangping, Niigata Üniversitesi, 5_52-64.pdf, okundu);
-  // Hsinking adı Mançukuo başkenti olduğu dönem içindir (mancukuo künyesi).
-  "Hsinking (Changchun)": [["1800-01-01", "Changchun"], ["1932-03-09", "Hsinking"], ["1945-08-17", "Changchun"]],
+  // Hsinking adı 15 Mart 1932'de verildi (Jilin kroniği, jilinlib.cn, okundu: «3月15日：伪满将长春改称“新京”»).
+  "Hsinking (Changchun)": [["1800-01-01", "Changchun"], ["1932-03-15", "Hsinking"], ["1945-08-17", "Changchun"]],
   // KASA-SON-0101: Hollanda kaleleri 1 Şubat 1662 tesliminden sonra bu adla yaşamaz; harabe Anping köyündedir, liman
   // Keelung'dur (J. W. Davidson, The Island of Formosa, 1903; archive.org islandofformosap00davi, okundu).
   "Zeelandia Kalesi (Anping, Tainan)": [["1624-08-26", "Zeelandia Kalesi"], ["1662-02-01", "Anping"]],

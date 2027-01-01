@@ -44,6 +44,12 @@
    "islem": "degisti"
   },
   {
+   "kimlik": "m-348003",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1921-07-11",
+   "islem": "degisti"
+  },
+  {
    "kimlik": "m-029451",
    "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
    "t": "1931-09-18",
@@ -80,6 +86,24 @@
    "islem": "yeni"
   },
   {
+   "kimlik": "m-995606",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1921-02-03",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-995607",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1921-03-12",
+   "islem": "yeni"
+  },
+  {
+   "kimlik": "m-995608",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1921-03-19",
+   "islem": "yeni"
+  },
+  {
    "kimlik": "m-016611",
    "dosya": "data/kronoloji_sinir_okyanusya.js",
    "t": "1901-01-01",
@@ -107,6 +131,12 @@
    "kimlik": "m-029284",
    "dosya": "data/devletler.js",
    "t": "1921-07-11",
+   "islem": "silindi"
+  },
+  {
+   "kimlik": "m-016785",
+   "dosya": "data/kronoloji_cok_okyanusya.js",
+   "t": "1911-01-01",
    "islem": "silindi"
   }
  ]

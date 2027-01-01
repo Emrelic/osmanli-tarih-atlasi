@@ -216,12 +216,6 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"6 Temmuz 1863 (MoAD zaman çizelgesi)",
   ic_not_d:"Doğrulama 29 Ekim 2026: gün MoAD ile doğrulandı; ABS yıllıkları yalnız '1863' der. Bu tarihten önce bölge (kıtanın 129–138°D arası kuzeyi) Yeni Güney Galler'in idari iddiasındaydı; o dönemde haritada yerleşim noktası yok." },
 
-{ kimlik:"m-016785","toprak":true,  t:"1911-01-01", b:"Kuzey Bölgesi Güney Avustralya'dan Commonwealth'e devredildi", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"ic",
-  etiket:["konu-siyasi","idari","anayasa","avustralya"], yer_id:"Darwin (Palmerston)", taraflar:["kuzey-bolgesi-sa","guney-avustralya","avustralya"],
-  d:"Kuzey Bölgesi ve bağlı adaları 1 Ocak 1911'de Güney Avustralya'dan Commonwealth'e geçti; bölgeyi bundan sonra Genel Vali'nin atadığı bir Yönetici (Administrator) yönetti.",
-  kaynak:"Australian Bureau of Statistics, Year Book Australia (1973, bölüm 28; ausstats.abs.gov.au/ausstats/free.nsf/0/13C5A9BF4B9436CECA257AF7001117D2/$File/13010_1973_chapter28.pdf) — arama özetinde okundu: «passed to the Commonwealth on 1 January 1911»; MoAD «Creating a Nation»: «1911 ... Commonwealth assumes responsibility for the Northern Territory».",
-  gun:"1 Ocak 1911 (ABS Year Book; MoAD yalnız yıl verir)",
-  ic_not_d:"Doğrulama 29 Ekim 2026: gün ABS yıllığıyla (arama özeti, PDF tam açılmadı) doğrulandı; MoAD yalnız 1911 yılını verir. Madde, 1901–1911 arası bölgenin hukuken Güney Avustralya eyaletinde kaldığını varsayar (ABS: 1911'de devredildi)." },
 
 // ── AVUSTRALYA-II: Pasifik zincir kırılmaları (Samoa · Tahiti · Yeni Zelanda · Vanuatu) ──
 
