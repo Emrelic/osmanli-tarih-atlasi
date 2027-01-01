@@ -71,3 +71,6 @@ G-8	bali-kralliklari	1697-01-01#1	tabanda-duzelmis	Blambangan'ın Buleleng'e ba�
 G-8	toungoo	1510-01-01#1	kuşku	Ketumati'nin kuruluşu maddesinde Toungoo Ava boyalı, devlet haritada yok; data Toungoo 1510-10-16'dan (madde günü ile 9 ay ayrık).
 G-8	toungoo	1752-04-23#1	kuşku	Madde Mon isyanının başkenti düşürdüğünü anlatıyor, haritada Ava doğrudan Konbaung; data da 1752-04-23'ten konbaung (Hanthawaddy dönemi yok).
 G-8	portekiz-malaka	1511-08-24#1	tabanda-duzelmis	Fetih günü haritada Johor, Bengkalis ve doğu Sumatra boyasız (delik); data: 1511-08-24'ten malay-sultanliklari.
+G-9	banten-sultanligi	1808-11-22#1	tabanda-duzelmis	Daendels'in sultanlığı ilga ettiği gün haritada Banten Sultanlığı duruyor; data: Banten 1808-11-22'den hollanda-dogu-hint.
+G-9	banten-sultanligi	1579-01-01#1	kuşku	Madde Pakuan'ın alınışını anlatıyor, yayında Bogor Banten boyalı; tabanda Pakuan ve Ciaruteun 1579-1620 __BOSLUK__ (sonraki koşuda alınan başkent delik görünür).
+G-9	banten-sultanligi	1651-01-01#1	tabanda-duzelmis	Bogor çevresi Hollanda Doğu Hint, doğusu Banten boyalı; data: Pakuan 1620-1677 mataram-sultanligi.
