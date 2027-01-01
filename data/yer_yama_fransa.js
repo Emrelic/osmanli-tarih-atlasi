@@ -172,8 +172,6 @@ window.YER_YAMA_FRANSA = [
 { dosya:"kronoloji_fransa.js", t:"1859-06-24", b:"Solferino Savaşı — İtalyan birliği için Fransız desteği",
   eksik_nokta:{ ad:"Solferino", enlem:45.383, boylam:10.583, kaynak:"yer adı madde başlığında; koordinat: bilinen yerleşim konumu (Lombardiya) — data/kronoloji_macaristan.js'teki aynı olayla (M-1126) BİREBİR" } },
 
-{ dosya:"kronoloji_fransa.js", t:"1863-06-10", b:"Meksika Seferi — Maximilian'ın imparator ilanı hazırlığı", kapsam_genis:true,
-  not:"Meksika Seferi, Vera Cruz çıkarmasından Mexico City'ye uzanan çok yıllık bir işgal seferi; tek noktaya sığmaz", kaynak:"akademik: standart ders kitabı bilgisi" },
 
 { dosya:"kronoloji_fransa.js", t:"1869-11-17", b:"Süveyş Kanalı'nın açılışı",
   eksik_nokta:{ ad:"Port Said", enlem:31.265, boylam:32.302, kaynak:"Süveyş Kanalı'nın açılış töreni Port Said'de yapıldı — koordinat: bilinen yerleşim konumu (Mısır)" } },

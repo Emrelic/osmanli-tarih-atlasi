@@ -136,7 +136,7 @@ window.YER_YAMA_ING = [
 { dosya:"kronoloji_ingiltere.js", t:"1756-05-18", b:"Yedi Yıl Savaşları başladı",
   yer_id:"Londra", kaynak:"standart akademik kaynak — Britanya'nın Fransa'ya savaş ilanı, Londra'dan (17 Mayıs 1756) yapıldı" },
 
-{ dosya:"kronoloji_ingiltere.js", t:"1757-06-23", b:"Plassey Savaşı — Doğu Hindistan Şirketi Bengal'i ele geçirdi",
+{ dosya:"kronoloji_hindistan.js", t:"1757-06-23", b:"Plasi Savaşı: İngiliz Doğu Hindistan Şirketi Bengal Nevabı Sirâceddevle'yi yenip Bengal'e hâkim oldu",
   eksik_nokta:{ ad:"Plassey (Palashi)", enlem:23.8, boylam:88.257, kaynak:"standart akademik kaynak — Plassey Savaşı meydanı, Bengal, Hindistan" } },
 
 { dosya:"kronoloji_ingiltere.js", t:"1764-01-01", b:"Hargreaves iplik eğirme makinesini (spinning jenny) icat etti",
