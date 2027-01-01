@@ -4689,3 +4689,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-490 (01.01.2027, HAVVA, harita gezisi): m-031848 (Doğu Slavonya, 1991-1995): Beli Manastir ve Ilok'un bu yıllardaki sahibi veride hiç yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-491 (01.01.2027, HAVVA, harita gezisi): m-031601 (Krajina, 1991-1995): Kostajnica, Cetingrad, Drežnik, Udbina, Jasenovac ve Erdut Krajina elinde olabilir, veride Hırvatistan. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-492 (01.01.2027, HAVVA, harita gezisi): Batı Slavonya ve Maslenica (m-031820, m-031821, m-031694): Okučani ve Pakrac için yerleşim noktası yok, 1993 ve 1995'teki el değişimleri haritada görünmüyor. Nokta eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-493 (01.01.2027, HAVVA, harita gezisi): m-018864 (Krajina, 1995): Benkovac, Korenica ve Glina 7 Ağustos'ta toplu geçirilmiş görünüyor; kentlerin kendi düşüş günleri farklı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-494 (01.01.2027, HAVVA, harita gezisi): m-031645 (Bosna Savaşı, 1992-1995): Banaluka, Zvornik, Foça, Vişegrad ve Trebinye savaş boyunca veride Bosna-Hersek; fiilî sahibi Bosna Sırp Cumhuriyeti olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-495 (01.01.2027, HAVVA, harita gezisi): Srebrenica, Žepa ve Goražde: yerleşim noktası yok, 1995 olayları haritada karşılık bulamıyor. Nokta eklenmedi.
