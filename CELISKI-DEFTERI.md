@@ -3499,3 +3499,6 @@ Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık
 
 ## Ç-POSTIT2-0101-3 — Ural ve Sibirya 1919-1920 günleri (1 Ocak 2027)
 Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün veren okunmuş kaynak yok, tek kaynaklı. Perm: 3 Temmuz 1919 (Stewart) · 1 Temmuz (Başkurt Ansiklopedisi, KASA okuması 30.12.2026). Çita: partizanlar 20-21 Ekim 1920 gecesi girdi (Stewart) · haritada 10 Kasım 1920. KARAR: Perm 3 Temmuz; Çita değişmedi, ikinci kaynak bulunamadı. DURUM: AÇIK.
+
+## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
+Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
