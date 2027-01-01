@@ -1,6 +1,6 @@
 # KASA raporu — 1 Ocak 2027 gece — gezi-kafkas-3112 oturumu
 
-Genel koordinatör DUR dedi (haftalık %68, 22:22). Yeni bakıcı açılmıyor; yalnız modelsiz çekim sürüyor. Devam haberi koordinatörden gelecek.
+Genel koordinatör DUR dedi (haftalık %68, 22:22). Yeni bakıcı açılmıyor; modelsiz çekim bitti. Devam haberi koordinatörden gelecek.
 
 ## Yapılan (dal gezi-kafkas-3112)
 - Boşluk gezisi: kare 1-188 incelendi ve itildi (Osmanlı 155, Sovyet Rusya ilk 33). Son bulgu commit'i fe0be68c9e.
@@ -9,12 +9,15 @@ Genel koordinatör DUR dedi (haftalık %68, 22:22). Yeni bakıcı açılmıyor; 
 
 ## Kaldığım yer
 - Sıradaki inceleme: kare 189, sovyet-rusya 1919-01-21#1 (Orenburg). KASA payının sonu kare 252 (misir-kavalali 1833-05-25).
-- Çekim sürüyor: sovyet-rusya (1940-08-07'ye dek), misir-kavalali ilk 15, sonra hükmü verilemeyen 17 Osmanlı karesi + sovyet-rusya 1918-07-07#1 (Orenburg, 024).
-- Kareler yalnız KASA diskinde: scratchpad\kare-bosluk1 ve kare-bosluk2. Karşılaştırma verisi birlesik16 ecbb118e1c (devamda tazelenecek).
+- Çekim 2 Ocak 00:05'te BİTTİ; incelenmeyi bekleyen 93 karenin hepsi çizilmiş (HAM ya da yarım kare yok).
+- Kareler yalnız KASA diskinde, scratchpad altında:
+  - kare-bosluk1: sovyet-rusya 034, sovyet-rusya-p2 001-031, sovyet-rusya-p3 001-017 (49 kare)
+  - kare-bosluk2: misir-kavalali 14, osmanli 17 ve sovyet-rusya 1 (yeniden çekilenler); defter ev-bosluk1
+  - kare-bosluk3: misir-kavalali 1833-05-25 ve önceki turların yarım çizilmiş 11 karesi; defter ev-bosluk3
+- Karşılaştırma verisi devamda birlesik16'nın yeni ucuna tazelenecek.
 
 ## Yapılacak
-- Kare 189-252 ve yeniden çekilen 17 karenin incelemesi.
-- Önceki turlardan yarım çizilmiş 11 kare (Doğu Asya ve Okyanusya).
+- Bu 93 karenin incelemesi (iki öbek).
 - Sonra: öteki devletlerin boşlukları; devletsiz toprak maddeleri (EMRELIC yürütüyor, önce ona bakılacak); Osmanlı'nın toprak değiştirmeyenleri en sona.
 
 ## Paylaşım
