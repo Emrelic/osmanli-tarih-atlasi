@@ -4463,7 +4463,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   ic_not_d:"'Dört gün önce' ifadesi 22 Haziran 1941 Barbarossa'ya göre hesaplandı; Barbarossa günü bu kaynakta yok (yardımcı bilgi)." },
 
 { kimlik:"m-018181","toprak":true,  t:"1941-06-22",
-  b:"Romanya SSCB'ye savaş açtı; Besarabya ve Kuzey Bukovina geri alındı",
+  b:"Romanya Almanya'nın yanında SSCB'ye savaş açtı",
   tur:"savas",
   onem:4,
   dunya:3,
@@ -4475,7 +4475,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   yer_kon:[47.01, 28.86],
   d:"Romanya Almanya ile birlikte Sovyetler Birliği'ne saldırdı; ilk haftalarda Besarabya ve Kuzey Bukovina geri alındı. Temmuz-Ağustos 1941'de Dinyester ile Bug arasındaki bölge 'Transnistria' adıyla Romen askerî yönetimine verildi.",
   kaynak:"LoC Romania 22.htm : \"On June 22, 1941, German armies with Romanian support attacked the Soviet Union.\" · USHMM 'Romania': \"Following the invasion of the Soviet Union, Romania reannexed Bessarabia and northern Bukovina\"",
-  ic_not_d:"Besarabya'nın yeniden ilhakının ve Transnistria'nın kuruluşunun GÜNÜ açılan kaynaklarda yok (USHMM: 'July and August 1941'). Toprak kırılması için ayrı gün aranmalı." },
+  ic_not_d:"Besarabya'nın yeniden ilhakının ve Transnistria'nın kuruluşunun GÜNÜ açılan kaynaklarda yok (USHMM: 'July and August 1941'). Toprak kırılması için ayrı gün aranmalı.", ic_not:"TOPLUKURAL-0101: savaşın sonucu başlıktan çıkarıldı." },
 
 { kimlik:"m-018182","toprak":false,  t:"1941-06-22",
   b:"Almanya Sovyetler Birliği'ne saldırdı (Barbarossa Harekâtı)",

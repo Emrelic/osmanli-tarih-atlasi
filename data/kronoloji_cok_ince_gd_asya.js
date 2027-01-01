@@ -110,11 +110,6 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   ic_not_t:"1694 mü 1695 mi kaynakta değişiyor; yıl ölçülemedi — 1694 alındı." },
 
 // ── NGUYỄN (VİETNAM) ───────────────────────────────────────────────
-{ kimlik:"m-015764","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Huế"], t:"1862-06-05", k:"siyasi",tur:"siyasi", b:"Saigon Antlaşması — Fransa Cochinchina'nın üç eyaletini aldı",
-  gun:"5 Haziran 1862", yer:"Saigon", kisiler:"Tự Đức",
-  d:"Fransız-İspanyol seferinin ardından imzalanan antlaşmayla Nguyễn devleti Gia Định, Định Tường ve Biên Hòa eyaletlerini Fransa'ya bıraktı, Fransız misyonerlere serbestlik tanıdı ve ağır bir tazminat ödemeyi kabul etti. Bu, Vietnam'ın Fransız sömürgeleşmesinin ilk toprak kaybıdır; Vĩnh Long da 1867'de alındı. Antlaşmada Fransa tarafında Amiral Bonard vardı.",
-  kaynak:"Nicholas Tarling (ed.), The Cambridge History of Southeast Asia, cilt 2 (Cambridge UP, 1992). Sayfa verilmedi. · MJP Digithèque (Univ. de Perpignan, J.-P. Maury; birincil metin neşri; okundu), «Cochinchine, Vietnam, traité de Saigon, 1862» sayfası (tarih listesi)",
-  taraflar:["nguyen-hanedani","fransiz-cinhindi"], etiket:["konu-siyasi","konu-diplomasi"] },
 
 
 

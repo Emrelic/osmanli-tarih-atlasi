@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3948,
-  "silinen": 1748,
-  "kunye": 122
+  "madde": 4032,
+  "silinen": 1756,
+  "kunye": 125
  },
  "maddeler": [
   {
@@ -17342,10 +17342,11 @@
     "d"
    ],
    "dal": [
+    "TOPLU-KURAL-0101",
     "IKIZ2-0101",
     "ITALYA-0101"
    ],
-   "d": "Yeni Fransa Kralı I. François, iki gün süren kanlı bir savaşta İsviçreli paralı askerleri yendi. Zafer Milano yolunu açtı; dükalık sonbaharda yeniden Fransız kontrolüne girdi. 1516 Fribourg 'Ebedî Barışı' İsviçre'yi Fransız müttefikine dönüştürdü. Savaş, dönemin en ağır kayıplı çarpışmalarından biri olarak \"devlerin savaşı\" diye anıldı."
+   "d": "Yeni Fransa Kralı I. François, iki gün süren kanlı bir savaşta İsviçreli paralı askerleri yendi. Zafer Milano yolunu açtı; kral 11 Ekim’de Milano’ya girdi ve dükalık yeniden Fransa’nın oldu. 1516 Fribourg 'Ebedî Barışı' İsviçre'yi Fransız müttefikine dönüştürdü. Savaş, dönemin en ağır kayıplı çarpışmalarından biri olarak \"devlerin savaşı\" diye anıldı."
   },
   {
    "kimlik": "m-010623",
@@ -17646,6 +17647,21 @@
    "d": "Bağımsız Mâlvâ Sultanlığı komşusu Gucerât tarafından ilhak edildi; Mandu'nun anıtsal cami ve saray kompleksleri (Cihaz Mahal, Hindola Mahal) bugün de Hint-İslâm mimarisinin en özgün örnekleri arasında sayılır. Dhâr ve Uccayn da Gucerât'a geçti.",
    "gun": "17 Mart 1531",
    "yer": "Mandu (Mândû) · Dhâr · Uccayn (Ujjain)"
+  },
+  {
+   "kimlik": "m-010889",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1531-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Davâro ve Şüve eyaletlerinin fethi",
+   "b": "Adal ordusu Davâro ve Şüve’yi Habeşistan’dan aldı",
+   "d": "Adal ordusunun başındaki Ahmed el-Mücâhid 1531'de Davâro ve Şüve (Shoa) eyaletlerini aldı. Bu iki eyalet Habeş krallığının güney kanadını oluşturuyordu; kaybı, kralın başkentini savunmasız bıraktı."
   },
   {
    "kimlik": "m-010891",
@@ -19362,6 +19378,18 @@
    "yer": "Kapsama 301 · Zhaotong (27.5°K 103.9°D), Chuxiong, Tonghai, Lin'an (Jianshui), Mengzi, Kaihua (Wenshan), Yuanjiang, Mianning (Lincang), Kunming, Qujing"
   },
   {
+   "kimlik": "m-012617",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1659-11-07",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "Fransa ile İspanya arasında Bidasoa'daki Sülün Adası'nda (île des Faisans) 7 Kasım 1659'da imzalanan Pireneler Antlaşması, Roussillon ile Kuzey Cerdagne'ı ve Artois'yı Fransa'ya bıraktı. Perpignan 1642'den, Arras 1640'tan beri fiilen Fransız işgalindeydi; egemenlik ise hukuken antlaşma günüyle el değiştirdi. Antlaşma yirmi dört yıllık İspanya-Fransa savaşını sona erdirdi. Barışı pekiştirmek için İspanyol prensesi Maria Teresa, Fransa kralı XIV. Louis ile evlendirildi; bu evlilik kırk yıl sonraki İspanya Veraset Savaşı'nın hukukî zeminini de hazırlayacaktı. İspanyolların 1638’de aldığı Vercelli de 1659’da boşaltıldı."
+  },
+  {
    "kimlik": "m-012625",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1660-06-08",
@@ -20699,6 +20727,18 @@
    "d": "Fransa ile Sardinya Krallığı, Savoya ve Nice kontluğu boyunca uzanan ortak sınırlarını Torino'da imzalanan antlaşmayla düzenledi. Bu hat 1792'de Savoya'nın Fransa'ya katılmasına kadar sürdü."
   },
   {
+   "kimlik": "m-013720",
+   "dosya": "data/kronoloji_cok_kuzey_amerika_k2.js",
+   "t": "1760-09-08",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "Vali Vaudreuil, Amherst komutasındaki üç İngiliz ordusunun kuşattığı Montréal'i teslim etti; Kanada'nın fethi tamamlandı; Fransa 1763 Paris Antlaşması'yla Kanada'dan vazgeçti."
+  },
+  {
    "kimlik": "m-013743",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1763-01-01",
@@ -21196,6 +21236,19 @@
    "d": "Zubov'un 1796 seferinde Rus kuvvetleri Haziran 1796'da savaşmadan, önce Bakü'ye, ertesi gün Kuba'ya girdi; her iki hanlık Şubat 1797'deki tam çekilişe kadar Rus işgalinde kaldı."
   },
   {
+   "kimlik": "m-014290",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1796-07-11",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Jay Antlaşması uyarınca İngilizler batı karakollarını ABD'ye bıraktı — Detroit (11 Temmuz) ve Michilimackinac (1 Eylül)",
+   "b": "Jay Antlaşması uyarınca İngiliz garnizonları ABD toprağındaki batı karakollarından çekildi: Detroit (11 Temmuz) ve Michilimackinac (1 Eylül)"
+  },
+  {
    "kimlik": "m-014299",
    "dosya": "data/olaylar_napolyon_italya_1028.js",
    "t": "1796-12-27",
@@ -21379,6 +21432,18 @@
    "yer": "Modena, Reggio nell'Emilia"
   },
   {
+   "kimlik": "m-014394",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1800-09-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "1798'de Mısır seferi yolunda Napolyon'un ele geçirdiği Malta, kısa süre sonra ada halkının ayaklanmasıyla İngiliz donanmasının deniz ablukasına girdi; iki yıl süren kuşatma ve açlık sonunda Fransız komutan General Vaubois, 5 Eylül 1800'de İngiliz General Pigot'a teslim oldu. Ada o günden sonra İngiliz işgalinde kaldı; Fransa ondan 1814 Paris Antlaşması'yla vazgeçti. Malta, Akdeniz'deki en önemli İngiliz deniz üssü hâline geldi."
+  },
+  {
    "kimlik": "m-014397",
    "dosya": "data/kronoloji_cok_ince_guney_asya.js",
    "t": "1801-11-10",
@@ -21472,6 +21537,34 @@
    ],
    "d": "25 Şubat 1803 tarihli Reichsdeputationshauptschluss Kurpfalz'ı seçmenlik olarak sona erdirdi; sağ yaka toprakları Heidelberg ve Mannheim dahil Baden'e geçti. Karlsruhe yönetimi toprakları 1802/03 kışında fiilen almıştı.",
    "yer": "Heidelberg, Mannheim"
+  },
+  {
+   "kimlik": "m-014456",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1803-12-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "New Orleans'ta devir töreni: Louisiana Amerika Birleşik Devletleri'ne geçti",
+   "b": "New Orleans'ta tören: Fransa, sattığı Louisiana'yı Amerika Birleşik Devletleri'ne teslim etti",
+   "d": "20 Aralık 1803'te New Orleans'taki Cabildo'da Fransız temsilci Pierre Laussat, William C. C. Claiborne ve James Wilkinson'a şehrin anahtarlarını teslim etti; bölge 30 Nisan 1803 antlaşmasıyla ABD'ye satılmıştı. İspanyol görevliler yönetimi Fransa'ya 30 Kasım'da, San Ildefonso Antlaşması'ndan üç yıl sonra bırakmıştı; Yukarı Louisiana'daki devir ancak Mart 1804'te St. Louis'te yapıldı."
+  },
+  {
+   "kimlik": "m-014467",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1804-03-10",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "St. Louis'te Yukarı Louisiana'nın devri: bölge Amerika Birleşik Devletleri'ne geçti",
+   "b": "St. Louis'te tören: Yukarı Louisiana Amerika Birleşik Devletleri'ne teslim edildi"
   },
   {
    "kimlik": "m-014470",
@@ -21774,15 +21867,18 @@
    "t": "1811-07-05",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "TOPLU-KURAL-0101",
     "IKIZ2-0101",
     "METIN-C-0101"
    ],
    "eski_b": "Venezuela bağımsızlık bildirisi — Güney Amerika'nın ilk cumhuriyeti",
    "b": "Venezuela bağımsızlığını ilan etti",
-   "d": "Caracas'taki Genel Kongre 5 Temmuz 1811'de bağımsızlığı ilan etti. Maracaibo, Coro ve Guayana krala bağlı kaldı. 25 Temmuz 1812'de San Mateo'da imzalanan teslim anlaşması silahlı çatışmaya son verdi."
+   "d": "Caracas'taki Genel Kongre 5 Temmuz 1811'de bağımsızlığı ilan etti. Maracaibo, Coro ve Guayana krala bağlı kaldı. 25 Temmuz 1812'de San Mateo'da imzalanan teslim anlaşması silahlı çatışmaya son verdi.",
+   "yer": "San Carlos de Río Negro, Carora, San Cristóbal (Táchira), Caracas (Santiago de León de Caracas), Mérida (Venezuela), Maracaibo, Valencia (Venezuela), Ciudad Bolívar (Angostura), Nuestra Señora de Caraballeda, Barinas (Altamira de Cáceres), Guanare, Calabozo (Villa de Nuestra Señora de la Candelaria)"
   },
   {
    "kimlik": "m-014675",
@@ -22288,6 +22384,24 @@
     "BIRLESIK16"
    ],
    "yer": "Ras el-Hayme (Cülfâr), Şârika, Acman, Abu Dabi"
+  },
+  {
+   "kimlik": "m-014874",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1819-02-22",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_t": "1821-02-22",
+   "eski_b": "Adams–Onís Antlaşması yürürlüğe girdi: Florida Amerika Birleşik Devletleri'ne, Teksas hattı Sabine'e",
+   "b": "Adams–Onís Antlaşması: İspanya Florida'yı Amerika Birleşik Devletleri'ne bıraktı, Teksas sınırı Sabine'e çekildi",
+   "d": "Washington'da 22 Şubat 1819'da imzalanan antlaşmayla İspanya Doğu ve Batı Florida'yı ABD'ye bıraktı; Mobile ile Biloxi kıyısı da bu devrin içindeydi. Sabine Irmağı Louisiana ile İspanyol Teksas arasındaki sınır oldu; ABD Teksas üzerindeki iddiasından, İspanya ise 42° kuzeyinin ötesindeki Oregon haklarından vazgeçti. Onay belgeleri 22 Şubat 1821'de değişildi; St. Augustine 10 Temmuz, Pensacola 17 Temmuz 1821'de teslim edildi.",
+   "yer": "St. Augustine, Pensacola, Mobile, Biloxi, Los Adaes"
   },
   {
    "kimlik": "m-014887",
@@ -23076,6 +23190,19 @@
    "d": "Milano'nun Avusturya'ya karşı ayaklanmasından cesaret alan Sardinya-Piyemonte Kralı Carlo Alberto, Lombardiya'yı \"kurtarma\" gerekçesiyle Avusturya'ya savaş açtı; savaş bir yıl sonra Piyemonte'nin Novara'da ağır yenilgisiyle sonuçlanacak olsa da, İtalyan milliyetçi hareketinin ilk düzenli ordu-devlet girişimiydi."
   },
   {
+   "kimlik": "m-015448",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1848-05-30",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Guadalupe Hidalgo Antlaşması yürürlüğe girdi — Kaliforniya sınırı çizildi",
+   "b": "Guadalupe Hidalgo Antlaşması yürürlüğe girdi"
+  },
+  {
    "kimlik": "m-015456",
    "dosya": "data/kronoloji_cok_hollanda.js",
    "t": "1848-11-03",
@@ -23124,6 +23251,19 @@
    "d": "İkinci Anglo-Birman Savaşı’nda Rangun ve Pegu’yu alan İngiltere, Dalhousie’nin bildirisiyle Aşağı Birmanya’yı tek taraflı olarak ilhak etti; barış antlaşması yapılmadı. İlhak Rangun, Pathein ve Henzada’yı da kapsadı. Konbaung krallığı kıyı şeridinin tamamını kaybetti ve Yukarı Birmanya’ya sıkıştı."
   },
   {
+   "kimlik": "m-015551",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1853-10-04",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Kırım Savaşı'nda yenildi (1856'ya dek)",
+   "b": "Kırım Savaşı başladı (1856'ya dek)"
+  },
+  {
    "kimlik": "m-015557",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1854-02-01",
@@ -23153,6 +23293,20 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Rusya'nın Tuna prensliklerinden çekilmesini isteyen İngiliz-Fransız ültimatomu cevapsız kalınca Britanya ve Fransa Rusya'ya savaş ilân etti. Osmanlı-Rus savaşı böylece bir Avrupa savaşına dönüştü; bu, Britanya'nın 1815 ile 1914 arasında bir Avrupa devletiyle doğrudan yaptığı tek savaştı."
+  },
+  {
+   "kimlik": "m-015572",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1853-12-30",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_t": "1854-06-30",
+   "eski_b": "Gadsden Antlaşması yürürlüğe girdi: Amerika Birleşik Devletleri ile Meksika arasında Colorado'dan Rio Grande'ye yeni kara sınırı",
+   "b": "Gadsden Antlaşması: Amerika Birleşik Devletleri ile Meksika arasında Colorado'dan Rio Grande'ye yeni kara sınırı"
   },
   {
    "kimlik": "m-015606",
@@ -23226,12 +23380,16 @@
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1859-06-04",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "TOPLU-KURAL-0101",
     "LAB3-0101"
    ],
-   "d": "İkinci İtalyan Bağımsızlık Savaşı'nda Fransız-Sardinya ordusu 4 Haziran 1859'da Magenta'da Avusturyalıları yendi; Avusturya Lombardiya'yı boşalttı; 8 Haziran'da III. Napolyon ile II. Vittorio Emanuele Milano'ya girdi ve Milano, Bergamo, Brescia ile Valtellina Sardinya Krallığı'na geçti. Hukukî devir Kasım 1859 Zürih Barışı'yladır."
+   "eski_b": "Magenta Muharebesi — Lombardiya Avusturya'dan Sardinya'ya geçti",
+   "b": "Magenta Muharebesi — Avusturya Lombardiya’yı boşalttı, Sardinya işgal etti",
+   "d": "İkinci İtalyan Bağımsızlık Savaşı'nda Fransız-Sardinya ordusu 4 Haziran 1859'da Magenta'da Avusturyalıları yendi; Avusturya Lombardiya'yı boşalttı; 8 Haziran'da III. Napolyon ile II. Vittorio Emanuele Milano'ya girdi ve Milano, Bergamo, Brescia ile Valtellina Sardinya'nın eline geçti. Bölge Kasım 1859'da Zürih Barışı'yla Sardinya'nın oldu."
   },
   {
    "kimlik": "m-015667",
@@ -23280,11 +23438,12 @@
     "d"
    ],
    "dal": [
+    "TOPLU-KURAL-0101",
     "ITALYA-0101",
     "METIN-C-0101"
    ],
    "eski_b": "Legnano: Avusturya İmparatorluğu → Sardinya-Piyemonte Krallığı (Savoya)",
-   "b": "Magenta’dan sonra Lombardiya Avusturya’dan Sardinya-Piyemonte’ye geçti",
+   "b": "Magenta’dan sonra Avusturya Legnano’yu da boşalttı; Lombardiya Sardinya-Piyemonte’nin eline geçti",
    "d": "4 Haziran 1859’daki Magenta Savaşı’ndan sonra Avusturya ordusu Lombardiya’yı boşalttı. Milano’nun 27 kilometre kuzeybatısındaki Legnano da bu bölgededir."
   },
   {
@@ -23316,21 +23475,6 @@
    "yer": "Floransa, Pisa, Siena, Arezzo, Livorno, Montalcino, Lucca, Elba, Parma, Piacenza, Modena, Piombino, Orbetello, Bolonya, Ravenna, Rimini, Guastalla, Ferrara"
   },
   {
-   "kimlik": "m-015689",
-   "dosya": "data/kronoloji_italya.js",
-   "t": "1860-03-24",
-   "alanlar": [
-    "b",
-    "d"
-   ],
-   "dal": [
-    "ITALYA-0101"
-   ],
-   "eski_b": "Torino Antlaşması — Nice ve Savoy'un Fransa'ya devri",
-   "b": "Torino Antlaşması — Nice ve Savoya'nın Fransa'ya devri",
-   "d": "Plombières'teki gizli sözün gereği yerine getirildi: Piyemonte, Fransız desteğinin karşılığı olarak hanedanın kadim beşiği Savoya'yı ve Nice'i (Garibaldi'nin doğum yeri) Fransa'ya devretti — birleşme sürecinin İtalya'nın kendi eski topraklarından ödediği tek büyük bedeldi."
-  },
-  {
    "kimlik": "m-015692",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1860-04-09",
@@ -23346,16 +23490,16 @@
    "d": "Taormina 9 Nisan 1860’ta Burbon yönetiminden ayrıldı. Ada o yılın ekim ayındaki halkoylamasıyla Sardinya-Piyemonte’ye, 1861’de İtalya Krallığı’na katılacaktı."
   },
   {
-   "kimlik": "m-015698",
-   "dosya": "data/kronoloji_cok_fransa.js",
+   "kimlik": "m-015700",
+   "dosya": "data/olaylar_lab19_2s.js",
    "t": "1860-06-14",
    "alanlar": [
     "d"
    ],
    "dal": [
-    "BIRLESIK16"
+    "TOPLU-KURAL-0101"
    ],
-   "d": "Torino Antlaşması'nın (24 Mart 1860) halkın onayına bağladığı devir, Nisan plebisitlerinde ezici çoğunlukla kabul edildi. 14 Haziran 1860'ta Sardinya ve Fransa komiserleri Chambéry şatosunda Savoya eyaletinin teslim tutanağını imzaladı; Nice'te de aynı gün Sardinya bayrağı indirilip Fransız bayrağı çekildi. Annemasse, Thonon ve Bourg-Saint-Maurice dahil bütün Savoya ile Nice kontluğu İkinci İmparatorluğa katıldı; ertesi gün Savoie ve Haute-Savoie departmanları, 23 Haziran'da Alpes-Maritimes kuruldu. Sardinya Krallığı bu toprakları İtalya'nın birliğine Fransız desteği karşılığında bıraktı."
+   "d": "Torino Antlaşması'nın (24 Mart 1860) halkın onayına bağladığı devir, Nisan plebisitlerinde ezici çoğunlukla kabul edildi. 14 Haziran 1860'ta Sardinya ve Fransa komiserleri Chambéry'de Savoya eyaletinin teslim tutanağını imzaladı; Nice'te de aynı gün Sardinya bayrağı indirilip Fransız bayrağı çekildi. Annemasse, Thonon ve Bourg-Saint-Maurice dahil bütün Savoya ile Nice kontluğu Fransa'ya katıldı."
   },
   {
    "kimlik": "m-015703",
@@ -23652,6 +23796,22 @@
    ],
    "d": "Megrelya 1803'ten beri Rusya himayesindeydi; 1857'de Rus geçici idaresine alındı. 4 Ocak 1867 (Jülyen) ukazıyla Megrelya'da Rus idaresi kalıcı olarak kuruldu ve Prens Niko Dadiani haklarından vazgeçti.",
    "yer": "Zugdidi (Megrelya/Odişi merkezi)"
+  },
+  {
+   "kimlik": "m-015889",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1867-03-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_t": "1867-10-18",
+   "eski_b": "Alaska Rusya'dan Amerika Birleşik Devletleri'ne devredildi: 141. meridyen ABD'nin sınırı oldu",
+   "b": "Rusya Alaska'yı Amerika Birleşik Devletleri'ne sattı: 141. meridyen ABD'nin sınırı oldu",
+   "d": "Satış antlaşması 30 Mart 1867'de Washington'da imzalandı ve ABD Senatosu onu 9 Nisan'da onayladı. Rusya Alaska'yı 7,2 milyon dolara bıraktı; ülke 18 Ekim 1867'de Sitka'da (Novoarhangelsk) düzenlenen törenle teslim edildi. 1825'ten beri Rus Amerikası ile İngiliz toprakları arasında olan 141. meridyen böylece ABD ile İngiliz Kuzey Amerikası arasındaki sınır oldu. Hattın kendisi değişmedi."
   },
   {
    "kimlik": "m-015902",
@@ -24415,6 +24575,18 @@
    "yer": "Ümmüdurman (Omdurman), Hartum karşısı · Ümmü Dermân"
   },
   {
+   "kimlik": "m-016568",
+   "dosya": "data/kronoloji_ispanya.js",
+   "t": "1898-12-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "Savaşı sona erdiren antlaşmayla İspanya, Küba üzerindeki egemenliğinden vazgeçti, Porto Riko ve Guam'ı ABD'ye bıraktı, Filipinler'i de 20 milyon dolar karşılığında ABD'ye sattı. \"1898 Felaketi\" (El Desastre) diye anılan bu kayıp, dört asırlık İspanyol denizaşırı imparatorluğunun fiilî sonu oldu ve İspanyol aydınları arasında derin bir kimlik krizini (\"98 Kuşağı\") tetikledi."
+  },
+  {
    "kimlik": "m-016595",
    "dosya": "data/kronoloji_dogu_afrika.js",
    "t": "1900-01-01",
@@ -24757,7 +24929,7 @@
    ],
    "eski_b": "Balkan Savaşları'na giriş",
    "b": "Birinci Balkan Savaşı'na giriş",
-   "d": "Balkan İttifakı (Bulgaristan, Sırbistan, Yunanistan, Karadağ) Osmanlı'ya savaş ilan etti. Bulgar ordusu savaşın en büyük ve en etkili gücüydü, Trakya cephesinde hızla ilerledi. Sırbistan birkaç hafta içinde Kosova ile Üsküp ve Manastır'ı içine alan Vardar Makedonyası'nı ele geçirdi. 1389'dan beri Sırp millî hafızasının merkezinde duran Kosova, beş asır sonra Sırbistan'a geri döndü. Venizelos'un usta siyaseti sayesinde Yunanistan, savaşlardan en kârlı çıkan devlet oldu ve toprak-nüfus bakımından yaklaşık iki katına büyüdü."
+   "d": "Karadağ 8 Ekim 1912’de Osmanlı Devleti’ne karşı savaşa girmişti. Osmanlı hükûmeti 17 Ekim’de Belgrad ve Sofya’daki elçilerini geri çağırıp Sırbistan ile Bulgaristan’a savaş ilan etti; Yunanistan 18 Ekim’de katıldı. Böylece Balkan İttifakı’nın dört üyesi de savaşa girmiş oldu."
   },
   {
    "kimlik": "m-016848",
@@ -24865,6 +25037,26 @@
    "d": "Yenice yenilgisinden sonra Selanik'e çekilen Hasan Tahsin Paşa, Bulgar ordusu kuzeyden yaklaşırken şehri Yunanlılara bıraktı; Yunan ordusu 8 Kasım öğle saatlerinde, Bulgar kuvvetlerini bir gün farkla geride bırakarak şehre girdi. Osmanlı Rumeli'sinin ve Makedonya'nın en büyük liman şehri, İttihat ve Terakkî'nin doğduğu Selanik böylece elden çıktı. Şehrin ele geçirilişi, Yunanistan'ın Balkan Savaşları'ndaki en büyük kazanımı oldu."
   },
   {
+   "kimlik": "m-016879",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1912-11-24",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_t": "1912-11-11",
+   "eski_b": "Sisam'ın Osmanlı idaresinden çıkışı",
+   "b": "Sisam meclisi Yunanistan'la birleştiğini ilan etti",
+   "d": "Sisam, 1832'den beri Osmanlı'ya vergi ödeyen ve İstanbul'un tayin ettiği bir bey tarafından yönetilen özerk bir emâretti. Balkan Savaşı sırasında ada meclisi 24 Kasım 1912'de Yunanistan'la birleştiğini ilan etti. Yunan kuvveti adayı 15 Mart 1913'te teslim aldı; Yunan egemenliği 1923'te Lozan Antlaşması'yla teyit edildi.",
+   "gun": "24 Kasım 1912",
+   "yer": "Sisam"
+  },
+  {
    "kimlik": "m-016889",
    "dosya": "data/kronoloji_cok_fas.js",
    "t": "1913-02-19",
@@ -24920,10 +25112,11 @@
     "d"
    ],
    "dal": [
+    "TOPLU-KURAL-0101",
     "TOPRAKSIZ-0101",
     "METIN-A-0101"
    ],
-   "d": "I. Balkan Savaşı'nı bitiren Londra Antlaşması'yla Midye-Enez hattının batısındaki bütün topraklar kaybedildi. Arnavutluk’un sınırları ile Ege adalarının ve Aynaroz’un geleceği büyük devletlere bırakıldı. Edirne, II. Balkan Savaşı'nda geri alındı. Midye-Enez hattının batısında kalan şu yerler elden çıktı: Üsküp, Kumanova, Köprülü (Veles), İştip (Štip), Ustrumca, Doyran, Gevgili (Gevgelija), Manastır, Pirlepe (Prilep), Ohri, Debre (Dibra), Prizren, Priştine, Peç (Pejë), Yenipazar (Novi Pazar), Pljevlja (Taşlıca), Kosova Ovası (Kosovo Polje); Serez, Drama, Kavala, Petriç, Nevrokop, İskeçe, Gümülcine, Dedeağaç, Dimetoka, Çirmen, Ferecik (Feres), Sofulu (Soufli), Orestiada (Kumçiftliği), Praviște (Eleftheroupoli), Stérna, Távri, Umur Fakih (Fakia), Malak Dervent (Lalkovo), Mustafapaşa (Svilengrad), Malko Tırnova, Ahtapolu (Ahtopol), Rezve (Rezovo), Kırcaali; Yunan işgalindeki Selanik, Yanya, Parga, Preveze, Kesendire (Kassandra), Lanzaka (Lagkadas), Alasonya (Elassona), Aydonat (Paramythia), Margiliç (Margariti), Souli (Sûli), İgumenitsa (Gomenice), Filat (Filiates), Kılkış (Avrathisar), Vodina (Edessa), Karaferye (Veria), Yenice-i Vardar, Kesriye (Kastoria), Filorina (Florina); Girit'te Hanya, Kandiye, Resmo, Sitiye (Sitia) ve İsfakiye (Sfakia)."
+   "d": "I. Balkan Savaşı'nı bitiren Londra Antlaşması'yla Midye-Enez hattının batısındaki bütün topraklar kaybedildi. Girit üzerindeki haklar da müttefiklere bırakıldı. Arnavutluk’un sınırları ile Ege adalarının ve Aynaroz’un geleceği büyük devletlere bırakıldı. Midye-Enez çizgisi yalnız iki ucuyla tarif edilmişti; Edirne batıda kalıyordu. Batı Trakya'yı da alan Bulgaristan'ın yüzölçümü 111.000 km²'ye çıktı, ama müttefikler paylaşımda anlaşamadı ve İkinci Balkan Savaşı başladı. Edirne bu savaşta geri alındı; sınır 29 Eylül 1913 İstanbul Antlaşması'yla yeniden çizildi. Midye-Enez hattının batısında kalan şu yerler elden çıktı: Üsküp, Kumanova, Köprülü (Veles), İştip (Štip), Ustrumca, Doyran, Gevgili (Gevgelija), Manastır, Pirlepe (Prilep), Ohri, Debre (Dibra), Prizren, Priştine, Peç (Pejë), Yenipazar (Novi Pazar), Pljevlja (Taşlıca), Kosova Ovası (Kosovo Polje); Serez, Drama, Kavala, Petriç, Nevrokop, İskeçe, Gümülcine, Dedeağaç, Dimetoka, Çirmen, Ferecik (Feres), Sofulu (Soufli), Orestiada (Kumçiftliği), Praviște (Eleftheroupoli), Stérna, Távri, Umur Fakih (Fakia), Malak Dervent (Lalkovo), Mustafapaşa (Svilengrad), Malko Tırnova, Ahtapolu (Ahtopol), Rezve (Rezovo), Kırcaali; Yunan işgalindeki Selanik, Yanya, Parga, Preveze, Kesendire (Kassandra), Lanzaka (Lagkadas), Alasonya (Elassona), Aydonat (Paramythia), Margiliç (Margariti), Souli (Sûli), İgumenitsa (Gomenice), Filat (Filiates), Kılkış (Avrathisar), Vodina (Edessa), Karaferye (Veria), Yenice-i Vardar, Kesriye (Kastoria), Filorina (Florina); Girit'te Hanya, Kandiye, Resmo, Sitiye (Sitia) ve İsfakiye (Sfakia)."
   },
   {
    "kimlik": "m-016909",
@@ -24949,7 +25142,7 @@
    "dal": [
     "IKIZ-0101"
    ],
-   "d": "Londra Antlaşması ile Osmanlı'dan aldıkları toprakları paylaşamayan Balkan müttefikleri birbirine düştü; Bulgar ordusunun gece Sırp ve Yunan mevzilerine ani bir saldırı başlatmasıyla ikinci savaş başladı. Sırbistan, Yunanistan, Karadağ, Romanya ve son anda Osmanlı Devleti'nin de katılmasıyla Bulgaristan beş cepheden birden kuşatıldı ve ağır bir yenilgiye uğradı. Osmanlı Devleti bu fırsatı değerlendirerek Londra Antlaşması'nın çizdiği Midye-Enez hattını aştı ve Doğu Trakya'yı Edirne ile birlikte geri aldı."
+   "d": "Londra Antlaşması ile Osmanlı'dan aldıkları toprakları paylaşamayan Balkan müttefikleri birbirine düştü. Bulgar ordusu 29 Haziran’ı 30’una bağlayan gece Sırp ve Yunan mevzilerine ani bir saldırı başlattı; ikinci savaş böyle başladı."
   },
   {
    "kimlik": "m-016918",
@@ -25013,6 +25206,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Bükreş Antlaşması'nın V. maddesine ekli protokol Yunan–Bulgar sınırını Belasica sırtından Struma'yı ve Mesta'yı geçerek Rodoplar'daki Debikli'ye kadar tarif etti. Bu kesim Neuilly'de korundu ve 1921'de işaretlendi; bugünkü sınırın batı kısmıdır. Debikli'den Ege'ye inen 1913 kolu 1919'da kalktı."
+  },
+  {
+   "kimlik": "m-016929",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1913-09-29",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "II. Balkan Savaşı'nın ardından Osmanlı Devleti ile Bulgaristan arasında imzalanan antlaşma, Edirne, Kırklareli, Dimetoka ve Doğu Trakya'nın Osmanlı'da kalmasını hukuken tescil etti. Dedeağaç Bulgaristan'da bırakıldı (Kavala ise 1912 sonbaharındaki Bulgar işgalinden sonra Temmuz 1913'te Yunanistan'a geçmişti ve 10 Ağustos 1913 Bükreş Antlaşması ile Yunanistan'da tescil edilmişti), iki ülke arasında karşılıklı nüfus mübadelesi ve Bulgaristan'daki Müslümanların hakları düzenlendi. Temmuz’da Osmanlı birliklerinin girdiği Mustafapaşa Bulgaristan’a geri verildi. Balkan felaketinden geri alınabilen tek toprak parçasının garantisi bu metindir."
   },
   {
    "kimlik": "m-016934",
@@ -25402,12 +25607,15 @@
    "dosya": "data/olaylar_p0917dunya.js",
    "t": "1916-11-06",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "TOPLU-KURAL-0101",
     "IKIZ-0101"
    ],
-   "d": "Birinci Dünya Savaşı'nda Osmanlı Devleti'ne yaklaşan ve Bâbıâli ile yakın ilişki kuran Dârfûr Sultanı Ali Dînâr, başşehri Fâşir'in Mayıs 1916'da düşmesinden sonra Cebel Merre yönüne çekilmişti; Sudan hükümetinin gönderdiği kuvvetler tarafından 6 Kasım 1916'da öldürüldü. Bir süre sonra Dârfûr toprakları bir eyalet hâlinde İngiliz Sudanı'na bağlandı."
+   "d": "Birinci Dünya Savaşı'nda Osmanlı Devleti'ne yaklaşan ve Bâbıâli ile yakın ilişki kuran Dârfûr Sultanı Ali Dînâr, başşehri Fâşir'in Mayıs 1916'da düşmesinden sonra Cebel Merre yönüne çekilmişti; Sudan hükümetinin gönderdiği kuvvetler tarafından 6 Kasım 1916'da öldürüldü. Bir süre sonra Dârfûr toprakları bir eyalet hâlinde İngiliz Sudanı'na bağlandı.",
+   "yer": "Darfur (Cebel Merre yakası), El-Fâşir, Nyala, Cenîne, Kutum, Kebkâbiye, Zâlincî, Ed-Da'în, Burâm, Ümmü Keddâde, Tîne (Dârfûr), Mellît, Şa'riyye, Radom"
   },
   {
    "kimlik": "m-017174",
@@ -25427,6 +25635,19 @@
    "b": "Senûsî ve Tevârik kuvvetleri Agadez'deki Fransız karakolunu kuşattı",
    "d": "Kaocen'in yönettiği Tevârik ve Senûsî kuvvetleri Agadez'deki Fransız karakolunu 13 Aralık 1916'dan 3 Mart 1917'ye dek kuşattı, karakol düşmedi. Kuşatmadan önce, 1 Aralık'ta, papaz Charles de Foucauld Tevâriklerce öldürülmüştü.",
    "gun": "13 Aralık 1916"
+  },
+  {
+   "kimlik": "m-017177",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-03-13",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Osmanlı kuvvetleri Kirmanşah'ı boşalttı (Mart 1917)",
+   "b": "Osmanlı kuvvetleri Kirmanşah'ı boşalttı"
   },
   {
    "kimlik": "m-017181",
@@ -25719,6 +25940,20 @@
     "IKIZ2-0101"
    ],
    "d": "4 Haziran 1918 Batum Antlaşması gereği Azerbaycan Demokratik Cumhuriyeti'ne yardıma gelen Nuri Paşa kumandasındaki Kafkas İslâm Ordusu, savunucuları arasında İngiliz birliklerinin de bulunduğu Bakü'yü ele geçirdi; şehir cumhuriyetin başkenti oldu. Mondros Mütarekesi'nden sonra Osmanlı kuvvetleri şehirden çekildi; cumhuriyet 27 Nisan 1920'de Kızıl Ordu'nun işgaliyle sona erdi."
+  },
+  {
+   "kimlik": "m-017340",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1918-09-29",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "İtilaf kuvvetlerinin Vardar cephesindeki büyük taarruzu karşısında Bulgar cephesi çöktü; hükümet Selanik'te İtilaf Devletleri'yle bir ateşkes imzalayarak I. Dünya Savaşı'ndan çekilen ilk Merkezi Devlet oldu. Bu yenilgi, birkaç gün içinde Çar Ferdinand'ın tahttan çekilmesini tetikledi. Mütareke, Yunanistan ve Sırbistan’da işgal altındaki toprakların hemen boşaltılmasını şart koşuyordu; Serez, Drama ve Kavala da bunların içindeydi.",
+   "yer": "Selanik, Serez, Drama, Kavala, Praviște (Eleftheroupoli)"
   },
   {
    "kimlik": "m-017354",
@@ -26053,7 +26288,7 @@
     "IKIZ-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Savaşın yenilgiyle bitmesi üzerine Çar Ferdinand mütareke istemek ve oğlu Boris lehine tahttan çekilmek zorunda kalmıştı (mütareke 29 Eylül, tahttan çekiliş 3 Ekim 1918). Savaşı sona erdiren Neuilly Antlaşması'yla Bulgaristan Sırplar lehine stratejik toprak kaybına uğradı, Batı Trakya'nın tamamını kaybetti, Ege denizi kıyısını Yunanistan'a bırakmak durumunda kaldı, ağır savaş tazminatı ve askerî kısıtlamaları kabul etti ve Güney Dobruca'yı Romanya'ya veren Bükreş Antlaşması hükümlerini onayladı. İdare fiilen 1920 Mayıs'ında el değiştirdi: Dedeağaç, Sofulu, Orestiada ve Çirmen 14 Mayıs'ta, Gümülcine, İskeçe, Dimetoka ve Ferecik 27 Mayıs'ta Yunanistan'a geçti."
+   "d": "Savaşın yenilgiyle bitmesi üzerine Çar Ferdinand mütareke istemek ve oğlu Boris lehine tahttan çekilmek zorunda kalmıştı (mütareke 29 Eylül, tahttan çekiliş 3 Ekim 1918). Savaşı sona erdiren Neuilly Antlaşması'yla Bulgaristan Sırplar lehine stratejik toprak kaybına uğradı, Batı Trakya üzerindeki haklarını Müttefik devletlere bıraktı, böylece Ege Denizi'ne çıkışını yitirdi, ağır savaş tazminatı ve askerî kısıtlamaları kabul etti ve Güney Dobruca'yı Romanya'ya veren Bükreş Antlaşması hükümlerini onayladı. İdare fiilen 1920 Mayıs'ında el değiştirdi: Dedeağaç, Sofulu, Orestiada ve Çirmen 14 Mayıs'ta, Gümülcine, İskeçe, Dimetoka ve Ferecik 27 Mayıs'ta Yunanistan'a geçti."
   },
   {
    "kimlik": "m-017508",
@@ -26185,6 +26420,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "6 Mayıs 1920'de ortak UNR-Polonya taarruzu Bolşevikleri Kiev'den çıkardı (Varşova Antlaşması 21 Nisan 1920 ile müttefik). Şehir bu dönemde UNR yönetiminde sayılır; Polonya askerî varlığı da sürdü (yaklaşık bilgi). Bu tarih Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak geçerlidir."
+  },
+  {
+   "kimlik": "m-017553",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1920-05-27",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "Mondros'tan sonra önce İtilaf birliklerinin denetimine giren Batı Trakya, San Remo konferansının kararıyla Yunanistan'a bırakıldı ve Yunan ordusu Gümülcine'ye girdi. 1913'te Bulgaristan'a bırakılmış olan bölge böylece Yunan işgaline girdi. Bölgedeki Türk nüfusun statüsü üç yıl sonra Lozan'da azınlık rejimiyle düzenlenecekti. Bu işgalle Batı Trakya'nın Gümülcine, İskeçe, Dedeağaç ve Sofulu kazaları Yunan idaresine girdi."
   },
   {
    "kimlik": "m-017556",
@@ -27290,6 +27537,19 @@
     "HAVVA-BOSLUK-0101"
    ],
    "d": "Alman ordusu 27 Haziran 1941'de Białystok'u işgal etti; şehir Genel Hükûmet'e değil Bezirk Bialystok olarak Doğu Prusya yönetimine bağlandı."
+  },
+  {
+   "kimlik": "m-018181",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1941-06-22",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Romanya SSCB'ye savaş açtı; Besarabya ve Kuzey Bukovina geri alındı",
+   "b": "Romanya Almanya'nın yanında SSCB'ye savaş açtı"
   },
   {
    "kimlik": "m-018183",
@@ -29487,6 +29747,20 @@
    "yer": "Lae, Finschhafen, Madang, Kieta, Herbertshöhe (Kokopo) — Rabaul"
   },
   {
+   "kimlik": "m-018758",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1976-02-26",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "14 Kasım 1975 Madrid Bildirgesi (İspanya-Fas-Moritanya) İspanyol varlığının en geç 28 Şubat 1976'da bitmesini öngörüyordu; İspanya'nın BM daimi temsilcisi 26 Şubat 1976 tarihli mektupla (A/31/56-S/11997) hükûmetinin 'bugün itibarıyla' Bölge'deki varlığına kesin son verdiğini ve idare sorumluluğunu üstlenmediğini bildirdi. La Agüera'da fiilî el değişimi daha erkendi: İspanyol sivilleri 6 Kasım 1975'e dek tahliye edildi, kenti önce Polisario aldı, Moritanya kuvvetleri 10-22 Aralık 1975 savaşlarında (ilerleme 20 Aralık) aldı. Villa Cisneros'ta son İspanyol bayrağı 11-12 Ocak 1976'da indirildi. 26 Şubat, İspanyol varlığının resmen sona erdiği gündür. Madrid Bildirgesi bölgenin egemenliğini kimseye devretmiyordu: kuzey Fas'ın, güney Moritanya'nın idaresinde kaldı.",
+   "yer": "Laayoune, Smara, Boujdour, Villa Cisneros (Dahla), La Agüera (La Güera), Aousserd"
+  },
+  {
    "kimlik": "m-018760",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1976-10-26",
@@ -29526,6 +29800,23 @@
     "BIRLESIK16"
    ],
    "yer": "Tarawa (Bairiki), Banaba (Ocean Island), Kiritimati, Kanton"
+  },
+  {
+   "kimlik": "m-018772",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-08-10",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Moritanya Cezayir Anlaşması'yla Tiris el-Garbiyye'den çekildi; bölgeyi Fas aldı",
+   "b": "Moritanya Cezayir Anlaşması'yla Tiris el-Garbiyye'den çekildi; bölgeyi Fas işgal etti",
+   "d": "Moritanya 10 Ağustos 1979'da Cezayir'de Polisario ile antlaşma imzaladı ve Batı Sahra'daki bütün toprak iddialarından vazgeçti. Birkaç gün sonra Fas, Tiris el-Garbiyye'yi işgal etti. Moritanya 14 Ağustos'ta birliklerini ve idaresini bölgeden çekme kararı aldı. Birleşmiş Milletler Fas'ı bölgenin idareci devleti saymaz.",
+   "yer": "Villa Cisneros (Dahla), La Agüera (La Güera), Aousserd"
   },
   {
    "kimlik": "m-018774",
@@ -32308,6 +32599,19 @@
    "yer": "Delvine, Ayasaranda (Sarandë)"
   },
   {
+   "kimlik": "m-025145",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1537-04-21",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Bacatá, Jiménez de Quesada'ya teslim oldu / İspanyollarca ele geçirildi.",
+   "b": "Bacatá, Jiménez de Quesada'nın eline geçti"
+  },
+  {
    "kimlik": "m-025146",
    "dosya": "data/devletler.js",
    "t": "1537-01-01",
@@ -33791,6 +34095,20 @@
    "b": "Peter Pond, yerli rehberlerin gösterdiği Methye Geçidi'ni aşarak Athabasca bölgesine ulaştı ve Athabasca Irmağı kıyısında kışladı; Dene topluluklarıyla doğrudan kürk ticareti başladı."
   },
   {
+   "kimlik": "m-026471",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1783-09-03",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "Büyük Britanya on üç devleti özgür, egemen ve bağımsız tanıdı; sınır Büyük Göller'den Mississippi'ye uzandı. Detroit ve Michilimackinac gibi karakollardaki İngiliz garnizonları ise 1796’ya kadar çekilmedi.",
+   "yer": "Paris; Cayuga, Oneida, Onondaga, La Baye (Green Bay), Sault Ste. Marie, Prairie du Chien, Detroit, Michilimackinac"
+  },
+  {
    "kimlik": "m-026476",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1784-08-01",
@@ -34234,6 +34552,19 @@
    "d": "Güneye ilerleyen Merina ordusu burada büyük bir direnişle karşılaşmadı; bölge zaten Merina etkisindeydi. Krallıklar 1830’ların başında bir eyalet olarak yeniden düzenlendi."
   },
   {
+   "kimlik": "m-026910",
+   "dosya": "data/devletler.js",
+   "t": "1810-04-19",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Caracas cuntası genel kaptanı görevden aldı; Genel Kaptanlık sona erdi.",
+   "b": "Caracas cuntası genel kaptanı görevden aldı; VII. Fernando adına yönetmeye başladı."
+  },
+  {
    "kimlik": "m-026919",
    "dosya": "data/devletler.js",
    "t": "1810-12-03",
@@ -34475,6 +34806,22 @@
    ],
    "eski_b": "Moultrie Creek Antlaşması: Seminoller orta Florida'da 4 milyon dönümlük bölgeye yerleştirildi (18 Eylül 1823).",
    "b": "Moultrie Creek Antlaşması: Seminoller orta Florida'da 4 milyon akrelik bölgeye yerleştirildi (18 Eylül 1823)."
+  },
+  {
+   "kimlik": "m-027158",
+   "dosya": "data/devletler.js",
+   "t": "1823-11-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_t": "1823-10-09",
+   "eski_b": "Son kralcı kuvvetler Puerto Cabello'da teslim oldu",
+   "b": "Son kralcı garnizon Puerto Cabello’da teslim oldu",
+   "d": "Páez’in adamları 7 Kasım gecesi bataklıktan geçip kente girdi. San Felipe kalesine önerilen teslim şartları 10 Kasım’da kabul edildi; İspanyol askerleri 15 Kasım’da Küba’ya gönderildi."
   },
   {
    "kimlik": "m-027188",
@@ -35871,6 +36218,32 @@
    "yer": "Jaluit (Jabor), Majuro, Kwajalein"
   },
   {
+   "kimlik": "m-028252",
+   "dosya": "data/devletler.js",
+   "t": "1885-11-14",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Bulgaristan'ın Doğu Rumeli'yi birleştirmesinin ardından Sırbistan Bulgaristan'a savaş açtı (14-28 Kasım 1885); Sırp ordusu Slivnitsa'da yenildi.",
+   "b": "Bulgaristan'ın Doğu Rumeli'yi birleştirmesinin ardından Sırbistan Bulgaristan'a savaş açtı"
+  },
+  {
+   "kimlik": "m-028254",
+   "dosya": "data/devletler.js",
+   "t": "1885-11-14",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Sırbistan'ın saldırısıyla Sırp-Bulgar Savaşı başladı (14-28 Kasım 1885); Bulgaristan iki haftada kazandı.",
+   "b": "Sırbistan'ın saldırısıyla Sırp-Bulgar Savaşı başladı (14-28 Kasım 1885)"
+  },
+  {
    "kimlik": "m-028258",
    "dosya": "data/devletler.js",
    "t": "1886-03-28",
@@ -36366,6 +36739,18 @@
    "yer": "Yukarı Fildişi Sahili"
   },
   {
+   "kimlik": "m-028564",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1898-12-10",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yer": "Baracoa, Santiago de Cuba, Havana (La Habana), Camagüey bölgesi (Taino), Bayamo, Trinidad (Küba), Matanzas (Küba), Cienfuegos, Santa Clara (Küba), Sancti Spíritus, San Juan, Hagåtña (Guam)"
+  },
+  {
    "kimlik": "m-028578",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1902-01-01",
@@ -36516,6 +36901,18 @@
    ],
    "eski_b": "İlk federal genel seçim yapıldı; Edmund Barton'ın Koruyucu partisi İşçi Partisi desteğiyle hükümeti kurdu (Stuart Macintyre, 'A Concise History of Australia')",
    "b": "Avustralya'da ilk federal genel seçim yapıldı."
+  },
+  {
+   "kimlik": "m-028661",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1902-05-20",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yer": "Baracoa, Santiago de Cuba, Havana (La Habana), Camagüey bölgesi (Taino), Bayamo, Trinidad (Küba), Matanzas (Küba), Cienfuegos, Santa Clara (Küba), Sancti Spíritus"
   },
   {
    "kimlik": "m-028670",
@@ -36764,6 +37161,20 @@
    "eski_b": "13. Dalai Lama Lhasa'ya döndü; Tibet fiilen bağımsız, Moğolistan'la karşılıklı bağımsızlık tanındı",
    "b": "13. Dalay Lama Lhasa'ya döndü",
    "d": "24 Haziran 1912'de Darjeeling'den yola çıkan 13. Dalay Lama 17 Ocak 1913'te Lhasa'ya ulaştı. Tibet 1913 başında bağımsızlığını ilan etti."
+  },
+  {
+   "kimlik": "m-028831",
+   "dosya": "data/devletler.js",
+   "t": "1912-11-24",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_t": "1912-11-11",
+   "eski_b": "Balkan Savaşları sonrası Sisam Yunanistan'a katılır.",
+   "b": "Sisam meclisi Yunanistan'la birleştiğini ilan eder."
   },
   {
    "kimlik": "m-028845",
@@ -37649,16 +38060,17 @@
   {
    "kimlik": "m-030303",
    "dosya": "data/devletler.js",
-   "t": "1956-01-01",
+   "t": "1956-06-01",
    "alanlar": [
     "gun"
    ],
    "dal": [
+    "TOPLU-KURAL-0101",
     "IKIZ-0101",
     "ZAYIF-KAYNAK-0101"
    ],
    "eski_t": "1956-07-05",
-   "gun": "1956 (Haziran 1956 sonrası)"
+   "gun": "1956 yazı (Haziran’dan sonra)"
   },
   {
    "kimlik": "m-030316",
@@ -38001,6 +38413,19 @@
    "b": "1967'de yürürlüğe giren cumhuriyet anayasasıyla geleneksel krallıklar kaldırılır."
   },
   {
+   "kimlik": "m-030741",
+   "dosya": "data/devletler.js",
+   "t": "1967-06-05",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Altı Gün Savaşı başladı; İsrail Sina, Gazze, Batı Şeria, Doğu Kudüs ve Golan'ı ele geçirdi (5-10 Haziran).",
+   "b": "Altı Gün Savaşı başladı (5-10 Haziran 1967)"
+  },
+  {
    "kimlik": "m-030750",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1967-08-09",
@@ -38218,6 +38643,19 @@
    "d": "Angola 11 Kasım 1975'te bağımsız olurken MPLA Luanda'da Angola Halk Cumhuriyeti'ni ilan etti. Aynı gün FNLA önderi Roberto Ambriz'de Angola Demokratik Halk Cumhuriyeti'ni duyurdu; FNLA ile UNITA'nın ortak konseyi Huambo'yu merkez aldı.",
    "gun": "11 Kasım 1975",
    "yer": "Huambo (Wambu), Bailundo, Kuito (Bié)"
+  },
+  {
+   "kimlik": "m-031001",
+   "dosya": "data/devletler.js",
+   "t": "1975-11-11",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "eski_b": "Angola'nın bağımsızlığıyla Afrika sömürgelerinin kaybı tamamlanmaya yakın; Portekiz yönetimi çekildi.",
+   "b": "Angola bağımsız oldu; Portekiz yönetimi çekildi"
   },
   {
    "kimlik": "m-031019",
@@ -39850,10 +40288,11 @@
     "yer"
    ],
    "dal": [
+    "TOPLU-KURAL-0101",
     "BATI-0101"
    ],
-   "d": "İngiltere ile Birleşik Hollanda Prensliği’nin imzaladığı sözleşmeyle İngiltere, 1803 başında Hollanda’nın elinde olan sömürgelerin çoğunu geri vermeyi kabul etti; Surinam da bunların arasındaydı. Kap Kolonisi ile Güney Amerika’daki Demerara, Essequibo ve Berbice ise İngiltere’de kaldı.",
-   "yer": "Londra, Kap (Cape Town), Stellenbosch, Svellendam, Graaff-Reinet, Georgetown (Stabroek), New Amsterdam (Berbice), Kyk-over-al (Essequibo), Willemstad"
+   "d": "İngiltere ile Birleşik Hollanda Prensliği’nin imzaladığı sözleşmeyle İngiltere, 1803 başında Hollanda’nın elinde olan sömürgelerin çoğunu geri vermeyi kabul etti; Surinam da bunların arasındaydı. Kap Kolonisi ile Güney Amerika’daki Demerara, Essequibo ve Berbice ise İngiltere’de kaldı. Hindistan’ın Malabar kıyısındaki Koçin ile ona bağlı yerler de Bangka adası karşılığında Britanya’da kaldı.",
+   "yer": "Londra, Kap (Cape Town), Stellenbosch, Svellendam, Graaff-Reinet, Georgetown (Stabroek), New Amsterdam (Berbice), Kyk-over-al (Essequibo), Willemstad, Koçin (Kochi), Kolam"
   },
   {
    "kimlik": "m-038984",
@@ -43293,11 +43732,13 @@
    "dosya": "data/kronoloji_sinir_balkan2_3012.js",
    "t": "1916-02-28",
    "alanlar": [
+    "d",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "TOPLU-KURAL-0101"
    ],
+   "d": "Sırplar çekildikten ve İtalyanlar Draç'ı boşalttıktan sonra Avusturya-Macaristan kuvvetleri 28 Şubat 1916'da şehre vardı. Kuzey ve Orta Arnavutluk böylece Avusturya-Macaristan işgali altındaydı.",
    "yer": "Draç, Tiran"
   },
   {
@@ -43491,6 +43932,18 @@
    ],
    "eski_b": "Patras zaferinden sonra Osmanlılar Mistra'yı boşalttı",
    "b": "Patras zaferinden sonra Osmanlılar Mistra'dan çekilmeye başladı"
+  },
+  {
+   "kimlik": "m-942001",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1821-07-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "Adams–Onís Antlaşması'nın onayından sonra Doğu Florida'da İspanyol bayrağı 10 Temmuz 1821'de indirildi."
   },
   {
    "kimlik": "m-943179",
@@ -46946,6 +47399,18 @@
    "d": "Karenni temsilcileri Eylül 1947'de Kurucu Meclis'e katılınca Karenni eyaleti kuruldu. Birmanya 4 Ocak 1948'de bağımsız olunca eyalet birliğin parçası oldu; yerel beylerin özerkliği ve on yıl sonra ayrılma hakkı güvenceye alındı."
   },
   {
+   "kimlik": "m-967005",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1469-05-31",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yer": "Breslau, Liegnitz, Zittau"
+  },
+  {
    "kimlik": "m-967008",
    "dosya": "data/olaylar_p0057.js",
    "t": "1920-07-26",
@@ -47263,6 +47728,46 @@
    "d": "Sifnos, Termiye, Kimolos ve Folegandros'u Osmanlı'ya haraç ödeyerek yöneten Angelo Gozzadini'nin küçük beyliği 1617'de kaldırıldı. Böylece Ege'deki son Latin hanedanı da sona erdi.",
    "gun": "1617",
    "yer": "Sifnos (Yavuzca), Termiye (Kythnos), Kimolos (Argentiera), Folegandros"
+  },
+  {
+   "kimlik": "m-970232",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1916-07-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "13. Kolordu İran harekâtında Kirmanşah'ı denetim altına aldı. Ruslar 28 Haziran’da Kerend’den, 30 Haziran gecesi Kirmanşah’tan çekilmişti. Aynı günlerde bir Osmanlı birliği Sine’ye girdi.",
+   "yer": "Kirmanşah, Kerend-e Gharb, Senendec (Sine), Kasr-ı Şîrîn"
+  },
+  {
+   "kimlik": "m-970233",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1916-08-10",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "13. Kolordu Rus kuvvetlerini geri atarak Hemedan'a girdi. Aynı gün Osmanlı birlikleri Bîcâr’da da göründü.",
+   "yer": "Hemedan, Bîcâr"
+  },
+  {
+   "kimlik": "m-970238",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1918-11-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "d": "Mondros Mütarekesi uyarınca 11. Kafkas Fırkası Tebriz'i tahliye etti."
   },
   {
    "kimlik": "m-970301",
@@ -47695,6 +48200,836 @@
    "d": "Kızıl Ordu ağır çarpışmalardan sonra 24 Ekim 1944'te Suwałki'nin güneyindeki Augustów'u aldı. Augustów ilçesinin kuzeybatısı Ocak 1945 taarruzuna dek Almanların elinde kaldı.",
    "gun": "24 Ekim 1944",
    "yer": "Augustów, Suwałki"
+  },
+  {
+   "kimlik": "m-972800",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1495-07-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Fransızlar Napoli’den çıkarıldı; II. Ferrante şehre döndü",
+   "d": "Kral II. Ferrante (Ferrandino) 7 Temmuz 1495’te Maddalena Köprüsü yakınında karaya çıktı. Aynı gün şehirde halk onun adına ayaklandı; Fransızlar Napoli’yi bırakıp Castelnuovo’ya kapandı. Kral şehri aldı, kaleler bir süre daha Fransızların elinde kaldı.",
+   "yer": "Napoli"
+  },
+  {
+   "kimlik": "m-972801",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1512-06-10",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Fransızlar Milano’yu İsviçre askerine bıraktı",
+   "d": "Nisan 1500’den beri Fransızların elinde olan Milano 10 Haziran 1512’de İsviçre birliklerine teslim edildi. Şehir aynı yılın 29 Aralık’ında Sforza hanedanından Dük Massimiliano’ya geçti.",
+   "yer": "Milano, Como, Legnano, Pavia, Novara"
+  },
+  {
+   "kimlik": "m-972802",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1502-06-22",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Cesare Borgia Urbino’yu aldı",
+   "d": "Dükten Camerino seferi için yardım alan Cesare Borgia Cagli’yi tutup Urbino’ya yöneldi. Dük Guidobaldo 21 Haziran gecesi kaçtı, Borgia ertesi gün şehre yerleşti.",
+   "yer": "Urbino"
+  },
+  {
+   "kimlik": "m-972803",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1503-08-22",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Urbino yeniden Montefeltro dükünün oldu",
+   "d": "Papa VI. Alexander’ın 18 Ağustos 1503’teki ölümü duyulunca Urbino halkı 22 Ağustos’ta silaha sarıldı; Cesare Borgia’nın valisi kaçtı. Dük Guidobaldo sürgünden dönüp 28 Ağustos’ta şehre girdi ve dukalığı 1508’deki ölümüne kadar elinde tuttu.",
+   "gun": "22 Ağustos 1503",
+   "yer": "Urbino"
+  },
+  {
+   "kimlik": "m-972804",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1717-09-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İspanya Sardinya’yı Avusturya’dan aldı",
+   "d": "Kardinal Alberoni’nin yönettiği İspanya, Türklere karşı sefer için söz verilen donanmayı Sardinya’ya gönderdi. Donanma 29 Temmuz 1717’de Barselona’dan ayrıldı; ada eylül başında bütünüyle İspanyolların elindeydi. 1720’de Savoya’ya bırakıldı.",
+   "gun": "Eylül 1717 başı",
+   "yer": "Kalyari, Sasari, Oristano, Alghero"
+  },
+  {
+   "kimlik": "m-972805",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1706-09-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Avusturya ordusu Milano’yu aldı",
+   "d": "İspanya Veraset Savaşı’nda Torino önündeki zaferden sonra Prens Eugen 24 Eylül 1706’da Milano kapılarına ulaştı. Son İspanyol valisi Vaudémont prensi görevini bırakıp gitti; şehrin yönetimi yerel makamlara kaldı. Milano böylece İspanya’dan Avusturya’ya geçti; devir 1714 Rastatt Antlaşması’yla kesinleşti.",
+   "yer": "Milano"
+  },
+  {
+   "kimlik": "m-972806",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1800-10-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "San Ildefonso: İspanya Louisiana’yı gizlice Fransa’ya bıraktı",
+   "d": "İspanya, Parma düküne İtalya’da bir krallık verilmesi karşılığında Louisiana’yı Fransa’ya geri vermeyi üstlendi; devir, bu koşullar yerine geldikten altı ay sonra yapılacaktı. Antlaşma 1 Ekim 1800’de San Ildefonso’da imzalandı ve gizli tutuldu. İspanyol görevliler New Orleans’ın yönetimini ancak 30 Kasım 1803’te bıraktı.",
+   "yer": "New Orleans, Natchitoches, St. Louis, Ste. Genevieve"
+  },
+  {
+   "kimlik": "m-972807",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-05-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Paris Antlaşması: Fransa Malta ile Mauritius’u İngiltere’ye bıraktı",
+   "d": "Antlaşmanın yedinci maddesi Malta’yı ve bağlı adaları tam egemenlikle Britanya kralına verdi. Sekizinci madde Hint Okyanusu’ndaki Île de France’ı (Mauritius), Rodrigues ve Seyşeller’le birlikte İngiltere’ye bıraktı. İngilizler Malta’yı 1800’den, Mauritius’u 1810’dan beri ellerinde tutuyordu.",
+   "yer": "Malta, Mdina, Gozo, Port Louis, Mahébourg, Port Mathurin"
+  },
+  {
+   "kimlik": "m-972808",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1839-08-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İngiliz ordusu Şah Şücâ’yı Kâbil’de tahta çıkardı",
+   "d": "Keane’in ordusu 23 Temmuz’da Gazne’yi aldı ve 6 Ağustos’ta Kâbil önünde konakladı. Ertesi gün Şah Şücâ kente girdi ve İngiliz süngülerinin gölgesinde atalarının tahtına oturdu. Ordunun bir bölümü çekildi, güçlü garnizonlar kaldı.",
+   "yer": "Kâbil, Bagram, Gazne"
+  },
+  {
+   "kimlik": "m-972809",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1842-01-13",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Kâbil’den çekilen İngiliz garnizonu yok edildi",
+   "d": "Kâbil 1841 sonunda ayaklandı; İngiliz elçisi Macnaghten öldürüldü. Çekilen garnizon Kâbil ile Celâlâbâd arasında Gılzaylarca yok edildi. Ağır yaralı hekim Brydon 13 Ocak’ta Celâlâbâd’a ulaştı.",
+   "yer": "Kâbil, Bagram"
+  },
+  {
+   "kimlik": "m-972810",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1879-10-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İngiliz ordusu Kâbil’i işgal etti",
+   "d": "Kâbil’deki İngiliz elçisi Cavagnari ile yanındakilerin öldürülmesi üzerine General Roberts kente yürüdü. 12 Ekim’de Bâlâhisar törenle işgal edildi ve sıkıyönetim ilan edildi. Emîr Yâkub Han aynı sabah tahttan çekileceğini bildirdi.",
+   "yer": "Kâbil, Bagram"
+  },
+  {
+   "kimlik": "m-972811",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1880-08-11",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İngilizler Kâbil’i Emîr Abdurrahman’a bırakıp çekildi",
+   "d": "11 Ağustos sabahı İngiliz komutanı, Şîrpûr ordugâhının kapısında Abdurrahman’ı karşıladı ve on aydır elinde tuttuğu başkenti ona teslim etti. İngiliz tümeni aynı gün Hindistan’a doğru yola çıktı.",
+   "yer": "Kâbil, Bagram"
+  },
+  {
+   "kimlik": "m-972812",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1860-03-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Torino Antlaşması: Savoya ile Nice Fransa’ya bırakıldı",
+   "d": "Sardinya kralı, Savoya ile Nice çevresinin Fransa’ya katılmasına razı oldu. Antlaşma bunun halkın iradesine baskı yapılmadan gerçekleşeceğini yazıyordu; oylamalar nisanda yapıldı, topraklar 14 Haziran’da teslim edildi.",
+   "yer": "Chambéry, Nice, Annemasse, Thonon, Bourg-Saint-Maurice"
+  },
+  {
+   "kimlik": "m-972813",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1859-11-10",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Zürih Barışı: Avusturya Lombardiya’dan vazgeçti",
+   "d": "Avusturya 10 Kasım 1859’daki Zürih Barışı’yla Lombardiya’yı yitirdi; Mantova ise Lombardiya’dan ayrıldı. Lombardiya’sız kalan Lombardiya-Venedik Krallığı, 1866’da Venedik yöresinin de İtalya’ya katılmasıyla sona erdi.",
+   "yer": "Milano, Bergamo, Brescia, Cremona, Como, Pavia, Sondrio, Chiavenna, Bormio, Legnano"
+  },
+  {
+   "kimlik": "m-972814",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1916-08-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Danimarka Batı Hint Adaları’nı Amerika Birleşik Devletleri’ne sattı",
+   "d": "Sözleşme 4 Ağustos 1916’da New York’ta imzalandı; onay belgeleri 17 Ocak 1917’de değişildi. Charlotte Amalie ile Christiansted’in bulunduğu adalar 31 Mart 1917’de teslim edildi.",
+   "yer": "Charlotte Amalie, Christiansted"
+  },
+  {
+   "kimlik": "m-972815",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1862-06-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Saygon Antlaşması: Vietnam üç güney vilayetini Fransa’ya bıraktı",
+   "d": "Vietnam, 5 Haziran 1862’de Amiral Bonard’ın dayattığı antlaşmayla Saygon, My Tho ve Biên Hòa vilayetlerini Fransa’ya bıraktı ve Hristiyanlara ibadet serbestliği tanıdı. Saygon 1859’dan beri Fransız işgalindeydi. Sefere katılan İspanya ile Fransa’nın savaş giderleri için on yılda dört milyon dolar tazminat ödemeyi de kabul etti.",
+   "yer": "Saygon"
+  },
+  {
+   "kimlik": "m-972816",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1803-04-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Louisiana Satın Alma Antlaşması — Fransa Mississippi'nin batısını ABD'ye sattı",
+   "d": "Jefferson, Monroe'yu New Orleans ile Batı Florida'yı en çok 10 milyon dolara satın almaya çalışması için Fransa'ya göndermişti. Louisiana planlarından vazgeçen Napolyon ise bölgenin tamamını 15 milyon dolara önerdi. Satış antlaşması Paris'te 30 Nisan 1803 tarihiyle imzalandı.",
+   "yer": "New Orleans, St. Louis, Ste. Genevieve, Natchitoches, Spiro"
+  },
+  {
+   "kimlik": "m-972817",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-01-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Rus ordusu Tebriz’i geri aldı",
+   "d": "Osmanlı yanlısı gönüllüler ve Kürt birlikleri 14 Ocak’ta savunmasız Tebriz’e girmişti. General Çernozubov Culfa’dan yürüdü, 26-28 Ocak’ta Sâfiyân’da karşısına çıkanları dağıttı ve 30 Ocak’ta kenti aldı. Hoy’u da başka bir Rus birliği tuttu.",
+   "yer": "Tebriz, Hoy"
+  },
+  {
+   "kimlik": "m-972818",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-05-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Halil Bey Dilman’da Ruslara yenildi, Urmiye seferi sonuçsuz kaldı",
+   "d": "Halil Bey nisan ortasında Urmiye’de göründü ve 29 Nisan’da Dilman’ı aldı. 1 Mayıs’ta 10.000 piyadeyle saldırdı ama Rus hattını kıramadı; 1-2 Mayıs gecesi sınırın ötesine çekildi. Ruslar Dilman’a yeniden girdi.",
+   "yer": "Selmâs (Dilman), Urmiye"
+  },
+  {
+   "kimlik": "m-972819",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-06-02",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Rus birlikleri Urmiye’yi işgal etti",
+   "d": "Dilman savaşından sonra Rus süvarisi Tebriz’den Dilman’a, oradan Sâvücbulak’a ilerledi. Urmiye 2 Haziran’da işgal edildi.",
+   "yer": "Urmiye"
+  },
+  {
+   "kimlik": "m-972820",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-08-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İngilizler Buşehr’i işgal etti",
+   "d": "Temmuz ortasında aşiretler Buşehr’deki İngiliz birliğine saldırmıştı. İran hükûmetinin önlem almadığını ileri süren İngiltere, 8 Ağustos’ta kente ve yönetimine el koydu. Çevredeki Dilvar köyü yıkıldı; çatışmalar 9 Eylül’e kadar sürdü.",
+   "yer": "Buşehr"
+  },
+  {
+   "kimlik": "m-972821",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-11-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "General Baratov’un Rus kolordusu Enzeli’ye çıktı",
+   "d": "Baratov, Tahran’ı işgal etmeden Alman ve Osmanlı yanlısı gruplardan yalıtmakla görevliydi. 1 Aralık’ta bir Kazak tümeni Kazvin’de, öncüleri Tahran yakınındaki Kerec’teydi.",
+   "yer": "Bender Enzeli, Kazvin"
+  },
+  {
+   "kimlik": "m-972822",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-12-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Ruslar Hemedan’dan sonra Kum’u da aldı",
+   "d": "Baratov 3 Aralık’ta Hemedan üzerine bir tugay gönderdi; kent kısa bir çatışmadan sonra düştü. Bir hafta sonra Kum’a yürüyen Kazaklar 20 Aralık’ta kente savaşmadan girdi.",
+   "yer": "Kum, Hemedan"
+  },
+  {
+   "kimlik": "m-972823",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1916-02-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Ruslar Kirmanşah’ı aldı",
+   "d": "Baratov’un birlikleri 22 Şubat’ta Sine’de Osmanlı piyadesini yendi ve 26 Şubat’ta Kirmanşah’a girdi. Birkaç gün sonra Kâşân da alındı, Bîcâr’a Kazaklar gönderildi. Martta bir Rus kolu Isfahan’a girdi.",
+   "yer": "Kirmanşah, Senendec (Sine), Kâşân, Bîcâr, Isfahan"
+  },
+  {
+   "kimlik": "m-972824",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1916-04-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Ruslar Kerend’i alıp Kasr-ı Şîrîn’e ilerledi",
+   "d": "Kerend’de toplanan Osmanlı birliği 29 Nisan’da geri atıldı. Baratov dört gün sonra Kasr-ı Şîrîn’e vardı; Kûtülamâre’deki İngiliz ordusu ise çoktan teslim olmaya karar vermişti.",
+   "yer": "Kerend-e Gharb, Kasr-ı Şîrîn"
+  },
+  {
+   "kimlik": "m-972825",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1917-03-31",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Osmanlı 13. Kolordusu İran’dan Kasr-ı Şîrîn’e çekildi",
+   "d": "Bağdat’ın düşmesiyle geri çekilen kolorduyu Ruslar Kirmanşah yolundan izledi. Kolordu Paytak geçidindeki savunmadan sonra 31 Mart’ta Kasr-ı Şîrîn’e vardı; 2 Nisan’da Rus süvarisi Kızılrıbat’ta İngilizlerle buluştu. Rus birlikleri Sine’yi de almıştı.",
+   "yer": "Kasr-ı Şîrîn, Kerend-e Gharb, Senendec (Sine)"
+  },
+  {
+   "kimlik": "m-972826",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1917-11-07",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Devrim İran’daki Rus ordusunu çözdü",
+   "d": "Rus birlikleri eylül ve ekimde hâlâ Kirmanşah ile Hazar arasındaki yolun güvenliğini sağlıyor, Tebriz ile Urmiye arasını tutuyordu; ancak disiplin çökmüştü. Devrimden sonra, 1917-18 kışında askerler silahlarını Osmanlılara satıp yağma ederek kuzeye çekildi.",
+   "gun": "Kasım 1917",
+   "yer": "Tebriz, Urmiye, Hoy, Selmâs (Dilman), Kazvin, Bender Enzeli, Hemedan, Kirmanşah, Senendec (Sine)"
+  },
+  {
+   "kimlik": "m-972827",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1918-03-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İngiliz birlikleri Kirmanşah’a girdi",
+   "d": "Hazar yolunu tutmak isteyen İngilizler 16 Mart’ta Kerend’e, 24 Mart’ta Kirmanşah’a ulaştı. Son Ruslar 29 Mart’ta Hemedan’dan ayrılınca oraya da İngiliz askeri getirildi.",
+   "yer": "Kirmanşah, Kerend-e Gharb, Hemedan"
+  },
+  {
+   "kimlik": "m-972828",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1918-06-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İngilizler Küçük Han’ın kuvvetlerini dağıtıp Enzeli yolunu açtı",
+   "d": "Dunsterville karargâhını Kazvin’e kurdu. Biçerahov’un Kazaklarıyla birlikte 8 Haziran’da Cengelîleri dağıttı ve birkaç gün sonra Enzeli’ye girdi. Temmuzda Reşt’e de garnizon kondu.",
+   "yer": "Bender Enzeli, Kazvin, Reşt"
+  },
+  {
+   "kimlik": "m-972829",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1920-05-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Bolşevik filosu Enzeli’yi topa tuttu, İngilizler çekildi",
+   "d": "Denikin’in Hazar filosu nisanda Enzeli’ye sığınmıştı. Mayısta on üç gemilik Bolşevik filosu limanı topa tuttu; 500 kişilik İngiliz birliği önce Reşt’e, sonra Kazvin’e çekildi.",
+   "gun": "Mayıs 1920",
+   "yer": "Bender Enzeli, Reşt"
+  },
+  {
+   "kimlik": "m-972830",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1921-03-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İngiltere Kuzeybatı İran’daki birliğini çekmeyi kararlaştırdı",
+   "d": "Kuzeybatı İran’daki İngiliz birliği Mart 1921’de Bağdat’tan gelen ana yolu hâlâ açık tutuyordu. Birliğin ilkbaharda çekilmesine karar verilmişti.",
+   "gun": "Mart 1921",
+   "yer": "Kazvin, Hemedan, Kirmanşah, Kerend-e Gharb"
+  },
+  {
+   "kimlik": "m-972831",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1916-08-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Bulgar ordusu Doğu Makedonya’yı işgal etti",
+   "d": "Bulgarlar 18 Ağustos’ta Yunan hükûmetinin rızasıyla Doğu Makedonya’ya girdi. 24 Ağustos’ta Pravişte’yi işgal ettiler ve Kavala’nın kuzey istihkâmlarını teslim aldılar. Serez ile Drama da ellerine geçti; Kavala 12 Eylül’de bütünüyle işgal edildi.",
+   "yer": "Serez, Drama, Praviște (Eleftheroupoli), Kavala"
+  },
+  {
+   "kimlik": "m-972832",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1920-08-10",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Batı Trakya antlaşmayla Yunanistan’a devredildi",
+   "d": "Bulgaristan Neuilly Antlaşması’yla bölgedeki haklarını Başlıca Müttefik Devletlere bırakmıştı. Britanya, Fransa, İtalya ve Japonya bu hakları 10 Ağustos 1920’de Sevr’de imzalanan ayrı bir antlaşmayla Yunanistan’a devretti. Antlaşma Dedeağaç limanında bir serbest bölge de öngörüyordu.",
+   "yer": "Çirmen, Dimetoka, Ferecik (Feres), Gümülcine, Orestiada (Kumçiftliği), Sofulu (Soufli), Dedeağaç (Alexandroupoli), İskeçe, Stérna, Távri"
+  },
+  {
+   "kimlik": "m-972833",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1969-01-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İspanya ile Fas Ifni antlaşmasını imzaladı",
+   "d": "Fes’te imzalanan antlaşmayla İspanya, Tetuan Antlaşması’nın 8. maddesine dayanarak elinde tuttuğu Ifni’yi Fas’a geri verdi. Antlaşma 13 Mayıs 1969’da yürürlüğe girdi.",
+   "yer": "Îfnî (Sîdî İfnî)"
+  },
+  {
+   "kimlik": "m-972834",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1846-07-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "ABD donanması Monterey’i aldı; Kaliforniya’nın işgali başladı",
+   "d": "Sloat’ın birliği Monterey’de karaya çıkıp gümrük binasına ABD bayrağını çekti. Montgomery 9 Temmuz’da San Francisco’yu aldı; 11 Temmuz’da Sutter kalesine, 29 Temmuz’da San Diego’ya bayrak çekildi.",
+   "yer": "Monterey (Alta California), San Francisco (Misyon San Francisco de Asís), Sutter's Fort (Sacramento), San Diego (Misyon San Diego de Alcalá)"
+  },
+  {
+   "kimlik": "m-972835",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1846-08-13",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "ABD birlikleri Los Angeles’a girdi",
+   "d": "Stockton’ın denizcileri ile San Diego’dan gelen Frémont kent dışında buluştu. Birleşik kuvvet 13 Ağustos’ta Kaliforniya’nın başkentine direnişsiz girip bayrağını çekti.",
+   "yer": "Los Ángeles (El Pueblo)"
+  },
+  {
+   "kimlik": "m-972836",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1846-08-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "General Kearny Santa Fe’ye girdi: Yeni Meksika ABD işgalinde",
+   "d": "Vali Armijo’nun çekilmesi üzerine ABD birliği Santa Fe’ye kurşun atılmadan girdi. Kearny eylülde ırmak boyunca güneye, Tomé’ye kadar yürüdü ve düşmanlık belirtisi görmedi.",
+   "yer": "Santa Fe, Albuquerque, Taos Pueblo, Las Vegas (Yeni Meksika)"
+  },
+  {
+   "kimlik": "m-972837",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1846-09-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Los Angeles’taki ABD garnizonu ayaklanma üzerine çekildi",
+   "d": "Flores’in önderliğindeki ayaklanmada Gillespie’nin küçük garnizonu teslim şartlarını kabul edip San Pedro’ya yürüdü ve ekim başında gemiye bindi.",
+   "yer": "Los Ángeles (El Pueblo)"
+  },
+  {
+   "kimlik": "m-972838",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1847-01-10",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "ABD birlikleri Los Angeles’ı geri aldı",
+   "d": "Stockton ile Kearny’nin kuvvetleri ocakta kente bayraklarla ve bandoyla girdi. 13 Ocak’ta Cahuenga’da imzalanan teslim şartlarıyla Kaliforniya’daki direniş sona erdi.",
+   "gun": "Ocak 1847",
+   "yer": "Los Ángeles (El Pueblo)"
+  },
+  {
+   "kimlik": "m-972839",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1913-03-15",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Yunan birlikleri Sisam’ı işgal etti",
+   "d": "Ada meclisi dört ay önce Yunanistan’la birleştiğini ilan etmişti. Bir Yunan kuvveti 15 Mart 1913’te Sisam’ı resmen teslim aldı. Yunan egemenliği 1923’te Lozan Antlaşması’yla teyit edildi.",
+   "yer": "Sisam"
+  },
+  {
+   "kimlik": "m-972840",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1718-07-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İspanyol ordusu Palermo’yu aldı",
+   "d": "İspanya’nın seferi kuvveti Palermo’nun on iki mil doğusunda karaya çıktı. Savoya valisi Maffei kenti boşalttı, iç kale ancak göstermelik direndi. Büyük şehirlerin halkı kapılarını valiye kapatıp İspanyolları destekledi.",
+   "yer": "Palermo, Misilmeri"
+  },
+  {
+   "kimlik": "m-972841",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1718-09-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Messina iç kalesi İspanyollara teslim oldu",
+   "d": "Kuşatma sürerken İngiliz donanması ağustosta İspanyol filosunu Passaro Burnu’nda dağıtmıştı; iç kaleye Napoli’den asker de gönderildi. Kale yine de 29 Eylül 1718’de teslim oldu. Sicilya’da yalnız Siraküza, Trapani ve Milazzo İspanyolların dışında kaldı.",
+   "yer": "Messina, Katanya, Taormina, Lentini, Agrigento, Gela, Mazara del Vallo"
+  },
+  {
+   "kimlik": "m-972842",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1719-10-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Messina iç kalesi imparatorluk ordusuna teslim oldu",
+   "d": "Avusturya birlikleri kenti yazın almış, iç kaleyi aylarca kuşatmıştı. İspanyol komutanı son hücumu püskürttükten bir gün sonra, 18 Ekim 1719’da şartlarla teslim oldu. Garnizon 21 Ekim’de çıkıp deniz yoluyla Augusta’ya taşındı.",
+   "yer": "Messina"
+  },
+  {
+   "kimlik": "m-972843",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1719-11-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İmparatorluk birlikleri Trapani’ye çıkıp Mazara’yı aldı",
+   "d": "Messina’nın düşüşünden sonra 7.000 piyade ve 500 atlı 23 Kasım 1719’da gemilere bindi ve üç günde Trapani’ye vardı. Oradan çevreye yayılan birlikler Marsala ile Mazara’yı imparatora boyun eğdirdi.",
+   "yer": "Mazara del Vallo, Trapani"
+  },
+  {
+   "kimlik": "m-972844",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1720-05-10",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İspanyollar Palermo’yu teslim etti",
+   "d": "İki taraf mayıs başında ateşkes yapıp Sicilya ile Sardinya’nın boşaltılmasını kararlaştırdı. İmparatorluk askerleri 10 Mayıs 1720’de Palermo’yu teslim aldı. İspanyol ordusu Termini’ye çekildi ve yaz boyunca Barselona’ya taşındı.",
+   "yer": "Palermo, Misilmeri, Agrigento, Gela"
+  },
+  {
+   "kimlik": "m-972845",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1969-06-30",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "İspanyol idaresi Ifni’den çekildi",
+   "d": "4 Ocak’ta imzalanan antlaşma 13 Mayıs 1969’da yürürlüğe girmiş, yetkilerin üç ay içinde devredilmesini öngörmüştü. İspanya Ifni’yi bu süre içinde Fas’a teslim etti.",
+   "gun": "1969 ortası",
+   "yer": "Îfnî (Sîdî İfnî)"
+  },
+  {
+   "kimlik": "m-972846",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1842-03-06",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Gazne’deki İngiliz garnizonu teslim oldu",
+   "d": "Kışın kuşatılan garnizon susuz kaldı. Albay Palmer 6 Mart 1842’de, Peşaver’e güvenle gitme sözü karşılığında iç kaleyi boşalttı. Söz tutulmadı; ertesi gün başlayan saldırılarda pek çok asker öldü, İngiliz subayları silah bırakıp esir düştü.",
+   "yer": "Gazne"
+  },
+  {
+   "kimlik": "m-972847",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-03-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "yeni": true,
+   "b": "Ruslar Dilman’ı geri aldı",
+   "d": "Rus birlikleri kışın bölgeyi boşaltmış, Kürt akıncılar Urmiye çevresine yayılmıştı. General Nazarbekov 1 Mart 1915’te Dilman’ı aldı; akıncılar sınırın ötesine, Başkale yöresine çekildi.",
+   "yer": "Selmâs (Dilman)"
   },
   {
    "kimlik": "m-976004",
@@ -57935,6 +59270,13 @@
    ]
   },
   {
+   "kunye": "kuba-cumhuriyeti",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "İspanya 10 Aralık 1898'de Küba üzerindeki egemenliğinden vazgeçti; ada 20 Mayıs 1902'ye kadar ABD'nin askerî idaresinde kaldı. Cumhuriyet 19 Mayıs 1902'de resmen kuruldu."
+  },
+  {
    "kunye": "cherokee",
    "alanlar": [
     "ozet"
@@ -58034,6 +59376,13 @@
     "ozet"
    ],
    "ozet": "Buenos Aires merkezli İspanyol genel valiliği (bugünkü Arjantin, Uruguay, Paraguay, Bolivya); Peru valiliğinden ayrıldı, Buenos Aires'te 1810 Mayıs Devrimi'yle sona erdi, Yukarı Peru eyaletleri aynı yılın temmuzunda Peru'ya bağlandı."
+  },
+  {
+   "kunye": "venezuela-genel-kaptanligi",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Caracas merkezli İspanyol idarî birliği. 1777'de Venezuela eyaletleri idarî ve askerî bakımdan Yeni Granada valiliğinden ayrıldı. Caracas'ta 19 Nisan 1810'da kurulan cunta genel kaptanı görevden aldı; bağımsızlık 5 Temmuz 1811'de ilan edildi."
   },
   {
    "kunye": "tahiti",
@@ -58607,6 +59956,22 @@
     "ozet"
    ],
    "ozet": "Kral Vukašin 26 Eylül 1371'de Meriç (Çirmen) Savaşı'nda ölünce oğlu Marko, Prilep merkezli topraklarda Osmanlı'ya bağlı olarak hüküm sürdü; 17 Mayıs 1395'te Rovine'de öldü."
+  },
+  {
+   "kunye": "samos-prensligi",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "1832 fermanıyla özerk oldu, 1834'ten sonra Ortodoks beylerce yönetildi. Ada meclisi 24 Kasım 1912'de Yunanistan'la birleştiğini ilan etti, Yunan kuvveti 15 Mart 1913'te adaya girdi. Osmanlı'nın hukukî bağı 1923'te Lozan Antlaşması'yla sona erdi.",
+   "tabi": [
+    {
+     "f": "1832-12-10",
+     "t": "1923-07-24",
+     "ust": "osmanli",
+     "kaynak": "TDV sisam: «10 Aralık 1832 tarihinde Batılı büyük devletlerin baskısı altında kalan Osmanlı hükümeti Sisam adasının özerkliğini kabul etti ve burası vasal bir prenslik haline getirildi.» · bitiş: Lozan Antlaşması md. 12 (wwi.lib.byu.edu/index.php/Treaty_of_Lausanne, okundu 01.01.2027)"
+    }
+   ]
   },
   {
    "kunye": "cizre-botan",
@@ -62066,6 +63431,15 @@
    "kalan": "m-014417"
   },
   {
+   "kimlik": "m-014450",
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "t": "1803-04-30",
+   "b": "Louisiana Satın Alma Antlaşması — Fransa Mississippi'nin batısını ABD'ye sattı",
+   "kalan": "m-972816"
+  },
+  {
    "kimlik": "m-014498",
    "dal": [
     "IKIZ2-0101",
@@ -62484,13 +63858,40 @@
    "kalan": "m-015664"
   },
   {
+   "kimlik": "m-015678",
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "t": "1859-11-10",
+   "b": "Zürih Antlaşması — Lombardiya'nın Sardinya-Piyemonte'ye bırakılması",
+   "kalan": "m-972813"
+  },
+  {
+   "kimlik": "m-015689",
+   "dal": [
+    "TOPLU-KURAL-0101",
+    "ITALYA-0101"
+   ],
+   "t": "1860-03-24",
+   "b": "Torino Antlaşması — Nice ve Savoy'un Fransa'ya devri",
+   "kalan": "m-972812"
+  },
+  {
+   "kimlik": "m-015698",
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "t": "1860-06-14",
+   "b": "Savoya ve Nice'in resmen Fransa'ya teslimi",
+   "kalan": "m-015700"
+  },
+  {
    "kimlik": "m-015699",
    "dal": [
     "BIRLESIK16"
    ],
    "t": "1860-06-14",
-   "b": "Savoya ve Nice Sardinya Krallığı'ndan Fransa'ya devredilir",
-   "kalan": "m-015698"
+   "b": "Savoya ve Nice Sardinya Krallığı'ndan Fransa'ya devredilir"
   },
   {
    "kimlik": "m-015712",
@@ -62518,6 +63919,15 @@
    "t": "1861-03-17",
    "b": "İtalya Krallığı'nın ilanı",
    "kalan": "m-015732"
+  },
+  {
+   "kimlik": "m-015764",
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "t": "1862-06-05",
+   "b": "Saigon Antlaşması — Fransa Cochinchina'nın üç eyaletini aldı",
+   "kalan": "m-972815"
   },
   {
    "kimlik": "m-015825",
@@ -62983,6 +64393,7 @@
   {
    "kimlik": "m-016847",
    "dal": [
+    "TOPLU-KURAL-0101",
     "IKIZ-0101"
    ],
    "t": "1912-10-18",
@@ -63054,8 +64465,36 @@
    "kalan": "m-016899"
   },
   {
+   "kimlik": "m-016908",
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "t": "1913-05-30",
+   "b": "Londra Antlaşması — Enez-Midye hattının batısı Balkan müttefiklerine bırakıldı",
+   "kalan": "m-016907"
+  },
+  {
+   "kimlik": "m-016910",
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "t": "1913-05-30",
+   "b": "Londra Antlaşması: Midye-Enez hattının batısı Balkan müttefiklerine, Girit Yunanistan'a bırakılır",
+   "kalan": "m-016907"
+  },
+  {
+   "kimlik": "m-016912",
+   "dal": [
+    "TOPLU-KURAL-0101"
+   ],
+   "t": "1913-05-30",
+   "b": "Londra Antlaşması",
+   "kalan": "m-016907"
+  },
+  {
    "kimlik": "m-016915",
    "dal": [
+    "TOPLU-KURAL-0101",
     "IKIZ-0101"
    ],
    "t": "1913-06-29",
@@ -63300,6 +64739,7 @@
   {
    "kimlik": "m-017505",
    "dal": [
+    "TOPLU-KURAL-0101",
     "IKIZ-0101",
     "Y1912-0101"
    ],
@@ -63393,6 +64833,7 @@
   {
    "kimlik": "m-017689",
    "dal": [
+    "TOPLU-KURAL-0101",
     "IKIZ-0101"
    ],
    "t": "1922-03-15",
@@ -70853,8 +72294,7 @@
     "BIRLESIK16"
    ],
    "t": "1859-11-10",
-   "b": "Zürih Antlaşması ile Lombardiya Sardinya-Piyemonte'ye bırakıldı",
-   "kalan": "m-015678"
+   "b": "Zürih Antlaşması ile Lombardiya Sardinya-Piyemonte'ye bırakıldı"
   },
   {
    "kimlik": "m-027726",
@@ -71763,6 +73203,7 @@
   {
    "kimlik": "m-028844",
    "dal": [
+    "TOPLU-KURAL-0101",
     "IKIZ-0101"
    ],
    "t": "1913-06-29",

@@ -21,11 +21,6 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   kaynak:"TDV bulgaristan (Nazif Kuyucuklu): 'Bulgaristan 5 Ekim 1908 tarihinde bağımsızlığını ilân ettikten sonra'" },
 
 
-{ kimlik:"m-016908","toprak":true,  t:"1913-05-30", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1913-londra-enez-midye",
-  b:"Londra Antlaşması — Enez-Midye hattının batısı Balkan müttefiklerine bırakıldı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
-  etiket:["antlasma","sinir","toprak-kaybi","konu-siyasi"],
-  d:"I. Balkan Savaşı'nı bitiren Londra Antlaşması, Osmanlı'nın Enez-Midye çizgisinin batısındaki bütün Rumeli topraklarını müttefiklere bırakmasını öngördü; Edirne de bu çizginin batısında kalıyordu. Çizgi yalnız iki ucuyla tarif edilmişti. Batı Trakya'yı da alan Bulgaristan'ın yüzölçümü 111.000 km²'ye çıktı, ama müttefikler paylaşımda anlaşamadı ve hemen ardından İkinci Balkan Savaşı başladı. II. Balkan Savaşı'nda Edirne geri alındı ve sınır 29 Eylül 1913 İstanbul Antlaşması'yla yeniden çizildi.",
-  kaynak:"TDV bulgaristan: '30 Mayıs 1913 tarihinde imzalanan Londra Antlaşması' · Londra Antlaşması md. II (Wikisource neşri) · IBS No. 49 s.10", ic_not_ikiz:"IKIZ-3112: kronoloji_balkan.js 1913-05-30 «Londra Antlaşması — I. Balkan Savaşı sona erdi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 { kimlik:"m-016930", t:"1913-09-29", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1913-osm-bg-dogu",
   b:"İstanbul Antlaşması — Osmanlı-Bulgar sınırının tarifi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", yer_id:"Mustafapaşa (Svilengrad)",

@@ -3756,3 +3756,30 @@ m-005776: Gurlular; TDV «Gazneliler» (kayıttaki alıntı) yalnız Hüsrev Şa
 
 ## Ç-IKIZ2-0101-5 (Selâhaddin'in Dımaşk'ı alışı, 1 Ocak 2027)
 m-005952: TDV «Şam» (kayıttaki alıntı): yalnız yıl, 570/1174; gün 1174-01-01 yer tutucusu · m-005963: TDV «Eyyûbîler» (kayıttaki alıntı): 12 Ekim 1174 Mısır'dan hareket günü, şehre giriş günü değil. KARAR: AÇIK; giriş gününü veren kaynak okunmadı, maddeler birleştirilmedi.
+
+## Ç-TOPLUKURAL-0101-1 (Massimiliano Sforza’nın Milano’ya girişi, 1 Ocak 2027)
+Treccani «Milano»: 10 Haziran 1512 · Enciclopedia Italiana «Milano»: 1513. KARAR: AÇIK; veri 10 Haziran 1512’yi izler.
+
+## Ç-TOPLUKURAL-0101-2 (Tortosa’nın III. Karl’a geçişi, 1 Ocak 2027)
+Veri 1 Eylül 1705 · madde ve Lleida 22 Eylül 1705 (Gran Enciclopèdia Catalana, Parnell). KARAR: AÇIK, kentin kendi günü okunmalı.
+
+## Ç-TOPLUKURAL-0101-3 (Malta’da Fransız garnizonunun teslimi, 1 Ocak 2027)
+Enciclopedia Italiana: 4 Eylül 1800 · yaygın gün: 5 Eylül 1800. KARAR: AÇIK; veri 5 Eylül.
+
+## Ç-TOPLUKURAL-0101-4 (Kâşân ve Kirmanşah’ta Rus ve Osmanlı günleri, 1 Ocak 2027)
+Kâşân’ın işgali: Sykes 1915 sonu ↔ Allen-Muratoff Mart 1916 başı. Kirmanşah’ın boşaltılması: Sykes 11 Mart 1917 ↔ atlas 13 Mart 1917 (Demir). KARAR: AÇIK; veri Mart 1916 ve 13 Mart 1917.
+
+## Ç-TOPLUKURAL-0101-5 (Puerto Cabello’nun teslimi, 1 Ocak 2027)
+Eski kayıt 9 Ekim 1823 (genel ansiklopedi) · F. L. Petre, Simon Bolivar (1910), s. 273-274 (okundu): şartlar 10 Kasım’da kabul edildi, askerler 15 Kasım’da gitti. KARAR: KAPANDI, 10 Kasım 1823.
+
+## Ç-TOPLUKURAL-0101-6 (Moritanya’nın Batı Sahra’dan çekilmesi, 1 Ocak 2027)
+LoC Country Study: antlaşma 5 Ağustos 1979 · BM A/34/427-S/13503’teki antlaşma metni: 10 Ağustos 1979, çekilme kararı 14 Ağustos. KARAR: KAPANDI, 10 Ağustos (birincil belge).
+
+## Ç-TOPLUKURAL-0101-7 (Kavala’nın Bulgarlarca bütünüyle işgali, 1 Ocak 2027)
+Atlas 11 Eylül 1916 · Falls: 12 Eylül 1916. KARAR: AÇIK; bir gün fark, veri değişmedi.
+
+## Ç-TOPLUKURAL-0101-8 (Sisam’ın Yunan işgali, 1 Ocak 2027)
+TDV: 11 Kasım 1912 · W. Miller (1923, XVIII. bölüm sonu, okundu): ada meclisi 24 Kasım’da birleşme ilan etti, Yunan kuvveti 15 Mart 1913’te adayı teslim aldı. KARAR: KAPANDI; iki gün aynıdır (11 Kasım Jülyen = 24 Kasım Gregoryen). İşgal 15 Mart 1913’te başlar, hukukî son 24 Temmuz 1923.
+
+## Ç-TOPLUKURAL-0101-9 (Gazne garnizonunun iç kaleyi boşaltması, 1 Ocak 2027)
+J. W. Kaye III, s. 160: Kandehar’a gelen ilk haberde 8 Mart 1842 · aynı eser, s. 163: 6 Mart 1842 (anlatı). KARAR: KAPANDI, 6 Mart; ilk haber yerli ulaktandır.
