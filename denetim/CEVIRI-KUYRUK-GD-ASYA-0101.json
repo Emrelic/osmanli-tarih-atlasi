@@ -1,0 +1,191 @@
+{
+ "not": "DUZELT-GD-ASYA-0101: metni ya da günü değişen, yeni ve silinen maddeler; bima-sultanligi künyesinin ozet alanı da değişti; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-025818",
+   "dosya": "data/devletler.js",
+   "t": "1669-12-08",
+   "eski_t": "1669-01-01"
+  },
+  {
+   "kimlik": "m-024175",
+   "dosya": "data/devletler.js",
+   "t": "1351-03-04",
+   "eski_t": "1388-01-01"
+  },
+  {
+   "kimlik": "m-025334",
+   "dosya": "data/devletler.js",
+   "t": "1571-06-24",
+   "eski_t": "1571-01-01"
+  },
+  {
+   "kimlik": "m-008466",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1351-03-04",
+   "eski_t": "1351-01-01"
+  },
+  {
+   "kimlik": "m-995300",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1428-01-03",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995301",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1510-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995302",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1599-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995303",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1752-04-23",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995304",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1753-12-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995305",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1754-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995306",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1621-02-07",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995307",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1633-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995308",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1667-11-18",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995309",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1908-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995310",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1905-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995311",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1821-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995312",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1833-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-008468",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1351-03-04",
+   "eski_t": "1351-01-01"
+  },
+  {
+   "kimlik": "m-024446",
+   "dosya": "data/devletler.js",
+   "t": "1428-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-024930",
+   "dosya": "data/devletler.js",
+   "t": "1510-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-024931",
+   "dosya": "data/devletler.js",
+   "t": "1510-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025287",
+   "dosya": "data/devletler.js",
+   "t": "1565-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025298",
+   "dosya": "data/devletler.js",
+   "t": "1565-04-27",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025429",
+   "dosya": "data/devletler.js",
+   "t": "1595-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025549",
+   "dosya": "data/devletler.js",
+   "t": "1621-02-07",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-026249",
+   "dosya": "data/devletler.js",
+   "t": "1752-04-23",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-026360",
+   "dosya": "data/devletler.js",
+   "t": "1769-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-026745",
+   "dosya": "data/devletler.js",
+   "t": "1803-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027300",
+   "dosya": "data/devletler.js",
+   "t": "1833-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-029685",
+   "dosya": "data/devletler.js",
+   "t": "1942-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-944505",
+   "dosya": "data/devletler.js",
+   "t": "1633-01-01",
+   "silindi": true
+  }
+ ]
+}

@@ -3582,3 +3582,15 @@ Enciclopedia Italiana «Mantova» ve «Carlo I»: 20 Eylül 1631 · DBI «Carlo 
 
 ## Ç-METINC-0101-4 — Samsun, Kadı Burhâneddin'in ölümünden önce mi sonra mı alındı (1 Ocak 2027)
 Karakök (2018, s. 195, 211, okundu): Samsun 1398 baharında, Kadı Burhâneddin'in yazın ölümünden önce alındı · eski metin sonra derdi. TDV kapalı, açılamadı. KARAR: metin Karakök'e göre düzeltildi (m-009033). Samsun kırılması 1398-07-01 günündedir; okunan kaynak gün vermez, değiştirilmedi. DURUM: AÇIK.
+
+## Ç-GDASYA-0101-1 (m-995302, 1 Ocak 2027)
+Arakan'ın Pegu'yu alması: TDV arakan 1595 (kayıttaki alıntı, bu oturumda açılmadı) · Harvey 1925 s. 182-183 1599 · Hall 1981 1599. KARAR: 1599, yıl düzeyi; Hall Harvey'i kullanmış olabilir, bağımsızlığı sınanmadı.
+
+## Ç-GDASYA-0101-2 (m-039530, 1 Ocak 2027)
+Buton'un İslâm'a geçişi: Song 2013 (KEMANUSIAAN) 1491 · atlas 1542. KARAR YOK; madde değişmedi, üçüncü kaynak aranmadı.
+
+## Ç-GDASYA-0101-3 (Pagaruyung, m-995312, 1 Ocak 2027)
+Padri savaşının sonu: Ambler iç savaşı 1803-1833, Hollanda fethini 1837 · Hall 1837 (Bonjol) ve 1821-38 · LoC 1821-38. KARAR: krallığın haritadaki bitişi künyedeki 1833'te kaldı; metin 1837'yi de verir.
+
+## Ç-GDASYA-0101-4 (Lavo, m-024175, 1 Ocak 2027)
+Lavo'nun sonu: eski kayıt 1388 (dayanağı okunan metinlerde yok) · Wood 1924 s. 64 Lopburi kuruluşta Ayutthaya'da. KARAR: 1351-03-04.

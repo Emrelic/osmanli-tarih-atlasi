@@ -6197,3 +6197,25 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [x] B-METINC-0101-10: Aquileia ucu ve aquileia-patrikligi künyesinin sonu Temmuz 1420'ye (ay) alındı; dayanak Németh-Papo. KAPANDI.
 - [ ] B-METINC-0101-11: Brescia ve Mantova'nın Cisalpin Cumhuriyeti'ne geçişi EI «Cisalpina» (Giulini) göre Campoformio ile (17 Ekim 1797); kırılmalar 9 Temmuz 1797'de (m-014320). EI «Brescia» 17 Mart 1797'de kurulan şehir cumhuriyetinin birkaç ay sürdüğünü, EI «Mantova» şubat 1797 teslimini yazar, geçiş günü vermez. Maddenin metni kaynağı izler; kırılmanın günü açık; yalnız yerel metinlere bakıldı, başka kaynak denenmedi.
 - [ ] B-METINC-0101-12: Kaynağı açılamayan maddeler 1 Ocak 2027'de erişilen metinlerle okundu: m-128201 (DBI, EI), m-129401 (Smoliński), m-129402 (ADB), m-185721 (Mercier s. 16-17), m-627001/002/003 (Imperial Gazetteer, Afghanistan), m-649002 (EI «Genova»), m-940642 (Öden, Kılınç, Turan), m-966107 ve m-966108 (Çıtak, Kılınç). Açık kalan yalnız m-601002: Amasya'nın alınış yılı 1393 mü 1398 mi; TDV açılamadı.
+
+### DUZELT-GD-ASYA-0101 (1.01.2027)
+
+- [ ] B-GDASYA-0101-01 (motor): Buton adası motorun kara katmanında yok; Baubau yalnız kamera noktası, zincir hazır (MOTOR-LISTE-GD-ASYA-0101). İslâm'a geçiş yılı da çelişkili (Ç-GDASYA-0101-2).
+- [ ] B-GDASYA-0101-02 (bulunamadı): Luwu: 1905 seferinin günü ve Luwu sözleşmesi; Palopo'dan önceki merkez Malangke için koordinatı okunmuş nokta. lobo.journals.yorku.ca makaleleri denenmedi (site daha önce 403 verdi).
+- [ ] B-GDASYA-0101-03 (bulunamadı): Pagaruyung: 1821 antlaşmasının günü (arama yalnız Vikipedi verdi), 1685 antlaşması (m-025902, kaynağı yok) ve 1833 bitişinin krallığın sonu olduğunu söyleyen kaynak; Hadler (JAS) Cambridge'de kapalı, Dobbin 1977 bulunamadı.
+- [ ] B-GDASYA-0101-04 (bulunamadı): Banten Girang'ın alınışı 1526 ya da 1527 başı (m-039529, Miksic), Banten kırılması 1527-06-22; okunan Hall gün vermez, Ricklefs 1523-24 der.
+- [ ] B-GDASYA-0101-05 (bulunamadı): Sipsong Panna (1568) ve Şan beyliklerinin (1556-59, Harvey s. 165) Birmanya himayesi: başlangıç okundu, bitişi okunmadığı için künyeye tabi yazılmadı; Harvey Anaukpetlun'un (1605-28) Kenghung'u geri aldığını yazar.
+- [ ] B-GDASYA-0101-06 (motor): Banda Neira 1512-1621 veride doğru, haritada boyanmıyor.
+- [ ] B-GDASYA-0101-07 (açılamadı): Ternate (1663 sonrası) ve Tidore (1667: Hall «forced the ruler of Tidore to recognize Dutch overlordship») himayesi ile Nuku'nun 1801'i: Andaya 1993 ve Widjojo 2009 (Brill) açılmadı; künyeye tabi yazılmadı.
+- [ ] B-GDASYA-0101-08 (açılamadı): Timor iç noktaları 1769-1859: Hägerdal, Lords of the Land (açık erişim) library.oapen.org'da 500 verdi.
+- [ ] B-GDASYA-0101-09 (motor): Lan Xang 1707 bölünmesi iki ayrı boya ister.
+- [ ] B-GDASYA-0101-10 (motor): 28 Kasım 1975 Doğu Timor ilanı: dokuz gün, künye ve boya yok; Portekiz sahipliği duruyor.
+- [ ] B-GDASYA-0101-11 (denenmedi): Mangkunegaran (1757) için ayrı nokta (Wonogiri, Matesih); Hall ülkesinin yer listesini vermez.
+- [ ] B-GDASYA-0101-12 (bulunamadı): Saygon 25 Ağustos - Eylül 1945 Việt Minh denetimi: okunan LoC Fransızların şehri geri aldığı günü yazmaz; vietnam-dc künyesi 2 Eylül'de başlar.
+- [ ] B-GDASYA-0101-13 (denenmedi): Malolos Cumhuriyeti 1899: LoC (okundu) Malolos 31 Mart 1899'da düştü, başkent San Isidro'ya geçti, Kasım'da düzenli ordu dağıldı; cumhuriyetin elindeki öteki yerler aranmadı.
+- [ ] B-GDASYA-0101-14 (Emre kararı): Endonezya 1945-1949: Cumhuriyet'in fiilî denetimi (Cava ve Sumatra; 21 Temmuz 1947 ve 17 Ocak 1948 sonrası Yogyakarta bölgesi; LoC s. 44-45 okundu) işgal katmanıyla gösterilsin mi? Seçilen varsayılan: Hollanda sahipliği sürer. Öneri: gösterilsin, yaklaşık 60 nokta ister.
+- [ ] B-GDASYA-0101-15 (bulunamadı): Wetar için kaynaklı nokta (Ilwaki, GeoNames -7.93474/126.42864); okunan kitaplarda adı geçmiyor.
+- [ ] B-GDASYA-0101-16 (bulunamadı): Việt Bắc (Cao Bằng, Lạng Sơn) 1945-47 Việt Minh denetimi: LoC (okundu) Fransızların 1947 sonbaharında Çin sınırına yürüyüp bölgenin çoğunu geri aldığını yazar; yerlerin günü yok.
+- [ ] B-GDASYA-0101-17 (bulunamadı): Dien Bien Phu vadisinin 1954 öncesi sahiplik zinciri; nokta yalnız kamera için eklendi.
+- [ ] B-GDASYA-0101-18 (bulunamadı): Syriam (Philip de Brito, 1599-1613) ve 1752-1754'te Mon elinde kalan öteki Yukarı Birmanya kentleri (Pagan, Toungoo, Myingyan); yalnız Ava ve Prome okundu.
+- [ ] B-GDASYA-0101-19 (beklemede): UMIT'in GEZI-GUNEYDOGU-ASYA-UMIT-0101 listesinin son öbekleri gelmedi; gelenler 116 satırdır.
