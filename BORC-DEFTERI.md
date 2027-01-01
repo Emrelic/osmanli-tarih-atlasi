@@ -6383,7 +6383,7 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-HAVVABOSLUK-0101-3 (denenmedi): zaporojye künyesinin adı «Kazak Hetmanlığı» ile karışıyor; ad değişikliği çeviri ve harita etiketi ister.
 - [ ] B-HAVVABOSLUK-0101-4 (bulunamadı): Haliç'in 1919'da Polonya'ya kesin geçiş günü (EoU yalnız «summer of 1919»).
 - [ ] B-HAVVABOSLUK-0101-5 (açılamadı): ZUNR'un sonu 17 Temmuz 1919 (m-029138): encyclopedia.1914-1918-online.net zaman aşımı.
-- [ ] B-HAVVABOSLUK-0101-6 (denenmedi): 1918-21 doğu cephesinde `s:`/`isg:` ölçütü karışık (Kovel, Pinsk, Grodno, Lutsk, Rivne, Vilnius, Kiev `s:`; Brest, Minsk `isg:`). Riga'ya (18.03.1921) dek hepsi `isg:` mi? Emre kararı; varsayılan: olduğu gibi bırakıldı.
+- [x] B-HAVVABOSLUK-0101-6 (denenmedi): 1918-21 doğu cephesinde `s:`/`isg:` ölçütü karışık (Kovel, Pinsk, Grodno, Lutsk, Rivne, Vilnius, Kiev `s:`; Brest, Minsk `isg:`). Riga'ya (18.03.1921) dek hepsi `isg:` mi? Emre kararı; varsayılan: olduğu gibi bırakıldı. · KAPANDI 02.01.2027 (KURAL2): Vilnius dışında altı kent Riga gününe dek isg: polonya, Vilnius 12 Temmuz 1920'ye dek sovyet-rusya; Kiev ve Galiçya ayrı, bkz. B-KURAL2-0201-6
 - [ ] B-HAVVABOSLUK-0101-7 (denenmedi): Dubno ve Sarny yerleşim noktası eksik.
 - [ ] B-HAVVABOSLUK-0101-8 (denenmedi): Buleleng (Singaraja) ve Jembrana noktası eksik; 1849 değişimi haritada görünmüyor.
 - [ ] B-HAVVABOSLUK-0101-9 (bulunamadı): Palembang 1821 Hollanda işgalinin günü ve kaynağı (Hall yalnız 1825 doğrudan idareyi verir; Andaya 1993 ve Ricklefs 2008 okunmadı); m-014867'nin Ternate sürgünü cümlesi de teyitsiz.
@@ -6726,8 +6726,21 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-TOPRAK2-0201-25 (denenmedi): kadraj ve etiket: madde seçiliyken olay şehrinin adı görünüyor mu, İzmit-Yalova-Mudanya lejantın altında mı; sitede bakılmalı (K41, K42).
 - [ ] B-TOPRAK2-0201-26 (bulunamadı): Cerbe 1544 (Turgut Reis) ve 1550 (Doria) el değiştirmelerinin günü ve işgalin bitişi TDV «Tunus» ve «Cerbe»de yok.
 - [ ] B-TOPRAK2-0201-27 (bulunamadı): Biga ve Erdek’in Karesi ilhakındaki yeri TDV «Karesioğulları»nda adıyla geçmiyor (m-008361).
-- [ ] B-TOPRAK2-0201-28 (denenmedi; karar verildi, koordinatör 02.01.2027): Mısır 1831-33: Suriye ve Çukurova’da 6 Mayıs 1833 Kütahya düzenine dek eski sahip osmanli + isg: misir-kavalali, sonrası bugünkü v: kaydı. Veride v: işgal gününden başlıyor (gezi sayımı: 68 yerleşim; ör. Şam 1832-06-16, Halep 1832-07-15, Adana 1832-07-29); geniş değişiklik olduğu için uygulanmadı (K14).
+- [x] B-TOPRAK2-0201-28 (denenmedi; karar verildi, koordinatör 02.01.2027): Mısır 1831-33: Suriye ve Çukurova’da 6 Mayıs 1833 Kütahya düzenine dek eski sahip osmanli + isg: misir-kavalali, sonrası bugünkü v: kaydı. Veride v: işgal gününden başlıyor (gezi sayımı: 68 yerleşim; ör. Şam 1832-06-16, Halep 1832-07-15, Adana 1832-07-29); geniş değişiklik olduğu için uygulanmadı (K14). · KAPANDI 02.01.2027 (KURAL2): 67 yerleşimde isg: + 6 Mayıs 1833'ten v:, Maraş bütünüyle isg:; kalan B-KURAL2-0201-2, 3, 8
 
 - [ ] B-LAB4-0101-1 (açılamadı): zayıf kaynaklı 71 maddede akademik kaynak okunamadı (arama kotası doldu, siteler kapalı); liste denetim/ZAYIF-KAYNAK-LAB4-0101.tsv, durum «borc».
 - [ ] B-LAB4-0101-2 (denenmedi): aynı listede 168 maddeye hiç bakılmadı, durum «denenmedi».
 - [ ] B-LAB4-0101-3 (denenmedi): m-016186 (Battenberg’in seçimi): 29 Nisan 1879 günü için akademik kaynak okunmadı.
+
+## KURAL2-0201 (2 Ocak 2027, dal kural2-0201)
+- [ ] B-KURAL2-0201-1 (karar): Kovel, Lutsk ve Volodymyr'de eski sahip Ukrayna Halk Cumhuriyeti'nin künyesi 21 Kasım 1920'de biter; Riga'ya kadarki dört ay sovyet-rusya yazıldı (beyanlı, kent o sırada Polonya işgalinde). Seçenek: 21 Nisan 1920 Varşova Antlaşması'nı bu üç kentte devir günü saymak; antlaşmanın sınır maddesi bu turda okunmadı (denenmedi).
+- [ ] B-KURAL2-0201-2 (denenmedi): Mısır 1839-41 aynı ölçüye uymuyor: v: dilimleri Eylül 1840-Şubat 1841'deki boşaltma günlerinde bitiyor, Londra Antlaşması'na ya da 1841 fermanına bağlı değil. Dokunulmadı.
+- [ ] B-KURAL2-0201-3 (karar): Mersin: m-015151 ve Gencer (2016) Mersin'i İçil sayar, Mısır denetimi Haziran 1833'te biter; v: kaydı Adana'ya bağlayıp 1840'a uzatır. Şimdilik isg: 6 Mayıs 1833'te bitiyor, sonrası v:.
+- [ ] B-KURAL2-0201-4 (denenmedi): Grodno: 12 Temmuz 1920 Sovyet-Litvanya antlaşmasının sınır maddesi okunmadı; Grodno'yu da Litvanya'ya bırakıyorsa Vilnius ile aynı düzen gerekir. Haritada Riga'ya dek sovyet-rusya.
+- [ ] B-KURAL2-0201-5 (denenmedi): Volodymyr-Volynskyi: 1919'daki Polonya girişinin günü ve Ağustos-Eylül 1920 Sovyet işgali; haritada 1 Ocak 1919'dan Riga'ya kesintisiz isg: polonya.
+- [ ] B-KURAL2-0201-6 (karar): Doğu Galiçya (Lvov, Haliç, Bucaş, Yazlofça, Ternopil, Stanisławów) 1919 yazından 10 Eylül 1919'a dek s: polonya; ölçüye göre isg: olmalı, ama Batı Ukrayna künyesi 17 Temmuz 1919'da bitiyor ve UKRAYNA1917 düzeni bozulmasın diye dokunulmadı.
+- [ ] B-KURAL2-0201-7 (denenmedi): Białystok 11 Kasım 1918'den s: polonya, öncesi sovyet-rusya; kongre Polonyası'nda değildi, Riga ölçüsü uygulanacak mı (bugünkü Polonya, kapsam dışı).
+- [ ] B-KURAL2-0201-8 (bulunamadı): 1831-32 işgal günleri: Gazze-Yafa 31 Ekim 1831 (TDV: ordu 2 Kasım'da yola çıktı, 8 Kasım'da Yafa) ve Beyrut, Sayda, Sûr, Trablusşam 15 Haziran 1832 (TDV bunları Akkâ kuşatmasının ardından sayar, gün vermez). Günler değişmedi, kayıtta beyanlı.
+- [ ] B-KURAL2-0201-9 (denenmedi): Lübnan Emirliği'nin künyesinde Mısır'a bağlılık 1832-01-01'den başlıyor; ferman gününe çekilmeli mi. Ba'lebek ve «Lübnan» noktalarında 1832-40 Mısır dönemi hiç yok.
+- [ ] B-KURAL2-0201-10 (denenmedi): Mısır fermanına bağlı 53 yerin adı m-015170 metninde geçmiyor; bağ olay_id ile kuruldu, maddeye uzun yer listesi yazılmadı.
+- [ ] B-KURAL2-0201-11 (denenmedi): çeviri kuyruğu: denetim/CEVIRI-KUYRUK-KURAL2-0201.json.
