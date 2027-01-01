@@ -144,12 +144,12 @@ window.YERLESIMLER_OKYANUSYA = [
 { ad:"Barrow Creek Telgraf İstasyonu", tur:"sehir", lat:-21.53, lon:133.88, g:1, k:1,
   kur:"1872-01-01",
   kaynak:"Northern Territory Government, Parks and Wildlife, 'Barrow Creek Telegraph Station Historical Reserve': istasyon 1872'de inşa edildi; yeri Eylül 1871'de John Ross'un Overland Telegraph keşif kolu tarafından seçildi.",
-  s:[{f:"1872-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1872-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Tennant Creek Telgraf İstasyonu", tur:"sehir", lat:-19.55, lon:134.19, g:1, k:1,
   kur:"1872-01-01",
   kaynak:"Northern Territory Government, Parks and Wildlife, 'Tennant Creek Telegraph Station Historical Reserve': \"A temporary building for a telegraph repeater station was erected near the watercourse of Tennant Creek, 11km north of the town, in 1872.\" ⚠️ Koordinat İSTASYONUNdur, kasabanın değil (11 km kuzey).",
-  s:[{f:"1872-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1872-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Halls Creek", tur:"sehir", lat:-18.23, lon:127.67, g:1, k:1,
   kur:"1885-08-01",
@@ -189,12 +189,12 @@ window.YERLESIMLER_OKYANUSYA = [
 { ad:"Darwin (Palmerston)", tur:"sehir", lat:-12.4577, lon:130.8414, g:1, k:1,
   kur:"1869-02-01",
   kaynak:"Library & Archives NT, 'Surveying Darwin 1869': Güney Avustralya Ölçüm Genel Müdürü G. W. Goyder ve 138 kişilik ekibi Şubat-Eylül 1869 arasında dört kasaba yeri dâhil ~270.000 hektar ölçtü; ana kasaba 'Palmerston' adıyla beş haftada ölçüldü. Adı 1911'de Darwin oldu. ⚠️ 1869-1911 arası adı PALMERSTON'dur — atlas 1923'e kadar geldiği için ikisi de kayıtta.",
-  s:[{f:"1869-02-01",t:"1911-01-01",d:"kuzey-bolgesi-sa"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1869-02-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Pine Creek", tur:"sehir", lat:-13.82, lon:131.83, g:1, k:1,
   kur:"1871-01-01",
   kaynak:"Library & Archives NT / City of Darwin: \"The town's growth was accelerated when gold was discovered at Pine Creek in 1871.\"",
-  s:[{f:"1871-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1871-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Horsham", tur:"sehir", lat:-36.71, lon:142.2, g:1, k:1,
   kur:"1842-01-01",
@@ -334,7 +334,7 @@ window.YERLESIMLER_OKYANUSYA = [
 { ad:"Wave Hill", tur:"sehir", lat:-17.39, lon:130.83, g:1, k:1,
   kur:"1883-01-01",
   kaynak:"Northern Territory Government (fossicking.nt.gov.au, 'Wave Hill'): \"Wave Hill Station started in 1883, and Wave Hill was formed as a settlement supply town to service the local pastoral industry which grew up in the early 1900's in the area.\"",
-  s:[{f:"1883-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1883-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Mildura", tur:"sehir", lat:-34.19, lon:142.16, g:1, k:1,
   kur:"1887-01-01",
@@ -369,12 +369,12 @@ window.YERLESIMLER_OKYANUSYA = [
 { ad:"Borroloola", tur:"sehir", lat:-16.07, lon:136.3, g:1, k:1,
   kur:"1884-01-01",
   kaynak:"NORTHERN TERRITORY PLACE NAMES REGISTER (NT Government, ntlis.nt.gov.au/placenames): \"The 'Town of Borroloola' was declared on 4 September 1885 under the Northern Territory Crown Lands Consolidation Act 1882. The township itself was set out in 1884 by Surveyor JP Hingston.\" Kasaba McArthur Nehri kıyısında, Queensland'den Roper Nehri, Katherine ve Darwin'e sığır götüren sürücülere hizmet için kuruldu.",
-  s:[{f:"1884-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Almanya, Yeni Gine'nin kuzey kiyisini ilhak etti (141. meridyen siniri fiilen basladi)» (1884-01-01, taraf kolu) kaynağı — IBS No.160 (ABD Disisleri, The Geographer, 7 Subat 1977) s.2 - \"Germany annexed the northern coast east of the Dutch boundary\" (gun/ay bulunamadi, yalnizca yil verilmis) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1884-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa", "kaynak": "DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Almanya, Yeni Gine'nin kuzey kiyisini ilhak etti (141. meridyen siniri fiilen basladi)» (1884-01-01, taraf kolu) kaynağı — IBS No.160 (ABD Disisleri, The Geographer, 7 Subat 1977) s.2 - \"Germany annexed the northern coast east of the Dutch boundary\" (gun/ay bulunamadi, yalnizca yil verilmis) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Daly Waters Telgraf İstasyonu", tur:"sehir", lat:-16.25, lon:133.37, g:1, k:1,
   kur:"1872-01-01",
   kaynak:"Northern Territory Government (nt.gov.au, Parks bilgi föyleri) ve Library & Archives NT: Overland Telegraph hattı 1872'de tamamlandı ve Daly Waters onun telgraf istasyonlarından biridir (Territory Stories, 'Daly Waters Station'). ⚠️ AÇIKÇA YAZIYORUM: İSTASYONA ÖZEL bir 'şu tarihte inşa edildi' cümlesi BULUNAMADI — Barrow Creek ve Tennant Creek'te böyle bir cümle vardı, burada YOK. Tarih HAT düzeyindeki kaynaktan türetilmiştir. Bir sonraki tur istasyon listesini (11-15 istasyon, kaynaklar sayıda ayrışıyor) tek tek doğrulamalı.",
-  s:[{f:"1872-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1872-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Windorah", tur:"sehir", lat:-25.42, lon:142.65, g:1, k:1,
   kur:"1880-01-01",
@@ -389,12 +389,12 @@ window.YERLESIMLER_OKYANUSYA = [
 { ad:"Timber Creek Polis Karakolu", tur:"sehir", lat:-15.66, lon:130.48, g:1, k:1,
   kur:"1895-01-01",
   kaynak:"NORTHERN TERRITORY PLACE NAMES REGISTER (NT Government, ntlis.nt.gov.au/placenames): dereyi A. C. Gregory 24 Kasım 1855'te North Australian Expedition sırasında adlandırdı; polis karakolu 1890'ların ortasında kuruldu; otlak deposu 1911'de Phillip Hutchison tarafından. 🔴 KASABA 20 HAZİRAN 1975'TE İLAN EDİLDİ — ATLASIN UFKUNUN DIŞINDA. Bu yüzden kayıt KASABA değil POLİS KARAKOLU adıyla yazıldı; 1281-1923 ufkunda var olan yerleşim odur. ⚠️ Kaynak 'mid-1890s' diyor, TAM YIL VERMİYOR — 1895 orta değer olarak alındı ve bu not kayıtta duruyor.",
-  s:[{f:"1895-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1895-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Newcastle Waters", tur:"sehir", lat:-17.37, lon:133.41, g:1, k:1,
   kur:"1884-01-01",
   kaynak:"NORTHERN TERRITORY PLACE NAMES REGISTER (NT Government): istasyon adını yakınındaki Newcastle Waters su birikintisinden alır; Dr W. B. Browne 1880'lerin başında aldı ve \"had established Newcastle Waters by 1884 with cattle overlanded from Queensland\"; ~1890'da Lewis ailesine satıldı. ⚠️ TAHMİNİM 1861'Dİ — kaynak 1884 diyor, 23 YIL sapma. Sicilde resmî ilan tarihi YOK.",
-  s:[{f:"1884-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Almanya, Yeni Gine'nin kuzey kiyisini ilhak etti (141. meridyen siniri fiilen basladi)» (1884-01-01, taraf kolu) kaynağı — IBS No.160 (ABD Disisleri, The Geographer, 7 Subat 1977) s.2 - \"Germany annexed the northern coast east of the Dutch boundary\" (gun/ay bulunamadi, yalnizca yil verilmis) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1884-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa", "kaynak": "DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin açılış kırılmasını anlatan kronoloji maddesi «Almanya, Yeni Gine'nin kuzey kiyisini ilhak etti (141. meridyen siniri fiilen basladi)» (1884-01-01, taraf kolu) kaynağı — IBS No.160 (ABD Disisleri, The Geographer, 7 Subat 1977) s.2 - \"Germany annexed the northern coast east of the Dutch boundary\" (gun/ay bulunamadi, yalnizca yil verilmis) · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Esperance", tur:"sehir", lat:-33.86, lon:121.89, g:1, k:1,
   kur:"1894-01-01",

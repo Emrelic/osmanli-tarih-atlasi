@@ -3675,3 +3675,6 @@ Kuruluş: 19 Ağustos 1887 (Gonçalves Fernandes vd., urbe 8/1, 2016) · 1891 (U
 
 ## Ç-AFRIKA1912B-0101-4 (m-032003 Tandja, 1 Ocak 2027)
 22 Aralık 1999 seçilme günü (ABD Dışişleri metni, okundu) · 24 Kasım 1999 ikinci tur (eski kayıt, Britannica). KARAR: 22 Aralık; metin «devlet başkanı oldu». AÇIK.
+
+## Ç-KASASON-0101-1 (Moğolistan'ın bağımsızlık günü, 1 Ocak 2027)
+Bağımsızlık ilanı 1 Aralık 1911 (LoC Country Studies; EMSCAT 2687) · Bogd Han'ın tahta çıkışı 28 Aralık 1911 (LoC) · atlas 29 Aralık 1911 (m-348001; okunan akademik dayanağı yok). KARAR: gün değişmedi; 29 Aralık'ı destekleyen ikinci kaynak aranmadı. AÇIK.

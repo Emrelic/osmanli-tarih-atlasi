@@ -297,12 +297,12 @@ window.YERLESIMLER_A78_OKYANUSYA = [
 { ad:"Hermannsburg (Ntaria)", tur:"sehir", lat:-23.943, lon:132.778, g:0, k:0,
   kur:"1877-01-01",
   kaynak:"NT Place Names Register (Northern Territory Government), kayıt 22429: \"Hermannsburg was established by Lutheran Missionaries in 1877.\" YIL hassasiyeti.",
-  s:[{f:"1877-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1877-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Katherine", tur:"sehir", lat:-14.465, lon:132.2635, g:0, k:0,
   kur:"1871-01-01",
   kaynak:"Britannica 'Katherine': \"The town began as a repeater station for the Overland Telegraph Line, which reached the site in 1871.\" YIL hassasiyeti.",
-  s:[{f:"1871-01-01",t:"1911-01-01",d:"kuzey-bolgesi-sa"},{f:"1911-01-01",t:"2000-12-31",d:"avustralya"}] },
+  s:[{"f": "1871-01-01", "t": "1901-01-01", "d": "kuzey-bolgesi-sa"}, {"f": "1901-01-01", "t": "2000-12-31", "d": "avustralya", "kaynak": "S. Wells, UTS doktora tezi (https://opus.lib.uts.edu.au/bitstream/10453/20051/3364/02Whole.pdf, okundu): Kuzey Bölgesi 1911'e dek Güney Avustralya'nın yönetimindeydi; Güney Avustralya 1 Ocak 1901'de federasyona katıldı (m-016611) · KASA-SON-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}] },
 
 { ad:"Coober Pedy", tur:"sehir", lat:-29.0135, lon:134.7544, g:0, k:0,
   kur:"1915-01-01",

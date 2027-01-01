@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3525,
-  "silinen": 955,
-  "kunye": 111
+  "madde": 3543,
+  "silinen": 959,
+  "kunye": 114
  },
  "maddeler": [
   {
@@ -21820,15 +21820,17 @@
    "dosya": "data/kronoloji_sinir_okyanusya.js",
    "t": "1901-01-01",
    "alanlar": [
+    "d",
     "gun",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "KASA-SON-0101"
    ],
    "eski_dosya": "data/kronoloji_cok_okyanusya.js",
+   "d": "Altı İngiliz kolonisi (Yeni Güney Galler, Viktorya, Queensland, Güney Avustralya, Batı Avustralya, Tazmanya) 1900 tarihli Commonwealth Anayasası uyarınca 1 Ocak 1901'de tek federal devlet olarak birleşti; ilk Genel Vali Sydney'de yemin etti. Federasyon, Avustralya kıtasının siyasî haritada tek devletin adı altına girdiği andır. Güney Avustralya'nın yönettiği Kuzey Bölgesi de bu eyaletle birlikte federasyona girdi.",
    "gun": "1 Ocak 1901",
-   "yer": "Sydney, Tazmanya (Aborijin Tazmanyalılar), Hobart, King Adası, Flinders Adası"
+   "yer": "Sydney, Tazmanya (Aborijin Tazmanyalılar), Hobart, King Adası, Flinders Adası, Hermannsburg (Ntaria), Katherine, Barrow Creek Telgraf İstasyonu, Tennant Creek Telgraf İstasyonu, Darwin (Palmerston), Pine Creek, Wave Hill, Borroloola, Daly Waters Telgraf İstasyonu, Timber Creek Polis Karakolu, Newcastle Waters"
   },
   {
    "kimlik": "m-016618",
@@ -22034,7 +22036,7 @@
    "eski_b": "Çin Cumhuriyeti egemenliğine geçti — Leshou",
    "b": "Son imparator Puyi tahttan çekildi: Qing hanedanı sona erdi, Çin Cumhuriyeti'ne geçildi",
    "d": "İmparatoriçe dulunun Puyi adına yayımladığı ferman yönetimi bütün ulusa bıraktı ve ülkenin cumhuriyet olmasını istedi. Geçici cumhuriyet hükûmetini kurma yetkisi Yuan Shikai’ye verildi. Ferman Mançu, Moğol, Han, Müslüman ve Tibet topraklarının tek bir Çin Cumhuriyeti’nde birleşmesini öngörüyordu. Puyi iktidarı bıraktı, imparator unvanını korudu.",
-   "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin), Mukden (Şenyang), Nanking (Nanjing), Kanton (Guangzhou), Kaşgar, Qingyang (Gansu), Pingliang, Tianshui (Qinzhou), Hanzhong, Langzhong (Baoning), Mianyang (Mianzhou), Qujing, Anshun (Puding), Zunyi (Bozhou), Kangding (Dartsedo), Kapsama 357 · Litang çevresi, Haizhou (Lianyungang), Dolon Nor (Duolun), Fushun, Kaiyuan, Tieling, Hetu Ala (Xinbin), Hailar, Kobdo (Hovd), Ölgiy, Kapsama 348 · Uvs havzası (49.8°K 93.8°D), Dandong (Andong), Yueyang (Yuezhou), Changde, Hezhou (Babu), Guiping (Xunzhou), Huai'an, Yancheng"
+   "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin), Mukden (Şenyang), Nanking (Nanjing), Kanton (Guangzhou), Kaşgar, Qingyang (Gansu), Pingliang, Tianshui (Qinzhou), Hanzhong, Langzhong (Baoning), Mianyang (Mianzhou), Qujing, Anshun (Puding), Zunyi (Bozhou), Kangding (Dartsedo), Kapsama 357 · Litang çevresi, Haizhou (Lianyungang), Dolon Nor (Duolun), Fushun, Kaiyuan, Tieling, Hetu Ala (Xinbin), Hailar, Kobdo (Hovd), Ölgiy, Kapsama 348 · Uvs havzası (49.8°K 93.8°D), Dandong (Andong), Yueyang (Yuezhou), Changde, Hezhou (Babu), Guiping (Xunzhou), Huai'an, Yancheng, Hsinking (Changchun)"
   },
   {
    "kimlik": "m-016836",
@@ -32903,6 +32905,26 @@
    "d": "Dört devlet son askerlerini 26 Temmuz 1909’da adadan çekince Giritliler Hanya limanının girişindeki kaleye Yunan bayrağı çekti. Osmanlı Devleti protesto etti. Adada bayrağı indirecek kimse bulunamayınca dört devlet karaya birer bölük denizci çıkardı ve 18 Ağustos’ta direği kesti."
   },
   {
+   "kimlik": "m-028795",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1911-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "eski_b": "Kuzey Bölgesi Güney Avustralya'dan Commonwealth'e devredildi",
+   "eski_dosya": "data/devletler.js",
+   "b": "Kuzey Bölgesi'nin yönetimi Güney Avustralya'dan federal hükûmete geçti",
+   "d": "Güney Avustralya 1863'ten beri yönettiği Kuzey Bölgesi'ni 1 Ocak 1911'de federal hükûmete devretti. Bölge 1901'den beri Avustralya'nın parçasıydı; değişen yalnız iç yönetimdi. Bölgeyi bundan sonra Genel Vali'nin atadığı bir Yönetici (Administrator) yönetti.",
+   "gun": "1 Ocak 1911",
+   "yer": "Darwin (Palmerston)"
+  },
+  {
    "kimlik": "m-028812",
    "dosya": "data/devletler.js",
    "t": "1911-12-29",
@@ -33308,6 +33330,18 @@
    "d": "Uluslararası yönetim 1 Haziran 1925’te işlemeye başladı."
   },
   {
+   "kimlik": "m-029386",
+   "dosya": "data/devletler.js",
+   "t": "1924-05-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "d": "Bogd Han 20 Mayıs 1924'te öldü. Aynı yılın kasımında Moğolistan Halk Cumhuriyeti ilan edildi."
+  },
+  {
    "kimlik": "m-029397",
    "dosya": "data/kronoloji_sinir_okyanusya.js",
    "t": "1925-03-04",
@@ -33343,6 +33377,26 @@
    "eski_b": "Sultan el-Atraş'ın kardeşi Zeyd komutasındaki isyancılar 1925'te Vâdî't-Teym'e girip Kevkeba'yı yağmaladı ve Raşeyya'yı kuşattı; Hıristiyan köylüler kaçtı.",
    "b": "Sultan el-Atraş'ın kardeşi Zeyd komutasındaki isyancılar Kasım 1925'te Vâdî't-Teym'e girdi.",
    "gun": "Kasım 1925 (yalnız ay biliniyor)"
+  },
+  {
+   "kimlik": "m-029451",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1931-09-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "eski_b": "Japonya Mançurya'yı işgal etti",
+   "eski_dosya": "data/devletler.js",
+   "b": "Japonya Mançurya'yı işgale başladı",
+   "d": "18 Eylül 1931 gecesi Japon Kwantung Ordusu Mukden'de Çin birliklerine saldırdı. Ertesi gün Mukden, Liaoyang, Fushun, Tieling, Kaiyuan, Andong, Fengcheng ve Changchun Japonların elindeydi. Cilin 21 Eylül'de alındı.",
+   "gun": "18 Eylül 1931",
+   "yer": "Mukden (Şenyang), Liaoyang, Fenghuangcheng (Fengcheng), Fushun, Tieling, Kaiyuan, Dandong (Andong), Hsinking (Changchun), Cilin (Jilin)"
   },
   {
    "kimlik": "m-029524",
@@ -33567,6 +33621,18 @@
    ],
    "eski_t": "1949-01-01",
    "gun": "Ağustos 1949"
+  },
+  {
+   "kimlik": "m-030100",
+   "dosya": "data/devletler.js",
+   "t": "1949-12-07",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "d": "İç savaşı kaybeden Kuomintang hükûmeti 7 Aralık 1949'da merkezini Tayvan'a taşıdı."
   },
   {
    "kimlik": "m-030105",
@@ -34621,6 +34687,18 @@
    "yer": "Faya-Largeau, Ounianga, Bardaî, Vûr"
   },
   {
+   "kimlik": "m-031394",
+   "dosya": "data/devletler.js",
+   "t": "1987-07-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "d": "Sıkıyönetim 15 Temmuz 1987'de gece yarısı sona erdi. Cumhurbaşkanlığı bunu 38 yıllık otoriter yönetimin sonu olarak anar."
+  },
+  {
    "kimlik": "m-031396",
    "dosya": "data/devletler.js",
    "t": "1987-02-22",
@@ -34826,6 +34904,21 @@
    "eski_t": "1996-02-20"
   },
   {
+   "kimlik": "m-031863",
+   "dosya": "data/devletler.js",
+   "t": "1996-03-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "eski_b": "Lee Teng-hui, Çin tarihinin ilk doğrudan halk oyuyla seçilen cumhurbaşkanı oldu (yaklaşık %54).",
+   "b": "Lee Teng-hui, doğrudan halk oyuyla seçilen ilk Çin Cumhuriyeti cumhurbaşkanı oldu.",
+   "d": "23 Mart 1996'da Tayvan'da cumhurbaşkanı ilk kez doğrudan halk oyuyla seçildi. Kuomintang adayı Lee Teng-hui kazandı."
+  },
+  {
    "kimlik": "m-031866",
    "dosya": "data/devletler.js",
    "t": "1996-01-01",
@@ -34974,6 +35067,18 @@
    ],
    "eski_t": "2000-01-01",
    "gun": "Eylül 2000 (yalnız ay biliniyor)"
+  },
+  {
+   "kimlik": "m-032025",
+   "dosya": "data/devletler.js",
+   "t": "2000-03-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "d": "18 Mart 2000 seçimini Chen Shui-bian ile Annette Lu kazandı. Böylece Tayvan'da iktidar ilk kez seçimle parti değiştirdi."
   },
   {
    "kimlik": "m-032056",
@@ -36210,6 +36315,51 @@
     "DOGUASYA4-0101"
    ],
    "d": "Brezilya ile Britanya, Guyana'nın güneybatısındaki savanlarda anlaşamıyordu. Hakem seçilen İtalya Kralı sınırı İreng ve Takutu ırmaklarından geçirdi. Bu ırmakların doğusu İngiliz Guyanası'na kaldı; Macushi ve Wapishana toplulukları kendi köylerinde yaşamayı sürdürdü."
+  },
+  {
+   "kimlik": "m-348001",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-12-29",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "d": "Moğol beyleri ve lamalar 1911 yazında Urga'da toplanıp Çinli yerleşimcilerin artmasından yakındı. Qing hanedanı çökerken Aralık ayında Dış Moğolistan Çin'den ayrıldığını duyurdu; Bogd Han Urga'da tahta çıktı."
+  },
+  {
+   "kimlik": "m-348002",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1919-11-22",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "eski_b": "Çin birlikleri Dış Moğolistan'ı yeniden işgal etti",
+   "b": "Çin Dış Moğolistan'ın özerkliğini kaldırdı",
+   "d": "Rusya iç savaşla uğraşırken Dış Moğolistan koruyucusuz kaldı; Çin birlikleri Urga'yı işgal etti. Cumhurbaşkanlığı kararnamesi 22 Kasım 1919'da özerkliği kaldırdı.",
+   "gun": "22 Kasım 1919",
+   "yer": "Urga (Ulan Batur), Uliastay, Kobdo (Hovd), Kapsama 348 · Uvs havzası (49.8°K 93.8°D), Ölgiy, Maymaçin (Altanbulag)"
+  },
+  {
+   "kimlik": "m-348003",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1921-07-11",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "d": "Çinliler ve Rus Beyaz Ordusu birlikleri Dış Moğolistan'ı Temmuz 1921'e kadar elde tutabildi. Birleşik Moğol ve Sovyet kuvvetleri onları yenince ülke yeniden Moğol yönetimine geçti. 11 Temmuz 1921'de Urga'da yeni bir Halk Hükûmeti kuruldu.",
+   "yer": "Urga (Ulan Batur), Öndörhaan (Hentiy), Arvayheer, Baruun-Urt, Sainshand"
   },
   {
    "kimlik": "m-348004",
@@ -51021,6 +51171,158 @@
    "yer": "Zeyla, Hargeysa"
   },
   {
+   "kimlik": "m-995601",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1931-11-19",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "yeni": true,
+   "b": "Japon ordusu Qiqihar'ı aldı",
+   "d": "Eylül'de güney Mançurya kentlerini alan Japonlar kuzeye ilerledi ve 19 Kasım 1931'de Qiqihar'a girdi.",
+   "gun": "19 Kasım 1931",
+   "yer": "Qiqihar"
+  },
+  {
+   "kimlik": "m-995602",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1932-02-05",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "yeni": true,
+   "b": "Japon ordusu Harbin'i aldı",
+   "d": "Çinli general Ding Chao'nun birlikleri Harbin'i birkaç gün savundu. 5 Şubat 1932'de Japonlara ve onlarla birlikte davranan Xi Xia'nın kuvvetlerine yenildi; kent Japonların eline geçti.",
+   "gun": "5 Şubat 1932",
+   "yer": "Harbin"
+  },
+  {
+   "kimlik": "m-995603",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1932-04-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "yeni": true,
+   "b": "Japon birlikleri Yanji ve Hunchun'u işgal etti",
+   "d": "Japon 19. Tümeninden ayrılan bir kol 3 Nisan 1932'de Hunchun, Yanji, Helong ve Wangqing'i işgal etti. Bölge bir ay önce kurulan Mançukuo'nun sınırları içindeydi.",
+   "gun": "3 Nisan 1932",
+   "yer": "Yanji (Juzijie), Hunchun"
+  },
+  {
+   "kimlik": "m-995604",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1921-03-26",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "yeni": true,
+   "b": "Çin garnizonu Kobdo'dan çekildi",
+   "d": "Ocak 1921'de Kobdo'da sıkıyönetim ilan eden Çin garnizonu 26 Mart gecesi kenti boşalttı. Üç gün sonra Kaygorodov'un Beyaz Rus birliği şehre girdi.",
+   "gun": "26 Mart 1921",
+   "yer": "Kobdo (Hovd), Kapsama 348 · Uvs havzası (49.8°K 93.8°D), Ölgiy"
+  },
+  {
+   "kimlik": "m-995605",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1950-05-17",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "yeni": true,
+   "b": "Zhoushan adaları Çin Halk Cumhuriyeti'ne geçti",
+   "d": "Çin Cumhuriyeti birlikleri 16 Mayıs 1950 gecesi Zhoushan'dan gemilerle ayrıldı. Halk Kurtuluş Ordusu ertesi gün Dinghai'ye girdi; 19 Mayıs'a kadar Dinghai ilçesinin bütün adaları alındı.",
+   "gun": "17 Mayıs 1950",
+   "yer": "Dinghai (Zhoushan)"
+  },
+  {
+   "kimlik": "m-995606",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1921-02-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "yeni": true,
+   "b": "Çin garnizonu Urga'dan çıkarıldı",
+   "d": "Ungern'in Beyaz Rus birlikleri Şubat 1921 başında Urga'ya saldırdı. Kenti boşaltan Çin garnizonu kuzeye çekildi. Ertesi ay Bogd Han yeniden tahta çıktı ve bir Moğol hükûmeti kurdu.",
+   "gun": "Şubat 1921",
+   "yer": "Urga (Ulan Batur)"
+  },
+  {
+   "kimlik": "m-995607",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1921-03-12",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "yeni": true,
+   "b": "Çin askerleri Uliastay'dan ayrıldı",
+   "d": "Çin ve Moğol yetkilileri 12 Mart 1921'de bir antlaşma imzaladı. Çinli komiserin muhafızları silahlarıyla kentten ayrıldı, kalan askerler silahlarını bıraktı.",
+   "gun": "Mart 1921",
+   "yer": "Uliastay"
+  },
+  {
+   "kimlik": "m-995608",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1921-03-19",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "yeni": true,
+   "b": "Moğol devrimcileri Maymaçin'i aldı",
+   "d": "Sühbaatar'ın birlikleri 18 Mart 1921'de sınır kasabası Maymaçin'e saldırdı; Çin garnizonu ertesi gün kasabayı yağmalayıp çekildi. Devrimci hükûmet kasabaya Altanbulag adını verdi.",
+   "gun": "19 Mart 1921",
+   "yer": "Maymaçin (Altanbulag)"
+  },
+  {
    "kimlik": "m-997801",
    "dosya": "data/kronoloji_sinir_balkan2_3012.js",
    "t": "1359-01-01",
@@ -51665,6 +51967,15 @@
    ]
   },
   {
+   "kunye": "kuzey-bolgesi-sa",
+   "alanlar": [
+    "ad",
+    "ozet"
+   ],
+   "ad": "Kuzey Bölgesi (Güney Avustralya'ya bağlı)",
+   "ozet": "Kıtanın kuzey kesiminin (26°G'nin kuzeyi, 129–138°D arası) 1863'te Güney Avustralya'ya bağlanan kısmı. 1901'de Güney Avustralya ile birlikte federasyona girdi, 1911'de federal yönetime geçti; Darwin (Palmerston) 1869'da kuruldu."
+  },
+  {
    "kunye": "bretanya",
    "alanlar": [
     "tabi"
@@ -51738,6 +52049,28 @@
     "ozet"
    ],
    "ozet": "Kırım'ın güneybatı dağlarında Bizans mirasını sürdüren küçük Ortodoks prensliği; Ceneviz limanlarıyla kıyı için çekişti, Mankup kalesi aylarca direndikten sonra Gedik Ahmed Paşa'ya düştü."
+  },
+  {
+   "kunye": "cin-cumhuriyeti",
+   "alanlar": [
+    "baskent"
+   ],
+   "baskent": "Nanking → Pekin → Nanking → Taipei"
+  },
+  {
+   "kunye": "mogolistan",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1915-06-07",
+     "t": "1919-11-22",
+     "ust": "cin-cumhuriyeti",
+     "yazi": "Çin'in metbuluğu altında özerk",
+     "kaynak": "Kiahta Üçlü Anlaşması, 7 Haziran 1915 (m-017065; IBS No. 173)"
+    }
+   ]
   },
   {
    "kunye": "cherokee",
@@ -54231,6 +54564,15 @@
    "t": "1910-08-29",
    "b": "Japonya Kore'yi ilhak etti",
    "kalan": "m-016777"
+  },
+  {
+   "kimlik": "m-016785",
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "t": "1911-01-01",
+   "b": "Kuzey Bölgesi Güney Avustralya'dan Commonwealth'e devredildi",
+   "kalan": "m-028795"
   },
   {
    "kimlik": "m-016824",
@@ -59564,6 +59906,15 @@
    "kalan": "m-016809"
   },
   {
+   "kimlik": "m-028811",
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "t": "1911-12-29",
+   "b": "Bogd Han tahta çıktı: Dış Moğolistan muhtariyetini ilân etti",
+   "kalan": "m-348001"
+  },
+  {
    "kimlik": "m-028816",
    "dal": [
     "DOGU-ASYA2-0101"
@@ -59717,6 +60068,15 @@
    "kalan": "m-970302"
   },
   {
+   "kimlik": "m-029155",
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "t": "1919-11-22",
+   "b": "Çin kuvvetleri Urga'ya girdi, muhtariyet kaldırıldı",
+   "kalan": "m-348002"
+  },
+  {
    "kimlik": "m-029194",
    "dal": [
     "BIRLESIK16"
@@ -59751,6 +60111,15 @@
    "t": "1920-12-24",
    "b": "Rapallo'yu reddeden D'Annunzio, 'Kanlı Noel' (24-30 Aralık) olarak anılan İtalyan ordusu harekâtıyla Fiume'den çıkarıldı.",
    "kalan": "m-029253"
+  },
+  {
+   "kimlik": "m-029284",
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "t": "1921-07-11",
+   "b": "Halk hükümeti kuruldu: Moğolistan bağımsızlığını ilân etti",
+   "kalan": "m-348003"
   },
   {
    "kimlik": "m-029323",

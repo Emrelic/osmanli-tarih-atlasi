@@ -6338,3 +6338,14 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-AFRIKA1912B-0101-11 (bulunamadı): Fulbert Youlou'nun ilk devlet başkanlığı bilgisi silinen m-030460'taydı; kaynağı zayıf olduğundan m-018658'e taşınmadı.
 - [ ] B-AFRIKA1912B-0101-12 (gelmedi): EMRELIC 341-425 ve UMIT 271-340; bu pakette yok.
 - [ ] B-KAYNAKNOT-0101-PREVEZE (denenmedi): m-011026 (Preveze, 28 Eylül 1538) maddeye özel kaynak taşımıyor; TDV preveze-deniz-muharebesi, 02.01 00:30 sonrası okunacak.
+
+## KASA-SON-0101 (1 Ocak 2027, dal duzelt-kasa-son-0101)
+
+- [ ] B-KASASON-0101-1 (bulunamadı): Pingtan'ın (Haitan) 1949'da alındığı gün. Genel bilgi 16 Eylül 1949 der; thenewslens.com 403 verdi, başka akademik metin çıkmadı. Nokta 1949-10-01'den beyanlı başlıyor.
+- [ ] B-KASASON-0101-2 (denenmedi): Japon işgal günü okunmayan Mançurya noktaları: Tonghua, Linjiang, Hetu Ala, Jolbon, Sanxing, Mergen, Aigun, Hailar, Büyük Hingan, Ningguta, Chifeng, Cehol. Bunlara tarama yazılmadı.
+- [x] B-KASASON-0101-3: KAPANDI 1 Ocak 2027: Hsinking adı 15 Mart 1932'de verildi (Jilin kroniği, okundu); etiket düzeltildi.
+- [x] B-KASASON-0101-4: KAPANDI 1 Ocak 2027: Serebrennikov ve LoC okundu, uygulandı. Urga Şubat 1921, Uliastay 12 Mart 1921, Maymaçin 19 Mart 1921 (m-995606, 995607, 995608). Öteki Moğolistan noktaları IBS 173'e göre Temmuz 1921'de kaldı.
+- [ ] B-KASASON-0101-5 (açılamadı): Commonwealth of Australia Constitution Act 1900, md. 6 («including the northern territory of South Australia»): aph.gov.au 403, ausconstitution.peo.gov.au 503. Kuzey Bölgesi'nin 1901 geçişi tez ve m-016611 ile yazıldı.
+- [ ] B-KASASON-0101-6 (denenmedi): Okyanusya künyelerinde detayı olmayan maddeler (GEZI-OKYANUSYA-KASA-0101 satır 64); Larrakia ve Tiwi künyeleri (MOTOR-LISTE-KASA-SON-0101).
+- [ ] B-KASASON-0101-7 (koşu bekliyor): HAM kareler ve ada kıyılarındaki boyasız parçalar (GEZI-DOGU-ASYA-KASA satır 115, 124, 129; GEZI-OKYANUSYA-KASA satır 69, 70).
+- [ ] B-KASASON-0101-8 (denenmedi): Dinghai'nin 1949 öncesi ayrı tarihi (Güney Ming 1651'e dek, İngiliz işgali 1840-1846, Japon işgali 1939-1945); ada o dönemde Ningbo ile birlikte gösteriliyor.
