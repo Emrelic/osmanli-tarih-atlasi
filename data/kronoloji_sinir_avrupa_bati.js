@@ -241,9 +241,9 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Fransa ile Birleşik Hollanda Krallığı, 1815 Paris Antlaşması'nın belirlediği sınırı Kortrijk'te ayrıntılı olarak çizdi. Belçika 1830'da ayrılınca bu hat Belçika–Fransa sınırı oldu ve küçük düzeltmeler dışında bugüne kadar değişmedi; Lüksemburg ile Fransa arasındaki sınır da aynı antlaşmaya dayanır.",
   kaynak:"L. Milis, De Lage Landen 'Een verdrag met sporen in het landschap' · ACT Lüksemburg 'Limites d'État'" },
 
-{ kimlik:"m-014941","toprak":true,  odak_yer:["Hannover","Hollanda"], t:"1824-07-02", devlet:"hollanda", devletler:["hollanda","almanya"], sinir_id:"d1923-nl-de",
+{ kimlik:"m-014941","toprak":true,  odak_yer:["Hannover","Hollanda"], t:"1824-07-02", devlet:"hollanda", devletler:["hollanda","hannover"], sinir_id:"d1824-nl-hannover",
   b:"Meppen Sınır Antlaşması — Hollanda ile Hannover arasındaki sınır", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
-  etiket:["sinir","antlasma","konu-siyasi","hollanda","almanya"],
+  etiket:["sinir","antlasma","konu-siyasi","hollanda","hannover"],
   d:"Hollanda ile Hannover Krallığı, ortak sınırlarını Meppen'de imzaladıkları antlaşmayla ayrıntılı olarak belirleyip işaretledi. Böylece bugünkü Hollanda–Almanya sınırının kuzey kesimi de delimite edilmiş oldu.",
   kaynak:"IBS No. 31 Germany–Netherlands" },
 

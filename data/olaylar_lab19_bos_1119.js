@@ -130,7 +130,7 @@ window.OLAYLAR_LAB19_BOS_1119 = [
   yer_id:"Bingazi",
   b:"1551 Trablusgarp seferinde Berka bölgesi Osmanlı hâkimiyetine girdi",
   ic_not_ham_gun:"1551 [yalnız yıl teyitli; gün teyitsiz]", gun:"1551 (yalnız yıl biliniyor)",
-  yer:"Bingazi, Berka",
+  yer:"Bingazi, Berka, Merc, Beyzâ (Kirene), Tulmeyse, Ecdâbiye, Ayn el-Ğazâle (Bomba)",
   d:"1551 Trablusgarp seferi sırasında Berka bölgesi Osmanlı hâkimiyetine girdi.",
   ic_not_d:"MAC-3012 (30.12.2026): t 1551-01-01 → 1551-08-15 [yalnız yıl teyitli; gün teyitsiz]. Madde sınıra bağlıdır (Bingazi, Derne, Merc 1551-08-15); gün komşudan: Trablus un fethi, TDV trablusgarp «12 Şâban 958/15 Ağustos 1551». ÇELİŞKİ: TDV berka, bölgenin Mısır ın Osmanlılar tarafından fethinden sonra o idareye bağlandığını yazar (CELISKI-DEFTERI) · LAB19-F2 (19 Kasım 2026): Bingazi'nin kendisi bu aşamada değil, 1578'de kesin olarak katıldı (ayrı madde). Gün TDV Bingazi maddesinde yok. Tek TDV maddesi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bingazi» (https://islamansiklopedisi.org.tr/bingazi; 19.11.2026 ham sayfa metninden okundu; yazar sayfa metninde doğrulanmadı): «1551 Trablusgarp seferi sırasında Berka bölgesinin Osmanlı hâkimiyetine girmesinden sonra Bingazi de kesin olarak Osmanlı yönetimine katıldı (1578).» · dil: Türkçe · hassasiyet: YIL" },
