@@ -592,21 +592,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { kimlik:"m-001072", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Çengdu (Chengdu) noktalarında sahiplik sahipsiz aralıktan Chengjia (成家, Gongsun Shu)'ya geçer.» · «Kaynak geçiş bilgisi: Hou Han shu 13 (Gongsun Shu): Gengshi döneminde 'Shu Wang' olup Chengdu'yu başkent yaptı; Jianwu 1 (MS 25) 4. ayda imparator ilan etti; Jianwu 12'de sonu (Wu Han seferi, Chengdu kuşatması).» | DOGUASYA4-0101 düzeltme: önceki metin «Çengdu (Chengdu): Chengjia (成家, Gongsun Shu) dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Çengdu (Chengdu): belirsiz dönem → Chengjia (成家, Gongsun Shu)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0025-01-01",
-  "k": "diger",
-  "b": "Çengdu (Chengdu): Chengjia (成家, Gongsun Shu) dönemi başladı",
-  "gun": "MS 25",
-  "yer": "Çengdu (Chengdu) / Xi'an (Chang'an)",
-  "ic_not_ham2_d":"Çengdu (Chengdu) noktalarında sahiplik sahipsiz aralık'dan Chengjia (成家, Gongsun Shu)'ya geçer. Kaynak geçiş bilgisi: Hou Han shu 13 (Gongsun Shu): Gengshi döneminde 'Shu Wang' olup Chengdu'yu başkent yaptı; Jianwu 1 (MS 25) 4. ay imparator ilan etti; Jianwu 12'de sonu (Wu Han seferi, Chengdu kuşatması).", "d": "Gongsun Shu Chengdu'yu başkent yaptı ve 25'te kendini imparator ilan etti.",
-  "kaynak": "Hou Han shu 13 (Gongsun Shu): Gengshi döneminde 'Shu Wang' olup Chengdu'yu başkent yaptı; Jianwu 1 (MS 25) 4. ay imparator ilan etti; Jianwu 12'de sonu (Wu Han seferi, Chengdu kuşatması).",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Çengdu (Chengdu)",
-   "Xi'an (Chang'an)"
-  ]
- },
+ { kimlik:"m-001072", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Çengdu (Chengdu) noktalarında sahiplik sahipsiz aralıktan Chengjia (成家, Gongsun Shu)'ya geçer.» · «Kaynak geçiş bilgisi: Hou Han shu 13 (Gongsun Shu): Gengshi döneminde 'Shu Wang' olup Chengdu'yu başkent yaptı; Jianwu 1 (MS 25) 4. ayda imparator ilan etti; Jianwu 12'de sonu (Wu Han seferi, Chengdu kuşatması).» | DOGUASYA4-0101 düzeltme: önceki metin «Çengdu (Chengdu): Chengjia (成家, Gongsun Shu) dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", ic_not_b_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Çengdu (Chengdu): belirsiz dönem → Chengjia (成家, Gongsun Shu)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", toprak:true, onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:1, t:"0025-01-01", k:"diger", b:"Çengdu (Chengdu): Chengjia (成家, Gongsun Shu) dönemi başladı", gun:"MS 25", yer:"Çengdu (Chengdu) / Xi'an (Chang'an)", ic_not_ham2_d:"Çengdu (Chengdu) noktalarında sahiplik sahipsiz aralık'dan Chengjia (成家, Gongsun Shu)'ya geçer. Kaynak geçiş bilgisi: Hou Han shu 13 (Gongsun Shu): Gengshi döneminde 'Shu Wang' olup Chengdu'yu başkent yaptı; Jianwu 1 (MS 25) 4. ay imparator ilan etti; Jianwu 12'de sonu (Wu Han seferi, Chengdu kuşatması).", d:"Gongsun Shu Chengdu'yu başkent yaptı ve 25'te kendini imparator ilan etti.", kaynak:"Hou Han shu 13 (Gongsun Shu): Gengshi döneminde 'Shu Wang' olup Chengdu'yu başkent yaptı; Jianwu 1 (MS 25) 4. ay imparator ilan etti; Jianwu 12'de sonu (Wu Han seferi, Chengdu kuşatması). · Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 自立為蜀王，都成都 … 建武元年四月，遂自立為天子，號成家 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (xia) — zh.wikisource.org/wiki/後漢書/卷1下 (okundu): 冬十一月戊寅，吳漢、臧宮與公孫述戰於成都，大破之。述被創，夜死。辛巳，吳漢屠成都 · Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 十二年，述弟恢及子婿史興並為大司馬吳漢…所破，戰死", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Çengdu (Chengdu)", "Xi'an (Chang'an)"], taraflar:["osmanli", "chengjia-gongsun-shu"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Chengjia (成家, Gongsun Shu): başlangıç (建武元年四月，遂自立為天子，號成家)» (m-019904, devletler.js, 0025-01-01)" },
  { kimlik:"m-001077", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Hou Han shu 1a, Jianwu 1: Chimei Chang'an'a girdi, saray yaktı; aynı ay Deng Yu Chang'an'a girip 11 imparatorun tabletlerini Gao Miao'ya götürdü (kısa süreli Han girişi). Chimei'nin Chang'an'dan çıkışı (künye t=0027) okunmadı.", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «→ sahipsiz aralık» | DOGUASYA4-0101 düzeltme: önceki metin «Xi'an (Chang'an): Kızıl Kaşlılar Rejimi (Jianshi) → belirsiz dönem»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Chimei'nin Chang'an'dan çıkışı henüz kaynaktan doğrulanmadı.» | DOGUASYA4-0101 düzeltme: önceki metin «ılar Rejimi (Jianshi) döneminden sonra haritada boş görünür. Kaynak: Hou Han shu 1a, Jianwu 1: Chimei Chang'an'a girdi, sarayı yaktı; aynı ay Deng Yu Chang'an'a girip 11 imparatorun tabletlerini Gao Miao'ya götürdü (kısa süreli Han girişi).»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0027-01-01",
   "k": "diger",
@@ -677,34 +663,8 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { kimlik:"m-001273", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Çengdu (Chengdu) noktalarında sahiplik sahipsiz aralık'dan Cheng-Han (成漢)'ya geçer.» · «Kaynak geçiş bilgisi: Jin shu 121 (Li Xiong): Luo Te kapıyı açıp Li Xiong'u içeri aldı, 'Chengdu'yu aldı'; Yongxing 1'de (304) 'Chengdu Wang' ilan etti. Son: Li Shi (Jiaming 2, 3. ay 17. gün) Huan Wen'e teslim mektubu.» | DOGUASYA4-0101 düzeltme: önceki metin «Çengdu (Chengdu): Cheng-Han (成漢) dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Çengdu (Chengdu): belirsiz dönem → Cheng-Han (成漢)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0304-01-01",
-  "k": "diger",
-  "b": "Çengdu (Chengdu): Cheng-Han (成漢) dönemi başladı",
-  "gun": "MS 304",
-  "yer": "Çengdu (Chengdu)",
-  "d": "Li Xiong Chengdu'yu aldı ve 304'te kendini Chengdu kralı ilan etti.",
-  "kaynak": "Jin shu 121 (Li Xiong): Luo Te kapıyı açıp Li Xiong'u içeri aldı, 'Chengdu'yu aldı'; Yongxing 1'de (304) 'Chengdu Wang' ilan etti. Son: Li Shi (Jiaming 2, 3. ay 17. gün) Huan Wen'e teslim mektubu.",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Çengdu (Chengdu)"
-  ]
- },
- { kimlik:"m-001315", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Xi'an (Chang'an) noktalarında sahiplik sahipsiz aralık'dan Önceki Qin (前秦)'ya geçer.» · «Kaynak geçiş bilgisi: Jin shu 112 (Fu Jian/Fu Jiàn zaiji): Yonghe 7'de Fu Jian kendini Tianwang ilan edip Chang'an'da saray kurdu (Du Hong'un Chang'an'ı işgali sona erer).» | DOGUASYA4-0101 düzeltme: önceki metin «Xi'an (Chang'an): Önceki Qin (前秦) dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Xi'an (Chang'an): belirsiz dönem → Önceki Qin (前秦)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0351-01-01",
-  "k": "diger",
-  "b": "Xi'an (Chang'an): Önceki Qin (前秦) dönemi başladı",
-  "gun": "MS 351",
-  "yer": "Xi'an (Chang'an)",
-  "d": "Fu Jian 351'de Chang'an'da kendini hükümdar ilan edip saray kurdu; Du Hong'un şehirdeki hâkimiyeti sona erdi.",
-  "kaynak": "Jin shu 112 (Fu Jian/Fu Jiàn zaiji): Yonghe 7'de Fu Jian kendini Tianwang ilan edip Chang'an'da saray kurdu (Du Hong'un Chang'an'ı işgali sona erer).",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Xi'an (Chang'an)"
-  ]
- },
+ { kimlik:"m-001273", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Çengdu (Chengdu) noktalarında sahiplik sahipsiz aralık'dan Cheng-Han (成漢)'ya geçer.» · «Kaynak geçiş bilgisi: Jin shu 121 (Li Xiong): Luo Te kapıyı açıp Li Xiong'u içeri aldı, 'Chengdu'yu aldı'; Yongxing 1'de (304) 'Chengdu Wang' ilan etti. Son: Li Shi (Jiaming 2, 3. ay 17. gün) Huan Wen'e teslim mektubu.» | DOGUASYA4-0101 düzeltme: önceki metin «Çengdu (Chengdu): Cheng-Han (成漢) dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", ic_not_b_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Çengdu (Chengdu): belirsiz dönem → Cheng-Han (成漢)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", toprak:true, onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"0304-01-01", k:"diger", b:"Çengdu (Chengdu): Cheng-Han (成漢) dönemi başladı", gun:"MS 304", yer:"Çengdu (Chengdu)", d:"Li Xiong Chengdu'yu aldı ve 304'te kendini Chengdu kralı ilan etti.", kaynak:"Jin shu 121 (Li Xiong): Luo Te kapıyı açıp Li Xiong'u içeri aldı, 'Chengdu'yu aldı'; Yongxing 1'de (304) 'Chengdu Wang' ilan etti. Son: Li Shi (Jiaming 2, 3. ay 17. gün) Huan Wen'e teslim mektubu. · Fang Xuanling vd., Jin shu, juan 121 «Zaiji 21: Li Xiong» (以永興元年僭稱成都王，赦其境內，建元為建興…李特以惠帝太安元年起兵，至此六世，凡四十六年，以穆帝永和三年滅) — zh.wikisource.org/wiki/晉書/卷121 (okundu)", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Çengdu (Chengdu)"], taraflar:["osmanli", "cheng-han"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Cheng-Han (成漢): başlangıç» (m-020059, devletler.js, 0304-01-01) notu: #580: b'den tasinan kaynak/calisma notu: (kaynak: Fang Xuanling vd., Jin shu, juan 121 «Zaiji 21: Li Xiong» (以永興元年僭稱成都王，赦其境內，建元為建興…李特以惠帝太安元年起兵，至此六世，凡四十六年，以穆帝永和三年滅) — zh.wikisource.org/wiki/晉書/卷121 (okundu))" },
+ { kimlik:"m-001315", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Xi'an (Chang'an) noktalarında sahiplik sahipsiz aralık'dan Önceki Qin (前秦)'ya geçer.» · «Kaynak geçiş bilgisi: Jin shu 112 (Fu Jian/Fu Jiàn zaiji): Yonghe 7'de Fu Jian kendini Tianwang ilan edip Chang'an'da saray kurdu (Du Hong'un Chang'an'ı işgali sona erer).» | DOGUASYA4-0101 düzeltme: önceki metin «Xi'an (Chang'an): Önceki Qin (前秦) dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", ic_not_b_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Xi'an (Chang'an): belirsiz dönem → Önceki Qin (前秦)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", toprak:true, onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"0351-01-01", k:"diger", b:"Xi'an (Chang'an): Önceki Qin (前秦) dönemi başladı", gun:"MS 351", yer:"Xi'an (Chang'an)", d:"Fu Jian 351'de Chang'an'da kendini hükümdar ilan edip saray kurdu; Du Hong'un şehirdeki hâkimiyeti sona erdi.", kaynak:"Jin shu 112 (Fu Jian/Fu Jiàn zaiji): Yonghe 7'de Fu Jian kendini Tianwang ilan edip Chang'an'da saray kurdu (Du Hong'un Chang'an'ı işgali sona erer). · Fang Xuanling vd., Jin shu, juan 112 — zh.wikisource.org/wiki/晉書/卷112 (okundu) «Zaiji 12 Fu Jian (苻健)»: 永和七年，僭稱天王、大單于…建元皇始…置百官于長安 · Fang Xuanling vd., Jin shu, juan 8 — zh.wikisource.org/wiki/晉書/卷008 (okundu): 永和七年 苻健僭稱王，國號秦; 永和八年 僭帝號于長安 · Fang Xuanling vd., Jin shu, juan 9 — zh.wikisource.org/wiki/晉書/卷009 (okundu) (Xiaowu di ji) 太元十九年: 苻登爲姚興所殺，登太子崇奔于湟中，僭稱皇帝", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Xi'an (Chang'an)"], taraflar:["osmanli", "onceki-qin"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Önceki Qin (前秦): başlangıç (永和七年，僭稱天王、大單于，赦境內死罪，建元皇始)» (m-020106, devletler.js, 0351-01-01)" },
  { kimlik:"m-001319", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Köln (Colonia Claudia Ara Agrippinensium) noktalarında sahiplik sahipsiz aralık'dan Roma İmparatorluğu (Prinkipat-Dominat, birleşik)'ya geçer.» · «Kaynak geçiş bilgisi: Ammianus 16.3.2: Julian Köln'e girdi, Frank krallarıyla barış yaptı, şehri 'en müstahkem' olarak teslim aldı.» | DOGUASYA4-0101 düzeltme: önceki metin «Köln (Colonia Claudia Ara Agrippinensium): Roma İmparatorluğu (Prinkipat-Dominat, birleşik) dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Köln (Colonia Claudia Ara Agrippinensium): belirsiz dönem → Roma İmparatorluğu (Prinkipat-Dominat, birleşik)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0356-01-01",
   "k": "diger",
@@ -736,21 +696,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Petra"
   ]
  },
- { kimlik:"m-001419", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Dunhuang, Zhangye (Ganzhou) noktalarında sahiplik sahipsiz aralık'dan Kuzey Liang (北涼)'ya geçer.» · «Kaynak geçiş bilgisi: Jin shu 129 (Juqu Mengxun): Duan Ye Jiankang'da Liang Hakimi (Shenxi 1 = 397) olunca Mengxun'u Zhangye valisi yaptı; Longan 5'te (401) Mengxun Zhangye Gong ilan edildi; Yixi 8'de (412) Hexi Wang; Wei shu 4a Taiyan 5 (439) Taiwu Guzang'ı aldı, Muqian teslim.» | DOGUASYA4-0101 düzeltme: önceki metin «Dunhuang, Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Dunhuang, Zhangye (Ganzhou): belirsiz dönem → Kuzey Liang (北涼)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0397-01-01",
-  "k": "diger",
-  "b": "Dunhuang, Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi başladı",
-  "gun": "MS 397",
-  "yer": "Dunhuang / Zhangye (Ganzhou)",
-  "d": "Duan Ye 397'de Liang valisi oldu ve Juqu Mengxun'u Zhangye valiliğine getirdi; Kuzey Liang dönemi başladı.",
-  "kaynak": "Jin shu 129 (Juqu Mengxun): Duan Ye Jiankang'da Liang Hakimi (Shenxi 1 = 397) olunca Mengxun'u Zhangye valisi yaptı; Longan 5'te (401) Mengxun Zhangye Gong ilan edildi; Yixi 8'de (412) Hexi Wang; Wei shu 4a Taiyan 5 (439) Taiwu Guzang'ı aldı, Muqian teslim.",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Dunhuang",
-   "Zhangye (Ganzhou)"
-  ]
- },
+ { kimlik:"m-001419", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Dunhuang, Zhangye (Ganzhou) noktalarında sahiplik sahipsiz aralık'dan Kuzey Liang (北涼)'ya geçer.» · «Kaynak geçiş bilgisi: Jin shu 129 (Juqu Mengxun): Duan Ye Jiankang'da Liang Hakimi (Shenxi 1 = 397) olunca Mengxun'u Zhangye valisi yaptı; Longan 5'te (401) Mengxun Zhangye Gong ilan edildi; Yixi 8'de (412) Hexi Wang; Wei shu 4a Taiyan 5 (439) Taiwu Guzang'ı aldı, Muqian teslim.» | DOGUASYA4-0101 düzeltme: önceki metin «Dunhuang, Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", ic_not_b_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Dunhuang, Zhangye (Ganzhou): belirsiz dönem → Kuzey Liang (北涼)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", toprak:true, onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:1, t:"0397-01-01", k:"diger", b:"Dunhuang, Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi başladı", gun:"MS 397", yer:"Dunhuang / Zhangye (Ganzhou)", d:"Duan Ye 397'de Liang valisi oldu ve Juqu Mengxun'u Zhangye valiliğine getirdi; Kuzey Liang dönemi başladı.", kaynak:"Jin shu 129 (Juqu Mengxun): Duan Ye Jiankang'da Liang Hakimi (Shenxi 1 = 397) olunca Mengxun'u Zhangye valisi yaptı; Longan 5'te (401) Mengxun Zhangye Gong ilan edildi; Yixi 8'de (412) Hexi Wang; Wei shu 4a Taiyan 5 (439) Taiwu Guzang'ı aldı, Muqian teslim. · Fang Xuanling vd., Jin shu, juan 129 — zh.wikisource.org/wiki/晉書/卷129 (okundu) «Zaiji 29 Juqu Mengxun»: 推光建康太守段業為使持節、大都督、龍驤大將軍、涼州牧、建康公，改呂光龍飛二年為神璽元年 · Fang Xuanling vd., Jin shu, juan 10 — zh.wikisource.org/wiki/晉書/卷010 (okundu): 隆安元年 光建康太守段業自號涼州牧; 隆安五年 沮渠蒙遜殺段業，自號大都督、北涼州牧 · Wei Shou, Wei shu, juan 4 shang «Shizu ji» 太延五年: 九月丙戌…牧犍與左右文武五千人面縛軍門 — zh.wikisource.org/wiki/魏書/卷4上 (okundu)", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Dunhuang", "Zhangye (Ganzhou)"], taraflar:["osmanli", "kuzey-liang"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Kuzey Liang (北涼): başlangıç (改呂光龍飛二年為神璽元年)» (m-020141, devletler.js, 0397-01-01)" },
  { kimlik:"m-001425", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «→ sahipsiz aralık» | DOGUASYA4-0101 düzeltme: önceki metin «Dunhuang: Kuzey Liang (北涼) → belirsiz dönem»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","ic_not":"Okur metninden taşındı (AMERIKA-0101): Dunhuang noktalarında sahiplik Kuzey Liang (北涼)'dan sahipsiz aralık'ya geçer. Kaynak geçiş bilgisi: Jin shu 87 (Liang Wuzhao wang Li Xuansheng/Hao zhuan): Longan 4'te Jinchang tarafı altı komutanlığı çağırıp Li Hao'yu seçti; 'Li Hao Longan 4'te kuruldu, Song Shaodi Jingping 1'e kadar' (metin sonu 423); Wei shu 99 aynı. Hou Han/ZZTJ bitişi 421 (Mengxun Jiuquan'ı alır) — metinde 'Jiuquan'ı aldı' (Jin shu 129) ama yıl okunmadı.","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0400-01-01",
   "k": "diger",
@@ -807,20 +753,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Zhangye (Ganzhou)"
   ]
  },
- { kimlik:"m-000910", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye osrhoene — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-0131-01-01",
-  "k": "diger",
-  "b": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlar",
-  "gun": "MÖ 132",
-  "yer": "Urfa (Edessa / Orhai / Vodina)",
-  "d": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.",
-  "kaynak": "Atlasın devlet kaydı («osrhoene»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Urfa"
-  ]
- },
+ { kimlik:"m-000910", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye osrhoene — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:true, onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:1, t:"-0131-01-01", k:"diger", b:"Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlar", gun:"MÖ 132", yer:"Urfa (Edessa / Orhai / Vodina)", d:"Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.", kaynak:"Atlasın devlet kaydı («osrhoene»); maddeye özel kaynak yazılmadı · Encyclopaedia Iranica, 'Abgar' (J. B. Segal; Vol. I/2, 210-213) — https://www.iranicaonline.org/articles/abgar/ (okundu, Wayback): kral listesi 'the early names and dates should be regarded with caution': Aryu 132-127 B.C. ... Abgar X Frahad 240-42 · Encyclopaedia Iranica, 'Edessa' (okundu): Seleukos gücü II. yy sonunda çökünce küçük krallık", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Urfa"], taraflar:["osmanli", "osrhoene"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Osrhoene (Edessa) Krallığı: başlangıç» (m-019768, devletler.js, -0131-01-01) notu: #580: b'den tasinan kaynak/calisma notu: (Aryu, 132-127 B.C.; ... Maʿnu IX, son of Abgar, 214-40; Abgar X Frahad, son of Maʿnu, 240-42 (Iranica, Abgar))" },
  { kimlik:"m-000898", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0145-01-01",
   "k": "diger",
@@ -1528,20 +1461,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Mari"
   ]
  },
- { kimlik:"m-001073", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0025-01-01",
-  "k": "diger",
-  "b": "Xi'an (Chang'an): Kızıl Kaşlılar Rejimi (Jianshi) dönemi başlar",
-  "gun": "MS 25",
-  "yer": "Xi'an (Chang'an)",
-  "d": "Xi'an (Chang'an): Kızıl Kaşlılar Rejimi (Jianshi) dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.",
-  "kaynak": "Fan Ye, Hou Hanshu 11 (Liu Xuan / Liu Penzi), 更始三年 (MS 25); 六月，遂立盆子為帝，自號建世元年 — «九月，赤眉入城。更始單騎走，從厨城門出。»", "ic_not_d":"DUNYA-1102 hücre 8 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye chimei-jianshi — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js) dayanak olamaz, değiştirildi. 25 MS uyumlu. Chang'an'ın Chimei'ye geçişi 更始三年 9. ay (Çin takvimi); Penzi'nin ilanı 6. ayda, Chang'an dışında. Gün dönüşümü için Academia Sinica tablosuna ulaşılamadı (401); gün önerilmedi.",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Xi'an (Chang'an)"
-  ]
- },
+ { kimlik:"m-001073", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:true, onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"0025-01-01", k:"diger", b:"Xi'an (Chang'an): Kızıl Kaşlılar Rejimi (Jianshi) dönemi başlar", gun:"MS 25", yer:"Xi'an (Chang'an)", d:"Xi'an (Chang'an): Kızıl Kaşlılar Rejimi (Jianshi) dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.", kaynak:"Fan Ye, Hou Hanshu 11 (Liu Xuan / Liu Penzi), 更始三年 (MS 25); 六月，遂立盆子為帝，自號建世元年 — «九月，赤眉入城。更始單騎走，從厨城門出。» · Fan Ye, Hou Han shu, juan 11 «Liu Xuan Liu Penzi liezhuan» — zh.wikisource.org/wiki/後漢書/卷11 (okundu): 六月，遂立盆子爲帝，自號建世元年 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (shang) — zh.wikisource.org/wiki/後漢書/卷1上 (okundu): 建武三年 (27) 閏月 丙午 'Chimei yöneticileri Gaozu mühürüyle teslim oldu' (Yiyang) · Fan Ye, Hou Han shu, juan 11 «Liu Xuan Liu Penzi liezhuan» — zh.wikisource.org/wiki/後漢書/卷11 (okundu): 樊崇乃將盆子及丞相徐宣以下三十餘人肉袒降", ic_not_d:"DUNYA-1102 hücre 8 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye chimei-jianshi — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js) dayanak olamaz, değiştirildi. 25 MS uyumlu. Chang'an'ın Chimei'ye geçişi 更始三年 9. ay (Çin takvimi); Penzi'nin ilanı 6. ayda, Chang'an dışında. Gün dönüşümü için Academia Sinica tablosuna ulaşılamadı (401); gün önerilmedi.", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Xi'an (Chang'an)"], taraflar:["osmanli", "chimei-jianshi"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Kızıl Kaşlılar Rejimi (Jianshi): başlangıç (六月，遂立盆子爲帝，自號建世元年)» (m-019903, devletler.js, 0025-01-01)" },
  { kimlik:"m-001189", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:5, dunya:3, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0220-01-01",
   "k": "diger",
@@ -1575,20 +1495,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Uruk (Warka)"
   ]
  },
- { kimlik:"m-001213", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye osrhoene — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0242-01-01",
-  "k": "diger",
-  "b": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi sona erer",
-  "gun": "MS 242",
-  "yer": "Urfa (Edessa / Orhai / Vodina)",
-  "d": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («osrhoene»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Urfa"
-  ]
- },
+ { kimlik:"m-001213", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye osrhoene — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:true, onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"0242-01-01", k:"diger", b:"Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi sona erer", gun:"MS 242", yer:"Urfa (Edessa / Orhai / Vodina)", d:"Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Atlasın devlet kaydı («osrhoene»); maddeye özel kaynak yazılmadı · Encyclopaedia Iranica, 'Abgar' (J. B. Segal; Vol. I/2, 210-213) — https://www.iranicaonline.org/articles/abgar/ (okundu, Wayback): kral listesi 'the early names and dates should be regarded with caution': Aryu 132-127 B.C. ... Abgar X Frahad 240-42 · Encyclopaedia Iranica, 'Edessa' (okundu): Seleukos gücü II. yy sonunda çökünce küçük krallık", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Urfa"], taraflar:["osmanli", "osrhoene", "roma-imp"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Osrhoene (Edessa) Krallığı: sona erer» (m-020008, devletler.js, 0242-01-01) notu: #580: b'den tasinan kaynak/calisma notu: (Aryu, 132-127 B.C.; ... Maʿnu IX, son of Abgar, 214-40; Abgar X Frahad, son of Maʿnu, 240-42 (Iranica, Abgar))" },
  { kimlik:"m-001228", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0265-01-01",
   "k": "diger",
@@ -1603,20 +1510,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Çengdu (Chengdu)"
   ]
  },
- { kimlik:"m-001310", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0347-01-01",
-  "k": "diger",
-  "b": "Çengdu (Chengdu): Cheng-Han (成漢) dönemi sona erer",
-  "gun": "MS 347",
-  "yer": "Çengdu (Chengdu)",
-  "d": "Çengdu (Chengdu): Cheng-Han (成漢) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Jinshu 121 (Zaiji 21, Li Shi), 永和三年 (MS 347); teslim mektubu: 偽嘉寧二年三月十七日 — «以穆帝永和三年滅»", "ic_not_d":"DUNYA-1102 hücre 8 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye cheng-han — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js) dayanak olamaz, değiştirildi. 347 doğru. Mektup tarihi Çin takvimidir (3. ay 17. gün); Academia Sinica tablosu erişilemediği için gün önerilmedi.",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Çengdu (Chengdu)"
-  ]
- },
+ { kimlik:"m-001310", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:true, onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"0347-01-01", k:"diger", b:"Çengdu (Chengdu): Cheng-Han (成漢) dönemi sona erer", gun:"MS 347", yer:"Çengdu (Chengdu)", d:"Çengdu (Chengdu): Cheng-Han (成漢) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Jinshu 121 (Zaiji 21, Li Shi), 永和三年 (MS 347); teslim mektubu: 偽嘉寧二年三月十七日 — «以穆帝永和三年滅» · Fang Xuanling vd., Jin shu, juan 121 «Zaiji 21: Li Xiong» (以永興元年僭稱成都王，赦其境內，建元為建興…李特以惠帝太安元年起兵，至此六世，凡四十六年，以穆帝永和三年滅) — zh.wikisource.org/wiki/晉書/卷121 (okundu)", ic_not_d:"DUNYA-1102 hücre 8 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (künye cheng-han — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js) dayanak olamaz, değiştirildi. 347 doğru. Mektup tarihi Çin takvimidir (3. ay 17. gün); Academia Sinica tablosu erişilemediği için gün önerilmedi.", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Çengdu (Chengdu)"], taraflar:["osmanli", "cheng-han"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Cheng-Han (成漢): sona erer» (m-020099, devletler.js, 0347-01-01) notu: #580: b'den tasinan kaynak/calisma notu: (kaynak: Fang Xuanling vd., Jin shu, juan 121 «Zaiji 21: Li Xiong» (以永興元年僭稱成都王，赦其境內，建元為建興…李特以惠帝太安元年起兵，至此六世，凡四十六年，以穆帝永和三年滅) — zh.wikisource.org/wiki/晉書/卷121 (okundu))" },
  { kimlik:"m-001345", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0386-01-01",
   "k": "diger",
@@ -1645,20 +1539,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Dunhuang"
   ]
  },
- { kimlik:"m-001473", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye kuzey-liang — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "0439-01-01",
-  "k": "diger",
-  "b": "Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi sona erer",
-  "gun": "MS 439",
-  "yer": "Zhangye (Ganzhou)",
-  "d": "Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "Atlasın devlet kaydı («kuzey-liang»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Zhangye (Ganzhou)"
-  ]
- },
+ { kimlik:"m-001473", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye kuzey-liang — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:true, onem:3, dunya:1, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"0439-01-01", k:"diger", b:"Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi sona erer", gun:"MS 439", yer:"Zhangye (Ganzhou)", d:"Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.", kaynak:"Atlasın devlet kaydı («kuzey-liang»); maddeye özel kaynak yazılmadı · Fang Xuanling vd., Jin shu, juan 129 — zh.wikisource.org/wiki/晉書/卷129 (okundu) «Zaiji 29 Juqu Mengxun»: 推光建康太守段業為使持節、大都督、龍驤大將軍、涼州牧、建康公，改呂光龍飛二年為神璽元年 · Fang Xuanling vd., Jin shu, juan 10 — zh.wikisource.org/wiki/晉書/卷010 (okundu): 隆安元年 光建康太守段業自號涼州牧; 隆安五年 沮渠蒙遜殺段業，自號大都督、北涼州牧 · Wei Shou, Wei shu, juan 4 shang «Shizu ji» 太延五年: 九月丙戌…牧犍與左右文武五千人面縛軍門 — zh.wikisource.org/wiki/魏書/卷4上 (okundu)", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Zhangye (Ganzhou)"], taraflar:["osmanli", "kuzey-liang"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Kuzey Liang (北涼): sona erer (是日，牧犍與左右文武五千人面縛軍門)» (m-020177, devletler.js, 0439-01-01)" },
  { kimlik:"m-001531", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:5, dunya:4, bolge_onem:5, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0476-01-01",
   "k": "diger",

@@ -1,8 +1,8 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 4050,
-  "silinen": 1756,
+  "madde": 4127,
+  "silinen": 2152,
   "kunye": 125
  },
  "maddeler": [
@@ -1525,6 +1525,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "d": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir."
@@ -2477,6 +2478,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "eski_b": "Çengdu (Chengdu): sahipsiz aralık → Chengjia (成家, Gongsun Shu)",
@@ -2491,6 +2493,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "d": "Xi'an (Chang'an): Kızıl Kaşlılar Rejimi (Jianshi) dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir."
@@ -2696,6 +2699,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "d": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir."
@@ -2748,6 +2752,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "eski_b": "Çengdu (Chengdu): sahipsiz aralık → Cheng-Han (成漢)",
@@ -2837,6 +2842,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "d": "Çengdu (Chengdu): Cheng-Han (成漢) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir."
@@ -2862,6 +2868,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "eski_b": "Xi'an (Chang'an): sahipsiz aralık → Önceki Qin (前秦)",
@@ -3756,6 +3763,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "eski_b": "Dunhuang, Zhangye (Ganzhou): sahipsiz aralık → Kuzey Liang (北涼)",
@@ -3978,6 +3986,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "d": "Zhangye (Ganzhou): Kuzey Liang (北涼) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir."
@@ -4116,6 +4125,20 @@
     "DOGUASYA4-0101"
    ],
    "d": "Narbonne: Vizigotlar şehre yerleşti, Roma yönetimi sona erdi (Septimania'nın başlangıcı)"
+  },
+  {
+   "kimlik": "m-001524",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0469-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Sâsânî hükümdarı Fîrûz doğuda Akhunlar'la (Eftalit) yaptığı savaşta esir düştü ve ağır şartlarla barışa razı oldu; sonra Doğu İran yağmalandı, Fîrûz'un ordusu yok edilip kendisi öldürüldü.",
+   "yer": "Doğu İran · Merv"
   },
   {
    "kimlik": "m-001531",
@@ -4706,6 +4729,20 @@
    "d": "Wei shu'ya göre Gaochang halkı Ma Ru'yu öldürüp Qu Jia'yı kral yapmıştı; Zhengguang 1. yılda (520) İmparator Suzong elçi Zhao Yi'yi Jia'ya gönderdi."
   },
   {
+   "kimlik": "m-001667",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0531-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Sâsânîlerin en meşhur hükümdarlarından I. Hüsrev (Enûşirvân) 531'de babası Kubâd'ın yerine tahta geçti ve 48 yıl hüküm sürdü (531-579). Yönetimi yeniden örgütledi, vergi, arazi ve ordu reformları yaptı, Mazdek hareketini bastırdı.",
+   "yer": "Medâin · Ktesiphon"
+  },
+  {
    "kimlik": "m-001678",
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "0534-01-01",
@@ -4940,6 +4977,20 @@
    "d": "Nanjing (Jiankang), Fuzhou: Liang (Güney Hanedanı) → Chen Hanedanı; Changsha: Liang (Güney Hanedanı) hâkimiyeti sona erdi."
   },
   {
+   "kimlik": "m-001777",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0559-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Bulgarlar VI. yüzyılda Orta Asya’dan batıya göç eden Avarlar’ın idaresine girdi (559). Utigur siyasî birliği bu tarihten sonra kaynakta bağımsız anılmaz.",
+   "yer": "Pontus bozkırı"
+  },
+  {
    "kimlik": "m-001781",
    "dosya": "data/kronoloji_sinir_cin_ms317.js",
    "t": "0561-02-24",
@@ -5101,14 +5152,17 @@
    "t": "0617-02-10",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "eski_b": "Leshou: Xia (Dou Jiande, 夏) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)",
    "b": "Leshou: Dou Jiande kendini kral ilan etti",
-   "d": "Dou Jiande 617'nin ilk ayında Leshou'da bir sunak kurup kendini Changle kralı ilan etti; şehri başkent yaptı."
+   "d": "Hebei'deki isyancı lider Dou Jiande 617'nin ilk ayında Hejian'ın Leshou bölgesinde bir sunak kurup kendini Changle kralı ilan etti ve görev dağılımı yaptı; Leshou'yu \"Jincheng Sarayı\" adıyla başkent yaptı. Bundan sonra çevre ilçeler çoğunlukla ona geçti.",
+   "yer": "Leshou (Xianxian) · Leshou (Hejian)"
   },
   {
    "kimlik": "m-001956",
@@ -5455,6 +5509,20 @@
    "d": "Amr b. Âs’ın orduları 640-641’de Mısır’ı fethetti; İskenderiye 21 Şevval 21 H’de (Eylül 642) teslim oldu; Bizans hâkimiyeti sona erdi."
   },
   {
+   "kimlik": "m-002202",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0649-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Endican Batı Göktürk Kağanlığı egemenliğine geçti: III. yüzyıldan beri ülkeyi yöneten hanedanın son hükümdarı 649'da Göktürklerle savaşta öldü; kardeşi küçük bir bölgede bir süre daha hüküm sürdü, toprakların hemen hepsi Göktürklerin eline geçti. ‖ Hokand Batı Göktürk Kağanlığı egemenliğine geçti: Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü; topraklar Göktürklere geçti.",
+   "yer": "Endican · Andican · Hokand · Kâsân (Guishan)"
+  },
+  {
    "kimlik": "m-002203",
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "0649-01-01",
@@ -5591,6 +5659,18 @@
    "d": "Cizzah: Üsrûşana Afşinleri yönetimi başladı."
   },
   {
+   "kimlik": "m-002320",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0680-10-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Kûfe'ye gelmekte olan Hz. Hüseyin'in yolu Ubeydullah b. Ziyâd'ın kuvvetlerince kesildi; 10 Muharrem 61'de (10 Ekim 680) Kerbelâ'daki çarpışmada Hz. Hüseyin ve beraberindekilerin tamamına yakını öldürüldü."
+  },
+  {
    "kimlik": "m-002321",
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "0681-01-01",
@@ -5648,6 +5728,20 @@
    "eski_b": "Ecmîr: cahamana egemenliği başladı",
    "b": "Ecmîr: şehir için bilinen ilk tarihli kayıt (Çahamana)",
    "d": "TDV'ye göre Ecmîr'i yöneten prens 682'de Lahor racasıyla akrabalık kurdu. Bu, şehrin kuruluşu değil, tarihi bilinen ilk kayıttır."
+  },
+  {
+   "kimlik": "m-002344",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0684-06-22",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Suriye'de Emevî hânedanının dağılması tehlikesi karşısında Câbiye görüşmelerinden Mervân b. Hakem 3 Zilkade 64'te (22 Haziran 684) halife olarak çıktı; Yezîd'in oğlu Hâlid birinci, Amr b. Saîd ikinci veliaht kabul edildi.",
+   "yer": "Câbiye (Golan, Suriye)"
   },
   {
    "kimlik": "m-002365",
@@ -6127,6 +6221,18 @@
    "d": "Endican ve Hokand: Talas sonrasında Fergana'da Çin hâkimiyeti sona erdi. Bölgede Abbâsîler, Karluklar ve yerel hükümdar çekişti; kalıcı bir hâkimiyet kurulmadı. ‖ Taşkent Abbâsî Hilâfeti egemenliğine geçti: Talas sonrası Çaç (Taşkent) Abbâsî himayesine girdi; Çin hâkimiyeti sona erdi."
   },
   {
+   "kimlik": "m-002638",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "0751-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Langobard kralı Aistulf 750-751’de Ravenna’yı ele geçirdi ve son eksarh Eutychius ile Bizans eksarhlığı sona erdi; böylece Bizans’ın Apenin’lerin kuzeyindeki tek büyük merkezi düştü, yalnız Venedik ve İstria’nın bir kısmı imparatorluğa bağlı kaldı."
+  },
+  {
    "kimlik": "m-002669",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0756-01-18",
@@ -6247,6 +6353,18 @@
    "d": "Yong Prensi Li Kuo komutasındaki Tang ordusu Luoyang’ın kuzeyinde Hengshui’de (Heng-su) isyancıları ağır yenilgiye uğrattı; Shi Chaoyi Jizhou’ya kaçtı, Luoyang, Hebei (Heyang), Bian, Zheng, Hua, Xiang, Wei vb. Tang’a döndü. ‖ Luoyang: Yan (An Lushan, 大燕) yönetimi sona erdi, Tang yönetimi başladı."
   },
   {
+   "kimlik": "m-002735",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "0764-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Abbâsî valisi Yezîd b. Esîd'in evlendiği Hazar prensesinin doğumda ölmesini kasıtlı sayan hakan, As-Tarhan komutasında ordu gönderdi; 764'te Tiflis ele geçirildi."
+  },
+  {
    "kimlik": "m-002742",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0766-01-01",
@@ -6359,6 +6477,18 @@
    "d": "Chapa Hanedanı'nın IX. yüzyılın ilk çeyreğinde hüküm süren bir hükümdarı bilinir. Yıl kesin değil."
   },
   {
+   "kimlik": "m-002863",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "0809-01-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "yer": "Sredets (Sofya)"
+  },
+  {
    "kimlik": "m-002865",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0810-01-01",
@@ -6370,6 +6500,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Quiriguá: Quiriguá Krallığı yönetimi sona erdi. Yıl kesin değil."
+  },
+  {
+   "kimlik": "m-002884",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0813-09-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Emîn'le Me'mûn arasındaki iç savaş Bağdat'ın uzun kuşatmasıyla sonuçlandı; Emîn 24 Muharrem 198 gecesi (24 Eylül 813) öldürüldü. Savaş Arap ve İranlı unsurların iktidar mücadelesi olarak yorumlanır; Me'mûn'un galibiyeti Arapları devlet idaresinden uzaklaştırdı."
   },
   {
    "kimlik": "m-002909",
@@ -6478,6 +6620,46 @@
    "d": "832'de «Man isyancıları» (muhtemelen Nanzhao) Pyu başkenti Halin'i yağmalayıp 3000 esiri Yunnanfu'ya götürdü; Hall «Pyu devleti burada mı bitti? Duyduğumuz son haber bu» der. Prome'de de Pyu dönemi bununla biter sayılır."
   },
   {
+   "kimlik": "m-002974",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0833-08-09",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Bizans seferi sırasında 18 Receb 218'de (9 Ağustos 833) ölen Me'mûn'un yerine bazı kumandanlar oğlu Abbas'ı istedi; Afşin başta Türk kumandanlar kardeşi Mu'tasım'ı destekledi. Mu'tasım Bağdat'a dönüp taç giydi ve ordunun ağırlığını Türklere kaydırdı.",
+   "yer": "Bedendûn (Pozantı)"
+  },
+  {
+   "kimlik": "m-002979",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0835-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Mi-ch'en 835'te bir Nanzhao saldırısıyla yıkıldı. Nanzhao'nun Pyu ve komşu Mon devletleri üzerindeki baskısı 760 dolaylarında başlamıştı."
+  },
+  {
+   "kimlik": "m-002991",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0838-01-04",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Me'mûn'dan beri bastırılamayan, Azerbaycan'da yaklaşık yirmi yıl Abbâsî ordularını yıpratan Hürremî isyanı, Mu'tasım'ın Afşin'i Cibâl ve Azerbaycan'a göndermesiyle sona erdi. Karargâhı Bezz'i kaybeden Bâbek bir Ermeni'nin yanına sığındıktan sonra yakalandı; Afşin onu Berzend'e, oradan halifenin emriyle Sâmerrâ'ya götürdü. 3 Safer 223'te (4 Ocak 838) halifenin huzurunda el ve ayakları kesilerek idam edildi; Mu'tasım Müslüman hükümdarlara zafernâmeler gönderdi.",
+   "yer": "Sâmerrâ · Bez (Azerbaycan) / Sâmerrâ"
+  },
+  {
    "kimlik": "m-002997",
    "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
    "t": "0840-01-01",
@@ -6530,6 +6712,18 @@
    "eski_b": "Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz — Yarlung",
    "b": "Yarlung: Tibet İmparatorluğu (Tubo) egemenliği sona erdi",
    "d": "Tibet İmparatorluğu'nun son hükümdarı Glang-dar-ma yaklaşık 842'de öldürüldü; imparatorluğun Yarlung'daki egemenliği sona erdi. Yalnız yıl biliniyor."
+  },
+  {
+   "kimlik": "m-003018",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "0843-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "840'ta Platani, Caltabellotta, Corleone ve 842'de bütün Mâzere bölgesi alındıktan sonra, ertesi yıl (843) adanın kuzeydoğusundaki Messina Emîr I. Muhammed devrinde Ağlebîler'e teslim oldu; stratejik boğaz kontrol altına alındı."
   },
   {
    "kimlik": "m-003021",
@@ -6816,6 +7010,34 @@
    "d": "261 (874-75) yılında Mâverâünnehir idaresi fermanla Nasr b. Ahmed'e verildi; Semerkant'ta oturan Nasr aynı yıl Buhara halkının isteğiyle kardeşi İsmâil b. Ahmed'i Buhara'ya vali tayin etti. Bazı araştırmacılar bu tarihi devletin kuruluşu sayar."
   },
   {
+   "kimlik": "m-003162",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "0876-04-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Receb 262'de (Nisan 876) Ya'kūb, Bağdat'a 50 mil mesafedeki Deyrülâkūl'de Abbâsî kuvvetlerine karşı hayatında ilk defa yenildi; Saffârî ilerleyişi Irak'ta durdu. Ya'kūb öcünü almak için hazırlık yaparken, üç yıl sonra öldü.",
+   "yer": "Deyrülâkūl (Bağdat'a 50 mil) · Deyrülâkūl (Bağdat yakını)"
+  },
+  {
+   "kimlik": "m-003179",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "0879-06-09",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Saffârî hânedanının kurucusu Ya'kūb b. Leys, Abbâsîler'e karşı yeni hazırlıklar içindeyken 14 Şevval 265'te (9 Haziran 879) öldü. Vasiyeti üzerine kardeşi Amr hânedanın başına geçti; küçük kardeş Ali kabul etmediyse de ordu Amr'a biat etti. Amr hemen Halife Mu'temid'e itaatini bildirdi, halife ona bazı vilâyetlerin idaresini ve Bağdat şurtalığını verdi.",
+   "yer": "yer TDV'de belirtilmemiş · Dizfûl"
+  },
+  {
    "kimlik": "m-003181",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0879-10-20",
@@ -6856,6 +7078,18 @@
    "d": "Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı."
   },
   {
+   "kimlik": "m-003207",
+   "dosya": "data/kronoloji_cok_ms1_1000_batiavrupa.js",
+   "t": "0885-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Yüz binleri bulduğu söylenen Viking ordusu Paris'i kuşattı (885-886); Kont Odo Piskopos Joscelin'le kenti savundu. Şişman Charles para vererek Vikingleri uzaklaştırdı."
+  },
+  {
    "kimlik": "m-003217",
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "0888-01-01",
@@ -6878,6 +7112,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Fuzhou: Tang Hanedanı → Min Krallığı."
+  },
+  {
+   "kimlik": "m-003241",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0892-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Türk kumandanların baskısından kurtulmak isteyen Mu'temid 892'de hilâfet merkezini Sâmerrâ'dan Bağdat'a nakletti; 56 yıllık 'Sâmerrâ devri' sona erdi. Merkezin dönmesi halifenin siyasî nüfuzunu fazla artırmadı."
   },
   {
    "kimlik": "m-003254",
@@ -6952,6 +7198,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "d": "Wang Xingyu’nun yenilgisinin ardından Tang sarayı Hedong valisi Li Keyong’un unvanını Jin Prensi’ne yükseltti; Taiyuan (Jinyang) Shatuo prensliğinin merkezi oldu."
@@ -7028,6 +7275,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "d": "Tang imparatoru Zhaozong Yang Xingmi’yi Doğu Yönü Komutanı ve Wu Kralı (吳王) yaptı; Huainan’ın merkezi Yangzhou Wu devletinin başkenti oldu. ‖ Nanking (Nanjing): Tang yönetimi sona erdi, Yang Wu yönetimi başladı."
@@ -7233,6 +7481,30 @@
    "d": "Frank kralı III. Charles (Basit Charles, Charles le Simple) 911'de Saint-Clair-sur-Epte'te Normanlarla antlaşma yaptı; Normanlardan bir kısmı vaftiz edildi ve sonradan Normandiya dükalığı adıyla anılacak toprak onlara bırakıldı. Frank kralı Rollo'ya (Rollon) Rouen ile Seine ağzını, Seine'in aşağı vadisini verdi; Rollo vaftiz olup krala bağlandı. Antlaşma Normandiya'nın kuruluşu sayılır. Rollo ile kralın kızkardeşinin evlenmesi hikâyesi Dudo'nun anlatısıdır ve çok şüphelidir."
   },
   {
+   "kimlik": "m-003408",
+   "dosya": "data/olaylar_ortacag_italya_dogu_avrupa.js",
+   "t": "0911-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Oleg'in elçileri Bizans İmparatoru VI. Leon ve kardeşleriyle ticaret, esir fidyesi ve hukuki yargı hükümleri içeren bir antlaşma imzaladı. Metin Rus hukukunun ve Rus-Bizans ilişkilerinin en eski belgesi sayılır."
+  },
+  {
+   "kimlik": "m-003427",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0913-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Zhou Dewei komutasındaki Jin ordusu Youzhou’ya girdi; Liu Shouguang önce teslim olacağını söyleyip sözünden döndü, kent saldırıyla alındı. Liu Shouguang karısı ve oğullarıyla Cangzhou’ya kaçarken yolunu şaşırdı, açlıktan uğradığı köyde tanınıp yakalandı ve Youzhou’ya getirildi; sonra Taiyuan’da öldürüldü (914). Zhou Dewei Lulong (Youzhou) valisi atandı; Yan sona erdi. (Pekin (Hanbalık) sahibi Yan (Liu Shouguang, 燕) → Jin (Li Keyong, Shatuo prensliği))"
+  },
+  {
    "kimlik": "m-003429",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0914-01-01",
@@ -7324,9 +7596,10 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Komutan Zhang Wenli ve Wang Deming’in askerleri Zhao Prensi Wang Rong’u öldürüp Wang ailesini kırdı; Zhang Wenli Jin Kralı Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi. Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu."
+   "d": "Komutan Zhang Wenli (Wang Deming) Zhao Prensi Wang Rong’u saray ormanında gece askerlerine öldürttü, Wang ailesini kırdı ve kendini Zhenzhou vekil valisi ilan etti; Jin Kralı Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi, Jin ona önce vali payesi verdi. Zhao Prensliği sona erdi; Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu."
   },
   {
    "kimlik": "m-003477",
@@ -7423,6 +7696,18 @@
    "d": "Li Jiji ve Guo Chongtao komutasındaki Tang ordusu Chengdu’ya ilerlerken Önceki Shu imparatoru Wang Yan, Qiqiqiao’da (Yedi Li Köprüsü) teslim oldu; Sichuan Sonraki Tang’a geçti."
   },
   {
+   "kimlik": "m-003547",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0928-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Dachanghe (Da Changhe) hanedanının son hükümdarı Zheng Long'u öldüren Yang Ganzhen, kendi adamı Zhao Shanzheng'i tahta çıkardı; Zheng ailesinin 927'deki sonunun ardından 928'de Da Tianxing devleti kuruldu. Dali (Yangjümie) ve yöresi Dachanghe'den Da Tianxing'e geçti. Zhao'nun hükümdarlığı yaklaşık on ay sürdü."
+  },
+  {
    "kimlik": "m-003558",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0929-01-01",
@@ -7450,6 +7735,18 @@
    "gun": "929 (yalnız yıl biliniyor)"
   },
   {
+   "kimlik": "m-003569",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0929-03-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Hamdânîler'in gerçek kurucusu Ebü'l-Heycâ, Muktedir'in geçici tahttan indirilmesi sırasında Bağdat'taki karışıklıkta öldü. Ölümünün ardından hânedan, oğlu Nâsırüddevle Hasan'ın Musul kolu ve onun kardeşi Seyfüddevle'nin Halep koluna ayrıldı."
+  },
+  {
    "kimlik": "m-003581",
    "dosya": "data/kronoloji_sinir_antik_bizans_komsu.js",
    "t": "0931-01-01",
@@ -7474,6 +7771,32 @@
    "d": "Abbâsî nominal hilâfeti içindeki yerel hanedanlar (Dülefâ, Saffârî, Sâmânî, Ziyârî) için kaynakta yıl verilmez."
   },
   {
+   "kimlik": "m-003609",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0935-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Nâsırüddevle Hasan Musul'u geri alıp amcası Saîd'i öldürttü; Halife Râzî'nin Musul'a gönderdiği vezir İbn Mukle şehri ele geçirdiyse de aynı yıl Hasan halifenin kuvvetlerini bozguna uğratıp Musul'u, Diyârırebîa, Diyârımudar ve Diyarbekir'le birlikte tekrar zaptetti."
+  },
+  {
+   "kimlik": "m-003610",
+   "dosya": "data/olaylar_ortacag_iran_hint_magrib.js",
+   "t": "0935-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Ziyârî hânedanının kurucusu Merdâvîc, hizmetindeki bir grup Türk askerince İsfahan’da öldürüldü. Kardeşi Veşmgîr aynı yıl yerine geçti ve Sâmânî ordusunu Taberistan’dan uzaklaştırıp Cürcân’ı yeniden zaptetti; Ziyârî devleti Büveyhîler’in yükselişinin gölgesinde Taberistan–Cürcân’a sıkıştı.",
+   "yer": "Isfahan"
+  },
+  {
    "kimlik": "m-003611",
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "0935-08-04",
@@ -7496,6 +7819,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu. (Pekin (Hanbalık) sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Liao Hanedanı (Kitan / Hıtay)) ‖ Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle imparator ilan edip devlet adını Jin koydu; kuruluş bildirisinde Youzhou (Pekin), Yunzhou (Datong) dahil On Altı Vilayet Kitan’a bırakıldı. ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti."
+  },
+  {
+   "kimlik": "m-003630",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0937-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Duan Siping Yang Ganzhen'i yenip ortadan kaldırdı, Dali'yi (Yangjümie) başkent yaptı; Zhao ve Yang hanedanları toplam dokuz yıl (928-937) ayakta kalmıştı."
   },
   {
    "kimlik": "m-003635",
@@ -7534,6 +7869,20 @@
    "d": "II. Ramiro'nun Madrid'e saldırdığı 933'ten beri süren karşılıklı akınlar 1 Ağustos 939'da (11 Şevval 327) Simancas surları önünde Müslümanların bozgunuyla sonuçlandı."
   },
   {
+   "kimlik": "m-003658",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0940-09-10",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "İhşîd'in kardeşi Ebû Nasr Hüseyin Lücûn'da mağlûp edilip öldürüldü; ardından taraflar Remle'yi sınır kabul eden bir antlaşma yaptı. Buna göre Mısır İhşîdîler'e, Suriye İbn Râik'e ait olacak, İbn Râik'e yıllık 140.000 dinar vergi ödenecekti.",
+   "yer": "Lücûn / Remle"
+  },
+  {
    "kimlik": "m-003660",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0942-01-01",
@@ -7544,6 +7893,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Mularaja Dharanivaraha'nın tahtını ele geçirdi ve Chapa egemenliğine son verdi; Wadhwan çevresi (Addanaka-desa) Chaulukya krallığına katıldı."
+  },
+  {
+   "kimlik": "m-003672",
+   "dosya": "data/kronoloji_cok_ms1_1000_iber_balkan.js",
+   "t": "0943-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "On üç yaşındaki Semkû'nun iki aylık yönetiminden sonra Muhammed b. Feth (İbn Vâsûl) isyanla 331'de (943) yönetimi ele geçirip Semkû'yu hapse attı."
   },
   {
    "kimlik": "m-003673",
@@ -7571,6 +7932,18 @@
    "eski_b": "Veşmgîr Rey'i Büveyhî emîri Rüknüddevle'ye kaptırır (331/943).",
    "b": "Rüknüddevle Rey'i Ziyârî Veşmgîr'den alıp Cibâl'e hâkim oldu",
    "d": "Karışıklıklardan yararlanan Büveyhî emîri Rüknüddevle Ebû Ali Hasan 331'de (943) Ziyârî topraklarına saldırdı; Veşmgîr'in elindeki Rey'i alıp bütün Cibâl vilâyetlerini hâkimiyeti altına aldı ve Büveyhîler'in Rey-Cibâl kolunu kurdu. Kolun başlangıcı için 335 (947) yılı da verilir."
+  },
+  {
+   "kimlik": "m-003687",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0944-08-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Bağdat'ta Emîrülümerâ Tüzün'ün baskısından kaçıp Musul ve Rakka'ya gelen Halife Müttakī, Rakka'da buluştuğu İhşîd'in Mısır'a gelme davetini kabul etmedi; ancak Mısır'ın yönetimini otuz yıl için ona verdi ve oğlu Ûnûcûr'un veliahtlığını onayladı."
   },
   {
    "kimlik": "m-003690",
@@ -7783,6 +8156,30 @@
    "d": "Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)."
   },
   {
+   "kimlik": "m-003764",
+   "dosya": "data/olaylar_ortacag_bati_avrupa.js",
+   "t": "0955-08-10",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "yer": "Lechfeld, Augsburg yakını"
+  },
+  {
+   "kimlik": "m-003776",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0958-03-25",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Yıllık vergi konusunda anlaşılamayınca Muizzüddevle Musul ve Nusaybin'i ele geçirdi; Nâsırüddevle kardeşi Seyfüddevle'ye sığındı, vergi taahhüdüyle Musul'a döndü."
+  },
+  {
    "kimlik": "m-003777",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0958-04-09",
@@ -7833,6 +8230,18 @@
    ],
    "d": "Nikephoros Phokas komutasındaki Bizans kuvvetleri bir yıl süren kuşatmadan sonra 6 Mart 961’de Kandiye’yi ele geçirdi; 134 yıl süren Müslüman Girit Emirliği sona erdi. Adanın Müslüman halkının bir bölümü adayı terk etti, bir bölümü din değiştirmeye zorlandı. Bizans kuvvetleri artık Anadolu'ya yönelebildi.",
    "yer": "Girit (Resmo) · Girit (Kandiye) · Kandiye (Heraklion)"
+  },
+  {
+   "kimlik": "m-003796",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "0961-10-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Yarım asırlık emirlik ve halifelikten sonra III. Abdurrahman 2 Ramazan 350'de Kurtuba'da öldü; yerine oğlu II. Hakem geçti."
   },
   {
    "kimlik": "m-003803",
@@ -7905,6 +8314,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Changsha: Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng) → Song Hanedanı (Çin)."
+  },
+  {
+   "kimlik": "m-003826",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0964-01-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Taahhüt yerine getirilmeyince Muizzüddevle Musul'u tekrar işgal etti; şehrin yönetimi Nâsırüddevle'nin oğlu Ebû Tağlib Gazanfer'e verildi, Nâsırüddevle Erdümüşt'e sürüldü."
   },
   {
    "kimlik": "m-003828",
@@ -8037,6 +8458,18 @@
    "d": "Wuyue kralı Qian Chu 13 vilayeti Song'a sundu; Wuyue başkenti Hangzhou Song'a geçti. ‖ Fuzhou: Wuyue yönetimi sona erdi, Song yönetimi başladı."
   },
   {
+   "kimlik": "m-003958",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0979-07-29",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Büveyhî Adudüddevle karşısında yenilip Bizans'a sığınan Gazanfer geri döndükten sonra Remle emîri Müferric b. Dağfel'e yenilerek öldürüldü. Onun ölümüyle Hamdânîler'in el-Cezîre ve Musul'daki hâkimiyeti fiilen sona erdi."
+  },
+  {
    "kimlik": "m-003975",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0982-06-26",
@@ -8110,6 +8543,20 @@
     "DOGUASYA4-0101"
    ],
    "d": "Lahor 991'den sonra Hindu Şâhîlerin eline geçti; Siyâlkot Lahor'a bağlı toprak sayılır. ‖ Lahor 982'de Mültan emirinin hâkimiyetindeydi; 991'den sonra Hindûşâhîlerin eline geçti, 1013-1014'te Gazneli Mahmud aldı."
+  },
+  {
+   "kimlik": "m-004046",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "0993-02-26",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Zîrî b. Atıyye Fas'ı işgal eden Fâtımî valisi Yeddû b. Ya'lâ'yı yenip şehri geri aldı (383/993); aynı yıl yeni merkez olarak Vecde şehrinin inşasını başlattı ve oraya taşındı, bu da Endülüs Emevîleri'yle ilişkisini bozdu.",
+   "yer": "Fas (Fez) / Vecde"
   },
   {
    "kimlik": "m-004049",
@@ -8233,6 +8680,20 @@
     "DOGUASYA4-0101"
    ],
    "d": "Bu yerleşimler 1000 yılında şu yönetimdeydi: Almanya (Kutsal Roma 962-1806)."
+  },
+  {
+   "kimlik": "m-004122",
+   "dosya": "data/olaylar_ortacag_italya_dogu_avrupa.js",
+   "t": "1000-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Norveç kralı Olav Tryggvason'un gönderdiği elçilerin baskısıyla Althing, hukuk sözcüsü Þorgeir Ljósvetningagoði'nin 'tek yasa, tek din' önerisi üzerine Hristiyanlığı resmî din olarak kabul etti (999/1000). Adaya ilk misyonerler 981'de gelmişti. Skálholt ve Hólar piskoposlukları sonra İzlanda yazı kültürünün merkezleri oldu.",
+   "yer": "Þingvellir (Althing)"
   },
   {
    "kimlik": "m-004138",
@@ -8647,6 +9108,30 @@
    "d": "Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. (Zhangye (Ganzhou) sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) → Batı Xia (Tangut) Devleti) ‖ Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. ‖ Zhangye (Ganzhou): Xiazhou Dangxiang Yönetimi (Dingnan jun) yönetimi sona erdi, Batı Xia yönetimi başladı. ‖ Dunhuang: Xiazhou Dangxiang Yönetimi (Dingnan jun) yönetimi sona erdi, Batı Xia yönetimi başladı."
   },
   {
+   "kimlik": "m-004441",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1038-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Nasr'ın Fâtımîlerle Humus karşılığında vardığı uzlaşmaya Vezir Anuş Tegin karşı çıkınca iki taraf yeniden savaştı. Nasr b. Sâlih bu savaşta öldürüldü, kardeşi Simâl Halep'te tutunamadı. Anuş Tegin 1038'de Halep'e girdi, ardından Bâlis ve Menbic'i de aldı; birinci Fâtımî Halep hâkimiyeti başladı."
+  },
+  {
+   "kimlik": "m-004446",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1038-02-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Irak Oğuzlarının Azerbaycan'a gitmesiyle boşalan Rey'i Alâüddevle ele geçirdi, ancak kısa süre sonra şehri terk edip İsfahan'ı surlarla tahkim etti."
+  },
+  {
    "kimlik": "m-004450",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1038-10-03",
@@ -8698,6 +9183,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Herat: Büyük Selçuklu Devleti yönetimi sona erdi, Gazneliler yönetimi başladı. ‖ Belh: Büyük Selçuklu Devleti yönetimi sona erdi, Gazneliler yönetimi başladı."
+  },
+  {
+   "kimlik": "m-004484",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1042-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Fâtımî valisi Anuş Tegin ölünce Halep halkı şehri Mirdâsî Simâl b. Sâlih'e teslim etti. Bizans da Fâtımî Devleti de Simâl'in Halep hâkimiyetini tanıdı. Böylece dört yıllık birinci Fâtımî dönemi sona erdi ve Mirdâsî emirliği yeniden kuruldu."
   },
   {
    "kimlik": "m-004490",
@@ -8766,6 +9263,20 @@
    "eski_b": "Sa'de: yemen zeydî imamlığı hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
    "b": "Sa'de: Yemen Zeydî İmamlığı hâkimiyeti sona erdi",
    "d": "Ali b. Muhammed es-Suleyhî 439'da (1047) Cebelimesâr'ı ele geçirdi; Sa'de'deki Zeydî hâkimiyetinin sonu da bu yıla konur. Şehrin kendi günü kesin değil."
+  },
+  {
+   "kimlik": "m-004524",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1047-06-28",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "İbrâhim Yinal'ın seferleriyle Hemedan kesin olarak Selçuklulara bağlandı, ardından Kinkever Kalesi de teslim oldu. Kâkûyî Gerşâsb Büveyhî Hûzistan'ına sürgüne gitti.",
+   "yer": "Kinkever / Hemedan"
   },
   {
    "kimlik": "m-004532",
@@ -8921,6 +9432,18 @@
    "d": "449 (1057) civarında Hilâlîler Kayrevan’ı yağmaladı; Zîrîler Mehdiye’ye çekildi."
   },
   {
+   "kimlik": "m-004611",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1057-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Benî Kilâb arasındaki kıskançlıklardan bunalan Simâl, Halep karşılığında Cübeyl, Beyrut ve Akkâ'nın kendisine verilmesini Fâtımî Halifesi Müstansır'dan istedi. Talebi kabul edilince Halep'i Fâtımîlere teslim edip Akkâ'ya gitti. İkinci Fâtımî Halep hâkimiyeti başladı, ancak Mirdâsî ailesi bu devre razı olmadı."
+  },
+  {
    "kimlik": "m-004613",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1057-03-10",
@@ -8929,11 +9452,12 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "EDITOR2-0101"
    ],
    "eski_b": "Málaga: hammudiler (malaga taifesi) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
    "b": "Málaga: Hammudiler (Malaga Taifesi) hâkimiyeti sona erdi",
-   "d": "TDV'ye göre Hammûdîler Málaga'da 449'a (1057) kadar hüküm sürdü. Yalnız yıl biliniyor."
+   "d": "Hammûdîler Málaga'da 449'a (1057) kadar hüküm sürdü. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-004621",
@@ -8974,6 +9498,20 @@
    "d": "Robert Guiscard'ın dükalığı (1059) Calabria'yı kapsadı; Reggio Bizans'tan Norman dükalığına geçti."
   },
   {
+   "kimlik": "m-004638",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1060-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Mirdâsî kuvvetleri Funeydik'te Fâtımî ordusunu yendi; iki gün sonra Nasr'ın oğlu Reşîdüddevle Mahmûd Halep'i zaptetti. Ücretli Türk askerleri bu başarıda önemli rol oynadı. Fâtımîler Kuzey Suriye'den tamamen çekildi ve bir daha bu bölgeye dönemedi.",
+   "yer": "Funeydik, Halep"
+  },
+  {
    "kimlik": "m-004643",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1061-01-01",
@@ -8984,6 +9522,20 @@
     "DOGUASYA4-0101"
    ],
    "d": "Papa II. Nicolaus’un Sicilya dükü tanıdığı Roberto Guiscardo’nun kardeşi I. Ruggero, Sicilya fethinin ilk adımı olarak Messina’yı ağabeyi adına aldı. Yalnız yıl biliniyor."
+  },
+  {
+   "kimlik": "m-004650",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "1061-01-26",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Bergavâta'yı itaat altına alan Murâbıt emîri Ebû Bekir b. Ömer, Sahrâ'daki Lemtûne ile Cüdâle kabileleri arasında çıkan ihtilâfı çözmek için güneye gitti. Kuzeydeki toprakların yönetimini amcazadesi Yûsuf b. Tâşfîn'e bıraktı; bu devir, Yûsuf'un yükselişinin başlangıcı oldu.",
+   "yer": "Mağrib-i Aksâ"
   },
   {
    "kimlik": "m-004651",
@@ -9083,6 +9635,20 @@
    "d": "Herat: Gazneliler yönetimi sona erdi, Büyük Selçuklu Devleti yönetimi başladı."
   },
   {
+   "kimlik": "m-004692",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1065-04-20",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Simâl'in ölümüyle Halep'e geçen amcası Atıyye, Türkmenlere baskın yaptırınca Türkmen beyi Hârûn yeğen Mahmûd'un hizmetine geçti. Mercidâbık civarındaki savaşta Atıyye yenildi. Mahmûd üç ayı aşan bir kuşatmadan sonra Halep'i ele geçirdi; Mirdâsî iç çekişmesi Türkmenlerin Suriye'deki ağırlığını arttırdı.",
+   "yer": "Mercidâbık, Halep"
+  },
+  {
    "kimlik": "m-004694",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1066-01-01",
@@ -9096,6 +9662,18 @@
    "eski_b": "Hısn-ı Mansûr (Adıyaman): bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
    "b": "Hısn-ı Mansûr (Adıyaman): Selçuklular şehri Bizans'tan aldı",
    "d": "Selçuklu kumandanı Gümüştegin 1066'da Hısn-ı Mansûr'u (Adıyaman) Bizans'tan aldı; Türkler şehri ilk kez ele geçirdi. Yalnız yıl biliniyor."
+  },
+  {
+   "kimlik": "m-004708",
+   "dosya": "data/kronoloji_cok_once1281_ortadogu.js",
+   "t": "1067-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "992'de Ukaylî Müntefik kolunun ağır darbesinden sonra kendi bölgelerine çekilen ve hac kervanlarına saldıramaz hale gelen Bahreyn Karmatîleri, yerel isyanlar sonucu önce Bahreyn adasındaki, ardından Katîf'teki hâkimiyetlerini yitirdi (459/1067). Devletin elinde yalnız Lahsâ ve çevresi kaldı."
   },
   {
    "kimlik": "m-004713",
@@ -9142,6 +9720,18 @@
    "eski_b": "Polonnaruva Çolalardan Sinhala krallığına geçti (Vijayabahu I, c.1070)",
    "b": "I. Vijayabahu Seylan'ı Çola boyunduruğundan kurtardı; Polonnaruva (Vijayarajapura) başkent oldu",
    "d": "I. Vijayabahu (yaklaşık 1055-1110) yaklaşık 1070'te Seylan'ı Çola boyunduruğundan kurtardı. Çola üssü olan Polonnaruva (Pulatthinagara), Vijayarajapura adıyla Sinhala krallığının başkenti oldu; Anuradhapura da Çola yönetiminden çıktı. Sonraki yüzyıl yarım Seylan tarihinin Polonnaruva çağı sayılır."
+  },
+  {
+   "kimlik": "m-004748",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1070-07-31",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Türkmen akınlarından bunalan Mirdâsî Mahmûd, Fâtımî bağından ayrılarak Büyük Selçuklulara tâbi oldu. Halep'te Abbâsî Halifesi Kāim-Biemrillâh ve Sultan Alparslan adına hutbe okutuldu. Alparslan Mısır seferi öncesi Halep'i iki ay kuşatınca Mahmûd sultanın huzuruna çıktı ve affedildi; Halep Selçuklu nüfuz alanına girdi."
   },
   {
    "kimlik": "m-004749",
@@ -9300,6 +9890,19 @@
    "eski_b": "Mazara del Vallo: sicilya krallığı (norman sicilya kontluğu dahil) hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Mazara del Vallo: Sicilya Krallığı (Norman Sicilya Kontluğu dahil) hâkimiyeti başladı",
    "d": "Mazara del Vallo: Sicilya Krallığı (Norman Sicilya Kontluğu dahil) yönetimi başladı."
+  },
+  {
+   "kimlik": "m-004790",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1073-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "eski_b": "Amalfi Salerno baskısına karşı Roberto il Guiscardo'ya başvurur; Normanlar şehri işgal eder ve bağımsızlık...",
+   "b": "Normanlar Amalfi'yi işgal etti; şehrin bağımsızlığı sona erdi"
   },
   {
    "kimlik": "m-004795",
@@ -9525,6 +10128,18 @@
    "d": "Şeyzer: Büyük Selçuklu Devleti yönetimi başladı."
   },
   {
+   "kimlik": "m-004948",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1086-07-11",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Aynüseylem'den sonra Şerîf el-Huteytî şehri teslimde oyalanınca Tutuş Halep'i kuşatıp aldı, ancak iç kaleyi alamadı. Sultan Melikşah bu gelişmeden hoşnut olmayıp Tutuş'u Dımaşk'a geri çağırdı."
+  },
+  {
    "kimlik": "m-004958",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1087-04-08",
@@ -9535,6 +10150,20 @@
     "DOGUASYA4-0101"
    ],
    "d": "Ebû Bekir b. Ömer 480’de (1087) öldü; Gāne topraklarından Mema Tunkara, Susu Kante, Hingui Niakhaté ve Diara adlı dört küçük krallık çıktı."
+  },
+  {
+   "kimlik": "m-004959",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "1087-04-08",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Gāne'yi fethederek Batı Sudan'ı ve altın madenlerini Murâbıt hâkimiyetine sokan Ebû Bekir b. Ömer, mahallî çatışmalardan birinde öldü. Ölümüyle Murâbıtlar'ın güneydeki kuvvet ve nüfuzu zayıfladı ve bölgeye istikrarsızlık hâkim oldu.",
+   "yer": "Batı Sudan (Sahrâ)"
   },
   {
    "kimlik": "m-004961",
@@ -9562,6 +10191,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Sisam Bizans'tan Çaka Bey'e geçti; yalnız yıl biliniyor."
+  },
+  {
+   "kimlik": "m-004968",
+   "dosya": "data/kronoloji_cok_once1281_ortadogu.js",
+   "t": "1089-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Suleyhîlerle Necâhîler arasında Zebîd birkaç kez el değiştirmişti. Necâh'ın oğlu Ceyyâş Zebîd'i bu kez kalıcı olarak geri aldı (482) ve Tihâme'de Necâhî hâkimiyeti 1159'a dek sürdü."
   },
   {
    "kimlik": "m-004979",
@@ -10033,6 +10674,18 @@
    "d": "Barbastro: Aragon Tacı yönetimi başladı."
   },
   {
+   "kimlik": "m-005162",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "1102-05-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "El Cid'in (Rodrigo) 1099'daki ölümünden sonra şehir dul eşi Jimena'ya kalmıştı; Belensiye 495'te (1102) Murâbıtlar tarafından zaptedildi. Valensiya bu tarihte Valensiya (El Cid) Prensliği'nden çıkıp Murâbıtlar Devleti'ne geçer."
+  },
+  {
    "kimlik": "m-005164",
    "dosya": "data/olaylar_ortacag_ortadogu.js",
    "t": "1102-05-22",
@@ -10088,6 +10741,18 @@
    "eski_b": "Sökmen el-Kutbî ile Çökürmüş, Harran (Belih) civarında Urfa Kontu Baudouin du Bourg ile Josselin'i yendi ve esir aldı",
    "b": "Harran Savaşı: Sökmen ile Çökürmüş Haçlıları yendi, Urfa Kontu Baudouin esir düştü",
    "d": "Antakya prinkepsi Bohemund, Tankred ve Urfa kontu Baudouin du Bourg Harran'ı almak için sefere çıktı. Haçlı Urfa Kontu Baudouin du Bourg ile Tel Başir Kontu kuzeni Josselin (Joscelin), 9 Şâban 497 / 7 Mayıs 1104'te Harran Savaşı'nda Mardin hâkimi Artukoğlu Sökmen ile Musul valisi Çökürmüş'ün kuvvetlerine yenildi ve esir düştü. Bohemund Avrupa'ya dönerek yeni sefer aradı; Haçlıların doğuya, el-Cezîre'ye yayılması durdu. Dört yıllık esaret süresince Urfa'yı Antakya adına Tankred ve Richard de Salerne yönetti; bu iki Haçlı devleti arasında kalıcı düşmanlığın başlangıcı oldu. Zaferin kahramanı Sökmen aynı yıl Ekim ayında hastalanıp öldü."
+  },
+  {
+   "kimlik": "m-005190",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1104-05-08",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Wang Hou komutasındaki Song ordusu Huangzhou ve Shanzhou'yu (Qingtang) yeniden aldı. Songshi'ye göre Shanzhou, Chongning 3. yılın 4. ayında (乙卯 günü) geri alındı ve Longyou Duhufu (Genel Valilik) kuruldu; 5. ayda adı Xining olarak değiştirildi. Tsongkha yönetimi sona erdi."
   },
   {
    "kimlik": "m-005198",
@@ -10179,6 +10844,20 @@
    "d": "Goryeo, 1108'de kurduğu Hamju'yu (Hamhung) ertesi yıl boşalttı; surları yıkıp toprağı Cürcenlere geri verdi. Yalnız yıl biliniyor."
   },
   {
+   "kimlik": "m-005242",
+   "dosya": "data/kronoloji_sinir_zincir_avrupa_h.js",
+   "t": "1110-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Hûdî emîri İmâdüddevle'nin hıristiyanlarla yakınlığına tepki gösteren Sarakusta halkı onu şehirden çıkarıp yönetimi devralmaları için Murâbıtları çağırdı; Belensiye valisinin gelişiyle Hûdîler Taifesi sona erdi. Şehir, Murâbıtların Endülüs'te aldıkları son merkez oldu; tâifeler dönemi kapandı.",
+   "yer": "Sarakusta (Zaragoza)"
+  },
+  {
    "kimlik": "m-005257",
    "dosya": "data/kronoloji_cok_once1281_amerika2.js",
    "t": "1111-01-01",
@@ -10231,11 +10910,12 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "eski_b": "Ratanpur: Kalachuri Hanedanı — Ratnapura (Ratanpur) egemenliği başladı",
-   "b": "Ratanpur: Kalaçuriler bağımsız oldu",
-   "d": "Ratanpur Kalaçurileri 1114'te bağımsız oldu."
+   "b": "Ratanpur: I. Jajalladeva Tripuri Kalaçurilerinden bağımsız oldu",
+   "d": "Jajalladeva I 1114 tarihli yazıt bıraktı ve Tripuri Kalachurilerinin gücünün Yasahkarna'nın saltanatının son döneminde azalması üzerine bağımsız oldu; Chakrakota Naga reisi Somesvara'yı tutsak aldı, Suvarnapura (Sonpur) şefi Bhujavala'yı yendi."
   },
   {
    "kimlik": "m-005293",
@@ -10291,6 +10971,20 @@
    "eski_b": "Divriği: mengücüklüler (mengücekoğulları) hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Divriği: Mengücüklüler (Mengücekoğulları) hâkimiyeti başladı",
    "d": "Divriği: Mengücüklüler (Mengücekoğulları) yönetimi başladı. TDV'ye göre Divriği yöresinin Türklerce ne zaman alındığı belli değil."
+  },
+  {
+   "kimlik": "m-005320",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1118-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "I. Baudouin'in ölümüyle Kudüs kralı olan Urfa kontu Baudouin du Bourg, kontluğu kuzeni Josselin de Courtenay'a devretti.",
+   "yer": "Şanlıurfa"
   },
   {
    "kimlik": "m-005323",
@@ -10379,6 +11073,18 @@
    "eski_b": "Moundville: moundville egemenliği başladı",
    "b": "Moundville: kentin kuruluşu",
    "d": "Moundville yaklaşık 1120'de Black Warrior Irmağı kıyısında kuruldu."
+  },
+  {
+   "kimlik": "m-005377",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1123-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Şeddâdî II. Şâvur Ani'yi Kars'ı elinde tutan Saltuklu Emîr Ali'ye satmaya kalkışınca isyan eden Hıristiyan ahali, kısa süre önce Tiflis'i alan Gürcü Kralı David'i çağırıp şehri ona teslim etti (517/1123); II. Şâvur ailesiyle birlikte tutuklanıp Gürcistan'a gönderildi."
   },
   {
    "kimlik": "m-005381",
@@ -10568,6 +11274,32 @@
     "DOGUASYA4-0101"
    ],
    "d": "Karaşar (Yanqi): Koço (Turfan) Uygur Devleti — İdikutlar yönetimi sona erdi, Karahıtaylar yönetimi başladı. ‖ Kuça (Kuqa): Koço (Turfan) Uygur Devleti — İdikutlar yönetimi sona erdi, Karahıtaylar yönetimi başladı. ‖ Yeh-lü Ta-şi Balasagun'a gelip Kâşgar, Beşbalık ve Hoten'i tâbi kılarak Karahıtay Devleti'ni kurdu; batı sınırı Ceyhun'du."
+  },
+  {
+   "kimlik": "m-005463",
+   "dosya": "data/olaylar_ortacag_iran_hint_magrib.js",
+   "t": "1130-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Yeh-lü Ta-şi 1130 baharında Balasagun'a gelip şehri merkez yaptı; Kâşgar, Beşbalık ve Hoten'i tâbi kılarak Karahıtay Devleti'ni kurdu.",
+   "yer": "Hotan"
+  },
+  {
+   "kimlik": "m-005478",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1131-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Amalfi, II. Roger'in Sicilya devletine katıldı; Roger 1131'de başkaldıran şehre hızla boyun eğdirip oraya bir askerî garnizon yerleştirdi."
   },
   {
    "kimlik": "m-005479",
@@ -10825,6 +11557,20 @@
    "yer": "Erbil"
   },
   {
+   "kimlik": "m-005608",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "1144-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Merakeş'in güneyindeki dağlık bölgeyi ele geçiren Muvahhidler, Abdülmü'min el-Kûmî liderliğinde kazandıkları zaferle Murâbıtlar'ı ağır yenilgiye uğrattı. Tâşfîn b. Ali Tilimsân yakınlarında iki ay direndikten sonra Vehrân'a çekilmek zorunda kaldı.",
+   "yer": "Merakeş güneyi (Atlas dağları)"
+  },
+  {
    "kimlik": "m-005609",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1144-07-04",
@@ -10952,6 +11698,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Vijayasena 12. yüzyıl ortasında Vikramapura'daki Bhojavarman'ı devirip Doğu Bengal'i fethetti."
+  },
+  {
+   "kimlik": "m-005699",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1150-04-30",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Kardeşlerinin öldürülmesinin intikamını almak için Gazne'ye yürüyen Gurlu Alâeddin Hüseyin, Behram Şah'ı Sîstan'a kaçırdı ve şehri yedi gün yakıp yıktı (545/1150-51); 'Cihânsûz' lakabı buradan gelir. Behram Şah 547'de (1152) şehre yeniden hâkim olduysa da Gazneliler çöküş sürecine girdi."
   },
   {
    "kimlik": "m-005732",
@@ -11127,6 +11885,19 @@
    "d": "Muvahhidlerin kurucusu Abdülmü’min el-Kûmî Kafsa’yı egemenliği altına alıp Rend hânedanı mensuplarını Bicâye’ye sürdü (554/1159). 1180’deki Benî Rend isyanı (575-576/1180) ve 1187’de Karakuş-Boz-aba’nın Kafsa’yı alması kısa sürdü; Muvahhidler şehri aynı yıl geri aldı. ‖ Trablus 554’te (1159) Muvahhidler’in egemenliğine girdi. Selâhaddîn-i Eyyûbî’nin kumandanı Karakuş’un fetihleri sırasında bir ara Eyyûbîler’in elinde kaldı."
   },
   {
+   "kimlik": "m-005796",
+   "dosya": "data/olaylar_ortacag_iran_hint_magrib.js",
+   "t": "1159-08-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "eski_b": "Ali b. Mehdî Zebîd'e girdi, Necâhî hâkimiyeti sona erdi",
+   "b": "Ali b. Mehdî Zebîd'e girdi; Necâhî hâkimiyeti sona erdi, Mehdî hanedanı kuruldu"
+  },
+  {
    "kimlik": "m-005802",
    "dosya": "data/olaylar_t5_1000a.js",
    "t": "1160-01-01",
@@ -11194,6 +11965,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Herat: Horasan ve Gazne Oğuz Hâkimiyeti yönetimi sona erdi, Müeyyed Ay-aba ve Halefleri Emirliği yönetimi başladı."
+  },
+  {
+   "kimlik": "m-005854",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1164-08-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Nûreddin'in hastalığından yararlanan Haçlılar Hârim'i almış ve onu Hısnülekrâd önünde yenmişti. Cihad çağrısına Artuklular ve Ali Küçük kumandasındaki Musul ordusu katıldı; şiddetli bir kuşatmanın ardından Hârim geri alındı. Ertesi yıl Arkā ve Banyas gibi kaleler de ele geçirildi."
   },
   {
    "kimlik": "m-005855",
@@ -11448,6 +12231,18 @@
    "d": "Merv (Mari): Horasan ve Gazne Oğuz Hâkimiyeti yönetimi sona erdi, Sultan Şah Emirliği yönetimi başladı. ‖ Serahs: Horasan ve Gazne Oğuz Hâkimiyeti yönetimi sona erdi, Sultan Şah Emirliği yönetimi başladı."
   },
   {
+   "kimlik": "m-006048",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1181-12-29",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Hastalığı ilerleyen Halep hükümdarı el-Melikü's-Sâlih İsmâil topraklarını Musul Atabegliği'ne bıraktı. Selâhaddin Mısır'da bulunduğu için müdahale edemeden İzzeddin Mesud süratle Halep'e girdi. Ancak hânedan içi çekişme kısa sürede Halep'in Sincar karşılığında II. İmâdüddin Zengî'ye verilmesiyle sonuçlandı."
+  },
+  {
    "kimlik": "m-006049",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1182-01-01",
@@ -11523,6 +12318,19 @@
    "eski_b": "Sincar: eyyûbî sultanlığı hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
    "b": "Sincar: Eyyûbî Sultanlığı hâkimiyeti sona erdi",
    "d": "Sincar'ı 1182'deki doğu seferinde alan Selâhaddin'in merkezî idaresi burada sona erdi; Eyyûbîlerin Meyyâfârikīn, Cebel ve Sincar kolu 1185'te başladı."
+  },
+  {
+   "kimlik": "m-006139",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1186-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "eski_b": "Selâhaddîn Meyyâfârikīn'i Takıyyüddin Ömer'e verdi.",
+   "b": "Selâhaddîn Meyyâfârikīn'i Takıyyüddin Ömer'e verdi; şehir Ahlatşahlar'ın elinden çıktı"
   },
   {
    "kimlik": "m-006144",
@@ -11747,6 +12555,20 @@
    "eski_b": "Kâşân, Sâve, Zencan: ırak selçukluları hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
    "b": "Kâşân, Sâve, Zencan: Irak Selçukluları hâkimiyeti sona erdi",
    "d": "Irak Selçuklu Devleti 1194'te sona erdi; Kâşân ve Sâve'deki hâkimiyeti de bitti. Zencan, son sultan II. Tuğrul zamanında Kafşutoğulları'nın elindeydi. Şehirlerin kendi günleri kesin değil."
+  },
+  {
+   "kimlik": "m-006258",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "1195-07-18",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Büyük bir orduyla Cebelitârık'ı geçen Mansûr, Alarcos'ta VIII. Alfonso'yu ağır bir yenilgiye uğrattı; Kastilya barış istemek zorunda kaldı. İber yarımadasında müslümanların son büyük zaferidir; yenilgiden yararlanan Navarra, León ve Portekiz kralları Muvahhidlerle anlaşıp Kastilya'ya saldırdı.",
+   "yer": "Erek (Alarcos), Kurtuba'nın kuzeyi"
   },
   {
    "kimlik": "m-006309",
@@ -12234,9 +13056,10 @@
     "yer"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Salgurlular’ın ihmal ettiği Kirman Hârizmşahlar’ın eline geçti.",
+   "d": "Salgurluların ihmal ettiği Kirman Harizmşahların eline geçti; Harizmşah akıncıları Fars'ta Şîraz'a kadar ilerledi.",
    "yer": "Kirman"
   },
   {
@@ -12515,6 +13338,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Bâmiyan: Hârizmşahlar yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı. ‖ Gazne: Hârizmşahlar yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı. ‖ Kâbil: Hârizmşahlar yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı."
+  },
+  {
+   "kimlik": "m-006709",
+   "dosya": "data/olaylar_ortacag_dogu_guneydogu_asya.js",
+   "t": "1222-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Coedès'e göre Kertajaya'nın saltanatının sonlarında (1222) Malang'ın kuzeydoğusundaki Tumapel'in yönetimini ele geçiren Angrok eski Janggala'yı kendi gücü altına aldı, ardından Kadiri kralına isyan etti; yeni hanedanın Tumapel'de kuruluşu iki kardeş krallığın yeniden birleşmesi sayılır. Janggala; Malang bölgesini ve Surabaya limanını içerirdi. (Tumapel'in bulunduğu Malang çevresi ve Brantas deltası, eski Janggala.)"
   },
   {
    "kimlik": "m-006711",
@@ -13066,6 +13901,20 @@
    "d": "Muvahhidler'in zayıfladığı bir dönemde Benî Abdülvâd Berberîleri'nin reisi Yağmurasan b. Zeyyân, Tilimsân'da hânedanı kurdu (632/1235); Merînî ve Hafsî hânedanları arasında üçüncü büyük Mağrib devleti doğdu."
   },
   {
+   "kimlik": "m-006910",
+   "dosya": "data/olaylar_ortacag_iran_hint_magrib.js",
+   "t": "1235-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Durumunu sağlamlaştıran Nûreddin Ömer, Mısır Eyyûbîlerine tâbiiyeti bırakıp el-Melikü'l-Mansûr unvanıyla bağımsız sultanlığını ilân etti. Hükümdarlığı Abbâsî Halifesi Müstansır-Billâh tarafından da tanındı.",
+   "yer": "Yemen"
+  },
+  {
    "kimlik": "m-006913",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1236-01-01",
@@ -13372,6 +14221,18 @@
    "yer": "Fas (Fez)"
   },
   {
+   "kimlik": "m-007152",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1250-04-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "el-Melikü's-Sâlih Eyyûb'un ölümü ve Mısır'da Memlük hâkimiyetinin kurulması sırasında Halep hâkimi el-Melikü'n-Nâsır Yûsuf, şehir halkının da çağrısıyla Dımaşk'ta hâkimiyet kurdu. Dımaşk, Hama, Humus ve Kerek Eyyûbîleri Memlüklere karşı onun etrafında birleşti."
+  },
+  {
    "kimlik": "m-007154",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1250-04-30",
@@ -13578,6 +14439,18 @@
    "d": "Hülâgû kumandasındaki Moğollar 1258'de Bağdat'a saldırdı, Halife Müsta‘sım teslim oldu; şehir İlhanlı hâkimiyetine geçti. Beş yüz yıllık Abbâsî hilâfeti ortadan kalktı; son halife Müsta'sım-Billâh öldürüldü, şehir günlerce yağmalandı ve Beytülhikme'nin kitapları Dicle'ye atıldı. İslâm dünyasının siyasî merkezi ortadan kalktı ve hilâfet fikri Kahire'ye taşındı. Bu olay yalnız bir şehrin düşmesi değil, İslâm siyasî tarihinde bir çağın kapanmasıdır."
   },
   {
+   "kimlik": "m-007290",
+   "dosya": "data/olaylar_ortacag_italya_dogu_avrupa.js",
+   "t": "1258-08-11",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Yeğeni Conradin'in öldüğü yolundaki söylentiyi yayan Manfred, Lucera Müslümanlarının desteğiyle krallığı papalık elçisine karşı üç yıllık savaşla geri aldı ve 1258'de Palermo'da kral olarak taç giydi."
+  },
+  {
    "kimlik": "m-007307",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1259-01-09",
@@ -13688,6 +14561,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Taraz (Evliya-Ata): Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Bâmiyan: Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Karakurum: Moğol İmparatorluğu yönetimi sona erdi, Yuan Hanedanı yönetimi başladı. ‖ Kâbil: Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Zhangye (Ganzhou): Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Xi'an (Chang'an): Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Pekin (Hanbalık): Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Çengdu (Chengdu): Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Zhengding: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Dunhuang: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Liaoyang: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Luoyang: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Taiyuan: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Xining: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı."
+  },
+  {
+   "kimlik": "m-007327",
+   "dosya": "data/kronoloji_cok_once1281_ortadogu.js",
+   "t": "1260-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Hülâgû'nun Suriye seferiyle eşzamanlı olarak oğlu Yeşmut'un kuvvetleri Meyyâfârikîn'i kuşattı. Son Eyyûbî hükümdarı el-Melikü'l-Kâmil Nâsırüddin şehri büyük bir cesaretle savundu, ama baş gösteren kıtlık yüzünden teslim olmak zorunda kaldı ve işkenceyle öldürüldü. Eyyûbîlerin Meyyâfârikîn, Cebel ve Sincar kolu sona erdi; 581/1185'ten beri Eyyûbî elinde olan şehir İlhanlılara geçti; Hısnıkeyfâ dışındaki el-Cezîre Eyyûbîleri tarihe karıştı."
   },
   {
    "kimlik": "m-007345",
@@ -16007,6 +16892,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Ankara Savaşı'nda (1402) Osmanlı yenilgisinin doğurduğu Fetret Devri'nden yararlanan Stefan Lazareviç, Bizans'tan 'despot' unvanını aldı ve Sırp Despotluğu'nu kurdu; başkent sonradan Belgrad oldu. Bu, Nemanjiç krallığının Osmanlı vasallığı altında dönüşmüş devamıdır."
+  },
+  {
+   "kimlik": "m-009096",
+   "dosya": "data/olaylar.js",
+   "t": "1402-07-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Timur'un ordusu karşısında Çubuk Ovası'nda alınan ağır yenilgide Yıldırım Bayezid esir düştü ve birkaç ay sonra esarette öldü. Timur, Anadolu beyliklerini yeniden diriltti; Osmanlı toprakları Bayezid'in oğulları arasında parçalandı ve 11 yıl sürecek taht mücadelesi (Fetret Devri) başladı; kriz dolaylı olarak Bizans'ın ömrünü de elli yıl uzattı, çünkü Osmanlı'nın İstanbul'u kuşatma gücü bir nesil geriye gitti. Devletin kuruluşundan beri yaşadığı en ağır kriz olan bu dönem, merkeziyetçi yapının önemini Osmanlı hafızasına kazıdı. Bu savaşla tek Osmanlı idaresinden ayrılan (beyliklere, Timur'a ya da şehzade paylarına geçen) yerleşimler: Datça, Marmaris, Fethiye (Makri), Söke, Kütahya, Afyon, Isparta, Manisa, Aydın, Denizli, Muğla, Konya, Karaman, Kayseri, Kastamonu, Bartın, Safranbolu, Samsun, Sivas, Malatya, Beyşehir, Sivrihisar, Kırşehir, Çorum, Çankırı, Yenişehir (Bursa), İnegöl, Aydos Kalesi, Geyve, Köprühisar (Yenişehir), Marmaracık, Akhisar (Pamukova), Mekece, Kestel, Ulubat, Harmankaya, Akyazı, İmralı Adası, Kandıra, Mudanya, Yalova, Karamürsel, Armutlu, Gemlik (Kios), Söğüt, Bilecik, Eskişehir, Bursa, İznik, İzmit, Balıkesir, Çanakkale, Bergama, Amasya, Tokat, Çorlu, Lüleburgaz, Malkara, Keşan, İpsala, Çirmen, Eski Zağra (Stara Zagora), İhtiman, Köstendil, Petriç, Nevrokop (Gotse Delçev), Drama, Gelibolu, Çimpe, Edirne, Dimetoka, Kırklareli, Tekirdağ, Filibe, Sofya, Niş, Vidin, Tırnova, Varna, Şumnu, Silistre, Niğbolu, Rusçuk, Selanik, Serez, Kavala, Üsküp, Manastır, Ohri, Yenişehir (Larissa), Tırhala, İzdin (Lamia), Plevne, Gümülcine, Biga, Domaniç, Kulacahisar, Karacahisar, Yarhisar, Dimbos, Kite (Kete), Lefke (Osmaneli), Leblebicihisar, Karaçepüş, Karatigin, Absu (Hypsu), Adranos (Orhaneli), Pelekanon (Eskihisar), Gebze, Hereke, Samandıra, Kirmasti (M.Kemalpaşa), Mihaliç (Karacabey), Köstence, Gölyazı (Apollonia)."
   },
   {
    "kimlik": "m-009100",
@@ -19745,23 +20642,6 @@
    "yer": "Tamsui (Danshui)"
   },
   {
-   "kimlik": "m-012838",
-   "dosya": "data/kronoloji_lehistan.js",
-   "t": "1684-03-01",
-   "alanlar": [
-    "b",
-    "gun"
-   ],
-   "dal": [
-    "BALKAN-DOGU-0101",
-    "BORC-0101C"
-   ],
-   "eski_t": "1684-01-01",
-   "eski_b": "Kutsal İttifak'a katılım (Linz)",
-   "b": "Polonya Kutsal İttifak'a katıldı",
-   "gun": "Mart 1684"
-  },
-  {
    "kimlik": "m-012839",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1684-01-01",
@@ -19772,6 +20652,18 @@
     "AFRIKA2-0101"
    ],
    "d": "XVII. yüzyılın sonlarında Changamire Dombo önderliğindeki Rozviler yükseldi ve Zimbabve platosunda Torva’nın yerini aldı. Doğudaki Mutapa devleti küçülerek sürdü."
+  },
+  {
+   "kimlik": "m-012845",
+   "dosya": "data/olaylar_ek3.js",
+   "t": "1684-03-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Papalığın öncülüğünde Avusturya, Lehistan ve Venedik arasında Osmanlı'ya karşı Kutsal İttifak (Mukaddes İttifak) kuruldu; 1686'da Rusya da katıldı. Böylece imparatorluk on altı yıl sürecek çok cepheli bir savaşa girdi. Savaş Lehistan'ı Rusya ile aynı safta buluşturarak siyasî bağımlılığın kapısını araladı; Girit'i kaybetmiş Venedik için kayıplarını telafi etmenin son fırsatıydı."
   },
   {
    "kimlik": "m-012864",
@@ -20758,6 +21650,18 @@
     "TOPLU-KURAL-0101"
    ],
    "d": "Vali Vaudreuil, Amherst komutasındaki üç İngiliz ordusunun kuşattığı Montréal'i teslim etti; Kanada'nın fethi tamamlandı; Fransa 1763 Paris Antlaşması'yla Kanada'dan vazgeçti."
+  },
+  {
+   "kimlik": "m-013737",
+   "dosya": "data/olaylar_dunya_bolge_1109.js",
+   "t": "1762-07-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Alman asıllı çariçe Katerina, muhafız subaylarının (bir kısmı âşığı) desteğiyle eşi III. Petro'yu devirip tahta çıktı; Petro birkaç gün sonra şüpheli koşullarda öldürüldü. 1796'ya dek süren 34 yıllık saltanatı Rusya'nın toprak olarak en büyük genişlemesine ve \"Aydınlanmış Otokrasi\" söylemine sahne oldu; Kırım'ın ilhakı (1783), Polonya paylaşımları ve Osmanlı'ya karşı iki büyük savaş onun döneminde oldu."
   },
   {
    "kimlik": "m-013743",
@@ -22758,6 +23662,18 @@
    "d": "Leopold, Place Royale'de kendisine okunan anayasaya yemin etti; yüz bir pare top atışı Belçikalılara bir kralları olduğunu duyurdu. Ulusal Kongre de aynı gün egemenliğini devretti. Hollanda kralı ağustos başında 50.000 kişilik orduyla saldırdı; Belçika'yı Fransız-İngiliz müdahalesi kurtardı."
   },
   {
+   "kimlik": "m-015128",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1831-11-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Napolyon'u 1799'da durduran kale, altı ay boyunca direndi. Kuşatma, Mısır ordusunun modern topçusunun ilk büyük sınavıydı; Mısır'ın artık bölgenin en güçlü kara ordusuna sahip olduğunu gösterdi."
+  },
+  {
    "kimlik": "m-015135",
    "dosya": "data/olaylar_ek6.js",
    "t": "1832-03-01",
@@ -23035,6 +23951,18 @@
    ],
    "eski_dosya": "data/kronoloji_cok_okyanusya.js",
    "yer": "Waitangi (Bay of Islands), Aotearoa Māori Yerleşimi (Kuzey Adası içi), Te Waipounamu Māori Yerleşimi (Güney Ada içi), Aotea (Great Barrier)"
+  },
+  {
+   "kimlik": "m-015317",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1840-09-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "İngiliz-Avusturya donanması Beyrut'u topa tuttu; Lübnan dağlarında Mısır idaresine karşı ayaklanan halka silah dağıtıldı. İbrâhim Paşa'nın Suriye'deki kontrolü iç isyan ve dış müdahale arasında çöktü; dokuz yıllık Suriye işgalinin sonu görünüyordu."
   },
   {
    "kimlik": "m-015322",
@@ -23741,7 +24669,7 @@
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "IKIZ3-0101"
    ],
    "yer": "Kuça (Kuqa), Yulduz havzası"
   },
@@ -23801,7 +24729,7 @@
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "IKIZ3-0101"
    ],
    "yer": "Kuça (Kuqa), Yulduz havzası"
   },
@@ -24249,6 +25177,18 @@
    "eski_t": "1884-01-02"
   },
   {
+   "kimlik": "m-016296",
+   "dosya": "data/olaylar_p0036.js",
+   "t": "1884-05-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Osman Dikne'nin kuvvetleri Nil'i Kızıldeniz'e bağlayan yolu tuttu; Nil kıyısındaki Berber'in Mayıs 1884'te Mehdî'ye bağlı kuvvetlerce alınmasıyla Hartum'un Nil boyunca kuzeye, Mısır'a giden ana yolu da kesildi."
+  },
+  {
    "kimlik": "m-016302",
    "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
    "t": "1884-07-05",
@@ -24256,6 +25196,7 @@
     "b"
    ],
    "dal": [
+    "IKIZ3-0101",
     "AFRIKA-METIN-0101"
    ],
    "eski_b": "Nachtigal, Togo kıyısında yerel şefle antlaşma imzaladı; Alman Togolandı himayesi başladı (Almanya'nın Afrika'daki ilk edinimi)",
@@ -24423,6 +25364,18 @@
     "ASYA-METIN-0101"
    ],
    "d": "Anglo-Manipûr Savaşı'nın ardından direnişin iki önderi İmphâl'de halka açık biçimde asıldı. İdam günü Manipûr'da bugün Vatanseverler Günü olarak anılır; Meitei siyasî hâfızasının en güçlü sembollerinden biridir."
+  },
+  {
+   "kimlik": "m-016449",
+   "dosya": "data/olaylar_p0917taraf.js",
+   "t": "1892-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "İkinci bir Fransız-Osmanlı düzenlemesi, Tunus ile Trablusgarp vilayeti arasındaki sınırı öncekinden daha ayrıntılı biçimde ve iç kesimde Gadames'e kadar belirledi. Bugünkü sınırı çizen asıl belge 1910'da imzalanacak Trablus Sözleşmesi'dir."
   },
   {
    "kimlik": "m-016468",
@@ -24663,18 +25616,6 @@
     "BIRLESIK16"
    ],
    "yer": "Rarotonga / Cook Adaları, Niue, Avarua (Rarotonga), Aitutaki"
-  },
-  {
-   "kimlik": "m-016673",
-   "dosya": "data/kronoloji_rusya.js",
-   "t": "1905-01-22",
-   "alanlar": [
-    "d"
-   ],
-   "dal": [
-    "BALKAN-DOGU-0101"
-   ],
-   "d": "Papaz Gapon önderliğinde barışçıl bir dilekçe yürüyüşü düzenleyen işçi kalabalığı, Kışlık Saray önünde çarın muhafızlarınca ateş açılarak dağıtıldı; yüzlerce kişi öldü. Rus tarihyazımında bu katliam, halkın çara duyduğu geleneksel \"baba çar\" güveninin kesin biçimde kırıldığı ve 1905 Devrimi'nin fiilen başladığı tarihtir."
   },
   {
    "kimlik": "m-016689",
@@ -25285,9 +26226,10 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "BALKAN-DOGU-0101"
    ],
-   "d": "28 Haziran 1914'te Avusturya-Macaristan veliahdı ile eşi Saraybosna'da bir Sırp milliyetçisi tarafından öldürüldü. Bu olay İttifak ve İtilâf devletlerinin zincirleme olarak birbirine savaş açmasına yol açtı."
+   "d": "28 Haziran 1914'te Avusturya-Macaristan veliahdı ile eşi Saraybosna'da bir Sırp milliyetçisi tarafından öldürüldü. Suikast otuz gün içinde Avrupa'yı savaşa sürükleyen krizi başlattı; İttifak ve İtilâf devletlerinin zincirleme olarak birbirine savaş açmasına yol açtı."
   },
   {
    "kimlik": "m-016955",
@@ -25608,6 +26550,18 @@
    "d": "Mekke Emiri Şerif Hüseyin, İngilizlerle yürüttüğü gizli yazışmaların ardından bağımsız Arap krallığı vaadiyle ayaklandı; Hicaz demiryolu akınlara hedef oldu. Mekke 10 Haziran'da başlayan ayaklanmada isyancıların eline geçti, Ecyad Kalesi'ndeki son garnizon 7 Temmuz'a kadar dayandı; Tâif'teki Osmanlı garnizonu Eylül'e, Medine'deki 10 Ocak 1919'a kadar dayandı. Fahreddin Paşa'nın Medine'yi mütarekeden sonrasına dek süren savunması isyanın en uzun direnişi oldu."
   },
   {
+   "kimlik": "m-017141",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1916-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Batı Cephesi'nde 1 Temmuz 1916'da Somme Muharebesi başladı; Britanya ordusu, tarihinin en kanlı günü olan ilk günde yaklaşık 57.000 kayıp verdi. İngilizler 15 Eylül'de bu cephede tankı ilk kez kullandı. Beş ay süren taarruz yalnızca birkaç kilometrelik toprak kazandırdı ve siper savaşının insan maliyetinin en yaygın simgesi oldu."
+  },
+  {
    "kimlik": "m-017147",
    "dosya": "data/kronoloji_cok_1dunya_B.js",
    "t": "1916-07-26",
@@ -25848,6 +26802,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "6 Aralık 1917'de bağımsızlığını ilan eden Finlandiya'yı Halk Komiserleri Sovyeti 31 Aralık 1917'de, Merkez Yürütme Komitesi 4 Ocak 1918'de tanıdı. Tanıma belgesi sınır tarif etmiyordu; fiilî sınır eski Büyük Dükalık hattıydı ve 1918'deki iç savaş ile Doğu Karelya seferleri boyunca çekişmeli kaldı."
+  },
+  {
+   "kimlik": "m-017264",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1918-01-31",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Bolşevik kuvvetleri muhtariyetin ilanından iki ay sonra, 31 Ocak 1918'de Türkistan Muhtariyeti'ni dağıttı; Taşkent Sovyeti güçlerinin Hokand saldırısı Şubat 1918'de kentin yağmalanmasıyla sürdü."
   },
   {
    "kimlik": "m-017266",
@@ -26114,6 +27080,7 @@
     "yer"
    ],
    "dal": [
+    "IKIZ3-0101",
     "DOGUASYA4-0101"
    ],
    "d": "Württemberg Kralı II. Wilhelm 30 Kasım 1918'de tahttan çekildi; Alman Devrimi'nde tahttan çekilen son Alman hükümdarıdır ve krallık Özgür Halk Devleti'ne dönüştü. Bu tahttan çekilmeyle Stuttgart (Württemberg) cumhuriyet olarak Almanya içinde kaldı.",
@@ -26248,6 +27215,30 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Mayıs 1919'da Polonya ordusu Lutsk'u Ukrayna Kholm Tümeni'nden aldı; Volodymyr-Volynskyi de 1919'da Polonya'nın eline geçti."
+  },
+  {
+   "kimlik": "m-017473",
+   "dosya": "data/olaylar_p0057.js",
+   "t": "1919-06-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "Antalya'yı işgal eden İtalyanlar iç bölgelere doğru ilerledi. İtalyan birlikleri 28 Haziran'da Burdur'u işgal etti ve 15 Ağustos'ta bir bölük askerle Isparta'ya yöneldi. Isparta halkının silahları teslim teklifini reddedip direneceğini bildirmesi üzerine İtalyanlar ertesi gün geri çekildi."
+  },
+  {
+   "kimlik": "m-017483",
+   "dosya": "data/olaylar_p0057.js",
+   "t": "1919-07-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "d": "İtalya, güneybatı kıyılarındaki işgalini iç kesimlere doğru genişletti. Şehir 23 Temmuz 1919'da İtalyan işgaline uğradı. Muğla'nın işgali 5 Temmuz 1921'e kadar sürdü."
   },
   {
    "kimlik": "m-017485",
@@ -27825,6 +28816,7 @@
     "yer"
    ],
    "dal": [
+    "IKIZ3-0101",
     "ITALYA-0101",
     "METIN-C-0101"
    ],
@@ -28046,7 +29038,7 @@
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "IKIZ3-0101"
    ],
    "yer": "Gulca (Yining), Tekes vadisi"
   },
@@ -29471,6 +30463,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "AFRIKA-METIN-0101"
    ],
    "d": "Nijerya Federasyonu 1 Ekim 1960'ta Nigeria Independence Act 1960 uyarınca Birleşik Krallık'tan bağımsız oldu; Kuzey, Batı ve Doğu bölgeleri ile Lagos federal başkent bölgesi devredildi. Kraliyeti Genel Vali temsil etti; Abubakar Tafawa Balewa başbakan oldu. Bu yasayla Nijerya Kolonisi ve Himayesi’nin şehirleri (Kukava, Yola, İlorin, Lokoca, Onitsha, Bonny vd.) bağımsız Nijerya’ya geçti."
@@ -29633,6 +30626,7 @@
     "yer"
    ],
    "dal": [
+    "IKIZ3-0101",
     "AFRIKA1912D-0101"
    ],
    "yer": "Maseru, Thaba Bosiu, Mokhotlong"
@@ -29866,7 +30860,7 @@
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "IKIZ3-0101"
    ],
    "yer": "Beira"
   },
@@ -30386,7 +31380,7 @@
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "IKIZ3-0101"
    ],
    "yer": "Ga-Rankuwa, Umtata, Mafikeng"
   },
@@ -30523,6 +31517,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "BALKAN-DOGU-0101"
    ],
    "d": "BM Güvenlik Konseyi 10 Haziran 1999'da 1244 sayılı kararı kabul ederek Kosova'da BM geçici idaresini (UNMIK) ilk aşamada 12 ay için kurdu ve KFOR'un yerleşmesini öngördü. Yugoslav güçleri çekildi, bölge fiilen Sırbistan ve Yugoslavya Federal Cumhuriyeti yönetiminden çıktı; egemenlik hukuken Yugoslavya Federal Cumhuriyeti'nde kaldı. Bu kararla Peç (Pejë) de BM geçici idaresine geçti."
@@ -39924,6 +40919,18 @@
    "yer": "Merv (Mari)"
   },
   {
+   "kimlik": "m-038217",
+   "dosya": "data/kronoloji_ingiltere_heptarsi.js",
+   "t": "0655-11-15",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "yer": "Winwaed (Leeds yakını)"
+  },
+  {
    "kimlik": "m-038223",
    "dosya": "data/kronoloji_ispanya_a.js",
    "t": "0711-04-28",
@@ -41136,19 +42143,6 @@
    "b": "Messina da ayaklanıp Anjou yönetimini attı."
   },
   {
-   "kimlik": "m-129403",
-   "dosya": "data/devletler.js",
-   "t": "1294-12-25",
-   "alanlar": [
-    "b"
-   ],
-   "dal": [
-    "METIN-C-0101"
-   ],
-   "eski_b": "II. Mestwin öldü; Pomerelya II. Przemysł'in yönettiği Polonya'ya geçti.",
-   "b": "II. Mestwin öldü; Pomerelya, Büyük Polonya Dükü II. Przemysł'e geçti."
-  },
-  {
    "kimlik": "m-156712",
    "dosya": "data/devletler.js",
    "t": "1806-01-01",
@@ -41646,6 +42640,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "ASYA-METIN-0101"
    ],
    "d": "1921'den sonra Sovyetler Birliği'nin denetimine giren Dış Moğolistan'da 1924'te halk cumhuriyeti ilan edildi ve monarşi resmen kaldırıldı."
@@ -44364,6 +45359,7 @@
     "d"
    ],
    "dal": [
+    "IKIZ3-0101",
     "METIN-C-0101"
    ],
    "eski_b": "II. Mestwin öldü: Pomerelya Polonya'ya geçti",
@@ -46434,11 +47430,12 @@
     "yer"
    ],
    "dal": [
+    "IKIZ3-0101",
     "BATI-0101"
    ],
    "yeni": true,
    "b": "Utrecht: İspanya Cebelitarık ile Menorka’yı İngiltere’ye bıraktı",
-   "d": "İngiltere ile İspanya arasındaki Utrecht antlaşması, savaşta alınan iki yeri hukuken de İngiltere’ye verdi. Cebelitarık 1704’ten, Menorka 1708’den beri işgal altındaydı.",
+   "d": "İngiltere ile İspanya arasındaki Utrecht antlaşması, savaşta alınan iki yeri (Cebelitarık'ı X. maddeyle) hukuken de İngiltere’ye verdi. Cebelitarık 1704’ten, Menorka 1708’den beri işgal altındaydı.",
    "yer": "Cebelitarık (Gibraltar), Menorka (Mahon)"
   },
   {
@@ -60815,6 +61812,15 @@
    "kalan": "m-001590"
   },
   {
+   "kimlik": "m-001776",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0559-01-01",
+   "b": "Bulgarlar Avar idaresine girdi",
+   "kalan": "m-001777"
+  },
+  {
    "kimlik": "m-001852",
    "dal": [
     "IKIZ-0101"
@@ -60831,6 +61837,15 @@
    "t": "0614-01-01",
    "b": "Sâsânîler Kudüs'ü zaptedip Kutsal Haç'ı Medâin'e götürdü",
    "kalan": "m-001926"
+  },
+  {
+   "kimlik": "m-001945",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0617-02-10",
+   "b": "Dou Jiande Leshou yakınında sunak kurup \"Changle Kralı\" oldu",
+   "kalan": "m-001944"
   },
   {
    "kimlik": "m-001968",
@@ -60923,6 +61938,15 @@
    "kalan": "m-038214"
   },
   {
+   "kimlik": "m-002205",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0649-01-01",
+   "b": "Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü",
+   "kalan": "m-002202"
+  },
+  {
    "kimlik": "m-002217",
    "dal": [
     "IKIZ-0101"
@@ -60932,6 +61956,15 @@
    "kalan": "m-038216"
   },
   {
+   "kimlik": "m-002229",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0655-11-15",
+   "b": "Winwaed Savaşı: Penda Oswiu'ya yenilip öldü; Mercia Northumbria'ya tâbi oldu",
+   "kalan": "m-038217"
+  },
+  {
    "kimlik": "m-002283",
    "dal": [
     "IKIZ2-0101"
@@ -60939,6 +61972,15 @@
    "t": "0668-10-22",
    "b": "Pyongyang düştü, Kral Bojang esir edildi; Goguryeo sona erdi",
    "kalan": "m-002282"
+  },
+  {
+   "kimlik": "m-002319",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0680-10-10",
+   "b": "Kerbelâ: Hz. Hüseyin ve beraberindekiler katledildi",
+   "kalan": "m-002320"
   },
   {
    "kimlik": "m-002323",
@@ -60957,6 +61999,15 @@
    "t": "0682-01-01",
    "b": "Kutluğ İlteriş Kağan unvanıyla II. Göktürk (Doğu Türk) kağanlığını Ötüken'de kurdu",
    "kalan": "m-002326"
+  },
+  {
+   "kimlik": "m-002343",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0684-06-22",
+   "b": "Câbiye toplantısında I. Mervân halife seçildi; Mervânî kolu başladı",
+   "kalan": "m-002344"
   },
   {
    "kimlik": "m-002449",
@@ -61013,6 +62064,15 @@
    "kalan": "m-002620"
   },
   {
+   "kimlik": "m-002633",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0751-01-01",
+   "b": "Lombard Kralı Aistulf Ravenna'yı aldı; eksarhlık sona erdi",
+   "kalan": "m-002638"
+  },
+  {
    "kimlik": "m-002717",
    "dal": [
     "IKIZ2-0101"
@@ -61022,6 +62082,24 @@
    "kalan": "m-002722"
   },
   {
+   "kimlik": "m-002733",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0764-01-01",
+   "b": "Hazar kuvvetleri (Es-Tarhan'ın ordusu) Tiflis'i ele geçirdi",
+   "kalan": "m-002735"
+  },
+  {
+   "kimlik": "m-002734",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0764-01-01",
+   "b": "Hazarlar As-Tarhan komutasında Tiflis’i ele geçirdi",
+   "kalan": "m-002735"
+  },
+  {
    "kimlik": "m-002751",
    "dal": [
     "IKIZ-0101"
@@ -61029,6 +62107,24 @@
    "t": "0774-01-01",
    "b": "Karl (Charlemagne) Lombard kralı oldu; Lombard Krallığı sona erdi",
    "kalan": "m-002754"
+  },
+  {
+   "kimlik": "m-002862",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0809-01-01",
+   "b": "Krum Sredets'i (Sofya) aldı",
+   "kalan": "m-002863"
+  },
+  {
+   "kimlik": "m-002883",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0813-09-24",
+   "b": "Emîn öldürüldü; Bağdat kuşatması bitti, Me'mûn tek halife oldu",
+   "kalan": "m-002884"
   },
   {
    "kimlik": "m-002937",
@@ -61095,6 +62191,24 @@
    "kalan": "m-002965"
   },
   {
+   "kimlik": "m-002973",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0833-08-09",
+   "b": "Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu",
+   "kalan": "m-002974"
+  },
+  {
+   "kimlik": "m-002990",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0838-01-04",
+   "b": "Bâbek isyanı bastırıldı: Bâbek yakalanıp Sâmerrâ'da idam edildi",
+   "kalan": "m-002991"
+  },
+  {
    "kimlik": "m-003001",
    "dal": [
     "IKIZ-0101"
@@ -61129,6 +62243,24 @@
    "t": "0840-01-01",
    "b": "Yenisey Kırgızları Ötüken'i basıp Uygur başkentini yıktı - kağanlık sona erdi",
    "kalan": "m-002997"
+  },
+  {
+   "kimlik": "m-003017",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0843-01-01",
+   "b": "Messina Ağlebîler'e teslim oldu",
+   "kalan": "m-003018"
+  },
+  {
+   "kimlik": "m-003019",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0843-01-01",
+   "b": "Messina teslim oldu.",
+   "kalan": "m-003018"
   },
   {
    "kimlik": "m-003027",
@@ -61167,6 +62299,24 @@
    "kalan": "m-003153"
   },
   {
+   "kimlik": "m-003161",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0876-04-01",
+   "b": "Ya‘kūb b. Leys Deyrülâkūl'de Abbâsî ordusuna ilk yenilgisini aldı",
+   "kalan": "m-003162"
+  },
+  {
+   "kimlik": "m-003178",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0879-06-09",
+   "b": "Ya‘kūb b. Leys öldü; kardeşi Amr b. Leys Saffârî emîri oldu",
+   "kalan": "m-003179"
+  },
+  {
    "kimlik": "m-003189",
    "dal": [
     "IKIZ-0101"
@@ -61174,6 +62324,15 @@
    "t": "0881-01-01",
    "b": "Huang Chao Chang’an’ı aldı; Daqi hanedanını ilan etti",
    "kalan": "m-003192"
+  },
+  {
+   "kimlik": "m-003237",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0892-01-01",
+   "b": "Mu'temid hilâfet merkezini Sâmerrâ'dan Bağdat'a geri taşıdı",
+   "kalan": "m-003241"
   },
   {
    "kimlik": "m-003256",
@@ -61230,6 +62389,15 @@
    "kalan": "m-003308"
   },
   {
+   "kimlik": "m-003324",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0902-01-01",
+   "b": "Tang Yang Xingmi’ye \"Wu Kralı\" unvanı verdi",
+   "kalan": "m-003318"
+  },
+  {
    "kimlik": "m-003325",
    "dal": [
     "IKIZ2-0101"
@@ -61284,6 +62452,24 @@
    "kalan": "m-003407"
   },
   {
+   "kimlik": "m-003428",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0913-11-01",
+   "b": "Jin ordusu Youzhou’yu aldı; Liu Shouguang kaçarken yakalandı, Yan sona erdi",
+   "kalan": "m-003427"
+  },
+  {
+   "kimlik": "m-003449",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0917-01-01",
+   "b": "Liu Yan imparator ilan etti: Büyük Yue, sonra Han (Güney Han)",
+   "kalan": "m-003448"
+  },
+  {
    "kimlik": "m-003467",
    "dal": [
     "IKIZ2-0101"
@@ -61291,6 +62477,15 @@
    "t": "0920-01-01",
    "b": "Hıtaylar (Kitan) Kırgızları Ötüken'den çıkarıp eski yurtlarına sürdü",
    "kalan": "m-003465"
+  },
+  {
+   "kimlik": "m-003476",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0921-02-11",
+   "b": "Zhang Wenli Zhao Prensi Wang Rong’u öldürüp Zhenzhou’yu ele geçirdi",
+   "kalan": "m-003475"
   },
   {
    "kimlik": "m-003494",
@@ -61329,6 +62524,51 @@
    "kalan": "m-038279"
   },
   {
+   "kimlik": "m-003551",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0928-01-01",
+   "b": "Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu",
+   "kalan": "m-003547"
+  },
+  {
+   "kimlik": "m-003552",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0928-01-01",
+   "b": "Zhao Shanzheng Dali'de Da Tianxing devletini ilan etti",
+   "kalan": "m-003547"
+  },
+  {
+   "kimlik": "m-003568",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0929-03-02",
+   "b": "Ebü'l-Heycâ öldü; Hamdânîler Musul ve Halep olmak üzere iki kola ayrıldı",
+   "kalan": "m-003569"
+  },
+  {
+   "kimlik": "m-003607",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0935-01-01",
+   "b": "Nâsırüddevle Hasan Musul'u ve çevresini ele geçirdi; Halife Râzî'nin gönderdiği orduyu yendi",
+   "kalan": "m-003609"
+  },
+  {
+   "kimlik": "m-003633",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0937-01-01",
+   "b": "Duan Siping Dali Krallığı'nı kurdu; Da Yining sona erdi",
+   "kalan": "m-003630"
+  },
+  {
    "kimlik": "m-003647",
    "dal": [
     "IKIZ2-0101"
@@ -61338,6 +62578,15 @@
    "kalan": "m-003649"
   },
   {
+   "kimlik": "m-003657",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0940-09-10",
+   "b": "Lücûn savaşı ve Remle sınırlı İbn Râik-İhşîd antlaşması: Mısır İhşîdîler'e, Suriye İbn Râik'e kaldı",
+   "kalan": "m-003658"
+  },
+  {
    "kimlik": "m-003670",
    "dal": [
     "IKIZ2-0101"
@@ -61345,6 +62594,15 @@
    "t": "0943-01-01",
    "b": "Rüknüddevle Hasan Rey'i alıp Cibâl'in tümüne hâkim oldu: Büveyhî Rey-Cibâl kolu kuruldu",
    "kalan": "m-003675"
+  },
+  {
+   "kimlik": "m-003686",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0944-08-24",
+   "b": "Halife Müttakī Mısır'ın yönetimini otuz yıl süreyle Muhammed b. Tuğç'a verdi; oğlu Ûnûcûr veliaht kabul edildi",
+   "kalan": "m-003687"
   },
   {
    "kimlik": "m-003689",
@@ -61372,6 +62630,24 @@
    "t": "0947-01-01",
    "b": "Hasan b. Ali el-Kelbî vali oldu: Kelbîler dönemi başladı",
    "kalan": "m-003707"
+  },
+  {
+   "kimlik": "m-003763",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0955-08-10",
+   "b": "Lechfeld Savaşı: I. Otto Macar ordusunu yok etti",
+   "kalan": "m-003764"
+  },
+  {
+   "kimlik": "m-003775",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0958-03-25",
+   "b": "Büveyhî Muizzüddevle Musul'u aldı; Nâsırüddevle Halep'e sığındı",
+   "kalan": "m-003776"
   },
   {
    "kimlik": "m-003785",
@@ -61411,6 +62687,15 @@
    "kalan": "m-003794"
   },
   {
+   "kimlik": "m-003795",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0961-10-15",
+   "b": "III. Abdurrahman öldü; II. Hakem halife oldu",
+   "kalan": "m-003796"
+  },
+  {
    "kimlik": "m-003804",
    "dal": [
     "IKIZ-0101"
@@ -61438,6 +62723,15 @@
    "kalan": "m-003814"
   },
   {
+   "kimlik": "m-003825",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0964-01-19",
+   "b": "Musul yeniden Büveyhî işgaline uğradı; yönetim Ebû Tağlib Gazanfer'e verildi",
+   "kalan": "m-003826"
+  },
+  {
    "kimlik": "m-003834",
    "dal": [
     "IKIZ2-0101"
@@ -61456,6 +62750,15 @@
    "kalan": "m-003876"
   },
   {
+   "kimlik": "m-003956",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0979-07-29",
+   "b": "Ebû Tağlib Gazanfer Remle'de yenilip öldü: Hamdânîler'in Cezîre ve Musul'daki hâkimiyeti fiilen sona erdi",
+   "kalan": "m-003958"
+  },
+  {
    "kimlik": "m-004023",
    "dal": [
     "IKIZ2-0101"
@@ -61463,6 +62766,15 @@
    "t": "0990-03-31",
    "b": "Ebü'z-Zevvâd Muhammed Musul'u ele geçirdi: Ukaylîler hânedanı kuruldu",
    "kalan": "m-004025"
+  },
+  {
+   "kimlik": "m-004045",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0993-02-26",
+   "b": "Zîrî b. Atıyye Fas'ı Fâtımî valisinden geri aldı; Vecde şehrini kurmaya başladı",
+   "kalan": "m-004046"
   },
   {
    "kimlik": "m-004054",
@@ -61528,6 +62840,15 @@
    "kalan": "m-004098"
   },
   {
+   "kimlik": "m-004106",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1000-01-01",
+   "b": "Althing Hristiyanlığı kabul etti",
+   "kalan": "m-004122"
+  },
+  {
    "kimlik": "m-004150",
    "dal": [
     "IKIZ2-0101"
@@ -61573,6 +62894,42 @@
    "kalan": "m-004325"
   },
   {
+   "kimlik": "m-004439",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1038-01-01",
+   "b": "Alâüddevle Rey'i geçici olarak ele geçirdi",
+   "kalan": "m-004446"
+  },
+  {
+   "kimlik": "m-004449",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1038-05-09",
+   "b": "Nasr b. Sâlih öldürüldü; Fâtımî ordusu Halep'e girdi",
+   "kalan": "m-004441"
+  },
+  {
+   "kimlik": "m-004479",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1042-01-01",
+   "b": "Anuş Tegin'in ölümüyle Halep halkı kapıları Simâl'e açtı",
+   "kalan": "m-004484"
+  },
+  {
+   "kimlik": "m-004523",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1047-06-28",
+   "b": "Kinkever Kalesi Selçuklulara teslim oldu; Gerşâsb bütün topraklarını kaybetti",
+   "kalan": "m-004524"
+  },
+  {
    "kimlik": "m-004572",
    "dal": [
     "IKIZ2-0101"
@@ -61589,6 +62946,42 @@
    "t": "1055-12-21",
    "b": "Tuğrul Bey Bağdat'a girdi ve Irak'taki Büveyhî hâkimiyetine son verdi",
    "kalan": "m-004592"
+  },
+  {
+   "kimlik": "m-004607",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1057-01-01",
+   "b": "Simâl Halep'i Fâtımîlere teslim edip Akkâ'ya çekildi",
+   "kalan": "m-004611"
+  },
+  {
+   "kimlik": "m-004634",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1060-01-01",
+   "b": "Mirdâsîler Funeydik'te Fâtımîleri yendi; Mahmûd Halep'i aldı",
+   "kalan": "m-004638"
+  },
+  {
+   "kimlik": "m-004647",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1061-01-01",
+   "b": "Ebû Bekir b. Ömer, Fas bölgesinin yönetimini amcazadesi Yûsuf b. Tâşfîn'e bırakıp Sahrâ'ya döndü",
+   "kalan": "m-004650"
+  },
+  {
+   "kimlik": "m-004691",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1065-04-20",
+   "b": "Mahmûd Mercidâbık'ta Atıyye'yi yenip Halep'i geri aldı",
+   "kalan": "m-004692"
   },
   {
    "kimlik": "m-004740",
@@ -61609,6 +63002,15 @@
    "kalan": "m-004738"
   },
   {
+   "kimlik": "m-004747",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1070-07-31",
+   "b": "Mahmûd Büyük Selçuklulara tâbi oldu; Halep'te Alparslan adına hutbe",
+   "kalan": "m-004748"
+  },
+  {
    "kimlik": "m-004922",
    "dal": [
     "IKIZ-0101"
@@ -61616,6 +63018,24 @@
    "t": "1085-05-08",
    "b": "Tuleytula (Toledo) Kastilya'ya teslim oldu",
    "kalan": "m-004923"
+  },
+  {
+   "kimlik": "m-004947",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1086-07-11",
+   "b": "Tutuş Halep şehrini ele geçirdi",
+   "kalan": "m-004948"
+  },
+  {
+   "kimlik": "m-004953",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1087-01-01",
+   "b": "Ebû Bekir b. Ömer öldü; Murâbıtlar'ın Batı Sudan'daki nüfuzu zayıfladı",
+   "kalan": "m-004959"
   },
   {
    "kimlik": "m-005045",
@@ -61645,6 +63065,15 @@
    "kalan": "m-005048"
   },
   {
+   "kimlik": "m-005055",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1096-01-01",
+   "b": "Kürboğa Musul'u zaptetti",
+   "kalan": "m-005060"
+  },
+  {
    "kimlik": "m-005078",
    "dal": [
     "IKIZ-0101"
@@ -61661,6 +63090,15 @@
    "t": "1097-07-01",
    "b": "Eskişehir (Dorylaion) yenilgisi",
    "kalan": "m-005080"
+  },
+  {
+   "kimlik": "m-005159",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1102-01-01",
+   "b": "Murâbıtlar Belensiye'yi zaptetti",
+   "kalan": "m-005162"
   },
   {
    "kimlik": "m-005185",
@@ -61690,6 +63128,15 @@
    "kalan": "m-005188"
   },
   {
+   "kimlik": "m-005191",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1104-05-08",
+   "b": "Song Qingtang'ı yeniden aldı; Tsongkha sona erdi",
+   "kalan": "m-005190"
+  },
+  {
    "kimlik": "m-005224",
    "dal": [
     "IKIZ2-0101"
@@ -61697,6 +63144,15 @@
    "t": "1108-01-01",
    "b": "Bohemund, Antakya için Bizans imparatoruna vasallık yemini etmek zorunda kaldı",
    "kalan": "m-005228"
+  },
+  {
+   "kimlik": "m-005246",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1110-01-01",
+   "b": "Sarakusta Murâbıtlara geçti: son büyük tâife de ilhak edildi",
+   "kalan": "m-005242"
   },
   {
    "kimlik": "m-005265",
@@ -61717,6 +63173,24 @@
    "kalan": "m-005270"
   },
   {
+   "kimlik": "m-005286",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1114-01-01",
+   "b": "I. Jajalladeva Tripuri Kalachurilerinden bağımsız oldu (1114 tarihli yazıt)",
+   "kalan": "m-005284"
+  },
+  {
+   "kimlik": "m-005315",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1118-01-01",
+   "b": "Baudouin du Bourg Kudüs tahtına geçti; Urfa kontluğu Josselin de Courtenay'a bırakıldı",
+   "kalan": "m-005320"
+  },
+  {
    "kimlik": "m-005340",
    "dal": [
     "IKIZ2-0101"
@@ -61726,6 +63200,24 @@
    "kalan": "m-005341"
   },
   {
+   "kimlik": "m-005460",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1130-01-01",
+   "b": "Karahıtaylar Kâşgar, Beşbalık ve Hoten'i kendine tâbi kıldı",
+   "kalan": "m-005463"
+  },
+  {
+   "kimlik": "m-005605",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1144-01-01",
+   "b": "Abdülmü'min el-Kûmî komutasındaki Muvahhidler Murâbıtlar'a ağır bir darbe vurdu",
+   "kalan": "m-005608"
+  },
+  {
    "kimlik": "m-005613",
    "dal": [
     "IKIZ2-0101"
@@ -61733,6 +63225,15 @@
    "t": "1144-12-24",
    "b": "İmâdüddin Zengî Urfa'yı fethetti; Urfa Haçlı Kontluğu'nun merkezi düştü",
    "kalan": "m-005614"
+  },
+  {
+   "kimlik": "m-005686",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1150-01-01",
+   "b": "Gurlular Gazne'yi yaktı",
+   "kalan": "m-005699"
   },
   {
    "kimlik": "m-005733",
@@ -61751,6 +63252,15 @@
    "t": "1155-01-01",
    "b": "Lur-ı Büzürg Atabegliği (Hazaraspîler) kuruldu",
    "kalan": "m-005744"
+  },
+  {
+   "kimlik": "m-005853",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1164-08-10",
+   "b": "Nûreddin Mahmud, Musul ve Artuklu kuvvetleriyle Hârim'i Haçlılar'dan geri aldı",
+   "kalan": "m-005854"
   },
   {
    "kimlik": "m-005948",
@@ -61787,6 +63297,15 @@
    "t": "1181-01-01",
    "b": "Chalukya IV. Somesvara Kalyana tahtını Kalachurilerden geri aldı (1181-82)",
    "kalan": "m-006040"
+  },
+  {
+   "kimlik": "m-006047",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1181-12-29",
+   "b": "Musul Atabegi İzzeddin Mesud Halep'in idaresini ele geçirdi",
+   "kalan": "m-006048"
   },
   {
    "kimlik": "m-006069",
@@ -61852,6 +63371,15 @@
    "kalan": "m-006239"
   },
   {
+   "kimlik": "m-006255",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1195-01-01",
+   "b": "Erek (Alarcos) Savaşı: Muvahhid halifesi Mansûr Kastilya ordusunu bozguna uğrattı",
+   "kalan": "m-006258"
+  },
+  {
    "kimlik": "m-006304",
    "dal": [
     "IKIZ2-0101"
@@ -61897,6 +63425,15 @@
    "kalan": "m-006504"
   },
   {
+   "kimlik": "m-006529",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1210-06-25",
+   "b": "Doğu Karahanlı son hükümdarı III. Muhammed Kâşgar yolunda öldürüldü; Küçlüğ Kâşgar'ı aldı, Doğu Karahanlılar sona erdi",
+   "kalan": "m-006530"
+  },
+  {
    "kimlik": "m-006554",
    "dal": [
     "IKIZ2-0101"
@@ -61904,6 +63441,15 @@
    "t": "1212-07-16",
    "b": "İkāb (Las Navas de Tolosa) Savaşı: hıristiyan koalisyonu Muvahhidleri ağır yenilgiye uğrattı",
    "kalan": "m-006555"
+  },
+  {
+   "kimlik": "m-006560",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1213-01-01",
+   "b": "Kirman Salgurlulardan Harizmşahlara geçti",
+   "kalan": "m-006556"
   },
   {
    "kimlik": "m-006652",
@@ -61941,6 +63487,15 @@
    "t": "1221-01-01",
    "b": "Gürgenç Moğollar'a düştü",
    "kalan": "m-006691"
+  },
+  {
+   "kimlik": "m-006710",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1222-01-01",
+   "b": "Angrok (Ken Arok) Kadiri kralını devirdi; Tumapel merkezli Singhasari, Kadiri'nin yerini aldı (1222) ve eski Janggala topraklarını birleştirdi",
+   "kalan": "m-006709"
   },
   {
    "kimlik": "m-006767",
@@ -62004,6 +63559,15 @@
    "t": "1234-08-01",
    "b": "Anadolu Selçukluları Harput Kalesi'ni fethetti, Harput kolu sona erdi",
    "kalan": "m-006890"
+  },
+  {
+   "kimlik": "m-006898",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1235-01-01",
+   "b": "Nûreddin Ömer el-Melikü'l-Mansûr unvanıyla bağımsızlığını ilân etti",
+   "kalan": "m-006910"
   },
   {
    "kimlik": "m-006904",
@@ -62087,6 +63651,15 @@
    "kalan": "m-007134"
   },
   {
+   "kimlik": "m-007151",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1250-04-05",
+   "b": "Halep'in el-Melikü'n-Nâsır Yûsuf'u Dımaşk'a hâkim oldu",
+   "kalan": "m-007152"
+  },
+  {
    "kimlik": "m-007208",
    "dal": [
     "IKIZ2-0101"
@@ -62094,6 +63667,15 @@
    "t": "1254-01-02",
    "b": "Moğollar Dali şehrini aldı; Duan hanedanı Moğol hâkimiyetine girdi",
    "kalan": "m-007207"
+  },
+  {
+   "kimlik": "m-007274",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1258-01-01",
+   "b": "Manfred Palermo'da Sicilya kralı olarak taç giyer",
+   "kalan": "m-007290"
   },
   {
    "kimlik": "m-007284",
@@ -62112,6 +63694,15 @@
    "t": "1258-02-10",
    "b": "Bağdat'ın zaptı — Abbâsî hilâfetinin sonu",
    "kalan": "m-007287"
+  },
+  {
+   "kimlik": "m-007329",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1260-01-01",
+   "b": "Yeşmut Meyyâfârikîn'i alıp Eyyûbîlerin bu koluna son verdi",
+   "kalan": "m-007327"
   },
   {
    "kimlik": "m-007352",
@@ -62563,6 +64154,15 @@
    "t": "1400-10-30",
    "b": "Halep'in düşüşü — Memlük ordusu bozguna uğradı",
    "kalan": "m-009074"
+  },
+  {
+   "kimlik": "m-009106",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1402-07-28",
+   "b": "Ankara Savaşı — Osmanlı'yı Fetret'e sürükledi",
+   "kalan": "m-009096"
   },
   {
    "kimlik": "m-009115",
@@ -63218,6 +64818,15 @@
    "kalan": "m-012001"
   },
   {
+   "kimlik": "m-012127",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1613-03-03",
+   "b": "Romanov hanedanı tahta çıktı",
+   "kalan": "m-012128"
+  },
+  {
    "kimlik": "m-012139",
    "dal": [
     "DOGU-ASYA2-0101"
@@ -63234,6 +64843,15 @@
    "t": "1615-01-01",
    "b": "Mevar-Babürlü antlaşması - Amar Singh Cihangir'in üstünlüğünü kabul etti",
    "kalan": "m-012142"
+  },
+  {
+   "kimlik": "m-012259",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1629-01-19",
+   "b": "Şah Abbas öldü",
+   "kalan": "m-012260"
   },
   {
    "kimlik": "m-012323",
@@ -63381,6 +64999,35 @@
    "kalan": "m-012811"
   },
   {
+   "kimlik": "m-012838",
+   "dal": [
+    "IKIZ3-0101",
+    "BALKAN-DOGU-0101",
+    "BORC-0101C"
+   ],
+   "t": "1684-01-01",
+   "b": "Kutsal İttifak'a katılım (Linz)",
+   "kalan": "m-012845"
+  },
+  {
+   "kimlik": "m-012846",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1684-03-05",
+   "b": "Kutsal İttifak'ın kurulması",
+   "kalan": "m-012845"
+  },
+  {
+   "kimlik": "m-012847",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1684-03-05",
+   "b": "Kutsal İttifak'a katılma",
+   "kalan": "m-012845"
+  },
+  {
    "kimlik": "m-012873",
    "dal": [
     "HAVVA-BOSLUK-0101"
@@ -63507,6 +65154,15 @@
    "kalan": "m-013368"
   },
   {
+   "kimlik": "m-013494",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1736-09-13",
+   "b": "Çelyabinsk kalesi kuruldu — Başkurt yurdunda Orenburg seferi",
+   "kalan": "m-013495"
+  },
+  {
    "kimlik": "m-013588",
    "dal": [
     "IKIZ2-0101"
@@ -63568,6 +65224,24 @@
    "t": "1761-01-14",
    "b": "Marathalar Üçüncü Pânipat'ta ağır yenilgi aldı",
    "kalan": "m-013724"
+  },
+  {
+   "kimlik": "m-013735",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1762-07-09",
+   "b": "II. Katerina darbeyle tahta çıktı",
+   "kalan": "m-013737"
+  },
+  {
+   "kimlik": "m-013736",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1762-07-09",
+   "b": "II. Katerina darbeyle tahta çıktı — III. Petro devrildi",
+   "kalan": "m-013737"
   },
   {
    "kimlik": "m-013759",
@@ -63897,6 +65571,15 @@
    "kalan": "m-014677"
   },
   {
+   "kimlik": "m-014695",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1813-05-02",
+   "b": "Tâif'in geri alınması — Hicaz seferinin tamamlanışı",
+   "kalan": "m-014694"
+  },
+  {
    "kimlik": "m-014706",
    "dal": [
     "IKIZ2-0101"
@@ -64005,6 +65688,15 @@
    "kalan": "m-014887"
   },
   {
+   "kimlik": "m-014893",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1821-08-19",
+   "b": "Kordofan'ın ele geçirilmesi",
+   "kalan": "m-014892"
+  },
+  {
    "kimlik": "m-015018",
    "dal": [
     "IKIZ-0101"
@@ -64042,6 +65734,15 @@
    "kalan": "m-015093"
   },
   {
+   "kimlik": "m-015129",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1831-11-26",
+   "b": "Akkâ kuşatmasının başlaması",
+   "kalan": "m-015128"
+  },
+  {
    "kimlik": "m-015139",
    "dal": [
     "IKIZ2-0101"
@@ -64058,6 +65759,15 @@
    "t": "1832-06-16",
    "b": "Şam'ın teslim olması",
    "kalan": "m-015141"
+  },
+  {
+   "kimlik": "m-015146",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1832-07-15",
+   "b": "Halep'in ele geçirilmesi",
+   "kalan": "m-015145"
   },
   {
    "kimlik": "m-015154",
@@ -64078,6 +65788,15 @@
    "kalan": "m-015156"
   },
   {
+   "kimlik": "m-015178",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1833-07-28",
+   "b": "Fransızların Mostaganem'e (Müstegānim) girişi",
+   "kalan": "m-015179"
+  },
+  {
    "kimlik": "m-015204",
    "dal": [
     "IRAN-0101"
@@ -64096,6 +65815,24 @@
    "kalan": "m-015215"
   },
   {
+   "kimlik": "m-015260",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1838-05-25",
+   "b": "Mehmed Ali'nin bağımsızlık niyetini bildirmesi",
+   "kalan": "m-015259"
+  },
+  {
+   "kimlik": "m-015279",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1839-05-13",
+   "b": "Fransızların Cicel'i (Djidjelli/Jijel) işgali",
+   "kalan": "m-015280"
+  },
+  {
    "kimlik": "m-015285",
    "dal": [
     "IKIZ-0101"
@@ -64112,6 +65849,15 @@
    "t": "1840-02-06",
    "b": "Waitangi Antlaşması imzalandı — Yeni Zelanda kolonileşti",
    "kalan": "m-015309"
+  },
+  {
+   "kimlik": "m-015318",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1840-09-10",
+   "b": "Beyrut bombardımanı — müttefik çıkarması",
+   "kalan": "m-015317"
   },
   {
    "kimlik": "m-015325",
@@ -64449,6 +66195,15 @@
    "kalan": "m-016254"
   },
   {
+   "kimlik": "m-016286",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1884-05-20",
+   "b": "Berber ensar eline geçti; Hartum'un Mısır yolu kesildi",
+   "kalan": "m-016296"
+  },
+  {
    "kimlik": "m-016312",
    "dal": [
     "BIRLESIK16"
@@ -64511,6 +66266,15 @@
    "t": "1890-11-23",
    "b": "Lüksemburg'un ayrılması",
    "kalan": "m-016420"
+  },
+  {
+   "kimlik": "m-016442",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1892-01-01",
+   "b": "Fransız–Osmanlı düzenlemesi — Tunus–Trablusgarp sınırı Gadames'e kadar uzatıldı",
+   "kalan": "m-016449"
   },
   {
    "kimlik": "m-016478",
@@ -64594,6 +66358,16 @@
    "kalan": "m-016595"
   },
   {
+   "kimlik": "m-016673",
+   "dal": [
+    "IKIZ3-0101",
+    "BALKAN-DOGU-0101"
+   ],
+   "t": "1905-01-22",
+   "b": "Kanlı Pazar",
+   "kalan": "m-016674"
+  },
+  {
    "kimlik": "m-016690",
    "dal": [
     "BIRLESIK16"
@@ -64619,6 +66393,15 @@
    "t": "1906-10-01",
    "b": "Refah Anlaşması — Osmanlı ile Mısır Hidivliği arasındaki Refah–Taba hattı tarif edildi",
    "kalan": "m-016711"
+  },
+  {
+   "kimlik": "m-016719",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1907-08-31",
+   "b": "1907 İngiliz-Rus Antlaşması — İran nüfuz bölgelerine bölündü",
+   "kalan": "m-016721"
   },
   {
    "kimlik": "m-016746",
@@ -64877,6 +66660,15 @@
    "kalan": "m-961015"
   },
   {
+   "kimlik": "m-016946",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1914-06-28",
+   "b": "Saraybosna suikastı — Veliaht Franz Ferdinand'ın öldürülmesi",
+   "kalan": "m-016947"
+  },
+  {
    "kimlik": "m-016984",
    "dal": [
     "BIRLESIK16"
@@ -64929,6 +66721,24 @@
    "t": "1915-09-06",
    "b": "Sofya Sözleşmesi — Osmanlı-Bulgar sınırının düzeltilmesi",
    "kalan": "m-017084"
+  },
+  {
+   "kimlik": "m-017111",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1916-03-01",
+   "b": "Rus kuvvetleri Bitlis'i işgal etti",
+   "kalan": "m-017112"
+  },
+  {
+   "kimlik": "m-017140",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1916-07-01",
+   "b": "Somme Muharebesi başladı",
+   "kalan": "m-017141"
   },
   {
    "kimlik": "m-017170",
@@ -65161,6 +66971,15 @@
    "kalan": "m-017615"
   },
   {
+   "kimlik": "m-017622",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1921-02-21",
+   "b": "Rıza Han'ın darbesi",
+   "kalan": "m-017623"
+  },
+  {
    "kimlik": "m-017688",
    "dal": [
     "IKIZ-0101"
@@ -65387,6 +67206,24 @@
    "kalan": "m-018783"
   },
   {
+   "kimlik": "m-019074",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "-1793-01-01",
+   "b": "Rim-Sin Isin'i fetheder (MO ~1794).",
+   "kalan": "m-000251"
+  },
+  {
+   "kimlik": "m-019075",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "-1793-01-01",
+   "b": "Larsa kralı Rim-Sin Isin'i fetheder (MO ~1794).",
+   "kalan": "m-000251"
+  },
+  {
    "kimlik": "m-019375",
    "dal": [
     "IKIZ-0101"
@@ -65432,6 +67269,33 @@
    "kalan": "m-038145"
   },
   {
+   "kimlik": "m-019453",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "-0402-01-01",
+   "b": "Jin'in Han, Zhao ve Wei arasında bölünmesi; Zhou kralı üçünü de dük olarak tanıdı (MÖ 403).",
+   "kalan": "m-000632"
+  },
+  {
+   "kimlik": "m-019454",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "-0402-01-01",
+   "b": "Jin'in bölünmesiyle Zhao bağımsız devlet oldu (MÖ 403).",
+   "kalan": "m-000634"
+  },
+  {
+   "kimlik": "m-019455",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "-0402-01-01",
+   "b": "Jin'in bölünmesinde Wei, Zhou kralınca tanınan üç devletten biri oldu (MÖ 403).",
+   "kalan": "m-000633"
+  },
+  {
    "kimlik": "m-019577",
    "dal": [
     "IKIZ-0101"
@@ -65441,6 +67305,15 @@
    "kalan": "m-000735"
   },
   {
+   "kimlik": "m-019768",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "-0131-01-01",
+   "b": "Osrhoene (Edessa) Krallığı: başlangıç",
+   "kalan": "m-000910"
+  },
+  {
    "kimlik": "m-019891",
    "dal": [
     "IKIZ2-0101"
@@ -65448,6 +67321,24 @@
    "t": "0009-01-10",
    "b": "Xin Hanedanı (Wang Mang): başlangıç",
    "kalan": "m-001061"
+  },
+  {
+   "kimlik": "m-019903",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0025-01-01",
+   "b": "Kızıl Kaşlılar Rejimi (Jianshi): başlangıç (六月，遂立盆子爲帝，自號建世元年)",
+   "kalan": "m-001073"
+  },
+  {
+   "kimlik": "m-019904",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0025-01-01",
+   "b": "Chengjia (成家, Gongsun Shu): başlangıç (建武元年四月，遂自立為天子，號成家)",
+   "kalan": "m-001072"
   },
   {
    "kimlik": "m-019922",
@@ -65477,6 +67368,15 @@
    "kalan": "m-001191"
   },
   {
+   "kimlik": "m-020008",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0242-01-01",
+   "b": "Osrhoene (Edessa) Krallığı: sona erer",
+   "kalan": "m-001213"
+  },
+  {
    "kimlik": "m-020019",
    "dal": [
     "IKIZ2-0101"
@@ -65504,6 +67404,33 @@
    "kalan": "m-001230"
   },
   {
+   "kimlik": "m-020059",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0304-01-01",
+   "b": "Cheng-Han (成漢): başlangıç",
+   "kalan": "m-001273"
+  },
+  {
+   "kimlik": "m-020099",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0347-01-01",
+   "b": "Cheng-Han (成漢): sona erer",
+   "kalan": "m-001310"
+  },
+  {
+   "kimlik": "m-020106",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0351-01-01",
+   "b": "Önceki Qin (前秦): başlangıç (永和七年，僭稱天王、大單于，赦境內死罪，建元皇始)",
+   "kalan": "m-001315"
+  },
+  {
    "kimlik": "m-020130",
    "dal": [
     "IKIZ2-0101"
@@ -65511,6 +67438,51 @@
    "t": "0387-01-01",
    "b": "Roma ve Sasani Ermenistan'ı bölüştü (387)",
    "kalan": "m-001348"
+  },
+  {
+   "kimlik": "m-020141",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0397-01-01",
+   "b": "Kuzey Liang (北涼): başlangıç (改呂光龍飛二年為神璽元年)",
+   "kalan": "m-001419"
+  },
+  {
+   "kimlik": "m-020154",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0410-01-01",
+   "b": "Alaric'in Vizigotlari Roma'yi yagmaladi (Agustos 410).",
+   "kalan": "m-001436"
+  },
+  {
+   "kimlik": "m-020177",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0439-01-01",
+   "b": "Kuzey Liang (北涼): sona erer (是日，牧犍與左右文武五千人面縛軍門)",
+   "kalan": "m-001473"
+  },
+  {
+   "kimlik": "m-020205",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0465-01-01",
+   "b": "Maitraka Hanedanı (Valabhi): başlangıç",
+   "kalan": "m-001519"
+  },
+  {
+   "kimlik": "m-020211",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0469-01-01",
+   "b": "Fîrûz Akhunlar'a esir düştü.",
+   "kalan": "m-001524"
   },
   {
    "kimlik": "m-020246",
@@ -65531,6 +67503,24 @@
    "kalan": "m-001621"
   },
   {
+   "kimlik": "m-020305",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0531-01-01",
+   "b": "I. Hüsrev (Enûşirvân) tahta çıktı (531-579).",
+   "kalan": "m-001667"
+  },
+  {
+   "kimlik": "m-020381",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0559-01-01",
+   "b": "Bulgarlar Avarlar’ın idaresine girdi",
+   "kalan": "m-001777"
+  },
+  {
    "kimlik": "m-020416",
    "dal": [
     "IKIZ-0101"
@@ -65549,6 +67539,15 @@
    "kalan": "m-001850"
   },
   {
+   "kimlik": "m-020432",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0590-01-01",
+   "b": "Pandya Kadungon ve Pallava Simhavishnu Kalabhra egemenliğini kırdı",
+   "kalan": "m-001871"
+  },
+  {
    "kimlik": "m-020473",
    "dal": [
     "IKIZ-0101"
@@ -65556,6 +67555,33 @@
    "t": "0614-01-01",
    "b": "Sâsânîler Kudüs'ü alıp kutsal haçı Medâin'e götürdü.",
    "kalan": "m-001926"
+  },
+  {
+   "kimlik": "m-020477",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0616-01-01",
+   "b": "River Idle Savaşı: Rædwald Aethelfrith'i yener ve öldürür; Edwin kral olur",
+   "kalan": "m-001934"
+  },
+  {
+   "kimlik": "m-020482",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0617-01-01",
+   "b": "Liang Shidu Shuofang'da isyan edip Liang imparatorluğunu ilan etti",
+   "kalan": "m-001941"
+  },
+  {
+   "kimlik": "m-020485",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0617-02-10",
+   "b": "Dou Jiande Leshou yakınında \"Changle Kralı\" oldu",
+   "kalan": "m-001944"
   },
   {
    "kimlik": "m-020489",
@@ -65603,6 +67629,15 @@
    "kalan": "m-002031"
   },
   {
+   "kimlik": "m-020515",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0628-01-01",
+   "b": "Hudeybiye Antlasmasi",
+   "kalan": "m-002037"
+  },
+  {
    "kimlik": "m-020516",
    "dal": [
     "IKIZ2-0101"
@@ -65610,6 +67645,15 @@
    "t": "0628-01-01",
    "b": "II. Hüsrev başşehirdeki ayaklanmada öldürüldü.",
    "kalan": "m-038208"
+  },
+  {
+   "kimlik": "m-020517",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0628-05-28",
+   "b": "Liang Shidu amcaoğlu Luoren tarafından öldürüldü; Shuofang Tang'a geçti",
+   "kalan": "m-002044"
   },
   {
    "kimlik": "m-020518",
@@ -65675,6 +67719,15 @@
    "kalan": "m-002112"
   },
   {
+   "kimlik": "m-020572",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0640-01-01",
+   "b": "Brahman Çaç Rai tahtını ele geçirdi (Çaç hanedanı)",
+   "kalan": "m-002136"
+  },
+  {
    "kimlik": "m-020583",
    "dal": [
     "IKIZ-0101"
@@ -65682,6 +67735,33 @@
    "t": "0642-01-01",
    "b": "Nihâvend Savaşı (21 H.): Sâsânîler yeniden yenildi.",
    "kalan": "m-038214"
+  },
+  {
+   "kimlik": "m-020586",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0644-01-01",
+   "b": "Mo-lo-yu (Malayu) Çin'e ilk elçilik (644-45)",
+   "kalan": "m-002168"
+  },
+  {
+   "kimlik": "m-020588",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0644-11-05",
+   "b": "Guo Xiaoke Yanqi’yi yıkıp kral Tuqizhi’yi esir aldı",
+   "kalan": "m-002172"
+  },
+  {
+   "kimlik": "m-020596",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0649-01-01",
+   "b": "Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü",
+   "kalan": "m-002202"
   },
   {
    "kimlik": "m-020604",
@@ -65693,6 +67773,15 @@
    "kalan": "m-038216"
   },
   {
+   "kimlik": "m-020609",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0655-11-15",
+   "b": "Penda Winwaed'de Oswiu'ya yenilip ölür",
+   "kalan": "m-038217"
+  },
+  {
    "kimlik": "m-020634",
    "dal": [
     "IKIZ2-0101"
@@ -65700,6 +67789,15 @@
    "t": "0668-10-22",
    "b": "Pyongyang Silla-Tang kuvvetlerine düştü, Kral Bojang esir alındı; Goguryeo sona erdi.",
    "kalan": "m-002282"
+  },
+  {
+   "kimlik": "m-020643",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0680-10-10",
+   "b": "Hz. Hüseyin ve beraberindekiler Kerbelâ'da Emevî kuvvetlerince öldürüldü (10 Muharrem 61).",
+   "kalan": "m-002320"
   },
   {
    "kimlik": "m-020644",
@@ -65718,6 +67816,33 @@
    "t": "0682-01-01",
    "b": "Kutluğ, İlteriş unvanıyla kağan ilan edildi; II. Göktürk Devleti kuruldu.",
    "kalan": "m-002326"
+  },
+  {
+   "kimlik": "m-020654",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0684-06-22",
+   "b": "Câbiye'de biat edilen I. Mervân halife oldu; hilâfet Süfyânî kolundan Mervânî koluna geçti.",
+   "kalan": "m-002344"
+  },
+  {
+   "kimlik": "m-020658",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0689-01-01",
+   "b": "Malayu, Srivijaya tarafından yutuldu (689-692 aralığı)",
+   "kalan": "m-002361"
+  },
+  {
+   "kimlik": "m-020716",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0722-01-01",
+   "b": "Pelayo Covadonga'da Emevî birliklerini yenip Asturias çekirdeğini kurdu (Alfonso III Kroniği 722; tarih ve olay tartışmalı).",
+   "kalan": "m-002502"
   },
   {
    "kimlik": "m-020754",
@@ -65765,6 +67890,24 @@
    "kalan": "m-002620"
   },
   {
+   "kimlik": "m-020783",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0751-01-01",
+   "b": "Aistulf Ravenna'yi (Bizans ekzarkligi) alir.",
+   "kalan": "m-002638"
+  },
+  {
+   "kimlik": "m-020785",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0751-01-01",
+   "b": "Lombard kralı Aistulf Ravenna'yı alır; son eksarh Eutychius ile eksarhlık sona erer.",
+   "kalan": "m-002638"
+  },
+  {
    "kimlik": "m-020795",
    "dal": [
     "IKIZ2-0101"
@@ -65772,6 +67915,24 @@
    "t": "0756-05-15",
    "b": "I. Abdurrahman Musâre'de Yûsuf el-Fihrî'yi yendi, Kurtuba'ya girdi: Endülüs Emevî emirliği kuruldu",
    "kalan": "m-002674"
+  },
+  {
+   "kimlik": "m-020807",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0764-01-01",
+   "b": "Hazar kuvvetleri Tiflis'i ele geçirir.",
+   "kalan": "m-002735"
+  },
+  {
+   "kimlik": "m-020808",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0765-01-01",
+   "b": "Yıfrenîler (Benî Yıfren - Tilimsan/Sala) kuruldu / ilk kaynaklı tanık",
+   "kalan": "m-002738"
   },
   {
    "kimlik": "m-020814",
@@ -65799,6 +67960,42 @@
    "t": "0774-01-01",
    "b": "Pavia duser, Desiderius tutsak edilir, Karl Lombardlarin krali olur.",
    "kalan": "m-002754"
+  },
+  {
+   "kimlik": "m-020851",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0791-01-01",
+   "b": "II. Alfonso tahta çıktı (791/792-842).",
+   "kalan": "m-002804"
+  },
+  {
+   "kimlik": "m-020886",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0809-01-01",
+   "b": "Han Krum Serdika'yı (Sofya) ele geçirdi.",
+   "kalan": "m-002863"
+  },
+  {
+   "kimlik": "m-020899",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0813-09-24",
+   "b": "Bağdat kuşatması sonunda Emîn öldürüldü (24 Muharrem 198 gecesi); Me'mûn halifeliğe geçti.",
+   "kalan": "m-002884"
+  },
+  {
+   "kimlik": "m-020906",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0816-01-01",
+   "b": "Bâbek Azerbaycan'da isyan etti",
+   "kalan": "m-002893"
   },
   {
    "kimlik": "m-020932",
@@ -65837,6 +68034,24 @@
    "kalan": "m-002950"
   },
   {
+   "kimlik": "m-020941",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0827-06-14",
+   "b": "Esed b. Furât ve Euphemios'un donanması Mâzere'de Bizans ordusunu yendi; Sicilya fethi başladı.",
+   "kalan": "m-002952"
+  },
+  {
+   "kimlik": "m-020943",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0828-03-22",
+   "b": "Muhammed b. II. İdrîs tahta çıkıp ülkeyi kardeşleri arasında paylaştırdı (213, 828).",
+   "kalan": "m-002953"
+  },
+  {
    "kimlik": "m-020946",
    "dal": [
     "IKIZ2-0101"
@@ -65844,6 +68059,42 @@
    "t": "0831-09-12",
    "b": "Palermo Müslümanlara teslim oldu.",
    "kalan": "m-002965"
+  },
+  {
+   "kimlik": "m-020955",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0833-08-09",
+   "b": "Me'mûn Bizans seferinde Bedendûn yakınında öldü (18 Receb 218); kardeşi Mu'tasım halife oldu.",
+   "kalan": "m-002974"
+  },
+  {
+   "kimlik": "m-020957",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0835-01-01",
+   "b": "Mi-ch'en Nanzhao saldırısıyla yıkıldı",
+   "kalan": "m-002979"
+  },
+  {
+   "kimlik": "m-020962",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0838-01-04",
+   "b": "Bâbek Sâmerrâ'da idam edildi; isyan bitti",
+   "kalan": "m-002991"
+  },
+  {
+   "kimlik": "m-020967",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0840-01-01",
+   "b": "Uygur Devleti'nin yıkılışından sonra Kâşgar-Balasagun yöresinde Karahanlı hânedanı ortaya çıktı",
+   "kalan": "m-003009"
   },
   {
    "kimlik": "m-020968",
@@ -65891,6 +68142,15 @@
    "kalan": "m-003016"
   },
   {
+   "kimlik": "m-020984",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0843-01-01",
+   "b": "Messina teslim oldu.",
+   "kalan": "m-003018"
+  },
+  {
    "kimlik": "m-020986",
    "dal": [
     "IKIZ-0101"
@@ -65918,6 +68178,24 @@
    "kalan": "m-003080"
   },
   {
+   "kimlik": "m-021021",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0861-03-17",
+   "b": "Heysem b. Hâlid Şirvanşah unvanıyla bağımsızlığını ilân etti",
+   "kalan": "m-003077"
+  },
+  {
+   "kimlik": "m-021033",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0866-01-01",
+   "b": "III. Alfonso tahta çıktı (866-910).",
+   "kalan": "m-003101"
+  },
+  {
    "kimlik": "m-021041",
    "dal": [
     "IKIZ2-0101"
@@ -65925,6 +68203,15 @@
    "t": "0868-09-15",
    "b": "Ahmed b. Tolun vali vekili olarak Mısır'a girdi; Tolunoğulları'nın temelleri atıldı",
    "kalan": "m-003112"
+  },
+  {
+   "kimlik": "m-021044",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0869-01-01",
+   "b": "Malta fethedildi.",
+   "kalan": "m-003117"
   },
   {
    "kimlik": "m-021061",
@@ -65945,6 +68232,33 @@
    "kalan": "m-003153"
   },
   {
+   "kimlik": "m-021069",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0876-01-01",
+   "b": "Alman Louis öldü.",
+   "kalan": "m-003159"
+  },
+  {
+   "kimlik": "m-021070",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0876-04-04",
+   "b": "Ya'kūb b. Leys Bağdat yakınındaki Deyrülâkūl'de Abbâsî kuvvetlerine yenildi (Receb 262/Nisan 876).",
+   "kalan": "m-003162"
+  },
+  {
+   "kimlik": "m-021083",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0879-06-09",
+   "b": "Ya'kūb b. Leys öldü; yerine kardeşi Amr b. Leys geçti",
+   "kalan": "m-003179"
+  },
+  {
    "kimlik": "m-021092",
    "dal": [
     "IKIZ-0101"
@@ -65952,6 +68266,42 @@
    "t": "0881-01-08",
    "b": "Büyük Qi (大齊, Huang Chao) başladı",
    "kalan": "m-003192"
+  },
+  {
+   "kimlik": "m-021103",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0885-01-01",
+   "b": "Vikinglerin Paris kuşatması (885-886)",
+   "kalan": "m-003207"
+  },
+  {
+   "kimlik": "m-021107",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0886-12-01",
+   "b": "Abbâsîlerle yapılan antlaşmayla Mısır hükümranlığı tanındı; Suriye, Filistin ve el-Cezîre otuz yıllığına Tolunoğulları'na verildi (Receb 273 / Aralık 886; ayın ilk günü).",
+   "kalan": "m-003211"
+  },
+  {
+   "kimlik": "m-021119",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0892-01-01",
+   "b": "Hilâfet merkezi Sâmerrâ'dan yeniden Bağdat'a döndü.",
+   "kalan": "m-003241"
+  },
+  {
+   "kimlik": "m-021120",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0893-01-01",
+   "b": "Muhammed b. Ebü's-Sâc Merâga'yı alıp idare merkezi yaptı",
+   "kalan": "m-003257"
   },
   {
    "kimlik": "m-021121",
@@ -65970,6 +68320,15 @@
    "t": "0895-01-01",
    "b": "Macarlar Karpatları aşıp havzaya kalıcı yerleşmeye başladı.",
    "kalan": "m-003272"
+  },
+  {
+   "kimlik": "m-021136",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0896-01-01",
+   "b": "Jin (Li Keyong, Shatuo prensliği): Tang Li Keyong'u Jin Wang (Prens) yaptı",
+   "kalan": "m-003276"
   },
   {
    "kimlik": "m-021155",
@@ -66044,6 +68403,15 @@
    "kalan": "m-003355"
   },
   {
+   "kimlik": "m-021209",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0909-03-18",
+   "b": "Son Ağlebî emîri III. Ziyâdetullah Fâtımîler önünden Mısır'a kaçtı; Ağlebî devleti sona erdi",
+   "kalan": "m-003391"
+  },
+  {
    "kimlik": "m-021210",
    "dal": [
     "IKIZ2-0101"
@@ -66051,6 +68419,15 @@
    "t": "0909-07-01",
    "b": "Fâtımî kumandanı Ebû Abdullah eş-Şiî Tâhert'e girdi; Rüstemî hânedanı sona erdi (Temmuz 909)",
    "kalan": "m-003394"
+  },
+  {
+   "kimlik": "m-021217",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0911-01-01",
+   "b": "Turfan Uygur Devleti bağımsız hâle geldi",
+   "kalan": "m-003409"
   },
   {
    "kimlik": "m-021218",
@@ -66062,6 +68439,15 @@
    "kalan": "m-003407"
   },
   {
+   "kimlik": "m-021219",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0911-01-01",
+   "b": "Oleg ile Bizans arasında ticaret ve barış antlaşması yapıldı.",
+   "kalan": "m-003408"
+  },
+  {
    "kimlik": "m-021224",
    "dal": [
     "IKIZ-0101"
@@ -66069,6 +68455,15 @@
    "t": "0911-01-01",
    "b": "Saint-Clair-sur-Epte: Basit Charles Rollo'ya Normandiya'yı verir",
    "kalan": "m-003407"
+  },
+  {
+   "kimlik": "m-021229",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0913-01-01",
+   "b": "Yan (Liu Shouguang, 燕) sona erdi",
+   "kalan": "m-003427"
   },
   {
    "kimlik": "m-021235",
@@ -66089,6 +68484,15 @@
    "kalan": "m-003432"
   },
   {
+   "kimlik": "m-021263",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0918-06-14",
+   "b": "Fizan, İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti; aile Zevîle’ye yerleşti",
+   "kalan": "m-003453"
+  },
+  {
    "kimlik": "m-021272",
    "dal": [
     "IKIZ2-0101"
@@ -66105,6 +68509,33 @@
    "t": "0920-01-01",
    "b": "Kıtanlar Kırgızları Ötüken'den eski yurtlarına sürdü.",
    "kalan": "m-003465"
+  },
+  {
+   "kimlik": "m-021275",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0921-01-01",
+   "b": "Zhao (Wang Rong, 趙) sona erdi",
+   "kalan": "m-003475"
+  },
+  {
+   "kimlik": "m-021280",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0922-05-01",
+   "b": "Haccâm Hasan b. Muhammed Fâtımî valisini kovup tahtı geri aldı (310, 922).",
+   "kalan": "m-003483"
+  },
+  {
+   "kimlik": "m-021288",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0924-01-01",
+   "b": "Qi (Li Maozhen, 岐) sona erdi",
+   "kalan": "m-003506"
   },
   {
    "kimlik": "m-021304",
@@ -66143,6 +68574,42 @@
    "kalan": "m-003555"
   },
   {
+   "kimlik": "m-021312",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0928-01-01",
+   "b": "Zhao Shanzheng Da Tianxing devletini ilan etti",
+   "kalan": "m-003547"
+  },
+  {
+   "kimlik": "m-021314",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0928-01-01",
+   "b": "Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu; Da Changhe sona erdi",
+   "kalan": "m-003547"
+  },
+  {
+   "kimlik": "m-021317",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0928-01-17",
+   "b": "Son direniş merkezi Hafs'ın teslimiyle İbn Hafsûn isyanı tümüyle bastırıldı.",
+   "kalan": "m-003553"
+  },
+  {
+   "kimlik": "m-021322",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0929-01-01",
+   "b": "Yang Ganzhen Zhao Shanzheng'i devirdi; Da Tianxing sona erdi",
+   "kalan": "m-003560"
+  },
+  {
    "kimlik": "m-021323",
    "dal": [
     "IKIZ2-0101"
@@ -66150,6 +68617,60 @@
    "t": "0929-01-01",
    "b": "III. Abdurrahman 'halife' ve 'emîrü'l-mü'minîn' unvanını aldı: Kurtuba Hilâfeti",
    "kalan": "m-003559"
+  },
+  {
+   "kimlik": "m-021326",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0929-03-02",
+   "b": "Ebü'l-Heycâ öldü; hânedan Musul ve Halep kollarına ayrıldı, Musul'da Nâsırüddevle Hasan öne çıktı",
+   "kalan": "m-003569"
+  },
+  {
+   "kimlik": "m-021334",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0932-01-01",
+   "b": "Büveyhî Ali İsfahan'ı işgal etti; hânedan İran'ın batısında hâkimiyet kurmaya başladı",
+   "kalan": "m-003589"
+  },
+  {
+   "kimlik": "m-021346",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0935-01-01",
+   "b": "Merdâvîc İsfahan'da Türk askerlerince öldürülür; kardeşi Veşmgîr yerine geçer (323/935).",
+   "kalan": "m-003610"
+  },
+  {
+   "kimlik": "m-021347",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0935-01-01",
+   "b": "Nâsırüddevle Hasan amcası Saîd'i öldürtüp Musul'u geri aldı ve halifenin gönderdiği İbn Mukle'nin kuvvetlerini bozdu (323/935).",
+   "kalan": "m-003609"
+  },
+  {
+   "kimlik": "m-021362",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0937-01-01",
+   "b": "Duan Siping Dali Krallığı'nı kurdu",
+   "kalan": "m-003630"
+  },
+  {
+   "kimlik": "m-021364",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0937-01-01",
+   "b": "Duan Siping Yang Ganzhen'i yendi; Da Yining sona erdi, Dali Krallığı kuruldu",
+   "kalan": "m-003630"
   },
   {
    "kimlik": "m-021378",
@@ -66161,6 +68682,24 @@
    "kalan": "m-003649"
   },
   {
+   "kimlik": "m-021383",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0940-09-10",
+   "b": "Lücûn'da İbn Râiḳ yeniden yenildi; ardından Remle'yi sınır kabul eden bir düzenleme yapıldı (4 Zilhicce 328).",
+   "kalan": "m-003658"
+  },
+  {
+   "kimlik": "m-021392",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0943-01-01",
+   "b": "Merzübân Azerbaycan, Arrân ve İrmîniye'nin denetimini ele alır (330-331 / 942-943).",
+   "kalan": "m-003674"
+  },
+  {
    "kimlik": "m-021393",
    "dal": [
     "IKIZ2-0101"
@@ -66168,6 +68707,33 @@
    "t": "0943-01-01",
    "b": "Veşmgîr Rey'i Büveyhî emîri Rüknüddevle'ye kaptırır (331/943).",
    "kalan": "m-003675"
+  },
+  {
+   "kimlik": "m-021397",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0943-01-01",
+   "b": "Türk kumandanı Tüzün Hamdânîler'i Musul'dan çıkardı (332/943).",
+   "kalan": "m-003679"
+  },
+  {
+   "kimlik": "m-021399",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0943-01-01",
+   "b": "İbn Vâsûl (Muhammed b. Feth) isyanla yönetimi ele geçirip Semkû el-Müntasır'ı hapsetti (331, 943).",
+   "kalan": "m-003672"
+  },
+  {
+   "kimlik": "m-021406",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0944-08-24",
+   "b": "Halife Müttakî-Lillâh Mısır yönetimini otuz yıl süreyle Muhammed b. Tuğç'a verdi ve oğlu Ünûcûr'un veliahtlığını kabul etti (333/944; hicrî yılın ilk günü).",
+   "kalan": "m-003687"
   },
   {
    "kimlik": "m-021407",
@@ -66206,6 +68772,15 @@
    "kalan": "m-003707"
   },
   {
+   "kimlik": "m-021421",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0947-01-01",
+   "b": "İhşîdîler karşısında ikinci yenilgiden sonra (335/947 baharı) Halep İhşîdîler'e geçti; 336'da anlaşmayla Seyfüddevle Halep'e kalıcı yerleşti.",
+   "kalan": "m-003708"
+  },
+  {
    "kimlik": "m-021458",
    "dal": [
     "IKIZ2-0101"
@@ -66213,6 +68788,33 @@
    "t": "0953-05-18",
    "b": "İbn Vâsûl halifeliğini ilan etti (342, 953).",
    "kalan": "m-003753"
+  },
+  {
+   "kimlik": "m-021472",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0955-08-10",
+   "b": "Otto Lechfeld'de Macarları yendi.",
+   "kalan": "m-003764"
+  },
+  {
+   "kimlik": "m-021473",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0956-01-01",
+   "b": "Büveyhî Muizzüddevle Musul ve Nusaybin'i ele geçirdi (345/956-57).",
+   "kalan": "m-003766"
+  },
+  {
+   "kimlik": "m-021480",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0958-01-01",
+   "b": "Nâsırüddevle Halep'teki kardeşi Seyfüddevle'ye sığındı; kardeşinin borcu üstlenmesiyle Musul'a döndü (347/958).",
+   "kalan": "m-003776"
   },
   {
    "kimlik": "m-021487",
@@ -66224,6 +68826,15 @@
    "kalan": "m-003787"
   },
   {
+   "kimlik": "m-021491",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0960-11-13",
+   "b": "Fâtımî komutanı Cevher es-Sıkıllî Fas'ı ele geçirdi (20 Ramazan 349).",
+   "kalan": "m-003788"
+  },
+  {
    "kimlik": "m-021494",
    "dal": [
     "IKIZ-0101"
@@ -66231,6 +68842,24 @@
    "t": "0961-03-06",
    "b": "Nikephoros Phokas bir yıllık kuşatmadan sonra Kandiye'yi aldı; emirlik sona erdi",
    "kalan": "m-003794"
+  },
+  {
+   "kimlik": "m-021495",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0961-10-15",
+   "b": "III. Abdurrahman Kurtuba'da öldü (2 Ramazan 350); hilâfet II. Hakem'e geçti.",
+   "kalan": "m-003796"
+  },
+  {
+   "kimlik": "m-021503",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0962-01-01",
+   "b": "Nikephoros Phokas Halep'i istilâ edip tahrip etti (Zilkade 351 / Aralık 962); şehir uzun süre toparlanamadı.",
+   "kalan": "m-003809"
   },
   {
    "kimlik": "m-021506",
@@ -66249,6 +68878,24 @@
    "t": "0963-01-01",
    "b": "Alp Tegin Gazne'yi Levikler'den alarak Gazneli Devleti'nin temelini attı",
    "kalan": "m-003814"
+  },
+  {
+   "kimlik": "m-021516",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0964-01-01",
+   "b": "Muizzüddevle Musul'u yeniden işgal edip yönetimi Ebû Tağlib Gazanfer'e verdi (353/964).",
+   "kalan": "m-003826"
+  },
+  {
+   "kimlik": "m-021518",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0965-01-01",
+   "b": "İdil Bulgarları Hazar üstünlüğünden kurtulup tam bağımsız oldu",
+   "kalan": "m-003832"
   },
   {
    "kimlik": "m-021524",
@@ -66314,6 +68961,24 @@
    "kalan": "m-003924"
   },
   {
+   "kimlik": "m-021593",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0979-01-01",
+   "b": "Azerbaycan Revvâdîlerin eline geçti; Müsâfirîler Târum'a çekildi (979 veya 980)",
+   "kalan": "m-003951"
+  },
+  {
+   "kimlik": "m-021596",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0979-07-29",
+   "b": "Ebû Tağlib Gazanfer Remle'de öldürüldü; Hamdânîler'in Musul ve el-Cezîre hâkimiyeti fiilen sona erdi",
+   "kalan": "m-003958"
+  },
+  {
    "kimlik": "m-021608",
    "dal": [
     "IKIZ2-0101"
@@ -66321,6 +68986,15 @@
    "t": "0983-01-01",
    "b": "Bâd Meyyâfârikīn'ı alarak Mervânî devletinin temellerini attı, ardından Âmid, Nusaybin, Cizre ve Ahlat taraflarını ele geçirdi (373/983)",
    "kalan": "m-003979"
+  },
+  {
+   "kimlik": "m-021610",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0983-01-01",
+   "b": "Karmatîler Basra'ya saldırıp şehri vergiye bağladı (373).",
+   "kalan": "m-003980"
   },
   {
    "kimlik": "m-021627",
@@ -66341,6 +69015,33 @@
    "kalan": "m-004025"
   },
   {
+   "kimlik": "m-021635",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0991-01-01",
+   "b": "Ebü'l-Feth Muhammed b. Annâz Hulvân'da hüküm sürmeye başladı",
+   "kalan": "m-004028"
+  },
+  {
+   "kimlik": "m-021638",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0992-01-01",
+   "b": "Hârun Buğra Han 992 başlarında Semerkant'ı ve ardından Buhara'yı ele geçirdi; Karahanlılar Mâverâünnehir'e ilk kez girdi.",
+   "kalan": "m-004037"
+  },
+  {
+   "kimlik": "m-021646",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0993-01-01",
+   "b": "Zîrî b. Atıyye Fâtımî valisi Yeddû b. Ya'lâ'yı yenip Fas'ı geri alır; Vecde'yi kurmaya başlar.",
+   "kalan": "m-004046"
+  },
+  {
    "kimlik": "m-021650",
    "dal": [
     "IKIZ-0101"
@@ -66359,6 +69060,33 @@
    "kalan": "m-004056"
   },
   {
+   "kimlik": "m-021658",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0997-01-01",
+   "b": "Ebü'l-Feth Muhammed Dakūkā'yı ele geçirir.",
+   "kalan": "m-004067"
+  },
+  {
+   "kimlik": "m-021661",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0997-01-01",
+   "b": "Zîrî, Endülüs Emevî kuvvetlerine yenilip Sahrâ'ya çekilir.",
+   "kalan": "m-004077"
+  },
+  {
+   "kimlik": "m-021662",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0997-01-01",
+   "b": "Fahrüddevle ölür; Sellâr İbrâhim b. Merzübân Zencân, Ebher, Sühreverd ve Târum'u alır (387/997).",
+   "kalan": "m-004072"
+  },
+  {
    "kimlik": "m-021665",
    "dal": [
     "IKIZ-0101"
@@ -66366,6 +69094,15 @@
    "t": "0998-01-01",
    "b": "Mahmud, babasının vasiyetiyle varis olan kardeşi İsmâil'i yenerek Gazneli tahtına çıktı.",
    "kalan": "m-004084"
+  },
+  {
+   "kimlik": "m-021667",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0998-01-01",
+   "b": "Sâmânî sürgününden dönen Kābûs, Mecdüddevle'yi yenerek Cürcân'daki Ziyârî tahtını geri alır (Şaban 388 / Ağustos 998).",
+   "kalan": "m-004085"
   },
   {
    "kimlik": "m-021669",
@@ -66386,6 +69123,42 @@
    "kalan": "m-004098"
   },
   {
+   "kimlik": "m-021677",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1000-01-01",
+   "b": "Althing, hukuk sözcüsü Þorgeir Ljósvetningagoði'nin 'tek yasa, tek din' önerisiyle Hristiyanlığı resmî din olarak kabul etti (yıl).",
+   "kalan": "m-004122"
+  },
+  {
+   "kimlik": "m-021681",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1000-01-01",
+   "b": "Vânüdîn Sicilmâse'yi geri aldı (390, 1000).",
+   "kalan": "m-004111"
+  },
+  {
+   "kimlik": "m-021687",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1001-01-01",
+   "b": "Fülfûl b. Saîd Trablusgarp'ı alıp Benî Hazrûn hânedanını kurdu (391, 1001).",
+   "kalan": "m-004135"
+  },
+  {
+   "kimlik": "m-021696",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1002-01-01",
+   "b": "Atabey Lü'lü' Fâtımîler'le anlaşıp Maarretünnu'mân'ı aldı (392/1002); Halep'te gerçek iktidar Hamdânî prenslerinden Lü'lü''ye geçti.",
+   "kalan": "m-004145"
+  },
+  {
    "kimlik": "m-021699",
    "dal": [
     "IKIZ2-0101"
@@ -66395,6 +69168,105 @@
    "kalan": "m-004147"
   },
   {
+   "kimlik": "m-021702",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1003-01-01",
+   "b": "Gazneli Mahmud Sîstan'ı alıp Halef'i ele geçirdi; Saffârîler sona erdi",
+   "kalan": "m-004153"
+  },
+  {
+   "kimlik": "m-021704",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1004-01-01",
+   "b": "Lü'lü' Hamdânî prenslerini sürdü; Halep kolu sona erdi",
+   "kalan": "m-004159"
+  },
+  {
+   "kimlik": "m-021708",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1005-01-01",
+   "b": "Chanyuan Antlaşması: Song, Liao'ya yıllık gümüş ve ipek ödemeyi kabul etti",
+   "kalan": "m-004162"
+  },
+  {
+   "kimlik": "m-021713",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1007-01-01",
+   "b": "Alâüddevle Muhammed İsfahan'a vali tayin edildi; Kâkûyî hânedanının temeli atıldı (1007'den önce)",
+   "kalan": "m-004177"
+  },
+  {
+   "kimlik": "m-021721",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1009-01-01",
+   "b": "Lý Công Uẩn tahta çıktı, Lý hanedanı kuruldu",
+   "kalan": "m-004183"
+  },
+  {
+   "kimlik": "m-021725",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1009-01-01",
+   "b": "Lý Công Uẩn tahta çıktı, Erken Lê hanedanı sona erdi",
+   "kalan": "m-004183"
+  },
+  {
+   "kimlik": "m-021747",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1013-01-01",
+   "b": "Süleyman el-Müstaîn ve taraftarları Kurtuba'ya girip II. Hişâm'ı yeniden tahttan indirdi; şehirde en az altmış âlim öldürüldü.",
+   "kalan": "m-004216"
+  },
+  {
+   "kimlik": "m-021767",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1016-06-10",
+   "b": "Vânüdîn bağımsızlığını ilan edip Melviye ve Sufrûy'a yayıldı; Sicilmâse en güçlü Mağrâve emirliği oldu (407, 1016).",
+   "kalan": "m-004248"
+  },
+  {
+   "kimlik": "m-021770",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1017-01-01",
+   "b": "Köle Nefîs son Ziyâdî emîri İbrâhim b. Abdullah'ı öldürüp tahtı ele geçirdi",
+   "kalan": "m-004258"
+  },
+  {
+   "kimlik": "m-021794",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1022-01-01",
+   "b": "Necâh Zebîd'de tahta çıktı, Necâhî devleti kuruldu",
+   "kalan": "m-004298"
+  },
+  {
+   "kimlik": "m-021803",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1024-01-01",
+   "b": "Sâlih b. Mirdâs Halep'i aldı; Mirdâsî emirliği kuruldu",
+   "kalan": "m-004316"
+  },
+  {
    "kimlik": "m-021810",
    "dal": [
     "IKIZ2-0101"
@@ -66402,6 +69274,15 @@
    "t": "1025-01-01",
    "b": "Boleslaw Chrobry Polonya'nın ilk kralı olarak taç giydi.",
    "kalan": "m-004325"
+  },
+  {
+   "kimlik": "m-021854",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1033-01-01",
+   "b": "Benî İfren, Fas şehrini Hamâme b. Muiz'den alır.",
+   "kalan": "m-004407"
   },
   {
    "kimlik": "m-021860",
@@ -66422,6 +69303,132 @@
    "kalan": "m-004412"
   },
   {
+   "kimlik": "m-021880",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1038-01-01",
+   "b": "Alâüddevle Rey'i alır, ardından terk eder (Cemâziyelevvel 429 / Şubat 1038).",
+   "kalan": "m-004446"
+  },
+  {
+   "kimlik": "m-021881",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1038-01-01",
+   "b": "Nasr b. Sâlih Fâtımîler'le çarpışmada öldü (Şaban 429 / Mayıs 1038); Fâtımî komutan Anuş Tegin Halep'e girdi.",
+   "kalan": "m-004441"
+  },
+  {
+   "kimlik": "m-021889",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1039-01-01",
+   "b": "Salerno Prensi Guaimario Norman paralı askerlerinin desteğiyle Amalfi dükalığını ele geçirir.",
+   "kalan": "m-004453"
+  },
+  {
+   "kimlik": "m-021898",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1041-01-01",
+   "b": "Aynüddevle Muhammed ile Böri Tegin İbrâhim Mâverâünnehir'de Batı Karahanlı devletini kurdu",
+   "kalan": "m-004475"
+  },
+  {
+   "kimlik": "m-021905",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1041-01-01",
+   "b": "Böri Tegin İbrâhim ve Aynüddevle Muhammed Mâverâünnehir'de bağımsız devlet kurdu; Karahanlılar Doğu ve Batı olarak ikiye ayrıldı",
+   "kalan": "m-004475"
+  },
+  {
+   "kimlik": "m-021906",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1041-01-01",
+   "b": "Tuğrul Bey Cürcân'ı aldı; Ziyârîler Selçuklulara tâbi oldu",
+   "kalan": "m-004474"
+  },
+  {
+   "kimlik": "m-021914",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1042-01-01",
+   "b": "Anuş Tegin'in ölümünden sonra Halep halkı kapıları Simâl b. Sâlih'e açtı (433/1042).",
+   "kalan": "m-004484"
+  },
+  {
+   "kimlik": "m-021931",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1047-01-01",
+   "b": "Ali es-Suleyhî Cebelimesâr'ı alarak isyan etti, Suleyhî hanedanı kuruldu",
+   "kalan": "m-004519"
+  },
+  {
+   "kimlik": "m-021933",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1047-01-01",
+   "b": "Kinkever Kalesi teslim olur; Hemedan doğrudan Selçuklu denetimine geçer (439/1047).",
+   "kalan": "m-004524"
+  },
+  {
+   "kimlik": "m-021948",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1050-01-01",
+   "b": "Mühelhil Tuğrul Bey'e itaat etti; Tuğrul Annâzîleri Sîrvân, Dakūkā, Şehrizor ve Samgan'a yeniden yerleştirdi",
+   "kalan": "m-004551"
+  },
+  {
+   "kimlik": "m-021952",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1051-01-01",
+   "b": "Ferâmurz bir yıllık kuşatmadan sonra İsfahan'ı Selçuklulara teslim etti; Cibâl hâkimiyeti bitti, Yezd iktâ olarak kaldı",
+   "kalan": "m-004558"
+  },
+  {
+   "kimlik": "m-021954",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1052-01-01",
+   "b": "Amalfililer Dük Mansone'yi kovup Salerno vesayetinden kurtulmaya çalışır.",
+   "kalan": "m-004563"
+  },
+  {
+   "kimlik": "m-021957",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1052-04-14",
+   "b": "Hayderan'da Muiz b. Bâdîs Hilâlî Araplara yenildi; Trablus çevresi Zîrî denetiminden çıktı (11 Zilhicce 443).",
+   "kalan": "m-004565"
+  },
+  {
+   "kimlik": "m-021965",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1053-01-01",
+   "b": "Murâbıtlar Sicilmâse'yi ele geçirdi",
+   "kalan": "m-004575"
+  },
+  {
    "kimlik": "m-021966",
    "dal": [
     "IKIZ2-0101"
@@ -66429,6 +69436,15 @@
    "t": "1053-01-01",
    "b": "Hasan es-Samsâm Palermo'dan çıkarılır, Kelbî yönetimi çöker ve ada birbiriyle çekişen mahallî emirliklere bölünür (445).",
    "kalan": "m-004573"
+  },
+  {
+   "kimlik": "m-021972",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1054-01-01",
+   "b": "Niebla Taifesi sona erdi",
+   "kalan": "m-004578"
   },
   {
    "kimlik": "m-021979",
@@ -66467,6 +69483,87 @@
    "kalan": "m-004592"
   },
   {
+   "kimlik": "m-021991",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1057-01-01",
+   "b": "Simâl Halep'i Fâtımîler'e bırakıp Akkâ'ya çekildi.",
+   "kalan": "m-004611"
+  },
+  {
+   "kimlik": "m-021995",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1057-03-10",
+   "b": "Hammudiler (Malaga Taifesi) sona erdi",
+   "kalan": "m-004613"
+  },
+  {
+   "kimlik": "m-022005",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1059-01-01",
+   "b": "Besâsîrî Bağdat'ı ele geçirip hutbeyi Fâtımî halifesi Müstansır adına okuttu (13 Zilkade 450).",
+   "kalan": "m-004625"
+  },
+  {
+   "kimlik": "m-022013",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1060-01-01",
+   "b": "Mirdâsîler Funeydik'te Fâtımîler'i yendi; Mahmûd Halep'i aldı, Fâtımîler kuzey Suriye'den çekildi.",
+   "kalan": "m-004638"
+  },
+  {
+   "kimlik": "m-022018",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1061-01-26",
+   "b": "Fas bölgesinin yönetimi Yûsuf b. Tâşfîn'e bırakıldı (453, 1061).",
+   "kalan": "m-004650"
+  },
+  {
+   "kimlik": "m-022029",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1062-01-15",
+   "b": "Bulukkîn b. Muhammed Fas'ı ele geçirdi (454, 1062).",
+   "kalan": "m-004657"
+  },
+  {
+   "kimlik": "m-022035",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1064-01-01",
+   "b": "Ani'yi fetheden Alparslan şehrin idaresini Şeddâdî Menûçihr'e verdi",
+   "kalan": "m-004688"
+  },
+  {
+   "kimlik": "m-022044",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1065-04-20",
+   "b": "Mahmûd Mercidâbık'ta amcası Atıyye'yi yendi ve üç aydan uzun kuşatmadan sonra Halep'i aldı.",
+   "kalan": "m-004692"
+  },
+  {
+   "kimlik": "m-022047",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1066-01-01",
+   "b": "Yıfrenîler (Benî Yıfren - Tilimsan/Sala) sona erdi",
+   "kalan": "m-004700"
+  },
+  {
    "kimlik": "m-022052",
    "dal": [
     "IKIZ-0101"
@@ -66474,6 +69571,24 @@
    "t": "1066-10-14",
    "b": "Hastings Savaşı: Dük Guillaume, Kral II. Harold'ı yener; Harold ölür, Normandiya dükü İngiltere tahtına yürür.",
    "kalan": "m-004704"
+  },
+  {
+   "kimlik": "m-022057",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1067-01-01",
+   "b": "Karmatîler yerel isyanlar sonucu önce Bahreyn adasındaki, ardından Katîf'teki hâkimiyetini kaybetti (459).",
+   "kalan": "m-004708"
+  },
+  {
+   "kimlik": "m-022071",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1070-01-01",
+   "b": "Kadı Emînüddevle İbn Ammâr Trablusşam'da bağımsızlık ilân etti",
+   "kalan": "m-004744"
   },
   {
    "kimlik": "m-022072",
@@ -66485,6 +69600,24 @@
    "kalan": "m-004738"
   },
   {
+   "kimlik": "m-022076",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1070-01-01",
+   "b": "Murâbıt hükümdarı Yûsuf b. Tâşfîn Fas'ı alır, Mağrâve emirliği sona erer.",
+   "kalan": "m-004746"
+  },
+  {
+   "kimlik": "m-022078",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1070-07-31",
+   "b": "Mahmûd Selçuklu hâkimiyetini kabul edip Abbâsî halifesi ve Sultan Alparslan adına hutbe okuttu (19 Şevval 462).",
+   "kalan": "m-004748"
+  },
+  {
    "kimlik": "m-022088",
    "dal": [
     "IKIZ-0101"
@@ -66492,6 +69625,42 @@
    "t": "1071-08-26",
    "b": "Malazgirt zaferi Anadolu'nun kapısını açtı",
    "kalan": "m-004769"
+  },
+  {
+   "kimlik": "m-022099",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1073-01-01",
+   "b": "Amalfi Salerno baskısına karşı Roberto il Guiscardo'ya başvurur; Normanlar şehri işgal eder ve bağımsızlık sona erer.",
+   "kalan": "m-004790"
+  },
+  {
+   "kimlik": "m-022114",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1075-01-01",
+   "b": "Melikşah'ın emîri Savtegin Arrân'ı zaptetti; Gence kolu sona erdi",
+   "kalan": "m-004812"
+  },
+  {
+   "kimlik": "m-022130",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1076-08-05",
+   "b": "Lahsâ Uyûnîler'e düştü, Bahreyn Karmatî devleti sona erdi",
+   "kalan": "m-004827"
+  },
+  {
+   "kimlik": "m-022150",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1080-06-18",
+   "b": "Ukaylî Müslim b. Kureyş Halep'e girdi; Mirdâsî hâkimiyeti sona erdi (iç kale Ekim 1080)",
+   "kalan": "m-004869"
   },
   {
    "kimlik": "m-022172",
@@ -66512,6 +69681,69 @@
    "kalan": "m-004923"
   },
   {
+   "kimlik": "m-022182",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1086-07-11",
+   "b": "Tutuş Halep'i bir süre kuşattıktan sonra ele geçirdi.",
+   "kalan": "m-004948"
+  },
+  {
+   "kimlik": "m-022189",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1087-04-08",
+   "b": "Ebû Bekir b. Ömer öldü (480, 1087).",
+   "kalan": "m-004959"
+  },
+  {
+   "kimlik": "m-022205",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1089-01-01",
+   "b": "Ceyyâş b. Necâh Zebîd'i son kez geri alıp Necâhî hâkimiyetini yeniden kurdu (482).",
+   "kalan": "m-004968"
+  },
+  {
+   "kimlik": "m-022209",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1089-01-01",
+   "b": "Dük Ruggero Amalfi'yi yeniden ele geçirir.",
+   "kalan": "m-004975"
+  },
+  {
+   "kimlik": "m-022214",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1089-01-01",
+   "b": "Zebîd Necâhîler tarafından yeniden alındı (482).",
+   "kalan": "m-004968"
+  },
+  {
+   "kimlik": "m-022217",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1090-01-01",
+   "b": "Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı",
+   "kalan": "m-004980"
+  },
+  {
+   "kimlik": "m-022236",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1092-01-01",
+   "b": "Melikşah'ın ölümünü öğrenen Tutuş sultanlığını ilân etti (Kasım 1092).",
+   "kalan": "m-005012"
+  },
+  {
    "kimlik": "m-022259",
    "dal": [
     "IKIZ2-0101"
@@ -66528,6 +69760,87 @@
    "t": "1095-02-26",
    "b": "Tutuş'un ölümüyle devlet ikiye ayrıldı: oğlu Rıdvan Halep'te, kardeşi Dukak Dımaşk'ta ayrı melikliğini kurdu.",
    "kalan": "m-005048"
+  },
+  {
+   "kimlik": "m-022266",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1096-01-01",
+   "b": "Kürboğa Musul'u aldı; Ukaylîler'in Musul hâkimiyeti sona erdi",
+   "kalan": "m-005060"
+  },
+  {
+   "kimlik": "m-022281",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1098-03-10",
+   "b": "Baudouin de Boulogne Urfa'da hâkimiyetini ilân etti; ilk Haçlı devleti kuruldu",
+   "kalan": "m-005093"
+  },
+  {
+   "kimlik": "m-022284",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1098-06-03",
+   "b": "Haçlılar Antakya'yı aldı; Bohemund Antakya Prinkepsliği'ni kurdu",
+   "kalan": "m-005095"
+  },
+  {
+   "kimlik": "m-022291",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1099-07-15",
+   "b": "Haçlılar Kudüs'ü Fâtımîlerden aldı; Kudüs Krallığı kuruldu",
+   "kalan": "m-005105"
+  },
+  {
+   "kimlik": "m-022311",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1101-01-01",
+   "b": "Baudouin du Bourg Fırat'ın batısındaki toprakları Joscelin de Courtenay'e verdi.",
+   "kalan": "m-005148"
+  },
+  {
+   "kimlik": "m-022322",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1102-01-01",
+   "b": "Belensiye (Valencia) zaptedildi (495/1102).",
+   "kalan": "m-005162"
+  },
+  {
+   "kimlik": "m-022329",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1104-01-01",
+   "b": "Esir Bohemund'un yerine vekil olan Tancred, Bohemund'un 1104'te Avrupa'ya dönmesiyle Antakya'yı kalıcı olarak yönetmeye başladı.",
+   "kalan": "m-005181"
+  },
+  {
+   "kimlik": "m-022334",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1104-01-01",
+   "b": "Tsongkha krallığı sona erdi.",
+   "kalan": "m-005190"
+  },
+  {
+   "kimlik": "m-022337",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1104-01-01",
+   "b": "Dukak'ın ölümü üzerine Rıdvan Dımaşk'ı alıp kendi adına hutba okuttu ve sikke bastırdı (Haziran 1104).",
+   "kalan": "m-005180"
   },
   {
    "kimlik": "m-022338",
@@ -66548,6 +69861,60 @@
    "kalan": "m-005228"
   },
   {
+   "kimlik": "m-022357",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1109-07-12",
+   "b": "Haçlılar Trablusşam'ı aldı; Trablus Kontluğu kuruldu",
+   "kalan": "m-005239"
+  },
+  {
+   "kimlik": "m-022366",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1110-01-01",
+   "b": "Sarakusta Murâbıtlara geçti: son büyük tâife de ilhak edildi",
+   "kalan": "m-005242"
+  },
+  {
+   "kimlik": "m-022379",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1114-01-01",
+   "b": "Kalachuri Hanedanı — Ratnapura (Ratanpur) kuruldu / ilk kaynaklı tanık",
+   "kalan": "m-005284"
+  },
+  {
+   "kimlik": "m-022394",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1117-01-01",
+   "b": "Annâzî hânedanı sona erdi (İbnü'l-Esîr'in 130 yıl kaydına göre)",
+   "kalan": "m-005307"
+  },
+  {
+   "kimlik": "m-022395",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1117-01-01",
+   "b": "Mardin Artuklu hükümdarı İlgazi Halep'e hâkim oldu; Suriye Selçuklularının Halep kolu sona erdi",
+   "kalan": "m-005306"
+  },
+  {
+   "kimlik": "m-022400",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1118-01-01",
+   "b": "Baudouin I'in ölümü üzerine Urfa kontu Baudouin du Bourg Kudüs kralı seçildi (ilkbahar 1118).",
+   "kalan": "m-005320"
+  },
+  {
    "kimlik": "m-022406",
    "dal": [
     "IKIZ2-0101"
@@ -66555,6 +69922,87 @@
    "t": "1119-06-28",
    "b": "İlgazi, Antakya hâkimi Roger'in ordusunu Tel İfrîn vadisinde yok etti; Roger öldü (17 Rebîülevvel 513).",
    "kalan": "m-005341"
+  },
+  {
+   "kimlik": "m-022427",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1123-01-01",
+   "b": "Hıristiyan ahali Ani'yi Gürcü Kralı David'e teslim etti; II. Şâvur tutuklanıp Gürcistan'a gönderildi",
+   "kalan": "m-005377"
+  },
+  {
+   "kimlik": "m-022428",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1123-01-01",
+   "b": "Emîr Ali'nin satın aldığı Ani'yi şehrin hıristiyan halkı Gürcü Kralı David'e teslim etti (517/1123)",
+   "kalan": "m-005377"
+  },
+  {
+   "kimlik": "m-022445",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1127-01-01",
+   "b": "Dük II. William çocuksuz ölür (Haziran/Temmuz 1127); Hauteville soyu Apulya'da tükenir, II. Roger mirası talep eder.",
+   "kalan": "m-005412"
+  },
+  {
+   "kimlik": "m-022467",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1130-01-01",
+   "b": "Yeh-lü Ta-şi Balasagun'u merkez yaparak Karahıtay Devleti'ni kurdu",
+   "kalan": "m-005463"
+  },
+  {
+   "kimlik": "m-022481",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1131-01-01",
+   "b": "Amalfi, II. Roger'in Sicilya devletine katilir.",
+   "kalan": "m-005478"
+  },
+  {
+   "kimlik": "m-022515",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1136-01-01",
+   "b": "II. Ruggero Cerbe adasını ele geçirdi.",
+   "kalan": "m-005525"
+  },
+  {
+   "kimlik": "m-022554",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1141-01-01",
+   "b": "Son Kâkûyî Katvân savaşında öldü; Yezd'de yerlerini Yezd Atabegleri aldı",
+   "kalan": "m-005576"
+  },
+  {
+   "kimlik": "m-022562",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1143-01-01",
+   "b": "II. Roger'in Trablus'u almak için açtığı sefer başarısız olur; Sfax ele geçer.",
+   "kalan": "m-005597"
+  },
+  {
+   "kimlik": "m-022570",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1144-01-01",
+   "b": "Muvahhidler Murâbıtlar'ı yendi (538, 1144).",
+   "kalan": "m-005608"
   },
   {
    "kimlik": "m-022573",
@@ -66573,6 +70021,42 @@
    "t": "1144-12-24",
    "b": "Türk kuvvetleri Urfa'ya girdi; iç kale iki gün sonra teslim oldu ve şehir Zengî'ye geçti.",
    "kalan": "m-005614"
+  },
+  {
+   "kimlik": "m-022578",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1146-01-01",
+   "b": "İmâdüddin Zengî Ca‘ber kuşatmasında öldürüldü; ülke bölündü, Nûreddin Mahmud Halep'e, Seyfeddin Gazi Musul'a hâkim oldu",
+   "kalan": "m-005633"
+  },
+  {
+   "kimlik": "m-022580",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1146-01-01",
+   "b": "Kıtlık yüzünden halk Benî Hazrun'u kovar; II. Roger Trablus'u alır.",
+   "kalan": "m-005628"
+  },
+  {
+   "kimlik": "m-022582",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1146-01-01",
+   "b": "II. Joscelin Urfa'yı kısa süre ele geçirdi; Nûreddin Mahmûd şehri geri aldı.",
+   "kalan": "m-005627"
+  },
+  {
+   "kimlik": "m-022611",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1150-01-01",
+   "b": "Gurlular Gazne şehrini yaktı.",
+   "kalan": "m-005699"
   },
   {
    "kimlik": "m-022636",
@@ -66611,6 +70095,78 @@
    "kalan": "m-005753"
   },
   {
+   "kimlik": "m-022649",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1157-01-01",
+   "b": "Andrey Bogolyubski Rostov-Suzdal'ı birleştirdi, Vladimir başkent oldu",
+   "kalan": "m-005772"
+  },
+  {
+   "kimlik": "m-022651",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1157-01-01",
+   "b": "Hüsrev Şah Gazne'den çıkarılıp Lahor'a çekildi",
+   "kalan": "m-005768"
+  },
+  {
+   "kimlik": "m-022658",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1157-01-01",
+   "b": "Sultan Sencer Merv'de öldü; Büyük Selçuklu Devleti sona erdi",
+   "kalan": "m-005778"
+  },
+  {
+   "kimlik": "m-022673",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1159-08-01",
+   "b": "Ali b. Mehdî Zebîd'i alarak Mehdî hanedanını kurdu",
+   "kalan": "m-005796"
+  },
+  {
+   "kimlik": "m-022674",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1159-08-01",
+   "b": "Ali b. Mehdî Zebîd'e girdi, Necâhî hâkimiyeti sona erdi",
+   "kalan": "m-005796"
+  },
+  {
+   "kimlik": "m-022712",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1164-08-10",
+   "b": "Nûreddin Hârim önünde Haçlı ordusuna büyük zafer kazandı; iki gün sonra Hârim Kalesi fethedildi (19 Ramazan 559).",
+   "kalan": "m-005854"
+  },
+  {
+   "kimlik": "m-022732",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1169-01-18",
+   "b": "Nûreddin Zengî'nin gönderdiği Şîrkûh Kahire'ye girdi, Şâver idam edildi ve Şîrkûh vezir oldu.",
+   "kalan": "m-005890"
+  },
+  {
+   "kimlik": "m-022735",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1169-03-26",
+   "b": "Şîrkûh'un ölümünden sonra Âdıd, Selâhaddin'i vezir atadı; Fâtımî yönetimi fiilen Zengî hizmetindeki Türk kumandanların eline geçti.",
+   "kalan": "m-005892"
+  },
+  {
    "kimlik": "m-022756",
    "dal": [
     "IKIZ-0101"
@@ -66647,6 +70203,42 @@
    "kalan": "m-005959"
   },
   {
+   "kimlik": "m-022773",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1175-01-01",
+   "b": "Pavia barışı Sardinya'yı Pisa ile Cenova arasında paylaştırır.",
+   "kalan": "m-005973"
+  },
+  {
+   "kimlik": "m-022777",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1175-05-06",
+   "b": "Selâhaddîn Mısır'da bağımsızlığını ilân etti ve halifenin onayını aldı; Zengî Halep koluyla artık hasım konumdaydı (12 Şevval 570).",
+   "kalan": "m-005977"
+  },
+  {
+   "kimlik": "m-022778",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1175-07-22",
+   "b": "Eyyûbîler Aden'i fethetti, Aden'deki Zürey'î hâkimiyeti sona erdi.",
+   "kalan": "m-005980"
+  },
+  {
+   "kimlik": "m-022784",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1178-01-01",
+   "b": "Selâhaddin Hama'yı yeğeni el-Melikü'l-Muzaffer Ömer'e bıraktı; Hama Eyyûbî kolu kuruldu",
+   "kalan": "m-006010"
+  },
+  {
    "kimlik": "m-022804",
    "dal": [
     "IKIZ2-0101"
@@ -66654,6 +70246,15 @@
    "t": "1181-01-01",
    "b": "IV. Somesvara Kalyana tahtını geri aldı",
    "kalan": "m-006040"
+  },
+  {
+   "kimlik": "m-022809",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1181-12-29",
+   "b": "el-Melikü's-Sâlih İsmâil öldü; Musul Atabegi İzzeddin Mes'ûd Halep'in idaresini ele geçirdi (20 Şaban 577).",
+   "kalan": "m-006048"
   },
   {
    "kimlik": "m-022818",
@@ -66683,6 +70284,33 @@
    "kalan": "m-006070"
   },
   {
+   "kimlik": "m-022830",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1185-01-01",
+   "b": "Meyyâfârikîn Eyyûbî kolu kuruldu (Cebel ve Sincar dahil)",
+   "kalan": "m-006108"
+  },
+  {
+   "kimlik": "m-022841",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1186-01-01",
+   "b": "el-Melikü'z-Zâhir Gāzî Halep'e tayin edildi; Halep Eyyûbî kolu başladı",
+   "kalan": "m-006143"
+  },
+  {
+   "kimlik": "m-022842",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1186-01-01",
+   "b": "Selâhaddîn Meyyâfârikīn'i Takıyyüddin Ömer'e verdi.",
+   "kalan": "m-006139"
+  },
+  {
    "kimlik": "m-022843",
    "dal": [
     "IKIZ2-0101"
@@ -66692,6 +70320,15 @@
    "kalan": "m-006144"
   },
   {
+   "kimlik": "m-022844",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1186-01-01",
+   "b": "Selâhaddîn Meyyâfârikīn'i Takıyyüddin Ömer'e verdi; Ahlatşahlar'ın elinden çıktı.",
+   "kalan": "m-006139"
+  },
+  {
    "kimlik": "m-022847",
    "dal": [
     "IKIZ2-0101"
@@ -66699,6 +70336,15 @@
    "t": "1186-01-01",
    "b": "Gurlular Lahor'da Hüsrev Melik'i esir alarak Gazneli Devleti'ne son verdi",
    "kalan": "m-006144"
+  },
+  {
+   "kimlik": "m-022849",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1186-03-03",
+   "b": "Antlaşmayla Musul Atabegliği Selâhaddin'e tâbi oldu; hutbede onun adı okunacak, Zap ötesi topraklar ona bırakılacaktı (9 Zilhicce 581).",
+   "kalan": "m-006142"
   },
   {
    "kimlik": "m-022859",
@@ -66746,6 +70392,33 @@
    "kalan": "m-006165"
   },
   {
+   "kimlik": "m-022875",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1190-01-01",
+   "b": "Eyyûbî kumandanı Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi",
+   "kalan": "m-006181"
+  },
+  {
+   "kimlik": "m-022880",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1191-01-01",
+   "b": "I. Taraori Savaşı: III. Pritvirac, Gurlu Muizzüddin Muhammed'i yendi (1191).",
+   "kalan": "m-006204"
+  },
+  {
+   "kimlik": "m-022885",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1192-01-01",
+   "b": "Guy de Lusignan tarafından kuruldu",
+   "kalan": "m-006218"
+  },
+  {
    "kimlik": "m-022892",
    "dal": [
     "IKIZ2-0101"
@@ -66753,6 +70426,15 @@
    "t": "1192-05-08",
    "b": "IV. Otakar'ın ölümüyle Georgenberg Paktı gereği Stiriya Dükalığı, Avusturya Dükü V. Leopold'a geçti.",
    "kalan": "m-006223"
+  },
+  {
+   "kimlik": "m-022896",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1193-01-01",
+   "b": "Selâhaddin'in ölümü üzerine Kökböri Eyyûbîler'den bağımsızlığını ilân etti.",
+   "kalan": "m-006232"
   },
   {
    "kimlik": "m-022899",
@@ -66764,6 +70446,24 @@
    "kalan": "m-006239"
   },
   {
+   "kimlik": "m-022906",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1194-01-01",
+   "b": "Selâhaddîn'in oğulları ve el-Âdil arasındaki düzenlemeyle Zâhir'e Cebele ve Lazkiye verildi, Dımaşk el-Efdal'e kaldı (590/1194).",
+   "kalan": "m-006248"
+  },
+  {
+   "kimlik": "m-022913",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1195-07-18",
+   "b": "Ya'kūb el-Mansûr Alarcos'ta (Erek) Kastilya Kralı VIII. Alfonso'nun ordusunu bozguna uğratır.",
+   "kalan": "m-006258"
+  },
+  {
    "kimlik": "m-022914",
    "dal": [
     "IKIZ2-0101"
@@ -66773,6 +70473,24 @@
    "kalan": "m-006267"
   },
   {
+   "kimlik": "m-022931",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1198-11-01",
+   "b": "Zeydî imam Abdullah b. Hamza San'a ve Dhamar'ı Eyyûbîler'den aldı.",
+   "kalan": "m-006292"
+  },
+  {
+   "kimlik": "m-022934",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1199-01-01",
+   "b": "Roman Mstislaviç Galiçya ile Volhinya'yı birleştirdi",
+   "kalan": "m-006302"
+  },
+  {
    "kimlik": "m-022936",
    "dal": [
     "IKIZ2-0101"
@@ -66780,6 +70498,42 @@
    "t": "1199-01-06",
    "b": "Levon (I/II), Tarsus Katedrali'nde Kutsal Roma İmparatoru VI. Heinrich'in gönderdiği tacı giyip Kilikya Ermeni Krallığı'nın ilk kralı oldu; papalık temsilcisi tarafından kutsandı (Bournoutian 2006, s.32)",
    "kalan": "m-006306"
+  },
+  {
+   "kimlik": "m-022967",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1203-01-01",
+   "b": "Timuçin Kerâyit ülkesini yağmalayıp Ong Han ve Senggün'ü kaçırdı: hanlık dağıldı",
+   "kalan": "m-006371"
+  },
+  {
+   "kimlik": "m-022969",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1203-01-01",
+   "b": "Timuçin Kerâyit ülkesini yağmaladı, Ong Han kaçtı",
+   "kalan": "m-006371"
+  },
+  {
+   "kimlik": "m-022970",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1203-01-01",
+   "b": "Gâniyeoğulları Tunus'un denetimini ele geçirir.",
+   "kalan": "m-006374"
+  },
+  {
+   "kimlik": "m-022971",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1203-01-01",
+   "b": "Camoha-Seçen, Ong Han ve oğlu Senggün Timuçin'e suikast tertipledi; ittifak çöktü.",
+   "kalan": "m-006371"
   },
   {
    "kimlik": "m-022977",
@@ -66827,6 +70581,15 @@
    "kalan": "m-006504"
   },
   {
+   "kimlik": "m-023031",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1210-01-01",
+   "b": "Nayman Küçlük Kâşgar'ı ele geçirdi; Doğu Karahanlılar sona erdi",
+   "kalan": "m-006530"
+  },
+  {
    "kimlik": "m-023045",
    "dal": [
     "IKIZ2-0101"
@@ -66843,6 +70606,15 @@
    "t": "1217-01-01",
    "b": "Stefan Prvovenčani (İlk Taçlı) Sırbistan Krallığı'nı ilan etti",
    "kalan": "m-006620"
+  },
+  {
+   "kimlik": "m-023097",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1222-01-01",
+   "b": "Ken Arok, Singhasari Krallığı'nı kurdu",
+   "kalan": "m-006709"
   },
   {
    "kimlik": "m-023107",
@@ -66863,6 +70635,15 @@
    "kalan": "m-038465"
   },
   {
+   "kimlik": "m-023123",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1227-01-01",
+   "b": "Cengiz Han'ın oğlu Çağatay'a Mâverâünnehir ve çevresi pay edildi",
+   "kalan": "m-006774"
+  },
+  {
    "kimlik": "m-023142",
    "dal": [
     "IKIZ-0101"
@@ -66879,6 +70660,15 @@
    "t": "1230-03-09",
    "b": "Klokotnitsa zaferiyle II. İvan Asen döneminde imparatorluk en geniş sınırlarına ulaştı",
    "kalan": "m-006837"
+  },
+  {
+   "kimlik": "m-023150",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1231-01-01",
+   "b": "Celâleddin Hârizmşah Âmid dağlarında öldürüldü; hânedan yıkıldı",
+   "kalan": "m-006854"
   },
   {
    "kimlik": "m-023152",
@@ -66917,6 +70707,33 @@
    "kalan": "m-006906"
   },
   {
+   "kimlik": "m-023173",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1235-01-01",
+   "b": "Nûreddin Ömer bağımsızlığını ilan edip sultan unvanını aldı; Abbâsî halifesi tanıdı.",
+   "kalan": "m-006910"
+  },
+  {
+   "kimlik": "m-023178",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1235-01-01",
+   "b": "Fars Salgurlu Atabegi'nin 1235 işgali Uyûnî gücünü zayıflattı; Usfûrîler daha sonra iktidarı ele geçirdi.",
+   "kalan": "m-006909"
+  },
+  {
+   "kimlik": "m-023180",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1235-08-21",
+   "b": "Mainz Reichstag'ında II. Friedrich, Otto 'Çocuk'u yeni kurulan Braunschweig-Lüneburg Dükalığı ile iktalandırdı.",
+   "kalan": "m-006912"
+  },
+  {
    "kimlik": "m-023181",
    "dal": [
     "IKIZ2-0101"
@@ -66933,6 +70750,15 @@
    "t": "1237-12-21",
    "b": "Batu Han'ın Moğol ordusu Ryazan'ı kuşatıp yaktı — Rus topraklarında yıkılan ilk büyük şehir",
    "kalan": "m-038469"
+  },
+  {
+   "kimlik": "m-023208",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1239-03-03",
+   "b": "Moğol baskını Pereyaslavl'ı yıktı; knezlik bağımsızlığını yitirdi.",
+   "kalan": "m-006979"
   },
   {
    "kimlik": "m-023217",
@@ -66962,6 +70788,15 @@
    "kalan": "m-007020"
   },
   {
+   "kimlik": "m-023222",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1241-07-19",
+   "b": "Şehâbeddin Gazi, Halife'nin etkisiyle şehir kadısıyla heyet gönderip II. Gıyâseddin Keyhusrev'e bağlılık bildirdi; Selçuklu komutanları kuşatmadan vazgeçti (639/1241, hicrî yıl başı).",
+   "kalan": "m-007022"
+  },
+  {
    "kimlik": "m-023232",
    "dal": [
     "IKIZ-0101"
@@ -66971,6 +70806,15 @@
    "kalan": "m-007052"
   },
   {
+   "kimlik": "m-023239",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1244-10-20",
+   "b": "Gazze yakınındaki savaşın ardından Kudüs Haçlılardan geri alındı (16 Cemâziyelevvel 642).",
+   "kalan": "m-007068"
+  },
+  {
    "kimlik": "m-023262",
    "dal": [
     "IKIZ-0101"
@@ -66978,6 +70822,33 @@
    "t": "1249-06-08",
    "b": "Aziz Louis (IX. Louis) komutasındaki Haçlılar Dimyat'ı ele geçirdi.",
    "kalan": "m-007134"
+  },
+  {
+   "kimlik": "m-023265",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1250-01-01",
+   "b": "Memlüklerin Turan Şah'ı öldürmesinin ardından Şam emirlerinin daveti üzerine en-Nâsır Yûsuf Dımaşk'ı savaşsız aldı (648/1250); Halep kolu Şam'ı da yönetti.",
+   "kalan": "m-007152"
+  },
+  {
+   "kimlik": "m-023274",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1251-02-03",
+   "b": "en-Nâsır Yûsuf, Abbâse Muharebesi'nde Memlük ordusunu yendi ve Kahire'de adına hutbe okundu; 1253'te halifenin elçisiyle barış yapıldı.",
+   "kalan": "m-007174"
+  },
+  {
+   "kimlik": "m-023299",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1258-01-01",
+   "b": "Balaban Gwalior'u fethetti",
+   "kalan": "m-007271"
   },
   {
    "kimlik": "m-023303",
@@ -66998,6 +70869,51 @@
    "kalan": "m-007287"
   },
   {
+   "kimlik": "m-023306",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1258-08-10",
+   "b": "Manfred Palermo'da Sicilya kralı olarak taç giyer.",
+   "kalan": "m-007290"
+  },
+  {
+   "kimlik": "m-023316",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1260-01-01",
+   "b": "Algu Han, hanlığı fiilen bağımsız hâle getiren gerçek kurucu oldu",
+   "kalan": "m-007341"
+  },
+  {
+   "kimlik": "m-023321",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1260-01-01",
+   "b": "Meyyâfârikîn Eyyûbî kolu sona erdi",
+   "kalan": "m-007327"
+  },
+  {
+   "kimlik": "m-023322",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1260-01-01",
+   "b": "Hülâgû Halep'i zaptetti; Halep Eyyûbî kolu sona erdi",
+   "kalan": "m-007337"
+  },
+  {
+   "kimlik": "m-023329",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1260-09-04",
+   "b": "Montaperti Savaşı'nda Floransa'yı ağır yenilgiye uğrattı",
+   "kalan": "m-007355"
+  },
+  {
    "kimlik": "m-023371",
    "dal": [
     "IKIZ2-0101"
@@ -67005,6 +70921,24 @@
    "t": "1267-09-29",
    "b": "Montgomery Antlaşması: III. Henry Llywelyn ap Gruffudd'u Galler Prensi olarak tanır.",
    "kalan": "m-007457"
+  },
+  {
+   "kimlik": "m-023381",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1269-01-01",
+   "b": "Hetum I tahttan çekilip yerini oğlu II. Levon'a bıraktı; II. Levon büyük yıllık haraç ödemek zorunda kalıp krallık fiilen Memlük vassalı oldu (Bournoutian 2006, s.45)",
+   "kalan": "m-007476"
+  },
+  {
+   "kimlik": "m-023382",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1269-01-01",
+   "b": "Merînîler Merakeş'e girdi, Muvahhid devleti sona erdi",
+   "kalan": "m-007477"
   },
   {
    "kimlik": "m-023385",
@@ -67386,6 +71320,24 @@
    "kalan": "m-008171"
   },
   {
+   "kimlik": "m-023798",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1330-01-01",
+   "b": "Livonya Tarikatı Riga şehrinin süzereni oldu",
+   "kalan": "m-008178"
+  },
+  {
+   "kimlik": "m-023811",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1332-06-01",
+   "b": "Mastino II della Scala Brescia'yı fethetti (Haziran-Temmuz 1332)",
+   "kalan": "m-008203"
+  },
+  {
    "kimlik": "m-023816",
    "dal": [
     "DOGU-ASYA2-0101"
@@ -67737,6 +71689,15 @@
    "kalan": "m-008471"
   },
   {
+   "kimlik": "m-023966",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1351-01-01",
+   "b": "Kızıl Sarıklı isyanı başladı",
+   "kalan": "m-008477"
+  },
+  {
    "kimlik": "m-023969",
    "dal": [
     "BIRLESIK16"
@@ -67744,6 +71705,24 @@
    "t": "1352-02-18",
    "b": "Ramazan Bey tarafından Memlûk tâbiliğinde kuruldu",
    "kalan": "m-624002"
+  },
+  {
+   "kimlik": "m-023972",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1352-01-01",
+   "b": "Ebû İshak'ın Kirman'a saldırısı ağır kayıplarla sonuçlandı (753 h./1352).",
+   "kalan": "m-008484"
+  },
+  {
+   "kimlik": "m-023977",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1353-01-01",
+   "b": "Diyarbekir'deki idare Celâyirliler'e geçti",
+   "kalan": "m-008498"
   },
   {
    "kimlik": "m-023982",
@@ -67871,6 +71850,15 @@
    "t": "1371-09-26",
    "b": "Çirmen (Meriç) Savaşı'nda Kral Vukašin ve kardeşi Uglješa öldürüldü; Prilep merkezli miras oğlu Marko'ya kaldı, Marko Osmanlı'ya tâbi bir kral olarak kaldı.",
    "kalan": "m-970304"
+  },
+  {
+   "kimlik": "m-024108",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1379-01-01",
+   "b": "Hâce Ali, Emîr Velî'nin yardımıyla Sebzevâr'ı geri aldı (781 h./1379).",
+   "kalan": "m-008751"
   },
   {
    "kimlik": "m-024118",
@@ -68241,6 +72229,24 @@
    "t": "1402-07-28",
    "b": "Ankara Savaşı sonrası Rumeli'nin fiilî hükümdarı oldu (20 Ağustos 1402'de Gelibolu'ya geçti)",
    "kalan": "m-009116"
+  },
+  {
+   "kimlik": "m-024305",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1402-07-28",
+   "b": "Ankara Savaşı'nda Yıldırım Bayezid'i yendi ve esir aldı",
+   "kalan": "m-009096"
+  },
+  {
+   "kimlik": "m-024306",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1402-07-28",
+   "b": "Ankara Savaşı: Timur Yıldırım Bayezid'i yendi; Anadolu Beylikleri yeniden dirildi.",
+   "kalan": "m-009096"
   },
   {
    "kimlik": "m-024307",
@@ -69211,6 +73217,15 @@
    "kalan": "m-010478"
   },
   {
+   "kimlik": "m-024929",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1509-06-08",
+   "b": "Kıtlık ve kuşatma sonunda Pisa Floransa'ya teslim oldu; İkinci Pisa Cumhuriyeti sona erdi.",
+   "kalan": "m-010486"
+  },
+  {
    "kimlik": "m-024930",
    "dal": [
     "GD-ASYA-0101"
@@ -69535,6 +73550,15 @@
    "kalan": "m-011034"
   },
   {
+   "kimlik": "m-025165",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1540-07-22",
+   "b": "I. János (Szapolyai) öldü",
+   "kalan": "m-011052"
+  },
+  {
    "kimlik": "m-025187",
    "dal": [
     "BIRLESIK16"
@@ -69760,6 +73784,15 @@
    "kalan": "m-011404"
   },
   {
+   "kimlik": "m-025284",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1563-12-04",
+   "b": "Trento Konsili Trento'da son oturumunu yaparak kapanır.",
+   "kalan": "m-011415"
+  },
+  {
    "kimlik": "m-025286",
    "dal": [
     "GUNEY-ASYA-0101"
@@ -69775,6 +73808,15 @@
    ],
    "t": "1565-01-01",
    "b": "Legazpi seferi Cebu'da ilk İspanyol yerleşimini kurdu.",
+   "kalan": "m-011438"
+  },
+  {
+   "kimlik": "m-025290",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1565-01-01",
+   "b": "Legazpi Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu",
    "kalan": "m-011438"
   },
   {
@@ -69994,6 +74036,15 @@
    "kalan": "m-970154"
   },
   {
+   "kimlik": "m-025383",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1581-01-14",
+   "b": "Riga Lehistan-Litvanya'ya bağlandı",
+   "kalan": "m-011696"
+  },
+  {
    "kimlik": "m-025388",
    "dal": [
     "BATI2-0101",
@@ -70140,6 +74191,15 @@
    "kalan": "m-011964"
   },
   {
+   "kimlik": "m-025467",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1603-01-01",
+   "b": "Başkent Ürgenç'ten Hive'ye taşındı",
+   "kalan": "m-011994"
+  },
+  {
    "kimlik": "m-025471",
    "dal": [
     "DOGU-ASYA2-0101"
@@ -70165,6 +74225,15 @@
    "t": "1609-05-04",
    "b": "Japon Satsuma Hanı adayı işgal edip haraca bağladı (Çin'e bağlılık da sürdü)",
    "kalan": "m-012078"
+  },
+  {
+   "kimlik": "m-025508",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1613-03-03",
+   "b": "Romanov hanedanı tahta çıktı",
+   "kalan": "m-012128"
   },
   {
    "kimlik": "m-025517",
@@ -70842,6 +74911,15 @@
    "kalan": "m-013198"
   },
   {
+   "kimlik": "m-026043",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1713-07-13",
+   "b": "Utrecht Antlaşması md. X ile İspanya Cebelitarık'ı İngiltere'ye bıraktı",
+   "kalan": "m-959800"
+  },
+  {
    "kimlik": "m-026048",
    "dal": [
     "BIRLESIK16"
@@ -70939,6 +75017,15 @@
    "t": "1724-10-11",
    "b": "Nizâmülmülk Âsafcâh bağımsızlığını ilan etti",
    "kalan": "m-013359"
+  },
+  {
+   "kimlik": "m-026116",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1726-01-01",
+   "b": "Şamhallık kaldırıldı, Tarku Rus idaresine geçti",
+   "kalan": "m-013385"
   },
   {
    "kimlik": "m-026121",
@@ -72123,6 +76210,15 @@
    "kalan": "m-015122"
   },
   {
+   "kimlik": "m-027268",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1831-03-07",
+   "b": "King George Sound (Albany) Yeni Güney Galler'den Swan River Kolonisi'ne geçti",
+   "kalan": "m-015114"
+  },
+  {
    "kimlik": "m-027272",
    "dal": [
     "BIRLESIK16"
@@ -72249,6 +76345,15 @@
    "kalan": "m-015215"
   },
   {
+   "kimlik": "m-027349",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1836-12-28",
+   "b": "Güney Avustralya Kolonisi Glenelg'de ilan edildi",
+   "kalan": "m-015229"
+  },
+  {
    "kimlik": "m-027358",
    "dal": [
     "HAVVA1850-0101"
@@ -72256,6 +76361,15 @@
    "t": "1837-05-30",
    "b": "Tafna Antlaşması ile Fransa iç bölgedeki hâkimiyetini tanıdı",
    "kalan": "m-015236"
+  },
+  {
+   "kimlik": "m-027370",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1838-01-01",
+   "b": "Ruslar Soçi ve Tuapse limanlarını aldı",
+   "kalan": "m-015254"
   },
   {
    "kimlik": "m-027386",
@@ -72483,6 +76597,42 @@
    "kalan": "m-027565"
   },
   {
+   "kimlik": "m-027588",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1851-07-01",
+   "b": "Viktorya Kolonisi Yeni Güney Galler'den ayrıldı",
+   "kalan": "m-015517"
+  },
+  {
+   "kimlik": "m-027591",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1851-09-17",
+   "b": "Fort Laramie Antlaşması imzalandı",
+   "kalan": "m-015520"
+  },
+  {
+   "kimlik": "m-027592",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1851-09-17",
+   "b": "Fort Laramie Antlaşması imzalandı",
+   "kalan": "m-015520"
+  },
+  {
+   "kimlik": "m-027593",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1851-09-17",
+   "b": "Fort Laramie Antlaşması imzalandı",
+   "kalan": "m-015520"
+  },
+  {
    "kimlik": "m-027598",
    "dal": [
     "IKIZ2-0101"
@@ -72690,6 +76840,15 @@
    "kalan": "m-015788"
   },
   {
+   "kimlik": "m-027799",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1864-01-01",
+   "b": "Kuça'da Döngen-Uygur Birleşik Hükûmeti kuruldu",
+   "kalan": "m-015809"
+  },
+  {
    "kimlik": "m-027837",
    "dal": [
     "BIRLESIK16"
@@ -72706,6 +76865,15 @@
    "t": "1866-04-11",
    "b": "Moshoeshoe erzak tükenmesi üzerine Thaba Bosiu Barışı'nı kabul etmek zorunda kaldı",
    "kalan": "m-027844"
+  },
+  {
+   "kimlik": "m-027877",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1867-01-01",
+   "b": "Yâkub Beg Kuça'yı ele geçirdi",
+   "kalan": "m-015861"
   },
   {
    "kimlik": "m-027911",
@@ -72935,6 +77103,24 @@
    "kalan": "m-016284"
   },
   {
+   "kimlik": "m-028212",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1884-05-20",
+   "b": "Mayıs 1884'te Berber Mehdî kuvvetlerinin eline geçti.",
+   "kalan": "m-016296"
+  },
+  {
+   "kimlik": "m-028221",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1884-07-05",
+   "b": "Alman Togo himayesi ilân edildi",
+   "kalan": "m-016302"
+  },
+  {
    "kimlik": "m-028227",
    "dal": [
     "HAVVA1850-0101"
@@ -73141,6 +77327,33 @@
    "t": "1895-05-23",
    "b": "Shimonoseki'ye tepki olarak Formosa Cumhuriyeti ilân edildi.",
    "kalan": "m-016497"
+  },
+  {
+   "kimlik": "m-028473",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1895-07-01",
+   "b": "İngiliz Doğu Afrika Protektorası ilan edildi",
+   "kalan": "m-016499"
+  },
+  {
+   "kimlik": "m-028474",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1895-07-01",
+   "b": "İngiliz Doğu Afrika idaresine girdi",
+   "kalan": "m-016499"
+  },
+  {
+   "kimlik": "m-028475",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1895-07-01",
+   "b": "İngiliz Doğu Afrika idaresi kuruldu",
+   "kalan": "m-016499"
   },
   {
    "kimlik": "m-028477",
@@ -73550,6 +77763,15 @@
    "kalan": "m-016914"
   },
   {
+   "kimlik": "m-028859",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1914-01-01",
+   "b": "Kuzey ve Güney Nijerya birleştirildi",
+   "kalan": "m-345122"
+  },
+  {
    "kimlik": "m-028881",
    "dal": [
     "IKIZ2-0101"
@@ -73648,6 +77870,15 @@
    "t": "1917-11-07",
    "b": "Ekim İhtilâli — Bolşevikler Petrograd'da iktidarı ele geçirdi (Jülyen takvimle 25 Ekim)",
    "kalan": "m-017240"
+  },
+  {
+   "kimlik": "m-028969",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1918-01-31",
+   "b": "Bolşevik kuvvetleri Türkistan (Hokand) Muhtariyeti'ni dağıttı.",
+   "kalan": "m-017264"
   },
   {
    "kimlik": "m-028976",
@@ -73749,6 +77980,15 @@
    "kalan": "m-017396"
   },
   {
+   "kimlik": "m-029051",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1918-11-30",
+   "b": "Kral II. Wilhelm tahttan çekildi",
+   "kalan": "m-017412"
+  },
+  {
    "kimlik": "m-029052",
    "dal": [
     "BIRLESIK16"
@@ -73840,6 +78080,15 @@
    "kalan": "m-017521"
   },
   {
+   "kimlik": "m-029131",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1919-06-28",
+   "b": "İtalyanlar Burdur'u işgal etti.",
+   "kalan": "m-017473"
+  },
+  {
    "kimlik": "m-029132",
    "dal": [
     "IKIZ-0101"
@@ -73847,6 +78096,15 @@
    "t": "1919-06-28",
    "b": "Versay ile Alman egemenliği sona erdi; Tanganika (İngiliz), Ruanda-Urundi (Belçika) ve Kionga (Portekiz) bölündü.",
    "kalan": "m-017471"
+  },
+  {
+   "kimlik": "m-029140",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1919-07-23",
+   "b": "İtalyanlar Muğla'yı işgal etti.",
+   "kalan": "m-017483"
   },
   {
    "kimlik": "m-029142",
@@ -74112,6 +78370,15 @@
    "kalan": "m-017602"
   },
   {
+   "kimlik": "m-029251",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1920-12-17",
+   "b": "Milletler Cemiyeti Güneybatı Afrika'yı C-tipi manda olarak Birliğe verdi",
+   "kalan": "m-017609"
+  },
+  {
    "kimlik": "m-029252",
    "dal": [
     "Y1912-0101"
@@ -74348,6 +78615,15 @@
    "kalan": "m-029384"
   },
   {
+   "kimlik": "m-029391",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1924-11-26",
+   "b": "Moğolistan Halk Cumhuriyeti ilan edildi",
+   "kalan": "m-348004"
+  },
+  {
    "kimlik": "m-029392",
    "dal": [
     "BIRLESIK16"
@@ -74381,6 +78657,15 @@
    "t": "1926-05-23",
    "b": "Anayasa kabul edilir, Lübnan Cumhuriyeti ilan edilir (Charles Dabbas ilk cumhurbaşkanı)",
    "kalan": "m-017806"
+  },
+  {
+   "kimlik": "m-029444",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1930-10-01",
+   "b": "Weihaiwei tam egemenlikle Çin'e iade edildi; kira sona erdi.",
+   "kalan": "m-017851"
   },
   {
    "kimlik": "m-029454",
@@ -74426,6 +78711,15 @@
    "t": "1933-04-05",
    "b": "Uluslararası Adalet Divanı Doğu Grönland'ın Danimarka egemenliğinde olduğuna hükmetti.",
    "kalan": "m-017898"
+  },
+  {
+   "kimlik": "m-029474",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1933-11-12",
+   "b": "Kaşgar'da Doğu Türkistan İslâm Cumhuriyeti ilan edildi.",
+   "kalan": "m-017905"
   },
   {
    "kimlik": "m-029476",
@@ -74506,6 +78800,15 @@
    "t": "1938-09-29",
    "b": "Münih Antlaşması: Südet bölgesi Almanya'ya bırakıldı",
    "kalan": "m-018017"
+  },
+  {
+   "kimlik": "m-029593",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1939-03-30",
+   "b": "Milliyetçi birlikler Valensiya'ya girdi",
+   "kalan": "m-018046"
   },
   {
    "kimlik": "m-029620",
@@ -74616,6 +78919,15 @@
    "kalan": "m-949904"
   },
   {
+   "kimlik": "m-029722",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1943-09-23",
+   "b": "Mussolini İtalyan Sosyal Cumhuriyeti'ni (Salò) Alman himayesinde kurdu.",
+   "kalan": "m-018292"
+  },
+  {
    "kimlik": "m-029731",
    "dal": [
     "OKYANUSYA-0101"
@@ -74676,6 +78988,15 @@
    "t": "1944-10-06",
    "b": "Nedić ve hükûmeti Belgrad'dan ayrıldı; hükûmet fiilen sona erdi (halef Ivan Petković göreve başlamadı).",
    "kalan": "m-018381"
+  },
+  {
+   "kimlik": "m-029760",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1944-11-12",
+   "b": "Gulca'da Doğu Türkistan Cumhuriyeti (Üç Vilayet) ilan edildi.",
+   "kalan": "m-018397"
   },
   {
    "kimlik": "m-029763",
@@ -74829,6 +79150,15 @@
    "b": "İtalya Paris Barış Antlaşması'yla Libya üzerindeki haklarından vazgeçti; kaderi sonraki karara bırakıldı."
   },
   {
+   "kimlik": "m-029934",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1947-02-10",
+   "b": "Paris Barış Antlaşması imzalandı: İtalya Oniki Ada'yı Yunanistan'a bıraktı",
+   "kalan": "m-018539"
+  },
+  {
    "kimlik": "m-029943",
    "dal": [
     "BIRLESIK16"
@@ -74836,6 +79166,15 @@
    "t": "1947-05-03",
    "b": "1946 Anayasası yürürlüğe girdi; imparator devletin ve halkın birliğinin simgesi oldu, egemenlik halka geçti ve savaştan feragat eden 9. madde başladı.",
    "kalan": "m-018529"
+  },
+  {
+   "kimlik": "m-029957",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1947-02-10",
+   "b": "Barış Antlaşması imzalandı; İtalya Oniki Ada'yı Yunanistan'a bıraktı",
+   "kalan": "m-018539"
   },
   {
    "kimlik": "m-029961",
@@ -75370,6 +79709,15 @@
    "kalan": "m-018643"
   },
   {
+   "kimlik": "m-030441",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1960-06-26",
+   "b": "Somaliland Devleti olarak bağımsız; 1 Temmuz'da İtalyan Somalisi ile birleşip Somali Cumhuriyeti kuruldu.",
+   "kalan": "m-018646"
+  },
+  {
    "kimlik": "m-030449",
    "dal": [
     "AFRIKA1912B-0101"
@@ -75395,6 +79743,15 @@
    "t": "1960-08-16",
    "b": "1960 Kuruluş Antlaşması'yla İngiltere'de kalan Akrotiri ve Dikelya egemen üs bölgeleri (~254 km²)",
    "kalan": "m-018660"
+  },
+  {
+   "kimlik": "m-030472",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1960-10-01",
+   "b": "Nijerya bağımsızlığını kazandı",
+   "kalan": "m-018664"
   },
   {
    "kimlik": "m-030488",
@@ -75502,7 +79859,25 @@
    ],
    "t": "1963-01-01",
    "b": "Aden Himayesi Güney Arabistan Federasyonu'na katılır",
-   "kalan": "m-200234"
+   "kalan": "m-200233"
+  },
+  {
+   "kimlik": "m-030584",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1963-01-18",
+   "b": "Aden Kolonisi, Güney Arabistan Federasyonu'na Aden Devleti olarak katıldı",
+   "kalan": "m-200233"
+  },
+  {
+   "kimlik": "m-030604",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1963-09-16",
+   "b": "Singapur Malezya Federasyonu'na katıldı.",
+   "kalan": "m-018690"
   },
   {
    "kimlik": "m-030622",
@@ -75557,6 +79932,15 @@
    "t": "1965-02-18",
    "b": "Gambiya Commonwealth içinde bağımsız monarşi olarak bağımsızlığını kazandı.",
    "kalan": "m-018702"
+  },
+  {
+   "kimlik": "m-030716",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1966-10-04",
+   "b": "Basutoland Lesotho adıyla bağımsız oldu.",
+   "kalan": "m-018707"
   },
   {
    "kimlik": "m-030717",
@@ -75717,6 +80101,15 @@
    "t": "1975-05-16",
    "b": "Halk oylaması (%97) sonrası 36. değişiklikle Sikkim Hindistan'ın 22. eyaleti oldu",
    "kalan": "m-018748"
+  },
+  {
+   "kimlik": "m-030979",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1975-06-25",
+   "b": "Mozambik'in bağımsızlığı ilan edildi",
+   "kalan": "m-018749"
   },
   {
    "kimlik": "m-030983",
@@ -75889,6 +80282,15 @@
    "kalan": "m-031423"
   },
   {
+   "kimlik": "m-031429",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1989-02-15",
+   "b": "Son Sovyet birlikleri Afganistan'dan çekildi.",
+   "kalan": "m-039385"
+  },
+  {
    "kimlik": "m-031488",
    "dal": [
     "BIRLESIK16"
@@ -75998,6 +80400,15 @@
    "kalan": "m-031623"
   },
   {
+   "kimlik": "m-031768",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1994-04-27",
+   "b": "Güney Afrika'ya yeniden katılır.",
+   "kalan": "m-018861"
+  },
+  {
    "kimlik": "m-031796",
    "dal": [
     "OKYANUSYA-0101"
@@ -76068,6 +80479,15 @@
    "kalan": "m-018873"
   },
   {
+   "kimlik": "m-031981",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1999-06-10",
+   "b": "BM Güvenlik Konseyi 1244 sayılı karar: UNMIK kuruldu, Kosova BM yönetimine geçti",
+   "kalan": "m-018873"
+  },
+  {
    "kimlik": "m-032009",
    "dal": [
     "DOGUASYA4-0101"
@@ -76104,6 +80524,24 @@
    "kalan": "m-000735"
   },
   {
+   "kimlik": "m-038191",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0469-01-01",
+   "b": "Fîrûz (Peroz) Akhunlar'a (Eftalitler) esir düştü",
+   "kalan": "m-001524"
+  },
+  {
+   "kimlik": "m-038195",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0531-01-01",
+   "b": "I. Hüsrev (Hüsrev Anûşirvân) tahta çıktı",
+   "kalan": "m-001667"
+  },
+  {
    "kimlik": "m-038202",
    "dal": [
     "IKIZ-0101"
@@ -76122,6 +80560,15 @@
    "kalan": "m-002112"
   },
   {
+   "kimlik": "m-038242",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0838-01-04",
+   "b": "Bâbek Sâmerrâ’da idam edildi; Hürremî isyanı bitti",
+   "kalan": "m-002991"
+  },
+  {
    "kimlik": "m-038252",
    "dal": [
     "IKIZ2-0101"
@@ -76131,6 +80578,24 @@
    "kalan": "m-003153"
   },
   {
+   "kimlik": "m-038253",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0876-04-01",
+   "b": "Ya‘kūb b. Leys Deyrülâkūl’de Abbâsîlere ilk kez yenildi",
+   "kalan": "m-003162"
+  },
+  {
+   "kimlik": "m-038258",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0879-06-09",
+   "b": "Ya‘kūb b. Leys öldü; yerine kardeşi Amr geçti",
+   "kalan": "m-003179"
+  },
+  {
    "kimlik": "m-038267",
    "dal": [
     "IKIZ2-0101"
@@ -76138,6 +80603,24 @@
    "t": "0893-03-23",
    "b": "İsmâil b. Ahmed Talas’a (Tarâz) sefer düzenleyip şehri aldı",
    "kalan": "m-003259"
+  },
+  {
+   "kimlik": "m-038272",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "911-01-01",
+   "b": "Rus-Bizans antlaşması (Oleg-Leon VI)",
+   "kalan": "m-003408"
+  },
+  {
+   "kimlik": "m-038282",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0935-01-01",
+   "b": "Merdâvîc İsfahan’da Türk askerlerince öldürüldü; kardeşi Veşmgîr Cürcân’ı Sâmânîler’den aldı",
+   "kalan": "m-003610"
   },
   {
    "kimlik": "m-038318",
@@ -76528,6 +81011,15 @@
    "kalan": "m-015356"
   },
   {
+   "kimlik": "m-039565",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "0616-01-01",
+   "b": "Raedwald, River Idle kıyısında Northumbria kralı Aethelfrith'i yenip öldürdü; Edwin'i Northumbria tahtına çıkardı.",
+   "kalan": "m-001934"
+  },
+  {
    "kimlik": "m-039570",
    "dal": [
     "HAVVA1850-0101"
@@ -76565,6 +81057,25 @@
    "kalan": "m-014501"
   },
   {
+   "kimlik": "m-129403",
+   "dal": [
+    "IKIZ3-0101",
+    "METIN-C-0101"
+   ],
+   "t": "1294-12-25",
+   "b": "II. Mestwin öldü; Pomerelya II. Przemysł'in yönettiği Polonya'ya geçti.",
+   "kalan": "m-946212"
+  },
+  {
+   "kimlik": "m-156713",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1816-07-12",
+   "b": "Mainz Hessen Büyük Dükalığı'na devredildi.",
+   "kalan": "m-301212"
+  },
+  {
    "kimlik": "m-185722",
    "dal": [
     "IKIZ2-0101"
@@ -76572,6 +81083,51 @@
    "t": "1811-07-05",
    "b": "Venezuela Kongresi bağımsızlığı ilan etti.",
    "kalan": "m-014647"
+  },
+  {
+   "kimlik": "m-200152",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1914-04-17",
+   "b": "Tuva (Uryanhay) Rus himayesine alındı",
+   "kalan": "m-200184"
+  },
+  {
+   "kimlik": "m-200232",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1959-02-11",
+   "b": "Altı Aden Himayesi devleti Güney Arap Emirlikleri Federasyonu'nu kurdu",
+   "kalan": "m-200231"
+  },
+  {
+   "kimlik": "m-200234",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1963-01-18",
+   "b": "Aden Kolonisi Federasyon'a üye oldu",
+   "kalan": "m-200233"
+  },
+  {
+   "kimlik": "m-601001",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1360-01-01",
+   "b": "Hacı Şadgeldi, Eretna'dan ayrılarak Amasya'da kendi emirliğini kurdu.",
+   "kalan": "m-946250"
+  },
+  {
+   "kimlik": "m-649011",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1814-03-17",
+   "b": "Elisa Bonaparte Lucca'dan ayrıldı; Napoli kralı Murat adına geçici hükümet kuruldu.",
+   "kalan": "m-946213"
   },
   {
    "kimlik": "m-944107",
@@ -76599,6 +81155,15 @@
    "t": "1949-07-01",
    "b": "Güvenlik Konseyi'nin çağrısından sonra Hollanda Yogyakarta'yı cumhuriyete geri verdi",
    "kalan": "m-995320"
+  },
+  {
+   "kimlik": "m-946268",
+   "dal": [
+    "IKIZ3-0101"
+   ],
+   "t": "1505-10-18",
+   "b": "Portekiz, Kolathiri'nin limanı Kannûr'da kale kurdu.",
+   "kalan": "m-952127"
   },
   {
    "kimlik": "m-950112",

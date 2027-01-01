@@ -415,10 +415,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"İki buçuk yıl süren son kuşatma aşamasının ardından on sekiz maddelik bir teslim anlaşması imzalandı ve Kandiye Osmanlılara bırakıldı. Dört buçuk asırlık Girit hâkimiyeti sona erdi; Venedik'te bu, deniz imparatorluğunun bittiği tarih sayılır. Adada yalnız Suda, Spinalonga ve Granbosa kaleleri Venedik'te kaldı.",
   kaynak:"TDV `girit` (gövdesi okundu): \"9 Rebîülâhir 1080'de (6 Eylül 1669) imzalanan on sekiz maddelik bir teslim anlaşmasıyla\"; kuşatmanın \"iki buçuk yıl\" sürdüğü; Spinalonga ve Suda 1715'te, Granbosa 1692'de alındı" },
 
-{ kimlik:"m-012847", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI ¦ `dunya:3` — Habsburg kronolojisindeki aynı olayla birebir aynı","toprak":false,  t:"1684-03-05", b:"Kutsal İttifak'a katılma", tur:"ittifak", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["ittifak","diplomasi","konu-diplomasi"],
-  d:"Viyana bozgunundan sonra kurulan ittifaka Venedik de girdi ve on beş yıl sürecek son büyük taarruzuna başladı. Girit'i kaybetmiş bir cumhuriyet için bu, kayıpları telafi etmenin son fırsatıydı.",
-  kaynak:"gün doğrulanmadı · Habsburg kronolojisindeki aynı olayla birebir aynı", yer_kon:[48.3069,14.2858] },
 
 { kimlik:"m-012860", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1685-06-01", b:"Mora seferinin başlaması — Morosini'nin taarruzu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Koron",
   etiket:["askeri","toprak-kazanc","konu-askeri"],

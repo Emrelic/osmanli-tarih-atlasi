@@ -3792,3 +3792,6 @@ Voyenizdat 1985 rehberi: Bălți 7 Temmuz, İsmail ve Reni 19 Temmuz · eski met
 
 ## Ç-DEVLETSIZ2-0101-3 (Truk'un teslim günü 1945, 1 Ocak 2027)
 U.S. Marine Corps tarihi c. V (böl. III-3) ve Cressman, Official Chronology: 2 Eylül 1945 · Chronik des Seekrieges (wlb-stuttgart.de): 3 Eylül. KARAR: 2 Eylül (iki ABD resmî tarihi); harita bu güne bağlı değil, Weno'da `isg:` bayrak günüyle (25 Kasım) başlar.
+
+## Ç-IKIZ3-0101-1 (Kutsal İttifak'ın kuruluş günü, 1 Ocak 2027)
+m-012845 günü 5 Mart 1684 · silinen m-012846'nın kaydındaki Wien Geschichte Wiki («Johann Sobieski»): 27 Mart 1684 · TDV «Polonya» (kayıttaki alıntı): yalnız Mart 1684. Birleşen dört madde de 5 Mart günündeydi, gün değişmedi. KARAR: AÇIK; günü veren akademik kaynak okunmadı.

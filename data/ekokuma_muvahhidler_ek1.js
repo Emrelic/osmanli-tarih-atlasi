@@ -34,7 +34,7 @@ window.EKOKUMA_MUVAHHIDLER_EK1 = [
   teyit: "okundu",
   yayin_adayi: false,
   baslik: "Muvahhidler Erek'te kazandı, İkâb'da kaybetti: aradaki fark neydi?",
-  olay: ["1195-01-01|Erek (Alarcos)", "1212-07-16|Las Navas de Tolosa"],
+  olay: ["1195-07-18|Ya'kūb el-Mansûr Alarcos'ta (Erek) Kastilya Kralı VIII. Alfonso'nun ordusunu bozguna uğratır (bazı kaynaklar 19 Temmuz verir).", "1212-07-16|Las Navas de Tolosa"],
   kisa: "Mansûr Erek'te Kastilya'yı yendi ve beş yıllık barış getirdi; halefi Nâsır ise İkâb'da ağır yenildi ve devletin çözülmesi hızlandı.",
   metin: "İlyas Uçar'a göre Ebû Yûsuf Yakub el-Mansûr (1184-1199) hanedanın en büyük hükümdarı sayılır. Onun döneminde Hıristiyanlarla şiddetli çatışmalar yaşandı. En büyük zaferlerden biri olan Arak/Erek (Alarcos) savaşından sonra dengeler değişti, Hıristiyanlar arasında kargaşa çıktı ve VIII. Alfonso barış istemek zorunda kaldı; taraflar beş yıl süreli bir antlaşma imzaladı.\n\nMansûr 595/1199'da ölünce yerine yirmi yaşındaki oğlu Muhammed Nâsır geçti. Makaleye göre İkâb savaşında Hıristiyanlar karşısında hezimet yaşandı ve çok sayıda Müslüman öldü. Uçar bunu '607/1211' diye tarihler.\n\nSonrası bir çözülmedir: akrabalar arasında saltanat kavgaları çıktı, Hafsîler Tunus'ta, Abdülvâdîler Cezayir'de, Merînîler Fas'ta bağımsızlıklarını ilan etti. 1227-1250 arasında Kurtuba, Sevilla, Valensiya ve Mursiye gibi şehirler Hıristiyanlar'a geçti; Müslümanların elinde yalnız Gırnata ve çevresi kaldı.",
   kesinlik: "kesin",

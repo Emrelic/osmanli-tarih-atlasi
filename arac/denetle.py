@@ -4001,7 +4001,6 @@ BILINEN_AYRI = {
     # Aynı olay iki dosyada bilerek duruyor: olaylar_* küresel olay listesinde, kronoloji_sinir_* devlet künyelerinde
     # görünür (app.js çok taraflı bindirme aynı t+b'yi bir kez ekler). Biri silinirse bir görünüm kaybolur ⇒ BİRLEŞTİRİLMEZ.
     # Sınav: iki kayıt da okundu (aynı gün, aynı kaynak; p0917taraf kaydı kişiler/puan alanlı, sınır kaydı devlet/taraflar/hat alanlı).
-    ("İkinci Fransız-Osmanlı düzenlemesi — Tunus-Trablusgarp sınırı Gadames'e kadar uzatıldı", "Fransız–Osmanlı düzenlemesi — Tunus–Trablusgarp sınırı Gadames'e kadar uzatıldı"),
     ("Trablus Sözleşmesi — Tunus ile Trablusgarp vilayeti arasındaki sınır Ras Ecdir'den Gadames'e çizildi", "Trablus Sözleşmesi — Tunus ile Trablusgarp vilayeti arasındaki sınır Ras Ecdir'den Gadames'e çizildi"),
     # ⭐ DENETIM-K27-1016 — 16 Ekim 2026. İki BAŞLIK çifti, AYRI YER + AYRI GÜN (yalnız kalıp ortak: 'X'in … teslimi'):
     # Gence 1735-07-09 (TDV gence) ↔ Revan 1735-10-03 (TDV nadir-sah--iran) — Nâdir'in 1735 seferinin İKİ ayrı teslimi, 86 gün arayla;

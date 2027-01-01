@@ -31,11 +31,6 @@ window.KRONOLOJI_COK_500_1000 = [
     kaynak:"TDV: hulefa-yi-rasidin — 'Cemel Vak‘ası vuku buldu (36/656)'",
     taraflar:["hulefa-yi-rasidin"], etiket:["konu-askeri"] },
 
-  { kimlik:"m-002319","toprak":false,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2", t:"0680-10-10", k:"catisma", tur:"askeri", b:"Kerbelâ: Hz. Hüseyin ve beraberindekiler katledildi",
-    gun:"10 Muharrem 61 / 10 Ekim 680", yer:"Kerbelâ", yer_id:"Kerbelâ", kisiler:"Hz. Hüseyin · Ubeydullah b. Ziyâd",
-    d:"Kûfe'ye gelmekte olan Hz. Hüseyin'in yolu Ubeydullah b. Ziyâd'ın kuvvetlerince kesildi; Kerbelâ'daki çarpışmada Hz. Hüseyin ve beraberindekilerin tamamına yakını öldürüldü.",
-    kaynak:"TDV: emeviler — '10 Muharrem 61 (10 Ekim 680) Cuma günü Kerbelâ’da'",
-    taraflar:["emevi"], etiket:["konu-askeri"] },
 
   { kimlik:"m-002792","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"0787-01-01", k:"hukumdar",tur:"hukumdar", b:"Rüstemî imamı Abdurrahman b. Rüstem öldü",
     gun:"171 H. / 787 (TDV yıl verir)", yer:"Tâhert", yer_id:"Tâhert (Tiaret)", kisiler:"Abdurrahman b. Rüstem · Abdülvehhâb",
@@ -50,11 +45,6 @@ window.KRONOLOJI_COK_500_1000 = [
     taraflar:["ziyadi","abbasi"], etiket:["konu-siyasi"] },
 
 
-  { kimlik:"m-003017","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"0843-01-01", k:"fetih",tur:"fetih", b:"Messina Ağlebîler'e teslim oldu",
-    gun:"843 (TDV yıl verir)", yer:"Messina", yer_id:"Messina", kisiler:"I. Muhammed",
-    d:"Emîr I. Muhammed devrinde Sicilya seferleri sürdü ve Messina müslümanlara teslim oldu.",
-    kaynak:"TDV: aglebiler — 'Emîr I. Muhammed devrinde (841-856) Messina da müslümanlara teslim oldu (843)'",
-    taraflar:["aglebi","bizans"], etiket:["toprak-kazanc","konu-askeri"] },
 
   { kimlik:"m-003125","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"0870-01-01", k:"idari",tur:"idari", b:"Ahmed b. Tolun Katâi'yi kurup idare merkezini oraya taşıdı",
     gun:"256 H. / 870 (TDV yıl verir)", yer:"Katâi (Fustat'ın kuzeydoğusu)", yer_id:"Kahire", kisiler:"Ahmed b. Tolun",
@@ -81,17 +71,7 @@ window.KRONOLOJI_COK_500_1000 = [
     kaynak:"TDV: ihsidiler — 'Muhammed b. Tuğç Dımaşk’a gitti ve orada öldü (Zilhicce 334 / Temmuz 946)'",
     taraflar:["ihsidi","hamdani-halep"], etiket:["konu-siyasi"] },
 
-  { kimlik:"m-003775","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"0958-03-25", k:"toprak-kayip", tur:"siyasi", b:"Büveyhî Muizzüddevle Musul'u aldı; Nâsırüddevle Halep'e sığındı",
-    gun:"347 H. / 958 (TDV yıl verir)", yer:"Musul", yer_id:"Musul", kisiler:"Nâsırüddevle · Muizzüddevle · Seyfüddevle",
-    d:"Yıllık vergi konusunda anlaşılamayınca Muizzüddevle Musul ve Nusaybin'i ele geçirdi; Nâsırüddevle kardeşi Seyfüddevle'ye sığındı, vergi taahhüdüyle Musul'a döndü.",
-    kaynak:"TDV: hamdaniler — 'Nâsırüddevle Halep emîri olan kardeşi Seyfüddevle’ye sığındı (347/958)'",
-    taraflar:["hamdani-musul","buveyhi","hamdani-halep"], etiket:["toprak-kayip","konu-askeri"] },
 
-  { kimlik:"m-003825","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"0964-01-19", k:"isgal",tur:"isgal", b:"Musul yeniden Büveyhî işgaline uğradı; yönetim Ebû Tağlib Gazanfer'e verildi",
-    gun:"353 H. / 964 (TDV yıl verir)", yer:"Musul", yer_id:"Musul", kisiler:"Muizzüddevle · Ebû Tağlib Gazanfer · Nâsırüddevle",
-    d:"Taahhüt yerine getirilmeyince Muizzüddevle Musul'u tekrar işgal etti; şehrin yönetimi Nâsırüddevle'nin oğlu Ebû Tağlib Gazanfer'e verildi, Nâsırüddevle Erdümüşt'e sürüldü.",
-    kaynak:"TDV: hamdaniler — 'Musul Muizzüddevle tarafından tekrar işgal edildi ve şehrin yönetimi … Ebû Tağlib Gazanfer’e verildi (353/964)'",
-    taraflar:["hamdani-musul","buveyhi"], etiket:["konu-askeri"] },
 
   { kimlik:"m-003813","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"0963-01-01", k:"vassal",tur:"vassal", b:"Fâtımî ordusu Sicilmâse'de Semkû'yu devirip Fâtımî nüfuzunu tanıyan el-Mu'tez'i emîr yaptı",
     gun:"352 H. / 963 (TDV yıl verir)", yer:"Sicilmâse", yer_id:"Sicilmâse (Tâfilelt)", kisiler:"Semkû el-Müntasır · Ebû Muhammed el-Mu'tez",

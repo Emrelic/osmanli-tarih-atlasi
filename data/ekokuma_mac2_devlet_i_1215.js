@@ -9,7 +9,7 @@ window.EKOKUMA_MAC2_DEVLET_I_1215 = [
 
 { id:"tartisma-nasiruddevle-hasan-musul-929-935-936", tur:"tartisma",
   baslik:"Nâsırüddevle Hasan Musul'a ne zaman hâkim oldu: 929, 935 ya da 936?",
-  olay:["0935-01-01|Nâsırüddevle Hasan Musul'u ve çevresini ele geçirdi; Halife Râzî'nin gönderdiği orduyu yendi"],
+  olay:["0935-01-01|Nâsırüddevle Hasan amcası Saîd'i öldürtüp Musul'u geri aldı ve halifenin gönderdiği İbn Mukle'nin kuvvetlerini bozdu (323/935)."],
   kisa:"Lane-Poole Hasan'ın Musul'daki dönemini 929'dan (hicrî 317) başlatır; Cambridge Medieval History V onun Musul emirliğini 936-967 diye verir. Atlas 935 yazıyor.",
   metin:"Lane-Poole (The Mohammadan Dynasties, 'Hamdanids - Mosil, Aleppo' bölümü) Hamdânîlerin Musul kolu için 'Nasir-al-dawla Abu-Mohammad Hasan, 317 (929)' satırını verir; metinde Hasan'ın, 'bir aradan (317-319) sonra' Musul'u Diyâr-ı Rabîa ve Diyâr-ı Bekr ile birlikte tuttuğunu, 968'de (358) oğlu Ebû Taglib tarafından azledildiğini, 941'de (330) halifeden Nâsırüddevle unvanını aldığını yazar. Cambridge Medieval History V (Egypt and Syria bölümü) ise 'Musul'dan Nasir-ad-Daulah Hasan (936-967)' ve 'Diyarbekir'den Seyfüddevle Ali (935-944)' der. Her iki kaynak da atlasın 'Râzî'nin gönderdiği orduyu yendi' ayrıntısını anmaz.",
   kesinlik:"tartismali",
@@ -49,7 +49,7 @@ window.EKOKUMA_MAC2_DEVLET_I_1215 = [
 
 { id:"tartisma-mahmud-b-nasr-alparslan-hutbe-1070-07-30-31", tur:"tartisma",
   baslik:"Mahmûd b. Nasr Halep'te Alparslan adına hutbe okuttu mu, vasal oldu mu: 30 Temmuz 1070 ve 1071 ilkbaharı",
-  olay:["1070-07-31|Mahmûd Büyük Selçuklulara tâbi oldu; Halep'te Alparslan adına hutbe"],
+  olay:["1070-07-31|Mahmûd Selçuklu hâkimiyetini kabul edip Abbâsî halifesi ve Sultan Alparslan adına hutbe okuttu (19 Şevval 462)."],
   kisa:"CMH V hutbeyi Cuma 30 Temmuz 1070'e koyar; Alparslan'ın Halep'i kuşatıp Mahmûd'u gerçekten vasal yaptığı olay ise 1071 ilkbahar-yazıdır. Atlas iki olayı 31 Temmuz 1070'te birleştirir.",
   metin:"Cambridge Medieval History V (Egypt and Syria bölümü, s. 261): 1070'te Zandîk adlı Türk komutan büyük kuvvetle Suriye'ye girip Halep, Hama, Humus ve Rafaniye topraklarını yağmaladı; bu, Mahmûd'u Sultan Alparslan'ın (1063-1072) korumasını aramaya ve Fâtımî yerine Abbâsî halifesine bağlılığa geçmeye itti; 'Halep camilerinde yeni halife ve sultan için dualar 30 Temmuz 1070 Cuma günü okundu.' Ardından Alparslan Mahmûd'dan Antakya ve Fâtımî emirlerle savaşmasını istedi, Mahmûd önce reddedince sultan 1071 ilkbaharında Suriye'ye girdi; iki ay müzakere, bir ay kuşatmadan sonra Mahmûd teslim olup 'sultanın vasalı oldu'. Fasdık'taki Alparslan çadırı yeri 'Sultan Tepesi' (Tell-es-sultan) diye anıldı. Mahmûd 10 Ocak 1074'te öldü. Lane-Poole bu olayı anmaz.",
   kesinlik:"tartismali",

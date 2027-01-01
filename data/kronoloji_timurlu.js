@@ -93,10 +93,6 @@ window.KRONOLOJI_TIMURLU = [
   d:"Timur, sekiz yıl önce (1393) bir kez aldığı Bağdat'ı Celâyirli hükümdarı Ahmed'in isyanı üzerine ikinci kez kuşatıp ele geçirdi; bu seferki yıkım çok daha ağırdı — halkın büyük kısmı kılıçtan geçirildi, Abbâsî devrinden kalma pek çok yapı tahrip edildi. Şehir bu darbeden on yıllarca toparlanamadı.",
   kaynak:"bulunamadı — TDV `timur` maddesi yalnız 1393'teki ilk alınışı ayrıntılı veriyor, dayanak: standart akademik kaynak (Celâyirli hânedanı tarihi üzerine çoklu akademik özet); 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
-{ kimlik:"m-009106", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `timur`: 1402 (28 Temmuz): Ankara'da Osmanlı Sultanı Yıldırım Bayezid'e karşı zafer — `data/olaylar.js:30` (Osmanlı tarafı, eski şema) ile aynı gün","toprak":false,  t:"1402-07-28", b:"Ankara Savaşı — Osmanlı'yı Fetret'e sürükledi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Ankara",
-  etiket:["askeri","toprak-kazanc","hanedan","konu-askeri","konu-hanedan"],
-  d:"Timur'un ordusu, Çubuk Ovası'nda Osmanlı Sultanı Yıldırım Bayezid'in ordusunu ağır bir yenilgiye uğrattı; Bayezid esir düşüp birkaç ay sonra esarette öldü. Timur, Anadolu beyliklerini yeniden dirilterek genç Osmanlı Devleti'ni on bir yıl sürecek bir taht kavgasına (Fetret Devri) sürükledi — bu kriz dolaylı olarak Bizans'ın ömrünü elli yıl uzattı, çünkü Osmanlı'nın İstanbul'u kuşatma gücü bir nesil geriye gitti.",
-  kaynak:"TDV `timur`: 1402 (28 Temmuz): Ankara'da Osmanlı Sultanı Yıldırım Bayezid'e karşı zafer.", ic_not_kaynak:"`dunya:5` bilinçli bir seçimdir" },
 
 { kimlik:"m-009120", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `timur`: 1402-1403: Bursa'nın alınması, İzmir'i ziyaret — Dikkat: TDV 'ziyaret' diyor, fetih ayrıntısı standart akademik kaynaktan tamamlandı, gün DOĞRULANMADI","toprak":true,  t:"1402-12-01", b:"İzmir'in fethi — Anadolu'daki son Haçlı kalesi düştü", tur:"toprak-kazanc", onem:3, dunya:3, kapsam:"dis", yer_id:"İzmir",
   etiket:["askeri","toprak-kazanc","din","konu-askeri","konu-din"],

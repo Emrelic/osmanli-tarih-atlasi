@@ -275,10 +275,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Viyana bozgununun ardından takip harekâtı Parkan'da Osmanlı artçısını dağıttı ve Estergon geri alındı. Habsburg taarruzunun ilk somut toprak kazancıdır.",
   kaynak:"TDV `estergon` madde CANLI", ic_not_kaynak:"depo savaslar.js (1683-10-09)" },
 
-{ kimlik:"m-012846","toprak":false,  t:"1684-03-05", b:"Kutsal İttifak'ın kurulması", tur:"ittifak", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["ittifak","diplomasi","konu-diplomasi"],
-  d:"Papalığın aracılığıyla Habsburg, Lehistan ve Venedik Osmanlı'ya karşı ittifak kurdu; Rusya 1686'da katıldı. Habsburg ilk kez Osmanlı'ya karşı çok cepheli ve sürekli bir koalisyonun içindeydi.",
-  kaynak:"Wien Geschichte Wiki, 'Johann Sobieski', https://www.geschichtewiki.wien.gv.at/Johann_Sobieski — Kutsal Lig Sobieski, Leopold I, Papa XI. Innocentius ve Venedik arasında 27 Mart 1684'te kuruldu", yer_kon:[48.3069,14.2858] },
 
 
 { kimlik:"m-012897","toprak":false,  t:"1687-08-12", b:"İkinci Mohaç (Harşan) zaferi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Mohaç",
@@ -604,10 +600,6 @@ window.KRONOLOJI_HABSBURG = [
   kaynak:"Universität Wien, '650 plus' — Sigmund Freud sayfası: \"Die Traumdeutung (1900/01)\" Freud'un en önemli eserlerinden; Paris'teki araştırma döneminden sonra Viyana'ya hekim olarak yerleşti · gün doğrulanmadı" },
 
 
-{ kimlik:"m-016946", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1914-06-28", b:"Saraybosna suikastı — Veliaht Franz Ferdinand'ın öldürülmesi", tur:"olum", onem:5, dunya:4, kapsam:"dis", yer_id:"Saraybosna",
-  etiket:["hanedan","kriz","suikast","konu-siyasi","konu-kisiler","konu-hanedan","konu-imar"],
-  d:"Veliaht Franz Ferdinand ve eşi Saraybosna'da bir Sırp suikastçı tarafından öldürüldü. Suikast, otuz gün içinde Avrupa'yı savaşa sürükleyen krizi başlattı.",
-  kaynak:"TDV `avusturya`: \"1914 yılında Avusturya-Macaristan veliahdının Saraybosna'da bir Sırp suikastçı tarafından öldürülmesi\" · Der Erste Weltkrieg (ww1.habsburger.net), 'Die Kriegserklärung' · gün doğrulanmadı" },
 
 { kimlik:"m-016950", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1914-07-28", b:"Sırbistan'a savaş ilanı — I. Dünya Savaşı'nın başlaması", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Viyana",
   etiket:["savas-ilani","askeri","konu-askeri"],

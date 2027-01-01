@@ -1,0 +1,600 @@
+{
+ "not": "Okunmuş, 300 sınırı yüzünden UYGULANMAMIŞ birleşim hükümleri; IKIZ-HAZIR2-0101.json'un yerine geçer. kal=kalan, sil=silinecek, b/d=yeni başlık/metin, ky=eklenecek kaynak. belirsiz:true olanda kaynak ya da gün çelişkisi önce karara bağlanır.",
+ "islemler": [
+  {
+   "n": 297,
+   "kal": "m-007387",
+   "sil": [
+    "m-023344"
+   ]
+  },
+  {
+   "n": 298,
+   "kal": "m-007379",
+   "sil": [
+    "m-007384",
+    "m-023339"
+   ],
+   "d": "Ngoen Yang (Chiangsaen) prenslerinin sonuncusu 1239 doğumlu Mangrai 1261'de babasının yerine geçti; ertesi yıl başkentini güneye taşıyarak Chiangrai'yi kurdu; 1269'da Chiangkhong'u aldı, 1273'te Mueang Fang'ı kurdu."
+  },
+  {
+   "n": 299,
+   "kal": "m-004759",
+   "sil": [
+    "m-022079"
+   ]
+  },
+  {
+   "n": 300,
+   "kal": "m-003229",
+   "sil": [
+    "m-021112"
+   ]
+  },
+  {
+   "n": 302,
+   "kal": "m-006961",
+   "sil": [
+    "m-023202"
+   ],
+   "d": "İbnü'l-Ahmer, İbn Hûd'un öldürülmesi üzerine bağımsızlığını ilan edip Gırnata'yı ele geçirdi; Nasrî Devleti Gırnata merkezli kuruldu (26 Ramazan 635 / 12 Mayıs 1238)."
+  },
+  {
+   "n": 304,
+   "kal": "m-000931",
+   "sil": [
+    "m-019806"
+   ]
+  },
+  {
+   "n": 307,
+   "kal": "m-010662",
+   "sil": [
+    "m-010663"
+   ]
+  },
+  {
+   "n": 308,
+   "kal": "m-006068",
+   "sil": [
+    "m-022817"
+   ]
+  },
+  {
+   "n": 309,
+   "kal": "m-004841",
+   "sil": [
+    "m-004837"
+   ],
+   "d": "Murâbıt emîri Yûsuf b. Tâşfîn, Mağrib-i Aksâ'nın önemli sahil şehri Tanca'yı 470 (1077-78) yılında aldı; bu fetih Murâbıtlar'ın Cebelitârık Boğazı'na ulaşmasının ilk adımıydı."
+  },
+  {
+   "n": 310,
+   "kal": "m-005132",
+   "sil": [
+    "m-005117"
+   ],
+   "d": "Malatya'yı üç yıl kuşatan Dânişmendli Gümüştegin, yardıma gelen Antakya Prinkepsi Bohemund'un kuvvetlerini pusuya düşürüp yendi; Bohemund önce Sivas'a, sonra Niksar'a götürülerek hapsedildi. Urfa Kontu Baudouin'in yaklaşması üzerine kuşatma kaldırıldı ve Gümüştegin Sivas'a çekildi."
+  },
+  {
+   "n": 311,
+   "kal": "m-004622",
+   "sil": [
+    "m-004630"
+   ],
+   "d": "Batı Karahanlıların büyük kağanı Tamgaç Han Böri Tegin İbrâhim Fergana'yı tekrar zaptetti ve Doğu Karahanlıların hâkimiyetindeki Şâş ve bazı yerleri de ele geçirdi; 451 (1059) yılından itibaren Şâş ve Fergana sikkelerinde adı geçer."
+  },
+  {
+   "n": 312,
+   "kal": "m-006798",
+   "sil": [
+    "m-006799",
+    "m-023131"
+   ],
+   "d": "Sultan İltutmış 626’da (1228), yirmi iki yıldır Orta Asya’dan göç eden âlim ve sanatkârlarla ilim ve kültür merkezi olan Mültan’ı eyalet merkezi yaptı; Nâsırüddin Kabâce’nin bağımsız idaresi sona erdi."
+  },
+  {
+   "n": 313,
+   "kal": "m-624003",
+   "sil": [
+    "m-023755"
+   ]
+  },
+  {
+   "n": 316,
+   "kal": "m-008336",
+   "sil": [
+    "m-023887",
+    "m-023886"
+   ]
+  },
+  {
+   "n": 317,
+   "kal": "m-003749",
+   "sil": [
+    "m-021455"
+   ]
+  },
+  {
+   "n": 319,
+   "kal": "m-000504",
+   "sil": [
+    "m-019321"
+   ]
+  },
+  {
+   "n": 320,
+   "kal": "m-992706",
+   "sil": [
+    "m-024916"
+   ]
+  },
+  {
+   "n": 321,
+   "kal": "m-004783",
+   "sil": [
+    "m-004777"
+   ]
+  },
+  {
+   "n": 322,
+   "kal": "m-006711",
+   "sil": [
+    "m-023096"
+   ]
+  },
+  {
+   "n": 323,
+   "kal": "m-015998",
+   "sil": [
+    "m-016004"
+   ],
+   "d": "Hidiv İsmâil'in Kızıldeniz'in batı kıyısında kurduğu 'Doğu Sudan ve Kızıldeniz Sahili' vilâyetinin valisi Werner Munzinger Paşa, 1872'de Bilen halkının yaşadığı Bogos bölgesini ve merkezi Kerene'yi Mısır'a bağladı. Bu, Mısır'ın Habeş yaylasının kenarına yaptığı en kalıcı ilerleyişti ve Habeşistan ile on iki yıl süren bir sınır anlaşmazlığı başlattı; İsmâil Paşa'nın Afrika'da bir imparatorluk kurma çabasının parçasıydı."
+  },
+  {
+   "n": 326,
+   "kal": "m-006747",
+   "sil": [
+    "m-006737"
+   ]
+  },
+  {
+   "n": 328,
+   "kal": "m-006251",
+   "sil": [
+    "m-022909"
+   ]
+  },
+  {
+   "n": 330,
+   "kal": "m-004664",
+   "sil": [
+    "m-004656",
+    "m-022027"
+   ],
+   "d": "Kirman'da tutunan Melik Kavurd, Şebânkâre emîri Fazlûye'yi mağlûp edip Türk askerleri ve Deylemlilerce kendisine teslim edilen Şîraz'a girdi ve hutbeyi Sultan Tuğrul Bey adına okuttu (Temmuz 1062); İran ve Irak'ta Büveyhîler'in idaresindeki topraklar bütünüyle Selçuklular'ın hâkimiyetine girdi."
+  },
+  {
+   "n": 331,
+   "kal": "m-003801",
+   "sil": [
+    "m-003807",
+    "m-021499"
+   ],
+   "d": "Kelbî valisi Ahmed yedi aylık kuşatmanın ardından Taormina'yı fethetti ve Fâtımî halifesi Muiz-Lidînillâh adına Muizziye diye adlandırdı."
+  },
+  {
+   "n": 332,
+   "kal": "m-004445",
+   "sil": [
+    "m-021878"
+   ]
+  },
+  {
+   "n": 333,
+   "kal": "m-017970",
+   "sil": [
+    "m-029517"
+   ]
+  },
+  {
+   "n": 335,
+   "kal": "m-009914",
+   "sil": [
+    "m-024680"
+   ]
+  },
+  {
+   "n": 336,
+   "kal": "m-015877",
+   "sil": [
+    "m-015879"
+   ]
+  },
+  {
+   "n": 337,
+   "kal": "m-017347",
+   "sil": [
+    "m-017346"
+   ],
+   "d": "Osmanlı kuvvetlerinin Suriye'den çekilmesiyle, 30 Eylül 1918 İngiliz-Fransız modus vivendi'sine dayanarak Fransız deniz ve kara birlikleri 7 Ekim 1918'de Beyrut'u işgal etti. Kıyı şeridi — Beyrut, Sayda, Sûr ve Ekim ayı içinde Trablusşam — ile Cebel-i Lübnan (Deyrülkamer) 23 Ekim'de kurulan İşgal Altındaki Düşman Toprakları Batı Bölgesi (OETA West) adıyla Fransız askerî idaresine bırakıldı. Bu, 1920 San Remo kararıyla gelecek Fransız mandasının ve Büyük Lübnan'ın zeminini hazırladı. Aynı tarihte elden çıkan diğer yerleşimler: Sûr, Deyrülkamer."
+  },
+  {
+   "n": 338,
+   "kal": "m-006205",
+   "sil": [
+    "m-006202",
+    "m-038443"
+   ],
+   "d": "Muizzüddin'in 1190'da Tabarhinda kalesini almasının ardından Ecmîr hükümdarı Prithivi Raj büyük orduyla kaleyi kuşattı; 1191'de Tarain ovasındaki savaşta Gurlu subayları kaçmaya başlayınca sultan merkezi bizzat yönetti, yaralanıp geri çekildi; Gazne'ye dönüp ordusunu yeniden düzenledi."
+  },
+  {
+   "n": 339,
+   "kal": "m-003445",
+   "sil": [
+    "m-003444"
+   ],
+   "d": "Mehdî, Doğu İfrîkıye sahilindeki bir yarımadada Mehdiye'yi kurdu (303/915) ve 920'de burayı başşehir ilân etti. Mehdiye ileride Fâtımîler'in Mısır'a yönelik hazırlıklarının donanma üssü oldu."
+  },
+  {
+   "n": 340,
+   "kal": "m-017258",
+   "sil": [
+    "m-028956"
+   ]
+  },
+  {
+   "n": 341,
+   "kal": "m-005828",
+   "sil": [
+    "m-005827",
+    "m-005821"
+   ],
+   "d": "Gürcüler 1161'de Ani'yi aldıktan ertesi yıl Kars ve Dvin'i istilâ ettiler; çok sayıda müslümanı öldürüp cami ve evleri yaktıktan sonra Tiflis'e döndüler. Bu olay Müslüman beyleri harekete geçirdi; ortak seferleri 1163'te Gürcistan'ı yendi."
+  },
+  {
+   "n": 342,
+   "kal": "m-001658",
+   "sil": [
+    "m-020299"
+   ]
+  },
+  {
+   "n": 344,
+   "kal": "m-003865",
+   "sil": [
+    "m-021542"
+   ]
+  },
+  {
+   "n": 345,
+   "kal": "m-006811",
+   "sil": [
+    "m-023134"
+   ]
+  },
+  {
+   "n": 346,
+   "kal": "m-003798",
+   "sil": [
+    "m-021500",
+    "m-021496"
+   ]
+  },
+  {
+   "n": 347,
+   "kal": "m-017464",
+   "sil": [
+    "m-029121"
+   ]
+  },
+  {
+   "n": 348,
+   "kal": "m-015227",
+   "sil": [
+    "m-027348"
+   ]
+  },
+  {
+   "n": 349,
+   "kal": "m-004867",
+   "sil": [
+    "m-004862"
+   ]
+  },
+  {
+   "n": 350,
+   "kal": "m-004032",
+   "sil": [
+    "m-021636"
+   ]
+  },
+  {
+   "n": 351,
+   "kal": "m-002096",
+   "sil": [
+    "m-020552"
+   ],
+   "d": "Ecnâdeyn zaferinin haberini alan Ebû Bekir 22 Cemâziyelâhir 13'te vefat etti; belirlediği halefi Hz. Ömer halife oldu."
+  },
+  {
+   "n": 352,
+   "kal": "m-017146",
+   "sil": [
+    "m-017145"
+   ]
+  },
+  {
+   "n": 353,
+   "kal": "m-004308",
+   "sil": [
+    "m-004302",
+    "m-021801"
+   ],
+   "d": "İsfahan'daki Alâüddevle Muhammed, Burûcird hâkiminin kendisine sığınmasını bahane ederek Hemedan'a yürüdü ve Büveyhî Semâüddevle'nin buradaki hâkimiyetine son verdi."
+  },
+  {
+   "n": 354,
+   "kal": "m-017374",
+   "sil": [
+    "m-029020"
+   ]
+  },
+  {
+   "n": 355,
+   "kal": "m-003703",
+   "sil": [
+    "m-021417"
+   ]
+  },
+  {
+   "n": 356,
+   "kal": "m-014548",
+   "sil": [
+    "m-014549"
+   ],
+   "d": "Reşid kasabasına giren İngiliz kolu sokak çarpışmalarında ağır kayıp verdi; Eylül'de kuvvetler Mısır'ı tamamen boşalttı. Bu zafer Mehmed Ali'nin hem Mısır'daki hem İstanbul'daki itibarını sağlamlaştırdı ve onu Kölemen beylerine karşı nihai hamlesi için gereken meşruiyete kavuşturdu."
+  },
+  {
+   "n": 358,
+   "kal": "m-000647",
+   "sil": [
+    "m-019477"
+   ]
+  },
+  {
+   "n": 359,
+   "kal": "m-038211",
+   "sil": [
+    "m-020547"
+   ]
+  },
+  {
+   "n": 361,
+   "kal": "m-006983",
+   "sil": [
+    "m-023210"
+   ]
+  },
+  {
+   "n": 362,
+   "kal": "m-004336",
+   "sil": [
+    "m-004330",
+    "m-021819"
+   ],
+   "d": "Yûsuf Kadır Han'ın kardeşi Ali Tegin, Gazneli Mahmud'un saldırılarından kurtulduktan sonra 417'de (1026) Mâverâünnehir'in müstakil hükümdarı oldu; Buhara'yı 405'ten (1014), Semerkant'ı 407'den (1016) beri idare ediyordu. 1032'de Tamgaç Buğra Kara Hakan unvanıyla bağımsızlığını ilân etti."
+  },
+  {
+   "n": 363,
+   "kal": "m-000944",
+   "sil": [
+    "m-019822"
+   ]
+  },
+  {
+   "n": 366,
+   "kal": "m-002591",
+   "sil": [
+    "m-002585"
+   ],
+   "d": "Hadramut'ta Abdullah b. Yahyâ el-Kindî'yle İbâzîliği yayan Hâricî lider Ebû Hamza eş-Şârî Mekke'yi kontrol altına aldıktan sonra Safer 130'da (Ekim 747) Medine'yi ele geçirdi; isyan 130'da (748) Emevî ordusu tarafından bastırıldı."
+  },
+  {
+   "n": 367,
+   "kal": "m-006249",
+   "sil": [
+    "m-022908"
+   ]
+  },
+  {
+   "n": 369,
+   "kal": "m-005689",
+   "sil": [
+    "m-022604"
+   ]
+  },
+  {
+   "n": 370,
+   "kal": "m-003225",
+   "sil": [
+    "m-003224",
+    "m-021111"
+   ]
+  },
+  {
+   "n": 371,
+   "kal": "m-000701",
+   "sil": [
+    "m-019551"
+   ]
+  },
+  {
+   "n": 372,
+   "kal": "m-005826",
+   "sil": [
+    "m-022692"
+   ]
+  },
+  {
+   "n": 373,
+   "kal": "m-005806",
+   "sil": [
+    "m-005805"
+   ],
+   "d": "Son Zîrî emîri Hasan b. Ali'nin teşvikiyle İfrîkıye'ye yönelen Abdülmü'min el-Kûmî, 1148'den beri Normanlar'ın elinde bulunan Mehdiye'yi 10 Muharrem 555'te (21 Ocak 1160) geri aldı. Şehre bir Muvahhid valisi yerleştirildi, Hasan b. Ali'nin de Zevîle'de oturmasına izin verildi. Böylece Mağrib-i Aksâ'dan Trablus'a kadar bütün Kuzey Afrika tek devletin elinde birleşti."
+  },
+  {
+   "n": 374,
+   "kal": "m-006506",
+   "sil": [
+    "m-006507"
+   ]
+  },
+  {
+   "n": 375,
+   "kal": "m-002686",
+   "sil": [
+    "m-039494"
+   ]
+  },
+  {
+   "n": 376,
+   "kal": "m-007032",
+   "sil": [
+    "m-023224"
+   ]
+  },
+  {
+   "n": 377,
+   "kal": "m-016774",
+   "sil": [
+    "m-016773"
+   ],
+   "d": "Fransa ile Osmanlı Devleti arasında Trablus'ta imzalanan sözleşme, Tunus ile Trablusgarp vilayeti arasındaki sınırı Akdeniz kıyısındaki Ras Ecdir'den vadiler, sırtlar ve kuyular boyunca Gadames'in güneyine kadar tarif etti; Gadames'in batısındaki son kesim Cezayir sınırı oldu. Karma komisyon 1910-1911'de hattı 31'den 233'e kadar numaralı taşlarla işaretledi; hat bugün de Libya-Tunus sınırıdır. Bu sınır iki yıl sonra Uşi Antlaşması'yla Osmanlı'dan İtalya'ya geçti. Sözleşmenin günü 12 ve 19 Mayıs olarak iki türlü geçer."
+  },
+  {
+   "n": 378,
+   "kal": "m-001344",
+   "sil": [
+    "m-020125"
+   ]
+  },
+  {
+   "n": 379,
+   "kal": "m-018862",
+   "sil": [
+    "m-031807"
+   ]
+  },
+  {
+   "n": 380,
+   "kal": "m-018173",
+   "sil": [
+    "m-029663"
+   ]
+  },
+  {
+   "n": 381,
+   "kal": "m-015442",
+   "sil": [
+    "m-027523",
+    "m-027522"
+   ]
+  },
+  {
+   "n": 382,
+   "kal": "m-006836",
+   "sil": [
+    "m-023145"
+   ]
+  },
+  {
+   "n": 383,
+   "kal": "m-004134",
+   "sil": [
+    "m-004128"
+   ],
+   "d": "Karahanlı Nasr b. Ali Sâmânî Buhara'sını aldıktan sonra Mahmud ile dostluk mesajları teâti etti; iki devlet arasında Ceyhun nehri sınır kabul edildi (391/1001): Mâverâünnehir Karahanlılar'a, Horasan Gazneliler'e kaldı."
+  },
+  {
+   "n": 384,
+   "kal": "m-952047",
+   "sil": [
+    "m-026846"
+   ]
+  },
+  {
+   "n": 385,
+   "kal": "m-007695",
+   "sil": [
+    "m-023543"
+   ]
+  },
+  {
+   "n": 1,
+   "kal": "m-017199",
+   "sil": [
+    "m-017196"
+   ],
+   "belirsiz": true
+  },
+  {
+   "n": 8,
+   "kal": "m-018100",
+   "sil": [
+    "m-029629"
+   ],
+   "belirsiz": true
+  },
+  {
+   "n": 23,
+   "kal": "m-006207",
+   "sil": [
+    "m-006208"
+   ],
+   "d": "Hıttîn ve Kudüs'ün kaybı Avrupa'da III. Haçlı Seferi'ni doğurdu. Fransa kralı Philippe 20 Nisan, İngiltere kralı Richard 8 Haziran 1191'de Akkâ kuşatmasına katıldı. Şiddetli hücumlar karşısında müslüman garnizon Selâhaddin'in izni olmadan şehri teslim etti. Akkâ, Kudüs Krallığı'nın yeni merkezi oldu ve 1291'e kadar Haçlı elinde kaldı.",
+   "belirsiz": true
+  },
+  {
+   "n": 149,
+   "kal": "m-002574",
+   "sil": [
+    "m-002572",
+    "m-002573"
+   ],
+   "d": "Uygurlar 744'te Basmılları bozguna uğratıp Ötüken'de Büyük Uygur Kağanlığı'nı kurdu; kağanlığın ilanı için 745 yılı da verilir. Orhon-Selenge merkezli Moğolistan hâkimiyeti izledi.",
+   "belirsiz": true
+  },
+  {
+   "n": 154,
+   "kal": "m-009795",
+   "sil": [
+    "m-009794"
+   ],
+   "k": "Yaş: silinen maddede on beş, kalanda on dört yazıyordu; aynı kaynağa (Engel 2001) dayanıyorlar, kalan metin değiştirilmedi.",
+   "belirsiz": true
+  },
+  {
+   "n": 212,
+   "kal": "m-000548",
+   "sil": [
+    "m-038141",
+    "m-019369"
+   ],
+   "d": "Anşan kralı Kyros, Medya kralı Astyages'e karşı ayaklandı; onu yenip tutsak aldı ve Med krallarının şehri Ekbatana'yı ele geçirdi. Nabonid Kroniği olayı Nabonid'in 6. yılına (MÖ 550/549) koyar. Medya Krallığı böylece sona erdi, Ahameniş İmparatorluğu doğdu ve İran platosu ilk kez Persler eliyle birleşti.",
+   "b": "Kyros Medya kralı Astyages'i yenip Ekbatana'yı (Hamedan) aldı",
+   "belirsiz": true
+  },
+  {
+   "n": 214,
+   "kal": "m-011769",
+   "sil": [
+    "m-011768",
+    "m-025405"
+   ],
+   "k": "Yaş: silinen maddede on yedi yazıyordu; iki madde de aynı kaynağa dayanıyor, kalan metin değiştirilmedi.",
+   "belirsiz": true
+  }
+ ]
+}

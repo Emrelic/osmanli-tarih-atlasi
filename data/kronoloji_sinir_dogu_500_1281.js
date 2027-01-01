@@ -460,59 +460,9 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Yıl 881 (ZZTJ 254 Zhonghe 1: \"權夏州節度使\"); tam vali atanışı ZZTJ’de 882 bölümünde olabilir (okunmadı). Künye f=0881-01-01 ile uyumlu.",
   "sinir_id": []
  },
- { "kimlik":"m-003276", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ardından Tang sarayı Hedong valisi Li Keyong’un unvanını Jin Prensi’ne yükseltti; Taiyuan (Jinyang) Shatuo prensliğinin merkezi oldu. (Taiyuan sahibi Tang Hanedanı → Jin (Li Keyong, Shatuo prensliği))»","toprak":true, 
-  "t": "0896-01-01",
-  "devlet": "tang-jin-shatuo-prensligi",
-  "taraflar": [
-   "tang-jin-shatuo-prensligi",
-   "tang"
-  ],
-  "b": "Taiyuan: Tang Li Keyong’u Jin Prensi (Jin Wang) yaptı; Taiyuan merkezli Shatuo prensliği",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Taiyuan",
-  "yer_id": "Taiyuan",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Wang Xingyu’nun yenilgisinin ardından Tang sarayı Hedong valisi Li Keyong’un unvanını Jin Prensi’ne yükseltti; Taiyuan (Jinyang) Shatuo prensliğinin merkezi oldu.",
-  "kaynak": "Sima Guang, Zizhi tongjian, juan 260 (zh.wikisource.org/wiki/資治通鑑/卷260; açıldı, okundu; Qianning 2 (895) 12. ay, Jülyen 0896-01-01): «乙未，進李克用爵晉王，加李罕之兼侍中。»; Xin Wudai shi, juan 4 (zh.wikisource.org/wiki/新五代史/卷04; okundu): «拜克用「忠正平難功臣」，封晉王。»",
-  "gun": "1 Ocak 896 (Jülyen; Qianning 2, 12. ay, 乙未)",
-  "kesinlik": "gun",
-  "ic_not": "D4D-2 (14 Kasım 2026): ZZTJ juan 260 乾寧二年 12. ay 乙未 (aynı ayın 甲申'i Jülyen 895-12-21; gan-zhi→JDN) = Jülyen 0896-01-01; künye f 0902-01-01 → 0896-01-01 genişletildi (devletler.js ic_not_f). Eski not: yıl 895 (Çin yılı Qianning 2). Li Keyong Hedong valisi olarak 883’ten beri Taiyuan’dadır; Tang resmî egemen kaldı — BEYANLI YAKLAŞIKLIK. D4D-3 (14 Kasım 2026) HAKEMLİ KARAR (kaynak çelişkisi): Jiu Tangshu juan 20 上 (zh.wikisource.org/wiki/舊唐書/卷20上, okundu) 乾寧二年 «十二月甲申朔，制以李克用守太師、中書令，進封晉王» → ay başı = Jülyen 0895-12-21 (gan-zhi JDN formülüyle yeniden hesaplandı: 甲申 = 0895-12-21, 乙未 = 0896-01-01; ortalama yeni ay ≈ 20 Ara 895, 甲申朔'la uyumlu; NAOJ/Sinocal sorgulanamadı). Jiu Wudai shi juan 26 (Wuhuang ji; okundu) 乾寧二年 «乙未，天子賜武皇為忠貞平難功臣，進封晉王» ve ZZTJ 乙未 verir; Xin Wudai shi juan 4 yalnız «封晉王» (ay 11 diye okunur, gün yok); Xin Tangshu juan 10 (Zhaozong ji, okundu) 895 yazısında Jin wang cümlesi YOKTUR. Sonuç: 12. ay ay-başı fermanı 甲申朔 (0895-12-21, JTS) ile 乙未 (0896-01-01, ZZTJ + JWDS, gün 12) arasında 11 gün fark; ZZTJ ve JWDS aynı gün (ikisi de Shilu'dan türer — bağımsız çift teyit sayılmaz), JTS bir tek kaynak olarak 甲申 verir, gün eşitliği teyit çıkmadığından kayıttaki 乙未 = 0896-01-01 KALIR; 11 gün farkı, unvanın ferman günü (甲申朔?) ile ilanı/işlenişi (乙未) arasındaki fark olabilir — kesin hüküm verilemedi. Cambridge HC c.3/5, Wang Gungwu okunmadı. Karar DEĞİŞMEDİ (künye f 0896-01-01).",
-  "sinir_id": []
- },
+ { "kimlik": "m-003276", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ardından Tang sarayı Hedong valisi Li Keyong’un unvanını Jin Prensi’ne yükseltti; Taiyuan (Jinyang) Shatuo prensliğinin merkezi oldu. (Taiyuan sahibi Tang Hanedanı → Jin (Li Keyong, Shatuo prensliği))»", "toprak": true, "t": "0896-01-01", "devlet": "tang-jin-shatuo-prensligi", "taraflar": ["tang-jin-shatuo-prensligi", "tang"], "b": "Taiyuan: Tang Li Keyong’u Jin Prensi (Jin Wang) yaptı; Taiyuan merkezli Shatuo prensliği", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Taiyuan", "yer_id": "Taiyuan", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Wang Xingyu’nun yenilgisinin ardından Tang sarayı Hedong valisi Li Keyong’un unvanını Jin Prensi’ne yükseltti; Taiyuan (Jinyang) Shatuo prensliğinin merkezi oldu.", "kaynak": "Sima Guang, Zizhi tongjian, juan 260 (zh.wikisource.org/wiki/資治通鑑/卷260; açıldı, okundu; Qianning 2 (895) 12. ay, Jülyen 0896-01-01): «乙未，進李克用爵晉王，加李罕之兼侍中。»; Xin Wudai shi, juan 4 (zh.wikisource.org/wiki/新五代史/卷04; okundu): «拜克用「忠正平難功臣」，封晉王。» · Sima Guang, Zizhi tongjian, juan 260 (zh.wikisource.org/wiki/資治通鑑/卷260, okundu): «乙未，進李克用爵晉王» (乾寧二年 12. ay; Jülyen 0896-01-01)", "gun": "1 Ocak 896 (Jülyen; Qianning 2, 12. ay, 乙未)", "kesinlik": "gun", "ic_not": "D4D-2 (14 Kasım 2026): ZZTJ juan 260 乾寧二年 12. ay 乙未 (aynı ayın 甲申'i Jülyen 895-12-21; gan-zhi→JDN) = Jülyen 0896-01-01; künye f 0902-01-01 → 0896-01-01 genişletildi (devletler.js ic_not_f). Eski not: yıl 895 (Çin yılı Qianning 2). Li Keyong Hedong valisi olarak 883’ten beri Taiyuan’dadır; Tang resmî egemen kaldı — BEYANLI YAKLAŞIKLIK. D4D-3 (14 Kasım 2026) HAKEMLİ KARAR (kaynak çelişkisi): Jiu Tangshu juan 20 上 (zh.wikisource.org/wiki/舊唐書/卷20上, okundu) 乾寧二年 «十二月甲申朔，制以李克用守太師、中書令，進封晉王» → ay başı = Jülyen 0895-12-21 (gan-zhi JDN formülüyle yeniden hesaplandı: 甲申 = 0895-12-21, 乙未 = 0896-01-01; ortalama yeni ay ≈ 20 Ara 895, 甲申朔'la uyumlu; NAOJ/Sinocal sorgulanamadı). Jiu Wudai shi juan 26 (Wuhuang ji; okundu) 乾寧二年 «乙未，天子賜武皇為忠貞平難功臣，進封晉王» ve ZZTJ 乙未 verir; Xin Wudai shi juan 4 yalnız «封晉王» (ay 11 diye okunur, gün yok); Xin Tangshu juan 10 (Zhaozong ji, okundu) 895 yazısında Jin wang cümlesi YOKTUR. Sonuç: 12. ay ay-başı fermanı 甲申朔 (0895-12-21, JTS) ile 乙未 (0896-01-01, ZZTJ + JWDS, gün 12) arasında 11 gün fark; ZZTJ ve JWDS aynı gün (ikisi de Shilu'dan türer — bağımsız çift teyit sayılmaz), JTS bir tek kaynak olarak 甲申 verir, gün eşitliği teyit çıkmadığından kayıttaki 乙未 = 0896-01-01 KALIR; 11 gün farkı, unvanın ferman günü (甲申朔?) ile ilanı/işlenişi (乙未) arasındaki fark olabilir — kesin hüküm verilemedi. Cambridge HC c.3/5, Wang Gungwu okunmadı. Karar DEĞİŞMEDİ (künye f 0896-01-01).", "sinir_id": [], "odak_yer": ["Taiyuan"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Jin (Li Keyong, Shatuo prensliği): Tang Li Keyong'u Jin Wang (Prens) yaptı» (m-021136, devletler.js, 0896-01-01)" },
  { "kimlik": "m-003317", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «önetimini sona erdirip Nanzhao’nun ikinci hanedanını kurdu ve ülke adını Da Changhe koydu. Yangjumie/Dali yöresi Da Changhe’nin merkezi oldu. (Dali sahibi Nanzhao Krallığı → Da Changhe (大長和) Krallığı)»", "toprak": true, "t": "0902-01-01", "devlet": "da-changhe", "taraflar": ["da-changhe", "nanzhao"], "b": "Dali: Zheng Maisi Nanzhao’daki Meng hanedanını devirdi: Büyük Changhe (Da Changhe)", "tur": "toprak-kazanc", "onem": 4, "dunya": 1, "kapsam": "dis", "yer": "Dali", "yer_id": "Dali", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Zheng Maisi, Meng ailesinin yönetimini sona erdirip Nanzhao’nun ikinci hanedanını kurdu ve ülke adını Da Changhe koydu. Yangjumie/Dali yöresi Da Changhe’nin merkezi oldu.", "kaynak": "Ulrich Theobald, «Nanzhao 南詔» (chinaknowledge.de/History/Altera/nanzhao.html; açıldı, okundu; kaynakça: Bryson 2015, Cahiers d’Extrême-Asie 24): «In 902 Zheng Maisi 鄭買嗣, a descendant of Zheng Hui, usurped the throne and ended the rule of the Meng family of Nanzhao. … changed the name of the country to Da Changhe 大長和.»", "gun": "902 — ay/gün yok", "kesinlik": "yil", "ic_not": "Aynı kaynak tablo 2’de Zheng Maisi saltanatını 903–909 verir (902 darbe, 903 saltanat başı). Ayrıntılı birincil kaynak bulunamadı (Xin Tang shu 222, ZZTJ 263–265, Song shi 488, Xin Wudai 74 tarandı: Zheng Maisi geçmiyor).", "sinir_id": [], "odak_yer": ["Dali"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Zheng Maisi Meng hanedanını devirdi: Büyük Changhe (Da Changhe) kuruldu» (m-003325, kronoloji_cok_dogu_500_1281.js, 0902-01-01 · 902) notu: Aynı kaynak tablo 2’de Zheng Maisi saltanatını 903–909 verir (902 darbe, 903 saltanat başı). Ayrıntılı birincil kaynak bulunamadı (Xin Tang shu 222, ZZTJ 263–265, Song shi 488, Xin Wudai 74 tarandı: Zheng Maisi geçmiyor). ‖ «Zheng Maisi Meng hanedanını devirdi: Da Changhe kuruldu» (m-021168, devletler.js, 0902-01-01) ‖ «Zheng Maisi son Meng kralını öldürüp Dachanghe'yi kurdu; Nanzhao sona erdi.» (m-021171, devletler.js, 0902-01-01) kaynak sayılmayan atıf: https://www.britannica.com/place/Nanzhao" },
- { "kimlik":"m-003318", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ve Wu Kralı (吳王) yaptı; Huainan’ın merkezi Yangzhou Wu devletinin başkenti oldu. (Yangzhou sahibi Tang Hanedanı → Wu (Yang Wu) Krallığı) ‖ Nanking (Nanjing) yerleşiminin sahibi Tang iken Yang Wu oldu.»","toprak":true, 
-  "t": "0902-01-01",
-  "devlet": "yang-wu",
-  "taraflar": [
-   "yang-wu",
-   "tang"
-  ],
-  "b": "Yangzhou: Tang Yang Xingmi’ye Wu Kralı unvanı verdi; Yangzhou merkezli Yang Wu",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Yangzhou · Nanking (Nanjing)",
-  "yer_id": "Yangzhou",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Tang imparatoru Zhaozong Yang Xingmi’yi Doğu Yönü Komutanı ve Wu Kralı (吳王) yaptı; Huainan’ın merkezi Yangzhou Wu devletinin başkenti oldu. ‖ Nanking (Nanjing): Tang yönetimi sona erdi, Yang Wu yönetimi başladı.",
-  "kaynak": "Xin Wudai shi, juan 61 «Wu shijia» (zh.wikisource.org/wiki/新五代史/卷61; açıldı, okundu): «是歲，唐昭宗在岐，遣江淮宣諭使李儼拜行密東面諸道行營都統、檢校太師、中書令，封吳王。» ‖ Xin Wudai shi, juan 61 «Wu shi jia»: 「昇州刺史馮弘鐸來附」 ; 「徐溫領昇州刺史，治舟師於金陵」 ; 「十四年，徐溫徙治金陵」 ; 「七月，改昇州大都督府為金陵府，拜徐溫金陵尹」 ‖ BİTİŞ: cin3 guney-tang başlangıcı 937-11-10 (Xin Wudai shi 62: 「十月，溥遣攝太尉楊璘傳位於昪，國號齊，改元昇元」).", "ic_not_kaynak":"(Shengzhou/Jinling Wu'ya bağlı; yıl düzeyi: Yang Wu künye f=0902-01-01)",
-  "gun": "902 (Tianfu 2) — ay/gün yok",
-  "kesinlik": "yil",
-  "ic_not": "Tianfu 2 = 902 (aynı sayfada «天復二年» ile bağlı); ay/gün kaynakta yok.",
-  "sinir_id": []
- },
+ { "kimlik": "m-003318", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ve Wu Kralı (吳王) yaptı; Huainan’ın merkezi Yangzhou Wu devletinin başkenti oldu. (Yangzhou sahibi Tang Hanedanı → Wu (Yang Wu) Krallığı) ‖ Nanking (Nanjing) yerleşiminin sahibi Tang iken Yang Wu oldu.»", "toprak": true, "t": "0902-01-01", "devlet": "yang-wu", "taraflar": ["yang-wu", "tang"], "b": "Yangzhou: Tang Yang Xingmi’ye Wu Kralı unvanı verdi; Yangzhou merkezli Yang Wu", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Yangzhou · Nanking (Nanjing)", "yer_id": "Yangzhou", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Tang imparatoru Zhaozong Yang Xingmi’yi Doğu Yönü Komutanı ve Wu Kralı (吳王) yaptı; Huainan’ın merkezi Yangzhou Wu devletinin başkenti oldu. ‖ Nanking (Nanjing): Tang yönetimi sona erdi, Yang Wu yönetimi başladı.", "kaynak": "Xin Wudai shi, juan 61 «Wu shijia» (zh.wikisource.org/wiki/新五代史/卷61; açıldı, okundu): «是歲，唐昭宗在岐，遣江淮宣諭使李儼拜行密東面諸道行營都統、檢校太師、中書令，封吳王。» ‖ Xin Wudai shi, juan 61 «Wu shi jia»: 「昇州刺史馮弘鐸來附」 ; 「徐溫領昇州刺史，治舟師於金陵」 ; 「十四年，徐溫徙治金陵」 ; 「七月，改昇州大都督府為金陵府，拜徐溫金陵尹」 ‖ BİTİŞ: cin3 guney-tang başlangıcı 937-11-10 (Xin Wudai shi 62: 「十月，溥遣攝太尉楊璘傳位於昪，國號齊，改元昇元」).", "ic_not_kaynak": "(Shengzhou/Jinling Wu'ya bağlı; yıl düzeyi: Yang Wu künye f=0902-01-01)", "gun": "902 (Tianfu 2) — ay/gün yok", "kesinlik": "yil", "ic_not": "Tianfu 2 = 902 (aynı sayfada «天復二年» ile bağlı); ay/gün kaynakta yok.", "sinir_id": [], "odak_yer": ["Xi'an"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Tang Yang Xingmi’ye \"Wu Kralı\" unvanı verdi» (m-003324, kronoloji_cok_dogu_500_1281.js, 0902-01-01 · 902 (Tianfu 2)) notu: Tianfu 2 = 902 (aynı sayfada «天復二年» ile bağlı); ay/gün kaynakta yok." },
  { "kimlik":"m-003319", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Şankaravarman öldü; Takka-land Thakkiya ailesine bırakıldı, Siyâlkot'un sahibi kaynaklarda kayboldu»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0902-01-01",
   "devlet": "utpala-kesmir",
@@ -598,58 +548,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 911 8. ay 甲子 = 911-09-08 (Gregoryen 911-09-13); iki kaynak ay (8. ay) konusunda uyumlu, gün adı yalnız ZZTJ’de.",
   "sinir_id": []
  },
- { "kimlik":"m-003427","toprak":true, 
-  "t": "0913-11-01",
-  "devlet": "tang-jin-shatuo-prensligi",
-  "taraflar": [
-   "tang-jin-shatuo-prensligi",
-   "yan-liu-shouguang"
-  ],
-  "b": "Pekin (Hanbalık): Jin, Youzhou’yu aldı; Yan devleti yıkıldı",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Pekin (Hanbalık)",
-  "yer_id": "Pekin (Hanbalık)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "ic_not_ham_d":"Zhou Dewei komutasındaki Jin ordusu Youzhou’ya girdi; Liu Shouguang önce teslim olacağını söyleyip sözünden döndü, kent saldırıyla alındı. Zhou Dewei Lulong (Youzhou) valisi atandı; Yan sona erdi. (Pekin (Hanbalık) sahibi yan-liu-shouguang → tang-jin-shatuo-prensligi)", "d": "Zhou Dewei komutasındaki Jin ordusu Youzhou’ya girdi; Liu Shouguang önce teslim olacağını söyleyip sözünden döndü, kent saldırıyla alındı. Zhou Dewei Lulong (Youzhou) valisi atandı; Yan sona erdi. (Pekin (Hanbalık) sahibi Yan (Liu Shouguang, 燕) → Jin (Li Keyong, Shatuo prensliği))",
-  "kaynak": "Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十年十月，劉守光請降，王如幽州，守光背約不降，攻破之。十一年，殺燕王劉守光于太原»; Zizhi tongjian, juan 269 (zh.wikisource.org/wiki/資治通鑑/卷269; okundu): «庚午，晉王以周德威為盧龍節度使，兼侍中。»",
-  "gun": "913 (Tianyou 10), 10. ay (ay ilk günü); Jin’in Youzhou’yu alışı 10.–11. ay",
-  "kesinlik": "ay",
-  "ic_not": "Tianyou 10 (913) 10. ay: ay ilk günü (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 913-11-01); kaynak kent düşüş gününü vermiyor. Künye t=0913-01-01 yanlış görünür: 0913-11-01 (ay) olmalı (öneri).",
-  "sinir_id": []
- },
- { "kimlik":"m-003448","toprak":true, 
-  "t": "0917-01-01",
-  "devlet": "guney-han-10krallik",
-  "taraflar": [
-   "guney-han-10krallik",
-   "sonraki-liang-5hanedan"
-  ],
-  "b": "Kanton (Guangzhou): Liu Yan imparator ilan etti: Büyük Yue (sonra Han); Guangzhou Güney Han’ın başkenti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Kanton (Guangzhou)",
-  "yer_id": "Kanton (Guangzhou)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "ic_not_ham_d":"Liu Yan Guangzhou’da (Xingwangfu) imparatorluğunu ilan etti, devlet adı Büyük Yue (Da Yue), dönem adı Qianheng; Guangzhou Güney Han’ın merkezi oldu. (Kanton (Guangzhou) sahibi sonraki-liang-5hanedan → guney-han-10krallik)", "d": "Liu Yan Guangzhou’da (Xingwangfu) imparatorluğunu ilan etti, devlet adı Büyük Yue (Da Yue), dönem adı Qianheng; Guangzhou Güney Han’ın merkezi oldu. (Kanton (Guangzhou) sahibi Sonraki Liang (Beş Hanedan) → Güney Han (Nan Han) Krallığı)",
-  "kaynak": "Xin Wudai shi, juan 65 (zh.wikisource.org/wiki/新五代史/卷65; okundu): «貞明三年，龑即皇帝位，國號大越，改元曰乾亨。追尊安仁文皇帝，謙聖武皇帝，隱襄皇帝，立三廟。»",
-  "gun": "917 (Zhenming 3) — ay/gün yok",
-  "kesinlik": "yil",
-  "ic_not": "Zhenming 3 = 917; ay/gün kaynakta yok.",
-  "sinir_id": []
- },
+ { "kimlik": "m-003427", "toprak": true, "t": "0913-11-01", "devlet": "tang-jin-shatuo-prensligi", "taraflar": ["tang-jin-shatuo-prensligi", "yan-liu-shouguang"], "b": "Pekin (Hanbalık): Jin, Youzhou’yu aldı; Yan devleti yıkıldı", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Pekin (Hanbalık)", "yer_id": "Pekin (Hanbalık)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "ic_not_ham_d": "Zhou Dewei komutasındaki Jin ordusu Youzhou’ya girdi; Liu Shouguang önce teslim olacağını söyleyip sözünden döndü, kent saldırıyla alındı. Zhou Dewei Lulong (Youzhou) valisi atandı; Yan sona erdi. (Pekin (Hanbalık) sahibi yan-liu-shouguang → tang-jin-shatuo-prensligi)", "d": "Zhou Dewei komutasındaki Jin ordusu Youzhou’ya girdi; Liu Shouguang önce teslim olacağını söyleyip sözünden döndü, kent saldırıyla alındı. Liu Shouguang karısı ve oğullarıyla Cangzhou’ya kaçarken yolunu şaşırdı, açlıktan uğradığı köyde tanınıp yakalandı ve Youzhou’ya getirildi; sonra Taiyuan’da öldürüldü (914). Zhou Dewei Lulong (Youzhou) valisi atandı; Yan sona erdi. (Pekin (Hanbalık) sahibi Yan (Liu Shouguang, 燕) → Jin (Li Keyong, Shatuo prensliği))", "kaynak": "Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十年十月，劉守光請降，王如幽州，守光背約不降，攻破之。十一年，殺燕王劉守光于太原»; Zizhi tongjian, juan 269 (zh.wikisource.org/wiki/資治通鑑/卷269; okundu): «庚午，晉王以周德威為盧龍節度使，兼侍中。» · Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十年十月，劉守光請降，王如幽州，守光背約不降，攻破之。十一年，殺燕王劉守光于太原»; Zizhi tongjian, juan 269 (zh.wikisource.org/wiki/資治通鑑/卷269; okundu): «庚午，晉王以周德威為盧龍節度使，兼侍中。» ‖ Xin Wudai shi, juan 39 (okundu): «守光與其妻李氏、祝氏，子繼珣、繼方、繼祚等，南走滄州，迷失道，至燕樂界中，數日不得食，…乃被擒送幽州。» · Ouyang Xiu, Xin Wudai shi, juan 39 «Liu Shouguang» (守光遂以梁乾化元年八月，自號大燕皇帝，改元曰應天) — zh.wikisource.org/wiki/新五代史/卷39 (okundu)", "gun": "913 (Tianyou 10), 10. ay (ay ilk günü); Jin’in Youzhou’yu alışı 10.–11. ay", "kesinlik": "ay", "ic_not": "Tianyou 10 (913) 10. ay: ay ilk günü (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 913-11-01); kaynak kent düşüş gününü vermiyor. Künye t=0913-01-01 yanlış görünür: 0913-11-01 (ay) olmalı (öneri).", "sinir_id": [], "kunye_disi": true, "odak_yer": ["Taiyuan"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Zhou Dewei komutasındaki Jin ordusu Youzhou’ya girdi; Liu Shouguang önce teslim olacağını söyleyip sözünden döndü, kent saldırıyla alındı. Zhou Dewei Lulong (Youzhou) valisi atandı; Yan sona erdi. (Pekin (Hanbalık) sahibi Yan (Liu Shouguang, 燕) → Jin (Li Keyong, Shatuo prensliği))» ‖ «Jin ordusu Youzhou’yu aldı; Liu Shouguang kaçarken yakalandı, Yan sona erdi» (m-003428, kronoloji_cok_dogu_500_1281.js, 0913-11-01 · 913 (Tianyou 10), 10. ay (ay ilk günü)) metni: «Zhou Dewei komutasındaki Jin ordusu Youzhou’yu kuşatıp aldı; Liu Shouguang karısı ve oğullarıyla Cangzhou’ya kaçarken yolunu şaşırıp açlıktan köylülerce tanınıp yakalandı, Youzhou’ya getirildi; sonra Taiyuan’da öldürüldü (914). Yan devleti sona erdi.» notu: Tianyou 10 (913) 10. ay: ay ilk günü (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 913-11-01); kaynak kent düşüş gününü vermiyor. Künye t=0913-01-01 yanlış görünür: 0913-11-01 (ay) olmalı (öneri). / Çin ay-güneş takvimi → Jülyen: Tianyou 10 10. ay ilk günü = 913-11-01 (Gregoryen 913-11-06). ‖ «Yan (Liu Shouguang, 燕) sona erdi» (m-021229, devletler.js, 0913-01-01)" },
+ { "kimlik": "m-003448", "toprak": true, "t": "0917-01-01", "devlet": "guney-han-10krallik", "taraflar": ["guney-han-10krallik", "sonraki-liang-5hanedan"], "b": "Kanton (Guangzhou): Liu Yan imparator ilan etti: Büyük Yue (sonra Han); Guangzhou Güney Han’ın başkenti", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Kanton (Guangzhou)", "yer_id": "Kanton (Guangzhou)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "ic_not_ham_d": "Liu Yan Guangzhou’da (Xingwangfu) imparatorluğunu ilan etti, devlet adı Büyük Yue (Da Yue), dönem adı Qianheng; Guangzhou Güney Han’ın merkezi oldu. (Kanton (Guangzhou) sahibi sonraki-liang-5hanedan → guney-han-10krallik)", "d": "Liu Yan Guangzhou’da (Xingwangfu) imparatorluğunu ilan etti, devlet adı Büyük Yue (Da Yue), dönem adı Qianheng; Guangzhou Güney Han’ın merkezi oldu. (Kanton (Guangzhou) sahibi Sonraki Liang (Beş Hanedan) → Güney Han (Nan Han) Krallığı)", "kaynak": "Xin Wudai shi, juan 65 (zh.wikisource.org/wiki/新五代史/卷65; okundu): «貞明三年，龑即皇帝位，國號大越，改元曰乾亨。追尊安仁文皇帝，謙聖武皇帝，隱襄皇帝，立三廟。»", "gun": "917 (Zhenming 3) — ay/gün yok", "kesinlik": "yil", "ic_not": "Zhenming 3 = 917; ay/gün kaynakta yok.", "sinir_id": [], "odak_yer": ["Kanton (Guangzhou)"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Liu Yan imparator ilan etti: Büyük Yue, sonra Han (Güney Han)» (m-003449, kronoloji_cok_dogu_500_1281.js, 0917-01-01 · Zhenming 3 (917)) notu: Zhenming 3 = 917; ay/gün kaynakta yok." },
  { "kimlik":"m-003460", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «tı ve bir savunma valisi atadı. Liaoyang Liao’nun Doğu Bölgesi’nin merkezi olarak yükseldi (928 Nanjing, 938 Dongjing). (Liaoyang sahibi Balhae (Bohai/Parhae) Krallığı → Liao Hanedanı (Kitan / Hıtay))»","toprak":false, 
   "t": "0919-04-01",
   "devlet": "liao-hanedani",
@@ -676,32 +576,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Shence 4 2. ay 丙寅 = 919-04-01 (Gregoryen 919-04-06). Liaoyang’ın 919 öncesi sahibi bu kümede yok (Bohai/harap).",
   "sinir_id": []
  },
- { "kimlik":"m-003475", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi. Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu. (Zhengding sahibi Zhao (Wang Rong, 趙) → Jin (Li Keyong, Shatuo prensliği))»","toprak":true, 
-  "t": "0921-02-11",
-  "devlet": "tang-jin-shatuo-prensligi",
-  "taraflar": [
-   "tang-jin-shatuo-prensligi",
-   "zhao-wang-rong"
-  ],
-  "b": "Zhengding: Zhang Wenli Wang Rong’u öldürüp Zhenzhou’yu ele geçirdi; Zhao Prensliği sona erdi",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Zhengding",
-  "yer_id": "Zhengding",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Komutan Zhang Wenli ve Wang Deming’in askerleri Zhao Prensi Wang Rong’u öldürüp Wang ailesini kırdı; Zhang Wenli Jin Kralı Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi. Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu.",
-  "kaynak": "Ouyang Xiu, Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十八年正月，…趙將張文禮弒其君鎔，文禮來請命。二月，以文禮為鎮州兵馬留後。»; Zizhi tongjian, juan 271 (zh.wikisource.org/wiki/資治通鑑/卷271; okundu): «張文禮遣使告亂於晉王，且奉箋勸進，因求節鉞。…遣節度判官盧質承製授文禮成德留後。»",
-  "gun": "921 (Tianyou 18), 1. ay (ay ilk günü; ganzhi yok)",
-  "kesinlik": "ay",
-  "ic_not": "Tianyou 18 (921) 1. ay: ay ilk günü seçildi (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 921-02-11); tam gün kaynakta yok. Künye t=0921-01-01 ise 0921-02-11’e (ya da öldürme günü bulunursa) düzeltilmeli.",
-  "sinir_id": []
- },
+ { "kimlik": "m-003475", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi. Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu. (Zhengding sahibi Zhao (Wang Rong, 趙) → Jin (Li Keyong, Shatuo prensliği))»", "toprak": true, "t": "0921-02-11", "devlet": "tang-jin-shatuo-prensligi", "taraflar": ["tang-jin-shatuo-prensligi", "zhao-wang-rong"], "b": "Zhengding: Zhang Wenli Wang Rong’u öldürüp Zhenzhou’yu ele geçirdi; Zhao Prensliği sona erdi", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Zhengding", "yer_id": "Zhengding", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Komutan Zhang Wenli (Wang Deming) Zhao Prensi Wang Rong’u saray ormanında gece askerlerine öldürttü, Wang ailesini kırdı ve kendini Zhenzhou vekil valisi ilan etti; Jin Kralı Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi, Jin ona önce vali payesi verdi. Zhao Prensliği sona erdi; Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu.", "kaynak": "Ouyang Xiu, Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十八年正月，…趙將張文禮弒其君鎔，文禮來請命。二月，以文禮為鎮州兵馬留後。»; Zizhi tongjian, juan 271 (zh.wikisource.org/wiki/資治通鑑/卷271; okundu): «張文禮遣使告亂於晉王，且奉箋勸進，因求節鉞。…遣節度判官盧質承製授文禮成德留後。» · Ouyang Xiu, Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十八年正月，…趙將張文禮弒其君鎔，文禮來請命。二月，以文禮為鎮州兵馬留後。»; Zizhi tongjian, juan 271 (zh.wikisource.org/wiki/資治通鑑/卷271; okundu): «張文禮遣使告亂於晉王，且奉箋勸進，因求節鉞。…遣節度判官盧質承製授文禮成德留後。» ‖ Zizhi tongjian 271 (okundu): «趙王方焚香受菉，二人斷其首而出，因焚府第。軍校張友順帥眾詣德明第，請為留後，德明複姓名曰張文禮，盡滅王氏之族» · Xue Juzheng vd., Jiu Wudai shi (974), juan 54 «Wang Rong» (鎔復奉唐朝正朔，稱天祐七年…遣大將王德明率三十七都從莊宗征伐) — zh.wikisource.org/wiki/舊五代史/卷54 (okundu)", "gun": "921 (Tianyou 18), 1. ay (ay ilk günü; ganzhi yok)", "kesinlik": "ay", "ic_not": "Tianyou 18 (921) 1. ay: ay ilk günü seçildi (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 921-02-11); tam gün kaynakta yok. Künye t=0921-01-01 ise 0921-02-11’e (ya da öldürme günü bulunursa) düzeltilmeli.", "sinir_id": [], "kunye_disi": true, "odak_yer": ["Taiyuan"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Komutan Zhang Wenli ve Wang Deming’in askerleri Zhao Prensi Wang Rong’u öldürüp Wang ailesini kırdı; Zhang Wenli Jin Kralı Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi. Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu.» ‖ «Zhang Wenli Zhao Prensi Wang Rong’u öldürüp Zhenzhou’yu ele geçirdi» (m-003476, kronoloji_cok_dogu_500_1281.js, 0921-02-11 · 921 (Tianyou 18), 1. ay (ay ilk günü)) metni: «Zhao ordusunda komutan Zhang Wenli (Wang Deming) Wang Rong’u saray ormanında gece öldürüp Wang ailesini kırdı, kendini Zhenzhou vekil valisi ilan etti ve Jin’e \"yetki ver\" diye başvurdu. Jin ona önce vali payesi verdi. Zhao Prensliği sona erdi.» notu: Tianyou 18 (921) 1. ay: ay ilk günü seçildi (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 921-02-11); tam gün kaynakta yok. Künye t=0921-01-01 ise 0921-02-11’e (ya da öldürme günü bulunursa) düzeltilmeli. / Çin ay-güneş takvimi → Jülyen: Tianyou 18 1. ay ilk günü = 921-02-11 (Gregoryen 921-02-16). ‖ «Zhao (Wang Rong, 趙) sona erdi» (m-021275, devletler.js, 0921-01-01) notu: (yalnız yılı biliniyor)" },
  { "kimlik": "m-003493", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Taiyuan sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Beş Hanedan))»", "toprak": true, "t": "0923-05-13", "devlet": "sonraki-tang-5hanedan", "taraflar": ["sonraki-tang-5hanedan", "tang-jin-shatuo-prensligi"], "b": "Li Cunxu imparator ilan etti: Sonraki Tang kuruldu", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Pekin (Hanbalık) · Zhengding · Taiyuan · Weizhou (Daming)", "yer_id": "Pekin (Hanbalık)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "ic_not_ham_d": "Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Pekin (Hanbalık) sahibi tang-jin-shatuo-prensligi → sonraki-tang-5hanedan) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Zhengding sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Bes Hanedan)) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Taiyuan sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Bes Hanedan))", "d": "Jin Kralı Li Cunxu Weizhou’da kendini imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. Pekin, Zhengding ve Taiyuan böylece Jin’den Sonraki Tang’a geçti.", "kaynak": "Xin Wudai shi, juan 5 «Tang benji» (zh.wikisource.org/wiki/新五代史/卷05; okundu): «同光元年…夏四月己巳，皇帝即位，大赦，改元，國號唐。…以魏州為東京，太原為西京，鎮州為北都。»", "gun": "923 (Tongguang 1), 4. ay, ganzhi 己巳 (Jülyen 923-05-13)", "kesinlik": "gun", "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 4. ay 己巳 = 923-05-13 (Gregoryen 923-05-18).", "sinir_id": [], "odak_yer": ["Luoyang"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Pekin (Hanbalık) sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu.» ‖ önceki başlık: «Pekin (Hanbalık): Li Cunxu imparator ilan edip Sonraki Tang’ı kurdu» ‖ «Li Cunxu imparator ilan etti: Sonraki Tang kuruldu» (m-003494, kronoloji_cok_dogu_500_1281.js, 0923-05-13 · 923 (Tongguang 1), 4. ay, ganzhi 己巳 (Jülyen 923-05-13)) metni: «Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu.» notu: Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 4. ay 己巳 = 923-05-13 (Gregoryen 923-05-18)." },
  { "kimlik":"m-003497", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «nan’daki toprakları Sonraki Tang’a geçti. (Luoyang sahibi Sonraki Liang (Beş Hanedan) → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Xi'an (Chang'an) yerleşiminin sahibi Sonraki Liang iken Sonraki Tang oldu.»","toprak":true, 
   "t": "0923-11-19",
@@ -1045,31 +920,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Shouguo 2 (1116) 5. ay: ay ilk günü (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 1116-06-12); gün yok. Gao Yongchang’ın kısa \"Büyük Yuan\" rejimi (Şubat–Haziran 1116) Liao’ya yazıldı — BEYANLI YAKLAŞIKLIK.",
   "sinir_id": []
  },
- { "kimlik":"m-003547","toprak":true, 
-  "t": "0928-01-01",
-  "devlet": "da-tianxing",
-  "taraflar": [
-   "da-tianxing"
-  ],
-  "b": "Zhao Shanzheng Da Tianxing'i kurdu; Dali Da Tianxing başkenti oldu",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Dali",
-  "yer_id": "Dali",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Dali (Yangjümie) Dachanghe'den Zhao Shanzheng'in Da Tianxing devletine geçti.",
-  "kaynak": "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」 · Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」",
-  "gun": "Tiancheng 3. yıl (928); gün yok",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "Önceki sahip (da-changhe, 902-928) bu kümenin dışında; Dali'nin 902-928 dilimi başka kümede."
- },
+ { "kimlik": "m-003547", "toprak": true, "t": "0928-01-01", "devlet": "da-tianxing", "taraflar": ["da-tianxing", "da-changhe", "nanzhao"], "b": "Zhao Shanzheng Da Tianxing'i kurdu; Dali Da Tianxing başkenti oldu", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Dali", "yer_id": "Dali", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Dachanghe (Da Changhe) hanedanının son hükümdarı Zheng Long'u öldüren Yang Ganzhen, kendi adamı Zhao Shanzheng'i tahta çıkardı; Zheng ailesinin 927'deki sonunun ardından 928'de Da Tianxing devleti kuruldu. Dali (Yangjümie) ve yöresi Dachanghe'den Da Tianxing'e geçti. Zhao'nun hükümdarlığı yaklaşık on ay sürdü.", "kaynak": "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」 · Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」 · Theobald, chinaknowledge.de «Nanzhao» (okundu): «The Zheng family ruled until 927 and was then replaced by 趙善政 (r. 928-929), ruler of Da Tianxing 大天興, who was again followed by Yang Ganzhen 楊干真 (r. 930-937)…»", "gun": "Tiancheng 3. yıl (928); gün yok", "kesinlik": "yil", "sinir_id": [], "ic_not": "Önceki sahip (da-changhe, 902-928) bu kümenin dışında; Dali'nin 902-928 dilimi başka kümede.", "odak_yer": ["Dali"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Dali (Yangjümie) Dachanghe'den Zhao Shanzheng'in Da Tianxing devletine geçti.» ‖ «Zhao Shanzheng Dali'de Da Tianxing devletini ilan etti» (m-003552, kronoloji_cok_dogu_500_1281.js, 0928-01-01 · Sonraki Tang Mingzong Tiancheng 3. yıl (928); gün yok) metni: «Dachanghe hanedanının son hükümdarı Zheng Long'u öldüren Yang Ganzhen, kendi adamı Zhao Shanzheng'i tahta çıkardı ve devlet adı Da Tianxing oldu. Hükümdarlık yaklaşık on ay sürdü.» notu: Yıl: 滇載記/讀史方輿紀要/萬曆雲南通志üçü Tiancheng 3 (928) der; 萬曆雲南通志 ayrıca Tiancheng 1 (926)'da Zheng Long'un öldürülüp Zhao'nun dikildiğini söyler (devlet adı 3. yılda). Kaynaklar Ming-Qing derlemesidir. ‖ «Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu» (m-003551, kronoloji_cok_dogu_500_1281.js, 0928-01-01 · 927/928) metni: «Da Changhe 927’de Zheng ailesinin sonuyla yıkıldı; 928’de Zhao Shanzheng Da Tianxing devletini kurdu (Yang Ganzhen’in desteğiyle). Dali yöresi Da Tianxing’e geçti.» notu: ÇELİŞKİ: aynı kaynak tabloda Da Changhe için 903–927, Da Tianxing için 928–929; başka derlemeler (Vikipedi aynası) 927/928 farkını ve Yang Ganzhen’in rolünü farklı verir. Seçim: künye t=0928-01-01 (girdi) korundu. ‖ «Zhao Shanzheng Da Tianxing devletini ilan etti» (m-021312, devletler.js, 0928-01-01) ‖ «Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu; Da Changhe sona erdi» (m-021314, devletler.js, 0928-01-01)" },
  { "kimlik":"m-003557","toprak":true, 
   "t": "0929-01-01",
   "devlet": "da-yining",
@@ -1145,32 +996,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK: Meng Zhixiang Chengdu'a 926-02 (同光四年正月戊辰) vali olarak girdi (Xin Wudai 64) ve 933'te «Shu Kralı» olarak atandı (四年二月癸亥); imparatorluk ilanı resmi bağımsızlık günü sayıldı.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 己巳 → Jülyen 0934-03-16 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0934-03-21; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003630","toprak":true, 
-  "t": "0937-01-01",
-  "devlet": "dali-kralligi",
-  "taraflar": [
-   "dali-kralligi",
-   "da-yining"
-  ],
-  "b": "Duan Siping Dali Krallığı'nı kurdu; Dali yeni krallığın başkenti oldu",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Dali",
-  "yer_id": "Dali",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Duan Siping Yang Ganzhen'i yenip Dali'de krallığını ilan etti.",
-  "kaynak": "Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」 · Dian lüe (Siku quanshu), juan 7 (zh.wikisource.org/wiki/滇畧_(四庫全書本)/卷07, okundu): 「三年趙善政僣號大天興國干貞尋廢之自立僣號大義寧國　後晉天福元年通海節度使段思平討楊干貞干貞走死　二年段思平自立僣號大理國居羊苴咩城」",
-  "gun": "Tianfu 2. yıl (937); gün yok",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "Üç ayrı kaynak yılı 937 verir (滇略, 讀史方輿紀要); süre çelişkisi künyede."
- },
+ { "kimlik": "m-003630", "toprak": true, "t": "0937-01-01", "devlet": "dali-kralligi", "taraflar": ["dali-kralligi", "da-yining"], "b": "Duan Siping Dali Krallığı'nı kurdu; Dali yeni krallığın başkenti oldu", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Dali", "yer_id": "Dali", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Duan Siping Yang Ganzhen'i yenip ortadan kaldırdı, Dali'yi (Yangjümie) başkent yaptı; Zhao ve Yang hanedanları toplam dokuz yıl (928-937) ayakta kalmıştı.", "kaynak": "Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」 · Dian lüe (Siku quanshu), juan 7 (zh.wikisource.org/wiki/滇畧_(四庫全書本)/卷07, okundu): 「三年趙善政僣號大天興國干貞尋廢之自立僣號大義寧國　後晉天福元年通海節度使段思平討楊干貞干貞走死　二年段思平自立僣號大理國居羊苴咩城」 · Yang 2009", "gun": "Tianfu 2. yıl (937); gün yok", "kesinlik": "yil", "sinir_id": [], "ic_not": "Üç ayrı kaynak yılı 937 verir (滇略, 讀史方輿紀要); süre çelişkisi künyede.", "odak_yer": ["Dali"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Duan Siping Yang Ganzhen'i yenip Dali'de krallığını ilan etti.» ‖ «Duan Siping Dali Krallığı'nı kurdu; Da Yining sona erdi» (m-003633, kronoloji_cok_dogu_500_1281.js, 0937-01-01 · Sonraki Jin Tianfu 2. yıl (937); gün yok) metni: «Duan Siping Yang Ganzhen'i ortadan kaldırıp Dali'yi (Yangjümie) başkent yaptı; Zhao ve Yang hanedanları toplam dokuz yıl (928-937) ayakta kalmıştı.» notu: Dali künyesinin kuruluş maddesi (937-01-01) ile aynı olay; burada Da Yining'in sonu. ‖ «Duan Siping Dali Krallığı'nı kurdu» (m-021362, devletler.js, 0937-01-01) ‖ «Duan Siping Yang Ganzhen'i yendi; Da Yining sona erdi, Dali Krallığı kuruldu» (m-021364, devletler.js, 0937-01-01)" },
  { "kimlik":"m-003640", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ının tahtı bırakmasının ardından Xu Gao (Li Bian) Jinling'de imparator ilan edilip ülke adını Tang koydu; Jinling Güney Tang başkenti oldu. ‖ Yangzhou yerleşiminin sahibi Yang Wu iken Güney Tang oldu.»","toprak":true, 
   "t": "0937-11-10",
   "devlet": "guney-tang",
@@ -2468,31 +2294,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Aralık ilk yılı alındı."
  },
- { "kimlik":"m-002168","toprak":true, 
-  "t": "0644-01-01",
-  "devlet": "melayu-jambi",
-  "taraflar": [
-   "melayu-jambi"
-  ],
-  "b": "Jambi: Malayu (Mo-lo-yu) ilk Çin elçiliğiyle sahneye çıkıyor (644-45)",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Jambi",
-  "yer_id": "Jambi",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Yeni Tang tarihi 644-45'te Mo-lo-yu'nun ilk elçiliğini anar; Malayu doğu Sumatra'da Jambi merkezlidir.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-7: «In 644-45 ... the New History of the T'ang mentions the first embassy of Mo-lo-yu.»",
-  "gun": "644-45 aralığı; ilk yıl",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "Aralık ilk yılı alındı; kaynakta 'merkezi Jambi' ifadesi."
- },
+ { "kimlik": "m-002168", "toprak": true, "t": "0644-01-01", "devlet": "melayu-jambi", "taraflar": ["melayu-jambi"], "b": "Jambi: Malayu (Mo-lo-yu) ilk Çin elçiliğiyle sahneye çıkıyor (644-45)", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Jambi", "yer_id": "Jambi", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Yeni Tang tarihi 644-45'te Mo-lo-yu'nun ilk elçiliğini anar; Malayu doğu Sumatra'da Jambi merkezlidir.", "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-7: «In 644-45 ... the New History of the T'ang mentions the first embassy of Mo-lo-yu.»", "gun": "644-45 aralığı; ilk yıl", "kesinlik": "yil", "sinir_id": [], "ic_not": "Aralık ilk yılı alındı; kaynakta 'merkezi Jambi' ifadesi.", "odak_yer": ["Jambi"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Mo-lo-yu (Malayu) Çin'e ilk elçilik (644-45)» (m-020586, devletler.js, 0644-01-01)" },
  { "kimlik":"m-002966", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «' der. Halin'in sonraki sahibi kaynaklarda yoktur. ‖ 832'de Nanzhao Pyu başkenti Halin'i yağmalayıp 3000 Pyu'yu götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der — Prome'nin sonraki sahibi 1044 öncesi kaynakta yoktur.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz | DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin « başkenti Halin'i yağmalayıp 3000 esiri Yunnanfu'ya götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der. ‖ 832'de Nanzhao Pyu başkenti Halin'i yağmalayıp 3000 Pyu'yu götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der.»", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Halin: Nanzhao başkenti yağmaladı, 3000 Pyu esir alındı (832); sahip kaynaklardan kaybolur»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz",
   "t": "0832-01-01",
   "devlet": "__BOSLUK__",
@@ -3887,33 +3689,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": []
  },
  { "kimlik": "m-006915", "toprak": true, "t": "1236-01-01", "devlet": "mogol-imparatorlugu", "taraflar": ["mogol-imparatorlugu", "idil-bulgar"], "b": "Batu Han İdil Bulgar ülkesini yakıp yıktı: Bulgar Moğol idaresine geçti", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Bulgar", "yer_id": "Bulgar (Bolgar)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "1223'te Kalka dönüşü Moğol ordusunu yenen İdil Bulgarlarından intikam almak isteyen Batu Han uzun bir hazırlıktan sonra 1236'da ülkeye saldırdı. Başta Bulgar şehri olmak üzere bütün şehirler yakılıp yıkıldı, halkın çoğu öldürüldü; Bulgarlar sonradan Altın Orda'ya tâbi olarak toparlandı.", "kaynak": "TDV İslâm Ansiklopedisi, Nuri Yüce, \"Bulgar\" md., 1992, https://islamansiklopedisi.org.tr/bulgar («Nitekim Batu Han’ın emriyle Moğollar uzun bir hazırlıktan sonra 1236’da Bulgarlar’a saldırdılar ve bütün şehirlerini yakıp yıktılar, halkı da kılıçtan geçirdiler.») · TDV — 'İDİL BULGAR HANLIĞI' — https://islamansiklopedisi.org.tr/idil-bulgar-hanligi — alıntı: 'Batu Han bu yenilginin intikamını almak için 1236’da İdil Bulgarları’nın üzerine sefere çıkarak ülkeyi baştan başa yakıp yıktı.' · TDV — 'BULGAR' — https://islamansiklopedisi.org.tr/bulgar", "gun": "yıl", "kesinlik": "yil", "sinir_id": [], "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV Bulgar + Özkan, Akademik Tarih ve Düşünce Dergisi 12/3 (2025) s. 285-305: 1236 da Moğollar İdil-Bulgar topraklarında, aynı yıl fetih.", "kisiler": "Batu Han", "odak_yer": ["Bulgar (Bolgar)"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Batu Han'ın emriyle Moğollar uzun hazırlıktan sonra 1236'da Bulgarlar'a saldırdı, bütün şehirlerini yakıp yıktı; Bulgarlar Altın Orda'ya tâbi toparlandı.» ‖ «Batu Han İdil Bulgar ülkesini yakıp yıktı; Bulgar şehri yağmalandı» (m-006917, kronoloji_cok_once1281_avrupa.js, 1236-01-01 · 1236 (TDV yalnız yıl verir; EU '1237–8' der)) metni: «1223'te Kalka dönüşü Moğol ordusunu yenen İdil Bulgarlarından intikam almak için Batu Han uzun bir hazırlıktan sonra ülkeye saldırdı. Başta Bulgar şehri olmak üzere bütün şehirler yakılıp yıkıldı, halkın çoğu öldürüldü.» notu: ⚠️ Künyenin kendi kronolojisinde 1236 'yikilis' satırı var; olay dosyalarında (kronoloji_cok_once1281_iran.js) 1236 maddesi YOK — mükerrer değil ama koordinatör denetlesin. ÇELİŞKİ: EU 'Tatars' — 'Batu subdued the Volga Bulgars in 1237–8'. / ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV: İDİL BULGAR HANLIĞI + Paşaoğlu, Karadeniz Araştırmaları Enstitüsü Dergisi 9/18 (2023) s.141 ve Ayçiçek (2019) dn.24, 1236'da Batu Han Bulgar'ı yakıp yıktı. ‖ «Batu Han İdil Bulgar ülkesini yakıp yıktı» (m-023181, devletler.js, 1236-01-01)" },
- { "kimlik":"m-007271","toprak":true, 
-  "t": "1258-01-01",
-  "devlet": "delhi-sultanligi",
-  "taraflar": [
-   "delhi-sultanligi",
-   "parihara-gwalior"
-  ],
-  "b": "Balaban Gwalior'u fethedip Malik Nusrâteddin'e verdi (1258)",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Gvalyar (Gwalior)",
-  "yer_id": "Gvalyar (Gwalior)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "kuyruk2b"
-  ],
-  "d": "Balaban 1258'de Gwalior'u aldı ve Malik Nusrâteddin'i başına atadı; aynı yıl Şîr Hân Kol ve Gwalior vilayetlerine nakledildi.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kachchhapaghatas»: «Balban conquered Gwalior in A.D. 1258 and placed Malik Nusrat-ud-din in charge of it.» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Mamluk Sultans of Delhi»: «in A.D. 1258, Balban transferred Sher Khan to the interior provinces of Kol and Gwalior from the frontier area of Bhatinda» | Kaynaklar ayrışıyor: M5 başka yerde Balban'ın 1251 seferinin «temporary capture of Narwar and Gwalior» ile sonuçlandığını ve Jajapella kayıtlarında bu yerlerin 1298'e dek «uninterruptedly» anıldığını söyler; 1258 Delhi valiliği (Sher Khan'ın Gwalior'a atanması) iki ayrı yerde teyitli olduğu için alındı. 1281 mevcut zincir başı delhi-sultanligi.", "ic_not_kaynak":"(ic_not)",
-  "kesinlik": "yil",
-  "gun": "1258-01-01",
-  "ic_not": "Kaynak 1251 seferinde de geçici bir alış anar; 1258 iki ayrı yerde teyitli. | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: M5 başka yerde Balban'ın 1251 seferinin «temporary capture of Narwar and Gwalior» ile sonuçlandığını ve Jajapella kayıtlarında bu yerlerin 1298'e dek «uninterruptedly» anıldığını söyler; 1258 Delhi valiliği (Sher Khan'ın Gwalior'a atanması) iki ayrı yerde teyitli olduğu için alındı. 1281 mevcut zincir başı delhi-sultanligi.",
-  "sinir_id": []
- },
+ { "kimlik": "m-007271", "toprak": true, "t": "1258-01-01", "devlet": "delhi-sultanligi", "taraflar": ["delhi-sultanligi", "parihara-gwalior"], "b": "Balaban Gwalior'u fethedip Malik Nusrâteddin'e verdi (1258)", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Gvalyar (Gwalior)", "yer_id": "Gvalyar (Gwalior)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "kuyruk2b"], "d": "Balaban 1258'de Gwalior'u aldı ve Malik Nusrâteddin'i başına atadı; aynı yıl Şîr Hân Kol ve Gwalior vilayetlerine nakledildi.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kachchhapaghatas»: «Balban conquered Gwalior in A.D. 1258 and placed Malik Nusrat-ud-din in charge of it.» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Mamluk Sultans of Delhi»: «in A.D. 1258, Balban transferred Sher Khan to the interior provinces of Kol and Gwalior from the frontier area of Bhatinda» | Kaynaklar ayrışıyor: M5 başka yerde Balban'ın 1251 seferinin «temporary capture of Narwar and Gwalior» ile sonuçlandığını ve Jajapella kayıtlarında bu yerlerin 1298'e dek «uninterruptedly» anıldığını söyler; 1258 Delhi valiliği (Sher Khan'ın Gwalior'a atanması) iki ayrı yerde teyitli olduğu için alındı. 1281 mevcut zincir başı delhi-sultanligi.", "ic_not_kaynak": "(ic_not)", "kesinlik": "yil", "gun": "1258-01-01", "ic_not": "Kaynak 1251 seferinde de geçici bir alış anar; 1258 iki ayrı yerde teyitli. | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: M5 başka yerde Balban'ın 1251 seferinin «temporary capture of Narwar and Gwalior» ile sonuçlandığını ve Jajapella kayıtlarında bu yerlerin 1298'e dek «uninterruptedly» anıldığını söyler; 1258 Delhi valiliği (Sher Khan'ın Gwalior'a atanması) iki ayrı yerde teyitli olduğu için alındı. 1281 mevcut zincir başı delhi-sultanligi.", "sinir_id": [], "odak_yer": ["Gvalyar"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Balaban Gwalior'u fethetti» (m-023299, devletler.js, 1258-01-01)" },
  { "kimlik":"m-002194","toprak":true, 
   "t": "0647-01-01",
   "devlet": "harsha",
@@ -4066,33 +3842,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil). | [01.01.2027: kaynak alanından taşınan çalışma notu] Ayudha hanedanı atlasta künyesiz → kunye_yeni.js `ayudha-kannauj` önerisi (boya gerekli). BEYAN: f=783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil); Vatsaraja'nın (Pratihara) ve Dharmapala'nın (Pala) vasal/tâbi kılma girişimleri M4'te anlatılır, Kannauj tahtı Ayudha elinde kaldı (puppet). t=815 Nagabhata II.",
   "sinir_id": []
  },
- { "kimlik":"m-004980","toprak":true, 
-  "t": "1090-01-01",
-  "devlet": "gahadavala",
-  "taraflar": [
-   "gahadavala",
-   "rashtrakuta-kannauj"
-  ],
-  "b": "Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı (1090)",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Kannauc",
-  "yer_id": "Kannauc",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "kuyruk2b"
-  ],
-  "d": "Chandradeva Kannauj'u Raştrakûta Gopala'dan alıp Banaras'ı ikinci başkent yaptı; yazıtları 1090-1100 arasını kapsar.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «The inscriptions of Chandradeva, the dates of which range from A.D. 1090 to 1100, prove that he was in possession of Kanauj, Banaras, and Ayodhya.» | TDV İslâm Ansiklopedisi, «Hindistan», https://islamansiklopedisi.org.tr/hindistan (22.10.2026'da okundu): «Gahadavalalar (Kannevc, 1090-1193)» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «after conquering Delhi and Ajmer from the Chahamanas, advanced with a large army against Jayachandra in A.D. 1193» | Kaynaklar ayrışıyor: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı.", "ic_not_kaynak":"(ic_not)",
-  "kesinlik": "yil",
-  "gun": "1090-01-01",
-  "ic_not": "Yıl hassasiyeti: yazıtların ilk yılı; gün yok. | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı.",
-  "sinir_id": []
- },
+ { "kimlik": "m-004980", "toprak": true, "t": "1090-01-01", "devlet": "gahadavala", "taraflar": ["gahadavala", "rashtrakuta-kannauj"], "b": "Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı (1090)", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Kannauc", "yer_id": "Kannauc", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "kuyruk2b"], "d": "Chandradeva Kannauj'u Raştrakûta Gopala'dan alıp Banaras'ı ikinci başkent yaptı; yazıtları 1090-1100 arasını kapsar.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «The inscriptions of Chandradeva, the dates of which range from A.D. 1090 to 1100, prove that he was in possession of Kanauj, Banaras, and Ayodhya.» | TDV İslâm Ansiklopedisi, «Hindistan», https://islamansiklopedisi.org.tr/hindistan (22.10.2026'da okundu): «Gahadavalalar (Kannevc, 1090-1193)» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «after conquering Delhi and Ajmer from the Chahamanas, advanced with a large army against Jayachandra in A.D. 1193» | Kaynaklar ayrışıyor: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı. · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «seized the throne of Kanauj from the Rashtrakuta ruler Gopala»", "ic_not_kaynak": "(ic_not)", "kesinlik": "yil", "gun": "1090-01-01", "ic_not": "Yıl hassasiyeti: yazıtların ilk yılı; gün yok. | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı.", "sinir_id": [], "odak_yer": ["Kannauc"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı» (m-022217, devletler.js, 1090-01-01)" },
  { "kimlik":"m-006230","toprak":true, 
   "t": "1193-01-01",
   "devlet": "gurlu",
@@ -5868,30 +5618,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yil"
  },
  { "kimlik": "m-004094", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ¦ BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ¦ BEYAN: ay (Ekim) TDV Fergana'dan; gün yok.", "toprak": true, "t": "0999-10-23", "devlet": "karahanli", "taraflar": ["karahanli", "samani"], "b": "Fergana Karahanlılar'ın eline geçti (Andican, Hokand); idare merkezi Özkent'e taşındı", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Endican · Andican · Hokand · Kâsân (Guishan)", "yer_id": "Andican", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "İlig Han Nasr Ekim 999'da Buhara'yı zaptedip Sâmânî Hükümdarı Abdülmelik'i Özkent'e sürdükten sonra Fergana Karahanlılar'ın eline geçti ve idare merkezi Özkent'e taşındı.", "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «İlig Han Nasr’ın Ekim 999’da Buhara’yı zaptederek Sâmânî Hükümdarı Abdülmelik’i Özkent’e sürmesinden sonra Fergana Karahanlılar’ın eline geçti ve idare merkezi Özkent’e taşındı.» | TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «İlig Han Nasr’ın Ekim 999’da Buhara’yı zaptederek Sâmânî Hükümdarı Abdülmelik’i Özkent’e sürmesinden sonra Fergana Karahanlılar’ın eline geçti ve idare merkezi Özkent’e taşındı.» | TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Karahanlılar» md., https://islamansiklopedisi.org.tr/karahanlilar: «997’de Buhara üzerine yürüyen, ancak başarılı olamayan İlig Han Nasr iki yıl sonra hiçbir mukavemetle karşılaşmadan Sâmânî başşehri Buhara’yı zaptetti (389/999).» · TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «İlig Han Nasr’ın Ekim 999’da Buhara’yı zaptederek …» | Açıklama: ay (Ekim) TDV Fergana'dan; gün yok.", "sinir_id": [], "kesinlik": "ay", "odak_yer": ["Buhara"], "ic_not_ikiz": "İKİZ-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Endican Karahanlılar (bölünme öncesi birleşik devlet) egemenliğine geçti: İlig Han Nasr Buhara'yı aldı; Fergana Karahanlılar'ın eline geçti. ‖ Hokand Karahanlılar (bölünme öncesi birleşik devlet) egemenliğine geçti: İlig Han Nasr Buhara'yı aldı; Fergana Karahanlılar'ın eline geçti. ‖ Buhara Karahanlılar (bölünme öncesi birleşik devlet) egemenliğine geçti: İlig Han Nasr Buhara'yı aldı, Sâmânî egemenliği sona erdi.» ‖ «İlig Han Nasr Buhara'yı aldı, Fergana Karahanlılar'ın eline geçti» (m-004095, kronoloji_cok_dogu_500_1281.js, 0999-10-01 · Ekim 999 (gün yok)) notu: TDV Karahanlılar md.: Buhara 389 (999) alındı; ay (Ekim) TDV Fergana'dan; gün yok, ayın ilk günü alındı. || 16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: çift teyit + gün düzeltmesi: TDV «fergana» \"Ekim 999\" (k1) + Barthold (k2) 23 Ekim 999 Pazartesi (Jülyen). Kayıttaki 0999-10-01 \"ayın ilk günü\" yer tutucudur ve kuralen senkronu bozar (\"ay verilmiş ama gün alınmamış\"); gün artık biliniyor. Fergana'nın Karahanlı eline geçişi Barthold'ta ayrıca tarihlenmedi. Konvansiyon: hicrî yıl, kaynağın mîlâdî yılıyla kesiştirildi; 1582 öncesi gün Jülyen yazılır (Barthold günleri Jülyen hâliyle verir: 23 Ekim 999 Jülyen Pazartesi, hicrî tablo ile tutarlı). k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: V. V. Barthold, Turkestan Down to the Mongol Invasion, 3. baskı (C. E. Bosworth ek bölümüyle), E. J. W. Gibb Memorial N.S. V, Luzac, London 1968, Ch. II «Central Asia down to the twelfth century» ve «Chronological Summary of Events» (s. 520-526); tam metin: https://archive.org/details/barthold-1968-turkestan-down-to-the-mongol-invasion (djvu.txt okundu) — Ch. II: \"On Monday, October 23, 999, the ilak occupied Bukhara... Abd-al-Malik and all the other members of the dynasty were dispatched to Uzgand, whither the ilak himself returned\"] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 0999-10-01 → 0999-10-23 (Barthold Ch. II); gun alanı güncellensin. | İKİZ-0101 gün kararı 01.01.2027: TDV Fergana yalnız «Ekim 999» der ve devri Buhara'nın alınışına bağlar; gün Buhara'dan (23 Ekim 999: Barthold, Turkestan, böl. II; Duman 2013). Buhara'nın alınışı m-004098'dedir, başlık Fergana'ya daraltıldı; önceki başlık: «İlig Han Nasr Buhara'yı aldı; Fergana Karahanlılar'ın eline geçti»", "gun": "Ekim 999" },
- { "kimlik":"m-002202", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ¦ BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).","toprak":true, 
-  "t": "0649-01-01",
-  "devlet": "bati-gokturk",
-  "taraflar": [
-   "bati-gokturk",
-   "fergana-dayuan"
-  ],
-  "b": "Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü; topraklar Göktürklere geçti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Endican · Andican · Hokand",
-  "yer_id": "Andican",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Endican Batı Göktürk Kağanlığı egemenliğine geçti: Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü; topraklar Göktürklere geçti. ‖ Hokand Batı Göktürk Kağanlığı egemenliğine geçti: Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü; topraklar Göktürklere geçti.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Hükümdarın kardeşi ülkenin küçük bir bölgesinde bir süre daha hüküm sürdüyse de toprakların hemen hepsi Göktürkler’in eline geçti.» | TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Hükümdarın kardeşi ülkenin küçük bir bölgesinde bir süre daha hüküm sürdüyse de toprakların hemen hepsi Göktürkler’in eline geçti.» | TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).",
-  "sinir_id": [],
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-002202", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ¦ BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).", "toprak": true, "t": "0649-01-01", "devlet": "bati-gokturk", "taraflar": ["bati-gokturk", "fergana-dayuan"], "b": "Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü; topraklar Göktürklere geçti", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Endican · Andican · Hokand · Kâsân (Guishan)", "yer_id": "Andican", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Endican Batı Göktürk Kağanlığı egemenliğine geçti: III. yüzyıldan beri ülkeyi yöneten hanedanın son hükümdarı 649'da Göktürklerle savaşta öldü; kardeşi küçük bir bölgede bir süre daha hüküm sürdü, toprakların hemen hepsi Göktürklerin eline geçti. ‖ Hokand Batı Göktürk Kağanlığı egemenliğine geçti: Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü; topraklar Göktürklere geçti.", "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Hükümdarın kardeşi ülkenin küçük bir bölgesinde bir süre daha hüküm sürdüyse de toprakların hemen hepsi Göktürkler’in eline geçti.» | TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Hükümdarın kardeşi ülkenin küçük bir bölgesinde bir süre daha hüküm sürdüyse de toprakların hemen hepsi Göktürkler’in eline geçti.» | TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). · TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «III. yüzyıldan itibaren aralıksız bir şekilde ülkeyi yöneten hânedanın son hükümdarı 649 yılında Göktürkler’le yapılan bir savaşta öldürüldü. Hükümdarın kardeşi ülkenin küçük bir bölgesinde bir süre daha hüküm sürdüyse de toprakların hemen hepsi Göktürkler’in eline geçti.» · TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «hânedanın son hükümdarı 649 yılında Göktürkler’le yapılan bir savaşta öldürüldü»", "sinir_id": [], "kesinlik": "yil", "odak_yer": ["Fergana"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Endican Batı Göktürk Kağanlığı egemenliğine geçti: Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü; topraklar Göktürklere geçti. ‖ Hokand Batı Göktürk Kağanlığı egemenliğine geçti: Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü; topraklar Göktürklere geçti.» ‖ «Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü» (m-002205, kronoloji_cok_dogu_500_1281.js, 0649-01-01 · 649) ‖ «Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü» (m-020596, devletler.js, 0649-01-01 · 0649-01-01)" },
  { "kimlik":"m-002239", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYAN: Çin hâkimiyetinin sonu TDV Fergana'da verilmez; 0751 TDV Taşkent'in Talas yılıdır (Çin yenilgisi, TDV: «Türkler Araplar’ın desteğiyle Çinliler’i mağlûp ettiler»); «Türk hükümdarı yönetimi» tarihsiz. ¦ BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ¦ BEYAN: Çin hâkimiyetinin sonu TDV Fergana'da verilmez; 0751 TDV Taşkent'in Talas yılıdır (Çin yenilgisi, TDV: «Türkler Araplar’ın desteğiyle Çinliler’i mağlûp ettiler»); «Türk hükümdarı yönetimi» tarihsiz. ¦ BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).","toprak":true, 
   "t": "0658-01-01",
   "devlet": "tang",
@@ -5940,32 +5667,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002172","toprak":true, 
-  "t": "0644-11-05",
-  "devlet": "tang",
-  "taraflar": [
-   "tang",
-   "yanqi-karashahr"
-  ],
-  "b": "Tang Anxi koruyucusu Guo Xiaoke Yanqi’yi yıkıp kralı Tuqizhi’yi esir aldı",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Karaşar (Yanqi)",
-  "yer_id": "Karaşar (Yanqi)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Karaşar (Yanqi) 0644-11-05 civarında Tang egemenliğine geçti: Anxi koruyucusu Guo Xiaoke Yanqi kentini baskınla alıp kral Tuqizhi’yi esir etti ve Tang sarayına gönderdi; Yanqi bağımsız krallık olarak sona erdi.",
-  "kaynak": "Jiu Tang shu juan 3 «Taizong ji xia» (Wikisource 舊唐書/卷3), https://zh.wikisource.org/wiki/舊唐書/卷3: «貞觀十八年 … 冬十月辛丑朔，日有蝕之。甲辰，初置太子司議郎官員。甲寅，幸洛陽宮。安西都護郭孝恪帥師滅焉耆，執其王突騎支送行在所。十一月壬寅，車駕至洛陽宮。» | Jiu Tang shu juan 198 «Xirong» (Wikisource 舊唐書/卷198), https://zh.wikisource.org/wiki/舊唐書/卷198: «孝恪倍道兼行，夜至城下，潛遣將士浮水而渡。至曉，一時攀堞，鼓角齊震，城中大擾。孝恪縱兵擊之，虜其王突騎支» | Yaklaşık: atlasın «Karaşar (Yanqi)» noktası (42.06 K, 86.57 D) Yanqi’nin başkenti Yuanqu’yu (Han shu 96: «焉耆國，王治員渠城»; Wei shu 102: «都員渠城，白山南七十里») temsil eder; ikinci koordinat tanığı alınmadı, özdeşlik beyanlı.",
-  "ic_not": "Gün YOK: Jiu Tang 3 olayı Zhenguan 18’in 10. ayı (辛丑朔) girdisinde, 甲寅’den sonra ve 11. aydan önce anar; ay hassasiyeti, ayın ilk günü alındı. Jülyen çevirisi: 貞觀十八年十月辛丑朔 = Jülyen 0644-11-05 (Gregoryen 0644-11-08; 日有蝕之 kaydı o günkü 644 Kasım tutulmasıyla uyumludur); 甲寅 = Jülyen 0644-11-18 — olay girdisi 甲寅’den sonra olduğundan gerçek gün 11-18’den sonra olabilir, ±30 gün içinde kalır. Girdi (bozkir raporu) t=0648 idi; kaynak (JT3) 644 verir — atlas düzelir. | [01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: atlasın «Karaşar (Yanqi)» noktası (42.06 K, 86.57 D) Yanqi’nin başkenti Yuanqu’yu (Han shu 96: «焉耆國，王治員渠城»; Wei shu 102: «都員渠城，白山南七十里») temsil eder; ikinci koordinat tanığı alınmadı, özdeşlik beyanlı.",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀十八年(644) 十月 ayı başı (辛丑朔) → Jülyen 0644-11-05 (Gregoryen 0644-11-08); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py: `ay 644 10` ve `644 10 辛丑`), ±1 gün; Jülyen kalır (1582 öncesi).",
-  "sinir_id": [],
-  "kesinlik": "ay"
- },
+ { "kimlik": "m-002172", "toprak": true, "t": "0644-11-05", "devlet": "tang", "taraflar": ["tang", "yanqi-karashahr"], "b": "Tang Anxi koruyucusu Guo Xiaoke Yanqi’yi yıkıp kralı Tuqizhi’yi esir aldı", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Karaşar (Yanqi)", "yer_id": "Karaşar (Yanqi)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Karaşar (Yanqi) 0644-11-05 civarında Tang egemenliğine geçti: Anxi koruyucusu Guo Xiaoke Yanqi kentini baskınla alıp kral Tuqizhi’yi esir etti ve Tang sarayına gönderdi; Yanqi bağımsız krallık olarak sona erdi.", "kaynak": "Jiu Tang shu juan 3 «Taizong ji xia» (Wikisource 舊唐書/卷3), https://zh.wikisource.org/wiki/舊唐書/卷3: «貞觀十八年 … 冬十月辛丑朔，日有蝕之。甲辰，初置太子司議郎官員。甲寅，幸洛陽宮。安西都護郭孝恪帥師滅焉耆，執其王突騎支送行在所。十一月壬寅，車駕至洛陽宮。» | Jiu Tang shu juan 198 «Xirong» (Wikisource 舊唐書/卷198), https://zh.wikisource.org/wiki/舊唐書/卷198: «孝恪倍道兼行，夜至城下，潛遣將士浮水而渡。至曉，一時攀堞，鼓角齊震，城中大擾。孝恪縱兵擊之，虜其王突騎支» | Yaklaşık: atlasın «Karaşar (Yanqi)» noktası (42.06 K, 86.57 D) Yanqi’nin başkenti Yuanqu’yu (Han shu 96: «焉耆國，王治員渠城»; Wei shu 102: «都員渠城，白山南七十里») temsil eder; ikinci koordinat tanığı alınmadı, özdeşlik beyanlı. · Jiu Tang shu juan 3 «Taizong ji xia» (Wikisource 舊唐書/卷3), https://zh.wikisource.org/wiki/舊唐書/卷3: «安西都護郭孝恪帥師滅焉耆，執其王突騎支送行在所。»", "ic_not": "Gün YOK: Jiu Tang 3 olayı Zhenguan 18’in 10. ayı (辛丑朔) girdisinde, 甲寅’den sonra ve 11. aydan önce anar; ay hassasiyeti, ayın ilk günü alındı. Jülyen çevirisi: 貞觀十八年十月辛丑朔 = Jülyen 0644-11-05 (Gregoryen 0644-11-08; 日有蝕之 kaydı o günkü 644 Kasım tutulmasıyla uyumludur); 甲寅 = Jülyen 0644-11-18 — olay girdisi 甲寅’den sonra olduğundan gerçek gün 11-18’den sonra olabilir, ±30 gün içinde kalır. Girdi (bozkir raporu) t=0648 idi; kaynak (JT3) 644 verir — atlas düzelir. | [01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: atlasın «Karaşar (Yanqi)» noktası (42.06 K, 86.57 D) Yanqi’nin başkenti Yuanqu’yu (Han shu 96: «焉耆國，王治員渠城»; Wei shu 102: «都員渠城，白山南七十里») temsil eder; ikinci koordinat tanığı alınmadı, özdeşlik beyanlı.", "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀十八年(644) 十月 ayı başı (辛丑朔) → Jülyen 0644-11-05 (Gregoryen 0644-11-08); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py: `ay 644 10` ve `644 10 辛丑`), ±1 gün; Jülyen kalır (1582 öncesi).", "sinir_id": [], "kesinlik": "ay", "odak_yer": ["Karaşar"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Guo Xiaoke Yanqi’yi yıkıp kral Tuqizhi’yi esir aldı» (m-020588, devletler.js, 0644-11-05)" },
  { "kimlik":"m-001677", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: TDV iç çelişkisi: ifrikiye 535, sefakus 533; berberiler 534 (esas alındı) ¦ ABİ MERKEZ: Kartaca — bağ: TDV berberiler «Bizans Kuzey Afrikası’nın idarî merkezi Kartaca idi»; BEYANLI YAKLAŞIKLIK: bu yerleşimin kendi sahibi için ayrı kaynak bulunamadı, İfrîkıye geneli zincire bağlandı","toprak":true, 
   "t": "0534-01-01",
   "devlet": "bizans",
@@ -6327,31 +6029,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Gün Ağlebî devlet merkezinin düşüşünün günüdür (18 Mart 909, Jülyen); Sefâkus’un tam el değiştirme günü kaynakta yok → kesinlik gün ama devir günü başkentin düşüşüne bağlanmıştır | [01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: Gün Ağlebî devlet merkezinin düşüşünün günüdür (18 Mart 909, Jülyen); Sefâkus’un tam el değiştirme günü kaynakta yok → kesinlik gün ama devir günü başkentin düşüşüne bağlanmıştır ¦ İÇ NOT: Gün 03-18 Ağlebî başkentinin düşüşüne bağlı alt sınırdır (TDV aglebiler 18 Mart 909); Kafsa’nın el değiştirme günü TDV’de yok → kesinlik yıl ¦ İÇ NOT: Gün 03-18 başkentin düşüşüne bağlı alt sınır; Trablus’un devir yılı TDV’de yok → yıl ¦ ABİ MERKEZ: Kayrevan (İfrîkıye merkezi) — bağ: TDV kafsa «Hassân, Kafsa’yı İfrîkıye’nin üç bölgesinden birinin merkezi haline getirdi»; BEYANLI YAKLAŞIKLIK: bu yerleşimin kendi sahibi için ayrı kaynak bulunamadı, Kayrevan zincirine bağlandı ¦ İÇ NOT: Gün başkentin düşüşüne bağlı; Kâbis’in tam el değiştirme günü kaynakta yok ¦ ABİ MERKEZ: Kayrevan/Rakkâde"
  },
- { "kimlik":"m-003453","toprak":true, 
-  "t": "0918-06-14",
-  "devlet": "zawila-hattabiler",
-  "taraflar": [
-   "zawila-hattabiler"
-  ],
-  "b": "Zevîle: İbn Hattâb el-Hevvârî Fizan’ın hâkimi oldu, Zevîle’ye yerleşti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Zevîle (Zawila)",
-  "yer_id": "Zevîle (Zawila)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Fizan bölgesi 306’da (918) Berberîler’den İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti; bu aile ticaret merkezi Zevîle’ye yerleşti.",
-  "kaynak": "TDV İslâm Ansiklopedisi «FİZAN» (https://islamansiklopedisi.org.tr/fizan) — okundu: «Bölge 306 (918) yılında Berberîler’den İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti» · «Bu aile bir ticaret merkezi olan Zevîle’ye yerleşti ve XII. yüzyıl başlarına kadar burada hüküm sürdü»",
-  "gun": "918 (yıl)",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "AH 306 (918-06-14 … 919-06-02) ∩ 918 → 0918-06-14 alt sınır || ic_not_takvim: Hicrî 306 yılı (Jülyen 0918-06-14 … 0919-06-02; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 918 → kesişimin ilk günü 0918-06-14; gün KAYNAKTA YOK, alt sınırdır | [01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: AH 306 (918-06-14 … 919-06-02) ∩ 918 → 0918-06-14 alt sınır"
- },
+ { "kimlik": "m-003453", "toprak": true, "t": "0918-06-14", "devlet": "zawila-hattabiler", "taraflar": ["zawila-hattabiler"], "b": "Zevîle: İbn Hattâb el-Hevvârî Fizan’ın hâkimi oldu, Zevîle’ye yerleşti", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Zevîle (Zawila)", "yer_id": "Zevîle (Zawila)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Fizan bölgesi 306’da (918) Berberîler’den İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti; bu aile ticaret merkezi Zevîle’ye yerleşti.", "kaynak": "TDV İslâm Ansiklopedisi «FİZAN» (https://islamansiklopedisi.org.tr/fizan) — okundu: «Bölge 306 (918) yılında Berberîler’den İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti» · «Bu aile bir ticaret merkezi olan Zevîle’ye yerleşti ve XII. yüzyıl başlarına kadar burada hüküm sürdü»", "gun": "918 (yıl)", "kesinlik": "yil", "sinir_id": [], "ic_not": "AH 306 (918-06-14 … 919-06-02) ∩ 918 → 0918-06-14 alt sınır || ic_not_takvim: Hicrî 306 yılı (Jülyen 0918-06-14 … 0919-06-02; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 918 → kesişimin ilk günü 0918-06-14; gün KAYNAKTA YOK, alt sınırdır | [01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: AH 306 (918-06-14 … 919-06-02) ∩ 918 → 0918-06-14 alt sınır", "odak_yer": ["Zevîle"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Fizan, İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti; aile Zevîle’ye yerleşti» (m-021263, devletler.js, 0918-06-14)" },
  { "kimlik":"m-003757","toprak":true, 
   "t": "0955-01-01",
   "devlet": "endulus-emevi",
@@ -6744,32 +6422,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "ic_not_takvim: Hicrî 584 yılı (Jülyen 1188-03-02 … 1189-02-18; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 1188 → kesişimin ilk günü 1188-03-02; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-006181","toprak":true, 
-  "t": "1190-01-01",
-  "devlet": "eyyubi",
-  "taraflar": [
-   "eyyubi",
-   "zawila-hattabiler"
-  ],
-  "b": "Zevîle: Eyyûbî kumandanı Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Zevîle (Zawila)",
-  "yer_id": "Zevîle (Zawila)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Mısır’dan gelen Eyyûbî kumandanlarından Şerefeddin Karakuş 1190’da Benî Hattâb hâkimiyetine son verdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi «FİZAN» (https://islamansiklopedisi.org.tr/fizan) — okundu: «1190’da Mısır’dan gelen Eyyûbî kumandanlarından Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi»",
-  "gun": "1190 (yıl)",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "TDV iç çelişkisi: aynı madde Hattâbîler’in «XII. yüzyıl başlarına kadar» hüküm sürdüğünü de söyler; açık yıl veren cümle (1190) esas alındı; girdi taslağı t=1172 (Vikipedi; kaynaksız) kullanılmadı | [01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: TDV iç çelişkisi: aynı madde Hattâbîler’in «XII. yüzyıl başlarına kadar» hüküm sürdüğünü de söyler; açık yıl veren cümle (1190) esas alındı; girdi taslağı t=1172 (Vikipedi; kaynaksız) kullanılmadı"
- },
+ { "kimlik": "m-006181", "toprak": true, "t": "1190-01-01", "devlet": "eyyubi", "taraflar": ["eyyubi", "zawila-hattabiler"], "b": "Zevîle: Eyyûbî kumandanı Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Zevîle (Zawila)", "yer_id": "Zevîle (Zawila)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Mısır’dan gelen Eyyûbî kumandanlarından Şerefeddin Karakuş 1190’da Benî Hattâb hâkimiyetine son verdi.", "kaynak": "TDV İslâm Ansiklopedisi «FİZAN» (https://islamansiklopedisi.org.tr/fizan) — okundu: «1190’da Mısır’dan gelen Eyyûbî kumandanlarından Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi»", "gun": "1190 (yıl)", "kesinlik": "yil", "sinir_id": [], "ic_not": "TDV iç çelişkisi: aynı madde Hattâbîler’in «XII. yüzyıl başlarına kadar» hüküm sürdüğünü de söyler; açık yıl veren cümle (1190) esas alındı; girdi taslağı t=1172 (Vikipedi; kaynaksız) kullanılmadı | [01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: TDV iç çelişkisi: aynı madde Hattâbîler’in «XII. yüzyıl başlarına kadar» hüküm sürdüğünü de söyler; açık yıl veren cümle (1190) esas alındı; girdi taslağı t=1172 (Vikipedi; kaynaksız) kullanılmadı", "odak_yer": ["Zevîle (Zawila)"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Eyyûbî kumandanı Şerefeddin Karakuş Benî Hattâb hâkimiyetine son verdi» (m-022875, devletler.js, 1190-01-01)" },
  { "kimlik":"m-006782","toprak":true, 
   "t": "1228-01-01",
   "devlet": "hafsi",
@@ -10443,29 +10096,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «Sind: The Sumras»: \"domination of the Saffarids (A.D. 872-903) in Sind and the rise of two separate States, namely, Multan and Mansurah, after the fall of that dynasty\" | TDV İslâm Ansiklopedisi, «Mültan» maddesi, https://islamansiklopedisi.org.tr/multan (22.10.2026'da okundu), «Mültan»: \"375 (985) yılında şehri gören Muhammed b. Ahmed el-Makdisî, buraya İsmâilîler’in hâkim bulunduğunu\" | TDV İslâm Ansiklopedisi, «Mültan» maddesi, https://islamansiklopedisi.org.tr/multan (22.10.2026'da okundu), «Mültan»: \"Gazneli Mahmud Mültan’ı yedi günlük bir muhasaradan sonra zaptetti (396/1006)\" | başlangıç 903, Saffârî idaresinin sonu (yıl); bitiş 396/1006, hicrî ve milâdî yılın ortak ilk günü 1 Ocak 1006. Kaynaklar ayrışıyor: Majumdar VI 1010, TDV 396/1006 + yeniden zaptlar 1008/1010: TDV esas.",
   "sinir_id": []
  },
- { "kimlik":"m-005284", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] f=1114 bağımsızlık (yazıt); 1218-1281 sürekliliği için tanık YOK: BEYANLI SÜREKLİLİK. Ratanpur'un 1079'dan itibaren ikinci başkent oluşu: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"It was probably during his reign that Ratanpur was made the second capital of his family\"", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Ratanpur: Kalachuri Hanedanı — Ratnapura (Ratanpur) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Ratanpur Kalaçurileri 1114'te bağımsız oldu.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
-  "t": "1114-01-01",
-  "devlet": "kalacuri-ratnapura",
-  "taraflar": [
-   "kalacuri-ratnapura"
-  ],
-  "ic_not_ham_b":"Ratanpur: kalacuri-ratnapura egemenliği başladı", "b": "Ratanpur: Kalaçuriler bağımsız oldu",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Ratanpur",
-  "yer_id": "Ratanpur",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "zincir-basi"
-  ],
-  
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"in A.D. 1114, became independent during the latter part of Yasahkarna\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"He reigned at least up to A.D. 1218, but nothing definitely is known of his successor\" | Ratanpur'un 1079'dan itibaren ikinci başkent oluşu: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"It was probably during his reign that Ratanpur was made the second capital of his family\"", "ic_not_kaynak":"(künye t=null)",
-  "sinir_id": []
- },
+ { "kimlik": "m-005284", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] f=1114 bağımsızlık (yazıt); 1218-1281 sürekliliği için tanık YOK: BEYANLI SÜREKLİLİK. Ratanpur'un 1079'dan itibaren ikinci başkent oluşu: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"It was probably during his reign that Ratanpur was made the second capital of his family\"", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Ratanpur: Kalachuri Hanedanı — Ratnapura (Ratanpur) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Jajalladeva I 1114 tarihli yazıt bıraktı ve Tripuri Kalachurilerinin gücünün Yasahkarna'nın saltanatının son döneminde azalması üzerine bağımsız oldu; Chakrakota Naga reisi Somesvara'yı tutsak aldı, Suvarnapura (Sonpur) şefi Bhujavala'yı yendi.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»", "toprak": true, "t": "1114-01-01", "devlet": "kalacuri-ratnapura", "taraflar": ["kalacuri-ratnapura", "kalacuri-tripuri"], "ic_not_ham_b": "Ratanpur: kalacuri-ratnapura egemenliği başladı", "b": "Ratanpur: I. Jajalladeva Tripuri Kalaçurilerinden bağımsız oldu", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Ratanpur", "yer_id": "Ratanpur", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "zincir-basi", "konu-siyasi"], "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"in A.D. 1114, became independent during the latter part of Yasahkarna\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"He reigned at least up to A.D. 1218, but nothing definitely is known of his successor\" | Ratanpur'un 1079'dan itibaren ikinci başkent oluşu: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"It was probably during his reign that Ratanpur was made the second capital of his family\" · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur» (s. 64-65)", "ic_not_kaynak": "(künye t=null)", "sinir_id": [], "odak_yer": ["Tripuri"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Ratanpur Kalaçurileri 1114'te bağımsız oldu.» ‖ önceki başlık: «Ratanpur: Kalaçuriler bağımsız oldu» ‖ «I. Jajalladeva Tripuri Kalachurilerinden bağımsız oldu (1114 tarihli yazıt)» (m-005286, kronoloji_cok_dogu_500_1281.js, 1114-01-01 · 1114 (yazıt)) notu: BEYANLI YAKLAŞIKLIK: bağımsızlık yılı yazıt tarihinden alındı (Majumdar: \"latter part of Yasahkarna's reign\"). ‖ «Kalachuri Hanedanı — Ratnapura (Ratanpur) kuruldu / ilk kaynaklı tanık» (m-022379, devletler.js, 1114-01-01) notu: (yalnız yılı biliniyor)" },
  { "kimlik":"m-004328", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: Sonârgâon'a özgü Varman tanığı yok; Varmanlar 'Doğu Bengal'e egemen' ve başkentleri Vikramapura — Majumdar V Sonargaon'u Narayanganj bölgesinde bir pargana olarak anar. f=1026 'ikinci çeyrek' için çeyrek başı (YÜZYIL). ¦ BEYANLI YAKLAŞIKLIK: Dakka'ya özgü Varman tanığı yok; Vikramapura'nın (Munshiganj) ≈30 km kuzeyindeki Doğu Bengal toprağı. f=1026 'ikinci çeyrek' çeyrek başı (YÜZYIL).", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Sonârgâon: Varman Hanedanı (Vikramapura, Doğu Bengal) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Varmanlar XI. yüzyılın ikinci çeyreğinde Doğu Bengal'de başa geçti; başkentleri Vikramapura'ydı. Sonârgâon'un onlara bağlandığı yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1026-01-01",
   "devlet": "varman-vanga",
@@ -10535,29 +10166,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Chūzan Seikan (1650) ja.wikisource.org/wiki/琉球國中山世鑑/卷一 ve /卷二 (okundu): «南宋淳熈十四年丁未舜天御即位» (1187); «大元延祐元年甲寅玉城王子御即位» (1314). Yaklaşık: Urasoe'nin 1187'de Ryukyu başkenti olduğu yalnız XVII. yy. kroniğine dayanır; 1260 (Eiso) öncesi hanedan tarihselliği tartışmalıdır. Urasoe'nin ilk tarihli tanığı ayrı (mevcut kur: 1322) | Chūzan Seikan (1650) ja.wikisource.org/wiki/琉球國中山世鑑/卷二 (okundu): «此時ヨリ世衰ヘ政廢シテ朝覲會同ノ禮モ日ニ衰ヘ» · «國別レテ為三中山王山南王山北王トソ申ケル» (Tamagusuku'nun 1314'te tahta çıkışından sonra ülkenin üçe ayrılışı; yıl verilmez, hükümdarlık süresi 23 yıl) | Yaklaşık: 1314-1322 arası aynı hükümdarlık (Tamagusuku) sürer; aksi hâlde 1314-1322 hayalet devlet olur.", "ic_not_kaynak":"(künye önerisi RAPOR.md) | sanzan künyesi f=1322 kaynaksızdır (Chūzan Seikan ayrılış yılını vermez). Çözüm: dilim 1187→1322 tek parça yazıldı | ryukyu-shunten-eiso künye t=1314 → 1322 GENİŞLETİLMELİ",
   "sinir_id": []
  },
- { "kimlik":"m-001944", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BOŞLUK BEYANI: sahip sui-xia-dou-jiande (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"sui-xia-dou-jiande\" geri yazılır)", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Leshou: Xia (Dou Jiande, 夏) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Dou Jiande 617'nin ilk ayında Leshou'da bir sunak kurup kendini Changle kralı ilan etti; şehri başkent yaptı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
-  "t": "0617-02-10",
-  "devlet": "sui-xia-dou-jiande",
-  "taraflar": [
-   "sui-xia-dou-jiande"
-  ],
-  "ic_not_ham_b":"Leshou: sui-xia-dou-jiande egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Leshou: Dou Jiande kendini kral ilan etti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Leshou (Xianxian)",
-  "yer_id": "Leshou (Xianxian)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "zincir-basi"
-  ],
-  
-  "kaynak": "Jiu Tang shu juan 54: «十三年正月，築壇場於河間樂壽界中，自稱長樂王 … 始都樂壽，號曰金城宮，自是郡縣多下之» (Leshou Dou Jiande'nin başkenti) — https://zh.wikisource.org/wiki/舊唐書/卷54",
-  "sinir_id": []
- },
+ { "kimlik": "m-001944", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BOŞLUK BEYANI: sahip sui-xia-dou-jiande (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"sui-xia-dou-jiande\" geri yazılır)", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Leshou: Xia (Dou Jiande, 夏) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Hebei'deki isyancı lider Dou Jiande 617'nin ilk ayında Hejian'ın Leshou bölgesinde bir sunak kurup kendini Changle kralı ilan etti ve görev dağılımı yaptı; Leshou'yu \"Jincheng Sarayı\" adıyla başkent yaptı. Bundan sonra çevre ilçeler çoğunlukla ona geçti.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»", "toprak": true, "t": "0617-02-10", "devlet": "sui-xia-dou-jiande", "taraflar": ["sui-xia-dou-jiande"], "ic_not_ham_b": "Leshou: sui-xia-dou-jiande egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Leshou: Dou Jiande kendini kral ilan etti", "tur": "toprak-kazanc", "onem": 3, "dunya": 2, "kapsam": "dis", "yer": "Leshou (Xianxian) · Leshou (Hejian)", "yer_id": "Leshou (Xianxian)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "zincir-basi", "konu-siyasi"], "kaynak": "Jiu Tang shu juan 54: «十三年正月，築壇場於河間樂壽界中，自稱長樂王 … 始都樂壽，號曰金城宮，自是郡縣多下之» (Leshou Dou Jiande'nin başkenti) — https://zh.wikisource.org/wiki/舊唐書/卷54 · Liu Xu vd., Jiu Tang shu (945), juan 54 «Dou Jiande»: «十三年正月，築壇場於河間樂壽界中，自稱長樂王，年號丁丑，署置官屬 … 始都樂壽，號曰金城宮，自是郡縣多下之» — https://zh.wikisource.org/wiki/舊唐書/卷54 · Jiu Tang shu juan 54 — okundu", "sinir_id": [], "odak_yer": ["Leshou"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Dou Jiande 617'nin ilk ayında Leshou'da bir sunak kurup kendini Changle kralı ilan etti; şehri başkent yaptı.» ‖ «Dou Jiande Leshou yakınında sunak kurup \"Changle Kralı\" oldu» (m-001945, kronoloji_cok_dogu_500_1281.js, 0617-02-10 · 大業十三年正月 (gün yok)) metni: «Hebei'deki isyancı lider Dou Jiande, Hejian'ın Leshou bölgesinde sunak kurup kendine \"Changle Kralı\" dedi ve görev dağılımı yaptı; Leshou'yu \"Jincheng Sarayı\" adıyla başkent yaptı. Kaynağa göre bundan sonra çevre ilçeler çoğunlukla ona geçti.» notu: Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. Ay hassasiyeti: Çin 1. ayının başı. ‖ «Dou Jiande Leshou yakınında \"Changle Kralı\" oldu» (m-020485, devletler.js, 0617-02-10)" },
  { "kimlik":"m-001883", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BOŞLUK BEYANI: sahip dvaravati (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"dvaravati\" geri yazılır)", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Nakhon Pathom: dvaravati egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Dvaravati'nin bilinen en eski başkenti Nakhon Pathom'dur; burada yaklaşık 600 yılına ait bir Mon yazıtı bulundu.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0600-01-01",
   "devlet": "dvaravati",
