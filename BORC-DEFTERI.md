@@ -4572,3 +4572,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-373 (01.01.2027, HAVVA, harita gezisi): m-028235 (Hindistan Ulusal Kongresi, 1885): 1 Ocak yer tutucu görünüyor, asıl gün Aralık sonu olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-374 (01.01.2027, HAVVA, harita gezisi): m-039058 (Kanpur, 1857): "Gwalior yenilgisiyle isyan fiilen bitti" cümlesi başka bir tarihe ait olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-375 (01.01.2027, HAVVA, harita gezisi): manipur künyesi: 1891'den sonra İngiliz himayesi için etiket yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-376 (01.01.2027, HAVVA, harita gezisi): Tilimsân 1372-1552: veride kesintisiz Zeyyânî; maddelerdeki 1511 İspanyol ve 1517 Oruç Reis alışları haritada yok. Hangisi doğru? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-377 (01.01.2027, HAVVA, harita gezisi): m-026932 (Fizan, 1811): veri 1577'den beri Osmanlı, künye sultanlığı 1812'ye dek sürdürüyor; tâbilik mi, doğrudan idare mi? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-378 (01.01.2027, HAVVA, harita gezisi): Fizan'ın Osmanlı'ya geçişi: 1551, 1574 ve 1577 maddeleri üç ayrı biçimde anlatıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-379 (01.01.2027, HAVVA, harita gezisi): m-039570 (Oran, 1708): madde 1 Ocak, veri ve m-013142 20 Ocak. Dış kaynak denenmedi.
