@@ -28,7 +28,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Ebu Hureyre (Abu Hureyra): başlar",
   "ic_not_ham_gun":"MÖ 11220 (ALT SINIR; yerlesim-suresi MÖ 11220–10750)", "gun": "MÖ 11220 (en erken olası tarih)",
   "yer": "Tell Abu Hureyra",
-  "d": "Firat vadisinde Epipaleolitik av-toplayici koyu; ardindan kesintili Neolitik (PPNB) yerlesme 2A (~7760-7440) ve 2B (~7400-7100 MO).",
+  "d": "Fırat vadisinde Epipaleolitik av-toplayıcı köyü; ardından kesintili Neolitik (PPNB) yerleşme 2A (~7760-7440) ve 2B (~7400-7100 MÖ).",
   "kaynak": "Benz M. (ed.) exoriente PPND, Abu Hureyra sayfasi (Moore 2000 kazi dizisi kalibre 14C ozeti) · https://exoriente.org/associated_projects/ppnd_site.php?s=2",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -70,7 +70,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Ayn Gazal (‘Ain Ghazal): sona erer",
   "ic_not_ham_gun":"MÖ 6700 (ALT SINIR; donem-toplami MÖ 6700–6600)", "gun": "MÖ 6700 (en erken olası tarih)",
   "yer": "‘Ayn Ghazāl",
-  "d": "Ürdün'de Orta-Gec PPNB'den PPNC'ye buyuk Neolitik yerlesme; ~7600-7500'de kisa kesinti iddiasi AMS ile (7607-7531 cal BCE) sorgulanmis.",
+  "d": "Ürdün'de Orta-Geç PPNB'den PPNC'ye büyük Neolitik yerleşme; ~7600-7500'de kısa kesinti iddiası AMS ile (7607-7531 cal BCE) sorgulanmış.",
   "kaynak": "Benz M. (ed.) exoriente PPND, 'Ain Ghazal sayfasi · https://exoriente.org/associated_projects/ppnd_site.php?s=10",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -106,7 +106,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "PPNC (Son PPNB) — Güney Levant: başlar",
   "ic_not_ham_gun":"MÖ 6750 (ALT SINIR; donem-toplami MÖ 6750–6400)", "gun": "MÖ 6750 (en erken olası tarih)",
   "yer": "Final PPNB / PPNC",
-  "d": "Guney Levant'ta Son PPNB (PPNC) ~8,700-8,350 cal BP; ardindan Ceramikli Neolitik 8,350-7,450 cal BP.",
+  "d": "Güney Levant'ta Son PPNB (PPNC) ~8,700-8,350 cal BP; ardından Seramikli Neolitik 8,350-7,450 cal BP.",
   "kaynak": "Meier JS, Goring-Morris AN, Munro ND 2016, PLoS One 11(11):e0166573, Tablo 1 (Guney Levant, +-50-100 yil; cal BP->MO: BP-1950) · https://pmc.ncbi.nlm.nih.gov/articles/PMC5130218/",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -127,7 +127,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Ebu Hureyre (Abu Hureyra): sona erer",
   "gun": "MÖ 7100 civarı",
   "yer": "Tell Abu Hureyra",
-  "d": "Firat vadisinde Epipaleolitik av-toplayici koyu; ardindan kesintili Neolitik (PPNB) yerlesme 2A (~7760-7440) ve 2B (~7400-7100 MO).",
+  "d": "Fırat vadisinde Epipaleolitik av-toplayıcı köyü; ardından kesintili Neolitik (PPNB) yerleşme 2A (~7760-7440) ve 2B (~7400-7100 MÖ).",
   "kaynak": "Benz M. (ed.) exoriente PPND, Abu Hureyra sayfasi · https://exoriente.org/associated_projects/ppnd_site.php?s=2",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -142,7 +142,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Çayönü Tepesi: sona erer",
   "ic_not_ham_gun":"MÖ 7140 (ALT SINIR; donem-toplami MÖ 7140–6820)", "gun": "MÖ 7140 (en erken olası tarih)",
   "yer": "Çayönü Tepesi",
-  "d": "Aseramik Neolitik: yuvarlak yapi, izgara, kanalli, kaldirimli, hucreli ve genis-oda evreleri; en son Erken Neolitik tabaka ~7140-6820.",
+  "d": "Aseramik Neolitik: yuvarlak yapı, ızgara, kanallı, kaldırımlı, hücreli ve geniş-oda evreleri; en son Erken Neolitik tabaka ~7140-6820.",
   "kaynak": "Benz M. (ed.) exoriente PPND, Çayönü sayfasi · https://exoriente.org/associated_projects/ppnd_site.php?s=14",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -199,7 +199,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Mureybet: sona erer",
   "gun": "MÖ 7950 civarı",
   "yer": "Tell Mureybet (Mureybit)",
-  "d": "Orta Firat'ta Natufiyen sonu - Hiyamiyen - Mureybetien - erken/orta PPNB'ye uzanan yerlesme dizisi; Hiyamiyen tanim yeri.",
+  "d": "Orta Fırat'ta Natufiyen sonu - Hiyamiyen - Mureybetien - erken/orta PPNB'ye uzanan yerleşme dizisi; Hiyamiyen tanım yeri.",
   "kaynak": "Benz M. (ed.) exoriente PPND, Mureybet sayfasi · https://exoriente.org/associated_projects/ppnd_site.php?s=44",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -214,7 +214,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Aşıklı Höyük: başlar",
   "ic_not_ham_gun":"MÖ 8400 (ALT SINIR; yerlesim-suresi MÖ 8400–7350)", "gun": "MÖ 8400 (en erken olası tarih)",
   "yer": "Aşıklı Höyük",
-  "d": "Kapadokya'da Orta Anadolu'nun en eski yerlesik koylerinden; yerel koyun-keci evcillestirme ~8400 MO'dan.",
+  "d": "Kapadokya'da Orta Anadolu'nun en eski yerleşik köylerinden; yerel koyun-keçi evcilleştirme ~8400 MÖ'den.",
   "kaynak": "Stiner MC, Munro ND, Buitenhuis H, Duru G, Özbaşaran M. 2022, PNAS 119(4):e2110930119, doi 10.1073/pnas.2110930119 (Seviye aralikları Stiner vd. 2014 PNAS 111'e atifla) · https://pmc.ncbi.nlm.nih.gov/articles/PMC8795544/",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -235,7 +235,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Ayn Gazal (‘Ain Ghazal): başlar",
   "ic_not_ham_gun":"MÖ 8400 (ALT SINIR; donem-toplami MÖ 8400–8000)", "gun": "MÖ 8400 (en erken olası tarih)",
   "yer": "‘Ayn Ghazāl",
-  "d": "Ürdün'de Orta-Gec PPNB'den PPNC'ye buyuk Neolitik yerlesme; ~7600-7500'de kisa kesinti iddiasi AMS ile (7607-7531 cal BCE) sorgulanmis.",
+  "d": "Ürdün'de Orta-Geç PPNB'den PPNC'ye büyük Neolitik yerleşme; ~7600-7500'de kısa kesinti iddiası AMS ile (7607-7531 cal BCE) sorgulanmış.",
   "kaynak": "Benz M. (ed.) exoriente PPND, 'Ain Ghazal sayfasi (Rollefson vd. 1985/1992; Zielhofer vd. 2012) · https://exoriente.org/associated_projects/ppnd_site.php?s=10",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -277,7 +277,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Cerf el-Ahmer (Jerf el Ahmar): sona erer",
   "gun": "MÖ 8610 civarı",
   "yer": "Jerf el-Ahmar",
-  "d": "Orta Firat'ta PPNA koyu: topluluk binalari EA 47 (Faz 1), EA 7 (Faz 2), EA 30/EA 53 (Faz 3, 8800-8610 MO).",
+  "d": "Orta Fırat'ta PPNA köyü: topluluk binaları EA 47 (Faz 1), EA 7 (Faz 2), EA 30/EA 53 (Faz 3, 8800-8610 MÖ).",
   "kaynak": "Benz M. (ed.) exoriente PPND, Jerf el Ahmar sayfasi · https://exoriente.org/associated_projects/ppnd_site.php?s=35",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -292,7 +292,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Çayönü Tepesi: başlar",
   "ic_not_ham_gun":"MÖ 8630 (ALT SINIR; donem-toplami MÖ 8630–8245)", "gun": "MÖ 8630 (en erken olası tarih)",
   "yer": "Çayönü Tepesi",
-  "d": "Aseramik Neolitik: yuvarlak yapi, izgara, kanalli, kaldirimli, hucreli ve genis-oda evreleri; en son Erken Neolitik tabaka ~7140-6820.",
+  "d": "Aseramik Neolitik: yuvarlak yapı, ızgara, kanallı, kaldırımlı, hücreli ve geniş-oda evreleri; en son Erken Neolitik tabaka ~7140-6820.",
   "kaynak": "Benz M. (ed.) exoriente PPND, Çayönü sayfasi (Erim-Özdoğan 2011) · https://exoriente.org/associated_projects/ppnd_site.php?s=14",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -328,7 +328,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "PPNB (Çömlekten Önceki Neolitik B) — Güney Levant: başlar",
   "ic_not_ham_gun":"MÖ 8650 (ALT SINIR; donem-toplami MÖ 8650–6750)", "gun": "MÖ 8650 (en erken olası tarih)",
   "yer": "Pre-Pottery Neolithic B",
-  "d": "Guney Levant PPNB: Erken 10,600-10,000; Orta 10,000-9,500; Gec 9,500-8,700 cal BP.",
+  "d": "Güney Levant PPNB: Erken 10,600-10,000; Orta 10,000-9,500; Geç 9,500-8,700 cal BP.",
   "kaynak": "Meier JS, Goring-Morris AN, Munro ND 2016, PLoS One 11(11):e0166573, Tablo 1 (Guney Levant, +-50-100 yil; cal BP->MO: BP-1950) · https://pmc.ncbi.nlm.nih.gov/articles/PMC5130218/",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -349,7 +349,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Cerf el-Ahmer (Jerf el Ahmar): başlar",
   "ic_not_ham_gun":"MÖ 9450 (ALT SINIR; donem-toplami MÖ 9450–9240)", "gun": "MÖ 9450 (en erken olası tarih)",
   "yer": "Jerf el-Ahmar",
-  "d": "Orta Firat'ta PPNA koyu: topluluk binalari EA 47 (Faz 1), EA 7 (Faz 2), EA 30/EA 53 (Faz 3, 8800-8610 MO).",
+  "d": "Orta Fırat'ta PPNA köyü: topluluk binaları EA 47 (Faz 1), EA 7 (Faz 2), EA 30/EA 53 (Faz 3, 8800-8610 MÖ).",
   "kaynak": "Benz M. (ed.) exoriente PPND, Jerf el Ahmar sayfasi (Stordeur & Abbès 2002; Stordeur & Evin 2008) · https://exoriente.org/associated_projects/ppnd_site.php?s=35",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -370,7 +370,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "Hallan Çemi: başlar",
   "ic_not_ham_gun":"MÖ 9660 (ALT SINIR; yerlesim-suresi MÖ 9660–9320)", "gun": "MÖ 9660 (en erken olası tarih)",
   "yer": "Hallan Çemi Tepesi",
-  "d": "Dicle kolu havzasinda yil boyu iskanli erken Holosen avci-toplayici koyu; kalibrasyon platosu nedeniyle ana yerlesme araligi uzatilmis.",
+  "d": "Dicle kolu havzasında yıl boyu iskânlı erken Holosen avcı-toplayıcı köyü; kalibrasyon platosu nedeniyle ana yerleşme aralığı uzatılmış.",
   "kaynak": "Benz M. (ed.) exoriente PPND, Hallan Çemi sayfasi (Rosenberg & Redding 2000; Higham vd. 2007) · https://exoriente.org/associated_projects/ppnd_site.php?s=26",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -391,7 +391,7 @@ window.OLAYLAR_ARKEOLOJI_LEVANT_ANADOLU = [
   "b": "PPNA (Çömlekten Önceki Neolitik A) — Güney Levant: başlar",
   "ic_not_ham_gun":"MÖ 9700 (ALT SINIR; donem-toplami MÖ 9700–8650)", "gun": "MÖ 9700 (en erken olası tarih)",
   "yer": "Pre-Pottery Neolithic A",
-  "d": "Guney Levant'ta erken yerlesik/tarim oncesi koyler (Eriha vb.).",
+  "d": "Güney Levant'ta erken yerleşik/tarım öncesi köyler (Eriha vb.).",
   "kaynak": "Meier JS, Goring-Morris AN, Munro ND 2016, PLoS One 11(11):e0166573, Tablo 1 (Guney Levant, +-50-100 yil; cal BP->MO: BP-1950) · https://pmc.ncbi.nlm.nih.gov/articles/PMC5130218/",
   "kesinlik": "yuzyil",
   "etiket": [

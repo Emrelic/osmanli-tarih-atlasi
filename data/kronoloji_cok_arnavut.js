@@ -66,7 +66,7 @@ window.KRONOLOJI_COK_ARNAVUT = [
   d:"1457 seferinde Arnavutluk'a giren kalabalık Osmanlı ordusunun karargâhı, Tumenişi dağı yakınındaki Albulena'da İskender Bey'in kuvvetlerince baskına uğradı. Zafer direnişin itibarını Berat yenilgisinden sonra yeniden yükseltti.",
   kaynak:"TDV `iskender-bey`: 'Onun 1457'de büyük kuvvetlerle giriştiği seferde İskender Bey'in kuvvetleri, Tumenişi dağı yanında Albulena'da Türk ordugâhına bir baskın yaptılar.'" },
 
-{ kimlik:"m-009817","toprak":true,  t:"1460-01-01", b:"İskender Bey Osmanlı ile barış yaptı ve vergiyi kabul etti", tur:"antlasma",
+{ kimlik:"m-009817","ic_not":"TOPRAK1-0101: E27: vergi ve sefere katılma anlatılıyor, sahip değişmiyor.","toprak":false,  t:"1460-01-01", b:"İskender Bey Osmanlı ile barış yaptı ve vergiyi kabul etti", tur:"antlasma",
   onem:3, dunya:1, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
   yer_id:"", odak_yer:"Akçahisar", devlet:"arnavutluk-iskenderbey", gun:"1460 (TDV yalnız yıl verir)",
   d:"Sırbistan'ın ve Mora'nın düşüşüyle yalnız kalan İskender Bey, papanın itirazına rağmen padişaha boyun eğdi; her yıl saraya belli miktar vergi göndermeyi ve seferlere katılmayı kabul etti. Barış kısa ömürlü oldu: Anlaşmaya uyulmadığı gerekçesiyle akınlar kısa sürede yeniden başladı.",

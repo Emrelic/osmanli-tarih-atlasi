@@ -423,11 +423,11 @@ window.KRONOLOJI_ARABISTAN = [
   kaynak:"TDV İslâm Ansiklopedisi, «halid-beni-halid» (islamansiklopedisi.org.tr/halid-beni-halid) [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Lahsa" },
 
 
-{ taraflar: ["benihalid", "misir-kavalali"], kimlik:"m-014819","toprak":true,  t:"1818-01-01", b:"İbrâhim Paşa'nın Vehhâbî seferinin ardından emirlik geçici olarak yeniden kuruldu", tur:"toprak-kazanc",
+{ taraflar: ["benihalid", "misir-kavalali"], kimlik:"m-014819","gun":"1818 (gün bilinmiyor)","toprak":false,  t:"1818-09-09", b:"İbrâhim Paşa'nın Vehhâbî seferinin ardından emirlik geçici olarak yeniden kuruldu", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
   
   d:"Kavalalı Mehmed Ali Paşa'nın oğlu İbrâhim Paşa'nın I. Suûdî Devleti'ni yıkan büyük seferi sonrası Suûdî liderleri idam edilince, Mâcid ve Muhammed kardeşler Lahsa'ya girip Osmanlı padişahı adına hutbe okutarak Benî Hâlid emirliğini geçici olarak yeniden kurdu.",
-  kaynak:"bulunamadı", ic_not:"kaynakta bulunamadı; TDV «lahsa» metni bu bilgileri (Mâcid ve Muhammed kardeşlerin Lahsa'ya girip hutbe okutması, emirliğin yeniden kurulması) taşımıyor (genel koordinatör denetimi 01.01.2027), TDV atfı çıkarıldı; TDV halid-beni-halid okunmadı. Borç: duzelt2_borc.", yer_id:"Lahsa" },
+  kaynak:"bulunamadı", ic_not:"kaynakta bulunamadı; TDV «lahsa» metni bu bilgileri (Mâcid ve Muhammed kardeşlerin Lahsa'ya girip hutbe okutması, emirliğin yeniden kurulması) taşımıyor (genel koordinatör denetimi 01.01.2027), TDV atfı çıkarıldı; TDV halid-beni-halid okunmadı. Borç: duzelt2_borc. · TOPRAK1-0101: E46: olay İbrâhim Paşa seferinden sonradır; 1 Ocak yer tutucusu seferden önceye düşüyordu. Gün Lahsa kaydının kırılma günüdür, olayın kendi günü bulunamadı.", yer_id:"Lahsa" },
 
 { taraflar: ["benihalid"], kimlik:"m-015075","toprak":true, yer_id:"Lahsa",  t:"1830-01-01", b:"Mâcid el-Ureyyir'in ölümü — emirlik kesin olarak sona erdi", tur:"son",
   onem:5, dunya:2, kapsam:"ic", etiket:["olum","son","konu-siyasi","konu-kisiler"],
