@@ -6050,3 +6050,10 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
 - [ ] B-ISG-0101D-1: Buşehr 1856-57 İngiliz işgali haritada yok (m-039054 toprak:false). Gereken: giriş ve tahliye günü okunmuş kaynaktan; sonra yerlesimler'e isg ingiltere.
+
+## KUTSAL-0101 — işgal mi sahiplik mi (1 Ocak 2027, dal duzelt-kutsal-0101)
+- [ ] B-KUTSAL-0101-1 (karar bekliyor, koordinatör): 1736-39’da 7 yer `isg:` (Niş, Azak, Özi, Hotin, Or Kapı, Yaş, Karasubazar), ötekiler `s:`. Ölçüte uyan `s:`; öneri ilk dördü `s:`, Or Kapı, Yaş ve Karasubazar `isg:` kalsın. Tablo: denetim/ISGAL-FETIH-OSMANLI-0101.tsv.
+- [ ] B-KUTSAL-0101-2 (karar bekliyor, koordinatör): 1768 sonrası savaşlarda geçici Rus/Habsburg idareleri `isg:`; yalnız Poti 1809-12 `s:`. Tek kalıp seçilmeli.
+- [ ] B-KUTSAL-0101-3 (gün DENENMEDİ): Butrint 1716 Osmanlı dönemi `isg:`, uçları yıl sınırı; aynı seferdeki Ayamavra ve Çuha `s:`. Gün okununca `s:` olmalı.
+- [ ] B-KUTSAL-0101-4 (gün DENENMEDİ): Bar (Podolya) haritada 1672-1699 kesintisiz Osmanlı. Zapadenko - Leskiv 2022: Bar’da da 1673 sonrasında Leh garnizonu vardı, 1678’de çıkma emri aldı; 1684 sonrasında Osmanlı Kamaniçe dışındaki Podolya’yı fiilen elinde tutmuyordu. Bar’ın kendi günleri için Kołodziejczyk 1994 okunmalı.
+- [ ] B-KUTSAL-0101-5 (gün DENENMEDİ): Meciboj’un 1672-08-27 günü Kamaniçe’nin günüdür; aynı makale Osmanlı’nın kaleye 1673 başında yerleştiğini yazar.

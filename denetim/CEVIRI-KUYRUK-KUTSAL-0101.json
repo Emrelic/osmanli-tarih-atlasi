@@ -1,0 +1,50 @@
+{
+ "aciklama": "KUTSAL-0101: metni değişen ve yeni maddeler",
+ "degisen": [
+  {
+   "kimlik": "m-013055",
+   "alan": [
+    "d"
+   ],
+   "b": "Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü",
+   "d": "Karlofça Antlaşması'yla (26 Ocak 1699) Osmanlı Devleti Podolya'yı, Kamaniçe'yi ve Sağ Yaka Ukrayna'yı (Bar, Braslav (Bratslav) dahil) Lehistan'a geri verdi; Bucaş (1672) ile alınan topraklar kaybedildi. Kamaniçe tahliye edilip istihkâmı yıkıldı, Kazak hatmanlığı lağvedildi; Boğdan'daki Suçeva, Roman, Nemçe, Soroka ve Kampulek kaleleri Osmanlıya döndü. Antlaşma günü Kamaniçe'de hâlâ Osmanlı askeri vardı; şehir 22 Eylül 1699'da teslim edildi; Kamaniçe ve Bar o gün Lehistan'a geçmiş sayılır."
+  },
+  {
+   "kimlik": "m-949814",
+   "alan": [
+    "d"
+   ],
+   "b": "Meciboj'daki Osmanlı garnizonu Lehistan'a teslim oldu",
+   "d": "Kale 1672'de Podolya ile birlikte Osmanlı'ya geçmişti. Garnizon 17-18 Ekim 1673'te Sieniawski'ye teslim oldu. Kale Eylül 1678'e kadar Lehistan'ın elinde kaldı."
+  },
+  {
+   "kimlik": "m-948013",
+   "alan": [
+    "b"
+   ],
+   "b": "Avusturya kuvvetleri Priştine'de — Kosova Habsburg eline geçti",
+   "d": "Niş'in düşmesinden sonra Baden Vidin'e yürürken General Piccolomini yaklaşık 5.000 askerle Kosova'ya gönderildi. General 21 Ekim'de Priştine'deydi, iki gün sonra Kaçanik'i aldı. Amaç Osmanlı'nın Bosna ile bağlantısını kesmekti; yerli Arnavut ve Sırpların bir bölümü ona katıldı."
+  },
+  {
+   "kimlik": "m-012871",
+   "alan": [
+    "d"
+   ],
+   "b": "Meciboj Kalesi'nin Osmanlılarca tahliyesi",
+   "d": "Podolya'daki Meciboj kalesi 1686'da Osmanlı tarafından boşaltıldı; çekilirken kaleyi havaya uçurmaya çalıştılar. Leh garnizonu kaleye döndü. Meciboj 1672-1673 ve 1678-1686 arasında, toplam yaklaşık sekiz yıl Osmanlı'da kalmıştı."
+  }
+ ],
+ "yeni": [
+  {
+   "kimlik": "m-385284",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Lehistan Meciboj'u Osmanlı'ya bıraktı",
+   "d": "Ekim 1676'daki Jurawno Antlaşması Meciboj ile Bar'ın Osmanlı'ya verilmesini öngörüyordu, ama Leh garnizonu Meciboj'u ancak Eylül 1678'de boşalttı. Osmanlı aynı yıl Meciboj sancağını kurdu.",
+   "gun": "Eylül 1678"
+  }
+ ]
+}
