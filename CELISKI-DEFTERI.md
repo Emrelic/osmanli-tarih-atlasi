@@ -3911,7 +3911,7 @@ Atlas m-011044: 10 Ağustos 1539 · TDV «Preveze Deniz Muharebesi»: 22 Rebîü
 TDV «Preveze Deniz Muharebesi»: Andros ve Serifos 1538'de ele geçirildi; İstendil ve İskiros daha önce fethedilmişti, 1538'de vergiye bağlandı · Atlas: Andros, Serifos 1566'ya, İstendil 1715'e dek Venedik; İskiros 1538 yazı. KARAR: AÇIK; 1540 ahidnâmesinin ada listesi okunmadı.
 
 ## Ç-TOPRAK2-0201-1 (Berka'nın Osmanlı idaresine geçişi, 2 Ocak 2027)
-TDV «Berka»: Mısır'ın fethinden sonra (1517) · TDV «Bingazi»: 1551 Trablusgarp seferi sırasında. KARAR: harita «Berka»yı izler (bölgenin kendi maddesi; beyanlı), m-011194 iki anlatımı verir. AÇIK: TDV dışı kaynak okunmadı.
+TDV «Berka»: Mısır'ın fethinden sonra (1517) · TDV «Bingazi»: 1551 Trablusgarp seferi sırasında. TDV «Derne»: 1551'de Osmanlı idaresine geçti. KARAR: yere özgü madde bölge cümlesini ezer: Bingazi ve Derne 1551 (1517-1551 beyanlı boşluk); kendi maddesi bulunmayan öteki beş yer «Berka»yı izler, 1517 (beyanlı). AÇIK: TDV dışı kaynak okunmadı.
 
 ## Ç-TOPRAK2-0201-2 (Tanca Antlaşması'nın günü, 2 Ocak 2027)
 TDV «abdurrahman-b-hisam» 26 Ekim 1844, TDV «abdulkadir-el-cezairi» Ekim 1844 · TDV «cezayir» 10 Eylül 1844; 18 Mart 1845 Lalla Mağnîye Antlaşması metni «Traité du 10 septembre de l'an de grâce 1844» (de Clercq V, s. 271). KARAR: 10 Eylül 1844. KAPANDI. 26 Ekim'in onay günü olup olmadığı okunmadı.

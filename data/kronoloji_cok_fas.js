@@ -145,10 +145,10 @@ window.KRONOLOJI_COK_FAS = [
   kaynak:"TDV `mevlay-ismail`: \"1092 (1681) yılında yaptıkları âni bir baskınla Mehdiye’yi (Ma‘mûre) İspanyollar’ın elinden aldılar.\"",
   gun:"1092/1681 (TDV gün vermez)" },
 
-{ kimlik:"m-012840", ic_not:"TOPRAK2-0201: gün 1684-01-01 → 1684-02-15, kırılmayla birlikte. İkizi m-039704 (ingiliz-tanca, 1684-02-05) bu maddeyle birleşti; «18 Aralık 1683 hazırlık» cümlesi alıntıda olmadığı için alınmadı.","toprak":true,  t:"1684-02-15", b:"İngilizler Tanca'yı tahliye etti, şehir Fas'a döndü", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis",
-  etiket:["toprak-kazanc","konu-askeri"], yer_id:"Tanca", taraflar:["fas", "ingiltere"],
+{ kimlik:"m-012840", ic_not:"TOPRAK2-0201: gün 1684-01-01 → 1684-02-15, kırılmayla birlikte. İkizi m-039704 (ingiliz-tanca, 1684-02-05) bu maddeyle birleşti; «18 Aralık 1683 hazırlık» cümlesi alıntıda olmadığı için alınmadı. · Routh bu oturumda yeniden açılmadı, alıntı silinen kayıttan.","toprak":true,  t:"1684-02-15", b:"İngilizler Tanca'yı tahliye etti, şehir Fas'a döndü", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis",
+  etiket:["toprak-kazanc","konu-askeri"], yer_id:"Tanca", taraflar:["fas", "ingiltere", "ingiliz-tanca"],
   d:"Çeyiz olarak İngiltere'ye geçen ve sürekli kuşatma altında tutulan Tanca'yı İngilizler bırakmak zorunda kaldı. 15 Şubat 1684'te bütün mayınlar patlatıldı, Lord Dartmouth garnizonu çekti. Şehrin fâtihi Ali b. Abdullah er-Rîfî camileri ve resmî binaları yeniden kurdu; Tanca XVIII. yüzyıl başında Fas'ın diplomatik merkezi oldu.",
-  kaynak:"TDV `tanca`: \"Fas Filâlî Sultanı Mevlây İsmâil döneminde yeniden müslümanların eline geçti (1095/1684).\" · E. M. G. Routh, Tangier (1912), s. 267-268 (önceki kayıtta okunmuş): «It was not till 5th February that all the mines were sprung, and Lord Dartmouth… drew out the Garrison»; 5 Şubat 1684 Jülyen = 15 Şubat 1684",
+  kaynak:"TDV `tanca`: \"Fas Filâlî Sultanı Mevlây İsmâil döneminde yeniden müslümanların eline geçti (1095/1684).\" · E. M. G. Routh, Tangier (1912), s. 267-268: «It was not till 5th February that all the mines were sprung, and Lord Dartmouth… drew out the Garrison»; 5 Şubat 1684 Jülyen = 15 Şubat 1684",
   gun:"15 Şubat 1684 (İngiliz takvimiyle 5 Şubat)",
   celiski:"TDV `tanca`: \"yeniden müslümanların eline geçti (1095/1684)\" ve TDV `mevlay-ismail`: \"1095’te (1684) İngilizler’i Tanca’yı tahliye etmek zorunda bıraktılar.\" || TDV `filaliler`: \"Tanca (1678), Ma‘mûre (1681), Arâîş (1689) ve Asîlâ (1691)\"",
   },

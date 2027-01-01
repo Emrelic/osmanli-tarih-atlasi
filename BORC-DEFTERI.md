@@ -5719,7 +5719,7 @@ Harita düzeltmeleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşud
 - [ ] B-LAB-AB-0101-4 (1.01.2027): m-018660 (Akrotiri ve Dikelya) — yaklaşık 254 km² yüzölçümü zayıf siteden geliyordu, metinden çıkarıldı — resmî ya da akademik kaynak DENENMEDİ
 - [ ] B-LAB-AB-0101-5 (1.01.2027): m-018682 (Yemen) — kralcılara Ürdün desteği zayıf siteden geliyordu, metinden çıkarıldı — akademik kaynak DENENMEDİ
 - [ ] B-LAB-AB-0101-6 (1.01.2027): m-010857 (20/21 Ekim 1528) — gün için akademik dayanak yok; kaynakta yalnız Vikipedi ve adsız ikincil kaynak kaldı — DENENMEDİ
-- [ ] B-LAB-AB-0101-7 (1.01.2027): m-018512 (1946) — `taraflar`da fransa (krallık künyesi) yazılı, fransa-cumhuriyet olmalı — düzeltilmedi
+- [x] B-LAB-AB-0101-7 (1.01.2027): m-018512 (1946) — `taraflar`da fransa (krallık künyesi) yazılı, fransa-cumhuriyet olmalı — düzeltilmedi · KAPANDI 02.01.2027: taraflar fransa-cumhuriyet (LAB4)
 - [ ] B-LAB-AB-0101-8 (1.01.2027): denetim/UYGULAMA-BATIAVRUPA-2-KISMI-0101.tsv — Batı Avrupa ikiz listesinin 2. parçasında «bekliyor» satırları işlenmedi (koordinatör durdurdu) — işlenecekse önce kayıtlar yeniden ölçülmeli: bir kısmı başka paketlerde birleşti
 
 ## DUZELT-DOGU-AVRUPA-0101 (KASA’nın Doğu Avrupa bulguları, 1 Ocak 2027, MAC alt ajanı)
@@ -6714,9 +6714,9 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-TOPRAK2-0201-13 (denenmedi; nokta): eksik nokta ya da dönem: Amu Derya sağ kıyısı (E84), Phú Yên (E105), Cumaná-Barcelona-Maturín (E122), Katar 1521 ve 1811 (E139, K9), Sumedang, Bandung ve Tasikmalaya’nın erken dönemi (K4), Kaçanik 1690 (K10), Port Said 1956 (U26).
 - [ ] B-TOPRAK2-0201-14 (bulunamadı): Faysal b. Türkî’nin Mısır’a gönderilişi: TDV «Suûdîler» 1837, Lorimer Aralık 1838 (m-943303, m-943304); üçüncü kaynak yok (E87).
 - [ ] B-TOPRAK2-0201-15 (bulunamadı): Nkhotakota 1840-1895: sahiplik umman-zengibar yazılı, doğrudan egemenlik kanıtı yok; künye önerisi MOTOR-LISTE-TOPRAK2-0201.md (E101).
-- [ ] B-TOPRAK2-0201-16 (bulunamadı): Aden 1567-1569: TDV «Yemen» Sinan Paşa’nın Aden’i kuşatıp aldığını söyler, TDV «Aden» kaybı anmaz; kaybın günü yok. Taiz’in kayıp günü de San‘a’dan alındı (E111).
+- [ ] B-TOPRAK2-0201-16 (bulunamadı): Aden’in Zeydîlere geçiş günü: TDV «Yemen» Mart 1568’deki eyalet birleşmesinin ardından «Ali b. Şevî, Aden’i ele geçirdi» der, geri alınışı 976/1569; gün yok, haritada kesinti yazılmadı (E111). Taiz çözüldü: 5 Ekim 1567 (TDV «Taiz»).
 - [ ] B-TOPRAK2-0201-17 (denenmedi): Cirebon 1681: himaye mi, doğrudan sahiplik mi; künyesi yok (K5).
-- [ ] B-TOPRAK2-0201-18 (karar): ölçüt: 1831-33’te Mısır’ın aldığı yerler v: mi isg: mi (K14); Rus iç savaşında bağımsızlık ilan etmiş devletin şehri s: mi isg: mi (K39). Veri değişmedi.
+- [ ] B-TOPRAK2-0201-18 (karar): ölçüt: Rus iç savaşında bağımsızlık ilan etmiş devletin şehri s: mi isg: mi (K39). Mısır 1831-33 kısmı karara bağlandı, bkz. B-TOPRAK2-0201-28.
 - [ ] B-TOPRAK2-0201-19 (denenmedi): Mora içi (Tripoliçe, Kalavrita, Karytaina, Geraki) 1715-07-01 ucunun kaynağı (K21).
 - [ ] B-TOPRAK2-0201-20 (denenmedi): Şehrizor noktasının 1784 sonrası adı Süleymaniye mi (K22).
 - [ ] B-TOPRAK2-0201-21 (denenmedi): Hayyâ ve Derûdeb 1884-1891’de kimin elindeydi (K25).
@@ -6726,3 +6726,8 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-TOPRAK2-0201-25 (denenmedi): kadraj ve etiket: madde seçiliyken olay şehrinin adı görünüyor mu, İzmit-Yalova-Mudanya lejantın altında mı; sitede bakılmalı (K41, K42).
 - [ ] B-TOPRAK2-0201-26 (bulunamadı): Cerbe 1544 (Turgut Reis) ve 1550 (Doria) el değiştirmelerinin günü ve işgalin bitişi TDV «Tunus» ve «Cerbe»de yok.
 - [ ] B-TOPRAK2-0201-27 (bulunamadı): Biga ve Erdek’in Karesi ilhakındaki yeri TDV «Karesioğulları»nda adıyla geçmiyor (m-008361).
+- [ ] B-TOPRAK2-0201-28 (denenmedi; karar verildi, koordinatör 02.01.2027): Mısır 1831-33: Suriye ve Çukurova’da 6 Mayıs 1833 Kütahya düzenine dek eski sahip osmanli + isg: misir-kavalali, sonrası bugünkü v: kaydı. Veride v: işgal gününden başlıyor (gezi sayımı: 68 yerleşim; ör. Şam 1832-06-16, Halep 1832-07-15, Adana 1832-07-29); geniş değişiklik olduğu için uygulanmadı (K14).
+
+- [ ] B-LAB4-0101-1 (açılamadı): zayıf kaynaklı 71 maddede akademik kaynak okunamadı (arama kotası doldu, siteler kapalı); liste denetim/ZAYIF-KAYNAK-LAB4-0101.tsv, durum «borc».
+- [ ] B-LAB4-0101-2 (denenmedi): aynı listede 168 maddeye hiç bakılmadı, durum «denenmedi».
+- [ ] B-LAB4-0101-3 (denenmedi): m-016186 (Battenberg’in seçimi): 29 Nisan 1879 günü için akademik kaynak okunmadı.

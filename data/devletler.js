@@ -1201,8 +1201,7 @@ window.DEVLETLER = [
   ozet:"Osmanlı hâkimiyeti iki kesik dönemde yaşandı (1517-1636, 1849-1918); aradaki 200 yıl fiilen bağımsız imamlık. (26 Eylül 1962 ihtilaliyle sona erdi — TDV yemen.)",
   kaynak:"yemen",
   kronoloji:[
-    { kimlik:"m-024982", odak_yer:["Zebîd"], ic_not:"TOPRAK2-0201: 1517-01-01 Mısır’ın fethinden önceye düşüyordu; 13 Nisan 1517 Memlük Devleti’nin sonudur, olayın kendi günü kaynakta yok. Zeydî imametin Osmanlı’ya bağlandığını söyleyen cümle metinde yok.", kaynak:"TDV İslâm Ansiklopedisi, «Yemen»: «Emîr İskender, Mısır’daki Osmanlı valisi Hayır Bey tarafından Yemen hâkimi tayin edildi ve üç yıl görevde kaldı. Bu sırada ilk defa Yavuz Sultan Selim adına hutbe okundu»", t:"1517-04-13", tur:"antlasma", b:"Mısır’ın fethinden sonra Yemen’de ilk kez Yavuz Sultan Selim adına hutbe okundu; Zebîd’e hâkim olan Emîr İskender, Mısır’daki Osmanlı valisince Yemen hâkimi tayin edildi"},
-    { kimlik:"m-025622", odak_yer:["Sana"], t:"1636-01-01", tur:"toprak-kayip", b:"Zeydî imamları Osmanlı garnizonlarını çıkardı, fiilî bağımsızlık" },
+        { kimlik:"m-025622", odak_yer:["Sana"], t:"1636-01-01", tur:"toprak-kayip", b:"Zeydî imamları Osmanlı garnizonlarını çıkardı, fiilî bağımsızlık" },
     { kimlik:"m-029017", odak_yer:["Sana"], t:"1918-11-01", tur:"son", b:"Mondros sonrası Osmanlı garnizonları çekildi, fiilî bağımsızlık" },
   ]
 },
@@ -15066,8 +15065,7 @@ window.DEVLETLER = [
     { kimlik:"m-023534", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Britannica 'Sicilian Vespers' (künye kaynağı); Treccani Dizionario Biografico 'FEDERICO III d'Aragona, re di Sicilia'", odak_yer:["Trapani"], t:"1282-08-30", tur:"savas", b:"Aragon Kralı III. Pedro Trapani'ye çıkar; Sicilya'da Aragon yönetiminin başlangıcı.", kaynak:"Britannica 'Sicilian Vespers' (devlet kaydından aktarıldı); Treccani Dizionario Biografico 'FEDERICO III d'Aragona, re di Sicilia'" },
     { kimlik:"m-023614", odak_yer:["Palermo"], t:"1295-12-11", tur:"hukumdar", b:"Palermo'daki parlamento, Sicilya'yı Anjou'ya bırakan II. Jaime'ye karşı kardeşi Federico'yu Sicilya efendisi ilan eder.", kaynak:"Treccani Dizionario Biografico, 'FEDERICO III d'Aragona, re di Sicilia', https://www.treccani.it/enciclopedia/federico-iii-d-aragona-re-di-sicilia_(Dizionario-Biografico)/" },
     { kimlik:"m-023621", odak_yer:["Palermo"], t:"1296-01-15", tur:"hukumdar", b:"Catania katedralindeki parlamento Federico'yi (III.) Sicilya hükümdarı olarak alkışlar.", kaynak:"Treccani Dizionario Biografico, 'FEDERICO III d'Aragona, re di Sicilia', https://www.treccani.it/enciclopedia/federico-iii-d-aragona-re-di-sicilia_(Dizionario-Biografico)/" },
-    { kimlik:"m-023670", odak_yer:["Palermo"], t:"1302-08-31", tur:"antlasma", b:"Caltabellotta Barışı: III. Frederick Trinacria kralı olarak tanındı, Anjou iddiası adadan çekildi.", kaynak:"Wikipedia 'Peace of Caltabellotta' (31 Ağustos 1302); Britannica 'Peace of Caltabellotta' yıl" },
-    { kimlik:"m-024520", odak_yer:["Palermo"], t:"1443-01-01", tur:"birlesme", b:"V. Alfonso iki parçayı yeniden birleştirip 'rex utriusque Siciliae' unvanını alır.", kaynak:"Britannica, 'Kingdom of the Two Sicilies', https://www.britannica.com/place/Kingdom-of-the-Two-Sicilies ; Britannica, 'Alfonso V', https://www.britannica.com/biography/Alfonso-V-king-of-Aragon-and-Naples" },
+        { kimlik:"m-024520", odak_yer:["Palermo"], t:"1443-01-01", tur:"birlesme", b:"V. Alfonso iki parçayı yeniden birleştirip 'rex utriusque Siciliae' unvanını alır.", kaynak:"Britannica, 'Kingdom of the Two Sicilies', https://www.britannica.com/place/Kingdom-of-the-Two-Sicilies ; Britannica, 'Alfonso V', https://www.britannica.com/biography/Alfonso-V-king-of-Aragon-and-Naples" },
     { kimlik:"m-026045", odak_yer:["Utrecht"], t:"1713-08-13", tur:"antlasma", b:"Savoya-İspanya antlaşması (Utrecht sistemi): Sicilya II. Victor Amadeus'a verildi.", kaynak:"Britannica 'treaties of Utrecht' (yıl); gün 13 Ağustos ikincil özet, birincil metin okunamadı" },
     { kimlik:"m-026077", odak_yer:["Lahey"], t:"1720-02-17", tur:"antlasma", b:"Lahey Antlaşması: Sicilya Avusturya'ya, Sardinya Savoya'ya verildi (takas).", kaynak:"Wikipedia 'Treaty of The Hague (1720)'; Britannica 'Quadruple Alliance'; not: yürürlük 1720-05-20 anılır" },
     { kimlik:"m-026155", odak_yer:["Palermo","Napoli"], t:"1735-07-03", tur:"hukumdar", b:"Carlo di Borbone Palermo katedralinde Napoli ve Sicilya kralı olarak taç giyer.", kaynak:"Treccani Dizionario Biografico, 'CARLO di Borbone, re di Napoli e di Sicilia', https://www.treccani.it/enciclopedia/carlo-di-borbone-re-di-napoli-e-di-sicilia_(Dizionario-Biografico)/" }
@@ -26527,7 +26525,7 @@ window.DEVLETLER = [
   ic_not_f:"29 Ekim 2026 (DENETIM-MAGRIB): [yalnız ay teyitli; gün teyitsiz] f ayın 1'i. boya_gerekli (denetim/BOYA-magrib-1029.tsv); s:/d: dönemi yazılmadı. Hafsî künye t=1574-09-13 ile 1 gün tutarsızlığı hafsi ic_not_t'de.",
   kronoloji:[] },
 { id:"ingiliz-tanca", ad:"İngiliz Tanca", tur:"somurge", bolge:"kuzey-afrika", boya_gerekli:true,
-  f:"1661-01-01", t:"1684-02-01", kesinlik:{ f:"yil", t:"ay" }, baskent:"Tanca",
+  f:"1661-01-01", t:"1684-02-15", ic_not_t:"TOPRAK2-0201: Routh 1912, s. 267-268: 5 Şubat 1684 Jülyen = 15 Şubat", kesinlik:{ f:"yil" }, baskent:"Tanca",
   ozet:"Portekiz'in Tanca'yı İngiltere'ye devriyle başlayan İngiliz idaresi; Şubat 1684'te İngilizler şehri boşaltıp tahrip etti.",
   kaynak:"TDV İslâm Ansiklopedisi, TANCA, https://islamansiklopedisi.org.tr/tanca (1661 – Şubat 1684)",
   ic_not_f:"29 Ekim 2026 (DENETIM-MAGRIB): [yalnız yıl teyitli; gün teyitsiz] devir/boşaltma günleri yalnız ikincil kaynakta, yazılmadı. boya_gerekli (denetim/BOYA-magrib-1029.tsv); s:/d: dönemi yazılmadı.",

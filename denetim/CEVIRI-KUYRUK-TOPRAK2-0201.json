@@ -1,15 +1,10 @@
 {
- "not": "toprak2-0201: yeni ya da metni/günü değişen maddeler (75bff81d05 tabanına göre); silinen: m-015384, m-015867, m-039704",
+ "not": "toprak2-0201: yeni ya da metni/günü değişen maddeler (75bff81d05 tabanına göre); silinen: m-015384, m-015867, m-039704, m-024982, m-023670",
  "maddeler": [
   {
    "kimlik": "m-025215",
    "dosya": "devletler.js",
    "t": "1549-01-31"
-  },
-  {
-   "kimlik": "m-024982",
-   "dosya": "devletler.js",
-   "t": "1517-04-13"
   },
   {
    "kimlik": "m-026746",
@@ -77,6 +72,16 @@
    "t": "1810-01-01"
   },
   {
+   "kimlik": "m-010636",
+   "dosya": "kronoloji_cok_memluk.js",
+   "t": "1517-01-01"
+  },
+  {
+   "kimlik": "m-003549",
+   "dosya": "kronoloji_cok_ms1_1000_iber_balkan.js",
+   "t": "0928-01-01"
+  },
+  {
    "kimlik": "m-998202",
    "dosya": "kronoloji_cok_tunus.js",
    "t": "1480-01-01"
@@ -122,9 +127,9 @@
    "t": "1517-04-13"
   },
   {
-   "kimlik": "m-990002",
+   "kimlik": "m-998208",
    "dosya": "olaylar_ek5.js",
-   "t": "1567-08-07"
+   "t": "1567-10-05"
   },
   {
    "kimlik": "m-998205",
