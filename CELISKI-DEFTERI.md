@@ -3502,3 +3502,12 @@ Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün ve
 
 ## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
 Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
+
+## Ç-METINA-0101-1 — Brüksel'in Fransızlara teslimi, 1746 (m-959817, 1 Ocak 2027)
+Pajol, Les guerres sous Louis XV, c. III: 20 Şubat · M. Neel'in 1746 baskısı («La prise de Bruxelles… le 20 février 1746», yalnız başlığı okundu): 20 Şubat · Skrine, Fontenoy (1906), s. 306: 30 Ocak'ta kuşatıldı, üç haftada düştü · Pirenne, Histoire de Belgique V: teslim belgesi 21 Şubat'ta imzalandı, birlikler dört gün sonra girdi. KARAR: 20 Şubat 1746. DURUM: KAPALI.
+
+## Ç-METINA-0101-2 — Mons'un Fransızlara teslimi, 1746 (m-959819, 1 Ocak 2027)
+Pajol c. III (günlük çizelge): 10 Temmuz · Skrine, Fontenoy (1906): 10 Temmuz · Pirenne V: 11 Temmuz. KARAR: 10 Temmuz 1746 (iki bağımsız kaynak). DURUM: KAPALI.
+
+## Ç-METINA-0101-3 — Karadağ'da Alman işgalinin sonu (m-949905, 1 Ocak 2027; Ç-KARADAG-1944'ün yerine geçer)
+Atlas künyesi: 15 Aralık 1944 (kaynaksız) · Hrvatska enciklopedija: savaş Ocak 1945'te, partizanlar bütün ülkeye hâkim olunca bitti. KARAR: Ocak 1945 (ay düzeyi); madde, Cetinje ile Podgorica'nın uçları ve künye birlikte taşındı. Kentlerin kendi kurtuluş günleri okunmadı. DURUM: AÇIK (ikinci kaynak okunmadı).
