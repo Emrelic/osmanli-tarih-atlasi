@@ -1,0 +1,34 @@
+{
+ "not": "TAHITI-0101: metni değişen, yeni ve silinen maddeler; çeviri yapılmadı. Künye tahiti: özet değişti, ad_donem «Tahiti Krallığı» yeni; dört yeni yer adı: Fare (Huahine), Uturoa (Raiatea), Vaitape (Bora Bora), Taiohae (Nuku Hiva)",
+ "maddeler": [
+  {
+   "kimlik": "m-015356",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1842-09-09"
+  },
+  {
+   "kimlik": "m-992703",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1880-06-29",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-039561",
+   "dosya": "data/devletler.js",
+   "t": "1842-09-09",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-992704",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1888-03-16",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-992705",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1842-06-01",
+   "yeni": true
+  }
+ ]
+}
