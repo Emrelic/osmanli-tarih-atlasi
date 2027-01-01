@@ -3449,10 +3449,13 @@ Omar Bongo'nun ölümü: D. Ehazouambela, Cahiers d'études africaines 206-207 (
 Balša III'ün mirası (1421): TDV «karadag»: Zeta'yı miras olarak Sırp despotuna bıraktı · D. Papović, Radovi ZHP 53/2 (2021), s. 47-67: Despot Stefan'ın vâris atandığına dair kesin dönem kaynağı yok. DURUM: AÇIK (başlık tarafsız yazıldı; iki görüş metinde duruyor).
 
 ## Ç-DOGUASYA2-0101-1 (m-991809, 1 Ocak 2027)
-Guangzhouwan'ın Çin'e iadesi: Dijital Daijisen 1945 · Nihon Kokugo Daijiten 1946 · Sekai Daihyakka: savaşın bitiminden sonra, yıl yok (üçü de kotobank 広州湾, okundu). DURUM: AÇIK (harita 1945-09-02'yi en erken sınır olarak kullanır).
+Guangzhouwan'ın Çin'e iadesi: iade sözleşmesi 18 Ağustos 1945, uygulama 20 Kasım 1945 (Digithèque MJP) · Dijital Daijisen 1945 · Nihon Kokugo Daijiten 1946. KARAR: 18 Ağustos 1945 (imza günü).
 
 ## Ç-DOGUASYA2-0101-2 (m-991814, 1 Ocak 2027)
 Pyongyang'ın geri alınışı: Yamakawa Nihonshi Shōjiten 1. ayın 7'si, Japon takvimi = 8 Şubat 1593 (NAOJ) · Ming shi j.238 6. günü izleyen sabah, Çin takvimi; iki takvim bir gün oynayabilir. KARAR: 8 Şubat 1593.
 
 ## Ç-DOGUASYA2-0101-3 (Yongchang, 1 Ocak 2027)
 Yongchang'ın Qing'e geçişi: atlasın eski kaydı Qing shi gao j.5'e dayanıp 22 Nisan 1659 (artık 3. ay) yazıyordu; j.474 ve j.236 seferi 2. aya koyar, Hummel Dali muharebesini 7 Mart'a. KARAR: 7 Mart 1659 en erken sınır olarak yazıldı.
+
+## Ç-DOGUASYA2-0101-4 (m-991808, 1 Ocak 2027)
+Guangzhouwan kirasının başlangıcı: MacMurray no. 1898/7 nota değişimi 10 Nisan 1898 · Dijital Daijisen ve Sekai Daihyakka 1899 · 1945 iade sözleşmesi «Convention du 16 novembre 1899»u ilga eder; aynı sayfanın (MJP) başlığı bu sözleşmeyi 1898 diye verir. KARAR: 10 Nisan 1898; kirayı kuran imzalı belge budur, 1899 sözleşmesi sınırları ayrıntılandırır (metinde yazıldı).

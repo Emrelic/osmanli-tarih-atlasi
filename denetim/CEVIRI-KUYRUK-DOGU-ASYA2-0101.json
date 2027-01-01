@@ -113,7 +113,7 @@
   {
    "kimlik": "m-991805",
    "dosya": "data/kronoloji_sinir_cin_ms317.js",
-   "t": "1679-10-23",
+   "t": "1679-03-12",
    "yeni": true
   },
   {
@@ -137,7 +137,7 @@
   {
    "kimlik": "m-991809",
    "dosya": "data/kronoloji_sinir_cin_ms317.js",
-   "t": "1945-09-02",
+   "t": "1945-08-18",
    "yeni": true
   },
   {
@@ -331,6 +331,12 @@
    "silindi": true
   },
   {
+   "kimlik": "m-023816",
+   "dosya": "data/devletler.js",
+   "t": "1333-07-04",
+   "silindi": true
+  },
+  {
    "kimlik": "m-023839",
    "dosya": "data/devletler.js",
    "t": "1336-12-10",
@@ -379,6 +385,12 @@
    "silindi": true
   },
   {
+   "kimlik": "m-028096",
+   "dosya": "data/devletler.js",
+   "t": "1878-03-16",
+   "silindi": true
+  },
+  {
    "kimlik": "m-028463",
    "dosya": "data/devletler.js",
    "t": "1895-04-17",
@@ -388,6 +400,12 @@
    "kimlik": "m-028464",
    "dosya": "data/devletler.js",
    "t": "1895-04-17",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028787",
+   "dosya": "data/devletler.js",
+   "t": "1910-08-29",
    "silindi": true
   },
   {
