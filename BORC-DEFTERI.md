@@ -4719,3 +4719,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-520 (01.01.2027, HAVVA, harita gezisi): m-028022 (Pingnan, 1873): Dali'nin düşüş günü 15 Ocak 1873; yeni verideki nota göre Atwill'de bu gün yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-521 (01.01.2027, HAVVA, harita gezisi): m-027597 (Taiping, 1853): Wuchang veride hep Qing; eklenecek Taiping döneminin başlangıç ve bitiş günleri belirsiz. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-522 (01.01.2027, HAVVA, harita gezisi): Kowloon, Hong Kong Yeni Bölgeleri, Jintian ve Yong'an: 1851-1898 maddeleri için yerleşim noktası yok. Nokta eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-523 (01.01.2027, HAVVA, harita gezisi): m-955002 (Siçuan, 1645): maddenin kendi notu Xuzhou'nun (Yibin) 1645 sonunda yeniden kaybedildiğini söylüyor, veride ise 28 Mart 1645'ten 1659'a kesintisiz Güney Ming. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-524 (01.01.2027, HAVVA, harita gezisi): m-023834 (Japonya, 1336): Go-Daigo'nun Yoshino'ya sığınması 1 Ocak yazılı, 1336 sonu olmalı; harita Kyoto'nun el değişimini 10 Aralık'ta gösteriyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-525 (01.01.2027, HAVVA, harita gezisi): Yoshino ve Tamsui: Güney Sarayı ile İspanyol Formosası için yerleşim noktası yok. Nokta eklenmedi.
