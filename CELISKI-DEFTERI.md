@@ -3759,3 +3759,18 @@ Nisbet Bain 1908, s. 185: 22 Ekim 1612 (Jülyen; 1 Kasım) · Bol'shaya rossiysk
 
 ## Ç-SAVAS-ISGAL-0101-5 (Yueyang'ın alınışı 1938, 1 Ocak 2027)
 Japan Year Book 1939-40, günlük: 11 Kasım 1938 · China Year Book 1939: 12 Kasım. KARAR: AÇIK; haritada 11 Kasım kaldı, üçüncü kaynak okunmadı.
+
+## Ç-TOPRAK1-0101-1 (II. Abdullah Han'ın Belh'i kendine bağlaması, 1 Ocak 2027)
+TDV «Abdullah Han»: 1574 · UNESCO, History of Civilizations of Central Asia V, s.42: 1573. KARAR: TDV yılı kaldı; sınır değişmiyor.
+
+## Ç-TOPRAK1-0101-2 (Türkistan şehri 1816'da kimden alındı, 1 Ocak 2027)
+Iranica «Kokand Khanate» (özet): Buhara'dan · UNESCO V, s.76: yalnız «retook» · atlas verisi 1758-1816 kazak-hanligi. KARAR: AÇIK; madde metninden önceki sahip çıkarıldı.
+
+## Ç-TOPRAK1-0101-3 (Tesalya'nın devir günü 1881, 1 Ocak 2027)
+4 Aralık 1897 Osmanlı-Yunan barışı m.10 (FRUS 1898, belge 1136): «convention of May 24, 1881, for the cession of Thessaly», imzacılar büyük devletler · atlas verisi 2 Temmuz 1881 (Yunan-Osmanlı sözleşmesi). KARAR: AÇIK. Öneri: imza günü kuralına göre 24 Mayıs 1881; Hertslet IV okunamadı (archive.org 503 ve zaman aşımı verdi, istek kesildi).
+
+## Ç-TOPRAK1-0101-4 (Niş'in geri alınışı 1918, 1 Ocak 2027)
+Falls, Military Operations Macedonia II, s.274: muharebe 10 Ekim'de başladı, Sırplar öğleyin şehirdeydi · 1914-1918-online (Tasić; Bjelajac): 12 Ekim. KARAR: AÇIK; iki madde de durur (m-940113, m-017348).
+
+## Ç-TOPRAK1-0101-5 (Harezm'in ikinci alınışı, 1 Ocak 2027)
+UNESCO V, s.43: 1594-95 · aynı eser s.62: 1595. KARAR: 1595 yazıldı.

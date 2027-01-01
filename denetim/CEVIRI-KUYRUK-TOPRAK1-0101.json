@@ -1,0 +1,1112 @@
+{
+ "not": "duzelt-toprak1-0101: yeni ya da metni/günü değişen maddeler (2e1d4ae90e tabanına göre); yalniz_yazim: Türkçe harf onarımı, anlam değişmedi",
+ "maddeler": [
+  {
+   "kimlik": "m-025145",
+   "dosya": "kronoloji_sinir_maddesiz3012.js",
+   "t": "1537-04-21"
+  },
+  {
+   "kimlik": "m-008485",
+   "dosya": "kronoloji_kuzeyafrika.js",
+   "t": "1352-01-01"
+  },
+  {
+   "kimlik": "m-011324",
+   "dosya": "kronoloji_ozbek.js",
+   "t": "1557-01-01"
+  },
+  {
+   "kimlik": "m-011308",
+   "dosya": "kronoloji_orta_asya.js",
+   "t": "1556-01-01"
+  },
+  {
+   "kimlik": "m-011581",
+   "dosya": "kronoloji_ozbek.js",
+   "t": "1574-01-01"
+  },
+  {
+   "kimlik": "m-011718",
+   "dosya": "kronoloji_ozbek.js",
+   "t": "1582-01-01"
+  },
+  {
+   "kimlik": "m-011885",
+   "dosya": "kronoloji_ozbek.js",
+   "t": "1595-01-01"
+  },
+  {
+   "kimlik": "m-014793",
+   "dosya": "kronoloji_sinir_asya.js",
+   "t": "1816-01-01"
+  },
+  {
+   "kimlik": "m-015327",
+   "dosya": "kronoloji_sinir_nokta3.js",
+   "t": "1840-11-19"
+  },
+  {
+   "kimlik": "m-016133",
+   "dosya": "kronoloji_balkan.js",
+   "t": "1877-09-08"
+  },
+  {
+   "kimlik": "m-014819",
+   "dosya": "kronoloji_arabistan.js",
+   "t": "1818-09-09"
+  },
+  {
+   "kimlik": "m-010663",
+   "dosya": "kronoloji_misir.js",
+   "t": "1517-05-19"
+  },
+  {
+   "kimlik": "m-010662",
+   "dosya": "olaylar_ek5.js",
+   "t": "1517-05-19"
+  },
+  {
+   "kimlik": "m-027149",
+   "dosya": "devletler.js",
+   "t": "1822-09-07"
+  },
+  {
+   "kimlik": "m-016537",
+   "dosya": "kronoloji_cok_yunanistan.js",
+   "t": "1897-02-10"
+  },
+  {
+   "kimlik": "m-009218",
+   "dosya": "kronoloji_kuzeyafrika.js",
+   "t": "1409-01-01"
+  },
+  {
+   "kimlik": "m-013553",
+   "dosya": "kronoloji_ozbek.js",
+   "t": "1740-10-01"
+  },
+  {
+   "kimlik": "m-015448",
+   "dosya": "kronoloji_sinir_amerika.js",
+   "t": "1848-05-30"
+  },
+  {
+   "kimlik": "m-024992",
+   "dosya": "devletler.js",
+   "t": "1517-04-15"
+  },
+  {
+   "kimlik": "m-016860",
+   "dosya": "kronoloji_cok_senkron_0930.js",
+   "t": "1912-10-26"
+  },
+  {
+   "kimlik": "m-038893",
+   "dosya": "kronoloji_hindistan.js",
+   "t": "1738-06-01"
+  },
+  {
+   "kimlik": "m-010860",
+   "dosya": "kronoloji_ozbek.js",
+   "t": "1529-01-01"
+  },
+  {
+   "kimlik": "m-013549",
+   "dosya": "kronoloji_sinir_komsu.js",
+   "t": "1740-11-01"
+  },
+  {
+   "kimlik": "m-943761",
+   "dosya": "kronoloji_sinir_afrika.js",
+   "t": "1349-10-01"
+  },
+  {
+   "kimlik": "m-943734",
+   "dosya": "kronoloji_sinir_afrika.js",
+   "t": "1348-06-01"
+  },
+  {
+   "kimlik": "m-016225",
+   "dosya": "kronoloji_balkan.js",
+   "t": "1881-05-24"
+  },
+  {
+   "kimlik": "m-013714",
+   "dosya": "kronoloji_cok_kuzey_amerika_k2.js",
+   "t": "1759-09-13"
+  },
+  {
+   "kimlik": "m-981096",
+   "dosya": "olaylar_ek16.js",
+   "t": "1531-01-01"
+  },
+  {
+   "kimlik": "m-981097",
+   "dosya": "olaylar_ek16.js",
+   "t": "1738-11-01"
+  },
+  {
+   "kimlik": "m-981098",
+   "dosya": "olaylar_ek16.js",
+   "t": "1868-07-05"
+  },
+  {
+   "kimlik": "m-981099",
+   "dosya": "olaylar_ek16.js",
+   "t": "1347-09-15"
+  },
+  {
+   "kimlik": "m-981100",
+   "dosya": "olaylar_ek16.js",
+   "t": "1823-07-02"
+  },
+  {
+   "kimlik": "m-981101",
+   "dosya": "olaylar_ek16.js",
+   "t": "1822-09-07"
+  },
+  {
+   "kimlik": "m-022128",
+   "dosya": "devletler.js",
+   "t": "1076-12-13",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-028220",
+   "dosya": "devletler.js",
+   "t": "1884-07-05",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-025856",
+   "dosya": "devletler.js",
+   "t": "1676-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019142",
+   "dosya": "devletler.js",
+   "t": "-1352-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019155",
+   "dosya": "devletler.js",
+   "t": "-1273-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019192",
+   "dosya": "devletler.js",
+   "t": "-1068-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019249",
+   "dosya": "devletler.js",
+   "t": "-0746-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019302",
+   "dosya": "devletler.js",
+   "t": "-0670-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019304",
+   "dosya": "devletler.js",
+   "t": "-0668-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019307",
+   "dosya": "devletler.js",
+   "t": "-0665-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019308",
+   "dosya": "devletler.js",
+   "t": "-0664-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019301",
+   "dosya": "devletler.js",
+   "t": "-0670-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019303",
+   "dosya": "devletler.js",
+   "t": "-0668-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019306",
+   "dosya": "devletler.js",
+   "t": "-0665-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019352",
+   "dosya": "devletler.js",
+   "t": "-0589-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019389",
+   "dosya": "devletler.js",
+   "t": "-0521-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019422",
+   "dosya": "devletler.js",
+   "t": "-0459-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019450",
+   "dosya": "devletler.js",
+   "t": "-0403-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019464",
+   "dosya": "devletler.js",
+   "t": "-0397-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019474",
+   "dosya": "devletler.js",
+   "t": "-0379-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019519",
+   "dosya": "devletler.js",
+   "t": "-0342-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019516",
+   "dosya": "devletler.js",
+   "t": "-0342-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019540",
+   "dosya": "devletler.js",
+   "t": "-0331-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019595",
+   "dosya": "devletler.js",
+   "t": "-0281-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019248",
+   "dosya": "devletler.js",
+   "t": "-0749-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019350",
+   "dosya": "devletler.js",
+   "t": "-0589-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019872",
+   "dosya": "devletler.js",
+   "t": "-0026-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020090",
+   "dosya": "devletler.js",
+   "t": "0330-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020294",
+   "dosya": "devletler.js",
+   "t": "0525-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019269",
+   "dosya": "devletler.js",
+   "t": "-0714-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020036",
+   "dosya": "devletler.js",
+   "t": "0275-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020241",
+   "dosya": "devletler.js",
+   "t": "0490-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020268",
+   "dosya": "devletler.js",
+   "t": "0502-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020299",
+   "dosya": "devletler.js",
+   "t": "0528-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020027",
+   "dosya": "devletler.js",
+   "t": "0268-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020149",
+   "dosya": "devletler.js",
+   "t": "0403-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020363",
+   "dosya": "devletler.js",
+   "t": "0554-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020413",
+   "dosya": "devletler.js",
+   "t": "0580-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020511",
+   "dosya": "devletler.js",
+   "t": "0627-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020515",
+   "dosya": "devletler.js",
+   "t": "0628-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020653",
+   "dosya": "devletler.js",
+   "t": "0683-11-27",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020662",
+   "dosya": "devletler.js",
+   "t": "0691-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020765",
+   "dosya": "devletler.js",
+   "t": "0750-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020138",
+   "dosya": "devletler.js",
+   "t": "0395-01-17",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020147",
+   "dosya": "devletler.js",
+   "t": "0402-04-06",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020152",
+   "dosya": "devletler.js",
+   "t": "0408-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020154",
+   "dosya": "devletler.js",
+   "t": "0410-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020028",
+   "dosya": "devletler.js",
+   "t": "0269-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020030",
+   "dosya": "devletler.js",
+   "t": "0271-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020219",
+   "dosya": "devletler.js",
+   "t": "0476-09-04",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020295",
+   "dosya": "devletler.js",
+   "t": "0526-08-30",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020314",
+   "dosya": "devletler.js",
+   "t": "0535-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020322",
+   "dosya": "devletler.js",
+   "t": "0540-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020360",
+   "dosya": "devletler.js",
+   "t": "0553-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020395",
+   "dosya": "devletler.js",
+   "t": "0568-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-021110",
+   "dosya": "devletler.js",
+   "t": "0888-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-021449",
+   "dosya": "devletler.js",
+   "t": "0951-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020656",
+   "dosya": "devletler.js",
+   "t": "0685-05-20",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020983",
+   "dosya": "devletler.js",
+   "t": "0843-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020042",
+   "dosya": "devletler.js",
+   "t": "0286-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020045",
+   "dosya": "devletler.js",
+   "t": "0293-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-010195",
+   "dosya": "kronoloji_sinir_guney_g8.js",
+   "t": "1490-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018217",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1941-11-27",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018269",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1943-01-23",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018289",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1943-09-08",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018299",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1943-11-22",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018401",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1944-11-29",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018452",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-04-27",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018467",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-05-09",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018478",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-08-02",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018498",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-09-05",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018499",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-09-09",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018502",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-10-25",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018503",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-11-29",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018504",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1946-02-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018512",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1946-04-17",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018515",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1946-05-25",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018525",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1946-09-15",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018529",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-05-03",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018532",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-08-15",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018533",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-08-15",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018534",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-08-15",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018542",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-11-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018543",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-11-09",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018545",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-12-15",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018547",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-12-30",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018551",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-02-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018552",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-02-04",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018560",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-05-14",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018561",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-05-14",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018563",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-05-28",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018564",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-05-28",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018634",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1958-02-22",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018651",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018652",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-03",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018654",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-05",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018655",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-07",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018656",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-11",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018657",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-13",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018658",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-15",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018659",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-16",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018661",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-17",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018662",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-20",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018663",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-09-22",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018689",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1963-09-16",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018702",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1965-02-18",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018703",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1965-11-11",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018704",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1965-11-11",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018705",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-05-26",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018706",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-09-30",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018708",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-11-28",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018712",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-06-07",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-036902",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-06-05",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-036903",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-06-09",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018714",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-11-30",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018715",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-11-30",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018716",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-11-30",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018717",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-11-30",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018721",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1968-09-06",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018726",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1969-09-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018730",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1971-08-15",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018733",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1971-12-02",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018734",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1971-12-16",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018741",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1974-09-10",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018742",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1974-09-12",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018743",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1974-09-20",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-013136",
+   "dosya": "kronoloji_sinir_nokta2.js",
+   "t": "1707-05-12",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-013263",
+   "dosya": "kronoloji_sinir_nokta2.js",
+   "t": "1717-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-013341",
+   "dosya": "kronoloji_sinir_nokta2.js",
+   "t": "1723-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-007583",
+   "dosya": "kronoloji_sinir_nokta3.js",
+   "t": "1276-11-21",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-015138",
+   "dosya": "kronoloji_sinir_nokta3.js",
+   "t": "1832-05-27",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-016577",
+   "dosya": "kronoloji_sinir_nokta3.js",
+   "t": "1899-02-12",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-017835",
+   "dosya": "kronoloji_sinir_nokta3.js",
+   "t": "1929-02-11",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-018346",
+   "dosya": "kronoloji_sinir_nokta3.js",
+   "t": "1944-08-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000383",
+   "dosya": "olaylar_arkeoloji_afrika-iran.js",
+   "t": "-0944-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000083",
+   "dosya": "olaylar_arkeoloji_afrika-iran.js",
+   "t": "-4744-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000929",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-0099-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000667",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-0340-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000662",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-0349-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000591",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-0499-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000432",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-0742-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000429",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-0749-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000399",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-0864-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000394",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-0887-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000367",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-1099-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000307",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-1449-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000003",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-14961-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000271",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "t": "-1624-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-001000",
+   "dosya": "olaylar_arkeoloji_d3-misir-afrika.js",
+   "t": "-0029-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000686",
+   "dosya": "olaylar_arkeoloji_d3-misir-afrika.js",
+   "t": "-0331-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000372",
+   "dosya": "olaylar_arkeoloji_d3-misir-afrika.js",
+   "t": "-1079-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000303",
+   "dosya": "olaylar_arkeoloji_d3-misir-afrika.js",
+   "t": "-1479-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000053",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "t": "-6699-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000051",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "t": "-6749-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000032",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "t": "-8399-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000027",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "t": "-8649-01-01",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000012",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "t": "-9699-01-01",
+   "yalniz_yazim": true
+  }
+ ]
+}
