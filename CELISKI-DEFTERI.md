@@ -3753,3 +3753,12 @@ m-005952: TDV «Şam» (kayıttaki alıntı): yalnız yıl, 570/1174; gün 1174-
 
 ## Ç-IKIZ3-0101-1 (Kutsal İttifak'ın kuruluş günü, 1 Ocak 2027)
 m-012845 günü 5 Mart 1684 · silinen m-012846'nın kaydındaki Wien Geschichte Wiki («Johann Sobieski»): 27 Mart 1684 · TDV «Polonya» (kayıttaki alıntı): yalnız Mart 1684. Birleşen dört madde de 5 Mart günündeydi, gün değişmedi. KARAR: AÇIK; günü veren akademik kaynak okunmadı.
+
+## Ç-IKIZ4-0101-1 (Karamanoğlu Mehmed Bey'in ölüm günü, 1 Ocak 2027)
+m-007593: Cemâziyelâhir 676 / Kasım 1277 · m-007606: 17 Muharrem 676 / 20 Haziran 1277 (kaynaklar maddelerin kaynak alanında). KARAR: AÇIK; hakem araştırması yapılmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ4-0101-2 (Ogaden Savaşı'nın başlangıç günü, 1 Ocak 2027)
+m-995367: 23 Temmuz 1977 (silinen m-031079 da bu günü taşıyordu) · m-031077: 13 Temmuz 1977. KARAR: AÇIK; hakem araştırması yapılmadı, m-031077 ayrı duruyor.
+
+## Ç-IKIZ4-0101-3 (Mervân b. Muhammed'in 732 Hazar seferinde 40.000 sayısı, 1 Ocak 2027)
+m-002534: 40.000 kişilik İslâm ordusu · m-002532: 40.000 kişilik Hazar kuvveti (10.000 ölü, 7.000 esir) · m-020729: Hazar hakanı bir İslâm ordusunu yener. KARAR: AÇIK; kaynak metni yeniden okunmadı, maddeler birleştirilmedi.
