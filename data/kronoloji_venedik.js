@@ -74,9 +74,9 @@ window.KRONOLOJI_VENEDIK = [
 // I. DENİZ İMPARATORLUĞU VE ANAYASAL DÜZEN (1281-1400)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-007638","toprak":false,  odak_yer:["Kandiye (Girit)","Modon","Koron","Eğriboz"], t:"1281-01-01", b:"Levant imparatorluğu — XIII. yüzyıl sonunda Venedik'in elindekiler", ic_not_b:"eski b: Levant imparatorluğu — atlasın açılışında Venedik'in elindekiler", tur:"kurulus", onem:4, dunya:2, kapsam:"dis", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-007638", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Atlas penceresi açıldığında Venedik,»","toprak":false,  odak_yer:["Kandiye (Girit)","Modon","Koron","Eğriboz"], t:"1281-01-01", b:"Levant imparatorluğu — XIII. yüzyıl sonunda Venedik'in elindekiler", ic_not_b:"eski b: Levant imparatorluğu — atlasın açılışında Venedik'in elindekiler", tur:"kurulus", onem:4, dunya:2, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["toprak-kazanc","ekonomi","konu-askeri","konu-siyasi","konu-ekonomi"],
-  d:"Atlas penceresi açıldığında Venedik, Dördüncü Haçlı Seferi'nin paylaşımından doğan bir deniz imparatorluğunun sahibidir: Girit 1204'te 100.000 gümüş karşılığında devralınmıştır; Eğriboz, Modon ve Koron limanları ile Ege'deki dukalıklar ağın öteki halkalarıdır. Bu bir toprak devleti değil, bir liman ve rota zinciridir ve cumhuriyetin bütün siyaseti onu açık tutmaya dayanır.",
+  d:"XIII. yüzyılın sonunda Venedik, Dördüncü Haçlı Seferi'nin paylaşımından doğan bir deniz imparatorluğunun sahibidir: Girit 1204'te 100.000 gümüş karşılığında devralınmıştır; Eğriboz, Modon ve Koron limanları ile Ege'deki dukalıklar ağın öteki halkalarıdır. Bu bir toprak devleti değil, bir liman ve rota zinciridir ve cumhuriyetin bütün siyaseti onu açık tutmaya dayanır.",
   kaynak:"TDV `girit` (gövdesi okundu): \"12 Ağustos 1204'te yapılan bir anlaşma ile Girit'i 100.000 gümüş karşılığında Venedikliler'e bıraktı\" · TDV `venedik`: \"Dalmaçya sahilinde ve Ege denizindeki pek çok yer Venedik'e bağlı idi\"" },
 
 { kimlik:"m-007714","toprak":false,  t:"1284-10-31", b:"Duka altınının basılması", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"Venedik",

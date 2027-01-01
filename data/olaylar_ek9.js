@@ -279,10 +279,10 @@ window.OLAYLAR_EK9 = [
   d:"Berka'nın merkezi Bingazi 21 Ekim 1911'de, kıyıdaki dördüncü ve en önemli çıkarmayla işgal edildi. Böylece İtalya, savaş ilânından üç hafta sonra Trablusgarp vilâyetinin bütün büyük limanlarını (Trablus, Tobruk, Derne, Bingazi) elinde tutuyordu; ama hiçbirinin ardalanına giremedi. Savaşın kalan bir yılı, kıyıdaki bu dört noktadan içeri doğru sonuçsuz hamlelerle geçti.",
   kaynak:"trablusgarp-savasi", duygu:["😔"] },
 
-{ taraflar: ["osmanli"], kimlik:"m-016817","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1911-11-05", k:"kayip", etiket:["diplomasi","konu-askeri","konu-diplomasi"],
+{ taraflar: ["osmanli"], "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Kararnâme bu yüzden haritada Osmanlı rengini değiştirmez — hukukî sahiplik 1912'ye kadar Osmanlı'dadır, İtalyan denetimi taralı işgal olarak gösterilir.»", kimlik:"m-016817","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"ic", t:"1911-11-05", k:"kayip", etiket:["diplomasi","konu-askeri","konu-diplomasi"],
   b:"İtalya'nın tek taraflı ilhak kararnâmesi",
   gun:"5 Kasım 1911", yer:"Roma · Trablusgarp ve Berka", kisiler:"—",
-  d:"İtalya, savaş sürerken 5 Kasım 1911'de bir kararnâme çıkararak Trablusgarp ve Berka'yı ilhak ettiğini ilân etti. Osmanlı Devleti bunu tanımadı ve savaş bir yıl daha sürdü; ilhak ancak 18 Ekim 1912 Uşi Antlaşması'yla hukukî geçerlilik kazandı. Kararnâme bu yüzden haritada Osmanlı rengini değiştirmez — hukukî sahiplik 1912'ye kadar Osmanlı'dadır, İtalyan denetimi taralı işgal olarak gösterilir.", ic_not_d:"eski: Kararnâme bu yüzden haritada TABAN RENGİNİ değiştirmez — de jure sahiplik 1912'ye kadar Osmanlı'dadır, İtalyan denetimi işgal örtüsüdür.",
+  d:"İtalya, savaş sürerken 5 Kasım 1911'de bir kararnâme çıkararak Trablusgarp ve Berka'yı ilhak ettiğini ilân etti. Osmanlı Devleti bunu tanımadı ve savaş bir yıl daha sürdü; ilhak ancak 18 Ekim 1912 Uşi Antlaşması'yla hukukî geçerlilik kazandı. Hukukî sahiplik 1912'ye kadar Osmanlı'da kaldı.", ic_not_d:"eski: Kararnâme bu yüzden haritada TABAN RENGİNİ değiştirmez — de jure sahiplik 1912'ye kadar Osmanlı'dadır, İtalyan denetimi işgal örtüsüdür.",
   kaynak:"trablusgarp-savasi", duygu:["😔"], yer_id:"Trablus", odak_yer:["Trablus","Bingazi","Derne","Tobruk"], ic_not_yer:"Kararnâme Roma'da çıktı; kamera ilhakın konusu olan bölgeye bakar · gezi-osmanli9-3112" },
 
 // ---------------------------------------------------------------------------

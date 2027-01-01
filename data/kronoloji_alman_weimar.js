@@ -51,9 +51,9 @@ window.KRONOLOJI_ALMAN_WEIMAR = [
   kaynak:"AÇILDI/OKUNDU: LeMO Jahreschronik 1919 (dhm.de/lemo/jahreschronik/1919) — «6.2.: Die verfassunggebende Nationalversammlung eröffnet … in Weimar»; «11.2.: … wählt Friedrich Ebert zum Reichspräsidenten»; «13.2.: … Weimarer Koalition»; bpb IZPB Zeittafel: «11. Feb.: Ebert zum Reichspräsidenten gewählt»",
   ic_not:"" },
 
-{ kimlik:"m-034383","toprak":false,  odak_yer:["Erfurt"], t:"1919-07-31", devlet:"almanya", b:"Ulusal Meclis Weimar Anayasası'nı 262 'evet' - 75 'hayır' oyla kabul etti", tur:"anayasa", onem:4, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-034383", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(atlasta ayrı madde: 1919-08-11)»","toprak":false,  odak_yer:["Erfurt"], t:"1919-07-31", devlet:"almanya", b:"Ulusal Meclis Weimar Anayasası'nı 262 'evet' - 75 'hayır' oyla kabul etti", tur:"anayasa", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["siyaset","anayasa","weimar-cumhuriyeti","konu-hukuk"],
-  d:"Ulusal Meclis 31 Temmuz 1919'da anayasayı 262 evet, 75 hayır oyuyla kabul etti. Cumhurbaşkanı Ebert metni 11 Ağustos'ta imzaladı (atlasta ayrı madde: 1919-08-11); anayasa 14 Ağustos 1919'da Reichsgesetzblatt'ta yayımlanarak yürürlüğe girdi.",
+  d:"Ulusal Meclis 31 Temmuz 1919'da anayasayı 262 evet, 75 hayır oyuyla kabul etti. Cumhurbaşkanı Ebert metni 11 Ağustos'ta imzaladı; anayasa 14 Ağustos 1919'da Reichsgesetzblatt'ta yayımlanarak yürürlüğe girdi.",
   kaynak:"AÇILDI/OKUNDU: LeMO Jahreschronik 1919 (dhm.de/lemo/jahreschronik/1919) — «31.7.: Mit 262 Ja- zu 75 Nein-Stimmen …»; «11.8.: Ebert unterzeichnet»; «14.8.: … tritt … mit der Veröffentlichung im Reichsgesetzblatt in Kraft»; bpb IZPB Zeittafel: «14. Aug.: Weimarer Verfassung in Kraft»",
   ic_not:"Kronoloji_almanya.js'te 1919-08-11 'kabulü' maddesi var (Blackbourn, imza günü); bu madde Meclis oylaması (31.7) ve yürürlüğü (14.8) ayrı olaylar olarak ekler, çelişki değil — farklı olaylar." },
 

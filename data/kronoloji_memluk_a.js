@@ -48,10 +48,10 @@ window.KRONOLOJI_MEMLUK_A = [
   d:"Eyyûbî Sultanı el-Melikü'l-Âdil Seyfeddin, Selâhaddin'in kardeşi ve Eyyûbî imparatorluğunu yeniden birleştiren hükümdar, 31 Ağustos 1218'de 73-75 yaşında öldü. Ölümüne Dimyat'ı koruyan Nil'deki Zincir Kulesi'nin Beşinci Haçlı Seferi'ne düşmesinin yol açtığı söylenir; yerine oğlu el-Kâmil geçti.",
   kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 219-220: \"'Adil died on 31 August, 1218, at the age of seventy-three or seventy-five\"",
   ic_not:"Tek kaynak (Lane-Poole); TDV 'el-Melikü'l-Âdil' maddesi WebFetch'te okunamadı (yalnız arama sayfası) — çift teyit YOK, 'okunmadı' olarak yazılır. 7 Cemâziyelâhir 615 hicrî günü bilinen konvansiyonla uyumlu görünür ama burada doğrulanmadı." },
-{ taraflar: ["eyyubi"], kimlik:"m-038461","toprak":false,  t:"1221-08-26", b:"Haçlı ordusunun Mansûre önünden Dimyat'a kaçış girişimi — Nil taşkını ve bozgun", tur:"savas", onem:4, dunya:4, kapsam:"dis",
+{ taraflar: ["eyyubi"], "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(boşaltma atlasta 1221-08-29/09-08)»", kimlik:"m-038461","toprak":false,  t:"1221-08-26", b:"Haçlı ordusunun Mansûre önünden Dimyat'a kaçış girişimi — Nil taşkını ve bozgun", tur:"savas", onem:4, dunya:4, kapsam:"dis",
   etiket:["askeri","hacli","eyyubi"],
   yer_id:"Mansûre",
-  d:"Beşinci Haçlı Seferi ordusu, Mansûre'nin önünde Müslüman kuvvetlerin Nil bentlerini kesmesiyle sular içinde kaldı; 26 Ağustos gecesi dar bir geçitten Dimyat'a doğru kaçmaya çalıştı. Her yönden saldırıya uğrayan ordu iki gün iki gece direndikten sonra barış istemek zorunda kaldı ve Dimyat'ı boşaltmayı kabul etti (boşaltma atlasta 1221-08-29/09-08).",
+  d:"Beşinci Haçlı Seferi ordusu, Mansûre'nin önünde Müslüman kuvvetlerin Nil bentlerini kesmesiyle sular içinde kaldı; 26 Ağustos gecesi dar bir geçitten Dimyat'a doğru kaçmaya çalıştı. Her yönden saldırıya uğrayan ordu iki gün iki gece direndikten sonra barış istemek zorunda kaldı ve Dimyat'ı boşaltmayı kabul etti.",
   kaynak:"Lane-Poole, History of Egypt in the Middle Ages, s. 224: \"On the night of 26 August they made their desperate attempt to escape to Damietta\"",
   ic_not:"Tek kaynak (Lane-Poole). Yıl 1221 bağlamdan (Pelagius'un Kahire yürüyüşü, 1221 Dimyat tahliyesi); aynı sayfada yıl rakamı OCR'da silik. Boşaltma günü atlasta 1221-08-29 (Kâmil-Haçlı barışı, sehir_tarihce/ortadogu kayıtları)." },
 

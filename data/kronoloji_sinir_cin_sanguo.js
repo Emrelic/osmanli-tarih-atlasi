@@ -536,7 +536,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "BEYANLI YAKLAŞIKLIK: fiilî Han-Zhao yönetimi 309'dan; dönem başı vali kaçışı gününe bağlandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲辰 (永嘉二年 7. ay) → Jülyen 0308-08-04 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0308-08-05; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001280","toprak":true, 
+ { "kimlik":"m-001280", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «okunan kaynaklarda yok; harita burada boş döneme girer»","toprak":true, 
   "t": "0311-07-13",
   "devlet": "han-zhao",
   "taraflar": [
@@ -555,7 +555,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
    "konu-askeri",
    "cin-sanguo"
   ],
-  "ic_not_ham_d":"Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi okunan kaynaklarda yok → zincir burada beyanlı boşluğa girer.", "d": "Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi okunan kaynaklarda yok; harita burada boş döneme girer.",
+  "ic_not_ham_d":"Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi okunan kaynaklarda yok → zincir burada beyanlı boşluğa girer.", "d": "Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi bilinmiyor.",
   "kaynak": "Jin shu 5 (晉書/卷005, açıldı, okundu): 「六月癸未，劉曜、王彌、石勒同寇洛川…丁酉、劉曜、王彌入京師」 ; Zizhi tongjian 87 (zh.wikisource.org/wiki/資治通鑑/卷087, okundu): 「丁酉，王彌、呼延晏克宣陽門，入南宮，升太極前殿，縱兵大掠」 ; 「帝出華林園門，欲奔長安，漢兵追執之，幽於端門」",
   "ic_not_ham_gun":"13 Temmuz 311 (Jülyen; ganzhi 丁酉)", "gun": "13 Temmuz 311 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -588,14 +588,14 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "sinir_id": [],
   "ic_not": "Yalnız yıl teyitli (ay/gün yok): 313-01-01. Sonraki Zhao künyesi yok."
  },
- { "kimlik":"m-001287","toprak":true, 
+ { "kimlik":"m-001287", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(zincir burada dilim dışına çıkar)»","toprak":true, 
   "t": "0316-12-11",
   "devlet": "dogu-jin",
   "taraflar": [
    "dogu-jin",
    "bati-jin"
   ],
-  "b": "Batı Jin'in sonu: Changsha Jin devletinin güney kolunda kaldı (zincir burada dilim dışına çıkar)",
+  "b": "Batı Jin'in sonu: Changsha Jin devletinin güney kolunda kaldı",
   "tur": "siyaset",
   "onem": 1,
   "dunya": 1,
@@ -615,14 +615,14 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Künye geçişi (Batı Jin → Doğu Jin): Doğu Jin künyesi f=0317-01-01. Nanjing için Sima Rui 317-04-06 (Jin shu 6).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 (建興四年 11. ay) → Jülyen 0316-12-11 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0316-12-12; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001288","toprak":true, 
+ { "kimlik":"m-001288", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(zincir burada dilim dışına çıkar)»","toprak":true, 
   "t": "0316-12-11",
   "devlet": "dogu-jin",
   "taraflar": [
    "dogu-jin",
    "bati-jin"
   ],
-  "b": "Batı Jin'in sonu: Fuzhou Jin devletinin güney kolunda kaldı (zincir burada dilim dışına çıkar)",
+  "b": "Batı Jin'in sonu: Fuzhou Jin devletinin güney kolunda kaldı",
   "tur": "siyaset",
   "onem": 1,
   "dunya": 1,
@@ -642,14 +642,14 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Künye geçişi (Batı Jin → Doğu Jin): Doğu Jin künyesi f=0317-01-01. Nanjing için Sima Rui 317-04-06 (Jin shu 6).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 (建興四年 11. ay) → Jülyen 0316-12-11 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0316-12-12; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001289","toprak":true, 
+ { "kimlik":"m-001289", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(zincir burada dilim dışına çıkar)»","toprak":true, 
   "t": "0316-12-11",
   "devlet": "dogu-jin",
   "taraflar": [
    "dogu-jin",
    "bati-jin"
   ],
-  "b": "Batı Jin'in sonu: Nanking Jin devletinin güney kolunda kaldı (zincir burada dilim dışına çıkar)",
+  "b": "Batı Jin'in sonu: Nanking Jin devletinin güney kolunda kaldı",
   "tur": "siyaset",
   "onem": 1,
   "dunya": 1,

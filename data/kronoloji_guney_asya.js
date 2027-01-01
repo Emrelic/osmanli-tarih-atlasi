@@ -173,9 +173,9 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Sir Charles Napier'in çok daha küçük fakat topçu bakımından üstün kuvveti, Haydarâbâd'ın kuzeyindeki Miyânî'de Belûç ordusunu dağıttı. Mîrler teslim oldu; altı asırlık yerli hânedanlar çizgisi bu muharebeyle kapandı.", ic_not_d:"LAB-3112 d’den taşındı: [Sind — Talpur]",
   kaynak:"sind (TDV): \"nihayet 1843'te imparatorluğun Bombay eyaletine bağlandı\"; muharebe için Cambridge History of India, V" },
 
-{ kimlik:"m-015362","toprak":true,  taraflar:["sind","ingiliz-hindistani"], t:"1843-03-24", b:"Dubba Muharebesi Sind'in fethini tamamladı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-015362", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; bölge bundan sonra ayrı bir siyasî varlık olarak haritada görünmeyecekti»","toprak":true,  taraflar:["sind","ingiliz-hindistani"], t:"1843-03-24", b:"Dubba Muharebesi Sind'in fethini tamamladı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","son","konu-askeri","konu-siyasi"], yer_id:"Haydarâbâd (Sind)",
-  d:"Mîrpûr mîri Şîr Muhammed'in son direnişi Haydarâbâd yakınlarında kırıldı. Sind İngiliz Hindistanı'na katılarak Bombay eyaletine bağlandı; bölge bundan sonra ayrı bir siyasî varlık olarak haritada görünmeyecekti.", ic_not_d:"LAB-3112 d’den taşındı: [Sind]",
+  d:"Mîrpûr mîri Şîr Muhammed'in son direnişi Haydarâbâd yakınlarında kırıldı. Sind İngiliz Hindistanı'na katılarak Bombay eyaletine bağlandı.", ic_not_d:"LAB-3112 d’den taşındı: [Sind]",
   kaynak:"sind (TDV); Cambridge History of India, V" },
 
 // ═══════════════════════════════════════════════════════════════════════════

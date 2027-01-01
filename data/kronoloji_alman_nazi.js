@@ -24,9 +24,9 @@
 
 window.KRONOLOJI_ALMAN_NAZI = [
 
-{ kimlik:"m-034435","toprak":false,  t:"1933-02-27", devlet:"almanya", b:"Reichstag binası yangınla yandı", tur:"rejim", onem:4, dunya:4, kapsam:"ic", yer_id:"Berlin",
+{ kimlik:"m-034435", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(bu kararname atlasta ayrıca kayıtlıdır, 1933-02-28)»","toprak":false,  t:"1933-02-27", devlet:"almanya", b:"Reichstag binası yangınla yandı", tur:"rejim", onem:4, dunya:4, kapsam:"ic", yer_id:"Berlin",
   etiket:["siyaset","rejim","nazi-almanyasi","konu-siyasi"],
-  d:"Berlin'deki Reichstag (parlamento) binası kundaklama sonucu yandı. Ertesi gün çıkarılan kararnameyle temel haklar askıya alındı (bu kararname atlasta ayrıca kayıtlıdır, 1933-02-28); yangın muhalefete karşı olağanüstü hâl uygulamalarının gerekçesi yapıldı.",
+  d:"Berlin'deki Reichstag (parlamento) binası kundaklama sonucu yandı. Ertesi gün çıkarılan kararnameyle temel haklar askıya alındı; yangın muhalefete karşı olağanüstü hâl uygulamalarının gerekçesi yapıldı.",
   kaynak:"USHMM, '1933: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1933-key-dates (OKUNDU): \"February 27 The German parliament (Reichstag) building burns down due to arson.\"",
   ic_not:"Gün açılan sayfadan okundu. Yangının failinin kim olduğu tartışması bu maddede hükme bağlanmadı; yalnız USHMM'nin 'arson' ifadesi alındı. Britannica 'Reichstag fire' sayfası açılamadı: HTTP 403." },
 

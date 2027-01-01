@@ -6880,7 +6880,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1089-90 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005124","toprak":true,  "odak_yer":["Angkor"], 
+ { "kimlik":"m-005124", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Künyedeki 1100 yuvarlak bir sınırdır.»","toprak":true,  "odak_yer":["Angkor"], 
   "t": "1100-01-01",
   "ic_not_ham_b":"Dvaravati'nin sonu: 11. yy'da Khmer genişlemesi, Mon bölgesi Khmer altında (künye t=1100)", "b": "Dvaravati'nin sonu: 11. yy'da Khmer genişlemesi, Mon bölgesi Khmer altında",
   "tur": "son",
@@ -6896,7 +6896,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "dvaravati",
    "angkor-kmer"
   ],
-  "d": "Coedès'e göre 11. yy'da Khmerler Lavo'ya yerleşti, 12. yy'da etkileri Haripunjaya sınırına kadar uzandı; Dvaravati'nin Menam havzasındaki merkezi bu süreçte Khmer ve Mon sonrası yapılarına karıştı. Künyedeki 1100 yuvarlak bir sınırdır.",
+  "d": "Coedès'e göre 11. yy'da Khmerler Lavo'ya yerleşti, 12. yy'da etkileri Haripunjaya sınırına kadar uzandı; Dvaravati'nin Menam havzasındaki merkezi bu süreçte Khmer ve Mon sonrası yapılarına karıştı.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-8: «In the eleventh the Khmers had established themselves at Lavo, and in the twelfth they had extended their domination to the borders of the kingdom of Haripunjaya»",
   "ic_not_ham_gun":"11.-12. yy; 1100 künye değeri", "gun": "11.-12. yüzyıl",
   "kesinlik": "yuzyil",
@@ -10264,7 +10264,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 977 (VS 1034; Majumdar IV)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-004255","toprak":true,  "odak_yer":["Anuradhapura"], 
+ { "kimlik":"m-004255", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Çola devleti atlas kimliği bu kümede yoktur (başka küme).»","toprak":true,  "odak_yer":["Anuradhapura"], 
   "t": "1017-01-01",
   "b": "Çolalar Anuradhapura krallığının son kralını yakalayıp adayı ele geçirdi",
   "tur": "isgal",
@@ -10278,7 +10278,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "taraflar": [
    "anuradhapura"
   ],
-  "d": "Rajaraja adanın kuzeyini fethedip Mummudi-Cholamandalam adını vermişti; oğlu Rajendra güneyi 1017'de ya da biraz önce aldı, kral Mahendra V hazineleriyle birlikte Çola'ya gönderildi. Çolalar Polonnaruva'yı üs yaptı. Çola devleti atlas kimliği bu kümede yoktur (başka küme).",
+  "d": "Rajaraja adanın kuzeyini fethedip Mummudi-Cholamandalam adını vermişti; oğlu Rajendra güneyi 1017'de ya da biraz önce aldı, kral Mahendra V hazineleriyle birlikte Çola'ya gönderildi. Çolalar Polonnaruva'yı üs yaptı.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Ceylon»: \"in or shortly before A.D. 1017\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Ceylon»: \"Mahendra V was then sent with all his treasures to the Chola king in India\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Ceylon»: \"With Pulatthinagara (modern Polonnaruva) as their base, the Cholas held complete sway over Rajarashtra or North Ceylon.\"",
   "gun": "A.D. 1017 (Majumdar IV; \"in or shortly before\")",
   "kesinlik": "yil",
