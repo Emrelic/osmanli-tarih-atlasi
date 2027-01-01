@@ -322,11 +322,11 @@ window.KRONOLOJI_COK_LIBYA = [
   gun:"23 Ekim 1911",
   ic_not_d:"trablusgarp-ocagi künyesi 1911-10-09'da bitiyor; taraf italya yazıldı." },
 
-{ kimlik:"m-016821","toprak":false,  t:"1912-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Mart 1912 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1912-01-01 → 1912-03-01; dayanak: Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak · LAB-3112c (sayfa görülmedi, geri dönüş): t 1912-03-01 → 1912-01-01 (eski yıl günü); aday: Mart 1912; TDV/senusi-ahmed-serif denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\"", kesinlik:"yil", b:"Senûsî ihvanı Bingazi'ye saldırdı — İtalyanlar zor durumda kaldı", tur:"savas", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-016821","toprak":false,  t:"1912-03-01", ic_not_gun:"LAB-3112c: önceki etiket: Mart 1912 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1912-01-01 → 1912-03-01; dayanak: Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak · LAB-3112c (sayfa görülmedi, geri dönüş): t 1912-03-01 → 1912-01-01 (eski yıl günü); aday: Mart 1912; TDV/senusi-ahmed-serif denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\" · OSMANLI-0101-2 (01.01.2027): t 1912-01-01 → 1912-03-01, ay düzeyi. Gaibi Bingazi önündeki İki Hurma çarpışmasını 12 Mart 1912’ye koyar ama Senûsîleri anmaz; aynı olay olduğu çıkarımdır, gün yazılmadı. Koşu 1231b’ye yetişmedi; 1231b’den sonraki ilk tam koşuda görünür", kesinlik:"ay", b:"Senûsî ihvanı Bingazi'ye saldırdı — İtalyanlar zor durumda kaldı", tur:"savas", onem:3, dunya:1, kapsam:"dis",
   etiket:["savas","konu-askeri"], yer_id:"Bingazi", taraflar:["senusi","italya"],
   d:"Ahmed Şerîf'in cihad çağrısıyla toplanan ve Osmanlı subaylarınca eğitilen Senûsî ihvanı İtalyan işgalindeki Bingazi'ye saldırdı. Aynı dönemde Enver Bey kumandasındaki birlikler Derne'ye büyük bir saldırı düzenledi. İtalyanlar kıyı şeridine hapsolmuş durumdaydı.",
-  kaynak:"TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\"",
-  gun:"1912" },
+  kaynak:"TDV `senusi-ahmed-serif`: \"Mart 1912’de Senûsî ihvanı Bingazi’ye saldırarak İtalyanlar’ı zor duruma düşürdü\" · OSMANLI-0101-2 (01.01.2027): A. Gaibi, «Due Palme», Enciclopedia Italiana (1932), treccani.it (ARASTIRMA-MAC-2-0101’de okundu)",
+  gun:"Mart 1912" },
 
 { kimlik:"m-016849","toprak":true,  t:"1912-10-15", b:"Padişah fermanıyla Trablusgarp ve Bingazi'ye kâğıt üzerinde muhtariyet verildi", tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyasi","konu-siyasi","konu-diplomasi"], yer_id:"Trablus", taraflar:["italya"],
@@ -379,11 +379,11 @@ window.KRONOLOJI_COK_LIBYA = [
   kaynak:"TDV `senusi-ahmed-serif`: \"Ancak İngilizler 24 Mart 1916’da Sellûm’u geri aldılar\"",
   gun:"24 Mart 1916" },
 
-{ kimlik:"m-017181", t:"1917-01-01", ic_not_gun:"LAB-3112c: önceki etiket: Nisan 1917 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1917-01-01 → 1917-04-01; dayanak: 1917 yılı Nisan ayında · LAB-3112c (sayfa görülmedi, geri dönüş): t 1917-04-01 → 1917-01-01 (eski yıl günü); aday: Nisan 1917; TDV/senusiyye denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\"", kesinlik:"yil", b:"Akrama Antlaşması — Muhammed İdrîs İngiliz ve İtalyanlarla uzlaştı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-017181", t:"1917-04-01", ic_not_gun:"LAB-3112c: önceki etiket: Nisan 1917 (TDV gün vermez)", ic_not_t:"LAB-3112: t 1917-01-01 → 1917-04-01; dayanak: 1917 yılı Nisan ayında · LAB-3112c (sayfa görülmedi, geri dönüş): t 1917-04-01 → 1917-01-01 (eski yıl günü); aday: Nisan 1917; TDV/senusiyye denenmedi (site 403 veriyor); kayıttaki dayanak: TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\" · OSMANLI-0101 (01.01.2027): t 1917-01-01 → 1917-04-01 (ay düzeyi, ayın ilk günü).", kesinlik:"ay", b:"Akrama Antlaşması — Muhammed İdrîs İngiliz ve İtalyanlarla uzlaştı", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
   etiket:["antlasma","konu-diplomasi"], yer_id:"Tobruk", taraflar:["senusi","italya","ingiltere"],
   d:"Tarikatın başına geçen Muhammed İdrîs, Mısır'daki İngilizler ve İtalyanlarla görüşerek Tobruk yakınındaki Akrama'da bir antlaşma imzaladı. Bingazi ve çevresinin sahibi kabul edilen İdrîs, İtalyan işgalini kısmen tanımış oldu. Antlaşma Ahmed Şerîf ile İdrîs arasındaki ayrılığı açığa çıkardı.",
-  kaynak:"TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\"",
-  gun:"1917" },
+  kaynak:"TDV `senusiyye`: \"1917 yılı Nisan ayında Tobruk yakınındaki Akrama’da bir antlaşma imzaladı\" · «Cirenaica», Enciclopedia Italiana, treccani.it: «el-Àcroma, aprile 1917» (ARASTIRMA-MAC-0101’de okundu)",
+  gun:"Nisan 1917" },
 
 { kimlik:"m-017332","toprak":false,  t:"1918-08-30", b:"Ahmed Şerîf es-Senûsî Libya'dan ayrılıp İstanbul'a geldi", tur:"siyaset", onem:4, dunya:2, kapsam:"dis",
   etiket:["siyasi","konu-siyasi"], yer_id:"", odak_yer:["Ecdâbiye","Sirte"], taraflar:["senusi"],

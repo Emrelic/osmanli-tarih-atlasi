@@ -224,11 +224,11 @@ window.OLAYLAR_EK8 = [
    "🤝"
   ]
  },
- { "taraflar": ["sammar"], "kimlik":"m-015203","toprak":true, "bolge": 3, 
+ { "taraflar": ["sammar","hail-ibn-ali"], "kimlik":"m-015203","toprak":true, "bolge": 3, 
   "t": "1835-01-01",
   "b": "Abdullah b. Reşîd Hâil emirliğini ele geçirdi — Şammar (Reşîdî) hânedanının kuruluşu",
   "tur": "kurulus",
-  "onem": 2,
+  "onem": 5,
   "dunya": 1,
   "kapsam": "dis",
   "etiket": [
@@ -238,9 +238,8 @@ window.OLAYLAR_EK8 = [
    "konu-hanedan"
   ],
   "yer_id": "Hâil",
-  "d": "1818'de Mehmed Ali Paşa kuvvetlerinin Dir'iyye'yi düşürmesiyle Cebelişemmer bölgesi Suûdî hâkimiyetinden çıktı ve emirlik İbn Ali ailesinin elinde kaldı. Osmanlı hâkimiyetinin yeniden tesisini destekleyen Abdullah b. Reşîd, kardeşi Ubeyd ile birlikte İbn Ali ailesine karşı giriştiği mücadeleyi 1835'te kazanarak Hâil emirliğini ele geçirdi ve Reşîdî hânedanının hâkimiyetini kurdu.", "ic_not_d": "TDV kaynağı yalnız yılı veriyor, gün belirtmiyor.  VERİ NOTU: data/yerlesimler.js'teki Hâil kaydı bu değişimi 1836-01-01 olarak taşıyor (1 yıl fark) — Değişmez 2 senkronu için yerleşim tarihinin 1835-01-01'e çekilmesi gerekir; bu düzeltme Yerleşim/Entegrasyon oturumuna aittir, benim yetkim dışında.",
-  "kaynak": "residiler"
- },
+  "d": "1818'de Mehmed Ali Paşa kuvvetlerinin Dir'iyye'yi düşürmesiyle Cebelişemmer bölgesi Suûdî hâkimiyetinden çıktı ve emirlik İbn Ali ailesinin elinde kaldı. Osmanlı hâkimiyetinin yeniden tesisini destekleyen Abdullah b. Reşîd, kardeşi Ubeyd ile birlikte İbn Ali ailesine karşı giriştiği mücadeleyi 1835'te kazanarak Hâil emirliğini ele geçirdi ve Reşîdî hânedanının hâkimiyetini kurdu.", "ic_not_d": "IRAN-0101: Nefud da 1836-01-01’den 1835-01-01’e çekildi (TDV residiler: 1835); m-015204 ona daha önce katılan m-027330 ve m-027325 künye ikizlerini de taşıyordu.",
+  "kaynak": "residiler","ic_not_birlesim":"IRAN-0101 (01.01.2027), aynı olayın ikiz maddeleri birleştirildi; silinen: m-015204 1835-01-01 «Abdullah b. Reşîd Hâil emirliğini İbn Ali ailesinden aldı — Şammar (Reşîdî) Emirliği kuruldu» (kronoloji_cok_arabistan2.js; kaynağı: TDV residiler ('Hâil (Hâyil) merkez olmak üzere Cebelişemmer bölgesinin yönetimini ellerinde bulunduran Reşîdîler, Şemmer kabilesinin dört kolundan en büyüğü olan Abde'ye mensuptur'; 'kardeşi Ubeyd ile birlikte İbn Ali ailesine karşı başlattığı mücadele 1835'te Abdullah b. Reşîd'in Hâil emirliğini ele geçirmesiyle sonuçlandı'))","yer":"Hâil, Nefud çölü"},
  { "taraflar": ["osmanli","fransa"], kimlik:"m-017579","toprak":true,  onem:5, dunya:4, bolge_onem:5, puan_s:"v2", tur:"antlasma","kapsam": "ic", 
   "t": "1920-08-10",
   "k": "antlasma",
