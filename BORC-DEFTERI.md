@@ -6050,3 +6050,14 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
 - [ ] B-ISG-0101D-1: Buşehr 1856-57 İngiliz işgali haritada yok (m-039054 toprak:false). Gereken: giriş ve tahliye günü okunmuş kaynaktan; sonra yerlesimler'e isg ingiltere.
+
+## METIN-C-0101 (1 Ocak 2027, dal metin-c-0101; metin temizliği C: MOTOR, ITALYA, KUZEY, DOGUASYA, DIGER)
+- [ ] B-METINC-0101-1: m-946207 günü (16 Temmuz 1814) okunan kaynakta (Petre, Simon Bolivar) bulunamadı; Petre kralcıları 9 Temmuz’da Caracas’ta gösterir. Gün değiştirilmedi.
+- [ ] B-METINC-0101-2: m-985181 kaydı 20 Eylül 1631; DBI «Carlo I Gonzaga Nevers» 21 Eylül verir. Metin aya indirildi, gün değiştirilmedi.
+- [ ] B-METINC-0101-3: Cividale 13 Temmuz 1419’da Venedik’e teslim oldu, atlas 1420 günüyle gösterir (m-940646); Udine günü EI 16 Haziran 1420, Zannini 6 Haziran. Yerleşim ucu hakemli karar ister.
+- [ ] B-METINC-0101-4: m-014745 Modena’ya dönüş günü: EI 19 Temmuz 1814, DBI 15 Temmuz 1814. Hakemli karar ister.
+- [ ] B-METINC-0101-5: m-018475 günü (5 Temmuz 1945, Szczecin’in devri) okunan kaynakta yok; Potsdam bildirisi 2 Ağustos 1945. Szczecin için akademik kaynak bu turda aranmadı (denenmedi).
+- [ ] B-METINC-0101-6: m-959310 Kolding günü: lex.dk 17 Şubat 1864, Hering cildi 10. bölüm 18 Şubat. Gün değiştirilmedi.
+- [ ] B-METINC-0101-7: Açılamadı (TDV kapalı): m-015087, m-009033, m-009770’in TDV dayanaklı cümleleri. Denenmedi: m-966109 yasa metni (Burma Country Study ile yetinildi), m-959306 Hämeenlinna 7 Mart 1808 (tezin yalnız özeti okundu), m-039692 Holterman (Nisan 1602), m-977003 Stacey s. 594, m-991261 Hazrecî s. 55.
+- [ ] B-METINC-0101-8: m-012645 (Zeelandia’nın teslimi) dayanağı blog ve Vikipedi; akademik kaynak bu turda aranmadı (denenmedi).
+- [ ] B-METINC-0101-9: DOGUASYA paketinin 97 maddesinde yalnız yer adı listesi taşıyan cümleler bakıldı; öteki cümleler kaynakla karşılaştırılmadı (denenmedi, brif sınırı).
