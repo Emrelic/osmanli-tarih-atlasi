@@ -50,3 +50,8 @@ S-33	gonja	1899-01-01#1	kuşku	1899 karesinde Aşanti hâlâ bağımsız boyalı
 S-33	gambiya-mandinka	1894-01-01#1	kuşku	Gambiya gövdesi nehrin güneyinde Kolda ve Diouloulou yörelerine taşıyor ve Britanya parçaları kopuk duruyor; S-29'daki aynı kök (veride 30.12'den beri fransa-cumhuriyet, sonraki koşuda düzelmeli).
 S-34	fante	1868-01-01#1	kesin	Fante Konfederasyonu haritada hiç yok (Mankessim yöresi Britanya/Aşanti boyalı); devletler.js'te 1868-1873 künyesi var, yerlesimler*.js'te d:"fante" taşıyan tek yerleşim yok (bütün fante maddeleri boş görünüyor). [veride teyitli]
 S-34	fante	1868-01-01#2	kuşku	1868 karesinde Akra Aşanti boyalı (veride Accra 1701-1874 asanti); Akra'nın o yıllarda Britanya elinde olduğu kaynakla sınanmalı.
+S-35	denyanke	1512-01-01#1	kamera	Futa Toro'da (Senegal vadisi) kuruluş maddesinde kamera Uganda'ya gidiyor; devletler.js odak_yer "Fort Portal" (Toro krallığı karışması).
+S-35	denyanke	1537-01-01#1	kesin	Denyanke Krallığı haritada hiç yok; künye 1512-1776 ama yerlesimler*.js'te d:"denyanke" taşıyan tek yerleşim yok, Senegal vadisi Colof/Valo boyalı ya da boş (bütün denyanke maddeleri). [veride teyitli]
+S-35	denyanke	1776-01-01#1	kamera	Torodbe devrimi maddesinde de kamera Uganda'ya gidiyor (odak_yer "Fort Portal").
+S-35	dendi	1591-01-01#1	kesin	Dendi Krallığı haritada hiç yok; künye 1591-1901 ama d:"dendi" taşıyan tek yerleşim yok (bütün dendi maddeleri). [veride teyitli]
+S-35	dendi	1591-01-01#1	kamera	Askia Nuh'un Dendi'ye çekilişi maddesinde kamera Timbuktu-Gao batısında geniş görünümde, Dendi (Nijer güneyi) merkeze gelmiyor (odak_yer "Gao").
