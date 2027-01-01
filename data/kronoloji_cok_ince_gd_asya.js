@@ -100,10 +100,10 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   kaynak:"Htin Aung, A History of Burma (Columbia UP, 1967) · Michael Aung-Thwin & Maitrii Aung-Thwin, A History of Myanmar since Ancient Times (Reaktion, 2012). Sayfa verilmedi.",
   taraflar:["konbaung","ingiliz-hindistani","ingiliz-burma","ahom"], etiket:["konu-diplomasi","konu-siyasi"], ic_not_gasya0101:"GASYA-0101: ikizleri m-027193 bu maddeye birleştirildi. Silinen metinler: m-027193 (1826-01-01): «Yandabo Antlaşması Assam'ı İngiliz Doğu Hindistan Şirketi'ne bıraktı»" },
 
-{ kimlik:"m-015538","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1852-12-20", k:"siyasi",tur:"siyasi", b:"İngiltere Pegu eyaletini ilhak etti — Birmanya denizle bağını yitirdi", yer_id:"Pegu",
+{ kimlik:"m-015538","ic_not_ikiz":"HAVVA1850-0101: 1852-12-20 «İkinci Anglo-Burma Savaşı'nda Pegu (Alt Burma) Britanya'ya ilhak edildi.» kaydı aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Lost Footsteps (lostfootsteps.org/en/history/second-anglo-burmese-war).","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1852-12-20", k:"siyasi",tur:"siyasi", b:"İngiltere Pegu eyaletini ilhak etti — Birmanya denizle bağını yitirdi", yer_id:"Pegu",
   gun:"20 Aralık 1852", yer:"Rangoon",
-  d:"İkinci Anglo-Birman Savaşı'nda Rangoon ve Pegu'yu alan İngiltere, Dalhousie'nin bildirisiyle Aşağı Birmanya'yı (Pegu) tek taraflı olarak ilhak etti; barış antlaşması yapılmadı. Konbaung krallığı böylece tüm kıyı şeridini kaybetti ve yalnız Yukarı Birmanya'ya sıkıştı.",
-  kaynak:"Htin Aung, A History of Burma (Columbia UP, 1967) · Michael Aung-Thwin & Maitrii Aung-Thwin, A History of Myanmar since Ancient Times (Reaktion, 2012). Sayfa verilmedi.",
+  d:"İkinci Anglo-Birman Savaşı’nda Rangun ve Pegu’yu alan İngiltere, Dalhousie’nin bildirisiyle Aşağı Birmanya’yı tek taraflı olarak ilhak etti; barış antlaşması yapılmadı. İlhak Rangun, Pathein ve Henzada’yı da kapsadı. Konbaung krallığı kıyı şeridinin tamamını kaybetti ve Yukarı Birmanya’ya sıkıştı.",
+  kaynak:"D. G. E. Hall, A History of South-East Asia (okundu 1.01.2027), s. 651: «On 20 December 1852 the proclamation was read … at Rangoon» · Htin Aung, A History of Burma (Columbia UP, 1967) · Michael Aung-Thwin & Maitrii Aung-Thwin, A History of Myanmar since Ancient Times (Reaktion, 2012). Sayfa verilmedi.",
   taraflar:["konbaung","ingiliz-hindistani"], etiket:["konu-siyasi","konu-askeri"] },
 
 // ── LAN XANG ───────────────────────────────────────────────────────
@@ -301,6 +301,6 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   d:"Java Denizi savaşının ardından Cava'daki Hollanda kuvvetleri teslim oldu; Genel Vali van Starkenborgh tutuklandı. 1942-1945 Japon işgali başladı.",
   kaynak:"M. C. Ricklefs, A History of Modern Indonesia since c.1200 (3. bs.), Japon işgali bölümü (archive.org tam metin okundu): «On 8 March 1942 the Dutch in Java surrendered and Governor-General van Starkenborgh was arrested»; TDV endonezya: «1942-1945 yılları arasındaki Japon dönemi»",
   ic_not:"Gün çelişkisi: Ricklefs 8 Mart 1942; atlas yerleşim pencereleri 1942-03-09 (Hollanda Doğu Hint → Japonya, ~70 yerleşim). İkinci tam metin okunmadı (hakemli karar için bağımsız kaynak gerekir); madde Ricklefs gününde (1 gün fark, D2 ±30 içinde) bırakıldı, pencere günü değişmedi → kuyruk.",
-  taraflar:["hollanda-dogu-hint","meiji-japonya"], etiket:["konu-askeri","konu-siyasi"] }
-
+  taraflar:["hollanda-dogu-hint","meiji-japonya"], etiket:["konu-askeri","konu-siyasi"] },
+{"kimlik":"m-992702","toprak":true,"t":"1852-04-14","kesinlik":"ay","gun":"Nisan 1852","onem":3,"dunya":1,"bolge_onem":3,"k":"askeri","tur":"isgal","yer_id":"Rangun (Yangon)","yer":"Rangun","taraflar":["konbaung","ingiliz-hindistani"],"etiket":["konu-askeri"],"b":"İngiliz kuvvetleri Rangun ve Martaban’ı işgal etti","d":"Dalhousie’nin Ava sarayına verdiği ültimatomun süresi 1 Nisan’da cevapsız doldu. Birkaç gün sonra İngiliz kuvvetleri iki limanı aldı; Aşağı Birmanya’nın ilhakı 20 Aralık’ta ilan edildi.","kaynak":"D. G. E. Hall, A History of South-East Asia (okundu 1.01.2027), s. 650-651","ic_not":"İşgal dilimi (isg) bu maddedir; gün kaynakta yok, ay yazıldı · HAVVA1850-0101"}
 ];

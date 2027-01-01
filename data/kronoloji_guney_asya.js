@@ -308,10 +308,6 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Okul açmak, gazete çıkarmak ve kölelik reformuna girişmek isteyen başvezir, birkaç ay içinde aile içi bir darbeyle uzaklaştırıldı. Rana düzeninin kendi içinden gelen değişimi bile kaldıramadığı bu vaka, XX. yüzyıl başındaki durgunluğun sebebini açıklar.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Rana]",
   kaynak:"Landon, Nepal I (1928) Ek II başbakanlar listesi ve Rana soy tablosu: Deva Sham Sher Prime Minister 5 Mart 1901, 'removed from office 26th June 1901', ö. 20 Şubat 1914; Whelpton (2005) s.~: Dev Şemşer 1901'de maharaja, kardeşlerince 114 gün sonra devrildi (Bir'in ölümünü 'Nisan 1901' yazar, Landon 5 Mart)" },
 
-{ kimlik:"m-017763", taraflar:["nepal"], t:"1923-10-29", b:"Nepal, İngiltere ile tam bağımsızlığını tanıyan antlaşmayı müzakere ediyordu", gun:"1923", tur:"diplomasi", onem:5, dunya:3, kapsam:"dis",
-  etiket:["diplomasi","bagimsizlik","konu-siyasi","konu-diplomasi"], yer_id:"Katmandu",
-  d:"I. Dünya Savaşı'nda İngiltere'ye verilen asker desteğinin karşılığı olarak Nepal'in bağımsızlığını açıkça tanıyan antlaşma bu yıl içinde imzalandı (21 Aralık 1923). Krallık, Hint alt kıtasında hiç sömürgeleşmeden kalan tek büyük devlet olarak kaldı.", ic_not_d:"Atlasın ufku 29 Ekim 1923'te bittiği için madde bu güne yerleştirildi; antlaşmanın gerçek tarihi metinde açıkça yazılıdır. · LAB-3112 d’den taşındı: [Nepal — Rana]",
-  kaynak:"nepal (TDV): \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923)\"" },
 
 // ═══════════════════════════════════════════════════════════════════════════
 // RACPUT DEVLETLERİ — Mevâr (Sisodiya) · Mârvâr (Rathor) · Amber/Caypûr
@@ -660,7 +656,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-016435","toprak":true,  taraflar:["manipur"], t:"1891-04-23", b:"Khongcom Muharebesi: Manipûr direnişi kırıldı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","yenilgi","son","konu-askeri","konu-siyasi"], yer_id:"İmphâl (Manipûr)",
   d:"Paona Bricabâşî kumandasındaki Meitei kuvvetleri, üç koldan gelen İngiliz ordusuna Khongcom tepesinde karşı koydu ve son askere kadar direndi. Yenilgiyle krallığın bağımsızlığı sona erdi; Manipûr, İngiliz himayesinde bir prensliğe dönüştürüldü. (Khongcom, İmphâl'in güneydoğusundadır.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı · LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, a.g.e.; Cambridge History of India, VI; 19.12.2026: EB1911'de arandı, tarih bulunamadı" },
+  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, a.g.e.; Cambridge History of India, VI; 19.12.2026: EB1911'de arandı, tarih bulunamadı · The Imperial Gazetteer of India, XVII (Oxford 1908; archive.org nüshası, okundu 1.01.2027), s. 188 (savaşın akışı; Khongcom adı geçmez)" },
 
 { kimlik:"m-016440","toprak":false,  taraflar:["manipur","ingiliz-hindistani"], t:"1891-08-13", b:"Tikendracît Singh ve Thangal General idam edildi", tur:"olum", onem:4, dunya:2, kapsam:"dis",
   etiket:["idam","direnis","konu-kisiler","konu-isyan"], yer_id:"İmphâl (Manipûr)",

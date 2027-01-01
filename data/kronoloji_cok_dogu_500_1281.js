@@ -13534,7 +13534,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "İlk ayaklanmanın yılı alındı."
  },
- { "kimlik":"m-016352","toprak":true,  "odak_yer":["Londra"], 
+ { "kimlik":"m-016352","yer_id":"Malé","ic_not_ikiz":"HAVVA1850-0101: 1887-12-16 «Maldivler İngiliz himayesine girdi.» kaydı aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Britannica 'Maldives: History' (gün teyit edilmedi). Gün (16 Aralık 1887) yalnız Britannica’da; yıl kaldı, gün teyitsiz.","toprak":true,  "odak_yer":["Malé"], 
   "t": "1887-01-01",
   "b": "Maldivler İngiltere'nin himayesini resmen kabul etti",
   "tur": "antlasma",
