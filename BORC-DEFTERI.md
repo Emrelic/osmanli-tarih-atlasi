@@ -4825,3 +4825,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-626 (01.01.2027, HAVVA, harita gezisi): m-008645 (Ming, 1368): kaynak alanında yalnız "cin--ulke" yazıyor, hangi eser belli değil. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-627 (01.01.2027, HAVVA, harita gezisi): m-015832 (Richmond, 1865): metin şehrin 3 Nisan'da düştüğünü söylüyor, veride işgal kaydı ve ayrı madde yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-628 (01.01.2027, HAVVA, harita gezisi): Algeciras (Cezîretülhadrâ), 1333: veride 1 Ocak 1333'te Merînîlere geçiyor, bunu anlatan madde bulunamadı; günü de sınanmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-629 (01.01.2027, HAVVA, harita gezisi): m-028265 (Tophane Senedi, 1886): 24 Mart Jülyen gün olabilir, Gregoryen 5 Nisan olmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-630 (01.01.2027, HAVVA, harita gezisi): m-016168 (Bulgaristan, 1878): Varna ve Şumnu'da 1878-79 Rus işgali veride eksik olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-631 (01.01.2027, HAVVA, harita gezisi): m-028278 (Ferdinand, 1887): madde 1 Ocak'a yazılmış, seçim 7 Temmuz 1887. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-632 (01.01.2027, HAVVA, harita gezisi): m-027739 (Konfederasyon, 1861): Teksas 8 Şubat'ta henüz katılmamış olabilir; odak yeri de Richmond yazıyor, olay Montgomery'de. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-633 (01.01.2027, HAVVA, harita gezisi): m-028102, m-028248, m-028265 (Bulgaristan): kaynakları yalnız Britannica ve/veya BNR radyosu, kurala göre sayılmaz. Akademik teyit denenmedi.
