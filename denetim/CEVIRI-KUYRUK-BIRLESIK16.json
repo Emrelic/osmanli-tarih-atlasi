@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1569,
-  "silinen": 753,
-  "kunye": 72
+  "madde": 1572,
+  "silinen": 754,
+  "kunye": 73
  },
  "maddeler": [
   {
@@ -5533,11 +5533,16 @@
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1842-09-09",
    "alanlar": [
+    "b",
+    "d",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "TAHITI-0101"
    ],
+   "eski_b": "IV. Pomare Fransız himaye senedini imzaladı: Tahiti Fransa korumasına girdi",
+   "b": "Tahiti’de Fransız himayesi başladı: Kraliçe IV. Pomare himaye senedini imzaladı",
+   "d": "Kraliçe IV. Pomare ile dört ileri gelen 9 Eylül 1842’de Fransa kralından himaye istedi; Amiral Dupetit-Thouars bunu kabul etti. Senet kraliçenin egemenliğini ve şeflerin otoritesini güvence altına aldı; dış ilişkiler, yabancıların işleri ve liman kuralları Fransa’ya bırakıldı. Tahiti ve Moorea, 1880’deki ilhaka kadar Fransız koruması altında ayrı bir krallık olarak kaldı.",
    "yer": "Papeete, Moorea (Papetoai)"
   },
   {
@@ -22493,6 +22498,57 @@
    "d": "Dalhousie’nin Ava sarayına verdiği ültimatomun süresi 1 Nisan’da cevapsız doldu. Birkaç gün sonra İngiliz kuvvetleri iki limanı aldı; Aşağı Birmanya’nın ilhakı 20 Aralık’ta ilan edildi.",
    "gun": "Nisan 1852",
    "yer": "Rangun"
+  },
+  {
+   "kimlik": "m-992703",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1880-06-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TAHITI-0101"
+   ],
+   "yeni": true,
+   "b": "Fransa Tahiti’yi ilhak etti: Kral V. Pomare krallığını Fransa’ya bıraktı",
+   "d": "V. Pomare ile Fransız temsilcisi 29 Haziran 1880’de, Tahiti tacına bağlı bütün toprakların egemenliğini Fransa’ya bırakan bildirileri imzaladı. 1842’de başlayan himaye sona erdi; Papeete ve Moorea Fransız toprağı oldu. 30 Aralık 1880 tarihli yasa devri onayladı, adaları sömürge ilan etti ve kralın eski uyruklarına Fransız uyrukluğu verdi.",
+   "yer": "Papeete, Moorea (Papetoai)"
+  },
+  {
+   "kimlik": "m-992704",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1888-03-16",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TAHITI-0101"
+   ],
+   "yeni": true,
+   "b": "Fransa Huahine, Raiatea ve Bora Bora adalarını ilhak etti",
+   "d": "Fransa ile İngiltere 1847’de Tahiti’nin batısındaki bu üç adanın bağımsızlığını tanımış, adaları ele geçirmeme sözü vermişti. İki devlet Ekim 1887’de bu sözü kaldırdı. Vali Lacascade 16 Mart 1888’de adaları Fransız egemenliğine aldığını ilan etti; aynı gün Huahine’de, ertesi gün Raiatea’da Fransız bayrağı çekildi. Raiatea’daki direniş 1897’ye kadar sürdü.",
+   "yer": "Fare (Huahine), Uturoa (Raiatea), Vaitape (Bora Bora)"
+  },
+  {
+   "kimlik": "m-992705",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1842-06-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "TAHITI-0101"
+   ],
+   "yeni": true,
+   "b": "Fransa Markiz Adaları’nı ilhak etti; Nuku Hiva haziranda alındı",
+   "d": "Amiral Dupetit-Thouars Mayıs 1842’de takımadanın güneyini, haziranda Nuku Hiva’nın bulunduğu kuzeybatı grubunu Fransa adına aldı. Taiohae koyuna bir kale yapıldı. Yerli halkın direnişi nedeniyle adalarda 1859’a kadar asker tutuldu.",
+   "yer": "Taiohae (Nuku Hiva)"
   }
  ],
  "kunyeler": [
@@ -22879,6 +22935,24 @@
     "ozet"
    ],
    "ozet": "Buenos Aires merkezli İspanyol genel valiliği (bugünkü Arjantin, Uruguay, Paraguay, Bolivya); Peru valiliğinden ayrıldı, Buenos Aires'te 1810 Mayıs Devrimi'yle sona erdi, Yukarı Peru eyaletleri aynı yılın temmuzunda Peru'ya bağlandı."
+  },
+  {
+   "kunye": "tahiti",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Doğu Polinezya'nın ilk yerleşilen takımadası Cemiyet Adaları'nın şeflikleri; 1815'te II. Pomare rakip Tahiti hükümdarlarını yenip adayı tek krallıkta topladı. 9 Eylül 1842’de Fransız himayesine girdi, ayrı krallık olarak sürdü; 29 Haziran 1880’de V. Pomare ülkesini Fransa’ya bıraktı.",
+   "tabi": [
+    {
+     "f": "1842-09-09",
+     "t": "1880-06-29",
+     "ust": "fransa-cumhuriyet",
+     "tur": "himaye",
+     "yazi": "Fransa himayesinde",
+     "kaynak": "Acte de protectorat, Taïti, 9 Eylül 1842 (Digithèque MJP, mjp.univ-perp.fr/constit/pf1842.htm); bitiş: Loi du 30 décembre 1880, JORF 1 Ocak 1881, s. 1 (Digithèque MJP, Université de Perpignan, mjp.univ-perp.fr/constit/pf1880.htm)"
+    }
+   ]
   },
   {
    "kunye": "kudus-kralligi",
@@ -23838,7 +23912,8 @@
     "BIRLESIK16"
    ],
    "t": "1455-10-31",
-   "b": "Eski ve Yeni Foça'nın kaybedilmesi — şap tekelinin sonu"
+   "b": "Eski ve Yeni Foça'nın kaybedilmesi — şap tekelinin sonu",
+   "kalan": "m-949820"
   },
   {
    "kimlik": "m-009767",
@@ -26053,7 +26128,8 @@
     "BIRLESIK16"
    ],
    "t": "1459-06-20",
-   "b": "Amasra kolonisi Osmanlı'ya düştü"
+   "b": "Amasra kolonisi Osmanlı'ya düştü",
+   "kalan": "m-009811"
   },
   {
    "kimlik": "m-024619",
@@ -30131,6 +30207,15 @@
    "t": "1960-08-01",
    "b": "Dahomey (Benin) bağımsızlığı ilan edildi",
    "kalan": "m-018651"
+  },
+  {
+   "kimlik": "m-039561",
+   "dal": [
+    "TAHITI-0101"
+   ],
+   "t": "1842-09-09",
+   "b": "Pomare IV, Paraita, Utami, Hitoti ve Tati Fransız himaye (protectorat) senedini imzaladı; ilk madde kraliçe ve şeflerin egemenliğini 'garanti eder'",
+   "kalan": "m-015356"
   },
   {
    "kimlik": "m-039570",
