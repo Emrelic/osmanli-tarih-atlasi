@@ -4467,3 +4467,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-268 (01.01.2027, HAVVA, harita gezisi): m-013661 (Sind): başlık "ele geçirdi" diyor, metin yalnız haraca bağlı tâbiliği anlatıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-269 (01.01.2027, HAVVA, harita gezisi): m-015274 (Karaçi, 1839): madde 1 Şubat, veri 3 Şubat; maddenin kaynağında gün yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-270 (01.01.2027, HAVVA, harita gezisi): m-011482 (Orissa/Keşmir öbeği): maddenin tek kaynağı Britannica, akademik kaynak gerekiyor. Denenmedi.
+- [ ] B-GEZI-HAVVA-3112-271 (01.01.2027, HAVVA, harita gezisi): m-026124 (Natchez): "Büyük Köy" ile White Apple aynı köy sayılmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-272 (01.01.2027, HAVVA, harita gezisi): m-026142 (Natchez, 1731): 1 Ocak günü metindeki "1731 sonbaharında" ifadesiyle uyuşmuyor; köleleştirilenler Ocak kuşatmasının esirleri olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-273 (01.01.2027, HAVVA, harita gezisi): m-025934 (Pueblo, 1692): Taos ve Acoma'nın itaati 14 Eylül'den sonra olabilir, veri hepsini aynı gün geçiriyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-274 (01.01.2027, HAVVA, harita gezisi): m-025982 (Ova Apaçileri): yukarı Missouri'deki Plains Apache, güney ova Apaçileriyle karışmış olabilir; maddenin kaynağı "bulunamadı". Dış kaynak denenmedi.
