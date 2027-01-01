@@ -250,12 +250,6 @@ window.KRONOLOJI_COK_CEZAYIR = [
   ic_not_ham_gun:"1835 (TDV `cezayir`; gün vermez)", gun:"1835 (yalnız yıl biliniyor)",
   celiski:"TDV `muasker`: \"Muasker 1836 yılında Fransız ordusu tarafından işgal edildi\" || `cezayir` 1835, `muasker` 1836 der." },
 
-{ kimlik:"m-015236","toprak":true,  t:"1837-05-30", b:"Tâfnâ Antlaşması: Fransa Abdülkādir'in batı ve güneydeki hâkimiyetini tanıdı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
-  etiket:["diplomasi","konu-diplomasi"], yer_id:"Tilimsan", taraflar:["cezayir-fransiz","abdulkadir"],
-  d:"General Bugeaud'yu yenen Emîr Abdülkādir, Fransa'yı batı ve güney Cezayir'deki hâkimiyetini ve silahlanmasını tanıyan bir antlaşmaya zorladı. Emîr ülkenin üçte ikisine hâkim oldu; Tilimsân da ona bırakıldı. Fransa ise batıdaki kuvvetlerini doğuya kaydırıp aynı yıl Kostantîne'yi aldı. Cezayir, Blida ve Vehran (Oran) Fransa'da kaldı.",
-  kaynak:"TDV «Cezayir»: \"Tâfnâ Antlaşması imzalandı (30 Mayıs 1837)\" · TDV «Abdülkādir el-Cezâirî»: \"30 Mayıs 1837’de Tâfnâ Antlaşması’nı imzalaması, onu memleketin üçte ikisine hâkim kıldı\" · Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french · E. Pellissier de Reynaud, Annales algériennes, II (archive.org bub_gb_PwQOAQAAMAAJ, okundu 1.01.2027), md. 9",
-  gun:"30 Mayıs 1837",
-  ic_not_d:"yer_id Tilimsan: antlaşma şehri Abdülkādir'e bıraktığı için (TDV `tilimsan`); imza yeri Tâfnâ ırmağı listede yok.", ic_not_ikiz:"LAB2-3112 birleştirme: cezayir-fransiz künyesindeki 1837-05-30 «Tafna Antlaşması: Fransa Abdülkādir'in Cezayir'in üçte ikisi üzerindeki egemenliğini tanıdı; Cezayir, Blida ve Oran Fransa'da kaldı.» kaydı aynı olaydı, buraya alındı. || HAVVA1850-0101: 1837-05-30 «Tafna Antlaşması ile Fransa iç bölgedeki hâkimiyetini tanıdı» kaydı aynı olaydı, buraya birleştirildi.", ic_not_kaynak:"LAB2-3112 (denetim): önceki kaynak alanı: TDV `cezayir`: \"Tâfnâ Antlaşması imzalandı (30 Mayıs 1837)\" · TDV `abdulkadir-el-cezairi`: \"30 Mayıs 1837’de Tâfnâ Antlaşması’nı imzalaması, onu memleketin üçte ikisine hâkim kıldı\" · Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french" },
 
 { kimlik:"m-015344","kesinlik":"yil","toprak":true,  t:"1842-01-01", b:"Fransa Tilimsân'ı ikinci kez ve kalıcı olarak işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"], yer_id:"Tilimsan", taraflar:["cezayir-fransiz","abdulkadir"],
