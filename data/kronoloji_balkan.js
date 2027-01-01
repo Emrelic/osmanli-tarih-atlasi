@@ -557,8 +557,8 @@ window.KRONOLOJI_BALKAN = [
 { taraflar: ["bulgaristan-kralligi"], kimlik:"m-017340","toprak":false,  t:"1918-09-29", b:"Selanik Mütarekesi — Bulgaristan savaştan çekildi", tur:"antlasma",
   onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","askeri","konu-askeri","konu-diplomasi"],
   yer_id:"Selanik",
-  d:"İtilaf kuvvetlerinin Vardar cephesindeki büyük taarruzu karşısında Bulgar cephesi çöktü; hükümet Selanik'te İtilaf Devletleri'yle bir ateşkes imzalayarak I. Dünya Savaşı'ndan çekilen ilk Merkezi Devlet oldu. Bu yenilgi, birkaç gün içinde Çar Ferdinand'ın tahttan çekilmesini tetikledi.",
-  kaynak:"TDV `bulgaristan`: 'Çar Ferdinand mütareke istemek ve oğlu Boris lehine tahttan çekilmek zorunda kaldı (29 Eylül 1918).'" },
+  d:"İtilaf kuvvetlerinin Vardar cephesindeki büyük taarruzu karşısında Bulgar cephesi çöktü; hükümet Selanik'te İtilaf Devletleri'yle bir ateşkes imzalayarak I. Dünya Savaşı'ndan çekilen ilk Merkezi Devlet oldu. Bu yenilgi, birkaç gün içinde Çar Ferdinand'ın tahttan çekilmesini tetikledi. Mütareke, Yunanistan ve Sırbistan’da işgal altındaki toprakların hemen boşaltılmasını şart koşuyordu; Serez, Drama ve Kavala da bunların içindeydi.",
+  kaynak:"TDV `bulgaristan`: 'Çar Ferdinand mütareke istemek ve oğlu Boris lehine tahttan çekilmek zorunda kaldı (29 Eylül 1918).' · Military Operations Macedonia II (1935; archive.org military-operations-macedonia-vol-2, okundu 01.01.2027), Selanik Mütarekesi md. 1: «Immediate evacuation … of the territories still occupied in Greece»", ic_not:"TOPLUKURAL-0101: Doğu Makedonya’nın boşaltılması eklendi.", yer:"Selanik, Serez, Drama, Kavala, Praviște (Eleftheroupoli)" },
 
 
 
