@@ -49,7 +49,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   tur:"kurulus", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","koch-bihar"],
   yer_id:"Koç Bihar (Cooch Behar)", yer:"Koç Bihar (Cooch Behar)", gun:"1515 civarı",
-  d:"Gait'e göre Biswa Singha 1515 dolaylarında Karatoya ile Barnadi arasında iktidara yükseldi ve Koch hanedanını kurdu; başkent Chikangram'dan Koch Bihar'a taşındı.", ic_not_d:"LAB-3112 d’den taşındı: taşındı (taşıma yılı okunmadı).",
+  d:"Biswa Singha 1515 dolaylarında Karatoya ile Barnadi arasında iktidara yükseldi ve Koch hanedanını kurdu; başkent Chikangram'dan Koch Bihar'a taşındı.", ic_not_d:"LAB-3112 d’den taşındı: taşındı (taşıma yılı okunmadı).",
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz; yaklaşık] E. A. Gait «rose to power about 1515»; IGI X s.381 devleti 1510'da Chandan'ın kurduğunu yerel anlatı olarak verir — çelişki koch-bihar künyesi ic_not'unda beyanlı, Gait esas.",
   kaynak:"E. A. Gait, A History of Assam (Calcutta 1906) s.46-47 «He rose to power about 1515 A.D.» (archive.org historyofassam00gait) · The Imperial Gazetteer of India, X (Oxford 1908) «Cooch Behar State» s.381", sinif:"D" },
 

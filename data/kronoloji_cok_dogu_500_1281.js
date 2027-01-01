@@ -10198,11 +10198,11 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "taraflar": [
    "guhila-mevar"
   ],
-  "d": "Mahârâjâdhirâja unvanlı Bhartripatta II'nin 943 tarihli taş yazıtı eski Aghata (Ahar)'da bulundu; bu tarihten itibaren Aghata Medapata'nın başkentidir ve Karnata, Lata, Madhyadesa ve Takka tüccarlarının uğrak yeri olmuştur. Atlas'ta Ahar, Udeypûr (kur 1559) ile 0,7 km içinde olduğundan ayrı yerleşim açılmadı.",
+  "d": "Mahârâjâdhirâja unvanlı Bhartripatta II'nin 943 tarihli taş yazıtı eski Aghata (Ahar)'da bulundu; bu tarihten itibaren Aghata Medapata'nın başkentidir ve Karnata, Lata, Madhyadesa ve Takka tüccarlarının uğrak yeri olmuştur.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Central and Western India»: \"A stone inscription of his reign, bearing the date A.D. 943, has been found in Ahar, ancient Aghata\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Central and Western India»: \"From this time, Aghata is known to have been the capital of Medapata.\"",
   "gun": "A.D. 943 (yazıt tarihi, Majumdar IV)",
   "kesinlik": "yil",
-  "ic_not": "Ahar (24.5899, 73.7066) ile Udeypûr (24.585, 73.712) arası ≈0,7 km: mükerrer taraması gereği yama konusu (Udeypûr 'kur:1559' ile çelişir) — RAPOR."
+  "ic_not": "Ahar (24.5899, 73.7066) ile Udeypûr (24.585, 73.712) arası ≈0,7 km: mükerrer taraması gereği yama konusu (Udeypûr 'kur:1559' ile çelişir) — RAPOR. · GASYA-0101 (d'den taşındı): Atlas'ta Ahar, Udeypûr (kur 1559) ile 0,7 km içinde olduğundan ayrı yerleşim açılmadı."
  },
  { "kimlik":"m-003731","toprak":false,  "odak_yer":["Chamba"], 
   "t": "0950-01-01",

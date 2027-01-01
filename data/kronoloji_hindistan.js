@@ -268,7 +268,7 @@ window.KRONOLOJI_HINDISTAN = [
 { kimlik:"m-011972","toprak":false,  taraflar:["babur-imparatorlugu"], t:"1601-01-10", ic_not_takvim:"GREGORYEN 10 Ocak 1601 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 31 Aralık 1600 Jülyen/eski üslup", b:"İngiliz Doğu Hindistan Şirketi Londra'da imtiyaz fermanıyla kuruldu", tur:"kurulus", onem:3, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — İngiliz Doğu Hindistan Şirketi — sömürge çağının kurucu kuruluşu", kapsam:"dis",
   etiket:["ekonomi","kurulus","konu-siyasi","konu-ekonomi"],
   yer_id:"Londra",
-  d:"Kraliçe I. Elizabeth'in imtiyaz fermanıyla kurulan şirket henüz Hindistan'da tek bir ticaret istasyonuna sahip değildi; iki buçuk asır sonra aynı şirket bütün alt kıtayı fiilen yönetecek bir gücе dönüşecekti — bu tohum, İngiliz Hindistanı'nın uzak başlangıç noktasıdır.", ic_not_d:"LAB-3112 d’den taşındı: [Bâbürlü — dış]",
+  d:"Kraliçe I. Elizabeth'in imtiyaz fermanıyla kurulan şirket henüz Hindistan'da tek bir ticaret istasyonuna sahip değildi; iki buçuk asır sonra aynı şirket bütün alt kıtayı fiilen yönetecek bir güce dönüşecekti — bu tohum, İngiliz Hindistanı'nın uzak başlangıç noktasıdır.", ic_not_d:"LAB-3112 d’den taşındı: [Bâbürlü — dış]",
   kaynak:"Dodwell (ed.), The Cambridge History of India, Vol. V: British India 1497-1858, Cambridge UP 1929, https://archive.org/details/in.ernet.dli.2015.242788 — East India Company 1600'de kuruldu; ayrica J. F. Richards, The Mughal Empire (New Cambridge History of India I.5), Cambridge UP 1993, https://archive.org/details/the-new-cambridge-history-of-india-volume-1-part-5" },
 { kimlik:"m-012021","toprak":false,  taraflar:["babur-imparatorlugu"], t:"1604-08-16", b:"Guru Arjan, Altın Tapınak'ta Âdi Grânth'ı tamamladı", tur:"din", onem:3, dunya:2, kapsam:"ic",
   etiket:["din","kultur","mimari","konu-din","konu-kultur","konu-imar"],
@@ -483,7 +483,7 @@ window.KRONOLOJI_HINDISTAN = [
 { kimlik:"m-012575","toprak":false,  taraflar:["bicapur"], t:"1656-01-01", b:"Bîcâpur'da Gol Gumbaz'ın inşası tamamlandı", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
   etiket:["mimari","kultur","imar","konu-kultur","konu-imar"],
   yer_id:"Bîcâpur (Bijapur)",
-  d:"Sultan Muhammed Âdil Şah'ın türbesi olarak inşa edilen Gol Gumbaz, dünyanın desteksiz en büyük ikinci kubbelerinden birine sahiptir; kubbenin altındaki 'fısıltı galerisi' akustik özelliğiyle ünlenmiştir.", ic_not_d:"LAB-3112 d’den taşındı: [Bîcâpur]",
+  d:"Sultan Muhammed Âdil Şah'ın türbesi olarak inşa edilen Gol Gumbaz, dünyanın orta desteği olmayan en büyük kubbelerinden birine sahiptir; kubbenin altındaki 'fısıltı galerisi' akustik özelliğiyle ünlenmiştir.", ic_not_d:"LAB-3112 d’den taşındı: [Bîcâpur]",
   kaynak:"bicapur (TDV)" },
 
 // === E) GUCERÂT, BENGAL, MALVA, SİND, KEŞMİR SULTANLIKLARI (1339-1601) ========
@@ -522,7 +522,7 @@ window.KRONOLOJI_HINDISTAN = [
   yer_id:"Uccayn (Ujjain)",
   d:"Delhi'nin Timur istilasıyla zayıflamasından yararlanan vali Dilâver Han bağımsızlığını ilan etti; sultanlık başkentini kısa süre sonra kayalık bir platonun üzerindeki savunmaya elverişli Mandu şehrine taşıyacaktı.", ic_not_d:"LAB-3112 d’den taşındı: [Mâlvâ]",
   kaynak:"malva (TDV)" },
-{ kimlik:"m-010888","toprak":true,  taraflar:["malva-sultanligi","gucerat-sultanligi"], t:"1531-01-01", b:"Gucerât Sultanı Bahadır Şah, Mâlvâ'yı ilhak etti", tur:"son", onem:2, dunya:1, kapsam:"dis",
+{ kimlik:"m-010888","toprak":true,  taraflar:["malva-sultanligi","gucerat-sultanligi"], t:"1531-01-01", b:"Gucerât Sultanı Bahadır Şah Mandu'yu aldı, Mâlvâ'yı ilhak etti", tur:"son", onem:2, dunya:1, kapsam:"dis",
   etiket:["askeri","son","konu-askeri","konu-siyasi"],
   yer_id:"Mandu (Mândû)",
   d:"Bağımsız Mâlvâ Sultanlığı komşusu Gucerât tarafından ilhak edildi; Mandu'nun anıtsal cami ve saray kompleksleri (Cihaz Mahal, Hindola Mahal) bugün de Hint-İslâm mimarisinin en özgün örnekleri arasında sayılır.", ic_not_d:"LAB-3112 d’den taşındı: [Mâlvâ]",

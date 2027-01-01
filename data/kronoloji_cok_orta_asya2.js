@@ -40,19 +40,19 @@
 
 window.KRONOLOJI_COK_ORTA_ASYA2 = [
 
-{ kimlik:"m-008666","toprak":true,  odak_yer:["Delhi"], t:"1370-01-01", b:"Firuz Şah Tuğluk, Malik Raja'ya Talner ve Karvand iktâlarını verdi — Fârûkîler'in Handeş'teki başlangıcı", tur:"idari", onem:2, dunya:1, kapsam:"ic",
+{ kimlik:"m-008666","toprak":true,  odak_yer:["Asîrgarh"], t:"1370-01-01", b:"Firuz Şah Tuğluk, Malik Raja'ya Talner ve Karvand iktâlarını verdi — Fârûkîler'in Handeş'teki başlangıcı", tur:"idari", onem:2, dunya:1, kapsam:"ic",
   etiket:["idari","kurulus","konu-siyasi","hindistan"], yer_id:"", taraflar:["farukiler","delhi-sultanligi"],
-  d:"Delhi Sultanı Firuz Şah Tuğluk, Tapti vadisindeki Talner ve Karvand bölgelerini Malik Raja'ya iktâ olarak verdi. Malik Raja bu topraklardan çevresini genişletti ve bölge sonradan Handeş adıyla anıldı. Verilişin kendisi bir vasallık ilişkisidir; bağımsızlık ayrı bir maddededir (1382).",
+  d:"Delhi Sultanı Fîrûz Şah Tuğluk, Tapti vadisindeki Talner ve Karvand bölgelerini Malik Raja'ya iktâ olarak verdi. Malik Raja bu topraklardan çevresini genişletti ve bölge sonradan Handeş adıyla anıldı. Verilişin kendisi bir vasallık ilişkisidir; bağımsızlık ayrı bir maddededir (1382).",
   kaynak:"Encyclopaedia Iranica, «Fārūqī Dynasty» (Yazar: Cambridge History of India / Ferishta'ya dayanır; madde sayfası açılmadı, web özeti okundu).",
   gun:"1370", ic_not_gun:"1370 (yıl; gün bulunamadı)",
-  ic_not_d:"Künye `farukiler` f:1370-01-01 bu maddenin yılıdır AMA hükümdarlık 1382'de başlar — künye başlangıcı «vasal iktâ», «devlet» değil: KUNYE.md. Haritadaki Asîrgarh 1370-01-01 kırılması (Delhi→Fârûkîler) yıl temsilîdir." },
+  ic_not_d:"Künye `farukiler` f:1370-01-01 bu maddenin yılıdır AMA hükümdarlık 1382'de başlar — künye başlangıcı «vasal iktâ», «devlet» değil: KUNYE.md. Haritadaki Asîrgarh 1370-01-01 kırılması (Delhi→Fârûkîler) yıl temsilîdir.", ic_not_odak:"GASYA-0101: kamera odağı olay yerine çekildi: Delhi değil Handeş" },
 
-{ kimlik:"m-008792","toprak":true,  odak_yer:["Delhi"], t:"1382-01-01", b:"Malik Raja bağımsız hükümdar oldu — Handeş (Fârûkî) Sultanlığı", tur:"kurulus", onem:3, dunya:1, kapsam:"dis",
+{ kimlik:"m-008792","toprak":true,  odak_yer:["Asîrgarh"], t:"1382-01-01", b:"Malik Raja bağımsız hükümdar oldu — Handeş (Fârûkî) Sultanlığı", tur:"kurulus", onem:3, dunya:1, kapsam:"dis",
   etiket:["kurulus","bolunme","konu-siyasi","hindistan"], yer_id:"", taraflar:["farukiler","delhi-sultanligi"],
   d:"Tuğluk merkezinin çözülmesi üzerine Malik Raja 1382'de Delhi'den bağımsız davranmaya başladı ve Handeş'te sultanlık kurdu; hanedan kendisini İkinci Halife Ömer'e (Fârûk) dayandırdığı için Fârûkî diye anıldı. Sultanlık başkentini Talner'den Burhânpûr'a taşıyacak ve 1601'de Ekber'e kadar ayakta kalacaktı.",
   kaynak:"Encyclopaedia Iranica, «Fārūqī Dynasty» (web özeti okundu; madde sayfası açılmadı) · Cambridge History of India, cilt 3 (1928) — sayfa verilmedi.",
   gun:"1382", ic_not_gun:"1382 (yıl; «1382'de bağımsız yönetmeye başladı» — gün bulunamadı)",
-  ic_not_d:"Burhânpûr'un kuruluşu (haritada 1398-01-01, «—»→Fârûkî) YERLEŞİM KURULUŞUDUR (kur:1398); toprak devri değil, madde YAZILMADI. Kuruluş yılı 1398-1400 arası tartışmalı görünüyor — ölçülemedi." },
+  ic_not_d:"Burhânpûr'un kuruluşu (haritada 1398-01-01, «—»→Fârûkî) YERLEŞİM KURULUŞUDUR (kur:1398); toprak devri değil, madde YAZILMADI. Kuruluş yılı 1398-1400 arası tartışmalı görünüyor — ölçülemedi.", ic_not_odak:"GASYA-0101: kamera odağı olay yerine çekildi: Delhi değil Handeş" },
 
 
 
