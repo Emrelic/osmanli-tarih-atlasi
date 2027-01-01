@@ -20,17 +20,10 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"National Army Museum, «War of the Spanish Succession» https://www.nam.ac.uk/explore/spanish-succession — «Ramillies, 23 May 1706»; Fransızlar «routed», 18.000 kayıp (Marlborough 3.600), İspanyol Hollandası'nın neredeyse tamamı alındı",
   ic_not:"Gün tek kaynakta okundu. Kıtada çarpışma: Gregoryen gün (23 Mayıs). Kayıp sayıları kaynaklar arasında değişir, d:'ye yazılmadı. Aynı gün kronoloji_cok_hollanda.js'te Hollanda yönüyle de var; bu madde İngiliz yönüdür." },
 
-{ taraflar: ["ingiltere", "fransa"], kimlik:"m-038875","toprak":false,  t:"1708-07-11", b:"Oudenarde Savaşı — Marlborough ve Eugene Fransızları yendi", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri"],
-  yer_id:"", odak_yer:["Gent"],
-  d:"İspanya Veraset Savaşı'nda Marlborough ile Savoyalı Eugene Oudenarde'da Fransız ordusunu yenilgiye uğrattı; Fransızlar çekilmek zorunda kaldı.",
-  kaynak:"National Army Museum, «War of the Spanish Succession» https://www.nam.ac.uk/explore/spanish-succession — «Oudenarde, 11 July 1708»; Fransızlar çekilmek zorunda kaldı",
-  ic_not:"Gün tek kaynakta okundu; kıta tarihi (Gregoryen). Kayıp sayıları yazılmadı." },
-
-{ taraflar: ["ingiltere", "fransa"], kimlik:"m-038876","toprak":true,  t:"1709-09-11", b:"Malplaquet Savaşı — müttefik 'Pirus zaferi'", tur:"savas",
+{ taraflar: ["ingiltere", "fransa", "ispanya","hollanda"], kimlik:"m-038876","toprak":true,  t:"1709-09-11", b:"Malplaquet Savaşı — müttefik 'Pirus zaferi'", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri"],
   yer_id:"", odak_yer:["Mons"],
-  d:"Marlborough ve Eugene Malplaquet'te Fransız ordusunu yenip Mons'u aldı, ancak çok ağır kayıp verdiklerinden Paris üzerine yürüyemediler. Savaş stratejik olarak Fransa lehine sayılır.",
+  d:"Marlborough ve Eugene Malplaquet'te Fransız ordusunu yenip Mons'u aldı, ancak çok ağır kayıp verdiklerinden Paris üzerine yürüyemediler. Savaş stratejik olarak Fransa lehine sayılır. Savaş Hainaut'ta Mons yakınında, Tournai'nin 3 Eylül'de düşmesinden sonra yapıldı; Mons Ekim'de müttefik eline geçti.",
   kaynak:"National Army Museum, «War of the Spanish Succession» https://www.nam.ac.uk/explore/spanish-succession — «Malplaquet, 11 September 1709»; müttefikler Mons'u aldı ama kayıplar yüzünden Paris'e yürüyemedi, «a strategic victory for France»",
   ic_not:"Gün tek kaynakta okundu; kıta tarihi (Gregoryen)." },
 
@@ -47,13 +40,6 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   d:"Karayipler'deki kaçak ticaret ve İspanyol sahil muhafızlarının aramaları yüzünden Britanya-İspanya gerginliği Walpole'un kamuoyu ve Parlamento baskısına boyun eğmesiyle açık savaşa döndü. Amiral Vernon Kasım 1739'da Porto Bello'yu yağmaladı. Savaş sonra Avusturya Veraset Savaşı'na karıştı.",
   kaynak:"Encyclopedia.com, «Jenkins' Ear, War of (1739-1742)» (Schweizer) https://www.encyclopedia.com/history/modern-europe/wars-and-battles/war-jenkinss-ear — «Britain declared war on Spain on 19 October 1739»; Vernon «sacked Porto Bello» Kasım 1739",
   ic_not:"TAKVİM DÜZELTMESİ (doğrulama turu): kaynak günü '19 Ekim 1739' (Encyclopedia.com; ayrıca Graboyes & Hullar, 'The War of Jenkins' Ear', Otol Neurotol 34(2) 2013, 368-372, PMC3711623: 'Britain declared ... on October 19, 1739' — okundu; makale Jenkins olayında Jülyen 'old style' kullandığını belirtir, savaş ilanı günü için takvimi açıkça yazmaz). Londra'da yapılan ilan 1752 öncesi İngiliz resmî takvimiyle (Jülyen) kabul edildi (ÇIKARIM, açık kaynak cümlesi yok) ve CLAUDE.md kuralıyla Gregoryene çevrildi: 19 Ekim O.S. = 30 Ekim 1739 N.S. (+11). Eski kayıt t:1739-10-19 idi. Çevrim, ikincil bir kaynakta (D. West, popüler) '30 Ekim Jülyen' diye de geçer (akademik değil, dayanak sayılmadı). 23 Ekim 1739 diyen kaynaklar (resmî ilan/ proklamasyon) teyit edilmedi, yazılmadı; çelişki ayrıca beyan edilir. Ekim olduğu için 25 Mart yıl başı sorunu yok." },
-
-{ taraflar: ["ingiltere", "fransa"], kimlik:"m-038906","toprak":false,  t:"1745-05-11", b:"Fontenoy Savaşı — Cumberland Fransız Mareşal de Saxe'a yenildi", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri"],
-  yer_id:"",
-  d:"Avusturya Veraset Savaşı'nda Cumberland Dükü komutasındaki İngiliz-Hanover-Hollanda ordusu Tournai'yi kurtarmak için Fransız ordusuna saldırdı, ağır kayıpla geri çekildi. Yenilgi İngiltere'nin kıtadaki savaşa katılımını fiilen bitirdi.",
-  kaynak:"National Army Museum, «War of the Austrian Succession» https://www.nam.ac.uk/explore/war-austrian — «On 11 May, Cumberland clashed with Marshal Maurice de Saxe's French Army at Fontenoy»; HistoryOfWar.org, «Battle of Fontenoy, 11 May 1745» https://www.historyofwar.org/articles/battles_fontenoy.html — «This defeat marked the end of English involvement on the continent during the war»",
-  ic_not:"Gün iki bağımsız kaynakta 11 Mayıs 1745 (okundu; çift teyit). Kıta tarihi (Gregoryen). Aynı gün kronoloji_cok_hollanda.js'te Hollanda yönüyle var." },
 
 { taraflar: ["meysur", "ingiliz-hindistani"], kimlik:"m-038952","toprak":true,  t:"1799-05-04", b:"Seringapatam fırtınayla alındı — Tipu Sultan öldü", tur:"toprak-kazanc",
   onem:4, dunya:3, kapsam:"dis", etiket:["savas","toprak-kazanc","ingiltere","hindistan","konu-askeri"],

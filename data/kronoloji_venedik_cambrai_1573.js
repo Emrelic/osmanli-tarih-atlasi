@@ -63,7 +63,7 @@ window.KRONOLOJI_VENEDIK_CAMBRAI_1573 = [
 
 { kimlik:"m-038738","toprak":true,  t:"1570-07-02", devlet:"osmanli", devletler:["osmanli","kibris-venedik","venedik"], b:"Osmanlı ordusu Limasol'u ele geçirdi — Kıbrıs'taki ilk fetih", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"Limasol",
   etiket:["askeri","konu-askeri"],
-  d:"Osmanlı ordusu, fazla direnişle karşılaşmadan 2 Temmuz 1570'te Limasol'u ele geçirdi; Lefkoşe kuşatması 27 Temmuz'da başladı.", ic_not_d:"LAB-3112 düzeltme: «25» → «27»; dayanak: m-232334: Tanrıvermiş (Harp Tarihi Dergisi 10) + Eliaçık (Türkiyat Araştırmaları Dergisi 21): «4 Temmuz 1570'te karaya asker çıkartılıp 27 Temmuz'da Lefkoşa kalesi kuşatması başlamıştır»",
+  d:"Lala Mustafa Paşa komutasındaki Osmanlı ordusu, fazla direnişle karşılaşmadan 2 Temmuz 1570'te Limasol'u ele geçirdi; Lefkoşe kuşatması 27 Temmuz'da başladı.", ic_not_d:"LAB-3112 düzeltme: «25» → «27»; dayanak: m-232334: Tanrıvermiş (Harp Tarihi Dergisi 10) + Eliaçık (Türkiyat Araştırmaları Dergisi 21): «4 Temmuz 1570'te karaya asker çıkartılıp 27 Temmuz'da Lefkoşa kalesi kuşatması başlamıştır»",
   kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «Kıbrıs» (islamansiklopedisi.org.tr/kibris) — «28 Muharrem 978 (2 Temmuz 1570) tarihinde Limasol’u ele geçirdi» · Lefkoşe kuşatmasının günü: A. Tanrıvermiş, Harp Tarihi Dergisi 10 (2024); M. Eliaçık, Türkiyat Araştırmaları Dergisi 21, s. 3 (27 Temmuz; m-232334)",
   ic_not:"Hicrî 28 Muharrem 978 ↔ 2 Temmuz 1570 (TDV, Jülyen). ÇELİŞKİ/İÇ TUTARSIZLIK: TDV `larnaka` Larnaka körfezine demirlemeyi 29 Muharrem 978 (3 Temmuz 1570) verir (ayrı madde, aşağıda); TDV `kibris` 'Limasol 2 Temmuz'. Çıkarma sırası kaynakta açık değildir; iki gün de kaynağıyla yazıldı. Tek kaynak (iki TDV maddesi)." },
 

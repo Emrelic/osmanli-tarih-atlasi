@@ -202,7 +202,7 @@ window.KRONOLOJI_ARABISTAN = [
 
 { taraflar: ["osmanli", "yemen-zeydi"], kimlik:"m-015465","toprak":true,  t:"1849-01-01", b:"İkinci Osmanlı dönemi başladı — Tihâme kıyısı yeniden alındı", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri"],
-  yer_id:"Hudeyde",
+  yer_id:"Hudeyde", odak_yer:["Hudeyde","Moha"], ic_not_odak:"ODAK-3112: Tihâme kıyısı",
   d:"Osmanlı, 214 yıl aradan sonra Yemen'e döndü ve kıyı şeridini (Hudeyde dahil) yeniden ele geçirdi; ama San'a'yı ele geçirme çabası bu ilk yılda başarısız oldu — iç yayla imametin elinde kalmaya devam etti, tam fetih ancak 1872'de tamamlanacaktı.", ic_not_d:"Tarih yerlesimler.js'teki Hudeyde kaydıyla (1849-01-01) birebir örtüşüyor. · LAB-3112 d’den taşındı: TDV'nin kendi ifadesiyle",
   kaynak:"TDV `yemen`: 1849: San'a ele geçirme çabası başarısız oldu. — data/yerlesimler.js Hudeyde kaydıyla (1281-1849 'yemen', sonra kayıt yok) çapraz doğrulandı." },
 
@@ -242,7 +242,7 @@ window.KRONOLOJI_ARABISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","siyaset","konu-siyasi","konu-diplomasi"],
   yer_id:"",
   d:"Ahmed İzzet Paşa ile İmam Yahyâ arasında imzalanan antlaşma, Zeydî bölgelerine geniş bir iç özerklik tanıdı — imamet artık Osmanlı çatısı altında fiilen kendi kendini yönetiyordu. Bu, yedi yıl sonraki tam bağımsızlığın önsözüydü.",
-  kaynak:"TDV `yemen`: 13 Ekim 1911: Ahmed İzzet Paşa ve İmam Yahyâ antlaşma yaptı. · TDV MÜTEVEKKİL-ALELLAH YAHYÂ HAMÎDÜDDİN (Mustafa Öz, DİA c.32 s.215-216): 9 Ekim 1911. · Ali Sarı, \"Yemen'de Osmanlı-İngiliz Sınır Görüşmeleri Gölgesinde Yapılan Anlaşma: Dean (Yemen) İ'tilafnâmesi ve Osmanlı Matbuatı\", Ortadoğu ve Göç Dergisi, 2022, s.478-479 (BOA BEO 3946-295930; BOA A.DVN.NHM 37-1): buluşma 18 Ekim, imza 20 Ekim 1911 (yalnız bu satır, HAKEM KARARINA DAHİL DEĞİL).", ic_not:"GÜN ÇELİŞKİSİ (UMIT 15.12.2026, LAB bulgusu 0bf385eda): atlas önceden 1911-10-13 (TDV yemen maddesi) yazıyordu; TDV MÜTEVEKKİL-ALELLAH YAHYÂ maddesi 9 Ekim 1911 veriyor. 13 Ekim gününü destekleyen ikinci bağımsız akademik kaynak yok; TDV esas olduğundan gün 1911-10-09'a çekildi. Künyedeki ikiz kayıt m-028808 zaten 1911-10-09. Çelişki: CELISKI-DEFTERI Ç-GUN-16; mükerrer birleştirme önerisi: m-016810 + m-028808. HAKEM DURUMU (UMIT 15.12.2026, ikinci okuma): Ali Sarı 2022 (DergiPark, hakemli; Osmanlı arşiv belgelerine dayanır, s.478-479) İzzet Paşa-İmam Yahyâ buluşmasını 18 Ekim 1911, iki günlük görüşmenin sonunda imzayı 20 Ekim 1911 verir; aynı makaledeki İkdam 27 Ekim 1911 haberi (\"ayın beşinci günü mülâkat\") 5 Teşrin-i evvel Rumî = 18 Ekim Gregoryen ile uyumludur. TDV 9 ve 13 Ekim bu iki günle de uyuşmaz. Tek bağımsız akademik kaynak Sarı olduğundan Hakemli karar kuralı (en az iki bağımsız kaynak TDV'ye karşı AYNI günü vermeli) KARŞILANMADI: gün 1911-10-09 TDV esaslı kalır, KESİN DEĞİL. Okunmadı: Muse (muse.jhu.edu/article/220768; doğrulama duvarı), Princeton \"Contract or Treaty?\" özeti (403). Vikipedi 18/19 Ekim verir, kaynak sayılmaz. Takvim ihtimali (DOĞRULANMADI): TDV günleri Rumî olabilir (9 Teşrin-i evvel 1327 Rumî = 22 Ekim 1911 Gregoryen); TDV metni takvimi belirtmez. Madde 1911-10-09 olarak 18 Ekim buluşmasından ÖNCEDİR: Sarı doğruysa 9 Ekim yanlış olur.", yer_kon:[15.72,43.95] },
+  kaynak:"TDV `yemen`: 13 Ekim 1911: Ahmed İzzet Paşa ve İmam Yahyâ antlaşma yaptı. · TDV MÜTEVEKKİL-ALELLAH YAHYÂ HAMÎDÜDDİN (Mustafa Öz, DİA c.32 s.215-216): 9 Ekim 1911. · Ali Sarı, \"Yemen'de Osmanlı-İngiliz Sınır Görüşmeleri Gölgesinde Yapılan Anlaşma: Dean (Yemen) İ'tilafnâmesi ve Osmanlı Matbuatı\", Ortadoğu ve Göç Dergisi, 2022, s.478-479 (BOA BEO 3946-295930; BOA A.DVN.NHM 37-1): buluşma 18 Ekim, imza 20 Ekim 1911 (yalnız bu satır, HAKEM KARARINA DAHİL DEĞİL).", ic_not:"GÜN ÇELİŞKİSİ (UMIT 15.12.2026, LAB bulgusu 0bf385eda): atlas önceden 1911-10-13 (TDV yemen maddesi) yazıyordu; TDV MÜTEVEKKİL-ALELLAH YAHYÂ maddesi 9 Ekim 1911 veriyor. 13 Ekim gününü destekleyen ikinci bağımsız akademik kaynak yok; TDV esas olduğundan gün 1911-10-09'a çekildi. Künyedeki ikiz kayıt (bu maddeye birleştirildi) zaten 1911-10-09'du. Çelişki: CELISKI-DEFTERI Ç-GUN-16; mükerrer birleştirme yapıldı (künye kaydı bu maddeye alındı). HAKEM DURUMU (UMIT 15.12.2026, ikinci okuma): Ali Sarı 2022 (DergiPark, hakemli; Osmanlı arşiv belgelerine dayanır, s.478-479) İzzet Paşa-İmam Yahyâ buluşmasını 18 Ekim 1911, iki günlük görüşmenin sonunda imzayı 20 Ekim 1911 verir; aynı makaledeki İkdam 27 Ekim 1911 haberi (\"ayın beşinci günü mülâkat\") 5 Teşrin-i evvel Rumî = 18 Ekim Gregoryen ile uyumludur. TDV 9 ve 13 Ekim bu iki günle de uyuşmaz. Tek bağımsız akademik kaynak Sarı olduğundan Hakemli karar kuralı (en az iki bağımsız kaynak TDV'ye karşı AYNI günü vermeli) KARŞILANMADI: gün 1911-10-09 TDV esaslı kalır, KESİN DEĞİL. Okunmadı: Muse (muse.jhu.edu/article/220768; doğrulama duvarı), Princeton \"Contract or Treaty?\" özeti (403). Vikipedi 18/19 Ekim verir, kaynak sayılmaz. Takvim ihtimali (DOĞRULANMADI): TDV günleri Rumî olabilir (9 Teşrin-i evvel 1327 Rumî = 22 Ekim 1911 Gregoryen); TDV metni takvimi belirtmez. Madde 1911-10-09 olarak 18 Ekim buluşmasından ÖNCEDİR: Sarı doğruysa 9 Ekim yanlış olur.", yer_kon:[15.72,43.95] },
 
 { kimlik:"m-017362","toprak":true,  taraflar:["yemen-zeydi"], t:"1918-10-30", b:"Mondros sonrası Osmanlı çekildi — imamet tam bağımsızlığını kazandı", tur:"son",
   onem:5, dunya:4, kapsam:"dis", etiket:["bagimsizlik","antlasma","konu-siyasi","konu-diplomasi"],
@@ -322,9 +322,9 @@ window.KRONOLOJI_ARABISTAN = [
 
 { taraflar: ["umman"], kimlik:"m-013627","toprak":false,  t:"1749-06-10", b:"Bû Saîd hanedanı resmen kuruldu", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
-  yer_id:"",
-  d:"Ahmed b. Saîd'in imamet makamını resmen ve kalıcı olarak devralmasıyla, bugüne kadar sürecek Bû Saîd hanedanı kuruldu.", ic_not_d:"Tarih devletler.js'teki `umman` künyesinin kendi f: alanıyla birebir aynıdır. · LAB-3112 d’den taşındı: (site ufkunun ötesine, 2020'lere)",
-  kaynak:"devletler.js `umman` künyesi: '{ t:\"1749-06-10\", tur:\"hukumdar\", b:\"Bû Saîd hanedanı kuruldu\" }' — TDV `uman` maddesiyle uyumlu.", kapsam_genis:true },
+  yer_id:"Nizva",
+  d:"Ahmed b. Saîd'in imamet makamını resmen ve kalıcı olarak devralmasıyla, bugüne kadar sürecek Bû Saîd hanedanı kuruldu.", ic_not_d:"Gün (10 Haziran) umman künyesinin f: alanından gelir; kaynakta okunmadı (borç). · LAB-3112 d’den taşındı: (site ufkunun ötesine, 2020'lere)",
+  kaynak:"bulunamadı", ic_not:"kaynakta bulunamadı; TDV «uman» metni bu bilgiyi (1749 kuruluşu, 10 Haziran günü) taşımıyor (genel koordinatör denetimi 01.01.2027), TDV atfı çıkarıldı; TDV halid-beni-halid okunmadı. Borç: duzelt2_borc.", kapsam_genis:true },
 
 { kimlik:"m-013901","toprak":false,  taraflar:["umman"], t:"1775-01-01", b:"Kerim Han Zend'in Basra kuşatmasında Osmanlı'ya yardım", tur:"ittifak",
   onem:2, dunya:2, kapsam:"dis", etiket:["ittifak","osmanli","konu-diplomasi"],
@@ -385,11 +385,11 @@ window.KRONOLOJI_ARABISTAN = [
   onem:5, dunya:3, kapsam:"dis", etiket:["bolunme","olum","konu-siyasi","konu-kisiler"],
   yer_id:"",
   d:"Elli iki yıllık hükümdarlığın ardından Saîd b. Sultân Maskat'tan Zengibar'a deniz yolculuğu sırasında öldü ve Zengibar'a gömüldü. Mirası oğulları arasında bölündü: Mâcid Zengibar'da, Süveynî (Thuwaini) Maskat'ta kaldı — Uman ve Zengibar'ın iki ayrı devlete dönüşme sürecinin fiilî başlangıcı.",
-  kaynak:"TDV `uman`: 1856: Saîd b. Sultân'ın ölümüyle ülke, Zengibar'da kalan oğlu Mâcid ile Maskat'ta kalan oğlu Süveynî arasında paylaştırıldı. · TDV `said-b-sultan`: 'Uman, Hürmüz Boğazı ve Doğu Afrika tarihinde önemli bir rol oynayan Bû Saîd hânedanının en başarılı sultanı sayılan Saîd b. Sultân 1856 yılında Maskat’tan Zengibar’a gitmek için çıktığı deniz yolculuğu sırasında vefat etti ve hânedanın Zengibar’daki kabristanına gömüldü.'", kapsam_genis:true, odak_yer:["Zanzibar (Zengibar)"], ic_not_ikiz:"AFRIKA-3112 birleştirme: umman-zengibar künyesindeki 1856-10-19 «Said bin Sultan'ın ölümüyle Umman ve Zengibar iki ayrı sultanlığa bölündü» kaydı aynı olaydı, buraya alındı. Birleşen kaydın günü 1856-10-19 idi. sayısal/özel ad taşıyan ek bilgi yalnız Vikipedi, Britannica, basın ya da kaynaksız; metne alınmadı: ölüm günü 19 Ekim 1856 (birleşen kayıt kaynaksızdı; TDV «said b. sultân» 31.12.2026'da 403, okunmadı). Kalan kaydın yıl günü korundu; borç." },
+  kaynak:"TDV `uman`: 1856: Saîd b. Sultân'ın ölümüyle ülke, Zengibar'da kalan oğlu Mâcid ile Maskat'ta kalan oğlu Süveynî arasında paylaştırıldı. · TDV `said-b-sultan`: 'Uman, Hürmüz Boğazı ve Doğu Afrika tarihinde önemli bir rol oynayan Bû Saîd hânedanının en başarılı sultanı sayılan Saîd b. Sultân 1856 yılında Maskat’tan Zengibar’a gitmek için çıktığı deniz yolculuğu sırasında vefat etti ve hânedanın Zengibar’daki kabristanına gömüldü.'", kapsam_genis:true, odak_yer:["Zanzibar (Zengibar)","Maskat"], ic_not_ikiz:"AFRIKA-3112 birleştirme: umman-zengibar künyesindeki 1856-10-19 «Said bin Sultan'ın ölümüyle Umman ve Zengibar iki ayrı sultanlığa bölündü» kaydı aynı olaydı, buraya alındı. Birleşen kaydın günü 1856-10-19 idi. sayısal/özel ad taşıyan ek bilgi yalnız Vikipedi, Britannica, basın ya da kaynaksız; metne alınmadı: ölüm günü 19 Ekim 1856 (birleşen kayıt kaynaksızdı; TDV «said b. sultân» 31.12.2026'da 403, okunmadı). Kalan kaydın yıl günü korundu; borç." },
 
 { taraflar: ["umman", "umman-zengibar"], kimlik:"m-015754","toprak":true,  t:"1862-01-01", b:"Zengibar ve Uman ayrı devletler olarak tanındı", tur:"antlasma",
   onem:4, dunya:2, kapsam:"dis", etiket:["antlasma","bolunme","konu-siyasi","konu-diplomasi"],
-  yer_id:"",
+  yer_id:"Nizva",
   d:"İngiltere, Fransa ve Almanya'nın ortak kararıyla Zengibar ve Uman birbirinden tamamen bağımsız iki ayrı devlet olarak resmen tanındı — 1856'daki fiilî bölünme, altı yıl sonra uluslararası hukuken de kesinleşti.",
   kaynak:"TDV `uman`: 1862: İngiltere, Fransa ve Almanya'nın kararıyla Zengibar ve Uman birbirinden bağımsız iki ayrı devlet olarak tanındı.", kapsam_genis:true },
 
@@ -427,9 +427,9 @@ window.KRONOLOJI_ARABISTAN = [
 
 { taraflar: ["benihalid"], kimlik:"m-012963","toprak":false,  t:"1691-01-01", b:"Muhammed b. Berrâk, Necid'e akınlarını sürdürdü", tur:"toprak-kazanc",
   onem:2, dunya:1, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"",
+  yer_id:"Katîf",
   d:"Kurucunun oğlu Muhammed, emirliğin nüfuzunu iç Necid'e doğru akınlarla genişletmeye devam etti — Benî Hâlid'in bölgesel bir güç olarak konumunu pekiştiren bir dönem.",
-  kaynak:"TDV İslâm Ansiklopedisi, «halid-beni-halid» (islamansiklopedisi.org.tr/halid-beni-halid) [yalnız yıl teyitli; gün teyitsiz]", kapsam_genis:true },
+  kaynak:"TDV İslâm Ansiklopedisi, «halid-beni-halid» (islamansiklopedisi.org.tr/halid-beni-halid) [yalnız yıl teyitli; gün teyitsiz]", ic_not:"1691 Muhammed b. Berrâk'ın ölüm yılıdır; Berrâk'ın ölümünden (1680) sonra Muhammed ölümüne kadar Necid'e sefer düzenledi (TDV halid-beni-halid). Tarih değiştirilmedi.", kapsam_genis:true },
 
 { taraflar: ["suud-birinci"], kimlik:"m-013588","toprak":false,  t:"1744-01-01", b:"Muhammed b. Abdülvehhâb'ın Dir'iye'ye sığınması — Suûdîlerle husumet başladı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["din","siyaset","konu-askeri","konu-siyasi","konu-din"],
@@ -443,22 +443,17 @@ window.KRONOLOJI_ARABISTAN = [
   d:"Emirin tahttan indirilmesiyle Benî Hâlid içinde taht kavgaları başladı; bu iç zayıflama, kırk üç yıl sonra Suûdî ilhakının önünü açan etkenlerden biri olacaktı.",
   kaynak:"TDV İslâm Ansiklopedisi, «halid-beni-halid» (islamansiklopedisi.org.tr/halid-beni-halid) [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Lahsa" },
 
-{ taraflar: ["suud-birinci", "benihalid"], kimlik:"m-014249","toprak":true,  t:"1795-01-01", b:"Abdülazîz b. Suûd, Lahsa'yı alıp emirliği ilk kez tasfiye etti", tur:"toprak-kayip",
-  onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri"],
-  
-  d:"Yükselen I. Suûdî Devleti'nin hükümdarı Abdülazîz b. Muhammed b. Suûd, Lahsa'yı ele geçirerek Benî Hâlid emirliğini ilk kez ortadan kaldırdı.", ic_not_d:"TDV'nin `lahsa` maddesi bu olayı bir yıl farkla '1796' olarak veriyor (devletler.js '1795' diyor); bu ayrılık ÇÖZÜLMEDİ, iki tarih de not düşüldü.",
-  kaynak:"devletler.js `benihalid` künyesi: '1795: Abdülazîz b. Suûd, Lahsa'yı ele geçirip emirliği ilk kez tasfiye etti.' · TDV `lahsa`: 'Bunun üzerine bölge doğrudan Dir‘iye’ye bağlandı (1796).'", yer_id:"Lahsa" },
 
 { taraflar: ["benihalid", "misir-kavalali"], kimlik:"m-014819","toprak":true,  t:"1818-01-01", b:"İbrâhim Paşa'nın Vehhâbî seferinin ardından emirlik geçici olarak yeniden kuruldu", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
   
   d:"Kavalalı Mehmed Ali Paşa'nın oğlu İbrâhim Paşa'nın I. Suûdî Devleti'ni yıkan büyük seferi sonrası Suûdî liderleri idam edilince, Mâcid ve Muhammed kardeşler Lahsa'ya girip Osmanlı padişahı adına hutbe okutarak Benî Hâlid emirliğini geçici olarak yeniden kurdu.",
-  kaynak:"devletler.js `benihalid` künyesi: '1818: İbrâhim Paşa'nın Vehhâbîleri yenmesi üzerine Mâcid ve Muhammed kardeşler Lahsa'ya girip Osmanlı padişahı adına hutbe okuttu, emirlik geri kuruldu.' · TDV `lahsa`: 1818: Kavalalı Mehmed Ali Paşa'nın oğlu İbrâhim Paşa'nın harekâtı; Suudi liderleri idam edildi.", yer_id:"Lahsa" },
+  kaynak:"bulunamadı", ic_not:"kaynakta bulunamadı; TDV «lahsa» metni bu bilgileri (Mâcid ve Muhammed kardeşlerin Lahsa'ya girip hutbe okutması, emirliğin yeniden kurulması) taşımıyor (genel koordinatör denetimi 01.01.2027), TDV atfı çıkarıldı; TDV halid-beni-halid okunmadı. Borç: duzelt2_borc.", yer_id:"Lahsa" },
 
 { taraflar: ["benihalid"], kimlik:"m-015075","toprak":true, yer_id:"Lahsa",  t:"1830-01-01", b:"Mâcid el-Ureyyir'in ölümü — emirlik kesin olarak sona erdi", tur:"son",
   onem:5, dunya:2, kapsam:"ic", etiket:["olum","son","konu-siyasi","konu-kisiler"],
   
   d:"Mâcid el-Ureyyir'in Aklâ savaşında ölmesiyle Lahsa, II. Suûdî Devleti'nin (Necid Emirliği) denetimine geçti ve Benî Hâlid emirliği 160 yıllık varlığının ardından kesin olarak sona erdi.",
-  kaynak:"devletler.js `benihalid` künyesi: '1830: Mâcid el-Ureyyir Aklâ savaşında öldü; Lahsa Suûd ailesinin denetimine geçti, emirlik kesin olarak sona erdi.'" }
+  kaynak:"bulunamadı", ic_not:"kaynakta bulunamadı; TDV «lahsa» metni bu bilgileri (1830 Aklâ savaşı, Mâcid el-Ureyyir'in ölümü) taşımıyor (genel koordinatör denetimi 01.01.2027), TDV atfı çıkarıldı; TDV halid-beni-halid okunmadı. TEYİTSİZ. Borç: duzelt2_borc." }
 
 ];

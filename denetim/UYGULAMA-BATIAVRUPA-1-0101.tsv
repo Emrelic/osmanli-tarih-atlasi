@@ -1,0 +1,83 @@
+tur	kimlik	kalan	silinen	dosyalar	yapilan	durum	aciklama
+ikiz	m-007710	m-007710	m-007711	kronoloji_italya_sehir.js,kronoloji_italya.js	d e Doria komutasi ve on bini askin esir; kaynaga Epstein+TDV; yer_id=Pisa; taraflara eklendi: piza	uygulandi	taraflara eklendi: piza
+ikiz	m-008291	m-008291	m-023855	devletler.js,kronoloji_sinir_benelux.js	kaynaga Teylers eklendi (Wikipedia eklenmedi); kalan t 19 Mart korundu	uygulandi	
+ikiz	m-008364	m-008364	m-023903	devletler.js,kronoloji_sinir_avrupa_bati.js	silinen kaldirildi (ozgun bilgi yok)	uygulandi	
+ikiz	m-008651	m-008651	m-024058	devletler.js,kronoloji_sinir_avrupa_bati.js	t 1369-01-01 -> 1369-04-08 (kesinlik gun, gun alani), d ve kaynak ve ic_not eklendi	uygulandi	t degisti. 
+ikiz	m-008788	m-008788	m-008789	kronoloji_italya_sehir.js,kronoloji_italya.js	d ye Bozcaada ve Amedeo; kaynaga TDV+Epstein; odak_yer Torino+Bozcaada; taraflara eklendi: venedik	uygulandi	taraflara eklendi: venedik
+ikiz	m-008826	m-008826	m-024147	devletler.js,kronoloji_sinir_benelux.js	kaynaga EI Fiandra eklendi	uygulandi	
+ikiz	m-008879	m-008879	m-024173	devletler.js,kronoloji_sinir_avrupa_bati.js	d ye gece; kaynaga DBI Della Scala; ic_not a celiski beyani	uygulandi	
+ikiz	m-008892	m-008892	m-024182	devletler.js,kronoloji_sinir_avrupa_bati.js	silinen kaldirildi (ozgun bilgi yok)	uygulandi	
+ikiz	m-008995	m-008995	m-024245	devletler.js,kronoloji_sinir_avrupa_bati.js	kaynaga EI Visconti eklendi	uygulandi	
+ikiz	m-009118	m-009118	m-009117	kronoloji_italya.js,olaylar_napolyon_italya_1028.js	d ye veba ve genisleme durmasi; kaynaga DBI	uygulandi	
+ikiz	m-009474	m-009474	m-024466	devletler.js,kronoloji_sinir_benelux.js	d ye Burgonya Hollandasi cumlesi	uygulandi	
+ikiz	m-009695	m-009695	m-009696	kronoloji_cok_senkron_0930.js,kronoloji_cok_fransa.js	kaynaga Sumption eklendi	uygulandi	
+ikiz	m-009955	m-009955	m-009961	kronoloji_italya_sehir.js,kronoloji_italya.js	d ye hukumdar sayilma ve Ercole; kaynaga EI Ferrara+Modena; odak_yer Roma+Ferrara	uygulandi	
+ikiz	m-010007	m-010007	m-010009	kronoloji_italya_sehir.js,kronoloji_italya.js	d ye Banco di San Giorgio ve Sakiz; kaynaga TDV karadeniz	uygulandi	
+ikiz	m-010602	m-010602	m-010592	kronoloji_italya.js,kronoloji_italya_sehir.js	silinen kaldirildi (ozgun bilgi yok; kalan t 04-22 gunlu)	uygulandi	
+ikiz	m-012780	m-012780	m-012781	kronoloji_cok_hollanda.js,kronoloji_sinir_benelux.js	d ye Ispanya antlasmasi; odak_yer Maastricht+Nijmegen (Britannica eklenmedi)	uygulandi	
+ikiz	m-013124	m-013124	m-038873	kronoloji_ingiltere_birlesik2.js,kronoloji_cok_hollanda.js	d ye sivari carpismasi; kaynaga NAM; taraflara eklendi: fransa	uygulandi	taraflara eklendi: fransa
+ikiz	m-013143	m-013143	m-038875	kronoloji_ingiltere_birlesik2.js,kronoloji_cok_hollanda.js	d ye cekilme; kaynaga NAM; taraflara eklendi: fransa	uygulandi	taraflara eklendi: fransa
+ikiz	m-038876	m-038876	m-013162	kronoloji_cok_hollanda.js,kronoloji_ingiltere_birlesik2.js	d ye Hainaut/Mons/Tournai; yer_id=Mons; taraflara eklendi: ispanya,hollanda	uygulandi	taraflara eklendi: ispanya,hollanda
+ikiz	m-013246	m-013246	m-026054	devletler.js,kronoloji_cok_hollanda.js	silinen kaldirildi; odak_yer Anvers+Bruksel (Wikipedia eklenmedi); yer eklendi: Brüksel	uygulandi	yer eklendi: Brüksel
+ikiz	m-013304	m-013304	m-026080	devletler.js,kronoloji_italya.js	kaynaga EI Savoia+Sardegna; ic_not a 8 Agustos celiskisi; odak_yer Torino+Chambery; yer eklendi: Chambéry	uygulandi	yer eklendi: Chambéry
+ikiz	m-013594	m-013594	m-038906	kronoloji_ingiltere_birlesik2.js,kronoloji_cok_hollanda.js	d ye Cumberland; kaynaga NAM; ic_not cift teyit; taraflara eklendi: ingiltere	uygulandi	taraflara eklendi: ingiltere
+ikiz	m-013606	m-013606	m-013607	kronoloji_italya_sehir.js,kronoloji_italya.js	d ye havan topu/Perasso; kaynaga Graziani+Kirk; puan farki: onem kalan 3 silinen 5, dunya kalan 1 silinen 1: YUKSELTILMEDI (kalanin puani korunur; silinen dunya>=4 devralinmaz)	uygulandi	puan farki: onem kalan 3 silinen 5, dunya kalan 1 silinen 1: YUKSELTILMEDI (kalanin puani korunur; silinen dunya>=4 devralinmaz)
+ikiz	m-013795	m-013795	m-013796	kronoloji_italya_sehir.js,kronoloji_italya.js	d ye borc karsiligi devir; kaynaga TDV+Graziani; taraflara eklendi: fransa	uygulandi	taraflara eklendi: fransa
+ikiz	m-013819	m-013819	m-013818	kronoloji_cok_okyanusya.js,olaylar_gezginler.js	d de Turanganui; kaynaga DOC+Heritage NZ	uygulandi	
+ikiz	m-013826	m-013826	m-013825	kronoloji_cok_okyanusya.js,olaylar_gezginler.js	d ye bir hafta ve Birinci Filo; yer eklendi: Sydney	uygulandi	yer eklendi: Sydney
+ikiz	m-038939	m-038939	m-014245		biri zaten yok (silinen yok)	zaten	dokunulmadi
+ikiz	m-014740	m-014740	m-014742	kronoloji_cok_orta_amerika_2.js,kronoloji_sinir_karayip_adalar.js	d ye Saint Lucia 1979; kaynaga Hansard; taraflara eklendi: saint-lucia	uygulandi	taraflara eklendi: saint-lucia
+ikiz	m-015456	m-015456	m-039042	kronoloji_hollanda_b.js,kronoloji_cok_hollanda.js	d ye Willem korkusu ve Thorbecke	uygulandi	
+ikiz	m-015678	m-015678	m-027714	devletler.js,kronoloji_italya.js	silinen kaldirildi (ozgun bilgi yok; silinenin kaynagi bulunamadi)	uygulandi	
+ikiz	m-015687	m-015687	m-027726	devletler.js,kronoloji_sinir_avrupa_bati.js	kaynaga Treccani Granducato di Toscana	uygulandi	
+ikiz	m-015698	m-015698	m-015699	kronoloji_cok_senkron_0930.js,kronoloji_cok_fransa.js	d ye Fransiz destegi karsiligi; kaynaga Mack Smith; taraflara eklendi: sardinya-piyemonte	uygulandi	taraflara eklendi: sardinya-piyemonte
+ikiz	m-015713	m-015713	m-015712	kronoloji_italya.js,kronoloji_sinir_nokta2.js	d ye Napoli ve Sicilya/Garibaldi; kaynaga EI Plebiscito+Sicilia; puan farki: onem kalan 3 silinen 4, dunya kalan 2 silinen 4: YUKSELTILMEDI (kalanin puani korunur; silinen dunya>=4 devralinmaz)	uygulandi	puan farki: onem kalan 3 silinen 4, dunya kalan 2 silinen 4: YUKSELTILMEDI (kalanin puani korunur; silinen dunya>=4 devralinmaz)
+ikiz	m-015733	m-015733	m-027747	devletler.js,kronoloji_italya.js	kaynaga EI Italia eklendi	uygulandi	
+ikiz	m-015857	m-015857	m-015858	kronoloji_cok_senkron_0930.js,kronoloji_sinir_avrupa_bati.js	d ye Prusya-Avusturya Savasi/plebisit; kaynaga Riall	uygulandi	
+ikiz	m-016283	m-016283	m-016312	kronoloji_cok_okyanusya.js,kronoloji_sinir_okyanusya.js	t 1884-01-01 -> 1884-11-06; gun alani, d, kaynak, ic_not	uygulandi	t degisti. 
+ikiz	m-016514	m-016514	m-016512	kronoloji_italya.js,kronoloji_dogu_afrika.js	d ye hukumet dusmesi; kaynaga TDV Italya; yer_id=Adua	uygulandi	
+ikiz	m-016526	m-016526	m-016525		biri zaten yok (silinen yok)	zaten	dokunulmadi
+ikiz	m-039166	m-039166	m-016640		biri zaten yok (kalan yok)	zaten	dokunulmadi
+ikiz	m-016978	m-016978	m-016977		biri zaten yok (silinen yok)	zaten	dokunulmadi
+ikiz	m-016983	m-016983	m-016984	kronoloji_cok_1dunya_B.js,kronoloji_sinir_afrika.js	d ye Kamina/von Doring; kaynaga 1914-1918-online; taraflara eklendi: almanya	uygulandi	taraflara eklendi: almanya
+ikiz	m-017130	m-017130	m-017129	kronoloji_cok_senkron_0930.js,olaylar_lab19_2s.js	silinen kaldirildi (ozgun bilgi yok; kalan kaynakta O'Fahey zaten var)	uygulandi	
+ikiz	m-017499	m-017499	m-017498	kronoloji_italya.js,kronoloji_sinir_nokta3.js	d ye Paris Konferansi/faşizm modeli; kaynaga Cannistraro	uygulandi	
+ikiz	m-017748	m-017748	m-017746		biri zaten yok (silinen yok)	zaten	dokunulmadi
+ikiz	m-017961	m-017961	m-017962		biri zaten yok (silinen yok)	zaten	dokunulmadi
+ikiz	m-017999	m-017999	m-018000	kronoloji_cok_1923_1945.js,kronoloji_sinir_halef_1923_2000.js	d ye cumhurbaskanligi; kaynaga Irish Statute Book	uygulandi	
+ikiz	m-018098	m-018098	m-039257	kronoloji_hollanda_b.js,kronoloji_cok_hollanda.js	d de olu sayisi 650-900 ve 80.000 evsiz; kaynaga Canon; ic_not a celiski	uygulandi	
+ikiz	m-018105	m-018105	m-029630	devletler.js,kronoloji_cok_hollanda.js	kaynaga USHMM; yer_id=Bruksel	uygulandi	
+ikiz	m-018110	m-018110	m-039259	kronoloji_cok_fransa_c.js,kronoloji_cok_1923_1945.js	d ye Lebrun atamasi/Vichy; kaynaga Elysee	uygulandi	
+ikiz	m-039261	m-039261	m-018113	kronoloji_cok_1923_1945.js,kronoloji_cok_fransa_c.js	d ye yururluk 25 Haziran/Alsas-Loren; kaynaga USHMM; taraflara eklendi: almanya	uygulandi	taraflara eklendi: almanya
+ikiz	m-018415	m-018415	m-039280	kronoloji_rusya_sscb.js,kronoloji_cok_1923_1945.js	d ye Avrupa/isgal bolgeleri/Polonya sinirlari	uygulandi	
+ikiz	m-018477	m-018477	m-039286		biri zaten yok (silinen yok)	zaten	dokunulmadi
+ikiz	m-018518	m-018518	m-029888	devletler.js,kronoloji_sinir_halef_1923_2000.js	kaynaga difesa.it; yer eklendi: Ravenna	uygulandi	yer eklendi: Ravenna
+ikiz	m-018595	m-018595	m-030137	devletler.js,kronoloji_cok_hollanda.js	kaynaga ECSC Paris Antlasmasi	uygulandi	
+ikiz	m-007675	m-007675	m-023532	devletler.js,kronoloji_italya.js	kaynaga DBI Carlo I; ic_not a 30/31 Mart celiskisi	uygulandi	
+ikiz	m-007743	m-007743	m-023563	devletler.js,kronoloji_italya_sehir.js	kalan tersine cevrildi (puanli m-007743 kalir); t 1287-01-02 -> 1287-01-01; kaynaga Bowsky; ic_not; KALAN TERSINE CEVRILDI: tablodaki kalan puansiz kunye (devletler.js); puanli m-007743 kalir, kunye m-023563 silinir	uygulandi	t degisti. KALAN TERSINE CEVRILDI: tablodaki kalan puansiz kunye (devletler.js); puanli m-007743 kalir, kunye m-023563 silinir
+ikiz	m-007747	m-007747	m-023568	devletler.js,kronoloji_sinir_benelux.js	d ye Limburg/Overmaas; yer_kon Limbourg (GeoNames 2792348) + ic_not_odak	uygulandi	
+ikiz	m-007788	m-007788	m-023603	devletler.js,kronoloji_italya.js	kaynaga EI Firenze URL	uygulandi	
+ikiz	m-007809	m-007809	m-023609	devletler.js,kronoloji_sinir_italya_1115b.js	kaynaga EI Malatesta ve Rimini sonrasi notlari	uygulandi	
+ikiz	m-007836	m-007836	m-023633	devletler.js,kronoloji_sinir_nokta3.js	silinen kaldirildi (kalan d keşiş anlatısını zaten taşıyor; pilotguides popüler site, eklenmedi)	uygulandi	
+ikiz	m-007899	m-007899	m-023667	devletler.js,kronoloji_cok_hollanda.js	d ye Robert d'Artois	uygulandi	
+ikiz	m-008236	m-008236	m-023826	devletler.js,kronoloji_sinir_avrupa_bati.js	kaynaga EI Como	uygulandi	
+ikiz	m-008272	m-008272	m-023847	devletler.js,kronoloji_sinir_avrupa_bati.js	silinen kaldirildi (ozgun bilgi yok)	uygulandi	
+ikiz	m-008328	m-008328	m-023883	devletler.js,kronoloji_sinir_avrupa_bati.js	d ye Pisa isgali; kaynaga New Advent; odak_yer Lucca+Pisa	uygulandi	
+ikiz	m-008373	m-008373	m-023914	devletler.js,kronoloji_sinir_avrupa_bati.js	silinen kaldirildi (ozgun bilgi yok)	uygulandi	
+ikiz	m-008510	m-008510	m-023990	devletler.js,kronoloji_sinir_benelux.js	d ye ilk duk; kaynaga City Museum	uygulandi	
+ikiz	m-008517	m-008517	m-023995	devletler.js,kronoloji_italya_sehir.js	kalan tersine cevrildi (puanli m-008517 kalir); d ye On Ikiler; kaynaga Bowsky; KALAN TERSINE CEVRILDI: tablodaki kalan puansiz kunye (devletler.js); puanli m-008517 kalir, kunye m-023995 silinir	uygulandi	KALAN TERSINE CEVRILDI: tablodaki kalan puansiz kunye (devletler.js); puanli m-008517 kalir, kunye m-023995 silinir
+ikiz	m-008769	m-008769	m-024118	devletler.js,kronoloji_italya_sehir.js	kaynaga EI Genova	uygulandi	
+ikiz	m-008996	m-008996	m-024243	devletler.js,kronoloji_italya.js	kalan tersine cevrildi (puanli m-008996 kalir, kunye m-024243 silindi; ayni olayin evren kaydi m-008995 ayri kalir); KALAN TERSINE CEVRILDI: tablodaki kalan puansiz kunye (devletler.js); puanli m-008996 kalir, kunye m-024243 silinir	uygulandi	KALAN TERSINE CEVRILDI: tablodaki kalan puansiz kunye (devletler.js); puanli m-008996 kalir, kunye m-024243 silinir
+ikiz	m-009043	m-009043	m-024265		biri zaten yok (kalan yok)	zaten	dokunulmadi
+ikiz	m-009157	m-009157	m-024325	devletler.js,kronoloji_sinir_avrupa_bati.js	silinen kaldirildi (ozgun bilgi yok)	uygulandi	
+ikiz	m-009180	m-009180	m-024334	devletler.js,kronoloji_sinir_avrupa_bati.js	silinen kaldirildi; odak_yer Padova+Venedik (kalan d 22 Kasim ve gece bilgisini zaten tasiyor)	uygulandi	
+ikiz	m-009312	m-009312	m-024399	devletler.js,kronoloji_italya.js	kalan tersine cevrildi (puanli m-009312 kalir); kaynaga EI Savoia; KALAN TERSINE CEVRILDI: tablodaki kalan puansiz kunye (devletler.js); puanli m-009312 kalir, kunye m-024399 silinir	uygulandi	KALAN TERSINE CEVRILDI: tablodaki kalan puansiz kunye (devletler.js); puanli m-009312 kalir, kunye m-024399 silinir
+ikiz	m-009447	m-009447	m-024452	devletler.js,kronoloji_cok_hollanda.js	d ye unvanlarini koruma (Wikipedia eklenmedi); yer eklendi: Haarlem	uygulandi	yer eklendi: Haarlem
+ikiz	m-009509	m-009509	m-024485	devletler.js,kronoloji_italya.js	kaynaga EI Firenze	uygulandi	
+ikiz	m-009601	m-009601	m-024521	devletler.js,kronoloji_sinir_italya_1115b.js	silinen kaldirildi (ozgun bilgi yok; romeartlover eklenmedi); yer eklendi: Rimini,Roma	uygulandi	yer eklendi: Rimini,Roma
+ikiz	m-009681	m-009681	m-024567	devletler.js,kronoloji_italya.js	kaynaga EI Milano	uygulandi	
+ikiz	m-009810	m-009810	m-024618	devletler.js,kronoloji_italya.js	kaynaga TDV mehmed-ii; ic_not a gun komsudan beyani	uygulandi	
+ikiz	m-010089	m-010089	m-024759	devletler.js,kronoloji_italya.js	kaynaga Eroglu+EI Otranto; ic_not a 8/11 Agustos celiskisi	uygulandi	
+ikiz	m-010264	m-010264	m-024829	devletler.js,kronoloji_sinir_nokta3.js	silinen kaldirildi (ozgun bilgi yok)	uygulandi	
+ikiz	m-010857	m-010857	m-025090	devletler.js,kronoloji_sinir_benelux.js	kaynaga New Advent (Wikipedia eklenmedi)	uygulandi	
+ikiz	m-010971	m-010971	m-025126	devletler.js,olaylar_2s_0919.js	kaynaga EI Milano	uygulandi	

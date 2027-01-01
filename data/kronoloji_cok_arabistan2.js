@@ -28,7 +28,6 @@ window.KRONOLOJI_COK_ARABISTAN2 = [
   yer_id:"Seyûn (Sayvan)", gun:"1069 H. (1658-59) — TDV hadramut gün vermez; Miladî yıl iki yıla düşüyor, t ikincisidir",
   d:"Osmanlı'nın 1635'te Yemen'den çekilmesinden sonra güçlenen Zeydî imameti, İmam Mütevekkil-Alellah zamanında bir ordu göndererek Hadramut'u istila etti. Kesîrîlerin iç Hadramut'taki hâkimiyeti böylece yarım asra yakın Yemen imametine tâbi kaldı; XVIII. yüzyılın ilk yarısında imamların ve Kesîrîlerin nüfuzu zayıflayınca idare yeniden yerel kabilelere geçti.",
   ic_not_d:"Harita Seyûn'u 1700-01-01'de yemen-zeydi→kesiri-sultanligi geri çeviriyor; TDV bunun için yalnız 'XVIII. yüzyılın ilk yarısında' diyor — YIL YOK, 1700 temsilî değer kaynaksız (YERLESIM-ONERI Ö8). Hicrî 1069 yılı 1658 sonbaharından 1659 sonbaharına uzanır; t:1659-01-01 bu aralığın içindedir (gün değil, yıl işaretidir).",
-  kaynak:"TDV hadramut ('1069'da (1658-59) Zeydî imamı Mütevekkil-Alellah bir ordu gönderip Hadramut'u istilâ etti'; 'XVIII. yüzyılın ilk yarısında Yemen imamlarının ve Kesîrîler'in nüfuzunun zaafa uğramasıyla Hadramut'nın idaresi mahallî kabilelerin eline geçti')" },
-
+  kaynak:"TDV hadramut ('1069'da (1658-59) Zeydî imamı Mütevekkil-Alellah bir ordu gönderip Hadramut'u istilâ etti'; 'XVIII. yüzyılın ilk yarısında Yemen imamlarının ve Kesîrîler'in nüfuzunun zaafa uğramasıyla Hadramut'nın idaresi mahallî kabilelerin eline geçti')" }
 
 ];

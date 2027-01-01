@@ -320,7 +320,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
 
 { taraflar: ["suud-birinci", "benihalid"], kimlik:"m-014252","toprak":true,  t:"1795-01-01",
   k:"fetih",
-  onem:2,
+  onem:5,
   dunya:1,
   bolge_onem:3,
   kapsam:"dis",
@@ -333,6 +333,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   d:"Suûd emîri Abdülazîz, 1792'den sonra Lahsâ ve Benî Hâlid üzerindeki baskısını artırdı ve 1795'te bölgeye hâkim olarak oraya kendine bağlı Necîm kabilesinden birini emîr tayin etti. Bölge ardından doğrudan Dir'iye'ye bağlandı. Katîf, Benî Hâlid'in elinden bu fetihle Birinci Suûdî Devleti'ne geçti.",
   ic_not_d:"TDV iki maddesinde yıl çelişiyor: halid-beni-halid «nihayet 1795'te bölgeye hâkim olarak…» ; lahsa «bölge doğrudan Dir'iye'ye bağlandı (1796)». 1795 alındı (fetih), 1796 doğrudan bağlanma. Gün yok ⇒ YYYY-01-01 + kesinlik yıl. Yerleşim kayıtlarındaki 1795-04-01 kırılması bu yıl-hassasiyetli maddeyle ±30 gün içinde DEĞİLDİR; kırılma 1795-01-01'e çekilmeli (UMIT'e C önerisi). Cübeyl ve Katar için TDV bu fetihte ad vermiyor, bu maddeye alınmadı.",
   kaynak:"TDV `halid-beni-halid`: «Suûd emîri Abdülazîz, 1792'den sonra Lahsâ ve Benî Hâlid üzerindeki baskısını artırdı, nihayet 1795'te bölgeye hâkim olarak oraya kendine bağlı Necîm kabilesinden birini emîr tayin etti.» · TDV `lahsa`: «Bunun üzerine bölge doğrudan Dir'iye'ye bağlandı (1796).» · hassasiyet: YIL",
+  ic_not_onem:"onem 2→5 (01.01.2027): birleşen kronoloji ikizi onem 5 taşıyordu (fark 3); madde Benî Hâlid emirliğinin ilk tasfiyesidir (benihalid için en yüksek ağırlık). dunya 1 korundu.",
   hassasiyet:"yil" },
 
 { kimlik:"m-015179","toprak":true,  t:"1833-07-28",
@@ -433,8 +434,8 @@ window.OLAYLAR_LAB19_2S_P1 = [
   kisiler:"Ali Dînâr",
   d:"Beringia'da Sultan Ali Dînâr'ın ordusunu yenen İngiliz-Mısır kuvvetleri 23 Mayıs 1916'da başşehir El-Fâşir'e girdi; Ali Dînâr Cebel Merre yönüne çekildi. Sultan 6 Kasım 1916'da öldürülünce Dârfûr toprakları İngiliz Sudanı'na bağlandı.",
   taraflar:["darfur", "ingiltere", "ingiliz-sudani"],
-  ikiz_cekirdek:"kronoloji_cok_senkron_0930.js",
-  ic_not_d:"ayna: kronoloji_cok_senkron_0930.js (t 1916-05-23). Gün: London Gazette (kaydın kaynağı) ve TDV darfur 'Mayıs 1916'da düşmesi'; O'Fahey 2008 okunmadı. Dârfûr'un öteki yerleşimleri (Cenîne, Nyala vb.) bu maddeye BAĞLANMADI: sultanlık 6 Kasım 1916'ya dek Cebel Merre'de sürdü (olaylar_p0917dunya.js).",
+  
+  ic_not_d:"Gün: London Gazette (kaydın kaynağı) ve TDV darfur 'Mayıs 1916'da düşmesi'; O'Fahey 2008 okunmadı. Dârfûr'un öteki yerleşimleri (Cenîne, Nyala vb.) bu maddeye BAĞLANMADI: sultanlık 6 Kasım 1916'ya dek Cebel Merre'de sürdü (olaylar_p0917dunya.js).",
   kaynak:"London Gazette suppl. 30102 (29 Mayıs 1917), Wingate'in Darfur raporu · TDV darfur — Ali Dînâr 'Sudan hükümetinin gönderdiği kuvvetler tarafından 6 Kasım 1916'da öldürüldü', Fâşir'in Mayıs 1916'da düşmesi · R. S. O'Fahey, The Darfur Sultanate (2008)", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_cok_senkron_0930.js dosyasındaki 1916-05-23 «İngiliz ordusu El-Fâşir'e girer: Darfur Sultanlığı düşer» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: R. S. O'Fahey, The Darfur Sultanate: A History (London 2008). ic_not_k: Künyeyle anıldı; sayfa açılmadı.", ic_not_kaynak:"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: London Gazette suppl. 30102 (29 Mayıs 1917), Wingate'in Darfur raporu (El-Fâşir kaydının kaynağı; açılmadı) · TDV darfur — Ali Dînâr 'Sudan hükümetinin gönderdiği kuvvetler tarafından 6 Kasım 1916'da öldürüldü', Fâşir'in Mayıs 1916'da düşmesi (olaylar_p0917dunya.js maddesinin kaynak notundan) · R. S. O'Fahey, The Darfur Sultanate (2008) · hassasiyet: GÜN" },
 
 { "ic_not_ikiz0101": "IKIZ-0101 (MACAIR kararı ⑮): m-017270 (data/kronoloji_cok_rusya.js, t 1918-02-16, puan 4/2) bu maddeye birleştirildi. Silinenin notları: ic_not_ham_gun: 16 Şubat 1918 (Gregoryen) | ic_not_ikiz: IKIZ-3112: devletler.js 1918-02-16 «Vilnius'ta \"16 Şubat Bildirgesi\" ile bağımsızlık ilan edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi.", taraflar: ["litvanya"], kimlik:"m-017272","toprak":true,  t:"1918-02-16",

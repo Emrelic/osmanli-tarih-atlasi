@@ -33,12 +33,6 @@ window.KRONOLOJI_INGILTERE_BIRLESIK = [
   kaynak:"British Library blog, «Defender of the Faith» https://www.bl.uk/stories/blogs/posts/defender-of-the-faith — «On 11 October 1521, Pope Leo X»; «the English Parliament passed an act that restored the title for him and his successors»",
   ic_not:"Gün British Library yazısında okundu; İngiltere'de Jülyen: 1521 < 1582 olduğundan kaynaktaki gün yazıldı. Aynı katalog kaydı (Cotton MS Vitellius B IV/1) arama özetinde 11 Ekim 1521 diyor, sayfası açılmadı." },
 
-{ taraflar: ["ingiltere", "fransa"], kimlik:"m-038904","toprak":false,  t:"1743-06-27", b:"Dettingen Savaşı — II. George birliklerini bizzat savaşta yönetti", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","hukumdar","konu-askeri"],
-  yer_id:"",
-  d:"Avusturya Veraset Savaşı'nda Güney Almanya'daki Dettingen'de müttefik (Britanya-Hanover-Avusturya) ordusu Fransızları yendi. II. George, görevdeki bir İngiliz hükümdarının orduyu bizzat savaşta yönettiği son örnek oldu.",
-  kaynak:"National Army Museum, «Battle of Dettingen» https://www.nam.ac.uk/explore/battle-dettingen — «Fought in southern Germany on 27 June 1743»; «the last time a reigning British monarch personally led his troops in battle»; «an allied triumph»",
-  ic_not:"Gün Gregoryen (27 Haziran 1743); bazı İngiliz kaynakları Jülyen 16 Haziran verir (iki gün). Stratejik etkisi sınırlıydı." },
 
 { taraflar: ["ingiltere", "fransa"], kimlik:"m-038911","toprak":true,  t:"1748-10-18", b:"Aachen (Aix-la-Chapelle) Barışı — Britanya Louisbourg'u Fransa'ya geri verdi", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","ingiltere","konu-diplomasi"],

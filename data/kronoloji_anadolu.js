@@ -292,11 +292,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Timur, Ankara Savaşı'nda Yıldırım Bayezid'i yenip esir aldıktan sonra, ölçülü bir siyasetle Alâeddin Bey'in oğulları Mehmed ve Ali Bey'e babalarının topraklarını iade etti; beylik böylece yeniden kuruldu.", ic_not_d:"⚠️ Ankara Savaşı'nın kendisi bu dosyada ayrı bir madde olarak TEKRARLANMADI — bkz. `kronoloji_timurlu.js`; bu madde yalnız Karamanoğulları'nın kendi restorasyonunu anlatır.",
   kaynak:"karamanogullari", kapsam_genis:true, ic_not:"LAB2-3112: Tek kaynak (TDV Karamanoğulları, F. Sümer, c.24): iade 'Ankara Savaşı’ndan (1402) sonra' — gün/ay yok. t 1402-07-28 Ankara Savaşı günüdür, en erken sınır olarak seçildi (BEYANLI YAKLAŞIKLIK); gerçek iade Timur'un Anadolu'dan çekilmesinden (1403) önce, 1402 sonbaharı-kışına düşebilir." },
 
-{ kimlik:"m-009270","toprak":true,  taraflar:["karaman"], t:"1413-04-03", kesinlik:"yil", b:"II. Mehmed Bey Bursa'yı kuşattı, Memlüklerden Tarsus'u aldı", tur:"toprak-kazanc",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Tarsus",
-  d:"816 (1413-14) yıllarında II. Mehmed Bey, Fetret Devri'nin kargaşasından yararlanarak Bursa'yı kuşattı (başarısız oldu) ve aynı dönemde Memlüklerden Tarsus'u aldı.",
-  kaynak:"karamanogullari" },
 
 { kimlik:"m-009285","toprak":true,  taraflar:["karaman"], t:"1414-06-01", b:"Beyşehir, Seydişehir ve Akşehir Çelebi Mehmed'e bırakıldı", tur:"toprak-kayip",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -316,11 +311,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"824 (1421) yılında Memlük Sultanı el-Melikü'l-Müeyyed Şeyh'in ölümünden sonra tahta geçen Tatar, II. Mehmed Bey'i serbest bıraktı ve Mehmed Bey beyliğine döndü.",
   kaynak:"karamanogullari · Yahya Bakan, Orta Anadolu'da Hâkimiyet Mücadelesi (1400-1500), doktora tezi, İstanbul Üniversitesi 2007, s. 33-34", yer_id:"Kahire", ic_not_d:"LAB2-3112 düzeltme: önceki «n-Nâsır'ın ölümü üzerine II. Mehmed Bey serbest bırakıldı ve»; dayanak: Mehmed Bey'i Kahire'de tutan Memlük sultanı el-Müeyyed Şeyh'tir; onun ölümünden sonra tahta geçen Tatar Mehmed Bey'i serbest bıraktı (Bakan 2007, s. 33-34; Makrîzî ve İbn Tağrîberdî'ye dayanır). 'el-Melikü'n-Nâsır' adı yanlıştır. Tek kaynak." },
 
-{ kimlik:"m-009395","toprak":false,  taraflar:["karaman"], t:"1423-02-09", b:"II. Mehmed Bey, Antalya'yı kuşatırken top güllesiyle öldü", tur:"son",
-  onem:3, dunya:1, kapsam:"dis", etiket:["savas","hukumdar","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
-  yer_id:"Antalya",
-  d:"27 Safer 826 (9 Şubat 1423) günü Antalya kuşatması sırasında bir top güllesi isabetiyle II. Mehmed Bey öldü.",
-  kaynak:"karamanogullari · Y. Başkan, İstanbul Ü. doktora tezi (2007), s.39" },
 
 { kimlik:"m-009488","toprak":false,  taraflar:["karaman"], t:"1432-01-01", b:"Tâceddin İbrâhim Bey, Karaman'da büyük külliyesini tamamlattı", tur:"mimari",
   onem:3, dunya:1, kapsam:"ic", etiket:["mimari","kultur","din","imar","konu-din","konu-kultur","konu-imar"],
@@ -1358,11 +1348,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Memlüklere karşı uzun süre direnen Şehsuvar Bey yakalanarak idam edildi. Yerine Memlük yanlısı bir siyaset izleyen Şahbudak Bey tahta çıktı.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-010080","toprak":false,  odak_yer:["Elbistan","Maraş"], taraflar:["dulkadir"], t:"1480-01-01", b:"Alâüddevle Bozkurt Bey, kardeşi Şahbudak'ı yenerek tahta çıktı", tur:"hukumdar",
-  onem:4, dunya:1, kapsam:"ic", etiket:["hükümdar değişimi","konu-hanedan"],
-  yer_id:"", odak_kimlik:["dulkadir"], kapsam_genis:true,
-  d:"Alâüddevle Bozkurt Bey, kardeşi Şahbudak Bey'i yenilgiye uğratarak beyliğin başına geçti. Onun otuz beş yılı aşkın hükümdarlığı, beyliğin Osmanlı'ya yakınlaştığı ve nihayet ilhak edildiği döneme denk geldi.",
-  kaynak:"dulkadirogullari" },
 
 { kimlik:"m-010098","toprak":false,  taraflar:["dulkadir"], t:"1481-01-01", b:"Elbistan'da iki cami ve medrese yaptırıldı", tur:"mimari",
   onem:2, dunya:1, kapsam:"ic", etiket:["cami","medrese","Elbistan","imar","konu-din","konu-imar","konu-egitim"],
@@ -1406,11 +1391,11 @@ window.KRONOLOJI_ANADOLU = [
   d:"Yavuz Sultan Selim'in Safevîler üzerine düzenlediği Çaldıran seferi sırasında Alâüddevle Bozkurt Bey, istenen desteği göndermeyi reddetti. Bu tutum, Osmanlı-Dulkadır ilişkilerini bozarak bir yıl sonraki Turnadağ Savaşı'nın zeminini hazırladı.",
   kaynak:"dulkadirogullari" },
 
-{ taraflar: ["dulkadir", "osmanli"], kimlik:"m-010582","toprak":true,  t:"1515-06-13", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Dulkadiroğulları» 13 Haziran 1515 (Ördekli, Göksun-Andırın) verir; olaylar_ek5 ve künye tabi zaten 13 Haziran; atlasın künye/kronoloji günü 12 Haziran'dı → TDV günü. Turnadağ adı TDV'de geçmez.", b:"Turnadağ Savaşı'nda Alâüddevle Yavuz'a yenilip öldürüldü", tur:"savas",
+{ taraflar: ["dulkadir", "osmanli", "memluk"], kimlik:"m-010582","toprak":true,  t:"1515-06-13", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Dulkadiroğulları» 13 Haziran 1515 (Ördekli, Göksun-Andırın) verir; olaylar_ek5 ve künye tabi zaten 13 Haziran; atlasın künye/kronoloji günü 12 Haziran'dı → TDV günü. Turnadağ adı TDV'de geçmez.", b:"Turnadağ Savaşı'nda Alâüddevle Yavuz'a yenilip öldürüldü", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["Turnadağ", "Yavuz", "Alâüddevle", "yenilgi", "konu-askeri", "konu-kisiler"],
   yer_id:"",
-  d:"Çaldıran seferine destek vermeyi reddeden Alâüddevle Bozkurt Bey'e karşı Yavuz Sultan Selim'in gönderdiği ordu, Turnadağ'da Dulkadır kuvvetlerini ağır bir yenilgiye uğrattı; Alâüddevle savaş meydanında öldürüldü. Bu yenilgi, beyliğin bağımsızlığının fiilen sona erdiği dönüm noktasıdır — bir gün sonra yerine geçen Şehsuvaroğlu Ali Bey Osmanlı tâbiiyetini kabul edecekti.",
-  kaynak:"dulkadirogullari", yer_kon:[38.2,37.2] },
+  d:"Çaldıran seferine destek vermeyi reddeden Alâüddevle Bozkurt Bey'e karşı Yavuz Sultan Selim'in gönderdiği ordu, Turnadağ'da (Ördekli mevkii, Göksun-Andırın) Dulkadır kuvvetlerini ağır bir yenilgiye uğrattı; Alâüddevle savaş meydanında öldürüldü. Bu yenilgi, beyliğin bağımsızlığının fiilen sona erdiği dönüm noktasıdır — bir gün sonra yerine geçen Şehsuvaroğlu Ali Bey Osmanlı tâbiiyetini kabul edecekti. Dulkadiroğulları'nın tampon konumu böylece fiilen sona erdi ve Osmanlı, Memlük sınırına doğrudan komşu oldu.",
+  kaynak:"TDV İslâm Ansiklopedisi, «dulkadirogullari» (islamansiklopedisi.org.tr/dulkadirogullari)", yer_kon:[38.2,37.2] },
 
 { kimlik:"m-010583","toprak":true,  odak_yer:["Elbistan","Maraş"], taraflar:["dulkadir"], t:"1515-06-13", b:"Şehsuvaroğlu Ali Bey Osmanlı'ya tâbi oldu", tur:"vassal",
   onem:5, dunya:1, kapsam:"dis", etiket:["Osmanlı", "tabiiyet", "Ali Bey", "konu-siyasi"],
@@ -1452,11 +1437,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Aydınoğlu Mehmed Bey, Aydın bölgesindeki hâkimiyetini pekiştirirken Birgi'yi ele geçirdi. Şehir kısa süre sonra kurduğu beyliğin merkezi hâline geldi.",
   kaynak:"birgi" },
 
-{ taraflar: ["aydin"], kimlik:"m-007965","toprak":true,  t:"1308-01-01", b:"Aydınoğulları Beyliği'nin kuruluşu", tur:"kurulus",
-  onem:5, dunya:1, kapsam:"ic", etiket:["kuruluş", "Mehmed Bey", "beylik", "konu-siyasi"],
-  yer_id:"Birgi",
-  d:"Mübârizüddin Gazi Mehmed Bey, Birgi merkez olmak üzere Aydınoğulları Beyliği'ni kurdu. Beylik kısa sürede Batı Anadolu'nun Ege kıyısındaki en güçlü Türkmen beyliklerinden biri hâline geldi.",
-  kaynak:"aydinogullari" },
 
 { kimlik:"m-008005","toprak":false,  taraflar:["aydin"], t:"1312-01-01", b:"Mehmed Bey Ulu Camii ve külliyesinin inşası", tur:"mimari",
   onem:3, dunya:1, kapsam:"ic", etiket:["Ulu Cami","külliye","Birgi","imar","konu-din","konu-imar"],
