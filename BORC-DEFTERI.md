@@ -4787,3 +4787,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-588 (01.01.2027, HAVVA, harita gezisi): m-030943 (Mozambik, 1974): 21 Ekim olayı ve "yüzlerce beyaz öldü" bilgisi, 7-10 Eylül'ü anlatan tek makaleye dayanıyor olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-589 (01.01.2027, HAVVA, harita gezisi): m-032003 (Nijer, 1999): Tandja 24 Kasım'da seçildi, göreve 22 Aralık 1999'da başlamış olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-590 (01.01.2027, HAVVA, harita gezisi): m-031855, m-030927, m-031403, m-031552, m-031703, m-031860, m-031969, m-032003 (Afrika 1912 sonrası): tek kaynakları Britannica, kurala göre sayılmaz. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-591 (01.01.2027, HAVVA, harita gezisi): m-012489 (Zaporojye, 1648): Hetmanlığın sahipliği 1648'de mi, 1649 Zboriv Antlaşması'yla mı başlamalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-592 (01.01.2027, HAVVA, harita gezisi): m-012526 (Zaporojye, 1650): Hmelnitski'nin 1650'de Osmanlı himayesine girmesi haritada tâbilik gerektiriyor mu. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-593 (01.01.2027, HAVVA, harita gezisi): m-012708 (Zaporojye, 1665-1676): Uman, Çerkasi ve Kaniv fiilen Doroşenko'nun muydu; haritada Lehistan görünüyorlar. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-594 (01.01.2027, HAVVA, harita gezisi): m-012771 (Çehrin, 1676): Moskova'nın alışı işgal mi, sahiplik değişimi mi yazılmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-595 (01.01.2027, HAVVA, harita gezisi): m-012811 (Bahçesaray Antlaşması, 1681): doğru gün 13 Şubat mı, Ocak mı; takvim çevirisi sınanmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-596 (01.01.2027, HAVVA, harita gezisi): m-013199 (Zaporojye, 1712): Babıâli'nin Orlik'i tanıması Zaporijya'da tâbilik doğuruyor mu. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-597 (01.01.2027, HAVVA, harita gezisi): m-013147 (Zaporojye, 1708): 1 Kasım günü Baturin'in yakılışına ve Skoropadski'nin seçimine uymuyor olabilir. Dış kaynak denenmedi.
