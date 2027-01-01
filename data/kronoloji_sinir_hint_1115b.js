@@ -8,41 +8,17 @@
 // YENİLENMEDİ — KASA çeviri yenilemesinde alır.
 window.KRONOLOJI_SINIR_HINT_1115B = [
 
-{ kimlik:"m-007759","toprak":true,  t:"1290-06-13", devlet:"delhi-halaci", taraflar:["delhi-memluk","delhi-halaci"],
-  b:"Fîrûz Şah Halacî Delhi sultanı ilân edildi: Delhi, Memlûk hanedanından Halacî hanedanına geçti.",
-  tur:"kurulus", onem:3, bolge_onem:3, dunya:1, kapsam:"dis",
-  etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-memluk","delhi-halaci"],
-  yer_id:"Delhi", yer:"Delhi", gun:"13 Haziran 1290",
-  d:"Fîrûz Şah Halacî, Kîlûgari'de Delhi sultanı ilân edildi ve Muizzî (Türk-Memlûk) sultanlığına son verdi; Halacîler hânedanının kurucusu ve ilk hükümdarıdır (1290-1296).",
-  ic_not_d:"Hanedan değişim günü olarak Delhi sultanı ilân günü alındı; TDV fiilî Delhi'ye giriş gününü ayrıca vermez. Çift teyit yok: kronoloji_hindistan.js'deki aynı gün Jackson 1999'a atıflı, okunmadı. · LAB-3112 d’den taşındı: TDV'ye göre",
-  kaynak:"TDV İslâm Ansiklopedisi, «Fîrûz Şah Halacî» (islamansiklopedisi.org.tr/firuz-sah-halaci; okundu 15 Kasım 2026): «Kîlûgari’de Delhi sultanı ilân ettiler (3 Cemâziyelâhir 689 / 13 Haziran 1290)»", sinif:"D" },
 
-{ kimlik:"m-008088","toprak":true,  t:"1320-09-06", devlet:"delhi-tugluk", taraflar:["delhi-halaci","delhi-tugluk"],
-  b:"Hüsrev Han öldürüldü, Gıyâseddin Tuğluk tahta çıktı: Delhi, Halacî hanedanından Tuğluk hanedanına geçti.",
-  tur:"kurulus", onem:3, bolge_onem:3, dunya:1, kapsam:"dis",
-  etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-halaci","delhi-tugluk"],
-  yer_id:"Delhi", yer:"Delhi", gun:"6 Eylül 1320",
-  d:"Gıyâseddin Tuğluk, savaşı kazanıp Hüsrev Han'ı öldürterek Tuğluk Şah unvanıyla tahta çıktı; böylece Delhi Sultanlığı'nda Tuğluklular dönemi başladı.",
-  ic_not_d:"Gün TDV'de Gregoryen verilmiş (6 Eylül 1320); 1582 öncesi Jülyen kalır kuralı gereği TDV gününün takvimi ölçülmedi, olduğu gibi alındı. Çift teyit yok. · LAB-3112 d’den taşındı: TDV'ye göre",
-  kaynak:"TDV İslâm Ansiklopedisi, «Gıyâseddin Tuğluk» (islamansiklopedisi.org.tr/giyaseddin-tugluk; okundu 15 Kasım 2026): «Hüsrev Han’ı öldürterek Gıyâseddin Tuğluk Şah unvanıyla tahta çıktı (6 Eylül 1320)»", sinif:"D" },
 
-{ kimlik:"m-009284","toprak":true,  t:"1414-05-28", devlet:"delhi-seyyid", taraflar:["delhi-tugluk","delhi-seyyid"],
-  b:"Hızır Han Delhi'yi ele geçirdi: Delhi, Tuğluk hanedanından Seyyid hanedanına geçti.",
-  tur:"kurulus", onem:2, bolge_onem:2, dunya:1, kapsam:"dis",
-  etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-tugluk","delhi-seyyid"],
-  yer_id:"Delhi", yer:"Delhi", gun:"28 Mayıs 1414",
-  d:"Mültan valisi Hızır Han, Delhi'yi alıp kendini Timurlular'ın vasalı ilân etti; Delhi Sultanlığı'nda Seyyidler hânedanı dönemi başladı.",
-  ic_not_d:"TDV İÇ ÇELİŞKİSİ: «Hızır Han» maddesi 28 Mayıs 1414 (vasallık ilânı) verir; «Seyyidler» maddesi 4 Haziran 1414 = 15 Rebîülevvel 817 (tahta çıkış) verir. İkinci/üçüncü bağımsız akademik kaynak okunamadığından TDV günü (28 Mayıs; atlasta mevcut gün) kalır, 4 Haziran alternatifi bu notta beyan edilir. Hicrî 15 Rebîülevvel 817'nin Jülyen karşılığı ölçülmedi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Hızır Han» (islamansiklopedisi.org.tr/hizir-han; okundu 15 Kasım 2026): «kendini Timurlular’ın vasalı ilân etti (28 Mayıs 1414)» · TDV, «Seyyidler» (islamansiklopedisi.org.tr/seyyidler; okundu): «15 Rebîülevvel 817’de (4 Haziran 1414) Delhi Sultanlığı tahtına çıktı»", sinif:"D" },
 
-{ kimlik:"m-009686","toprak":true,  t:"1451-01-01", devlet:"delhi-ludi", taraflar:["delhi-seyyid","delhi-ludi"],
-  b:"Behlûl-i Lûdî Delhi'yi aldı: Delhi, Seyyid hanedanından Lûdî hanedanına geçti.",
+{ kimlik:"m-009686","toprak":true,  t:"1451-01-01", devlet:"delhi-ludi", taraflar:["delhi-seyyid","delhi-ludi","delhi-sultanligi"],
+  b:"Behlûl Lûdî Delhi'yi aldı; Seyyid hanedanı sona erdi, Lûdî hanedanı başladı",
   tur:"kurulus", onem:3, bolge_onem:3, dunya:1, kapsam:"dis",
   etiket:["sinir","sinif-d","konu-siyasi","konu-hanedan","delhi-seyyid","delhi-ludi"],
   yer_id:"Delhi", yer:"Delhi", gun:"1451",
   d:"Behlûl-i Lûdî, Delhi'yi zapteden ve Seyyid Âlem Şah'ın Bedâûn'da kalmasına rıza gösteren hükümdardır; Delhi Sultanlığı'nda Lûdîler dönemi böylece başladı.",
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz] TDV «Lûdîler» ve «Seyyidler» yalnız 1451 (855) verir; 19 Nisan 1451 günü yalnız kronoloji_hindistan.js'de (Jackson 1999, okunmadı) ve Vikipedi aynalarında — akademik teyit yok, bu yüzden YYYY-01-01.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Lûdîler» (islamansiklopedisi.org.tr/ludiler; okundu 15 Kasım 2026): «Delhi Sultanlığı’nda Lûdîler dönemi başladı (1451)» · TDV, «Seyyidler»: «Behlül-i Lûdî (855/1451)»", sinif:"D" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Lûdîler» (islamansiklopedisi.org.tr/ludiler; okundu 15 Kasım 2026): «Delhi Sultanlığı’nda Lûdîler dönemi başladı (1451)» · TDV, «Seyyidler»: «Behlül-i Lûdî (855/1451)» · TDV, «Hindistan» maddesi (islamansiklopedisi.org.tr/hindistan), okundu 15 Kasım 2026: «Behlûl-i Lûdî (1451-1489) Lûdîler hânedanını kurdu» [yalnız yıl teyitli; gün teyitsiz] · TDV «Seyyidler»: Behlül-i Lûdî (855/1451) · TDV «Lûdîler»: (1451); TDV «Seyyidler»: 855/1451 · Haig (ed.), The Cambridge History of India, Vol. III: Turks and Afghans, Cambridge UP 1928, https://archive.org/details/cambridgehistory0000wols — Buhlul Lodi 19 Nisan 1451'de tahta oturdu teyit", sinif:"D", ic_not_gasya0101:"GASYA-0101: ikizleri m-024573, m-024572, m-024568, m-009693 bu maddeye birleştirildi. Silinen metinler: m-024573 (1451-01-01): «Lûdî (Afgan kökenli) hanedanı iktidara geçti» | m-024572 (1451-01-01): «Behlûl-i Lûdî Delhi'yi aldı; Seyyid hanedanı Delhi'de sona erdi» | m-024568 (1451-01-01): «Behlûl-i Lûdî Delhi'yi aldı; Lûdî hanedanı başladı» | m-009693 (1451-04-19): «Behlûl Lûdî Delhi'de Lûdî hanedanını kurdu» — Afgan kökenli Behlûl, son Seyyid sultanını tahttan indirip sultanlığın son hanedanını kurdu; oğlu İskender Lûdî döneminde (1489-1517) sultanlık toparlanıp Bihar'a kadar genişledi.", ic_not_t:"GASYA-0101: m-009693'ün 19 Nisan 1451 günü Cambridge History of India III'ün taranan metninde bulunamadı (kronoloji cetveli yalnız 855/1451); yıl düzeyi korundu." },
 
 { kimlik:"m-010573","toprak":true,  t:"1515-01-01", devlet:"koch-bihar", taraflar:["koch-bihar"],
   b:"Biswa Singha iktidara yükseldi: Koç Bihar (Cooch Behar) bölgesinde Koch krallığı kuruldu.",
@@ -51,7 +27,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   yer_id:"Koç Bihar (Cooch Behar)", yer:"Koç Bihar (Cooch Behar)", gun:"1515 civarı",
   d:"Biswa Singha 1515 dolaylarında Karatoya ile Barnadi arasında iktidara yükseldi ve Koch hanedanını kurdu; başkent Chikangram'dan Koch Bihar'a taşındı.", ic_not_d:"LAB-3112 d’den taşındı: taşındı (taşıma yılı okunmadı).",
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz; yaklaşık] E. A. Gait «rose to power about 1515»; IGI X s.381 devleti 1510'da Chandan'ın kurduğunu yerel anlatı olarak verir — çelişki koch-bihar künyesi ic_not'unda beyanlı, Gait esas.",
-  kaynak:"E. A. Gait, A History of Assam (Calcutta 1906) s.46-47 «He rose to power about 1515 A.D.» (archive.org historyofassam00gait) · The Imperial Gazetteer of India, X (Oxford 1908) «Cooch Behar State» s.381", sinif:"D" },
+  kaynak:"E. A. Gait, A History of Assam (Calcutta 1906) s.46-47 «He rose to power about 1515 A.D.» (archive.org historyofassam00gait) · The Imperial Gazetteer of India, X (Oxford 1908) «Cooch Behar State» s.381 · E. A. Gait, A History of Assam (Calcutta 1906) s. 46-47: «He rose to power about 1515 A.D.»", sinif:"D", ic_not_gasya0101:"GASYA-0101: ikizleri m-024969 bu maddeye birleştirildi. Silinen metinler: m-024969 (1515-01-01): «Biswa Singha Karatoya ile Barnadi arasında iktidara yükseldi; Koch krallığı kuruldu»" },
 
 { kimlik:"m-018572","toprak":true,  t:"1949-01-01", devlet:"hindistan-cumhuriyeti", taraflar:["koch-bihar","hindistan-cumhuriyeti"],
   b:"Koç Bihar (Cooch Behar) Hindistan'a katıldı: Koch Bihar prensliği sona erdi.",
@@ -123,7 +99,7 @@ window.KRONOLOJI_SINIR_HINT_1115B = [
   yer_id:"Serampore", yer:"Serampore", gun:"1755",
   d:"Babür İmparatorluğu'nun yerel valisi 1755'te Danimarka Asya Şirketi'ne Serampore'da koloni kurma izni verdi; 1777'de yerleşim doğrudan Danimarka Krallığı'nın idaresine geçti.", ic_not_d:"LAB-3112 d’den taşındı: Danimarka Ulusal Müzesi'ne göre",
   ic_not_gun:"[yalnız yıl teyitli; gün teyitsiz] Nationalmuseet kaynağı gün vermez. Önceki turda 'başlangıç (1755) KAYNAK BULUNAMADI' denmişti; bu tur Danimarka Ulusal Müzesi sayfası okundu.",
-  kaynak:"Nationalmuseet (Danimarka Ulusal Müzesi), «The Danish trading post» (en.natmus.dk, India · The history of Serampore; okundu 15 Kasım 2026): «In 1755, the governor of the Indian Mughal Empire granted the Danish Asiatic Company permission to establish a colony in Serampore»", sinif:"D" },
+  kaynak:"Nationalmuseet (Danimarka Ulusal Müzesi), «The Danish trading post» (en.natmus.dk, India · The history of Serampore; okundu 15 Kasım 2026): «In 1755, the governor of the Indian Mughal Empire granted the Danish Asiatic Company permission to establish a colony in Serampore» · Danish East India Company, Vajiram & Ravi (https://vajiramandravi.com/current-affairs/danish-east-india-company/); künyeden", sinif:"D", ic_not_gasya0101:"GASYA-0101: ikizleri m-026257 bu maddeye birleştirildi. Silinen metinler: m-026257 (1755-01-01): «Danimarka Serampore'u (Bengal) edindi»" },
 
 { kimlik:"m-015390","toprak":true,  t:"1845-02-22", devlet:"ingiliz-hindistani", taraflar:["danimarka-hindistani","ingiliz-hindistani"],
   b:"Danimarka, Tranquebar ve Serampore'u Doğu Hindistan Şirketi'ne sattı (devir antlaşması).",

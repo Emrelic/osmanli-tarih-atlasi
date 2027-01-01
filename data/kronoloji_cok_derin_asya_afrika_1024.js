@@ -202,30 +202,12 @@ window.KRONOLOJI_COK_DERIN_ASYA_AFRIKA_1024 = [
   ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
 
 // -- GUHILA (MEVAR) ----------------------------------------------------
-{ kimlik:"m-007908","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2",yer_id:"Çitor (Chittorgarh)",  t:"1303-01-01", k:"askeri", tur:"toprak-kayip", b:"Alaeddin Hilci Çitor'u aldı - Guhila Mevar'ın başkenti düştü",
-  gun:"1303 (Ağustos; Hilci kaynakları 26 Ağustos'u verir, çevrim sınanmadı)", kisiler:"Alaeddin Hilci, Ratan Singh",
-  d:"Delhi Sultanı Alaeddin Hilci'nin kuşatmasıyla Çitor Kalesi düştü; Amir Hüsrev'in kaydına göre kale halkı büyük kayıp verdi. Mevar'ın siyasî merkezi sonraki on yıllarda yeniden kuruldu.",
-  kaynak:"Amir Hüsrev, Khaza'in al-futuh (çev. M. Habib, 1931) · Mohammad Habib - K. A. Nizami (ed.), A Comprehensive History of India V (1970). Sayfa verilmedi.",
-  taraflar:["guhila-mevar"], etiket:["konu-askeri"],
-  ic_not_kaynak:"Hafızadan; gün çevrimi uydurulmadı."},
-{ kimlik:"m-011484","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2",yer_id:"Çitor (Chittorgarh)",  t:"1568-01-01", k:"askeri", tur:"toprak-kayip", b:"Ekber Çitor'u kuşatıp aldı - Mevar Udaipur'a taşındı",
-  gun:"1568 (Şubat; gün sınanmadı)", kisiler:"Ekber, II. Udai Singh",
-  d:"Babürlü Ekber'in 1567-1568 kuşatmasıyla Çitor düştü; Mevar Ranası II. Udai Singh dağlara çekildi ve yeni başkent Udaipur'u kurdu.",
-  kaynak:"G. N. Sharma, Mewar and the Mughal Emperors (Agra, 1962) · John F. Richards, The Mughal Empire (Cambridge UP, 1993). Sayfa verilmedi.",
-  taraflar:["guhila-mevar"], etiket:["konu-askeri"],
-  ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
 { kimlik:"m-011604","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2",yer_id:"Haldighati",  t:"1576-01-01", k:"askeri", tur:"savas", b:"Haldighati Savaşı - Maharana Pratap Babürlüler'e yenildi",
   gun:"1576 (Haziran; gün sınanmadı)", kisiler:"Maharana Pratap, Man Singh",
   d:"Maharana Pratap'ın ordusu Man Singh komutasındaki Babürlü kuvvetlerle Haldighati'de çarpıştı; sonuç kesin zafer olmadı, ancak Pratap dağlık bölgeye çekilip direnişi sürdürdü.",
   kaynak:"Sharma, Mewar and the Mughal Emperors (1962) · Richards, The Mughal Empire (1993). Sayfa verilmedi.",
   taraflar:["guhila-mevar"], etiket:["konu-askeri"],
   ic_not_kaynak:"Hafızadan; sonuç yorumları kaynaklara göre değişir."},
-{ kimlik:"m-012140","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1615-01-01", k:"antlasma", tur:"antlasma", b:"Mevar-Babürlü antlaşması - Amar Singh Cihangir'in üstünlüğünü kabul etti",
-  gun:"1615 (yıl)", kisiler:"Amar Singh, Cihangir, Prens Hürrem",
-  d:"Uzun süren Babürlü baskısından sonra Rana Amar Singh barış yaptı; Çitor Mevar'a iade edildi, Rana'nın sarayda bulunması şartı kaldırıldı.",
-  kaynak:"Sharma, Mewar and the Mughal Emperors (1962) · Richards, The Mughal Empire (1993). Sayfa verilmedi.",
-  taraflar:["guhila-mevar"], etiket:["konu-siyasi"],
-  ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
 
 // -- LOHARA (KEŞMİR) ---------------------------------------------------
 { kimlik:"m-004152","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1003-01-01", k:"hukumdar", tur:"kurulus", b:"Sangramaraja Keşmir tahtına geçti - Lohara hanedanı kuruldu",
@@ -397,9 +379,9 @@ window.KRONOLOJI_COK_DERIN_ASYA_AFRIKA_1024 = [
 { kimlik:"m-009503","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1434-01-01", k:"siyasi", tur:"son", b:"Kapilendra Gajapati hanedanını kurdu - Doğu Ganga son buldu",
   gun:"1434 (yıl)", kisiler:"Kapilendra, IV. Bhanudeva",
   d:"Doğu Ganga son kralı IV. Bhanudeva'nın ardından Kapilendra Gajapati tahta çıkarak Orissa'da yeni hanedanı başlattı.",
-  kaynak:"Eschmann - Kulke - Tripathi (1978) · Majumdar (ed.), History and Culture of the Indian People, Vol. VI. Sayfa verilmedi.",
-  taraflar:["dogu-ganga"], etiket:["konu-siyasi"],
-  ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
+  kaynak:"Eschmann - Kulke - Tripathi (1978) · Majumdar (ed.), History and Culture of the Indian People, Vol. VI. Sayfa verilmedi. · atıf; açılmadı — girdi taslağı 1434",
+  taraflar:["dogu-ganga","orissa"], etiket:["konu-siyasi"],
+  ic_not_kaynak:"Hafızadan; sayfa sınanmadı.", ic_not_gasya0101:"GASYA-0101: ikizleri m-024481, m-024482, m-024487 bu maddeye birleştirildi. Silinen metinler: m-024481 (1434-01-01): «Doğu Ganga hanedanı sona erdi» | m-024482 kaynağı: bulunamadı (TDV) — standart akademik kaynak, çevrimiçi ikincil kaynaklarla ('Kapilendra Deva') doğrulandı. NOT: künyenin f: alanı 1281 — bu 1434 gerçek kuruluş görünüyor, bölgede tekrarlayan 'atlas ufku' deseni, künye sahibine bildiriliyor.; 19.12.2026: açık erişimli kaynaklarda arandı, bulunamadı | m-024482 (1434-01-01): «Kapilendra Deva, Bhanudeva IV'ü devirip Gacapati (Suryavamsa) hânedanını kurdu» | m-024487 (1435-01-01): «Doğu Ganga hânedanının yerini Gacapati (Sûryavamşa) hânedanı aldı»"},
 
 // -- KAANUL (CALAKMUL) ---------------------------------------------------
 { kimlik:"m-001787","toprak":false,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"0562-01-01", k:"askeri", tur:"savas", yer_id:"Tikal", b:"Kaanul-Caracol ittifakı Tikal'i yendi (Yıldız Savaşı)",

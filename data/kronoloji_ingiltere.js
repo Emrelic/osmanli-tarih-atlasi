@@ -791,11 +791,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Britanya, Fransa'ya resmen savaş ilan ederek Avrupa, Kuzey Amerika, Hindistan ve denizlerde eş zamanlı yürütülen küresel bir çatışmayı başlattı. Savaş, sömürge tarihinin ilk gerçek anlamda kıtalar arası çatışması sayılır ve Britanya'nın küresel imparatorluk konumunu belirleyecekti.",
   kaynak:"The Oxford Encyclopedia of the Modern World (OUP), «French and Indian War» https://www.oxfordreference.com/display/10.1093/acref/9780195176322.001.0001/acref-9780195176322-e-595 — «Britain formalized the conflict by declaring war on France on 18 May 1756» ; el-kitabi", yer_id:"Londra" },
 
-{ kimlik:"m-013689","toprak":true,  t:"1757-06-23", b:"Plassey Savaşı — Doğu Hindistan Şirketi Bengal'i ele geçirdi", tur:"toprak-kazanc",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","toprak-kazanc","buyuk-britanya","konu-askeri"],
-  yer_id:"",
-  d:"Robert Clive komutasındaki Doğu Hindistan Şirketi kuvvetleri, Bengal Nevabı Siraj ud-Daulah'ı büyük ölçüde rüşvet ve ihanet yoluyla yendi; zafer, Şirket'in Hindistan'da bir ticaret kuruluşundan toprak sahibi bir güce dönüşmesinin başlangıcı oldu. Bengal'in kontrolü, sonraki bir asırda bütün Hint yarımadasının fiilî Britanya hâkimiyetine girmesinin ilk adımıydı.",
-  kaynak:"A Dictionary of World History (OUP), «Plassey, Battle of (23 June 1757)» https://www.oxfordreference.com/display/10.1093/acref/9780199685691.001.0001/acref-9780199685691-e-2911 — «Plassey, Battle of (23 June 1757) The village of Plassey in West Bengal» ; el-kitabi", yer_kon:[23.8,88.257] },
 
 { kimlik:"m-013713","toprak":true,  t:"1759-09-13", b:"Québec Savaşı — Fransız Kanadası düştü", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak-kazanc","buyuk-britanya","konu-askeri"],

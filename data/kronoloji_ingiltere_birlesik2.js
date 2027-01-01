@@ -35,12 +35,6 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"Encyclopedia.com, «Jenkins' Ear, War of (1739-1742)» (Schweizer) https://www.encyclopedia.com/history/modern-europe/wars-and-battles/war-jenkinss-ear — «Britain declared war on Spain on 19 October 1739»; Vernon «sacked Porto Bello» Kasım 1739",
   ic_not:"TAKVİM DÜZELTMESİ (doğrulama turu): kaynak günü '19 Ekim 1739' (Encyclopedia.com; ayrıca Graboyes & Hullar, 'The War of Jenkins' Ear', Otol Neurotol 34(2) 2013, 368-372, PMC3711623: 'Britain declared ... on October 19, 1739' — okundu; makale Jenkins olayında Jülyen 'old style' kullandığını belirtir, savaş ilanı günü için takvimi açıkça yazmaz). Londra'da yapılan ilan 1752 öncesi İngiliz resmî takvimiyle (Jülyen) kabul edildi (ÇIKARIM, açık kaynak cümlesi yok) ve CLAUDE.md kuralıyla Gregoryene çevrildi: 19 Ekim O.S. = 30 Ekim 1739 N.S. (+11). Eski kayıt t:1739-10-19 idi. Çevrim, ikincil bir kaynakta (D. West, popüler) '30 Ekim Jülyen' diye de geçer (akademik değil, dayanak sayılmadı). 23 Ekim 1739 diyen kaynaklar (resmî ilan/ proklamasyon) teyit edilmedi, yazılmadı; çelişki ayrıca beyan edilir. Ekim olduğu için 25 Mart yıl başı sorunu yok." },
 
-{ taraflar: ["meysur", "ingiliz-hindistani"], kimlik:"m-038952","toprak":true,  t:"1799-05-04", b:"Seringapatam fırtınayla alındı — Tipu Sultan öldü", tur:"toprak-kazanc",
-  onem:4, dunya:3, kapsam:"dis", etiket:["savas","toprak-kazanc","ingiltere","hindistan","konu-askeri"],
-  yer_id:"Seringapatam",
-  d:"Doğu Hindistan Şirketi ordusu Albay Harris komutasında, Baird'in öncülüğünde Seringapatam surlarında açılan gediğe saldırdı; Mysore Sultanı Tipu şehir savunmasında öldü. Tipu'nun ölümü Dördüncü Mysore Savaşı'nı bitirdi.",
-  kaynak:"National Army Museum, «The Assault of Seringapatam on 4 May 1799» (koleksiyon kaydı) https://collection.nam.ac.uk/detail.php?acc=1971-02-33-382-1 — «Harris stormed the city as soon as a practicable breach had been opened», Baird 4.800 adam; Tipu'nun cesedi kuzey kapısında ölüler arasından çıkarıldı",
-  ic_not:"Gün kaydın başlığında (4 Mayıs 1799) okundu; sayfanın gövdesinde gün cümlesi okunamadı. Hindistan kronolojisinde aynı gün kayıtlı (kronoloji_hindistan.js); bu madde İngiliz yönüdür. Mysore'un sonradan bölünmesi okunmadı, yazılmadı." },
 
 { taraflar: ["ingiltere", "abd"], kimlik:"m-038939","toprak":true,  t:"1794-11-19", b:"Jay Antlaşması — Britanya Kuzeybatı karakollarını boşaltmayı kabul etti", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","ingiltere","konu-diplomasi"],

@@ -169,13 +169,6 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     kaynak:"Imperial Gazetteer of India, c. XIV (Oxford, 1908), 'Jodhpur State'",
     ic_not_kaynak:"eser bu oturumda açılmadı; yıl standart literatürde ihtilafsız",
     taraflar:["racput"], etiket:["konu-siyasi"] },
-  { kimlik:"m-010172","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1488-01-01", k:"siyasi",tur:"siyasi", b:"Rao Bîka, Bîkâner şehrini kurup ayrı bir Rathor devleti oluşturdu",
-    gun:"(kaynak yıl verir)", yer:"Bîkâner", yer_id:"Bikaner",
-    kisiler:"Rao Bîka · Rao Codha",
-    d:"Rao Codha'nın oğlu Rao Bîka, Thar çölünün kuzeyinde Cangaldeş bölgesini fethederek kendi adını taşıyan Bîkâner'i kurdu; Bîkâner, Mârvâr'dan ayrı bir Racput devleti olarak 1947'ye kadar sürdü.",
-    kaynak:"Imperial Gazetteer of India, c. VIII (Oxford, 1908), 'Bikaner State'",
-    ic_not_kaynak:"eser bu oturumda açılmadı; yıl standart literatürde ihtilafsız",
-    taraflar:["racput"], etiket:["konu-siyasi"] },
 
 // === BOPAL (bhopal) =================================================
   { kimlik:"m-013550","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1740-01-01", k:"hukumdar",tur:"hukumdar", b:"Bopal'in kurucusu Dost Muhammed Han öldü, oğlu Yâr Muhammed Han yerine geçti",
@@ -345,9 +338,9 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     gun:"(kaynak yıl verir)", yer:"Baroda", yer_id:"Baroda (Vadodara)",
     kisiler:"Anand Rao Gaikvad",
     d:"İç taht mücadelesi içindeki Gaikvad hükümeti, İngiliz Doğu Hindistan Şirketi'nin askerî desteği karşılığında Şirket birliklerini topraklarında beslemeyi kabul etti; Baroda Peşva'dan fiilen ayrılıp İngiliz himayesine girdi.",
-    kaynak:"Imperial Gazetteer of India, c. VII (Oxford, 1908), 'Baroda State'",
+    kaynak:"Imperial Gazetteer of India, c. VII (Oxford, 1908), 'Baroda State' · Ulusal Kütüphane (İskoçya) el yazması kataloğu 'Copy of treaty of Baroda, 29 July 1802': https://manuscripts.nls.uk/repositories/2/archival_objects/24845 ; https://historyofvadodara.in/raoji-and-babaji-appaji-phanse/",
     ic_not_kaynak:"eser bu oturumda açılmadı; yıl standart literatürde ihtilafsız",
-    taraflar:["baroda"], etiket:["konu-siyasi"] },
+    taraflar:["baroda"], etiket:["konu-siyasi"], ic_not_gasya0101:"GASYA-0101: ikizleri m-026737 bu maddeye birleştirildi. Silinen metinler: m-026737 (1802-07-29): «Anandrao Gaekwad'ın Baroda devleti İngiliz Doğu Hindistan Şirketi ile yardımcı kuvvet (subsidiary) antlaşması imzaladı (1805'te kesinleşti).»" },
   { kimlik:"m-016066","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1875-01-01", k:"hukumdar",tur:"hukumdar", b:"Malhar Rao Gaikvad tahttan indirildi, III. Sayacirao Baroda hükümdarı seçildi",
     gun:"(kaynak yıl verir)", yer:"Baroda", yer_id:"Baroda (Vadodara)",
     kisiler:"Malhar Rao Gaikvad · III. Sayacirao Gaikvad",
@@ -375,10 +368,10 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     taraflar:["gvalyar","maratha"], etiket:["konu-siyasi"] },
   { kimlik:"m-015367", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1843-12-29", k:"savas",tur:"savas", b:"Mahârâcpur ve Panniar savaşları: İngilizler Gvalyar ordusunu yendi",
     gun:"29 Aralık 1843", yer:"Mahârâcpur", yer_id:"Gvalyar (Gwalior)",
-    d:"Gvalyar sarayındaki naiplik krizi üzerine giren İngiliz kuvvetleri aynı gün Mahârâcpur ve Panniar'da Sindiya ordusunu yendi; ardından yapılan antlaşmayla Gvalyar ordusu küçültüldü ve devlet İngiliz denetimine daha sıkı bağlandı.",
+    d:"Gvalyar sarayındaki naiplik krizi üzerine giren İngiliz kuvvetleri aynı gün Mahârâcpur ve Panniar'da Sindiya ordusunu yendi; ardından yapılan antlaşmayla Gvalyar ordusu küçültüldü ve devlet İngiliz denetimine daha sıkı bağlandı. Çarpışmalar 29 Aralık 1843'te aynı gün oldu ve Gvalyar ordusu dağıtıldı.",
     kaynak:"Imperial Gazetteer of India, c. XII (Oxford, 1908), 'Gwalior State'",
     ic_not_kaynak:"eser bu oturumda açılmadı; olay ve gün standart literatürde ihtilafsız",
-    taraflar:["gvalyar"], etiket:["konu-siyasi"] },
+    taraflar:["gvalyar"], etiket:["konu-siyasi"], ic_not_gasya0101:"GASYA-0101: ikizleri m-027457 bu maddeye birleştirildi. Silinen metinler: m-027457 kaynağı: 1911 Encyclopaedia Britannica 'Maharajpur' maddesine dayanan https://en.wikipedia.org/wiki/Gwalior_State | m-027457 (1843-12-29): «Maharajpur ve Panniar muharebelerinde İngilizler Gvalyar ordusunu dağıttı.»" },
 
 // === CUNAGADH (cunagadh) =============================================
   { kimlik:"m-018528", onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1947-01-01", k:"siyasi",tur:"siyasi", b:"Cunagadh nevabı devletini Pakistan'a bağlama kararı aldı",

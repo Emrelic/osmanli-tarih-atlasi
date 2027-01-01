@@ -5081,10 +5081,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
  { "kimlik":"m-011334","toprak":true, 
   "t": "1558-01-01",
   "devlet": "portekiz",
-  "taraflar": [
-   "portekiz",
-   "maldivler-sultanligi"
-  ],
+  "taraflar": ["portekiz","maldivler-sultanligi"],
   "b": "Portekiz Maldivleri (Malé) işgal etti",
   "tur": "toprak-kazanc",
   "onem": 2,
@@ -5098,19 +5095,16 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "d": "Sultan Ali b. Abdurrahman 965/1558'de Portekizlilerle çarpışmada öldürüldü ve 'eş-Şehîd' diye anıldı; adalar Portekiz kumandanı Adiri Adiri'nin yönetimine verildi. Müslüman halk Muhammed Takurufânu ve kardeşlerinin önderliğinde direndi.",
-  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"Maldivler 965-981 (1558-1573) yılları arasında Portekiz işgali altında kaldı\"",
+  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"Maldivler 965-981 (1558-1573) yılları arasında Portekiz işgali altında kaldı\" · Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr/maldivler): 965-981 (1558-1573) Portekiz işgali. [gün teyitsiz]",
   "kesinlik": "yil",
   "sinir_id": [],
   "gun": "965/1558",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Hicrî 965 (1557-10-24 … 1558-10-13 Jülyen, ±2 gün) ile 1558'in kesişiminin ilk günü 1558-01-01."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Hicrî 965 (1557-10-24 … 1558-10-13 Jülyen, ±2 gün) ile 1558'in kesişiminin ilk günü 1558-01-01.","ic_not_gasya0101":"GASYA-0101: ikizleri m-025265 bu maddeye birleştirildi. Silinen metinler: m-025265 (1558-01-01): «Portekizliler Maldivler'i işgal etti; adalar Portekiz kumandanının yönetimine verildi.»"
  },
  { "kimlik":"m-011571","toprak":true, 
   "t": "1573-05-03",
   "devlet": "maldivler-sultanligi",
-  "taraflar": [
-   "maldivler-sultanligi",
-   "portekiz"
-  ],
+  "taraflar": ["maldivler-sultanligi","portekiz"],
   "b": "Portekizliler Maldivlerden çıkarıldı (Malé)",
   "tur": "toprak-kazanc",
   "onem": 2,
@@ -5124,11 +5118,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "d": "981/1573'te Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu 'el-Kebîr' unvanıyla sultan ilân edildi. Saltanatı (1573-1585) Maldivlerin en huzurlu dönemlerinden biri sayılır.",
-  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"981’de (1573) Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu sultan ilân edildi\"",
+  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"981’de (1573) Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu sultan ilân edildi\" · Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr/maldivler). [yıl TDV; gün teyitsiz]",
   "kesinlik": "yil",
   "sinir_id": [],
   "gun": "981/1573",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Gün: hicrî 981'in ilk günü (1573-05-03 … 1574-04-22 Jülyen, aritmetik takvim, ±2 gün)."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Gün: hicrî 981'in ilk günü (1573-05-03 … 1574-04-22 Jülyen, aritmetik takvim, ±2 gün).","ic_not_gasya0101":"GASYA-0101: ikizleri m-025350 bu maddeye birleştirildi. Silinen metinler: m-025350 (1573-05-03): «Portekizliler adalardan çıkarıldı; Muhammed Takurufânu sultan ilân edildi.»"
  },
  { "kimlik":"m-001741","toprak":true, 
   "t": "0552-02-10",
@@ -10027,32 +10021,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "Çelişki: aynı cildin Dholka şehir maddesi 'British in 1804' der; ch. VIII 18 Şubat 1803 (Aitchison, Treaties IV) — gün kaynaklı olan alındı. Önceki ham dosyadaki 13 Haziran 1817 (Poona) YANLIŞTI: 1817 Ahmedâbâd/Daskroi/Viramgam devridir, Dholka değil."
- },
- { "kimlik":"m-010761","toprak":true, 
-  "t": "1523-01-01",
-  "devlet": "ahom",
-  "taraflar": [
-   "ahom",
-   "chutiya"
-  ],
-  "b": "Sadiya, Chutiya Krallığı'ndan Ahom Krallığı'na geçti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Sadiya",
-  "yer_id": "Sadiya",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000",
-   "kuyruk-dogrulandi"
-  ],
-  "d": "Ahomlar Chutiya Krallığı'nın ülkesini ilhak etti; başkent Sadiya Ahom toprağı oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
-  "kaynak": "E. A. Gait, A History of Assam, Calcutta 1906 (archive.org historyofassam0000edwa): “The whole Chutiya country was now annexed, and a new officer of State, who was called the Sadiya Khowa Gohain, was appointed to administer it.” ; “the Sadiya Khowa Gohain, who ruled at Sadiya, and whose appointment dates from the overthrow of the Chutiya kingdom in 1523” | BEYANLI YAKLAŞIKLIK: 1817-1825 Birmanya işgali Sadiya'yı da etkiledi (Gait: “Their bands ... shut up the Sadiya Khowa Gohain within his stockades”); Sadiya Khowa Gohain Ahom hâkimiyeti adına yönetmeyi sürdürdü",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "Çaldıran gibi gün yok; yalnız yıl 1523. Ahom künyesi t=1826-01-01; Yandabo 24 Şubat 1826 (künye düzeltme önerisi)."
  },
  { "kimlik":"m-014978","toprak":true, 
   "t": "1826-02-24",

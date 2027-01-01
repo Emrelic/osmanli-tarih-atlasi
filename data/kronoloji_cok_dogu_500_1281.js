@@ -13414,47 +13414,23 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "AD. 1296 (Majumdar V)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-007856","toprak":true,  "odak_yer":["Patan (Anhilvâda)"], "ic_not_odak":"ODAK-3112: Anahilvâra = Patan", 
-  "t": "1299-01-01",
-  "b": "Alâeddin Halacî'nin generalleri Anahilvâra'yı aldı; Karna kaçtı",
-  "tur": "toprak-kayip",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Patan (Anhilvâda)",
-  "taraflar": [
-   "delhi-sultanligi",
-   "vaghela"
-  ],
-  "d": "Ulugh Khan ve Nusrat Khan Gucerat'ı istila edip başkent Anhilwara'yı aldılar; Vaghela Karna Ahmedabad yakınında direndi ama yenilip kaçtı, kraliçesi Kamaladevi ve hazineleri düşmanın eline geçti. Karna kızı Devaladevi ile Baglan'a kaçtı.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «The Chaulukyas of Gujarat»: \"wrested the whole of Gujarat from Karna\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"They invaded Gujarat and took its capital Anhilwara.\"",
-  "gun": "A.D. 1299 (Majumdar V); 1298 ikinci yarı (Majumdar VI)",
-  "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ: Majumdar V 1299; Majumdar VI seferi '1298'in ikinci yarısı' (OCR \"12 98\") diye anlatır. V'in yılı alındı; iki ayrı cildin (V ve VI) farkı."
- },
  { "kimlik":"m-007892","toprak":true,  "odak_yer":["Ranthambore"], "ic_not_odak":"ODAK-3112: kale düştü", 
   "t": "1301-07-11",
   "b": "Alâeddin Halacî Ranthambhor'u aldı; Hammiradeva ölünce hanedan sona erdi",
   "tur": "toprak-kayip",
-  "onem": 4,
-  "dunya": 1,
+  "onem": 5,
+  "dunya": 3,
   "kapsam": "dis",
   "etiket": [
    "konu-siyasi"
   ],
   "yer": "Ranthambore",
-  "taraflar": [
-   "delhi-sultanligi",
-   "ranthambore-cauhan"
-  ],
+  "taraflar": ["delhi-sultanligi","ranthambore-cauhan","racput"],
   "d": "Alâeddin Halacî Ulugh Han ve Nusret Han'ı gönderdi, kuşatma Nusret Han'ın ölümüyle bozuldu; sultan bizzat gelip kuşatmayı sürdürdü. Kıtlık ve vezir Ranmal'ın ihaneti sonrası kadınlar cevher yaktı, Hammira Rajputlarıyla savaşarak öldü ve kale 11 Temmuz 1301'de teslim oldu.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"Hamir Deva with his Raiputs died fighting; and the fort capitulated on July 11, 1301\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"the asylum given to the Mongol rebels by its ruler Hamir Deva\"",
+  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"Hamir Deva with his Raiputs died fighting; and the fort capitulated on July 11, 1301\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «The Khalji Dynasty: Alauddin»: \"the asylum given to the Mongol rebels by its ruler Hamir Deva\" · Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\" · TARİH (30.12.2026 HAVVA, ay düzeyi): Elliot & Dowson, History of India III (archive.org), Tarih-i Alai: 3 Zilkade 700 = Temmuz 1301",
   "gun": "11 Temmuz 1301 (Majumdar VI)",
   "kesinlik": "gun",
-  "ic_not": "Majumdar VI Ranthambhor kuşatmasının başka bir yerde (Mithila bölümü) 1300 olarak anıldığını, Barani'nin ise 699 H (1299-1300) verdiğini aktarır; teslim günü VI'nın ana anlatısından alındı."
+  "ic_not": "Majumdar VI Ranthambhor kuşatmasının başka bir yerde (Mithila bölümü) 1300 olarak anıldığını, Barani'nin ise 699 H (1299-1300) verdiğini aktarır; teslim günü VI'nın ana anlatısından alındı.","ic_not_gasya0101":"GASYA-0101: ikizleri m-007888 bu maddeye birleştirildi. Silinen metinler: m-007888 (1301-07-01): «Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü» — Bir yıl süren kuşatmanın ardından düşen Ranthambor, Delhi Sultanlığı'nın Racputana'ya ilk büyük darbesidir. Kale düşerken kadınların toplu olarak ateşe atlaması (cevher), Racput destan geleneğinin kurucu sahnelerinden biri oldu."
  },
  { "kimlik":"m-008198","toprak":false,  "odak_yer":["Sibsâgar (Rangpûr)"], 
   "t": "1332-01-01",
@@ -13530,15 +13506,12 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
    "konu-siyasi"
   ],
   "yer": "Sadiya",
-  "taraflar": [
-   "ahom",
-   "chutiya"
-  ],
-  "d": "Suhungmung 1513-1523 arası on yılı aşan savaşta kimi geri çekilmelere rağmen galip gelip bütün Chutiya ülkesini ilhak etti; Sadiya'ya on iki şefle üç yüz Ahom ailesi yerleştirildi, Chutiya hanedanı ve soyluları Bakariguri'ye götürüldü.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Then followed a prolonged war with the Chutiyas which lasted for more than ten years (1513 to 1523).\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Suhungmung ultimately triumphed and annexed the whole of the Chutiyia country\"",
+  "taraflar": ["ahom","chutiya"],
+  "d": "Suhungmung 1513-1523 arası on yılı aşan savaşta kimi geri çekilmelere rağmen galip gelip bütün Chutiya ülkesini ilhak etti; Sadiya'ya on iki şefle üç yüz Ahom ailesi yerleştirildi, Chutiya hanedanı ve soyluları Bakariguri'ye götürüldü. Chutiya başkenti Sadiya Ahom yönetimine geçti.",
+  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Then followed a prolonged war with the Chutiyas which lasted for more than ten years (1513 to 1523).\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «D. Minor States: I. Assam — The Ahom Kingdom»: \"Suhungmung ultimately triumphed and annexed the whole of the Chutiyia country\" · R. C. Majumdar (ed.), The History and Culture of the Indian People VI: The Delhi Sultanate (Bombay 1960), s. 392: Ahom savaşı 1513-1523 · E. A. Gait, A History of Assam, Calcutta 1906 (archive.org historyofassam0000edwa): “The whole Chutiya country was now annexed, and a new officer of State, who was called the Sadiya Khowa Gohain, was appointed to administer it.” ; “the Sadiya Khowa Gohain, who ruled at Sadiya, and whose appointment dates from the overthrow of the Chutiya kingdom in 1523” | BEYANLI YAKLAŞIKLIK: 1817-1825 Birmanya işgali Sadiya'yı da etkiledi (Gait: “Their bands ... shut up the Sadiya Khowa Gohain within his stockades”); Sadiya Khowa Gohain Ahom hâkimiyeti adına yönetmeyi sürdürdü",
   "gun": "A.D. 1513-1523 (Majumdar VI)",
   "kesinlik": "yil",
-  "ic_not": "Savaşın bitiş yılı (1523) alındı; Majumdar kronoloji tablosunda 'End of the Ahom-Chutiya war' 1523'tür. Chutiya künyesi t=1501 ('16. yy başı' yüzyıl hassasiyetli) ile çelişir: öneri t=1523."
+  "ic_not": "Savaşın bitiş yılı (1523) alındı; Majumdar kronoloji tablosunda 'End of the Ahom-Chutiya war' 1523'tür. Chutiya künyesi t=1501 ('16. yy başı' yüzyıl hassasiyetli) ile çelişir: öneri t=1523.","ic_not_gasya0101":"GASYA-0101: ikizleri m-024868, m-010761 bu maddeye birleştirildi. Silinen metinler: m-024868 (1523-01-01): «Chutiya Krallığı sona erdi» | m-010761 (1523-01-01): «Sadiya, Chutiya Krallığı'ndan Ahom Krallığı'na geçti» — Ahomlar Chutiya Krallığı'nın ülkesini ilhak etti; başkent Sadiya Ahom toprağı oldu."
  },
  { "kimlik":"m-010832","toprak":false,  "odak_yer":["Sibsâgar (Rangpûr)"], 
   "t": "1527-01-01",
