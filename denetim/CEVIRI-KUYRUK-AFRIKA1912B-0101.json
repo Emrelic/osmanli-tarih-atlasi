@@ -1,0 +1,208 @@
+{
+ "not": "AFRIKA1912B-0101: metni, günü ya da dosyası değişen, yeni ve silinen maddeler; ifni-ispanyol, mali-federasyonu ve tiris-el-garbiyye özetleri, «Güney Afrika'ya bağlı bantustan» tâbilik yazısı ile beş yeni nokta adı (Johannesburg, Beira, Niamey, Nuakşot, Lilongwe) da çevrilmeli; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-028863",
+   "dosya": "data/devletler.js",
+   "t": "1914-01-01"
+  },
+  {
+   "kimlik": "m-028688",
+   "dosya": "data/devletler.js",
+   "t": "1904-01-01"
+  },
+  {
+   "kimlik": "m-030399",
+   "dosya": "data/devletler.js",
+   "t": "1959-01-01"
+  },
+  {
+   "kimlik": "m-031508",
+   "dosya": "data/devletler.js",
+   "t": "1990-01-01"
+  },
+  {
+   "kimlik": "m-031858",
+   "dosya": "data/devletler.js",
+   "t": "1996-01-15"
+  },
+  {
+   "kimlik": "m-028360",
+   "dosya": "data/devletler.js",
+   "t": "1891-01-01"
+  },
+  {
+   "kimlik": "m-028609",
+   "dosya": "data/devletler.js",
+   "t": "1900-01-01"
+  },
+  {
+   "kimlik": "m-030426",
+   "dosya": "data/devletler.js",
+   "t": "1960-01-01"
+  },
+  {
+   "kimlik": "m-030529",
+   "dosya": "data/devletler.js",
+   "t": "1962-01-01"
+  },
+  {
+   "kimlik": "m-032003",
+   "dosya": "data/devletler.js",
+   "t": "1999-12-22"
+  },
+  {
+   "kimlik": "m-031753",
+   "dosya": "data/devletler.js",
+   "t": "1994-02-03"
+  },
+  {
+   "kimlik": "m-031245",
+   "dosya": "data/devletler.js",
+   "t": "1981-11-16"
+  },
+  {
+   "kimlik": "m-030800",
+   "dosya": "data/devletler.js",
+   "t": "1970-01-01"
+  },
+  {
+   "kimlik": "m-030424",
+   "dosya": "data/devletler.js",
+   "t": "1960-01-01"
+  },
+  {
+   "kimlik": "m-028510",
+   "dosya": "data/devletler.js",
+   "t": "1897-01-01"
+  },
+  {
+   "kimlik": "m-028690",
+   "dosya": "data/devletler.js",
+   "t": "1904-01-01"
+  },
+  {
+   "kimlik": "m-028717",
+   "dosya": "data/devletler.js",
+   "t": "1905-01-01"
+  },
+  {
+   "kimlik": "m-028916",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1916-06-06"
+  },
+  {
+   "kimlik": "m-995358",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1977-09-10"
+  },
+  {
+   "kimlik": "m-995364",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1916-06-17"
+  },
+  {
+   "kimlik": "m-995365",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1915-12-02"
+  },
+  {
+   "kimlik": "m-028910",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1916-12-01"
+  },
+  {
+   "kimlik": "m-030491",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1961-06-01"
+  },
+  {
+   "kimlik": "m-995367",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1977-07-23"
+  },
+  {
+   "kimlik": "m-995368",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1940-08-05"
+  },
+  {
+   "kimlik": "m-018128",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1940-08-19"
+  },
+  {
+   "kimlik": "m-029651",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1941-03-16"
+  },
+  {
+   "kimlik": "m-018700",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1964-10-24"
+  },
+  {
+   "kimlik": "m-018865",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1995-08-21"
+  },
+  {
+   "kimlik": "m-995361",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1957-11-18"
+  },
+  {
+   "kimlik": "m-995362",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-09-28"
+  },
+  {
+   "kimlik": "m-995363",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1961-01-01"
+  },
+  {
+   "kimlik": "m-995366",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1980-09-19"
+  },
+  {
+   "kimlik": "m-995353",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1987-01-01"
+  }
+ ],
+ "silinen": [
+  "m-028839",
+  "m-031415",
+  "m-031424",
+  "m-030428",
+  "m-030331",
+  "m-030195",
+  "m-030622",
+  "m-030196",
+  "m-030623",
+  "m-030656",
+  "m-030488",
+  "m-029679",
+  "m-030983",
+  "m-030655",
+  "m-030942",
+  "m-031054",
+  "m-030776",
+  "m-030330",
+  "m-030332",
+  "m-030435",
+  "m-030672",
+  "m-031153",
+  "m-030510",
+  "m-030460",
+  "m-030449",
+  "m-031422",
+  "m-029514",
+  "m-030747",
+  "m-030671",
+  "m-018145",
+  "m-018701"
+ ]
+}

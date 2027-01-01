@@ -10,3 +10,4 @@ Motor dosyalarına dokunulmadı. `arac/uret_bosluk.py` içinde yalnız bir nokta
 6. **Hawaii 1778-1795:** Maui, Oahu, Kauai ve Hawaii krallıkları için künye ve boya yok.
 7. **Üretilmiş dosyalarda eski ad:** `bolge_etiket.js` ve `bos_alanlar.js` «Hawaii Adaları (Birleşme Öncesi…)» adını taşır; yeniden üretimde düzelir. `kronoloji_sira.json` da yenilenmeli.
 8. **Koşuda denetlenecek:** 19 yeni ada noktasının ne_10m_land karasında olduğu ölçüldü; eski motor_kara.geojson bunların çoğunu içermez, boya koşudan sonra sınanmalı.
+9. **Boyasız delikler (HAVVA 43, 51):** Taveuni'nin doğu yarısı (1874 sonrası Fiji) ve Kar Dağları (yaklaşık 148 D, 36,5 G); iki yerde de çevre tek devletle kapalı.

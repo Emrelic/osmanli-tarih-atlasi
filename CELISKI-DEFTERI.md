@@ -3648,3 +3648,30 @@ Başlangıç: 14 Kasım 1899 (The Statesman's Year-Book özeti; Alman-İngiliz a
 
 ## Ç-OKYANUSYA-0101-5 (m-995343 Finschhafen, 1 Ocak 2027)
 Geri alınış: 2 Ekim 1943 (Miller, Cartwheel) · 3 Ekim 1943 (USMC tarihi); ikisi okundu. KARAR: 2 Ekim; kasabayı alan kara harekâtının kendi tarihi.
+
+## Ç-AFRIKA1912-0101-1 (m-943385 İfni, 1 Ocak 2027)
+Fas'a dönüş: 13 Mayıs 1969 (BOE 134, antlaşmanın yürürlüğü) · 30 Haziran 1969 (silinen m-030790, haber sitesi; devir töreni). KARAR: 13 Mayıs; resmî belgenin günü.
+
+## Ç-AFRIKA1912-0101-2 (Aouzou Şeridi, 1 Ocak 2027)
+Libya'nın çekilişi: 30 Mayıs 1994 (Digithèque MJP, geri veriliş) · 31 Mayıs 1994 (MIT CASCON, çekilmenin tamamlanışı); ikisi okundu. KARAR: 30 Mayıs.
+
+## Ç-AFRIKA1912-0101-3 (Bonny, 1 Ocak 2027)
+Alınış: 26-27 Temmuz 1967 ve 27 Temmuz 1967 (Omeni, aynı makalenin iki yeri). KARAR: 27 Temmuz; makalenin sonuç bölümü.
+
+## Ç-AFRIKA1912-0101-4 (m-031968 Cibuti seçimi, 1 Ocak 2027)
+9 Nisan 1999 (Britannica, okunmadı) · Mayıs 1999 (Digithèque MJP, okundu). KARAR: 1999, yıl düzeyi. AÇIK.
+
+## Ç-AFRIKA1912-0101-5 (Gaborone, 1 Ocak 2027)
+Yönetimin Mahikeng'den taşınması: 1964 ve 1965 (Mgadla, aynı makalenin iki yeri). KARAR: 1965. AÇIK.
+
+## Ç-AFRIKA1912B-0101-1 (Fumban, 1 Ocak 2027)
+Fransız idaresine geçiş: 1916 sonu (Orosz 2015, par. 12) · aynı makalenin 10. notu «Circonscription de Foumban, Rapport politique … 1-31 mai 1916» raporunu anar; Moberly (s. 422) paylaşımı Mart 1916 dolayında anlatır, yer adı vermez. KARAR: 1916, yıl düzeyi (1 Aralık vekil). AÇIK.
+
+## Ç-AFRIKA1912B-0101-2 (Bucumbura, 1 Ocak 2027)
+Belçika birliklerinin girişi: 6 Haziran 1916, saat 18 (Lederer, arşiv dipnotlu) · 2 Haziran (VRT, 19.9.2016; hakemli değil). KARAR: 6 Haziran. KAPALI.
+
+## Ç-AFRIKA1912B-0101-3 (Beira, 1 Ocak 2027)
+Kuruluş: 19 Ağustos 1887 (Gonçalves Fernandes vd., urbe 8/1, 2016) · 1891 (Universalis, Companhia de Moçambique merkezi); ikisi okundu. KARAR: 19 Ağustos 1887.
+
+## Ç-AFRIKA1912B-0101-4 (m-032003 Tandja, 1 Ocak 2027)
+22 Aralık 1999 seçilme günü (ABD Dışişleri metni, okundu) · 24 Kasım 1999 ikinci tur (eski kayıt, Britannica). KARAR: 22 Aralık; metin «devlet başkanı oldu». AÇIK.

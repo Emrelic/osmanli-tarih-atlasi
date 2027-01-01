@@ -1,0 +1,194 @@
+{
+ "not": "AFRIKA1912-0101 ve GDASYA-UMIT2-0101: metni, günü ya da dosyası değişen, yeni ve silinen maddeler; sekiz yeni nokta adı da çevrilmeli; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-028863",
+   "dosya": "data/devletler.js",
+   "t": "1914-08-01"
+  },
+  {
+   "kimlik": "m-030397",
+   "dosya": "data/devletler.js",
+   "t": "1959-06-01"
+  },
+  {
+   "kimlik": "m-031396",
+   "dosya": "data/devletler.js",
+   "t": "1987-02-22"
+  },
+  {
+   "kimlik": "m-030175",
+   "dosya": "data/devletler.js",
+   "t": "1952-09-11"
+  },
+  {
+   "kimlik": "m-031968",
+   "dosya": "data/devletler.js",
+   "t": "1999-01-01"
+  },
+  {
+   "kimlik": "m-031060",
+   "dosya": "data/devletler.js",
+   "t": "1977-04-01"
+  },
+  {
+   "kimlik": "m-030610",
+   "dosya": "data/devletler.js",
+   "t": "1963-10-27"
+  },
+  {
+   "kimlik": "m-031475",
+   "dosya": "data/devletler.js",
+   "t": "1990-02-01"
+  },
+  {
+   "kimlik": "m-031534",
+   "dosya": "data/devletler.js",
+   "t": "1991-03-24"
+  },
+  {
+   "kimlik": "m-995347",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1967-07-27"
+  },
+  {
+   "kimlik": "m-995348",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1967-10-18"
+  },
+  {
+   "kimlik": "m-995349",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1968-03-01"
+  },
+  {
+   "kimlik": "m-030768",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1968-05-19"
+  },
+  {
+   "kimlik": "m-030750",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1967-08-09"
+  },
+  {
+   "kimlik": "m-995350",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1967-09-01"
+  },
+  {
+   "kimlik": "m-028857",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1913-11-27"
+  },
+  {
+   "kimlik": "m-995351",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1973-01-01"
+  },
+  {
+   "kimlik": "m-995352",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1984-09-01"
+  },
+  {
+   "kimlik": "m-995353",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1987-01-01"
+  },
+  {
+   "kimlik": "m-031387",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1987-03-01"
+  },
+  {
+   "kimlik": "m-995354",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1994-05-30"
+  },
+  {
+   "kimlik": "m-028916",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1916-06-06"
+  },
+  {
+   "kimlik": "m-017802",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1926-02-01"
+  },
+  {
+   "kimlik": "m-030999",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1975-11-11"
+  },
+  {
+   "kimlik": "m-031027",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1976-02-01"
+  },
+  {
+   "kimlik": "m-031931",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1998-05-12"
+  },
+  {
+   "kimlik": "m-995355",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1998-06-01"
+  },
+  {
+   "kimlik": "m-995356",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1999-02-01"
+  },
+  {
+   "kimlik": "m-995357",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "2000-05-01"
+  },
+  {
+   "kimlik": "m-995358",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1977-09-01"
+  },
+  {
+   "kimlik": "m-031090",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1978-03-01"
+  },
+  {
+   "kimlik": "m-030986",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1975-07-12"
+  },
+  {
+   "kimlik": "m-018594",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1950-08-13"
+  },
+  {
+   "kimlik": "m-995359",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1953-04-19"
+  },
+  {
+   "kimlik": "m-995360",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1954-08-06"
+  }
+ ],
+ "silinen": [
+  "m-029423",
+  "m-029620",
+  "m-029476",
+  "m-030351",
+  "m-030790",
+  "m-029933",
+  "m-029930",
+  "m-031835",
+  "m-031834",
+  "m-030740",
+  "m-031026",
+  "m-030717"
+ ]
+}

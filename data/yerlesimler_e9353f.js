@@ -335,7 +335,7 @@ window.YERLESIMLER_E9353F = [
 //   ⇒ Yani `benin` maddesi bu kaydın kaynağı DEĞİLDİR. Dönem sınırlarını
 //     devletler.js künyesinden aldım ve `kaynak:` alanına "bulunamadi"
 //     yazdım. Kaynağı olmayan bilgiyi kaynaklı gibi göstermemek için.
-{ ad:"Benin Şehri (Edo)", tur:"sehir", lat:6.335, lon:5.604, g:1, k:1,
+{ ad:"Benin Şehri (Edo)","ic_not":"AFRIKA1912-0101: şehir 9 Ağustos'u izleyen 48 saat içinde düştü; geri alınış ay düzeyinde · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","isg":[{"f":"1967-08-09","t":"1967-09-01","d":"biafra","kesinlik":{"f":"gun","t":"ay"},"kaynak":"S. Aloko, «The Battle of Ore and the Geography of Defeat», Scientia Militaria 54/2 (scielo.org.za, okundu): «On 9 August 1967, Biafran forces crossed the Niger at Asaba … Within 48 hours, Benin City … had fallen»; «the counteroffensive that recaptured Benin in September 1967»"}], tur:"sehir", lat:6.335, lon:5.604, g:1, k:1,
   s:[{f:"1281-01-01", t:"1897-02-18", d:"benin-kralligi", kaynak:"bulunamadi"},
      {f:"1897-02-18", t:"1960-10-01", d:"ingiltere", kaynak:"bulunamadi"},{f:"1960-10-01",t:"2000-12-31",d:"nijerya",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   d:[], v:[],

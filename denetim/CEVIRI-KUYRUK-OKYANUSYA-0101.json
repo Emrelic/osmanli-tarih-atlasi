@@ -1,5 +1,5 @@
 {
- "not": "OKYANUSYA-0101: metni ya da günü değişen, yeni ve silinen maddeler; palau ve tonga-kralligi özetleri, hawaii-cumhuriyeti ad_donem adları ve 19 yeni nokta adı da çevrilmeli; çeviri yapılmadı; rarotonga özeti de değişti",
+ "not": "OKYANUSYA-0101: metni ya da günü değişen, yeni ve silinen maddeler; palau ve tonga-kralligi özetleri, hawaii-cumhuriyeti ad_donem adları ve 19 yeni nokta adı da çevrilmeli; çeviri yapılmadı; rarotonga özeti de değişti; maori-kingitanga özeti ve Taʻū (Manuʻa) adı",
  "maddeler": [
   {
    "kimlik": "m-030812",
@@ -260,6 +260,31 @@
    "kimlik": "m-017003",
    "dosya": "data/kronoloji_sinir_nokta3.js",
    "t": "1914-10-14"
+  },
+  {
+   "kimlik": "m-028041",
+   "dosya": "data/devletler.js",
+   "t": "1874-04-13"
+  },
+  {
+   "kimlik": "m-027762",
+   "dosya": "data/devletler.js",
+   "t": "1862-12-01"
+  },
+  {
+   "kimlik": "m-027671",
+   "dosya": "data/devletler.js",
+   "t": "1858-01-01"
+  },
+  {
+   "kimlik": "m-028636",
+   "dosya": "data/devletler.js",
+   "t": "1901-03-29"
+  },
+  {
+   "kimlik": "m-028707",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1904-07-14"
   }
  ],
  "silinen": [
@@ -275,6 +300,9 @@
   "m-031519",
   "m-031517",
   "m-018782",
-  "m-015308"
+  "m-015308",
+  "m-028302",
+  "m-028613",
+  "m-027675"
  ]
 }

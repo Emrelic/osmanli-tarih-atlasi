@@ -5839,7 +5839,7 @@ Harita düzeltmeleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşud
 - [ ] B-AFRIKA3-0101-18 (denenmedi): Harita-madde farkı, kaynak aranmadı: Şinkît öncesi, Moritanya himayesi, Gurma 1896/1897, Bundu 1858, Makdişu 1500, Fipa-Ngoni 1840, Derviş 1899-1913, Dahlak 1557, Betsileo 1810, Mutapa’nın kuzeyi, Yeke, Ennedi-Ounianga, Vaday-Darfur ve Bagirmi bağlılığı, Râbih 1893, Luba, Güney Adamava 1898.
 - [ ] B-AFRIKA3-0101-19 (denenmedi): Eksik noktalar: Alkalava, Kombo (Gambiya güneyi, 1889 öncesi), Albreda Fransız ticarethanesi (1857’ye dek).
 - [ ] B-AFRIKA3-0101-20 (bulunamadı): Metin satırları, okunan kaynakta cevap yok: m-025045, m-016385, m-028715, m-028814, m-031898, m-024955, m-010897, m-011471, m-016008, m-030348, m-028880, m-023767, m-016367, m-028861, m-018774, m-028279/m-028280 (Harar günü, ayrıca ikiz), m-031079, m-028449.
-- [ ] B-AFRIKA3-0101-BAMUM (1.01.2027, birlesik16): `bamum` künyesinin bitişi, m-028910 ve Fumban noktasının Fransız dönemi 1916-02-16’da; gün kaynaksız. K. J. Orosz (Cahiers d’études africaines 2015, par. 12 ve dipnot 17) İngilizlerin 1915’te Fumban’a girdiğini, ülkenin 1916 sonunda Fransız bölgesine geçtiğini yazar. Yalnız Alman himayesi etiketi 1915’e çekildi; 1915-1916 İngiliz işgali haritada yok. İkinci kaynak DENENMEDİ. Künye, madde ve nokta birlikte düzeltilmeli.
+- [x] B-AFRIKA3-0101-BAMUM (KAPANDI, AFRIKA1912B-0101: Moberly 1931, s. 370: İngilizler Fumban’a 2 Aralık 1915’te girdi; Orosz 2015: 1916 sonunda Fransız bölgesi, yıl düzeyi): `bamum` künyesinin bitişi, m-028910 ve Fumban noktasının Fransız dönemi 1916-02-16’da; gün kaynaksız. K. J. Orosz (Cahiers d’études africaines 2015, par. 12 ve dipnot 17) İngilizlerin 1915’te Fumban’a girdiğini, ülkenin 1916 sonunda Fransız bölgesine geçtiğini yazar. Yalnız Alman himayesi etiketi 1915’e çekildi; 1915-1916 İngiliz işgali haritada yok. İkinci kaynak DENENMEDİ. Künye, madde ve nokta birlikte düzeltilmeli.
 
 ## DUZELT-ITALYA-0101 (KASA’nın İtalya bulguları, 1 Ocak 2027, MAC alt ajanı)
 Hüküm listesi: `denetim/DUZELTME-ITALYA-0101.tsv` · motor işleri: `denetim/MOTOR-LISTE-ITALYA-0101.md`
@@ -6303,3 +6303,37 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-OKYANUSYA-0101-10 (denenmedi): m-031347 (Haruo Remeliik, kaynağı «Web araması» idi) ve rarotonga künyesinin yaklaşık 1250 yerleşimi ile beş ariki yapısı (kaynağı Vikipedi ve CIA Factbook idi) için akademik kaynak.
 - [ ] B-OKYANUSYA-0101-11 (denenmedi): Aotea'yı (Great Barrier) Kuzey Adası zincirine bağlayan kaynak ve merkez iwi · 27 Ocak 1916 kararnamesinin Western Pacific High Commission Gazette'te ilan edildiği, yani yürürlüğe girdiği gün (m-995332) · Hagåtña'nın 16 Haziran 1668 günü (Journal of Pacific Archaeology 2020) · Waitangi için OUP sözlük maddesi (m-015309).
 - [ ] B-OKYANUSYA-0101-12 (denenmedi): dünya çapında kaynağı atlas kaydı, «Web araması» ya da yalnız Britannica olan kayıtlar: `denetim/KAYNAK-ZAYIF-0101.tsv` (betik taraması, elle doğrulanmadı; düzeltme yapılmadı).
+- [ ] B-OKYANUSYA-0101-13 (açılamadı): Barton kabinesinin kuruluş günü (m-028636) ve Goodenough-Layard raporunun 13 Nisan 1874 günü (m-028041): adb.anu.edu.au boş sayfa verdi, naa.gov.au bağlantı vermedi.
+
+### AFRIKA1912-0101 (1 Ocak 2027)
+- [ ] B-AFRIKA1912-0101-1 (denenmedi): Jebha ve Gumara kıyısının 1924-1926 arasında Rif Cumhuriyeti'nde olup olmadığı; RUHM makalesi okunmadı.
+- [ ] B-AFRIKA1912-0101-2 (açılamadı, bulunamadı): Cânet'in (Djanet) Mart 1916'da Senûsîlerce alınışı ve Fransız geri alışı (14 Mayıs 1916 ile 1920 çelişir); IRD belgeliği VPN sayfası verdi, defense.gouv.fr belgeleri denenmedi. Harita değişmedi.
+- [ ] B-AFRIKA1912-0101-3 (denenmedi): tanca-bolgesi ve tanca-uluslararasi-bolge iki ayrı künye; birleştirme yapılmadı.
+- [ ] B-AFRIKA1912-0101-4 (açılamadı): Sahra iç kesiminin (Smara, Tifariti, Bir Lahlu) 1934-1958 İspanyol dönemi; accedacris.ulpgc.es 403, 1934 için okunabilir günlü kaynak bulunamadı.
+- [ ] B-AFRIKA1912-0101-5 (açılamadı): Murzuk ve Sebha'nın Ocak 1943'te alınış günü; cheminsdememoire.gouv.fr açılmadı. Harita 23 Ocak 1943'te başlıyor.
+- [ ] B-AFRIKA1912-0101-6 (bulunamadı): Aroçukvu ve Igbo-Ukwu'nun federal kuvvetlerce alınış günü; teslim günü (15 Ocak 1970) yaklaşık olarak yazıldı. Owerri Eylül 1968'de alındı, geri verildi ve 6 Ocak 1970'te yeniden düştü (Library of Congress, okundu); ara dönem gösterilmiyor. Umuahia ve Aba'nın düşüş günleri denenmedi.
+- [ ] B-AFRIKA1912-0101-7 (denenmedi ya da kapalı): Libya'nın Kuzey Çad'daki 1983 harekâtının yere özgü günleri; Bardaî, Vûr, Zûâr ve Kapsama 295 Çad çölü 1-3 için 1984-1987 yalnız «16. paralelin kuzeyi» düzeyinde (AFRIKA1912B-0101: abi merkez Faya ile işlendi; yalnız Zûâr'ın geri alınışı okundu, Ocak 1987); Aouzou'nun Ağustos 1987'de kısa süre el değiştirmesi, Ouadi Doum'un 22 Mart 1987 günü; un.org kapalı.
+- [x] B-AFRIKA1912-0101-8 (KAPANDI, AFRIKA1912B-0101: Lederer, s. 166: Usumbura 6 Haziran, Kitega 17 Haziran 1916): Belçika birliklerinin Gitega ve Bucumbura'ya giriş günleri (6 Haziran 1916 atlasın eski günü; akademik kaynakta yalnız 1916). Treccani «Burundi» bu turda yeniden açılmadı.
+- [ ] B-AFRIKA1912-0101-9 (denenmedi): GUNT'un (1979-1982) Çad'da ayrı sahip olarak gösterilip gösterilmeyeceği; boya yok.
+- [ ] B-AFRIKA1912-0101-10 (denenmedi): São João Baptista de Ajudá kalesinin 1961'de Dahomey'e geçişi; kale nokta ölçeğinde.
+- [ ] B-AFRIKA1912-0101-11 (denenmedi): Abidjan, Port Harcourt ve Gaborone'nin akademik kuruluş kaynağı; Yamoussoukro noktası.
+- [ ] B-AFRIKA1912-0101-12 (Gode kapandı, AFRIKA1912B-0101; kalanı bulunamadı): Ogaden Savaşı'nda Kebrî Dehar ve Dagahbûr'un alınış ve geri alınış günleri; okunan kaynak yalnız Cîcîga'yı adlandırıyor.
+- [ ] B-AFRIKA1912-0101-13 (okunmadı): Huambo'nun 8 ya da 11 Şubat 1976 düşüş günü ve Bailundo ile Kuito'nun bağlılığı; ay düzeyi ve yaklaşıklık yazıldı. Fada'nın (Ennedi) 1913'teki alınış günü de yaklaşık.
+- [ ] B-AFRIKA1912-0101-14 (okunmadı): Cibuti ve Çad künye maddelerinin çoğu yalnız Britannica'ya dayanıyor; `denetim/KAYNAK-ZAYIF-0101.tsv` ile birlikte ele alınmalı.
+
+### GDASYA-UMIT2-0101 (1 Ocak 2027)
+- [ ] B-GDASYA-UMIT2-0101-1 (okundu, cevap yok): Cirebon ve Bogor'un 1948-1950 Pasundan Devleti'ne bağlılığı; JKS (UIN Bandung) makalesi sınırları saymıyor, tez denenmedi. Harita değişmedi.
+
+### AFRIKA1912B-0101 (1 Ocak 2027)
+- [ ] B-AFRIKA1912B-0101-1 (bulunamadı): m-030424 Mahmud Harbi'nin ölüm günü; yalnız Vikipedi (Ekim ya da 29 Eylül 1960). Yıl düzeyinde, kaynağı zayıf.
+- [ ] B-AFRIKA1912B-0101-2 (yapılmadı): Pretoria ve Bloemfontein noktalarının adı hâlâ «Transvaal / Oranj (Bur cumhuriyeti)». Ad on bir dosyada ve üretilmiş dosyalarda geçer; koşu sonrası tek elden değiştirilmeli.
+- [ ] B-AFRIKA1912B-0101-3 (açılmadı): Mali Federasyonu'nun 4 Nisan 1959 başlangıcı ve 1959-1960 toprağı; Cambridge kapalı.
+- [ ] B-AFRIKA1912B-0101-4 (açılamadı): Dahla, La Güera ve Aousserd'in 10-14 Ağustos 1979 arası günleri; UN belgeleri kapalı. Harita 10 Ağustos'ta Fas'a geçer.
+- [ ] B-AFRIKA1912B-0101-5 (bulunamadı): III. Letsie'nin 1996'da yeniden tahta çıkış günü; SAHO «a month later» der.
+- [ ] B-AFRIKA1912B-0101-6 (denenmedi): Agalega ve Nampula noktaları. Lilongwe'nin kuruluş yılı bulunamadı (kur 6 Temmuz 1964, güvenli uç); Nuakşot'un 1903-1909 sahibi okunmadı (kur 1909, görünme alt sınırı). Niamey kapandı: 1903 (Treccani).
+- [ ] B-AFRIKA1912B-0101-7 (denenmedi): Ogaden noktası beyanlı boşluk; 1936-1941 İtalyan işgali orada görünmez.
+- [ ] B-AFRIKA1912B-0101-8 (bulunamadı): m-028861 (Borku-Ennedi-Tibesti idaresi, 1914) kaynaksız; Tilho'da gün yok.
+- [ ] B-AFRIKA1912B-0101-9 (denenmedi): Habeş şehirlerinin 1941'de kurtuluş günleri; 51 noktanın işgali Gondar'ın teslimine (27 Kasım 1941) bağlı.
+- [ ] B-AFRIKA1912B-0101-10 (açılamadı): m-030943, 21 Ekim 1974 Lourenço Marques olayları ve ölü sayısı; Cahen makalesi (impactum-journals.uc.pt) bağlantı vermedi.
+- [ ] B-AFRIKA1912B-0101-11 (bulunamadı): Fulbert Youlou'nun ilk devlet başkanlığı bilgisi silinen m-030460'taydı; kaynağı zayıf olduğundan m-018658'e taşınmadı.
+- [ ] B-AFRIKA1912B-0101-12 (gelmedi): EMRELIC 341-425 ve UMIT 271-340; bu pakette yok.

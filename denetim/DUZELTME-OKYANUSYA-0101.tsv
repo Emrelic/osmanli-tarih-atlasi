@@ -89,3 +89,23 @@ DENETIM-8	duzelt-okyanusya-0101	Lae		uygulandı	BEYANLI YAKLAŞIKLIK eklendi		ok
 DENETIM-9	duzelt-okyanusya-0101	Aotea		uygulandı	uydurma abi merkez silindi, borç 11		okyanusya-denetim/KUSUR.tsv
 DENETIM-10	duzelt-okyanusya-0101	rarotonga, Avarua, Aitutaki	1888-10-26	uygulandı	çalışma notu kalıntıları silindi, Aitutaki beyanlı		okyanusya-denetim/KUSUR.tsv
 DENETIM-11	duzelt-okyanusya-0101	m-995332	1916-01-27	uygulandı	Gazette 29588, s. 4967; borç 11		okyanusya-denetim/KUSUR.tsv
+HAVVA-41	gezi-iberya-kalan-3112	marshall-irojlari 1885-10-15#1 · Almanya Marshall Adaları'nı ilhak etti	1885-10-15	tabanda düzelmiş	m-028251 yeniden yazıldı		g01/002: başlıkta okura '(gün bulunamadı)' notu, tarih ise 15 Ekim
+HAVVA-42	gezi-iberya-kalan-3112	fiji-cakobau 1874-04-13#1 · Goodenough ve Layard raporu	1874-04-13	uygulandı	cümle onarıldı		g01/003: cümle bozuk, 'Levuka'da tarihli raporu'
+HAVVA-43	gezi-iberya-kalan-3112	fiji-cakobau 1874-10-10#1 · Cakobau Devir Senedi	1874-10-10	borç	geometri, MOTOR-LISTE		g01/004: Taveuni'nin doğu yarısı ve küçük ada kıyıları boyasız
+HAVVA-44	gezi-iberya-kalan-3112	amerikan-samoasi 1900-04-17 · Tutuila devir senedi	1900-04-17	tabanda düzelmiş			g01/005, 006: aynı gün aynı olay iki maddeyle
+HAVVA-45	gezi-iberya-kalan-3112	amerikan-samoasi 1904-07-14#1 · Manu'a adaları ABD'ye devredildi	1904-07-14	uygulandı	Taʻū noktası 1904-07-14; m-028707 evrende	doğrulanan 2 / çıkan 0	g01/006: Ofu-Olosega 17.04.1900'de ABD boyalı (metin: 1904'te katıldı), Ta'u boyasız; 007: üçü de boyalı
+HAVVA-46	gezi-iberya-kalan-3112	rapa-nui 1862-01-01#1 · Perulu köle taciri baskını	1862-01-01	uygulandı	Aralık 1862, ay düzeyi		g01/009: başlık 'Aralık 1862', madde günü 1 Ocak 1862
+HAVVA-47	gezi-iberya-kalan-3112	rapa-nui 1864-01-01#1 · Eyraud Hanga Roa'ya ayak bastı	1864-01-01	tabanda düzelmiş			g01/010: kamera Şili anakarasında (-71.5, -35.5), Paskalya Adası karede yok
+HAVVA-48	gezi-iberya-kalan-3112	rapa-nui 1888-09-09#1 / samoa-kralligi 1900-03-01#1 · devlet maddesi ile genel kronoloji mükerrer	1888-09-09	uygulandı	m-028302 ve m-028613 silindi; evrendeki ikizleri kaldı		g01/013, 016: aynı olayın ikinci maddesi var (1888 ilhak; 1900 Apia'da bayrak)
+HAVVA-49	gezi-iberya-kalan-3112	avustralya 1901-01-01#1 / viktorya-kolonisi 1901-01-01#1 · federasyon	1901-01-01	tabanda düzelmiş			g01/018, 019: aynı olay iki maddeyle
+HAVVA-50	gezi-iberya-kalan-3112	avustralya 1901-01-01#1 · Kuzey Bölgesi 1901-1911	1901-01-01	gerekçeli ret	Avustralya'nın içi bugünkü hâlinde kalır (Emre kararı, B-DOGUASYA5-0101-10)		g01/018, 019 ve g02/001 (veriden): Darwin 01.01.1901'de öteki altı başkentle birlikte avustralya'ya geçmiyor
+HAVVA-51	gezi-iberya-kalan-3112	viktorya-kolonisi 1851-07-01#1 · Avustralya güneydoğu dağlarında boyasız delik	1851-07-01	borç	geometri, MOTOR-LISTE		g01/017-022 ve g02/002: Kar Dağları (yaklaşık 148 D, 36.5 G) içinde boyasız, vurgu çizgisiyle çevrili uzun delik; 017'de Viktorya-YGG arasında boyasız şerit (kare yaslama sürerken çekilmiş)
+HAVVA-52	gezi-iberya-kalan-3112	avustralya 1901-03-29#1 · İlk federal genel seçim	1901-03-29	uygulandı	seçim sonucu cümlesi çıktı; B-OKYANUSYA-0101-13	çıkan 1	g01/020: metin seçim sonucu Barton hükümeti 'kuruldu' diyor; parti adı 'Koruyucu'
+HAVVA-53	gezi-iberya-kalan-3112	avustralya 1906-09-01#1 · Papua metninde Türkçe harf eksik	1906-09-01	tabanda düzelmiş			g01/022: 'Papua Bolgesi', 'Kasim', 'Eylul'
+HAVVA-54	gezi-iberya-kalan-3112	yeni-zelanda 1858-01-01#1 · Kingitanga'nın kuruluşu	1858-01-01	uygulandı	m-027675 silindi, m-027671'de birleşti		g02/003: aynı kuruluş iki maddeyle (yeni-zelanda ve maori-kingitanga)
+HAVVA-55	gezi-iberya-kalan-3112	yeni-zelanda 1858-01-01#1 · Maori Krallığı künye özetinde iç not	1858-01-01	uygulandı	künye özeti temizlendi		g02/003 (veriden): maori-kingitanga özetinde 't boş, site ufku notu ozet'e eklenmeli. Aday günü ... doğrulanamadı'
+HAVVA-56	gezi-iberya-kalan-3112	yeni-zelanda 1863-07-12#1 · Waikato istilası	1863-07-12	tabanda düzelmiş			g02/004: aynı gün aynı olay iki maddeyle
+HAVVA-57	gezi-iberya-kalan-3112	yeni-zelanda 1864-08-24#1 · King Country 1863 sonrası yok	1864-08-24	tabanda düzelmiş	Te Kūiti noktası 1864-1883		g02/005, 006: Kuzey Adası 1864'te bütünüyle yeni-zelanda; Maori Krallığı'nın güneye çekildiği King Country gösterilmiyor
+HAVVA-58	gezi-iberya-kalan-3112	yeni-zelanda 1907-09-26#1 · Dominyon statüsü	1907-09-26	tabanda düzelmiş			g02/006, 007: aynı olay iki maddeyle
+EK-1	koordinatör	Vanuatu 1980 ve Nauru 1968 ikizleri		tabanda düzelmiş	m-018783 ve m-018718 kaldı		
+EK-2	koordinatör	Saipan 1668, 1670/1684 direnişi, Tinian 1695		tabanda düzelmiş	Garapan 1695'e dek Chamorro; 1670 ve 1684 maddeleri bunun içinde; Tinian ve Saipan 1695'te birlikte (m-013003)		

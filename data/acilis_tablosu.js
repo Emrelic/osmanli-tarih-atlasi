@@ -204,7 +204,7 @@ window.ACILIS_TABLOSU = {
   XK: {"d":"unmik-kosova","t":"2008-02-17","k":"Kosova Meclisi bağımsızlık bildirdi; UNMIK idaresi fiilen sona erdi.","neden":"Kosova Meclisi bağımsızlığı ilan etti — Resmî millî gün [sıra 1; güven yuksek; kaynak: president-ksgov.net; Britannica Kosovo — çevrimiçi doğrulanmadı]"},
   YE: {"d":"yemen-cumhuriyeti","t":"1990-05-22","k":"Kuzey ve Güney Yemen birleşerek Yemen Cumhuriyeti'ni kurdu; Salih devlet başkanı, el-Beydî yardımcısı oldu.","neden":"Kuzey ve Güney Yemen'in birleşmesi — Resmî Ulusal Gün [sıra 1; güven yuksek; kaynak: Britannica Yemen — çevrimiçi doğrulanmadı]"},
   ZA: {"d":"guney-afrika-cumhuriyeti","t":"1994-04-27","k":"İlk çok ırklı genel seçim yapıldı.","neden":"İlk demokratik seçim — Özgürlük Günü — Resmî millî gün [sıra 1; güven yuksek; kaynak: Britannica 'South Africa' — çevrimiçi doğrulanmadı]"},
-  ZM: {"d":"zambiya","t":"1964-10-24","k":"Kuzey Rodezya, Zambiya adıyla bağımsız oldu; Kazembe (Mvansabombve) bölgesi Zambiya'ya geçti.","neden":"Zambiya bağımsızlığı (Kenneth Kaunda) — Resmî millî gün [sıra 1; güven yuksek; kaynak: Britannica 'Zambia' — çevrimiçi doğrulanmadı]"},
+  ZM: {"d":"zambiya","t":"1964-10-24","k":"Kuzey Rodezya, Zambiya adıyla bağımsız oldu","neden":"Zambiya bağımsızlığı (Kenneth Kaunda) — Resmî millî gün [sıra 1; güven yuksek; kaynak: Britannica 'Zambia' — çevrimiçi doğrulanmadı]"},
   ZW: {"d":"zimbabve","t":"1980-04-18","k":"Güney Rodezya bağımsız Zimbabve Cumhuriyeti oldu; Britanya Salisbury (Harare), Bulavayo ve çevresini devretti","neden":"Zimbabve bağımsızlığı — Resmî millî gün [sıra 1; güven yuksek; kaynak: Britannica 'Zimbabwe' — çevrimiçi doğrulanmadı]"}
 };
 /* Saat dilimi (IANA) → ülke. İki ülkeye düşen dilim yazılmaz (ölçüldü: 1). */

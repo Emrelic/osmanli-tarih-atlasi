@@ -4075,8 +4075,6 @@ BILINEN_AYRI = {
      "Malta, Birleşik Krallık'tan bağımsız oldu; Malta adası bağımsız devlete geçti."),
     ("Malavi (eski Nyasaland), Birleşik Krallık'tan bağımsız oldu; Blantyre, Zomba, Karonga ve Nkhotakota bağımsız devlete geçti.",
      "Malta, Birleşik Krallık'tan bağımsız oldu; Malta adası bağımsız devlete geçti."),
-    ("Kuzey Rodezya, Zambiya adıyla bağımsız oldu; Kazembe (Mvansabombve) bölgesi Zambiya'ya geçti.",
-     "Zambiya bağımsızlığıyla Kasama, Ndola, Livingstone, Solwezi ve Lealui dahil İngiliz Kuzey Rodezya toprakları Zambiya'ya geçti."),
     ("Güney Rodezya hükûmeti tek taraflı bağımsızlık ilan etti (Umtali dahil)",
      "Rodezya, İngiltere'nin egemenliğini tanımayan rejimin yönetimine geçti (Salisbury, Bulavayo, Gveru, Binga vb.)"),
     ("Aden kolonisi, Mukalla ve Kamaran Guney Yemen'e (Halk Cumhuriyeti) gecti, Ingiltere cekildi",
