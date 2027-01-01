@@ -38,3 +38,17 @@ ruanda	1916-05-06#1	2027-01-01
 ruanda-cumhuriyeti	1973-07-05#1	2027-01-01
 ruanda-cumhuriyeti	1994-04-06#1	2027-01-01
 ruanda-cumhuriyeti	1994-07-19#1	2027-01-01
+ruanda-urundi-mandasi	1922-07-20#1	2027-01-01
+ruanda-urundi-mandasi	1946-12-13#1	2027-01-01
+ruanda-urundi-mandasi	1959-11-01#1	2027-01-01
+ruanda-urundi-mandasi	1961-01-01#1	2027-01-01
+ruanda-urundi-mandasi	1961-10-13#1	2027-01-01
+ruanda-urundi-mandasi	1962-07-01#1	2027-01-01
+senegal	1960-09-05#1	2027-01-01
+senegal	1962-12-17#1	2027-01-01
+senegal	1980-12-31#1	2027-01-01
+senegal	1982-02-01#1	2027-01-01
+senegal	1989-09-30#1	2027-01-01
+senegal	2000-03-19#1	2027-01-01
+senegambiya	1982-02-01#1	2027-01-01
+senegambiya	1984-01-01#1	2027-01-01
