@@ -2,6 +2,9 @@ damga	dizi	t	b	kaynak_alani
 bulunamadi	KRONOLOJI_ALTINORDA	1303-01-01	Codex Cumanicus Suğdak'ta derlendi — Kıpçak Türkçesinin en eski sözlük ve metin derlemesi	bulunamadı — TDV'de müstakil `codex-cumanicus` maddesi YOK (302, arama sayfası). Suğdak'ta hazırlandığı TDV'nin `kipcaklar` ve `seyf-i-sarayi` maddelerinden alı
 bulunamadi	KRONOLOJI_ANADOLU	1147-01-01	Malabadi (Silvan) Köprüsü Timurtaş tarafından yaptırıldı	bulunamadı — TDV'de Malabadi köprüsü için müstakil madde bulunamadı; dayanak: T.C. Kültür ve Turizm Bakanlığı Kültür Portalı ve İnşaat Mühendisleri Odası Su Yap
 bulunamadi	KRONOLOJI_ANADOLU	1350-01-01	Dicle üzerindeki köprüler ticaret yolunu güvence altına aldı	bulunamadı — TDV'de müstakil ekonomik değerlendirme yok; genel çıkarım, dayanak: artuklular ve hasankeyf maddelerindeki mimari/ticarî bağlam; 19.12.2026: EB1911
+bulunamadi	KRONOLOJI_ARABISTAN	1749-06-10	Bû Saîd hanedanı resmen kuruldu	bulunamadı
+bulunamadi	KRONOLOJI_ARABISTAN	1818-01-01	İbrâhim Paşa'nın Vehhâbî seferinin ardından emirlik geçici olarak yeniden kuruldu	bulunamadı
+bulunamadi	KRONOLOJI_ARABISTAN	1830-01-01	Mâcid el-Ureyyir'in ölümü — emirlik kesin olarak sona erdi	bulunamadı
 bulunamadi	KRONOLOJI_BALKAN	1482-06-01	Stanko Crnojević İstanbul'a gönderildi, İslam'a girip İskender Bey oldu	bulunamadı — TDV `karadag` İskender Bey'in kimliğini doğruluyor ama dönüşüm hikâyesini anlatmıyor; dayanak: standart akademik kaynak (Crnojević hanedanı literat
 bulunamadi	KRONOLOJI_BALKAN	1430-01-01	Ortodoks Sırp göçünün hızlanması — üç dinli bir krallık	bulunamadı — TDV'de yok; standart akademik kaynak (Noel Malcolm, A Concise History of Bosnia, Cambridge University Press).; 19.12.2026: EB1911, Treccani ve Hrva
 bulunamadi	KRONOLOJI_BALKAN	1865-01-01	'Özgürlüğe İlahi'nin millî marş olarak kabulü	bulunamadı — TDV bu konuyu anmıyor; dayanak: standart akademik kaynak (Britannica, 'Hymn to Liberty').; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'd
@@ -141,7 +144,6 @@ guvensiz	OLAYLAR_ORTACAG_ORTADOGU	1226-01-01	Eyyûbî ordusu Zeydîler'e Dhamar'
 guvensiz	OLAYLAR_ORTACAG_ORTADOGU	1287-01-01	Kont VII. Bohemond öldü; kız kardeşi Lucia ile Cenevizlilerin desteklediği şehir komünü arasındaki veraset çekişmesi kontluğu zayıflattı ve Kalavun'a fırsat verdi.	Medievalists.net, 'The County of Tripoli: A Forgotten Past' (N. Mallat, 2024: Bohemond VII 1275-1287, Lucia 1287-1289); History of the County of Tripoli (Wikipe
 ayiklanamadi	-	1516-08-28	Halep — osmanli sahipliği (kr-halep-osmanli-1516-2)	kaynak alanı var ama atıf biçiminde ayrıştırılamadı (gürültü.tsv)
 ayiklanamadi	-	1444-10-01	Hamza Bey öldü, Cihangir hanedanın başına geçti	kaynak alanı var ama atıf biçiminde ayrıştırılamadı (gürültü.tsv)
-ayiklanamadi	-	1749-06-10	Bû Saîd hanedanı resmen kuruldu	kaynak alanı var ama atıf biçiminde ayrıştırılamadı (gürültü.tsv)
 ayiklanamadi	-	1744-01-01	Muhammed b. Abdülvehhâb'ın Dir'iye'ye sığınması — Suûdîlerle husumet başladı	kaynak alanı var ama atıf biçiminde ayrıştırılamadı (gürültü.tsv)
 ayiklanamadi	-	1913-06-29	İkinci Balkan Savaşı başladı — Bulgaristan eski müttefiklerine saldırdı	kaynak alanı var ama atıf biçiminde ayrıştırılamadı (gürültü.tsv)
 ayiklanamadi	-	0662-01-01	II. Konstans İtalya seferine çıktı	kaynak alanı var ama atıf biçiminde ayrıştırılamadı (gürültü.tsv)

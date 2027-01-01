@@ -2,23 +2,23 @@
 
 ```
 {
- "toplam": 22413,
+ "toplam": 22365,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
- "bulunamadi": 87,
+ "bulunamadi": 90,
  "guvensiz": 51,
- "taninmayan": 3629,
- "guvenli": 14234,
- "ikincil": 4410,
+ "taninmayan": 3609,
+ "guvenli": 14216,
+ "ikincil": 4397,
  "kaynakliMadde": 0,
- "madde": 21972,
- "kaynak": 16827,
+ "madde": 21922,
+ "kaynak": 16866,
  "hashCarpisma": 1,
  "cipak": 894,
- "tdv": 1530,
+ "tdv": 1531,
  "okunmadi": 227,
- "kaynaksizBorc": 342
+ "kaynaksizBorc": 344
 }
 ```
 
@@ -40,7 +40,7 @@ En çok geçen 25 kaynak:
 14. archive.org/details/cambridgemedieva0004unse_l9b3 — 67 parça
 15. TDV İslâm Ansiklopedisi, «birinci-dunya-savasi» — 66 parça
 16. TDV İslâm Ansiklopedisi, «etiyopya» — 66 parça
-17. TDV İslâm Ansiklopedisi, «karamanogullari» — 66 parça
+17. TDV İslâm Ansiklopedisi, «karamanogullari» — 64 parça
 18. 1914-1918-online. International Encyclopedia of the First World War (Freie Universität Berlin), WW1 Timeline — 63 parça
 19. TDV İslâm Ansiklopedisi, «akkoyunlular» — 63 parça
 20. The Cambridge Medieval History, IV: The Eastern Roman Empire (717-1453), Cambridge 1923, Chronological Table, s. 899-907 (archive.org/details/cambridgemedieva04buryuoft) — 62 parça

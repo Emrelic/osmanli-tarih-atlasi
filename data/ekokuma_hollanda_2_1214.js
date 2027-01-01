@@ -22,7 +22,7 @@ window.EKOKUMA_HOLLANDA_2_1214 = [
 
 { id:"hol2-rotterdam-1940", tur:"tartisma",
   baslik:"Rotterdam bombardımanında kaç kişi öldü? 30.000 mi, 300 mü?",
-  olay:["1940-05-14|Rotterdam'ın merkezini bombaladı"],
+  olay:["1940-05-14|Rotterdam bombalandı"],
   kisa:"Hollanda hükümeti 30.000, Almanya en fazla 300 dedi; tarihçilerin verdiği sayı yaklaşık 850.",
   metin:"Alman uçakları 14 Mayıs 1940'ta, teslim görüşmeleri sürerken Rotterdam'ı bombaladı. Tarihî merkez yok oldu. Tarihçiler Brolsma ve Kuitenbrouwer yaklaşık 850 ölü ve 78.700 evsiz sayısını verir. Savaş sırasında ise iki taraf çok farklı sayılar yaydı. Londra'daki sürgün Hollanda hükümeti 30.000 sivilin öldüğünü söyledi; İngiliz gazeteleri de bu yanlış sayıyı yazdı. Alman tarafı en fazla 300 ölü olduğunu, çoğunun da Hollandalıların çıkardığı yangınlarda öldüğünü ileri sürdü.",
   kesinlik:"tartismali",

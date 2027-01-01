@@ -177,16 +177,12 @@ KRONOLOJI_ARABISTAN	1680-01-01	I. Sultân b. Seyf'in ölümü, Bel'arab yönetim
 KRONOLOJI_ARABISTAN	1711-01-01	Seyf b. Sultân vefat etti, II. Sultân tahta çıktı	oğlu II. Sultân yönetimi devraldı.
 KRONOLOJI_ARABISTAN	1720-01-01	II. Sultân'ın ölümü — on iki yaşındaki II. Seyf döneminde veraset krizi	on iki yaşındaki oğlu II. Seyf'in yönetimi tartışmalar başlattı.
 KRONOLOJI_ARABISTAN	1743-01-01	II. Seyf'in ölümü — Ahmed b. Saîd iktidarı ele geçirdi	damadı Ahmed b. Saîd iktidarı ele geçirerek Bû Saîd hanedanı dönemini başlattı.
-KRONOLOJI_ARABISTAN	1749-06-10	Bû Saîd hanedanı resmen kuruldu	devletler.js `umman` künyesi: '{ t:"1749-06-10", tur:"hukumdar", b:"Bû Saîd hanedanı kuruldu" }' — TDV `uman` maddesiyle
 KRONOLOJI_ARABISTAN	1670-01-01	Berrâk b. Guraybir, Hufuf'u alarak Benî Hâlid emirliğini kurdu	devletler.js `benihalid` künyesi (TDV `lahsa`
 KRONOLOJI_ARABISTAN	1670-01-01	Berrâk b. Guraybir, Hufuf'u alarak Benî Hâlid emirliğini kurdu	akademik kaynak karışımı, künyenin kendi notunda belirtilmiş)
 KRONOLOJI_ARABISTAN	1691-01-01	Muhammed b. Berrâk, Necid'e akınlarını sürdürdü	gün teyitsiz]
 KRONOLOJI_ARABISTAN	1744-01-01	Muhammed b. Abdülvehhâb'ın Dir'iye'ye sığınması — Suûdîlerle husumet başladı	devletler.js `benihalid` künyesi
 KRONOLOJI_ARABISTAN	1744-01-01	Muhammed b. Abdülvehhâb'ın Dir'iye'ye sığınması — Suûdîlerle husumet başladı	aynı olay devletler.js `suud-birinci` künyesinde de kurucu olay olarak kayıtlı (dunya değeri için çapraz bakılabilir, ay
 KRONOLOJI_ARABISTAN	1752-01-01	Süleyman el-Hamîdî tahttan indirildi — iç çekişmeler başladı	gün teyitsiz]
-KRONOLOJI_ARABISTAN	1795-01-01	Abdülazîz b. Suûd, Lahsa'yı alıp emirliği ilk kez tasfiye etti	devletler.js `benihalid` künyesi: '1795: Abdülazîz b. Suûd, Lahsa'yı ele geçirip emirliği ilk kez tasfiye etti.'
-KRONOLOJI_ARABISTAN	1818-01-01	İbrâhim Paşa'nın Vehhâbî seferinin ardından emirlik geçici olarak yeniden kuruldu	devletler.js `benihalid` künyesi: '1818: İbrâhim Paşa'nın Vehhâbîleri yenmesi üzerine Mâcid ve Muhammed kardeşler Lahsa'
-KRONOLOJI_ARABISTAN	1830-01-01	Mâcid el-Ureyyir'in ölümü — emirlik kesin olarak sona erdi	devletler.js `benihalid` künyesi: '1830: Mâcid el-Ureyyir Aklâ savaşında öldü
 KRONOLOJI_ATINA_DUKALIGI	1204-01-01	Otto de la Roche'un Atina beyi olması — dukalığın kuruluşu	gün bilinmiyor
 KRONOLOJI_ATINA_DUKALIGI	1208-01-01	Partenon'un Latin katedraline çevrilmesi	gün bilinmiyor
 KRONOLOJI_ATINA_DUKALIGI	1258-05-01	Karydi Dağı Savaşı — Atina'nın Ahaya'ya karşı zaferi	gün yaklaşıktır
@@ -479,7 +475,6 @@ KRONOLOJI_COK_1923_1945	1925-03-27	İmam Yahyâ Hudeyde'yi ele geçirdi	gezi-ara
 KRONOLOJI_COK_1923_1945	1925-02-13	Şeyh Said isyanı başladı	"Şeyh Said geri çekildiyse de 15 Nisan’da Muş ile Varto arasındaki Çarınçur köyünde yakalandı."
 KRONOLOJI_COK_1923_1945	1925-12-05	Medine Suudiler'e teslim oldu	aynı serinin Chronology eki s. 6: 6 Aralık
 KRONOLOJI_COK_1923_1945	1925-12-05	Medine Suudiler'e teslim oldu	gezi-arap4 30.12.2026
-KRONOLOJI_COK_1923_1945	1925-12-22	Cidde'nin teslimiyle Hicaz Krallığı sona erdi	"Bu zaferlerden sonra 10 Ocak 1926’da Hicaz kralı ilân edildi."
 KRONOLOJI_COK_1923_1945	1926-05-12	Mayıs Darbesi: Piłsudski yönetimi ele geçirdi	historycentral.com (destekleyici): "His army entered the city on May 12, 1926"
 KRONOLOJI_COK_1923_1945	1926-11-19	Balfour Raporu: dominyonlar Britanya ile eşit statülü özerk topluluklar sayıldı	rapor 1926 konferansında tümüyle kabul edildi (özet)
 KRONOLOJI_COK_1923_1945	1928-07-17	Seçilmiş devlet başkanı Obregón suikastle öldürüldü	göreve başlamadan suikast (özet)
@@ -865,13 +860,14 @@ KRONOLOJI_COK_FRANSA_B	1622-10-18	Montpellier Barışı — Nantes Fermanı onay
 KRONOLOJI_COK_FRANSA_B	1630-11-10	Günler Günü (Journée des Dupes) — Kraliçe anne Richelieu'nün azlini istedi	«la Reine-mère … chassa Mme de Combalet, la nièce chérie de Richelieu, et réclama le renvoi du Ministre»
 KRONOLOJI_COK_FRANSA_B	1658-06-14	Dunes Muharebesi — Turenne İspanyolları ve Condé'yi yendi	the city surrendered a fortnight later and … was handed over to England as agreed»
 KRONOLOJI_COK_FRANSA_B	1743-06-27	Dettingen — Fransız ordusu II. George'un müttefik ordusuna yenildi	leur indécision seule préserva la France d'une invasion.»
+KRONOLOJI_COK_FRANSA_B	1743-06-27	Dettingen — Fransız ordusu II. George'un müttefik ordusuna yenildi	«the last time a reigning British monarch personally led his troops in battle»
+KRONOLOJI_COK_FRANSA_B	1743-06-27	Dettingen — Fransız ordusu II. George'un müttefik ordusuna yenildi	«an allied triumph»
 KRONOLOJI_COK_FRANSA_B	1800-06-14	Marengo — sabah yenilgi sanılan muharebe öğleden sonra Desaix'nin gelişiyle kazanıldı	yazar adı OCR'da okunamadı): «Le 14 juin 1800, au matin, les Autrichiens sortent d'Alexandrie et attaquent l'avant-garde
 KRONOLOJI_COK_FRANSA_B	1800-06-14	Marengo — sabah yenilgi sanılan muharebe öğleden sonra Desaix'nin gelişiyle kazanıldı	bölüm başlığı «Défaite de Marengo … victoire de Marengo»
 KRONOLOJI_COK_FRANSA_B	1807-06-14	Friedland — Napoléon Bennigsen'i yendi, Tilsit yolu açıldı	yazar adı OCR'da okunamadı): «Lannes, à Friedland, avec 25 000 hommes seulement, lui barra la route … C'était l'annivers
 KRONOLOJI_COK_FRANSA_B	1809-07-05	Wagram — Napoléon Arşidük Charles'ı yendi, ama zafer yarım kaldı	yazar adı OCR'da okunamadı): «la bataille se livra enfin dans la plaine du Marchfeld, entre le Danube et les hauteurs de
 KRONOLOJI_COK_FRANSA_C	1815-03-01	Napolyon Golfe-Juan'da karaya çıktı; Yüz Gün başladı	okundu): «Having landed in the Bay of Jouan on the 1st of March»
 KRONOLOJI_COK_FRANSA_C	1815-03-20	Napolyon Tuileries Sarayı'na yeniden girdi (Restorasyon kesintiye uğradı)	okundu): «on the 20th Napoleon re-entered the Tuileries in triumph»
-KRONOLOJI_COK_FRANSA_C	1815-11-20	Yüz Gün sonrası Paris barışı imzalandı	okundu): «the treaty of peace of November 20th»
 KRONOLOJI_COK_FRANSA_C	1830-06-14	Fransız donanması ve yeni kuvvet Bourmont komutasında Cezayir'e gönderildi	okundu): «14 Haziran 1830 tarihinde Cezayir'e»
 KRONOLOJI_COK_FRANSA_C	1832-11-22	Abdülkâdir el-Cezâirî «emîrü'l-mü'minîn» unvanını aldı	okundu): «22/11/1832'de emîrü'l-mü'minîn unvanını aldı»
 KRONOLOJI_COK_FRANSA_C	1837-10-13	Fransızlar Kostantîne'yi (Konstantin) ele geçirdi	okundu): «Kostantîne şehrini ele geçirdiler (13 Ekim 1837)»
@@ -910,9 +906,6 @@ KRONOLOJI_COK_FRANSA_C	1914-09-06	Birinci Marne Muharebesi başladı	okundu), «
 KRONOLOJI_COK_FRANSA_C	1914-09-06	Birinci Marne Muharebesi başladı	taksiler 5 Eylül
 KRONOLOJI_COK_FRANSA_C	1920-01-01	Meysalun (Han Meyselûn): Fransızlar Suriyelileri yendi, Faysal dönemi sona erdi	okundu): «Han Meyselûn'da Fransızlar'ın Suriyeliler'i ağır bir yenilgiye uğratması»
 KRONOLOJI_COK_FRANSA_C	1920-04-25	San Remo Konferansı: Suriye ve Lübnan Fransa mandasına verildi	okundu): «25 Nisan 1920: San Remo Antlaşması»
-KRONOLOJI_COK_FRANSA_C	1920-09-01	General Gouraud Büyük Lübnan'ı (Grand-Liban) kurdu	birincil metin neşri
-KRONOLOJI_COK_FRANSA_C	1920-09-01	General Gouraud Büyük Lübnan'ı (Grand-Liban) kurdu	okundu), «Constitution Libanaise, 1926» zaman çizelgesi: «1er septembre 1920 — Le général Gouraud crée le Grand-Liban»
-KRONOLOJI_COK_FRANSA_C	1920-09-01	General Gouraud Büyük Lübnan'ı (Grand-Liban) kurdu	«arrêté du 31 août forme aussitôt quatre États»
 KRONOLOJI_COK_FRANSA_C	1922-07-24	Milletler Cemiyeti Konseyi Suriye-Lübnan mandasını Fransa'ya verdi	birincil metin neşri
 KRONOLOJI_COK_FRANSA_C	1922-07-24	Milletler Cemiyeti Konseyi Suriye-Lübnan mandasını Fransa'ya verdi	okundu), «Mandat de la SDN, Syrie, Liban, 1922»: «24 juillet 1922»
 KRONOLOJI_COK_FRANSA_C	1923-09-29	Suriye-Lübnan mandası resmen yürürlüğe girdi	birincil metin neşri
@@ -925,9 +918,6 @@ KRONOLOJI_COK_FRANSA_C	1940-07-11	Vichy Anayasal Kararları (Actes constitutionn
 KRONOLOJI_COK_FRANSA_C	1940-07-11	Vichy Anayasal Kararları (Actes constitutionnels n° 1-3): Pétain «Fransız Devleti Başkanı»	okundu), «Actes constitutionnels du Gouvernement de Vichy, 1940-1944»
 KRONOLOJI_COK_FRANSA_C	1940-10-27	De Gaulle Brazzaville Manifestosu: İmparatorluk Savunma Konseyi kuruldu	birincil metin neşri
 KRONOLOJI_COK_FRANSA_C	1940-10-27	De Gaulle Brazzaville Manifestosu: İmparatorluk Savunma Konseyi kuruldu	okundu), «Les gouvernements de la France libre…»: «27 octobre 1940 — Manifeste de Brazzaville… Conseil de défense de l'E
-KRONOLOJI_COK_FRANSA_C	1943-11-22	Lübnan fiilî bağımsızlığını kazandı	birincil metin neşri
-KRONOLOJI_COK_FRANSA_C	1943-11-22	Lübnan fiilî bağımsızlığını kazandı	okundu), «Constitution Libanaise»: «22 novembre 1943 — Indépendance effective
-KRONOLOJI_COK_FRANSA_C	1943-11-22	Lübnan fiilî bağımsızlığını kazandı	les troupes françaises évacuent le territoire en 1946»
 KRONOLOJI_COK_FRANSA_C	1944-08-19	Paris ayaklanması başladı	ansiklopedi, destek düzeyi
 KRONOLOJI_COK_FRANSA_C	1944-08-19	Paris ayaklanması başladı	okundu), «Libération de Paris (19-25 août 1944)»: «une insurrection conduite par les F.T.P. et les F.F.I. éclate le 19 a
 KRONOLOJI_COK_FRANSA_C	1945-09-02	Hô Şi Min Vietnam Demokratik Cumhuriyeti'nin bağımsızlığını ilan etti	birincil metin neşri
@@ -974,8 +964,6 @@ KRONOLOJI_COK_FRANSA_C	1958-10-14	Madagaskar Malgaş Cumhuriyeti'ni ilan etti (T
 KRONOLOJI_COK_FRANSA_C	1958-12-21	De Gaulle seçici kurulca cumhurbaşkanı seçildi	birincil metin neşri
 KRONOLOJI_COK_FRANSA_C	1958-12-21	De Gaulle seçici kurulca cumhurbaşkanı seçildi	okundu), «1958, France, élection président République»
 KRONOLOJI_COK_FRANSA_C	1959-09-16	De Gaulle Cezayir'in kendi kaderini tayin hakkını tanıdı	«Les référendums en France»: «8 Jan 1961 — Self-determination for Algeria»
-KRONOLOJI_COK_FRANSA_C	1960-08-01	Dahomey (Benin) bağımsızlığı ilan edildi	birincil metin neşri
-KRONOLOJI_COK_FRANSA_C	1960-08-01	Dahomey (Benin) bağımsızlığı ilan edildi	okundu), «Indépendance du Dahomey, Bénin, 1er août 1960»
 KRONOLOJI_COK_FRANSA_C	1962-03-18	Évian Anlaşmaları: Cezayir savaşı sona erdi	okundu): «18 Mart 1962: Évian Antlaşması»
 KRONOLOJI_COK_FRANSA_C	1962-03-18	Évian Anlaşmaları: Cezayir savaşı sona erdi	birincil metin neşri
 KRONOLOJI_COK_FRANSA_C	1962-03-18	Évian Anlaşmaları: Cezayir savaşı sona erdi	okundu), «Accords d'Evian»
@@ -1113,7 +1101,6 @@ KRONOLOJI_COK_HOLLANDA	1568-06-05	Egmont ve Hoorn Kontları Brüksel'de idam edi
 KRONOLOJI_COK_HOLLANDA	1574-10-03	Leiden kuşatması kaldırıldı	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1579-01-06	Arras Birliği — Katolik güney eyaletleri İspanya'ya sadık kaldı	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1600-07-02	Nieuwpoort Muharebesi	ikincil kaynak
-KRONOLOJI_COK_HOLLANDA	1678-08-10	Nijmegen Barışı — Fransa–Hollanda Savaşı sona erdi	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1715-11-15	Bariyer Antlaşması — Hollanda güney Alçak Ülkeler'de kale garnizonları kazandı	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1789-10-24	Brabant Devrimi başladı — Avusturya Hollandası'nda ayaklanma	ikincil kaynak, akademik teyit bekler
 KRONOLOJI_COK_HOLLANDA	1831-07-21	I. Leopold Brüksel'de Belçikalıların Kralı olarak yemin etti	ikincil kaynak
@@ -1140,7 +1127,6 @@ KRONOLOJI_COK_HOLLANDA	1567-08-22	Alba Dükü Brüksel'e girdi	ikincil
 KRONOLOJI_COK_HOLLANDA	1576-11-04	İspanyol Öfkesi — Anvers yağmalandı	ikincil
 KRONOLOJI_COK_HOLLANDA	1706-05-23	Ramillies Muharebesi — Marlborough Güney Hollanda'yı aldı	ikincil
 KRONOLOJI_COK_HOLLANDA	1708-07-11	Oudenaarde Muharebesi	ikincil
-KRONOLOJI_COK_HOLLANDA	1709-09-11	Malplaquet Muharebesi	ikincil
 KRONOLOJI_COK_HOLLANDA	1745-05-11	Fontenoy Muharebesi — Fransa Avusturya Hollandası'na girdi	ikincil
 KRONOLOJI_COK_HOLLANDA	1831-08-02	On Gün Seferi — Hollanda Belçika'ya girdi	ikincil
 KRONOLOJI_COK_HOLLANDA	1914-10-16	Yser Muharebesi başladı — Belçika'nın son köşesi	ikincil
@@ -1282,6 +1268,7 @@ KRONOLOJI_COK_ITALYA	1348-01-01	Kara Ölüm Avignon'u vurur	gün kaynakta okunma
 KRONOLOJI_COK_ITALYA	1798-02-15	Roma Cumhuriyeti'nin ilanı — Papa VI. Pius'un sürgünü	15 febbraio cumhuriyet ilanı
 KRONOLOJI_COK_ITALYA	1870-07-18	Papalık Yanılmazlığı dogmasının ilanı	ör. 'Consolidation of Roman Primacy...' makalesi, 'Primacy of the Pope...') — okunan: 18 July 1870
 KRONOLOJI_COK_ITALYA	1480-08-11	Otranto'nun Osmanlı çıkarmasıyla işgali	ölü sayısının abartıldığı kaydedilir
+KRONOLOJI_COK_ITALYA	1480-08-11	Otranto'nun Osmanlı çıkarmasıyla işgali	1481'de geri alındı
 KRONOLOJI_COK_ITALYA	1734-05-25	Bitonto Muharebesi — Bourbon Napoli Krallığı'nın kuruluşu	gün teyitsiz]
 KRONOLOJI_COK_ITALYA	1734-05-25	Bitonto Muharebesi — Bourbon Napoli Krallığı'nın kuruluşu	gün değiştirilmedi arandı, gün bulunamadı
 KRONOLOJI_COK_ITALYA	1806-03-30	Joseph Bonaparte Napoli kralı oldu	atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]
@@ -1322,7 +1309,6 @@ KRONOLOJI_COK_ITALYA	1814-05-01	Habsburg-Lorraine restorasyonu	m-991007 ve yerle
 KRONOLOJI_COK_ITALYA	1865-02-03	Floransa'nın İtalya Krallığı'nın geçici başkenti olması	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_COK_ITALYA	1348-01-01	Kara Ölüm'ün Siena'yı vurması — katedral genişletme projesinin terki	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_COK_ITALYA	1240-01-01	Este ailesinin Ferrara'da beyliğini kurması	gün teyitsiz]
-KRONOLOJI_COK_ITALYA	1516-01-01	Ariosto'nun 'Çılgın Orlando'yu yayımlaması	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_COK_ITALYA	1416-02-19	Savoya'nın dükalığa yükseltilmesi	19 Şubat okunmuş kaynakta yok) [yalnız yıl teyitli
 KRONOLOJI_COK_ITALYA	1416-02-19	Savoya'nın dükalığa yükseltilmesi	gün teyitsiz]
 KRONOLOJI_COK_ITALYA	1416-02-19	Savoya'nın dükalığa yükseltilmesi	19 Şubat okunan metinde yok
@@ -1347,7 +1333,6 @@ KRONOLOJI_COK_ITALYA	1882-05-20	Üçlü İttifak'ın imzalanması	ayrıca The Ba
 KRONOLOJI_COK_ITALYA	1908-12-28	Messina Depremi	kitap gövdesi açılamadı)
 KRONOLOJI_COK_ITALYA	1911-09-29	Trablusgarp Savaşı'nın ilanı	hassasiyet: GÜN. Daha önce kaydedilen "1 Eylül 1911" çelişkisi YANLIŞ SLUG'dan doğmuştu (`trablusgarp` = yer maddesi, sa
 KRONOLOJI_COK_ITALYA	1911-09-29	Trablusgarp Savaşı'nın ilanı	doğru maddenin gövdesi atlasla ÇELİŞMİYOR, çelişki KAPANDI
-KRONOLOJI_COK_ITALYA	1919-09-12	D'Annunzio'nun Fiume'yi işgali	kitap gövdesi açılamadı)
 KRONOLOJI_COK_ITALYA	1494-01-01	Luca Pacioli'nin çift girişli muhasebeyi kodifiye etmesi (Milano bağlantısı)	kitap gövdesi açılamadı)
 KRONOLOJI_COK_ITALYA	1508-01-01	Raphael'in Vatikan Odaları'nı (Stanze) çalışmaya başlaması	kitap gövdesi açılamadı)
 KRONOLOJI_COK_ITALYA	1550-01-01	Vasari'nin 'Sanatçıların Hayatları'nı yayımlaması	kitap gövdesi açılamadı)
@@ -1499,10 +1484,6 @@ KRONOLOJI_COK_MS1_1000_ORTADOGU	0963-01-01	Ebû Ca‘fer Ahmed öldürüldü; o�
 KRONOLOJI_COK_MS1_1000_ORTADOGU	0979-07-29	Ebû Tağlib Gazanfer Remle'de yenilip öldü: Hamdânîler'in Cezîre ve Musul'daki hâkimiyeti fiilen sona erdi	onun ölümüyle de Hamdânîler’in el-Cezîre ve Musul’daki hâkimiyetleri fiilen sona erdi."
 KRONOLOJI_COK_OKYANUSYA	1898-12-01	Hollanda Batı Yeni Gine'de Fakfak'ta resmî idareyi kurdu	metin, atlasın yerleşim kaydındaki alıntıdan alındı, ayrıca açılmadı).
 KRONOLOJI_COK_OKYANUSYA	1902-02-12	Hollanda Güney Yeni Gine'de Merauke karakolunu kurdu	içerik, atlasın yerleşim kaydındaki özetten alındı, ayrıca açılmadı).
-KRONOLOJI_COK_OKYANUSYA	1769-10-09	James Cook Poverty Bay'e (Gisborne) çıktı — Yeni Zelanda'da Avrupalıların ilk karaya çıkışı Cook ile	ilgili girdi AÇILIP okundu. Girdi: «MONDAY, 9th October ... P.M. stood into the Bay and Anchored ... After this I went a
-KRONOLOJI_COK_OKYANUSYA	1769-10-09	James Cook Poverty Bay'e (Gisborne) çıktı — Yeni Zelanda'da Avrupalıların ilk karaya çıkışı Cook ile	kara 7 Ekim'de görülmüştü. Doğrulayan ikinci kaynak: DOC (Yeni Zelanda Koruma Dairesi), Puhi Kai Iti / Cook Landing Rese
-KRONOLOJI_COK_OKYANUSYA	1770-04-29	Cook Botany Bay'e (Kurnell) çıktı — Avustralya'nın doğu kıyısında İngiliz teması	ilgili girdi AÇILIP okundu. Girdi: «Sunday, 29th. In the P.M. ... stood into the bay and Anchored under the South shore»
-KRONOLOJI_COK_OKYANUSYA	1770-04-29	Cook Botany Bay'e (Kurnell) çıktı — Avustralya'nın doğu kıyısında İngiliz teması	19 Nisan'da kıyının görülmesi de aynı defterde («THURSDAY, 19th ... saw land ... Point Hicks»).
 KRONOLOJI_COK_OKYANUSYA	1770-08-22	Cook Possession Island'da doğu Avustralya kıyısını Britanya adına sahiplendi (New South Wales)	ilgili girdi AÇILIP okundu. Girdi: «Wednesday, 22nd ... I now once More hoisted English Colours, and in the Name of His 
 KRONOLOJI_COK_OKYANUSYA	1836-12-28	Güney Avustralya Kolonisi Glenelg'de ilan edildi	«The Proclamation has been read publicly at a ceremony on 28 December each year since». MoAD «Getting it Together» güney
 KRONOLOJI_COK_OKYANUSYA	1851-07-01	Viktorya Kolonisi Yeni Güney Galler'den ayrıldı	yasa 5 Ağustos 1850'de kraliyet onayı aldı.
@@ -1700,7 +1681,6 @@ KRONOLOJI_DOGU_AFRIKA	1579-01-01	Addi Karro Muharebesi — Osmanlı yenilgisi ve
 KRONOLOJI_DOGU_AFRIKA	1672-01-01	Evliya Çelebi'nin Habeş Eyaleti'ni gezmesi	"Özdemir Paşa ve Şeyh Cemâlî camilerinden de bahseder"
 KRONOLOJI_DOGU_AFRIKA	1855-02-11	II. Tewodros'un taç giymesi — Etiyopya'nın yeniden birleşmesi	gün data/devletler.js `habesistan` künyesinden devralındı
 KRONOLOJI_DOGU_AFRIKA	1865-01-01	Masavva ve Sevâkin'in Mısır Hidivi İsmâil Paşa'ya verilmesi	dunya puanı kronoloji_misir.js 1865-01-01 kaydından devralındı
-KRONOLOJI_DOGU_AFRIKA	1896-03-01	Adva Muharebesi — İtalya'nın yenilgisi ve Etiyopya bağımsızlığının korunması	dunya puanı kronoloji_italya.js 1896-03-01 kaydından devralındı (onem 4, dunya 3)
 KRONOLOJI_DOGU_AFRIKA	1902-01-01	Sâdık Müeyyed Paşa'nın elçilik heyeti ve Adisababa'da Osmanlı başşehbenderliği	"Etiyopya'nın batı sınırı çizildi (1902)"
 KRONOLOJI_DOGU_AFRIKA	1906-01-01	İngiltere-Fransa-İtalya üçlü antlaşması: Etiyopya'nın nüfuz bölgelerine ayrılması	"1903'ten itibaren faaliyete geçmiş olan Almanlar da Etiyopya kralı üzerinde nüfuz kurup bazı imtiyazlar elde ettiler"
 KRONOLOJI_DOGU_AFRIKA	1923-09-28	Etiyopya'nın Milletler Cemiyeti'ne girişi	28 Eylül 1923 (Cemiyet Genel Kurulu kabul kararı) standart akademik kaynaktan: Bahru Zewde, A History of Modern Ethiopia
@@ -2448,8 +2428,6 @@ KRONOLOJI_INGILTERE	1409-01-01	Harlech Kalesi İngilizlerce geri alındı; Glynd
 KRONOLOJI_INGILTERE_BIRLESIK	1450-08-12	Cherbourg teslim oldu — Normandiya tümüyle kaybedildi	«no part of France remained under English rule except Guienne, Calais, and the Channel Islands»
 KRONOLOJI_INGILTERE_BIRLESIK	1502-01-01	İngiltere-İskoçya 'Sürekli Barış' Antlaşması	«sealed in 1503 by James's marriage to Henry's eldest daughter Margaret»
 KRONOLOJI_INGILTERE_BIRLESIK	1502-01-01	İngiltere-İskoçya 'Sürekli Barış' Antlaşması	«Negotiated in 1502»
-KRONOLOJI_INGILTERE_BIRLESIK	1743-06-27	Dettingen Savaşı — II. George birliklerini bizzat savaşta yönetti	«the last time a reigning British monarch personally led his troops in battle»
-KRONOLOJI_INGILTERE_BIRLESIK	1743-06-27	Dettingen Savaşı — II. George birliklerini bizzat savaşta yönetti	«an allied triumph»
 KRONOLOJI_INGILTERE_BIRLESIK	1748-10-18	Aachen (Aix-la-Chapelle) Barışı — Britanya Louisbourg'u Fransa'ya geri verdi	«The British handed back Louisbourg in America to France and the French withdrew from the Austrian Netherlands»
 KRONOLOJI_INGILTERE_BIRLESIK2	1513-08-16	Mahmuzlar Savaşı (Thérouanne) — İngiliz-İmparatorluk kuvvetleri Fransız süvarisini bozdu	no. 2198: Thérouanne açlıktan teslim oldu
 KRONOLOJI_INGILTERE_BIRLESIK2	1709-09-11	Malplaquet Savaşı — müttefik 'Pirus zaferi'	müttefikler Mons'u aldı ama kayıplar yüzünden Paris'e yürüyemedi, «a strategic victory for France»
@@ -3546,11 +3524,13 @@ KRONOLOJI_SINIR_AVRUPA_BATI	1918-11-11	Compiègne Ateşkesi — Alsas-Loren'in t
 KRONOLOJI_SINIR_AVRUPA_BATI	1920-07-16	Saint-Germain Antlaşması yürürlüğe girdi — Güney Tirol ve Tarvis’in İtalya’ya geçişi kesinleşti	denetim/KAYNAK-KARAR-3112.tsv)
 KRONOLOJI_SINIR_AVRUPA_BATI	1359-11-13	Pavia üç yıllık direnişten sonra Galeazzo II Visconti'ye teslim oldu	«La città si arrese al Visconti il 13 novembre 1359»
 KRONOLOJI_SINIR_AVRUPA_BATI	1359-11-13	Pavia üç yıllık direnişten sonra Galeazzo II Visconti'ye teslim oldu	«vi costruirono, subito dopo la conquista, un castello»
+KRONOLOJI_SINIR_AVRUPA_BATI	1545-08-16	Parma ve Piacenza Dükalığı kuruldu — Pier Luigi Farnese	atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]
 KRONOLOJI_SINIR_AVRUPA_BATI	1759-01-01	Maria Theresia Bamberg'in Karintiya'daki topraklarını satın aldı — Villach ve Tarvis Avusturya'ya	villach.at «Stadtgeschichte» (Villach belediyesi)
 KRONOLOJI_SINIR_AVRUPA_BATI	1815-06-09	Ren Eyaleti ve Vestfalya Prusya'ya, Valtellina Avusturya'ya, Lucca Bourbon-Parma'ya geçti	dilibri RLB (Ren, 5 Nisan 1815)
 KRONOLOJI_SINIR_AVRUPA_BATI	1799-02-04	Fransız işgali — Lucca Cumhuriyeti'nin sonu	ilk demokratik hükûmet 4 Şubat-17 Temmuz 1799
 KRONOLOJI_SINIR_AVRUPA_BATI	1860-03-22	Toskana ve Emilia halkoylamalarla Sardinya Krallığı'na katıldı	plebisit 11-12 Mart
 KRONOLOJI_SINIR_AVRUPA_BATI	1860-03-22	Toskana ve Emilia halkoylamalarla Sardinya Krallığı'na katıldı	22 Mart görülmedi
+KRONOLOJI_SINIR_AVRUPA_BATI	1860-03-22	Toskana ve Emilia halkoylamalarla Sardinya Krallığı'na katıldı	gün teyitsiz]
 KRONOLOJI_SINIR_AVRUPA_BATI	1591-09-24	Maurits Hulst'u İspanyollardan aldı	okundu): Maurits 19 Eylül'de Hulst önüne geldi, «gelişinden sonraki altıncı günde» şehre girdi ⇒ 24 Eylül (19'u birinci 
 KRONOLOJI_SINIR_AVRUPA_BATI	1591-09-24	Maurits Hulst'u İspanyollardan aldı	sayılmazsa 25)
 KRONOLOJI_SINIR_AVRUPA_BATI	1528-01-01	Utrecht piskoposu Overijssel'i (Twente, Enschede) V. Karl'a devretti	başka kaynaklar 20 Ekim)
@@ -4385,6 +4365,7 @@ KRONOLOJI_SINIR_GUNEY_G8	1600-01-01	Luyi (Lozi) krallığı teşekkül etti	devl
 KRONOLOJI_SINIR_GUNEY_G8	1600-01-01	Menabe Sakalava krallığı kuruldu	devletler.js “sakalava-menabe” künye kronolojisi (kaynak: madagaskar — TDV gövdesi okundu. TDV madagaskar Sakalava'yı ba
 KRONOLOJI_SINIR_GUNEY_G8	1600-01-01	Menabe Sakalava krallığı kuruldu	merkezi Mahabo.)
 KRONOLOJI_SINIR_HALEF_1923_2000	1925-10-31	Meclis Kaçar hanedanını tahttan indirdi, geçici yönetimi Rıza Han'a verdi; Kaçar İran'ı yerini Rıza Han'ın İran'ına bıraktı (Tebriz, Hemedan, Isfahan, Tahran vd.)	«Rızâ Şah Pehlevî» md. 31 Ocak 1924 der
+KRONOLOJI_SINIR_HALEF_1923_2000	1932-09-18	Hicaz ve Necid Krallığı ve ona bağlı bölgeler kraliyet fermanıyla Suudi Arabistan Krallığı adını aldı (Lahsa, Mekke, Medine, Riyad, Hâil vd.)	gün teyitsiz]
 KRONOLOJI_SINIR_HALEF_1923_2000	1936-06-01	Habeşistan toprakları İtalyan Doğu Afrikası'na katıldı (Addis Ababa, Gondar, Harar, Aksum, Adua vd.)	1 Haziran kuruluş günü ikincil kaynaklardan
 KRONOLOJI_SINIR_HALEF_1923_2000	1936-06-01	İtalya'nın Eritre ve Somali sömürgeleri İtalyan Doğu Afrikası'na katıldı (Masavva, Mogadişu, Asmara, Dahlak vd.)	gazzettaufficiale.it, OKUNDU): «I territori dell'Impero d'Etiopia, dell'Eritrea e della Somalia costituiscono l'Africa O
 KRONOLOJI_SINIR_HALEF_1923_2000	1936-06-01	İtalya'nın Eritre ve Somali sömürgeleri İtalyan Doğu Afrikası'na katıldı (Masavva, Mogadişu, Asmara, Dahlak vd.)	eritre-somali-3012 30.12.2026
@@ -4397,6 +4378,9 @@ KRONOLOJI_SINIR_HALEF_1923_2000	1940-09-07	Craiova Antlaşması ile Romanya Gün
 KRONOLOJI_SINIR_HALEF_1923_2000	1941-02-25	İngiliz kuvvetleri Mogadişu'yu aldı; Güney Somali (Mogadişu, Merka, Baydoa vd.) İngiliz askerî idaresine girdi	eritre-somali-3012 30.12.2026
 KRONOLOJI_SINIR_HALEF_1923_2000	1941-02-25	İngiliz birlikleri Cuba vadisini ve Somali'nin iç kesimini aldı (Kısmâyû, Bardere, Baydoa, Luuk, Galkayo)	eritre-somali-3012 30.12.2026
 KRONOLOJI_SINIR_HALEF_1923_2000	1941-04-01	İngiliz kuvvetleri Asmara'ya girdi; Eritre İngiliz askerî idaresine geçti (Masavva, Asmara, Keren, Ağordat, Barentu vd.)	eritre-somali-3012 30.12.2026
+KRONOLOJI_SINIR_HALEF_1923_2000	1943-11-22	Lubnan Fransiz mandasindan bagimsizligini kazandi (Trablusşam, Sayda, Ba'lebek, Sur)	birincil metin neşri
+KRONOLOJI_SINIR_HALEF_1923_2000	1943-11-22	Lubnan Fransiz mandasindan bagimsizligini kazandi (Trablusşam, Sayda, Ba'lebek, Sur)	okundu), «Constitution Libanaise»: «22 novembre 1943 — Indépendance effective
+KRONOLOJI_SINIR_HALEF_1923_2000	1943-11-22	Lubnan Fransiz mandasindan bagimsizligini kazandi (Trablusşam, Sayda, Ba'lebek, Sur)	les troupes françaises évacuent le territoire en 1946»
 KRONOLOJI_SINIR_HALEF_1923_2000	1944-03-29	Kızıl Ordu Çernovitz'i geri aldı — Kuzey Bukovina ve Kuzey Besarabya Sovyet idaresine döndü	«Khotyn»: 'In April 1944 it was incorporated into the Ukrainian SSR'
 KRONOLOJI_SINIR_HALEF_1923_2000	1945-06-29	Sovyetler Birliği-Çekoslovakya antlaşmasıyla Karpat Ukraynası (Ungvar, Munkács) SSCB'ye devredildi	okundu): antlaşma 'signed in Moscow on June 29, 1945'
 KRONOLOJI_SINIR_HALEF_1923_2000	1945-06-29	Sovyetler Birliği-Çekoslovakya antlaşmasıyla Karpat Ukraynası (Ungvar, Munkács) SSCB'ye devredildi	metin British and Foreign State Papers cxlv s.1096
@@ -4406,6 +4390,7 @@ KRONOLOJI_SINIR_HALEF_1923_2000	1946-07-15	Surakarta Özel Bölgesi dondurularak
 KRONOLOJI_SINIR_HALEF_1923_2000	1946-07-15	Surakarta Özel Bölgesi dondurularak Surakarta (Solo) Endonezya Cumhuriyeti'nin doğrudan idaresine alındı	aynı yazarın Jurnal Hukum IUS QUIA IUSTUM 20/3 (2013) makalesi okunmadı (403)
 KRONOLOJI_SINIR_HALEF_1923_2000	1946-06-18	Italya Kralligi cumhuriyete donustu: Yargitay referandum sonuclarini kesinlestirdi, Roma ve butun Italya cumhuriyet oldu	dipnot 25: Corte suprema di cassazione, ordinanza 18 giugno 1946, Il Foro Italiano 1944-46, I, coll. 529-537
 KRONOLOJI_SINIR_HALEF_1923_2000	1947-12-15	Saar Anayasasi kabul edildi, Saar Fransa ile ekonomik birlik icinde ozerk protektorat oldu (Saarbrucken)	bpb (Bundeszentrale für politische Bildung), Deutschland Chronik, '15. Dezember 1947' — «politischen Unabhängigkeit des 
+KRONOLOJI_SINIR_HALEF_1923_2000	1948-05-14	Filistin Mandasi sona erdi, Israil Devleti ilan edildi (Kudus bati kesimi, Akka, Yafa)	'the moment of the termination of the Mandate being tonight ... 6th Iyar, 5708 (15th May, 1948)'
 KRONOLOJI_SINIR_HALEF_1923_2000	1949-05-23	Federal Almanya Cumhuriyeti kurulur: Temel Yasa ilan edilir, Batı Almanya'nın Berlin (batı kesimi), Hamburg, Münih, Frankfurt, Köln, Stuttgart vb. Müttefik işgal bölgelerinden yeni devlete geçer	"Mit der Unterzeichnung des Grundgesetzes in Bonn wurde am 23. Mai 1949 die Bundesrepublik Deutschland gegründet."
 KRONOLOJI_SINIR_HALEF_1923_2000	1950-04-01	Somali'nin eski İtalyan sömürgesi İngiliz askerî idaresinden İtalya'nın BM vesayetine geçer; Mogadişu, Merka, Baydoa vb.	eritre-somali-3012 30.12.2026
 KRONOLOJI_SINIR_HALEF_1923_2000	1950-05-02	Fransa, Çandernagor'u (Chandannagar) fiilen Hindistan Cumhuriyeti'ne devretti.	fiilî devir 2 Mayıs 1950, imza 2 Şubat 1951, yürürlük 9 Haziran 1952)
@@ -4414,6 +4399,8 @@ KRONOLOJI_SINIR_HALEF_1923_2000	1952-09-15	Eritre, Etiyopya ile federasyona gire
 KRONOLOJI_SINIR_HALEF_1923_2000	1953-06-18	Mısır krallığı kaldırılır, Cumhuriyet ilan edilir; Kahire, İskenderiye, Süveyş, Asvan vb.	zayıf, yalnız gün için): 'On June 18, Egypt was declared a republic, and the monarchy was abolished'
 KRONOLOJI_SINIR_HALEF_1923_2000	1957-01-01	Saar Protektorası siyasî olarak Federal Almanya'ya katılır; Saarbrücken	bpb, Deutschland Chronik, '1. Januar 1957'
 KRONOLOJI_SINIR_HALEF_1923_2000	1958-04-01	İspanya Cabo Juby (Tarfaya şeridi) bölgesini Fas'a devretti; Angra de Cintra Antlaşması	birincil antlasma metni bulunamadi)
+KRONOLOJI_SINIR_HALEF_1923_2000	1960-08-01	Fransız Dahomeyi (Abomey, Nikki) bağımsız Dahomey Cumhuriyeti oldu	birincil metin neşri
+KRONOLOJI_SINIR_HALEF_1923_2000	1960-08-01	Fransız Dahomeyi (Abomey, Nikki) bağımsız Dahomey Cumhuriyeti oldu	okundu), «Indépendance du Dahomey, Bénin, 1er août 1960»
 KRONOLOJI_SINIR_HALEF_1923_2000	1963-09-16	Kuzey Borneo (Sabah: Kudat, Sandakan, Jesselton) Birleşik Krallık'tan Malezya Federasyonu'na katıldı	'Malaysia Day' [See L.N. 214/63. 16.09.63.])
 KRONOLOJI_SINIR_HALEF_1923_2000	1967-06-05	Alti Gun Savasi: Israil Gazze Seridi'ni ve Han Yunus'u Misir idaresinden aldi	gün yok)
 KRONOLOJI_SINIR_HALEF_1923_2000	1967-06-05	Alti Gun Savasi: Israil Gazze Seridi'ni ve Han Yunus'u Misir idaresinden aldi	tek kaynak)
@@ -4434,7 +4421,6 @@ KRONOLOJI_SINIR_HALEF_1923_2000	1991-12-26	SSCB Yüksek Sovyeti Cumhuriyetler Ko
 KRONOLOJI_SINIR_HALEF_1923_2000	1999-10-25	BMGK 1272 sayılı kararı: Doğu Timor (Dili, Baucau, Suai, Maliana, Oecussi) BM Geçici İdaresi UNTAET'e devredildi	açıldı, okundu)
 KRONOLOJI_SINIR_HALEF_1923_2000	1999-11-12	Rus kuvvetleri Çeçenistan'ın ikinci büyük şehri Gudermes'i aldı	arama özeti, sayfa açılmadı: HTTP 444)
 KRONOLOJI_SINIR_HALEF_1923_2000	1999-11-12	Rus kuvvetleri Çeçenistan'ın ikinci büyük şehri Gudermes'i aldı	gün vermiyor)
-KRONOLOJI_SINIR_HALEF_1923_2000	1957-03-07	İsrail Gazze Şeridi'nden çekildi; sivil işleri geçici olarak BM Acil Durum Gücü (UNEF) üstlendi	bu turda yeniden okunmadı)
 KRONOLOJI_SINIR_HINT_1115B	1290-06-13	Fîrûz Şah Halacî Delhi sultanı ilân edildi: Delhi, Memlûk hanedanından Halacî hanedanına geçti.	okundu 15 Kasım 2026): «Kîlûgari’de Delhi sultanı ilân ettiler (3 Cemâziyelâhir 689 / 13 Haziran 1290)»
 KRONOLOJI_SINIR_HINT_1115B	1320-09-06	Hüsrev Han öldürüldü, Gıyâseddin Tuğluk tahta çıktı: Delhi, Halacî hanedanından Tuğluk hanedanına geçti.	okundu 15 Kasım 2026): «Hüsrev Han’ı öldürterek Gıyâseddin Tuğluk Şah unvanıyla tahta çıktı (6 Eylül 1320)»
 KRONOLOJI_SINIR_HINT_1115B	1414-05-28	Hızır Han Delhi'yi ele geçirdi: Delhi, Tuğluk hanedanından Seyyid hanedanına geçti.	okundu 15 Kasım 2026): «kendini Timurlular’ın vasalı ilân etti (28 Mayıs 1414)»
@@ -4455,6 +4441,8 @@ KRONOLOJI_SINIR_IBERYA3012	1648-08-18	Brezilya'dan gelen Portekiz seferi Luanda'
 KRONOLOJI_SINIR_IBERYA3012	1801-06-06	Badajoz Antlaşması: Olivença İspanya'ya geçti	bu turda okunmadı)
 KRONOLOJI_SINIR_IBERYA_1115C	1926-05-28	Lizbon: askerî darbe I. Cumhuriyet'i sona erdirdi	“the May 28 Movement, as the coup was called”
 KRONOLOJI_SINIR_ITALYA_1115B	1328-09-10	Padova: Cangrande della Scala şehre girdi; Padova Scaligeri hâkimiyetine geçti (Marsilio da Carrara vekil)	birebir alıntı okunmadı) (Marsilio 3 Eylül'de Alman garnizonunu görevden almış, 1 Eylül'de kızı Taddea Mastino'ya nişanl
+KRONOLOJI_SINIR_ITALYA_1115B	1295-01-01	Rimini: Malatesta ailesinin senyörlüğü yerleşti	signoria 1295'e dek süren mücadeleden sonra yerleşti
+KRONOLOJI_SINIR_ITALYA_1115B	1295-01-01	Rimini: Malatesta ailesinin senyörlüğü yerleşti	1355 papalık vikarlığı
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1627-01-01	Saint Kitts Fransız-İngiliz paylaşımı: Fransız sektör Basse-Terre	atlas 1627
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1655-05-20	İngiliz ordusu Jamaika'ya çıktı; Santiago de la Vega teslim oldu	s. 36 dn. — «The treaty was signed on May 17»
 KRONOLOJI_SINIR_KARAYIP_ADALAR	1632-01-01	İngiliz yerleşimi: Antigua ve Montserrat	gün teyitsiz]
@@ -4557,7 +4545,11 @@ KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1920-09-16	Polonya ordusu Lutsk'u ve Rivne
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1378-01-01	Galiçya Macar valilerine verildi: Lvov, Haliç ve Przemyśl	bölge 1387'ye dek Macaristan'da sayılır
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1454-03-06	Prusya'nın krallığa katılma fermanı — On Üç Yıl Savaşı başladı	el-kitabi
 KRONOLOJI_SINIR_LEVANT3012	1920-09-01	Fransız mandası bölündü: Büyük Lübnan ilan edildi, Şam ve Halep ayrı hükûmetler oldu	yalnız ay)
+KRONOLOJI_SINIR_LEVANT3012	1920-09-01	Fransız mandası bölündü: Büyük Lübnan ilan edildi, Şam ve Halep ayrı hükûmetler oldu	birincil metin neşri
+KRONOLOJI_SINIR_LEVANT3012	1920-09-01	Fransız mandası bölündü: Büyük Lübnan ilan edildi, Şam ve Halep ayrı hükûmetler oldu	okundu), «Constitution Libanaise, 1926» zaman çizelgesi: «1er septembre 1920 — Le général Gouraud crée le Grand-Liban»
+KRONOLOJI_SINIR_LEVANT3012	1920-09-01	Fransız mandası bölündü: Büyük Lübnan ilan edildi, Şam ve Halep ayrı hükûmetler oldu	«arrêté du 31 août forme aussitôt quatre États»
 KRONOLOJI_SINIR_LEVANT3012	1925-01-01	Şam ve Halep devletleri birleşti: Suriye Devleti	gün: 5.12.1924 tarihli 2980 sayılı karar, yürürlük 1.1.1925 (Yamaç dn. 15, künye sam-devleti)
+KRONOLOJI_SINIR_LEVANT3012	1925-01-01	Şam ve Halep devletleri birleşti: Suriye Devleti	1924/1925 farkı beyanlı)
 KRONOLOJI_SINIR_LEVANT3012	1746-01-01	Zâhir el-Ömer Akkâ'yı nüfuzu altına aldı	önbellek 29.09.2026): «1746’da onun Akkâ’yı nüfuzu altına aldığına dair bilgiler vardır» … «kendisinden Akkâ mültezimi d
 KRONOLOJI_SINIR_MADDESIZ3012	1298-01-01	Mayorka Krallığı, Aragon'a vasal olma şartıyla II. Jaume'ye geri verildi	okundu: «el regne de Mallorca fou tornat a Jaume II (1298), amb la condició de reconèixer-se feudatari»
 KRONOLOJI_SINIR_MADDESIZ3012	1341-01-01	William Douglas Edinburgh Kalesi'ni İngilizlerden geri aldı	1341'de kralın dönüşü güvenli sayıldı
@@ -4641,6 +4633,7 @@ KRONOLOJI_SINIR_NOKTA2	1898-06-12	Aguinaldo Kawit'te Filipinler'in bağımsızl�
 KRONOLOJI_SINIR_NOKTA2	1898-06-12	Aguinaldo Kawit'te Filipinler'in bağımsızlığını ilan etti	ham okunmadı)
 KRONOLOJI_SINIR_NOKTA3	1276-11-21	Viyana Baris'i ile Bohemya Krali II. Ottokar Avusturya'yi birakti; Wiener Neustadt Avusturya Dukaligi'nden Kutsal Roma / Almanya'ya (Kral I. Rudolf) gecti.	gun: Almanca kaynak ozeti, dogrudan sayfa cekimiyle dogrulanmadi
 KRONOLOJI_SINIR_NOKTA3	1840-11-19	Taberiye Osmanlı idaresine döndü	gezi-arap6 30.12.2026
+KRONOLOJI_SINIR_OKYANUSYA	1884-11-06	Ingiltere, Yeni Gine'nin guney kiyisinda himaye ilan etti	gün: Lyne 1885)
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1109-07-12	Haçlılar Trablusşam'ı aldı; Trablus Haçlı Kontluğu kuruldu	fiilî yönetici Trablus kontu olduğundan trablus-kontlugu kullanıldı.
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1145-06-23	Muvahhidler Tilimsân'ı aldı	hicrî 540 ∩ 1145 ilk günü 1145-06-23 (tabular takvim, ±1-2 gün). Bitiş: 'Muvahhidler’in zayıfladığı bir dönemde Tilimsân
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1152-04-08	Kostantîne (Konstantin) şehri Muvahhidler'in hâkimiyetinde	628 H başı = 1230-11-09 (∩ 1230-31 kesişiminin ilk günü).
@@ -5525,6 +5518,7 @@ KRONOLOJI_SINIR_ORTADOGU	1930-11-20	İdrîsî emirliğinin kıyısı Suûdî ida
 KRONOLOJI_SINIR_ORTADOGU	1930-11-20	İdrîsî emirliğinin kıyısı Suûdî idaresine geçti	gezi-arap4 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1729-01-01	Lahic'teki Abdâlî şeyhi bağımsız oldu, Aden'i aldı	gezi-arap4 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1881-01-01	Kuaytîler Mükellâ'yı aldı	1888'de himaye antlaşması imzaladı (OKUNDU)
+KRONOLOJI_SINIR_ORTADOGU	1881-01-01	Kuaytîler Mükellâ'yı aldı	gün yok)
 KRONOLOJI_SINIR_ORTADOGU	1881-01-01	Kuaytîler Mükellâ'yı aldı	gezi-arap4 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1937-04-01	Aden, İngiliz Taç kolonisi oldu	gezi-arap4 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1648-10-31	Portekizliler Sûr ve Kureyyât kalelerinden çekilmeyi kabul etti	gezi-arap4 30.12.2026
@@ -5556,7 +5550,7 @@ KRONOLOJI_SINIR_ORTADOGU	1849-02-01	Buraymî Suûdîlere geri verildi	gezi-arap4
 KRONOLOJI_SINIR_ORTADOGU	1869-06-18	İmam Azzân Buraymî'yi Suûdîlerden aldı	gezi-arap4 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1875-08-01	Seyyid Fazl Zufâr'a hâkim oldu	gezi-arap4 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1879-04-07	Umman Zufâr'ı yeniden aldı	gezi-arap4 30.12.2026
-KRONOLOJI_SINIR_ORTADOGU	1913-01-01	İç Umman'da imamlık yeniden kuruldu	umman-ic-imamlik künyesi (m-028836: IJMES, «From Theocracy to Monarchy: Inner Oman 1935-1957»
+KRONOLOJI_SINIR_ORTADOGU	1913-01-01	İç Umman'da imamlık yeniden kuruldu	umman-ic-imamlik künyesi (Cambridge IJMES, «From Theocracy to Monarchy: Inner Oman 1935-1957»
 KRONOLOJI_SINIR_ORTADOGU	1913-01-01	İç Umman'da imamlık yeniden kuruldu	bu turda okunmadı)
 KRONOLOJI_SINIR_ORTADOGU	1913-01-01	İç Umman'da imamlık yeniden kuruldu	gezi-arap4 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1536-07-28	Ukbâ savaşı sonrası Vattâsîlerle sınır antlaşması	el-Ufrânî, Nozhet-elhâdi (çev. Houdas, 1889), s. 39-40: Bû Ukbe savaşı 8 Safer 943 Cuma / 28 Temmuz 1536
@@ -5661,6 +5655,8 @@ KRONOLOJI_SINIR_ORTADOGU	1842-06-01	Son Mısır karakolu Kasîm'den çekildi	yı
 KRONOLOJI_SINIR_ORTADOGU	1842-06-01	Son Mısır karakolu Kasîm'den çekildi	gezi-arap4 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1832-09-25	Türkçe Bilmez Mehmed Ağa Hudeyde'yi aldı	gezi-arap4 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1832-10-21	Türkçe Bilmez Zebîd'i, ardından Moha'yı aldı	gezi-arap4 30.12.2026
+KRONOLOJI_SINIR_ORTADOGU	1990-08-02	Irak Kuveyt'i işgal etti	01.01.2027 okundu): «On August 28, Iraq declared that Kuwait had become its nineteenth province.»
+KRONOLOJI_SINIR_ORTADOGU	1991-02-26	Kuveyt'te Irak işgali sona erdi	01.01.2027 okundu): «The land campaign that began on February 24 and lasted four days»
 KRONOLOJI_SINIR_ORTADOGU	1794-01-01	Umman, Bender Abbas ve Hürmüz kıyısını İran'dan kiraladı	yalnız yıl
 KRONOLOJI_SINIR_ORTADOGU	1794-01-01	Umman, Bender Abbas ve Hürmüz kıyısını İran'dan kiraladı	gezi-arap5 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1854-01-01	İran, Umman valisini Bender Abbas'tan çıkardı	yalnız yıl
@@ -5687,11 +5683,11 @@ KRONOLOJI_SINIR_ORTADOGU	1899-11-24	Ümmü Diveykerat: Halîfe Abdullah öldür�
 KRONOLOJI_SINIR_ORTADOGU	1331-01-01	Hürmüz hükümdarı Bahreyn'i aldı	gezi-arap7 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1331-01-01	Hürmüz hükümdarı Bahreyn'i aldı	önceki: The Travels of Pedro Teixeira, with his «Kings of Harmuz» (Hakluyt Society, 1902
 KRONOLOJI_SINIR_ORTADOGU	1331-01-01	Hürmüz hükümdarı Bahreyn'i aldı	gezi-arap6 30.12.2026
+KRONOLOJI_SINIR_ORTADOGU	1511-01-01	Portekizliler Sokotra kalesini yıktı, ada Mahra sultanlarına döndü	gün teyitsiz]
 KRONOLOJI_SINIR_ORTADOGU	1511-01-01	Portekizliler Sokotra kalesini yıktı, ada Mahra sultanlarına döndü	gezi-arap6 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1737-04-01	Nâdir Şah'ın ordusu ilk kez Umman'a çıktı	gezi-arap6 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1840-09-26	Sayda, Sûr ve Hayfa Mısır'ın elinden çıktı	gezi-arap6 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1700-01-01	Zeydîler Hadramut'tan çıkarıldı	gezi-arap6 30.12.2026
-KRONOLOJI_SINIR_ORTADOGU	1524-10-29	Cebrîler Lahsâ'da sona erdi	künye maddesi m-025049
 KRONOLOJI_SINIR_ORTADOGU	1524-10-29	Cebrîler Lahsâ'da sona erdi	gezi-arap6 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1833-05-15	Mısır ordusu Kütahya'dan ayrıldı	gezi-arap7 30.12.2026
 KRONOLOJI_SINIR_ORTADOGU	1833-05-15	Mısır ordusu Kütahya'dan ayrıldı	önceki: bitiş: F. Gencer, «İbrahim Paşa'nın Anadolu'yu İstilası (1832-1833)», Uluslararası Sosyal Araştırmalar Dergisi 9
@@ -7203,7 +7199,6 @@ OLAYLAR_NAPOLYON_ITALYA_1028	1059-01-01	Cosenza Bizans'tan Normanlara geçti: Ap
 OLAYLAR_NAPOLYON_ITALYA_1028	1059-01-01	Reggio Calabria Bizans'tan Normanlara geçti: Apulya ve Calabria Dükalığı	atlas künye apulya-dukaligi f 1059-01-01 — BEYANLI YAKLAŞIKLIK, ikinci kaynak aranıyor
 OLAYLAR_NAPOLYON_ITALYA_1028	1283-01-01	Reggio Calabria Anjou'dan Aragon-Sicilya'ya geçti (III. Pedro Kalabriya'ya çıktı)	gün teyitsiz
 OLAYLAR_NAPOLYON_ITALYA_1028	1302-08-31	Caltabellotta Barışı: Reggio Calabria Aragon-Sicilya'dan Anjou'ya (Napoli) döndü	atlas kronoloji_italya.js 1302-08-31
-OLAYLAR_NAPOLYON_ITALYA_1028	1402-09-03	Gian Galeazzo Visconti öldü: Pisa Milano'dan ayrılıp Gabriele Maria Visconti altında bağımsız kaldı	atlas kronoloji_italya.js:501 (3 Eylül) — BEYANLI: ay teyitli, 3. gün ikincil/atlas
 OLAYLAR_OK106	1571-01-01	Lehistan'ın Dinyeper hattını ileri sürmesi — Kremençuk'un kurulması	gün teyitsiz]
 OLAYLAR_OK106	1616-01-01	Lehistan'ın Yedisan uç hattında Uman'ın belirmesi	2011 güncellemeli): 'It was first mentioned in historical documents in 1616, when it was under Polish rule' (okuma 24.11
 OLAYLAR_OK106	1616-01-01	Lehistan'ın Yedisan uç hattında Uman'ın belirmesi	ikinci bağımsız kaynak (Yu. Mytsyk, Uman kozatska i haidamatska, 2002 — kuruluşu 1609-1616 arasına koyduğu arama özetind

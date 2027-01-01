@@ -6436,7 +6436,7 @@ window.ETIKET_YAMA = {
    "1430-01-01|Bezlü'l-mâ'ûn on dört": [
     "afet-salgin"
    ],
-   "1402-09-03|Gian Galeazzo'nun ölümü": [
+   "1402-09-03|Gian Galeazzo Visconti öldü": [
     "afet-salgin"
    ],
    "1846-11-29|Dede Efendi'nin hac": [
