@@ -1,0 +1,10 @@
+obek	kimlik	tarih	derece	bulgu
+D-1	KRONOLOJI_AKKOYUNLU:1362-01-01:0	1362-01-01	kesin	Madde Pîr Hüseyin Bey'in Erzincan ve Bayburt'u aldığını söylüyor; haritada ikisi de Eretna (veri: eretna 1335-1378, 1362'de kırılma yok). Madde-harita uyumsuz; hangisinin doğru olduğu kaynakla sınanmalı.
+D-1	KRONOLOJI_AKKOYUNLU:1378-01-01:0	1378-01-01	kesin	Madde Erzincan ve Bayburt Eretna'ya geçti diyor; harita tersini gösteriyor (1378-01-01'de eretna -> mutahharten, Erzincan Beyliği). Kaynakla sınanmalı.
+D-1	KRONOLOJI_AKKOYUNLU:1434-01-01:0	1434-01-01	kesin	Madde Erzurum'u Akkoyunlu'nun aldığını söylüyor; haritada Erzurum Karakoyunlu (veri: karakoyunlu 1408-1467, 1434'te kırılma yok).
+D-1	KRONOLOJI_AKKOYUNLU:1473-08-23:0	1473-08-23	kuşku	Şebinkarahisar Osmanlı görünüyor ama Bayburt Akkoyunlu kalıyor (veri: akkoyunlu 1462-1501); madde Fatih'in Bayburt'u aldığını söylüyor (kalıcı olmayan alış olabilir).
+D-1	KRONOLOJI_AKKOYUNLU:1476-01-01:0	1476-01-01	kuşku	Madde Kral Bagrat'ın tâbi kılındığını söylüyor; haritada Gürcistan'da Akkoyunlu tâbiliği gösterilmiyor.
+D-1	KRONOLOJI_AKKOYUNLU:1500-01-01:0	1500-01-01	kuşku	Madde devletin resmen ikiye bölündüğünü (Elvend, Murad) söylüyor; haritada tek AKKOYUNLULAR boyası.
+D-2	KRONOLOJI_ALTINORDA:1437-01-01:0	1437-01-01	kesin	Madde 1437'de Kazan Hanlığı'nın ayrıldığını söylüyor; 1437-01-01 karesinde Kazan Altın Orda (veri: altinorda 1281-1438-01-01, kazan 1438'den). Madde ile kırılma yılı uyumsuz.
+D-2	KRONOLOJI_ARABISTAN:1547-01-01:1	1547-01-01	kesin	Madde Osmanlı'nın Lahsa'yı 1547'de Basra beylerbeyiliğine bağladığını söylüyor; haritada Lahsa boş/boyasız (veri: __BOSLUK__ 1524-10-29..1550-01-01).
+D-2	KRONOLOJI_ATINA_DUKALIGI:1395-01-01:0	1395-01-01	tabanda-duzelmis	1395-01-01 karesinde Atina, Atina Dukalığı boyasında (Venedik değil). e38307f665 verisinde venedik 1395-1402 var; yayındaki koşu 1228 boyası henüz yansıtmıyor.
