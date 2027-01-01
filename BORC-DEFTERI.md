@@ -4711,3 +4711,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-512 (01.01.2027, HAVVA, harita gezisi): m-031170 (Güney Kore, 26 Ekim 1979): Park'tan sonraki yönetimin anlatımı eksik, vekil başkan Choi Kyu-hah geçmiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-513 (01.01.2027, HAVVA, harita gezisi): Sokcho, Yangyang ve Dandong: 1945 sonrası Kore sınırı için yerleşim noktası yok. Nokta eklenmedi.
 - [ ] B-GEZI-HAVVA-3112-514 (01.01.2027, HAVVA, harita gezisi): m-028476 (Tayvan, 1895): Baguashan çarpışmasının kamera yeri Taipei, oysa yer Changhua yakını olmalı; Taichung da 21 Ekim'e dek Formosa Cumhuriyeti'nde kalıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-515 (01.01.2027, HAVVA, harita gezisi): m-018582 (Çin, 1949): Kanton, Amoy, Çongçing ve Çengdu 1 Ekim 1949'da Halk Cumhuriyeti'ne geçiyor; gerçekte haftalar sonra alınmış olmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-516 (01.01.2027, HAVVA, harita gezisi): m-018596 (Tibet, 1950-51): Çamdo 23 Mayıs 1951'de geçiyor; 19 Ekim 1950'de alınmış olmalı, bunun maddesi de yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-517 (01.01.2027, HAVVA, harita gezisi): m-029944 (Japonya, 1947): orta Honşu'da boyasız bir blok var (d-dogu-asya-m02 029 karesi); eski boyadan mı motordan mı geldiği ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-518 (01.01.2027, HAVVA, harita gezisi): Kwangju, Tawang ve Aksai Chin: 1980 ayaklanması ile 1962 Çin-Hint savaşı için yerleşim noktası yok. Nokta eklenmedi.
