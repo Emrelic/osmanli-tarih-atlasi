@@ -451,7 +451,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-kyros-2",
   "baslik": "II. Kyros kimdir?",
   "olay": [
-   "-0549-01-01|Kyros, Medya kralı Astyages'i yendi",
+   "-0549-01-01|Kyros Medya kralı Astyages'i yenip Ekbatana'yı (Hamedan) aldı",
    "-0529-01-01|Kyros öldü; oğlu Kambyses tahta çıktı"
   ],
   "kisa": "Med egemenliğine son verip Pers İmparatorluğu'nu kuran hükümdar.",
@@ -466,7 +466,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-kyros-2",
   "baslik": "II. Kyros nasıl hatırlandı?",
   "olay": [
-   "-0549-01-01|Kyros, Medya kralı Astyages'i yendi",
+   "-0549-01-01|Kyros Medya kralı Astyages'i yenip Ekbatana'yı (Hamedan) aldı",
    "-0529-01-01|Kyros öldü; oğlu Kambyses tahta çıktı"
   ],
   "kisa": "Ksenophon'un tanrısal erdemli kralı ile Herodotos'un tiranlaşan fanisi.",

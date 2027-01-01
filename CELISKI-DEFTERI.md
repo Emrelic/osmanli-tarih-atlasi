@@ -3737,13 +3737,13 @@ m-004098 14 Ekim, m-004094 1 Ekim (ikisi de ay yer tutucusu) · TDV «Karahanlı
 m-006411 metni: kuşatma Nisan 1204'te bitti · silinen m-006390 (kayıttaki dayanak yalnız Britannica): Mart 1204. KARAR: AÇIK; akademik kaynak okunmadı, kalan metin değişmedi.
 
 ## Ç-IKIZ2-0101-1 (Akkâ'nın Haçlılara teslimi, 1 Ocak 2027)
-m-006207, m-006208: TDV «Haçlılar» (kayıttaki alıntı): 11 Temmuz 1191 · m-006209, m-022883: TDV «Selâhaddîn-i Eyyûbî» (kayıttaki atıf): 17 Cemâziyelâhir 587 / 12 Temmuz 1191. KARAR: AÇIK; TDV kendi içinde iki gün veriyor, üçüncü kaynak aranmadı, maddeler birleştirilmedi.
+m-006207, m-006208: TDV «Haçlılar» (kayıttaki alıntı): 11 Temmuz 1191 · m-006209, m-022883: TDV «Selâhaddîn-i Eyyûbî» (kayıttaki atıf): 17 Cemâziyelâhir 587 / 12 Temmuz 1191. KARAR (denetçi, 1 Ocak 2027): maddeler m-006207'de birleşti, gün 11 Temmuz kaldı; 12 Temmuz ic_not_ikiz'de beyanlı. Gün için üçüncü kaynak aranmadı: AÇIK.
 
 ## Ç-IKIZ2-0101-2 (Prizren Arnavut Cemiyeti'nin kuruluşu, 1 Ocak 2027)
 m-016157: TDV «Prizren» (kayıttaki alıntı): 10 Haziran 1878 · m-028099: TDV «Arnavutluk» (kayıttaki atıf): 13 Haziran 1878. KARAR: AÇIK; üçüncü kaynak aranmadı, maddeler birleştirilmedi.
 
 ## Ç-IKIZ2-0101-3 (Uygur Kağanlığı'nın kuruluş yılı, 1 Ocak 2027)
-m-002574: TDV «Türk» (kayıttaki alıntı): 744 · m-002578: TDV «Uygurlar» (kayıttaki alıntı): 745. KARAR: AÇIK; maddeler birleştirilmedi.
+m-002574: TDV «Türk» (kayıttaki alıntı): 744 · m-002578: TDV «Uygurlar» (kayıttaki alıntı): 745. KARAR (denetçi, 1 Ocak 2027): m-002572 ve m-002573 m-002574'te birleşti, yıl 744 kaldı; 745 kağanlığın ilanı olarak metinde. Yıl için üçüncü kaynak aranmadı: AÇIK.
 
 ## Ç-IKIZ2-0101-4 (Hüsrev Şah'ı Gazne'den çıkaran güç, 1 Ocak 2027)
 m-005776: Gurlular; TDV «Gazneliler» (kayıttaki alıntı) yalnız Hüsrev Şah'ın Gazne'yi bırakıp Lahor'a yerleştiğini söyler · m-005768: Oğuzlar; Majumdar (ed.), The Struggle for Empire (1957), kayıttaki alıntı: "driven out of Ghazni by the Ghuzz". KARAR: AÇIK; maddeler birleştirilmedi.

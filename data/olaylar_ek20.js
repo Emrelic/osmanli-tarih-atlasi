@@ -355,16 +355,7 @@ window.OLAYLAR_EK20 = [
   d:"İsyana katılan Karaca Bey Türkmen emirliğinden azledilince bu göreve Ramazan Bey getirildi; Ramazanoğulları Beyliği'nin başlangıcı sayılır. Ramazan Bey öldükten sonra 1354'te emirlik oğluna verildi.",
   ic_not_d:"TDV ramazanogullari (F. Sümer - A. V. Çobanoğlu, c.34 s.442-445): 1352 (753) atama; H.753 = 18.02.1352 – 05.02.1353 (Jülyen, tablo) ∩ 1352 → ilk gün 1352-02-18 (#624); gün kaynakta yok. Kaynak atamayı tarihler, şehirlerin ele geçirilişini değil; Adana haritada 1360 fethinden sonra beyliğe geçer (m-624004, GEZI-BEYLIK-3012).",
   kaynak:"ramazanogullari" },
-{ kimlik:"m-624003","toprak":true,  bolge:3, t:"1321-01-01", gun:"1321 (yörenin anıldığı yıl)", kesinlik:"yil", taraflar:["teke","hamid"],
-  b:"Antalya yöresi Hamîdoğullarının Teke kolunda",
-  tur:"siyaset",
-  onem:2, dunya:1, kapsam:"dis",
-  etiket:["beylik","konu-siyasi","konu-hanedan"],
-  yer:"Antalya, Finike, Kaş, Elmalı",
-  yer_id:"Antalya",
-  d:"Hamîdoğullarının Antalya'yı alan kolu Tekeoğulları adıyla ayrı yönetildi. Kolun kesin başlangıç yılı bilinmiyor: Antalya'nın alınışı 1308 ile 1319 arasına konur, 1321'de yörede Hamîdoğlu Türkmenleri anılır.",
-  ic_not_d:"TDV tekeogullari (S. Kofoğlu, c.40 s.348-350): başlık 1321-1423; 1321 Ebü'l-Fidâ'nın Antalya-Konya arasında Hamîdoğlu Türkmenlerini bildirdiği yıldır, kuruluş olayı değildir; zapt 1308-1319 (719, İstanoz kitabesi) arasında. Atlas geçişi 1321'de gösterir (BEYANLI YAKLAŞIKLIK). Finike, Kaş ve Elmalı TDV'nin bu bölümünde ayrıca tarihlenmez; Antalya ile aynı günde gösterilmeleri de beyanlı yaklaşıklıktır.",
-  kaynak:"tekeogullari" },
+{ kimlik:"m-624003", toprak:true, bolge:3, t:"1321-01-01", gun:"1321 (yörenin anıldığı yıl)", kesinlik:"yil", taraflar:["teke", "hamid"], b:"Antalya yöresi Hamîdoğullarının Teke kolunda", tur:"siyaset", onem:2, dunya:1, kapsam:"dis", etiket:["beylik", "konu-siyasi", "konu-hanedan"], yer:"Antalya, Finike, Kaş, Elmalı", yer_id:"Antalya", d:"Hamîdoğullarının Antalya'yı alan kolu Tekeoğulları adıyla ayrı yönetildi. Kolun kesin başlangıç yılı bilinmiyor: Antalya'nın alınışı 1308 ile 1319 arasına konur, 1321'de yörede Hamîdoğlu Türkmenleri anılır.", ic_not_d:"TDV tekeogullari (S. Kofoğlu, c.40 s.348-350): başlık 1321-1423; 1321 Ebü'l-Fidâ'nın Antalya-Konya arasında Hamîdoğlu Türkmenlerini bildirdiği yıldır, kuruluş olayı değildir; zapt 1308-1319 (719, İstanoz kitabesi) arasında. Atlas geçişi 1321'de gösterir (BEYANLI YAKLAŞIKLIK). Finike, Kaş ve Elmalı TDV'nin bu bölümünde ayrıca tarihlenmez; Antalya ile aynı günde gösterilmeleri de beyanlı yaklaşıklıktır.", kaynak:"tekeogullari", odak_yer:["Antalya"], ic_not_ikiz:"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Antalya yöresi Hamîdoğullarının Teke kolunda (kolun başlangıç yılı kesin değil)» (m-023755, devletler.js, 1321-01-01)" },
 
 // #624: Tarsus'un Memlüklere geçişi (yalnız yıl)
 { kimlik:"m-624004","toprak":true,  bolge:3, t:"1360-07-16", gun:"Ramazan 761 (Temmuz-Ağustos 1360)", kesinlik:"ay", taraflar:["memluk","kilikya-ermeni"], odak_yer:["Adana","Tarsus","Misis (Yakapınar)"],

@@ -275,11 +275,6 @@ window.KRONOLOJI_MACARISTAN = [
 // IV. MÁTYÁS CORVİNUS'UN ALTIN ÇAĞI (1458-1490)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-009794","toprak":false,  t:"1458-01-24", devlet:"macaristan", b:"Hunyadi Mátyás'ın (Mátyás Corvinus) kral seçilmesi", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
-  etiket:["hukumdar","hanedan","konu-siyasi","konu-hanedan"],
-  yer_id:"Aquincum-Óbuda-Pest",
-  d:"Buda'yı çevreleyen buzlu Tuna üzerinde toplanan soylu ve halk kitlesi, on beş yaşındaki Mátyás'ı kral ilan etti; bu, yabancı bir hanedan yerine 'yerli' bir soylu ailenin tahta çıktığı istisnaî bir andı. Otuz iki yıllık saltanatı Macaristan'ı Orta Avrupa'nın en güçlü devletlerinden birine dönüştürecekti.",
-  kaynak:"akademik: Engel (2001), s. 301-303" },
 
 { kimlik:"m-009864","toprak":false,  t:"1464-03-29", devlet:"macaristan", b:"Mátyás'ın Székesfehérvár'da (İstolni Belgrad) taç giymesi", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-hanedan"],

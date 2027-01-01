@@ -76,7 +76,7 @@ window.EKOKUMA_GENEL_G4_1214 = [
 
 { id:"magazin-tarain-1191-samrat-prithviraj-filmi-ve-kronikler", tur:"magazin",
   baslik:"2022 yapımı 'Samrat Prithviraj' filmi Birinci Terâin'i nasıl anlattı? Kroniklerde Muizzüddin esir düşmez",
-  olay:["1191-01-01|Birinci Terâin (Tarain) Savaşı: Gurlu Muizzüddin, Prithivi Raj karşısında yaralanıp geri çekildi"],
+  olay:["1191-01-01|Birinci Tarain: Muizzüddin Çavhan Prithivi Raj'a yenildi"],
   kisa:"Bir Türkçe makale 2022 Hint filmini Fars-İslâm kroniklerinin anlatımıyla karşılaştırır: filmdeki «Muizzüddin esir alınıp bağışlanır» sahnesinin kroniklerde karşılığı yoktur; 1191'de yaralanmış sultan savaşı sürdürüp geri çekilir.",
   metin:"Öntürk'e göre filmde savaşın sebebi sultanın kardeşi Mîr Hüseyin'in bir cariyeyi kaçırıp Prithviraj'a sığınmasıdır, Muizzüddin 1191'de Prithviraj'a esir düşer ve bağışlanır. Tabakât-ı Nâsırî, el-Kâmil, Târîh-i Güzîde, Târîh-i Firişte ve Ravzatü's-Safâ'ya bakan makaleye göre Muizzüddin'in Mîr Hüseyin adlı bir kardeşi yoktur; Cüzcânî, Bedâunî ve Esterâbâdî'ye göre sultan yaralı olduğu hâlde sonuna kadar savaşmış, esir düşmemiştir. Gurlu ordusu ağır yenilmiş, sultan az sayıda askerle Gazne'ye dönmüş, kaçan askerlere ise boyunlarına yem torbası asılıp şehirde dolaştırıldığı anlatılır. Prithviraj'ın ise kaçanları takip etmediği yazılır.",
   kesinlik:"tartismali",

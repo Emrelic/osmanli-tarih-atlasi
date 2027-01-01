@@ -56,19 +56,7 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: murabitlar — 'Dönüşte Merakeş yakınlarında Yûsuf b. Tâşfîn ve kalabalık ordusu tarafından karşılandı (465/1073)'",
   gun:"465 (1072-73) — TDV '1073' verir; gün yok" },
 
-{ kimlik:"m-004837","toprak":true,  t:"1077-01-01", b:"Yûsuf b. Tâşfîn, Mağrib-i Aksâ'nın sahil şehri Tanca'yı ele geçirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Tanca", taraflar:["murabitlar"],
-  yer_id:"Tanca",
-  d:"Merakeş'te hâkimiyetini sağlamlaştıran Yûsuf b. Tâşfîn kuzeye yönelerek Mağrib-i Aksâ'nın önemli liman şehri Tanca'yı aldı. Bu fetih Murâbıtlar'ın Cebelitârık Boğazı'na ulaşmasının ilk adımıydı.",
-  kaynak:"TDV: murabitlar — 'Mağrib-i Aksâ’nın önemli sahil şehri Tanca’yı ele geçirdi (470/1077-78)'",
-  gun:"470 (1077-78) — TDV yıl verir; ilk milâdî yıl yazıldı" },
 
-{ kimlik:"m-004862","toprak":true,  t:"1080-01-01", b:"Murâbıtlar Vecde, Tilimsân ve Vehrân'ı alıp Cezayir şehrine kadar ulaştı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Tilimsân · Vehrân · Cezayir", taraflar:["murabitlar"],
-  yer_id:"Cezayir", odak_yer:["Tilimsan","Oran","Cezayir"],
-  d:"Yûsuf b. Tâşfîn Mağrib-i Evsat'a yönelerek Vecde, Tilimsân ve Vehrân'ı zaptetti ve Cezayir şehrine kadar ilerledi. Cezayir'de yaptırdığı Câmiu'l-kebîr günümüze ulaştı. Murâbıt sınırı böylece doğuda Hammâdî topraklarına dayandı.",
-  kaynak:"TDV: murabitlar — 'Mağrib-i Evsat’a yönelerek Vecde (Vücde), Tilimsân ve Vehrân’ı alıp Cezayir şehrine kadar ulaştı (1080)'",
-  gun:"1080 — TDV yıl verir" },
 
 { kimlik:"m-004904","toprak":true,  t:"1084-01-01", b:"Murâbıtlar Sebte'yi (Ceuta) ele geçirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
   etiket:["toprak-kazanc","konu-askeri"], yer:"Sebte", taraflar:["murabitlar"],
@@ -109,13 +97,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: muvahhidler (MUVAHHİDLER) — 'onun ölümünün (14 Ramazan 524 / 21 Ağustos 1130) ardından Abdülmü’min el-Kûmî tarafından gerçekleştirildi'",
   gun:"14 Ramazan 524 / 21 Ağustos 1130 — GÜN kaynaktan" },
 
-{ kimlik:"m-005805","toprak":true,  t:"1160-01-21", b:"Muvahhidler Mehdiye'yi Normanlar'dan geri aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Mehdiye", taraflar:["muvahhidler"],
-  yer_id:"Mehdiye",
-  d:"Son Zîrî emîri Hasan b. Ali'nin teşvikiyle İfrîkıye'ye yönelen Abdülmü'min el-Kûmî, 1148'den beri Normanlar'ın elinde bulunan Mehdiye'yi geri aldı. Şehre bir Muvahhid valisi yerleştirildi, Hasan b. Ali'nin de Zevîle'de oturmasına izin verildi. Böylece Mağrib-i Aksâ'dan Trablus'a kadar bütün Kuzey Afrika tek devletin elinde birleşti.",
-  kaynak:"TDV: ziriler — '10 Muharrem 555 (21 Ocak 1160) tarihinde Mehdiye geri alınınca şehre bir Muvahhid valisi yerleştirildi'",
-  gun:"10 Muharrem 555 / 21 Ocak 1160 — GÜN kaynaktan",
-  ic_not_t:"Norman tarafı (Sicilya Krallığı) devletler.js'te künye olarak YOK (ölçüldü) — ONCE1281-AVRUPA açarsa taraflara eklenebilir." },
 
 { kimlik:"m-005835","toprak":false,  t:"1163-01-01", b:"Abdülmü'min el-Kûmî'nin yerine oğlu Ebû Ya'kūb Yûsuf geçti", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Merakeş", taraflar:["muvahhidler"],

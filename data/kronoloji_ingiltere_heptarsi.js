@@ -77,11 +77,7 @@ window.KRONOLOJI_INGILTERE_HEPTARSI = [
   kaynak:"Bede, Hist. Eccl. II.14 (Fordham, https://sourcebooks.web.fordham.edu/basis/bede-book2.asp): \"He was baptized at York, on the holy day of Easter, being the 12th of April\"",
   ic_not:"Gün Bede'den (12 Nisan, Paskalya; Jülyen). Yıl 627, Fordham bölüm başlığından (A.D. 627)." },
 
-{ taraflar: ["northumbria", "mercia"], kimlik:"m-038211","toprak":false,  t:"0633-10-12", b:"Hatfield Chase'de Edwin öldü (Cadwallon ve Penda karşısında)", tur:"savas", onem:4, dunya:1, kapsam:"ic",
-  etiket:["askeri","konu-askeri"], yer_id:"",
-  d:"Northumbria kralı Edwin, Gwynedd kralı Cadwallon ve Mercialı Penda'nın birleşik ordusuna karşı Hatfield bataklığında öldü. Northumbria'nın üstünlüğü yıkıldı; Mercia yükselişe geçti.",
-  kaynak:"Bede, Hist. Eccl. II.20 (Fordham): \"Edwin was killed on the 12th of October, in the year of our Lord 633\"; ASC 633 (Ingram, ang07.asp): \"King Edwin was slain by Cadwalla and Penda, on Hatfield moor, on the fourteenth of October\"",
-  ic_not:"ÇELİŞKİ: Bede 12 Ekim, ASC (Ingram) 14 Ekim verir. Bede çağdaşa yakın ve ayrıntılı birincil kaynak olduğundan 12 Ekim alındı; üçüncü bağımsız kaynak okunmadı, hakemli karar verilemedi." },
+{ taraflar:["northumbria", "mercia"], kimlik:"m-038211", toprak:false, t:"0633-10-12", b:"Hatfield Chase'de Edwin öldü (Cadwallon ve Penda karşısında)", tur:"savas", onem:4, dunya:1, kapsam:"ic", etiket:["askeri", "konu-askeri"], yer_id:"", d:"Northumbria kralı Edwin, Gwynedd kralı Cadwallon ve Mercialı Penda'nın birleşik ordusuna karşı Hatfield bataklığında öldü. Northumbria'nın üstünlüğü yıkıldı; Mercia yükselişe geçti.", kaynak:"Bede, Hist. Eccl. II.20 (Fordham): \"Edwin was killed on the 12th of October, in the year of our Lord 633\"; ASC 633 (Ingram, ang07.asp): \"King Edwin was slain by Cadwalla and Penda, on Hatfield moor, on the fourteenth of October\" · Bede, Historia Ecclesiastica II.20", ic_not:"ÇELİŞKİ: Bede 12 Ekim, ASC (Ingram) 14 Ekim verir. Bede çağdaşa yakın ve ayrıntılı birincil kaynak olduğundan 12 Ekim alındı; üçüncü bağımsız kaynak okunmadı, hakemli karar verilemedi.", odak_yer:["Bamburgh"], ic_not_ikiz:"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Hatfield Chase: Cadwallon ve Penda Edwin'i öldürür» (m-020547, devletler.js, 0633-10-12)" },
 
 { taraflar: ["mercia", "northumbria"], kimlik:"m-038215","toprak":false,  t:"0642-08-05", b:"Maserfield Muharebesi: Penda Northumbria Kralı Oswald'ı öldürdü", tur:"savas", onem:4, dunya:1, kapsam:"ic",
   etiket:["askeri","konu-askeri"], yer_id:"",

@@ -56,32 +56,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛丑 → Jülyen 0351-02-17 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0351-02-18; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001344", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; yalnız ay biliniyor; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
-  "t": "0385-07-24",
-  "devlet": "bati-yan",
-  "taraflar": [
-   "onceki-qin",
-   "bati-yan"
-  ],
-  "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong)",
-  "tur": "fetih",
-  "onem": 1,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Chang'an (Xi'an)",
-  "yer_id": "Xi'an (Chang'an)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; ay hassasiyeti; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong).",
-  "kaynak": "Jin shu 112 (苻健載記) · Jin shu 8 · Jin shu 9 — https://zh.wikisource.org/wiki/晉書/卷112 ; Jin shu 9 · Jin shu 116 (姚萇載記) · Zizhi tongjian 106 (資治通鑑/卷106) (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"Temmuz 385 (Jülyen; ay hassasiyeti; gün 24 kaynaktaki ay-günden)", "gun": "Temmuz 385 (günü bilinmiyor)",
-  "kesinlik": "ay",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
- },
+ { "kimlik": "m-001344", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; yalnız ay biliniyor; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»", "toprak": true, "t": "0385-07-24", "devlet": "bati-yan", "taraflar": ["onceki-qin", "bati-yan"], "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong)", "tur": "fetih", "onem": 1, "dunya": 1, "kapsam": "dis", "yer": "Chang'an (Xi'an)", "yer_id": "Xi'an (Chang'an)", "etiket": ["toprak-degisimi", "konu-askeri", "cin-ms317"], "ic_not_ham_d": "Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; ay hassasiyeti; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong).", "kaynak": "Jin shu 112 (苻健載記) · Jin shu 8 · Jin shu 9 — https://zh.wikisource.org/wiki/晉書/卷112 ; Jin shu 9 · Jin shu 116 (姚萇載記) · Zizhi tongjian 106 (資治通鑑/卷106) (standart tarih metinleri, zh.wikisource neşirleri)", "ic_not_ham_gun": "Temmuz 385 (Jülyen; ay hassasiyeti; gün 24 kaynaktaki ay-günden)", "gun": "Temmuz 385 (günü bilinmiyor)", "kesinlik": "ay", "sinir_id": [], "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.", "odak_yer": ["Xi'an (Chang'an)"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Batı Yan (西燕, Murong Chong) başladı» (m-020125, devletler.js, 0385-07-24) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi)" },
  { "kimlik":"m-001346", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Mayıs 386 (Jülyen; yalnız ay biliniyor; gün 15 kaynaktaki ay-günden). Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0386-05-15",
   "devlet": "sonraki-qin",
@@ -770,32 +745,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛巳 → Jülyen 0937-01-11 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0937-01-16; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003703", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Ağustos 946 (Jülyen; yalnız ay biliniyor; gün 30 kaynaktaki ay-günden). Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
-  "t": "0946-08-30",
-  "devlet": "weiwu-li-rengda",
-  "taraflar": [
-   "min-krallik",
-   "weiwu-li-rengda"
-  ],
-  "b": "Hâkimiyet değişimi — Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)",
-  "tur": "fetih",
-  "onem": 1,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Fuzhou",
-  "yer_id": "Fuzhou",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ağustos 946 (Jülyen; ay hassasiyeti; gün 30 kaynaktaki ay-günden). Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou).",
-  "kaynak": "Xin Wudai Shi 68 https://zh.wikisource.org/wiki/新五代史/卷68 ; Xin Wudai Shi 62 (Nan Tang shijia) https://zh.wikisource.org/wiki/新五代史/卷62 ; Xin Wudai Shi 62 (Nan Tang shijia); Xin Wudai Shi 68 (Min shijia); Xin Wudai Shi 67 (Wuyue shijia) (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"Ağustos 946 (Jülyen; ay hassasiyeti; gün 30 kaynaktaki ay-günden)", "gun": "Ağustos 946 (günü bilinmiyor)",
-  "kesinlik": "ay",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
- },
+ { "kimlik": "m-003703", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Ağustos 946 (Jülyen; yalnız ay biliniyor; gün 30 kaynaktaki ay-günden). Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»", "toprak": true, "t": "0946-08-30", "devlet": "weiwu-li-rengda", "taraflar": ["min-krallik", "weiwu-li-rengda"], "b": "Hâkimiyet değişimi — Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou)", "tur": "fetih", "onem": 1, "dunya": 1, "kapsam": "dis", "yer": "Fuzhou", "yer_id": "Fuzhou", "etiket": ["toprak-degisimi", "konu-askeri", "cin-ms317"], "ic_not_ham_d": "Standart tarih metinlerinde tanıklı gün: Ağustos 946 (Jülyen; ay hassasiyeti; gün 30 kaynaktaki ay-günden). Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Fuzhou: Min Krallığı → Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou).", "kaynak": "Xin Wudai Shi 68 https://zh.wikisource.org/wiki/新五代史/卷68 ; Xin Wudai Shi 62 (Nan Tang shijia) https://zh.wikisource.org/wiki/新五代史/卷62 ; Xin Wudai Shi 62 (Nan Tang shijia); Xin Wudai Shi 68 (Min shijia); Xin Wudai Shi 67 (Wuyue shijia) (standart tarih metinleri, zh.wikisource neşirleri)", "ic_not_ham_gun": "Ağustos 946 (Jülyen; ay hassasiyeti; gün 30 kaynaktaki ay-günden)", "gun": "Ağustos 946 (günü bilinmiyor)", "kesinlik": "ay", "sinir_id": [], "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.", "odak_yer": ["Fuzhou"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou) başladı» (m-021417, devletler.js, 0946-08-30) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi)" },
  { "kimlik":"m-003705", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 947. Fuzhou: Weiwu Ordusu Rejimi (威武軍; Li Rengda, Fuzhou) → Wuyue Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0947-01-01",
   "devlet": "wuyue",
@@ -903,33 +853,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲辰 → Jülyen 0951-11-17 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0951-11-22; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003749", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 4 Kasım 952 (Jülyen; ganzhi 丁酉). Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
-  "t": "0952-11-04",
-  "devlet": "hunan-wuping-rejimi",
-  "taraflar": [
-   "guney-tang",
-   "hunan-wuping-rejimi"
-  ],
-  "b": "Hâkimiyet değişimi — Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)",
-  "tur": "fetih",
-  "onem": 1,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Changsha",
-  "yer_id": "Changsha",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "d": "Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng).",
-  "kaynak": "Sima Guang, Zizhi Tongjian 290, zh.wikisource.org/wiki/資治通鑑/卷290 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Sima Guang, Zizhi Tongjian 291, zh.wikisource.org/wiki/資治通鑑/卷291 ; Sima Guang, Zizhi Tongjian 291, zh.wikisource.org/wiki/資治通鑑/卷291 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Song Shi 1 (Taizu ji 1), zh.wikisource.org/wiki/宋史/卷001 (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"4 Kasım 952 (Jülyen; ganzhi 丁酉)", "gun": "4 Kasım 952 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 0952-11-04 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0952-11-09; 1582 öncesi gün Jülyen kalır"
- },
+ { "kimlik": "m-003749", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 4 Kasım 952 (Jülyen; ganzhi 丁酉). Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»", "toprak": true, "t": "0952-11-04", "devlet": "hunan-wuping-rejimi", "taraflar": ["guney-tang", "hunan-wuping-rejimi"], "b": "Hâkimiyet değişimi — Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng)", "tur": "fetih", "onem": 1, "dunya": 1, "kapsam": "dis", "yer": "Changsha", "yer_id": "Changsha", "etiket": ["toprak-degisimi", "konu-askeri", "cin-ms317"], "d": "Changsha: Güney Tang (Nan Tang) Krallığı → Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng).", "kaynak": "Sima Guang, Zizhi Tongjian 290, zh.wikisource.org/wiki/資治通鑑/卷290 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Sima Guang, Zizhi Tongjian 291, zh.wikisource.org/wiki/資治通鑑/卷291 ; Sima Guang, Zizhi Tongjian 291, zh.wikisource.org/wiki/資治通鑑/卷291 ; Ouyang Xiu, Xin Wudai Shi 66 (Chu shijia), zh.wikisource.org/wiki/新五代史/卷66 ; Song Shi 1 (Taizu ji 1), zh.wikisource.org/wiki/宋史/卷001 (standart tarih metinleri, zh.wikisource neşirleri)", "ic_not_ham_gun": "4 Kasım 952 (Jülyen; ganzhi 丁酉)", "gun": "4 Kasım 952 (Jülyen takvimi)", "kesinlik": "gun", "sinir_id": [], "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.", "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 0952-11-04 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0952-11-09; 1582 öncesi gün Jülyen kalır", "odak_yer": ["Changsha"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng) başladı» (m-021455, devletler.js, 0952-11-04) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi)" },
  { "kimlik":"m-003820", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 10 Mart 963 (Jülyen; ganzhi 乙未). Changsha: Hunan Wuping Rejimi (武平軍; Wang Kui – Zhou Xingfeng) → Song Hanedanı (Çin). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0963-03-10",
   "devlet": "song",

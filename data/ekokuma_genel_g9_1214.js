@@ -99,7 +99,7 @@ window.EKOKUMA_GENEL_G9_1214 = [
 { id:"tartisma-kyros-astyages-550-ordu-isyan-etti-mi-herodotos-nabonidus",
   tur:"tartisma",
   baslik:"Kyros Astyages'i nasıl yendi? Herodotos'un Harpagos'u ile Nabonidus Kroniği'nin isyan eden ordusu",
-  olay:["-0549-01-01|Kyros, Medya kralı Astyages'i yendi"],
+  olay:["-0549-01-01|Kyros Medya kralı Astyages'i yenip Ekbatana'yı (Hamedan) aldı"],
   kisa:"Hem Herodotos hem Babil Kroniği, Med ordusunun savaşta Astyages'e ihanet ettiğini anlatır; ama yılı ve kaç savaş yapıldığı kaynaktan kaynağa değişir. Antik Yunan yazarlar bunu Perslerin bağımsızlık savaşı sayar, Babil metinleri iki krallığın güç kavgası gibi gösterir.",
   metin:"Nabonidus Kroniği'ne göre (7. yıl) Astyages Anşan kralı Kyros'a karşı yürüdü, ordusu ona karşı isyan etti ve onu tutup Kyros'a teslim etti; Kyros da Ekbatana'yı alıp ganimeti Anşan'a taşıdı. Herodotos (I. 127) ihanetin elebaşısını Astyages'in akrabası Harpagos yapar ve sebebini, Astyages'in oğlunu acımasızca öldürtmesinin intikamı olarak verir. Sarıkaya'ya göre Sippar Silindiri savaşı göreli kronolojide MÖ 553'e koyar ve üç yıl sürdüğünü gösterir; Pasargadai yakınındaki son savaş MÖ ca. 550/549'a konur. Antik yazarlar bunu Kyros'un bağımsızlık savaşı sayar, Babil metinleri ise iki krallığın güç mücadelesi izlenimi verir.",
   kesinlik:"tartismali",

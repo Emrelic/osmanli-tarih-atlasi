@@ -6013,28 +6013,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "753-754 (yıl); gün yok",
   "kesinlik": "yil"
  },
- { "kimlik":"m-002686","toprak":true,  "odak_yer":["Dali"], 
-  "t": "0757-01-01",
-  "b": "Nanzhao kralı Ko-lo-feng Yukarı Irrawaddy vadisini fethetti (757-763)",
-  "tur": "isgal",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Halin",
-  "taraflar": [
-   "nanzhao",
-   "pyu-sehir-devletleri"
-  ],
-  "d": "Tibet ile müttefik Nanzhao kralı Ko-lo-feng batıyla bağlantı kurmak için 757 ile 763 arasında Yukarı Irrawaddy vadisini fethetti; Pyu başkentinin Prome'den kuzeye, Ha-lin'e taşınıp taşınmadığı belirsizdir.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VI-7: «Between 757 and 763, he conquered the upper Irrawaddy Valley. We may wonder if the capital of the Pyus remained at Prome in this period or if it was not transferred farther north, to Ha-lin»",
-  "gun": "757-763 aralığı; ilk yıl alındı",
-  "kesinlik": "yil",
-  "ic_not": "Hall: Kolofeng (748-79) üst Irrawaddy'yi denetlemek için kale yaptırdı, Pyu'yu 'may have subdued'."
- },
+ { "kimlik": "m-002686", "toprak": true, "odak_yer": ["Dali"], "t": "0757-01-01", "b": "Nanzhao kralı Ko-lo-feng Yukarı Irrawaddy vadisini fethetti (757-763)", "tur": "isgal", "onem": 2, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "yer": "Halin", "taraflar": ["nanzhao", "pyu-sehir-devletleri", "halin"], "d": "Tibet ile müttefik Nanzhao kralı Ko-lo-feng batıyla bağlantı kurmak için 757 ile 763 arasında Yukarı Irrawaddy vadisini fethetti; Pyu başkentinin Prome'den kuzeye, Ha-lin'e taşınıp taşınmadığı belirsizdir.", "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VI-7: «Between 757 and 763, he conquered the upper Irrawaddy Valley. We may wonder if the capital of the Pyus remained at Prome in this period or if it was not transferred farther north, to Ha-lin» · Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968), bölüm 'Burma: Conquest by Nanchao (around 760) and the Decline of Prome' — «Between 757 and 763, he [Ko-lo-feng] conquered the upper Irrawaddy Valley. We may wonder if the capital of the Pyus remained at Prome in this period or if it was not transferred farther north, to Ha-lin, but few facts have been established»", "gun": "757-763 aralığı; ilk yıl alındı", "kesinlik": "yil", "ic_not": "Hall: Kolofeng (748-79) üst Irrawaddy'yi denetlemek için kale yaptırdı, Pyu'yu 'may have subdued'.", "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Nanzhao kralı Ko-lo-feng Yukarı Irrawaddy vadisini fethetti (757-763); Pyu başkentinin Halin'e kaydığı sanılır» (m-039494, devletler.js, 0757-01-01) notu: Kaynak aralık veriyor: 757-763. Orta nokta uydurulmadı, alt uç yazıldı. Halin'in o dönemde Pyu başkenti olup olmadığı Coedès'te soru ('We may wonder'); Hall da 'may have subdued' diyor (künye ic_not). Madde bu yüzden 'Halin bölgesi Nanzhao'nun eline geçti' değil 'Yukarı Irrawaddy fethi' olarak yazıldı. Halin (Shwebo) Yukarı Irrawaddy vadisindedir." },
  { "kimlik":"m-002694","toprak":false,  "odak_yer":["Phan Rang (Panduranga)","Nha Trang (Kauthara)"], 
   "t": "0758-01-01",
   "b": "Çinliler Lin-yi adını bırakıp Huan-wang diyor; Champa'nın ağırlık merkezi güneye (Panduranga/Kauthara) kayıyor",
@@ -8177,27 +8156,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1292 (yıl)",
   "kesinlik": "yil",
   "ic_not": "Yazıtın kendisi pencere sonrası (1292); fetih yılları kaynakta ayrıca verilmez. Suphan Buri/Suphannaphum yerleşim zinciri için bu madde gün/yıl bağlamaz."
- },
- { "kimlik":"m-007384","toprak":true,  "odak_yer":["Chiang Mai"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1262-01-01",
-  "tur": "kurulus",
-  "b": "Mangrai Chiangrai'yi kurdu",
-  "taraflar": [
-   "lan-na"
-  ],
-  "yer": "Chiang Rai",
-  "d": "Coedès: Ngoen Yang (Chiangsaen) prenslerinin sonuncusu 1239 doğumlu Mangrai 1261'de babasının yerine geçti; ertesi yıl başkentini güneye taşıyarak Chiangrai'yi kurdu; 1269'da Chiangkhong'u aldı, 1273'te Mueang Fang'ı kurdu.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-5: «The following year, moving his capital south, he founded Chiangrai» · «he took Chiangkhong in 1269 and founded Miiang Fang in 1273»",
-  "gun": "1262 (yıl)",
-  "kesinlik": "yil",
-  "ic_not": "Coedès 1261 (babanın yerine geçiş) + 'ertesi yıl' → 1262. Lan Na künyesi f=1262 ile aynı yıl."
  },
  { "kimlik":"m-005054","toprak":true,  "odak_yer":["Phayao"], 
   "onem": 2,
@@ -11653,27 +11611,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "onyil",
   "ic_not": "Yıl yok; çeyrek sonu için 1125 temsilî yıl (ONYIL hassasiyeti)."
  },
- { "kimlik":"m-005689","toprak":true,  "odak_yer":["Nadia"], 
-  "t": "1150-01-01",
-  "b": "Sena Vijayasena Doğu Bengal'i fethetti; Varman Bhojavarman devrildi",
-  "tur": "toprak-kayip",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Vikramapura",
-  "taraflar": [
-   "sena",
-   "varman-vanga"
-  ],
-  "d": "Vijayasena 12. yüzyıl ortasında Vikramapura'daki Bhojavarman'ı devirip Doğu Bengal'i fethetti; Deopara, Barrackpore ve Paikore yazıtları onun Gauda, Vanga ve Radha üzerindeki üstünlüğünü gösterir.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Senas of Bengal»: \"About the middle of the twelfth century he overthrew Bhojavarman of Vikramapura and conquered East Bengal.\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Yadavas of Vanga»: \"He or his successor was overthrown by Vijayasena of the Sena dynasty in the middle of the twelfth century\"",
-  "gun": "12. yüzyıl ortası (Majumdar V)",
-  "kesinlik": "onyil",
-  "ic_not": "Majumdar 'Bhojavarman ya da halefi' der; yıl yok, 1150 temsilî yıl."
- },
+ { "kimlik": "m-005689", "toprak": true, "odak_yer": ["Nadia"], "t": "1150-01-01", "b": "Sena Vijayasena Doğu Bengal'i fethetti; Varman Bhojavarman devrildi", "tur": "toprak-kayip", "onem": 4, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi"], "yer": "Vikramapura", "taraflar": ["sena", "varman-vanga"], "d": "Vijayasena 12. yüzyıl ortasında Vikramapura'daki Bhojavarman'ı devirip Doğu Bengal'i fethetti; Deopara, Barrackpore ve Paikore yazıtları onun Gauda, Vanga ve Radha üzerindeki üstünlüğünü gösterir.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Senas of Bengal»: \"About the middle of the twelfth century he overthrew Bhojavarman of Vikramapura and conquered East Bengal.\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Yadavas of Vanga»: \"He or his successor was overthrown by Vijayasena of the Sena dynasty in the middle of the twelfth century\"", "gun": "12. yüzyıl ortası (Majumdar V)", "kesinlik": "onyil", "ic_not": "Majumdar 'Bhojavarman ya da halefi' der; yıl yok, 1150 temsilî yıl.", "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Sena Vijayasena Bhojavarman'ı devirip Doğu Bengal'i aldı» (m-022604, devletler.js, 1150-01-01)" },
  { "kimlik":"m-005727","toprak":false,  "odak_yer":["Malé"], 
   "t": "1153-07-07",
   "b": "Maldiv Budist kralı Şeyh Yûsuf Şemseddin et-Tebrîzî eliyle müslüman oldu",
@@ -11780,26 +11718,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1182 (TDV)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-006205","toprak":false,  "odak_yer":["Multan"], 
-  "t": "1191-01-01",
-  "b": "Birinci Tarain: Muizzüddin Çavhan Prithivi Raj'a yenildi",
-  "tur": "savas",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Tarain",
-  "taraflar": [
-   "gurlu",
-   "cahamana"
-  ],
-  "d": "Muizzüddin'in 1190'da Tabarhinda kalesini almasının ardından Ecmîr hükümdarı Prithivi Raj büyük orduyla kaleyi kuşattı; 1191'de Tarain ovasındaki savaşta Gurlu subayları kaçmaya başlayınca sultan merkezi bizzat yönetti, yaralanıp geri çekildi.",
-  "kaynak": "Iqtidar Husain Siddiqui, «Gurlular», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/gurlular (22.10.2026'da okundu), «Gurlular»: \"1190’da Tabarhinda Kalesi’nin Sultan Muizzüddin tarafından zaptedilmesi üzerine Ecmîr Hükümdarı Prithivi Raj büyük bir orduyla harekete geçti\" | Iqtidar Husain Siddiqui, «Gurlular», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/gurlular (22.10.2026'da okundu), «Gurlular»: \"1191’de Tarain ovasında iki ordu arasında şiddetli bir muharebe oldu.\"",
-  "gun": "1191 (TDV)",
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-006205", "toprak": false, "odak_yer": ["Multan"], "t": "1191-01-01", "b": "Birinci Tarain: Muizzüddin Çavhan Prithivi Raj'a yenildi", "tur": "savas", "onem": 4, "dunya": 3, "kapsam": "dis", "etiket": ["konu-siyasi", "konu-askeri", "askeri", "savas"], "yer": "Tarain · Delhi", "taraflar": ["gurlu", "cahamana"], "d": "Muizzüddin'in 1190'da Tabarhinda kalesini almasının ardından Ecmîr hükümdarı Prithivi Raj büyük orduyla kaleyi kuşattı; 1191'de Tarain ovasındaki savaşta Gurlu subayları kaçmaya başlayınca sultan merkezi bizzat yönetti, yaralanıp geri çekildi; Gazne'ye dönüp ordusunu yeniden düzenledi.", "kaynak": "Iqtidar Husain Siddiqui, «Gurlular», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/gurlular (22.10.2026'da okundu), «Gurlular»: \"1190’da Tabarhinda Kalesi’nin Sultan Muizzüddin tarafından zaptedilmesi üzerine Ecmîr Hükümdarı Prithivi Raj büyük bir orduyla harekete geçti\" | Iqtidar Husain Siddiqui, «Gurlular», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/gurlular (22.10.2026'da okundu), «Gurlular»: \"1191’de Tarain ovasında iki ordu arasında şiddetli bir muharebe oldu.\" · TDV: gurlular (GURLULAR) · (özetten görüldü) https://islamansiklopedisi.org.tr/gurlular — «1191’de Tarain ovasında iki ordu arasında şiddetli bir muharebe oldu. … ancak yaralanarak geri çekilmek zorunda kaldı.» [yalnız yıl teyitli; gün teyitsiz]", "gun": "1191 (TDV)", "kesinlik": "yil", "kisiler": "Muizzüddin Muhammed, Prithivi Raj", "yer_id": "Delhi", "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Muizzüddin'in 1190'da Tabarhinda kalesini almasının ardından Ecmîr hükümdarı Prithivi Raj büyük orduyla kaleyi kuşattı; 1191'de Tarain ovasındaki savaşta Gurlu subayları kaçmaya başlayınca sultan merkezi bizzat yönetti, yaralanıp geri çekildi.» ‖ «Birinci Tarain Savaşı: Muizzüddin Prithivi Raj'a yenildi» (m-006202, kronoloji_cok_once1281_iran.js, 1191-01-01 · 1191 (gün bilinmiyor)) metni: «Tabarhinda Kalesi'nin Gurlular'ca alınması üzerine Ecmîr hükümdarı Prithivi Raj büyük bir orduyla geldi. Tarain ovasındaki savaşta subayları kaçan Muizzüddin yaralanarak geri çekildi.» notu: karşı taraf künyesiz: Ecmîr/Delhi Çavhanları (Prithivi Raj) ‖ «Birinci Terâin (Tarain) Savaşı: Gurlu Muizzüddin, Prithivi Raj karşısında yaralanıp geri çekildi» (m-038443, kronoloji_hindistan.js, 1191-01-01 · 1191 (yalnız yıl biliniyor)) metni: «[Gurlular] Gurlu Sultanı Muizzüddin Muhammed ile Prithivi Raj'ın orduları Tarain ovasında karşılaştı; subayların kaçması üzerine sultan merkezi bizzat yönetti, yaralanarak geri çekilmek zorunda kaldı ve Gazne'ye dönüp ordusunu yeniden düzenledi.» notu: KAMERA ODAĞI (KASA 09.12): atlasta Terâin (Tarain/Taraori) noktası yok; ~150 km güneydeki Delhi (Prithivi Raj'ın merkezi) — BEYANLI YAKLAŞIKLIK. | [01.01.2027: kaynak alanından taşınan çalışma notu] AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://islamansiklopedisi.org.tr/gurlular — «1191’de Tarain ovasında iki ordu arasında şiddetli bir muharebe oldu. … ancak yaralanarak geri çekilmek zorunda kaldı.» [yalnız yıl teyitli; gün teyitsiz]" },
  { "kimlik":"m-006216","toprak":false,  "odak_yer":["Ecmîr"], 
   "t": "1192-01-01",
   "b": "Tarain'den sonra Ranthambhor kolu direnişi sürdürdü",
@@ -14784,29 +14703,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "IV. (X.) yüzyılın sonları (yıl TDV Taşkent'te yok)",
   "kesinlik": "yuzyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: TDV Taşkent yalnız «X. yüzyılın sonlarında» der; Ali Arslan Han'ın ölümü 388 Muharrem sonu (Ocak 998) TDV Karahanlılar, İsfîcâb 990, Siriderya Katvan'a dek 996 anlaşması. 990 (Hârun Buğra'nın İsfîcâb'ı alması) çıpa olarak seçildi; gerçek yıl 990-998 aralığındadır. Yıl TDV'de bulunamadı."
- },
- { "kimlik":"m-004630","toprak":true,  "odak_yer":["Balasagun"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1059-02-17",
-  "b": "Batı Karahanlı Tamgaç Han İbrâhim Şâş'ı Doğu Karahanlılardan aldı",
-  "tur": "savas",
-  "taraflar": [
-   "bati-karahanli",
-   "dogu-karahanli"
-  ],
-  "yer": "Taşkent",
-  "d": "Batı Karahanlıların büyük kağanı Tamgaç Han Böri Tegin İbrâhim Fergana'yı tekrar zaptetti ve Doğu Karahanlıların hâkimiyetindeki Şâş ve bazı yerleri de ele geçirdi; 451 (1059) yılından itibaren Şâş ve Fergana sikkelerinde adı geçer.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Karahanlılar» md., https://islamansiklopedisi.org.tr/karahanlilar: «Bu fırsattan istifade eden Batı Karahanlılar’ın büyük kağanı Tamgaç Han Böri Tegin İbrâhim b. Nasr Fergana’yı tekrar zaptetti, Doğu Karahanlılar’ın hâkimiyetindeki Şâş ve diğer bazı yerleri de ele geçirdi.» · «451 (1059) yılından itibaren Şâş, Îlâk, Tünhas ve Fergana’da basılan sikkelerde onun adı mevcuttur.»",
-  "gun": "451 (1059)",
-  "kesinlik": "yil",
-  "ic_not": "Hicrî 451 başı tabloyla 1059-02-17; yıl hassasiyeti. «Doğu Karahanlıların hâkimiyetindeki Şâş» ifadesi Şâş'ın 1041-1059 arası Doğu'da olduğu anlamına gelir, TDV bu aralığı ayrıca belirtmez (çıkarım, beyanlı).",
-  "ic_not_takvim": "Hicrî 451 başı (tablo) 1059-02-17 (1059-02); TDV mîlâdî 1059 → kesişim ilk günü 1059-02 içinde, yıl hassasiyetiyle 1059-01-01 yazıldı."
  },
  { "kimlik":"m-005574","toprak":true,  "odak_yer":["Nîşâbur"], 
   "onem": 3,
