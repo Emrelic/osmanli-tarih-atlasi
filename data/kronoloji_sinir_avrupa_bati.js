@@ -229,11 +229,11 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Viyana Kongresi Nihaî Senedi'nin LXXX. maddesi Savoya'ya ait bazı komünleri İsviçre'ye katılan Cenevre'ye bırakmıştı. Sardinya ile İsviçre Torino'da bu devri uygulayan antlaşmayı imzaladı ve Cenevre'nin güney sınırını çizdi. Bu hat 1860'ta Savoya'nın Fransa'ya geçmesiyle Fransa–İsviçre sınırı oldu.",
   kaynak:"IBS No. 12 Italy–Switzerland (Viyana md. LXXX) · Historisches Lexikon der Schweiz 'Savoyen' (Torino 1816)" },
 
-{ kimlik:"m-014801","toprak":true,  odak_yer:["Hollanda","Aachen"], t:"1816-06-26", devlet:"hollanda", devletler:["hollanda","almanya"], sinir_id:"dg4-nl-de-belcika-dogu",
+{ kimlik:"m-014801","toprak":true,  odak_yer:["Hollanda","Aachen"], t:"1816-06-26", devlet:"hollanda", devletler:["hollanda","prusya"], sinir_id:"d1816-nl-prusya-limburg",
   b:"Aachen Sınır Antlaşması — Birleşik Hollanda ile Prusya arasındaki sınır ve Tarafsız Moresnet", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
-  etiket:["sinir","antlasma","konu-siyasi","hollanda","almanya"],
-  d:"Birleşik Hollanda Krallığı ile Prusya Aachen'de sınırlarını belirledi. Üzerinde anlaşılamayan Moresnet çevresi iki devletin ortak yönetimine bırakıldı (Tarafsız Moresnet). Bugünkü Hollanda–Almanya sınırının Prusya kesimi bu antlaşmaya dayanır; güneydeki kesim 1839'da Belçika'ya geçti.",
-  kaynak:"IBS No. 31 Germany–Netherlands · IBS No. 7 Belgium–Germany" },
+  etiket:["sinir","antlasma","konu-siyasi","hollanda","prusya"],
+  d:"Birleşik Hollanda Krallığı ile Prusya Aachen'de sınırlarını belirledi. Üzerinde anlaşılamayan Moresnet çevresi iki devletin ortak yönetimine bırakıldı (Tarafsız Moresnet). Antlaşma sınırı Mook yakınına kadar çizdi; kuzeyi 7 Ekim 1816'da Kleve'de belirlendi. Güneydeki kesim 1839'da Belçika'ya geçti.",
+  kaynak:"Kleve Antlaşması, 7 Ekim 1816, giriş ve md. 1 (Staten-Generaal Digitaal, Bijlagen 1816-1817, no. 130) · IBS No. 31 Germany–Netherlands · IBS No. 7 Belgium–Germany" },
 
 { kimlik:"m-014853","toprak":true,  odak_yer:["Paris"], t:"1820-03-28", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","hollanda"], sinir_id:"dg4-nl-fr-kortrijk",
   b:"Kortrijk Sınır Antlaşması — bugünkü Belçika–Fransa sınırı çizildi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
@@ -241,9 +241,9 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   d:"Fransa ile Birleşik Hollanda Krallığı, 1815 Paris Antlaşması'nın belirlediği sınırı Kortrijk'te ayrıntılı olarak çizdi. Belçika 1830'da ayrılınca bu hat Belçika–Fransa sınırı oldu ve küçük düzeltmeler dışında bugüne kadar değişmedi; Lüksemburg ile Fransa arasındaki sınır da aynı antlaşmaya dayanır.",
   kaynak:"L. Milis, De Lage Landen 'Een verdrag met sporen in het landschap' · ACT Lüksemburg 'Limites d'État'" },
 
-{ kimlik:"m-014941","toprak":true,  odak_yer:["Hannover","Hollanda"], t:"1824-07-02", devlet:"hollanda", devletler:["hollanda","almanya"], sinir_id:"d1923-nl-de",
+{ kimlik:"m-014941","toprak":true,  odak_yer:["Hannover","Hollanda"], t:"1824-07-02", devlet:"hollanda", devletler:["hollanda","hannover"], sinir_id:"d1824-nl-hannover",
   b:"Meppen Sınır Antlaşması — Hollanda ile Hannover arasındaki sınır", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
-  etiket:["sinir","antlasma","konu-siyasi","hollanda","almanya"],
+  etiket:["sinir","antlasma","konu-siyasi","hollanda","hannover"],
   d:"Hollanda ile Hannover Krallığı, ortak sınırlarını Meppen'de imzaladıkları antlaşmayla ayrıntılı olarak belirleyip işaretledi. Böylece bugünkü Hollanda–Almanya sınırının kuzey kesimi de delimite edilmiş oldu.",
   kaynak:"IBS No. 31 Germany–Netherlands" },
 

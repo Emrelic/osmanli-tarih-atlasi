@@ -8849,7 +8849,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Leshou, Nantou (Xin’an)",
+  "yer": "Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası",
   "yer_id": "Leshou (Xianxian)",
   "etiket": [
    "toprak-degisimi",
@@ -8874,7 +8874,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Leshou, Nantou (Xin’an)",
+  "yer": "Leshou, Nantou (Xin’an), Yulduz havzası",
   "yer_id": "Leshou (Xianxian)",
   "etiket": [
    "toprak-degisimi",

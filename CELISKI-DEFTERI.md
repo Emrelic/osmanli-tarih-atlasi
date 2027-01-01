@@ -3447,3 +3447,6 @@ Omar Bongo'nun ölümü: D. Ehazouambela, Cahiers d'études africaines 206-207 (
 
 ## Ç-BORC-AFRIKA-METIN-0101-169 (m-943203, 1 Ocak 2027)
 Balša III'ün mirası (1421): TDV «karadag»: Zeta'yı miras olarak Sırp despotuna bıraktı · D. Papović, Radovi ZHP 53/2 (2021), s. 47-67: Despot Stefan'ın vâris atandığına dair kesin dönem kaynağı yok. DURUM: AÇIK (başlık tarafsız yazıldı; iki görüş metinde duruyor).
+
+## Ç-POSTIT3-0101-1 — Amr b. Âs Berka'yı ne zaman aldı (1 Ocak 2027)
+UNESCO General History of Africa III, s. 229-231: 22/643 başı, Recep 22 / Nisan-Mayıs 643'te dönüş · Enciclopedia Italiana «Cirenaica» ve Library of Congress (Libya): 21/642. KARAR: 643 (ayrıntılı ve hicrî yıllı anlatım); yıl düzeyi, 1 Ocak 643 = hicrî 22 ∩ 643. DURUM: AÇIK (ikinci bağımsız 643 tanığı okunmadı).
