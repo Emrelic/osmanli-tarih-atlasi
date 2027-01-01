@@ -379,7 +379,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   ic_not_d:"ayna: kronoloji_cok_fransa.js (t 1839-05-13). Tek kaynak ANOM; ikinci bağımsız akademik kaynak bulunamadı.",
   kaynak:"ANOM (Archives nationales d'outre-mer), coğrafî dizin 'Djidjelli (Algérie)' — 'Ville occupée par le colonel de Salle le 13 mai 1839' · TDV'de müstakil madde YOK (cicel, cicelli); TDV 'cezayir' yalnız 1524 Cicelli'yi anar" },
 
-{ kimlik:"m-015700", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN · TOPLUKURAL-0101: silinen m-015698’deki departman cümlesi geri yazıldı (kaynağı o kaydın: AD06).","toprak":false,  t:"1860-06-14",
+{ kimlik:"m-015700", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN","toprak":false,  t:"1860-06-14",
   k:"siyasi",
   tur:"toprak-kazanc",
   onem:3,
@@ -392,7 +392,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   b:"Savoya ve Nice'in resmen Fransa'ya teslimi",
   gun:"14 Haziran 1860 (Savoya'nın Chambéry'de, Nice kontluğunun Nice'te resmen teslimi). Torino Antlaşması 24 Mart; plebisitler Nice 15-16 Nisan, Savoya 22-23 Nisan 1860.",
   yer:"Chambéry, Thonon, Annemasse, Bourg-Saint-Maurice, Nice",
-  d:"Torino Antlaşması'nın (24 Mart 1860) halkın onayına bağladığı devir, Nisan plebisitlerinde ezici çoğunlukla kabul edildi. 14 Haziran 1860'ta Sardinya ve Fransa komiserleri Chambéry'de Savoya eyaletinin teslim tutanağını imzaladı; Nice'te de aynı gün Sardinya bayrağı indirilip Fransız bayrağı çekildi. Annemasse, Thonon ve Bourg-Saint-Maurice dahil bütün Savoya ile Nice kontluğu Fransa'ya katıldı. Ertesi gün Savoie ve Haute-Savoie departmanları, 23 Haziran'da Alpes-Maritimes kuruldu.",
+  d:"Torino Antlaşması'nın (24 Mart 1860) halkın onayına bağladığı devir, Nisan plebisitlerinde ezici çoğunlukla kabul edildi. 14 Haziran 1860'ta Sardinya ve Fransa komiserleri Chambéry'de Savoya eyaletinin teslim tutanağını imzaladı; Nice'te de aynı gün Sardinya bayrağı indirilip Fransız bayrağı çekildi. Annemasse, Thonon ve Bourg-Saint-Maurice dahil bütün Savoya ile Nice kontluğu Fransa'ya katıldı.",
   devlet:"fransa-cumhuriyet",
   ikiz_cekirdek:"kronoloji_cok_fransa.js",
   ic_not_d:"ayna: kronoloji_cok_fransa.js (t 1860-06-14) ve kronoloji_cok_senkron_0930.js. Arşiv envanterleri arama özetinde görüldü; akademik dayanak önerisi Guichonnet 1982 AÇILMADI; Annemasse/Thonon/Bourg-Saint-Maurice için yerleşim-özgü tanıklık yok, Savoya bütünü kapsamıyla yazıldı.",

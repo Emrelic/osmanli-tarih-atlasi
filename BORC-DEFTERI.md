@@ -6407,7 +6407,7 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 
 ## TOPLUKURAL-0101 (1768 kuralı, antlaşma günü, İran 1914-18, HAVVA tablosu; 1 Ocak 2027, dal duzelt-toplu-kural-0101)
 
-- [ ] B-TOPLUKURAL-0101-1 (bulunamadı): Sicilya 1718-20: Catania, Taormina, Lentini, Agrigento, Gela ve Mazara’nın İspanyollara teslim günü okunmadı; gün Messina iç kalesinindir (29 Eylül 1718). Catania, Taormina, Lentini, Agrigento ve Gela’dan İspanyolların çıkış günü de okunmadı (1 Şubat 1720 yazıldı; Armstrong 1719 sonbaharını, Corbett 1720 başını verir). Palermo, Messina, Trapani ve Siraküza okundu. Treccani’nin kent maddeleri 1718’i anmıyor; «Mazara del Vallo» sayfası boş geldi.
+- [ ] B-TOPLUKURAL-0101-1 (bulunamadı): Sicilya 1718-20: Catania, Taormina, Lentini, Agrigento, Gela ve Mazara’nın İspanyollara teslim günü okunmadı; gün Messina iç kalesinindir (29 Eylül 1718). Çıkış günleri de okunmadı: Catania, Taormina ve Lentini’ye 1 Şubat 1720, Agrigento ve Gela’ya Palermo’nun teslim günü (10 Mayıs 1720) yazıldı. Palermo, Messina, Trapani ve Siraküza okundu. Treccani’nin kent maddeleri 1718’i anmıyor; «Mazara del Vallo» sayfası boş geldi.
 - [ ] B-TOPLUKURAL-0101-2 (denenmedi): Bastia 1553-59: Fransız-Osmanlı alınışından sonra kesintisiz tutulduğu okunmadı; işgal olarak kaldı.
 - [ ] B-TOPLUKURAL-0101-3 (denenmedi): Brugge ve Gent 1300: Fransız ordusunun Flandre’ye giriş günü yazılı; kentlerin teslim günü okunmadı.
 - [ ] B-TOPLUKURAL-0101-4 (denenmedi): Ternate 1606: Halmahera’da yerleşim noktası yok, ada Ternate’nin boyasını alıyor; nokta eklenmeli.
@@ -6449,3 +6449,4 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-TOPLUKURAL-0101-40 (bulunamadı): Îfnî’nin 30 Haziran 1969’daki devir günü: northafricapost.com kapalı (403), sahistory.org.za sayfası günü vermiyor; BOE 134 yalnız üç aylık süreyi yazar.
 - [ ] B-TOPLUKURAL-0101-41 (denenmedi): Urbino: Guidobaldo’nun 1502’deki kısa dönüşünün günleri; Lorenzo de’ Medici’nin 1516’da kente giriş günü (veri 1 Eylül, Dennistoun yatırım için 18 Ağustos der); Francesco Maria’nın 1517’deki geçici dönüşü.
 - [ ] B-TOPLUKURAL-0101-42 (denenmedi): Louisiana: San Ildefonso md. 3’teki koşulların (Parma dükünün krallığı) yerine geldiği ve altı ayın dolduğu gün; sahiplik imza gününe yazılı.
+- [ ] B-TOPLUKURAL-0101-43 (denenmedi): Savoie, Haute-Savoie ve Alpes-Maritimes departmanlarının Haziran 1860’ta kuruluş günleri: yalnız arşiv envanterinin arama özeti görüldü, okunmadı; cümle m-015700’den çıkarıldı.

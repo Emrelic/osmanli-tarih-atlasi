@@ -548,5 +548,15 @@
   "kuba-cumhuriyeti",
   "samos-prensligi",
   "venezuela-genel-kaptanligi"
+ ],
+ "kartlar": [
+  {
+   "id": "p76f-sisam-ozerklik",
+   "dosya": "data/ekokuma_p76f.js",
+   "alanlar": [
+    "kisa",
+    "metin"
+   ]
+  }
  ]
 }
