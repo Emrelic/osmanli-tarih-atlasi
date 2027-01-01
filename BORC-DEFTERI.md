@@ -4853,3 +4853,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-654 (01.01.2027, HAVVA, harita gezisi): m-030277 (Sudan, 1956): kaynağı Vikipedi ve "TDV 'Sudan'". Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-655 (01.01.2027, HAVVA, harita gezisi): m-030303 (Sudan, 1956): Halil hükûmetinin Temmuz 1956'da kurulduğu teyitsiz, madde 1 Ocak'ta duruyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-656 (01.01.2027, HAVVA, harita gezisi): m-018558 (Faroe, 1948): iç özerklik atlasta sahip değişimi sayılıyor; Danimarka'ya bağlılık gösterilmeli mi. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-657 (01.01.2027, HAVVA, harita gezisi): m-027515 (Yeni Meksika ve Kaliforniya, 1846): ABD işgalinin şehir şehir başlangıç günleri okunmalı, veride işgal kaydı yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-658 (01.01.2027, HAVVA, harita gezisi): m-015572 (Gadsden, 1853-1854): imza 30 Aralık 1853, veride Tucson ve Tubac yürürlük günü 30 Haziran 1854'te geçiyor; imza günü teyit edilmeli. Dış kaynak denenmedi.
