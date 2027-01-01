@@ -373,7 +373,7 @@ window.KRONOLOJI_KIRIM = [
 { kimlik:"m-013538","toprak":true,  t:"1739-09-18", b:"Belgrad Antlaşması: Azak Kalesi yıkılacak, çevresi boş ara bölge kalacak", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
   etiket:["diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
   yer_id:"Azak",
-  d:"1711 Prut Antlaşması ile Osmanlı'ya dönen Azak, 1736'da yeniden Rus işgaline uğramıştı. Belgrad Antlaşması'nın 3. maddesine göre kale yıkılacak, arazisi iki devletin de tasarrufundan çıkarılıp aralarında boş bir ara bölge olarak kalacaktı; Taganrog kalesi de yeniden yapılmayacaktı. TDV bunu kalenin yıkılmak şartıyla Rusya'ya terki olarak anlatır. Ruslar Azak'ı 1769'da yeniden aldı.",
+  d:"1711 Prut Antlaşması ile Osmanlı'ya dönen Azak, 1736'da yeniden Rusların eline geçmişti. Belgrad Antlaşması'nın 3. maddesine göre kale yıkılacak, arazisi iki devletin de tasarrufundan çıkarılıp aralarında boş bir ara bölge olarak kalacaktı; Taganrog kalesi de yeniden yapılmayacaktı. TDV bunu kalenin yıkılmak şartıyla Rusya'ya terki olarak anlatır. Ruslar Azak'ı 1769'da yeniden aldı.",
   kaynak:"Ahidnâme md. 3 (Kurtaran, Tarih İncelemeleri Dergisi 29/1, 2014, s. 224) · Engin-Keçeci, HÜEF Dergisi 43/1 (2026) · kirim (TDV)", ic_not_kaynak:"tarih data/kronoloji_habsburg.js:210 ile birebir (aynı gün imzalanan çok taraflı antlaşmalar zinciri)" },
 { kimlik:"m-013547","toprak":false,  t:"1740-01-01", b:"Bahçesaray'da Han Camii'nin inşasına başlandı", tur:"kultur", onem:2, dunya:1, kapsam:"ic",
   etiket:["mimari","din","imar","konu-din","konu-kultur","konu-imar"],
