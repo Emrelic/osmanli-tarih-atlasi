@@ -1698,8 +1698,8 @@
     },
     {
      "yol": "data/d_sinirlar_avrupa_orta.js",
-     "sha": "1a425d37a2a52fc6",
-     "bayt": 477592
+     "sha": "1c5ee91fdb87fa9b",
+     "bayt": 486442
     },
     {
      "yol": "data/d_sinirlar_ortadogu.js",
@@ -1727,7 +1727,7 @@
      "bayt": 28595
     }
    ],
-   "bayt": 2414898
+   "bayt": 2423748
   },
   {
    "paket": "data/paket_29.js",
