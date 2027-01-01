@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1124,
-  "silinen": 518,
-  "kunye": 49
+  "madde": 1152,
+  "silinen": 526,
+  "kunye": 52
  },
  "maddeler": [
   {
@@ -245,6 +245,23 @@
    "eski_b": "Delhi Sultanlığı Dholka'yi Vaghela'dan devraldı — Dholka",
    "b": "Gucerât'ın alınışıyla Dholka Vaghela'dan Delhi Sultanlığı'na geçti",
    "d": "Delhi Sultanlığı'nın Gucerât seferiyle Vaghela hâkimiyeti sona erdi; Dholka, bölgenin merkezi Patan'la birlikte Delhi yönetimine girdi."
+  },
+  {
+   "kimlik": "m-007868",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1300-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Teke(Tio) halkına ait küçük siyasi birimler 14.yy'da birleşip Anziku(Tio) Krallığı'nı oluşturdu; 1600'e gelindiğinde Kongo Krallığı'nın rakibiydi.",
+   "b": "Tio (Teke) krallığı Malebo Havuzu’nun kuzeyindeki yaylalarda kurulmuştu",
+   "d": "Hükümdarı Makoko unvanını taşıyan Tio krallığının kuruluş yılı bilinmiyor. Malebo’nun kuzeyindeki ilk devletlerin XIV. yüzyıldan önce ortaya çıktığı, Tio’nun komşu Kongo krallığından eski olduğu düşünülür. Portekizliler bölgeye geldiklerinde iç kesimde bu krallığı buldular.",
+   "gun": "XIV. yüzyıldan önce"
   },
   {
    "kimlik": "m-007892",
@@ -1519,6 +1536,18 @@
     "GUNEY-ASYA-0101"
    ],
    "d": "Biswa Singha 1515 dolaylarında Karatoya ile Barnadi arasında iktidara yükseldi ve Koch hanedanını kurdu; başkent Chikangram'dan Koch Bihar'a taşındı."
+  },
+  {
+   "kimlik": "m-010574",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1515-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "d": "Aïr bölgesinin merkezi Agadez, Songhay Sultanı Askiya Muhammed tarafından Gao’ya bağlandı. 1532 dolayında Bornu da şehre sefer yapıp boyun eğdirdi."
   },
   {
    "kimlik": "m-010582",
@@ -4587,13 +4616,14 @@
     "yer"
    ],
    "dal": [
-    "AFRIKA2-0101"
+    "AFRIKA2-0101",
+    "AFRIKA3-0101"
    ],
    "eski_t": "1897-01-01",
    "eski_b": "Sidamo krallıklarının Etiyopya'ya katılması",
    "eski_dosya": "data/kronoloji_dogu_afrika.js",
-   "b": "II. Menelik Sidamo’yu Habeşistan’a kattı",
-   "d": "Menelik, Wuchale Antlaşması’ndan (1889) sonraki yıllarda güneye yöneldi. Ateşli silahlardaki üstünlüğüyle Kaffa, Vollayta ve Bale gibi Sidamo’yu da topraklarına kattı.",
+   "b": "II. Menelik Sidamo’yu ve güneydeki küçük krallıkları Habeşistan’a kattı",
+   "d": "Menelik, Wuchale Antlaşması’ndan (1889) sonraki yıllarda güneye yöneldi. Ateşli silahlardaki üstünlüğüyle Kaffa, Vollayta ve Bale gibi Sidamo’yu da topraklarına kattı. Gofa da bu yıllarda imparatorluğa bağlandı. Arba Minç ve Cinka çevresinin geçişi yere özgü kayıtla değil, bölge düzeyinde bilinir.",
    "gun": "12 Şubat 1893’ten önce",
    "yer": "Sidamo"
   },
@@ -5023,6 +5053,21 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "18 Şubat 1916'daki Muş işgali kısa sürdü ve şehir 26 Temmuz'da geri alındı. Şehrin 1 Mayıs 1917'de kesin olarak kurtarıldığı da bildirilir; bu, arada ikinci bir Rus işgali yaşandığını düşündürür, ancak bu işgalin başlangıç günü bilinmiyor."
+  },
+  {
+   "kimlik": "m-017174",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1916-12-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Senûsî ve Tevârik kuvvetleri Agadez'i Fransız işgalinden kurtardı",
+   "b": "Senûsî ve Tevârik kuvvetleri Agadez’deki Fransızlara saldırdı",
+   "d": "Senûsîlerin Büyük Sahra’daki mücadelesi bu dönemde en üst seviyeye çıktı. Senûsî ve Tevârik kuvvetleri Agadez’deki Fransız karakolunu 13 Aralık 1916’dan 3 Mart 1917’ye dek kuşattı, karakol düşmedi. 1 Aralık’ta papaz Charles de Foucauld Tevâriklerce öldürülmüştü."
   },
   {
    "kimlik": "m-017181",
@@ -6646,10 +6691,11 @@
     "d"
    ],
    "dal": [
-    "AFRIKA-METIN-0101"
+    "AFRIKA-METIN-0101",
+    "AFRIKA3-0101"
    ],
    "eski_b": "Fransiz Orta Kongosu (Puent-Nuar, Ouesso, Sibiti) bagimsiz Kongo-Brazzaville oldu",
-   "b": "Fransız Orta Kongosu (Puent-Nuar, Ouesso, Sibiti) bağımsız Kongo-Brazzaville oldu",
+   "b": "Fransız Orta Kongosu (Puent-Nuar, Ouesso, Sibiti, Mbe) bağımsız Kongo-Brazzaville oldu",
    "d": "Kongo Cumhuriyeti (Brazzaville) 15 Ağustos 1960'ta Fransa'dan bağımsız oldu. Bu olayla Loango (Buali), Suanke, İmpfondo, Epena, Ovando ve Cambala (Djambala) (Kongo Cumhuriyeti (Orta Kongo)) Kongo-Brazzaville idaresine geçti."
   },
   {
@@ -9131,6 +9177,27 @@
    "b": "Ferdinand’ın ölümünden bir ay sonra Kurland soyluları Ernst Johann von Biron’u dük seçti."
   },
   {
+   "kimlik": "m-026220",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1742-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_t": "1749-01-01",
+   "eski_b": "Seku'nun kardeşi Famagan öldü; ardından Kong ve Bobo-Dioulasso'da yarı özerk krallıklar belirdi.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Kong’dan ayrılan Vattaralar Bobo-Diulasso çevresinde Gwiriko krallığını kurdu",
+   "d": "Famaghan Vattara, Kong’daki yeğenlerine bağlılığı reddedip Bobo-Diulasso (Sya) çevresinde kendi krallığını kurdu. Ardılı Kere Massa 1742’de başa geçti; Gwiriko, Kong gibi Müslüman Cula tüccarlarına dayanıyordu.",
+   "gun": "en geç 1742",
+   "yer": "Bobo-Diulasso, Kong"
+  },
+  {
    "kimlik": "m-026221",
    "dosya": "data/devletler.js",
    "t": "1749-01-01",
@@ -9156,6 +9223,19 @@
    "eski_t": "1750-07-30",
    "eski_b": "Ratsimilaho'nun kızı Bety, Sainte-Marie (Nosy Boraha) adasını Fransa'ya devretti.",
    "b": "Fransızlar Sainte-Marie (Nosy Boraha) adasını ele geçirdi."
+  },
+  {
+   "kimlik": "m-026241",
+   "dosya": "data/devletler.js",
+   "t": "1751-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Kurucu Karamoko Alfa öldü, yerine kuzeni İbrahima Sori geçip Fûlânî askerî otoritesini pekiştirdi",
+   "b": "Futa Callon’un kurucusu Karamoko Alfa öldü, önderlik ordu komutanı İbrahima Sori’ye geçti"
   },
   {
    "kimlik": "m-026253",
@@ -9743,6 +9823,26 @@
    "gun": "Şubat 1817"
   },
   {
+   "kimlik": "m-027063",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1818-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Fulani âlimi Seku Amadu ve taraftarları Nijer içdeltasında bir din devleti kurup Hamdullahi'yi başşehir yaptı",
+   "eski_dosya": "data/devletler.js",
+   "b": "Seku Ahmedu Mâsînâ devletini kurdu; Mopti ve Cenne çevresi Bambara denetiminden çıktı",
+   "d": "Fulani âlimi Seku Ahmedu ve taraftarları Nijer iç deltasında bir din devleti kurdu. Kısa süre sonra, 1820 dolayında, bugünkü Mopti’nin güneyinde Hamdullahi’yi yeni başşehir olarak inşa ettiler.",
+   "gun": "1818",
+   "yer": "Mopti, Cenne (Djenné), Hamdullahi"
+  },
+  {
    "kimlik": "m-027068",
    "dosya": "data/devletler.js",
    "t": "1818-04-02",
@@ -9819,6 +9919,27 @@
    ],
    "eski_b": "Moultrie Creek Antlaşması: Seminoller orta Florida'da 4 milyon dönümlük bölgeye yerleştirildi (18 Eylül 1823).",
    "b": "Moultrie Creek Antlaşması: Seminoller orta Florida'da 4 milyon akrelik bölgeye yerleştirildi (18 Eylül 1823)."
+  },
+  {
+   "kimlik": "m-027188",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1826-06-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_t": "1826-01-01",
+   "eski_b": "İngilizler HMS Maidstone'un gözdağıyla Niumi hükümdarı Burungai Sonko'ya nehrin kuzey kıyısında bir millik şeridi (Ceded Mile) devrettirdi; Barra Burnu'nda Fort Bullen kuruldu.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Barra kralı, Gambiya’nın kuzey kıyısında bir millik şeridi İngiltere’ye bıraktı",
+   "d": "Barra (Niumi) kralı Brunay ile Sierra Leone vali vekili Kenneth Macaulay arasındaki antlaşma, Cufure (Juffure) dahil nehrin sağ kıyısında içeriye doğru bir coğrafî millik şeridi İngiltere’ye bıraktı. Albreda’daki Fransız ticarethanesinin yeri antlaşmanın dışında tutuldu. Şerit «Ceded Mile» diye anılır.",
+   "gun": "15 Haziran 1826",
+   "yer": "Albreda-Cufure"
   },
   {
    "kimlik": "m-027189",
@@ -9929,6 +10050,19 @@
    "b": "Pavniler Platte Nehri'nin güneyindeki topraklarını ABD'ye bıraktı",
    "d": "Dört Pavni kolunun reisleri 9 Ekim 1833'te Platte üzerindeki Büyük Pavni köyünde antlaşma imzaladı. Nehrin güneyindeki toprak ABD'ye geçti; köylerini kuzey yakaya taşıyacak olan Büyük Pavnilere yıllık ödenek bağlandı.",
    "yer": "Kitkahahki Pavni köyü (Republican Irmağı)"
+  },
+  {
+   "kimlik": "m-027312",
+   "dosya": "data/devletler.js",
+   "t": "1834-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Ngoni akınlarıyla dağıldı",
+   "b": "Zvangendaba’nın Ngonileri son Rozvi hükümdarı Çirisamhuru’yu öldürüp devleti dağıttı"
   },
   {
    "kimlik": "m-027326",
@@ -10173,6 +10307,27 @@
    "yer": "Ponca köyleri (Niobrara ağzı)"
   },
   {
+   "kimlik": "m-027722",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1861-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_t": "1860-01-01",
+   "eski_b": "Adam Kok III, Philippolis'teki topraklarını göçmen Boerlere kaybedince halkıyla birlikte yeni yurt aramak için göç etti.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Adam Kok, Philippolis topraklarını Oranj Hür Devleti’ne sattı",
+   "d": "Philippolis’teki Griqua önderi Adam Kok toprak haklarını Oranj Hür Devleti’ne bıraktı. Halkıyla Nomansland’e göçtü ve orada Doğu Griqualand’i kurdu.",
+   "gun": "1861",
+   "yer": "Philippolis"
+  },
+  {
    "kimlik": "m-027739",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1861-02-08",
@@ -10303,6 +10458,26 @@
    "b": "Mankessim Anayasası yazıldı."
   },
   {
+   "kimlik": "m-027991",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1871-10-27",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Elmas tarlaları Griqualand West adıyla İngiliz toprağı ilân edildi ve Waterboer'in Griqua devleti İngiliz himayesi altına alındı",
+   "eski_dosya": "data/devletler.js",
+   "b": "İngiltere Griqualand West’i ilhak etti, Griquatown’daki Griqua devleti sona erdi",
+   "d": "İngiltere yalnız Waterboer’in ülkesi Griqualand West’i değil, elmas tarlalarının kalanını da 27 Ekim 1871’de topraklarına kattı. Merkezi Griquatown olan batı Griqua devleti böylece bağımsızlığını yitirdi.",
+   "gun": "27 Ekim 1871",
+   "yer": "Griquatown, Kimberley"
+  },
+  {
    "kimlik": "m-028018",
    "dosya": "data/devletler.js",
    "t": "1873-01-01",
@@ -10374,6 +10549,27 @@
    "yer": "Ponca köyleri (Niobrara ağzı), Ponca köyleri (Salt Fork)"
   },
   {
+   "kimlik": "m-028094",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1879-10-11",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_t": "1878-01-01",
+   "eski_b": "Griqualand İngiliz idaresine katıldı",
+   "eski_dosya": "data/devletler.js",
+   "b": "Kokstad ve Doğu Griqualand Kap Kolonisi’ne katıldı",
+   "d": "Umtata ile Umzimkulu arasındaki Nomansland’in Kap Kolonisi’ne bağlanmasına 1876’da izin verildi. Koloni meclisinin 1877 yasasıyla kararlaştırılan ilhak 11 Ekim 1879’da yürürlüğe girdi; merkezi Kokstad olan son Griqua devleti sona erdi.",
+   "gun": "11 Ekim 1879",
+   "yer": "Kokstad"
+  },
+  {
    "kimlik": "m-028114",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1879-01-01",
@@ -10415,6 +10611,39 @@
    "yer": "Kankan"
   },
   {
+   "kimlik": "m-028142",
+   "dosya": "data/devletler.js",
+   "t": "1880-09-10",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Fransız kâşif Brazza, Eylül 1880'de Teke hükümdarı Makoko İloo I ile antlaşma imzaladı; Teke toprakları üzerinde egemenlik görünüşte Fransa'ya devredildi.",
+   "b": "Tio (Teke) hükümdarı Makoko ülkesini Brazza’yla yaptığı antlaşmayla Fransa’ya bıraktı; Mbe çevresindeki yaylalar Fransız alanına girdi"
+  },
+  {
+   "kimlik": "m-028145",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1880-10-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Makoko Brazza ile himaye antlaşması imzaladı",
+   "eski_dosya": "data/devletler.js",
+   "b": "Brazza, Tio hükümdarı Makoko’nun bıraktığı toprağı Fransa adına teslim aldı",
+   "d": "Makoko 10 Eylül 1880’de antlaşmayı imzalamıştı; toprağın teslim alınması 3 Ekim’de Malebo Havuzu kıyısındaki Ncouna’da belgelendi. Fransız Kongosu bu antlaşmayla başladı; kuzeydeki Ouesso ve İmpfondo da aynı sömürgenin parçası oldu.",
+   "gun": "3 Ekim 1880",
+   "yer": "Ouesso, İmpfondo"
+  },
+  {
    "kimlik": "m-028147",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1881-01-01",
@@ -10449,16 +10678,25 @@
   },
   {
    "kimlik": "m-028226",
-   "dosya": "data/devletler.js",
-   "t": "1884-09-10",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1885-06-05",
    "alanlar": [
-    "b"
+    "b",
+    "d",
+    "gun",
+    "yer"
    ],
    "dal": [
-    "GIZLI-BORC-0101"
+    "GIZLI-BORC-0101",
+    "AFRIKA3-0101"
    ],
+   "eski_t": "1884-09-10",
    "eski_b": "İngiliz Petrol Nehirleri himayesi ilân edildi",
-   "b": "İngiliz Nijer Bölgeleri (Petrol Nehirleri) himayesi ilân edildi"
+   "eski_dosya": "data/devletler.js",
+   "b": "İngiltere Nijer Bölgeleri himayesini ilân etti: Eski Kalabar ve Bonny İngiliz himayesine girdi",
+   "d": "London Gazette’te yayımlanan bildirim, Lagos ile Rio del Rey arasındaki kıyıyı ve Nijer’in iki yakasını İngiliz himayesi saydı. Himaye, 1884 yazından beri yerel hükümdarlarla yapılan antlaşmalara dayandırıldı. Kıyı kesimi Petrol Nehirleri (Oil Rivers) adıyla da anılır.",
+   "gun": "5 Haziran 1885",
+   "yer": "Eski Kalabar, Bonny"
   },
   {
    "kimlik": "m-028258",
@@ -10500,6 +10738,20 @@
    "gun": "Ağustos 1886"
   },
   {
+   "kimlik": "m-028274",
+   "dosya": "data/devletler.js",
+   "t": "1887-03-25",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_t": "1887-01-01",
+   "eski_b": "İkinci antlaşmayla Nijer'in batı yakası Fransızlara bırakıldı",
+   "b": "Samori Ture ikinci antlaşmayla Nijer’in sol yakasını Fransızlara bıraktı"
+  },
+  {
    "kimlik": "m-028306",
    "dosya": "data/devletler.js",
    "t": "1888-01-01",
@@ -10508,6 +10760,41 @@
     "GIZLI-BORC-0101"
    ],
    "eski_t": "1888-11-28"
+  },
+  {
+   "kimlik": "m-028352",
+   "dosya": "data/devletler.js",
+   "t": "1890-07-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_t": "1890-11-04",
+   "eski_b": "Alman Doğu Afrika idaresine katıldılar",
+   "b": "Fipa ve Nyakyusa ülkesi İngiliz-Alman Antlaşması’yla Alman Doğu Afrikası’na kaldı"
+  },
+  {
+   "kimlik": "m-028354",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1890-07-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_t": "1890-11-04",
+   "eski_b": "Alman Doğu Afrika idaresine girdi",
+   "eski_dosya": "data/devletler.js",
+   "b": "İngiliz-Alman Antlaşması: Tabora, Ucici, Sumbavanga ve Mbeya Alman alanında kaldı",
+   "d": "Berlin’de imzalanan antlaşma Doğu Afrika’yı iki devlet arasında böldü. Nyamvezi ülkesi, Tanganyika Gölü kıyısındaki Ucici ve güneydeki Fipa yaylası Alman Doğu Afrikası’na düştü; Almanlar bu iç bölgelere fiilen sonraki yıllarda yerleşti.",
+   "gun": "1 Temmuz 1890",
+   "yer": "Tabora (Kazeh), Ucici (Ujiji), Sumbavanga, Mbeya"
   },
   {
    "kimlik": "m-028365",
@@ -10623,6 +10910,27 @@
    "yer": "Fada Ngurma"
   },
   {
+   "kimlik": "m-028522",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1898-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_t": "1897-01-01",
+   "eski_b": "Mpezeni'nin Ngoni'si İngiliz Güney Afrika Şirketi anlaşmalarını geçersiz sayıp Wiese ve arayıcılara saldırdı; İngiliz kuvvetleri Şubat 1898'de Mpezeni'yi teslim olmaya zorladı.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Mpezeni’nin Ngoni devleti ve Çipata yöresi İngiliz yönetimine geçti",
+   "d": "Mpezeni Ngonilerinin 1870 dolayında Çipata çevresindeki yaylada kurduğu devlet 1898’de sona erdi.",
+   "gun": "1898",
+   "yer": "Çipata (Fort Jameson)"
+  },
+  {
    "kimlik": "m-028525",
    "dosya": "data/devletler.js",
    "t": "1897-08-30",
@@ -10647,14 +10955,35 @@
     "yer"
    ],
    "dal": [
-    "AFRIKA2-0101"
+    "AFRIKA2-0101",
+    "AFRIKA3-0101"
    ],
    "eski_b": "Samori Kong'u yıktı",
    "eski_dosya": "data/devletler.js",
-   "b": "Samori Ture Kong’u alıp yıktı",
-   "d": "Samori Ture Mayıs 1897’de Kong’a saldırdı ve şehri yıktı, sonra Bobo yönünde ilerledi.",
+   "b": "Samori Ture Kong’u alıp yıktı; Bobo-Diulasso’da Fransızlarla karşılaştı",
+   "d": "Samori Ture Mayıs 1897’de Kong’a saldırdı ve şehri yıktı, sonra Bobo-Diulasso’ya ilerledi. Orada Caudrelier’nin Fransız koluyla karşılaştı.",
    "gun": "Mayıs 1897",
    "yer": "Kong"
+  },
+  {
+   "kimlik": "m-028545",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1898-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Transvaal seferiyle bağımsızlık sona erdi",
+   "eski_dosya": "data/devletler.js",
+   "b": "Transvaal, Venda ülkesini ele geçirdi",
+   "d": "Dzata çevresindeki Venda krallığı 1898’de Transvaal’ın gönderdiği kuvvetlerce alındı. Venda, Boer yayılmasına en uzun direnen topluluklardandı; 1867’de Soutpansberg’deki Boerleri bölgeden çıkarmıştı.",
+   "gun": "1898",
+   "yer": "Dzata (Venda), Luis Trichardt"
   },
   {
    "kimlik": "m-028560",
@@ -10698,6 +11027,19 @@
    "yer": "Zinder"
   },
   {
+   "kimlik": "m-028623",
+   "dosya": "data/devletler.js",
+   "t": "1900-06-26",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "İngiliz himayesi kabul edildi",
+   "b": "Toro Antlaşması imzalandı: krallık İngiliz himayesinde özyönetimini korudu"
+  },
+  {
    "kimlik": "m-028627",
    "dosya": "data/devletler.js",
    "t": "1901-09-26",
@@ -10732,6 +11074,20 @@
    "yer": "Gaya"
   },
   {
+   "kimlik": "m-028670",
+   "dosya": "data/devletler.js",
+   "t": "1903-06-25",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_t": "1903-01-01",
+   "eski_b": "İngiliz idaresine alındı",
+   "b": "Svaziland doğrudan İngiliz idaresine alındı"
+  },
+  {
    "kimlik": "m-028680",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1903-06-25",
@@ -10763,6 +11119,26 @@
    ],
    "eski_b": "Casement raporu (Şubat 1904) kauçuk rejimi zulmünü belgeledi; Kongo Reform Derneği kuruldu.",
    "b": "Casement raporu (Şubat 1904) kauçuk rejimi zulmünü belgeledi; ardından Mart 1904'te Liverpool'da Kongo Reform Derneği kuruldu."
+  },
+  {
+   "kimlik": "m-028718",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1905-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "eski_b": "Gbudwe, İngiliz idaresine direndiği sırada Binbaşı Boulnois komutasındaki İngiliz devriyesince öldürülür (Şubat 1905).",
+   "eski_dosya": "data/devletler.js",
+   "b": "İngilizler Zande kralı Gbudwe’yi yendi, Yambio Sudan’a katıldı",
+   "d": "Yambio adıyla da anılan Gbudwe, hem Belçikalılara hem İngilizlere direndi; 1903 ve 1904’te üzerine gönderilen devriyeleri geri çevirdi. Ocak 1905’te gelen kuvvete yenilip esir düştü ve 10 Şubat 1905’te öldü.",
+   "gun": "Ocak 1905",
+   "yer": "Yambio"
   },
   {
    "kimlik": "m-028730",
@@ -14919,6 +15295,139 @@
    "yer": "Wetar"
   },
   {
+   "kimlik": "m-959920",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1881-08-08",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "yeni": true,
+   "b": "Transvaal özyönetimini geri aldı, Pedi ülkesi Transvaal’da kaldı",
+   "d": "Pretoria Konvansiyonu’yla İngiltere, 1877’de ilhak ettiği Transvaal’ı Kraliçe’nin metbûluğu altında Boerlere geri verdi. İngilizlerin 1879’da düşürdüğü Tjate ve çevresindeki Pedi ülkesi de Transvaal yönetimine geçti.",
+   "gun": "8 Ağustos 1881",
+   "yer": "Tjate (Pedi), Transvaal (Bur cumhuriyeti), Potchefstroom"
+  },
+  {
+   "kimlik": "m-959921",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1902-05-31",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "yeni": true,
+   "b": "Vereeniging Antlaşması: Philippolis, Dzata ve Tjate İngiliz idaresine geçti",
+   "d": "Boer cumhuriyetleri savaşı bitiren antlaşmayla bağımsızlıklarını yitirdi. Oranj’a bağlı Philippolis ile Transvaal’a bağlı Venda ve Pedi ülkeleri de İngiliz yönetimine girdi.",
+   "gun": "31 Mayıs 1902",
+   "yer": "Philippolis, Dzata (Venda), Tjate (Pedi), Luis Trichardt"
+  },
+  {
+   "kimlik": "m-959922",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1885-02-27",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "yeni": true,
+   "b": "Almanya, Usagara ve çevresini himayesine aldı: Kilosa, Mpvapva ve Morogoro",
+   "d": "Carl Peters 1884 sonunda Usagara, Nguru, Useguha ve Ukami’deki yerel önderlerle antlaşmalar yaptı. İmparator I. Wilhelm 27 Şubat 1885’te verdiği koruma mektubuyla bu toprakları Alman himayesine aldı. Alman Doğu Afrikası’nın başlangıcı budur.",
+   "gun": "27 Şubat 1885",
+   "yer": "Kilosa, Mpvapva, Morogoro"
+  },
+  {
+   "kimlik": "m-959923",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1316-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "yeni": true,
+   "b": "Habeş hükümdarı Amda Siyon, Hosaena yöresindeki Hadya’yı krallığına kattı",
+   "d": "Amda Siyon 1316-1317’de Damot ve Hadya hükümdarlarına karşı sefer yaptı. Ele geçen ülkeler Hristiyan krallığa bağlandı; Hadya sonraki yüzyılda da haraç veren bir Müslüman hanedanla yönetildi ve zaman zaman ayaklandı.",
+   "gun": "1316-1317",
+   "yer": "Hosaena"
+  },
+  {
+   "kimlik": "m-959924",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1870-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "yeni": true,
+   "b": "Mpezeni’nin Ngonileri Çipata yöresinde devlet kurdu",
+   "d": "Zvangendaba’nın ölümünden sonra ayrılan kollardan Mpezeni Ngonileri, güçten düşmüş Nsenga reisliklerini yendi. 1870’e gelindiğinde bugünkü Çipata (Fort Jameson) çevresindeki yaylada egemendiler.",
+   "gun": "1870 dolayı",
+   "yer": "Çipata (Fort Jameson)"
+  },
+  {
+   "kimlik": "m-959925",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1857-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "yeni": true,
+   "b": "Portekizliler Malanje’de ticaret karakolu kurdu",
+   "d": "Yeni karakol, Lunda ülkesine giden tüccarlara Kasanje’ye uğramadan doğudaki pazarlara inen bir yol açtı.",
+   "gun": "1857",
+   "yer": "Malanje"
+  },
+  {
+   "kimlik": "m-959926",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1890-06-30",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "yeni": true,
+   "b": "İngiltere, Beçuanalend himayesini Zambezi’ye dek genişletti: Maun, Toteng ve Ganzi",
+   "d": "1885 himayesi 22. güney paralelinin güneyinde kalıyordu. 30 Haziran 1890 tarihli kraliyet kararnamesi, Alman himayesinin doğusunda ve Zambezi’nin güneyinde kalan ülkeyi de İngiliz yönetimine bağladı; Okavango çevresindeki Tavana krallığı böylece İngiliz alanına girdi.",
+   "gun": "30 Haziran 1890",
+   "yer": "Maun, Toteng, Ganzi, Shakawe, Kasane, Pandamatenga"
+  },
+  {
    "kimlik": "m-961017",
    "dosya": "data/olaylar_ek10.js",
    "t": "1912-10-31",
@@ -15992,6 +16501,27 @@
    ]
   },
   {
+   "kunye": "bamum",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1902-01-01",
+     "t": "1915-01-01",
+     "kesinlik": {
+      "f": "yil",
+      "t": "yil"
+     },
+     "ust": "alman-kamerun",
+     "tur": "himaye",
+     "yazi": "Alman himayesinde",
+     "kaynak": "K. J. Orosz, «Njoya’s Alphabet», Cahiers d’études africaines (2015), par. 6, doi.org/10.4000/etudesafricaines.18002 (okundu 01.01.2027): Almanlar 1902’de Fumban’a geldi, Bamum dolaylı yönetime alındı; Njoya idam ve savaş dışındaki yetkilerini korudu · bitiş: aynı makale, dipnot 17 ve par. 12: İngiliz kuvvetleri 1915’te Fumban’a girdi, ülke 1916 sonunda Fransız işgal bölgesine geçti",
+     "ic_not": "bitiş yalnız yıl (1915). Künyenin ve Fumban noktasının 1916-02-16 günü bu kaynağın «1916 sonu» ifadesiyle çelişir: BORÇ B-AFRIKA3-0101-BAMUM"
+    }
+   ]
+  },
+  {
    "kunye": "matamba",
    "alanlar": [
     "tabi"
@@ -16002,6 +16532,20 @@
      "t": "1915-01-01",
      "ust": "portekiz-angola",
      "kaynak": "1744 yenilgisi ve sözde bağlılık (m-026197); akademik teyit bekliyor. Bitiş: UNESCO, General History of Africa VII (ed. A. Adu Boahen, 1985), böl. 27, PDF s. 720 (sahistory.org.za/archive nüshası, okundu 01.01.2027): Birinci Dünya Savaşı arifesinde Angola’nın geniş iç bölgeleri Lizbon’un fiilî denetimi dışındaydı; kuzeyde, Kongo bölgesindeki direniş 1915’e kadar sürdü (BEYANLI YAKLAŞIKLIK: kaynak Matamba’yı adıyla anmaz) · J. L. Vellut, böl. 12, UNESCO, General History of Africa VI (ed. J. F. A. Ajayi, 1989), PDF s. 341 (sahistory.org.za/archive nüshası, okundu 01.01.2027): Portekiz 1862-1875 arasında iç bölgelerden çekilmekteydi"
+    }
+   ]
+  },
+  {
+   "kunye": "svazi",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1894-01-01",
+     "t": "1902-05-31",
+     "ust": "transvaal",
+     "kaynak": "D. Chanaiwa, böl. 9, UNESCO, General History of Africa VII (ed. A. Adu Boahen, 1985), PDF s. 237 (sahistory.org.za/archive nüshası, okundu 01.01.2027): 1894 sözleşmesi koruma, yasama ve yönetimi Transvaal’a verdi, ilhakı yasakladı; Vereeniging’le İngiltere devraldı"
     }
    ]
   },
@@ -16034,6 +16578,23 @@
    "baskent": "Occaneechi adası (Roanoke Irmağı)"
   },
   {
+   "kunye": "buganda",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1894-06-18",
+     "t": "1962-10-09",
+     "ust": "ingiltere",
+     "tur": "himaye",
+     "yazi": "İngiliz himayesinde",
+     "kaynak": "H. A. Mwanzi, böl. 7, UNESCO, General History of Africa VII (ed. A. Adu Boahen, 1985), PDF s. 184 (sahistory.org.za/archive nüshası, okundu 01.01.2027): Buganda 1894’te İngiliz himayesi ilân edildi; s. 681: 1900 antlaşması özerkliği korudu · gün: London Gazette 26523 (19 Haziran 1894), s. 3509 · bitiş: R. M. Byrnes (ed.), Uganda: A Country Study, Library of Congress 1992: bağımsızlık 9 Ekim 1962",
+     "ic_not": "London Gazette günü Mengo kaydından alındı"
+    }
+   ]
+  },
+  {
    "kunye": "teodoro",
    "alanlar": [
     "ozet"
@@ -16048,9 +16609,10 @@
    "tabi": [
     {
      "f": "1515-01-01",
-     "t": "1591-03-13",
+     "t": "1532-01-01",
      "ust": "songhay-imparatorlugu",
-     "kaynak": "TDV İslâm Ansiklopedisi «Nijer»: «1515 yılında Songay Sultanı Askiya Muhammed tarafından Gao’ya bağlanan şehir»; bitiş Songhay’ın Tondibi yenilgisi (m-010574)"
+     "kaynak": "TDV İslâm Ansiklopedisi «Nijer»: 1515’te Askiya Muhammed eliyle Gao’ya bağlandı · B. M. Barkindo, böl. 17, UNESCO, General History of Africa V (ed. B. A. Ogot, 1992), PDF s. 522 (sahistory.org.za/archive nüshası, okundu 01.01.2027): 1501 ve 1515 seferleri; 1532 dolayında şehre Bornu boyun eğdirdi",
+     "ic_not": "GHA V Songay seferlerinin sonucunu belirsiz sayar, TDV bağlandı der (Ç-AFRIKA3-0101-2) · TDV bilgisi m-010574 kaydından alındı"
     }
    ]
   },
@@ -16415,7 +16977,7 @@
      "f": "1328-01-01",
      "t": "1415-01-01",
      "ust": "habesistan",
-     "kaynak": "TDV İslâm Ansiklopedisi «Evfât» (M. Aykaç; depo önbelleği): 1328 savaşından sonra Evfât emîrlerini Habeş kralı tayin etti, emirlik 1415’te sona erdi · aralarda ayaklanma ve kopuş var (1376-1386, II. Hakkuddin), BEYANLI YAKLAŞIKLIK"
+     "kaynak": "TDV İslâm Ansiklopedisi «Evfât» (M. Aykaç; depo önbelleği): 1328 savaşından sonra Evfât emîrlerini Habeş kralı tayin etti, emirlik 1415’te sona erdi · aralarda ayaklanma ve kopuş var (1376-1386, II. Hakkuddin), BEYANLI YAKLAŞIKLIK · T. Tamrat, böl. 17, UNESCO, General History of Africa IV (ed. D. T. Niane, 1984), PDF s. 459 (sahistory.org.za/archive nüshası, okundu 01.01.2027): Evfât 1332’den birkaç yıl önce ilk kez haraç veren devlet oldu, 1332’de bağ sıkılaştı"
     }
    ]
   },
@@ -17430,6 +17992,15 @@
    "t": "1299-01-01",
    "b": "Alâeddin Halacî'nin generalleri Gucerat'ı Karna'dan aldı",
    "kalan": "m-007830"
+  },
+  {
+   "kimlik": "m-023652",
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "t": "1300-01-01",
+   "b": "Teke(Tio) halkına ait küçük siyasi birimler 14.yy'da birleşip Anziku(Tio) Krallığı'nı oluşturdu; 1600'e gelindiğinde Kongo Krallığı'nın rakibiydi.",
+   "kalan": "m-007868"
   },
   {
    "kimlik": "m-023654",
@@ -18502,6 +19073,14 @@
    "kalan": "m-010156"
   },
   {
+   "kimlik": "m-024825",
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "t": "1494-01-01",
+   "b": "Rozvi (Changamire) hanedanının Butua devletini kurduğu ve eski Torwa topraklarını kendine kattığı dönem başlar; Torwa soyları Mbire'de vali olarak bir ölçüde güç korumuş olabilir."
+  },
+  {
    "kimlik": "m-024829",
    "dal": [
     "BIRLESIK16"
@@ -18752,6 +19331,15 @@
    "t": "1529-01-01",
    "b": "Hayreddin Barbaros Cezayir önündeki İspanyol Peñón kalesini alıp yıkar ve limanı güvenceye alır.",
    "kalan": "m-010878"
+  },
+  {
+   "kimlik": "m-025101",
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "t": "1530-01-01",
+   "b": "Portekizli Rui Lourenço Ravasco, Zengibar'ı abluka altına alıp bombaladı",
+   "kalan": "m-010876"
   },
   {
    "kimlik": "m-025108",
@@ -20308,6 +20896,15 @@
    "kalan": "m-943339"
   },
   {
+   "kimlik": "m-028245",
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "t": "1885-06-01",
+   "b": "Oil Rivers Protektorası ilan edildi",
+   "kalan": "m-028226"
+  },
+  {
    "kimlik": "m-028314",
    "dal": [
     "AFRIKA2-0101"
@@ -20371,6 +20968,24 @@
    "kalan": "m-016581"
   },
   {
+   "kimlik": "m-028607",
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "t": "1900-01-01",
+   "b": "1900 Buganda Antlaşması ile Buganda resmen İngiliz himayesine girdi.",
+   "kalan": "m-028615"
+  },
+  {
+   "kimlik": "m-028614",
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "t": "1900-03-10",
+   "b": "Buganda Anlaşması: Johnston ve Buganda ileri gelenleri; Kabaka tanındı, Lukiiko'ya yasal statü verildi.",
+   "kalan": "m-028615"
+  },
+  {
    "kimlik": "m-028649",
    "dal": [
     "BIRLESIK16"
@@ -20378,6 +20993,15 @@
    "t": "1902-01-01",
    "b": "Dördüncü Anglo-Aşanti Savaşı sonunda krallık resmen ilhak edildi",
    "kalan": "m-028627"
+  },
+  {
+   "kimlik": "m-028712",
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "t": "1904-10-03",
+   "b": "Vitbooi'nin ölümüyle direniş kırıldı",
+   "kalan": "m-028711"
   },
   {
    "kimlik": "m-028808",
@@ -20477,6 +21101,15 @@
    "t": "1922-04-05",
    "b": "Süveyde'de törenle Dürzî Devleti ilan edildi; Salim el-Atraş yönetici",
    "kalan": "m-978403"
+  },
+  {
+   "kimlik": "m-029352",
+   "dal": [
+    "AFRIKA3-0101"
+   ],
+   "t": "1923-01-01",
+   "b": "Şirket yönetimi sona erdi, Güney Rodezya Taç'a bağlı özyönetimli koloni oldu",
+   "kalan": "m-017750"
   },
   {
    "kimlik": "m-029356",

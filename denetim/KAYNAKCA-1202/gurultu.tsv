@@ -1707,6 +1707,7 @@ KRONOLOJI_DOGU_AFRIKA	1874-06-20	Gordon Paşa'nın elçisi Chaille-Long'un I. Mu
 KRONOLOJI_DOGU_AFRIKA	1877-01-03	Emin Paşa'nın Gordon Paşa adına Buganda ziyaretleri	"1880'li yılların başında Hartum'da Mehdî hareketi ortaya çıkınca hidivlikle Uganda arasındaki ticaret kesildi"
 KRONOLOJI_DOGU_AFRIKA	1892-01-01	Buganda'da Katolik-Protestan iç savaşı ve İngiliz sömürgeciliğinin başlaması	"Uganda topraklarında 1892'de başlayan İngiliz sömürgeciliği 1962 yılına kadar devam etti"
 KRONOLOJI_DOGU_AFRIKA	1894-06-18	İngiltere ile himaye antlaşmasının imzalanması	data/devletler.js `buganda` künyesi: "İngiltere ile himaye antlaşması imzalandı" (t: 1894-06-18)
+KRONOLOJI_DOGU_AFRIKA	1903-01-01	Muvanga'nın Seyşeller'de sürgünde ölmesi ve II. Daudi Chwa'nın tahta çıkışı	yeri Kismayu)
 KRONOLOJI_DOGU_AFRIKA	1903-01-01	Muvanga'nın Seyşeller'de sürgünde ölmesi ve II. Daudi Chwa'nın tahta çıkışı	"Daudi Chwa'nın krallığı 1939'da ölümüne kadar İngiliz sömürge idaresi altında geçti"
 KRONOLOJI_FRANSA	1303-09-07	Anagni Baskını — Papa VIII. Bonifacius'un tutuklanması	standart ders kitabı bilgisi — WebFetch ile doğrulanmadı
 KRONOLOJI_FRANSA	1309-01-01	Papalığın Avignon'a taşınması	standart ders kitabı bilgisi — gün bilinmiyor, YYYY-01-01
@@ -3163,6 +3164,7 @@ KRONOLOJI_SINIR_AFRIKA	1862-03-11	Fransa Danakil reislerinden Obok’u satın al
 KRONOLOJI_SINIR_AFRIKA	1889-03-10	Yohannes’in ölümüyle Şeva Kralı Menelik imparatorluğa geçti	ölüm günü: UNESCO GHA VII ve Encyclopaedia Aethiopica (m-016396 kaydındaki okuma)
 KRONOLOJI_SINIR_AFRIKA	1897-01-01	Fransızlar Gurma ülkesinin işgalini tamamladı	gün teyitsiz]
 KRONOLOJI_SINIR_AFRIKA	1915-01-01	Portekiz yönetimi Angola’nın iç kesimlerine yayıldı, Matamba krallığı sona erdi	kuzeyde, Kongo bölgesindeki direniş 1915’e kadar sürdü (BEYANLI YAKLAŞIKLIK: kaynak Matamba’yı adıyla anmaz)
+KRONOLOJI_SINIR_AFRIKA	1885-02-27	Almanya, Usagara ve çevresini himayesine aldı: Kilosa, Mpvapva ve Morogoro	okundu 01.01.2027)
 KRONOLOJI_SINIR_AKDENIZ3	-0412-01-01	Archelaos Pella’yı Makedonya’nın başkenti yaptı (MÖ 413-399 arası)	t: «Conquistata di Romani (168 a.C.)»
 KRONOLOJI_SINIR_AKDENIZ3	-0412-01-01	Archelaos Pella’yı Makedonya’nın başkenti yaptı (MÖ 413-399 arası)	«A. continuò a essere una città importante anche dopo l'occupazione romana»
 KRONOLOJI_SINIR_AKDENIZ3	-0699-01-01	I. Perdikkas Argead hanedanını kurdu; ilk başkent Aigai (geleneksel, MÖ VII. yy)	f künye yüzyıl işaretidir)
@@ -4279,7 +4281,6 @@ KRONOLOJI_SINIR_DOGU_500_1281	0950-01-01	Tilantongo: Mixtek Krallıkları (Ñuu 
 KRONOLOJI_SINIR_DOGU_500_1281	0800-01-01	El Tajín: El Tajín (Totonak) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)	boya eklenince d:"el-tajin" geri yazılır)
 KRONOLOJI_SINIR_DOGU_500_1281	0800-01-01	El Tajín: El Tajín (Totonak) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)	t=1100 ms1 künyesi (Diehl, FAMSI
 KRONOLOJI_SINIR_GUNEY_G8	1287-01-01	Volof krallığı olarak teşkilatlandı	devletler.js “valo” künye kronolojisi (kaynak: bulunamadı — standart akademik el kitabı — çevrimiçi doğrulanmadı. Senega
-KRONOLOJI_SINIR_GUNEY_G8	1300-01-01	Teke(Tio) halkına ait küçük siyasi birimler 14.yy'da birleşip Anziku(Tio) Krallığı'nı oluşturdu; 1600'e gelindiğinde Kongo Krallığı'nın rakibiydi.	devletler.js “tio” künye kronolojisi (kaynak: Encyclopaedia Britannica 'Kingdom of Anziku' — WebSearch üzerinden)
 KRONOLOJI_SINIR_GUNEY_G8	1300-01-01	Nyiginya hânedanı krallığı kurdu	devletler.js “ruanda” künye kronolojisi (kaynak: ruanda — TDV gövdesi okundu. Merkezi Nyanza
 KRONOLOJI_SINIR_GUNEY_G8	1300-01-01	Kintu hanedanı Buganda Krallığı'nı kurdu	devletler.js “buganda” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik k
 KRONOLOJI_SINIR_GUNEY_G8	1300-01-01	14.yy'da Büyük Zimbabve, altın bakımından zengin platoya yayılan büyük bir devletin başkenti oldu; nüfusu 10.000'i aştı, Büyük Kapalı Alan (Great Enclosure) inşa edildi (yalnız '14.yy' biliniyor).	devletler.js “zimbabve-kralligi” künye kronolojisi (kaynak: UNESCO Dünya Mirası, Büyük Zimbabve kaydı — 'About 1450, the
@@ -4332,7 +4333,6 @@ KRONOLOJI_SINIR_GUNEY_G8	1519-11-08	Hernán Cortés, Tenochtitlan'a girdi	devlet
 KRONOLOJI_SINIR_GUNEY_G8	1521-01-01	Ponce de León'un ikinci seferi püskürtüldü	devletler.js “kalusa” künye kronolojisi (kaynak: bulunamadı — Handbook of North American Indians c.14 Southeast (Smithso
 KRONOLOJI_SINIR_GUNEY_G8	1529-01-01	Ahmed Gran'ın Şimbra Kure zaferiyle Adal'ın Habeşistan istilası başladı	devletler.js “habesistan” künye kronolojisi (kaynak: habesistan)
 KRONOLOJI_SINIR_GUNEY_G8	1529-01-01	Ahmed Gran'ın Şimbra Kure zaferiyle Adal'ın Habeşistan istilası başladı	devletler.js “adal” künye kronolojisi (kaynak: harar)
-KRONOLOJI_SINIR_GUNEY_G8	1530-01-01	Portekizli Rui Lourenço Ravasco, Zengibar'ı abluka altına alıp bombaladı	devletler.js “svahili-sehirleri” künye kronolojisi (kaynak: TDV zengibar (okundu, birebir alıntı: '1530 yılında Rui Lour
 KRONOLOJI_SINIR_GUNEY_G8	1532-11-16	Cajamarca'da Francisco Pizarro, İmparator Atahualpa'yı tuzağa düşürüp esir aldı	devletler.js “inka-imparatorlugu” künye kronolojisi (kaynak: amerika)
 KRONOLOJI_SINIR_GUNEY_G8	1533-07-26	Atahualpa Cajamarca'da idam edildi	devletler.js “inka-imparatorlugu” künye kronolojisi
 KRONOLOJI_SINIR_GUNEY_G8	1536-01-01	Quesada 900 kisilik seferi Magdalena boyunca Chibcha ulkesine surdu	devletler.js “muisca-konfederasyonu” künye kronolojisi (kaynak: EB-GJQ — AYNEN: «The following year, although he had no 
