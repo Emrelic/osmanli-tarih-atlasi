@@ -4855,3 +4855,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-656 (01.01.2027, HAVVA, harita gezisi): m-018558 (Faroe, 1948): iç özerklik atlasta sahip değişimi sayılıyor; Danimarka'ya bağlılık gösterilmeli mi. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-657 (01.01.2027, HAVVA, harita gezisi): m-027515 (Yeni Meksika ve Kaliforniya, 1846): ABD işgalinin şehir şehir başlangıç günleri okunmalı, veride işgal kaydı yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-658 (01.01.2027, HAVVA, harita gezisi): m-015572 (Gadsden, 1853-1854): imza 30 Aralık 1853, veride Tucson ve Tubac yürürlük günü 30 Haziran 1854'te geçiyor; imza günü teyit edilmeli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-659 (01.01.2027, HAVVA, harita gezisi): m-031292 ve m-031293 (Bor, 1983): kaynakları yalnız haber sitesi ve resmî gün sayfası. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-660 (01.01.2027, HAVVA, harita gezisi): m-940106 (Požarevac, 1915): veride Bulgar işgalinde, Morava sınırının hangi yakasında kaldığı şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-661 (01.01.2027, HAVVA, harita gezisi): Köstence ve Kuzey Dobruca, 1918: Bulgar idaresine 29 Eylül'de geçiyor, veride beyanlı yaklaşık. Dış kaynak denenmedi.
