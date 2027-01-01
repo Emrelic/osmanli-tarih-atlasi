@@ -257,16 +257,6 @@
    "eski_t": "1415-01-01"
   },
   {
-   "kimlik": "m-024994",
-   "dosya": "data/devletler.js",
-   "t": "1518-09-01",
-   "alanlar": [
-    "t"
-   ],
-   "b": "Portekizliler Kolombo'da kale kurup Kotte Krallığı'nı nüfuzu altına aldı",
-   "eski_t": "1518-01-01"
-  },
-  {
    "kimlik": "m-026299",
    "dosya": "data/devletler.js",
    "t": "1761-06-12",
@@ -534,16 +524,6 @@
    "eski_t": "1839-02-01"
   },
   {
-   "kimlik": "m-010956",
-   "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1535-03-08",
-   "alanlar": [
-    "t"
-   ],
-   "b": "Gucerât Sultanı Bahadır Şah Çitor'u aldı; kalede ikinci cevher yaşandı",
-   "eski_t": "1535-01-01"
-  },
-  {
    "kimlik": "m-013131",
    "dosya": "data/kronoloji_guney_asya.js",
    "t": "1707-03-03",
@@ -564,16 +544,6 @@
    "eski_t": "1818-01-06"
   },
   {
-   "kimlik": "m-012791",
-   "dosya": "data/kronoloji_guney_asya.js",
-   "t": "1679-01-01",
-   "alanlar": [
-    "b"
-   ],
-   "b": "Tibet–Ladakh–Bâbürlü savaşı başladı",
-   "eski_t": "1679-01-01"
-  },
-  {
    "kimlik": "m-012633",
    "dosya": "data/kronoloji_guney_asya.js",
    "t": "1661-12-08",
@@ -582,6 +552,16 @@
    ],
    "b": "Hollandalılar Kolam'ı Portekizliler'den aldı",
    "eski_t": "1661-01-01"
+  },
+  {
+   "kimlik": "m-007821",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1296-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Alâeddin Halacî amcası Celâlüddin'i öldürterek tahta geçti",
+   "eski_t": "1296-01-01"
   },
   {
    "kimlik": "m-008225",
@@ -603,6 +583,16 @@
    ],
    "b": "Timur Delhi'yi işgal edip yağmaladı",
    "eski_t": "1398-12-17"
+  },
+  {
+   "kimlik": "m-009283",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1414-05-28",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Hızır Han Seyyid hanedanını kurdu",
+   "eski_t": "1414-05-28"
   },
   {
    "kimlik": "m-011310",
@@ -687,6 +677,16 @@
    "eski_t": "1757-06-23"
   },
   {
+   "kimlik": "m-011433",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1565-01-05",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Talikota Savaşı: Dekken sultanlıkları ittifakı Vijayanagara'yı yendi",
+   "eski_t": "1565-01-05"
+  },
+  {
    "kimlik": "m-012575",
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1656-01-01",
@@ -727,6 +727,17 @@
    ],
    "b": "Şîr Şah Sûrî, Bengal Sultanlığı'nı fethetti",
    "eski_t": "1538-04-06"
+  },
+  {
+   "kimlik": "m-013128",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1707-03-03",
+   "alanlar": [
+    "t",
+    "d"
+   ],
+   "b": "Maratha gücü Peşvalar önderliğinde gevşek bir konfederasyona dönüştü",
+   "eski_t": "1707-01-01"
   },
   {
    "kimlik": "m-200141",
@@ -782,7 +793,7 @@
     "b",
     "d"
    ],
-   "b": "Timur Mültan'ı Hızır Han'a bırakıp Hindistan'dan ayrıldı",
+   "b": "Timur, Mültan ile Lahor'un yönetimini Hızır Han'a bırakıp Hindistan'dan ayrıldı",
    "eski_t": null
   },
   {
@@ -822,6 +833,18 @@
    "eski_t": null
   },
   {
+   "kimlik": "m-985416",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1510-05-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bîcâpur ordusu Goa'yı geri aldı, Albuquerque şehirden çekildi",
+   "eski_t": null
+  },
+  {
    "kimlik": "m-008972",
    "dosya": "data/kronoloji_sinir_asya.js",
    "t": "1394-01-01",
@@ -848,7 +871,8 @@
    "t": "1574-01-01",
    "alanlar": [
     "t",
-    "b"
+    "b",
+    "d"
    ],
    "b": "Nizamşâhîler Berâr'ı ilhak etti, İmâdşâhî hânedanlığı sona erdi",
    "eski_t": "1572-01-01"
@@ -874,6 +898,18 @@
     "d"
    ],
    "b": "Hümâyun doğu seferinde Cavnpur'u ve Ganj boyunu aldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985415",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1527-05-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bâbürlüler Etâve'yi aldı",
    "eski_t": null
   },
   {
