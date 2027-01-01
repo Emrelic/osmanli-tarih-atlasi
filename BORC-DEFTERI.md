@@ -5990,7 +5990,7 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-BATI2-0101-07 (denenmedi): Yeni nokta adayları: Béthune, Saint-Dié, Péronne, Abbeville, Saint-Quentin, Bouillon.
 - [ ] B-BATI2-0101-08 (okunmadı): Brüksel ve öteki Belçika kentleri 1792-11..1793-03 Fransız işgali günleri; Liège’in 1793’te boşaltıldığı gün.
 - [ ] B-BATI2-0101-09 (okunmadı): Curaçao’nun fiilî iade günleri (1803 ve 1816); R. Jordaan tezinin yalnız tanıtım sayfası açıldı.
-- [ ] B-BATI2-0101-10 (okunmadı): Lille 1297-1302 ve Douai 1297-1302, 1710-1712, 1914-1918 işgal günleri.
+- [ ] B-BATI2-0101-10 (okunmadı): İmparatorluk Flandre’sı (Hulst, Terneuzen) 1300-1302 ilhakın içinde miydi; Lille ve Douai 1297-1300, 1304-1305; Douai 1710-1712, 1914-1918 işgal günleri.
 - [ ] B-BATI2-0101-11 (okunmadı): Gent ve Brugge’ye 1300 Fransız giriş günleri (18 Mayıs 1302 Pirenne I s. 418-419 ile doğrulandı).
 - [ ] B-BATI2-0101-12 (okunmadı): Bar-le-Duc ve Lunéville: 1281-1431 kontluk dönemi, 1453-1485 Bar’ın ayrılığı, 1633-1661 işgali; Épinal 1444-1466 Fransa koruması.
 - [ ] B-BATI2-0101-13 (okunmadı): Venlo 1580’ler, 1632-1637, 1702-1715 el değiştirmeleri; 1830 kent günü; 1940-45 kent günleri (uçlar ay hassasiyetinde, Roermond ve Hollanda teslimi maddelerinde adıyla).

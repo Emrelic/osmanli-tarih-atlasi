@@ -63,17 +63,6 @@
    "eski_t": "1472-02-01"
   },
   {
-   "kimlik": "m-008052",
-   "dosya": "data/kronoloji_ingiltere.js",
-   "t": "1318-04-01",
-   "alanlar": [
-    "d"
-   ],
-   "b": "Berwick İskoçlarca geri alındı",
-   "d": "Robert Bruce'un kuvvetleri 1315'ten beri abluka altında tuttukları Berwick'i Nisan 1318'de ele geçirdi; 1296'dan beri İngiliz elinde olan kent İskoçya'ya döndü. Bannockburn'den sonra İngiltere'ye indirilen en ağır darbe buydu.",
-   "eski_t": "1318-01-01"
-  },
-  {
    "kimlik": "m-013778",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1766-02-23",
@@ -234,7 +223,7 @@
     "d"
    ],
    "b": "Klungkung puputanı: son bağımsız Bali krallığı düştü",
-   "d": "Klungkung, Bali'nin sömürge öncesi düzeninin son kalesiydi. Kraliyet ailesinin ve yandaşlarının Hollanda ateşine yürüyerek toplu ölümü, 'son' anlamına gelen puputan adıyla anılır. Badung'un hükümdar aileleri 20 Eylül 1906'da aynı sonu yaşamıştı. Klungkung'un düşüşüyle Bali'nin bağımsızlığı bitti ve adanın tamamı sömürge yönetimine girdi."
+   "d": "Klungkung, Bali'nin sömürge öncesi düzeninin son kalesiydi. Badung'un hükümdar aileleri ve yandaşları 20 Eylül 1906'da törenle Hollanda ateşine yürüyerek ölmüştü; buna 'son' anlamına gelen puputan denir. İkinci puputan Klungkung'da yaşandı. Bali'nin bağımsızlığı bitti ve adanın tamamı sömürge yönetimine girdi."
   },
   {
    "kimlik": "m-986012",
@@ -355,7 +344,7 @@
     "d"
    ],
    "b": "Robert Bruce Man Adası'na çıktı",
-   "d": "Bruce büyük bir donanmayla Ramsey'e geldi, geceyi Douglas'taki manastırda geçirdi ve Castletown'daki Rushen Kalesi'ni kuşattı. Ada böylece İskoçya'ya döndü, ama sonraki yirmi yılda kimin elinde olduğu her zaman açık değildir. III. Edward 1333'te adayı yeniden aldı."
+   "d": "Bruce 18 Mayıs'ta büyük bir donanmayla Ramsey'e geldi, geceyi Douglas'taki manastırda geçirdi ve Castletown'daki Rushen Kalesi'ni kuşattı. Kale 12 Haziran'da düştü. Ada böylece İskoçya'ya döndü, ama sonraki yirmi yılda kimin elinde olduğu her zaman açık değildir. III. Edward 1333'te adayı yeniden aldı."
   },
   {
    "kimlik": "m-024710",
@@ -377,7 +366,7 @@
     "b",
     "d"
    ],
-   "b": "Flandre kontu Gui teslim oldu, Fransa kontluğu işgal etti",
+   "b": "Flandre kontu Gui teslim oldu, Fransa kontluğu ilhak etti",
    "d": "Kont Gui de Dampierre 1297'de İngiltere'yle birleşip derebeyi olan IV. Philippe'e meydan okumuştu. Ocak 1300'de başlayan Fransız saldırısına Ypres mayısa kadar dayandı; kont, oğlu Robert'le birlikte teslim oldu ve Paris'e tutsak götürüldü. Philippe Flandre'yi doğrudan krallığa bağladı ve başına bir vali gönderdi."
   },
   {
@@ -669,6 +658,50 @@
    "d": "XI. Louis, Burgonya dükü Cesur Charles'ı asi bir vasal sayıp mahkemeye çağırmış, Somme kentlerinde de gizlice yandaş edinmişti. Amiens'in taraf değiştirmesiyle şubatta savaş başladı. Picardie'ye giren Charles kentlerin direnişini kıramadı."
   },
   {
+   "kimlik": "m-986043",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1795-09-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Yafna’yı direnişsiz aldı",
+   "d": "İngiliz kuvvetleri Seylan'daki Hollanda kalelerine doğudan başladı. Trincomalee ağustos sonunda topa tutulduktan sonra, Batticaloa 18 Eylül'de düştü. Yafna on gün sonra direnmeden teslim oldu. Hollandalılar askerlerini Kolombo'da topladı."
+  },
+  {
+   "kimlik": "m-986044",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1302-08-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Lille ve Douai Flamanlara teslim oldu",
+   "d": "Kortrijk zaferinden sonra Flaman ordusu temmuz sonunda Lille'i kuşattı. Kent halkının desteğini yitiren Fransız komutan, ağustos ortasına kadar yardım gelmezse teslim olmaya söz verdi; Douai'de de aynısı oldu. Kral bu sürede yeni ordu toplayamadı ve iki kent teslim edildi. Bütün Flandre geri alınmıştı."
+  },
+  {
+   "kimlik": "m-986045",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1791-02-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Prens-piskopos Hoensbroech Liège’e döndü",
+   "d": "Avusturyalıların 12 Ocak'ta girdiği ülkeyi bir ay boyunca bir imparatorluk komisyonu yönetti. Dönen prens-piskopos genel af çıkarmadı. 10 Ağustos'ta yayımlanan temel ferman anayasayı hükümdarın yetkileri lehine değiştirdi."
+  },
+  {
+   "kimlik": "m-008052",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1318-04-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Berwick İskoçlarca geri alındı",
+   "d": "Robert Bruce'un kuvvetleri 1315'ten beri abluka altında tuttukları Berwick'i Nisan 1318'de ele geçirdi; 1296'dan beri İngiliz elinde olan kent İskoçya'ya döndü. Bannockburn'den sonra İngiltere'ye indirilen en ağır darbe buydu.",
+   "eski_t": "1318-01-01"
+  },
+  {
    "kimlik": "m-008826",
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1384-01-30",
@@ -792,8 +825,8 @@
     "b",
     "d"
    ],
-   "b": "Athis-sur-Orge Antlaşması: Lille, Douai ve Béthune Fransa kralına bırakıldı",
-   "d": "Flandre kontu Robert de Béthune, IV. Philippe ile barışmak için dört yılda 400.000 livre ödemeyi ve kentlerin surlarını yıkmayı kabul etti. Lille, Douai ve Béthune Fransa'ya geçti; devir 1320'de kesinleşti. Lille ile Douai 1369'daki Burgonya evliliğiyle Flandre'ye dönecekti.",
+   "b": "Athis-sur-Orge Antlaşması: Lille, Douai ve Béthune rehin olarak Fransa kralına kaldı",
+   "d": "Flandre kontu Robert de Béthune, IV. Philippe ile barışmak için dört yılda 400.000 livre ödemeyi ve kentlerin surlarını yıkmayı kabul etti. Kral, koşullar yerine gelene kadar Lille, Douai ve Béthune kastellanlıklarını rehin olarak elinde tutacaktı; devir 1320'de kesinleşti. Lille ile Douai 1369'daki Burgonya evliliğiyle Flandre'ye dönecekti.",
    "eski_t": "1305-01-01"
   },
   {

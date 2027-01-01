@@ -1899,11 +1899,6 @@ window.KRONOLOJI_INGILTERE = [
 
 // ═════════════ Berwick el değiştirmeleri (haritadaki Berwick-upon-Tweed s: zinciri için, Değişmez 2) ═════════════
 
-{ kimlik:"m-008052","toprak":true,  t:"1318-04-01", b:"Berwick İskoçlarca geri alındı", tur:"toprak-kayip",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","iskocya","ingiltere","konu-askeri","toprak-kazanc"],
-  yer_id:"",
-  d:"Robert Bruce'un kuvvetleri 1315'ten beri abluka altında tuttukları Berwick'i Nisan 1318'de ele geçirdi; 1296'dan beri İngiliz elinde olan kent İskoçya'ya döndü. Bannockburn'den sonra İngiltere'ye indirilen en ağır darbe buydu.",
-  kaynak:"Newcastle University Special Collections, «Berwick-upon-Tweed: The fortified town» https://blogs.ncl.ac.uk/speccoll/?p=2186 · Hume Brown, History of Scotland I (1902), s. 163 — «The capture of Berwick in 1318 was, after Bannockburn, the severest blow that Bruce inflicted on England»", yer_kon:[55.7715,-2.0031], ic_not_t:"gün yalnız Nisan 1318 (ay) kaynakta; yıla indirildi (TEYIT-KARAR-1014 ilkesi)", taraflar:["iskocya"], ic_not:"BATI2-0101: ikiz m-008058 (1318-01-01, «Robert Bruce Berwick'i İngilizlerden geri aldı») bu maddede birleştirildi", kesinlik:"ay" },
 
 { kimlik:"m-009825","toprak":true,  t:"1461-01-01", b:"Berwick, Anjoulu Margaret tarafından İskoçya'ya devredildi", tur:"toprak-kayip",
   onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","iskocya","ingiltere","konu-askeri"],
