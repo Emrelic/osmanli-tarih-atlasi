@@ -6349,3 +6349,12 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-KASASON-0101-6 (denenmedi): Okyanusya künyelerinde detayı olmayan maddeler (GEZI-OKYANUSYA-KASA-0101 satır 64); Larrakia ve Tiwi künyeleri (MOTOR-LISTE-KASA-SON-0101).
 - [ ] B-KASASON-0101-7 (koşu bekliyor): HAM kareler ve ada kıyılarındaki boyasız parçalar (GEZI-DOGU-ASYA-KASA satır 115, 124, 129; GEZI-OKYANUSYA-KASA satır 69, 70).
 - [ ] B-KASASON-0101-8 (denenmedi): Dinghai'nin Ningbo'dan ayrıldığı dönemler: Lu prensinin Güney Ming idaresi (1651'e dek), İngiliz işgali 1840-1846. Japon işgali 23 Haziran 1939 yazıldı; Dinghai'den çıkış günü okunmadı, genel teslim günü beyanla yazıldı. Pingtan'ın zinciri Fuzhou'dan beyanlı.
+
+## BRITANNICA1-0101 (1 Ocak 2027)
+- [ ] B-BRITANNICA1-0101-1 (m-038856): Fontainebleau Barışı'nda (1679) Danimarka'nın fetihlerini geri verdiğini gösteren kaynak okunmadı; cümle maddeden çıkarıldı (bulunamadı; Grimberg s. 197-205 bakıldı).
+- [ ] B-BRITANNICA1-0101-2 (m-038859): 1682 yasama bildirisinin günü (kayıtta 19 Aralık 1682): Grimberg, Åberg (SBL) ve iki Scandia makalesi gün vermiyor (bulunamadı).
+- [ ] B-BRITANNICA1-0101-3 (m-007977): V. Clement'in Avignon'a varış günü (kayıtta 9 Mart 1309): Payan yalnız ay verir, Carpegna Falconieri 21 Mart'ı resmî nakil günü yazar (bulunamadı).
+- [ ] B-BRITANNICA1-0101-4 (m-200133): Brno'nun 1469'da Matthias Corvinus'un eline geçişi: Nehring (NDB) ve Šandera (2021) anmıyor; cümle çıkarıldı, Brno kaydında 1469 kırılması zaten yok (bulunamadı).
+- [ ] B-BRITANNICA1-0101-5 (m-016468): Kabarega'nın resmen tahttan indirildiği gün: kayıttaki 1894 okunan kaynaklarda yok (Farré yenilgiyi 1898, sürgünü 1899 verir); madde işgalin başlangıcına çevrildi (bulunamadı).
+- [ ] B-BRITANNICA1-0101-6 (m-027955): I. Moşoeşoe'nin ölüm günü (11 Mart 1870): akademik kaynak yok; Journal for Contemporary History (journals.ufs.ac.za) açılamadı, Oliphant ve Maliehe gün vermiyor.
+- [ ] B-BRITANNICA1-0101-7 (m-023684): Mâlva'nın fethi: K. S. Lal 23 Kasım 1305 verir; ikinci bağımsız kaynak bulunursa m-023684, m-007933 ve Mandu, Uccayn, Dhâr kırılmaları 1305-01-01'den birlikte taşınır (denenmedi).

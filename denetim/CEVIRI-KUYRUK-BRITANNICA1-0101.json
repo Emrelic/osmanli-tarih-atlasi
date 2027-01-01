@@ -1,0 +1,479 @@
+{
+ "not": "BRITANNICA1-0101: metni ya da günü değişen maddeler. Çeviri yapılmadı.",
+ "maddeler": [
+  {
+   "kimlik": "m-024460",
+   "dosya": "data/devletler.js",
+   "t": "1429-05-08",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-024588",
+   "dosya": "data/devletler.js",
+   "t": "1453-07-17",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-026985",
+   "dosya": "data/devletler.js",
+   "t": "1814-05-03",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028101",
+   "dosya": "data/devletler.js",
+   "t": "1878-07-13",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028762",
+   "dosya": "data/devletler.js",
+   "t": "1908-10-07",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028102",
+   "dosya": "data/devletler.js",
+   "t": "1878-07-13",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028588",
+   "dosya": "data/devletler.js",
+   "t": "1899-03-21",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-024800",
+   "dosya": "data/devletler.js",
+   "t": "1488-09-09",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-027812",
+   "dosya": "data/devletler.js",
+   "t": "1864-06-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-027346",
+   "dosya": "data/devletler.js",
+   "t": "1836-04-21",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028213",
+   "dosya": "data/devletler.js",
+   "t": "1884-02-27",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028484",
+   "dosya": "data/devletler.js",
+   "t": "1895-12-29",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-029289",
+   "dosya": "data/devletler.js",
+   "t": "1921-08-23",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-027364",
+   "dosya": "data/devletler.js",
+   "t": "1837-10-13",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-026772",
+   "dosya": "data/devletler.js",
+   "t": "1803-12-30",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-026846",
+   "dosya": "data/devletler.js",
+   "t": "1806-08-12",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-026586",
+   "dosya": "data/devletler.js",
+   "t": "1795-05-10",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-023684",
+   "dosya": "data/devletler.js",
+   "t": "1305-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-024475",
+   "dosya": "data/devletler.js",
+   "t": "1431-07-02",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-029279",
+   "dosya": "data/devletler.js",
+   "t": "1921-04-24",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-029227",
+   "dosya": "data/devletler.js",
+   "t": "1920-09-25",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-028162",
+   "dosya": "data/devletler.js",
+   "t": "1881-04-29",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038988",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1819-02-15",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038998",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1822-09-20",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039001",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1823-01-28",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039003",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1823-09-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039120",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1879-03-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039125",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1881-01-13",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038997",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1822-07-21",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039067",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1861-10-31",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-016697",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1905-12-19",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-200133",
+   "dosya": "data/kronoloji_bosluk1219_b.js",
+   "t": "1469-05-03",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039613",
+   "dosya": "data/kronoloji_bosluk1219_b.js",
+   "t": "1805-12-02",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038984",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1815-03-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038985",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1815-03-20",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039089",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1871-01-28",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-016468",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1894-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-008676",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1370-11-17",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-011149",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1548-04-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-013447",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1733-09-12",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-013448",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1733-10-05",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-013209",
+   "dosya": "data/kronoloji_hollanda.js",
+   "t": "1713-04-11",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038731",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1566-04-05",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038778",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1619-04-23",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038810",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1652-05-29",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038832",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1665-06-13",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038836",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1666-06-11",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038850",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1672-06-07",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038716",
+   "dosya": "data/kronoloji_ispanya_b.js",
+   "t": "1541-06-26",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038976",
+   "dosya": "data/kronoloji_ispanya_b.js",
+   "t": "1812-07-22",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039132",
+   "dosya": "data/kronoloji_ispanya_b.js",
+   "t": "1885-11-25",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039158",
+   "dosya": "data/kronoloji_ispanya_b.js",
+   "t": "1899-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038688",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1520-01-19",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038692",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1520-09-07",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038694",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1520-11-04",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038771",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1611-07-26",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038793",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1631-01-23",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038853",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1675-06-28",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038855",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1679-06-29",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038856",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1679-09-02",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038859",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1682-12-19",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038918",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1772-08-21",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038927",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1789-02-21",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038975",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1812-04-05",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039169",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1905-08-13",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-039178",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1907-05-14",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-007977",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1309-03-09",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-010267",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1495-02-22",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-010797",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1525-02-24",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-011362",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1559-04-03",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-016191",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1879-06-26",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-008840",
+   "dosya": "data/kronoloji_portekiz.js",
+   "t": "1385-08-14",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038965",
+   "dosya": "data/kronoloji_portekiz_c.js",
+   "t": "1808-08-21",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-038993",
+   "dosya": "data/kronoloji_portekiz_c.js",
+   "t": "1821-07-04",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-007780",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1292-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-009545",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1438-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-011273",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1555-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-008161",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1328-05-29",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-016745",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1908-10-07",
+   "islem": "degisti"
+  }
+ ]
+}
