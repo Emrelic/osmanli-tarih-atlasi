@@ -3804,3 +3804,6 @@ m-995367: 23 Temmuz 1977 (silinen m-031079 da bu günü taşıyordu) · m-031077
 
 ## Ç-IKIZ4-0101-3 (Mervân b. Muhammed'in 732 Hazar seferinde 40.000 sayısı, 1 Ocak 2027)
 m-002534: 40.000 kişilik İslâm ordusu · m-002532: 40.000 kişilik Hazar kuvveti (10.000 ölü, 7.000 esir) · m-020729: Hazar hakanı bir İslâm ordusunu yener. KARAR: AÇIK; kaynak metni yeniden okunmadı, maddeler birleştirilmedi.
+
+## Ç-BIRLESIK16-0101-1 (Eskişehir/Dorylaion savaşının günü, 1097)
+m-005080: TDV «Dânişmendliler» 17 Receb 490 (30 Haziran 1097), TDV «Eskişehir» 30 Haziran 1097 · TDV «Kılıcarslan I» hücum 30 Haziran, geri çekilme 1 Temmuz 1097 (depodaki önceki okuma) · TDV «Selçuklular» yalnız Temmuz 1097. KARAR: iki gün aynı savaşın başı ve sonudur; madde ve sahiplik kırılması çekilme günü 1 Temmuz'da, metin iki günü de yazar. Batı kaynakları okunmadı.

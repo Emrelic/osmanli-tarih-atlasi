@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 4270,
+  "madde": 4273,
   "silinen": 2643,
   "kunye": 125
  },
@@ -11381,8 +11381,8 @@
    ],
    "eski_b": "Dorylaion yenilgisinden sonra Eskişehir Bizans'a döndü",
    "b": "Dorylaion (Eskişehir) Savaşı: Haçlılar I. Kılıcarslan'ı yendi, şehir Bizans'a döndü",
-   "d": "İznik'in kaybından sonra Kılıcarslan, Temmuz 1097'de Dânişmendli ve Kayseri emîrinin kuvvetleriyle Haçlı ordusunu Eskişehir ovasında karşıladı. Zırhlı Haçlı birlikleri karşısında Türkler geri çekildi; Selçuklular Marmara ve Batı Anadolu'yu Bizans'a bırakıp Orta Anadolu'ya çekildi ve merkezi Konya'ya taşıdı. Eskişehir de yeniden Bizans idaresine girdi.",
-   "gun": "17 Receb 490 / 30 Haziran 1097"
+   "d": "İznik'in kaybından sonra Kılıcarslan, Dânişmendli ve Kayseri emîrinin kuvvetleriyle Haçlı ordusunu Eskişehir ovasında karşıladı. Çarpışma 30 Haziran 1097'de başladı; zırhlı Haçlı birlikleri karşısında Türkler 1 Temmuz'da geri çekildi. Selçuklular Marmara ve Batı Anadolu'yu Bizans'a bırakıp Orta Anadolu'ya çekildi ve merkezi Konya'ya taşıdı. Eskişehir de yeniden Bizans idaresine girdi.",
+   "gun": "1 Temmuz 1097"
   },
   {
    "kimlik": "m-005083",
@@ -19789,13 +19789,14 @@
   },
   {
    "kimlik": "m-010742",
-   "dosya": "data/kronoloji_italya.js",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1521-11-20",
    "alanlar": [],
    "dal": [
     "BIRLESIK16"
    ],
-   "eski_t": "1521-11-19"
+   "eski_t": "1521-11-19",
+   "eski_dosya": "data/kronoloji_italya.js"
   },
   {
    "kimlik": "m-010755",
@@ -24384,7 +24385,7 @@
   },
   {
    "kimlik": "m-014707",
-   "dosya": "data/kronoloji_sinir_komsu.js",
+   "dosya": "data/olaylar_dunya_bolge_1109.js",
    "t": "1813-10-24",
    "alanlar": [
     "d",
@@ -24394,6 +24395,7 @@
     "IKIZ2-0101",
     "BALKAN-DOGU-0101"
    ],
+   "eski_dosya": "data/kronoloji_sinir_komsu.js",
    "d": "1804–1813 Rus-İran savaşının sonunda imzalanan Gülistan Antlaşması (md. II) ile İran Gence, Şeki, Şirvan, Bakü, Karabağ, Derbend, Kuba ve Talış hanlıklarını Rusya'ya bıraktı. İran, Gürcistan ve Dağıstan üzerindeki hak iddialarından vazgeçti; Hazar Denizi'nde donanma bulundurma hakkını da kaybetti. Revan ve Nahçıvan hanlıkları İran'da kaldı. Antlaşma 24 Ekim 1813'te imzalandı (Jülyen takvimiyle 12 Ekim). Bu antlaşmayla Dağıstan (Tarki, Agrahan), Şirvan hanlığı (Şamahı) ve Karabağ hanlığı (Şuşa, Berde) Rusya'ya bırakıldı. 1804'ten beri Rus garnizonunda olan Gümrü de bu günden itibaren Rusya'dadır.",
    "gun": "24 Ekim 1813"
   },
@@ -30008,7 +30010,7 @@
    "dal": [
     "BIRLESIK16"
    ],
-   "d": "15 Mayıs 1940'ta General Winkelman Rijsoord'da Hollanda kara kuvvetlerinin teslim belgesini imzaladı (Zeeland'daki birlikler 17 Mayıs'a dek direndi); Kraliçe Wilhelmina 13 Mayıs'ta Londra'ya gitmişti. 10 Mayıs'ta başlayan Alman saldırısının Hollanda ayağı beş günde bitti."
+   "d": "15 Mayıs 1940'ta General Winkelman Rijsoord'da Hollanda kara kuvvetlerinin teslim belgesini imzaladı. 10 Mayıs'ta başlayan Alman saldırısının Hollanda ayağı beş günde bitti."
   },
   {
    "kimlik": "m-018101",
@@ -44079,7 +44081,7 @@
   },
   {
    "kimlik": "m-200133",
-   "dosya": "data/kronoloji_bosluk1219_b.js",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1469-05-03",
    "alanlar": [
     "b",
@@ -44089,6 +44091,7 @@
     "BRITANNICA1-0101"
    ],
    "eski_b": "Macar Matthias Corvinus Olomouc'ta Bohemya kralı ilan edildi; Brno işgal edildi",
+   "eski_dosya": "data/kronoloji_bosluk1219_b.js",
    "b": "Macar Kralı Matthias Corvinus Olomouc'ta Bohemya kralı seçtirildi",
    "d": "Matthias Corvinus, Bohemya Kralı Poděbradlı Jiří'ye karşı 3 Mayıs 1469'da Olomouc'ta kendini Bohemya kralı seçtirdi."
   },
@@ -61967,6 +61970,63 @@
    "d": "Eflak voyvodası Mihai 12.000 kişiyle Osmanlı’ya karşı yürüdü, Tuna’yı Turnul yakınında geçti ve burayı yıktı. Tarihçi Frigyes Pesty burayı Severin sayar; Osmanlı idaresinin bu tarihte bittiği kesin değildir.",
    "gun": "1596 güzü",
    "yer": "Turnu Severin"
+  },
+  {
+   "kimlik": "m-997920",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1515-10-11",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yeni": true,
+   "b": "I. François Milano'ya girdi: dükalık Fransa'nın eline geçti",
+   "d": "Marignano yenilgisinden sonra Milano kalesi 4 Ekim 1515'te teslim oldu. Dük Massimiliano Sforza ertesi gün Pavia'da kralın elini öpüp dükalık hakkından vazgeçti. I. François 11 Ekim'de Milano'ya girdi.",
+   "gun": "11 Ekim 1515",
+   "yer": "Milano, Pavia"
+  },
+  {
+   "kimlik": "m-997921",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1567-08-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yeni": true,
+   "b": "Bern Chablais ve Gex'ten çekildi: Savoya Dükalığı topraklarını geri aldı",
+   "d": "Lozan Antlaşması (30 Ekim 1564) Bern'in elindeki Gex, Chablais, Ternier ve Gaillard'ın Savoya düküne geri verilmesini öngörüyordu; dük de Vaud üzerindeki hakkından vazgeçti. Bern bu yerlerden ancak Ağustos 1567'de çekildi.",
+   "gun": "Ağustos 1567",
+   "yer": "Thonon, Gex, Annemasse"
+  },
+  {
+   "kimlik": "m-997922",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1760-09-08",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yeni": true,
+   "b": "Montreal teslim oldu: Kanada İngilizlerin eline geçti",
+   "d": "Vali Vaudreuil, 6 Eylül gecesi toplanan savaş meclisinin ardından teslim olmaya karar verdi. Görüşmeler 7 Eylül'de yapıldı, İngilizler 8 Eylül 1760'ta Montreal'e girdi. Vaudreuil'ün önerdiği şartlar bütün Kanada'nın teslimini kapsıyordu; Amherst çoğunu kabul etti, Fransız birliklerine savaş onuru tanımadı.",
+   "gun": "8 Eylül 1760",
+   "yer": "Montreal, Trois-Rivières"
   }
  ],
  "kunyeler": [

@@ -6532,3 +6532,5 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-IKIZ4-0101-5 (denenmedi): m-029075 ile m-940609 (Kızıl Ordu Minsk'te, 10 Aralık 1918) ikizdir; m-029075 ~/atlas-italya-0101 kopyasında değiştiği için birleştirilmedi.
 - [ ] B-IKIZ4-0101-6 (denenmedi): Mátyás'ın (24 Şubat 1443, SNL) ve Şah Abbas'ın (27 Ocak 1571, TDV) doğum tarihleri kayıttaki nottan alındı; kaynak sayfası bu turda yeniden açılmadı.
 - [ ] B-IKIZ4-0101-7 (denenmedi): Ç-IKIZ4-0101-1, -2 ve -3 için hakem araştırması yapılmadı.
+- [ ] B-BIRLESIK16-0101-1 (denenmedi): m-018100 (Hollanda'nın teslimi, 15 Mayıs 1940) metninden iki okunmamış ayrıntı çıkarıldı: Zeeland'daki birliklerin 17 Mayıs'a dek direnmesi ve Kraliçe Wilhelmina'nın 13 Mayıs'ta Londra'ya gidişi. Akademik kaynakta okunursa geri konur.
+- [ ] B-BIRLESIK16-0101-2 (açılamadı): TDV «Kılıcarslan I» sayfası 1 Ocak 2027'de 403 verdi; m-005080'in 1 Temmuz 1097 günü depodaki önceki okumaya dayanıyor, sayfa açılınca yeniden okunmalı.
