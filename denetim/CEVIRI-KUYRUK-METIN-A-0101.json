@@ -1,15 +1,80 @@
 {
  "not": "METIN-A-0101: metni değişen maddeler; ceviri_* dosyalarına dokunulmadı.",
- "silinen": [],
+ "silinen": [
+  "m-028259"
+ ],
  "maddeler": [
   {
-   "kimlik": "m-028259",
+   "kimlik": "m-023448",
    "dosya": "data/devletler.js",
-   "t": "1886-01-01",
+   "t": "1281-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Krallıkların en eski siyasî merkezi, Fada Ngurma’nın güneydoğusundaki Lompotangu’ydu."
+  },
+  {
+   "kimlik": "m-023453",
+   "dosya": "data/devletler.js",
+   "t": "1281-01-01",
    "alanlar": [
     "b"
    ],
-   "b": "Bunyoro kralı Kabalega, kıyı ticareti için Buganda’yla yarışıyordu"
+   "b": "Kvararafa krallığı yazılı kayıtlarda ilk kez XIV. yüzyılın ikinci yarısında, Kano ile savaşırken geçer"
+  },
+  {
+   "kimlik": "m-025592",
+   "dosya": "data/devletler.js",
+   "t": "1630-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Portekizlilerin Ndongo’dan çıkardığı Njinga, 1630’ların başında aldığı Matamba’yı Portekiz’e karşı savaşının üssü yaptı."
+  },
+  {
+   "kimlik": "m-027405",
+   "dosya": "data/devletler.js",
+   "t": "1840-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Yol boyunca katılanlarla topluluk büyümüştü. Zvangendaba yaylada öldü, Ngoniler buradan kollar hâlinde dağıldı."
+  },
+  {
+   "kimlik": "m-009727",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1453-06-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "II. Mehmed'in İstanbul'u fethiyle, Haliç karşısındaki Ceneviz kolonisi Galata (Pera) tarafsızlığını koruyamayıp teslim oldu; Osmanlı yönetimi kolonizasyon ayrıcalıklarının çoğunu tanısa da, cumhuriyetin Boğaz'daki bağımsız siyasî varlığı fiilen sona erdi. Bu, Cenova'nın Doğu Akdeniz koloni ağının çözülüşünün ilk büyük halkasıdır. Podesta Angelo Lomellino anahtarları padişaha elçilerle gönderip şehri savaşmadan bıraktı; Zağanos Paşa Galata’da II. Mehmed’in hâkimiyetini ilan etti."
+  },
+  {
+   "kimlik": "m-038521",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "t": "1301-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Daniil Aleksandroviç 1301’de Ryazan’a yürüyüp knez Konstantin’i esir etti. Oğlu Yuri birkaç yıl sonra Konstantin’i öldürttü ve Kolomna’yı elinde tuttu. Ryazan şehri Ryazan knezliğinde kaldı; Moskova 1303’te Mojaysk’ı da aldı."
+  },
+  {
+   "kimlik": "m-028147",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1881-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransızlar 1880’lerde iç kesime doğru yeniden ilerledi; Senegal nehri boyundaki almamilik Fransız Senegali’ne katıldı."
+  },
+  {
+   "kimlik": "m-025858",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1681-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Nyanoase merkezli Akwamu, Ga krallığına karşı yürüttüğü savaşı kazanıp kıyıya ulaştı. 1689’da batıdaki Agona’yı da aldı."
   },
   {
    "kimlik": "m-959503",
@@ -19,6 +84,17 @@
     "d"
    ],
    "d": "Aşanti orduları Akyem Kotoku ile Akyem Abuakwa’yı yendi. Abuakwa’nın elindeki Birim-Densu havzası da böylece Aşanti’ye geçti."
+  },
+  {
+   "kimlik": "m-028578",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1902-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bornu Fransa, İngiltere ve Almanya arasında paylaşıldı: kuzeybatısı Fransa’ya kaldı",
+   "d": "Kânim ile Damergu Fransız, merkezî Bornu İngiliz, Dikva ile güney kesimi Alman yönetimine bağlandı."
   },
   {
    "kimlik": "m-016534",
@@ -126,6 +202,15 @@
    "d": "Fransa ile Hollanda, Maroni ırmağının yukarı kolları arasındaki toprağı paylaşamıyordu. Hakem seçilen Rus İmparatoru III. Aleksandr sınırı Awa (Lawa) ırmağına koydu. Tartışmalı altın bölgesini de kapsayan batı yakası Hollanda’da, Maripasoula yöresinin bulunduğu doğu yakası Fransa’da kaldı."
   },
   {
+   "kimlik": "m-953110",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1677-06-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "1676 baharında Wu Sangui’ye katılan Shang Zhixin saf değiştirdi. İmparator unvanını geri verdi ve ordusuyla birlikte isyancılara karşı savaşmasını buyurdu. Babasının prenslik unvanı da ona geçti."
+  },
+  {
    "kimlik": "m-014622",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1810-07-09",
@@ -155,13 +240,33 @@
   {
    "kimlik": "m-014733",
    "dosya": "data/kronoloji_sinir_benelux.js",
-   "t": "1814-05-04",
+   "t": "1814-05-05",
    "alanlar": [
     "b",
     "d"
    ],
    "b": "Anvers kalesi Müttefiklere teslim edildi",
    "d": "Carnot’nun savunduğu Anvers kalesi Napolyon’un tahttan çekilmesinden sonra 18 Nisan’da beyaz bayrak çekti. Fransızlar 5 Mayıs 1814’e kadar bütün Belçika’yı boşalttı."
+  },
+  {
+   "kimlik": "m-016825",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1912-02-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İmparatoriçe dulunun Puyi adına yayımladığı ferman yönetimi bütün ulusa bıraktı ve ülkenin cumhuriyet olmasını istedi. Geçici cumhuriyet hükûmetini kurma yetkisi Yuan Shikai’ye verildi. Ferman Mançu, Moğol, Han, Müslüman ve Tibet topraklarının tek bir Çin Cumhuriyeti’nde birleşmesini öngörüyordu. Puyi iktidarı bıraktı, imparator unvanını korudu."
+  },
+  {
+   "kimlik": "m-018583",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1949-10-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Çin Halk Cumhuriyeti kuruldu, başkenti Pekin oldu",
+   "d": "Merkezî Halk Hükûmeti 1 Ekim 1949 tarihli bildirisiyle Çin Halk Cumhuriyeti’nin kurulduğunu ve başkentin Pekin olduğunu duyurdu."
   },
   {
    "kimlik": "m-009165",
@@ -173,6 +278,24 @@
    "d": "Aïr dağlarındaki Tuaregler bir sultanlık altında birleşti. XV. yüzyılda Agadez, Takedda’nın yerini alarak Sahra kervanlarının merkezi oldu."
   },
   {
+   "kimlik": "m-011160",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1549-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kayor önderi Amari Ngoone, Danki’de Jolof hükümdarını yendi. Kıyıdaki Valo ve Bawol birlikten koptu, Sin ve Salum da XVI. yüzyılda ayrıldı; Jolof iç kesimde küçüldü."
+  },
+  {
+   "kimlik": "m-018588",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-12-27",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Lahey Yuvarlak Masa Konferansı sonucunda Kraliçe Juliana 27 Aralık 1949'da Amsterdam'da egemenliği Endonezya Birleşik Devletleri'ne devretti; Batı Yeni Gine Hollanda'da kaldı. Bu devirle Banda Açe, Medan, Palembang, Semarang, Bancarmasin, Makassar çevresi, Ambon ve Kupang dahil 69 yerleşim (Hollanda Doğu Hint Adaları) Endonezya'ya geçti."
+  },
+  {
    "kimlik": "m-018658",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1960-08-15",
@@ -182,6 +305,24 @@
    ],
    "b": "Fransız Orta Kongosu, Kongo Cumhuriyeti (Brazzaville) adıyla bağımsız oldu",
    "d": "Kongo Cumhuriyeti (Brazzaville) 15 Ağustos 1960'ta Fransa'dan bağımsız oldu."
+  },
+  {
+   "kimlik": "m-018714",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1967-11-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Son Britanya birlikleri 29 Kasım’da ayrıldı; 30 Kasım 1967’de Aden ve Güney Arabistan’dan oluşan Güney Yemen Halk Cumhuriyeti ilan edildi."
+  },
+  {
+   "kimlik": "m-018808",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1990-05-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kuzey (Yemen Arap Cumhuriyeti) ve Güney Yemen 22 Mayıs 1990'da birleşerek Yemen Cumhuriyeti'ni kurdu; Ali Abdullah Salih başkan, Ali Salim el-Beyd başkan yardımcısı oldu. Başkent Sana, Aden ekonomik başkent oldu. Bu olayla Lahic ve Seyûn (Güney Yemen) birleşik Yemen Cumhuriyeti'ne geçti."
   },
   {
    "kimlik": "m-014740",
@@ -249,11 +390,11 @@
   {
    "kimlik": "m-949905",
    "dosya": "data/kronoloji_sinir_komsu.js",
-   "t": "1944-12-15",
+   "t": "1945-01-01",
    "alanlar": [
     "d"
    ],
-   "d": "Alman birlikleri çekilince Karadağ yeniden Yugoslav yönetimine geçti. Ülkedeki çarpışmalar Ocak 1945'te bitti."
+   "d": "Partizan birlikleri Ocak 1945'te bütün Karadağ'a hâkim oldu. Ülke yeniden Yugoslavya'nın parçası oldu."
   },
   {
    "kimlik": "m-970154",
@@ -350,7 +491,7 @@
   {
    "kimlik": "m-959708",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
-   "t": "1943-09-09",
+   "t": "1943-09-08",
    "alanlar": [
     "d"
    ],
@@ -458,6 +599,15 @@
    "d": "Kışın donmuş ırmakları geçen Fransız ordusu ülkeyi işgal etmiş, V. Willem 18 Ocak’ta İngiltere’ye kaçmıştı. Fransa antlaşmayla Hollanda’yı bağımsız bir devlet olarak tanıdı, ama onu fiilen kendine bağladı. Hollanda ayrıca Zeeuws-Vlaanderen’i (Terneuzen, Hulst), Maastricht’i ve Venlo’yu Fransa’ya bıraktı."
   },
   {
+   "kimlik": "m-959747",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1803-06-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Amiens Barışı bozulunca İngilizler Saint Lucia’nın ardından Tobago’ya yöneldi. 30 Haziran 1803’te karaya çıkan birlikler kente yürüdü; General César Berthier iki yüz kişilik garnizonuyla hemen teslim oldu. Ada 1814 barışıyla kesin olarak İngiltere’nin oldu."
+  },
+  {
    "kimlik": "m-959801",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1337-01-01",
@@ -511,7 +661,7 @@
    "alanlar": [
     "d"
    ],
-   "d": "1 Ekim 1777’deki San Ildefonso Antlaşması adanın iadesini öngörüyordu. Ada 1778’de Portekiz’e teslim edildi."
+   "d": "1 Ekim 1777’deki San Ildefonso Antlaşması adanın iadesini öngörüyordu. İspanyollar adada 24 Şubat 1777’den 31 Temmuz 1778’e kadar kaldı."
   },
   {
    "kimlik": "m-959847",
