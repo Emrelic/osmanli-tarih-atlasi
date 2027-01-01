@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1572,
+  "madde": 1607,
   "silinen": 754,
   "kunye": 73
  },
@@ -31,6 +31,20 @@
    "d": "Deng Ai'nin ordusu Çengdu'ya girdi ve hükümdar Liu Shan teslim oldu; Shu Han'ın başkenti Cao Wei'nin eline geçti."
   },
   {
+   "kimlik": "m-001373",
+   "dosya": "data/kronoloji_sinir_antik_roma.js",
+   "t": "0395-01-17",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "I. Theodosius 17 Ocak 395’te öldü; imparatorluk Arcadius (Doğu) ve Honorius (Batı) arasında kalıcı olarak ikiye bölündü. Mısır (Aegyptus) Doğu Roma idaresine girdi. Bu olayda ilgili yerleşimler: Asyut, Asvan, Süveyş, Reşîd (Rosetta), Demenhûr (Damanhur), Kafrüşşeyh, Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Ebûkîr, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Dâhile, Eski Kahire (Babilon Kalesi), Feremâ, Bubastis, Abydos (Ma'bad Abīdūs). Mısır'ın batısındaki Berka kentleri de (Bingazi, Merc, Beyzâ, Tobruk, Tulmeyse) Doğu payında kaldı.",
+   "yer": "Asyut, Asvan, Süveyş, Reşîd (Rosetta), Demenhûr (Damanhur), Kafrüşşeyh, Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Ebûkîr, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Dâhile, Eski Kahire (Babilon Kalesi), Feremâ, Bubastis, Abydos (Ma'bad Abīdūs), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
+  },
+  {
    "kimlik": "m-001425",
    "dosya": "data/olaylar_arkeoloji_zincir.js",
    "t": "0400-01-01",
@@ -41,6 +55,20 @@
     "AMERIKA-0101"
    ],
    "d": "Kuzey Liang'a bağlı Dunhuang'da altı komutanlık Li Hao'yu başa geçirdi; şehir Kuzey Liang'dan ayrıldı."
+  },
+  {
+   "kimlik": "m-002261",
+   "dosya": "data/kronoloji_sinir_antik_roma.js",
+   "t": "0661-07-29",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "Hz. Hasan'ın hilâfeti Muâviye'ye bıraktığı gün (25 Rebîülevvel 41 / 29 Temmuz 661) Mısır şehirleri Emevî Hilâfeti'ne geçti (TDV Mısır: Amr b. Âs 658'den beri Muâviye adına). Bu olayda ilgili yerleşimler: Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi). Mısır'a bağlı Berka kentleri de aynı idareye geçti: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
+   "yer": "Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
   },
   {
    "kimlik": "m-002274",
@@ -54,6 +82,48 @@
     "GUNEY-ASYA-0101"
    ],
    "d": "Kuşan Devleti'nin ve arkasından hüküm süren Kâbilşâhîler hânedanının yıkılmasından sonra Türkşâhîler dönemi başladı; Müslümanlar 44/664'te Kâbil'de Türkşâhî hükümdarını haraca bağlamıştı."
+  },
+  {
+   "kimlik": "m-002620",
+   "dosya": "data/kronoloji_sinir_antik_roma.js",
+   "t": "0750-08-05",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "II. Mervân 26 Zilhicce 132 / 5 Ağustos 750'de Mısır'da (Bûsîr) öldürüldü; Emevî devri sona erdi, Mısır Abbâsî hâkimiyetine girdi. Bu olayda ilgili yerleşimler: Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi). Mısır'a bağlı Berka kentleri de aynı idareye geçti: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
+   "yer": "Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
+  },
+  {
+   "kimlik": "m-003112",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0868-09-15",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "Ahmed b. Tolun vali vekili olarak Mısır'a girdi; Tolunoğulları'nın temelleri atıldı. Mısır'a bağlı Berka kentleri de onun idaresini izledi: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
+   "yer": "Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
+  },
+  {
+   "kimlik": "m-003351",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0905-01-11",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "Şeybân b. Ahmed teslim oldu, Abbâsî ordusu Fustat'a girdi; Tolunoğulları yıkıldı (Ocak 905). Mısır'a bağlı Berka kentleri de yeniden Abbâsî idaresine girdi: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
+   "yer": "Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
   },
   {
    "kimlik": "m-003673",
@@ -126,6 +196,34 @@
     "AMERIKA-0101"
    ],
    "d": "Robert Guiscard'ın dükalığı (1059) Calabria'yı kapsadı; Reggio Bizans'tan Norman dükalığına geçti."
+  },
+  {
+   "kimlik": "m-005915",
+   "dosya": "data/kronoloji_sinir_antik_roma.js",
+   "t": "1171-09-13",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "Selâhaddîn-i Eyyûbî Fâtımî hilâfetini ortadan kaldırıp Mısır'da Abbâsîler adına hutbe okuttu (10 Muharrem 567 / 13 Eylül 1171); Mısır şehirleri Eyyûbî hâkimiyetine geçti. (Asvan ve Feyyûm'un 969 sonrası zinciri mevcut kayıtlarındadır.) Bu olayda ilgili yerleşimler: Asyut, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi). Batıda Berka kentleri de gevşek biçimde Mısır'a bağlandı: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye.",
+   "yer": "Asyut, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye"
+  },
+  {
+   "kimlik": "m-007156",
+   "dosya": "data/kronoloji_sinir_antik_roma.js",
+   "t": "1250-04-30",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "Turan Şah 30 Nisan 1250'de öldürüldü; Eyyûbîlerin Mısır'daki devri sona erdi, Bahrî Memlûk Devleti kuruldu (648/1250). Bu olayda ilgili yerleşimler: Asyut, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi). Batıda Berka kentleri de gevşek bağlılıkla Memlüklere geçti: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye.",
+   "yer": "Asyut, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye"
   },
   {
    "kimlik": "m-007312",
@@ -2041,6 +2139,20 @@
    "d": "Yeni Fransa Kralı I. François, iki gün süren kanlı bir savaşta İsviçreli paralı askerleri yendi. Zafer Milano yolunu açtı; dükalık sonbaharda yeniden Fransız kontrolüne girdi. Savaş, dönemin en ağır kayıplı çarpışmalarından biri olarak \"devlerin savaşı\" diye anıldı."
   },
   {
+   "kimlik": "m-010657",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1517-04-13",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "21 Rebîülevvel 923'te (13 Nisan 1517) Tomanbay, yakalanışından yalnızca on dört gün sonra Kahire'de Bâbüzüveyle kapısında asılarak idam edildi. Bu infazla birlikte 1382'den beri süren Burcî Memlük Sultanlığı sona erdi; Mısır, Suriye ve Hicaz Osmanlı hakimiyetine girdi ve halifeliğin sembolik merkezi Kahire'den İstanbul'a taşındı. Memlüklere gevşek biçimde bağlı Berka kentlerinin (Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye, Derne, Ayn el-Ğazâle (Bomba)) Osmanlı'ya ne zaman bağlandıkları kesin değil.",
+   "yer": "Sevâkin, Halâib, Akīk, Tokar, Sinkat, Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye, Derne, Ayn el-Ğazâle (Bomba)"
+  },
+  {
    "kimlik": "m-010664",
    "dosya": "data/olaylar_ek5.js",
    "t": "1517-07-06",
@@ -2478,6 +2590,18 @@
    "yer": "Kayor"
   },
   {
+   "kimlik": "m-011194",
+   "dosya": "data/olaylar_lab19_bos_1119.js",
+   "t": "1551-08-15",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Bingazi, Berka, Merc, Beyzâ (Kirene), Tulmeyse, Ecdâbiye, Ayn el-Ğazâle (Bomba)"
+  },
+  {
    "kimlik": "m-011216",
    "dosya": "data/olaylar_fransa_kontrol_1027.js",
    "t": "1552-01-01",
@@ -2837,6 +2961,21 @@
    ],
    "eski_t": "1577-01-01",
    "gun": "985 (1577)"
+  },
+  {
+   "kimlik": "m-011708",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1581-07-26",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101",
+    "LAB3-0101"
+   ],
+   "d": "26 Temmuz 1581'de Genel Meclis Plakkaat van Verlatinghe ile II. Felipe'nin hükümdarlığından çekildi; Holland eyaleti (Leiden, Delft, Gelderland: Arnhem) bağımsız Birleşik Eyaletler'in çekirdeği oldu. Bu olayda ilgili yerleşimler: Leiden, Delft, Arnhem, Lahey (Den Haag). Güneyde isyancıların elindeki Tournai, Ypres ve Nieuwpoort da bu sırada Birleşik Eyaletler'in yanındaydı.",
+   "yer": "Leiden, Delft, Arnhem, Lahey (Den Haag), Tournai, Ypres, Nieuwpoort"
   },
   {
    "kimlik": "m-011723",
@@ -5193,6 +5332,18 @@
    "d": "Viyana Kongresi Nihaî Senedi'nin LXXX. maddesi Savoya'ya ait bazı komünleri İsviçre'ye katılan Cenevre'ye bırakmıştı. Sardinya ile İsviçre Torino'da bu devri uygulayan antlaşmayı imzaladı ve Cenevre'nin güney sınırını çizdi. Bu hat 1860'ta Savoya'nın Fransa'ya geçmesiyle Fransa–İsviçre sınırı oldu."
   },
   {
+   "kimlik": "m-014801",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1816-06-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "Birleşik Hollanda Krallığı ile Prusya Aachen'de sınırlarını belirledi. Üzerinde anlaşılamayan Moresnet çevresi iki devletin ortak yönetimine bırakıldı (Tarafsız Moresnet). Antlaşma sınırı Mook yakınına kadar çizdi; kuzeyi 7 Ekim 1816'da Kleve'de belirlendi. Güneydeki kesim 1839'da Belçika'ya geçti."
+  },
+  {
    "kimlik": "m-014804",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1816-12-08",
@@ -6058,6 +6209,18 @@
    "d": "Kâşgar'a giren Sâdık Bey 1864'te Ruslara tâbi oldu ve Kırgızların yaşadığı topraklar Rus idaresine geçti. Bu topraklar 1917'ye kadar Türkistan Genel Valiliği'nin Semireçye, Sirderya, Fergana ve Semerkant bölgelerine dahil edildi."
   },
   {
+   "kimlik": "m-015809",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1864-06-04",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Kuça (Kuqa), Yulduz havzası"
+  },
+  {
    "kimlik": "m-015832",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1865-05-05",
@@ -6080,6 +6243,18 @@
     "ITALYA-0101"
    ],
    "d": "3 Ekim 1866 Viyana Barışı'yla Avusturya, Venedik, Chioggia, Padova, Vicenza, Treviso, Rovigo, Verona, Mantova, Udine, Belluno ve Feltre'yi kapsayan Veneto'yu İtalya Krallığı'na bıraktı. Antlaşma Prusya-Avusturya Savaşı'nın ardından imzalandı; Venedik ve Veneto Fransa aracılığıyla İtalya'ya geçti ve devir ekim sonundaki plebisitle onaylandı."
+  },
+  {
+   "kimlik": "m-015861",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1867-01-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Kuça (Kuqa), Yulduz havzası"
   },
   {
    "kimlik": "m-015862",
@@ -6128,7 +6303,7 @@
     "BIRLESIK16"
    ],
    "eski_dosya": "data/kronoloji_cok_rusya.js",
-   "yer": "Gulca (Yining), Almalık (Almalığ)"
+   "yer": "Gulca (Yining), Almalık (Almalığ), Tekes vadisi"
   },
   {
    "kimlik": "m-015984",
@@ -6266,7 +6441,19 @@
    "dal": [
     "BIRLESIK16"
    ],
-   "yer": "Arktik Takımadalar (Ellesmere Adası, Devon Adası, Melville Adası, Baffin)"
+   "yer": "Arktik Takımadalar (Ellesmere Adası, Devon Adası, Melville Adası, Baffin, Kuzey Ellesmere, Cornwallis Adası (Resolute), Bathurst Adası (Kanada Arktiği), Prince Patrick Adası)"
+  },
+  {
+   "kimlik": "m-016232",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1881-08-19",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Gulca (Yining), Zaysan, Tekes vadisi"
   },
   {
    "kimlik": "m-016267",
@@ -6381,7 +6568,7 @@
     "BATI-0101"
    ],
    "d": "15 Kasım 1889'daki darbe monarşiyi devirdi ve Brezilya Birleşik Devletleri Cumhuriyeti'ni ilan etti. Paraguay ile sınır değişmedi. Bu hat 1872 Loizaga–Cotegipe Antlaşması'yla çizilmiş ve 1874'te işaretlenmişti; Iguazú ağzından Apa ağzına uzanıyordu. Apa ağzı ile Bahía Negra arasındaki Paraguay nehri kesimi 1927'ye kadar antlaşmayla tanımlanmadı. Desterro, Paranaguá ve Vitória’nın bulunduğu eski imparatorluk eyaletleri de federasyonun eyaletleri oldu.",
-   "yer": "Desterro (Florianópolis), Paranaguá, Vitória (Espírito Santo)"
+   "yer": "Desterro (Florianópolis), Paranaguá, Vitória (Espírito Santo), Jataizinho, São Pedro do Turvo, Campos Novos Paulista"
   },
   {
    "kimlik": "m-016420",
@@ -6639,7 +6826,7 @@
     "DOGU-ASYA-0101"
    ],
    "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı. Kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da aynı gün Cumhuriyet'e geçti.",
-   "yer": "Leshou, Nantou (Xin’an)"
+   "yer": "Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası"
   },
   {
    "kimlik": "m-016869",
@@ -8277,6 +8464,18 @@
    "d": "Eylül'de Macar sınırını geçen Kızılordu Budapeşte'ye saldırıya başladı; 1944-45 kışında şehir kuşatıldı. Alman ve Macar kuvvetleri başkenti savunurken Ok-Haç milisleri Yahudilere şiddeti sürdürdü."
   },
   {
+   "kimlik": "m-018397",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1944-11-12",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Gulca (Yining), Tekes vadisi"
+  },
+  {
    "kimlik": "m-018408",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1945-01-19",
@@ -8720,7 +8919,19 @@
     "BATI-0101"
    ],
    "d": "Leshou yerleşiminin sahibi Çin Cumhuriyeti iken Çin Halk Cumhuriyeti oldu. Bu ilânla Pekin, Tiencin, Mukden, Şanghay, Nanking, Xi'an, Lanzhou ve Ürümçi dahil KKP denetimindeki Çin, Çin Halk Cumhuriyeti'ne geçti. Hong Kong sınırındaki Nantou da aynı zincirde yer alır.",
-   "yer": "Leshou, Nantou (Xin’an)"
+   "yer": "Leshou, Nantou (Xin’an), Yulduz havzası"
+  },
+  {
+   "kimlik": "m-018587",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1949-10-20",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Gulca (Yining), Tekes vadisi"
   },
   {
    "kimlik": "m-018588",
@@ -15940,6 +16151,37 @@
    "d": "Zhu Yuanzhang 10 Nisan 1356'da Yuan'ın Jiqing şehrini (Nanking) aldı ve güneydeki rakiplerine karşı üs yaptı. Şehir on iki yıl sonra Ming hanedanının ilk başkenti oldu."
   },
   {
+   "kimlik": "m-613015",
+   "dosya": "data/kronoloji_sinir_almanya_1866.js",
+   "t": "1810-01-14",
+   "alanlar": [
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "eski_t": "1810-01-01",
+   "d": "Napolyon'un 14 Ocak 1810 kararnamesiyle Hannover, Elbe'nin sağındaki Lauenburg dışında Westfalya'ya verildi; devir 1 Mart'ta yapıldı. Hannover, Stade, Verden ve Lüneburg krallığa girdi. Aynı yılın sonunda krallık kuzeydeki toprakları Fransa'ya bıraktı.",
+   "gun": "14 Ocak 1810 (kararname)",
+   "yer": "Hannover, Stade, Verden, Lüneburg"
+  },
+  {
+   "kimlik": "m-613016",
+   "dosya": "data/kronoloji_sinir_almanya_1866.js",
+   "t": "1810-12-13",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "d": "Fransa, Lippe ağzından Lauenburg'a çekilen hattın kuzeyini kendine kattı. Westfalya Osnabrück ile Minden'i, Berg de Münster'i yitirdi. Stade, Verden ve Lüneburg da Westfalya'dan Fransa'ya geçti.",
+   "yer": "Osnabrück, Münster, Minden, Stade, Verden, Lüneburg"
+  },
+  {
    "kimlik": "m-613029",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1774-03-23",
@@ -16615,6 +16857,18 @@
    "d": "Hokand hanlığı Çu vadisinde Pişpek’i ve Narın boyunda başka kaleleri kurup Kırgız boylarından vergi aldı."
   },
   {
+   "kimlik": "m-945033",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1865-01-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Gulca (Yining), Tekes vadisi"
+  },
+  {
    "kimlik": "m-945302",
    "dosya": "data/kronoloji_sinir_asya.js",
    "t": "1674-04-21",
@@ -16643,6 +16897,18 @@
    "b": "Fransız birlikleri Sûf vahalarına girdi",
    "d": "Tuggurt’un düşüşünden sonra Fransız birlikleri 13 Aralık’ta Sûf’a vardı, birkaç gün içinde merkez el-Vâdî’ye ulaştı ve bölge Fransız idaresine girdi.",
    "gun": "13 Aralık 1854"
+  },
+  {
+   "kimlik": "m-947015",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1877-10-18",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Aksu (Tarım), Yulduz havzası"
   },
   {
    "kimlik": "m-949002",
@@ -22359,7 +22625,7 @@
    "yeni": true,
    "b": "Amursana İli'nin alındığını bildirdi; Gulca Qing'e geçti",
    "d": "Dawaçi Tekes yönüne kaçınca Amursana'nın öncülük ettiği Qing ordusu savaşmadan İli'ye girdi. Gulca, Almalık, Manas ve Cungarya havzası Qing'e geçti. Aynı yılın sonbaharında Amursana ayaklanacak, savaş 1757'ye dek sürecekti.",
-   "yer": "Gulca (Yining)"
+   "yer": "Gulca (Yining), Tekes vadisi, Yulduz havzası"
   },
   {
    "kimlik": "m-991562",
@@ -22549,6 +22815,261 @@
    "b": "Fransa Markiz Adaları’nı ilhak etti; Nuku Hiva haziranda alındı",
    "d": "Amiral Dupetit-Thouars Mayıs 1842’de takımadanın güneyini, haziranda Nuku Hiva’nın bulunduğu kuzeybatı grubunu Fransa adına aldı. Taiohae koyuna bir kale yapıldı. Yerli halkın direnişi nedeniyle adalarda 1859’a kadar asker tutuldu.",
    "yer": "Taiohae (Nuku Hiva)"
+  },
+  {
+   "kimlik": "m-993101",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "0643-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Amr b. Âs Berka'yı aldı; bölge Roma İmparatorluğu'ndan (Bizans) çıktı",
+   "d": "Mısır'ı alan Amr b. Âs, 643 başında batıya yürüdü ve Berka'yı neredeyse direnişsiz ele geçirdi. Kentte sürekli bir garnizon bırakıldı. Bingazi, Merc, Beyzâ (Kirene), Tobruk ve Tulmeyse Râşid halifelerin idaresine girdi.",
+   "yer": "Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
+  },
+  {
+   "kimlik": "m-993102",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "0914-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Fâtımîler Berka'yı Abbâsîlerden aldı",
+   "d": "Fâtımîlerin 913-915'te Mısır'a açtığı sefer başarısız kaldı, ama Berka ellerinde kaldı. Bingazi, Merc, Beyzâ (Kirene), Tobruk ve Tulmeyse Fâtımî idaresine geçti.",
+   "yer": "Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
+  },
+  {
+   "kimlik": "m-993103",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1051-05-15",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Berka Fâtımîlerden koptu; bölge Benî Süleym'e kaldı",
+   "d": "Berka'daki Benî Kurre'nin emîri Cebbâre b. Muhtâr, Fâtımîleri bırakıp Zîrî emîri Muizz b. Bâdîs'e bağlandı. Ardından gelen göçebe Arap kabilelerinden Benî Hilâl batıya geçti, Berka Benî Süleym'e kaldı. Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse ve Ecdâbiye'de merkezî bir idare kalmadı.",
+   "yer": "Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye"
+  },
+  {
+   "kimlik": "m-993104",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1581-11-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Farnese Tournai'yi aldı",
+   "d": "İspanya kralının Alçak Ülkeler valisi Alessandro Farnese, kuşattığı Tournai'yi 30 Kasım 1581'de ele geçirdi. Kent Birleşik Eyaletler'den çıkıp Habsburg idaresine döndü.",
+   "yer": "Tournai"
+  },
+  {
+   "kimlik": "m-993105",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1583-07-16",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Dunkerque teslim oldu, Nieuwpoort onu izledi",
+   "d": "Farnese'nin kuşattığı Dunkerque 16 Temmuz 1583'te teslim oldu. Nieuwpoort, Diksmuide, Bergues ve Veurne hemen ardından Habsburg idaresine döndü.",
+   "yer": "Nieuwpoort, Dunkerque"
+  },
+  {
+   "kimlik": "m-993106",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1584-04-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Ypres Farnese'ye teslim oldu",
+   "d": "Uzun süre abluka altında kalan Ypres 7 Nisan 1584'te teslim oldu ve Habsburg idaresine döndü. Brugge ile Gent aynı yıl onu izledi.",
+   "yer": "Ypres"
+  },
+  {
+   "kimlik": "m-993107",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1803-06-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Fransız birlikleri Hannover şehrine girdi",
+   "d": "Sulingen Konvansiyonu'ndan iki gün sonra Mortier'nin birlikleri elektörlüğün başkentine girdi. Kısa süre sonra bütün ülke Fransız işgali altındaydı; işgal 1805 sonbaharına kadar sürdü.",
+   "yer": "Hannover"
+  },
+  {
+   "kimlik": "m-993108",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1805-10-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Hannover'de Fransız işgali bitti",
+   "d": "Fransız ordusu Avusturya seferi için ülkeden çekildi; Prusya birlikleri 26 Ekim 1805'te Hannover şehrine girdi.",
+   "yer": "Hannover"
+  },
+  {
+   "kimlik": "m-993109",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1806-01-27",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Prusya Hannover'i işgal etti ve ilhakını ilan etti",
+   "d": "Fransa ile anlaşan Prusya, birliklerini 27 Ocak 1806'da Hannover'e soktu; 1 Nisan'da ülkeyi kesin olarak kendine kattığını bildirdi. Bu adım Prusya'yı Britanya ile savaşa götürdü.",
+   "yer": "Hannover"
+  },
+  {
+   "kimlik": "m-993110",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1806-11-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Mortier Hannover'i yeniden Fransa adına devraldı",
+   "d": "Prusya'nın Jena'daki yenilgisinden sonra Mareşal Mortier 4 Kasım 1806'da Hannover'i Napolyon adına devraldı. Ülke 1810'da Westfalya'ya verilene kadar Fransız yönetiminde kaldı.",
+   "yer": "Hannover"
+  },
+  {
+   "kimlik": "m-993111",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1813-11-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Hannover hükûmeti yeniden göreve başladı",
+   "d": "Leipzig'den sonra Westfalya ve Fransız idaresi çöktü; Hannover bakanlığı 4 Kasım 1813'te yeniden görevdeydi. Stade, Verden ve Lüneburg Fransa'dan Hannover'e döndü.",
+   "yer": "Stade, Verden, Lüneburg, Hannover"
+  },
+  {
+   "kimlik": "m-993112",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1807-07-09",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Cottbus Prusya'dan Saksonya'ya geçti",
+   "d": "Tilsit'te Prusya ile imzalanan barışın 12. maddesi, Aşağı Lausitz'deki Cottbus çevresini Saksonya kralına bıraktı.",
+   "yer": "Cottbus"
+  },
+  {
+   "kimlik": "m-993114",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1815-06-09",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Viyana: Cottbus kesin olarak Prusya'ya döndü",
+   "d": "Viyana Kongresi'nin son senedi, Cottbus çevresini Prusya'nın yeniden kazandığı yerler arasında saydı; Saksonya'nın buradaki hakkı sona erdi.",
+   "yer": "Cottbus"
+  },
+  {
+   "kimlik": "m-993115",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "0978-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Fâtımî halifesi Trablus, Surt ve Ecdâbiye'yi Bulukkîn b. Zîrî'ye verdi",
+   "d": "İfrîkıye'yi Fâtımîler adına yöneten Bulukkîn b. Zîrî, 978'de Trablus, Surt ve Ecdâbiye'nin idaresini de aldı. Berka ise doğrudan halifeye bağlı kaldı.",
+   "yer": "Ecdâbiye, Trablus"
+  },
+  {
+   "kimlik": "m-993116",
+   "dosya": "data/olaylar_postit_665.js",
+   "t": "1930-11-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "POSTIT3-0101"
+   ],
+   "yeni": true,
+   "b": "Norveç Sverdrup Adaları'nda Kanada egemenliğini tanıdı",
+   "d": "Otto Sverdrup'un keşfettiği Axel Heiberg, Ellef Ringnes ve komşu adalar üzerindeki Norveç iddiası sona erdi. 8 Ağustos'ta başlayan nota değişimi 5 Kasım 1930'da tamamlandı ve Norveç, adalarda Britanya tacının Kanada adına egemenliğini tanıdı.",
+   "yer": "Axel Heiberg Adası, Ellef Ringnes Adası (Isachsen)"
   }
  ],
  "kunyeler": [
