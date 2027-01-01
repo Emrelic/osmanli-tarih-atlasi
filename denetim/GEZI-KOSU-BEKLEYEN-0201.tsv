@@ -1,0 +1,215 @@
+sira	kunye	anahtar	kimlik	toprak	yer	kosuda	bugun	baslik
+1	kazak-hanligi	1468-01-01#1	m-945004	E	Kökçetav (Kokçetav); Irgiz (Irgız); Petropavlovsk (Kızılcar)	altinorda; altinorda; altinorda	kazak-hanligi; kazak-hanligi; kazak-hanligi	Ebulhayr ulusu dağıldı, bozkır Kazak hanlarına geçti
+4	kazak-hanligi	1526-01-01#1	m-945011	E	Issık Göl havzası; Narın (Naryn); Balasagun (Ak-Beşim); Karakol; Balıkçı (Balykchy); Kegen	mogulistan; mogulistan; mogulistan; -; -; -	kazak-hanligi; kazak-hanligi; kazak-hanligi; kazak-hanligi; kazak-hanligi; kazak-hanligi	Moğul hanları Tanrı Dağları’ndan çekildi, yöre Kazak ve Kırgızlara kaldı
+6	kazak-hanligi	1580-01-01#1	m-945013	E	Issık Göl havzası; Narın (Naryn); Balasagun (Ak-Beşim); Karakol; Balıkçı (Balykchy); Kegen	mogulistan; mogulistan; mogulistan; -; -; -	__BOSLUK__; __BOSLUK__; __BOSLUK__; __BOSLUK__; __BOSLUK__; __BOSLUK__	Hak Nazar Han öldü, Kırgız boyları Kazak hanlığından ayrıldı
+8	kazak-hanligi	1681-01-01#1	m-945017	E	Karakol; Balıkçı (Balykchy); Kegen	-; -; -	cungar; cungar; cungar	Galdan Han Yedisu’yu Kazaklardan aldı, Issık Göl çevresine yayıldı
+10	kazak-hanligi	1723-01-01#2	m-945018	E	Taşkent; Türkistan (Yesi); Sayram (İsficâb); Çimkent; Taraz (Evliya-Ata); Otrar; Şardara; Talas	buhara; kazak-hanligi; kazak-hanligi; kazak-hanligi; kazak-hanligi; kazak-hanligi; -; -	cungar; cungar; cungar; cungar; cungar; cungar; cungar; cungar	Cungarlar Sayram, Türkistan ve Taşkent’i işgal etti
+12	kazak-hanligi	1758-01-01#1	m-945020	E	Taşkent; Issık Göl havzası; Narın (Naryn); Balasagun (Ak-Beşim); Karakol; Balıkçı (Balykchy); Kegen; Talas; Şardara	buhara; kazak-hanligi; kazak-hanligi; kazak-hanligi; -; -; -; -; -	kazak-hanligi; __BOSLUK__; __BOSLUK__; __BOSLUK__; __BOSLUK__; __BOSLUK__; __BOSLUK__; __BOSLUK__; kazak-hanligi	Cungarlar çekildi: Sirderya şehirleri Kazaklara, Issık Göl Kırgızlara kaldı
+14	kazak-hanligi	1784-01-01#1	m-945021	E	Taşkent; Şardara	buhara; -	taskent-beyligi; taskent-beyligi	Yunus Hoca Taşkent’te idareyi ele aldı
+21	osmanli	1410-01-01#2	m-009298	E	Manisa	__BOSLUK__	mehmed-celebi	Manisa'nın Çelebi Mehmed idaresine girişi — Saruhanoğulları Manisa kolunun sonu
+29	osmanli	1806-12-12#1	m-948004	E	Belgrad	d:osmanli	d:osmanli+isg:sirbistan-prensligi	Belgrad şehrinin Sırp isyancılara kaybı
+30	osmanli	1828-10-05#2	m-957008	E	Livadya	yunanistan	d:osmanli+isg:yunanistan	Yunan kuvvetleri Livadya ve İstefe’yi aldı
+35	osmanli	1919-08-04#2	m-017487	E	Peşte	macaristan-naiplik	isg:romanya-kralligi+macaristan-naiplik	Romanya ordusu Budapeşte'ye girdi — Kun'un kaçışının üç gün sonrası
+37	bizans	1296-01-01#1	m-956047	E	Karistos (Kızılhisar)	venedik	euboea-negroponte	Bonifacio da Verona Karistos’u Bizans’tan geri aldı
+38	bizans	1322-01-01#1	m-949002	E	Karytaina (Karítaina)	-	bizans	Karytaina ve Akova kaleleri Bizans valisine satıldı
+39	bizans	1335-01-01#1	m-944002	E	Tırhala; Yenişehir (Larissa); Kalabaka (Kalambaka); Kardiçe (Karditsa); Alasonya (Elassona)	__BOSLUK__; __BOSLUK__; katalan; katalan; katalan	bizans; bizans; bizans; bizans; bizans	III. Andronikos Epir garnizonlarını Tesalya'dan çıkardı; Tırhala ve Kalabaka Bizans'a bağlandı
+40	bizans	1346-06-15#2	m-949015	E	Yeni Foça; Eski Foça (Fokaia); İpsara (Psara)	nokta yok; nokta yok; cenova	sakiz-maona; sakiz-maona; sakiz-maona	Vignoso Sakız’dan sonra iki Foça’yı aldı
+41	bizans	1348-01-01#1	m-949016	E	Eski Foça (Fokaia); Yeni Foça	nokta yok; nokta yok	bizans; bizans	Bizans iki Foça’yı geri aldı
+42	bizans	1351-01-01#1	m-949018	E	Yeni Foça	nokta yok	sakiz-maona	Yeni Foça yeniden Cenevizlilerin
+43	bizans	1358-01-01#1	m-949019	E	Eski Foça (Fokaia)	nokta yok	sakiz-maona	Eski Foça yeniden Cenevizlilerin
+44	bizans	1382-01-01#1	m-944013	E	Tırhala; Yenişehir (Larissa); Golos (Volos); Kalabaka (Kalambaka); Kardiçe (Karditsa); Alasonya (Elassona); Pharsalus (Tesalya)	__BOSLUK__; __BOSLUK__; katalan; katalan; katalan; katalan; __BOSLUK__	bizans; bizans; bizans; bizans; bizans; bizans; bizans	Tesalya beyi Bizans’ın üstünlüğünü tanıdı
+45	bizans	1388-05-02#1	m-008886	E	Atina	atinadukaligi	atina-dukaligi	Nerio Acciaiuoli Atina'yı aldı: Katalan Dukalığı sona erdi, Floransalı dukalar devri başladı
+51	sadi	1552-01-01#1	m-943701	E	Vecde (Oujda)	sadi	d:osmanli	Osmanlı ile Fas arasında sınır Muluya nehri oldu
+55	sadi	1659-01-01#1	m-012611	E	Merakeş	fas	__BOSLUK__	Ahmed el-Abbas öldürülerek Sâdî hanedanı sona erdi
+57	bolivya-cumhuriyeti	1879-12-01#1	m-960004	E	San Pedro de Atacama	bolivya-cumhuriyeti	bolivya-cumhuriyeti+isg:sili-cumhuriyeti	Şili birlikleri San Pedro de Atacama çevresine kesin olarak yerleşti
+58	bolivya-cumhuriyeti	1884-04-04#1	m-016295	E	Tocopilla	bolivya-cumhuriyeti	sili-cumhuriyeti	Valparaíso Mütarekesi — Bolivya'nın Pasifik kıyısı fiilen Şili'de kaldı
+59	bolivya-cumhuriyeti	1888-07-12#1	m-016376	E	Tocopilla	bolivya-cumhuriyeti	sili-cumhuriyeti	Antofagasta ili kuruldu — Tocopilla, Antofagasta ve Taltal departmanlarıyla Şili'nin yeni ili
+60	bolivya-cumhuriyeti	1902-08-06#2	m-960001	E	Xapuri	-	bolivya-cumhuriyeti+isg:acre-isyancilari	Acre isyancıları Xapuri'deki Bolivya garnizonuna saldırdı
+61	bolivya-cumhuriyeti	1903-01-24#1	m-960002	E	Puerto Alonso (Porto Acre)	nokta yok	bolivya-cumhuriyeti+isg:acre-isyancilari	Puerto Alonso'daki Bolivya garnizonu isyancılara teslim oldu
+63	cungar	1634-01-01#2	m-946019	E	Omsk	-	cungar	Cungarlar orta İrtiş bozkırına yerleşti
+66	cungar	1679-01-01#1	m-947010	E	Turfan; Hâmi (Kumul)	mogulistan; mogulistan	cungar; cungar	Cungar hanı Galdan Hami ile Turfan’ı aldı
+69	cungar	1724-01-01#1	m-013363	E	Kalmuk bozkırı	rusya	kalmuk-hanligi	İdil Kalmukları Rusya'ya bağlandı
+71	sili-cumhuriyeti	1879-11-23#1	m-991210	E	Iquique	sili-cumhuriyeti	isg:sili-cumhuriyeti+peru-cumhuriyeti	Şili kuvvetleri Iquique'yi teslim aldı
+77	aragon	1284-09-01#1	m-952007	E	Albarrasin (Albarracín)	-	aragon	III. Pedro Albarracín'i aldı, Lara beyliği sona erdi
+80	aragon	1298-01-01#1	m-023637	E	Mayorka (Palma)	mayorka	aragon	Mayorka Krallığı, Aragon'a vasal olma şartıyla II. Jaume'ye geri verildi
+81	aragon	1298-06-29#1	m-952011	E	Menorka (Mahon); Vielha	aragon; -	mayorka; aragon+isg:mayorka	Argelers antlaşması: Balear Adaları Mayorka kralına geri verildi
+82	aragon	1313-01-01#1	m-952044	E	Vielha	-	aragon	Aran vadisi Aragon'a geri verildi
+86	mogulistan	1416-01-01#1	m-009310	E	Kaşgar	mogulistan	timurlu	Uluğ Bey Kâşgar'a hâkim oldu, Duğlatlar Tarım'dan uzaklaştırıldı
+87	mogulistan	1480-03-13#1	m-947008	E	Kaşgar; Yarkent (Şaçe); Hotan	mogulistan; mogulistan; mogulistan	__BOSLUK__; __BOSLUK__; __BOSLUK__	Mirza Ebûbekir Yûnus Han’ı Yarkent önünde yendi, Kaşgar’ı aldı
+89	siyam-chakri	1782-04-06#3	m-014004	E	Nakhon Pathom (Phra Pathom)	tonburi	siyam-chakri	Siyam Krallığı (Rattanakosin / Chakri Hanedanı) egemenliğine geçti — Nakhon Pathom
+92	siyam-chakri	1909-07-09#1	m-016763	E	Kedah (Alor Setar); Kelantan (Kota Bharu)	ingiliz-malaya; ingiliz-malaya	federe-olmayan-malay-devletleri; federe-olmayan-malay-devletleri	Bangkok Antlaşması onaylandı — Siyam–Malaya sınırı çizildi
+95	eflak	1854-08-20#1	m-963007	E	Bükreş; Krayova (Craiova); Tırgovişte	v:osmanli; v:osmanli; v:osmanli	isg:avusturya+v:osmanli; isg:avusturya+v:osmanli; isg:avusturya+v:osmanli	Avusturya ordusu Eflak'a girdi
+99	kastilya	1296-07-27#1	m-952009	E	Cartagena	kastilya	aragon	Cartagena Aragon'a teslim oldu
+102	konbaung	1775-01-01#1	m-013903	E	Lamphun (Haripuñjaya)	konbaung	tonburi	Taksin'in Siyam orduları Chiang Mai'yi Birmanya'dan aldı; Lamphun ve çevresi Thonburi nüfuzuna geçti
+105	rusya	1814-03-31#1	m-014726	E	Paris	fransa-cumhuriyet	fransa-cumhuriyet+isg:rusya	Müttefik ordular Paris’e girdi
+106	rusya	1915-05-11#1	m-974008	E	Malazgirt (Manzikert)	-	d:osmanli+isg:rusya	Ruslar Malazgirt’i işgal etti
+107	rusya	1915-08-11#1	m-974010	E	Malazgirt (Manzikert)	-	d:osmanli+isg:rusya	Ruslar Malazgirt’i yeniden aldı
+108	rusya	1917-07-01#1	m-991010	E	Ternopil (Tarnopol)	nokta yok	avusturya	Rus işgali Ternopil'de sona erdi
+116	toungoo	1763-01-01#1	m-013742	E	Lamphun (Haripuñjaya)	konbaung	__BOSLUK__	Konbaung Birmanyası Lan Na'nın güneyini (Lamphun ve Chiang Mai) yeniden fethetti
+119	ming-hanedani	1616-02-17#1	m-012148	E	Hetu Ala (Xinbin)	nokta yok	qing-hanedani	Nurhaci "Sonraki Jin"i (Qing'in öncülü) ilan etti
+120	sirbistan-nemanjic	1356-01-01#2	m-940503	E	Arta	bizans	epir-despotlugu	II. Nikeforos Epir Despotluğu'nu yeniden kurdu; Sırp idaresi Arta ve Yanya'da sona erdi
+121	sirbistan-nemanjic	1356-01-01#3	m-944010	E	Tırhala; Yenişehir (Larissa); Golos (Volos); Kalabaka (Kalambaka); Kardiçe (Karditsa); Alasonya (Elassona); Pharsalus (Tesalya)	__BOSLUK__; __BOSLUK__; katalan; katalan; katalan; katalan; __BOSLUK__	epir-despotlugu; epir-despotlugu; epir-despotlugu; epir-despotlugu; epir-despotlugu; epir-despotlugu; epir-despotlugu	II. Nikeforos Tesalya’yı aldı
+122	sirbistan-nemanjic	1392-11-21#1	m-940502	E	Priştine; Yenipazar (Novi Pazar); Prizren; Peç (Pejë); Kosova Ovası (Kosovo Polje)	sirbistan-nemanjic; sirbistan-nemanjic; sirbistan-nemanjic; sirbistan; sirbistan-nemanjic	v:osmanli; v:osmanli; v:osmanli; v:osmanli; v:osmanli	Vuk Branković Sultan Bayezid'e boyun eğdi
+124	afganistan	1893-01-01#1	m-947011	E	Hezâre dağları (bölge)	nokta yok	afganistan	Abdurrahman Han Hezârelerin dağlık yurdunu fethetti
+129	fas	1907-08-05#1	m-016717	E	Dârülbeyzâ (Anfa)	fas	fas+isg:fransa-cumhuriyet	Fransa Dârülbeyzâ'yı (Kazablanka) bombalayıp işgal etti
+132	fransa-cumhuriyet	1863-06-10#1	m-015786	E	Tenochtitlan (Mexico City); Veracruz (Villa Rica de la Vera Cruz); Puebla de los Ángeles	meksika; meksika; meksika	isg:fransa-cumhuriyet+meksika; isg:fransa-cumhuriyet+meksika; isg:fransa-cumhuriyet+meksika	Fransız ordusu Mexico City'ye girdi
+134	funj	1786-01-01#1	m-572029	E	Kordofan; Bâra; Er-Rahad; Ümmü Rüvâbe; Sodirî; Dilling; Kâdûglî; Talodi; Ebû Zabed; Muglad; Bâbanûsa; Ğubeyş; Tendelti; Ümmü Bedr	funj; funj; funj; funj; funj; funj; funj; funj; funj; funj; funj; funj; funj; funj	darfur; darfur; darfur; darfur; darfur; darfur; darfur; darfur; darfur; darfur; darfur; darfur; darfur; darfur	Darfur Sultanlığı Kordofan’ı aldı
+135	ispanya	1663-05-22#1	m-952126	E	Évora	portekiz	ispanya	İspanyol ordusu Évora'ya girdi
+136	ispanya	1876-02-29#1	m-949806	E	Colo (Jolo)	sulu-sultanligi	isg:ispanya+sulu-sultanligi	İspanyollar Sulu'nun merkezi Jolo'yu hücumla aldı
+138	karadag	1916-01-25#1	m-940118	E	Podgorica	karadag	isg:avusturya+karadag	Karadağ teslim oldu: Avusturya-Macaristan işgali
+145	mehdi	1885-12-31#1	m-943370	E	Deym Zübeyr	-	__BOSLUK__	Mehdîler Bahrülgazâl'den çekildi
+146	mehdi	1897-03-01#1	m-943371	E	Bor	-	mehdi	Mehdîler Bor'da garnizon kurdu
+153	yarkent-hanligi	1591-01-01#1	m-947009	E	Turfan	mogulistan	yarkent-hanligi	Yarkent hanı Muhammed’in hutbesi Kuça, Karaşar ve Turfan’da okundu
+156	angkor-kmer	1281-01-01#1	m-007643	E	Lopburi	sukhothai	lavo	Lopburi: Khmer yönetimi sona eriyor, Lavo bağımsızlaşıyor (13. yy sonu)
+158	buhara	1709-01-01#1	m-013167	E	Hokand	buhara	hokand	Şâhruh Bî Çadak hocalarını yenip Hokand'da hükümdar oldu
+161	frankfurt-serbest-sehri	1815-06-09#1	m-612001	E	Frankfurt	almanya	frankfurt-serbest-sehri	Frankfurt serbest şehir oldu
+167	herat-emirligi	1863-01-01#1	m-947016	E	Gur (Çağçaran, bölge)	nokta yok	afganistan	Dost Muhammed Han Herat’ı aldı
+169	hurmuz-sultanligi	1331-01-01#1	m-943811	E	Manama (Bahreyn)	__BOSLUK__	hurmuz-sultanligi	Hürmüz hükümdarı Bahreyn'i aldı
+171	ingiliz-hindistani	1889-01-29#1	m-991238	E	Loikaw	san-devletleri	karenni	Doğu Karenni İngiliz tâbiliğine girdi; Sawlawi atandı
+180	lur-i-kucek	1590-01-01#1	m-011797	E	Luristan	safevi+v:osmanli	lur-i-kucek+v:osmanli	İstanbul Antlaşması'yla Luristan Osmanlı idaresine bağlandı
+187	qing-hanedani	1865-01-01#3	m-945033	E	Gulca (Yining); Almalık (Almalığ)	qing-hanedani; qing-hanedani	__BOSLUK__; __BOSLUK__	İli’de Maizmuzat sultan ilan edildi, vadi Qing idaresinden çıktı
+189	sam-devleti	1922-04-05#1	m-978403	E	Süveyde (es-Suwayda); Salhad (Salkhad); Havran	d:osmanli+isg:suriye-lubnan-mandasi; d:osmanli+isg:suriye-lubnan-mandasi; -	d:osmanli+isg:cebel-durzi-devleti; d:osmanli+isg:cebel-durzi-devleti; d:osmanli+isg:cebel-durzi-devleti	Cebel Dürzî, Şam Devleti'nden ayrılarak ayrı devlet oldu
+192	venedik	1339-01-24#1	m-008290	E	Treviso	nokta yok	venedik	Treviso'nun alınması — ilk Terraferma tecrübesi
+193	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1924-10-13	m-017779	E	Mekke	hicaz-kralligi	suud-ucuncu	Mekke Suudiler'e geçti, Şerif Hüseyin'in krallığı sona erdi
+195	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1939-03-16	m-018041	E	Prag	bohemya-moravya-protektorasi	bohemya-moravya-protektorasi+isg:almanya	Bohemya ve Moravya Alman Reich'ının himayesine alındı: Bohemya-Moravya Protektorası kuruldu (Olomouc, Brno)
+197	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1940-08-03	m-018124	E	Vilnius	sovyet-rusya	isg:sovyet-rusya+polonya	Litvanya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Vilnius, Kaunas, Šiauliai)
+198	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1941-11-27	m-018217	E	Gondar	habesistan+isg:italya	habesistan	Gondar'ın teslimiyle İtalyan Doğu Afrikası'nın son direniş noktası düştü, Habeşistan toprakları İtalyan idaresinden çıktı
+200	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1943-01-23	m-018269	E	Trablus	libya-ingiliz-askeri-idaresi	isg:libya-ingiliz-askeri-idaresi+italya	İngiliz Sekizinci Ordusu Trablus'a girdi; İtalya'nın Libya'sı (Trablusgarp) İngiliz askerî idaresine geçti
+201	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1945-04-04	m-018440	E	Žilina (Zsolna)	cekoslovakya	cekoslovakya+isg:almanya	Bratislava'nın Sovyetlerce alınmasıyla Slovak Cumhuriyeti çöktü, Slovakya Çekoslovakya'ya döndü (Košice hükûmeti)
+202	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1945-04-27	m-018452	E	Viyana	avusturya-ikinci-cumhuriyet	avusturya-ikinci-cumhuriyet+isg:sovyet-rusya	Karl Renner hükûmeti Avusturya'nın bağımsızlığını ilan etti; Avusturya İkinci Cumhuriyeti Almanya'dan ayrıldı
+204	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1945-06-05	m-018471	E	Berlin	almanya-muttefik-isgali	almanya-muttefik-isgali+isg:sovyet-rusya	Berlin Bildirgesi: Müttefikler Almanya'da yüksek otoriteyi üstlendi, ülke dört işgal bölgesine ayrıldı
+208	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1945-09-05	m-018498	E	Yogyakarta	endonezya-cumhuriyeti	hollanda-dogu-hint+isg:endonezya-cumhuriyeti	Yogyakarta Sultanı Hamengkubuwono IX Yogyakarta'nın Endonezya Cumhuriyeti'ne bağlı özel bölge olduğunu ilan etti
+218	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1946-07-15	m-018516	E	Surakarta (Solo)	endonezya-cumhuriyeti	hollanda-dogu-hint+isg:endonezya-cumhuriyeti	Surakarta Özel Bölgesi dondurularak Surakarta (Solo) Endonezya Cumhuriyeti'nin doğrudan idaresine alındı
+221	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1947-02-10	m-018538	E	Zadar (Zara); Cres (Cherso); Fiume (Rijeka); Pula (Pola)	italya-cumhuriyeti; italya-cumhuriyeti; italya-cumhuriyeti; isg:ingiltere+italya-cumhuriyeti	yugoslavya-federal; yugoslavya-federal; yugoslavya-federal; isg:ingiltere+yugoslavya-federal	İtalya Barış Antlaşması imzalandı: Zadar, Fiume, Cres, Pula ve öteki Adriyatik yerleri Yugoslavya'ya bırakıldı
+222	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1947-02-10	m-018539	E	Rodos	oniki-ada-italyan	isg:ingiltere+yunanistan	İtalya Barış Antlaşması imzalandı: Oniki Ada Yunanistan'a bırakıldı
+223	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1947-07-18	m-018530	E	Songsong (Rota); Kosrae; Weno (Chuuk); Yap; Majuro; Kwajalein	nokta yok; nokta yok; nokta yok; -; nokta yok; nokta yok	pasifik-adalari-vesayet-toprak; pasifik-adalari-vesayet-toprak; pasifik-adalari-vesayet-toprak; pasifik-adalari-vesayet-toprak; pasifik-adalari-vesayet-toprak; pasifik-adalari-vesayet-toprak	Eski Japon manda adaları ABD yönetiminde BM Pasifik Adaları Vesayet Bölgesi oldu
+247	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1958-04-01	m-018636	E	Cabo Juby (Tarfaya)	ispanya	fas-krallik+isg:ispanya	İspanya Cabo Juby (Tarfaya şeridi) bölgesini Fas'a devretti; Angra de Cintra Antlaşması
+259	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1960-08-03	m-018652	E	Niamey	nokta yok	nijer	Fransız Nijeri (Zinder, Bilma, Tahoua, Say) bağımsız Nijer Cumhuriyeti oldu
+261	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1960-08-07	m-018655	E	Abidjan	nokta yok	fildisi-sahili	Fransız Fildişi Sahili (Abidjan bölgesi, Buake, Daloa, Man) bağımsız Fildişi Sahili Cumhuriyeti oldu
+280	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1966-09-30	m-018706	E	Gaborone	nokta yok	botsvana	Bechuanaland Botsvana adıyla bağımsız oldu (Maun, Serowe, Kanye, Molepolole vb.)
+286	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1970-10-10	m-018729	E	Rotuma	nokta yok	fiji	Fiji Britanya'dan bağımsız oldu (Suva, Levuka)
+294	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1975-12-07	m-018757	E	Baucau; Dili	endonezya-dogu-timor; endonezya-dogu-timor	isg:endonezya-dogu-timor+portekiz-timor; isg:endonezya-dogu-timor+portekiz-timor	Endonezya Doğu Timor'u işgal etti (Dili)
+295	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1976-02-26	m-018758	E	La Agüera (La Güera)	tiris-el-garbiyye	isg:tiris-el-garbiyye+ispanya	İspanya, BM Genel Sekreteri'ne mektupla Sahra'daki varlığına son verdiğini bildirdi; La Agüera dahil güney yarısı fiilen Moritanya idaresinde kaldı.
+296	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1976-04-14	m-018759	E	La Agüera (La Güera)	tiris-el-garbiyye	isg:tiris-el-garbiyye+sahra-arap-demokratik-cumhuriyeti	Fas ile Moritanya Rabat'ta sınır sözleşmesi imzalayıp Batı Sahra'yı bölüştü; La Agüera dahil güney Moritanya'nın Tiris el-Garbiyye'sine kaldı.
+297	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1976-12-04	m-018761	E	Bangi (Bangui)	orta-afrika-cumhuriyeti	orta-afrika-imparatorlugu	Orta Afrika İmparatorluğu ilan edildi
+300	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1979-08-10	m-018772	E	Villa Cisneros (Dahla)	fas-krallik	isg:fas-krallik+sahra-arap-demokratik-cumhuriyeti	Moritanya Cezayir Anlaşması'yla Tiris el-Garbiyye'den çekildi; bölgeyi Fas işgal etti
+310	devletsiz:KRONOLOJI_COK_1923_1945	1940-06-14	m-018108	E	Tanca	fas-fransiz-himayesi	isg:ispanya+tanca-uluslararasi-bolge	İspanya Tanca Uluslararası Bölgesi'ni askerî olarak işgal etti
+315	devletsiz:KRONOLOJI_SINIR_BENELUX	1944-09-03	m-018355	E	Charleroi	nokta yok	belcika	Alman işgalinin sonu: Brüksel, Mons ve Charleroi kurtarıldı
+318	devletsiz:KRONOLOJI_SINIR_BENELUX	1944-09-10	m-018365	E	St. Vith (Sankt Vith)	almanya	belcika	Alman işgalinin sonu: Lüksemburg, Arlon ve Bastogne kurtarıldı
+322	devletsiz:KRONOLOJI_SINIR_AFRIKA	1975-07-12	m-030986	E	Santo António (Príncipe)	nokta yok	sao-tome-ve-principe	São Tomé ve Príncipe Portekiz'den bağımsızlığını kazandı
+323	devletsiz:KRONOLOJI_SINIR_AFRIKA	1975-11-11	m-030999	E	Huambo (Wambu); Bailundo; Kuito (Bié)	angola; angola; angola	angola-unita-fnla; angola-unita-fnla; angola-unita-fnla	FNLA ve UNITA, MPLA'ya karşı Huambo merkezli ayrı bir yönetim kurdu
+324	devletsiz:KRONOLOJI_SINIR_AFRIKA	1976-02-26	m-200186	E	Laayoune; Villa Cisneros (Dahla); Smara	fas-krallik; tiris-el-garbiyye; fas-krallik	isg:fas-krallik+ispanya; isg:tiris-el-garbiyye+ispanya; isg:fas-krallik+ispanya	İspanya Batı Sahra'daki varlığını kesin olarak sona erdirdi (Madrid Bildirgesi md. 2)
+326	devletsiz:KRONOLOJI_SINIR_NOKTA2	1945-04-28	m-018454	E	Salo; Cividale; Aquileia; Tarvis (Tarvisio)	italya; -; -; italya	isg:almanya+italya; isg:ozak+italya; isg:ozak+italya; isg:ozak+italya	Mussolini yakalanıp idam edildi; Salò Cumhuriyeti çöktü
+333	devletsiz:OLAYLAR_EK16	1941-06-23	m-018184	E	Brest-Litovsk	almanya	isg:almanya+polonya	Almanya Brest-Litovsk'u işgal etti
+334	devletsiz:OLAYLAR_EK16	1944-07-16	m-018336	E	Grodno	sovyet-rusya	isg:sovyet-rusya+polonya	Kızıl Ordu Grodno'yu Alman işgalinden kurtardı
+335	devletsiz:OLAYLAR_EK16	1944-07-28	m-018344	E	Brest-Litovsk	sovyet-rusya	isg:sovyet-rusya+polonya	Kızıl Ordu Brest-Litovsk'u Alman işgalinden kurtardı
+339	devletsiz:KRONOLOJI_KIRIM	1770-08-06	m-013821	E	İsmail	d:osmanli	d:osmanli+isg:rusya	Rus orduları Bucak bölgesini işgal etti
+348	devletsiz:KRONOLOJI_COK_FRANSA_C	1945-09-02	m-039289	E	Hanoi (Thăng Long)	fransiz-cinhindi	fransiz-cinhindi+isg:vietnam-dc	Hô Şi Min Vietnam Demokratik Cumhuriyeti'nin bağımsızlığını ilan etti
+349	devletsiz:KRONOLOJI_COK_FRANSA_C	1954-05-07	m-039318	E	Dien Bien Phu	nokta yok	-	Dien Bien Phu düştü
+359	devletsiz:KRONOLOJI_SINIR_ASYA	1954-10-10	m-953017	E	Bac Ninh (Vu Ninh / Long Bien bolgesi)	-	vietnam-dc	Viet Minh birlikleri Hanoi’ye girdi
+360	devletsiz:KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1931-09-18	m-029451	E	Hsinking (Changchun)	-	cin-cumhuriyeti	Japonya Mançurya'yı işgale başladı
+362	devletsiz:KRONOLOJI_COK_INCE_GD_ASYA	1942-03-09	m-018244	E	Yogyakarta; Surakarta (Solo)	hollanda-dogu-hint+isg:meiji-japonya; surakarta	isg:meiji-japonya+yogyakarta; isg:meiji-japonya+surakarta	Hollanda Doğu Hint Adaları Japonya'ya teslim oldu
+370	devletsiz:KRONOLOJI_SINIR_AVRUPA_BATI	1941-04-19	m-018144	E	Üsküp	yugoslavya	isg:bulgaristan-kralligi+yugoslavya	Bulgaristan Yugoslav Makedonyası'nı işgal etti: Üsküp, Manastır ve Ohri Bulgar idaresine geçti
+373	devletsiz:KRONOLOJI_SINIR_OKYANUSYA	1942-01-23	m-018234	E	Herbertshöhe (Kokopo) — Rabaul; Kieta	avustralya; avustralya	avustralya+isg:meiji-japonya; avustralya+isg:meiji-japonya	Japonya, Avustralya mandası Yeni Gine'nin başkenti Rabaul'u işgal etti; Kieta'ya da çıktı
+412	afgan-durrani	1819-01-01#1	m-027089	?	Herat	__BOSLUK__	afgan-durrani	Dost Muhammed Mahmud Şah'ı Herat'a sürüp Kâbil'de hükümdarlığını ilan etti; Kandehar kardeşi Kühendil'e kaldı.
+439	sili-cumhuriyeti	1879-02-14#1	m-028122	?	Antofagasta	sili-cumhuriyeti	bolivya-cumhuriyeti+isg:sili-cumhuriyeti	Şili kuvvetleri Antofagasta liman kentini işgal etti
+440	sili-cumhuriyeti	1879-04-05#1	m-028127	?	Antofagasta	sili-cumhuriyeti	bolivya-cumhuriyeti+isg:sili-cumhuriyeti	Şili hem Peru'ya hem Bolivya'ya savaş ilan etti
+441	sili-cumhuriyeti	1879-10-08#1	m-028133	?	Antofagasta	sili-cumhuriyeti	bolivya-cumhuriyeti+isg:sili-cumhuriyeti	Angamos deniz zaferi Şili'ye Peru'ya giden deniz yollarının denetimini verdi
+454	paraguay-cumhuriyeti	1870-03-01#2	m-027954	?	Asunción	paraguay-cumhuriyeti	isg:brezilya-imparatorlugu+paraguay-cumhuriyeti	Savaşın sonunda Arjantin ve Brezilya yaklaşık 140.000 km2 Paraguay toprağını ilhak etti
+460	polonya-halk	1944-07-22#1	m-029741	?	Lublin	polonya-genel-hukumeti	isg:almanya+polonya	PKWN Manifestosu ilan edildi (Chełm); Sovyet destekli yönetim başladı, 26 Temmuz'da Lublin'e yerleşti.
+461	polonya-halk	1944-12-31#1	m-029764	?	Varşova	polonya-genel-hukumeti	isg:almanya+polonya	Krajowa Rada Narodowa PKWN'yi Polonya Cumhuriyeti Geçici Hükûmeti'ne dönüştürdü.
+481	cebel-i-lubnan-mutasarrifligi	1861-06-09#1	m-027751	?	Lübnan	-	v:osmanli	Cebel-i Lübnan Nizamnâmesi imzalandı, mutasarrıflık kuruldu
+490	cebel-i-lubnan-mutasarrifligi	1915-06-05#1	m-028892	?	Lübnan	-	v:osmanli	Ohannes Paşa, Cemal Paşa ile çalışmak istemediği için 5 Haziran 1915'te istifa etti; hükûmet 11 Temmuz'da Cebel-i Lübnan'ın özerklik protokollerini yürürlükten kaldırdı.
+525	filistin-devleti	1995-01-01#1	m-031815	?	Ramallah	-	filistin-devleti+isg:israil-devleti	Taba (Oslo II) Anlaşması: Batı Şeria A, B, C bölgelerine ayrıldı.
+527	filistin-devleti	1996-01-20#1	m-031859	?	Ramallah	-	filistin-devleti+isg:israil-devleti	Seçimlerde Arafat oyların %80'inden fazlasıyla Filistin Yönetimi başkanı seçildi.
+528	filistin-devleti	1997-01-01#1	m-031889	?	Hebron	-	filistin-devleti+isg:israil-devleti	Hebron Protokolü: El-Halil'in çoğu Filistin denetimine geçti.
+548	kazak-hanligi	1465-01-01#1	m-024650	?	Suzak (Sozak)	kazak-hanligi	ebulhayr-ozbek-ulusu	Kerey ve Canibek hanlar, Ebü'l-Hayr Han'a bağlı olmayan bir topluluk kurdu (Çu-Talas arası)
+554	kazak-hanligi	1822-01-01#1	m-027142	?	Suzak (Sozak)	kazak-hanligi	hokand	Rus reformlarıyla Orta Cüz'de hanlık unvanı kaldırıldı
+556	kazak-hanligi	1847-01-01#1	m-027492	?	Suzak (Sozak)	rusya	hokand	Son bağımsız han Kenesarı'nın ölümüyle hanlık fiilen sona erdi
+602	ingiliz-sudani	1940-07-04#1	m-029621	?	Kesela	ingiliz-sudani	ingiliz-sudani+isg:italyan-dogu-afrikasi	İtalyan kuvvetleri Kassala'yı ele geçirdi.
+611	israil-devleti	1981-12-14#1	m-035672	?	Banyas	-	isg:israil-devleti+suriye-arap-cumhuriyeti	Knesset, Golan Tepeleri'ne İsrail hukukunu, yargı yetkisini ve idaresini uygulayan Golan Yasası'nı kabul etti; BM GK 497 (17 Aralık) bunu geçersiz saydı.
+657	afganistan	1839-08-07#1	m-027395	?	Kâbil	ingiltere	afganistan+isg:ingiltere	Birinci İngiliz-Afgan Savaşı: İngilizler Kâbil'i aldı
+658	afganistan	1880-07-22#1	m-028139	?	Kâbil	ingiltere	afganistan+isg:ingiltere	Abdurrahman Han emir oldu, ülke İngiliz himayesine girdi
+663	arnavutluk-osmanli	1571-01-01#1	m-025333	?	Bar (Antivari)	d:osmanli	venedik	Bar ve Ülgün alındı; Osmanlı Arnavutluk kıyılarındaki hâkimiyetini tamamladı.
+720	kilikya-fransiz	1919-12-05#1	m-029156	?	İskenderun	d:osmanli	d:osmanli+isg:oeta-bati-fransiz	Georges-Picot, Sivas'ta Mustafa Kemal ile görüştü (5-6 Aralık); Mustafa Kemal Kilikya ve İskenderun Sancağı'nı talep etti.
+726	kongo-kinsasa	1960-09-14#1	m-030470	?	Kinşasa (Léopoldville)	nokta yok	kongo-kinsasa	Albay Mobutu Lumumba'yı devirir
+728	kongo-kinsasa	1965-11-24#1	m-030687	?	Kinşasa (Léopoldville)	nokta yok	kongo-kinsasa	Mobutu ikinci darbeyle tüm yürütme yetkisini alır
+729	kongo-kinsasa	1971-10-27#1	m-030845	?	Kinşasa (Léopoldville)	nokta yok	kongo-kinsasa	Devlet adı Zaire Cumhuriyeti olur
+730	kongo-kinsasa	1997-05-17#1	m-031898	?	Kinşasa (Léopoldville)	nokta yok	kongo-kinsasa	Laurent Kabila Kinşasa'ya girer, kendini başkan ilan eder; ad KDC olur
+763	alevi-devleti-lazkiye	1922-06-28#1	m-029325	?	Tartus	-	d:osmanli+isg:alevi-devleti-lazkiye	Alevî Devleti Suriye Federasyonu'na katıldı
+790	danzig-serbest-sehri	1939-09-01#1	m-029610	?	Gdansk	almanya	danzig-serbest-sehri+isg:almanya	Westerplatte'deki Polonya garnizonu Alman saldırısına karşı yaklaşık bir hafta direndi; II. Dünya Savaşı'nın ilk muharebesi sayılır.
+833	iskenderun-sancagi-ozel-idare	1918-11-14#1	m-029033	?	İskenderun	d:osmanli	d:osmanli+isg:oeta-bati-fransiz	Asıl Fransız kuvvetleri İskenderun'a çıktı
+834	iskenderun-sancagi-ozel-idare	1919-07-12#1	m-029135	?	İskenderun	d:osmanli	d:osmanli+isg:oeta-bati-fransiz	İngilizler İskenderun'dan tamamen çekildi
+835	iskenderun-sancagi-ozel-idare	1921-10-20#1	m-029299	?	İskenderun; Antakya	d:osmanli+isg:suriye-lubnan-mandasi; d:osmanli+isg:suriye-lubnan-mandasi	d:osmanli+isg:iskenderun-sancagi-ozel-idare; d:osmanli+isg:iskenderun-sancagi-ozel-idare	Ankara İtilafnamesi: Sancağa özel idarî muhtariyet
+836	iskenderun-sancagi-ozel-idare	1937-05-29#1	m-029545	?	Antakya	suriye-lubnan-mandasi	iskenderun-sancagi-ozel-idare	Cenevre: Sancak Ayrı Varlığının Kuruluşuna Dair Antlaşma (Sandler Raporu)
+837	iskenderun-sancagi-ozel-idare	1937-11-29#1	m-029553	?	Antakya	suriye-lubnan-mandasi	iskenderun-sancagi-ozel-idare	MC Konseyi Sancak'taki yeni rejimin uygulanmasına karar verdi
+838	iskenderun-sancagi-ozel-idare	1938-07-03#1	m-029568	?	Antakya	suriye-lubnan-mandasi	iskenderun-sancagi-ozel-idare	Antakya'da Türk-Fransız askerî anlaşması
+873	suudi-arabistan	1990-08-07#1	m-031499	?	Kuveyt	kuveyt	isg:irak-cumhuriyeti+kuveyt	Irak'ın Kuveyt işgali üzerine ABD uçak ve birlikleri Suudi Arabistan'ın savunması için konuşlandırıldı.
+916	brezilya-imparatorlugu	1870-01-01#1	m-027952	?	Ladário	-	brezilya-imparatorlugu	Brezilya Mato Grosso eyaletini ilhak ettiği Paraguay toprağıyla genişletti
+918	danimarka	1940-04-09#1	m-029627	?	Kopenhag	danimarka	danimarka+isg:almanya	Alman saldırısı günü teslim oldu
+998	norvec	1940-06-09#1	m-029631	?	Oslo	norvec	isg:almanya+norvec	Alman işgaline karşı direniş sona erdi
+1026	transkaspi-hukumeti	1919-04-14#1	m-029107	?	Krasnovodsk (Türkmenbaşı)	sovyet-rusya	transkaspi-hukumeti	Son İngiliz birlikleri Transhazar'dan ayrıldı (Malleson Misyonu sona erdi).
+1036	uzak-dogu-cumhuriyeti	1921-05-26#1	m-029281	?	Vladivostok	sovyet-rusya	isg:meiji-japonya+sovyet-rusya	Vladivostok'ta Japonlarca desteklenen Beyaz darbe, Priamur Geçici Hükûmeti'ni kurar.
+1038	bahreyn	1870-01-01#1	m-027947	?	Manama (Bahreyn)	ingiltere	bahreyn	Bağdat valisi Bahreyn'i Osmanlı toprağı ilan etti, iddia tartışmalı kaldı
+1046	bati-ukrayna-halk-cumhuriyeti	1918-12-01#1	m-029055	?	Lvov	avusturya+isg:polonya	bati-ukrayna-halk-cumhuriyeti+isg:polonya	ZUNR Devlet Sekreterliği, Ukrayna Halk Cumhuriyeti Direktuarı ile birleşme ön anlaşmasını imzaladı.
+1048	bati-ukrayna-halk-cumhuriyeti	1919-06-09#1	m-029125	?	Lvov	avusturya+isg:polonya	bati-ukrayna-halk-cumhuriyeti+isg:polonya	Petruşeviç tüm yetkilerle 'diktatör' ilan edildi; hükûmet ülkeyi terk etmek zorunda kaldı.
+1049	bati-ukrayna-halk-cumhuriyeti	1919-07-17#1	m-029138	?	Ternopil (Tarnopol); Lvov	nokta yok; avusturya+isg:polonya	polonya; polonya	Polonya ordusu Doğu Galiçya'yı ele geçirdi; ZUNR sona erdi.
+1123	oeta-bati-fransiz	1918-10-23#1	m-029009	?	Beyrut	d:osmanli+isg:fransa-cumhuriyet	d:osmanli+isg:oeta-bati-fransiz	İşgal toprakları üç bölgeye ayrıldı; sahil Fransız bölgesi
+1124	oeta-bati-fransiz	1918-11-14#1	m-029035	?	İskenderun	d:osmanli	d:osmanli+isg:oeta-bati-fransiz	Fransız kuvvetleri İskenderun'a çıktı
+1187	cungar	1697-01-01#1	m-025950	?	Taşkent	buhara	kazak-hanligi	Tsevang Rabtan döneminde hanlık Taşkent'e kadar genişleyip zirveye ulaştı
+1201	formosa-cumhuriyeti	1895-05-29#1	m-028468	?	San Salvador Kalesi, Heping Adasi (Keelung)	japon-tayvani	formosa-cumhuriyeti	Japon kuvvetleri Keelung yakınına çıkarma yaptı.
+1202	formosa-cumhuriyeti	1895-06-04#1	m-028469	?	Tamsui (Danshui)	nokta yok	formosa-cumhuriyeti	Keelung'un düştüğü haberi üzerine Tang Jingsong ve Qiu Fengjia Tamsui'ye kaçtı.
+1207	halep-devleti	1921-10-20#1	m-029298	?	İskenderun; Antakya	d:osmanli+isg:suriye-lubnan-mandasi; d:osmanli+isg:suriye-lubnan-mandasi	d:osmanli+isg:iskenderun-sancagi-ozel-idare; d:osmanli+isg:iskenderun-sancagi-ozel-idare	Ankara İtilafnamesi: İskenderun Sancağına Halep Devleti içinde özel idare
+1208	halep-devleti	1922-06-28#1	m-029327	?	Halep	d:osmanli+isg:suriye-lubnan-mandasi	d:osmanli+isg:halep-devleti	Halep Suriye Federasyonu'na girdi
+1209	halep-devleti	1924-12-05#1	m-029395	?	Halep	suriye-lubnan-mandasi	halep-devleti	Federasyon kaldırıldı; 2980 sayılı karar
+1240	polonya-genel-hukumeti	1939-10-26#1	m-029615	?	Krakov	polonya-genel-hukumeti	isg:almanya+polonya	Hans Frank başında Alman sivil idaresi olarak Genel Hükûmet göreve başladı.
+1241	polonya-genel-hukumeti	1941-08-01#1	m-029670	?	Lvov	polonya-genel-hukumeti	isg:almanya+polonya	Galiçya Bölgesi (Lviv) Genel Hükûmet'e eklendi.
+1242	polonya-genel-hukumeti	1945-01-19#1	m-029769	?	Krakov	polonya-halk	polonya	Sovyet birlikleri idarenin başkenti Kraków'a girdi.
+1243	polonya-naiplik-kralligi	1916-11-05#1	m-028926	?	Varşova	almanya	isg:almanya+kongre-polonyasi	Almanya ve Avusturya-Macaristan, Kongre Polonyası topraklarında bağımsız bir Polonya Krallığı kurulacağını ilan eden 5 Kasım Beyannamesi'ni yayımladı (sınırlar ve statü belirsiz kaldı).
+1244	polonya-naiplik-kralligi	1917-10-01#1	m-028945	?	Varşova	almanya	isg:almanya+kongre-polonyasi	Naiplik Konseyi (Rada Regencyjna) Varşova'da göreve başladı.
+1261	trucial-states	1853-05-04#1	m-027614	?	Abu Dabi; Şârika	ingiltere; ingiltere	trucial-states; trucial-states	Daimî Deniz Barışı Antlaşması; bölge 'Trucial Coast' adını alır
+1262	trucial-states	1892-03-06#1	m-028384	?	Abu Dabi; Şârika	ingiltere; ingiltere	trucial-states; trucial-states	Münhasırlık Anlaşması: şeyhler dış ilişki ve toprak devrini yalnız İngiltere'ye bağlar
+1270	urdun-hasimi-krallik	1950-04-24#1	m-030114	?	Hebron	-	filistin-statusu-belirsiz+isg:urdun-hasimi-krallik	Batı Şeria resmen ilhak edildi: Meclis iki yakanın birliğini kararlaştırdı
+1276	aden-kolonisi	1959-01-01#1	m-030395	?	Aden	ingiltere	aden-kolonisi	Aden Himaye Bölgesi'nin altı emiri Aden'de Güney Emirlikleri Arap Federasyonu'nu kurdu ve İngiltere ile Dostluk ve Koruma Antlaşması imzaladı.
+1277	aden-kolonisi	1962-04-04#1	m-030536	?	Aden	ingiltere	aden-kolonisi	Güney Arabistan Federasyonu adını aldı (Aden ile birleşme öncesi, 1959'da 6 emirlikle kurulan federasyon)
+1292	buyuk-lubnan-devleti	1925-01-01#1	m-029399	?	Beyrut	suriye-lubnan-mandasi	buyuk-lubnan-devleti	Dürzî isyanı (Büyük Suriye İsyanı) Suriye'de patlayıp 1925'te Güney Lübnan'a sıçradı; Fransız yönetimi Lübnan sınırında 1927'ye dek sürecek çatışmalarla karşılaştı.
+1302	endonezya-dogu-timor	1999-09-15#1	m-031990	?	Dili	endonezya-dogu-timor	isg:endonezya-dogu-timor+portekiz-timor	BM Güvenlik Konseyi 1264 sayılı kararla Avustralya öncülüğünde çok uluslu bir gücün (INTERFET) Doğu Timor'a gönderilmesini yetkilendirdi.
+1303	endonezya-dogu-timor	1999-10-19#1	m-031996	?	Dili	endonezya-dogu-timor	isg:endonezya-dogu-timor+portekiz-timor	Endonezya Halk Danışma Meclisi (MPR), Doğu Timor'u Endonezya'ya katan 1978 kararını geçersiz saydı; referandum sonucu böylece tanındı.
+1343	misir-eyaleti	1801-09-02#1	m-026708	?	İskenderiye	d:osmanli	d:osmanli+isg:ingiltere	İskenderiye'deki Fransız kuvvetlerinin teslimiyle (İskenderiye Kapitülasyonu) Fransız işgali sona erdi, Mısır Osmanlı-İngiliz kontrolüne döndü
+1349	oeta-guney	1918-10-23#1	m-029010	?	Beyrut	d:osmanli+isg:fransa-cumhuriyet	d:osmanli+isg:oeta-bati-fransiz	İşgal toprakları üç idare bölgesine ayrıldı (Güney: İngiliz)
+1354	sam-devleti	1922-06-28#1	m-029326	?	Şam; Halep	d:osmanli+isg:suriye-lubnan-mandasi; d:osmanli+isg:suriye-lubnan-mandasi	d:osmanli+isg:sam-devleti; d:osmanli+isg:halep-devleti	Şam, Halep ve Alevî devletlerinden Suriye Federasyonu oluşturuldu
+1355	sam-devleti	1924-12-05#1	m-029394	?	Şam	suriye-lubnan-mandasi	sam-devleti	Yüksek Komiser Weygand federasyonu kaldırdı; 2980 sayılı karar
+1356	suriye-lubnan-mandasi	1923-03-07#1	m-017736	?	Filistin; Lübnan	-; -	d:osmanli; d:osmanli+isg:buyuk-lubnan-devleti	Paulet–Newcombe sınır raporu imzalandı — Filistin ile Suriye-Lübnan arasındaki hat
+1360	svalbard	1941-08-25#1	m-029672	?	Svalbard	-	norvec	Müttefikler Gauntlet Harekâtı'yla Spitsbergen'deki Sovyet ve Norveçli madenci nüfusunu tahliye etti.
+1361	svalbard	1943-09-08#1	m-029711	?	Svalbard	-	norvec	Alman donanması Longyearbyen ve Barentsburg'u bombalayıp yerleşimleri yıktı (Zitronella Harekâtı).
+1380	brabant-dukaligi	1714-03-07#1	m-026050	?	Brüksel	avusturya-hollandasi	hollanda	Rastatt Antlaşması: güney Brabant Avusturya Habsburgları'na geçti.
+1413	kanem-bornu	1382-01-01#2	m-200040	?	Mao (Kanem)	kanem-bornu	bulala	Sefuva Kralı Ömer b. İdris Cimi'yi (Njimi) terk etti; Sefuvalar Kânim'den Bornu'ya çekilmeye başladı
+1417	korsika-cumhuriyeti	1553-08-17#1	m-025236	?	Bastia (Korsika)	cenova	cenova+isg:fransa	Turgut Reis komutasındaki Osmanlı donanması Fransa ile ortak harekâtta Korsika'daki Bastia'ya asker çıkarıp kaleyi alır; ele geçirilen yerler anlaşma gereği Fransızlar'a bırakılır (Osmanlı donanması kışa doğru ayrılır).
+1435	ogedey-ulusu	1305-08-01#1	m-023687	?	Çöçek (Tarbagatay)	cagatay	ogedey-ulusu	Hicrî 705 başında Duva, büyük han ordularıyla işbirliği yaparak Kaydu'nun oğlu Çapar'ın yandaşlarına hain bir saldırı düzenler; Duva-Çapar çatışması başlar.
+1437	pagaruyung	1803-01-01#1	m-026750	?	Pagaruyung (Batusangkar)	nokta yok	pagaruyung	Padri Savaşı başladı; Padri hareketi geleneksel Minangkabau soyluları ile Hollanda sömürge ordusunun ittifakına karşı savaştı
+1441	peru-bolivya-konfederasyonu	1838-08-07#1	m-027381	?	Lima (Ciudad de los Reyes)	peru-cumhuriyeti	peru-bolivya-konfederasyonu	Bulnes komutasındaki Birleşik Restorasyon Ordusu Ancón'a çıkar.
+1443	polonya	1939-09-28#1	m-029611	?	Varşova	polonya	isg:almanya+polonya	Varşova teslim oldu; Almanya ile SSCB Polonya'yı paylaştı
+1457	sirbistan-prensligi	1829-09-14#1	m-015066	?	Edirne	d:osmanli	d:osmanli+isg:rusya	Edirne Antlaşması — Osmanlı-Rus savaşının sonu, Sırp özerkliğinin yolu açıldı
+1470	tiris-el-garbiyye	1978-07-10#1	m-031098	?	Villa Cisneros (Dahla)	tiris-el-garbiyye	isg:tiris-el-garbiyye+sahra-arap-demokratik-cumhuriyeti	Moritanya'da Ould Daddah devrildi; yeni yönetim savaştan çıkış aradı.
+1479	vichy-fransasi	1944-08-09#1	m-029742	?	Vichy	vichy-fransasi	isg:almanya+vichy-fransasi	Cezayir'deki Fransız Cumhuriyeti Geçici Hükûmeti, Cumhuriyet'in hukuken hiç sona ermediğini ilan edip Vichy'nin bütün anayasal ve yasal işlemlerini hükümsüz saydı (9 Ağustos 1944 Fermanı).
+1487	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1950-08-13	m-018594	?	Xam Nua (Sam Neua)	pathet-lao-hukumeti	fransiz-cinhindi	Hür Laos Cephesi kongresi toplandı, Souphanouvong başkanlığında bir direniş hükûmeti kuruldu
+1489	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1974-09-20	m-018743	?	Beira	nokta yok	mozambik-gecis-hukumeti	Mozambik'te FRELIMO-Portekiz geçiş hükümeti göreve başladı (Lourenco Marques, Tete, Sofala vb.)
+1515	devletsiz:KRONOLOJI_COK_FRANSA_C	1946-03-06	m-039293	?	Hanoi (Thăng Long)	fransiz-cinhindi	fransiz-cinhindi+isg:vietnam-dc	Sainteny-Hô Şi Min Ön Sözleşmesi
+1529	devletsiz:OLAYLAR_EK217	1941-05-18	m-272004	?	Sušak (Rijeka doğu yakası)	italya	isg:italya+yugoslavya	Roma Antlaşmaları: Sušak, Kastav ve Bakar İtalya’ya
+1530	devletsiz:OLAYLAR_EK217	1943-09-11	m-272005	?	Sušak (Rijeka doğu yakası)	ozak	isg:ozak+yugoslavya	Sušak–Krk bölgesi Alman idaresine girdi
+1551	yunanistan	1823-01-01#1	m-014924	H	Atina	yunanistan	d:osmanli+isg:yunanistan	Solomos'un 'Özgürlüğe İlahi' şiirini yazması
+1553	yunanistan	1833-02-06#1	m-015167	H	Atina	d:osmanli+yunanistan	isg:osmanli+yunanistan	Otto'nun Yunanistan'a gelişi
+1569	ispanya	1510-01-31#1	m-943834	H	Cezayir	zeyyani	sealibe	Cezayir İspanya kralına bağlılığını bildirdi
+1572	ispanya	1819-02-15#1	m-038988	H	Ciudad Bolívar (Angostura)	ispanyol-peru	venezuela-ilk-cumhuriyet	Angostura Kongresi toplandı: Bolívar yetkilerini kongreye devretti
+1573	ispanya	1820-11-25#1	m-038989	H	Mérida (Venezuela)	ispanyol-peru	gran-kolombiya	Trujillo ateşkesi: Bolívar ve Morillo altı aylık mütareke yaptı
+1577	osmanli	1821-04-02#2	m-014881	H	Mora (Tripoliçe)	yunanistan	d:osmanli	Mora'da ilk silahlı ayaklanma
+1588	portekiz	1530-01-01#1	m-010882	H	Kilwa Kisiwani (Kilve)	portekiz	kilva-sultanligi	Kilve tarihinin João de Barros tarafından tercümesi — 'Kilve Kroniği'
+1601	rusya	1555-01-01#1	m-946029	H	Ufa; Başkurt toprakları (İdil-Ural)	-; rusya	nogay; nogay	Başkurt boyları Moskova çarına bağlılık andı içti
+1616	gran-kolombiya	1822-07-26#1	m-014914	H	Guayaquil (Santiago de Guayaquil)	gran-kolombiya	ispanyol-peru	Guayaquil Görüşmesi — Bolívar ile San Martín
+1631	astarhan	1466-01-02#1	m-009885	H	Astrahan	altinorda	astarhan	Kāsım Han'ın saltanatı başladı — hanlığın en uzun huzur devri
+1636	fransa-cumhuriyet	1811-05-16#1	m-038974	H	Badajoz	ispanya	isg:fransa-cumhuriyet+ispanya	Albuera Savaşı: Soult, Beresford'un ordusuna saldırdı
+1642	mantua	1630-07-18#1	m-012275	H	Mantova	mantua	almanya	İmparatorluk ordusu Mantova'yı alıp yağmaladı
+1657	devletsiz:KRONOLOJI_COK_1923_1945	1945-09-02	m-018497	H	Edo (Tokyo)	meiji-japonya	isg:abd+meiji-japonya	Japonya Tokyo Körfezi'nde USS Missouri'de teslimiyet belgesini imzaladı
+1670	devletsiz:KRONOLOJI_SINIR_HALEF_1923_2000	1949-07-01	m-018578	H	Lae	nokta yok	papua-yeni-gine-avustralya	Papua ve Yeni Gine Yasası ile Avustralya idaresindeki Papua ve Yeni Gine Toprakları tek idarî birim olur; Port Moresby, Madang, Rabaul çevresi vb.
+1672	devletsiz:KRONOLOJI_ALMAN_NAZI	1941-09-29	m-034467	H	Kiev	alman-ukrayna	isg:alman-ukrayna+sovyet-rusya	Babi Yar katliamı: Kiev yakınında yaklaşık 33.000 kişi vuruldu
+1674	devletsiz:KRONOLOJI_COK_FRANSA_C	1944-08-19	m-039276	H	Paris	vichy-fransasi	isg:almanya+vichy-fransasi	Paris ayaklanması başladı

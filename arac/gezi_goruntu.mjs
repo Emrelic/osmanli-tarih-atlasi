@@ -98,9 +98,14 @@ for (let i = 0; i < L.length; i++) {
     const ham=surer(),yas=' · '+(ham?'HAM (yaslama 90 sn içinde bitmedi)':'yaslandı '+Math.round((Date.now()-yb)/1000)+' sn');if(!ham)await new Promise(r=>setTimeout(r,700));
     // EL DEĞİŞTİRME SAHNESİ (01.01.2027): site önce eski sahibin rengini gösterir, iki kez yanıp söner. Bitmeden çekilen kare ESKİ sahibi gösteriyordu.
     if(typeof ANIM!=='undefined'&&ANIM&&typeof ANIM.bitince==='function')await Promise.race([new Promise(r=>{try{ANIM.bitince(r)}catch(e){r()}}),new Promise(r=>setTimeout(r,20000))]);await new Promise(r=>setTimeout(r,600));
+    // ÖRTÜ (02.01.2027): ANIM.bitince, vuruşlar sürerken de dönebiliyor (faz tavanı 2,4 sn; Midilli 1462'de bitti 5,3 sn, son vuruş 7,2 sn).
+    // Kalan zamanlayıcılar silinir, örtü kaldırılır: kare haritanın kendi çizimini gösterir.
+    const ortuKaldir=()=>{try{ANT_FARK.zaman.forEach(clearTimeout);ANT_FARK.zaman=[];_antlasmaHal('yok')}catch(e){}};
+    ortuKaldir();await new Promise(r=>setTimeout(r,500));
     let bosta=false;for(let k=0;k<3&&!bosta;k++){bosta=await new Promise(r=>{let b=false;const t=setTimeout(()=>{if(!b){b=true;r(false)}},15000);harita.once('idle',()=>{if(!b){b=true;clearTimeout(t);r(true)}});harita.triggerRepaint();});}
     let durdu=false;{const yer=()=>{const c=harita.getCenter();return c.lng.toFixed(4)+','+c.lat.toFixed(4)+','+harita.getZoom().toFixed(3)};for(let k=0;k<10&&!durdu;k++){const y=yer();await new Promise(r=>setTimeout(r,1200));durdu=y===yer()&&!harita.isMoving()&&harita.areTilesLoaded();}}
     if(bosta){await new Promise(r=>setTimeout(r,400));await new Promise(r=>{const t=setTimeout(r,8000);harita.once('idle',()=>{clearTimeout(t);r()});harita.triggerRepaint();});}
+    ortuKaldir();await new Promise(r=>setTimeout(r,500));
     document.getElementById('gz-yazi').textContent=(ham?'HAM · ':'')+${JSON.stringify(m.k + " · " + m.b.slice(0, 90))};
     const q=harita.getCenter();return q.lng.toFixed(2)+','+q.lat.toFixed(2)+' z'+harita.getZoom().toFixed(1)+(DEVLET==='osmanli'?(once===harita.getCenter().toArray()+''?' KAMERA OYNAMADI':''):topraksiz)+yas+(durdu?'':' · KAMERA SURUYOR')+(bosta?'':' · BOYA BEKLIYOR (cizim 45 sn icinde bitmedi)');})()`;
   // Yeni Chrome'un ilk karesi açılıştaki boyayla çıkıyordu (30.12.2026): madde bir kez kurulur, başka güne gidilip geri dönülür.
