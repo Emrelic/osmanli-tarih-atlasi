@@ -1,3 +1,22 @@
+# GENEL koordinasyon notu: 01.01.2027 öğleden sonra (MACAIR 27 ARALIK-B)
+
+Tavan bugün %70 (14:00 civarı %55). Main: ea2e7548b4. Yayın her pakette Emre'den ayrı onay ister.
+
+## Paketler (yedek-mac-0101/ altında)
+- hiz2 @ 06a71678a9: hızlanma + yaslanma yazısı + tâbi sınır çizgisi (Eflak 1458). Son kod denetiminde; sonra Emre'den yayın onayı.
+- inis-1231b @ 55ce728742 (yerelde 3abead47b9): yeni haritanın inişi, dolgu hariç hazır, denetle çıkış 0. Dolgu sürüyor (b55o0ip0e bitişi bekliyor). Bitince: scratchpad/inis1231b/dolgu_sonrasi.sh, denetle, görüntüye bakış, Emre onayı.
+- birlesik16 @ 0dcf3f62f3: ikinci yayın. Denetle çıkış 2, tek X 8k. Girenler: POSTIT, OSM, BATI, KUTSAL, DOGUASYA 3-5, Y1912, METIN A-C, kural, amasra, severin (app.js hariç), gd-asya, editor2, kurbit. Çeviri kuyruğu 3376, çeviri BİR kez en sonda.
+- Sırada: OKYANUSYA (KASA + HAVVA bulguları düzeltiliyor), LAB4, UMIT'in GD Asya son 111 karesi, Afrika 1912+.
+
+## Gezi bölüşümü
+- KASA: Okyanusya ve Doğu Asya'nın son 20 karesi. HAVVA: Okyanusya payı, sonra Afrika listesi 19-270. EMRELIC: Afrika 271-525 (sondan başa); 02.01 00:30 sonrası TDV satırları. UMIT: GD Asya. Afrika listesi: d5458d2121 denetim/GEZI-AFRIKA1912-LISTE-UMIT-0101.tsv.
+- 2 Ocak 09:00: HAVVA/UMIT/LAB eczane kısıtları döner.
+
+## Kurallar (bugün)
+- 1768 ölçütü ve kukla devlet kuralı VERI-YAPISI.md'de (birlesik16).
+- Atlasın boşluğu okura tarihî iddia diye yazılmaz ("belirsiz", "sahipsiz", "kesin değil" yalnız kaynak öyle diyorsa).
+- Yeni madde kimliği alırken bütün yedek-mac-0101 dallarında boş olanı kullan.
+- kur/bit ile s: çelişirse motor dilimi yok sayar: arac/kur_bit_tara.py (birlesik16) çıkış 0 olmalı.
 # GENEL — 1 Ocak 2027 10:25 — MACAIR 27 ARALIK-B (güncel genel koordinatör)
 
 Bugünün kullanım tavanı %70 (Emre, yalnız bugün); 10:23'te %47. Eczane bugün kapalı: HAVVA/UMIT/LAB tam güç. 2 Ocak 09:00'da eczane kısıtları döner.
