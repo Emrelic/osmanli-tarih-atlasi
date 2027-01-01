@@ -880,7 +880,7 @@
     "gun"
    ],
    "b": "Çekoslovak Lejyonu Ufa'ya girdi",
-   "d": "Volga'dan doğuya ilerleyen Çekoslovak Lejyonu Temmuz 1918'in ilk haftasında Ufa'ya ulaştı ve şehir Sovyet yönetiminden çıktı. 8 Eylül'de burada toplanan Ufa Devlet Konferansı'nda Samara ve Omsk hükümetleri ortak bir yönetim kurmak için görüştü.",
+   "d": "Volga'dan doğuya ilerleyen Çekoslovak Lejyonu Temmuz 1918'in ilk haftasında Ufa'ya ulaştı ve şehir Sovyet yönetiminden çıktı.",
    "gun": "Temmuz 1918 başı"
   },
   {
@@ -893,6 +893,17 @@
    "b": "Kızıl Ordu Ufa'yı aldı",
    "d": "Kızıl Ordu 1918'in son gününde Ufa'yı Kolçak'ın birliklerinden aldı. Şehir iki buçuk ay sonra yeniden el değiştirdi.",
    "gun": "31 Aralık 1918"
+  },
+  {
+   "kimlik": "m-385282",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Ufa'da Direktuvar seçildi",
+   "d": "8 Eylül 1918'de Ufa'da açılan Devlet Konferansı'nda Samara ve Omsk hükümetleri ortak bir yönetim için uzun süre tartıştı. 23 Eylül'de yetki beş kişilik Direktuvar'a verildi; yeni hükümet Omsk'a yerleşti.",
+   "gun": "23 Eylül 1918"
   }
  ],
  "yer_adi": [
