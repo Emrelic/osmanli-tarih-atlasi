@@ -104,7 +104,7 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   gun:"20 Aralık 1852", yer:"Rangoon",
   d:"İkinci Anglo-Birman Savaşı’nda Rangun ve Pegu’yu alan İngiltere, Dalhousie’nin bildirisiyle Aşağı Birmanya’yı tek taraflı olarak ilhak etti; barış antlaşması yapılmadı. İlhak Rangun, Pathein ve Henzada’yı da kapsadı. Konbaung krallığı kıyı şeridinin tamamını kaybetti ve Yukarı Birmanya’ya sıkıştı.",
   kaynak:"D. G. E. Hall, A History of South-East Asia (okundu 1.01.2027), s. 651: «On 20 December 1852 the proclamation was read … at Rangoon» · Htin Aung, A History of Burma (Columbia UP, 1967) · Michael Aung-Thwin & Maitrii Aung-Thwin, A History of Myanmar since Ancient Times (Reaktion, 2012). Sayfa verilmedi.",
-  taraflar:["konbaung","ingiliz-hindistani"], etiket:["konu-siyasi","konu-askeri"] },
+  taraflar:["konbaung","ingiliz-hindistani","ingiliz-burma"], etiket:["konu-siyasi","konu-askeri"] },
 
 // ── LAN XANG ───────────────────────────────────────────────────────
 { kimlik:"m-012376","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1638-01-01", k:"siyasi",tur:"siyasi", b:"Sulinya Vongsa tahta çıktı — Lan Xang'ın son büyük dönemi başladı",

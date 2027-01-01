@@ -50,12 +50,12 @@ window.KRONOLOJI_COK_INCE_KUZEY_AMERIKA = [
   taraflar:["inuit","dene"], etiket:["konu-askeri","konu-kesif"] },
 
 // ── DENE (8.040) · KRİ (2.383) ──
-{ kimlik:"m-015952","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", odak_yer:["York Factory","Fort Garry (Kızıl Irmak Kolonisi)","Norway House","Fort Edmonton"], t:"1870-07-15", k:"idari",tur:"idari", b:"Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi",
+{ kimlik:"m-015952","ic_not_ikiz":"HAVVA1850-0101: 1870-07-15 «Devir yürürlüğe girdi; Rupert Toprakları Kanada'ya geçti (300.000 sterlin).» kaydı aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Canadian Encyclopedia, Rupert's Land. || HAVVA1850-0101: 1870-07-15 «Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi» kaydı aynı olaydı, buraya birleştirildi.","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2", odak_yer:["York Factory","Fort Garry (Kızıl Irmak Kolonisi)","Norway House","Fort Edmonton","Iqaluktuuttiaq (Cambridge Bay)"], t:"1870-07-15", k:"idari",tur:"idari", b:"Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi",
   gun:"15 Temmuz 1870 (The Canadian Encyclopedia)",
   yer:"Rupert's Land", odak_kimlik:["kri","dene"],
-  d:"Hudson's Bay Company, 19 Kasım 1869'da imzaladığı devir senediyle bölgedeki haklarını İngiliz tacına bıraktı; taç da toprakları Kanada'ya verdi. Kızıl Irmak direnişi yüzünden gecikmeli olarak 15 Temmuz 1870'te yürürlüğe giren devirle Kri ve Dene yurtlarının büyük kısmı, halklara danışılmadan Kanada'nın idaresine geçti. Sonraki Numaralı Antlaşmalar (1871-1921) bu devrin sonucudur.",
+  d:"Hudson's Bay Company, 19 Kasım 1869'da imzaladığı devir senediyle bölgedeki haklarını İngiliz tacına bıraktı; taç da toprakları Kanada'ya verdi; şirkete 300.000 sterlin ödendi. Kızıl Irmak direnişi yüzünden gecikmeli olarak 15 Temmuz 1870'te yürürlüğe giren devirle Kri ve Dene yurtlarının büyük kısmı, halklara danışılmadan Kanada'nın idaresine geçti. Sonraki Numaralı Antlaşmalar (1871-1921) bu devrin sonucudur.",
   kaynak:"The Canadian Encyclopedia (Historica Canada), 'Rupert's Land': \"deed of transfer … on 19 November 1869\"; devir \"15 July 1870\"; bedel \"£300,000\"",
-  taraflar:["kri","dene"], etiket:["konu-idari","konu-toprak"] },
+  taraflar:["kri","dene","kanada","ruperts-land"], etiket:["konu-idari","konu-toprak"] },
 
 { kimlik:"m-016054","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1874-09-15", k:"antlasma",tur:"antlasma", b:"4 Numaralı Antlaşma (Qu'Appelle) — Ova Krileri ve Saulteaux toprak devretti",
   gun:"15 Eylül 1874 (The Canadian Encyclopedia; görüşmeler 8 Eylül'de başladı — Encyclopedia of Saskatchewan)",

@@ -231,7 +231,7 @@ window.KRONOLOJI_COK_CEZAYIR = [
   ic_not_d:"TDV el koymayı 'Napolyon’un 1789’da Mısır’a saldırması' ile tarihliyor; 1789 dizgi hatası (Mısır seferi korpusta 1798). El koyma ayrı madde yapılmadı." },
 
 { kimlik:"m-015160","kesinlik":"yil","ic_not_ikiz":"HAVVA1850-0101: 1833-07-17 «Abdülkādir, kale dışında Tlemsen'i ele geçirdi.» kaydı aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french. Fondation Napoléon günü 17 Temmuz 1833 verir, TDV yalnız yıl; yıl kaldı.","toprak":true,  t:"1833-01-01", b:"Emîr Abdülkādir Tilimsân'ı aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["siyasi","konu-siyasi"], yer_id:"Tilimsan", taraflar:["abdulkadir"],
+  etiket:["siyasi","konu-siyasi"], yer_id:"Tilimsan", taraflar:["abdulkadir","cezayir-fransiz"],
   d:"Osmanlı askerlerinin ve kuloğullarının iç kaleye çekildiği Tilimsân'ı Emîr Abdülkādir alarak kendi devletine kattı. Batı Cezayir'in en önemli şehri böylece Fransızlara karşı kurulan direniş devletinin parçası oldu.",
   kaynak:"TDV `tilimsan`: \"Emîr Abdülkādir el-Cezâirî 1833’te Tilimsân’ı alarak kendi topraklarına kattı\" · Fondation Napoléon, Abd el-Kader kronolojisi (napoleon.org; birleşen kayıttan)",
   gun:"1833 (TDV gün vermez)",
