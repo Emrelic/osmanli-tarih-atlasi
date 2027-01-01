@@ -3249,6 +3249,16 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
   padding: 3px 9px; border-radius: 12px;
   background: rgba(40, 20, 10, 0.78); color: #ffe9b0;
   font-size: 12px; pointer-events: auto;
+  border: 0; font-family: inherit; white-space: nowrap; cursor: pointer;
+}
+.d-yasla-gosterge .kisa { display: none; }
+/* Oynatırken / gün gün gezerken: yalnız simge; dokununca yazı açılır. */
+.d-yasla-gosterge.simge:not(.acik) { padding: 3px 7px; opacity: 0.6; }
+.d-yasla-gosterge.simge:not(.acik) .uzun { display: none; }
+@media (max-width: 700px), (pointer: coarse) {
+  .d-yasla-gosterge:not(.acik) .uzun { display: none; }
+  .d-yasla-gosterge:not(.acik):not(.simge) .kisa { display: inline; }
+  .d-yasla-gosterge.acik { max-width: calc(100% - 20px); white-space: normal; text-align: left; }
 }
 
 /* 🔴 21 Ağustos — Emre: "devletsiz şehirlerin isimlerini de … yazalım."

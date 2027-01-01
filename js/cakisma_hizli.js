@@ -123,7 +123,7 @@
                c: f.geometry && f.geometry.type === "MultiPolygon" ? f.geometry.coordinates : null };
     }) });
   }
-  function yenidenCiz(cakismadan) {
+  function yenidenCiz() {
     if (typeof devletGuncelle !== "function" || typeof suanki === "undefined") return;
     try {
       var ciz = function () {
@@ -132,7 +132,7 @@
       };
       // d_katman yaslaması devlet kaynağına yazmış olabilir; yeniden yazım onu
       // siler ⇒ yaslamayı o yeniden planlar.
-      if (typeof _dYaslaYenidenCiz === "function") _dYaslaYenidenCiz(ciz, cakismadan); else ciz();
+      if (typeof _dYaslaYenidenCiz === "function") _dYaslaYenidenCiz(ciz); else ciz();
     } catch (e) { console.warn("ÇAKIŞMA HIZLI: yeniden çizim attı:", e); }
   }
   function bitti(m) {
@@ -145,7 +145,7 @@
         sakla(is.a, {});
       } else {
         sakla(is.a, m.d);
-        if (is.a === sonIstenen) yenidenCiz(true);
+        if (is.a === sonIstenen) yenidenCiz();
       }
     }
     baslat();                       // bu arada ekrandaki gün değiştiyse onun işi
