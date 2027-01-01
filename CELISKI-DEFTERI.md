@@ -3648,3 +3648,18 @@ Başlangıç: 14 Kasım 1899 (The Statesman's Year-Book özeti; Alman-İngiliz a
 
 ## Ç-OKYANUSYA-0101-5 (m-995343 Finschhafen, 1 Ocak 2027)
 Geri alınış: 2 Ekim 1943 (Miller, Cartwheel) · 3 Ekim 1943 (USMC tarihi); ikisi okundu. KARAR: 2 Ekim; kasabayı alan kara harekâtının kendi tarihi.
+
+## Ç-AFRIKA1912-0101-1 (m-943385 İfni, 1 Ocak 2027)
+Fas'a dönüş: 13 Mayıs 1969 (BOE 134, antlaşmanın yürürlüğü) · 30 Haziran 1969 (silinen m-030790, haber sitesi; devir töreni). KARAR: 13 Mayıs; resmî belgenin günü.
+
+## Ç-AFRIKA1912-0101-2 (Aouzou Şeridi, 1 Ocak 2027)
+Libya'nın çekilişi: 30 Mayıs 1994 (Digithèque MJP, geri veriliş) · 31 Mayıs 1994 (MIT CASCON, çekilmenin tamamlanışı); ikisi okundu. KARAR: 30 Mayıs.
+
+## Ç-AFRIKA1912-0101-3 (Bonny, 1 Ocak 2027)
+Alınış: 26-27 Temmuz 1967 ve 27 Temmuz 1967 (Omeni, aynı makalenin iki yeri). KARAR: 27 Temmuz; makalenin sonuç bölümü.
+
+## Ç-AFRIKA1912-0101-4 (m-031968 Cibuti seçimi, 1 Ocak 2027)
+9 Nisan 1999 (Britannica, okunmadı) · Mayıs 1999 (Digithèque MJP, okundu). KARAR: 1999, yıl düzeyi. AÇIK.
+
+## Ç-AFRIKA1912-0101-5 (Gaborone, 1 Ocak 2027)
+Yönetimin Mahikeng'den taşınması: 1964 ve 1965 (Mgadla, aynı makalenin iki yeri). KARAR: 1965. AÇIK.
