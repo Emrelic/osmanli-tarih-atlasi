@@ -4858,3 +4858,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-659 (01.01.2027, HAVVA, harita gezisi): m-031292 ve m-031293 (Bor, 1983): kaynakları yalnız haber sitesi ve resmî gün sayfası. Akademik teyit denenmedi.
 - [ ] B-GEZI-HAVVA-3112-660 (01.01.2027, HAVVA, harita gezisi): m-940106 (Požarevac, 1915): veride Bulgar işgalinde, Morava sınırının hangi yakasında kaldığı şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-661 (01.01.2027, HAVVA, harita gezisi): Köstence ve Kuzey Dobruca, 1918: Bulgar idaresine 29 Eylül'de geçiyor, veride beyanlı yaklaşık. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-662 (01.01.2027, HAVVA, harita gezisi): m-029289 (Irak, 1921) ve m-031497 (Kuveyt, 1990): kaynakları yalnız Britannica ve Constituting America sitesi. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-663 (01.01.2027, HAVVA, harita gezisi): m-030189 (Mısır, 1953) ve m-030375 (Irak, 1958): kaynak alanında belirli bir eser yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-664 (01.01.2027, HAVVA, harita gezisi): m-016841 (Merakeş, 1912) ve m-016889 (Tıtvân, 1913): himaye antlaşmasından sonraki askerî giriş işgal olarak mı yazılmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-665 (01.01.2027, HAVVA, harita gezisi): m-030364 (Tarfaya, 1958): sahip 10 Nisan'daki devirde değişiyor, antlaşmanın imza günü 1 Nisan olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-666 (01.01.2027, HAVVA, harita gezisi): m-017809 (Musul, 1926): madde 1926 antlaşmasını anlatıyor, veride sahip 1923'ten beri değişmiş. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-667 (01.01.2027, HAVVA, harita gezisi): Nuhayb ve es-Selmân (Irak), 1921-1932: veride sahipsiz. Dış kaynak denenmedi.
