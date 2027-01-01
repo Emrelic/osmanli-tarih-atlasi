@@ -4835,3 +4835,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-636 (01.01.2027, HAVVA, harita gezisi): m-943835 (Cezayir Peñón'u, 1510-1529): limandaki İspanyol kalesi veride yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-637 (01.01.2027, HAVVA, harita gezisi): m-951018 (Iximché, 1524): metin iki ayda boşaltıldığını söylüyor, veride 1527'ye dek İspanya. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-638 (01.01.2027, HAVVA, harita gezisi): m-952077 (Dénia, 1705): III. Karl dönemi veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-639 (01.01.2027, HAVVA, harita gezisi): m-029516 (İspanya, 1936): tek kaynağı Britannica, kurala göre sayılmaz; ayrıca Tetuan ve İspanyol Fası 17 Temmuz'da milliyetçilere geçmiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-640 (01.01.2027, HAVVA, harita gezisi): m-970238 (Tebriz, 1918): metin şehrin İngilizlerin eline geçtiğini söylüyor, veride İngiliz işgali yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-641 (01.01.2027, HAVVA, harita gezisi): m-017126 (Santo Domingo, 1916): madde 5 Mayıs, veride ABD işgali 14 Mayıs'ta başlıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-642 (01.01.2027, HAVVA, harita gezisi): m-017578 (Avlonya, 1920): veride İtalyan işgali 3 Ağustos'ta bitiyor, fiilî tahliye Eylül başı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-643 (01.01.2027, HAVVA, harita gezisi): İran, 1914-1918: Rus ve İngiliz işgalleri veride hiç yazılmamış (toprak gezisi, öbek m01). Dış kaynak denenmedi.
