@@ -1457,7 +1457,6 @@ window.OLAY_TARAF = {
  "1169-01-01|Kayseri ve Zamantı Dânişmendlilerden alınarak Selçuklu topraklarına katıldı": ["selcuklu","danismendli"],
 "1175-01-01|Sivas, Tokat ve Niksar Dânişmendlilerden alınarak Selçuklu topraklarına katıldı": ["selcuklu","danismendli"],
 "1178-10-25|II. Kılıcarslan Malatya'yı aldı: Dânişmendlilerin Malatya kolu sona erdi": ["selcuklu","danismendli"],
- "1178-10-25|II. Kılıcarslan Malatya'yı aldı, Dânişmendli kolu bitti": ["selcuklu","danismendli"],
  "1179-06-08|Kirman Selçukluları ve Fars kuvvetleri Oğuzlar'a yenildi; Oğuzlar Cîruft'u yağmaladı": ["kirman-selcuklu","salgurlu"],
  "1179-06-09|Selâhaddin Merciuyûn'da Haçlılar'a karşı zafer kazandı": ["eyyubi","kudus-kralligi"],
  "1180-01-01|Stefan Nemanja Sırp devletini bağımsız kıldı": ["sirbistan-nemanjic","bizans"],

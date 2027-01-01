@@ -120,7 +120,7 @@ window.EKOKUMA_DEVVENEDIK03 = [
   ],
   "baslik": "Korfu 1537: adaya inen büyük Osmanlı kuvveti neden geri döndü?",
   "olay": [
-    "1537-08-25|üçüncü savaşın"
+    "1537-08-25|Korfu kuşatması ve Venedik'le savaş"
   ],
   "kisa": "Karaya asker ve top çıkarılmış, surların bir kısmı yıkılmıştı. Yine de kısa süre sonra saldırı durduruldu. Üstelik bir araştırmaya göre Korfu seferin ilk hedefi bile değildi.",
   "tarih_metin": "1537 Ağustos sonu – Eylül (Otman: 25 Ağustos çıkarma, 6 Eylül saldırıların sonu; Gullino: 26 Ağustos varış, 15 Eylül kuşatmanın kaldırılması)",

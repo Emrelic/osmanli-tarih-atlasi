@@ -1662,60 +1662,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Gün kesin değil (günsüz cümle, 丙辰–己未 aralığı). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 27 + Yuanshi 208 (至元十年六月 Tamna yönetimi kuruldu, 達魯花赤 komutanlığı).",
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙辰 -> Jülyen 1273-07-21 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1273-07-28"
  },
- { "kimlik":"m-007496","toprak":true, 
-  "t": "1270-09-05", 
-  "devlet": "sambyeolcho-rejimi",
-  "taraflar": [
-   "sambyeolcho-rejimi",
-   "goryeo"
-  ],
-  "b": "Jindo Samseongbyeolcho'nun eline geçti",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Jindo",
-  "yer_id": "Jindo",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Samseongbyeolcho Jindo adasına yerleşti.",
-  "kaynak":"Jeong Inji vd., Goryeosa juan 26 (Wonjong 11. yıl) — birincil metin, Wikisource neşri (basılı neşri ayrıca doğrulanamadı); karşılaştırma: Encyclopedia of Korean Culture (encykorea.aks.ac.kr) 'Sambyeolcho hangjaeng' (https://zh.wikisource.org/wiki/高麗史/卷二十六) — «「丙戌，三別抄入據珍島，侵掠州郡。」; ay başı: 「八月戊辰朔」» · Goryeosa j.26 Wonjong 11 — zh.wikisource.org/wiki/高麗史/卷二十六 (okundu): «八月戊辰朔，…丙戌，三別抄入據珍島，侵掠州郡。»",
-  "gun": "Wonjong 11. yıl 8. ay 丙戌",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙戌 -> Jülyen 1270-09-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1270-09-12",
-  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 26 Wonjong 11 + Yuanshi 208 (至元七年 Samseongbyeolcho isyanı). | [01.01.2027: kaynak alanından taşınan çalışma notu] Jeong Inji vd., Goryeosa juan 26 (Wonjong 11. yıl) — birincil metin, Wikisource neşri (basılı neşir künyesi doğrulanamadı); karşılaştırma: Encyclopedia of Korean Culture (encykorea.aks.ac.kr) 'Sambyeolcho hangjaeng' (https://zh.wikisource.org/wiki/高麗史/卷二十六) — «「丙戌，三別抄入據珍島，侵掠州郡。」 ; ay başı: 「八月戊辰朔」» (KASA SALI kuyruğu 56; KASA PAZAR 4 Kasım 2026)"
- },
- { "kimlik":"m-007514","toprak":true, 
-  "t": "1271-06-23",
-  "devlet": "goryeo",
-  "taraflar": [
-   "goryeo",
-   "sambyeolcho-rejimi"
-  ],
-  "b": "Jindo Samseongbyeolcho'dan geri alındı",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Jindo",
-  "yer_id": "Jindo",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Kim Bang-gyeong ve Moğol orduları Jindo'yu aldı.",
-  "kaynak": "Goryeosa j.27 Wonjong 12-14 — zh.wikisource.org/wiki/高麗史/卷二十七 (okundu): «(辛未)十二年…五月癸亥朔，…丁丑，金方慶、忻都、茶丘、熙、雍等率三軍，討珍島，大破之，斬僞王承化侯溫。賊將金通精，率餘衆，竄入耽羅。»",
-  "gun": "Wonjong 12. yıl 5. ay 丁丑",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30",
-  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 27 Wonjong 12 + Yuanshi 208 (至元八年五月 Jindo alındı)."
- },
+ { "kimlik": "m-007496", "toprak": true, "t": "1270-09-05", "devlet": "sambyeolcho-rejimi", "taraflar": ["sambyeolcho-rejimi", "goryeo"], "b": "Jindo Samseongbyeolcho'nun eline geçti", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Jindo", "yer_id": "Jindo", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Ganghwa'dan güneye inen Samseongbyeolcho isyancıları Jindo adasını üs yaptı, Jeolla kıyı illerini basıp halkı adalara göçmeye zorladı; Moğol-Goryeo orduları 1271'e dek buraya sefer çıkardı.", "kaynak": "Jeong Inji vd., Goryeosa juan 26 (Wonjong 11. yıl) — birincil metin, Wikisource neşri (basılı neşri ayrıca doğrulanamadı); karşılaştırma: Encyclopedia of Korean Culture (encykorea.aks.ac.kr) 'Sambyeolcho hangjaeng' (https://zh.wikisource.org/wiki/高麗史/卷二十六) — «「丙戌，三別抄入據珍島，侵掠州郡。」; ay başı: 「八月戊辰朔」» · Goryeosa j.26 Wonjong 11 — zh.wikisource.org/wiki/高麗史/卷二十六 (okundu): «八月戊辰朔，…丙戌，三別抄入據珍島，侵掠州郡。»", "gun": "Wonjong 11. yıl 8. ay 丙戌", "kesinlik": "gun", "sinir_id": [], "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙戌 -> Jülyen 1270-09-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1270-09-12", "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 26 Wonjong 11 + Yuanshi 208 (至元七年 Samseongbyeolcho isyanı). | [01.01.2027: kaynak alanından taşınan çalışma notu] Jeong Inji vd., Goryeosa juan 26 (Wonjong 11. yıl) — birincil metin, Wikisource neşri (basılı neşir künyesi doğrulanamadı); karşılaştırma: Encyclopedia of Korean Culture (encykorea.aks.ac.kr) 'Sambyeolcho hangjaeng' (https://zh.wikisource.org/wiki/高麗史/卷二十六) — «「丙戌，三別抄入據珍島，侵掠州郡。」 ; ay başı: 「八月戊辰朔」» (KASA SALI kuyruğu 56; KASA PAZAR 4 Kasım 2026)", "odak_yer": ["Jindo"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Samseongbyeolcho Jindo adasına yerleşti.» ‖ «Samseongbyeolcho isyancıları Jindo'ya yerleşip bölgeyi yağmalamaya başladı» (m-007497, kronoloji_cok_dogu_500_1281.js, 1270-09-05 · Wonjong 11. yıl 8. ay 19. gün (丙戌)) metni: «Ganghwa'dan güneye inen isyancılar Jindo adasını üs yaptı, Jeolla kıyı illerini basıp halkı adalara göçmeye zorladı; Moğol-Goryeo orduları 1271'e dek buraya sefer çıkardı.» notu: Ay-günes takvimi gün adı (ganzhi) 丙戌 -> Jülyen 1270-09-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1270-09-12" },
  { "kimlik":"m-001632", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metindeki «519-644 arası Jambi'ye dair kaynak yoktur» çıkarıldı; atlasın boşluğu iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Jambi: Kan-t'o-li'nin son tarihli tanığından sonra sahip kaynaklarda kaybolur (519)»; atlasın boşluğu okur metnine tarihî iddia olarak yazılmaz",
   "t": "0519-01-01",
   "devlet": "__BOSLUK__",
@@ -3446,32 +3393,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Yaklaşık 740 (onyil); Karkota'ya bağlanmadı. | [01.01.2027: kaynak alanından taşınan çalışma notu] BOŞLUK BEYANI: arandı, bulunamadı: Kannauj'un 740-783 arası sahibi.",
   "sinir_id": []
  },
- { "kimlik":"m-002780","toprak":true, 
-  "t": "0783-01-01",
-  "devlet": "ayudha-kannauj",
-  "taraflar": [
-   "ayudha-kannauj"
-  ],
-  "b": "Kannauj tahtında Ayudha hanedanı: Indrayudha 783'te hüküm sürüyor",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Kannauc",
-  "yer_id": "Kannauc",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "kuyruk2b"
-  ],
-  "d": "Jinasena'nın 783 tarihli notu kuzeyde Indrayudha'nın hüküm sürdüğünü söyler; Pratihara Vatsaraja ve Pala Dharmapala Kannauj'u kendi vasallarına bırakmak için saldırdı, Dharmapala Çakrayudha'yı tahta oturttu.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Rise and fall of the Pratihara empire»: «The first two lines of the verse tell us that in that year Indrayudha was ruling in the north» (Jinasena, Harivamsa, Şaka 705 = 783) | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Rise and fall of the Pratihara empire»: «Dharmapala placed on the throne a new ruler Chakrayudha, whose name-ending shows that he was probably connected with the ruling family.» · «Nagabhata defeated Chakrayudha and conquered his kingdom.» | Açıklama: f=783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil); Vatsaraja'nın (Pratihara) ve Dharmapala'nın (Pala) vasal/tâbi kılma girişimleri M4'te anlatılır, Kannauj tahtı Ayudha elinde kaldı (puppet). t=815 Nagabhata II.",
-  "kesinlik": "onyil",
-  "gun": "0783-01-01",
-  "ic_not": "783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil). | [01.01.2027: kaynak alanından taşınan çalışma notu] Ayudha hanedanı atlasta künyesiz → kunye_yeni.js `ayudha-kannauj` önerisi (boya gerekli). BEYAN: f=783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil); Vatsaraja'nın (Pratihara) ve Dharmapala'nın (Pala) vasal/tâbi kılma girişimleri M4'te anlatılır, Kannauj tahtı Ayudha elinde kaldı (puppet). t=815 Nagabhata II.",
-  "sinir_id": []
- },
+ { "kimlik": "m-002780", "toprak": true, "t": "0783-01-01", "devlet": "ayudha-kannauj", "taraflar": ["ayudha-kannauj"], "b": "Kannauj tahtında Ayudha hanedanı: Indrayudha 783'te hüküm sürüyor", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Kannauc", "yer_id": "Kannauc", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "kuyruk2b"], "d": "Jinasena'nın 783 tarihli notu kuzeyde Indrayudha'nın hüküm sürdüğünü söyler; Pratihara Vatsaraja ve Pala Dharmapala Kannauj'u kendi vasallarına bırakmak için saldırdı, Dharmapala Çakrayudha'yı tahta oturttu.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Rise and fall of the Pratihara empire»: «The first two lines of the verse tell us that in that year Indrayudha was ruling in the north» (Jinasena, Harivamsa, Şaka 705 = 783) | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Rise and fall of the Pratihara empire»: «Dharmapala placed on the throne a new ruler Chakrayudha, whose name-ending shows that he was probably connected with the ruling family.» · «Nagabhata defeated Chakrayudha and conquered his kingdom.» | Açıklama: f=783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil); Vatsaraja'nın (Pratihara) ve Dharmapala'nın (Pala) vasal/tâbi kılma girişimleri M4'te anlatılır, Kannauj tahtı Ayudha elinde kaldı (puppet). t=815 Nagabhata II.", "kesinlik": "onyil", "gun": "0783-01-01", "ic_not": "783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil). | [01.01.2027: kaynak alanından taşınan çalışma notu] Ayudha hanedanı atlasta künyesiz → kunye_yeni.js `ayudha-kannauj` önerisi (boya gerekli). BEYAN: f=783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil); Vatsaraja'nın (Pratihara) ve Dharmapala'nın (Pala) vasal/tâbi kılma girişimleri M4'te anlatılır, Kannauj tahtı Ayudha elinde kaldı (puppet). t=815 Nagabhata II.", "sinir_id": [], "odak_yer": ["Kannauc"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Indrayudha Kannauj'da hüküm sürüyor (Jinasena 783)» (m-020834, devletler.js, 0783-01-01)" },
  { "kimlik": "m-004980", "toprak": true, "t": "1090-01-01", "devlet": "gahadavala", "taraflar": ["gahadavala", "rashtrakuta-kannauj"], "b": "Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı (1090)", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Kannauc", "yer_id": "Kannauc", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "kuyruk2b"], "d": "Chandradeva Kannauj'u Raştrakûta Gopala'dan alıp Banaras'ı ikinci başkent yaptı; yazıtları 1090-1100 arasını kapsar.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «The inscriptions of Chandradeva, the dates of which range from A.D. 1090 to 1100, prove that he was in possession of Kanauj, Banaras, and Ayodhya.» | TDV İslâm Ansiklopedisi, «Hindistan», https://islamansiklopedisi.org.tr/hindistan (22.10.2026'da okundu): «Gahadavalalar (Kannevc, 1090-1193)» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «after conquering Delhi and Ajmer from the Chahamanas, advanced with a large army against Jayachandra in A.D. 1193» | Kaynaklar ayrışıyor: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı. · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «seized the throne of Kanauj from the Rashtrakuta ruler Gopala»", "ic_not_kaynak": "(ic_not)", "kesinlik": "yil", "gun": "1090-01-01", "ic_not": "Yıl hassasiyeti: yazıtların ilk yılı; gün yok. | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı.", "sinir_id": [], "odak_yer": ["Kannauc"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı» (m-022217, devletler.js, 1090-01-01)" },
  { "kimlik":"m-006230","toprak":true, 
   "t": "1193-01-01",
@@ -9859,29 +9781,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Encyclopedia.com, 'Sican', https://encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/sican (okundu; yazar sayfada dogrulanmadi) | «The term Sican has been adopted to refer to the archaeological culture that emerged in the Batan Grande region following the demise of the Moche culture around 700-750 ce.» · «The culture's preeminence came to an end around 1050 ce. Temples at the capital of Sican were burned» ‖ Trafficking Culture Encyclopedia (Univ. of Glasgow), «Batán Grande», https://traffickingculture.org/encyclopedia/case-studies/batan-grande/ (açıldı 22.10.2026): «Batán Grande was largely abandoned between 1050 and 1100 AD, the result of thirty years of severe drought» (metin kaynak göstermiyor; Shimada açılmadı); Atwood, R., «The Rape of Batán Grande», Archaeology 60(4), 2007 (AIA arşiv özeti): «a civilization known as Sicán that lasted from A.D. 800 to 1375 in northern Peru» | devam: Sicán çizgisi sürüyor (aynı sahip)",
   "sinir_id": []
  },
- { "kimlik":"m-003729", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BOŞLUK BEYANI: sahip tilantongo-mixtek (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"tilantongo-mixtek\" geri yazılır) ¦ Pohl, J., 'Mixtec Group Codices', FAMSI, https://www.famsi.org/research/pohl/jpcodices/pohlmixtec1.html (curl ile okundu)", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Tilantongo: Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Mixtekler yaklaşık 950'den sonra güney Meksika'da güç kazandı. Tilantongo'nun ilk hanedanının yılı kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
-  "t": "0950-01-01",
-  "devlet": "tilantongo-mixtek",
-  "taraflar": [
-   "tilantongo-mixtek"
-  ],
-  "ic_not_ham_b":"Tilantongo: tilantongo-mixtek egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Tilantongo: Mixteklerin yükselişi",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Tilantongo",
-  "yer_id": "Tilantongo",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "zincir-basi"
-  ],
-  
-  "kaynak": "Pohl, J., 'Mixtec Group Codices', FAMSI, https://www.famsi.org/research/pohl/jpcodices/pohlmixtec1.html (okundu) | «The Mixtecs rose to power in southern México during Mesoamerica's PostClassic period between A.D. 950-1521.» · «genealogy for the first dynasty of Tilantongo» (tarihsiz)",
-  "sinir_id": []
- },
+ { "kimlik": "m-003729", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BOŞLUK BEYANI: sahip tilantongo-mixtek (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"tilantongo-mixtek\" geri yazılır) ¦ Pohl, J., 'Mixtec Group Codices', FAMSI, https://www.famsi.org/research/pohl/jpcodices/pohlmixtec1.html (curl ile okundu)", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Tilantongo: Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Mixtekler yaklaşık 950'den 1521'e uzanan Postklasik dönemde güney Meksika'da güç kazandı; Tolteka-Chichimeka ve Zapotek ile ittifak kurdu, kraliyet evlilikleriyle Oaxaca ve Puebla'da nüfuz kazandı. Tilantongo'nun ilk hanedanının yılı kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»", "toprak": true, "t": "0950-01-01", "devlet": "tilantongo-mixtek", "taraflar": ["tilantongo-mixtek"], "ic_not_ham_b": "Tilantongo: tilantongo-mixtek egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)", "b": "Tilantongo: Mixteklerin yükselişi", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Tilantongo", "yer_id": "Tilantongo", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "zincir-basi", "konu-siyasi"], "kaynak": "Pohl, J., 'Mixtec Group Codices', FAMSI, https://www.famsi.org/research/pohl/jpcodices/pohlmixtec1.html (okundu) | «The Mixtecs rose to power in southern México during Mesoamerica's PostClassic period between A.D. 950-1521.» · «genealogy for the first dynasty of Tilantongo» (tarihsiz)", "sinir_id": [], "odak_yer": ["Tilantongo"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Mixtekler yaklaşık 950'den sonra güney Meksika'da güç kazandı. Tilantongo'nun ilk hanedanının yılı kesin değil.» ‖ «Mixtek Postklasik evresi başlar: krallıklar yükselir (Tilantongo)» (m-021437, devletler.js, 0950-01-01 · A.D. 950 (dönem başı)) metni: «Pohl'a göre Mixtekler 950'den 1521'e uzanan Postklasik dönemde güney Meksika'da iktidara yükselir; Tolteka-Chichimeka ve Zapotek ile ittifak kurar, kraliyet evlilikleriyle Oaxaca ve Puebla'da nüfuz kazanır.» notu: DONEM BASI, Tilantongo kurulus gunu degil. | [01.01.2027: kaynak alanından taşınan çalışma notu] Pohl, J., 'Mixtec Group Codices', FAMSI, https://www.famsi.org/research/pohl/jpcodices/pohlmixtec1.html (curl ile okundu)" },
  { "kimlik":"m-002825", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BOŞLUK BEYANI: sahip el-tajin (renkler.py BOYALAR'da yok → boya gerekli; boya eklenince d:\"el-tajin\" geri yazılır) ¦ UNESCO WHC 631 'El Tajin, Pre-Hispanic City', https://whc.unesco.org/en/list/631/ (curl ile okundu) ¦ «there was only one phase of occupation lasting from 800 to 1200 A.D.»; t=1100 ms1 künyesi (Diehl, FAMSI; UNESCO 1200 ile çelişki ic_not'ta)", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «El Tajín: El Tajín (Totonak) egemenliğinde ilk kaynaklı kayıt (kuruluş/ilk tanık)»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "El Tajín'de yaklaşık 800'den 1200'e dek süren tek bir iskân dönemi saptandı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yeni yerleşimin kaynaklı sahiplik zincirinin başlangıç günü (kur; ilk dilimin kaynağından türetildi).»","toprak":true, 
   "t": "0800-01-01",
   "devlet": "el-tajin",

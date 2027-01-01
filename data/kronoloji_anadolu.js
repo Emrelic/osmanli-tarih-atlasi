@@ -704,11 +704,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Moğol istilâsı endişesiyle 1219 sonlarında Belh'ten ayrılan Bahâeddin Veled, Malatya, Erzincan, Akşehir ve yedi yıl kaldığı Lârende (Karaman) üzerinden geçerek yaklaşık 1226-1228'de oğlu Celâleddin (Mevlânâ) ile birlikte Konya'ya yerleşti.",
   kaynak:"bahaeddin-veled" },
 
-{ kimlik:"m-006789","toprak":true,  taraflar:["selcuklu"], t:"1228-01-01", b:"Mengücükoğulları Beyliği'nin ilhakı", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"ic", etiket:["Mengücükoğulları", "Erzincan", "konu-askeri"],
-  yer_id:"Erzincan",
-  d:"I. Alâeddin Keykubad 625 (1228) yılında Erzincan-Kemah çevresindeki Mengücükoğulları Beyliği'ni ortadan kaldırarak topraklarını Selçuklu Devleti'ne kattı.",
-  kaynak:"keykubad-i" },
 
 { kimlik:"m-006814","toprak":false,  taraflar:["selcuklu"], t:"1229-01-01", b:"Sultan Hanı kervansaraylarının inşası", tur:"ekonomi",
   onem:3, dunya:1, kapsam:"ic", etiket:["kervansaray","ticaret yolu","Sultan Hanı","imar","konu-ekonomi","konu-imar"],
@@ -784,11 +779,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"II. Gıyâseddin Keyhusrev 1246'da yaklaşık yirmi beş yaşında Alâiye'de öldü. Devlet adamları oğlu II. İzzeddin Keykâvus'u Akşehir'in Altuntaş köyünde sultan ilân etti (643/1246).",
   kaynak:"keyhusrev-ii" },
 
-{ kimlik:"m-007128","toprak":false,  taraflar:["selcuklu"], t:"1249-01-01", b:"Üç kardeşin müşterek saltanatının başlaması", tur:"idari",
-  onem:3, dunya:1, kapsam:"ic", etiket:["müşterek saltanat", "Celâleddin Karatay", "konu-idari", "konu-hanedan"],
-  yer_id:"Konya",
-  d:"Emîr Celâleddin Karatay, çıkan taht krizini çözmek için II. İzzeddin Keykâvus, IV. Rükneddin Kılıcarslan ve II. Alâeddin Keykubad'ı birlikte sultan ilân etti; üçü adına hutbe okunup para bastırıldı. Böylece Anadolu Selçuklu tarihinde ilk müşterek saltanat devri başladı (1249-1254).",
-  kaynak:"keykavus-ii" },
 
 { kimlik:"m-007170","toprak":false,  taraflar:["selcuklu"], t:"1251-01-01", b:"Karatay Medresesi'nin inşası", tur:"mimari",
   onem:3, dunya:1, kapsam:"ic", etiket:["Karatay Medresesi","Konya","mimari","imar","konu-imar","konu-egitim"],

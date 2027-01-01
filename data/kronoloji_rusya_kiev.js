@@ -52,11 +52,6 @@ window.KRONOLOJI_RUSYA_KIEV = [
   d:"Svyatoslav'ın Tuna Bulgaristan'ını elinde tutma girişimi, I. Ioannes Tzimiskes'in Dorostolon (Silistre) kuşatmasıyla sona erdi; Rus kuvvetleri Bulgar topraklarını boşaltıp Bizans ile antlaşma yaptı. Doğu Bulgaristan Bizans'a katıldı.",
   kaynak:"Leo Diaconus, Historia (Bizans tanıklığı); Russian Primary Chronicle, 1953; Franklin & Shepard 1996 | OKUNDU: Encyclopedia of Ukraine (CIUS, encyclopediaofukraine.com) Sviatoslav I: 'Byzantine army besieged him (23 April to 22 July 971), and he signed a peace treaty on 23 July 971'",
   ic_not:"Gün (22 Temmuz) literatürde Bizans kaynağına dayanır, vakayineme tarihleri farklı Enc. of Ukraine: kuşatma 23 Nisan-22 Temmuz 971; barış antlaşması 23 Temmuz 971. Atlas günü (22 Temmuz) kuşatmanın bitişidir; antlaşma günü 23 Temmuz (tek kaynak, ikinci bağımsız kaynak okunamadı; Britannica 403). Gün 22 olarak bırakıldı, 1 günlük fark beyanlıdır." },
-{ taraflar: ["kiev-rusu"], kimlik:"m-038302","toprak":false,  t:"972-01-01", b:"Svyatoslav Peçeneklerce öldürüldü; taht mücadelesi", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
-  etiket:["hukumdar","pecenek","hanedan"], yer_id:"Kiev",
-  d:"Svyatoslav, Dinyeper akıntılarında Peçenek hanı Kurya'nın pususunda öldü. Ölümünden sonra oğulları Yaropolk, Oleg ve Vladimir arasında taht savaşı başladı; Kiev, Drevlyan ve Novgorod toprakları ayrı ellere geçti.",
-  kaynak:"Russian Primary Chronicle, 1953 (972 kaydı); Franklin & Shepard 1996 | OKUNDU: Encyclopedia of Ukraine (CIUS, encyclopediaofukraine.com) Sviatoslav I: 'ambushed by Pechenegs near Khortytsia Island... slain (d. 972)'",
-  ic_not:"Yalnız yıl teyitli. Yıl 972 doğrulandı (Enc. of Ukraine, Sviatoslav I). Gün yok; yalnız yıl." },
 
 // === B) VLADIMİR, YAROSLAV VE ALTIN ÇAĞ (980-1054) ===========================
 { taraflar: ["kiev-rusu"], kimlik:"m-038312","toprak":true,  t:"980-01-01", b:"Vladimir Kiev'i aldı, devleti yeniden birleştirdi", tur:"birlesme", onem:5, dunya:3, kapsam:"ic",

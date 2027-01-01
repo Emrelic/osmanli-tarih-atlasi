@@ -597,7 +597,6 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-023240", odak_yer:["Herat"], t:"1245-01-01", tur:"kurulus", b:"Şemseddin Muhammed Kert Herat'ta hâkimiyet kurdu" },
     { kimlik:"m-023287", odak_yer:["Herat"], t:"1255-01-01", tur:"siyaset", b:"Hülâgû, Moğolların 1244'te Herat hâkimi atadığı Şemseddin Kert'i onayladı (653 h./1255; hicrî yılın ilk günü alındı).", kaynak:"TDV İslâm Ansiklopedisi, «HERAT» https://islamansiklopedisi.org.tr/herat — «Şemseddin Kert’i Herat hâkimi olarak tayin etmeleri» … «653’te (1255) Hülâgû tarafından da onaylanması» ; https://kureansiklopedi.com/tr/detay/herat-2 (Herat maddesi, Kert dönemi)", ic_not_t:"gün yalnız güvensiz kaynakta: 1255-02-10; güvenilir kaynağın tarihi: 1255; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
-    { kimlik:"m-023556", odak_yer:["Herat"], t:"1285-03-09", tur:"hukumdar", b:"Melik Şemseddin Kert öldü; yerine torunu Fahreddin geçti (684 h./1285).", kaynak:"https://kureansiklopedi.com/tr/detay/kert (Kert maddesi); https://islamansiklopedisi.org.tr/kert (TDV, Kert)", ic_not_b:"LAB2-3112 b’den taşındı: ; hicrî yılın ilk günü alındı", kesinlik:"yil" },
     { kimlik:"m-023782", odak_yer:["Herat"], t:"1327-01-01", tur:"siyaset", b:"Melik Gıyâseddin, İlhan Ebû Saîd'in emriyle Emîr Çoban ile oğlu Calav Han'ı öldürttü (727 h./1327).", kaynak:"https://kureansiklopedi.com/tr/detay/kert (Kert maddesi); https://islamansiklopedisi.org.tr/kert (TDV, Kert)" },
     { kimlik:"m-023828", odak_yer:["Herat"], t:"1335-01-01", tur:"siyaset", b:"İlhanlı Devleti dağılınca İran'daki emirlikler, Kertler dahil, fiilen bağımsız kaldı (735 h./1335).", kaynak:"TDV İslâm Ansiklopedisi, «KERT» https://islamansiklopedisi.org.tr/kert — «735’te (1335) İlhanlı Devleti’nin dağılmasıyla İran’daki emirlikler bağımsızlık kazandılar» ; https://kureansiklopedi.com/tr/detay/kert (Kert maddesi)" },
     { kimlik:"m-024065", odak_yer:["Serahs","Herat"], t:"1370-01-01", tur:"hukumdar", b:"Melik Muizzüddin Hüseyin öldü; yönetimi oğulları Muhammed (Serahs) ile Gıyâseddin Pîr Ali (Herat) devraldı (771 h./1370).", kaynak:"TDV İslâm Ansiklopedisi, «KERT» https://islamansiklopedisi.org.tr/kert — «Muizzüddin Hüseyin (ö. 771/1370)» … «oğulları Muhammed Serahs’ta ve Gıyâseddin Pîr Ali Herat’ta yönetimi devraldılar» ; https://kureansiklopedi.com/tr/detay/kert (Kert maddesi)" },
@@ -1005,7 +1004,6 @@ window.DEVLETLER = [
   kaynak:"TDV dobruca (K. Karpat): 'Balik'in Dobrotiç adındaki kardeşi … 1359'da Kuzey Dobruca'yı işgal ederek' · 'Burada ilk müstakil devleti kuran Dobrotiç bölgeye kendi adını vermiş' · 'Dobrotiç'in oğlu Ivanko' · TDV varna (M. Kiel): '1369'dan itibaren Varna hıristiyan Türkler'e ait Dobruca Prensliği'nin bir parçası haline geldi ve bu küçük devletin başşehri yapıldı' · '795'te (1393) Osmanlı hâkimiyetine alındı' · TDV balcik (M. Kiel): Karvuna 'Despotu Balik'in (Balika) ikametgâhı idi' · 'Temmuz 1389'dan sonra' · TDV kostence (B. Murgescu): 'XIV. yüzyılda şehir önce Dobrotici Devleti'ne ait' · denetim/PAKET-0076-DOBROTIC-1004.md",
   kronoloji:[
     { kimlik:"m-024012", odak_yer:["Köstence"], t:"1359-01-01", tur:"kurulus", b:"Dobrotiç Kuzey Dobruca'yı işgal etti", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: — TDV'deki ilk tarihli tanıklık (kuruluş yılı değil)", kaynak:"TDV dobruca" },
-    { kimlik:"m-024056", odak_yer:["Varna"], t:"1369-01-01", tur:"toprak-kazanc", b:"Varna prensliğe katıldı ve başşehir yapıldı", kaynak:"TDV varna" },
     { kimlik:"m-024226", odak_yer:["Köstence"], t:"1393-09-01", kesinlik:"yil", tur:"son", ic_not_ham_b:"Dobruca Osmanlı idaresine girdi (TDV varna 1393; TDV balcik 'Temmuz 1389'dan sonra' — çelişki künye özetinde)", b:"Dobruca Osmanlı idaresine girdi", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (TDV Varna: 1393; TDV Balçık: 'Temmuz 1389'dan sonra' — kaynaklar çelişiyor)", kaynak:"TDV varna · balcik" }
   ]
 },
@@ -1303,7 +1301,6 @@ window.DEVLETLER = [
   ozet:"Hukuken Osmanlı toprağı sayılan ama Kavalalı hanedanınca özerk yönetilen vilayet; ayrıntılı savaş/antlaşma kronolojisi data/olaylar_ek4.js ve data/savaslar.js (seri: misir, vehhabi) dosyalarında. ÜLKE SÜREKLİLİĞİ kimliğidir — `f:`/`t:` (1805-1914) hanedanın TAMAMINI kapsıyor, yalnız 1805-1841 genişleme/Suriye dönemini değil (TDV'nin kendi verdiği \"3 Temmuz 1805\" valilik ve \"24 Mayıs 1841\" irsî ferman tarihleri arada bir ALT-DÖNEM ayrımı olarak kullanılabilir, künyenin kendi f/t'si buna dokunulmadı). VERİ DEVLET (7 Ağustos 2026) EKLEDİ: `harita:\"kavalali\"` — künye zaten vardı (`tabi:` alanı zaten Osmanlı'ya bağlılığı işaretliyordu, `kirim`/`eflak`/`bogdan` emsali gibi kendi rengi + tâbi kaydı bir arada), yalnız harita bağlantısı eksikti. (kaynak: TDV, madde: kavalali-mehmed-ali-pasa)",
   kaynak:"kavalali-mehmed-ali-pasa",
   kronoloji:[
-    { kimlik:"m-026806", odak_yer:["Kahire"], t:"1805-07-03", tur:"kurulus", b:"Kavalalı Mehmed Ali, Bâbıâli tarafından Mısır valiliğine getirildi (oldubittinin tanınması)" },
     { kimlik:"m-026925", odak_yer:["Kahire"], t:"1811-01-01", tur:"savas", b:"Vehhâbî seferleri başladı", ic_not_b:"eski b: Vehhâbî seferleri başladı (bkz. [[suud-birinci]])" },
     { kimlik:"m-027430", odak_yer:["Londra"], t:"1841-06-01", tur:"antlasma", b:"Londra çözümü — Mısır'da irsî valilik tanındı, Suriye/Hicaz iade edildi", ic_not:"Beyan 9 Aralık 2026: atlas 1 Haziran 1841 = fermanın İstanbul'da yayımlanışı (FRUS 1879, history.state.gov/historicaldocuments/frus1879/d518); fermanın tarihi 24 Mayıs 1841 (TDV kavalali-mehmed-ali-pasa); Londra Sözleşmesi 15 Temmuz 1840. LAB denetimi: DOĞRU" },
   ]
@@ -2263,7 +2260,6 @@ window.DEVLETLER = [
   kaynak:"Treccani, Dizionario Biografico, 'Alessandro de' Medici, primo duca di Firenze'; Treccani Dizionario di Storia 'Firenze' — «Nel 1532, infine, procurò un rimaneggiamento della costituzione ... A. subentrava al gonfaloniere, col titolo ereditario di \"duca della Repubblica Fiorentina\"»", ic_not:"DUNYA-1102 hücre 4 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (🟢 DÜZELTİLDİ (KITA 4'ün bulduğu gün, KITA 1 uyguladı) — eski 'bulunamadı' hükmü ) dayanak olamaz, değiştirildi. t yalniz YIL teyitli (1532); 1 Mayis gunu akademik sayfada yok (DBI yalniz yil verir). f: Treccani 'Firenze' Matilde'nin 1115 olumunde komun ozerkligi der; 1115 yil duzeyinde (Matilde olumu 24 Temmuz 1115 Enc. Dantesca, yalniz arama ozetinden, sayfa acilmadi).",
   kronoloji:[
     { kimlik:"m-022385", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl künyeden: Treccani «Firenze»: Matilde'nin 1115'te ölümü [yalnız yıl teyitli; gün teyitsiz]", odak_yer:["Floransa"], t:"1115-01-01", tur:"kurulus", b:"Kontes Matilda'nın ölümüyle Floransa özerk bir cumhuriyet olarak örgütlendi", kaynak:"Treccani «Firenze»: Matilde'nin 1115'te ölümü [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani, Enciclopedia Italiana «Firenze» — Matilde'nin 1115'te ölümü komünün başlangıcı [yıl teyitli]" },
-    { kimlik:"m-025113", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Treccani, DBI «Strozzi, Matteo» ve «Alessandro de' Medici»: «Ordinazioni del 27 aprile 1532» (m-010903 kaydından). MAC-3012 (30.12.2026): kırılma 1532-05-01 → 1532-04-27 (kronoloji m-010903; Treccani DBI Ordinazioni 27 Nisan 1532; alıntı bu turda yeniden okunamadı, kayıttan).", odak_yer:["Floransa"], t:"1532-04-27", tur:"son", b:"Yeni anayasayla Cumhuriyet dükalığa dönüştü, Alessandro de' Medici dük oldu (27 Nisan 1532)", kaynak:"Treccani, DBI «Strozzi, Matteo» ve «Alessandro de' Medici»: «Ordinazioni del 27 aprile 1532». kırılma 1532-05-01 → 1532-04-27 (Treccani DBI Ordinazioni 27 Nisan 1532; alıntı yeniden okunmadı, kayıttan)." },
   ]
 },
 { id:"toskana", ad:"Floransa / Toskana Büyük Dükalığı", tur:"dukalik", bolge:"italya",
@@ -2273,7 +2269,6 @@ window.DEVLETLER = [
   ozet:"Floransa Cumhuriyeti'nden Medici hanedanı eliyle 27 Nisan 1532'de doğan dükalık; 1569'da Büyük Dükalık'a yükseldi, İtalya birliğinde halkoylamasıyla Sardinya-Piyemonte'ye katıldı.",
   kaynak:"Treccani, Granducato di Toscana (enciclopedia/granducato-di-toscana); DBI 'Alessandro de' Medici' (Giorgio Spini, 1960); DBI 'Machiavelli, Filippo' — «nel 1860 fu annesso, con un plebiscito, al Regno di Sardegna | il 27 apr. 1532 era stato nominato senatore a vita dal duca Alessandro de' Medici»", ic_not:"DUNYA-1102 hücre 5 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (🟢 DÜZELTİLDİ (KITA 4'ün bulduğu gün, KITA 1 uyguladı) — eski değer 'toskana' slu) dayanak olamaz, değiştirildi. f gün 1 Mayıs Treccani'de YOK (DBI Alessandro yalnız 'Nel 1532'); DBI F. Machiavelli 27 Nisan 1532'de Alessandro'yu zaten 'duca' anar -> 1 Mayıs ile gerilim, atlas günü teyitsiz. Treccani 'Granducato' 1569'u verir. t: plebisit 11-12 Mart 1860 (Treccani, arama özeti); 22 Mart okunmadı. · ITALYA-0101: Büyük Dükalık adı 1569-01-01 → 1569-08-27 (unvan maddesi m-011509)",
   kronoloji:[
-    { kimlik:"m-025112", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Treccani, DBI «Strozzi, Matteo» ve «Alessandro de' Medici»: «Ordinazioni del 27 aprile 1532» (m-010903 kaydından). MAC-3012 (30.12.2026): kırılma 1532-05-01 → 1532-04-27 (kronoloji m-010903; Treccani DBI Ordinazioni 27 Nisan 1532; alıntı bu turda yeniden okunamadı, kayıttan).", odak_yer:["Floransa"], t:"1532-04-27", tur:"kurulus", b:"Floransa Cumhuriyeti, Medici hanedanı altında dükalığa dönüştü (27 Nisan 1532)", kaynak:"Treccani, DBI «Strozzi, Matteo» ve «Alessandro de' Medici»: «Ordinazioni del 27 aprile 1532». kırılma 1532-05-01 → 1532-04-27 (Treccani DBI Ordinazioni 27 Nisan 1532; alıntı yeniden okunmadı, kayıttan)." }
 
   ]
 },
@@ -5595,7 +5590,6 @@ window.DEVLETLER = [
   kaynak:"malezya",
   kronoloji:[
     { kimlik:"m-027083", odak_yer:["Singapur"], t:"1819-01-29", tur:"kurulus", b:"Raffles Singapur'a çıkıp Temenggong Abdurrahman'dan ticaret üssü kurma izni aldı", kaynak:"B. L. LePoer (ed.), Singapore: A Country Study (Library of Congress, okundu), s. 10: 28 Ocak 1819'da demirledi, ertesi gün karaya çıktı", kesinlik:"gun", ic_not:"GÜN BEYANI 1819-01-29: 29 Ocak 1819: metindeki 28 Ocak'ın ertesi günü." },
-    { kimlik:"m-027190", odak_yer:["Singapur","Malaka","Penang"], t:"1826-01-01", tur:"kurulus", b:"Penang, Malaka ve Singapur \"Boğaz Yerleşimleri\" olarak birleştirildi" },
     { kimlik:"m-028450", odak_yer:["Kuala Lumpur","Perak (Kuala Kangsar)"], t:"1896-07-01", tur:"birlesme", b:"Perak, Selangor, Negeri Sembilan ve Pahang tek yönetim altında birleşti; Swettenham ilk genel mukim oldu", kaynak:"F. A. Swettenham, British Malaya (okundu), bl. Federation: 1 Temmuz 1896; D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu), s. 602-603", kesinlik:"gun", ic_not:"Eski gün 1895-01-01 olayın yılı bile değildi: birleşme 1 Temmuz 1896'da yürürlüğe girdi." }
   ,
     { kimlik:"m-027091", odak_yer:["Singapur","Johor"], t:"1819-02-06", tur:"antlasma", b:"Thomas Stamford Raffles, Johor Sultanı Hüseyin Şah ile Singapur'da bir ticaret merkezi kurma hakkı için antlaşma imzaladı", kaynak:"B. L. LePoer (ed.), Singapore: A Country Study (Library of Congress, okundu), s. 10-11: 6 Şubat 1819", kesinlik:"gun" },
@@ -6327,7 +6321,6 @@ window.DEVLETLER = [
   kaynak:"isvicre",
   kronoloji:[
     { kimlik:"m-023592", odak_yer:["Luzern"], t:"1291-08-01", tur:"kurulus", b:"Uri, Schwyz ve Unterwalden kantonları \"Ebedî İttifak\"ı (Rütli Yemini) imzaladı" },
-    { kimlik:"m-023734", odak_yer:["Luzern"], t:"1315-11-15", tur:"savas", b:"Morgarten Savaşı'nda Habsburg ordusunu yendi" },
     { kimlik:"m-024850", odak_yer:["Luzern"], t:"1499-09-22", tur:"antlasma", b:"Basel Antlaşması ile Kutsal Roma İmparatorluğu'ndan fiilen bağımsızlaştı" },
     { kimlik:"m-027030", odak_yer:["Viyana"], t:"1815-09-07", tur:"antlasma", b:"Viyana Kongresi daimi tarafsızlığını uluslararası garanti altına aldı" },
     { kimlik:"m-030826", odak_yer:["Luzern"], t:"1971-02-07", tur:"siyaset", b:"Federal referandumda erkek seçmenler kadınlara federal düzeyde oy hakkı tanıdı.", kaynak:"https://www.bar.admin.ch/en/womens-suffrage-in-switzerland" },
@@ -8722,7 +8715,6 @@ window.DEVLETLER = [
   ozet:"Hive Hanlığı'nın Şubat 1920'de yıkılmasının ardından I. Harezm Kurultayı'nca 26 Nisan 1920'de ilan edilen Sovyet halk cumhuriyeti; 1924'te (site ufkunun dışında) SSCB içinde bölündü.",
   kaynak:"TDV İslâm Ansiklopedisi, 'Hîve Hanlığı' (islamansiklopedisi.org.tr/hive-hanligi) — «26 Nisan 1920’de Hârizm Halk Cumhuriyeti ilân edildi. / Ardından da 1924’te bu cumhuriyete son verilip topraklar»", ic_not:"DUNYA-1102 hücre 12 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (TDV, hive-hanligi (Mehmet Saray; gövde okundu, KAYNAK-DOGRULA 19 Eyl 2026) — AYN) dayanak olamaz, değiştirildi. f günü teyitli. t: 9 Aralık 2026 düzeltmesi — eski t 1924-01-01 yalnız yıldı (TDV 1924) ve kaynağa göre ERKENDİ (Şen, Avrasya Uluslararası Araştırmalar Dergisi 12/39, 2024, s.39-49: Harezm 26.07.1924'te sınırlandırmaya dahil edildi, 16.09.1924 kararı 5. Bütün Harezm Halk Temsilcileri Kurultayı'nda kabul edildi). Yeni t 1924-11-30 = FİİLÎ SON: Hatunoğlu, N., «Harezm Şuralar Cumhuriyeti ve I. Kanun-i Esasisi», Journal of History Studies 6/1 (Ocak 2014), s.93: «Harezm İcra Komitesi faaliyetlerini 30 Kasım 1924 tarihinde fiilen durdurmuştur» (aynı sayfa: V. Bütün Harezm Şuralar Kurultayı 2 Eylül–2 Ekim 1924 kaldırma kararı; HSSC MİK 23 Kasım 1924 aynı karar). Gün tek makaleye dayanır (Atabayeva, Koşcanov-Palvanov atfı; asıllar okunmadı) → ikinci bağımsız kaynak BORÇ; hukukî karar günleri 16 Eylül (Şen) ve 23 Kasım (Hatunoğlu) ic_not'ta beyan. Sovyet-rusya penceresi f=1924-11-30 aynı güne çekildi. 5 Eylül 1921'de Sovyet S.C. adını aldı (arama özeti, okunmadı).",
   kronoloji:[
-    { kimlik:"m-029183", odak_yer:["Hîve"], t:"1920-04-26", tur:"kurulus", b:"Hive Hanlığı'nın sona ermesinin ardından Hârizm Halk Cumhuriyeti ilan edildi.", kaynak:"https://islamansiklopedisi.org.tr/hive-hanligi (gövde okundu: «26 Nisan 1920'de Hârizm Halk Cumhuriyeti ilân edildi»)" },
     { kimlik:"m-029224", odak_yer:["Hîve"], t:"1920-09-13", tur:"antlasma", b:"Sovyet Rusya ile yapılan anlaşmayla Harezm Halk Cumhuriyeti'nin bağımsızlığı tanındı; karşılığında hammaddesi Rusya'nın emrine verildi ve dış ticareti sınırlandı.", kaynak:"Advantour, History of Khiva Part 12 (https://www.advantour.com/us/uzbekistan/khiva/history/012.htm); SciTePress 2023 makalesi (https://scitepress.org/publishedPapers/2023/124892/pdf/index.html)" },
     { kimlik:"m-029256", odak_yer:["Hîve"], t:"1921-01-01", ic_not_t:"LAB-3112: t 1921-01-01 → 1921-05-01; dayanak: b: «Mayıs 1921'de II. Kurultay yeni anayasa kabul etti»; ic_not_b: (yalnız ay biliniyor, gün yok) · LAB-3112d (sayfada gün görülmedi, geri dönüş): t 1921-05-01 → 1921-01-01 (eski yıl günü); aday: 15 Mayıs 1921; MSU sayfası açıldı, 30 Nisan 1920 anayasasıdır, 1921'i vermez; Advantour açıldı («On 15 May 1921 in Khiva, the Second All Khorezm Kurultay was convened») ama gezi sitesidir, akademik dayanak değil; kayıttaki dayanak: Advantour (https://www.advantour.com/us/uzbekistan/khiva/history/012.htm); Constitution of the Khorezm People's Soviet Republic (https://soviethistory.msu.edu/1921/muslim-east/muslim-east-texts/constitution-of-the-khorezm-peoples-soviet-republic/)", kesinlik:"yil", tur:"siyaset", b:"1921'de II. Kurultay yeni anayasa kabul etti; eski rejim yanlıları ve din adamları haklardan yoksun bırakıldı, ordu bir süvari alayı ve bir piyade taburuna indirildi.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (yalnız ay biliniyor, gün yok) · LAB-3112d: önceki başlık «Mayıs 1921'de II. Kurultay yeni anayasa kabul etti; eski rejim yanlıları ve din adamları haklardan yoksun bırakıldı, ordu bir süvari alayı ve bir piyade taburuna indirildi.»", kaynak:"Advantour (https://www.advantour.com/us/uzbekistan/khiva/history/012.htm); Constitution of the Khorezm People's Soviet Republic (https://soviethistory.msu.edu/1921/muslim-east/muslim-east-texts/constitution-of-the-khorezm-peoples-soviet-republic/)" },
     { kimlik:"m-029271", odak_yer:["Hîve"], t:"1921-03-06", tur:"siyaset", b:"Genç Hivelilerin Pehlevan Niyaz Yusupov hükûmeti Rus destekli devrim komitesince devrildi.", kaynak:"Khorezm People's Soviet Republic, Vikipedi (https://en.wikipedia.org/wiki/Khorezm_People%27s_Soviet_Republic; Pogorelsky 1984'e dayanır); Advantour (https://www.advantour.com/us/uzbekistan/khiva/history/012.htm)" },
@@ -10591,7 +10583,6 @@ window.DEVLETLER = [
     { kimlik:"m-022180", odak_yer:["Kyoto"], t:"1086-01-01", tur:"siyaset", b:"İmparator Shirakawa'nın tahttan çekilmesiyle emekli imparatorların yönettiği insei dönemi başladı (1086/1087).", kaynak:"https://en.wikipedia.org/wiki/Heian_period; https://www.britannica.com/topic/Fujiwara-family/Peak-of-Fujiwara-power-and-glory" },
     { kimlik:"m-022644", odak_yer:["Kyoto"], t:"1156-01-01", tur:"ic-savas", b:"Hōgen Karışıklığı'nda emekli imparator Sutoku, imparator Go-Shirakawa'ya yenildi; Taira no Kiyomori'nin desteklediği taraf kazandı.", kaynak:"https://www.britannica.com/event/Hogen-Disturbance; https://en.wikipedia.org/wiki/Heian_period" },
     { kimlik:"m-022671", odak_yer:["Kyoto"], t:"1159-01-01", tur:"ic-savas", b:"Heiji Karışıklığı'nda Minamoto yenildi; Yoritomo Izu'ya sürüldü ve Taira hâkimiyeti pekişti.", kaynak:"https://www.britannica.com/event/Heiji-Disturbance; https://www.britannica.com/biography/Minamoto-Yoritomo" },
-    { kimlik:"m-022840", odak_yer:["Kamakura"], t:"1185-12-22", tur:"son", b:"Genpei Savaşı Minamoto zaferiyle bitti, fiilî iktidar Kamakura'ya geçti", kaynak:"TDV: japonya" }
   ]
 ,
   ic_not:"DOGU-500-1281 künye genişletme (kaynaklı dilimlere uyum; t: 1185-01-01 → 1185-12-22; örnek: Kyoto 0794-11-18→1185-12-22 (geç 355 gün))"
@@ -11297,7 +11288,6 @@ window.DEVLETLER = [
     { kimlik:"m-025096", odak_yer:["Erdel Belgradı"], t:"1529-08-19", tur:"vassal", b:"Szapolyai János Osmanlı Sultanı Kanunî Süleyman'a bağlılık yemini etti.", kaynak:"TDV İslâm Ansiklopedisi, «Süleyman I» https://islamansiklopedisi.org.tr/suleyman-i — «Macar Kralı Szapolyai ordugâha geldi, 19 Ağustos’ta padişah onu kabul etti» ; https://en.wikipedia.org/wiki/Eastern_Hungarian_Kingdom" },
     { kimlik:"m-025097", yer_kon:[47.5,19.03333], ic_not_odak:"ODAK-3112: Budin'de taç giyme · konum: GeoNames #3054667", t:"1529-09-14", tur:"toprak-kazanc", b:"Budin garnizonu 8 Eylül 1529'da teslim oldu; 14 Eylül'de János Budin'de krallık tacını giydi ve şehir ona bırakıldı.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (TDV Süleyman I) | (TDV Süleyman I); Kayıt günü 14 Eylül taç gününü taşır, yerleşim dilimi 8 Eylül teslim gününü.", kaynak:"https://budavar.btk.mta.hu/en/the-history-of-the-site/buda-in-the-turkish-era.html" },
     { kimlik:"m-025151", odak_yer:["Varad"], t:"1538-02-24", tur:"antlasma", b:"Nagyvárad (Varad) gizli antlaşması: Ferdinand, János'u kral tanıdı; János ölünce tahtın Ferdinand'a geçmesi kararlaştırıldı (oğlu doğunca bozuldu).", kaynak:"Erdély története (Köpeczi, ed.), https://mek.oszk.hu/02100/02109/html/93.html: «A békét Nagyváradon, 1538. február 24-én írták alá I. János, I. Ferdinánd és V. Károly megbízottai» (ölümünde János'un ülkesi Habsburg'a; oğlu doğarsa Szepes'te ayrı dükalık) (30.12.2026 okundu)", ic_not:"VIKI2-3012: gün aynı; Vikipedi/Britannica yerine Erdély története." },
-    { kimlik:"m-025179", odak_yer:["Erdel"], t:"1541-08-29", tur:"son", b:"Erdel Osmanlı'ya bağlı haraçgüzar voyvodalık oldu", gun:"1541 (TDV yıl verir; gün komşudan: erdel)", kaynak:"TDV: erdel" }
   ]
 },
 { id:"kuca-hocalari", ad:"Kuça Hocaları (Döngen-Uygur Birleşik Hükûmeti)", tur:"devlet", bolge:"orta-asya",
@@ -11321,7 +11311,6 @@ window.DEVLETLER = [
     { kimlik:"m-022324", odak_yer:["Malatya"], t:"1102-09-18", tur:"toprak-kazanc", b:"Süryânî askerler kapıları açarak Malatya'yı Gümüştegin Gazi'ye teslim etti", kaynak:"TDV: danismendliler: 'şehri Gümüştegin’e teslim ettiler (18 Eylül 1102)'" },
     { kimlik:"m-022566", odak_yer:["Kayseri","Malatya","Sivas"], t:"1143-12-06", tur:"bolunme", b:"Melik Muhammed Kayseri'de öldü; hânedan Sivas, Malatya ve Kayseri olmak üzere üç kola ayrıldı", kaynak:"TDV: danismendliler (gün Süryânî Mikhail'e göre; İbnü'l-Kalânisî 536, İbnü'l-Esîr 537 der — kaynaklar ayrışıyor)" },
     { kimlik:"m-022768", odak_yer:["Niksar","Tokat","Sivas"], t:"1175-01-01", tur:"toprak-kayip", b:"II. Kılıcarslan Sivas, Niksar, Tokat ve öteki Dânişmendli topraklarını zaptetti; Sivas kolu sona erdi (1175 yazı)", kaynak:"TDV: danismendliler: '1175 yazında zaptetti' — ay: yaz, gün yok" },
-    { kimlik:"m-022787", odak_yer:["Malatya"], t:"1178-10-25", tur:"son", b:"II. Kılıcarslan Malatya'yı zaptederek Dânişmendliler'in son (Malatya) kolunu ortadan kaldırdı", kaynak:"TDV: danismendliler" }
   ]
 },
 { id:"saltuklu", ad:"Saltuklular (Saltukoğulları)", tur:"beylik", bolge:"anadolu",
@@ -11355,7 +11344,6 @@ window.DEVLETLER = [
     { kimlik:"m-022411", odak_yer:["Erzincan","Trabzon"], t:"1120-01-01", tur:"savas", b:"Mengücükoğlu ile Trabzon'un Bizans valisi Gabras, Erzincan yakınında Artuklu Belek ve Dânişmendli Gazi'ye yenilip esir düştü", kaynak:"TDV: mengucukluler ('Belek ancak 1120’de Mengücükoğlu’nun üzerine yürüyebildi'); TDV danismendliler savaşı Bayburt yakınında 'Serman (Şiran)' diye yerler — yer adı iki maddede farklı" },
     { kimlik:"m-022557", odak_yer:["Kemah"], t:"1142-01-01", tur:"toprak-kayip", b:"Kemah beyi (İshak) öldü, Dânişmendli Melik Muhammed Kemah'ı aldı; Kemah sonra eski sahiplerince geri alınmış olmalı", kaynak:"TDV: mengucukluler" },
     { kimlik:"m-022714", odak_yer:["Kemah"], t:"1165-01-01", tur:"hukumdar", b:"Fahreddin Behram Şah Erzincan'da beyliğin başına geçti (560/1165)", kaynak:"TDV: mengucukluler (Niğdeli Kadı Ahmed'e dayanarak)" },
-    { kimlik:"m-023130", odak_yer:["Erzincan","Kemah"], t:"1228-01-01", tur:"son", b:"Alâeddin Keykubad Dâvud Şah'ı yakalatıp Erzincan'ı, ardından Kemah ve Karahisar'ı aldı; Erzincan kolu sona erdi (1228 güzü)", kaynak:"TDV: mengucukluler" }
   ]
 },
 { id:"ahlatsahlar", ad:"Ahlatşahlar (Sökmenliler, Şâh-i Ermenler)", tur:"beylik", bolge:"anadolu",
@@ -11466,7 +11454,6 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-022985", odak_yer:["İznik"], t:"1204-04-13", tur:"kurulus", b:"I. Theodoros Laskaris İznik'te Bizans ardılı devleti kurdu", kaynak:"TDV: iznik (yıl) · gün komşudan: İstanbul'un düşüşü, TDV haclilar" },
     { kimlik:"m-023012", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV: iznik — yıl hassasiyeti", odak_yer:["İznik"], t:"1208-01-01", tur:"hukumdar", b:"Theodoros Laskaris İznik'te imparatorluk tacını giydi; Ortodoks patrikliği İznik'e taşındı", kaynak:"Britannica 'Empire of Nicaea' ('Crowned emperor in 1208') · TDV: iznik — yıl düzeyinde" },
-    { kimlik:"m-023245", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV: bizans — yıl hassasiyeti", odak_yer:["İznik"], t:"1246-01-01", tur:"toprak-kazanc", b:"III. İoannis Vatatzis Trakya'ya geçip Bulgar işgalindeki toprakları ve Selânik'i aldı", kaynak:"TDV: bizans — yıl düzeyinde" },
     { kimlik:"m-023309", odak_yer:["İznik"], t:"1259-01-01", tur:"savas", b:"Mihail Palaiologos Pelagonia'da Epir-Ahaya-Sicilya ittifakını yendi", kaynak:"TDV: bizans (1259) · TDV: mora ('Ekim 1259') — ay biliniyor, gün yok" },
   ]
 },
@@ -11508,7 +11495,6 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-023114", odak_yer:["Selanik"], t:"1224-01-01", tur:"kurulus", b:"Theodoros Komnenos Dukas Selânik'i Latinlerden aldı ve imparator olarak taç giydi", kaynak:"Ayönü, Cihannüma 1/1 (2015) s.19 · Treccani Federiciana «Teodoro I Angelo» (1224) · TDV: selanik 1225 — hakem 1224" },
     { kimlik:"m-023225", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Britannica 'Greece — Byzantine recovery' — yıl hassasiyeti", odak_yer:["İznik"], t:"1242-01-01", tur:"tabi", b:"İznik İmparatoru III. İoannis Vatatzis, Theodoros'un oğlu İoannis'i imparatorluk unvanını bırakmaya zorladı", kaynak:"Britannica 'Greece — Byzantine recovery' — yıl düzeyinde" },
-    { kimlik:"m-023246", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Britannica — yıl hassasiyeti", odak_yer:["İznik"], t:"1246-01-01", tur:"son", b:"III. İoannis Vatatzis Selânik'i aldı; Selânik İznik'e katıldı", kaynak:"TDV: bizans · Britannica — yıl düzeyinde" }
   ]
 },
 // ── ONCE1281-HINT-AMERIKA (birleştiren KUNYE-1945-0930, 30 Eylül 2026) ──
@@ -11930,7 +11916,6 @@ window.DEVLETLER = [
   ozet:"Benî Esed'in Nâşire koluna mensup, Merkezî Irak'ta (Hille) hüküm süren Şiî Arap emirliği. Büveyhî ve Selçuklu dönemlerinde yarı bağımsız kaldı; I. Sadaka zamanında Vâsıt, Basra ve Tikrît'e yayıldı; 1163'te Halife Müstencid'in birlikleri Hille'yi alarak hânedanı ortadan kaldırdı.",
   kaynak:"TDV: mezyediler (MEZYEDÎLER); mustencid-billah",
   kronoloji:[
-    { kimlik:"m-021664", odak_yer:["Hille"], t:"0997-01-14", tur:"kurulus", b:"Ali b. Mezyed Büveyhîler tarafından emîr tanındı", kaynak:"TDV: mezyediler" },
     { kimlik:"m-021772", odak_yer:["Hille"], t:"1018-01-01", kesinlik:"yil", tur:"hukumdar", b:"Ali b. Mezyed öldü (Zilkade 408, Nisan 1018); oğlu I. Dübeys yerine geçti.", kaynak:"TDV İslâm Ansiklopedisi, Mezyedîler maddesi, https://islamansiklopedisi.org.tr/mezyediler" },
     { kimlik:"m-021994", odak_yer:["Sincar"], t:"1057-01-19", tur:"savas", b:"Besâsîrî ile Dübeys, Sincar'da Kutalmış komutasındaki Selçuklu ordusunu yendi.", kaynak:"TDV İslâm Ansiklopedisi, Mezyedîler maddesi, https://islamansiklopedisi.org.tr/mezyediler" },
     { kimlik:"m-022158", odak_yer:["Hille"], t:"1082-01-01", kesinlik:"yil", tur:"hukumdar", b:"I. Dübeys öldü (Şevval 474, Mart 1082); oğlu Mansûr yerine geçti.", kaynak:"TDV İslâm Ansiklopedisi, Mezyedîler maddesi, https://islamansiklopedisi.org.tr/mezyediler" },
@@ -12089,7 +12074,6 @@ window.DEVLETLER = [
     { kimlik:"m-022371", odak_yer:["Şeyzer"], t:"1111-09-15", tur:"savas", b:"Mevdûd'un Selçuklu ordusu Şeyzer önüne gelip Haçlılar'ı bozguna uğrattı (9 Rebîülevvel 505).", kaynak:"TDV İslâm Ansiklopedisi, Münkız (Benî Münkız), https://islamansiklopedisi.org.tr/munkiz-beni-munkiz" },
     { kimlik:"m-022382", odak_yer:["Şeyzer"], t:"1114-01-01", tur:"isyan", b:"Münkızoğulları Paskalya kutlamasındayken Bâtınîler Şeyzer şehrini ele geçirdi (507/1114).", kaynak:"TDV İslâm Ansiklopedisi, Münkız (Benî Münkız), https://islamansiklopedisi.org.tr/munkiz-beni-munkiz" },
     { kimlik:"m-022388", odak_yer:["Antakya","Şeyzer"], t:"1115-01-01", tur:"savas", b:"Antakya hâkimi Roger, Tuğtegin ve İlgazi Şeyzer'i kuşattı; sonuç alınamadı (509/1115).", kaynak:"TDV İslâm Ansiklopedisi, Münkız (Benî Münkız), https://islamansiklopedisi.org.tr/munkiz-beni-munkiz" },
-    { kimlik:"m-022456", odak_yer:["Şeyzer"], t:"1128-01-01", tur:"vassal", b:"İmâdüddin Zengî Şeyzer'i himayesine aldı (522/1128).", kaynak:"TDV İslâm Ansiklopedisi, Münkız (Benî Münkız), https://islamansiklopedisi.org.tr/munkiz-beni-munkiz" },
     { kimlik:"m-022492", odak_yer:["Şeyzer"], t:"1133-01-01", tur:"savas", b:"Börîler'den Şemsü'l-Mülûk İsmâil Şeyzer'i kısa süre kuşattı (527/1133).", kaynak:"TDV İslâm Ansiklopedisi, Münkız (Benî Münkız), https://islamansiklopedisi.org.tr/munkiz-beni-munkiz" },
     { kimlik:"m-022539", odak_yer:["Şeyzer"], t:"1138-04-29", tur:"savas", b:"Bizans İmparatoru Ioannes Komnenos Şeyzer'i kuşattı (29 Nisan-21 Mayıs 1138); alamadı.", kaynak:"TDV İslâm Ansiklopedisi, Münkız (Benî Münkız), https://islamansiklopedisi.org.tr/munkiz-beni-munkiz" },
     { kimlik:"m-022656", odak_yer:["Şeyzer"], t:"1157-01-01", tur:"son", b:"Şeyzer depreminde Münkızoğulları'nın tamamı öldü; şehri Nûreddin Mahmud Zengî tahkim edip kendi valisine verdi", kaynak:"TDV: seyzer", taraflar:"['munkizogullari', 'zengi-halep']", gun:"Receb 552 / Ağustos 1157 (gün bilinmiyor)" },
@@ -12313,7 +12297,6 @@ window.DEVLETLER = [
   ozet:"Ziyâdîler'in Habeş asıllı âzatlılarından Necâh'ın Tihâme'de Zebîd merkezli kurduğu Sünnî-Şâfiî hanedan. Suleyhîlerle bir asır Zebîd için savaştı; 1159'da Ali b. Mehdî'nin Zebîd'i almasıyla sona erdi.",
   kaynak:"TDV: necahiler (NECÂHÎLER)",
   kronoloji:[
-    { kimlik:"m-022008", odak_yer:["Zebîd"], t:"1060-01-01", tur:"toprak-kayip", b:"Ali b. Muhammed es-Suleyhî, hediye ettiği cariye eliyle Necâh'ı zehirletti ve Zebîd'i aldı (452).", kaynak:"https://islamansiklopedisi.org.tr/necahiler" },
     { kimlik:"m-022054", odak_yer:["Zebîd"], t:"1067-01-01", tur:"savas", b:"Necâh'ın büyük oğlu Saîd el-Ahvel, Mehcem yakınında Ali es-Suleyhî'yi saldırıyla öldürdü (459; Necâhîler maddesi 473/1081 alternatifini de anar).", kaynak:"https://islamansiklopedisi.org.tr/suleyhiler" },
     { kimlik:"m-022356", odak_yer:["Zebîd"], t:"1109-01-01", tur:"hukumdar", b:"I. Fâtik'in ölümüyle küçük oğlu Mansûr hükümdar oldu; amcası İbrâhim Zebîd'i ele geçirdi (503).", kaynak:"https://islamansiklopedisi.org.tr/necahiler" },
     { kimlik:"m-022429", odak_yer:["Zebîd"], t:"1123-01-01", tur:"hukumdar", b:"Vezir Enîs, yetişkinliğe ulaşan Mansûr'u öldürdü (517).", kaynak:"https://islamansiklopedisi.org.tr/necahiler" },
@@ -12422,7 +12405,6 @@ window.DEVLETLER = [
   kaynak:"TDV İslâm Ansiklopedisi — 'MÜLÛKÜ’t-TAVÂİF' — https://islamansiklopedisi.org.tr/mulukut-tavaif ; 'SARAKUSTA' — https://islamansiklopedisi.org.tr/sarakusta",
   kronoloji:[
     { kimlik:"m-021722", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl künyeden: TDV «Mülûkü't-tavâif»: 1009 [yalnız yıl teyitli; gün teyitsiz]", odak_yer:["Kurtuba"], t:"1009-01-01", tur:"kurulus", b:"Âmirîlerin düşüşü ve Kurtuba fitnesi: Endülüs'te bağımsız emirlikler ortaya çıkmaya başladı", kaynak:"TDV «Mülûkü't-tavâif»: 1009 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Treccani, Enciclopedia Italiana «Spagna» — 1009'da fitne başladı [yıl teyitli]" },
-    { kimlik:"m-021802", odak_yer:["Kurtuba"], t:"1023-01-01", tur:"siyaset", b:"Abbâdîler İşbîliye'de bağımsızlıklarını ilan etti.", kaynak:"https://islamansiklopedisi.org.tr/abbadiler" },
     { kimlik:"m-021842", odak_yer:["Kurtuba"], t:"1031-01-01", tur:"bolunme", b:"Emevî hilâfetinin ilgası: Kurtuba da tâifelerden biri oldu, mülûkü't-tavâif dönemi tam başladı" },
     { kimlik:"m-021861", odak_yer:["Kurtuba"], t:"1035-01-01", tur:"siyaset", b:"Abbâdîler, Halef el-Husrî adlı birini İşbîliye'de halife ilan ettirdi (426/1035).", kaynak:"https://islamansiklopedisi.org.tr/mulukut-tavaif" },
     { kimlik:"m-021890", odak_yer:["Kurtuba"], t:"1039-09-29", tur:"kurulus", b:"Hûdîler hânedanı Sarakusta'da kuruldu; Süleyman el-Müstaîn-Billâh halifeliğini ilan etti (431/1039; gün hicrî yılın ilk günüyle ölçülmüştür).", kaynak:"https://islamansiklopedisi.org.tr/hudiler" },
@@ -12494,7 +12476,6 @@ window.DEVLETLER = [
     { kimlik:"m-022053", odak_yer:["Rouen"], t:"1066-12-25", tur:"hukumdar", b:"Normandiya dükü Guillaume Westminster Abbey'de İngiltere kralı olarak taç giyer; dükalık İngiliz tacıyla birleşik duruma girer.", kaynak:"World History Encyclopedia, 'Norman Conquest of England' https://worldhistory.org/timeline/Norman_Conquest_of_England ; Britannica, 'William I'" },
     { kimlik:"m-022191", odak_yer:["Rouen"], t:"1087-09-09", tur:"bolunme", b:"Fatih Guillaume ölür; Normandiya oğlu Robert Courteheuse'e, İngiltere ise William Rufus'a kalır ve dükalık İngiltere'den ayrılır.", kaynak:"Britannica, 'William I'; Britannica, 'Robert II Curthose'" },
     { kimlik:"m-022510", odak_yer:["Rouen"], t:"1135-12-01", tur:"hukumdar", b:"I. Henry ölür; Blois'lı Étienne Normandiya'yı ve İngiltere'yi devralır, Matilda ile Anjou kontu Geoffroy karşı çıkar.", kaynak:"Britannica, 'Henry I'; Britannica, 'Stephen'" },
-    { kimlik:"m-022571", odak_yer:["Rouen"], t:"1144-01-19", tur:"isgal", b:"Anjou kontu Geoffroy Plantagenêt Rouen'e girer ve Normandiya'nın fethini tamamlar.", kaynak:"Britannica, 'Geoffrey V Plantagenet'; D. Crouch, The Normans (2002)" }
   ]
 },
 { id:"flandre", ad:"Flandre Kontluğu", tur:"kontluk", bolge:"bati-avrupa",
@@ -12760,7 +12741,6 @@ window.DEVLETLER = [
     { kimlik:"m-021194", odak_yer:["Kiev"], t:"0907-01-01", tur:"savas", b:"Oleg'in Konstantinopolis seferi; Rus kuvvetleri Bizans başkentine ulaştı (Birincil Vakayinâme 907).", kaynak:"https://www.britannica.com/place/Kievan-Rus" },
     { kimlik:"m-021409", odak_yer:["Kiev"], t:"0945-01-01", tur:"hukumdar", b:"Knez Igor, Drevlyanlardan fazla haraç toplarken öldürüldü; dul eşi Olga oğlu Svyatoslav adına naip oldu.", kaynak:"https://oca.org/orthodoxy/the-orthodox-faith/church-history/tenth-century/saint-vladimir-of-kiev" },
     { kimlik:"m-021478", odak_yer:["Kiev"], t:"0957-01-01", tur:"siyaset", b:"Olga Konstantinopolis'te vaftiz oldu; Rus hanedanından ilk Hristiyan hükümdarlardan biri sayılır.", kaynak:"https://roca.org/?p=2341" },
-    { kimlik:"m-021562", odak_yer:["Kiev"], t:"0972-01-01", tur:"hukumdar", b:"Svyatoslav dönüşte Peçeneklerce öldürüldü; oğulları arasında taht kavgası başladı.", kaynak:"https://roca.org/?p=2341" },
     { kimlik:"m-021599", odak_yer:["Vladimir","Kiev"], t:"0980-01-01", tur:"hukumdar", b:"Vladimir kardeşi Yaropolk'u ortadan kaldırıp Kiev tahtını ele geçirdi.", kaynak:"https://oca.org/orthodoxy/the-orthodox-faith/church-history/tenth-century/saint-vladimir-of-kiev" },
     { kimlik:"m-022272", odak_yer:["Kiev"], t:"1097-01-01", tur:"antlasma", b:"Lyubeç kongresinde knezler her birinin babadan kalan toprağı elinde tutması ilkesini kabul etti.", kaynak:"Internet Encyclopedia of Ukraine, «Liubech congress of princes» https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CL%5CI%5CLiubechCongressofPrinces.htm — «adopted the principle of patrimony, whereby each prince would possess the lands» ; https://en.wikipedia.org/wiki/Timeline_of_Russian_history" },
     { kimlik:"m-022377", odak_yer:["Vladimir","Kiev"], t:"1113-01-01", tur:"hukumdar", b:"Vladimir Monomakh Kiev tahtına çıkarak knezliklerin dağılmasını geçici olarak durdurdu.", kaynak:"Internet Encyclopedia of Ukraine, «Volodymyr Monomakh» https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CV%5CO%5CVolodymyrMonomakh.htm — «Grand prince of Kyiv (1113–25)» ; https://en.wikipedia.org/wiki/Timeline_of_Russian_history" },
@@ -12936,7 +12916,6 @@ window.DEVLETLER = [
   ozet:"Muhammed b. Şeddâd'ın 951'de Dvin'de kurduğu, 971'de Gence'yi alarak Arrân'a yayılan Kürt asıllı hânedan; 1054'te Tuğrul Bey'e tâbi oldu, Melikşah'ın emîri Savtegin'in Arrân'ı zaptıyla sona erdi.",
   kaynak:"TDV: seddadiler (ŞEDDÂDÎLER, G. Öğün Bezer); Encyclopaedia Iranica, A. Peacock, 'SHADDADIDS' — https://www.iranicaonline.org/articles/shaddadids/",
   kronoloji:[
-    { kimlik:"m-021445", odak_yer:["Dvin"], t:"0951-01-01", tur:"kurulus", b:"Muhammed b. Şeddâd Dvin'i ele geçirip hânedanı kurdu", kaynak:"TDV: seddadiler" },
     { kimlik:"m-021554", odak_yer:["Gence"], t:"0971-01-01", tur:"toprak-kazanc", b:"Fazl ile Ali el-Leşkerî Gence'yi ele geçirdi", kaynak:"TDV: seddadiler (360/971)" },
     { kimlik:"m-021973", odak_yer:["Dvin"], t:"1054-01-01", tur:"tabi", b:"Tuğrul Bey Gence önlerine gelince Ebü'l-Esvâr Selçuklulara itaat arzetti", kaynak:"TDV: seddadiler" },
   ]
@@ -13227,7 +13206,6 @@ window.DEVLETLER = [
     { kimlik:"m-021310", odak_yer:["Kûfe"], t:"0927-12-07", tur:"savas", b:"Yûsuf, Karmatî lideri Ebû Tâhir el-Cennâbî'ye Kûfe yakınında yenilip esir düştü.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (9 Şevval 315; Iranica 8 Aralık verir)", kaynak:"TDV 'Sâcoğulları' https://islamansiklopedisi.org.tr/sacogullari ; Encyclopaedia Iranica 'BANŪ SĀJ'" },
     { kimlik:"m-021316", odak_yer:["Merâga"], t:"0928-01-01", kesinlik:"yil", tur:"hukumdar", b:"Esir düşen Yûsuf, kurtarma girişimi sırasında Karmatîlerce öldürüldü (Zilkade 315/Ocak 928).", kaynak:"Encyclopaedia Iranica, 'BANŪ SĀJ' https://www.iranicaonline.org/articles/banu-saj-more-correctly-al-abil-saj-a-family-named-after-its-ancestor-abul-saj-which-served-the-abbasid-caliphate-/" },
     { kimlik:"m-021319", odak_yer:["Merâga"], t:"0928-02-01", tur:"hukumdar", b:"Halife el-Muktedir, Yûsuf'un yeğeni Ebü'l-Müsâfir Feth'i Azerbaycan ve Ermînye valiliğine atadı (Zilhicce 315/Şubat 928).", kaynak:"TDV 'Sâcoğulları' https://islamansiklopedisi.org.tr/sacogullari ; Encyclopaedia Iranica 'BANŪ SĀJ'" },
-    { kimlik:"m-021328", odak_yer:["Merâga"], t:"0929-09-09", tur:"son", b:"Sâcoğulları hânedanı sona erdi", kaynak:"TDV: sacogullari başlığı (yıl)" }
   ]
 },
 { id:"tolunogullari", ad:"Tolunoğulları", tur:"hanedanlik", bolge:"misir-sudan",
@@ -14625,7 +14603,6 @@ window.DEVLETLER = [
     { kimlik:"m-030091", odak_yer:["Berlin"], t:"1949-10-11", tur:"hukumdar", b:"Wilhelm Pieck Cumhurbaşkanı seçildi.", kaynak:"Encyclopaedia Britannica 'Wilhelm Pieck'" },
     { kimlik:"m-030119", odak_yer:["Berlin"], t:"1950-07-06", tur:"antlasma", b:"Zgorzelec (Görlitz) Antlaşması: Oder-Neisse sınırı Polonya ile kabul edildi.", kaynak:"Görlitz Antlaşması, 6 Temmuz 1950" },
     { kimlik:"m-030187", odak_yer:["Berlin"], t:"1953-06-17", tur:"isyan", b:"Doğu Almanya'da işçi ayaklanması Sovyet tankları ile bastırıldı.", kaynak:"Encyclopaedia Britannica 'East German Uprising of 1953'" },
-    { kimlik:"m-030248", odak_yer:["Varşova"], t:"1955-05-14", tur:"ittifak", b:"Varşova Paktı kurucu üyesi.", kaynak:"Varşova Paktı metni, 14 Mayıs 1955" },
     { kimlik:"m-030261", odak_yer:["Berlin"], t:"1955-09-20", tur:"antlasma", b:"SSCB ile egemenlik antlaşması imzalandı.", kaynak:"Encyclopaedia Britannica 'East Germany'" },
     { kimlik:"m-030831", odak_yer:["Berlin"], t:"1971-05-03", tur:"hukumdar", b:"Erich Honecker, Ulbricht'in yerine SED Birinci Sekreteri oldu.", kaynak:"Encyclopaedia Britannica 'Erich Honecker'" },
     { kimlik:"m-030885", odak_yer:["Berlin"], t:"1972-12-21", tur:"antlasma", b:"Temel Antlaşma ile iki Alman devleti karşılıklı tanındı.", kaynak:"Temel Antlaşma metni, 21 Aralık 1972" },
@@ -14721,7 +14698,6 @@ window.DEVLETLER = [
   ], ad_donem_not:"Çift teyit (MJP, LoC).",
   kronoloji:[
     { kimlik:"m-030004", odak_yer:["Bükreş"], t:"1948-04-13", tur:"siyaset", b:"Yeni Büyük Millî Meclis Romanya Halk Cumhuriyeti'nin Stalinist anayasasını kabul etti.", kaynak:"LoC Romania Country Study, The Romanian People's Republic: https://countrystudies.us/romania/27.htm" },
-    { kimlik:"m-030247", odak_yer:["Varşova"], t:"1955-05-14", tur:"ittifak", b:"Romanya Varşova Paktı'nın kurucu imzacılarından biri oldu.", kaynak:"Avalon Project, The Warsaw Security Pact: https://avalon.law.yale.edu/20th_century/warsaw.asp" },
     { kimlik:"m-030272", odak_yer:["Bükreş"], t:"1955-12-14", tur:"siyaset", b:"Romanya Birleşmiş Milletler'e kabul edildi.", kaynak:"UN Yearbook 1955, Admission of New Members: https://cdn.un.org/unyearbook/yun/chapter_pdf/1955YUN/1955_P1_SEC1_CH3.pdf" },
     { kimlik:"m-030371", odak_yer:["Moskova"], t:"1958-05-24", tur:"antlasma", b:"Moskova'da Sovyet birliklerinin Romanya'dan çekilmesini düzenleyen ikili anlaşma yapıldı; çekilme Temmuz 1958'de tamamlandı.", kaynak:"Wilson Center Digital Archive, Khrushchev mektubu ve ilgili belgeler: https://digitalarchive.wilsoncenter.org/document/letter-addressed-ns-khrushchev-first-secretary-cc-cpsu-cc-rwp-concerning-withdrawal-soviet ; LoC: https://countrystudies.us/romania/28.htm" },
     { kimlik:"m-030674", odak_yer:["Bükreş"], t:"1965-03-19", tur:"hukumdar", b:"Gheorghe Gheorghiu-Dej Bükreş'te öldü; yerine Ceauşescu parti birinci sekreteri oldu.", kaynak:"Britannica, Gheorghe Gheorghiu-Dej: https://www.britannica.com/biography/Gheorghe-Gheorghiu-Dej" },
@@ -14749,7 +14725,6 @@ window.DEVLETLER = [
     { kimlik:"m-029932", odak_yer:["Paris"], t:"1947-02-10", tur:"antlasma", b:"Paris'te Bulgaristan ile Müttefikler arasında barış antlaşması imzalandı.", kaynak:"Avalon Project, Treaty of Peace with Bulgaria: https://avalon.law.yale.edu/20th_century/usmu012.asp ; UNTS vol. 41" },
     { kimlik:"m-029956", odak_yer:["Sofya"], t:"1947-09-15", tur:"antlasma", b:"Bulgaristan barış antlaşması yürürlüğe girdi.", kaynak:"Avalon Project, Treaty of Peace with Bulgaria: https://avalon.law.yale.edu/20th_century/usmu012.asp" },
     { kimlik:"m-030211", odak_yer:["Sofya"], t:"1954-03-04", tur:"hukumdar", b:"Todor Jivkov Bulgar Komünist Partisi Merkez Komitesi birinci sekreteri oldu.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (Britannica 'Mart 1954' der; gün LoC yetki kaydından)", kaynak:"Britannica, Todor Zhivkov: https://www.britannica.com/biography/Todor-Zhivkov ; LoC yetki kaydı: https://id.loc.gov/authorities/n80126215" },
-    { kimlik:"m-030249", odak_yer:["Varşova"], t:"1955-05-14", tur:"ittifak", b:"Bulgaristan Varşova Paktı'nın kurucu imzacılarından biri oldu.", kaynak:"Avalon Project, The Warsaw Security Pact: https://avalon.law.yale.edu/20th_century/warsaw.asp ; Office of the Historian: https://history.state.gov/milestones/1953-1960/warsaw-treaty" },
     { kimlik:"m-030274", odak_yer:["Sofya"], t:"1955-12-14", tur:"siyaset", b:"Bulgaristan Birleşmiş Milletler'e kabul edildi.", kaynak:"UN Yearbook 1955, Admission of New Members: https://cdn.un.org/unyearbook/yun/chapter_pdf/1955YUN/1955_P1_SEC1_CH3.pdf" },
     { kimlik:"m-030571", odak_yer:["Sofya"], t:"1962-11-19", tur:"hukumdar", b:"Jivkov Ulusal Meclis tarafından başbakan seçildi.", kaynak:"FRUS 1961-63 vol. XVI, belge 16 dipnotu: https://history.state.gov/historicaldocuments/frus1961-63v16/d16" },
     { kimlik:"m-031459", odak_yer:["Sofya"], t:"1989-11-10", tur:"hukumdar", b:"Todor Jivkov parti ve devlet görevlerinden istifa etti (35 yıllık iktidar sona erdi)", kaynak:"https://8964museum.com/time/en/t-j04-003/" }
@@ -15903,7 +15878,6 @@ window.DEVLETLER = [
     { kimlik:"m-029348", odak_yer:["Dublin"], t:"1922-12-06", tur:"son", b:"İrlanda Serbest Devleti kuruldu (26 ilçe); Kuzey İrlanda ayrıldı.", kaynak:"J. W. Lewis, '100 Years of Irish Independence and Division', Origins (Ohio State University), https://origins.osu.edu/read/100-years-irish-independence-and-division" }
   ] },
 { id:"sevilla-abbadiler", ad:"Abbâdîler (Sevilla Taifası)", tur:"taifa-emirligi", bolge:"iberya", f:"1023-01-01", t:"1091-02-23", ic_not_t:"UMIT 19 KASIM · 19 Kas 2026 (EMRELİC 19 onayı): t 1091-01-01 → 1091-02-23. TDV İŞBÎLİYE: «484’te (1091) Murâbıtlar’ın eline geçen İşbîliye»; hicrî 484 = 1091-02-23..1092-02-12 (tablo takvimi, Jülyen), kaynağın mîlâdî yılı 1091 ile kesişimin ilk günü 1091-02-23 (yıl hassasiyeti, gün teyitsiz, BEYANLI). Önceki 1091-01-01 yıl-temsîlîydi; Sevilla yerleşim dönemi geçişi (abbadiler→murabitlar) aynı güne çekildi.", baskent:"Sevilla", ozet:"Kadı İbn Abbâd'ın 1023'te bağımsızlık ilanıyla kurulan, Mu'temid ile sona eren hânedan.", kaynak:"TDV İslâm Ansiklopedisi 'Abbâdîler' (H. D. Yıldız): 1023-1091", kronoloji:[
-    { kimlik:"m-021798", odak_yer:["Sevilla"], t:"1023-01-01", tur:"kurulus", b:"Muhammed b. Abbâd Sevilla'da bağımsızlığını ilan etti.", kaynak:"TDV İslâm Ansiklopedisi 'Abbâdîler' (islamansiklopedisi.org.tr/abbadiler)" },
     { kimlik:"m-021911", odak_yer:["Sevilla"], t:"1042-01-01", tur:"hukumdar", b:"Muhammed b. Abbâd öldü; Mu'tazıd Abbâd dönemi başladı.", kaynak:"TDV İslâm Ansiklopedisi 'Abbâdîler' (islamansiklopedisi.org.tr/abbadiler)" },
     { kimlik:"m-021963", odak_yer:["Sevilla"], t:"1053-01-01", tur:"toprak-kazanc", b:"Mu'tazıd küçük Berberî hânedanlarını boyunduruk altına aldı.", kaynak:"TDV İslâm Ansiklopedisi 'Abbâdîler' (islamansiklopedisi.org.tr/abbadiler)" },
     { kimlik:"m-022067", odak_yer:["Sevilla"], t:"1069-01-01", tur:"hukumdar", b:"Mu'temid Sevilla'da tahta çıktı.", kaynak:"TDV İslâm Ansiklopedisi 'Abbâdîler' (islamansiklopedisi.org.tr/abbadiler)" },
@@ -18259,7 +18233,6 @@ window.DEVLETLER = [
     { kimlik:"m-020649", odak_yer:["Mekke"], t:"0683-01-01", tur:"kurulus", b:"Abdullah b. Zubeyr Mekke'de halifeligini ilan eder (64/683)", kaynak:"TDV 'Abdullah b. Zubeyr b. Avvam' https://islamansiklopedisi.org.tr/abdullah-b-zubeyr-b-avvam" },
     { kimlik:"m-020651", odak_yer:["Mekke"], t:"0683-09-24", tur:"savas", b:"Husayn b. Numayr komutasindaki Emevi ordusu Mekke'yi kusatir (64 gun surer)", kaynak:"TDV 'Abdullah b. Zubeyr b. Avvam' https://islamansiklopedisi.org.tr/abdullah-b-zubeyr-b-avvam" },
     { kimlik:"m-020653", odak_yer:["Mekke"], t:"0683-11-27", tur:"siyaset", b:"Yezid'in olum haberi Mekke'ye ulasir; kusatma kalkar", kaynak:"TDV 'Abdullah b. Zubeyr b. Avvam' https://islamansiklopedisi.org.tr/abdullah-b-zubeyr-b-avvam" },
-    { kimlik:"m-020662", odak_yer:["Mekke"], t:"0691-01-01", tur:"savas", b:"Abdulmelik'in Irak seferi; Zubeyri yonetimindeki Mus'ab yenilip olur", kaynak:"TDV 'Abdullah b. Zubeyr b. Avvam' https://islamansiklopedisi.org.tr/abdullah-b-zubeyr-b-avvam" },
     { kimlik:"m-020665", odak_yer:["Mekke"], t:"0692-10-01", tur:"son", b:"Abdullah b. Zubeyr olur; Zubeyri hilafeti sona erer (14 Cemaziyelevvel 73)", kaynak:"TDV 'Abdullah b. Zubeyr b. Avvam' https://islamansiklopedisi.org.tr/abdullah-b-zubeyr-b-avvam" }
   ] },
 { id:"uman-ibadi", ad:"Uman Ibadi Imamligi (I. imamlik)", tur:"imamlik", bolge:"arabistan", f:"0750-01-01", baskent:"Nezva", ozet:"DUZELTME: Culenda b. Mes'ud 132/750'de imam secildi (Abbasi valilerine karsi; Seffah'a biat reddi); Abbasi seferinde Culenda oldu (~134/752). Aday t=893 kaynakta yok — t BOS. f yil (hicri 132; ay/gun belirlenmedi).", kaynak:"KURE Ansiklopedisi 'Culenda b. Mes'ud' (Figlali) https://kureansiklopedi.com/tr/detay/culenda-b-mesud ; EI2 'al-Djulanda' (anilmis, okunamadi)", kronoloji:[
@@ -24912,12 +24885,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "f=783 Indrayudha'nın İLK TARİHLİ TANIĞI (Jinasena, Şaka 705); cülus yılı bilinmez, 740-783 arası Kannauj sahibi kaynakta yok (boşluk). Vatsaraja Indrayudha'yı vasal olarak tuttu (varsayım), Dharmapala yerine Çakrayudha'yı koydu: tâbi hükümdarlık, devlet sürekliliği Ayudha adıyla yazıldı. t=815 «About A.D. 815».",
   kronoloji: [
-    { kimlik:"m-020834", odak_yer:["Kannauc"], 
-      t: "0783-01-01",
-      tur: "kurulus",
-      b: "Indrayudha Kannauj'da hüküm sürüyor (Jinasena 783)",
-      kaynak: "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Rise and fall of the Pratihara empire»: «The first two lines of the verse tell us that in that year Indrayudha was ruling in the north»"
-    },
     { kimlik:"m-020903", odak_yer:["Kannauc"], 
       t: "0815-01-01",
       tur: "son",
@@ -27007,27 +26974,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "f/t = Pohl'un Mixtek Postklasik DONEM siniri; Tilantongo'nun kuruluş günü DEGİL. Pohl: Bodley 'başlangıçında 9. yüzyıla uzanan atalar listesi' ve Tilantongo ilk hanedanı (Lord 2 Rain ile biter) tarihsizdir. Lord 8 Deer tarihleri (1063 vb.) bu oturumda birincil/akademik kaynakta okunamadı, yazılmadı. Girdi taslagi f=0692 kaynakta bulunamadi. t=1521: Pohl 'around 1520' ve donem sonu 1521.",
   kronoloji: [
-    { kimlik:"m-021437", odak_yer:["Tilantongo"], 
-      t: "0950-01-01",
-      b: "Mixtek Postklasik evresi başlar: krallıklar yükselir (Tilantongo)",
-      tur: "kurulus",
-      onem: 2,
-      dunya: 1,
-      kapsam: "dis",
-      etiket: [
-        "konu-siyasi",
-        "dogu-500-1281"
-      ],
-      taraflar: [
-        "tilantongo-mixtek"
-      ],
-      d: "Pohl'a göre Mixtekler 950'den 1521'e uzanan Postklasik dönemde güney Meksika'da iktidara yükselir; Tolteka-Chichimeka ve Zapotek ile ittifak kurar, kraliyet evlilikleriyle Oaxaca ve Puebla'da nüfuz kazanır.",
-      kaynak: "Pohl, J., 'Mixtec Group Codices', FAMSI, https://www.famsi.org/research/pohl/jpcodices/pohlmixtec1.html (okundu) | «The Mixtecs rose to power in southern México during Mesoamerica's PostClassic period between A.D. 950-1521.»",
-      gun: "A.D. 950 (dönem başı)",
-      kesinlik: "yuzyil",
-      yer: "Tilantongo",
-      ic_not: "DONEM BASI, Tilantongo kurulus gunu degil. | [01.01.2027: kaynak alanından taşınan çalışma notu] Pohl, J., 'Mixtec Group Codices', FAMSI, https://www.famsi.org/research/pohl/jpcodices/pohlmixtec1.html (curl ile okundu)"
-    },
     { kimlik:"m-025016", odak_yer:["Tilantongo"], 
       t: "1521-01-01",
       b: "Mixtek krallıklarının bağımsız evresi İspanyol istilasıyla sona erer (≈1520-21)",
@@ -27285,7 +27231,6 @@ window.DEVLETLER = [
   ] },
 { id:"chengjia-gongsun-shu", ad:"Chengjia (成家, Gongsun Shu)", tur:"krallik", bolge:"dogu-asya", f:"0025-01-01", t:"0036-01-01", baskent:"Chengdu", ozet:"Gongsun Shu'nun Sichuan'da kendini imparator ilan ettiği devlet; Doğu Han (Guangwu) tarafından yıkıldı. [Künye ucu doğrulaması: f: Hou Han shu 13: Gongsun Shu önce 蜀王 (Gengshi dönemi), 建武元年 4. ay (25) imparator, devlet adı 成家 -> f=25 doğrulandi. t: Hou Han shu 1 (xia) 建武十二年 11. ay 戊寅 Wu Han Chengdu önünde Gongsun Shu'yu yendi, Shu yaralanıp ölür; 辛巳 Chengdu yağmalanır -> t=36. Gün adayı: ganzhi 戊寅 = Jülyen 0036-12-24 (veya 0036-10-25); 11. ay Aralık'a denk gelir ama ay eşlemesi doğrulanmadı, bu yüzden yıl düzeyi. 'Wei Xiao' (Wei Xiao ile Gongsun Shu aynı juan) bağlı değil; polity sürekli.]", kaynak:"Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 自立為蜀王，都成都 … 建武元年四月，遂自立為天子，號成家 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (xia) — zh.wikisource.org/wiki/後漢書/卷1下 (okundu): 冬十一月戊寅，吳漢、臧宮與公孫述戰於成都，大破之。述被創，夜死。辛巳，吳漢屠成都 · Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 十二年，述弟恢及子婿史興並為大司馬吳漢…所破，戰死",
   kronoloji:[
-    { kimlik:"m-019908", odak_yer:["Çengdu (Chengdu)"], t:"0036-01-01", tur:"son", b:"Chengjia (成家, Gongsun Shu): sona erer (冬十一月戊寅…述被創，夜死。辛巳，吳漢屠成都)", kaynak:"Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 自立為蜀王，都成都 … 建武元年四月，遂自立為天子，號成家 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (xia) — zh.wikisource.org/wiki/後漢書/卷1下 (okundu): 冬十一月戊寅，吳漢、臧宮與公孫述戰於成都，大破之。述被創，夜死。辛巳，吳漢屠成都 · Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 十二年，述弟恢及子婿史興並為大司馬吳漢…所破，戰死" }
   ] },
 { id:"gongsun-liaodong", ad:"Gongsun Liaodong Yönetimi (Yan)", tur:"krallik", bolge:"dogu-asya", f:"0189-01-01", t:"0238-09-19", baskent:"Xiangping (Liaoyang)", ozet:"Gongsun Du'dan itibaren bağımsız Liaodong yönetimi; Gongsun Yuan 237'de 'Yan' kralı ilan etti; Sima Yi MS 238'de yıktı. [Künye ucu doğrulaması: f=189 (中平六年) Chen Shou'nun kendi hükmü. t=238: Sima Yi 景初二年 (238) baharında sefere çıktı; Xiangping kuşatması, 8. ay ganzhi 丙寅 (Jülyen 0238-09-03) ve 壬午 (0238-09-19) günleri; Gongsun Yuan ve oğlu 壬午'da öldürüldü. t_iso gün düzeyi ganzhi aritmetiğiyle (ay=8 -> Eylül) verilmiştir; Çin ayı->Jülyen eşlemesi Academia Sinica ile doğrulanmadı => yıl düzeyi güvenli, gün 'aday'. Yan unvanı 景初元年 (237) Gongsun Yuan. Hakimiyet 'Du->Kang->Gongsun Yuan' üç kuşak.]", kaynak:"Chen Shou, Sanguo zhi, Wei shu 8 «Er Gongsun Tao Si Zhang zhuan» — zh.wikisource.org/wiki/三國志/卷08 (okundu): 始度以中平六年據遼東，至淵三世，凡五十年而滅 · Chen Shou, Sanguo zhi, Wei shu 8 «Er Gongsun Tao Si Zhang zhuan» — zh.wikisource.org/wiki/三國志/卷08 (okundu): 二年春，遣太尉司馬宣王徵淵 … 八月丙寅夜，大流星…墜襄平城東南。壬午，淵眾潰…斬淵父子 · Chen Shou, Sanguo zhi, Wei shu 8 «Er Gongsun Tao Si Zhang zhuan» — zh.wikisource.org/wiki/三國志/卷08 (okundu): 景初元年…淵遂自立為燕王",
   kronoloji:[
@@ -27621,7 +27566,6 @@ window.DEVLETLER = [
     { "kimlik":"m-029409","odak_yer":["Süveyde"],"t":"1925-08-02","tur":"savas","b":"Dürzîler Süveyde'yi alıp Fransızları Cebel'den çıkardı","kaynak":"[DEMIREL] s.79: '2 Ağustos 1925'te ise Dürzilerin başkenti konumunda bulunan Süveyde'yi ele geçirerek'"},
     { "kimlik":"m-029413","odak_yer":["Şam"],"t":"1925-10-01", "kesinlik":"ay","tur":"savas","ic_not_ham_b":"İsyancılar Şam'a girdi; Fransızlar Şam'ı bombaladı [yalnız ay teyitli]", "b":"İsyancılar Şam'a girdi; Fransızlar Şam'ı bombaladı", "ic_not_b":"(yalnız ayı doğrulanabildi)","kaynak":"[DEMIREL] s.79 'Ekim 1925'te Şam işgal edilmiştir' · [TDV-suriye] 'Fransa, Şam'ı havadan ve karadan bombaladı'"},
     { "kimlik":"m-029430", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] [TDV-suriye] 'isyan 1927 baharına kadar sürdü. 1927'de büyük askerî takviyelerle isyan bastırıldığında' (ham metin)","odak_yer":["Süveyde"],"t":"1927-01-01","tur":"siyaset","ic_not_ham_b":"İsyan bastırıldı [yalnız yıl teyitli; gün teyitsiz]", "b":"İsyan bastırıldı", "ic_not_b":"#580: b'den tasinan kaynak/calisma notu: (yalnız yılı doğrulanabildi; günü doğrulanamadı)","kaynak":"[TDV-suriye] 'isyan 1927 baharına kadar sürdü. 1927'de büyük askerî takviyelerle isyan bastırıldığında' · [DEMIREL] s.79 '1925-1927 arasında patlak veren büyük isyan'"},
-    { "kimlik":"m-029535","odak_yer":["Süveyde"],"t":"1936-12-02","tur":"son","ic_not_ham_b":"Cebel Dürzî Suriye'ye dahil edildi [yalnız yıl teyitli; gün teyitsiz]", "b":"Cebel Dürzî Suriye'ye dahil edildi", "ic_not_b":"gün: yüksek komiser kararının günü (Hourani 1946, Ek A)","kaynak":"[DEMIREL] s.81 · A. H. Hourani, Syria and Lebanon (1946), Ek A (OKUNDU): 2.12.1936 tarih 265/L.R. ve 5.12.1936 tarih 274/L.R. sayılı kararlar Cebel Dürzî ve Lazkiye'yi Suriye Devleti'ne bağladı · levant-3012 30.12.2026"}
   ]},
 {id:"iskenderun-sancagi-ozel-idare",boya_gerekli:true,ad:"İskenderun Sancağı (Fransız mandasında özel idare)",tur:"ozerk-birim",bolge:"suriye-filistin",f:"1921-10-20",t:"1938-09-02",baskent:"Antakya",ic_not_f:"Statünün hukukî dayanağı günü. Fransız fiilî idaresi daha önce: TDV-iskenderun 'Ekim 1919'da da Fransızlar'ın idaresine bırakıldı' (ay).",ic_not_t:"Ardıl hatay-devleti f:1938-09-02 (atlas kaydı — referans değil). Bağımsız teyit: [YAMAC] s.1165 '1938 Ağustos'unda yapılan seçimler ... Eylül'de de Sancak \"Hatay Devleti\" adını almıştır' (ay). ÇELİŞKİ: TDV-iskenderun 'bağımsız Hatay Devleti kuruldu' cümlesini 1937 bağlamında verir; TDV-antakya özeti de '1937'de Hatay Devleti kuruldu' dedi. Atlas künyesi TDV antakya'dan '2 Eylül 1938' alıntılıyor — bu oturumda o cümle OKUNAMADI.",ozet:"Ankara İtilafnamesi ile Fransız mandası içinde özel idarî muhtariyet tanınan sancak; 1925'e dek Halep'e, sonra Suriye Devleti'ne bağlı; 1937 Cenevre antlaşmasıyla 'ayrı varlık' statüsü aldı, Eylül 1938'de Hatay Devleti oldu.",kaynak:"[TDV-iskenderun]: '20 Ekim 1921 tarihinde imzalanan Ankara İtilâfnâmesi sonucunda ... özel bir idarî muhtariyet verilmesini kabul ettiler' · [YAMAC] s.1157-1158 'Özel statüye sahip Sancak 1925 yılına dek Halep valiliğine bağlı iken, o yıl doğrudan Suriye Hükümetine bağlanmıştır'",kronoloji:[
     { "kimlik":"m-029021","odak_yer":["İskenderun"],"t":"1918-11-09","tur":"toprak-kayip","b":"İskenderun İngilizlerce işgal edildi","kaynak":"[TDV-iskenderun] '9 Kasım 1918'de İngilizler tarafından işgal edildi'"},

@@ -1051,11 +1051,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Rusya'nın Osmanlı topraklarındaki Ortodoks Hıristiyanlar üzerinde koruyuculuk iddiasıyla başlattığı kriz, Britanya ve Fransa'nın 28 Mart 1854'te Osmanlı yanında savaşa girmesiyle büyük bir Avrupa savaşına dönüştü. Britanya için savaş, Rusya'nın Akdeniz ve Hindistan yolu üzerindeki genişlemesini durdurma stratejisinin parçasıydı.",
   kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_rusya.js ile BİREBİR eşleştirildi" },
 
-{ kimlik:"m-015575","toprak":false,  t:"1854-09-20", b:"Alma Savaşı", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","savas","birlesik-krallik","konu-askeri"],
-  yer_id:"",
-  d:"Britanya, Fransa ve Osmanlı kuvvetleri, Kırım'a çıkarma yaptıktan sonra Alma Nehri kıyısında Rus savunma hattını yararak Sivastopol'a doğru ilerlemenin yolunu açtı. Zafer, savaşın asıl uzun kuşatma evresinin (Sivastopol) başlangıcıydı.",
-  kaynak:"A Dictionary of British History (OUP), «Alma, battle of» https://www.oxfordreference.com/display/10.1093/acref/9780191758027.001.0001/acref-9780191758027-e-98 — «battle of, 1854. On 20 September, a week after disembarking in the Crimea» ; el-kitabi", yer_kon:[44.933,33.883] },
 
 { kimlik:"m-015578","toprak":false,  t:"1854-10-25", b:"Balaklava Savaşı — Hafif Tugay'ın Hücumu", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","birlesik-krallik","konu-askeri"],

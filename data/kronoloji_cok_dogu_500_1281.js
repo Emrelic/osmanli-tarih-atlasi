@@ -3510,27 +3510,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Mevcut 0858-01-01 maddesi Yoshifusa hâkimiyetini yıl hassasiyetiyle verir; bu madde naipliğin resmî atanma gününü ekler. «Sesshō» terimi kaynakta geçmez; ifade 攝行天下之政'dir.",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (辛卯 = 癸酉朔 + 18) ile ay başı (ortalama yeniay hesabı: 866-09-13, ±1) kesiştirilerek Jülyen 866-10-01 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
- { "kimlik":"m-006036","toprak":false,  "odak_yer":["Kamakura"], 
-  "t": "1180-11-04",
-  "b": "Minamoto no Yoritomo Kamakura'ya girdi",
-  "tur": "isyan",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Kamakura",
-  "taraflar": [
-   "heian-japonya"
-  ],
-  "d": "Izu'da ayaklanan Yoritomo, Sagami'ye girdikten sonra Jishō 4. yılın 10. ayının 15. günü Kamakura'daki konağa yerleşti; tamir işini Kageyoshi yürütmüştü. Kantō'da Heian sarayına karşı fiilî bir yönetim burada kuruldu.",
-  "kaynak": "Azuma Kagami j.1, Jishō 4 (1180) (zh.wikisource.org/wiki/吾妻鏡/卷001, okundu): 「十月小十五日甲午。武衛始入御鎌倉御亭。此間爲景義奉行所令修理也。」",
-  "gun": "Jishō 4/10/15 (甲午)",
-  "kesinlik": "gun",
-  "ic_not": "KOJA_RAPOR2 madde 3: Kamakura (şogunluk) f için 1180-11-04 «fiilî», 1185-12-22 «kurumsal» başlangıç öneridir; Emre kararı bekler. Yerleşim zinciri bu madde için de Heian ile açılır (BEYAN: Yoritomo'nun Kantō yönetimi hukuken saray yetkisine dayanıyordu; kamakura künyesi 1185'ten önce yoktur).",
-  "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (甲午 = 10. ay 15. gün (ay başı 1180-10-21)) ile ay başı (ortalama yeniay hesabı: 1180-10-21, ±1) kesiştirilerek Jülyen 1180-11-04 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
- },
+ { "kimlik": "m-006036", "toprak": false, "odak_yer": ["Kamakura"], "t": "1180-11-04", "b": "Minamoto no Yoritomo Kamakura'ya girdi", "tur": "isyan", "onem": 4, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi", "dogu-500-1281"], "yer": "Kamakura", "taraflar": ["heian-japonya", "kamakura"], "d": "Izu'da ayaklanan Yoritomo, Sagami'ye girdikten sonra Jishō 4. yılın 10. ayının 15. günü Kamakura'daki konağa yerleşti; tamir işini Kageyoshi yürütmüştü. Kantō'da Heian sarayına karşı fiilî bir yönetim burada kuruldu.", "kaynak": "Azuma Kagami j.1, Jishō 4 (1180) (zh.wikisource.org/wiki/吾妻鏡/卷001, okundu): 「十月小十五日甲午。武衛始入御鎌倉御亭。此間爲景義奉行所令修理也。」 · Azuma Kagami j.1 — ja.wikisource.org/wiki/吾妻鏡/第一 (okundu): «治承四年「庚子」十月小十五日甲午。武衛始入御鎌倉御亭。此間為景義奉行所令修理也。»", "gun": "Jishō 4/10/15 (甲午)", "kesinlik": "gun", "ic_not": "KOJA_RAPOR2 madde 3: Kamakura (şogunluk) f için 1180-11-04 «fiilî», 1185-12-22 «kurumsal» başlangıç öneridir; Emre kararı bekler. Yerleşim zinciri bu madde için de Heian ile açılır (BEYAN: Yoritomo'nun Kantō yönetimi hukuken saray yetkisine dayanıyordu; kamakura künyesi 1185'ten önce yoktur).", "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (甲午 = 10. ay 15. gün (ay başı 1180-10-21)) ile ay başı (ortalama yeniay hesabı: 1180-10-21, ±1) kesiştirilerek Jülyen 1180-11-04 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi).", "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Minamoto no Yoritomo Kamakura'daki konutuna girdi» (m-006037, kronoloji_cok_dogu_500_1281.js, 1180-11-04 · Jishō 4. yıl 10. ay (küçük) 15. gün (甲午)) metni: «Yoritomo Kamakura'ya girip burada onarılan konutuna yerleşti; bölge bakufunun fiilî merkezi oldu.» notu: KOJA_REF.json: Kamakura'nın fiilî başlangıcı 1180-11-04, kurumsal başlangıcı 1185-12-22. Künye f=1185-12-22; bu madde fiilî erken tarihi kaydeder. / Ay-günes takvimi gün adı (ganzhi) 甲午 -> Jülyen 1180-11-04 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1180-11-11" },
  { "kimlik":"m-006128","toprak":false,  "odak_yer":["Kamakura"], 
   "t": "1185-12-22",
   "b": "Yoritomo'ya ülke çapında shugo ve jitō atama yetkisi tanındı",
@@ -4584,26 +4564,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Hyakurenshō ay-gün verir, ganzhi vermez. Yıl başlığı Yōwa 1; ay, Azuma Kagami j.2'deki 8. ay (13. gün 丁巳 = 1181-09-23) ile aynı kabul edilerek 15. gün = 1181-09-25 hesaplandı (2 gün sapma payı; AK 13., Hyakurenshō 14-15. günler arasında 1-2 günlük kaynak farkı vardır). Çift teyit değil."
  },
- { kimlik:"m-006037","toprak":false,  odak_yer:["Kamakura"],
-  "t": "1180-11-04",
-  "b": "Minamoto no Yoritomo Kamakura'daki konutuna girdi",
-  "tur": "baskent",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Kamakura",
-  "taraflar": ["kamakura", "heian-japonya"],
-  "d": "Yoritomo Kamakura'ya girip burada onarılan konutuna yerleşti; bölge bakufunun fiilî merkezi oldu.",
-  "kaynak": "Azuma Kagami j.1 — ja.wikisource.org/wiki/吾妻鏡/第一 (okundu): «治承四年「庚子」十月小十五日甲午。武衛始入御鎌倉御亭。此間為景義奉行所令修理也。»",
-  "gun": "Jishō 4. yıl 10. ay (küçük) 15. gün (甲午)",
-  "kesinlik": "gun",
-  "ic_not": "KOJA_REF.json: Kamakura'nın fiilî başlangıcı 1180-11-04, kurumsal başlangıcı 1185-12-22. Künye f=1185-12-22; bu madde fiilî erken tarihi kaydeder.",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 甲午 -> Jülyen 1180-11-04 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1180-11-11"
- },
  { "kimlik":"m-006120","toprak":false,  "odak_yer":["Kamakura"], 
   "t": "1185-12-05",
   "b": "Ōe no Hirotomo Yoritomo'ya her eyalete shugo ve jitō atamayı önerdi",
@@ -4732,51 +4692,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "Taejo 21. yıl 12. ay (938)",
   "kesinlik": "yil",
   "ic_not": "12. ay Jülyen'de 938 sonu/939 başına düşebilir; ay-gün çevrilemedi, yıl düzeyinde (938-01-01, kesinlik yil)."
- },
- { "kimlik":"m-007497","toprak":false,  "odak_yer":["Jindo"], 
-  "t": "1270-09-05",
-  "b": "Samseongbyeolcho isyancıları Jindo'ya yerleşip bölgeyi yağmalamaya başladı",
-  "tur": "isgal",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "yer": "Jindo",
-  "taraflar": [
-   "sambyeolcho-rejimi",
-   "goryeo"
-  ],
-  "d": "Ganghwa'dan güneye inen isyancılar Jindo adasını üs yaptı, Jeolla kıyı illerini basıp halkı adalara göçmeye zorladı; Moğol-Goryeo orduları 1271'e dek buraya sefer çıkardı.",
-  "kaynak": "Goryeosa j.26 Wonjong 11 — zh.wikisource.org/wiki/高麗史/卷二十六 (okundu): «八月戊辰朔，…丙戌，三別抄入據珍島，侵掠州郡。»",
-  "gun": "Wonjong 11. yıl 8. ay 19. gün (丙戌)",
-  "kesinlik": "gun",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丙戌 -> Jülyen 1270-09-05 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1270-09-12"
- },
- { "kimlik":"m-007515","toprak":true,  "odak_yer":["Jindo"], 
-  "t": "1271-06-23",
-  "b": "Kim Bang-gyeong ve Moğol orduları Jindo'yu aldı; sahte kral Seunghwa-hu On öldürüldü",
-  "tur": "savas",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "yer": "Jindo",
-  "taraflar": [
-   "goryeo",
-   "sambyeolcho-rejimi"
-  ],
-  "d": "Moğol komutanlar Hindu, Hong Da-gu ve Goryeo'lu Kim Bang-gyeong üç koldan Jindo'ya saldırıp Samseongbyeolcho'nun sahte kralı Seunghwa-hu On'u öldürdü; komutan Kim Tong-jeong artıklarla Tamna'ya (Jeju) kaçtı.",
-  "kaynak": "Goryeosa j.27 Wonjong 12-14 — zh.wikisource.org/wiki/高麗史/卷二十七 (okundu): «(辛未)十二年…五月癸亥朔，…丁丑，金方慶、忻都、茶丘、熙、雍等率三軍，討珍島，大破之，斬僞王承化侯溫。賊將金通精，率餘衆，竄入耽羅。»",
-  "gun": "Wonjong 12. yıl 5. ay 15. gün (丁丑)",
-  "kesinlik": "gun",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30",
-  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 卷二十七 + Yuanshi 卷208 ve 卷154 (至元八年 [1271] 五月, 忻都/欣都 ve 洪茶丘 Jindo'yu aldı, 承化侯 öldürüldü, 金通精 耽羅'ya kaçtı). Metin zh.wikisource transkripsiyonundan okundu; basili neşirle karşılaştırılmadı."
  },
  { "kimlik":"m-007500","toprak":true,  "odak_yer":["Kaesong"], 
   "t": "1270-11-17",
@@ -7362,27 +7277,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1016 (yıl)",
   "kesinlik": "yil",
   "ic_not": "Srivijaya'nın rolü kesin değil (Coedès: yalnız kışkırtmış/desteklemiş olabilir). Medang künyesi t=1016 ile uyumlu."
- },
- { "kimlik":"m-004278","toprak":false,  "odak_yer":["Surabaya","Pasuruan"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1019-01-01",
-  "tur": "toprak-kazanc",
-  "b": "Airlangga resmen taç giydi; yetkisi Surabaya-Pasuruan arası kuzey kıyıyla sınırlıydı",
-  "taraflar": [
-   "kahuripan"
-  ],
-  "yer": "Surabaya",
-  "d": "Coedès: 1019'da Airlangga resmen taç giydi; yetkisi o zaman adanın kuzey kıyısında Surabaya ile Pasuruan arasındaki küçük bir toprağı aşmıyordu. Krallığını yeniden fethetmek için on kadar yıl beklemesi gerekti.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-4: «in 1019 he was officially crowned with the title Sri Maharaja Rakai Halu» · «His authority at that time did not extend beyond a small territory situated on the northern coast of the island between Surabaya and Pasuruhan»",
-  "gun": "1019 (yıl)",
-  "kesinlik": "yil",
-  "ic_not": "Gün yok."
  },
  { "kimlik":"m-004347","toprak":false,  "odak_yer":["Surabaya"], 
   "onem": 2,
@@ -13143,27 +13037,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 276 ∩ 889: tüm hicrî yılın ilk günü alındı (yıl hassasiyeti). TDV Peçenekler md. başka yerde «898»de Oğuz-Hazar hücumuyla İdil-Yayık yurdunun terk edildiğini söyler (md. içi 889/898 farkı beyan edilir).",
   "ic_not_takvim": "Hicrî tarih tabloyla (aritmetik hicrî takvim, Jülyen) çevrildi; ±1 gün belirsizdir. Kaynak yalnız hicrî yıl/ay ve milâdî yıl/ay verdiği için hicrî aralık ∩ kaynağın milâdî ayı kesişiminin ilk günü alındı."
- },
- { "kimlik":"m-003901","toprak":false,  "odak_yer":["Karabiga"], 
-  "t": "0972-01-01",
-  "b": "Peçenek başbuğu Küre Bizans müttefiki olarak Svyatoslav'ı yenip öldürdü",
-  "tur": "savas",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-askeri"
-  ],
-  "yer": "Dinyeper (Tuna ağzı dönüşü)",
-  "taraflar": [
-   "pecenek",
-   "kiev-rusu",
-   "bizans"
-  ],
-  "d": "Peçeneklerin Kiev'i kuşattığını haber alan Svyatoslav 968'de dönmüştü; 972'de Peçenek başbuğu Küre, Bizans'ın müttefiki olarak Svyatoslav'ı yapılan bir karşılaşmada yenip öldürdü.",
-  "kaynak": "TDV İslâm Ansiklopedisi, Faruk Sümer, \"Peçenekler\" md., 2007, https://islamansiklopedisi.org.tr/pecenekler («972’de Peçenek başbuğu Küre, Bizans’ın müttefiki olarak, cesur bir insan olan ve Rus İskenderi denilen Svyatoslav’ı yapılan bir karşılaşmada yendi ve Rus prensi savaş meydanında kaldı.»)",
-  "gun": "972 (ay-gün yok)",
-  "kesinlik": "yil"
  },
  { "kimlik":"m-004416","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "1035-01-01",
