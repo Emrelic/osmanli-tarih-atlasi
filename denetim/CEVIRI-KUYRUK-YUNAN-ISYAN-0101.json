@@ -1,5 +1,5 @@
 {
- "not": "YUNANISYAN-0101 ve SIRPISYAN-0101, BULGARTABI-0101: metni, günü ya da yer alanı değişen ve yeni maddeler; çeviri yapılmadı",
+ "not": "YUNANISYAN-0101 ve SIRPISYAN-0101, BULGARTABI-0101, BOSNATANIMA-0101: metni, günü ya da yer alanı değişen ve yeni maddeler; çeviri yapılmadı",
  "maddeler": [
   {
    "kimlik": "m-972848",
@@ -210,6 +210,26 @@
    "kimlik": "m-014516",
    "dosya": "data/olaylar_ilirya_0072.js",
    "t": "1806-02-01"
+  },
+  {
+   "kimlik": "m-016754",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1909-02-26"
+  },
+  {
+   "kimlik": "m-016177",
+   "dosya": "data/kronoloji_cok_bosna.js",
+   "t": "1878-10-20"
+  },
+  {
+   "kimlik": "m-016747",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1908-10-07"
+  },
+  {
+   "kimlik": "m-965001",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1879-04-21"
   }
  ],
  "silinen": [
@@ -218,6 +238,7 @@
  "kunyeler": [
   "yunanistan",
   "sirbistan-prensligi",
-  "bulgaristan-prensligi"
+  "bulgaristan-prensligi",
+  "bosna-isgal"
  ]
 }

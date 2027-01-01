@@ -1468,8 +1468,8 @@ window.DEVLETLER = [
   ]
 },
 { id:"bosna-isgal", ad:"Bosna-Hersek (Avusturya İşgali)", tur:"gecici-isgal", bolge:"balkanlar",
-  f:"1878-07-13", t:"1908-10-06", baskent:"Saraybosna",
-  ozet:"Berlin Kongresi'nin Osmanlı'ya nominal egemenlik bırakıp Avusturya'ya idareyi verdiği geçiş dönemi; 1908'de kesin ilhakla sona erdi.",
+  f:"1878-07-13", t:"1909-02-26", ic_not_t:"BOSNATANIMA-0101: 1908-10-06 → 1909-02-26; ilhak 5 Ekim 1908’de ilan edildi, Osmanlı Devleti 26 Şubat 1909 protokolüyle tanıdı (Miller 1923, s. 483; Gönenç Öz 2021).", baskent:"Saraybosna",
+  ozet:"Berlin Kongresi'nin Osmanlı'ya nominal egemenlik bırakıp Avusturya'ya idareyi verdiği geçiş dönemi; 5 Ekim 1908'de ilhak ilan edildi, Osmanlı Devleti ilhakı 26 Şubat 1909'da tanıdı.",
   kaynak:"bosna-hersek",
   kronoloji:[
     { kimlik:"m-028101", "ic_not": "Gün antlaşmanın imza günüdür; «idareyi devraldı» yanlıştı (md. 25 yalnız yetki verir). · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", odak_yer:["Berlin"], t:"1878-07-13", tur:"isgal", b:"Berlin Antlaşması Avusturya-Macaristan'a Bosna-Hersek'i işgal ve idare yetkisi verdi; işgal 29 Temmuz'da başladı", kaynak:"Berlin Antlaşması md. 25 (13 Temmuz 1878; FRUS 1878, belge 523): Bosna-Hersek Avusturya-Macaristan'ca işgal ve idare edilecektir; B. Hautecloque, L'irrédentisme italien dans l'Empire austro-hongrois, UGA 2023, parag. 29: işgal 29 Temmuz 1878'de başladı · https://history.state.gov/historicaldocuments/frus1878/d523 · https://books.openedition.org/ugaeditions/31723 · «Dès le 29 juillet 1878, les Austro-hongrois procédèrent à l'occupation de la Bosnie-Herzégovine» (okundu)" },
