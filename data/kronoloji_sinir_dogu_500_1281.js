@@ -8853,18 +8853,18 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Leshou, Nantou (Xin’an), Yulduz havzası",
+  "yer": "Leshou, Yulduz havzası",
   "yer_id": "Leshou (Xianxian)",
   "etiket": [
    "toprak-degisimi",
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Çin Cumhuriyeti iken Çin Halk Cumhuriyeti oldu. Bu ilânla Pekin, Tiencin, Mukden, Şanghay, Nanking, Xi'an, Lanzhou ve Ürümçi dahil KKP denetimindeki Çin, Çin Halk Cumhuriyeti'ne geçti. Hong Kong sınırındaki Nantou da aynı zincirde yer alır.", "ic_not_d":"LAB-3112 d’den taşındı: önceki metin: «83 yerleşim (KKP denetimindeki Çin)»",
+  "d": "Leshou yerleşiminin sahibi Çin Cumhuriyeti iken Çin Halk Cumhuriyeti oldu. Bu ilânla Pekin, Tiencin, Mukden, Şanghay, Nanking, Xi'an, Lanzhou ve Ürümçi dahil KKP denetimindeki Çin, Çin Halk Cumhuriyeti'ne geçti.", "ic_not_d":"LAB-3112 d’den taşındı: önceki metin: «83 yerleşim (KKP denetimindeki Çin)»",
   "kaynak": "«中華人民共和國中央人民政府公告» (zh.wikisource.org/wiki/中華人民共和國中央人民政府公告; açıldı, okundu): «一九四九年十月一日 … 宣告中華人民共和國的成立，並決定北京爲中華人民共和國的首都。» | BEYANLI YAKLAŞIKLIK: Hebei’nin fiilî KKP denetimi 1947–Ocak 1949 (Pekin); Hejian/Leshou için yer-özgü tarih açılan kaynaklarda yok, ilan günü işaret. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1949, Vol. VIII (The Far East: China), d619, Clubb'dan Dışişlerine, Peiping 1 Ekim 1949 (https://history.state.gov/historicaldocuments/frus1949v08/d619) ; FRUS 1949 Vol. VIII, bölüm VIII başlığı (7 Ekim–31 Aralık 1949) (https://history.state.gov/historicaldocuments/frus1949v08/ch8)",
   "kesinlik": "gun",
   "sinir_id": [],
-  "ic_not": "İlan günü 1949-10-01; Leshou’nun fiilî denetimi daha önce (Hebei, 1948–49) — yer-özgü tarih bulunamadı."
+  "ic_not": "İlan günü 1949-10-01; Leshou’nun fiilî denetimi daha önce (Hebei, 1948–49) — yer-özgü tarih bulunamadı. | DOGUASYA4-0101: Nantou Kanton günüyle (14 Ekim 1949) m-994025'e taşındı · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."
  },
  { "kimlik":"m-003010","toprak":true, 
   "t": "0842-01-01",
