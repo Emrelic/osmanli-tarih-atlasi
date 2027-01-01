@@ -4498,12 +4498,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "TDV: Kuşan Devleti'nin ve arkasından hüküm süren Kâbilşâhîler hânedanının yıkılmasından sonra Türkşâhîler dönemi başladı; Müslümanlar 44/664'te Kâbil'de Türkşâhî hükümdarını haraca bağlamıştı. Önceki dilim (500-665) sahibi bu kümede kimliklenemedi (__BOSLUK__).",
+  "d": "Kuşan Devleti'nin ve arkasından hüküm süren Kâbilşâhîler hânedanının yıkılmasından sonra Türkşâhîler dönemi başladı; Müslümanlar 44/664'te Kâbil'de Türkşâhî hükümdarını haraca bağlamıştı.",
   "kaynak": "Ahmet Kavas, «Kâbil», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu), «Kâbil»: \"Kâbil’de Kuşan Devleti’nin ve arkasından hüküm süren Kâbilşâhîler hânedanının yıkılmasından sonra Türkşâhîler dönemi başladı.\"",
   "kesinlik": "onyil",
   "sinir_id": [],
   "ic_not_ham_gun":"TDV: 7. yüzyılın ortası; 44/664'te Türkşâhî zaten haraca bağlanmış (künye f=0665 ≤ 0664 olmalı)", "gun": "7. yüzyılın ortası",
-  "ic_not": "Türk Şâhî başlangıcı TDV'de yıl verilmeden '7. yüzyılın ortalarında Türklerin Kâbil'e yerleşmesi' ve sonrası olarak anlatılır; 0665 künye f değeri."
+  "ic_not": "Türk Şâhî başlangıcı TDV'de yıl verilmeden '7. yüzyılın ortalarında Türklerin Kâbil'e yerleşmesi' ve sonrası olarak anlatılır; 0665 künye f değeri. · Okur metninden taşındı (AMERIKA-0101): Önceki dilim (500-665) sahibi bu kümede kimliklenemedi (__BOSLUK__)."
  },
  { "kimlik":"m-003046","toprak":true, 
   "t": "0850-01-01",
