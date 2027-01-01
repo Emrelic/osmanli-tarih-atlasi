@@ -209,20 +209,12 @@ window.KRONOLOJI_FRANSA = [
   d:"Sorbonne'daki üç Alman matbaacı (Ulrich Gering ve ortakları), Fransa'da ilk basılı kitapları üretti. Gelişme, hümanist metinlerin ve hukuk kaynaklarının yayılma hızını Ortaçağ standartlarına göre kökten değiştirdi.",
   kaynak:"Larousse, Encyclopédie, «imprimerie» https://www.larousse.fr/encyclopedie/divers/imprimerie/60327 — «qui furent accueillis en 1470 dans le collège de la Sorbonne» ; standart ders kitabı bilgisi — gün bilinmiyor, YYYY-01-01" },
 
-{ kimlik:"m-010033","toprak":true,  t:"1477-01-05", b:"Nancy Savaşı — Cesur Charles'ın ölümü ve Burgonya'nın parçalanması", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Nancy",
-  etiket:["askeri","toprak-kazanc","hanedan","konu-askeri","konu-kisiler","konu-hanedan"],
-  d:"Burgonya Dükü Cesur Charles, Lorraine-İsviçre ittifakına karşı verdiği son savaşta öldü; mirasının büyük bölümü XI. Louis tarafından ilhak edildi, geri kalanı (Flanders, Franche-Comté) Habsburglara miras kaldı. Bu bölünme, sonraki üç yüzyıl Fransa-Habsburg rekabetinin coğrafî temelini kurdu.",
-  kaynak:"Larousse, Encyclopédie, «Louis XI» https://www.larousse.fr/encyclopedie/personnage/Louis_XI/130423 — «exploite aussitôt la mort du Téméraire, le 5 janvier 1477, devant Nancy» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
 { kimlik:"m-010138","toprak":false,  t:"1483-08-30", b:"VIII. Charles'ın tahta çıkışı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic", yer_id:"Paris",
   etiket:["hukumdar","konu-hanedan"],
   d:"On üç yaşında tahta çıkan VIII. Charles adına kız kardeşi Anne de Beaujeu naiplik yaptı; dönemin en önemli siyasî başarısı 1488 Verger Savaşı sonrası Bretanya'nın fiilen kraliyet nüfuzuna girmesiydi. Kralın kendisi 1494'te İtalya'ya sefer düzenleyerek yeni bir çağın kapısını açacaktı.",
   kaynak:"Larousse, Grande Encyclopédie (archive), «Charles VIII» https://www.larousse.fr/archives/grande-encyclopedie/page/2866 — «Placé à la mort de son père, le 30 août 1483, sous la tutelle» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
-{ kimlik:"m-010213","toprak":true,  t:"1491-12-06", b:"VIII. Charles - Anne de Bretagne evliliği — Bretanya'nın birleşmesi", tur:"evlilik", onem:5, dunya:2, kapsam:"ic", yer_id:"Nantes",
-  etiket:["hanedan","toprak-kazanc","konu-askeri","konu-hanedan"],
-  d:"Kralın Bretanya Düşesi Anne ile evliliği, Fransa'nın son büyük bağımsız feodal beyliğini fiilen krallığa bağladı; birlik 1532'de resmî ilhakla tamamlanacaktı. Bugünkü Fransa'nın altıgen coğrafyası büyük ölçüde bu evlilikle şekillendi.",
-  kaynak:"Larousse, Grande Encyclopédie (archive), «Charles VIII» https://www.larousse.fr/archives/grande-encyclopedie/page/2866 — «il épouse alors la jeune Anne à Langeais le 6 décembre 1491» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı" },
 
 { kimlik:"m-010260","toprak":true,  odak_yer:["Milano","Floransa","Roma","Napoli"], t:"1494-09-02", b:"İtalyan Savaşları'nın başlaması — VIII. Charles'ın Napoli seferi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","savas","konu-askeri"],

@@ -249,17 +249,11 @@ window.KRONOLOJI_HOLLANDA = [
   d:"25 Ağustos 1830'da Brüksel'de başlayan ayaklanma güneye yayıldı; geçici hükûmet 4 Ekim 1830'da Belçika'nın bağımsızlığını ilan etti (harita bu ikinci günde döner). Uzun mücadelelerden sonra Hollanda bu bağımsızlığı 1839'da tanımak zorunda kaldı; Protestan-ticarî kuzey ile Katolik-sınaî güneyi bir arada tutma denemesi on beş yılda çöktü.",
   kaynak:"TDV `hollanda` (gövdesi okundu): \"1830 yılında çıkan bir ayaklanma sonucunda güney bölgesi Belçika adıyla bağımsızlığını ilân ederek Hollanda Krallığı'ndan ayrıldı. Uzun mücadelelerden sonra Hollanda bu bağımsızlığı tanımak zorunda kaldı (1839)\" · Dikkat: GÜN DOĞRULANMADI" },
 
-{ kimlik:"m-015095","toprak":true,  t:"1830-10-04", b:"Belçika geçici hükûmeti bağımsızlığı ilan etti", tur:"toprak-kayip", onem:5, dunya:3, kapsam:"dis", etiket:["isyan","toprak-kayip","milliyetcilik","konu-siyasi","konu-isyan"], yer_id:"Brüksel",
-  d:"Ağustos ayaklanmasının ardından Brüksel'deki geçici hükûmet 4 Ekim 1830'da Belçika'nın bağımsızlığını ilan etti. Lüksemburg kırsalı da isyana katıldı; yalnız Lüksemburg şehri (Prusya garnizonlu kale) Hollanda elinde kaldı — Wiltz, Clervaux gibi yerler 1839 bölüşümüne dek Belçika denetiminde görünür.",
-  kaynak:"Britannica «Belgium — Belgian Revolution»; Wikipedia «Partitions of Luxembourg» (yalnız Luxembourg City Belçika eline geçmedi) · Dikkat: ikincil kaynak, TDV bu günü vermez" },
 
 { kimlik:"m-015277","toprak":true,  t:"1839-04-19", b:"Belçika bağımsızlığının tanınması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"], yer_id:"Londra",
   d:"Londra Antlaşması'yla Hollanda Belçika'yı tanıdı ve sınır kesinleşti; Limburg ve Lüksemburg dil sınırı boyunca bölündü (Arlon Belçika'da kaldı, batı Lüksemburg Belçika'ya, doğusu Büyük Dükalık olarak Hollanda kralında). Aynı antlaşma Belçika'nın tarafsızlığını büyük güçlerin güvencesine bağladı — 1914'te Almanya'nın ihlal edeceği belge budur.",
   kaynak:"TDV `hollanda` (gövdesi okundu): bağımsızlığın 1839'da tanınması · Dikkat: GÜN DOĞRULANMADI" },
 
-{ kimlik:"m-016422","toprak":true,  t:"1890-11-23", b:"Lüksemburg'un ayrılması", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", etiket:["hanedan","toprak-kayip","konu-askeri","konu-hanedan"], yer_id:"", odak_yer:"Lüksemburg",
-  d:"Kişisel birlikle Hollanda kralına bağlı olan Lüksemburg, veraset kuralları gereği ayrıldı. Krallığın Avrupa'daki toprakları bugünkü sınırlarına indi.",
-  kaynak:"TDV `hollanda` (gövdesi okundu): \"XIX. yüzyıl sonlarında Lüksemburg da Hollanda'dan ayrıldı (1890)\" · Dikkat: GÜN DOĞRULANMADI" },
 
 { kimlik:"m-016956","toprak":false,  t:"1914-08-01", b:"I. Dünya Savaşı'nda tarafsızlık", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"], yer_id:"", kapsam_genis:true,
   odak_yer:["Amsterdam","Rotterdam","Groningen","Maastricht"],
