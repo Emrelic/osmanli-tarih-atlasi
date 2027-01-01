@@ -5991,14 +5991,16 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-BATI2-0101-08 (okunmadı): Brüksel ve öteki Belçika kentleri 1792-11..1793-03 Fransız işgali günleri; Liège’in 1793’te boşaltıldığı gün.
 - [ ] B-BATI2-0101-09 (okunmadı): Curaçao’nun fiilî iade günleri (1803 ve 1816); R. Jordaan tezinin yalnız tanıtım sayfası açıldı.
 - [ ] B-BATI2-0101-10 (okunmadı): Lille 1297-1302 ve Douai 1297-1302, 1710-1712, 1914-1918 işgal günleri.
-- [ ] B-BATI2-0101-11 (okunmadı): Brugge Matinleri 18 Mayıs 1302 günü: Pirenne I yalnız «venredi» der; Gent ve Brugge’ye 1300 giriş günleri.
+- [ ] B-BATI2-0101-11 (okunmadı): Gent ve Brugge’ye 1300 Fransız giriş günleri (18 Mayıs 1302 Pirenne I s. 418-419 ile doğrulandı).
 - [ ] B-BATI2-0101-12 (okunmadı): Bar-le-Duc ve Lunéville: 1281-1431 kontluk dönemi, 1453-1485 Bar’ın ayrılığı, 1633-1661 işgali; Épinal 1444-1466 Fransa koruması.
-- [ ] B-BATI2-0101-13 (okunmadı): Venlo 1580’ler, 1632-1637, 1702-1715 el değiştirmeleri; 1830 ve 1940-45 kent günleri.
+- [ ] B-BATI2-0101-13 (okunmadı): Venlo 1580’ler, 1632-1637, 1702-1715 el değiştirmeleri; 1830 kent günü; 1940-45 kent günleri (uçlar ay hassasiyetinde, Roermond ve Hollanda teslimi maddelerinde adıyla).
 - [ ] B-BATI2-0101-14 (okunmadı): Glasgow ve Inverness 1304-1308 sonrası İngiliz garnizonu; 1298-1303 arası beş kent; Perth 1332-1339.
 - [ ] B-BATI2-0101-15 (okunmadı): Nijmegen ve Arnhem’in 1672 teslim ve 1674 boşaltma günleri; Gelre 1477-1492 Habsburg dönemi.
-- [ ] B-BATI2-0101-16 (okunmadı): Arras’ın 1477 alınış günü; Nancy’ye 1633 giriş günü (taramada rakam bozuk, atlas 25 Eylül).
+- [ ] B-BATI2-0101-16 (okunmadı): Arras’ın 1477 alınış günü.
 - [ ] B-BATI2-0101-17 (okunmadı): Man 1313-1333 arasında kimin elinde olduğu (Moore s. 192-193: çekişmeli).
 - [ ] B-BATI2-0101-18 (okunmadı): Kotte ve Sitavaka’nın 1796 öncesi durumu ve kentlere ayrı giriş günleri; isg başlangıcı Kolombo teslimidir.
 - [ ] B-BATI2-0101-19 (bulunamadı): m-012348 (Bonaire, Aruba, Sint Eustatius 1636) için Britannica 1911 yerine akademik kaynak; Treccani «Curaçao» yalnız kısmen karşılıyor.
 - [ ] B-BATI2-0101-20 (açılamadı): dbnl.org 429 ve militarymaps.rct.uk 403 verdi, ikinci istek gönderilmedi.
-- [ ] B-BATI2-0101-21 (denenmedi): Épinal, Lunéville, Bar-le-Duc, Douai, Venlo 1940-1945 işgal uçlarını adıyla anan madde yok; uçlar komşu kayıttan beyanlı.
+- [ ] B-BATI2-0101-21 (okunmadı): Épinal, Lunéville, Bar-le-Duc, Douai 1940-1944 kent günleri: uçlar 22 Haziran 1940 ateşkesi ile Nancy, Verdun, Lille kurtuluş maddelerinde adıyla anılıyor, ay hassasiyetinde beyanlı.
+- [ ] B-BATI2-0101-22 (okunmadı): Wiltz ve Clervaux 1830-1839 Belçika yönetimi: okunmuş akademik dayanak yok, cümle m-015093’ten çıktı.
+- [ ] B-BATI2-0101-23 (okunmadı): Metin denetiminde «tabandan kalan» sayılan cümleler: kaynak kaydı var, bu turda yeniden açılmadı (DUZELTME-BATI2-0101.tsv son sütun).

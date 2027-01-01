@@ -3456,3 +3456,9 @@ Claridge: sözleşme 25 Şubat 1871, onay 17 Şubat 1872, teslim 6 Nisan 1872. K
 
 ## Ç-BATI2-0101-3 — Perth ve Dumfries’in geri alınışı: 1312 / 1313 (1 Ocak 2027, DUZELT-BATI2-0101)
 Hume Brown I s. 127: 1311 Linlithgow’dan sonra Perth, Roxburgh, Dumfries, Edinburgh «in rapid succession», yıl ayrılmaz. KARAR: 1313 (yıl, beyanlı); ikinci kaynak okunmadı. DURUM: AÇIK.
+
+## Ç-BATI2-0101-4 — Brustem Muharebesi: 28 / 29 Ekim 1467 (1 Ocak 2027, DUZELT-BATI2-0101)
+Treccani 28 Ekim · Pirenne II s. 283: düşmanla karşılaşma 28 Ekim, savaş «le lendemain», Tongeren ile Sint-Truiden’in teslimi aynı gün. KARAR: madde günü 28’de kalır, iki kentin isg başlangıcı 29 Ekim. DURUM: AÇIK (ikinci bağımsız kaynak okunmadı).
+
+## Ç-BATI2-0101-5 — XIII. Louis’nin Nancy’ye girişi: 21 / 25 Eylül 1633 (1 Ocak 2027, DUZELT-BATI2-0101)
+Tabandaki 25 Eylül’ün okunmuş dayanağı yoktu · Parisot II s. 56: «le 21 Septembre, son entrée solennelle». KARAR: 21 Eylül. DURUM: AÇIK (ikinci kaynak okunmadı).
