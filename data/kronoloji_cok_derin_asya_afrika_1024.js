@@ -242,12 +242,6 @@ window.KRONOLOJI_COK_DERIN_ASYA_AFRIKA_1024 = [
   kaynak:"Gwanggaeto Steli yazıtı · Lee Ki-baik, A New History of Korea (1984) · Mark Byington (ed.), Early Korea (Harvard Korea Institute). Sayfa verilmedi.",
   taraflar:["gaya-konfederasyonu"], etiket:["konu-askeri"],
   ic_not_kaynak:"Hafızadan; steldeki yorum tartışmalıdır."},
-{ kimlik:"m-001675","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"0532-01-01", k:"askeri", tur:"toprak-kayip", b:"Geumgwan Gaya Silla'ya teslim oldu",
-  gun:"532 (yıl)", kisiler:"Gu Hyeong",
-  d:"Geumgwan Gaya'nın son kralı Gu Hyeong ülkesini Silla'ya devretti ve aristokrasisi Silla'ya katıldı.",
-  kaynak:"Kim Busik, Samguk sagi (Silla bölümü) · Lee Ki-baik (1984). Sayfa verilmedi.",
-  taraflar:["gaya-konfederasyonu"], etiket:["konu-askeri"],
-  ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
 
 // -- KERAİT ------------------------------------------------------------
 { kimlik:"m-004176","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1007-01-01", k:"kultur-sanat", tur:"siyasi", b:"Kerait hanı ve halkı Nasturî Hristiyanlığa geçti (geleneksel tarih)",

@@ -129,11 +129,6 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"TDV İslâm Ansiklopedisi 'Galata' maddesi (Saint-Michel Kilisesi adı ilk kez 1296'da geçer) — okunan: 1296 (yalnız kilisenin ilk anılışı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 // ═══════════ II. OSMANLI'NIN DOĞUŞU ve KATALANLAR (1300-1330) ═══════════
-{ kimlik:"m-007901","toprak":false,  odak_yer:["Karabiga"], t:"1302-07-27", b:"Koyunhisar (Bapheus) — Osman Gazi'nin ilk zaferi", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
-  yer_id:"",
-  d:"Pachymeres'in kaydına göre Yalova yakınında yapılan savaşta Osman Gazi imparatorluk kuvvetlerini yendi. Bu, Osmanlı Beyliği ile Bizans arasındaki ilk meydan savaşıdır ve Bizans'ın Bitinya'daki şehirlerinin birer birer kuşatılmasının önünü açtı.",
-  kaynak:"bizans" },
 
 
 { kimlik:"m-007940","toprak":false,  t:"1305-04-30", b:"Roger de Flor öldürüldü — Katalan İntikamı başladı", tur:"isyan",

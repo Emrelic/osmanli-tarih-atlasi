@@ -430,7 +430,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Çıldır Ovası 1578: Osmanlı öncüsü sıkıştı, Safevî hanlarını sonunda yendi ve Gürcistan'ın kapısı açıldı",
   "olay": [
-   "1578-08-09|Çıldır Zaferi — Osmanlı ordusu Safevî kuvvetlerini yendi"
+   "1578-08-09|Çıldır Zaferi — doğu savaşı başladı"
   ],
   "kisa": "9 Ağustos 1578'de Çıldır Ovası'nda İmam Kulu, Tokmak Han ve Kara Han başkanlığındaki Safevî kuvvetleri önce üstün geldi, nihayetinde Osmanlılar galip oldu.",
   "metin": "Lala Mustafa Paşa'nın serdarlığındaki Osmanlı ordusu 5 Ağustos 1578'de Ardahan'a vardı; iki gün orada kalınıp itaat eden Gürcü beyleri kabul edildi, Altunkale hâkimi Menûçehr itaata razı oldu. Gürcistan'ı savunmaya gelen İmam Kulu, Tokmak Han, Kara Han ve dokuz han, yerli Gürcü beyleriyle müttefik olarak karşı çıktı. 5 Cemâziyelâhir 986 / 9 Ağustos 1578'de Çıldır Ovası'nda yapılan çok şiddetli savaşın ilk aşamasında Safevîler Osmanlı öncü birliklerini yakalayarak üstünlük kurdu; nihai aşamada Osmanlılar galip geldi. Öztürk'e göre zaferde Behram Paşa ile birlikte Özdemiroğlu Osman Paşa'nın büyük rolü vardı; Lala Mustafa Paşa onu tebrik edip gözlerinden öptü. Zaferin ardından Yenikale, Ahıska, Ahılkelek, Tümük, Hertvis ve Çıldır kaleleri teslim alındı; hedef Tiflis seçildi ve Lala Mustafa Paşa 24 Ağustos'ta oraya ulaştı.",

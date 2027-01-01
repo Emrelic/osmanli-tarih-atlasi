@@ -257,10 +257,6 @@ window.KRONOLOJI_HABSBURG = [
 
 
 
-{ kimlik:"m-012897","toprak":false,  t:"1687-08-12", b:"İkinci Mohaç (Harşan) zaferi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Mohaç",
-  etiket:["askeri","konu-askeri"],
-  d:"Lorraine'li Karl komutasındaki ordu, 1526'daki bozgunun yaşandığı yerin yakınında Osmanlı ordusunu ağır yenilgiye uğrattı. Habsburg tarihyazımı bu simetriyi özellikle vurgular: Mohaç'ta kaybedilen Mohaç'ta geri alınmıştır.",
-  kaynak:"atlasın savaş kaydı (1687-08-12)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-78) BULUNDU, tek kaynak, çift teyit YOK: 12 Ağustos 1687; \"1687. augusztus 12-én\"; Hadtörténelmi Közlemények 2014/1, https://epa.oszk.hu/00000/00018/00030/pdf/EPA00018_hadtortenelmi_2014_1_103-132.pdf | [01.01.2027: kaynak alanından taşınan çalışma notu] depo savaslar.js (1687-08-12)" },
 
 { kimlik:"m-012907", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI Dikkat: ÖNEM DÜŞÜRÜLDÜ (5 → 4): ilk yazımda tacın \"kalıtsal kabulü\" ve direnme hakkının kaldırılışı 1687'ye bağlanmıştı; okunan kaynak kalıtsallığın Macar meclislerince teyidini 1699 Karlofça SONRASINA yerleştiriyor. Kaynağın söylemediğini iddia etmemek için hem ifade hem önem geri çekildi — 5 vermek için 'dönüm noktası' hükmünü taşıyan bir kaynak gerekiyordu, bulunamadı","toprak":true,  t:"1687-12-09", b:"Pressburg Diyeti — Macar tacının Habsburg'da pekişmesi", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"Bratislava",
   etiket:["anayasa","hanedan","konu-hanedan","konu-islahat","konu-hukuk"],

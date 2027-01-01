@@ -95,7 +95,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Ocaktan yükselen ağaç: Gazneli rüyası",
   kisa:"Cüzcanî'ye göre Sebük Tegin, oğlu Mahmud'un doğumundan az önce cihanı gölgeleyen bir ağaç gördü.",
   metin:"Sebük Tegin Gazne'nin başına 977'de geçti. 1260'ta Hindistan'da yazan Cüzcanî'nin Tabakât-ı Nâsırî'sine göre, oğlu Mahmud'un doğumundan bir saat önce (16 Temmuz 981) rüyasında evinin ortasındaki ocaktan bir ağaç yükselir, gölgesi dünyayı kaplar. Uyandığında bir müjdeci bir oğlu olduğunu bildirir. Anlatıya göre aynı gece Peşaver sınırındaki bir puthane de yıkılır.\n\nÇocuk doğmadan görülen bu rüya, Mahmud'un Hindistan seferlerine geriye dönük bir ilahî işaret verir. Olaydan yaklaşık üç yüz yıl sonra yazıldığı için tarihî bir kayıt değil, hükümdarlık menkıbesi sayılmalıdır.",
-  kesinlik:"rivayet", olay:["0977-01-01|Sebük Tegin emîrlerce Gazne'nin başına getirildi: Gazneli hânedanı babadan oğula geçen yapıya kavuştu"],
+  kesinlik:"rivayet", olay:["0977-01-01|Böri Tegin görevden alındı; Sebük Tegin Gazne hükümdarı oldu ve Gazneli Devleti babadan oğula geçen hânedana dönüştü"],
   kaynak:"Halil Çetin, Tarih İncelemeleri Dergisi 27/1 (2012), s. 37-68 (Cüzcanî, Tabakât-ı Nâsırî aktarımı)",
   yayin_adayi:true, ic_not:"23.12 okundu. Doğum günü Cüzcanî'nin verisi (H. 10 Muharrem 371)." },
 

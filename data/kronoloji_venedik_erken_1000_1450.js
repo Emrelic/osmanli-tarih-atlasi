@@ -14,11 +14,6 @@
 window.KRONOLOJI_VENEDIK_ERKEN_1000_1450 = [
 
 
-{ kimlik:"m-038432","toprak":false,  t:"1177-07-21", devlet:"venedik", devletler:["venedik","almanya","papalik"], b:"Venedik'te imparatorluk-papalık barışı: Barbarossa ile III. Alexander uzlaştı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"Venedik",
-  etiket:["siyaset","konu-diplomasi","konu-din"],
-  d:"Venedik'te toplanan barış kongresinin sonunda 21 Temmuz 1177'de imparatorluk ile papalık arasında antlaşma imzalandı; Barbarossa III. Alexander'ı papa olarak tanıdı. Venedik bu arabuluculuğu sonraki yüzyıllarda siyasi söylencesine dönüştürdü.",
-  kaynak:"https://www.treccani.it/enciclopedia/federico-i-detto-in-italia-il-barbarossa-imperatore_(Enciclopedia-Italiana)/ — «Tenutosi a Venezia un congresso per le trattative di pace, si conchiuse, il 21 luglio 1177, un trattato tra impero e papato»",
-  ic_not:"Tek akademik kaynak (Treccani, Enciclopedia Italiana). Jülyen (1582 öncesi, kaynak günü). Sayfa yalnız 'kongre Venedik'te, antlaşma 21 Temmuz 1177' der; Barbarossa'nın papayı tanıması ve Venedik söylencesi ayrıntıları sayfa dışı genel bilgidir, Mac'te cümleyle teyit edilmeli. | [01.01.2027: kaynak alanından taşınan çalışma notu] KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; cümle birebir): https://www.treccani.it/enciclopedia/federico-i-detto-in-italia-il-barbarossa-imperatore_(Enciclopedia-Italiana)/ — «Tenutosi a Venezia un congresso per le trattative di pace, si conchiuse, il 21 luglio 1177, un trattato tra impero e papato»" },
 
 { kimlik:"m-038448","toprak":true,  t:"1202-11-18", devlet:"venedik", devletler:["venedik","macaristan"], b:"Venedikliler ve Dördüncü Haçlı Seferi ordusu Zadar'ı ele geçirdi", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Zadar",
   etiket:["savas","konu-din","konu-siyasi"],

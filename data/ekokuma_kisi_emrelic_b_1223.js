@@ -1233,7 +1233,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-sapur-2",
   "baslik": "II. Şâpûr kimdir?",
   "olay": [
-   "0309-01-01|II. Şâpûr henüz bebekken tahta çıkarıldı",
+   "0309-01-01|II. Hürmüz öldürüldü, bebek II. Şâpûr tahta oturtuldu",
    "0359-01-01|II. Şâpûr Amid'i (Diyarbekir) aldı",
    "0379-01-01|II. Şâpûr öldü; Sâsânî devleti en güçlü döneminde"
   ],
@@ -1249,7 +1249,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-sapur-2",
   "baslik": "II. Şâpûr ve Hristiyanlar",
   "olay": [
-   "0309-01-01|II. Şâpûr henüz bebekken tahta çıkarıldı",
+   "0309-01-01|II. Hürmüz öldürüldü, bebek II. Şâpûr tahta oturtuldu",
    "0359-01-01|II. Şâpûr Amid'i (Diyarbekir) aldı",
    "0379-01-01|II. Şâpûr öldü; Sâsânî devleti en güçlü döneminde"
   ],
@@ -1560,7 +1560,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Cihan Şah kimdir?",
   "olay": [
    "1438-04-19|Cihan Şah tahta çıktı, 'Muzafferüddin' unvanını aldı",
-   "1467-11-10|Bingöl baskını — Cihan Şah öldürüldü, Karakoyunlu çöktü"
+   "1467-11-10|Karakoyunlu Devleti'nin çöküşü: Cihan Şah'ın öldürülmesi"
   ],
   "kisa": "Karakoyunlu devletini geniş bir imparatorluğa dönüştüren hükümdar.",
   "metin": "Cihan Şah, Kara Yusuf'un hanedanındandır. 1436'da Timurlu hükümdarı Şahruh ona Azerbaycan ve Arran hükümdarlığını verdi; kardeşi İskender'in ölümünden sonra saltanat ona kaldı. Kazvînî'ye göre 1440-1441'de Gürcistan'a sefer yaptı; gücü doruktayken Irak, Kirman, Umman Denizi kıyıları, Azerbaycan ve Anadolu'da Şam sınırına kadar ülkeler onun mührü altındaydı. 1467'de Diyarbekir hâkimi Uzun Hasan'ın üzerine yürüdü; kış gelince dönerken baskına uğradı ve 10 Kasım 1467'de öldürüldü. Tebriz'de yaptırdığı Muzafferiye'ye gömüldü.",
@@ -1575,7 +1575,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Cihan Şah nasıl hatırlandı?",
   "olay": [
    "1438-04-19|Cihan Şah tahta çıktı, 'Muzafferüddin' unvanını aldı",
-   "1467-11-10|Bingöl baskını — Cihan Şah öldürüldü, Karakoyunlu çöktü"
+   "1467-11-10|Karakoyunlu Devleti'nin çöküşü: Cihan Şah'ın öldürülmesi"
   ],
   "kisa": "Güçlü komutan; Safevî dönemi tarihçisinde ise sert ve kötü huylu.",
   "metin": "Cihan Şah için iki farklı ton görülür. Korkmaz, onu Kara Mehmed ve Kara Yusuf ile birlikte çok iyi bir asker olarak anılanlar arasında sayar. Safevî dönemi tarihçisi Yahya Kazvînî ise devletinin ulaştığı büyüklüğü anlatmakla birlikte onu kötü huylu, emirlerini küçük bahanelerle öldürten ve dinî hükümleri önemsemeyen biri olarak çizer. Bu hüküm, olaylardan sonraki bir kuşağın bakışıdır ve tek başına hükümdarın kişiliğini belirlemeye yetmez.",

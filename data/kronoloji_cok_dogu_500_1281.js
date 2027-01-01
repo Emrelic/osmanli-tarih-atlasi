@@ -435,27 +435,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 583-04-15."
  },
- { "kimlik":"m-001953","toprak":true,  "odak_yer":["Luoyang"], 
-  "t": "0617-12-12",
-  "b": "Li Yuan Daxing'i (Chang'an) ele geçirdi; Sui küçük hükümdarı Yang You tahta çıkarıldı",
-  "tur": "savas",
-  "onem": 5,
-  "dunya": 3,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-askeri"
-  ],
-  "yer": "Daxing (Chang'an)",
-  "taraflar": [
-   "tang",
-   "sui"
-  ],
-  "d": "Li Yuan, kaynağa göre 200.000 kişilik (abartılı olabilir) ordusuyla başkenti kuşatıp aldı; Sui'nin Chang'an muhafızları öldürüldü. Birkaç gün sonra Yang You imparator, Yangdi \"Taishang Huang\" ilan edilip yıl adı \"Yining\" yapıldı; gerçek iktidar Li Yuan'dadır.",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «冬十月辛巳，至長樂宮，有眾二十萬 … 十一月丙辰，攻拔京城。衛文昇先已病死，以陰世師、滑儀等拒義兵，並斬之。癸亥，率百僚，備法駕，立代王侑為天子，遙尊煬帝為太上皇，大赦，改元為義寧» — https://zh.wikisource.org/wiki/舊唐書/卷1",
-  "gun": "義寧元年十一月丙辰",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 617-12-12; 辛巳 (10. ay) 617-11-07 ile tutarlı. Bu, yerleşim zincirinde devir günü SAYILMADI: şehir resmî olarak Sui adına (Yang You) kaldı, devir 618-06-18."
- },
  { "kimlik":"m-001960","toprak":false,  "odak_yer":["Yangzhou"], 
   "t": "0618-04-11",
   "b": "Yangdi Jiangdu'da Yuwen Huaji tarafından öldürüldü",
@@ -559,28 +538,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "中興二年三月丙辰",
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 502-04-20, 辛酉 → 502-04-25, 丙寅 → 502-04-30, 丁卯 → 502-05-01. Qi sonu = Liang tahta çıkışı 502-04-30 (künye f/t uçları ile örtüşür)."
- },
- { "kimlik":"m-001758","toprak":true,  "odak_yer":["Nanking (Nanjing)"], 
-  "t": "0555-01-07",
-  "b": "Batı Wei ordusu Jiangling'i aldı, Liang Yuan Di Xiao Yi teslim olup öldürüldü",
-  "tur": "savas",
-  "onem": 5,
-  "dunya": 3,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-askeri"
-  ],
-  "yer": "Jiangling",
-  "taraflar": [
-   "bati-wei",
-   "liang-guney",
-   "hou-liang-xi-liang"
-  ],
-  "d": "Yu Jin komutasındaki beş bin atlı-yaya ordu Jiangling'e ulaştı, şehri kuşatıp aynı gün saldırıyla ele geçirdi; Xiao Yi öldürüldü, memurlar ve halktan yüz binden fazla kişi esir alınıp Guanzhong'a götürüldü. Xiao Cha Jiangling'de Liang hükümdarı olarak bırakıldı (Batı Wei'ye vasal).",
-  "kaynak": "Linghu Defen vd., Zhou shu (636), juan 2 «Wendi xia»: «十一月癸未，師濟於漢 … 丙申，謹至江陵，列營圍守。辛亥，進攻城，其日克之。擒梁元帝，殺之，并虜其百官及士民以歸 … 立蕭詧為梁主，居江陵，為魏附庸» — https://zh.wikisource.org/wiki/周書/卷02 | Liang shu juan 5: «辛亥，魏軍大攻 … 六軍敗績 … 城陷于西魏» — https://zh.wikisource.org/wiki/梁書/卷05",
-  "gun": "承聖三年/大統十三年十一月辛亥",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 辛亥 → 555-01-07 (Jülyen). Mevcut atlas maddesi \"Jiangling 554 (yıl)\" ile aynı olay; yıl çelişkisi Çin 11. ayının Jülyen yıl sonuna düşmesinden. Seçim: 554-12 yerine 555-01-07 hesap sonucu. Çift teyit: Zhou shu ve Liang shu aynı ganzhi gününü verir."
  },
  { "kimlik":"m-001788","toprak":false,  "odak_yer":["Jingzhou (Jiangling)"], 
   "t": "0562-02-19",
@@ -1031,7 +988,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Kış gündönümü 618-12-17±1 civarı; çevrilmedi. Jiu Tang shu juan 1 başka yıl verir («三年春正月 … 建德僭稱夏王»): çelişki. Seçim: juan 54 (Dou Jiande biyografisi)."
  },
- { "kimlik": "m-001989", "toprak": true, "odak_yer": ["Xi'an"], "t": "0621-05-28", "b": "Hulao Savaşı: Li Shimin Dou Jiande'yi yakaladı; Hebei Tang'a geçti", "tur": "savas", "onem": 5, "dunya": 3, "kapsam": "ic", "etiket": ["konu-askeri"], "yer": "Hulao (Wulao)", "taraflar": ["tang", "sui-xia-dou-jiande", "sui-zheng-wang-shichong"], "d": "Wang Shichong'u Luoyang'da kuşatan Li Shimin, kurtarmaya gelen Dou Jiande ordusunu Hulao'da bozguna uğratıp Dou'yu esir aldı ve Wang'ın yardım umudunu söndürdü. Dou, Chang'an'a gönderilip infaz edildi; Hebei Tang'ın oldu.", "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji» (武德四年): «五月己未，秦王大破竇建德之眾於武牢，擒建德，河北悉平。丙寅，王世充舉東都降，河南平» — https://zh.wikisource.org/wiki/舊唐書/卷1 | Jiu Tang shu juan 54: «三月，秦王擒建德並王琬、長孫安世等於武牢» — https://zh.wikisource.org/wiki/舊唐書/卷54 (ay çelişkisi: 三月 vs 五月) · Jiu Tang shu juan 1 — okundu", "gun": "武德四年五月己未", "kesinlik": "gun", "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 己未 → 621-05-28. Ay çelişkisi iç içe: juan 1 ve juan 2 五月 der, juan 54 三月 yazıyor; ganzhi ve sıra (丙寅 sonra Luoyang teslimi) 五月 ile uyumlu.", "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Hulao'da Dou Jiande yakalandı, Hebei Tang'a geçti» (m-020496, devletler.js, 0621-05-28)" },
  { "kimlik": "m-001941", "toprak": true, "odak_yer": ["Xiazhou"], "t": "0617-01-01", "b": "Liang Shidu Shuofang'da isyan edip \"Liang\" imparatorluğunu ilan etti, Türklere bağlandı", "tur": "kurulus", "onem": 3, "dunya": 2, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Shuofang (Xiazhou)", "taraflar": ["sui-liang-liang-shidu"], "d": "Sui'nin Xiazhou Shuofang ilçesi eski görevlisi Liang Shidu birkaç bin kişiyle valiyi öldürüp ayaklandı; \"Liang\" ülkesi imparatoru oldu, \"Yonglong\" yıl adını koydu. Göktürk Shibi Kağan ona kurt başlı sancak ve \"Dadu Biqie Kağan\" unvanı gönderdi.", "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 56 «Liang Shidu»: «師都陰結徒黨數千人，殺郡丞唐宗，據郡反。自稱大丞相，北連突厥 … 僭即皇帝位，稱梁國，建元為永隆。突厥始畢可汗遺以狼頭纛，號為大度毗伽可汗» — https://zh.wikisource.org/wiki/舊唐書/卷56 · Jiu Tang shu juan 56 — okundu", "gun": "大業末 (ay/gün yok)", "kesinlik": "yil", "ic_not": "Yıl: «大業末» (~617); Xue Ju, Li Mi ile aynı dalga olarak 617 seçildi; kesin yıl kaynakta yok.", "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Liang Shidu Shuofang'da isyan edip Liang imparatorluğunu ilan etti» (m-020482, devletler.js, 0617-01-01)" },
  { "kimlik":"m-002017","toprak":false,  "odak_yer":["Xi'an"], 
   "t": "0626-01-01",
@@ -1761,28 +1717,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "911 (Tianyou 8), 1. ay (ay ilk günü)",
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Tianyou 8 1. ay ilk günü = 911-02-02 (Gregoryen 911-02-07)."
- },
- { "kimlik":"m-003413","toprak":true,  "odak_yer":["Kaifeng"], 
-  "t": "0911-09-08",
-  "b": "Liu Shouguang imparator ilan etti: Büyük Yan (Da Yan), Yingtian dönemi",
-  "tur": "kurulus",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Pekin (Hanbalık)",
-  "taraflar": [
-   "yan-liu-shouguang",
-   "sonraki-liang-5hanedan",
-   "tang-jin-shatuo-prensligi"
-  ],
-  "d": "Jin ve Zhao’nun \"Shangfu\" payesi sunmasını aşağılayıp Youzhou’da imparator ilan etti; muhalif danışmanı Sun He’yi diri diri dilimlettirdi; Jin elçisi Li Chengxun’u öldürttü. Yan imparatorluğu Hebei’nin kuzeyinde kısa süreli bağımsızdı.",
-  "kaynak": "Zizhi tongjian, juan 268 (zh.wikisource.org/wiki/資治通鑑/卷268; açıldı, okundu): «甲子，守光即皇帝位。國號大燕，改元應天。»; Xin Wudai shi, juan 39: «守光遂以梁乾化元年八月，自號大燕皇帝，改元曰應天»",
-  "gun": "911 (Qianhua 1), 8. ay, ganzhi 甲子",
-  "kesinlik": "gun",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 911 8. ay 甲子 = 911-09-08 (Gregoryen 911-09-13); iki kaynak ay (8. ay) konusunda uyumlu, gün adı yalnız ZZTJ’de."
  },
  { "kimlik":"m-003442","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0915-01-01",
@@ -4746,27 +4680,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Mongkolborei Battambang ilindedir; Bhavapura (Bhavavarman'ın başkenti) Kompong Thom'un 30 km KB'sında Ampil Rolum yöresi (Coedès)."
  },
- { "kimlik":"m-001885","toprak":false,  "odak_yer":["Nakhon Pathom"], 
-  "t": "0600-01-01",
-  "b": "Phra Pathom'da (Nakhon Pathom) arkaik Mon dilli en eski yazıt (≈600)",
-  "tur": "kurulus",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Nakhon Pathom",
-  "taraflar": [
-   "dvaravati"
-  ],
-  "d": "Nakhon Pathom'da bulunan ve yaklaşık 600'e tarihlenen Mon yazıtı Dvaravati bölgesinin bilinen en erken yazıtıdır; Phra Pathom ve Lopburi yazıtları nüfusun temelde Mon olduğunu gösterir.",
-  "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «Its earliest known capital was at Nakorn Pat’om, thirty miles west of modern Bangkok. Here a Mon inscription of c. 600 has been discovered; it is the earliest so far known to archaeologists.» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-4: «The inscriptions of Phra Pathom and of Lopburi, in archaic Mon language, prove that the population was basically Mon.»",
-  "gun": "c. 600; gün yok",
-  "kesinlik": "onyil",
-  "ic_not": "'c. 600' → 0600-01-01 (kesinlik onyil)."
- },
  { "kimlik":"m-001900","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0605-01-01",
   "b": "Sui generali Liu Fang Linyi başkentini aldı; Kral Fan Zhi denize kaçtı (605)",
@@ -5303,25 +5216,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "832 (yıl); gün yok",
   "kesinlik": "yil",
   "ic_not": "Hall/Coedès çift teyit (yıl)."
- },
- { kimlik:"m-003042","toprak":false,  odak_yer:["Prome (Pyay)"],
-  "t": "0849-01-01",
-  "b": "Pagan'ın Pyinbya tarafından surla çevrilmesi (849): Pyu merkezinin boşalması Pagan'a yaradı",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Prome (Pyay)",
-  "taraflar": ["pyu-sehir-devletleri", "sri-ksetra", "pagan"],
-  "d": "Prome'nin nüfus kaybı Pagan'a yaradı; kronikler 849'da kral Pyinbya'nın Pagan'ı surla çevirmesini anlatır, Hall bu yılın Pyu başkentinin boşalmasıyla bağlantılı olabileceğini söyler.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «The depopulation of Prome profited Pagan (Arimaddana-pura)... In 849, Pagan entered definitively into history, if not in epigraphy at least in the annals, with the construction of its city walls by the king Pyinbya.» | Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «If the date is correct, the depopulation of the Pyu capital in the north may have caused a movement of refugees downstream which led to the formation of a new centre at Pagan.»",
-  "gun": "849 (kronik yılı); gün yok",
-  "kesinlik": "yil",
-  "ic_not": "Pagan künyesi (devletler.js) f=0849; bu madde yalnız Pyu çözülüşünün sonrasını bağlar."
  },
  { "kimlik":"m-003156","toprak":false,  "odak_yer":["Đà Nẵng (Tourane)"], 
   "t": "0875-01-01",
@@ -9500,25 +9394,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1093 (bilinen tarih)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005068","toprak":true, "odak_yer":["Simraungarh"],
-  "t": "1097-01-01",
-  "b": "Nanyadeva Tirabhukti'de (Mithila) Karnata hanedanını kurdu, başkent Simraungarh",
-  "tur": "kurulus",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Simraungarh (Simraon)",
-  "taraflar": [
-   "karnata-mithila"
-  ],
-  "d": "Karnata hanedanından Nanyadeva yaklaşık 1097'de Chalukya VI. Vikramaditya'nın desteğiyle Tirabhukti (Tirhut/Mithila) üzerinde egemenlik kurdu; başkent Nepal sınırı içindeki Champaran'ın kuzeyinde Simaramapura (Simraon) idi. Sena Vijayasena Mithila'yı istila edip Nanyadeva'yı yendi.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Karnataka Dynasty of Mithila»: \"Some time about A.D. 1097 Nanyadeva of the Karnataka dynasty established his supremacy over this region\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Karnataka Dynasty of Mithila»: \"The capital of the Karnataka dynasty was at Simaramapura, modern Simraon, within the border of Nepal north of the Champaran District\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Karnataka Dynasty of Mithila»: \"Vijayasena of the Sena dynasty of Radha invaded Mithila and won a victory over Nanyadeva\"",
-  "gun": "\"some time about A.D. 1097\"",
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-005068", "toprak": true, "odak_yer": ["Simraungarh"], "t": "1097-01-01", "b": "Nanyadeva Tirabhukti'de (Mithila) Karnata hanedanını kurdu, başkent Simraungarh", "tur": "kurulus", "onem": 3, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Simraungarh (Simraon)", "taraflar": ["karnata-mithila"], "d": "Karnata hanedanından Nanyadeva yaklaşık 1097'de Chalukya VI. Vikramaditya'nın desteğiyle Tirabhukti (Tirhut/Mithila) üzerinde egemenlik kurdu; başkent Nepal sınırı içindeki Champaran'ın kuzeyinde Simaramapura (Simraon) idi. Sena Vijayasena Mithila'yı istila edip Nanyadeva'yı yendi.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Karnataka Dynasty of Mithila»: \"Some time about A.D. 1097 Nanyadeva of the Karnataka dynasty established his supremacy over this region\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Karnataka Dynasty of Mithila»: \"The capital of the Karnataka dynasty was at Simaramapura, modern Simraon, within the border of Nepal north of the Champaran District\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Karnataka Dynasty of Mithila»: \"Vijayasena of the Sena dynasty of Radha invaded Mithila and won a victory over Nanyadeva\" · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Northern India during the 11th and 12th Centuries: Bihar — The Karnataka Dynasty of Mithila» (s. 47)", "gun": "yaklaşık 1097", "kesinlik": "yil", "ic_not_ikiz": "İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. «Karnata (Simraungarh) Hanedanı kuruldu / ilk kaynaklı tanık» (m-022268, devletler.js, 1097-01-01) notu: (yalnız yılı biliniyor)" },
  { "kimlik":"m-005090","toprak":false,  "odak_yer":["Kalyani"], 
   "t": "1098-01-01",
   "b": "Guvaladeva II 1098'de Goa'da hükümdar; ardılı Vijayaditya Chalukyalara isyan etti, Sinda Acha Gove'yi yaktı",
@@ -9694,28 +9570,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Punjab under the Yamini Dynasty»: \"Khusrav Shah proceeded to Lahore where he ruled till A.D. 1160. He was succeeded by his son Khusrav Malik\"",
   "gun": "1160",
   "kesinlik": "yil"
- },
- { "kimlik":"m-005801","toprak":true,  "odak_yer":["Kalyani"], 
-  "t": "1160-01-01",
-  "b": "Bijjala Kalyana'yı işgal etti (en geç 1160)",
-  "tur": "toprak-kayip",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "toprak-degisimi"
-  ],
-  "yer": "Kalyani (Basavakalyan)",
-  "taraflar": [
-   "kalyani-kalacuri",
-   "bati-calukya"
-  ],
-  "d": "Bijjala 1156'da Deccan tahtına çıktı ve Kalyana'yı 1160'tan önce ele geçirdi; ilk yıllarını güneydeki karışıklıkları bastırmaya ayırdı (Banavasi, Tagarate, Gutti, Hoysala Narasimha I'in Tungabhadra kıyısında geri püskürtülmesi).",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Later Chalukyas and Kalachuris of Kalyana»: \"ascended the throne of the Deccan in A D. 1156 and occupied Kalyana before A.D. 1160\"",
-  "gun": "\"before A.D. 1160\"",
-  "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: işgal yılı verilmez, \"1160'tan önce\"; 1160-01-01 üst sınır olarak alındı."
  },
  { "kimlik":"m-005814","toprak":false,  "odak_yer":["Ratanpur"], 
   "t": "1161-01-01",
@@ -10100,27 +9954,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Yıl yok (YÜZYIL hassasiyeti); 0600 temsilî yıl. Çaç-nâme'nin ayrıntıları Majumdar'a göre her zaman güvenilir değildir."
  },
  { "kimlik": "m-002136", "toprak": true, "odak_yer": ["Aror (Alor, Rohri yakını)"], "t": "0640-01-01", "b": "Brahman Çaç II. Sahasi Rai'nin tahtını ele geçirdi (Rai hanedanının sonu)", "tur": "son", "onem": 3, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Aror (Alor)", "taraflar": ["rai-sind", "cac-sind"], "d": "II. Sahasi Rai'nin yükselttiği Brahman Çaç efendisinin ölümünden sonra tahta çıktı, dul kraliçeyle evlendi; eyalet valileri ilk başta kabul etmedi ama Çaç hepsini bastırdı, Keşmir sınırını belirledi ve Makran'ın bir kısmını aldı.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: \"the accession of the Brahmin Chach must be placed later than A.D, 640\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: \"Although an Arabic chronicle puts the accession of Chach in A.D. 622\"", "gun": "640 sonrası (Majumdar III; Arap kroniği 622; Çaç-nâme 602)", "kesinlik": "onyil", "ic_not": "ÇELİŞKİ (üç tarih): Çaç-nâme 602 ('palpably wrong'), Arap kroniği 622, Majumdar'ın değerlendirmesi 640 sonrası (Hiuen Tsang'ın 'Sudra kral' tanığı; oğlunun 708'de tahtta olması da 640 sonrasına uyar). 640 alındı (ONYIL hassasiyetli).", "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Brahman Çaç Rai tahtını ele geçirdi (Çaç hanedanı)» (m-020572, devletler.js, 0640-01-01)" },
- { "kimlik":"m-004027","toprak":true,  "odak_yer":["Lahor"], 
-  "t": "0991-01-01",
-  "b": "Lahor Mültan emirliğinden Hindu Şâhîlere geçti (991'den sonra)",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Lahor",
-  "taraflar": [
-   "hindu-sahiler",
-   "multan-emirligi"
-  ],
-  "d": "Hudûdü'l-âlem (982) Lahor'un Mültan emîrinin hâkimiyetinde olduğunu kaydeder; şehir 991'den sonra Hindûşâhîlerin, 1013-1014'te Gazneli Mahmud'un eline geçti; Mahmud Lahor Kalesi'ni tahkim edip Horasan'dan getirdiği Türk ve Tacik askerlerden bir garnizon kurdu.",
-  "kaynak": "«Lahor», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/lahor (22.10.2026'da okundu), «Lahor»: \"Şehir 991’den sonra Hindûşâhîler’in, 1013-1014’te Gazneli Mahmud’un eline geçti.\"",
-  "gun": "991 sonrası (TDV)",
-  "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV '991’den sonra' der; kesin yıl yok (alt sınır)."
- },
  { "kimlik":"m-004222","toprak":true,  "odak_yer":["Kançipuram (Kanchipuram)"], 
   "t": "1014-01-01",
   "b": "I. Rajaraja Çola Maldiv adalarını fethetti",
@@ -10427,26 +10260,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "13. yüzyıl başı; Ahom girişi 1215 (Majumdar V-VI)",
   "kesinlik": "onyil",
   "ic_not": "Chutiya'nın Sadiya'daki en erken tanığı 'beginning of the 13th century' (yıl yok); 1215 Ahomların Maulung'dan yola çıkış yılıdır (alt sınır işareti). Chutiya künye f=1187 (Birpal) kaynakta yok."
- },
- { "kimlik":"m-006661","toprak":false,  "odak_yer":["Dambadeniya"], 
-  "t": "1220-01-01",
-  "b": "III. Vijayabâhu başkenti Dambadeniya'ya kurdu",
-  "tur": "baskent",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Dambadeniya",
-  "taraflar": [
-   "seylan-sinhala"
-  ],
-  "d": "Magha Polonnaruwa'yı elinde tutarken Sinhala prensi III. Vijayabâhu (c. 1220-1224) Maya ülkesinden yabancıları atıp Kurunegala bölgesindeki Dambadeniya'yı başkent edindi; Diş ve Çanak emânetlerini saklandıkları Kotmale'den getirtti, c. 1222'de rahip disiplini için bir meclis topladı. Bundan sonra orta çağın bütün Sinhala krallarının Siri Sanga Bo unvanını taşıdığı söylenir.",
-  "kaynak": "H. W. Codrington, A Short History of Ceylon, Macmillan, London 1926 (archive.org: in.ernet.dli.2015.208024, tam metin okundu), «Chapter V: The Dambadeniya and Gampola Kings»: \"The Sinhalese king, who had attained the sovereignty well on in life, made his capital at Dambadeniya in Kurunegala District\"",
-  "gun": "c. 1220-1224 (Codrington)",
-  "kesinlik": "onyil",
-  "ic_not": "Codrington saltanatı 'c. a.d. 1220-1224' verir; 1220 alt sınır. Majumdar V de Magha sonrası krallarının Dambadeniya gibi yerlerden hüküm sürdüğünü söyler."
  },
  { "kimlik":"m-006719","toprak":false,  "odak_yer":["Rohtasgarh"], 
   "t": "1223-01-01",
@@ -10760,27 +10573,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 1259 (Majumdar V, Minhaj)",
   "kesinlik": "yil",
   "ic_not": "Özdeşleştirme 'probably' ile verilir."
- },
- { "kimlik":"m-007332","toprak":true,  "odak_yer":["Nadia"], 
-  "t": "1260-01-01",
-  "b": "Danujamadhava Dasarathadeva Vanga'yı Sena'dan aldı (13. yüzyıl ortasından kısa süre sonra)",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Sonârgâon",
-  "taraflar": [
-   "deva-samatata",
-   "sena"
-  ],
-  "d": "Minhaj'a göre Senalar Vanga tahtını en az 1245'e, belki 1260'a kadar tuttu; Deva ailesinden Danujamadhava Dasarathadeva onları 13. yüzyıl ortasından kısa süre sonra Vanga'dan çıkardı ve Vikramapura'dan yazıt yayımladı.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Senas of Bengal»: \"the Senas occupied the throne of Vanga at least up to A.D. 1245, if not up to A.D. 1260\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512, tam metin okundu), «Bengal after the Palas: The Senas of Bengal»: \"They were supplanted in Vanga by Danujamadhava DaSarathadeva of the Deva family not long after the middle of the thirteenth century\"",
-  "gun": "yaklaşık 1245-1260 sonrası (Majumdar V)",
-  "kesinlik": "onyil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: kesin yıl yok; 1260 Minhaj'ın Sena için verdiği en geç yıldır (yaklaşıklık işareti)."
  },
  { "kimlik":"m-007365","toprak":false,  "odak_yer":["Patan"], 
   "t": "1261-01-01",
@@ -11688,26 +11480,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV Karluklar 656 / TDV Tohâristan 657-658 / TDV Semerkant 659 (devletin yıkılışı): üç TDV maddesi birbirinden farklı yıl verir; yıllar ayrı maddelerde ayrı ayrı beyan edildi. bati-gokturk künyesi (main) t=0630 TDV’nin bu üç maddesiyle çelişir (RAPOR). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: TDV «karluklar» (k1) 656 (Tang üç koldan taarruz), TDV «tohâristan» 657-658, UNESCO c. III Ho-lu'nun 657'de yakalandığını (659'da öldüğünü) verir; 656 saldırı yılı olabilir, 657 yenilgi/esir. Kayıttaki ic_not'ta Jiu Tang 658 belirtilmiş. Madde olayı 656 (saldırı) olarak anıyor; yenilgi 657 UNESCO'ya göre. Konvansiyon: Çin kaynaklı Türk tarihleri Çin yıllarından kaynağın Batı yılına çevrilmiş hâliyle alınır, gün verilmez (yalnız yıl); Çin/Orta Asya ay-güneş takvimi gün düzeyinde çevrilmedi. k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: Harmatta, J. (ed.), History of Civilizations of Central Asia, Vol. III: The Crossroads of Civilizations, A.D. 250 to 750, UNESCO, Paris 1996 (ISBN 978-92-3-103211-0); tam metin: https://archive.org/details/history-of-civilizations-of-central-asia-v.-3-kashmir-treasure (djvu.txt okundu; sayfa no OCR metninden güvenle çıkarılamadı, bölüm adıyla anılır) — Ch. 14 Part One: \"Ho-lu, the last de facto ruler of the Western Türks, was captured by the Chinese in 657 and died two years later\"] ÖNERİ (uygulanmadı, karar KASA/Emre): Alan: t: 0656-01-01 saldırı yılı olarak kalabilir; ancak \"yenildi\" ifadesi için 0657 (UNESCO III) ayrı madde/beyan önerilir."
  },
- { "kimlik":"m-002257","toprak":true,  "odak_yer":["Xi'an"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "t": "0661-01-01",
-  "b": "Tohâristan’da 25 yerel hükümet kuruldu; yabgu Tang valisi unvanı aldı",
-  "tur": "siyaset",
-  "taraflar": [
-   "tang",
-   "tohar-yabgu"
-  ],
-  "yer": "Tohâristan",
-  "d": "Batı Göktürk yenilgisinden sonra Tohâristan topraklarında Çin’e bağlı 25 mahallî hükümet teşkil edildi ve yabguya vali unvanı verildi; iki yıl sonra yabgu Aşena Ou-she-po oğlunu Çin sarayına elçi gönderdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Tohâristan» md., https://islamansiklopedisi.org.tr/toharistan: «661’de Tohâristan arazisinde yirmi beş mahallî hükümet teşkil edildi. Yabguya vali unvanı verildi. İki yıl sonra Tohâristan yabgusu Aşena Ou-she-po, Çin sarayına elçi olarak oğlunu gönderdi»",
-  "gun": "661",
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-002257", "toprak": true, "odak_yer": ["Xi'an"], "onem": 3, "dunya": 2, "kapsam": "dis", "etiket": ["konu-siyasi", "konu-idari"], "t": "0661-01-01", "b": "Tohâristan’da 25 yerel hükümet kuruldu; yabgu Tang valisi unvanı aldı", "tur": "siyaset", "taraflar": ["tang", "tohar-yabgu"], "yer": "Tohâristan", "d": "Batı Göktürk yenilgisinden sonra Tohâristan topraklarında Çin’e bağlı 25 mahallî hükümet teşkil edildi ve yabguya vali unvanı verildi; iki yıl sonra yabgu Aşena Ou-she-po oğlunu Çin sarayına elçi gönderdi. Çin hâkimiyetinin 7. yüzyıl sonuna dek sürdüğü tahmin edilir.", "kaynak": "TDV İslâm Ansiklopedisi, «Tohâristan» md., https://islamansiklopedisi.org.tr/toharistan: «661’de Tohâristan arazisinde yirmi beş mahallî hükümet teşkil edildi. Yabguya vali unvanı verildi. İki yıl sonra Tohâristan yabgusu Aşena Ou-she-po, Çin sarayına elçi olarak oğlunu gönderdi» · TDV: toharistan — \"661’de Tohâristan arazisinde yirmi beş mahallî hükümet teşkil edildi\"", "gun": "661", "kesinlik": "yil", "ic_not_ikiz": "İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. «Tohâristan'da 25 yerel hükümet kurularak Tang idaresi kuruldu» (m-002255, kronoloji_cok_ms1_1000_ortadogu.js, 0661-01-01) metni: «Batı Göktürklerin çöküşünden sonra Tohâristan topraklarında Çin'e bağlı yirmi beş yerel hükümet oluşturuldu; yabguya vali unvanı verildi. Çin hâkimiyeti 7. yüzyıl sonuna dek tahmin edilir.» notu: yalnız yıl teyitli; gün bilinmiyor / Çin kaynaklı yıl; yalnız yıl." },
  { "kimlik":"m-002324", "odak_yer":["Karabiga"], 
   "onem": 3,
   "dunya": 2,
@@ -12181,27 +11954,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, İsmail Türkoğlu, \"Kırgızlar\" md., 2019, https://islamansiklopedisi.org.tr/kirgizlar («Kırgızlar, Cengiz Han’a itaat eden ilk Türk kavmidir. 1217’de Moğollar’a karşı direnmeye kalkıştılarsa da ertesi yıl Cengiz Han’ın oğlu Cuci tarafından yenilgiye uğratılıp tekrar imparatorluğa bağlandılar.»)",
   "gun": "1217 (ay-gün yok)",
   "kesinlik": "yil"
- },
- { "kimlik":"m-006632","toprak":true,  "odak_yer":["Karakurum"], 
-  "t": "1218-01-01",
-  "b": "Cuci Kırgızları yenip yeniden imparatorluğa bağladı",
-  "tur": "savas",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-askeri"
-  ],
-  "yer": "Yenisey",
-  "taraflar": [
-   "mogol-imparatorlugu",
-   "yenisey-kirgiz"
-  ],
-  "d": "Cengiz Han'ın oğlu Cuci Kırgız direnişini ertesi yıl (1218) bastırıp âsi Kırgız ilini yeniden Moğol hâkimiyetine soktu.",
-  "kaynak": "TDV İslâm Ansiklopedisi, İsmail Türkoğlu, \"Kırgızlar\" md., 2019, https://islamansiklopedisi.org.tr/kirgizlar («1217’de Moğollar’a karşı direnmeye kalkıştılarsa da ertesi yıl Cengiz Han’ın oğlu Cuci tarafından yenilgiye uğratılıp tekrar imparatorluğa bağlandılar.») | TDV İslâm Ansiklopedisi, Mustafa Kafalı, \"Cengiz Han\" md., 1993, https://islamansiklopedisi.org.tr/cengiz-han («Daha sonra oğlu Cuci’yi Kırgızlar üzerine sevkederek âsi Kırgız ilini hâkimiyeti altına aldı.»)",
-  "gun": "1218 (ay-gün yok)",
-  "kesinlik": "yil",
-  "ic_not": "Cengiz Han md. bu seferi 1217 anlatısı içinde, Kırgızlar md. 1218 olarak verir (iki TDV yılı bir yıl ayrışıyor): Kırgızlar md. esas alındı."
  },
  { "kimlik":"m-003230","toprak":false,  "odak_yer":["Astrahan"], 
   "t": "0889-05-06",
@@ -12835,28 +12587,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Wei shu 102 '洛那國' (破洛那) başkentini «貴山城» (Guishan = Kâsân kabulü) verir; Wei shu 102 elçiliğin yılını yanlış «太和三年» yazar, yayıncı notu bunu «太延» olarak düzeltir (Wei shu 4 shang 太延三年 doğru). Kuzey Wei takvimi (景初/玄始 yerine) astronomik hesapla ±1-2 gün.",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 太延三年十一月甲申 → Jülyen 0437-12-25; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
- },
- { "kimlik":"m-002243","toprak":true,  "odak_yer":["Fergana"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0658-01-01",
-  "b": "Batı Göktürk'ün çöküşüyle Fergana bir Çin eyaleti oldu",
-  "tur": "siyaset",
-  "taraflar": [
-   "tang",
-   "bati-gokturk"
-  ],
-  "yer": "Kâsân (Guishan)",
-  "d": "Batı Göktürk Devleti'nin ortadan kalkmasıyla (658) Fergana bir Çin eyaleti hâline geldi; daha sonra bir Türk hükümdarının yönetimine girdiği anlaşılır.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Batı Göktürk Devleti’nin ortadan kalkması ile (658) bir Çin eyaleti haline gelen, daha sonra da bir Türk hükümdarının yönetimine girdiği anlaşılan Fergana»",
-  "gun": "658",
-  "kesinlik": "yil",
-  "ic_not": "Başka bir kaynakla (Jiu Tang 4, 顯慶三年 = 658: «賀魯走石國») Batı Göktürk'ün çöküş yılı 658 teyit; bozkir1 raporu bati-gokturk t=0659 önerir (Fergana dilimi 658 başlar, fark 1 yıl). || 16.12 YENİ-DÜNYALAR DENETİMİ [celiski]: ÇELİŞKİ: TDV «fergana» 658 (k1) + kayıttaki Jiu Tang 658 ile UNESCO c. III: Ho-lu'nun 657'de yakalanması, ardından batı Türk topraklarının Çin eyaletleri olması; 658/659 geçiş yılları. Fergana özelinde UNESCO yıl vermez. 1 yıl farkı (657/658/659) kaynaklar arasında kalıcı; künye bati-gokturk t önerisi 659 (kayıttan). Konvansiyon: Çin kaynaklı Türk tarihleri Çin yıllarından kaynağın Batı yılına çevrilmiş hâliyle alınır, gün verilmez (yalnız yıl); Çin/Orta Asya ay-güneş takvimi gün düzeyinde çevrilmedi. k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: Harmatta, J. (ed.), History of Civilizations of Central Asia, Vol. III: The Crossroads of Civilizations, A.D. 250 to 750, UNESCO, Paris 1996 (ISBN 978-92-3-103211-0); tam metin: https://archive.org/details/history-of-civilizations-of-central-asia-v.-3-kashmir-treasure (djvu.txt okundu; sayfa no OCR metninden güvenle çıkarılamadı, bölüm adıyla anılır) — Ch. 14 Part One: Ho-lu 657'de yakalandı, 659'da öldü; Ch. 15: \"After 659 the T'ang faced... the Tibetans\"] ÖNERİ (uygulanmadı, karar KASA/Emre): Değişiklik önerilmiyor; ic_not'a \"UNESCO III: Ho-lu esir 657, ölüm 659\" eklensin."
  },
  { "kimlik":"m-002463","toprak":false,  "odak_yer":["Kûfe"], 
   "onem": 2,
@@ -13950,27 +13680,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tarih bölümün yazım yılıdır, olay yılı değil. Onogur künyesi f=0555 bu ilk tarihli tanıktır; kuruluş değil. Girdideki t=0679/Phanagoria doğrulanamadı."
  },
- { "kimlik":"m-002103","toprak":true,  "odak_yer":["Phanagoria"], 
-  "t": "0635-01-01",
-  "b": "Büyük Bulgar (Magna Bulgaria) devleti kuruldu; Onogur birliği ona bağlandı",
-  "tur": "kurulus",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "buyuk-bulgaristan",
-   "onogur"
-  ],
-  "d": "TDV’ye göre Batı Göktürk devleti yıkılınca Hazarlar 630’da bağımsızlıklarını ilân etti; Karadeniz’in kuzeyinde Hazarlar’dan başka bir de Büyük Bulgar (Magna Bulgaria) Türk devleti 635’te kuruldu ve 665’ten sonra Hazarlar’ca yıkıldı. Onogur halkı bu devletin çekirdeği olarak değerlendirilir ama TDV bu özdeşliği açıkça söylemez.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Hazarlar» md., https://islamansiklopedisi.org.tr/hazarlar: «Bu dönemde Karadeniz’in kuzeyinde Hazarlar’dan başka bir de Büyük Bulgar (Magna Bulgaria) Türk Devleti kuruldu (635).» | TDV «İdil Bulgar Hanlığı» md. «Patria Onoguria (On-Ogur yurdu)» adını anar (atıf; ayrıntı açılmadı)",
-  "gun": "635",
-  "kesinlik": "yil",
-  "ic_not": "Onogur→Büyük Bulgaristan özdeşliği BEYANLI ÇIKARIMDIR (TDV açıkça söylemez); Onogur künyesi t=0635 buna bağlıdır. Atlasta `buyuk-bulgaristan` 0635-0680 var; Onogur MÜKERRER olabilir — birleştirme önerisi RAPOR’da."
- },
+ { "kimlik": "m-002103", "toprak": true, "odak_yer": ["Phanagoria"], "t": "0635-01-01", "b": "Büyük Bulgar (Magna Bulgaria) devleti kuruldu; Onogur birliği ona bağlandı", "tur": "kurulus", "onem": 2, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "taraflar": ["buyuk-bulgaristan", "onogur"], "d": "Batı Göktürk devleti yıkılınca Hazarlar 630'da bağımsızlıklarını ilân etti; Karadeniz'in kuzeyinde Hazarlar'dan başka bir de Büyük Bulgar (Magna Bulgaria) Türk devleti 635'te kuruldu ve 665'ten sonra Hazarlar'ca yıkıldı. Onogur halkı bu devletin çekirdeği olarak değerlendirilir; bu özdeşlik kesin değildir.", "kaynak": "TDV İslâm Ansiklopedisi, «Hazarlar» md., https://islamansiklopedisi.org.tr/hazarlar: «Bu dönemde Karadeniz’in kuzeyinde Hazarlar’dan başka bir de Büyük Bulgar (Magna Bulgaria) Türk Devleti kuruldu (635).» | TDV «İdil Bulgar Hanlığı» md. «Patria Onoguria (On-Ogur yurdu)» adını anar (atıf; ayrıntı açılmadı) · TDV İslâm Ansiklopedisi, «Hazarlar» md., https://islamansiklopedisi.org.tr/hazarlar: «Büyük Bulgar (Magna Bulgaria) Türk Devleti kuruldu (635).»", "gun": "635", "kesinlik": "yil", "ic_not": "Onogur→Büyük Bulgaristan özdeşliği BEYANLI ÇIKARIMDIR (TDV açıkça söylemez); Onogur künyesi t=0635 buna bağlıdır. Atlasta `buyuk-bulgaristan` 0635-0680 var; Onogur MÜKERRER olabilir — birleştirme önerisi RAPOR’da.", "ic_not_ikiz": "İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «TDV’ye göre Batı Göktürk devleti yıkılınca Hazarlar 630’da bağımsızlıklarını ilân etti; Karadeniz’in kuzeyinde Hazarlar’dan başka bir de Büyük Bulgar (Magna Bulgaria) Türk devleti 635’te kuruldu ve 665’ten sonra Hazarlar’ca yıkıldı. Onogur halkı bu devletin çekirdeği olarak değerlendirilir ama TDV bu özdeşliği açıkça söylemez.» ‖ «Büyük Bulgar devleti kuruldu; Onogur birliği ona dönüştü (yaklaşık bilgi)» (m-020555, devletler.js, 0635-01-01) notu: Büyük Bulgar devleti kuruldu; Onogur birliği ona dönüştü (beyanlı)" },
  { "kimlik":"m-002078","toprak":false,  "odak_yer":["Gaochang"], 
   "t": "0632-01-01",
   "b": "Yanqi kralı Tuqizhi Tang’a elçi gönderdi, yol açılmasını istedi; Gaochang Yanqi’yi yağmaladı",
@@ -15530,26 +15240,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "12. yüzyıl (ya da ≥2 yüzyıl öncesi; yüzyılın ilk yılı yazıldı)",
   "kesinlik": "yuzyil",
   "ic_not": "'by the twelfth century' üst sınırdır (en geç); kaynak daha erken tarihi (en az iki yüzyıl önce = ~10. yy) de anar. Künye f=1100 yüzyıl hassasiyetinde en temkinli değerdir; erken tarihler için çelişki beyanı. Kaynak bir bölgesel ansiklopedidir (yardımcı); birincil kazı yayını: Adam King, Etowah: The Political History of a Chiefdom Capital (2003) — atıf; açılmadı."
- },
- { "kimlik":"m-005350","toprak":false,  "odak_yer":["Moundville"], 
-  "t": "1120-01-01",
-  "b": "Moundville yaklaşık 1120'de kuruldu; üç yüzyıldan uzun iskân",
-  "tur": "kurulus",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Moundville",
-  "taraflar": [
-   "moundville"
-  ],
-  "d": "Alabama'daki Moundville, Black Warrior Nehri kıyısında yaklaşık 1120'de kuruldu; Mississippi kültürünün gelişen bir tören ve siyasi merkeziydi, üç yüzyıldan uzun iskân edildi ve 16. yüzyıl başına kadar terk edilmişti.",
-  "kaynak": "«Moundville», Alabama Legacy Moments, Alabama Public Television, Haziran 2017 (alabamalegacy.org/moundville; sayfa okundu): \"Founded around 1120, Moundville was located on the banks of the Black Warrior River 14 miles south of present day Tuscaloosa.\" | «Moundville», Alabama Legacy Moments, Alabama Public Television, Haziran 2017 (alabamalegacy.org/moundville; sayfa okundu): \"the site was occupied for more than three centuries but was abandoned by the early sixteenth century.\"",
-  "gun": "yaklaşık 1120",
-  "kesinlik": "onyil",
-  "ic_not": "Atlas künyesi t=1450 ('merkez boşaldı'); bu kaynak 'terk 16. yüzyıl başına kadar' der (alt/üst sınır farkı, çelişki değil: 1450 höyük faaliyetinin sonu, tam terk daha geç olabilir). Kaynak halk yayını (Alabama Public Television); birincil: Steponaitis, Ceramics, Chronology and Community Patterns (1983) — atıf; açılmadı."
  },
  { "kimlik":"m-004550","toprak":false,  "odak_yer":["Cahokia"], 
   "t": "1050-01-01",

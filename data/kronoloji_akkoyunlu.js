@@ -163,11 +163,6 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"Karayülük Osman Bey, Çekim'i Âmid (Diyarbakır) önünde mağlûp etti. Âmid, Akkoyunlu'nun bu tarihten sonra bir asır boyunca merkezi olacak şehirdir.", ic_not_d:"künye de başkenti 'Diyarbekir → Tebriz' diye kaydeder.",
   kaynak:"akkoyunlular" },
 
-{ kimlik:"m-009215","toprak":true,  t:"1409-01-01", b:"Mardin kuşatıldı, Artuklu hânedanı sona erdi", gun:"H. 813 / 1409", ic_not_gun:"H. 813 / 1409 — yıl hassasiyeti · TDV `akkoyunlular`, `karakoyunlular`, `uzun-hasan` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","kusatma","karakoyunlu","konu-askeri","konu-hanedan"],
-  yer_id:"Mardin",
-  d:"813 (1409) yılında Mardin kuşatıldı ve şehirdeki Artuklu hânedanı sona erdi; bölgedeki üstünlük Kara Yûsuf'un elindeki Karakoyunlu'ya geçti. Üç asırlık bir hanedanın tasfiyesi, Doğu Anadolu'da artık yalnız Türkmen konfederasyonlarının hüküm süreceğini ilân etti.",
-  kaynak:"akkoyunlular · karakoyunlular" },
 
 { kimlik:"m-009258","toprak":false,  odak_yer:["Ergani"], t:"1412-01-01", b:"Ergani yakınında Kara Yûsuf'a yenilgi", gun:"1412", ic_not_gun:"1412 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","savas","karakoyunlu","konu-askeri"],
@@ -295,11 +290,6 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"869 (1465) yılında Harput, Dulkadıroğulları'ndan fethedildi. Fırat'ın yukarı havzasındaki bu kazanç, Akkoyunlu'nun batı sınırını Osmanlı nüfuz sahasının kıyısına taşıdı.",
   kaynak:"akkoyunlular · uzun-hasan" },
 
-{ kimlik:"m-009904", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] cihan-sah; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı","toprak":true,  yer_kon:[39.1,40.4], ic_not_odak:"ODAK-3112: Bingöl baskını · konum: atlasın m-009902 maddesi", t:"1467-11-10", b:"Bingöl baskını — Cihan Şah öldürüldü, Karakoyunlu çöktü", tur:"savas",
-  onem:5, dunya:2, kapsam:"dis", etiket:["askeri","savas","karakoyunlu","donum-noktasi","toprak","konu-askeri","konu-siyasi","konu-kisiler"],
-  yer_id:"",
-  d:"12 Rebîülâhir 872 (10 Kasım 1467) günü Uzun Hasan, Karakoyunlu hükümdarı Cihan Şah'ı Bingöl civarında bir şafak baskınıyla öldürdü; altı bin asker, Cihan Şah'ın iki oğlu (Muhammedî ve Yûsuf) ile bütün emîrleri esir alındı. Bir asırdır Akkoyunlu'nun önünü kesen rakip hanedan bu tek gecede tasfiye edildi ve Azerbaycan, Irak ve İran'ın kapıları açıldı.", ic_not_d:"⚠️ Bingöl'ün atlas kaydı YOKTUR. `dunya:2` var olan kayıttan DEVRALINDI.",
-  kaynak:"TDV `uzun-hasan`: \"Cihan Şah kaçmaya çalışırken öldürüldü. … (12 Rebîülâhir 872 / 10 Kasım 1467). Bu zafer bir devletin çöküşü, diğer bir devletin doğuşu anlamına geliyordu.\" · karakoyunlular · cihan-sah", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı) | daha önce künyede 1467-01-01 yazılıydı, kaynaksızdı" },
 
 // ───────────────────────── UZUN HASAN · İMPARATORLUK (1468-1478)
 

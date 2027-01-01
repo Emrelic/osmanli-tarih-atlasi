@@ -195,20 +195,6 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Susa"
   ]
  },
- { kimlik:"m-000639", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Veii noktalarında sahiplik Etrüsk Şehir Devletleri (Oniki Şehir Birliği)'dan Roma Cumhuriyeti'ya geçer.» · «Kaynak geçiş bilgisi: Livy 5.22 (Roberts, Perseus 1999.02.0026): Veii'den tüm insani mal taşındıktan sonra Juno heykeli Roma'ya götürüldü; şehir alındı. MÖ yılı Livy'de yok (konsül/diktatör Camillus yılı Fasti ile eşleşir).»","toprak":true,  onem:4, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-0395-01-01",
-  "k": "diger",
-  "b": "Veii: Etrüsk Şehir Devletleri (Oniki Şehir Birliği) → Roma Cumhuriyeti",
-  "gun": "MÖ 396",
-  "yer": "Veii",
-  "d": "Veii: Etrüsk Şehir Devletleri (Oniki Şehir Birliği) dönemi sona erdi, Roma Cumhuriyeti dönemi başladı.",
-  "kaynak": "Livy 5.22 (Roberts, Perseus 1999.02.0026): Veii'den tüm insani mal taşındıktan sonra Juno heykeli Roma'ya götürüldü; şehir alındı. MÖ yılı Livy'de yok (konsül/diktatör Camillus yılı Fasti ile eşleşir).",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Veii"
-  ]
- },
  { kimlik:"m-000630", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Memphis (Men-nefer / Mit Rahina) noktalarında sahiplik Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği)'dan sahipsiz aralık'ya geçer.» · «Kaynak geçiş bilgisi: Pelusium savasi 525; Kambises ayin sonunda Misir kralı ilan edildi; 1. Pers hakimiyeti ~402'de bitti; \"Egypt was governed from Memphis by a satrap\" [Bresciani, Iranica Egypt i; Dandamayev, Iranica Cambyses]» | DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönemi sona erdi; sonraki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", ic_not_b_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «→ sahipsiz aralık» | DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) → belirsiz dönem»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", toprak:true, onem:3, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", bolge:1, t:"-0403-01-01", k:"diger", b:"Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönemi sona erdi", gun:"MÖ 404", yer:"Memphis (Men-nefer / Mit Rahina)", d:"Mısır'daki birinci Pers hâkimiyeti yaklaşık MÖ 402'de sona erdi. Pers döneminde ülkeyi Memphis'te oturan bir satrap yönetiyordu.", kaynak:"Pelusium savasi 525; Kambises ayin sonunda Misir kralı ilan edildi; 1. Pers hakimiyeti ~402'de bitti; \"Egypt was governed from Memphis by a satrap\" [Bresciani, Iranica Egypt i; Dandamayev, Iranica Cambyses] · Livius.org (J. Lendering), «Amyrtaeus» https://www.livius.org/articles/person/amyrtaeus/ — «an Egyptian insurrection that started in 404»", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Memphis"], taraflar:["osmanli", "ahamenis-misir", "misir-28-30-hanedan"], ic_not_ikiz:"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Misir Pers egemenliginden cikti; 27. Hanedan sona erdi (MO 404)» (m-019450, devletler.js, -0403-01-01) kaynak sayılmayan atıf: https://www.worldhistory.org/Late_Period_of_Ancient_Egypt/" },
  { kimlik:"m-000480", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ekbatana, Hemedan noktalarında sahiplik sahipsiz aralık'dan Medya (Med) Krallığı'ya geçer.» · «Kaynak geçiş bilgisi: Herodotos geleneği: Ekbatana Med başkenti olarak 8. yy sonlarında Deiokes'çe seçilir (Iranica: daha eski iskân için tarihsel/arkeolojik kanıt yok) | Kaynak: Brown, S. C., \"Ecbatana\", Encyclopaedia Iranica VIII/1, 1997 (rev. 2011) | https://web.archive.org/web/2025/https://www.iranicaonline.org/articles/ecbatana | «Ecbatana was chosen as the Median capital in the late 8th century B.C.E. by Deioces»» | DOGUASYA4-0101 düzeltme: önceki metin «Ekbatana, Hemedan: Medya (Med) Krallığı dönemi başladı; önceki yönetim kaynaklarda belirsizdir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «sahipsiz aralık →» | DOGUASYA4-0101 düzeltme: önceki metin «Ekbatana, Hemedan: belirsiz dönem → Medya (Med) Krallığı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0677-01-01",
@@ -1318,20 +1304,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Ebla"
   ]
  },
- { kimlik:"m-000152", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye __BOSLUK__ — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Kerma, Kerma (Kerma / Doukki Gel): sahipsiz aralık dönemi başlar»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır» | DOGUASYA4-0101 düzeltme: önceki metin «Kerma, Kerma (Kerma / Doukki Gel): sahipsiz aralık başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-2449-01-01",
-  "k": "diger",
-  "b": "Kerma: Erken Kerma dönemi başladı",
-  "gun": "MÖ 2450",
-  "yer": "Kerma / Kerma (Kerma / Doukki Gel)",
-  "d": "Kerma'da Erken Kerma dönemi yaklaşık MÖ 2450'de başlar; şehrin kuruluşu da bu döneme verilir.",
-  "kaynak": "Atlasın yerleşim kayıtları; maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Kerma"
-  ]
- },
+ { kimlik:"m-000152", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye __BOSLUK__ — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", ic_not_b_da4:"DOGUASYA4-0101 düzeltme: önceki metin «Kerma, Kerma (Kerma / Doukki Gel): sahipsiz aralık dönemi başlar»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır» | DOGUASYA4-0101 düzeltme: önceki metin «Kerma, Kerma (Kerma / Doukki Gel): sahipsiz aralık başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", toprak:true, onem:1, dunya:1, bolge_onem:1, puan_s:"v2", kapsam:"dis", bolge:1, t:"-2449-01-01", k:"diger", b:"Kerma: Erken Kerma dönemi başladı", gun:"MÖ 2450", yer:"Kerma / Kerma (Kerma / Doukki Gel)", d:"Kerma'da Erken Kerma dönemi yaklaşık MÖ 2450'de başlar; şehrin kuruluşu da bu döneme verilir. Bunu Orta Kerma (yaklaşık 2050-1750) ve Klasik Kerma (yaklaşık 1750-1480) evreleri izledi.", kaynak:"Atlasın yerleşim kayıtları; maddeye özel kaynak yazılmadı · Kerma arkeoloji misyonu (Ch. Bonnet, Cenevre Üniv.), 'History' — https://kerma.ch/en/history/: 'Early Kerma (circa 2450-2050 B.C.), Middle Kerma (circa 2050-1750 B.C.) and Classic Kerma (circa 1750-1480 B.C.)'; Mısır işgali 1480-1080", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Kerma"], taraflar:["osmanli", "kerma-erken"], ic_not_ikiz:"İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. «Erken ve Orta Kerma Krallığı: başlangıç (Early Kerma (circa 2450-2050 B.C.), Middle Kerma (circa 2050-1750 B.C.) and Classic Kerma (circa 1750-1480 B.C.) (kerma.ch))» (m-018972, devletler.js, -2449-01-01) notu: [01.01.2027: kaynak alanından taşınan çalışma notu] Kerma arkeoloji misyonu (Ch. Bonnet, Cenevre Üniv.), 'History' — https://kerma.ch/en/history/ (okundu, curl): 'Early Kerma (circa 2450-2050 B.C.), Middle Kerma (circa 2050-1750 B.C.) and Classic Kerma (circa 1750-1480 B.C.)'; Mısır işgali 1480-1080" },
  { kimlik:"m-000150", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye sumer-lagas-1 — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2474-01-01",
   "k": "diger",

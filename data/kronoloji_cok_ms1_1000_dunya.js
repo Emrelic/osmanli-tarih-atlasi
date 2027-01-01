@@ -57,11 +57,6 @@ window.KRONOLOJI_COK_MS1_1000_DUNYA = [
   kaynak:"TDV: ibn-fadlan — 'Sevsen er-Ressî başkanlığındaki heyet 11 Safer 309 (21 Haziran 921)' tarihinde Bağdat'tan ayrıldı",
   gun:"21 Haziran 921 — TDV mîlâdî gün verir (11 Safer 309)" },
 
-{ kimlik:"m-003485","toprak":false,  t:"0922-05-12", yer_id:"Bulgar (Bolgar)", b:"Muktedir'in heyeti Bulgar hanının ordugâhına ulaştı; İdil Bulgarları'nda İslâm resmîleşti", tur:"siyaset", onem:3, dunya:1, kapsam:"ic",
-  etiket:["din","diplomasi","konu-siyasi"], yer:"Bulgar (Orta İdil)", taraflar:["idil-bulgar","abbasi"],
-  d:"Heyet 12 Muharrem 310'da (12 Mayıs 922) Bulgar hanının ordugâhına vardı; Almış Han'a halifenin mesajı ve hediyeleri sunuldu. TDV, bu elçiliğin İslâm'ın yayılmasına 'daha belirgin bir resmîlik' kazandırdığını belirtir. İbn Fadlân'ın seyahatnamesi Türk, Slav ve İskandinav halkları için temel kaynaktır.",
-  kaynak:"TDV: ibn-fadlan — '12 Muharrem 310 (12 Mayıs 922)' tarihinde Bulgar hanının ordugâhına ulaştı; TDV: bulgar — 'Halife Muktedir-Billâh da 922’de Bulgar ülkesine bir elçilik heyeti yolladı'; TDV: cuvaslar — '922 yılında'",
-  gun:"12 Mayıs 922 — TDV mîlâdî gün verir (12 Muharrem 310)" },
 
 // ── KİEV RUSU (ek maddeler; mevcut 882-988 maddeleri tekrarlanmadı) ─
 { kimlik:"m-003175","toprak":false,  t:"0879-01-01", yer_id:"Novgorod", b:"Rurik öldü; hanedan Kiev Rus'unun kurucusu sayılır", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",

@@ -269,10 +269,6 @@ window.KRONOLOJI_PORTEKIZ = [
   kaynak:"TDV `piri-reis`: \"954'te (1547) Hint kaptanlığına tayin edildi… Aden'in geri alınması 12 Rebîülevvel 956'da (12 Şubat 1549) gerçekleşti\" · gün düzeltildi: 1 Kasım 1547 için dayanak yok; TDV `piri-reis` Süveyş'ten hareketi 29 Ekim 1547, Aden'i 12 Şubat 1549 verir" },
 
 
-{ kimlik:"m-011168","toprak":false,  t:"1549-08-15", b:"Francis Xavier, Japonya'da ilk Hıristiyan misyonunu başlattı", tur:"din", onem:3, dunya:2, kapsam:"dis", yer_id:"Kagoşima",
-  etiket:["din","kultur","konu-din","konu-kultur"],
-  d:"Goa merkezli Cizvit misyoner Francis Xavier, Kagoşima limanına ulaşarak Japonya'daki ilk sistemli Hıristiyan misyonunu başlattı. Portekiz padroado sistemi altında yürütülen bu misyon, Portekiz ticaret ağının dinî ve kültürel bir uzantısı olarak Asya'nın en uzak ucuna kadar taştı.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Francis Xavier'in Kagoşima'ya varışı, 15 Ağustos 1549); TDV bu taneciği kapsamıyor" },
 
 { kimlik:"m-011210","toprak":false,  t:"1552-01-01", gun:"1552 sonbaharı — TDV: Mayıs 1552'de Süveyş'ten hareket, 10 Ekim 1552'den sonra Hürmüz üzerine yürüdü; kuşatma günü verilmez", b:"Pîrî Reis'in Hürmüz kuşatması — Portekiz kaleyi savundu", tur:"kusatma", onem:3, dunya:2, kapsam:"dis", yer_id:"Hürmüz Adası",
   etiket:["askeri","konu-askeri"],

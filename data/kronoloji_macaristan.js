@@ -446,11 +446,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Bethlen'in ölümüyle Erdel'in 'altın çağı' sona erdi; ardılı I. Rákóczi György döneminde prenslik bir süre daha istikrarını korusa da, torunu II. Rákóczi György'nin 1657'deki talihsiz Lehistan seferi Erdel'in çöküşünü başlatacaktı.",
   kaynak:"akademik: Kontler (2002), s. 159-160" },
 
-{ kimlik:"m-012585","toprak":false,  t:"1657-01-01", devlet:"erdel", b:"II. Rákóczi György'nin talihsiz Lehistan seferi", tur:"savas", onem:4, dunya:2, kapsam:"dis",
-  etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
-  yer_id:"", odak_yer:["Varşova"],
-  d:"Osmanlı'nın açık izni olmadan İsveç ile birlikte Lehistan'a giren Rákóczi'nin ordusu Tatar kuvvetlerince imha edildi; felaket, Osmanlı'nın Erdel üzerindeki denetimini sertleştirmesine ve prensliğin bir daha toparlanamayacağı bir çöküş sürecine yol açtı.",
-  kaynak:"akademik: Kontler (2002), s. 160-161", kapsam_genis:true },
 
 { kimlik:"m-012628","toprak":true,  t:"1660-08-27", devlet:"erdel", b:"Nagyvárad'ın Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -483,11 +478,6 @@ window.KRONOLOJI_MACARISTAN = [
   kaynak:"TDV `tokoli-imre` (sayfa okundu): \"15 Ekim 1685'te Serdar Melek İbrâhim Paşa'nın emriyle Varad Beylerbeyi Ahmed Paşa kendisine yardım için gelen İmre Tököli'yi yakalattı\" · \"2 Ocak 1686'da Belgrad'da serbest bırakıldığında Orta Macar Krallığı artık ortadan kalkmıştı\" · akademik: Kontler (2002), s. 166 · Düzeltme: başlık 15 Ekim'i Kassa'nın kaybına bağlıyordu; TDV o günü tutuklanmaya veriyor, Kassa'nın teslim günü bulunamadı" },
 
 
-{ kimlik:"m-012898","toprak":false,  t:"1687-08-12", devlet:"macaristan-habsburg", b:"İkinci Mohaç (Harsány) zaferi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","konu-askeri"],
-  yer_id:"Mohaç",
-  d:"Habsburg-Kutsal İttifak ordusu, Osmanlı kuvvetlerini 1526'daki bozgun alanına yakın bir yerde yenerek Macaristan'ın büyük bölümünün kurtarılış sürecini hızlandırdı; zafer sembolik olarak 'Mohaç'ın intikamı' diye anıldı.",
-  kaynak:"akademik: Kontler (2002), s. 166-167" },
 
 { kimlik:"m-012908","toprak":false,  t:"1687-12-09", devlet:"macaristan-habsburg", b:"Pressburg Diyeti — Macar tacının Habsburg hanedanında kalıtsallaşması", tur:"reform", onem:5, dunya:1, kapsam:"ic",
   etiket:["reform","kanun","kriz","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],

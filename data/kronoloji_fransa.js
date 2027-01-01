@@ -790,10 +790,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Sedan bozgunu haberi üzerine Paris'te toplanan kalabalık, Meclis binasını basıp Cumhuriyet'i ilan etti; savaş sürerken kurulan geçici hükümet, işgal ve kuşatma altında görev üstlendi.", ic_not_d:"`data/devletler.js`teki 1870-09-04 kaydı bu dosyada TDV ve akademik kaynakla doğrulanarak korundu.",
   kaynak:"TDV İslâm Ansiklopedisi, «fransa» (islamansiklopedisi.org.tr/fransa): Paris'te cumhuriyet yeniden ilân edildi (4 Eylül 1870)" },
 
-{ kimlik:"m-015971", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Otto, prince von Bismarck» https://www.larousse.fr/encyclopedie/personnage/Otto_prince_von_Bismarck/108960 — «L'acte de fondation de l'Empire est signé le 18 janvier 1871, à Versailles» ; standart ders kitabı bilgisi — dunya:5, Avrupa'nın yeni büyük gücünün doğuşu olması nedeniyle","toprak":true,  t:"1871-01-18", b:"Alman İmparatorluğu'nun Versay'da ilanı", tur:"kurulus", onem:4, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["diplomasi","siyaset","hanedan","konu-siyasi","konu-diplomasi","konu-hanedan"],
-  d:"Alman prensleri, hâlâ kuşatma altındaki Fransa'nın Versay Sarayı Aynalar Salonu'nda toplanıp Prusya Kralı I. Wilhelm'i Alman İmparatoru ilan etti; seçilen yer, Fransa'ya bilinçli bir aşağılama olarak okundu. Alman birliğinin bu şekilde ilanı, Avrupa güç dengesinde bir asrı aşkın sürecek yeni bir merkezin doğuşuydu.",
-  kaynak:"Larousse, Encyclopédie, «Otto, prince von Bismarck» https://www.larousse.fr/encyclopedie/personnage/Otto_prince_von_Bismarck/108960 — «L'acte de fondation de l'Empire est signé le 18 janvier 1871, à Versailles»", yer_kon:[48.805,2.12] },
 
 { kimlik:"m-015980", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «la Commune» https://www.larousse.fr/encyclopedie/divers/la_Commune/114248 — «la Commune (18 mars-27 mai 1871) ... après l'insurrection du 18 mars 1871» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1871-03-18", b:"Paris Komünü'nün ilanı", tur:"isyan", onem:4, dunya:3, kapsam:"ic", yer_id:"Paris",
   etiket:["isyan","kriz","sosyal","konu-siyasi","konu-isyan","konu-sosyal"],
@@ -877,10 +873,6 @@ window.KRONOLOJI_FRANSA = [
 
 
 
-{ kimlik:"m-017127", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] dunya:5, Ortadoğu sınırlarının kalıcı belirleyicisi olması nedeniyle","toprak":true,  t:"1916-05-16", b:"Sykes-Picot Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", 
-  etiket:["antlasma","diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Fransız diplomat François Georges-Picot ile İngiliz Mark Sykes arasında gizlice müzakere edilen antlaşma, Osmanlı'nın Arap topraklarını Fransız ve İngiliz nüfuz bölgelerine bölüştürdü. TDV maddesinde de kaydedilen bu gizli paylaşım, Ortadoğu'nun yüzyıl sonrasına kadar sürecek sınırlarının en tartışmalı temelini attı.",
-  kaynak:"TDV `fransa` maddesi (canlı) — 16 Mayıs 1916: Sykes-Picot Antlaşması", yer_id:"Londra" },
 
 { kimlik:"m-017161", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Imperial War Museums (iwm.org.uk), «Voices of the First World War: Tanks on the Somme» https://www.iwm.org.uk/history/voices-of-the-first-world-war-tanks-on-the-somme — «Tanks were used for the first time on the Somme ... on 15 September 1916» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1916-09-15", b:"İlk tank saldırısı — Somme Muharebesi'nde", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","bilim","konu-askeri","konu-bilim"],
@@ -897,10 +889,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa, İngiltere ve İtalya arasında imzalanan gizli antlaşma, Sykes-Picot düzenlemesine İtalya'nın Anadolu'daki pay taleplerini de eklemeyi öngördü; TDV maddesi bunu doğrudan Osmanlı topraklarının paylaşım zincirinin bir halkası olarak kaydeder. Antlaşma, savaş sonrası İtalya'nın Anadolu'ya asker çıkarmasının (1919) hukukî dayanaklarından biriydi.",
   kaynak:"TDV `fransa` maddesi (canlı) — 17 Nisan 1917: Saint Jean de Maurienne Antlaşması", yer_kon:[45.276,6.349] },
 
-{ kimlik:"m-017380","toprak":false,  t:"1918-11-11", b:"Compiègne Ateşkesi — I. Dünya Savaşı'nın Batı Cephesi'nde sona ermesi", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","askeri","diplomasi","konu-askeri","konu-diplomasi"],
-  d:"Almanya, Compiègne ormanında bir tren vagonunda imzalanan ateşkesle silah bırakmayı kabul etti; dört yıllık, Fransız topraklarının büyük bölümünü harabeye çeviren savaş sona erdi. TDV maddesindeki 30 Ekim 1918 Mondros Mütarekesi ile aynı haftaya denk gelen bu tarih, Osmanlı ve Almanya cephelerinin aynı anda çöktüğü küresel dönüm noktasıdır.",
-  kaynak:"standart ders kitabı bilgisi · Habsburg kronolojisiyle birebir aynı (Cihan Harbi'nin sonu) (bu madde için kaynak doğrudan görülmedi)", yer_kon:[49.417,2.826], ic_not:"16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: Okundu: 'The present armistice was signed on the 11th day of November, 1918, at 5 o'clock a.m. (French time)'; ateşkes 6 saat sonra (11:00) yürürlükte. Atlas günü (1918-11-11) ile uyumlu. Tek okunmuş kaynak; çift teyit yok. | [01.01.2027: kaynak alanından taşınan çalışma notu] standart ders kitabı bilgisi ¦ dunya:5 — Habsburg kronolojisiyle birebir aynı (Cihan Harbi'nin sonu)" },
 
 { kimlik:"m-017469", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «traité de Versailles» https://www.larousse.fr/encyclopedie/divers/trait%C3%A9_de_Versailles/148669 — «traité de Versailles (28 juin 1919)» ; standart ders kitabı bilgisi — dunya:5, sonraki yirmi yılın dünya düzenini belirlemesi nedeniyle","toprak":true,  t:"1919-06-28", b:"Versay Antlaşması'nın imzalanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],

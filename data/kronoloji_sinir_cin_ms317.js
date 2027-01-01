@@ -430,33 +430,6 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙巳 → Jülyen 0621-11-10 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0621-11-13; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-002365", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 16 Ekim 690 (Jülyen; ganzhi 壬午). Changsha, Fuzhou, Chang'an (Xi'an): Tang Hanedanı → Wu Zhou (Wu Zetian). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
-  "t": "0690-10-16",
-  "devlet": "wu-zhou",
-  "taraflar": [
-   "tang",
-   "wu-zhou"
-  ],
-  "b": "Hanedan/rejim değişimi — Changsha, Fuzhou, Chang'an (Xi'an): Tang Hanedanı → Wu Zhou (Wu Zetian)",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 2,
-  "kapsam": "dis",
-  "yer": "Changsha, Fuzhou, Chang'an (Xi'an)",
-  "yer_id": "Changsha",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "d": "Changsha, Fuzhou, Chang'an (Xi'an): Tang Hanedanı → Wu Zhou (Wu Zetian).",
-  "kaynak": "Jiu Tang Shu 1 (Gaozu ji), zh.wikisource.org/wiki/舊唐書/卷1 ; Jiu Tang Shu 6 (Wu Zetian ji), zh.wikisource.org/wiki/舊唐書/卷6 ; Jiu Tang Shu 6 (Wu Zetian ji), zh.wikisource.org/wiki/舊唐書/卷6 ; Jiu Tang Shu 7 (Zhongzong ji), zh.wikisource.org/wiki/舊唐書/卷7 ; Jiu Tang Shu 40 (Dili zhi) https://zh.wikisource.org/wiki/舊唐書/卷40 ; Xin Tang Shu 41 https://zh.wikisource.org/wiki/新唐書/卷041 ; Jiu Tang Shu 6 (Wu hou) ; Jiu Tang Shu 6 ; Jiu Tang Shu 7 (Zhong zong) https://zh.wikisource.org/wiki/舊唐書/卷7 ; Jiu Tang shu 1 · Jiu Tang shu 6 (舊唐書/卷6) ; Jiu Tang shu 6 · Jiu Tang shu 7 (舊唐書/卷7) (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"16 Ekim 690 (Jülyen; ganzhi 壬午)", "gun": "16 Ekim 690 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 壬午 → Jülyen 0690-10-16 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0690-10-19; 1582 öncesi gün Jülyen kalır"
- },
  { "kimlik":"m-002414", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 3 Mart 705 (Jülyen; ganzhi 甲寅). Changsha, Fuzhou, Chang'an (Xi'an): Wu Zhou (Wu Zetian) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0705-03-03",
   "devlet": "tang",

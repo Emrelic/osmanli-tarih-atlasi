@@ -129,7 +129,7 @@ window.EKOKUMA_GENEL_G6_1214 = [
 
 { id:"tartisma-idil-bulgarlari-922-islam-resmilesti-mi-yoksa-onceden-mi", tur:"tartisma",
   baslik:"İdil Bulgarları İslâm'ı 922'de mi seçti? İbn Fadlân'dan önce de müezzin ve sikke vardı",
-  olay:["0922-05-12|İbn Fadlân heyeti İdil Bulgar hanının karargâhına ulaşır"],
+  olay:["0922-05-12|Abbâsî elçi heyeti İdil Bulgar hanının karargâhına ulaştı; Almış Han İslâmiyet'i kabul etti"],
   kisa:"Almış'ın 922'deki «resmî» İslâm kabulü anlatılır, ama iki Türkçe makale Bulgar toplumunda İslâm'ın ve hanlık makamının buna daha önce yaklaştığını gösteren işaretler (903-909 sikkeleri, İbn Rusteh, İbn Fadlân'ın gördüğü müezzin ve Müslüman Berencerler) sayar.",
   metin:"Üren'e göre İbn Fadlân'ın İdil ülkesine varışı 12 Muharrem 310'a (12 Mayıs 922) denk gelir; Mes'ûdî (943) Bulgar hükümdarının Muktedir zamanında, 310'dan sonra gördüğü bir rüya üzerine Müslüman olduğunu yazar ama Tuna ve İdil Bulgarlarını karıştırdığı için «tartışmalı kayıtlar sunar». Akıncı, Bulgar yurdunda 903-909'a tarihlenen, Halife el-Muktefî adına Almuş zamanında basılmış paraların, İbn Rusteh'in (903) cami ve medrese haberlerinin ve İbn Fadlân'ın 922'de ezan okuyan müezzin ile beş bin kişilik Müslüman Berencer halkıyla karşılaşmasının İslâm'ın 922'den önce var olduğunu gösterdiğini yazar; ona göre başlangıç büyük ihtimalle Bulgarların önceki yurdunda (Aşağı İdil-Don-Azak) olmuştu. Üren de İbn Fadlân'ın anlatısının hanlık makamının benimsemesini «biraz daha erken» bir tarihe çektiğini yazar.",
   kesinlik:"tartismali",
