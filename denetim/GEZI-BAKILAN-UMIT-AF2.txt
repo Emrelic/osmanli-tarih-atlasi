@@ -16,3 +16,11 @@ angola-gecis-hukumeti	1975-11-11#1	2027-01-01
 angola-unita-fnla	1975-11-23#1	2027-01-01
 angola-unita-fnla	1976-02-11#1	2027-01-01
 anjuan-devleti	1997-08-03#1	2027-01-01
+orta-afrika-cumhuriyeti	1960-08-13#1	2027-01-01
+orta-afrika-imparatorlugu	1976-12-04#1	2027-01-01
+orta-afrika-imparatorlugu	1977-12-04#1	2027-01-01
+orta-afrika-imparatorlugu	1979-04-19#1	2027-01-01
+orta-afrika-imparatorlugu	1979-09-20#1	2027-01-01
+ovambo	1917-02-06#1	2027-01-01
+puntland	1998-08-01#1	2027-01-01
+puntland	2001-06-30#1	2027-01-01
