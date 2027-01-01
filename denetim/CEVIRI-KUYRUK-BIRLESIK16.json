@@ -1,8 +1,8 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1607,
-  "silinen": 754,
+  "madde": 1630,
+  "silinen": 755,
   "kunye": 73
  },
  "maddeler": [
@@ -621,25 +621,30 @@
   {
    "kimlik": "m-008151",
    "dosya": "data/kronoloji_bizans.js",
-   "t": "1328-01-01",
+   "t": "1328-05-24",
    "alanlar": [
     "gun"
    ],
    "dal": [
     "BALKAN-DOGU-0101"
    ],
-   "gun": "Mayıs 1328"
+   "eski_t": "1328-01-01",
+   "gun": "24 Mayıs 1328"
   },
   {
    "kimlik": "m-008180",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1330-01-01",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "BORC-0101C"
    ],
+   "eski_b": "Velbujd'un ardından İştip ve Köprülü (Veles) Bizans'tan Sırp Krallığı'na geçti",
+   "b": "Sırp Krallığı Bizans'tan İştip'i, Velbujd'un ardından da Köprülü'yü (Veles) aldı",
    "d": "Stefan Deçanski 1330'da Bizans'ın elindeki İştip'i ve Köprülü'yü (Veles) Sırp devletine kattı. Köprülü'nün alınışı 28 Temmuz 1330'daki Velbujd Savaşı'nın ardından gerçekleşti."
   },
   {
@@ -760,13 +765,14 @@
   {
    "kimlik": "m-008372",
    "dosya": "data/kronoloji_bizans.js",
-   "t": "1346-01-01",
+   "t": "1346-04-01",
    "alanlar": [
     "gun"
    ],
    "dal": [
     "BALKAN-DOGU-0101"
    ],
+   "eski_t": "1346-01-01",
    "gun": "Nisan 1346"
   },
   {
@@ -842,6 +848,18 @@
     "BIRLESIK16"
    ],
    "eski_t": "1348-06-01"
+  },
+  {
+   "kimlik": "m-008466",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1351-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "d": "U Thong (I. Ramathibodi), Chao Phraya, Lop Buri ve Pa Sak nehirlerinin birleştiği adada Ayutthaya'yı başkent yaparak yeni bir Tay krallığı kurdu. Coedès'e göre bu hükümdar Syam (Sukhothai) ile Lavo'yu (Lopburi) birleştirdi. Saray kültürünü Angkor örneğine göre biçimlendiren bu devlet, zamanla Sukhothai'yi, kuzeydeki Lan Na'yı ve Tenasserim kıyılarını nüfuzu altına aldı. Kuruluş için 1350 yılı da verilir; kroniğin verdiği gün ise 4 Mart 1351'e denk gelir."
   },
   {
    "kimlik": "m-008482",
@@ -1672,6 +1690,16 @@
    "gun": "Mart 1438"
   },
   {
+   "kimlik": "m-009588",
+   "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+   "t": "1442-02-01",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1442-01-01"
+  },
+  {
    "kimlik": "m-009602",
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1443-11-22",
@@ -1682,6 +1710,19 @@
     "LAB3-0101"
    ],
    "d": "Görlitzli Elisabeth'in mirasçı Burgonya Dükü III. Philippe'e (İyi Philip) devir anlaşmasının ardından Burgonya kuvvetleri Ağustos 1443'te Saksonya dükü Wilhelm'i destekleyen muhalefete karşı dükalığa girdi ve 22 Kasım 1443'te bir gece baskınıyla Lüksemburg şehrini aldı; Saksonyalı kale garnizonu kısa süre sonra teslim oldu ve Lüksemburg Dükalığı Burgonya Hollandası'na katıldı (1482'den itibaren Habsburg). Bu olayda ilgili yerleşimler: Lüksemburg, Arlon, Bastogne, Neufchâteau, Virton, Wiltz, Clervaux, St. Vith."
+  },
+  {
+   "kimlik": "m-009650",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1448-01-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_t": "1448-01-20",
+   "gun": "1448"
   },
   {
    "kimlik": "m-009670",
@@ -1726,9 +1767,10 @@
     "d"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "BORC-0101C"
    ],
-   "d": "Kazan Hanı Uluğ Muhammed'in isteğiyle Moskova Knezliği sınırları içinde, Oka ırmağı üzerinde oğlu Kāsım'ın başına getirildiği hanlık kuruldu; hanlar toprak ve vergi yetkisini korudu, dış işlerinde Moskova'ya tâbi oldu. Kuruluş yılı kimi kaynaklarda 1445, kimilerinde 1452-1456 arası olarak verilir."
+   "d": "Oka ırmağı üzerinde, Moskova Knezliği sınırları içinde kurulan hanlığın başına Uluğ Muhammed'in oğlu Kāsım getirildi; hanlar toprak ve vergi yetkisini korudu, dış işlerinde Moskova'ya tâbi oldu. Kuruluş yılı kimi kaynaklarda 1445, kimilerinde 1452-1456 arası olarak verilir."
   },
   {
    "kimlik": "m-009706",
@@ -2733,6 +2775,16 @@
    "d": "Lautaro'nun 1557'de ölümünden sonra direnişi sürdüren Caupolicán ihanetle yakalanıp 1558'de idam edildi. İspanyollar ardından Mapuçeleri Biobío Irmağı'nın güneyine itti."
   },
   {
+   "kimlik": "m-011342",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1558-07-19",
+   "alanlar": [],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_t": "1558-01-01"
+  },
+  {
    "kimlik": "m-011365",
    "dosya": "data/kronoloji_sinir_italya_1115b.js",
    "t": "1559-07-01",
@@ -3050,6 +3102,18 @@
    "b": "I. Râcasinha'nın ölümüyle Sitavaka Krallığı çöktü; Sitavaka (Avissawella) Portekizlilere geçti",
    "d": "I. Râcasinha 1593 başında, çekilirken ayağına batan bambu kıymığının açtığı yaradan öldü. Komutanı Manamperi Kotte Kralı Dharmapala'nın tarafına geçti; Portekizliler Sitavaka topraklarını ilhak etti. İç kesimdeki topraklar Kandy'ye kaldı.",
    "gun": "1593 başı"
+  },
+  {
+   "kimlik": "m-011860",
+   "dosya": "data/olaylar_cinhindi_1115b.js",
+   "t": "1594-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "d": "Naresuan Avut'ya'yı Birmanya baskısından kurtardıktan sonra 1593'te üç Siyam ordusu Kamboçya'ya girdi; Lovek Temmuz 1594'te alındı. Krallık ilhak edilmedi, binlerce esir Siyam'ın kuzey illerine yerleştirildi. 1587 tarihli bir yazıt Lovek'in 'düşüşünü' ansa da Siyam'ın şehri 1594'ten önce aldığına dair kanıt yoktur. Şehir yağmalandı ve krallık uzun süre Siyam'a bağımlı hale geldi; Kamboçya bundan sonra başkentini Oudong dolayına taşıdı. Kralın kardeşi Srei Suriyopor ve hanedanın öteki üyeleri Ayutthaya'ya rehin götürüldü."
   },
   {
    "kimlik": "m-011882",
@@ -3674,13 +3738,18 @@
   {
    "kimlik": "m-012838",
    "dosya": "data/kronoloji_lehistan.js",
-   "t": "1684-01-01",
+   "t": "1684-03-01",
    "alanlar": [
+    "b",
     "gun"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "BORC-0101C"
    ],
+   "eski_t": "1684-01-01",
+   "eski_b": "Kutsal İttifak'a katılım (Linz)",
+   "b": "Polonya Kutsal İttifak'a katıldı",
    "gun": "Mart 1684"
   },
   {
@@ -4852,6 +4921,16 @@
    "d": "Ligurya Senatosu 25 Mayıs 1805'te ilhakı onayladı; Napolyon 4 Haziran 1805'te kabul etti, Ligurya Cumhuriyeti sona erdi. Cenova ile kıyıdaki Savona, Finale Ligure ve La Spezia da Fransız toprağı oldu."
   },
   {
+   "kimlik": "m-014498",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1805-12-02",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1805-11-20"
+  },
+  {
    "kimlik": "m-014505",
    "dosya": "data/olaylar_napolyon_italya_1028.js",
    "t": "1805-12-26",
@@ -5615,6 +5694,16 @@
    "yer": "Quechualla, Huancavelica (Villa Rica de Oropesa), San José de Chiquitos, Cotagaita (Santiago de Cotagaita), La Centinela"
   },
   {
+   "kimlik": "m-015249",
+   "dosya": "data/kronoloji_cok_sirbistan.js",
+   "t": "1838-12-01",
+   "alanlar": [],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_t": "1838-01-01"
+  },
+  {
    "kimlik": "m-015272",
    "dosya": "data/olaylar_ek5.js",
    "t": "1839-01-19",
@@ -6338,6 +6427,16 @@
    "gun": "1876 (kaynak yıl verir)"
   },
   {
+   "kimlik": "m-016112",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1877-03-04",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1877-02-27"
+  },
+  {
    "kimlik": "m-016142",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1878-01-04",
@@ -6593,6 +6692,16 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Kötü hasat ve devletin geç ve yetersiz müdahalesi, Volga havzasında yarım milyona yakın insanın ölümüyle sonuçlanan büyük bir kıtlığa yol açtı; Tolstoy ve birçok zemstvo gönüllüsünün de katıldığı sivil yardım seferberliği, hükümetin yetersizliğini kamuoyunda görünür kılarak 1890'ların radikalleşmesine katkıda bulundu."
+  },
+  {
+   "kimlik": "m-016436",
+   "dosya": "data/kronoloji_rusya.js",
+   "t": "1891-05-31",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1891-05-19"
   },
   {
    "kimlik": "m-016440",
@@ -6884,9 +6993,10 @@
     "d"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "BORC-0101C"
    ],
-   "d": "Balkan Savaşları'nda Osmanlı'dan alınan Makedonya'nın paylaşılmasıyla Yunanistan ile Sırbistan ilk kez komşu oldu. Bükreş Antlaşması'nın ardından Selanik'te toplanan Sırp-Yunan sınır komisyonu hattı 10 Ağustos–27 Aralık 1913 arasında işaretledi ve protokolünü 7 Aralık 1913'te imzaladı. Gevgeli çevresindeki kısa kesimin yorum anlaşmazlığı 1927'ye kadar sürdü."
+   "d": "Balkan Savaşları'nda Osmanlı'dan alınan Makedonya'nın paylaşılmasıyla Yunanistan ile Sırbistan ilk kez komşu oldu. Bükreş Antlaşması'nın ardından Sırp-Yunan sınır komisyonu hattı 10 Ağustos–27 Aralık 1913 arasında işaretledi. Gevgeli çevresindeki kısa kesimin yorum anlaşmazlığı 1927'ye kadar sürdü."
   },
   {
    "kimlik": "m-016923",
@@ -7621,7 +7731,7 @@
   {
    "kimlik": "m-017510",
    "dosya": "data/kronoloji_sinir_turkiye.js",
-   "t": "1920-01-01",
+   "t": "1920-07-26",
    "alanlar": [
     "d",
     "gun"
@@ -7629,6 +7739,7 @@
    "dal": [
     "BALKAN-DOGU-0101"
    ],
+   "eski_t": "1920-01-01",
    "d": "Temmuz 1920'de Yunan ordusu Edirne dahil Doğu Trakya'yı işgal etti. Hukukî Osmanlı-Bulgar hattı değişmedi, ama hattın Türk yakasında fiilen Yunan idaresi kuruldu. Sevr Antlaşması hiç yürürlüğe girmediği için bu durum hukukî değil fiilîdir. İşgal Mudanya Mütarekesi'yle sona erdi.",
    "gun": "Temmuz 1920"
   },
@@ -7823,6 +7934,30 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "İngiliz hakem Simpson'ın Mart 1921 kararıyla Palanga Litvanya'ya, İlukste bölgesi Letonya'ya bırakıldı; Riga'da imzalanan 14 Mayıs 1921 sözleşmesi hattın arazide kurulmasını düzenledi. Hakem kararı 20 ya da 21 Mart 1921 olarak tarihlenir."
+  },
+  {
+   "kimlik": "m-017652",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1921-07-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "d": "Trianon md. 27(3) Macaristan ile Romanya arasındaki sınırı çizdi; antlaşma 4 Haziran 1920'de imzalandı, 26 Temmuz 1921'de yürürlüğe girdi. Hat, Rumen ordusunun Mart 1920'de çekildiği Paris hattıyla esasen aynıdır. Sınır komisyonu 1 Ağustos 1921'de işe başladı ve 11 kesimin beşinde küçük düzeltme yaptı."
+  },
+  {
+   "kimlik": "m-017653",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1921-07-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "d": "Trianon md. 27(2) Macaristan ile Sırp-Hırvat-Sloven Krallığı arasındaki sınırı çizdi; antlaşma 4 Haziran 1920'de imzalandı, 26 Temmuz 1921'de yürürlüğe girdi. Ancak SHS birlikleri Belgrad mütarekesi hattının gerisindeki Pécs ve Baranya'yı Ağustos 1921'e kadar tuttu; Macar ordusu Pécs'e 22 Ağustos 1921'de girdi."
   },
   {
    "kimlik": "m-017701",
@@ -8215,6 +8350,26 @@
    "d": "General Nobuyuki Abe ile Wang Jingwei Nanking'de Japonya-Çin Temel İlişkiler Antlaşması'nı ve ek anlaşmaları imzaladı. Japonya işgal altındaki Çin'deki kukla hükûmeti resmen tanıdı ve askerî varlığını antlaşmaya bağladı. Japonya-Mançukuo-Çin ortak bildirisiyle de resmî ilişkiler kuruldu."
   },
   {
+   "kimlik": "m-018144",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1941-04-01",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1941-01-01"
+  },
+  {
+   "kimlik": "m-018146",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1941-04-01",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1941-01-01"
+  },
+  {
    "kimlik": "m-018183",
    "dosya": "data/olaylar_ek16.js",
    "t": "1941-06-23",
@@ -8474,6 +8629,26 @@
     "BIRLESIK16"
    ],
    "yer": "Gulca (Yining), Tekes vadisi"
+  },
+  {
+   "kimlik": "m-018404",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1945-08-01",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1945-01-01"
+  },
+  {
+   "kimlik": "m-018406",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1945-04-01",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1945-01-01"
   },
   {
    "kimlik": "m-018408",
@@ -11330,6 +11505,19 @@
    "d": "Şehir köle ticaretinin merkezi oldu. Ndongo ile Portekizliler arasında 1579’da başlayan savaş 1671’e kadar sürdü."
   },
   {
+   "kimlik": "m-025379",
+   "dosya": "data/devletler.js",
+   "t": "1580-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_b": "1565'te Maynila'yı ele geçiren İspanyollar Bruney şehrini kuşattı ama sonuç alamadan çekildi",
+   "b": "1571'de Maynila'ya yerleşen İspanyollar Bruney şehrini kuşattı ama sonuç alamadan çekildi"
+  },
+  {
    "kimlik": "m-025393",
    "dosya": "data/devletler.js",
    "t": "1584-01-01",
@@ -11530,12 +11718,15 @@
    "dosya": "data/devletler.js",
    "t": "1651-10-25",
    "alanlar": [
+    "b",
     "gun"
    ],
    "dal": [
     "BIRLESIK16"
    ],
    "eski_t": "1651-01-01",
+   "eski_b": "Jacob Kettler döneminde Gambiya'da koloni kuruldu (Tobago kolonisi 1645'ten itibaren anılır).",
+   "b": "Jacob Kettler döneminde Gambiya'da koloni kuruldu",
    "gun": "25 Ekim 1651"
   },
   {
@@ -13029,6 +13220,21 @@
    "gun": "15 Temmuz 1840"
   },
   {
+   "kimlik": "m-027431",
+   "dosya": "data/devletler.js",
+   "t": "1841-09-24",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_b": "James Brooke, Brunei Sultanlığı'na bir isyanı bastırma yardımı karşılığında Sarawak racası unvanını aldı; resmî görevi 18 Ağustos 1842'de başladı",
+   "b": "James Brooke, Brunei Sultanlığı'na bir isyanı bastırma yardımı karşılığında Sarawak racası unvanını aldı; Brunei Sultanı atamayı 1 Ağustos 1842'de onayladı",
+   "d": "James Brooke, Brunei Sultanlığı'na bir isyanı bastırma yardımı karşılığında Sarawak racası unvanını aldı; Brunei Sultanı Sarawak topraklarını ona devretti. Onay belgesi 1 Ağustos 1842'de düzenlendi ve 18 Eylül 1842'de Kuching'de okundu."
+  },
+  {
    "kimlik": "m-027438",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1842-06-26",
@@ -13890,13 +14096,14 @@
   {
    "kimlik": "m-028261",
    "dosya": "data/devletler.js",
-   "t": "1886-01-01",
+   "t": "1886-08-01",
    "alanlar": [
     "gun"
    ],
    "dal": [
     "BALKAN-DOGU-0101"
    ],
+   "eski_t": "1886-01-01",
    "gun": "Ağustos 1886"
   },
   {
@@ -14443,7 +14650,7 @@
    "eski_t": "1906-01-01",
    "eski_b": "Prens Yorgi istifa edince Ekim 1906'da Zaimis yüksek komiser atandı.",
    "b": "Prens Yorgi istifa edince Eylül 1906’da Aleksandros Zaimis yüksek komiser seçildi",
-   "gun": "Ekim 1906"
+   "gun": "Eylül 1906"
   },
   {
    "kimlik": "m-028772",
@@ -14459,6 +14666,19 @@
    "eski_b": "Büyük güçler askerlerini çekerken denizciler Hanya kalesindeki bayrak direğini indirdi (güçler 13 Temmuz 1909'da 26 Temmuz'da çekileceğini bildirmişti).",
    "b": "Büyük güçlerin denizcileri Hanya kalesindeki Yunan bayrağının direğini kesti",
    "d": "Dört devlet son askerlerini 26 Temmuz 1909’da adadan çekince Giritliler Hanya limanının girişindeki kaleye Yunan bayrağı çekti. Osmanlı Devleti protesto etti. Adada bayrağı indirecek kimse bulunamayınca dört devlet karaya birer bölük denizci çıkardı ve 18 Ağustos’ta direği kesti."
+  },
+  {
+   "kimlik": "m-028824",
+   "dosya": "data/devletler.js",
+   "t": "1912-10-18",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_b": "Balkan Savaşları'na girdi, Kosova ve Makedonya'yı aldı",
+   "b": "Balkan Savaşları'na girdi"
   },
   {
    "kimlik": "m-028880",
@@ -14504,10 +14724,11 @@
     "gun"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "BORC-0101C"
    ],
    "eski_b": "Kızıl Ordu Letonlu tüfekçileri Riga'ya girdi; Ulmanis hükûmeti 2 Ocak'ta Celgava üzerinden Liepāja'ya çekilmişti.",
-   "b": "Kızıl Ordu Letonlu tüfekçileri Riga'ya girdi; Ulmanis hükûmeti 2 Ocak'ta Jelgava üzerinden Liepāja'ya çekilmişti.",
+   "b": "Kızıl Ordu Ocak 1919'da Riga'yı aldı.",
    "gun": "Ocak 1919"
   },
   {
@@ -14566,13 +14787,18 @@
   {
    "kimlik": "m-029262",
    "dosya": "data/devletler.js",
-   "t": "1921-01-01",
+   "t": "1921-09-01",
    "alanlar": [
+    "b",
     "gun"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "BORC-0101C"
    ],
+   "eski_t": "1921-01-01",
+   "eski_b": "Estonya, Letonya ve Litvanya ile birlikte Milletler Cemiyeti'ne kabul edildi.",
+   "b": "Estonya Milletler Cemiyeti'ne kabul edildi.",
    "gun": "Eylül 1921"
   },
   {
@@ -14696,13 +14922,14 @@
   {
    "kimlik": "m-030048",
    "dosya": "data/devletler.js",
-   "t": "1949-01-01",
+   "t": "1949-08-01",
    "alanlar": [
     "gun"
    ],
    "dal": [
     "BALKAN-DOGU-0101"
    ],
+   "eski_t": "1949-01-01",
    "gun": "Ağustos 1949"
   },
   {
@@ -14769,12 +14996,15 @@
    "dosya": "data/devletler.js",
    "t": "1961-01-01",
    "alanlar": [
+    "b",
     "gun"
    ],
    "dal": [
     "BALKAN-DOGU-0101"
    ],
-   "gun": "Aralık 1961"
+   "eski_b": "Aralık 1961'de SSCB Arnavutluk'la diplomatik ilişkileri kesti; Tiran Çin'e yöneldi.",
+   "b": "SSCB Arnavutluk'la diplomatik ilişkileri kesti",
+   "gun": "1961"
   },
   {
    "kimlik": "m-030505",
@@ -15125,15 +15355,27 @@
    "b": "Burundi'de Buyoya askerî darbeyle yönetimi ele geçirdi."
   },
   {
+   "kimlik": "m-031473",
+   "dosya": "data/devletler.js",
+   "t": "1990-12-12",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1990-01-01"
+  },
+  {
    "kimlik": "m-031526",
    "dosya": "data/devletler.js",
-   "t": "1991-01-01",
+   "t": "1991-03-01",
    "alanlar": [
     "gun"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "BORC-0101C"
    ],
+   "eski_t": "1991-01-01",
    "gun": "Mart-Nisan 1991"
   },
   {
@@ -15227,6 +15469,20 @@
    ],
    "eski_b": "Anayasa referandumu cumhurbaşkanının yetkilerini genişletti; sonuçlar AB ve ABD'since tanınmadı.",
    "b": "Anayasa referandumu cumhurbaşkanının yetkilerini genişletti; sonuçlar AB ile ABD tarafından tanınmadı."
+  },
+  {
+   "kimlik": "m-031887",
+   "dosya": "data/devletler.js",
+   "t": "1997-07-23",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_t": "1997-01-01",
+   "eski_b": "Slobodan Milošević Federal Meclis tarafından 15 Temmuz'da seçildikten sonra Yugoslavya cumhurbaşkanı olarak yemin etti.",
+   "b": "15 Temmuz'da seçilen Slobodan Milošević 23 Temmuz'da Yugoslavya cumhurbaşkanlığı görevine başladı."
   },
   {
    "kimlik": "m-031917",
@@ -15583,6 +15839,18 @@
    "yer": "Londra, Kap (Cape Town), Stellenbosch, Svellendam, Graaff-Reinet, Georgetown (Stabroek), New Amsterdam (Berbice), Kyk-over-al (Essequibo)"
   },
   {
+   "kimlik": "m-039004",
+   "dosya": "data/kronoloji_hollanda_b.js",
+   "t": "1825-07-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "d": "Yogyakarta Prensi Diponegoro'nun topraklarından yol geçirilmesi ve kiralama anlaşmaları halkı ayaklandırdı. Rezident Smissaert'in 20 Temmuz 1825'teki çağrısını reddeden Diponegoro'nun üzerine kuvvet gönderildi; Tegalrejo yıkıldı, Diponegoro Selarong'a çekilip beş yıl sürecek savaşı yönetti. Ayaklanmaya, yolun Diponegoro'nun babasının mezar arazisinden izinsiz geçirilmesi ve saraydaki artan Hollanda nüfuzu da yol açtı."
+  },
+  {
    "kimlik": "m-039058",
    "dosya": "data/kronoloji_ingiltere_birlesik2.js",
    "t": "1857-12-06",
@@ -15723,6 +15991,21 @@
    ],
    "eski_dosya": "data/kronoloji_cok_fransa_c.js",
    "yer": "Paris"
+  },
+  {
+   "kimlik": "m-039379",
+   "dosya": "data/kronoloji_polonya.js",
+   "t": "1981-12-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BORC-0101C"
+   ],
+   "eski_b": "Jaruzelski sıkıyönetim ilan etti — Dayanışma yasaklandı",
+   "b": "Jaruzelski sıkıyönetim ilan etti",
+   "d": "12-13 Aralık 1981 gecesi General Jaruzelski anayasaya uygun olarak 'savaş hâli' (sıkıyönetim) ilan etti; ordu ve özel polis ülkeyi denetime aldı, Dayanışma önderleri tutuklandı, üniversiteler kapatıldı. Dayanışma 1982'de çıkarılan yasayla yasaklandı; sıkıyönetim Temmuz 1983'te kaldırıldı."
   },
   {
    "kimlik": "m-039418",
@@ -16602,6 +16885,16 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Büyük Kuzey Savaşı'nda Riga ve Reval'in düştüğü 1710 yılında Binbaşı Orngeim'ın müfrezesi Ösel adasındaki Arensburg (Kuressaare) kalesini ele geçirdi; ada o tarihten sonra Rusya'da kaldı ve 1721 Nystad Barışı'yla hukuken Rusya'ya bırakıldı."
+  },
+  {
+   "kimlik": "m-940630",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1786-07-21",
+   "alanlar": [],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_t": "1786-07-01"
   },
   {
    "kimlik": "m-940633",
@@ -30728,6 +31021,15 @@
    "t": "1960-08-01",
    "b": "Dahomey (Benin) bağımsızlığı ilan edildi",
    "kalan": "m-018651"
+  },
+  {
+   "kimlik": "m-039521",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1350-01-01",
+   "b": "Ramadhipati Ayutthaya'yı kurup taç giydi; Syam (Sukhothai) ve Lavo (Lopburi) birleşti",
+   "kalan": "m-008466"
   },
   {
    "kimlik": "m-039561",
