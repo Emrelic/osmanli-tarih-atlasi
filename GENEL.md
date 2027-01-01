@@ -1,3 +1,28 @@
+# GENEL durum — 01.01.2027 gece — MACAIR 27 ARALIK-B (genel koordinatör)
+
+## Yayında (main)
+- 3b7e1350, r23302: yeni telefon ekranı (tek alt satır), yaklaşık il bilgisi, aynı gün şeridi kalktı.
+- Bekleyen küçük düzeltme: arayuz-mobil-dondurme-0101 f7a5220420 (Emre telefonla bakınca sorulacak, hatırlatma 11.07).
+
+## Birleşik paket (yayın onayı YOK; yeni haritayla çıkar)
+- birlesik15-3112 73fd63a412 (Mac yerel; eski yedek origin/yedek-mac-0101/birlesik15 7efb71e98d). Denetle tek ✗ 8k.
+- İçinde: listeler, Amerika, Afrika 1, Kırım, LAB 1-2, Hicaz, Osmanlı, Orta Avrupa, Kuzey, İberya-Asya, odak. DONDU: sonrakiler ikinci yayına.
+- Çeviri: ceviri-0101 (~/atlas-ceviri-0101, paketler yenilendi); 29 yayın dili, dil başına ~730 metin; parçalar scratchpad/ceviri0101. ro/hu/sr/uz/he UYGULANMAZ.
+
+## İkinci yayına hazırlananlar
+- duzelt-afrika2-0101, duzelt-fransa-0101 (Mac yardımcıları), duzelt-balkan-dogu-0101 (EMRELIC), duzelt-anadolu-bati-0101 (LAB), Balkanlar harita + Fetret kimliği (HAVVA bitirince), odak eki 27 satır.
+- Her paket bağımsız Opus denetiminden geçer.
+
+## Koşu
+- 1231b sürüyor (taban 882b728a1), tahmin 2 Ocak sabah-öğle. Bitince iniş + tam denetle + Emre onayı. Sonraki koşu MOTOR_DOLGU_KBK=1.
+
+## Makineler
+- KASA İngiltere haritası · HAVVA Balkanlar 1850 öncesi (08:30 durur) · UMIT Afrika sondan (08:30) · EMRELIC Balkan+Doğu Avrupa metin işleme · LAB Anadolu+Batı Avrupa metin işleme.
+- TDV sitesi 403: 02.01 00:30'a kadar istek yok. 403/429 veren siteye ikinci istek yok.
+- Mac koşudan sonra: İtalya 771, Asya+Okyanusya ~2680 kare (önce eleme).
+
+## Emre'den beklenen
+- Telefon ekranına bakış · LAB'daki KASA 1-55 kararı (önerim: borçta kalsın).
 # GENEL — 01.01.2027 20:15 — MACAIR 27 ARALIK-B (genel koordinatör)
 
 ## Yapılan
