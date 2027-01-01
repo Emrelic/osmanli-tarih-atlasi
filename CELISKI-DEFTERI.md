@@ -3759,3 +3759,24 @@ Nisbet Bain 1908, s. 185: 22 Ekim 1612 (Jülyen; 1 Kasım) · Bol'shaya rossiysk
 
 ## Ç-SAVAS-ISGAL-0101-5 (Yueyang'ın alınışı 1938, 1 Ocak 2027)
 Japan Year Book 1939-40, günlük: 11 Kasım 1938 · China Year Book 1939: 12 Kasım. KARAR: AÇIK; haritada 11 Kasım kaldı, üçüncü kaynak okunmadı.
+
+## Ç-UKRAYNA1917-0101-1 (Melitopol yakınındaki çarpışma 1918, 1 Ocak 2027)
+Encyclopedia of Ukraine «Melitopol»: 18 Haziran 1918 · EIU «Мелітополь»: şehir Mayıs-Kasım 1918'de Ukrayna Devleti'nde; EIU «Сімферополь»: aynı kol 24 Nisan'da Simferopol'de. KARAR: AÇIK; haritada 18 Nisan 1918 (ay yazım hatası sayıldı, beyanlı).
+
+## Ç-UKRAYNA1917-0101-2 (Lubnı'nın Denikin birliklerince alınışı 1919, 1 Ocak 2027)
+EIU «Лубни»: Haziran sonu · Енциклопедія Української революції «Білий рух»: 20 Ağustos. Poltava 29-30 Temmuz'da alındı. KARAR: AÇIK; haritada 20 Ağustos 1919.
+
+## Ç-UKRAYNA1917-0101-3 (Poltava'nın alınışı 1919, 1 Ocak 2027)
+EIU «Полтава»: 30 Temmuz · «Білий рух»: 29 Temmuz. KARAR: AÇIK; haritada 30 Temmuz.
+
+## Ç-UKRAYNA1917-0101-4 (Sumı'nın alınışı 1919, 1 Ocak 2027)
+EIU «Суми»: 14 Ağustos · «Білий рух»: 15 Ağustos. KARAR: AÇIK; haritada 14 Ağustos.
+
+## Ç-UKRAYNA1917-0101-5 (Hryhoriv'in Herson ve Nikolayev'i alışı 1919, 1 Ocak 2027)
+Herson: EIU 9 Mart, Encyclopedia of Ukraine 8 Mart · Nikolayev: Kotlyar-Levçenko (UİJ 2019/5) 14 Mart, EIU 15 Mart. KARAR: AÇIK; haritada 9 ve 14 Mart.
+
+## Ç-UKRAYNA1917-0101-6 (Sivastopol'ün Kızıl Ordu'ca alınışı 1919, 1 Ocak 2027)
+EIU «Друга Українська радянська армія»: 20 Nisan · Encyclopedia of Ukraine «Sevastopol»: Mayıs. KARAR: AÇIK; haritada 20 Nisan.
+
+## Ç-UKRAYNA1917-0101-7 (Simferopol'e giriş 1918, 1 Ocak 2027)
+Encyclopedia of Ukraine «Simferopol» ve EIU «Сімферополь»: 24 Nisan · Encyclopedia of Ukraine «Crimea»: 25 Nisan. KARAR: AÇIK; haritada 24 Nisan.
