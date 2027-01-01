@@ -4613,3 +4613,11 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-414 (01.01.2027, HAVVA, harita gezisi): m-027656 (Müntefik): Sûkuşşüyûh'un sahiplik zinciri veride yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-415 (01.01.2027, HAVVA, harita gezisi): m-028012 (Lahic, 1873): "ilk Korunan Toprak" ifadesi ve yılı teyit istiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-416 (01.01.2027, HAVVA, harita gezisi): m-028266 (Mehre): anakara doğrudan İngiliz toprağı gibi boyanıyor; himaye olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-417 (01.01.2027, HAVVA, harita gezisi): m-016289 (Buganda, 1884): bu yıl himaye antlaşması imzalandığı iddiası 1894 maddeleriyle çelişiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-418 (01.01.2027, HAVVA, harita gezisi): m-028301 (Buganda, 1888): Mwanga'nın devrilme günü 2 Ağustos şüpheli, Eylül olabilir; m-016370 ise 2 Ocak diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-419 (01.01.2027, HAVVA, harita gezisi): m-016475 (Buganda): 18 Haziran 1894 antlaşmanın imzası değil, himayenin ilanı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-420 (01.01.2027, HAVVA, harita gezisi): m-028339 (Doğu Afrika): yıl kaynaksız, kayıt "kesin yıl belirsiz" diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-421 (01.01.2027, HAVVA, harita gezisi): m-028482 (Nyasaland): Karonga'nın 1895-01-01'e dek Umman-Zengibar sayılması şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-422 (01.01.2027, HAVVA, harita gezisi): Solwezi: 1700-1899 arası Bemba sayılması şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-423 (01.01.2027, HAVVA, harita gezisi): m-016285 (Buganda): tek dayanağı Britannica, akademik kaynak gerekiyor. Denenmedi.
+- [ ] B-GEZI-HAVVA-3112-424 (01.01.2027, HAVVA, harita gezisi): m-016593 (Buganda, 1900): okur metninde iç çalışma notu duruyor ("Mengo zinciri 1900'de...", "pencere işaretiydi"). Düzeltilmedi.
