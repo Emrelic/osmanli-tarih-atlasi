@@ -690,19 +690,19 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Viyana'nın kışkırttığı Hırvat Ban'ı Jelačić'in Macaristan'a giren ordusu, yeni kurulan Macar Millî Muhafızları karşısında durduruldu; zafer, bağımsızlık savaşının ilk askerî başarısı oldu ve Macar-Habsburg çatışmasını açık savaşa dönüştürdü.",
   kaynak:"akademik: Kontler (2002), s. 228", yer_kon:[47.1667,18.5333] },
 
-{ kimlik:"m-015467","toprak":true,  t:"1849-01-05", devlet:"macaristan-habsburg", b:"Habsburg ordusunun Pest-Budin'i işgali", tur:"isgal", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-015467","ic_not":"TOPRAK1-0101: H76: 1768 sonrası kuralına göre antlaşmasız ayaklanmada sahip değişmez; veride dilim yok (künye kararı borçta).","toprak":false,  t:"1849-01-05", devlet:"macaristan-habsburg", b:"Habsburg ordusunun Pest-Budin'i işgali", tur:"isgal", onem:4, dunya:2, kapsam:"ic",
   etiket:["askeri","isgal","konu-askeri"],
   yer_id:"Peşte",
   d:"Windisch-Grätz komutasındaki Habsburg ordusu başkenti ele geçirince Macar hükümeti Debrecen'e çekildi; işgal, savaşın en kritik evresini başlattı ve nihaî sonucun Rus müdahalesine kalacağı bir aşamaya girildi.",
   kaynak:"akademik: Kontler (2002), s. 229" },
 
-{ kimlik:"m-015476","toprak":true,  t:"1849-04-14", devlet:"macaristan-habsburg", b:"Debrecen'de Habsburg hanedanının hal'i ve bağımsızlığın ilanı", tur:"son", onem:5, dunya:2, kapsam:"ic",
+{ kimlik:"m-015476","ic_not":"TOPRAK1-0101: H76: 1768 sonrası kuralına göre antlaşmasız ayaklanmada sahip değişmez; veride dilim yok (künye kararı borçta).","toprak":false,  t:"1849-04-14", devlet:"macaristan-habsburg", b:"Debrecen'de Habsburg hanedanının hal'i ve bağımsızlığın ilanı", tur:"son", onem:5, dunya:2, kapsam:"ic",
   etiket:["son","isyan","hukumdar","darbe-siyasi","konu-siyasi","konu-isyan","konu-darbe","konu-hanedan"],
   yer_id:"",
   d:"Debrecen'e sığınan Macar Meclisi, Kossuth Lajos'un önerisiyle Habsburg hanedanını tahttan indirdiğini ve Macaristan'ın bağımsız bir devlet olduğunu ilan etti; Kossuth 'kormányzó-elnök' (naip-başkan) seçildi. Bu radikal adım uluslararası tanınma getirmedi ve Rus askerî müdahalesini kaçınılmaz kıldı.",
   kaynak:"akademik: Kontler (2002), s. 230-231", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:2 (BİREBİR aynı olay)", yer_kon:[47.5316,21.6273] },
 
-{ kimlik:"m-015488","toprak":true,  t:"1849-08-13", devlet:"macaristan-habsburg", b:"Világos'ta teslim — ayaklanmanın Rus yardımıyla bastırılması", tur:"savas", onem:5, dunya:3, kapsam:"ic",
+{ kimlik:"m-015488","ic_not":"TOPRAK1-0101: H76: 1768 sonrası kuralına göre antlaşmasız ayaklanmada sahip değişmez; veride dilim yok (künye kararı borçta).","toprak":false,  t:"1849-08-13", devlet:"macaristan-habsburg", b:"Világos'ta teslim — ayaklanmanın Rus yardımıyla bastırılması", tur:"savas", onem:5, dunya:3, kapsam:"ic",
   etiket:["askeri","son","konu-askeri","konu-siyasi","konu-isyan"],
   yer_id:"",
   d:"Çar I. Nikolay'ın gönderdiği 200.000 kişilik Rus ordusunun da katılımıyla Macar direnişi çöktü; General Görgei Artúr ordusunu Rus kuvvetlerine (Habsburg'a değil) teslim etti. On bir ay süren bağımsızlık savaşı böyle son buldu ve ülkeyi on yıl sürecek bir neo-mutlakiyet dönemine soktu.",

@@ -101,20 +101,20 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   ic_not_ham_d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti (bkz. [[zeyyani]]).", d:"Ebü'l-Hasan Ali, Tilimsan'ı ele geçirerek Abdülvâdî hâkimiyetine son verdi; on yıl sürecek bir Merînî ilhak dönemi başladı. Şehir 1348'de yine Abdülvâdîlere dönecekti.",
   kaynak:"TDV `meriniler`: 737/1337'de Tilimsan ele geçirilerek Abdülvâdîler hâkimiyeti sona erdirildi", ic_not_ikiz:"LAB2-3112 birleştirme: kronoloji_kuzeyafrika.js dosyasındaki 1337-01-01 «Merînîler Tilimsan'ı ele geçirdi» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: TDV `tilimsan`: Merînî fethi (1337) · bkz. TDV `meriniler`. ic_not_d: LAB2-3112 d’den taşındı: bkz. [[merini]] — aynı olay, dunya değeri o dosyayla tutarlı. || HAVVA1850-0101: 1337-01-01 «Merinîler Tilimsan'ı kısa süreliğine ele geçirdi» kaydı aynı olaydı, buraya birleştirildi." },
 
-{ kimlik:"m-008396", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap5 30.12.2026","toprak":true,  taraflar:["merini"], t:"1347-09-15", b:"Tunus'a girilip Hafsî toprakları alındı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
+{ kimlik:"m-008396","odak_yer":["Tunus","Annaba","Gabes","Nefta"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gezi-arap5 30.12.2026 · TOPRAK1-0101: yeni işgal dilimlerinin yerleri eklendi. · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":true,  taraflar:["merini"], t:"1347-09-15", b:"Tunus'a girilip Hafsî toprakları alındı", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Ebü'l-Hasan Ali'nin ordusu Tunus'a girerek Hafsîlerin topraklarını (Tunus, Bicâye, Kostantîne) ele geçirdi; Merînî gücü kısa süreliğine bütün Mağrib'e yayıldı.",
-  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 291-292 (OKUNDU; İbn Haldûn'a dayanır): Ebü'l-Hasan yazın Bicâye ve Kostantîne'yi aldı, 15 Eylül 1347'de Tunus'a girdi; Biskra ve Cerîd şeyhleri de bağlılık bildirdi. İki şehrin alınış günü metinde yok, Tunus'un günüyle yazıldı · önceki: TDV `meriniler`: 748/1347'de Tunus şehrine girerek Hafsîlerin topraklarını aldı","gun":"15 Eylül 1347","kesinlik":"gun"},
+  d:"Ebü'l-Hasan Ali'nin ordusu 15 Eylül 1347'de Tunus'a girdi. Bicâye, Kostantîne ve Annaba ile güneydeki Kafsa, Gabes ve Cerîd şehirleri de ona bağlandı; Merînî gücü kısa süreliğine bütün Mağrib'e yayıldı.",
+  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 291-292 (OKUNDU; İbn Haldûn'a dayanır): Ebü'l-Hasan yazın Bicâye ve Kostantîne'yi aldı, 15 Eylül 1347'de Tunus'a girdi; Biskra ve Cerîd şeyhleri de bağlılık bildirdi. İki şehrin alınış günü metinde yok, Tunus'un günüyle yazıldı · önceki: TDV `meriniler`: 748/1347'de Tunus şehrine girerek Hafsîlerin topraklarını aldı · E. Mercier, Histoire de l'Afrique septentrionale II (Paris 1888; archive.org histoiredelafriq02merc_0, okundu), s.291-292","gun":"15 Eylül 1347","kesinlik":"gun"},
 
 { kimlik:"m-008419", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay hassasiyeti. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı ¦ gezi-arap5 30.12.2026","toprak":true,  taraflar:["merini"], t:"1348-09-01", b:"Merînîler on yıllık Tilimsan hâkimiyetini kaybetti", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["toprak-kayip","konu-askeri"],
   d:"Abdülvâdîler Tilimsan'ı geri alarak on yıllık Merînî hâkimiyetine son verdi.",
   kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay düzeyinde. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · önceki: TDV `meriniler`: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\"","kesinlik":"ay","gun":"Eylül 1348 sonu"},
 
-{ kimlik:"m-008485","toprak":true,  taraflar:["merini"], t:"1352-01-01", b:"Ebû İnân Tilimsan'a girdi, Abdülvâdîlerin ikinci hükümranlığı sona erdi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
+{ kimlik:"m-008485","ic_not":"TOPRAK1-0101: H79: 1357 olayları 'aynı yıl' diye anlatılıyordu.","toprak":true,  taraflar:["merini"], t:"1352-01-01", b:"Ebû İnân Tilimsan'a girdi, Abdülvâdîlerin ikinci hükümranlığı sona erdi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Ebû İnân, babası Ebü'l-Hasan'ın işini tamamlayıp Tilimsan'ı yeniden ilhak etti; aynı yıl Kostantîne'yi zaptedip Tunus'a girerek Hafsî hâkimiyetine de son verdi — Merînî gücünün son zirvesi.",
-  kaynak:"TDV `meriniler`: \"759/1358'de Ebû İnân Tilimsân'a girdi\" · \"758/1357'de Kostantîne zaptedilerek Tunus'a girilerek Hafsîler hâkimiyeti sona erdi\"" },
+  d:"Ebû İnân, babası Ebü'l-Hasan'ın işini tamamlayıp Tilimsan'ı yeniden ilhak etti ve Abdülvâdîlerin ikinci hükümranlığına son verdi. Kostantîne ile Tunus'a beş yıl sonra, 1357'de yürüdü.",
+  kaynak:"TDV `meriniler` (kayıttaki alıntı) · E. Mercier, Histoire de l'Afrique septentrionale II (Paris 1888; archive.org histoiredelafriq02merc_0, okundu), XVIII. bölüm: Kostantîne temmuz-ağustos, Tunus ağustos-eylül 1357" },
 
 { kimlik:"m-008461","toprak":false,  odak_yer:["Fas"], taraflar:["merini"], t:"1350-01-01", b:"Ebû İnân babasını tahttan feragate zorladı", tur:"isyan", onem:3, dunya:1, kapsam:"ic", yer_id:"",
   etiket:["isyan","hanedan","konu-isyan","konu-hanedan"],
@@ -126,10 +126,10 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Merînî gücünün zirvesindeki hükümdar Ebû İnân sarayında boğularak öldürüldü; ölümünün ardından hanedan on yıllar sürecek bir taht kavgaları dönemine girdi.",
   kaynak:"TDV `meriniler`: 759/1358'de Ebû İnân boğularak öldü" },
 
-{ kimlik:"m-009218","toprak":true,  taraflar:["merini"], t:"1409-01-01", b:"Hafsî sultanının Fas'a yürüyüşü, Merînîler istiklâlini kaybetti", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", yer_id:"Fas (Fez)",
+{ kimlik:"m-009218","ic_not":"TOPRAK1-0101: H85: Fas veride kesintisiz Merînî; Mercier üstünlük ve armağan alışverişi yazar, ilhak yazmaz.","toprak":false,  taraflar:["merini"], t:"1409-01-01", b:"Hafsî sultanının Fas’a yürüyüşü", tur:"toprak-kayip", onem:5, dunya:2, kapsam:"dis", yer_id:"Fas (Fez)",
   etiket:["toprak-kayip","konu-askeri"],
-  d:"Hafsî sultanının Fas üzerine yürümesiyle Merînîler fiilî bağımsızlığını kaybetti; hanedan artık bir Hafsî nüfuz alanına dönüştü. On yıllar süren taht kavgaları ve vezir saltanatları döneminin (Vattâsîler) zemini burada atıldı.",
-  kaynak:"TDV `meriniler`: 812/1409'da Hafsî sultanının Fas üzerine yürüyüşü; Merînîler istiklâlini kaybetti" },
+  d:"Hafsî sultanı Ebû Fâris Fas üzerine yürüdü. Hafsîlerin Kuzey Afrika'daki üstünlüğü bu yıllarda belirginleşti; Merînî hanedanı Fas'ta kalsa da eski gücünü yitirdi.",
+  kaynak:"TDV `meriniler` (kayıttaki alıntı: 812/1409) · E. Mercier, Histoire de l'Afrique septentrionale II (Paris 1888; archive.org histoiredelafriq02merc_0, okundu), Abou-Farès bölümü" },
 
 /* m-009297 mükerrer, silindi: m-009303 ile aynı olay (Sebte 21.8.1415) (30.12.2026) */
 

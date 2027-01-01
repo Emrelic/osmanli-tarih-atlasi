@@ -2501,7 +2501,7 @@ window.DEVLETLER = [
   kaynak:"ejderhan-hanligi",
   kronoloji:[
     { kimlik:"m-024655", odak_yer:["Yeni Saray (Tsarev)"], t:"1466-01-01", tur:"kurulus", b:"Küçük Muhammed Han'ın torunu Kasım Han, Ejderhan'da hanlığını kurdu" },
-    { kimlik:"m-025258", odak_yer:["Buhara"], t:"1556-01-01", tur:"son", b:"Rusya hanlığı doğrudan işgal etti, hanedan Buhara'ya sığındı" },
+    { kimlik:"m-025258","ic_not":"TOPRAK1-0101: E12: değişen toprak Astrahan, odak düzeltildi.", odak_yer:["Astrahan"], t:"1556-01-01", tur:"son", b:"Rusya hanlığı doğrudan işgal etti, hanedan Buhara'ya sığındı" },
     { kimlik:"m-025320", odak_yer:["Kefe"], t:"1569-01-01", tur:"savas", b:"Osmanlı, Don-Volga kanal projesiyle bölgeyi geri almaya çalıştı; Kefe Beyi Kasım Bey'in seferi başarısız oldu", ic_not_b:"eski b: Osmanlı, Don-Volga kanal projesiyle bölgeyi geri almaya çalıştı; Kefe Beyi Kasım Bey'in seferi başarısız oldu (bkz. [[rusya]])" }
   ]
 },
@@ -6077,7 +6077,7 @@ window.DEVLETLER = [
   ozet:"Dom Pedro'nun bağımsızlık ilanıyla kurduğu, Güney Amerika'daki tek monarşi; askerî darbeyle cumhuriyete dönüştürüldü.",
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
-    { kimlik:"m-027149", odak_yer:["Rio de Janeiro"], t:"1822-09-07", tur:"kurulus", b:"Dom Pedro bağımsızlığı ilan etti ve Brezilya'nın ilk imparatoru oldu", kaynak:"EB-LA — AYNEN: «When Pedro proclaimed its independence on Sept. 7, 1822, and subsequently became its first emperor, Brazil's progression from Portuguese colony to autonomous country was complete»", ic_not_birlesim:"MUKERRER-3112, silinen mükerrer: m-027148 «I. Dom Pedro kendini imparator ilan etti» (1822-09-07); kaynağı: yok" },
+    { kimlik:"m-027149","ic_not":"TOPRAK1-0101: H116: imparatorluk ve taç 1 Aralık 1822 maddesindedir (m-014922); okunabilen akademik kaynak borçta.", odak_yer:["Rio de Janeiro"], t:"1822-09-07", tur:"kurulus", b:"Dom Pedro Brezilya'nın bağımsızlığını ilan etti", kaynak:"EB-LA — AYNEN: «When Pedro proclaimed its independence on Sept. 7, 1822, and subsequently became its first emperor, Brazil's progression from Portuguese colony to autonomous country was complete»", ic_not_birlesim:"MUKERRER-3112, silinen mükerrer: m-027148 «I. Dom Pedro kendini imparator ilan etti» (1822-09-07); kaynağı: yok" },
     { kimlik:"m-027269", odak_yer:["Rio de Janeiro"], t:"1831-04-07", tur:"hukumdar", b:"I. Pedro tahttan indirildi, yerine oğlu II. Pedro geçti", kaynak:"EB-LA yil: 1831. GUN: 7 Nisan 1831 — Basile, M. O. N. de C., 'Festas civicas na corte regencial', Varia Historia 22/36 (2006) ('o 7 de Abril (abdicacao de Pedro I)'); Ferraz de Jesus, M. A., 'Sobre a historiografia da abdicacao: leituras do 7 de abril de 1831', Historia em Curso 5/8 (2023) — cift teyit (1115c-amerika)." },
     { kimlik:"m-027830", odak_yer:["Rio de Janeiro"], t:"1865-05-01", tur:"ittifak", b:"Brezilya, Arjantin ve Uruguay ile Üçlü İttifak'ı kurdu", kaynak:"EB-UIS — AYNEN: «organized an alliance with Brazil and Colorado-controlled Uruguay (the Triple Alliance)»" },
     { kimlik:"m-027908", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] ⚠️ TARIH HASSASIYETI: ay — GUN BULUNAMADI", odak_yer:["Rio de Janeiro"], t:"1868-01-01", tur:"savas", b:"Başkomutanlık Mitre'den Brezilyalı Caxias'a geçti", kaynak:"EB-UIS — AYNEN: «In January 1868 Mitre was replaced as commander in chief by the Brazilian marquês (later duque) de Caxias» GUN BULUNAMADI" },
@@ -10059,7 +10059,7 @@ window.DEVLETLER = [
     { kimlik:"m-024745", odak_yer:["Aden"], t:"1478-07-11", tur:"hukumdar", b:"Ali (el-Mücâhid) öldü; Abdülvehhâb b. Dâvûd (el-Mansûr) iktidara geçti (10 Rebîülâhir 883)", kaynak:"TDV, 'Tâhirîler' (Yemen)" },
     { kimlik:"m-024804", odak_yer:["Aden"], t:"1489-01-01", tur:"hukumdar", b:"Abdülvehhâb Cüben'de öldü (894/1489); Muhammed b. Âmir yenildi", kaynak:"TDV, 'Tâhirîler' (Yemen); Muhammed'in yenilgisi Ramazan 894/Ağustos 1489, gün yok" },
     { kimlik:"m-024977", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV, 'Tâhirîler' (Yemen) Şevval 922/Kasım 1516 yazar; 20 Haziran 1516 hakemli gün (m-010605) ¦ gezi-arap4 30.12.2026", odak_yer:["Zebîd"], t:"1516-06-20", kesinlik:"gun", tur:"savas", b:"Tâhirî ordusu Zebîd yakınında ağır yenildi, Zebîd Memlükler'in eline geçti", kaynak:"TDV, 'Tâhirîler' (Yemen) Şevval 922/Kasım 1516 yazar; 20 Haziran 1516 hakemli gün" },
-    { kimlik:"m-024992", odak_yer:["Aden"], t:"1517-04-15", tur:"son", b:"Son hükümdar II. Âmir San'a yakınında öldürüldü, hânedan sona erdi (23 Rebîülevvel 923)", kaynak:"TDV, 'Tâhirîler' (Yemen) — https://islamansiklopedisi.org.tr/tahiriler--yemen" }
+    { kimlik:"m-024992","ic_not":"TOPRAK1-0101: E44: künye ve Aden verisi 1538’e dek sürer (bkz. m-010659).", odak_yer:["Aden"], t:"1517-04-15", tur:"son", b:"Son büyük hükümdar II. Âmir San'a yakınında öldürüldü; hânedanın Aden kolu sürdü (23 Rebîülevvel 923)", kaynak:"TDV, 'Tâhirîler' (Yemen) — https://islamansiklopedisi.org.tr/tahiriler--yemen" }
   ] },
 { id:"yeni-granada-valiligi", ad:"Yeni Granada Genel Valiliği", tur:"gecici-isgal", bolge:"guney-amerika",
   f:"1717-05-27", t:"1819-08-10",
