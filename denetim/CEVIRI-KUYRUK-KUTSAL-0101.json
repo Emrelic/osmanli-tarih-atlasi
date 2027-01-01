@@ -2,6 +2,14 @@
  "aciklama": "KUTSAL-0101: metni değişen ve yeni maddeler",
  "degisen": [
   {
+   "kimlik": "m-013538",
+   "alan": [
+    "d"
+   ],
+   "b": "Belgrad Antlaşması: Azak Kalesi yıkılacak, çevresi boş ara bölge kalacak",
+   "d": "1711 Prut Antlaşması ile Osmanlı'ya dönen Azak, 1736'da yeniden Rusların eline geçmişti. Belgrad Antlaşması'nın 3. maddesine göre kale yıkılacak, arazisi iki devletin de tasarrufundan çıkarılıp aralarında boş bir ara bölge olarak kalacaktı; Taganrog kalesi de yeniden yapılmayacaktı. TDV bunu kalenin yıkılmak şartıyla Rusya'ya terki olarak anlatır. Ruslar Azak'ı 1769'da yeniden aldı."
+  },
+  {
    "kimlik": "m-013055",
    "alan": [
     "d"
@@ -18,6 +26,14 @@
    "d": "Kale 1672'de Podolya ile birlikte Osmanlı'ya geçmişti. Garnizon 17-18 Ekim 1673'te Sieniawski'ye teslim oldu. Kale Eylül 1678'e kadar Lehistan'ın elinde kaldı."
   },
   {
+   "kimlik": "m-013544",
+   "alan": [
+    "b"
+   ],
+   "b": "Özi Osmanlı'ya döndü: 1739 barışıyla kale yıkıldıktan sonra teslim edildi",
+   "d": "Ruslar Özi'yi 11 Temmuz 1737'de almıştı. 1739'da Rusya ile yapılan barış gereği kale istihkâmları yıkıldıktan sonra yeniden Osmanlılar'a teslim edildi; Osmanlı Özi'yi Yaş Antlaşması öncesi 1788'e kadar elinde tuttu."
+  },
+  {
    "kimlik": "m-948013",
    "alan": [
     "b"
@@ -32,6 +48,14 @@
    ],
    "b": "Meciboj Kalesi'nin Osmanlılarca tahliyesi",
    "d": "Podolya'daki Meciboj kalesi 1686'da Osmanlı tarafından boşaltıldı; çekilirken kaleyi havaya uçurmaya çalıştılar. Leh garnizonu kaleye döndü. Meciboj 1672-1673 ve 1678-1686 arasında, toplam yaklaşık sekiz yıl Osmanlı'da kalmıştı."
+  },
+  {
+   "kimlik": "m-013535",
+   "alan": [
+    "d"
+   ],
+   "b": "Stavuçani yenilgisi ve Hotin'in Ruslara teslimi (1736-1739 Osmanlı-Rus Savaşı)",
+   "d": "1739 seferinde Rus ana ordusu Mareşal Münnich komutasında Lehistan toprağından geçerek Boğdan'a girdi ve Hotin yakınındaki Stavuçani'de Serasker Veli Paşa'nın ordusunu ağır bir yenilgiye uğrattı. Bu savaşın hemen ardından Hotin kalesi Ruslara teslim oldu ve Rus kuvvetleri Eylül başında Yaş'a girdi. Ancak Avusturya'nın ayrı barış yapması üzerine savaş, Eylül'de imzalanan Belgrad Antlaşması ile sona erdi; Hotin Osmanlı'ya geri verildi."
   }
  ],
  "yeni": [
