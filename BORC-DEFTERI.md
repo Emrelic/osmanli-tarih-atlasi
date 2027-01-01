@@ -6470,3 +6470,12 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-SIRPISYAN-0101-4 (denenmedi): Böğürdelen’in 30 Nisan 1804 teslimi (Yakschitch II. bölüm) ve kalenin 1806’ya dek yeniden Osmanlı garnizonuna geçişi; haritada yok.
 - [ ] B-SIRPISYAN-0101-5 (denenmedi): Alacahisar ile Paraćin’in Ocak-Şubat 1806’da isyancılara geçişi (Yakschitch s. 84; m-972853), Negotin’in Temmuz 1813 sonunda düşüşü, Užice ile Soko: 17 yerin dışında kaldıkları için `isg:` yazılmadı.
 - [ ] B-SIRPISYAN-0101-6 (açılamadı): TDV «sirbistan» (17 Ekim 1830) ve «bogurdelen» (26 Ocak 1806) bu turda kapalıydı; önceki atlas okuması kullanıldı. 1830 fermanının gününü veren ikinci bağımsız kaynak bulunamadı, yalnız ay teyitli.
+
+## YUNANISYAN-0101, ikinci parça (1 Ocak 2027; Navarin, Spetses, Korint)
+
+- [ ] B-YUNANISYAN-0101-9 (bulunamadı): Navarin (Pylos): Venediklilerin 1715’te kaleyi boşalttığı gün; Finlay yalnız 11 Ağustos’tan önce olduğunu gösterir (ay hassasiyeti). TDV «navarin» yalnız yıl verir (önceki okuma).
+- [ ] B-YUNANISYAN-0101-10 (bulunamadı): Navarin’in 1828-1830 arasında Fransız birliğinden Yunan yönetimine teslim günü; `isg:` yunanistan 5 Ekim 1828’den beyanlı (Modon ve Koron’la aynı).
+- [ ] B-YUNANISYAN-0101-11 (bulunamadı): Spetses’e Arnavut denizcilerin yerleştiği yıl; nokta 1792’den (okunan ilk tanıklık) başlar, öncesi Kranidi peteğindedir. Hidra kaydının 1281-1821 dilimleri de aynı nedenle sınanmalı (ada o dönemde boş olabilir).
+- [ ] B-YUNANISYAN-0101-12 (bulunamadı): Sikyon’un 1822 ve 1823 günleri; başlangıç Korint’ten (26 Ocak 1822), Dramalı arası yazılmadı.
+- [ ] B-YUNANISYAN-0101-13 (bulunamadı): Anabolu kentinin teslim günü; Finlay ve Phillips 12 Aralık 1822’yi Palamidi için verir, kent görüşmeden sonra, 24 Aralık’taki İngiliz fırkateyninden önce teslim oldu. Atlas 12 Aralık’ta kaldı.
+- [ ] B-YUNANISYAN-0101-14 (bulunamadı): İbrahim Paşa’nın Tripoliçe’ye girdiği gün (atlas 22 Haziran 1825); Finlay II yalnız 29 Haziran’da Argos’tan oraya döndüğünü verir.

@@ -12,11 +12,6 @@
    "t": "1829-03-17"
   },
   {
-   "kimlik": "m-015053",
-   "dosya": "data/kronoloji_fransa.js",
-   "t": "1830-04-24"
-  },
-  {
    "kimlik": "m-015105",
    "dosya": "data/olaylar_ek6.js",
    "t": "1833-04-12"
@@ -110,9 +105,76 @@
    "kimlik": "m-015098",
    "dosya": "data/kronoloji_sirbistan.js",
    "t": "1830-10-17"
+  },
+  {
+   "kimlik": "m-972856",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-04-07"
+  },
+  {
+   "kimlik": "m-972857",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-04-28"
+  },
+  {
+   "kimlik": "m-972858",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-06-02"
+  },
+  {
+   "kimlik": "m-972859",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1821-08-19"
+  },
+  {
+   "kimlik": "m-972860",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1822-07-17"
+  },
+  {
+   "kimlik": "m-972861",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1823-11-07"
+  },
+  {
+   "kimlik": "m-972862",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1825-05-21"
+  },
+  {
+   "kimlik": "m-014901",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1822-01-26"
+  },
+  {
+   "kimlik": "m-014881",
+   "dosya": "data/olaylar.js",
+   "t": "1821-04-02"
+  },
+  {
+   "kimlik": "m-015044",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1828-10-05"
+  },
+  {
+   "kimlik": "m-013240",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1715-08-17"
+  },
+  {
+   "kimlik": "m-038862",
+   "dosya": "data/kronoloji_venedik_mora_1684_1718.js",
+   "t": "1686-06-14"
+  },
+  {
+   "kimlik": "m-015015",
+   "dosya": "data/olaylar.js",
+   "t": "1827-10-20"
   }
  ],
- "silinen": [],
+ "silinen": [
+  "m-015053"
+ ],
  "kunyeler": [
   "yunanistan",
   "sirbistan-prensligi"

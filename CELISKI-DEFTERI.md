@@ -3753,3 +3753,6 @@ Aslantaş: Ocak 1807 · Yakschitch 1907, s. 112: 6 Ocak 1807 · Ranke s. 177-178
 
 ## Ç-SIRPISYAN-0101-4 (Belgrad’ın geri alınışı, 1 Ocak 2027)
 Atlas 5 Ekim 1813 (kaynaksız), kente giren Hurşid Ahmed Paşa · Yakschitch 1907, s. 312: 7 Ekim 1813, Receb Paşa · Aslantaş: Ekim 1813. KARAR: 7 Ekim 1813, Receb Paşa.
+
+## Ç-YUNANISYAN-0101-3 (Benefşe’nin isyancılara teslimi, 1 Ocak 2027)
+Finlay I (1861): 5 Ağustos 1821 · Gordon I ve Prokesch-Osten: 3 Ağustos 1821. KARAR: 3 Ağustos kalır (iki kaynak; m-948019).
