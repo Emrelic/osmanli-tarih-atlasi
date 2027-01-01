@@ -187,10 +187,6 @@ window.KRONOLOJI_HABSBURG = [
   kaynak:"akademik: Kontler (2002), s. 154-155 (ayaklanmanın başlangıcı 15 Ekim 1604).", kapsam_genis:true },
 
 
-{ kimlik:"m-012053", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `zitvatorok-antlasmasi` slug CANLI","toprak":false,  t:"1606-11-11", b:"Zitvatorok Antlaşması — protokolde eşitlik", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["diplomasi","antlasma","konu-diplomasi"],
-  d:"Uzun Türk Savaşı'nı bitiren antlaşma, Habsburg imparatorunu Osmanlı padişahıyla protokolde eşit saydı ve yıllık ödemeyi tek seferlik bir armağana çevirdi. Avusturya tarihyazımı bunu, Osmanlı üstünlüğünün simgesel olarak kırıldığı ilk belge sayar.",
-  kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden ve Avrupa’da “Uzun Türk savaşları” adıyla anılan savaş, nihayet Zitvatorok Antlaşması (1606) ile sona ermiştir.\" · TDV `zitvatorok-antlasmasi` madde CANLI", ic_not_kaynak:"depo savaslar.js (1606-11-11)", yer_kon:[47.855,18.242] },
 
 // ══════════════════════════════════════════════════════════════════
 // II. OTUZ YIL SAVAŞLARI VE KARŞI-REFORM (1608-1648)
@@ -245,25 +241,13 @@ window.KRONOLOJI_HABSBURG = [
   d:"Osmanlı ordusu Uyvar'ı (Nové Zámky) aldı ve Habsburg savunma hattı Viyana'ya doğru geriledi. Kalenin düşüşü, Avrupa'da Türk tehdidinin geri döndüğü duygusunu canlandırdı.",
   kaynak:"TDV `uyvar` madde CANLI · TDV `avusturya`: Avusturya \"Uyvar gibi önemli serhad kalelerinden bazılarını elden çıkarmak zorunda\" kaldı", ic_not_kaynak:"depo savaslar.js (1663-09-24)" },
 
-{ kimlik:"m-012659","toprak":false,  t:"1664-08-01", b:"Sen Gotar (St. Gotthard) zaferi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"Montecuccoli komutasındaki imparatorluk ordusu Raab nehri kıyısında Osmanlı ordusunu yendi. Bu, Habsburg'un Osmanlı'ya karşı kazandığı ilk büyük meydan muharebesidir ve Avusturya askerî anlatısında bir dönüşün işareti sayılır.",
-  kaynak:"TDV İslâm Ansiklopedisi, «avusturya» ve «macaristan»: Montecuccoli St. Gotthard'da Köprülüzâde Fâzıl Ahmed Paşa'yı yendi, Vasvár Antlaşması 1664 (9 Ağustos 1664) [yalnız yıl teyitli; savaş günü 1 Ağustos teyitsiz]", yer_kon:[46.94,16.27] },
 
-{ kimlik:"m-012661", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Szabolcs/Szatmár devri: MTA History of Transylvania (mek.oszk.hu/03400/03407/html/228.html) 'The sultan … ceded Szabolcs and Szatmár counties … to the Habsburg king' (POSTIT-109)","toprak":true,  t:"1664-08-09", b:"Vasvár Antlaşması — zafere rağmen ödün", gun:"16 Muharrem 1075 (9 Ağustos 1664)", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["diplomasi","antlasma","konu-diplomasi"],
-  d:"Sen Gotar zaferinin hemen ardından imzalanan antlaşma, Uyvar'ın Osmanlı'da kalmasını kabul etti. Antlaşmayla Erdel'e (Osmanlı tâbiî) bağlı Szabolcs ve Szatmár (Satu Mare) toprakları da Habsburg kralına bırakıldı; Szatmár bu günden itibaren Habsburg Macaristanı'nda görünür. Macar soyluları bunu ihanet saydı; antlaşma, birkaç yıl sonraki Wesselényi tertibinin başlıca sebebi oldu.", ic_not_d:"EK2 §4: t:1664-08-10 yanlış gün. t KORUNDU — ekokuma_antlasma2 '1664-08-10|Vasvár' bağı (D181) · öneri YAMA-KRON2: t→1664-08-09 + bağ güncellemesi (kuyruk dosyası Değişmez 2 evreninde değil) · eski kaynak: depo savaslar.js (1664-08-10) · TDV `vasvar-antlasmasi` slug CANLI · TDV `avusturya`",
-  kaynak:"TDV vasvar-antlasmasi: 16 Muharrem 1075 (9 Ağustos 1664); 10 Ağustos Türkçe metindeki tarihin yanlış çevrilmesinden doğan Batı tarihidir · Szabolcs/Szatmár devri: MTA History of Transylvania (mek.oszk.hu/03400/03407/html/228.html) 'The sultan … ceded Szabolcs and Szatmár counties … to the Habsburg king'", yer_kon:[47.048,16.804] },
 
 { kimlik:"m-012731","toprak":false,  t:"1671-04-30", b:"Wesselényi tertibinin bastırılması ve Macar anayasasının askıya alınması", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Viyana",
   etiket:["isyan","anayasa","konu-isyan","konu-islahat","konu-hukuk"],
   d:"Vasvár'a öfkelenen Macar büyüklerinin tertibi açığa çıkarıldı ve önderleri idam edildi. Viyana bunun ardından Macaristan'da anayasal düzeni askıya alıp doğrudan idare kurdu; bu, Thököly ayaklanmasına ve Macar muhaliflerin Osmanlı'ya sığınmasına yol açtı.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Hungary», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hungary (19.12.2026 okundu). Kaynağın verdiği: 30 Nisan 1671 (Zrinyi ve üç soylunun idamı); anayasal hükümetin askıya alınması EB'de 3 Mart 1673 patent" },
 
-{ kimlik:"m-012825","toprak":false,  t:"1683-07-14", b:"II. Viyana Kuşatmasının başlaması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Viyana",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Merzifonlu Kara Mustafa Paşa'nın ordusu Viyana'yı kuşattı; imparator şehri terk etti ve savunma Starhemberg'in elinde iki ay dayandı. Kuşatma, Avrupa'da Kutsal İttifak'ın kurulmasına giden süreci hızlandırdı.",
-  kaynak:"TDV `avusturya`", ic_not_kaynak:"depo savaslar.js (savas_basi 1683-07-14)" },
 
 { kimlik:"m-012829","toprak":false,  t:"1683-09-12", b:"Viyana'nın kurtarılması — Kahlenberg Muharebesi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Viyana",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
@@ -540,10 +524,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"İmparator Franz Joseph, şehir surlarının kaldırılmasını ve iç şehrin çevresine temsilî yapılar ile parkların sıralanacağı bir bulvar yapılmasını emretti. Ringstrasse çağı (1857-1914) imparatorluk başkentinin kendini yeniden kurduğu dönemdir; Parlamento, Belediye, Üniversite, Opera ve müzeler bu hat üzerinde yükseldi.",
   kaynak:"Wien Geschichte Wiki, 'Ring': \"On December 20, 1857, Emperor Franz Joseph ordered the removal of the city walls and the construction of the Ringstraße\" · Die Welt der Habsburger, 'Ringstrassenzeit 1857-1914'" },
 
-{ kimlik:"m-015670","toprak":true,  t:"1859-06-24", b:"Solferino bozgunu ve Lombardiya'nın kaybı", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Franz Joseph'in bizzat komuta ettiği ordu Solferino'da ağır yenilgi aldı; imparatorun ordu komutanı olarak yetersizliği bu savaşla kanıtlanmış sayıldı. Avusturya Lombardiya'yı bıraktı, Toskana, Modena ve Parma'daki Habsburg yan kolları da topraklarını yitirdi. Savaşın yol açtığı insanî felaket Kızılhaç'ın kuruluş fikrini doğurdu.",
-  kaynak:"Die Welt der Habsburger, 'Schlacht von Solferino 1859': \"Die entscheidende Schlacht fand am 24. Juni 1859 bei Solferino statt\"; Franz Joseph şahsen komuta etti, Lombardiya bırakıldı, yan kollar kaybetti", yer_kon:[45.3833,10.7667] },
 
 { kimlik:"m-015838", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI ¦ Dikkat: yer_id BOŞ: Brünn/Brno yerleşim listesinde YOK (ölçüldü)","toprak":false,  t:"1866-01-01", b:"Mendel'in kalıtım yasalarını yayımlaması", tur:"kultur", onem:2, dunya:4, kapsam:"ic", etiket:["bilim","konu-bilim","konu-kultur"], yer_id:"",
   d:"Brünn'de öğretmenlik yapan rahip Gregor Mendel, bezelye melezleri üzerindeki deneylerinin sonuçlarını Brünn Doğa Tarihi Cemiyeti'nin bildirilerinde yayımladı. Çalışmanın önemi ancak ölümünden sonra, 1900 civarında anlaşıldı; genetik biliminin kurucu metnidir ve bir Habsburg taşra şehrinde yazılmıştır.",
@@ -555,10 +535,6 @@ window.KRONOLOJI_HABSBURG = [
 // VIII. İKİLİ MONARŞİ VE ÇÖKÜŞ (1867-1918)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-015874", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI (mevcut künyenin tarihi korundu; kaynak yalnız 1867 diyor)","toprak":true,  t:"1867-05-29", b:"Ausgleich — Avusturya-Macaristan ikili monarşisi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",  kapsam_genis:true,
-  etiket:["anayasa","milliyetcilik","konu-siyasi","konu-islahat","konu-hukuk"],
-  d:"Uzlaşma, Habsburg monarşisini iki egemen devletin birliğine dönüştürdü: her iki yarı kendi anayasası, hükûmeti ve meclisiyle donatıldı; ortak kalan yalnız hükümdar, ordu ve dış siyasetti. Königgrätz'in iç siyasî faturası budur ve 1918'e kadar imparatorluğun anayasal çerçevesi olarak kaldı.",
-  kaynak:"Die Welt der Habsburger / Der Erste Weltkrieg, 'Die Doppelmonarchie': \"Der Österreichisch-Ungarische Ausgleich 1867 verwandelte die Habsburgermonarchie in eine Verbindung zweier souveräner Staaten\"; her yarı kendi anayasası, hükûmeti ve halk temsiliyle · gün doğrulanmadı (kaynak yalnız 1867 diyor) · Gün: Závodszky Géza, «Habsburg–magyar kiegyezések», Történelemtanítás LII (2017/1-2), https://real.mtak.hu/208894/1/08_01_02_Zavodszky.pdf: Macar Temsilciler Meclisi yasayı 29 Mayıs 1867’de kabul etti · Kontler (2002), s. 240-241", yer_id:"Viyana", taraflar:["macaristan-habsburg","habsburg"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-015875 1867-05-29 «Ausgleich — Avusturya-Macaristan ikili monarşisinin kurulması» (kronoloji_macaristan.js) · GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-027883 1867-05-29 «Ausgleich (Uzlaşma): Macar Diyeti 1867:XII sayılı kanunu kabul etti, Avusturya-Macaristan ikili monarşisi kuruldu, Macaristan eşit ortak oldu» (devletler.js)" },
 
 { kimlik:"m-015894","toprak":false,  t:"1867-12-21", b:"Aralık Anayasası — temel haklar ve hukuk devleti", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],

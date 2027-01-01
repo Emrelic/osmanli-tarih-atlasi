@@ -247,11 +247,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Varna bozgunundan sonra kralsız kalan ülkede soylu meclisi, küçük yaştaki V. László adına Hunyadi'yi naip seçti; Hunyadi bu makamda 1453'e kadar fiilî devlet başkanı olarak kaldı.",
   kaynak:"akademik: Engel (2001), s. 293-295", yer_id:"Peşte" },
 
-{ kimlik:"m-009655","toprak":false,  t:"1448-10-17", devlet:"macaristan", b:"İkinci Kosova Savaşı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"",
-  d:"Hunyadi'nin komutasındaki haçlı ordusu, II. Murad karşısında üç gün süren savaşta ağır biçimde yenildi; Sırp Despotu Brankoviç'in tarafsız kalması Hunyadi'nin geri çekilişini daha da zorlaştırdı. Bozgun, Balkanlar'da büyük ölçekli bir haçlı seferinin son ciddi girişimi oldu.",
-  kaynak:"TDV `kosova`: İkinci Kosova Savaşı'nın Osmanlı zaferiyle sonuçlandığı, Hunyadi'nin ordusunun dağıldığı anlatılır", yer_kon:[42.63,21.12] },
 
 { kimlik:"m-009776","toprak":false,  t:"1456-07-22", devlet:"macaristan", b:"Nándorfehérvár (Belgrad) Kuşatmasının püskürtülmesi", tur:"savas", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -420,11 +415,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Rudolf'un imzaladığı barışla Kraliyet Macaristanı'ndaki Protestan soyluların din özgürlüğü, anayasal ayrıcalıkları ve Erdel'in bağımsızlığı resmen tanındı; bu, Habsburg merkezîleşmesine karşı Macar anayasacılığının kazandığı ilk büyük zaferdi.",
   kaynak:"akademik: Kontler (2002), s. 155" },
 
-{ kimlik:"m-012055","toprak":false,  t:"1606-11-11", devlet:"macaristan-habsburg", b:"Zitvatorok Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  yer_id:"",
-  d:"Bocskai ayaklanmasının da baskısıyla imzalanan barış, on üç yıl süren savaşı sona erdirdi ve Osmanlı ile Habsburg'u ilk kez protokolde eşit hükümdarlar olarak tanıdı; sınırlar büyük ölçüde değişmedi ama Macaristan'ın üçlü bölünmesi fiilen kalıcı hâle geldi.",
-  kaynak:"TDV `zitvatorok-antlasmasi`: antlaşmanın Osmanlı-Habsburg savaşını sona erdirdiği ve protokolde eşitlik getirdiği anlatılır", yer_kon:[47.855,18.242] },
 
 { kimlik:"m-012130","toprak":false,  t:"1613-10-23", devlet:"erdel", b:"Bethlen Gábor'un Erdel prensi seçilmesi", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","konu-hanedan"],
@@ -522,11 +512,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Sürgündeki Rákóczi, Lehistan'dan Macaristan'a geçerek 'Recrudescunt' manifestosuyla Habsburg'a karşı silahlı direnişi ilan etti; ağır vergilere ve dinî baskıya öfkeli hajdú ve köylü kitleleri kısa sürede onun Kuruc ordusuna katıldı. Sekiz yıl sürecek bağımsızlık savaşı böyle başladı.",
   kaynak:"akademik: Kontler (2002), s. 170-171 — TDV `tokoli-imre` maddesinde Kuruc geleneğinin Thököly'den Rákóczi'ye devri anılır", yer_kon:[49.4467,24.95] },
 
-{ kimlik:"m-013115", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün: Köpeczi 2007 (m-038872 kaydı): «1704. július 6-án»","toprak":false,  t:"1704-07-06", devlet:"erdel", b:"Rákóczi'nin Erdel Prensi seçilmesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","konu-hanedan"],
-  yer_id:"Erdel Belgradı (Gyulafehérvár)",
-  d:"Erdel Meclisi, Habsburg'a karşı savaşı sürdüren Rákóczi'yi prens seçti; bu, hem savaşın meşruiyetini pekiştirdi hem de Erdel'i doğrudan bağımsızlık mücadelesinin bir parçası hâline getirdi.",
-  kaynak:"akademik: Kontler (2002), s. 171 · gün: Köpeczi 2007: «1704. július 6-án»",ic_not_liste3112:"t 1704-07-08 → 1704-07-06. m-038872 aynı olayın ikizidir; ikiz işi ayrı." },
 
 { kimlik:"m-013137","toprak":false,  t:"1707-06-13", devlet:"macaristan-habsburg", b:"Ónod Diyeti — Habsburg hanedanının tahttan indirildiğinin ilanı", tur:"kanun", onem:4, dunya:2, kapsam:"ic",
   etiket:["kanun","isyan","darbe-siyasi","konu-isyan","konu-darbe","konu-hanedan","konu-hukuk"],
@@ -540,11 +525,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Rákóczi'nin ordusu Habsburg kuvvetleri karşısında ağır bir yenilgiye uğradı; bozgun, savaşın askerî dengesini kesin biçimde Habsburg lehine çevirdi ve izleyen üç yılda Kuruc direnişi giderek geriledi.",
   kaynak:"akademik: Kontler (2002), s. 172", yer_id:"Trencsén (Trenčín)" },
 
-{ kimlik:"m-013187", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Magyar Nemzeti Levéltár, 'A szatmári béke' (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" ¦ Düzeltme: önceki gün 30 Nisan idi (Kontler'e dayandırılmış, sayfa okunmadı); kronoloji_habsburg.js aynı olayı 29 Kasım'da tutuyordu — ikisi de ulusal arşivin gününe hizalandı","toprak":false,  t:"1711-04-29", devlet:"macaristan-habsburg", gun:"29 Nisan 1711 (Nagykároly'da imza); Majtény ovasında silah bırakma 1 Mayıs; onay 26 Mayıs 1711, Viyana", b:"Szatmár Barışı", tur:"antlasma", onem:5, dunya:2, kapsam:"ic",
-  etiket:["antlasma","isyan","konu-diplomasi","konu-isyan"],
-  
-  d:"Rákóczi'nin yokluğunda general Károlyi Sándor'un imzaladığı barış, Kuruc askerlerine genel af ve Macar anayasal ayrıcalıklarının (soylu vergi muafiyeti, Diyet'in yasama hakkı) tanınmasını sağladı; buna karşılık Habsburg hanedanının kalıtsal egemenliği kesinleşti. Barış, Habsburg-Macar ilişkilerini bir asır boyunca nispeten istikrarlı bir uzlaşmaya oturttu.",
-  kaynak:"Magyar Nemzeti Levéltár, 'A szatmári béke' (sayfa okundu): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" · \"a ratifikálásra pedig május 26-án Bécsben került sor\" · akademik: Kontler (2002), s. 172-173 (sayfa okunmadı) — ikisi de ulusal arşivin gününe hizalandı", yer_id:"Szatmár (Satu Mare)" },
 
 { kimlik:"m-013184","toprak":false,  t:"1711-02-21", devlet:"macaristan-habsburg", b:"Rákóczi'nin sürgüne gitmesi", tur:"son", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","son","konu-siyasi","konu-hanedan","konu-demografi"],
@@ -720,11 +700,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"1848 Nisan Yasaları'yla ilke olarak kaldırılan serfliğin toprak beylerine devlet tarafından ödenecek tazminatının usulleri, Bach döneminde tamamlandı; düzenleme köylü mülkiyetini hukuken kesinleştirse de büyük toprak sahiplerini malî olarak kayırdı.",
   kaynak:"akademik: Evans (2006), s. 280-281" },
 
-{ kimlik:"m-015671","toprak":false,  t:"1859-06-24", devlet:"macaristan-habsburg", b:"Solferino bozgununun Bach sisteminin çöküşünü hızlandırması", tur:"kriz", onem:3, dunya:4, kapsam:"dis",
-  etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
-  yer_id:"",
-  d:"İtalya'daki bozgun, Viyana'nın malî ve siyasî krizini derinleştirdi; Macaristan'da pasif direniş siyaseti bu zayıflamadan güç alarak anayasal müzakere zeminini genişletti — Ausgleich'a giden sürecin ilk ciddi kırılma noktalarından biriydi.",
-  kaynak:"akademik: Kontler (2002), s. 236", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:4", yer_kon:[45.3833,10.7667] },
 
 { kimlik:"m-015736","toprak":false,  t:"1861-04-02", devlet:"macaristan-habsburg", b:"Deák Ferenc'in 'Húsvéti cikk' (Paskalya Makalesi) ile uzlaşma çerçevesini önermesi", tur:"siyaset", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],

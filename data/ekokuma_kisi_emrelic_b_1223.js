@@ -391,7 +391,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-sapur-1",
   "baslik": "I. Şâpûr kimdir?",
   "olay": [
-   "0260-01-01|Edessa Savaşı: I. Şâpûr Roma imparatoru Valerianus'u yenip esir aldı",
+   "0260-01-01|Edessa Savaşı: Şapur I Roma imparatoru Valerianus’u yakalayıp esir aldı",
    "0272-01-01|I. Şâpûr öldü"
   ],
   "kisa": "Sâsânî devletinin ikinci hükümdarı; Roma imparatoru Valerianus'u esir alan şah.",
@@ -406,7 +406,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-sapur-1",
   "baslik": "I. Şâpûr nasıl hatırlandı?",
   "olay": [
-   "0260-01-01|Edessa Savaşı: I. Şâpûr Roma imparatoru Valerianus'u yenip esir aldı",
+   "0260-01-01|Edessa Savaşı: Şapur I Roma imparatoru Valerianus’u yakalayıp esir aldı",
    "0272-01-01|I. Şâpûr öldü"
   ],
   "kisa": "Kendi anıtlarında muzaffer kral; Romalı ve Hristiyan yazarlarda hile ve ilahi ceza anlatıları.",
@@ -935,7 +935,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-adududdevle",
   "baslik": "Adudüddevle kimdir?",
   "olay": [
-   "0949-07-01|İmâdüddevle Ali öldü; Adudüddevle Fars hâkimi olarak amcasının yerine geçti",
+   "0949-07-02|Adudüddevle Fars hâkimi oldu (amcası İmâdüddevle Ali’nin ölümü)",
    "0977-12-23|Adudüddevle Bağdat'ta Bahtiyâr'ı bertaraf edip halifenin huzuruna çıktı: Büveyhî Irak koluna Adudüddevle hâkim oldu",
    "0983-03-26|Adudüddevle Bağdat'ta öldü; Büveyhî birliği çözülmeye başladı"
   ],
@@ -951,7 +951,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-adududdevle",
   "baslik": "Adudüddevle'nin vakıf ve ilim mirası",
   "olay": [
-   "0949-07-01|İmâdüddevle Ali öldü; Adudüddevle Fars hâkimi olarak amcasının yerine geçti",
+   "0949-07-02|Adudüddevle Fars hâkimi oldu (amcası İmâdüddevle Ali’nin ölümü)",
    "0977-12-23|Adudüddevle Bağdat'ta Bahtiyâr'ı bertaraf edip halifenin huzuruna çıktı: Büveyhî Irak koluna Adudüddevle hâkim oldu",
    "0983-03-26|Adudüddevle Bağdat'ta öldü; Büveyhî birliği çözülmeye başladı"
   ],
@@ -1351,7 +1351,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-nabopolassar",
   "baslik": "Nabopolassar kimdir?",
   "olay": [
-   "-0625-01-01|Yeni Babil Devleti: Yeni Babil: Nabopolassar tahta çıkar",
+   "-0625-01-01|Nabopolassar Babil'de tahta çıktı: Yeni Babil Devleti başladı",
    "-0604-09-07|Nabopolassar öldü, II. Nabukadnezar Babil tahtına çıktı"
   ],
   "kisa": "Yeni Babil hanedanının kurucusu; Medlerle birlikte Asur imparatorluğunu yıkan kral.",
@@ -1366,7 +1366,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-nabopolassar",
   "baslik": "Nabopolassar nasıl hatırlandı?",
   "olay": [
-   "-0625-01-01|Yeni Babil Devleti: Yeni Babil: Nabopolassar tahta çıkar",
+   "-0625-01-01|Nabopolassar Babil'de tahta çıktı: Yeni Babil Devleti başladı",
    "-0604-09-07|Nabopolassar öldü, II. Nabukadnezar Babil tahtına çıktı"
   ],
   "kisa": "Kendisine 'hiç kimsenin oğlu' diyen kurucu.",

@@ -243,7 +243,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T1B_1223 = [
 // ---- Mesolongi (1826) — seyir kartı zaten var: yun14-mesolongi-cikis-1826 ----
 { id:"sa-mesolongi-rakam", tur:"savas-hikayesi",
   baslik:"Mesolongi kuşatması sayılarla",
-  olay:["1826-04-22|Missolonghi'nin düşüşü"],
+  olay:["1826-04-22|Missolonghi (Mesolongi) düştü"],
   kisa:"Yaklaşık bir yıllık kuşatma; çıkışa katılan 7 bin kişiden 1-2 bini kurtuldu.",
   metin:"İkinci kuşatma 15 Nisan 1825'te başladı, eski takvimle 10 Nisan 1826'ya kadar sürdü. İlk Osmanlı kuvveti 20 bindi: 8 bini profesyonel asker, geri kalanı düzensiz Arnavutlar ve siper işinde çalıştırılan yaklaşık 4 bin Rum. İbrahim Paşa 10 bin yeni Mısır askeriyle takviye edildi. Sonunda şehirde 9 bin kişi vardı (3.500 erkek, 1.000 işçi, 4.500 kadın ve çocuk); 7 bini çıkışa katılacak güçteydi. Kaçmaya çalışan bu 7 binden yalnız 1.000-2.000'i sağ kurtuldu. Kuşatanların kayıp toplamı okunan bölümde yoktur.",
   kesinlik:"kesin",

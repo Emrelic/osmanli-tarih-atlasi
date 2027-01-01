@@ -20,7 +20,7 @@ window.EKOKUMA_TARTISMA_1216K = [
 {
   id: "tartisma-almanya-1914-ittifak-karari-kimin", tur: "tartisma-meselesi", yayin_adayi: false,
   baslik: "1914 Osmanlı-Alman ittifakı: kararı kimler verdi?",
-  olay: ["1914-08-02|Osmanlı-Alman gizli ittifak antlaşması"],
+  olay: ["1914-08-02|İstanbul'da Osmanlı-Alman gizli ittifak antlaşmasının imzalanması"],
   kisa: "2 Ağustos 1914'te imzalanan gizli ittifaktan kabine ve Meclis habersizdi. Karar küçük bir çevrede mi verildi, Kayzer'in rolü neydi?",
   metin: "Gazel (2019) imza gününü 2 Ağustos 1914 olarak, Yeniköy'deki Said Halim yalısında, Said Halim ile Wangenheim arasında verir; imzaya kadar yalnızca Said Halim, Enver, Talat ve Halil Bey'in haberdar olduğunu yazar. Padişah yetki belgesinin tarihi 31 Temmuz'dur; literatürdeki '25 Temmuz' belgeyle desteklenmez. Karpat (2004) de karar çevresini dört beş kişiyle sınırlar ve Wangenheim'in reddettiği teklifi Kayzer'in geçersiz kıldığını aktarır. Ara günler ayrışır: Karpat 28 Temmuz'da resmî teklif der, Gazel 27 Temmuz'da görüşmelerin fiilen başladığını yazar.",
   kesinlik: "tartismali",

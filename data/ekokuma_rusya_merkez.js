@@ -58,7 +58,7 @@ window.EKOKUMA_RUSYA_MERKEZ = [
 
 { id:"rusya-mogol-istilasi-1237-1240", tur:"sebep-sonuc",
   baslik:"Moğol İstilası (1237-1240): Kiev Rus'unun Çöküşü ve Altın Orda'nın Doğuşu",
-  olay:["1240-01-01|Kiev","1237-01-01|Ryazan"],
+  olay:["1240-01-01|Kiev","1240-12-06|Kiev","1237-01-01|Ryazan"],
   kisa:"Moğollar 1237-1238'de Ryazan ve Vladimir-Suzdal'ı, 1239'da Pereyaslavl ve Çernigov'u vurdu, 1240'ta Kiev'i aldı. Kaynaklara göre Kiev'in düşmesiyle Kiev Rus'u devleti çöktü.",
   metin:"SEFER. Encyclopedia of Russian History'ye göre Moğol kuvvetleri 1237-1238'de Ryazan ve Vladimir-Suzdal'a saldırdı, 1239'da Pereyaslavl ve Çernigov'u harap etti, 1240'ta Kiev'i fethetti. Kaynak: 'Kiev Rus devleti, Kiev'in düşüşüyle çökmüş sayılır.' Bu çöküşü kolaylaştıran etken, parçalanmış ve zaten defalarca yağmalanmış bir ülkenin (bkz. `rusya-yaroslav-lyubech-parcalanma`) etkili savunmadan yoksun olmasıdır.\n\nSONRA. Batu (ö. 1255), Orta Avrupa seferinden dönen kuvvetlerle 1240'larda Kıpçak Hanlığı'nı kurdu. Rus kaynakları ve Batı yazarları hanlığa 'Altın Orda' der; Encyclopaedia of Islam geleneğinden gelen madde bu adı yanıltıcı bulur. Hanlığın iki başkenti vardı: Eski Saray (Saray-Batu) ve Yeni Saray (Saray-Berke). 1395'te Timur hanlığı geçti, Toktamış'ın ordusunu yendi ve başkentleri yerle bir etti.\n\nRUS TOPRAKLARININ DURUMU. Rus beyliklerinin hanlığın resmî parçası mı, haraçlı vasalı mı olduğu bilim dünyasında tartışmalıdır (bkz. `rusya-altin-orda-statu-tartismasi`). Rus kilisesi, kaynağa göre, 'Rus din adamları hanın esenliği için dua ettiği sürece' hanlar tarafından korunuyordu.\n\nGÜN. Kiev'in düşüş günü okunan kaynaklarda yok; atlas yıl hassasiyetinde (`1240-01-01`) tutar.",
   kesinlik:"kesin",

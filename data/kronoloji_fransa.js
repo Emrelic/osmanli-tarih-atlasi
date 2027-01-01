@@ -292,10 +292,6 @@ window.KRONOLOJI_FRANSA = [
 // Savoia · İngiltere'nin sınırlarını birden değiştirdi. ⇒ 4.
 // 📌 Azınlıkta kalan (italya=4) DOĞRUYDU. Çoğunluğa uymak yanlış olurdu —
 // bu, "veri doğru, rapor yanlış" dersinin puanlama yüzü.
-{ kimlik:"m-011361", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «paix du Cateau-Cambrésis» https://www.larousse.fr/encyclopedie/divers/paix_du_Cateau-Cambr%C3%A9sis/112114 — «le second entre la France et l'Espagne (3 avril)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":true,  t:"1559-04-03", b:"Cateau-Cambrésis Antlaşması — İtalyan Savaşları'nın sona ermesi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Altmış beş yıllık İtalyan Savaşları'nı bitiren antlaşmayla Fransa İtalya'daki iddialarının çoğundan vazgeçti ama Calais'yi İngiltere'den geri aldı. Barış, iki büyük Katolik gücü artık kendi ülkelerindeki Protestan hareketiyle yüzleşmeye serbest bıraktı.",
-  kaynak:"Larousse, Encyclopédie, «paix du Cateau-Cambrésis» https://www.larousse.fr/encyclopedie/divers/paix_du_Cateau-Cambr%C3%A9sis/112114 — «le second entre la France et l'Espagne (3 avril)»", yer_kon:[50.097,3.539] },
 
 { kimlik:"m-011366", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Henri II» https://www.larousse.fr/encyclopedie/personnage/Henri_II/123592 — «blessé ... (30 juin 1559). La mort du souverain (10 juillet)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1559-07-10", b:"II. Henri'nin turnuva kazasında ölümü", tur:"olum", onem:4, dunya:1, kapsam:"ic", yer_id:"Paris",
   etiket:["hanedan","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -729,10 +725,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Victor Hugo'nun klasik tiyatro kurallarını çiğneyen oyunu 'Hernani'nin ilk gösterimi, klasisist ve romantik taraftarlar arasında salonda neredeyse yumruk yumruğa bir kavgaya dönüştü. Olay, Romantizm akımının Fransız sahnesindeki kesin zaferi olarak edebiyat tarihine geçti.",
   kaynak:"BnF Essentiels, 'La bataille d'Hernani' ve Larousse, 'bataille d'Hernani': ilk temsil 25 Şubat 1830, Comédie-Française" },
 
-{ kimlik:"m-015176","toprak":false,  t:"1833-07-08", b:"Hünkâr İskelesi Antlaşması'nın imzalanması", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
-  d:"Osmanlı'nın Rusya ile imzaladığı bu savunma ittifakı, Fransa ve İngiltere'de büyük kaygı yarattı; TDV maddesi olayı Fransa'nın Osmanlı Boğazlar siyasetine ilgisinin arttığı bir dönüm noktası olarak kaydeder. Antlaşma, Fransa'yı sonraki on yıllarda Osmanlı toprak bütünlüğünü destekleyen bir Boğazlar siyasetine yöneltti.",
-  kaynak:"TDV `fransa` maddesi (canlı) — \"1833: Hünkâr İskelesi Antlaşması\" · gün akademik literatürle çapraz kontrol edildi", yer_kon:[41.05,29.05] },
 
 { kimlik:"m-015314","toprak":false,  t:"1840-07-15", b:"Londra Antlaşması — Osmanlı toprak bütünlüğünün Avrupa güvencesi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"Londra",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
@@ -779,10 +771,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Charles Baudelaire'in şiir kitabı 'Les Fleurs du Mal' 'kamu ahlakına aykırılık' gerekçesiyle mahkemeye verildi ve altı şiiri yasaklandı. Dava, dönemin sanatsal özgürlük-sansür geriliminin ve modern şiirin doğuşunun simge olaylarından biridir.",
   kaynak:"Ministère de la Justice (justice.gouv.fr), «Les Fleurs du mal ou l'outrage à la morale publique» https://www.justice.gouv.fr/actualites/actualite/fleurs-du-mal-ou-loutrage-morale-publique — «Le 20 août 1857 s'ouvre devant la sixième chambre correctionnelle de la Seine le procès»" },
 
-{ kimlik:"m-015672", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «bataille de Solferino» https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737 — «bataille de Solferino (24 juin 1859)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1859-06-24", b:"Solferino Savaşı — İtalyan birliği için Fransız desteği", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","savas","konu-askeri"],
-  d:"III. Napolyon, Piedmont-Sardunya'nın yanında Avusturya'ya karşı savaşarak İtalyan birliği sürecini destekledi; muharebenin dehşet verici yaralı sayısı, İsviçreli tanık Henry Dunant'ı Kızılhaç'ı kurmaya yöneltti. Zafer karşılığında Fransa, Savoie ve Nice'i topraklarına kattı.",
-  kaynak:"Larousse, Encyclopédie, «bataille de Solferino» https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737 — «bataille de Solferino (24 juin 1859)»", yer_kon:[45.383,10.583] },
 
 
 { kimlik:"m-015784", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] EBSCO Research Starters, «Paris's Salon des Refusés Opens» https://www.ebsco.com/research-starters/history/pariss-salon-des-refuses-opens — «On May 15, 1863, two weeks after the official Salon opened its doors» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1863-05-15", b:"'Çayırda Öğle Yemeği' skandalı — Manet ve modern resmin doğuşu", tur:"kultur", onem:3, dunya:2, kapsam:"ic", yer_id:"Paris",
@@ -904,10 +892,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransız ve İngiliz kuvvetleri, Paris taksilerinin bile asker taşımaya seferber edildiği bir karşı taarruzla Alman ilerleyişini başkentin kapılarında durdurdu. Zafer, Almanya'nın hızlı zafer planını (Schlieffen Planı) çökertip savaşı dört yıl sürecek bir siper savaşına dönüştürdü.",
   kaynak:"Larousse, Encyclopédie, «Bataille de la Marne» https://www.larousse.fr/encyclopedie/divers/Bataille_de_la_Marne/131996 — «Le 5, l'armée de Maunoury ... attaque victorieusement le flanc de von Kluck»" },
 
-{ kimlik:"m-017107", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «bataille de Verdun» https://www.larousse.fr/encyclopedie/divers/bataille_de_Verdun/148592 — «Chronologie 1916 Bataille de Verdun (21 février-1er août)» ; standart ders kitabı bilgisi — dunya:5, ölçek ve simgesel önemi nedeniyle","toprak":false,  t:"1916-02-21", b:"Verdun Savaşı'nın başlaması", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
-  etiket:["askeri","savas","kayip","konu-askeri"],
-  d:"Alman ordusunun 'Fransa'yı kansızlıktan öldürmek' amacıyla başlattığı Verdun Savaşı, on ay süren ve iki taraftan yaklaşık 700 bin kayıpla sonuçlanan I. Dünya Savaşı'nın en kanlı muharebelerinden biri oldu. 'Onlar geçemeyecek' (Ils ne passeront pas) sözü, Fransız direnişinin simgesi hâline geldi.",
-  kaynak:"Larousse, Encyclopédie, «bataille de Verdun» https://www.larousse.fr/encyclopedie/divers/bataille_de_Verdun/148592 — «Chronologie 1916 Bataille de Verdun (21 février-1er août)»", yer_kon:[49.159,5.382] },
 
 { kimlik:"m-017127", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] dunya:5, Ortadoğu sınırlarının kalıcı belirleyicisi olması nedeniyle","toprak":true,  t:"1916-05-16", b:"Sykes-Picot Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", 
   etiket:["antlasma","diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],

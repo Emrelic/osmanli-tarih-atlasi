@@ -375,11 +375,6 @@ window.KRONOLOJI_BALKAN = [
 
 { taraflar:["bulgar-carligi", "osmanli"], kimlik:"m-008963", toprak:true, t:"1393-06-17", b:"Tırnova'nın düşüşü — Bulgar Krallığı'na son verildi", tur:"toprak-kayip", ic_not_t:"eski gün 1393-07-17 TDV'de yok; TDV «Tırnova (Bulgaristan)» ve «Bayezid I» (ham metin 14 Ekim 2026 okundu) 17 Haziran 1393 der — 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014), yerleşim uçlarıyla birlikte kaydırıldı.", onem:5, dunya:4, kapsam:"dis", etiket:["askeri", "toprak-kayip", "konu-askeri"], yer_id:"Tırnova", d:"Yıldırım Bayezid'in kuşatmasıyla başkent Tırnova düştü ve İvan Şişman'ın çarlığı fiilen sona erdi; Vidin'de İvan Sratsimir'in yönetimindeki ikinci parça üç yıl daha direnecektir. TDV maddesi olayı doğrudan 'Bulgar Krallığı'na son verildi' diye özetliyor.", ic_not_d:"Tarih yerlesimler.js ve devletler.js'teki Tırnova kayıtlarıyla birebir eşleşiyor.", kaynak:"TDV İslâm Ansiklopedisi, «Tırnova (Bulgaristan)» https://islamansiklopedisi.org.tr/tirnova--bulgaristan — «şehri tekrar zaptetti (17 Haziran 1393)» ; TDV `bulgaristan`: 1393'te Tırnova düştü, Bulgar Krallığı'na son verildi.", odak_yer:["Tırnova"], ic_not_ikiz:"İKİZ-0101: aynı olayı anlatan maddeler birleştirildi. «Tırnova düştü» (m-024225, devletler.js, 1393-06-17) notu: eski gün 1393-07-17; 14 Ekim 2026 Emre kararıyla TDV gününe çekildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-009000","toprak":true,  taraflar:["bulgar-carligi"], t:"1395-06-03", b:"Niğbolu kalesi Osmanlı'ya geçti", tur:"toprak-kayip",
-  onem:2, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Niğbolu",
-  d:"Yıldırım Bayezid, Eflak seferindeki Rovine baskınının ardından Niğbolu kalesini de ele geçirdi; bazı anonim Bulgar kroniklerine göre fetih 3 Haziran 1395'te gerçekleşti. Bir yıl sonra bu kale, Haçlı ordusunun bozguna uğratıldığı meydan savaşına sahne olacaktır.",
-  kaynak:"TDV `nigbolu`: 'Bazı anonim Bulgar kronikleri bu fethin 3 Haziran 1395'te gerçekleştiğini belirtir.'" },
 
 { taraflar:["osmanli", "macaristan", "vidin-carligi"], kimlik:"m-009013", toprak:false, t:"1396-09-25", b:"Niğbolu — Avrupa'nın son büyük haçlı seferi bozguna uğradı", tur:"savas", onem:5, dunya:4, kapsam:"dis", etiket:["askeri", "konu-askeri"], yer_id:"Niğbolu", d:"Macar Kralı Sigismund önderliğindeki uluslararası Haçlı ordusu, Vidin'e girdikten sonra Yıldırım Bayezid komutasındaki Osmanlı kuvvetlerine Niğbolu önlerinde ağır bir yenilgiye uğradı; bu zafer Osmanlı'nın Bulgar topraklarındaki hâkimiyetini kalıcılaştırdı. Zsigmond güçlükle kaçabildi. Bozgun, Osmanlı'nın Tuna sınırındaki ilerleyişini artık hiçbir koalisyonun tek seferde durduramayacağını gösterdi ve Macaristan'ı sürekli bir sınır savaşı devletine dönüştürdü.", ic_not_d:"Bu maddedeki dunya değeri kronoloji_bizans.js ile eşleştirildi (dunya:4); kronoloji_macaristan.js AYNI olaya dunya:3 veriyor — iki dosya arasında ÇELİŞKİ var, koordinatöre bildirilir.", kaynak:"TDV `nigbolu`: '21 Zilhicce 798 / 25 Eylül 1396' tarihinde Sigismund'un Haçlı ordusunun bozguna uğratıldığı belirtiliyor. · TDV `nigbolu`: Niğbolu Savaşı'nın Haçlı ordusunun bozgunuyla sonuçlandığı ve Zsigmond'un canını güçlükle kurtardığı anlatılır · TDV `nigbolu-savasi` (25 Eylül 1396)", odak_yer:["Niğbolu", "Vidin"], ic_not_ikiz:"İKİZ-0101: aynı olayı anlatan maddeler birleştirildi. «Niğbolu Savaşı — Haçlı ordusunun bozgunu» (m-009011, kronoloji_macaristan.js, 1396-09-25) metni: «Zsigmond'un çağrısıyla toplanan Avrupa haçlı ordusu, Yıldırım Bayezid karşısında Niğbolu'da ağır bir yenilgiye uğradı; Zsigmond kendisi güçlükle kaçabildi. Bozgun, Osmanlı'nın Tuna sınırındaki ilerleyişini artık hiçbir koalisyonun tek seferde durduramayacağını gösterdi ve Macaristan'ı sürekli bir sınır savaşı devletine dönüştürdü.» ‖ «Niğbolu Savaşı: Vidin'e giren Haçlılar, Yıldırım Bayezid'e yenildi» (m-024249, devletler.js, 1396-09-25) ‖ «Niğbolu Haçlı Seferi'ne öncülük etti» (m-024250, devletler.js, 1396-09-25)" },
 
@@ -422,11 +417,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Osman Paşa'nın beş ay boyunca üç büyük Rus taarruzunu (20-21 Temmuz, 30 Temmuz, 11-12 Eylül 1877) püskürttüğü Plevne savunması, kuşatma altında erzağın tükenmesiyle sona erdi ve Osman Paşa teslim oldu; savunma, savaşın en uzun ve en çok kayıp verilen cephesiydi ve Rus ilerleyişini beş ay geciktirdi.", ic_not_d:"Tarih yerlesimler.js'teki Plevne kaydıyla (d: bulgaristan başlar 1877-12-10) birebir eşleşiyor.",
   kaynak:"TDV `plevne`: 'Temmuz ve Aralık 1877 ayları arasında cereyan eden meşhur kuşatma' — TDV tam gün vermiyor, teslim tarihi akademik kaynaktan (Crampton, 2005) alındı." },
 
-{ taraflar: ["rusya", "osmanli"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `sofya`: Rus kuvvetlerinin şehri 3 Ocak 1878'de işgal ettiği belirtiliyor — gün yerlesimler.js kaydıyla (1878-01-04) karşılaştırıldı, bir günlük fark not edildi, yerlesimler.js'teki tarih esas alındı.", kimlik:"m-016142","toprak":true,  t:"1878-01-04", b:"Sofya Rus kuvvetlerince işgal edildi", tur:"toprak-kayip",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"],
-  yer_id:"Sofya",
-  d:"Rus ordusu Sofya'yı işgal etti; bu tarih şehirde Osmanlı idaresinin sona erişini işaretler ve bir yıl sonra (1879) Sofya'nın yeni kurulan Bulgaristan Prensliği'nin başkenti seçilmesinin önünü açtı.", ic_not_d:"Tarih yerlesimler.js'teki Sofya kaydıyla (d: bulgaristan biter 1878-01-04) birebir eşleşiyor.",
-  kaynak:"TDV `sofya`: Rus kuvvetlerinin şehri 3 Ocak 1878'de işgal ettiği belirtiliyor." },
 
 // ═══════════════════════════════════════════════════════════════════
 // BULGARİSTAN PRENSLİĞİ (1878-1908) — Osmanlı'ya tâbi özerk prenslik
@@ -533,10 +523,6 @@ window.KRONOLOJI_BALKAN = [
   kaynak:"TDV `bosna-hersek`: '...I. Tvrtko... ayrı bir krallık...' · gün akademik kaynaklarda tartışmalı (Ekim 1377 civarı öne sürülüyor ama kesin gün birincil doğrulanamadı). · Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: bosna-i-hercegovina, https://www.enciklopedija.hr/clanak/bosna-i-hercegovina (19.12.2026 okundu). Kaynağın verdiği: 1377 sonbaharı (Tvrtko kraliyet tacını aldı) [yalnız yıl teyitli; gün teyitsiz]", ic_not_ikiz:"IKIZ-3112: devletler.js 1377-01-01 «Tvrtko I tarafından krallık ilan edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 
-{ kimlik:"m-008890","toprak":false,  odak_yer:["Yayça"], taraflar:["bosna-kralligi"], t:"1388-08-27", b:"Bileća Meydan Savaşı — Osmanlı akınının ilk büyük yenilgisi", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
-  d:"Osmanlı akıncı kuvvetleri Hersek bölgesine düzenlediği bir seferde, Vlatko Vuković komutasındaki Bosna kuvvetleri tarafından Bileća'da ağır bir yenilgiye uğratıldı — Osmanlı'nın Balkanlar'da aldığı ilk büyük meydan yenilgilerinden biri.",
-  kaynak:"Hasan Yılmazyaşar – Gültekin Teoman, «Karacahisar Kalesi'nde Bulunan Bir Sikkenin İzinde: Ramazan 790 Tarihli I. Murad Sikkeleri», Belleten 87/309 (2023), s. 489-525, https://belleten.gov.tr/tam-metin/3733/tur — Ragusa Kroniği'ne dayanarak Bileća bozgunu 27 Ağustos 1388 (tam metin okundu 30.12.2026). Atlas verisi dayanak değildir." },
 
 { kimlik:"m-008901", ic_not_umit_3012:"30.12.2026: gün teyidi YAPILAMADI — Serbian Orthodox Fundamentals (CEU Press 2003) için yalnız arama parçası görüldü, tam metin erişime kapalı; teyit sayılmaz.","toprak":false,  odak_yer:["Yayça"], taraflar:["bosna-kralligi"], t:"1389-06-15", b:"I. Kosova Savaşı'na katılım — Balkan ittifakının çöküşü", tur:"savas",
   onem:3, dunya:4, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
@@ -643,15 +629,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Mora'daki Rum isyancıların müslüman ahaliye yönelik katliamlarına misilleme olarak Osmanlı kuvvetleri Sakız adasındaki Rum nüfusa yönelik büyük bir katliam gerçekleştirdi; on binlerce kişi öldürüldü, on binlercesi köle olarak satıldı.",
   kaynak:"TDV `yunanistan`: 'Mora'daki isyancıların müslümanları katletmesine misilleme olarak Osmanlı kuvvetlerinin Sakız adasında Rumlar'a karşı yaptığı katliam Avrupa'da büyük yankı uyandırdı.' Gün TDV'de yok; dayanak: standart akademik kaynak (başlangıç ~2 Nisan 1822, kesin gün kaynaklar arası değişir)." },
 
-{ kimlik:"m-014959", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] data/savaslar.js:255 ('Tripoliçe'nin geri alınışı', 1825-06-22, galip: misir-kavalali) — zaten doğrulanmış kayıt; TDV `navarin`de de bağlam teyit edildi.","toprak":true,  odak_yer:["Mora (Tripoliçe)"], taraflar:["yunanistan"], t:"1825-06-22", b:"Tripoliçe'nin Mısır kuvvetlerince geri alınması", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"], yer_id:"",
-  d:"İbrâhim Paşa kumandasındaki Mısır ordusu, 1821'de isyancıların ele geçirdiği Mora'nın eski eyalet merkezi Tripoliçe'yi geri aldı; Mısır seferinin isyanı bastırmadaki en önemli askerî kazanımlarından biriydi.",
-  kaynak:"zaten doğrulanmış kayıt; TDV `navarin`de de bağlam teyit edildi." },
 
-{ kimlik:"m-014986","toprak":true,  odak_yer:["Missolonghi"], ic_not_odak:"ODAK-3112: Missolonghi düştü", taraflar:["yunanistan"], t:"1826-04-22", b:"Missolonghi'nin düşüşü", tur:"savas",
-  onem:4, dunya:3, kapsam:"dis", etiket:["askeri","kayip","konu-askeri"], yer_id:"",
-  d:"Yunan direnişinin sembol kalelerinden Missolonghi, uzun bir kuşatmanın ardından Osmanlı-Mısır kuvvetlerinin eline geçti; halkın büyük bölümü açlıktan öldü ya da bir çıkış harekâtı sırasında kırıldı. Lord Byron'ın daha önce burada ölmüş olması olayın Avrupa'daki sempatiyi artırmasında etkili oldu.",
-  kaynak:"Akyay, 'Georgios Zalokostas ve 1826 Mesolongi Kuşatması', Trakya Üniv. Balkan Araştırma Enstitüsü Dergisi 11(2) (Aralık 2022), https://dergipark.org.tr/tr/download/issue-full-file/74861 (19.12.2026 okundu). Kaynağın verdiği: 10/22 Nisan 1826 gecesi (Jülyen/Gregoryen) çıkış ve düşüş" },
 
 { kimlik:"m-015010","toprak":false,  odak_yer:["Anabolu (Nauplion)","Atina"], taraflar:["yunanistan"], t:"1827-07-06", b:"Londra Protokolü imzalandı", tur:"diplomasi",
   onem:4, dunya:4, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
@@ -762,20 +740,12 @@ window.KRONOLOJI_BALKAN = [
   kaynak:"bulunamadı — TDV `yunanistan` bu olayı anmıyor; dayanak: standart akademik/resmî kaynak (Uluslararası Olimpiyat Komitesi resmî sitesi olympics.com, Britannica).; 19.12.2026: EB1911, Treccani ve Hrvatska enciklopedija'da arandı, bulunamadı" },
 
 
-{ kimlik:"m-016542", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] data/savaslar.js:267 ('Dömeke', 1897-05-17, seri:yunan, galip:osmanli) — zaten doğrulanmış kayıt. TDV `yunanistan`: 'Yunanistan bu savaşta ağır bir yenilgiye uğradı ve Osmanlı ordusunun ilerlemesi büyük güçlerin aracılığıyla durduruldu.'","toprak":false,  odak_yer:["Dömeke"], ic_not_odak:"ODAK-3112: Dömeke savaşı", taraflar:["yunanistan"], t:"1897-05-17", b:"Dömeke Savaşı", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","savas","konu-askeri"], yer_id:"",
-  d:"Osmanlı ordusu, Teselya cephesinde ilerleyerek Yenişehir ve Çatalca'nın ardından Dömeke'de Yunan ordusunu kesin biçimde bozguna uğrattı. Savaş II. Abdülhamid devrinin tek kesin askerî zaferi olarak kalsa da büyük devletlerin araya girmesiyle kazanılan topraklar Yunanistan'a iade edildi.",
-  kaynak:"zaten doğrulanmış kayıt. TDV `yunanistan`: 'Yunanistan bu savaşta ağır bir yenilgiye uğradı ve Osmanlı ordusunun ilerlemesi büyük güçlerin aracılığıyla durduruldu.'" },
 
 { kimlik:"m-016546","toprak":true,  taraflar:["yunanistan"], t:"1897-12-18", b:"Girit'in özerkliğinin ilanı", tur:"siyaset",
   onem:5, dunya:3, kapsam:"dis", etiket:["siyaset","toprak-kazanc","konu-askeri","konu-siyasi"], yer_id:"Kandiye (Girit)",
   d:"Osmanlı'nın savaşı kazanmasına rağmen İngiltere, Rusya, Fransa ve İtalya, Girit'i Osmanlı hâkimiyetinde ama tarafsız ve özerk bir vilâyet ilan etti. Adanın başına padişahın büyük güçlerin onayıyla beş yıllığına atayacağı bir vali geçecekti.",
   kaynak:"TDV `girit`: '...İngiltere, Rusya, Fransa ve İtalya, 2 Mart 1897 tarihli notada bahsedilen Girit'in muhtariyetini ilân ettiler (18 Aralık 1897)... Almanya ile Avusturya ise karara katılmadılar.'" },
 
-{ kimlik:"m-016570","toprak":false,  taraflar:["yunanistan"], t:"1898-12-22", b:"Prens George'un Girit fevkalade komiseri olması", tur:"siyaset",
-  onem:4, dunya:2, kapsam:"dis", etiket:["siyaset","konu-siyasi"], yer_id:"Hanya",
-  d:"Büyük güçler, Yunan kralının ikinci oğlu Prens George'u Girit'e üç yıllığına fevkalade komiser olarak atadı; adadaki dört büyük devlet askerî kuvveti görevine başladıktan sonra adadan çekilmeye başladı. Bâbıâli'nin itirazlarına rağmen Girit fiilen Yunan yönetimine geçti.", ic_not_d:"Bu tarih, data/yerlesimler.js'teki yaklaşık tarihten (1898-12-01) üç hafta sonradır — TDV'nin kesin günü kullanıldı.",
-  kaynak:"TDV `girit`: 'Büyük devletler Yunan kralının oğlu Prens George'un üç yıl müddetle fevkalâde komiser sıfatı ile Girit'e tayin edilmesini kabul ettiler ve durumu 19 Kasım 1898'de Bâbıâli'ye bildirdiler. Prens George'un 22 Aralık 1898'de adada görevine başlaması üzerine...'" },
 
 { kimlik:"m-016623", ic_not_umit_3012:"30.12.2026: gün teyit edilemedi; yalnız arama parçası görülen eserin tam metni erişime kapalı (okunmadı), eski gün korundu. Aday gün BORC-DEFTERI B-UMIT3012-PARCA.","toprak":false,  taraflar:["yunanistan"], t:"1901-11-08", b:"Evangelika — İncil çevirisi ayaklanması", tur:"kultur",
   onem:3, dunya:1, kapsam:"ic", etiket:["kultur","din","dil","konu-isyan","konu-din","konu-kultur"], yer_id:"Atina",
@@ -792,10 +762,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Jön Türk ihtilâlinden bir yıl sonra Yunan ordusunda da benzer bir askerî ihtilâl gerçekleşti. Atina'nın Gudi banliyösünde toplanan subaylar hükümete reform dayattı; askerî yönetim kısa süre sonra Giritli politikacı Eleftherios Venizelos'u ülkeye davet etti.",
   kaynak:"TDV `yunanistan`: 'Jön Türk ihtilâlinden bir yıl sonra Yunanistan'da da benzer bir askerî ihtilâl gerçekleşti (Gudi ihtilâli) ve askerî yönetim bir süre sonra Giritli politikacı Eleftherios Venizelos'u Yunanistan'a davet etti.'" },
 
-{ kimlik:"m-016772","toprak":false,  taraflar:["yunanistan"], t:"1910-05-09", b:"Girit Millî Meclisi'nin Yunan kralı adına açılması", tur:"siyaset",
-  onem:4, dunya:2, kapsam:"dis", etiket:["siyaset","konu-siyasi"], yer_id:"Kandiye (Girit)",
-  d:"Girit Millî Meclisi, büyük devletlerin itirazına rağmen 'Helenler'in kralı' adına açıldı ve mebuslar kral adına yemin ettirildi; müslüman mebuslarla ihtilâf çıkması üzerine Venizelos'un teklifiyle meclis, müslüman mebusları bir daha toplantılara kabul etmeme kararı aldı.",
-  kaynak:"TDV `girit`: 'Girit Millî Meclisi 9 Mayıs 1910'da Helenler'in kralı adına açıldı; mebuslar kral adına yemin ettirildiler... Girit hükûmet reisi Venizelos'un teklifi üzerine millî meclis 30 Mayıs'ta müslüman mebusları toplantılara artık kabul etmemeye karar verdi.'" },
+{ kimlik:"m-016772", toprak:false, taraflar:["yunanistan", "girit-devleti"], t:"1910-05-09", b:"Girit Millî Meclisi'nin Yunan kralı adına açılması", tur:"siyaset", onem:4, dunya:2, kapsam:"dis", etiket:["siyaset", "konu-siyasi"], yer_id:"Kandiye (Girit)", d:"Girit Millî Meclisi, büyük devletlerin itirazına rağmen 'Helenler'in kralı' adına açıldı ve mebuslar kral adına yemin ettirildi; müslüman mebuslarla ihtilâf çıkması üzerine Venizelos'un teklifiyle meclis, müslüman mebusları bir daha toplantılara kabul etmeme kararı aldı. Müslüman mebuslar 30 Mayıs 1910'da meclisten dışlandı.", kaynak:"TDV `girit`: 'Girit Millî Meclisi 9 Mayıs 1910'da Helenler'in kralı adına açıldı; mebuslar kral adına yemin ettirildiler... Girit hükûmet reisi Venizelos'un teklifi üzerine millî meclis 30 Mayıs'ta müslüman mebusları toplantılara artık kabul etmemeye karar verdi.' · TDV İslâm Ansiklopedisi, GİRİT maddesi, https://islamansiklopedisi.org.tr/girit", odak_yer:["Girit"], ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Girit meclisi Yunan kralı adına açıldı; 30 Mayıs 1910'da Müslüman mebuslar meclisten dışlandı.» (m-028781, devletler.js, 1910-05-09)" },
 
 { kimlik:"m-016781","toprak":false,  taraflar:["yunanistan"], t:"1910-10-06", b:"Venizelos'un başbakan olması", tur:"siyaset",
   onem:5, dunya:3, kapsam:"ic", etiket:["siyaset","konu-siyasi"], yer_id:"Atina",
@@ -831,15 +798,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Kral Aleksandros, Tatoi'deki kraliyet arazisinde bir maymun tarafından ısırılması sonucu gelişen kan zehirlenmesinden yirmi yedi yaşında öldü. Ani ölüm, sürgündeki babası Konstantinos'un geri çağrılmasına ve seçimlerde Venizelos'un iktidarı kaybetmesine yol açan siyasî zincirin ilk halkasıydı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Yunanistan» (Mehmet Hacısalihoğlu), c. 43, İstanbul 2013, s. 586-595 (islamansiklopedisi.org.tr/yunanistan): \"1920'de Kral Aleksander'in âni ölümüyle…\" [TDV yalnız yıl verir]. || Enciclopedia Italiana, \"Alessandro I, re di Grecia\", Treccani https://www.treccani.it/enciclopedia/alessandro-i-re-di-grecia_(Enciclopedia-Italiana)/ — okunan: 1920-10-25", ic_not:"Gün (25 Ekim 1920) TDV'de yok (TDV yalnız yıl verir); gün Treccani'de okundu (kaynakça parça 1, 8 Aralık 2026). Doğrudan TDV okuması: EMRELİC, 2 Aralık 2026, arac/tdv_oku.py." },
 
-{ kimlik:"m-017702","toprak":false,  odak_yer:["Karahisâr-ı Sâhib (Afyon)"], ic_not_odak:"ODAK-3112: taarruz Afyon-Dumlupınar hattında başladı", taraflar:["yunanistan"], t:"1922-08-26", b:"Büyük Taarruz'un başlaması", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak-kayip","konu-askeri"], yer_id:"",
-  d:"Mustafa Kemal Paşa önderliğindeki Türk ordusunun Afyon-Dumlupınar hattında başlattığı taarruz, üç haftada Yunan cephesini tamamen çökertti. Yunanistan için savaşın kaderini belirleyen dönüm noktasıydı.",
-  kaynak:"Güzin Çaykıran, 'Büyük Taarruz’un Kalpgâhı: 4’üncü Kolordu (26-30 Ağustos 1922)', Askerî Tarih Araştırmaları Dergisi 34 (2022), s.257-285, https://dergipark.org.tr/en/download/article-file/2535329 (19.12.2026 okundu). Kaynağın verdiği: 26 Ağustos 1922", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-48) BULUNDU, tek kaynak, çift teyit YOK: 26 Ağustos 1922; \"26 Ağustos 1922 sabahı ... emir verdi\"; Atatürk Ansiklopedisi, https://ataturkansiklopedisi.gov.tr/detay/4929/Büyük-Taarruz" },
 
-{ kimlik:"m-017711", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] data/olaylar.js:183 ile aynı olay — Türk perspektifinden zaten doğrulanmış tarih, Yunanistan perspektifine uyarlandı. TDV `yunanistan`: '...yüz binlerce Rum... Yunanistan'a kaçmak zorunda kaldı... Bu \"felâket\"le megali idea politikası fiilen sona erdi.'","toprak":true,  taraflar:["yunanistan"], t:"1922-09-09", b:"İzmir'in Türk ordusunca geri alınması — 'Küçükasya Felâketi'", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"], yer_id:"İzmir",
-  d:"Yunan ordusunun Anadolu'dan tamamen çekilmesiyle Türk ordusu İzmir'e girdi. Yunan tarih yazımında 'Mikrasiatiki katastrofi' (Küçükasya felâketi) diye anılan bu yenilgi, 'Megali İdea' siyasetini fiilen sona erdirdi ve Anadolu'daki yüz binlerce Rum'un Yunanistan'a kaçışını başlattı.",
-  kaynak:"Türk perspektifinden zaten doğrulanmış tarih, Yunanistan perspektifine uyarlandı. TDV `yunanistan`: '...yüz binlerce Rum... Yunanistan'a kaçmak zorunda kaldı... Bu \"felâket\"le megali idea politikası fiilen sona erdi.'" },
 
 { kimlik:"m-017713","toprak":false,  taraflar:["yunanistan"], t:"1922-09-27", b:"Kral Konstantin'in ikinci kez tahttan çekilmesi", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","darbe","darbe-askeri","konu-siyasi","konu-darbe"], yer_id:"Atina",

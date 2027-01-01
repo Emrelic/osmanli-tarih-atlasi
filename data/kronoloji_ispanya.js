@@ -217,10 +217,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Şarlken'in halası Margaret ile François'nın annesi Louise arasında müzakere edilen antlaşma, İtalyan Savaşları'nın bu safhasını geçici olarak durdurdu ve Şarlken'in İtalya'daki üstünlüğünü tanıdı. Antlaşma Şarlken'e 1530'da Bologna'da imparator tacını giyme fırsatı verdi.",
   kaynak:"standart akademik kaynak (Kamen)", yer_kon:[50.1763,3.2351] },
 
-{ kimlik:"m-010908","toprak":false,  t:"1532-11-16", b:"Atahualpa'nın Cajamarca'da esir alınması", tur:"toprak-kazanc", onem:5, dunya:4, kapsam:"dis", 
-  etiket:["askeri","toprak-kazanc","kesif","konu-askeri","konu-kesif"],
-  d:"Francisco Pizarro'nun küçük müfrezesi, İnka İmparatoru Atahualpa'yı bir tuzakla Cajamarca'da yakaladı; on binlerce koruma yanındayken imparatorun ele geçirilmesi İnka devlet aygıtını felç etti. Fidye olarak muazzam miktarda altın-gümüş toplanmasına rağmen Atahualpa dokuz ay sonra idam edildi.",
-  kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_id:"Cajamarca" },
 
 
 { kimlik:"m-010944","toprak":true,  t:"1534-09-22", b:"Barbaros Hayreddin Paşa Tunus'u ele geçirdi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Tunus",
@@ -229,10 +225,6 @@ window.KRONOLOJI_ISPANYA = [
   kaynak:"TDV `barbaros-hayreddin-pasa`: \"1534 Ağustosunda seksen gemiyle İstanbul'dan ayrıldı... ele geçirdi (22 Eylül)\" (gövdesi OKUNDU)" },
 
 
-{ kimlik:"m-011027","toprak":false,  t:"1538-09-28", b:"Preveze Deniz Savaşı — Osmanlı'nın Akdeniz'de üstünlüğü", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Preveze",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Ceneviz amirali Andrea Doria komutasındaki, İspanya'nın da donanma gücü verdiği Haçlı filosu, Barbaros Hayreddin Paşa karşısında Preveze'de bozguna uğradı. Yenilgi, doğu Akdeniz'de deniz üstünlüğünün otuz yıl boyunca Osmanlı'da kalmasını sağladı — İspanya'nın kendi Akdeniz cephesini de doğrudan zayıflattı.",
-  kaynak:"Zoltán Korpás, 'History is Written by Victorious Battles: Glorious Lepanto (1571) and Forgotten Preveza (1538)', Tarih Dergisi 76 (2022), s.63-94, https://dergipark.org.tr/en/download/article-file/2314725 (19.12.2026 okundu). Kaynağın verdiği: 28 Eylül 1538" },
 
 { kimlik:"m-011035","toprak":false,  t:"1539-01-01", b:"Francisco de Vitoria'nın \"De Indis\" dersleri — uluslararası hukukun temeli", tur:"felsefe", onem:4, dunya:3, kapsam:"ic", yer_id:"Valladolid",
   etiket:["felsefe","hukuk","bilim","konu-bilim","konu-din","konu-hukuk"],
@@ -267,10 +259,6 @@ window.KRONOLOJI_ISPANYA = [
 // çelişki ÜÇ dosyadaydı, denetim İKİSİNİ gösterdi.
 // 📌 Ders: bir eşleştirme sezgiseline dayanan denetim, sezgiselin kaçırdığını
 // da kaçırır. Kalıcı çare `olay_id` alanı — kuyrukta.
-{ kimlik:"m-011363","toprak":true,  t:"1559-04-03", b:"Cateau-Cambrésis Barışı — İtalyan Savaşları sona erdi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  d:"Altmış yıldır süren İspanya-Fransa (İtalyan Savaşları) rekabetini sona erdiren antlaşmayla İspanya, Milano ve Napoli üzerindeki denetimini pekiştirdi ve İtalya'da bir asrı aşkın süre sürecek üstünlüğünü kurdu. Antlaşma, II. Felipe'nin Fransız prensesi Elisabeth de Valois ile evliliğiyle de pekiştirildi.",
-  kaynak:"standart akademik kaynak (Kamen)", yer_kon:[50.1042,3.534] },
 
 { kimlik:"m-011384","toprak":false,  t:"1561-01-01", b:"Madrid, kalıcı başkent ilan edildi", tur:"idari", onem:4, dunya:1, kapsam:"ic", yer_id:"Madrid",
   etiket:["idari","konu-idari"],

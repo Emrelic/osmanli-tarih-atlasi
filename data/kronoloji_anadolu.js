@@ -130,11 +130,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Anadolu Selçuklu Devleti'nin Moğol baskısıyla otoritesinin çöktüğü bir dönemde, Karaman Bey Toros dağlarının kuzey eteklerinde Ermenek-Mut yöresinde bağımsız bir güç olarak ortaya çıktı. Kardeşi Nûre Sûfî ile birlikte hareket etti; TDV bu doğuşu Selçuklu otoritesinin bölgede çözülmesine bağlıyor.",
   kaynak:"karamanogullari" },
 
-{ kimlik:"m-007402","toprak":false,  taraflar:["karaman"], t:"1263-01-01", b:"Karaman Bey, Ermeni Krallığı'na karşı savaşta aldığı yaralardan öldü", tur:"hukumdar",
-  onem:3, dunya:1, kapsam:"dis", etiket:["hukumdar","savas","konu-askeri","konu-kisiler","konu-hanedan"],
-  yer_id:"Ermenek",
-  d:"Beyliğin kurucusu Karaman Bey, Kilikya Ermeni Krallığı ile yapılan bir çarpışmada aldığı yaralar sonucu öldü. Yerine kardeşi hattının devamı olarak oğulları geçti.",
-  kaynak:"karamanogullari" },
 
 { kimlik:"m-007578","toprak":false,  taraflar:["karaman"], t:"1276-01-01", b:"Şemseddin Mehmed Bey, Ermenek subaşılığına getirildi", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","idari","konu-idari","konu-hanedan"],
@@ -366,11 +361,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"1474 seferiyle Osmanlı, Karamanoğulları'nın hâlâ direniş gösterdiği dağlık ve kıyı bölgelerini de tam denetim altına aldı.",
   kaynak:"karamanogullari", kapsam_genis:true },
 
-{ kimlik:"m-009996","toprak":true,  odak_yer:["Kayseri"], taraflar:["karaman"], t:"1474-01-01", b:"Gedik Ahmed Paşa'nın 1474 seferiyle Karaman Beyliği tam anlamıyla kontrol altına alındı; Kayseri'de Osmanlı idaresi kuruldu", tur:"toprak-kayip",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Kayseri",
-  d:"15. yüzyılda Dulkadıroğulları, Ramazanoğulları ve Karamanoğulları arasında birkaç kez el değiştiren Kayseri, 879/1474'te Gedik Ahmed Paşa'nın Karaman Beyliği'ni kontrol altına almasıyla Osmanlı idaresine girdi ve Karaman beylerbeyiliğine bağlı sancak merkezi oldu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Kayseri» https://islamansiklopedisi.org.tr/kayseri (879/1474) ; «Karamanoğulları» https://islamansiklopedisi.org.tr/karamanogullari", ic_not_t:"TDV yalnız yıl verir (879/1474); 1474-01-01 yıl hassasiyeti", ic_not_b:"LAB2-3112 düzeltme: önceki «Paşa Karamanoğulları'nı sona erdirdi»; dayanak: Tek kaynak (TDV Karamanoğulları, F. Sümer): 1474 seferi beyliği 'tam anlamıyla kontrol altına aldı'; hânedan sona ermedi — Kasım Bey II. Bayezid'e tâbi Silifke'de yaşadı, 1483'te öldü; İç İl'de Turgutoğlu Mahmud 1487'ye, Mustafa Bey 1500-1501 isyanına kadar hânedan iddiası sürdü. 'sona erdirdi' ifadesi kaldırıldı.", ic_not_d:"LAB2-3112 düzeltme: önceki «Karamanoğulları'nı sona erdirmesiyle»; dayanak: Tek kaynak (TDV Karamanoğulları, F. Sümer): 1474 seferi beyliği 'tam anlamıyla kontrol altına aldı'; hânedan sona ermedi — Kasım Bey II. Bayezid'e tâbi Silifke'de yaşadı, 1483'te öldü; İç İl'de Turgutoğlu Mahmud 1487'ye, Mustafa Bey 1500-1501 isyanına kadar hânedan iddiası sürdü. 'sona erdirdi' ifadesi kaldırıldı." },
 
 { kimlik:"m-010133","toprak":false,  odak_yer:["Ermenek","Silifke"], taraflar:["karaman"], t:"1483-01-01", b:"Kasım Bey öldü; İç İl'de Turgutoğlu Mahmud bey seçildi", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
@@ -443,17 +433,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Süleyman Şah Çukurova'ya düzenlediği seferle Tarsus, Adana, Aynizerbâ ve Misis şehir ve kalelerini fethetti (1082-1083).",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-004909","toprak":true,  taraflar:["selcuklu"], t:"1084-12-12", b:"Antakya'nın fethi", tur:"toprak-kazanc",
-  onem:4, dunya:3, kapsam:"dis", etiket:["Antakya", "fetih", "konu-askeri"],
-  yer_id:"Antakya",
-  d:"Antakya halkının şehri teslim edeceği haberi üzerine I. Süleyman Şah oğulları Kılıcarslan ve Dâvud ile birlikte Antakya'ya gitti ve şehri 12 Aralık 1084'te (477) kolayca ele geçirdi.",
-  kaynak:"selcuklular" },
 
-{ taraflar: ["selcuklu", "suriye-selcuklu"], kimlik:"m-004941","toprak":false,  t:"1086-06-04", b:"Süleyman Şah'ın Ayn Seylem'de ölümü", tur:"son",
-  onem:4, dunya:2, kapsam:"dis", etiket:["Süleyman Şah", "Tutuş", "ölüm", "konu-siyasi", "konu-kisiler"],
-  yer_id:"Halep",
-  d:"Halep'i kuşatan I. Süleyman Şah'ın ordusu, Suriye Selçuklu Hükümdarı Tutuş'un kuvvetleriyle Aynüseylem'de karşılaştı; Emîr Çubuk'un saf değiştirmesi ve Artuk Bey'in manevralarıyla bozguna uğradı (18 Safer 479 / 4 Haziran 1086). Süleyman Şah bir rivayete göre savaşta öldü, diğerine göre intihar etti; Halep Mezarlığı'na defnedildi.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-005010","toprak":false,  ayni:"m-005024", sonra:["m-005015"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Melikşah'ın ölümü üzerine serbest bırakılan Kılıcarslan»", taraflar:["selcuklu"], t:"1093-01-01", ic_not:"Post-it #227: 1092-01-01 Melikşah'ın ölümünden (19.11.1092) önceye düşüyordu; metin '1092 sonu - 1093 başı' diyor, m-005024 ile aynı yıl alındı.", b:"I. Kılıcarslan'ın İznik'e dönüp tahta çıkışı", tur:"hukumdar",
   onem:3, dunya:2, kapsam:"ic", etiket:["Kılıcarslan", "tahta çıkış", "konu-hanedan"],
@@ -481,11 +461,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Kılıcarslan, Danişmendli Gümüştegin Gazi ile ittifak yaparak Antakya Prinkepsi Bohemound'u kurtarmak için Niksar'a yürüyen Lombard Haçlı ordusuna karşı 1101'de parlak bir zafer kazandı; diğer Haçlı güçleri de Ereğli (Konya) yakınlarında yok edildi.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-005169","toprak":true,  taraflar:["selcuklu"], t:"1103-01-01", b:"Elbistan ve Maraş Ermenilerinin Haçlılardan kurtarılması", tur:"savas",
-  onem:2, dunya:2, kapsam:"dis", etiket:["Ermeniler", "Elbistan", "konu-askeri"],
-  yer_id:"Elbistan",
-  d:"Haçlılar'dan zulüm görmüş olan Elbistan Ermenileri'nin ricası üzerine I. Kılıcarslan Haçlıları buradan ve Maraş'tan uzaklaştırdı.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-005210","toprak":true,  taraflar:["selcuklu"], t:"1106-09-02", b:"Malatya'nın fethi", tur:"toprak-kazanc",
   onem:3, dunya:2, kapsam:"ic", etiket:["Malatya", "fetih", "konu-askeri"],
@@ -595,17 +570,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Gıyâseddin Keyhusrev, kardeşi II. Süleyman Şah tarafından tahttan indirildi (593/1196); Süleyman Şah kardeşlerinin topraklarını da ele geçirerek ülkenin siyasî birliğini yeniden kurmaya çalıştı.",
   kaynak:"keyhusrev-i" },
 
-{ kimlik:"m-006349","toprak":false,  odak_yer:["Erzurum","Tiflis"], taraflar:["selcuklu"], t:"1202-01-01", b:"II. Süleyman Şah'ın Gürcistan seferi", tur:"savas",
-  onem:2, dunya:1, kapsam:"dis", etiket:["Gürcistan", "sefer", "konu-askeri"],
-  yer_id:"",
-  d:"II. Süleyman Şah 1202'de Gürcistan'a düzenlediği seferden bir netice elde edemedi.",
-  kaynak:"selcuklular", kapsam_genis:true },
 
-{ kimlik:"m-006399","toprak":false,  taraflar:["selcuklu"], t:"1204-01-01", b:"II. Süleyman Şah'ın ölümü, III. Kılıcarslan'ın tahta çıkışı", tur:"hukumdar",
-  onem:2, dunya:1, kapsam:"ic", etiket:["veraset", "III. Kılıcarslan", "konu-kisiler", "konu-hanedan"],
-  yer_id:"Konya",
-  d:"II. Süleyman Şah 1204'te vefat etti; yerine geçen oğlu III. Kılıcarslan'ın yedi sekiz ay süren hükümdarlığı sırasında Isparta yöresi fethedildi.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-006428","toprak":false,  taraflar:["selcuklu"], t:"1204-06-01", b:"I. Keyhusrev'in İstanbul'a sığınması", tur:"vassal",
   onem:2, dunya:2, kapsam:"dis", etiket:["Bizans", "İstanbul", "sürgün", "IV. Haçlı Seferi", "konu-siyasi", "konu-demografi"],
@@ -847,11 +812,6 @@ window.KRONOLOJI_ANADOLU = [
   kaynak:"bimaristan" },
 
 
-{ kimlik:"m-007603","toprak":true,  taraflar:["selcuklu"], t:"1277-05-14", b:"Cimri hadisesi: Karamanoğlu'nun Konya'yı ele geçirmesi", tur:"isyan",
-  onem:4, dunya:1, kapsam:"ic", etiket:["Karamanoğulları", "Cimri", "Alâeddin Siyavuş", "konu-isyan"],
-  yer_id:"Konya",
-  d:"Moğollara karşı mücadele eden Karamanoğlu Mehmed Bey, Eşrefoğulları ve Menteşeoğulları ile ittifak yaparak II. Keykâvus'un oğlu olduğunu iddia eden Alâeddin Siyavuş'u (Cimri) Selçuklu sultanı ilân etti; 9 Zilhicce 675'te (14 Mayıs 1277) Konya'yı ele geçirip ertesi gün Cimri'yi tahta oturttu.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-007606","toprak":false,  taraflar:["selcuklu"], t:"1277-06-20", b:"Karamanoğlu Mehmed Bey'in öldürülmesi", tur:"son",
   onem:2, dunya:1, kapsam:"ic", etiket:["Karamanoğulları", "Mehmed Bey", "konu-siyasi", "konu-kisiler"],
@@ -1146,11 +1106,6 @@ window.KRONOLOJI_ANADOLU = [
 
 // ═══════════════════ DULKADİROĞULLARI (1337-1522) ═══════════════════
 
-{ kimlik:"m-008260","toprak":true,  taraflar:["dulkadir"], t:"1337-01-01", b:"Zeyneddin Karaca Bey tarafından kuruldu", tur:"kurulus",
-  onem:5, dunya:1, kapsam:"ic", etiket:["kurulus", "Karaca Bey", "konu-siyasi"],
-  yer_id:"Elbistan",
-  d:"Zeyneddin Karaca Bey, Elbistan çevresinde toplanan Türkmen aşiretlerinin desteğiyle Dulkadır Beyliği'ni kurdu. Beylik, kuruluşundan itibaren Osmanlı ile Memlûk Sultanlığı arasındaki tampon konumunu iki asra yakın sürdürecekti.",
-  kaynak:"dulkadirogullari" },
 
 { taraflar: ["dulkadir"], kimlik:"m-008277","toprak":false,  t:"1338-01-01", b:"Elbistan beyliğin başkenti oldu", tur:"idari",
   onem:3, dunya:2, kapsam:"ic", etiket:["başkent", "Elbistan", "idari merkez", "konu-idari"],
@@ -1500,11 +1455,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Anadolu'da yazılan ilk Türkçe tıp kitaplarının müellifi Hacı Paşa, uzun yıllar bağlı kaldığı Birgi'de vefat etti (827/1424). Mezarı üzerine 1935'te bir mermer anıt dikildi.",
   kaynak:"haci-pasa" },
 
-{ kimlik:"m-009420","toprak":true,  odak_yer:["Aydın","Kuşadası"], taraflar:["aydin"], t:"1426-01-01", kesinlik:"yil", ic_not_t:"1425-06-01 → 1426-01-01: 829 (13 Kasım 1425-1 Kasım 1426) ile TDV cuneyd-bey’in 1426’sının kesişimi, m-009423 ile aynı gün (yıl düzeyi). 1 Haziran 1425 İzmir ve çevresinin alınışıdır (m-009419) · DUZELT-MACAR-3112", b:"Cüneyd Bey'in yakalanıp idam edilmesi, kesin Osmanlı ilhakı", tur:"son",
-  onem:5, dunya:3, kapsam:"ic", etiket:["Cüneyd Bey", "idam", "ilhak", "II. Murad", "konu-siyasi", "konu-kisiler"],
-  yer_id:"", kapsam_genis:true,
-  d:"Cüneyd Bey, Akhisar yakınında uğradığı askerî yenilgi, Ceneviz donanmasının deniz ablukası ve beklediği Karamanoğlu desteğinin gelmemesi üzerine İpsili'de teslim oldu. II. Murad onu yakalatıp bütün ailesiyle birlikte idam ettirdi (829/1425-26); Aydınoğulları toprakları kesin olarak Osmanlı Devleti'ne katıldı.", ic_not_d:"TDV maddesi kesin ayı/günü vermediği için yıl aralığı (1425-26) not düşülmüştür.",
-  ic_not:"M. Adak, «İzmiroğlu Cüneyd Bey», Tarih Araştırmaları Dergisi 41/71 (2022), s. 259 (okundu 30.12.2026): Cüneyd 1425’te yenilip İpsili’ye çekildi, teslimi 1425-26 · Doukas, bölüm 28 (Bonn 1834, s. 192-196; okundu 30.12.2026): Halil Bey, Cüneyd’in oğlunu yendikten sonra Nif’e ve Ayasuluk’a girdi ve bölge kendisine verildi; Cüneyd İpsili’de sonra kuşatıldı · DUZELT-MACAR-3112", kaynak:"cuneyd-bey" },
 
 
 // ═══════════════════ KİLİKYA ERMENİ KRALLIĞI (1199-1375) ═══════════════════

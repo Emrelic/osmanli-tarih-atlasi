@@ -478,11 +478,7 @@ window.KRONOLOJI_CIN = [
   d:"Yongzheng'in on üç yıllık, malî disiplinle geçen saltanatının ardından oğlu Hongli, Qianlong unvanıyla tahta çıktı. Altmış yıl sürecek saltanatı, Qing topraklarının en geniş sınırlarına ulaştığı dönem olacaktı.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-013665","toprak":false,  odak_yer:["Gulca (Yining)","Ürümçi (Dihua)"], taraflar:["qing-hanedani"], t:"1755-01-01", b:"Qianlong'un Cungar seferleri başladı", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"", odak_kimlik:["cungar"],
-  d:"Qianlong, iç kavgalarla zayıflamış Cungar Hanlığı'na karşı büyük bir sefer başlattı; 1758'e dek süren kampanya Cungar nüfusunun büyük bölümünün yok edilmesiyle sonuçlandı. Zafer, Doğu Türkistan'ın (Xinjiang) Qing topraklarına katılmasının önünü açtı.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+{ kimlik:"m-013665", toprak:false, odak_yer:["Gulca (Yining)", "Ürümçi (Dihua)"], taraflar:["qing-hanedani", "cungar"], t:"1755-01-01", b:"Qianlong'un Cungar seferleri başladı", tur:"savas", onem:5, dunya:3, kapsam:"dis", etiket:["askeri", "toprak-kazanc", "konu-askeri"], yer_id:"", odak_kimlik:["cungar"], d:"Qianlong, iç kavgalarla zayıflamış Cungar Hanlığı'na karşı büyük bir sefer başlattı; 1758'e dek süren kampanya Cungar nüfusunun büyük bölümünün yok edilmesiyle sonuçlandı. Zafer, Doğu Türkistan'ın (Xinjiang) Qing topraklarına katılmasının önünü açtı.", kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor", ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Qing İmparatoru Qianlong'un seferleri başladı» (m-026255, devletler.js, 1755-01-01)" },
 
 { kimlik:"m-013684","toprak":false,  taraflar:["qing-hanedani"], t:"1757-01-01", b:"Kanton Sistemi — dış ticaret tek limana kısıtlandı", tur:"ekonomi",
   onem:5, dunya:3, kapsam:"dis", etiket:["ticaret","konu-ekonomi"],
@@ -597,11 +593,7 @@ window.KRONOLOJI_CIN = [
   d:"Kendini İsa'nın kardeşi ilan eden Hong Xiuquan, Guangxi'de \"Taiping Tianguo\" (Büyük Barış Semavî Krallığı) devletini kurup Qing'e karşı silahlı ayaklanma başlattı. Hareket, Hıristiyan-mesihçi bir söylemle toprak reformu vaadini birleştirerek kısa sürede milyonlarca kişiyi safına çekti.",
   kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[23.55,110.06] },
 
-{ kimlik:"m-015543","toprak":true,  taraflar:["qing-hanedani"], t:"1853-03-19", b:"Taiping, Nanjing'i alıp \"Tianjing\" başkenti ilan etti", tur:"toprak-kazanc",
-  onem:5, dunya:3, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Nanking (Nanjing)",
-  d:"Taiping orduları Nanjing'i ele geçirip şehri \"Tianjing\" (Semavî Başkent) adıyla kendi devletlerinin merkezi ilan etti. Şehir, on bir yıl boyunca Qing'e karşı ikinci bir Çin devletinin başkenti olarak kalacaktı.",
-  kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
+{ kimlik:"m-015543", toprak:true, taraflar:["qing-hanedani", "taiping"], t:"1853-03-19", b:"Taiping, Nanjing'i alıp \"Tianjing\" başkenti ilan etti", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"ic", etiket:["askeri", "toprak-kazanc", "konu-askeri"], yer_id:"Nanking (Nanjing)", d:"Taiping orduları Nanjing'i ele geçirip şehri \"Tianjing\" (Semavî Başkent) adıyla kendi devletlerinin merkezi ilan etti. Şehir, on bir yıl boyunca Qing'e karşı ikinci bir Çin devletinin başkenti olarak kalacaktı.", kaynak:"The Cambridge History of China, cilt 10 (Cambridge UP) — TDV bu taneciği kapsamıyor", odak_yer:["Nanking (Nanjing)"], ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Nanjing ele geçirilip \"Tianjing\" adıyla başkent yapıldı» (m-027613, devletler.js, 1853-03-19)" },
 
 { kimlik:"m-015620","toprak":false,  taraflar:["qing-hanedani"], t:"1856-10-08", b:"Arrow Olayı — İkinci Afyon Savaşı'nın kıvılcımı", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","konu-askeri"],

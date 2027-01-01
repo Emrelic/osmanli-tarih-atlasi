@@ -7,7 +7,7 @@ window.EKOKUMA_ONEM_MOGOL_ILHANLI_1214 = [
 
 { id:"onem-mogol-ogedey-olumu-avrupa", tur:"tartisma",
   baslik:"Avrupa'yı Ögedey'in ölümü mü kurtardı?",
-  olay:["1241-12-11|Ögedey Han öldü, batı seferi durdu"],
+  olay:["1241-12-11|Büyük Han Ögedey öldü"],
   kisa:"Moğolların 1242'de Macaristan'dan çekilişi çoğu anlatıda Ögedey'in ölümüne bağlanır. Haw bunu temel sebep sayar; Büntgen ile Di Cosmo ise iklim ve arazi koşullarını öne çıkarır.",
   metin:"Ögedey Aralık 1241'de öldü; Batu 1242'de Macaristan'dan çekildi. Eski ve yaygın açıklama, Cengiz soyundan beylerin yeni han seçimi için geri döndüğüdür. Stephen Haw makalesinde Ögedey'in ölümünü seferin kesilmesinin temel sebebi sayar, ama tam açıklamanın daha karmaşık olduğunu ekler.\n\nBüntgen ve Di Cosmo bu açıklamaya karşı bir güçlük gösterir: Batu Moğolistan'a dönmedi, Güney Rusya bozkırında kaldı. Ağaç halkası verilerine göre 1238-1241 yazları ortalamanın üstünde sıcaktı, 1242'de sert bir soğuma geldi; 1241 Avrupa'nın çoğunda kurak geçerken 1242'deki aşırı yağış Macaristan ve çevresine özgüydü. Yazarlara göre bu, ova bozkırı süvarisi için çamurlu, bataklık bir zemin demekti.\n\nİki makale birbirini yalanlamaz, farklı katman gösterir: biri siyasi tetikleyiciyi, öteki ordunun neden kalamayacağını.",
   kesinlik:"tartismali",

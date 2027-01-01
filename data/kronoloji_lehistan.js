@@ -243,11 +243,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Boğdan'a giren Polonya ordusu Osmanlı ve Tatar kuvvetleri karşısında dağıldı; çekilme sırasında yaşlı hatman Stanisław Żółkiewski öldürüldü ve başı İstanbul'a gönderildi. Bozgun, ertesi yıl Osmanlı'nın büyük seferini davet etti.",
   kaynak:"Encyclopedia of Ukraine (CIUS), «Żółkiewski, Stanisław» https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CK%5CA%5CKAI9K5kiewskiStanisK5aw.htm — «d 7 October 1620 near Cecora, Moldavia» ; el-kitabi", yer_kon:[47.133,27.783] },
 
-{ kimlik:"m-012205","toprak":false,  t:"1621-10-09", b:"Hotin — Osmanlı seferi durduruldu ve antlaşma imzalandı", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["savas","antlasma","konu-askeri","konu-diplomasi"],
-  yer_id:"Hotin",
-  d:"Chodkiewicz kumandasındaki Leh-Litvanya ordusu, Sahaydaçnıy'ın Ukrayna Kazakları'nın yardımıyla II. Osman'ın ordusunu Hotin önünde bir aydan uzun süre durdurdu; 9 Ekim'de imzalanan antlaşmayla Dinyester nehri sınır sayıldı ve Hotin Boğdan voyvodalarının idaresine bırakıldı. Polonya hafızasında Hotin, Hristiyanlığı savunan \"Avrupa'nın kalkanı\" (antemurale christianitatis) anlatısının en güçlü dayanaklarından biridir.",
-  kaynak:"hotin" },
 
 { kimlik:"m-012311","toprak":false,  t:"1632-04-30", b:"III. Zygmunt öldü, IV. Władysław seçildi", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],

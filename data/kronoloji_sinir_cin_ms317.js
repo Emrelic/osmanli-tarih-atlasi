@@ -58,32 +58,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
  },
  { "kimlik": "m-001344", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; yalnız ay biliniyor; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»", "toprak": true, "t": "0385-07-24", "devlet": "bati-yan", "taraflar": ["onceki-qin", "bati-yan"], "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong)", "tur": "fetih", "onem": 1, "dunya": 1, "kapsam": "dis", "yer": "Chang'an (Xi'an)", "yer_id": "Xi'an (Chang'an)", "etiket": ["toprak-degisimi", "konu-askeri", "cin-ms317"], "ic_not_ham_d": "Standart tarih metinlerinde tanıklı gün: Temmuz 385 (Jülyen; ay hassasiyeti; gün 24 kaynaktaki ay-günden). Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong).", "kaynak": "Jin shu 112 (苻健載記) · Jin shu 8 · Jin shu 9 — https://zh.wikisource.org/wiki/晉書/卷112 ; Jin shu 9 · Jin shu 116 (姚萇載記) · Zizhi tongjian 106 (資治通鑑/卷106) (standart tarih metinleri, zh.wikisource neşirleri)", "ic_not_ham_gun": "Temmuz 385 (Jülyen; ay hassasiyeti; gün 24 kaynaktaki ay-günden)", "gun": "Temmuz 385 (günü bilinmiyor)", "kesinlik": "ay", "sinir_id": [], "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.", "odak_yer": ["Xi'an (Chang'an)"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Batı Yan (西燕, Murong Chong) başladı» (m-020125, devletler.js, 0385-07-24) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi)" },
  { "kimlik": "m-001346", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Mayıs 386 (Jülyen; yalnız ay biliniyor; gün 15 kaynaktaki ay-günden). Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»", "toprak": true, "t": "0386-05-15", "devlet": "sonraki-qin", "taraflar": ["bati-yan", "sonraki-qin"], "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı)", "tur": "fetih", "onem": 1, "dunya": 1, "kapsam": "dis", "yer": "Chang'an (Xi'an)", "yer_id": "Xi'an (Chang'an)", "etiket": ["toprak-degisimi", "konu-askeri", "cin-ms317"], "ic_not_ham_d": "Standart tarih metinlerinde tanıklı gün: Mayıs 386 (Jülyen; ay hassasiyeti; gün 15 kaynaktaki ay-günden). Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı).", "kaynak": "Jin shu 9 · Jin shu 116 (姚萇載記) · Zizhi tongjian 106 (資治通鑑/卷106) ; Jin shu 116 · Zizhi tongjian 106 · Song shu 2 (宋書/卷2) · Jin shu 10 (standart tarih metinleri, zh.wikisource neşirleri)", "ic_not_ham_gun": "Mayıs 386 (Jülyen; ay hassasiyeti; gün 15 kaynaktaki ay-günden)", "gun": "Mayıs 386 (günü bilinmiyor)", "kesinlik": "ay", "sinir_id": [], "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.", "odak_yer": ["Xi'an (Chang'an)"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Sonraki Qin (後秦, Yao hanedanı) başladı» (m-020128, devletler.js, 0386-05-15) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi) ‖ «Batı Yan (西燕, Murong Chong) sona erdi» (m-020129, devletler.js, 0386-05-15) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi)" },
- { "kimlik":"m-001443", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Ağustos 417 (Jülyen; yalnız ay biliniyor; gün 28 kaynaktaki ay-günden). Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Doğu Jin Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
-  "t": "0417-08-28",
-  "devlet": "dogu-jin",
-  "taraflar": [
-   "sonraki-qin",
-   "dogu-jin"
-  ],
-  "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Doğu Jin Hanedanı",
-  "tur": "fetih",
-  "onem": 1,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Chang'an (Xi'an)",
-  "yer_id": "Xi'an (Chang'an)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "ic_not_ham_d":"Standart tarih metinlerinde tanıklı gün: Ağustos 417 (Jülyen; ay hassasiyeti; gün 28 kaynaktaki ay-günden). Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Dogu Jin Hanedani. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Doğu Jin Hanedanı.",
-  "kaynak": "Jin shu 116 · Zizhi tongjian 106 · Song shu 2 (宋書/卷2) · Jin shu 10 ; Song shu 2 · Jin shu 10 (晉書/卷010) (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"Ağustos 417 (Jülyen; ay hassasiyeti; gün 28 kaynaktaki ay-günden)", "gun": "Ağustos 417 (günü bilinmiyor)",
-  "kesinlik": "ay",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı."
- },
+ { "kimlik": "m-001443", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Ağustos 417 (Jülyen; yalnız ay biliniyor; gün 28 kaynaktaki ay-günden). Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Doğu Jin Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»", "toprak": true, "t": "0417-08-28", "devlet": "dogu-jin", "taraflar": ["sonraki-qin", "dogu-jin"], "b": "Doğu Jin Chang'an'ı (Xi'an) aldı: Sonraki Qin (後秦, Yao hanedanı) sona erdi", "tur": "fetih", "onem": 1, "dunya": 1, "kapsam": "dis", "yer": "Chang'an (Xi'an)", "yer_id": "Xi'an (Chang'an)", "etiket": ["toprak-degisimi", "konu-askeri", "cin-ms317"], "ic_not_ham_d": "Standart tarih metinlerinde tanıklı gün: Ağustos 417 (Jülyen; ay hassasiyeti; gün 28 kaynaktaki ay-günden). Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Dogu Jin Hanedani. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.", "d": "Chang'an (Xi'an) Sonraki Qin'den (後秦, Yao hanedanı) Doğu Jin Hanedanı'na geçti; Sonraki Qin sona erdi.", "kaynak": "Jin shu 116 · Zizhi tongjian 106 · Song shu 2 (宋書/卷2) · Jin shu 10 ; Song shu 2 · Jin shu 10 (晉書/卷010) (standart tarih metinleri, zh.wikisource neşirleri)", "ic_not_ham_gun": "Ağustos 417 (Jülyen; ay hassasiyeti; gün 28 kaynaktaki ay-günden)", "gun": "Ağustos 417 (günü bilinmiyor)", "kesinlik": "ay", "sinir_id": [], "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.", "odak_yer": ["Xi'an (Chang'an)"], "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Doğu Jin Hanedanı.» ‖ önceki başlık: «Hâkimiyet değişimi — Chang'an (Xi'an): Sonraki Qin (後秦, Yao hanedanı) → Doğu Jin Hanedanı» ‖ «Sonraki Qin (後秦, Yao hanedanı) sona erdi» (m-020162, devletler.js, 0417-08-28) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi)" },
  { "kimlik":"m-001446", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: Aralık 418 (Jülyen; yalnız ay biliniyor; gün 14 kaynaktaki ay-günden). Chang'an (Xi'an): Doğu Jin Hanedanı → Hu Xia (胡夏). Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0418-12-14",
   "devlet": "hu-xia",
@@ -536,33 +511,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0756-07-14 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0756-07-18; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003197", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 20 Mayıs 883 (Jülyen; ganzhi 丙午). Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
-  "t": "0883-05-20",
-  "devlet": "tang",
-  "taraflar": [
-   "tai-qi-huang-chao",
-   "tang"
-  ],
-  "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı",
-  "tur": "fetih",
-  "onem": 1,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Chang'an (Xi'an)",
-  "yer_id": "Xi'an (Chang'an)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "d": "Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı.",
-  "kaynak": "Jiu Tang shu 200下 · Xin Tang shu 9 (新唐書/卷009) ; Xin Tang shu 10 (新唐書/卷010) · Xin Wudai shi 2 (新五代史/卷02) (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"20 Mayıs 883 (Jülyen; ganzhi 丙午)", "gun": "20 Mayıs 883 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙午 → Jülyen 0883-05-20 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0883-05-24; 1582 öncesi gün Jülyen kalır"
- },
+ { "kimlik": "m-003197", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 20 Mayıs 883 (Jülyen; ganzhi 丙午). Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»", "toprak": true, "t": "0883-05-20", "devlet": "tang", "taraflar": ["tai-qi-huang-chao", "tang"], "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı", "tur": "fetih", "onem": 1, "dunya": 1, "kapsam": "dis", "yer": "Chang'an (Xi'an)", "yer_id": "Xi'an (Chang'an)", "etiket": ["toprak-degisimi", "konu-askeri", "cin-ms317"], "d": "Huang Chao'nun Büyük Qi (大齊) devleti sona erdi; Chang'an (Xi'an) yeniden Tang Hanedanı'na geçti.", "kaynak": "Jiu Tang shu 200下 · Xin Tang shu 9 (新唐書/卷009) ; Xin Tang shu 10 (新唐書/卷010) · Xin Wudai shi 2 (新五代史/卷02) (standart tarih metinleri, zh.wikisource neşirleri)", "ic_not_ham_gun": "20 Mayıs 883 (Jülyen; ganzhi 丙午)", "gun": "20 Mayıs 883 (Jülyen takvimi)", "kesinlik": "gun", "sinir_id": [], "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.", "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙午 → Jülyen 0883-05-20 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0883-05-24; 1582 öncesi gün Jülyen kalır", "odak_yer": ["Xi'an (Chang'an)"], "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı.» ‖ «Büyük Qi (大齊, Huang Chao) sona erdi» (m-021097, devletler.js, 0883-05-20) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi)" },
  { "kimlik":"m-003236", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 892. Fuzhou: Tang Hanedanı → Min Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0892-01-01",
   "devlet": "min-krallik",

@@ -31,7 +31,7 @@ window.EKOKUMA_HABSBURG_2_1214 = [
 
 { id:"hb2-solferino-dunant-1859", tur:"kimdir",
   baslik:"'Hepimiz kardeşiz': Solferino'dan sonra Castiglione'nin kadınları",
-  olay:["1859-06-24|Solferino bozgunu"],
+  olay:["1859-06-24|Solferino Savaşı"],
   kisa:"Henry Dunant, Solferino Savaşı'nın yaralılarına milliyet ayırmadan baktı; kasabanın kadınları da onu örnek alıp 'Tutti fratelli' dedi.",
   metin:"İsviçreli Henry Dunant, 1859'daki Solferino Savaşı'ndan sonra Castiglione kasabasında yaralılara yardım etti. Anlattığına göre büyük kilisede beş yüze yakın asker samanların üzerinde yatıyordu, yüz kadarı da kilisenin önündeydi. Dunant dost düşman ayırmadan herkese baktı. Kasabanın kadınları da onu örnek aldı ve 'Tutti fratelli' (hepsi kardeş) diye yineledi. Dunant anılarında, savaşta yaralılara milliyet ayırmadan bakacak gönüllü dernekler kurulmasını önerdi. Bu öneri Kızılhaç'ın doğuşuna giden yolu açtı.",
   kesinlik:"kesin",

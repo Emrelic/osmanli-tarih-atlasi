@@ -80,7 +80,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Otlukbeli 1473: Fatih'in toplarının ölüm makineleri Uzun Hasan'ı Tebriz'e kovdu",
   "olay": [
-   "1473-08-11|Otlukbeli Muharebesi — Osmanlı, Akkoyunlu'yu yendi"
+   "1473-08-11|Otlukbeli Savaşı"
   ],
   "kisa": "11 Ağustos 1473'te Fatih Sultan Mehmed, Tercan yakınında Uzun Hasan'ın Akkoyunlu ordusunu topçu ateşiyle yendi.",
   "metin": "Fatih, Uzun Hasan'a bir mektupla seferin zamanını bile bildirmişti. Osmanlı ordusu 11 Nisan 1473'te İstanbul'dan çıkıp Yenişehir'de toplandı; Beypazarı'nda şehzade Mustafa, Kazabat'ta şehzade Bayezid katıldı. Fırat'ın karşılıklı kıyılarında duran ordular ilk karşılaşmada Akkoyunlular sahte çekilme yaptı; Rumeli beylerbeyi Has Murad nehri geçip kovalayınca daralmış vadide kuşatıldı. Kılıç'ın aktardığı Neşrî anlatımında ilk çatışma 4 Ağustos 1473'te Osmanlıların aleyhine bitti, Has Murad dahil on iki bin asker öldü; Osmanlı bir hafta savaşmadan çekildi. 11 Ağustos'ta Akkoyunlular Başköy/Otlukbeli'nde Osmanlı ordusuna yetişip vadide kuşattı. Sağ kolu Bayezid ve Gedik Ahmed Paşa, sol kolu Mustafa yönetti; merkezde Fatih vardı. Top ve tüfek ateşi ile Anadolu azaplarının saldırısı sonucu belirledi: Zeynel Bey öldürüldü, Uzun Hasan Tebriz'e doğru çekildi.",
@@ -105,7 +105,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Otlukbeli rakamları: 70.000'den 150.000'e Osmanlı, 100.000'den 300.000'e Akkoyunlu",
   "olay": [
-   "1473-08-11|Otlukbeli Muharebesi — Osmanlı, Akkoyunlu'yu yendi"
+   "1473-08-11|Otlukbeli Savaşı"
   ],
   "kisa": "Kılıç'ın okunan makalesinde Osmanlı ordusu 70.000-150.000, Akkoyunlu 100.000-300.000 arasında rakamlarla verilir; hepsi tartışmalıdır.",
   "metin": "Kılıç, kaynaklardaki rakamları yan yana verir. Osmanlı ordusu: seksen beş bine ulaştı, bunların altmış bini zırhlı ve silahlı, yirmi beş bini yeniçeri; başka bir ifade yüz elli bin der ve Kılıç bunu fazla bulur; Fatih'in ordusu en fazla yetmiş bin ile yüz bin arası tahmin edilir. Akkoyunlu: öncü olarak yüz bin kişi anılır; Uzun Hasan'ın kuvvetleri üç yüz bin olarak ifade edilir ama Kılıç bunu çok mübalağalı bulur ve Akkoyunluların Osmanlıdan az olduğunu belirtir. 11 Ağustos'ta Osmanlı sağ kolunda kırk sancakbeyi ve yirmi bin kapıkulu, sol kolda yirmi dört sancakbeyi ve yirmi bin zırhlı azap vardı. 4 Ağustos çatışmasında Osmanlılardan on iki bin asker öldü; Uzun Hasan Venedik dogesine elli altı bin kişinin öldürüldüğünü, yüz elli subaşı ve otuz beş beyin esir alındığını yazdı. Savaş sonrası Akkoyunlulardan dört bin kişi idam edildi, iki bin elli kişi esir alındı.",
@@ -180,7 +180,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Sapienza 1499: Mora açıklarında Kemal Reis'in topları Venedik donanmasını dağıttı",
   "olay": [
-   "1499-08-12|Sapienza (Zonchio) deniz bozgunu"
+   "1499-08-12|Sapienza (Zonchio) Deniz Zaferi — Akdeniz'de ilk büyük donanma başarısı"
   ],
   "kisa": "Ağustos 1499'da Mora kıyılarında dört günlük çatışmalarda Osmanlı donanması Antonio Grimani komutasındaki Venedik filosunu dağıttı.",
   "metin": "Sapienza adası ve Zonchio burnu açıklarındaki çarpışmalar 12, 20, 22 ve 25 Ağustos 1499'da yaşandı. İlk temas 12 Ağustos'ta Osmanlı filosunun Porto Longo'dan çıkışında oldu; Venedik filosu geri çekildi. 20 Ağustos'ta Venedik'in kuşatma girişimi rüzgâr ve komuta uyumsuzluğu yüzünden sonuçsuz kaldı. 22 Ağustos'ta Kemal Reis'in kanat manevraları ve top ateşi Osmanlı üstünlüğünü getirdi; 25 Ağustos'ta çatışma Patras Körfezi'ne kadar uzandı ve Venedik filosu dağıldı, bazı Venedik kadırgaları batırıldı ya da kullanılamaz hâle geldi. Resmî komutan Kaptan-ı Derya Küçük Davud Paşa, fiilî komutada öne çıkan Kemal Reis'ti; Burak Reis ve Salih Reis de katıldı. Venedik kaptan-generali Antonio Grimani 1500'de yargılanıp görevden alındı. Zafer Modon ve Koron'un alınmasının önünü açtı; 1503 barışı kazanımları tanıdı.",
@@ -330,7 +330,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Preveze 1538: Barbaros kıyı tahkimatını bırakıp denize çıktı, Doria dağılan filosuyla Korfu'ya döndü",
   "olay": [
-   "1538-09-28|Preveze deniz savaşı"
+   "1538-09-28|Preveze Deniz Zaferi"
   ],
   "kisa": "Barbaros Hayreddin Preveze'den çıkıp rüzgârla dağılan Haçlı donanmasına saldırdı; Andrea Doria savaşmadan geri çekildi, Osmanlı donanması galip sayılır.",
   "metin": "Haçlı donanması Korfu'da toplandı; 22 Eylül 1538'de harp meclisi Preveze'ye baskın yapmamaya karar verdi (Büyüktuğrul). Barbaros 25 Eylül'de Preveze'de kendi meclisini kurdu: merkezde Hasan Reisler, sağda Salih Reis, solda Seydi Ali Reis, ihtiyatta Turgut Reis. Sancak beyleri donanmanın tahkimat içinde kalmasını isterken Barbaros denize çıkmayı seçti. 27 Eylül'de iki donanma birbirini gördü ama saldırmadı; Doria, Venedikliler ezilsin diye beklerken Barbaros rüzgârın değişmesini bekliyordu. 28 Eylül'de Doria güneye, Santa Maura'ya doğru yönelince rüzgârın değişmesiyle Haçlı filosu dağıldı. Barbaros koydan çıkıp arkadaki yavaş yelkenlilere saldırdı; iri Venedik kalyonu neredeyse bir gün direndi. Venedikli Capello ve Papalık amirali Grimani savaşırken Doria seyirci kalıp Korfu'ya yöneldi. Batan gemi ve esir sayıları kaynaklarda çelişir (rakam kartına bakınız).",
@@ -355,7 +355,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Preveze 1538: 128 gemi mi, birkaç gemi mi? Kaynaklar batan Haçlı gemisi sayısında ayrılıyor",
   "olay": [
-   "1538-09-28|Preveze deniz savaşı"
+   "1538-09-28|Preveze Deniz Zaferi"
   ],
   "kisa": "Türk kaynaklarına göre 128 Haçlı gemisi kayboldu ve yaklaşık 3000 esir alındı; başka eserlere göre 2 Venedik, 1 Papalık, 5 İspanyol gemisi battı, 36 gemi yakıldı.",
   "metin": "Preveze'nin rakamları tutmuyor. Büyüktuğrul'un aktardığına göre (Guazzo'ya dayanarak) Haçlı donanması 139 kadırga ve 70 gemiden oluşuyordu; Korpás ise 'yaklaşık 200 kadırga, 140 küçük kayık ve yelkenli' rakamlarının görüldüğünü, Fernández Duro'ya göre 55 Venedik ve 27 Papalık kadırgası bulunduğunu, Doria'nın 49 kadırga getirdiğini yazar; Mercieca'ya göre Barbaros'un yaklaşık 160 kadırgası vardı. Kayıplar için Korpás, 'ağırlıklı Türk kaynaklarına göre yaklaşık 128 Hristiyan gemisinin kaybedildiğini ve yaklaşık 3000 esir alındığını', diğer eserlere göre 2 Venedik kadırgası, 1 Papalık kadırgası ve 5 İspanyol gemisinin batırıldığını, 36 geminin yakıldığını belirtir. Büyüktuğrul 128 sayısını mübalağalı bulur. Savaştan sonraki fırtınada Osmanlı donanmasından bazı kaynaklara göre 50-70 kadırga ve kalyota battı. Biri seçilmedi.",

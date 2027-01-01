@@ -254,11 +254,6 @@ window.KRONOLOJI_KIRIM = [
   
   d:"Osmanlı ordusuyla birlikte Macaristan cephesinde kışı geçiren şair-han Gazi Giray, bu dönemde şiirler kaleme aldı ve sonradan tarihçi olacak Peçuylu İbrahim'e hat sanatını öğretti — hanedanın yalnız askerî değil edebî bir yüzü olduğunun somut örneği.",
   kaynak:"gazi-giray-ii (TDV)", yer_id:"Peçuy" },
-{ kimlik:"m-012054","toprak":false,  t:"1606-11-11", b:"Zitvatorok Antlaşması ile Avusturya'yla barış sağlandı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis",
-  etiket:["diplomasi","konu-diplomasi"],
-  yer_id:"",
-  d:"On beş yıl süren Osmanlı-Habsburg savaşını sona erdiren Zitvatorok Antlaşması, Kırım'ın da dahil olduğu Osmanlı cephesinin parçası olarak imzalandı.",
-  kaynak:"gazi-giray-ii (TDV)", ic_not_kaynak:"tarih data/kronoloji_habsburg.js:207 ile birebir", yer_kon:[47.855,18.242] },
 { kimlik:"m-012066","toprak":false,  t:"1607-11-01", b:"II. Gazi Giray, Gazi Kirman'dan dönüş yolunda vebadan öldü", tur:"diger", onem:4, dunya:1, kapsam:"ic",
   etiket:["siyaset","konu-siyasi","konu-kisiler","afet","afet-salgin"],
   yer_id:"",

@@ -103,10 +103,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Ebü'l-Hasan Ali'nin ordusu Tunus'a girerek Hafsîlerin topraklarını (Tunus, Bicâye, Kostantîne) ele geçirdi; Merînî gücü kısa süreliğine bütün Mağrib'e yayıldı.",
   kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 291-292 (OKUNDU; İbn Haldûn'a dayanır): Ebü'l-Hasan yazın Bicâye ve Kostantîne'yi aldı, 15 Eylül 1347'de Tunus'a girdi; Biskra ve Cerîd şeyhleri de bağlılık bildirdi. İki şehrin alınış günü metinde yok, Tunus'un günüyle yazıldı · önceki: TDV `meriniler`: 748/1347'de Tunus şehrine girerek Hafsîlerin topraklarını aldı","gun":"15 Eylül 1347","kesinlik":"gun"},
 
-{ kimlik:"m-008419", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay hassasiyeti. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı ¦ gezi-arap5 30.12.2026","toprak":true,  taraflar:["merini"], t:"1348-09-01", b:"Merînîler on yıllık Tilimsan hâkimiyetini kaybetti", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
-  etiket:["toprak-kayip","konu-askeri"],
-  d:"Abdülvâdîler Tilimsan'ı geri alarak on yıllık Merînî hâkimiyetine son verdi.",
-  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay düzeyinde. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · önceki: TDV `meriniler`: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\"","kesinlik":"ay","gun":"Eylül 1348 sonu"},
 
 { kimlik:"m-008485","toprak":true,  taraflar:["merini"], t:"1352-01-01", b:"Ebû İnân Tilimsan'a girdi, Abdülvâdîlerin ikinci hükümranlığı sona erdi", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
@@ -189,10 +185,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"1554'te Osmanlıları Fas'tan çıkaran Muhammed eş-Şeyh, üç yıl sonra bir Osmanlı harekâtı sırasında öldürüldü; yerine oğlu Abdullah (Gālib-Billâh) geçti. Osmanlı-Sâdî çekişmesi bir kuşak daha sürecekti.", ic_not_d:"⚠️ Kaynağın verdiği yer adı ('Derna dağları') Trablusgarp'taki Derne ile KARIŞTIRILMASIN — Fas içinde bir yerdir, atlasın Derne noktasıyla eşleştirilmedi.",
   kaynak:"TDV `sadiler`: 964/1557'de Muhammed eş-Şeyh'in Osmanlı ordusu tarafından Derna dağlarında öldürülmesi · \"964/1557'de Abdullah (Gālib-Billâh) tahta geçişi\"" },
 
-{ kimlik:"m-011421","toprak":true,  taraflar:["sadi"], t:"1564-01-01", b:"İspanyollar Bâdis'i ele geçirdi", tur:"toprak-kayip", onem:2, dunya:2, kapsam:"dis", 
-  etiket:["toprak-kayip","konu-askeri"],
-  d:"İspanya, Akdeniz kıyısındaki Bâdis adasını ele geçirdi.", ic_not_d:"(Bâdis'in TDV'de müstakil maddesi yok; bilgi `sadiler` maddesinden alındı.)",
-  kaynak:"TDV `sadiler`: 1564'te İspanyolların Bâdis adasını ele geçirmesi", yer_id:"Bâdis (Peñón de Vélez)" },
 
 { kimlik:"m-011606", taraflar:["sadi"], t:"1576-01-01", b:"Osmanlı desteğiyle Abdülmelik Fas'a girdi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Fas (Fez)",
   etiket:["askeri","hanedan","konu-askeri","konu-hanedan"],
@@ -317,10 +309,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   kaynak:"TDV `tilimsan`: \"I. Ebû Tâşfîn Dönemi — beş saray ve mimari gelişme\" (1318-1337)" },
 
 
-{ kimlik:"m-008420","toprak":true,  taraflar:["zeyyani"], t:"1348-09-01", b:"Abdülvâdîler Tilimsan'ı geri aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  d:"Osman ve kardeşi Ebû Sâbit önderliğindeki Abdülvâdîler (Zeyyânîler), on yıllık Merînî ilhakının ardından Tilimsan'ı geri aldı ve hânedanı yeniden kurdu.",
-  kaynak:"E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · TDV «tilimsan» · TDV «meriniler»: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\" · TDV: abdulvadiler — 'Osman (1348-1352) ve kardeşi Ebû Sâbit vasıtasıyla Merînîler'in hâkimiyetinden kurtuldular (1348)'","kesinlik":"ay","gun":"Eylül 1348 sonu", "ic_not_d":"LAB2-3112 d’den taşındı: bkz. [[merini]].", "kisiler":"Osman (1348-1352) · Ebû Sâbit", "ic_not_ikiz":"LAB2-3112 birleştirme: kronoloji_cok_ince_misir_orta_asya.js dosyasındaki 1348-09-01 «Zeyyânîler Merinî hâkimiyetinden kurtulup Tilimsân'ı yeniden ele aldı» kaydı aynı olaydı, buraya alındı. ic_not_t: TDV yalnız yıl verir.", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: E. Mercier, Histoire de l'Afrique septentrionale II (1888), s. 297-298 (OKUNDU; İbn Haldûn'a dayanır): Ebû Saîd Osman 1348 Eylül'ünün sonunda Tilimsan'a girdi; ay hassasiyeti. Kayrevan savaşı 10 Nisan'da olduğu için yıl başı günü olamazdı · gezi-arap5 30.12.2026 · önceki: TDV `tilimsan` · TDV `meriniler`: \"Bu arada Abdülvâdîler de Tilimsân’ı geri alarak on yıl süren Merînî hâkimiyetinden kurtuldular (749/1348).\" · önceki: TDV: abdulvadiler — 'Osman (1348-1352) ve kardeşi Ebû Sâbit vasıtasıyla Merînîler'in hâkimiyetinden kurtuldular (1348)'"},
 
 { kimlik:"m-008486","toprak":true,  taraflar:["zeyyani"], t:"1352-01-01", b:"Merînîler Tilimsan'ı ikinci kez aldı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["toprak-kayip","konu-askeri"],

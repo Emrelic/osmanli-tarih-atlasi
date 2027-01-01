@@ -35,7 +35,7 @@ window.EKOKUMA_HINDISTAN_2_1214 = [
 
 { id:"hin14-radcliffe-pencap-1947", tur:"tartisma",
   baslik:"Pencap'ı ikiye bölen çizgiyi kim çizdi?",
-  olay:["1947-08-14|Pakistan Dominyonu ayrildi"],
+  olay:["1947-08-15|Pakistan Dominyonu kuruldu"],
   kisa:"Dört yargıç anlaşamayınca kararı komisyon başkanı Cyril Radcliffe tek başına verdi; çizgisinin eleştirileceğini kendisi de yazdı.",
   metin:"1947'de Pencap'ı Hindistan ile Pakistan arasında bölmek için dört yargıçlı bir komisyon kuruldu; başkanlığına Cyril Radcliffe getirildi. Radcliffe aynı anda Bengal komisyonunu da yönettiği için Lahor'daki oturumlara katılamadı, tutanakları günü gününe okudu. Yargıçlar uzlaşamadı ve kararı ona bıraktı. En zor bölge, iki tarafın da istediği Lahor ve Amritsar çevresiydi; sulama kanalları, yollar ve demiryolları da tek bir yönetime göre kurulmuştu. Radcliffe 12 Ağustos tarihli raporunda kararının haklı eleştiriler alacağını, ama başka her çizginin de alacağını yazdı.",
   kesinlik:"kesin",

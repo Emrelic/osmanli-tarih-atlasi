@@ -725,7 +725,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-verdun-1916-seyir", tur:"savas-hikayesi",
   baslik:"Verdun 1916: Alman üstünlüğüyle başlayan, Pétain'in direnişiyle dönen savaş",
-  olay:["1916-02-21|Verdun Savaşı'nın başlaması"],
+  olay:["1916-02-21|Verdun Muharebesi başladı"],
   kisa:"Verdun'de savaş Almanya lehine başladı, Pétain komutasında Fransız direnişi önce durdurdu, sonunda iki taraf siperlerine döndü.",
   metin:"Norman Stone'un Birinci Dünya Savaşı kitabına yazılan bir değerlendirmeye göre (Tarih Kritik 8/1, 2022), Verdun Savaşı 1916'nın en önemli muharebelerindendir; Almanya'nın savaşı bir an önce bitirme çabalarından biridir ve başta Almanların lehine seyreder. Sonradan Fransız ulusal kahramanı olan General Philippe Pétain önderliğindeki Fransız ordusu direnerek savaşı kazanır; iki taraf siperlerine geri döner. Ardından Müttefiklerin karşı saldırıları ve Somme Savaşı gelir, yüz binlerce asker ölür. Başlangıç günü (21 Şubat 1916) bu kaynakta yoktur; kronolojiden alınmıştır. Muharebenin ayrıntılı seyri, mevzi adları ve gün gün gelişmesi okunan kaynaklarda yer almaz.",
   kesinlik:"yaklaşık",
@@ -735,7 +735,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-verdun-1916-rakam", tur:"savas-hikayesi",
   baslik:"Verdun 1916: 'yaklaşık 500.000 ölü' iddiası ve eksik rakamlar",
-  olay:["1916-02-21|Verdun Savaşı'nın başlaması"],
+  olay:["1916-02-21|Verdun Muharebesi başladı"],
   kisa:"Bir kitap değerlendirmesi Verdun'de 500.000 civarında insanın öldüğünü yazar; tarafların ayrı kayıpları okunan kaynakta yok.",
   metin:"Sosyal ve Kültürel Araştırmalar Dergisi'nde (SKAD, cilt I, sayı 2, 2015, s.187-196) yayımlanan bir kitap değerlendirmesi, Verdun için Marne muharebeleriyle birlikte anlatılan eserden şöyle aktarır: Verdun, 'bu ismin hakkını veren' bir çarpışmaydı ve 500.000 civarında insan yaşamını yitirdi; Almanlar İngiliz ve Fransızları bu savaşta 'adeta gaza boğmuştu'. Yazar, kaybın Almanya ve Fransa arasındaki dağılımını, yaralı ve esir sayısını vermez. Bu rakam muharebe boyunca (Şubat-Aralık 1916) toplam ölü iddiasıdır; kitap değerlendirmesinden alındığı için ikincil bir aktarımdır ve kesin sayı olarak okunmamalıdır. Tarafların ordu büyüklükleri kaynakta yok.",
   kesinlik:"yaklaşık",
@@ -765,7 +765,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-dumlupinar-1922-seyir", tur:"savas-hikayesi",
   baslik:"Büyük Taarruz ve Başkomutan Meydan Muharebesi 1922: Adatepe'de kuşatma ve Trikupis'in teslimi",
-  olay:["1922-08-26|Büyük Taarruz'un başlaması"],
+  olay:["1922-08-26|Büyük Taarruz başladı"],
   kisa:"Türk ordusu 26 Ağustos 1922'de taarruza geçti, 30 Ağustos'ta Başkomutan Meydan Muharebesi'yle Yunan kuvvetlerini kuşattı, General Trikupis 2 Eylül'de teslim oldu.",
   metin:"Türk ordusu 10,5 ay hazırlık yaptıktan sonra Başkomutan Mustafa Kemal Paşa'nın emriyle 26 Ağustos 1922 sabahı taarruza geçti; beş gün süren Büyük Taarruz'da Yunan ordusu perişan edildi, 30 Ağustos'ta Başkomutan Meydan Muharebesi ile son darbe vuruldu. 4. Kolordu sorumluluk alanında Adatepe'de gerçekleşen muharebede 23. Tümen güneyden, 3. Kafkas Tümeni batıdan, 5. Kafkas Tümeni doğudan, 11. Tümen kuzeydoğudan, 16. ve 61. Tümen kuzeyden Yunan kuvvetlerini çevirerek taarruz etti. Esir subayların ifadesine göre bölgede 1. ve 2. Yunan Kolordu komutanları Trikupis ve Digenis ile 5., 9., 12. ve 4. Tümenin artıkları bulunuyordu. Kuşatılan Trikupis kolu beyaz bayrak çekti; Trikupis 2 Eylül 1922'de 18.15 sularında teslim oldu (Sarısaman 2022).",
   kesinlik:"kesin",
@@ -775,7 +775,7 @@ window.EKOKUMA_SAVAS_ANLATI_HAVVA_1223 = [
 
 { id:"sa-dumlupinar-1922-rakam", tur:"savas-hikayesi",
   baslik:"Başkomutan Meydan Muharebesi 1922: 2.000 kişilik kol ve eksik toplam sayılar",
-  olay:["1922-08-26|Büyük Taarruz'un başlaması"],
+  olay:["1922-08-26|Büyük Taarruz başladı"],
   kisa:"Okunan makalelerde toplam Yunan esir ve ölü sayısı yoktur; 2.000 kişilik bir kolun Dumlupınar'a yöneldiği ve yüzlerce esir alındığı yazılır.",
   metin:"Trikupis'in esareti üzerine makale (JUHIS 2022), Başkomutan Meydan Muharebesi'nde Yunan kuvvetlerinin perişan halde dağlara kaçtığını ve 'yüzlercesinin' esir edildiğini yazar; ele geçen ganimetin ayrıntısı yoktur. Yunan kollarından Albay Kallidopulos ile Dimaras'ın 2.000 kişilik kolu Dumlupınar'a yönelmiş, çıkış yolu bulamayıp tekrar kuzeye dönmüştür (Spiridonos 1976 atfıyla). Türk ordusunun toplam şehit, yaralı ve esir sayısı, Yunan ordusunun toplam kaybı ve iki ordunun kuvvet büyüklüğü bu iki makalede verilmez (kaynakta yok). Arama özetlerinde görülen farklı toplam zayiat rakamları açılıp okunmadığı için kullanılmadı.",
   kesinlik:"yaklaşık",

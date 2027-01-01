@@ -3807,3 +3807,9 @@ m-002534: 40.000 kişilik İslâm ordusu · m-002532: 40.000 kişilik Hazar kuvv
 
 ## Ç-BIRLESIK16-0101-1 (Eskişehir/Dorylaion savaşının günü, 1097)
 m-005080: TDV «Dânişmendliler» 17 Receb 490 (30 Haziran 1097), TDV «Eskişehir» 30 Haziran 1097 · TDV «Kılıcarslan I» hücum 30 Haziran, geri çekilme 1 Temmuz 1097 (depodaki önceki okuma) · TDV «Selçuklular» yalnız Temmuz 1097. KARAR: iki gün aynı savaşın başı ve sonudur; madde ve sahiplik kırılması çekilme günü 1 Temmuz'da, metin iki günü de yazar. Batı kaynakları okunmadı.
+
+## Ç-IKIZ5-0101-1 (Persepolis'in yakıldığı ay, 1 Ocak 2027)
+m-000697: Nisan 330 · m-019547: Mayıs MÖ 330 (m-000696'nın metni de Mayıs der; Briant yalnız «spring of 330» yazar). KARAR: AÇIK; hakem araştırması yapılmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ5-0101-2 (Muş'un Rus işgalinden ilk geri alınışı, 1 Ocak 2027)
+m-017151: 7 Ağustos 1916 (8 Ağustos da geçer) · m-017147: 26 Temmuz 1916. İki gün arasında 12-13 gün vardır; Rumî/Milâdî takvim farkı olabilir, doğrulanmadı. KARAR: AÇIK; kaynaklar bu turda açılmadı, maddeler birleştirilmedi.

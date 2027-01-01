@@ -18,7 +18,7 @@ window.EKOKUMA_MAC2_DEVLET_B_1215 = [
 
 { id:"tartisma-bahtiyar-nadiya-bengal-1202-1203", tur:"tartisma",
   baslik:"Bahtiyâr Halacî Bengal'i hangi yıl aldı? Haig 1202 der ama ‘bir yıl sonra ve yıllarca önce’ diyenler var",
-  olay:["1204-01-01|Muhammed Bahtiyâr Halacî Bengal'i fethetti (Gaur/Lakhnautî)"],
+  olay:["1204-01-01|Gaur (Lakhnautî) Sena'dan Gurlu komutanı Bahtiyâr Halacî'ye geçti"],
   kisa:"Haig Nadiya baskınını 1202'ye koyup tarihin ‘pek kesin olmadığını’ ve başkalarının bir yıl sonrasına ya da yıllarca öncesine koyduğunu yazar; atlas, Eaton ve Fuad'a dayanarak 1204 yılını kullanır.",
   metin:"Haig'e göre İhtiyâreddin Muhammed b. Bahtiyâr 1193'te Delhi'den Bihar'a dönünce Bengal fethini tasarladı; 1202'de Bihar'dan atlı bir birlikle yola çıktı, on sekiz kişiyle Nadiya'ya girdi, Sen hanedanından yaşlı Laksmana Sena kaçtı, hazine yağmalandı, şehir yıkıldı. Bahtiyâr Gaur/Lakhnautî'ye çekilip kendini vali olarak yerleştirdi ve hutbeyi Muizzeddin Muhammed adına okuttu; Haig bu hutbenin okunduğu zamanı Gıyâseddin'in ölümünden (11 Şubat 1203) sonraki döneme bağlar. Haig 1202'ye düşülen dipnotta tarihin tam kesin olmadığını, kimi yazarların seferi bir yıl sonraya, kimilerinin yıllarca öncesine koyduğunu belirtir. Lane-Poole'un Bengal vali ve krallar tablosu da ‘1202-1576’ aralığıyla Bahtiyâr'ı ilk vali olarak başlatır; bu fethin Bengal'in küçük bir kısmını, başkent Lakhnawti çevresini kapsadığını yazar.",
   kesinlik:"tartismali",

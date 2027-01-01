@@ -69,10 +69,6 @@ window.KRONOLOJI_NAKSA_DUKALIGI = [
   d:"Bizans'ın ortadan kalkması, Ege'deki küçük Latin devletlerinin arkasındaki son siyasî dengeyi kaldırdı. Nakşa dukası haracı artırarak varlığını sürdürmeyi seçti. Kikladlar'daki Latin beylikleri bundan sonra tek tek tasfiye edilecektir.",
   kaynak:"Setton, The Papacy and the Levant, c. II · venedik ve italya dosyalarıyla BİREBİR hizalandı" },
 
-{ kimlik:"m-009949","toprak":true,  t:"1470-07-12", b:"Eğriboz'un (Negroponte) fethi — Ege'de Latin dengesinin çöküşü", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Eğriboz",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Venedik'in Ege'deki en güçlü üssü Eğriboz Osmanlı'ya geçti. Nakşa Dukalığı, kendisini koruyabilecek tek deniz gücünün Ege'den çekilmesini seyretti. Dukalığın bundan sonraki bağımsızlığı bütünüyle Osmanlı'nın müsamahasına bağlıdır.",
-  kaynak:"TDV 'egriboz' md. · Setton, The Papacy and the Levant, c. II" },
 
 { kimlik:"m-010337","toprak":false,  t:"1500-01-01", b:"Kikladlar'da korsan akınları ve nüfusun kalelere çekilmesi", tur:"sosyal", onem:3, dunya:1, kapsam:"ic", yer_id:"Nakşa",
   etiket:["sosyal","askeri","konu-askeri","konu-sosyal"],

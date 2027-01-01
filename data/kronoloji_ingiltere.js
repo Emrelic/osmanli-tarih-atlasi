@@ -471,13 +471,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Elizabeth, Osmanlı Devleti ile doğrudan siyasî ve ticarî ilişki kurmak amacıyla William Harborne'u İstanbul'a gönderdi; İspanya'ya karşı Osmanlı desteği arayışı da bu girişimin arka planındaydı. Harborne'un çabaları, iki yıl sonra ilk resmî ahidnameyle sonuçlanacaktı.",
   kaynak:"ingiltere (TDV)" },
 
-{ kimlik:"m-011680","toprak":false,  t:"1580-01-01", b:"İlk İngiliz-Osmanlı ahidnamesi imzalandı", tur:"antlasma",
-  onem:4, dunya:2, kapsam:"dis", etiket:["antlasma","diplomasi","ingiltere","konu-diplomasi"],
-  gun:"1580",
-  yer_id:"İstanbul",
-  d:"Osmanlı Devleti, İngiliz tüccarlara Fransız ve Venedikli tüccarlarla benzer ticarî ayrıcalıklar tanıyan bir ahidname verdi; bu, İngiltere'nin Osmanlı topraklarında kapitülasyon rejimine dâhil olduğu ilk resmî belgedir. Anlaşma, Levant Company'nin kurulmasının hukukî zeminini oluşturdu.",
-  ic_not_d:"Tarih düzeltmesi (KITA 14, 13 Eylül 2026): t: 1580-06-01 idi; TDV ingiltere yalnız yıl veriyor ('1580 tarihli bu ahidnâme'), ay ve gün kaynaksızdı → 1580-01-01. Çekirdekteki karşılığı olaylar_ek7.js 1580-01-01 ile aynı gün.",
-  kaynak:"ingiltere (TDV) — birebir: '1580 tarihli bu ahidnâmeye göre İngiliz tüccarları da Fransız ve Venedikliler’e daha önce verilen ticarî imtiyazlardan (kapitülasyon) aynı derecede istifade edeceklerdi.' · '…hemen ardından 1581’de Londra’da Levant Company adlı bir şirket kuruldu.'" },
 
 { kimlik:"m-011711","toprak":false,  t:"1581-09-11", b:"Levant Company kuruldu", tur:"ekonomi",
   onem:4, dunya:2, kapsam:"dis", etiket:["ekonomi","diplomasi","ingiltere","konu-diplomasi","konu-ekonomi"],
@@ -1099,11 +1092,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Isambard Kingdom Brunel'in tasarladığı dev gemi Great Eastern'ın döşediği kablo, Britanya ile Kuzey Amerika arasında ilk kalıcı ve güvenilir telgraf hattını kurdu. Bağlantı, mesajların haftalar yerine dakikalar içinde Atlantik'i geçmesini sağlayarak küresel iletişimi dönüştürdü.",
   kaynak:"World Encyclopedia (OUP), «telegraph» https://www.oxfordreference.com/display/10.1093/acref/9780199546091.001.0001/acref-9780199546091-e-13002 — «In 1866, the first permanently successful telegraph cable was l[aid]» ; el-kitabi", yer_kon:[47.861,-53.272], ic_not_t:"gün yalnız güvensiz kaynakta: 1866-07-27; güvenilir kaynağın tarihi: 1866; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-015883","toprak":true,  t:"1867-07-01", b:"Kanada Dominyonu kuruldu", tur:"birlesme",
-  onem:4, dunya:2, kapsam:"dis", etiket:["birlesme","idari","birlesik-krallik","konu-siyasi","konu-idari"],
-  yer_id:"Quebec",
-  d:"Britanya Kuzey Amerikası Yasası, Kanada, Yeni İskoçya ve New Brunswick kolonilerini kendi kendini yöneten tek bir Dominyon altında birleştirdi. Kanada, Britanya İmparatorluğu içinde geniş iç özerklik kazanan ilk dominyon oldu ve model diğer beyaz yerleşimci kolonilerine örnek teşkil etti.",
-  kaynak:"The Oxford Companion to Canadian History (OUP), «Confederation» https://www.oxfordreference.com/display/10.1093/acref/9780195415599.001.0001/acref-9780195415599-e-371 — «Confederation came into being on 1 July 1867» ; el-kitabi" },
 
 { kimlik:"m-015884","toprak":false,  t:"1867-07-01", b:"Sultan Abdülaziz İngiltere'yi ziyaret etti", tur:"diplomasi",
   onem:3, dunya:2, kapsam:"dis", etiket:["diplomasi","birlesik-krallik","konu-diplomasi"],
@@ -1145,11 +1133,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Disraeli hükümetinin çıkardığı yasayla Kraliçe Victoria'ya Hindistan İmparatoriçesi unvanı verildi; unvan resmen 1 Ocak 1877'de Delhi'de düzenlenen büyük bir törenle ilan edildi. Unvan, Britanya'nın Hindistan üzerindeki hâkimiyetini sembolik olarak da pekiştirdi.",
   kaynak:"el-kitabi" },
 
-{ kimlik:"m-016156","toprak":false,  t:"1878-06-04", antlasma_id:"kibris-1878", b:"Kıbrıs Sözleşmesi — adanın idaresi Britanya'ya devredildi", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["diplomasi","toprak-kazanc","birlesik-krallik","konu-askeri","konu-diplomasi"],
-  yer_id:"Lefkoşa",
-  d:"Berlin Kongresi öncesinde imzalanan gizli sözleşmeyle Osmanlı Devleti, Rusya'ya karşı Britanya desteği karşılığında Kıbrıs'ın idaresini (egemenlik Osmanlı'da kalmak üzere) Britanya'ya devretti. Ada, 1914'te Osmanlı'nın Almanya yanında savaşa girmesiyle resmen ilhak edilecekti.",
-  kaynak:"ingiltere (TDV)" },
 
 { kimlik:"m-016162","toprak":true,  t:"1878-07-13", b:"Berlin Antlaşması", tur:"antlasma",
   onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","diplomasi","birlesik-krallik","konu-diplomasi"],
@@ -1493,11 +1476,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"'Son Llywelyn' olarak anılan Galler Prensi Llywelyn ap Gruffudd, I. Edward'ın istilası sırasında Powys'te bir pusuda öldürüldü. Ölümü, yüzyıllardır süren Galler prensliklerinin bağımsız siyasî varlığının fiilî sonu sayılır.",
   kaynak:"Dictionary of Welsh Biography, «LLYWELYN ap GRUFFYDD ('Llywelyn the Last')» https://biography.wales/article/s-LLYW-APG-1200.html — «Llywelyn was killed on 11 December 1282» ; el-kitabi", yer_kon:[52.098,-3.552] },
 
-{ kimlik:"m-007696", t:"1283-10-03", b:"Dafydd ap Gruffudd idam edildi", tur:"son",
-  onem:4, dunya:1, kapsam:"dis", etiket:["siyaset","galler","konu-siyasi","konu-kisiler"],
-  gun:"3 Ekim 1283 (Jülyen) — Shrewsbury",
-  d:"Llywelyn'in kardeşi ve ardılı Dafydd ap Gruffudd, direnişi birkaç ay daha sürdürdükten sonra yakalanıp Shrewsbury'de vatana ihanetten idam edildi — bu ceza yöntemi (asılıp bağırsakları çıkarılıp parçalanma) İngiliz hukukunda ilk kez böyle üst düzey bir mahkûma uygulandı. İdamıyla bağımsız Galler hanedan hattı fiilen tükendi.",
-  kaynak:"el-kitabi · Dictionary of Welsh Biography (Llyfrgell Genedlaethol Cymru), 'Dafydd ap Gruffydd': \"on 3 October 1283\" idam; Haziran 1283'e kadar direndi", yer_id:"Shrewsbury" },
 
 { kimlik:"m-007891","toprak":false,  t:"1301-02-07", b:"Galler Prensi unvanı ilk kez İngiliz veliahtına verildi", tur:"idari",
   onem:4, dunya:1, kapsam:"dis", etiket:["idari","siyaset","galler","konu-siyasi","konu-idari"],

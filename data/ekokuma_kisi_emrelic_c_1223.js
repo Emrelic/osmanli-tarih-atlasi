@@ -90,7 +90,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "kimdir-alparslan",
   "baslik": "Sultan Alparslan kimdir?",
   "olay": [
-   "1063-09-04|Tuğrul Bey öldü; Alparslan tahtı ele geçirdi"
+   "1063-09-04|Tuğrul Bey Rey'de öldü; vezir Süleyman'ı tahta çıkardı, Alp Arslan karşı çıktı"
   ],
   "kisa": "Büyük Selçukluların ikinci sultanı; amcası Tuğrul'un ölümünden sonra taht mücadelesini kazandı, Malazgirt'te Bizans imparatorunu esir aldı.",
   "metin": "Alparslan, Çağrı Bey'in oğlu olarak 1029'da doğdu; ilk askerî başarısını 1043'te Gaznelilere karşı kazandı. Amcası Tuğrul Bey ölünce Vezir Kündürî, şehzade Süleyman'ı tahta çıkarmak istedi; Alparslan ordusuyla harekete geçti, güçlü rakibi Kutalmış ile de mücadele ederek Büyük Selçuklu tahtını ele geçirdi. Kardeşi Kavurd'un isyanıyla uğraştı. Malazgirt'te Bizans imparatorunu esir aldı; sonra onu affedip ikramla ülkesine gönderdi. Veziri, Siyasetnâme'nin yazarı Nizâmülmülk'tür.",
@@ -104,7 +104,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "hatirlandi-alparslan",
   "baslik": "Sultan Alparslan nasıl hatırlandı?",
   "olay": [
-   "1063-09-04|Tuğrul Bey öldü; Alparslan tahtı ele geçirdi"
+   "1063-09-04|Tuğrul Bey Rey'de öldü; vezir Süleyman'ı tahta çıkardı, Alp Arslan karşı çıktı"
   ],
   "kisa": "Kaynaklar onu adil ve merhametli anar; modern bir çalışma merhameti konusunda soru işareti bırakır.",
   "metin": "Kaynaklar Alparslan'ı merhametli, adil, şefkatli, hayırsever ve dinine bağlı olarak anlatır. Süleyman Özbek, bu tür sıfatların ölen hemen her hükümdar için söylendiğine dikkat çeker. Anlatılan olaylar adaletli olduğu kanaatini güçlendirse de merhameti tartışmalıdır: gençliğinde masum bir ihtiyarı okla öldürmesi, azledilen vezir Kündürî'nin öldürülmesi ve Hâcib Aytekin'i bizzat öldürmesi tereddüt doğurur. Öte yandan isyan eden Kavurd'a iyi davranması, Kutalmış'ın cesedi başında ağlaması ve Bizans imparatorunu affetmesi affedici yanını gösterir. Malazgirt'te otağını bırakıp savaşa atılması ise hem cesaret hem tedbirsizlik olarak okunmuştur.",
@@ -202,7 +202,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "kimdir-yusuf-b-tasfin",
   "baslik": "Yûsuf b. Tâşfîn kimdir?",
   "olay": [
-   "1086-06-30|Yûsuf b. Tâşfîn Murâbıt ordusuyla Endülüs'e geçti"
+   "1086-06-30|Yûsuf b. Tâşfîn Cezîretülhadrâ'ya (Algeciras) çıktı; Endülüs'e birinci geçiş"
   ],
   "kisa": "Mağrib'i birleştiren, Zellâka'da Kastilya'yı yenip tâife emirliklerini kendine bağlayan Murâbıt emîri.",
   "metin": "Yûsuf b. Tâşfîn, Abdullah b. Yâsîn'in başlattığı Murâbıt hareketinin ikinci büyük mimarıdır. Ebû Bekir b. Ömer döneminde Mağrib'in yönetimi ona geçti ve 'Emîrü'l-Müslimîn' unvanıyla hükmetti. Endülüs'teki tâife emirlikleri birbirleriyle çatışıp Hıristiyan krallıklara haraç verirken çağrı üzerine boğazı geçti; 1086'da Zellâka'da Kastilya Kralı VI. Alfonso'yu yendi. Sonraki seferlerinde Kurtuba, İşbîliye, Belensiye ve Batalyevs'i aldı; Sarakusta Hûdîleri dışındaki Müslüman emirlikler Murâbıt hâkimiyetine girdi. Batı İslam dünyasının toprakları ilk kez aynı elde toplandı. 1106'da öldü.",
@@ -216,7 +216,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "hatirlandi-yusuf-b-tasfin",
   "baslik": "Yûsuf b. Tâşfîn nasıl hatırlandı?",
   "olay": [
-   "1086-06-30|Yûsuf b. Tâşfîn Murâbıt ordusuyla Endülüs'e geçti"
+   "1086-06-30|Yûsuf b. Tâşfîn Cezîretülhadrâ'ya (Algeciras) çıktı; Endülüs'e birinci geçiş"
   ],
   "kisa": "Cihad için gelen kurtarıcı mı, tâife emirliklerine son veren fatih mi?",
   "metin": "Zellâka'dan sonra Yûsuf'un ganimetleri Endülüs'e bırakıp Merakeş'e dönmesi ve Endülüs'ü korumak için asker bırakması, yalnız cihad için geldiğinin göstergesi sayılmıştır. Fakat o gittikten sonra Alfonso yeniden saldırınca emirler onu tekrar çağırdı; sonunda Yûsuf emirliklerin topraklarını kendi devletine kattı. Müslümanlarla savaşacağı için önce büyük âlimlerden fetva aldı; aralarında Gazzâlî'nin de bulunduğu rivayet edilir. Modern çalışmada onun dönemi Murâbıtların yükseliş çağı olarak değerlendirilir ve unvanını hak ettiği söylenir. Fethin, tâife hükümdarları bakımından devletlerinin sonu olduğu da unutulmamalıdır.",
