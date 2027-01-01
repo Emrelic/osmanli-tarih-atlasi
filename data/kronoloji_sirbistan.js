@@ -158,7 +158,7 @@ window.KRONOLOJI_SIRBISTAN = [
   onem:2, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
   yer_id:"",
   d:"Hunyadi János'un Osmanlı'ya karşı düzenlediği haçlı seferi, Sırp Despotluğu topraklarından geçerken Đurađ Branković'in desteğini alamadı; despotluk, 1444'te iade edilen topraklarını yeniden tehlikeye atmamak için tarafsız kaldı ve hatta bazı kaynaklara göre Macar ordusunun geçişini engelledi.", ic_not_d:"II. Murad'ın zaferiyle Osmanlı'nın Balkanlar'daki konumu kalıcılaştı. dunya puanı kronoloji_macaristan.js'teki aynı olayla eşleştirildi.",
-  kaynak:"despotluğun tarafsızlığı için." },
+  kaynak:"Fine (despotluğun tarafsızlığı için)" },
 
 { taraflar: ["sirp-despotlugu", "osmanli"], kimlik:"m-009812","toprak":true,  t:"1459-06-20", b:"Semendire'nin düşüşü — Sırp Despotluğu'nun sonu", tur:"son",
   onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kayip","son","konu-askeri","konu-siyasi"],

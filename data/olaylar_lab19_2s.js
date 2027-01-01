@@ -361,7 +361,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
 // Ad alanı: YALNIZ window.OLAYLAR_LAB19_2S_P5. index.html'e <script> satırı gerekir (ana oturum ekler).
 // =====================================================================
 
-{ kimlik:"m-015280", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN","toprak":true,  t:"1839-05-13",
+{ kimlik:"m-015280", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN | KAYNAKNOT2: kaynak alanından çıkan: (cicel, cicelli 302)","toprak":true,  t:"1839-05-13",
   k:"isgal",
   tur:"isgal",
   onem:2,
@@ -377,7 +377,7 @@ window.OLAYLAR_LAB19_2S_P1 = [
   d:"Konstantin'in 1837'de düşmesinden sonra Fransızlar doğu Cezayir kıyısındaki limanları tek tek tutmaya yöneldi. Albay de Salle komutasındaki deniz seferi 13 Mayıs 1839'da Cicel'i (Djidjelli, bugünkü Jijel) işgal etti; şehre Yabancı Lejyon'dan bir garnizon yerleştirildi. Küçük Kabiliye'nin denize açılan bu kapısı uzun süre çevresindeki kabilelerin kuşatması altında kaldı; sivil idare ancak 1858'de kuruldu.",
   ikiz_cekirdek:"kronoloji_cok_fransa.js",
   ic_not_d:"ayna: kronoloji_cok_fransa.js (t 1839-05-13). Tek kaynak ANOM; ikinci bağımsız akademik kaynak bulunamadı.",
-  kaynak:"ANOM (Archives nationales d'outre-mer), coğrafî dizin 'Djidjelli (Algérie)' — 'Ville occupée par le colonel de Salle le 13 mai 1839' · TDV'de müstakil madde YOK (cicel, cicelli 302); TDV 'cezayir' yalnız 1524 Cicelli'yi anar" },
+  kaynak:"ANOM (Archives nationales d'outre-mer), coğrafî dizin 'Djidjelli (Algérie)' — 'Ville occupée par le colonel de Salle le 13 mai 1839' · TDV'de müstakil madde YOK (cicel, cicelli); TDV 'cezayir' yalnız 1524 Cicelli'yi anar" },
 
 { kimlik:"m-015700", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] hassasiyet: GÜN","toprak":true,  t:"1860-06-14",
   k:"siyasi",

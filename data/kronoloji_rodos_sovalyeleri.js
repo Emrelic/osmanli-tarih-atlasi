@@ -84,7 +84,7 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
 { kimlik:"m-007989", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] 🟢 `dunya:3` — külliyatta bu gün YOK, değeri BEN kuruyorum","toprak":true,  t:"1310-08-15", b:"Rodos şehrinin düşüşü — Şövalye Devleti'nin kuruluşu", tur:"kurulus", onem:5, dunya:3, kapsam:"dis", yer_id:"Rodos",
   etiket:["toprak-kazanc","askeri","konu-askeri","konu-siyasi"],
   d:"Dört yıllık direnişten sonra Rodos şehri teslim oldu ve tarikat merkezini adaya taşıdı. Bundan sonra Hospitalier tarikatı yalnız bir dinî-askerî düzen değil, kendi parasını basan, elçi kabul eden egemen bir devlettir. Bu hâl 1798'e kadar 488 yıl sürecektir.",
-  kaynak:"Anthony Luttrell, The Hospitaller State on Rhodes and its Western Provinces 1306-1462 (Variorum, 1999) · TDV 'rodos' md.: \"Saint Jean şövalyelerinin (Hospitalier/İsbitâriyye) eline geçişine kadar\" · külliyatta bu gün YOK, değeri BEN kuruyorum" },
+  kaynak:"Anthony Luttrell, The Hospitaller State on Rhodes and its Western Provinces 1306-1462 (Variorum, 1999) · TDV 'rodos' md.: \"Saint Jean şövalyelerinin (Hospitalier/İsbitâriyye) eline geçişine kadar\"" },
 
 { kimlik:"m-008011","toprak":false,  odak_yer:["Rodos"], t:"1312-05-03", b:"Tapınak Şövalyeleri'nin mallarının tarikata devri", tur:"ekonomi", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["ekonomi","din","konu-ekonomi","konu-din"],
