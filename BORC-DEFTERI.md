@@ -4216,3 +4216,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-AFRIKA-UMIT-3112-251: KRONOLOJI_KIRIM:1782-10-01:0 1782-10-01 (harita gezisi) — kuşku: Potemkin'in Kırım'ın fiilî işgalini başlatması (1782-10-01) maddesi; yalnız Or Kapı işgal taralı (1776'dan), yarımadanın kalanında işgal görünmüyor. Arandı: yayın haritası (koşu 1228) ve data/*.js; akademik kaynak aranmadı (denenmedi).
 - [ ] B-AFRIKA-UMIT-3112-252: KRONOLOJI_LEHISTAN:1655-07-21:0 1655-07-21 (harita gezisi) — kuşku: Potop, İsveç istilasının başlaması (1655) maddesi; İsveç işgali görünmüyor, Poznan ve Varşova veride düz Lehistan (isg yok). Arandı: yayın haritası (koşu 1228) ve data/*.js; akademik kaynak aranmadı (denenmedi).
 <!-- UMIT-AFRIKA-3112 son -->
+
+- (UMIT, 1 Ocak 2027) Boşluk gezisi 253-352: 94 kareye bakıldı; **281, 318-320, 351, 352 bakılmadı** (haftalık kota, genel koordinatör durdurdu). Bulgular: `denetim/GEZI-BOSLUK-UMIT-0101.tsv` (25 satır: 1 kesin, 3 şüpheli, 21 eski koşu; kesin satır koordinatörce ayrıca doğrulanmadı).
