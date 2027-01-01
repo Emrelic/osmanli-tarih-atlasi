@@ -1086,7 +1086,7 @@ window.DEVLETLER = [
     { kimlik:"m-029226", odak_yer:["Gümrü (Aleksandropol)"], t:"1920-09-24", tur:"savas", b:"Türk-Ermeni Savaşı başladı" },
     { kimlik:"m-029237", odak_yer:["Kars"], t:"1920-10-30", tur:"toprak-kayip", b:"Türk kuvvetleri Kars'ı ele geçirdi.", kaynak:"https://en.wikipedia.org/wiki/Turkish_invasion_of_Armenia; https://panarmenian.net/m/eng/news/109370/" },
     { kimlik:"m-029160", odak_yer:["Gümrü (Aleksandropol)"], t:"1920-11-01", tur:"isgal", b:"Sovyet kuvvetleri Ermenistan'a girmeye başladı.", kaynak:"TDV İslâm Ansiklopedisi, «RUSYA» https://islamansiklopedisi.org.tr/rusya — «Azerbaycan (Nisan 1920), Ermenistan (Kasım 1920) ve Gürcistan (Şubat 1921) ... bağımsızlıklarını kaybetti» ; https://en.wikipedia.org/wiki/Soviet_invasion_of_Armenia", ic_not_t:"gün yalnız güvensiz kaynakta: 1920-11-29; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014) · GEZI-KAFKAS-3112: 1920-01-01 → 1920-11-01; TDV rusya ayı verir: «Ermenistan (Kasım 1920)»", kesinlik:"ay" },
-    { kimlik:"m-029248", odak_yer:["Gümrü (Aleksandropol)"], t:"1920-12-02", tur:"son", b:"Aleksandropol Antlaşması ve Sovyet işgaliyle hükûmet çöktü, Ermenistan SSC'ye dönüştü" }
+    { kimlik:"m-029248", odak_yer:["Revan"], t:"1920-12-02", tur:"son", b:"Kızıl Ordu'nun girmesi üzerine hükûmet iktidarı devretti, Ermenistan SSC kuruldu",kaynak:"Richard G. Hovannisian, The Republic of Armenia, IV (Berkeley 1996), m-017606 kaydındaki kaynak",ic_not:"LAB2-128 (02.01.2027): Gümrü Antlaşması ayrı olaydır (3 Aralık 1920, m-017607), başlıktan çıkarıldı. Kaynak bu turda açılmadı."}
   ]
 },
 { id:"azerbaycan-demokratik-cumhuriyeti", ad:"Azerbaycan Demokratik Cumhuriyeti", tur:"cumhuriyet", bolge:"kafkasya",
