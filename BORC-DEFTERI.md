@@ -5903,3 +5903,75 @@ Hüküm listesi: `denetim/DUZELTME-ITALYA-0101.tsv` · motor işleri: `denetim/M
 - [ ] B-ITALYA-0101-60 (denenmedi): Volterra’nın 1281-1361 ve Parma’nın 1303-16, 1330-35 (Rossi), 1341-44 (Da Correggio) dönemleri beyanlı boşluk; künye ve renk yok; papalığın Parma’daki bitiş günü belgesiz.
 - [ ] B-ITALYA-0101-61 (denenmedi): Gezinin aynı konudaki satırları (B-GEZI-KASA-3112-ITALYA-*, dal gezi-kafkas-3112, 92 satır) bu listeyle kapatılır; birleşirken iki kez sayılmasın.
 - [ ] B-ITALYA-0101-62 (okunmadı): TDV, DergiPark, HLS ve JSTOR kapalı; TDV’ye karşı değişiklik yapılmadı.
+- [ ] B-GENELKUSUR-0101-1 (1.01.2027, birlesik16): Pirlepe, 1410-02-13 ve 1411-02-17 — Fetret kırılmaları Manastır zincirinden devralındı, kaynaklar şehri adıyla anmaz; m-009232 ve m-009252 olayı Pirlepe’ye bağlamaz, kameradan çıkarıldı — şehre özgü kaynak DENENMEDİ.
+- [ ] B-GENELKUSUR-0101-2 (1.01.2027, birlesik16): Belfort, 1944-08-20 — gün Reims kaydından devralındı; kent Kasım 1944’e kadar Alman işgalindeydi, m-018350 Belfort’u kapsamaz, ad eklenmedi — kaynak DENENMEDİ.
+- [ ] B-GENELKUSUR-0101-3 (1.01.2027, birlesik16): Dongola, 1504-01-01 — Nûbe’den Func’a geçiş günü kaynaksız; m-937005 Alve’nin (Soba) sonunu anlatır, Dongola’yı kapsamaz, ad eklenmedi — kaynak DENENMEDİ.
+- [ ] B-GENELKUSUR-0101-4 (1.01.2027, birlesik16): Bethanie, 1904-10-03 — Nama’dan Alman yönetimine geçiş günü kaynaksız; m-028711 Witbooi’nin savaş ilânıdır, Bethanie’yi anmaz, ad eklenmedi — kaynak DENENMEDİ.
+- [ ] B-DOGUASYA-0101-01 (1.01.2027, DUZELT-DOGU-ASYA-0101; motor/künye kararı bekliyor): Xia (Ming Yuzhen) künyesi ve boyası yok; dört Sichuan noktası 1358-1371 beyanlı boşluk. Zhang Shicheng, Chen Youliang ve Fang Guozhen için de künye yok; 1351-1368 Yangzi şehirleri denenmedi. Liste: denetim/MOTOR-LISTE-DOGU-ASYA-0101.md.
+- [ ] B-DOGUASYA-0101-02 (denenmedi): Xinyang 1351-1368 ve 1644-1645 boşlukları; abi merkez kaynağı aranmadı. Daming ve Wagang'ın Ming'e geçiş günü Ming shi j.2 ve Shilu'da bulunamadı, 1368-09-14'te kaldı.
+- [ ] B-DOGUASYA-0101-03 (denenmedi): Tibet platosu (Changtang, Ngari) 1281-1354 ve sonrası; Sakya noktası ve sahipliği.
+- [ ] B-DOGUASYA-0101-04 (denenmedi): Guangyuan noktası (Langzhong ve Mianyang peteği karşılar). Hanzhong'da He Zhen ayaklanması (1645-1646) ve Üç Vasal işgali (1679-12-09'da geri alındı, Qing shi gao j.6) ile Pingliang'da Wang Fuchen ayaklanmasının (1674-1676) başlangıç günleri okunmadı; haritada yok.
+- [ ] B-DOGUASYA-0101-05 (denenmedi): Şilingol, Erenhot ve Dolon Nor'un 1635 öncesi Çahar dönemi, Sainşand yönündeki Güney Gobi. Uzak bozkıra kaynaksız toprak yazılmadı.
+- [ ] B-DOGUASYA-0101-06 (denenmedi): Dongchuan ve Bijie noktaları. Anshun, Qujing, Zunyi, Langzhong, Mianyang, Pingliang, Tianshui ve Haizhou'nun 1644-1673 uçlarının bir bölümü merkez şehrin zincirinden devralındı, kendi günleri okunmadı. Zhaotong'un Üç Vasal isyanındaki durumu okunmadı.
+- [ ] B-DOGUASYA-0101-07 (denenmedi): Mohe, Ergun noktaları; Qiqihar'ın 1689-1691 dönemi; Hailar'da Barga özerkliği (1912-1920).
+- [ ] B-DOGUASYA-0101-08 (kaynak okundu, cevap yok): Yanji ve Hunchun 1820 öncesi. Qing shi gao j.56 «清初，南荒圍場» der, sahiplik günü vermez; Changbai'nin kuzey yakası eksik.
+- [ ] B-DOGUASYA-0101-09 (denenmedi): Huangshan-Qimen ile Zhejiang-Jiangxi sınırında Taiping dönemi delikleri.
+- [ ] B-DOGUASYA-0101-10 (denenmedi): Batang (koordinat GeoNames listesinde bulunamadı; Kangxi 58), Derge (1909), Zhongdian. Kangding'in bağlanma yılı kaynakta yalnız «Kangxi başı»; 1662 yaklaşıktır.
+- [ ] B-DOGUASYA-0101-11 (denenmedi): Khanka gölü ve Ussuri-Tumen sınır hattı, 1860.
+- [ ] B-DOGUASYA-0101-12 (denenmedi): Lop Nur ve Kumtag çölü; sahipliği gösteren belge aranmadı.
+- [ ] B-DOGUASYA-0101-13 (denenmedi): Kırgız Tian Shan (Narın, Issık Göl) 1758-1864 sahipliği.
+- [x] B-DOGUASYA-0101-14: 1871-01-01 günlü İli maddesi m-015967, 1871-07-04 günlü m-015969 ile birleşti.
+- [ ] B-DOGUASYA-0101-15 (denenmedi): Kobdo, Çöçek, Altay, Zaysan ve Ölgiy'in Cungar'dan Qing'e geçişi hâlâ 1755-01-01 yer tutucusunda.
+- [ ] B-DOGUASYA-0101-16 (denenmedi): LAB'ın Çin ikiz listesi (origin/worktree-gezi-metin-ortaasya-3112, IKIZ-HUKUM-LAB-3112.tsv, bölge ASYA) işlendi: denetim/IKIZ-DOGU-ASYA-0101.tsv. Açık kalan: başkentin Pekin'e taşınması 1420 mi 1421 mi (m-009347, m-024422), Ejei'nin teslimi (m-025617, m-012343); kaynak aranmadı.
+- [ ] B-DOGUASYA-0101-17 (okunmadı): m-018582 (1949) kaynağı Library of Congress Country Studies olarak kaldı, metni açılmadı; yeni noktaların 1949 girişleri ülke günüdür, şehir günleri okunmadı.
+- [ ] B-DOGUASYA-0101-18 (denenmedi): Changsha, Guilin, Nanning ve batı Yunnan'ın Üç Vasal başlangıcı hâlâ 1673-12-28 (isyanın genel günü). Qing shi gao j.6, 康熙十三年正月丁亥 (1674-02-27) kaydında «偏沅巡撫盧震棄長沙遁» der; şehir şehir düzeltilmedi. Chuxiong, Mengzi, Mianning ve komşularının 1659 günü Kunming'den devralmadır. Lijiang ve Jingdong'un kendi günü bulunamadı: Qing shi gao j.474 (zh.wikisource.org/wiki/清史稿/卷474; 01.01.2027 okundu): «取騰越，追至南甸，乃振旅自永昌、大理、姚安還…及景東、蒙化、麗江、東川、鎮雄諸土司，先後來降»; gün yok, en erken sınır olarak 1659-03-07 yazıldı. Yongchang ve Shunning'in 1659-04-22 günü şüpheli: kayıttaki dayanak Qing shi gao j.6'dır, oysa j.6 Kangxi yıllığıdır, 1659'u kapsamaz. j.474 Yongchang'ın alınışını 順治十六年 2. ay anlatısında, j.5 ise 4. ay 甲寅 (1659-06-13) kaydında verir; düzeltilmedi.
+
+## HAVVA1850-0101 (1 Ocak 2027, dal duzelt-havva1850-0101)
+
+- [ ] B-HAVVA1850-0101-01 (bulunamadı): m-039114 (26 Nisan 1877, Rumen meclisi): gün yalnız EB1911’de; madde ayda. Osmanlı’nın ilişki kesmesi de yalnız oradaydı, cümle metinden çıkarıldı.
+- [ ] B-HAVVA1850-0101-02 (açılamadı): Lahic himaye yılı (m-028012, künye 1873): Qatar Digital Library kapalı; Handbook of Arabia I yılı bu biçimde vermiyor.
+- [ ] B-HAVVA1850-0101-03 (denenmedi): Tilimsan Mişver garnizonunun çıkış günü: veride 30 Mayıs 1837 (Tâfnâ); fiilî tahliye temmuzda olabilir.
+- [ ] B-HAVVA1850-0101-04 (bulunamadı): Aşağı Birmanya: Rangun’un işgal günü (14 Nisan 1852) kaynaksız, aya indirildi (Hall ay verir). Pathein ve Henzada’nın işgal günü okunmadı; yalnız ilhak gösterildi.
+- [ ] B-HAVVA1850-0101-05 (denenmedi): m-015606: «Tibet Kerong ve Kuti çevresindeki reayayı Nepal’e bıraktı» cümlesi çıkarıldı; yönü için International Boundary Study No. 50 okunmalı.
+- [ ] B-HAVVA1850-0101-06 (bulunamadı): m-030135: Tribhuvan’ın Katmandu’ya dönüş günü (18 Şubat 1951) ve ilanla ilişkisi; madde ay düzeyinde.
+- [ ] B-HAVVA1850-0101-07 (denenmedi): m-030180: Maldivler’de sultanlığa dönüş yılı ve 1953-1954 cumhuriyetinin veride gösterimi.
+- [ ] B-HAVVA1850-0101-08 (denenmedi): m-029106 (Amritsar 1919): maddede akademik kaynak yok.
+- [ ] B-HAVVA1850-0101-09 (bulunamadı): m-028235: Hindistan Ulusal Kongresi’nin kuruluş günü (Aralık 1885) ve yeri okunan IG ciltlerinde bulunmadı; madde yıl düzeyinde.
+- [x] B-HAVVA1850-0101-10 (kapandı): Nagpur, Raipur, Ratanpur ve Chanda kırılması Şubat 1854 (Trotter, Life of the Marquis of Dalhousie, okundu).
+- [ ] B-HAVVA1850-0101-11 (denenmedi): Bhairawa 29 Ekim 1923’ten başlıyor; bu, olay değil eski görünme ufkudur. Ediniş 1816 mı 1860 mı: Aitchison, Treaties, Engagements and Sanads, c. II okunmalı.
+- [ ] B-HAVVA1850-0101-12 (açılamadı): Manipur, Koch Bihar ve Meysûr himayelerinin 15 Ağustos 1947 ucu beyanlıdır; dayanak adayı Indian Independence Act 1947 md. 7(1)(b), metni açılamadı (constitutionofindia.net 404, legislation.gov.uk kapalı listede). Meysûr’un 1799-1881 bağı (1831-1881 doğrudan İngiliz idaresi) okunmadı; künye tabi 1881’den başlıyor.
+- [ ] B-HAVVA1850-0101-13 (denenmedi): Sikkim 1950-1975 Hindistan himayesi künyede yok (sikkim-krallik tabi).
+- [ ] B-HAVVA1850-0101-14 (denenmedi): Eksik noktalar: Sawantwadi ve Ratnagiri (Kolhapur çevresi), Duar (Bhutan 1865), Torham 1922, Kharan, Silvassa/Nagar Haveli.
+- [ ] B-HAVVA1850-0101-15 (denenmedi): Biçim satırları, neden ölçülmedi: Cammu-Keşmir, Gvalyar ve Kolhapur cepleri, Las Bela batısı, Doğu Bhutan, Haida Gwaii doğusu, Kosta Rika-Panama arası (m-015642).
+- [ ] B-HAVVA1850-0101-16 (denenmedi): Swat 1915: Kalam ve Madyan’ın 24 Nisan 1915’te Swat’a ait olduğu şüpheli.
+- [ ] B-HAVVA1850-0101-17 (bulunamadı): Abdülkādir toprağı: bütün yerler ilan günü (22 Kasım 1832) geçiyor; 8 Mayıs 1844 - 23 Aralık 1847 arası topraksız; Fas’a sığınma günü okunmadı.
+- [ ] B-HAVVA1850-0101-18 (bulunamadı): Tilimsan 1511: işgal mi vasallık mı (Ç-HAVVA1850-0101-1). Harita değişmedi.
+- [ ] B-HAVVA1850-0101-19 (bulunamadı): Cerbe 1347 Ammâroğulları dilimi: Ç-HAVVA1850-0101-4. Harita Hafsî kaldı; İbn Haldûn (de Slane çevirisi) okunmalı.
+- [ ] B-HAVVA1850-0101-20 (bulunamadı): m-028549: Almanların Güney Adamava’yı Ocak 1898’de işgali yalnız Vikipedi’de; Tibati ve Ngaunder 2 Eylül 1901’e dek Adamava. İki şehrin alınış günü okunmadı.
+- [ ] B-HAVVA1850-0101-21 (bulunamadı): Lunda: Portekiz girişinin 1884 yılı ve Musumba, Saurimo, Dundo kırılması (1 Ocak 1887, maddesiz) kaynaksız. Buganda: m-016289’daki 1884 himaye antlaşması yalnız TDV’de.
+- [ ] B-HAVVA1850-0101-22 (bulunamadı): Çad gölüne 100 km’deki Senûsî zâviyesi (m-028654; Bi’r Alâlî adayı): koordinat GeoNames süzmesinde çıkmadı, nokta yok.
+- [ ] B-HAVVA1850-0101-23 (denenmedi): İspanyol Sahrası: Sâkiyetülhamrâ 1904-1958 dilimi ve El Ayûn noktası; La Agüera 1900-1920.
+- [ ] B-HAVVA1850-0101-24 (bulunamadı): Segu: GHA VII Archinard’ın şehri Mart 1890’da aldığını yazar, veride Tekrûr 1893’e dek (TDV). Timbuktu 1862-1893 Tekrûr sahipliği için ikinci kaynak okunmadı.
+- [ ] B-HAVVA1850-0101-25 (denenmedi): Agadez: m-028671 selefi 1 Ağustos 1907’ye dek sayar, halef 1908; Bovill listesi okunmadı.
+- [ ] B-HAVVA1850-0101-26 (denenmedi): Urambo (Mirambo’nun başkenti) noktası yok.
+- [ ] B-HAVVA1850-0101-27 (bulunamadı): Karonga’nın 1880-1895 Umman-Zengibar, Solwezi’nin 1700-1899 Bemba sayılması kaynaksız.
+- [ ] B-HAVVA1850-0101-28 (bulunamadı): Antemoro: m-028339 yılı belirsiz; m-028457 1895 derken harita 6 Ağustos 1896 (Madagaskar ilhakı).
+- [ ] B-HAVVA1850-0101-29 (bulunamadı): Harita-madde farkı: Bagirmi’de Râbih 1893 · 1866’da Oranj’a bırakılan Basuto arazisi (nokta yok) · Lüderitz 1 Mayıs 1883 maddesiz · Gobabis ve Keetmanshoop 7 Ağustos 1884 (Hertslet: Büyük Namaland himayesi 18 Ekim 1884 Bethany antlaşmasıyla) · Herero 1904 ve Nama 1904 kırılmaları ayaklanma gününde · ilk himaye bildirimi Nisan 1884 mü.
+- [ ] B-HAVVA1850-0101-30 (denenmedi): m-027939: Riel’in geçici hükûmetinin günü (16 Kasım 1869 toplantı günü olabilir).
+- [x] B-HAVVA1850-0101-31 (kapandı): m-027891 O. D. Skelton, The Canadian Dominion (1919) okunarak yazıldı.
+- [ ] B-HAVVA1850-0101-32 (denenmedi): Pampa: G34.5 B65.5, G36.5 B64.5, G36.5 B61.5, G37.5 B68.5 beyan noktaları 1883’e dek Mapuçe; 1879’da mı Arjantin’e geçmeli.
+- [ ] B-HAVVA1850-0101-33 (açılamadı): Ute yasa günü 15 Haziran 1880 (künye ucu) doğrulanamadı; okstate.edu kapalı listededir, yeniden denenmez. Uncompahgre kırılması ve m-028138 yıl düzeyinde 1880.
+- [ ] B-HAVVA1850-0101-34 (bulunamadı): m-027764: Haida nüfus sayıları ve %90 oranı kaynaksızdı, metinden çıkarıldı.
+- [ ] B-HAVVA1850-0101-35 (denenmedi): Eksik noktalar (Kuzey Amerika): Kraliçe Elizabeth Adaları, Büyük Sioux Rezervasyonu, Wyoming batısı, Büyük Tuz Gölü batısı, White River/Meeker, Nebraska batısı, Alberta güneyi ve Kootenay.
+- [ ] B-HAVVA1850-0101-36 (denenmedi): Obedjiwan ve Pukatawagan 1876 (6 Numaralı Antlaşma) · Ruby Vadisi, Timbisha, Camas, Tukudeka 1868 · Duluth ve La Pointe 1783/1793 ABD, oysa devir antlaşması 1854, Ojibwe künyesi 1850’de bitiyor · Fort Mohave 1865, teslimiyet 1859.
+- [x] B-HAVVA1850-0101-37 (kapandı): Wayám ve sahaptin künyesi 25 Haziran 1855’te bitiyor (Kappler, imza günü).
+- [ ] B-HAVVA1850-0101-38 (bulunamadı): Newfoundland sorumlu hükûmeti: okunan DCB «Little» maddesi yalnız Mayıs 1855 seçimini verir; dokuz yer, künye ve m-027646 ay düzeyinde. 7 Mayıs günü okunmadı.
+- [ ] B-HAVVA1850-0101-39 (bulunamadı): m-027683 (Seminole 1858): tek kaynağı Britannica; akademik kaynak okunmadı.
+- [ ] B-DUZELT-ASYA-METIN-0101-1 (1.01.2027): birleşen ikizlerde gün farkı açık, kalanın günü korundu; silinenin günü kalanın ic_not'unda (denetim/BIRLESTIRME-ASYA-0101.tsv). Bakılacak: LAB çift no 38, 48 (Vasco da Gama 1/20 Mayıs 1498), 57, 63, 65, 66, 74, 82, 85 — kaynak aranmadı (denenmedi)
+- [ ] B-DUZELT-ASYA-METIN-0101-2 (1.01.2027): m-025471 ↔ m-012001 (Edo, LAB çift 26) aynı olay görünüyor, birleştirilmedi (okuma kararı kimlikle uyuşmadı)
+- [ ] B-DUZELT-ASYA-METIN-0101-3 (1.01.2027): ASYA ikizlerinden 27 Çin (Yuan/Ming/Qing) çifti işlenmedi — Mac düzeltiyor; liste LAB IKIZ-HUKUM-LAB-3112.tsv (bolge ASYA)
+- [ ] B-DUZELT-ASYA-METIN-0101-4 (1.01.2027): m-018557 — kaynak «Accession of Kalat» Vikipedi maddesi (tehqeeqat.org da akademik değil); akademik kaynak aranacak (denenmedi)
+- [ ] B-DUZELT-ASYA-METIN-0101-5 (1.01.2027): birleşen ikizlerde gün farkı — LAB çift 15 (m-010102, 5 Nisan 1481), 79 (m-015410, 14/15 Eylül 1846), 12, 28, 30, 71, 73, 81 — kaynakla doğrulanmadı
+- [ ] B-DUZELT-ASYA-METIN-0101-6 (1.01.2027): m-011564 (15 Ağustos 1573) ve m-012078 (4 Mayıs 1609) — ay-güneş takvim çevrimi kaynakta (NAOJ) gösterilmedi, yıl düzeyinde bırakıldı (denenmedi). Ek (birlesik16): m-011564’ün günü sınır kırılmasıyla hizalı 1573-08-15’e alındı, `kesinlik:"yil"` kaldı
+- [ ] B-BIRLESIK16-0101-JAPON1573 (1.01.2027, denenmedi): 1573-08-15 kırılması 25 Japon noktasında birden yazılı; m-011564 yalnız Kyoto'yu anar. Kyoto dışındaki 24 yer maddede adıyla geçmiyor ve kendi tanıkları yok: Hiraizumi, Aizu-Wakamatsu, Dazaifu, Edo, Funai, Gifu, Hakata, Hakodate, Himeji, Kagoşima, Kamakura, Kanazawa, Kumamoto, Matsumae, Nagazaki, Nara, Niigata, Odawara, Okayama, Osaka, Sakai, Sunpu, Tsuşima, Yamaguchi. Gün de teyitsiz (bkz. B-DUZELT-ASYA-METIN-0101-6).
+- [ ] B-BIRLESIK16-0101-HETUALA (1.01.2027): 2s açığı, Hetu Ala (Xinbin) 1616-02-17. Maddesi var (m-012148, ikizi m-025521), ama `kronoloji_cin.js` Değişmez 2 evreninde değil. Madde evrendeki bir dosyaya taşınmalı ya da evren genişletilmeli; yapılmadı.

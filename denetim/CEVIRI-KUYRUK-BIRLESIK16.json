@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1152,
-  "silinen": 526,
-  "kunye": 52
+  "madde": 1344,
+  "silinen": 680,
+  "kunye": 57
  },
  "maddeler": [
   {
@@ -504,6 +504,18 @@
    "d": "1335'te Macaristan kralı I. Károly'nin tahkimi (Visegrád) ve Bohemya kralı Yohann ile Polonya kralı III. Kazimierz arasındaki düzenle Silezya Bohemya Tacı'na bırakıldı; Breslau, Liegnitz, Oppeln ve Gleiwitz Piast dükalıklarından Bohemya Tacı'nın (Kutsal Roma) tâbi bölgelerine geçer (Piast prensleri tâbi dük olarak 1532/1675'e dek sürer)."
   },
   {
+   "kimlik": "m-008254",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1336-12-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Go-Daigo'nun saray soylularını kayıran reformlarına küsen Takauji, Minatogawa zaferinin ve Kyoto'da Go-Daigo güçlerini yenmesinin ardından rakip imparator Kōmyō'yu tahta çıkardı ve 17 maddelik Kenmu Shikimoku ile yeni askerî yönetimin ilkelerini bildirdi. Muromachi bakufunun fiilî kuruluşu bu tarih sayılır; Takauji şogun unvanını 1338'de aldı. Go-Daigo ise güneydeki Yoşino'ya kaçarak kendi sarayını sürdürdü ve 56 yıl sürecek Kuzey ve Güney Saraylar (Nanboku-chō) bölünmesi başladı."
+  },
+  {
    "kimlik": "m-008274",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1338-01-01",
@@ -676,6 +688,21 @@
    "d": "Grönland'daki Norveçli yerleşiminin batı kolu 14. yüzyılın ortalarında terk edildi. Kimi çalışmalar tarihi 1340'lara, kimileri 1360 dolayına koyar; yıl yaklaşıktır."
   },
   {
+   "kimlik": "m-008576",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1360-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Merînî harekâtı başarısız kaldı, Abdülvâdîler kalıcı bağımsızlığını kazandı",
+   "b": "Merînî harekâtı başarısız kaldı, Abdülvâdîler bağımsızlığını geri kazandı",
+   "d": "Ebû İnân’ın ölümünden sonra Merînîlerin Orta Mağrib’deki yeni harekâtından sonuç çıkmadı, Abdülvâdî toprakları Merînî hâkimiyetinden çıktı. Merînîler 1370-1372 arasında Tilimsan’ı bir kez daha alacaktı."
+  },
+  {
    "kimlik": "m-008602",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1363-01-01",
@@ -700,6 +727,34 @@
    "gun": "Ağustos 1366"
   },
   {
+   "kimlik": "m-008642",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-16",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Ming ordusu Xu Da komutasında Bianliang'a (Kaifeng) girdi; Yuan'ın Henan'daki komutanı Zuo Junbi teslim oldu. Batıdaki Zhengzhou on iki gün sonra teslim olacaktı."
+  },
+  {
+   "kimlik": "m-008646",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1368-11-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1368-09-14",
+   "eski_b": "Ming Hanedanı egemenliğine geçti — Leshou",
+   "b": "Ming, Hejian'a muhafız atadı; Leshou Ming'e geçti",
+   "d": "Dadu'dan güneye dönen Ming ordusu Baoding'den sonra Hejian'ı da aldı. Xu Da, Liu Ju'yu şehrin muhafızlığına gönderdi. Hejian'a bağlı Leshou böylece Ming idaresine girdi."
+  },
+  {
    "kimlik": "m-008651",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1369-04-08",
@@ -715,6 +770,51 @@
    "gun": "8 Nisan 1369"
   },
   {
+   "kimlik": "m-008655",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-01-09",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Xu Da Taiyuan'a gece baskını düzenledi; Köke Temür az sayıda atlıyla Gansu'ya kaçtı, ordusu teslim oldu. Yuan'ın Dadu'dan çekilmesinin ardından kuzey Çin'deki son büyük Yuan komutanı Shanxi'yi kaybetti. Pingyao da Taiyuan'la birlikte Ming'e geçti.",
+   "yer": "Taiyuan"
+  },
+  {
+   "kimlik": "m-008657",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-04-12",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Xu Da, Yuan'ın Shaanxi merkezi Fengyuan'a (bugünkü Xi'an) vardı; Zhang Sidao üç gün önce kaçmıştı ve binden fazla yaşlı orduyu karşılayıp teslim oldu. Çevredeki Xianyang ile Xingping de aynı geçişle Ming'e girdi.",
+   "yer": "Xi'an (Chang'an)"
+  },
+  {
+   "kimlik": "m-008661",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-09-22",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Haziran'da teslim olup yeniden ayaklanan Qingyang, üç aylık kuşatmanın sonunda Xu Da'nın eline geçti; şehri tutan Zhang Liangchen idam edildi. Shaanxi'deki Yuan direnişi böylece sona erdi.",
+   "yer": "Qingyang (Gansu)"
+  },
+  {
    "kimlik": "m-008666",
    "dosya": "data/kronoloji_cok_orta_asya2.js",
    "t": "1370-01-01",
@@ -725,6 +825,37 @@
     "GUNEY-ASYA-0101"
    ],
    "d": "Delhi Sultanı Fîrûz Şah Tuğluk, Tapti vadisindeki Talner ve Karvand bölgelerini Malik Raja'ya iktâ olarak verdi. Malik Raja bu topraklardan çevresini genişletti ve bölge sonradan Handeş adıyla anıldı. Verilişin kendisi bir vasallık ilişkisidir; bağımsızlık ayrı bir maddededir (1382)."
+  },
+  {
+   "kimlik": "m-008683",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-08-03",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1371-08-08",
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Tang He ile Liao Yongzhong Çongqing (Chongqing) önünde buluşunca Xia'nın genç hükümdarı Ming Sheng elleri bağlı olarak çıkıp teslim oldu. Sichuan'da on üç yıldır süren Xia yönetimi sona eriyordu; on sekiz gün sonra Chengdu da düştü.",
+   "yer": "Çongqing (Chongqing)"
+  },
+  {
+   "kimlik": "m-008684",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-08-21",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Fu Youde kuzeyden inerek Çengdu'yu (Chengdu) aldı; Sichuan'ın tamamına yakını Ming'e geçti. Kuzeydeki Langzhong beş hafta daha direndi.",
+   "yer": "Çengdu (Chengdu)"
   },
   {
    "kimlik": "m-008735",
@@ -749,6 +880,19 @@
     "BIRLESIK16"
    ],
    "d": "Savoya Kontu Amedeo'nun arabuluculuğuyla imzalanan barış, Cenova'nın lagüne girmesine rağmen savaşı kesin bir zaferle bitiremediğini tescil etti; iki cumhuriyet arasındaki üstünlük mücadelesi bundan sonra giderek Venedik lehine dönecekti. Barışta iki tarafın da uğruna savaştığı Bozcaada'nın tahkimatı yıkıldı ve ada boşaltıldı; Cenova Venedik'i Levant'tan atma hedefinden vazgeçti, antlaşma iki cumhuriyet arasındaki yüz yirmi yıllık büyük savaşlar çağını da kapattı."
+  },
+  {
+   "kimlik": "m-008799",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1382-01-02",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "yer": "Qujing"
   },
   {
    "kimlik": "m-008835",
@@ -898,6 +1042,18 @@
    "gun": "1399 yılı sonu"
   },
   {
+   "kimlik": "m-009057",
+   "dosya": "data/olaylar_ek15.js",
+   "t": "1400-01-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Dârfûr, Kutum"
+  },
+  {
    "kimlik": "m-009080",
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1401-01-01",
@@ -1040,6 +1196,19 @@
    "yer": "Kosmidion (Hasköy), İstanbul yakını; Edirne, Alasonya (Elassona), Aydos (Aytos), Bolayır, Yanbolu, Babaeski"
   },
   {
+   "kimlik": "m-009247",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1411-02-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_t": "1411-01-01",
+   "d": "Ahmed Şah devleti pekiştirdi ve Sabarmatî Nehri kıyısında yeni başkent Ahmedâbâd'ı kurdu. Şehir, cami ve saray mimarisindeki Hint-İslâm sentez üslubuyla kısa sürede Gucerât'ın en önemli şehri hâline geldi."
+  },
+  {
    "kimlik": "m-009248",
    "dosya": "data/kronoloji_cok_yunanistan.js",
    "t": "1411-04-01",
@@ -1109,6 +1278,21 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Sırp despotu Stefan Lazareviç'in ölümü üzerine, Macar kralı Sigismund ile Stefan'ın varisi Georg Brankoviç arasında yapılan Tata Antlaşması gereği Belgrad kalesi Macaristan'a devredildi. Tuna ile Sava'nın birleştiği noktada duran kale, o güne kadar Sırp despotluğunun elindeydi ve Osmanlı için Orta Avrupa'ya açılan kapının kilidiydi. Bu devir, Belgrad'ı yüz yıl boyunca Osmanlı ilerleyişinin önündeki en sert engel hâline getirdi: 1440 ve 1456 kuşatmaları başarısız olacak, kale ancak 1521'de düşecekti."
+  },
+  {
+   "kimlik": "m-009437",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1427-11-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_b": "Wang Tong Giao Chỉ'yi terk etti ve Lê Lợi ile antlaşma yaptı: Hanoi (Đông Quan) Ming idaresinden çıktı",
+   "b": "Ming Vietnam'dan çekildi: Wang Tong, Lê Lợi ile anlaşıp Hanoi'yi bıraktı",
+   "d": "Lê Lợi önderliğindeki Lam Sơn ayaklanması karşısında tutunamayan general Wang Tong, Lê Lợi ile ahit yapıp Hanoi'yi (Đông Quan) ve bütün Jiaozhi'yi bıraktı; Ming memurları ve askerleri geri çağrıldı. Yirmi yıllık Ming idaresi sona erdi, yerine Lê hanedanı geldi. Yenilgi, Ming'in güneye doğru doğrudan ilhak siyasetinden vazgeçmesine yol açtı."
   },
   {
    "kimlik": "m-009447",
@@ -1526,6 +1710,21 @@
    "yer": "Merv, Herat — Horasan, Bocnûrd, Bîrcend, Dihistan ovası (Meşhed-i Misriyân), Ebîverd, Esferâyin, Esterâbâd (Gürgân), Göktepe (Gökdepe / Geok Tepe), Kelât-ı Nâdirî, Kâin, Kûçân, Meşhed, Nesâ, Nîşâbur, Sebzevâr, Serahs, Tebbes, Turbet-i Câm, Turbet-i Haydariye, Turşiz (Kâşmer), Tûs"
   },
   {
+   "kimlik": "m-010511",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1511-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Şehir İspanyollar tarafından ele geçirildi",
+   "b": "Tilimsan’daki Zeyyânîler İspanya’ya bağımlı oldu",
+   "d": "İspanya, Oran ve Mersalkebir’i aldıktan sonra Zeyyânî emîrini vergiye bağladı. Hanedan Tilimsan’da kaldı, ama fiilen İspanyol vesayetine girdi."
+  },
+  {
    "kimlik": "m-010573",
    "dosya": "data/kronoloji_sinir_hint_1115b.js",
    "t": "1515-01-01",
@@ -1639,6 +1838,18 @@
    "d": "Ada Osmanlı idaresine bağlandı ve kalıcı bir muhafız kuvveti yerleştirildi; Süleymaniye Külliyesi ile şehrin yeniden canlandırılmasına girişildi. Şövalye dönemi kapanmış, adanın dört yüz yıl sürecek Osmanlı dönemi başlamıştır."
   },
   {
+   "kimlik": "m-010837",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1527-03-16",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Biyâne yakınlarındaki Hânüvâ'da Mevar racası Rânâ Sangâ önderliğinde toplanan Racput konfederasyonu, Bâbür'ün ateşli silah ve araba istihkâmına dayalı düzeni karşısında dağıldı. Pânîpet Delhi'yi verdi, Hânüvâ Hindistan'ı verdi: bu yenilgiden sonra Racput devletleri bir daha ortak bir imparatorluk iddiası taşıyamadı. Savaş alanı bugünkü Bharatpûr çevresindedir."
+  },
+  {
    "kimlik": "m-010847",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1528-01-01",
@@ -1649,6 +1860,21 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Karadağ Sancağı'nın ilk ve tek ayrı sancakbeyi İskender Bey'in ölümüyle sancak, ayrı bir Crnojević-soylu bey atanmadan İşkodra Sancağı'na bağlı, kendine özgü statüsü olan bir birim hâline geldi. İdarecilerin mahallî işlere pek karışmadığı, Çetine vladikasının zamanla en yüksek otorite hâline geldiği yönetim biçimi bu dönemden itibaren gelişti."
+  },
+  {
+   "kimlik": "m-010862",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1529-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Hızır Reis (Barbaros) şehri zaptedip yerel hanedana bıraktı",
+   "b": "Hızır Reis (Barbaros) Tilimsan’ı alıp Zeyyânî emîrini Cezayir’in nüfuzuna bağladı",
+   "d": "Barbaros Hayreddin (Hızır Reis) şehri aldı ve idaresini II. Ebû Muhammed Abdullah’a bıraktı. Tilimsan bundan sonra Osmanlı ile İspanya arasında el değiştiren bir tampon bölge oldu; 1534’te Tunus’ta yenilgiye uğrayınca emîr yeniden İspanyollara yaklaştı."
   },
   {
    "kimlik": "m-010878",
@@ -1928,6 +2154,18 @@
    "d": "Mapuçe ordusu Tucapel kalesini yıktı; yardıma koşan vali Pedro de Valdivia'nın bütün adamları öldü. Kaçan Valdivia da yakalanıp öldürüldü. Lautaro bir zamanlar Valdivia'nın hizmetindeydi."
   },
   {
+   "kimlik": "m-011250",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1554-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Ergun hânedanının son temsilcisinin ölümüyle idare, aynı Orta Asya geleneğinden gelen Tarhan ailesinden Mirza Îsâ Han'a geçti. Alt-Sind'in başkenti Tatta'da hüküm süren Tarhan hanedanı, 1591'de Ekber tarafından Bâbürlü'ye bağlanana dek bölgesel bağımsızlığını korudu; Sind'in İndus deltasına dayalı zengin ticaret ve tarım ekonomisi bu dönemde gelişti."
+  },
+  {
    "kimlik": "m-011259",
    "dosya": "data/kronoloji_italya_sehir.js",
    "t": "1554-01-26",
@@ -2163,6 +2401,22 @@
    "d": "Ekber'in Gucerât'ı almasıyla Wadhwan Bâbürlü İmparatorluğu'na katıldı."
   },
   {
+   "kimlik": "m-011564",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1573-08-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_t": "1573-01-01",
+   "eski_b": "Nobunaga, Makishima'da Ashikaga Yoshiaki'yi surgun ederek Muromachi bakufusunu fiilen sona erdirdi (Azuchi-Momoyama donemi baslangici)",
+   "b": "Nobunaga, Makishima'da Ashikaga Yoshiaki'yi sürgün ederek Muromachi bakufusunu fiilen sona erdirdi (Azuchi-Momoyama döneminin başlangıcı)",
+   "d": "1568'de Nobunaga'nın desteğiyle şogun olan Ashikaga Yoshiaki zamanla hamisiyle çatışmaya düştü. 1573'te Oda Nobunaga, Makishima Kalesi'ndeki Yoshiaki'yi yenip Kyoto'dan sürdü; gelenek bunu 1338'den beri süren Ashikaga (Muromachi) şogunluğunun sonu sayar. Yoshiaki unvanından resmen vazgeçmedi."
+  },
+  {
    "kimlik": "m-011612",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1576-07-12",
@@ -2176,6 +2430,31 @@
    "eski_b": "Racmahal Savaşı: Bâbürlüler Karrânî Bengal Sultanlığı'nı yendi; Nadia ve Paharpur yöresi Bâbürlü yönetimine geçti",
    "b": "Racmahal Savaşı: Bâbürlüler Bengal Sultanlığı'nın son hanedanı Karrânîleri yendi; Bengal Bâbürlü yönetimine geçti",
    "yer": "Nadia (Navadvipa/Nabadwip), Somapura Mahavihara (Paharpur) · Gaur (Lakhnautî) · Pandua (Hazret Pandua) · Sonârgâon · Dakka (Dhaka) · Hûglî (Hooghly) · Mungîr (Monghyr) · Bhâgalpûr · Nadia (Navadvipa/Nabadwip)"
+  },
+  {
+   "kimlik": "m-011617",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1577-03-20",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1577-01-01",
+   "gun": "985 (1577)"
+  },
+  {
+   "kimlik": "m-011723",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1582-06-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Kendi generallerinden Akechi Mitsuhide'nin ani baskınında Nobunaga, kaldığı Honnō-ji tapınağını ateşe verip intihar etti; mirası ve birleşme sürecinin liderliği kısa sürede en yetenekli komutanı Toyotomi Hideyoshi'ye geçecekti."
   },
   {
    "kimlik": "m-011755",
@@ -2321,6 +2600,18 @@
    "d": "Kraliçe I. Elizabeth'in imtiyaz fermanıyla kurulan şirket henüz Hindistan'da tek bir ticaret istasyonuna sahip değildi; iki buçuk asır sonra aynı şirket bütün alt kıtayı fiilen yönetecek bir güce dönüşecekti — bu tohum, İngiliz Hindistanı'nın uzak başlangıç noktasıdır."
   },
   {
+   "kimlik": "m-012001",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1603-03-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "İmparator Go-Yōzei, Tokugawa Ieyasu'ya Keichō 8'in 2. ayının 12. gününde Seii Taishōgun unvanını verdi; bu tarih Gregoryen takvimde 24 Mart 1603'e denk gelir. Ieyasu, küçük bir balıkçı köyü olan Edo'yu merkez yaparak 265 yıl sürecek Tokugawa düzenini başlattı. Aynı yıl Kyoto'da Izumo no Okuni'nin sahnelediği danslar Kabuki tiyatrosunun doğuşu sayılır."
+  },
+  {
    "kimlik": "m-012099",
    "dosya": "data/kronoloji_lehistan.js",
    "t": "1610-07-04",
@@ -2357,6 +2648,49 @@
    "yer": "Udeypûr (Udaipur) · Çitor (Chittorgarh)"
   },
   {
+   "kimlik": "m-012148",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1616-02-17",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1616-01-01",
+   "gun": "17 Şubat 1616"
+  },
+  {
+   "kimlik": "m-012166",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1618-05-09",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Nurhaci, Ming'e karşı «Yedi Büyük Kin» bildirgesini okuyup sefere çıktı. Fushun'u savunan Li Yongfang teslim oldu. Surlar yıkıldı, halk Jin topraklarına götürüldü; bu, Jin'in Ming'den aldığı ilk şehirdi.",
+   "yer": "Fushun"
+  },
+  {
+   "kimlik": "m-012183",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1619-07-26",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cin_ming_1115b.js",
+   "d": "Nurhaci Kaiyuan'a saldırıp şehri aldı, Ming komutanı Ma Lin çarpışmada öldü. Zafer, Sarhu savaşından yaklaşık üç buçuk ay sonra geldi; ertesi ay güneydeki Tieling de düştü.",
+   "yer": "Kaiyuan"
+  },
+  {
    "kimlik": "m-012215",
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1622-06-22",
@@ -2365,6 +2699,44 @@
     "GUNEY-ASYA-0101"
    ],
    "eski_t": "1622-06-01"
+  },
+  {
+   "kimlik": "m-012344",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1635-08-03",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Üçüncü şogun Iemitsu'nun 1635'te yenilenen buke shohatto ile getirdiği bu sistem, bütün daimyoları yılın belirli sürelerini Edo'da geçirmeye ve ailelerini orada rehin bırakmaya zorladı. Daimyoların hem iktisadi gücünü (sürekli yol ve konaklama masrafı) hem de isyan kapasitesini kırdı; Edo-eyalet yolları boyunca büyük bir iç ticaret ve konaklama ekonomisi doğurdu.",
+   "yer": "Edo"
+  },
+  {
+   "kimlik": "m-012413",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1641-06-25",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Hirado'dan çıkarılıp yapay Dejima adacığına kapatılan Hollanda Doğu Hindistan Şirketi acentesi, 1858'e kadar burada kısıtlı kaldı ve sakoku boyunca Japonya'nın Batı'yla tek resmî temas noktası oldu; yıllık raporlar (fūsetsu-gaki) ve Hollandaca kitaplar aracılığıyla süzülen bilgi, 18. yüzyılda 'Rangaku' (Hollanda Bilimi) hareketinin kaynağını oluşturacaktı."
+  },
+  {
+   "kimlik": "m-012451",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1644-04-25",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen, sarayın arkasındaki tepede kendini astı. Ming'in üç asırlık hâkimiyeti, hem iç isyan hem malî çöküşün birleşimiyle böyle sona erdi. Güneyde Ming adına direniş 1662'ye dek sürdü."
   },
   {
    "kimlik": "m-012474",
@@ -2378,6 +2750,18 @@
    ],
    "eski_t": "1646-11-13",
    "gun": "15 Kasım 1646 (6 Şevval 1056)"
+  },
+  {
+   "kimlik": "m-012482",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1647-01-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Hooge komutasındaki Qing ordusu Nanbu’ya geldiğinde Zhang Xianzhong Xichong’da kamp kurmuştu. Oboi’nin öncü birlikleri onu bozguna uğrattı ve öldürdü. Qing birlikleri Chengdu’ya girip memur atadı; şehir yıl sonunda Güney Ming’e bağlı Yang Zhan’a geçti. Kuzey Sichuan'daki Langzhong ve Mianyang Qing'in kalıcı üssü oldu."
   },
   {
    "kimlik": "m-012493",
@@ -2519,6 +2903,19 @@
    "gun": "30 Ağustos 1657"
   },
   {
+   "kimlik": "m-012607",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1659-01-25",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cok_dogu_asya.js",
+   "d": "Qing, Güney Ming direnişinin sığındığı Yunnan'a 1658-59 kışında üç koldan girdi; Ming'den dönme general Wu Sangui bölgeyi ele geçirip sonradan buranın vasal prensi oldu. Yongli İmparatoru sınırı aşıp Birmanya'ya kaçtı; Wu 1661'de peşinden gidip onu getirtti (idamı 1662'de ayrı maddededir). Böylece Çin'in içinde Ming adına tutunan son toprak parçası Qing'e geçti. Kuzeydeki Zhaotong yöresi de Kunming'le birlikte el değiştirdi; Qujing bir ay önce, Dali'deki Ming ordusu altı hafta sonra yenildi. Chuxiong, Tonghai, Lin'an, Mengzi, Kaihua, Yuanjiang ve Mianning'in günü ayrıca bilinmiyor, harita onları Kunming'le birlikte gösterir."
+  },
+  {
    "kimlik": "m-012625",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1660-06-08",
@@ -2542,6 +2939,18 @@
    ],
    "eski_t": "1661-01-01",
    "gun": "Aralık 1661"
+  },
+  {
+   "kimlik": "m-012645",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1662-02-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Zeelandia Kalesi 12 Ocak 1662'de yeniden bombalandı; erzak tükenip takviye gelmeyince Coyett teslim şartlarını görüştü ve teslim 1 Şubat 1662'de tamamlandı. Hollandalılar kişisel eşyalarıyla ayrılabildi, Şirket malı kaldı; son personel 17 Şubat'ta adadan ayrıldı. Ada Koxinga'nın kurduğu Tungning Krallığı'nın merkezi oldu."
   },
   {
    "kimlik": "m-012719",
@@ -2585,6 +2994,23 @@
    "gun": "30 Haziran 1673"
   },
   {
+   "kimlik": "m-012756",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1673-12-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1673-12-01",
+   "eski_b": "Üç Senyörlük İsyanı (San Fan) başladı",
+   "eski_dosya": "data/kronoloji_cin.js",
+   "b": "Üç Vasal İsyanı başladı: Wu Sangui Kunming'de ayaklandı",
+   "d": "Kangxi'nin güneydeki üç askerî beyliği kaldırma kararı üzerine Wu Sangui Kunming'de ayaklandı, Yunnan valisi Zhu Guozhi'yi öldürttü. Guizhou'nun komutanı Li Benshen ve valisi Cao Shenji ona katıldı; Yunnan'da Qujing, Guizhou'da Guiyang, Anshun ve Zunyi Qing'den koptu. Sekiz yıl süren isyanın bastırılması, Qing'in güneyi tam denetime alışının dönüm noktası oldu."
+  },
+  {
    "kimlik": "m-012760",
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1673-02-01",
@@ -2614,6 +3040,18 @@
    "eski_b": "Nijmegen Barışı: Maastricht Hollanda'ya iade edildi",
    "b": "Nijmegen Barışı: Fransa Maastricht’i Hollanda’ya geri verdi",
    "d": "Fransa ile Hollanda Cumhuriyeti 10 Ağustos’ta Nijmegen’de barış yaptı ve Fransa işgal ettiği Hollanda topraklarını, Maastricht dahil, boşalttı. İspanya ile barış ertesi ay ayrıca imzalandı."
+  },
+  {
+   "kimlik": "m-012794",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1679-04-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Ekber'in 1564'te kaldırdığı gayri müslim vergisini Evrengzîb şer'î hukuka bağlılığın gereği olarak yeniden koydu. Karar Racput devletleriyle imparatorluk arasındaki uzlaşmanın temelini sarstı, Racput ve Maratha direnişini güçlendirdi. Vergi bir maliye kararıydı; sonucu ise imparatorluğun en sadık askerî ortağını kaybetmesi oldu."
   },
   {
    "kimlik": "m-012802",
@@ -2679,6 +3117,18 @@
    "eski_b": "Bâbürlü İmparatorluğu Kalyani'yi Âdilşâhî (Bîcâpûr)'dan devraldı — Kalyani",
    "b": "Kalyani, Bîcâpur'un Âdilşâhî Sultanlığı'ndan Bâbürlü İmparatorluğu'na geçti",
    "d": "Evrengzîb'in Bîcâpur'u almasıyla Kalyani de Bâbürlü yönetimine girdi."
+  },
+  {
+   "kimlik": "m-012938",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1689-09-06",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Rusya ile Mançu İmparatorluğu arasındaki ilk sınır bu antlaşmayla kuruldu: hat Argun'u Şilka'ya kadar izledi, oradan kuzeye dönüp Yablonovıy ve Stanovoy sıradağlarının su ayrımıyla Pasifik'e uzandı. Mançular Rusları Amur'daki karakollarını bırakmaya zorladı; yine de Rusya yaklaşık 230.000 km² toprağın hakkını kazandı. Uda ırmağı ile dağlar arasındaki ırmakların aidiyeti açık bırakıldı. Bu, Rusya'nın Avrupa dışı bir güçle imzaladığı ilk büyük antlaşmaydı ve Uzak Doğu'daki yayılmasına ilk hukukî sınırı çizdi. Argun'un doğusundaki Hulunbuir (Hailar) Qing tarafında kaldı. Görüşmeleri Qing sarayındaki Cizvit tercümanlar yürüttü; Çin'in bir Avrupa devletiyle eşit hukuk temelinde imzaladığı ilk antlaşmaydı."
   },
   {
    "kimlik": "m-013045",
@@ -2861,6 +3311,18 @@
    ],
    "eski_b": "Babur Imparatoru Ferruhsiyer Murshid Quli Han'i Bengal subadari yapti; Bengal fiilen ozerk Nevablik oldu (Paharpur, Nadia)",
    "b": "Bâbürlü hükümdarı Ferruhsiyer, Murşid Kulı Han'ı Bengal valisi (sûbedâr) yaptı; Bengal fiilen özerk bir nevablık oldu"
+  },
+  {
+   "kimlik": "m-013264",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1717-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Bengal'den gelen Ramanandî öğretisini benimseyen kral Pamheiba (Garîb Nevâz), Meitei geleneksel inancının (Sanamahi) yerine Vaişnava tapınmasını geçirdi ve saray içinde dirençle karşılaştı; eski kutsal metinler yakıldı ve Bengal alfabesi resmî yazı oldu. Manipûr kültüründe bugün de tartışılan bu kopuş, bir kralın kararıyla gerçekleşti."
   },
   {
    "kimlik": "m-013304",
@@ -3148,6 +3610,18 @@
    "yer": "Murşidâbâd · Nadia (Navadvipa/Nabadwip) · Gaur (Lakhnautî) · Somapura Mahavihara (Paharpur) · Kalküta"
   },
   {
+   "kimlik": "m-013709",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1759-08-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "1759'da Çin Tarım havzasının tamamını işgal etti ve merkezi Yârkend olan mahallî bir yönetim kurdu; aynı yıl sürgüne gönderilen Hocalar, bir asır sürecek direnişin liderleri olacaklardı. Cungarların çöküşünden sonra Altışehir'in de alınmasıyla bölge «Xinjiang» («Yeni Sınır») adıyla imparatorluğa katıldı."
+  },
+  {
    "kimlik": "m-013750",
    "dosya": "data/kronoloji_sinir_karayip_adalar.js",
    "t": "1763-02-10",
@@ -3175,6 +3649,18 @@
     "BIRLESIK16"
    ],
    "d": "Korsikalı isyancılara (Pasquale Paoli önderliğinde) karşı adayı bir türlü tam denetim altına alamayan Cenova, Versailles Antlaşması'yla adanın egemenlik haklarını Fransa'ya devretti. Bir yıl sonra adada doğacak Napolyon Bonapart, bu yüzden Fransız vatandaşı olarak dünyaya gelecekti. Haklar Cenova'nın borçlarına karşılık devredildi; cumhuriyet denizaşırı son toprağını savaşarak değil satarak kaybetti."
+  },
+  {
+   "kimlik": "m-013799",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1768-09-25",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Yıllarca süren kuşatma ve abluka, İndra Câtrâ bayramının kalabalığından yararlanılan bir baskınla sonuçlandı; Cayaprakâş Malla kaçtı. Pritvi Narayan Şah Nepal Krallığı'nın kuruluşunu ilân ederek başkentini Gorkha'dan Katmandu'ya taşıdı. Modern Nepal devletinin kuruluş günü sayılan bu tarih, üç asırlık Malla bölünmüşlüğünün sonudur."
   },
   {
    "kimlik": "m-013819",
@@ -3274,6 +3760,16 @@
    "b": "Versailles Antlaşması: İngiltere, Florida ile Menorka’yı İspanya’ya bıraktı",
    "d": "Amerikan Bağımsızlık Savaşı’nda Fransa’nın yanında savaşan İspanya, 1763’te yitirdiği Florida’yı ve 1713’ten beri İngiliz mülkü olan Menorka’yı geri aldı. Mobile, Pensacola ve Menorka zaten İspanyol kuvvetlerinin elindeydi. Cebelitarık ise kuşatmaya karşın İngiltere’de kaldı.",
    "yer": "St. Augustine, Mission San Luis (Apalaçi), Mound Key (Kalusa başkenti), Natchez (Grand Village), Mobile (Fort Louis de la Louisiane), Biloxi (Fort Maurepas), Pensacola, Menorka (Mahon)"
+  },
+  {
+   "kimlik": "m-014051",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1786-03-01",
+   "alanlar": [],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_t": "1786-01-01"
   },
   {
    "kimlik": "m-014203",
@@ -3883,6 +4379,18 @@
    "d": "Ca'fer Kulı Han'ın oğlu İsmâil Han'ın ölümünden (1819) sonra Ermolov Şeki'yi ayrı bir eyalet olarak Rusya'ya ilhak etti; Şeki Hanlığı sona erdi. Hanlık arazisindeki Kabala ve Ereş de Rus idaresine geçti. İlhakın günü bilinmiyor."
   },
   {
+   "kimlik": "m-014850",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1820-01-08",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Ras el-Hayme (Cülfâr), Şârika, Acman, Abu Dabi"
+  },
+  {
    "kimlik": "m-014896",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1821-09-27",
@@ -4023,6 +4531,18 @@
    "d": "1826–1828 savaşını bitiren Türkmençay Antlaşması (md. IV) ile Revan ve Nahçıvan hanlıkları Rusya'ya geçti. Aras nehri Hazar'ın batısında iki devletin sınırı oldu. Rusya'ya Abbasabad karşısında Aras'ın sağ kıyısında bir köprübaşı bırakıldı; burası 1893'e kadar Rusya'da kaldı. Antlaşma 22 Şubat 1828'de imzalandı (Rus takvimiyle 10 Şubat). Bugünkü hat 1954–1970 değişiklikleri yüzünden 1828 hattını göstermez."
   },
   {
+   "kimlik": "m-015135",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1832-03-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "d": "Konstantin beyinin adamı Ben Îsâ mart başında Annaba şehrine girmiş, iç kaleyi kuşatıyordu. Yüzbaşı d’Armandy mart sonunda otuz kadar denizciyle gizlice kaleye girdi ve Fransız bayrağını çekti; Ben Îsâ halkı çıkarıp şehri boşalttı. Liman sonraki yıllarda Konstantin üzerine yürüyüşün üssü oldu."
+  },
+  {
    "kimlik": "m-015138",
    "dosya": "data/kronoloji_sinir_nokta3.js",
    "t": "1832-05-27",
@@ -4118,11 +4638,12 @@
     "d"
    ],
    "dal": [
-    "BATI-0101"
+    "BATI-0101",
+    "DOGU-ASYA-0101"
    ],
    "eski_b": "Nanking Antlaşması: Hong Kong Adası İngiliz Kolonisi olarak Birleşik Krallık'a devredildi",
-   "b": "Nanking Antlaşması: Çin Hong Kong Adası’nı İngiltere’ye bıraktı",
-   "d": "Birinci Afyon Savaşı’nı bitiren antlaşmayla Qing imparatoru Hong Kong Adası’nı İngiltere’ye bıraktı. Karşıdaki Kowloon 1860’ta, Yeni Topraklar 1898’de eklenecekti."
+   "b": "Nanking Antlaşması: Qing Hong Kong Adası'nı İngiltere'ye bıraktı, beş limanı açtı",
+   "d": "Birinci Afyon Savaşı'nı bitiren antlaşma Nanking önünde, HMS Cornwallis gemisinde imzalandı. Qing, Hong Kong Adası'nı İngiltere'ye bıraktı; Kanton, Amoy, Fuzhou, Ningbo ve Şanghay limanlarını ticarete açtı, ağır bir savaş tazminatı ödemeyi kabul etti. Kanton'un ticaret tekeli sona erdi ve «eşit olmayan antlaşmalar» dönemi başladı. Karşıdaki Kowloon 1860'ta, Yeni Topraklar 1898'de eklenecekti."
   },
   {
    "kimlik": "m-015356",
@@ -4228,6 +4749,37 @@
    "d": "Rus müdahalesiyle çevrilen Görgei, Kossuth'un yetkiyi ona devretmesinin (11 Ağustos) ardından Világos'ta Rus kuvvetlerine teslim oldu; bu, devrimin fiilî sonu sayılır. Kossuth ve yoldaşları Osmanlı'ya sığındı. Haziran'dan beri Rus desteğiyle yürütülen harekâtın sonunda Macaristan anayasasını yitirdi. Haynau'nun 1850 yazına kadar süren askerî idaresinde çok sayıda idam yapıldı. Viyana'nın kendi tebaasını bastırmak için Rusya'ya muhtaç kalması imparatorluğun zayıflığını gösterdi."
   },
   {
+   "kimlik": "m-015538",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1852-12-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "d": "İkinci Anglo-Birman Savaşı’nda Rangun ve Pegu’yu alan İngiltere, Dalhousie’nin bildirisiyle Aşağı Birmanya’yı tek taraflı olarak ilhak etti; barış antlaşması yapılmadı. İlhak Rangun, Pathein ve Henzada’yı da kapsadı. Konbaung krallığı kıyı şeridinin tamamını kaybetti ve Yukarı Birmanya’ya sıkıştı."
+  },
+  {
+   "kimlik": "m-015557",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1854-02-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1853-12-11",
+   "eski_b": "III. Raghuji Bhonsle varissiz öldü — Nagpur «ölüm ilkesiyle» İngiliz Hindistanı'na katıldı",
+   "eski_dosya": "data/kronoloji_cok_orta_asya2.js",
+   "b": "Nagpur «ölüm ilkesiyle» İngiliz Hindistanı’na katıldı: III. Raghuji Bhonsle varissiz ölmüştü",
+   "d": "Marathaların Nagpur kolunun hükümdarı III. Raghuji 1853’te erkek evlat bırakmadan öldü. Lord Dalhousie evlat edinmeyi tanımadı; Nagpur Şubat 1854’te İngiliz eyaleti oldu. Chanda ile Chhattisgarh’taki Raipur ve Ratanpur da onunla birlikte İngiliz idaresine girdi.",
+   "gun": "Şubat 1854 (raca 1853’te öldü)"
+  },
+  {
    "kimlik": "m-015567",
    "dosya": "data/kronoloji_cok_ingiltere.js",
    "t": "1854-03-28",
@@ -4240,6 +4792,37 @@
    "d": "Rusya'nın Tuna prensliklerinden çekilmesini isteyen İngiliz-Fransız ültimatomu cevapsız kalınca Britanya ve Fransa Rusya'ya savaş ilân etti. Osmanlı-Rus savaşı böylece bir Avrupa savaşına dönüştü; bu, Britanya'nın 1815 ile 1914 arasında bir Avrupa devletiyle doğrudan yaptığı tek savaştı."
   },
   {
+   "kimlik": "m-015606",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1856-03-24",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101",
+    "ASYA-METIN-0101"
+   ],
+   "eski_b": "Nepal–Tibet barışı — sınır çizilmedi",
+   "b": "Nepal–Tibet savaşı antlaşmayla bitti: Tibet yıllık vergi ödemeyi kabul etti",
+   "d": "1854’te başlayan kısa savaşın ardından uzun görüşmelerle antlaşmaya varıldı. Tibet Nepal’e yılda 10.000 rupi ödemeyi, iki ülke arasındaki ticareti desteklemeyi ve Lhasa’da bir Nepal temsilcisi bulundurmayı kabul etti. Antlaşma sınırı ayrıntılı tarif etmedi; iki ülke arasındaki çizgi 1960-1963 anlaşmalarına kadar fiilî bir sınır olarak kaldı."
+  },
+  {
+   "kimlik": "m-015632",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1857-09-21",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Delhi'nin İngilizlerce geri alınması: Bahadır Şah II teslim oldu, Bâbürlü hükümdarlığı fiilen sona erdi (Bâbürlü toprağı: Asîrgarh, Burhânpûr)",
+   "b": "Delhi İngilizlerin eline geçti: II. Bahadır Şah teslim oldu, Bâbürlü hükümdarlığı fiilen sona erdi",
+   "d": "İngiliz kuvvetleri 14 Eylül 1857’de Delhi’ye girdi, çarpışmalar 19 Eylül’e kadar sürdü; II. Bahadır Şah 20 Eylül’de Hümâyun Türbesi’ne sığındı ve 21 Eylül’de teslim oldu. Aralık 1858’de mahkûm edilip tahttan indirildi; hâkimiyet İngiltere tacına geçti."
+  },
+  {
    "kimlik": "m-015643",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1858-05-13",
@@ -4250,6 +4833,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Karadağ Prensi Danilo'nun kardeşi Voyvoda Mirko Petrović-Njegoš komutasındaki kuvvetler, Hüseyin Paşa'nın ordusunu Grahova'da ağır yenilgiye uğrattı; Karadağ bu zaferle fiilî sınırlarını genişletti. Savaşın günü tartışmalıdır (28 Nisan-1 Mayıs ya da 11-13 Mayıs)."
+  },
+  {
+   "kimlik": "m-015649",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1858-07-29",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Amerikan konsolosu Townsend Harris ile imzalanan ticaret antlaşması, yeni limanları (Kanagawa, Nagasaki, Niigata, Hyōgo) ticarete açtı, yabancılara konsolosluk yargısı ve düşük gümrük verdi. Kısa sürede Hollanda, Rusya, İngiltere ve Fransa'yla benzerleri imzalandı; bu eşitsiz antlaşmalar zinciri Meiji döneminin başlıca dış politika hedeflerinden birini doğurdu. Hükûmet imparatorun onayını almadan imzaladığı için karşı çıkanlar şogunluğu gayrimeşru ilan etti ve Sonnō jōi hareketi güçlendi."
   },
   {
    "kimlik": "m-015674",
@@ -4319,6 +4914,30 @@
     "BIRLESIK16"
    ],
    "d": "21 Ekim 1860 plebisitinde Napoli kıta eyaletleri 1.302.064 evet, 10.312 hayır oyuyla Vittorio Emanuele II'nin egemenliği altında birleşmeyi kabul etti (Salerno ve Melfi bu eyaletlerdedir). Sonuç 7 Kasım'da resmen kabul edildi, ilhak kararnamesi 17 Aralık 1860'ta çıktı. Halkoylaması Napoli ve Sicilya'da yapıldı; İki Sicilya Sardinya-Piyemonte Krallığı'na (yakında İtalya Krallığı'na) katıldı ve Garibaldi fethettiği toprakları resmen Kral II. Vittorio Emanuele'ye devretti. Bu olayda ilgili yerleşimler: Melfi, Salerno."
+  },
+  {
+   "kimlik": "m-015717",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1860-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "d": "İngiltere, Kali ile Gorakhpur arasında, 1816’da aldığı ovaları Nepal’e geri verdi; Nepalganj ve Dhangarhi çevresi Nepal’e döndü. Antlaşmanın 3. maddesi yeni sınırın kâgir direklerle işaretlendiğini söyler; Genel Vali 15 Kasım 1860’ta onayladı."
+  },
+  {
+   "kimlik": "m-015738",
+   "dosya": "data/kronoloji_cok_kuzey_amerika_k2.js",
+   "t": "1861-04-12",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Charleston limanı (Fort Sumter), Richmond (Virjinya)"
   },
   {
    "kimlik": "m-015753",
@@ -4399,6 +5018,42 @@
    "d": "3 Ekim 1866 Viyana Barışı'yla Avusturya, Venedik, Padova, Verona, Mantova, Udine, Belluno ve Feltre'yi kapsayan Veneto'yu İtalya Krallığı'na bıraktı. Antlaşma Prusya-Avusturya Savaşı'nın ardından imzalandı; Venedik ve Veneto Fransa aracılığıyla İtalya'ya geçti ve devir ekim sonundaki plebisitle onaylandı."
   },
   {
+   "kimlik": "m-015862",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1867-11-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Son şogun Yoshinobu, Satsuma ve Chōshū'nun darbe hazırlığı karşısında 1867 sonbaharında yönetimi imparatora iade etti ve şogunluk devlet işlerinden fiilen çekildi. Bu, Ocak 1868'deki Meiji Restorasyonu ilanından önceki son adımdır; Boshin Savaşı yine de çıkmış ve 1869'a kadar sürmüştür."
+  },
+  {
+   "kimlik": "m-015902",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1868-01-03",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Kyoto sarayında Satsuma-Chōshū koalisyonunun genç İmparator Meiji adına yayımladığı 'imparatorluk yönetiminin restorasyonu' fermanıyla 675 yıllık şogunluk sistemi ve Tokugawa bakufu kaldırıldı, siyasi otorite imparatora geçti. Boşin Savaşı'nın (1868-1869) ardından kesinleşen bu değişim, Japonya'yı bir nesil içinde sanayileşmiş bir dünya gücüne dönüştürecek reform dalgasının başlangıcıydı."
+  },
+  {
+   "kimlik": "m-015952",
+   "dosya": "data/kronoloji_cok_ince_kuzey_amerika.js",
+   "t": "1870-07-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "d": "Hudson's Bay Company, 19 Kasım 1869'da imzaladığı devir senediyle bölgedeki haklarını İngiliz tacına bıraktı; taç da toprakları Kanada'ya verdi; şirkete 300.000 sterlin ödendi. Kızıl Irmak direnişi yüzünden gecikmeli olarak 15 Temmuz 1870'te yürürlüğe giren devirle Kri ve Dene yurtlarının büyük kısmı, halklara danışılmadan Kanada'nın idaresine geçti. Sonraki Numaralı Antlaşmalar (1871-1921) bu devrin sonucudur."
+  },
+  {
    "kimlik": "m-015969",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1871-07-04",
@@ -4425,6 +5080,23 @@
    "eski_b": "Frankfurt Antlaşması: Fransa Alsace-Lorraine'i Almanya'ya bıraktı",
    "b": "Frankfurt Antlaşması: Fransa-Prusya Savaşı bitti, Alsace-Lorraine Almanya’ya geçti",
    "d": "Fransa-Prusya Savaşı'nı resmen sona erdiren antlaşma (barışı Fransa adına Thiers, Alsace-Lorraine pahasına yaptı), Almanya'ya Alsace ile Lorraine'in büyük kısmını (Metz dahil) ve beş milyar frank savaş tazminatı verdi. İlhak, Fransa'da kırk üç yıl sürecek bir \"revanş\" hissiyatının kaynağı oldu ve I. Dünya Savaşı'na giden gerginliklerden biri sayılır."
+  },
+  {
+   "kimlik": "m-016085",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1876-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Mirambo, Buganda ve Ucici kervan yollarını denetimine aldı",
+   "b": "Mirambo, Tabora-Ucici kervan yolunu denetimine aldı; Tabora Arapları ona vergi ödedi",
+   "d": "Tabora’nın batısındaki küçük Uyova’nın hükümdarı Mirambo, 1860’lardan başlayarak çevredeki devletleri denetimine aldı. 1876’da Tabora Araplarını, Ucici yolunu kullanırken kendisine vergi ödemeye zorladı. Aynı yıl ve 1881’de Buganda’ya elçiler göndererek o yolu da denetlemeye çalıştı.",
+   "gun": "1876 (kaynak yıl verir)"
   },
   {
    "kimlik": "m-016142",
@@ -4478,6 +5150,35 @@
    "d": "Karadağ'a bırakılan, daha önce yerleşik ve verimli bölgelerin ilhakı, şehirli Müslüman nüfusun sürülmesi ve göçüyle birlikte yürüdü; bu süreç 1912'ye kadar sürdü."
   },
   {
+   "kimlik": "m-016172",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1878-07-13",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1878-08-03",
+   "eski_b": "Berlin Antlaşması yürürlüğe girdi: Güney Besarabya Rusya'ya döndü",
+   "b": "Berlin Antlaşması: Güney Besarabya Rusya’ya döndü"
+  },
+  {
+   "kimlik": "m-016188",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1879-05-24",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Roca Río Negro'ya ulaştı — Arjantin'in Pampa'yı fiilen ele geçirişi",
+   "b": "Roca Río Negro’ya ulaştı: Arjantin, Pampa’nın güneyini ele geçirdi",
+   "d": "General Julio A. Roca komutasındaki Arjantin ordusu 1879 seferinde Río Negro kıyısına ulaştı ve sınır bu ırmağa taşındı. Sefer, 1878 tarihli 947 sayılı yasanın uygulamasıydı; kalan yerli toprakları 1885’e kadar ele geçirildi."
+  },
+  {
    "kimlik": "m-016202",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1880-01-01",
@@ -4521,14 +5222,50 @@
    "t": "1884-11-06",
    "alanlar": [
     "d",
-    "gun"
+    "gun",
+    "yer"
    ],
    "dal": [
     "BIRLESIK16"
    ],
    "eski_t": "1884-01-01",
    "d": "Almanya'nın kuzey kıyısını ilhak ettiği aynı yıl, Britanya Yeni Gine'nin güney kıyısında (Hollanda sınırının doğusunda) bir himaye ilan etti (Commodore Erskine bildirisi, 6 Kasım 1884, Port Moresby); 1888'de doğrudan ilhak/sömürgeye çevrildi. Kesin bir sınır antlaşması 1895'e kadar beklendi.",
-   "gun": "6 Kasım 1884 (Erskine bildirisinin tarihi — çağdaş anlatım, Lyne 1885)"
+   "gun": "6 Kasım 1884 (Erskine bildirisinin tarihi — çağdaş anlatım, Lyne 1885)",
+   "yer": "Port Moresby, Samarai"
+  },
+  {
+   "kimlik": "m-016284",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1884-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "d": "XIX. yüzyılın ortasında gücünün doruğuna ulaşan Lunda, komşu Çokvelerin akınlarıyla zayıfladı. Ülke sonraki yıllarda Portekiz Angolası, Kongo Serbest Devleti ve İngiliz Kuzeybatı Rodezyası arasında paylaşıldı. Lunda hükümdarı Mushidi, Kongo Serbest Devleti’ne karşı 1905’te büyük bir ayaklanma başlattı; direniş 1909’a kadar sürdü."
+  },
+  {
+   "kimlik": "m-016285",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1884-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "d": "Mirambo 1884’te öldü. Gücünü ayakta tutan orduyu sürdürecek bir halefi olmadığından devleti, kendisini oluşturan küçük devletlere bölündü."
+  },
+  {
+   "kimlik": "m-016289",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1884-01-01",
+   "alanlar": [],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1884-01-02"
   },
   {
    "kimlik": "m-016302",
@@ -4542,6 +5279,19 @@
    ],
    "eski_b": "Nachtigal, Togo kıyısında yerel şefle antlaşma imzaladı; Alman Togolandı himayesi başladı (Almanya'nın Afrika'daki ilk edinimi)",
    "b": "Nachtigal, Togo kıyısında yerel şefle antlaşma imzaladı; Alman Togolandı himayesi başladı"
+  },
+  {
+   "kimlik": "m-016370",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1888-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1888-01-02",
+   "d": "Muvanga’nın yabancıları ve hıristiyan-müslüman yandaşlarını gölde bir adada ölüme bırakma tasarısı öğrenilince darbe yapıldı; yerine kardeşi Kiweewa, ardından müslümanların desteğiyle Kalema geçirildi. Sürgüne giden Muvanga iki yıl sonra hıristiyanların desteğiyle tahta döndü."
   },
   {
    "kimlik": "m-016385",
@@ -4580,6 +5330,60 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Kötü hasat ve devletin geç ve yetersiz müdahalesi, Volga havzasında yarım milyona yakın insanın ölümüyle sonuçlanan büyük bir kıtlığa yol açtı; Tolstoy ve birçok zemstvo gönüllüsünün de katıldığı sivil yardım seferberliği, hükümetin yetersizliğini kamuoyunda görünür kılarak 1890'ların radikalleşmesine katkıda bulundu."
+  },
+  {
+   "kimlik": "m-016440",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1891-08-13",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Anglo-Manipûr Savaşı'nın ardından direnişin iki önderi İmphâl'de halka açık biçimde asıldı. İdam günü Manipûr'da bugün Vatanseverler Günü olarak anılır; Meitei siyasî hâfızasının en güçlü sembollerinden biridir."
+  },
+  {
+   "kimlik": "m-016475",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1894-06-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "İngiltere ile himaye antlaşmasının imzalanması",
+   "b": "İngiltere, Muvanga ile yapılan antlaşmayı onayladı ve Uganda Protektorası’nı ilan etti",
+   "d": "Antlaşmanın onaylanmasıyla Uganda üzerinde İngiliz himayesi ilan edildi. Buganda Krallığı iç yapısını korudu, ama dış egemenliğini kaybederek İngiliz idaresine girdi."
+  },
+  {
+   "kimlik": "m-016494",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1895-04-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_b": "Şimonoseki Antlaşması ile Qing Hanedanı Tayvan'ı ve Penghu'yu Japonya'ya devretti (Zeelandia ve San Salvador kaleleri dahil)",
+   "b": "Şimonoseki Antlaşması: Qing Tayvan'ı, Penghu'yu ve Liaodong'u Japonya'ya bıraktı",
+   "d": "Çin-Japon Savaşı'nı bitiren antlaşmayı Qing adına Li Hongzhang 17 Nisan 1895'te imzaladı. Qing, Kore'nin bağımsızlığını tanıdı; Tayvan'ı, Penghu'yu ve Liaodong yarımadasını Japonya'ya bıraktı, ağır bir tazminat ödemeyi kabul etti. Rusya, Almanya ve Fransa'nın araya girmesiyle Liaodong geri verildi; bu Üçlü Müdahale Japon-Rus husumetinin tohumunu attı. Qing'in yenilgisi Avrupa devletlerinin Çin'de yeni imtiyaz yarışını başlattı. Antlaşma 8 Mayıs'ta yürürlüğe girdi; Taipei, Kaohsiung, Taichung, Yilan, Hualien ve Taitung Japonya'ya geçti."
+  },
+  {
+   "kimlik": "m-016497",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1895-05-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "Şimonoseki Antlaşması'yla adanın Japonya'ya devredilmesine karşı Qing valisi Tang Jingsong başkanlığında Formosa Cumhuriyeti örgütlendi; 23 Mayıs 1895 tarihli manifesto adaya duyuruldu. Japonlar Taipei'ye 7 Haziran'da girene dek Taipei, Cumhuriyet yönetimindeydi. Kaohsiung ve Taichung da Cumhuriyet yönetimine girdi."
   },
   {
    "kimlik": "m-016514",
@@ -4628,6 +5432,21 @@
    "yer": "Sidamo"
   },
   {
+   "kimlik": "m-016595",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1900-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Buganda Antlaşması — toprakların resmen sömürgeleştirilmesi",
+   "b": "Buganda Antlaşması: krallığın toprak, vergi ve meclis düzeni İngiliz himayesi altında yeniden kuruldu",
+   "d": "Harry Johnston’ın yürüttüğü görüşmelerle imzalandı; Kabaka sadakat şartıyla tanındı, Lukiiko’ya yasal statü verildi. Toprak şeflere özel mülk olarak dağıtıldı (mailo) ve geleneksel toprak düzeni kalıcı olarak değişti. TDV bu antlaşmayı Buganda’nın resmen sömürgeleştirilmesi sayar. Krallık kurumları 1966’ya kadar sürdü, 1993’te yeniden kuruldu."
+  },
+  {
    "kimlik": "m-016673",
    "dosya": "data/kronoloji_rusya.js",
    "t": "1905-01-22",
@@ -4638,6 +5457,21 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Papaz Gapon önderliğinde barışçıl bir dilekçe yürüyüşü düzenleyen işçi kalabalığı, Kışlık Saray önünde çarın muhafızlarınca ateş açılarak dağıtıldı; yüzlerce kişi öldü. Rus tarihyazımında bu katliam, halkın çara duyduğu geleneksel \"baba çar\" güveninin kesin biçimde kırıldığı ve 1905 Devrimi'nin fiilen başladığı tarihtir."
+  },
+  {
+   "kimlik": "m-016689",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1905-09-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_b": "Portsmouth Antlaşması — Sahalin 50. paralelden bölündü",
+   "b": "Portsmouth Antlaşması Rus-Japon Savaşı'nı bitirdi; Sahalin 50. paralelden bölündü",
+   "d": "ABD Başkanı Theodore Roosevelt'in arabuluculuğuyla New Hampshire'da imzalanan antlaşma Rus-Japon Savaşı'nı sona erdirdi. Rusya, Kore'deki Japon nüfuzunu tanıdı; Güney Sahalin'i ve Liaodong kirasını (Port Arthur dahil) Japonya'ya bıraktı. 9. madde 50. kuzey paralelini Sahalin'de Japonya'nın kuzey sınırı yaptı; ek madde karma sınır komisyonu kurdu. Komisyon 1906–1907'de dört astronomik ve on yedi ara taş dikti. Savaş tazminatı alınamaması Japon kamuoyunda hayal kırıklığı yaratıp Hibiya Ayaklanması'nı tetikledi."
   },
   {
    "kimlik": "m-016747",
@@ -4700,9 +5534,10 @@
     "yer"
    ],
    "dal": [
-    "BATI-0101"
+    "BATI-0101",
+    "DOGU-ASYA-0101"
    ],
-   "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı.",
+   "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı. Kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da aynı gün Cumhuriyet'e geçti.",
    "yer": "Leshou, Nantou (Xin’an)"
   },
   {
@@ -5227,7 +6062,7 @@
    "dal": [
     "TOPRAKSIZ-0101"
    ],
-   "d": "Bolşeviklerin çekildiği ve Alman ordusunun henüz girmediği arada Estonya Kurtuluş Komitesi Tallinn'de bağımsızlık bildirisini yayımladı. Manifesto 23 Şubat akşamı Pärnu'da, 24 Şubat'ta Tallinn'de okundu. Ertesi gün Alman kuvvetleri Tallinn'e girdi; Almanya yeni cumhuriyeti tanımadı ve ülke Kasım 1918'e kadar Alman işgalinde kaldı."
+   "d": "Bolşeviklerin çekildiği ve Alman ordusunun henüz girmediği arada Estonya Kurtuluş Komitesi Tallinn'de bağımsızlık bildirisini yayımladı. Manifesto 23 Şubat akşamı Pärnu'da, 24 Şubat'ta Tallinn'de okundu. Ertesi gün Alman kuvvetleri Tallinn'e girdi; Almanya yeni cumhuriyeti tanımadı ve ülke (Tartu, Narva ve Pärnu dahil) Kasım 1918'e kadar Alman işgalinde kaldı."
   },
   {
    "kimlik": "m-017281",
@@ -5735,6 +6570,19 @@
    "d": "Lozan'ın 15. maddesiyle Türkiye, Batnoz (Patmos) dahil On İki Ada'ya (Dodecanese) ilişkin bütün hak ve unvanlarından İtalya lehine vazgeçti; adalar 1912'den beri fiilen İtalyan işgalindeydi. 12. madde ise Limni, Semadirek, Midilli, Sakız, Sisam ve Nikarya'nın Yunan egemenliğini teyit etti. Bozbaba (Ay Strati) ile Fornoz (Fourni) 1912'den beri Yunan elindeydi ve Lozan'dan sonra da Yunanistan'da kaldı. İmroz, Bozcaada ve Tavşan adaları ise Türkiye'de kaldı."
   },
   {
+   "kimlik": "m-017765",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1923-12-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101",
+    "ASYA-METIN-0101"
+   ],
+   "d": "Rana başbakanı Çandra Şumşer ile İngiliz elçisi William O'Connor Katmandu'daki Singha Durbar'da Sürekli Barış ve Dostluk Antlaşması'nı imzaladı. Antlaşma Nepal'in bağımsızlığını ve İngiliz Hindistanı ile özel ilişkisini teyit etti; Nepal böylece Hint prensliklerinden ayrı bir devlet olarak tanındı. Antlaşma, Birinci Dünya Savaşı’nda verilen asker desteğinin karşılığıydı."
+  },
+  {
    "kimlik": "m-017766",
    "dosya": "data/olaylar_ek8.js",
    "t": "1924-01-01",
@@ -6019,6 +6867,18 @@
    "d": "7 Eylül 1940'ta imzalanan ve 13 Eylül'de onaylanan Craiova Antlaşması Güney Dobruca'yı Bulgaristan'a verdi; zorunlu nüfus mübadelesi eşlik etti. Bu antlaşmayla Balçık ve Tutrakan (Kadrilater) Bulgaristan'a geçti."
   },
   {
+   "kimlik": "m-018143",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1940-11-30",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "General Nobuyuki Abe ile Wang Jingwei Nanking'de Japonya-Çin Temel İlişkiler Antlaşması'nı ve ek anlaşmaları imzaladı. Japonya işgal altındaki Çin'deki kukla hükûmeti resmen tanıdı ve askerî varlığını antlaşmaya bağladı. Japonya-Mançukuo-Çin ortak bildirisiyle de resmî ilişkiler kuruldu."
+  },
+  {
    "kimlik": "m-018183",
    "dosya": "data/olaylar_ek16.js",
    "t": "1941-06-23",
@@ -6292,6 +7152,18 @@
    "d": "Stalin, Roosevelt ve Churchill Kırım'da toplandı; savaş sonrası Avrupa'yı, Almanya'nın işgal bölgelerini ve Polonya sınırlarını da görüştüler. Sovyetler Almanya'nın tesliminden iki-üç ay sonra Japonya'ya savaş açmayı kabul etti; karşılığında Güney Sahalin ve Kuril Adaları'nın Sovyetlere verilmesi, Dış Moğolistan'da mevcut durumun korunması ve Mançurya'da liman ve demiryolu haklarının iadesi kararlaştırıldı."
   },
   {
+   "kimlik": "m-018438",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-04-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "1 Nisan 1945'te Okinawa'ya çıkan ABD kuvvetleri aynı gün Nimitz Bildirisi ile adada Japon İmparatorluğu'nun yürütme yetkisini sona erdirdi; Okinawa Muharebesi başladı. Naha, Nago, Hirara (Miyakojima), Ishigaki yerleşimleri sonraki ABD Ryukyu askerî idaresi (USMGR, 1945-1950; ardından USCAR) alanına girdi; idarenin resmî oturuşu muharebe sonrası (22 Haziran 1945) alınır. Bu olayla Okinawa'daki Itoman (Shimajiri-Ōzato), Urasoe ve Nakijin gusukuları ABD askerî idaresine geçti."
+  },
+  {
    "kimlik": "m-018440",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1945-04-04",
@@ -6392,11 +7264,12 @@
     "d"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "DOGU-ASYA-0101"
    ],
    "eski_b": "Mancukuo sona erdi: Pu Yi tahttan çekildi, Sovyet Kızıl Ordusu Hsinking'i (Changchun) aldı ve bölge Çin Cumhuriyeti'ne iade edilecek biçimde Çin'e bağlandı",
    "b": "Mancukuo sona erdi: Pu Yi tahttan çekildi, bölge Çin Cumhuriyeti'ne iade edilecek biçimde Çin'e bağlandı, Sovyet Kızıl Ordusu birkaç gün içinde Hsinking'e (Changchun) girdi",
-   "d": "Mançukuo'nun dağılması 17 Ağustos 1945'te ilan edildi; Pu Yi'nin tahttan çekilmesini kaynaklar 16-18 Ağustos arasında verir (Danıştay başkanı Zang Shiyi 17 Ağustos'ta duyurdu); Kızıl Ordu 20 Ağustos 1945 dolayında Changchun'a girdi. 14 Ağustos 1945 Çin-Sovyet Dostluk ve İttifak Antlaşması bölgeyi Çin'e iade çerçevesini kurdu."
+   "d": "Mançukuo'nun dağılması 17 Ağustos 1945'te ilan edildi; Pu Yi'nin tahttan çekilmesini kaynaklar 16-18 Ağustos arasında verir (Danıştay başkanı Zang Shiyi 17 Ağustos'ta duyurdu); Kızıl Ordu 20 Ağustos 1945 dolayında Changchun'a girdi. 14 Ağustos 1945 Çin-Sovyet Dostluk ve İttifak Antlaşması bölgeyi Çin'e iade çerçevesini kurdu. Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da Çin Cumhuriyeti'ne bırakılan topraklardaydı."
   },
   {
    "kimlik": "m-018496",
@@ -6411,6 +7284,18 @@
    ],
    "d": "Sovyet Kuril harekâtı 18 Ağustos'ta Şumşu'ya çıkarmayla başlamış, güney adalara 28 Ağustos-5 Eylül arasında ulaşmıştır. Ogasawara/Volkan adaları teslimden sonra ABD askerî idaresine, Hainan'daki Japon birlikleri teslimle Çin Cumhuriyeti'ne geçti. Bu teslimle birlikte Sovyet işgalindeki Etorofu adası (28 Ağustos-4 Eylül) Sovyetler Birliği denetimine geçti. Hollanda Doğu Hint Adaları’ndaki Japon işgali de bu teslimle hukuken sona erdi.",
    "yer": "Kuril Adaları, Ogasawara, Volkan Adaları, Hainan, Leti, Kisar, Wetar"
+  },
+  {
+   "kimlik": "m-018499",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-09-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "38. paralelin güneyindeki Japon kuvvetleri 9 Eylül 1945'te Seul'de Amerikan 24. Kolordusu komutanına teslim oldu; Japon Kore Genel Valisi Abe Nobuyuki teslim belgesini Tümgeneral Hodge'a imzaladı. Kore Yarımadası'nın güneyi USAMGIK idaresine girdi."
   },
   {
    "kimlik": "m-018503",
@@ -6476,6 +7361,51 @@
    "d": "8 Eylül 1946 referandumunda monarşinin kaldırılması yaklaşık %95 oyla onaylandı; 15 Eylül 1946'da Ulusal Meclis cumhuriyeti ilan etti, II. Simeon ülkeden ayrıldı. Bütün Bulgar toprakları yeni Halk Cumhuriyeti'ne geçti. Cumhuriyet ilanıyla Bulgaristan'ın tamamı (Sofya, Filibe, Vidin, Tırnova, Burgaz, Hasköy ve öteki şehirler) Bulgaristan Halk Cumhuriyeti oldu."
   },
   {
+   "kimlik": "m-018529",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-05-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_b": "Japonya'da Meiji Anayasasi yerine yeni Anayasa yururluge girdi, Japonya Devleti donemi basladi",
+   "b": "Japonya'da Meiji Anayasası yerine yeni Anayasa yürürlüğe girdi, Japonya Devleti dönemi başladı",
+   "d": "3 Kasım 1946'da ilan edilen Japonya Anayasası 3 Mayıs 1947'de yürürlüğe girdi; egemenlik halka geçti, imparator devletin ve halkın birliğinin simgesi oldu, 9. madde savaştan feragat etti ve devlet parlamenter sisteme geçti. Okinawa dışındaki bütün Japonya, işgal altında olmakla birlikte, bu tarihte Japonya Devleti dönemine geçti."
+  },
+  {
+   "kimlik": "m-018541",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-10-26",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_b": "Cammu-Kesmir Maharaca'si Hindistan'a katilma belgesini imzaladi (Srinagar, Cammu, Leh)",
+   "b": "Cammu-Keşmir Maharacası Hindistan'a katılma belgesini imzaladı (Srinagar, Cammu, Leh)"
+  },
+  {
+   "kimlik": "m-018543",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-11-09",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_b": "Cunagadh Hindistan'a katildi: Hint birlikleri Cunagadh'i devraldi",
+   "b": "Cunagadh Hindistan'a katıldı: Hint birlikleri Cunagadh'ı devraldı",
+   "d": "Nevvab Pakistan'a katılmayı seçince halk ayaklandı; Nevvab Karaçi'ye kaçtıktan sonra Divan Shah Nawaz Bhutto 9 Kasım 1947'de yönetimi Hindistan'a devretti. 20 Şubat 1948 referandumu katılımı onayladı.",
+   "yer": "Cunagadh"
+  },
+  {
    "kimlik": "m-018547",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1947-12-30",
@@ -6491,6 +7421,38 @@
    "d": "Komünist hükümetin baskısıyla Kral I. Mihail 30 Aralık 1947'de feragat etti ve aynı gün Romanya Halk Cumhuriyeti ilan edildi. Bütün Romanya toprakları yeni rejime geçti. Bu olayla Bükreş, Yaş, Erdel (Kaloşvar), Brassó, Kalas dahil Romanya'nın bütün şehirleri Romanya Halk Cumhuriyeti'ne geçti."
   },
   {
+   "kimlik": "m-018552",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-02-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_b": "Seylan (Sri Lanka) Ingiltere'den bagimsiz oldu (Kolombo, Kandy, Yafna)",
+   "b": "Seylan (Sri Lanka) İngiltere'den bağımsız oldu (Kolombo, Kandy, Yafna)",
+   "d": "Ceylon Independence Act 1947 uyarınca Seylan 4 Şubat 1948'de Dominyon olarak bağımsızlığa kavuştu; D.S. Senanayake ilk başbakan oldu. Bütün ada devredildi. Kotte ve Sitavaka da bağımsız Seylan'a geçti.",
+   "yer": "Dambadeniya"
+  },
+  {
+   "kimlik": "m-018556",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-03-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_b": "Bharatpur Racaligi Matsya Birligi'ne katilarak Hindistan'a entegre oldu",
+   "b": "Bharatpur Racalığı Matsya Birliği'ne katılarak Hindistan'a entegre oldu",
+   "d": "Alwar, Bharatpur, Dholpur ve Karauli devletleri 18 Mart 1948'de Matsya Birliği'ni kurdu; birlik Hindistan Dominyonu'na dahildi ve 15 Mayıs 1949'da Rajasthan'a katıldı."
+  },
+  {
    "kimlik": "m-018560",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1948-05-14",
@@ -6501,6 +7463,33 @@
     "BIRLESIK16"
    ],
    "d": "Ingiliz Mandasi 14 Mayis 1948'de sona erdi ve Ben-Gurion Tel Aviv'de Israil'in kurulusunu ilan etti; mandanin bitisi 14/15 Mayis gece yarisiydi. Yafa 13 Mayis, Akka 17 Mayis 1948'de Yahudi guclerinin eline gecti; Kudus ise bolundu (Dogu Kudus Urdun'de). Bu olayla Tiberya İsrail Devleti'ne geçti."
+  },
+  {
+   "kimlik": "m-018564",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-05-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "eski_b": "Indor Devleti Madhya Bharat Birligi'ne katildi (Indor)",
+   "b": "İndor Devleti Madhya Bharat Birliği'ne katıldı (İndor)",
+   "d": "İndor, Gvalyar, Ujjain ve diğerleriyle 28 Mayıs 1948'de kurulan Madhya Bharat'a katıldı; Holkar Maharacası Uprajpramukh oldu."
+  },
+  {
+   "kimlik": "m-018566",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-08-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "10 Mayıs 1948 seçimleri ve 17 Temmuz anayasasından sonra Syngman Rhee hükümeti 15 Ağustos 1948'de Seul'de resmen ilan edildi; Rhee ilk cumhurbaşkanı oldu. ABD Ordu Askerî Hükümeti (USAMGIK) yönetimi devretti ve Hodge'un askerî vali görevi sona erdi. 38. paralelin güneyi Güney Kore'ye geçti."
   },
   {
    "kimlik": "m-018570",
@@ -6518,6 +7507,33 @@
    "b": "Kalyani, Haydarâbâd Nizamlığı'ndan Hindistan'a geçti",
    "d": "Haydarâbâd Nizamlığı Hindistan'a katılınca Kalyani de Hindistan toprağı oldu.",
    "yer": "Kalyani · Devagiri (Devletâbâd) · Varangal (Warangal) · Raycur (Raichur)"
+  },
+  {
+   "kimlik": "m-018573",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-03-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Kolhapur Eyaleti Bombay Eyaleti'ne katılır; Kolhapûr Hindistan Birliği'nin Bombay'ına bağlanır",
+   "b": "Kolhapur devleti Bombay Eyaleti’ne katıldı",
+   "d": "Katılma antlaşması 1 Şubat 1949’da imzalanmıştı; devir 1 Mart’ta yürürlüğe girdi. Birleşme, Hindistan’ın prenslikleri eyaletlere katma politikasının parçasıydı."
+  },
+  {
+   "kimlik": "m-018582",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Mao Zedong 1 Ekim 1949'da Tiananmen'de ÇHC'nin kuruluşunu ilan etti. Çin Cumhuriyeti hükümeti Aralık 1949'da Tayvan'a çekildi; zincirdeki ana kara şehirleri fiilen komünist denetime geçti. Kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; kuzeydoğuda Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da bu günden sonra Halk Cumhuriyeti'nin parçası sayılır."
   },
   {
    "kimlik": "m-018583",
@@ -6584,6 +7600,31 @@
    "d": "5 Ekim 1954 Londra Mutabakat Muhtırası 26 Ekim 1954'te uygulandı: A bölgesi İtalya'ya, B bölgesi (Koper, Umag) Yugoslavya'ya fiilen bırakıldı; Anglo-Amerikan askerî yönetimi A bölgesinde sona erdi ve idare aynı gün devredildi. Hukuken kesin sınır 1975 Osimo Antlaşması'yla belirlendi. Bu olayda ilgili yerleşimler: Koper (Capodistria, B bölgesi), Umag (B bölgesi)."
   },
   {
+   "kimlik": "m-018611",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1954-11-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Fransa Pondişeri, Karaikal, Mahé ve Yanam'ı fiilen Hindistan'a devreder; Pondişeri",
+   "b": "Fransa Pondişeri, Karaikal, Mahé ve Yanam’ı fiilen Hindistan’a devretti"
+  },
+  {
+   "kimlik": "m-018616",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1955-10-14",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Bahâvelpûr"
+  },
+  {
    "kimlik": "m-018625",
    "dosya": "data/olaylar_avmac_c_1029.js",
    "t": "1956-10-23",
@@ -6594,6 +7635,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Aşırı baskılar 23 Ekim 1956'da halk ayaklanmasına yol açtı; Sovyet birlikleri 4 Kasım'da müdahale etti. Toprak ve sınır değişmedi; rejim Kádár yönetiminde sürdü."
+  },
+  {
+   "kimlik": "m-018626",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1956-11-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "States Reorganisation Act 1956 uyarınca 1 Kasım 1956'da Part C eyaleti Bhopal, Madhya Bharat ve Vindhya Pradesh ile birleştirilerek yeni Madhya Pradesh eyaletine katıldı; Bhopal eyalet başkenti oldu."
   },
   {
    "kimlik": "m-018634",
@@ -6794,7 +7847,19 @@
     "BATI-0101"
    ],
    "d": "Kışn ile Sokotra’yı elinde tutan Mahra Sultanlığı 30 Kasım 1967’de Güney Yemen’e katılarak sona erdi.",
-   "yer": "Sokotra, Kışn"
+   "yer": "Sokotra, Kışn, Kapsama 303 · Yemen Mehre içi"
+  },
+  {
+   "kimlik": "m-018733",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1971-12-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "d": "Britanya 1 Aralik 1971'de Korfez himaye antlasmalarini feshetti; 2 Aralik'ta alti emirlik BAE'yi ilan etti. Ras el-Hayme 10 Subat 1972'de katildi. Bu olayla Dubai, Acman ve Ummu'l-Kuveyn Birleşik Arap Emirlikleri'ne geçti."
   },
   {
    "kimlik": "m-018738",
@@ -6849,6 +7914,18 @@
     "BIRLESIK16"
    ],
    "d": "Rauf Denktaş, Otonom Kıbrıs Türk Yönetimi Meclisi'nde 13 Şubat 1975'te Kıbrıs Türk Federe Devleti'nin kuruluş bildirisini okuyarak devleti ilan etti; 1974 harekâtından sonra Türk denetimindeki kuzey (Girne, Magosa dahil) bu yönetime bağlandı. BM Güvenlik Konseyi 367 sayılı kararı (12 Mart 1975) bu ilanı ele aldı. Bu olayla Güzelyurt (Kıbrıs'ın kuzeyi) Kıbrıs Türk Federe Devleti yönetimine geçti."
+  },
+  {
+   "kimlik": "m-018748",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1975-05-16",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "14 Nisan 1975 referandumunda oyların yaklaşık %97,5'i Hindistan'la birleşmeyi destekledi; Lok Sabha 23 Nisan, Rajya Sabha 15 Mayıs'ta 36. Anayasa Değişikliği'ni kabul etti, başkanlık onayı 16 Mayıs 1975'te verildi. Sikkim, 371F maddesiyle Hindistan'ın 22. eyaleti oldu, Chogyal monarşisi kaldırıldı."
   },
   {
    "kimlik": "m-018804",
@@ -7980,16 +9057,6 @@
    "gun": "Ocak 1403"
   },
   {
-   "kimlik": "m-024364",
-   "dosya": "data/devletler.js",
-   "t": "1411-02-26",
-   "alanlar": [],
-   "dal": [
-    "GUNEY-ASYA-0101"
-   ],
-   "eski_t": "1411-01-01"
-  },
-  {
    "kimlik": "m-024387",
    "dosya": "data/devletler.js",
    "t": "1415-01-01",
@@ -8529,6 +9596,19 @@
    "eski_t": "1538-01-01"
   },
   {
+   "kimlik": "m-025221",
+   "dosya": "data/devletler.js",
+   "t": "1551-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Osmanlıların Trablusgarb'ı almasının ardından Fizan Trablusgarb eyaletine bağlı sancak olarak düzenlenir.",
+   "b": "Trablusgarp’ın Osmanlılarca alınmasının ardından Fizan’ın bu eyalete bağlanması süreci başladı"
+  },
+  {
    "kimlik": "m-025257",
    "dosya": "data/devletler.js",
    "t": "1556-01-01",
@@ -8691,6 +9771,16 @@
     "AMERIKA-0101"
    ],
    "eski_t": "1607-01-01"
+  },
+  {
+   "kimlik": "m-025521",
+   "dosya": "data/devletler.js",
+   "t": "1616-02-17",
+   "alanlar": [],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "eski_t": "1616-01-01"
   },
   {
    "kimlik": "m-025574",
@@ -9990,19 +11080,6 @@
    "b": "Merina Krallığı Betsileo ülkesini eyalete dönüştürdü"
   },
   {
-   "kimlik": "m-027276",
-   "dosya": "data/devletler.js",
-   "t": "1831-10-19",
-   "alanlar": [
-    "b"
-   ],
-   "dal": [
-    "GUNEY-ASYA-0101"
-   ],
-   "eski_b": "Kötü yönetim gerekçesiyle İngilizler Mysore'yi doğrudan yönetime alıp Mysore Komisyonu'nu kurdu.",
-   "b": "Kötü yönetim gerekçesiyle İngilizler Mysore'u doğrudan yönetime aldı, Mysore Komisyonu'nu kurdu"
-  },
-  {
    "kimlik": "m-027290",
    "dosya": "data/devletler.js",
    "t": "1832-05-14",
@@ -10081,6 +11158,20 @@
    "b": "Zvangendaba’nın Ngonileri Zambezi’yi geçti",
    "d": "Rozvi ordusunu yenen Ngoniler nehri Zumbo yakınında geçerek kuzeye, Malavi Gölü’nün batısına yürüdü.",
    "gun": "20 Kasım 1835"
+  },
+  {
+   "kimlik": "m-027340",
+   "dosya": "data/devletler.js",
+   "t": "1836-11-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1836-01-01",
+   "eski_b": "Mareşal Clausel komutasındaki 8.700 kişilik Fransız kuvveti Konstantin'e saldırdı (Kasım 1836); Ahmed Bey'in kuvvetleri saldırıyı püskürttü.",
+   "b": "Mareşal Clausel’in ordusu Konstantin’e saldırdı, Ahmed Bey’in kuvvetleri geri püskürttü"
   },
   {
    "kimlik": "m-027344",
@@ -10241,6 +11332,21 @@
    "yer": "Songea"
   },
   {
+   "kimlik": "m-027560",
+   "dosya": "data/devletler.js",
+   "t": "1850-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Vogoridis'in prenslik dönemi sona erer; ada 1912'ye kadar Ortodoks valiyle yönetilir.",
+   "b": "Sisam’ın ilk prensi Stefanos Vogoridis görevden ayrıldı, yerine Aleksandros Kallimakis geçti",
+   "d": "Ada bundan sonra da Osmanlı’ya bağlı özerk prenslik olarak kaldı; prensleri Ortodokslar arasından atanıyordu. Prenslik 1912’de sona erdi."
+  },
+  {
    "kimlik": "m-027564",
    "dosya": "data/devletler.js",
    "t": "1850-01-01",
@@ -10288,6 +11394,50 @@
    "yer": "Ankober"
   },
   {
+   "kimlik": "m-027639",
+   "dosya": "data/devletler.js",
+   "t": "1855-06-25",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1855-01-01",
+   "eski_b": "Walla Walla antlaşma kuşağı",
+   "b": "Orta Oregon Antlaşması: Wayám ve komşu Kolumbiya toplulukları topraklarını Amerika Birleşik Devletleri’ne bıraktı",
+   "d": "Antlaşma Dalles yakınındaki Wasco’da, Oregon kızılderili işleri müfettişi Joel Palmer ile Walla Walla ve Wasco topluluklarının şefleri arasında imzalandı. Topluluklar Cascade Dağları ile Mavi Dağlar arasındaki ülkelerini devredip bir rezervasyona çekilmeyi kabul etti."
+  },
+  {
+   "kimlik": "m-027646",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1855-05-01",
+   "alanlar": [
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1855-05-07",
+   "gun": "Mayıs 1855",
+   "yer": "St. John's, Plaisance (Placentia), Kızıl Kızılderili Gölü (Beothuk), Rigolet, North West River, Nain, Hopedale, Hebron, Cartwright"
+  },
+  {
+   "kimlik": "m-027647",
+   "dosya": "data/devletler.js",
+   "t": "1855-06-11",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Walla Walla Antlaşması",
+   "b": "Walla Walla Antlaşması: Nez Perce topraklarının bir bölümünü devretti, geniş bir rezervasyonu elinde tuttu"
+  },
+  {
    "kimlik": "m-027673",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1858-03-12",
@@ -10305,6 +11455,34 @@
    "b": "Ponka Antlaşması: Ponkalar ayrılan küçük bir alan dışındaki topraklarını ABD'ye bıraktı",
    "d": "Washington'da 12 Mart 1858'de imzalanan antlaşmayla Ponkalar topraklarını bıraktı; onlara Niobrara yakınında bir yerleşim alanı ayrıldı. Antlaşma 8 Mart 1859'da onaylandı.",
    "yer": "Ponca köyleri (Niobrara ağzı)"
+  },
+  {
+   "kimlik": "m-027690",
+   "dosya": "data/devletler.js",
+   "t": "1858-06-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Kota-ki-Serai/Gvalyar çarpışmalarında Hugh Rose'un kuvvetleri isyancıları yendi, Jhansi Rânîsi öldü; Maharaja Jayajirao Sindiya Gvalyar'a döndü.",
+   "b": "Hugh Rose’un kuvvetleri Kota-ki-Serai’de isyancıları yendi, Jhansi Rânîsi öldü; Gvalyar iki gün sonra geri alındı",
+   "d": "Tatya Tope ile Jhansi Rânîsi haziran başında Sindiya’yı Gvalyar’dan çıkarmış, askerlerinin çoğu onlara katılmıştı. Gvalyar 19 Haziran’da alındı ve Sindiya yeniden tahtına oturdu."
+  },
+  {
+   "kimlik": "m-027695",
+   "dosya": "data/devletler.js",
+   "t": "1858-08-02",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Britanya Kolumbiyası Kolonisi kuruldu; Fraser altına hücumu başladı",
+   "b": "Fraser altına hücumunun ardından Britanya Kolumbiyası Kolonisi kuruldu"
   },
   {
    "kimlik": "m-027722",
@@ -10328,6 +11506,22 @@
    "yer": "Philippolis"
   },
   {
+   "kimlik": "m-027736",
+   "dosya": "data/devletler.js",
+   "t": "1861-03-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1861-01-01",
+   "eski_b": "Tumlong Antlaşması: Sikkim İngiliz himayesine girdi",
+   "b": "Tumlong Antlaşması: Sikkim İngilizlere serbest ticaret, geçiş ve yol yapımı hakkı verdi",
+   "d": "İki kaçırma olayından sonra Albay Gawler’in kuvveti, elçi Ashley Eden’le birlikte Tumlong’a yürüdü. Raca zararı ödedi ve antlaşmayı imzaladı. İngiliz himayesi 1890 sözleşmesiyle resmen tanınacaktı."
+  },
+  {
    "kimlik": "m-027739",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1861-02-08",
@@ -10338,6 +11532,19 @@
     "BIRLESIK16"
    ],
    "yer": "Montgomery, Çikasav Eski Kasabası (Tupelo)"
+  },
+  {
+   "kimlik": "m-027764",
+   "dosya": "data/devletler.js",
+   "t": "1862-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "1862 çiçek salgını Haida nüfusunun yaklaşık %90'ını yok etti (6607'den 1881'de 829'a düştü); birçok tarihi köy (Ninstints dahil) tamamen terk edildi",
+   "b": "1862 çiçek salgını Haida nüfusunu yıktı; Ninstints dahil birçok köy sonraki yıllarda terk edildi"
   },
   {
    "kimlik": "m-027769",
@@ -10385,6 +11592,21 @@
    "yer": "Ankober"
   },
   {
+   "kimlik": "m-027844",
+   "dosya": "data/devletler.js",
+   "t": "1866-04-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Thaba Bosiu Barışı ile Moshoeshoe önceki kazanımlarının çoğunu Oranj Hür Devleti'ne bırakmak zorunda kaldı",
+   "b": "Thaba Bosiu Barışı: Moshoeshoe ekilebilir topraklarının büyük bölümünü Oranj Hür Devleti’ne bırakmak zorunda kaldı",
+   "d": "Basuto erzakı tükenmişti; oğlu Molapo da Boerlerle ayrı barış yapmıştı. Moshoeshoe barışı halkını toparlamak için zaman kazanmak üzere kabul etti; 1867’de savaş yeniden başladı."
+  },
+  {
    "kimlik": "m-027872",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1867-01-01",
@@ -10405,6 +11627,34 @@
    "yer": "Kansala"
   },
   {
+   "kimlik": "m-027891",
+   "dosya": "data/devletler.js",
+   "t": "1867-07-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Kanada Dominyonu, dört koloninin birleşmesiyle kendi kendini yönetmeye başladı",
+   "b": "Kanada, Nova Scotia ve New Brunswick birleşti: dört eyaletli Kanada Dominyonu kuruldu",
+   "d": "Üç koloninin temsilcileri 1866 sonunda Londra’da birleşme metnini hazırladı; İngiliz parlamentosu onu Britanya Kuzey Amerikası Yasası olarak kabul etti. Kanada’nın batısı Ontario, doğusu Quebec eyaleti oldu."
+  },
+  {
+   "kimlik": "m-027897",
+   "dosya": "data/devletler.js",
+   "t": "1867-10-21",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Medicine Lodge'da Komançi ve Kiowa ABD ile antlaşma imzaladı; Hint Bölgesi'ndeki rezervlere yerleşme karşılığında saldırıları bırakmayı kabul ettiler.",
+   "b": "Medicine Lodge'da Komançi ve Kiowa ABD ile antlaşma imzaladı; Kızılderili Bölgesi'ndeki rezervlere yerleşme karşılığında saldırıları bırakmayı kabul ettiler."
+  },
+  {
    "kimlik": "m-027899",
    "dosya": "data/devletler.js",
    "t": "1868-01-01",
@@ -10416,6 +11666,20 @@
    ],
    "eski_b": "Fante krallari Mankessim'de toplanip Fante Konfederasyonu'nu kurdu.",
    "b": "Fante kralları Mankessim'de toplanıp Fante Konfederasyonu'nu kurdu."
+  },
+  {
+   "kimlik": "m-027900",
+   "dosya": "data/devletler.js",
+   "t": "1874-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1868-01-01",
+   "eski_b": "Samori Ture kendini dinî önder ilân edip Kankan bölgesinde bir şeflik kurdu; Baté'nin Kaba ulemâsı sonradan onunla ittifaka girip ondan zarar gördü.",
+   "b": "Komşularına karşı zor durumda kalan Kankan, güneyi örgütleyen Samori Ture’den yardım istedi"
   },
   {
    "kimlik": "m-027909",
@@ -10430,6 +11694,21 @@
    "eski_t": "1868-01-01",
    "eski_b": "Mayıs 1868'de Kotonu Antlaşması imzalandı",
    "b": "Kotonu Antlaşması imzalandı: Kotonu toprağı Fransa'ya bırakıldı"
+  },
+  {
+   "kimlik": "m-027918",
+   "dosya": "data/devletler.js",
+   "t": "1868-03-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Basutoland İngiltere tarafından ilhak edildi",
+   "b": "Moshoeshoe’nin isteği üzerine İngiltere Basutoland’ı ilhak etti",
+   "d": "Moshoeshoe 1861’den beri İngiliz koruması istiyordu. Vali Philip Wodehouse, ülkenin Oranj Hür Devleti’ne geçmesini önlemek için Basutoland’ı taç kolonisi olarak ilhak etti."
   },
   {
    "kimlik": "m-027926",
@@ -10476,6 +11755,19 @@
    "d": "İngiltere yalnız Waterboer’in ülkesi Griqualand West’i değil, elmas tarlalarının kalanını da 27 Ekim 1871’de topraklarına kattı. Merkezi Griquatown olan batı Griqua devleti böylece bağımsızlığını yitirdi.",
    "gun": "27 Ekim 1871",
    "yer": "Griquatown, Kimberley"
+  },
+  {
+   "kimlik": "m-028012",
+   "dosya": "data/devletler.js",
+   "t": "1873-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Osmanlı tehdidine karşı İngiliz himayesi; Lahic ilk 'Korunan Toprak' olur",
+   "b": "Osmanlı kuvvetleri Lahic’e kadar ilerledi, bir süre sultanın konağını tuttu"
   },
   {
    "kimlik": "m-028018",
@@ -10611,6 +11903,19 @@
    "yer": "Kankan"
   },
   {
+   "kimlik": "m-028138",
+   "dosya": "data/devletler.js",
+   "t": "1880-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Ute Removal Act; Uncompahgre ve Beyaz Irmak bantları sürüldü",
+   "b": "Ute Yasası: Uncompahgre ve Beyaz Irmak Utelerinin Colorado’dan çıkarılması kararlaştırıldı"
+  },
+  {
    "kimlik": "m-028142",
    "dosya": "data/devletler.js",
    "t": "1880-09-10",
@@ -10664,6 +11969,35 @@
    "yer": "Futa Toro"
   },
   {
+   "kimlik": "m-028159",
+   "dosya": "data/devletler.js",
+   "t": "1881-03-25",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101",
+    "ASYA-METIN-0101"
+   ],
+   "eski_b": "Mysore'nin devri (Rendition): İngilizler yönetimi törenle Chamarajendra'ya iade etti; Temsilciler Meclisi aynı yıl kuruldu.",
+   "b": "İngilizler Meysûr’un iç yönetimini Wodeyar hanedanına geri verdi",
+   "d": "Elli yıllık doğrudan İngiliz idaresi sona erdi; reşit olan X. Chamarajendra Wodeyar yönetimi devraldı. Devir belgesi racanın yetkilerini tanımlıyor, askerî yardım yerine ödenen vergiyi artırıyordu. Ardından bir Temsilciler Meclisi kuruldu."
+  },
+  {
+   "kimlik": "m-028187",
+   "dosya": "data/devletler.js",
+   "t": "1883-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Şili ordusu kalan Araukanlar'ı bastırdı, antlaşmalarla rezervasyonlara yerleştirildiler",
+   "b": "Şili ordusu Villarrica’yı yeniden kurdu; Mapuçe topraklarının işgali tamamlandı, Mapuçeler rezervasyonlara yerleştirildi"
+  },
+  {
    "kimlik": "m-028200",
    "dosya": "data/devletler.js",
    "t": "1884-01-01",
@@ -10697,6 +12031,33 @@
    "d": "London Gazette’te yayımlanan bildirim, Lagos ile Rio del Rey arasındaki kıyıyı ve Nijer’in iki yakasını İngiliz himayesi saydı. Himaye, 1884 yazından beri yerel hükümdarlarla yapılan antlaşmalara dayandırıldı. Kıyı kesimi Petrol Nehirleri (Oil Rivers) adıyla da anılır.",
    "gun": "5 Haziran 1885",
    "yer": "Eski Kalabar, Bonny"
+  },
+  {
+   "kimlik": "m-028228",
+   "dosya": "data/devletler.js",
+   "t": "1884-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1884-12-26",
+   "eski_b": "İspanya Río de Oro kıyısında (Cap Blanc-Cap Bojador) himaye ilan etti",
+   "b": "İspanya Río de Oro kıyısını (Villa Cisneros çevresi) himayesine aldığını ilan etti"
+  },
+  {
+   "kimlik": "m-028243",
+   "dosya": "data/devletler.js",
+   "t": "1885-05-12",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Batoche düştü; Kuzeybatı Ayaklanması sona erdi",
+   "b": "Batoche düştü; Métis direnişi kırıldı"
   },
   {
    "kimlik": "m-028258",
@@ -10762,6 +12123,16 @@
    "eski_t": "1888-11-28"
   },
   {
+   "kimlik": "m-028341",
+   "dosya": "data/devletler.js",
+   "t": "1890-02-01",
+   "alanlar": [],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1890-01-01"
+  },
+  {
    "kimlik": "m-028352",
    "dosya": "data/devletler.js",
    "t": "1890-07-01",
@@ -10797,6 +12168,22 @@
    "yer": "Tabora (Kazeh), Ucici (Ujiji), Sumbavanga, Mbeya"
   },
   {
+   "kimlik": "m-028364",
+   "dosya": "data/devletler.js",
+   "t": "1891-04-27",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1891-01-01",
+   "eski_b": "Anglo-Manipûr Savaşı'ndan sonra krallık İngiliz himâyesine alındı",
+   "b": "İngiliz kolları Manipûr sarayına girdi; krallık İngiliz denetiminde sürdürüldü",
+   "d": "Birmanya, Cachar ve Naga tepelerinden gelen üç kol İmphâl’e ulaştığında Kula Chandra ile Senâpati Tikendrajit kaçmıştı. Yakalandılar; Senâpati asıldı, ötekiler Andaman adalarına sürüldü. Hanedanın yan kolundan küçük yaştaki Çura Çand tahta oturtuldu, devlet onun küçüklüğünde İngiliz siyasî görevlisince yönetildi."
+  },
+  {
    "kimlik": "m-028365",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1891-01-01",
@@ -10815,6 +12202,16 @@
    "d": "Bunyoro kralı Kabalega 1891’den başlayarak İngiliz subayı Lugard’ın kuvvetleriyle çarpıştı. Toro bu dönemde yarı bağımsız bir krallık olarak yeniden ortaya çıktı.",
    "gun": "1891-1896 arası",
    "yer": "Toro"
+  },
+  {
+   "kimlik": "m-028384",
+   "dosya": "data/devletler.js",
+   "t": "1892-03-06",
+   "alanlar": [],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_t": "1892-01-01"
   },
   {
    "kimlik": "m-028397",
@@ -10842,6 +12239,19 @@
    "eski_t": "1893-01-01",
    "eski_b": "Fransız birlikleri başşehir Abomey'e girerek Kral Behanzin'in iktidarına son verdi",
    "b": "Fransız birlikleri başşehir Abomey'e girdi; Kral Behanzin sarayı yakıp ülkenin kuzeyine çekildi"
+  },
+  {
+   "kimlik": "m-028427",
+   "dosya": "data/devletler.js",
+   "t": "1894-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Ubangi-Şari resmen Fransız toprağı ilan edildi.",
+   "b": "Fransa Ubangi-Şari’yi kendi toprağı ilan etti; iç kesimler sonraki yıllarda ele geçirilecekti"
   },
   {
    "kimlik": "m-028432",
@@ -11053,6 +12463,19 @@
    "b": "Asante, Kral'ın Konsey Emri ile ilhak edildi"
   },
   {
+   "kimlik": "m-028628",
+   "dosya": "data/devletler.js",
+   "t": "1901-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Şah Cihan Begüm'ün ölümü üzerine kızı Sultan Cihan Begüm tahta geçti; 25 yıl hüküm sürüp sosyal reformlar yaptı, İstanbul'da II. Abdülhamid ve V. Mehmed Reşad ile görüştü",
+   "b": "Şah Cihan Begüm’ün ölümü üzerine kızı Sultan Cihan Begüm tahta geçti; yirmi beş yıl hüküm sürüp sosyal reformlar yaptı"
+  },
+  {
    "kimlik": "m-028629",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1909-01-01",
@@ -11143,14 +12566,34 @@
   {
    "kimlik": "m-028730",
    "dosya": "data/devletler.js",
-   "t": "1906-01-01",
+   "t": "1906-09-01",
    "alanlar": [
+    "b",
     "gun"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "BALKAN-DOGU-0101",
+    "HAVVA1850-0101"
    ],
+   "eski_t": "1906-01-01",
+   "eski_b": "Prens Yorgi istifa edince Ekim 1906'da Zaimis yüksek komiser atandı.",
+   "b": "Prens Yorgi istifa edince Eylül 1906’da Aleksandros Zaimis yüksek komiser seçildi",
    "gun": "Ekim 1906"
+  },
+  {
+   "kimlik": "m-028772",
+   "dosya": "data/devletler.js",
+   "t": "1909-08-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Büyük güçler askerlerini çekerken denizciler Hanya kalesindeki bayrak direğini indirdi (güçler 13 Temmuz 1909'da 26 Temmuz'da çekileceğini bildirmişti).",
+   "b": "Büyük güçlerin denizcileri Hanya kalesindeki Yunan bayrağının direğini kesti",
+   "d": "Dört devlet son askerlerini 26 Temmuz 1909’da adadan çekince Giritliler Hanya limanının girişindeki kaleye Yunan bayrağı çekti. Osmanlı Devleti protesto etti. Adada bayrağı indirecek kimse bulunamayınca dört devlet karaya birer bölük denizci çıkardı ve 18 Ağustos’ta direği kesti."
   },
   {
    "kimlik": "m-028891",
@@ -11188,6 +12631,19 @@
    "eski_b": "Kızıl Ordu Letonlu tüfekçileri Riga'ya girdi; Ulmanis hükûmeti 2 Ocak'ta Celgava üzerinden Liepāja'ya çekilmişti.",
    "b": "Kızıl Ordu Letonlu tüfekçileri Riga'ya girdi; Ulmanis hükûmeti 2 Ocak'ta Jelgava üzerinden Liepāja'ya çekilmişti.",
    "gun": "Ocak 1919"
+  },
+  {
+   "kimlik": "m-029106",
+   "dosya": "data/devletler.js",
+   "t": "1919-04-13",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Amritsar (Cliyanvala Bağı) katliamı bağımsızlık hareketini hızlandırdı",
+   "b": "Amritsar katliamı: İngiliz birlikleri Calliyanvala Bağı’nda toplanan kalabalığa ateş açtı"
   },
   {
    "kimlik": "m-029110",
@@ -11321,6 +12777,19 @@
    "b": "Slovenya Partizanları Ljubljana bölgesini kurtardı; il kaldırıldı."
   },
   {
+   "kimlik": "m-029951",
+   "dosya": "data/devletler.js",
+   "t": "1947-08-15",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Hindistan bagimsizliginda Nevvab Hamidullah Han Bopal'in ayri kalmasini istedi, Hindistan'a hemen katilmadi",
+   "b": "Hindistan’ın bağımsızlığında Nevvab Hamidullah Han Bhopal’in ayrı kalmasını istedi, Hindistan’a hemen katılmadı"
+  },
+  {
    "kimlik": "m-030048",
    "dosya": "data/devletler.js",
    "t": "1949-01-01",
@@ -11331,6 +12800,32 @@
     "BALKAN-DOGU-0101"
    ],
    "gun": "Ağustos 1949"
+  },
+  {
+   "kimlik": "m-030135",
+   "dosya": "data/devletler.js",
+   "t": "1951-02-18",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Delhi Anlaşması sonrası Kral Tribhuvan Kathmandu'ya döndü; Rana'ların başbakanlık tekeli sona erdi, krallık yetkileri geri geldi.",
+   "b": "Kral Tribhuvan Katmandu’ya döndü; Rana ailesinin başbakanlık tekeli sona erdi"
+  },
+  {
+   "kimlik": "m-030180",
+   "dosya": "data/devletler.js",
+   "t": "1953-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Sultanlık kaldırılıp kısa ömürlü cumhuriyet ilan edildi.",
+   "b": "Sultanlık kaldırıldı, kısa ömürlü bir cumhuriyet ilan edildi; sultanlık sonradan geri geldi"
   },
   {
    "kimlik": "m-030303",
@@ -11977,6 +13472,48 @@
    "yer": "Londra, Kap (Cape Town), Stellenbosch, Svellendam, Graaff-Reinet, Georgetown (Stabroek), New Amsterdam (Berbice), Kyk-over-al (Essequibo)"
   },
   {
+   "kimlik": "m-039058",
+   "dosya": "data/kronoloji_ingiltere_birlesik2.js",
+   "t": "1857-12-06",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "d": "Sir Colin Campbell’ın ordusu Tatya Tope’un yeniden işgal ettiği Kanpur’u (Cawnpore) geri aldı; ağır deniz topları belirleyici oldu. Ayaklanma ertesi yıl, haziran 1858’deki Gvalyar yenilgisiyle fiilen sona erdi."
+  },
+  {
+   "kimlik": "m-039114",
+   "dosya": "data/kronoloji_romanya_a.js",
+   "t": "1877-04-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Rumen meclisi Rusya sözleşmesini onayladı; Osmanlı diplomatik ilişkiyi kesti",
+   "b": "Rumen meclisi Rusya’yla yapılan geçiş sözleşmesini onayladı",
+   "d": "Brătianu hükûmetinin Rusya’yla yaptığı sözleşme, Rus birlikleri ülkeye girdikten sonra meclise sunuldu ve sert tartışmaların ardından kabul edildi."
+  },
+  {
+   "kimlik": "m-039117",
+   "dosya": "data/kronoloji_romanya_a.js",
+   "t": "1878-11-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "eski_b": "Rumen birlikleri Dobruca'yı işgal etti",
+   "b": "Rumen birlikleri Dobruca’ya girdi, idareyi Ruslardan devraldı",
+   "d": "Berlin Antlaşması Besarabya’nın güneyini Rusya’ya geri verirken Dobruca’yı Romanya’ya bırakmıştı. Bölge o güne kadar Rus idaresindeydi. Rumen birlikleri 26 Kasım 1878’de İbrail’den Tuna’yı geçti; Tulça, Köstence, Babadağı, İshakçı, Hırsova ve Maçin’i içine alan bölgede Rumen idaresi aralık başında kuruldu."
+  },
+  {
    "kimlik": "m-039133",
    "dosya": "data/kronoloji_ortaasya_a.js",
    "t": "1885-12-11",
@@ -12382,6 +13919,18 @@
    "yer": "Awa (Lawa) ırmağı, Maripasoula"
   },
   {
+   "kimlik": "m-348004",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1924-11-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "1921'den sonra Sovyetler Birliği'nin denetimine giren Dış Moğolistan'da 1924'te halk cumhuriyeti ilan edildi ve monarşi resmen kaldırıldı."
+  },
+  {
    "kimlik": "m-572003",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1795-09-16",
@@ -12467,6 +14016,18 @@
     "BIRLESIK16"
    ],
    "d": "İbrâhim Şah amcası Hacı Togay'ı öldürdü; Erzurum yöresindeki Sutaylı hâkimiyeti bununla dağıldı. Bundan sonra Erzurum, Pasinler (Hasankale) ve Aşkale'nin kimde olduğu kaynaklarda açık değildir."
+  },
+  {
+   "kimlik": "m-600003",
+   "dosya": "data/olaylar_p0057.js",
+   "t": "1356-04-10",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Zhu Yuanzhang 10 Nisan 1356'da Yuan'ın Jiqing şehrini (Nanking) aldı ve güneydeki rakiplerine karşı üs yaptı. Şehir on iki yıl sonra Ming hanedanının ilk başkenti oldu."
   },
   {
    "kimlik": "m-613033",
@@ -12843,6 +14404,54 @@
    "d": "Büyük Kuzey Savaşı'nda Riga ve Reval'in düştüğü 1710 yılında Binbaşı Orngeim'ın müfrezesi Ösel adasındaki Arensburg (Kuressaare) kalesini ele geçirdi; ada o tarihten sonra Rusya'da kaldı ve 1721 Nystad Barışı'yla hukuken Rusya'ya bırakıldı."
   },
   {
+   "kimlik": "m-940633",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1644-09-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Zhang Xianzhong’un ordusu Chengdu’ya saldırıp kenti aldı; Ming Cheng prensi Zhu Zhishu, Taiping prensi ve vali Long Wenguang öldü. Ardından kuvvetleri Xuzhou (Yibin) ile Luzhou’yu da ele geçirdi. Kuzeydeki Langzhong ve Mianyang da onun yönetimine girdi."
+  },
+  {
+   "kimlik": "m-940634",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1645-06-08",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Dodo'nun ordusu Nanjing'e vardı; Ming Fu prensi Zhu Yousong ve Ma Shiying Taiping'e kaçtı, Zhao Zhilong ve otuz bir kişi kenti teslim etti. Kuzeyde Haizhou da Qing yönetimine girdi. Ming yanlıları direnişi güneye, önce Fuzhou'ya sonra Kunming'e taşıdı."
+  },
+  {
+   "kimlik": "m-940635",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1680-02-03",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Qing komutanı Zhao Liangdong Long'an'ı geri aldı, Mianzhu'ya ilerledi; Wu Zhou'nun valisi teslim oldu ve Qing ordusu Chengdu'ya girdi. Aynı seferde Wang Jinbao Langzhong'u aldı; Mianyang da Qing'e döndü."
+  },
+  {
+   "kimlik": "m-940637",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1932-03-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "1 Mart 1932'de ilan edilen Mançukuo'da eski imparator Puyi 9 Mart 1932'de Changchun'da Devlet Başkanı (Chief Executive) olarak göreve başladı. Mukden, Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar yeni devletin sınırları içindeydi."
+  },
+  {
    "kimlik": "m-940640",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1650-09-13",
@@ -12932,12 +14541,14 @@
    "dosya": "data/kronoloji_sinir_ortadogu.js",
    "t": "1913-01-01",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "BIRLESIK16"
    ],
-   "d": "İç Umman kabileleri 1913'te Maskat'taki sultana karşı ayaklandı ve kendi imamlarını (Salim b. Raşid el-Harusî) seçti. Merkezi Nizve olan imamlık 1955'e kadar iç bölgeyi sultandan ayrı yönetti."
+   "d": "İç Umman kabileleri 1913'te Maskat'taki sultana karşı ayaklandı ve kendi imamlarını (Salim b. Raşid el-Harusî) seçti. Merkezi Nizve olan imamlık 1955'e kadar iç bölgeyi sultandan ayrı yönetti.",
+   "yer": "Nizva, Izkî"
   },
   {
    "kimlik": "m-943380",
@@ -13006,6 +14617,18 @@
    "d": "Hokand hanlığı Çu vadisinde Pişpek’i ve Narın boyunda başka kaleleri kurup Kırgız boylarından vergi aldı."
   },
   {
+   "kimlik": "m-945302",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1674-04-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Fujian'ın Jingnan prensi Geng Jingzhong, Wu Sangui'nin ayaklanmasına katıldı; genel vali Fan Chengmo'yu hapsetti, eyalet valisi Liu Bingzheng de ona teslim oldu. Geng'in kuvvetleri içerideki Shaowu, Jian'ou ve Pucheng'i de aldı."
+  },
+  {
    "kimlik": "m-946214",
    "dosya": "data/olaylar_ek10.js",
    "t": "1854-12-13",
@@ -13071,6 +14694,18 @@
    "d": "Ankara Savaşı'ndan sonra Osmanlı tehlikesi hafifleyince Theodoros satış bedelini geri ödedi, şövalyelere Salona kontluğunu bıraktı ve 14 Haziran 1404'te Korint ile Kalavrita'yı geri aldı.",
    "gun": "14 Haziran 1404",
    "yer": "Gördüs (Korint), Kalavrita (Kalavryta)"
+  },
+  {
+   "kimlik": "m-949811",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1645-02-14",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Dodo'nun ordusu Xi'an'a ulaştı; Li Zicheng başşehrini bırakıp güneydoğuya, Shangzhou'ya kaçtı. Dashun'un Shaanxi'deki idaresi çöktü, kalan direnişi izleyen haftalarda Ajige temizledi. Qingyang, Pingliang, Tianshui ve Hanzhong da Dashun'dan koptu."
   },
   {
    "kimlik": "m-949819",
@@ -13268,6 +14903,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Argolis kıyısındaki Damala, 13. yüzyıldan beri Ahaya'ya bağlı bir Frank baronluğuydu. Önce De la Roche ailesinin Veligosti-Damala kolu, bu kol 1311'de sönünce Cenevizli Zaccaria ailesi yönetti; Martino Zaccaria burada kendi adına para bastırdı. 14. yüzyılın sonunda baronluk Mora Despotluğu'na geçti. 1391 dolayında düzenlenen bir listede, ayakta kalan eski baronluklar arasında Damala artık yer almaz."
+  },
+  {
+   "kimlik": "m-955005",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1659-07-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "d": "Yunnan seferinden dönen Wu Sangui’nin ordusu Mahu ile Xuzhou’ya (Yibin) vardı, komutan Chen Xixian teslim oldu. Du Zixiang ile Chen Jinxian Chengdu’yu teslim etti. Güney Ming’in Siçuan’daki son büyük şehirleri Qing’e geçti. Güneydeki Liangshan (Xichang) yöresi de Qing'e geçti."
   },
   {
    "kimlik": "m-959501",
@@ -16337,6 +17984,18 @@
    "d": "1536'dan beri Fransız işgalinde olan Savoya, 3 Nisan 1559'da imzalanan Cateau-Cambrésis barışıyla Emanuele Filiberto'ya iade edildi; Fransa bazı kaleleri bir süre elinde tuttu. Fransız birliklerinin şehirleri hangi gün boşalttığı bilinmiyor. Tarih antlaşmanın günüdür."
   },
   {
+   "kimlik": "m-991048",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1952-04-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "ASYA-METIN-0101"
+   ],
+   "d": "2 Eylül 1945'te başlayan Müttefik işgali, San Francisco Barış Antlaşması'nın 28 Nisan 1952'de yürürlüğe girmesiyle sona erdi ve Japonya egemenliğini geri aldı. Ryukyu ve Amami adaları ABD yönetiminde kaldı."
+  },
+  {
    "kimlik": "m-991052",
    "dosya": "data/kronoloji_sinir_ortadogu.js",
    "t": "1990-08-02",
@@ -16383,6 +18042,1207 @@
     "BIRLESIK16"
    ],
    "yer": "Tenochtitlan (Mexico City), Azcapotzalco"
+  },
+  {
+   "kimlik": "m-991500",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Yizhou Xu Da'ya kapılarını açtı; Ju, Haizhou ve Rizhao da Ming'e bağlandı",
+   "d": "Xu Da, Shandong seferinin ilk durağında Yizhou'yu kuşattı; şehri savunan Wang Xuan kapıları açıp teslim oldu. Komşu Ju, Haizhou ve Rizhao da art arda boyun eğdi. Haizhou, bugünkü Lianyungang'dır.",
+   "yer": "Rizhao"
+  },
+  {
+   "kimlik": "m-991501",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Xu Da Yidu'yu aldı; Linzi ve Jiaozhou Ming'e geçti",
+   "d": "Xu Da, Shandong'un Yuan savunma merkezi Yidu'yu hücumla aldı. Ardından Linzi, Changle, Weizhou ve Jiaozhou'yu da topladı. Jiaozhou'ya bağlı Jimo ve Gaomi ilçeleri bu geçişle birlikte Ming'e girdi.",
+   "yer": "Linzi"
+  },
+  {
+   "kimlik": "m-991502",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Kong Xixue Qufu'da Ming ordusunu karşıladı",
+   "d": "Konfüçyüs'ün 56. kuşaktan torunu Yansheng Dükü Kong Xixue, Qufu kaymakamıyla birlikte Ming generali Zhang Xingzu'nun karargâhına geldi. Yanzhou'nun doğusundaki ilçeler bunun üzerine teslim oldu.",
+   "yer": "Qufu"
+  },
+  {
+   "kimlik": "m-991503",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Jinan savaşmadan Ming'e teslim oldu",
+   "d": "Xu Da Jinan'a varınca Yuan komutanlarından bir bölümü halkı önüne katıp kaçtı, şehirde kalan Dorji Jinba kapıları açtı. Shandong'un merkezi Ming'e geçti.",
+   "yer": "Jinan"
+  },
+  {
+   "kimlik": "m-991504",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hu Tingrui Fujian'ın kuzey kapısı Shaowu'yu aldı",
+   "d": "Güneye inen Ming ordusu Shaowu'ya varınca Yuan generali Li Zongmao 5.460 askeriyle teslim oldu. Fujian'ı elinde tutan Chen Youding'in kara savunması bu şehirden açıldı.",
+   "yer": "Shaowu"
+  },
+  {
+   "kimlik": "m-991505",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1367-12-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Mizhou (Zhucheng) savunucusu Shao Li Xu Da'ya teslim oldu",
+   "d": "Mizhou'nun savunucusu Shao Li, Xu Da'nın ordugâhına gelip şehri bıraktı. Mizhou'nun merkez ilçesi Zhucheng böylece Ming'e geçti.",
+   "yer": "Zhucheng"
+  },
+  {
+   "kimlik": "m-991506",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-01-16",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Dengzhou ve Laizhou Ming'e teslim oldu; Yantai kıyısı el değiştirdi",
+   "d": "Yuan'ın Dengzhou ve Laizhou komutanları ile Fushan ilçesinin yöneticileri harita ve nüfus kayıtlarını Xu Da'ya gönderip teslim oldu. Bugünkü Yantai, Fushan ilçesinin kıyısındadır.",
+   "yer": "Yantai (Chefoo)"
+  },
+  {
+   "kimlik": "m-991507",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-01-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Tang He denizden gelip Fuzhou'yu aldı",
+   "d": "Tang He'nin donanması Ningbo'dan kuzeydoğu rüzgârıyla Min Nehri ağzına indi. Şehirden çıkan Yuan kuvveti bozuldu ve Fuzhou Ming'e geçti. Fuzhou kıyısındaki Matsu adaları da bu geçişle el değiştirdi.",
+   "yer": "Fuzhou"
+  },
+  {
+   "kimlik": "m-991508",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-01-24",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Laiyang Fu Youde'ye teslim oldu",
+   "d": "Fu Youde'nin birliği Shandong yarımadasındaki Laiyang'a varınca savunucu Shijia Bao ordugâha gelip teslim oldu.",
+   "yer": "Laiyang"
+  },
+  {
+   "kimlik": "m-991509",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-02-09",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming ordusu Jianning'i (Jian'ou) aldı",
+   "d": "Hu Tingmei'nin sıkıştırdığı Jianning'de savunucular gece gizlice teslim oldu. Merkez ilçesi bugünkü Jian'ou olan vilayet Ming'e geçti.",
+   "yer": "Jian'ou"
+  },
+  {
+   "kimlik": "m-991510",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-02-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Tingzhou ve Quanzhou'nun şehirleri Ming'e bağlandı",
+   "d": "Tingzhou'nun Yuan komutanı teslim olunca Zeytun (Quanzhou) ve ona bağlı ilçeler de art arda boyun eğdi. Amoy, Kinmen ve Penghu bu vilayetin parçasıydı. Komşu Zhangzhou'nun da bu günlerde geçtiği kabul edilir.",
+   "yer": "Zeytun (Quanzhou)"
+  },
+  {
+   "kimlik": "m-991511",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-09",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming donanması Chaozhou'ya vardı; He Zhen Guangdong'un mühürlerini gönderdi",
+   "d": "Liao Yongzhong'un donanması Chaozhou'ya yanaştı. Guangdong'u elinde tutan Yuan valisi He Zhen, mühürlerini ve bölgenin kayıtlarını buraya yolladı. Chaozhou ile kıyısındaki bugünkü Swatow Ming'e geçti.",
+   "yer": "Chaozhou"
+  },
+  {
+   "kimlik": "m-991512",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "He Zhen teslim oldu, Kanton ve Guangdong Ming'e geçti",
+   "d": "Liao Yongzhong Kanton'un doğusundaki Dongguan'a vardığında Yuan valisi He Zhen memurlarıyla onu karşıladı. Karadan gelen Lu Zhongheng de Yingde ile Lianzhou'yu alıp Kanton'a ulaştı. Delta kıyısındaki Makao da bu dalgada el değiştirdi.",
+   "yer": "Kanton (Guangzhou)"
+  },
+  {
+   "kimlik": "m-991513",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-05-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Junzhou, Xuzhou ve Chenzhou komutanları teslim oldu; Xinzheng Ming'e geçti",
+   "d": "Orta Henan'daki Junzhou, Xuzhou ve Chenzhou'nun Yuan komutanları Xu Da'ya elçi gönderip boyun eğdi. Xinzheng o dönemde Junzhou'ya bağlıydı.",
+   "yer": "Xinzheng"
+  },
+  {
+   "kimlik": "m-991514",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-05-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Wuzhou savaşmadan Ming'e kapılarını açtı",
+   "d": "Liao Yongzhong ile Zhu Liangzu Guangxi sınırındaki Wuzhou'ya vardı. Yuan darugaçisi Baizhu memurlar ve yaşlılarla birlikte orduyu karşıladı.",
+   "yer": "Wuzhou"
+  },
+  {
+   "kimlik": "m-991515",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-06-20",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hainan ve Leizhou'nun Yuan komutanları Ming'e bağlandı",
+   "d": "Yuan'ın güney kıyı ve Hainan komutanı Luo Fu elçi gönderip boyun eğdi, adadaki Chen Qianfu onu izledi. Hainan'da Qiongzhou, Danzhou, Wanzhou ve Yazhou, ana karada Leizhou ile Beihai kıyısı Ming'e geçti.",
+   "yer": "Qiongzhou (Haikou)"
+  },
+  {
+   "kimlik": "m-991516",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-07-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Yang Jing ile Zhu Liangzu Jingjiang'ı (Guilin) aldı",
+   "d": "İki koldan kuşatılan Jingjiang düştü; Yuan valisi Yesür Ni esir alındı, yardımcılarından birçoğu intihar etti. Guangxi'nin merkezi bugünkü Guilin'dir.",
+   "yer": "Guilin"
+  },
+  {
+   "kimlik": "m-991517",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-07-14",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Nanning Ming'e teslim edildi",
+   "d": "Liao Yongzhong yaklaşırken Yuan'ın tarım kolonisi komutanı Song Zhen, şehrin savunucularını yakalayıp Nanning'i Ming'e verdi.",
+   "yer": "Nanning"
+  },
+  {
+   "kimlik": "m-991518",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-08-15",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Kuzey seferi başladı: Ming öncüsü Weihui'yi aldı",
+   "d": "Xu Da'nın ordusu Kaifeng'den kuzeye çıktı. Öncü birlik Weihui'yi alınca Yuan komutanı Long Er Zhangde'ye kaçtı. Qi ilçesi (eski Zhaoge) Weihui'ye bağlıydı.",
+   "yer": "Qi İlçesi (Zhaoge)"
+  },
+  {
+   "kimlik": "m-991519",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-08-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Zhangde (Anyang) Xu Da'ya teslim oldu",
+   "d": "Xu Da Zhangde'ye varınca Long Er yine kaçtı, şehirde kalan yöneticiler ordugâha gelip teslim oldu. Şehir bugünkü Anyang'dır.",
+   "yer": "Anyang"
+  },
+  {
+   "kimlik": "m-991520",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-08-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming ordusu Handan'a girdi",
+   "d": "Dadu'ya yürüyen Xu Da'nın ordusu Cizhou'dan sonra Handan'a ulaştı; ertesi gün Guangping'e geçti.",
+   "yer": "Handan"
+  },
+  {
+   "kimlik": "m-991521",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-11-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Chang Yuchun Baoding'i aldı",
+   "d": "Dadu'nun alınmasından sonra güneybatıya dönen Chang Yuchun Baoding'i aldı ve Li Jie'yi şehrin başına bıraktı.",
+   "yer": "Baoding"
+  },
+  {
+   "kimlik": "m-991522",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-11-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Chang Yuchun Zhending'i (Zhengding) aldı",
+   "d": "Yuan komutanı Sun Keyi dağdaki bir kaleye çekilince Zhending Ming'e geçti. Hebei ovasında Yuan'a bağlı büyük şehir kalmadı.",
+   "yer": "Zhengding"
+  },
+  {
+   "kimlik": "m-991523",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-01-17",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Feng Sheng Pingyang'ı (Linfen) aldı",
+   "d": "Luzhou'dan batıya ilerleyen Feng Sheng, Yishi'yi aldıktan bir gün sonra Pingyang'a hücum edip şehri ele geçirdi. Güney Shanxi Ming denetimine girdi.",
+   "yer": "Pingyang (Linfen)"
+  },
+  {
+   "kimlik": "m-991524",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-03-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Chang Yuchun Datong'a girdi",
+   "d": "Chang Yuchun Datong'a varınca Yuan komutanı Zhu Zhen şehri bırakıp kaçtı. Çin'in kuzey sınırındaki bu büyük garnizon Ming'e geçti.",
+   "yer": "Datong"
+  },
+  {
+   "kimlik": "m-991525",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-04-18",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming ordusu Fengxiang'ı aldı; Li Siqi Lintao'ya kaçtı",
+   "d": "Xi'an'dan batıya dönen Ming ordusu Fengxiang'a yaklaşınca Yuan komutanı Li Siqi Lintao'ya çekildi ve şehir Ming'e geçti.",
+   "yer": "Fengxiang (Baoji)"
+  },
+  {
+   "kimlik": "m-991526",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-05-19",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Lanzhou Ming'e geçti",
+   "d": "Gansu'ya giren Ming kolları Yuan komutanı Li Siqi'yi Lintao'da sıkıştırırken Sarı Irmak geçidindeki Lanzhou da alındı.",
+   "yer": "Lanzhou"
+  },
+  {
+   "kimlik": "m-991527",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-06-08",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming kuvvetleri Pingliang ve Yan'an'ı aldı",
+   "d": "Xu Da Pingliang'a girerken Zhu Ming'in birliği kuzey Shaanxi'deki Yan'an'ı aldı ve şehrin savunmasını üstlendi. Pingliang da aynı gün Ming'e geçti.",
+   "yer": "Yan'an"
+  },
+  {
+   "kimlik": "m-991528",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1370-01-28",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ningxia Ming vilayeti oldu",
+   "d": "Sarı Irmak kıvrımındaki Ningxia (Yinchuan) Ming idaresine girdi ve 1370'te vilayet yapıldı. Aynı yılın nisanında şehirde Ming askeri bulunuyordu. Kesin gün bilinmiyor.",
+   "gun": "1370",
+   "yer": "Yinchuan (Ningxia)"
+  },
+  {
+   "kimlik": "m-991529",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1372-01-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Guizhou muhafızlığı kuruldu; Guiyang Ming düzenine girdi",
+   "d": "Ming sarayı Sichuan'ın alınmasından sonra bugünkü Guiyang'da Guizhou muhafızlığını kurdu. Bir ay sonra Yuan'ın son valisi Zheng Yanwen ile yerel bey Aicui saraya gelip bağlılık bildirdi ve eski görevlerinde bırakıldı.",
+   "yer": "Guiyang"
+  },
+  {
+   "kimlik": "m-991530",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1372-07-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Feng Sheng Gansu koridorunu açtı; Ganzhou (Zhangye) Ming'e geçti",
+   "d": "Feng Sheng'in ordusu Hexi koridorunda Kuzey Yuan birliklerini yenerek ilerledi. Gansu'daki Yuan komutanı Şangdulü teslim oldu ve Ganzhou (Zhangye) Ming'e geçti. Aynı yıl burada bir muhafızlık kuruldu.",
+   "yer": "Zhangye (Ganzhou)"
+  },
+  {
+   "kimlik": "m-991531",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1373-01-24",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Xining Ming muhafızlığı oldu",
+   "d": "Yuan'ın Xining vali yardımcısı Li Nange'nin bağlanmasından sonra Xining askerî muhafızlığa çevrildi ve başına Li Nange geçti. Doğudaki Nianbo (Leidu) kazası da bu düzene girdi.",
+   "gun": "Ocak 1373",
+   "yer": "Xining"
+  },
+  {
+   "kimlik": "m-991532",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1404-02-12",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming, Dunhuang'da Shazhou muhafızlığını kurdu",
+   "d": "Dunhuang yöresinin Moğol beyleri Kunjilai ile Maizhu halklarıyla birlikte Ming'e bağlandı. Yongle sarayı burada Shazhou muhafızlığını kurup ikisini başına geçirdi; idare beylerin elinde kaldı.",
+   "gun": "1404",
+   "yer": "Dunhuang"
+  },
+  {
+   "kimlik": "m-991533",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1358-01-26",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming Yuzhen Chongqing'i Yuan'dan aldı",
+   "d": "Kızıl Sarıklılardan Ming Yuzhen gemileriyle Yangzi'den yukarı çıkıp Chongqing'i baskınla aldı. Kısa sürede bütün Sichuan'a yayıldı ve 1362'de burada Xia hanedanını ilan etti.",
+   "yer": "Çongqing (Chongqing)"
+  },
+  {
+   "kimlik": "m-991534",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1358-03-11",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming Yuzhen'in ordusu Chengdu'yu Yuan'dan aldı",
+   "d": "Yuan valileri Jiading'de toplanıp Chongqing'i geri almaya hazırlanırken Ming Yuzhen'in komutanı Wan Sheng hafif birliklerle Chengdu'yu bastı. Jiading'in de düşmesiyle Sichuan'ın öteki şehirleri boyun eğdi. Kesin gün bilinmiyor. Kuzeydeki Langzhong ve Mianyang da bu dalgada el değiştirdi.",
+   "gun": "1358",
+   "yer": "Çengdu (Chengdu)"
+  },
+  {
+   "kimlik": "m-991535",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-09-14",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Dadu düştü; Shanxi, Shaanxi ve Gansu'daki Yuan komutanları direnmeyi sürdürdü",
+   "d": "Yuan sarayı Dadu'yu bırakıp bozkıra çekildiğinde Çin'in kuzeyi ve batısı hâlâ Yuan komutanlarındaydı. Hebei'de Baoding, Zhengding ve Leshou; Shanxi'de Taiyuan, Pingyao, Pingyang (Linfen) ve Datong direniyordu. Shaanxi'de Xi'an, Xianyang, Feiqiu, Fengxiang, Yan'an ve Hanzhong; Gansu'da Qingyang, Pingliang, Tianshui, Lanzhou, Yinchuan, Xining, Leidu, Zhangye ve Dunhuang Yuan'a bağlı kaldı. Güneybatıda Qujing, Anshun, Zunyi, Zhaotong ve Liangshan da Ming'e boyun eğmemişti.",
+   "yer": "Taiyuan"
+  },
+  {
+   "kimlik": "m-991536",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1369-05-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Xu Da Qinzhou'yu (Tianshui) aldı",
+   "d": "Xu Da'nın öncüleri Gansu'nun kapısı Qinzhou'ya yaklaşınca Yuan komutanı Lü De kaçtı ve peşine düşen süvariler onu yakaladı. Şehir bugünkü Tianshui'dir.",
+   "yer": "Tianshui (Qinzhou)"
+  },
+  {
+   "kimlik": "m-991537",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1370-06-17",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hanzhong savaşmadan Ming'e geçti",
+   "d": "Xu Da'nın iki kolu Qinling geçitlerinden inip Xingyuan'da (Hanzhong) buluştu. Yuan komutanları Liu Sizhong ve Jin Qingxiang orduyu karşılayıp teslim oldu. Sichuan'daki Xia devletinin kuzey kapısı Ming'e geçmişti.",
+   "yer": "Hanzhong"
+  },
+  {
+   "kimlik": "m-991538",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-05-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Fu Youde kuzeyden Sichuan'a girdi, Mianzhou'yu (Mianyang) aldı",
+   "d": "Xia ordusu Yangzi boğazlarını beklerken Fu Youde kuzeydeki dağ yolundan indi. Jiezhou, Wenzhou, Longzhou ve Mianzhou (Mianyang) art arda düştü; Chengdu yolu açıldı.",
+   "gun": "Mayıs 1371",
+   "yer": "Mianyang (Mianzhou)"
+  },
+  {
+   "kimlik": "m-991539",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1371-09-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Xia'nın son kalesi Baoning (Langzhong) düştü",
+   "d": "Chengdu'nun tesliminden sonra Wu Youren Baoning'de direnmeyi sürdürdü. Zhou Dexing şehri alınca Xia devletinden geriye tutunan yer kalmadı ve bütün Sichuan Ming'e geçti.",
+   "yer": "Langzhong (Baoning)"
+  },
+  {
+   "kimlik": "m-991540",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1372-02-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Bozhou (Zunyi) ve Puding (Anshun) beyleri Ming'e bağlandı",
+   "d": "Bozhou'nun beyi Yang Keng Yuan'dan aldığı altın ve gümüş mühürleri Ming sarayına teslim etti. Aynı günlerde Puding'in kadın yöneticisi Shi'er de saraya geldi. İkisi de yerel beylik haklarını korudu; toprakları bugünkü Zunyi ve Anshun'dur.",
+   "yer": "Zunyi (Bozhou)"
+  },
+  {
+   "kimlik": "m-991541",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1382-01-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming, Wumeng ve Jianchang'da vilayet kurdu",
+   "d": "Yunnan seferi sürerken Ming, kuzeydeki Yi beyliklerini de idare düzenine aldı. Wumeng (Zhaotong) ve Jianchang (Liangshan'da Xichang) 1382'nin ilk ayında vilayet yapıldı; yönetim yerel beylerde kaldı.",
+   "gun": "Ocak 1382",
+   "yer": "Kapsama 301 · Zhaotong (27.5°K 103.9°D)"
+  },
+  {
+   "kimlik": "m-991542",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1639-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Sunid ve Abaga boyları Qing'e katıldı",
+   "d": "Çahar hanı Ligdan'dan kaçıp Halha'ya sığınan Sunid ve Abaga beyleri halklarıyla güneye dönüp Hong Taiji'ye bağlandı. Otlakları bugünkü Şilingol bozkırı ile Erenhot çevresidir; Qing ilerleyen yıllarda beylere prenslik unvanı verdi.",
+   "gun": "1639",
+   "yer": "Kapsama 348 · Şilingol bozkırı (44.0°K 116.1°D)"
+  },
+  {
+   "kimlik": "m-991543",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1644-01-06",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Li Zicheng'in birlikleri Yulin, Ningxia ve Qingyang'ı aldı",
+   "d": "Xi'an'ı alan Li Zicheng kuzeye kol gönderdi. Yulin direndikten sonra düştü; ardından Ningxia (Yinchuan) ile Qingyang alındı, Qingyang'daki Ming prensi esir edildi. Çevredeki Pingliang ve Tianshui de bu dalgada Dashun denetimine girdi.",
+   "yer": "Yinchuan (Ningxia)"
+  },
+  {
+   "kimlik": "m-991544",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1644-04-25",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Pekin düşünce güneydeki Ming şehirleri direnişi sürdürdü",
+   "d": "Li Zicheng Pekin'i alıp Ming imparatoru intihar ettiğinde güneyin büyük bölümü hâlâ Ming memurlarındaydı. Kıyıda Haizhou, Qinling'in güneyinde Hanzhong, Sichuan'da Langzhong ve Mianyang; güneybatıda Zunyi, Anshun, Qujing, Zhaotong ve Liangshan Güney Ming'in parçası oldu.",
+   "yer": "Zunyi (Bozhou)"
+  },
+  {
+   "kimlik": "m-991545",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1644-08-02",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Li Zicheng'in birlikleri Hanzhong'u aldı",
+   "d": "Pekin'den çekilip Xi'an'a dönen Li Zicheng güneye bir kol gönderdi. Hanzhong'daki Ming generali Zhao Guangyuan teslim oldu; Langzhong'a yürüyen birlik ise Zhang Xianzhong karşısında geri döndü.",
+   "gun": "1644",
+   "yer": "Hanzhong"
+  },
+  {
+   "kimlik": "m-991546",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1658-06-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Guiyang'a girdi",
+   "d": "Luo Tuo ve Hong Chengchou komutasındaki Qing ordusu doğudan gelip Guiyang'ı aldı. Batıdaki Anshun da bu seferle Güney Ming'in elinden çıktı; Yunnan yolu açıldı.",
+   "yer": "Guiyang"
+  },
+  {
+   "kimlik": "m-991547",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1658-07-02",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Wu Sangui Zunyi'yi aldı",
+   "d": "Chongqing'den güneye inen Wu Sangui, Li Dingguo'nun komutanı Liu Zhengguo'yu Sanpo geçidinde yenip Zunyi'ye girdi.",
+   "yer": "Zunyi (Bozhou)"
+  },
+  {
+   "kimlik": "m-991548",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1658-12-25",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Qujing'i aldı, Yongli imparatoru batıya kaçtı",
+   "d": "Üç koldan ilerleyen Qing ordusu Yunnan'ın doğu kapısı Qujing'e girdi. Kunming'deki Yongli imparatoru haberi alınca başkenti bırakıp batıya çekildi. Kunming bir ay sonra düştü.",
+   "yer": "Qujing"
+  },
+  {
+   "kimlik": "m-991550",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1676-10-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Pucheng ve Jianning'i (Jian'ou) geri aldı",
+   "d": "Zhejiang'dan ilerleyen Qing ordusu Xianxia geçidini savaşmadan aştı. Pucheng'in ardından Jianning (Jian'ou) düştü; iki hafta içinde Geng Jingzhong barış istedi.",
+   "yer": "Pucheng (Fujian)"
+  },
+  {
+   "kimlik": "m-991551",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1677-01-04",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Shaowu Qing'e döndü",
+   "d": "Geng Jishan'ın bıraktığı Shaowu'yu önce Tayvan'daki Zheng kuvvetleri tuttu. Qing komutanı Muhelin saldırınca şehir teslim oldu.",
+   "gun": "Ocak 1677",
+   "yer": "Shaowu"
+  },
+  {
+   "kimlik": "m-991552",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1680-12-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Guiyang'ı geri aldı, Wu Shifan kaçtı",
+   "d": "Zhangtai'nin ordusu Pingyue'yi geçip Guiyang'a girdi. Wu Sangui'nin torunu Wu Shifan gece Yunnan'a kaçtı; Anshun ve komşu vilayetler de Qing'e döndü.",
+   "yer": "Guiyang"
+  },
+  {
+   "kimlik": "m-991553",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1681-03-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Laita'nın ordusu Qujing'e girdi",
+   "d": "Guangxi'den gelen Laita, Huangcaoba'da isyancıları yendikten sonra Qujing'e ulaştı. Kunming'e giden doğu yolu Qing'in eline geçti.",
+   "yer": "Qujing"
+  },
+  {
+   "kimlik": "m-991554",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1681-06-16",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Zunyi Qing'e döndü",
+   "d": "Zhou Bushi Zunyi'yi aldı, Wu Zhou'nun memuru Jin Shijun teslim oldu. Çevredeki Renhuai, Tongzi ve Suiyang da geri alındı.",
+   "yer": "Zunyi (Bozhou)"
+  },
+  {
+   "kimlik": "m-991555",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1681-08-27",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Zhao Liangdong Jianchang'ı (Xichang) geri aldı",
+   "d": "Zhao Liangdong'un komutanı Li Fangshu, Hu Guozhu'yu yenip Liangshan'ın merkezi Jianchang'a (Xichang) girdi. Ordu buradan Yunnan'a yürüdü.",
+   "yer": "Kapsama 301 · Liangshan (Xichang) (27.8°K 102.4°D)"
+  },
+  {
+   "kimlik": "m-991556",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1388-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming, Liaodong'da Fushun ve Kaiyuan garnizonlarını kurdu",
+   "d": "Ming, Liaodong'un iç kesimini asker yerleşimleriyle tuttu. Fushun'da bin kişilik bir garnizon kuruldu, Sanwan muhafızlığı ise Kaiyuan'a taşındı. Beş yıl sonra aralarındaki Tieling muhafızlığı bugünkü yerine geldi.",
+   "gun": "1388",
+   "yer": "Kaiyuan"
+  },
+  {
+   "kimlik": "m-991557",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1393-05-11",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Tieling muhafızlığı bugünkü yerine taşındı",
+   "d": "Ming, daha doğuda kurduğu Tieling muhafızlığını Kaiyuan ile Mukden arasındaki bugünkü yerine aldı. Şehir 1619'a dek Ming'in Jurçen sınırındaki dayanaklarından biri oldu.",
+   "gun": "Mayıs 1393",
+   "yer": "Tieling"
+  },
+  {
+   "kimlik": "m-991558",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1662-02-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Dartsedo (Kangding) beyi Qing'e bağlandı",
+   "d": "Ming'den unvan almış olan Mingzheng beyi, Kangxi'nin ilk yıllarında topraklarıyla Qing'e bağlandı. Merkezi Dartsedo (Kangding), Sichuan ile Tibet arasındaki çay ticaretinin kapısıydı.",
+   "gun": "1662 dolayları",
+   "yer": "Kangding (Dartsedo)"
+  },
+  {
+   "kimlik": "m-991559",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1718-01-31",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Litang beyi Qing'e bağlandı",
+   "d": "Cungarlar Lhasa'yı tutarken Qing ordusu Sichuan'dan batıya ilerledi. Yol üstündeki Litang'ın beyi Jiangbai Qing'e bağlandı ve unvan aldı; iki yıl sonra ordu buradan geçip Lhasa'ya girdi.",
+   "gun": "1718",
+   "yer": "Kapsama 357 · Litang çevresi"
+  },
+  {
+   "kimlik": "m-991560",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1755-06-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Turfan beyi Qing'e teslim oldu",
+   "d": "Qing orduları Cungarya'ya ilerlerken Turfan beyi Manggalik teslim oldu. İli'nin düşmesine dört hafta vardı.",
+   "yer": "Turfan"
+  },
+  {
+   "kimlik": "m-991561",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1755-06-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Amursana İli'nin alındığını bildirdi; Gulca Qing'e geçti",
+   "d": "Dawaçi Tekes yönüne kaçınca Amursana'nın öncülük ettiği Qing ordusu savaşmadan İli'ye girdi. Gulca, Almalık, Manas ve Cungarya havzası Qing'e geçti. Aynı yılın sonbaharında Amursana ayaklanacak, savaş 1757'ye dek sürecekti.",
+   "yer": "Gulca (Yining)"
+  },
+  {
+   "kimlik": "m-991562",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1382-04-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Lan Yu ve Mu Ying Dali'yi aldı",
+   "d": "Kunming'in düşmesinden üç ay sonra Lan Yu ile Mu Ying, Erhai gölü kıyısındaki Dali'ye yürüdü. Bir kol gece Cangshan dağını aşıp savunmanın arkasına indi, Mu Ying nehri atla geçti ve kale düştü; son Duan hükümdarı Duan Shi esir alındı. Kuzeydeki Lijiang da aynı günlerde Ming'e geçti.",
+   "yer": "Dali"
+  },
+  {
+   "kimlik": "m-991563",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1365-02-06",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Shaozhou (Şaoguan) savaşmadan Ming'e geçti",
+   "d": "Chang Yuchun güneye, Nan'an'a inince Nanling dağlarının ötesindeki şehirlere teslim çağrısı gönderdi. Shaozhou'yu (Şaoguan) savunan Zhang Bingyi askerini ve erzağını teslim etti, şehrin başında bırakıldı. Ming'in Guangdong'a açılan kapısı üç yıl önceden ele geçmişti.",
+   "yer": "Şaoguan"
+  },
+  {
+   "kimlik": "m-991564",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1365-02-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hu Shen Pucheng'i aldı",
+   "d": "Fujian'ın Yuan yöneticisi Chen Youding, Ming elindeki Chuzhou'ya saldırdı. Hu Shen onu püskürtüp dağ geçidinin ötesine kadar izledi ve Pucheng'i aldı. Ming, Fujian'ın kuzey kapısına üç yıl önceden yerleşmiş oldu.",
+   "yer": "Pucheng (Fujian)"
+  },
+  {
+   "kimlik": "m-991565",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1368-04-28",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Zhengzhou'nun Yuan komutanı teslim oldu",
+   "d": "Luoyang'ın düşmesinden üç gün sonra Zhengzhou ve Xingyang'ı tutan Yuan komutanı Chu Liang, Xu Da'ya elçi gönderip boyun eğdi. Kaifeng ile Luoyang arasındaki yol bütünüyle Ming'in eline geçti.",
+   "yer": "Zhengzhou"
+  },
+  {
+   "kimlik": "m-991566",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1674-03-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Sichuan Wu Sangui'ye katıldı",
+   "d": "General Wu Zhimao Sichuan'da ayaklandı; vali Luo Sen ile eyalet komutanı Zheng Jiaolin de ona uydu. Çengdu (Chengdu), Çongqing (Chongqing), Yibin, Luzhou, Langzhong, Mianyang ve Liangshan Qing'den koptu. Tarih, haberin Pekin'de kayda geçtiği gündür.",
+   "yer": "Çengdu (Chengdu)"
+  },
+  {
+   "kimlik": "m-991567",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1659-03-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Ming ordusu Dali'de yenildi, Yongli Birmanya sınırına kaçtı",
+   "d": "Kunming'in düşmesinden altı hafta sonra Qing ordusu batı Yunnan'daki Dali'de Ming kuvvetlerini bozdu. Yongli imparatoru ertesi gün Tengyue'ye, oradan Birmanya'ya kaçtı. Lijiang ve Jingdong beyleri batı seferinden sonra Qing'e boyun eğdi; teslim günleri bilinmediği için harita onları bu günde gösterir.",
+   "yer": "Dali"
+  },
+  {
+   "kimlik": "m-992701",
+   "dosya": "data/kronoloji_cok_cezayir.js",
+   "t": "1836-01-13",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "yeni": true,
+   "b": "Mareşal Clausel’in ordusu Tilimsan’a girdi",
+   "d": "Emîr Abdülkādir ve ona bağlı halk şehri bir gün önce boşalttı. Fransızlar iç kaleye bir garnizon bıraktı; şehir ertesi yıl Tâfnâ Antlaşması’yla emîre geri verildi.",
+   "gun": "13 Ocak 1836"
+  },
+  {
+   "kimlik": "m-992702",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1852-04-14",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "yeni": true,
+   "b": "İngiliz kuvvetleri Rangun ve Martaban’ı işgal etti",
+   "d": "Dalhousie’nin Ava sarayına verdiği ültimatomun süresi 1 Nisan’da cevapsız doldu. Birkaç gün sonra İngiliz kuvvetleri iki limanı aldı; Aşağı Birmanya’nın ilhakı 20 Aralık’ta ilan edildi.",
+   "gun": "Nisan 1852",
+   "yer": "Rangun"
   }
  ],
  "kunyeler": [
@@ -16595,11 +19455,34 @@
    ]
   },
   {
+   "kunye": "manipur",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1891-04-27",
+     "t": "1947-08-15",
+     "ust": "ingiltere",
+     "tur": "himaye",
+     "yazi": "İngiltere himayesinde",
+     "kaynak": "The Imperial Gazetteer of India, XVII (Oxford 1908; archive.org nüshası, okundu 1.01.2027), s. 188-189: 1891 savaşından sonra hükümdarı İngilizler tahta çıkardı, devleti siyasî görevli yönetti · bitiş: Hindistan’ın bağımsızlığı (öteki prensliklerle aynı gün, BEYANLI)"
+    }
+   ]
+  },
+  {
    "kunye": "teodoro",
    "alanlar": [
     "ozet"
    ],
    "ozet": "Kırım'ın güneybatı dağlarında Bizans mirasını sürdüren küçük Ortodoks prensliği; Ceneviz limanlarıyla kıyı için çekişti, Mankup kalesi aylarca direndikten sonra Gedik Ahmed Paşa'ya düştü."
+  },
+  {
+   "kunye": "cherokee",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Güneydoğu Kuzey Amerika'nın Appalaş kuşağında, kendi meclisi ve yönetimiyle işleyen siyasî yapı; 1838-39 sürgününden sonra Oklahoma'da (Kızılderili Bölgesi) sürdü. Künyenin bitişi, Oklahoma'nın eyalet oluşudur (1907); 1791 Holston Antlaşması yalnız ABD himayesinin tanınmasıdır."
   },
   {
    "kunye": "agadez-sultanligi",
@@ -16613,6 +19496,22 @@
      "ust": "songhay-imparatorlugu",
      "kaynak": "TDV İslâm Ansiklopedisi «Nijer»: 1515’te Askiya Muhammed eliyle Gao’ya bağlandı · B. M. Barkindo, böl. 17, UNESCO, General History of Africa V (ed. B. A. Ogot, 1992), PDF s. 522 (sahistory.org.za/archive nüshası, okundu 01.01.2027): 1501 ve 1515 seferleri; 1532 dolayında şehre Bornu boyun eğdirdi",
      "ic_not": "GHA V Songay seferlerinin sonucunu belirsiz sayar, TDV bağlandı der (Ç-AFRIKA3-0101-2) · TDV bilgisi m-010574 kaydından alındı"
+    }
+   ]
+  },
+  {
+   "kunye": "meysur-racaligi",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1881-03-25",
+     "t": "1947-08-15",
+     "ust": "ingiltere",
+     "tur": "himaye",
+     "yazi": "İngiltere himayesinde",
+     "kaynak": "The Imperial Gazetteer of India, XVIII (Oxford 1908; archive.org nüshası, okundu 1.01.2027), s. 185: devir belgesi önceki antlaşmaların yerine geçti, askerî yardım yerine vergi sürdü · 1799-1881 arasının bağı bu turda okunmadı (borç)"
     }
    ]
   },
@@ -16692,6 +19591,22 @@
     "ozet"
    ],
    "ozet": "25 Haziran 1903’te ilân edilen İngiliz himayesi; 6 Eylül 1968’de bağımsızlaştı."
+  },
+  {
+   "kunye": "maldivler-sultanligi",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1887-01-01",
+     "t": "1965-07-26",
+     "ust": "ingiltere",
+     "tur": "himaye",
+     "yazi": "İngiltere himayesinde",
+     "kaynak": "TDV «Maldivler» (C. Avcı; m-016352 kaydındaki alıntı): «Maldivler 1887’de İngiltere’nin himayesini resmen kabul etti»; yalnız yıl · bitiş: bağımsızlık, 26 Temmuz 1965 (m-030679)"
+    }
+   ]
   },
   {
    "kunye": "kraliyet-prusyasi",
@@ -16968,6 +19883,22 @@
    ]
   },
   {
+   "kunye": "koch-bihar",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1773-04-05",
+     "t": "1947-08-15",
+     "ust": "ingiltere",
+     "tur": "himaye",
+     "yazi": "İngiltere himayesinde",
+     "kaynak": "The Imperial Gazetteer of India, X (Oxford 1908; archive.org nüshası, okundu 1.01.2027), Cooch Behar State: «bears date April 5, 1773. By the third clause the Raja acknowledged subjection to the East India Company» · bitiş: Hindistan’ın bağımsızlığı (öteki prensliklerle aynı gün, BEYANLI)"
+    }
+   ]
+  },
+  {
    "kunye": "ifat-sultanligi",
    "alanlar": [
     "tabi"
@@ -17123,6 +20054,15 @@
    "kalan": "m-023761"
   },
   {
+   "kimlik": "m-008255",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1336-12-10",
+   "b": "Ashikaga Takauji, Muromachi Şogunluğu'nu kurdu — Nanboku-chō bölünmesi başladı",
+   "kalan": "m-008254"
+  },
+  {
    "kimlik": "m-008382",
    "dal": [
     "BIRLESIK16"
@@ -17148,6 +20088,15 @@
    "t": "1350-01-01",
    "b": "Batı Yerleşimi gizemli biçimde terk edildi (radyokarbon verilerine göre büyük olasılıkla ~1342).",
    "kalan": "m-008572"
+  },
+  {
+   "kimlik": "m-008532",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1356-04-10",
+   "b": "Zhu Yuanzhang Nanjing'i ele geçirdi",
+   "kalan": "m-600003"
   },
   {
    "kimlik": "m-008618",
@@ -17200,7 +20149,8 @@
     "BIRLESIK16"
    ],
    "t": "1395-05-11",
-   "b": "Gian Galeazzo Visconti'nin dük unvanını alması"
+   "b": "Gian Galeazzo Visconti'nin dük unvanını alması",
+   "kalan": "m-008995"
   },
   {
    "kimlik": "m-009016",
@@ -17309,6 +20259,15 @@
    "t": "1423-02-09",
    "b": "II. Mehmed Bey, Antalya'yı kuşatırken top güllesiyle öldü",
    "kalan": "m-009392"
+  },
+  {
+   "kimlik": "m-009429",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1427-01-01",
+   "b": "Ming, Vietnam'dan çekildi — Lê hanedanı kuruldu",
+   "kalan": "m-009437"
   },
   {
    "kimlik": "m-009693",
@@ -17464,6 +20423,24 @@
    "kalan": "m-010762"
   },
   {
+   "kimlik": "m-010836",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1527-03-16",
+   "b": "Bâbür, Khanwa'da Racput ittifakını yendi",
+   "kalan": "m-010837"
+  },
+  {
+   "kimlik": "m-010859",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1529-01-01",
+   "b": "Hızır Reis (Barbaros) Tilimsân'ı zaptedip Zeyyânî emîrini nüfuzuna aldı",
+   "kalan": "m-010862"
+  },
+  {
    "kimlik": "m-011231",
    "dal": [
     "BIRLESIK16"
@@ -17471,6 +20448,15 @@
    "t": "1552-10-02",
    "b": "Kazan'ın düşüşü — Orta İdil'de dokuz asırlık Türk hâkimiyeti bitti",
    "kalan": "m-011230"
+  },
+  {
+   "kimlik": "m-011253",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1554-01-01",
+   "b": "Mirza Îsâ Han Tarhan Sind'de idareyi ele aldı",
+   "kalan": "m-011250"
   },
   {
    "kimlik": "m-011394",
@@ -17527,6 +20513,33 @@
    "kalan": "m-011488"
   },
   {
+   "kimlik": "m-011563",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1573-01-01",
+   "b": "Oda Nobunaga son Ashikaga şogunu Yoshiaki'yi Kyoto'dan sürdü, Muromachi devri kapandı",
+   "kalan": "m-011564"
+  },
+  {
+   "kimlik": "m-011624",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1577-03-20",
+   "b": "Fizan Osmanlı hâkimiyetine girdi",
+   "kalan": "m-011617"
+  },
+  {
+   "kimlik": "m-012002",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1603-03-24",
+   "b": "Tokugawa Ieyasu, Edo'da şogunluğunu kurdu",
+   "kalan": "m-012001"
+  },
+  {
    "kimlik": "m-012140",
    "dal": [
     "BIRLESIK16"
@@ -17534,6 +20547,24 @@
    "t": "1615-01-01",
    "b": "Mevar-Babürlü antlaşması - Amar Singh Cihangir'in üstünlüğünü kabul etti",
    "kalan": "m-012142"
+  },
+  {
+   "kimlik": "m-012337",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1635-01-01",
+   "b": "Sankin-kotai (nöbetleşe Edo ikameti) zorunlu hale geldi — daimyo'lar Edo'ya bağlandı",
+   "kalan": "m-012344"
+  },
+  {
+   "kimlik": "m-012461",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1645-06-08",
+   "b": "Nanjing düştü — Güney Ming direnişi güneye çekildi",
+   "kalan": "m-940634"
   },
   {
    "kimlik": "m-012567",
@@ -17552,6 +20583,24 @@
    "t": "1678-08-10",
    "b": "Nijmegen Barışı — Fransa–Hollanda Savaşı sona erdi",
    "kalan": "m-012780"
+  },
+  {
+   "kimlik": "m-012793",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1679-04-02",
+   "b": "Evrengzîb gayrimüslimlerden cizyeyi yeniden koydu",
+   "kalan": "m-012794"
+  },
+  {
+   "kimlik": "m-012939",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1689-09-06",
+   "b": "Nerçinsk Antlaşması — Rusya ile sınır çizildi",
+   "kalan": "m-012938"
   },
   {
    "kimlik": "m-013044",
@@ -17606,6 +20655,15 @@
    "t": "1757-06-23",
    "b": "Plassey Muharebesi: Bengal Nevabı Siraceddevle, Doğu Hindistan Şirketi'ne yenildi; Bengal (Nadia, Paharpur dahil) Şirket denetimine girdi",
    "kalan": "m-013690"
+  },
+  {
+   "kimlik": "m-013704",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1759-08-23",
+   "b": "Doğu Türkistan (Altışehir) fethi tamamlandı",
+   "kalan": "m-013709"
   },
   {
    "kimlik": "m-013725",
@@ -17716,6 +20774,43 @@
    "kalan": "m-015203"
   },
   {
+   "kimlik": "m-015353",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1842-08-29",
+   "b": "Nanking Antlaşması imzalandı",
+   "kalan": "m-015354"
+  },
+  {
+   "kimlik": "m-015556",
+   "dal": [
+    "HAVVA1850-0101",
+    "ASYA-METIN-0101"
+   ],
+   "t": "1853-12-11",
+   "b": "Nagpur Bhonsle Racası III. Raghuji'nin varissiz ölümüyle Nagpur Devleti (Chanda dahil) İngiliz Doğu Hindistan Şirketi'ne bağlandı",
+   "kalan": "m-015557"
+  },
+  {
+   "kimlik": "m-015607",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1856-03-24",
+   "b": "Thapathali Antlaşması Nepal-Tibet savaşını bitirdi",
+   "kalan": "m-015606"
+  },
+  {
+   "kimlik": "m-015650",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1858-07-29",
+   "b": "ABD ile \"eşitsiz\" Ansei Ticaret Antlaşması imzalandı",
+   "kalan": "m-015649"
+  },
+  {
    "kimlik": "m-015699",
    "dal": [
     "BIRLESIK16"
@@ -17743,6 +20838,33 @@
    "kalan": "m-015857"
   },
   {
+   "kimlik": "m-015892",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1867-11-09",
+   "b": "Şogun Yoshinobu iktidarı imparatora iade etti (Taisei Hōkan)",
+   "kalan": "m-015862"
+  },
+  {
+   "kimlik": "m-015903",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1868-01-03",
+   "b": "Meiji Restorasyonu ilan edildi, şogunluk kaldırıldı",
+   "kalan": "m-015902"
+  },
+  {
+   "kimlik": "m-015967",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1871-01-01",
+   "b": "İli Krizi — Rusya bölgeyi işgal etti",
+   "kalan": "m-015969"
+  },
+  {
    "kimlik": "m-016312",
    "dal": [
     "BIRLESIK16"
@@ -17761,6 +20883,24 @@
    "kalan": "m-028539"
   },
   {
+   "kimlik": "m-016493",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1895-04-17",
+   "b": "Şimonoseki Antlaşması imzalandı",
+   "kalan": "m-016494"
+  },
+  {
+   "kimlik": "m-016496",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1895-04-17",
+   "b": "Şimonoseki Antlaşması imzalandı — Tayvan Japonya'ya geçti",
+   "kalan": "m-016494"
+  },
+  {
    "kimlik": "m-016512",
    "dal": [
     "BIRLESIK16"
@@ -17768,6 +20908,33 @@
    "t": "1896-03-01",
    "b": "Adwa Savaşı yenilgisi",
    "kalan": "m-016514"
+  },
+  {
+   "kimlik": "m-016558",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1898-07-01",
+   "b": "Britanya, Weihaiwei'yi Rusya'nın Port Arthur'da kaldığı süre boyunca kiraladı",
+   "kalan": "m-016559"
+  },
+  {
+   "kimlik": "m-016593",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1900-01-01",
+   "b": "Buganda toprakları, İngilizlerle yapılan 1900 antlaşmasıyla resmen sömürgeleştirildi",
+   "kalan": "m-016595"
+  },
+  {
+   "kimlik": "m-016690",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1905-09-05",
+   "b": "Portsmouth Antlaşması Rus-Japon Savaşı'nı sona erdirdi",
+   "kalan": "m-016689"
   },
   {
    "kimlik": "m-016984",
@@ -17824,6 +20991,15 @@
    "kalan": "m-017587"
   },
   {
+   "kimlik": "m-017763",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1923-10-29",
+   "b": "Nepal, İngiltere ile tam bağımsızlığını tanıyan antlaşmayı müzakere ediyordu",
+   "kalan": "m-017765"
+  },
+  {
    "kimlik": "m-017800",
    "dal": [
     "BIRLESIK16"
@@ -17865,7 +21041,35 @@
     "BIRLESIK16"
    ],
    "t": "1943-11-22",
-   "b": "Lübnan'da cumhurbaşkanı ve başbakan serbest bırakıldı — bağımsızlık fiilen kazanıldı"
+   "b": "Lübnan'da cumhurbaşkanı ve başbakan serbest bırakıldı — bağımsızlık fiilen kazanıldı",
+   "kalan": "m-018299"
+  },
+  {
+   "kimlik": "m-018544",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1947-11-09",
+   "b": "Hindistan Cunagadh'ın idaresini devraldı",
+   "kalan": "m-018543"
+  },
+  {
+   "kimlik": "m-018553",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1948-02-04",
+   "b": "Seylan/Sri Lanka Dambadeniya'yi İngiliz Seylanı'dan devraldı — Dambadeniya",
+   "kalan": "m-018552"
+  },
+  {
+   "kimlik": "m-018613",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1955-01-01",
+   "b": "Bahâvelpûr Pencap eyaletine katıldı, nevvâblık sona erdi",
+   "kalan": "m-018616"
   },
   {
    "kimlik": "m-023532",
@@ -18021,6 +21225,15 @@
    "kalan": "m-038521"
   },
   {
+   "kimlik": "m-023663",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1301-07-11",
+   "b": "Ranthambhor kalesi Alâeddin Halacî'ye teslim oldu; Hammiradeva öldü",
+   "kalan": "m-007892"
+  },
+  {
    "kimlik": "m-023667",
    "dal": [
     "BIRLESIK16"
@@ -18066,6 +21279,15 @@
    "kalan": "m-624005"
   },
   {
+   "kimlik": "m-023745",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1318-01-01",
+   "b": "Son direniş bastırıldı, Devagiri Delhi'ye doğrudan ilhak edildi",
+   "kalan": "m-008053"
+  },
+  {
    "kimlik": "m-023749",
    "dal": [
     "BIRLESIK16"
@@ -18102,6 +21324,15 @@
    "kalan": "m-008087"
   },
   {
+   "kimlik": "m-023757",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1322-01-01",
+   "b": "Okinawa'nın üç bölgesi (Hokuzan, Chuzan, Nanzan) ayrı ayrı krallık ilan etti — Sanzan dönemi başladı",
+   "kalan": "m-008093"
+  },
+  {
    "kimlik": "m-023793",
    "dal": [
     "BIRLESIK16"
@@ -18109,6 +21340,15 @@
    "t": "1329-01-01",
    "b": "Umur Bey İzmir'i ele geçirdi, beyliğin donanma üssü oldu",
    "kalan": "m-008171"
+  },
+  {
+   "kimlik": "m-023817",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1333-07-04",
+   "b": "Kenmu Restorasyonu ile şogunluk yıkıldı, imparator kısa süreliğine doğrudan iktidara döndü",
+   "kalan": "m-008213"
   },
   {
    "kimlik": "m-023825",
@@ -18129,6 +21369,15 @@
    "kalan": "m-008236"
   },
   {
+   "kimlik": "m-023832",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1336-01-01",
+   "b": "Harihara ve Bukka kardeşler, Vijayanagara'yı kurdu",
+   "kalan": "m-008247"
+  },
+  {
    "kimlik": "m-023841",
    "dal": [
     "BIRLESIK16"
@@ -18136,6 +21385,15 @@
    "t": "1337-01-01",
    "b": "Zeyneddin Karaca Bey tarafından kuruldu",
    "kalan": "m-624001"
+  },
+  {
+   "kimlik": "m-023843",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1337-01-01",
+   "b": "Merinîler Tilimsan'ı kısa süreliğine ele geçirdi",
+   "kalan": "m-008264"
   },
   {
    "kimlik": "m-023847",
@@ -18181,6 +21439,15 @@
    "t": "1339-01-01",
    "b": "Kont II. Reinoud, Bavyeralı Ludwig (imparator IV. Ludwig) tarafından dük rütbesine yükseltilir",
    "kalan": "m-008291"
+  },
+  {
+   "kimlik": "m-023863",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1340-01-01",
+   "b": "Delhi Sultanlığı'ndan ayrılarak bağımsız Bengal Sultanlığı kuruldu",
+   "kalan": "m-008296"
   },
   {
    "kimlik": "m-023866",
@@ -18480,6 +21747,15 @@
    "kalan": "m-940502"
   },
   {
+   "kimlik": "m-024209",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1392-01-01",
+   "b": "Yoshimitsu Kuzey ve Güney saraylarını birleştirip yarım yüzyıllık Nanbokuchō ikiliğini bitirdi; tahtta Kuzey Sarayı soyu kaldı.",
+   "kalan": "m-008951"
+  },
+  {
    "kimlik": "m-024212",
    "dal": [
     "BALKAN-DOGU-0101"
@@ -18498,6 +21774,15 @@
    "kalan": "m-008957"
   },
   {
+   "kimlik": "m-024228",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1394-01-01",
+   "b": "Şarkî hanedanı Delhi'den bağımsızlaşıp Jaunpur Sultanlığı'nı kurdu",
+   "kalan": "m-008972"
+  },
+  {
    "kimlik": "m-024235",
    "dal": [
     "BIRLESIK16"
@@ -18512,7 +21797,8 @@
     "BIRLESIK16"
    ],
    "t": "1395-05-11",
-   "b": "Gian Galeazzo Visconti, İmparator Wenceslaus'tan dük unvanını satın aldı"
+   "b": "Gian Galeazzo Visconti, İmparator Wenceslaus'tan dük unvanını satın aldı",
+   "kalan": "m-008995"
   },
   {
    "kimlik": "m-024245",
@@ -18587,6 +21873,15 @@
    "kalan": "m-009057"
   },
   {
+   "kimlik": "m-024287",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1401-01-01",
+   "b": "Yoshimitsu Çin ile haraç-ticaret ilişkisini yeniden başlattı (Ming ile resmî ticaret).",
+   "kalan": "m-009082"
+  },
+  {
    "kimlik": "m-024299",
    "dal": [
     "BIRLESIK16"
@@ -18632,6 +21927,15 @@
    "kalan": "m-009165"
   },
   {
+   "kimlik": "m-024329",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1405-01-01",
+   "b": "Amiral Zheng He'nin büyük deniz seferleri başladı (1433'e dek)",
+   "kalan": "m-009178"
+  },
+  {
    "kimlik": "m-024334",
    "dal": [
     "BIRLESIK16"
@@ -18657,6 +21961,15 @@
    "t": "1409-01-01",
    "b": "Mardin kolu, Karakoyunlu Kara Yûsuf'a teslim oldu",
    "kalan": "m-009217"
+  },
+  {
+   "kimlik": "m-024364",
+   "dal": [
+    "GUNEY-ASYA-0101"
+   ],
+   "t": "1411-01-01",
+   "b": "Ahmed Şah devleti pekiştirdi, Ahmedâbâd başkent oldu",
+   "kalan": "m-009247"
   },
   {
    "kimlik": "m-024368",
@@ -18747,6 +22060,24 @@
    "t": "1416-02-19",
    "b": "İmparator Sigismund, VIII. Amedeo'yu Savoya Dükü ilan etti",
    "kalan": "m-009312"
+  },
+  {
+   "kimlik": "m-024418",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1420-01-01",
+   "b": "Zeynelâbidîn dönemi Keşmir'in kültür bakımından en parlak çağı oldu",
+   "kalan": "m-009348"
+  },
+  {
+   "kimlik": "m-024434",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1425-01-01",
+   "b": "Başkent Gulbarga'dan Bidar'a taşındı",
+   "kalan": "m-009414"
   },
   {
    "kimlik": "m-024452",
@@ -18974,6 +22305,15 @@
    "kalan": "m-009857"
   },
   {
+   "kimlik": "m-024670",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1467-01-01",
+   "b": "Ōnin Savaşı ile merkezi otorite çöktü, Sengoku (Savaşan Beylikler) dönemi başladı",
+   "kalan": "m-009899"
+  },
+  {
    "kimlik": "m-024693",
    "dal": [
     "BIRLESIK16"
@@ -19046,6 +22386,15 @@
    "kalan": "m-010089"
   },
   {
+   "kimlik": "m-024760",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1481-01-01",
+   "b": "Vezir Mahmud Gâvân idam edildi, merkezi otorite çözülmeye başladı",
+   "kalan": "m-010102"
+  },
+  {
    "kimlik": "m-024767",
    "dal": [
     "BIRLESIK16"
@@ -19078,7 +22427,8 @@
     "AFRIKA3-0101"
    ],
    "t": "1494-01-01",
-   "b": "Rozvi (Changamire) hanedanının Butua devletini kurduğu ve eski Torwa topraklarını kendine kattığı dönem başlar; Torwa soyları Mbire'de vali olarak bir ölçüde güç korumuş olabilir."
+   "b": "Rozvi (Changamire) hanedanının Butua devletini kurduğu ve eski Torwa topraklarını kendine kattığı dönem başlar; Torwa soyları Mbire'de vali olarak bir ölçüde güç korumuş olabilir.",
+   "neden": "kalan yok: içerik yanlış (GHA V: Rozvi XVII. yüzyıl sonu); DUZELTME-AFRIKA3-0101.tsv 75"
   },
   {
    "kimlik": "m-024829",
@@ -19097,6 +22447,15 @@
    "t": "1498-01-01",
    "b": "Vasco da Gama'nın gelişiyle Portekiz baskısı başladı",
    "kalan": "m-010295"
+  },
+  {
+   "kimlik": "m-024843",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1498-05-20",
+   "b": "Vasco da Gama Kalikut'a ulaştı, Portekiz rekabeti başladı",
+   "kalan": "m-024842"
   },
   {
    "kimlik": "m-024846",
@@ -19315,6 +22674,15 @@
    "kalan": "m-010827"
   },
   {
+   "kimlik": "m-025079",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1527-01-01",
+   "b": "Sind hâkimi Hüseyin Şah Argun sultanlığa son verdi",
+   "kalan": "m-010828"
+  },
+  {
    "kimlik": "m-025090",
    "dal": [
     "BIRLESIK16"
@@ -19466,6 +22834,15 @@
    "t": "1553-01-01",
    "b": "Lautaro önderliğindeki Araukanlar Valdivia'yı yenip öldürdü",
    "kalan": "m-011237"
+  },
+  {
+   "kimlik": "m-025235",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1553-01-01",
+   "b": "Osmanlı beylerbeyi Salih Reis Tilimsan'ı alarak hanedana son verdi",
+   "kalan": "m-011206"
   },
   {
    "kimlik": "m-025238",
@@ -19635,7 +23012,17 @@
     "BIRLESIK16"
    ],
    "t": "1568-01-01",
-   "b": "Bengal'in Kerrânî sultanı Orissa'yı fethetti, bağımsız krallık sona erdi"
+   "b": "Bengal'in Kerrânî sultanı Orissa'yı fethetti, bağımsız krallık sona erdi",
+   "kalan": "m-011482"
+  },
+  {
+   "kimlik": "m-025314",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1568-10-16",
+   "b": "Nobunaga Kyoto'ya girip Ashikaga Yoshiaki'yi şogun yaptı, birleştirme başladı",
+   "kalan": "m-011495"
   },
   {
    "kimlik": "m-025327",
@@ -19683,6 +23070,24 @@
    "kalan": "m-011571"
   },
   {
+   "kimlik": "m-025352",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1573-08-15",
+   "b": "Oda Nobunaga, son şogun Ashikaga Yoshiaki'yi Kyoto'dan kovdu",
+   "kalan": "m-011564"
+  },
+  {
+   "kimlik": "m-025354",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1574-01-01",
+   "b": "Osmanlı Trablusgarb'ı Fezzan'ı işgal eder; sultanlık Osmanlı'ya bağımlı hale gelir.",
+   "kalan": "m-011617"
+  },
+  {
    "kimlik": "m-025363",
    "dal": [
     "BIRLESIK16"
@@ -19708,6 +23113,15 @@
    "t": "1579-01-01",
    "b": "Osmanlı tarafından tamamen ilhak edildi",
    "kalan": "m-970154"
+  },
+  {
+   "kimlik": "m-025392",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1582-06-21",
+   "b": "Honnō-ji olayında Nobunaga öldürüldü, mirası Hideyoshi'ye geçti",
+   "kalan": "m-011723"
   },
   {
    "kimlik": "m-025413",
@@ -19764,6 +23178,24 @@
    "kalan": "m-025442"
   },
   {
+   "kimlik": "m-025458",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1600-10-21",
+   "b": "Sekigahara Savaşı'nda Tokugawa Ieyasu üstünlüğü ele geçirdi",
+   "kalan": "m-011962"
+  },
+  {
+   "kimlik": "m-025459",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1601-01-01",
+   "b": "Bâbürlüler Asîrgarh'ı alarak sultanlığa son verdi, Handeş Bâbürlü eyaleti oldu",
+   "kalan": "m-011964"
+  },
+  {
    "kimlik": "m-025482",
    "dal": [
     "BIRLESIK16"
@@ -19771,6 +23203,15 @@
    "t": "1607-01-01",
    "b": "Jamestown kuruldu, ilk kalıcı İngiliz yerleşimi.",
    "kalan": "m-012061"
+  },
+  {
+   "kimlik": "m-025496",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1609-05-04",
+   "b": "Japon Satsuma Hanı adayı işgal edip haraca bağladı (Çin'e bağlılık da sürdü)",
+   "kalan": "m-012078"
   },
   {
    "kimlik": "m-025517",
@@ -19809,6 +23250,15 @@
    "kalan": "m-012294"
   },
   {
+   "kimlik": "m-025625",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1636-05-15",
+   "b": "Hong Taiji, hanedan adını \"Qing\" olarak ilan etti",
+   "kalan": "m-012357"
+  },
+  {
    "kimlik": "m-025631",
    "dal": [
     "BIRLESIK16"
@@ -19818,6 +23268,15 @@
    "kalan": "m-025633"
   },
   {
+   "kimlik": "m-025638",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1639-08-04",
+   "b": "\"Sakoku\" politikasıyla ülke neredeyse tamamen dışa kapatıldı",
+   "kalan": "m-012395"
+  },
+  {
    "kimlik": "m-025644",
    "dal": [
     "BIRLESIK16"
@@ -19825,6 +23284,33 @@
    "t": "1640-03-13",
    "b": "Hollandalılar Galle Kalesi'ni Portekiz'den aldı",
    "kalan": "m-025643"
+  },
+  {
+   "kimlik": "m-025669",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1642-08-26",
+   "b": "Hollandalılar San Salvador Kalesi'ni aldı; İspanyol Formosası sona erdi.",
+   "kalan": "m-012425"
+  },
+  {
+   "kimlik": "m-025679",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1644-04-25",
+   "b": "Li Zicheng'in köylü ordusu Pekin'i aldı, son imparator intihar etti (Güney Ming 1662'ye dek direndi)",
+   "kalan": "m-012451"
+  },
+  {
+   "kimlik": "m-025680",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1644-06-06",
+   "b": "Pekin'i alarak Çin'e hâkim oldu",
+   "kalan": "m-012453"
   },
   {
    "kimlik": "m-025689",
@@ -19899,6 +23385,24 @@
    "kalan": "m-012600"
   },
   {
+   "kimlik": "m-025788",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1662-01-01",
+   "b": "Yongli teslim alınıp idam edildi, Ming direnişi anakarada bitti",
+   "kalan": "m-012639"
+  },
+  {
+   "kimlik": "m-025789",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1662-02-01",
+   "b": "Hollandalılar Zeelandia Kalesi'ni teslim etti, ada krallığın merkezi oldu",
+   "kalan": "m-012645"
+  },
+  {
    "kimlik": "m-025823",
    "dal": [
     "BIRLESIK16"
@@ -19917,6 +23421,15 @@
    "kalan": "m-025836"
   },
   {
+   "kimlik": "m-025847",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1673-12-28",
+   "b": "Wu Sangui, Qing'e karşı ayaklanmasını ilan etti",
+   "kalan": "m-012756"
+  },
+  {
    "kimlik": "m-025883",
    "dal": [
     "BIRLESIK16"
@@ -19924,6 +23437,24 @@
    "t": "1681-01-01",
    "b": "Tibet-Ladakh-Moğol savaşı başladı, krallık Bâbürlü yardımıyla ayakta kaldı",
    "kalan": "m-012791"
+  },
+  {
+   "kimlik": "m-025885",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1681-12-07",
+   "b": "Qing orduları son direnişi kırdı, isyan tamamen bastırıldı",
+   "kalan": "m-012813"
+  },
+  {
+   "kimlik": "m-025897",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1683-10-19",
+   "b": "Penghu yenilgisinin ardından krallık Qing'e teslim oldu",
+   "kalan": "m-012826"
   },
   {
    "kimlik": "m-025900",
@@ -19971,12 +23502,22 @@
    "kalan": "m-012963"
   },
   {
+   "kimlik": "m-025928",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1691-05-30",
+   "b": "Kangxi Dolon Nor'da Halha yedi hoşununu Qing'in 49 bayrağıyla aynı düzene aldı: han, vang, beyle, taiji unvanları ve zasaklar verildi; Tüşetü Han ve Çeçen Han unvanları korundu",
+   "kalan": "m-012970"
+  },
+  {
    "kimlik": "m-025936",
    "dal": [
     "AFRIKA2-0101"
    ],
    "t": "1693-01-01",
-   "b": "Akwamu askerleri Christiansborg (Osu) kalesini ele gecirdi; Danimarkalilar odemeyle geri aldi."
+   "b": "Akwamu askerleri Christiansborg (Osu) kalesini ele gecirdi; Danimarkalilar odemeyle geri aldi.",
+   "neden": "kalan yok: yalnız Vikipedi; yayından çekildi, metni borçta (B-AFRIKA2-0101-06); DUZELTME-AFRIKA2-0101.tsv 660"
   },
   {
    "kimlik": "m-025941",
@@ -20051,6 +23592,24 @@
    "kalan": "m-013246"
   },
   {
+   "kimlik": "m-026059",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1717-01-01",
+   "b": "Murşid Kulı Han, Babür'den fiilen özerk valiliğini kurdu",
+   "kalan": "m-013263"
+  },
+  {
+   "kimlik": "m-026065",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1717-10-01",
+   "b": "Kral Pamheiba (Garibaniwaz), Vaişnavist Hinduizm'e resmen geçip bunu krallığın resmî dini ilan etti; yerli Meitei inanç geleneklerine (Sanamahizm) karşı saray içi dirençle karşılaştı",
+   "kalan": "m-013264"
+  },
+  {
    "kimlik": "m-026080",
    "dal": [
     "BIRLESIK16"
@@ -20103,6 +23662,15 @@
    "t": "1731-01-01",
    "b": "Damagaram sultanlığı kuruldu",
    "kalan": "m-026157"
+  },
+  {
+   "kimlik": "m-026138",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1731-01-01",
+   "b": "Varna Antlaşması: Kolhapur Racası Sambhaji ile Satara Şahu'su iki ayrı Bhonsle merkezini resmîleştirdi.",
+   "kalan": "m-013427"
   },
   {
    "kimlik": "m-026153",
@@ -20213,6 +23781,15 @@
    "kalan": "m-013723"
   },
   {
+   "kimlik": "m-026291",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1761-01-01",
+   "b": "Haydar Ali, Vodeyar racasından fiilî iktidarı ele geçirdi",
+   "kalan": "m-013722"
+  },
+  {
    "kimlik": "m-026295",
    "dal": [
     "BIRLESIK16"
@@ -20267,6 +23844,15 @@
    "kalan": "m-013799"
   },
   {
+   "kimlik": "m-026357",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1768-09-25",
+   "b": "Prithvi Narayan Shah, Kathmandu'yu alıp Nepal Krallığı'nın kuruluşunu resmen ilân etti; başkentini Gorkha'dan Kathmandu'ya taşıdı",
+   "kalan": "m-013799"
+  },
+  {
    "kimlik": "m-026363",
    "dal": [
     "BIRLESIK16"
@@ -20303,6 +23889,24 @@
    "kalan": "m-026408"
   },
   {
+   "kimlik": "m-026456",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1782-05-17",
+   "b": "Salbai Antlaşması ile Birinci Anglo-Maratha Savaşı bitti; Mahadji Sindiya antlaşmanın karşılıklı garantörü oldu.",
+   "kalan": "m-014008"
+  },
+  {
+   "kimlik": "m-026459",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1782-12-07",
+   "b": "Haydar Ali öldü, yerine oğlu Tipu Sultan geçti",
+   "kalan": "m-014013"
+  },
+  {
    "kimlik": "m-026462",
    "dal": [
     "BIRLESIK16"
@@ -20319,6 +23923,15 @@
    "t": "1785-01-01",
    "b": "Kara Mahmud Paşa'nın kuvvetleri Karadağ topraklarına saldırdı; Avusturya ona Arnavutluk hükümdarlığını tanımayı önerdi.",
    "kalan": "m-014046"
+  },
+  {
+   "kimlik": "m-026499",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1786-03-01",
+   "b": "Tipu Sultan, Osmanlı Sultanı I. Abdülhamid'e elçi göndererek ittifak aradı",
+   "kalan": "m-014051"
   },
   {
    "kimlik": "m-026547",
@@ -20362,7 +23975,8 @@
     "BIRLESIK16"
    ],
    "t": "1796-01-01",
-   "b": "Kara Mahmud Paşa Karadağ'dan toprak koparma girişiminde yenilip öldürüldü; kardeşi İbrahim Paşa Bâbıâli ile işbirliği yaptı."
+   "b": "Kara Mahmud Paşa Karadağ'dan toprak koparma girişiminde yenilip öldürüldü; kardeşi İbrahim Paşa Bâbıâli ile işbirliği yaptı.",
+   "kalan": "m-014250"
   },
   {
    "kimlik": "m-026610",
@@ -20518,6 +24132,15 @@
    "kalan": "m-014772"
   },
   {
+   "kimlik": "m-027036",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1816-03-04",
+   "b": "Sugauli Antlaşması ile İngilizlere toprak verildi, sınırlar bugünkü hâline yaklaştı",
+   "kalan": "m-014797"
+  },
+  {
    "kimlik": "m-027040",
    "dal": [
     "BIRLESIK16"
@@ -20561,6 +24184,15 @@
    "t": "1818-09-09",
    "b": "İbrâhim Paşa'nın kuşatmasıyla Dir'iye düştü, devlet sona erdi",
    "kalan": "m-014828"
+  },
+  {
+   "kimlik": "m-027085",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1819-01-01",
+   "b": "Birmanya işgali 'Yedi Yıllık Yıkım' diye anılan dönemi başlattı",
+   "kalan": "m-014835"
   },
   {
    "kimlik": "m-027099",
@@ -20662,6 +24294,24 @@
    "kalan": "m-015117"
   },
   {
+   "kimlik": "m-027276",
+   "dal": [
+    "GUNEY-ASYA-0101"
+   ],
+   "t": "1831-10-19",
+   "b": "Kötü yönetim gerekçesiyle İngilizler Mysore'yi doğrudan yönetime alıp Mysore Komisyonu'nu kurdu.",
+   "kalan": "m-015109"
+  },
+  {
+   "kimlik": "m-027278",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1832-01-01",
+   "b": "Fransız kuvvetleri Bône (Annaba) limanını ele geçirdi; Ali bin Aïssa şehri savunmadan tahliye etti, Beylik kuzey sahil şeridinin bir bölümünü kaybetti.",
+   "kalan": "m-015135"
+  },
+  {
    "kimlik": "m-027291",
    "dal": [
     "BIRLESIK16"
@@ -20669,6 +24319,24 @@
    "t": "1832-05-27",
    "b": "İbrahim Paşa Akka'yı aldı (Suriye seferi, Kasım 1831'de başlamıştı).",
    "kalan": "m-015138"
+  },
+  {
+   "kimlik": "m-027297",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1832-11-22",
+   "b": "Batı Cezayir kabileleri tarafından emîrü'l-mü'minîn ilan edildi",
+   "kalan": "m-039015"
+  },
+  {
+   "kimlik": "m-027308",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1833-07-17",
+   "b": "Abdülkādir, kale dışında Tlemsen'i ele geçirdi.",
+   "kalan": "m-015160"
   },
   {
    "kimlik": "m-027314",
@@ -20698,6 +24366,15 @@
    "kalan": "m-015203"
   },
   {
+   "kimlik": "m-027358",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1837-05-30",
+   "b": "Tafna Antlaşması ile Fransa iç bölgedeki hâkimiyetini tanıdı",
+   "kalan": "m-015236"
+  },
+  {
    "kimlik": "m-027386",
    "dal": [
     "BIRLESIK16"
@@ -20707,6 +24384,15 @@
    "kalan": "m-015272"
   },
   {
+   "kimlik": "m-027394",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1839-06-27",
+   "b": "Rançit Singh öldü, ardından taht kavgaları başladı",
+   "kalan": "m-015286"
+  },
+  {
    "kimlik": "m-027442",
    "dal": [
     "BIRLESIK16"
@@ -20714,6 +24400,24 @@
    "t": "1843-01-01",
    "b": "Cebel-i Lübnan iki kaymakamlığa bölündü: kuzeyde Mârûnî (Haydar Ebü'l-Lâm), güneyde Dürzî (Ahmed Arslan) kaymakam atandı.",
    "kalan": "m-949903"
+  },
+  {
+   "kimlik": "m-027448",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1843-02-17",
+   "b": "Miyânî Savaşı'nda İngilizlere yenilen Talpurlar Sind'i kaybetti",
+   "kalan": "m-015361"
+  },
+  {
+   "kimlik": "m-027453",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1843-05-16",
+   "b": "Smala'nın (gezici başkent) baskınla ele geçirilmesi üzerine Fas'a sığınmak zorunda kaldı",
+   "kalan": "m-027454"
   },
   {
    "kimlik": "m-027457",
@@ -20741,6 +24445,15 @@
    "t": "1846-03-09",
    "b": "Birinci Anglo-Sih Savaşı sonunda Lahor Antlaşması ile toprak kaybetti",
    "kalan": "m-015403"
+  },
+  {
+   "kimlik": "m-027487",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1846-09-15",
+   "b": "Kot katliamıyla Rana ailesi fiilî iktidarı ele geçirdi, krallar sembolik kaldı",
+   "kalan": "m-015410"
   },
   {
    "kimlik": "m-027498",
@@ -20806,6 +24519,42 @@
    "kalan": "m-027565"
   },
   {
+   "kimlik": "m-027605",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1852-12-20",
+   "b": "İkinci Anglo-Burma Savaşı'nda Pegu (Alt Burma) Britanya'ya ilhak edildi.",
+   "kalan": "m-015538"
+  },
+  {
+   "kimlik": "m-027611",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1853-01-01",
+   "b": "Saîd b. Tahnûn İngiliz gözetiminde emirlikler arası barış antlaşmasını imzaladı",
+   "kalan": "m-027614"
+  },
+  {
+   "kimlik": "m-027615",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1853-07-08",
+   "b": "Komodor Perry'nin ABD filosu Japonya'yı dışa açılmaya zorladı",
+   "kalan": "m-015548"
+  },
+  {
+   "kimlik": "m-027618",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1853-12-11",
+   "b": "III. Raghuji varissiz öldü; 'ölüm ilkesi' uyarınca Nagpur İngiliz Hindistanı'na katıldı.",
+   "kalan": "m-015557"
+  },
+  {
    "kimlik": "m-027629",
    "dal": [
     "AFRIKA2-0101"
@@ -20831,6 +24580,15 @@
    "t": "1856-01-01",
    "b": "Seyyid Saîd b. Sultân'ın ölümüyle ülke, Zengibar'da kalan oğlu Mâcid ile Maskat'ta kalan oğlu Süveynî arasında paylaştırıldı",
    "kalan": "m-015601"
+  },
+  {
+   "kimlik": "m-027669",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1857-09-21",
+   "b": "1857 Büyük Ayaklanması bastırılırken son imparator II. Bahadır Şah İngilizlere teslim oldu; Delhi'de Bâbürlü hükümdarlığı sona erdi",
+   "kalan": "m-015632"
   },
   {
    "kimlik": "m-027711",
@@ -20869,6 +24627,15 @@
    "kalan": "m-015733"
   },
   {
+   "kimlik": "m-027749",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1861-04-12",
+   "b": "Fort Sumter bombardımanı başladı; iç savaş başladı.",
+   "kalan": "m-015738"
+  },
+  {
    "kimlik": "m-027763",
    "dal": [
     "BIRLESIK16"
@@ -20876,6 +24643,69 @@
    "t": "1862-01-01",
    "b": "İngiltere, Fransa ve Almanya'nın kararıyla Zengibar ve Umman birbirinden bağımsız iki ayrı devlet olarak tanındı",
    "kalan": "m-015754"
+  },
+  {
+   "kimlik": "m-027845",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1866-04-11",
+   "b": "Moshoeshoe erzak tükenmesi üzerine Thaba Bosiu Barışı'nı kabul etmek zorunda kaldı",
+   "kalan": "m-027844"
+  },
+  {
+   "kimlik": "m-027917",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1868-03-12",
+   "b": "Moshoeshoe'nin talebiyle Basutoland İngiliz himayesine alındı; bugünkü sınırlar belirlendi.",
+   "kalan": "m-027918"
+  },
+  {
+   "kimlik": "m-027956",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1870-05-12",
+   "b": "Manitoba Yasası kraliyet onayını aldı; Red River Direnişi'nin pazarlığıyla Manitoba eyaleti kuruldu (devir 15 Temmuz'da yürürlüğe girdi).",
+   "kalan": "m-015949"
+  },
+  {
+   "kimlik": "m-027957",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1870-07-15",
+   "b": "Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi",
+   "kalan": "m-015952"
+  },
+  {
+   "kimlik": "m-027959",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1870-07-15",
+   "b": "Devir yürürlüğe girdi; Rupert Toprakları Kanada'ya geçti (300.000 sterlin).",
+   "kalan": "m-015952"
+  },
+  {
+   "kimlik": "m-027964",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1871-01-01",
+   "b": "Redif Paşa'nın seferiyle Osmanlı doğrudan idareyi yeniden kurdu, emirlik bir mutasarrıflığa dönüştü",
+   "kalan": "m-015965"
+  },
+  {
+   "kimlik": "m-028103",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1878-07-13",
+   "b": "Berlin Kongresi'nde bağımsızlığı tanındı",
+   "kalan": "m-016166"
   },
   {
    "kimlik": "m-028111",
@@ -20887,6 +24717,15 @@
    "kalan": "m-016177"
   },
   {
+   "kimlik": "m-028124",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1879-03-27",
+   "b": "Japonya krallığı resmen ilga edip Okinawa vilayetini kurdu",
+   "kalan": "m-016182"
+  },
+  {
    "kimlik": "m-028146",
    "dal": [
     "BIRLESIK16"
@@ -20896,6 +24735,33 @@
    "kalan": "m-943339"
   },
   {
+   "kimlik": "m-028158",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1881-03-25",
+   "b": "Elli yıllık doğrudan İngiliz yönetiminin ardından iç yönetim, resmî bir durbar töreniyle Wodeyar hanedanına (Chamarajendra Wodeyar X) iade edildi.",
+   "kalan": "m-028159"
+  },
+  {
+   "kimlik": "m-028207",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1884-01-01",
+   "b": "Sömürge çağının başında Lunda'nın merkez bölgesi Portekiz Angolası, Kongo Serbest Devleti ve İngiliz Kuzeybatı Rodezyası arasında paylaşılır.",
+   "kalan": "m-016284"
+  },
+  {
+   "kimlik": "m-028227",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1884-10-18",
+   "b": "Mutesa I'in Ekim 1884'teki ölümünün ardından oğlu Mwanga II Kabaka oldu.",
+   "kalan": "m-016289"
+  },
+  {
    "kimlik": "m-028245",
    "dal": [
     "AFRIKA3-0101"
@@ -20903,6 +24769,33 @@
    "t": "1885-06-01",
    "b": "Oil Rivers Protektorası ilan edildi",
    "kalan": "m-028226"
+  },
+  {
+   "kimlik": "m-028249",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1885-09-18",
+   "b": "Filibe darbesiyle Bulgaristan Prensliği'ne katıldığını ilan etti (Osmanlı fiilen müdahale etmedi)",
+   "kalan": "m-016335"
+  },
+  {
+   "kimlik": "m-028287",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1887-12-16",
+   "b": "Maldivler İngiliz himayesine girdi.",
+   "kalan": "m-016352"
+  },
+  {
+   "kimlik": "m-028301",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1888-08-02",
+   "b": "Hristiyan, Müslüman ve isyancı Baganda koalisyonu Mwanga II'yi devirdi; yerine Kiweewa geçti, ardından Müslümanların desteğiyle Kalema Kabaka yapıldı.",
+   "kalan": "m-016370"
   },
   {
    "kimlik": "m-028314",
@@ -20932,6 +24825,42 @@
    "kalan": "m-028365"
   },
   {
+   "kimlik": "m-028378",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1891-08-13",
+   "b": "Anglo-Manipûr Savaşı'nın ardından Senapati Tikendrajit Singh ve Thangal General İmphal'da halka açık şekilde asıldı; bugün Manipûr'da Vatanseverler Günü olarak anılır",
+   "kalan": "m-016440"
+  },
+  {
+   "kimlik": "m-028386",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1892-01-01",
+   "b": "İngiltere Ebûzabî ve öteki şeyhlikleri kendi himayesi altında ilân etti",
+   "kalan": "m-028384"
+  },
+  {
+   "kimlik": "m-028466",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1895-05-23",
+   "b": "Shimonoseki'ye tepki olarak Formosa Cumhuriyeti ilân edildi.",
+   "kalan": "m-016497"
+  },
+  {
+   "kimlik": "m-028478",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1895-10-21",
+   "b": "Tainan düştü; Cumhuriyet sona erdi.",
+   "kalan": "m-016501"
+  },
+  {
    "kimlik": "m-028486",
    "dal": [
     "AFRIKA2-0101"
@@ -20948,6 +24877,24 @@
    "t": "1897-01-01",
    "b": "II. Menelik'in seferleriyle Habeşistan'a katıldı",
    "kalan": "m-016534"
+  },
+  {
+   "kimlik": "m-028516",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1897-01-01",
+   "b": "Kabaka Mwanga tahttan indirilip yerine bebek Daudi Chwa geçirildi.",
+   "kalan": "m-028529"
+  },
+  {
+   "kimlik": "m-028555",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1898-07-01",
+   "b": "Weihaiwei Kira Sözleşmesi imzalandı: Liugong Adası, körfez adaları ve kıyıda on millik şerit Britanya'ya kiralandı.",
+   "kalan": "m-016559"
   },
   {
    "kimlik": "m-028577",
@@ -20974,7 +24921,7 @@
    ],
    "t": "1900-01-01",
    "b": "1900 Buganda Antlaşması ile Buganda resmen İngiliz himayesine girdi.",
-   "kalan": "m-028615"
+   "kalan": "m-016595"
   },
   {
    "kimlik": "m-028614",
@@ -20983,7 +24930,43 @@
    ],
    "t": "1900-03-10",
    "b": "Buganda Anlaşması: Johnston ve Buganda ileri gelenleri; Kabaka tanındı, Lukiiko'ya yasal statü verildi.",
-   "kalan": "m-028615"
+   "kalan": "m-016595"
+  },
+  {
+   "kimlik": "m-028615",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1900-03-10",
+   "b": "Harry Johnston'ın yürüttüğü Buganda Antlaşması imzalandı; Kabaka sadakat şartıyla tanındı, Lukiiko'ya yasal statü verildi, toprak ve vergi düzeni kuruldu.",
+   "kalan": "m-016595"
+  },
+  {
+   "kimlik": "m-028632",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1901-01-01",
+   "b": "Adamava Emirliği, Fulani İmparatorluğu'nun en doğu emirliği olarak 1901'de Britanya Kuzey Nijerya'sı ile Alman Kamerun'u arasında ikiye bölündü; I.Dünya Savaşı sonrası Kamerun kesiminin bir kısmı Fransız yönetimine geçti.",
+   "kalan": "m-016612"
+  },
+  {
+   "kimlik": "m-028639",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1901-09-02",
+   "b": "Alman-İngiliz paylaşımıyla bölündü",
+   "kalan": "m-016612"
+  },
+  {
+   "kimlik": "m-028640",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1901-09-02",
+   "b": "Zübeyr İngilizleri Yola'dan çıkarmaya kalkışınca İngiliz birlikleri Yola'yı ele geçirir, lamido kaçar; ardından Bobbo Ahmadu İngiliz himayesinde lamido atanır.",
+   "kalan": "m-016612"
   },
   {
    "kimlik": "m-028649",
@@ -21004,6 +24987,15 @@
    "kalan": "m-028711"
   },
   {
+   "kimlik": "m-028788",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1910-08-29",
+   "b": "Japonya Kore'yi resmen ilhak etti",
+   "kalan": "m-016778"
+  },
+  {
    "kimlik": "m-028808",
    "dal": [
     "BIRLESIK16"
@@ -21011,6 +25003,15 @@
    "t": "1911-10-09",
    "b": "Da'an Antlaşması — imamlığa geniş özerklik tanındı",
    "kalan": "m-016810"
+  },
+  {
+   "kimlik": "m-028809",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1911-10-10",
+   "b": "Wuchang ayaklanması: Qing hanedanına karşı devrim başladı",
+   "kalan": "m-016809"
   },
   {
    "kimlik": "m-028836",
@@ -21029,6 +25030,15 @@
    "t": "1915-05-23",
    "b": "İtilaf Devletleri safında I. Dünya Savaşı'na girdi",
    "kalan": "m-017062"
+  },
+  {
+   "kimlik": "m-028917",
+   "dal": [
+    "DOGU-ASYA-0101"
+   ],
+   "t": "1916-06-06",
+   "b": "Yuan Shikai'nin ölümü: savaş ağaları dönemi başladı",
+   "kalan": "m-017134"
   },
   {
    "kimlik": "m-029004",
@@ -21148,6 +25158,15 @@
    "kalan": "m-029384"
   },
   {
+   "kimlik": "m-029392",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1924-11-26",
+   "b": "Moğolistan Halk Cumhuriyeti ilan edildi, monarşi resmen kaldırıldı",
+   "kalan": "m-348004"
+  },
+  {
    "kimlik": "m-029403",
    "dal": [
     "BIRLESIK16"
@@ -21175,6 +25194,15 @@
    "kalan": "m-017869"
   },
   {
+   "kimlik": "m-029456",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1932-03-09",
+   "b": "Puyi Mançukuo devlet başkanı yapıldı",
+   "kalan": "m-940637"
+  },
+  {
    "kimlik": "m-029461",
    "dal": [
     "BIRLESIK16"
@@ -21182,6 +25210,15 @@
    "t": "1932-09-18",
    "b": "Hicaz ve Necid krallıklarının birleştirilip Suûdî Arabistan Krallığı adının alınmasına ilişkin kararname çıktı (resmî ilan 23 Eylül 1932).",
    "kalan": "m-017882"
+  },
+  {
+   "kimlik": "m-029491",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1934-10-10",
+   "b": "ÇKP Ruijin ve Jiangxi Sovyeti'ni terk etmeye karar verdi; Uzun Yürüyüş başladı.",
+   "kalan": "m-017934"
   },
   {
    "kimlik": "m-029530",
@@ -21227,6 +25264,15 @@
    "t": "1940-05-28",
    "b": "Alman işgali karşısında teslim oldu",
    "kalan": "m-018105"
+  },
+  {
+   "kimlik": "m-029648",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1940-11-30",
+   "b": "Japonya Nanjing hükûmetini tanıdı; Japonya-Mançukuo-Çin ortak bildirisiyle resmî ilişkiler kuruldu (Temel İlişkiler Antlaşması).",
+   "kalan": "m-018143"
   },
   {
    "kimlik": "m-029717",
@@ -21283,6 +25329,15 @@
    "kalan": "m-018435"
   },
   {
+   "kimlik": "m-029775",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1945-04-01",
+   "b": "ABD kuvvetleri Okinawa'ya çıktı; Okinawa Muharebesi başladı, askerî idare kuruldu.",
+   "kalan": "m-018438"
+  },
+  {
    "kimlik": "m-029781",
    "dal": [
     "BIRLESIK16"
@@ -21299,6 +25354,33 @@
    "t": "1945-05-29",
    "b": "Fransız kuvvetleri Şam'ı bombaladı (Levant krizi); İngiliz müdahalesi ve ateşkesle Fransa'nın konumu çöktü.",
    "kalan": "m-018470"
+  },
+  {
+   "kimlik": "m-029805",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1945-08-17",
+   "b": "Mançukuo'nun dağılması (解体) 17 Ağustos'ta ilan edildi; Mançukuo fiilen sona erdi.",
+   "kalan": "m-018489"
+  },
+  {
+   "kimlik": "m-029814",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1945-09-02",
+   "b": "Japon İmparatorluğu Tokyo Körfezi'nde teslim belgesini imzaladı, Müttefik işgali başladı.",
+   "kalan": "m-018497"
+  },
+  {
+   "kimlik": "m-029817",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1945-09-09",
+   "b": "Japon Kore Genel Valisi Abe Nobuyuki Seul'de Tümgeneral Hodge'a teslim belgesini imzaladı; ABD XXIV Kolordusu 38. paralelin güneyinde askerî idareyi devraldı.",
+   "kalan": "m-018499"
   },
   {
    "kimlik": "m-029872",
@@ -21337,6 +25419,51 @@
    "kalan": "m-039295"
   },
   {
+   "kimlik": "m-029943",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1947-05-03",
+   "b": "1946 Anayasası yürürlüğe girdi; imparator devletin ve halkın birliğinin simgesi oldu, egemenlik halka geçti ve savaştan feragat eden 9. madde başladı.",
+   "kalan": "m-018529"
+  },
+  {
+   "kimlik": "m-029961",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1947-10-26",
+   "b": "Caşmir Maharajası Hari Singh Hindistan'a katılım belgesini imzaladı (Mountbatten 27 Ekim'de kabul etti).",
+   "kalan": "m-018541"
+  },
+  {
+   "kimlik": "m-029986",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1948-02-04",
+   "b": "Seylan bağımsız dominyon oldu; D. S. Senanayake ilk başbakan oldu.",
+   "kalan": "m-018552"
+  },
+  {
+   "kimlik": "m-029993",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1948-03-18",
+   "b": "Alwar, Dholpur ve Karauli ile birleşip Matsya Birliği'ni kurdu, ayrı devlet olarak varlığı sona erdi",
+   "kalan": "m-018556"
+  },
+  {
+   "kimlik": "m-029995",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1948-03-27",
+   "b": "Han Ahmed Yar Han Pakistan'a katılma belgesini imzaladı",
+   "kalan": "m-018557"
+  },
+  {
    "kimlik": "m-030013",
    "dal": [
     "BIRLESIK16"
@@ -21346,6 +25473,78 @@
    "kalan": "m-018560"
   },
   {
+   "kimlik": "m-030018",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1948-05-28",
+   "b": "İndor, Gvalyar ve diğer devletlerle birleşerek Madhya Bharat Birliği'ne katıldı; Holkar Uprajpramukh oldu.",
+   "kalan": "m-018564"
+  },
+  {
+   "kimlik": "m-030028",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1948-08-15",
+   "b": "Kore Cumhuriyeti hükûmeti Seul'de resmen ilan edildi; Syngman Rhee ilk cumhurbaşkanı oldu.",
+   "kalan": "m-018566"
+  },
+  {
+   "kimlik": "m-030029",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1948-08-15",
+   "b": "Kore Cumhuriyeti hükûmetinin ilanıyla ABD Ordusu Askerî Hükûmeti'nin yetkisi sona erdi; Hodge'un askerî vali görevi bu tarihte bitti.",
+   "kalan": "m-018566"
+  },
+  {
+   "kimlik": "m-030049",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1949-01-01",
+   "b": "Koch Bihar Hindistan'a katıldı",
+   "kalan": "m-018572"
+  },
+  {
+   "kimlik": "m-030056",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1949-03-01",
+   "b": "Bombay Eyaleti'ne resmî devir yürürlüğe girdi (Agreement of Merger, 1 Şubat 1949)",
+   "kalan": "m-018573"
+  },
+  {
+   "kimlik": "m-030072",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1949-05-01",
+   "b": "Baroda Devleti Bombay Eyaleti'ne katılarak sona erdi.",
+   "kalan": "m-018575"
+  },
+  {
+   "kimlik": "m-030089",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1949-10-01",
+   "b": "Mao Zedong Tiananmen'de Çin Halk Cumhuriyeti'nin kuruluşunu ilan etti.",
+   "kalan": "m-018582"
+  },
+  {
+   "kimlik": "m-030092",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1949-10-15",
+   "b": "Tripura Hindistan'a katıldı; Part C devleti oldu",
+   "kalan": "m-018586"
+  },
+  {
    "kimlik": "m-030137",
    "dal": [
     "BIRLESIK16"
@@ -21353,6 +25552,24 @@
    "t": "1951-04-18",
    "b": "Paris Antlaşması ile Hollanda, Avrupa Kömür ve Çelik Topluluğu'nun altı kurucusundan biri oldu.",
    "kalan": "m-018595"
+  },
+  {
+   "kimlik": "m-030140",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1951-05-23",
+   "b": "Tibet temsilcileri Pekin'de On Yedi Madde Anlaşması'nı imzalayarak Tibet'in Çin egemenliğine girişini kabul etti.",
+   "kalan": "m-018596"
+  },
+  {
+   "kimlik": "m-030169",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1952-04-28",
+   "b": "Antlaşma yürürlüğe girdi, işgal sona erdi, Japonya egemenliğini geri aldı (Ryukyu hariç).",
+   "kalan": "m-991048"
   },
   {
    "kimlik": "m-030181",
@@ -21373,6 +25590,15 @@
    "kalan": "m-018610"
   },
   {
+   "kimlik": "m-030231",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1954-10-31",
+   "b": "Fransız Hindistanı'nın fiilî devri Hindistan'a",
+   "kalan": "m-018611"
+  },
+  {
    "kimlik": "m-030313",
    "dal": [
     "AFRIKA2-0101"
@@ -21389,6 +25615,15 @@
    "t": "1956-10-29",
    "b": "Tanca uluslararası bölgesi Fas Krallığı'na katılır.",
    "kalan": "m-030316"
+  },
+  {
+   "kimlik": "m-030318",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1956-11-01",
+   "b": "Part C eyaleti Bopal, Madhya Bharat ve Vindhya Pradesh ile birleştirilerek yeni Madhya Pradesh eyaletine katıldı; Bopal yeni eyaletin başkenti oldu.",
+   "kalan": "m-018626"
   },
   {
    "kimlik": "m-030333",
@@ -21409,6 +25644,15 @@
    "kalan": "m-018634"
   },
   {
+   "kimlik": "m-030410",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1959-03-28",
+   "b": "Başbakan Zhou Enlai'nin Devlet Konseyi emriyle eski Tibet yerel hükûmeti (Kashag) feshedildi, yetkiler Hazırlık Komitesi'ne devredildi.",
+   "kalan": "m-018640"
+  },
+  {
    "kimlik": "m-030463",
    "dal": [
     "BIRLESIK16"
@@ -21416,6 +25660,15 @@
    "t": "1960-08-16",
    "b": "1960 Kuruluş Antlaşması'yla İngiltere'de kalan Akrotiri ve Dikelya egemen üs bölgeleri (~254 km²)",
    "kalan": "m-018660"
+  },
+  {
+   "kimlik": "m-030522",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1961-12-19",
+   "b": "Vali Vassalo e Silva teslim belgesini imzaladı; Portekiz Hindistanı'nın (Goa, Daman, Diu) varlığı sona erdi.",
+   "kalan": "m-018674"
   },
   {
    "kimlik": "m-030557",
@@ -21436,6 +25689,15 @@
    "kalan": "m-018717"
   },
   {
+   "kimlik": "m-030793",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1969-07-28",
+   "b": "Swat, Dir ve Chitral Pakistan'a tam entegre edildi",
+   "kalan": "m-018725"
+  },
+  {
    "kimlik": "m-030848",
    "dal": [
     "BIRLESIK16"
@@ -21454,6 +25716,15 @@
    "kalan": "m-018735"
   },
   {
+   "kimlik": "m-030870",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1972-05-15",
+   "b": "Okinawa ve Ryukyu Adaları ABD idaresinden Japonya'ya geri verildi.",
+   "kalan": "m-018737"
+  },
+  {
    "kimlik": "m-030959",
    "dal": [
     "BIRLESIK16"
@@ -21461,6 +25732,15 @@
    "t": "1975-02-13",
    "b": "Rauf Denktaş, Otonom Kıbrıs Türk Yönetimi Meclisi'nde Kıbrıs Türk Federe Devleti'nin kuruluş bildirisini okudu.",
    "kalan": "m-018745"
+  },
+  {
+   "kimlik": "m-030969",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1975-05-16",
+   "b": "Halk oylaması (%97) sonrası 36. değişiklikle Sikkim Hindistan'ın 22. eyaleti oldu",
+   "kalan": "m-018748"
   },
   {
    "kimlik": "m-031308",
@@ -21562,6 +25842,15 @@
    "kalan": "m-018873"
   },
   {
+   "kimlik": "m-032011",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1999-12-20",
+   "b": "Makao Portekiz'den Çin egemenliğine devredildi.",
+   "kalan": "m-018875"
+  },
+  {
    "kimlik": "m-038638",
    "dal": [
     "BIRLESIK16"
@@ -21587,6 +25876,15 @@
    "t": "1566-11-01",
    "b": "Naksa dükü Giacomo IV adadan ayrıldı — düklük Yasef Nasi'ye geçti",
    "kalan": "m-011458"
+  },
+  {
+   "kimlik": "m-038795",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1641-01-01",
+   "b": "Hollandalılar Hirado'dan çıkarılarak Nagazaki'deki Dejima adasına kapatıldı",
+   "kalan": "m-012413"
   },
   {
    "kimlik": "m-038875",
@@ -21702,7 +26000,8 @@
     "BIRLESIK16"
    ],
    "t": "1943-11-22",
-   "b": "Lübnan fiilî bağımsızlığını kazandı"
+   "b": "Lübnan fiilî bağımsızlığını kazandı",
+   "kalan": "m-018299"
   },
   {
    "kimlik": "m-039280",
@@ -21721,6 +26020,33 @@
    "t": "1960-08-01",
    "b": "Dahomey (Benin) bağımsızlığı ilan edildi",
    "kalan": "m-018651"
+  },
+  {
+   "kimlik": "m-039570",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1708-01-01",
+   "b": "Cezayir (Bey Mustafa Bouchelaghem) Oran'ı İspanya'dan geri aldı; Mers el-Kebir aynı yıl Nisan'da alındı.",
+   "kalan": "m-013142"
+  },
+  {
+   "kimlik": "m-039577",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1968-11-11",
+   "b": "Sultanlık kaldırılıp İkinci Cumhuriyet ilan edildi; İbrahim Nasir ilk cumhurbaşkanı oldu.",
+   "kalan": "m-018724"
+  },
+  {
+   "kimlik": "m-944107",
+   "dal": [
+    "HAVVA1850-0101"
+   ],
+   "t": "1860-01-01",
+   "b": "Antlaşmayla, 1816'da İngilizlere bırakılan Oudh sınırındaki etek arazisi Nepal'e geri verildi",
+   "kalan": "m-015717"
   }
  ]
 }

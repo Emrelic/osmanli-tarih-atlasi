@@ -58,7 +58,7 @@ window.EKOKUMA_HOLLANDA_2_1214 = [
 
 { id:"hol2-dejima-1641", tur:"sebep-sonuc",
   baslik:"Bir ambarın üstündeki tarih Hollandalıları Dejima'ya nasıl götürdü?",
-  olay:["1641-01-01|Hirado'dan çıkarılarak"],
+  olay:["1641-06-25|Hollanda ticaret istasyonu Nagazaki'deki Dejima"],
   sebep:{ b:"Hıristiyanlık yasağının sertleşmesi ve Hirado'daki ambara Hıristiyan takvimiyle yazılan tarih", t:"1640-01-01" },
   sonuc:{ b:"Hirado'daki ticaret merkezinin yıkılması ve Hollandalıların Dejima'ya taşınması", t:"1641-01-01" },
   bag:"Ambardaki tarih yıkım emrinin bahanesi oldu; Portekizlilerden boşalan Dejima yeni yer olarak gösterildi",

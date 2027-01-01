@@ -130,7 +130,7 @@ window.YER_YAMA_VASSAL_KID_0906 = [
   { ad:"Yanova (Ineu)", v:[{f:"1526-09-01",t:"1541-08-29",k:"Macaristan (Zapolya vasal krallığı)",statu:"vassal"},{f:"1541-08-29",t:"1658-08-27",k:"Erdel Prensliği",statu:"vassal"}] },
   { ad:"Hotin", v:[{f:"1456-06-01",t:"1713-06-24",k:"Boğdan Voyvodalığı (Osmanlı tâbii)",statu:"vassal",kid:"bogdan"}] },
   { ad:"Bender", v:[{f:"1456-06-01",t:"1538-09-01",k:"Boğdan Voyvodalığı (Osmanlı tâbii)",statu:"vassal",kid:"bogdan"}] },
-  { ad:"İsmail", v:[{f:"1456-06-01",t:"1538-09-01",k:"Boğdan Voyvodalığı",statu:"vassal",kid:"bogdan"},{f:"1856-03-30",t:"1878-07-13",k:"Boğdan Voyvodalığı (Cenûbî Besarabya — Paris Antlaşması'yla Boğdan'a geri verildi, Berlin Antlaşması'yla tekrar Rusya'ya)",statu:"vassal"}] },
+  { ad:"İsmail", v:[{f:"1456-06-01",t:"1538-09-01",k:"Boğdan Voyvodalığı",statu:"vassal",kid:"bogdan"},{f:"1856-03-30",t:"1878-07-13",k:"Boğdan Voyvodalığı",statu:"vassal"}] },
   { ad:"Cerbe (Djerba)", v:[{f:"1705-07-17",t:"1923-10-29",statu:"vassal"}] },
   { ad:"Antep", v:[{f:"1832-07-29",t:"1841-02-25",k:"Mısır (İbrâhim Paşa)",statu:"vassal",kid:"misir-kavalali"}] },
   { ad:"Tâif", v:[{f:"1517-07-06",t:"1803-02-01",k:"Mekke Şerifliği",statu:"vassal"},{f:"1813-05-02",t:"1916-09-17",k:"Mekke Şerifliği",statu:"vassal"}] },
@@ -394,6 +394,6 @@ window.YER_YAMA_VASSAL_KID_0906 = [
   { ad:"İştip (Štip)", v:[{f:"1371-09-26",t:"1395-05-17",k:"Dejanović Prensliği (Kostadin-ili)",statu:"vassal"}] },
   { ad:"Ustrumca (Strumica)", v:[{f:"1371-09-26",t:"1395-05-17",k:"Dejanović Prensliği (Kostadin-ili)",statu:"vassal"}] },
   { ad:"Doyran", v:[{f:"1371-09-26",t:"1395-05-17",k:"Dejanović Prensliği (Kostadin-ili)",statu:"vassal"}] },
-  { ad:"Kahul (Cahul)", v:[{f:"1456-06-01",t:"1812-05-28",k:"Boğdan Voyvodalığı",statu:"vassal",kid:"bogdan"},{f:"1856-03-30",t:"1878-07-13",k:"Boğdan Voyvodalığı (Cenûbî Besarabya — Paris Antlaşması'yla Boğdan'a geri verildi, Berlin Antlaşması'yla tekrar Rusya'ya)",statu:"vassal"}] },
-  { ad:"Bolgrad (Bolhrad)", v:[{f:"1856-03-30",t:"1878-07-13",k:"Boğdan Voyvodalığı (Cenûbî Besarabya — Paris Antlaşması'yla Boğdan'a geri verildi, Berlin Antlaşması'yla tekrar Rusya'ya)",statu:"vassal"}] }
+  { ad:"Kahul (Cahul)", v:[{f:"1456-06-01",t:"1812-05-28",k:"Boğdan Voyvodalığı",statu:"vassal",kid:"bogdan"},{f:"1856-03-30",t:"1878-07-13",k:"Boğdan Voyvodalığı",statu:"vassal"}] },
+  { ad:"Bolgrad (Bolhrad)", v:[{f:"1856-03-30",t:"1878-07-13",k:"Boğdan Voyvodalığı",statu:"vassal"}] }
 ];

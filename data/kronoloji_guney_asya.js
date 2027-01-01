@@ -102,10 +102,6 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Bâbürlü hânedanının en büyük hükümdarı, babası Hümâyun sürgündeyken bir Racput kalesinde dünyaya geldi. Doğum yeri Ömerkût, Sind çölünün doğu ucunda Sodha Racputlarının elindeydi — imparatorluğun kaderini belirleyecek hükümdar, kaçak bir kafilenin konakladığı sınır kalesinde doğdu.", ic_not_d:"yer_id boş: Ömerkût atlasın yerleşim kayıtlarında yok. · LAB-3112 d’den taşındı: [Sind / Bâbürlü]",
   kaynak:"ekber-sah (TDV): \"4 Receb 949'da (14 Ekim 1542) Sind'deki Ömerkût Kalesi'nde doğdu\"" },
 
-{ kimlik:"m-011253","toprak":false,  taraflar:["sind"], t:"1554-01-01", b:"Mirza Îsâ Han Tarhan Sind'de idareyi ele aldı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
-  etiket:["hanedan","darbe","taht-kavgasi","konu-darbe","konu-hanedan"], yer_id:"Tatta (Thatta)",
-  d:"Ergun hânedanının son temsilcisinin ölümüyle idare, aynı Orta Asya geleneğinden gelen Tarhan ailesine geçti. Îsâ Han'ın Tatta'daki türbesi, Sind'in taş işçiliğinde ulaştığı düzeyin bugün ayakta duran örneğidir.", ic_not_d:"LAB-3112 d’den taşındı: [Sind — Tarhan]",
-  kaynak:"sind (TDV) — Tatta türbeleri arasında \"Îsâ Han\" adıyla anılır; hânedan geçişi için Cambridge History of India, III" },
 
 { kimlik:"m-011275","toprak":false,  taraflar:["sind"], t:"1555-01-01", b:"Portekiz filosu Tatta'yı yağmalayıp yaktı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","deniz","yagma","konu-askeri"], yer_id:"Tatta (Thatta)",
@@ -172,7 +168,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Birinci Afgan Savaşı'na giden ordunun ikmal hattını güvenceye almak için donanma Karaçi'yi topa tuttu ve şehri aldı. Talpur mîrleri, İndus'un serbest seyrüseferini ve İngiliz garnizonunu kabul eden bir antlaşmaya zorlandı.", ic_not_d:"LAB-3112 d’den taşındı: [Sind — Talpur]",
   kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.22 Sind s.400-401: 1839'da Bombay'dan gönderilen yedek kuvvet Karaçi yakınında Manora kalesini işgal etti; c.15 Karachi madde: 1838 nüfus 14.000, Talpur dönemi · H. H. Dodwell (ed.), The Cambridge History of India V: British India (Cambridge 1929; archive.org cambridgehistory035098mbp, okundu) s. 527: «on 3 February, 1839, Karachi passed into the hands of the English»", kesinlik:"gun", ic_not_gasya0101:"GASYA-0101: haritadaki kırılma gününe alındı; Imperial Gazetteer yalnız 1839 der.", gun:"3 Şubat 1839" },
 
-{ kimlik:"m-015361","toprak":true,  taraflar:["sind","ingiliz-hindistani"], t:"1843-02-17", b:"Miyânî Muharebesi: Talpur ordusu Napier karşısında bozguna uğradı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-027448 (devletler.js, t 1843-02-17, b «Miyânî Savaşı'nda İngilizlere yenilen Talpurlar Sind'i kaybetti»)", kimlik:"m-015361","toprak":true,  taraflar:["sind","ingiliz-hindistani"], t:"1843-02-17", b:"Miyânî Muharebesi: Talpur ordusu Napier karşısında bozguna uğradı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","yenilgi","son","konu-askeri","konu-siyasi"], yer_id:"Haydarâbâd (Sind)",
   d:"Sir Charles Napier'in çok daha küçük fakat topçu bakımından üstün kuvveti, Haydarâbâd'ın kuzeyindeki Miyânî'de Belûç ordusunu dağıttı. Mîrler teslim oldu; altı asırlık yerli hânedanlar çizgisi bu muharebeyle kapandı.", ic_not_d:"LAB-3112 d’den taşındı: [Sind — Talpur]",
   kaynak:"sind (TDV): \"nihayet 1843'te imparatorluğun Bombay eyaletine bağlandı\"; muharebe için Cambridge History of India, V" },
@@ -252,9 +248,9 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Katmandu kralının yardım çağrısı üzerine gönderilen Doğu Hindistan Şirketi birliği, sıtma ve dağ savaşı karşısında dağıldı. Şirketin Himalaya'da aldığı bu ilk yenilgi, Nepal'in kırk yedi yıl daha dışarıdan müdahalesiz kalmasını sağladı.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Gorkha]",
   kaynak:"S. Lévi, Le Népal (1905), https://archive.org/details/lenpaltudehisto04lvgoog · Encyclopaedia Britannica 11. baskı (1911) «Nepal», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nepal (19.12.2026 okundu). Kaynağın verdiği: Ekim-Aralık 1767; EB1911 1765 der, Lévi dönemin misyoner kayıtlarına dayanır [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-013799","toprak":true,  taraflar:["nepal"], t:"1768-09-25", b:"Pritvi Narayan Şah Katmandu'yu ele geçirdi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"ic",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-026357 (devletler.js, t 1768-09-25, b «Prithvi Narayan Shah, Kathmandu'yu alıp Nepal Krallığı'nın kuruluşunu resmen ilân etti; başkentini Gorkha'dan Kathmandu'ya taşıdı») | IKIZ-ASYA-0101 denetim: kaynak alanındaki çalışma notu: 🔴 KÜNYENİN KENDİ f:/t: GÜNÜNE DAYANILMADI (CLAUDE.md §4 uyarısı) — bulunamadı (TDV), standart akademik kaynak, GÜN hassasiyeti (25 Eylül 1768) çevrimiçi ikincil kaynaklarla ('Prithvi Narayan Shah') BAĞIMSIZ doğrulandı.", "odak_yer": ["Katmandu"], kimlik:"m-013799","toprak":true,  taraflar:["nepal"], t:"1768-09-25", b:"Pritvi Narayan Şah Katmandu'yu ele geçirdi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"ic",
   etiket:["fetih","birlesme","konu-askeri","konu-siyasi"], yer_id:"Katmandu",
-  d:"Yıllarca süren kuşatma ve abluka, İndra Câtrâ bayramının kalabalığından yararlanılan bir baskınla sonuçlandı; Cayaprakâş Malla kaçtı. Modern Nepal devletinin kuruluş günü sayılan bu tarih, üç asırlık Malla bölünmüşlüğünün sonudur.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Gorkha]",
+  d:"Yıllarca süren kuşatma ve abluka, İndra Câtrâ bayramının kalabalığından yararlanılan bir baskınla sonuçlandı; Cayaprakâş Malla kaçtı. Pritvi Narayan Şah Nepal Krallığı'nın kuruluşunu ilân ederek başkentini Gorkha'dan Katmandu'ya taşıdı. Modern Nepal devletinin kuruluş günü sayılan bu tarih, üç asırlık Malla bölünmüşlüğünün sonudur.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Gorkha]",
   kaynak:"Daniel Wright (ed.), History of Nepal, translated from the Parbatiya (Cambridge 1877), archive.org/details/india.history.resource.646, Gorkha bölümü: \"14th of Bhadon Sudi, N.S. 888 (A.D. 1768), Prithwinarayana entered Kantipur\"; Soy listesi: Pazar günü 14 Bhadon Sudi, S.1825 (1768)", ic_not_gasya0101:"GASYA-0101: ikizleri m-026356 bu maddeye birleştirildi. Silinen metinler: m-026356 (1768-09-25): «Prithvi Narayan Şah Katmandu'yu alıp vadiyi Gorkha yönetiminde birleştirdi»" },
 
 { kimlik:"m-013809","toprak":true,  taraflar:["nepal"], t:"1769-01-01", b:"Patan ve Bhaktapur da alındı; vadi tek yönetimde birleşti", tur:"birlesme", onem:5, dunya:2, kapsam:"ic",
@@ -283,7 +279,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
   kaynak:"nepal (TDV): \"1814-1816 yıllarındaki İngiliz-Nepal savaşı\"; ayrıntı: John Pemble, The Invasion of Nepal" },
 
 
-{ kimlik:"m-015410","toprak":false,  taraflar:["nepal"], t:"1846-09-14", b:"Kot Katliamı: Jung Bahadur Rana iktidarı ele geçirdi", tur:"darbe", onem:5, dunya:2, kapsam:"ic",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-027487 (devletler.js, t 1846-09-15, b «Kot katliamıyla Rana ailesi fiilî iktidarı ele geçirdi, krallar sembolik kaldı»)", "odak_yer": ["Katmandu"], kimlik:"m-015410","toprak":false,  taraflar:["nepal"], t:"1846-09-14", b:"Kot Katliamı: Jung Bahadur Rana iktidarı ele geçirdi", tur:"darbe", onem:5, dunya:2, kapsam:"ic",
   etiket:["darbe","siyaset","darbe-siyasi","konu-siyasi","konu-darbe"], yer_id:"Katmandu",
   d:"Saray avlusunda toplanan devlet adamlarının kılıçtan geçirilmesiyle Jung Bahadur tek hâkim güç hâline geldi. Kral saltanatta kaldı, iktidar ise babadan oğula geçen Rana başvezirlerine devredildi; bu düzen 1951'e kadar sürecekti.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Rana]",
   kaynak:"nepal (TDV): \"1846 yılında Jung Bahadur Rana adlı kumandan, bir ayaklanma ile bütün devlet adamı ve yöneticileri öldürerek ... idaresini ele geçirdi\"" },
@@ -293,10 +289,6 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Jung Bahadur'un çıkarttığı kanunnâme ceza, miras, evlilik ve kast ilişkilerini tek metinde topladı ve ülkenin bütün halklarını tek bir hiyerarşik düzene bağladı. Nepal'in modern devlet olma yolundaki en kapsamlı hukuk metnidir — ve toplumsal eşitsizliği de aynı ölçüde kalıcılaştırmıştır.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Rana]",
   kaynak:"Michaels (ed./çev.), The Muluki Ain of 1854: Nepal's First Legal Code (Heidelberg UP 2021, açık erişim), Giriş: \"promulgated on 6 January 1854 (7th day bright half of Pausa VS 1910)\"; archive.org/details/heiUP-769-978-3-96822-035-2" },
 
-{ kimlik:"m-015607","toprak":false,  taraflar:["nepal"], t:"1856-03-24", b:"Thapathali Antlaşması Nepal-Tibet savaşını bitirdi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",
-  etiket:["antlasma","ticaret","konu-diplomasi","konu-ekonomi"], yer_id:"Katmandu",
-  d:"İki yıl süren savaşın ardından Tibet, Nepal'e yıllık ödeme yapmayı ve Lhasa'da Nepalli tüccarlara imtiyaz tanımayı kabul etti; Nepal de Tibet'i dış saldırıya karşı korumayı üstlendi. Krallık, Çin ile İngiliz Hindistanı arasında kendi ayrı diplomatik alanını korudu.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Rana]",
-  kaynak:"S. Lévi, Le Népal (1905), https://archive.org/details/lenpaltudehisto03lvgoog · Encyclopaedia Britannica 11. baskı (1911) «Nepal», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Nepal (19.12.2026 okundu). Kaynağın verdiği: Lévi: 25 Mart 1856; madde 24 Mart. EB1911: Mart 1856 [tarih çelişkili; atlas günü değiştirilmedi, bkz. CELISKI-DEFTERI]" },
 
 { kimlik:"m-015633","toprak":false,  taraflar:["nepal"], t:"1857-12-01", b:"Nepal birlikleri Hindistan ayaklanmasında İngilizler'in yanında savaştı", tur:"askeri", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi","konu-isyan"], yer_id:"Leknev (Lucknow)",
@@ -308,10 +300,6 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Okul açmak, gazete çıkarmak ve kölelik reformuna girişmek isteyen başvezir, birkaç ay içinde aile içi bir darbeyle uzaklaştırıldı. Rana düzeninin kendi içinden gelen değişimi bile kaldıramadığı bu vaka, XX. yüzyıl başındaki durgunluğun sebebini açıklar.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Rana]",
   kaynak:"Landon, Nepal I (1928) Ek II başbakanlar listesi ve Rana soy tablosu: Deva Sham Sher Prime Minister 5 Mart 1901, 'removed from office 26th June 1901', ö. 20 Şubat 1914; Whelpton (2005) s.~: Dev Şemşer 1901'de maharaja, kardeşlerince 114 gün sonra devrildi (Bir'in ölümünü 'Nisan 1901' yazar, Landon 5 Mart)" },
 
-{ kimlik:"m-017763", taraflar:["nepal"], t:"1923-10-29", b:"Nepal, İngiltere ile tam bağımsızlığını tanıyan antlaşmayı müzakere ediyordu", gun:"1923", tur:"diplomasi", onem:5, dunya:3, kapsam:"dis",
-  etiket:["diplomasi","bagimsizlik","konu-siyasi","konu-diplomasi"], yer_id:"Katmandu",
-  d:"I. Dünya Savaşı'nda İngiltere'ye verilen asker desteğinin karşılığı olarak Nepal'in bağımsızlığını açıkça tanıyan antlaşma bu yıl içinde imzalandı (21 Aralık 1923). Krallık, Hint alt kıtasında hiç sömürgeleşmeden kalan tek büyük devlet olarak kaldı.", ic_not_d:"Atlasın ufku 29 Ekim 1923'te bittiği için madde bu güne yerleştirildi; antlaşmanın gerçek tarihi metinde açıkça yazılıdır. · LAB-3112 d’den taşındı: [Nepal — Rana]",
-  kaynak:"nepal (TDV): \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923)\"" },
 
 // ═══════════════════════════════════════════════════════════════════════════
 // RACPUT DEVLETLERİ — Mevâr (Sisodiya) · Mârvâr (Rathor) · Amber/Caypûr
@@ -346,10 +334,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Sangrâm Singh (Rânâ Sangâ) döneminde Mevâr, Mâlvâ ve Gucerât sultanlıklarını yenerek Kuzey Hindistan'ın en güçlü Hindu devleti hâline geldi. Delhi tahtı boşaldığında Racput birliğinin başına geçme ihtimali ilk defa gerçekçi göründü.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mevâr]",
   kaynak:"babur (TDV): \"Çitor Racası Rânâ Sangâ\"; ayrıntı: Cambridge History of India, IV" },
 
-{ kimlik:"m-010837","toprak":false,  taraflar:["racput","babur-imparatorlugu"], t:"1527-03-16", b:"Hânüvâ Meydan Savaşı: Bâbür, Rânâ Sangâ'yı bozguna uğrattı", tur:"savas", onem:5, dunya:2, kapsam:"dis",
-  etiket:["askeri","yenilgi","donum","konu-askeri"], yer_id:"Bharatpûr",
-  d:"Biyâne yakınlarındaki Hânüvâ'da toplanan Racput konfederasyonu, Bâbür'ün ateşli silah ve araba istihkâmına dayalı düzeni karşısında dağıldı. Pânîpet Delhi'yi verdi, Hânüvâ Hindistan'ı verdi: bu yenilgiden sonra Racput devletleri bir daha ortak bir imparatorluk iddiası taşıyamadı. Savaş alanı bugünkü Bharatpûr çevresindedir.", ic_not_d:"yer_id: Hânüvâ kayıtlarda yok · LAB-3112 d’den taşındı: [Racput — Mevâr / Bâbürlü]",
-  kaynak:"babur (TDV): \"taraflar Biyâne yakınlarındaki Hânüvâ'da karşılaştılar\" ve \"Çitor Racası Rânâ Sangâ'ya karşı kazanılan zafer\"" },
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-010836 (kronoloji_hindistan.js, t 1527-03-16, b «Bâbür, Khanwa'da Racput ittifakını yendi») notları: ic_not_d: LAB-3112 d’den taşındı: [Bâbürlü]", kimlik:"m-010837","toprak":false,  taraflar:["racput","babur-imparatorlugu"], t:"1527-03-16", b:"Hânüvâ Meydan Savaşı: Bâbür, Rânâ Sangâ'yı bozguna uğrattı", tur:"savas", onem:5, dunya:2, kapsam:"dis",
+  etiket:["askeri","yenilgi","donum","konu-askeri","toprak-kazanc"], yer_id:"Bharatpûr",
+  d:"Biyâne yakınlarındaki Hânüvâ'da Mevar racası Rânâ Sangâ önderliğinde toplanan Racput konfederasyonu, Bâbür'ün ateşli silah ve araba istihkâmına dayalı düzeni karşısında dağıldı. Pânîpet Delhi'yi verdi, Hânüvâ Hindistan'ı verdi: bu yenilgiden sonra Racput devletleri bir daha ortak bir imparatorluk iddiası taşıyamadı. Savaş alanı bugünkü Bharatpûr çevresindedir.", ic_not_d:"yer_id: Hânüvâ kayıtlarda yok · LAB-3112 d’den taşındı: [Racput — Mevâr / Bâbürlü]",
+  kaynak:"babur (TDV): \"taraflar Biyâne yakınlarındaki Hânüvâ'da karşılaştılar\" ve \"Çitor Racası Rânâ Sangâ'ya karşı kazanılan zafer\" · Haig-Burn (eds.), The Cambridge History of India, Vol. IV: The Mogul Period, Cambridge UP 1937, https://archive.org/details/dli.ernet.242786 — Hanua (Khanua) savasi 16 Mart 1527 teyit" },
 
 { kimlik:"m-010956","toprak":true,  taraflar:["racput"], t:"1535-01-01", b:"Gucerât Sultanı Bahadır Şah Çitor'u aldı; kalede ikinci cevher yaşandı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","kusatma","konu-askeri"], yer_id:"Çitor (Chittorgarh)",
@@ -396,10 +384,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Racput desteğine güvenen şehzade, Evrengzîb karşısında üç gün süren savaşı kaybetti. Racput devletlerinin taht kavgasında seçtiği taraf, sonraki yirmi yılın Bâbürlü-Racput ilişkisini belirledi.", ic_not_d:"LAB-3112 d’den taşındı: [Racput / Bâbürlü]",
   kaynak:"evrengzib (TDV): \"Dârâ Şükûh'u da Ecmîr yakınlarında üç gün süren savaşta bozguna uğrattı (23 Mart 1659)\"" },
 
-{ kimlik:"m-012794","toprak":false,  odak_yer:["Delhi","Agra"], taraflar:["babur-imparatorlugu","racput"], t:"1679-04-02", b:"Evrengzîb cizyeyi yeniden koydu", tur:"idari", onem:5, dunya:2, kapsam:"dis",
-  etiket:["vergi","din","kriz","konu-siyasi","konu-idari","konu-ekonomi","konu-din"], yer_id:"", odak_kimlik:["babur-imparatorlugu"],
-  d:"Ekber'in kaldırdığı gayri müslim vergisinin yüz yıl sonra yeniden konması, Racput devletleriyle imparatorluk arasındaki uzlaşmanın temelini sarstı. Vergi bir maliye kararıydı; sonucu ise imparatorluğun en sadık askerî ortağını kaybetmesi oldu.", ic_not_d:"LAB-3112 d’den taşındı: [Bâbürlü / Racput]",
-  kaynak:"evrengzib (TDV) — Racpûtlar'ın destek çekmesi ve isyanlar bölümü; tarih için Cambridge History of India, IV" },
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-012793 (kronoloji_hindistan.js, t 1679-04-02, b «Evrengzîb gayrimüslimlerden cizyeyi yeniden koydu») notları: ic_not_d: LAB-3112 d’den taşındı: [Bâbürlü]", kimlik:"m-012794","toprak":false,  odak_yer:["Delhi","Agra"], taraflar:["babur-imparatorlugu","racput"], t:"1679-04-02", b:"Evrengzîb cizyeyi yeniden koydu", tur:"idari", onem:5, dunya:2, kapsam:"dis",
+  etiket:["vergi","din","kriz","konu-siyasi","konu-idari","konu-ekonomi","konu-din","reform","konu-islahat"], yer_id:"", odak_kimlik:["babur-imparatorlugu"],
+  d:"Ekber'in 1564'te kaldırdığı gayri müslim vergisini Evrengzîb şer'î hukuka bağlılığın gereği olarak yeniden koydu. Karar Racput devletleriyle imparatorluk arasındaki uzlaşmanın temelini sarstı, Racput ve Maratha direnişini güçlendirdi. Vergi bir maliye kararıydı; sonucu ise imparatorluğun en sadık askerî ortağını kaybetmesi oldu.", ic_not_d:"LAB-3112 d’den taşındı: [Bâbürlü / Racput]",
+  kaynak:"evrengzib (TDV) — Racpûtlar'ın destek çekmesi ve isyanlar bölümü; tarih için Cambridge History of India, IV · evrengzib (TDV, içerik okundu 2026-08-21)" },
 
 { kimlik:"m-012790","toprak":true,  taraflar:["racput","babur-imparatorlugu"], t:"1679-01-01", b:"Mârvâr'ın ilhakı üzerine Bâbürlü-Racput Savaşı başladı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","isyan","konu-askeri","konu-isyan"], yer_id:"Codhpûr (Jodhpur)",
@@ -617,9 +605,9 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Kırk yıla yakın süren saltanatı Manipûr'un en güçlü dönemidir: ordu yeniden düzenlendi, Burma'ya arka arkaya seferler yapıldı ve devletin adı bu dönemde 'Manipûr' olarak yerleşti.", ic_not_d:"LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
   kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): Garibaniwaza (Pamheiba) babasi Charairongba'nin olumunden 40 gun sonra Agustos 1709'da tahta cikti (Garibaniwaza bolumu, s. 239-240 civari). Yil teyitli", ic_not_kaynak:"gun atlasta 01-01 (ay Agustos)" },
 
-{ kimlik:"m-013264","toprak":false,  taraflar:["manipur"], t:"1717-01-01", ic_not_t:"LAB-3112: t 1717-01-01 → 1717-10-01; dayanak: Ekim 1717'de Gopal Das'tan · LAB-3112b (yeniden sınama): t 1717-10-01 → 1717-01-01; aday: Ekim 1717; Kamei bu ayda kralın Gopal Das'tan inisiyasyonunu tarihler, devlet dini ilanını değil", kesinlik:"yil", b:"Garîb Nevâz Vaişnava Hinduizmini devlet dini yaptı", tur:"din", onem:5, dunya:2, kapsam:"ic",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-026065 (devletler.js, t 1717-10-01, b «Kral Pamheiba (Garibaniwaz), Vaişnavist Hinduizm'e resmen geçip bunu krallığın resmî dini ilan etti; yerli Meitei inanç geleneklerine (Sanamahizm) karşı saray içi dirençle karşılaştı») notları: ic_not_b: LAB-3112 b’den taşındı: (MDPI Religions 12(12):1041, 2021, Cheitharol Kumbaba'ya dayanarak)", "odak_yer": ["İmphâl"], kimlik:"m-013264","toprak":false,  taraflar:["manipur"], t:"1717-01-01", ic_not_t:"LAB-3112: t 1717-01-01 → 1717-10-01; dayanak: Ekim 1717'de Gopal Das'tan · LAB-3112b (yeniden sınama): t 1717-10-01 → 1717-01-01; aday: Ekim 1717; Kamei bu ayda kralın Gopal Das'tan inisiyasyonunu tarihler, devlet dini ilanını değil", kesinlik:"yil", b:"Garîb Nevâz Vaişnava Hinduizmini devlet dini yaptı", tur:"din", onem:5, dunya:2, kapsam:"ic",
   etiket:["din","reform","kultur","konu-din","konu-kultur","konu-islahat"], yer_id:"İmphâl (Manipûr)",
-  d:"Bengal'den gelen Ramanandî öğretisini benimseyen kral, Meitei geleneksel inancının (Sanamahi) yerine Vaişnava tapınmasını geçirdi; eski kutsal metinler yakıldı ve Bengal alfabesi resmî yazı oldu. Manipûr kültüründe bugün de tartışılan bu kopuş, bir kralın kararıyla gerçekleşti.", ic_not_d:"LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
+  d:"Bengal'den gelen Ramanandî öğretisini benimseyen kral Pamheiba (Garîb Nevâz), Meitei geleneksel inancının (Sanamahi) yerine Vaişnava tapınmasını geçirdi ve saray içinde dirençle karşılaştı; eski kutsal metinler yakıldı ve Bengal alfabesi resmî yazı oldu. Manipûr kültüründe bugün de tartışılan bu kopuş, bir kralın kararıyla gerçekleşti.", ic_not_d:"LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
   kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): Cheitharol Kumbaba'ya dayanarak Ekim 1717'de Gopal Das'tan Vaisnavizm inisiyasyonu; Vaisnavizm devlet dini oldu, Shanta Das ile 1720 sonrasi yayginlasti ('Conversion into Vaishnavism' bolumu)" },
 
 { kimlik:"m-013511","toprak":false,  taraflar:["manipur"], t:"1738-01-01", b:"Manipûr ordusu Burma başşehri Ava'nın önlerine kadar ilerledi", tur:"savas", onem:4, dunya:3, kapsam:"dis",
@@ -637,7 +625,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Burma baskısı karşısında yardım arayan Raca Cey Singh, Doğu Hindistan Şirketi ile bir ittifak metni imzaladı. Vaad edilen kuvvet gelmedi, ama antlaşma Manipûr'u İngiliz Hindistanı'nın siyasî ufkuna soktu.", ic_not_d:"LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
   kaynak:"Gangmumei Kamei, History of Manipur: Pre-colonial Period (archive.org, tam metin okundu): 'Treaty with the East India Company, 1762' bolumu: antlasma 14 Eylul 1762'de yapildi, Bengal Hukumeti 4 Ekim 1762'de onayladi (Verelst-Gourashyam); ayrica Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 14 Eylul 1762 Chittagong" },
 
-{ kimlik:"m-014835","toprak":true,  taraflar:["manipur"], t:"1819-01-01", b:"Yedi Yıllık Yıkım (Çahi Taret Khuntakpa) başladı: Burma işgali", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-027085 (devletler.js, t 1819-01-01, b «Birmanya işgali 'Yedi Yıllık Yıkım' diye anılan dönemi başlattı»)", "odak_yer": ["İmphâl"], kimlik:"m-014835","toprak":true,  taraflar:["manipur"], t:"1819-01-01", b:"Yedi Yıllık Yıkım (Çahi Taret Khuntakpa) başladı: Burma işgali", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
   etiket:["isgal","yikim","goc","konu-askeri","konu-demografi"], yer_id:"İmphâl (Manipûr)",
   d:"Burma kralının cülûs törenine katılmayı reddeden Manipûr'a yürüyen ordu vadiyi işgal etti; yedi yıl süren yağma ve sürgün, nüfusun büyük bölümünün Kaçâr ve Assam'a kaçmasına yol açtı. Manipûr tarihinin en ağır yıkımı bu dönemdir.", ic_not_d:"LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
   kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'The Seven Years Devastation (1819-1826)' - Chahi Taret Khuntakpa" },
@@ -660,11 +648,11 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-016435","toprak":true,  taraflar:["manipur"], t:"1891-04-23", b:"Khongcom Muharebesi: Manipûr direnişi kırıldı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","yenilgi","son","konu-askeri","konu-siyasi"], yer_id:"İmphâl (Manipûr)",
   d:"Paona Bricabâşî kumandasındaki Meitei kuvvetleri, üç koldan gelen İngiliz ordusuna Khongcom tepesinde karşı koydu ve son askere kadar direndi. Yenilgiyle krallığın bağımsızlığı sona erdi; Manipûr, İngiliz himayesinde bir prensliğe dönüştürüldü. (Khongcom, İmphâl'in güneydoğusundadır.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı · LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
-  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, a.g.e.; Cambridge History of India, VI; 19.12.2026: EB1911'de arandı, tarih bulunamadı" },
+  kaynak:"bulunamadı — dayanak: Gangmumei Kamei, a.g.e.; Cambridge History of India, VI; 19.12.2026: EB1911'de arandı, tarih bulunamadı · The Imperial Gazetteer of India, XVII (Oxford 1908; archive.org nüshası, okundu 1.01.2027), s. 188 (savaşın akışı; Khongcom adı geçmez)" },
 
-{ kimlik:"m-016440","toprak":false,  taraflar:["manipur","ingiliz-hindistani"], t:"1891-08-13", b:"Tikendracît Singh ve Thangal General idam edildi", tur:"olum", onem:4, dunya:2, kapsam:"dis",
+{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-028378 (devletler.js, t 1891-08-13, b «Anglo-Manipûr Savaşı'nın ardından Senapati Tikendrajit Singh ve Thangal General İmphal'da halka açık şekilde asıldı; bugün Manipûr'da Vatanseverler Günü olarak anılır»)", "odak_yer": ["İmphâl"], kimlik:"m-016440","toprak":false,  taraflar:["manipur","ingiliz-hindistani"], t:"1891-08-13", b:"Tikendracît Singh ve Thangal General idam edildi", tur:"olum", onem:4, dunya:2, kapsam:"dis",
   etiket:["idam","direnis","konu-kisiler","konu-isyan"], yer_id:"İmphâl (Manipûr)",
-  d:"Direnişin iki önderi İmphâl'de halka açık biçimde asıldı. İdam günü Manipûr'da bugün de anılır; Meitei siyasî hâfızasının en güçlü sembollerinden biridir.", ic_not_d:"LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
+  d:"Anglo-Manipûr Savaşı'nın ardından direnişin iki önderi İmphâl'de halka açık biçimde asıldı. İdam günü Manipûr'da bugün Vatanseverler Günü olarak anılır; Meitei siyasî hâfızasının en güçlü sembollerinden biridir.", ic_not_d:"LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
   kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): Thangal General ve Tikendrajit 13 Agustos 1891'de 17.00'de Imphal pazarinda halk onunde asildi (s. 181)" },
 
 { kimlik:"m-016666","toprak":false,  taraflar:["manipur"], t:"1904-10-01", b:"Birinci Nupi Lan: kadınların angarya isyanı", tur:"sosyal", onem:4, dunya:2, kapsam:"ic",

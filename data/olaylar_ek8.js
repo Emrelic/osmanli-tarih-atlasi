@@ -102,8 +102,8 @@ window.OLAYLAR_EK8 = [
    "🎉"
   ]
  },
- { "taraflar": ["osmanli"], kimlik:"m-011617","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"vassal","kapsam": "ic", 
-  "t": "1577-01-01",
+ { "taraflar": ["osmanli","fezzan"], kimlik:"m-011617","kesinlik":"yil","ic_not_ikiz":"HAVVA1850-0101: 1577-03-20 «Fizan Osmanlı hâkimiyetine girdi» kaydı aynı olaydı, buraya birleştirildi. Eski metni: Evlâd-ı Muhammed'in elindeki Fizan 985 (1577) yılında Osmanlı hâkimiyetine girdi. Birleşen kaydın kaynağı: TDV İslâm Ansiklopedisi, «Libya» (https://islamansiklopedisi.org.tr/libya): «Evlâd-ı Muhammed’in elindeki Fizan ise 985’te (1577) Osmanlı hâkimiyetine girdi» · hicrî: tabular, Perşembe epoch (KASA PAZAR 5 Kasım 2026). ic_not_d: LAB2-3112 d’den taşındı: Kaynak yalnız hicrî yılı verir; gün, hicrî 985'in kesişimdeki ilk günüdür.. || HAVVA1850-0101: 1574-01-01 «Osmanlı Trablusgarb'ı Fezzan'ı işgal eder; sultanlık Osmanlı'ya bağımlı hale gelir.» kaydı aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Sebha Üniversitesi Beşeri Bilimler Dergisi (https://sebhau.edu.ly/journal/johs/article/view/1505); Wikipedia Awlad Muhammad (ikincil). ic_not_b: (bir kaynak 1577, tam bağlılık 1580'ler). Bu kaydın yılı (1574) Sebha Üniversitesi dergisine dayanır; Vikipedi atfı düşürüldü. Yıl çelişkisi: Ç-FIZAN-1577.","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", tur:"vassal","kapsam": "ic", 
+  "t": "1577-03-20",
   "k": "vassal",
   "etiket": [
    "toprak-kazanc",
@@ -114,13 +114,13 @@ window.OLAYLAR_EK8 = [
    "konu-diplomasi"
   ],
   "b": "Fizan sancağının Trablusgarp'a bağlanışı — Murzuk ve Sahra kervan kavşağı",
-  "gun": "1577",
+  "gun": "985 (1577)",
   "ic_not_gun": "atlas verisindeki kırılma günü; TDV asıl olayı 1551'e bağlıyor [0046/H-0001 · PAKET-A3: okur metninden taşındı]",
   "yer": "Murzuk (Fizan), Sokna, Câlû, Sebha, Ubârî, Vaddân (Cufre), Zilla (Zella), Merâde, Tırgan (Traghan), Zevîle (Zawila), el-Katrûn",
   "kisiler": "Evlâd-ı Muhammed hanedanı, Trablusgarp beylerbeyi",
   "d": "Trablusgarp beylerbeyiliğinin baskısı sonucunda Sahra'nın kervan kavşağı Fizan, merkezi Murzuk olmak üzere Osmanlı tâbiiyetini kabul etti. TDV İslâm Ansiklopedisi'nin Fizan maddesine göre bölgeyi yöneten Evlâd-ı Muhammed hanedanı, düzenli vergi ödemek şartıyla iç işlerinde serbest bırakıldı; Fizan, 1551'de alınan Trablus eyaletine bağlı bir sancak olarak teşkilâtlandırıldı. Böylece Trablus-Murzuk-Bornu hattındaki köle, altın ve deve ticareti Osmanlı denetimine girdi. Bu dolaylı idare 1711'de Karamanlılar'ın, 1842'de ise doğrudan kaza teşkilâtının eline geçecekti.",
   "ic_not_d": "⚠️ TDV BU SÜRECİ 1551'E BAĞLAR, 1577'YE DEĞİL. Atlas verisinde bu 12 yerleşimin `hafsi` (Tunus Hafsî Devleti) dönemi 1577-01-01'e kadar sürüyor ve bu tarihte Osmanlı tâbiiyetine geçiyor — ama Hafsî Devleti'nin kendisi 1574-09-13'te sona erdi (`oturumlar/NOKTA-HALKA2-3.md`'nin önceki tespiti: 2,3 yıllık bir 'hayalet', çözülmemiş bilinen borç). Bu madde o iç tarihe DOĞRU İÇERİĞİ bağlıyor; tarihin kendisinin 1551'e çekilip çekilmeyeceği ayrı bir karardır, VERİ SAHİPLİK'e devredilmiştir. [0046/H-0001 · PAKET-A3 13 Eylül 2026: okur metninden taşındı, silinmedi]",
-  "kaynak": "fizan",
+  "kaynak": "TDV İslâm Ansiklopedisi, «Libya» (https://islamansiklopedisi.org.tr/libya): «Evlâd-ı Muhammed’in elindeki Fizan ise 985’te (1577) Osmanlı hâkimiyetine girdi» · hicrî: tabular, Perşembe epoch (KASA PAZAR 5 Kasım 2026) · TDV «Fizan» · Sebha Üniversitesi Beşeri Bilimler Dergisi, sebhau.edu.ly/journal/johs/article/view/1505 (birleşen kayıttan)",
   "duygu": [
    "🎌"
   ],

@@ -17,7 +17,7 @@ window.EKOKUMA_HINDISTAN_2_1214 = [
 
 { id:"hin14-kesmir-katilma-gunu-1947", tur:"tartisma",
   baslik:"Keşmir belgesi Hint askerleri inmeden önce mi imzalandı, sonra mı?",
-  olay:["1947-10-26|Cammu-Kesmir Maharaca'si"],
+  olay:["1947-10-26|Cammu-Keşmir Maharacası"],
   kisa:"Belgenin üstünde 26 Ekim 1947 yazıyor; ama imzanın askerler Srinagar'a indikten sonra atıldığını gösteren tanıklıklar var.",
   metin:"Aşiret savaşçıları Keşmir'de ilerlerken Maharaca Hari Singh Hindistan'dan yardım istedi. Hindistan'a katılma belgesinde 26 Ekim 1947 tarihi var; Hint askerleri ertesi sabah Srinagar'a uçtu. Hintli yetkili V. P. Menon, imzayı 26 Ekim'de Cammu'da aldığını anlatır. Keşmir Başbakanı Mahajan ise oraya ancak 27'sinde, askerler indikten sonra gittiklerini yazar. Tarihçi Andrew Whitehead bu yüzden Menon'un anlatımını yanıltıcı bulur. Prem Shankar Jha'ya göre belge daha önce, maharaca Srinagar'dan ayrılmadan imzalanmıştı. Maharacanın katılmak istediği ise pek tartışılmaz.",
   kesinlik:"tartismali",
@@ -26,7 +26,7 @@ window.EKOKUMA_HINDISTAN_2_1214 = [
 
 { id:"hin14-katilma-belgesi-ne-devretti-1947", tur:"antlasma",
   baslik:"Keşmir Hindistan'a katılırken hangi yetkileri devretti?",
-  olay:["1947-10-26|Cammu-Kesmir Maharaca'si"],
+  olay:["1947-10-26|Cammu-Keşmir Maharacası"],
   kisa:"Belge Hindistan'a başlıca savunma, dış ilişkiler ve haberleşme yetkilerini verdi; maharacanın öteki yetkileri sürecekti.",
   metin:"İngiltere 1947'de Hindistan'dan çekilirken yerel hükümdarlarla (Hint devletleriyle) yaptığı antlaşmalar da sona erdi. Bu hükümdarlar Hindistan'a ya da Pakistan'a katılabilirdi. Keşmir Maharacası Hari Singh'in Ekim 1947 tarihli belgesi, Hindistan'a her konuda yetki vermiyordu. Yetkiler başlıca üç alandaydı: savunma, dış ilişkiler ve haberleşme; çizelgede bunlara bağlı birkaç yardımcı konu da (örneğin seçimler ve mahkemelerin yetkisi) vardı. Belge iki şeyi açıkça yazıyordu: maharaca, Hindistan'ın ileride yapacağı anayasayı kabul etmek zorunda değildi ve kendi devletindeki egemenliği sürüyordu.",
   kesinlik:"kesin",

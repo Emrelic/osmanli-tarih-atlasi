@@ -116,18 +116,6 @@ window.YER_YAMA_JAPONYA = [
  },
  {
   "dosya": "kronoloji_japonya.js",
-  "t": "1858-07-29",
-  "b": "ABD ile \"eşitsiz\" Ansei Ticaret Antlaşması imzalandı",
-  "eksik_nokta": {
-   "ad": "Yokohama (Kanagava)",
-   "enlem": 35.44,
-   "boylam": 139.64,
-   "kaynak": "bulunamadı — dayanak: Marius B. Jansen, The Making of Modern Japan"
-  },
-  "not": "İKİNCİL YER TUZAĞI: antlaşma Japonya'nın tamamını bağlıyor ama İMZA Kanagava açıklarında demirli USS Powhatan'da atıldı. İmza yeri alındı, devredilen imtiyazlar değil."
- },
- {
-  "dosya": "kronoloji_japonya.js",
   "t": "1872-11-04",
   "b": "Tomioka İpek Fabrikası açıldı",
   "eksik_nokta": {
@@ -184,18 +172,6 @@ window.YER_YAMA_JAPONYA = [
  },
  {
   "dosya": "kronoloji_japonya.js",
-  "t": "1895-04-17",
-  "b": "Şimonoseki Antlaşması imzalandı — Tayvan Japonya'ya geçti",
-  "eksik_nokta": {
-   "ad": "Şimonoseki",
-   "enlem": 33.96,
-   "boylam": 130.94,
-   "kaynak": "bulunamadı — TDV `simonoseki-antlasmasi` slug'ı ÖLÇÜLDÜ: 302, madde yok. Dayanak: S. C. M. Paine, a.g.e."
-  },
-  "not": "İKİNCİL YER TUZAĞI: madde başlığı Tayvan'ın devrini söylüyor; olay mahalli TAYVAN DEĞİL, imzanın atıldığı Şimonoseki'dir."
- },
- {
-  "dosya": "kronoloji_japonya.js",
   "t": "1902-01-30",
   "b": "İngiliz-Japon İttifakı imzalandı",
   "yer_id": "Londra",
@@ -209,18 +185,6 @@ window.YER_YAMA_JAPONYA = [
   "yer_id": "Lüşun (Port Arthur)",
   "kaynak": "bulunamadı (TDV) — dayanak: Marius B. Jansen, a.g.e.; savaş Port Arthur baskınıyla başladı. Havuzda TÜRKÇE yazımla kayıtlı: \"Lüşun (Port Arthur)\" (38,81 / 121,22)",
   "not": "TÜRKÇE-YAZIM TUZAĞI: \"Port Arthur\" diye aramak yetmedi, havuzdaki kayıt \"Lüşun\" öneki taşıyor. Parça araması yapılmasa \"nokta yok\" hükmü YANLIŞ çıkacaktı."
- },
- {
-  "dosya": "kronoloji_japonya.js",
-  "t": "1905-09-05",
-  "b": "Portsmouth Antlaşması Rus-Japon Savaşı'nı sona erdirdi",
-  "eksik_nokta": {
-   "ad": "Portsmouth (New Hampshire)",
-   "enlem": 43.08,
-   "boylam": -70.76,
-   "kaynak": "bulunamadı — TDV `portsmouth-antlasmasi` ÖLÇÜLDÜ: 302. Dayanak: Marius B. Jansen, The Making of Modern Japan"
-  },
-  "not": "🔴 ATLAS PENCERESİNİN DIŞINDA (-70,76° B). İhlal değil, ama uçuş bu noktayı gösteremeyebilir — koordinatörün bilmesi gerek."
  },
  {
   "dosya": "kronoloji_japonya.js",

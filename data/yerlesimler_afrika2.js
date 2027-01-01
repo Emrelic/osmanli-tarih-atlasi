@@ -898,9 +898,9 @@ window.YERLESIMLER_AFRIKA2 = [
   s:[{"f":"1822-04-25","t":"1857-01-01","d":"kru-grebo","kesinlik":"yil","kaynak":"BEYANLI YAKLAŞIKLIK: Kru ve Grebo sahası (C. Wondji, böl. 13, UNESCO, General History of Africa V (ed. B. A. Ogot, 1992), PDF s. 401 (sahistory.org.za/archive nüshası, okundu 01.01.2027)); Harper çevresi 1834-1857’de Maryland kolonisiydi, ayrı künyesi yok"},{"f":"1857-01-01","t":"2000-12-31","d":"liberya","olay_id":"m-027147","kaynak":"TDV İslâm Ansiklopedisi «Liberya»: Liberya 1857’de Palmas Burnu yakınındaki Maryland ile birleşti (depo önbelleği) · S. Daget, böl. 4, UNESCO, General History of Africa VI (ed. J. F. A. Ajayi, 1989), PDF s. 108 (sahistory.org.za/archive nüshası, okundu 01.01.2027) (1856 der)"}],
   kaynak:"bulunamadı" },
 
-{ ad:"Bangi (Bangui)", tur:"sehir", lat:4.3700, lon:18.5600, g:0, k:0,
-  kur:"1889-06-26",
-  s:[{f:"1889-06-26",t:"1960-08-13",d:"fransa-cumhuriyet",kaynak:"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Fransiz Orta Afrika (Bangui, Bambari, Bria) bagimsiz Orta Afrika Cumhuriyeti oldu» (1960-08-13, yer kolu) kaynağı — https://ascleiden.nl/news/infosheets-17-african-countries-gained-independence-1960 · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{f:"1960-08-13",t:"2000-12-31",d:"orta-afrika-cumhuriyeti",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
+{ ad:"Bangi (Bangui)","ic_not":"1889-06-26 → 1889-01-01: günün kaynağı yoktu; kuruluş maddesi (m-028311) yalnız yılı verir, kırılma ve madde birlikte yıla indi · HAVVA1850-0101", tur:"sehir", lat:4.3700, lon:18.5600, g:0, k:0,
+  kur:"1889-01-01",
+  s:[{"f":"1889-01-01","t":"1960-08-13","d":"fransa-cumhuriyet","kaynak":"DEVRALMA (DUNYA-1102 D adımı (c), 3 Kasım 2026): dönemin kapanış kırılmasını anlatan kronoloji maddesi «Fransiz Orta Afrika (Bangui, Bambari, Bria) bagimsiz Orta Afrika Cumhuriyeti oldu» (1960-08-13, yer kolu) kaynağı — https://ascleiden.nl/news/infosheets-17-african-countries-gained-independence-1960 · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil"},{"f":"1960-08-13","t":"2000-12-31","d":"orta-afrika-cumhuriyeti","kaynak":"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}],
   kaynak:"bulunamadı — standart akademik el kitabı; TDV bu taneciği kapsamıyor (§4)" },
 
 { ad:"Duala", tur:"sehir", lat:4.0500, lon:9.7000, g:0, k:0,

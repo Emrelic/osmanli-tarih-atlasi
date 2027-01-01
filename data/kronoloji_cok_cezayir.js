@@ -230,12 +230,12 @@ window.KRONOLOJI_COK_CEZAYIR = [
   gun:"1817 (TDV gün vermez)",
   ic_not_d:"TDV el koymayı 'Napolyon’un 1789’da Mısır’a saldırması' ile tarihliyor; 1789 dizgi hatası (Mısır seferi korpusta 1798). El koyma ayrı madde yapılmadı." },
 
-{ kimlik:"m-015160","toprak":true,  t:"1833-01-01", b:"Emîr Abdülkādir Tilimsân'ı aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["siyasi","konu-siyasi"], yer_id:"Tilimsan", taraflar:["abdulkadir"],
+{ kimlik:"m-015160","kesinlik":"yil","ic_not_ikiz":"HAVVA1850-0101: 1833-07-17 «Abdülkādir, kale dışında Tlemsen'i ele geçirdi.» kaydı aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french. Fondation Napoléon günü 17 Temmuz 1833 verir, TDV yalnız yıl; yıl kaldı.","toprak":true,  t:"1833-01-01", b:"Emîr Abdülkādir Tilimsân'ı aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
+  etiket:["siyasi","konu-siyasi"], yer_id:"Tilimsan", taraflar:["abdulkadir","cezayir-fransiz"],
   d:"Osmanlı askerlerinin ve kuloğullarının iç kaleye çekildiği Tilimsân'ı Emîr Abdülkādir alarak kendi devletine kattı. Batı Cezayir'in en önemli şehri böylece Fransızlara karşı kurulan direniş devletinin parçası oldu.",
-  kaynak:"TDV `tilimsan`: \"Emîr Abdülkādir el-Cezâirî 1833’te Tilimsân’ı alarak kendi topraklarına kattı\"",
+  kaynak:"TDV `tilimsan`: \"Emîr Abdülkādir el-Cezâirî 1833’te Tilimsân’ı alarak kendi topraklarına kattı\" · Fondation Napoléon, Abd el-Kader kronolojisi (napoleon.org; birleşen kayıttan)",
   gun:"1833 (TDV gün vermez)",
-  ic_not_d:"HARİTA: Tilimsan 1830-07-05'te doğrudan fransa-cumhuriyet'e geçiyor. TDV `tilimsan`: Osmanlı idaresi 1833'e kadar, sonra Abdülkādir, Fransız kısmi işgali 1836, Tâfnâ ile iade 1837, kesin işgal 1842." },
+  ic_not_d:"Haritada Tilimsan 1833-01-01’den emirliktedir (HAVVA1850-0101)." },
 
 { kimlik:"m-015198","toprak":true,  t:"1834-07-22", b:"Fransa Kuzey Afrika Genel Valiliği'ni kurdu", tur:"idari", onem:4, dunya:3, kapsam:"dis",
   etiket:["idari","konu-idari"], yer_id:"Cezayir", taraflar:["cezayir-fransiz"],
@@ -250,19 +250,13 @@ window.KRONOLOJI_COK_CEZAYIR = [
   ic_not_ham_gun:"1835 (TDV `cezayir`; gün vermez)", gun:"1835 (yalnız yıl biliniyor)",
   celiski:"TDV `muasker`: \"Muasker 1836 yılında Fransız ordusu tarafından işgal edildi\" || `cezayir` 1835, `muasker` 1836 der." },
 
-{ kimlik:"m-015236","toprak":true,  t:"1837-05-30", b:"Tâfnâ Antlaşması: Fransa Abdülkādir'in batı ve güneydeki hâkimiyetini tanıdı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
-  etiket:["diplomasi","konu-diplomasi"], yer_id:"Tilimsan", taraflar:["cezayir-fransiz"],
-  d:"General Bugeaud'yu yenen Emîr Abdülkādir, Fransa'yı batı ve güney Cezayir'deki hâkimiyetini ve silahlanmasını tanıyan bir antlaşmaya zorladı. Emîr ülkenin üçte ikisine hâkim oldu; Tilimsân da ona bırakıldı. Fransa ise batıdaki kuvvetlerini doğuya kaydırıp aynı yıl Kostantîne'yi aldı. Cezayir, Blida ve Vehran (Oran) Fransa'da kaldı.",
-  kaynak:"TDV «Cezayir»: \"Tâfnâ Antlaşması imzalandı (30 Mayıs 1837)\" · TDV «Abdülkādir el-Cezâirî»: \"30 Mayıs 1837’de Tâfnâ Antlaşması’nı imzalaması, onu memleketin üçte ikisine hâkim kıldı\" · Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french",
-  gun:"30 Mayıs 1837",
-  ic_not_d:"yer_id Tilimsan: antlaşma şehri Abdülkādir'e bıraktığı için (TDV `tilimsan`); imza yeri Tâfnâ ırmağı listede yok.", ic_not_ikiz:"LAB2-3112 birleştirme: cezayir-fransiz künyesindeki 1837-05-30 «Tafna Antlaşması: Fransa Abdülkādir'in Cezayir'in üçte ikisi üzerindeki egemenliğini tanıdı; Cezayir, Blida ve Oran Fransa'da kaldı.» kaydı aynı olaydı, buraya alındı.", ic_not_kaynak:"LAB2-3112 (denetim): önceki kaynak alanı: TDV `cezayir`: \"Tâfnâ Antlaşması imzalandı (30 Mayıs 1837)\" · TDV `abdulkadir-el-cezairi`: \"30 Mayıs 1837’de Tâfnâ Antlaşması’nı imzalaması, onu memleketin üçte ikisine hâkim kıldı\" · Fondation Napoléon, https://www.napoleon.org/en/history-of-the-two-empires/timelines/abd-el-kader-algeria-and-the-french" },
 
-{ kimlik:"m-015344","toprak":true,  t:"1842-01-01", b:"Fransa Tilimsân'ı ikinci kez ve kalıcı olarak işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-015344","kesinlik":"yil","toprak":true,  t:"1842-01-01", b:"Fransa Tilimsân'ı ikinci kez ve kalıcı olarak işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"], yer_id:"Tilimsan", taraflar:["cezayir-fransiz","abdulkadir"],
   d:"Tâfnâ Antlaşması'nı yok sayan Fransızlar Tilimsân'ı yeniden işgal etti; bu kez şehir 1962'ye kadar Fransız idaresinde kaldı. İşgali kabul etmeyen pek çok aile şehri terk edip Fas'a ve Osmanlı ülkelerine göç etti.",
   kaynak:"TDV `tilimsan`: \"Ancak 1842’de antlaşmayı yok sayıp ikinci işgal dönemini başlattılar\"",
   gun:"1842 (TDV gün vermez)",
-  ic_not_d:"Harita Tilimsan'ı 1830-07-05'ten beri Fransız çiziyor; bu kırılma haritada yok." },
+  ic_not_d:"Haritadaki kırılma (emirlikten Fransa’ya) bu maddedir (HAVVA1850-0101)." },
 
 { kimlik:"m-015384","toprak":false,  t:"1844-09-10", b:"Tanca Antlaşması: Fas Abdülkādir'e desteği kesti", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
   etiket:["diplomasi","konu-diplomasi"], yer_id:"Tanca", taraflar:["abdulkadir","cezayir-fransiz"],
@@ -338,4 +332,5 @@ window.KRONOLOJI_COK_CEZAYIR = [
   d:"Medea'nın alınmasından sonra Fransız ordusu 5 Haziran 1840'ta Miliana üzerine yürüdü. Emîr Abdülkādir şehri ateşe verip çekildi; Fransızlar yangını söndürüp surları onardı ve bir garnizon bıraktı.",
   kaynak:"Montrond, Histoire de la conquête de l'Algérie de 1830 à 1847, II (Paris: Marc-Aurel, 1847), archive.org histoiredelacon09montgoog (tam metin OKUNDU)",
   ic_not:"#716. Gün yürüyüş sayımından: çıkış 5 Haziran, iki gün yürüyüş, geçit, ertesi gün varış. Metinde varış günü açık yazılı değil (BEYANLI)." },
+{"kimlik":"m-992701","toprak":true,"t":"1836-01-13","gun":"13 Ocak 1836","kesinlik":"gun","tur":"isgal","onem":3,"dunya":1,"bolge_onem":3,"kapsam":"dis","etiket":["askeri","konu-askeri"],"yer_id":"Tilimsan","taraflar":["cezayir-fransiz","abdulkadir"],"b":"Mareşal Clausel’in ordusu Tilimsan’a girdi","d":"Emîr Abdülkādir ve ona bağlı halk şehri bir gün önce boşalttı. Fransızlar iç kaleye bir garnizon bıraktı; şehir ertesi yıl Tâfnâ Antlaşması’yla emîre geri verildi.","kaynak":"E. Pellissier de Reynaud, Annales algériennes, II (archive.org bub_gb_PwQOAQAAMAAJ, okundu 1.01.2027), s. 43-44 ve Tâfnâ Antlaşması md. 9","ic_not":"İşgal dilimi (isg) bu maddedir · HAVVA1850-0101"}
 ];
