@@ -3382,3 +3382,21 @@ TDV «Fîrûz Şah Halacî»: 17 Ramazan 695 / 19 Temmuz · TDV «Alâeddin Hala
 
 ## Ç-GASYA-0101-9 — Mültan'ın Pîr Muhammed'e teslimi: 1397 / Mayıs 1398 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
 TDV «Tuğluklular»: 1397 (önceki okuma) · W. Haig (ed.), Cambridge History of India III s. 194 (okundu): «In May, 1398, he was compelled to surrender». Aynı yerde Pîr Muhammed'in İndus'u 1397 sonunda geçtiği yazılır. KARAR: sefer 1397 sonu, teslim Mayıs 1398; dilim ay düzeyinde 1398-05-01. Üçüncü kaynak DENENMEDİ. AÇIK.
+
+## Ç-AFRIKA3-0101-1 — Alman koruma mektubu hangi gün verildi (1 Ocak 2027, DUZELT-AFRIKA3-0101)
+Hertslet (1896, s. 303): 17 Şubat 1885 · GHI belge neşri (germanhistorydocs.org, belge 1869): 27 Şubat 1885. KARAR: 27 Şubat. DURUM: KAPALI.
+
+## Ç-AFRIKA3-0101-2 — Agadez Songay’a bağlandı mı (1 Ocak 2027, DUZELT-AFRIKA3-0101)
+TDV «Nijer»: 1515’te bağlandı · UNESCO General History of Africa V (PDF s. 522): seferlerin sonucu belirsiz, 1532 dolayında Bornu boyun eğdirdi. KARAR: bağlılık 1515-1532. DURUM: AÇIK.
+
+## Ç-AFRIKA3-0101-3 — Ravasco Zengibar’ı ne zaman haraca bağladı (1 Ocak 2027, DUZELT-AFRIKA3-0101)
+TDV «Zengibar»: 1530 · UNESCO General History of Africa V (PDF s. 784): 1503. KARAR: 1530 kaldı (TDV’ye karşı ikinci bağımsız kaynak okunmadı). DURUM: AÇIK.
+
+## Ç-AFRIKA3-0101-4 — II. Mwanga nerede öldü (1 Ocak 2027, DUZELT-AFRIKA3-0101)
+TDV: Seyşeller · UNESCO General History of Africa VII (PDF s. 184): Kismayu. Yıl ikisinde de 1903. DURUM: AÇIK.
+
+## Ç-AFRIKA3-0101-5 — Agadez 1916’da Senûsîlerin eline geçti mi (1 Ocak 2027, DUZELT-AFRIKA3-0101)
+TDV «Senûsiyye»: 1 Aralık 1916 - 3 Mart 1917 kurtarıldı · UNESCO General History of Africa VII (PDF s. 323): Aralık 1916’da alındı · Salifou (1972): garnizon 13 Aralık - 3 Mart kuşatıldı, düşmedi. KARAR: metin «saldırdı», el değişimi yok. DURUM: AÇIK.
+
+## Ç-AFRIKA3-0101-6 — Cenne 1766-1790 Bambara mıydı (1 Ocak 2027, DUZELT-AFRIKA3-0101)
+TDV «Cenne»: N’golo Dyara zamanında bir ara · UNESCO General History of Africa V (PDF s. 335): garnizon XVIII. yüzyıl boyunca rahatsız edilmedi. KARAR: TDV dönemi kaldı. DURUM: AÇIK.

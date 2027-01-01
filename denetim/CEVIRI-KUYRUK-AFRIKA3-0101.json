@@ -1,0 +1,242 @@
+{
+ "not": "Afrika 3 paketi (01.01.2027): metni, günü değişen, yeni ya da silinen maddeler",
+ "maddeler": [
+  {
+   "kimlik": "m-026241",
+   "dosya": "data/devletler.js",
+   "t": "1751-01-01"
+  },
+  {
+   "kimlik": "m-028274",
+   "dosya": "data/devletler.js",
+   "t": "1887-03-25",
+   "eski_t": "1887-01-01"
+  },
+  {
+   "kimlik": "m-028142",
+   "dosya": "data/devletler.js",
+   "t": "1880-09-10"
+  },
+  {
+   "kimlik": "m-028623",
+   "dosya": "data/devletler.js",
+   "t": "1900-06-26"
+  },
+  {
+   "kimlik": "m-028352",
+   "dosya": "data/devletler.js",
+   "t": "1890-07-01",
+   "eski_t": "1890-11-04"
+  },
+  {
+   "kimlik": "m-027312",
+   "dosya": "data/devletler.js",
+   "t": "1834-01-01"
+  },
+  {
+   "kimlik": "m-028670",
+   "dosya": "data/devletler.js",
+   "t": "1903-06-25",
+   "eski_t": "1903-01-01"
+  },
+  {
+   "kimlik": "m-017174",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1916-12-01"
+  },
+  {
+   "kimlik": "m-028539",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1897-05-01"
+  },
+  {
+   "kimlik": "m-016534",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1893-02-12"
+  },
+  {
+   "kimlik": "m-027991",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1871-10-27",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-027722",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1861-01-01",
+   "eski_t": "1860-01-01",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-028094",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1879-10-11",
+   "eski_t": "1878-01-01",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-959920",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1881-08-08",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-028545",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1898-01-01",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-959921",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1902-05-31",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-027188",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1826-06-15",
+   "eski_t": "1826-01-01",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-028226",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1885-06-05",
+   "eski_t": "1884-09-10",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-959922",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1885-02-27",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-028354",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1890-07-01",
+   "eski_t": "1890-11-04",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-959923",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1316-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959924",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1870-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-026220",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1742-01-01",
+   "eski_t": "1749-01-01",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-959925",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1857-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-027063",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1818-01-01",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-028718",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1905-01-01",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-028145",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1880-10-03",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-959926",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1890-06-30",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-028522",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1898-01-01",
+   "eski_t": "1897-01-01",
+   "eski_dosya": "data/devletler.js"
+  },
+  {
+   "kimlik": "m-007868",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1300-01-01"
+  },
+  {
+   "kimlik": "m-018658",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1960-08-15"
+  },
+  {
+   "kimlik": "m-010574",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1515-01-01"
+  },
+  {
+   "kimlik": "m-023652",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1300-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-024825",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1494-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028712",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1904-10-03",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025101",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1530-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028245",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1885-06-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-029352",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1923-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028607",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1900-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028614",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1900-03-10",
+   "silindi": true
+  }
+ ]
+}
