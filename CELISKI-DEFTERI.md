@@ -3606,3 +3606,6 @@ Gûşi Han'ın Çogtu'yu yenmesi: HCCA V 1637 · kotobank 顧実汗 1636 kışı
 
 ## Ç-DOGUASYA5-0101-3 (m-025407, 1 Ocak 2027)
 Odawara'nın teslimi: kotobank 世界大百科 ve 日本大百科全書 çizelgesi 7. ay · 日本大百科全書 maddesi 6. ay sonu. KARAR: 7. ay, ay düzeyi.
+
+## Ç-SEVERIN-0101 — Severin Kalesi'nin sahibi, 1359-1524 (1 Ocak 2027)
+Pesty II (1878), s. 525-530: Eflak eli 1368-1376; 1390-1393 Macar; 1420 dolayında kısa Osmanlı; 1424'ten 1524'e Macar · Iusztin (2016), s. 387-388: Eflak 1359-1375, 1382-1386, 1397-1419; Macar 1376, 1387-1393, 12 Kasım 1419 ve 1424-1524 · Drăghici-Vasilescu (Princeton 2025): Eflak 1357-1376, 1419'dan sonra Macar, Ağustos 1524 düşüş. KARAR: belgeye dayalı tablo (Iusztin); 1419-1524 Macaristan'da üç kaynak birleşir. 1458'de kale Macar'dır, çevresi Eflak'tır.

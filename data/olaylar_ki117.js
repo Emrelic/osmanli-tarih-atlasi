@@ -46,7 +46,7 @@ window.OLAYLAR_KI117 = [
   ic_not_d:"Setton, Venice, Austria, and the Turks (1991) s.374-377: 17 Eylül 1690. Kanina'ya özgü gün bulunamadı (Avlonya ile birlikte).",
   kaynak:"avlonya", duygu:["😔"] },
 { taraflar: ["osmanli"], kimlik:"m-012953","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1690-08-29", k:"fetih", etiket:["toprak-kazanc","konu-askeri"],
-  b:"Dursun Mehmed Paşa Vidin'e girdi — Tuna kıyısı yeniden Osmanlı'da", gun:"29 Ağustos 1690", yer:"Vidin", yer_id:"Vidin", kisiler:"Dursun Mehmed Paşa, Mezemorta Hüseyin Paşa",
+  b:"Dursun Mehmed Paşa Vidin'e girdi — Tuna kıyısı yeniden Osmanlı'da", gun:"29 Ağustos 1690", yer:"Vidin, Kladovo, Donji Milanovac", ic_not_yer:"Donji Milanovac: gün komşudan, Kladovo zinciri; kendi günü okunmadı, BEYANLI YAKLAŞIKLIK · duzelt-severin-0101 · G. Simić, «Malo i Veliko utvrđenje Fetislam u Kladovu», Saopštenja XVIII (1986, okundu), s. 116: Avusturya elinde 1690'a dek · duzelt-severin-0101", yer_id:"Vidin", kisiler:"Dursun Mehmed Paşa, Mezemorta Hüseyin Paşa",
   d:"Fâzıl Mustafa Paşa'nın karşı taarruzunda Karaman mutasarrıfı Dursun Mehmed Paşa'nın kara ordusu ve Mezemorta Hüseyin Paşa'nın Tuna donanması Vidin'i Avusturya'dan geri aldı.",
   ic_not_d:"Gün: Bánlaky 0017/1463 (29 Ağustos 1690 teslim) ve Röder, Feldzüge wider die Türken II. TDV vidin yalnız 'bir yıl geçmeden' der.",
   kaynak:"vidin", duygu:["🎉"] },

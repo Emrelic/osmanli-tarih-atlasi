@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3230,
+  "madde": 3258,
   "silinen": 880,
   "kunye": 98
  },
@@ -13567,6 +13567,18 @@
    "d": "Philip, dükalık üzerindeki hakları Görlitzli Elisabeth'ten satın almıştı; Saksonya dükü de hak iddia ediyordu. Burgonya kuvvetleri Lüksemburg kentini 21 Kasım'ı 22 Kasım'a bağlayan gece bir baskınla aldı. Dükalığın meclisi 1451'de yeni hükümdara yemin etti."
   },
   {
+   "kimlik": "m-009612",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1444-08-15",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yer": "Semendire, Golubac, Donji Milanovac"
+  },
+  {
    "kimlik": "m-009650",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1448-01-01",
@@ -16428,6 +16440,18 @@
    "d": "Evrengzîb'in Bîcâpur'u almasıyla Kalyani de Bâbürlü yönetimine girdi."
   },
   {
+   "kimlik": "m-012935",
+   "dosya": "data/olaylar_ek3.js",
+   "t": "1689-08-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Sırbistan, Pasarofça (Požarevac), Golubac"
+  },
+  {
    "kimlik": "m-012938",
    "dosya": "data/kronoloji_sinir_asya.js",
    "t": "1689-09-06",
@@ -16441,6 +16465,42 @@
    ],
    "d": "Rusya ile Mançu İmparatorluğu arasındaki ilk sınır bu antlaşmayla kuruldu: hat Argun'u Şilka'ya kadar izledi, oradan kuzeye dönüp Yablonovıy ve Stanovoy sıradağlarının su ayrımıyla Pasifik'e uzandı. Mançular Rusları Amur'daki karakollarını bırakmaya zorladı; yine de Rusya yaklaşık 230.000 km² toprağın hakkını kazandı. Uda ırmağı ile dağlar arasındaki ırmakların aidiyeti açık bırakıldı.",
    "yer": "Hailar"
+  },
+  {
+   "kimlik": "m-012943",
+   "dosya": "data/olaylar_p0037.js",
+   "t": "1689-10-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Vidin, Donji Milanovac"
+  },
+  {
+   "kimlik": "m-012953",
+   "dosya": "data/olaylar_ki117.js",
+   "t": "1690-08-29",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yer": "Vidin, Kladovo, Donji Milanovac"
+  },
+  {
+   "kimlik": "m-012957",
+   "dosya": "data/olaylar_ek3.js",
+   "t": "1690-09-27",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Sırbistan, Niş, Golubac"
   },
   {
    "kimlik": "m-012970",
@@ -16675,6 +16735,42 @@
    "d": "Bengal'den gelen Ramanandî öğretisini benimseyen kral Pamheiba (Garîb Nevâz), Meitei geleneksel inancının (Sanamahi) yerine Vaişnava tapınmasını geçirdi ve saray içinde dirençle karşılaştı; eski kutsal metinler yakıldı ve Bengal alfabesi resmî yazı oldu. Manipûr kültüründe bugün de tartışılan bu kopuş, bir kralın kararıyla gerçekleşti."
   },
   {
+   "kimlik": "m-013265",
+   "dosya": "data/olaylar_senusi_0919.js",
+   "t": "1717-08-27",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yer": "Orsova, Tuna, Kladovo, Donji Milanovac"
+  },
+  {
+   "kimlik": "m-013269",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1717-08-18",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Belgrad, Orašac (Aranđelovac), Takova (Takovo), Golubac"
+  },
+  {
+   "kimlik": "m-013278",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1718-07-21",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yer": "Pasarofça (Požarevac), Sırbistan, Kladovo, Negotin"
+  },
+  {
    "kimlik": "m-013304",
    "dosya": "data/kronoloji_italya.js",
    "t": "1720-08-02",
@@ -16881,6 +16977,18 @@
    "d": "Thane, Portekiz'in Bassein çevresindeki topraklarıyla birlikte Maratha hâkimiyetine girdi."
   },
   {
+   "kimlik": "m-013517",
+   "dosya": "data/olaylar_ek17.js",
+   "t": "1738-08-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Semendire, Yagodina, Kragujevac, Çaçak, Golubac"
+  },
+  {
    "kimlik": "m-013535",
    "dosya": "data/olaylar_p0056.js",
    "t": "1739-08-28",
@@ -16891,6 +16999,18 @@
     "KUTSAL-0101"
    ],
    "d": "1739 seferinde Rus ana ordusu Mareşal Münnich komutasında Lehistan toprağından geçerek Boğdan'a girdi ve Hotin yakınındaki Stavuçani'de Serasker Veli Paşa'nın ordusunu ağır bir yenilgiye uğrattı. Bu savaşın hemen ardından Hotin kalesi Ruslara teslim oldu ve Rus kuvvetleri Eylül başında Yaş'a girdi. Ancak Avusturya'nın ayrı barış yapması üzerine savaş, Eylül'de imzalanan Belgrad Antlaşması ile sona erdi; Hotin Osmanlı'ya geri verildi."
+  },
+  {
+   "kimlik": "m-013536",
+   "dosya": "data/olaylar.js",
+   "t": "1739-09-18",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yer": "Belgrad, Kladovo, Negotin, Donji Milanovac"
   },
   {
    "kimlik": "m-013538",
@@ -18132,6 +18252,18 @@
    "d": "Kotlyarevski komutasındaki Ruslar Erkivan'ı, ardından 13 Ocak 1813'te Lenkeran'ı aldı; Gülistan ile hanlığın büyük kısmı Rusya'ya geçti."
   },
   {
+   "kimlik": "m-014700",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1813-10-05",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yer": "Belgrad ve Semendire sancağı, Kladovo, Golubac, Donji Milanovac"
+  },
+  {
    "kimlik": "m-014707",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1813-10-24",
@@ -18812,12 +18944,14 @@
    "dosya": "data/olaylar_ek.js",
    "t": "1830-10-17",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "DOGUASYA4-0101"
    ],
-   "d": "Edirne Antlaşması'nın Sırbistan'a dair hükmü gereği çıkarılan hatt-ı hümâyun, Miloš Obrenović'i irsî knez tanıdı ve Sırbistan'ı iç işlerinde serbest, dışta Osmanlı'ya bağlı özerk bir prenslik hâline getirdi. Hükümler: knezlik babadan oğula geçecek, yıllık vergi maktû ödenecek, Sırp meclisi kendi iç idaresini kuracak, kilise özerk olacak; buna karşılık Belgrad, Semendire, Şabac, Böğürdelen ve Fethülislâm kalelerinde Osmanlı garnizonları kalacaktı. Bu ikili yapı 1867'de garnizonların çekilmesine kadar sürdü. Belgrad şehri özerk Sırbistan'a katıldı; Kalemegdan kalesi 1867'ye kadar Osmanlı garnizonunda kaldı."
+   "d": "Edirne Antlaşması'nın Sırbistan'a dair hükmü gereği çıkarılan hatt-ı hümâyun, Miloš Obrenović'i irsî knez tanıdı ve Sırbistan'ı iç işlerinde serbest, dışta Osmanlı'ya bağlı özerk bir prenslik hâline getirdi. Hükümler: knezlik babadan oğula geçecek, yıllık vergi maktû ödenecek, Sırp meclisi kendi iç idaresini kuracak, kilise özerk olacak; buna karşılık Belgrad, Semendire, Şabac, Böğürdelen ve Fethülislâm kalelerinde Osmanlı garnizonları kalacaktı. Bu ikili yapı 1867'de garnizonların çekilmesine kadar sürdü. Belgrad şehri özerk Sırbistan'a katıldı; Kalemegdan kalesi 1867'ye kadar Osmanlı garnizonunda kaldı.",
+   "yer": "Belgrad, Golubac, Donji Milanovac"
   },
   {
    "kimlik": "m-015099",
@@ -18890,6 +19024,18 @@
     "DOGUASYA4-0101"
    ],
    "d": "Torosların Çukurova kapısı Gülek Boğazı Mısır ordusunun eline geçti. İbrâhim Paşa İçil Sancağı'na kendi mütesellimini atadı ve sahildeki bütün iskeleler Mısır denetimine girdi; atama günü kesin değil. Kütahya kararında yalnız Adana muhassıllığı geçtiği için Mısır'ın İçil'deki denetimi Anadolu tahliyesiyle sona erdi."
+  },
+  {
+   "kimlik": "m-015162",
+   "dosya": "data/kronoloji_cok_sirbistan.js",
+   "t": "1833-01-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yer": "Negotin, Kladovo"
   },
   {
    "kimlik": "m-015201",
@@ -36003,6 +36149,18 @@
    "yer": "Aksu (Tarım), Yulduz havzası"
   },
   {
+   "kimlik": "m-948004",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1807-01-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Belgrad ve Semendire sancağı, Golubac, Donji Milanovac"
+  },
+  {
    "kimlik": "m-948013",
    "dosya": "data/olaylar_ek5.js",
    "t": "1689-10-21",
@@ -46609,6 +46767,291 @@
    "d": "Tümamiral Richard Thomas ile III. Kamehameha 31 Temmuz 1843'te iade maddelerinde anlaştı; Hawaii'nin egemenliği krala döndü.",
    "gun": "31 Temmuz 1843",
    "yer": "Honolulu, Hilo, Lahaina, Waimea (Kauai)"
+  },
+  {
+   "kimlik": "m-997801",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1359-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Severin Kalesi Eflak voyvodasının elinde",
+   "d": "Macar krallığının Severin banlığı 1359’da boş kaldı; Tuna kıyısındaki Severin Kalesi Eflak voyvodası Nicolae Alexandru’nun elindeydi.",
+   "gun": "Yalnız yılı biliniyor",
+   "yer": "Turnu Severin"
+  },
+  {
+   "kimlik": "m-997802",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1376-01-25",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Macar kralı Severin Kalesi’ni Eflak’tan geri aldı",
+   "d": "Kral I. Lajos, Vladislav Vlaicu ile savaşın ardından Severin Kalesi’ni geri aldı. Yeni ban Ioan Treutel’in ilk belgesi 25 Ocak 1376 tarihlidir.",
+   "gun": "25 Ocak 1376 (yeni banın ilk belgesi)",
+   "yer": "Turnu Severin"
+  },
+  {
+   "kimlik": "m-997803",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1382-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Severin yeniden Eflak’a bağlandı",
+   "d": "Severin Kalesi I. Radu döneminde, büyük olasılıkla 1382’de yeniden Eflak’a geçti. Macar banları on bir yıl belgelerde görünmez.",
+   "gun": "Yalnız yılı biliniyor",
+   "yer": "Turnu Severin"
+  },
+  {
+   "kimlik": "m-997804",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1387-02-11",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Severin’de Macar banları yeniden görevde",
+   "d": "Severin banlığı on bir yıl boş kaldıktan sonra 1387’de yeniden dolduruldu; Ladislau ve Ştefan Losonci 11 Şubat 1387’de ban olarak geçer.",
+   "gun": "11 Şubat 1387 (banların ilk belgesi)",
+   "yer": "Turnu Severin"
+  },
+  {
+   "kimlik": "m-997805",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1397-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Severin Mircea’nın elinde",
+   "d": "Severin Kalesi 1397’den başlayarak Eflak voyvodası Mircea’nın elindeydi.",
+   "gun": "Yalnız yılı biliniyor",
+   "yer": "Turnu Severin"
+  },
+  {
+   "kimlik": "m-997806",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1419-11-12",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Kral Zsigmond Severin Kalesi’ne girdi",
+   "d": "Macar kralı Zsigmond Orşova yakınındaki ordugâhından Severin’e geçti ve kalede dokuz gün kaldı. Kale bundan sonra, kısa kesintilerle, 1524’e kadar Macar krallığının sınır kalesi oldu. Oltenya banlığının merkezi Severin’den sonra Strehaia oldu.",
+   "gun": "12 Kasım 1419",
+   "yer": "Turnu Severin, Strehaia"
+  },
+  {
+   "kimlik": "m-997807",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1524-08-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Severin Kalesi Osmanlı’nın eline geçti",
+   "d": "Balı Bey’in kuvvetleri Tuna kıyısındaki Severin Kalesi’ni alıp yıktı; kalede Macar idaresi sona erdi. Balı Bey karşı kıyıda Fethülislâm Kalesi’ni yaptırmıştı.",
+   "gun": "Ağustos 1524",
+   "yer": "Turnu Severin"
+  },
+  {
+   "kimlik": "m-997808",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1810-07-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Kladovo Kalesi Sırplara teslim oldu",
+   "d": "Petar Dobrnjac komutasındaki 3000 Sırp, Rus yardımıyla Kladovo Kalesi’ni kuşattı. İbrahim Bey garnizonuyla birlikte silah bıraktı. Kale 1813’e kadar Sırpların elinde kaldı.",
+   "gun": "Temmuz 1810",
+   "yer": "Kladovo"
+  },
+  {
+   "kimlik": "m-997809",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1390-11-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Golubac Kalesi Osmanlı’nın eline geçti",
+   "d": "Tuna kıyısındaki Macar kalesi Golubac, Kral Zsigmond’un Sırbistan’a girdiği günlerde Türklerin eline geçti. Zsigmond 1392’de kaleyi kuşattı.",
+   "gun": "Kasım 1390 dolayı",
+   "yer": "Golubac"
+  },
+  {
+   "kimlik": "m-997810",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1404-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Golubac Sırp Despotluğu’na geçti",
+   "d": "Despot Stefan Lazarević, Macar kralı Zsigmond’un tâbisi olduğu yıllarda Golubac’ı da aldı. Despotluğun sınırı Tuna boyunca doğuda Poreçka nehrine ve Miroç dağına ulaştı.",
+   "gun": "1403-1404 dolayı",
+   "yer": "Golubac, Donji Milanovac"
+  },
+  {
+   "kimlik": "m-997811",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1427-11-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Golubac komutanı Jeremija kaleyi Osmanlı’ya bıraktı",
+   "d": "Despot Stefan’ın ölümünden sonra Golubac Macaristan’a verilecekti. Kale komutanı Jeremija bunun için 12.000 duka istedi; Kral Zsigmond reddedince kaleyi Osmanlı’ya bıraktı. Zsigmond’un 1428’deki kuşatması sonuç vermedi.",
+   "gun": "1427 güzünün sonu",
+   "yer": "Golubac"
+  },
+  {
+   "kimlik": "m-997812",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1438-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Despot Đurađ Tuna kıyısındaki Vişesav’ı Osmanlı’ya bıraktı",
+   "d": "Despot Đurađ, Osmanlı akınlarını yatıştırmak için 1438’de Ždrelo ile Vişesav Kalesi’ni Osmanlı’ya bıraktı. Vişesav’ın Poreçka nehrinin Tuna’ya döküldüğü yerin yakınında olduğu sanılıyor.",
+   "gun": "Yalnız yılı biliniyor",
+   "yer": "Donji Milanovac"
+  },
+  {
+   "kimlik": "m-997813",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1458-05-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Mahmud Paşa’nın seferinde Vişesav ve Ostroviça alındı",
+   "d": "Mahmud Paşa komutasındaki Osmanlı ordusu Resava’dan sonra aynı ay Tuna kıyısındaki Vişesav’ı, Avala’daki Jrnov’u, Ostroviça’yı ve Rudnik’i aldı.",
+   "gun": "Mayıs 1458",
+   "yer": "Donji Milanovac"
+  },
+  {
+   "kimlik": "m-997814",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1458-08-20",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Golubac kesin olarak Osmanlı’ya geçti",
+   "d": "Macaristan’a en önemli geçidi tutan Golubac Kalesi, Mahmud Paşa’nın Sırbistan seferinde Osmanlı’ya teslim oldu. Haber Kral Mátyás’a 24 Ağustos’ta ulaştı.",
+   "gun": "20 Ağustos 1458 dolayı",
+   "yer": "Golubac"
+  },
+  {
+   "kimlik": "m-997815",
+   "dosya": "data/kronoloji_sinir_balkan2_3012.js",
+   "t": "1596-10-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "SEVERIN-0101"
+   ],
+   "yeni": true,
+   "b": "Mihai Tuna’yı Turnul’da geçip orayı yıktı",
+   "d": "Eflak voyvodası Mihai 12.000 kişiyle Osmanlı’ya karşı yürüdü, Tuna’yı Turnul yakınında geçti ve burayı yıktı. Tarihçi Frigyes Pesty burayı Severin sayar; Osmanlı idaresinin bu tarihte bittiği kesin değildir.",
+   "gun": "1596 güzü",
+   "yer": "Turnu Severin"
   }
  ],
  "kunyeler": [
