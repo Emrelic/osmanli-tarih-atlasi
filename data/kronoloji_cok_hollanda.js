@@ -425,12 +425,6 @@ window.KRONOLOJI_COK_HOLLANDA = [
   kaynak:"Britannica «Spanish Fury»; Wikipedia «Spanish Fury» · ikincil" },
 
 
-{ kimlik:"m-013124","toprak":true,  t:"1706-05-23", b:"Ramillies Muharebesi — Marlborough Güney Hollanda'yı aldı", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
-  devlet:"ispanya", devletler:["ispanya","ingiltere","hollanda","fransa"], yer_id:"Leuven",
-  gun:"23 Mayıs 1706",
-  d:"23 Mayıs 1706'da Marlborough Brabant'ta Ramillies'te Fransa–Bourbon İspanya ordusunu yendi; Brüksel, Anvers ve Gent Müttefik denetimine girdi (Habsburg adayı III. Carlos adına). Çarpışma süvari hamleleriyle belirlendi ve zafer, müttefiklerin İspanyol Hollandası'nın neredeyse tamamından Fransızları atmasını sağladı.",
-  kaynak:"Britannica «Battle of Ramillies» · ikincil · National Army Museum, «War of the Spanish Succession» https://www.nam.ac.uk/explore/spanish-succession — «Ramillies, 23 May 1706»" },
 
 { kimlik:"m-013143","toprak":false,  t:"1708-07-11", b:"Oudenaarde Muharebesi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
@@ -440,12 +434,12 @@ window.KRONOLOJI_COK_HOLLANDA = [
   kaynak:"Britannica «Battle of Oudenaarde» · ikincil · National Army Museum, «War of the Spanish Succession» https://www.nam.ac.uk/explore/spanish-succession — «Oudenarde, 11 July 1708»" },
 
 
-{ kimlik:"m-013594","toprak":true,  t:"1745-05-11", b:"Fontenoy Muharebesi — Fransa Avusturya Hollandası'na girdi", tur:"savas",
+{ kimlik:"m-013594","toprak":true,  t:"1745-05-11", b:"Fontenoy Muharebesi: Fransa Avusturya Hollandası’nı işgale başladı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"avusturya-hollandasi", devletler:["avusturya-hollandasi","fransa","ingiltere"], yer_id:"Tournai",
   gun:"11 Mayıs 1745",
-  d:"11 Mayıs 1745'te Tournai yakınında Fontenoy'da Fransa Saksonya Mareşali komutasında Pragmatik Ordu'yu (İngiliz-Hollanda-Hannover) yendi; Fransızlar Avusturya Hollandası'nın büyük kısmını 1748'e dek işgal etti. Cumberland komutasındaki ordu Tournai'yi kurtarmak için saldırmış, ağır kayıpla geri çekilmişti; yenilgi İngiltere'nin kıtadaki savaşa katılımını fiilen bitirdi.",
-  kaynak:"Britannica «Battle of Fontenoy» · ikincil · National Army Museum, «War of the Austrian Succession» https://www.nam.ac.uk/explore/war-austrian — «On 11 May, Cumberland clashed with Marshal Maurice de Saxe's French Army at Fontenoy»", ic_not:"Gün iki bağımsız kaynakta 11 Mayıs 1745 (NAM dahil): çift teyit." },
+  d:"Fransa, Tournai yakınındaki Fontenoy’da İngiliz, Hollanda, Hannover ve Avusturya birliklerinden oluşan orduyu yendi. Cumberland’ın komutasındaki bu ordu Tournai’yi kurtarmak için saldırmış, ağır kayıpla geri çekilmişti. Fransa izleyen iki yılda Avusturya Hollandası’nın büyük bölümünü işgal etti ve 1749 başına kadar elinde tuttu.",
+  kaynak:"H. Pirenne, Geschiedenis van België, V (dbnl.org/tekst/pire002gesc05_01/pire002gesc05_01_0010.php) · Comte Pajol, Les guerres sous Louis XV, c. III (Paris 1884; archive.org/details/guerressouslouis03pajo) · National Army Museum, «War of the Austrian Succession» https://www.nam.ac.uk/explore/war-austrian — «On 11 May, Cumberland clashed with Marshal Maurice de Saxe's French Army at Fontenoy»", ic_not:"Gün: National Army Museum 11 Mayıs 1745 der. Kaynaktaki genel ansiklopedi atfı birleştirmede çıkarıldı (kaynak kuralı)." },
 
 { kimlik:"m-015119","toprak":false,  t:"1831-08-02", b:"On Gün Seferi — Hollanda Belçika'ya girdi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],

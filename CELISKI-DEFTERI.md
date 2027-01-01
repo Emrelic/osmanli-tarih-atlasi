@@ -3226,7 +3226,19 @@ C. Bougeard, «Lieux de mémoire et traces de la Seconde Guerre mondiale en Bret
 
 ## Ç-FRANSA-0101-2 — Montpellier hangi gün boşaldı (1 Ocak 2027, DUZELT-FRANSA-0101)
 Musée de la Résistance en ligne, «Les libérations régionales» (okundu): 22 Ağustos 1944 · Archives départementales de l’Hérault (2012): 21 Ağustos · Études héraultaises 45 (2015), s. 135 (okundu): 21 Ağustos akşamı kentte silahlı Alman askeri kalmadı. Aynı derginin 2024 özel sayısı kesin kurtuluşu 23 Ağustos sayar (yalnız özet okundu). KARAR: 21 Ağustos, işgalin fiilen bittiği gün. DURUM: KAPALI.
-Künye ve Addis Standard: 1891 · öteki atlas maddesi: 1897 · UNESCO General History of Africa VII (PDF s. 294): 12 Şubat 1893'ten önce. KARAR: 1891. DURUM: AÇIK (1897 elendi, yıl akademik teyit bekliyor).
+
+## Ç-KASA-0101-1..5 — KASA'nın Batı Avrupa çelişkileri, veriye uygulama (1 Ocak 2027, DUZELT-BATI-0101)
+- Ç-KASA-0101-1 (Anvers 1794): Verhaegen 23 Temmuz Fransız girişini, Fortescue 24 Temmuz İngiliz çekilişini tarihler; iki ayrı olay olabilir. KARAR: 23 Temmuz. DURUM: KAPALI
+- Ç-KASA-0101-2 (A Coruña 1809): Oman 19 Ocak, Perot 20 Ocak. KARAR: veride duran 19 Ocak kaldı; üçüncü kaynak okunmadı. DURUM: AÇIK
+- Ç-KASA-0101-3 (Belçika 1745-1746): KARAR: Pajol (askerî tarih, belgeye dayalı) Tournai 23 Mayıs, Brüksel 20 Şubat, Mons 10 Temmuz; Pirenne'in günleri kayıtta beyan edildi. DURUM: KAPALI
+- Ç-KASA-0101-4 (Malaka): KARAR: egemenlik 17 Mart 1824 imza günü, fiilî teslim 1 Mart 1825 (Newbold s. 151; s. 225 Nisan der). Bağımsız ikinci kaynak yok. DURUM: AÇIK
+- Ç-KASA-0101-5 (Güney İskoçya 1334): KARAR: 12 Haziran kaldı; MacInnes'in Şubat'ı meclis kararını tarihliyor olabilir, Daniels tezi bu turda okunmadı. DURUM: AÇIK
+
+## Ç-BATI-0101-1 — Dikhil postası 1927'de mi, 1928'de mi kuruldu (1 Ocak 2027, DUZELT-BATI-0101)
+S. Imbert-Vier (CIEA7, Lizbon 2010), s. 9: 1928 · Académie des sciences d'outre-mer, Ganta kitabı tanıtımı: 1928 · È. Roy, ANOM fon tanıtımı (Tsingy): 1927. KARAR: 1928; harita zaten 1885 himaye antlaşmasını esas alır, renk etkilenmez. DURUM: KAPALI
+
+## Ç-BATI-0101-2 — Desterro (Florianópolis) hangi gün vila oldu (1 Ocak 2027, DUZELT-BATI-0101)
+A. L. Santos (doktora tezi, UFSC 2009) bir yerde 23 Mart, bir yerde 26 Mart 1726 verir. Üçüncü kaynak okunmadı; kayıtta yalnız yıl geçer, renk etkilenmez. DURUM: AÇIK
 
 ## Ç-KAZAN-1552 — Kazan ne gün düştü (1 Ocak 2027, DUZELT-TOPRAKSIZ-0101)
 TDV kazan-hanligi: 15 Ekim 1552 · D. A. Kotlyarov (2012), H. Ertürk (MANAS 15/2, 2026): 2 Ekim 1552 (eski takvim; yeni takvimde 12 Ekim, TDV günü iki takvimle de tutmuyor). KARAR: 2 Ekim 1552 (MACAIR, m-011230). DURUM: AÇIK (TDV günü farkı açıklanmadı).

@@ -8858,14 +8858,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Leshou",
+  "yer": "Leshou, Nantou (Xin’an)",
   "yer_id": "Leshou (Xianxian)",
   "etiket": [
    "toprak-degisimi",
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti.", "ic_not_d":"LAB-3112 d’den taşındı: dahil 119 yerleşim)",
+  "d": "Leshou yerleşiminin sahibi Qing Hanedanı (Mançu) iken Çin Cumhuriyeti oldu. Bu olayla Qing İmparatorluğu'nun bütün toprakları (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kanton’un güneyindeki Nantou da bu topraklar arasındaydı.", "ic_not_d":"LAB-3112 d’den taşındı: dahil 119 yerleşim)",
   "kaynak": "Qing hanedanı fermanı, «清帝遜位詔書» (zh.wikisource.org/wiki/清帝退位詔書; açıldı, okundu): «特率皇帝將統治權公諸全國，定為共和立憲國體» — «宣統三年十二月二十五日 中華民國元年（1912年）2月12日» | BEYANLI YAKLAŞIKLIK: 1937–45 Japon işgali (Geçici Hükûmet / Kuzey Çin yönetimleri) ve 1945–49 iç savaş (Hebei’nin fiilî denetimi) hanedan/cumhuriyet düzeyinde izlenmedi; Çin Cumhuriyeti adı yazıldı. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1912, ch. 11 China, giriş notu (https://history.state.gov/historicaldocuments/frus1912/ch11) ; Qing tahttan çekilme fermanı 清帝遜位詔書 (maddenin mevcut kaynağı)",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -8883,14 +8883,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Leshou",
+  "yer": "Leshou, Nantou (Xin’an)",
   "yer_id": "Leshou (Xianxian)",
   "etiket": [
    "toprak-degisimi",
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Çin Cumhuriyeti iken Çin Halk Cumhuriyeti oldu. Bu ilânla Pekin, Tiencin, Mukden, Şanghay, Nanking, Xi'an, Lanzhou ve Ürümçi dahil KKP denetimindeki Çin, Çin Halk Cumhuriyeti'ne geçti.", "ic_not_d":"LAB-3112 d’den taşındı: önceki metin: «83 yerleşim (KKP denetimindeki Çin)»",
+  "d": "Leshou yerleşiminin sahibi Çin Cumhuriyeti iken Çin Halk Cumhuriyeti oldu. Bu ilânla Pekin, Tiencin, Mukden, Şanghay, Nanking, Xi'an, Lanzhou ve Ürümçi dahil KKP denetimindeki Çin, Çin Halk Cumhuriyeti'ne geçti. Hong Kong sınırındaki Nantou da aynı zincirde yer alır.", "ic_not_d":"LAB-3112 d’den taşındı: önceki metin: «83 yerleşim (KKP denetimindeki Çin)»",
   "kaynak": "«中華人民共和國中央人民政府公告» (zh.wikisource.org/wiki/中華人民共和國中央人民政府公告; açıldı, okundu): «一九四九年十月一日 … 宣告中華人民共和國的成立，並決定北京爲中華人民共和國的首都。» | BEYANLI YAKLAŞIKLIK: Hebei’nin fiilî KKP denetimi 1947–Ocak 1949 (Pekin); Hejian/Leshou için yer-özgü tarih açılan kaynaklarda yok, ilan günü işaret. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1949, Vol. VIII (The Far East: China), d619, Clubb'dan Dışişlerine, Peiping 1 Ekim 1949 (https://history.state.gov/historicaldocuments/frus1949v08/d619) ; FRUS 1949 Vol. VIII, bölüm VIII başlığı (7 Ekim–31 Aralık 1949) (https://history.state.gov/historicaldocuments/frus1949v08/ch8)",
   "kesinlik": "gun",
   "sinir_id": [],

@@ -13,12 +13,6 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"Letters and Papers, Foreign and Domestic, Henry VIII, vol. 1 (1509-1514), British History Online, «Henry VIII: August 1513, 11-20» https://www.british-history.ac.uk/letters-papers-hen8/vol1/pp984-997 — no. 2204 (Venedik, 25 Ağu. 1513): «On 16 Aug. 1,000 men of arms who went to succour Terouenne were defeated and Longueville was taken prisoner»; no. 2198: Thérouanne açlıktan teslim oldu",
   ic_not:"Gün Venedik yazışmalarını özetleyen takvimde okundu (tek sayfada). 'Mahmuzlar Savaşı' adı sayfada geçmez; ad tanıma ikincil gelenektir. 1582 öncesi: kaynaktaki gün yazıldı (Jülyen). İkinci bağımsız teyit yok.", yer_kon:[50.636, 2.259], ic_not_odak:"ORTAAVRUPA-3112: Thérouanne (Pas-de-Calais); atlasta yerleşimi yok" },
 
-{ taraflar: ["ingiltere", "fransa"], kimlik:"m-038873","toprak":true,  t:"1706-05-23", b:"Ramillies Savaşı — Marlborough Fransızları bozdu, İspanyol Hollandası düştü", tur:"savas",
-  onem:4, dunya:3, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri"],
-  yer_id:"", odak_yer:["Leuven"],
-  d:"İspanya Veraset Savaşı'nda Marlborough Dükü komutasındaki müttefik ordu Ramillies'te Fransız ordusunu süvari çarpışmasıyla bozdu. Zafer, müttefiklerin İspanyol Hollandası'nın neredeyse tamamından Fransızları atmasını sağladı.",
-  kaynak:"National Army Museum, «War of the Spanish Succession» https://www.nam.ac.uk/explore/spanish-succession — «Ramillies, 23 May 1706»; Fransızlar «routed», 18.000 kayıp (Marlborough 3.600), İspanyol Hollandası'nın neredeyse tamamı alındı",
-  ic_not:"Gün tek kaynakta okundu. Kıtada çarpışma: Gregoryen gün (23 Mayıs). Kayıp sayıları kaynaklar arasında değişir, d:'ye yazılmadı. Aynı gün kronoloji_cok_hollanda.js'te Hollanda yönüyle de var; bu madde İngiliz yönüdür." },
 
 { taraflar: ["ingiltere", "fransa", "ispanya","hollanda"], kimlik:"m-038876","toprak":true,  t:"1709-09-11", b:"Malplaquet Savaşı — müttefik 'Pirus zaferi'", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","ingiltere","konu-askeri"],
@@ -84,12 +78,6 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"Avalon Project (Yale Law School), «Webster-Ashburton Treaty» https://avalon.law.yale.edu/19th_century/br-1842.asp — «Done, in duplicate, at Washington, the ninth day of August, Anno Domini one thousand eight hundred and forty-two»; Madde I (sınır tarifi)",
   ic_not:"Gün metnin kapanış satırından okundu. Aynı gün kronoloji_sinir_amerika.js'te ABD yönüyle var." },
 
-{ taraflar: ["ingiltere", "qing-hanedani"], kimlik:"m-039026","toprak":true,  t:"1842-08-29", b:"Nanking Antlaşması — Çin Hong Kong'u Britanya'ya bıraktı", tur:"toprak-kazanc",
-  onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kazanc","ingiltere","cin","konu-diplomasi"],
-  yer_id:"Hong Kong",
-  d:"Birinci Afyon Savaşı'nı bitiren antlaşma HMS Cornwallis gemisinde imzalandı; Çin İmparatoru Hong Kong adasını Britanya Kraliçesi'ne devretti. Ratifikasyonlar 26 Haziran 1843'te Hong Kong'da değiştirildi.",
-  kaynak:"«Treaty of Nanking», Wikisource (metin) https://en.wikisource.org/wiki/Treaty_of_Nanking — Madde III: Çin «cedes to Her Majesty … the Island of Hong-Kong»; imza günü 29 Ağustos 1842, HMS Cornwallis; «Ratifications were exchanged in Hong Kong on 26 June 1843»",
-  ic_not:"Gün Wikisource transkripsiyonunda okundu (imza günü; Çin takvimiyle Daoguang 22. yıl 7. ay 24. gün). Aynı gün kronoloji_cin.js ve devletler.js'te kayıtlı; bu madde İngiliz yönüdür." },
 
 { taraflar: ["ingiltere", "abd"], kimlik:"m-039032","toprak":true,  t:"1846-06-15", b:"Oregon Antlaşması — Britanya-ABD sınırı 49. paralel olarak belirlendi", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kayip","ingiltere","kanada","konu-diplomasi"],

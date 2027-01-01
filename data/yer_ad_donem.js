@@ -82,5 +82,8 @@ window.YER_AD_DONEM = {
   // Dominicana de la Historia (okundu): ikinci Higüey savaşından sonra 1505'te Salvaleón kuruldu, «Higüey» diye de anıldı.
   // Aynı makale: Xaragua savaşı Eylül 1503 – Şubat 1504. Cacicazgolar bu savaşlarla sona erdi. Yalnız yıl.
   "Higüey (Taino cacicazgosu)": [["1505-01-01", "Higüey"]],
-  "Jaragua (Taino cacicazgosu)": [["1504-01-01", "Jaragua"]]
+  "Jaragua (Taino cacicazgosu)": [["1504-01-01", "Jaragua"]],
+  // Yazıt adı yerleşim etiketi olamaz: nokta yalnız kamera odağı için vekil yerdir (kayıttaki `not:`). Kaynaklı yer
+  // adı iddiası değildir; etiket bütün dönemde gizlenir.
+  "Ciaruteun yazıtı (Bogor çevresi)": [["1281-01-01", ""]]
 };

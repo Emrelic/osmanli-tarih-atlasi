@@ -75,8 +75,8 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 
 { kimlik:"m-014936","toprak":true,  onem:4, dunya:3, bolge_onem:5, puan_s:"v2", t:"1824-03-17", k:"siyasi",tur:"siyasi", b:"Anglo-Hollanda Antlaşması — Malay dünyası İngiliz ve Hollanda etki alanlarına bölündü",
   gun:"17 Mart 1824", yer:"Londra", yer_id:"Londra", odak_yer:["Malaka","Singapur","Bintan (Riau)"],
-  d:"İngiltere ve Hollanda, Boğaz'ın kuzeyindeki Malay yarımadasını İngiliz, güneydeki adalar dünyasını (Sumatra, Riau-Lingga, Cava) Hollanda etki alanı kabul eden bir antlaşma imzaladı; Malaka Hollanda'dan İngiltere'ye geçti. Tek bir Malay kültür alanı böylece iki sömürge sınırına bölündü; bugünkü Malezya-Endonezya sınırının kökeni budur. Antlaşmayla Bencoolen ve Sumatra'daki İngiliz mülkleri de Hollanda'ya bırakıldı.",
-  kaynak:"Barbara Watson Andaya & Leonard Y. Andaya, A History of Malaysia (Palgrave, 2. bs., 2001). Sayfa verilmedi. · NLB BiblioAsia 'Making History' (biblioasia.nlb.gov.sg/files/pdf/vol-15/v15-issue1_Makinghistory.pdf); Leiden Üniv. öğrenci tezi (studenttheses.universiteitleiden.nl/access/item%3A2662644/view)",
+  d:"İngiltere ve Hollanda, Boğaz’ın kuzeyindeki Malay yarımadasını İngiliz, güneydeki adalar dünyasını (Sumatra, Riau-Lingga, Cava) Hollanda etki alanı kabul eden bir antlaşma imzaladı. Hollanda Malaka’yı, İngiltere de Bencoolen ile Sumatra’daki mülklerini bıraktı; kentlerin teslimi 1 Mart 1825’e kondu. Tek bir Malay kültür alanı iki sömürgeye bölündü; bugünkü Malezya-Endonezya sınırının kökeni budur.",
+  kaynak:"T. J. Newbold, Political and Statistical Account of the British Settlements in the Straits of Malacca, c. I (Londra 1839; archive.org/details/politicalandsta03newbgoog), ek I, s. 453-454 (md. X ve XIII) · Barbara Watson Andaya & Leonard Y. Andaya, A History of Malaysia (Palgrave, 2. bs., 2001). Sayfa verilmedi. · NLB BiblioAsia 'Making History' (biblioasia.nlb.gov.sg/files/pdf/vol-15/v15-issue1_Makinghistory.pdf)",
   taraflar:["malay-sultanliklari","hollanda-dogu-hint","ingiltere","hollanda-malaka"], etiket:["konu-diplomasi","konu-siyasi"] },
 
 // ── MAJAPAHIT ──────────────────────────────────────────────────────
