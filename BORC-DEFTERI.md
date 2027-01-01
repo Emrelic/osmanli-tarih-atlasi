@@ -6239,3 +6239,9 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-AMASRA-0101-2 (Bartın 1461, kaynak ZAYIF): Bartın'ın 1461'de Candaroğulları'ndan geçtiğini adıyla söyleyen okunmuş kaynak yok. Dilmaç (Bartın Üniv. YL tezi), Yakupoğlu'nun Bartın Vakıfları s. 30'undan, İsfendiyar Bey'in Bartın'ın batısındaki Ulugeçit köyünde vakıf tanıdığını aktarır; aynı tez s. 18'de Bartın'ın Amasra'nın alınmasıyla Osmanlı'ya katıldığını kaynaksız yazar. Yakupoğlu'nun kitabı açık erişimde BULUNAMADI. Harita değişmedi.
 - [ ] B-AMASRA-0101-4 (Eflani, DENENMEDİ): Âşıkpaşazâde s. 234 ve Neşrî II s. 741, 1459'da «İflakan/Iflagan ucunda» padişahın bir hisarı olduğunu, halkının Amasra'ya getirildiğini yazar; Neşrî neşri bunu soru işaretiyle Eflani sayar. Haritada Eflani 1461-06-01'e kadar Candaroğlu. Yerin kimliği ayrıca araştırılmalı.
 - [ ] B-AMASRA-0101-3 (AÇILAMADI): Babinger, Mehmed the Conqueror (archive.org ödünç kısıtlı). Tursun Bey, Yücel, Imber, Balard, Pistarino, Hopf DENENMEDİ.
+
+### KURBIT-0101 (1 Ocak 2027)
+- [ ] B-KURBIT-0101-1 (bulunamadı): Selenginsk'in kuruluş günü; eski kur 27 Eylül 1665'in kaynağı depoda ve aramada yok, yıl düzeyine indi.
+- [ ] B-KURBIT-0101-2 (bulunamadı): Gordion'un MÖ 329 sonrası kent sürekliliği; bit Pers döneminin sonunda kaldı, Roma ve Bizans dilimleri yalnız petek devri içindir.
+- [ ] B-KURBIT-0101-3 (denenmedi): Surgut'un kuruluş yılı (TDV 1592, Forsyth 1594; noktada 1592); La Centinela'nın İspanyol fethinden sonraki yerleşimi (okunan makale 1532'de durur).
+- [ ] B-KURBIT-0101-4 (denenmedi): Tûs 1389, Karakurum 1380, Gaur 1575, Köhne Ürgenç 1646 bit günlerinin kaynak metni bu turda açılmadı; günler değişmedi, bilinçli ölü nokta diye işaretlendi.

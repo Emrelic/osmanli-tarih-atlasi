@@ -8,7 +8,7 @@ window.YERLESIMLER_ONCE1281_YT_IRAN_ORTA_ASYA = [
 
 { ad:"Bactria", tur:"bolge", lat:37.4104997452, lon:67.1536516955, g:0, k:0, s:[{f:"1281-01-01",t:"2000-12-31",d:"__BOSLUK__",kesinlik:"yil",kaynak:"BOŞLUK BEYANI (post-it #265): sahiplik iddiası DEĞİL. Nokta bit:1281 ile sahneden çıkar; bu dönem yalnız peteğinin komşu yerleşimlere devredilmesi içindir (motor devir_kumesi: bit ≤ gün ve yazılı dönem), yoksa 1281 sonrası haritada boyasız delik kalıyordu."}], d:[], bos:"veri-yok", bit:"1281-01-01",
   konum_kesinlik:"bolge",
-  not:"YER-TANIMA: kronolojide Bactria adıyla geçer; eski adlar: -; modern: - (-). Pleiades bölge/temsilci noktası (Bactria (region), tip: region); BÖLGE TEMSİLCİSİ: yer bilinmiyor, bölge kaynakta",
+  not:"YER-TANIMA: kronolojide Bactria adıyla geçer; eski adlar: -; modern: - (-). Pleiades bölge/temsilci noktası (Bactria (region), tip: region); BÖLGE TEMSİLCİSİ: yer bilinmiyor, bölge kaynakta · KURBIT-0101: BIT-VEKIL: bölge temsilcisi nokta 1281 sahnesinde değildir; sonraki boşluk dilimi yalnız peteğin komşuya devri içindir",
   kaynak:"TEMSİLCİ NOKTA (çift tanık değil, bölge): Pleiades pleiades.stoa.org/places/971705 (37.4104997452, 67.1536516955) · denetim/yer-arastirma/parti_50_sonuc.json" },
 { ad:"Tirmiz", tur:"sehir", lat:37.2642696871, lon:67.1924807471, g:0, k:0, s:[
      {f:"1281-01-01",t:"1370-04-09",d:"cagatay",kaynak:"ABİ MERKEZ: Termez — aynı şehir (Tirmiz = Termez; eski harabe 8 km) · zincir merkez kaydından devralındı (günler merkezin kendi kaynaklarına dayanır) · BEYANLI YAKLAŞIKLIK (BIT-YASAYAN-3012: yer 1281 sonrasında da yaşıyor, eski bit:1281 kaldırıldı)"},
@@ -25,7 +25,7 @@ window.YERLESIMLER_ONCE1281_YT_IRAN_ORTA_ASYA = [
   kaynak:"ÇİFT TANIK: Pleiades pleiades.stoa.org/places/971886 (Tarmita/Termez, settlement, precise) (37.2642696871, 67.1924807471) · GeoNames geonames.org/1215957 (Tirmiz, UZ) (37.22417, 67.27833) · denetim/yer-arastirma/parti_50_sonuc.json" },
 { ad:"Soğd", tur:"bolge", lat:38.9571055737, lon:66.8077372132, g:0, k:0, s:[{f:"1281-01-01",t:"2000-12-31",d:"__BOSLUK__",kesinlik:"yil",kaynak:"BOŞLUK BEYANI (post-it #265): sahiplik iddiası DEĞİL; nokta bit:1281 ile sahneden çıkar, dönem yalnız peteğin komşulara devri içindir."}], d:[], bos:"veri-yok", bit:"1281-01-01",
   konum_kesinlik:"bolge",
-  not:"YER-TANIMA: kronolojide Soğd adıyla geçer; eski adlar: -; modern: - (-). Pleiades bölge/temsilci noktası (Sogdiana, tip: region, label); BÖLGE TEMSİLCİSİ: yer bilinmiyor, bölge kaynakta",
+  not:"YER-TANIMA: kronolojide Soğd adıyla geçer; eski adlar: -; modern: - (-). Pleiades bölge/temsilci noktası (Sogdiana, tip: region, label); BÖLGE TEMSİLCİSİ: yer bilinmiyor, bölge kaynakta · KURBIT-0101: BIT-VEKIL: bölge temsilcisi nokta 1281 sahnesinde değildir; sonraki boşluk dilimi yalnız peteğin komşuya devri içindir",
   kaynak:"TEMSİLCİ NOKTA (çift tanık değil, bölge): Pleiades pleiades.stoa.org/places/60058 (38.9571055737, 66.8077372132) · denetim/yer-arastirma/parti_50_sonuc.json" },
 { ad:"Cürcân", tur:"bolge", lat:37.1, lon:56.3, g:0, k:0, s:[
      {f:"-0137-01-01",t:"0224-04-28",d:"part",kesinlik:{"f":"onyil","t":"yil"},kaynak:"Isidoros (Kharaksli), Part Menzilleri (Stathmoi Parthikoi), W. H. Schoff cev., London 1914 (MO 26 sonrasi, milat civari; metin https://www.parthia.com/doc/parthian_stations.htm uzerinden okundu), par. 10: «Beyond is Hyrcania» (Curcan = Hyrkania); guzergahin sonu (par. 19): «As far as this place the land is under the rule of the Parthians.» | BEYANLI YAKLASIKLIK: f, bu yere ozgu bir fetih gunu degildir; Part hakimiyetinin I. Mithradates saltanati sonunda (MO 132 dolayi) kurulu oldugu kabuluyle atlas maddesi m-000907 gunune (MO 138) baglandi."},
@@ -109,7 +109,7 @@ window.YERLESIMLER_ONCE1281_YT_IRAN_ORTA_ASYA = [
   kaynak:"TEMSİLCİ NOKTA (çift tanık değil, bölge): Pleiades Media Atropatene 874597 https://pleiades.stoa.org/places/874597 (None, None) · TDV İslâm Ansiklopedisi, Azerbaycan https://islamansiklopedisi.org.tr/azerbaycan (None, None) · denetim/yer-arastirma/parti_61_sonuc.json" },
 { ad:"Tohâristân", tur:"bolge", lat:36.75, lon:67.0, g:0, k:0, s:[{f:"1281-01-01",t:"2000-12-31",d:"__BOSLUK__",kesinlik:"yil",kaynak:"BOŞLUK BEYANI (post-it #265): sahiplik iddiası DEĞİL; nokta bit:1281 ile sahneden çıkar, dönem yalnız peteğin komşulara devri içindir."}], d:[], bos:"veri-yok", bit:"1281-01-01",
   konum_kesinlik:"bolge",
-  not:"YER-TANIMA: kronolojide Tohâristân adıyla geçer; eski adlar: -; modern: - (Afganistan). ",
+  not:"YER-TANIMA: kronolojide Tohâristân adıyla geçer; eski adlar: -; modern: - (Afganistan).  · KURBIT-0101: BIT-VEKIL: bölge temsilcisi nokta 1281 sahnesinde değildir; sonraki boşluk dilimi yalnız peteğin komşuya devri içindir",
   kaynak:"TEMSİLCİ NOKTA (çift tanık değil, bölge): Pleiades Bactria (region) 971705 https://pleiades.stoa.org/places/971705 (None, None) · TDV İslâm Ansiklopedisi, Tuharistan https://islamansiklopedisi.org.tr/tuharistan (None, None) · denetim/yer-arastirma/parti_61_sonuc.json" },
 { ad:"Semender", tur:"kasaba", lat:42.94, lon:47.4, g:0, k:0, s:[], d:[], bos:"veri-yok", bit:"1281-01-01",
   konum_kesinlik:"yaklasik",

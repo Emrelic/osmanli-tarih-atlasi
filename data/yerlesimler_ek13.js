@@ -279,7 +279,7 @@ window.YERLESIMLER_EK13 = [
 //    ~50,3°K. Hata 2,5°'den ~0,8°'ye iniyor, SIFIRLANMIYOR. Sıfırlamak
 //    için Moğolistan yakasına da nokta gerek (Altanbulag / Darhan) ve o
 //    ayrı bir parti — `qing-hanedani` ile yazılabilir ama ölçmeden yazmam.
-{ ad:"Selenginsk", tur:"kale", lat:51.1000, lon:106.6000, g:0, k:0, d:[], kur:"1665-09-27",
+{ ad:"Selenginsk","not":"KURBIT-0101: kur 1665-09-27 → 1665-01-01; günün kaynağı bulunamadı, kaynak yalnız yıl verir (m-012664, Zuev 2025)","kesinlik":"yil", tur:"kale", lat:51.1000, lon:106.6000, g:0, k:0, d:[], kur:"1665-01-01",
   kasitli_bosluk:true,bos:"veri-yok", neden:"1665 öncesi Buryat/Halha sınır bozkırı; hangi tarafta olduğu tanımsızdı ve tanımsızlık uydurulmadı. Sınır 1727-10-21 Kyahta antlaşmasıyla çizildi ama Rus ostrogu 1665'ten beri orada. 🔴 TDV'ye basmıyor.",
   s:[{f:"1665-01-01",t:"1917-03-15",d:"rusya"},{f:"1917-03-15",t:"1917-11-07",d:"rusya-gecici-hukumet"},{f:"1917-11-07",t:"1991-12-26",d:"sovyet-rusya"},{f:"1991-12-26",t:"2000-12-31",d:"rusya-federasyonu",kaynak:"DEVRALMA (DUNYA-1102 D adımı, 2 Kasım 2026): künye rusya-federasyonu f ucunun kaynağı — Декларация Совета Республик Верховного Совета СССР от 26.12.1991 № 142-Н (metin, ru.wikisource.org) — «Союз ССР как государство и субъект международного права прекращает свое существование.» · BEYANLI: olayın kaynağıdır, yerleşim tanıklığı değil · önceki kaynak yasak listede, değiştirildi: Library of Congress Country Studies / Britannica ilgili ulke maddesi; bagimsizlik ilani gunu devletler dizini f degeri"}] },
 
