@@ -39,7 +39,7 @@ window.OLAYLAR_ARKEOLOJI_AFRIKA_IRAN = [
   "b": "Teouma (Lapita mezarligi), Efate: başlar",
   "gun": "MÖ 970–920 arası (orta nokta MÖ 945)",
   "yer": "Teouma, Efate, Vanuatu",
-  "d": "Uzak Okyanusya'nin bilinen en eski mezarligi; Lapita yerlesmesi Efate'de ~2920-2870 BP (yaklasik MO 970-920). Ayni makale bagimsiz tortu cekirdeginden 'ilk kesin insan izi 2800 yil once' diyor.",
+  "d": "Uzak Okyanusya'nın bilinen en eski mezarlığı; Lapita yerleşmesi Efate'de ~2920-2870 BP (yaklaşık MÖ 970-920). Aynı makale bağımsız tortu çekirdeğinden 'ilk kesin insan izi 2800 yıl önce' diyor.",
   "kaynak": "Petchey F, Spriggs M, Bedford S, Valentin F 2015, J Archaeol Sci Rep 4: 95-105 (aktaran: Camperio G vd. 2024, Commun Earth Environ 5:667, doi:10.1038/s43247-024-01831-8, PMC11541199) · https://pmc.ncbi.nlm.nih.gov/articles/PMC11541199/",
   "kesinlik": "onyil",
   "etiket": [
@@ -60,7 +60,7 @@ window.OLAYLAR_ARKEOLOJI_AFRIKA_IRAN = [
   "b": "Kuk: hoyuk (mound) tarimi, Evre 2: başlar",
   "gun": "MÖ 5000–4490 arası (orta nokta MÖ 4745)",
   "yer": "Kuk Swamp Phase 2",
-  "d": "Yeni Gine'de bagimsiz tarimin en gec baslangici: muz (Musa) yogun yetistiricilik, ormanin otlaga donusumu.",
+  "d": "Yeni Gine'de bağımsız tarımın en geç başlangıcı: muz (Musa) yoğun yetiştiricilik, ormanın otlağa dönüşümü.",
   "kaynak": "Denham TP vd. 2003, Science 301: 189-193, doi:10.1126/science.1085255 · https://doi.org/10.1126/science.1085255",
   "kesinlik": "yuzyil",
   "etiket": [

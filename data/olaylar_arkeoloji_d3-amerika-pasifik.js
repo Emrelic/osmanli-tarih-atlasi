@@ -26,7 +26,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "b": "Kaminaljuyu (Guatemala Vadisi): Providencia fazi / Gec Preklasik yukselis: Providencia evresi sona erer",
   "gun": "MÖ 100 civarı",
   "yer": "Kaminaljuyú",
-  "d": "Kaminaljuyu'da Las Charcas fazinin sonu ile Providencia fazinin baslangici (~MO 350) Orta-Gec Preklasik sinirina denk geliyor; Providencia ~MO 350-100/75, ardindan Verbena-Arenal (Terminal Preklasik) fazlarinda nufus ve insaat patlamasi. Inomata vd. 2014 ve 2020 kronolojisi Shook & Popenoe de Hatch (1999) geleneksel tarihlerini 300-400 yil gec tarihe kaydirdi.",
+  "d": "Kaminaljuyu'da Las Charcas fazının sonu ile Providencia fazının başlangıcı (~MÖ 350) Orta-Geç Preklasik sınırına denk geliyor; Providencia ~MÖ 350-100/75, ardından Verbena-Arenal (Terminal Preklasik) fazlarında nüfus ve inşaat patlaması. Inomata vd. 2014 ve 2020 kronolojisi Shook & Popenoe de Hatch (1999) geleneksel tarihlerini 300-400 yıl geç tarihe kaydırdı.",
   "kaynak": "Inomata 2015, Una revision cronologica de Kaminaljuyu y sus implicaciones, XXVIII Simposio de Investigaciones Arqueologicas en Guatemala 2014 (ed. Arroyo, Mendez, Paiz), Museo Nacional de Arqueologia y Etnologia, pp. 1167-1172: 'Providencia ... fechandose para 350 a 100/1 AC' (Providencia = Gec Preklasik); Arroyo vd. 2020 ozeti: Providencia-Verbena gecisi ~75 BC · https://www.mesoweb.com/Simposio/pdf/28/Inomata.2015.pdf",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -62,7 +62,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "b": "Levha Mezar (Slab Grave) kulturu, Mogolistan: Slab Grave gömüleri sona erer (medyan)",
   "gun": "MÖ 341 civarı",
   "yer": "Slab Grave culture / Плиточные могилы, Mongolia",
-  "d": "Levha tasli dikdortgen mezarlarla taninan Erken Demir Cagi kulturu; sekilli mezar geleneginden cikar, Geyik Tasi-Hirigsuur kompleksinin yerini alir (genetik olarak nufus degisimi). Geyik taslari ve hirigsuur taslari levha mezar yapiminda yeniden kullanilmistir.",
+  "d": "Levha taşlı dikdörtgen mezarlarla tanınan Erken Demir Çağı kültürü; şekilli mezar geleneğinden çıkar, Geyik Taşı-Hirigsuur kompleksinin yerini alır (genetik olarak nüfus değişimi). Geyik taşları ve hirigsuur taşları levha mezar yapımında yeniden kullanılmıştır.",
   "kaynak": "Taylor W, Wilkin S, Wright J, Dee M, Erdene M, Clark J, Tuvshinjargal T, Bayarsaikhan J, Fitzhugh WW, Boivin N 2019, 'Radiocarbon dating and cultural dynamics across Mongolia's early pastoral transition', PLoS ONE 14(11): e0224241 (Ingilizce, PMC6834239), Bayesci OxCal modeli · https://pmc.ncbi.nlm.nih.gov/articles/PMC6834239/",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -78,7 +78,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "b": "Kaminaljuyu (Guatemala Vadisi): Providencia fazi / Gec Preklasik yukselis: Kaminaljuyú: Providencia evresi",
   "gun": "MÖ 350 civarı",
   "yer": "Kaminaljuyú",
-  "d": "Kaminaljuyu'da Las Charcas fazinin sonu ile Providencia fazinin baslangici (~MO 350) Orta-Gec Preklasik sinirina denk geliyor; Providencia ~MO 350-100/75, ardindan Verbena-Arenal (Terminal Preklasik) fazlarinda nufus ve insaat patlamasi. Inomata vd. 2014 ve 2020 kronolojisi Shook & Popenoe de Hatch (1999) geleneksel tarihlerini 300-400 yil gec tarihe kaydirdi.",
+  "d": "Kaminaljuyu'da Las Charcas fazının sonu ile Providencia fazının başlangıcı (~MÖ 350) Orta-Geç Preklasik sınırına denk geliyor; Providencia ~MÖ 350-100/75, ardından Verbena-Arenal (Terminal Preklasik) fazlarında nüfus ve inşaat patlaması. Inomata vd. 2014 ve 2020 kronolojisi Shook & Popenoe de Hatch (1999) geleneksel tarihlerini 300-400 yıl geç tarihe kaydırdı.",
   "kaynak": "Arroyo, Inomata, Aju, Estrada, Nasu & Aoyama 2020, Refining Kaminaljuyu Chronology: New Radiocarbon Dates, Bayesian Analysis, and Ceramics Studies, Latin American Antiquity 31(3): 477-497, doi:10.1017/laq.2020.49 (ozet sayfasi; 108 14C tarihi): Las Charcas-Providencia gecisi ~350 BC · https://www.cambridge.org/core/journals/latin-american-antiquity/article/refining-kaminaljuyu-chronology-new-radiocarbon-dates-bayesian-analysis-and-ceramics-studies/E5A934155D3C9D2E5143B61FE87068F7",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -94,7 +94,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "ic_not_ham_b":"San Jose Mogote: koy yerlesimi ve Rosario sonrasi toren merkezinin terki: Rosario evresi sonu: nüfusun çoğu Monte Albán'a gider", "b": "San Jose Mogote: köy yerleşimi ve Rosario sonrası tören merkezinin terki: Rosario evresi sonu: nüfusun çoğu Monte Albán'a gider",
   "gun": "MÖ 500 civarı",
   "yer": "San Jose Mogote / Monte Albán",
-  "d": "San Jose Mogote Vadi'de (Oaxaca, Etla kolu) Tierras Largas fazinda (1500-1150 b.c.) en az 7 ha'lik koy; Rosario fazinda 18-23 koyluk bir grubun sefligi merkezi. Rosario sonunda nufusun ~%95'i Monte Alban'in kurulusuna katilmak uzere gitti; Mound 1'deki 40 ha'lik merkez Monte Alban II basina (MO 100) kadar terk.",
+  "d": "San Jose Mogote Vadi'de (Oaxaca, Etla kolu) Tierras Largas fazında (1500-1150 b.c.) en az 7 ha'lik köy; Rosario fazında 18-23 köylük bir grubun şefliği merkezi. Rosario sonunda nüfusun ~%95'i Monte Alban'ın kuruluşuna katılmak üzere gitti; Mound 1'deki 40 ha'lik merkez Monte Alban II başına (MÖ 100) kadar terk.",
   "kaynak": "Marcus & Flannery 2005, FAMSI (ayni rapor): 'At the end of the Rosario phase, an estimated 95% of the population of San Jose Mogote left to participate in the founding of Monte Alban'; Erken Monte Alban I = 500-300 B.C. (rapordaki buyuk harf B.C. = dendrokalibre notasyonu); 40 ha'lik toren/torensel merkez Monte Alban I boyunca terk; Feature 77 komur AMS Beta-179880 2440+-40 BP, 2-sigma kalibre 770-400 B.C. · https://www.ancientamericas.org/sites/default/files/03006Marcus01.pdf",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -126,7 +126,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "b": "Nukuleka (ilk Lapita kiyilanisi), Tongatapu: Tongatapu Lapita evresi sona erer",
   "gun": "MÖ 753–733 arası (orta nokta MÖ 743)",
   "yer": "Nukuleka, Tongatapu, Tonga",
-  "d": "Nukuleka, Tonga'da ve Polinezya'da ilk Lapita ayak basisinin yeridir (bati tipi Lapita seramigi yalniz burada). Lapita evresi Tongatapu'da kisa surer (~129-158 yil) ve Polinezya Duz Seramigi'ne gecer.",
+  "d": "Nukuleka, Tonga'da ve Polinezya'da ilk Lapita ayak basışının yeridir (batı tipi Lapita seramiği yalnız burada). Lapita evresi Tongatapu'da kısa sürer (~129-158 yıl) ve Polinezya Düz Seramiği'ne geçer.",
   "kaynak": "Burley vd. 2015, PLoS ONE 10(3): e0120795 - Bayesci ortak model, Tongatapu Lapita evresi bitisi · https://pmc.ncbi.nlm.nih.gov/articles/PMC4370570/",
   "kesinlik": "onyil",
   "etiket": [
@@ -144,10 +144,10 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
  { kimlik:"m-000429","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", tur:"kurulus","kapsam": "dis", "bolge": 1,  "odak_yer":["Tonalá"], 
   "t": "-0749-01-01",
   "k": "kurulus",
-  "b": "Izapa (Chiapas): Orta Formatif krallik baskenti ve ilk beyaz kil yuzey: Izapa: Orta Formatif iskânı",
+  "b": "Izapa (Chiapas): Orta Formatif krallık başkenti ve ilk beyaz kil yüzey: Izapa: Orta Formatif iskânı",
   "ic_not_ham_gun":"MÖ 750 (ALT SINIR; yerlesim-suresi MÖ 750–300)", "gun": "MÖ 750 (en erken olası tarih)",
   "yer": "Izapa",
-  "d": "Izapa, Orta Formatif'in ikinci yarisinda (MO 750-300 cal) bir krallik baskenti olarak kuruldu. Escalon fazinda (750-500 cal BC) Mound 30a'nin altinda beyaz kil yuzey yapildi; Guillen fazinda (300-100 cal BC, Gec Formatif) Mound 62'de inşaat ve stel dikimi suruyor; E-grubu Orta Formatif sonunda kuruldu, Guillen'de genisledi.",
+  "d": "Izapa, Orta Formatif'in ikinci yarısında (MÖ 750-300 cal) bir krallık başkenti olarak kuruldu. Escalon fazında (750-500 cal BC) Mound 30a'nın altında beyaz kil yüzey yapıldı; Guillen fazında (300-100 cal BC, Geç Formatif) Mound 62'de inşaat ve stel dikimi sürüyor; E-grubu Orta Formatif sonunda kuruldu, Guillen'de genişledi.",
   "kaynak": "Rosenswig, Culleton, Kennett, Lieske, Mendelsohn & Nunez-Cortes 2018, The Early Izapa Kingdom: Recent Excavations, New Dating and Middle Formative Ceramic Analyses, Ancient Mesoamerica 29 (Special Issue 2): 373-393, doi:10.1017/S0956536118000135 (ozet; 10 yeni AMS tarihi, Izapa Regional Settlement Project 2012) · https://www.cambridge.org/core/journals/ancient-mesoamerica/article/early-izapa-kingdom-recent-excavations-new-dating-and-middle-formative-ceramic-analyses/3CA97C8AFF8E2678A22A503A23A78833",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -246,7 +246,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "b": "Mulifanua (Lapita sitesi), Upolu, Samoa: Mulifanua: Samoa'da Lapita iskânı",
   "gun": "MÖ 930–800 arası (orta nokta MÖ 865)",
   "yer": "Mulifanua (SU-17-1), 'Upolu, Samoa",
-  "d": "Samoa'da (Upolu) yerel yapimli klasik dentate-damgali Lapita seramigi Mulifanua'da bulunur; Lapita'nin dogu uc noktalarindan biri.",
+  "d": "Samoa'da (Upolu) yerel yapımlı klasik dentate-damgalı Lapita seramiği Mulifanua'da bulunur; Lapita'nın doğu üç noktalarından biri.",
   "kaynak": "Petchey F, Kirch PV 2019, 'The importance of shell: Redating of the To'aga site (Ofu Island, Manu'a) and a revised chronology for the Lapita to Polynesian Plainware transition in Tonga and Samoa', PLoS ONE 14(9): e0211990 (Ingilizce, PMC) - Mulifanua tarihlerini aktarir · https://pmc.ncbi.nlm.nih.gov/articles/PMC6728074/",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -268,7 +268,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "b": "Nukuleka (ilk Lapita kiyilanisi), Tongatapu: Nukuleka: Tonga'nın ilk Lapita iskânı",
   "gun": "MÖ 896–880 arası (orta nokta MÖ 888)",
   "yer": "Nukuleka, Tongatapu, Tonga",
-  "d": "Nukuleka, Tonga'da ve Polinezya'da ilk Lapita ayak basisinin yeridir (bati tipi Lapita seramigi yalniz burada). Lapita evresi Tongatapu'da kisa surer (~129-158 yil) ve Polinezya Duz Seramigi'ne gecer.",
+  "d": "Nukuleka, Tonga'da ve Polinezya'da ilk Lapita ayak basışının yeridir (batı tipi Lapita seramiği yalnız burada). Lapita evresi Tongatapu'da kısa sürer (~129-158 yıl) ve Polinezya Düz Seramiği'ne geçer.",
   "kaynak": "Burley D, Edinborough K, Weisler M, Zhao J-X 2015, 'Bayesian modeling and chronological precision for Polynesian settlement of Tonga', PLoS ONE 10(3): e0120795 (Ingilizce, PMC acik metin); U/Th 11-36 mercan eseri (Burley, Weisler, Zhao 2012) · https://pmc.ncbi.nlm.nih.gov/articles/PMC4370570/",
   "kesinlik": "onyil",
   "etiket": [
@@ -327,7 +327,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "b": "Levha Mezar (Slab Grave) kulturu, Mogolistan: Slab Grave kültürü başlar",
   "gun": "MÖ 1100 civarı",
   "yer": "Slab Grave culture / Плиточные могилы, Mongolia",
-  "d": "Levha tasli dikdortgen mezarlarla taninan Erken Demir Cagi kulturu; sekilli mezar geleneginden cikar, Geyik Tasi-Hirigsuur kompleksinin yerini alir (genetik olarak nufus degisimi). Geyik taslari ve hirigsuur taslari levha mezar yapiminda yeniden kullanilmistir.",
+  "d": "Levha taşlı dikdörtgen mezarlarla tanınan Erken Demir Çağı kültürü; şekilli mezar geleneğinden çıkar, Geyik Taşı-Hirigsuur kompleksinin yerini alır (genetik olarak nüfus değişimi). Geyik taşları ve hirigsuur taşları levha mezar yapımında yeniden kullanılmıştır.",
   "kaynak": "Nat Commun 2025, 'Slab Grave expansion disrupted long co-existence of distinct Bronze Age herders in central Mongolia', doi:10.1038/s41467-025-63789-1 (Ingilizce, PMC12462455) - giris/ozet kronolojisi · https://pmc.ncbi.nlm.nih.gov/articles/PMC12462455/",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -444,10 +444,10 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
  { kimlik:"m-000307","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", tur:"kurulus","kapsam": "dis", "bolge": 1, "odak_yer":["Herbertshöhe (Kokopo) — Rabaul","Kavieng (Käwieng)"],
   "t": "-1449-01-01",
   "k": "kurulus",
-  "b": "Lapita kulturu - Bismarck Takimadalari baslangici: Lapita Bismarck Takımadaları'nda ortaya çıkar",
+  "b": "Lapita kültürü - Bismarck Takımadaları başlangıcı: Lapita Bismarck Takımadaları'nda ortaya çıkar",
   "gun": "MÖ 1500–1400 arası (orta nokta MÖ 1450)",
   "yer": "Lapita Cultural Complex, Bismarck Archipelago",
-  "d": "Dentate-stamped (disli damgali) Lapita ceramigi Bismarck Takimadalari'nda ortaya cikar; buradan guneydogu yone Uzak Okyanusya'ya dagilir.",
+  "d": "Dentate-stamped (dişli damgalı) Lapita seramiği Bismarck Takımadaları'nda ortaya çıkar; buradan güneydoğu yöne Uzak Okyanusya'ya dağılır.",
   "kaynak": "Specht J 2007, 'Small islands in the big picture: the formative period of Lapita in the Bismarck Archipelago', in Bedford S, Sand C, Connaughton SP (eds), Oceanic Explorations: Lapita and Western Pacific Settlement, Terra Australis 26, ANU Press (Ingilizce, acik erisim PDF) · https://doi.org/10.22459/ta26.2007.03",
   "kesinlik": "onyil",
   "etiket": [
@@ -471,7 +471,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "b": "Afontova Gora-2 (AG-2), Yenisey, Krasnoyarsk yakini: Afontova Gora-2: Üst Paleolitik Sibirya iskânı (ufuk dışı)",
   "gun": "MÖ 15125–14800 arası (orta nokta MÖ 14962)",
   "yer": "Афонтова Гора-2, Afontova Gora-2, Krasnoyarsk, Russia",
-  "d": "Yenisey kiyisinda Ust Paleolitik Afontova Gora kompleksinin AG-2 bireyi; MA-1 ile benzer genetik imza - Son Buzul Maksimumu boyunca Sibirya'nin isgal altinda oldugunu gosterir.",
+  "d": "Yenisey kıyısında Üst Paleolitik Afontova Gora kompleksinin AG-2 bireyi; MA-1 ile benzer genetik imza - Son Buzul Maksimumu boyunca Sibirya'nın işgal altında olduğunu gösterir.",
   "kaynak": "Raghavan M vd. 2014, Nature 505: 87-91, doi:10.1038/nature12736 (PMC4105016) - AG-2 insan kemigi AMS 14C · https://pmc.ncbi.nlm.nih.gov/articles/PMC4105016/",
   "kesinlik": "yuzyil",
   "etiket": [
@@ -561,7 +561,7 @@ window.OLAYLAR_ARKEOLOJI_D3_AMERIKA_PASIFIK = [
   "ic_not_ham_b":"San Jose Mogote: koy yerlesimi ve Rosario sonrasi toren merkezinin terki: San José Mogote köyü kurulur", "b": "San Jose Mogote: köy yerleşimi ve Rosario sonrası tören merkezinin terki: San José Mogote köyü kurulur",
   "gun": "MÖ 1730–1520 arası (orta nokta MÖ 1625)",
   "yer": "San Jose Mogote",
-  "d": "San Jose Mogote Vadi'de (Oaxaca, Etla kolu) Tierras Largas fazinda (1500-1150 b.c.) en az 7 ha'lik koy; Rosario fazinda 18-23 koyluk bir grubun sefligi merkezi. Rosario sonunda nufusun ~%95'i Monte Alban'in kurulusuna katilmak uzere gitti; Mound 1'deki 40 ha'lik merkez Monte Alban II basina (MO 100) kadar terk.",
+  "d": "San Jose Mogote Vadi'de (Oaxaca, Etla kolu) Tierras Largas fazında (1500-1150 b.c.) en az 7 ha'lik köy; Rosario fazında 18-23 köylük bir grubun şefliği merkezi. Rosario sonunda nüfusun ~%95'i Monte Alban'ın kuruluşuna katılmak üzere gitti; Mound 1'deki 40 ha'lik merkez Monte Alban II başına (MÖ 100) kadar terk.",
   "kaynak": "Marcus & Flannery 2005, The Radiocarbon Dating of Public Buildings and Ritual Features in the Ancient Valley of Oaxaca, FAMSI Raporu (Beta Analytic AMS): Structure 3 (Tierras Largas fazi 'Men's House'), Beta-190313, 3350+-40 BP, 2-sigma kalibre 1730-1520 B.C. · https://www.ancientamericas.org/sites/default/files/03006Marcus01.pdf",
   "kesinlik": "yuzyil",
   "etiket": [
