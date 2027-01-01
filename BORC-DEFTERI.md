@@ -4692,3 +4692,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-493 (01.01.2027, HAVVA, harita gezisi): m-018864 (Krajina, 1995): Benkovac, Korenica ve Glina 7 Ağustos'ta toplu geçirilmiş görünüyor; kentlerin kendi düşüş günleri farklı olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-494 (01.01.2027, HAVVA, harita gezisi): m-031645 (Bosna Savaşı, 1992-1995): Banaluka, Zvornik, Foça, Vişegrad ve Trebinye savaş boyunca veride Bosna-Hersek; fiilî sahibi Bosna Sırp Cumhuriyeti olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-495 (01.01.2027, HAVVA, harita gezisi): Srebrenica, Žepa ve Goražde: yerleşim noktası yok, 1995 olayları haritada karşılık bulamıyor. Nokta eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-496 (01.01.2027, HAVVA, harita gezisi): m-031646 (Hersek-Bosna, 1992-1994): Mostar ve Široki Brijeg veride hiç Hersek-Bosna'nın değil; gösterilmeli mi ve hangi günden, belirsiz (m-031591 aynı konu). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-497 (01.01.2027, HAVVA, harita gezisi): m-031740 (Mostar, 1993): Eski Köprü'nün yıkılışı 8 değil 9 Kasım olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-498 (01.01.2027, HAVVA, harita gezisi): m-018836 (Kosova, 1991): madde toprak değişimi diye işaretli ama haritada sahiplik değişmiyor; Mitroviça ve Gilan'ın kuruluş günü de 22 Eylül 1991 yazılı, kentler daha eski. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-499 (01.01.2027, HAVVA, harita gezisi): Grude: Hersek-Bosna'nın ilan edildiği yer için yerleşim noktası yok. Nokta eklenmedi.
