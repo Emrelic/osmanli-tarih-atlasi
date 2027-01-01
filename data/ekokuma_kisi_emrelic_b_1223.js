@@ -1713,7 +1713,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-ismail-samani",
   "baslik": "İsmâil b. Ahmed (Sâmânî) kimdir?",
   "olay": [
-   "0892-04-03|Nasr b. Ahmed öldü; İsmâil b. Ahmed Sâmânî emîri oldu, Buhara başkent",
+   "0892-04-03|Nasr b. Ahmed'in ölümüyle hâkimiyet İsmâil b. Ahmed'e geçti; Buhara Sâmânî başşehri oldu",
    "0893-03-23|Sâmânî emîri İsmâil b. Ahmed Talas'ı (Tarâz) zaptetti; Sâmânîler doğuda en geniş sınırlarına ulaştı"
   ],
   "kisa": "Sâmânîleri Mâverâünnehir ve Horasan'da tek güç hâline getiren emîr (892-907).",
@@ -1728,7 +1728,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-ismail-samani",
   "baslik": "İsmâil b. Ahmed nasıl hatırlandı?",
   "olay": [
-   "0892-04-03|Nasr b. Ahmed öldü; İsmâil b. Ahmed Sâmânî emîri oldu, Buhara başkent",
+   "0892-04-03|Nasr b. Ahmed'in ölümüyle hâkimiyet İsmâil b. Ahmed'e geçti; Buhara Sâmânî başşehri oldu",
    "0893-03-23|Sâmânî emîri İsmâil b. Ahmed Talas'ı (Tarâz) zaptetti; Sâmânîler doğuda en geniş sınırlarına ulaştı"
   ],
   "kisa": "Kaynaklarda ideal yönetici olarak övülür.",

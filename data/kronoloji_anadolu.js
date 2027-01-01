@@ -648,11 +648,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. İzzeddin Keykâvus, Abbâsî Halifesi Nâsır-Lidînillâh'ın elçisi Şehâbeddin es-Sühreverdî vasıtasıyla fütüvvet teşkilatına girdi (1214); bu olay Anadolu'da Ahiliğin ortaya çıkışının başlangıcı kabul edilir.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-006578","toprak":true,  taraflar:["selcuklu"], t:"1214-11-02", b:"Sinop'un fethi", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Sinop", "liman", "Trabzon Rum", "konu-askeri", "konu-ulastirma"],
-  yer_id:"Sinop",
-  d:"I. İzzeddin Keykâvus, Karadeniz'in önemli limanı Sinop'u 26 Cemâziyelâhir 611 / 2 Kasım 1214'te fethetti; Trabzon Rum İmparatoru'nu esaretten kurtararak Trabzon'u 1243'e kadar Selçuklu'ya tâbi kıldı.",
-  kaynak:"keykavus-i" },
 
 { kimlik:"m-006605","toprak":true,  taraflar:["selcuklu"], t:"1216-01-22", b:"Antalya'nın Franklardan geri alınması", tur:"toprak-kazanc",
   onem:3, dunya:2, kapsam:"ic", etiket:["Antalya", "Franklar", "konu-askeri"],

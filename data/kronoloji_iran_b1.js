@@ -38,11 +38,6 @@ window.KRONOLOJI_IRAN_B1 = [
   kaynak:"TDV İslâm Ansiklopedisi, «Saffârîler» (https://islamansiklopedisi.org.tr/saffariler) — okundu: «Amr, Abbâsî ordusunu yenilgiye uğratarak Şîraz’a girdi (1 Muharrem 277 / 25 Nisan 890).»",
   ic_not:"Gün TDV’den. Mevcut 0888-06-21 iktâ kaydından ayrı olaydır. 'En geniş dönem' yorumu madde alıntısı değildir (çıkarım)." },
 
-{ taraflar: ["samani"], kimlik:"m-038266","toprak":false,  t:"0892-04-03", b:"Nasr b. Ahmed öldü; İsmâil b. Ahmed Sâmânî emîri oldu, Buhara başkent", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
-  etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Buhara",
-  d:"Sâmânî emîri Nasr b. Ahmed’in ölümüyle hâkimiyet İsmâil b. Ahmed’in eline geçti; Buhara devletin başşehri yapıldı. İsmâil’in 892–907 hükümdarlığı Sâmânîler’in kuruluş ve genişleme dönemidir.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Sâmânîler» (https://islamansiklopedisi.org.tr/samaniler) — okundu: «Nasr’ın ölümüyle (279/892) hâkimiyet İsmâil b. Ahmed’in eline geçti ve Buhara başşehir yapıldı.»",
-  ic_not:"Hicrî 279 (≈892-04-03 → 893-03-22) ∩ 892 → ilk gün 892-04-03 (tabular, ±2 gün). Yalnız YIL teyitli; gün teyitsiz." },
 
 
 { taraflar: ["samani"], kimlik:"m-038270","toprak":false,  t:"0907-10-13", b:"İsmâil b. Ahmed öldü; oğlu Ahmed geçti", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",

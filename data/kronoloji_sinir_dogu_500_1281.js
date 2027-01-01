@@ -236,29 +236,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 56 «Xiao Xian»: «武德元年，遷都江陵，修復園廟» — https://zh.wikisource.org/wiki/舊唐書/卷56 | gün yok: 武德元年 = 618; devir günü 0618-01-01 yıl yaklaşımıdır ‖ Ngô Sĩ Liên (der.), Đại Việt sử ký toàn thư, Tập II (vi.wikisource.org, Trang:DaiVietsukytoanthu2.pdf/75,77), Cuốn V: «Mậu Dần,— năm đầu hiệu Vũ-Đức, đời Cao-Tổ Lý-Uyên bên Đường (618)» · «Năm ấy vua Đường đổi Giao-châu, gọi là An-nam Đô-hộ-phủ»",
   "sinir_id": []
  },
- { "kimlik":"m-001992","toprak":true, 
-  "t": "0621-11-10",
-  "devlet": "tang",
-  "taraflar": [
-   "tang",
-   "sui-liang-xiao-xian"
-  ],
-  "b": "Li Xiaogong Jingzhou'yu aldı: Jiangling Tang'a geçti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Jiangling (Jingzhou)",
-  "yer_id": "Jingzhou",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Tang orduları Yangtze boyunca inip Xiao Xian'ın başkenti Jiangling'i aldı ve Xiao Xian'ı esir etti; Jiangling Tang'ın oldu.",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «乙巳，趙郡王孝恭平荊州，獲蕭銑» — https://zh.wikisource.org/wiki/舊唐書/卷1 | gün: 乙巳 = 621-11-10",
-  "sinir_id": []
- },
+ { "kimlik": "m-001992", "toprak": true, "t": "0621-11-10", "devlet": "tang", "taraflar": ["tang", "sui-liang-xiao-xian", "xiao-xian-liang"], "b": "Li Xiaogong Jingzhou'yu aldı: Jiangling Tang'a geçti", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Jiangling (Jingzhou)", "yer_id": "Jingzhou", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Tang Taizong'un amcaoğlu Zhaojun Prensi Li Xiaogong ve Li Jing, Kuizhou'dan Yangtze boyunca inip Xiao Xian'ın başkenti Jiangling'i aldı ve Xiao Xian'ı esir etti; Jiangling Tang'ın oldu, Liang sona erdi. Xiao Xian Chang'an'a götürülüp başı kesildi; \"beş yılda yok oldu\".", "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «乙巳，趙郡王孝恭平荊州，獲蕭銑» — https://zh.wikisource.org/wiki/舊唐書/卷1 | gün: 乙巳 = 621-11-10 · Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji» (武德四年): «冬十月己丑，加秦王天策上將 … 乙巳，趙郡王孝恭平荊州，獲蕭銑» — https://zh.wikisource.org/wiki/舊唐書/卷1 | Jiu Tang shu juan 56: «銑自初起，五年而滅» — https://zh.wikisource.org/wiki/舊唐書/卷56 · Jiu Tang Shu 56 (Xiao Xian zhuan), zh.wikisource.org/wiki/舊唐書/卷56 ; Jiu Tang Shu 1 (Gaozu ji), zh.wikisource.org/wiki/舊唐書/卷1", "sinir_id": [], "odak_yer": ["Jingzhou"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Tang orduları Yangtze boyunca inip Xiao Xian'ın başkenti Jiangling'i aldı ve Xiao Xian'ı esir etti; Jiangling Tang'ın oldu.» ‖ «Li Xiaogong Jingzhou'yu (Jiangling) alıp Xiao Xian'ı esir etti» (m-001994, kronoloji_cok_dogu_500_1281.js, 0621-11-10 · 武德四年十月乙巳) metni: «Tang Taizong'un amcaoğlu Zhaojun Prensi Li Xiaogong ve Li Jing, Kuizhou'dan Yangtze boyunca inip Xiao Xian'ın Liang'ını yıktı. Xiao Xian Chang'an'a götürülüp başı kesildi; \"beş yılda yok oldu\".» notu: Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 乙巳 → 621-11-10. ‖ «Xiao Xian'ın Liang'ı (梁, Jiangling) sona erdi» (m-020497, devletler.js, 0621-11-10) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi)" },
  { "kimlik": "m-002045", "toprak": true, "t": "0629-01-01", "devlet": "tibet-imparatorlugu", "taraflar": ["tibet-imparatorlugu", "yarlung-krallik"], "b": "Songtsen Gampo tahta çıktı: Yarlung krallığı Tibet İmparatorluğu'na dönüştü", "tur": "toprak-kazanc", "onem": 5, "dunya": 3, "kapsam": "dis", "yer": "Yarlung vadisi · Yarlung vadisi → Lhasa · Lhasa / Yarlung (Tibet)", "yer_id": "Yarlung (Nêdong/Tsetang)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Yarlung hanedanının soyundan gelen Songtsen Gampo (Çin kaynaklarında Qizong Nongzan) 629'da hükümdar oldu; Çin kaynakları onu \"yürekli ve yetenekli\" diye anar ve \"Batı bölgesi devletlerinin ona boyun eğdiğini\" yazar. Devlet onun döneminde Tibet imparatorluğuna dönüştü. Tibet platosu Lhasa merkezli tek krallıkta birleşti.", "kaynak": "Britannica, «Srong-brtsan-sgam-po»: «was a Tibetan king (crowned 629) …» — atıf; açılmadı | TDV «Tibet»: «VII. yüzyılda Srong Btsan Sgam Po adında yetenekli bir kral … başşehir Lhasa kuruldu» — https://islamansiklopedisi.org.tr/tibet (okundu; yıl vermez) · Ouyang Xiu - Song Qi, Xin Tang shu (1060), juan 216 shang «Tubo shang»: «其後有君長曰瘕悉董摩，董摩生佗土度，佗土生揭利失若，揭利生勃弄若，勃弄生詎素若，詎素生論贊索，論贊生棄宗弄贊 … 西域諸國共臣之» — https://zh.wikisource.org/wiki/新唐書/卷216上 · https://www.ebsco.com/research-starters/history/tibetan-empire-dissolves", "sinir_id": [], "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Tibet» + Britannica + Shakabpa, Tibet: A Political History (Yale UP 1967) PDF s. 26: Songtsen Gampo 629-49 hüküm sürdü, 13 yaşında tahta çıktı.", "odak_yer": ["Yarlung"], "ic_not_ikiz": "İKİZ-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Yarlung vadisinin hükümdarı Songtsen Gampo'nun tahta çıkışıyla Yarlung krallığı yerini Tibet İmparatorluğu'na bıraktı (gün yok, yıl hassasiyeti).» ‖ «Songtsen Gampo tahta çıktı: Yarlung krallığı Tibet İmparatorluğu'na dönüşmeye başladı» (m-002051, kronoloji_cok_dogu_500_1281.js, 0629-01-01 · 629 (yalnız yıl biliniyor)) kaynak sayılmayan atıf: Britannica, «Srong-brtsan-sgam-po»: «was a Tibetan king (crowned 629) who extended his dominion to include Nepal and parts of India and China» — atıf; açılmadı notu: (mevcut data/kronoloji_cok_ms1_1000_asya.js kaydındaki alıntı) / 629 (yıl; gün kaynaktan alınmadı) / Britannica tarihi (629) mevcut MS1 kaydından devralındı; Xin Tang shu soy kütüğünü verir ama taç giyme yılı yazmaz. TDV «Tibet»: «VII. yüzyılda Srong Btsan Sgam Po adında yetenekli bir kral … başşehir Lhasa kuruldu» (yıl vermez). Çelişki: iskelet 627 / tubo künyesi 618. ‖ «Songtsen Gampo Tibet kralı olarak taç giydi (629); yazı ve Lhasa merkezli krallık dönemi» (m-002050, kronoloji_cok_ms1_1000_asya.js, 0629-01-01 · 629 (yalnız yıl biliniyor)) metni: «Britannica'ya göre Songtsen Gampo (d. y. 617) 629'da taç giydi; Nepal'ı ve Hindistan ile Çin'in bazı kesimlerini kapsayacak biçimde hâkimiyetini genişletti, saray bilgininin Tibet yazısını yaratması da onun dönemindedir.» kaynak sayılmayan atıf: Britannica, «Srong-brtsan-sgam-po» (https://www.britannica.com/biography/Srong-brtsan-sgam-po): «was a Tibetan king (crowned 629) who extended his dominion to include Nepal and parts of India and China» notu: 629 (yıl; gün kaynaktan alınmadı) / Taç giyme 629 (Britannica). tubo künyesi f=0618, iskelet 627 — başlangıç yılı kaynaklara göre oynar. ‖ «Songtsen Gampo tahta çıktı; Yarlung krallığı Tibet İmparatorluğu'na dönüştü» (m-020520, devletler.js, 0629-01-01) kaynak sayılmayan atıf: Britannica «Srong-brtsan-sgam-po» — atıf; açılmadı notu: [01.01.2027: kaynak alanından taşınan çalışma notu] Britannica «Srong-brtsan-sgam-po» — atıf; açılmadı (bkz. kronoloji_cok_dogu_cin1.js) ‖ «Songtsen Gampo hükümdarlığa başladı; Tibet platosu Lhasa merkezli tek krallıkta birleşti.» (m-020518, devletler.js, 0629-01-01)" },
  { "kimlik":"m-001988", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün: 己未 = 621-05-28; BEYAN: «河北悉平» bölgesel; Leshou özgü gün yok (BEYANLI YAKLAŞIKLIK)","toprak":true, 
   "t": "0621-05-28",
@@ -874,31 +852,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": []
  },
  { "kimlik": "m-003547", "toprak": true, "t": "0928-01-01", "devlet": "da-tianxing", "taraflar": ["da-tianxing", "da-changhe", "nanzhao"], "b": "Zhao Shanzheng Da Tianxing'i kurdu; Dali Da Tianxing başkenti oldu", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Dali", "yer_id": "Dali", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Dachanghe (Da Changhe) hanedanının son hükümdarı Zheng Long'u öldüren Yang Ganzhen, kendi adamı Zhao Shanzheng'i tahta çıkardı; Zheng ailesinin 927'deki sonunun ardından 928'de Da Tianxing devleti kuruldu. Dali (Yangjümie) ve yöresi Dachanghe'den Da Tianxing'e geçti. Zhao'nun hükümdarlığı yaklaşık on ay sürdü.", "kaynak": "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」 · Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」 · Theobald, chinaknowledge.de «Nanzhao» (okundu): «The Zheng family ruled until 927 and was then replaced by 趙善政 (r. 928-929), ruler of Da Tianxing 大天興, who was again followed by Yang Ganzhen 楊干真 (r. 930-937)…»", "gun": "Tiancheng 3. yıl (928); gün yok", "kesinlik": "yil", "sinir_id": [], "ic_not": "Önceki sahip (da-changhe, 902-928) bu kümenin dışında; Dali'nin 902-928 dilimi başka kümede.", "odak_yer": ["Dali"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Dali (Yangjümie) Dachanghe'den Zhao Shanzheng'in Da Tianxing devletine geçti.» ‖ «Zhao Shanzheng Dali'de Da Tianxing devletini ilan etti» (m-003552, kronoloji_cok_dogu_500_1281.js, 0928-01-01 · Sonraki Tang Mingzong Tiancheng 3. yıl (928); gün yok) metni: «Dachanghe hanedanının son hükümdarı Zheng Long'u öldüren Yang Ganzhen, kendi adamı Zhao Shanzheng'i tahta çıkardı ve devlet adı Da Tianxing oldu. Hükümdarlık yaklaşık on ay sürdü.» notu: Yıl: 滇載記/讀史方輿紀要/萬曆雲南通志üçü Tiancheng 3 (928) der; 萬曆雲南通志 ayrıca Tiancheng 1 (926)'da Zheng Long'un öldürülüp Zhao'nun dikildiğini söyler (devlet adı 3. yılda). Kaynaklar Ming-Qing derlemesidir. ‖ «Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu» (m-003551, kronoloji_cok_dogu_500_1281.js, 0928-01-01 · 927/928) metni: «Da Changhe 927’de Zheng ailesinin sonuyla yıkıldı; 928’de Zhao Shanzheng Da Tianxing devletini kurdu (Yang Ganzhen’in desteğiyle). Dali yöresi Da Tianxing’e geçti.» notu: ÇELİŞKİ: aynı kaynak tabloda Da Changhe için 903–927, Da Tianxing için 928–929; başka derlemeler (Vikipedi aynası) 927/928 farkını ve Yang Ganzhen’in rolünü farklı verir. Seçim: künye t=0928-01-01 (girdi) korundu. ‖ «Zhao Shanzheng Da Tianxing devletini ilan etti» (m-021312, devletler.js, 0928-01-01) ‖ «Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu; Da Changhe sona erdi» (m-021314, devletler.js, 0928-01-01)" },
- { "kimlik":"m-003557","toprak":true, 
-  "t": "0929-01-01",
-  "devlet": "da-yining",
-  "taraflar": [
-   "da-yining",
-   "da-tianxing"
-  ],
-  "b": "Yang Ganzhen Da Yining'i kurdu; Dali Da Yining'e geçti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Dali",
-  "yer_id": "Dali",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Yang Ganzhen Zhao Shanzheng'i devirdi, Dali Da Yining başkenti oldu.",
-  "kaynak": "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」 · Nanzhao yeshi (Hu Wei baskısı) (zh.wikisource.org/wiki/南詔野史_(胡蔚本), okundu): 「明宗己丑天成四年，善政待干貞，恩禮寖衰，……干貞恃功怨望，遂賂結諸臣，廢善政而自立。善政在位僅十月。」「楊干貞於後唐明宗己丑天成四年奪大天興國趙善政之位，改國號曰大義甯國」",
-  "gun": "Tiancheng 4. yıl (929); gün yok",
-  "kesinlik": "yil",
-  "sinir_id": []
- },
+ { "kimlik": "m-003557", "toprak": true, "t": "0929-01-01", "devlet": "da-yining", "taraflar": ["da-yining", "da-tianxing"], "b": "Yang Ganzhen Da Yining'i kurdu; Dali Da Yining'e geçti", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Dali", "yer_id": "Dali", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Yang Ganzhen Zhao Shanzheng’i devirip devlet adını Da Yining yaptı, «Zunsheng» yıl adını koydu; Dali Da Yining başkenti oldu. Kaynaklar yönetimini zalim ve halkın nefret ettiği bir yönetim olarak anlatır.", "kaynak": "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」 · Nanzhao yeshi (Hu Wei baskısı) (zh.wikisource.org/wiki/南詔野史_(胡蔚本), okundu): 「明宗己丑天成四年，善政待干貞，恩禮寖衰，……干貞恃功怨望，遂賂結諸臣，廢善政而自立。善政在位僅十月。」「楊干貞於後唐明宗己丑天成四年奪大天興國趙善政之位，改國號曰大義甯國」", "gun": "Tiancheng 4. yıl (929); gün yok", "kesinlik": "yil", "sinir_id": [], "odak_yer": ["Dali"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Yang Ganzhen Da Yining devletini kurdu» (m-021321, devletler.js, 0929-01-01) | İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Yang Ganzhen Da Yining devletini kurdu» (m-003561, kronoloji_cok_dogu_500_1281.js, 0929-01-01 · Tiancheng 4. yıl (929); gün yok) metni: «Yang Ganzhen Zhao Shanzheng'i devirip devlet adını Da Yining yaptı, «Zunsheng» yıl adını koydu; kaynaklar yönetimini zalim ve halkın nefret ettiği bir yönetim olarak anlatır.» notu: Aynı olayı 讀史方輿紀要「明年稱大義寧」 da 929 verir." },
  { "kimlik":"m-003558", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: Sindok başkenti Smeru-Wilis dağları arasına taşıdı; Surabaya adı geçmez, Brantas havzası krallığı olarak alındı. ¦ BEYANLI YAKLAŞIKLIK: Sindok başkenti Smeru-Wilis dağları arasına taşıdı; Malang Semeru'nun kuzeyidir ama kaynak adıyla anmaz.", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Surabaya: medang egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Kral Sindok'un bilinen ilk belgesi 929 tarihlidir. Onun tahta çıkışıyla başkent kesin olarak Doğu Cava'ya taşındı.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "0929-01-01",
   "devlet": "medang",
@@ -1727,31 +1681,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-001705","toprak":true, 
-  "t": "0538-01-01", 
-  "devlet": "baekje",
-  "taraflar": [
-   "baekje"
-  ],
-  "b": "Sabi (Buyeo): Baekje hâkimiyeti başladı",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Sabi (Buyeo)",
-  "yer_id": "Sabi (Buyeo)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Sabi (Buyeo) Baekje hâkimiyetine girdi. Kral Seong başkenti Ungjin'den Sabi'ye taşıdı, ülke adını Nambuyeo yaptı.",
-  "kaynak":"Samguk sagi, Baekje bongi (Seong 16), ko.wikisource (https://ko.wikisource.org/wiki/삼국사기/권26/성왕) — «十六年 春 移都於泗沘 一名所夫里 國號南扶餘 | NOT: sayfa başlığı 16년(538년); Best 2007 sayfası doğrulanmadı» · Kim Busik, Samguk sagi 卷26 (zh.wikisource.org/wiki/三國史記/卷26, okundu): «十六年，春，移都於泗沘，國號南扶餘。» · Goryeosa (Jeong Inji vd.) 卷五十六 (zh.wikisource.org/wiki/高麗史/卷五十六, okundu): «百濟聖王，自熊川，來都之，號南扶餘。»",
-  "gun": "yıl hassasiyeti (gün yok)",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "Samguk sagi Seong 16 (538). Gün yok: yıl. | [01.01.2027: kaynak alanından taşınan çalışma notu] Samguk sagi, Baekje bongi (Seong 16), ko.wikisource (https://ko.wikisource.org/wiki/삼국사기/권26/성왕) — «十六年 春 移都於泗沘 一名所夫里 國號南扶餘 | NOT: sayfa başlığı 16년(538년); Best 2007 sayfası doğrulanmadı» (KASA SALI kuyruğu 9; KASA PAZAR 4 Kasım 2026)"
- },
+ { "kimlik": "m-001705", "toprak": true, "t": "0538-01-01", "devlet": "baekje", "taraflar": ["baekje"], "b": "Sabi (Buyeo): Baekje hâkimiyeti başladı", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Sabi (Buyeo)", "yer_id": "Sabi (Buyeo)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Kral Seong 16. yılında (538) başkenti Ungjin'den Sabi'ye (Buyeo) taşıdı, ülke adını Nambuyeo yaptı.", "kaynak": "Samguk sagi, Baekje bongi (Seong 16), ko.wikisource (https://ko.wikisource.org/wiki/삼국사기/권26/성왕) — «十六年 春 移都於泗沘 一名所夫里 國號南扶餘 | NOT: sayfa başlığı 16년(538년); Best 2007 sayfası doğrulanmadı» · Kim Busik, Samguk sagi 卷26 (zh.wikisource.org/wiki/三國史記/卷26, okundu): «十六年，春，移都於泗沘，國號南扶餘。» · Goryeosa (Jeong Inji vd.) 卷五十六 (zh.wikisource.org/wiki/高麗史/卷五十六, okundu): «百濟聖王，自熊川，來都之，號南扶餘。» · Encyclopedia of Korean Culture (한국민족문화대백과사전, AKS), «백제» https://encykorea.aks.ac.kr/Article/E0022355 — «시가지는 방리제(方里制)에 입각해 정비한 후 538년(성왕 16)에 천도하였다» · https://www.newworldencyclopedia.org/entry/Baekje_Kingdom", "gun": "yıl hassasiyeti (gün yok)", "kesinlik": "yil", "sinir_id": [], "ic_not": "Samguk sagi Seong 16 (538). Gün yok: yıl. | [01.01.2027: kaynak alanından taşınan çalışma notu] Samguk sagi, Baekje bongi (Seong 16), ko.wikisource (https://ko.wikisource.org/wiki/삼국사기/권26/성왕) — «十六年 春 移都於泗沘 一名所夫里 國號南扶餘 | NOT: sayfa başlığı 16년(538년); Best 2007 sayfası doğrulanmadı» (KASA SALI kuyruğu 9; KASA PAZAR 4 Kasım 2026)", "odak_yer": ["Pungnaptoseong (Wiryeseong/Hanseong, Seul)"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Sabi (Buyeo) Baekje hâkimiyetine girdi. Kral Seong başkenti Ungjin'den Sabi'ye taşıdı, ülke adını Nambuyeo yaptı.» ‖ «Baekje başkenti Sabi'ye (Buyeo) taşıdı, adını Nambuyeo yaptı» (m-001706, kronoloji_cok_dogu_500_1281.js, 0538-01-01 · Seong 16 (538)) metni: «Kral Seong 16. yılda başkenti Ungjin'den Sabi'ye taşıyıp ülke adını Nambuyeo yaptı.» notu: Samguk sagi Seong 16 (538). Gün yok: yıl. ‖ «Kral Seong başkenti Sabi'ye (Buyeo) taşıdı.» (m-020317, devletler.js, 0538-01-01) kaynak sayılmayan atıf: https://www.worldhistory.org/Baekje/" },
  { "kimlik":"m-002296","toprak":true, 
   "t": "0671-01-01",
   "devlet": "silla",
@@ -3541,32 +3471,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Harşa künye t=647 (yıl). | [01.01.2027: kaynak alanından taşınan çalışma notu] BOŞLUK BEYANI: arandı, bulunamadı: Kannauj'un 647-700 arası sahibi. ¦ f=647 harsha künye t. Arjuna/Arunasva ve Çin elçisi Wang Xuance olayları okunmadı (atıf; açılmadı).",
   "sinir_id": []
  },
- { "kimlik":"m-002394","toprak":true, 
-  "t": "0700-01-01",
-  "devlet": "yashovarman-kannauj",
-  "taraflar": [
-   "yashovarman-kannauj"
-  ],
-  "b": "Yaşovarman Kannauj'da hüküm sürmeye başladı (c.700)",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Kannauc",
-  "yer_id": "Kannauc",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "kuyruk2b"
-  ],
-  "d": "Bhavabhuti ve Vakpati'nin hamisi büyük fatih Yaşovarman Kannauj'a hâkimdir; hükümdarlığı kaynağa göre 700-740 arası (690 cülus ihtimali de anılır).",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: «The date of Yasovarman is not definitely known, but his reign may be placed between A.D. 700 and 740.» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: «Whether he was killed or not, his power was utterly broken by Lalitaditya, and he fades out of history.» | Kaynak «accession c.690» ihtimalini de anar (M3); 700-740 kaynağın kendi aralığı (onyil).",
-  "kesinlik": "onyil",
-  "gun": "0700-01-01",
-  "ic_not": "Onyıl hassasiyeti: tarih «not definitely known». | [01.01.2027: kaynak alanından taşınan çalışma notu] Yaşovarman atlasta künyesiz → kunye_yeni.js `yashovarman-kannauj` önerisi (boya gerekli). Kaynak «accession c.690» ihtimalini de anar (M3); 700-740 kaynağın kendi aralığı (onyil).",
-  "sinir_id": []
- },
+ { "kimlik": "m-002394", "toprak": true, "t": "0700-01-01", "devlet": "yashovarman-kannauj", "taraflar": ["yashovarman-kannauj"], "b": "Yaşovarman Kannauj'da hüküm sürmeye başladı (c.700)", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Kannauc", "yer_id": "Kannauc", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "kuyruk2b"], "d": "Bhavabhuti ve Vakpati'nin hamisi büyük fatih Yaşovarman Kannauj'a hâkimdir; hükümdarlığı kaynağa göre 700-740 arası (690 cülus ihtimali de anılır).", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: «The date of Yasovarman is not definitely known, but his reign may be placed between A.D. 700 and 740.» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: «Whether he was killed or not, his power was utterly broken by Lalitaditya, and he fades out of history.» | Kaynak «accession c.690» ihtimalini de anar (M3); 700-740 kaynağın kendi aralığı (onyil). · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: «his reign may be placed between A.D. 700 and 740.»", "kesinlik": "onyil", "gun": "0700-01-01", "ic_not": "Onyıl hassasiyeti: tarih «not definitely known». | [01.01.2027: kaynak alanından taşınan çalışma notu] Yaşovarman atlasta künyesiz → kunye_yeni.js `yashovarman-kannauj` önerisi (boya gerekli). Kaynak «accession c.690» ihtimalini de anar (M3); 700-740 kaynağın kendi aralığı (onyil).", "sinir_id": [], "odak_yer": ["Kannauc"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Yaşovarman Kannauj'da hüküm sürmeye başladı (700-740 aralığının başı)» (m-020675, devletler.js, 0700-01-01)" },
  { "kimlik":"m-002395","toprak":true, 
   "t": "0700-01-01",
   "devlet": "cholula",
@@ -3935,32 +3840,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
  },
  { "kimlik": "m-004147", "toprak": true, "t": "1003-01-01", "devlet": "lohara", "taraflar": ["lohara"], "b": "Keşmir başkenti Lohara hanedanına geçti (Didda'nın ölümü)", "tur": "toprak-kazanc", "onem": 4, "dunya": 1, "kapsam": "dis", "yer": "Srinagar (Keşmir)", "yer_id": "Srinagar (Keşmir)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Keşmir Kraliçesi Didda yaşlanınca yeğeni Lohara'lı Samgramaraja'yı (Sangramaraja) halef tayin etti; 1003'te ölünce Keşmir tahtına Samgramaraja geçti. Srinagar çevresi Lohara hanedanının idaresine girdi ve hanedanın üstünlüğü Keşmir'de kuruldu.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Kashmir»: \"She died in A.D. 1003 and was followed on the throne by Samgrama\" · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Kashmir»: \"As Didda had become fairly old she appointed her nephew Samgramaraja of Lohara as her successor\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Kashmir»: \"She died in A.D. 1003 and was followed on the throne by Samgrama\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kashmir: First Lohara Dynasty»: \"The Lohara dynasty came to power in Kashmir in the early years of the eleventh century\" · Kalhana, Rajatarangini (çev. M. A. Stein, 1900) · André Wink, Al-Hind II (Brill, 1997). Sayfa verilmedi.", "kesinlik": "yil", "sinir_id": [], "gun": "1003", "ic_not": "Önceki sahip (Utpala/Didda hanedanları) başka kümenin işi; bu dilim 1003'ten başlar.", "kisiler": "Sangramaraja", "odak_yer": ["Srinagar"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Didda 1003'te ölünce Keşmir tahtına Lohara'lı Samgramaraja geçti; Srinagar çevresi Lohara hanedanının idaresine girdi.» ‖ «Didda öldü, Lohara'lı Samgramaraja Keşmir tahtına çıktı (Lohara hanedanı)» (m-004150, kronoloji_cok_dogu_500_1281.js, 1003-01-01 · 1003 (Didda'nın ölümü)) metni: «Keşmir Kraliçesi Didda yaşlanınca yeğeni Lohara'lı Samgramaraja'yı halef tayin etti; 1003'te öldü ve yerine Samgramaraja geçti. Lohara hanedanının üstünlüğü böylece Keşmir'de kuruldu.» notu: Gün yok; Majumdar yalnız \"A.D. 1003\". ‖ «Sangramaraja Keşmir tahtına geçti - Lohara hanedanı kuruldu» (m-004152, kronoloji_cok_derin_asya_afrika_1024.js, 1003-01-01 · 1003 (yıl)) metni: «Kalhana'nın Rajatarangini'sine göre Didda'nın yeğeni Sangramaraja tahta çıkarak Lohara hanedanını başlattı.» notu: Hafızadan; Stein'ın kronolojisi, sayfa sınanmadı. ‖ «Lohara hanedanı Keşmir tahtında (Samgramaraja)» (m-021699, devletler.js, 1003-01-01)" },
  { "kimlik": "m-004738", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ra) Sinhala krallığının başkenti Vijayarajapura oldu. ‖ Anuradhapura yerleşiminin sahibi Çola (Chola) İmparatorluğu iken Seylan Sinhala Krallıkları (Portekiz Öncesi) oldu. Tarih yıl hassasiyetindedir.»", "toprak": true, "t": "1070-01-01", "devlet": "polonnaruwa", "taraflar": ["polonnaruwa", "cola", "seylan-sinhala"], "b": "I. Vijayabahu Seylan'ı Çola boyunduruğundan kurtardı; Polonnaruva (Vijayarajapura) başkent oldu", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Polonnaruwa · Anuradhapura", "yer_id": "Polonnaruwa", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi", "dogu-kuyruk-1281-2000", "baskent"], "d": "I. Vijayabahu (yaklaşık 1055-1110) yaklaşık 1070'te Seylan'ı Çola boyunduruğundan kurtardı. Çola üssü olan Polonnaruva (Pulatthinagara), Vijayarajapura adıyla Sinhala krallığının başkenti oldu; Anuradhapura da Çola yönetiminden çıktı. Sonraki yüzyıl yarım Seylan tarihinin Polonnaruva çağı sayılır.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Ceylon»: \"from the Chola yoke about A.D. 1070\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Ceylon»: \"Vijayabahu changed the name of the city from Pulatthinagara (Polonnaruva) to Vijayarajapura\" ‖ R. C. Majumdar (ed.), The History and Culture of the Indian People, V: The Struggle for Empire (Bhavan, Bombay; archive.org hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512; açıldı, okundu): «Vijayabahu (A.D. 1055-1110) of Ceylon took advantage of the anarchy in the Chola empire before the accession of Kulottunga, captured Polonnaruva about A.D. 1070, crowned himself king of Ceylon in A.D. 1073, and became independent of the Cholas»; Parakramabahu I: «The city of Pulatthinagara (Polonnaruva) and old Anuradhapura, destroyed by the Cholas, were rebuilt by him»; son: «… Pandya was deposed by Magha (or Magha) who came from Kalinga with 24,000 soldiers … Magha (c. A.D. 1214-35) then ascended the throne» (Pandya kökenli Parakrama Pandya, 1211-14) | Yaklaşık: Vijayabahu’nun merkezi Polonnaruva; Anuradhapura onun/halefinin alanında yazıldı.", "kesinlik": "onyil", "sinir_id": [], "gun": "about 1070", "ic_not": "Majumdar \"about A.D. 1070\"; gün/yıl kesinliği yok. | [01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: Vijayabahu’nun merkezi Polonnaruva; Anuradhapura onun/halefinin alanında yazıldı.", "odak_yer": ["Dambadeniya"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Vijayabahu I Seylan'ı Çola boyunduruğundan kurtardı; Çola üssü olan Polonnaruva (Pulatthinagara) Sinhala krallığının başkenti Vijayarajapura oldu. ‖ Anuradhapura: Çola (Chola) İmparatorluğu yönetimi sona erdi, Seylan Sinhala Krallıkları (Portekiz Öncesi) yönetimi başladı. Tarih yıl hassasiyetindedir.» ‖ önceki başlık: «Polonnaruva Çolalardan Sinhala krallığına geçti (Vijayabahu I, c.1070)» ‖ «I. Vijayabahu Seylan'ı Çola işgalinden kurtardı, başkenti Polonnaruva'ya taşıdı» (m-004740, kronoloji_cok_once1281_hint_amerika.js, 1070-01-01 · 1070 (kaynak yıl verir)) metni: «993'ten beri süren Çola işgalini 1070'te sona erdiren Vijayabahu, Sinhala gücünü yeniden kurdu ve başkenti Güney Hindistan saldırılarına karşı savunması daha kolay, Ruhuna yolunu denetleyen Polonnaruva'ya taşıdı; başkent orada yaklaşık 150 yıl kaldı.» kaynak sayılmayan atıf: Britannica, «Sri Lanka: Conversion to Buddhism»: 'The Colas occupied Sri Lanka until 1070, when Vijayabahu liberated the island and reestablished Sinhalese power. He shifted the capital eastward to Polonnaruwa' notu: tur Çola açısından 'toprak-kayip'tır; Sinhala açısından kurtuluş. Tek tur alanı — koordinatör isterse iki maddeye bölünür. ‖ «I. Vijayabahu Seylan'ı Çola boyunduruğundan kurtardı; Polonnaruva (Vijayarajapura) başkent» (m-004742, kronoloji_cok_dogu_500_1281.js, 1070-01-01 · about 1070) metni: «Vijayabahu I (c.1055-1110) yaklaşık 1070'te Seylan'ı Çola hâkimiyetinden kurtardı ve şehrin adını Pulatthinagara (Polonnaruva) yerine Vijayarajapura yaptı. Sonraki yüzyıl yarım Seylan tarihinin Polonnaruva çağı sayılır.» notu: Majumdar \"about A.D. 1070\"; gün yok. Çola üssü olarak Polonnaruva: Majumdar IV, Ceylon. ‖ «I. Vijayabahu Seylan'ı Çola boyunduruğundan kurtardı» (m-022072, devletler.js, 1070-01-01)" },
- { "kimlik":"m-005718","toprak":true, 
-  "t": "1153-01-01",
-  "devlet": "cahamana",
-  "taraflar": [
-   "cahamana",
-   "tomara"
-  ],
-  "b": "Delhi Tomaralardan Chahamanalara geçti (IV. Vigraharaja)",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Delhi",
-  "yer_id": "Delhi",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Chahamana IV. Vigraharaja Dhillika'yı Tomaralardan aldı. Fethin yılı kaynakta verilmez; hükümdarın bilinen tarihleri 1153-1163'tür.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Chahamanas of Sakambhari»: \"He conquered Dhillika (Delhi) from the Tomaras\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Chahamanas of Sakambhari»: \"The known dates of Vigraharaja extend from A.D. 1153 to 1163\"",
-  "kesinlik": "onyil",
-  "sinir_id": [],
-  "gun": "1153-1163 arası",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: 1153-01-01 saltanatın alt sınırı; fetih 1153-1163 aralığında bir yılda."
- },
+ { "kimlik": "m-005718", "toprak": true, "t": "1153-01-01", "devlet": "cahamana", "taraflar": ["cahamana", "tomara"], "b": "Delhi Tomaralardan Chahamanalara geçti (IV. Vigraharaja)", "tur": "toprak-kazanc", "onem": 4, "dunya": 1, "kapsam": "dis", "yer": "Delhi", "yer_id": "Delhi", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Chahamana IV. Vigraharaja Dhillika'yı (Delhi) Tomaralardan fethetti ve Hansi'yi aldı; Delhi-Siwalik sütun yazıtları krallığının Siwalik tepelerine uzandığını gösterir. Fethin yılı kaynakta verilmez; hükümdarın bilinen tarihleri 1153-1163'tür.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Chahamanas of Sakambhari»: \"He conquered Dhillika (Delhi) from the Tomaras\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Chahamanas of Sakambhari»: \"The known dates of Vigraharaja extend from A.D. 1153 to 1163\" · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Chahamanas of Sakambhari»: \"He conquered Dhillika (Delhi) from the Tomaras\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Chahamanas of Sakambhari»: \"The known dates of Vigraharaja extend from A.D. 1153 to 1163\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Tomaras»: \"The Tomaras continued to rule the Hariyana country till the middle of the twelfth century\"", "kesinlik": "onyil", "sinir_id": [], "gun": "1153-1163 arası", "ic_not": "BEYANLI YAKLAŞIKLIK: 1153-01-01 saltanatın alt sınırı; fetih 1153-1163 aralığında bir yılda.", "odak_yer": ["Delhi"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Chahamana IV. Vigraharaja Dhillika'yı Tomaralardan aldı. Fethin yılı kaynakta verilmez; hükümdarın bilinen tarihleri 1153-1163'tür.» ‖ «Chahamana IV. Vigraharaja Delhi'yi Tomaralardan aldı» (m-005722, kronoloji_cok_dogu_500_1281.js, 1153-01-01 · 1153-1163 arası (fetih yılı verilmez)) metni: «Chahamana IV. Vigraharaja (bilinen tarihleri 1153-1163) Dhillika'yı (Delhi) Tomaralardan fethetti ve Hansi'yi aldı; Delhi-Siwalik sütun yazıtları krallığının Siwalik tepelerine uzandığını gösterir.» notu: BEYANLI YAKLAŞIKLIK: Majumdar fetih yılını vermez, yalnız hükümdarın bilinen tarihleri 1153-1163. 1153-01-01 saltanatın alt sınırıdır. Majumdar IV \"III. Vigraharaja\" der, Majumdar V \"IV. Vigraharaja (Visaladeva)\": hükümdar numarası çelişkisi." },
  { "kimlik":"m-005798","toprak":true, 
   "t": "1160-01-01",
   "devlet": "kalyani-kalacuri",
@@ -4518,30 +4398,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002247", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: fiilî yönetim yerel Soğd hânedanındaydı (676 ve 680 Arap seferleri vergi/rehine antlaşmasıyla sonuçlandı, 701 II. Göktürk ordusu bölgeyi bağladı; TDV Semerkant); nominal sahip Tang alındı.","toprak":true, 
-  "t": "0659-01-01",
-  "devlet": "tang",
-  "taraflar": [
-   "tang",
-   "bati-gokturk"
-  ],
-  "b": "Batı Göktürk’ün yıkılışı: Semerkant Çin (Tang) nominal hâkimiyetine girdi",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Semerkant",
-  "yer_id": "Semerkant",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Semerkant Tang Hanedanı egemenliğine geçti: Batı Göktürk’ün yıkılışı: Semerkant Çin (Tang) nominal hâkimiyetine girdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant: «Bu dönemde idarî merkezi Semerkant olan Soğd Yabguluğu sözde Çin’e bağlı olmakla birlikte neredeyse tam bağımsız durumdaydı» | Yaklaşık: fiilî yönetim yerel Soğd hânedanındaydı (676 ve 680 Arap seferleri vergi/rehine antlaşmasıyla sonuçlandı, 701 II. Göktürk ordusu bölgeyi bağladı; TDV Semerkant); nominal sahip Tang alındı.",
-  "sinir_id": [],
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-002247", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: fiilî yönetim yerel Soğd hânedanındaydı (676 ve 680 Arap seferleri vergi/rehine antlaşmasıyla sonuçlandı, 701 II. Göktürk ordusu bölgeyi bağladı; TDV Semerkant); nominal sahip Tang alındı.", "toprak": true, "t": "0659-01-01", "devlet": "tang", "taraflar": ["tang", "bati-gokturk"], "b": "Batı Göktürk’ün yıkılışı: Semerkant Çin (Tang) nominal hâkimiyetine girdi", "tur": "toprak-kazanc", "onem": 4, "dunya": 3, "kapsam": "dis", "yer": "Semerkant · Tanrı Dağları", "yer_id": "Semerkant", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "tabiiyet"], "d": "Çin (Tang), 659'da Batı Göktürk kağanlığını bağımlı hale getirip Tanrı dağlarının güneyindeki vaha şehir devletleri üzerinde otorite kurdu; Semerkant nominal Tang hâkimiyetine girdi. Bu geçici bir üstünlüktü; Türgişler bağımsız kaldı.", "kaynak": "TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant: «Bu dönemde idarî merkezi Semerkant olan Soğd Yabguluğu sözde Çin’e bağlı olmakla birlikte neredeyse tam bağımsız durumdaydı» | Yaklaşık: fiilî yönetim yerel Soğd hânedanındaydı (676 ve 680 Arap seferleri vergi/rehine antlaşmasıyla sonuçlandı, 701 II. Göktürk ordusu bölgeyi bağladı; TDV Semerkant); nominal sahip Tang alındı. · TDV: talas-savasi — \"T’ang hânedanı, 659 yılında Batı Göktürkleri’ni kendisine bağlayıp Tanrı dağlarının güneyindeki şehir devletleri üzerinde otorite tesis ederken\"", "sinir_id": [], "kesinlik": "yil", "kisiler": "Aşina Ho-lou", "odak_yer": ["Xi'an"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Semerkant Tang Hanedanı egemenliğine geçti: Batı Göktürk’ün yıkılışı: Semerkant Çin (Tang) nominal hâkimiyetine girdi.» ‖ «Tang Batı Göktürkleri'ni kendine bağladı» (m-002248, kronoloji_cok_ms1_1000_ortadogu.js, 0659-01-01) metni: «Çin, 659'da Batı Göktürk kağanlığını bağımlı hale getirip Tanrı dağlarının güneyindeki vaha şehir devletleri üzerinde otorite kurdu. Bu bir geçici üstünlüktü; Türgişler bağımsız kaldı.» notu: yalnız yıl teyitli; gün bilinmiyor / TDV toharistan (657-658) Aşina Ho-lou'nun yenilgilerini ve Çin'e bağlı yerel hükümetleri aralık olarak verir; 659 TDV talas-savasi'nın açık yılıdır. Bu maddeyle Batı Göktürk künyesinin t=0659 önerildi. Çin kaynaklı yıl. ‖ «T'ang hânedanı Batı Göktürkleri'ni kendisine bağladı.» (m-020617, devletler.js, 0659-01-01)" },
  { "kimlik":"m-002266", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYAN: fetih 42 veya 43 (662-664) ikilisi; hicrî 43 başı = Jülyen 0663-04-15 → yıl hassasiyetiyle 0663 seçildi. Emevî→Abbâsî geçişi (747-750) bu kümenin dışında; t=0750-01-01 devir işaretidir.","toprak":true, 
   "t": "0663-01-01",
   "devlet": "emevi",
@@ -5221,30 +5078,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002903", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYAN: bitiş 0990 yaklaşıklık (TDV Taşkent «IV. (X.) yüzyılın sonlarında» der, yıl yok).","toprak":true, 
-  "t": "0819-06-28",
-  "devlet": "samani",
-  "taraflar": [
-   "samani",
-   "abbasi"
-  ],
-  "b": "Me'mûn Şâş'ı Sâmânî Yahyâ b. Esed'e verdi; Taşkent Sâmânî yönetimine girdi",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Taşkent",
-  "yer_id": "Taşkent",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Taşkent Sâmânîler egemenliğine geçti: Me'mûn Şâş'ı Sâmânî Yahyâ b. Esed'e verdi; Taşkent Sâmânî yönetimine girdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «Ardından tekrar Abbâsî hâkimiyetine geçen Şâş’ı Halife Me’mûn, Sâmânîler’den Yahyâ b. Esed’e verdi (204/819).» · «Sâmânîler zamanında şehir birbirinden surlarla ayrılmış dört kısımdan (şehristan, kale, iç ve dış mahalleler) meydana gelmekteydi.» | Açıklama: bitiş 0990 yaklaşıklık (TDV Taşkent «IV. (X.) yüzyılın sonlarında» der, yıl yok).",
-  "sinir_id": [],
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-002903", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYAN: bitiş 0990 yaklaşıklık (TDV Taşkent «IV. (X.) yüzyılın sonlarında» der, yıl yok).", "toprak": true, "t": "0819-06-28", "devlet": "samani", "taraflar": ["samani", "abbasi", "cac-tudun"], "b": "Me'mûn Şâş'ı Sâmânî Yahyâ b. Esed'e verdi; Taşkent Sâmânî yönetimine girdi", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Taşkent", "yer_id": "Taşkent", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Halife Me'mûn Şâş bölgesini (Taşkent) 204 (819) yılında Sâmânîler'den Yahyâ b. Esed'e verdi; Taşkent Sâmânî yönetimine girdi. Yahyâ su kanalını ıslah ettirdi.", "kaynak": "TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «Ardından tekrar Abbâsî hâkimiyetine geçen Şâş’ı Halife Me’mûn, Sâmânîler’den Yahyâ b. Esed’e verdi (204/819).» · «Sâmânîler zamanında şehir birbirinden surlarla ayrılmış dört kısımdan (şehristan, kale, iç ve dış mahalleler) meydana gelmekteydi.» | Açıklama: bitiş 0990 yaklaşıklık (TDV Taşkent «IV. (X.) yüzyılın sonlarında» der, yıl yok). · TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «Ardından tekrar Abbâsî hâkimiyetine geçen Şâş’ı Halife Me’mûn, Sâmânîler’den Yahyâ b. Esed’e verdi (204/819). Bu dönemde Şâş’ın uzunca bir süredir kumla dolmuş olan su kanalı ıslah edildi.»", "sinir_id": [], "kesinlik": "yil", "odak_yer": ["Taşkent"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Taşkent Sâmânîler egemenliğine geçti: Me'mûn Şâş'ı Sâmânî Yahyâ b. Esed'e verdi; Taşkent Sâmânî yönetimine girdi.» ‖ «Halife Me'mûn Şâş'ı (Taşkent) Sâmânî Yahyâ b. Esed'e verdi» (m-002906, kronoloji_cok_dogu_500_1281.js, 0819-06-28 · 204 (819)) metni: «Halife Me'mûn Şâş bölgesini Sâmânîler'den Yahyâ b. Esed'e 204 (819) yılında verdi; Yahyâ su kanalını ıslah ettirdi.» notu: Hicrî 204 başı (tablo) 0819-06-28; TDV mîlâdî yılı 819 → kesişimin ilk günü; ±2 gün." },
  { "kimlik":"m-004018", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: 990 çıpası İsfîcâb'ın alınması (TDV Karahanlılar «Hârun Buğra … 990’da İsfîcâb’ı zaptetti»); gerçek yıl 990-998.","toprak":true, 
   "t": "0990-01-01",
   "devlet": "karahanli",
@@ -5625,31 +5459,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "TDV iç çelişkisi: 49/669’da Ukbe şehri ele geçirmişti, 79/698 «kalıcı fetih»; kalıcı fetih esas || ic_not_takvim: Hicrî 79 yılı (Jülyen 0698-03-20 … 0699-03-08; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 698 → kesişimin ilk günü 0698-03-20; gün KAYNAKTA YOK, alt sınırdır | [01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: TDV iç çelişkisi: 49/669’da Ukbe şehri ele geçirmişti, 79/698 «kalıcı fetih»; kalıcı fetih esas"
  },
- { "kimlik":"m-002687","toprak":true, 
-  "t": "0757-05-25",
-  "devlet": "ibadi-imamlik-trablus",
-  "taraflar": [
-   "ibadi-imamlik-trablus"
-  ],
-  "b": "Trablus: Ebü’l-Hattâb el-Meâfirî İbâzî imamı seçildi",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Trablus",
-  "yer_id": "Trablus",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Hevvâre ve Zenâte İbâzîleri Trablus’ta Ebü’l-Hattâb el-Meâfirî’yi imam seçti (140/757); ertesi yıl Kayrevan’ı da aldı.",
-  "kaynak": "TDV İslâm Ansiklopedisi «RÜSTEMÎLER» (https://islamansiklopedisi.org.tr/rustemiler) — okundu: «Onun tavsiyesiyle 140 (757) yılında Trablus’ta Hevvâre ve Zenâte İbâzîleri’ne imam seçilen Ebü’l-Hattâb, Kayrevan’ı ele geçirince Abdurrahman b. Rüstem’i oraya vali tayin etti (141/758)» · «Ebü’l-Hattâb, Abbâsîler’e yenildi ve çok sayıda taraftarıyla birlikte öldürüldü (144/761)»",
-  "gun": "757 (yıl)",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "ic_not_takvim: Hicrî 140 yılı (Jülyen 0757-05-25 … 0758-05-13; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 757 → kesişimin ilk günü 0757-05-25; gün KAYNAKTA YOK, alt sınırdır"
- },
+ { "kimlik": "m-002687", "toprak": true, "t": "0757-05-25", "devlet": "ibadi-imamlik-trablus", "taraflar": ["ibadi-imamlik-trablus"], "b": "Trablus: Ebü’l-Hattâb el-Meâfirî İbâzî imamı seçildi", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Trablus", "yer_id": "Trablus", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Hevvâre ve Zenâte İbâzîleri Trablus’ta Ebü’l-Hattâb el-Meâfirî’yi imam seçti (140/757); ertesi yıl Kayrevan’ı da aldı.", "kaynak": "TDV İslâm Ansiklopedisi «RÜSTEMÎLER» (https://islamansiklopedisi.org.tr/rustemiler) — okundu: «Onun tavsiyesiyle 140 (757) yılında Trablus’ta Hevvâre ve Zenâte İbâzîleri’ne imam seçilen Ebü’l-Hattâb, Kayrevan’ı ele geçirince Abdurrahman b. Rüstem’i oraya vali tayin etti (141/758)» · «Ebü’l-Hattâb, Abbâsîler’e yenildi ve çok sayıda taraftarıyla birlikte öldürüldü (144/761)» · TDV İslâm Ansiklopedisi «RÜSTEMÎLER» (https://islamansiklopedisi.org.tr/rustemiler) — okundu: «Onun tavsiyesiyle 140 (757) yılında Trablus’ta Hevvâre ve Zenâte İbâzîleri’ne imam seçilen Ebü’l-Hattâb»", "gun": "757 (yıl)", "kesinlik": "yil", "sinir_id": [], "ic_not": "ic_not_takvim: Hicrî 140 yılı (Jülyen 0757-05-25 … 0758-05-13; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 757 → kesişimin ilk günü 0757-05-25; gün KAYNAKTA YOK, alt sınırdır", "odak_yer": ["Trablus"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Trablus’ta Hevvâre ve Zenâte İbâzîleri Ebü’l-Hattâb el-Meâfirî’yi imam seçti» (m-020797, devletler.js, 0757-05-25)" },
  { "kimlik":"m-002713","toprak":true, 
   "t": "0761-08-01",
   "devlet": "abbasi",
@@ -7514,32 +7324,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Uygurlar» md. + Juvaini, History of the World-Conqueror (Boyle 1958) I, s. 44 dn. 4: İdikut Barçuk'un Karahıtay şahnesini öldürüp Cengiz'e bağlanması «hem Çin kaynaklarına hem Reşidüddin'e göre 1209'da» olmuştur. | [01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: Karaşar adı geçmez; Uygur ülkesi dahilindeki Karaşar Moğol idaresine Koço ile birlikte girdi varsayıldı (Küçlüğ’ün 1211-1218 hâkimiyeti Kâşgar-Hoten ağırlıklıydı; Karaşar’a uzandığı okunmadı). ¦ BEYANLI YAKLAŞIKLIK: Kuça adı geçmez (Karaşar ile aynı gerekçe).",
   "sinir_id": []
  },
- { "kimlik":"m-006236", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Merv (Mari) yerleşiminin sahibi Sultan Şah Emirliği iken Hârizmşahlar oldu.»","toprak":true, 
-  "t": "1193-01-07",
-  "devlet": "harizmsah",
-  "taraflar": [
-   "harizmsah",
-   "sultan-sah-emirligi"
-  ],
-  "b": "Merv: Sultan Şah öldü, Merv Tekiş’e kaldı",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Merv",
-  "yer_id": "Merv (Mari)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Merv (Mari): Sultan Şah Emirliği yönetimi sona erdi, Hârizmşahlar yönetimi başladı.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «Sultan Şah vefat etti (589/1193).» | TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Oğuzlar’ın ardından önce Hârizmşah Alâeddin Tekiş’e isyan eden kardeşi Sultan Şah’ın ve daha sonra kısa bir süre için Gurlular’ın ve tekrar Hârizmşahlar’ın hâkimiyetine giren Merv» | Yaklaşık: Sultan Şah’ın ölümünden sonra Merv’in Tekiş’e geçişi TDV’de açık yazılı değil; Tekiş’in Serahs’ı alması ve Sultan Şah’ın vefatı sırasındaki gelişmelerden çıkarım. t=1201: TDV Gurlular «Ertesi yıl Mervüşşahcân’ı» (Tekiş’in 1200 ölümünden sonraki yıl).",
-  "ic_not_ham_gun":"1193-01-07 (kaynak ifadesine göre yıl düzeyi)", "gun": "1193-01-07 (gün kesin değil)",
-  "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. | [01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: Sultan Şah’ın ölümünden sonra Merv’in Tekiş’e geçişi TDV’de açık yazılı değil; Tekiş’in Serahs’ı alması ve Sultan Şah’ın vefatı sırasındaki gelişmelerden çıkarım. t=1201: TDV Gurlular «Ertesi yıl Mervüşşahcân’ı» (Tekiş’in 1200 ölümünden sonraki yıl).",
-  "sinir_id": []
- },
+ { "kimlik": "m-006236", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Merv (Mari) yerleşiminin sahibi Sultan Şah Emirliği iken Hârizmşahlar oldu.»", "toprak": true, "t": "1193-01-07", "devlet": "harizmsah", "taraflar": ["harizmsah", "sultan-sah-emirligi"], "b": "Merv: Sultan Şah öldü, Merv Tekiş’e kaldı", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Merv", "yer_id": "Merv (Mari)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Merv (Mari): Sultan Şah Emirliği yönetimi sona erdi, Hârizmşahlar yönetimi başladı.", "kaynak": "TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «Sultan Şah vefat etti (589/1193).» | TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Oğuzlar’ın ardından önce Hârizmşah Alâeddin Tekiş’e isyan eden kardeşi Sultan Şah’ın ve daha sonra kısa bir süre için Gurlular’ın ve tekrar Hârizmşahlar’ın hâkimiyetine giren Merv» | Yaklaşık: Sultan Şah’ın ölümünden sonra Merv’in Tekiş’e geçişi TDV’de açık yazılı değil; Tekiş’in Serahs’ı alması ve Sultan Şah’ın vefatı sırasındaki gelişmelerden çıkarım. t=1201: TDV Gurlular «Ertesi yıl Mervüşşahcân’ı» (Tekiş’in 1200 ölümünden sonraki yıl). · TDV Tekiş md. «Sultan Şah vefat etti (589/1193).»", "ic_not_ham_gun": "1193-01-07 (kaynak ifadesine göre yıl düzeyi)", "gun": "1193-01-07 (gün kesin değil)", "kesinlik": "yil", "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. | [01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: Sultan Şah’ın ölümünden sonra Merv’in Tekiş’e geçişi TDV’de açık yazılı değil; Tekiş’in Serahs’ı alması ve Sultan Şah’ın vefatı sırasındaki gelişmelerden çıkarım. t=1201: TDV Gurlular «Ertesi yıl Mervüşşahcân’ı» (Tekiş’in 1200 ölümünden sonraki yıl).", "sinir_id": [], "odak_yer": ["Merv"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Sultan Şah öldü; emirlik Tekiş’e kaldı» (m-022897, devletler.js, 1193-01-07)" },
  { "kimlik":"m-006384", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Merv (Mari) yerleşiminin sahibi Gurlular iken Hârizmşahlar oldu.»","toprak":true, 
   "t": "1204-01-01",
   "devlet": "harizmsah",
@@ -7566,32 +7351,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006156", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Nîşâbur yerleşiminin sahibi Müeyyed Ay-aba ve Halefleri Emirliği iken Hârizmşahlar oldu.»","toprak":true, 
-  "t": "1187-03-13",
-  "devlet": "harizmsah",
-  "taraflar": [
-   "harizmsah",
-   "muayyed-ay-aba-emirligi"
-  ],
-  "b": "Nîşâbur: Tekiş 583 baharında Nîşâbur’u ele geçirdi",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Nîşâbur",
-  "yer_id": "Nîşâbur",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Nîşâbur: Müeyyed Ay-aba ve Halefleri Emirliği yönetimi sona erdi, Hârizmşahlar yönetimi başladı.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «583 (1187) baharında bölgenin önemli şehri Nîşâbur’u ele geçirdi. Böylece Horasan’ın batısını kendisine bağladığı gibi Mâzenderan’ı da hâkimiyeti altına aldı.» · «20 Ramazan 596 (4 Temmuz 1200) tarihinde Nesâ civarında vefat etti.» | f: 583 H ilk günü (bahar); t=1200-07-04: Tekiş’in ölüm günü (TDV Tekiş).",
-  "ic_not_ham_gun":"1187-03-13 (kaynak ifadesine göre ay düzeyi)", "gun": "1187-03-13 (gün kesin değil)",
-  "kesinlik": "ay",
-  "ic_not": "kuyruk2a birleşik önek dilimi devri.",
-  "sinir_id": []
- },
+ { "kimlik": "m-006156", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Nîşâbur yerleşiminin sahibi Müeyyed Ay-aba ve Halefleri Emirliği iken Hârizmşahlar oldu.»", "toprak": true, "t": "1187-03-13", "devlet": "harizmsah", "taraflar": ["harizmsah", "muayyed-ay-aba-emirligi"], "b": "Nîşâbur: Tekiş 583 baharında Nîşâbur’u ele geçirdi", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Nîşâbur", "yer_id": "Nîşâbur", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Nîşâbur: Müeyyed Ay-aba ve Halefleri Emirliği yönetimi sona erdi, Hârizmşahlar yönetimi başladı.", "kaynak": "TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «583 (1187) baharında bölgenin önemli şehri Nîşâbur’u ele geçirdi. Böylece Horasan’ın batısını kendisine bağladığı gibi Mâzenderan’ı da hâkimiyeti altına aldı.» · «20 Ramazan 596 (4 Temmuz 1200) tarihinde Nesâ civarında vefat etti.» | f: 583 H ilk günü (bahar); t=1200-07-04: Tekiş’in ölüm günü (TDV Tekiş). · TDV Tekiş md. «583 (1187) baharında bölgenin önemli şehri Nîşâbur’u ele geçirdi.»", "ic_not_ham_gun": "1187-03-13 (kaynak ifadesine göre ay düzeyi)", "gun": "1187-03-13 (gün kesin değil)", "kesinlik": "ay", "ic_not": "kuyruk2a birleşik önek dilimi devri.", "sinir_id": [], "odak_yer": ["Nîşâbur"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Tekiş Nîşâbur’u ele geçirdi: emirlik sona erdi» (m-022858, devletler.js, 1187-03-13)" },
  { "kimlik":"m-006326", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Nîşâbur yerleşiminin sahibi Hârizmşahlar iken Gurlular oldu.»","toprak":true, 
   "t": "1200-07-04",
   "devlet": "gurlu",

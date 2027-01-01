@@ -1157,27 +1157,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "義寧二年/武德元年 = 618 (ay/gün yok)",
   "kesinlik": "yil"
  },
- { "kimlik":"m-001994","toprak":true,  "odak_yer":["Jingzhou"], 
-  "t": "0621-11-10",
-  "b": "Li Xiaogong Jingzhou'yu (Jiangling) alıp Xiao Xian'ı esir etti",
-  "tur": "savas",
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-askeri"
-  ],
-  "yer": "Jiangling (Jingzhou)",
-  "taraflar": [
-   "tang",
-   "sui-liang-xiao-xian"
-  ],
-  "d": "Tang Taizong'un amcaoğlu Zhaojun Prensi Li Xiaogong ve Li Jing, Kuizhou'dan Yangtze boyunca inip Xiao Xian'ın Liang'ını yıktı. Xiao Xian Chang'an'a götürülüp başı kesildi; \"beş yılda yok oldu\".",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji» (武德四年): «冬十月己丑，加秦王天策上將 … 乙巳，趙郡王孝恭平荊州，獲蕭銑» — https://zh.wikisource.org/wiki/舊唐書/卷1 | Jiu Tang shu juan 56: «銑自初起，五年而滅» — https://zh.wikisource.org/wiki/舊唐書/卷56",
-  "gun": "武德四年十月乙巳",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 乙巳 → 621-11-10."
- },
  { "kimlik":"m-001964","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0618-06-18",
   "b": "Li Yuan Taiji Salonu'nda imparator ilan edildi: Tang kuruldu",
@@ -2646,26 +2625,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Astronomik yıl: MÖ 703 → -0702. Kuruluş tarihi bulunamadı."
  },
  { "kimlik": "m-003560", "toprak": true, "odak_yer": ["Dali"], "t": "0929-01-01", "b": "Yang Ganzhen Zhao Shanzheng'i devirdi; Da Tianxing sona erdi", "tur": "son", "onem": 2, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Dali", "taraflar": ["da-tianxing", "da-yining"], "d": "Zhao Shanzheng'in Yang Ganzhen'e karşı tutumu soğuyunca Yang, ileri gelenleri rüşvetle yanına çekip Zhao'yu indirdi; Zhao on ay tahtta kalmıştı.", "kaynak": "Nanzhao yeshi (Hu Wei baskısı) (zh.wikisource.org/wiki/南詔野史_(胡蔚本), okundu): 「明宗己丑天成四年，善政待干貞，恩禮寖衰，……干貞恃功怨望，遂賂結諸臣，廢善政而自立。善政在位僅十月。」「楊干貞於後唐明宗己丑天成四年奪大天興國趙善政之位，改國號曰大義甯國」", "gun": "Sonraki Tang Mingzong Tiancheng 4. yıl (929); gün yok", "kesinlik": "yil", "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Yang Ganzhen Zhao Shanzheng'i devirdi; Da Tianxing sona erdi» (m-021322, devletler.js, 0929-01-01)" },
- { kimlik:"m-003561","toprak":true,  odak_yer:["Dali"],
-  "t": "0929-01-01",
-  "b": "Yang Ganzhen Da Yining devletini kurdu",
-  "tur": "kurulus",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Dali",
-  "taraflar": [
-   "da-yining"
-  ],
-  "d": "Yang Ganzhen Zhao Shanzheng'i devirip devlet adını Da Yining yaptı, «Zunsheng» yıl adını koydu; kaynaklar yönetimini zalim ve halkın nefret ettiği bir yönetim olarak anlatır.",
-  "kaynak": "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」 · Nanzhao yeshi (Hu Wei baskısı) (zh.wikisource.org/wiki/南詔野史_(胡蔚本), okundu): 「明宗己丑天成四年，善政待干貞，恩禮寖衰，……干貞恃功怨望，遂賂結諸臣，廢善政而自立。善政在位僅十月。」「楊干貞於後唐明宗己丑天成四年奪大天興國趙善政之位，改國號曰大義甯國」",
-  "gun": "Tiancheng 4. yıl (929); gün yok",
-  "kesinlik": "yil",
-  "ic_not": "Aynı olayı 讀史方輿紀要「明年稱大義寧」 da 929 verir."
- },
  { "kimlik":"m-003615","toprak":false,  "odak_yer":["Tonghai"], 
   "t": "0936-01-01",
   "b": "Tonghai valisi Duan Siping Yang Ganzhen'e karşı harekete geçti",
@@ -3979,27 +3938,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "Munju 1 (475) 10. ay",
   "kesinlik": "yil",
   "ic_not": "Pencere öncesi (475) ama pencere başının sahibini kanıtlar. Gün yok: yıl. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Kim Busik, Samguk sagi 卷26 + Jonathan W. Best, JNAH 4(1) (Jangsu 475te Hanseongu alıp Kral Garoyu öldürdü; ardından Baekje başkenti Ungjine (Gongju) taşındı; Best sonraki kayıtları 476dan başlatır)."
- },
- { "kimlik":"m-001706","toprak":false,  "odak_yer":["Pungnaptoseong (Wiryeseong/Hanseong, Seul)"], 
-  "t": "0538-01-01",
-  "b": "Baekje başkenti Sabi'ye (Buyeo) taşıdı, adını Nambuyeo yaptı",
-  "tur": "baskent",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Sabi (Buyeo)",
-  "taraflar": [
-   "baekje"
-  ],
-  "d": "Kral Seong 16. yılda başkenti Ungjin'den Sabi'ye taşıyıp ülke adını Nambuyeo yaptı.",
-  "kaynak": "Kim Busik, Samguk sagi 卷26 (zh.wikisource.org/wiki/三國史記/卷26, okundu): «十六年，春，移都於泗沘，國號南扶餘。» · Goryeosa (Jeong Inji vd.) 卷五十六 (zh.wikisource.org/wiki/高麗史/卷五十六, okundu): «百濟聖王，自熊川，來都之，號南扶餘。»",
-  "gun": "Seong 16 (538)",
-  "kesinlik": "yil",
-  "ic_not": "Samguk sagi Seong 16 (538). Gün yok: yıl."
  },
  { "kimlik":"m-002253","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0660-08-29",
@@ -6119,28 +6057,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1022-25 aralığı; aralığın ilk yılı alındı",
   "kesinlik": "yil",
   "ic_not": "Khmer yönetiminin başladığı kesin gün kaynakta yok; yazıt 'en geç' tanığıdır (BEYANLI YAKLAŞIKLIK: yerleşim zinciri 1022'de lavo → angkor-kmer kırılır)."
- },
- { "kimlik":"m-004323","toprak":true,  "odak_yer":["Kançipuram (Kanchipuram)"], 
-  "t": "1025-01-01",
-  "b": "Rajendra Chola Kadaram'ı aldı: kral Sangramavijayottungavarman esir (MS 1024-5)",
-  "tur": "isgal",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Kedah (Alor Setar)",
-  "taraflar": [
-   "cola",
-   "kedah-kadaram"
-  ],
-  "d": "Rajendra Chola'nın 13. yılına (MS 1024-5) tarihli Malur yazıtı ve 19. yılına (MS 1030-31) tarihli Tanjore yazıtı deniz seferini anlatır: 'Kadaram kralı Sangramavijayottungavarman' filleriyle esir alındı, Sri-Vijaya, Pannai, Malaiyur, Mayirudingam, Ilangasogam gibi şehirler zapt edildi.",
-  "kaynak": "Majumdar, R. C., Ancient Indian Colonies in the Far East, cilt II: Suvarnadvipa, Part I: Political History (Dacca, 1937); archive.org/details/Suvarnadvipa (djvu tam metni okundu), Bölüm 'Sailendras and the Colas': «An inscription at the temple of Malur in the Bangalore district, dated in the 13th year of Rajendra Cola (A.D. 1024-5), gives a detailed account of his oversea conquests.» · «having caught Sangrfima-vijayottungavarman, the king of Kadaram, along with the rutting elephants of his army»",
-  "gun": "13. yıl (MS 1024-5) ve 19. yıl (1030-31); gün yok",
-  "kesinlik": "yil",
-  "ic_not": "Majumdar: 'none of the records ... gives any specific date for any of his conquests'. Akın süreklilik kesmedi: Kadaram ayrı devlet kaldı (aşağıdaki 1068-70 ve 1089 maddeleri)."
  },
  { "kimlik":"m-004734","toprak":true,  "odak_yer":["Kançipuram (Kanchipuram)"], 
   "t": "1069-01-01",
@@ -10700,28 +10616,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1128",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005722","toprak":true,  "odak_yer":["Delhi"], 
-  "t": "1153-01-01",
-  "b": "Chahamana IV. Vigraharaja Delhi'yi Tomaralardan aldı",
-  "tur": "toprak-kayip",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "toprak-degisimi"
-  ],
-  "yer": "Delhi",
-  "taraflar": [
-   "cahamana",
-   "tomara"
-  ],
-  "d": "Chahamana IV. Vigraharaja (bilinen tarihleri 1153-1163) Dhillika'yı (Delhi) Tomaralardan fethetti ve Hansi'yi aldı; Delhi-Siwalik sütun yazıtları krallığının Siwalik tepelerine uzandığını gösterir.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Chahamanas of Sakambhari»: \"He conquered Dhillika (Delhi) from the Tomaras\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Chahamanas of Sakambhari»: \"The known dates of Vigraharaja extend from A.D. 1153 to 1163\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Tomaras»: \"The Tomaras continued to rule the Hariyana country till the middle of the twelfth century\"",
-  "gun": "1153-1163 arası (fetih yılı verilmez)",
-  "kesinlik": "onyil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: Majumdar fetih yılını vermez, yalnız hükümdarın bilinen tarihleri 1153-1163. 1153-01-01 saltanatın alt sınırıdır. Majumdar IV \"III. Vigraharaja\" der, Majumdar V \"IV. Vigraharaja (Visaladeva)\": hükümdar numarası çelişkisi."
- },
  { "kimlik": "m-005753", "toprak": true, "odak_yer": ["Kalyani"], "t": "1156-01-01", "b": "Bijjala Batı Chalukya tahtını ele geçirdi (Kalyani Kalachurileri)", "tur": "kurulus", "onem": 4, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Kalyani (Basavakalyan)", "taraflar": ["kalyani-kalacuri", "bati-calukya"], "d": "Chalukya III. Taila'nın vasalı Kalachuri Bijjala, Kakatiyalar karşısında Taila'nın yenilmesinden cesaret alıp Silahara Vijayaditya ve Racha'nın yardımıyla Chalukya tahtını ele geçirdi: yazıtlar onun Deccan tahtına 1156'da oturduğunu ve Kalyana'yı 1160'tan önce işgal ettiğini gösterir; Taila hayatta olduğu sürece onun nominal üstünlüğünü tanıdı.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Later Chalukyas and Kalachuris of Kalyana»: \"ascended the throne of the Deccan in A D. 1156 and occupied Kalyana before A.D. 1160\"", "gun": "1156 (tahta çıkış)", "kesinlik": "yil", "ic_not": "Majumdar metninde \"A D. 1156\" yazımı.", "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Bijjala Chalukya tahtını ele geçirdi» (m-022643, devletler.js, 1156-01-01)" },
  { "kimlik": "m-005768", "toprak": true, "odak_yer": ["Lahor"], "t": "1157-01-01", "b": "Hüsrev Şah Gazne'yi Oğuzlara kaptırıp Lahor'a çekildi", "tur": "siyaset", "onem": 4, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Lahor", "taraflar": ["gazneli-lahor", "gurlu"], "d": "Gurlular Gazne'yi aldıktan sonra Bahramşah ardılı Hüsrev Şah 1157'den kısa süre sonra Oğuzlar (Ghuzz) tarafından Gazne'den çıkarıldı; Gazne Mahmudî hanedanının elinden bir daha dönmemek üzere gitti. Hüsrev Şah Lahor'a gidip 1160'a dek orada hüküm sürdü.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Punjab under the Yamini Dynasty»: \"Shortly after A.D. 1157 Khusrav Shah was driven out of Ghazni by the Ghuzz (Turks), and Ghazni was lost to the Mahmudi dynasty for ever\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Punjab under the Yamini Dynasty»: \"Khusrav Shah proceeded to Lahore where he ruled till A.D. 1160. He was succeeded by his son Khusrav Malik\"", "gun": "\"shortly after A.D. 1157\"", "kesinlik": "yil", "ic_not": "f=1157-01-01 alt sınırdır (\"shortly after\"). Lahor, Gazneli ailesinin merkezi olarak 11. yy sonundan beri fiilen öne çıkmıştı (Majumdar V).", "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Hüsrev Şah Gazne'den çıkarılıp Lahor'a çekildi» (m-022651, devletler.js, 1157-01-01)" },
  { "kimlik":"m-005800","toprak":false,  "odak_yer":["Lahor"], 
@@ -14361,29 +14255,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Karluk'un Abbâsî'ye dönüş yılı TDV Taşkent'te verilmez. TDV Karluklar IX. yüzyıl için «Taşkent, Fergana ve Kâşgar’ı ilhak ederek» der (tarihsiz)."
  },
- { "kimlik":"m-002906","toprak":true,  "odak_yer":["Taşkent"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0819-06-28",
-  "b": "Halife Me'mûn Şâş'ı (Taşkent) Sâmânî Yahyâ b. Esed'e verdi",
-  "tur": "siyaset",
-  "taraflar": [
-   "abbasi",
-   "samani",
-   "cac-tudun"
-  ],
-  "yer": "Taşkent",
-  "d": "Halife Me'mûn Şâş bölgesini Sâmânîler'den Yahyâ b. Esed'e 204 (819) yılında verdi; Yahyâ su kanalını ıslah ettirdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «Ardından tekrar Abbâsî hâkimiyetine geçen Şâş’ı Halife Me’mûn, Sâmânîler’den Yahyâ b. Esed’e verdi (204/819). Bu dönemde Şâş’ın uzunca bir süredir kumla dolmuş olan su kanalı ıslah edildi.»",
-  "gun": "204 (819)",
-  "kesinlik": "yil",
-  "ic_not_takvim": "Hicrî 204 başı (tablo) 0819-06-28; TDV mîlâdî yılı 819 → kesişimin ilk günü; ±2 gün."
- },
  { "kimlik":"m-004021","toprak":true,  "odak_yer":["Taşkent"], 
   "onem": 2,
   "dunya": 1,
@@ -14991,27 +14862,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1208 kışı",
   "kesinlik": "yil",
   "ic_not": "Naiman künyesi (t=1204) bitmiştir; Güçlüg’ün 1211 sonrası Karahıtay’daki rejimi ayrı polity (kuclug-karahitay, bozkir2 önerisi). taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.55: Güchülük 1204'te Altay'ın batısına kaçtı; 1206-1209 Mongol harekâtları kalıntıları 1208'e kadar Orta Asya'ya sürdü, Güchülük Karahıtay sarayına girdi; yıl 1208 tam olarak bu sürgün sonu için uyuşuyor."
- },
- { "kimlik":"m-006542","toprak":true,  "odak_yer":["Balasagun"], 
-  "t": "1211-01-01",
-  "b": "Nayman Küçlüg Karahıtay Gürhan’ını esir alıp devlete son verdi",
-  "tur": "siyaset",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "karahitay",
-   "naiman"
-  ],
-  "d": "Hârizmşah Muhammed b. Tekiş ile anlaşarak ayrı yönlerden saldıran Moğol Nayman hükümdarı Küçlüg, kayınpederi Gürhan Ch’e-lu-ku’yu esir ederek Karahıtay Devleti’ne son verdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Karahıtaylar» md., https://islamansiklopedisi.org.tr/karahitaylar: «Böylece Karahıtaylar’a son darbeyi vuran Küçlüğ kayınpederi Ch’e-lu-ku’yu esir ederek bu devlete son verdi (1211).»",
-  "gun": "1211",
-  "kesinlik": "yil",
-  "ic_not": "Karahıtay künyesi t=1211 ile uyumlu (atlas künyesi referans sayılmadı; TDV esas). Madde Naiman künye ömrü (t=1204) dışındaki Nayman kalıntısı hakkındadır. || 16.12 YENİ-DÜNYALAR DENETİMİ [teyit]: çift teyit (yıl): TDV + Barthold; [yalnız yıl teyitli; gün teyitsiz]; bkz. m-006536 (esir alma nüansı). [k2: V. V. Barthold, Turkestan (London 1928), Chronological Summary: «1211 Deposition of the Gurkhan; transfer of power into the hands of Kuchluk» — https://archive.org/details/in.ernet.dli.2015.282460]"
  },
  { "kimlik":"m-002484","toprak":false,  "odak_yer":["Karakurum"], 
   "t": "0716-01-01",

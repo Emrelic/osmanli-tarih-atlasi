@@ -1029,11 +1029,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Britanya, Avusturya, Prusya ve Rusya, Mısır Valisi Kavalalı Mehmed Ali'nin Suriye'yi elinde tutma ve Osmanlı tahtına meydan okuma girişimine karşı Osmanlı Devleti'ni destekleyen bir sözleşme imzaladı. Britanya donanması aynı yıl Suriye kıyısında harekâta katılarak Mehmed Ali'yi geri çekilmeye zorladı.",
   kaynak:"ingiltere (TDV)" },
 
-{ kimlik:"m-015341","toprak":false,  t:"1841-07-13", b:"Londra Boğazlar Sözleşmesi", tur:"antlasma",
-  onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","diplomasi","birlesik-krallik","konu-diplomasi"],
-  yer_id:"Londra",
-  d:"Beş büyük Avrupa gücünün katıldığı sözleşme, İstanbul ve Çanakkale boğazlarının barış zamanında bütün yabancı savaş gemilerine kapalı olmasını uluslararası güvenceye bağladı; bu, tek taraflı Hünkâr İskelesi Antlaşması'nın yerini aldı. Sözleşme, Britanya'nın Rusya'nın Akdeniz'e inmesini önleme stratejisinin diplomatik zaferiydi.",
-  kaynak:"ingiltere (TDV)" },
 
 { kimlik:"m-015409","toprak":false,  t:"1846-06-26", ic_not_t:"Hansard, House of Lords 26 June 1846 (Minutes): 'Received the Royal Assent. Corn Importation ...' — kaldırma yasalaşması 26 Haziran; 25 Haziran Lordlar üçüncü okuması. (KASA SALI kuyruğu L2-364; KASA PAZAR 4 Kasım 2026)", b:"Tahıl Yasaları kaldırıldı — serbest ticaret çağı başladı", tur:"reform",
   onem:5, dunya:2, kapsam:"ic", etiket:["ekonomi","reform","birlesik-krallik","irlanda","konu-ekonomi","konu-islahat"],

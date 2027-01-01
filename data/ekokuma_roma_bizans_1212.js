@@ -48,7 +48,7 @@ window.EKOKUMA_ROMA_BIZANS = [
 
 { id:"savas-sinop-1214-aleksios-esir", tur:"savas-hikayesi", yayin_adayi:false,
   baslik:"Trabzon imparatoru av partisinde nasıl yakalandı? 1214'te Sinop ve vassallık antlaşması",
-  olay:["1214-11-02|Sinop'un fethi"],
+  olay:["1214-11-02|I. İzzeddin Keykâvus Sinop'u fethetti"],
   kisa:"İbn Bibi'ye dayanan anlatıya göre Selçuklu Sultanı Keykâvus, Aleksios'u 500 atlısıyla avdayken yakaladı ve Sinop'un teslimini yıllık haraçla Trabzon'un vassallığına çevirdi.",
   metin:"Vasiliev'in İbn Bibi'den (Selçukname) aktardığı anlatıya göre Sinop bölgesinin görevlileri 1214'te Sivas'a gelip Aleksios'un sınırı geçtiğini bildirdi; ajanlar onu 500 atlısıyla ava çıkmış, önlem almadan açıkta içki âlemi yaparken buldu. Türkler Aleksios'u yakalayıp Sultan I. İzzeddin Keykâvus'un huzuruna zincirle getirdi; Sinoplular Trabzon'da yetişkin oğulları olduğunu söyleyerek direnince Sultan Aleksios'a şehir önünde işkence ettirdi. Sinop 1 Kasım 1214'te teslim oldu. Aleksios, Sinop hariç Trabzon bölgesini elinde tutmak şartıyla Sultan'ın vassalı oldu ve yılda 12.000 altın, 500 at, 2.000 sığır, 10.000 koyun ile 50 hediye ve mücevher vermeyi, gerektiğinde asker göndermeyi kabul etti.",
   kesinlik:"tartismali",

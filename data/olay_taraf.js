@@ -769,7 +769,7 @@ window.OLAY_TARAF = {
  "0475-01-01|Euric'in Vizigot krallığı Roma'dan fiilen ayrıldı: Auvergne Vizigotlara bırakıldı": ["vizigot","bati-roma"],
  "0476-01-01|Roma: Batı Roma İmparatorluğu dönemi sona erer": ["bati-roma"],
  "0480-01-01|Julius Nepos Dalmaçya'da öldürüldü: Batı Roma'nın son meşru imparatoru": ["odoakar"],
- "0481-01-01|Clovis, babası Childeric'in yerine Salian Franklarının kralı oldu; iktidar merkezi Tournai'ydi": ["frank"],
+ "0481-01-01|Clovis, babası Childeric'in yerine Salian Franklarının kralı oldu; Frank Krallığı'nın merkezi Tournai'ydi": ["frank"],
  "0484-01-01|I. Peroz Eftalitlerle savaşta öldü; Sasani Hunlar’a haraç ödemeye başladı": ["sasani","eftalit"],
  "0486-01-01|Clovis Soissons Savaşı'nda Syagrius'u yener; Somme güneyindeki Roma kalıntı beyliği Franklara geçer": ["frank","soissons-devleti"],
  "0489-08-28|Theodoric Ostrogotları İtalya'ya soktu: Isonzo ve Verona'da Odoacer yenildi": ["odoakar"],
