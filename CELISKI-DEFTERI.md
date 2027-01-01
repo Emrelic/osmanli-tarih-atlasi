@@ -3675,3 +3675,6 @@ Kuruluş: 19 Ağustos 1887 (Gonçalves Fernandes vd., urbe 8/1, 2016) · 1891 (U
 
 ## Ç-AFRIKA1912B-0101-4 (m-032003 Tandja, 1 Ocak 2027)
 22 Aralık 1999 seçilme günü (ABD Dışişleri metni, okundu) · 24 Kasım 1999 ikinci tur (eski kayıt, Britannica). KARAR: 22 Aralık; metin «devlet başkanı oldu». AÇIK.
+
+## Ç-AFRIKA1912C-0101-1 (Orta Afrika İmparatorluğu'nun sonu, 1 Ocak 2027)
+20 Eylül 1979 gecesi devrilme (ICG; MJP) · 21 Eylül 1979 tarihli anayasa yasası (MJP); ikisi okundu. KARAR: sahiplik 21 Eylül'de değişir.

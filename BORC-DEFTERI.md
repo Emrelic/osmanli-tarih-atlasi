@@ -6336,4 +6336,9 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-AFRIKA1912B-0101-9 (denenmedi): Habeş şehirlerinin 1941'de kurtuluş günleri; 51 noktanın işgali Gondar'ın teslimine (27 Kasım 1941) bağlı.
 - [ ] B-AFRIKA1912B-0101-10 (açılamadı): m-030943, 21 Ekim 1974 Lourenço Marques olayları ve ölü sayısı; Cahen makalesi (impactum-journals.uc.pt) bağlantı vermedi.
 - [ ] B-AFRIKA1912B-0101-11 (bulunamadı): Fulbert Youlou'nun ilk devlet başkanlığı bilgisi silinen m-030460'taydı; kaynağı zayıf olduğundan m-018658'e taşınmadı.
-- [ ] B-AFRIKA1912B-0101-12 (gelmedi): EMRELIC 341-425 ve UMIT 271-340; bu pakette yok.
+- [ ] B-AFRIKA1912B-0101-12 (gelmedi): EMRELIC 341-425; bu pakette yok. UMIT 271-340 AFRIKA1912C-0101’de işlendi.
+
+### AFRIKA1912C-0101 (1 Ocak 2027)
+- [ ] B-AFRIKA1912C-0101-1 (açılamadı): Puntland'ın ilan günü; m-031941 1 Ağustos 1998 der, Crisis Group'un 5 Mayıs 1998'i yalnız arama özetinde görüldü (crisisgroup.org 403). Seçilen varsayılan: Puntland haritada ayrı sahip değildir, toprak Somali Cumhuriyeti'nde kalır.
+- [ ] B-AFRIKA1912C-0101-2 (denenmedi): Praslin ve öteki Seyşel adaları için nokta ve kaynak.
+- [ ] B-AFRIKA1912C-0101-3 (denenmedi): 1977-1978 Somali işgalinin Ogaden ve Somali çölü noktalarındaki günleri; 1897 çizgisinin 1908 Habeş-İtalyan sözleşmesiyle doğu ucu. Seçilen varsayılan: işgal yazılmadı, sahip Verder ile aynı.
