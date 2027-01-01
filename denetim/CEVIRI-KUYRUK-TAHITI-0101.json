@@ -1,0 +1,22 @@
+{
+ "not": "TAHITI-0101: metni değişen, yeni ve silinen maddeler; çeviri yapılmadı. Künye tahiti: özet değişti, ad_donem «Tahiti Krallığı» yeni",
+ "maddeler": [
+  {
+   "kimlik": "m-015356",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1842-09-09"
+  },
+  {
+   "kimlik": "m-992703",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1880-06-29",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-039561",
+   "dosya": "data/devletler.js",
+   "t": "1842-09-09",
+   "silindi": true
+  }
+ ]
+}
