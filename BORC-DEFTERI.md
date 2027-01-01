@@ -6312,7 +6312,7 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-AFRIKA1912-0101-4 (açılamadı): Sahra iç kesiminin (Smara, Tifariti, Bir Lahlu) 1934-1958 İspanyol dönemi; accedacris.ulpgc.es 403, 1934 için okunabilir günlü kaynak bulunamadı.
 - [ ] B-AFRIKA1912-0101-5 (açılamadı): Murzuk ve Sebha'nın Ocak 1943'te alınış günü; cheminsdememoire.gouv.fr açılmadı. Harita 23 Ocak 1943'te başlıyor.
 - [ ] B-AFRIKA1912-0101-6 (bulunamadı): Aroçukvu ve Igbo-Ukwu'nun federal kuvvetlerce alınış günü; teslim günü (15 Ocak 1970) yaklaşık olarak yazıldı. Owerri Eylül 1968'de alındı, geri verildi ve 6 Ocak 1970'te yeniden düştü (Library of Congress, okundu); ara dönem gösterilmiyor. Umuahia ve Aba'nın düşüş günleri denenmedi.
-- [ ] B-AFRIKA1912-0101-7 (denenmedi ya da kapalı): Libya'nın Kuzey Çad'daki 1983 harekâtının yere özgü günleri; Bardaî, Vûr, Zûâr ve Kapsama 295 Çad çölü 1-3 için 1984-1987 yalnız «16. paralelin kuzeyi» düzeyinde (AFRIKA1912B-0101: abi merkez Faya ile işlendi, yere özgü gün yok); Aouzou'nun Ağustos 1987'de kısa süre el değiştirmesi, Ouadi Doum'un 22 Mart 1987 günü; un.org kapalı.
+- [ ] B-AFRIKA1912-0101-7 (denenmedi ya da kapalı): Libya'nın Kuzey Çad'daki 1983 harekâtının yere özgü günleri; Bardaî, Vûr, Zûâr ve Kapsama 295 Çad çölü 1-3 için 1984-1987 yalnız «16. paralelin kuzeyi» düzeyinde (AFRIKA1912B-0101: abi merkez Faya ile işlendi; yalnız Zûâr'ın geri alınışı okundu, Ocak 1987); Aouzou'nun Ağustos 1987'de kısa süre el değiştirmesi, Ouadi Doum'un 22 Mart 1987 günü; un.org kapalı.
 - [x] B-AFRIKA1912-0101-8 (KAPANDI, AFRIKA1912B-0101: Lederer, s. 166: Usumbura 6 Haziran, Kitega 17 Haziran 1916): Belçika birliklerinin Gitega ve Bucumbura'ya giriş günleri (6 Haziran 1916 atlasın eski günü; akademik kaynakta yalnız 1916). Treccani «Burundi» bu turda yeniden açılmadı.
 - [ ] B-AFRIKA1912-0101-9 (denenmedi): GUNT'un (1979-1982) Çad'da ayrı sahip olarak gösterilip gösterilmeyeceği; boya yok.
 - [ ] B-AFRIKA1912-0101-10 (denenmedi): São João Baptista de Ajudá kalesinin 1961'de Dahomey'e geçişi; kale nokta ölçeğinde.
@@ -6330,7 +6330,7 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-AFRIKA1912B-0101-3 (açılmadı): Mali Federasyonu'nun 4 Nisan 1959 başlangıcı ve 1959-1960 toprağı; Cambridge kapalı.
 - [ ] B-AFRIKA1912B-0101-4 (açılamadı): Dahla, La Güera ve Aousserd'in 10-14 Ağustos 1979 arası günleri; UN belgeleri kapalı. Harita 10 Ağustos'ta Fas'a geçer.
 - [ ] B-AFRIKA1912B-0101-5 (bulunamadı): III. Letsie'nin 1996'da yeniden tahta çıkış günü; SAHO «a month later» der.
-- [ ] B-AFRIKA1912B-0101-6 (denenmedi): Agalega ve Nampula noktaları. Niamey ve Lilongwe'nin kuruluş yılı bulunamadı; Nuakşot'un 1903-1909 sahibi okunmadı. Dördünün de kur günü atlasta görünme alt sınırıdır.
+- [ ] B-AFRIKA1912B-0101-6 (denenmedi): Agalega ve Nampula noktaları. Lilongwe'nin kuruluş yılı bulunamadı (kur 6 Temmuz 1964, güvenli uç); Nuakşot'un 1903-1909 sahibi okunmadı (kur 1909, görünme alt sınırı). Niamey kapandı: 1903 (Treccani).
 - [ ] B-AFRIKA1912B-0101-7 (denenmedi): Ogaden noktası beyanlı boşluk; 1936-1941 İtalyan işgali orada görünmez.
 - [ ] B-AFRIKA1912B-0101-8 (bulunamadı): m-028861 (Borku-Ennedi-Tibesti idaresi, 1914) kaynaksız; Tilho'da gün yok.
 - [ ] B-AFRIKA1912B-0101-9 (denenmedi): Habeş şehirlerinin 1941'de kurtuluş günleri; 51 noktanın işgali Gondar'ın teslimine (27 Kasım 1941) bağlı.

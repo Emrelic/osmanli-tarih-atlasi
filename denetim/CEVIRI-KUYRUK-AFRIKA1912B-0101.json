@@ -1,5 +1,5 @@
 {
- "not": "AFRIKA1912B-0101: metni, günü ya da dosyası değişen, yeni ve silinen maddeler; ifni-ispanyol ve mali-federasyonu özetleri ile beş yeni nokta adı (Johannesburg, Beira, Niamey, Nuakşot, Lilongwe) da çevrilmeli; çeviri yapılmadı",
+ "not": "AFRIKA1912B-0101: metni, günü ya da dosyası değişen, yeni ve silinen maddeler; ifni-ispanyol, mali-federasyonu ve tiris-el-garbiyye özetleri, «Güney Afrika'ya bağlı bantustan» tâbilik yazısı ile beş yeni nokta adı (Johannesburg, Beira, Niamey, Nuakşot, Lilongwe) da çevrilmeli; çeviri yapılmadı",
  "maddeler": [
   {
    "kimlik": "m-028863",
@@ -165,6 +165,11 @@
    "kimlik": "m-995366",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1980-09-19"
+  },
+  {
+   "kimlik": "m-995353",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1987-01-01"
   }
  ],
  "silinen": [
