@@ -84,3 +84,10 @@ G-11	hollanda-dogu-hint	1767-03-29#1	tabanda-duzelmis	Blambangan zaferi gününd
 G-11	hollanda-dogu-hint	1619-01-01#1	kamera	Batavia maddesinde kamera bütün Güneydoğu Asya'yı ve Avustralya'yı gösteriyor (z3.7); olay yeri seçilemiyor.
 G-11	bima-sultanligi	1621-02-07#1	kesin	Bima Sultanlığı haritada hiçbir karede yok (1640, 1669, 1765 de); data'da Bima noktasında bima-sultanligi dönemi hiç yok (__BOSLUK__, gova-makassar, hollanda-dogu-hint).
 G-11	bima-sultanligi	1669-01-01#1	tabanda-duzelmis	Sumbawa Bali Krallıkları boyalı (1765 karesinde de); data: 1667-11-18'den hollanda-dogu-hint.
+G-12	hollanda-malaka	1824-06-08#1	kamera	Onay belgesi değişimi maddesinde kamera Londra'ya gidiyor, Malaka görünmüyor.
+G-12	portekiz-timor	1769-01-01#1	kuşku	Madde merkezin Dili'ye taşınmasını anlatıyor, haritada Dili Timor Beylikleri; data 1769-10-10 (madde günü yıl hassasiyetinde).
+G-12	portekiz-timor	1975-11-28#1	kuşku	Fretilin'in bağımsızlık ilanı gününde Doğu Timor Portekiz boyalı (ayrı devlet yok; data 1975-12-07'ye dek portekiz-timor).
+G-12	laos-kralliklari	1831-01-01#1	tabanda-duzelmis	Vietnam'ın Xieng Khouang'ı ilhakını anlatan günde Xieng Khouang Laos boyalı; data: 1831-1851 nguyen-hanedani.
+G-12	vientiane-krallik	1828-01-01#1	tabanda-duzelmis	Madde Vientiane Krallığı'nın sonunu anlatıyor, haritada Vientiane Laos Krallıkları; data: 1828-01-01'den siyam-chakri.
+G-12	konbaung	1765-01-01#1	tabanda-duzelmis	Mergui'nin alındığı maddede Mergui Ayutthaya boyalı; data: 1765-01-01'den konbaung.
+G-12	konbaung	1885-11-29#1	kuşku	Mandalay'ın düştüğü gün işgal taraması içinde Shwebo-Halin yanında taranmamış küçük bir Konbaung adacığı kalıyor.
