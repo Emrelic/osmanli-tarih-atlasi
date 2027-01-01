@@ -3331,3 +3331,15 @@ Encyclopedia of Revolutions of 1848 (okundu): Ruslar 4 Mart dolayında girdi, ay
 
 ## Ç-DOGU-0101-5 — Derbend ve Bakü’nün İran’a iadesi: 1732 / 1735 (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
 TDV «Dağıstan»: Reşt ile (1732) · TDV «Derbend»: 1735 Gence ile (ikisi de m-013433 notundan, bu turda açılmadı). KARAR: harita 1735’te kaldı. AÇIK (B-DOGU-0101-03).
+
+## Ç-DOGU-0101-6 — Gorodets 1392: Moskova’ya mı geçti, yerel knezlerde mi kaldı (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
+Howorth II/1 s. 250 (GEZI-ALTINORDA-3012 kaydından; bu turda açılamadı): Toktamış Gorodets’i de Vasili’ye verdi · Kuçkin 1984 s. 231 (okundu): yerel knezlere «Суздаль, Посурье и, возможно, Городец» bırakıldı, ama Moskova’ya bağlı oldular. KARAR: harita 1392’de Moskova, beyanla; madde Kuçkin’i izler. AÇIK (B-DOGU-0101-23).
+
+## Ç-DOGU-0101-7 — Smolensk ateşkesi 1522: 14 Eylül / Eylül / 25 Aralık (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
+BRE künyesi: 14 Eylül (okunmadı) · Kolankowski 1936 s. 224 (okundu): «we wrześniu 1522 r.» Moskova’da imza · Karamzin VII/2 (okundu): beş yıl, «от 25 Декабря 1522 года» · Solovyov V/7 (okundu): elçiler Ağustos’ta geldi. KARAR: Eylül 1522, ay düzeyi; 25 Aralık sürenin başlangıcıdır. AÇIK (B-DOGU-0101-21).
+
+## Ç-DOGU-0101-8 — Varşova’ya Rus girişi 1813: 8 / 9 / 18 Şubat (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
+Stankiewicz 2022 s. 44 dn. 7 (okundu): «8 lutego 1813 roku Warszawa była już zajęta przez wojsko rosyjskie» · eski künye kaynakları: 9 ve 18 Şubat. KARAR: en geç 8 Şubat, ay düzeyi. AÇIK (B-DOGU-0101-22).
+
+## Ç-DOGU-0101-9 — Litvanya-Moskova ateşkesi 1537: 17 / 18 Şubat (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
+Kolankowski 1936 s. 232 (okundu): 17 Şubat · Temushev 2009 s. 138-139 (önceki oturum okudu): 18 Şubat. KARAR: 18 Şubat kaldı (konuya özel monografi); üçüncü kaynak DENENMEDİ. AÇIK.

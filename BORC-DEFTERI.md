@@ -5733,10 +5733,14 @@ Harita düzeltmeleri Koşu 1231b’ye yetişmedi; 1231b’den sonraki ilk tam ko
 - [ ] B-DOGU-0101-10 (Gdańsk 1577 ve 1734): m-039687 (16 Aralık 1577) ve m-039712 (30 Haziran 1734) günleri: Maćkowski, Studia Historica Gedanensia XVI (2025) okundu, 1577 günü BULUNAMADI. gedanopedia.pl AÇILAMADI (zaman aşımı). K. Lepszy, Rocznik Gdański 6 (1935) OKUNMADI.
 - [ ] B-DOGU-0101-11 (Krakov Serbest Şehri sınırı): Skowron «dar toprak» diyor; Vistül’ün güneyindeki yerler (Tarnów, Bochnia, Nowy Sącz, Wadowice) haritada yok, petek Karpatlara uzanıyor. 1815 ek antlaşmasının sınır tarifi DENENMEDİ.
 - [ ] B-DOGU-0101-12 (21 Kasım 1764): hetman makamının kaldırılış günü: Encyclopedia of Ukraine yalnız 1764 der; gün için akademik dayanak BULUNAMADI, m-013766 yıl düzeyinde.
-- [ ] B-DOGU-0101-13 (İli’nin iadesi): 22 Mart 1882 devir günü için okunmuş kaynak yok (DENENMEDİ); Gulca ve Almalık işgali bu günde biter, evrende maddesi yok (tabanda da yoktu).
+- [ ] B-DOGU-0101-13 (İli’nin iadesi): 22 Mart 1882 devir günü OKUNMADI (kaynak araması DENENMEDİ); gün tabandan kaldı, okununcaya dek açık; Gulca ve Almalık işgali bu günde biter, evrende maddesi yok (tabanda da yoktu).
 - [ ] B-DOGU-0101-14 (Riga başpiskoposluğu): 1330-1561 toprakları (Koknese, Limbaži) DENENMEDİ; dspace.ut.ee AÇILAMADI (zaman aşımı).
 - [ ] B-DOGU-0101-15 (Riga çevresi): 1561-1581 şehir toprağı ve Salaspils, Koknese noktaları DENENMEDİ.
 - [ ] B-DOGU-0101-16 (Narva): Tartu ile aynı desen: 1558-1581 Rus idaresi s: olarak yazılı, isg: olmalı; gezide yoktu, İsveç ve Lehistan iddiaları çakışıyor, DENENMEDİ.
 - [ ] B-DOGU-0101-17 (Theodoro başlangıcı): künye f 1349’un dayanağı BULUNAMADI; Vasiliev 1936 s. 186 ilk tanığı 1361-1362 yazıtı sayar. Haritadaki 1349 dilimi değişmedi.
 - [ ] B-DOGU-0101-18 (Vyazma 1941-1943): Alman işgalinin günleri DENENMEDİ; yeni noktada yazılmadı.
 - [ ] B-DOGU-0101-19 (Kurland 28 Mart 1795): gün için okunmuş kaynak yok; m-026585 yıl düzeyinde teyitli. vle.lt kapalı, istek gönderilmedi.
+- [ ] B-DOGU-0101-20 (Polotsk 1563-1579): Rus idaresi (1563-02-15..1579-08-30) s: olarak yazılı; savaş işgali olduğundan isg: olmalı, s: Litvanya/Lehistan’da kalmalı mı, yoksa 1563-1579 ateşkesleri Polotsk’u Moskova’ya hukuken bıraktı mı? DENENMEDİ; Narva (-16) ile aynı desen.
+- [ ] B-DOGU-0101-21 (Smolensk 1522): ateşkesin 14 Eylül günü OKUNMADI (BRE künyesinden geliyor); Kolankowski 1936 s. 224 yalnız Eylül der. Krom’un kitabı aramada BULUNAMADI, Crummey OKUNMADI. Harita ve madde ay düzeyinde.
+- [ ] B-DOGU-0101-22 (Varşova 1813): Rus ordusunun giriş günü BULUNAMADI; Stankiewicz yalnız 8 Şubat’ta şehrin zaten işgalde olduğunu verir. Ay düzeyinde.
+- [ ] B-DOGU-0101-23 (Gorodets 1392): Howorth II/1 s. 250 bu turda AÇILAMADI (archive.org historyofmongols02howo 404); alıntı GEZI-ALTINORDA-3012 kaydından.
