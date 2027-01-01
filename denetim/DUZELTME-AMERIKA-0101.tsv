@@ -27,7 +27,7 @@ GEZI-AMERIKA-HAVVA-3112	25	m-026105	koşu bekliyor	Norridgewock 1724-08-23'ten i
 GEZI-AMERIKA-HAVVA-3112	26	m-026114	borç	Odanak abenaki->fransa 1725-12-15: Massachusetts ile yapılan barışın günü toprak Fransa'ya geçiyor ve Abenaki künyesi bitiyor; metin devir söylemiyor (kaynak denenmedi)			B-AMERIKA-0101-12
 GEZI-AMERIKA-HAVVA-3112	27	m-026040	borç	metin Fransa'nın Acadia'yı (Nova Scotia) Britanya'ya bıraktığını söylüyor; doğu yarımadada 1749 Halifax'tan önce yerleşim noktası yok, alan komşu Fransız peteklerine kalıyor			B-AMERIKA-0101-12
 GEZI-AMERIKA-HAVVA-3112	28	m-026293 m-026294	borç	Listuguj mikmak->fransa ve Madawaska maliseet->fransa 1761-01-01 (Maliseet'te aynı başlıklı m-026293): Britanya ile antlaşma maddesinin günü toprak Fransa'ya geçiyor, madde harita ile çelişiyor			B-AMERIKA-0101-12
-GEZI-AMERIKA-HAVVA-3112	29	m-026163	uygulandı	Ackia/Tupelo çevresinde nokta yok; tek Çikasav noktası Memphis 1739-01-01'den başlıyor (1818-1832 arasında da Mississippi'de Çikasav noktası yok)	nokta açıldı (GeoNames Chickasaw Village Site); Kappler II, okundu		
+GEZI-AMERIKA-HAVVA-3112	29	m-026163	uygulandı	Ackia/Tupelo çevresinde nokta yok; tek Çikasav noktası Memphis 1739-01-01'den başlıyor (1818-1832 arasında da Mississippi'de Çikasav noktası yok)	nokta 1700 dolayından açıldı; Washburn 2020 ve Kappler II, okundu		B-AMERIKA-0101-30
 GEZI-AMERIKA-HAVVA-3112	30	m-951019	koşu bekliyor	Memphis 1818-10-19'dan abd	veri doğru, görüntü eski koşu		
 GEZI-AMERIKA-HAVVA-3112	31	m-023498	borç	Utah'ta 1281'de Ute noktası yok (Provo kur 1849, Fort Robidoux kur 1832)			B-AMERIKA-0101-13
 GEZI-AMERIKA-HAVVA-3112	32	m-027360 m-027355	tabanda düzelmiş	m-027355 (1837-01-01) ile m-027360 (1837-06-01) Mandan'da aynı 1837 çiçek salgınını anlatıyor: mükerrer	taban b9a7c27dcd ölçüldü		
@@ -37,7 +37,7 @@ GEZI-AMERIKA-HAVVA-3112	35	pavni 1833-01-01#1	tabanda düzelmiş	maddenin kendi 
 GEZI-AMERIKA-HAVVA-3112	36	pavni 1833-01-01#1	uygulandı	Platte güneyinde ayrı nokta yok; tek Pavni noktası Loup köyleri (pavni 1857-09-24'e dek), devir boyada gösterilemiyor	Kitkahahki köyü 1833-10-09 abd; Kappler II, okundu		
 GEZI-AMERIKA-HAVVA-3112	37	m-023504	borç	veride sahibi aleut olan hiçbir nokta yok; Unalaska (Iliuliuk) kur 1787 ve rusya: künye hiç boyanmıyor			B-AMERIKA-0101-14
 GEZI-AMERIKA-HAVVA-3112	38	m-026476 m-026477	borç	aynı gün aynı olay alutiiq'te de var (m-026476); Aleut künyesi de bu Kodiak olayıyla bitiriliyor (t 1784-08-14), Aleut Adaları için dayanak belirsiz			B-AMERIKA-0101-14
-GEZI-AMERIKA-HAVVA-3112	39	m-023505	uygulandı	Kodiak'ta 1784 öncesi nokta yok (Üç Aziz kur 1784-08-14, Kodiak kur 1792)	Üç Aziz Körfezi 1784 öncesi alutiiq; NPS, okundu		
+GEZI-AMERIKA-HAVVA-3112	39	m-023505	uygulandı	Kodiak'ta 1784 öncesi nokta yok (Üç Aziz kur 1784-08-14, Kodiak kur 1792)	Üç Aziz Körfezi 1784-08-01 (ay) öncesi alutiiq; Crowell KASP 81 ve NPS, okundu		
 GEZI-AMERIKA-HAVVA-3112	40	m-025881	uygulandı	Hawikuh zuni dilimi 1680-01-01'de bitiyor (madde 1680-08-10, 222 gün erken)	zuni dilimi 1680-08-10; ansiklopedi «Zuni», okundu		
 GEZI-AMERIKA-HAVVA-3112	41	m-027516	koşu bekliyor	Fort Robidoux meksika->abd 1848-02-02; kutuda başka meksika noktası kalmıyor	veri doğru, görüntü eski koşu		
 GEZI-AMERIKA-HAVVA-3112	42	m-026936	denenmedi	Fort Kamloops 1812-01-01'den ingiliz-kuzey-amerika; madde karakolu Pacific Fur Company'nin kurduğunu, NWC'nin 1813'te satın aldığını söylüyor			B-AMERIKA-0101-25
@@ -49,14 +49,14 @@ GEZI-AMERIKA-HAVVA-3112	47	m-027173	denenmedi	biçim kusuru (sınır kıymığı
 GEZI-AMERIKA-HAVVA-3112	48	m-027191	tabanda düzelmiş	m-027191 t:1826-01-01 kesinlik yil; ic_not 'gün kaynakta yok; olay Aralık 1826'	taban b9a7c27dcd ölçüldü		
 GEZI-AMERIKA-HAVVA-3112	49	m-027503	tabanda düzelmiş	m-027503 b alanı harfsiz yazılmış	taban b9a7c27dcd ölçüldü		
 GEZI-AMERIKA-HAVVA-3112	50	m-027503	denenmedi	şeritte nokta olup olmadığı ayrıntılı ölçülmedi; çevresi ABD			B-AMERIKA-0101-25
-GEZI-AMERIKA-HAVVA-3112	51	m-028077 m-023515	uygulandı	Tek nokta Ponca köyleri (Salt Fork) 1281'den ponka; m-028077 Ponka'nın Oklahoma'ya 1877'de Niobrara'dan sürüldüğünü yazıyor; Niobrara'da nokta yok	Niobrara ağzı noktası açıldı; Salt Fork 1877'den; Kappler II ve UNL Great Plains, okundu		
+GEZI-AMERIKA-HAVVA-3112	51	m-028077 m-023515	uygulandı	Tek nokta Ponca köyleri (Salt Fork) 1281'den ponka; m-028077 Ponka'nın Oklahoma'ya 1877'de Niobrara'dan sürüldüğünü yazıyor; Niobrara'da nokta yok	Niobrara ağzı noktası 1700 dolayından açıldı; Salt Fork 1877'den; Kappler II ve UNL Great Plains, okundu		
 GEZI-AMERIKA-HAVVA-3112	52	m-023516	uygulandı	Künye özeti 'Roanoke Irmağı'ndaki adalar' diyor, nokta ve başkent Hillsborough; başlık 'Roanoke adaları' (Irmağı eksik, Roanoke Adası ile karışır); dağılma sonrası Hillsborough'ya göç şüphesi (kaynak denenmedi)	ada noktası açıldı (GeoNames Occoneechee Island), başkent oraya; Encyclopedia Virginia ve NC DNCR, okundu		
 GEZI-AMERIKA-HAVVA-3112	53	m-026394 m-013885	tabanda düzelmiş	m-026394 (devletler.js:6757) ile m-013885 aynı yasayı anlatıyor: mükerrer	taban b9a7c27dcd ölçüldü		
 GEZI-AMERIKA-HAVVA-3112	54	m-024559 m-009666	uygulandı	m-009666 ile m-024559 'Merkez boşaldı' (devletler.js:5054) aynı olay, aynı gün: mükerrer	m-024559 birleşti		
 GEZI-AMERIKA-HAVVA-3112	55	m-024559 m-009666	borç	Moundville 1450-01-01..1699-04-08 choctaw, dilimde kaynak yok; madde yalnız halkın dağıldığını söylüyor, Çoktav Konfederasyonu'nun 1450'de varlığı şüpheli			B-AMERIKA-0101-12
 GEZI-AMERIKA-HAVVA-3112	56	m-024553 m-009670	borç	Spiro 1450-01-01..1682-04-09 wicita, dilimde kaynak yok (yerleşim kaynak: bulunamadı); madde el değiştirme söylemiyor			B-AMERIKA-0101-12
 GEZI-AMERIKA-HAVVA-3112	57	m-026543	denenmedi	Detroit 1763-02-10..1796-07-11 ve Michilimackinac ..1796-09-01 ingiltere; Montreal aynı günden ingiliz-kuzey-amerika: aynı yönetim iki kimlik			B-AMERIKA-0101-25
-GEZI-AMERIKA-HAVVA-3112	58	m-026423	tabanda düzelmiş	m-026423 b alanı harfsiz yazılmış; kaynağı yalnız Britannica (kaynak kuralına aykırı)	taban b9a7c27dcd ölçüldü		
+GEZI-AMERIKA-HAVVA-3112	58	m-026423	uygulandı	m-026423 b alanı harfsiz yazılmış; kaynağı yalnız Britannica (kaynak kuralına aykırı)	metin tabanda düzelmişti; kaynak Mooney 1900 ve NC DNCR, okundu		
 GEZI-AMERIKA-HAVVA-3112	59	m-026482	tabanda düzelmiş	m-026482: French Broad özel ad, 'Fransız' diye çevrilemez	taban b9a7c27dcd ölçüldü		
 GEZI-AMERIKA-HAVVA-3112	60	m-026423 m-026482	borç	devredilen French Broad/Holston yöresinde ayrı yerleşim noktası yok; Çeroki yalnız Chota ve Kituwa noktaları (m-026423 için de aynı)			B-AMERIKA-0101-13
 GEZI-AMERIKA-HAVVA-3112	61	m-026536	koşu bekliyor	Chota ve Kituwa 1819-02-27'ye dek cherokee; metin yalnız himaye diyor	veri doğru, görüntü eski koşu		
@@ -186,7 +186,7 @@ GEZI-AMERIKA-HAVVA-3112	184	m-026100	borç	Yerleşimler 1717-1819 kesintisiz yen
 GEZI-AMERIKA-HAVVA-3112	185	m-026425	uygulandı	Künye özeti: Venezuela eyaletleri Yeni Granada valiliğinden ayrıldı; boya uyumlu	metin Genel Kaptanlık'a bağlanma olarak yazıldı		
 GEZI-AMERIKA-HAVVA-3112	186	m-013987	borç	Socorro adlı yerleşim noktası veride yok (odak_yer Hunza, Bacatá)			B-AMERIKA-0101-03
 GEZI-AMERIKA-HAVVA-3112	187	m-014626	koşu bekliyor	Bogotá 1819-08-10'a dek yeni-granada-valiligi; 1819-08-10'da Bogotá gran-kolombiya, Cartago/Popayán/Cartagena ispanya	veri doğru, görüntü eski koşu		
-GEZI-AMERIKA-HAVVA-3112	188	m-013928	uygulandı	Potosí 1545-04-01..1824-12-09 kesintisiz ispanyol-peru (Río de la Plata'ya ya da İspanya'ya geçiş yok)	altı Yukarı Peru noktası 1776-08-01..1810-05-25 rio-de-la-plata-valiligi; LoC Bolivia ve Temas Americanistas, okundu		B-AMERIKA-0101-10
+GEZI-AMERIKA-HAVVA-3112	188	m-013928	uygulandı	Potosí 1545-04-01..1824-12-09 kesintisiz ispanyol-peru (Río de la Plata'ya ya da İspanya'ya geçiş yok)	altı Yukarı Peru noktası 1776-08-01..1810-07-13 rio-de-la-plata-valiligi; cédula 1776 ve Abascal bandosu 1810, okundu		B-AMERIKA-0101-31
 GEZI-AMERIKA-HAVVA-3112	189	m-026409 m-013928	tabanda düzelmiş	m-026409 1776-01-01 (yalnız yıl beyanlı) ile m-013928 1776-08-01	taban b9a7c27dcd ölçüldü		
 GEZI-AMERIKA-HAVVA-3112	190	m-025596	uygulandı	Olinda 1549-01-01..1822-09-07 kesintisiz portekiz-brezilyasi	Olinda 1630-02-16..1654-01-26 hollanda-brezilyasi; Edmundson 1899, okundu		
 GEZI-AMERIKA-HAVVA-3112	191	m-012282 m-025596	gerekçeli ret	Recife 1630-03-02'de hollanda-brezilyasi (+14 gün); aynı olayı m-012282 1630-03-02'de anlatıyor	iki ayrı olay: Olinda baskını (m-025596) ve Recife teslimi 2 Mart (Edmundson, EHR 14, okundu)		

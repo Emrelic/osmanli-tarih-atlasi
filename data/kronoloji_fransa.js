@@ -816,10 +816,6 @@ window.KRONOLOJI_FRANSA = [
   d:"III. Napolyon, Piedmont-Sardunya'nın yanında Avusturya'ya karşı savaşarak İtalyan birliği sürecini destekledi; muharebenin dehşet verici yaralı sayısı, İsviçreli tanık Henry Dunant'ı Kızılhaç'ı kurmaya yöneltti. Zafer karşılığında Fransa, Savoie ve Nice'i topraklarına kattı.",
   kaynak:"Larousse, Encyclopédie, «bataille de Solferino» https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737 — «bataille de Solferino (24 juin 1859)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı", yer_kon:[45.383,10.583] },
 
-{ kimlik:"m-015786","toprak":true,  odak_yer:["Tenochtitlan (Mexico City)","Veracruz (Villa Rica de la Vera Cruz)","Puebla de los Ángeles"], t:"1863-06-10", b:"Meksika Seferi — Maximilian'ın imparator ilanı hazırlığı", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["isgal","askeri","siyaset","konu-askeri","konu-siyasi"],
-  d:"III. Napolyon, ABD İç Savaşı'nın verdiği fırsatla Meksika'yı işgal ettirip Habsburg Arşidükü Maximilian'ı kukla imparator yaptı; macera 1867'de Maximilian'ın idamıyla Fransa için büyük bir dış politika hezimetine dönüştü. Girişim, III. Napolyon'un yayılmacı hırsının en pahalı ve en talihsiz örneğidir.",
-  kaynak:"Fondation Napoléon (napoleon.org), «Les grandes étapes de la campagne du Mexique (de 1861 à 1867)» https://www.napoleon.org/histoire-des-2-empires/chronologies/les-grandes-etapes-de-la-campagne-du-mexique-de-1861-a-1867/ — «1863 ... 17 mai : prise de Puebla. 10 juin : entrée dans Mexico» ; standart ders kitabı bilgisi — gün bilinmiyor, ay bilgisiyle yazıldı", kapsam_genis:true },
 
 { kimlik:"m-015784","toprak":false,  t:"1863-05-15", b:"'Çayırda Öğle Yemeği' skandalı — Manet ve modern resmin doğuşu", tur:"kultur", onem:3, dunya:2, kapsam:"ic", yer_id:"Paris",
   etiket:["kultur","kultur","konu-kultur"],

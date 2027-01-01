@@ -65,10 +65,25 @@
    "b": "Stillman's Run: Binbaşı Stillman komutasındaki yaklaşık 275 Illinois milisi, yaklaşık 40 Sauk savaşçısı karşısında panikle dağıldı; bu ağır yenilgi Illinois Valisi'nin 7.000 kişilik güç toplamasına yol açtı."
   },
   {
+   "kimlik": "m-026477",
+   "dosya": "data/devletler.js",
+   "t": "1784-08-01",
+   "alanlar": []
+  },
+  {
    "kimlik": "m-026314",
    "dosya": "data/devletler.js",
    "t": "1763-02-10",
    "alanlar": []
+  },
+  {
+   "kimlik": "m-023515",
+   "dosya": "data/devletler.js",
+   "t": "1281-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ponka toplulukları"
   },
   {
    "kimlik": "m-023516",
@@ -78,6 +93,15 @@
     "b"
    ],
    "b": "Occaneechi topluluğu Roanoke Irmağı'ndaki adada"
+  },
+  {
+   "kimlik": "m-025857",
+   "dosya": "data/devletler.js",
+   "t": "1676-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Bacon Ayaklanması sırasında adadaki yerleşimleri basıldı; topluluk dağıldı"
   },
   {
    "kimlik": "m-026490",
@@ -291,13 +315,13 @@
     "b",
     "d"
    ],
-   "b": "Peter Minuit, Delaware'de Fort Christina'yı kurdu; Yeni İsveç kolonisi başladı",
-   "d": "Kalmar Nyckel ve Fogel Grip gemileriyle gelen ilk İsveçli ve Fin göçmenler Christina Irmağı kıyısına çıktı. Burası, Hollanda'nın hak iddia ettiği Delaware vadisindeki ilk kalıcı Avrupa yerleşimi oldu."
+   "b": "Peter Minuit, Delaware'de Christina Irmağı kıyısını satın aldı; Yeni İsveç ve Fort Christina kuruldu",
+   "d": "Kalmar Nyckel ve Fogel Grip gemileri Mart ortasında Delaware'e girdi. Beş yerli reis 29 Mart 1638'de ırmak kıyısındaki toprağı Minuit'e sattı; ardından İsveç arması dikildi. Burada kurulan Fort Christina, Delaware vadisindeki ilk kalıcı Avrupa yerleşimi oldu."
   },
   {
    "kimlik": "m-025753",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
-   "t": "1655-09-15",
+   "t": "1655-09-25",
    "alanlar": [
     "b",
     "d"
@@ -363,7 +387,7 @@
   {
    "kimlik": "m-026476",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
-   "t": "1784-08-14",
+   "t": "1784-08-01",
    "alanlar": [
     "b",
     "d"
@@ -438,13 +462,13 @@
   {
    "kimlik": "m-967102",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
-   "t": "1810-05-25",
+   "t": "1810-07-13",
    "alanlar": [
     "b",
     "d"
    ],
-   "b": "Buenos Aires'teki devrimden sonra Yukarı Peru Lima'nın denetimine döndü",
-   "d": "Mayıs Devrimi'nden sonra Yukarı Peru, Buenos Aires'ten gelen ordularla Peru'dan gelen kralcı birliklerin savaş alanı oldu. Kralcılar dört seferi geri püskürttü; 1817'de bölge Lima'nın denetimindeydi."
+   "b": "Peru Valisi Abascal Yukarı Peru'yu yeniden Lima'ya bağladı",
+   "d": "Buenos Aires'teki Mayıs Devrimi'nden sonra Charcas, Potosí ve La Paz Lima'dan destek istedi. Abascal 13 Temmuz 1810'da bu eyaletleri, Buenos Aires valisi görevine dönene dek Peru Valiliği'ne bağladı. Bölge sonraki yıllarda Buenos Aires ordularıyla kralcıların savaş alanı oldu."
   },
   {
    "kimlik": "m-967103",
@@ -466,7 +490,7 @@
     "d"
    ],
    "b": "Mesa Verde ve Dört Köşe büyük ölçüde terk edildi; halk güneye göçtü",
-   "d": "Ata Pueblo halkı yirmi otuz yıl içinde Mesa Verde'yi bütünüyle bıraktı. 1300 dolayında kaya evleri boşalmıştı."
+   "d": "Ata Pueblo halkı birkaç on yıl içinde Mesa Verde'yi bütünüyle bıraktı. 1300 dolayında kaya evleri boşalmıştı."
   },
   {
    "kimlik": "m-024565",
@@ -522,6 +546,61 @@
    ],
    "b": "Britanya ordusu Fort Michilimackinac'a döndü",
    "d": "Ojibwelerin 1763'te ele geçirdiği kaleye Britanya ordusu ertesi yıl yeniden yerleşti."
+  },
+  {
+   "kimlik": "m-967108",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1700-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Ponkalar 18. yüzyıl başında Niobrara vadisine yerleşti",
+   "d": "Ponkalar Niobrara ile Missouri'nin birleştiği yöredeki yurtlarına en geç 18. yüzyıl başında yerleşmişti."
+  },
+  {
+   "kimlik": "m-967109",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1700-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Çikasavların ana köyleri bugünkü Tupelo çevresinde toplandı",
+   "d": "Çikasavlar 17. yüzyılda bugünkü Starkville yöresinden kuzeye göçtü. 18. yüzyılda bugünkü Tupelo çevresinde birbirine yakın köylerde yaşıyorlardı."
+  },
+  {
+   "kimlik": "m-967106",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1680-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Occaneechiler Eno Irmağı kıyısında yeni bir köy kurdu",
+   "d": "Bacon'ın baskınından sonra topluluğun köyü bugünkü Hillsborough yakınındaydı; burada yaklaşık 1680-1710 arasında oturuldu."
+  },
+  {
+   "kimlik": "m-967107",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1710-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Eno Irmağı kıyısındaki Occaneechi köyü boşaldı",
+   "d": "Bugünkü Hillsborough yakınındaki köy 1710 dolayında terk edildi; yöre İngiliz Carolina kolonisinde kaldı."
+  },
+  {
+   "kimlik": "m-015786",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1863-06-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız ordusu Mexico City'ye girdi",
+   "d": "General Forey komutasındaki Fransız kuvvetleri 10 Haziran 1863'te çatışmasız biçimde başkente girdi. III. Napolyon'un Meksika seferi ertesi yıl Maximilian'ı tahta çıkardı, 1867'de onun idamıyla sona erdi."
   },
   {
    "kimlik": "m-007587",
