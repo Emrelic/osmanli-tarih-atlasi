@@ -111,52 +111,52 @@ window.KRONOLOJI_HABSBURG = [
   d:"Kanûnî'nin ikinci Viyana harekâtı Güns kalesinin direnişiyle yavaşladı ve ordu Viyana'ya varmadan geri döndü. Habsburg tarafı bunu, başkenti kurtaran bir savunma başarısı olarak anar.",
   kaynak:"TDV İslâm Ansiklopedisi, «macaristan» (islamansiklopedisi.org.tr/macaristan): 1532'deki harekâtta Kanûnî Köszeg'e kadar gitti [yalnız yıl teyitli; gün teyitsiz]", yer_kon:[47.39,16.54] },
 
-{ kimlik:"m-011014","toprak":true,  t:"1538-02-24", gun:"24 Şubat 1538 — gün komşudan (Macaristan kronolojisi · Engel)", b:"Nagyvárad (Varad) Anlaşması — Macaristan'ın ikili paylaşımı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", 
+{ kimlik:"m-011014", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün komşudan: kronoloji_macaristan.js ¦ akademik: Engel (2001), s. 364-365 (Nagyvárad Antlaşması, 24 Şubat 1538) — TDV bu anlaşmayı müstakil maddede işlemiyor; önceki yıl damgası (1538-01-01) KRONO-ORTA-AVRUPA-0929 ile komşu günüyle değiştirildi","toprak":true,  t:"1538-02-24", gun:"24 Şubat 1538 — gün komşudan (Macaristan kronolojisi · Engel)", b:"Nagyvárad (Varad) Anlaşması — Macaristan'ın ikili paylaşımı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", 
   etiket:["diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Ferdinand ile Zápolya János arasında yapılan anlaşma, Macaristan'ı iki kral arasında paylaştırdı ve Zápolya'nın ölümünden sonra tacın Habsburglara geçmesini öngördü. Anlaşma tutmadı; Zápolya'nın oğlunun doğması Budin'in Osmanlı eline geçmesine giden krizi başlattı.",
-  kaynak:"gün komşudan: kronoloji_macaristan.js · akademik: Engel (2001), s. 364-365 (Nagyvárad Antlaşması, 24 Şubat 1538) — TDV bu anlaşmayı müstakil maddede işlemiyor; önceki yıl damgası (1538-01-01) KRONO-ORTA-AVRUPA-0929 ile komşu günüyle değiştirildi", yer_id:"Varad (Oradea)" },
+  kaynak:"akademik: Engel (2001), s. 364-365 (Nagyvárad Antlaşması, 24 Şubat 1538) — TDV bu anlaşmayı müstakil maddede işlemiyor", yer_id:"Varad (Oradea)" },
 
 
-{ kimlik:"m-011133","toprak":false,  t:"1547-01-01", gun:"Haziran 1547 (TDV ay verir, gün vermez)", b:"İstanbul Mütarekesi — Habsburg'un vergi karşılığı barışı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-011133", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `suleyman-i` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"Haziran 1547'de beş yıllık bir antlaşma yapıldı\" — gün yok, yıl damgası korundu","toprak":false,  t:"1547-01-01", gun:"Haziran 1547 (TDV ay verir, gün vermez)", b:"İstanbul Mütarekesi — Habsburg'un vergi karşılığı barışı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"İstanbul",
   etiket:["diplomasi","konu-diplomasi","konu-ekonomi"],
   d:"Ferdinand, elinde tuttuğu Macaristan toprakları için Osmanlı'ya yıllık ödeme kabul ederek beş yıllık bir mütareke imzaladı. Habsburg tarihyazımı bunu, ayakta kalmak için ödenen bir bedel olarak anar.",
   ic_not_d:"Çekirdekte olaylar_ek5.js 1547-06-19 günüyle aynı olayı tutuyor (ahidname günü; hakemli karar 13 Kasım 2026, Petritsch 1985/2015 + Aktaş Kütükçü 2022); TDV süleyman-i yalnız ayı veriyor. Ay bilindiği hâlde yıl başı yazıldı, çünkü CLAUDE.md §8: ay hassasiyetli tarih ayın 1'ine genişler ve senkronu bozar.",
-  kaynak:"TDV `suleyman-i` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"Haziran 1547'de beş yıllık bir antlaşma yapıldı\" — gün yok, yıl damgası korundu" },
+  kaynak:"TDV `suleyman-i` (sayfa okundu): \"Haziran 1547'de beş yıllık bir antlaşma yapıldı\" — gün yok, yıl damgası korundu" },
 
-{ kimlik:"m-011228","toprak":false,  t:"1552-09-04", b:"Eğri kuşatmasının püskürtülmesi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Eğri",
+{ kimlik:"m-011228", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] depo savaslar.js (1552-09-04)","toprak":false,  t:"1552-09-04", b:"Eğri kuşatmasının püskürtülmesi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Eğri",
   etiket:["askeri","kusatma","konu-askeri"],
   d:"Eğri kalesi Osmanlı kuşatmasına dayandı ve savunma, Macar-Habsburg tarafında bir kahramanlık anlatısına dönüştü. Kale 1596'ya kadar Habsburg elinde kaldı.",
-  kaynak:"depo savaslar.js (1552-09-04)" },
+  kaynak:"atlasın savaş kaydı (1552-09-04)" },
 
-{ kimlik:"m-011286","toprak":false,  t:"1555-09-25", b:"Augsburg Din Barışı — Ferdinand'ın uzlaşması", tur:"antlasma", onem:4, dunya:4, kapsam:"ic", 
+{ kimlik:"m-011286", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  t:"1555-09-25", b:"Augsburg Din Barışı — Ferdinand'ın uzlaşması", tur:"antlasma", onem:4, dunya:4, kapsam:"ic", 
   etiket:["din","diplomasi","anayasa","konu-diplomasi","konu-din","konu-islahat","konu-hukuk"],
   d:"Ferdinand'ın imparatorluk meclisiyle müzakere ettiği barış, Protestanlara mülklerini ve serbest ibadeti güvence altına aldı. Ağabeyi Şarlken'in uzlaşmaz çizgisinin aksine Ferdinand pragmatik davrandı; bu tercih Habsburg topraklarında mezhep savaşını yarım yüzyıl erteledi.",
-  kaynak:"Die Welt der Habsburger, 'Ferdinand I. als Begründer der österreichischen Monarchie der Habsburger': Ferdinand 1555'te Augsburg barışını müzakere etti, Protestanlara mülk ve serbest ibadet güvencesi · Dikkat: gün DOĞRULANMADI", yer_id:"Augsburg" },
+  kaynak:"Die Welt der Habsburger, 'Ferdinand I. als Begründer der österreichischen Monarchie der Habsburger': Ferdinand 1555'te Augsburg barışını müzakere etti, Protestanlara mülk ve serbest ibadet güvencesi · gün doğrulanmadı", yer_id:"Augsburg" },
 
-{ kimlik:"m-011293","toprak":false,  t:"1556-01-01", b:"Hofkriegsrat'ın kurulması — sürekli ordunun idarî omurgası", tur:"kurulus", onem:3, dunya:1, kapsam:"ic", yer_id:"Viyana",
+{ kimlik:"m-011293", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  t:"1556-01-01", b:"Hofkriegsrat'ın kurulması — sürekli ordunun idarî omurgası", tur:"kurulus", onem:3, dunya:1, kapsam:"ic", yer_id:"Viyana",
   etiket:["reform","askeri","konu-askeri","konu-siyasi","konu-islahat"],
   d:"Askerî idarenin en üst organı olarak Hofkriegsrat kuruldu ve Ferdinand'ın idarî reformlarını tamamladı. Osmanlı serhaddine karşı sürekli bir savunma örgütü kurma zorunluluğu, Habsburg devletinin merkezî kurumlarını doğuran başlıca etkendi.",
-  kaynak:"Die Welt der Habsburger, 'Ferdinand I. als Begründer…': \"Die Einrichtung des Hofkriegsrates 1556 als oberstes Organ der Militärverwaltung\" · Dikkat: gün DOĞRULANMADI" },
+  kaynak:"Die Welt der Habsburger, 'Ferdinand I. als Begründer…': \"Die Einrichtung des Hofkriegsrates 1556 als oberstes Organ der Militärverwaltung\" · gün doğrulanmadı" },
 
-{ kimlik:"m-011330","toprak":false,  t:"1558-01-01", b:"I. Ferdinand'ın imparator olması", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Viyana",
+{ kimlik:"m-011330", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  t:"1558-01-01", b:"I. Ferdinand'ın imparator olması", tur:"hanedan", onem:3, dunya:1, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","konu-hanedan"],
   d:"Şarlken'in 1556'da tacı bırakmasının ardından Ferdinand 1558'de imparator oldu. Böylece Habsburg hanedanı İspanyol ve Avusturya kolları olarak kalıcı biçimde ikiye ayrıldı.",
-  kaynak:"Die Welt der Habsburger, 'Ferdinand I. als Begründer…': 1556'da imparator görevini bıraktı, 1558'de Ferdinand'ın yükselişi · Dikkat: gün DOĞRULANMADI" },
+  kaynak:"Die Welt der Habsburger, 'Ferdinand I. als Begründer…': 1556'da imparator görevini bıraktı, 1558'de Ferdinand'ın yükselişi · gün doğrulanmadı" },
 
-{ kimlik:"m-011424","toprak":true,  t:"1564-07-25", gun:"25 Temmuz 1564, Viyana", b:"Ferdinand'ın ölümü ve Avusturya mirasının üçe bölünmesi", tur:"bolunme", onem:4, dunya:1, kapsam:"ic", yer_id:"Viyana",
+{ kimlik:"m-011424", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün: Wien Geschichte Wiki, 'Ferdinand I. (Heiliges Römisches Reich)' (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"† 25. Juli 1564 Wien\" — önceki yıl damgası (1564-01-01) değiştirildi","toprak":true,  t:"1564-07-25", gun:"25 Temmuz 1564, Viyana", b:"Ferdinand'ın ölümü ve Avusturya mirasının üçe bölünmesi", tur:"bolunme", onem:4, dunya:1, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","bolunme","konu-siyasi","konu-kisiler","konu-hanedan"],
   d:"I. Ferdinand Viyana'da öldü ve mirası üç oğlu arasında paylaştırıldı: Maximilian'a Enns'in altı ve üstü Avusturya (başkent Viyana), Ferdinand'a Tirol ve Vorlande, Karl'a İç Avusturya (Steiermark, Kärnten, Krain). Bu bölünme hanedanın gücünü dağıttı ve 1665'e kadar tam olarak giderilemedi.",
-  kaynak:"Die Welt der Habsburger, 'Dreiteilung des österreichischen Erbes' / Wien Geschichte Wiki 'Maximilian II.': 1564 miras taksimi · gün: Wien Geschichte Wiki, 'Ferdinand I. (Heiliges Römisches Reich)' (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"† 25. Juli 1564 Wien\" — önceki yıl damgası (1564-01-01) değiştirildi" },
+  kaynak:"Die Welt der Habsburger, 'Dreiteilung des österreichischen Erbes' / Wien Geschichte Wiki 'Maximilian II.': 1564 miras taksimi · gün: Wien Geschichte Wiki, 'Ferdinand I. (Heiliges Römisches Reich)' (sayfa okundu): \"† 25. Juli 1564 Wien\" — önceki yıl damgası (1564-01-01) değiştirildi" },
 
 { kimlik:"m-011485","toprak":false,  t:"1568-02-17", ic_not_t:"KUTU-H7-1015 (0068/H-0006): eski t 1568-01-01 (yıl); gün TDV selim-ii: 'Habsburglar’la aradaki savaş durumuna son veren antlaşma imzalandı (17 Şubat 1568)'.", b:"Edirne Antlaşması — serhaddin dondurulması", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Edirne",
   etiket:["diplomasi","konu-diplomasi"],
   d:"Habsburg ile Osmanlı arasında sınırın mevcut hâliyle tanındığı ve Habsburg'un yıllık ödemeyi sürdürdüğü bir barış yapıldı. Yirmi beş yıllık görece sükûnet dönemi başladı.",
   kaynak:"TDV İslâm Ansiklopedisi, 'Selim II' maddesi, https://islamansiklopedisi.org.tr/selim-ii — Habsburglar'la savaş durumuna son veren (Edirne) antlaşma 17 Şubat 1568'de imzalandı; gün teyit" },
 
-{ kimlik:"m-011523","toprak":false,  t:"1571-01-01", b:"Religionsassekuration — Aşağı Avusturya soylularına mezhep güvencesi", tur:"antlasma", onem:2, dunya:1, kapsam:"ic", yer_id:"Viyana",
+{ kimlik:"m-011523", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  t:"1571-01-01", b:"Religionsassekuration — Aşağı Avusturya soylularına mezhep güvencesi", tur:"antlasma", onem:2, dunya:1, kapsam:"ic", yer_id:"Viyana",
   etiket:["din","anayasa","konu-diplomasi","konu-din","konu-islahat","konu-hukuk"],
   d:"II. Maximilian, Aşağı Avusturya'nın Protestan soylularına ibadet güvencesi verdi. Habsburg çekirdek topraklarında Protestanlığın en geniş yayıldığı an budur; sonraki kuşak bunu tersine çevirecektir.",
-  kaynak:"Wien Geschichte Wiki, 'Religionsassekuration (1571)' · Dikkat: gün DOĞRULANMADI" },
+  kaynak:"Wien Geschichte Wiki, 'Religionsassekuration (1571)' · gün doğrulanmadı" },
 
 { kimlik:"m-011726","toprak":false,  t:"1583-01-01", b:"Sarayın Prag'a taşınması — Rudolf'un Altın Şehri", tur:"reform", onem:3, dunya:2, kapsam:"ic", etiket:["kultur","hanedan","konu-hanedan","konu-kultur","konu-imar","konu-islahat"], yer_id:"Prag",
   d:"II. Rudolf, imparatorluk ikametgâhını Viyana'dan Prag'a taşıdı ve şehri siyasî olduğu kadar kültürel bir merkeze dönüştürdü. Büyük sanat koleksiyonları kurdu, bilim adamlarını himaye etti; Prag bir kuşak boyunca Orta Avrupa'nın entelektüel başkenti oldu.",
@@ -172,25 +172,25 @@ window.KRONOLOJI_HABSBURG = [
   d:"Haçova'da Habsburg-Erdel ordusu ağır yenilgi aldı ve Eğri Osmanlı eline geçti. Yenilgi, Uzun Savaş'ın Habsburg tarafında beklentileri düşürdü.",
   kaynak:"TDV İslâm Ansiklopedisi, «macaristan» ve «avusturya» arama özeti: Haçova meydan savaşı 1596 [yalnız yıl teyitli; gün 26 Ekim teyitsiz]", yer_kon:[47.82,20.72] },
 
-{ kimlik:"m-011937","toprak":false,  t:"1600-01-01", b:"Tycho Brahe ve Kepler'in Prag sarayında buluşması", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","kultur","konu-bilim","konu-kultur","konu-imar","konu-kesif"], yer_id:"Prag",
+{ kimlik:"m-011937", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI (kaynak 'in the years around 1600' diyor)","toprak":false,  t:"1600-01-01", b:"Tycho Brahe ve Kepler'in Prag sarayında buluşması", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","kultur","konu-bilim","konu-kultur","konu-imar","konu-kesif"], yer_id:"Prag",
   d:"II. Rudolf'un Prag sarayında astronomlar Tycho Brahe ile Johannes Kepler aynı anda görevliydi. Brahe'nin gözlem verileri Kepler'in eline geçti ve gezegen hareketleri yasalarının yolunu açtı; modern astronominin doğduğu masa bir Habsburg sarayındaydı.",
-  kaynak:"Die Welt der Habsburger, 'Ein Roboter in Prag und Lebenselixier für Rudolf II.': Rudolf'un Prag sarayında astronomlar Tycho Brahe ve Johannes Kepler görevliydi; Prag 1600 civarında 'sihir şehri' imgesini bu saraya borçludur · Dikkat: GÜN DOĞRULANMADI (kaynak 'in the years around 1600' diyor)" },
+  kaynak:"Die Welt der Habsburger, 'Ein Roboter in Prag und Lebenselixier für Rudolf II.': Rudolf'un Prag sarayında astronomlar Tycho Brahe ve Johannes Kepler görevliydi; Prag 1600 civarında 'sihir şehri' imgesini bu saraya borçludur · gün doğrulanmadı (kaynak 'in the years around 1600' diyor)" },
 
-{ kimlik:"m-011961","toprak":true,  t:"1600-10-20", gun:"20 Ekim 1600 (11 Rebîülâhir 1009)", b:"Kanije'nin kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Kanije",
+{ kimlik:"m-011961", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `kanije` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"anlaşma yoluyla 11 Rebîülâhir 1009'da (20 Ekim 1600) Osmanlılar'a teslim edildi\" ¦ yerin kendi maddesi esas alındı; önceki gün (22 Ekim, TDV tiryaki-hasan-pasa · mehmed-iii'ye dayandırılmıştı) çekirdekteki olaylar_ek.js 1600-10-20 kaydıyla da çelişiyordu","toprak":true,  t:"1600-10-20", gun:"20 Ekim 1600 (11 Rebîülâhir 1009)", b:"Kanije'nin kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Kanije",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Kanije kalesi Osmanlı eline geçti ve Habsburg savunma hattında güneybatıya açılan bir gedik oluştu. Ertesi yıl kaleyi geri alma girişimi de başarısız oldu.", ic_not_d:"eski kaynak: depo savaslar.js (1600-10-22)",
-  kaynak:"TDV `kanije` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"anlaşma yoluyla 11 Rebîülâhir 1009'da (20 Ekim 1600) Osmanlılar'a teslim edildi\" · yerin kendi maddesi esas alındı; önceki gün (22 Ekim, TDV tiryaki-hasan-pasa · mehmed-iii'ye dayandırılmıştı) çekirdekteki olaylar_ek.js 1600-10-20 kaydıyla da çelişiyordu" },
+  kaynak:"TDV `kanije` (sayfa okundu): \"anlaşma yoluyla 11 Rebîülâhir 1009'da (20 Ekim 1600) Osmanlılar'a teslim edildi\" · yerin kendi maddesi esas alındı; önceki gün (22 Ekim, TDV tiryaki-hasan-pasa · mehmed-iii'ye dayandırılmıştı) atlastaki başka kayıtla da çelişiyordu" },
 
-{ kimlik:"m-012023","toprak":false,  odak_yer:["Debrecen","Kassa (Košice)"], t:"1604-10-15", gun:"15 Ekim 1604 (Álmosd çatışması) — gün komşudan (Macaristan kronolojisi · Kontler)", b:"Bocskai ayaklanması — Macar soylularının isyanı", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"",
+{ kimlik:"m-012023", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün komşudan: kronoloji_macaristan.js ¦ akademik: Kontler (2002), s. 154-155 (ayaklanmanın başlangıcı 15 Ekim 1604) — önceki yıl damgası (1604-01-01) KRONO-ORTA-AVRUPA-0929 ile değiştirildi","toprak":false,  odak_yer:["Debrecen","Kassa (Košice)"], t:"1604-10-15", gun:"15 Ekim 1604 (Álmosd çatışması) — gün komşudan (Macaristan kronolojisi · Kontler)", b:"Bocskai ayaklanması — Macar soylularının isyanı", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"",
   etiket:["isyan","din","milliyetcilik","konu-siyasi","konu-isyan","konu-din"],
   d:"Habsburg'un Macaristan'da yürüttüğü karşı-reform ve merkezîleştirme siyaseti, Bocskai István önderliğinde bir soylu ayaklanmasını tetikledi. İsyan, Viyana'yı hem Osmanlı hem de kendi Macar tebaası karşısında iki cepheli bir mücadeleye zorladı.",
-  kaynak:"gün komşudan: kronoloji_macaristan.js · akademik: Kontler (2002), s. 154-155 (ayaklanmanın başlangıcı 15 Ekim 1604) — önceki yıl damgası (1604-01-01) KRONO-ORTA-AVRUPA-0929 ile değiştirildi", kapsam_genis:true },
+  kaynak:"akademik: Kontler (2002), s. 154-155 (ayaklanmanın başlangıcı 15 Ekim 1604).", kapsam_genis:true },
 
 
-{ kimlik:"m-012053","toprak":false,  t:"1606-11-11", b:"Zitvatorok Antlaşması — protokolde eşitlik", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012053", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `zitvatorok-antlasmasi` slug CANLI","toprak":false,  t:"1606-11-11", b:"Zitvatorok Antlaşması — protokolde eşitlik", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","antlasma","konu-diplomasi"],
   d:"Uzun Türk Savaşı'nı bitiren antlaşma, Habsburg imparatorunu Osmanlı padişahıyla protokolde eşit saydı ve yıllık ödemeyi tek seferlik bir armağana çevirdi. Avusturya tarihyazımı bunu, Osmanlı üstünlüğünün simgesel olarak kırıldığı ilk belge sayar.",
-  kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden ve Avrupa’da “Uzun Türk savaşları” adıyla anılan savaş, nihayet Zitvatorok Antlaşması (1606) ile sona ermiştir.\" · TDV `zitvatorok-antlasmasi` slug CANLI", ic_not_kaynak:"depo savaslar.js (1606-11-11)", yer_kon:[47.855,18.242] },
+  kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden ve Avrupa’da “Uzun Türk savaşları” adıyla anılan savaş, nihayet Zitvatorok Antlaşması (1606) ile sona ermiştir.\" · TDV `zitvatorok-antlasmasi` madde CANLI", ic_not_kaynak:"depo savaslar.js (1606-11-11)", yer_kon:[47.855,18.242] },
 
 // ══════════════════════════════════════════════════════════════════
 // II. OTUZ YIL SAVAŞLARI VE KARŞI-REFORM (1608-1648)
@@ -211,10 +211,10 @@ window.KRONOLOJI_HABSBURG = [
   d:"Silahlı Bohemya soyluları Prag Kalesi'ndeki şansölyeliği bastı ve imparatorun temsilcileri Martinic ile Slavata'yı, kâtip Fabricius'la birlikte pencereden attı. Olay, Protestan Bohemya meclislerinin ayaklanmasının fitili sayılır ve Otuz Yıl Savaşları'nı başlatır.",
   kaynak:"Die Welt der Habsburger, 'Prager Fenstersturz 1618': 23 Mayıs 1618, silahlı soylular şansölyeliği bastı, üç kişi pencereden atıldı; ayaklanmanın tetikleyicisi sayılır" },
 
-{ kimlik:"m-012175","toprak":false,  t:"1619-01-01", b:"II. Ferdinand'ın tahta çıkışı ve Bohemya tacının reddi", tur:"hanedan", onem:3, dunya:2, kapsam:"ic", yer_id:"Viyana",
+{ kimlik:"m-012175", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  t:"1619-01-01", b:"II. Ferdinand'ın tahta çıkışı ve Bohemya tacının reddi", tur:"hanedan", onem:3, dunya:2, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","din","konu-hanedan","konu-din"],
   d:"Katolik restorasyonun sert temsilcisi II. Ferdinand imparator seçildi; Bohemya meclisi ise onu tanımayıp Kalvinist Pfalz Kontu Friedrich'i kral seçti. Hanedan, çekirdek topraklarından birini fiilen kaybetmiş durumdaydı.",
-  kaynak:"Die Welt der Habsburger, 'Von Graz nach Wien: Der Aufstieg Ferdinands II.' · Dikkat: gün DOĞRULANMADI" },
+  kaynak:"Die Welt der Habsburger, 'Von Graz nach Wien: Der Aufstieg Ferdinands II.' · gün doğrulanmadı" },
 
 { kimlik:"m-012193","toprak":true,  t:"1620-11-08", b:"Beyaz Dağ Muharebesi — Bohemya meclislerinin tasfiyesi", tur:"savas", onem:5, dunya:4, kapsam:"ic", yer_id:"Prag",
   etiket:["askeri","din","anayasa","konu-askeri","konu-din","konu-islahat","konu-hukuk"],
@@ -231,29 +231,29 @@ window.KRONOLOJI_HABSBURG = [
   d:"İmparatorluk ordularının başkomutanı Wallenstein, ihanet şüphesiyle Eger'de öldürüldü. Olay, savaş boyunca imparatorun kendi ordusu üzerindeki denetim kaygısının en keskin ifadesidir.",
   kaynak:"habsburger.net, 'Wallenstein: death by murder', https://www.habsburger.net/en/chapter/wallenstein-death-murder — Wallenstein 25 Şubat (1634) Eger'de öldürüldü; gün teyit (yıl 1634 sayfada)", yer_kon:[50.078,12.373] },
 
-{ kimlik:"m-012511","toprak":true,  t:"1648-10-24", b:"Vestfalya Barışı — imparatorluk üzerindeki Habsburg üstünlüğünün sınırlanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"Münster",
+{ kimlik:"m-012511", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":true,  t:"1648-10-24", b:"Vestfalya Barışı — imparatorluk üzerindeki Habsburg üstünlüğünün sınırlanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"Münster",
   etiket:["antlasma","diplomasi","din","anayasa","konu-diplomasi","konu-din","konu-islahat","konu-hukuk"],
   d:"Otuz Yıl Savaşları'nı bitiren barış, imparatorluk prenslerine fiilî egemenlik tanıdı ve Habsburg'un Almanya üzerindeki merkezîleştirme umudunu sona erdirdi. Buna karşılık hanedan kendi kalıtsal topraklarında mutlak ve Katolik bir devlet kurmuş oldu. Avusturya tarihyazımı bu barışı, imparatorluk siyasetinden Tuna havzasına dönüşün başlangıcı sayar.",
-  kaynak:"Die Welt der Habsburger, 'Endlich Friede' ve 'Dreißigjähriger Krieg 1618-1648': ayaklanmanın başlattığı savaşlar dizisi otuz yıl sonra Vestfalya Barışı ile sona erdi · Dikkat: gün DOĞRULANMADI" },
+  kaynak:"Die Welt der Habsburger, 'Endlich Friede' ve 'Dreißigjähriger Krieg 1618-1648': ayaklanmanın başlattığı savaşlar dizisi otuz yıl sonra Vestfalya Barışı ile sona erdi · gün doğrulanmadı" },
 
 // ══════════════════════════════════════════════════════════════════
 // III. TÜRK SAVAŞLARININ DÖNÜŞÜ VE MACARİSTAN'IN GERİ ALINIŞI (1648-1700)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-012654","toprak":true,  t:"1663-09-24", b:"Uyvar'ın kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Uyvar",
+{ kimlik:"m-012654", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `uyvar` slug CANLI","toprak":true,  t:"1663-09-24", b:"Uyvar'ın kaybı", tur:"toprak-kayip", onem:3, dunya:2, kapsam:"dis", yer_id:"Uyvar",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Osmanlı ordusu Uyvar'ı (Nové Zámky) aldı ve Habsburg savunma hattı Viyana'ya doğru geriledi. Kalenin düşüşü, Avrupa'da Türk tehdidinin geri döndüğü duygusunu canlandırdı.",
-  kaynak:"TDV `uyvar` slug CANLI · TDV `avusturya`: Avusturya \"Uyvar gibi önemli serhad kalelerinden bazılarını elden çıkarmak zorunda\" kaldı", ic_not_kaynak:"depo savaslar.js (1663-09-24)" },
+  kaynak:"TDV `uyvar` madde CANLI · TDV `avusturya`: Avusturya \"Uyvar gibi önemli serhad kalelerinden bazılarını elden çıkarmak zorunda\" kaldı", ic_not_kaynak:"depo savaslar.js (1663-09-24)" },
 
 { kimlik:"m-012659","toprak":false,  t:"1664-08-01", b:"Sen Gotar (St. Gotthard) zaferi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Montecuccoli komutasındaki imparatorluk ordusu Raab nehri kıyısında Osmanlı ordusunu yendi. Bu, Habsburg'un Osmanlı'ya karşı kazandığı ilk büyük meydan muharebesidir ve Avusturya askerî anlatısında bir dönüşün işareti sayılır.",
   kaynak:"TDV İslâm Ansiklopedisi, «avusturya» ve «macaristan»: Montecuccoli St. Gotthard'da Köprülüzâde Fâzıl Ahmed Paşa'yı yendi, Vasvár Antlaşması 1664 (9 Ağustos 1664) [yalnız yıl teyitli; savaş günü 1 Ağustos teyitsiz]", yer_kon:[46.94,16.27] },
 
-{ kimlik:"m-012661","toprak":true,  t:"1664-08-09", b:"Vasvár Antlaşması — zafere rağmen ödün", gun:"16 Muharrem 1075 (9 Ağustos 1664)", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-012661", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Szabolcs/Szatmár devri: MTA History of Transylvania (mek.oszk.hu/03400/03407/html/228.html) 'The sultan … ceded Szabolcs and Szatmár counties … to the Habsburg king' (POSTIT-109)","toprak":true,  t:"1664-08-09", b:"Vasvár Antlaşması — zafere rağmen ödün", gun:"16 Muharrem 1075 (9 Ağustos 1664)", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","antlasma","konu-diplomasi"],
   d:"Sen Gotar zaferinin hemen ardından imzalanan antlaşma, Uyvar'ın Osmanlı'da kalmasını kabul etti. Antlaşmayla Erdel'e (Osmanlı tâbiî) bağlı Szabolcs ve Szatmár (Satu Mare) toprakları da Habsburg kralına bırakıldı; Szatmár bu günden itibaren Habsburg Macaristanı'nda görünür. Macar soyluları bunu ihanet saydı; antlaşma, birkaç yıl sonraki Wesselényi tertibinin başlıca sebebi oldu.", ic_not_d:"EK2 §4: t:1664-08-10 yanlış gün. t KORUNDU — ekokuma_antlasma2 '1664-08-10|Vasvár' bağı (D181) · öneri YAMA-KRON2: t→1664-08-09 + bağ güncellemesi (kuyruk dosyası Değişmez 2 evreninde değil) · eski kaynak: depo savaslar.js (1664-08-10) · TDV `vasvar-antlasmasi` slug CANLI · TDV `avusturya`",
-  kaynak:"TDV vasvar-antlasmasi: 16 Muharrem 1075 (9 Ağustos 1664); 10 Ağustos Türkçe metindeki tarihin yanlış çevrilmesinden doğan Batı tarihidir · Szabolcs/Szatmár devri: MTA History of Transylvania (mek.oszk.hu/03400/03407/html/228.html) 'The sultan … ceded Szabolcs and Szatmár counties … to the Habsburg king' (POSTIT-109)", yer_kon:[47.048,16.804] },
+  kaynak:"TDV vasvar-antlasmasi: 16 Muharrem 1075 (9 Ağustos 1664); 10 Ağustos Türkçe metindeki tarihin yanlış çevrilmesinden doğan Batı tarihidir · Szabolcs/Szatmár devri: MTA History of Transylvania (mek.oszk.hu/03400/03407/html/228.html) 'The sultan … ceded Szabolcs and Szatmár counties … to the Habsburg king'", yer_kon:[47.048,16.804] },
 
 { kimlik:"m-012731","toprak":false,  t:"1671-04-30", b:"Wesselényi tertibinin bastırılması ve Macar anayasasının askıya alınması", tur:"isyan", onem:4, dunya:2, kapsam:"ic", yer_id:"Viyana",
   etiket:["isyan","anayasa","konu-isyan","konu-islahat","konu-hukuk"],
@@ -270,10 +270,10 @@ window.KRONOLOJI_HABSBURG = [
   d:"Lehistan Kralı Sobieski ile imparatorluk kuvvetlerinin ortak taarruzu kuşatmayı kaldırdı ve Osmanlı ordusu bozguna uğradı. Avusturya ulusal anlatısında 1683, Türk tehdidinin kırıldığı ve Habsburg'un taarruza geçtiği andır. TDV de bunu, Hıristiyan dünyasının Türklere karşı ittifak etmesine vesile olan olay diye anlatır.",
   kaynak:"TDV `avusturya`: \"II. Viyana Kuşatması ile başlayan… savaşlar, hıristiyan dünyasının Türkler'e karşı ittifak etmesine vesile teşkil etti\" · Die Welt der Habsburger: 1529 ve 1683 Türk savaşlarının iki dönüm noktası", ic_not_kaynak:"depo savaslar.js" },
 
-{ kimlik:"m-012835","toprak":true,  t:"1683-10-09", b:"Parkan zaferi ve Estergon'un geri alınışı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Estergon",
+{ kimlik:"m-012835", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `estergon` slug CANLI","toprak":true,  t:"1683-10-09", b:"Parkan zaferi ve Estergon'un geri alınışı", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Estergon",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Viyana bozgununun ardından takip harekâtı Parkan'da Osmanlı artçısını dağıttı ve Estergon geri alındı. Habsburg taarruzunun ilk somut toprak kazancıdır.",
-  kaynak:"TDV `estergon` slug CANLI", ic_not_kaynak:"depo savaslar.js (1683-10-09)" },
+  kaynak:"TDV `estergon` madde CANLI", ic_not_kaynak:"depo savaslar.js (1683-10-09)" },
 
 { kimlik:"m-012846","toprak":false,  t:"1684-03-05", b:"Kutsal İttifak'ın kurulması", tur:"ittifak", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["ittifak","diplomasi","konu-diplomasi"],
@@ -284,22 +284,22 @@ window.KRONOLOJI_HABSBURG = [
 { kimlik:"m-012897","toprak":false,  t:"1687-08-12", b:"İkinci Mohaç (Harşan) zaferi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Mohaç",
   etiket:["askeri","konu-askeri"],
   d:"Lorraine'li Karl komutasındaki ordu, 1526'daki bozgunun yaşandığı yerin yakınında Osmanlı ordusunu ağır yenilgiye uğrattı. Habsburg tarihyazımı bu simetriyi özellikle vurgular: Mohaç'ta kaybedilen Mohaç'ta geri alınmıştır.",
-  kaynak:"depo savaslar.js (1687-08-12)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-78) BULUNDU, tek kaynak, çift teyit YOK: 12 Ağustos 1687; \"1687. augusztus 12-én\"; Hadtörténelmi Közlemények 2014/1, https://epa.oszk.hu/00000/00018/00030/pdf/EPA00018_hadtortenelmi_2014_1_103-132.pdf" },
+  kaynak:"atlasın savaş kaydı (1687-08-12)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-78) BULUNDU, tek kaynak, çift teyit YOK: 12 Ağustos 1687; \"1687. augusztus 12-én\"; Hadtörténelmi Közlemények 2014/1, https://epa.oszk.hu/00000/00018/00030/pdf/EPA00018_hadtortenelmi_2014_1_103-132.pdf | [01.01.2027: kaynak alanından taşınan çalışma notu] depo savaslar.js (1687-08-12)" },
 
-{ kimlik:"m-012907","toprak":true,  t:"1687-12-09", b:"Pressburg Diyeti — Macar tacının Habsburg'da pekişmesi", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"Bratislava",
+{ kimlik:"m-012907", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI Dikkat: ÖNEM DÜŞÜRÜLDÜ (5 → 4): ilk yazımda tacın \"kalıtsal kabulü\" ve direnme hakkının kaldırılışı 1687'ye bağlanmıştı; okunan kaynak kalıtsallığın Macar meclislerince teyidini 1699 Karlofça SONRASINA yerleştiriyor. Kaynağın söylemediğini iddia etmemek için hem ifade hem önem geri çekildi — 5 vermek için 'dönüm noktası' hükmünü taşıyan bir kaynak gerekiyordu, bulunamadı","toprak":true,  t:"1687-12-09", b:"Pressburg Diyeti — Macar tacının Habsburg'da pekişmesi", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"Bratislava",
   etiket:["anayasa","hanedan","konu-hanedan","konu-islahat","konu-hukuk"],
   d:"Budin'in geri alınmasının hemen ardından toplanan Macar meclisinde Leopold'ün dokuz yaşındaki oğlu Joseph Macar kralı olarak taç giydi. Habsburg hanedanının Macaristan'daki hâkimiyeti, Türk savaşındaki başarıya dayanarak Macar meclisleri gözünde pekişti. Askerî zaferin anayasal karşılığı budur.",
-  kaynak:"Die Welt der Habsburger, 'Joseph I: repository of the dynasty's hopes': 1687'de dokuz yaşındaki Joseph Macar kralı olarak taç giydi; Leopold Türk savaşındaki başarıları kullanıyordu, 1686'da Budin'in fethi Macar meclisleri gözünde Habsburg hâkimiyetini teyit etmişti · Dikkat: GÜN DOĞRULANMADI Dikkat: ÖNEM DÜŞÜRÜLDÜ (5 → 4): ilk yazımda tacın \"kalıtsal kabulü\" ve direnme hakkının kaldırılışı 1687'ye bağlanmıştı; okunan kaynak kalıtsallığın Macar meclislerince teyidini 1699 Karlofça SONRASINA yerleştiriyor. Kaynağın söylemediğini iddia etmemek için hem ifade hem önem geri çekildi — 5 vermek için 'dönüm noktası' hükmünü taşıyan bir kaynak gerekiyordu, bulunamadı" },
+  kaynak:"Die Welt der Habsburger, 'Joseph I: repository of the dynasty's hopes': 1687'de dokuz yaşındaki Joseph Macar kralı olarak taç giydi; Leopold Türk savaşındaki başarıları kullanıyordu, 1686'da Budin'in fethi Macar meclisleri gözünde Habsburg hâkimiyetini teyit etmişti · gün doğrulanmadı Dikkat: ÖNEM DÜŞÜRÜLDÜ (5 → 4): ilk yazımda tacın \"kalıtsal kabulü\" ve direnme hakkının kaldırılışı 1687'ye bağlanmıştı; okunan kaynak kalıtsallığın Macar meclislerince teyidini 1699 Karlofça SONRASINA yerleştiriyor. Kaynağın söylemediğini iddia etmemek için hem ifade hem önem geri çekildi — 5 vermek için 'dönüm noktası' hükmünü taşıyan bir kaynak gerekiyordu, bulunamadı" },
 
 { kimlik:"m-012974","toprak":false,  t:"1691-08-19", b:"Salankamen zaferi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Tuna ile Tisa arasında kazanılan zafer, Osmanlı'nın Macaristan'ı geri alma girişimini durdurdu. Savaş bundan sonra Sava ve Tuna hattına kaydı.",
   kaynak:"TDV İslâm Ansiklopedisi, «kopruluzade-fazil-mustafa-pasa» (islamansiklopedisi.org.tr/kopruluzade-fazil-mustafa-pasa)", yer_kon:[45.13,20.28] },
 
-{ kimlik:"m-013033","toprak":false,  t:"1697-09-11", b:"Zenta zaferi — Prens Eugen'in yükselişi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013033", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `zenta` slug CANLI","toprak":false,  t:"1697-09-11", b:"Zenta zaferi — Prens Eugen'in yükselişi", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Savoyalı Prens Eugen, Tisa'yı geçmekte olan Osmanlı ordusunu Zenta'da imha etti. TDV bu yenilginin Osmanlı'yı barışa mecbur ettiğini yazar; Avusturya anlatısında ise Eugen'in efsanesi ve imparatorluğun büyük güç hâline gelişi buradan başlar.",
-  kaynak:"TDV `avusturya`: \"Osmanlı ordusunun Zenta'daki mağlûbiyeti (1697), nihayet Türkler'i kayıplarını sineye çekecek bir barışa mecbur\" etti · TDV `zenta` slug CANLI", ic_not_kaynak:"depo savaslar.js (1697-09-11)", yer_kon:[45.93,20.09] },
+  kaynak:"TDV `avusturya`: \"Osmanlı ordusunun Zenta'daki mağlûbiyeti (1697), nihayet Türkler'i kayıplarını sineye çekecek bir barışa mecbur\" etti · TDV `zenta` madde CANLI", ic_not_kaynak:"depo savaslar.js (1697-09-11)", yer_kon:[45.93,20.09] },
 
 
 // ══════════════════════════════════════════════════════════════════
@@ -318,19 +318,19 @@ window.KRONOLOJI_HABSBURG = [
   d:"İmparator VI. Karl, bütün Habsburg ülkelerinin bölünmezliğini ve doğrudan hatta veraseti ilan etti; kızları, babasının ve kardeşinin kızlarından önce mirasçı sayıldı. \"Bölünmez ve ayrılmaz\" (indivisibiliter ac inseparabiliter) formülü monarşinin anayasal temeli oldu ve 1918'e kadar yürürlükte kaldı.",
   kaynak:"Die Welt der Habsburger, 'Pragmatische Sanktion 1713' (sayfa doğrudan okundu): \"19. Apr 1713\" · \"Erklärung über die Unteilbarkeit aller habsburgischen Länder und die Erbfolge in direkter Linie\" · monarşinin sonuna (1918) kadar anayasal temel", yer_id:"Viyana" },
 
-{ kimlik:"m-013214","toprak":false,  t:"1714-01-01", b:"Karlskirche'nin temelinin atılması — Habsburg barokunun beyannamesi", tur:"kultur", onem:3, dunya:1, kapsam:"ic", etiket:["kultur","din","konu-din","konu-kultur"], yer_id:"Viyana",
+{ kimlik:"m-013214", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1714-01-01", b:"Karlskirche'nin temelinin atılması — Habsburg barokunun beyannamesi", tur:"kultur", onem:3, dunya:1, kapsam:"ic", etiket:["kultur","din","konu-din","konu-kultur"], yer_id:"Viyana",
   d:"VI. Karl'ın veba adağı olarak yaptırdığı Karlskirche'nin inşasına Johann Bernhard Fischer von Erlach'ın planlarıyla başlandı. Roma sütunlarını Bizans kubbesiyle ve barok cepheyle birleştiren yapı, imparatorluğun evrensellik iddiasının taştan ifadesi sayılır.",
-  kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki, 'Karlskirche': \"The construction of the Karlskirche in Vienna began in 1714 according to plans by Johann Bernhard Fischer von Erlach\" · Dikkat: GÜN DOĞRULANMADI" },
+  kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki, 'Karlskirche': \"The construction of the Karlskirche in Vienna began in 1714 according to plans by Johann Bernhard Fischer von Erlach\" · gün doğrulanmadı" },
 
-{ kimlik:"m-013255","toprak":false,  t:"1716-08-05", b:"Varadin (Petrovaradin) zaferi", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"Varadin (Petrovaradin)",
+{ kimlik:"m-013255", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `varadin` slug CANLI","toprak":false,  t:"1716-08-05", b:"Varadin (Petrovaradin) zaferi", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"Varadin (Petrovaradin)",
   etiket:["askeri","konu-askeri"],
   d:"Prens Eugen komutasındaki Avusturya kuvvetleri Osmanlı ordusunu Varadin'de ağır yenilgiye uğrattı. Zafer, ertesi yıl Belgrad'ın alınmasının yolunu açtı.",
-  kaynak:"TDV `avusturya`: \"Prens Eugène idaresindeki Avusturya kuvvetleri…Osmanlı ordusunu Varadin'de ağır bir yenilgiye uğratmış (1716)\" · TDV `varadin` slug CANLI", ic_not_kaynak:"depo savaslar.js (1716-08-05)" },
+  kaynak:"TDV `avusturya`: \"Prens Eugène idaresindeki Avusturya kuvvetleri…Osmanlı ordusunu Varadin'de ağır bir yenilgiye uğratmış (1716)\" · TDV `varadin` madde CANLI", ic_not_kaynak:"depo savaslar.js (1716-08-05)" },
 
-{ kimlik:"m-013270","toprak":true,  t:"1717-08-18", b:"Belgrad'ın alınması", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Belgrad",
+{ kimlik:"m-013270", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `belgrad` slug CANLI","toprak":true,  t:"1717-08-18", b:"Belgrad'ın alınması", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Belgrad",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
   d:"Prens Eugen Belgrad'ı aldı; kale, Habsburg için Tuna'nın güneyine açılan kapıydı. Avusturya halk belleğinde bu sefer, Eugen'i konu alan türküler ve baskılarla uzun süre yaşadı.",
-  kaynak:"TDV `avusturya`: \"Belgrad tekrar Avusturya'nın eline geçmiştir\" · TDV `belgrad` slug CANLI", ic_not_kaynak:"depo savaslar.js (1717-08-18)" },
+  kaynak:"TDV `avusturya`: \"Belgrad tekrar Avusturya'nın eline geçmiştir\" · TDV `belgrad` madde CANLI", ic_not_kaynak:"depo savaslar.js (1717-08-18)" },
 
 
 { kimlik:"m-013292","toprak":false,  odak_yer:["Viyana","Prag","Bratislava"], t:"1720-01-01", b:"Pragmatik Yaptırım'ın eyalet meclislerince kabulü", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
@@ -343,54 +343,54 @@ window.KRONOLOJI_HABSBURG = [
   d:"Rusya'nın yanında girilen savaşta Avusturya kuvvetleri Banaluka'da yenildi. Yenilgiler dizisi, Prens Eugen sonrası ordunun zayıflığını gösterdi.",
   kaynak:"TDV İslâm Ansiklopedisi, «banaluka» (islamansiklopedisi.org.tr/banaluka)" },
 
-{ kimlik:"m-013520","toprak":false,  t:"1739-01-01", b:"Karlskirche'nin tamamlanması", tur:"kultur", onem:2, dunya:1, kapsam:"ic", etiket:["kultur","din","konu-din","konu-kultur"], yer_id:"Viyana",
+{ kimlik:"m-013520", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1739-01-01", b:"Karlskirche'nin tamamlanması", tur:"kultur", onem:2, dunya:1, kapsam:"ic", etiket:["kultur","din","konu-din","konu-kultur"], yer_id:"Viyana",
   d:"Fischer von Erlach'ın ölümünden sonra yapıyı oğlu Joseph Emanuel tamamladı. Yirmi beş yıl süren inşaat, Viyana barokunun en görünür anıtını bıraktı.",
-  kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki, 'Karlskirche': \"after his death, his son Joseph Emanuel completed the building in 1739\" · Dikkat: GÜN DOĞRULANMADI" },
+  kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki, 'Karlskirche': \"after his death, his son Joseph Emanuel completed the building in 1739\" · gün doğrulanmadı" },
 
 { kimlik:"m-013533", t:"1739-07-22", b:"Hisarcık (Grocka) bozgunu", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","konu-askeri"],
   d:"Belgrad'ın hemen güneydoğusundaki bozgun, kalenin savunulamayacağını gösterdi ve barış görüşmelerini kaçınılmaz kıldı.",
-  kaynak:"depo savaslar.js (1739-07-22)", yer_kon:[44.67,20.72], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-79) KISMEN, tek kaynak, çift teyit YOK: 21 Temmuz 1739 gecesi Grocka'ya yürüyüş (muharebe ertesi gün; \"22\" açıkça görülmedi); Tóth F., Hadtörténelmi Közlemények 2011/1, https://epa.oszk.hu/00000/00018/00052/pdf/EPA00018_hadtortenelmi_2011_1_157-170.pdf [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir]" },
+  kaynak:"atlasın savaş kaydı (1739-07-22)", yer_kon:[44.67,20.72], ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-79) KISMEN, tek kaynak, çift teyit YOK: 21 Temmuz 1739 gecesi Grocka'ya yürüyüş (muharebe ertesi gün; \"22\" açıkça görülmedi); Tóth F., Hadtörténelmi Közlemények 2011/1, https://epa.oszk.hu/00000/00018/00052/pdf/EPA00018_hadtortenelmi_2011_1_157-170.pdf [yalnız yıl/kısmi teyitli; gün teyitsiz olabilir] | [01.01.2027: kaynak alanından taşınan çalışma notu] depo savaslar.js (1739-07-22)" },
 
 
 // ══════════════════════════════════════════════════════════════════
 // V. MARIA THERESIA VE II. JOSEPH (1740-1790)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-013560","toprak":false,  t:"1740-10-20", b:"VI. Karl'ın ölümü ve Maria Theresia'nın veraseti", tur:"hanedan", onem:5, dunya:4, kapsam:"ic", yer_id:"Viyana",
+{ kimlik:"m-013560", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  t:"1740-10-20", b:"VI. Karl'ın ölümü ve Maria Theresia'nın veraseti", tur:"hanedan", onem:5, dunya:4, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
   d:"Erkek vârissiz ölen VI. Karl'ın ardından Pragmatik Yaptırım işledi ve yirmi üç yaşındaki Maria Theresia bütün Habsburg ülkelerinin hükümdarı oldu. Ama birkaç hükümdar onun haklarını tanımadı ve Avusturya Veraset Savaşı patladı; hanedanın varlık mücadelesi Avusturya anlatısının kurucu sahnelerinden biridir.",
-  kaynak:"Die Welt der Habsburger, 'Pragmatische Sanktion 1713' (doğrudan okundu): \"Nach dem Tod Karls VI. 1740 trat dieser Fall ein, jedoch wiesen einige Herrscher die Ansprüche seiner Tochter Maria Theresia zurück – es kam zum Österreichischen Erbfolgekrieg\" · Dikkat: gün DOĞRULANMADI" },
+  kaynak:"Die Welt der Habsburger, 'Pragmatische Sanktion 1713' (doğrudan okundu): \"Nach dem Tod Karls VI. 1740 trat dieser Fall ein, jedoch wiesen einige Herrscher die Ansprüche seiner Tochter Maria Theresia zurück – es kam zum Österreichischen Erbfolgekrieg\" · gün doğrulanmadı" },
 
-{ kimlik:"m-013561","toprak":true,  odak_yer:["Breslau (Wrocław)"], t:"1740-12-16", b:"Prusya'nın Silezya'yı işgali", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-013561", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":true,  odak_yer:["Breslau (Wrocław)"], t:"1740-12-16", b:"Prusya'nın Silezya'yı işgali", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   d:"Prusya Kralı II. Friedrich Silezya'ya girdi; bu, Avusturya Veraset Savaşı'nın başlangıç işareti oldu. Silezya monarşinin en zengin ve en sanayileşmiş eyaletiydi ve kaybı, Avusturya'nın bir asır sürecek Prusya rekabetinin başlangıcıdır.",
-  kaynak:"Die Welt der Habsburger, 'Der Österreichische Erbfolgekrieg': \"1740 fiel der preußische König Friedrich der Große in Schlesien ein – der Startschuss für den Österreichischen Erbfolgekrieg\" · Dikkat: gün DOĞRULANMADI", kapsam_genis:true },
+  kaynak:"Die Welt der Habsburger, 'Der Österreichische Erbfolgekrieg': \"1740 fiel der preußische König Friedrich der Große in Schlesien ein – der Startschuss für den Österreichischen Erbfolgekrieg\" · gün doğrulanmadı", kapsam_genis:true },
 
 { kimlik:"m-013598","toprak":false,  t:"1745-09-13", b:"Franz Stephan'ın imparator seçilmesi — Habsburg-Lothringen hanedanı", tur:"hanedan", onem:4, dunya:2, kapsam:"ic", 
   etiket:["hanedan","konu-hanedan"],
   d:"Maria Theresia'nın eşi Franz Stephan imparator seçildi ve hanedan resmen Habsburg-Lothringen adını aldı. Taç imparatorda, iktidar ise Maria Theresia'daydı.",
   kaynak:"Wien Geschichte Wiki, 'Franz Stephan von Lothringen', https://www.geschichtewiki.wien.gv.at/Franz_Stephan_von_Lothringen — imparator seçimi 13 Ağustos 1745, taç giyme 4 Ekim 1745", yer_id:"Frankfurt" },
 
-{ kimlik:"m-013620","toprak":true,  t:"1748-10-01", b:"Aachen Barışı — Maria Theresia'nın tanınması, Silezya'nın kaybı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"Aachen",
+{ kimlik:"m-013620", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: ayın günü DOĞRULANMADI (kaynak yalnız 'Ekim 1748' diyor)","toprak":true,  t:"1748-10-01", b:"Aachen Barışı — Maria Theresia'nın tanınması, Silezya'nın kaybı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"Aachen",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Barış, Maria Theresia'yı monarşinin hükümdarı olarak uluslararası düzeyde tanıdı ve Pragmatik Yaptırım genel kabul gördü. Bedeli ağırdı: Silezya ile Parma ve Piacenza kaybedildi.",
-  kaynak:"Die Welt der Habsburger, 'Der Österreichische Erbfolgekrieg': \"Die internationale Bestätigung Maria Theresias… erfolgt im Oktober 1748 im Frieden von Aachen\"; kayıplar Silezya, Parma, Piacenza · Dikkat: ayın günü DOĞRULANMADI (kaynak yalnız 'Ekim 1748' diyor)" },
+  kaynak:"Die Welt der Habsburger, 'Der Österreichische Erbfolgekrieg': \"Die internationale Bestätigung Maria Theresias… erfolgt im Oktober 1748 im Frieden von Aachen\"; kayıplar Silezya, Parma, Piacenza · Dikkat: ayın günü doğrulanmadı (kaynak yalnız 'Ekim 1748' diyor)" },
 
-{ kimlik:"m-013621","toprak":false,  t:"1749-01-01", b:"Haugwitz reformları — merkezî idarenin kurulması", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
+{ kimlik:"m-013621", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI, reform dizisi yıllara yayılıdır","toprak":false,  t:"1749-01-01", b:"Haugwitz reformları — merkezî idarenin kurulması", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","ekonomi","askeri","konu-askeri","konu-ekonomi","konu-islahat"],
   d:"Silezya'nın kaybı, devletin yeniden kurulması gerektiğini gösterdi: maliye ve idare eyalet meclislerinden alınıp merkezî dairelerde birleştirildi, sürekli ordu için düzenli vergi bağlandı. Maria Theresia dönemi reformları modern Avusturya devletinin doğduğu an sayılır.",
-  kaynak:"Die Welt der Habsburger, 'Die maria-theresianischen Reformen' (başlık ve konu doğrulandı) · Dikkat: gün DOĞRULANMADI, reform dizisi yıllara yayılıdır", yer_id:"Viyana" },
+  kaynak:"Die Welt der Habsburger, 'Die maria-theresianischen Reformen' (başlık ve konu doğrulandı) · gün doğrulanmadı, reform dizisi yıllara yayılıdır", yer_id:"Viyana" },
 
 { kimlik:"m-013674","toprak":false,  odak_yer:["Viyana","Paris"], t:"1756-01-01", b:"Renversement des alliances — Fransa ile ittifak", tur:"ittifak", onem:4, dunya:2, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["ittifak","diplomasi","konu-diplomasi"],
   d:"Kaunitz'in yürüttüğü siyaset, iki yüz elli yıllık Habsburg-Fransa düşmanlığını sona erdirip Prusya'ya karşı ittifaka çevirdi. Avrupa'nın ittifak sisteminin tersine dönmesi, Yedi Yıl Savaşı'nın zeminini kurdu.",
   kaynak:"Wien Geschichte Wiki, 'Wenzel Anton Dominik Kaunitz', https://www.geschichtewiki.wien.gv.at/Wenzel_Anton_Dominik_Kaunitz — Kaunitz 1756'da Avusturya-Fransa savunma ittifakını (Versailles Antlaşması) kurdu; yalnız yıl" },
 
-{ kimlik:"m-013679","toprak":false,  odak_yer:["Dresden","Prag","Breslau (Wrocław)"], t:"1756-08-29", b:"Yedi Yıl Savaşı'nın başlaması", tur:"savas", onem:4, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Yedi Yıl Savaşları — kıtalar arası ilk büyük savaş", kapsam:"dis", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-013679", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  odak_yer:["Dresden","Prag","Breslau (Wrocław)"], t:"1756-08-29", b:"Yedi Yıl Savaşı'nın başlaması", tur:"savas", onem:4, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 4→5 — Yedi Yıl Savaşları — kıtalar arası ilk büyük savaş", kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["askeri","konu-askeri"],
   d:"Savaş, Maria Theresia'nın Silezya'yı geri alma isteği üzerine yürüdü ve Avrupa dışına taşarak bir dünya savaşına dönüştü. Avusturya yedi yıl boyunca büyük insan ve para kaybetti.",
-  kaynak:"Die Welt der Habsburger, 'Der Siebenjährige Krieg: Ein Weltkrieg' ve 'Siebenjähriger Krieg 1756-1763': savaş Silezya için yürütüldü · Dikkat: gün DOĞRULANMADI" },
+  kaynak:"Die Welt der Habsburger, 'Der Siebenjährige Krieg: Ein Weltkrieg' ve 'Siebenjähriger Krieg 1756-1763': savaş Silezya için yürütüldü · gün doğrulanmadı" },
 
 { kimlik:"m-013751","toprak":true,  t:"1763-02-15", b:"Hubertusburg Barışı — Silezya'dan kesin vazgeçiş", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
@@ -413,10 +413,10 @@ window.KRONOLOJI_HABSBURG = [
   d:"II. Joseph, Augsburg ve Helvetik mezheplerine bağlı Protestanlarla Ortodokslara serbest ibadet hakkı tanıdı; sınırlama yalnız kilise mimarisindeydi — kule, çan ve sokağa açılan kapı yasaktı. Ferman, Beyaz Dağ'dan beri süren tek-mezhep düzenini sona erdirdi.",
   kaynak:"Wien Geschichte Wiki, 'Toleranzpatent': \"von Kaiser Joseph II. am 13. Oktober 1781 für die Anhänger der Augsburger und Helvetischen Konfession sowie die nicht unierten (orthodoxen) Griechen erlassen\"; kilise inşasındaki sınırlamalar", yer_id:"Viyana" },
 
-{ kimlik:"m-013993","toprak":false,  t:"1781-11-01", b:"Serfliğin (Leibeigenschaft) kaldırılması", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
+{ kimlik:"m-013993", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: ayın günü DOĞRULANMADI (kaynaklar yalnız 1781 diyor)","toprak":false,  t:"1781-11-01", b:"Serfliğin (Leibeigenschaft) kaldırılması", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","ekonomi","konu-ekonomi","konu-islahat"],
   d:"Kişisel bağımlılığı kaldıran ferman, köylülerin çiftliği terk edip başka yerde çalışabilmesinin önünü açtı. Toprak yükümlülükleri sürdü, ama hukukî statü değişti; Avusturya sosyal tarihinde 1848'e kadarki en büyük adımdır.",
-  kaynak:"Wien Geschichte Wiki, 'Josephinismus' ve Die Welt der Habsburger, 'Patent zur Aufhebung der Leibeigenschaft 1781': kişisel özgürlük kaldırıldı, köylüler çiftlikten ayrılabildi · Dikkat: ayın günü DOĞRULANMADI (kaynaklar yalnız 1781 diyor)", yer_id:"Viyana" },
+  kaynak:"Wien Geschichte Wiki, 'Josephinismus' ve Die Welt der Habsburger, 'Patent zur Aufhebung der Leibeigenschaft 1781': kişisel özgürlük kaldırıldı, köylüler çiftlikten ayrılabildi · Dikkat: ayın günü doğrulanmadı (kaynaklar yalnız 1781 diyor)", yer_id:"Viyana" },
 
 { kimlik:"m-014000","toprak":false,  t:"1782-01-12", b:"Manastırların kapatılması", tur:"reform", onem:3, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["reform","din","konu-din","konu-islahat"],
@@ -428,9 +428,9 @@ window.KRONOLOJI_HABSBURG = [
   d:"II. Joseph, Latince yerine Almancayı monarşinin tek idare dili ilan etti. Verimlilik amacı taşıyan bu adım, Macaristan ve Bohemya'da güçlü bir tepki doğurdu ve 19. yüzyıl milliyetçiliklerinin ilk kıvılcımlarından biri sayılır.",
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Hungary», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Hungary (19.12.2026 okundu). Kaynağın verdiği: 1784 (Dil Fermanı); gün kaynakta yok [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Viyana" },
 
-{ kimlik:"m-014042","toprak":false,  t:"1784-08-16", b:"Allgemeines Krankenhaus — tıbbî bakımın yoksul bakımından ayrılması", tur:"reform", onem:4, dunya:2, kapsam:"ic", etiket:["reform","bilim","sosyal","konu-bilim","konu-islahat","konu-sosyal"], yer_id:"Viyana",
+{ kimlik:"m-014042", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI (kaynak yalnız 1784 diyor; açılış günü yaygın literatürde 16 Ağustos)","toprak":false,  t:"1784-08-16", b:"Allgemeines Krankenhaus — tıbbî bakımın yoksul bakımından ayrılması", tur:"reform", onem:4, dunya:2, kapsam:"ic", etiket:["reform","bilim","sosyal","konu-bilim","konu-islahat","konu-sosyal"], yer_id:"Viyana",
   d:"II. Joseph'in kurduğu Genel Hastane ile tıbbî bakım, yoksul bakımından kurumsal olarak ayrıldı. Hastane Avrupa'nın en büyük tıp kurumlarından biri oldu ve Viyana Tıp Okulu'nun yükselişinin altyapısını kurdu; devletin sağlığı bir kamu görevi sayması bu tarihten başlar.",
-  kaynak:"Wien Geschichte Wiki, 'Spital': \"Unter Kaiser Joseph II. bedeutete 1784 die Gründung des Allgemeinen Krankenhauses eine Trennung von medizinischer und Armenfürsorge\" · Dikkat: GÜN DOĞRULANMADI (kaynak yalnız 1784 diyor; açılış günü yaygın literatürde 16 Ağustos)" },
+  kaynak:"Wien Geschichte Wiki, 'Spital': \"Unter Kaiser Joseph II. bedeutete 1784 die Gründung des Allgemeinen Krankenhauses eine Trennung von medizinischer und Armenfürsorge\" · gün doğrulanmadı (kaynak yalnız 1784 diyor; açılış günü yaygın literatürde 16 Ağustos)" },
 
 { kimlik:"m-014075","toprak":false,  t:"1788-02-09", b:"Son Osmanlı-Habsburg savaşının başlaması", tur:"savas", onem:3, dunya:2, kapsam:"dis", 
   etiket:["askeri","konu-askeri"],
@@ -547,10 +547,10 @@ window.KRONOLOJI_HABSBURG = [
   d:"Carl Ritter von Ghega'nın inşa ettiği Semmering geçişi tamamlandı ve Gloggnitz-Mürzzuschlag bağlantısı açıldı. Bir dağ silsilesini normal açıklıklı rayla aşan ilk demiryoluydu; Viyana'yı Trieste limanına bağlayan hattın kilit halkasıydı ve imparatorluğun iç pazarını birleştirdi.",
   kaynak:"Wien Geschichte Wiki, 'Eisenbahn': \"Carl Ritter von Ghega constructed the first mountain railway in Europe crossing the Semmering, with the connection piece Gloggnitz-Mürzzuschlag completed on July 17, 1854\"", yer_kon:[47.6167,15.8333] },
 
-{ kimlik:"m-015609","toprak":false,  t:"1856-03-30", b:"Paris Antlaşması — Osmanlı'nın toprak bütünlüğünün garanti edilmesi", tur:"antlasma", onem:3, dunya:4, kapsam:"dis", yer_id:"Paris",
+{ kimlik:"m-015609", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":false,  t:"1856-03-30", b:"Paris Antlaşması — Osmanlı'nın toprak bütünlüğünün garanti edilmesi", tur:"antlasma", onem:3, dunya:4, kapsam:"dis", yer_id:"Paris",
   etiket:["antlasma","diplomasi","konu-diplomasi"],
   d:"Avusturya, öteki büyük güçlerle birlikte Osmanlı Devleti'nin bağımsızlığını ve toprak bütünlüğünü garanti etti. Üç asır savaştığı devletin koruyucuları arasına girmesi, Viyana dış siyasetindeki dönüşün en açık belgesidir.",
-  kaynak:"TDV `avusturya`: Avusturya \"Osmanlı Devleti'nin bağımsızlığını ve toprak bütünlüğünü garanti\" eder (1856 Paris) · Dikkat: gün DOĞRULANMADI" },
+  kaynak:"TDV `avusturya`: Avusturya \"Osmanlı Devleti'nin bağımsızlığını ve toprak bütünlüğünü garanti\" eder (1856 Paris) · gün doğrulanmadı" },
 
 { kimlik:"m-015635","toprak":false,  t:"1857-12-20", b:"Ringstrasse kararı — surların yıkılması", tur:"reform", onem:4, dunya:2, kapsam:"ic", etiket:["kultur","sosyal","ekonomi","konu-ekonomi","konu-kultur","konu-islahat","konu-sosyal"], yer_id:"Viyana",
   d:"İmparator Franz Joseph, şehir surlarının kaldırılmasını ve iç şehrin çevresine temsilî yapılar ile parkların sıralanacağı bir bulvar yapılmasını emretti. Ringstrasse çağı (1857-1914) imparatorluk başkentinin kendini yeniden kurduğu dönemdir; Parlamento, Belediye, Üniversite, Opera ve müzeler bu hat üzerinde yükseldi.",
@@ -561,9 +561,9 @@ window.KRONOLOJI_HABSBURG = [
   d:"Franz Joseph'in bizzat komuta ettiği ordu Solferino'da ağır yenilgi aldı; imparatorun ordu komutanı olarak yetersizliği bu savaşla kanıtlanmış sayıldı. Avusturya Lombardiya'yı bıraktı, Toskana, Modena ve Parma'daki Habsburg yan kolları da topraklarını yitirdi. Savaşın yol açtığı insanî felaket Kızılhaç'ın kuruluş fikrini doğurdu.",
   kaynak:"Die Welt der Habsburger, 'Schlacht von Solferino 1859': \"Die entscheidende Schlacht fand am 24. Juni 1859 bei Solferino statt\"; Franz Joseph şahsen komuta etti, Lombardiya bırakıldı, yan kollar kaybetti", yer_kon:[45.3833,10.7667] },
 
-{ kimlik:"m-015838","toprak":false,  t:"1866-01-01", b:"Mendel'in kalıtım yasalarını yayımlaması", tur:"kultur", onem:2, dunya:4, kapsam:"ic", etiket:["bilim","konu-bilim","konu-kultur"], yer_id:"",
+{ kimlik:"m-015838", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI ¦ Dikkat: yer_id BOŞ: Brünn/Brno yerleşim listesinde YOK (ölçüldü)","toprak":false,  t:"1866-01-01", b:"Mendel'in kalıtım yasalarını yayımlaması", tur:"kultur", onem:2, dunya:4, kapsam:"ic", etiket:["bilim","konu-bilim","konu-kultur"], yer_id:"",
   d:"Brünn'de öğretmenlik yapan rahip Gregor Mendel, bezelye melezleri üzerindeki deneylerinin sonuçlarını Brünn Doğa Tarihi Cemiyeti'nin bildirilerinde yayımladı. Çalışmanın önemi ancak ölümünden sonra, 1900 civarında anlaşıldı; genetik biliminin kurucu metnidir ve bir Habsburg taşra şehrinde yazılmıştır.",
-  kaynak:"Wien Geschichte Wiki, 'Gregor Mendel': bulgular 1866'da Brünn Doğa Tarihi Cemiyeti bildirilerinde yayımlandı; 1854'ten itibaren Brünn'de öğretmenlik, 1856'dan itibaren bezelye deneyleri; öneminin 1900 civarında ölümünden sonra anlaşıldığı · Dikkat: GÜN DOĞRULANMADI · Dikkat: yer_id BOŞ: Brünn/Brno yerleşim listesinde YOK (ölçüldü)", yer_kon:[49.1951,16.6068] },
+  kaynak:"Wien Geschichte Wiki, 'Gregor Mendel': bulgular 1866'da Brünn Doğa Tarihi Cemiyeti bildirilerinde yayımlandı; 1854'ten itibaren Brünn'de öğretmenlik, 1856'dan itibaren bezelye deneyleri; öneminin 1900 civarında ölümünden sonra anlaşıldığı · gün doğrulanmadı", yer_kon:[49.1951,16.6068] },
 
 
 
@@ -571,10 +571,10 @@ window.KRONOLOJI_HABSBURG = [
 // VIII. İKİLİ MONARŞİ VE ÇÖKÜŞ (1867-1918)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-015874","toprak":true,  t:"1867-05-29", b:"Ausgleich — Avusturya-Macaristan ikili monarşisi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",  kapsam_genis:true,
+{ kimlik:"m-015874", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI (mevcut künyenin tarihi korundu; kaynak yalnız 1867 diyor)","toprak":true,  t:"1867-05-29", b:"Ausgleich — Avusturya-Macaristan ikili monarşisi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",  kapsam_genis:true,
   etiket:["anayasa","milliyetcilik","konu-siyasi","konu-islahat","konu-hukuk"],
   d:"Uzlaşma, Habsburg monarşisini iki egemen devletin birliğine dönüştürdü: her iki yarı kendi anayasası, hükûmeti ve meclisiyle donatıldı; ortak kalan yalnız hükümdar, ordu ve dış siyasetti. Königgrätz'in iç siyasî faturası budur ve 1918'e kadar imparatorluğun anayasal çerçevesi olarak kaldı.",
-  kaynak:"Die Welt der Habsburger / Der Erste Weltkrieg, 'Die Doppelmonarchie': \"Der Österreichisch-Ungarische Ausgleich 1867 verwandelte die Habsburgermonarchie in eine Verbindung zweier souveräner Staaten\"; her yarı kendi anayasası, hükûmeti ve halk temsiliyle · Dikkat: GÜN DOĞRULANMADI (mevcut künyenin tarihi korundu; kaynak yalnız 1867 diyor) · Gün: Závodszky Géza, «Habsburg–magyar kiegyezések», Történelemtanítás LII (2017/1-2), https://real.mtak.hu/208894/1/08_01_02_Zavodszky.pdf: Macar Temsilciler Meclisi yasayı 29 Mayıs 1867’de kabul etti · Kontler (2002), s. 240-241", yer_id:"Viyana", taraflar:["macaristan-habsburg","habsburg"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-015875 1867-05-29 «Ausgleich — Avusturya-Macaristan ikili monarşisinin kurulması» (kronoloji_macaristan.js) · GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-027883 1867-05-29 «Ausgleich (Uzlaşma): Macar Diyeti 1867:XII sayılı kanunu kabul etti, Avusturya-Macaristan ikili monarşisi kuruldu, Macaristan eşit ortak oldu» (devletler.js)" },
+  kaynak:"Die Welt der Habsburger / Der Erste Weltkrieg, 'Die Doppelmonarchie': \"Der Österreichisch-Ungarische Ausgleich 1867 verwandelte die Habsburgermonarchie in eine Verbindung zweier souveräner Staaten\"; her yarı kendi anayasası, hükûmeti ve halk temsiliyle · gün doğrulanmadı (kaynak yalnız 1867 diyor) · Gün: Závodszky Géza, «Habsburg–magyar kiegyezések», Történelemtanítás LII (2017/1-2), https://real.mtak.hu/208894/1/08_01_02_Zavodszky.pdf: Macar Temsilciler Meclisi yasayı 29 Mayıs 1867’de kabul etti · Kontler (2002), s. 240-241", yer_id:"Viyana", taraflar:["macaristan-habsburg","habsburg"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-015875 1867-05-29 «Ausgleich — Avusturya-Macaristan ikili monarşisinin kurulması» (kronoloji_macaristan.js) · GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-027883 1867-05-29 «Ausgleich (Uzlaşma): Macar Diyeti 1867:XII sayılı kanunu kabul etti, Avusturya-Macaristan ikili monarşisi kuruldu, Macaristan eşit ortak oldu» (devletler.js)" },
 
 { kimlik:"m-015894","toprak":false,  t:"1867-12-21", b:"Aralık Anayasası — temel haklar ve hukuk devleti", tur:"reform", onem:4, dunya:1, kapsam:"ic",  kapsam_genis:true,
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],
@@ -595,10 +595,10 @@ window.KRONOLOJI_HABSBURG = [
   d:"Gottfried Semper ve Carl von Hasenauer'in planlarıyla Ringstrasse üzerinde yeni Burgtheater'in inşasına başlandı. Salon akustiği yetersiz kaldığı için 1897'de yeniden yapıldı; tiyatro, Alman dilli sahnenin en itibarlı kurumu sayıldı.",
   kaynak:"Wien Geschichte Wiki, 'Burgtheater (Gebäude)': \"The first groundbreaking for the new Burgtheater occurred on December 16, 1874; the plans were by Gottfried Semper and Carl von Hasenauer, and the auditorium had to be rebuilt in 1897 due to poor acoustics\"" },
 
-{ kimlik:"m-016160","toprak":true,  t:"1878-07-13", b:"Berlin Kongresi — Bosna-Hersek'in işgal ve idare yetkisi", tur:"toprak-kazanc", onem:4, dunya:4, kapsam:"dis", yer_id:"Berlin",
+{ kimlik:"m-016160", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `bosna-hersek` slug CANLI ¦ Dikkat: GÜN DOĞRULANMADI","toprak":true,  t:"1878-07-13", b:"Berlin Kongresi — Bosna-Hersek'in işgal ve idare yetkisi", tur:"toprak-kazanc", onem:4, dunya:4, kapsam:"dis", yer_id:"Berlin",
   etiket:["diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
   d:"Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek üzere Bosna-Hersek'i işgal ve idare etme hakkını aldı. Toprak hukuken Osmanlı'da kaldı; bu ikili durum otuz yıl sürecek ve 1908 krizini doğuracaktı.",
-  kaynak:"Die Welt der Habsburger, 'Okkupation Bosniens 1878': Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek için Bosna-Hersek'i işgal ve idare hakkını aldı · TDV `bosna-hersek` slug CANLI · Dikkat: GÜN DOĞRULANMADI", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
+  kaynak:"Die Welt der Habsburger, 'Okkupation Bosniens 1878': Avusturya-Macaristan, Balkanlar'da Rus üstünlüğünü dengelemek için Bosna-Hersek'i işgal ve idare hakkını aldı · TDV `bosna-hersek` madde CANLI · gün doğrulanmadı", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
 
 
 { kimlik:"m-016392","toprak":false,  t:"1889-01-30", b:"Mayerling — Veliaht Rudolf'un ölümü", tur:"hanedan", onem:3, dunya:2, kapsam:"ic", yer_id:"",
@@ -611,20 +611,20 @@ window.KRONOLOJI_HABSBURG = [
   d:"İmparatoriçe Elisabeth Cenevre'de bir anarşist tarafından öldürüldü. \"Sisi\" figürü, monarşinin son döneminde imparatorluk imgesinin en güçlü ve en trajik parçası hâline geldi.",
   kaynak:"Wien Geschichte Wiki, 'Attentate': \"Empress Elisabeth was attacked in Geneva on September 10, 1898\"" },
 
-{ kimlik:"m-016589","toprak":false,  t:"1900-01-01", b:"Freud'un Rüyaların Yorumu'nu yayımlaması", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","kultur","sosyal","konu-bilim","konu-kultur","konu-sosyal"], yer_id:"Viyana",
+{ kimlik:"m-016589", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1900-01-01", b:"Freud'un Rüyaların Yorumu'nu yayımlaması", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","kultur","sosyal","konu-bilim","konu-kultur","konu-sosyal"], yer_id:"Viyana",
   d:"Paris'teki araştırma döneminden sonra Viyana'ya yerleşen Sigmund Freud, en önemli eseri sayılan Rüyaların Yorumu'nu yayımladı. Psikanaliz, imparatorluğun son yıllarındaki Viyana'nın dünyaya bıraktığı en kalıcı fikir oldu.",
-  kaynak:"Universität Wien, '650 plus' — Sigmund Freud sayfası: \"Die Traumdeutung (1900/01)\" Freud'un en önemli eserlerinden; Paris'teki araştırma döneminden sonra Viyana'ya hekim olarak yerleşti · Dikkat: GÜN DOĞRULANMADI" },
+  kaynak:"Universität Wien, '650 plus' — Sigmund Freud sayfası: \"Die Traumdeutung (1900/01)\" Freud'un en önemli eserlerinden; Paris'teki araştırma döneminden sonra Viyana'ya hekim olarak yerleşti · gün doğrulanmadı" },
 
 
-{ kimlik:"m-016946","toprak":false,  t:"1914-06-28", b:"Saraybosna suikastı — Veliaht Franz Ferdinand'ın öldürülmesi", tur:"olum", onem:5, dunya:4, kapsam:"dis", yer_id:"Saraybosna",
+{ kimlik:"m-016946", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1914-06-28", b:"Saraybosna suikastı — Veliaht Franz Ferdinand'ın öldürülmesi", tur:"olum", onem:5, dunya:4, kapsam:"dis", yer_id:"Saraybosna",
   etiket:["hanedan","kriz","suikast","konu-siyasi","konu-kisiler","konu-hanedan","konu-imar"],
   d:"Veliaht Franz Ferdinand ve eşi Saraybosna'da bir Sırp suikastçı tarafından öldürüldü. Suikast, otuz gün içinde Avrupa'yı savaşa sürükleyen krizi başlattı.",
-  kaynak:"TDV `avusturya`: \"1914 yılında Avusturya-Macaristan veliahdının Saraybosna'da bir Sırp suikastçı tarafından öldürülmesi\" · Der Erste Weltkrieg (ww1.habsburger.net), 'Die Kriegserklärung' · Dikkat: GÜN DOĞRULANMADI" },
+  kaynak:"TDV `avusturya`: \"1914 yılında Avusturya-Macaristan veliahdının Saraybosna'da bir Sırp suikastçı tarafından öldürülmesi\" · Der Erste Weltkrieg (ww1.habsburger.net), 'Die Kriegserklärung' · gün doğrulanmadı" },
 
-{ kimlik:"m-016950","toprak":false,  t:"1914-07-28", b:"Sırbistan'a savaş ilanı — I. Dünya Savaşı'nın başlaması", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Viyana",
+{ kimlik:"m-016950", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1914-07-28", b:"Sırbistan'a savaş ilanı — I. Dünya Savaşı'nın başlaması", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"Viyana",
   etiket:["savas-ilani","askeri","konu-askeri"],
   d:"İmparator Franz Joseph Sırbistan'a savaş ilanını imzaladı ve bu, I. Dünya Savaşı'nı başlattı. TDV, suikastın savaş ilanını kaçınılmaz kıldığını yazar; Avusturya tarihyazımında ise kararın kaçınılmaz olup olmadığı hâlâ tartışmalıdır — ww1 portalı bu tartışmayı \"o gün yönetenlerin akılsızlığı\" başlığı altında işler.",
-  kaynak:"Der Erste Weltkrieg (ww1.habsburger.net), 'Die Kriegserklärung' ve 'Die Torheit der damals Regierenden': Franz Joseph 1914'te Sırbistan'a savaş ilanını imzaladı, bu I. Dünya Savaşı'nı tetikledi · TDV `avusturya` · Dikkat: GÜN DOĞRULANMADI", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
+  kaynak:"Der Erste Weltkrieg (ww1.habsburger.net), 'Die Kriegserklärung' ve 'Die Torheit der damals Regierenden': Franz Joseph 1914'te Sırbistan'a savaş ilanını imzaladı, bu I. Dünya Savaşı'nı tetikledi · TDV `avusturya` · gün doğrulanmadı", ic_not_kaynak:"(mevcut künyenin tarihi korundu)" },
 
 { kimlik:"m-017172","toprak":false,  t:"1916-11-21", b:"Franz Joseph'in ölümü", tur:"hanedan", onem:4, dunya:3, kapsam:"ic", yer_id:"Viyana",
   etiket:["hanedan","konu-kisiler","konu-hanedan"],

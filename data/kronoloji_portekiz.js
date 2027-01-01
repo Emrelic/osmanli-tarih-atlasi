@@ -192,10 +192,10 @@ window.KRONOLOJI_PORTEKIZ = [
   kaynak:"TDV `portekiz`: \"Goa (1510), Malay/Malezya (1511), Hürmüz, Diû (1515) ve Seylan (1517) gibi önemli ticaret merkezleri ve dolayısıyla büyük gelir getiren baharat ticareti ele geçirildi.\"" },
 
 
-{ kimlik:"m-010520","toprak":false,  odak_yer:["Lizbon"], t:"1512-01-01", b:"Ordenações Manuelinas — birleşik hukuk kodu yürürlüğe girdi", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
+{ kimlik:"m-010520", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] bulunamadı — gün DOĞRULANMADI, TDV bu taneciği kapsamıyor, dayanak: standart akademik kaynak; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı","toprak":false,  odak_yer:["Lizbon"], t:"1512-01-01", b:"Ordenações Manuelinas — birleşik hukuk kodu yürürlüğe girdi", tur:"reform", onem:3, dunya:1, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["reform","konu-islahat","konu-hukuk"],
   d:"I. Manuel, Portekiz'in dağınık örfî hukukunu ve kraliyet fermanlarını beş kitap hâlinde tek bir kodda topladı (Ordenações Manuelinas). Kod, matbaanın yaygınlaşmasından yararlanarak krallığın her yerinde aynı hukukun uygulanmasını sağlayan ilk basılı Portekiz hukuk derlemesiydi.",
-  kaynak:"bulunamadı — gün DOĞRULANMADI, TDV bu taneciği kapsamıyor, dayanak: standart akademik kaynak; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
+  kaynak:"bulunamadı — gün doğrulanmadı, TDV bu taneciği kapsamıyor, dayanak: standart akademik kaynak; 19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı" },
 
 { kimlik:"m-010550","toprak":false,  t:"1514-01-01", b:"Belém Kulesi'nin inşaatı başladı", tur:"kultur", onem:3, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["kultur","konu-kultur","konu-imar"],

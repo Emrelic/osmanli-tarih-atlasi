@@ -245,11 +245,11 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"2 Cemâziyelevvel 809 (15 Ekim 1406) günü Kara Yûsuf, Aras nehri kıyısında Timurlu şehzadesi Ebû Bekir Mirza'yı mağlûp etti. Sürgünden dönüşünün ilk büyük zaferidir ve Karakoyunlu'nun Azerbaycan'a yeniden yerleşmesinin başlangıcı sayılır.", ic_not_d:"⚠️ Savaş bir nehir kıyısında geçtiği için `yer_id` boş bırakıldı; atlas verisinde nehir kaydı yoktur.",
   kaynak:"karakoyunlular" },
 
-{ kimlik:"m-009207","toprak":true,  t:"1408-04-13", b:"Serdrûd zaferi — Azerbaycan Karakoyunlu'nun oldu", tur:"savas",
+{ kimlik:"m-009207", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] daha önce künyede 1406-01-01 \"Kara Yûsuf, Celâyirlileri yenip Tebriz'i ele geçirdi\" yazılıydı, kaynaksız, yılı ve rakibi yanlıştı; D2'de düzeltilmişti; mükerrer olarak kaldırıldı","toprak":true,  t:"1408-04-13", b:"Serdrûd zaferi — Azerbaycan Karakoyunlu'nun oldu", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak","timur","konu-askeri"],
   yer_id:"Tebriz",
   d:"16 Zilkade 810 (13 Nisan 1408) günü Kara Yûsuf, Tebriz yakınlarındaki Serdrûd'da Timurlular'a karşı ikinci büyük zaferini kazandı ve Azerbaycan'ın hâkimiyetini kesin olarak eline aldı. Bu, Karakoyunlu'nun bir bölge beyliğinden Timurlu ardılı bir devlete dönüştüğü tarihtir.", ic_not_d:"⚠️ Savaş yeri Serdrûd'un atlas kaydı yoktur; `yer_id` en yakın kayıtlı merkez olan Tebriz'e verildi ve bu tercih burada AÇIKÇA yazılmıştır.",
-  kaynak:"TDV `karakoyunlular`: \"Tebriz yakınlarındaki Serdrûd’da yapılan ikinci savaşı da Yûsuf Bey kazandı (16 Zilkade 810 / 13 Nisan 1408). Serdrûd zaferi Kara Yûsuf’a Azerbaycan’ı kazandırdı.\" · daha önce künyede 1406-01-01 \"Kara Yûsuf, Celâyirlileri yenip Tebriz'i ele geçirdi\" yazılıydı, kaynaksız, yılı ve rakibi yanlıştı; D2'de düzeltilmişti; mükerrer olarak kaldırıldı", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı)" },
+  kaynak:"TDV `karakoyunlular`: \"Tebriz yakınlarındaki Serdrûd’da yapılan ikinci savaşı da Yûsuf Bey kazandı (16 Zilkade 810 / 13 Nisan 1408). Serdrûd zaferi Kara Yûsuf’a Azerbaycan’ı kazandırdı.\" · daha önce devlet kaydında 1406-01-01 \"Kara Yûsuf, Celâyirlileri yenip Tebriz'i ele geçirdi\" yazılıydı, kaynaksız, yılı ve rakibi yanlıştı", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı)" },
 
 { kimlik:"m-009216","toprak":true,  t:"1409-01-01", b:"Akkoyunlular yenildi, Artuklu hânedanı sona erdi", gun:"H. 813 / 1409", ic_not_gun:"H. 813 / 1409 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas",
   onem:5, dunya:2, kapsam:"dis", etiket:["askeri","savas","akkoyunlu","toprak","konu-askeri","konu-hanedan"],
@@ -257,11 +257,11 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"813 (1409) baharında Kara Yûsuf Akkoyunlu kuvvetlerini mağlûp etti ve aynı harekât sırasında Mardin'deki Artuklu hânedanına son verildi. Musul, Memlük idaresine bağlı el-Melikü's-Sâlih'e verildi. Doğu Anadolu'da üç asırlık bir hanedanın tasfiyesi, Türkmen devletlerinin bölgedeki kesin üstünlüğünü ilân eder.",
   kaynak:"karakoyunlular" },
 
-{ kimlik:"m-009241","toprak":true,  t:"1410-08-30", b:"Esed zaferi — Celâyirli Sultan Ahmed idam edildi", tur:"savas",
+{ kimlik:"m-009241", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `karakoyunlular`: \"Tebriz civarındaki Esed köyünde onu ağır bir yenilgiye uğrattı (28 Rebîülâhir 813 / 30 Ağustos 1410).\"; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı","toprak":true,  t:"1410-08-30", b:"Esed zaferi — Celâyirli Sultan Ahmed idam edildi", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","celayirli","konu-askeri","konu-kisiler"],
   yer_id:"Tebriz",
   d:"28 Rebîülâhir 813 (30 Ağustos 1410) günü Kara Yûsuf, Celâyirli Sultan Ahmed'i Esed mevkiinde yenilgiye uğrattı ve Ahmed idam edildi. Bu, Karakoyunlu'nun altmış yıl boyunca hem tâbi olduğu hem savaştığı Celâyirli Devleti'ni fiilen ortadan kaldıran çarpışmadır.", ic_not_d:"⚠️ Esed mevkiinin atlas kaydı yoktur; `yer_id` çarpışmanın Tebriz civarında geçmesi sebebiyle Tebriz'e verildi.",
-  kaynak:"TDV `karakoyunlular`: \"Tebriz civarındaki Esed köyünde onu ağır bir yenilgiye uğrattı (28 Rebîülâhir 813 / 30 Ağustos 1410).\"; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı) | daha önce künyede 1410-01-01 yazılıydı, kaynaksızdı" },
+  kaynak:"TDV `karakoyunlular`: \"Tebriz civarındaki Esed köyünde onu ağır bir yenilgiye uğrattı (28 Rebîülâhir 813 / 30 Ağustos 1410).\"", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı) | daha önce künyede 1410-01-01 yazılıydı, kaynaksızdı" },
 
 { kimlik:"m-009253","toprak":true,  t:"1411-04-25", b:"Pîr Budak sultan ilân edildi, Bağdat fethedildi", gun:"H. 814 / 1411", ic_not_gun:"H. 814 / 1411 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak","hukumdar","fetih","konu-askeri","konu-hanedan"],
@@ -299,11 +299,11 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"Ramazan 821 (Ekim 1418) ayında Kara Yûsuf, sultan ilân ettiği oğlu Pîr Budak'ın öldüğü haberini aldı. Hanedanın veraset düzeni böylece bozuldu ve Kara Yûsuf'un iki yıl sonraki ölümünde açılacak taht kavgasının zemini hazırlanmış oldu.",
   kaynak:"karakoyunlular" },
 
-{ kimlik:"m-009365","toprak":false,  odak_yer:["Tebriz"], t:"1420-11-13", b:"Kara Yûsuf Ucan'da öldü", tur:"hukumdar",
+{ kimlik:"m-009365", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `karakoyunlular`: \"Ancak Tebriz’in güneydoğusunda Ucan’a yakın bir yerde vefat etti (7 Zilkade 823 / 13 Kasım 1420).\"; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı","toprak":false,  odak_yer:["Tebriz"], t:"1420-11-13", b:"Kara Yûsuf Ucan'da öldü", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["olum","taht-degisikligi","hukumdar","konu-kisiler","konu-hanedan"],
   yer_id:"",
   d:"7 Zilkade 823 (13 Kasım 1420) günü Kara Yûsuf, Şâhruh'un yaklaşan ordusuna karşı sefere çıkmışken Ucan yakınlarında öldü. Sürgünden dönüp Azerbaycan, Irak ve Doğu Anadolu'yu tek elde toplayan hükümdarın ölümü, devleti en güçlü olduğu anda başsız bıraktı.", ic_not_d:"⚠️ Ucan'ın atlas verisinde yerleşim kaydı YOKTUR; hanedanın kurucusunun öldüğü yer olduğu için nokta yazılması gereken bir mevkidir.",
-  kaynak:"TDV `karakoyunlular`: \"Ancak Tebriz’in güneydoğusunda Ucan’a yakın bir yerde vefat etti (7 Zilkade 823 / 13 Kasım 1420).\"; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı) | daha önce künyede 1420-01-01 yazılıydı, kaynaksızdı" },
+  kaynak:"TDV `karakoyunlular`: \"Ancak Tebriz’in güneydoğusunda Ucan’a yakın bir yerde vefat etti (7 Zilkade 823 / 13 Kasım 1420).\"", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı) | daha önce künyede 1420-01-01 yazılıydı, kaynaksızdı" },
 
 // ───────────────────────── İSKENDER MİRZA (1420-1438)
 
@@ -375,11 +375,11 @@ window.KRONOLOJI_KARAKOYUNLU = [
 
 // ───────────────────────── CİHAN ŞAH · EN GENİŞ SINIRLAR (1438-1467)
 
-{ kimlik:"m-009549","toprak":false,  t:"1438-04-19", b:"Cihan Şah tahta çıktı, 'Muzafferüddin' unvanını aldı", tur:"hukumdar",
+{ kimlik:"m-009549", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `cihan-sah`: \"Cihan Şah durumdan faydalanarak 19 Nisan 1438’de “Muzafferüddin” lakabıyla Karakoyunlu tahtına geçti.\"; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı","toprak":false,  t:"1438-04-19", b:"Cihan Şah tahta çıktı, 'Muzafferüddin' unvanını aldı", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["taht-degisikligi","hukumdar","konu-hanedan"],
   yer_id:"Tebriz",
   d:"Kara Yûsuf'un dördüncü oğlu Cihan Şah, kardeşi İskender'in suikastle öldürülmesinin ardından 19 Nisan 1438'de tahta çıktı ve 'Muzafferüddin' unvanını aldı. Mardin'de doğduğu için babası ona önce 'Mardin Şah' adını düşünmüş, sonra Cihan Şah'ı tercih etmişti. Yirmi dokuz yıl sürecek saltanatı, Karakoyunlu'nun en geniş sınırlarına ulaştığı ve aynı zamanda en büyük kültür yatırımlarının yapıldığı dönemdir.",
-  kaynak:"TDV `cihan-sah`: \"Cihan Şah durumdan faydalanarak 19 Nisan 1438’de “Muzafferüddin” lakabıyla Karakoyunlu tahtına geçti.\"; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı) | daha önce künyede 1438-01-01 yazılıydı, kaynaksızdı" },
+  kaynak:"TDV `cihan-sah`: \"Cihan Şah durumdan faydalanarak 19 Nisan 1438’de “Muzafferüddin” lakabıyla Karakoyunlu tahtına geçti.\"", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı) | daha önce künyede 1438-01-01 yazılıydı, kaynaksızdı" },
 
 { kimlik:"m-009570","toprak":true,  t:"1440-01-01", b:"Cihan Şah Tiflis'i fethetti", gun:"H. 844 / 1440", ic_not_gun:"H. 844 / 1440 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak","fetih","kafkas","konu-askeri"],
@@ -399,11 +399,11 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"850 (1446) yılında Cihan Şah, kardeşi İspend'in ölümünün ardından altı ay süren bir kuşatmayla Bağdat'ı ele geçirdi. Irak'ın merkezinin alınmasıyla Karakoyunlu toprakları Azerbaycan, Arrân, Irak ve Doğu Anadolu'yu kapsayan bir bütün hâline geldi.",
   kaynak:"karakoyunlular · cihan-sah · cihan-sah (TDV: \"şehri zaptetti ve üç gün boyunca yağmalattı (9 Haziran 1446)\")" },
 
-{ kimlik:"m-009643","toprak":true,  t:"1447-03-12", b:"Şâhruh'un ölümü — Sultâniye ve Kazvin ilhak edildi", ic_not_ham3_gun:"Şâhruh'un ölümü 12 Mart 1447 (TDV `timurlular`) · eski t 1447-03-13 TDV ile 1 gün kayıktı, kaynağı yoktu · ilhak 851 H'dedir (851 H 19 Mart 1447'de başlar) — ilhakın günü TDV'de yok", gun:"Şâhruh'un ölümü 12 Mart 1447 (TDV)", tur:"fetih",
+{ kimlik:"m-009643", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `timurlular`: \"Şâhruh, 1446’da kendisine karşı ayaklanan torunu Sultan Muhammed üzerine gittiği sırada Rey yakınında öldü (12 Mart 1447).\"; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı","toprak":true,  t:"1447-03-12", b:"Şâhruh'un ölümü — Sultâniye ve Kazvin ilhak edildi", ic_not_ham3_gun:"Şâhruh'un ölümü 12 Mart 1447 (TDV `timurlular`) · eski t 1447-03-13 TDV ile 1 gün kayıktı, kaynağı yoktu · ilhak 851 H'dedir (851 H 19 Mart 1447'de başlar) — ilhakın günü TDV'de yok", gun:"Şâhruh'un ölümü 12 Mart 1447 (TDV)", tur:"fetih",
   onem:5, dunya:1, kapsam:"dis", etiket:["toprak","fetih","timur","siyaset","konu-askeri","konu-siyasi","konu-kisiler"],
   yer_id:"Sultâniye",
   d:"851 (1447) yılında Timurlu hükümdarı Şâhruh'un ölümü üzerine Cihan Şah, Timurlu vesâyetinden tamamen kurtularak Sultâniye ve Kazvin'i topraklarına kattı. Otuz yıldır Karakoyunlu'yu bağlayan Timurlu üstünlüğü böylece sona erdi; Cihan Şah bundan sonra İran'ın en güçlü hükümdarıdır.", ic_not_d:"⚠️ `dunya:1` değeri var olan kronoloji dosyalarından DEVRALINDI.",
-  kaynak:"karakoyunlular · cihan-sah · TDV `timurlular`: \"Şâhruh, 1446’da kendisine karşı ayaklanan torunu Sultan Muhammed üzerine gittiği sırada Rey yakınında öldü (12 Mart 1447).\"; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı", ic_not_kaynak:"daha önce künyede 1447-01-01 yazılıydı, kaynaksızdı" },
+  kaynak:"karakoyunlular · cihan-sah · TDV `timurlular`: \"Şâhruh, 1446’da kendisine karşı ayaklanan torunu Sultan Muhammed üzerine gittiği sırada Rey yakınında öldü (12 Mart 1447).\"", ic_not_kaynak:"daha önce künyede 1447-01-01 yazılıydı, kaynaksızdı" },
 
 { kimlik:"m-009676","toprak":true,  t:"1450-01-01", b:"Erzincan Karakoyunlu'ya geçti", gun:"H. 854 / 1450", ic_not_gun:"H. 854 / 1450 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular`, `cihan-sah` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak","fetih","akkoyunlu","konu-askeri"],

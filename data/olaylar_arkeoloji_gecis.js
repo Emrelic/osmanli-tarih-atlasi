@@ -14,14 +14,14 @@ window.OLAYLAR_ARKEOLOJI_GECIS = [
    "Liangzhu"
   ]
  },
- { kimlik:"m-000180", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000180", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye turkana-pastoral-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-2203-01-01",
   "k": "diger",
   "b": "Lothagam North: sahip dönemi sona erer — Turkana Pastoral Neolitiği ('pillar sites' geleneği)",
   "gun": "MÖ 2204 (dönem ucu)",
   "yer": "Lothagam North / Lothagam North Pillar Site (Turkana Gölü, Kenya)",
   "d": "Lothagam North: Turkana Pastoral Neolitiği ('pillar sites' geleneği) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "künye turkana-pastoral-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı",
+  "kaynak": "Atlasın devlet kaydı («turkana-pastoral-neolitik»); maddeye özel kaynak yazılmadı",
   "kaynak_turu": "yazili",
   "kesinlik": "yuzyil",
   "odak_yer": [
@@ -42,112 +42,112 @@ window.OLAYLAR_ARKEOLOJI_GECIS = [
    "Hemudu"
   ]
  },
- { kimlik:"m-000102", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000102", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye anau-ia-kultur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-3819-01-01",
   "k": "diger",
   "b": "Anau: sahip dönemi sona erer — Anau IA (Namazga öncesi/Meana evresi, Kopet Dağ)",
   "gun": "MÖ 3820 (dönem ucu)",
   "yer": "Anau / Anau IA ve Meana Ufku (Kopet Dağ, İlk Kalkolitik)",
   "d": "Anau: Anau IA (Namazga öncesi/Meana evresi, Kopet Dağ) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "künye anau-ia-kultur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı",
+  "kaynak": "Atlasın devlet kaydı («anau-ia-kultur»); maddeye özel kaynak yazılmadı",
   "kaynak_turu": "yazili",
   "kesinlik": "yuzyil",
   "odak_yer": [
    "Anau"
   ]
  },
- { kimlik:"m-000097", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000097", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye shaheinab-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-4199-01-01",
   "k": "diger",
   "b": "Esh-Shaheinab: sahip dönemi sona erer — Shaheinab Neolitiği (Orta Sudan)",
   "gun": "MÖ 4200 (dönem ucu)",
   "yer": "Esh-Shaheinab / Eş-Şeheynab (Shaheinab) Neolitiği",
   "d": "Esh-Shaheinab: Shaheinab Neolitiği (Orta Sudan) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "künye shaheinab-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı",
+  "kaynak": "Atlasın devlet kaydı («shaheinab-neolitik»); maddeye özel kaynak yazılmadı",
   "kaynak_turu": "yazili",
   "kesinlik": "yuzyil",
   "odak_yer": [
    "Esh-Shaheinab"
   ]
  },
- { kimlik:"m-000084", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000084", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye mehrgarh-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-4723-01-01",
   "k": "diger",
   "b": "Mehrgarh: sahip dönemi sona erer — Mehrgarh Neolitiği (Kaççi Ovası, Belucistan)",
   "gun": "MÖ 4724 (dönem ucu)",
   "yer": "Mehrgarh",
   "d": "Mehrgarh: Mehrgarh Neolitiği (Kaççi Ovası, Belucistan) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "künye mehrgarh-neolitik — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı",
+  "kaynak": "Atlasın devlet kaydı («mehrgarh-neolitik»); maddeye özel kaynak yazılmadı",
   "kaynak_turu": "yazili",
   "kesinlik": "yuzyil",
   "odak_yer": [
    "Mehrgarh"
   ]
  },
- { kimlik:"m-000073", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000073", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye kuahuqiao — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-5249-01-01",
   "k": "diger",
   "b": "Kuahuqiao: sahip dönemi sona erer — Kuahuqiao Kültürü",
   "gun": "MÖ 5250 (dönem ucu)",
   "yer": "Kuahuqiao / Kuahuqiao Kültürü",
   "d": "Kuahuqiao: Kuahuqiao Kültürü dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "künye kuahuqiao — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı",
+  "kaynak": "Atlasın devlet kaydı («kuahuqiao»); maddeye özel kaynak yazılmadı",
   "kaynak_turu": "yazili",
   "kesinlik": "yuzyil",
   "odak_yer": [
    "Kuahuqiao"
   ]
  },
- { kimlik:"m-000049", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000049", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye ppnb-guney-levant — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-6899-01-01",
   "k": "diger",
   "b": "Ba'ja: sahip dönemi sona erer — PPNB — Çanak Öncesi Neolitik B (Güney Levant)",
   "gun": "MÖ 6900 (dönem ucu)",
   "yer": "Ba'ja / Ba‘ja",
   "d": "Ba'ja: PPNB — Çanak Öncesi Neolitik B (Güney Levant) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "künye ppnb-guney-levant — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı",
+  "kaynak": "Atlasın devlet kaydı («ppnb-guney-levant»); maddeye özel kaynak yazılmadı",
   "kaynak_turu": "yazili",
   "kesinlik": "yuzyil",
   "odak_yer": [
    "Ba'ja"
   ]
  },
- { kimlik:"m-000020", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000020", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye aseramik-kuzey-levant-anadolu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-9319-01-01",
   "k": "diger",
   "b": "Hallan Çemi: sahip dönemi sona erer — Epipaleolitik–Çanak Öncesi Neolitik toplulukları (Kuzey Levant, Fırat, Güneydoğu Anadolu)",
   "gun": "MÖ 9320 (dönem ucu)",
   "yer": "Hallan Çemi",
   "d": "Hallan Çemi: Epipaleolitik–Çanak Öncesi Neolitik toplulukları (Kuzey Levant, Fırat, Güneydoğu Anadolu) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "künye aseramik-kuzey-levant-anadolu — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı",
+  "kaynak": "Atlasın devlet kaydı («aseramik-kuzey-levant-anadolu»); maddeye özel kaynak yazılmadı",
   "kaynak_turu": "yazili",
   "kesinlik": "yuzyil",
   "odak_yer": [
    "Hallan Çemi"
   ]
  },
- { kimlik:"m-000017", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000017", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye natufiyen — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-9549-01-01",
   "k": "diger",
   "b": "Ain Mallaha (Eynan): sahip dönemi sona erer — Natufiyen Kültürü (Levant)",
   "gun": "MÖ 9550 (dönem ucu)",
   "yer": "Ain Mallaha (Eynan)",
   "d": "Ain Mallaha (Eynan): Natufiyen Kültürü (Levant) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "künye natufiyen — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı",
+  "kaynak": "Atlasın devlet kaydı («natufiyen»); maddeye özel kaynak yazılmadı",
   "kaynak_turu": "yazili",
   "kesinlik": "yuzyil",
   "odak_yer": [
    "Ain Mallaha (Eynan)"
   ]
  },
- { kimlik:"m-001054", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-001054", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye ban-chiang-kultur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":false,  onem:1, dunya:1, bolge_onem:1, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "0001-01-01",
   "k": "diger",
   "b": "Ban Chiang: sahip dönemi sona erer — Ban Chiang Kültürü (Kuzeydoğu Tayland)",
   "gun": "MS 1 (dönem ucu)",
   "yer": "Ban Chiang",
   "d": "Ban Chiang: Ban Chiang Kültürü (Kuzeydoğu Tayland) dönemi sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.",
-  "kaynak": "künye ban-chiang-kultur — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js kaynak: alanı",
+  "kaynak": "Atlasın devlet kaydı («ban-chiang-kultur»); maddeye özel kaynak yazılmadı",
   "kaynak_turu": "yazili",
   "kesinlik": "yuzyil",
   "odak_yer": [

@@ -194,11 +194,11 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Zsigmond, kraliyete sadık soyluları ve müttefik hükümdarları bir araya getiren şövalye nişanını kurdu; Eflak Voyvodası II. Vlad de üyeleri arasındaydı ve oğlu III. Vlad'a (Kazıklı Voyvoda) 'Dracula' lakabını miras bırakacaktı. Nişan, Zsigmond'un Orta Avrupa'daki hanedanlar arası ittifak ağının bir aracıydı.",
   kaynak:"akademik: Engel (2001), s. 233", yer_id:"Aquincum-Óbuda-Pest" },
 
-{ kimlik:"m-009243","toprak":false,  t:"1410-09-20", devlet:"macaristan", b:"Zsigmond'un Kutsal Roma Kralı seçilmesi", tur:"hukumdar", onem:3, dunya:2, kapsam:"dis",
+{ kimlik:"m-009243", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] UMIT-1115 ALMANYA ÇİFT TEYİT (gün 1410-09-20): NDB «Sigismund» (deutsche-biographie.de/sfz56308.html, okundu): «Am 20.9.1410 einigten sich zwei Kurfürsten auf S. als neuen röm.dt. König» (rakip seçim 1 Ekim 1410 Jost); ADB «Sigmund (Kaiser)» (de.wikisource.org/wiki/ADB:Sigmund_(Kaiser), okundu): «erkoren am 20. September Pfalz, Trier und Friedrich S. zum Könige» (yeniden seçim 21 Temmuz 1411).","toprak":false,  t:"1410-09-20", devlet:"macaristan", b:"Zsigmond'un Kutsal Roma Kralı seçilmesi", tur:"hukumdar", onem:3, dunya:2, kapsam:"dis",
   etiket:["hukumdar","diplomasi","konu-diplomasi","konu-hanedan"],
   
   d:"Macar kralı aynı zamanda Kutsal Roma İmparatorluğu'nun başına seçildi; bu çifte taç Macaristan'ı bir süreliğine Orta Avrupa diplomasisinin merkezine taşıdı ama Zsigmond'un dikkatini de imparatorluk meseleleriyle böldü.",
-  kaynak:"akademik: Engel (2001), s. 221-222 · UMIT-1115 ALMANYA ÇİFT TEYİT (gün 1410-09-20): NDB «Sigismund» (deutsche-biographie.de/sfz56308.html, okundu): «Am 20.9.1410 einigten sich zwei Kurfürsten auf S. als neuen röm.dt. König» (rakip seçim 1 Ekim 1410 Jost); ADB «Sigmund (Kaiser)» (de.wikisource.org/wiki/ADB:Sigmund_(Kaiser), okundu): «erkoren am 20. September Pfalz, Trier und Friedrich S. zum Könige» (yeniden seçim 21 Temmuz 1411).", yer_id:"Frankfurt" },
+  kaynak:"akademik: Engel (2001), s. 221-222 · NDB «Sigismund» (deutsche-biographie.de/sfz56308.html, okundu): «Am 20.9.1410 einigten sich zwei Kurfürsten auf S. als neuen röm.dt. König» (rakip seçim 1 Ekim 1410 Jost); ADB «Sigmund (Kaiser)» (de.wikisource.org/wiki/ADB:Sigmund_(Kaiser), okundu): «erkoren am 20. September Pfalz, Trier und Friedrich S. zum Könige» (yeniden seçim 21 Temmuz 1411).", yer_id:"Frankfurt" },
 
 { kimlik:"m-009286","toprak":false,  t:"1414-11-05", devlet:"macaristan", b:"Konstanz Konsili'nin açılması — Zsigmond'un Büyük Skizma'ya son verme girişimi", tur:"diplomasi", onem:3, dunya:3, kapsam:"dis",
   etiket:["din","diplomasi","konu-diplomasi","konu-din"],
@@ -401,11 +401,11 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Osmanlı ordusunun kırk gün süren kuşatmasına karşı Eğri'nin küçük garnizonu, kadınların da katıldığı bir savunmayla kaleyi düşürtmedi; başarısız kuşatma Macar millî hafızasında sembolik bir direniş zaferi olarak yer etti ve daha sonra Gárdonyi Géza'nın ünlü romanına konu oldu.",
   kaynak:"TDV `egri`: 1552 kuşatmasının Osmanlı ordusunun geri çekilmesiyle sonuçlandığı anlatılır" },
 
-{ kimlik:"m-011464","toprak":false,  t:"1566-09-07", devlet:"macaristan-habsburg", gun:"Kanunî 6-7 Eylül 1566 gecesi öldü (TDV); kalenin düşüşünün günü TDV'de yok", b:"Sigetvár Kuşatması ve Kanuni'nin ölümü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-011464", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `suleyman-i` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"20-21 Safer 974 (6-7 Eylül 1566) gecesi hayata gözlerini yumdu\"","toprak":false,  t:"1566-09-07", devlet:"macaristan-habsburg", gun:"Kanunî 6-7 Eylül 1566 gecesi öldü (TDV); kalenin düşüşünün günü TDV'de yok", b:"Sigetvár Kuşatması ve Kanuni'nin ölümü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","kusatma","olum","konu-askeri","konu-kisiler","konu-hukuk"],
   
   d:"Zrínyi Miklós komutasındaki küçük garnizon, bir ayı aşan kuşatmaya direndikten sonra son bir çıkışla neredeyse tamamen yok oldu; kale düşmeden hemen önce Kanuni Sultan Süleyman ordugâhında yaşlılıktan öldü, ölümü savaş bitene dek gizli tutuldu. Zrínyi'nin direnişi Macar-Hırvat millî hafızasında Eğri'ninkine benzer bir kahramanlık efsanesine dönüştü.",
-  kaynak:"TDV `suleyman-i` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"20-21 Safer 974 (6-7 Eylül 1566) gecesi hayata gözlerini yumdu\" · TDV `sigetvar`: kuşatmanın 5 Ağustos 1566'da başladığını ve 5 Eylül'de açılan lağımı anlatır, düşüş günü vermez · Düzeltme: önceki gün 1566-09-08 TDV sigetvar'a dayandırılmıştı ama o maddede 8 Eylül YOK", ic_not_kaynak:"çekirdek olaylar.js 1566-09-07 ile hizalandı", yer_id:"Zigetvar" },
+  kaynak:"TDV `suleyman-i` (sayfa okundu): \"20-21 Safer 974 (6-7 Eylül 1566) gecesi hayata gözlerini yumdu\" · TDV `sigetvar`: kuşatmanın 5 Ağustos 1566'da başladığını ve 5 Eylül'de açılan lağımı anlatır, düşüş günü vermez · Düzeltme: önceki gün 1566-09-08 TDV sigetvar'a dayandırılmıştı ama o maddede 8 Eylül YOK", ic_not_kaynak:"çekirdek olaylar.js 1566-09-07 ile hizalandı", yer_id:"Zigetvar" },
 
 { kimlik:"m-011539","toprak":false,  t:"1571-08-16", devlet:"erdel", b:"Torda Edikti — Erdel'de din özgürlüğünün yasalaşması", tur:"kanun", onem:4, dunya:1, kapsam:"ic",
   etiket:["din","kanun","konu-din","konu-hukuk"],
@@ -495,17 +495,17 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Wesselényi Tertibi sonrası Habsburg baskısından kaçan Protestan soylu ve askerlerden oluşan Kuruc hareketi, genç Thököly İmre'nin liderliğinde birleşti; Thököly, Osmanlı desteğiyle Kuzey-Doğu Macaristan'ın büyük kısmını ele geçirecekti.",
   kaynak:"TDV `tokoli-imre`: Thököly'nin Kuruc hareketinin lideri olarak Osmanlı desteğiyle Kuzey Macaristan'da hâkimiyet kurduğu anlatılır", kapsam_genis:true },
 
-{ kimlik:"m-012820","toprak":true,  t:"1682-09-16", devlet:"orta-macar-kralligi", gun:"16 Eylül 1682 (Fülek önünde beylik alâmetlerinin verilişi)", b:"Thököly İmre'nin Fülek'te Osmanlı vasalı Orta Macar kralı olarak tanınması", tur:"kurulus", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-012820", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `tokoli-imre` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"Budin Beylerbeyi İbrâhim Paşa 16 Eylül'de Fülek Kalesi önünde İmre Tököli'ye prenslik alâmetlerini verdi; IV. Mehmed'den de berat alınmıştı\"","toprak":true,  t:"1682-09-16", devlet:"orta-macar-kralligi", gun:"16 Eylül 1682 (Fülek önünde beylik alâmetlerinin verilişi)", b:"Thököly İmre'nin Fülek'te Osmanlı vasalı Orta Macar kralı olarak tanınması", tur:"kurulus", onem:4, dunya:2, kapsam:"dis",
   etiket:["vassal","kurulus","hukumdar","konu-siyasi","konu-hanedan"],
   yer_id:"Kassa (Košice)",
   d:"Budin Beylerbeyi İbrahim Paşa, Fülek önünde Thököly'ye beylik alâmetlerini verdi; IV. Mehmed'in beratı da alınmıştı. Böylece Osmanlı, Kassa merkezli Kuzey-Doğu Macaristan'da haraçgüzar bir 'Orta Macar' krallığı tanımış oldu; Kassa, Eperjes ve Tokaj bu kısa ömürlü vasal yapının merkezleriydi. Yapı 1683 Viyana bozgunundan sonra hızla çözüldü.",
-  kaynak:"TDV `tokoli-imre` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"Budin Beylerbeyi İbrâhim Paşa 16 Eylül'de Fülek Kalesi önünde İmre Tököli'ye prenslik alâmetlerini verdi; IV. Mehmed'den de berat alınmıştı\" · aynı madde: \"1682 Nisanından itibaren Eğri beylerbeyinin Tököli'den Orta Macaristan'ın seçilmiş kralı diye bahsetmesi\" · akademik: Kontler (2002), s. 165-166 · Düzeltme: önceki gün 1682-08-01 idi; kaynakta o gün bulunamadı" },
+  kaynak:"TDV `tokoli-imre` (sayfa okundu): \"Budin Beylerbeyi İbrâhim Paşa 16 Eylül'de Fülek Kalesi önünde İmre Tököli'ye prenslik alâmetlerini verdi; IV. Mehmed'den de berat alınmıştı\" · aynı madde: \"1682 Nisanından itibaren Eğri beylerbeyinin Tököli'den Orta Macaristan'ın seçilmiş kralı diye bahsetmesi\" · akademik: Kontler (2002), s. 165-166 · Düzeltme: önceki gün 1682-08-01 idi; kaynakta o gün bulunamadı" },
 
-{ kimlik:"m-012868","toprak":true,  t:"1685-10-15", devlet:"orta-macar-kralligi", gun:"15 Ekim 1685 (Varad'da tutuklanma)", b:"Thököly'nin Varad'da tutuklanması ve Orta Macar Krallığı'nın çöküşü", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-012868", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `tokoli-imre` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"15 Ekim 1685'te Serdar Melek İbrâhim Paşa'nın emriyle Varad Beylerbeyi Ahmed Paşa kendisine yardım için gelen İmre Tököli'yi yakalattı\"","toprak":true,  t:"1685-10-15", devlet:"orta-macar-kralligi", gun:"15 Ekim 1685 (Varad'da tutuklanma)", b:"Thököly'nin Varad'da tutuklanması ve Orta Macar Krallığı'nın çöküşü", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"ic",
   etiket:["askeri","toprak-kayip","konu-askeri"],
   yer_id:"Kassa (Košice)",
   d:"Serdar Melek İbrahim Paşa'nın emriyle Varad Beylerbeyi Ahmed Paşa, yardıma gelen Thököly'yi yakalattı. Habsburg karşı taarruzu aynı sonbaharda Kassa'yı da aldı; Thököly 2 Ocak 1686'da Belgrad'da serbest bırakıldığında Orta Macar Krallığı ortadan kalkmıştı. Kuruc geleneği sonraki kuşakta II. Rákóczi Ferenc'e miras kaldı.",
-  kaynak:"TDV `tokoli-imre` (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"15 Ekim 1685'te Serdar Melek İbrâhim Paşa'nın emriyle Varad Beylerbeyi Ahmed Paşa kendisine yardım için gelen İmre Tököli'yi yakalattı\" · \"2 Ocak 1686'da Belgrad'da serbest bırakıldığında Orta Macar Krallığı artık ortadan kalkmıştı\" · akademik: Kontler (2002), s. 166 · Düzeltme: başlık 15 Ekim'i Kassa'nın kaybına bağlıyordu; TDV o günü tutuklanmaya veriyor, Kassa'nın teslim günü bulunamadı" },
+  kaynak:"TDV `tokoli-imre` (sayfa okundu): \"15 Ekim 1685'te Serdar Melek İbrâhim Paşa'nın emriyle Varad Beylerbeyi Ahmed Paşa kendisine yardım için gelen İmre Tököli'yi yakalattı\" · \"2 Ocak 1686'da Belgrad'da serbest bırakıldığında Orta Macar Krallığı artık ortadan kalkmıştı\" · akademik: Kontler (2002), s. 166 · Düzeltme: başlık 15 Ekim'i Kassa'nın kaybına bağlıyordu; TDV o günü tutuklanmaya veriyor, Kassa'nın teslim günü bulunamadı" },
 
 
 { kimlik:"m-012898","toprak":false,  t:"1687-08-12", devlet:"macaristan-habsburg", b:"İkinci Mohaç (Harsány) zaferi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
@@ -537,11 +537,11 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Sürgündeki Rákóczi, Lehistan'dan Macaristan'a geçerek 'Recrudescunt' manifestosuyla Habsburg'a karşı silahlı direnişi ilan etti; ağır vergilere ve dinî baskıya öfkeli hajdú ve köylü kitleleri kısa sürede onun Kuruc ordusuna katıldı. Sekiz yıl sürecek bağımsızlık savaşı böyle başladı.",
   kaynak:"akademik: Kontler (2002), s. 170-171 — TDV `tokoli-imre` maddesinde Kuruc geleneğinin Thököly'den Rákóczi'ye devri anılır", yer_kon:[49.4467,24.95] },
 
-{ kimlik:"m-013115","toprak":false,  t:"1704-07-06", devlet:"erdel", b:"Rákóczi'nin Erdel Prensi seçilmesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
+{ kimlik:"m-013115", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün: Köpeczi 2007 (m-038872 kaydı): «1704. július 6-án»","toprak":false,  t:"1704-07-06", devlet:"erdel", b:"Rákóczi'nin Erdel Prensi seçilmesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-hanedan"],
   yer_id:"Erdel Belgradı (Gyulafehérvár)",
   d:"Erdel Meclisi, Habsburg'a karşı savaşı sürdüren Rákóczi'yi prens seçti; bu, hem savaşın meşruiyetini pekiştirdi hem de Erdel'i doğrudan bağımsızlık mücadelesinin bir parçası hâline getirdi.",
-  kaynak:"akademik: Kontler (2002), s. 171 · gün: Köpeczi 2007 (m-038872 kaydı): «1704. július 6-án»",ic_not_liste3112:"t 1704-07-08 → 1704-07-06. m-038872 aynı olayın ikizidir; ikiz işi ayrı." },
+  kaynak:"akademik: Kontler (2002), s. 171 · gün: Köpeczi 2007: «1704. július 6-án»",ic_not_liste3112:"t 1704-07-08 → 1704-07-06. m-038872 aynı olayın ikizidir; ikiz işi ayrı." },
 
 { kimlik:"m-013137","toprak":false,  t:"1707-06-13", devlet:"macaristan-habsburg", b:"Ónod Diyeti — Habsburg hanedanının tahttan indirildiğinin ilanı", tur:"kanun", onem:4, dunya:2, kapsam:"ic",
   etiket:["kanun","isyan","darbe-siyasi","konu-isyan","konu-darbe","konu-hanedan","konu-hukuk"],
@@ -555,11 +555,11 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Rákóczi'nin ordusu Habsburg kuvvetleri karşısında ağır bir yenilgiye uğradı; bozgun, savaşın askerî dengesini kesin biçimde Habsburg lehine çevirdi ve izleyen üç yılda Kuruc direnişi giderek geriledi.",
   kaynak:"akademik: Kontler (2002), s. 172", yer_id:"Trencsén (Trenčín)" },
 
-{ kimlik:"m-013187","toprak":false,  t:"1711-04-29", devlet:"macaristan-habsburg", gun:"29 Nisan 1711 (Nagykároly'da imza); Majtény ovasında silah bırakma 1 Mayıs; onay 26 Mayıs 1711, Viyana", b:"Szatmár Barışı", tur:"antlasma", onem:5, dunya:2, kapsam:"ic",
+{ kimlik:"m-013187", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Magyar Nemzeti Levéltár, 'A szatmári béke' (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" ¦ Düzeltme: önceki gün 30 Nisan idi (Kontler'e dayandırılmış, sayfa okunmadı); kronoloji_habsburg.js aynı olayı 29 Kasım'da tutuyordu — ikisi de ulusal arşivin gününe hizalandı","toprak":false,  t:"1711-04-29", devlet:"macaristan-habsburg", gun:"29 Nisan 1711 (Nagykároly'da imza); Majtény ovasında silah bırakma 1 Mayıs; onay 26 Mayıs 1711, Viyana", b:"Szatmár Barışı", tur:"antlasma", onem:5, dunya:2, kapsam:"ic",
   etiket:["antlasma","isyan","konu-diplomasi","konu-isyan"],
   
   d:"Rákóczi'nin yokluğunda general Károlyi Sándor'un imzaladığı barış, Kuruc askerlerine genel af ve Macar anayasal ayrıcalıklarının (soylu vergi muafiyeti, Diyet'in yasama hakkı) tanınmasını sağladı; buna karşılık Habsburg hanedanının kalıtsal egemenliği kesinleşti. Barış, Habsburg-Macar ilişkilerini bir asır boyunca nispeten istikrarlı bir uzlaşmaya oturttu.",
-  kaynak:"Magyar Nemzeti Levéltár, 'A szatmári béke' (sayfa okundu, KRONO-ORTA-AVRUPA-0929): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" · \"a ratifikálásra pedig május 26-án Bécsben került sor\" · akademik: Kontler (2002), s. 172-173 · Düzeltme: önceki gün 30 Nisan idi (Kontler'e dayandırılmış, sayfa okunmadı); kronoloji_habsburg.js aynı olayı 29 Kasım'da tutuyordu — ikisi de ulusal arşivin gününe hizalandı", yer_id:"Szatmár (Satu Mare)" },
+  kaynak:"Magyar Nemzeti Levéltár, 'A szatmári béke' (sayfa okundu): \"1711. április 29-én Nagykárolyban írta alá Károlyi Sándor és Pálffy János\" · \"a ratifikálásra pedig május 26-án Bécsben került sor\" · akademik: Kontler (2002), s. 172-173 · ikisi de ulusal arşivin gününe hizalandı", yer_id:"Szatmár (Satu Mare)" },
 
 { kimlik:"m-013184","toprak":false,  t:"1711-02-21", devlet:"macaristan-habsburg", b:"Rákóczi'nin sürgüne gitmesi", tur:"son", onem:4, dunya:1, kapsam:"ic",
   etiket:["hukumdar","son","konu-siyasi","konu-hanedan","konu-demografi"],
@@ -866,10 +866,10 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Savaş yorgunluğu ve cephe çöküşü içinde Budapeşte sokaklarına dökülen kalabalık, askerlerin şapkalarına aster çiçeği takmasıyla simgelenen barışçıl bir devrimle liberal-pasifist Károlyi Mihály'yi iktidara getirdi; bu, Avusturya-Macaristan'ın dağılma sürecinde Macaristan'ın kendi ayrı yolunu çizmeye başladığı andı.",
   kaynak:"akademik: Kontler (2002), s. 271-272" },
 
-{ kimlik:"m-017395","toprak":true,  t:"1918-11-16", devletler:["macaristan-habsburg", "macaristan-halk-cumhuriyeti"], b:"Macaristan Halk Cumhuriyeti'nin ilanı — bin yıllık krallık geleneğinin fiilen kesintiye uğraması", tur:"son", onem:5, dunya:4, kapsam:"ic",
+{ kimlik:"m-017395", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] akademik: Kontler (2002), s. 272-273 — dünya değeri Habsburg dosyasının 1918-11-11 (imparatorluğun tam sonu, dunya:5) maddesinden BİLEREK farklı: bu, Macaristan'ın KENDİ cumhuriyet ilanı, beş gün sonra ve ayrı bir olay","toprak":true,  t:"1918-11-16", devletler:["macaristan-habsburg", "macaristan-halk-cumhuriyeti"], b:"Macaristan Halk Cumhuriyeti'nin ilanı — bin yıllık krallık geleneğinin fiilen kesintiye uğraması", tur:"son", onem:5, dunya:4, kapsam:"ic",
   etiket:["son","kurulus","konu-siyasi"],
   yer_id:"Peşte",
   d:"Károlyi hükümeti, Avusturya-Macaristan'ın resmen dağılmasının ardından bağımsız Macaristan Halk Cumhuriyeti'ni ilan etti; bin yıllık Macar krallık geleneği (kısa aralıklarla, 1920'de kralsız bir 'krallığa' dönüşerek) fiilen sona erdi.", ic_not_d:"Bu dosyanın kapsadığı 1281-1918 arası anlatı burada kapanır — devamı `macaristan-naiplik` (bkz. `data/devletler.js`) ve olası bir sonraki kronoloji turudur.",
-  kaynak:"akademik: Kontler (2002), s. 272-273 — dünya değeri Habsburg dosyasının 1918-11-11 (imparatorluğun tam sonu, dunya:5) maddesinden BİLEREK farklı: bu, Macaristan'ın KENDİ cumhuriyet ilanı, beş gün sonra ve ayrı bir olay", taraflar:["macaristan-habsburg", "macaristan-halk-cumhuriyeti"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-029040 1918-11-16 «I. Dünya Savaşı sonrası cumhuriyet ilan edildi» (devletler.js) · gün DHM LeMO 1918 ile de teyitli", ic_not_b:"GEZI-HABSBURG-KALAN2-3112: 637 = 1918-1281, atlasın başlangıç yılından türemişti" },
+  kaynak:"akademik: Kontler (2002), s. 272-273 — dünya değeri Habsburg dosyasının 1918-11-11 maddesinden BİLEREK farklı: bu, Macaristan'ın KENDİ cumhuriyet ilanı, beş gün sonra ve ayrı bir olay", taraflar:["macaristan-habsburg", "macaristan-halk-cumhuriyeti"], ic_not_birlesim:"GEZI-KAFKAS-3112 (31.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-029040 1918-11-16 «I. Dünya Savaşı sonrası cumhuriyet ilan edildi» (devletler.js) · gün DHM LeMO 1918 ile de teyitli", ic_not_b:"GEZI-HABSBURG-KALAN2-3112: 637 = 1918-1281, atlasın başlangıç yılından türemişti" },
 
 ];

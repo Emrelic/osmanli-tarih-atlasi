@@ -64,10 +64,10 @@ window.KRONOLOJI_NAKSA_DUKALIGI = [
   d:"1419 düzenlemesi 1426, 1446, 1451 ve 1454'te tekrar tekrar yenilendi. Her yeni padişahla antlaşmanın tazelenmesi gerekiyordu ve bu, dukalığın hayatta kalma yönteminin adıydı. Nakşa savaşarak değil, düzenli ödeyerek yaşadı.",
   kaynak:"TDV 'naksa' md.: 1426, 1446, 1451, 1454: Treaties repeated this arrangement · gün bilinmiyor" },
 
-{ kimlik:"m-009732","toprak":false,  t:"1453-05-29", b:"İstanbul'un fethi — dukalığın hâmisiz kalması", tur:"siyaset", onem:4, dunya:5, kapsam:"dis", yer_id:"İstanbul",
+{ kimlik:"m-009732", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:5` — venedik ve italya dosyalarıyla BİREBİR hizalandı","toprak":false,  t:"1453-05-29", b:"İstanbul'un fethi — dukalığın hâmisiz kalması", tur:"siyaset", onem:4, dunya:5, kapsam:"dis", yer_id:"İstanbul",
   etiket:["siyaset","kriz","konu-siyasi"],
   d:"Bizans'ın ortadan kalkması, Ege'deki küçük Latin devletlerinin arkasındaki son siyasî dengeyi kaldırdı. Nakşa dukası haracı artırarak varlığını sürdürmeyi seçti. Kikladlar'daki Latin beylikleri bundan sonra tek tek tasfiye edilecektir.",
-  kaynak:"Setton, The Papacy and the Levant, c. II · `dunya:5` — venedik ve italya dosyalarıyla BİREBİR hizalandı" },
+  kaynak:"Setton, The Papacy and the Levant, c. II · venedik ve italya dosyalarıyla BİREBİR hizalandı" },
 
 { kimlik:"m-009949","toprak":true,  t:"1470-07-12", b:"Eğriboz'un (Negroponte) fethi — Ege'de Latin dengesinin çöküşü", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Eğriboz",
   etiket:["askeri","toprak-kayip","konu-askeri"],
