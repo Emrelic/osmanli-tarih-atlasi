@@ -1,0 +1,14 @@
+afar-issa-fransiz-bolgesi	1967-07-03#1	2027-01-01
+afar-issa-fransiz-bolgesi	1976-02-04#1	2027-01-01
+afar-issa-fransiz-bolgesi	1977-06-27#1	2027-01-01
+agadez-sultanligi	1916-12-17#1	2027-01-01
+agadez-sultanligi	1917-03-03#1	2027-01-01
+agadez-sultanligi	1917-05-06#1	2027-01-01
+agadez-sultanligi	1920-05-13#1	2027-01-01
+alman-guneybati-afrikasi	1915-07-09#1	2027-01-01
+alman-kamerun	1915-06-10#1	2027-01-01
+angola-gecis-hukumeti	1975-01-31#1	2027-01-01
+angola-gecis-hukumeti	1975-06-21#1	2027-01-01
+angola-gecis-hukumeti	1975-07-09#1	2027-01-01
+angola-gecis-hukumeti	1975-08-09#1	2027-01-01
+angola-gecis-hukumeti	1975-10-14#1	2027-01-01
