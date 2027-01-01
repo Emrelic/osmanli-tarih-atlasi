@@ -21,3 +21,23 @@ D-4	KRONOLOJI_COK_1923_1945:1925-08-14:0	1925-08-14	kesin	Madde Svalbard'ın Nor
 D-4	KRONOLOJI_COK_1923_1945:1926-06-05:0	1926-06-05	kamera	Ankara Antlaşması/Musul maddesi; kamera Türkiye'de kalıyor, Musul karede yok.
 D-4	KRONOLOJI_COK_1923_1945:1929-06-03:0	1929-06-03	kamera	Lima Antlaşması maddesi; kamera Peru'nun ortasına gidiyor, Tacna-Arika karede yok.
 D-4	KRONOLOJI_COK_1923_1945:1931-07-10:0	1931-07-10	kamera	Doğu Grönland maddesi; kamera İskandinavya'da, Grönland karede yok.
+D-4	KRONOLOJI_COK_1923_1945:1924-09-08:0	1924-09-08	tabanda-duzelmis	Madde Tâif'in 1924-09-08'de Suudilere geçtiğini söylüyor; koşu 1228 haritasında Tâif 1925-11'de bile Hicaz Krallığı boyasında. e38307f665 verisinde suud 1924-09-08'den.
+D-5	KRONOLOJI_COK_1923_1945:1933-04-05:0	1933-04-05	kamera	Doğu Grönland kararı maddesi; kamera Danimarka'da, Grönland karede yok.
+D-5	KRONOLOJI_COK_1923_1945:1934-05-20:0	1934-05-20	kamera	Tâif Antlaşması maddesi Necran ve Cîzân'ı anlatıyor; kamera Tâif'e gidiyor, ikisi karede yok.
+D-5	KRONOLOJI_COK_1923_1945:1934-05-24:0	1934-05-24	kamera	Rio Protokolü maddesi Leticia'yı anlatıyor; kamera Rio de Janeiro'ya gidiyor, Leticia karede yok.
+D-5	KRONOLOJI_COK_1923_1945:1938-07-21:0	1938-07-21	kamera	Chaco Barış Antlaşması maddesi; kamera Buenos Aires'e gidiyor, Chaco karede yok.
+D-5	KRONOLOJI_COK_1923_1945:1938-10-10:0	1938-10-10	kamera	Chaco hakem kararı maddesi; kamera Buenos Aires'e gidiyor, Chaco Boreal karede yok.
+D-5	KRONOLOJI_COK_1923_1945:1939-01-01:3	1939-01-01	kuşku	Madde 1939-01-01'de Macaristan'ın Karpat-Ukrayna'yı ilhak ettiğini söylüyor; o günde bölgenin doğusu hâlâ Çekoslovakya boyasında (madde yalnız yıl; ilhak Mart 1939, gün maddede eksik).
+D-5	KRONOLOJI_COK_1923_1945:1939-01-14:0	1939-01-14	kamera	Kraliçe Maud Toprağı maddesi; kamera Norveç'te, Antarktika karede yok.
+D-6	KRONOLOJI_COK_1923_1945:1939-10-10:0	1939-10-10	kamera	Vilnius'un Litvanya'ya bırakılması maddesi; kamera Rusya içine gidiyor, Vilnius karede yok.
+D-6	KRONOLOJI_COK_1923_1945:1940-04-10:0	1940-04-10	kuşku	Faroe'nin İngiliz korumasına girdiği ve asker çıkarıldığı maddede haritada İngiliz işgal/denetim gösterimi yok (veri: yalnız danimarka).
+D-6	KRONOLOJI_COK_1923_1945:1940-05-10:2	1940-05-10	kuşku	İngiltere'nin İzlanda'yı işgali maddesinde İzlanda'da işgal taraması yok (veri: Reykjavík kaydında işgal dönemi yok).
+D-6	KRONOLOJI_COK_1923_1945:1940-06-17:0	1940-06-17	kuşku	Kızıl Ordu'nun Estonya'yı işgali (1940-06-17) maddesinde haritada işgal gösterilmiyor (veri: estonya 1940-08-06'ya kadar, işgal kaydı yok).
+D-6	KRONOLOJI_COK_1923_1945:1940-06-17:1	1940-06-17	kuşku	Kızıl Ordu'nun Letonya'yı işgali maddesinde haritada işgal gösterilmiyor (veri: letonya 1940-08-05'e kadar, işgal kaydı yok).
+D-6	KRONOLOJI_COK_1923_1945:1940-08-19:0	1940-08-19	kesin	Madde İtalya'nın İngiliz Somalisi'ni 1940-08-19'da ele geçirdiğini söylüyor; 08-25'te Berbera İngiltere boyasında, işgal taraması yok (veri: Berbera'da 1940 için işgal kaydı yok).
+D-6	KRONOLOJI_COK_1923_1945:1941-05-09:0	1941-05-09	kamera	Tokyo Barış Sözleşmesi (Laos ve Kamboçya toprakları Tayland'a) maddesi; kamera Japonya'ya gidiyor, anlatılan yer karede yok.
+D-7	KRONOLOJI_COK_1923_1945:1942-01-29:0	1942-01-29	kamera	Rio Protokolü (Ekvador-Peru Amazon toprakları) maddesi; kamera Rio de Janeiro'ya gidiyor, anlatılan toprak karede yok.
+D-7	KRONOLOJI_COK_1923_1945:1943-08-20:1	1943-08-20	kesin	Madde Japonya'nın dört Malay ve iki Şan eyaletini Tayland'a devrettiğini söylüyor; Kedah'ta devir yok (veri: Japon işgali 1941-1945, Tayland dönemi yok). Kamera da Bangkok'ta kalıyor, Malay eyaletleri karede yok.
+D-7	KRONOLOJI_COK_1923_1945:1944-05-08:0	1944-05-08	kamera	Beneš-Sovyet anlaşması (Çekoslovak toprakları) maddesi; kamera Moskova'ya gidiyor.
+D-7	KRONOLOJI_COK_1923_1945:1944-09-12:0	1944-09-12	kamera	Moskova mütarekesi (Besarabya, K. Bukovina) maddesi; kamera Moskova'da, anlatılan yer karede yok.
+D-7	KRONOLOJI_COK_1923_1945:1944-09-19:1	1944-09-19	kamera	Moskova mütarekesi (Petsamo, Porkkala) maddesi; kamera Moskova'da, anlatılan yer karede yok.
