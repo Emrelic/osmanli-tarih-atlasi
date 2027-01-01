@@ -4701,3 +4701,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-502 (01.01.2027, HAVVA, harita gezisi): m-029243 (Krk ve Cres, 1920): maddede anlatılan işgalin veride karşılığı yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-503 (01.01.2027, HAVVA, harita gezisi): m-029320 (Fiume, 1922): İtalyan birliklerinin 17 Mart'ta girişinin veride işgal karşılığı yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-504 (01.01.2027, HAVVA, harita gezisi): m-029296 (Fiume): günü yalnız Vikipedi'den alınmış. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-505 (01.01.2027, HAVVA, harita gezisi): m-029712 (Ljubljana ili, 1943): madde OZAK'a geçişi 8 Eylül'e koyuyor, OZAK'ın kuruluşu ise m-029716'da 10 Eylül. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-506 (01.01.2027, HAVVA, harita gezisi): m-029783 (Trieste, 30 Nisan 1945): ayaklanma maddesi yalnız Vikipedi'ye dayanıyor. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-507 (01.01.2027, HAVVA, harita gezisi): m-029753 (Sırbistan, 1944): 4 Ekim günü Vikipedi'den alınmış; m-029754 ve harita 6 Ekim veriyor. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-508 (01.01.2027, HAVVA, harita gezisi): m-029665 (Arnavutluk, 1941): Vasil Laçi'nin suikast girişimi 18 değil 17 Mayıs olabilir (bakıcının bilgisi, kaynağı yok). Dış kaynak denenmedi.
