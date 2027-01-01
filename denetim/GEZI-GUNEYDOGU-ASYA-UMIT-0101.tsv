@@ -74,3 +74,6 @@ G-8	portekiz-malaka	1511-08-24#1	tabanda-duzelmis	Fetih günü haritada Johor, B
 G-9	banten-sultanligi	1808-11-22#1	tabanda-duzelmis	Daendels'in sultanlığı ilga ettiği gün haritada Banten Sultanlığı duruyor; data: Banten 1808-11-22'den hollanda-dogu-hint.
 G-9	banten-sultanligi	1579-01-01#1	kuşku	Madde Pakuan'ın alınışını anlatıyor, yayında Bogor Banten boyalı; tabanda Pakuan ve Ciaruteun 1579-1620 __BOSLUK__ (sonraki koşuda alınan başkent delik görünür).
 G-9	banten-sultanligi	1651-01-01#1	tabanda-duzelmis	Bogor çevresi Hollanda Doğu Hint, doğusu Banten boyalı; data: Pakuan 1620-1677 mataram-sultanligi.
+G-10	ispanyol-filipinler	1662-01-01#1	tabanda-duzelmis	Madde Zamboanga'nın boşaltıldığını anlatıyor, haritada Zamboanga hâlâ İspanyol; data: 1662-01-01'den __BOSLUK__.
+G-10	ispanyol-filipinler	1565-01-01#1	kuşku	Madde ilk İspanyol yerleşimini anlatıyor, haritada Cebu Filipin Racalıkları; data Cebu 1565-04-27'den İspanyol (madde günü yıl hassasiyetinde).
+G-10	nguyen-beyligi	1777-01-01#1	kuşku	Tây Sơn'un bey ailesini ortadan kaldırdığı günde Quy Nhơn kuzeyi (Quang Ngai, Hội An) Lê Hanedanı boyalı; tabanda da le-hanedani, Tây Sơn üssüne bitişik bu şeridin sahipliği sınanmalı.
