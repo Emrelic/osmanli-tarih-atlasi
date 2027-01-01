@@ -4897,3 +4897,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-698 (01.01.2027, HAVVA, harita gezisi): m-029389 (Mekke, 1924): Hüseyin'in tahttan çekilişi 3 Ekim ile 6 Ekim arasında değişiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-699 (01.01.2027, HAVVA, harita gezisi): Yaunde, 1916: işgal veride 16 Şubat'ta başlıyor, şehir Ocak başında alınmış olabilir; maddesi de yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-700 (01.01.2027, HAVVA, harita gezisi): m-029123, m-029389, m-028874, m-028942: kaynakları yalnız Vikipedi, Britannica ya da blog; akademik teyit gerekiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-701 (01.01.2027, HAVVA, harita gezisi): m-010332 (Türkistan, Otrar, Taraz, 1500): veri üç şehri 1500'de Buhara yapıyor, Taşkent ise 1503'e dek Moğulistan; sıra doğru mu. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-702 (01.01.2027, HAVVA, harita gezisi): m-947013 (Sayram, 1517): veride şehir Kazaklardan Buhara'ya geçiyor, madde yalnız akın anlatıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-703 (01.01.2027, HAVVA, harita gezisi): m-027811 (San Luis de la Paz, 1864-1867): komşuları Meksika İmparatorluğu'na geçerken bu şehir geçmiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-704 (01.01.2027, HAVVA, harita gezisi): m-010795 (Merv, 1525) ve m-010860 (Herat, 1529): maddeler Ubeydullah Han'ın aldığını söylüyor, veride iki şehir de Safevî; kaç yıl elde tutulduğu kaynakla bulunmalı. Dış kaynak denenmedi.
