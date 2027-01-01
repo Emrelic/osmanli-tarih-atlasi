@@ -1,5 +1,5 @@
 {
- "not": "duzelt-toprak1-0101: yeni ya da metni/günü değişen maddeler (2e1d4ae90e tabanına göre); yalniz_yazim: Türkçe harf onarımı, anlam değişmedi",
+ "not": "duzelt-toprak1-0101: yeni ya da metni/günü değişen maddeler (2e1d4ae90e tabanına göre); yalniz_yazim: Türkçe harf onarımı, anlam değişmedi · KUSUR6-0101 ekleri dahil",
  "maddeler": [
   {
    "kimlik": "m-025145",
@@ -145,16 +145,6 @@
    "kimlik": "m-981097",
    "dosya": "olaylar_ek16.js",
    "t": "1738-11-01"
-  },
-  {
-   "kimlik": "m-981098",
-   "dosya": "olaylar_ek16.js",
-   "t": "1868-07-05"
-  },
-  {
-   "kimlik": "m-981099",
-   "dosya": "olaylar_ek16.js",
-   "t": "1347-09-15"
   },
   {
    "kimlik": "m-981100",
@@ -1107,6 +1097,271 @@
    "dosya": "olaylar_arkeoloji_levant-anadolu.js",
    "t": "-9699-01-01",
    "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-947006",
+   "t": "1843-02-01",
+   "dosya": "kronoloji_sinir_asya.js"
+  },
+  {
+   "kimlik": "m-010975",
+   "t": "1536-01-01",
+   "dosya": "kronoloji_sinir_guney_g8.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000739",
+   "t": "-0299-01-01",
+   "dosya": "olaylar_arkeoloji_afrika-iran.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000492",
+   "t": "-0659-01-01",
+   "dosya": "olaylar_arkeoloji_d2-afrika-amerika.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000143",
+   "t": "-2549-01-01",
+   "dosya": "olaylar_arkeoloji_d2-afrika-amerika.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000133",
+   "t": "-2834-01-01",
+   "dosya": "olaylar_arkeoloji_d2-afrika-amerika.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000118",
+   "t": "-3184-01-01",
+   "dosya": "olaylar_arkeoloji_d2-afrika-amerika.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000040",
+   "t": "-7699-01-01",
+   "dosya": "olaylar_arkeoloji_d2-afrika-amerika.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000411",
+   "t": "-0799-01-01",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000333",
+   "t": "-1284-01-01",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000323",
+   "t": "-1346-01-01",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000001",
+   "t": "-22206-01-01",
+   "dosya": "olaylar_arkeoloji_d3-amerika-pasifik.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000297",
+   "t": "-1499-01-01",
+   "dosya": "olaylar_arkeoloji_d3-misir-afrika.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000260",
+   "t": "-1749-01-01",
+   "dosya": "olaylar_arkeoloji_d3-misir-afrika.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000022",
+   "t": "-9249-01-01",
+   "dosya": "olaylar_arkeoloji_d3-misir-afrika.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-001050",
+   "t": "0000-01-01",
+   "dosya": "olaylar_arkeoloji_d3-misir-afrika.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000010",
+   "t": "-11219-01-01",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000046",
+   "t": "-7099-01-01",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000044",
+   "t": "-7139-01-01",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000028",
+   "t": "-8629-01-01",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000031",
+   "t": "-8399-01-01",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000029",
+   "t": "-8609-01-01",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000019",
+   "t": "-9449-01-01",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000013",
+   "t": "-9659-01-01",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-000039",
+   "t": "-7949-01-01",
+   "dosya": "olaylar_arkeoloji_levant-anadolu.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019177",
+   "t": "-1185-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019447",
+   "t": "-0403-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-019571",
+   "t": "-0304-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020289",
+   "t": "0522-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020226",
+   "t": "0480-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020452",
+   "t": "0602-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020651",
+   "t": "0683-09-24",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020665",
+   "t": "0692-10-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020778",
+   "t": "0751-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020019",
+   "t": "0260-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020247",
+   "t": "0493-03-05",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020355",
+   "t": "0552-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020272",
+   "t": "0507-03-03",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020327",
+   "t": "0544-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020326",
+   "t": "0543-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-020050",
+   "t": "0296-01-01",
+   "dosya": "devletler.js",
+   "yalniz_yazim": true
+  },
+  {
+   "kimlik": "m-038894",
+   "t": "1739-02-01",
+   "dosya": "kronoloji_sinir_asya.js"
+  },
+  {
+   "kimlik": "m-015914",
+   "t": "1868-07-05",
+   "dosya": "olaylar_ek16.js"
+  },
+  {
+   "kimlik": "m-008396",
+   "t": "1347-09-15",
+   "dosya": "kronoloji_kuzeyafrika.js"
+  },
+  {
+   "kimlik": "m-947005",
+   "t": "1842-07-13",
+   "dosya": "kronoloji_sinir_asya.js"
   }
  ]
 }

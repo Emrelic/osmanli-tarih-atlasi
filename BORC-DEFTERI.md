@@ -6503,3 +6503,10 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-TOPRAK1-0101-22 (denenmedi): E30: Malolos Cumhuriyeti yalnız Malolos noktasında 23 Ocak - 31 Mart 1899 görünüyor; 1898-99'da denetlediği kentler okunmadı. E31: Lübnan'daki iki kaymakamlık (1843-1861) ayrımı veride yok.
 - [ ] B-TOPRAK1-0101-23 (denenmedi): E33-E34: Şam'ın Haziran 1771'deki Ebu'z-Zeheb işgali için yalnız yıl kaynaklı; 1-11 Haziran günleri dayanaksız, işgal dilimi yazılmadı. E35: Dimyat ve Reşîd'in 1798 işgal günleri (1 Temmuz olamaz) okunmadı.
 - [ ] B-TOPRAK1-0101-24 (bulunamadı): E45: Taiz'in 1517-1547 Zeydî dönemi için tanık yok; Playfair 1859'da Taiz geçmiyor. E46: Mâcid ve Muhammed kardeşlerin Lahsa'ya dönüşü hâlâ kaynaksız. E48: Gbarnga'nın 1822'den Liberya olması tanıksız; iç bölgenin katılış tarihi okunmalı.
+
+### KUSUR6-0101 (TOPRAK1 denetiminin kalanları, 1 Ocak 2027)
+- [ ] B-KUSUR6-0101-1 (denenmedi): TOPRAK1 H4: Iximché boşaltıldığı hâlde veride 1527'ye dek ispanya; künye ucu da 1524-01-01. Kaqchikel ayaklanması (1524-1530) ve Santiago'nun taşınması için kaynak okunmadı.
+- [ ] B-KUSUR6-0101-2 (bulunamadı): Râvalpindi'nin Nâdir Şah'a geçiş günü; Lahor'un günü (Şubat 1739) komşudan alındı, şehri adıyla anan metin okunmadı.
+- [ ] B-KUSUR6-0101-3 (denenmedi): Buhara-Rusya antlaşması (1868) metni okunmadı: Cizzah, İstaravşan ve Pencikent'in adı geçiyor mu? Günler komşudan, beyanlı.
+- [ ] B-KUSUR6-0101-4 (bulunamadı): Hucend'in 1842'de Hokand'a dönüş günü; Nalivkine yazmıyor, 13 Temmuz 1842 (Hokand'ın kurtuluşu) beyanlı alt sınırdır. Ura-tepe'nin 1842 günü için bkz. B-TOPRAK1-0101-17.
+- [ ] B-KUSUR6-0101-5 (ikiz): m-015913 ile m-015914 aynı antlaşmanın eski ikizi; birleştirme ikiz işine bırakıldı.

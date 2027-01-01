@@ -10,7 +10,7 @@ window.OLAYLAR_ARKEOLOJI_AFRIKA_IRAN = [
   "b": "Cenne-Ceno (Jenne-jeno): başlar",
   "gun": "MÖ 300 civarı",
   "yer": "Djenné-Djenno",
-  "d": "Orta Nijer ic deltasinda demir kullanan topluluk MO 3. yy'dan itibaren yerlesik; MS 1. binyilda hizli buyume, MS 750-1100'de >33 ha zirve.",
+  "d": "Orta Nijer iç deltasında demir kullanan topluluk MÖ 3. yy'dan itibaren yerleşik; MS 1. binyılda hızlı büyüme, MS 750-1100'de >33 ha zirve.",
   "kaynak": "McIntosh RJ & McIntosh SK 1981, 'The Inland Niger Delta before the Empire of Mali: Evidence from Jenne-Jeno', J African History 22(1): 1-22, doi:10.1017/S0021853700018983 · https://www.cambridge.org/core/journals/journal-of-african-history/article/abs/inland-niger-delta-before-the-empire-of-mali-evidence-from-jennejeno/111CBA0644CA0D9EE7B3210C7A8F50F6",
   "kesinlik": "yuzyil",
   "etiket": [

@@ -3774,3 +3774,6 @@ Falls, Military Operations Macedonia II, s.274: muharebe 10 Ekim'de başladı, S
 
 ## Ç-TOPRAK1-0101-5 (Harezm'in ikinci alınışı, 1 Ocak 2027)
 UNESCO V, s.43: 1594-95 · aynı eser s.62: 1595. KARAR: 1595 yazıldı.
+
+## Ç-KUSUR6-0101-1 (Hafsî Ebû Fâris'in Fas yürüyüşü, 1 Ocak 2027)
+TDV «Merînîler» (kayıttaki alıntı): 812/1409 · Mercier, Histoire de l'Afrique septentrionale II, s.398 (okundu; el-Kayrevânî'den): Merînî ülkesine giriş ve Fas sultanının boyun eğişi 1431 Tilimsan seferine bağlı. KARAR: AÇIK; m-009218 TDV yılında kaldı, sınır değişmiyor. Üçüncü kaynak (Brunschvig) okunmadı.
