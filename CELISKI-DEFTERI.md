@@ -3462,3 +3462,40 @@ Treccani 28 Ekim · Pirenne II s. 283: düşmanla karşılaşma 28 Ekim, savaş 
 
 ## Ç-BATI2-0101-5 — XIII. Louis’nin Nancy’ye girişi: 21 / 25 Eylül 1633 (1 Ocak 2027, DUZELT-BATI2-0101)
 Tabandaki 25 Eylül’ün okunmuş dayanağı yoktu · Parisot II s. 56: «le 21 Septembre, son entrée solennelle». KARAR: 21 Eylül. DURUM: AÇIK (ikinci kaynak okunmadı).
+## Ç-DOGUASYA2-0101-1 (m-991809, 1 Ocak 2027)
+Guangzhouwan'ın Çin'e iadesi: iade sözleşmesi 18 Ağustos 1945, uygulama 20 Kasım 1945 (Digithèque MJP) · Dijital Daijisen 1945 · Nihon Kokugo Daijiten 1946. KARAR: 18 Ağustos 1945 (imza günü).
+
+## Ç-DOGUASYA2-0101-2 (m-991814, 1 Ocak 2027)
+Pyongyang'ın geri alınışı: Yamakawa Nihonshi Shōjiten 1. ayın 7'si, Japon takvimi = 8 Şubat 1593 (NAOJ) · Ming shi j.238 6. günü izleyen sabah, Çin takvimi; iki takvim bir gün oynayabilir. KARAR: 8 Şubat 1593.
+
+## Ç-DOGUASYA2-0101-3 (Yongchang, 1 Ocak 2027)
+Yongchang'ın Qing'e geçişi: atlasın eski kaydı Qing shi gao j.5'e dayanıp 22 Nisan 1659 (artık 3. ay) yazıyordu; j.474 ve j.236 seferi 2. aya koyar, Hummel Dali muharebesini 7 Mart'a. KARAR: 7 Mart 1659 en erken sınır olarak yazıldı.
+
+## Ç-DOGUASYA2-0101-4 (m-991808, 1 Ocak 2027)
+Guangzhouwan kirasının başlangıcı: MacMurray no. 1898/7 nota değişimi 10 Nisan 1898 · Dijital Daijisen ve Sekai Daihyakka 1899 · 1945 iade sözleşmesi «Convention du 16 novembre 1899»u ilga eder; aynı sayfanın (MJP) başlığı bu sözleşmeyi 1898 diye verir. KARAR: 10 Nisan 1898; kirayı kuran imzalı belge budur, 1899 sözleşmesi sınırları ayrıntılandırır (metinde yazıldı).
+## Ç-POSTIT3-0101-1 — Amr b. Âs Berka'yı ne zaman aldı (1 Ocak 2027)
+UNESCO General History of Africa III, s. 229-231: 22/643 başı, Recep 22 / Nisan-Mayıs 643'te dönüş · Enciclopedia Italiana «Cirenaica» ve Library of Congress (Libya): 21/642. KARAR: 643 (ayrıntılı ve hicrî yıllı anlatım); yıl düzeyi, 1 Ocak 643 = hicrî 22 ∩ 643. DURUM: AÇIK (ikinci bağımsız 643 tanığı okunmadı).
+
+## Ç-BORC-BALKAN-0101-56 (m-031610, 1 Ocak 2027)
+Bosna-Hersek bağımsızlık ilanı: 3 Mart 1992 (Prejudice in the Modern World Reference Library) ile 6 Mart (ICTY metni, arama özetinde; açılmadı). DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-BORC-TOPRAKSIZ-0101-3 (bohtan-emirligi, 1 Ocak 2027)
+Bohtan: TDV «Cizre» Bedirhan Bey'in Cizre mütesellimliğini 1830'dan başlatıyor; borç satırı/atlas 1821 diyor. DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-BORC-IBERYA-ASYA-0101-15 (m-011860, 1 Ocak 2027)
+Lovek'in düşüşü: atlas Temmuz 1594 (Hall); Nhim Sotheavin 1593-94 kışı. Kuşatma: atlas metni «uzun ve çetin» diyordu; Nhim Sotheavin başkente «easily, without any strong resistance» girildiğini yazar (ibare metinden çıkarıldı). DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-POSTIT2-0101-1 — Çin 1937-38: şehirlerin düştüğü gün (1 Ocak 2027)
+Kalgan: 26 Ağustos 1937 (IMTFE, haritanın dayanağı) · 27 Ağustos (Japan Year Book 1939-40, metin ve günlük). Amoy: çıkarma 10 Mayıs, alınış 11 Mayıs 1938 (Japan Year Book) · tamamı 13 Mayıs (China Year Book). Jinan: 26 Aralık 1937 (China Year Book) · 27 Aralık (FRUS, haritada). Wuhan: Wuchang 26 Ekim (China Year Book) · üç şehrin tamamı 27 Ekim 1938 (Japan Year Book). KARAR: haritada Kalgan 26.8, Amoy 11.5, Jinan 27.12, Wuchang 26.10. Her biri iki kaynakla sınırlı. DURUM: AÇIK.
+
+## Ç-POSTIT2-0101-2 — Çin 1945: işgalin bitişi genel teslim mi, bölge teslimi mi (1 Ocak 2027)
+Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık 1945 (中国受降档案, saac.gov.cn). KARAR: bölge töreninin günü yazıldı (Pekin, Jinan ve Qingdao’da kullanılan ölçüt); Xuzhou ve Jiujiang buna göre düzeldi. DURUM: KAPANDI.
+
+## Ç-POSTIT2-0101-5 — Bhamo 1942’de ne gün alındı (1 Ocak 2027)
+3 Mayıs 1942 (Royal Institute of International Affairs, Chronology of the Second World War, 1947, s. 123, İngiliz) · 3 Mayıs (The Japan Year Book 1942-43 günlüğü, Japon) · 4 Mayıs (M. H. Williams, Chronology 1941-1945, CMH Pub 11-1, ABD ordusu). Üçü de okundu. KARAR: birbirinden bağımsız iki kaynakla 3 Mayıs; Katha ve Namkham Bhamo’nun gününü izler. DURUM: KAPANDI.
+
+## Ç-POSTIT2-0101-4 — Veracruz’un 1867’de teslimi (1 Ocak 2027)
+27 Haziran (La guerre du Mexique, s. 198-199) · 28 Haziran (Niox, bölüm özeti). KARAR: madde 27 Haziran; haritada dönem imparatorluk künyesinin son günü 21 Haziran’da kapanır. DURUM: AÇIK.
+
+## Ç-POSTIT2-0101-3 — Ural ve Sibirya 1919-1920 günleri (1 Ocak 2027)
+Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün veren okunmuş kaynak yok, tek kaynaklı. Perm: 3 Temmuz 1919 (Stewart) · 1 Temmuz (Başkurt Ansiklopedisi, KASA okuması 30.12.2026). Çita: partizanlar 20-21 Ekim 1920 gecesi girdi (Stewart) · haritada 10 Kasım 1920. KARAR: Perm 3 Temmuz; Çita değişmedi, ikinci kaynak bulunamadı. DURUM: AÇIK.

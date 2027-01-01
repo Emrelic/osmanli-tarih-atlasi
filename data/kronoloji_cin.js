@@ -168,11 +168,6 @@ window.KRONOLOJI_CIN = [
   d:"Hongwu, nüfus ve vergiyi onlu hane gruplarıyla (lijia) kayıt altına alan Sarı Kayıtlar sistemini kurdu. Sistem, imparatorluğun köylü tabanını doğrudan denetlemesini sağladı ve iki asır boyunca malî idarenin temeli oldu.",
   kaynak:"The Cambridge History of China, cilt 7 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-008947","toprak":true,  taraflar:["ming-hanedani"], t:"1392-08-05", b:"Goryeo çöktü, Joseon Kore kuruldu — Ming'e tâbi", tur:"siyaset",
-  onem:2, dunya:2, kapsam:"dis", etiket:["diplomasi","konu-siyasi","konu-diplomasi"],
-  
-  d:"Kore'de General Yi Seong-gye, Goryeo hanedanını devirip Joseon'u kurdu ve Ming'e haraç ilişkisiyle bağlandı. İlişki, Doğu Asya'nın Sinosentrik haraç düzeninin (tributary system) çekirdek örneklerinden biri oldu.",
-  kaynak:"The Cambridge History of China, cilt 7 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_id:"Kaesong" },
 
 { kimlik:"m-009032","toprak":false,  taraflar:["ming-hanedani"], t:"1398-06-24", b:"Hongwu İmparatoru öldü", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
@@ -455,11 +450,6 @@ window.KRONOLOJI_CIN = [
   d:"Kangxi'nin orduları, Cungar önderi Galdan'ın Pekin'e yaklaşan kuvvetlerini Ulan Butung'da geri püskürttü. Zafer, Qing'in bozkır siyasetine bizzat imparatorun katıldığı sefer geleneğini başlattı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[42.5,117] },
 
-{ kimlik:"m-012969","toprak":true,  taraflar:["qing-hanedani"], t:"1691-05-30", b:"Halha Moğolları Dolonnor'da Qing'e tâbi oldu", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Kangxi, Dolonnor'da düzenlediği büyük kurultayda Halha Moğol beylerinin bağlılık yeminini kabul etti. Törenle Dış Moğolistan resmen Qing imparatorluğuna katıldı.",
-  kaynak:"cin--ulke", yer_kon:[42.18,116.47] },
 
 { kimlik:"m-013064","toprak":false,  odak_yer:["Pekin (Hanbalık)"], taraflar:["qing-hanedani"], t:"1700-01-01", b:"Çin Ayinleri Tartışması (Rites Controversy) doruğa çıktı", tur:"din",
   onem:3, dunya:2, kapsam:"dis", etiket:["din","konu-din"],
@@ -728,11 +718,6 @@ window.KRONOLOJI_CIN = [
   d:"Britanyalı bir şirket, Şanghay-Woosung hattında Çin topraklarındaki ilk demiryolunu izinsiz inşa edip işletti. Yerel muhalefet ve egemenlik kaygısı üzerine Qing hükümeti hattı satın alıp söktürdü — teknolojiye açılışın ne denli çelişkili seyrettiğinin bir göstergesiydi.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-016153","toprak":true,  taraflar:["qing-hanedani"], t:"1878-03-16", b:"Zuo Zongtang Doğu Türkistan'ı yeniden fethetti", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Kaşgar",
-  d:"General Zuo Zongtang'ın seferi, on üç yıldır bağımsız hüküm süren Yakup Bey'in Kaşgarya devletini çökertip Doğu Türkistan'ı yeniden Qing hâkimiyetine soktu. Bölge 1884'te resmen Xinjiang eyaleti olarak yeniden örgütlenecekti.",
-  kaynak:"cin--ulke" },
 
 { kimlik:"m-016307","toprak":false,  taraflar:["qing-hanedani"], t:"1884-08-23", b:"Çin-Fransız Savaşı — Fuzhou donanması imha edildi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -841,11 +826,6 @@ window.KRONOLOJI_CIN = [
   d:"Ayaklanan eyaletlerin temsilcileri Nanjing'de toplanıp sürgündeki devrimci önder Sun Yat-sen'i Çin Cumhuriyeti'nin geçici cumhurbaşkanı seçti. Sun, birkaç hafta sonra ülke birliğini sağlamak amacıyla makamı Yuan Shikai'ye devredecekti.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-016824","toprak":true,  taraflar:["qing-hanedani"], t:"1912-02-12", b:"Puyi tahttan feragat etti — Qing hanedanı sona erdi", tur:"son",
-  onem:5, dunya:5, kapsam:"ic", etiket:["son","siyaset","konu-siyasi","konu-hanedan"],
-  yer_id:"Pekin (Hanbalık)",
-  d:"Altı yaşındaki son imparator Puyi adına nâibesi, feragat fermanını imzalayıp iki bin yüz yıllık Çin imparatorluk sistemine ve iki yüz altmış sekiz yıllık Qing hanedanına son verdi. Yönetim, Yuan Shikai önderliğinde birleşik bir cumhuriyete devredildi.",
-  kaynak:"cin--ulke" },
 
 { kimlik:"m-016827","toprak":false,  taraflar:["cin-cumhuriyeti"], t:"1912-02-15", b:"Yuan Shikai cumhurbaşkanı oldu", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi"],

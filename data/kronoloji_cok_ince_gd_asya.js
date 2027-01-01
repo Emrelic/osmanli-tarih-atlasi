@@ -14,13 +14,6 @@
 window.KRONOLOJI_COK_INCE_GD_ASYA = [
 
 // ── EDO (TOKUGAWA) ŞOGUNLUĞU ───────────────────────────────────────
-{ kimlik:"m-012139","toprak":true,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", t:"1615-01-01", k:"askeri",tur:"askeri", b:"Osaka Kalesi düştü — Toyotomi hanedanı sona erdi, Tokugawa'nın karşısında rakip kalmadı",
-  ic_not_ham_gun:"Haziran 1615 (Japon ay takvimi; Gregoryen çevrim kaynakta ayrıca sınanmadı)", gun:"Haziran 1615", yer:"Osaka", yer_id:"Osaka",
-  kisiler:"Tokugawa Ieyasu, Toyotomi Hideyori",
-  d:"Ieyasu, Sekigahara'dan (1600) sonra bile Osaka Kalesi'nde oturan Toyotomi Hideyori'yi 1614 kış ve 1615 yaz seferleriyle kuşattı. Kale 1615 yazında düştü, Hideyori ve annesi intihar etti. Bu, şogunluğa karşı örgütlü tek ciddi rakibin ortadan kalkması ve iki buçuk yüzyıllık «Tokugawa barışı»nın başlangıcıdır.",
-  kaynak:"Marius B. Jansen, The Making of Modern Japan (Harvard UP, 2000) · John Whitney Hall (ed.), The Cambridge History of Japan, cilt 4: Early Modern Japan (Cambridge UP, 1991). Sayfa verilmedi.",
-  taraflar:["edo-bakufu","azuchi-momoyama"], etiket:["konu-askeri","konu-siyasi"],
-  ic_not_t:"Yıl kaynaklı; gün ay takvimidir, çevrim uydurulmadı." },
 
 
 { kimlik:"m-012375","toprak":false,  onem:4, dunya:2, bolge_onem:2, puan_s:"v2", odak_yer:["Kyoto"], t:"1638-01-01", k:"askeri",tur:"askeri", b:"Shimabara İsyanı bastırıldı — Hıristiyanlık yasağı ve ülkenin kapanması pekişti",
@@ -175,10 +168,10 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Ki-baik Lee, A New History of Korea (Harvard UP, 1984) + Goryeosa sega 24, Gojong 46. yıl (己未 = 1259): 4. ay veliaht Chon Moğollara gönderildi, 6. ay Moğol komutanlar orduyu durdurdu ve Ganghwa (Gangdo) surlarının yıkılmasını istedi (metin zh.wikisource/ctext transkripsiyonundan okundu).",
   taraflar:["goryeo","mogol-imparatorlugu"], etiket:["konu-siyasi","konu-diplomasi"] },
 
-{ kimlik:"m-008883","toprak":false,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", odak_yer:["Pekin"], t:"1388-01-01", k:"askeri",tur:"askeri", b:"Yi Seong-gye Wihwa Adası'ndan geri döndü — Goryeo'yu devirmenin eşiği",
-  gun:"1388 (yıl; Haziran)", yer:"Wihwa", kisiler:"Yi Seong-gye, Choe Yeong",
+{ kimlik:"m-008883","ic_not_ikiz":"DOGU-ASYA2-0101: silinen ikiz m-024180 1388-06-26 «Yi Seong-gye, Ming'e saldırı emriyle gönderildiği Wihwa Adası'ndan ordusunu geri çevirip darbe yaptı (26 Haziran-6 Temmuz); Kral U devrildi.» (data/devletler.js)","ic_not_takvim":"Kaynak 우왕 14년 5월 22일; Academia Sinica çevirisi: 洪武21年5月22日 = Jülyen 1388-06-26 (silinen m-024180'den)","toprak":false,  onem:5, dunya:2, bolge_onem:3, puan_s:"v2", odak_yer:["Kaesong","Ûicu (Uiju)"], t:"1388-06-26", k:"askeri",tur:"askeri", b:"Yi Seong-gye Wihwa Adası'ndan geri döndü — Goryeo'yu devirmenin eşiği",
+  gun:"26 Haziran 1388", yer:"Wihwa", kisiler:"Yi Seong-gye, Choe Yeong",
   ic_not_ham_d:"Ming'e karşı sefer için gönderilen General Yi Seong-gye, Yalu Nehri'ndeki Wihwa Adası'nda ordusunu geri döndürüp başkente yürüdü, Choe Yeong'u devirdi ve iktidarı ele aldı. Dört yıl sonra tahtı alıp Joseon'u kuracaktı (künyenin bitiş günü).", d:"Ming'e karşı sefer için gönderilen General Yi Seong-gye, Yalu Nehri'ndeki Wihwa Adası'nda ordusunu geri döndürüp başkente yürüdü, Choe Yeong'u devirdi ve iktidarı ele aldı. Dört yıl sonra tahtı alıp Joseon'u kuracaktı.",
-  kaynak:"Ki-baik Lee, A New History of Korea (Harvard UP, 1984) · John B. Duncan, The Origins of the Chosŏn Dynasty (University of Washington Press, 2000). Sayfa verilmedi.",
+  kaynak:"Encyclopedia of Korean Culture (AKS), «위화도회군» https://encykorea.aks.ac.kr/Article/E0041212 — «결국 5월 22일에 이성계는 조민수와 상의한 후 독단으로 회군을 결정하였다» · Ki-baik Lee, A New History of Korea (Harvard UP, 1984) · John B. Duncan, The Origins of the Chosŏn Dynasty (University of Washington Press, 2000). Sayfa verilmedi.",
   taraflar:["goryeo","ming-hanedani"], etiket:["konu-siyasi","konu-askeri"] },
 
 // ── KAMAKURA ŞOGUNLUĞU ─────────────────────────────────────────────
@@ -246,10 +239,10 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 
 
 // ── RYUKYU KRALLIĞI ────────────────────────────────────────────────
-{ "kesinlik": "yil", "ic_not": "IKIZ-ASYA-0101: birleştirilen m-025496 (devletler.js, t 1609-05-04, b «Japon Satsuma Hanı adayı işgal edip haraca bağladı (Çin'e bağlılık da sürdü)») notları: ic_not_takvim: Keichō 14/4/1 (ay-güneş) = Gregoryen 1609-05-04 Naha barışı (世界大百科事典 [O], NAOJ); sefer çıkışı 3/4 = 1609-04-08. Eski 1609-01-01 yıl-temsiliydi | IKIZ-ASYA-0101 denetim: yalnız yıl; 4 Mayıs 1609 (Keichō 14/4/1) için takvim çevrimi kaynakta doğrulanmadı.", kimlik:"m-012078","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Kyoto"], t:"1609-01-01", k:"askeri",tur:"askeri", b:"Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi",
-  gun:"1609 (yıl; ilkbahar)", yer:"Shuri", kisiler:"Shimazu Iehisa, Shō Nei",
-  d:"Satsuma han'ı (Shimazu ailesi) Edo şogunluğunun onayıyla 1609'da Ryukyu'ya asker çıkarıp kralı Shō Nei'yi esir aldı. Krallık adıyla bağımsız kaldı ama Satsuma'ya vergi verdi; aynı zamanda Ming ve sonra Qing'e bağlılığını sürdürerek iki devlete birden tâbi oldu.",
-  kaynak:"Gregory Smits, Visions of Ryukyu: Identity and Ideology in Early-Modern Thought and Politics (University of Hawai'i Press, 1999) · George H. Kerr, Okinawa: The History of an Island People (Tuttle, 1958). Sayfa verilmedi.",
+{ "kesinlik": "gun", "ic_not": "IKIZ-ASYA-0101: birleştirilen m-025496 (devletler.js, t 1609-05-04, b «Japon Satsuma Hanı adayı işgal edip haraca bağladı (Çin'e bağlılık da sürdü)») notları: ic_not_takvim: Keichō 14/4/1 (ay-güneş) = Gregoryen 1609-05-04 Naha barışı (世界大百科事典 [O], NAOJ); sefer çıkışı 3/4 = 1609-04-08. Eski 1609-01-01 yıl-temsiliydi | IKIZ-ASYA-0101 denetim: yalnız yıl; 4 Mayıs 1609 (Keichō 14/4/1) için takvim çevrimi kaynakta doğrulanmadı. | DOGU-ASYA2-0101: Nihon Daihyakka Zensho kalenin düşüşünü 1. güne koyar; teslim günü iki metinde de 4/1.", kimlik:"m-012078","yer_id":"Şuri (Naha)","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Şuri (Naha)"], t:"1609-05-04", k:"askeri",tur:"askeri", b:"Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi",
+  gun:"4 Mayıs 1609 (Keichō 14, 4. ay 1. gün)", yer:"Shuri", kisiler:"Shimazu Iehisa, Shō Nei",
+  d:"Satsuma beyi Shimazu, Edo şogunluğunun onayıyla üç bin kişilik bir orduyu Ryukyu'ya gönderdi. Kral Shō Nei teslim oldu, başkent Şuri'nin kalesi boşaltıldı ve kral Kagoşima'ya götürüldü. Krallık adıyla sürdü ama Satsuma'ya vergi verdi; Ming'e, sonra Qing'e bağlılığını da koruyarak iki tarafa birden tâbi oldu.",
+  kaynak:"kotobank.jp/word/琉球征服 (改訂新版 世界大百科事典) (01.01.2027 okundu): «09年3月樺山久高を大将に3000余を出兵。4月1日尚寧が降伏，同4日首里城を開城した» · NAOJ 日本の暦日データベース (eco.mtk.nao.ac.jp; 01.01.2027): 慶長14年4月1日 = 1609-05-04 · Gregory Smits, Visions of Ryukyu: Identity and Ideology in Early-Modern Thought and Politics (University of Hawai'i Press, 1999) · George H. Kerr, Okinawa: The History of an Island People (Tuttle, 1958). Sayfa verilmedi.",
   taraflar:["ryukyu","edo-bakufu"], etiket:["konu-askeri","konu-siyasi"],
   ic_not_t:"Yıl kaynaklı; gün ay takvimi, çevrim yok." },
 

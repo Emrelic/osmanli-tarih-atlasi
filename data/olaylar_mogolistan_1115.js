@@ -6,21 +6,6 @@
 // =====================================================================
 
 window.OLAYLAR_MOGOLISTAN1115 = [
-{ kimlik:"m-012968","toprak":true,  t:"1691-05-29",
-  k:"siyaset",
-  onem:4,
-  dunya:3,
-  kapsam:"dis",
-  yer_id:"Urga (Ulan Batur)",
-  odak_yer:["Urga (Ulan Batur)","Karakurum","Öndörhaan (Hentiy)","Kerulen (Çoybalsan)"],
-  taraflar:["kuzey-yuan","qing-hanedani"],
-  b:"Dolon Nor toplantısı: Halha hanları Kangxi'ye bağlandı; Kuzey Yuan (Halha) toprakları Qing'e geçti",
-  gun:"29 Mayıs 1691 (Kangxi 30, 5. ay 丁亥)",
-  yer:"Dolon Nor (Duolun), Halha yerleşimleri (Urga, Kerulen, Öndörhaan, Karakurum bölgesi)",
-  etiket:["devir","konu-siyasi"],
-  d:"Galdan'ın 1688 işgalinden sonra Halha beyleri Qing sınırına çekilmişti; Kangxi Dolon Nor'da (Duoluonuoer) Halha hanlarını kabul etti. Tüsiyetü Han ile Jebtsundamba Khutughtu imparatorun çadırında huzura çıkıp bağışlanmayı karşıladı, Halha ve Moğol beylerine unvanlar ve ödüller verildi; Halha Qing'in Moğol idaresine (hoşun/zasak düzeni) alındı.",
-  ic_not_d:"TAKVİM: Çin ay-güneş günü Gregoryen'e çevrildi (1691 > 1582): Shilu'ya göre 5. ay朔 = 丙戌, 4. ay 乙酉 günü imparator Dolon Nor'a vardı; 干支 sayımıyla 丙戌 = 1691-05-28, 乙酉 = 1691-05-27 (4. ayın son günü), 丁亥 = 1691-05-29. ÇELİŞKİ: Shilu varışı 乙酉 (05-27) ve huzura kabulü 丁亥 (05-29) yazar; Qing Shi gao juan 7 «五月 丙戌，上駐多羅諾爾。喀爾喀來朝» (05-28) yazar — iki metin aynı Dolon Nor buluşmasını 27-29 Mayıs arasına koyar. Karar: unvanların verildiği ve Halha'nın kabul edildiği gün Shilu'nun 丁亥'si (1691-05-29); Shilu ayrıntılı günlük kayıttır, Shi gao özetidir. Yerleşim/künye ucu 1691-05-30 ile 1 gün fark kabul edildi (künye t Bawden/İSAM gibi okunmamış ikincil tarihli, değiştirilmedi). Halha'nın 1691'de Qing'e geçişi: Qing Shi gao juan 521 (土謝圖汗部) «夏四月，驾至，喀爾喀汗、濟農、諾顏、台吉等三十五人以次朝見» (yalnız ay).",
-  kaynak:"Qing Shilu (Shengzu shilu) juan 150, Kangxi 30 (1691) 夏四月 丙辰朔 – 五月 丙戌朔 (Wikisource 清實錄/聖祖仁皇帝實錄/卷150): «乙酉、上駐蹕多羅諾爾地方»; «丁亥、上命土謝圖汗、澤卜尊丹巴胡土克圖進行幄朝見» · Qing Shi gao juan 7 聖祖本紀二 (Wikisource 清史稿/卷7): «五月 丙戌，上駐多羅諾爾。喀爾喀來朝。» · Qing Shi gao juan 521 藩部四 土謝圖汗部 (Wikisource 清史稿/卷521): «夏四月，驾至，喀爾喀汗、濟農、諾顏、台吉等三十五人以次朝見» · hassasiyet: GÜN (Gregoryen çeviri)" },
 
 { kimlik:"m-012913","toprak":true,  t:"1688-01-01",
   k:"savas",

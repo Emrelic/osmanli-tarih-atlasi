@@ -742,7 +742,7 @@
     "d"
    ],
    "b": "Vazgeçme Yasası: Leiden, Delft ve Arnhem Birleşik Eyaletler'e geçti",
-   "d": "26 Temmuz 1581'de Genel Meclis, II. Felipe'nin hükümdarlığını tanımadığını ilan etti. Holland eyaletindeki Leiden ve Delft ile Gelderland'daki Arnhem bu kararla İspanya kralının yönetiminden çıkıp Birleşik Eyaletler'e katıldı."
+   "d": "26 Temmuz 1581'de Genel Meclis, II. Felipe'nin hükümdarlığını tanımadığını ilan etti. Holland eyaletindeki Leiden ve Delft ile Gelderland'daki Arnhem bu kararla İspanya kralının yönetiminden çıkıp Birleşik Eyaletler'e katıldı. Güneyde isyancıların elindeki Tournai, Ypres ve Nieuwpoort da bu sırada Birleşik Eyaletler'in yanındaydı."
   },
   {
    "kimlik": "m-011861",
@@ -850,6 +850,17 @@
    ],
    "b": "Arras Antlaşması: Somme kentleri, Mâcon ve Auxerre Burgonya'ya bırakıldı",
    "d": "VII. Charles ile Burgonya Dükü İyi Philippe arasında 21 Eylül 1435'te imzalanan Arras Antlaşması Burgonya'yı İngiliz ittifakından kopardı. Karşılığında Somme kasabaları (Amiens dahil), Mâcon ve Mâconnais ile Auxerre ve Auxerrois Burgonya dükalığına bırakıldı (Somme kasabaları geri satın alınabilir şartıyla)."
+  },
+  {
+   "kimlik": "m-986046",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1518-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "VIII. Henry Tournai'yi Fransa'ya geri verdi",
+   "d": "Alçak Ülkeler'de, İngiltere kralının topraklarından uzak ve kendisine yararsız olan bu kenti er geç bırakacağı umuluyordu. Henry ise Tournai'yi Fransa'ya verdi ve bu, ülkenin hükümdarı Karl'ı çok kızdırdı. Karl'ın ordusu 1521'de asıl gücünü bu kente yöneltti; Tournai o tarihten sonra Alçak Ülkeler'de kaldı."
   }
  ]
 }

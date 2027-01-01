@@ -161,11 +161,11 @@ window.KRONOLOJI_BIZANS = [
   d:"Osman Gazi, Bursa'yı doğrudan hücumla almak yerine çevresine kaleler yaptırarak yıllarca sürecek bir ablukaya aldı. Bizans'ın Bitinya şehirlerini kaybetme biçimi budur: hızlı bir fetih değil, yardım gelmeyen şehirlerin yavaş yavaş tükenmesi.",
   kaynak:"el-kitabi" },
 
-{ "gun": "Mayıs 1328", kimlik:"m-008151","toprak":false,  t:"1328-01-01", b:"III. Andronikos tahta çıktı — iç savaş sona erdi", tur:"hukumdar",
+{ "ic_not": "BORC-0101C BALKAN-0101-9: 24 Mayıs 1328 (Store norske leksikon). | BORCC-DENETIM-0101: t 1328-01-01 → 1328-05-24", "gun": "24 Mayıs 1328", kimlik:"m-008151","toprak":false,  t:"1328-05-24", b:"III. Andronikos tahta çıktı — iç savaş sona erdi", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],
   yer_id:"İstanbul",
   d:"Torun dedesini tahttan indirerek başkente girdi. Yeni imparator Anadolu'yu kurtarmayı denedi ama elinde kalan kuvvet bunun için çoktan yetersizdi.",
-  kaynak:"Encyclopaedia Britannica, «Andronicus III Palaeologus» https://www.britannica.com/biography/Andronicus-III-Palaeologus — «In May 1328, after forcing his grandfather to abdicate … he became sole ruler» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1328-05-24; güvenilir kaynağın tarihi: 1328-05; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
+  kaynak:"Store norske leksikon, «Andronikos 3. Palaiologos», https://snl.no/Andronikos_3._Palaiologos — «Den 24. mai 1328 trengte han inn i Konstantinopel og tvang sin bestefar til å abdisere.»", ic_not_t:"gün yalnız güvensiz kaynakta: 1328-05-24; güvenilir kaynağın tarihi: 1328-05; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)", kesinlik:"gun" },
 
 { kimlik:"m-008176","toprak":false,  odak_yer:["Pelekanon"], t:"1329-06-01", b:"Pelekanon bozgunu — Anadolu'yu kurtarma girişimi çöktü", tur:"savas",
   onem:5, dunya:2, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
@@ -212,11 +212,11 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"T. V. Kushch, «The Tunic of Christ and the Crown Jewels: Relics in the Byzantine Diplomacy of the Fourteenth Century», Science Journal of Volgograd State University. History 26/6 (2021), 161–170, doi:10.15688/jvolsu4.2021.6.14 — «In August 1343, the Senate of Venice gave credit of 30,000 gold ducats to the Empress» ; el-kitabi",
   ic_not_t:"eski tarih 1345-01-01 yalnız güvensiz kaynakta (el-kitabi). Hakemli kaynak yalnız ay verir: Ağustos 1343 ⇒ ay düzeyi YYYY-01-01 + beyan (CLAUDE.md: «1343-08» yazılmaz). 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014). Aynı gün (1345-01-01) Makedonya'daki bizans→sırp yerleşim uçları BAŞKA olaydır (Duşan fetihleri) — kaydırılmadı." },
 
-{ "gun": "Nisan 1346", kimlik:"m-008372","toprak":true,  t:"1346-01-01", b:"Stefan Dušan 'Sırpların ve Rumların imparatoru' ilan edildi", tur:"toprak-kayip",
+{ "ic_not": "BORC-0101C BALKAN-0101-12: Nisan 1346 (Hrvatska enciklopedija). | BORCC-DENETIM-0101: t 1346-01-01 → 1346-04-01", "gun": "Nisan 1346", kimlik:"m-008372","toprak":true,  t:"1346-04-01", b:"Stefan Dušan 'Sırpların ve Rumların imparatoru' ilan edildi", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi"],
   yer_id:"Üsküp",
   d:"Sırp kralı, Bizans'ın Makedonya ve Epir topraklarını alarak imparator unvanını üstlendi. Balkanlar'da Bizans'ın yerini almaya aday yeni bir güç doğmuştu; ancak Dušan'ın 1355'teki ani ölümü bu devleti dağıtacaktı.",
-  kaynak:"Encyclopaedia Britannica, «Stefan Dušan» https://www.britannica.com/biography/Stefan-Dusan — «He was crowned emperor in April 1346.» ; el-kitabi", ic_not_t:"gün yalnız güvensiz kaynakta: 1346-04-16; güvenilir kaynağın tarihi: 1346-04; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
+  kaynak:"Hrvatska enciklopedija, «Uroš», https://enciklopedija.hr/clanak/uros — «Kada je njegov otac uzeo u travnju 1346. carski naslov, Uroš je bio okrunjen za »kralja svih Srba« i očeva suvladara.»", ic_not_t:"gün yalnız güvensiz kaynakta: 1346-04-16; güvenilir kaynağın tarihi: 1346-04; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)", kesinlik:"ay" },
 
 { kimlik:"m-008398","toprak":false,  t:"1347-02-02", b:"Kantakuzenos başkente girdi — iç savaş bitti", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],
@@ -285,7 +285,7 @@ window.KRONOLOJI_BIZANS = [
   d:"Trakya'nın kuzeyindeki en önemli şehir alınarak Balkan içlerine giden yol açıldı. Bizans'ın Avrupa'daki toprakları başkentin çevresindeki dar bir şeride indi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «1363'te Edirne ve Filibe'yi zaptettikten sonra Edirne'yi başşehir yapmak suretiyle» ; el-kitabi" },
 
-{ "gun": "Ağustos 1366", kimlik:"m-008621","toprak":true,  t:"1366-01-01", b:"Savoyalı Amadeo Gelibolu'yu geri aldı — tek Batı yardımı", tur:"toprak-kazanc",
+{ "ic_not": "BORC-0101C BALKAN-0101-13: Ağustos 1366 işlendi; alıntıda fail (Amadeo) adı yok. (gün kırılmaya bağlı, taşınmadı: 1366-08-01)", "gun": "Ağustos 1366", kimlik:"m-008621","toprak":true,  t:"1366-01-01", b:"Savoyalı Amadeo Gelibolu'yu geri aldı — tek Batı yardımı", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","savas","konu-askeri"],
   yer_id:"Gelibolu",
   d:"İmparatorun kuzeni olan Savoya kontu küçük bir haçlı filosuyla gelip Gelibolu'yu geri aldı ve Bulgarların elindeki imparatoru kurtardı. Bizans'ın Batı'dan gerçekten aldığı tek somut askerî yardım budur; kale 1376'da yeniden Osmanlılara verilecekti.",

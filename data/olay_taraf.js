@@ -2091,7 +2091,7 @@ window.OLAY_TARAF = {
  "1552-01-01|Zaporojye Kazakları Hortiça adasında ilk Seç'i kurdu": ["zaporojye"],
  "1555-01-01|Ptuj (Pettau) Salzburg'dan geri alınıp Habsburg Steiermark'ına katıldı": ["habsburg","salzburg-prens-basepiskoposlugu"],
  "1556-01-01|Moskova Çarlığı Astarhan'ı aldı — Aşağı Volga Rus denetimine girdi": ["astarhan","rusya"],
- "1558-01-01|Rusya Livonya'yı istilâ etti, Dorpat düştü": ["rusya","livonya-tarikati"],
+ "1558-07-19|Rusya Livonya'yı istilâ etti, Dorpat düştü": ["rusya","livonya-tarikati"],
  "1558-05-01|Narva Ruslarca alındı — Livonya Savaşı'nın ilk büyük şehri": ["rusya","livonya-tarikati"],
  "1558-07-19|Dorpat (Tartu) Ruslarca alındı": ["rusya","livonya-tarikati"],
  "1559-07-10|II. Henri öldü; II. François Fransa kralı oldu": ["fransa"],
