@@ -4710,3 +4710,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-511 (01.01.2027, HAVVA, harita gezisi): m-030124 (Kore, 19 Ekim 1950): Çin birliklerinin ilerleyişi durdurması bu günden sonra olmalı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-512 (01.01.2027, HAVVA, harita gezisi): m-031170 (Güney Kore, 26 Ekim 1979): Park'tan sonraki yönetimin anlatımı eksik, vekil başkan Choi Kyu-hah geçmiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-513 (01.01.2027, HAVVA, harita gezisi): Sokcho, Yangyang ve Dandong: 1945 sonrası Kore sınırı için yerleşim noktası yok. Nokta eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-514 (01.01.2027, HAVVA, harita gezisi): m-028476 (Tayvan, 1895): Baguashan çarpışmasının kamera yeri Taipei, oysa yer Changhua yakını olmalı; Taichung da 21 Ekim'e dek Formosa Cumhuriyeti'nde kalıyor. Dış kaynak denenmedi.
