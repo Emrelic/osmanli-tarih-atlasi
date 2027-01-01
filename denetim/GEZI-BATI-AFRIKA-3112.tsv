@@ -55,3 +55,6 @@ S-35	denyanke	1537-01-01#1	kesin	Denyanke Krallığı haritada hiç yok; künye 
 S-35	denyanke	1776-01-01#1	kamera	Torodbe devrimi maddesinde de kamera Uganda'ya gidiyor (odak_yer "Fort Portal").
 S-35	dendi	1591-01-01#1	kesin	Dendi Krallığı haritada hiç yok; künye 1591-1901 ama d:"dendi" taşıyan tek yerleşim yok (bütün dendi maddeleri). [veride teyitli]
 S-35	dendi	1591-01-01#1	kamera	Askia Nuh'un Dendi'ye çekilişi maddesinde kamera Timbuktu-Gao batısında geniş görünümde, Dendi (Nijer güneyi) merkeze gelmiyor (odak_yer "Gao").
+S-36	damagaram	1736-01-01#1	kesin	Damagaram'ın başkenti Zinder haritada Kanem-Bornu boyalı, Damagaram yalnız Gouré çevresinde (bütün damagaram karelerinde); veride Zinder 1281-1902 kanem-bornu, d:"damagaram" yalnız Gouré'de. [veride teyitli]
+S-36	damagaram	1899-01-01#1	kesin	Madde "Fransızlar Zinder'i aldı" diyor, harita Gouré çevresini Fransız yapıyor ama Zinder Kanem-Bornu kalıyor (veride Zinder 1902-01'e dek kanem-bornu; atlas içi çelişki). [veride teyitli]
+S-36	dahomey	1882-04-14#1	kuşku	Madde Porto-Novo himayesinin kurulduğunu söylüyor, harita Porto-Novo'yu Dahomey boyuyor; veride (yerlesimler_postit_357_360.js) Porto-Novo 1882-04-14'ten fransa-cumhuriyet, sonraki koşuda düzelmeli.
