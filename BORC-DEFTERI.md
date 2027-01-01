@@ -4686,3 +4686,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-487 (01.01.2027, HAVVA, harita gezisi): m-018581 (Yunan İç Savaşı, 1949): Grammos'un düşüşü 28 değil 30 Ağustos olabilir; verideki Oxford alıntısı 30 Ağustos diyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-488 (01.01.2027, HAVVA, harita gezisi): m-030920 (Yunanistan, 1973): Ioannidis darbesi yalnız eTwinning sayfasına ve gazeteye dayanıyor. Akademik kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-489 (01.01.2027, HAVVA, harita gezisi): m-030939 (Yunanistan, 1974): cuntanın düşüşü Vikipedi ve eTwinning'e dayanıyor. Akademik kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-490 (01.01.2027, HAVVA, harita gezisi): m-031848 (Doğu Slavonya, 1991-1995): Beli Manastir ve Ilok'un bu yıllardaki sahibi veride hiç yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-491 (01.01.2027, HAVVA, harita gezisi): m-031601 (Krajina, 1991-1995): Kostajnica, Cetingrad, Drežnik, Udbina, Jasenovac ve Erdut Krajina elinde olabilir, veride Hırvatistan. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-492 (01.01.2027, HAVVA, harita gezisi): Batı Slavonya ve Maslenica (m-031820, m-031821, m-031694): Okučani ve Pakrac için yerleşim noktası yok, 1993 ve 1995'teki el değişimleri haritada görünmüyor. Nokta eklenmedi.
