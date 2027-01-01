@@ -77,3 +77,13 @@ D-16	KRONOLOJI_IRAN:1649-01-01:0	1649-01-01	kuşku	Kandehar'ın Babürlülerden 
 D-16	KRONOLOJI_IRAN:1709-01-01:0	1709-01-01	kuşku	Mir Veys Han'ın Kandehar isyanı (1709-01-01) maddesi; o gün Kandehar Safevî boyalı, veride Galzay 1709-04-21'de başlıyor.
 D-16	KRONOLOJI_IRAN:1729-01-01:0	1729-01-01	kuşku	Nadir Han'ın İsfahan'ı geri alması (1729-01-01) maddesi; veride İsfahan 1729-11-16'ya dek Galzay, o gün değişim görünmez.
 D-16	KRONOLOJI_IRAN:1914-11-01:0	1914-11-01	kuşku	I. Dünya Savaşı'nda tarafsızlık (fiilen işgal edildi, 1914-11-01) maddesi; haritada İran'da işgal gösterilmiyor, Tebriz veride düz Kaçar (yalnız 1918 Osmanlı işgali var).
+D-17	KRONOLOJI_ISPANYA:1800-01-01:0	1800-01-01	kamera	Üçüncü San Ildefonso Antlaşması (Louisiana'nın Fransa'ya geri verilmesi) maddesi; kamera Madrid'de, Louisiana karede yok.
+D-17	KRONOLOJI_ISVEC:1629-09-16:0	1629-09-16	kesin	Altmark Ateşkesi (Prusya limanları İsveç'e geçti, 1629) maddesi; Elbing ve Marienburg düz Lehistan boyalı, İsveç sahipliği ya da işgali yok (veride isg yok).
+D-17	KRONOLOJI_ISVEC:1814-01-14:0	1814-01-14	kamera	Kiel Antlaşması (Norveç İsveç'e) maddesi; kamera Kiel/Schleswig'de, Norveç karede yok.
+D-17	KRONOLOJI_KARAKOYUNLU:1366-01-01:0	1366-01-01	kuşku	Celâyirli Üveys Musul'u geri aldı (1366) maddesi; veride Musul 1340'tan 1411'e kesintisiz Celâyirli, önceki kayıp ve geri alış haritada görünmez.
+D-17	KRONOLOJI_KARAKOYUNLU:1375-06-02:0	1375-06-02	kesin	Bayram Hoca Musul'u kuşatmayla geri aldı (1375-06-02) maddesi; Musul Celâyirli boyalı kalıyor (veride Karakoyunlu dönemi yok).
+D-18	KRONOLOJI_KARAKOYUNLU:1388-01-01:0	1388-01-01	kuşku	Kara Mehmed Tebriz'e girdi (1388) maddesi; Tebriz Timurlu boyalı kalıyor (veride 1386-1408 kesintisiz Timurlu, geçici ele geçiriş yok).
+D-18	KRONOLOJI_KARAKOYUNLU:1428-01-01:0	1428-01-01	kesin	Zencan ve Kazvin ilhakı (1428) maddesi; Kazvin Timurlu boyalı (veride Timurlu 1452-01-01'e dek), Zencan zaten 1410'dan Karakoyunlu.
+D-18	KRONOLOJI_KARAKOYUNLU:1440-01-01:0	1440-01-01	kuşku	Cihan Şah Tiflis'i fethetti (1440) maddesi; Tiflis Gürcistan boyalı, değişim görünmüyor (veride Gürcistan 1490'a dek).
+D-18	KRONOLOJI_KARAKOYUNLU:1447-03-12:0	1447-03-12	kesin	Şâhruh'un ölümü, Sultâniye ve Kazvin'in ilhakı (1447-03-12) maddesi; Kazvin Timurlu boyalı kalıyor (veride 1452'ye dek), Sultâniye zaten 1408'den Karakoyunlu.
+D-18	KRONOLOJI_KIRIM:1552-01-01:0	1552-01-01	kuşku	IV. İvan'ın Kazan'ı işgali (1552-01-01) maddesi; o gün Kazan Hanlığı boyalı, veride değişim 1552-10-02 (madde günü ile kırılma ayrı).
