@@ -4816,3 +4816,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-617 (01.01.2027, HAVVA, harita gezisi): m-031623 (Maastricht, 1992): Avrupa Birliği'nin kuruluşu imza gününe yazılmış, yürürlük günü 1 Kasım 1993 için madde yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-618 (01.01.2027, HAVVA, harita gezisi): m-017154 (Timor, 1916): Noemuti veride 1 Ocak'ta, maddede 17 Ağustos'ta el değiştiriyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-619 (01.01.2027, HAVVA, harita gezisi): m-017361 (Hudeyde, 1918): veride İngiliz işgali 30 Ekim'den başlıyor, fiilî çıkarma daha geç olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-620 (01.01.2027, HAVVA, harita gezisi): m-029340 (Büyük Taarruz, 1922): madde 26 Ağustos'ta başlangıçla Dumlupınar bozgununu birlikte anlatıyor, bozgun 30 Ağustos olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-621 (01.01.2027, HAVVA, harita gezisi): m-017665 (Ankara İtilafnamesi, 1921): Payas ve Nusaybin'de Fransız işgali kaynaksız olarak imza günü (20 Ekim) bitiyor; öteki Kilikya şehirleri Aralık 1921 - Ocak 1922'de boşaltılmış. Dış kaynak denenmedi.
