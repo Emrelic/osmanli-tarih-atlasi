@@ -6482,11 +6482,12 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 
 ## BULGARTABI-0101 (1 Ocak 2027; Bulgaristan tâbiliği 19 Nisan 1909’a dek)
 
-- [ ] B-BULGARTABI-0101-1 (denenmedi): Protokol metni (mjp.univ-perp.fr) bu turda yeniden açılmadı, önceki atlas okumasına dayanıldı; gün Miller 1923, s. 485’te (Bâbıâli) ve Marriott 1917, s. 372’de (archive.org easternquestionh0000marr; denetçi easternquestionh00marr nüshasında bulamadı) okundu (Marriott tanımayı Osmanlı meclisine bağlar, atlas protokole).
-- [ ] B-BULGARTABI-0101-2 (denenmedi): 1908-10-05 öncesi ve sonrası ayrılan sınır hatları (kronoloji hat kayıtları, d1908-bg-bagimsiz-eski, g3-bg-ro-*-p3/p4, av-srb-bg-timok-*) ilan gününde bırakıldı; fiilî sınır kaydıdır, sahiplik değildir.
+- [ ] B-BULGARTABI-0101-1 (denenmedi): Protokol metni (mjp.univ-perp.fr) bu turda yeniden açılmadı, önceki atlas okumasına dayanıldı; gün Miller 1923, s. 485’te (Bâbıâli) ve Marriott 1917, s. 372’de (archive.org easternquestionh0000marr) okundu (Marriott tanımayı Osmanlı meclisine bağlar, atlas protokole).
+- [x] B-BULGARTABI-0101-2 (denenmedi): 1908-10-05 öncesi ve sonrası ayrılan sınır hatları (kronoloji hat kayıtları, d1908-bg-bagimsiz-eski, g3-bg-ro-*-p3/p4, av-srb-bg-timok-*) ilan gününde bırakıldı; fiilî sınır kaydıdır, sahiplik değildir. (KAPANDI, 1 Ocak 2027: hatlar 19 Nisan 1909’a alındı, d1908-bg-bagimsiz-eski tarafı tâbi prenslik oldu)
 - [ ] B-YUNANISYAN-0101-15 (bulunamadı): Rusların Navarin’i 1770’te bıraktığı gün; Finlay s. 314 yalnız mayıs sonundan sonra olduğunu gösterir, 1 Haziran ay hassasiyetiyle yazıldı. Arkadia, Kalamata, Mizistre ve Gastuni’deki kısa Rus varlığı (Iorga IV) haritaya işlenmedi: denenmedi.
 
 ## BOSNATANIMA-0101 (1 Ocak 2027; Bosna-Hersek 26 Şubat 1909’a dek Osmanlı `d:` + `isg:`)
 
 - [ ] B-BOSNATANIMA-0101-1 (açılamadı): Protokolün kendi metni bu turda okunmadı (TDV ve DergiPark kapalı); gün Miller 1923, s. 483 ile Gönenç Öz 2021’in yerel kopyasından. Miller, Osmanlı meclisinin anlaşmayı 6 Nisan 1909’da onayladığını da yazar; ölçü imzadaki tanımadır.
-- [ ] B-BOSNATANIMA-0101-2 (denenmedi): Sınır hattı kayıtları (d1878-bs-*, av-srb-bih-drina-*, av-dalmacya-1878, av-dubrovnik-1878, av-hirvat-bosna-1878) ilhak ilanının gününde (5-6 Ekim 1908) bırakıldı; `osmanli` taraflı olanlar 26 Şubat 1909’a uzatılmalı mı, motor ve sınıf dizini etkisiyle birlikte bakılmalı.
+- [x] B-BOSNATANIMA-0101-2 (denenmedi): Sınır hattı kayıtları (d1878-bs-*, av-srb-bih-drina-*, av-dalmacya-1878, av-dubrovnik-1878, av-hirvat-bosna-1878) ilhak ilanının gününde (5-6 Ekim 1908) bırakıldı; `osmanli` taraflı olanlar 26 Şubat 1909’a uzatılmalı mı, motor ve sınıf dizini etkisiyle birlikte bakılmalı. (KAPANDI, 1 Ocak 2027: hatlar 26 Şubat 1909’a alındı)
+- [ ] B-HATESLE-0101-1 (denenmedi): `data/sinir_sinif_dizini.js` d_sinirlar dosyalarından geride; üreteci yaklaşık 1.800 satır fark veriyor. Yalnız günü değişen ve dizinde bulunan 9 hattın satırı üreteç çıktısından alındı; öteki 9 hat dizinde hiç yok; tam yenileme ayrı iş. 8a defterindeki (`denetim/DEGISMEZ-0086-defter.json`) 1908-10-04/05 günlü hat anahtarları da tam denetlede yeniden ölçülmeli.
