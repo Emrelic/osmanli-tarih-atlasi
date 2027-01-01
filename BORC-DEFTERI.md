@@ -4867,3 +4867,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-668 (01.01.2027, HAVVA, harita gezisi): m-009858 (Yayça, 1463): teslim günü 16 Aralık mı, 25-26 Aralık mı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-669 (01.01.2027, HAVVA, harita gezisi): m-024522 ve m-009605 (İzladi, 1443): biri Osmanlı bozgunu, öteki Osmanlı'nın tutunduğunu söylüyor; hangisi doğru. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-670 (01.01.2027, HAVVA, harita gezisi): m-007753 (Trablusşam, 1289): şehrin yeniden kuruluşu fetih gününe yazılmış. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-671 (01.01.2027, HAVVA, harita gezisi): Halep, 1920: Fransızların girişi 23 Temmuz olabilir, veride 25 Temmuz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-672 (01.01.2027, HAVVA, harita gezisi): m-029136 (Aşkabat, 1919): şehrin boşaltılması 9 Temmuz olabilir, veride 15 Temmuz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-673 (01.01.2027, HAVVA, harita gezisi): Lübnan, 23 Mayıs 1926: boya "Büyük Lübnan"dan genel manda rengine dönüyor; cumhuriyetin ilanıyla uygun mu. Dış kaynak denenmedi.
