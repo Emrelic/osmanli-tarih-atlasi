@@ -3510,7 +3510,7 @@ Hollanda Doğu Hint Adaları'nın teslimi: Ricklefs ve Canon van Nederland 8 Mar
 Qing'in Tibet'teki konumu: TDV «tibet» 1720'den sonra doğrudan yönetim, 1751'de vasal devlet · Petech 1972 s. 260 himaye (1751-1912), 1721-1723 daha sıkı himaye · Snellgrove-Richardson 1968 üst hükümdarlık, antlaşmasız · Teichman 1922 s. 2-7 üst egemenlik altında Dalay Lama yönetimi, içişlerinde özerk. KARAR: üç bağımsız kaynakla himaye; yerleşimler Tibet'te, bağlılık künyede.
 
 ## Ç-DOGUASYA3-0101-3 (m-030280, 1 Ocak 2027)
-Tibet Özerk Bölgesi Hazırlık Komitesi: ICJ 1959 raporu bir satırda açılışı 1 Ekim 1955'e koyar, başka satırda 22 Nisan 1957'yi ilk yıl dönümü sayar. KARAR: 22 Nisan 1956, ikinci kaynak okunmadı.
+Tibet Özerk Bölgesi Hazırlık Komitesi: ICJ 1959 raporunun kronolojisi açılışı 1 Ekim 1955'e koyar; aktardığı iki resmî metin «On April 22, 1956 … formally inaugurated» der. KARAR: 22 Nisan 1956, ikinci kaynak okunmadı.
 
 ## Ç-DOGUASYA3-0101-4 (m-991845, 1 Ocak 2027)
 Batı Tibet'in Lhasa'ya bağlanması: Petech 1678-1683 (savaş 1681-1683) · Z. Ahmad 1679-1684 (Petech dipnotundan) · Snellgrove-Richardson kronolojisi 1684. KARAR: 1683, yıl düzeyi.

@@ -153,6 +153,11 @@
    "t": "1942-01-11"
   },
   {
+   "kimlik": "m-232303",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1942-03-09"
+  },
+  {
    "kimlik": "m-991840",
    "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
    "t": "1918-08-16",
@@ -181,6 +186,12 @@
    "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
    "t": "1609-05-04",
    "eski_t": "1609-01-01"
+  },
+  {
+   "kimlik": "m-991855",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1942-02-10",
+   "yeni": true
   },
   {
    "kimlik": "m-008505",
@@ -256,6 +267,12 @@
    "kimlik": "m-991853",
    "dosya": "data/kronoloji_sinir_asya.js",
    "t": "1912-08-20",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-991854",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1909-12-01",
    "yeni": true
   },
   {
