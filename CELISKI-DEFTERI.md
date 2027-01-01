@@ -3403,3 +3403,6 @@ TDV «Cenne»: N’golo Dyara zamanında bir ara · UNESCO General History of Af
 
 ## Ç-BORC-AFRIKA-METIN-0101-91 (m-028014, 1 Ocak 2027)
 Yangala'nın Mbunza'nın yerine geçirilmesi: kayıt 1873 (Keim, Vikipedi/blog aktarımı, okunmadı); Lotar ve Coosemans, Biographie Coloniale Belge II (1951) col. 732-734: 1874. DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-BORC-AFRIKA-METIN-0101-170 (m-016390, 1 Ocak 2027)
+Derviş direnişinin başlangıcı: TDV «somali» ve atlas 1889; Library of Congress Somalia Country Study: 1899-1920. DURUM: AÇIK (atlas değiştirilmedi).
