@@ -1710,6 +1710,8 @@ Kuaytî kıyısı (Şihr-Mükellâ) 1914: TDV *Hadramut* «Kuaytîler'in idaresi
 - Treccani, Enciclopedia Italiana «Tlemcen» (okundu 27.12.2026): «fu dal 1555 occupata da questi ultimi».
 - Kırılma TAŞINMADI. TDV okunup 1553 doğrulanırsa Tilimsan grubunun d: kırılması ve madde birlikte taşınır. AÇIK.
 
+Ek (1 Ocak 2027, DUZELT-HAVVA1850-0101): E. Mercier, Histoire de l’Afrique septentrionale III, s. 71-72 Ocak 1552 verir. Harita 1552 kaldı; 1553 günlü ikiz kayıt (m-025235) m-011206’ya birleştirildi.
+
 ## Pîrî Reis'in idam yılı: 1553 sonu / 1554 (post-it #579, 27.12.2026)
 - TDV `piri-reis` alıntısı (m-011245): 960 sonları (1553 sonları). Kaldırılan m-011248: 1554 (kaynak alanı yalnız `piri-reis`). Madde 1553'te bırakıldı; yeni hakem aranmadı. AÇIK.
 
@@ -3400,3 +3402,15 @@ TDV «Senûsiyye»: 1 Aralık 1916 - 3 Mart 1917 kurtarıldı · UNESCO General 
 
 ## Ç-AFRIKA3-0101-6 — Cenne 1766-1790 Bambara mıydı (1 Ocak 2027, DUZELT-AFRIKA3-0101)
 TDV «Cenne»: N’golo Dyara zamanında bir ara · UNESCO General History of Africa V (PDF s. 335): garnizon XVIII. yüzyıl boyunca rahatsız edilmedi. KARAR: TDV dönemi kaldı. DURUM: AÇIK.
+
+## Ç-HAVVA1850-0101-1 — Tilimsan 1511: İspanyol işgali mi, vasallık mı (1 Ocak 2027, DUZELT-HAVVA1850-0101)
+TDV «Tilimsân»: şehir 1511’de İspanyolların eline geçti, 1517’de Oruç Reis kurtardı · E. Mercier, Histoire de l’Afrique septentrionale II-III: Zeyyânî sultanı 1512’de İspanya’ya vergi ödeyen vasal oldu. KARAR: harita Zeyyânî kaldı, başlık vasallığı söyler. DURUM: AÇIK.
+
+## Ç-HAVVA1850-0101-2 — II. Mwanga tahta ne zaman döndü: 1889 / 1890 (1 Ocak 2027, DUZELT-HAVVA1850-0101)
+TDV «Uganda»: 1888’deki sürgünden iki yıl sonra · UNESCO General History of Africa VII, s. 162: 1889. KARAR: Şubat 1890 (TDV ile uyumlu; ilk dönüş 1889’da olmuş olabilir). DURUM: AÇIK.
+
+## Ç-HAVVA1850-0101-3 — Segu Fransızlara ne zaman geçti: 1890 / 1893 (1 Ocak 2027, DUZELT-HAVVA1850-0101)
+UNESCO General History of Africa VII kendi içinde iki ay verir: s. 122 «in April 1890», s. 126 «In March 1890» Archinard Segu’yu aldı · atlasın TDV’ye dayanan kaydı: 1893. KARAR: TDV günü kaldı (TDV’ye karşı ikinci bağımsız kaynak okunmadı). DURUM: AÇIK.
+
+## Ç-HAVVA1850-0101-4 — Cerbe 1347-1360’lar kimindi (1 Ocak 2027, DUZELT-HAVVA1850-0101)
+TDV «Cerbe»: 1334’ten 1480’e dek Hafsî (haritanın dayanağı) · TDV «Ammâroğulları»: 1347’de Muhammed b. Sâbit adayı aldı (m-023926); aynı madde 1355’te «Kābis ve Cerbe hâkimi» İbn Mekkî’yi verir (m-594002) · E. Mercier, Histoire de l’Afrique septentrionale II: Hafsî komutanı adayı İbn Mekkî’den 1360’ların başında aldı (OCR’de yıl bozuk). KARAR: harita Hafsî kaldı (TDV’ye karşı iki bağımsız okunmuş kaynak yok). Sıradaki kaynak: İbn Haldûn, de Slane çevirisi. DURUM: AÇIK.

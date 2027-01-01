@@ -1,0 +1,562 @@
+{
+ "not": "HAVVA1850 paketi (01.01.2027): metni, günü değişen, yeni ya da silinen maddeler",
+ "maddeler": [
+  {
+   "kimlik": "m-028730",
+   "dosya": "data/devletler.js",
+   "t": "1906-09-01",
+   "eski_t": "1906-01-01"
+  },
+  {
+   "kimlik": "m-028772",
+   "dosya": "data/devletler.js",
+   "t": "1909-08-18"
+  },
+  {
+   "kimlik": "m-028427",
+   "dosya": "data/devletler.js",
+   "t": "1894-01-01"
+  },
+  {
+   "kimlik": "m-027844",
+   "dosya": "data/devletler.js",
+   "t": "1866-04-11"
+  },
+  {
+   "kimlik": "m-027918",
+   "dosya": "data/devletler.js",
+   "t": "1868-03-12"
+  },
+  {
+   "kimlik": "m-027900",
+   "dosya": "data/devletler.js",
+   "t": "1874-01-01",
+   "eski_t": "1868-01-01"
+  },
+  {
+   "kimlik": "m-028243",
+   "dosya": "data/devletler.js",
+   "t": "1885-05-12"
+  },
+  {
+   "kimlik": "m-027647",
+   "dosya": "data/devletler.js",
+   "t": "1855-06-11"
+  },
+  {
+   "kimlik": "m-027764",
+   "dosya": "data/devletler.js",
+   "t": "1862-01-01"
+  },
+  {
+   "kimlik": "m-028138",
+   "dosya": "data/devletler.js",
+   "t": "1880-01-01"
+  },
+  {
+   "kimlik": "m-027695",
+   "dosya": "data/devletler.js",
+   "t": "1858-08-02"
+  },
+  {
+   "kimlik": "m-027639",
+   "dosya": "data/devletler.js",
+   "t": "1855-06-25",
+   "eski_t": "1855-01-01"
+  },
+  {
+   "kimlik": "m-029106",
+   "dosya": "data/devletler.js",
+   "t": "1919-04-13"
+  },
+  {
+   "kimlik": "m-028341",
+   "dosya": "data/devletler.js",
+   "t": "1890-02-01",
+   "eski_t": "1890-01-01"
+  },
+  {
+   "kimlik": "m-027891",
+   "dosya": "data/devletler.js",
+   "t": "1867-07-01"
+  },
+  {
+   "kimlik": "m-028364",
+   "dosya": "data/devletler.js",
+   "t": "1891-04-27",
+   "eski_t": "1891-01-01"
+  },
+  {
+   "kimlik": "m-030135",
+   "dosya": "data/devletler.js",
+   "t": "1951-02-18"
+  },
+  {
+   "kimlik": "m-028628",
+   "dosya": "data/devletler.js",
+   "t": "1901-01-01"
+  },
+  {
+   "kimlik": "m-029951",
+   "dosya": "data/devletler.js",
+   "t": "1947-08-15"
+  },
+  {
+   "kimlik": "m-028187",
+   "dosya": "data/devletler.js",
+   "t": "1883-01-01"
+  },
+  {
+   "kimlik": "m-027897",
+   "dosya": "data/devletler.js",
+   "t": "1867-10-21"
+  },
+  {
+   "kimlik": "m-027340",
+   "dosya": "data/devletler.js",
+   "t": "1836-11-01",
+   "eski_t": "1836-01-01"
+  },
+  {
+   "kimlik": "m-028159",
+   "dosya": "data/devletler.js",
+   "t": "1881-03-25"
+  },
+  {
+   "kimlik": "m-027690",
+   "dosya": "data/devletler.js",
+   "t": "1858-06-17"
+  },
+  {
+   "kimlik": "m-028228",
+   "dosya": "data/devletler.js",
+   "t": "1884-01-01",
+   "eski_t": "1884-12-26"
+  },
+  {
+   "kimlik": "m-030180",
+   "dosya": "data/devletler.js",
+   "t": "1953-01-01"
+  },
+  {
+   "kimlik": "m-027560",
+   "dosya": "data/devletler.js",
+   "t": "1850-01-01"
+  },
+  {
+   "kimlik": "m-028384",
+   "dosya": "data/devletler.js",
+   "t": "1892-03-06",
+   "eski_t": "1892-01-01"
+  },
+  {
+   "kimlik": "m-028012",
+   "dosya": "data/devletler.js",
+   "t": "1873-01-01"
+  },
+  {
+   "kimlik": "m-027736",
+   "dosya": "data/devletler.js",
+   "t": "1861-03-01",
+   "eski_t": "1861-01-01"
+  },
+  {
+   "kimlik": "m-025221",
+   "dosya": "data/devletler.js",
+   "t": "1551-01-01"
+  },
+  {
+   "kimlik": "m-017765",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1923-12-21"
+  },
+  {
+   "kimlik": "m-992701",
+   "dosya": "data/kronoloji_cok_cezayir.js",
+   "t": "1836-01-13",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-016284",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1884-01-01"
+  },
+  {
+   "kimlik": "m-016085",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1876-01-01"
+  },
+  {
+   "kimlik": "m-016285",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1884-01-01"
+  },
+  {
+   "kimlik": "m-015538",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1852-12-20"
+  },
+  {
+   "kimlik": "m-992702",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1852-04-14",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-015952",
+   "dosya": "data/kronoloji_cok_ince_kuzey_amerika.js",
+   "t": "1870-07-15"
+  },
+  {
+   "kimlik": "m-015557",
+   "dosya": "data/kronoloji_cok_orta_asya2.js",
+   "t": "1854-02-01",
+   "eski_t": "1853-12-11"
+  },
+  {
+   "kimlik": "m-016289",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1884-01-01",
+   "eski_t": "1884-01-02"
+  },
+  {
+   "kimlik": "m-016370",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1888-01-01",
+   "eski_t": "1888-01-02"
+  },
+  {
+   "kimlik": "m-016475",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1894-06-18"
+  },
+  {
+   "kimlik": "m-016595",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1900-01-01"
+  },
+  {
+   "kimlik": "m-039058",
+   "dosya": "data/kronoloji_ingiltere_birlesik2.js",
+   "t": "1857-12-06"
+  },
+  {
+   "kimlik": "m-008576",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1360-01-01"
+  },
+  {
+   "kimlik": "m-010511",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1511-01-01"
+  },
+  {
+   "kimlik": "m-010862",
+   "dosya": "data/kronoloji_kuzeyafrika.js",
+   "t": "1529-01-01"
+  },
+  {
+   "kimlik": "m-039114",
+   "dosya": "data/kronoloji_romanya_a.js",
+   "t": "1877-04-26"
+  },
+  {
+   "kimlik": "m-039117",
+   "dosya": "data/kronoloji_romanya_a.js",
+   "t": "1878-11-26"
+  },
+  {
+   "kimlik": "m-015606",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1856-03-24"
+  },
+  {
+   "kimlik": "m-015717",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1860-11-01"
+  },
+  {
+   "kimlik": "m-016172",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1878-07-13",
+   "eski_t": "1878-08-03"
+  },
+  {
+   "kimlik": "m-018573",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-03-01"
+  },
+  {
+   "kimlik": "m-018611",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1954-11-01"
+  },
+  {
+   "kimlik": "m-027646",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1855-05-01",
+   "eski_t": "1855-05-07"
+  },
+  {
+   "kimlik": "m-016188",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1879-05-24"
+  },
+  {
+   "kimlik": "m-015632",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1857-09-21"
+  },
+  {
+   "kimlik": "m-015135",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1832-03-01"
+  },
+  {
+   "kimlik": "m-011617",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1577-03-20",
+   "eski_t": "1577-01-01"
+  },
+  {
+   "kimlik": "m-028103",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1878-07-13",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027308",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1833-07-17",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027297",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1832-11-22",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027358",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1837-05-30",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027453",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1843-05-16",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028249",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1885-09-18",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027964",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1871-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-023843",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1337-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025235",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1553-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028632",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1901-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028639",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1901-09-02",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028640",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1901-09-02",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027957",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1870-07-15",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028207",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1884-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028227",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1884-10-18",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028301",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1888-08-02",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028615",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1900-03-10",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-944107",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1860-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027845",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1866-04-11",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027278",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1832-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028158",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1881-03-25",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-030056",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1949-03-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027618",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1853-12-11",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028516",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1897-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028287",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1887-12-16",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-030231",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1954-10-31",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027605",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1852-12-20",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025354",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1574-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027917",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1868-03-12",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027956",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1870-05-12",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027959",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1870-07-15",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027749",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1861-04-12",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027611",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1853-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-028386",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1892-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-039570",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1708-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-010859",
+   "eski_dosya": "data/kronoloji_cok_ince_misir_orta_asya.js",
+   "eski_t": "1529-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-016593",
+   "eski_dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
+   "eski_t": "1900-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-017763",
+   "eski_dosya": "data/kronoloji_guney_asya.js",
+   "eski_t": "1923-10-29",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-011624",
+   "eski_dosya": "data/kronoloji_sinir_afrika.js",
+   "eski_t": "1577-03-20",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-015556",
+   "eski_dosya": "data/kronoloji_sinir_nokta2.js",
+   "eski_t": "1853-12-11",
+   "silindi": true
+  }
+ ]
+}

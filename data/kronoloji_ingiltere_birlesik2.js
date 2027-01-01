@@ -90,8 +90,8 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
 { taraflar: ["ingiliz-hindistani"], kimlik:"m-039058","toprak":true,  t:"1857-12-06", b:"Campbell Kanpur'u geri aldı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","isyan","ingiltere","hindistan","konu-askeri"],
   yer_id:"Kanpûr",
-  d:"Sir Colin Campbell'ın ordusu Tatya Tope'un yeniden işgal ettiği Kanpur'u (Cawnpore) geri aldı; ağır deniz topları belirleyici oldu. Hint İsyanı'nın Gwalior'daki yenilgiyle fiilen bittiği sayılır.",
-  kaynak:"National Army Museum, «Decisive events of the Indian Rebellion» https://www.nam.ac.uk/explore/decisive-events-indian-mutiny — Cawnpore: Campbell'ın kuvvetleri 6 Aralık 1857'de şehri geri aldı; «Campbell's heavy naval guns were the decisive factor»; «The rebel defeat in Gwalior effectively ended the rising»",
+  d:"Sir Colin Campbell’ın ordusu Tatya Tope’un yeniden işgal ettiği Kanpur’u (Cawnpore) geri aldı; ağır deniz topları belirleyici oldu. Ayaklanma ertesi yıl, haziran 1858’deki Gvalyar yenilgisiyle fiilen sona erdi.",
+  kaynak:"National Army Museum, «Decisive events of the Indian Rebellion» https://www.nam.ac.uk/explore/decisive-events-indian-mutiny — Cawnpore: Campbell'ın kuvvetleri 6 Aralık 1857'de şehri geri aldı; «Campbell's heavy naval guns were the decisive factor»; «The rebel defeat in Gwalior effectively ended the rising» · The Imperial Gazetteer of India, XII (Oxford 1908; archive.org nüshası, okundu 1.01.2027), Gwalior: şehir 19 Haziran 1858’de alındı",
   ic_not:"Gün sayfada paraphrase olarak okundu (tek kaynak, ikinci teyit yok). Lucknow'un 16-22 Kasım 1857 tahliyesi ve 14 Mart 1858 temizliği ayrı maddelerdir, yazılmadı." },
 
 { taraflar: ["zulu-kralligi", "ingiltere"], kimlik:"m-039118","toprak":false,  t:"1879-01-22", b:"Isandlwana Savaşı — Zulular İngiliz kolunu yok etti", tur:"savas",

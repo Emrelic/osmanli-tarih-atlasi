@@ -17,19 +17,19 @@
 
 window.KRONOLOJI_COK_1923_1945 = [
 
-{ kimlik:"m-017765","toprak":true,  t:"1923-12-21",
+{ kimlik:"m-017765","ic_not":"ASYA-METIN-0101 aynı birleştirmeyi yapıyor (m-017763)","ic_not_ikiz":"HAVVA1850-0101: 1923-10-29 «Nepal, İngiltere ile tam bağımsızlığını tanıyan antlaşmayı müzakere ediyordu» kaydı aynı olaydı, buraya birleştirildi. Eski metni: I. Dünya Savaşı'nda İngiltere'ye verilen asker desteğinin karşılığı olarak Nepal'in bağımsızlığını açıkça tanıyan antlaşma bu yıl içinde imzalandı (21 Aralık 1923). Krallık, Hint alt kıtasında hiç sömürgeleşmeden kalan tek büyük devlet olarak kaldı. Birleşen kaydın kaynağı: nepal (TDV): \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923)\". ic_not_d: Atlasın ufku 29 Ekim 1923'te bittiği için madde bu güne yerleştirildi; antlaşmanın gerçek tarihi metinde açıkça yazılıdır. · LAB-3112 d’den taşındı: [Nepal — Rana].","toprak":true,  t:"1923-12-21",
   b:"İngiltere-Nepal Dostluk Antlaşması: Nepal'in bağımsızlığı teyit edildi",
   tur:"bagimsizlik",
-  onem:4,
-  dunya:2,
+  onem:5,
+  dunya:3,
   kapsam:"dis",
   etiket:["antlasma", "bagimsizlik", "konu-diplomasi"],
   taraflar:["nepal", "ingiltere", "ingiliz-hindistani"],
   gun:"21 Aralık 1923 (Gurkha Museum)",
   yer:"Katmandu (Singha Durbar)", yer_id:"Katmandu",
   yer_kon:[27.7, 85.32],
-  d:"Rana başbakanı Çandra Şumşer ile İngiliz elçisi William O'Connor Katmandu'daki Singha Durbar'da Sürekli Barış ve Dostluk Antlaşması'nı imzaladı. Antlaşma Nepal'in bağımsızlığını ve İngiliz Hindistanı ile özel ilişkisini teyit etti; Nepal böylece Hint prensliklerinden ayrı bir devlet olarak tanındı.",
-  kaynak:"The Gurkha Museum (Winchester), 'The Anglo-Nepal Treaty of 1923' https://thegurkhamuseum.co.uk/blog/the-anglo-nepal-treaty-of-1923/ : \"The Treaty of Friendship was signed with the UK on 21 December 1923 at the Singha Durbar (Lion's Palace) in Kathmandu.\" · LOC Nepal 'The Ranas' http://countrystudies.us/nepal/15.htm : \"A Treaty of Perpetual Peace and Friendship signed in 1923 confirmed the independence of Nepal and its special relationship with British India.\" · TDV 'Nepal' https://islamansiklopedisi.org.tr/nepal : \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923).\"",
+  d:"Rana başbakanı Çandra Şumşer ile İngiliz elçisi William O'Connor Katmandu'daki Singha Durbar'da Sürekli Barış ve Dostluk Antlaşması'nı imzaladı. Antlaşma Nepal'in bağımsızlığını ve İngiliz Hindistanı ile özel ilişkisini teyit etti; Nepal böylece Hint prensliklerinden ayrı bir devlet olarak tanındı. Antlaşma, Birinci Dünya Savaşı’nda verilen asker desteğinin karşılığıydı.",
+  kaynak:"The Gurkha Museum (Winchester), 'The Anglo-Nepal Treaty of 1923' https://thegurkhamuseum.co.uk/blog/the-anglo-nepal-treaty-of-1923/ : \"The Treaty of Friendship was signed with the UK on 21 December 1923 at the Singha Durbar (Lion's Palace) in Kathmandu.\" · LOC Nepal 'The Ranas' http://countrystudies.us/nepal/15.htm : \"A Treaty of Perpetual Peace and Friendship signed in 1923 confirmed the independence of Nepal and its special relationship with British India.\" · TDV 'Nepal' https://islamansiklopedisi.org.tr/nepal : \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923).\" · TDV «Nepal»: «Nepal I. Dünya Savaşı’nın ardından tam bağımsızlığını ilân etti (1923)» (birleşen kayıttan)",
   ic_not_d:"Kaynak: Gurkha Müzesi (kurumsal müze, sayfa 'blog' bölümünde ama müzenin kendi yayını)." },
 
 { kimlik:"m-017768","toprak":true,  t:"1924-01-11",
