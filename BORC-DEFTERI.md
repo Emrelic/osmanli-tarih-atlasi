@@ -4569,3 +4569,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-370 (01.01.2027, HAVVA, harita gezisi): m-027297 (Abdülkadir): Medea, Miliana, Şerşel, Dellîs ve öteki yerler ilan günü emirliğe geçiyor, fiilî giriş günleri belirsiz. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-371 (01.01.2027, HAVVA, harita gezisi): m-027453 (Abdülkadir, 1843): Fas'a sığınma, Smala baskınıyla aynı güne (16 Mayıs 1843) yazılmış. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-372 (01.01.2027, HAVVA, harita gezisi): m-027465 / m-027505 (Abdülkadir): emirliğin toprağı 1844-05-08'de bitiyor, devlet 1847-12-23'e kadar sürüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-373 (01.01.2027, HAVVA, harita gezisi): m-028235 (Hindistan Ulusal Kongresi, 1885): 1 Ocak yer tutucu görünüyor, asıl gün Aralık sonu olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-374 (01.01.2027, HAVVA, harita gezisi): m-039058 (Kanpur, 1857): "Gwalior yenilgisiyle isyan fiilen bitti" cümlesi başka bir tarihe ait olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-375 (01.01.2027, HAVVA, harita gezisi): manipur künyesi: 1891'den sonra İngiliz himayesi için etiket yok. Dış kaynak denenmedi.
