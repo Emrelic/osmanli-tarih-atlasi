@@ -14,10 +14,38 @@
   "alan": "b"
  },
  {
+  "kimlik": "m-627001",
+  "dosya": "data/devletler.js",
+  "t": "1842-01-01",
+  "b": "Yâr Muhammed Han, Kâmrân Şah'ı öldürtüp Herat'ta kendi yönetimini kurdu.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-128201",
+  "dosya": "data/devletler.js",
+  "t": "1282-03-30",
+  "b": "Palermo ayaklanıp komün kurdu; ayaklanan Sicilya şehirleri Palermo'da ortak meclis topladı.",
+  "alan": "b"
+ },
+ {
   "kimlik": "m-128202",
   "dosya": "data/devletler.js",
   "t": "1282-04-28",
   "b": "Messina da ayaklanıp Anjou yönetimini attı.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-649002",
+  "dosya": "data/devletler.js",
+  "t": "1814-12-26",
+  "b": "Geçici hükümet Sardinya'ya katılma kararını protesto ederek çekildi; İngiliz temsilciler Cenova'yı ocak başında Sardinya'ya devretti.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-156712",
+  "dosya": "data/devletler.js",
+  "t": "1806-01-01",
+  "b": "Hessen-Darmstadt, Ren Konfederasyonu'na katıldı ve büyük dükalık oldu.",
   "alan": "b"
  },
  {
@@ -336,17 +364,73 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-991522",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1368-11-12",
+  "b": "Yuan komutanı Sun Keyi Sanmen kalesine kaçınca Zhending Ming'e geçti; Chang Yuchun şehrin başına Wang Jinwu'yu bıraktı. Sun Keyi kısa süre sonra teslim oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991523",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1369-01-17",
+  "b": "Luzhou'dan batıya ilerleyen Feng Sheng, Yishi'yi aldıktan bir gün sonra Pingyang'a hücum edip şehri ele geçirdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991524",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1369-03-03",
+  "b": "Chang Yuchun Datong'a varınca Yuan komutanı Zhu Zhen şehri bırakıp kaçtı. Ming askerleri kaçanları Heipu'ya dek kovaladı ve seksenden çok kişiyi esir aldı; Datong Ming'e geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991526",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1369-05-19",
+  "b": "Yuan komutanı Li Siqi Lintao'da Ming'e teslim olurken Gu Shi'nin ayrı bir kolu Lanzhou'yu aldı. Şehrin başına Han Wen bırakıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991528",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1370-01-28",
+  "b": "Nisan 1370'te Ming sarayı Ningxia (Yinchuan) askerlerine gümüş dağıttı. Şehir aynı yıl vilayet merkezi yapıldı; vilayet iki yıl sonra kaldırıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991529",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1372-01-23",
+  "b": "Ming sarayı Sichuan'ın alınmasından sonra bugünkü Guiyang'da Guizhou muhafızlığını kurdu. Bir ay sonra eski Yuan valisi Zheng Yanwen ile yerel bey Aicui saraya gelip bağlılık bildirdi ve eski görevlerinde bırakıldı.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-991531",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1373-01-24",
-  "b": "Yuan'ın Xining vali yardımcısı Li Nange'nin bağlanmasından sonra Xining askerî muhafızlığa çevrildi ve başına Li Nange geçti.",
+  "b": "Xining vali yardımcısı Li Nange çevredeki beyleri Ming'e bağlanmaya çağırdı. Ardından Xining askerî muhafızlığa çevrildi ve başına Li Nange geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991532",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1404-02-12",
+  "b": "Kunjilai ile Maizhu adlı beyler halklarıyla birlikte Ming'e bağlandı. Yongle sarayı, Yuan'ın Shazhou yöresinde (Dunhuang) Shazhou muhafızlığını kurup ikisini başına geçirdi.",
   "alan": "d"
  },
  {
   "kimlik": "m-008655",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1369-01-09",
-  "b": "Xu Da Taiyuan'a gece baskını düzenledi; Köke Temür az sayıda atlıyla Gansu'ya kaçtı, ordusu teslim oldu. Yuan'ın Dadu'dan çekilmesinin ardından kuzey Çin'deki son büyük Yuan komutanı Shanxi'yi kaybetti.",
+  "b": "Xu Da Taiyuan'ı aldı; Köke Temür Gansu'ya kaçtı, Shanxi Ming denetimine girdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-008655",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1369-01-09",
+  "b": "Xu Da Taiyuan'a gece baskını düzenledi; Köke Temür az sayıda atlıyla Gansu'ya kaçtı, ordusu teslim oldu. Shanxi böylece Ming'e geçti.",
   "alan": "d"
  },
  {
@@ -385,10 +469,38 @@
   "alan": "d"
  },
  {
+  "kimlik": "m-991536",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1369-05-12",
+  "b": "Xu Da'nın ordusu Qinzhou'ya yaklaşınca Yuan komutanı Lü De kaçtı; peşinden gönderilen Chen De onu yakaladı. Şehir bugünkü Tianshui'dir.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991537",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1370-06-17",
+  "b": "Xu Da Lüeyang üzerinden, öteki kol Fengxiang'dan gelip Xingyuan'a (Hanzhong) birlikte yürüdü. Yuan komutanları Liu Sizhong ve Jin Qingxiang orduyu karşılayıp teslim oldu.",
+  "alan": "d"
+ },
+ {
   "kimlik": "m-991538",
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1371-05-18",
   "b": "Fu Youde kuzeyden ilerledi. Jiezhou, Wenzhou, Longzhou ve Mianzhou (Mianyang) art arda düştü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991540",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1372-02-21",
+  "b": "Bozhou'nun beyi Yang Keng Yuan'dan aldığı altın levhayı, gümüş ve bakır mühürleri Ming sarayına teslim etti. Aynı günlerde Puding'in kadın yöneticisi Shi'er de saraya geldi. Yang Keng görevinde bırakıldı; Shi'er, ailesine geçmek üzere Puding valisi yapıldı. Toprakları bugünkü Zunyi ve Anshun'dur.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991541",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1382-01-15",
+  "b": "Yunnan seferi sürerken Ming, kuzeydeki Wumeng (Zhaotong) ile Jianchang'ı (Liangshan'da Xichang) 1382'nin ilk ayında vilayet yaptı. İkisi de Yunnan yönetimine bağlandı.",
   "alan": "d"
  },
  {
@@ -501,6 +613,13 @@
   "dosya": "data/kronoloji_sinir_cin_ms317.js",
   "t": "1755-06-28",
   "b": "Amursana'nın da komuta ettiği Qing orduları savaşmadan İli'ye girdi; Cungar hanı Dawaçi Tekes yönüne kaçtı. Amursana sonra Qing'e karşı ayaklandı; ayaklanma 1757'de bastırıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991562",
+  "dosya": "data/kronoloji_sinir_cin_ms317.js",
+  "t": "1382-04-07",
+  "b": "Kunming'in düşmesinden üç ay sonra Lan Yu ile Mu Ying, Erhai gölü kıyısındaki Dali'ye yürüdü. Bir kol gece nehri geçip Cangshan dağının arkasına dolandı ve tepeye bayraklarını dikti, Mu Ying nehri atla geçti ve kale düştü; Duan ailesinin başındaki Duan Shi esir alındı. Kuzeydeki Lijiang da aynı günlerde Ming'e geçti.",
   "alan": "d"
  },
  {
@@ -823,6 +942,13 @@
   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
   "t": "1829-01-01",
   "b": "Murad Bey, Belh yakınlarından Pamir'e uzanan toprakları yönetiyordu. Feyzâbâd uzun yıllar boş kaldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-966108",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1381-12-01",
+  "b": "Daha önce Kadı Burhâneddin'e bağlı olan Şeyh Necib, Seyyidi Hüsam ve Feridun, onun Sivas'ta ilan ettiği sultanlığı tanımadı ve Tokat'ı ellerinde tuttu.",
   "alan": "d"
  },
  {
@@ -1158,7 +1284,21 @@
   "kimlik": "m-009770",
   "dosya": "data/olaylar_ek5.js",
   "t": "1456-01-24",
-  "b": "Meriç nehrinin denize döküldüğü yerdeki Enez, yetmiş yılı aşkın süredir burayı elinde tutan Ceneviz asıllı Gattilusio ailesinden alındı; buraya bağlı Semadirek adası da aynı harekâtta ele geçirildi. Enez'in düşmesiyle Batı Trakya kıyı şeridi Selanik'ten Gelibolu'ya kadar kesintisiz Osmanlı toprağı hâline geldi. Ailenin elinde Midilli kaldı; o da altı yıl sonra alınacaktı.",
+  "b": "Enez'in ve Semadirek'in fethi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009770",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1456-01-24",
+  "b": "Meriç nehrinin denize döküldüğü yerdeki Enez, yetmiş yılı aşkın süredir burayı elinde tutan Ceneviz asıllı Gattilusio ailesinden alındı. II. Mehmed 24 Ocak 1456'da İstanbul'dan yola çıktı; şehir direnmeden teslim oldu. Enez'e bağlı Semadirek ile İmroz'un alınması donanma komutanı Yunus'a verildi. Ailenin elinde Midilli kaldı; o da 1462'de alındı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015087",
+  "dosya": "data/olaylar_ek6.js",
+  "t": "1830-07-05",
+  "b": "Fransız ordusu 14 Haziran 1830'da Sidi Ferruc'a çıktı. Üç haftalık harekâtın sonunda Hüseyin Dayı teslim oldu ve 1516'dan beri süren Cezayir Ocağı sona erdi. Ocak dağılınca iç kesimdeki Tuggurt, Gardâye (Mîzâb) ve Tîzî Vezzû (Zevâve) kendi başına kaldı; Fransızlar buraları sırasıyla 1854, 1882 ve 1857'de ele geçirdi.",
   "alan": "d"
  },
  {
@@ -1173,6 +1313,13 @@
   "dosya": "data/olaylar_ek6.js",
   "t": "1815-01-07",
   "b": "Viyana'da alınan karar üzerine geçici Cenova hükümeti 26 Aralık 1814'te protestoyla çekildi; şehri elinde tutan İngiliz komutan Dalrymple yönetimi 7 Ocak 1815'te Sardinya Krallığı'na devretti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012970",
+  "dosya": "data/olaylar_mogolistan_1115b.js",
+  "t": "1691-05-30",
+  "b": "Galdan'ın 1688'deki işgalinden sonra Halha beyleri Qing sınırına çekilmişti. Kangxi, Mayıs 1691 sonunda Dolon Nor'da Tüşetü Han'ı ve Jebtsundamba Hutuktu'yu kabul etti; 30 Mayıs'ta Halha'yı 49 Moğol bayrağıyla aynı düzene aldı. Eski unvanların yerine vang, beyle ve taiji rütbeleri verildi, Tüşetü Han ile Çeçen Han unvanlarını korudu. Halha toprakları böylece Qing'e bağlandı.",
   "alan": "d"
  },
  {
