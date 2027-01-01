@@ -2,7 +2,13 @@
  "not": "Y1912-0101: metni ya da tarihi değişen ve yeni maddeler; silinenlerin çevirisi düşer",
  "silinen": [
   "m-028826",
-  "m-029056",
+  "m-025388",
+  "m-024817",
+  "m-024732",
+  "m-028757",
+  "m-026835",
+  "m-023686",
+  "m-024059",
   "m-030855",
   "m-031083",
   "m-031610",
@@ -12,13 +18,26 @@
   "m-031260",
   "m-031269",
   "m-031274",
+  "m-024474",
+  "m-024733",
+  "m-026342",
   "m-029242",
   "m-029252",
   "m-029243",
   "m-029754",
   "m-030579",
+  "m-028004",
   "m-028913",
-  "m-028987"
+  "m-028987",
+  "m-039215",
+  "m-008058",
+  "m-015095",
+  "m-016422",
+  "m-012323",
+  "m-009496",
+  "m-010123",
+  "m-009512",
+  "m-010030"
  ],
  "maddeler": [
   {
@@ -138,6 +157,16 @@
    ],
    "b": "Neuilly Antlaşması — Bulgaristan ile barış",
    "d": "27 Kasım 1919'da Bulgaristan ile Neuilly Antlaşması imzalandı. Yunanistan bu antlaşmayla Bulgaristan'dan Batı Trakya'yı aldı. Bulgaristan böylece Ege Denizi'ne çıkışını yitirdi; ağır savaş tazminatı ve askerî kısıtlamalar da kabul etti. Dobruca'nın tamamı Romanya'da kaldı."
+  },
+  {
+   "kimlik": "m-016848",
+   "dosya": "data/kronoloji_cok_yunanistan.js",
+   "t": "1912-10-10",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Yunan hükümeti Girit ile meclislerin birleşmesini kabul etti",
+   "d": "Hâmî devletler Girit'in Yunanistan'la birleşmesine yıllarca izin vermemişti. Balkan Harbi'nin başlangıcında Yunan hükümeti 10 Ekim 1912'de iki meclisin birleşmesine muvafakat ederek Girit'i topraklarına kattı. 26 Ekim'de Yunan genel valisi Dragumis adanın idaresini ele aldı. Osmanlı açısından ada ancak 1913 Londra ve Bükreş antlaşmalarıyla elden çıktı."
   },
   {
    "kimlik": "m-984001",
@@ -576,7 +605,7 @@
     "b",
     "d"
    ],
-   "b": "Partizanlar Petrovaradin ve Karlofça'yı aldı; Srem cephesi açıldı",
+   "b": "Partizanlar Petrovaradin ve Karlofça'yı aldı",
    "d": "7. Voyvodina tugayı 23 Ekim 1944'te Petrovaradin ile Karlofça'ya girdi. Sremska Mitrovica beş günlük çarpışmanın ardından 1 Kasım'da alındı."
   },
   {
@@ -709,7 +738,7 @@
     "d"
    ],
    "b": "Girit ve Milos'taki Alman garnizonları Almanya'nın teslimiyle işgale son verdi",
-   "d": "Yunan anakarası 1944 sonbaharında boşaltılınca Girit, Rodos ve başka adalarda 26.500 Alman askeri mahsur kaldı. İşgal Almanya'nın Mayıs 1945'teki teslimine kadar sürdü. Milos'taki garnizon da 8 Mayıs 1945'e dek yerinde kaldı."
+   "d": "Yunan anakarası 1944 sonbaharında boşaltılınca Girit, Rodos ve başka adalarda 26.500 Alman askeri mahsur kaldı. İşgal Almanya'nın Mayıs 1945'teki teslimine kadar sürdü. Milos'taki garnizon da bu teslimle silah bıraktı."
   },
   {
    "kimlik": "m-984053",
@@ -946,7 +975,7 @@
     "d"
    ],
    "b": "Karadağ'da Alman işgali sona erdi",
-   "d": "Alman birlikleri çekilince Karadağ yeniden Yugoslav yönetimine geçti. Cetinje Kasım ortasında, Podgorica Aralık ortasında kurtuldu; çarpışmalar Ocak 1945'te bitti."
+   "d": "Alman birlikleri çekilince Karadağ yeniden Yugoslav yönetimine geçti. Cetinje 13 Kasım, Podgorica 18 Aralık 1944'te kurtuldu; çarpışmalar Ocak 1945'te bitti."
   },
   {
    "kimlik": "m-017511",

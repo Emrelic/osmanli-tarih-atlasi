@@ -6088,13 +6088,15 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-Y1912-0101-38 (denenmedi): Trieste, Görz ve Pula’da 12 Haziran 1945’ten 1947/1954’e dek Müttefik askerî idaresi (A bölgesi) ayrı işgal olarak yazılmadı; bölgenin yöneticisi iki devletli, gösterim kararı ister.
 - [ ] B-Y1912-0101-39 (okunmadı): Ronda’nın alınış günü: kaynak yalnız 16 Eylül 1936 planını ve gecikmeyi verir; Nikarya ve Fornoz’un 1943 günü Sisam’dan; Livno, Ljubuški, Široki Brijeg’de Herzeg-Bosna fiilî idaresinin başlangıcı ilan gününden.
 - [ ] B-Y1912-0101-40 (okunmadı): Tiran: Kasım 1912 - Mayıs 1913 Sırp varlığı, 1916-1918 Avusturya uçlarının günü (Akçahisar’dan) ve 1918-1920 arası.
-- [ ] B-Y1912-0101-41 (EMRE KARARI): Kukla devletler (NDH, Nedić Sırbistanı, Salò, Quisling Norveçi, Vichy): toprak `s:` ile mi, işgal taraması `isg:` ile mi gösterilsin? Varsayılan: `s:` + işgal taraması (Nedić yerlerinde isg almanya var; NDH’de Alman/İtalyan idaresi kaynakta açık değil, isg yazılmadı).
-- [ ] B-Y1912-0101-42 (denenmedi): Norveç’te Quisling hükûmeti (1942-1945) atlasta künye ve dönem olarak yok; yukarıdaki karara bağlı.
-- [ ] B-Y1912-0101-43 (denenmedi): kronoloji_sira.json silinen kimlikleri taşıyabilir; paket/sıra yeniden üretilince düşmeli, kapıda sınanmalı.
-- [ ] B-Y1912-0101-44 (okunmadı): Mostar 1992-1996 bölünmüş şehir olarak gösterilemiyor; Bosanski Brod (Ekim 1992 sonrası), Bosanska Krupa (Nisan 1992 - Eylül 1995), Jajce (Ekim 1992 - Eylül 1995) Sırp denetimi yazılmadı.
-- [ ] B-Y1912-0101-45 (okunmadı): Banaluka, Trebinye, Bileća ve Bosna Dubiçası’nda Sırp yönetiminin günü Nisan 1992 başı diye beyanlı; Udine’nin 1945 günü Trieste’den.
-- [ ] B-Y1912-0101-46 (açılamadı): jmc.web.uah.es, e-revistas.uc3m.es, revistas.uvigo.es, raco.cat 403 verdi; paperspast.natlib.govt.nz engelledi; heritage.nf.ca, hcsmuseum.nic.in, digibug.ugr.es, archivo.casamemorialasauceda.es, revistes.iec.cat yanıt vermedi; ikinci turda repositorioinstitucional.ceu.es, www.iris.unina.it, elocus.lib.uoc.gr 403, revistes.udg.edu 503. İkinci istek gönderilmedi.
-- [ ] B-Y1912-0101-47 (okunmadı): m-029149 (Saint-Germain) için kaynak; metin denetiminde «tabandan kalan» sayılan cümleler bu turda yeniden açılmadı.
+- [ ] B-Y1912-0101-41 (okunmadı): Milos’taki Alman garnizonunun kendi teslim günü: kaynak (M. Kavala, s. 16) yalnız Almanya’nın 8 Mayıs 1945 genel teslimini verir; kayıt ay düzeyinde.
+- [ ] B-Y1912-0101-42 (EMRE KARARI): Kukla devletler (NDH, Nedić Sırbistanı, Salò, Quisling Norveçi, Vichy): toprak `s:` ile mi, işgal taraması `isg:` ile mi gösterilsin? Varsayılan: `s:` + işgal taraması (Nedić yerlerinde isg almanya var; NDH’de Alman/İtalyan idaresi kaynakta açık değil, isg yazılmadı).
+- [ ] B-Y1912-0101-43 (denenmedi): Norveç’te Quisling hükûmeti (1942-1945) atlasta künye ve dönem olarak yok; yukarıdaki karara bağlı.
+- [ ] B-Y1912-0101-44 (denenmedi): kronoloji_sira.json silinen kimlikleri taşıyabilir; paket/sıra yeniden üretilince düşmeli, kapıda sınanmalı.
+- [ ] B-Y1912-0101-45 (okunmadı): Mostar 1992-1996 bölünmüş şehir olarak gösterilemiyor; Bosanski Brod (Ekim 1992 sonrası), Bosanska Krupa (Nisan 1992 - Eylül 1995), Jajce (Ekim 1992 - Eylül 1995) Sırp denetimi yazılmadı.
+- [ ] B-Y1912-0101-46 (okunmadı): Banaluka, Trebinye, Bileća ve Bosna Dubiçası’nda Sırp yönetiminin günü Nisan 1992 başı diye beyanlı; Udine’nin 1945 günü Trieste’den.
+- [ ] B-Y1912-0101-47 (açılamadı): jmc.web.uah.es, e-revistas.uc3m.es, revistas.uvigo.es, raco.cat 403 verdi; paperspast.natlib.govt.nz engelledi; heritage.nf.ca, hcsmuseum.nic.in, digibug.ugr.es, archivo.casamemorialasauceda.es, revistes.iec.cat yanıt vermedi; ikinci turda repositorioinstitucional.ceu.es, www.iris.unina.it, elocus.lib.uoc.gr 403, revistes.udg.edu 503. İkinci istek gönderilmedi.
+- [ ] B-Y1912-0101-48 (okunmadı): m-029149 (Saint-Germain) için kaynak; metin denetiminde «tabandan kalan» sayılan cümleler bu turda yeniden açılmadı.
+
 ## BORC-0101D — örtüsüz kırılma günleri (1.01.2027)
 - [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.

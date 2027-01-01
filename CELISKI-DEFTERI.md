@@ -3526,5 +3526,6 @@ Hrvatska enciklopedija 1920 · Treccani (1937) 1923. KARAR: 1920 (yıl). DURUM: 
 
 ## Ç-Y1912-0101-8 — Selanik’in boşaltılması: 30 / 31 Ekim 1944 (1 Ocak 2027, DUZELT-Y1912-0101)
 Hnilicka s. 41 «erst am 30. 10. 44 geräumt», s. 44 31 Ekim · Hronologija s. 898 çekilişi 31 Ekim altında anar. KARAR: 30 Ekim. DURUM: AÇIK.
+
 ## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
 Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
