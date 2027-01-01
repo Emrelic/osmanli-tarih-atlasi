@@ -147,6 +147,8 @@ Geri kaçma: oturmuş ekran, çakışma sonucu ya da veri dilimi inince ham yaz�
 İşçiler öldürülünce (1683 ve 1951) iş bitti, yazı kapandı; asılan istekler 10 sn'de düştü.
 Bellek (telefon kipi, beş durak, iş bitince JS yığını): 499 · 508 (ea2e7548b4), 497 (d68d99f8c1), 504 · 493 MB (e59f4e5992): fark yok.
 Uzak yıllarda kesintisiz gezinmede bütün sürümler başsız Chrome'da 3 GB sınırına 1-5 dakikada dayandı; 15 dakikalık eğilim ÖLÇÜLEMEDİ.
+AÇIK: telefon kipinde kesintisiz oynatmanın 2. dakikasında, iş sürerken JS yığını canlıdan fazla: ea2e7548b4 627-689, d68d99f8c1 697,
+yeni 769-809 MB. Ara sonuç belleğini silmek farkı kapatmadı; sebebi bulunamadı. Gerçek telefonda ölçülmedi.
 Gün damgası: 1870 → 1873 → 1870 → 1871 → 0,3 sn sonra 1870 → kaydırma (işçi 400 ms geciktirildi): 06e616e807 1870 ekranına iki kez 1871
 yazdı ve harita bozuk kaldı; düzeltmeden sonra yanlış yazma yok, son hâl öncekiyle birebir.
 Kaydırma: 1951'de son birleştirme sürerken İber'e atlayınca d68 ham sınırı 6,5 sn yazısız gösterdi; 06e616e807'de yazı açık kaldı.
