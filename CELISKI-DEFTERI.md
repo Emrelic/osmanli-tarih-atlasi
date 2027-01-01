@@ -3909,3 +3909,18 @@ Atlas m-011044: 10 Ağustos 1539 · TDV «Preveze Deniz Muharebesi»: 22 Rebîü
 
 ## Ç-TDV-0201-2 (1537-1538'de alınan Ege adalarının statüsü, 2 Ocak 2027)
 TDV «Preveze Deniz Muharebesi»: Andros ve Serifos 1538'de ele geçirildi; İstendil ve İskiros daha önce fethedilmişti, 1538'de vergiye bağlandı · Atlas: Andros, Serifos 1566'ya, İstendil 1715'e dek Venedik; İskiros 1538 yazı. KARAR: AÇIK; 1540 ahidnâmesinin ada listesi okunmadı.
+
+## Ç-TOPRAK2-0201-1 (Berka'nın Osmanlı idaresine geçişi, 2 Ocak 2027)
+TDV «Berka»: Mısır'ın fethinden sonra (1517) · TDV «Bingazi»: 1551 Trablusgarp seferi sırasında. KARAR: harita «Berka»yı izler (bölgenin kendi maddesi; beyanlı), m-011194 iki anlatımı verir. AÇIK: TDV dışı kaynak okunmadı.
+
+## Ç-TOPRAK2-0201-2 (Tanca Antlaşması'nın günü, 2 Ocak 2027)
+TDV «abdurrahman-b-hisam» 26 Ekim 1844, TDV «abdulkadir-el-cezairi» Ekim 1844 · TDV «cezayir» 10 Eylül 1844; 18 Mart 1845 Lalla Mağnîye Antlaşması metni «Traité du 10 septembre de l'an de grâce 1844» (de Clercq V, s. 271). KARAR: 10 Eylül 1844. KAPANDI. 26 Ekim'in onay günü olup olmadığı okunmadı.
+
+## Ç-TOPRAK2-0201-3 (Uman-Zengibar ayrılığını tanıyanlar, 2 Ocak 2027)
+TDV «Uman»: İngiltere, Fransa ve Almanya, 1862 · Bildiri metni (Paris, 10 Mart 1862; RGDIP VI, 1899, s. 313): yalnız İngiltere ve Fransa. KARAR: belge metni. KAPANDI.
+
+## Ç-TOPRAK2-0201-4 (Seyûn 1700-1848, 2 Ocak 2027)
+Western Arabia and the Red Sea (1946), s. 277: Yâfiîler yerleşti, Kesîrîler 1848'de geri aldı · TDV «Hadramut»: 19. yüzyıla gelindiğinde Seyûn Kesîrîlerin. KARAR: TDV kalır (harita kesiri-sultanligi). AÇIK.
+
+## Ç-TOPRAK2-0201-5 (Kiev'in alınışı 1920, 2 Ocak 2027)
+Encyclopedia of Ukraine: 6 Mayıs · IPN: 7 Mayıs. KARAR: AÇIK, veri 6 Mayıs'ta kaldı.
