@@ -5874,9 +5874,9 @@ Hüküm listesi: `denetim/DUZELTME-ITALYA-0101.tsv` · motor işleri: `denetim/M
 - [ ] B-ITALYA-0101-31 (denenmedi): satır 147 (m-940648) — 16-28 Nisan 1814 Lombardiya: Milano m-014729’a (28 Nisan) göre; Bergamo-Brescia-Mantova günleri.
 - [ ] B-ITALYA-0101-32 (denenmedi): satır 150 (m-990101) — 1799-07-28..1800-06-04 künye kesintisi.
 - [ ] B-ITALYA-0101-33 (denenmedi): satır 154 (m-008295, m-008329) — Bellinzona, Locarno 1340/42 öncesi Rusca.
-- [ ] B-ITALYA-0101-34 (bulunamadı): satır 164 (m-025231, m-011220) — Siena’da İspanyol garnizonunun başlangıcı okunan maddede yok; m-025231→m-011220.
-- [ ] B-ITALYA-0101-35 (denenmedi): satır 170 (m-026661) — Lucca-Piombino Prensliği: künye rengi yok, MOTOR-LISTE.
-- [ ] B-ITALYA-0101-36 (bulunamadı): satır 173 (m-023859) — Parma 1335-41 ve Lucca Scaligeri başlangıç günleri okunmadı; Parma 1322-44 beyanlı boşluk.
+- [ ] B-ITALYA-0101-34 (denenmedi): satır 161 (m-940670) — mantua künyesi 1708-06-30’da bitiyor, harita kırılması 1707-03-13’te (Milano sözleşmesi): Mantova kaydıyla künye arasında 15 ay fark var.
+- [ ] B-ITALYA-0101-35 (bulunamadı): satır 164 (m-025231, m-011220) — Siena’da İspanyol garnizonunun başlangıcı okunan maddede yok; m-025231→m-011220.
+- [ ] B-ITALYA-0101-36 (denenmedi): satır 170 (m-026661) — Lucca-Piombino Prensliği: künye rengi yok, MOTOR-LISTE.
 - [ ] B-ITALYA-0101-37 (denenmedi): satır 174 (m-023720) — ikiz künye: boya anahtarı gerektirir, MOTOR-LISTE.
 - [ ] B-ITALYA-0101-38 (denenmedi): satır 185 (m-025236) — korsika-cumhuriyeti toprağı: satır 19.
 - [ ] B-ITALYA-0101-39 (bulunamadı): satır 202 — 1588 Savoya işgalinin günü okunan maddede yok.
@@ -5888,13 +5888,18 @@ Hüküm listesi: `denetim/DUZELTME-ITALYA-0101.tsv` · motor işleri: `denetim/M
 - [ ] B-ITALYA-0101-45 (denenmedi): satır 235 (m-024244) — Cuneo dilimi visconti’ye taşındı; künye silme boya anahtarı ister, MOTOR-LISTE.
 - [ ] B-ITALYA-0101-46 (denenmedi): Cenova tabi: 1311, 1318, 1353-56 Giovanni Visconti, 1458-61, 1488, 1499-1528 yabancı senyörlük uçları.
 - [ ] B-ITALYA-0101-47 (denenmedi): Yeni nokta adayları: Sanremo, Imperia, Albenga, Sarzana, Tortona, Trino, Alba, Acqui, Mistra, Corte, Calvi.
-- [ ] B-ITALYA-0101-48 (bulunamadı): Pinerolo’nun Savoya’ya dönüşü: EI «Pinerolo» 1706 der; 1696 Torino Antlaşması metni okunmadı. Kırılma 1706-01-01 (yıl) kaynağa göre.
-- [ ] B-ITALYA-0101-49 (denenmedi): Aquileia ve Trento başlangıç günleri (3 Nisan 1077, 31 Mayıs 1027): yıl ve Trento günü künyedeki okumadan; 1077 günü birincil metinde okunmadı.
-- [ ] B-ITALYA-0101-50 (denenmedi): Roma’da 1867-1870 Fransız garnizonu; dönüş ve çekiliş günü.
-- [ ] B-ITALYA-0101-51 (denenmedi): Yeni Toskana ve Piyemonte noktalarında (Arezzo, Livorno, Montalcino) 1799 ve 1800-01 Fransız işgali yazılmadı.
-- [ ] B-ITALYA-0101-52 (denenmedi): Yeni noktaların 1797 sonrası zinciri aynı devletin komşu şehrinden alındı (Padova, Modena, Floransa, Cenova, Torino, Siena); şehre özgü günler, ayrıca Reggio 1799-1800 ve Chioggia 1848-49 okunmadı.
-- [ ] B-ITALYA-0101-53 (bulunamadı): Arezzo 1384 satışının, Livorno 1421 satışının, Savona 1528’in günü; yıl düzeyinde yazıldı.
-- [ ] B-ITALYA-0101-54 (denenmedi): Bolonya 1354-60 Oleggio ve 1360-1506 papalık üst egemenliği ayrı gösterilmedi.
-- [ ] B-ITALYA-0101-55 (denenmedi): Volterra’nın 1281-1361 ve Parma’nın 1303-16, 1322-44 dönemleri beyanlı boşluk; künye ve renk yok.
-- [ ] B-ITALYA-0101-56 (denenmedi): Gezinin aynı konudaki satırları (B-GEZI-KASA-3112-ITALYA-*, dal gezi-kafkas-3112, 92 satır) bu listeyle kapatılır; birleşirken iki kez sayılmasın.
-- [ ] B-ITALYA-0101-57 (okunmadı): TDV, DergiPark, HLS ve JSTOR kapalı; TDV’ye karşı değişiklik yapılmadı.
+- [ ] B-ITALYA-0101-48 (denenmedi): Aquileia 1077 yalnız yıl (3 Nisan günü okunan kaynakta yok, kaldırıldı); Trento 31 Mayıs 1027 günü künyedeki okumadan.
+- [ ] B-ITALYA-0101-49 (denenmedi): Treviso 1329-1339 (Della Scala), Reggio nell’Emilia 1290-1306 (Este) ve 1335-1404 (Gonzaga, Visconti) sahipleri yazılmadı; noktalar 1339 ve 1409’da başlıyor.
+- [ ] B-ITALYA-0101-50 (denenmedi): Sicilya şehirlerinin 1718-07-01 İspanyol işgali başlangıcını anan madde yok (Palermo, Messina, Katanya, Sirakuza, Trapani, Agrigento).
+- [ ] B-ITALYA-0101-51 (denenmedi): Ancona 1799-09-30 Fransız işgali başlangıcını adıyla anan madde yok.
+- [ ] B-ITALYA-0101-52 (denenmedi): Parma ve Piacenza 1814-02-14 Avusturya girişini adıyla anan madde yok.
+- [ ] B-ITALYA-0101-53 (denenmedi): Piacenza 1745-09-05 İspanyol girişini adıyla anan madde yok.
+- [ ] B-ITALYA-0101-54 (denenmedi): Novara 1499-09-06 ve 1500-02-03 Fransız işgal uçlarını adıyla anan madde yok.
+- [ ] B-ITALYA-0101-55 (denenmedi): Roma’da 1867-1870 Fransız garnizonu; dönüş ve çekiliş günü.
+- [ ] B-ITALYA-0101-56 (denenmedi): Yeni Toskana ve Piyemonte noktalarında (Livorno, Montalcino) 1799 ve 1800-01, Arezzo’da 1799 Fransız işgali yazılmadı; EI «Livorno» bu günleri vermiyor.
+- [ ] B-ITALYA-0101-57 (denenmedi): Yeni noktaların 1797 sonrası zinciri aynı devletin komşu şehrinden alındı (Padova, Modena, Floransa, Cenova, Torino, Siena); EI ile sınananlar: Vicenza, Treviso, Reggio, Arezzo (tutuyor), Livorno (maddede gün yok). Ötekiler, Reggio 1799-1800, Treviso 1848 ve Chioggia 1848-49 okunmadı.
+- [ ] B-ITALYA-0101-58 (bulunamadı): Arezzo 1384 satışının, Livorno 1421 satışının, Savona 1528’in günü; yıl düzeyinde yazıldı.
+- [ ] B-ITALYA-0101-59 (denenmedi): Bolonya 1354-60 Oleggio ve 1360-1506 papalık üst egemenliği ayrı gösterilmedi.
+- [ ] B-ITALYA-0101-60 (denenmedi): Volterra’nın 1281-1361 ve Parma’nın 1303-16, 1330-35 (Rossi), 1341-44 (Da Correggio) dönemleri beyanlı boşluk; künye ve renk yok; papalığın Parma’daki bitiş günü belgesiz.
+- [ ] B-ITALYA-0101-61 (denenmedi): Gezinin aynı konudaki satırları (B-GEZI-KASA-3112-ITALYA-*, dal gezi-kafkas-3112, 92 satır) bu listeyle kapatılır; birleşirken iki kez sayılmasın.
+- [ ] B-ITALYA-0101-62 (okunmadı): TDV, DergiPark, HLS ve JSTOR kapalı; TDV’ye karşı değişiklik yapılmadı.

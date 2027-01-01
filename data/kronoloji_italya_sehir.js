@@ -209,7 +209,7 @@ window.KRONOLOJI_ITALYA_SEHIR = [
   b:"Chioggia'nın ele geçirilmesi — Venedik lagününe girilmesi",
   tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","denizcilik","rekabet","konu-askeri","ceneviz"],
-  yer_id:"Venedik",
+  yer_id:"Chioggia",
   d:"Pietro Doria'nın donanması Venedik lagününün güney kapısı Chioggia'yı aldı; Ceneviz kuvvetleri tarihte ilk ve son kez Venedik'in kendi sularındaydı. Venedik barış istedi, Cenova reddetti ve 'önce San Marco'nun atlarını gemleyeceğim' cevabını verdi. Bu kibir, savaşın ve Cenova'nın Akdeniz üstünlüğünün sonunu getirdi.",
   kaynak:"Epstein, Genoa and the Genoese; TDV 'venedik' · Storia di Venezia (Treccani) «La lotta contro Genova», https://www.treccani.it/enciclopedia/la-lotta-contro-genova_(Storia-di-Venezia)/ (19.12.2026 okundu). Kaynağın verdiği: 16 Ağustos 1379", ic_not:"ITALYA-0101: ikiz m-008759 (1379-08-16, «Chioggia'nın ele geçirilmesi — Venedik lagününe girilmesi») bu maddede birleştirildi" },
 

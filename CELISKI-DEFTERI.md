@@ -3411,7 +3411,7 @@ Atlas maddesi m-011906: 12 Ocak · EI «Ferrara»: Faenza 13 Ocak. KARAR: sahipl
 EI «Savoia»: devir antlaşması 12 Temmuz 1713 · atlas: 13 Temmuz Utrecht ve 10 Ekim varış. KARAR: madde 12 Temmuz, harita 10 Ekim’de kaldı; ikinci kaynak okunmadı. DURUM: AÇIK.
 
 ## Ç-ITALYA-0101-4 — Pinerolo’nun Savoya’ya dönüşü: 1696 / 1706 (1 Ocak 2027, DUZELT-ITALYA-0101)
-EI «Pinerolo»: 1706’ya dek Fransız · genel bilgi 1696 Torino Antlaşması (okunmadı). KARAR: okunan kaynak, 1706. DURUM: AÇIK.
+EI «Pinerolo»: 1706’ya dek Fransız · EI «Savoia» (29 Haziran ve 29 Ağustos 1696 antlaşmaları, Ryswick’te 10 Eylül 1697 onay), EI «Torino» ve EI «Piemonte»: 1696. KARAR: 29 Ağustos 1696. DURUM: KAPALI.
 
 ## Ç-ITALYA-0101-5 — Pisa’nın düşüşü ve Livorno: 1405 / 1406 (1 Ocak 2027, DUZELT-ITALYA-0101)
 EI «Livorno»: Pisa 1405’te düştü, Livorno Cenova’ya geçti · atlas m-009118: Pisa Ekim 1406. KARAR: Livorno 1405 (yıl), Pisa değişmedi. DURUM: AÇIK.
