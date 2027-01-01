@@ -116,9 +116,9 @@ window.KRONOLOJI_CIN_MING_1115B = [
   kesinlik:"gun",
   ic_not:"Takvim: 嘉靖四十五年 12. ay 庚子 → Jülyen 1567-01-23 (ay başlangıcı 1567-01-10, 30 gün). Longqing'in tahta çıkış günü bu maddede yazılmadı. İkinci akademik kaynak OKUNMADI." },
 
-{ kimlik:"m-011832","toprak":true,  taraflar:["ming-hanedani"], t:"1592-04-19", b:"Ningxia'da emekli komutan Bo Bai isyan edip şehri ele geçirdi", tur:"isyan",
+{ kimlik:"m-011832", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Wanli 20'nin 3. ayında emekli yardımcı komutan Bo Bai valiyi Dang Xin'i ve başmüfettişi öldürüp Ningxia şehrine hâkim oldu. Aynı yıl Ming, Japon istilası karşısında Kore'ye de asker göndermekteydi (bkz. 1592-05-23).»","toprak":true,  taraflar:["ming-hanedani"], t:"1592-04-19", b:"Ningxia'da emekli komutan Bo Bai isyan edip şehri ele geçirdi", tur:"isyan",
   onem:3, dunya:1, kapsam:"ic", etiket:["askeri","siyaset","konu-askeri"], yer_id:"", yer_kon:[38.4872,106.2309],
-  d:"Wanli 20'nin 3. ayında emekli yardımcı komutan Bo Bai valiyi Dang Xin'i ve başmüfettişi öldürüp Ningxia şehrine hâkim oldu. Aynı yıl Ming, Japon istilası karşısında Kore'ye de asker göndermekteydi (bkz. 1592-05-23).",
+  d:"Wanli 20'nin 3. ayında emekli yardımcı komutan Bo Bai valiyi Dang Xin'i ve başmüfettişi öldürüp Ningxia şehrine hâkim oldu. Aynı yıl Ming, Japon istilası karşısında Kore'ye de asker göndermekteydi.",
   kaynak:"Ming shi (明史) j.20 Shenzong 1 — 萬曆二十年三月戊辰: «寧夏致仕副總兵哱拜殺巡撫都御史黨馨、副使石繼芳，據城反» (zh.wikisource.org/wiki/明史/卷20; WebFetch aracıyla okundu); koordinat: Yinchuan/Ningxia (standart coğrafî değer)",
   kesinlik:"gun",
   ic_not:"Takvim: 萬曆二十年 3. ay 戊辰 → Gregoryen 1592-04-19 (1582-10-15 sonrası; ay başlangıcı 1592-04-12, 29 gün). Ming (Datong/Shixian) takvimi Gregoryen günlerle aynı numaralandırılır. İkinci akademik kaynak OKUNMADI." },

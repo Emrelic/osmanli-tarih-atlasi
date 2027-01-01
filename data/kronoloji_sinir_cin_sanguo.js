@@ -3,7 +3,7 @@
 // Her madde bir yerleşimin s: kırılmasını (Değişmez 2) kapatır; gün ve alıntı kaynak gövdesinden (San Guo Zhi, Hou Han shu, Jin shu, Zizhi tongjian — zh.wikisource neşirleri); atlas dayanak DEĞİL.
 // Ay-güneş günleri ganzhi gün adından JDN ile Jülyen'e çevrildi (sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13).
 window.KRONOLOJI_SINIR_CIN_SANGUO = [
- { "kimlik":"m-001074","toprak":true, 
+ { "kimlik":"m-001074", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Liu Xiu Hao'da imparator oldu (Doğu Han); Changsha'nın Han'a girdiği gün yerel kaynakta yok — dönem hanedanın başlangıç gününden alındı (en geç tanık). Changsha 208-215 arasında Liu Bei'nin eline geçse de Han'ın Jingzhou idaresi altında sürdü.»","toprak":true, 
   "t": "0025-08-05",
   "devlet": "dogu-han",
   "taraflar": [
@@ -21,7 +21,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
    "konu-askeri",
    "cin-sanguo"
   ],
-  "d": "Liu Xiu Hao'da imparator oldu (Doğu Han); Changsha'nın Han'a girdiği gün yerel kaynakta yok — dönem hanedanın başlangıç gününden alındı (en geç tanık). Changsha 208-215 arasında Liu Bei'nin eline geçse de Han'ın Jingzhou idaresi altında sürdü.",
+  "d": "Liu Xiu Hao'da imparator oldu (Doğu Han). Changsha 208-215 arasında Liu Bei'nin eline geçse de Han'ın Jingzhou idaresi altında sürdü.",
   "kaynak": "Fan Ye, Hou Han shu 1a (zh.wikisource.org/wiki/後漢書/卷1上, tarihçe kaydında okundu) — 建武元年 6. ay 己未 ; Chen Shou, Sanguozhi 32 «Xianzhu zhuan» — 「長沙太守韓玄…皆降」",
   "ic_not_ham_gun":"5 Ağustos 25 (Jülyen; ganzhi 己未)", "gun": "5 Ağustos 25 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -56,7 +56,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "KIRILMA-TASIMA 3 Kasım 2026 (DUNYA-1102 2. geçiş kalemi): Luoyang ucu 0025-01-01'den taşındı; gengshi künye t ve dogu-han künye f ile birlikte.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 辛卯 (建武元年 9. ay) → Jülyen 0025-11-05 (arac/cin_gun.py); 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001079",
+ { "kimlik":"m-001079", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Chimei çöküşünden sonra Guanzhong'daki küçük beyler tasfiye edildi; İmparator Guangwu Chang'an'a gelip Han Gaozu'nun tapınağına saygı sundu. Haritada Doğu Han'ın Chang'an hâkimiyeti, kaynaklarda tanıklanan bu en geç günle başlatılır (öncesindeki 27-30 arası haritada boş).»",
   "t": "0030-05-28",
   "devlet": "dogu-han",
   "taraflar": [
@@ -74,7 +74,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
    "konu-askeri",
    "cin-sanguo"
   ],
-  "ic_not_ham_d":"Chimei çöküşünden sonra Guanzhong'daki küçük beyler tasfiye edildi; İmparator Guangwu Chang'an'a gelip Han Gaozu'nun tapınağına saygı sundu. Doğu Han'ın Chang'an sahipliği atlasta bu en geç tanık günüyle başlar (öncesi 0027-0030 beyanlı boşluk).", "d": "Chimei çöküşünden sonra Guanzhong'daki küçük beyler tasfiye edildi; İmparator Guangwu Chang'an'a gelip Han Gaozu'nun tapınağına saygı sundu. Haritada Doğu Han'ın Chang'an hâkimiyeti, kaynaklarda tanıklanan bu en geç günle başlatılır (öncesindeki 27-30 arası haritada boş).",
+  "ic_not_ham_d":"Chimei çöküşünden sonra Guanzhong'daki küçük beyler tasfiye edildi; İmparator Guangwu Chang'an'a gelip Han Gaozu'nun tapınağına saygı sundu. Doğu Han'ın Chang'an sahipliği atlasta bu en geç tanık günüyle başlar (öncesi 0027-0030 beyanlı boşluk).", "d": "Chimei çöküşünden sonra Guanzhong'daki küçük beyler tasfiye edildi; İmparator Guangwu Chang'an'a gelip Han Gaozu'nun tapınağına saygı sundu.",
   "kaynak": "Fan Ye, Hou Han shu 1b (tarihçe kaydında okundu) — 建武六年 「夏四月丙子，幸長安，始謁高廟」 ; Hou Han shu 17 (Feng Yi) — 「張邯據長安」",
   "ic_not_ham_gun":"28 Mayıs 30 (Jülyen; ganzhi 丙子)", "gun": "28 Mayıs 30 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -536,7 +536,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "BEYANLI YAKLAŞIKLIK: fiilî Han-Zhao yönetimi 309'dan; dönem başı vali kaçışı gününe bağlandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 甲辰 (永嘉二年 7. ay) → Jülyen 0308-08-04 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0308-08-05; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001280","toprak":true, 
+ { "kimlik":"m-001280", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «okunan kaynaklarda yok; harita burada boş döneme girer» | DOGUASYA4-0101 düzeltme: önceki metin «Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi bilinmiyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0311-07-13",
   "devlet": "han-zhao",
   "taraflar": [
@@ -555,7 +555,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
    "konu-askeri",
    "cin-sanguo"
   ],
-  "ic_not_ham_d":"Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi okunan kaynaklarda yok → zincir burada beyanlı boşluğa girer.", "d": "Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi okunan kaynaklarda yok; harita burada boş döneme girer.",
+  "ic_not_ham_d":"Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü. Luoyang'ın kalıcı sahibi okunan kaynaklarda yok → zincir burada beyanlı boşluğa girer.", "d": "Wang Mi ve Huyan Yan Xuanyang Kapısı'nı aşıp Güney Saray'a girdi, Taiji Salonu'nu yağmaladı; Liu Yao da şehre girdi. İmparator Huai kaçarken yakalandı ve Pingyang'a götürüldü.",
   "kaynak": "Jin shu 5 (晉書/卷005, açıldı, okundu): 「六月癸未，劉曜、王彌、石勒同寇洛川…丁酉、劉曜、王彌入京師」 ; Zizhi tongjian 87 (zh.wikisource.org/wiki/資治通鑑/卷087, okundu): 「丁酉，王彌、呼延晏克宣陽門，入南宮，升太極前殿，縱兵大掠」 ; 「帝出華林園門，欲奔長安，漢兵追執之，幽於端門」",
   "ic_not_ham_gun":"13 Temmuz 311 (Jülyen; ganzhi 丁酉)", "gun": "13 Temmuz 311 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -563,7 +563,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Jin shu 5 dipnotu: Tongjian 癸未'yi 5. aya alır; 丁酉 iki kaynakta aynı. AKADEMİK TEYİT: R. de Crespigny, East Asian History 2 (1991) s. 143-165: 'On 13 July, after a massive defeat of the defending army, Shi Le stormed Luoyang, sacked the city, and took Sima Zhi, Emperor Huai, as a prisoner' (311, Temmuz 13) — gün aynı; de Crespigny şehri alan olarak Shi Le'yi anar (kayıttaki Han-Zhao yönetimiyle uyumlu, Shi Le Liu Cong'un generali). Han-Zhao şehri yağmaladı, kalıcı sahiplik kaynaklanmadı (devletler.js han-zhao kronolojisi 'Luoyang'ı ele geçirdi' der).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丁酉 (永嘉五年 6. ay) → Jülyen 0311-07-13 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0311-07-14; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001282","toprak":true, 
+ { "kimlik":"m-001282", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Shi Le 312'de Ye'ye yürüdü; 313'te Shi Hu Ye'yi aldı, Jin'in Ye'deki Liu Yan'ı Linqiu'ya kaçtı, Üç Teras'ın mülteci halkı Shi Le'ye teslim oldu. Şehrin sonraki sahibi (Shi Le) haritada ayrıca gösterilmez.»","toprak":true, 
   "t": "0313-01-01",
   "devlet": "bati-jin",
   "taraflar": [
@@ -581,21 +581,21 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
    "konu-askeri",
    "cin-sanguo"
   ],
-  "ic_not_ham_d":"Shi Le 312'de Ye'ye yürüdü; 313'te Shi Hu Ye'yi aldı, Jin'in Ye'deki Liu Yan'ı Linqiu'ya kaçtı, Üç Teras'ın mülteci halkı Shi Le'ye teslim oldu. Şehrin sonraki sahibi (Shi Le) için künye yok → zincir burada biter.", "d": "Shi Le 312'de Ye'ye yürüdü; 313'te Shi Hu Ye'yi aldı, Jin'in Ye'deki Liu Yan'ı Linqiu'ya kaçtı, Üç Teras'ın mülteci halkı Shi Le'ye teslim oldu. Şehrin sonraki sahibi (Shi Le) haritada ayrıca gösterilmez.",
+  "ic_not_ham_d":"Shi Le 312'de Ye'ye yürüdü; 313'te Shi Hu Ye'yi aldı, Jin'in Ye'deki Liu Yan'ı Linqiu'ya kaçtı, Üç Teras'ın mülteci halkı Shi Le'ye teslim oldu. Şehrin sonraki sahibi (Shi Le) için künye yok → zincir burada biter.", "d": "Shi Le 312'de Ye'ye yürüdü; 313'te Shi Hu Ye'yi aldı, Jin'in Ye'deki Liu Yan'ı Linqiu'ya kaçtı, Üç Teras'ın mülteci halkı Shi Le'ye teslim oldu.",
   "kaynak": "Sima Guang, Zizhi tongjian 88 (zh.wikisource.org/wiki/資治通鑑/卷088, açıldı, okundu) — 「石勒使石虎攻鄴，鄴潰，劉演奔廩丘，三台流民皆降於勒」 (建興元年) · CHGIS 邺县 (-421~312)",
   "gun": "313 (yalnız yıl; 建興元年)",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "Yalnız yıl teyitli (ay/gün yok): 313-01-01. Sonraki Zhao künyesi yok."
  },
- { "kimlik":"m-001287","toprak":true, 
+ { "kimlik":"m-001287", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(zincir burada dilim dışına çıkar)»","toprak":true, 
   "t": "0316-12-11",
   "devlet": "dogu-jin",
   "taraflar": [
    "dogu-jin",
    "bati-jin"
   ],
-  "b": "Batı Jin'in sonu: Changsha Jin devletinin güney kolunda kaldı (zincir burada dilim dışına çıkar)",
+  "b": "Batı Jin'in sonu: Changsha Jin devletinin güney kolunda kaldı",
   "tur": "siyaset",
   "onem": 1,
   "dunya": 1,
@@ -615,14 +615,14 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Künye geçişi (Batı Jin → Doğu Jin): Doğu Jin künyesi f=0317-01-01. Nanjing için Sima Rui 317-04-06 (Jin shu 6).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 (建興四年 11. ay) → Jülyen 0316-12-11 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0316-12-12; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001288","toprak":true, 
+ { "kimlik":"m-001288", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(zincir burada dilim dışına çıkar)»","toprak":true, 
   "t": "0316-12-11",
   "devlet": "dogu-jin",
   "taraflar": [
    "dogu-jin",
    "bati-jin"
   ],
-  "b": "Batı Jin'in sonu: Fuzhou Jin devletinin güney kolunda kaldı (zincir burada dilim dışına çıkar)",
+  "b": "Batı Jin'in sonu: Fuzhou Jin devletinin güney kolunda kaldı",
   "tur": "siyaset",
   "onem": 1,
   "dunya": 1,
@@ -642,14 +642,14 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Künye geçişi (Batı Jin → Doğu Jin): Doğu Jin künyesi f=0317-01-01. Nanjing için Sima Rui 317-04-06 (Jin shu 6).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 (建興四年 11. ay) → Jülyen 0316-12-11 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0316-12-12; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001289","toprak":true, 
+ { "kimlik":"m-001289", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(zincir burada dilim dışına çıkar)»","toprak":true, 
   "t": "0316-12-11",
   "devlet": "dogu-jin",
   "taraflar": [
    "dogu-jin",
    "bati-jin"
   ],
-  "b": "Batı Jin'in sonu: Nanking Jin devletinin güney kolunda kaldı (zincir burada dilim dışına çıkar)",
+  "b": "Batı Jin'in sonu: Nanking Jin devletinin güney kolunda kaldı",
   "tur": "siyaset",
   "onem": 1,
   "dunya": 1,

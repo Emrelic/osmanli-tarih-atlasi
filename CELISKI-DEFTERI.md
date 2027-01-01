@@ -3550,6 +3550,21 @@ Hnilicka s. 41 «erst am 30. 10. 44 geräumt», s. 44 31 Ekim · Hronologija s. 
 ## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
 Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
 
+## Ç-DOGUASYA4-0101-1 — Çin birlikleri Yalu'yu ne zaman geçti (m-030123, 1 Ocak 2027)
+14 Ekim - 1 Kasım 1950 aralığı (CMH Pub 19-7, okundu) · 19 Ekim (eski kayıt, kaynağı okunmadı). KARAR: gün okunmadığı için madde ay düzeyine indirildi (t 14 Ekim, aralığın ilk günü). DURUM: AÇIK.
+
+## Ç-DOGUASYA4-0101-2 — Ningbo Taipinglerden ne gün alındı (m-994024, 1 Ocak 2027)
+6 Mayıs 1862 (W. J. Hail, Tseng Kuo-fan, 1927, okundu) · 10 Mayıs (yaygın gün, okunmuş kaynağı yok). KARAR: 6 Mayıs. DURUM: AÇIK.
+
+## Ç-DOGUASYA4-0101-3 — Pingnan'ın başlangıcı (m-027632, 1 Ocak 2027)
+1855 (TDV, panthay; eski kayıttaki alıntı) · 1856 (Hummel, Eminent Chinese: «His kingdom lasted more than sixteen years (1856-72)», okundu) · 1856-1873 (Atwill 2005, yalnız kitap adı; okunmadı). KARAR: 1856, yalnız yıl; harita zaten 1856'da. TDV'ye karşı okunmuş ikinci kaynak yok. DURUM: AÇIK.
+
+## Ç-DOGUASYA4-0101-4 — Li Zicheng Pekin'den ne gün çıktı (m-025684, 1 Ocak 2027)
+2 Haziran 1644 (Qing shi gao j.4, 乙酉; eski kayıt) · 4 Haziran (Hummel: «From April 25 until June 4, 1644, Peking was in the hands of Li», okundu). KARAR: madde 2 Haziran'da kaldı; Qing'in girişi 6 Haziran. DURUM: AÇIK.
+
+## Ç-DOGUASYA4-0101-5 — Güney Kore anayasasının günü (m-018566, 1 Ocak 2027)
+
+- **Açık.** Appleman, South to the Naktong, bl. 1 (okundu): kabul 12 Temmuz 1948, ilan ertesi gün. Maddenin eski metni 17 Temmuz diyordu; o günün kaynağı bu oturumda okunmadı. Metinde yalnız "temmuzda" yazıyor; harita etkilenmez.
 ## Ç-DOGUASYA3-0101-1 (m-018244, 1 Ocak 2027)
 Hollanda Doğu Hint Adaları'nın teslimi: Ricklefs ve Canon van Nederland 8 Mart 1942 · Nationaal Archief ve LoC Indonesia Country Study 9 Mart. KARAR: 9 Mart 1942.
 

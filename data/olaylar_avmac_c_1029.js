@@ -87,12 +87,12 @@ window.OLAYLAR_AVMAC_C_1029 = [
   ic_not:"Oy sayıları kaynaklarda küçük farklarla değişir (yaklaşık 15.334-15.534 Macaristan oyu); yüzde 65 her iki sayıda tutar. Sopron'un Avusturya'ya geçmemesi nedeniyle harita zincirinde kırılma yoktur.",
   kaynak:"Cambridge, Nationalities Papers (Sopron plebisiti) · https://ww1.habsburger.net/en/node/6227 · https://hungarytoday.hu/sopron-referendum-1921-100th-anniversary-100-years-ago-austria-hungary/" },
 
-{ kimlik:"m-018007","toprak":true,  bolge:2, t:"1938-03-12",
+{ kimlik:"m-018007", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «(haritada zincirler 13 Mart'ta döner)»","toprak":true,  bolge:2, t:"1938-03-12",
   b:"Alman birlikleri Avusturya'ya girdi — Anschluss yasası ertesi gün çıkarıldı",
   tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","konu-askeri"],
   yer:"Viyana", yer_id:"Viyana", kisiler:"Adolf Hitler, Kurt Schuschnigg",
-  d:"Schuschnigg'in plebisit çağrısı Hitler'i müdahaleye yöneltti; Alman ordusu 12 Mart 1938'de Avusturya'ya girdi, 13 Mart'ta Avusturya'nın Reich'a katılması yasalaştı (haritada zincirler 13 Mart'ta döner).",
+  d:"Schuschnigg'in plebisit çağrısı Hitler'i müdahaleye yöneltti; Alman ordusu 12 Mart 1938'de Avusturya'ya girdi, 13 Mart'ta Avusturya'nın Reich'a katılması yasalaştı.",
   ic_not:"TDV avusturya 'Ülkenin Alman işgaline girdiği tarih 12 Mart'tır'; metin plebisit çağrısını '13 Mart 1938’de' diye yazar — oysa çağrı 9 Mart'ta yapılmıştı, 13 Mart ilhak yasasının günüdür (AVALON/USHMM, avusturya-cumhuriyet künyesinde). Bu madde 12 Mart'ı alır.",
   kaynak:"TDV avusturya (12 Mart 1938 işgal) · AVALON Yale imt/judaus (13 Mart 1938 yasa)" },
 
@@ -155,20 +155,20 @@ window.OLAYLAR_AVMAC_C_1029 = [
   ic_not_ham_d:"Aşırı baskılar 23 Ekim 1956'da halk ayaklanmasına yol açtı; Sovyet birlikleri 4 Kasım'da müdahale etti. Toprak ve sınır değişmedi; rejim Kádár yönetiminde sürdü (macaristan-halk).", d:"Aşırı baskılar 23 Ekim 1956'da halk ayaklanmasına yol açtı; Sovyet birlikleri 4 Kasım'da müdahale etti. Toprak ve sınır değişmedi; rejim Kádár yönetiminde sürdü.",
   kaynak:"TDV macaristan ('23 Ekim 1956 tarihinde halk ayaklanmasına yol açtı' · Sovyet müdahalesi 4 Kasım)", ic_not_ikiz:"IKIZ-3112: devletler.js 1956-10-23 «Budapeşte'de 1956 Macar Devrimi başladı.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://doha.mfa.gov.hu/eng/page/the-history-of-hungary" },
 
-{ kimlik:"m-018863","toprak":false,  bolge:1, t:"1995-01-01",
+{ kimlik:"m-018863", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Devlet ve sınır değişmedi; Avusturya Cumhuriyeti (II. Cumhuriyet) zinciri sürer.»","toprak":false,  bolge:1, t:"1995-01-01",
   b:"Avusturya Avrupa Birliği'ne katıldı",
   tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","konu-diplomasi"],
   yer:"Viyana", yer_id:"Viyana", kisiler:"—",
-  ic_not_ham_d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi; avusturya-ikinci-cumhuriyet zinciri sürer.", d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi; Avusturya Cumhuriyeti (II. Cumhuriyet) zinciri sürer.",
+  ic_not_ham_d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi; avusturya-ikinci-cumhuriyet zinciri sürer.", d:"Avusturya, İsveç ve Finlandiya'yla birlikte 1 Ocak 1995'te AB üyesi oldu. Devlet ve sınır değişmedi.",
   kaynak:"https://european-union.europa.eu/principles-countries-history/country-profiles/austria_en (AB üyelik tarihi)", ic_not_ikiz:"IKIZ-3112: devletler.js 1995-01-01 «Avusturya, Finlandiya ve İsveç'le birlikte Avrupa Birliği üyesi oldu.» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: https://audiovisual.ec.europa.eu/en/album/M-009732" },
 
-{ taraflar: ["macaristan-cumhuriyeti"], kimlik:"m-018881","toprak":false,  bolge:1, t:"2004-05-01",
+{ taraflar: ["macaristan-cumhuriyeti"], "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Devlet ve sınır değişmedi; Macaristan Cumhuriyeti zinciri sürer.»", kimlik:"m-018881","toprak":false,  bolge:1, t:"2004-05-01",
   b:"Macaristan Avrupa Birliği'ne katıldı",
   tur:"siyaset", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","konu-diplomasi"],
   yer:"Budapeşte", yer_id:"Peşte", kisiler:"—",
-  ic_not_ham_d:"Macaristan, dokuz ülkeyle birlikte 1 Mayıs 2004'te AB üyesi oldu. Devlet ve sınır değişmedi; macaristan-cumhuriyeti zinciri sürer.", d:"Macaristan, dokuz ülkeyle birlikte 1 Mayıs 2004'te AB üyesi oldu. Devlet ve sınır değişmedi; Macaristan Cumhuriyeti zinciri sürer.",
+  ic_not_ham_d:"Macaristan, dokuz ülkeyle birlikte 1 Mayıs 2004'te AB üyesi oldu. Devlet ve sınır değişmedi; macaristan-cumhuriyeti zinciri sürer.", d:"Macaristan, dokuz ülkeyle birlikte 1 Mayıs 2004'te AB üyesi oldu. Devlet ve sınır değişmedi.",
   kaynak:"https://european-union.europa.eu/principles-countries-history/country-profiles/hungary_en (AB üyelik tarihi)" }
 
 ];

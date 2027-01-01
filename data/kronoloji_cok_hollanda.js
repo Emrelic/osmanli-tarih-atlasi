@@ -343,12 +343,12 @@ window.KRONOLOJI_COK_HOLLANDA = [
   d:"Londra'da 5 Eylül 1944'te sürgündeki üç hükûmetin imzaladığı gümrük sözleşmesi 1 Ocak 1948'de yürürlüğe girdi; Belçika, Hollanda ve Lüksemburg arasında ortak dış tarife kuruldu — sonraki Avrupa bütünleşmesinin öncülü.",
   kaynak:"Britannica «Benelux»; Wikipedia «Benelux» · ikincil kaynak" },
 
-{ kimlik:"m-000964","toprak":true,  t:"-0057-01-01", b:"Caesar Sabis'te Belgae'yi yendi — Gallia Belgica'nın fethi", tur:"savas",
+{ kimlik:"m-000964", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Atlas bölgesine adını veren Gallia Belgica'nın başlangıcıdır.»","toprak":true,  t:"-0057-01-01", b:"Caesar Sabis'te Belgae'yi yendi — Gallia Belgica'nın fethi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
   devlet:"roma-cumhuriyeti", devletler:["roma-cumhuriyeti"], yer_id:"",
   gun:"MÖ 57 (yıl)",
   kesinlik:"yil",
-  d:"Julius Caesar MÖ 57'de Sabis (Selle) Muharebesi'nde Nervii öncülüğündeki Belga kabileler koalisyonunu yendi; Belgica'nın Roma'ya katılışı MÖ 51'e dek tamamlandı. Atlas bölgesine adını veren Gallia Belgica'nın başlangıcıdır.",
+  d:"Julius Caesar MÖ 57'de Sabis (Selle) Muharebesi'nde Nervii öncülüğündeki Belga kabileler koalisyonunu yendi; Belgica'nın Roma'ya katılışı MÖ 51'e dek tamamlandı.",
   kaynak:"Britannica «Belgae», «Gallic Wars» · yıl hassasiyeti · ikincil" },
 
 { kimlik:"m-001113","toprak":false,  t:"0069-01-01", b:"Batav isyanı (Civilis) başladı", tur:"isyan",

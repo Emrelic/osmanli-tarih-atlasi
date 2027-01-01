@@ -6124,6 +6124,26 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
 - [ ] B-ISG-0101D-1: Buşehr 1856-57 İngiliz işgali haritada yok (m-039054 toprak:false). Gereken: giriş ve tahliye günü okunmuş kaynaktan; sonra yerlesimler'e isg ingiltere.
 
+### DUZELT-DOGUASYA4-0101 (1.01.2027)
+- [ ] B-DOGUASYA4-0101-01 (koşu): bu paketteki harita değişiklikleri Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. Tam denetle, paketle ve damga koşturulmadı.
+- [ ] B-DOGUASYA4-0101-02 (koordinatör kararı verildi, motor uygulaması bekliyor): 1 Ekim 1949'dan önce düşen şehirler yeni `ckp-bolgeleri` künyesine geçer, 1 Ekim'de ÇHC olur. Günü okunan 20 şehrin künye, boya, `s:` ve madde yaması hazır: denetim/MOTOR-LISTE-DOGUASYA4-0101.md. Okunmadı: Tiencin (15 ya da 16 Ocak 1949), Kaifeng, Zhengzhou, Xuzhou, Baoding, Harbin, Qiqihar, Cilin, Sincan ve ötekilerin günü; partinin Yan'an'ı Mart 1947'de bırakma günü ve Kalgan'a 1945 girişi.
+- [ ] B-DOGUASYA4-0101-03 (bulunamadı): Port Arthur'dan Sovyet çekilmesinin 1955'teki günü (Treccani ve Mypedia yalnız yıl verir). Koordinatör kararı: yıl düzeyi kalır. 1945'teki Sovyet girişinin günü okunmadı.
+- [ ] B-DOGUASYA4-0101-04 (denenmedi): Çin Sovyet Cumhuriyeti'nin 1934-37 toprağı (Bao'an, Yan'an) ve Kuomintang'ın Ruijin'e giriş günü. Ruijin 10 Ekim 1934'te geçiyor.
+- [ ] B-DOGUASYA4-0101-05 (denenmedi; zh.wikisource kapalı): Dashun'un Baoding, Zhengding, Luoyang, Kaifeng, Datong ve Kalgan günleri. Datong ve Kalgan için 25 Nisan 1644 en geç uçtur (Hummel, «Chiang Hsiang»).
+- [ ] B-DOGUASYA4-0101-06 (denenmedi): 1962 Çin-Hint savaşında Tawang ve Aksai Chin için nokta ve isg; GeoNames cities500'de Tawang yok, ülke dosyası indirilmedi. 20 Ekim günü okunan kaynakta yok (yalnız Ekim 1962).
+- [ ] B-DOGUASYA4-0101-07 (bulunamadı): Yibin (Xuzhou) 1645 sonunda yeniden Daxi'ye geçti, 1646 baharında alındı (m-955002 notu); iki gün de kaynakta yok, harita kesintisiz Güney Ming.
+- [ ] B-DOGUASYA4-0101-08 (denenmedi): Taichung, Yilan ve Hualien'in Hollanda devrindeki sahipliği; boşluk duruyor.
+- [ ] B-DOGUASYA4-0101-09 (denenmedi): m-030923 (Makao 1974) yalnız yıl; Chan 2003 okunmadı.
+- [ ] B-DOGUASYA4-0101-10 (bulunamadı): gün okunan kaynaklarda yok, madde yıl ya da ay düzeyine indirildi: m-029759 (1944), m-029101 (Nisan 1919), m-030123 (14 Ekim - 1 Kasım 1950), m-030564 (Ekim 1962). Günü okunanlar: m-031170 (26 Ekim 1979, Sekai Daihyakka), m-030844 (25 Ekim 1971, Nipponica). Go-Daigo'nun Yoshino'ya kaçış günü de okunmadı, ay düzeyinde (Ocak 1337).
+- [ ] B-DOGUASYA4-0101-11 (bulunamadı): yeni noktaların zinciri abi merkezden alındı, kendi günleri okunmadı: Gwangju, Daejeon, Jinju, Sokcho, Dandong, Tamsui, Yoshino, Matsumoto, Yueyang, Changde, Hezhou, Guiping, Huai'an, Yancheng. Yueyang, Changde, Huai'an ve Yancheng'in 1938-45 Japon işgali yazılmadı; Hezhou ile Guiping'in 1652'de Qing'e geçişinin maddesi yok (Wuzhou'da da yok).
+- [ ] B-DOGUASYA4-0101-12 (okunmadı): Wuhu'nun Taiping dönemi (19 Mart 1853 - 19 Temmuz 1864) ve Shaoxing'in 1861-63 Taiping dönemi.
+- [x] B-DOGUASYA4-0101-13 (kapandı 01.01.2027): okura görünen editör notları bütün dünyada çıkarılıp ic_not alanlarına taşındı; liste ve 10 yanlış eşleşme denetim/EDITOR-NOTU-LISTE-DOGUASYA4-0101.tsv'de. Kalan cümlelerin kaynağı bu işte okunmadı (yalnız çıkarma).
+- [ ] B-DOGUASYA4-0101-14 (açılamadı): history.army.mil ve jds.cssn.cn 403 verdi; ikinci istek gönderilmedi. Kuzeydoğu Çin'de Tsitsihar, Changchun ve Cilin'in Sovyet çekilme günleri için jilinlib ve Keesing metinleri bu oturumda okunmadı, alıntılar eski kayıttan.
+- [x] B-DOGUASYA4-0101-15 (kapandı 01.01.2027): 101 maddede «öncesi kaynakta belirsiz» başlıktan ve gövdeden çıkarıldı. Yalnız Divriği'de (m-005311) TDV'nin kendi «belli değildir» sözü gövdede kaldı.
+- [ ] B-DOGUASYA4-0101-16 (denenmedi): gerçek olay araştırılacak. Dokuz arkeoloji zinciri maddesi (m-000875, 000756, 000709, 000635, 000363, 000355, 000340, 000165, 000160) tarihî olay değil, atlastaki kaynaksız aralığın ucudur; okura böyle söylendi. Koordinatör kararıyla şimdilik kalıyor, `onem` 1 (en düşük).
+- [ ] B-DOGUASYA4-0101-17 (denenmedi): m-001004: metin MÖ 27'yi (Augustus unvanı) anlatır, kaynak alanı 395 (Theodosius'un ölümü) üstünedir; MÖ 27 için akademik kaynak eklenecek.
+- [ ] B-DOGUASYA4-0101-18 (denenmedi): m-001353: metin 395'i (imparatorluğun bölünmesi) anlatır, kaynak alanı 476 (Marcellinus Comes) üstünedir; 395'e uyan kaynak (Sokrates 5.26; Marcellinus s.a. 395) m-001004'ün alanında duruyor, taşınması denetlenecek.
+- [ ] B-DOGUASYA4-0101-19 (denenmedi): m-003025: Gallia Belgica şehirlerinin Batı ve Orta Francia arasında bölünmesi kaynak alanında yok (yalnız Treccani «Verdun»); şehirleri veren kaynak eklenecek.
 ### DUZELT-DOGU-ASYA3-0101 (1.01.2027)
 
 - [ ] B-DOGUASYA3-0101-01 (motor): Hokuzan, Çuzan ve Nanzan 1322-1429 tek kimlikle (sanzan) boyanıyor; MOTOR-LISTE-DOGU-ASYA3-0101.
