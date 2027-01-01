@@ -4653,3 +4653,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-454 (01.01.2027, HAVVA, harita gezisi): m-030787 (Cebelitarık, 1969): 8 Haziran günü teyitsiz. Bu turda dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-455 (01.01.2027, HAVVA, harita gezisi): m-032091 (İberya): kaynak alanında "web teyidi yapılamadı" yazıyor. Bu turda dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-456 (01.01.2027, HAVVA, harita gezisi): Vinaròs: veride yerleşim noktası yok; harita, Cumhuriyet topraklarının 1938'de denize ulaşılarak ikiye bölünmesini göstermiyor. Nokta eklenmedi.
+- [ ] B-GEZI-HAVVA-3112-457 (01.01.2027, HAVVA, harita gezisi): m-028987 (Irak cephesi, 1918): Kerkük ilerleyişi yalnız ay olarak yazılı (1 Mayıs), işgal kaydı ve m-017311 ise 7 Mayıs diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-458 (01.01.2027, HAVVA, harita gezisi): m-029379 (Muşa'şa', 1924): Haz'al'ın iktidarının 1924'te mi 1925'te mi bittiği şüpheli; madde ayrıca 1924'te "Rızâ Şah" diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-459 (01.01.2027, HAVVA, harita gezisi): Ebu Musa ve Tunb adaları: 1912 sonrasında yerleşim noktası yok. Nokta eklenmedi.
