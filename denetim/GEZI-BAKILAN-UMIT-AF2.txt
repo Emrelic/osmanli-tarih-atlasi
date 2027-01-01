@@ -79,3 +79,4 @@ somali-ulusal-gecis-hukumeti	2001-03-01#1	2027-01-01
 somali-ulusal-gecis-hukumeti	2001-11-12#1	2027-01-01
 somaliland-1960	1960-07-01#1	2027-01-01
 somaliland-cumhuriyeti	1993-05-05#1	2027-01-01
+somaliland-cumhuriyeti	2001-05-31#1	2027-01-01
