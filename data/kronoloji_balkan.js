@@ -630,10 +630,6 @@ window.KRONOLOJI_BALKAN = [
   kaynak:"TDV `yunanistan`: 'Mora'daki isyancıların müslümanları katletmesine misilleme olarak Osmanlı kuvvetlerinin Sakız adasında Rumlar'a karşı yaptığı katliam Avrupa'da büyük yankı uyandırdı.' Gün TDV'de yok; dayanak: standart akademik kaynak (başlangıç ~2 Nisan 1822, kesin gün kaynaklar arası değişir)." },
 
 
-{ kimlik:"m-014986","toprak":true,  odak_yer:["Missolonghi"], ic_not_odak:"ODAK-3112: Missolonghi düştü", taraflar:["yunanistan"], t:"1826-04-22", b:"Missolonghi'nin düşüşü", tur:"savas",
-  onem:4, dunya:3, kapsam:"dis", etiket:["askeri","kayip","konu-askeri"], yer_id:"",
-  d:"Yunan direnişinin sembol kalelerinden Missolonghi, uzun bir kuşatmanın ardından Osmanlı-Mısır kuvvetlerinin eline geçti; halkın büyük bölümü açlıktan öldü ya da bir çıkış harekâtı sırasında kırıldı. Lord Byron'ın daha önce burada ölmüş olması olayın Avrupa'daki sempatiyi artırmasında etkili oldu.",
-  kaynak:"Akyay, 'Georgios Zalokostas ve 1826 Mesolongi Kuşatması', Trakya Üniv. Balkan Araştırma Enstitüsü Dergisi 11(2) (Aralık 2022), https://dergipark.org.tr/tr/download/issue-full-file/74861 (19.12.2026 okundu). Kaynağın verdiği: 10/22 Nisan 1826 gecesi (Jülyen/Gregoryen) çıkış ve düşüş" },
 
 { kimlik:"m-015010","toprak":false,  odak_yer:["Anabolu (Nauplion)","Atina"], taraflar:["yunanistan"], t:"1827-07-06", b:"Londra Protokolü imzalandı", tur:"diplomasi",
   onem:4, dunya:4, kapsam:"dis", etiket:["diplomasi","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
@@ -766,10 +762,7 @@ window.KRONOLOJI_BALKAN = [
   d:"Jön Türk ihtilâlinden bir yıl sonra Yunan ordusunda da benzer bir askerî ihtilâl gerçekleşti. Atina'nın Gudi banliyösünde toplanan subaylar hükümete reform dayattı; askerî yönetim kısa süre sonra Giritli politikacı Eleftherios Venizelos'u ülkeye davet etti.",
   kaynak:"TDV `yunanistan`: 'Jön Türk ihtilâlinden bir yıl sonra Yunanistan'da da benzer bir askerî ihtilâl gerçekleşti (Gudi ihtilâli) ve askerî yönetim bir süre sonra Giritli politikacı Eleftherios Venizelos'u Yunanistan'a davet etti.'" },
 
-{ kimlik:"m-016772","toprak":false,  taraflar:["yunanistan"], t:"1910-05-09", b:"Girit Millî Meclisi'nin Yunan kralı adına açılması", tur:"siyaset",
-  onem:4, dunya:2, kapsam:"dis", etiket:["siyaset","konu-siyasi"], yer_id:"Kandiye (Girit)",
-  d:"Girit Millî Meclisi, büyük devletlerin itirazına rağmen 'Helenler'in kralı' adına açıldı ve mebuslar kral adına yemin ettirildi; müslüman mebuslarla ihtilâf çıkması üzerine Venizelos'un teklifiyle meclis, müslüman mebusları bir daha toplantılara kabul etmeme kararı aldı.",
-  kaynak:"TDV `girit`: 'Girit Millî Meclisi 9 Mayıs 1910'da Helenler'in kralı adına açıldı; mebuslar kral adına yemin ettirildiler... Girit hükûmet reisi Venizelos'un teklifi üzerine millî meclis 30 Mayıs'ta müslüman mebusları toplantılara artık kabul etmemeye karar verdi.'" },
+{ kimlik:"m-016772", toprak:false, taraflar:["yunanistan", "girit-devleti"], t:"1910-05-09", b:"Girit Millî Meclisi'nin Yunan kralı adına açılması", tur:"siyaset", onem:4, dunya:2, kapsam:"dis", etiket:["siyaset", "konu-siyasi"], yer_id:"Kandiye (Girit)", d:"Girit Millî Meclisi, büyük devletlerin itirazına rağmen 'Helenler'in kralı' adına açıldı ve mebuslar kral adına yemin ettirildi; müslüman mebuslarla ihtilâf çıkması üzerine Venizelos'un teklifiyle meclis, müslüman mebusları bir daha toplantılara kabul etmeme kararı aldı. Müslüman mebuslar 30 Mayıs 1910'da meclisten dışlandı.", kaynak:"TDV `girit`: 'Girit Millî Meclisi 9 Mayıs 1910'da Helenler'in kralı adına açıldı; mebuslar kral adına yemin ettirildiler... Girit hükûmet reisi Venizelos'un teklifi üzerine millî meclis 30 Mayıs'ta müslüman mebusları toplantılara artık kabul etmemeye karar verdi.' · TDV İslâm Ansiklopedisi, GİRİT maddesi, https://islamansiklopedisi.org.tr/girit", odak_yer:["Girit"], ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Girit meclisi Yunan kralı adına açıldı; 30 Mayıs 1910'da Müslüman mebuslar meclisten dışlandı.» (m-028781, devletler.js, 1910-05-09)" },
 
 { kimlik:"m-016781","toprak":false,  taraflar:["yunanistan"], t:"1910-10-06", b:"Venizelos'un başbakan olması", tur:"siyaset",
   onem:5, dunya:3, kapsam:"ic", etiket:["siyaset","konu-siyasi"], yer_id:"Atina",
@@ -809,10 +802,6 @@ window.KRONOLOJI_BALKAN = [
   d:"Kral Aleksandros, Tatoi'deki kraliyet arazisinde bir maymun tarafından ısırılması sonucu gelişen kan zehirlenmesinden yirmi yedi yaşında öldü. Ani ölüm, sürgündeki babası Konstantinos'un geri çağrılmasına ve seçimlerde Venizelos'un iktidarı kaybetmesine yol açan siyasî zincirin ilk halkasıydı.",
   kaynak:"TDV İslâm Ansiklopedisi, «Yunanistan» (Mehmet Hacısalihoğlu), c. 43, İstanbul 2013, s. 586-595 (islamansiklopedisi.org.tr/yunanistan): \"1920'de Kral Aleksander'in âni ölümüyle…\" [TDV yalnız yıl verir]. || Enciclopedia Italiana, \"Alessandro I, re di Grecia\", Treccani https://www.treccani.it/enciclopedia/alessandro-i-re-di-grecia_(Enciclopedia-Italiana)/ — okunan: 1920-10-25", ic_not:"Gün (25 Ekim 1920) TDV'de yok (TDV yalnız yıl verir); gün Treccani'de okundu (kaynakça parça 1, 8 Aralık 2026). Doğrudan TDV okuması: EMRELİC, 2 Aralık 2026, arac/tdv_oku.py." },
 
-{ kimlik:"m-017702","toprak":false,  odak_yer:["Karahisâr-ı Sâhib (Afyon)"], ic_not_odak:"ODAK-3112: taarruz Afyon-Dumlupınar hattında başladı", taraflar:["yunanistan"], t:"1922-08-26", b:"Büyük Taarruz'un başlaması", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak-kayip","konu-askeri"], yer_id:"",
-  d:"Mustafa Kemal Paşa önderliğindeki Türk ordusunun Afyon-Dumlupınar hattında başlattığı taarruz, üç haftada Yunan cephesini tamamen çökertti. Yunanistan için savaşın kaderini belirleyen dönüm noktasıydı.",
-  kaynak:"Güzin Çaykıran, 'Büyük Taarruz’un Kalpgâhı: 4’üncü Kolordu (26-30 Ağustos 1922)', Askerî Tarih Araştırmaları Dergisi 34 (2022), s.257-285, https://dergipark.org.tr/en/download/article-file/2535329 (19.12.2026 okundu). Kaynağın verdiği: 26 Ağustos 1922", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-48) BULUNDU, tek kaynak, çift teyit YOK: 26 Ağustos 1922; \"26 Ağustos 1922 sabahı ... emir verdi\"; Atatürk Ansiklopedisi, https://ataturkansiklopedisi.gov.tr/detay/4929/Büyük-Taarruz" },
 
 
 { kimlik:"m-017713","toprak":false,  taraflar:["yunanistan"], t:"1922-09-27", b:"Kral Konstantin'in ikinci kez tahttan çekilmesi", tur:"siyaset",

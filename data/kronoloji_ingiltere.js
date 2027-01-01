@@ -1092,11 +1092,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Isambard Kingdom Brunel'in tasarladığı dev gemi Great Eastern'ın döşediği kablo, Britanya ile Kuzey Amerika arasında ilk kalıcı ve güvenilir telgraf hattını kurdu. Bağlantı, mesajların haftalar yerine dakikalar içinde Atlantik'i geçmesini sağlayarak küresel iletişimi dönüştürdü.",
   kaynak:"World Encyclopedia (OUP), «telegraph» https://www.oxfordreference.com/display/10.1093/acref/9780199546091.001.0001/acref-9780199546091-e-13002 — «In 1866, the first permanently successful telegraph cable was l[aid]» ; el-kitabi", yer_kon:[47.861,-53.272], ic_not_t:"gün yalnız güvensiz kaynakta: 1866-07-27; güvenilir kaynağın tarihi: 1866; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-015883","toprak":true,  t:"1867-07-01", b:"Kanada Dominyonu kuruldu", tur:"birlesme",
-  onem:4, dunya:2, kapsam:"dis", etiket:["birlesme","idari","birlesik-krallik","konu-siyasi","konu-idari"],
-  yer_id:"Quebec",
-  d:"Britanya Kuzey Amerikası Yasası, Kanada, Yeni İskoçya ve New Brunswick kolonilerini kendi kendini yöneten tek bir Dominyon altında birleştirdi. Kanada, Britanya İmparatorluğu içinde geniş iç özerklik kazanan ilk dominyon oldu ve model diğer beyaz yerleşimci kolonilerine örnek teşkil etti.",
-  kaynak:"The Oxford Companion to Canadian History (OUP), «Confederation» https://www.oxfordreference.com/display/10.1093/acref/9780195415599.001.0001/acref-9780195415599-e-371 — «Confederation came into being on 1 July 1867» ; el-kitabi" },
 
 { kimlik:"m-015884","toprak":false,  t:"1867-07-01", b:"Sultan Abdülaziz İngiltere'yi ziyaret etti", tur:"diplomasi",
   onem:3, dunya:2, kapsam:"dis", etiket:["diplomasi","birlesik-krallik","konu-diplomasi"],

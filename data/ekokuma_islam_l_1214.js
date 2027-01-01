@@ -8,7 +8,7 @@ window.EKOKUMA_ISLAM_L = [
 
 { id:"islam-l-aynuseylem-4-haziran-1086-suleyman-sah", tur:"tartisma", yayin_adayi:true,
   baslik:"İki Selçuklu hükümdarı Halep önünde: Süleyman Şah Aynüseylem'de (4 Haziran 1086) nasıl öldü?",
-  olay:["1086-06-04|Süleyman Şah Halep yakınında Aynüseylem'de Tutuş'a yenilip öldü"],
+  olay:["1086-06-04|Süleyman b. Kutalmış Aynüseylem'de yenilip öldü; Antakya Anadolu Selçuklularından çıktı"],
   kisa:"TDV'ye göre Anadolu Selçuklu kurucusu Süleyman Şah, Suriye Selçuklu hükümdarı Tutuş'la Halep yakınındaki Aynüseylem'de 18 Safer 479'da (4 Haziran 1086) çarpıştı; Emîr Çubuk'un Tutuş tarafına geçmesi ve Artuk Bey'in manevraları ordusunu bozdu.",
   metin:"TDV 'Selçuklular' maddesine göre Süleyman Şah Halep'i kuşattığı sırada Suriye Selçuklu Hükümdarı Tutuş bölgeye geldi. İki Selçuklu hükümdarı Halep'e yakın Aynüseylem'de karşılaştı. Emîr Çubuk'un askerleriyle birlikte Tutuş tarafına geçmesi ve Tutuş'un ordusuna kumanda eden Artuk Bey'in ustaca manevraları sonucunda Süleyman Şah'ın ordusu bozguna uğradı (18 Safer 479 / 4 Haziran 1086); Suriye Selçukluları bölümü savaşı 'Tutuş'un galibiyeti ve Süleyman Şah'ın ölümüyle' sonuçlanmış diye anlatır. Süleyman Şah'ın Ukaylî Emîri Müslim b. Kureyş'i yendiği savaş (478/1085) bundan önceydi. TDV Süleyman Şah'ın İznik'i başşehir yaparak Anadolu Selçuklu Devleti'ni kurduğunu 1075-1080 aralığında verir.",
   kesinlik:"kesin",

@@ -35,7 +35,7 @@ window.EKOKUMA_YUNAN_1821_1214 = [
 
 { id:"yun14-mesolongi-cikis-1826", tur:"savas-hikayesi",
   baslik:"Mesolongi halkı surların dışına neden hep birlikte fırladı?",
-  olay:["1826-04-22|Missolonghi'nin düşüşü"],
+  olay:["1826-04-22|Missolonghi (Mesolongi) düştü"],
   kisa:"Bir yıla yakın kuşatmanın sonunda açlık başlamıştı; gece yapılan çıkıştan çok az kişi sağ kurtuldu.",
   metin:"Osmanlı ve Mısır ordularının kuşattığı Mesolongi'de 1826 baharında yiyecek bitti. Şehirdeki 9 bin kişinin yarısı kadın ve çocuktu. 22 Nisan gecesi herkesin birlikte dışarı çıkmasına karar verildi; ellerindeki Osmanlı esirleri önceden öldürüldü. Plan kuşatanlara sızmıştı, dışarıdan beklenen yardım da gelmedi. Ay bulutlardan çıkınca kalabalık görüldü ve üzerine ateş açıldı. Binlerce kişi ezildi ya da hendekte boğuldu. Çıkmaya çalışan 7 bin kişiden yalnızca 1.000-2.000'i kurtuldu. Geride kalan hasta ve yaralıların bir bölümü kendini barutla havaya uçurdu.",
   kesinlik:"kesin",

@@ -303,7 +303,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Taclı Hatun Çaldıran'da esir düştü mü?",
   kisa:"Osmanlı kronikleri esareti anlatır, Safevî kaynakları reddeder gibidir.",
   metin:"Şah İsmail'in eşi Taclu (Taclı) Hatun'un Çaldıran'daki akıbeti tartışmalıdır. Safevî kaynakları savaş meydanında bulunduğunu, iki günlük kayboluş dışında şahın yanından ayrılmadığını yazar. Osmanlı kronikleri ise onun da esir edildiğini söyler; Mustafa Âlî, onu Mesih Paşazâde'nin yakalayıp ertesi gün serbest bıraktığını, Hoy'a gittiğini aktarır. Müneccimbaşı kendi devrinde yaygın olan esaret hikâyesine \"asılsız\" der ve esir edilenin şahın diğer eşi Bihrûze olduğunu bildirir.\n\nVedat Turgut, Selanik vakıf defterindeki bir kayda da dayanarak iki eşin de esir düştüğü, Taclu'nun bir iki gün sonra ziynetini vererek kurtulduğu, Bihrûze'nin ise Osmanlı'da kaldığı sonucuna varır.",
-  kesinlik:"iddia", olay:["1514-08-23|Çaldıran Muharebesi — Safevî ordusu Osmanlı'ya ağır yenildi"],
+  kesinlik:"iddia", olay:["1514-08-23|Çaldıran Zaferi"],
   kaynak:"Vedat Turgut, \"Şah İsmail'in Hatunu\", OTAM 39 (2016), s. 27-35",
   yayin_adayi:true, ic_not:"23.12 okundu. T. Gündüz ve Emecen çalışmaları ayrıca okunmadı." },
 
@@ -311,7 +311,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Şah'ın eşiyle evlendirilen kazasker",
   kisa:"Çaldıran'da ele geçen bir hatun, rivayete göre Tacizâde Cafer Çelebi'ye verildi.",
   metin:"Osmanlı anlatılarına göre Çaldıran'da esirler yoklanırken altın sırmalı elbiseli bir kadın bulundu; soruşturmada Şah İsmail'in eşi olduğu anlaşılınca Kazasker Tacizâde Cafer Çelebi'ye verildi. Vedat Turgut bu kadının Bihrûze olduğu sonucuna varır ve Selim'in onu bir âlimle evlendirmesini, gönderilen elçileri de hapsetmesini şahı kışkırtıp yeniden meydana çekme amacıyla açıklar. Ona göre evlendirme birçok tepki gördü; Kanunî bile babasının bu davranışına anlam veremedi.\n\nBir Osmanlı tarihçisi, Cafer Çelebi'nin bu nikâh yüzünden Selim'in hışmına uğradığını yazar; Feridun Emecen bu bilgiye kuşkuyla bakılması gerektiğini belirtir.",
-  kesinlik:"rivayet", olay:["1514-08-23|Çaldıran Muharebesi — Safevî ordusu Osmanlı'ya ağır yenildi"],
+  kesinlik:"rivayet", olay:["1514-08-23|Çaldıran Zaferi"],
   kaynak:"Vedat Turgut, \"Şah İsmail'in Hatunu\", OTAM 39 (2016), s. 27-35",
   yayin_adayi:true, ic_not:"23.12 okundu. Emecen'in kuşkusu Turgut'un dipnotu aracılığıyla; Emecen okunmadı." },
 

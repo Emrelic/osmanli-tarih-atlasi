@@ -42,12 +42,6 @@
 
 window.KRONOLOJI_COK_FAS = [
 
-{ kimlik:"m-007150","toprak":true,  t:"1250-04-05", b:"Merînîler Fas şehrini Muvahhidler'den aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis",
-  etiket:["toprak-kazanc","konu-askeri"], yer_id:"Fas (Fez)", taraflar:["merini"],
-  d:"Kuzeydoğu Fas'ta güçlenen Merînîler, Muvahhid devletini parça parça söküp önce Miknâs'ı, ardından Fas şehrini ele geçirdi. Fas şehri bundan sonra Merînîler'in idarî merkezi oldu; Sicilmâse ve Merakeş'in alınması bu adımı izledi.",
-  kaynak:"TDV `fas--fas`: \"648’den (1250) itibaren Merînîler’in idaresine geçen Fas tekrar başşehir olarak seçildi\" · TDV `fas`: \"1244’te Meknes, 1248’de Fas (şehir), 1255’te Sicilmâse ve 1269’da başşehir Merakeş’i ele geçirerek\"",
-  ic_not_ham_gun:"648 (1250) — TDV fas--fas; gün yok (648 H = 1250-04-05..1251-03-25 Jülyen ∩ 1250)", gun:"648 (1250) (yalnız yıl biliniyor)",
-  ic_not_d:"Miknâs'ın yılı TDV'de tutarsız: `fas` 1244 der, `miknas` 634/1237'de alındığını, 1245-46'da Muvahhidler'in geri aldığını, iki yıl sonra tekrar Merînîler'e geçtiğini söyler. Madde yalnız Fas şehrini tarihler. TDV iç çelişkisi: `fas` 1248, `fas--fas` (şehir maddesi) 648/1250 — şehir maddesi esas." },
 
 
 { kimlik:"m-009912","toprak":false,  t:"1468-01-01", b:"Portekiz donanması Enfâ'yı (Dârülbeyzâ) yağmalayıp yıktı", tur:"savas", onem:3, dunya:2, kapsam:"dis",

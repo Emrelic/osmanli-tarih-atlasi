@@ -187,10 +187,6 @@ window.KRONOLOJI_HABSBURG = [
   kaynak:"akademik: Kontler (2002), s. 154-155 (ayaklanmanın başlangıcı 15 Ekim 1604).", kapsam_genis:true },
 
 
-{ kimlik:"m-012053", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `zitvatorok-antlasmasi` slug CANLI","toprak":false,  t:"1606-11-11", b:"Zitvatorok Antlaşması — protokolde eşitlik", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["diplomasi","antlasma","konu-diplomasi"],
-  d:"Uzun Türk Savaşı'nı bitiren antlaşma, Habsburg imparatorunu Osmanlı padişahıyla protokolde eşit saydı ve yıllık ödemeyi tek seferlik bir armağana çevirdi. Avusturya tarihyazımı bunu, Osmanlı üstünlüğünün simgesel olarak kırıldığı ilk belge sayar.",
-  kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden ve Avrupa’da “Uzun Türk savaşları” adıyla anılan savaş, nihayet Zitvatorok Antlaşması (1606) ile sona ermiştir.\" · TDV `zitvatorok-antlasmasi` madde CANLI", ic_not_kaynak:"depo savaslar.js (1606-11-11)", yer_kon:[47.855,18.242] },
 
 // ══════════════════════════════════════════════════════════════════
 // II. OTUZ YIL SAVAŞLARI VE KARŞI-REFORM (1608-1648)
@@ -528,10 +524,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"İmparator Franz Joseph, şehir surlarının kaldırılmasını ve iç şehrin çevresine temsilî yapılar ile parkların sıralanacağı bir bulvar yapılmasını emretti. Ringstrasse çağı (1857-1914) imparatorluk başkentinin kendini yeniden kurduğu dönemdir; Parlamento, Belediye, Üniversite, Opera ve müzeler bu hat üzerinde yükseldi.",
   kaynak:"Wien Geschichte Wiki, 'Ring': \"On December 20, 1857, Emperor Franz Joseph ordered the removal of the city walls and the construction of the Ringstraße\" · Die Welt der Habsburger, 'Ringstrassenzeit 1857-1914'" },
 
-{ kimlik:"m-015670","toprak":true,  t:"1859-06-24", b:"Solferino bozgunu ve Lombardiya'nın kaybı", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Franz Joseph'in bizzat komuta ettiği ordu Solferino'da ağır yenilgi aldı; imparatorun ordu komutanı olarak yetersizliği bu savaşla kanıtlanmış sayıldı. Avusturya Lombardiya'yı bıraktı, Toskana, Modena ve Parma'daki Habsburg yan kolları da topraklarını yitirdi. Savaşın yol açtığı insanî felaket Kızılhaç'ın kuruluş fikrini doğurdu.",
-  kaynak:"Die Welt der Habsburger, 'Schlacht von Solferino 1859': \"Die entscheidende Schlacht fand am 24. Juni 1859 bei Solferino statt\"; Franz Joseph şahsen komuta etti, Lombardiya bırakıldı, yan kollar kaybetti", yer_kon:[45.3833,10.7667] },
 
 { kimlik:"m-015838", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI ¦ Dikkat: yer_id BOŞ: Brünn/Brno yerleşim listesinde YOK (ölçüldü)","toprak":false,  t:"1866-01-01", b:"Mendel'in kalıtım yasalarını yayımlaması", tur:"kultur", onem:2, dunya:4, kapsam:"ic", etiket:["bilim","konu-bilim","konu-kultur"], yer_id:"",
   d:"Brünn'de öğretmenlik yapan rahip Gregor Mendel, bezelye melezleri üzerindeki deneylerinin sonuçlarını Brünn Doğa Tarihi Cemiyeti'nin bildirilerinde yayımladı. Çalışmanın önemi ancak ölümünden sonra, 1900 civarında anlaşıldı; genetik biliminin kurucu metnidir ve bir Habsburg taşra şehrinde yazılmıştır.",

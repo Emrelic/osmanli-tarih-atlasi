@@ -90,7 +90,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "kimdir-alparslan",
   "baslik": "Sultan Alparslan kimdir?",
   "olay": [
-   "1063-09-04|Tuğrul Bey öldü; Alparslan tahtı ele geçirdi"
+   "1063-09-04|Tuğrul Bey Rey'de öldü; vezir Süleyman'ı tahta çıkardı, Alp Arslan karşı çıktı"
   ],
   "kisa": "Büyük Selçukluların ikinci sultanı; amcası Tuğrul'un ölümünden sonra taht mücadelesini kazandı, Malazgirt'te Bizans imparatorunu esir aldı.",
   "metin": "Alparslan, Çağrı Bey'in oğlu olarak 1029'da doğdu; ilk askerî başarısını 1043'te Gaznelilere karşı kazandı. Amcası Tuğrul Bey ölünce Vezir Kündürî, şehzade Süleyman'ı tahta çıkarmak istedi; Alparslan ordusuyla harekete geçti, güçlü rakibi Kutalmış ile de mücadele ederek Büyük Selçuklu tahtını ele geçirdi. Kardeşi Kavurd'un isyanıyla uğraştı. Malazgirt'te Bizans imparatorunu esir aldı; sonra onu affedip ikramla ülkesine gönderdi. Veziri, Siyasetnâme'nin yazarı Nizâmülmülk'tür.",
@@ -104,7 +104,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "hatirlandi-alparslan",
   "baslik": "Sultan Alparslan nasıl hatırlandı?",
   "olay": [
-   "1063-09-04|Tuğrul Bey öldü; Alparslan tahtı ele geçirdi"
+   "1063-09-04|Tuğrul Bey Rey'de öldü; vezir Süleyman'ı tahta çıkardı, Alp Arslan karşı çıktı"
   ],
   "kisa": "Kaynaklar onu adil ve merhametli anar; modern bir çalışma merhameti konusunda soru işareti bırakır.",
   "metin": "Kaynaklar Alparslan'ı merhametli, adil, şefkatli, hayırsever ve dinine bağlı olarak anlatır. Süleyman Özbek, bu tür sıfatların ölen hemen her hükümdar için söylendiğine dikkat çeker. Anlatılan olaylar adaletli olduğu kanaatini güçlendirse de merhameti tartışmalıdır: gençliğinde masum bir ihtiyarı okla öldürmesi, azledilen vezir Kündürî'nin öldürülmesi ve Hâcib Aytekin'i bizzat öldürmesi tereddüt doğurur. Öte yandan isyan eden Kavurd'a iyi davranması, Kutalmış'ın cesedi başında ağlaması ve Bizans imparatorunu affetmesi affedici yanını gösterir. Malazgirt'te otağını bırakıp savaşa atılması ise hem cesaret hem tedbirsizlik olarak okunmuştur.",

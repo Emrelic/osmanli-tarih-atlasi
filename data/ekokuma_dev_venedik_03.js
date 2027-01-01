@@ -72,7 +72,7 @@ window.EKOKUMA_DEVVENEDIK03 = [
   teyit:"teyitli", yayin_adayi:true,
   ic_not_teyit:"Nuti (DBI, Lamba Doria) ham tam metinden okundu. Vakanüvisten vakanüvise değişen gemi ve kayıp sayıları ile Doria'nın oğluna dair sonraki gelenek karta alınmadı.",
   baslik:"Curzola 1298: sayıca üstün Venedik donanması nasıl kuşatıldı?",
-  olay:["1298-09-08|Curzola deniz bozgunu"],
+  olay:["1298-09-08|Curzola deniz zaferi — Venedik rekabetinin zirvesi"],
   kisa:"Venedik filosu kalabalıktı ve ilk vuruşu başarılı oldu. Öğleye doğru ise amiral gemisinin sancağı düşmüştü.",
   devlet:"venedik", taraf:["venedik","ceneviz"],
   tarih_metin:"7 Eylül 1298",

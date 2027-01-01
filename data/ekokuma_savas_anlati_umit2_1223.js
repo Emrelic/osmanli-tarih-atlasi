@@ -180,7 +180,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Sapienza 1499: Mora açıklarında Kemal Reis'in topları Venedik donanmasını dağıttı",
   "olay": [
-   "1499-08-12|Sapienza (Zonchio) deniz bozgunu"
+   "1499-08-12|Sapienza (Zonchio) Deniz Zaferi — Akdeniz'de ilk büyük donanma başarısı"
   ],
   "kisa": "Ağustos 1499'da Mora kıyılarında dört günlük çatışmalarda Osmanlı donanması Antonio Grimani komutasındaki Venedik filosunu dağıttı.",
   "metin": "Sapienza adası ve Zonchio burnu açıklarındaki çarpışmalar 12, 20, 22 ve 25 Ağustos 1499'da yaşandı. İlk temas 12 Ağustos'ta Osmanlı filosunun Porto Longo'dan çıkışında oldu; Venedik filosu geri çekildi. 20 Ağustos'ta Venedik'in kuşatma girişimi rüzgâr ve komuta uyumsuzluğu yüzünden sonuçsuz kaldı. 22 Ağustos'ta Kemal Reis'in kanat manevraları ve top ateşi Osmanlı üstünlüğünü getirdi; 25 Ağustos'ta çatışma Patras Körfezi'ne kadar uzandı ve Venedik filosu dağıldı, bazı Venedik kadırgaları batırıldı ya da kullanılamaz hâle geldi. Resmî komutan Kaptan-ı Derya Küçük Davud Paşa, fiilî komutada öne çıkan Kemal Reis'ti; Burak Reis ve Salih Reis de katıldı. Venedik kaptan-generali Antonio Grimani 1500'de yargılanıp görevden alındı. Zafer Modon ve Koron'un alınmasının önünü açtı; 1503 barışı kazanımları tanıdı.",

@@ -511,33 +511,7 @@ window.KRONOLOJI_SINIR_CIN_MS317 = [
   "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0756-07-14 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0756-07-18; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003197", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 20 Mayıs 883 (Jülyen; ganzhi 丙午). Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
-  "t": "0883-05-20",
-  "devlet": "tang",
-  "taraflar": [
-   "tai-qi-huang-chao",
-   "tang"
-  ],
-  "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı",
-  "tur": "fetih",
-  "onem": 1,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Chang'an (Xi'an)",
-  "yer_id": "Xi'an (Chang'an)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-ms317"
-  ],
-  "d": "Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı.",
-  "kaynak": "Jiu Tang shu 200下 · Xin Tang shu 9 (新唐書/卷009) ; Xin Tang shu 10 (新唐書/卷010) · Xin Wudai shi 2 (新五代史/卷02) (standart tarih metinleri, zh.wikisource neşirleri)",
-  "ic_not_ham_gun":"20 Mayıs 883 (Jülyen; ganzhi 丙午)", "gun": "20 Mayıs 883 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙午 → Jülyen 0883-05-20 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0883-05-24; 1582 öncesi gün Jülyen kalır"
- },
+ { "kimlik": "m-003197", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 20 Mayıs 883 (Jülyen; ganzhi 丙午). Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»", "toprak": true, "t": "0883-05-20", "devlet": "tang", "taraflar": ["tai-qi-huang-chao", "tang"], "b": "Hâkimiyet değişimi — Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı", "tur": "fetih", "onem": 1, "dunya": 1, "kapsam": "dis", "yer": "Chang'an (Xi'an)", "yer_id": "Xi'an (Chang'an)", "etiket": ["toprak-degisimi", "konu-askeri", "cin-ms317"], "d": "Huang Chao'nun Büyük Qi (大齊) devleti sona erdi; Chang'an (Xi'an) yeniden Tang Hanedanı'na geçti.", "kaynak": "Jiu Tang shu 200下 · Xin Tang shu 9 (新唐書/卷009) ; Xin Tang shu 10 (新唐書/卷010) · Xin Wudai shi 2 (新五代史/卷02) (standart tarih metinleri, zh.wikisource neşirleri)", "ic_not_ham_gun": "20 Mayıs 883 (Jülyen; ganzhi 丙午)", "gun": "20 Mayıs 883 (Jülyen takvimi)", "kesinlik": "gun", "sinir_id": [], "ic_not": "CIN2-MS317: sınır maddesi; dönem uçları k12 tarihçe birikiminden alındı ve ganzhi/JDN tutarlılığı betikle sınandı.", "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙午 → Jülyen 0883-05-20 (JDN hesabı; ganzhi/JDN tutarlılığı sınandı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0883-05-24; 1582 öncesi gün Jülyen kalır", "odak_yer": ["Xi'an (Chang'an)"], "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Chang'an (Xi'an): Büyük Qi (大齊, Huang Chao) → Tang Hanedanı.» ‖ «Büyük Qi (大齊, Huang Chao) sona erdi» (m-021097, devletler.js, 0883-05-20) notu: #580: b'den tasinan kaynak/calisma notu: (atlas dilimi)" },
  { "kimlik":"m-003236", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Standart tarih metinlerinde tanıklı gün: 892. Fuzhou: Tang Hanedanı → Min Krallığı. Şehir başına dönem kaynağı ve açıklamalar aşağıdadır.»","toprak":true, 
   "t": "0892-01-01",
   "devlet": "min-krallik",

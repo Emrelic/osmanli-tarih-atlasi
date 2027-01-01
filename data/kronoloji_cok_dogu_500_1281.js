@@ -1634,27 +1634,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 4. ay 甲子 = 907-06-01 (Gregoryen 907-06-06); 4. ayın öteki gün adları (壬戌, 戊辰) ile aynı ayda tutarlı."
  },
- { "kimlik":"m-003377","toprak":true,  "odak_yer":["Çengdu"], 
-  "t": "0907-11-03",
-  "b": "Wang Jian Chengdu’da imparator ilan etti: Önceki Shu",
-  "tur": "kurulus",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Çengdu (Chengdu)",
-  "taraflar": [
-   "onceki-shu"
-  ],
-  "d": "Liang Tang’ı yıkıp elçi yollayınca Wang Jian reddetti; müttefik aramak için bildiri yayımladı ama kimse katılmadı; sonbaharda imparator ilan edildi (ertesi yıl Wucheng dönem adı).",
-  "kaynak": "Xin Wudai shi, juan 63 (okundu): «七年，梁滅唐，遣使者諭建，建拒而不納。建因馳檄四方，會兵討梁，四方知其非誠實，皆不應。…秋九月己亥，建乃即皇帝位。»  ‖ «據前蜀書、運曆圖、九國志皆云建以唐大順二年入成都為西川節度使，天復七年九月建號»",
-  "gun": "907 (Tianyou 4 / «天復七年»), 9. ay, ganzhi 己亥",
-  "kesinlik": "gun",
-  "ic_not": "Künye f=0907-01-01: gerçek imparatorluk ilanı 907-11-03; ama Shu Tang’ın düşüşünden (907-06-01) beri bağımsızdı. Kaynak notu: Jiu Wudai shi «龍紀元年入成都, 天祐五年建號» der — Ouyang «繆» (yanlış) diyerek reddeder.",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 907 9. ay 己亥 = 907-11-03 (Gregoryen 907-11-08)."
- },
  { "kimlik":"m-003381","toprak":false,  "odak_yer":["Taiyuan"], 
   "t": "0908-02-05",
   "b": "Li Cunxu Taiyuan’da \"Jin Kralı\" oldu (Li Keyong’un ölümü)",
@@ -2500,26 +2479,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Ay/gün yok (artık ay: Jin takvimi); YYYY-01-01 kuralı. Sonuç 5. ay (bkz. sınır maddesi 1116-06-12)."
  },
- { "kimlik":"m-000712","toprak":true,  "odak_yer":["Çongqing"], 
-  "t": "-0315-01-01",
-  "b": "Qin, Shu'yu yıkıp Ba'yı da ilhak etti",
-  "tur": "son",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Jiangzhou (Chongqing)",
-  "taraflar": [
-   "ba-devleti"
-  ],
-  "d": "Ba ile Shu'nun birbirine saldırması üzerine Qin Huiwen-wang'ın generali Sima Cuo Shu'yu yıktı ve ardından Ba ile Ju'yu da ilhak ederek Ba ve Shu komutanlıklarını kurdu.",
-  "kaynak": "Sima Qian, Shiji, juan 5 «Qin ben ji» (zh.wikisource.org/wiki/史記/卷005, okundu): 「九年，司馬錯伐蜀，滅之。」(Huiwen-wang hou-yuan 9 = MÖ 316) · Sima Guang, Zizhi tongjian, juan 3 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷003, okundu), Shenjing-wang 5. yıl: 「巴、蜀相攻擊，」 notu (Huayang guo zhi'den): 「秦滅蜀，因遂滅巴、苴，置巴、蜀二郡」",
-  "gun": "Huiwen-wang hou-yuan 9. yıl (MÖ 316); gün yok",
-  "kesinlik": "yil",
-  "ic_not": "MÖ 316 → astronomik -0315. Ba'nın yıkılışı bu sayfalarda Hu Sanxing'in Huayang guo zhi notundan gelir (kitap açılmadı)."
- },
+ { "kimlik": "m-000712", "toprak": true, "odak_yer": ["Çongqing"], "t": "-0315-01-01", "b": "Qin, Shu'yu yıkıp Ba'yı da ilhak etti", "tur": "son", "onem": 3, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Jiangzhou (Chongqing)", "taraflar": ["ba-devleti", "qin-devleti"], "d": "Ba ile Shu'nun birbirine saldırması üzerine Qin Huiwen-wang'ın generali Sima Cuo Shu'yu yıktı ve ardından Ba ile Ju'yu da ilhak ederek Ba ve Shu komutanlıklarını kurdu.", "kaynak": "Sima Qian, Shiji, juan 5 «Qin ben ji» (zh.wikisource.org/wiki/史記/卷005, okundu): 「九年，司馬錯伐蜀，滅之。」(Huiwen-wang hou-yuan 9 = MÖ 316) · Sima Guang, Zizhi tongjian, juan 3 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷003, okundu), Shenjing-wang 5. yıl: 「巴、蜀相攻擊，」 notu (Huayang guo zhi'den): 「秦滅蜀，因遂滅巴、苴，置巴、蜀二郡」", "gun": "Huiwen-wang hou-yuan 9. yıl (MÖ 316); gün yok", "kesinlik": "yil", "ic_not": "MÖ 316 → astronomik -0315. Ba'nın yıkılışı bu sayfalarda Hu Sanxing'in Huayang guo zhi notundan gelir (kitap açılmadı).", "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Qin, Shu ile birlikte Ba'yı da yıktı (MÖ 316)» (m-019563, devletler.js, -0315-01-01) ‖ «Qin, Shu ve Ba'yı fethedip Sichuan havzasını aldı (MÖ 316).» (m-019564, devletler.js, -0315-01-01) kaynak sayılmayan atıf: Britannica 'Qin dynasty' (britannica.com/topic/Qin-dynasty)" },
  { "kimlik":"m-000466","toprak":false,  "odak_yer":["Çongqing"], 
   "t": "-0702-01-01",
   "b": "Ba (巴子) Chu'ya elçi gönderip Deng ile dostluk istedi",
@@ -2604,28 +2564,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "tur:\"siyaset\" mevcut dosyalarda kullanılıyor (şartname sözlüğünde yok).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 庚辰 → Jülyen 0938-11-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0938-11-06; 1582 öncesi gün Jülyen kalır"
- },
- { "kimlik":"m-003710","toprak":true,  "odak_yer":["Kaifeng"], 
-  "t": "0947-01-10",
-  "b": "Kitanlar Sonraki Jin'i yıktı: Zhang Yanze Kaifeng'e girdi",
-  "tur": "isgal",
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Kaifeng",
-  "taraflar": [
-   "liao-hanedani",
-   "sonraki-jin-5hanedan"
-  ],
-  "d": "Jin ordusunun Zhongdu'da Kitan'a teslim olmasından sonra Jin'den ayrılan general Zhang Yanze Kaifeng'e girip Kaifeng valisi Sang Weihan'ı öldürdü; Jin imparatoru esir düştü ve Liao imparatoru Yelü Deguang bir hafta kadar sonra şehre girdi.",
-  "kaynak": "Ouyang Xiu, Xin Wudai shi, juan 9 «Jin Chu-di ben ji» (zh.wikisource.org/wiki/新五代史/卷09, okundu): 「十二月己未，……壬戌，奉國都指揮使王清及契丹戰于滹沱，敗績，死之。杜威、李守貞、張彥澤以其軍叛降于契丹。……壬申，張彥澤犯京師，殺開封尹桑維翰。契丹滅晉。」 · Sima Guang, Zizhi tongjian, juan 286 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷286, okundu): 「春，正月，丁亥朔，百官遙辭晉主於城北，……迎契丹主，伏路側請罪。」",
-  "gun": "Kaiyun 3. yıl 12. ay 壬申 günü",
-  "kesinlik": "gun",
-  "ic_not": "İKİ GÜN VAR (beyan): Xin Wudai 9 «壬申…契丹滅晉» = 947-01-10 (ay başı 丁巳朔 = 946-12-26 ile örtüşür); Zizhi tongjian 286 Liao imparatorunun şehre girişini 開運四年 正月丁亥朔 = 947-01-25 verir. Sahiplik değişim günü olarak Xin Wudai'nin «Jin'in yok oluşu» günü seçildi.",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 壬申 → Jülyen 0947-01-10 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0947-01-15; 1582 öncesi gün Jülyen kalır"
  },
  { "kimlik":"m-003717","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0947-07-05",
@@ -2713,28 +2651,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "癸酉朔 = 965-02-05 ve 乙酉 = 965-02-17 JDN hesabı.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲戌 → Jülyen 0965-02-06 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0965-02-11; 1582 öncesi gün Jülyen kalır"
- },
- { "kimlik":"m-003838","toprak":true,  "odak_yer":["Kaifeng"], 
-  "t": "0965-02-17",
-  "b": "Meng Chang Song'a teslim oldu; Sonraki Shu sona erdi",
-  "tur": "son",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Chengdu",
-  "taraflar": [
-   "sonraki-shu",
-   "song"
-  ],
-  "d": "Song seferinin 66. gününde Meng Chang, Li Hao'nun kaleme aldığı teslim yazısını gönderdi; Song 45 vilayet, 198 ilçe ve 534.039 hane aldı.",
-  "kaynak": "Tuotuo vd., Song shi, juan 2 «Taizu ben ji 2» (zh.wikisource.org/wiki/宋史/卷002, okundu): 「乾德三年春正月癸酉朔……甲戌，王全斌克劍門，……乙酉，蜀主孟昶降。得州四十五、縣一百九十八、户五十三萬四千三十有九。」 · Ouyang Xiu, Xin Wudai shi, juan 64: 「乃命李昊草表以降，時乾德三年正月也。自興師至昶降，凡六十六日。」(zh.wikisource.org/wiki/新五代史/卷64, okundu)",
-  "gun": "Qiande 3. yıl 1. ay 乙酉 günü",
-  "kesinlik": "gun",
-  "ic_not": "Künye t=0965-01-01 (yıl); gün kaynaklarla 乙酉 = 965-02-17.",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙酉 → Jülyen 0965-02-17 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0965-02-22; 1582 öncesi gün Jülyen kalır"
  },
  { "kimlik":"m-003882","toprak":false,  "odak_yer":["Kaifeng"], 
   "t": "0970-01-01",
@@ -3194,27 +3110,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Mevcut 0645-01-01 «darbe» maddesinin gün hassasiyetli doğrulaması. Emishi'nin ölümü ertesi gün (645-07-11).",
   "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (丁酉 (ay başı)+11 gün = 戊申) ile ay başı (ortalama yeniay hesabı: 645-06-30; gün işaretine göre 06-29, ±1) kesiştirilerek Jülyen 645-07-10 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
- },
- { "kimlik":"m-002188","toprak":false,  "odak_yer":["Asuka"], 
-  "t": "0646-01-01",
-  "b": "Kōtoku sarayı Naniwa Nagara Toyosaki'ye taşıdı",
-  "tur": "baskent",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Naniwa (Osaka)",
-  "taraflar": [
-   "yamato"
-  ],
-  "d": "Taika 1. yılın 12. ayında İmparator Kōtoku başkenti Naniwa Nagara Toyosaki'ye taşıdı; metne göre «baharda yazdan beri fareler Naniwa'ya yöneldi» diye bu taşınma önceden sezilmişti. Naniwa limanı Asuka-sonrası Yamato yönetiminin kapısı ve Osaka yerleşiminin ilk tarihli saray tanığı oldu.",
-  "kaynak": "Nihon Shoki j.25, Taika 1 (645) (zh.wikisource.org/wiki/日本書紀/卷第廿五, okundu): 「冬十二月乙未朔癸卯，天皇遷都難波長柄豐碕。」",
-  "gun": "Taika 1/12/9 (癸卯)",
-  "kesinlik": "gun",
-  "ic_not": "Jülyen karşılığı 646-01-01 tesadüfen yıl başına düşer; kaynakta gün işareti ve ay başı (乙未朔) birlikte verildiği için «gün» hassasiyetidir.",
-  "ic_not_takvim": "Kaynaktaki sexagenary gün işareti (癸卯 = 乙未朔 + 8 gün) ile ay başı (ortalama yeniay hesabı: 645-12-24, ±1) kesiştirilerek Jülyen 646-01-01 bulundu (gün indeksi=(JDN+49)%60, 2000-01-01=戊午 ile sınandı; aynı ayın başka günleriyle iç tutarlılık denetlendi)."
  },
  { "kimlik":"m-002191","toprak":false,  "odak_yer":["Asuka"], 
   "t": "0646-01-22",
@@ -9236,47 +9131,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "899 dolayı",
   "kesinlik": "onyil",
   "ic_not": "Olay yılı belirtilmez; 899 Avanivarman'ın \"ruling in\" tarihidir. taraflar'da \"caulukya\" kimliği Gujarat Chaulukyaları içindir; saldıran Junagadh Chalukyası (başka hanedan) için atlasta kimlik yok — yaklaşık eşleme, yalnız ilk taraf kazanan olduğundan tutuldu."
- },
- { "kimlik":"m-003331","toprak":true,  "odak_yer":["Mansura (Brahmanabad)"], 
-  "t": "0903-01-01",
-  "b": "Saffârîlerin çöküşünden sonra Sind'de Mansûre ve Multan iki bağımsız devlet oldu",
-  "tur": "bolunme",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Mansura (Sind)",
-  "taraflar": [
-   "habbari",
-   "multan-emirligi"
-  ],
-  "d": "Saffârî hâkimiyetinin (872-903) çöküşünden sonra Sind'deki Müslüman topraklar iki bağımsız devlete ayrıldı: Mansûre (denizden Alor'a) ve Multan (birleşik Sindus vadisinin üstü). İkisi de Sâmânî üstünlüğünü kabul etti, ama yönetimin büyük kısmı Hindularda kaldı.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Central and Western India: Sindh»: \"the Muslim territories in Sindh were divided into two independent states, viz. those of Mansura and Multan\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «Sind: The Sumras»: \"domination of the Saffarids (A.D. 872-903) in Sind and the rise of two separate States, namely, Multan and Mansurah, after the fall of that dynasty\"",
-  "gun": "903 (Saffârî sonu)",
-  "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ: TDV Sind Hebbârîleri 861'den itibaren sayar ve Saffârî dönemini \"verilme\" olarak anar; Majumdar 872-903'te Sind'i Saffârî topraklarına dahil sayar. TDV esas: Mansûre zincirinde Habbârî 861'den 1010'a kesintisiz yazıldı."
- },
- { "kimlik":"m-003332","toprak":true,  "odak_yer":["Multan"], 
-  "t": "0903-01-01",
-  "b": "Multan Saffârîlerden ayrılıp bağımsız emirlik oldu",
-  "tur": "bolunme",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Multan",
-  "taraflar": [
-   "multan-emirligi"
-  ],
-  "d": "Saffârî hâkimiyetinin çöküşünden sonra Multan, Mansûre ile birlikte Sind'deki iki bağımsız Müslüman devletten biri oldu; Pratihara baskısı karşısında Güneş tapınağının dengeleyici rolüne dayandı.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «Sind: The Sumras»: \"domination of the Saffarids (A.D. 872-903) in Sind and the rise of two separate States, namely, Multan and Mansurah, after the fall of that dynasty\"",
-  "gun": "903",
-  "kesinlik": "yil",
-  "ic_not": "Saffârî sonu 903 (Majumdar VI); ilk tanıkta kuruluş günü yok."
  },
  { "kimlik":"m-003436","toprak":false,  "odak_yer":["Wadhwan"], 
   "t": "0914-01-01",

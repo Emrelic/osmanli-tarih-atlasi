@@ -94,11 +94,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Büyük Konsey üyeliği, belirlenmiş patrisyen ailelerin yirmi beş yaşını dolduran erkeklerine bağlandı. Yaygın kanaat bunu halkı dışlayan bir darbe sayar; ölçülen etki ise yönetici sınıfın genişletilmesi ve hizip kavgalarının yatıştırılmasıydı. Venedik'in beş yüz yıl sürecek anayasal düzeni bu kararla kuruldu.",
   kaynak:"Treccani, 'Serrata del maggior consiglio': \"un ampliamento della classe dirigente, attuato per moderare le lotte di fazione\"; üyelik 25 yaşını dolduran patrisyenlere ayrıldı · gün doğrulanmadı" },
 
-{ kimlik:"m-007847","toprak":false,  t:"1298-09-08", b:"Curzola deniz bozgunu — Ceneviz rekabetinin zirvesi", tur:"savas", onem:4, dunya:2, kapsam:"dis", 
-  etiket:["askeri","konu-askeri"],
-  d:"Dalmaçya açıklarında Ceneviz donanmasına yenilen Venedik ağır kayıp verdi; esirler arasında Marco Polo da vardı ve seyahatnâmesini Cenova zindanında yazdırdı. İki cumhuriyetin bir asır sürecek mücadelesi bu dönemde keskinleşti.",
-  kaynak:"Treccani, Enciclopedia Italiana, 'Curzola' https://www.treccani.it/enciclopedia/curzola_(Enciclopedia-Italiana)/ — «Presso Curzola si combatté l'8 settembre 1298 un'importante battaglia navale» · Treccani DBI 'DANDOLO, Andrea' — https://www.treccani.it/enciclopedia/andrea-dandolo_res-cd42714e-87eb-11dc-8e9d-0016357eee51_(Dizionario-Biografico)/ — «lo scontro decisivo ebbe inizio al mattino dell'8 settembre» (Venedik filosu önceki akşam 7 Eylül'de geldi) · atlas günü 8 Eylül ile örtüşür",
-  ic_not:"Kaynak günü farkı: Treccani DBI 'GRADENIGO, Pietro' (https://www.treccani.it/enciclopedia/pietro-gradenigo_(Dizionario-Biografico)/) «nelle acque di Curzola a opera di Lamba Doria (7 sett. 1298)» der; EI 'Curzola' ve DBI 'DANDOLO, Andrea' 8 Eylül der, atlas 8 Eylül'de kaldı (2 kaynak, hakem kuralı). Çelişki defteri adayı. Jülyen kaynak günü, çevrilmedi. | [01.01.2027: kaynak alanından taşınan çalışma notu] Treccani, Enciclopedia Italiana, 'Curzola' — KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; EI cümlesi birebir): https://www.treccani.it/enciclopedia/curzola_(Enciclopedia-Italiana)/ — «Presso Curzola si combatté l'8 settembre 1298 un'importante battaglia navale»", yer_id:"Korçula (Kurzola)" },
 
 { kimlik:"m-007987","toprak":false,  t:"1310-06-15", b:"Tiepolo-Querini tertibi ve Onlar Konseyi'nin kurulması", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","isyan","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"],
@@ -237,10 +232,6 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"Treccani, 'Gama, Vasco da' (https://www.treccani.it/enciclopedia/vasco-da-gama/) (özetten görüldü) «Da Melinda volse quindi a oriente attraversando l'Oceano Indiano e sbarcò presso Calicut (maggio 1498).» (yalnız ay-yıl)",
   ic_not:"V9c: yalnız AY teyitli (Mayıs 1498); gün (atlas 20 Mayıs) bulunamadı. Bir arama özeti Treccani 'Mare' maddesinde '18 maggio 1498' diyordu — sayfa açılmadı, dayanak değil. t değişmedi. | [01.01.2027: kaynak alanından taşınan çalışma notu] Treccani, 'Gama, Vasco da' (https://www.treccani.it/enciclopedia/vasco-da-gama/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Da Melinda volse quindi a oriente attraversando l'Oceano Indiano e sbarcò presso Calicut (maggio 1498).» (yalnız ay-yıl)" },
 
-{ kimlik:"m-010318","toprak":false,  t:"1499-08-12", b:"Sapienza (Zonchio) deniz bozgunu", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Modon",
-  etiket:["askeri","konu-askeri"],
-  d:"Venedik donanması Mora açıklarında Osmanlı donanmasına yenildi; cumhuriyetin açık denizde bir Osmanlı filosuna kaybettiği ilk büyük muharebedir. Denizdeki dokunulmazlık efsanesi burada sona erdi.",
-  kaynak:"TDV `venedik`: 1499-1502 savaş dönemi", ic_not_kaynak:"depo `data/savaslar.js` (1499-08-12)" },
 
 
 { kimlik:"m-010387", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: hem GÜN hem YIL kesinliği DOĞRULANMADI (TDV 1502, yaygın adlandırma 1503)","toprak":true,  t:"1503-01-01", b:"İkinci savaşın sonu", tur:"antlasma", onem:4, dunya:2, kapsam:"dis", 
@@ -459,11 +450,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Osmanlı kuşatması Korfu önünde kırıldı ve ada elde kaldı. Cumhuriyetin Osmanlı'ya karşı kazandığı son askerî başarıdır; Adriyatik kapısı 1797'ye kadar Venedik'te kaldı.",
   kaynak:"TDV `korfu` madde CANLI", ic_not_kaynak:"depo `data/savaslar.js` (1716-08-20)" },
 
-{ kimlik:"m-013280","toprak":true,  t:"1718-07-21", b:"Pasarofça Antlaşması — Mora'nın 1715'te Osmanlı'ya geçişi fiilen korundu (Mora antlaşma metninde anılmaz)", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"21 Temmuz 1718'de imzalanan yirmi altı maddelik antlaşmayla Osmanlı, savaşta zaptettiği Çuha Adası'nı (Çuka/Kythira, Cerigo) Venedik'e iade etti; Ayamavra (Lefkada) da 1715'te geçtiği Osmanlı elinden Venedik'e terk edildi ve 1797'ye dek Venedik'te kaldı. Venedik ayrıca Korfu karşısındaki Butrinto sahil şehrini, İfrindos, Preveze ve Voniçe'yi aldı; karşılığında Bosna-Ragusa arasında serbest yol bırakılıp üç palanka Osmanlı sınırlarına katıldı. Mora antlaşma metninde anılmadı — 1715'te Osmanlı'ya geçmişti. Cumhuriyetin Osmanlı ile savaşları burada sona erdi.",
-  kaynak:"TDV `pasarofca-antlasmasi` (gövdesi okundu): imza 22 Şâban 1130 / 21 Temmuz 1718; Çuka iadesi; Butrinto, İfrindos, Preveze, Voniçe · TDV `ayamavra`: \"1718'de Pasarofça Antlaşması ile ada Venedik'e terkedildi\" · Habsburg kronolojisiyle birebir aynı · d düzeltildi (eski metin 'Korfu bırakıldı' diyordu; TDV Korfu'dan söz etmiyor)", yer_kon:[44.62,21.19],
-  ic_not:"BAŞLIK DÜZELTİLDİ (venedik-HK, MACAIR 9 ARALIK onayı; denetim/VENEDIK-HAKEM-1209.md §9): eski başlık «Mora'nın kesin kaybı» yanıltıcıydı — Mora fiilen 1715'te Osmanlı'ya geçti (m-013245, TDV `mora`), TDV Pasarofça metni Mora, Suda ve İşşimolanga'dan hiç söz etmez (Venedik bunları istemişti); antlaşma Mora'daki fiilî durumu değiştirmedi. 'Onaylandı' diye ayrıca yazılmadı: metin anmadığı için hukukî onay kaynakta okunmadı. Karlofça m-013052 doğru (Treccani Carlowitz). t ve kimlik değişmedi. | [01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:3` — Habsburg kronolojisiyle birebir aynı" },
 
 { kimlik:"m-013293","toprak":false,  odak_yer:["Venedik"], t:"1720-01-01", b:"Silahlı tarafsızlık siyasetine geçiş", tur:"diplomasi", onem:4, dunya:1, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["diplomasi","konu-diplomasi"],

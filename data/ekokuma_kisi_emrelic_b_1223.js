@@ -1351,7 +1351,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-nabopolassar",
   "baslik": "Nabopolassar kimdir?",
   "olay": [
-   "-0625-01-01|Yeni Babil Devleti: Yeni Babil: Nabopolassar tahta çıkar",
+   "-0625-01-01|Nabopolassar Babil'de tahta çıktı: Yeni Babil Devleti başladı",
    "-0604-09-07|Nabopolassar öldü, II. Nabukadnezar Babil tahtına çıktı"
   ],
   "kisa": "Yeni Babil hanedanının kurucusu; Medlerle birlikte Asur imparatorluğunu yıkan kral.",
@@ -1366,7 +1366,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-nabopolassar",
   "baslik": "Nabopolassar nasıl hatırlandı?",
   "olay": [
-   "-0625-01-01|Yeni Babil Devleti: Yeni Babil: Nabopolassar tahta çıkar",
+   "-0625-01-01|Nabopolassar Babil'de tahta çıktı: Yeni Babil Devleti başladı",
    "-0604-09-07|Nabopolassar öldü, II. Nabukadnezar Babil tahtına çıktı"
   ],
   "kisa": "Kendisine 'hiç kimsenin oğlu' diyen kurucu.",

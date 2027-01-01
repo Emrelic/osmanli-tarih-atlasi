@@ -415,11 +415,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Rudolf'un imzaladığı barışla Kraliyet Macaristanı'ndaki Protestan soyluların din özgürlüğü, anayasal ayrıcalıkları ve Erdel'in bağımsızlığı resmen tanındı; bu, Habsburg merkezîleşmesine karşı Macar anayasacılığının kazandığı ilk büyük zaferdi.",
   kaynak:"akademik: Kontler (2002), s. 155" },
 
-{ kimlik:"m-012055","toprak":false,  t:"1606-11-11", devlet:"macaristan-habsburg", b:"Zitvatorok Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  yer_id:"",
-  d:"Bocskai ayaklanmasının da baskısıyla imzalanan barış, on üç yıl süren savaşı sona erdirdi ve Osmanlı ile Habsburg'u ilk kez protokolde eşit hükümdarlar olarak tanıdı; sınırlar büyük ölçüde değişmedi ama Macaristan'ın üçlü bölünmesi fiilen kalıcı hâle geldi.",
-  kaynak:"TDV `zitvatorok-antlasmasi`: antlaşmanın Osmanlı-Habsburg savaşını sona erdirdiği ve protokolde eşitlik getirdiği anlatılır", yer_kon:[47.855,18.242] },
 
 { kimlik:"m-012130","toprak":false,  t:"1613-10-23", devlet:"erdel", b:"Bethlen Gábor'un Erdel prensi seçilmesi", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","konu-hanedan"],
@@ -705,11 +700,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"1848 Nisan Yasaları'yla ilke olarak kaldırılan serfliğin toprak beylerine devlet tarafından ödenecek tazminatının usulleri, Bach döneminde tamamlandı; düzenleme köylü mülkiyetini hukuken kesinleştirse de büyük toprak sahiplerini malî olarak kayırdı.",
   kaynak:"akademik: Evans (2006), s. 280-281" },
 
-{ kimlik:"m-015671","toprak":false,  t:"1859-06-24", devlet:"macaristan-habsburg", b:"Solferino bozgununun Bach sisteminin çöküşünü hızlandırması", tur:"kriz", onem:3, dunya:4, kapsam:"dis",
-  etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
-  yer_id:"",
-  d:"İtalya'daki bozgun, Viyana'nın malî ve siyasî krizini derinleştirdi; Macaristan'da pasif direniş siyaseti bu zayıflamadan güç alarak anayasal müzakere zeminini genişletti — Ausgleich'a giden sürecin ilk ciddi kırılma noktalarından biriydi.",
-  kaynak:"akademik: Kontler (2002), s. 236", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:4", yer_kon:[45.3833,10.7667] },
 
 { kimlik:"m-015736","toprak":false,  t:"1861-04-02", devlet:"macaristan-habsburg", b:"Deák Ferenc'in 'Húsvéti cikk' (Paskalya Makalesi) ile uzlaşma çerçevesini önermesi", tur:"siyaset", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","diplomasi","konu-siyasi","konu-diplomasi"],

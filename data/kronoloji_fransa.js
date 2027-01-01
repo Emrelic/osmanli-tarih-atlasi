@@ -771,10 +771,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Charles Baudelaire'in şiir kitabı 'Les Fleurs du Mal' 'kamu ahlakına aykırılık' gerekçesiyle mahkemeye verildi ve altı şiiri yasaklandı. Dava, dönemin sanatsal özgürlük-sansür geriliminin ve modern şiirin doğuşunun simge olaylarından biridir.",
   kaynak:"Ministère de la Justice (justice.gouv.fr), «Les Fleurs du mal ou l'outrage à la morale publique» https://www.justice.gouv.fr/actualites/actualite/fleurs-du-mal-ou-loutrage-morale-publique — «Le 20 août 1857 s'ouvre devant la sixième chambre correctionnelle de la Seine le procès»" },
 
-{ kimlik:"m-015672", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «bataille de Solferino» https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737 — «bataille de Solferino (24 juin 1859)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1859-06-24", b:"Solferino Savaşı — İtalyan birliği için Fransız desteği", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","savas","konu-askeri"],
-  d:"III. Napolyon, Piedmont-Sardunya'nın yanında Avusturya'ya karşı savaşarak İtalyan birliği sürecini destekledi; muharebenin dehşet verici yaralı sayısı, İsviçreli tanık Henry Dunant'ı Kızılhaç'ı kurmaya yöneltti. Zafer karşılığında Fransa, Savoie ve Nice'i topraklarına kattı.",
-  kaynak:"Larousse, Encyclopédie, «bataille de Solferino» https://www.larousse.fr/encyclopedie/divers/bataille_de_Solferino/144737 — «bataille de Solferino (24 juin 1859)»", yer_kon:[45.383,10.583] },
 
 
 { kimlik:"m-015784", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] EBSCO Research Starters, «Paris's Salon des Refusés Opens» https://www.ebsco.com/research-starters/history/pariss-salon-des-refuses-opens — «On May 15, 1863, two weeks after the official Salon opened its doors» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1863-05-15", b:"'Çayırda Öğle Yemeği' skandalı — Manet ve modern resmin doğuşu", tur:"kultur", onem:3, dunya:2, kapsam:"ic", yer_id:"Paris",

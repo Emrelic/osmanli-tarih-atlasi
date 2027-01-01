@@ -1066,10 +1066,6 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"Açık şehir ilan edilen Harar 26 Mart 1941'de alındı.",
   kaynak:"Playfair, The Mediterranean and Middle East, c.I b.22 (ibiblio.org/hyperwar/UN/UK/UK-Med-I/UK-Med-I-22.html)" },
 
-{ taraflar: ["kaffa-kralligi", "habesistan"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] AY hassasiyeti; eski 09-10 dayanaksızdı ¦ data/devletler.js `kaffa-kralligi` künyesi: \"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı\"", kimlik:"m-016544","toprak":true,  t:"1897-10-01", b:"Kaffa Krallığı'nın düşüşü — son kral Gaki Şeroço'nun esir alınması", tur:"yikilis", onem:5, dunya:2, kapsam:"dis", yer_id:"Bonga (Kaffa)",
-  etiket:["askeri","toprak-kayip","hanedan","konu-askeri","konu-siyasi","konu-hanedan"],
-  d:"Ras Wolde Giyorgis komutasındaki Habeş ordusu, beş asırlık Kaffa Krallığı'nın son kralı Gaki Şeroço'yu esir aldı ve ülke Etiyopya'ya katıldı. Güneybatı krallıklarının bağımsız varlığı böylece sona erdi; Menelik'in güney fetihleri tamamlandı.",
-  kaynak:"DACB, 'Sherocho, Gaki' (dacb.org/stories/ethiopia/gaki-sherocho/, okundu 30.12.2026): \"Gaki Sherocho was captured and submitted, in October 1897\" · AY düzeyinde; eski 09-10 dayanaksızdı · atlasın kaffa-kralligi kaydı: \"Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı\" · TDV'de MÜSTAKİL MADDE YOK · dayanak: Richard Pankhurst, The Ethiopian Borderlands (Red Sea Press, 1997)", ic_not_ikiz:"AFRIKA-3112 birleştirme: kaffa-kralligi künyesindeki 1897-10-01 «Ras Wolde Giyorgis komutasındaki Habeş ordusu son kral Gaki Şeroço'yu esir aldı» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: UÇ BEYANI (30.12.2026): gün: 1897 Ekim (DACB, Gaki Sherocho: «captured and submitted, in October 1897»); 01 ay hassasiyeti.." },
 
 // ══════════════════════════════════════════════════════════════════
 // VII. BUGANDA KRALLIĞI — 1300-1923
