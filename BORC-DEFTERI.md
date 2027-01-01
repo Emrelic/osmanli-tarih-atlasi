@@ -4679,3 +4679,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-480 (01.01.2027, HAVVA, harita gezisi): m-031058 (Arnavutluk, 1976): madde ile künye adı farklı ("Halk Sosyalist" / "Sosyalist Halk"). Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-481 (01.01.2027, HAVVA, harita gezisi): m-030762 (Arnavutluk, 1968): Varşova Paktı'ndan çekilme 1 Ocak'ta yazılı, gerekçesi olan Ağustos işgalinden önce düşüyor. Gün için dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-482 (01.01.2027, HAVVA, harita gezisi): Bağımsız Hırvatistan (1941-1945): Osijek, Sisak, Karlovac, Varaždin, Bihać, Jajce ve Tuzla veride Yugoslavya; Bijeljina ve Orašje ise devlet bittikten sonra 31 Mayıs 1945'e kadar Hırvatistan'da. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-483 (01.01.2027, HAVVA, harita gezisi): m-031459 (Bulgaristan, 1989): Jivkov'un devlet görevinden ayrılışı 10 değil 17 Kasım olabilir; tek kaynak akademik değil. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-484 (01.01.2027, HAVVA, harita gezisi): m-031891 (Arnavutluk, 1997): "2 milyondan fazla kişi" ilk saadet zincirinin değil, bütün zincirlerin katılımcı sayısı olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-485 (01.01.2027, HAVVA, harita gezisi): m-031908 (Arnavutluk, 1997): Meidani'nin seçimi 23 değil 24 Temmuz olabilir. Dış kaynak denenmedi.
