@@ -4471,3 +4471,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-272 (01.01.2027, HAVVA, harita gezisi): m-026142 (Natchez, 1731): 1 Ocak günü metindeki "1731 sonbaharında" ifadesiyle uyuşmuyor; köleleştirilenler Ocak kuşatmasının esirleri olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-273 (01.01.2027, HAVVA, harita gezisi): m-025934 (Pueblo, 1692): Taos ve Acoma'nın itaati 14 Eylül'den sonra olabilir, veri hepsini aynı gün geçiriyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-274 (01.01.2027, HAVVA, harita gezisi): m-025982 (Ova Apaçileri): yukarı Missouri'deki Plains Apache, güney ova Apaçileriyle karışmış olabilir; maddenin kaynağı "bulunamadı". Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-275 (01.01.2027, HAVVA, harita gezisi): m-025304 (Garha-Mandla): Bâbürlü'ye tâbiliği veride gösterilmiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-276 (01.01.2027, HAVVA, harita gezisi): m-026448 (Gvalyar, 1781): şehrin o yıl Bâbürlü sayılması şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-277 (01.01.2027, HAVVA, harita gezisi): m-007650 (Guwahati, 1281): şehrin o yıl Ahom'a ait olması şüpheli; madde sonradan "geri alındı" diyor, veride 1281-1817 hep Ahom. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-278 (01.01.2027, HAVVA, harita gezisi): m-027047 (Ahom, 1817): Birman istilası 1826'ya dek kesintisiz hâkimiyet diye boyanıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-279 (01.01.2027, HAVVA, harita gezisi): Ahom kareleri (018-024): gövdenin içinde küçük bir halka biçiminde delik var, nedeni ölçülmedi.
