@@ -3447,3 +3447,12 @@ Omar Bongo'nun ölümü: D. Ehazouambela, Cahiers d'études africaines 206-207 (
 
 ## Ç-BORC-AFRIKA-METIN-0101-169 (m-943203, 1 Ocak 2027)
 Balša III'ün mirası (1421): TDV «karadag»: Zeta'yı miras olarak Sırp despotuna bıraktı · D. Papović, Radovi ZHP 53/2 (2021), s. 47-67: Despot Stefan'ın vâris atandığına dair kesin dönem kaynağı yok. DURUM: AÇIK (başlık tarafsız yazıldı; iki görüş metinde duruyor).
+
+## Ç-DOGUASYA2-0101-1 (m-991809, 1 Ocak 2027)
+Guangzhouwan'ın Çin'e iadesi: Dijital Daijisen 1945 · Nihon Kokugo Daijiten 1946 · Sekai Daihyakka: savaşın bitiminden sonra, yıl yok (üçü de kotobank 広州湾, okundu). DURUM: AÇIK (harita 1945-09-02'yi en erken sınır olarak kullanır).
+
+## Ç-DOGUASYA2-0101-2 (m-991814, 1 Ocak 2027)
+Pyongyang'ın geri alınışı: Yamakawa Nihonshi Shōjiten 1. ayın 7'si, Japon takvimi = 8 Şubat 1593 (NAOJ) · Ming shi j.238 6. günü izleyen sabah, Çin takvimi; iki takvim bir gün oynayabilir. KARAR: 8 Şubat 1593.
+
+## Ç-DOGUASYA2-0101-3 (Yongchang, 1 Ocak 2027)
+Yongchang'ın Qing'e geçişi: atlasın eski kaydı Qing shi gao j.5'e dayanıp 22 Nisan 1659 (artık 3. ay) yazıyordu; j.474 ve j.236 seferi 2. aya koyar, Hummel Dali muharebesini 7 Mart'a. KARAR: 7 Mart 1659 en erken sınır olarak yazıldı.

@@ -6,21 +6,21 @@
 // =====================================================================
 
 window.OLAYLAR_MOGOLISTAN1115B = [
-{ kimlik:"m-012970","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025928 1691-05-30 «Kangxi Dolon Nor'da Halha yedi hoşununu Qing'in 49 bayrağıyla aynı düzene aldı: han, vang, beyle, taiji unvanları ve zasaklar verildi; Tüşetü Han ve Çeçen Han unvanları korundu» (data/devletler.js)","toprak":true,  t:"1691-05-30",
+{ kimlik:"m-012970","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025928 1691-05-30 «Kangxi Dolon Nor'da Halha yedi hoşununu Qing'in 49 bayrağıyla aynı düzene aldı: han, vang, beyle, taiji unvanları ve zasaklar verildi; Tüşetü Han ve Çeçen Han unvanları korundu» (data/devletler.js) · DOGU-ASYA2-0101: silinen ikiz m-012969 1691-05-30 «Halha Moğolları Dolonnor'da Qing'e tâbi oldu» (data/kronoloji_cin.js) · DOGU-ASYA2-0101: silinen ikiz m-012968 1691-05-29 «Dolon Nor toplantısı: Halha hanları Kangxi'ye bağlandı; Kuzey Yuan (Halha) toprakları Qing'e geçti» (data/olaylar_mogolistan_1115.js)","toprak":true,  t:"1691-05-30",
   k:"siyaset",
   onem:4,
   dunya:3,
   kapsam:"dis",
   yer_id:"Urga (Ulan Batur)",
-  odak_yer:["Urga (Ulan Batur)","Öndörhaan (Hentiy)","Kerulen (Çoybalsan)","Halhın Gol (Buir Nur)","Bulgan","Mörön (Hövsgöl)","Gobi-Altay (Yösönbulag)","Bayanhongor"],
+  odak_yer:["Urga (Ulan Batur)","Öndörhaan (Hentiy)","Kerulen (Çoybalsan)","Halhın Gol (Buir Nur)","Bulgan","Mörön (Hövsgöl)","Gobi-Altay (Yösönbulag)","Bayanhongor","Karakurum"],
   taraflar:["kuzey-yuan", "qing-halha-aymaklari", "qing-hanedani"],
-  b:"Qing Halha yedi hoşununu 49 Moğol bayrağıyla aynı düzene aldı: Halha han, vang, beyle ve zasaklarla Qing idaresine bağlandı",
+  b:"Dolon Nor toplantısı: Halha hanları Qing'e bağlandı",
   gun:"30 Mayıs 1691 (Kangxi 30, 5. ay 戊子)",
   yer:"Dolon Nor; Halha aymakları (Dış Moğolistan)",
   etiket:["devir","konu-siyasi"],
-  d:"Kangxi, Dolon Nor toplantısında Halha han, jinong ve noyanlarına «sizi 49 bayrağımla aynı düzende kurdum» dedi; eski jinong ve noyan adları kaldırılıp vang, beyle ve taiji rütbeleri ile zasaklar verildi, Tüşetü Han ve Çeçen Han unvanları korundu, Zasaktu Han'ın kardeşi Tsewang Jab vang yapıldı. Halha, Qing'in zasak-bayrak (hoşun) düzenine alınan Dış Moğolistan oldu; Tüşetü Han, Çeçen Han ve (1725'ten sonra) Sain Noyan ile Zasaktu aymakları bu düzenin parçasıdır.",
+  d:"Galdan'ın 1688'deki işgalinden sonra Halha beyleri Qing sınırına çekilmişti. Kangxi, Mayıs 1691 sonunda Dolon Nor'da Tüşetü Han'ı ve Jebtsundamba Hutuktu'yu kabul etti; 30 Mayıs'ta Halha'yı 49 Moğol bayrağıyla aynı düzene aldı. Eski unvanların yerine vang, beyle ve taiji rütbeleri verildi, Tüşetü Han ile Çeçen Han unvanlarını korudu. Karakurum, Urga ve bütün Dış Moğolistan böylece Qing'e bağlandı.",
   ic_not_d:"TAKVİM: Çin ay-güneş günü Gregoryen'e çevrildi (1691 > 1582): Shilu juan 150, 5. ay 朔 = 丙戌; 干支 sayımıyla (Gregoryen) 丙戌 = 1691-05-28, 丁亥 = 05-29, 戊子 = 05-30 (bu oturumda hesaplandı). Shilu bu toplantıyı üç ayrı güne böler: 乙酉 (05-27) imparator Dolon Nor'a vardı; 丁亥 (05-29) Tüşetü Han ve Jebtsundamba huzura kabul edildi; 戊子 (05-30) ikinci ziyafet ve «49 bayrakla aynı düzende kuruldunuz» fermanı, rütbelerin ve zasakların verilmesi. Bu madde idarî düzene alınma gününü (戊子, 05-30) yazar; huzura kabul günü (05-29) ayrı bir olaydır ve bu maddeyle ÇELİŞMEZ. Qing Shi gao juan 521 aynı olayı «夏四月，駕至 … 自是始稱土謝圖汗部» diye YALNIZ ay düzeyinde yazar; gün Shilu'dan. Künye kaydı (qing-halha-aymaklari f) bu güne bağlıdır. Çift teyit YOK (iki ayrı Qing resmî metni, bağımsız akademik ikinci kaynak okunmadı: Bawden, Perdue okunmadı).",
-  kaynak:"Qing Shilu (Shengzu shilu) juan 150, Kangxi 30 夏四月丙辰朔–五月丙戌朔 (Wikisource 清實錄/聖祖仁皇帝實錄/卷之150): «*戊子 … 復召喀爾喀土謝圖汗、策妄扎卜、車臣汗、澤卜尊丹巴胡土克圖及濟農台吉等三十五人賜宴 … 將爾等與朕四十九旗一例編設 … 土謝圖汗車臣汗名號俱著仍舊存留 … 去其濟農諾顏之名，皆封為多羅郡王» · Qing Shi gao juan 521 藩部四 土謝圖汗部 (Wikisource 清史稿/卷521): «尋命改所部濟農、諾顏舊號，封王、貝勒、台吉有差，各授扎薩克，編佐領 … 自是始稱土謝圖汗部» · hassasiyet: GÜN (Gregoryen çeviri) · Qing Shilu juan 150 (Wikisource) 5. ay 戊子; Qing Shi gao juan 521 «自是始稱土謝圖汗部»" },
+  kaynak:"Qing shi gao j.7 (zh.wikisource.org/wiki/清史稿/卷7; 01.01.2027 okundu): «喀爾喀為噶爾丹攻破，徙近邊內» · Qing Shilu (Shengzu shilu) juan 150, Kangxi 30 夏四月丙辰朔–五月丙戌朔 (Wikisource 清實錄/聖祖仁皇帝實錄/卷之150): «*戊子 … 復召喀爾喀土謝圖汗、策妄扎卜、車臣汗、澤卜尊丹巴胡土克圖及濟農台吉等三十五人賜宴 … 將爾等與朕四十九旗一例編設 … 土謝圖汗車臣汗名號俱著仍舊存留 … 去其濟農諾顏之名，皆封為多羅郡王» · Qing Shi gao juan 521 藩部四 土謝圖汗部 (Wikisource 清史稿/卷521): «尋命改所部濟農、諾顏舊號，封王、貝勒、台吉有差，各授扎薩克，編佐領 … 自是始稱土謝圖汗部» · hassasiyet: GÜN (Gregoryen çeviri) · Qing Shilu juan 150 (Wikisource) 5. ay 戊子; Qing Shi gao juan 521 «自是始稱土謝圖汗部»" },
 
 { kimlik:"m-012343","toprak":true,  t:"1635-07-11",
   k:"siyaset",
