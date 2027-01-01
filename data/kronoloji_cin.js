@@ -400,7 +400,7 @@ window.KRONOLOJI_CIN = [
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi"],
   yer_id:"Pekin (Hanbalık)",
   d:"Li Zicheng'in orduları 23 Nisan 1644'te Pekin'i kuşattı. Şehir düşerken son Ming imparatoru Chongzhen 25 Nisan'da Kömür Tepesi'nde kendini astı; Pekin haziran başına dek Li'nin elinde kaldı. Yol üstündeki Xuanhua'nın komutanı Jiang Xiang Li'ye teslim olmuştu; Datong da Li'nin yandaşlarının elindeydi.",
-  kaynak:"A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period (Washington 1943-44; archive.org in.ernet.dli.2015.280001-2, okundu), «Chiang Hsiang»: Hsüan-hua komutanı Li'nin Pekin yürüyüşünde teslim oldu; üç ay sonra «to attack Li's adherents in Shansi and to capture the city of Ta-t'ung» · eski alan: cin--ulke" },
+  kaynak:"A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period (Washington 1943-44; archive.org in.ernet.dli.2015.280001-2, okundu), «Chiang Hsiang»: Hsüan-hua komutanı Li'nin Pekin yürüyüşünde teslim oldu; üç ay sonra «to attack Li's adherents in Shansi and to capture the city of Ta-t'ung» · eski alan: cin--ulke · Hummel, «Chu Yu-chien»: «surrounding it on April 23, 1644 … on April 25 … climbed to the top of Coal Hill and hanged himself … From April 25 until June 4, 1644, Peking was in the hands of Li»" },
 
 { taraflar: ["qing-hanedani", "dashun"], "yer": "Pekin (Hanbalık), Kalgan (Zhangjiakou)", kimlik:"m-012453","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025680 1644-06-06 «Pekin'i alarak Çin'e hâkim oldu» (data/devletler.js)","toprak":true,  t:"1644-06-06", b:"Qing orduları Pekin'i aldı, Dorgon nâip oldu", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri"],

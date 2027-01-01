@@ -3507,7 +3507,7 @@ Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün ve
 Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
 
 ## Ç-DOGUASYA4-0101-1 — Çin birlikleri Yalu'yu ne zaman geçti (m-030123, 1 Ocak 2027)
-14 Ekim - 1 Kasım 1950 aralığı (CMH Pub 19-7, okundu) · 19 Ekim (eski kayıt, kaynağı okunmadı). KARAR: 19 Ekim aralığın içinde, kaldı. DURUM: AÇIK.
+14 Ekim - 1 Kasım 1950 aralığı (CMH Pub 19-7, okundu) · 19 Ekim (eski kayıt, kaynağı okunmadı). KARAR: gün okunmadığı için madde ay düzeyine indirildi (t 14 Ekim, aralığın ilk günü). DURUM: AÇIK.
 
 ## Ç-DOGUASYA4-0101-2 — Ningbo Taipinglerden ne gün alındı (m-994024, 1 Ocak 2027)
 6 Mayıs 1862 (W. J. Hail, Tseng Kuo-fan, 1927, okundu) · 10 Mayıs (yaygın gün, okunmuş kaynağı yok). KARAR: 6 Mayıs. DURUM: AÇIK.
@@ -3517,3 +3517,7 @@ Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republ
 
 ## Ç-DOGUASYA4-0101-4 — Li Zicheng Pekin'den ne gün çıktı (m-025684, 1 Ocak 2027)
 2 Haziran 1644 (Qing shi gao j.4, 乙酉; eski kayıt) · 4 Haziran (Hummel: «From April 25 until June 4, 1644, Peking was in the hands of Li», okundu). KARAR: madde 2 Haziran'da kaldı; Qing'in girişi 6 Haziran. DURUM: AÇIK.
+
+## Ç-DOGUASYA4-0101-5 — Güney Kore anayasasının günü (m-018566, 1 Ocak 2027)
+
+- **Açık.** Appleman, South to the Naktong, bl. 1 (okundu): kabul 12 Temmuz 1948, ilan ertesi gün. Maddenin eski metni 17 Temmuz diyordu; o günün kaynağı bu oturumda okunmadı. Metinde yalnız "temmuzda" yazıyor; harita etkilenmez.
