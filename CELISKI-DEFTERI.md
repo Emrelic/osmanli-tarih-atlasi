@@ -3400,3 +3400,6 @@ TDV «Senûsiyye»: 1 Aralık 1916 - 3 Mart 1917 kurtarıldı · UNESCO General 
 
 ## Ç-AFRIKA3-0101-6 — Cenne 1766-1790 Bambara mıydı (1 Ocak 2027, DUZELT-AFRIKA3-0101)
 TDV «Cenne»: N’golo Dyara zamanında bir ara · UNESCO General History of Africa V (PDF s. 335): garnizon XVIII. yüzyıl boyunca rahatsız edilmedi. KARAR: TDV dönemi kaldı. DURUM: AÇIK.
+
+## Ç-BORC-AFRIKA-METIN-0101-91 (m-028014, 1 Ocak 2027)
+Yangala'nın Mbunza'nın yerine geçirilmesi: kayıt 1873 (Keim, Vikipedi/blog aktarımı, okunmadı); Lotar ve Coosemans, Biographie Coloniale Belge II (1951) col. 732-734: 1874. DURUM: AÇIK (atlas değiştirilmedi).
