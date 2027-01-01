@@ -768,7 +768,7 @@ window.KRONOLOJI_BALKAN = [
 
 { kimlik:"m-016225","ic_not":"TOPRAK1-0101: H71: dayanak \"standart akademik kaynak\" idi, belgeyle değiştirildi. İmza günü 24 Mayıs mı 2 Temmuz mu: Ç-TOPRAK1-0101-3.","gun":"24 Mayıs 1881","toprak":true,  odak_yer:["Yenişehir (Larissa)","Arta","Golos (Volos)"], taraflar:["yunanistan"], t:"1881-05-24", b:"Tesalya'yı Yunanistan'a bırakan sözleşme imzalandı", tur:"antlasma",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","antlasma","konu-askeri","konu-diplomasi"], yer_id:"", odak_kimlik:["yunanistan"], kapsam_genis:true,
-  d:"Büyük devletlerle Osmanlı Devleti 24 Mayıs 1881'de İstanbul'da Tesalya'nın Yunanistan'a bırakılmasını öngören sözleşmeyi imzaladı. Tesalya'nın Müslüman halkı Yunan uyruğuna geçmekle göç etmek arasında seçim yapabilecekti. Haritada devir, Yunanistan'la temmuz başında yapılan sözleşmenin günüyle gösterilir.",
+  d:"Büyük devletlerle Osmanlı Devleti 24 Mayıs 1881'de İstanbul'da Tesalya'nın Yunanistan'a bırakılmasını öngören sözleşmeyi imzaladı. Tesalya'nın Müslüman halkı Yunan uyruğuna geçmekle göç etmek arasında seçim yapabilecekti.",
   kaynak:"4 Aralık 1897 Osmanlı-Yunan barış antlaşması, m.7 ve 10 (FRUS 1898, belge 1136; history.state.gov/historicaldocuments/frus1898/d1136, okundu): «convention of May 24, 1881, for the cession of Thessaly» · TDV `yunanistan`" },
 
 { kimlik:"m-016462","toprak":false,  odak_yer:["Korint"], taraflar:["yunanistan"], t:"1893-08-06", b:"Korint Kanalı'nın açılması", tur:"bilim",
