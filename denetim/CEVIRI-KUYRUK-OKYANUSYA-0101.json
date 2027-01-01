@@ -1,0 +1,275 @@
+{
+ "not": "OKYANUSYA-0101: metni ya da günü değişen, yeni ve silinen maddeler; palau ve tonga-kralligi özetleri, hawaii-cumhuriyeti ad_donem adları ve 19 yeni nokta adı da çevrilmeli; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-030812",
+   "dosya": "data/devletler.js",
+   "t": "1970-06-04"
+  },
+  {
+   "kimlik": "m-031959",
+   "dosya": "data/devletler.js",
+   "t": "1999-09-14",
+   "eski_t": "1999-01-01"
+  },
+  {
+   "kimlik": "m-030640",
+   "dosya": "data/devletler.js",
+   "t": "1964-02-15"
+  },
+  {
+   "kimlik": "m-030625",
+   "dosya": "data/devletler.js",
+   "t": "1964-08-01",
+   "eski_t": "1964-01-01"
+  },
+  {
+   "kimlik": "m-029683",
+   "dosya": "data/devletler.js",
+   "t": "1941-12-10"
+  },
+  {
+   "kimlik": "m-031162",
+   "dosya": "data/devletler.js",
+   "t": "1979-09-20"
+  },
+  {
+   "kimlik": "m-031299",
+   "dosya": "data/devletler.js",
+   "t": "1983-09-20"
+  },
+  {
+   "kimlik": "m-028061",
+   "dosya": "data/devletler.js",
+   "t": "1875-02-04",
+   "eski_t": "1875-08-19"
+  },
+  {
+   "kimlik": "m-028129",
+   "dosya": "data/devletler.js",
+   "t": "1879-05-14"
+  },
+  {
+   "kimlik": "m-030131",
+   "dosya": "data/devletler.js",
+   "t": "1951-07-01",
+   "eski_t": "1951-01-01"
+  },
+  {
+   "kimlik": "m-031520",
+   "dosya": "data/devletler.js",
+   "t": "1990-12-22"
+  },
+  {
+   "kimlik": "m-027806",
+   "dosya": "data/devletler.js",
+   "t": "1864-01-01"
+  },
+  {
+   "kimlik": "m-039541",
+   "dosya": "data/devletler.js",
+   "t": "1674-06-01",
+   "eski_t": "1674-01-01"
+  },
+  {
+   "kimlik": "m-039542",
+   "dosya": "data/devletler.js",
+   "t": "1676-06-01",
+   "eski_t": "1676-01-01"
+  },
+  {
+   "kimlik": "m-039543",
+   "dosya": "data/devletler.js",
+   "t": "1676-10-01",
+   "eski_t": "1676-01-01"
+  },
+  {
+   "kimlik": "m-039546",
+   "dosya": "data/devletler.js",
+   "t": "1684-03-01",
+   "eski_t": "1684-01-01"
+  },
+  {
+   "kimlik": "m-032217",
+   "dosya": "data/devletler.js",
+   "t": "2011-12-31",
+   "eski_t": "2011-12-30"
+  },
+  {
+   "kimlik": "m-995346",
+   "dosya": "data/kronoloji_cok_okyanusya.js",
+   "t": "1862-03-13"
+  },
+  {
+   "kimlik": "m-995323",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1886-06-29"
+  },
+  {
+   "kimlik": "m-995324",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1899-10-12"
+  },
+  {
+   "kimlik": "m-995325",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1899-11-03"
+  },
+  {
+   "kimlik": "m-995326",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1944-01-31"
+  },
+  {
+   "kimlik": "m-995327",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1986-11-03"
+  },
+  {
+   "kimlik": "m-995328",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1994-10-01"
+  },
+  {
+   "kimlik": "m-028251",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1885-10-15"
+  },
+  {
+   "kimlik": "m-025582",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1628-01-01"
+  },
+  {
+   "kimlik": "m-995329",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1694-01-01"
+  },
+  {
+   "kimlik": "m-012709",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1668-06-16"
+  },
+  {
+   "kimlik": "m-995330",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1919-07-30"
+  },
+  {
+   "kimlik": "m-995331",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1937-03-18"
+  },
+  {
+   "kimlik": "m-995332",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1916-01-27"
+  },
+  {
+   "kimlik": "m-031020",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1976-01-01"
+  },
+  {
+   "kimlik": "m-995333",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1942-09-15"
+  },
+  {
+   "kimlik": "m-995334",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1943-11-23"
+  },
+  {
+   "kimlik": "m-029397",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1925-03-04",
+   "eski_t": "1925-01-01"
+  },
+  {
+   "kimlik": "m-027478",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1845-12-04"
+  },
+  {
+   "kimlik": "m-995335",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1880-11-05"
+  },
+  {
+   "kimlik": "m-995336",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1888-10-26"
+  },
+  {
+   "kimlik": "m-027339",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1835-11-01"
+  },
+  {
+   "kimlik": "m-995337",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1842-04-01"
+  },
+  {
+   "kimlik": "m-995338",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1864-01-01"
+  },
+  {
+   "kimlik": "m-995339",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1883-01-01"
+  },
+  {
+   "kimlik": "m-018234",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1942-01-23"
+  },
+  {
+   "kimlik": "m-995340",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1942-03-08"
+  },
+  {
+   "kimlik": "m-995341",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1942-12-01"
+  },
+  {
+   "kimlik": "m-995342",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1943-09-16"
+  },
+  {
+   "kimlik": "m-995343",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1943-10-02"
+  },
+  {
+   "kimlik": "m-995344",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1944-04-01"
+  },
+  {
+   "kimlik": "m-995345",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1945-09-06"
+  }
+ ],
+ "silinen": [
+  "m-027477",
+  "m-030802",
+  "m-027411",
+  "m-031198",
+  "m-030764",
+  "m-029731",
+  "m-028046",
+  "m-031377",
+  "m-031796",
+  "m-031519",
+  "m-031517",
+  "m-018782",
+  "m-015308"
+ ]
+}
