@@ -1,3 +1,27 @@
+# GENEL durum — 01.01.2027 04:05 — MACAIR 27 ARALIK-B (genel koordinatör)
+
+Emre 02:22'de yattı: "sabaha kadar kontrol sende, bütün bilgisayarları kullan, tüm dünyayı kontrol et"; diskte yer açma izni verdi. YAYIN ONAYI VERMEDİ.
+
+## Sabah Emre'ye sorulacak
+1. Sabah yayını: `yayin-sabah2-0101` 22d97b9e84 (~/atlas-karo-0101) = b344c29068 (hızlı renklenme + telefon donma düzeltmesi) + boş karo düzeltmesi (js/kiyi.js tolerance 0). Kapı --kuru çıkış 0 (04:04). Yedek seçenek: `yayin-sabah-0101` b344c29068. Kalan kusurlu karolar: B-KIYI-KARO-0101.
+2. LAB'da çekimi yeniden başlatma izni (bellek kritik düşünce Claude Code durdurdu).
+3. Telefon ekranını beğendi mi (11:07 hatırlatması). 4. Tahiti 1842-1880 himaye (acelesiz). 5. Abonelikli beş site kapalı kalsın mı.
+
+## İlk yayın (yeni harita bekliyor)
+birlesik15 33d65c0b80 + çeviri = `yedek-mac-0101/ceviri` 06ab485dbe (~/atlas-ceviri-0101; 29 dil, açık borç 0, paket + damga hazır). Koşu 1231b bitince iniş zinciri bunun üstüne. Bitiş uyanışı b55o0ip0e.
+
+## İkinci yayın: birlesik16 5fb3e38bfe (yedekli, içerik TAMAM)
+BATI 57a953fcb3 ve LAB fe36bdfdaf dahil bütün paketler içinde. Tam denetle çıkış 2, tek ✗ eski 8k (03:52). Çeviri kuyruğu 865 madde + 28 künye: bilerek ertelendi (kullanım uygunsa). Harita değişiklikleri 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.
+Girmeyecek: kamera kodu 1221fd3246 (kusur çekim aracındaymış).
+
+## Makineler
+KASA Doğu Avrupa, sonra İtalya · HAVVA Güney Asya + Amerika · UMIT Afrika · LAB durdu (kalan kare listesi gezi-dogu-asya-0101 dalında; metin kolunda 41 ikiz + 41 iç not bekliyor) · EMRELIC durdu (⑱'den 148 satır borçta). Yeni Opus araştırması yok. 08:25'te HAVVA/UMIT/LAB ağır işi durdurur.
+Kullanım ~03:30'da %37, Cuma tavanı %46.
+
+## Mac diski: 39 biten worktree silindi (dallar origin'de), 60 GB boş. Eski koşu klasörlerine (~90 GB) dokunulmadı.
+
+## Kapalı siteler
+TDV (02.01 00:30'a kadar), dergipark.org.tr (02.01 sabahı, seyrek), iranicaonline, core.ac.uk, palestine-studies, ora.ox.ac.uk, hls-dhs-dss, revistas.uma.es, state.gov arşivi, nationalarchives.gov.uk, qdl.qa, researchgate, un-ilibrary, ojs.inz.si, dspace.library.uu.nl, anpuh.org.br, durham.ac.uk (403); uni-muenster, digi.ub.uni-heidelberg, dumas.ccsd.cnrs.fr, ueaeprints (robot); JSTOR, Cambridge, Oxford, Brill, MUSE (izin yok).
 # GENEL durum — 01.01.2027 03:15 — MACAIR 27 ARALIK-B (genel koordinatör)
 
 Emre 02:22'de yattı: "sabaha kadar kontrol sende, bütün bilgisayarları kullan, tüm dünyayı kontrol et"; diskte yer açma izni verdi. YAYIN ONAYI VERMEDİ.
