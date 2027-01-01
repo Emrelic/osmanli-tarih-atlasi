@@ -4725,3 +4725,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-526 (01.01.2027, HAVVA, harita gezisi): m-017934 (Çin, 1934): Ruijin, Uzun Yürüyüş'ün başladığı 10 Ekim'de Kuomintang'a geçiyor; fiilî giriş Kasım olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-527 (01.01.2027, HAVVA, harita gezisi): m-029807 (Mengjiang, 1945): çöküş günü 19 Ağustos, Kalgan'daki işgal ise veride 21, yeni veride 23 Ağustos'ta bitiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-528 (01.01.2027, HAVVA, harita gezisi): m-018438 (Ryukyu, 1945): Miyako ve Ishigaki, Okinawa çıkarmasının günü olan 1 Nisan'da ABD idaresine geçiyor; teslimden sonra olmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-529 (01.01.2027, HAVVA, harita gezisi): m-025667 ve m-025665 (Tayvan, 1642): Tamsui 1642'den önce İspanyollarca boşaltılmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-530 (01.01.2027, HAVVA, harita gezisi): m-025678 (Dashun, 1644): Datong, Baoding ve Zhengding Ming'de kalıyor, Luoyang ve Kaifeng Dashun'a 25 Nisan'da geçiyor; üç kentin sahibi ve iki kentin günü şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-531 (01.01.2027, HAVVA, harita gezisi): m-025684 (Dashun, 1644): Pekin'in bırakılışı 2 Haziran yazılı, 4 Haziran olabilir. Dış kaynak denenmedi.
