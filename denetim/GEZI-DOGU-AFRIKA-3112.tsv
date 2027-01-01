@@ -33,3 +33,7 @@ S-29	ingiliz-mauritius	1814-05-30#1	kamera	Mauritius'un devri maddesinde kamera 
 S-33	fransiz-komorlari	1886-01-01#1	kuşku	Mohéli adasının yaklaşık kuzey yarısı boyasız (çapraz kesik), madde üç adanın tamamını himayeye alındı diyor (sebep ölçülmedi).
 S-33	fipa-nyakyusa	1281-01-01#1	kesin	Madde "1281 teşekkül etti" diyor; devletler.js ic_not_f f=1281'in epok damgası olduğunu, kuruluş tarihi olmadığını beyan ediyor (hata madde metninde).
 S-33	fipa-nyakyusa	1840-01-01#1	kuşku	Madde Fipa yaylasının Ngonilerce ele geçirildiğini söylüyor, haritada hiçbir değişim yok (veride Sumbawanga 1281-1890 kesintisiz fipa-nyakyusa; Ngoni hâkimiyetinin kalıcılığı kaynakla sınanmalı).
+S-34	evfat	1285-01-01#1	kesin	Madde Ali'nin Şüve'yi topraklarına kattığını anlatıyor, haritada Şüve yöresi (Ankober, Debre Berhan) Habeşistan boyalı ve 1285'te değişmiyor; veride Ankober 1281-1941 habesistan (atlas içi çelişki). [veride teyitli]
+S-34	evfat	1332-01-01#1	kuşku	Madde Amda Sion'un Zeyla ve Evfât topraklarının büyük kısmını aldığını söylüyor, haritada İfat alanı aynen duruyor (veride Zeyla ve Harar 1285-1415 ifat-sultanligi, tabi/işgal kaydı yok).
+S-34	dervis-devleti	1903-10-01#1	kuşku	Derviş Devleti haritada yok (künye 1899-1920); veride d:"dervis-devleti" yalnız Taleh'te ve yalnız 1913-01..1920-02. Kare HAM, sınır biçimine bakılmadı.
+S-34	dervis-devleti	1904-01-01#1	kuşku	Aynı: 1904 karesinde Derviş toprağı hiç yok, Taleh Britanya (veride dervis-devleti 1913'ten başlıyor). [veride teyitli]
