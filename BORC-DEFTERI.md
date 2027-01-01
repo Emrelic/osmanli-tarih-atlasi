@@ -4840,3 +4840,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-641 (01.01.2027, HAVVA, harita gezisi): m-017126 (Santo Domingo, 1916): madde 5 Mayıs, veride ABD işgali 14 Mayıs'ta başlıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-642 (01.01.2027, HAVVA, harita gezisi): m-017578 (Avlonya, 1920): veride İtalyan işgali 3 Ağustos'ta bitiyor, fiilî tahliye Eylül başı olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-643 (01.01.2027, HAVVA, harita gezisi): İran, 1914-1918: Rus ve İngiliz işgalleri veride hiç yazılmamış (toprak gezisi, öbek m01). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-644 (01.01.2027, HAVVA, harita gezisi): m-027074 (Santiago, 1810-1814): Şili cuntası döneminde sahip hiç değişmiyor, oysa Buenos Aires cuntasında değişiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-645 (01.01.2027, HAVVA, harita gezisi): Limni'nin işgal günü (1912): YER_YAMA_EGEADALARI ve YER_YAMA_ISG_YUNAN_KAYNAK 8 Ekim (Jülyen), ana kayıt 21 Ekim (Gregoryen) yazıyor; yamalar canlıysa düzeltilmeli. Yamaların canlı olup olmadığı ölçülmedi.
