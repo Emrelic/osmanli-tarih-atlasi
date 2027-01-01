@@ -4762,3 +4762,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-563 (01.01.2027, HAVVA, harita gezisi): m-028636 (Avustralya, 1901): Barton hükümeti Mart'taki seçimden önce, 1 Ocak 1901'de kurulmuş olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-564 (01.01.2027, HAVVA, harita gezisi): m-016785 (Avustralya, 1911): Kuzey Bölgesi 1901-1911 arasında Güney Avustralya'nın parçası olarak federasyondaydı, veride ayrı koloni olarak duruyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-565 (01.01.2027, HAVVA, harita gezisi): m-027671 (Yeni Zelanda, 1863): King Country 1863'ten sonra da Maori Kralı'nın elinde kalmış olabilir, veride Yeni Zelanda görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-566 (01.01.2027, HAVVA, harita gezisi): m-030348 (Eritre, 1958): Eritre Kurtuluş Hareketi'ni Port Sudan'da Muhammed Said Navud kurmuş olabilir; madde Avate'yi, Kahire'yi ve 1960'taki Eritre Kurtuluş Cephesi'ni karıştırıyor olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-567 (01.01.2027, HAVVA, harita gezisi): m-030961 (Etiyopya, 1975): sosyalizm ilanı 20 Aralık 1974 olabilir, 21 Mart 1975 yalnız monarşinin kaldırılışı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-568 (01.01.2027, HAVVA, harita gezisi): m-030945 (Etiyopya, 1974): Tafari Benti'nin başkanlığı 23 değil 28 Kasım 1974 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-569 (01.01.2027, HAVVA, harita gezisi): m-031506 (Fildişi Sahili, 1990): tek kaynağı Britannica, kurala göre sayılmaz. Akademik teyit denenmedi.
