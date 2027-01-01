@@ -680,8 +680,8 @@ window.KRONOLOJI_ISPANYA = [
 
 { kimlik:"m-016568","toprak":true,  t:"1898-12-10", b:"1898 Paris Antlaşması — Küba, Porto Riko ve Filipinler kaybedildi", tur:"toprak-kayip", onem:5, dunya:5, kapsam:"dis", yer_id:"Manila",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"Savaşı sona erdiren antlaşmayla İspanya, Küba'nın bağımsızlığını tanıdı, Porto Riko ve Guam'ı ABD'ye bıraktı, Filipinler'i de 20 milyon dolar karşılığında ABD'ye sattı. \"1898 Felaketi\" (El Desastre) diye anılan bu kayıp, dört asırlık İspanyol denizaşırı imparatorluğunun fiilî sonu oldu ve İspanyol aydınları arasında derin bir kimlik krizini (\"98 Kuşağı\") tetikledi.",
-  kaynak:"standart akademik kaynak (Payne) — dünya çapında sömürge dengesini yeniden çizen antlaşma" },
+  d:"Savaşı sona erdiren antlaşmayla İspanya, Küba üzerindeki egemenliğinden vazgeçti, Porto Riko ve Guam'ı ABD'ye bıraktı, Filipinler'i de 20 milyon dolar karşılığında ABD'ye sattı. \"1898 Felaketi\" (El Desastre) diye anılan bu kayıp, dört asırlık İspanyol denizaşırı imparatorluğunun fiilî sonu oldu ve İspanyol aydınları arasında derin bir kimlik krizini (\"98 Kuşağı\") tetikledi.",
+  kaynak:"standart akademik kaynak (Payne) — dünya çapında sömürge dengesini yeniden çizen antlaşma", ic_not:"TOPLUKURAL-0101: md. I egemenlikten vazgeçmedir, tanıma değil (Avalon, okundu)." },
 
 { kimlik:"m-016765","toprak":false,  t:"1909-07-26", b:"Trajik Hafta — Barselona'da savaş karşıtı isyan", tur:"isyan", onem:3, dunya:1, kapsam:"ic", yer_id:"Barselona",
   etiket:["isyan","sosyal","konu-isyan","konu-sosyal"],

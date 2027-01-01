@@ -42,6 +42,11 @@
    "t": "1804-03-10"
   },
   {
+   "kimlik": "m-014647",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1811-07-05"
+  },
+  {
    "kimlik": "m-014874",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1819-02-22"
@@ -82,9 +87,19 @@
    "t": "1867-03-30"
   },
   {
+   "kimlik": "m-016568",
+   "dosya": "data/kronoloji_ispanya.js",
+   "t": "1898-12-10"
+  },
+  {
    "kimlik": "m-016847",
    "dosya": "data/kronoloji_sirbistan.js",
    "t": "1912-10-18"
+  },
+  {
+   "kimlik": "m-016879",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1912-11-24"
   },
   {
    "kimlik": "m-016907",
@@ -157,6 +172,11 @@
    "t": "1783-09-03"
   },
   {
+   "kimlik": "m-026910",
+   "dosya": "data/devletler.js",
+   "t": "1810-04-19"
+  },
+  {
    "kimlik": "m-027158",
    "dosya": "data/devletler.js",
    "t": "1823-11-10"
@@ -175,6 +195,16 @@
    "kimlik": "m-028564",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1898-12-10"
+  },
+  {
+   "kimlik": "m-028661",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1902-05-20"
+  },
+  {
+   "kimlik": "m-028831",
+   "dosya": "data/devletler.js",
+   "t": "1912-11-24"
   },
   {
    "kimlik": "m-028844",
@@ -249,7 +279,7 @@
   {
    "kimlik": "m-972803",
    "dosya": "data/kronoloji_sinir_italya_1115b.js",
-   "t": "1503-01-01"
+   "t": "1503-08-22"
   },
   {
    "kimlik": "m-972804",
@@ -425,6 +455,51 @@
    "kimlik": "m-972838",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1847-01-10"
+  },
+  {
+   "kimlik": "m-972839",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1913-03-15"
+  },
+  {
+   "kimlik": "m-972840",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1718-07-05"
+  },
+  {
+   "kimlik": "m-972841",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1718-09-29"
+  },
+  {
+   "kimlik": "m-972842",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1719-10-18"
+  },
+  {
+   "kimlik": "m-972843",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1719-11-26"
+  },
+  {
+   "kimlik": "m-972844",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1720-05-10"
+  },
+  {
+   "kimlik": "m-972845",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1969-06-30"
+  },
+  {
+   "kimlik": "m-972846",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1842-03-06"
+  },
+  {
+   "kimlik": "m-972847",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1915-03-01"
   }
  ],
  "silinen": [
@@ -469,5 +544,9 @@
    "b": "Londra Antlaşması"
   }
  ],
- "kunyeler": []
+ "kunyeler": [
+  "kuba-cumhuriyeti",
+  "samos-prensligi",
+  "venezuela-genel-kaptanligi"
+ ]
 }

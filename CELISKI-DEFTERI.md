@@ -3731,4 +3731,7 @@ LoC Country Study: antlaşma 5 Ağustos 1979 · BM A/34/427-S/13503’teki antla
 Atlas 11 Eylül 1916 · Falls: 12 Eylül 1916. KARAR: AÇIK; bir gün fark, veri değişmedi.
 
 ## Ç-TOPLUKURAL-0101-8 (Sisam’ın Yunan işgali, 1 Ocak 2027)
-Atlas 11 Kasım 1912 (TDV, bu turda açılmadı) · W. Miller (1923, okundu): ada 1912’de birleşme ilan etti, Yunan kuvveti 15 Mart 1913’te girdi. KARAR: AÇIK; işgal taraması ilan gününden başlar.
+TDV: 11 Kasım 1912 · W. Miller (1923, XVIII. bölüm sonu, okundu): ada meclisi 24 Kasım’da birleşme ilan etti, Yunan kuvveti 15 Mart 1913’te adayı teslim aldı. KARAR: KAPANDI; iki gün aynıdır (11 Kasım Jülyen = 24 Kasım Gregoryen). İşgal 15 Mart 1913’te başlar, hukukî son 24 Temmuz 1923.
+
+## Ç-TOPLUKURAL-0101-9 (Gazne garnizonunun iç kaleyi boşaltması, 1 Ocak 2027)
+J. W. Kaye III, s. 160: Kandehar’a gelen ilk haberde 8 Mart 1842 · aynı eser, s. 163: 6 Mart 1842 (anlatı). KARAR: KAPANDI, 6 Mart; ilk haber yerli ulaktandır.
