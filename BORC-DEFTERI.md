@@ -4543,3 +4543,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-344 (01.01.2027, HAVVA, harita gezisi): m-025442 (Valdivia, 1599): şehir bu tarihten sonra terk edilmiş olabilir, veri kesintisiz İspanyol. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-345 (01.01.2027, HAVVA, harita gezisi): m-025264 (Ranquel Konfederasyonu): 16. yüzyılda henüz oluşmamış olabilir, künye 1281'den başlıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-346 (01.01.2027, HAVVA, harita gezisi): Lima (İspanyol Peru, 9-amerika-e16 kare 005): işgal bitince şehir eski rengine dönmüyor; eski koşu mu, site kusuru mu ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-347 (01.01.2027, HAVVA, harita gezisi): m-024936 (Goa'nın yeniden alınışı, 1510): 9-10 Aralık mı, verideki 25 Kasım mı? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-348 (01.01.2027, HAVVA, harita gezisi): m-012760 / m-025848 (Pondişeri'nin kuruluşu): 1674-07-04 günü mü, yıl düzeyi mi? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-349 (01.01.2027, HAVVA, harita gezisi): m-025935 (Pondişeri'nin Hollanda'ya geçişi): verideki 1693-09-06 günü teyit istiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-350 (01.01.2027, HAVVA, harita gezisi): m-026257 (Danimarka Hindistanı, 1755): İngiliz boyası Sundarban'a yayılıyor; nokta eksiği yüzünden petek emilimi olabilir, ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-351 (01.01.2027, HAVVA, harita gezisi): m-010453 (Argun): Büst, Leşkergâh ile aynı zinciri mi izlemeli? Dış kaynak denenmedi.
