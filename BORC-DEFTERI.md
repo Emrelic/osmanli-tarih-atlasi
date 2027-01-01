@@ -4494,3 +4494,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-295 (01.01.2027, HAVVA, harita gezisi): m-025031 (Yeni İspanya): aynı İspanyol yönetimi iki kimlikle iki ayrı renkte; bilinçli mi belli değil. Denenmedi.
 - [ ] B-GEZI-HAVVA-3112-296 (01.01.2027, HAVVA, harita gezisi): m-010961 (Yeni İspanya, 1535): 17 Nisan günü kaynaksız, kaydın kendisi de öyle yazıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-297 (01.01.2027, HAVVA, harita gezisi): m-026823 (Rus Amerikası): merkezin Sitka'ya taşınması 1806 yerine 1808 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-298 (01.01.2027, HAVVA, harita gezisi): m-026059 (Bengal, 1717): Dakka'nın güneybatısında boyasız delik var; nokta eksiği mi, motor mu ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-299 (01.01.2027, HAVVA, harita gezisi): m-023693 (Pandya, 1308): Kulasekara'nın ölüm yılı 1310 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-300 (01.01.2027, HAVVA, harita gezisi): Cavnpur'un düşüşü: veride 1479, iki maddede 1482 (m-024761) ve 1483 (m-024777). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-301 (01.01.2027, HAVVA, harita gezisi): Devagiri (m-023725): madde 1313, veride 1318'e dek Yâdava. Dış kaynak denenmedi.
