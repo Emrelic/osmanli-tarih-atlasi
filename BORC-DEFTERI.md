@@ -4668,3 +4668,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-469 (01.01.2027, HAVVA, harita gezisi): m-017505 (Neuilly, 1919): metinde Güney Dobruca'nın Romanya'da kalışı yazmıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-470 (01.01.2027, HAVVA, harita gezisi): m-017652 (Romanya, 1921): 26 Temmuz'un yürürlük günü olduğu ne başlıkta ne metinde yazıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-471 (01.01.2027, HAVVA, harita gezisi): m-017298 (Besarabya, 1918): Kili veride 1 Ocak'ta, Besarabya'nın kalanı 9 Nisan'da Romanya'ya geçiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-472 (01.01.2027, HAVVA, harita gezisi): m-200232 (Güney Arabistan Federasyonu, 1959): federasyonun 1963'e kadar haritada hiç toprağı yok, sonra da yalnız Aden var; bilinçli tercih olup olmadığı belirsiz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-473 (01.01.2027, HAVVA, harita gezisi): m-030579 (Aden, 1963): "Aden Himayesi 1963'te katılır" ifadesi 1959 kuruluş maddesiyle uyuşmuyor, tek kaynağı da Britannica. Dış kaynak denenmedi.
