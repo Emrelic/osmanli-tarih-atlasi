@@ -4880,3 +4880,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-681 (01.01.2027, HAVVA, harita gezisi): m-948019 (Benefşe, 1821): teslim günü 3 Ağustos mu, 5 Ağustos mu. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-682 (01.01.2027, HAVVA, harita gezisi): m-029132 (Versay, Alman Doğu Afrikası, 1919): kaynak yalnız Vikipedi ve Britannica; akademik teyit gerekiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-683 (01.01.2027, HAVVA, harita gezisi): Biafra künyesi (Nijerya, 1967-1970): kaynak yalnız Britannica; akademik teyit gerekiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-684 (01.01.2027, HAVVA, harita gezisi): m-008264 (Tilimsan, 1337): yalnız yıl yazılı; gün (Mayıs) biliniyor olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-685 (01.01.2027, HAVVA, harita gezisi): m-008396 (Bicâye ve Kostantîne, 1347): iki şehir Tunus'tan önce alınmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-686 (01.01.2027, HAVVA, harita gezisi): m-008207 (Cebelitarık, 1333): teslim günü 17-20 Haziran arası olabilir, veride 21 Haziran. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-687 (01.01.2027, HAVVA, harita gezisi): m-952014 (Ronda, 1295): şehrin Gırnata'ya bırakılması ve sonraki Merînî dönemi veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-688 (01.01.2027, HAVVA, harita gezisi): m-943343 (Umman, 1744): Ahmed b. Saîd'in imam seçilişi 1749 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-689 (01.01.2027, HAVVA, harita gezisi): m-016540 ile m-016537 (Girit, 1897): ilhak ilanını biri Prens Georgios'a, öteki Vassos'a bağlıyor; hangisi doğru. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-690 (01.01.2027, HAVVA, harita gezisi): m-016569 ve m-016570 (Girit, 1898): Prens Yorgi'nin gelişi 21 Aralık olabilir, veride 22 Aralık. Dış kaynak denenmedi.
