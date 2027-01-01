@@ -45,11 +45,6 @@ window.KRONOLOJI_COK_MS1_1000_DUNYA = [
   kaynak:"TDV: hazarlar — '732’de Azerbaycan-İrmîniye valiliğine getirilen Mervân b. Muhammed' (Belencer; 40.000 kişilik Hazar kuvveti)",
   gun:"732 — TDV yıl verir; gün yok" },
 
-{ kimlik:"m-002733","toprak":true,  t:"0764-01-01", yer_id:"Tiflis", b:"Hazar kuvvetleri (Es-Tarhan'ın ordusu) Tiflis'i ele geçirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Tiflis", taraflar:["hazar-kaganligi"],
-  d:"764'te Es-Tarhan komutasındaki Hazar ordusu Tiflis'i aldı; Güney Kafkasya'daki Hazar-Arap çekişmesinin bir aşaması.",
-  kaynak:"TDV: hazarlar — '764 yılında Tiflis ele geçirildi'",
-  gun:"764 — TDV yıl verir; gün yok" },
 
 { kimlik:"m-002821","toprak":false,  odak_yer:["Astrahan"], t:"0799-01-01", b:"Hazarlar kağan kızının zehirlendiği söylentisi üzerine İslâm topraklarına yeni bir akın düzenledi", tur:"savas", onem:1, dunya:1, kapsam:"ic",
   etiket:["savas","konu-askeri"], yer:"Transkafkasya", taraflar:["hazar-kaganligi"],

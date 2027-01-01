@@ -1293,11 +1293,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Britanya ve Alman ana donanmaları arasındaki tek büyük yüzey çarpışması olan Jutland, taktik açıdan belirsiz sonuçlanmasına rağmen Britanya'nın Kuzey Denizi'ndeki stratejik üstünlüğünü ve Almanya'ya uygulanan deniz ablukasını korudu. Alman donanması savaşın kalan bölümünde bir daha büyük bir yüzey çarpışmasına girişmedi.",
   kaynak:"The Oxford Companion to Military History (OUP), «Jutland, battle of (31 May 1916)» https://www.oxfordreference.com/display/10.1093/acref/9780198606963.001.0001/acref-9780198606963-e-658 — «Jutland, battle of (31 May 1916). Fought between the British and German fleets» ; el-kitabi", yer_kon:[56.67,5.83] },
 
-{ kimlik:"m-017140","toprak":false,  t:"1916-07-01", b:"Somme Muharebesi başladı", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","birlesik-krallik","konu-askeri"],
-  yer_id:"",
-  d:"Britanya ordusu tarihinin en kanlı tek günü olan ilk günde yaklaşık 57.000 kayıp verdiği Somme taarruzu, beş ay boyunca sürüp yalnızca birkaç kilometrelik toprak kazanımıyla sonuçlandı. Muharebe, Batı Cephesi'nin siper savaşının insan maliyetinin en yaygın simgesi hâline geldi.",
-  kaynak:"Brewer's Dictionary of Irish Phrase & Fable (OUP), «Somme, Battle of the» https://www.oxfordreference.com/display/10.1093/acref/9780199916191.001.0001/acref-9780199916191-e-4939 — «A First World War battle that began on 1 July 1916» ; el-kitabi", yer_kon:[50.018,2.667] },
 
 { kimlik:"m-017192","toprak":true,  t:"1917-03-11", b:"Britanya kuvvetleri Bağdat'ı ele geçirdi", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","birlesik-krallik","konu-askeri"],

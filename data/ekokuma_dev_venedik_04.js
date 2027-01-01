@@ -148,7 +148,7 @@ window.EKOKUMA_DEVVENEDIK04 = [
 { id:"venedik-sebep-kutsal-ittifak-1684", tur:"sebep-sonuc",
   teyit:"teyitli", yayin_adayi:true, ic_not_teyit:"Boccolini (2020, hakemli dergi, arşiv belgesine dayalı kendi araştırması) PDF'i ve iki biyografi maddesi tam okundu. Makalenin belgelerden yaptığı doğrudan alıntılar karta alınmadı.",
   baslik:"Venedik Kutsal İttifak'a girdi, ama imza işi bitirmedi",
-  olay:["1684-03-05|Kutsal İttifak'a katılma"],
+  olay:["1684-03-05|Kutsal İttifak kuruldu"],
   kisa:"1683'te Viyana kuşatması kırılınca tarafsız Venedik savaşa davet edildi. Antlaşma bağlandıktan sonra bile pazarlık haftalarca sürdü.",
   metin:"Eylül 1683'te Leh ve imparatorluk orduları Viyana önünde Osmanlı ordusunu yendi. Papa XI. Innocentius ittifakı genişletmek istiyordu. Gözü, o güne dek tarafsız kalan Venedik'teydi: Cumhuriyet, uzun Girit Savaşı'nda yitirdiklerini geri almak isteyebilirdi.\n\n" +
     "■ PAZARLIK MASASI\n" +

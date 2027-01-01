@@ -161,18 +161,6 @@ window.KRONOLOJI_IRAN_A2 = [
   ic_not:"Yalnız yıl teyitli." },
 
 // === D) GEÇ SÂSÂNÎ ve BİZANS SAVAŞI (469 – 628) =================================
-{ taraflar: ["sasani", "eftalit"], kimlik:"m-038191","toprak":false,  t:"0469-01-01", b:"Fîrûz (Peroz) Akhunlar'a (Eftalitler) esir düştü", tur:"savas", onem:4, dunya:3, kapsam:"ic",
-  etiket:["askeri","sasani","eftalit"],
-  yer_id:"Merv",
-  d:"Sâsânî hükümdarı Fîrûz doğuda Akhunlar'la (Eftalit) yaptığı savaşta esir düştü. Bu tarih TDV'de 469 olarak verilir.",
-  kaynak:"TDV, 'SÂSÂNÎLER': \"Akhunlar’a esir düştü (469)\"",
-  ic_not:"ÇELİŞKİ: Yaygın kaynaklarda Peroz'un Hephthalite karşısındaki ölümü 484 olarak anılır (bu turda okunmadı); TDV 'esir düşme' 469 verir ve 484'ü içermez. TDV'nin 469 yılı seçildi, yalnız yıl teyitli." },
-{ taraflar: ["sasani"], kimlik:"m-038195","toprak":false,  t:"0531-01-01", b:"I. Hüsrev (Hüsrev Anûşirvân) tahta çıktı", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
-  etiket:["siyaset","sasani"],
-  yer_id:"Ktesiphon",
-  d:"I. Hüsrev 531'de tahta geçti ve 48 yıl hüküm sürdü (531-579). Sâsânî yönetimini yeniden örgütleyen, vergi ve ordu reformlarını yürüten, Mazdek hareketini bastıran hükümdar olarak bilinir (Livius: Mazdekçiliği 530'larda bastırdı).",
-  kaynak:"TDV, 'SÂSÂNÎLER': \"531-579\" ve \"Kırk sekiz yıllık bir iktidar döneminden sonra 579’da ölen I. Hüsrev\"; Livius.org 'Sasanians': Mazdakism \"suppressed it in 530s\"",
-  ic_not:"Yalnız yıl teyitli. TDV Mezdek hareketine tarih vermez; Livius yalnız '530'lar' der. Reform ayrıntıları bu turda okunmadı, d: kısmı yalnız genel olguları içerir." },
 { taraflar: ["sasani"], kimlik:"m-038199","toprak":false,  t:"0590-01-01", b:"II. Hüsrev (Perviz) tahta çıktı", tur:"hukumdar", onem:4, dunya:3, kapsam:"ic",
   etiket:["siyaset","sasani"],
   yer_id:"Ktesiphon",

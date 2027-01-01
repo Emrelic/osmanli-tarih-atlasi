@@ -22,24 +22,9 @@ window.KRONOLOJI_IRAN_B1 = [
   kaynak:"TDV İslâm Ansiklopedisi, «Bâbek» (https://islamansiklopedisi.org.tr/babek) — okundu: «Bezz’in ele geçirilmesi tarihini kaynaklar gün farkı ile vermektedirler»; Taberî 20 Ramazan 222 (26 Ağustos 837), Ya‘kūbî genel saldırı 9 Ramazan (15 Ağustos), Mes‘ûdî yalnız Ramazan.",
   ic_not:"ÇELİŞKİ BEYANI: Taberî 26 Ağustos 837 · Ya‘kūbî 15 Ağustos (saldırının başlangıcı, düşüş günü değil) · Mes‘ûdî Ramazan. TDV’nin öne çıkardığı Taberî günü seçildi. Üçüncü bağımsız teyit okunamadı. Yer: Bezz kalesi Ardebil’in kuzeyinde (atlasta Ardebil kullanıldı; yerleşim doğrulaması araca ait)." },
 
-{ taraflar: ["abbasi", "babek-hurremi"], kimlik:"m-038242","toprak":false,  t:"0838-01-04", b:"Bâbek Sâmerrâ’da idam edildi; Hürremî isyanı bitti", tur:"isyan", onem:3, dunya:2, kapsam:"ic",
-  etiket:["siyaset","isyan","konu-siyasi","konu-isyan"], yer_id:"Sâmerrâ",
-  d:"Yaklaşık yirmi yıl Azerbaycan’da Abbâsî ordularını yıpratan Bâbek, Afşin tarafından Sâmerrâ’ya götürüldü ve halifenin huzurunda el ve ayakları kesilerek idam edildi. Hürremî hareketi bununla dağıldı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bâbek» (https://islamansiklopedisi.org.tr/babek) — okundu: idam «3 Safer 223 (4 Ocak 838)»; isyanın başlangıcı «816 yılında».",
-  ic_not:"Gün TDV’den (hicrî + mîlâdî). Isyanın başı 816 (yalnız yıl; 821 öncesi, bu dosyaya girmedi). Tek kaynak." },
 
 
-{ taraflar: ["saffari", "abbasi"], kimlik:"m-038253","toprak":false,  t:"0876-04-01", b:"Ya‘kūb b. Leys Deyrülâkūl’de Abbâsîlere ilk kez yenildi", tur:"savas", onem:5, dunya:3, kapsam:"ic",
-  etiket:["askeri","savas","konu-askeri"], yer_id:"Bağdat",
-  d:"Saffârî kurucusu Ya‘kūb b. Leys, Bağdat’a yürürken Deyrülâkūl’de halifenin ordusu karşısında hayatında ilk kez yenildi. Yenilgi Saffârîler’in Irak’a doğru genişlemesini durdurdu; Ya‘kūb üç yıl sonra öldü.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Saffârîler» (Ya‘kūb b. Leys ve Amr b. Leys bölümü; https://islamansiklopedisi.org.tr/saffariler) — okundu: «Deyrülâkūl’de Abbâsî kuvvetlerine karşı hayatında ilk defa yenilen Ya‘kūb (Receb 262 / Nisan 876)».",
-  ic_not:"Gün YOK: kaynak 'Receb 262 / Nisan 876' verir; Receb 262 ≈ 876-03-31 → 876-04-28 (tabular), ∩ Nisan 876 → ayın 1’i. Ay hassasiyeti; gün teyitsiz. Tek kaynak okundu." },
 
-{ taraflar: ["saffari"], kimlik:"m-038258","toprak":false,  t:"0879-06-09", b:"Ya‘kūb b. Leys öldü; yerine kardeşi Amr geçti", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
-  etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Dizfûl",
-  d:"Saffârî hânedanının kurucusu Ya‘kūb b. Leys es-Saffâr, Abbâsîlere karşı yeni hazırlıklar içindeyken öldü. Amr b. Leys emirliğin başına geçti ve hemen halifeye itaatini bildirdi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Saffârîler» (https://islamansiklopedisi.org.tr/saffariler) — okundu: Ya‘kūb «hazırlıkları içindeyken öldü (14 Şevval 265 / 9 Haziran 879)»; Amr «(265/879) emirliğinin hemen başında Abbâsî Halifesi Mu‘temid-Alellah’a itaatini bildirdi».",
-  ic_not:"Gün TDV’den. Ölüm yeri bu maddede okunmadı (Cündişâpûr/Huzistan yaygın bilgidir ama BU TURDA okunmadı; yer_id çıkarımdır, ihtiyaten kontrol edilmeli). Tek kaynak. KAMERA ODAĞI (KASA 09.12): atlasta 'Cündişâpûr' noktası yok; odak en yakın kayıtlı yer 'Dizfûl'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { taraflar: ["samani"], kimlik:"m-038264", t:"0888-05-16", b:"İsmâil b. Ahmed Semerkant yakınında Nasr b. Ahmed’i yenip esir aldı", tur:"savas", onem:3, dunya:1, kapsam:"ic",
   etiket:["askeri","savas","konu-askeri"], yer_id:"Semerkant",

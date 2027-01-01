@@ -42,7 +42,7 @@ window.EKOKUMA_ONEM_ABBASI_1214 = [
 
 { id:"onem-abbasi-mihne-sorgu", tur:"hukuk-kurum",
   baslik:"‘Yaratılmış mıdır?’: âlimlerin sorgu odası",
-  olay:["0833-08-09|Me'mûn Bizans seferinde", "0833-08-09|Me'mûn Bedendûn"],
+  olay:["0833-08-09|Me'mûn Bizans seferinde", "0833-08-09|Me'mûn Bizans seferinde Bedendûn yakınında öldü (18 Receb 218); kardeşi Mu'tasım halife oldu."],
   kisa:"Halife Me'mûn 833'te âlimlere tek soru sordurdu: Kur'an yaratılmış mıdır? Cevaplar kâğıda geçirildi, direnenler zincire vuruldu.",
   metin:"Me'mûn 833'te Bağdat valisi İshak b. İbrâhim'e mektup yazdı: kadılar ve hadis âlimleri sorguya çekilecek, Kur'an'ın yaratılmış olduğunu kabul etmeyenin şahitliği geçmeyecekti. Bu uygulamaya mihne, yani sorguya çekip eziyet etme dendi.\n\nTaberî'nin aktardığı tutanaklarda çoğu âlim kaçamak konuşur. Bişr b. Velîd ‘Kur'an Allah'ın kelâmıdır’ der; vali ‘Bunu sormuyorum, yaratılmış mıdır?’ diye üsteler. Ahmed b. Hanbel de aynı cümlede kalır: ‘Buna ilave edecek başka bir şeyim yok.’\n\nYeniden sorgulananlardan yalnız Ahmed b. Hanbel ile Muhammed b. Nûh direndi. İkisi zincirli olarak Tarsus'a, halifeye gönderildi. Me'mûn o sırada öldü; ikisi geri çevrildi. Muhammed b. Nûh yolda öldü, Ahmed b. Hanbel hapsedildi. Tartışma 849'da yasaklandı.",
   kesinlik:"kesin",

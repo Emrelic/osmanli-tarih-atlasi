@@ -171,11 +171,6 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia; gün: Bol'shaya rossiyskaya entsiklopediya «Vtoroe opolchenie 1611-1612» ve «Moskva» (bigenc.ru): Kitay-gorod 22 Ekim (1 Kasım) 1612, Kremlin garnizonunun teslimi 27 Ekim (6 Kasım) 1612 (arama özeti okundu)",
   ic_not:"Önceki kayıt 1612-11-04 bugünkü 'Halk Birliği Günü' tatilidir (22 Ekim O.S. + 13 gün, 2005); 17. yy. farkı 10 gündür ve 4 Kasım hiçbir olaya denk gelmez. BRE iki maddede: Kitay-gorod 22(1.11), garnizon şartlı teslim kabul 26(5.11), fiilî teslim 27 Ekim (6 Kasım). 'Moskova'yı kurtardı' = kurtuluşun tamamlandığı gün, 6 Kasım seçildi (Kitay-gorod alımı 1 Kasım). Bağımsız ikinci akademik kaynak okunmadı; BRE iki maddesi aynı kaynak ailesi.",
   ic_not_takvim:"GREGORYEN 6 Kasım 1612 — kaynak günü 27 Ekim 1612 Jülyen" },
-{ kimlik:"m-012127","toprak":false,  t:"1613-03-03", ic_not_takvim:"GREGORYEN 3 Mart 1613 (CLAUDE.md Takvim, Emre 4 Kasım 2026) — kaynak günü 21 Şubat 1613 Jülyen; KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı)", b:"Romanov hanedanı tahta çıktı", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
-  etiket:["siyaset","kurulus","konu-siyasi","konu-hanedan"],
-  yer_id:"Moskova",
-  d:"Zemski Sobor, on altı yaşındaki Mihail Romanov'u çar seçti; böylece on beş yıllık Karışıklıklar Dönemi resmen kapandı ve 1917'ye kadar sürecek Romanov hanedanı başladı. Rus ulusal tarihyazımında devletin ve toplumsal düzenin yeniden kurulmasının, Smuta'nın kapanışının dönüm tarihidir.",
-  kaynak:"Riasanovsky & Steinberg, A History of Russia", ic_not_kaynak:"devletler.js:288'den taşındı, doğrulandı" },
 
 // === D) İLK ROMANOVLAR (1613-1682) ==========================================
 { kimlik:"m-012465","toprak":false,  t:"1645-07-23", b:"I. Aleksey (\"Sessiz\") tahta çıktı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
@@ -324,11 +319,6 @@ window.KRONOLOJI_RUSYA = [
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
 
 // === G) II. KATERİNA (1762-1796) =============================================
-{ kimlik:"m-013735","toprak":false,  t:"1762-07-09", b:"II. Katerina darbeyle tahta çıktı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
-  etiket:["siyaset","taht","darbe-askeri","konu-siyasi","konu-darbe","konu-hanedan"],
-  yer_id:"St. Petersburg",
-  d:"Alman asıllı çariçe Katerina, muhafız subaylarının (bir kısmı âşığı) desteğiyle eşi III. Petro'yu devirip tahta çıktı; Petro birkaç gün sonra şüpheli koşullarda öldürüldü. 34 yıllık saltanatı Rusya'nın toprak olarak en büyük genişlemesine ve \"Aydınlanmış Otokrasi\" söylemine sahne oldu.",
-  kaynak:"Riasanovsky & Steinberg, A History of Russia" },
 { kimlik:"m-013800","toprak":false,  t:"1768-10-06", b:"Osmanlı-Rus Savaşı başladı (1774'e dek)", tur:"savas", onem:3, dunya:3, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"],
   yer_id:"İstanbul",

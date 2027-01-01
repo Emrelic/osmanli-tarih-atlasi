@@ -31,11 +31,6 @@ window.KRONOLOJI_COK_500_1000 = [
     kaynak:"TDV: hulefa-yi-rasidin — 'Cemel Vak‘ası vuku buldu (36/656)'",
     taraflar:["hulefa-yi-rasidin"], etiket:["konu-askeri"] },
 
-  { kimlik:"m-002319","toprak":false,  onem:4, dunya:3, bolge_onem:4, puan_s:"v2", t:"0680-10-10", k:"catisma", tur:"askeri", b:"Kerbelâ: Hz. Hüseyin ve beraberindekiler katledildi",
-    gun:"10 Muharrem 61 / 10 Ekim 680", yer:"Kerbelâ", yer_id:"Kerbelâ", kisiler:"Hz. Hüseyin · Ubeydullah b. Ziyâd",
-    d:"Kûfe'ye gelmekte olan Hz. Hüseyin'in yolu Ubeydullah b. Ziyâd'ın kuvvetlerince kesildi; Kerbelâ'daki çarpışmada Hz. Hüseyin ve beraberindekilerin tamamına yakını öldürüldü.",
-    kaynak:"TDV: emeviler — '10 Muharrem 61 (10 Ekim 680) Cuma günü Kerbelâ’da'",
-    taraflar:["emevi"], etiket:["konu-askeri"] },
 
   { kimlik:"m-002792","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"0787-01-01", k:"hukumdar",tur:"hukumdar", b:"Rüstemî imamı Abdurrahman b. Rüstem öldü",
     gun:"171 H. / 787 (TDV yıl verir)", yer:"Tâhert", yer_id:"Tâhert (Tiaret)", kisiler:"Abdurrahman b. Rüstem · Abdülvehhâb",
@@ -50,11 +45,6 @@ window.KRONOLOJI_COK_500_1000 = [
     taraflar:["ziyadi","abbasi"], etiket:["konu-siyasi"] },
 
 
-  { kimlik:"m-003017","toprak":true,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"0843-01-01", k:"fetih",tur:"fetih", b:"Messina Ağlebîler'e teslim oldu",
-    gun:"843 (TDV yıl verir)", yer:"Messina", yer_id:"Messina", kisiler:"I. Muhammed",
-    d:"Emîr I. Muhammed devrinde Sicilya seferleri sürdü ve Messina müslümanlara teslim oldu.",
-    kaynak:"TDV: aglebiler — 'Emîr I. Muhammed devrinde (841-856) Messina da müslümanlara teslim oldu (843)'",
-    taraflar:["aglebi","bizans"], etiket:["toprak-kazanc","konu-askeri"] },
 
   { kimlik:"m-003125","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"0870-01-01", k:"idari",tur:"idari", b:"Ahmed b. Tolun Katâi'yi kurup idare merkezini oraya taşıdı",
     gun:"256 H. / 870 (TDV yıl verir)", yer:"Katâi (Fustat'ın kuzeydoğusu)", yer_id:"Kahire", kisiler:"Ahmed b. Tolun",

@@ -573,8 +573,8 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-memun",
   "baslik": "Halife Me'mûn kimdir?",
   "olay": [
-   "0813-09-24|Emîn öldürüldü; Bağdat kuşatması bitti, Me'mûn tek halife oldu",
-   "0833-08-09|Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu"
+   "0813-09-24|Bağdat kuşatması sonunda Emîn öldürüldü (24 Muharrem 198 gecesi); Me'mûn halifeliğe geçti.",
+   "0833-08-09|Me'mûn Bizans seferinde Bedendûn yakınında öldü (18 Receb 218); kardeşi Mu'tasım halife oldu."
   ],
   "kisa": "Beytü'l-Hikme'yi ve çeviri hareketini zirveye taşıyan Abbâsî halifesi.",
   "metin": "Me'mûn, 813'ten 833'e kadar hüküm süren Abbâsî halifesidir. Dönemi İslam kültür tarihinin en parlak çağlarından sayılır. Babası Hârûnürreşîd zamanında saray yanında kütüphane olarak kurulan Beytü'l-Hikme asıl işlevini onun döneminde kazandı: Yunan, Süryanî, Fars ve Hint mirasından eserler toplandı, felsefe, mantık, matematik, astronomi ve tıp alanında sistemli çeviriler yapıldı; kurumda pek çok bilim adamı çalıştı. Halife huzurunda farklı dinlerden âlimlerle tartışmalar düzenlenirdi. Me'mûn akılcılığı öne çıkaran Mu'tezile'ye yakın durdu.",
@@ -588,8 +588,8 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-memun",
   "baslik": "Halife Me'mûn nasıl hatırlandı?",
   "olay": [
-   "0813-09-24|Emîn öldürüldü; Bağdat kuşatması bitti, Me'mûn tek halife oldu",
-   "0833-08-09|Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu"
+   "0813-09-24|Bağdat kuşatması sonunda Emîn öldürüldü (24 Muharrem 198 gecesi); Me'mûn halifeliğe geçti.",
+   "0833-08-09|Me'mûn Bizans seferinde Bedendûn yakınında öldü (18 Receb 218); kardeşi Mu'tasım halife oldu."
   ],
   "kisa": "Âlim ve filozof halife; çeviri hareketi için anlatılan Aristo rüyası.",
   "metin": "Tarihçiler Me'mûn'u âlim, filozof, zeki, ilme değer veren, azimli ve hür fikirli bir halife olarak niteler. Çeviri hareketini açıklamak için kaynaklarda uzun bir hikâye de anlatılır: halife Aristo'yu rüyasında görmüş ve bunun üzerine eserlerini getirtmiştir. Modern tarihçi Ahmed Emin bu hikâyenin kendi içinde çelişkili ve uydurma olduğunu, Me'mûn'un Aristo'yu zaten iyi bildiğini söyler. Gazi Erdem de hareketi tek bir halifenin felsefe merakına bağlamanın doğru olmayacağını, Mu'tezile âlimleri, idareciler ve zenginlerden oluşan geniş bir çevrenin payı bulunduğunu vurgular.",
@@ -633,7 +633,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-mutasim",
   "baslik": "Halife Mu'tasım kimdir?",
   "olay": [
-   "0833-08-09|Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu",
+   "0833-08-09|Me'mûn Bizans seferinde Bedendûn yakınında öldü (18 Receb 218); kardeşi Mu'tasım halife oldu.",
    "0836-01-01|Mu'tasım Sâmerrâ'yı kurdu ve hilâfet merkezini oraya taşıdı.",
    "0842-01-05|Mu'tasım öldü; oğlu Vâsik halife oldu"
   ],
@@ -649,7 +649,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-mutasim",
   "baslik": "Mu'tasım'ın Türk ordusu nasıl anlatıldı?",
   "olay": [
-   "0833-08-09|Me'mûn Bedendûn'da öldü; kardeşi Mu'tasım Türk kumandanların desteğiyle halife oldu",
+   "0833-08-09|Me'mûn Bizans seferinde Bedendûn yakınında öldü (18 Receb 218); kardeşi Mu'tasım halife oldu.",
    "0836-01-01|Mu'tasım Sâmerrâ'yı kurdu ve hilâfet merkezini oraya taşıdı.",
    "0842-01-05|Mu'tasım öldü; oğlu Vâsik halife oldu"
   ],
@@ -1834,7 +1834,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Emîn kimdir?",
   "olay": [
    "0809-03-24|Hârûnürreşîd Tûs'ta öldü; oğlu Emîn halife oldu",
-   "0813-09-24|Emîn öldürüldü; Bağdat kuşatması bitti, Me'mûn tek halife oldu"
+   "0813-09-24|Bağdat kuşatması sonunda Emîn öldürüldü (24 Muharrem 198 gecesi); Me'mûn halifeliğe geçti."
   ],
   "kisa": "Kardeşi Me'mûn ile giriştiği iktidar mücadelesini kaybeden Abbâsî halifesi.",
   "metin": "Muhammed el-Emîn, Hârûnürreşîd'in Zübeyde'den olan oğludur. Babası 175/791-792'de, henüz beş yaşındayken onu veliaht yaptı; sonradan Me'mûn ve Kâsım da veliahtlar arasına katıldı, Me'mûn'a Horasan'da özerk bir konum verildi. Hârûn'un Mekke'de resmîleştirdiği bu düzen, onun ölümünden sonra Emîn tarafından adım adım çiğnendi ve kardeşler arasında mücadele başladı. Me'mûn'un komutanı Tâhir b. Hüseyin'in zaferlerinin ardından Bağdat kuşatıldı. On beş ay süren kuşatmanın sonunda Emîn, Herseme b. A'yen'den emân istedi; ancak Tâhir onu yakalatıp 198/813'te öldürttü.",
@@ -1849,7 +1849,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Emîn nasıl hatırlandı?",
   "olay": [
    "0809-03-24|Hârûnürreşîd Tûs'ta öldü; oğlu Emîn halife oldu",
-   "0813-09-24|Emîn öldürüldü; Bağdat kuşatması bitti, Me'mûn tek halife oldu"
+   "0813-09-24|Bağdat kuşatması sonunda Emîn öldürüldü (24 Muharrem 198 gecesi); Me'mûn halifeliğe geçti."
   ],
   "kisa": "Modern bir değerlendirmede liyakatsizliği öne çıkar.",
   "metin": "Hasan Hüseyin Güneş'e göre Hârûnürreşîd, Emîn'in liyakatine inanmadığı hâlde hanedanın baskısından çekinerek onu birinci veliaht yaptı; Emîn'in annesi Abbâsî soyundandı. Güneş, Hârûn'un Me'mûn'a Horasan'ı bırakarak bilerek ya da bilmeyerek ona hilâfet yolunu açtığını düşünür. Yazara göre Me'mûn'un zaferinde İranlı unsurun Emîn'i destekleyen Arap unsura üstünlüğü ile Fazl b. Sehl ve Tâhir b. Hüseyin gibi adların başarısı rol oynadı. Emîn'i mücadeleye kışkırtan Fazl b. Rebî ise kuşatmadan önce onu yalnız bırakıp kaçtı.",

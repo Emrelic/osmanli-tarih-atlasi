@@ -125,11 +125,7 @@ window.KRONOLOJI_CIN = [
   d:"Yerel yönetici Wang Zhen'in kaleme aldığı Nong Shu, tarım aletlerini ve tahta hareketli harfle basım denemesini kayda geçiren kapsamlı bir el kitabıdır. Matbaa teknolojisinin Song sonrası gelişiminin önemli bir tanığıdır.",
   kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-008477","toprak":false,  taraflar:["yuan-hanedani"], t:"1351-05-01", b:"Kızıl Sarıklılar isyanı başladı", tur:"isyan",
-  onem:5, dunya:2, kapsam:"ic", etiket:["isyan","din","konu-isyan","konu-din"],
-  yer_id:"",
-  d:"Sarı Nehir taşkınları, ağır angarya ve enflasyonun (kâğıt para çöküşü) biriktirdiği hoşnutsuzluk, Beyaz Lotus tarikatının mesihçi söylemiyle birleşip Kızıl Sarıklılar isyanını doğurdu. Zhu Yuanzhang bu isyancı hareketlerden biri içinde yükselecekti.",
-  kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[32.897,115.814] },
+{ kimlik:"m-008477", toprak:false, taraflar:["yuan-hanedani"], t:"1351-05-01", b:"Kızıl Sarıklılar isyanı başladı", tur:"isyan", onem:5, dunya:2, kapsam:"ic", etiket:["isyan", "din", "konu-isyan", "konu-din"], yer_id:"", d:"Sarı Nehir taşkınları, ağır angarya ve enflasyonun (kâğıt para çöküşü) biriktirdiği hoşnutsuzluk, Beyaz Lotus tarikatının mesihçi söylemiyle birleşip Kızıl Sarıklılar isyanını doğurdu. Zhu Yuanzhang bu isyancı hareketlerden biri içinde yükselecekti.", kaynak:"The Cambridge History of China, cilt 6 (Cambridge UP) — TDV bu taneciği kapsamıyor", yer_kon:[32.897, 115.814], odak_yer:["Pekin"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Kızıl Sarıklı isyanı başladı» (m-023966, devletler.js, 1351-01-01)" },
 
 { taraflar: ["yuan-hanedani"], kimlik:"m-008467","toprak":false,  t:"1351-01-01", b:"Sarı Nehir'in Jia Lu'ya yönlendirilmesi", tur:"idari",
   onem:2, dunya:1, kapsam:"ic", etiket:["idari","muhendislik","konu-idari","konu-bilim","afet","afet-sel"],

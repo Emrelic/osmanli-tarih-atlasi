@@ -320,7 +320,6 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-025199", t:"1547-01-16", tur:"kurulus", b:"IV. İvan (Korkunç) \"Çar\" unvanını aldı", kaynak:"Hrvatska enciklopedija, 'Rusija' (Leksikografski zavod Miroslav Krleža), https://www.enciklopedija.hr/clanak/rusija (19.12.2026 okundu). Kaynağın verdiği: 1547 · 30.12.2026 gün teyidi: Grande Encyclopédie Larousse (1971-76), «Russie (suite)», https://www.larousse.fr/archives/grande-encyclopedie/page/12108 ve Pravoslavnaya Entsiklopediya, «Rossiya», https://www.pravenc.ru/text/2661836.html — 16 Ocak 1547" },
     { kimlik:"m-025309", odak_yer:["Astrahan"], t:"1569-01-01", tur:"savas", b:"Osmanlı ile ilk çatışma — Astrahan seferi", ic_not:"Düzeltme 9 Aralık 2026: 1568-01-01→1569-01-01 (yalnız yıl teyitli; gün yok); dayanak: islamansiklopedisi.org.tr/rusya ('Ejderhan seferi' 1569), islamansiklopedisi.org.tr/astarhan-hanligi, dergipark.org.tr/tr/download/article-file/555413 (10 Temmuz 1569 hareket günü, ilk çatışma günü değil); LAB denetimi: DOĞRU" },
-    { kimlik:"m-025508", t:"1613-03-03", tur:"hukumdar", b:"Romanov hanedanı tahta çıktı", kaynak:"Hrvatska enciklopedija, 'Rusija' (Leksikografski zavod Miroslav Krleža), https://www.enciklopedija.hr/clanak/rusija (19.12.2026 okundu). Kaynağın verdiği: 1613 (yalnız yıl; atlas günü 21 Şubat Jülyen yazımı, Gregoryen 3 Mart) · gün: Ю. Иванов, «Земский собор 1613 года: как избирали Михаила Романова», Журнал о выборах 2013/1, https://www.booksite.ru/election/data/ivanov.pdf — «Он был избран на царство 21 февраля» (Jülyen; Gregoryen 3 Mart 1613); Treccani, Enciclopedia Italiana «Romanov»: Şubat 1613 (OKUNDU 30.12.2026 kaynak-temizlik)" },
     { kimlik:"m-025983", t:"1700-01-01", tur:"savas", b:"Büyük Kuzey Savaşı başladı — Rusya 1721'de İsveç'i yenip Baltık'a açılacak", kaynak:"Hrvatska enciklopedija, 'Sjeverni rat' (Leksikografski zavod Miroslav Krleža), https://www.enciklopedija.hr/clanak/sjeverni-rat · Hrvatska enciklopedija, 'Rusija' (Leksikografski zavod Miroslav Krleža), https://www.enciklopedija.hr/clanak/rusija (19.12.2026 okundu). Kaynağın verdiği: 1700-1721 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Sjeverni rat» (1700-21; Ağustos 1700 Holstein harekâtı, ilk gün yok) arandı, gün bulunamadı" },
     { kimlik:"m-026030", odak_yer:["Yaş","Azak"], t:"1711-07-21", tur:"toprak-kayip", b:"Rusya Prut'ta Osmanlı'ya yenildi; Azak'ın geri verilmesi kabul edildi", kaynak:"Serhat Kuzucu, Rusya Ahidname Defterine Göre XVIII. Yüzyılda Osmanlı-Rus Ticari İlişkilerinin Seyri, Tarih Araştırmaları Dergisi 35/59 (2016), s.63-83, https://dergipark.org.tr/en/download/article-file/781098 (19.12.2026 okundu). Kaynağın verdiği: 21 Temmuz 1711 (Prut Antlaşması)" },
     { kimlik:"m-026087", t:"1721-11-02", tur:"kurulus", b:"Rusya İmparatorluğu ilan edildi", kaynak:"bulunamadı (19.12.2026: Hrvatska enciklopedija, açık erişim dergiler ve antlaşma metinlerinde arandı)" },
@@ -1221,7 +1220,6 @@ window.DEVLETLER = [
   tabi:[{f:"1501-07-01", t:"1538-10-01", ust:"safevi"}],  // TDV sirvanşahlar: 1500'de Şah İsmâil Ferruh Yesâr'ı yendi, Bakü/Şemâhî alındı; hanedan Safevîler'e vergi ödeyen, iç işlerinde serbest yerel hanedan olarak 1538'e dek sürdü. f = Safevî künyesinin f'i (üst devlet yokken tâbilik yazılmaz) · post-it #74
   kronoloji:[
     { kimlik:"m-020863", odak_yer:["Şamahı"], t:"0799-02-12", tur:"kurulus", b:"Yezîd b. Mezyed Azerbaycan, Şirvan ve Bâbülebvâb valiliğine tayin edildi; Mezyedî Şirvanşahlar hânedanının temelleri atıldı (183/799)", kaynak:"TDV: sirvansahlar" },
-    { kimlik:"m-021021", odak_yer:["Şamahı"], t:"0861-03-17", kesinlik:"yil", tur:"siyaset", b:"Heysem b. Hâlid Şirvanşah unvanıyla bağımsızlığını ilân etti", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (247/861; hicrî kesişim ilk günü, yalnız yılı doğrulandı)", kaynak:"TDV: sirvansahlar" },
     { kimlik:"m-021823", odak_yer:["Şamahı"], t:"1027-01-01", tur:"hukumdar", b:"Kesrânî hanedanı Yezîdîlerin yerine geçti" },
     { kimlik:"m-024134", odak_yer:["Şamahı"], t:"1382-01-01", tur:"antlasma", b:"I. İbrâhim, Timur'a bağlılığını bildirerek bağımsızlığını korudu" },
     { kimlik:"m-024239", odak_yer:["Şamahı"], t:"1395-01-01", tur:"ittifak", b:"Timur'un Toktamış'a karşı Altın Orda seferine destek verdi" },
@@ -5238,7 +5236,6 @@ window.DEVLETLER = [
     { kimlik:"m-023323", odak_yer:["Pekin"], t:"1260-05-05", tur:"kurulus", b:"Kubilay Şangdu'da kurultayda han seçildi; Çin merkezli hanlık başladı", kaynak:"Britannica 'Kublai Khan'" },
     { kimlik:"m-023392", odak_yer:["Pekin"], t:"1271-12-18", tur:"siyaset", b:"Kubilay Han, Çince \"Yuan\" hanedan adını ilan etti", kaynak:"Yuan shi (Song Lian vd.) j.7 «Shizu 4» (zh.wikisource.org/wiki/元史/卷007; açıldı, okundu): 至元八年十一月(朔 辛酉) «乙亥…建國號曰大元» → ganzhi 乙亥 = Jülyen 1271-12-18 (JDN hesabı; sınama 乙卯=0220-11-25); 1582 öncesi gün Jülyen kalır. Eski değer 1271-01-01 yıl düzeyiydi; ikincil kaynaklarda 5 Kasım varyantı görüldü (sayılmadı, Yuan shi ganzhi'siyle tutmuyor). İkinci bağımsız akademik kaynak (Rossabi, Khubilai Khan 1988; CHC c.6) OKUNMADI." },
     { kimlik:"m-023439", odak_yer:["Pekin"], t:"1279-03-19", tur:"toprak-kazanc", b:"Güney Song'u tamamen ilhak ederek Çin'i birleştirdi" },
-    { kimlik:"m-023966", odak_yer:["Pekin"], t:"1351-01-01", tur:"isyan", b:"Kızıl Sarıklı isyanı başladı" },
     { kimlik:"m-024055", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Ming shi j.2 «Taizu 2» (zh.wikisource.org/wiki/明史/卷2; açıldı, okundu): 洪武元年 8. ay «庚午，徐達入元都» → 庚午 = Jülyen 1368-09-14 (JDN hesabı). METİN DÜZELTMESİ: eski metin 'Ming'i ilan etti' diyordu; Ming 洪武元年正月乙亥 = 1368-01-23'te ilan edilmişti (aynı juan; ming-hanedani künye f=1368-01-23 ile uyumlu). Çeviri hash'i bu maddede bayatlar (KASA).", odak_yer:["Pekin"], t:"1368-09-14", tur:"son", b:"Zhu Yuanzhang'ın orduları Pekin'i (Dadu) aldı; Moğollar kuzeye çekildi (Kuzey Yuan)", kaynak:"Ming shi j.2 «Taizu 2» (zh.wikisource.org/wiki/明史/卷2; açıldı, okundu): 洪武元年 8. ay «庚午，徐達入元都» → 庚午 = Jülyen 1368-09-14 (JDN hesabı). METİN DÜZELTMESİ: eski metin 'Ming'i ilan etti' diyordu; Ming 洪武元年正月乙亥 = 1368-01-23'te ilan edilmişti (aynı juan). Çeviri hash'i bu maddede bayatlar." }
   ]
 },
@@ -6422,7 +6419,6 @@ window.DEVLETLER = [
   kaynak:"bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart akademik kaynak",
   kronoloji:[
     { kimlik:"m-022434", odak_yer:["Siena"], t:"1125-01-01", tur:"kurulus", b:"Siena özerk bir komün (cumhuriyet) olarak örgütlendi", kaynak:"Encyclopaedia Britannica 11. baskı (1911), «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 1125 (konsüllük yönetimin yazılı kanıtı) [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Siena» (gün bulunamadı) arandı, gün bulunamadı" },
-    { kimlik:"m-023329", odak_yer:["Floransa"], t:"1260-09-04", tur:"savas", b:"Montaperti Savaşı'nda Floransa'yı ağır yenilgiye uğrattı", kaynak:"Encyclopaedia Britannica 11. baskı (1911), «Siena», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Siena (19.12.2026 okundu). Kaynağın verdiği: 4 Eylül 1260" },
     { kimlik:"m-025239", odak_yer:["Siena"], t:"1554-08-02", tur:"savas", b:"Marciano (Scannagallo) Savaşı: Strozzi komutasındaki Siena-Fransız sahra ordusu yok edilir.", kaynak:"History of War, 'Battle of Marciano, 2 August 1554', https://www.historyofwar.org/articles/battles_marciano.html" }
   ], ic_not:"ITALYA-0101: t 1555-04-17 → 1559-07-01: cumhuriyet Montalcino’da sürdü (EI Montalcino)"
 },
@@ -7407,7 +7403,6 @@ window.DEVLETLER = [
     { kimlik:"m-030908", odak_yer:["Kâbil"], t:"1973-07-17", tur:"siyaset", b:"Kral Zahir Şah yurt dışındayken kuzeni Davud Han darbeyle monarşiyi kaldırıp cumhuriyet ilan etti.", kaynak:"https://en.wikipedia.org/wiki/Republic_of_Afghanistan_(1973%E2%80%931978) (yıl kaynaklı; 17 Temmuz genel bilgi)" },
     { kimlik:"m-031092", odak_yer:["Kâbil"], t:"1978-04-27", tur:"siyaset", b:"Saur Devrimi: komünist subaylar Davud'u öldürüp iktidarı HDKP'ye (Taraki) verdi.", kaynak:"https://adst.org/2017/06/afghan-revolution-1978-invitation-invasion/ (çatışmalar 27-28 Nisan 1978)" },
     { kimlik:"m-031181", odak_yer:["Kâbil"], t:"1979-12-27", tur:"isgal", b:"Sovyet birlikleri Kâbil'de Tac Bey Sarayı'nı basıp Hafizullah Emin'i öldürdü; Babrak Karmal iktidara getirildi (Sovyet işgali Aralık 1979'da başladı).", kaynak:"https://media.defense.gov/2021/Jun/29/2002751985/-1/-1/0/THE_SOVIET_UNIONS_INVASION.PDF ; gün: kaynaklar 24 ve 27 Aralık verir" },
-    { kimlik:"m-031429", odak_yer:["Kâbil"], t:"1989-02-15", tur:"savas", b:"Son Sovyet birlikleri Afganistan'dan çekildi.", kaynak:"https://human.libretexts.org/Bookshelves/History/World_History/Modern_World_History%3A_New_Perspectives_(OERI)/11%3A_Cold_War_and_the_Politics_of_Race-_1950-2000/11.04%3A_Afghan-Soviet_War-_1979-89 (yıl; gün genel bilgi)" },
     { kimlik:"m-031876", odak_yer:["Kâbil"], t:"1996-09-27", tur:"siyaset", b:"Taliban Kâbil'i ele geçirdi, Rabbani hükûmeti şehri terk etti, Necibullah öldürüldü.", kaynak:"https://thenation.com/?p=188381" }
   ]
 }
@@ -11009,7 +11004,6 @@ window.DEVLETLER = [
   ozet:"Türkistan'da kurulan ilk müslüman Türk hânedanı; 999'da Sâmânî başşehri Buhara'yı alarak Mâverâünnehir'e hâkim oldu. Ali ve Hasan kolları arasındaki çekişmeler 1041'de devletin Doğu ve Batı Karahanlılar olarak ikiye ayrılmasıyla sonuçlandı.",
   kaynak:"TDV: karahanlilar (KARAHANLILAR)",
   kronoloji:[
-    { kimlik:"m-020967", odak_yer:["Balasagun"], t:"0840-01-01", tur:"kurulus", b:"Uygur Devleti'nin yıkılışından sonra Kâşgar-Balasagun yöresinde Karahanlı hânedanı ortaya çıktı", kaynak:"karahanlilar" },
     { kimlik:"m-021638", odak_yer:["Semerkant","Buhara"], t:"0992-01-01", tur:"toprak-kazanc", b:"Hârun Buğra Han 992 başlarında Semerkant'ı ve ardından Buhara'yı ele geçirdi; Karahanlılar Mâverâünnehir'e ilk kez girdi.", kaynak:"TDV İslâm Ansiklopedisi, Karahanlılar maddesi (Abdülkerim Özaydın), https://islamansiklopedisi.org.tr/karahanlilar ; Hârun Buğra Han maddesi, https://islamansiklopedisi.org.tr/harun-bugra-han" },
     { kimlik:"m-021654", odak_yer:["Gazne"], t:"0996-01-01", tur:"antlasma", b:"Gazne valisi Sebük Tegin'in aracılığıyla yapılan anlaşmayla Seyhun (Sirderya) ötesi topraklar Karahanlılar'da bırakıldı.", kaynak:"TDV İslâm Ansiklopedisi, Karahanlılar maddesi, https://islamansiklopedisi.org.tr/karahanlilar (386/996)" },
     { kimlik:"m-021707", odak_yer:["Balasagun"], t:"1005-01-01", tur:"siyaset", b:"Son Sâmânî mirasçısı İsmâil b. Nûh öldürüldü; Sâmânî varisliği ortadan kalktı.", kaynak:"TDV İslâm Ansiklopedisi, Karahanlılar maddesi, https://islamansiklopedisi.org.tr/karahanlilar (395/1005)" },
@@ -11468,7 +11462,6 @@ window.DEVLETLER = [
   ozet:"840'ta Ötüken Uygur Kağanlığı yıkılınca Turfan-Beşbalık bölgesine göçen Uygurların kurduğu, ticaret yolu üzerinde Budist-Maniheist kültür merkezi devlet. XII. yüzyılda Karahıtaylara bağlandı, 1209'da Barçuk İdikut Cengiz Han'a itaat etti.",
   kaynak:"TDV: uygurlar (UYGURLAR) · turfan (TURFAN)",
   kronoloji:[
-    { kimlik:"m-021217", odak_yer:["Turfan"], t:"0911-01-01", tur:"kurulus", b:"Turfan Uygur Devleti bağımsız hâle geldi", kaynak:"uygurlar" },
     { kimlik:"m-021497", odak_yer:["Turfan"], t:"0962-01-01", tur:"siyaset", b:"Turfan (Kao-ch'ang) Uygurları 42 kişilik ilk ticaret heyetini Çin'e gönderdi.", kaynak:"TDV İslâm Ansiklopedisi, Uygurlar maddesi, https://islamansiklopedisi.org.tr/uygurlar" },
     { kimlik:"m-021601", odak_yer:["Turfan"], t:"0981-01-01", tur:"siyaset", b:"Çinli elçi Wang Yente Uygurlar arasında dolaşmaya başladı (981-984); raporu Turfan Uygur kültürünün ana kaynağıdır.", kaynak:"TDV İslâm Ansiklopedisi, Uygurlar maddesi, https://islamansiklopedisi.org.tr/uygurlar" },
   ]
@@ -11528,7 +11521,6 @@ window.DEVLETLER = [
     { kimlik:"m-022080", odak_yer:["Pasinler","Erzurum","Bayburt","Kars"], t:"1071-01-01", tur:"kurulus", b:"Emîr Saltuk'a Kars, Pasinler, Oltu, Erzurum, Tortum, Tercan, İspir, Bayburt ve yöresi veraset yoluyla iktâ edildi (464/1071)", kaynak:"TDV: saltuklular" },
     { kimlik:"m-022326", odak_yer:["Erzurum"], t:"1103-01-01", tur:"siyaset", b:"Hoy'daki Berkyaruk-Muhammed Tapar savaşında Emîr Ali, yenilen Tapar'a katıldı (496/1103).", kaynak:"TDV İslâm Ansiklopedisi, 'Saltuklular' https://islamansiklopedisi.org.tr/saltuklular" },
     { kimlik:"m-022417", odak_yer:["Tiflis"], t:"1121-03-22", tur:"savas", b:"Emîr Ali, Togan Arslan'la Tiflis'e yürüdü; Gürcü Kralı David onları yenip Tiflis'i aldı (515/1121; hicrî yılın ilk günü, Jülyen).", kaynak:"TDV İslâm Ansiklopedisi, 'Saltuklular' https://islamansiklopedisi.org.tr/saltuklular (hicrî 515 ∩ milâdî 1121, kesişimin ilk günü)" },
-    { kimlik:"m-022428", odak_yer:["Erzurum"], t:"1123-01-01", tur:"toprak-kayip", b:"Emîr Ali'nin satın aldığı Ani'yi şehrin hıristiyan halkı Gürcü Kralı David'e teslim etti (517/1123)", kaynak:"TDV: saltuklular" },
     { kimlik:"m-022479", odak_yer:["Erzurum"], t:"1131-01-01", tur:"savas", b:"Ziyâeddin Gazi Gürcü Kralı İvani'yi yendi.", kaynak:"TDV İslâm Ansiklopedisi, 'Saltuklular' https://islamansiklopedisi.org.tr/saltuklular (yalnız yıl)" },
     { kimlik:"m-022485", odak_yer:["Erzurum"], t:"1132-01-01", tur:"hukumdar", b:"Ziyâeddin Gazi'nin ölümüyle yeğeni II. İzzeddin Saltuk beyliğin başına geçti (526/1132).", kaynak:"TDV İslâm Ansiklopedisi, 'Saltuklular' https://islamansiklopedisi.org.tr/saltuklular (hicrî 526 ∩ 1132)" },
     { kimlik:"m-022629", odak_yer:["Erzurum"], t:"1153-03-29", tur:"savas", b:"Ani Emîri Fahreddin Şeddâd Gürcülerle anlaşıp Ani'de baskın yaptı, Saltuk esir düştü; 100.000 dinar fidyeyle kurtuldu (548/1153-54; hicrî yılın ilk günü).", kaynak:"TDV İslâm Ansiklopedisi, 'Saltuklular' https://islamansiklopedisi.org.tr/saltuklular (hicrî 548 başı; kaynak 1153-54 der)" },
@@ -11844,7 +11836,6 @@ window.DEVLETLER = [
     { kimlik:"m-022613", odak_yer:["Delhi"], t:"1151-01-01", tur:"toprak-kazanc", b:"IV. Vigraharaca Delhi'yi Tomaralardan aldı (c. 1151; Shail Mayaram'ın anlatımı, tarih yaklaşık).", kaynak:"en.wikipedia.org/wiki/Chahamanas_of_Shakambhari (kaynakca: R.B. Singh, History of the Chahamanas, 1964; D. Sharma, Early Chauhan Dynasties, 1959; C. Talbot, The Last Hindu Emperor, 2015)" },
     { kimlik:"m-022707", odak_yer:["Delhi"], t:"1164-01-01", tur:"siyaset", b:"IV. Vigraharaca'nın Delhi-Şivalik sütun yazıtı Himalaya ile Vindhya arası fetih iddiasını kaydeder (1164); başkent Ajayameru.", kaynak:"en.wikipedia.org/wiki/Chahamanas_of_Shakambhari (kaynakca: R.B. Singh, History of the Chahamanas, 1964; D. Sharma, Early Chauhan Dynasties, 1959; C. Talbot, The Last Hindu Emperor, 2015)" },
     { kimlik:"m-022811", odak_yer:["Ecmîr"], t:"1182-01-01", tur:"savas", b:"III. Pritvirac Çandela Paramardi'yi yenip Mahoba'yı yağmaladı (1182-83); Çandela-Gâhadavâla yakınlaşması doğdu.", kaynak:"Britannica 'Prithviraja III' (britannica.com/print/article/480820, arama alıntısı); en.wikipedia.org/wiki/Chahamanas_of_Shakambhari (kaynakca: R.B. Singh, History of the Chahamanas, 1964; D. Sharma, Early Chauhan Dynasties, 1959; C. Talbot, The Last Hindu Emperor, 2015)" },
-    { kimlik:"m-022880", odak_yer:["Ecmîr"], t:"1191-01-01", tur:"savas", b:"I. Taraori Savaşı: III. Pritvirac, Gurlu Muizzüddin Muhammed'i yendi (1191).", kaynak:"Britannica 'Battles of Taraori' (britannica.com/print/article/583366, arama alıntısı); en.wikipedia.org/wiki/Chahamanas_of_Shakambhari (kaynakca: R.B. Singh, History of the Chahamanas, 1964; D. Sharma, Early Chauhan Dynasties, 1959; C. Talbot, The Last Hindu Emperor, 2015)" },
     { kimlik:"m-022889", odak_yer:["Ecmîr"], t:"1192-01-01", tur:"son", b:"III. Pritvirac İkinci Taraori Savaşı'nda Gurlu Muizzüddin Muhammed'e yenilip öldürüldü; Çavhan gücü kırıldı", kaynak:"Britannica «Battles of Taraori»" },
     { kimlik:"m-022890", odak_yer:["Ecmîr"], t:"1192-01-01", tur:"vassal", b:"Pritvirac'ın ölümünün ardından oğlu IV. Govindaraca Gurlu vasalı olarak tahta oturtuldu (1192).", kaynak:"Britannica 'Battles of Taraori'; en.wikipedia.org/wiki/Chahamanas_of_Shakambhari (kaynakca: R.B. Singh, History of the Chahamanas, 1964; D. Sharma, Early Chauhan Dynasties, 1959; C. Talbot, The Last Hindu Emperor, 2015)" }
   ]
@@ -12104,10 +12095,7 @@ window.DEVLETLER = [
     { kimlik:"m-020788", odak_yer:["Kûfe"], t:"0754-01-01", tur:"hukumdar", b:"Mansûr halife oldu (754-775); hilâfetin esas kurucusu sayılan dönem başladı.", kaynak:"TDV İslâm Ansiklopedisi, Mansûr maddesi, https://islamansiklopedisi.org.tr/mansur-ebu-cafer" },
     { kimlik:"m-020838", odak_yer:["Kûfe"], t:"0786-01-01", tur:"hukumdar", b:"Hârûnürreşîd halife oldu (170/786); Abbâsî gücünün zirvesi sayılan dönem başladı.", kaynak:"TDV İslâm Ansiklopedisi, Abbâsîler maddesi, https://islamansiklopedisi.org.tr/abbasiler" },
     { kimlik:"m-020878", odak_yer:["Kûfe"], t:"0803-01-01", tur:"siyaset", b:"Hârûnürreşîd Bermekî ailesini idareden uzaklaştırdı.", kaynak:"TDV İslâm Ansiklopedisi, Abbâsîler maddesi, https://islamansiklopedisi.org.tr/abbasiler" },
-    { kimlik:"m-020899", odak_yer:["Bağdat"], t:"0813-09-24", tur:"ic-savas", b:"Bağdat kuşatması sonunda Emîn öldürüldü (24 Muharrem 198 gecesi); Me'mûn halifeliğe geçti.", kaynak:"TDV İslâm Ansiklopedisi, Me'mûn maddesi, https://islamansiklopedisi.org.tr/memun" },
-    { kimlik:"m-020955", odak_yer:["Kûfe"], t:"0833-08-09", tur:"hukumdar", b:"Me'mûn Bizans seferinde Bedendûn yakınında öldü (18 Receb 218); kardeşi Mu'tasım halife oldu.", kaynak:"TDV İslâm Ansiklopedisi, Me'mûn maddesi, https://islamansiklopedisi.org.tr/memun" },
     { kimlik:"m-020960", odak_yer:["Sâmerrâ"], t:"0836-01-01", tur:"baskent", b:"Mu'tasım Sâmerrâ'yı kurdu ve hilâfet merkezini oraya taşıdı.", kaynak:"TDV İslâm Ansiklopedisi, Abbâsîler maddesi, https://islamansiklopedisi.org.tr/abbasiler" },
-    { kimlik:"m-021119", odak_yer:["Sâmerrâ","Bağdat"], t:"0892-01-01", tur:"baskent", b:"Hilâfet merkezi Sâmerrâ'dan yeniden Bağdat'a döndü.", kaynak:"TDV İslâm Ansiklopedisi, Abbâsîler maddesi, https://islamansiklopedisi.org.tr/abbasiler" },
     { kimlik:"m-022800", odak_yer:["Kûfe"], t:"1180-01-01", tur:"hukumdar", b:"Nâsır-Lidînillâh halife oldu (575/1180); dönemi boyunca halifenin dünyevî gücü yeniden güçlendi.", kaynak:"TDV İslâm Ansiklopedisi, Abbâsîler maddesi, https://islamansiklopedisi.org.tr/abbasiler" },
   ]
 },
@@ -13048,7 +13036,6 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-021093", odak_yer:["Kiev"], t:"0882-01-01", tur:"kurulus", b:"Oleg Askold ve Dir'i öldürüp Kiev'i aldı; Rurik hanedanı Kiev'de", kaynak:"Hrvatska enciklopedija, 'Veliki Novgorod' (Leksikografski zavod Miroslav Krleža), https://www.enciklopedija.hr/clanak/novgorod · Encyclopedia of Ukraine, 'Kyivan Rus'' (1988), https://www.encyclopediaofukraine.com/pages%5CK%5CY%5CKyivanRushDA.htm (19.12.2026 okundu). Kaynağın verdiği: 882 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Oleg» (gün bulunamadı) arandı, gün bulunamadı" },
     { kimlik:"m-021194", odak_yer:["Kiev"], t:"0907-01-01", tur:"savas", b:"Oleg'in Konstantinopolis seferi; Rus kuvvetleri Bizans başkentine ulaştı (Birincil Vakayinâme 907).", kaynak:"https://www.britannica.com/place/Kievan-Rus" },
-    { kimlik:"m-021219", odak_yer:["Kiev"], t:"0911-01-01", tur:"antlasma", b:"Oleg ile Bizans arasında ticaret ve barış antlaşması yapıldı.", kaynak:"https://www.britannica.com/place/Kievan-Rus" },
     { kimlik:"m-021409", odak_yer:["Kiev"], t:"0945-01-01", tur:"hukumdar", b:"Knez Igor, Drevlyanlardan fazla haraç toplarken öldürüldü; dul eşi Olga oğlu Svyatoslav adına naip oldu.", kaynak:"https://oca.org/orthodoxy/the-orthodox-faith/church-history/tenth-century/saint-vladimir-of-kiev" },
     { kimlik:"m-021478", odak_yer:["Kiev"], t:"0957-01-01", tur:"siyaset", b:"Olga Konstantinopolis'te vaftiz oldu; Rus hanedanından ilk Hristiyan hükümdarlardan biri sayılır.", kaynak:"https://roca.org/?p=2341" },
     { kimlik:"m-021562", odak_yer:["Kiev"], t:"0972-01-01", tur:"hukumdar", b:"Svyatoslav dönüşte Peçeneklerce öldürüldü; oğulları arasında taht kavgası başladı.", kaynak:"https://roca.org/?p=2341" },
@@ -13099,7 +13086,6 @@ window.DEVLETLER = [
   ozet:"Asparuh'un 681'de Bizans'a kabul ettirdiği Tuna Bulgar devleti; 971'de doğu toprakları Bizans'a geçince batıda Samuil'in devleti olarak sürdü. 1014 yenilgisinin ardından 1018'de II. Basileios'un Ohri'ye girmesiyle Bizans'a ilhak edildi.",
   kaynak:"TDV — 'BULGARİSTAN' — https://islamansiklopedisi.org.tr/bulgaristan · Hrvatska enciklopedija — 'Samuilo' — https://www.enciklopedija.hr/clanak/samuilo",
   kronoloji:[
-    { kimlik:"m-020886", odak_yer:["Sofya"], t:"0809-01-01", tur:"toprak-kazanc", b:"Han Krum Serdika'yı (Sofya) ele geçirdi.", kaynak:"https://en.wikipedia.org/wiki/First_Bulgarian_Empire (Fine 1983; Theophanes Confessor)" },
     { kimlik:"m-020894", odak_yer:["Preslav"], t:"0811-07-26", tur:"savas", b:"Krum Varbitsa Geçidi'nde Bizans imparatoru I. Nikephoros'un ordusunu bozguna uğrattı; imparator öldü.", kaynak:"https://en.wikipedia.org/wiki/Battle_of_Varbitsa_Pass (Theophanes Confessor, Chronographia; Hupchick 2017; Sophoulis 2012)" },
     { kimlik:"m-020902", odak_yer:["Preslav"], t:"0814-04-13", tur:"hukumdar", b:"Han Krum öldü; Omurtag Bulgar tahtına geçti.", kaynak:"Encyclopaedia Britannica «Krum» (died April 13, 814); Fine 1983", ic_not_t:"eski gün 0814-04-14 (Vikipedi); Britannica 13 Nisan 814; KRONOLOJI_COK_MS1_1000_IBER_BALKAN aynı günü taşıyor (kron-balkan, 28 Eki 2026)" },
     { kimlik:"m-021028", odak_yer:["Preslav"], t:"0865-01-01", tur:"siyaset", b:"Boris I Hristiyanlığı kabul etti (Bizans imparatoru III. Mikhail vaftiz babası, Mikhail adını aldı).", kaynak:"TDV bulgaristan https://islamansiklopedisi.org.tr/bulgaristan ; Treccani, Enciclopedia Italiana, «Bulgaria» https://www.treccani.it/enciclopedia/bulgaria_(Enciclopedia-Italiana)/", ic_not:"BALKAN-DUZELTME-1208: eski t 0864-01-01, yeni 0865-01-01 [yalnız yıl; Treccani Eylül 865]. Karşı görüş 864: Hrvatska enciklopedija boris-i ve bugarska (aynı yayıncı, tek tanık). Eski kaynak: en.wikipedia First_Bulgarian_Empire, Boris_I_of_Bulgaria (vaftiz babası/ad ayrıntısı bu turda denetlenmedi)." },
@@ -13254,7 +13240,6 @@ window.DEVLETLER = [
   kaynak:"TDV: seddadiler (ŞEDDÂDÎLER); Encyclopaedia Iranica, A. Peacock, 'SHADDADIDS'",
   kronoloji:[
     { kimlik:"m-022035", odak_yer:["Ani"], t:"1064-01-01", tur:"kurulus", b:"Ani'yi fetheden Alparslan şehrin idaresini Şeddâdî Menûçihr'e verdi", kaynak:"TDV: seddadiler" },
-    { kimlik:"m-022427", odak_yer:["Ani"], t:"1123-01-01", tur:"toprak-kayip", b:"Hıristiyan ahali Ani'yi Gürcü Kralı David'e teslim etti; II. Şâvur tutuklanıp Gürcistan'a gönderildi", kaynak:"TDV: seddadiler (1123; TDV gurcistan Didgori sonrası 1121-1122 der — çelişki notlarda)" },
     { kimlik:"m-022683", odak_yer:["Ani"], t:"1161-01-01", tur:"toprak-kayip", b:"Din adamları ayaklanıp Ani'yi Gürcü kralına teslim etti; V. Fazl'ın emirliği sona erdi", kaynak:"TDV: seddadiler" },
     { kimlik:"m-022700", odak_yer:["Ani"], t:"1163-01-01", tur:"toprak-kazanc", b:"Arslanşah ve İldeniz'in ordusu Giorgi'yi yendi; Ani iade edildi, Şehinşah vali oldu", kaynak:"TDV: seddadiler (558/1163)" },
     { kimlik:"m-022772", odak_yer:["Tiflis"], t:"1175-01-01", tur:"son", b:"Gürcü Kralı Giorgi Ani'yi üçüncü kez zaptedip Şehinşah'ı Tiflis'e götürdü; Ani kolu sona erdi", kaynak:"TDV: seddadiler" }
@@ -13463,8 +13448,6 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-020621", odak_yer:["Kûfe"], t:"0661-07-29", tur:"kurulus", b:"Hz. Hasan'ın biatıyla Muâviye bütün İslâm dünyasına hâkim oldu; Emevî Devleti kuruldu (25 Rebîülevvel 41)", kaynak:"TDV: emeviler '(Temmuz 661)'; gün TDV: hulefa-yi-rasidin '(25 Rebîülevvel 41/29 Temmuz 661)'" },
     { kimlik:"m-020640", odak_yer:["Medine"], t:"0680-01-01", kesinlik:"yil", tur:"hukumdar", b:"Muâviye'nin ölümünün ardından (Receb 60 / Nisan 680) Dımaşk'ta oğlu I. Yezîd'e biat edildi; yalnız Medine sorun çıkardı.", kaynak:"TDV İslâm Ansiklopedisi, Emevîler, https://islamansiklopedisi.org.tr/emeviler (Siyasî Tarih; gün verilmemiş, ay Nisan 680)" },
-    { kimlik:"m-020643", odak_yer:["Kerbelâ"], t:"0680-10-10", tur:"savas", b:"Hz. Hüseyin ve beraberindekiler Kerbelâ'da Emevî kuvvetlerince öldürüldü (10 Muharrem 61).", kaynak:"TDV İslâm Ansiklopedisi, Emevîler, https://islamansiklopedisi.org.tr/emeviler" },
-    { kimlik:"m-020654", odak_yer:["Kûfe"], t:"0684-06-22", tur:"hukumdar", b:"Câbiye'de biat edilen I. Mervân halife oldu; hilâfet Süfyânî kolundan Mervânî koluna geçti.", kaynak:"TDV İslâm Ansiklopedisi, Emevîler, https://islamansiklopedisi.org.tr/emeviler (3 Zilkade 64 / 22 Haziran 684); Mervân I, https://islamansiklopedisi.org.tr/mervan-i" },
     { kimlik:"m-020655", odak_yer:["Kûfe"], t:"0685-01-01", tur:"hukumdar", b:"Mervân'ın ölümüyle oğlu Abdülmelik b. Mervân halife oldu (65/685; ilk Emevî halifelerinden bir hükümdar gibi hareket eden).", kaynak:"TDV İslâm Ansiklopedisi, Emevîler (halife tablosu), https://islamansiklopedisi.org.tr/emeviler; Abdülmelik b. Mervân, https://islamansiklopedisi.org.tr/abdulmelik-b-mervan (gün yok; hicrî 65 ∩ 685 ilk günü)" },
     { kimlik:"m-020680", odak_yer:["Kûfe"], t:"0701-01-01", kesinlik:"yil", tur:"savas", b:"Haccâc'ın Abdurrahman b. Eş'as'ı Deyrülcemâcim'de yendiği savaş (Cemâziyelâhir 82 / Temmuz 701).", kaynak:"TDV İslâm Ansiklopedisi, Emevîler, https://islamansiklopedisi.org.tr/emeviler (gün yok; ay Temmuz 701)" },
     { kimlik:"m-020687", odak_yer:["Kûfe"], t:"0705-01-02", tur:"hukumdar", b:"I. Velîd halife oldu (86/705); onun döneminde Emevî Devleti en geniş sınırlarına ulaştı.", kaynak:"TDV İslâm Ansiklopedisi, Emevîler (halife tablosu), https://islamansiklopedisi.org.tr/emeviler; Velîd I, https://islamansiklopedisi.org.tr/velid-i (hicrî 86 ∩ 705 ilk günü)" },
@@ -13486,8 +13469,6 @@ window.DEVLETLER = [
     { kimlik:"m-020031", odak_yer:["Serahs"], t:"0272-01-01", tur:"hukumdar", b:"I. Şâpûr öldü.", kaynak:"https://islamansiklopedisi.org.tr/sasaniler" },
     { kimlik:"m-020039", odak_yer:["Serahs"], t:"0283-01-01", tur:"isgal", b:"Romalılar II. Behram döneminde Medâin'i ele geçirdi.", kaynak:"https://islamansiklopedisi.org.tr/sasaniler" },
     { kimlik:"m-020064", odak_yer:["Serahs"], t:"0309-01-01", tur:"hukumdar", b:"II. Hürmüz avda öldürüldü; II. Şâpûr'un uzun hükümdarlığı (309-379) başladı.", kaynak:"https://islamansiklopedisi.org.tr/sasaniler" },
-    { kimlik:"m-020211", odak_yer:["Serahs"], t:"0469-01-01", tur:"savas", b:"Fîrûz Akhunlar'a esir düştü.", kaynak:"https://islamansiklopedisi.org.tr/sasaniler" },
-    { kimlik:"m-020305", odak_yer:["Serahs"], t:"0531-01-01", tur:"hukumdar", b:"I. Hüsrev (Enûşirvân) tahta çıktı (531-579).", kaynak:"https://islamansiklopedisi.org.tr/sasaniler" },
     { kimlik:"m-020433", odak_yer:["Serahs"], t:"0590-01-01", tur:"isyan", b:"IV. Hürmüz gözlerini ve tahtını kaybetti.", kaynak:"https://islamansiklopedisi.org.tr/sasaniler" },
     { kimlik:"m-020512", odak_yer:["Serahs"], t:"0627-01-01", tur:"savas", b:"Ninevâ'da Sâsânî ana ordusu Herakleios'a yenildi.", kaynak:"https://islamansiklopedisi.org.tr/sasaniler" },
   ]
@@ -13515,8 +13496,6 @@ window.DEVLETLER = [
   ozet:"Ya'kūb b. Leys es-Saffâr'ın Sîstan'da kurduğu hânedan; Horasan'dan Fars'a yayıldı, Sâmânîler'e ve sonunda Gazneli Mahmud'a yenilerek sona erdi. (kaynak: TDV, madde: saffariler)",
   kaynak:"TDV: saffariler (SAFFÂRÎLER)",
   kronoloji:[
-    { kimlik:"m-021070", odak_yer:["Bağdat"], t:"0876-04-04", tur:"savas", b:"Ya'kūb b. Leys Bağdat yakınındaki Deyrülâkūl'de Abbâsî kuvvetlerine yenildi (Receb 262/Nisan 876).", kaynak:"https://islamansiklopedisi.org.tr/saffariler" },
-    { kimlik:"m-021083", odak_yer:["Zerenc"], t:"0879-06-09", tur:"hukumdar", b:"Ya'kūb b. Leys öldü; yerine kardeşi Amr b. Leys geçti", kaynak:"TDV: saffariler: '(14 Şevval 265 / 9 Haziran 879)'" },
     { kimlik:"m-021089", odak_yer:["Zerenc"], t:"0880-07-18", tur:"savas", b:"Amr b. Leys Hucistânî ile girdiği savaşta mağlup oldu (6 Zilhicce 266).", kaynak:"https://islamansiklopedisi.org.tr/saffariler" },
     { kimlik:"m-021111", odak_yer:["Kirman"], t:"0888-06-21", tur:"siyaset", b:"Kirman, Fars ve Horasan Amr b. Leys'e iktâ edildi (7 Safer 275).", kaynak:"https://islamansiklopedisi.org.tr/saffariler" },
     { kimlik:"m-021118", odak_yer:["Zerenc"], t:"0890-04-25", tur:"toprak-kazanc", b:"Amr b. Leys Şîraz'a girdi (1 Muharrem 277).", kaynak:"https://islamansiklopedisi.org.tr/saffariler" },
@@ -13537,7 +13516,6 @@ window.DEVLETLER = [
   kaynak:"TDV: sacogullari (SÂCOĞULLARI)",
   kronoloji:[
     { kimlik:"m-021112", odak_yer:["Merâga"], t:"0889-01-01", tur:"kurulus", b:"Muhammed b. Ebü's-Sâc Azerbaycan valisi oldu; Sâcoğulları hânedanı başladı", kaynak:"TDV: sacogullari (yıl)" },
-    { kimlik:"m-021120", odak_yer:["Merâga"], t:"0893-01-01", tur:"baskent", b:"Muhammed b. Ebü's-Sâc Merâga'yı alıp idare merkezi yaptı", kaynak:"TDV: sacogullari: '(280/893)'" },
     { kimlik:"m-021132", odak_yer:["Nahçıvan"], t:"0895-01-01", tur:"savas", b:"Muhammed b. Ebü's-Sâc, Kral Smbat'ın Gürcistan ve Arrân seferine karşılık Nahçıvan ve Dabil'i aldı, ardından yenilgiye uğradı.", kaynak:"Encyclopaedia Iranica, 'BANŪ SĀJ' https://www.iranicaonline.org/articles/banu-saj-more-correctly-al-abil-saj-a-family-named-after-its-ancestor-abul-saj-which-served-the-abbasid-caliphate-/" },
     { kimlik:"m-021141", odak_yer:["Merâga"], t:"0898-01-28", tur:"siyaset", b:"Halife el-Mu'tazıd, Muhammed b. Ebü's-Sâc'ı Azerbaycan ve Ermînye valiliğine atayıp hâkimiyetini tanıdı (285 Muharrem başı; hicrî yıl ∩ 898 kesişimi, Julyen).", kaynak:"TDV 'Sâcoğulları' https://islamansiklopedisi.org.tr/sacogullari ; Encyclopaedia Iranica 'BANŪ SĀJ' (285/898)" },
     { kimlik:"m-021166", odak_yer:["Berde"], t:"0901-03-01", tur:"hukumdar", b:"Muhammed b. Ebü's-Sâc Berde'a'da salgında öldü (Rebîülevvel 288/Mart 901), yerine oğlu Dîvdâd geçti.", kaynak:"Encyclopaedia Iranica, 'BANŪ SĀJ' ; TDV 'Sâcoğulları' https://islamansiklopedisi.org.tr/sacogullari" },
@@ -13563,7 +13541,6 @@ window.DEVLETLER = [
     { kimlik:"m-021047", odak_yer:["Eski Kahire (Babilon Kalesi)"], t:"0870-01-01", tur:"baskent", b:"Yeni kurulan Katâi semtindeki saraya idare merkezi taşındı (256/870).", kaynak:"https://islamansiklopedisi.org.tr/tolunogullari" },
     { kimlik:"m-021058", odak_yer:["Kahire"], t:"0872-07-10", tur:"toprak-kazanc", b:"Kayınpederi Yârcûh et-Türkî'nin ölümünden sonra bütün Mısır Ahmed b. Tolun'un eline geçti (Ramazan 258 / Temmuz 872; ayın ilk günü).", kaynak:"https://islamansiklopedisi.org.tr/tolunogullari" },
     { kimlik:"m-021101", odak_yer:["Eski Kahire (Babilon Kalesi)"], t:"0884-01-01", tur:"hukumdar", b:"Ahmed b. Tolun öldü, yerine oğlu Humâreveyh geçti (270/884).", kaynak:"https://islamansiklopedisi.org.tr/tolunogullari" },
-    { kimlik:"m-021107", odak_yer:["Filistin","Suriye","Mısır"], t:"0886-12-01", tur:"antlasma", b:"Abbâsîlerle yapılan antlaşmayla Mısır hükümranlığı tanındı; Suriye, Filistin ve el-Cezîre otuz yıllığına Tolunoğulları'na verildi (Receb 273 / Aralık 886; ayın ilk günü).", kaynak:"https://islamansiklopedisi.org.tr/tolunogullari" },
     { kimlik:"m-021126", odak_yer:["Eski Kahire (Babilon Kalesi)"], t:"0893-06-14", tur:"toprak-kazanc", b:"Halife Mu'tazıd'ın fermanıyla Fırat'tan Berka'ya kadar topraklar Humâreveyh'e verildi", kaynak:"TDV: tolunogullari: '14 Haziran 893’te Mısır’a yolladığı fermanla'" },
     { kimlik:"m-021137", odak_yer:["Eski Kahire (Babilon Kalesi)"], t:"0896-01-01", tur:"hukumdar", b:"Humâreveyh Dımaşk'ta hizmetçileri tarafından uyurken öldürüldü; oğlu Ceyş tahta çıktı, saltanatı altı ay sürdü (282-283/896).", kaynak:"https://islamansiklopedisi.org.tr/tolunogullari ; https://islamansiklopedisi.org.tr/humareveyh-b-ahmed-b-tolun" },
     { kimlik:"m-021178", odak_yer:["Eski Kahire (Babilon Kalesi)"], t:"0904-12-13", tur:"hukumdar", b:"Hârûn b. Humâreveyh Abbâse'de öldürüldü; yönetim amcası Şeybân'a kaldı (Safer 292 / Aralık 904; ayın ilk günü).", kaynak:"https://islamansiklopedisi.org.tr/tolunogullari" },
@@ -13598,14 +13575,10 @@ window.DEVLETLER = [
     { kimlik:"m-020890", odak_yer:["Kayrevan"], t:"0810-01-01", tur:"isyan", b:"İbrâhim b. Ağleb İmrân b. Mücâlid'in isyanını bastırdı.", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
     { kimlik:"m-020897", odak_yer:["Trablus"], t:"0812-01-01", tur:"hukumdar", b:"İbrâhim b. Ağleb Trablus'u kuşatan İbâzî lideri Abdülvehhâb'ı bastıramadan öldü; oğlu Abdullah emir oldu.", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
     { kimlik:"m-020907", odak_yer:["Kayrevan"], t:"0817-01-01", tur:"hukumdar", b:"I. Ziyâdetullah b. İbrâhim emir oldu (817-838).", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
-    { kimlik:"m-020941", odak_yer:["Kayrevan"], t:"0827-06-14", tur:"savas", b:"Esed b. Furât ve Euphemios'un donanması Mâzere'de Bizans ordusunu yendi; Sicilya fethi başladı.", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
     { kimlik:"m-020963", odak_yer:["Kayrevan"], t:"0838-06-11", tur:"hukumdar", b:"I. Ziyâdetullah öldü; yerine Ağleb b. İbrâhim geçti.", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
-    { kimlik:"m-020984", odak_yer:["Messina"], t:"0843-01-01", tur:"toprak-kazanc", b:"Messina teslim oldu.", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
     { kimlik:"m-020992", odak_yer:["Kayrevan"], t:"0846-01-01", tur:"savas", b:"Ağlebî kuvvetleri Ostia'ya çıkıp Roma'daki Saint Peter ve Saint Paul katedrallerini yağmaladı.", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
-    { kimlik:"m-021044", odak_yer:["Malta"], t:"0869-01-01", tur:"toprak-kazanc", b:"Malta fethedildi.", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
     { kimlik:"m-021080", odak_yer:["Kayrevan"], t:"0878-05-21", tur:"toprak-kazanc", b:"Dokuz aylık kuşatmanın ardından Siraküza fethedildi.", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
     { kimlik:"m-021173", odak_yer:["Taormina"], t:"0902-01-01", tur:"toprak-kazanc", b:"Taormina, Rametta ve Aci ele geçirildi; II. İbrâhim öldü, Abdullah emir oldu.", kaynak:"https://islamansiklopedisi.org.tr/aglebiler" },
-    { kimlik:"m-021209", odak_yer:["Kayrevan"], t:"0909-03-18", tur:"son", b:"Son Ağlebî emîri III. Ziyâdetullah Fâtımîler önünden Mısır'a kaçtı; Ağlebî devleti sona erdi", kaynak:"TDV: aglebiler: '18 Mart 909’da'" }
   ]
 },
 { id:"idrisi", ad:"İdrîsîler", tur:"hanedanlik", bolge:"kuzey-afrika",
@@ -13617,13 +13590,11 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-020843", odak_yer:["Fas"], t:"0789-01-01", tur:"kurulus", b:"I. İdrîs'e Velîlâ'da Evrebe kabilesince biat edildi; İdrîsî devleti kuruldu", kaynak:"TDV: idrisiler: '(172/789)'" },
     { kimlik:"m-020852", odak_yer:["Fas"], t:"0793-04-18", tur:"hukumdar", b:"I. İdrîs'in ardından II. İdrîs yönetime geçti (177, 793).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
-    { kimlik:"m-020943", odak_yer:["Fas"], t:"0828-03-22", tur:"bolunme", b:"Muhammed b. II. İdrîs tahta çıkıp ülkeyi kardeşleri arasında paylaştırdı (213, 828).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-020958", odak_yer:["Fas"], t:"0836-01-01", tur:"hukumdar", b:"Muhammed öldü; dokuz yaşındaki I. Ali b. Muhammed tahta geçti (221, 836).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-020999", odak_yer:["Fas"], t:"0849-01-01", tur:"hukumdar", b:"I. Ali öldü; kardeşi I. Yahyâ yerine geçti (234, 849).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021027", odak_yer:["Fas"], t:"0863-02-24", tur:"hukumdar", b:"I. Yahyâ öldü; II. Yahyâ'nın saltanatıyla istikrarsızlık başladı (249, 863).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021034", odak_yer:["Fas"], t:"0866-01-22", tur:"isyan", b:"Abdurrahman b. Ebû Sehl isyan etti; II. Yahyâ kaçtı, II. Ali b. Ömer yönetimi aldı (252, 866).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021185", odak_yer:["Fas"], t:"0905-01-01", tur:"hukumdar", b:"IV. Yahyâ b. İdrîs b. Ömer imam oldu; hânedanın en güçlü dönemi başladı (292, 905).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
-    { kimlik:"m-021280", odak_yer:["Fas"], t:"0922-05-01", tur:"isyan", b:"Haccâm Hasan b. Muhammed Fâtımî valisini kovup tahtı geri aldı (310, 922).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021295", odak_yer:["Fas"], t:"0925-03-29", tur:"toprak-kayip", b:"Hasan el-Haccâm ihanetle yakalandı; Fâtımîler İdrîsî merkezini yeniden ele geçirdi (313, 925).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021350", odak_yer:["Fas"], t:"0935-01-01", tur:"toprak-kazanc", b:"Hacerünnesr İdrîsîleri Fâtımî ordusuyla birlikte hareket edip atalarının topraklarının çoğunu geri aldı (323, 935).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021431", odak_yer:["Fas"], t:"0948-07-11", tur:"hukumdar", b:"Kāsım Kennûn öldü; yerine Ebü'l-Ayş Ahmed geçti (337, 948).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
@@ -13701,7 +13672,6 @@ window.DEVLETLER = [
     { kimlik:"m-020708", odak_yer:["Azerbaycan"], t:"0717-01-01", tur:"savas", b:"Hazarlar Bizans'ın isteğiyle Azerbaycan'a girer, İslâm kuvvetlerince geri püskürtülür.", kaynak:"TDV İslâm Ansiklopedisi, 'Hazarlar'; Encyclopaedia Iranica, 'Khazars'" },
     { kimlik:"m-020724", odak_yer:["Erdebil"], t:"0730-01-01", tur:"savas", b:"Hazarlar Erdebil'de Arap ordusunu yener (Hakemî'nin yenilgisi).", kaynak:"TDV İslâm Ansiklopedisi, 'Hazarlar'; Encyclopaedia Iranica, 'Khazars'" },
     { kimlik:"m-020729", odak_yer:["Derbend"], t:"0732-01-01", tur:"savas", b:"Mervân b. Muhammed Derbend'i aşıp Belencer'e girer ve İdil'e ilerler; Hazar hakanı bir İslâm ordusunu yener, ardından barış yapılır.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (TDV 732; Iranica 737 verir)", kaynak:"TDV İslâm Ansiklopedisi, 'Hazarlar' (https://islamansiklopedisi.org.tr/hazarlar); Encyclopaedia Iranica, 'Khazars' (737)" },
-    { kimlik:"m-020807", odak_yer:["Tiflis"], t:"0764-01-01", tur:"toprak-kazanc", b:"Hazar kuvvetleri Tiflis'i ele geçirir.", kaynak:"TDV İslâm Ansiklopedisi, 'Hazarlar' (https://islamansiklopedisi.org.tr/hazarlar)" },
     { kimlik:"m-020954", odak_yer:["Astrahan"], t:"0833-01-01", tur:"siyaset", b:"Bizans'tan gelen ustalar Petronas idaresinde Don kıyısında Sarkel Kalesi'ni inşa eder.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (Iranica 9. yüzyıl ortası verir)", kaynak:"TDV İslâm Ansiklopedisi, 'Hazarlar'; Encyclopaedia Iranica, 'Khazars'" },
     { kimlik:"m-021525", odak_yer:["Astrahan"], t:"0965-01-01", tur:"son", b:"Rus saldırıları karşısında Hazar hakanı Hârizmliler'e sığındı; kağanlık çöktü", kaynak:"TDV: hazarlar: '965’te hakanın Hârizmliler’e sığınması'" }
   ]
@@ -16874,7 +16844,6 @@ window.DEVLETLER = [
     { kimlik:"m-024344", odak_yer:["Trento"], t:"1407-01-01", tur:"isyan", b:"Rodolfo Belenzani önderliğinde şehirliler cumhuriyet kurmaya kalkışır; Piskopos Georg von Liechtenstein kuleyi bırakır, ayaklanma kanlı bastırılır.", kaynak:"Enciclopedia Italiana «Trento» (https://www.treccani.it/enciclopedia/trento_(Enciclopedia-Italiana)/): 1407 Rodolfo Bellenzani ayaklanması", ic_not:"ITALYA-0101: gezi sayfası ve blog kaynakları düştü; yıl EI’den" },
     { kimlik:"m-024413", odak_yer:["Trento"], t:"1419-01-01", tur:"hukumdar", b:"Piskopos I. George von Liechtenstein ölür; piskoposluğun bağımsızlığını Tirol'e karşı geri almak için verdiği mücadele sona erer.", kaynak:"Catholic Encyclopedia, 'Trent' maddesi, https://www.newadvent.org/cathen/15035a.htm" },
     { kimlik:"m-025194", odak_yer:["Trento"], t:"1545-12-13", tur:"siyaset", b:"Trento Konsili Trento şehrinde açılır.", kaynak:"Catholic Encyclopedia, 'Council of Trent', https://www.newadvent.org/cathen/15030c.htm" },
-    { kimlik:"m-025284", odak_yer:["Trento"], t:"1563-12-04", tur:"siyaset", b:"Trento Konsili Trento'da son oturumunu yaparak kapanır.", kaynak:"Catholic Encyclopedia, 'Council of Trent', https://www.newadvent.org/cathen/15030c.htm" },
     { kimlik:"m-026609", odak_yer:["Trento"], t:"1796-09-05", tur:"isgal", b:"Fransız birlikleri Trento'ya girer; Prens-piskopos Pietro Vigilio Thun Passau'ya kaçar.", kaynak:"Treccani Dizionario Biografico, 'THUN, Pietro Vigilio', https://www.treccani.it/enciclopedia/pietro-vigilio-thun_(Dizionario-Biografico)/ · Enciclopedia Italiana «Trento» (https://www.treccani.it/enciclopedia/trento_(Enciclopedia-Italiana)/): «Al 5 settembre 1796 vi entrò invece Bonaparte»", kesinlik:"gun" },
     { kimlik:"m-026699", odak_yer:["Trento"], t:"1801-02-09", tur:"antlasma", b:"Lunéville Antlaşması Trento'yu piskoposluk yönetiminden çıkarır; prens-piskoposluk fiilen sona erer.", kaynak:"Treccani Dizionario Biografico, 'THUN, Pietro Vigilio', https://www.treccani.it/enciclopedia/pietro-vigilio-thun_(Dizionario-Biografico)/" }
   ], tabi:[{f:"1027-05-31",t:"1803-02-25",ust:"almanya",kaynak:"Enciclopedia Italiana «Trento» (https://www.treccani.it/enciclopedia/trento_(Enciclopedia-Italiana)/)"}] },
@@ -18685,7 +18654,6 @@ window.DEVLETLER = [
     { kimlik:"m-020498", odak_yer:["Medine"], t:"0622-09-24", tur:"kurulus", b:"Hz. Muhammed Medine'ye ulasir (hicret, 12 Rebiulevvel 1)", kaynak:"TDV 'Muhammed' https://islamansiklopedisi.org.tr/muhammed" },
     { kimlik:"m-020502", odak_yer:["Bedir"], t:"0624-03-13", tur:"savas", b:"Bedir Gazvesi (17 Ramazan 2)", kaynak:"TDV 'Muhammed' https://islamansiklopedisi.org.tr/muhammed" },
     { kimlik:"m-020504", odak_yer:["Medine"], t:"0625-03-23", tur:"savas", b:"Uhud Gazvesi (7 Sevval 3)", kaynak:"TDV 'Muhammed' https://islamansiklopedisi.org.tr/muhammed" },
-    { kimlik:"m-020515", odak_yer:["Medine"], t:"0628-01-01", tur:"antlasma", b:"Hudeybiye Antlasmasi", kaynak:"TDV 'Muhammed' https://islamansiklopedisi.org.tr/muhammed" },
     { kimlik:"m-020534", odak_yer:["Medine"], t:"0630-02-01", tur:"savas", b:"Huneyn Gazvesi (11 Sevval 8)", kaynak:"TDV 'Muhammed' https://islamansiklopedisi.org.tr/muhammed" }
   ] },
 { id:"zubeyri", ad:"Abdullah b. Zubeyr Hilafeti (Mekke)", tur:"hilafet", bolge:"arabistan", f:"0683-01-01", t:"0692-10-01", baskent:"Mekke", ozet:"TDV: hilafet ilani 64/683 (Yezid'in olumu uzerine); Haccac b. Yusuf'un kusatmasinda 14 Cemaziyelevvel 73 (1 Ekim 692) cikis sirasinda olduruldu. f yil, t gun. Hicaz ve dogu eyaletleri; Mus'ab uzerinden Basra.", kaynak:"TDV 'Abdullah b. Zubeyr b. Avvam' https://islamansiklopedisi.org.tr/abdullah-b-zubeyr-b-avvam", kronoloji:[
@@ -18977,7 +18945,6 @@ window.DEVLETLER = [
     { kimlik:"m-020138", odak_yer:["Ravenna"], t:"0395-01-17", tur:"kurulus", b:"Theodosius oldu; imparatorluk Honorius (bati) ve Arcadius (dogu) arasinda bolundu.", kaynak:"Britannica, Theodosius I" },
     { kimlik:"m-020147", odak_yer:["Ravenna"], t:"0402-04-06", tur:"savas", b:"Stilicho Pollentia'da Alaric'i yenip Italya'dan cekilmeye zorladi.", kaynak:"Britannica, Alaric (britannica.com/biography/Alaric)" },
     { kimlik:"m-020152", odak_yer:["Ravenna"], t:"0408-01-01", kesinlik:"yil", tur:"siyaset", b:"Stilicho Agustos 408'de oldurulduu; Alaric ile iliski koptu.", kaynak:"Britannica, Alaric" },
-    { kimlik:"m-020154", odak_yer:["Ravenna"], t:"0410-01-01", kesinlik:"yil", tur:"isgal", b:"Alaric'in Vizigotlari Roma'yi yagmaladi (Agustos 410).", kaynak:"Britannica, Alaric; Wikipedia Sack of Rome (410) (ikincil)" }
   ] },
 { id:"galya-imp", ad:"Galya İmparatorluğu (Postumus)", tur:"ayrilikci-imparatorluk", bolge:"bati-avrupa", f:"0260-01-01", t:"0274-01-01", baskent:"Augusta Treverorum (Trier)", ozet:"Postumus MS 260'ta (259/260) ayrıldı; Aurelianus Châlons'ta (MS 274) Tetricus'u yendi. Ayrılıkçı Roma devleti.", kaynak:"Enciclopedia Italiana, 'Postumo' (treccani.it/enciclopedia/m-cassianio-latinio-postumo_(Enciclopedia-Italiana)/) ve 'Gallia' (treccani.it/enciclopedia/gallia_(Enciclopedia-Italiana)/) — «si fece proclamare imperatore dai soldati (alla fine del 260 d. C., secondo altri nel 259 o nel 258) | una battaglia fu tuttavia egualmente combattuta a Châlons-sur-Marne (273)»", ic_not:"DUNYA-1102 hücre 2 (KASA, 2 Kasım 2026): teyit beyanlı yaklaşıklık. Önceki kaynak (World History Encyclopedia 'Postumus'; Drinkwater 1987 (aday kaynağı)) dayanak olamaz, değiştirildi. ÇELİŞKİ: Treccani 'Gallia' 258-273 diyor; 'Postumo' girişi 260/259/258. Atlas t=274 ile Treccani 273 uyuşmuyor (274 yaygın modern tarih, bu turda akademik ikinci kaynak açılmadı). Karar verilmedi. World History Encyclopedia dayanağı değişmeli.", kronoloji:[
     { kimlik:"m-020028", odak_yer:["Trier"], t:"0269-01-01", tur:"hukumdar", b:"Postumus suikastla oldurulduu; devlet kisa omurlu hukumdarlara kaldi.", kaynak:"Wikipedia Gallic Empire (ikincil)" },
@@ -19057,7 +19024,6 @@ window.DEVLETLER = [
     { kimlik:"m-020401", odak_yer:["Pavia"], t:"0572-01-01", tur:"hukumdar", b:"Alboin suikastla oldurulur.", kaynak:"Britannica 'Lombard people' (britannica.com/topic/Lombard-people)" },
     { kimlik:"m-020560", odak_yer:["Pavia"], t:"0636-01-01", tur:"hukumdar", b:"Rothari kral olur (636-652).", kaynak:"Britannica 'Lombard people' (britannica.com/topic/Lombard-people)" },
     { kimlik:"m-020585", odak_yer:["Pavia"], t:"0643-11-22", tur:"siyaset", b:"Rothari Fermani (Edictum Rothari) ilan edilir.", kaynak:"Edictum Rothari prologu (643); Britannica 'Lombard people'" },
-    { kimlik:"m-020783", odak_yer:["Ravenna"], t:"0751-01-01", tur:"toprak-kazanc", b:"Aistulf Ravenna'yi (Bizans ekzarkligi) alir.", kaynak:"Britannica 'Lombard people' (britannica.com/topic/Lombard-people)" },
     { kimlik:"m-020819", odak_yer:["Pavia"], t:"0773-01-01", tur:"savas", b:"Papa I. Hadrianus'un cagrisiyla Karl (Charlemagne) Alpler'i asip Lombard Krallıgi'na girer.", kaynak:"Britannica 'Lombard people' (britannica.com/topic/Lombard-people)" },
   ] },
 { id:"frank", ad:"Frank Krallığı/İmparatorluğu (Merovenj-Karolenj)", tur:"krallik", bolge:"bati-avrupa", f:"0481-01-01", t:"0843-08-10", baskent:"Tournai -> Paris/Soissons -> Aachen", ozet:"Clovis babası Childeric'in yerine 481/482 (Britannica 'Merovingian dynasty'); Verdun Antlaşması 843 imparatorluğu üçe böldü.", kaynak:"Enciclopedia Italiana 'Verdun' (treccani.it/enciclopedia/verdun_(Enciclopedia-Italiana)/); Enciclopedia Italiana 'Franchi'; Gran Enciclopedia Catalana 'Khilderic I' (enciclopedia.cat/gran-enciclopedia-catalana/khilderic-i) — «nell'agosto 843 il trattato di pace a Verdun (Enc. Ital. 'Verdun') | tomba di re Childerico (morto nel 482) (Enc. Ital. 'Franchi') | Rei dels francs salis (457-481) ... Tournai, 481 (GEC 'Khilderic I'»", ic_not:"DUNYA-1102 hücre 2 (KASA, 2 Kasım 2026): teyit t: tek kaynak; f: iki kaynak CELISKI (481 vs 482). Önceki kaynak (Britannica 'Merovingian dynasty'; 'Treaty of Verdun' (britannica.com/event/Treat) dayanak olamaz, değiştirildi. t: Verdun Agustos 843 Enc. Ital. ile teyit (gun verilmedi; 843-08 yalniz ay, gun uydurulmadi). f: GEC Childeric olumunu/Clovis'in cikisini 481 veriyor; Enc. Italiana Childeric 'morto nel 482' diyor -> 481/482 celiskisi, kaynak yasasina gore iki degeri ic_not'ta beyan et; atlasin 0481 degeri korunabilir (beyanli). Ayrica GEC 'Clodoveu I': 'Primer rei de tots els francs (~509-511)' — Franklarin birligi icin farkli bir baslangic. Atlas kaynak alani (Britannica) yerine yukaridakiler onerilir. · VERDUN GÜNÜ: 0843-01-01 → 0843-08-10 (Treccani EI Verdun «agosto 843» ay teyidi; gün tek kaynaklı, ikinci akademik gün kaynağı aranacak) (UMIT TOP100-1103 33-frank.md, KASA 4 Kasım 2026)", kronoloji:[
@@ -19079,10 +19045,8 @@ window.DEVLETLER = [
     { kimlik:"m-021286", odak_yer:["Laon"], t:"0923-06-15", tur:"savas", b:"Soissons: Kral Robert I ölür, Burgundy'li Raoul kral olur", kaynak:"Britannica 'Raoul'; 'Robert I'" }
   ] },
 { id:"dogu-francia", ad:"Doğu Francia (Alman Krallığı, Sakson öncesi dahil)", tur:"krallik", bolge:"orta-avrupa", f:"0843-08-10", t:"0962-02-02", ic_not_t:"ZINCIR-AVRUPA3 24 Ekim 2026: t 0962-01-01 -> 0962-02-02 (aynı polity: Doğu Francia/Alman Krallığı Ottone I’in imparatorluk taç giymesiyle almanya künyesine geçer; almanya f=0962-02-02). Kaynak: Treccani Dizionario Biografico, Giovanni XII: Ottone I «Domenica 2 febbr. 962» papa tarafından meshedilip taç giydi. Önceki t=962-01-01 almanya f’si ile arada 32 gün sahipsizlik yaratıyordu.", baskent:"Regensburg / Frankfurt", ozet:"Verdun 843: Alman Louis'e 'Francia Orientalis'. t, mevcut `almanya` künyesi f=962 sınırına bitişik.", kaynak:"Enciclopedia Italiana (Treccani), 'Verdun' (1937); treccani.it/enciclopedia/verdun_(Enciclopedia-Italiana)/ — «A Luigi il Germanico fu attribuita la Baviera, la Francia orientale con Worms, Spira e Magonza.»", ic_not:"DUNYA-1102 hücre 3 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica 'East Francia' (britannica.com/place/East-Francia)) dayanak olamaz, değiştirildi. f 843 teyitli (yıl). t 0962-02-02 künyede zaten Treccani Diz. Biografico 'Giovanni XII'ye dayanıyor (bu çağrıda yeniden açılmadı). · VERDUN GÜNÜ: 0843-01-01 → 0843-08-10 (Treccani EI Verdun «agosto 843» ay teyidi; gün tek kaynaklı, ikinci akademik gün kaynağı aranacak) (UMIT TOP100-1103 33-frank.md, KASA 4 Kasım 2026)", kronoloji:[
-    { kimlik:"m-021069", odak_yer:["Regensburg"], t:"0876-01-01", tur:"hukumdar", b:"Alman Louis öldü.", kaynak:"Neue Deutsche Biographie 15 (1987), «Ludwig der Deutsche» https://www.deutsche-biographie.de/sfz70566.html#ndbcontent — «ostfränkischer König … † 28.8.876 Frankfurt/Main» ; https://en.wikipedia.org/wiki/East_Francia (Vikipedi)" },
     { kimlik:"m-021220", odak_yer:["Regensburg"], t:"0911-01-01", tur:"hukumdar", b:"Karolenj hattı sönünce dükler Konrad'ı kral seçti.", kaynak:"Neue Deutsche Biographie 12 (1980), «Konrad I.» https://www.deutsche-biographie.de/sfz44327.html#ndbcontent — «Als der karolingische König Ludwig IV. (das „Kind“) 911 starb, wurde K. …» ; https://en.wikipedia.org/wiki/East_Francia (Vikipedi)" },
     { kimlik:"m-021269", odak_yer:["Regensburg"], t:"0919-01-01", tur:"hukumdar", b:"Saksonyalı I. Henry krallığa geçti.", kaynak:"Neue Deutsche Biographie 8 (1969), «Heinrich I.» https://www.deutsche-biographie.de/sfz70048.html#ndbcontent — «Nach dem Ableben Konrads I. wurde H. 919 tatsächlich … zu Fritzlar» ; https://en.wikipedia.org/wiki/East_Francia (Vikipedi)" },
-    { kimlik:"m-021472", odak_yer:["Regensburg"], t:"0955-08-10", tur:"savas", b:"Otto Lechfeld'de Macarları yendi.", kaynak:"Neue Deutsche Biographie 19 (1999), «Otto I.» https://www.deutsche-biographie.de/sfz74082.html#ndbcontent — «Der Sieg auf dem Lechfeld (10.8.955)» ; https://en.wikipedia.org/wiki/Principality_of_Hungary (Vikipedi)" }
   ] },
 { id:"karolenj-italya", ad:"İtalya Krallığı (Karolenj-Berengar dönemi)", tur:"krallik", bolge:"italya", f:"0774-01-01", t:"0962-02-02", baskent:"Pavia", ozet:"Charlemagne 774'te Langobardların kralı oldu (Britannica); Berengar I 888'den (915'te imparator); Otto I 951'de Pavia'da Lombardlar kralı, 952'de Berengar II'nin vassal biatı, 2 Şubat 962'de Roma'da imparator tacı (Britannica 'Otto I'). t=962-02-02.", kaynak:"Britannica 'Berengar', 'Otto I' (britannica.com/biography/Otto-I), 'Lombard people'", kronoloji:[
     { kimlik:"m-021110", odak_yer:["Pavia"], t:"0888-01-01", tur:"hukumdar", b:"I. Berengar Italya krali olur.", kaynak:"Britannica 'Otto I' (britannica.com/biography/Otto-I); 'Berengar'; 'Lombard people'" },
@@ -19100,15 +19064,12 @@ window.DEVLETLER = [
   ] },
 { id:"asturias", ad:"Asturias Krallığı", tur:"krallik", bolge:"iberya", f:"0718-01-01", t:"0910-01-01", baskent:"Cangas -> Oviedo", ozet:"Pelayo/Covadonga 718 veya 722 (kaynaklar ayrışır; kesinlik onyıl); III. Alfonso'nun saltanatı 910'da biter, krallık León'a dönüşür (mevcut `leon-kralligi` f=910 sınırına bitişik).", kaynak:"bulunamadı — akademik kaynak okunamadı (Collins, Early Medieval Spain; Chronica Albeldense; DBE-RAH denenip açılamadı)",
   ic_not:"KUNYE-KAYNAK-1108 (11 Kasım 2026): ÇELİŞKİLİ KAYNAK, DOĞRULANMADI: f=718 (Pelayo/Covadonga 718 mi 722 mi, ikincil kaynaklar tutarsız), t=910 (başkent León'a 910/914, Fruela II 925 — tutarsız). f/t değişmedi. Önceki kaynak (Foundation for Medieval Genealogy) dayanak olamaz, kaldırıldı.", kronoloji:[
-    { kimlik:"m-020716", odak_yer:["Oviedo"], t:"0722-01-01", tur:"kurulus", b:"Pelayo Covadonga'da Emevî birliklerini yenip Asturias çekirdeğini kurdu (Alfonso III Kroniği 722; tarih ve olay tartışmalı).", kaynak:"Gran Enciclopèdia Catalana, «regne d'Astúries» https://www.enciclopedia.cat/gran-enciclopedia-catalana/regne-dasturies — «Una expedició contra ell fou finalment derrotada a Covadonga (~722)» ; Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
     { kimlik:"m-020736", odak_yer:["Oviedo"], t:"0737-01-01", tur:"hukumdar", b:"Pelayo öldü.", kaynak:"Gran Enciclopèdia Catalana, «regne d'Astúries» https://www.enciclopedia.cat/gran-enciclopedia-catalana/regne-dasturies — «Pelagi (mort el 737) pogué mantenir la independència del primer nucli de la Reconquesta hispana» ; Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
     { kimlik:"m-020742", odak_yer:["Oviedo"], t:"0739-01-01", tur:"hukumdar", b:"I. Alfonso (Pelayo'nun damadı) tahta çıktı (739-757).", kaynak:"Gran Enciclopèdia Catalana, «Alfons I d'Astúries» https://www.enciclopedia.cat/gran-enciclopedia-catalana/alfons-i-dasturies — «Rei d’Astúries (739-757)» ; Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
     { kimlik:"m-020789", odak_yer:["Oviedo"], t:"0754-01-01", tur:"toprak-kazanc", b:"I. Alfonso Duero ötesine ilerledi, Coria'ya ulaştı.", kaynak:"Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
-    { kimlik:"m-020851", odak_yer:["Oviedo"], t:"0791-01-01", tur:"hukumdar", b:"II. Alfonso tahta çıktı (791/792-842).", kaynak:"Gran Enciclopèdia Catalana, «Alfons II d'Astúries» https://www.enciclopedia.cat/gran-enciclopedia-catalana/alfons-ii-dasturies — «El 791, després de la renúncia de Beremund I, successor de Mauregat, pujà al tron» ; Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
     { kimlik:"m-020892", odak_yer:["Oviedo"], t:"0810-01-01", tur:"baskent", b:"II. Alfonso başkenti Cangas'tan Oviedo'ya taşıdı (yaklaşık 810).", kaynak:"Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
     { kimlik:"m-021006", odak_yer:["Oviedo"], t:"0850-01-01", tur:"hukumdar", b:"I. Ordoño tahta çıktı (850-866).", kaynak:"Gran Enciclopèdia Catalana, «Ordoni I d'Astúries» https://www.enciclopedia.cat/gran-enciclopedia-catalana/ordoni-i-dasturies — «Rei d’Astúries (850-866)» ; Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
     { kimlik:"m-021016", odak_yer:["Oviedo"], t:"0856-01-01", tur:"toprak-kazanc", b:"Ordoño León ve Astorga'yı iskân etti.", kaynak:"Gran Enciclopèdia Catalana, «Ordoni I d'Astúries» https://www.enciclopedia.cat/gran-enciclopedia-catalana/ordoni-i-dasturies — «repoblant Lleó (856), Tui i Astorga» ; Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
-    { kimlik:"m-021033", odak_yer:["Oviedo"], t:"0866-01-01", tur:"hukumdar", b:"III. Alfonso tahta çıktı (866-910).", kaynak:"Gran Enciclopèdia Catalana, «Alfons III d'Astúries» https://www.enciclopedia.cat/gran-enciclopedia-catalana/alfons-iii-dasturies — «Rei d’Astúries (866-910)» ; Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
     { kimlik:"m-021040", odak_yer:["Oviedo"], t:"0868-01-01", tur:"toprak-kazanc", b:"III. Alfonso döneminde Oporto iskân edildi.", kaynak:"Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" },
     { kimlik:"m-021125", odak_yer:["Zamora"], t:"0893-01-01", tur:"toprak-kazanc", b:"III. Alfonso döneminde Zamora iskân edildi.", kaynak:"Foundation for Medieval Genealogy 'Asturias & Leon, Kings' (fmg.ac/Projects/MedLands/ASTURIAS, LEON.htm); Spain Then and Now 'Early Christian Kingdoms: Asturias, Leon'" }
   ] },
@@ -19151,14 +19112,12 @@ window.DEVLETLER = [
   ] },
 { id:"mercia", ad:"Mercia Krallığı", tur:"krallik", bolge:"bati-avrupa", f:"0527-01-01", kesinlik:{ f:"yuzyil" }, ic_not_f:"f 0527-01-01 YARI EFSANEVİ başlangıçtır (World History Encyclopedia 'Kingdom of Mercia': Icel c.515-527) — kaynakla doğrulanmış gün/yıl DEĞİL. Britannica 'Mercia': 'The first Mercian king of whom anything is known was Penda (died 655)'; kronoloji maddeleri Penda'dan (628) başlar. f'ye dokunulmadı.", t:"0918-01-01", baskent:"Tamworth", ozet:"WHE: yarı efsanevi Icel (c. 515-527) ile 527 (aday 585/Creoda Vikipedi ipucudur); 879'da birleşik krallık bölündü (doğu kısmı Vikinglere); Aethelflaed 12 Haziran 918'de öldü, Edward 918 sonunda kızı Aelfwynn'i indirip Mercia'yı ilhak etti. Kesinlik yüzyıl.", kaynak:"Oxford Companion to British History, 'Mercia' (encyclopedia.com/.../mercia-kingdom) — «It is usually assumed that it was Penda (c. 626–55) who established Mercia as a major Anglo-Saxon kingdom. / When Æthelfleda died in 918, her brother Edward the Elder ... annexed western Mercia as wel»", ic_not:"DUNYA-1102 hücre 3 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (World History Encyclopedia 'Kingdom of Mercia'; Britannica 'Aethelflaed') dayanak olamaz, değiştirildi. f=527 kaynakta yok (atlasın kendi ic_not'u zaten yarı efsanevi diyor); kaynak Penda c.626 öncesi için tarih vermiyor. t: Danimarka ordusu 874'te krallığı dağıttı, 918'de Edward batı Mercia'yı ilhak etti. Mevcut t künyeden okunmadı; t karşılaştırması uygulayıcıya.", kronoloji:[
     { kimlik:"m-020296", odak_yer:["Tamworth"], t:"0527-01-01", tur:"kurulus", b:"Icel dönemi: Mercia krallığının yarı efsanevi başlangıcı (yüzyıl kesinliği)", kaynak:"World History Encyclopedia 'Kingdom of Mercia'" },
-    { kimlik:"m-020609", odak_yer:["Tamworth"], t:"0655-11-15", tur:"hukumdar", b:"Penda Winwaed'de Oswiu'ya yenilip ölür", kaynak:"Bede, Historia Ecclesiastica III.24; Britannica 'Penda'" },
     { kimlik:"m-020858", odak_yer:["Tamworth"], t:"0796-07-29", tur:"hukumdar", b:"Offa ölür", kaynak:"Britannica 'Offa'" },
     { kimlik:"m-021064", odak_yer:["Repton"], t:"0874-01-01", tur:"isgal", b:"Danelili Büyük Ordu Repton'da kışlar; Kral Burgred sürülür", kaynak:"Britannica 'Burgred'" },
     { kimlik:"m-021082", odak_yer:["Tamworth"], t:"0879-01-01", tur:"bolunme", b:"Mercia bölünür; doğu kısmı Vikinglere kalır", kaynak:"World History Encyclopedia 'Kingdom of Mercia'" }
   ] },
 { id:"northumbria", ad:"Northumbria Krallığı", tur:"krallik", bolge:"bati-avrupa", f:"0547-01-01", ic_not_gece_f:"gece kararı (18.12.2026, devletsiz): künye f 0604-01-01 → 0547-01-01. Bernicia hânedanı Ida ile 547 (Anglo-Saxon Chronicle); Northumbria onun devamıdır.", t:"0954-01-01", baskent:"York / Bamburgh", ozet:"Britannica: Bernicia-Deira birleşmesi Aethelfrith ile (c. 604; aday ve gelenek 654 Oswiu, Bernicia'nın kendisi 547 Ida); 954'te Eric Bloodaxe öldü, Eadred Northumbria'yı İngiliz yönetimine kattı. Kesinlik onyıl.", kaynak:"Oxford Companion to British History, 'Northumbria, kingdom of' (encyclopedia.com .../kingdom-northumbria) — «The Danes remained in political control of York until 954. / Formed in the early 7th century»", ic_not:"DUNYA-1102 2. geçiş E: teyit beyanlı yaklaşıklık. Önceki kaynak (Britannica 'Aethelfrith', 'Bernicia', 'Deira'; World History Encyclopedia 'Kingd) dayanak olamaz, değiştirildi. t 954 teyitli; f: 'erken 7. yüzyıl' (604 yaklaşık uyumlu, tek yıl vermiyor). Aynı sitedeki ayrı maddeler birleşmeyi farklı yıllara koyuyor (Æthelfrith c.593-616; 651/655) -- arama özeti, tek tek açılmadı.", kronoloji:[
     { kimlik:"m-020455", odak_yer:["Bamburgh"], t:"0604-01-01", tur:"kurulus", b:"Aethelfrith Bernicia ve Deira'yı birleştirir (gelenek c.604, onyıl kesinliği)", kaynak:"Britannica 'Aethelfrith'; 'Bernicia'; 'Deira'" },
-    { kimlik:"m-020477", odak_yer:["Bamburgh"], t:"0616-01-01", tur:"savas", b:"River Idle Savaşı: Rædwald Aethelfrith'i yener ve öldürür; Edwin kral olur", kaynak:"Britannica 'Aethelfrith'; Bede HE II.12" },
     { kimlik:"m-020547", odak_yer:["Bamburgh"], t:"0633-10-12", tur:"savas", b:"Hatfield Chase: Cadwallon ve Penda Edwin'i öldürür", kaynak:"Bede, Historia Ecclesiastica II.20" },
     { kimlik:"m-020548", odak_yer:["Bamburgh"], t:"0634-01-01", tur:"savas", b:"Heavenfield: Oswald Cadwallon'u yener, Northumbria'yı yeniden birleştirir", kaynak:"Bede, Historia Ecclesiastica III.1-2" },
     { kimlik:"m-020657", odak_yer:["Bamburgh"], t:"0685-05-20", tur:"savas", b:"Nechtansmere: Ecgfrith Piktlere yenilip ölür; kuzey sınırı geriler", kaynak:"Bede, Historia Ecclesiastica IV.26" },
@@ -20135,13 +20094,6 @@ window.DEVLETLER = [
   ] },
 { id:"dogu-anglia", ad:"Doğu Anglia Krallığı (Anglosakson)", tur:"krallik", bolge:"bati-avrupa", f:"0616-01-01", t:"0927-01-01", baskent:"Rendlesham / Dunwich (Suffolk)", ozet:"Britannica: Raedwald (öl. 616/627) Doğu Anglia'nın ilk kralıdır; 616 dolayı River Idle'da Aethelfrith'i yenip Humber güneyinde üstünlük kurdu (Sutton Hoo gemi mezarı onunla ilişkilendirilir). 865'te Büyük Pagan Ordu çıktı, 869'da Edmund öldü, Guthrum 880-890 arasında kısmen Hıristiyan bir devlet kurdu (Danelaw künyesi ayrı); 927'de Athelstan krallıkları Wessex yönetiminde birleştirdi. t: Doğu Anglia'ya özgü ilhak yılı Britannica'da yok, 927 birleşme yılıdır (Anglo-Sakson Kroniği 917 civarı der, doğrulanmadı). Raedwald öncesi Wuffingas dönemi için yıl yok.", kaynak:"Oxford Companion to British History, 'East Anglia' (encyclopedia.com/.../east-anglia-kingdom) — «Its last king, St Edmund, was martyred in November 870.»", ic_not:"DUNYA-1102 hücre 3 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica 'Raedwald' (britannica.com/biography/Raedwald); 'East Anglia' (britan) dayanak olamaz, değiştirildi. Kaynak: Edmund Kasım 870'te şehit, sonra İskandinav krallar (Guthrum 870-80); sonrasında Edward the Elder/Athelstan ile İngiliz sistemine katılma (tarih verilmiyor). Atlas t=927 'son Anglosakson kral' değil 'İngiltere'ye katılış'; sınıflandırma: 870 sonrası Danimarka denetimi ayrı ardıl yapı — uygulayıcı karar. f=616 için sayfa: yerleşim '5. yy sonu-6. yy başı'; Raedwald ayrı madde (okunamadı). f teyitsiz.",
   kronoloji: [
-    { kimlik:"m-039565",
-      t: "0616-01-01",
-      tur: "savas",
-      b: "Raedwald, River Idle kıyısında Northumbria kralı Aethelfrith'i yenip öldürdü; Edwin'i Northumbria tahtına çıkardı.",
-      kaynak: "Audrey MacDonald, 'Raedwald', The Oxford Companion to British History (okundu, encyclopedia.com aktarımı)",
-      ic_not_d: "Kaynak 'c.616' der; savaş yılı ayrıca verilmemiş (616 sığınma yılı). Dolaylı: Bede/ASC'den doğrulanmadı. [yalnız yıl teyitli; gün teyitsiz]"
-    },
     { kimlik:"m-039566",
       t: "0865-01-01",
       tur: "savas",
@@ -20185,7 +20137,6 @@ window.DEVLETLER = [
     { kimlik:"m-020491", odak_yer:["Ravenna"], t:"0619-01-01", tur:"isyan", b:"Eksarh Eleutherius başkaldırır ve öldürülür; isyan eksarhlığın askerî komutanlarına duyulan güvensizliği artırır.", kaynak:"Britannica, Exarchate of Ravenna https://www.britannica.com/place/Exarchate-of-Ravenna ; Britannica, Boniface V https://www.britannica.com/biography/Boniface-V" },
     { kimlik:"m-020605", odak_yer:["Ravenna"], t:"0653-06-15", tur:"siyaset", b:"Eksarh Theodoros Kalliopas Roma'ya gelip İmparator Konstans adına Papa I. Martinus'u tutuklar ve İstanbul'a götürür.", kaynak:"Catholic Encyclopedia, Pope Saint Martin I https://www.newadvent.org/cathen/09723c.htm ; Britannica, St. Martin I https://www.britannica.com/biography/Saint-Martin-I" },
     { kimlik:"m-020725", odak_yer:["Ravenna"], t:"0731-01-01", tur:"toprak-kayip", b:"Langobard Kralı Liutprand, Bizans karşıtı bir grubun yardımıyla Ravenna'yı kısa süreliğine ele geçirir.", kaynak:"Catholic Encyclopedia, Ravenna https://www.newadvent.org/cathen/12662b.htm" },
-    { kimlik:"m-020785", odak_yer:["Ravenna"], t:"0751-01-01", tur:"son", b:"Lombard kralı Aistulf Ravenna'yı alır; son eksarh Eutychius ile eksarhlık sona erer.", kaynak:"N. Tobias/F. Nicks, 'Exarchate of Ravenna', New Catholic Encyclopedia (encyclopedia.com)" }
   ] },
 { id:"tibet-imparatorlugu", ad:"Tibet İmparatorluğu (Tubo / Yarlung)", tur:"imparatorluk", bolge:"dogu-asya", f:"0629-01-01", ic_not_f:"[19 Ekim 2026 kunye turu] AYNI DEVLET: tubo-tibet-imparatorlugu (id degismez; tarihler hizalandi f 629, t 842). Britannica 'Srong-brtsan-sgam-po': crowned 629 (617 dogum; EBSCO r.627 — 629 secildi).", t:"0842-01-01", ic_not_t:"[19 Ekim 2026 kunye turu] 842 (EBSCO, Tibet geleneği: Langdarma ol. 842) vs 846 (Britannica 'Tibet': Glandar-ma reigned 841-846): kaynak ayrisigi, 842 kalir. TDV 'Tibet': Khri Srong Lde Btsan 742-797; EBSCO: c.742 dogum, r.755-797 — kunye-ici 755 EBSCO+Britannica; TDV cumlesinin neyi tarihledigi ayri okuma bekler.", baskent:"Lhasa", ozet:"Songtsen Gampo'nun tahta çıkışıyla (Britannica: taç giyme 629) kurulan Yarlung devleti; Nepal, Batı Tibet ve Tuyuhun'a yayıldı, 842'de Langdarma'nın ölümüyle çöktü (kaynaklarda başlangıç 617-629 arası oynar; 629 Britannica taç giyme yılıdır, yıl hassasiyeti).", kaynak:"zh.wikisource.org 新唐書 卷216上 (吐蕃傳上) — «太宗貞觀八年，始遣使者來朝，帝遣行人馮德遐下書臨撫。»", ic_not:"BİRLEŞTİRME (DUNYA-1102, 4 Kasım 2026; UMIT EK-mukerrer-kunye): mükerrer tubo-tibet-imparatorlugu künyesi (Tibet (Tubo/Tufan) İmparatorluğu — Yarlung hanedanı, f 0629-01-01 t 0842-01-01) aynı polity — buraya katıldı ve silindi; yerleşim s: atfı yoktu (renk değişmez); 1 kronoloji maddesi taşındı. · DUNYA-1102 hücre 9 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (https://www.britannica.com/biography/Srong-brtsan-sgam-po ; https://www.britanni) dayanak olamaz, değiştirildi. Tubo'nun ilk elcisi Zhenguan 8 (634); 629 (Songtsen taht) Xin Tangshu'nda yok; 842 sayfasi (216下) acilmadi. Akademik Tibet monografisi acilmadi.", kronoloji:[
     { kimlik:"m-020791", odak_yer:["Lhasa"], t:"0755-01-01", tur:"hukumdar", b:"Trisong Detsen tahta çıktı (755-797); Budizm devlet dini oldu.", kaynak:"https://www.ebsco.com/research-starters/history/tibetan-empire-dissolves" },
@@ -21415,9 +21366,7 @@ window.DEVLETLER = [
   ozet:"Hürremî reisi Bâbek'in 816'da Azerbaycan'da (Bezz merkezli) başlattığı, yirmi yıla yakın Abbâsî kuvvetlerine direnen isyan; Afşin 837'de Bezz'i aldı, Bâbek 838'de idam edildi.",
   kaynak:"TDV: babek",
   kronoloji:[
-    { kimlik:"m-020906", odak_yer:["Azerbaycan"], t:"0816-01-01", tur:"isyan", b:"Bâbek Azerbaycan'da isyan etti", kaynak:"TDV: babek", gun:"816 — yıl" },
     { kimlik:"m-020961", odak_yer:["Kaleybar (Bezz/Badhdh)"], t:"0837-08-26", tur:"savas", b:"Afşin Bezz'i aldı (Taberî; Yakubi 15 Ağustos)", kaynak:"TDV: babek" },
-    { kimlik:"m-020962", odak_yer:["Sâmerrâ"], t:"0838-01-04", tur:"son", b:"Bâbek Sâmerrâ'da idam edildi; isyan bitti", kaynak:"TDV: babek (3 Safer 223)" }
   ] },
 { id:"memuni-harezm", ad:"Me'mûnîler (Gürgenç Hârezmşahları)", tur:"hanedanlik", bolge:"orta-asya",
   f:"0995-02-05", t:"1017-05-30", baskent:"Gürgenç (Köhne Ürgenç)", boya_gerekli:true,
@@ -21769,7 +21718,6 @@ window.DEVLETLER = [
 { id:"osrhoene", ad:"Osrhoene (Edessa) Krallığı", tur:"krallik", bolge:"mezopotamya", f:"-0131-01-01", t:"0242-01-01", kesinlik:{f: "yil", t: "yil"}, baskent:"Edessa (Urfa)", ozet:"Abgar hanedani; Roma vasali, 244'te eyalet. [Künye ucu doğrulaması: f=MÖ 132 Segal ile BİREBİR (kral listesinin ilk girdisi; 'dikkatle'). t: Segal'ın listesi 242'de biter (Abgar X); atlas MS 244 (Vikipedi: Gordianus III 238-244). Roma 212-214'te Abgar IX'u devirdi; Maʿnu IX (214-40) ve Abgar X bu dönemde tâbi/kalıntı hükümdar. 242 mi 244 mü: Segal 242; ikinci kaynak okunamadı.]", kaynak:"Encyclopaedia Iranica, 'Abgar' (J. B. Segal; Vol. I/2, 210-213) — https://www.iranicaonline.org/articles/abgar/ (okundu, Wayback): kral listesi 'the early names and dates should be regarded with caution': Aryu 132-127 B.C. ... Abgar X Frahad 240-42 · Encyclopaedia Iranica, 'Edessa' (okundu): Seleukos gücü II. yy sonunda çökünce küçük krallık",
   kronoloji:[
     { kimlik:"m-019768", odak_yer:["Urfa"], t:"-0131-01-01", tur:"kurulus", b:"Osrhoene (Edessa) Krallığı: başlangıç", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (Aryu, 132-127 B.C.; ... Maʿnu IX, son of Abgar, 214-40; Abgar X Frahad, son of Maʿnu, 240-42 (Iranica, Abgar))", kaynak:"Encyclopaedia Iranica, 'Abgar' (J. B. Segal; Vol. I/2, 210-213) — https://www.iranicaonline.org/articles/abgar/ (okundu, Wayback): kral listesi 'the early names and dates should be regarded with caution': Aryu 132-127 B.C. ... Abgar X Frahad 240-42 · Encyclopaedia Iranica, 'Edessa' (okundu): Seleukos gücü II. yy sonunda çökünce küçük krallık" },
-    { kimlik:"m-020008", odak_yer:["Urfa"], t:"0242-01-01", tur:"son", b:"Osrhoene (Edessa) Krallığı: sona erer", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (Aryu, 132-127 B.C.; ... Maʿnu IX, son of Abgar, 214-40; Abgar X Frahad, son of Maʿnu, 240-42 (Iranica, Abgar))", kaynak:"Encyclopaedia Iranica, 'Abgar' (J. B. Segal; Vol. I/2, 210-213) — https://www.iranicaonline.org/articles/abgar/ (okundu, Wayback): kral listesi 'the early names and dates should be regarded with caution': Aryu 132-127 B.C. ... Abgar X Frahad 240-42 · Encyclopaedia Iranica, 'Edessa' (okundu): Seleukos gücü II. yy sonunda çökünce küçük krallık" }
   ] },
 { id:"kerma-erken", ad:"Erken ve Orta Kerma Krallığı", tur:"krallik", bolge:"misir-sudan", f:"-2449-01-01", t:"-1749-01-01", kesinlik:{f: "yuzyil", t: "yuzyil"}, baskent:"Kerma", ozet:"Kerma kültürünün merkezî krallığa dönüşen Erken/Orta evresi; Klasik Kerma ile sürer. [Künye ucu doğrulaması: Atlas Erken+Orta Kerma = f -2499 (MÖ 2500), t -1749 (MÖ 1750). Bonnet misyonu Erken Kerma'yı MÖ 2450'de başlatıyor (atlas 50 yıl erken, yüzyıl düzeyinde kabul edilebilir) ve Orta Kerma'yı 1750'de bitiriyor → t BİREBİR. Klasik Kerma 1750-1480 atlasın dışında. 'Erken Kerma'nın krallık oluşu' sayfada tartışılmıyor (kentin kuruluşu 2450 civarı).]", kaynak:"Kerma arkeoloji misyonu (Ch. Bonnet, Cenevre Üniv.), 'History' — https://kerma.ch/en/history/ (okundu, curl): 'Early Kerma (circa 2450-2050 B.C.), Middle Kerma (circa 2050-1750 B.C.) and Classic Kerma (circa 1750-1480 B.C.)'; Mısır işgali 1480-1080",
   kronoloji:[
@@ -21814,8 +21762,6 @@ window.DEVLETLER = [
   ] },
 { id:"cheng-han", ad:"Cheng-Han (成漢)", tur:"krallik", bolge:"dogu-asya", f:"0304-01-01", t:"0347-01-01", baskent:"Chengdu", ozet:"Li Xiong'un kurduğu Cheng (304) ve Han (338) devleti; Huan Wen tarafından yıkıldı. [DEVLET-LISTESI 2. tur, doğrulama: okundu. Li Xiong 304'te Cheng kralı, 306'da imparator. | f: 永興元年 Li Xiong 成都王 (304); Li Te 太安元年(302) isyan. t: 穆帝永和三年(347) 滅. Adlar: 成(304-338) → 漢 (338). Jin shu: Li Te'den 6 hükümdar, 46 yıl.]", kaynak:"Fang Xuanling vd., Jin shu, juan 121 «Zaiji 21: Li Xiong» (以永興元年僭稱成都王，赦其境內，建元為建興…李特以惠帝太安元年起兵，至此六世，凡四十六年，以穆帝永和三年滅) — zh.wikisource.org/wiki/晉書/卷121 (okundu)",
   kronoloji:[
-    { kimlik:"m-020059", odak_yer:["Çengdu (Chengdu)"], t:"0304-01-01", tur:"kurulus", b:"Cheng-Han (成漢): başlangıç", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (kaynak: Fang Xuanling vd., Jin shu, juan 121 «Zaiji 21: Li Xiong» (以永興元年僭稱成都王，赦其境內，建元為建興…李特以惠帝太安元年起兵，至此六世，凡四十六年，以穆帝永和三年滅) — zh.wikisource.org/wiki/晉書/卷121 (okundu))", kaynak:"Fang Xuanling vd., Jin shu, juan 121 «Zaiji 21: Li Xiong» (以永興元年僭稱成都王，赦其境內，建元為建興…李特以惠帝太安元年起兵，至此六世，凡四十六年，以穆帝永和三年滅) — zh.wikisource.org/wiki/晉書/卷121 (okundu)" },
-    { kimlik:"m-020099", odak_yer:["Çengdu (Chengdu)"], t:"0347-01-01", tur:"son", b:"Cheng-Han (成漢): sona erer", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (kaynak: Fang Xuanling vd., Jin shu, juan 121 «Zaiji 21: Li Xiong» (以永興元年僭稱成都王，赦其境內，建元為建興…李特以惠帝太安元年起兵，至此六世，凡四十六年，以穆帝永和三年滅) — zh.wikisource.org/wiki/晉書/卷121 (okundu))", kaynak:"Fang Xuanling vd., Jin shu, juan 121 «Zaiji 21: Li Xiong» (以永興元年僭稱成都王，赦其境內，建元為建興…李特以惠帝太安元年起兵，至此六世，凡四十六年，以穆帝永和三年滅) — zh.wikisource.org/wiki/晉書/卷121 (okundu)" }
   ] },
 { id:"onceki-yan", ad:"Önceki Yan (前燕)", tur:"krallik", bolge:"dogu-asya", f:"0337-01-01", t:"0370-12-11", baskent:"Longcheng → Ye", ozet:"Murong Huang'ın Yan kralı ilanı (337); Önceki Qin'in Ye'yi alışı (370). [DEVLET-LISTESI 2. tur, doğrulama: okundu. Murong Hui'den beri yarı bağımsız. | Jin shu 111: Murong Wei 11 yıl, 太和五年(370) 滅 (t=370 doğrulandı); Murong Jun 升平四年(360)? Metin: 升平四年 僭即皇帝位, 建熙 (Murong Wei dönemi karışık okuma; bu satır Murong Jun'un 皇帝 ilanı olarak 352 yerine 360 verir — çelişki, f için yıl seçilmedi). 337 (Murong Huang 燕王) bu sayfada yok. | DÜZELTME: yukarıdaki '升平四年 僭即皇帝位, 建熙' satırı Murong Wei'nin (360) tahta çıkışıdır; Muro]", kaynak:"Fang Xuanling vd., Jin shu, juan 109 «Zaiji 9: Murong Huang» (皝於是以咸康三年僭即王位，赦其境內) ve juan 111 (暐…以海西公太和五年滅，通廆、皝凡八十五年) — zh.wikisource.org/wiki/晉書/卷109, 卷111 (okundu)",
   kronoloji:[
@@ -21844,7 +21790,6 @@ window.DEVLETLER = [
   ] },
 { id:"maitraka", ad:"Maitraka Hanedanı (Valabhi)", tur:"hanedanlik", bolge:"guney-asya", f:"0465-01-01", t:"0766-01-01", baskent:"Valabhi", ozet:"Bhatarka ile Valabhi merkezli; Arap istilasıyla düştü. [DEVLET-LISTESI 2. tur, doğrulama: okundu. Majumdar III: Bhatarka'nın tarihi 465-475 arasında (en geç 475; Dronasimha 502 yazıtı; Parnadatta Surashtra valisi 455-56); Maitraka generali Skanda-gupta'nın ölümünde (467) fiilen bağımsızlaştı, ama Gupta üstünlüğü ≈550'ye kadar tanındı. Son bilinen kral Siladitya VII 766-67'de tahtta; 783'te Saurashtra'da Varaha/Jayavaraha hüküm sürüyor → Maitraka gücü 766-783 arasında bitti, Valabhi şehri bu sı]", kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India after the Break-up of the Gupta Empire: Valabhi» (s. 60-63) ve «The Maitrakas of Valabhi» bölümü (Bhatarka 465-475; Siladitya VII 766-67)",
   kronoloji:[
-    { kimlik:"m-020205", odak_yer:["Bombay"], t:"0465-01-01", tur:"kurulus", b:"Maitraka Hanedanı (Valabhi): başlangıç", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (kaynak: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage0)", kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India after the Break-up of the Gupta Empire: Valabhi» (s. 60-63) ve «The Maitrakas of Valabhi» bölümü (Bhatarka 465-475; Siladitya VII 766-67)" },
     { kimlik:"m-020812", odak_yer:["Bombay"], t:"0766-01-01", tur:"son", b:"Maitraka Hanedanı (Valabhi): sona erer", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (kaynak: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage0)", kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India after the Break-up of the Gupta Empire: Valabhi» (s. 60-63) ve «The Maitrakas of Valabhi» bölümü (Bhatarka 465-475; Siladitya VII 766-67)" }
   ] },
 { id:"etrusk-tarquinia", ad:"Tarquinia (Tarchna) Şehir Devleti", tur:"sehir-devleti", bolge:"italya", f:"-0699-01-01", t:"-0280-01-01", baskent:"Tarquinia", ozet:"Etrüsk Dodekapolisi'nin en eski ve dinî açıdan en önemli şehri; MÖ 4. yy savaşları sonrası Roma'ya boyun eğdi. [DEVLET-LISTESI 2. tur, doğrulama: okundu. Bitiş kesinleşmedi: MÖ 351 ateşkes, MÖ 311-308 savaş, MÖ 308 barış. MÖ ~281'e kadar kısmi özerklik de savunulur. [Tur2: taslak t degeri: -0307-01-01] [Tur2] Taslak t=-0307 (308 MÖ) yerine Treccani 281 MÖ (=-0280). 351 MÖ'deki 40 yıllık ateşkes bu turda okunmadı.]", kaynak:"Treccani, Enciclopedia on line, 'Tarquinia' (https://www.treccani.it/enciclopedia/tarquinia/): «Dalla metà dell'8° sec. a.C. si registra una decisa crescita demografica e culturale»; «Dopo l'inizio del 5° sec. la sua potenza cominciò a declinare»; Roma ile 358-51 savaşları, «dopo una definitiva sconfitta nel 281 a.C., entrò nell'orbita di Roma, come stato federato».",
@@ -21946,7 +21891,7 @@ window.DEVLETLER = [
   kesinlik:{"f": "yil", "t": "yil"},
   boya_gerekli:true,
   ic_not:"VERI-MS1-1281 · DEVLET-LISTESI devri · doğrulama: kismen-okundu · Taslak değeri: 742-1066. TDV: Ebû Kurre'nin Sufrî imamlığı 765 (Tilimsan merkezli, 767-776 Berberî isyanı); IX. yy'da Benî İfren İdrîsî hâkimiyetini kabul etti (kesintili); Yaʿlâ b. Muhammed (Fâtımî karşısında) İfkân emirliğini kurdu, 958'de öldürüldü; Şâle emirliği 1066 Murâbıt. Vikipedi: Tilimsan İfrenî hanedanı 950-1066 ya da 742-1066 diye çelişik; Ya'lâ'nın ölümü 954 (Ravdü'l-Kırtâs) / 958 (İbn Haldûn). Bu kayıt sürekli tek devlet değil, ardışık İfrenî emirliklerinin zarfıdır; 765-IX. yy ile 929-958 İfkân/Tilimsan emirliği ayrı dönemler olarak bölünebilir. Sala için ayrı kayıt eklendi.",
-  kronoloji:[{ kimlik:"m-020808", odak_yer:["Tilimsan"], t:"0765-01-01", kesinlik:"yil", tur:"kurulus", b:"Yıfrenîler (Benî Yıfren - Tilimsan/Sala) kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Sabri Hizmetli, 'İFREN (Benî İfren)', TDV İslâm Ansiklopedisi (https://islamansiklopedisi.org.tr/ifren-beni-ifren) — Ebû Kurre 148/765'te imam ilan etti; Yaʿlâ b. Muhammed İfkân emirliği 958'de Cevher'in elinde öldü; Şâle emirliği 1066'da Murâbıtlar'ca sona erdi (okundu)" }, { kimlik:"m-022047", odak_yer:["Tilimsan"], t:"1066-01-01", kesinlik:"yil", tur:"son", b:"Yıfrenîler (Benî Yıfren - Tilimsan/Sala) sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Sabri Hizmetli, 'İFREN (Benî İfren)', TDV İslâm Ansiklopedisi (https://islamansiklopedisi.org.tr/ifren-beni-ifren) — Ebû Kurre 148/765'te imam ilan etti; Yaʿlâ b. Muhammed İfkân emirliği 958'de Cevher'in elinde öldü; Şâle emirliği 1066'da Murâbıtlar'ca sona erdi (okundu)" }] },
+  kronoloji:[ { kimlik:"m-022047", odak_yer:["Tilimsan"], t:"1066-01-01", kesinlik:"yil", tur:"son", b:"Yıfrenîler (Benî Yıfren - Tilimsan/Sala) sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Sabri Hizmetli, 'İFREN (Benî İfren)', TDV İslâm Ansiklopedisi (https://islamansiklopedisi.org.tr/ifren-beni-ifren) — Ebû Kurre 148/765'te imam ilan etti; Yaʿlâ b. Muhammed İfkân emirliği 958'de Cevher'in elinde öldü; Şâle emirliği 1066'da Murâbıtlar'ca sona erdi (okundu)" }] },
 { id:"sahra-sanhaca",
   ad:"Sahra Sanhâceleri / Evdeguşt Emirliği",
   tur:"konfederasyon",
@@ -22777,7 +22722,7 @@ window.DEVLETLER = [
   kesinlik:{"f": "yil", "t": "yil"},
   boya_gerekli:true,
   ic_not:"VERI-MS1-1281 · DEVLET-LISTESI devri · doğrulama: kismen-okundu · Li Keyong: Jin Wang 902; 908 öldü; Li Cunxu Sonraki Tang'ı 923'te kurdu. | Li Keyong 晉王 unvanını Tang Zhaozong'dan aldı (Ouyang juan 4); yıl/gün bu sayfada okunmadı (mevcut f=902 taslak). t=923: Li Cunxu 同光元年 國號唐 (juan 5).",
-  kronoloji:[{ kimlik:"m-021136", odak_yer:["Taiyuan"], t:"0896-01-01", tur:"kurulus", b:"Jin (Li Keyong, Shatuo prensliği): Tang Li Keyong'u Jin Wang (Prens) yaptı", kaynak:"Sima Guang, Zizhi tongjian, juan 260 (zh.wikisource.org/wiki/資治通鑑/卷260, okundu): «乙未，進李克用爵晉王» (乾寧二年 12. ay; Jülyen 0896-01-01)" }, { kimlik:"m-021283", odak_yer:["Taiyuan"], t:"0923-01-01", kesinlik:"yil", tur:"son", b:"Jin (Li Keyong, Shatuo prensliği) sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Ouyang Xiu, Xin Wudai shi, juan 4 «Zhuangzong shang» (昭宗…拜克用忠正平難功臣，封晉王) — zh.wikisource.org/wiki/新五代史/卷04 (okundu)" }] },
+  kronoloji:[ { kimlik:"m-021283", odak_yer:["Taiyuan"], t:"0923-01-01", kesinlik:"yil", tur:"son", b:"Jin (Li Keyong, Shatuo prensliği) sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Ouyang Xiu, Xin Wudai shi, juan 4 «Zhuangzong shang» (昭宗…拜克用忠正平難功臣，封晉王) — zh.wikisource.org/wiki/新五代史/卷04 (okundu)" }] },
 { id:"qi-li-maozhen",
   ad:"Qi (Li Maozhen, 岐)",
   tur:"prenslik",
@@ -22790,7 +22735,7 @@ window.DEVLETLER = [
   kesinlik:{"f": "yil", "t": "yil"},
   boya_gerekli:true,
   ic_not:"VERI-MS1-1281 · DEVLET-LISTESI devri · doğrulama: kismen-okundu · Sonraki Tang'a 924'te. | Li Maozhen 岐王 (Tang Zhaozong);梁 kurulunca imparator ilan etmedi, 岐王 olarak kaldı; 同光二年(924) öldü (Ouyang). f=901/902 ve t=924 sınırları bu sayfada yıl olarak okunmadı; 924'te oğlu Congyan Later Tang'a tabi.",
-  kronoloji:[{ kimlik:"m-021164", odak_yer:["Fengxiang (Baoji)"], t:"0901-01-01", kesinlik:"yil", tur:"kurulus", b:"Qi (Li Maozhen, 岐) kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Ouyang Xiu, Xin Wudai shi, juan 40 «Li Maozhen» (封岐王…梁太祖即位…茂貞不能稱帝，但稱岐王…同光二年，以疾卒) — zh.wikisource.org/wiki/新五代史/卷40 (okundu)" }, { kimlik:"m-021288", odak_yer:["Fengxiang (Baoji)"], t:"0924-01-01", kesinlik:"yil", tur:"son", b:"Qi (Li Maozhen, 岐) sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Ouyang Xiu, Xin Wudai shi, juan 40 «Li Maozhen» (封岐王…梁太祖即位…茂貞不能稱帝，但稱岐王…同光二年，以疾卒) — zh.wikisource.org/wiki/新五代史/卷40 (okundu)" }] },
+  kronoloji:[{ kimlik:"m-021164", odak_yer:["Fengxiang (Baoji)"], t:"0901-01-01", kesinlik:"yil", tur:"kurulus", b:"Qi (Li Maozhen, 岐) kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Ouyang Xiu, Xin Wudai shi, juan 40 «Li Maozhen» (封岐王…梁太祖即位…茂貞不能稱帝，但稱岐王…同光二年，以疾卒) — zh.wikisource.org/wiki/新五代史/卷40 (okundu)" }, ] },
 { id:"zhao-wang-rong",
   ad:"Zhao (Wang Rong, 趙)",
   tur:"prenslik",
@@ -22803,7 +22748,7 @@ window.DEVLETLER = [
   kesinlik:{"f": "yil", "t": "yil"},
   boya_gerekli:true,
   ic_not:"VERI-MS1-1281 · DEVLET-LISTESI devri · doğrulama: kismen-okundu · Zayıf: Tang'a bağlı prenslik. | Wang Rong Zhenzhou/Zhao: 趙王; 天祐七年(910) Tang takvimine geri döndü, Li Cunxu ile ittifak; t=921 (Wang Deming isyanı) okunmadı.",
-  kronoloji:[{ kimlik:"m-021192", odak_yer:["Zhengding"], t:"0907-01-01", kesinlik:"yil", tur:"kurulus", b:"Zhao (Wang Rong, 趙) kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Xue Juzheng vd., Jiu Wudai shi (974), juan 54 «Wang Rong» (鎔復奉唐朝正朔，稱天祐七年…遣大將王德明率三十七都從莊宗征伐) — zh.wikisource.org/wiki/舊五代史/卷54 (okundu)" }, { kimlik:"m-021275", odak_yer:["Zhengding"], t:"0921-01-01", kesinlik:"yil", tur:"son", b:"Zhao (Wang Rong, 趙) sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Xue Juzheng vd., Jiu Wudai shi (974), juan 54 «Wang Rong» (鎔復奉唐朝正朔，稱天祐七年…遣大將王德明率三十七都從莊宗征伐) — zh.wikisource.org/wiki/舊五代史/卷54 (okundu)" }] },
+  kronoloji:[{ kimlik:"m-021192", odak_yer:["Zhengding"], t:"0907-01-01", kesinlik:"yil", tur:"kurulus", b:"Zhao (Wang Rong, 趙) kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Xue Juzheng vd., Jiu Wudai shi (974), juan 54 «Wang Rong» (鎔復奉唐朝正朔，稱天祐七年…遣大將王德明率三十七都從莊宗征伐) — zh.wikisource.org/wiki/舊五代史/卷54 (okundu)" }, ] },
 { id:"yan-liu-shouguang",
   ad:"Yan (Liu Shouguang, 燕)",
   tur:"imparatorluk",
@@ -22816,7 +22761,7 @@ window.DEVLETLER = [
   kesinlik:{"f": "ay", "t": "yil"},
   boya_gerekli:true,
   ic_not:"VERI-MS1-1281 · DEVLET-LISTESI devri · doğrulama: kismen-okundu · Kısa; Sonraki Tang yıktı. | taslak değeri: f=0911-01-01 | f: 守光自號大燕皇帝 乾化元年八月 (911-08). t=913 (Zhou Dewei fethi) okunmadı.",
-  kronoloji:[{ kimlik:"m-021225", odak_yer:["Pekin (Hanbalık)"], t:"0911-08-01", tur:"kurulus", b:"Yan (Liu Shouguang, 燕) kuruldu / ilk kaynaklı tanık", kaynak:"Ouyang Xiu, Xin Wudai shi, juan 39 «Liu Shouguang» (守光遂以梁乾化元年八月，自號大燕皇帝，改元曰應天) — zh.wikisource.org/wiki/新五代史/卷39 (okundu)" }, { kimlik:"m-021229", odak_yer:["Pekin (Hanbalık)"], t:"0913-01-01", tur:"son", b:"Yan (Liu Shouguang, 燕) sona erdi", kaynak:"Ouyang Xiu, Xin Wudai shi, juan 39 «Liu Shouguang» (守光遂以梁乾化元年八月，自號大燕皇帝，改元曰應天) — zh.wikisource.org/wiki/新五代史/卷39 (okundu)" }] },
+  kronoloji:[{ kimlik:"m-021225", odak_yer:["Pekin (Hanbalık)"], t:"0911-08-01", tur:"kurulus", b:"Yan (Liu Shouguang, 燕) kuruldu / ilk kaynaklı tanık", kaynak:"Ouyang Xiu, Xin Wudai shi, juan 39 «Liu Shouguang» (守光遂以梁乾化元年八月，自號大燕皇帝，改元曰應天) — zh.wikisource.org/wiki/新五代史/卷39 (okundu)" }, ] },
 { id:"dongdan",
   ad:"Dongdan (Doğu Dan) Krallığı",
   tur:"krallik",
@@ -24360,20 +24305,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "f yıl «大業末»dan (~617) çıkarıldı. t: Jiu Tang shu juan 2: olay 貞觀二年四月 丙申'den sonra (= 628-05-28 alt sınır) ve 5. aydan önce; hassasiyet ay. Girdi t=0628-01-01 yıl taslağıydı. Yerleşim noktası yok (Shuofang koordinatı için çift tanık bulunamadı): bölge boyanmaz.",
   kronoloji: [
-    { kimlik:"m-020482", odak_yer:["Xiazhou"], 
-      t: "0617-01-01",
-      tur: "kurulus",
-      b: "Liang Shidu Shuofang'da isyan edip Liang imparatorluğunu ilan etti",
-      kaynak: "Jiu Tang shu juan 56 — okundu",
-      kesinlik: "yil"
-    },
-    { kimlik:"m-020517", odak_yer:["Xiazhou"], 
-      t: "0628-05-28",
-      tur: "son",
-      b: "Liang Shidu amcaoğlu Luoren tarafından öldürüldü; Shuofang Tang'a geçti",
-      kaynak: "Jiu Tang shu juan 2 ve 56 — okundu",
-      kesinlik: "ay"
-    }
   ]
 },
 {
@@ -24393,13 +24324,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "f: 大業十三年正月 = Çin 1. ayının başı (617-02-10, ortalama yeni ay hesabı); girdi f=0617-01-01 taslaktı. t: 己未 = 621-05-28 (Jülyen); Xia kalıntıları (Qi Shanxing) ve Liu Heita ayaklanması bu tarihten sonra da sürdü (bu oturumda kaynaklanmadı). Jiu Tang shu juan 1 Dou'nun \"Xia Kralı\" unvanını 武德三年 olarak verir, juan 54 ise 武德元年 kış gündönümü: çelişki ic_not'ta.",
   kronoloji: [
-    { kimlik:"m-020485", odak_yer:["Leshou"], 
-      t: "0617-02-10",
-      tur: "kurulus",
-      b: "Dou Jiande Leshou yakınında \"Changle Kralı\" oldu",
-      kaynak: "Jiu Tang shu juan 54 — okundu",
-      kesinlik: "ay"
-    },
   ]
 },
 {
@@ -25047,18 +24971,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "f=0644: ilk Çin elçiliği 644-45; aralığın ilk yılı. 689-692 arası Srivijaya'ya katılma bu künyenin ömrünü KESER mi? Coedès'e göre Malayu 1281 öncesi de Srivijaya'nın içinde; 1286 yazıtı Malayu kralını (Tribhuvanaraja) tekrar özerk gösterir (Cava Kertanagara'nın himayesinde). Bu künye 689-692 → ~1286 arası Srivijaya içinde 'uyku'dadır; t=1347 (Adityavarman'ın Malayupura'daki son anılışı) girdi taslağıdır ve Pagaruyung'a (1281-) süreklilik göstermez; ATLAS KARARI: 689 sonrası aralık ya Srivijaya künyesine (devam) ya da Melayu'ya yazılır.",
   kronoloji: [
-    { kimlik:"m-020586", odak_yer:["Jambi"], 
-      t: "0644-01-01",
-      tur: "kurulus",
-      b: "Mo-lo-yu (Malayu) Çin'e ilk elçilik (644-45)",
-      kaynak: "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-7: «In 644-45 ... the New History of the T'ang mentions the first embassy of Mo-lo-yu.»"
-    },
-    { kimlik:"m-020658", odak_yer:["Jambi"], 
-      t: "0689-01-01",
-      tur: "bolunme",
-      b: "Malayu, Srivijaya tarafından yutuldu (689-692 aralığı)",
-      kaynak: "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-7: «between 689 and 692 Malayu was absorbed by Shih-li-fo-shih (Srivijaya)»"
-    }
   ]
 },
 {
@@ -25382,12 +25294,6 @@ window.DEVLETLER = [
       b: "Mi-ch'en kralı Çin sarayına elçi gönderdi (ilk tarihli tanık)",
       kaynak: "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «the kingdom of Mi-ch'en, which sent an embassy to China in 805»"
     },
-    { kimlik:"m-020957", odak_yer:["Pegu (Bago)"], 
-      t: "0835-01-01",
-      tur: "son",
-      b: "Mi-ch'en Nanzhao saldırısıyla yıkıldı",
-      kaynak: "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «Mi-chen, whose king secured recognition from China in 805, was in 835 destroyed by Nanchao»"
-    }
   ],
   boya_gerekli: true
 },
@@ -25658,12 +25564,6 @@ window.DEVLETLER = [
       kaynak: "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Dynasties of South India»: \"He mentions his contemporary, king Achchutavikranta of the Kalabhrakula, as ruling over the Chola country from Kaveripatnam.\"",
       kesinlik: "yuzyil"
     },
-    { kimlik:"m-020432", odak_yer:["Kaveripattinam"], t: "0590-01-01",
-      tur: "son",
-      b: "Pandya Kadungon ve Pallava Simhavishnu Kalabhra egemenliğini kırdı",
-      kaynak: "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Dynasties of South India»: \"The emancipation of the Pandya country from the Kalabhra interregnum by Kadungon must have been effected towards the close of the sixth century A.D.\"",
-      kesinlik: "onyil"
-    }
   ]
 },
 {
@@ -25941,12 +25841,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "f \"shortly after 1157\" (alt sınır). Lahor 11. yy sonundan beri Gazneli ailesinin fiilî merkezidir (Majumdar V); atlas Lahor zinciri 1013-1186 `gazneli` olarak yazılı: 1157-1186 diliminin bu kimliğe çevrilmesi önerilir. Sahip kimliği `gazneli` ile bu kimliğin çakışması beyan edilir.",
   kronoloji: [
-    { kimlik:"m-022651", odak_yer:["Lahor"], 
-      t: "1157-01-01",
-      tur: "kurulus",
-      b: "Hüsrev Şah Gazne'den çıkarılıp Lahor'a çekildi",
-      kaynak: "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Punjab under the Yamini Dynasty»: \"Shortly after A.D. 1157 Khusrav Shah was driven out of Ghazni by the Ghuzz (Turks), and Ghazni was lost to the Mahmudi dynasty for ever\""
-    },
   ]
 },
 {
@@ -26077,13 +25971,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "f=0500-01-01 UFUK SINIR İŞARETİDİR: Rai hanedanının başlangıcı kaynakta YOK (Çaç-nâme Sahiras'ın babası Sahasi Rai'yi anar, tarih vermez). t=0640: Çaç-nâme Çaç'ın cülusunu 602 verir (Majumdar 'palpably wrong' der); bir Arap kroniği 622; Hiuen Tsang Sind kralını 'Sudra' diye anlattığı için Brahman Çaç'ın cülusu 640 SONRASINA konur — Majumdar'ın değerlendirmesi, kesin yıl değil (ONYIL). Sahiras'ın Nimruz kralıyla savaşta ölümü '7. yüzyıl başı'. Hiuen Tsang Sindhu'yu bağımsız bir krallık ve üç bağımlı devletli olarak anlatır; Harşa'nın onu yıktığı rivayeti kalıcı etki bırakmadı. `cac-sind` (f=0640) ardılıdır.",
   kronoloji: [
-    { kimlik:"m-020572", odak_yer:["Aror (Alor, Rohri yakını)"], 
-      t: "0640-01-01",
-      tur: "son",
-      b: "Brahman Çaç Rai tahtını ele geçirdi (Çaç hanedanı)",
-      kaynak: "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: \"the accession of the Brahmin Chach must be placed later than A.D, 640\"",
-      kesinlik: "onyil"
-    }
   ]
 },
 {
@@ -26370,14 +26257,6 @@ window.DEVLETLER = [
       kesinlik: "yil",
       gun: "-0103-01-01"
     },
-    { kimlik:"m-020596", odak_yer:["Andican","Fergana"], 
-      t: "0649-01-01",
-      tur: "son",
-      b: "Fergana'nın son yerli hükümdarı Göktürklerle savaşta öldü",
-      kaynak: "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «hânedanın son hükümdarı 649 yılında Göktürkler’le yapılan bir savaşta öldürüldü»",
-      kesinlik: "yil",
-      gun: "0649-01-01"
-    }
   ]
 },
 {
@@ -26690,13 +26569,6 @@ window.DEVLETLER = [
       kaynak: "TDV İslâm Ansiklopedisi, «Bulgar» md. (Nuri Yüce, 1992), https://islamansiklopedisi.org.tr/bulgar: «Yenilen Kutrigurlar’dan 2000 kadar aile savaş sonrasında (482) Bizans’ın hizmetine girerek»",
       kesinlik: "yil"
     },
-    { kimlik:"m-020381", odak_yer:["Tanais (Don ağzı)"], 
-      t: "0559-01-01",
-      tur: "son",
-      b: "Bulgarlar Avarlar’ın idaresine girdi",
-      kaynak: "TDV İslâm Ansiklopedisi, «Bulgar» md. (Nuri Yüce, 1992), https://islamansiklopedisi.org.tr/bulgar: «Bulgarlar VI. yüzyılda … Avarlar’ın idaresine girdiler (559).»",
-      kesinlik: "yil"
-    }
   ]
 },
 {
@@ -26789,13 +26661,6 @@ window.DEVLETLER = [
       kaynak: "Wei shu juan 102 «Xiyu» (Wikisource 魏書/卷102; Beishi’den tamamlanmış), https://zh.wikisource.org/wiki/魏書/卷102: «焉耆國，在車師南，都員渠城，白山南七十里，漢時舊國也。»",
       kesinlik: "onyil"
     },
-    { kimlik:"m-020588", odak_yer:["Karaşar"], 
-      t: "0644-11-05",
-      tur: "son",
-      b: "Guo Xiaoke Yanqi’yi yıkıp kral Tuqizhi’yi esir aldı",
-      kaynak: "Jiu Tang shu juan 3 «Taizong ji xia» (Wikisource 舊唐書/卷3), https://zh.wikisource.org/wiki/舊唐書/卷3: «安西都護郭孝恪帥師滅焉耆，執其王突騎支送行在所。»",
-      kesinlik: "ay"
-    }
   ]
 },
 {
@@ -27013,13 +26878,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "f: Hicrî 306 yılı (Jülyen 0918-06-14 … 0919-06-02; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 918 → kesişimin ilk günü 0918-06-14; gün KAYNAKTA YOK, alt sınırdır. t ÇELİŞKİSİ: TDV fizan aynı maddede hem «XII. yüzyıl başlarına kadar» hem «1190’da Karakuş son verdi» der; yıl veren cümle (1190) esas, girdi taslağı 1172 (kaynaksız) kullanılmadı. Atlasta Zevîle (Zawila) yerleşimi vardır (yama_afrika1.js ile 0500-1281 zinciri).",
   kronoloji: [
-    { kimlik:"m-021263", odak_yer:["Zevîle"], 
-      t: "0918-06-14",
-      tur: "kurulus",
-      b: "Fizan, İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti; aile Zevîle’ye yerleşti",
-      kaynak: "TDV İslâm Ansiklopedisi «FİZAN» (https://islamansiklopedisi.org.tr/fizan) — okundu: «Bölge 306 (918) yılında Berberîler’den İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti»",
-      kesinlik: "yil"
-    },
     { kimlik:"m-022875", odak_yer:["Zevîle (Zawila)"], 
       t: "1190-01-01",
       tur: "son",
@@ -28048,12 +27906,10 @@ window.DEVLETLER = [
   ] },
 { id:"chimei-jianshi", ad:"Kızıl Kaşlılar Rejimi (Jianshi)", tur:"krallik", bolge:"dogu-asya", f:"0025-01-01", t:"0027-01-01", baskent:"Chang'an", ozet:"Chimei isyancılarının Liu Penzi'yi 'Jianshi imparatoru' ilan etmesi. [Künye ucu doğrulaması: f: Liu Penzi 25'te (6. ay) imparator ilan edildi. t: Guangwu Yiyang'da 建武三年 (27) bir 閏月 (artık ay) içinde 丙午 günü Chimei'nin teslimini aldı -> 27. Her iki uç yıl düzeyinde dogrulandi. 'Rejim' = isyan ordusunun taht rejimi; polity-değil riski (Chimei isyanı 18'den beri, sadece 'Jianshi' dönemi 25-27 kaydedilmiş).]", kaynak:"Fan Ye, Hou Han shu, juan 11 «Liu Xuan Liu Penzi liezhuan» — zh.wikisource.org/wiki/後漢書/卷11 (okundu): 六月，遂立盆子爲帝，自號建世元年 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (shang) — zh.wikisource.org/wiki/後漢書/卷1上 (okundu): 建武三年 (27) 閏月 丙午 'Chimei yöneticileri Gaozu mühürüyle teslim oldu' (Yiyang) · Fan Ye, Hou Han shu, juan 11 «Liu Xuan Liu Penzi liezhuan» — zh.wikisource.org/wiki/後漢書/卷11 (okundu): 樊崇乃將盆子及丞相徐宣以下三十餘人肉袒降",
   kronoloji:[
-    { kimlik:"m-019903", odak_yer:["Xi'an"], t:"0025-01-01", tur:"kurulus", b:"Kızıl Kaşlılar Rejimi (Jianshi): başlangıç (六月，遂立盆子爲帝，自號建世元年)", kaynak:"Fan Ye, Hou Han shu, juan 11 «Liu Xuan Liu Penzi liezhuan» — zh.wikisource.org/wiki/後漢書/卷11 (okundu): 六月，遂立盆子爲帝，自號建世元年 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (shang) — zh.wikisource.org/wiki/後漢書/卷1上 (okundu): 建武三年 (27) 閏月 丙午 'Chimei yöneticileri Gaozu mühürüyle teslim oldu' (Yiyang) · Fan Ye, Hou Han shu, juan 11 «Liu Xuan Liu Penzi liezhuan» — zh.wikisource.org/wiki/後漢書/卷11 (okundu): 樊崇乃將盆子及丞相徐宣以下三十餘人肉袒降" },
     { kimlik:"m-019907", odak_yer:["Xi'an"], t:"0027-01-01", tur:"son", b:"Kızıl Kaşlılar Rejimi (Jianshi): sona erer (赤眉望見震怖，遣使乞降。丙午，赤眉君臣面縛)", kaynak:"Fan Ye, Hou Han shu, juan 11 «Liu Xuan Liu Penzi liezhuan» — zh.wikisource.org/wiki/後漢書/卷11 (okundu): 六月，遂立盆子爲帝，自號建世元年 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (shang) — zh.wikisource.org/wiki/後漢書/卷1上 (okundu): 建武三年 (27) 閏月 丙午 'Chimei yöneticileri Gaozu mühürüyle teslim oldu' (Yiyang) · Fan Ye, Hou Han shu, juan 11 «Liu Xuan Liu Penzi liezhuan» — zh.wikisource.org/wiki/後漢書/卷11 (okundu): 樊崇乃將盆子及丞相徐宣以下三十餘人肉袒降" }
   ] },
 { id:"chengjia-gongsun-shu", ad:"Chengjia (成家, Gongsun Shu)", tur:"krallik", bolge:"dogu-asya", f:"0025-01-01", t:"0036-01-01", baskent:"Chengdu", ozet:"Gongsun Shu'nun Sichuan'da kendini imparator ilan ettiği devlet; Doğu Han (Guangwu) tarafından yıkıldı. [Künye ucu doğrulaması: f: Hou Han shu 13: Gongsun Shu önce 蜀王 (Gengshi dönemi), 建武元年 4. ay (25) imparator, devlet adı 成家 -> f=25 doğrulandi. t: Hou Han shu 1 (xia) 建武十二年 11. ay 戊寅 Wu Han Chengdu önünde Gongsun Shu'yu yendi, Shu yaralanıp ölür; 辛巳 Chengdu yağmalanır -> t=36. Gün adayı: ganzhi 戊寅 = Jülyen 0036-12-24 (veya 0036-10-25); 11. ay Aralık'a denk gelir ama ay eşlemesi doğrulanmadı, bu yüzden yıl düzeyi. 'Wei Xiao' (Wei Xiao ile Gongsun Shu aynı juan) bağlı değil; polity sürekli.]", kaynak:"Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 自立為蜀王，都成都 … 建武元年四月，遂自立為天子，號成家 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (xia) — zh.wikisource.org/wiki/後漢書/卷1下 (okundu): 冬十一月戊寅，吳漢、臧宮與公孫述戰於成都，大破之。述被創，夜死。辛巳，吳漢屠成都 · Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 十二年，述弟恢及子婿史興並為大司馬吳漢…所破，戰死",
   kronoloji:[
-    { kimlik:"m-019904", odak_yer:["Çengdu (Chengdu)"], t:"0025-01-01", tur:"kurulus", b:"Chengjia (成家, Gongsun Shu): başlangıç (建武元年四月，遂自立為天子，號成家)", kaynak:"Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 自立為蜀王，都成都 … 建武元年四月，遂自立為天子，號成家 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (xia) — zh.wikisource.org/wiki/後漢書/卷1下 (okundu): 冬十一月戊寅，吳漢、臧宮與公孫述戰於成都，大破之。述被創，夜死。辛巳，吳漢屠成都 · Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 十二年，述弟恢及子婿史興並為大司馬吳漢…所破，戰死" },
     { kimlik:"m-019908", odak_yer:["Çengdu (Chengdu)"], t:"0036-01-01", tur:"son", b:"Chengjia (成家, Gongsun Shu): sona erer (冬十一月戊寅…述被創，夜死。辛巳，吳漢屠成都)", kaynak:"Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 自立為蜀王，都成都 … 建武元年四月，遂自立為天子，號成家 · Fan Ye, Hou Han shu, juan 1 «Guangwu di ji» (xia) — zh.wikisource.org/wiki/後漢書/卷1下 (okundu): 冬十一月戊寅，吳漢、臧宮與公孫述戰於成都，大破之。述被創，夜死。辛巳，吳漢屠成都 · Fan Ye, Hou Han shu, juan 13 «Wei Xiao Gongsun Shu liezhuan» — zh.wikisource.org/wiki/後漢書/卷13 (okundu): 十二年，述弟恢及子婿史興並為大司馬吳漢…所破，戰死" }
   ] },
 { id:"gongsun-liaodong", ad:"Gongsun Liaodong Yönetimi (Yan)", tur:"krallik", bolge:"dogu-asya", f:"0189-01-01", t:"0238-09-19", baskent:"Xiangping (Liaoyang)", ozet:"Gongsun Du'dan itibaren bağımsız Liaodong yönetimi; Gongsun Yuan 237'de 'Yan' kralı ilan etti; Sima Yi MS 238'de yıktı. [Künye ucu doğrulaması: f=189 (中平六年) Chen Shou'nun kendi hükmü. t=238: Sima Yi 景初二年 (238) baharında sefere çıktı; Xiangping kuşatması, 8. ay ganzhi 丙寅 (Jülyen 0238-09-03) ve 壬午 (0238-09-19) günleri; Gongsun Yuan ve oğlu 壬午'da öldürüldü. t_iso gün düzeyi ganzhi aritmetiğiyle (ay=8 -> Eylül) verilmiştir; Çin ayı->Jülyen eşlemesi Academia Sinica ile doğrulanmadı => yıl düzeyi güvenli, gün 'aday'. Yan unvanı 景初元年 (237) Gongsun Yuan. Hakimiyet 'Du->Kang->Gongsun Yuan' üç kuşak.]", kaynak:"Chen Shou, Sanguo zhi, Wei shu 8 «Er Gongsun Tao Si Zhang zhuan» — zh.wikisource.org/wiki/三國志/卷08 (okundu): 始度以中平六年據遼東，至淵三世，凡五十年而滅 · Chen Shou, Sanguo zhi, Wei shu 8 «Er Gongsun Tao Si Zhang zhuan» — zh.wikisource.org/wiki/三國志/卷08 (okundu): 二年春，遣太尉司馬宣王徵淵 … 八月丙寅夜，大流星…墜襄平城東南。壬午，淵眾潰…斬淵父子 · Chen Shou, Sanguo zhi, Wei shu 8 «Er Gongsun Tao Si Zhang zhuan» — zh.wikisource.org/wiki/三國志/卷08 (okundu): 景初元年…淵遂自立為燕王",
@@ -28073,13 +27929,10 @@ window.DEVLETLER = [
   ] },
 { id:"onceki-qin", ad:"Önceki Qin (前秦)", tur:"krallik", bolge:"dogu-asya", f:"0351-01-01", t:"0394-01-01", baskent:"Chang'an", ozet:"Fu Jian'ın 'Tian Wang' ilanı (351); Fei River yenilgisi (383); Fu Deng'in ölümü (394). [Künye ucu doğrulaması: Kurucu Fu Jian = 苻健 (Jin); 苻堅 ayrı kişi (Qin'in 4. hükümdarı, 357-385). f: Fu Jian 永和七年 (351) Qin Kralı/Tian Wang (Jin shu 8 ve 112) -> dogrulandi (imparatorluk unvanı 352). t: Fu Deng 394'te Yao Xing'ce öldürüldü; oğlu Fu Chong Huangzhong'da bir süre 'imparator' sürdürdü (Jin shu 9) -> künye devlet merkezi olarak 394; Fu Chong'un kalıntısı 394-395 arası, Qifu Qiangui'ce yok (Jin shu 125 bunu okundu; yıl metinde yok). Fei Nehri 383 sonrası fiili bölünme.]", kaynak:"Fang Xuanling vd., Jin shu, juan 112 — zh.wikisource.org/wiki/晉書/卷112 (okundu) «Zaiji 12 Fu Jian (苻健)»: 永和七年，僭稱天王、大單于…建元皇始…置百官于長安 · Fang Xuanling vd., Jin shu, juan 8 — zh.wikisource.org/wiki/晉書/卷008 (okundu): 永和七年 苻健僭稱王，國號秦; 永和八年 僭帝號于長安 · Fang Xuanling vd., Jin shu, juan 9 — zh.wikisource.org/wiki/晉書/卷009 (okundu) (Xiaowu di ji) 太元十九年: 苻登爲姚興所殺，登太子崇奔于湟中，僭稱皇帝",
   kronoloji:[
-    { kimlik:"m-020106", odak_yer:["Xi'an"], t:"0351-01-01", tur:"kurulus", b:"Önceki Qin (前秦): başlangıç (永和七年，僭稱天王、大單于，赦境內死罪，建元皇始)", kaynak:"Fang Xuanling vd., Jin shu, juan 112 — zh.wikisource.org/wiki/晉書/卷112 (okundu) «Zaiji 12 Fu Jian (苻健)»: 永和七年，僭稱天王、大單于…建元皇始…置百官于長安 · Fang Xuanling vd., Jin shu, juan 8 — zh.wikisource.org/wiki/晉書/卷008 (okundu): 永和七年 苻健僭稱王，國號秦; 永和八年 僭帝號于長安 · Fang Xuanling vd., Jin shu, juan 9 — zh.wikisource.org/wiki/晉書/卷009 (okundu) (Xiaowu di ji) 太元十九年: 苻登爲姚興所殺，登太子崇奔于湟中，僭稱皇帝" },
     { kimlik:"m-020135", odak_yer:["Xi'an"], t:"0394-01-01", tur:"son", b:"Önceki Qin (前秦): sona erer (苻登爲姚興所殺，登太子崇奔于湟中，僭稱皇帝)", kaynak:"Fang Xuanling vd., Jin shu, juan 112 — zh.wikisource.org/wiki/晉書/卷112 (okundu) «Zaiji 12 Fu Jian (苻健)»: 永和七年，僭稱天王、大單于…建元皇始…置百官于長安 · Fang Xuanling vd., Jin shu, juan 8 — zh.wikisource.org/wiki/晉書/卷008 (okundu): 永和七年 苻健僭稱王，國號秦; 永和八年 僭帝號于長安 · Fang Xuanling vd., Jin shu, juan 9 — zh.wikisource.org/wiki/晉書/卷009 (okundu) (Xiaowu di ji) 太元十九年: 苻登爲姚興所殺，登太子崇奔于湟中，僭稱皇帝" }
   ] },
 { id:"kuzey-liang", ad:"Kuzey Liang (北涼)", tur:"krallik", bolge:"dogu-asya", f:"0397-01-01", t:"0439-01-01", baskent:"Zhangye → Guzang", ozet:"Duan Ye (397) ve Juqu Mengxun (401) yönetimi; Kuzey Wei fethi (439). [Künye ucu doğrulaması: f: Duan Ye Liangzhou Mu olarak 397 (Longfei 2 yılı Shenxi 1 yapıldı; Jin shu 10 隆安元年 = 397) -> dogrulandi. Atlas ozeti 'Duan Ye 397 + Juqu Mengxun 401': Mengxun 401'de Duan Ye'yi öldürdü (隆安五年). t: Wei Shu 4: 太延五年 (439) 9. ay Juqu Muqian teslim, Guzang düştü -> dogrulandi. Kalıntı: Juqu Wuhui/Anzhou 439-460 (Gaochang) ayrı hat, bu künyenin dışında. Day: 9. ay丙戌 (Wei shu).]", kaynak:"Fang Xuanling vd., Jin shu, juan 129 — zh.wikisource.org/wiki/晉書/卷129 (okundu) «Zaiji 29 Juqu Mengxun»: 推光建康太守段業為使持節、大都督、龍驤大將軍、涼州牧、建康公，改呂光龍飛二年為神璽元年 · Fang Xuanling vd., Jin shu, juan 10 — zh.wikisource.org/wiki/晉書/卷010 (okundu): 隆安元年 光建康太守段業自號涼州牧; 隆安五年 沮渠蒙遜殺段業，自號大都督、北涼州牧 · Wei Shou, Wei shu, juan 4 shang «Shizu ji» 太延五年: 九月丙戌…牧犍與左右文武五千人面縛軍門 — zh.wikisource.org/wiki/魏書/卷4上 (okundu)",
   kronoloji:[
-    { kimlik:"m-020141", odak_yer:["Zhangye"], t:"0397-01-01", tur:"kurulus", b:"Kuzey Liang (北涼): başlangıç (改呂光龍飛二年為神璽元年)", kaynak:"Fang Xuanling vd., Jin shu, juan 129 — zh.wikisource.org/wiki/晉書/卷129 (okundu) «Zaiji 29 Juqu Mengxun»: 推光建康太守段業為使持節、大都督、龍驤大將軍、涼州牧、建康公，改呂光龍飛二年為神璽元年 · Fang Xuanling vd., Jin shu, juan 10 — zh.wikisource.org/wiki/晉書/卷010 (okundu): 隆安元年 光建康太守段業自號涼州牧; 隆安五年 沮渠蒙遜殺段業，自號大都督、北涼州牧 · Wei Shou, Wei shu, juan 4 shang «Shizu ji» 太延五年: 九月丙戌…牧犍與左右文武五千人面縛軍門 — zh.wikisource.org/wiki/魏書/卷4上 (okundu)" },
-    { kimlik:"m-020177", odak_yer:["Zhangye"], t:"0439-01-01", tur:"son", b:"Kuzey Liang (北涼): sona erer (是日，牧犍與左右文武五千人面縛軍門)", kaynak:"Fang Xuanling vd., Jin shu, juan 129 — zh.wikisource.org/wiki/晉書/卷129 (okundu) «Zaiji 29 Juqu Mengxun»: 推光建康太守段業為使持節、大都督、龍驤大將軍、涼州牧、建康公，改呂光龍飛二年為神璽元年 · Fang Xuanling vd., Jin shu, juan 10 — zh.wikisource.org/wiki/晉書/卷010 (okundu): 隆安元年 光建康太守段業自號涼州牧; 隆安五年 沮渠蒙遜殺段業，自號大都督、北涼州牧 · Wei Shou, Wei shu, juan 4 shang «Shizu ji» 太延五年: 九月丙戌…牧犍與左右文武五千人面縛軍門 — zh.wikisource.org/wiki/魏書/卷4上 (okundu)" }
   ] },
 { id:"hu-xia", ad:"Hu Xia (胡夏)", tur:"krallik", bolge:"dogu-asya", f:"0407-01-01", t:"0431-01-01", baskent:"Tongwancheng", ozet:"Helian Bobo'nun Xiongnu devleti; Tuyuhun'un yıkışı (431). [Künye ucu doğrulaması: f: Jin shu 130 ve Jin shu 10 (義熙三年 6. ay) -> 407 iki juan'da dogrulandi. t: Wei shu 4: Helian Ding 神䴥四年 (431) 6. ay Tuyuhun Murong Gui'ye esir düştü; Xia'nın son hükümdarı -> 431. Ek: Helian Chang'ın 428'de Tongwancheng düşmesi (始光四年) ve Helian Ding'in Pingliang'da devamı (428-431) künye için 'Xia 428'e kadar' alternatifi gerektirir; atlas 431 son hükümdarın düşüşüne denk.]", kaynak:"Fang Xuanling vd., Jin shu, juan 130 — zh.wikisource.org/wiki/晉書/卷130 (okundu) «Zaiji 30 Helian Bobo»: 義熙三年，僭稱天王、大單于…建元曰龍昇…國稱大夏 · Fang Xuanling vd., Jin shu, juan 10 — zh.wikisource.org/wiki/晉書/卷010 (okundu) (An di ji) 義熙三年: 六月，姚興將赫連勃勃僭稱天王于朔方，國號夏 · Wei Shou, Wei shu, juan 4 shang 神䴥四年: 六月，赫連定北襲沮渠蒙遜，為吐谷渾慕璝所執 — zh.wikisource.org/wiki/魏書/卷4上 (okundu)",
   kronoloji:[
