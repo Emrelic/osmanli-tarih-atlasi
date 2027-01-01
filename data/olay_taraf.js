@@ -987,7 +987,7 @@ window.OLAY_TARAF = {
  "0998-01-03|Ebü'l-Hasan Ali Arslan Han öldü; Karahanlılar Ali ve Hasan kolu olmak üzere iki kol hâlinde sürdü": ["karahanli"],
  "0998-03-03|Mahmud kardeşi İsmâil'i yenerek Gazneli tahtına çıktı": ["gazneli"],
  "0998-08-01|Sâmânî sürgününden dönen Kābûs, Mecdüddevle'yi yenerek Cürcân'daki Ziyârî tahtını geri alır (Şaban 388 / Ağustos 998).": ["ziyari","buveyhi"],
- "0999-10-14|Karahanlı İlig Han Nasr Buhara'ya girdi; Sâmânî ailesi Özkent'e sürüldü, devlet fiilen sona erdi": ["karahanli","samani"],
+ "0999-10-23|Karahanlı İlig Han Nasr Buhara'ya girdi; Sâmânî ailesi Özkent'e sürüldü, devlet fiilen sona erdi": ["karahanli","samani"],
  "0999-11-01|Halife Kādir-Billâh Mahmud'un saltanatını tasdik edip ona Yemînüddevle lakabını verdi": ["abbasi","gazneli"],
  "1000-01-01|Althing, Hristiyanlığı resmî din olarak kabul etti": ["izlanda-serbest-devleti"],
  "1000-01-01|Doge Pietro II Orseolo Dalmaçya şehirlerini boyunduruk altına alıp 'Dalmaçya Dükü' oldu": ["venedik","hirvatistan-kralligi"],

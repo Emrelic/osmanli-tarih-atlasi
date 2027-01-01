@@ -504,12 +504,12 @@
   {
    "kimlik": "m-004098",
    "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
-   "t": "0999-10-14"
+   "t": "0999-10-23"
   },
   {
    "kimlik": "m-004094",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
-   "t": "0999-10-01"
+   "t": "0999-10-23"
   },
   {
    "kimlik": "m-017556",
@@ -650,11 +650,6 @@
    "kimlik": "m-015015",
    "dosya": "data/olaylar.js",
    "t": "1827-10-20"
-  },
-  {
-   "kimlik": "m-976004",
-   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
-   "t": "1860-03-18"
   },
   {
    "kimlik": "m-006411",
@@ -1020,6 +1015,11 @@
    "kimlik": "m-967008",
    "dosya": "data/olaylar_p0057.js",
    "t": "1920-07-26"
+  },
+  {
+   "kimlik": "m-004097",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0999-10-23"
   }
  ],
  "silinen": [
@@ -1258,8 +1258,6 @@
   "m-020968",
   "m-015018",
   "m-027210",
-  "m-015653",
-  "m-027725",
   "m-006390",
   "m-022981",
   "m-024225",

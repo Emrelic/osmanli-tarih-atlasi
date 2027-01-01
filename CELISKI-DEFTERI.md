@@ -3729,3 +3729,9 @@ m-006821: TDV «Eyyûbîler» (kayıttaki alıntı): 24 Şubat 1229 · m-023141 
 
 ## Ç-IKIZ-0101-5 (İzladi Derbendi muharebesi: gün ve sonuç, 1 Ocak 2027)
 m-009605 (Osmanlı listesi): Osmanlı savunması geçitte tutundu; TDV «Murad II» (kayıttaki alıntı) haçlıların durdurulduğunu, 24 Kasım 1443 gününü verir · m-024522 (macaristan künyesi): Osmanlı kuvvetleri bozguna uğradı; kayıttaki dayanak TDV «İzladi» ve «Macaristan», gün 12 Aralık 1443 (Cîmpeanu 2024, Babinger). KARAR: AÇIK; gün önceki hakemle 12 Aralık, sonuç anlatısı çelişik olduğu için birleştirilmedi.
+
+## Ç-IKIZ-0101-6 (Buhara'nın Karahanlılarca alınışı, 999; 1 Ocak 2027)
+m-004098 14 Ekim, m-004094 1 Ekim (ikisi de ay yer tutucusu) · TDV «Karahanlılar», «Fergana», «Sâmânîler» (kayıttaki alıntılar): Zilkade 389 / Ekim 999, gün yok · V. V. Barthold, Turkestan (1968), böl. II: Pazartesi, 23 Ekim 999 · A. Duman, Gaziantep Üniversitesi SBD 12/1 (2013): 10 Zilkade 389. KARAR: KAPANDI; 16.12.2026 hakem sonucu (denetim/T2-CIKTI-34.tsv) uygulandı: 23 Ekim 999 (m-004098, m-004094, m-004097 ve on yerleşim ucu). Kaynaklar bu turda yeniden açılmadı.
+
+## Ç-IKIZ-0101-7 (Château-Gaillard'ın düşüşü, 1 Ocak 2027)
+m-006411 metni: kuşatma Nisan 1204'te bitti · silinen m-006390 (kayıttaki dayanak yalnız Britannica): Mart 1204. KARAR: AÇIK; akademik kaynak okunmadı, kalan metin değişmedi.
