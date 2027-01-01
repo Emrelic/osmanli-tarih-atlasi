@@ -4506,3 +4506,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-307 (01.01.2027, HAVVA, harita gezisi): m-025923 (Karnatik, 1690): Vellor ve Arkot Bâbürlü, yalnız Kançipuram Karnatik. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-308 (01.01.2027, HAVVA, harita gezisi): m-026292 (Vellor): 1760'ta İngiliz'e geçiyor, madde doğrudan ilhakı 1801 diyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-309 (01.01.2027, HAVVA, harita gezisi): m-027468 (Cammu-Keşmir, 1845): Gulâb Singh'in İngiliz'e desteği yalnız yasak kaynağa dayanıyor, akademik kaynak gerekiyor. Denenmedi.
+- [ ] B-GEZI-HAVVA-3112-310 (01.01.2027, HAVVA, harita gezisi): m-027132 (Orta Amerika, 1821): Honduras ve El Salvador 1821-1823 arası beyanlı boşluk, Meksika İmparatorluğu'na katılma haritada yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-311 (01.01.2027, HAVVA, harita gezisi): m-025040 (Purepeça, 1522): metin "Temmuz 1522" diyor, madde günü 1 Ocak. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-312 (01.01.2027, HAVVA, harita gezisi): m-024513 (Mayapan, 1441): Maya boyasında ince boyasız kamalar var, nedeni ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-313 (01.01.2027, HAVVA, harita gezisi): Tututepec iki künyede: tututepec (1100-1522) ve tututepec-krallik (1281-1522) aynı devlet. Birleştirme kararı gerekiyor, düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-314 (01.01.2027, HAVVA, harita gezisi): Azcapotzalco: yerleşim noktası veride yok. Eklenmedi.
