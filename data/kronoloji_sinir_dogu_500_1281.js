@@ -583,13 +583,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Tianfu 2 = 902 (aynı sayfada «天復二年» ile bağlı); ay/gün kaynakta yok.",
   "sinir_id": []
  },
- { "kimlik":"m-003319","toprak":true, 
+ { "kimlik":"m-003319", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Şankaravarman öldü; Takka-land Thakkiya ailesine bırakıldı, Siyâlkot'un sahibi kaynaklarda kayboldu»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0902-01-01",
   "devlet": "utpala-kesmir",
   "taraflar": [
    "utpala-kesmir"
   ],
-  "b": "Şankaravarman öldü; Takka-land Thakkiya ailesine bırakıldı, Siyâlkot'un sahibi kaynaklarda kayboldu",
+  "b": "Şankaravarman öldü; Takka-land Thakkiya ailesine bırakıldı",
   "tur": "toprak-kayip",
   "onem": 3,
   "dunya": 1,
@@ -609,7 +609,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Gün yok; 902 hükümdarlık sonu (onyil).",
   "sinir_id": []
  },
- { "kimlik":"m-003367", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)",
+ { "kimlik":"m-003367", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101 düzeltme: önceki metin «shu Ling\" ve Min Kralı (閩王) unvanını verdi; Fuzhou Büyük Valilik (Dadudufu) yapıldı. (Fuzhou: Tang Hanedanı → Min Krallığı) ‖ Leshou'nun Tang Hanedanı'ndan sonra kime bağlı olduğu belirsiz. ‖ Xi'an (Chang'an) Tang'dan Sonraki Liang'a geçti.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz",
   "t": "0907-06-01",
   "devlet": "sonraki-liang-5hanedan",
   "taraflar": [
@@ -635,7 +635,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Qinghai valisi Liu Yin Liang’ın kuruluşunda Liang’dan \"Taiwei\" ve \"Shizhong\" unvanları aldı; Liu Yin ve kardeşi Liu Yan \"Liang’ın başlangıcından beri unvan alıp Liang takvimini kullandı\". Guangzhou fiilen kendi valilerince yönetildi. (Kanton (Guangzhou) sahibi tang → sonraki-liang-5hanedan) ‖ Liu Shouguang Liang’ın kuruluş yılında babasını hapsedip Lulong valiliğini ele geçirdi; Youzhou çevresi Tang’ın çöküşünden sonra nominal Liang egemenliğinde (Hebei teftiş görevi, \"Şangfu\" unvan oyunları) ama fiilen bağımsız yönetildi. (Pekin (Hanbalık) sahibi tang → sonraki-liang-5hanedan) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Kaifeng sahibi Tang Hanedani → Sonraki Liang (Bes Hanedan)) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Luoyang sahibi Tang Hanedani → Sonraki Liang (Bes Hanedan)) ‖ Liang, Xiangyang’ın Jingnan’daki işgalcisi Zhao Kuangming’i sürünce Gao Jixing’i Jingnan valisi yaptı; Jiangling o sırada \"yalnız tek kent\" idi. Jingnan Liang’ın vassalı sayıldı (haraç kesintileriyle). (Jingzhou sahibi Tang Hanedani → Sonraki Liang (Bes Hanedan)) ‖ Liang Tang’ı yıkınca Wang Jian Liang’ın elçisini kabul etmedi ve Chengdu merkezli Sichuan’da bağımsız kaldı; aynı yıl (907-11-03) imparator ilan etti, Önceki Shu bu devletin resmî adıdır. (Çengdu (Chengdu) sahibi tang → onceki-shu) ‖ Tang’ın ortadan kalkmasıyla Chengde valisi Wang Rong’un yönetimindeki Zhenzhou (Zhengding) ve çevresi Zhao Prensliği olarak kaldı; Wang Rong Liang’dan \"Şangşu Ling\" unvanı aldı. (Zhengding sahibi Tang Hanedani → Zhao (Wang Rong, 趙)) ‖ Liang kurulunca Zhenhai–Zhendong valisi Qian Liu Wuyue Kralı (吳越王) ve Huainan valisi oldu; Hangzhou merkezli Wuyue Krallığı Tang sonrası bağımsız bir krallık olarak sürdü. (Hangzhou sahibi Tang Hanedani → Wuyue Krallığı) ‖ Tang’ın çöküşünde Liang, Wu’an valisi Ma Yin’e \"Shizhong–Zhongshu Ling\" ve Chu Kralı (楚王) unvanını verdi; Tanzhou (Changsha) Chu’nun merkezi olarak kaldı. (Changsha sahibi Tang Hanedani → Chu (Ma Chu) Krallığı) ‖ Tang’ın çöküşünde Liang Fujian valisi Wang Shenzhi’ye \"Zhongshu Ling\" ve Min Kralı (閩王) unvanını verdi; Fuzhou Büyük Valilik (Dadudufu) yapıldı. (Fuzhou sahibi Tang Hanedani → Min Krallığı) ‖ Leshou yerleşiminin sahibi Tang Hanedani iken sahipsiz kaldı (beyanlı boşluk). ‖ Xi'an (Chang'an) yerleşiminin sahibi Tang iken Sonraki Liang oldu. Ayrıntı ve kaynak aşağıdadır.", "d": "Qinghai valisi Liu Yin Liang’ın kuruluşunda Liang’dan \"Taiwei\" ve \"Shizhong\" unvanları aldı; Liu Yin ve kardeşi Liu Yan \"Liang’ın başlangıcından beri unvan alıp Liang takvimini kullandı\". Guangzhou fiilen kendi valilerince yönetildi. (Kanton (Guangzhou): Tang → Sonraki Liang) ‖ Liu Shouguang Liang’ın kuruluş yılında babasını hapsedip Lulong valiliğini ele geçirdi; Youzhou çevresi Tang’ın çöküşünden sonra nominal Liang egemenliğinde (Hebei teftiş görevi, \"Şangfu\" unvan oyunları) ama fiilen bağımsız yönetildi. (Pekin (Hanbalık): Tang → Sonraki Liang) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Kaifeng: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Luoyang: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Liang, Xiangyang’ın Jingnan’daki işgalcisi Zhao Kuangming’i sürünce Gao Jixing’i Jingnan valisi yaptı; Jiangling o sırada \"yalnız tek kent\" idi. Jingnan Liang’ın vassalı sayıldı (haraç kesintileriyle). (Jingzhou: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Liang Tang’ı yıkınca Wang Jian Liang’ın elçisini kabul etmedi ve Chengdu merkezli Sichuan’da bağımsız kaldı; aynı yıl (907-11-03) imparator ilan etti, Önceki Shu bu devletin resmî adıdır. (Çengdu (Chengdu): Tang → Önceki Shu) ‖ Tang’ın ortadan kalkmasıyla Chengde valisi Wang Rong’un yönetimindeki Zhenzhou (Zhengding) ve çevresi Zhao Prensliği olarak kaldı; Wang Rong Liang’dan \"Şangşu Ling\" unvanı aldı. (Zhengding: Tang Hanedanı → Zhao (Wang Rong, 趙)) ‖ Liang kurulunca Zhenhai–Zhendong valisi Qian Liu Wuyue Kralı (吳越王) ve Huainan valisi oldu; Hangzhou merkezli Wuyue Krallığı Tang sonrası bağımsız bir krallık olarak sürdü. (Hangzhou: Tang Hanedanı → Wuyue Krallığı) ‖ Tang’ın çöküşünde Liang, Wu’an valisi Ma Yin’e \"Shizhong–Zhongshu Ling\" ve Chu Kralı (楚王) unvanını verdi; Tanzhou (Changsha) Chu’nun merkezi olarak kaldı. (Changsha: Tang Hanedanı → Chu (Ma Chu) Krallığı) ‖ Tang’ın çöküşünde Liang Fujian valisi Wang Shenzhi’ye \"Zhongshu Ling\" ve Min Kralı (閩王) unvanını verdi; Fuzhou Büyük Valilik (Dadudufu) yapıldı. (Fuzhou: Tang Hanedanı → Min Krallığı) ‖ Leshou'nun Tang Hanedanı'ndan sonra kime bağlı olduğu belirsiz. ‖ Xi'an (Chang'an) Tang'dan Sonraki Liang'a geçti.",
+  "ic_not_ham_d":"Qinghai valisi Liu Yin Liang’ın kuruluşunda Liang’dan \"Taiwei\" ve \"Shizhong\" unvanları aldı; Liu Yin ve kardeşi Liu Yan \"Liang’ın başlangıcından beri unvan alıp Liang takvimini kullandı\". Guangzhou fiilen kendi valilerince yönetildi. (Kanton (Guangzhou) sahibi tang → sonraki-liang-5hanedan) ‖ Liu Shouguang Liang’ın kuruluş yılında babasını hapsedip Lulong valiliğini ele geçirdi; Youzhou çevresi Tang’ın çöküşünden sonra nominal Liang egemenliğinde (Hebei teftiş görevi, \"Şangfu\" unvan oyunları) ama fiilen bağımsız yönetildi. (Pekin (Hanbalık) sahibi tang → sonraki-liang-5hanedan) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Kaifeng sahibi Tang Hanedani → Sonraki Liang (Bes Hanedan)) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Luoyang sahibi Tang Hanedani → Sonraki Liang (Bes Hanedan)) ‖ Liang, Xiangyang’ın Jingnan’daki işgalcisi Zhao Kuangming’i sürünce Gao Jixing’i Jingnan valisi yaptı; Jiangling o sırada \"yalnız tek kent\" idi. Jingnan Liang’ın vassalı sayıldı (haraç kesintileriyle). (Jingzhou sahibi Tang Hanedani → Sonraki Liang (Bes Hanedan)) ‖ Liang Tang’ı yıkınca Wang Jian Liang’ın elçisini kabul etmedi ve Chengdu merkezli Sichuan’da bağımsız kaldı; aynı yıl (907-11-03) imparator ilan etti, Önceki Shu bu devletin resmî adıdır. (Çengdu (Chengdu) sahibi tang → onceki-shu) ‖ Tang’ın ortadan kalkmasıyla Chengde valisi Wang Rong’un yönetimindeki Zhenzhou (Zhengding) ve çevresi Zhao Prensliği olarak kaldı; Wang Rong Liang’dan \"Şangşu Ling\" unvanı aldı. (Zhengding sahibi Tang Hanedani → Zhao (Wang Rong, 趙)) ‖ Liang kurulunca Zhenhai–Zhendong valisi Qian Liu Wuyue Kralı (吳越王) ve Huainan valisi oldu; Hangzhou merkezli Wuyue Krallığı Tang sonrası bağımsız bir krallık olarak sürdü. (Hangzhou sahibi Tang Hanedani → Wuyue Krallığı) ‖ Tang’ın çöküşünde Liang, Wu’an valisi Ma Yin’e \"Shizhong–Zhongshu Ling\" ve Chu Kralı (楚王) unvanını verdi; Tanzhou (Changsha) Chu’nun merkezi olarak kaldı. (Changsha sahibi Tang Hanedani → Chu (Ma Chu) Krallığı) ‖ Tang’ın çöküşünde Liang Fujian valisi Wang Shenzhi’ye \"Zhongshu Ling\" ve Min Kralı (閩王) unvanını verdi; Fuzhou Büyük Valilik (Dadudufu) yapıldı. (Fuzhou sahibi Tang Hanedani → Min Krallığı) ‖ Leshou yerleşiminin sahibi Tang Hanedani iken sahipsiz kaldı (beyanlı boşluk). ‖ Xi'an (Chang'an) yerleşiminin sahibi Tang iken Sonraki Liang oldu. Ayrıntı ve kaynak aşağıdadır.", "d": "Qinghai valisi Liu Yin Liang’ın kuruluşunda Liang’dan \"Taiwei\" ve \"Shizhong\" unvanları aldı; Liu Yin ve kardeşi Liu Yan \"Liang’ın başlangıcından beri unvan alıp Liang takvimini kullandı\". Guangzhou fiilen kendi valilerince yönetildi. (Kanton (Guangzhou): Tang → Sonraki Liang) ‖ Liu Shouguang Liang’ın kuruluş yılında babasını hapsedip Lulong valiliğini ele geçirdi; Youzhou çevresi Tang’ın çöküşünden sonra nominal Liang egemenliğinde (Hebei teftiş görevi, \"Şangfu\" unvan oyunları) ama fiilen bağımsız yönetildi. (Pekin (Hanbalık): Tang → Sonraki Liang) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Kaifeng: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Luoyang: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Liang, Xiangyang’ın Jingnan’daki işgalcisi Zhao Kuangming’i sürünce Gao Jixing’i Jingnan valisi yaptı; Jiangling o sırada \"yalnız tek kent\" idi. Jingnan Liang’ın vassalı sayıldı (haraç kesintileriyle). (Jingzhou: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Liang Tang’ı yıkınca Wang Jian Liang’ın elçisini kabul etmedi ve Chengdu merkezli Sichuan’da bağımsız kaldı; aynı yıl (907-11-03) imparator ilan etti, Önceki Shu bu devletin resmî adıdır. (Çengdu (Chengdu): Tang → Önceki Shu) ‖ Tang’ın ortadan kalkmasıyla Chengde valisi Wang Rong’un yönetimindeki Zhenzhou (Zhengding) ve çevresi Zhao Prensliği olarak kaldı; Wang Rong Liang’dan \"Şangşu Ling\" unvanı aldı. (Zhengding: Tang Hanedanı → Zhao (Wang Rong, 趙)) ‖ Liang kurulunca Zhenhai–Zhendong valisi Qian Liu Wuyue Kralı (吳越王) ve Huainan valisi oldu; Hangzhou merkezli Wuyue Krallığı Tang sonrası bağımsız bir krallık olarak sürdü. (Hangzhou: Tang Hanedanı → Wuyue Krallığı) ‖ Tang’ın çöküşünde Liang, Wu’an valisi Ma Yin’e \"Shizhong–Zhongshu Ling\" ve Chu Kralı (楚王) unvanını verdi; Tanzhou (Changsha) Chu’nun merkezi olarak kaldı. (Changsha: Tang Hanedanı → Chu (Ma Chu) Krallığı) ‖ Tang’ın çöküşünde Liang Fujian valisi Wang Shenzhi’ye \"Zhongshu Ling\" ve Min Kralı (閩王) unvanını verdi; Fuzhou Büyük Valilik (Dadudufu) yapıldı. (Fuzhou: Tang Hanedanı → Min Krallığı) ‖ Leshou'daki Tang Hanedanı yönetimi sona erdi. ‖ Xi'an (Chang'an) Tang'dan Sonraki Liang'a geçti.",
   "kaynak": "Xin Wudai shi, juan 65 «Nan Han shijia» (zh.wikisource.org/wiki/新五代史/卷65; açıldı, okundu): «天祐二年，拜隱節度使。梁開平元年，加檢校太尉、兼侍中。二年，兼靜海軍節度、安南都護。三年，加檢校太師、兼中書令，封南平王。»; «隱、龑自梁初受封爵，禀正朔而已。» ‖ Xin Wudai shi, juan 39 «Liu Shouguang» (zh.wikisource.org/wiki/新五代史/卷39; açıldı, okundu): «梁開平元年，遣李思安攻仁恭，仁恭在大安，守光自外將兵以入，擊走思安，乃自稱盧龍節度使…»; «梁遣閤門使王瞳拜守光河北採訪使。» ‖ Ouyang Xiu vd., Xin Wudai shi, juan 2 «Liang benji er» (zh.wikisource.org/wiki/新五代史/卷02; açıldı, okundu): «夏四月壬戌，更名晃。甲子，皇帝即位。…改元，國號梁。封唐主為濟陰王。升汴州為開封府，建為東都，以唐東都為西都。» ‖ Xin Wudai shi, juan 69 «Jingnan shijia» (zh.wikisource.org/wiki/新五代史/卷69; açıldı, okundu): «梁兵攻破襄州，匡凝奔于吳，匡明奔于蜀，乃以季興為荊南節度觀察留後。開平元年，拜季興節度使。荊南節度十州，當唐之末，為諸道所侵，季興始至，江陵一城而已。» ‖ Xin Wudai shi, juan 63 «Qian Shu shijia» (zh.wikisource.org/wiki/新五代史/卷63; açıldı, okundu): «七年，梁滅唐，遣使者諭建，建拒而不納。…秋九月己亥，建乃即皇帝位。» ‖ Xue Juzheng vd., Jiu Wudai shi, juan 54 «Wang Rong» (zh.wikisource.org/wiki/舊五代史/卷54; açıldı, okundu): «鎔於昭宗朝賜號敦睦保定久大功臣，位至成德軍節度使、守太師、中書令、趙王，梁祖加尚書令。» ‖ Xin Wudai shi, juan 67 «Wuyue shijia» (zh.wikisource.org/wiki/新五代史/卷67; açıldı, okundu): «梁太祖即位，封鏐吳越王兼淮南節度使。客有勸鏐拒梁命者，鏐笑曰：「吾豈失為孫仲謀邪！」遂受之。» ‖ Xin Wudai shi, juan 66 «Chu shijia» (zh.wikisource.org/wiki/新五代史/卷66; açıldı, okundu): «梁太祖即位，殷遣使脩貢，太祖拜殷侍中兼中書令，封楚王。»; «唐拜殷潭州刺史…時乾寧三年也。» ‖ Xin Wudai shi, juan 68 «Min shijia» (zh.wikisource.org/wiki/新五代史/卷68; açıldı, okundu): «唐亡，梁太祖加拜審知中書令，封閩王，升福州為大都督府。» ‖ Takvim: 甲子 (Xin Wudai shi) → Jülyen 0907-06-01 | BOŞLUK BEYANI: arandı, bulunamadı: Xin Wudai shi j.2 «Liang benji 2» (zh.wikisource.org/wiki/新五代史/卷02; açıldı, okundu): «夏四月壬戌，更名晃。甲子，皇帝即位.» (Tang’ın sonu 907-06-01 Jülyen, 甲子 çevrimi); ancak 907–960 arasında Leshou’nun (Ying/Shen zhou çevresi; Song shi j.86, Hejian fu: «樂壽，望。至道三年，自深州來隸。» = Song’da Shen zhou’ya bağlıydı) sahibi (Liang / Zhao–Chengde / Yan / Jin–Shatuo / Sonraki Tang…) yer-özgü bir tanıkla bulunamadı; açılan sayfalar (Song shi, Jin shi, Yuan shi, Ming shi, Xin Wudai shi benji) Leshou’yu Wudai dönemi için adlandırmıyor; Zizhi tongjian sayfaları kısmi geldi. Sahibi belirsiz, haritada delik olarak kalır (beyanlı). ‖ Ouyang Xiu vd., Xin Wudai shi, juan 2 «Liang benji er» (zh.wikisource.org/wiki/新五代史/卷02; açıldı, okundu): «夏四月壬戌，更名晃。甲子，皇帝即位。…改元，國號梁。封唐主為濟陰王。升汴州為開封府，建為東都，以唐東都為西都。» ‖ bitiş: Xin Wudai shi, juan 3 «Liang benji san» (zh.wikisource.org/wiki/新五代史/卷03; okundu): «戊寅，皇帝崩。梁亡。»; juan 5 «Tang benji» (zh.wikisource.org/wiki/新五代史/卷05; okundu): «冬十月壬申，如鄆州以襲梁。甲戌，取中都。丁丑，取曹州。己卯，滅梁。» | ABİ MERKEZ: Luoyang (hanedan başkenti zinciri; cin2/cin3 yamasındaki aynı devir günleri) — Xi'an (Chang'an)'ın bu hanedanların valiliğine bağlı olduğu varsayımı; şehir adıyla devir kaynağı okunmadı, yerel isyan/özerklik dönemleri ayrıca okunmadı (BEYANLI YAKLAŞIKLIK).",
   "gun": "907 (Kaiping 1), Liang’ın kuruluşu (Jülyen 907-06-01); Liu Yin’in unvanı «梁開平元年…加檢校太尉、兼侍中»",
   "kesinlik": "gun",
@@ -2407,13 +2407,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 丁丑 -> Jülyen 1271-06-23 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1271-06-30",
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Goryeosa 27 Wonjong 12 + Yuanshi 208 (至元八年五月 Jindo alındı)."
  },
- { "kimlik":"m-001632",
+ { "kimlik":"m-001632", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metindeki «519-644 arası Jambi'ye dair kaynak yoktur» çıkarıldı; atlasın boşluğu iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Jambi: Kan-t'o-li'nin son tarihli tanığından sonra sahip kaynaklarda kaybolur (519)»; atlasın boşluğu okur metnine tarihî iddia olarak yazılmaz",
   "t": "0519-01-01",
   "devlet": "__BOSLUK__",
   "taraflar": [
    "kantoli"
   ],
-  "b": "Jambi: Kan-t'o-li'nin son tarihli tanığından sonra sahip kaynaklarda kaybolur (519)",
+  "b": "Jambi: Kan-t'o-li Krallığı'nın bilinen son tarihli kaydı (519)",
   "tur": "siyaset",
   "onem": 2,
   "dunya": 1,
@@ -2425,7 +2425,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Kan-t'o-li'nin Jambi merkezli olduğu varsayımı (Coedès 'may have') ve son tarihli tanık 519 (Vijayavarman'ın elçiliği); 519-644 arası Jambi'ye dair kaynak yoktur.",
+  "d": "Vijayavarman 519 yılında Çin'e elçi gönderdi; bu, Kan-t'o-li Krallığı'nın bilinen son tarihli kaydıdır. Krallığın merkezinin Jambi olduğu bir varsayımdır (Coedès).",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IV-3: «His son, Vijayavarman, sent an embassy to China in 519.»",
   "gun": "519 (yıl)",
   "kesinlik": "yil",
@@ -2665,7 +2665,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Aralık ilk yılı alındı; kaynakta 'merkezi Jambi' ifadesi."
  },
- { "kimlik":"m-002966",
+ { "kimlik":"m-002966", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «' der. Halin'in sonraki sahibi kaynaklarda yoktur. ‖ 832'de Nanzhao Pyu başkenti Halin'i yağmalayıp 3000 Pyu'yu götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der — Prome'nin sonraki sahibi 1044 öncesi kaynakta yoktur.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz | DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin « başkenti Halin'i yağmalayıp 3000 esiri Yunnanfu'ya götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der. ‖ 832'de Nanzhao Pyu başkenti Halin'i yağmalayıp 3000 Pyu'yu götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der.»", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Halin: Nanzhao başkenti yağmaladı, 3000 Pyu esir alındı (832); sahip kaynaklardan kaybolur»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz",
   "t": "0832-01-01",
   "devlet": "__BOSLUK__",
   "taraflar": [
@@ -2673,7 +2673,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "halin",
    "sri-ksetra"
   ],
-  "b": "Halin: Nanzhao başkenti yağmaladı, 3000 Pyu esir alındı (832); sahip kaynaklardan kaybolur",
+  "b": "Halin: Nanzhao başkenti yağmaladı, 3000 Pyu esir alındı (832)",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -2685,7 +2685,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "832'de 'Man isyancıları' (muhtemelen Nanzhao) Pyu başkenti Halin'i yağmalayıp 3000 esiri Yunnanfu'ya götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der. Halin'in sonraki sahibi kaynaklarda yoktur. ‖ 832'de Nanzhao Pyu başkenti Halin'i yağmalayıp 3000 Pyu'yu götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der — Prome'nin sonraki sahibi 1044 öncesi kaynakta yoktur.",
+  "d": "832'de «Man isyancıları» (muhtemelen Nanzhao) Pyu başkenti Halin'i yağmalayıp 3000 esiri Yunnanfu'ya götürdü; Hall «Pyu devleti burada mı bitti? Duyduğumuz son haber bu» der. Prome'de de Pyu dönemi bununla biter sayılır.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «In 832, it abducted three thousand Pyus from the population of the capital Ha-lin to populate the eastern capital of Nanchao, Cha-tung» · Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «Was this the end of the Pyu kingdom? It is the last we hear of it.» ‖ Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «Was this the end of the Pyu kingdom? It is the last we hear of it.» · Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «This was the beginning of the Pyu decline.»",
   "gun": "832 (yıl); gün yok",
   "kesinlik": "yil",
@@ -2770,14 +2770,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "BEYANLI YAKLAŞIKLIK: Prome'nin geçiş günü kaynakta yok; 1077 üst sınırdır."
  },
- { "kimlik":"m-005110","toprak":true, 
+ { "kimlik":"m-005110", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Nakhon Pathom: Dvaravati dönemi sona eriyor (1100); sahip kaynaklarda belirsiz»","toprak":true, 
   "t": "1100-01-01",
   "devlet": "__BOSLUK__",
   "taraflar": [
    "angkor-kmer",
    "dvaravati"
   ],
-  "ic_not_ham_b":"Nakhon Pathom: Dvaravati künyesi sona eriyor (1100); sahip kaynaklarda belirsiz", "b": "Nakhon Pathom: Dvaravati dönemi sona eriyor (1100); sahip kaynaklarda belirsiz",
+  "ic_not_ham_b":"Nakhon Pathom: Dvaravati künyesi sona eriyor (1100); sahip kaynaklarda belirsiz", "b": "Nakhon Pathom: Dvaravati dönemi sona eriyor (1100)",
   "tur": "siyaset",
   "onem": 2,
   "dunya": 1,
@@ -2823,13 +2823,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak_turu": "arkeoloji",
   "ic_not": "Sicán kronolojisi atlasin sican kunyesi/ana kron'unda zaten var (1050 baskent, 1100 Gec Sican); burada yalniz Tucume yerlesimine devir bagi. Encyclopedia.com yazari sayfada dogrulanmadi; bagimsiz ikinci akademik kaynak YOK (Shimada birincil yayinlari acilmadi). El Purgatorio 'near Tucume' - Tucume'nin kendisi degil; atlas Tucume noktasi buna ~5 km."
  },
- { "kimlik":"m-005112", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-005112", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «El Tajín devletinin hâkimiyeti sona erdi; kent 1200’e kadar iskânlı, sahibi bilinmiyor — El Tajín»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir» | DOGUASYA4-0101 düzeltme: önceki metin «El Tajín: El Tajín (Totonak) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1100-01-01",
   "devlet": "el-tajin",
   "taraflar": [
    "el-tajin"
   ],
-  "ic_not_ham_b":"El Tajín’in künye sahibi sona erdi; kent 1200’e kadar iskânlı, sahibi bilinmiyor — El Tajín", "b": "El Tajín devletinin hâkimiyeti sona erdi; kent 1200’e kadar iskânlı, sahibi bilinmiyor — El Tajín",
+  "ic_not_ham_b":"El Tajín’in künye sahibi sona erdi; kent 1200’e kadar iskânlı, sahibi bilinmiyor — El Tajín", "b": "El Tajín: devletin hâkimiyeti sona erdi, kentte yaşam 1200'e kadar sürdü",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -2841,7 +2841,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"El Tajín yerleşiminin sahibi El Tajín (Totonak) iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "El Tajín: El Tajín (Totonak) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.",
+  "ic_not_ham_d":"El Tajín yerleşiminin sahibi El Tajín (Totonak) iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "El Tajín'de devletin hâkimiyeti yaklaşık 1100'de sona ermiş sayılır; kent 1200'den sonra terk edildi ve kısmen yıkıldı. Yıl kesin değil.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: 1100–1200 arası kentin sahibi. UNESCO World Heritage List no. 631, «El Tajín, Pre-Hispanic City», https://whc.unesco.org/en/list/631 (açıldı 22.10.2026): «recent research has shown that there was only one phase of occupation lasting from 800 to 1200 A.D. El Tajín was abandoned and partly destroyed after 1200 A.D.»", "ic_not_kaynak":"(atlas el-tajin künyesi t=1100; UNESCO’da polity adı yok)",
   "kesinlik": "yuzyil",
   "sinir_id": []
@@ -3684,13 +3684,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK: Kronik listesi tarihidir; Mrauk U şehri o devirde yok (1430), Arakan merkezi bölgesinin bölge-vekili olarak yazıldı; 1237 öncesi BOŞLUK (kronik hanedan adları atlas kimliği değil).",
   "yer_id": "Mrauk U (Arakan)"
  },
- { "kimlik":"m-001708","toprak":true, 
+ { "kimlik":"m-001708", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «r (yenilgi yılı kaynakta yok, c.530-540 arası onyıl). ‖ Mihirakula c.530 yazıtıyla Gwalior'a dek hükmediyordu; Yaşodharman ve Narasimhagupta karşısında geriledi, Gwalior bir sonraki adlı sahibine (Pratihara, c.815) dek kaynaklarda boşlukta.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Siyâlkot: Alkhon (Mihirakula) hâkimiyeti sona erdi; şehrin sahibi kaynaklarda kayboldu»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0540-01-01",
   "devlet": "alkhon",
   "taraflar": [
    "alkhon"
   ],
-  "b": "Siyâlkot: Alkhon (Mihirakula) hâkimiyeti sona erdi; şehrin sahibi kaynaklarda kayboldu",
+  "b": "Siyâlkot: Alkhon (Mihirakula) hâkimiyeti sona erdi",
   "tur": "toprak-kayip",
   "onem": 3,
   "dunya": 1,
@@ -3703,7 +3703,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281",
    "kuyruk2b"
   ],
-  "d": "Mihirakula Yaşodharman ve Narasimhagupta tarafından yenildi ve Keşmir'e çekildi; Sakala (Siyâlkot) bu andan sonra adlandırılmış bir hükümdara bağlanamıyor (yenilgi yılı kaynakta yok, c.530-540 arası onyıl). ‖ Mihirakula c.530 yazıtıyla Gwalior'a dek hükmediyordu; Yaşodharman ve Narasimhagupta karşısında geriledi, Gwalior bir sonraki adlı sahibine (Pratihara, c.815) dek kaynaklarda boşlukta.",
+  "d": "Mihirakula Yaşodharman ve Narasimhagupta tarafından yenildi ve Keşmir'e çekildi. Yenilginin yılı kesin değil, yaklaşık 530-540 arasıdır. ‖ Mihirakula c.530 yazıtıyla Gwalior'a dek hükmediyordu; Yaşodharman ve Narasimhagupta karşısında geriledi.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Siyâlkot'un 540-883 arası sahibi (polity/hanedan) kaynaklarda adlandırılmıyor. | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), Önsöz (K. M. Munshi): «Mihirakula then fell back on Kashmir which he captured, and died soon after.» (Alkhon'un Pencap'tan çekilişi; gün yok) | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Harsha and his time»: «The most important kingdom in the Punjab is called Cheh-ka, which probably stands for Takka. Its capital was near Sialkot and it extended from the Beas in the east to the Sindhu on the west.» (Xuanzang, 630-644 yolculuğu: Takka devleti VAR ama hanedanı/öncesi-sonrası adlandırılmıyor) | TDV İslâm Ansiklopedisi, «Hindistan», https://islamansiklopedisi.org.tr/hindistan (22.10.2026'da okundu): «başşehri Pencap’taki Siyâlkût’un birkaç mil kuzeyinde bulunan Takkadesa (Tâka)» (Arap coğrafyacıları; IX-X. yy) | Takka'nın 633→883 arası hanedan sürekliliği kaynakta kurulamadı ve atlasta Takka künyesi YOK. Komşu devletlerin sahipliği (Karkota, Gürcara-Pratihâra, Hindu Şâhî) Siyâlkot için kanıtlanamadı; M3 Lalitaditya'nın seferlerini «conventional» sayar. Ufuk: f=0540 = alkhon künyesi t (onyil). ‖ BOŞLUK BEYANI: arandı, bulunamadı: Gwalior'un 540-815 arası sahibi. | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Harsha and his time»: «In Central India there were three states in Bundelkhand, Gwalior, and Ujjain (E. Malava) ruled over by Brahmana kings.» (Xuanzang, 630-644: devlet adı/hanedanı/hükümdarı verilmiyor; Harşa'ya bağlılığı M3'e göre yalnız «assume» düzeyinde) | Komşu devlet sahipliği (Harşa, Yaşovarman, Karkota) Gwalior için kanıtlanamadı", "ic_not_kaynak":"(künye önerisi RAPOR.md) | atlasta bu Brahmana devleti için künye yok.",
   "kesinlik": "yil",
   "gun": "0540-01-01",
@@ -4236,13 +4236,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «Lopburi, away to the north, was to be its capital; eighth-century Mon inscriptions have been found there.» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm V-4: «The inscriptions of Phra Pathom and of Lopburi, in archaic Mon language, prove that the population was basically Mon.»", "ic_not_kaynak":"Lavo künyesi (ms1 dalı): f=0600, baskent Lopburi",
   "sinir_id": []
  },
- { "kimlik":"m-002563","toprak":true, 
+ { "kimlik":"m-002563", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Lalitaditya Yaşovarman'ı yok etti ve kaynaklar onu Kannauj'un efendisi sayar, ancak «conventional account»ın ne kadarının tarihsel olduğu bilinmez; 783'te Indrayudha'ya dek Kannauj sahibi adlandırılamaz.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Keşmir'in Lalitaditya'sı Yaşovarman'ı yendi: Kannauj'un sahibi kaynaklarda kayboldu»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0740-01-01",
   "devlet": "yashovarman-kannauj",
   "taraflar": [
    "yashovarman-kannauj"
   ],
-  "b": "Keşmir'in Lalitaditya'sı Yaşovarman'ı yendi: Kannauj'un sahibi kaynaklarda kayboldu",
+  "b": "Keşmir'in Lalitaditya'sı Yaşovarman'ı yendi",
   "tur": "toprak-kayip",
   "onem": 3,
   "dunya": 1,
@@ -4255,7 +4255,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281",
    "kuyruk2b"
   ],
-  "d": "Lalitaditya Yaşovarman'ı yok etti ve kaynaklar onu Kannauj'un efendisi sayar, ancak «conventional account»ın ne kadarının tarihsel olduğu bilinmez; 783'te Indrayudha'ya dek Kannauj sahibi adlandırılamaz.",
+  "d": "Lalitaditya Yaşovarman'ı yok etti ve kaynaklar onu Kannauj'un efendisi sayar, ancak bu geleneksel anlatının ne kadarının tarihsel olduğu bilinmez.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Kannauj'un 740-783 arası sahibi. | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: «By that victory, Lalitaditya not only made himself master of Kanauj» … «but also acquired the theoretical right of suzerainty over the vast conquests of his late enemy.» (… «It is difficult to say how far this conventional account may be regarded as historically true.» — Karkota'nın Kannauj fiilî hâkimiyeti ve süresi kaynakta kurulamadı, bu yüzden Karkota'ya BAĞLANMADI.) | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Rise and fall of the Pratihara empire»: Jinasena (783): «The first two lines of the verse tell us that in that year Indrayudha was ruling in the north» — 783 sonrası tanık.",
   "kesinlik": "yil",
   "gun": "0740-01-01",
@@ -4528,7 +4528,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not_ham_gun":"9. yüzyılın ikinci yarısı (Majumdar IV; hindu-sahiler künye f=0850 alt sınır)", "gun": "9. yüzyılın ikinci yarısı",
   "ic_not": "Yıl kaynakta yok: 0850-01-01 'ikinci yarı'nın alt sınırıdır; Saffârî 869'dan önce olmalı (TDV 255/869). YÜZYIL hassasiyeti."
  },
- { "kimlik":"m-003181", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «krallarının idaresine yazıldı»", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «hanedan zinciri başlar»",
+ { "kimlik":"m-003181", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «krallarının idaresine yazıldı» | DOGUASYA4-0101 düzeltme: önceki metin «Newar takviminin başlangıcı olan 20 Ekim 879'dan itibaren Nepal vadisi vakayinamelerde adı geçen Thakuri krallarının idaresindeydi; öncesi (750-879) Tibet üstünlüğü altında ve kaynakta sahibi belirsiz.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «hanedan zinciri başlar»",
   "t": "0879-10-20",
   "devlet": "nepal-thakuri",
   "taraflar": [
@@ -4546,7 +4546,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Newar takviminin başlangıcı olan 20 Ekim 879'dan itibaren Nepal vadisi vakayinamelerde adı geçen Thakuri krallarının idaresindeydi; öncesi (750-879) Tibet üstünlüğü altında ve kaynakta sahibi belirsiz.",
+  "d": "Newar takviminin başlangıcı olan 20 Ekim 879'dan itibaren Nepal vadisi vakayinamelerde adı geçen Thakuri krallarının idaresindeydi. Vadi daha önce (750-879) Tibet üstünlüğü altındaydı.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Eastern India during the Pala Period: Nepal»: \"dating from October 20, A.D. 879\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Eastern India during the Pala Period: Nepal»: \"we may regard the Tibetans as having exercised a general supremacy over Nepal\"",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -5480,13 +5480,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002579", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; Habîbî yönetimi haritada ayrı devlet olarak gösterilmez» · «Habîbî yönetimi haritada ayrı devlet olarak gösterilmez.» · «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-002579", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Kafsa: Abdurrahman b. Habîb İfrîkıye’de Emevî merkezinden koptu; sahip kimliği yok»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; Habîbî yönetimi haritada ayrı devlet olarak gösterilmez» · «Habîbî yönetimi haritada ayrı devlet olarak gösterilmez.» · «; harita bu dönemi boş gösterir» | DOGUASYA4-0101 düzeltme: önceki metin « fiilen merkezden koptu. ‖ Abdurrahman b. Habîb 745’te Kayrevan’a hâkim oldu ve II. Mervân’dan vali kabul ettirdi. ‖ Kartaca: Emevî Hilâfeti (Benî Ümeyye) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yıl biliniyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0745-01-01",
   "devlet": "emevi",
   "taraflar": [
    "emevi"
   ],
-  "b": "Kafsa: Abdurrahman b. Habîb İfrîkıye’de Emevî merkezinden koptu; sahip kimliği yok",
+  "b": "Kafsa: Abdurrahman b. Habîb İfrîkıye’de Emevî merkezinden koptu",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -5500,7 +5500,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Abdurrahman b. Habîb 127’de (745) Kayrevan’a hâkim olup II. Mervân’dan vali kabul ettirdi; İfrîkıye fiilen merkezden koptu. Habîbî yönetimi için atlasta devlet kimliği yoktur. ‖ Abdurrahman b. Habîb 745’te Kayrevan’a hâkim oldu ve II. Mervân’dan vali kabul ettirdi; Habîbî yönetimi için devlet kimliği yoktur. ‖ Kartaca yerleşiminin sahibi Emevî Hilâfeti (Benî Ümeyye) iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Abdurrahman b. Habîb 127’de (745) Kayrevan’a hâkim olup II. Mervân’dan vali kabul ettirdi; İfrîkıye fiilen merkezden koptu. ‖ Abdurrahman b. Habîb 745’te Kayrevan’a hâkim oldu ve II. Mervân’dan vali kabul ettirdi. ‖ Kartaca: Emevî Hilâfeti (Benî Ümeyye) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Abdurrahman b. Habîb 127’de (745) Kayrevan’a hâkim olup II. Mervân’dan vali kabul ettirdi; İfrîkıye fiilen merkezden koptu. Habîbî yönetimi için atlasta devlet kimliği yoktur. ‖ Abdurrahman b. Habîb 745’te Kayrevan’a hâkim oldu ve II. Mervân’dan vali kabul ettirdi; Habîbî yönetimi için devlet kimliği yoktur. ‖ Kartaca yerleşiminin sahibi Emevî Hilâfeti (Benî Ümeyye) iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Abdurrahman b. Habîb 127’de (745) Kayrevan’a hâkim olup II. Mervân’dan vali kabul ettirdi; İfrîkıye fiilen merkezden koptu. ‖ Abdurrahman b. Habîb 745’te Kayrevan’a hâkim oldu ve II. Mervân’dan vali kabul ettirdi. ‖ Kartaca: Emevî Hilâfeti yönetimi sona erdi. Yalnız yıl biliniyor.",
   "kaynak": "BOŞLUK BEYANI (abi merkez zinciri): ABİ MERKEZ: Kayrevan (İfrîkıye merkezi) — bağ: TDV kafsa «Hassân, Kafsa’yı İfrîkıye’nin üç bölgesinden birinin merkezi haline getirdi»; BEYANLI YAKLAŞIKLIK: bu yerleşimin kendi sahibi için ayrı kaynak bulunamadı, Kayrevan zincirine bağlandı | TDV İslâm Ansiklopedisi «KAYREVAN» (https://islamansiklopedisi.org.tr/kayrevan) — okundu: «127 (745) yılında Ukbe b. Nâfi‘in torunlarından Abdurrahman b. Habîb ayaklandı ve Kayrevan üzerine yürüdü; müslüman kanı dökülmesini istemeyen Vali Hanzale’nin şehri boşaltmasıyla da içeri girerek duruma hâkim oldu ve son Emevî halifesi II. Mervân tarafından vali olarak kabul edildi» | atlas Kayrevan zinciri 0745-0761 BEYANLI BOŞLUK ile tutarlı | İÇ NOT: AH 127 (744-10-?) ∩ 745 → 0745-01-01 yıl hassasiyeti ‖ BOŞLUK BEYANI (abi merkez): ABİ MERKEZ: Kayrevan (İfrîkıye merkezi) — bağ: TDV kafsa «Hassân, Kafsa’yı İfrîkıye’nin üç bölgesinden birinin merkezi haline getirdi»; BEYANLI YAKLAŞIKLIK: bu yerleşimin kendi sahibi için ayrı kaynak bulunamadı, Kayrevan zincirine bağlandı | TDV İslâm Ansiklopedisi «KAYREVAN» (https://islamansiklopedisi.org.tr/kayrevan) — okundu: «127 (745) yılında Ukbe b. Nâfi‘in torunlarından Abdurrahman b. Habîb ayaklandı ve Kayrevan üzerine yürüdü; müslüman kanı dökülmesini istemeyen Vali Hanzale’nin şehri boşaltmasıyla da içeri girerek duruma hâkim oldu ve son Emevî halifesi II. Mervân tarafından vali olarak kabul edildi» ‖ BOŞLUK BEYANI: arandı, bulunamadı: Kartaca’nın 745–761 arası tek bir devlet sahibi. TDV İslâm Ansiklopedisi «Kayrevan», https://islamansiklopedisi.org.tr/kayrevan (açıldı 22.10.2026): «127 (745) yılında Ukbe b. Nâfi‘in torunlarından Abdurrahman b. Habîb ayaklandı ve Kayrevan üzerine yürüdü; … son Emevî halifesi II. Mervân tarafından vali olarak kabul edildi. 140’ta (757) Sufrî Hâricîler’den Âsım el-Verfecûmî tarafından ele geçirilen Kayreva[n]…» — özerk Fihrî valiliği + Sufrî işgali; atlasta karşılığı künye yok. ABİ MERKEZ: Kayrevan — TDV «Ağlebîler»: «Eski Kartaca şehrinin yerini alan Kayrevan başşehir olmak üzere…»",
   "gun": "745 (yıl)",
   "kesinlik": "yil",
@@ -7888,13 +7888,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003114", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-003114", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Tikal’de son hanedan anıtı (869) sonrası kraliyet iktidarı kalmadı; kent kalıntı nüfusla sürdü — Tikal»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir» | DOGUASYA4-0101 düzeltme: önceki metin «Tikal: Mutul (Tikal) Krallığı yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0869-01-01",
   "devlet": "tikal-mutul",
   "taraflar": [
    "tikal-mutul"
   ],
-  "b": "Tikal’de son hanedan anıtı (869) sonrası kraliyet iktidarı kalmadı; kent kalıntı nüfusla sürdü — Tikal",
+  "b": "Tikal: son hanedan anıtı (869), kraliyet iktidarının sonu",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -7906,7 +7906,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Tikal yerleşiminin sahibi Mutul (Tikal) Krallığı iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "Tikal: Mutul (Tikal) Krallığı yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.",
+  "ic_not_ham_d":"Tikal yerleşiminin sahibi Mutul (Tikal) Krallığı iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "Tikal'de 869'da dikilen Stel 11 kentin son anıtı oldu; IX. yüzyılın sonunda kraliyet iktidarından iz kalmamıştı. Yıl kesin değil.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Tikal’in 869 sonrası siyasî sahibi. Martin & Grube, Chronicle of the Maya Kings and Queens, 2008 (archive.org OCR, açıldı 22.10.2026): «Stela 11, erected for the 10.2.0.0.0 mark of 869 … this was an appropriate setting for the city’s final sculpture» ve «By the end of the 9th century Tikal had experienced a fate shared with its peers across the Maya realm. With all vestiges of royal power gone and deserted by the great bulk of its population, its elite quarters were taken over by squatters»",
   "kesinlik": "yuzyil",
   "sinir_id": []
@@ -8771,13 +8771,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "DOGU-ASYA-0101: gün, Hejian'a Ming muhafızı atanan gündür (en geç sınır); eski kayıt Dadu'nun alınış gününü (1368-09-14) işaret olarak kullanıyordu. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.",
   "ic_not_takvim": "洪武元年 10. ay 戊辰 → Jülyen 1368-11-11 (ganzhi/JDN hesabı)"
  },
- { "kimlik":"m-012452", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Leshou: Ming Hanedanı yönetiminden sonra yerin kime bağlı olduğu belirsiz; harita bu dönemi boş gösterir.»","toprak":true, 
+ { "kimlik":"m-012452", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Ming Hanedanı egemenliği sona erdi; yerin sahibi belirsiz — Leshou»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı; önceki: «Leshou: Ming Hanedanı yönetiminden sonra yerin kime bağlı olduğu belirsiz; harita bu dönemi boş gösterir.» | DOGUASYA4-0101 düzeltme: önceki metin «Ming'in Pekin'deki sonundan sonra Leshou'nun kime bağlı olduğu bilinmiyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1644-04-25",
   "devlet": "ming-hanedani",
   "taraflar": [
    "ming-hanedani"
   ],
-  "ic_not_ham_b":"Ming Hanedanı egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Leshou", "b": "Ming Hanedanı egemenliği sona erdi; yerin sahibi belirsiz — Leshou",
+  "ic_not_ham_b":"Ming Hanedanı egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Leshou", "b": "Leshou: Ming Hanedanı egemenliği sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -8789,7 +8789,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Leshou yerleşiminin sahibi Ming Hanedanı iken sahipsiz kaldı (beyanlı boşluk).", "d": "Ming'in Pekin'deki sonundan sonra Leshou'nun kime bağlı olduğu bilinmiyor.",
+  "ic_not_ham_d":"Leshou yerleşiminin sahibi Ming Hanedanı iken sahipsiz kaldı (beyanlı boşluk).", "d": "Pekin 25 Nisan 1644'te düştü ve son Ming imparatoru Chongzhen öldü; Leshou'daki Ming egemenliğinin sonu bu güne konur.",
   "kaynak": "Takvim: Ming shi 丁未 → Gregoryen 1644-04-25 | BOŞLUK BEYANI: arandı, bulunamadı: Ming shi j.24 «Zhuanglie 2» (zh.wikisource.org/wiki/明史/卷24; açıldı, okundu): «丙午，日晡，外城陷。…丁未，昧爽，內城陷。帝崩於萬歲山» (Chongzhen’in ölümü 1644-04-25 Gregoryen) ile Qing shi gao j.4 (zh.wikisource.org/wiki/清史稿/卷4; açıldı, okundu): «五月戊子朔…己丑，大軍抵燕京…睿親王多爾袞入居武英殿。» (1644-06-06 Gregoryen) arasında Hejian/Leshou’nun fiilî sahibi (Li Zicheng’in Dashun yönetimi mi, yerel güçler mi) kaynakta yok; Dashun’un Leshou’yu tuttuğuna dair yer-özgü tanık bulunamadı.",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -8863,13 +8863,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "İlan günü 1949-10-01; Leshou’nun fiilî denetimi daha önce (Hebei, 1948–49) — yer-özgü tarih bulunamadı. · METIN-A-0101: yer sayımı metinden yer: alanına taşındı; gün o yerler için ülke düzeyindedir (ilan günü) | DOGUASYA4-0101: Nantou Kanton günüyle (14 Ekim 1949) m-994025'e taşındı · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. | DOGUASYA4-0101: d: «Bu ilânla Pekin, Tiencin, Mukden, Şanghay, Nanking, Xi'an, Lanzhou ve Ürümçi dahil KKP denetimindeki Çin, Çin Halk Cumhuriyeti'ne geçti.» m-018582 ile aynı olay, çıkarıldı · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."
  },
- { "kimlik":"m-003010", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-003010", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz — Yarlung»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir» | DOGUASYA4-0101 düzeltme: önceki metin «Yarlung: Tibet İmparatorluğu (Tubo / Yarlung) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yıl biliniyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0842-01-01",
   "devlet": "tibet-imparatorlugu",
   "taraflar": [
    "tibet-imparatorlugu"
   ],
-  "ic_not_ham_b":"Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Yarlung", "b": "Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz — Yarlung",
+  "ic_not_ham_b":"Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Yarlung", "b": "Yarlung: Tibet İmparatorluğu (Tubo) egemenliği sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -8881,7 +8881,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Yarlung yerleşiminin sahibi Tibet İmparatorluğu (Tubo / Yarlung) iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Yarlung: Tibet İmparatorluğu (Tubo / Yarlung) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Yarlung yerleşiminin sahibi Tibet İmparatorluğu (Tubo / Yarlung) iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Tibet İmparatorluğu'nun son hükümdarı Glang-dar-ma yaklaşık 842'de öldürüldü; imparatorluğun Yarlung'daki egemenliği sona erdi. Yalnız yıl biliniyor.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «from the death of Srong-brtsan-sgam-po in 650 until the murder of Glang-dar-ma about 842 there was a succession of eight kings»; «Within a short time Ral-pa-can’s brother and successor, Glang-dar-ma … suffered the same fate. There was no acknowledged heir of the royal line»; «But about 866 civil war broke out on such a scale»; «Despite all their internal feuds since the break-up of the kingdom in 842» — Yarlung vadisini tutan tek bir siyasî sahip kaynakta adlandırılmıyor; parçalanma çağında yerel beyler/soylular (atlas kimliği yok).",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9283,13 +9283,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Künye hoysala t=1343 ile uyumlu (Ballala III 1342 sonu öldü)."
  },
- { "kimlik":"m-008340", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-008340", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Hoysala Hanedanı egemenliği sona erdi; yerin sahibi belirsiz — Banavasi»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir» | DOGUASYA4-0101 düzeltme: önceki metin «Banavasi: Hoysala Hanedanı yönetiminden sonra yerin kime bağlı olduğu belirsiz.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1343-01-01",
   "devlet": "hoysala",
   "taraflar": [
    "hoysala"
   ],
-  "ic_not_ham_b":"Hoysala Hanedanı egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Banavasi", "b": "Hoysala Hanedanı egemenliği sona erdi; yerin sahibi belirsiz — Banavasi",
+  "ic_not_ham_b":"Hoysala Hanedanı egemenliği sona erdi; yerin sahibi belirsiz (beyanlı boşluk) — Banavasi", "b": "Banavasi: Hoysala Hanedanı egemenliği sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -9301,7 +9301,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Banavasi yerleşiminin sahibi Hoysala Hanedanı iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Banavasi: Hoysala Hanedanı yönetiminden sonra yerin kime bağlı olduğu belirsiz.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Banavasi yerleşiminin sahibi Hoysala Hanedanı iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Banavasi'deki Hoysala egemenliği 1343'te sona ermiş sayılır. Yıl kesin değil.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: R. C. Majumdar (ed.), The History and Culture of the Indian People, VI: The Delhi Sultanate (Bhavan, Bombay; archive.org hcip-6-delhi-sultanate-ed.-r.-c.-majumdar_202512; açıldı, okundu): «The Kadambas who were ruling the small kingdom of Banavasi on the coast of Konkan, incurred his displeasure, probably on account of the shelter which they offered to Ballala IV in their territory. Marapa … set out from Kalasa in the Kadur district in A.D. 1347» — Hoysala kalıntısı (Ballala IV) ve Kadamba beyi arasında 1343–1347 yer-özgü siyasî sahip belirsiz", "ic_not_kaynak":"atlasta Banavasi Kadambası için aktif kimlik yok.",
   "kesinlik": "yil",
   "sinir_id": []
@@ -10071,13 +10071,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Toungoo künyesi t=1752; 1727'de Chiengmai Birmanya'dan koptu (Hall)."
  },
- { "kimlik":"m-013391","toprak":true, 
+ { "kimlik":"m-013391", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Phayao'da Toungoo yönetimi sona erdi; sonraki dönemde yerin kime bağlı olduğu bilinmiyor.»", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Phayao: Toungoo hâkimiyeti sona erdi — Phayao»","toprak":true, 
   "t": "1727-01-01",
   "devlet": "toungoo",
   "taraflar": [
    "toungoo"
   ],
-  "b": "Phayao: Toungoo hâkimiyeti sona erdi — Phayao",
+  "b": "Phayao: Toungoo hâkimiyeti sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10090,7 +10090,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Phayao yerleşiminin sahibi Toungoo iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Phayao'da Toungoo yönetimi sona erdi; sonraki dönemde yerin kime bağlı olduğu bilinmiyor.",
+  "ic_not_ham_d":"Phayao yerleşiminin sahibi Toungoo iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Phayao'da Toungoo yönetimi sona erdi.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Phayao'nun 1727-1764 arası sahibi. D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): Chiengmai “ten years earlier had rebelled against Burma” ve 1728'de Birmanya ordusunu yendi (bağımsız Chiengmai); atlasta 1727-1764 Chiengmai/Lan Na kimliği yok (lan-na künyesi t=1558); Phayao'nun yerel statüsü açılan kaynakta yok",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10372,13 +10372,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "TDV «Mali»: 1235 Kirina zaferi Mali’nin «asıl kuruluş tarihi»; Gāne’nin alınışı 1240 (TDV). Gün yok → yıl hassasiyeti."
  },
- { "kimlik":"m-010718","toprak":true, 
+ { "kimlik":"m-010718", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Tilantongo'da Mixtek krallığı yönetiminden sonra yerin kime bağlı olduğu belirsizdir.»", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Tilantongo'da Mixtek krallığı dönemi sona erdi; sonraki yönetim belirsiz»","toprak":true, 
   "t": "1521-01-01",
   "devlet": "tilantongo-mixtek",
   "taraflar": [
    "tilantongo-mixtek"
   ],
-  "b": "Tilantongo'da Mixtek krallığı dönemi sona erdi; sonraki yönetim belirsiz",
+  "b": "Tilantongo'da Mixtek krallığı dönemi sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10390,7 +10390,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Tilantongo yerleşiminin sahibi Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Tilantongo'da Mixtek krallığı yönetiminden sonra yerin kime bağlı olduğu belirsizdir.",
+  "ic_not_ham_d":"Tilantongo yerleşiminin sahibi Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Tilantongo'da Mixtek krallığı yönetimi sona erdi.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Tilantongo’nun fetih/teslim yılı ve 1521–1525 arası sahibi. Pohl, J. M. D., «Mixtecs», Encyclopedia of Latin American History and Culture (encyclopedia.com, açıldı 22.10.2026): «At the time of the Spanish arrival in the region, Tilantongo had emerged as the highest-ranked of the Mixtec royal houses» ve «Between 1525 and 1530 many encomiendas had been awarded to conquistadores»; Terraciano (2001) açılmadı.",
   "kesinlik": "yil",
   "sinir_id": []
@@ -10467,7 +10467,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "gun",
   "sinir_id": [], "ic_not_birlesim":"MUKERRER-3112, silinen mükerrer: m-027135 «Trigarante Ordusu Mexico City'ye girdi, bağımsızlık kesinleşti» (1821-09-27); kaynağı: yok"
  },
- { "kimlik":"m-002909", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Copán hanedanı sona erdi (~820); kent terk edilene kadar sahipsiz — Copán»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-002909", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Copán hanedanı sona erdi (~820); kent terk edilene kadar sahipsiz — Copán»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir» | DOGUASYA4-0101 düzeltme: önceki metin «Copán: Copan (Oxwitik) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0820-01-01",
   "devlet": "copan",
   "taraflar": [
@@ -10485,12 +10485,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Copán yerleşiminin sahibi Copan (Oxwitik) iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "Copán: Copan (Oxwitik) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.",
+  "ic_not_ham_d":"Copán yerleşiminin sahibi Copan (Oxwitik) iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "Copán hanedanı yaklaşık 820'de sona erdi; kent X. yüzyılın başında terk edildi.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Copán’ın 820 sonrası siyasî sahibi. UNESCO no. 129 «Maya Site of Copan», https://whc.unesco.org/en/list/129 (açıldı 22.10.2026): «The ruined citadel and imposing public squares reveal the three main stages of development before the city was abandoned in the early 10th century»; ardıl polity UNESCO’da yok.",
   "kesinlik": "yuzyil",
   "sinir_id": []
  },
- { "kimlik":"m-002818", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Palenque hanedanı sona erdi (799); kent terk edilene kadar sahipsiz — Palenque»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-002818", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Palenque hanedanı sona erdi (799); kent terk edilene kadar sahipsiz — Palenque»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir» | DOGUASYA4-0101 düzeltme: önceki metin «Palenque: Palenque (Bakʼ) Krallığı yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0799-01-01",
   "devlet": "palenque-baak",
   "taraflar": [
@@ -10508,12 +10508,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Palenque yerleşiminin sahibi Palenque (Bakʼ) Krallığı iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "Palenque: Palenque (Bakʼ) Krallığı yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.",
+  "ic_not_ham_d":"Palenque yerleşiminin sahibi Palenque (Bakʼ) Krallığı iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "Palenque hanedanı yaklaşık 799'da sona erdi; kent IX. yüzyıl dolaylarında terk edildi.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Palenque’nin 799 sonrası siyasî sahibi. UNESCO no. 411 «Pre-Hispanic City and National Park of Palenque» (açıldı 22.10.2026): «Once the ancient city of Palenque was abandoned around the 9th century, the thick jungle surrounding it covered its temples and palaces»; ardıl polity yok.",
   "kesinlik": "yuzyil",
   "sinir_id": []
  },
- { "kimlik":"m-002865", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir»","toprak":true, 
+ { "kimlik":"m-002865", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; harita bu dönemi boş gösterir» | DOGUASYA4-0101 düzeltme: önceki metin «Quiriguá: Quiriguá Krallığı yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "0810-01-01",
   "devlet": "quirigua",
   "taraflar": [
@@ -10531,7 +10531,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Quiriguá yerleşiminin sahibi Quiriguá Krallığı iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "Quiriguá: Quiriguá Krallığı yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor.",
+  "ic_not_ham_d":"Quiriguá yerleşiminin sahibi Quiriguá Krallığı iken sahipsiz kaldı (beyanlı boşluk). Tarih yüzyıl hassasiyetindedir.", "d": "Quiriguá: Quiriguá Krallığı yönetimi sona erdi. Yıl kesin değil.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Quiriguá’nın 810 sonrası siyasî sahibi. UNESCO no. 149 «Archaeological Park and Ruins of Quirigua», https://whc.unesco.org/en/list/149 (açıldı 22.10.2026): «seventeen monuments that were carved between 426 AD and 810 AD»; «For reasons which are not clear, it then entered a period of decline.»; ardıl polity yok.",
   "kesinlik": "yuzyil",
   "sinir_id": []

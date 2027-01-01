@@ -4556,9 +4556,7 @@ BILINEN_AYRI = {
     ('Meyyâfârikīn: Eyyûbî Sultanlığı → Artukoğulları (Artuklu Beyliği)',
      'Meyyâfârikīn: Artukoğulları (Artuklu Beyliği) → Eyyûbî Sultanlığı'),  # no 86 AYRI: Meyyâfârikīn iki ayrı el değiştirme
     ('Ahlat: Eyyûbî Sultanlığı → Hârizmşahlar (Anuştegin Hânedanı)',
-     'Ahlat: hârizmşahlar (anuştegin hânedanı) hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 89 AYRI: Ahlat başlangıç / son
-    ('Harran: Eyyûbî Sultanlığı → Anadolu (Türkiye) Selçuklu Devleti',
-     'Harran: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 90 AYRI: Harran başlangıç / son
+     'Ahlat: Hârizmşahlar (Anuştegin Hânedanı) hâkimiyeti sona erdi'),  # no 89 AYRI: Ahlat başlangıç / son
     ('Karagve krallığı kuruldu',
      "Torva krallığı Khami'de kuruldu"),  # no 99 AYRI: Karagve / Torva
     ("Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu",

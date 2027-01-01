@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3288,
+  "madde": 3373,
   "silinen": 896,
   "kunye": 99
  },
@@ -4596,6 +4596,21 @@
    "d": "Marsilya 510’dan 536’ya dek Ostrogot hâkimiyetinde, kendi kimlik ve özerkliğini korudu."
   },
   {
+   "kimlik": "m-001632",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0519-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Jambi: Kan-t'o-li'nin son tarihli tanığından sonra sahip kaynaklarda kaybolur (519)",
+   "b": "Jambi: Kan-t'o-li Krallığı'nın bilinen son tarihli kaydı (519)",
+   "d": "Vijayavarman 519 yılında Çin'e elçi gönderdi; bu, Kan-t'o-li Krallığı'nın bilinen son tarihli kaydıdır. Krallığın merkezinin Jambi olduğu bir varsayımdır (Coedès)."
+  },
+  {
    "kimlik": "m-001635",
    "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
    "t": "0520-01-01",
@@ -4744,6 +4759,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Ostrogot hâkimiyetinin bittiği 536’da Marsilya Frank (Merovenj) egemenliğine girdi."
+  },
+  {
+   "kimlik": "m-001708",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0540-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Siyâlkot: Alkhon (Mihirakula) hâkimiyeti sona erdi; şehrin sahibi kaynaklarda kayboldu",
+   "b": "Siyâlkot: Alkhon (Mihirakula) hâkimiyeti sona erdi",
+   "d": "Mihirakula Yaşodharman ve Narasimhagupta tarafından yenildi ve Keşmir'e çekildi. Yenilginin yılı kesin değil, yaklaşık 530-540 arasıdır. ‖ Mihirakula c.530 yazıtıyla Gwalior'a dek hükmediyordu; Yaşodharman ve Narasimhagupta karşısında geriledi."
   },
   {
    "kimlik": "m-001726",
@@ -5641,16 +5671,35 @@
    "d": "Tang sarayı 738'de Piluoge'ye Yunnan kralı unvanını verdi. Dali yöresinin Nanzhao'ya geçtiği yıl kesin değil."
   },
   {
+   "kimlik": "m-002563",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0740-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Keşmir'in Lalitaditya'sı Yaşovarman'ı yendi: Kannauj'un sahibi kaynaklarda kayboldu",
+   "b": "Keşmir'in Lalitaditya'sı Yaşovarman'ı yendi",
+   "d": "Lalitaditya Yaşovarman'ı yok etti ve kaynaklar onu Kannauj'un efendisi sayar, ancak bu geleneksel anlatının ne kadarının tarihsel olduğu bilinmez."
+  },
+  {
    "kimlik": "m-002579",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0745-01-01",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Abdurrahman b. Habîb 127’de (745) Kayrevan’a hâkim olup II. Mervân’dan vali kabul ettirdi; İfrîkıye fiilen merkezden koptu. ‖ Abdurrahman b. Habîb 745’te Kayrevan’a hâkim oldu ve II. Mervân’dan vali kabul ettirdi. ‖ Kartaca: Emevî Hilâfeti (Benî Ümeyye) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yıl biliniyor."
+   "eski_b": "Kafsa: Abdurrahman b. Habîb İfrîkıye’de Emevî merkezinden koptu; sahip kimliği yok",
+   "b": "Kafsa: Abdurrahman b. Habîb İfrîkıye’de Emevî merkezinden koptu",
+   "d": "Abdurrahman b. Habîb 127’de (745) Kayrevan’a hâkim olup II. Mervân’dan vali kabul ettirdi; İfrîkıye fiilen merkezden koptu. ‖ Abdurrahman b. Habîb 745’te Kayrevan’a hâkim oldu ve II. Mervân’dan vali kabul ettirdi. ‖ Kartaca: Emevî Hilâfeti yönetimi sona erdi. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-002581",
@@ -5660,9 +5709,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "745’te Abdurrahman b. Habîb’in ayaklanmasıyla Kayrevan Emevî valiliğinden çıktı; 761’e kadar Habîbî/Hâricî ara dönem (sahibi belirsiz)."
+   "d": "745’te Abdurrahman b. Habîb’in ayaklanmasıyla Kayrevan Emevî valiliğinden çıktı; 761’e kadar Habîbîler ve Hâricîler dönemi sürdü."
   },
   {
    "kimlik": "m-002603",
@@ -5943,11 +5993,12 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
    "eski_b": "Palenque hanedanı sona erdi (799); kent terk edilene kadar sahipsiz — Palenque",
    "b": "Palenque hanedanı sona erdi (799); kent sonra terk edildi",
-   "d": "Palenque: Palenque (Bakʼ) Krallığı yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor."
+   "d": "Palenque hanedanı yaklaşık 799'da sona erdi; kent IX. yüzyıl dolaylarında terk edildi."
   },
   {
    "kimlik": "m-002825",
@@ -6014,9 +6065,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Quiriguá: Quiriguá Krallığı yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor."
+   "d": "Quiriguá: Quiriguá Krallığı yönetimi sona erdi. Yıl kesin değil."
   },
   {
    "kimlik": "m-002909",
@@ -6027,11 +6079,12 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
    "eski_b": "Copán hanedanı sona erdi (~820); kent terk edilene kadar sahipsiz — Copán",
    "b": "Copán hanedanı sona erdi (~820); kent sonra terk edildi",
-   "d": "Copán: Copan (Oxwitik) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor."
+   "d": "Copán hanedanı yaklaşık 820'de sona erdi; kent X. yüzyılın başında terk edildi."
   },
   {
    "kimlik": "m-002916",
@@ -6097,6 +6150,21 @@
    "d": "12 Eylül 831: Palermo, Ağlebîler egemenliğine girdi."
   },
   {
+   "kimlik": "m-002966",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0832-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Halin: Nanzhao başkenti yağmaladı, 3000 Pyu esir alındı (832); sahip kaynaklardan kaybolur",
+   "b": "Halin: Nanzhao başkenti yağmaladı, 3000 Pyu esir alındı (832)",
+   "d": "832'de «Man isyancıları» (muhtemelen Nanzhao) Pyu başkenti Halin'i yağmalayıp 3000 esiri Yunnanfu'ya götürdü; Hall «Pyu devleti burada mı bitti? Duyduğumuz son haber bu» der. Prome'de de Pyu dönemi bununla biter sayılır."
+  },
+  {
    "kimlik": "m-002999",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0840-01-01",
@@ -6125,12 +6193,16 @@
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0842-01-01",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Yarlung: Tibet İmparatorluğu (Tubo / Yarlung) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yıl biliniyor."
+   "eski_b": "Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz — Yarlung",
+   "b": "Yarlung: Tibet İmparatorluğu (Tubo) egemenliği sona erdi",
+   "d": "Tibet İmparatorluğu'nun son hükümdarı Glang-dar-ma yaklaşık 842'de öldürüldü; imparatorluğun Yarlung'daki egemenliği sona erdi. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-003021",
@@ -6344,12 +6416,16 @@
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "0869-01-01",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Tikal: Mutul (Tikal) Krallığı yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor."
+   "eski_b": "Tikal’de son hanedan anıtı (869) sonrası kraliyet iktidarı kalmadı; kent kalıntı nüfusla sürdü — Tikal",
+   "b": "Tikal: son hanedan anıtı (869), kraliyet iktidarının sonu",
+   "d": "Tikal'de 869'da dikilen Stel 11 kentin son anıtı oldu; IX. yüzyılın sonunda kraliyet iktidarından iz kalmamıştı. Yıl kesin değil."
   },
   {
    "kimlik": "m-003121",
@@ -6384,11 +6460,12 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
    "eski_b": "Katmandu için Newar takvimi başlangıcında hanedan zinciri başlar (879)",
    "b": "Katmandu için Newar takvimi başlangıcında Thakuri hanedanı başlar (879)",
-   "d": "Newar takviminin başlangıcı olan 20 Ekim 879'dan itibaren Nepal vadisi vakayinamelerde adı geçen Thakuri krallarının idaresindeydi; öncesi (750-879) Tibet üstünlüğü altında ve kaynakta sahibi belirsiz."
+   "d": "Newar takviminin başlangıcı olan 20 Ekim 879'dan itibaren Nepal vadisi vakayinamelerde adı geçen Thakuri krallarının idaresindeydi. Vadi daha önce (750-879) Tibet üstünlüğü altındaydı."
   },
   {
    "kimlik": "m-003197",
@@ -6529,6 +6606,19 @@
    "d": "Tang imparatoru Zhaozong Yang Xingmi’yi Doğu Yönü Komutanı ve Wu Kralı (吳王) yaptı; Huainan’ın merkezi Yangzhou Wu devletinin başkenti oldu. ‖ Nanking (Nanjing): Tang yönetimi sona erdi, Yang Wu yönetimi başladı."
   },
   {
+   "kimlik": "m-003319",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0902-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Şankaravarman öldü; Takka-land Thakkiya ailesine bırakıldı, Siyâlkot'un sahibi kaynaklarda kayboldu",
+   "b": "Şankaravarman öldü; Takka-land Thakkiya ailesine bırakıldı"
+  },
+  {
    "kimlik": "m-003320",
    "dosya": "data/kronoloji_sinir_cin_ms317.js",
    "t": "0902-01-01",
@@ -6588,9 +6678,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Qinghai valisi Liu Yin Liang’ın kuruluşunda Liang’dan \"Taiwei\" ve \"Shizhong\" unvanları aldı; Liu Yin ve kardeşi Liu Yan \"Liang’ın başlangıcından beri unvan alıp Liang takvimini kullandı\". Guangzhou fiilen kendi valilerince yönetildi. (Kanton (Guangzhou): Tang → Sonraki Liang) ‖ Liu Shouguang Liang’ın kuruluş yılında babasını hapsedip Lulong valiliğini ele geçirdi; Youzhou çevresi Tang’ın çöküşünden sonra nominal Liang egemenliğinde (Hebei teftiş görevi, \"Şangfu\" unvan oyunları) ama fiilen bağımsız yönetildi. (Pekin (Hanbalık): Tang → Sonraki Liang) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Kaifeng: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Luoyang: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Liang, Xiangyang’ın Jingnan’daki işgalcisi Zhao Kuangming’i sürünce Gao Jixing’i Jingnan valisi yaptı; Jiangling o sırada \"yalnız tek kent\" idi. Jingnan Liang’ın vassalı sayıldı (haraç kesintileriyle). (Jingzhou: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Liang Tang’ı yıkınca Wang Jian Liang’ın elçisini kabul etmedi ve Chengdu merkezli Sichuan’da bağımsız kaldı; aynı yıl (907-11-03) imparator ilan etti, Önceki Shu bu devletin resmî adıdır. (Çengdu (Chengdu): Tang → Önceki Shu) ‖ Tang’ın ortadan kalkmasıyla Chengde valisi Wang Rong’un yönetimindeki Zhenzhou (Zhengding) ve çevresi Zhao Prensliği olarak kaldı; Wang Rong Liang’dan \"Şangşu Ling\" unvanı aldı. (Zhengding: Tang Hanedanı → Zhao (Wang Rong, 趙)) ‖ Liang kurulunca Zhenhai–Zhendong valisi Qian Liu Wuyue Kralı (吳越王) ve Huainan valisi oldu; Hangzhou merkezli Wuyue Krallığı Tang sonrası bağımsız bir krallık olarak sürdü. (Hangzhou: Tang Hanedanı → Wuyue Krallığı) ‖ Tang’ın çöküşünde Liang, Wu’an valisi Ma Yin’e \"Shizhong–Zhongshu Ling\" ve Chu Kralı (楚王) unvanını verdi; Tanzhou (Changsha) Chu’nun merkezi olarak kaldı. (Changsha: Tang Hanedanı → Chu (Ma Chu) Krallığı) ‖ Tang’ın çöküşünde Liang Fujian valisi Wang Shenzhi’ye \"Zhongshu Ling\" ve Min Kralı (閩王) unvanını verdi; Fuzhou Büyük Valilik (Dadudufu) yapıldı. (Fuzhou: Tang Hanedanı → Min Krallığı) ‖ Leshou'nun Tang Hanedanı'ndan sonra kime bağlı olduğu belirsiz. ‖ Xi'an (Chang'an) Tang'dan Sonraki Liang'a geçti."
+   "d": "Qinghai valisi Liu Yin Liang’ın kuruluşunda Liang’dan \"Taiwei\" ve \"Shizhong\" unvanları aldı; Liu Yin ve kardeşi Liu Yan \"Liang’ın başlangıcından beri unvan alıp Liang takvimini kullandı\". Guangzhou fiilen kendi valilerince yönetildi. (Kanton (Guangzhou): Tang → Sonraki Liang) ‖ Liu Shouguang Liang’ın kuruluş yılında babasını hapsedip Lulong valiliğini ele geçirdi; Youzhou çevresi Tang’ın çöküşünden sonra nominal Liang egemenliğinde (Hebei teftiş görevi, \"Şangfu\" unvan oyunları) ama fiilen bağımsız yönetildi. (Pekin (Hanbalık): Tang → Sonraki Liang) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Kaifeng: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Zhu Wen (Liang Taizu) Kaifeng (Bianzhou) merkezli yönetimiyle imparator ilan edildi; Tang hükümdarı Jiyin Prensi’ne indirildi. Bianzhou Kaifeng Prefektörlüğü ve Doğu Başkent, Tang’ın Doğu Başkenti Luoyang ise Batı Başkent yapıldı. (Luoyang: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Liang, Xiangyang’ın Jingnan’daki işgalcisi Zhao Kuangming’i sürünce Gao Jixing’i Jingnan valisi yaptı; Jiangling o sırada \"yalnız tek kent\" idi. Jingnan Liang’ın vassalı sayıldı (haraç kesintileriyle). (Jingzhou: Tang Hanedanı → Sonraki Liang (Beş Hanedan)) ‖ Liang Tang’ı yıkınca Wang Jian Liang’ın elçisini kabul etmedi ve Chengdu merkezli Sichuan’da bağımsız kaldı; aynı yıl (907-11-03) imparator ilan etti, Önceki Shu bu devletin resmî adıdır. (Çengdu (Chengdu): Tang → Önceki Shu) ‖ Tang’ın ortadan kalkmasıyla Chengde valisi Wang Rong’un yönetimindeki Zhenzhou (Zhengding) ve çevresi Zhao Prensliği olarak kaldı; Wang Rong Liang’dan \"Şangşu Ling\" unvanı aldı. (Zhengding: Tang Hanedanı → Zhao (Wang Rong, 趙)) ‖ Liang kurulunca Zhenhai–Zhendong valisi Qian Liu Wuyue Kralı (吳越王) ve Huainan valisi oldu; Hangzhou merkezli Wuyue Krallığı Tang sonrası bağımsız bir krallık olarak sürdü. (Hangzhou: Tang Hanedanı → Wuyue Krallığı) ‖ Tang’ın çöküşünde Liang, Wu’an valisi Ma Yin’e \"Shizhong–Zhongshu Ling\" ve Chu Kralı (楚王) unvanını verdi; Tanzhou (Changsha) Chu’nun merkezi olarak kaldı. (Changsha: Tang Hanedanı → Chu (Ma Chu) Krallığı) ‖ Tang’ın çöküşünde Liang Fujian valisi Wang Shenzhi’ye \"Zhongshu Ling\" ve Min Kralı (閩王) unvanını verdi; Fuzhou Büyük Valilik (Dadudufu) yapıldı. (Fuzhou: Tang Hanedanı → Min Krallığı) ‖ Leshou'daki Tang Hanedanı yönetimi sona erdi. ‖ Xi'an (Chang'an) Tang'dan Sonraki Liang'a geçti."
   },
   {
    "kimlik": "m-003387",
@@ -7463,9 +7554,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Kaynak Batum şehrini bu tarihte Gürcistan Krallığı/Krallıkları idaresinde gösteriyor; daha önceki sahiplik kaynakta tarihli değildir."
+   "d": "Kaynak Batum şehrini bu tarihte Gürcistan Krallığı/Krallıkları idaresinde gösteriyor."
   },
   {
    "kimlik": "m-004187",
@@ -7889,6 +7981,21 @@
    "d": "Ani'nin fiilî Bizans yönetimi yıl düzeyinde 1045/1046 (Treccani 1046) arasında başlar."
   },
   {
+   "kimlik": "m-004521",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1047-06-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sa'de: yemen zeydî imamlığı hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sa'de: Yemen Zeydî İmamlığı hâkimiyeti sona erdi",
+   "d": "Ali b. Muhammed es-Suleyhî 439'da (1047) Cebelimesâr'ı ele geçirdi; Sa'de'deki Zeydî hâkimiyetinin sonu da bu yıla konur. Şehrin kendi günü kesin değil."
+  },
+  {
    "kimlik": "m-004532",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1048-06-16",
@@ -8007,9 +8114,25 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "449 (1057) civarında Hilâlîler Kayrevan’ı yağmaladı; Zîrîler Mehdiye’ye çekildi; 1229’a kadar şehrin sahibi kaynaklarda yıl yıl izlenemiyor."
+   "d": "449 (1057) civarında Hilâlîler Kayrevan’ı yağmaladı; Zîrîler Mehdiye’ye çekildi."
+  },
+  {
+   "kimlik": "m-004613",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1057-03-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Málaga: hammudiler (malaga taifesi) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Málaga: Hammudiler (Malaga Taifesi) hâkimiyeti sona erdi",
+   "d": "TDV'ye göre Hammûdîler Málaga'da 449'a (1057) kadar hüküm sürdü. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-004621",
@@ -8076,6 +8199,21 @@
    "yer": "Tebriz"
   },
   {
+   "kimlik": "m-004652",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1062-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Şüşter: büveyhîler hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Şüşter: Büveyhîler hâkimiyeti sona erdi",
+   "d": "Büveyhî Devleti 1062'de sona erdi; Şüşter'deki hâkimiyeti de bu tarihe konur. Şehrin kendi günü kesin değil."
+  },
+  {
    "kimlik": "m-004653",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1062-01-01",
@@ -8086,6 +8224,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Benî Hilâl istilâsı sırasında Kâbis’te Benî Câmî emirliği kuruldu; Zîrîler Sûse-Kâbis arasındaki sahil şeridine sıkıştı. ‖ Kartaca: Zîrîler (Kuzey Afrika) yönetimi sona erdi, Benî Horasan (Tunus) Emirliği yönetimi başladı. Tarih yıl hassasiyetindedir."
+  },
+  {
+   "kimlik": "m-004661",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1062-01-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sfaks: zîrîler (kuzey afrika) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sfaks: vali Hammû b. Mellîl bağımsızlığını ilan etti",
+   "d": "Sfaks valisi Hammû b. Mellîl el-Bargavâtî, Zîrîlerden Temîm b. Muiz devrinde 454'te (1062) bağımsızlığını ilan etti. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-004675",
@@ -8129,6 +8282,21 @@
    "d": "Herat: Gazneliler yönetimi sona erdi, Büyük Selçuklu Devleti yönetimi başladı."
   },
   {
+   "kimlik": "m-004694",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1066-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Hısn-ı Mansûr (Adıyaman): bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Hısn-ı Mansûr (Adıyaman): Selçuklular şehri Bizans'tan aldı",
+   "d": "Selçuklu kumandanı Gümüştegin 1066'da Hısn-ı Mansûr'u (Adıyaman) Bizans'tan aldı; Türkler şehri ilk kez ele geçirdi. Yalnız yıl biliniyor."
+  },
+  {
    "kimlik": "m-004713",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1068-01-01",
@@ -8142,6 +8310,21 @@
    "eski_b": "Artvin: büyük selçuklu devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Artvin: Büyük Selçuklu Devleti hâkimiyeti başladı",
    "d": "Artvin: Büyük Selçuklu Devleti yönetimi başladı."
+  },
+  {
+   "kimlik": "m-004730",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1068-03-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Divriği: bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Divriği: Bizans (Doğu Roma) İmparatorluğu hâkimiyeti sona erdi",
+   "d": "İmparator Romanos Diogenes, 13 Mart 1068'de çıktığı seferde Divriği yakınında Türk kuvvetlerini geri çevirdi. Bu, yöredeki Bizans hâkimiyetinin bilinen son tarihidir; TDV'ye göre Türklerin Divriği'yi ne zaman aldığı belli değildir."
   },
   {
    "kimlik": "m-004738",
@@ -8168,6 +8351,21 @@
    ],
    "d": "Malazgirt Muharebesi’nin ardından Merzifon, Dânişmed emîrlerinden İltegin Gazi tarafından Bizans’tan alındı.",
    "yer": "Merzifon"
+  },
+  {
+   "kimlik": "m-004750",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1071-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Ayasuluk (Selçuk): bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Ayasuluk (Selçuk): Bizans (Doğu Roma) İmparatorluğu hâkimiyeti sona erdi",
+   "d": "Ayasuluk, 1071'den itibaren Anadolu'yu yurt tutmaya başlayan Türklerin eline geçti. Yıl kesin değil."
   },
   {
    "kimlik": "m-004751",
@@ -8225,6 +8423,36 @@
     "DOGUASYA4-0101"
    ],
    "d": "Bari'nin 1071 Norman fethiyle Bizans'ın İtalya'daki son kalesi düştü; Brindisi de Apulya dükalığına katıldı."
+  },
+  {
+   "kimlik": "m-004766",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1071-08-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Osmancık: bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Osmancık: Bizans (Doğu Roma) İmparatorluğu hâkimiyeti sona erdi",
+   "d": "TDV'ye göre bölge Malazgirt Savaşı'ndan (26 Ağustos 1071) sonra, muhtemelen Türklerin eline geçti. Osmancık'ın kendi günü kesin değil."
+  },
+  {
+   "kimlik": "m-004771",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1072-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Tire: bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Tire: Büyük Selçuklu hâkimiyetine girdi, Bizans hâkimiyeti sona erdi",
+   "d": "Malazgirt Savaşı'nın ardından Selçuklu akınları Tire'ye kadar uzandı; şehir 1072'de Büyük Selçukluların hâkimiyetine girdi. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-004772",
@@ -8370,6 +8598,21 @@
    "d": "Oran: Murâbıtlar Devleti yönetimi başladı."
   },
   {
+   "kimlik": "m-004885",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1081-12-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Şeyzer: bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Şeyzer: Münkızoğulları şehri aldı, Bizans hâkimiyeti sona erdi",
+   "d": "Münkızoğulları, Bizans'a bağlı Bâre piskoposunun elindeki Şeyzer'i Receb 474'te (Aralık 1081) alıp burada kendi emirliklerini kurdu."
+  },
+  {
    "kimlik": "m-004886",
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "1082-01-01",
@@ -8383,6 +8626,21 @@
    "eski_b": "Süleyman Şah Tarsus’u fethetti: Bizans dilimi sona erdi",
    "b": "Süleyman Şah Tarsus’u fethetti: Bizans hâkimiyeti sona erdi",
    "d": "I. Süleyman Şah 1082’de Tarsus’u fethetti; 1097’de Haçlılar şehri aldı (TDV Tarsus)."
+  },
+  {
+   "kimlik": "m-004893",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1082-06-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Tosya: bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Tosya: Bizans (Doğu Roma) İmparatorluğu hâkimiyeti sona erdi",
+   "d": "Dânişmend'e bağlı Emîr Kara Tegin'in 475'teki (1082-83) fetihleriyle Tosya yöresinde ilk Türk idaresi başladı. Gün kesin değil."
   },
   {
    "kimlik": "m-004896",
@@ -8467,6 +8725,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Ebû Bekir b. Ömer 480’de (1087) öldü; Gāne topraklarından Mema Tunkara, Susu Kante, Hingui Niakhaté ve Diara adlı dört küçük krallık çıktı."
+  },
+  {
+   "kimlik": "m-004961",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1088-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Taranto: apulya ve calabria dükalığı (norman) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Taranto: Apulya ve Calabria Dükalığı (Norman) hâkimiyeti sona erdi",
+   "d": "Taranto 1088'de Apulya ve Calabria Dükalığı'ndan ayrılıp Bohemund'un prensliği oldu. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-004962",
@@ -8560,12 +8833,16 @@
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1091-01-01",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Çaka Bey'in Sisam'daki hâkimiyeti sona erdi; adayı kimin devraldığı belirsiz, yalnız yıl biliniyor."
+   "eski_b": "Sisam: Çaka Bey hâkimiyeti sona erdi (devralan kaynakta belirsiz; 1093'te Bizans)",
+   "b": "Sisam: Çaka Bey hâkimiyeti sona erdi",
+   "d": "TDV'ye göre Çaka Bey Sisam'a 1088'den 1091'e kadar hâkim oldu. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-005005",
@@ -8605,6 +8882,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "1095 (yalnız yıl biliniyor): Asti, Asti Komünü egemenliğine girdi."
+  },
+  {
+   "kimlik": "m-005051",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1096-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Harran: suriye selçukluları hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Harran: Kürboğa şehri aldı, Suriye Selçuklularının hâkimiyeti sona erdi",
+   "d": "Musul emîri Kürboğa 1096'da Harran'ı aldı. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-005052",
@@ -8651,6 +8943,21 @@
    "d": "Ayasuluk (Selçuk): Bizans (Doğu Roma) İmparatorluğu yönetimi başladı."
   },
   {
+   "kimlik": "m-005064",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1097-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Behisni (Besni): anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Behisni (Besni): Kogh Vasil'in hâkimiyetine girdi, Anadolu Selçuklu hâkimiyeti sona erdi",
+   "d": "Haçlılar 1097'de Maraş'ı aldıktan sonra Besni, Kogh Vasil (Hırsız Vasil) adlı Ermeni beyinin hâkimiyetine girdi. Yalnız yıl biliniyor."
+  },
+  {
    "kimlik": "m-005077",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1097-07-01",
@@ -8664,6 +8971,36 @@
    "eski_b": "Akşehir: anadolu (türkiye) selçuklu devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Akşehir: Anadolu (Türkiye) Selçuklu Devleti hâkimiyeti başladı",
    "d": "Akşehir: Anadolu (Türkiye) Selçuklu Devleti yönetimi başladı."
+  },
+  {
+   "kimlik": "m-005083",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1097-10-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Misis: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Misis: Haçlılar şehri Türklerden aldı",
+   "d": "Haçlılar 8 Ekim 1097'de Tarsus, Adana ve Misis'i Türklerin elinden aldı."
+  },
+  {
+   "kimlik": "m-005085",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1098-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Rize: bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Rize: Bizans (Doğu Roma) İmparatorluğu hâkimiyeti sona erdi",
+   "d": "Malazgirt zaferinin ardından Rize bir süre Dânişmendlilerin kontrolüne girdi; TDV bunun için 1098 yılını verir. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-005087",
@@ -8708,16 +9045,33 @@
    "d": "Sfaks: Zîrîler (Kuzey Afrika) yönetimi başladı."
   },
   {
+   "kimlik": "m-005110",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1100-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Nakhon Pathom: Dvaravati dönemi sona eriyor (1100); sahip kaynaklarda belirsiz",
+   "b": "Nakhon Pathom: Dvaravati dönemi sona eriyor (1100)"
+  },
+  {
    "kimlik": "m-005112",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1100-01-01",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "El Tajín: El Tajín (Totonak) yönetiminden sonra yerin kime bağlı olduğu belirsiz. Tarih için yalnız yüzyıl biliniyor."
+   "eski_b": "El Tajín devletinin hâkimiyeti sona erdi; kent 1200’e kadar iskânlı, sahibi bilinmiyor — El Tajín",
+   "b": "El Tajín: devletin hâkimiyeti sona erdi, kentte yaşam 1200'e kadar sürdü",
+   "d": "El Tajín'de devletin hâkimiyeti yaklaşık 1100'de sona ermiş sayılır; kent 1200'den sonra terk edildi ve kısmen yıkıldı. Yıl kesin değil."
   },
   {
    "kimlik": "m-005113",
@@ -8799,9 +9153,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Kaynak Niksar şehrini bu tarihte Dânişmendliler idaresinde gösteriyor; daha önceki sahiplik kaynakta tarihli değildir."
+   "d": "Kaynak Niksar şehrini bu tarihte Dânişmendliler idaresinde gösteriyor."
   },
   {
    "kimlik": "m-005136",
@@ -8844,6 +9199,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Melikşah'ın oğulları arasındaki karışıklıktan faydalanıp Horasan'ı ele geçirmek isteyen ve Tirmiz'i zaptetmiş olan Karahanlı Hârun Tegin, Selçuklu Sultanı Sencer tarafından esir alınıp idam edildi (2 Şâban 495 / 22 Mayıs 1102). Tirmiz'in bu olayla Selçuklu idaresine geçtiği bir çıkarımdır."
+  },
+  {
+   "kimlik": "m-005166",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1103-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Humus: büyük selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Humus: Büyük Selçuklu Devleti hâkimiyeti sona erdi",
+   "d": "Atabeg Cenâhüddevle Hüseyin, Haçlı saldırılarına rağmen Humus'u 496'ya (1103) kadar korudu. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-005175",
@@ -8891,6 +9261,21 @@
    "d": "Harran: Anadolu (Türkiye) Selçuklu Devleti yönetimi başladı."
   },
   {
+   "kimlik": "m-005214",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1107-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Harran: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Harran: Anadolu (Türkiye) Selçuklu Devleti hâkimiyeti sona erdi",
+   "d": "1109'da şehri Musul atabegi Mevdûd teslim aldı; sonra Harran Türk emîrleri arasında el değiştirdi."
+  },
+  {
    "kimlik": "m-005215",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1107-01-01",
@@ -8904,6 +9289,21 @@
    "eski_b": "Misis: antakya prinkepsliği hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Misis: Antakya Prinkepsliği hâkimiyeti başladı",
    "d": "Misis: Antakya Prinkepsliği yönetimi başladı."
+  },
+  {
+   "kimlik": "m-005235",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1109-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Hamhung: goryeo hanedanı (kore) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Hamhung (Hamju): Goryeo şehri boşaltıp Cürcenlere geri verdi",
+   "d": "Goryeo, 1108'de kurduğu Hamju'yu (Hamhung) ertesi yıl boşalttı; surları yıkıp toprağı Cürcenlere geri verdi. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-005257",
@@ -8970,9 +9370,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Kaynak Niğde şehrini bu tarihte Anadolu (Türkiye) Selçuklu Devleti idaresinde gösteriyor; daha önceki sahiplik kaynakta tarihli değildir."
+   "d": "Kaynak Niğde şehrini bu tarihte Anadolu (Türkiye) Selçuklu Devleti idaresinde gösteriyor."
   },
   {
    "kimlik": "m-005301",
@@ -9014,6 +9415,21 @@
    ],
    "d": "Muhammed Tapar’ın ölümüyle (Mayıs 1118) oğlu Mahmud sultan ilân edildi ve Irak Selçuklu Devleti kuruldu; Berkyaruk–Muhammed anlaşmasıyla Muhammed’in payına düşen Tebriz bu kolun önde gelen şehri oldu (1118-1194).",
    "yer": "Tebriz"
+  },
+  {
+   "kimlik": "m-005324",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1118-05-06",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Kirmanşah, Siirt: büyük selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Kirmanşah, Siirt: Büyük Selçuklu Devleti hâkimiyeti sona erdi",
+   "d": "Büyük Selçuklu sultanı Muhammed Tapar 1118'de öldü; Kirmanşah ve Siirt'te Büyük Selçuklu hâkimiyetinin sonu bu tarihe konur. Şehirlerin kendi günü kesin değil."
   },
   {
    "kimlik": "m-005326",
@@ -9059,6 +9475,21 @@
    "eski_b": "Moundville: moundville egemenliği başladı",
    "b": "Moundville: kentin kuruluşu",
    "d": "Moundville yaklaşık 1120'de Black Warrior Irmağı kıyısında kuruldu."
+  },
+  {
+   "kimlik": "m-005381",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1124-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Kilis: urfa (edessa) haçlı kontluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Kilis: Belek Gazi şehri Urfa Haçlı Kontluğu'ndan aldı",
+   "d": "Belek Gazi 1124'te Azaz çevresini ve Kilis'i Franklardan aldı. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-005391",
@@ -9247,6 +9678,21 @@
    "d": "Xining: Song yönetimi sona erdi, Jin (Curçen) yönetimi başladı."
   },
   {
+   "kimlik": "m-005480",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1131-02-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Xining: song hanedanı (çin) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Xining: Song Hanedanı (Çin) hâkimiyeti sona erdi",
+   "d": "Xining'deki Song hâkimiyeti 1131'de sona erdi: Jin ordusu şehre saldırdı, savunanlar teslim oldu."
+  },
+  {
    "kimlik": "m-005502",
    "dosya": "data/olaylar_t5_1000a.js",
    "t": "1134-01-01",
@@ -9254,9 +9700,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Kaynak Kayseri şehrini bu tarihte Dânişmendliler idaresinde gösteriyor; daha önceki sahiplik kaynakta tarihli değildir."
+   "d": "Kaynak Kayseri şehrini bu tarihte Dânişmendliler idaresinde gösteriyor."
   },
   {
    "kimlik": "m-005506",
@@ -9349,6 +9796,21 @@
    "d": "Sa'de: Yemen Zeydî İmamlığı yönetimi başladı."
   },
   {
+   "kimlik": "m-005541",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1138-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Liegnitz (Legnica): polonya krallığı (birlik öncesi) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Liegnitz (Legnica): Polonya Krallığı (Birlik Öncesi) hâkimiyeti sona erdi",
+   "d": "III. Boleslav'dan sonra Polonya 1138'de bir dizi dükalığa bölündü; Silezya'daki Liegnitz de bu dükalıklardan birinde kaldı."
+  },
+  {
    "kimlik": "m-005556",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1139-01-01",
@@ -9390,6 +9852,21 @@
    "yer": "Buhara"
   },
   {
+   "kimlik": "m-005578",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1141-09-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Termez: büyük selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Termez: Büyük Selçuklu Devleti hâkimiyeti sona erdi",
+   "d": "Sultan Sencer 9 Eylül 1141'de Katvan Savaşı'nda Karahıtaylara yenilip Tirmiz'e kaçtı. Büyük Selçukluların Tirmiz'deki hâkimiyetinin sonu bu güne konur; şehrin kendi günü kesin değil."
+  },
+  {
    "kimlik": "m-005579",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1141-09-09",
@@ -9409,9 +9886,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Kaynak Kemah şehrini bu tarihte Mengücüklüler (Mengücekoğulları) idaresinde gösteriyor; daha önceki sahiplik kaynakta tarihli değildir."
+   "d": "Kaynak Kemah şehrini bu tarihte Mengücüklüler (Mengücekoğulları) idaresinde gösteriyor."
   },
   {
    "kimlik": "m-005600",
@@ -9443,6 +9921,21 @@
    "yer": "Erbil"
   },
   {
+   "kimlik": "m-005609",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1144-07-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Suruç: urfa (edessa) haçlı kontluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Suruç: Urfa (Edessa) Haçlı Kontluğu hâkimiyeti sona erdi",
+   "d": "İmâdüddin Zengî 539'da (1144) Urfa Haçlı Kontluğu'na son verdi; kontluğun şehri Suruç'un da bu yıl elden çıktığı kabul edilir. Gün kesin değil."
+  },
+  {
    "kimlik": "m-005621",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1145-06-24",
@@ -9453,6 +9946,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Bâmiyan: Gazneliler yönetimi sona erdi, Gurlular yönetimi başladı."
+  },
+  {
+   "kimlik": "m-005631",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1146-06-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Humus: zengîler (musul atabegliği) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Humus: Zengîler (Musul Atabegliği) hâkimiyeti sona erdi",
+   "d": "İmâdüddin Zengî'nin 541'de (1146) ölümü üzerine eski vali Muînüddin Üner Humus'ta yeniden hâkimiyet kurdu. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-005632",
@@ -9468,6 +9976,21 @@
    "eski_b": "Trablus: sicilya krallığı (norman sicilya kontluğu dahil) hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Trablus: Sicilya Krallığı (Norman Sicilya Kontluğu dahil) hâkimiyeti başladı",
    "d": "Trablus: Sicilya Krallığı (Norman Sicilya Kontluğu dahil) yönetimi başladı. Antakyalı Georgios komutasındaki Sicilya donanması şehri 18 Haziran 1146'da aldı."
+  },
+  {
+   "kimlik": "m-005645",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1147-03-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Cezayir: murâbıtlar devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Cezayir: Murâbıtlar Devleti hâkimiyeti sona erdi",
+   "d": "Murâbıtlar Devleti 1147'de sona erdi; Cezayir şehrindeki hâkimiyeti de bu tarihe konur. Şehrin kendi günü kesin değil."
   },
   {
    "kimlik": "m-005667",
@@ -9542,6 +10065,36 @@
    "d": "Roma: Papalık Devleti yönetimi başladı."
   },
   {
+   "kimlik": "m-005758",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1156-02-25",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sfaks: sicilya krallığı (norman sicilya kontluğu dahil) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sfaks: Sicilya Krallığı (Norman Sicilya Kontluğu dahil) hâkimiyeti sona erdi",
+   "d": "Sfaks'taki Norman hâkimiyeti 551'de (1156) sona erdi. Yalnız yıl biliniyor."
+  },
+  {
+   "kimlik": "m-005775",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1157-02-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Artvin, Tûs, Zerenc (Sîstan): büyük selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Artvin, Tûs, Zerenc (Sîstan): Büyük Selçuklu Devleti hâkimiyeti sona erdi",
+   "d": "Büyük Selçuklu Devleti 1157'de sona erdi; Artvin, Tûs ve Zerenc'teki hâkimiyeti de bu tarihe konur. Şehirlerin kendi günleri kesin değil."
+  },
+  {
    "kimlik": "m-005779",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1157-04-26",
@@ -9552,6 +10105,36 @@
     "DOGUASYA4-0101"
    ],
    "d": "Merv (Mari): Büyük Selçuklu Devleti yönetimi sona erdi, Horasan ve Gazne Oğuz Hâkimiyeti yönetimi başladı. ‖ Nîşâbur: Büyük Selçuklu Devleti yönetimi sona erdi, Müeyyed Ay-aba ve Halefleri Emirliği yönetimi başladı. ‖ Serahs: Büyük Selçuklu Devleti yönetimi sona erdi, Horasan ve Gazne Oğuz Hâkimiyeti yönetimi başladı. ‖ Herat: Büyük Selçuklu Devleti yönetimi sona erdi, Horasan ve Gazne Oğuz Hâkimiyeti yönetimi başladı. ‖ Belh: Büyük Selçuklu Devleti yönetimi sona erdi, Karahıtaylar yönetimi başladı."
+  },
+  {
+   "kimlik": "m-005782",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1158-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Trablus: sicilya krallığı (norman sicilya kontluğu dahil) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Trablus: halk Normanları şehirden çıkardı",
+   "d": "Trablus halkı, şehri 1146'da alan Normanları on iki yıl sonra çıkardı. Yalnız yıl biliniyor."
+  },
+  {
+   "kimlik": "m-005788",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1159-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Torino: almanya (kutsal roma 962-1806) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Torino: Almanya (Kutsal Roma 962-1806) hâkimiyeti sona erdi",
+   "d": "Torino'da doğrudan imparatorluk hâkimiyeti 1159'da sona ermiş sayılır; şehir daha önce imparatorluğun koruması altında komün özgürlükleri almıştı. Yıl kesin değil."
   },
   {
    "kimlik": "m-005790",
@@ -9600,9 +10183,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Kaynak Bakü şehrini bu tarihte Şirvanşahlar idaresinde gösteriyor; daha önceki sahiplik kaynakta tarihli değildir."
+   "d": "Kaynak Bakü şehrini bu tarihte Şirvanşahlar idaresinde gösteriyor."
   },
   {
    "kimlik": "m-005819",
@@ -9617,6 +10201,36 @@
    ],
    "d": "Ramon Berenguer IV 1162'de öldü, vasiyeti Huesca'da okundu ve oğlu Alfons hem Aragon Krallığı'nı hem Barselona Kontluğu'nu aldı; Petronilla'nın feragati sonraki yıl(lar)da belgelendi. Bu birleşme Vic'in bağlı olduğu Barselona kontluğu ile Aragon'un tek hükümdarda birleşmesidir.",
    "yer": "Vic (Ausona / Osona)"
+  },
+  {
+   "kimlik": "m-005830",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1163-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Esterâbâd (Gürgân): bâvendîler hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Esterâbâd (Gürgân): Bâvendîler hâkimiyeti sona erdi",
+   "d": "TDV'ye göre Bâvendî hükümdarı Şah Gazi Rüstem'in (1140-1163) yönettiği Esterâbâd'da bu hâkimiyet 1163'te sona erdi. Yalnız yıl biliniyor."
+  },
+  {
+   "kimlik": "m-005842",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1164-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Padova, Verona: almanya (kutsal roma 962-1806) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Padova, Verona: Almanya (Kutsal Roma 962-1806) hâkimiyeti sona erdi",
+   "d": "Padova ve Verona'da doğrudan imparatorluk hâkimiyeti 1164'te sona ermiş sayılır. Yıl kesin değil."
   },
   {
    "kimlik": "m-005844",
@@ -9646,6 +10260,21 @@
    "d": "Karaman: Anadolu (Türkiye) Selçuklu Devleti yönetimi başladı."
   },
   {
+   "kimlik": "m-005894",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1170-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Harran: zengîler (halep kolu – nûreddin mahmud) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Harran: Zengîler (Halep Kolu – Nûreddin Mahmud) hâkimiyeti sona erdi",
+   "d": "TDV'ye göre Harran 1170'ten itibaren sık sık el değiştirdi; 1182'de Eyyûbîlerin hâkimiyetine girdi."
+  },
+  {
    "kimlik": "m-005905",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1171-01-01",
@@ -9659,6 +10288,21 @@
    "eski_b": "Dublin, Waterford: ingiltere / büyük britanya hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Dublin, Waterford: İngiltere / Büyük Britanya hâkimiyeti başladı",
    "d": "Dublin, Waterford: İngiltere / Büyük Britanya yönetimi başladı."
+  },
+  {
+   "kimlik": "m-005906",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1171-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sa'de: yemen zeydî imamlığı hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sa'de: Yemen Zeydî İmamlığı hâkimiyeti sona erdi",
+   "d": "Zeydîlerin 532-566 (1137-1171) yıllarında Sa'de ve çevresinde kurduğu hâkimiyet sona erdi. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-005915",
@@ -9692,6 +10336,21 @@
    "eski_b": "Jaén: muvahhidler devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Jaén: Muvahhidler Devleti hâkimiyeti başladı",
    "d": "Jaén: Muvahhidler Devleti yönetimi başladı."
+  },
+  {
+   "kimlik": "m-005931",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1173-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Behisni (Besni): zengîler (halep kolu – nûreddin mahmud) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Behisni (Besni): Nûreddin Mahmud'un kesin hâkimiyeti (1173)",
+   "d": "Nûreddin Mahmud'un Besni'deki kesin hâkimiyeti, 1173'te Anadolu'ya yaptığı seferden sonra gerçekleşti."
   },
   {
    "kimlik": "m-005933",
@@ -9792,6 +10451,21 @@
    "d": "Merv (Mari): Horasan ve Gazne Oğuz Hâkimiyeti yönetimi sona erdi, Sultan Şah Emirliği yönetimi başladı. ‖ Serahs: Horasan ve Gazne Oğuz Hâkimiyeti yönetimi sona erdi, Sultan Şah Emirliği yönetimi başladı."
   },
   {
+   "kimlik": "m-006049",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1182-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Kütahya: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Kütahya: Anadolu (Türkiye) Selçuklu Devleti hâkimiyeti sona erdi",
+   "d": "II. Kılıcarslan 1182'de ülkeyi oğulları arasında paylaştırdı; ardından çıkan karışıklıklarda Kütahya yeniden Bizans'ın eline geçti. Bu geçişin yılı kesin değil."
+  },
+  {
    "kimlik": "m-006050",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1182-01-01",
@@ -9822,6 +10496,21 @@
    "d": "Sincar: Eyyûbî Sultanlığı yönetimi başladı."
   },
   {
+   "kimlik": "m-006113",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1185-04-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sincar: eyyûbî sultanlığı hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sincar: Eyyûbî Sultanlığı hâkimiyeti sona erdi",
+   "d": "Sincar'ı 1182'deki doğu seferinde alan Selâhaddin'in merkezî idaresi burada sona erdi; Eyyûbîlerin Meyyâfârikīn, Cebel ve Sincar kolu 1185'te başladı."
+  },
+  {
    "kimlik": "m-006146",
    "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
    "t": "1187-01-01",
@@ -9834,6 +10523,21 @@
    ],
    "d": "Oğuz Beyi Melik Dinar Kirman Selçuklu Devleti’ne son verip bölgeyi ele geçirdi; Kirman şehri Oğuz yönetimine girdi.",
    "yer": "Kirman"
+  },
+  {
+   "kimlik": "m-006147",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1187-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sofya: bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sofya: Bizans (Doğu Roma) İmparatorluğu hâkimiyeti sona erdi",
+   "d": "TDV'ye göre Bulgar topraklarındaki Bizans hâkimiyeti 1187'ye kadar sürdü. Sofya'nın kendi günü kesin değil."
   },
   {
    "kimlik": "m-006149",
@@ -9916,6 +10620,21 @@
    "d": "Leuven Kontu I. Henry 1190'da Brabant Dükü unvanını aldı; Leuven, Brüksel ve Anvers dükalığın çekirdeği oldu."
   },
   {
+   "kimlik": "m-006193",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1190-02-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sfaks: muvahhidler devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sfaks: Muvahhidler Devleti hâkimiyeti sona erdi",
+   "d": "Sfaks 586'da (1190) Muvahhidlerin elinden çıktı. Yalnız yıl biliniyor."
+  },
+  {
    "kimlik": "m-006197",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1191-01-01",
@@ -9941,6 +10660,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Merv (Mari): Sultan Şah Emirliği yönetimi sona erdi, Hârizmşahlar yönetimi başladı."
+  },
+  {
+   "kimlik": "m-006243",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1194-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Kâşân, Sâve, Zencan: ırak selçukluları hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Kâşân, Sâve, Zencan: Irak Selçukluları hâkimiyeti sona erdi",
+   "d": "Irak Selçuklu Devleti 1194'te sona erdi; Kâşân ve Sâve'deki hâkimiyeti de bitti. Zencan, son sultan II. Tuğrul zamanında Kafşutoğulları'nın elindeydi. Şehirlerin kendi günleri kesin değil."
   },
   {
    "kimlik": "m-006309",
@@ -10041,6 +10775,21 @@
    "d": "Rize: Trabzon Rum İmparatorluğu yönetimi başladı."
   },
   {
+   "kimlik": "m-006380",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1204-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Bartın: bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Bartın: Bizans (Doğu Roma) İmparatorluğu hâkimiyeti sona erdi",
+   "d": "Bartın çevresi 1204'te Trabzon Rum İmparatorluğu topraklarına katıldı. Yalnız yıl biliniyor."
+  },
+  {
    "kimlik": "m-006381",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1204-01-01",
@@ -10068,6 +10817,21 @@
    "d": "Merv (Mari): Gurlular yönetimi sona erdi, Hârizmşahlar yönetimi başladı."
   },
   {
+   "kimlik": "m-006418",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1204-04-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Edirne: bizans (doğu roma) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Edirne: Bizans (Doğu Roma) İmparatorluğu hâkimiyeti sona erdi",
+   "d": "Haçlılar 13 Nisan 1204'te İstanbul'u aldı; Edirne'deki Bizans hâkimiyetinin sonu da bu tarihe konur. Edirne'nin kendi teslim günü kesin değil."
+  },
+  {
    "kimlik": "m-006423",
    "dosya": "data/olaylar_t5_1000a.js",
    "t": "1204-04-13",
@@ -10075,9 +10839,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Kaynak Kütahya şehrini bu tarihte İznik (Laskaris) İmparatorluğu idaresinde gösteriyor; daha önceki sahiplik kaynakta tarihli değildir."
+   "d": "Kaynak Kütahya şehrini bu tarihte İznik (Laskaris) İmparatorluğu idaresinde gösteriyor."
   },
   {
    "kimlik": "m-006435",
@@ -10121,6 +10886,21 @@
    "eski_b": "Sfaks: muvahhidler devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Sfaks: Muvahhidler Devleti hâkimiyeti başladı",
    "d": "Sfaks: Muvahhidler Devleti yönetimi başladı."
+  },
+  {
+   "kimlik": "m-006461",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1206-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Peşâver: gurlular (şensebânîler) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Peşâver: Gurlular (Şensebânîler) hâkimiyeti sona erdi",
+   "d": "Gurlu Sultanı Muizzüddin 602'de (1206) öldürüldü. Gurluların İndus'a kadar uzanan toprakları on yıl içinde Hârizmşahların eline geçti; Peşâver'in kendi günü kesin değil."
   },
   {
    "kimlik": "m-006462",
@@ -10204,6 +10984,21 @@
    "yer": "Kirman"
   },
   {
+   "kimlik": "m-006511",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1210-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Silifke: kilikya ermeni krallığı hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Silifke: II. Levon şehri Saint Jean şövalyelerine bıraktı",
+   "d": "Kilikya Ermeni kralı II. Levon 1210'da Lârende ile Silifke'yi Saint Jean şövalyelerine bıraktı. Yalnız yıl biliniyor."
+  },
+  {
    "kimlik": "m-006533",
    "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
    "t": "1211-01-01",
@@ -10236,6 +11031,21 @@
    "d": "Zencan: Nizârî İsmâilî Devleti (Alamut) yönetimi başladı."
   },
   {
+   "kimlik": "m-006535",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1211-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Hotan: karahıtaylar (batı liao) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Hotan: Karahıtaylar (Batı Liao) hâkimiyeti sona erdi",
+   "d": "Karahıtay Devleti 1211'de sona erdi; kendine bağladığı Hotan'daki hâkimiyeti de bitti. Yalnız yıl biliniyor."
+  },
+  {
    "kimlik": "m-006537",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1211-01-01",
@@ -10255,9 +11065,10 @@
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Kaynak Kastamonu şehrini bu tarihte Çobanoğulları idaresinde gösteriyor; daha önceki sahiplik kaynakta tarihli değildir."
+   "d": "Kaynak Kastamonu şehrini bu tarihte Çobanoğulları idaresinde gösteriyor."
   },
   {
    "kimlik": "m-006548",
@@ -10272,6 +11083,21 @@
    ],
    "d": "Hârizmşah Muhammed b. Tekiş Semerkant’ı zaptedip damadı olan Semerkant hükümdarı Osman’ı öldürttü; Batı Karahanlılar yıkıldı ve Semerkant Hârizmşahlar’ın başşehri oldu.",
    "yer": "Semerkant"
+  },
+  {
+   "kimlik": "m-006549",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1212-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Málaga: muvahhidler devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Málaga: Muvahhidler Devleti hâkimiyeti sona erdi",
+   "d": "Muvahhidler 1212'de İkāb Savaşı'nda yenildi; Málaga'daki hâkimiyetlerinin sonu bu yıla konur. Şehrin kendi günü kesin değil."
   },
   {
    "kimlik": "m-006556",
@@ -10310,6 +11136,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Leshou: Jin Hanedanı (Jurchen, Kuzey Çin) yönetimi sona erdi, Moğol İmparatorluğu (bölünmemiş) yönetimi başladı. Gün/yıl hassasiyeti: ay."
+  },
+  {
+   "kimlik": "m-006580",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1215-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Büst: gurlular (şensebânîler) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Büst: Gurlular (Şensebânîler) hâkimiyeti sona erdi",
+   "d": "Büst, Gurlulardan sonra Hârizmşahların idaresine girdi ve giderek önemini yitirdi. Yıl kesin değil."
   },
   {
    "kimlik": "m-006581",
@@ -10376,6 +11217,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Liaoyang: Doğu Xia (Pu-xian Wannu) yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı."
+  },
+  {
+   "kimlik": "m-006624",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1217-04-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sa'de: yemen zeydî imamlığı hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sa'de: Yemen Zeydî İmamlığı hâkimiyeti sona erdi",
+   "d": "Zeydî imamı Mansûr-Billâh Abdullah b. Hamza, San'a ve Sa'de'deki iktidarını 614'e (1217) kadar sürdürdü. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-006626",
@@ -10551,6 +11407,21 @@
    "d": "Tartu (Dorpat): Kılıç Kardeşleri / Livonya Tarikatı yönetimi başladı."
   },
   {
+   "kimlik": "m-006725",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1224-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Deybül: hârizmşahlar (anuştegin hânedanı) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Deybül: Hârizmşahlar (Anuştegin Hânedanı) hâkimiyeti sona erdi",
+   "d": "Deybül depremden sonra terk edilmedi; 1239'da oturulduğu bilinir."
+  },
+  {
    "kimlik": "m-006733",
    "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
    "t": "1225-01-01",
@@ -10563,6 +11434,21 @@
    ],
    "d": "Lý hanedanı (1009-1225) iç karışıklıklardan sonra yerini 1225-1400 arası hüküm süren Trần hanedanına bıraktı; Trần başkenti Hanoi’ydi (1257’de Moğollarca yağmalandı).",
    "yer": "Hanoi (Thăng Long)"
+  },
+  {
+   "kimlik": "m-006734",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1225-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sisam: latin istanbul imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sisam: Latin İstanbul İmparatorluğu hâkimiyeti sona erdi",
+   "d": "TDV'ye göre Sisam 1205'ten 1225'e kadar Latinlerin işgalinde kaldı. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-006748",
@@ -10630,6 +11516,36 @@
    "d": "Xining: Moğol İmparatorluğu (Bölünmemiş) yönetimi başladı."
   },
   {
+   "kimlik": "m-006778",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1228-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Divriği, Karahisâr-ı Şarkî (Şebinkarahisar): mengücüklüler (mengücekoğulları) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Divriği, Karahisâr-ı Şarkî (Şebinkarahisar): Mengücüklüler (Mengücekoğulları) hâkimiyeti sona erdi",
+   "d": "Mengücüklü hâkimiyeti Divriği ve Karahisâr-ı Şarkî'de 1228'de sona ermiş sayılır. Divriği Ulucamii ile Dârüşşifâsı da bu yılda yapıldı; bitişin günü kesin değil."
+  },
+  {
+   "kimlik": "m-006779",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1228-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sfaks: muvahhidler devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sfaks: Hafsî hâkimiyeti başladı, Muvahhid hâkimiyeti sona erdi",
+   "d": "Sfaks Hafsî hâkimiyetine geçti; TDV bu dönemi 625'ten (1228) başlatır. Yalnız yıl biliniyor."
+  },
+  {
    "kimlik": "m-006798",
    "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
    "t": "1228-11-30",
@@ -10642,6 +11558,21 @@
    ],
    "d": "Sultan İltutmış 1228’de Mültan’ı eyalet merkezi yaptı; Nâsırüddin Kabâce’nin bağımsız idaresi sona erdi.",
    "yer": "Multan"
+  },
+  {
+   "kimlik": "m-006800",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1229-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sana: yemen eyyûbîleri hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sana: Yemen Eyyûbîleri hâkimiyeti sona erdi",
+   "d": "Yemen'deki Eyyûbî hâkimiyeti 1229'da sona erdi, Resûlîler başa geçti. San'a'nın kendi günü kesin değil."
   },
   {
    "kimlik": "m-006802",
@@ -10657,6 +11588,36 @@
    "eski_b": "Cezayir, Sfaks: hafsîler (tunus) hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Cezayir, Sfaks: Hafsîler (Tunus) hâkimiyeti başladı",
    "d": "Cezayir, Sfaks: Hafsîler (Tunus) yönetimi başladı."
+  },
+  {
+   "kimlik": "m-006804",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1229-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Katîf: salgurlular (fars atabegleri) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Katîf: Salgurlular (Fars Atabegleri) hâkimiyeti sona erdi",
+   "d": "Katîf'i 598'de (1201-1202) alan Salgurluların buradaki hâkimiyeti 1229'da bitmiş sayılır. Yıl kesin değil."
+  },
+  {
+   "kimlik": "m-006805",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1229-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Cebelitarık (Gibraltar), Jaén: muvahhidler devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Cebelitarık (Gibraltar), Jaén: Muvahhidler Devleti hâkimiyeti sona erdi",
+   "d": "TDV, Endülüs'te Muvahhidler dönemini 1229'da bitirir; Cebelitarık ve Jaén'deki hâkimiyetin sonu da bu yıla konur. Şehirlerin kendi günleri kesin değil."
   },
   {
    "kimlik": "m-006806",
@@ -10713,6 +11674,36 @@
    ],
    "d": "Leon Kralı IX. Alfonso 24 Eylül 1230'da öldü; vasiyeti kızlarına verse de Kastilya Kralı III. Fernando Leon tahtını fiilen aldı ve Kastilya ile Leon kalıcı olarak birleşti. Kız kardeşler Sancha ve Dulce 11 Aralık 1230'da Benavente anlaşmasıyla haklarından para karşılığı vazgeçti. Zamora, Astorga ve Mérida Leon Krallığı'na aitti.",
    "yer": "Astorga (Asturica), Mârida (Mérida), Zamora"
+  },
+  {
+   "kimlik": "m-006844",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1231-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Eski Van (Tuşpa), Sârî, Urmiye, Zencan: hârizmşahlar (anuştegin hânedanı) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Eski Van (Tuşpa), Sârî, Urmiye, Zencan: Hârizmşahlar (Anuştegin Hânedanı) hâkimiyeti sona erdi",
+   "d": "Celâleddin Hârizmşah 1231'de öldü; Hârizmşah hâkimiyeti Van, Sârî, Urmiye ve Zencan'da sona erdi. Şehirlerin kendi günleri kesin değil."
+  },
+  {
+   "kimlik": "m-006845",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1231-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Ahlat: hârizmşahlar (anuştegin hânedanı) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Ahlat: Hârizmşahlar (Anuştegin Hânedanı) hâkimiyeti sona erdi",
+   "d": "Celâleddin Hârizmşah 1231'de öldü ve Ahlat'taki Hârizmşah hâkimiyeti sona erdi. TDV'ye göre Moğol istilası sırasında şehir eski önemini yitirip boşaldı."
   },
   {
    "kimlik": "m-006853",
@@ -10783,6 +11774,21 @@
    "d": "Ahlat: Anadolu (Türkiye) Selçuklu Devleti yönetimi başladı."
   },
   {
+   "kimlik": "m-006872",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1233-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Siirt: zengîler (musul atabegliği) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Siirt: Zengîler (Musul Atabegliği) hâkimiyeti sona erdi",
+   "d": "Siirt'i 538'de (1143-44) İmâdüddin Zengî almıştı; Musul Zengîlerinin 1233'te sona ermesiyle buradaki hâkimiyet de bitmiş sayılır. Şehrin kendi günü kesin değil."
+  },
+  {
    "kimlik": "m-006882",
    "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
    "t": "1234-01-01",
@@ -10835,6 +11841,21 @@
    ],
    "eski_b": "Magha çağının sonu: Polonnaruva zinciri genel Sinhala kimliğine devredildi (c.1235)",
    "b": "Magha çağının sonu: Polonnaruva Sinhala krallarına geçti (c.1235)"
+  },
+  {
+   "kimlik": "m-006913",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1236-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Harran: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Harran: Anadolu Selçuklu hâkimiyeti sona erdi, şehir yeniden Eyyûbîlere geçti",
+   "d": "Harran yeniden Eyyûbîlerin eline geçti. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-006931",
@@ -10916,6 +11937,21 @@
    "eski_b": "Málaga: gırnata (nasrî) emirliği hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Málaga: Gırnata (Nasrî) Emirliği hâkimiyeti başladı",
    "d": "Málaga: Gırnata (Nasrî) Emirliği yönetimi başladı."
+  },
+  {
+   "kimlik": "m-006967",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1239-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Sudak (Suğdak): anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Sudak (Suğdak): Anadolu (Türkiye) Selçuklu Devleti hâkimiyeti sona erdi",
+   "d": "Kırım'da 1239'da Altın Orda dönemi başladı; Selçukluların 1224'te aldığı Suğdak'taki hâkimiyetin sonu da bu yıla konur. Şehrin kendi günü kesin değil."
   },
   {
    "kimlik": "m-006968",
@@ -11027,6 +12063,36 @@
    "yer": "Fas (Fez)"
   },
   {
+   "kimlik": "m-007154",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1250-04-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Nablus: eyyûbî sultanlığı hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Nablus: Eyyûbî Sultanlığı hâkimiyeti sona erdi",
+   "d": "Mısır'da Eyyûbîler devri 30 Nisan 1250'de sona erdi; Nablus'un bu koldan ayrılışı da bu tarihe konur. Şehrin kendi günü kesin değil."
+  },
+  {
+   "kimlik": "m-007155",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1250-04-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Meyyâfârikīn: eyyûbî sultanlığı hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Meyyâfârikīn: Eyyûbî Sultanlığı hâkimiyeti sona erdi",
+   "d": "Mısır'da Eyyûbîler devri 30 Nisan 1250'de sona erdi; Meyyâfârikīn'i Eyyûbî ailesinin yerel kolu 658'e (1260) kadar elinde tuttu."
+  },
+  {
    "kimlik": "m-007156",
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "1250-04-30",
@@ -11058,6 +12124,21 @@
    "eski_b": "Šiauliai: litvanya büyük dükalığı hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Šiauliai: Litvanya Büyük Dükalığı hâkimiyeti başladı",
    "d": "Šiauliai: Litvanya Büyük Dükalığı yönetimi başladı."
+  },
+  {
+   "kimlik": "m-007183",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1253-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Lin'an (Jianshui), Yongchang (Baoshan): dali krallığı (yunnan) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Lin'an (Jianshui), Yongchang (Baoshan): Dali Krallığı (Yunnan) hâkimiyeti sona erdi",
+   "d": "Dali Krallığı 1253'te Moğolların eline düştü; Lin'an (Jianshui) ve Yongchang'daki (Baoshan) hâkimiyeti sona erdi."
   },
   {
    "kimlik": "m-007216",
@@ -11216,6 +12297,21 @@
    "d": "Behisni (Besni): İlhanlı Devleti yönetimi başladı."
   },
   {
+   "kimlik": "m-007319",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1260-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Termez: moğol imparatorluğu (bölünmemiş) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Termez: Moğol İmparatorluğu (Bölünmemiş) hâkimiyeti sona erdi",
+   "d": "Birleşik Moğol İmparatorluğu 1260'ta bölündü; Tirmiz'deki merkezî Moğol hâkimiyeti de bu yılda biter."
+  },
+  {
    "kimlik": "m-007320",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1260-01-01",
@@ -11253,6 +12349,51 @@
     "DOGUASYA4-0101"
    ],
    "d": "Leshou: Moğol İmparatorluğu (bölünmemiş) yönetimi sona erdi, Yuan Hanedanı (Moğol Çin) yönetimi başladı."
+  },
+  {
+   "kimlik": "m-007350",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1260-09-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Humus: halep eyyûbîleri hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Humus: Halep Eyyûbîleri hâkimiyeti sona erdi",
+   "d": "Memlükler 3 Eylül 1260'ta Aynicâlût'ta Moğolları yendi; Eyyûbîlerin Halep kolu sona erdi ve Humus'taki hâkimiyeti bitti."
+  },
+  {
+   "kimlik": "m-007351",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1260-09-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Şeyzer: halep eyyûbîleri hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Şeyzer: Halep Eyyûbîleri hâkimiyeti sona erdi",
+   "d": "Eyyûbîlerin Halep kolu 1260'ta sona erdi; Şeyzer'in de aynı yılki Moğol istilasında tahrip edildiği düşünülür. Şehrin kendi günü kesin değil."
+  },
+  {
+   "kimlik": "m-007361",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1261-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Harran: ilhanlı devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Harran: İlhanlı Devleti hâkimiyeti sona erdi",
+   "d": "Harran'daki İlhanlı hâkimiyeti 1261'de kesildi; TDV'ye göre şehre daha çok Memlükler, kısa aralıklarla da İlhanlılar hâkim oldu. Yıl kesin değil."
   },
   {
    "kimlik": "m-007373",
@@ -11379,6 +12520,21 @@
    "yer": "Hohenstaufen Kalesi (Göppingen, Schwaben)"
   },
   {
+   "kimlik": "m-007472",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1269-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Mamûra (Mehdiye): muvahhidler devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Mamûra (Mehdiye): Muvahhidler Devleti hâkimiyeti sona erdi",
+   "d": "Muvahhidler Devleti 1269'da sona erdi; Ma'mûre'deki (Mehdiye, Fas) hâkimiyeti de bitti."
+  },
+  {
    "kimlik": "m-007481",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1270-01-01",
@@ -11433,6 +12589,21 @@
    "d": "Jingzhou: Song yönetimi sona erdi, Yuan yönetimi başladı."
   },
   {
+   "kimlik": "m-007571",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1276-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Torino: provence kontluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Torino: Provence Kontluğu hâkimiyeti sona erdi",
+   "d": "Torino, Provence kontu Carlo d'Angiò'nun hâkimiyetini tanımak zorunda kalmıştı."
+  },
+  {
    "kimlik": "m-007572",
    "dosya": "data/kronoloji_sinir_once1281_geriye.js",
    "t": "1276-01-01",
@@ -11446,6 +12617,21 @@
    "eski_b": "Ravenna: papalık devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)",
    "b": "Ravenna: Papalık Devleti hâkimiyeti başladı",
    "d": "Ravenna: Papalık Devleti yönetimi başladı."
+  },
+  {
+   "kimlik": "m-007574",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1276-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Alamut: ilhanlı devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Alamut: İlhanlı Devleti hâkimiyeti sona erdi",
+   "d": "Alamut'taki kale, Safevîler zamanında onarılıp siyasî suçlular için hapishane olarak kullanıldı."
   },
   {
    "kimlik": "m-007579",
@@ -11511,6 +12697,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Kanton (Guangzhou): Song yönetimi sona erdi, Yuan yönetimi başladı."
+  },
+  {
+   "kimlik": "m-007619",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1279-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Kançipuram: çola (chola) imparatorluğu hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Kançipuram: Çola (Chola) İmparatorluğu hâkimiyeti sona erdi",
+   "d": "Çola İmparatorluğu 1279'da sona erdi; Kançipuram'daki hâkimiyeti de bu yıla konur. Yalnız yıl biliniyor."
   },
   {
    "kimlik": "m-007627",
@@ -12267,12 +13468,16 @@
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1343-01-01",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Banavasi: Hoysala Hanedanı yönetiminden sonra yerin kime bağlı olduğu belirsiz."
+   "eski_b": "Hoysala Hanedanı egemenliği sona erdi; yerin sahibi belirsiz — Banavasi",
+   "b": "Banavasi: Hoysala Hanedanı egemenliği sona erdi",
+   "d": "Banavasi'deki Hoysala egemenliği 1343'te sona ermiş sayılır. Yıl kesin değil."
   },
   {
    "kimlik": "m-008363",
@@ -14145,6 +15350,21 @@
    "d": "Moskova ordusu 8 Eylül 1485’te Tver önüne geldi. Son büyük knez Mihail Borisoviç 11 Eylül’ü 12’sine bağlayan gece kaçtı, şehir 12 Eylül’de kapılarını açtı; III. İvan 15 Eylül’de Tver’e girdi."
   },
   {
+   "kimlik": "m-010182",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1489-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Ahlat: akkoyunlu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Ahlat: Akkoyunlu Devleti hâkimiyeti sona erdi",
+   "d": "Ahlat'ta Akkoyunlu hâkimiyeti sona erdi; şehir ve Van Gölü havzası sonra Safevîlere geçti. TDV'ye göre bu geçiş hakkında hemen hiç bilgi yoktur; yıl kesin değil."
+  },
+  {
    "kimlik": "m-010183",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1490-01-01",
@@ -14371,6 +15591,21 @@
    "eski_b": "Dambadeniya: Seylan Sinhala krallıkları hâkimiyeti sona erdi, sahibi kaynakta bulunamayan boşluk — Dambadeniya",
    "b": "Dambadeniya Kotte Krallığı'nın yönetiminde kaldı",
    "d": "Parâkramabâhu'nun uzun saltanatı 1518'de sona erdi; Dambadeniya yöresi kıyıdaki Kotte Krallığı'na bağlı kaldı, 1597'de Kotte ile birlikte Portekizlilere geçti."
+  },
+  {
+   "kimlik": "m-010718",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1521-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Tilantongo'da Mixtek krallığı dönemi sona erdi; sonraki yönetim belirsiz",
+   "b": "Tilantongo'da Mixtek krallığı dönemi sona erdi",
+   "d": "Tilantongo'da Mixtek krallığı yönetimi sona erdi."
   },
   {
    "kimlik": "m-010735",
@@ -15910,11 +17145,12 @@
     "yer"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGU-ASYA-0101",
     "METIN-C-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen sarayın arkasındaki tepede canına kıydı. Güneyde Ming adına direniş 1662'ye dek sürdü. Pekin haziran başına dek Li'nin elinde kaldı. Yol üstündeki Xuanhua'nın komutanı Jiang Xiang Li'ye teslim olmuştu; Datong da Li'nin yandaşlarının elindeydi.",
+   "d": "Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen sarayın arkasındaki tepede canına kıydı. Pekin haziran başına dek Li'nin elinde kaldı. Yol üstündeki Xuanhua'nın komutanı Jiang Xiang Li'ye teslim olmuştu; Datong da Li'nin yandaşlarının elindeydi.",
    "yer": "Pekin (Hanbalık), Datong, Kalgan (Zhangjiakou)"
   },
   {
@@ -15922,12 +17158,16 @@
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1644-04-25",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
+    "EDITOR2-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Ming'in Pekin'deki sonundan sonra Leshou'nun kime bağlı olduğu bilinmiyor."
+   "eski_b": "Ming Hanedanı egemenliği sona erdi; yerin sahibi belirsiz — Leshou",
+   "b": "Leshou: Ming Hanedanı egemenliği sona erdi",
+   "d": "Pekin 25 Nisan 1644'te düştü ve son Ming imparatoru Chongzhen öldü; Leshou'daki Ming egemenliğinin sonu bu güne konur."
   },
   {
    "kimlik": "m-012453",
@@ -16923,6 +18163,21 @@
    "eski_b": "Haydarabad Nizamlığı Kalyani'yi Bâbürlü İmparatorluğu'dan devraldı — Kalyani",
    "b": "Kalyani, Bâbürlü İmparatorluğu'ndan Haydarâbâd Nizamlığı'na geçti",
    "d": "Nizâmülmülk'ün Dekken'de kurduğu Haydarâbâd Nizamlığı, Kalyani'yi de Bâbürlü İmparatorluğu'ndan devraldı."
+  },
+  {
+   "kimlik": "m-013391",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1727-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Phayao: Toungoo hâkimiyeti sona erdi — Phayao",
+   "b": "Phayao: Toungoo hâkimiyeti sona erdi",
+   "d": "Phayao'da Toungoo yönetimi sona erdi."
   },
   {
    "kimlik": "m-013431",
@@ -23543,6 +24798,21 @@
     "BIRLESIK16"
    ],
    "d": "Ingiliz Mandasi 14 Mayis 1948'de sona erdi ve Ben-Gurion Tel Aviv'de Israil'in kurulusunu ilan etti; mandanin bitisi 14/15 Mayis gece yarisiydi. Yafa 13 Mayis, Akka 17 Mayis 1948'de Yahudi guclerinin eline gecti; Kudus ise bolundu (Dogu Kudus Urdun'de). Bu olayla Tiberya İsrail Devleti'ne geçti."
+  },
+  {
+   "kimlik": "m-018562",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1948-05-14",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "eski_b": "Remle: ingiliz filistin mandası hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
+   "b": "Remle: İngiliz Filistin Mandası sona erdi",
+   "d": "Britanya'nın Filistin mandası 14 Mayıs 1948'de sona erdi. Remle'yi 11 Temmuz 1948'de İsrail ordusu işgal etti."
   },
   {
    "kimlik": "m-018564",
@@ -35898,6 +37168,18 @@
    "d": "7 Eylül 1940 Craiova Antlaşması’nın B eki, Güney Dobruca’nın boşaltılıp devredilmesini 20 Eylül–1 Ekim arasında dört bölgeye ayırdı. Romen birlikleri ilk bölgeyi 20 Eylül’de boşalttı, Bulgar ordusu 21 Eylül’de sınırı geçti; Balçık ve Tutrakan ilk girilen kasabalardı. Sonraki bölgelere giriş 25 ve 28 Eylül ile 1 Ekim olarak belirlenmişti."
   },
   {
+   "kimlik": "m-943252",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1093-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "d": "Melikşah'ın ölümünden sonra son Mervânî hükümdarı Nâsırüddevle Mansûr Bağdat'tan gelip Cizre'yi ele geçirdi."
+  },
+  {
    "kimlik": "m-943339",
    "dosya": "data/kronoloji_sinir_ortadogu.js",
    "t": "1881-01-01",
@@ -46661,6 +47943,44 @@
    "d": "Kong Youde ile Shang Kexi 1646'da güneybatıya gönderildi. 1647'de bir Ming ordusu Xiangtan yakınında yok edildi ve Hunan Ming birliklerinden temizlendi.",
    "gun": "1647",
    "yer": "Changsha, Yueyang (Yuezhou), Changde"
+  },
+  {
+   "kimlik": "m-994091",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1651-04-09",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Wuzhou'yu Güney Ming'den aldı",
+   "d": "Qing komutanı Kong Youde, Guangxi'de Wuzhou ile Liuzhou'yu aldı. Ertesi yıl Li Dingguo Wuzhou'yu Ming adına geri aldı, ama Qing ordusu şehre 4 Kasım 1652'de yeniden girdi. Hezhou için Wuzhou'nun tarihi esas alındı; bilgi yaklaşıktır.",
+   "gun": "9 Nisan 1651",
+   "yer": "Wuzhou, Hezhou (Babu)"
+  },
+  {
+   "kimlik": "m-994092",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1652-05-24",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "EDITOR2-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Nanning'i aldı, Xunzhou (Guiping) teslim oldu",
+   "d": "Kong Youde Guangxi'de Nanning, Qingyuan ve Si'en'i aldı. Eski Ming komutanı Chen Bangfu, Xunzhou'yu (bugünkü Guiping) Qing'e teslim etti.",
+   "gun": "24 Mayıs 1652",
+   "yer": "Guiping (Xunzhou), Nanning"
   },
   {
    "kimlik": "m-995200",
