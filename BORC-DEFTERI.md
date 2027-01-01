@@ -4476,3 +4476,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-277 (01.01.2027, HAVVA, harita gezisi): m-007650 (Guwahati, 1281): şehrin o yıl Ahom'a ait olması şüpheli; madde sonradan "geri alındı" diyor, veride 1281-1817 hep Ahom. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-278 (01.01.2027, HAVVA, harita gezisi): m-027047 (Ahom, 1817): Birman istilası 1826'ya dek kesintisiz hâkimiyet diye boyanıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-279 (01.01.2027, HAVVA, harita gezisi): Ahom kareleri (018-024): gövdenin içinde küçük bir halka biçiminde delik var, nedeni ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-280 (01.01.2027, HAVVA, harita gezisi): m-007880 (Nepal): TDV alıntılı Delhi himayesi veride ve haritada yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-281 (01.01.2027, HAVVA, harita gezisi): m-944106 (Ladakh): "Bhutan'dan Keşmir'e" sınır iddiası şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-282 (01.01.2027, HAVVA, harita gezisi): m-025883 ve m-012791 (Ladakh savaşı): başlangıç bir maddede 1681, ötekinde 1679 (Petech). Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-283 (01.01.2027, HAVVA, harita gezisi): m-015191 (Kabav, 1834): gün 1 Ocak, maddenin kendi kaynağı 9 Ocak diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-284 (01.01.2027, HAVVA, harita gezisi): m-015190 ve m-027314 (Ladakh): krallığın sonu 1834 değil 1842 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-285 (01.01.2027, HAVVA, harita gezisi): m-024886 (Kalikut): Zamorin suikastinin akademik kaynağı yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-286 (01.01.2027, HAVVA, harita gezisi): m-024926 (Kalikut/Koçin): Koçin veride 1503'ten beri doğrudan Portekiz, bağlı krallık olabilir. Dış kaynak denenmedi.
