@@ -363,7 +363,7 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Kahlenberg tepelerinden inen birleşik ordunun başında Sobieski, tarihin en büyük süvari hücumlarından birini yönetti ve iki aydır süren kuşatma bir günde dağıldı. Polonya ulusal anlatısında Viyana, \"Avrupa'nın kalkanı\" iddiasının doruğudur ve kralın imparatora yazdığı \"geldik, gördük, Tanrı fethetti\" sözü hafızaya kazınmıştır. Aynı gün Osmanlı tarihyazımında bir felaket olarak anılır — bu fark tesadüf değil, iki milletin kendi anlatısıdır.",
   kaynak:"el-kitabi" },
 
-{ "gun": "Mart 1684", kimlik:"m-012838","toprak":false,  t:"1684-01-01", b:"Kutsal İttifak'a katılım (Linz)", tur:"ittifak",
+{ "ic_not": "BORC-0101C BALKAN-0101-80: Mart 1684 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1684-03-01) · eski başlık «Kutsal İttifak'a katılım (Linz)»", "gun": "Mart 1684", kimlik:"m-012838","toprak":false,  t:"1684-01-01", b:"Polonya Kutsal İttifak'a katıldı", tur:"ittifak",
   onem:4, dunya:4, kapsam:"dis", etiket:["ittifak","diplomasi","konu-diplomasi"],
   yer_id:"",
   d:"Papalık öncülüğünde Avusturya, Venedik ve Polonya Osmanlı'ya karşı ittifak kurdu; Rusya 1686'da katıldı. Cumhuriyet on altı yıl sürecek bir savaşa girdi ve bu savaş onu Rusya ile aynı safta buluşturarak siyasî bağımlılığın kapısını araladı.",

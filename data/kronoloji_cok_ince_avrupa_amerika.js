@@ -309,7 +309,7 @@ window.KRONOLOJI_COK_INCE_AVRUPA_AMERIKA = [
     ic_not_t:"TDV yıl verir, gün yok.",
     yer_id:"Dubrovnik",
     taraflar:["dubrovnik"], etiket:["konu-siyasi"] },
-  { kimlik:"m-009588","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1442-01-01", k:"siyasi",tur:"siyasi", b:"II. Murad'ın fermanı Dubrovnik tüccarlarının Osmanlı ülkesindeki imtiyazlarını belirledi",
+  { "ic_not": "BORC-0101C BALKAN-0101-24: Şubat 1442 fermanı (kayıttaki TDV alıntısı). · eski gün 1442-01-01", kimlik:"m-009588","toprak":false,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"1442-02-01", k:"siyasi",tur:"siyasi", b:"II. Murad'ın fermanı Dubrovnik tüccarlarının Osmanlı ülkesindeki imtiyazlarını belirledi",
     gun:"Şubat 1442 (gün bilinmiyor)", yer:"Edirne", kisiler:"II. Murad",
     d:"10 Temmuz 1430 fermanındaki şikâyetler üzerine elçi gönderen Dubrovnik'e II. Murad vergilerini ödemek şartıyla serbest ticaret izni vermişti. Şubat 1442 tarihli ferman, tüccarların tâbi olacakları kuralları ve imtiyazları ayrıntılandırdı: mallarını ancak sattıklarında Edirne, Filibe ve Kratova'da %2 gümrük ödeyeceklerdi.",
     kaynak:"TDV: dubrovnik — gövdede: «Şubat 1442 tarihli fermanda daha ayrıntılı olarak belirtildi. Buna göre Dubrovnik tüccarları ancak mallarını sattıklarında Edirne, Filibe ve Kratovo'da % 2 gümrük vereceklerdi»",

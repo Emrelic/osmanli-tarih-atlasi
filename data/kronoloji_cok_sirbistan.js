@@ -91,12 +91,12 @@ window.KRONOLOJI_COK_SIRBISTAN = [
   d:"Belgrad paşalığına dönen dört yeniçeri ağası (dayılar), Sırp reayaya ılımlı davranan vali Hacı Mustafa Paşa'yı öldürerek bölgede fiilî bir terör idaresi kurdu. Dayıların ve yamakların baskısı, iki yıl sonra Sırp isyanını doğuracak olan gerginliğin doğrudan sebebi oldu.",
   kaynak:"TDV `sirbistan`: 'Dayılar ve yamaklar olarak adlandırılan yeniçerilerin gittikçe artan baskıları beraberinde Sırp isyanlarını getirdi.' Gün ve valinin katli: M. B. Petrovich, A History of Modern Serbia (1976)." },
 
-{ kimlik:"m-014459","toprak":false,  t:"1804-01-01", b:"Knezlerin katli (Seča knezova) — isyanın kıvılcımı", tur:"kriz",
+{ "ic_not": "BORC-0101C BALKAN-0101-42: Ocak 1804 doğrulandı.", kimlik:"m-014459","toprak":false,  t:"1804-01-01", b:"Knezlerin katli (Seča knezova) — isyanın kıvılcımı", tur:"kriz",
   onem:4, dunya:1, kapsam:"ic", etiket:["kriz","konu-siyasi"],
   yer_id:"Belgrad", devlet:"sirbistan-eyaleti",
   gun:"1804 Ocak sonu – Şubat başı (gün kaynakta takvime göre değişir; Petrovich)",
   d:"Bir Sırp ayaklanmasından çekinen dayılar, paşalıktaki önde gelen knezleri ve din adamlarını toplu hâlde öldürttü. Bu kıyım, liderlerini kaybetmemek için harekete geçen Sırpları birkaç hafta içinde Kara Yorgi önderliğinde silaha sarılmaya itti.",
-  kaynak:"M. B. Petrovich, A History of Modern Serbia (1976). TDV `sirbistan` olayı ayrıca anmıyor, yalnız dayı baskısını sebep olarak veriyor." },
+  kaynak:"Hrvatska enciklopedija, «Srbija», https://enciklopedija.hr/clanak/srbija — «dahije su u siječnju 1804. na prijevaru pobili dio srpskih prvaka (»sječa knezova«)» · M. B. Petrovich, A History of Modern Serbia (1976). TDV `sirbistan` olayı ayrıca anmıyor, yalnız dayı baskısını sebep olarak veriyor." },
 
 // ───────────────────────── SIRBİSTAN PRENSLİĞİ (isyanlar ve özerklik)
 
@@ -155,11 +155,11 @@ window.KRONOLOJI_COK_SIRBISTAN = [
   d:"Miloş'un mutlak idaresine karşı çıkan önde gelenlerin baskısıyla Kragujevac'ta liberal bir anayasa ilan edildi. Metin, Osmanlı, Rusya ve Avusturya'nın itirazıyla kısa sürede askıya alındı; ama prensin yetkilerini sınırlama tartışmasını Sırp siyasetinin merkezine taşıdı.",
   kaynak:"M. B. Petrovich, A History of Modern Serbia (1976) (Sretenje, 15 Şubat / eski takvimle 2 Şubat 1835)." },
 
-{ kimlik:"m-015249","toprak":false,  t:"1838-01-01", b:"'Türk Anayasası' (Ustav) — Babıâli fermanıyla meclis ve danışma kurulu", tur:"anayasa",
+{ "ic_not": "BORC-0101C BALKAN-0101-46: Aralık 1838 (Aslantaş 2013). (gün kırılmaya bağlı, taşınmadı: 1838-12-01)", kimlik:"m-015249","toprak":false,  t:"1838-01-01", b:"'Türk Anayasası' (Ustav) — Babıâli fermanıyla meclis ve danışma kurulu", tur:"anayasa",
   onem:3, dunya:1, kapsam:"dis", etiket:["anayasa","ozerklik","konu-hukuk","konu-diplomasi"],
   yer_id:"Belgrad", devlet:"sirbistan-prensligi", ic_not_ham_gun:"Aralık 1838 (gün doğrulanmadı)", gun:"Aralık 1838 (günü bilinmiyor)",
   d:"Rusya ve Babıâli'nin anlaşmasıyla çıkarılan fermanla Sırbistan'a yeni bir teşkilât esası verildi; prensin yetkileri ömür boyu atanan bir danışma kuruluyla (Sovjet) sınırlandı. Belge Sırplar arasında 'Türk Anayasası' diye anıldı ve Miloş'un ertesi yıl tahttan çekilmesini hazırladı.",
-  kaynak:"M. B. Petrovich, A History of Modern Serbia (1976)." },
+  kaynak:"Selim Aslantaş, Cumhuriyet Tarihi Araştırmaları Dergisi 9/17, 2013, s.3, https://ctad.hacettepe.edu.tr/9_17/1.pdf — «Nihayetinde Aralık 1838’de Rusya ve Osmanlı Devleti’nin talebiyle uyumlu bir şekilde Sırplarca “Turski Ustav (Türk Anayasası)” olarak adlandırılan kanunname II. Mahmud tarafından ilan edilmiştir.» · M. B. Petrovich, A History of Modern Serbia (1976)." },
 
 { kimlik:"m-015283","toprak":false,  t:"1839-06-13", b:"Miloş tahttan çekildi; Belgrad prensliğin idarî merkezi oldu", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","idari","konu-hanedan","konu-idari"],
