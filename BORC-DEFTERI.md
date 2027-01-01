@@ -6317,9 +6317,23 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-AFRIKA1912-0101-9 (denenmedi): GUNT'un (1979-1982) Çad'da ayrı sahip olarak gösterilip gösterilmeyeceği; boya yok.
 - [ ] B-AFRIKA1912-0101-10 (denenmedi): São João Baptista de Ajudá kalesinin 1961'de Dahomey'e geçişi; kale nokta ölçeğinde.
 - [ ] B-AFRIKA1912-0101-11 (denenmedi): Abidjan, Port Harcourt ve Gaborone'nin akademik kuruluş kaynağı; Yamoussoukro noktası.
-- [ ] B-AFRIKA1912-0101-12 (bulunamadı): Ogaden Savaşı'nda Gode, Kebrî Dehar ve Dagahbûr'un alınış ve geri alınış günleri; okunan kaynak yalnız Cîcîga'yı adlandırıyor.
+- [ ] B-AFRIKA1912-0101-12 (Gode kapandı, AFRIKA1912B-0101; kalanı bulunamadı): Ogaden Savaşı'nda Kebrî Dehar ve Dagahbûr'un alınış ve geri alınış günleri; okunan kaynak yalnız Cîcîga'yı adlandırıyor.
 - [ ] B-AFRIKA1912-0101-13 (okunmadı): Huambo'nun 8 ya da 11 Şubat 1976 düşüş günü ve Bailundo ile Kuito'nun bağlılığı; ay düzeyi ve yaklaşıklık yazıldı. Fada'nın (Ennedi) 1913'teki alınış günü de yaklaşık.
 - [ ] B-AFRIKA1912-0101-14 (okunmadı): Cibuti ve Çad künye maddelerinin çoğu yalnız Britannica'ya dayanıyor; `denetim/KAYNAK-ZAYIF-0101.tsv` ile birlikte ele alınmalı.
 
 ### GDASYA-UMIT2-0101 (1 Ocak 2027)
 - [ ] B-GDASYA-UMIT2-0101-1 (okundu, cevap yok): Cirebon ve Bogor'un 1948-1950 Pasundan Devleti'ne bağlılığı; JKS (UIN Bandung) makalesi sınırları saymıyor, tez denenmedi. Harita değişmedi.
+
+### AFRIKA1912B-0101 (1 Ocak 2027)
+- [ ] B-AFRIKA1912B-0101-1 (bulunamadı): m-030424 Mahmud Harbi'nin ölüm günü; yalnız Vikipedi (Ekim ya da 29 Eylül 1960). Yıl düzeyinde, kaynağı zayıf.
+- [ ] B-AFRIKA1912B-0101-2 (yapılmadı): Pretoria ve Bloemfontein noktalarının adı hâlâ «Transvaal / Oranj (Bur cumhuriyeti)». Ad on bir dosyada ve üretilmiş dosyalarda geçer; koşu sonrası tek elden değiştirilmeli.
+- [ ] B-AFRIKA1912B-0101-3 (açılmadı): Mali Federasyonu'nun 4 Nisan 1959 başlangıcı ve 1959-1960 toprağı; Cambridge kapalı.
+- [ ] B-AFRIKA1912B-0101-4 (açılamadı): Dahla, La Güera ve Aousserd'in 10-14 Ağustos 1979 arası günleri; UN belgeleri kapalı. Harita 10 Ağustos'ta Fas'a geçer.
+- [ ] B-AFRIKA1912B-0101-5 (bulunamadı): III. Letsie'nin 1996'da yeniden tahta çıkış günü; SAHO «a month later» der.
+- [ ] B-AFRIKA1912B-0101-6 (denenmedi): Agalega ve Nampula noktaları. Niamey ve Lilongwe'nin kuruluş yılı bulunamadı; Nuakşot'un 1903-1909 sahibi okunmadı. Dördünün de kur günü atlasta görünme alt sınırıdır.
+- [ ] B-AFRIKA1912B-0101-7 (denenmedi): Ogaden noktası beyanlı boşluk; 1936-1941 İtalyan işgali orada görünmez.
+- [ ] B-AFRIKA1912B-0101-8 (bulunamadı): m-028861 (Borku-Ennedi-Tibesti idaresi, 1914) kaynaksız; Tilho'da gün yok.
+- [ ] B-AFRIKA1912B-0101-9 (denenmedi): Habeş şehirlerinin 1941'de kurtuluş günleri; 51 noktanın işgali Gondar'ın teslimine (27 Kasım 1941) bağlı.
+- [ ] B-AFRIKA1912B-0101-10 (açılamadı): m-030943, 21 Ekim 1974 Lourenço Marques olayları ve ölü sayısı; Cahen makalesi (impactum-journals.uc.pt) bağlantı vermedi.
+- [ ] B-AFRIKA1912B-0101-11 (bulunamadı): Fulbert Youlou'nun ilk devlet başkanlığı bilgisi silinen m-030460'taydı; kaynağı zayıf olduğundan m-018658'e taşınmadı.
+- [ ] B-AFRIKA1912B-0101-12 (gelmedi): EMRELIC 341-425 ve UMIT 271-340; bu pakette yok.

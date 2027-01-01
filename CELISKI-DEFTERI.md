@@ -3669,3 +3669,9 @@ Fransız idaresine geçiş: 1916 sonu (Orosz 2015, par. 12) · aynı makalenin 1
 
 ## Ç-AFRIKA1912B-0101-2 (Bucumbura, 1 Ocak 2027)
 Belçika birliklerinin girişi: 6 Haziran 1916, saat 18 (Lederer, arşiv dipnotlu) · 2 Haziran (VRT, 19.9.2016; hakemli değil). KARAR: 6 Haziran. KAPALI.
+
+## Ç-AFRIKA1912B-0101-3 (Beira, 1 Ocak 2027)
+Kuruluş: 19 Ağustos 1887 (Gonçalves Fernandes vd., urbe 8/1, 2016) · 1891 (Universalis, Companhia de Moçambique merkezi); ikisi okundu. KARAR: 19 Ağustos 1887.
+
+## Ç-AFRIKA1912B-0101-4 (m-032003 Tandja, 1 Ocak 2027)
+22 Aralık 1999 seçilme günü (ABD Dışişleri metni, okundu) · 24 Kasım 1999 ikinci tur (eski kayıt, Britannica). KARAR: 22 Aralık; metin «devlet başkanı oldu». AÇIK.
