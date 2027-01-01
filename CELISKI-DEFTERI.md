@@ -3633,3 +3633,18 @@ Canon van Nederland ve Parlement.com 18 Aralık 1948 (harekâtın başı) · LoC
 
 ## Ç-GDASYA-0101-7 (Yogyakarta'nın boşaltılması, m-995320, 1 Ocak 2027)
 Lessmeister 2012 s. 433 Hollanda Haziran 1949 sonunda çekildi, hükûmet Temmuz başında döndü · Hall 1981 s. 895 Temmuz 1949'da teslim edildi. KARAR: 1949-07-01, ay hassasiyetiyle.
+
+## Ç-OKYANUSYA-0101-1 (m-995335 Rotuma, 1 Ocak 2027)
+Koloniye katılış: Vali Gordon'un 5 Kasım 1880 bildirisi (Fiji Royal Gazette, NZ Gazette 1881'de yeniden basım; okundu) · 17 Aralık 1880 kraliyet beratı ve 13 Mayıs 1881 bayrak töreni (sayfalar açılamadı). KARAR: okunan birincil belgenin günü, 1880-11-05. AÇIK.
+
+## Ç-OKYANUSYA-0101-2 (m-995337 Chatham, 1 Ocak 2027)
+Yeni Zelanda'ya katılış: Nisan 1842 fermanı (Waitangi Tribunal Wai 64 F005, s. 38; okundu) · 1 Kasım 1842 (2020 Moriori uzlaşma tasarısı; arama özeti, yasa sayfası boş döndü). KARAR: Nisan 1842, ay düzeyi. AÇIK.
+
+## Ç-OKYANUSYA-0101-3 (m-031299 Tarawa Antlaşması, 1 Ocak 2027)
+Yürürlük: 20 Eylül 1983 · 23 Eylül 1983 (eski madde metni ikisini de verir; antlaşma metni açılamadı). KARAR: Eylül 1983, ay düzeyi. AÇIK.
+
+## Ç-OKYANUSYA-0101-4 (tonga-kralligi himayesi, 1 Ocak 2027)
+Başlangıç: 14 Kasım 1899 (The Statesman's Year-Book özeti; Alman-İngiliz anlaşması; okundu) · 18 Mayıs 1900 (Tonga ile antlaşma, m-028622; kaynağı açılamadı). KARAR: himaye etiketi Tonga'nın imzasıyla, 1900-05-18. AÇIK.
+
+## Ç-OKYANUSYA-0101-5 (m-995343 Finschhafen, 1 Ocak 2027)
+Geri alınış: 2 Ekim 1943 (Miller, Cartwheel) · 3 Ekim 1943 (USMC tarihi); ikisi okundu. KARAR: 2 Ekim; kasabayı alan kara harekâtının kendi tarihi.

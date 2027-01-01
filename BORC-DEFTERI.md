@@ -6289,3 +6289,17 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-KURBIT-0101-2 (bulunamadı): Gordion'un MÖ 329 sonrası kent sürekliliği; bit Pers döneminin sonunda kaldı, Roma ve Bizans dilimleri yalnız petek devri içindir.
 - [ ] B-KURBIT-0101-3 (denenmedi): Surgut'un kuruluş yılı (TDV 1592, Forsyth 1594; noktada 1592); La Centinela'nın İspanyol fethinden sonraki yerleşimi (okunan makale 1532'de durur).
 - [ ] B-KURBIT-0101-4 (denenmedi): Tûs 1389, Karakurum 1380, Gaur 1575, Köhne Ürgenç 1646 bit günlerinin kaynak metni bu turda açılmadı; günler değişmedi, bilinçli ölü nokta diye işaretlendi.
+
+### OKYANUSYA-0101 (1 Ocak 2027)
+- [ ] B-OKYANUSYA-0101-1 (araç): Samoa ve Mikronezya maddelerinde odak kamerası kurulamıyor; yerler boyalı (MOTOR-LISTE-OKYANUSYA-0101).
+- [ ] B-OKYANUSYA-0101-2 (denenmedi): Mikronezya ve Papua Yeni Gine'nin 1987 sonrası başkan ve başbakan maddeleri yalnız rulers.org'a dayanıyor, sitede gizli; akademik kaynak aranmadı.
+- [ ] B-OKYANUSYA-0101-3 (motor): vesayet toprağının ABD'den ayrı gösterimi; chamorro ile ispanya renklerinin yakınlığı.
+- [ ] B-OKYANUSYA-0101-4 (motor): 1778-1795 Hawaii ada krallıkları (Maui, Oahu, Kauai, Hawaii) için ayrı künye ve boya.
+- [ ] B-OKYANUSYA-0101-5 (açılamadı): Samoa'nın 1962-1997 adı «Batı Samoa» (ad_donem): PacLII kapalı, refworld 403; FAOLEX metni denenmedi.
+- [ ] B-OKYANUSYA-0101-6 (denenmedi): Samoa, Mikronezya, vesayet toprağı, Hawaii şeflikleri ve UNTEA künye maddelerinin çoğunda ayrıntı metni yok; yalnız yılı bilinen maddelerde kesinlik alanı taranmadı.
+- [ ] B-OKYANUSYA-0101-7 (açılamadı ya da okunmadı): Madang'ın 1914 işgal günü (17 ya da 24 Eylül; Mackenzie cildi denenmedi) · Madang'ın 1942 çıkış günü (yalnız ay) · Buka 1942 (1 Nisan okundu, adada nokta yok) · Kosrae'nin 1914 işgal günü · Banaba'nın 1942-1945 Japon işgali (denenmedi) · Yeni Zelanda'nın 21 Mayıs 1840 ilanı (NZETC ve NZHistory kapalı) · Güney Avustralya'nın 1861 batı genişlemesi · Tuʻi Tonga unvanının sonu (1865 olabilir).
+- [ ] B-OKYANUSYA-0101-8 (açılamadı): Papua Yeni Gine'nin 1 Aralık 1973 özyönetimi (m-030921): naa.gov.au bağlantı vermedi, ANU Press adresi 404; kaynak alanı «bulunamadı».
+- [ ] B-OKYANUSYA-0101-9 (denenmedi): zayıf ya da okunmamış kaynak: Gilbert-Ellice'nin 1 Ocak 1976 kapanışı (globalsecurity), Saudeleur'un 1628 sonu (NPS, sözlü gelenek), Tonga'nın 1999 BM üyeliği (mofa.go.jp 403), Tonga'nın 4 Aralık 1845 günü (yalnız yıl teyitli), Chatham'a çıkışın ayı (Te Ara kapalı).
+- [ ] B-OKYANUSYA-0101-10 (denenmedi): m-031347 (Haruo Remeliik, kaynağı «Web araması» idi) ve rarotonga künyesinin yaklaşık 1250 yerleşimi ile beş ariki yapısı (kaynağı Vikipedi ve CIA Factbook idi) için akademik kaynak.
+- [ ] B-OKYANUSYA-0101-11 (denenmedi): Aotea'yı (Great Barrier) Kuzey Adası zincirine bağlayan kaynak ve merkez iwi · 27 Ocak 1916 kararnamesinin Western Pacific High Commission Gazette'te ilan edildiği, yani yürürlüğe girdiği gün (m-995332) · Hagåtña'nın 16 Haziran 1668 günü (Journal of Pacific Archaeology 2020) · Waitangi için OUP sözlük maddesi (m-015309).
+- [ ] B-OKYANUSYA-0101-12 (denenmedi): dünya çapında kaynağı atlas kaydı, «Web araması» ya da yalnız Britannica olan kayıtlar: `denetim/KAYNAK-ZAYIF-0101.tsv` (betik taraması, elle doğrulanmadı; düzeltme yapılmadı).

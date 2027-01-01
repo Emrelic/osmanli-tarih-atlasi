@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3376,
-  "silinen": 896,
-  "kunye": 99
+  "madde": 3441,
+  "silinen": 909,
+  "kunye": 102
  },
  "maddeler": [
   {
@@ -17486,6 +17486,23 @@
    "yer": "Tournai, Lille, Douai, Charleroi"
   },
   {
+   "kimlik": "m-012709",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1668-06-16",
+   "alanlar": [
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cok_derin_asya_afrika_1024.js",
+   "d": "Cizvit rahibi Diego Luis de San Vitores, 1668 Haziranında San Diego gemisiyle Guam'ın başlıca köyü Hagåtña'ya geldi. Köyün şefi Kepuha vaftiz edildi ve ilk Katolik kilisesi için toprak verdi.",
+   "gun": "Haziran 1668",
+   "yer": "Hagåtña (Agaña)"
+  },
+  {
    "kimlik": "m-012719",
    "dosya": "data/olaylar.js",
    "t": "1669-09-06",
@@ -17818,6 +17835,18 @@
    "b": "Dolon Nor toplantısı: Halha hanları Qing'e bağlandı",
    "d": "Galdan'ın 1688'deki işgalinden sonra Halha beyleri Qing sınırına çekilmişti. Kangxi, Mayıs 1691 sonunda Dolon Nor'da Tüşetü Han'ı ve Jebtsundamba Hutuktu'yu kabul etti; 30 Mayıs'ta Halha'yı 49 Moğol bayrağıyla aynı düzene aldı. Eski unvanların yerine vang, beyle ve taiji rütbeleri verildi, Tüşetü Han ile Çeçen Han unvanlarını korudu. Halha toprakları böylece Qing'e bağlandı.",
    "yer": "Dolon Nor; Halha aymakları (Dış Moğolistan), Karakurum, Urga"
+  },
+  {
+   "kimlik": "m-013003",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1695-01-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "House of Taga (Tinian, Marianalar), Garapan (Saipan)"
   },
   {
    "kimlik": "m-013045",
@@ -19459,18 +19488,21 @@
   },
   {
    "kimlik": "m-014610",
-   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
    "t": "1810-01-01",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "DOGU-ASYA5-0101"
    ],
    "eski_b": "Kauai ve Niihau Kamehameha'nın egemenliğini kabul etti — adalar birleşti",
+   "eski_dosya": "data/kronoloji_cok_ince_gd_asya.js",
    "b": "Kauai Kamehameha'nın üstünlüğünü tanıdı, adalar tek krallıkta birleşti",
-   "d": "Kauai'nin baş şefi 1810'da Kamehameha'nın üstünlüğünü tanıdı. Böylece Hawaii adalarının tek krallıkta birleşmesi tamamlandı."
+   "d": "Kauai'nin baş şefi 1810'da Kamehameha'nın üstünlüğünü tanıdı. Böylece Hawaii adalarının tek krallıkta birleşmesi tamamlandı.",
+   "yer": "Waimea (Kauai), Niʻihau, Honolulu"
   },
   {
    "kimlik": "m-014622",
@@ -20107,15 +20139,20 @@
   },
   {
    "kimlik": "m-014968",
-   "dosya": "data/kronoloji_cok_okyanusya.js",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
    "t": "1825-12-03",
    "alanlar": [
-    "d"
+    "d",
+    "gun",
+    "yer"
    ],
    "dal": [
     "DOGU-ASYA5-0101"
    ],
-   "d": "Van Diemen's Land, Hobart'ta kurulan mahkûm yerleşmesinden beri Yeni Güney Galler'e bağlıydı. Kolonicilerin dilekçeleri üzerine çıkarılan kraliyet kararıyla 3 Aralık 1825'te ayrıldı, kendi yasama ve yürütme kurullarını aldı. Koloni 1 Ocak 1856'da Tasmania adını aldı."
+   "eski_dosya": "data/kronoloji_cok_okyanusya.js",
+   "d": "Van Diemen's Land, Hobart'ta kurulan mahkûm yerleşmesinden beri Yeni Güney Galler'e bağlıydı. Kolonicilerin dilekçeleri üzerine çıkarılan kraliyet kararıyla 3 Aralık 1825'te ayrıldı, kendi yasama ve yürütme kurullarını aldı. Koloni 1 Ocak 1856'da Tasmania adını aldı.",
+   "gun": "3 Aralık 1825",
+   "yer": "Hobart, Launceston, King Adası, Flinders Adası"
   },
   {
    "kimlik": "m-014978",
@@ -20472,6 +20509,19 @@
     "DOGUASYA4-0101"
    ],
    "d": "Zulu baskısından kaçan Mzilikazi'nin Ndebele kuvvetleri 1830'lardan itibaren güneyden gelip Zimbabve platosunu istila etti, Şona halkını egemenliği altına aldı ve Ndebele (Matabele) Devleti'ni kurdu. Kaynaklarda kesin yıl ve gün yoktur."
+  },
+  {
+   "kimlik": "m-015309",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1840-02-06",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_dosya": "data/kronoloji_cok_okyanusya.js",
+   "yer": "Waitangi (Bay of Islands), Aotearoa Māori Yerleşimi (Kuzey Adası içi), Te Waipounamu Māori Yerleşimi (Güney Ada içi), Aotea (Great Barrier)"
   },
   {
    "kimlik": "m-015322",
@@ -21431,6 +21481,18 @@
    "d": "Güzergâh: Mombasa → Rabai → Taveta → Ngongo (Kikuyu sınırı) → Naivasha gölü → Baringo gölü → Kavirondo (Viktorya gölü kıyısı)."
   },
   {
+   "kimlik": "m-016282",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1884-11-04",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Lae, Finschhafen, Madang, Herbertshöhe (Kokopo) — Rabaul"
+  },
+  {
    "kimlik": "m-016283",
    "dosya": "data/kronoloji_sinir_okyanusya.js",
    "t": "1884-11-06",
@@ -21752,6 +21814,33 @@
    "eski_b": "Buganda Antlaşması — toprakların resmen sömürgeleştirilmesi",
    "b": "Buganda Antlaşması: krallığın toprak, vergi ve meclis düzeni İngiliz himayesi altında yeniden kuruldu",
    "d": "Harry Johnston’ın yürüttüğü görüşmelerle imzalandı; Kabaka sadakat şartıyla tanındı, Lukiiko’ya yasal statü verildi. Toprak şeflere özel mülk olarak dağıtıldı (mailo) ve geleneksel toprak düzeni kalıcı olarak değişti. TDV bu antlaşmayı Buganda’nın resmen sömürgeleştirilmesi sayar. Krallık kurumları 1966’ya kadar sürdü, 1993’te yeniden kuruldu."
+  },
+  {
+   "kimlik": "m-016611",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1901-01-01",
+   "alanlar": [
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_dosya": "data/kronoloji_cok_okyanusya.js",
+   "gun": "1 Ocak 1901",
+   "yer": "Sydney, Tazmanya (Aborijin Tazmanyalılar), Hobart, King Adası, Flinders Adası"
+  },
+  {
+   "kimlik": "m-016618",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1901-06-11",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Rarotonga / Cook Adaları, Niue, Avarua (Rarotonga), Aitutaki"
   },
   {
    "kimlik": "m-016673",
@@ -22153,6 +22242,18 @@
    "d": "Doğu Prusya'da, Almanların zaferiyle biten Tannenberg Meydan Muharebesi'nin (26-30 Ağustos 1914) hemen ardından Alman ve Rus orduları Mazurya Gölleri'nde karşılaştı."
   },
   {
+   "kimlik": "m-016995",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1914-09-17",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Lae, Finschhafen, Madang, Herbertshöhe (Kokopo) — Rabaul"
+  },
+  {
    "kimlik": "m-017000",
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1914-10-10",
@@ -22163,6 +22264,23 @@
     "DOGUASYA4-0101"
    ],
    "d": "Anvers'in sivil temsilcileri 9 Ekim 1914 öğleden sonra teslimi imzaladı, askerî vali heyeti 10 Ekim sabahı şartları kabul etti."
+  },
+  {
+   "kimlik": "m-017003",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1914-10-14",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Japonya, Alman Mikronezyası'nın işgalini Saipan ve Tinian'la tamamladı",
+   "b": "Japonya Saipan ve Tinian'ı işgal etti",
+   "d": "Birinci Dünya Savaşı'nda Japon donanması Jaluit'i 3, Yap ve Ponape'yi 7, Truk'u 12, Saipan'ı 14 Ekim 1914'te işgal etti; Tinian aynı harekâtta alındı. Tinian'ın alındığı kesin gün bilinmiyor. Angaur 31 Ekim'de alındı.",
+   "yer": "Garapan (Saipan), Jaluit (Jabor), Kolonia (Pohnpei), Koror, Kosrae, Weno (Chuuk), Yap, Majuro, Kwajalein"
   },
   {
    "kimlik": "m-017009",
@@ -23991,6 +24109,24 @@
    "d": "Reichskommissariat Ukraine 1 Eylül 1941'de resmen kuruldu (başkent Rivne; Volhynia, Polisia, Sağ Yaka Ukrayna ve Poltava bölgesinin bir kısmı; Reichskommissar Erich Koch). Kiev (19 Eylül 1941'de alındı), Bila Tserkva (Belaya Tserkov), Berdiçev (Berdychiv) ve Vinnitsa (Vinnytsia) bu idarede yer alır; sivil idare kurulmadan önce, Temmuz-Ağustos 1941'de bölge askerî idare altındaydı."
   },
   {
+   "kimlik": "m-018234",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1942-01-23",
+   "alanlar": [
+    "b",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Japonya, Avustralya mandası Yeni Gine'nin başkenti Rabaul'u işgal etti",
+   "eski_dosya": "data/kronoloji_cok_1923_1945.js",
+   "b": "Japonya, Avustralya mandası Yeni Gine'nin başkenti Rabaul'u işgal etti; Kieta'ya da çıktı",
+   "gun": "23 Ocak 1942",
+   "yer": "Herbertshöhe (Kokopo) — Rabaul, Kieta"
+  },
+  {
    "kimlik": "m-018244",
    "dosya": "data/kronoloji_cok_ince_gd_asya.js",
    "t": "1942-03-09",
@@ -24662,6 +24798,18 @@
    "yer": "Tokyo, Kyoto, Osaka, Nagoya, Hiroşima, Nagazaki, Sendai, Sapporo, Naze, Isen, Wadomari, Chabana, Matsumoto, Yoshino"
   },
   {
+   "kimlik": "m-018530",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-07-18",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Kolonia (Pohnpei), Koror, Jaluit (Jabor), House of Taga (Tinian, Marianalar), Kosrae, Weno (Chuuk), Yap, Majuro, Kwajalein"
+  },
+  {
    "kimlik": "m-018536",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1947-08-15",
@@ -24972,6 +25120,18 @@
    "b": "Federal Almanya Cumhuriyeti kuruldu: Temel Yasa ilan edildi",
    "d": "Parlamenter Konsey, Temel Yasa'yı (Grundgesetz) 23 Mayıs 1949'da Bonn'daki oturumunda ilan etti. ABD, Britanya ve Fransa işgal bölgelerinin yerini Federal Almanya Cumhuriyeti aldı. Sovyet işgal bölgesi bu devletin dışında kaldı.",
    "yer": "Bonn, Hamburg, Münih, Frankfurt, Köln, Stuttgart, Bremen, Kiel, Hannover, Düsseldorf, Mainz, Nürnberg, Kaiserslautern, Speyer, Bielefeld, Braunschweig, Darmstadt, Hamm, Ingolstadt, Landshut, Marburg, Minden, Straubing, Wiesbaden, Xanten, Oldenburg, Delmenhorst, Lauenburg, Ratzeburg"
+  },
+  {
+   "kimlik": "m-018578",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-07-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Lae, Finschhafen, Madang, Kieta, Herbertshöhe (Kokopo) — Rabaul"
   },
   {
    "kimlik": "m-018581",
@@ -25463,6 +25623,18 @@
    "yer": "Sokotra, Kışn, Kapsama 303 · Yemen Mehre içi"
   },
   {
+   "kimlik": "m-018729",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1970-10-10",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Suva, Levuka, Rotuma"
+  },
+  {
    "kimlik": "m-018733",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1971-12-02",
@@ -25565,6 +25737,42 @@
     "ASYA-METIN-0101"
    ],
    "d": "14 Nisan 1975 referandumunda oyların yaklaşık %97,5'i Hindistan'la birleşmeyi destekledi; Lok Sabha 23 Nisan, Rajya Sabha 15 Mayıs'ta 36. Anayasa Değişikliği'ni kabul etti, başkanlık onayı 16 Mayıs 1975'te verildi. Sikkim, 371F maddesiyle Hindistan'ın 22. eyaleti oldu, Chogyal monarşisi kaldırıldı."
+  },
+  {
+   "kimlik": "m-018752",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1975-09-16",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Lae, Finschhafen, Madang, Kieta, Herbertshöhe (Kokopo) — Rabaul"
+  },
+  {
+   "kimlik": "m-018771",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-07-12",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Tarawa (Bairiki), Banaba (Ocean Island), Kiritimati, Kanton"
+  },
+  {
+   "kimlik": "m-018797",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1986-10-21",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Jaluit (Jabor), Majuro, Kwajalein"
   },
   {
    "kimlik": "m-018798",
@@ -28580,6 +28788,26 @@
    "b": "Mantova Veraset Savaşı (1628-1631) sonunda Monferrato'nun bir kısmı Savoya'ya geçti."
   },
   {
+   "kimlik": "m-025582",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1628-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Isokelekel istilasıyla Saudeleur hanedanı sona erer (sözlü gelenek, yaklaşık).",
+   "eski_dosya": "data/devletler.js",
+   "b": "Isokelekel istilasıyla Saudeleur hanedanı sona erdi (sözlü gelenek, yaklaşık)",
+   "d": "Sözlü geleneğe göre Isokelekel adaya çıkıp Nan Madol'daki Saudeleur hanedanını devirdi. 1628 yaklaşık bir tarihtir.",
+   "gun": "1628 (yıl)",
+   "yer": "Nan Madol"
+  },
+  {
    "kimlik": "m-025592",
    "dosya": "data/devletler.js",
    "t": "1630-01-01",
@@ -30450,6 +30678,26 @@
    "gun": "20 Kasım 1835"
   },
   {
+   "kimlik": "m-027339",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1835-11-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Taranaki kökenli Ngāti Mutunga ve Ngāti Tama, Rēkohu'ya (Chatham Adaları) çıktı.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Ngāti Mutunga ve Ngāti Tama Chatham Adaları'nı ele geçirdi",
+   "d": "Lord Rodney gemisi Ekim 1835'te Wellington'a geldi. Ngāti Mutunga ile Ngāti Tama bu gemiyle Moriori yurdu Chatham Adaları'na geçti ve adaları işgal etti.",
+   "gun": "Kasım 1835",
+   "yer": "Chatham Adaları (Rēkohu)"
+  },
+  {
    "kimlik": "m-027340",
    "dosya": "data/devletler.js",
    "t": "1836-11-01",
@@ -30610,6 +30858,26 @@
    "d": "Kap valisi Napier bir bildiriyle Natal bölgesinin İngiliz sömürgesi olarak tanınacağını duyurdu ve Henry Cloete’yi komiser atadı. Volksraad koşulları 8 Ağustos 1843’te kabul etti.",
    "gun": "12 Mayıs 1843",
    "yer": "Pietermaritzburg"
+  },
+  {
+   "kimlik": "m-027478",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1845-12-04",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "I. George Tupou adaları birleştirip modern krallığı kurdu, Tuʻi Tonga düzeni sona erdi",
+   "eski_dosya": "data/devletler.js",
+   "b": "Tāufaʻāhau (I. George Tupou) Tonga adalarını tek yönetimde birleştirdi",
+   "d": "Tāufaʻāhau 1820'de Haʻapai'nin, 1833'te Vavaʻu'nun, 1845'te Tongatapu'nun hükümdarı oldu; böylece Tonga tek krallıkta birleşti.",
+   "gun": "4 Aralık 1845",
+   "yer": "Lapaha (Muʻa), Nukuʻalofa, Neiafu (Vavaʻu), Pangai (Haʻapai), Niuatoputapu"
   },
   {
    "kimlik": "m-027482",
@@ -30944,6 +31212,19 @@
    "b": "El-Hâc Ömer Tal'in kuvvetleri başşehir Hamdullahi'yi ele geçirdi; Emîr Ahmed Tyayawal muharebesinde aldığı yaralardan öldü, Masina Halifeliği sona erdi ve toprakları Umarî devletine katıldı"
   },
   {
+   "kimlik": "m-027806",
+   "dosya": "data/devletler.js",
+   "t": "1864-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "New Zealand Settlements Act 1863 uyarınca yaklaşık 1,2 milyon akre Maori toprağı müsadere edildi (1864 sonları); Tāwhiao halkı King Country'ye çekildi.",
+   "b": "New Zealand Settlements Act 1863 uyarınca yaklaşık 1,2 milyon akre Maori toprağı müsadere edildi (1864 sonları)."
+  },
+  {
    "kimlik": "m-027811",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1864-04-10",
@@ -31219,6 +31500,20 @@
    "d": "Mayıs 1875'te Ryukyu işiyle görevlendirilen Matsuda Michiyuki temmuzda adaya geldi. Çin'e haraç gönderilmesinin ve Çin'den tanınma alınmasının yasaklanmasını, Meiji takviminin kullanılmasını ve Şo Tay'ın Tokyo'ya gelmesini istedi."
   },
   {
+   "kimlik": "m-028061",
+   "dosya": "data/devletler.js",
+   "t": "1875-02-04",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "1875-08-19",
+   "eski_b": "Sir Arthur Gordon vali oldu (ilk vali Hercules Robinson 1874-75).",
+   "b": "Sir Arthur Hamilton Gordon, yeni kurulan Fiji Kolonisi'nin valiliğine atandı."
+  },
+  {
    "kimlik": "m-028065",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1876-01-01",
@@ -31328,6 +31623,19 @@
    "d": "Samori Ture Aralık 1879’dan Nisan 1881’e süren iki seferde komşularını yendi; Kankan da bu dönemde onun yönetimini kabul etti.",
    "gun": "1881",
    "yer": "Kankan"
+  },
+  {
+   "kimlik": "m-028129",
+   "dosya": "data/devletler.js",
+   "t": "1879-05-14",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Hindistan'dan ilk sözleşmeli işçiler (girmit) Fiji'ye geldi.",
+   "b": "Hindistan'dan ilk sözleşmeli işçileri (girmit) getiren Leonidas gemisi Levuka açıklarına ulaştı."
   },
   {
    "kimlik": "m-028138",
@@ -31500,6 +31808,26 @@
    ],
    "eski_b": "Batoche düştü; Kuzeybatı Ayaklanması sona erdi",
    "b": "Batoche düştü; Métis direnişi kırıldı"
+  },
+  {
+   "kimlik": "m-028251",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1885-10-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Almanya Marshall Adaları'nı ilhak etti",
+   "eski_dosya": "data/devletler.js",
+   "b": "Marshall Adaları'nın şefleri Almanya ile dostluk antlaşması yaptı",
+   "d": "Kabua ve öteki Ralik şefleri, Alman savaş gemisi Nautilus'un komutanı Rötger ve konsolos vekili Hernsheim ile Jaluit'te antlaşma imzaladı. Mili, Arno ve Majuro şefleri 18-23 Ekim'de antlaşmaya katıldı. Koruma bölgesi 13 Eylül 1886'da ilan edildi.",
+   "gun": "15 Ekim 1885",
+   "yer": "Jaluit (Jabor), Majuro, Kwajalein"
   },
   {
    "kimlik": "m-028258",
@@ -31712,6 +32040,18 @@
    "eski_t": "1893-01-01",
    "eski_b": "Fransız birlikleri başşehir Abomey'e girerek Kral Behanzin'in iktidarına son verdi",
    "b": "Fransız birlikleri başşehir Abomey'e girdi; Kral Behanzin sarayı yakıp ülkenin kuzeyine çekildi"
+  },
+  {
+   "kimlik": "m-028408",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1893-01-17",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Honolulu, Niʻihau, Waimea (Kauai), Hawaii Adası (iç kesim)"
   },
   {
    "kimlik": "m-028427",
@@ -32499,6 +32839,27 @@
    "d": "Uluslararası yönetim 1 Haziran 1925’te işlemeye başladı."
   },
   {
+   "kimlik": "m-029397",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1925-03-04",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "1925-01-01",
+   "eski_b": "Swains Adası Kongre yasasıyla Amerikan Samoası'na bağlandı.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Swains Adası Amerikan Samoası'na bağlandı",
+   "d": "ABD Kongresi'nin 4 Mart 1925 tarihli kararı Swains Adası üzerinde ABD egemenliğini ilan etti ve adayı Amerikan Samoası'nın parçası yaptı.",
+   "gun": "4 Mart 1925",
+   "yer": "Swains (Olosega)"
+  },
+  {
    "kimlik": "m-029400",
    "dosya": "data/devletler.js",
    "t": "1925-11-01",
@@ -32554,6 +32915,19 @@
    "eski_t": "1941-01-01",
    "eski_b": "İngilizler toprakları geri aldı (Mart/Nisan 1941).",
    "b": "İngilizler Berbera'ya çıkarma yapıp İngiliz Somalisi'ni geri almaya başladı."
+  },
+  {
+   "kimlik": "m-029683",
+   "dosya": "data/devletler.js",
+   "t": "1941-12-10",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Japon kuvvetleri Tarawa'ya çıktı; Gilbert Adaları işgali başladı.",
+   "b": "Japon kuvvetleri Makin Atolü'nü işgal etti; Gilbert Adaları'nda Japon varlığı başladı."
   },
   {
    "kimlik": "m-029688",
@@ -32772,6 +33146,20 @@
    "b": "Çin birlikleri Yalu ırmağını gizlice geçip Kore Savaşı'na girdi."
   },
   {
+   "kimlik": "m-030131",
+   "dosya": "data/devletler.js",
+   "t": "1951-07-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "1951-01-01",
+   "eski_b": "Yönetim Deniz Kuvvetleri'nden sivil yönetime geçti (1956'da İçişleri Bakanlığı'na devir).",
+   "b": "Amerikan Samoası'nın yönetimi Deniz Kuvvetleri'nden İçişleri Bakanlığı'na geçti."
+  },
+  {
    "kimlik": "m-030135",
    "dosya": "data/devletler.js",
    "t": "1951-02-18",
@@ -32945,6 +33333,33 @@
    "b": "'Trois Glorieuses' adıyla anılan halk ayaklanması Devlet Başkanı Youlou'yu istifaya zorladı."
   },
   {
+   "kimlik": "m-030625",
+   "dosya": "data/devletler.js",
+   "t": "1964-08-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "1964-01-01",
+   "eski_b": "Nauruluların Queensland'deki Curtis Adası'na yerleştirilmesi görüşmeleri, Avustralya'nın egemenlik devretmemesi üzerine Ağustos 1964'te çöktü; Nauru kendi adasında kalıp bağımsızlık ve fosfat denetimi yolunu seçti.",
+   "b": "Nauruluların Queensland'deki Curtis Adası'na yerleştirilmesi görüşmeleri, Avustralya'nın egemenlik devretmemesi üzerine çöktü; Nauru kendi adasında kalıp bağımsızlık ve fosfat denetimi yolunu seçti."
+  },
+  {
+   "kimlik": "m-030640",
+   "dosya": "data/devletler.js",
+   "t": "1964-02-15",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Evrensel oy hakkıyla yapılan ilk genel seçim (15 Şubat-15 Mart 1964) 64 üyeli Temsilciler Meclisi'ni belirledi; seçimle gelen yerli çoğunluk Yasama Konseyi'nin yerini aldı.",
+   "b": "Genel oy hakkıyla ilk seçim 15 Şubat 1964'te başladı: 64 üyeli Temsilciler Meclisi'nin 54 üyesi seçildi, 10 üyesi atandı; meclis Yasama Konseyi'nin yerini aldı."
+  },
+  {
    "kimlik": "m-030641",
    "dosya": "data/devletler.js",
    "t": "1964-02-17",
@@ -33060,6 +33475,19 @@
    "gun": "Nisan 1970"
   },
   {
+   "kimlik": "m-030812",
+   "dosya": "data/devletler.js",
+   "t": "1970-06-04",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Tonga'nın İngiliz himaye statüsü sona erdi, tam bağımsızlık kazanıldı.",
+   "b": "Tonga üzerindeki İngiliz himayesi sona erdi; ülke Milletler Topluluğu içinde bağımsız oldu."
+  },
+  {
    "kimlik": "m-030844",
    "dosya": "data/devletler.js",
    "t": "1971-10-25",
@@ -33168,6 +33596,26 @@
    "b": "Albay Jean-Baptiste Bagaza darbeyle yönetimi alır."
   },
   {
+   "kimlik": "m-031020",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1976-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Gilbert ve Ellice Adaları Kolonisi resmen kapatıldı.",
+   "eski_dosya": "data/devletler.js",
+   "b": "Gilbert ve Ellice Adaları Kolonisi resmen sona erdi",
+   "d": "Ellice Adaları'nın ayrılmasından sonra birleşik koloni 1 Ocak 1976'da resmen kapandı; Gilbert Adaları İngiliz yönetiminde kaldı.",
+   "gun": "1 Ocak 1976",
+   "yer": "Tarawa (Bairiki), Banaba (Ocean Island), Kiritimati, Kanton"
+  },
+  {
    "kimlik": "m-031057",
    "dosya": "data/devletler.js",
    "t": "1976-01-01",
@@ -33245,6 +33693,19 @@
    ],
    "eski_b": "Yarbay Teodoro Obiang Nguema yeğeni Macías'a karşı darbe yaptı; Macías devrildi ve Devrimci Askerî Konsey'in başına Obiang geçti.",
    "b": "Yarbay Teodoro Obiang Nguema, amcası Francisco Macías Nguema'yı darbeyle devirdi."
+  },
+  {
+   "kimlik": "m-031162",
+   "dosya": "data/devletler.js",
+   "t": "1979-09-20",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Kiribati ile ABD Tarawa'da Dostluk Antlaşması'nı imzaladı; ABD Phoenix ve Line adaları üzerindeki iddialarından vazgeçti, Kanton ve Enderbury ortak idaresi sona erdi.",
+   "b": "Kiribati ile ABD Tarawa'da Dostluk Antlaşması'nı imzaladı; ABD Phoenix ve Line adaları üzerindeki iddialarından vazgeçmeyi kabul etti."
   },
   {
    "kimlik": "m-031170",
@@ -33334,6 +33795,19 @@
    "yer": "San Carlos"
   },
   {
+   "kimlik": "m-031299",
+   "dosya": "data/devletler.js",
+   "t": "1983-09-20",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "Tarawa Antlaşması onay belgelerinin değişimiyle yürürlüğe girdi (ABD Senatosu 21 Haziran 1983'te onaylamıştı); yürürlük günü 20 veya 23 Eylül olarak verilir.",
+   "b": "ABD ile Kiribati arasındaki Tarawa Antlaşması onay belgelerinin değişimiyle yürürlüğe girdi."
+  },
+  {
    "kimlik": "m-031312",
    "dosya": "data/devletler.js",
    "t": "1983-01-01",
@@ -33411,6 +33885,19 @@
     "BORC-0101C"
    ],
    "eski_t": "1990-01-01"
+  },
+  {
+   "kimlik": "m-031520",
+   "dosya": "data/devletler.js",
+   "t": "1990-12-22",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_b": "BM Güvenlik Konseyi 683 sayılı kararla Mikronezya Federe Devletleri, Marshall Adaları ve Kuzey Mariana için vesayet anlaşmasını sona erdirdi (14 lehte, 1 çekimser).",
+   "b": "BM Güvenlik Konseyi 683 sayılı kararla Marshall Adaları, Mikronezya Federe Devletleri ve Kuzey Mariana için vesayet anlaşmasının sona erdiğini saptadı."
   },
   {
    "kimlik": "m-031526",
@@ -33605,6 +34092,20 @@
    "b": "Badme'de sınırlı silahlı çatışma: Eritre-Etiyopya sınır gerginliği kan dökülmesine yol açtı."
   },
   {
+   "kimlik": "m-031959",
+   "dosya": "data/devletler.js",
+   "t": "1999-09-14",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "1999-01-01",
+   "eski_b": "Tonga 1999'da (Eylül) Birleşmiş Milletler'e üye oldu; gün çıkmadı.",
+   "b": "Tonga Birleşmiş Milletler'e üye oldu."
+  },
+  {
    "kimlik": "m-032018",
    "dosya": "data/devletler.js",
    "t": "2000-09-01",
@@ -33710,6 +34211,16 @@
     "ZAYIF-KAYNAK-0101"
    ],
    "eski_t": "2010-05-24"
+  },
+  {
+   "kimlik": "m-032217",
+   "dosya": "data/devletler.js",
+   "t": "2011-12-31",
+   "alanlar": [],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "2011-12-30"
   },
   {
    "kimlik": "m-032223",
@@ -34270,6 +34781,62 @@
    "d": "Erzincan, Kemah ve Kelkit yöresi Malazgirt Zaferi'nden (26 Ağustos 1071) sonra Mengücük Gazi'ye geçti; geçişin günü ve yılı bilinmiyor."
   },
   {
+   "kimlik": "m-039541",
+   "dosya": "data/devletler.js",
+   "t": "1674-06-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "1674-01-01",
+   "eski_b": "Damian de Esplana Guam garnizonunun komutanı oldu; İspanyol tutumu savunmadan saldırıya döndü (Haziran 1674)",
+   "b": "Damian de Esplana Guam garnizonunun komutanı oldu; İspanyol tutumu savunmadan saldırıya döndü"
+  },
+  {
+   "kimlik": "m-039542",
+   "dosya": "data/devletler.js",
+   "t": "1676-06-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "1676-01-01",
+   "eski_b": "Francisco de Irrisari Marianalar'ın ilk 'vali' unvanlı İspanyol yöneticisi oldu (Haziran 1676)",
+   "b": "Francisco de Irrisari Marianalar'ın ilk 'vali' unvanlı İspanyol yöneticisi oldu"
+  },
+  {
+   "kimlik": "m-039543",
+   "dosya": "data/devletler.js",
+   "t": "1676-10-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "1676-01-01",
+   "eski_b": "Aguarin 1.500 savaşçıyla Hagåtña'yı kuşattı; yaklaşık 40 İspanyol milisi dört ay kadar savunma yaptı (Ekim 1676 ortası)",
+   "b": "Aguarin 1.500 savaşçıyla Hagåtña'yı kuşattı; yaklaşık 40 İspanyol milisi dört ay kadar savunma yaptı"
+  },
+  {
+   "kimlik": "m-039546",
+   "dosya": "data/devletler.js",
+   "t": "1684-03-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "eski_t": "1684-01-01",
+   "eski_b": "Quiroga Tinian ve Saipan'a sefer çıkardı (Mart 1684): Tinian barışçıl, Saipan'da direnişle karşılandı",
+   "b": "Quiroga Tinian ve Saipan'a sefer çıkardı: Tinian barışçıl, Saipan'da direnişle karşılandı"
+  },
+  {
    "kimlik": "m-039594",
    "dosya": "data/kronoloji_bosluk1219_a.js",
    "t": "1666-03-28",
@@ -34537,6 +35104,18 @@
    "d": "Hindu Racpûtlar'a karşı yürüttüğü Kālincar kuşatması sırasında Şîr Şah öldürüldü (11 Rebîülevvel 952 / 23 Mayıs 1545). Yerine oğlu İslâm Şah geçti."
   },
   {
+   "kimlik": "m-200190",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1898-08-12",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Honolulu, Niʻihau, Waimea (Kauai), Hawaii Adası (iç kesim)"
+  },
+  {
    "kimlik": "m-200195",
    "dosya": "data/olaylar_ok109.js",
    "t": "1918-11-17",
@@ -34583,6 +35162,18 @@
     "BIRLESIK16"
    ],
    "d": "İsrail, barış antlaşmasında öngörülen ara hatta (El-Arîş doğusu - Ras Muhammed) takvimine uygun olarak çekildi; iki ülke 25 Ocak 1980'de normal ilişki kurdu. Güney Sina'nın iç kesimi (Santa Katerina çevresi) antlaşmanın son alt aşamasındaydı ve en geç bu tarihte boşaltıldı."
+  },
+  {
+   "kimlik": "m-232301",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1919-06-28",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Versay, Kosrae, Weno (Chuuk), Yap, Majuro, Kwajalein, Kolonia (Pohnpei), Koror, Jaluit (Jabor), Songsong (Rota), Lae"
   },
   {
    "kimlik": "m-232303",
@@ -48202,7 +48793,7 @@
    "b": "Hawaii kralı adaları İngiliz komutan Paulet'ye geçici olarak bıraktı",
    "d": "III. Kamehameha, İngiliz komutan Lord George Paulet'nin istediklerini yerine getiremeyeceğini bildirdi ve Hawaii adalarını, Londra'daki elçilerinin varacağı anlaşma saklı kalmak üzere ona devretti.",
    "gun": "25 Şubat 1843",
-   "yer": "Honolulu, Hilo, Lahaina, Waimea (Kauai)"
+   "yer": "Honolulu, Hilo, Lahaina, Waimea (Kauai), Niʻihau"
   },
   {
    "kimlik": "m-995211",
@@ -48659,6 +49250,462 @@
    "d": "Voyvoda Nikifor Trahaniotov ile Knez Mihail Volkonski, Pilim'den sonra 1593'te bir Hantı (Ostyak) kasabasının yerinde Berezov'u kurdu. Kent, Batı Sibirya'nın kuzeyindeki başlıca Rus merkezi oldu.",
    "gun": "1593 (yıl)",
    "yer": "Berezov"
+  },
+  {
+   "kimlik": "m-995323",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1886-06-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "İlk İspanyol valisi Yap'a çıktı, Batı Karolin İspanyol idaresine girdi",
+   "d": "Batı Karolin'in ilk İspanyol valisi Manuel de Elisa, yaklaşık 50 Filipinli asker ve altı Kapuçin misyoneriyle 29 Haziran 1886'da Yap'a geldi. Bir yıl önce Alman savaş gemisi Iltis adada bayrak çekmiş, çıkan anlaşmazlıkta Papa İspanya lehine karar vermişti.",
+   "gun": "29 Haziran 1886",
+   "yer": "Yap"
+  },
+  {
+   "kimlik": "m-995324",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1899-10-12",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Doğu Karolin Adaları Almanya'ya devredildi",
+   "d": "İspanyol bayrağı 12 Ekim 1899'da Pohnpei'de indirildi, yerine Alman bayrağı çekildi. Alman Yeni Ginesi valisi Rudolf von Bennigsen; Kosrae, Pohnpei ve Chuuk'tan oluşan Doğu Karolin'i ilhak etti. Almanya, Karolin, Palau ve Marianalar'ı 25 milyon pesetaya satın almıştı.",
+   "gun": "12 Ekim 1899",
+   "yer": "Kolonia (Pohnpei), Kosrae, Weno (Chuuk)"
+  },
+  {
+   "kimlik": "m-995325",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1899-11-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Batı Karolin ve Palau Almanya'ya devredildi",
+   "d": "İspanya'dan satın alınan Batı Karolin Adaları ile Palau için ayrı devir töreni 3 Kasım 1899'da Yap'ta yapıldı. Yeni bölge Alman Yeni Ginesi'ne bağlandı, Pohnpei'de bir vali yardımcılığı kuruldu.",
+   "gun": "3 Kasım 1899",
+   "yer": "Yap, Koror"
+  },
+  {
+   "kimlik": "m-995326",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1944-01-31",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "ABD kuvvetleri Marshall Adaları'nda Kwajalein ve Majuro'ya çıktı",
+   "d": "Deniz piyadeleri ve kara birlikleri 31 Ocak 1944'te Kwajalein ve Majuro atollerine çıktı. Roi ve Namur adaları 2 Şubat'ta, Kwajalein Atolü'nün tamamı 7 Şubat'ta ele geçirildi.",
+   "gun": "31 Ocak 1944",
+   "yer": "Majuro, Kwajalein"
+  },
+  {
+   "kimlik": "m-995327",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1986-11-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Mikronezya Federe Devletleri'nde ABD vesayeti sona erdi",
+   "d": "ABD Başkanı Reagan'ın 5564 sayılı bildirisine göre vesayet anlaşması 3 Kasım 1986'dan itibaren Mikronezya Federe Devletleri için yürürlükten kalktı; ABD ile serbest birleşme sözleşmesi aynı gün yürürlüğe girdi.",
+   "gun": "3 Kasım 1986",
+   "yer": "Kolonia (Pohnpei), Kosrae, Weno (Chuuk), Yap"
+  },
+  {
+   "kimlik": "m-995328",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1994-10-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Palau'da ABD vesayeti sona erdi, serbest birleşme başladı",
+   "d": "ABD Başkanı Clinton'ın 6726 sayılı bildirisine göre vesayet anlaşması 1 Ekim 1994'ten itibaren Palau için yürürlükten kalktı; ABD ile serbest birleşme sözleşmesi aynı gün yürürlüğe girdi.",
+   "gun": "1 Ekim 1994",
+   "yer": "Koror, Melekeok (Babeldaob)"
+  },
+  {
+   "kimlik": "m-995329",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1694-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "İspanyollar Rota'ya boyun eğdirdi",
+   "d": "Vali Esplana'nın 1694'teki ölümünden birkaç ay sonra vekil vali José Quiroga kuzeye sefere çıktı ve Rota'yı kan dökülmeden aldı. Tinian ve Saipan bir yıl sonra düştü.",
+   "gun": "1694 (yıl)",
+   "yer": "Songsong (Rota)"
+  },
+  {
+   "kimlik": "m-995330",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1919-07-30",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Kiritimati (Christmas Adası) Gilbert ve Ellice Adaları Kolonisi'ne katıldı",
+   "d": "Pasifik'teki Christmas Adası, bugünkü adıyla Kiritimati, 30 Temmuz 1919'da koloninin sınırlarına alındı.",
+   "gun": "30 Temmuz 1919",
+   "yer": "Kiritimati"
+  },
+  {
+   "kimlik": "m-995331",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1937-03-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Phoenix Adaları Gilbert ve Ellice Adaları Kolonisi'ne katıldı",
+   "d": "Kanton'un da içinde olduğu Phoenix Adaları 18 Mart 1937'de koloninin sınırlarına alındı.",
+   "gun": "18 Mart 1937",
+   "yer": "Kanton"
+  },
+  {
+   "kimlik": "m-995332",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1916-01-27",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Banaba (Ocean Adası) Gilbert ve Ellice Adaları Kolonisi'ne bağlandı",
+   "d": "27 Ocak 1916 tarihli kraliyet kararnamesi, koloninin sınırlarını Ocean Adası (Banaba), Fanning Adası ve Washington Adası'nı içine alacak biçimde genişletti.",
+   "gun": "27 Ocak 1916",
+   "yer": "Banaba (Ocean Island)"
+  },
+  {
+   "kimlik": "m-995333",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1942-09-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Japon deniz piyadeleri Tarawa'ya yerleşti",
+   "d": "Özel çıkarma birliğinin ana kısmı 15 Eylül 1942'de Tarawa'ya ulaştı; buradan Apamama ve Makin'e müfrezeler gönderildi. Japonlar Makin'i 10 Aralık 1941'de işgal etmişti.",
+   "gun": "15 Eylül 1942",
+   "yer": "Tarawa (Bairiki)"
+  },
+  {
+   "kimlik": "m-995334",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1943-11-23",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "ABD kuvvetleri Tarawa'yı Japonlardan aldı",
+   "d": "ABD deniz piyadeleri 20 Kasım 1943'te Tarawa'ya çıktı ve sert direnişle karşılaştı. Betio Adası'ndaki örgütlü direnişin sona erdiği 23 Kasım'da açıklandı; Makin de aynı gün ele geçirildi.",
+   "gun": "23 Kasım 1943",
+   "yer": "Tarawa (Bairiki)"
+  },
+  {
+   "kimlik": "m-995335",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1880-11-05",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Rotuma Fiji Kolonisi'ne katıldı",
+   "d": "Rotuma'nın şefleri ve halkı adayı Kraliçe Victoria'ya bıraktı. Vali Arthur Gordon 5 Kasım 1880 tarihli bildirisiyle adanın o günden itibaren Fiji Kolonisi'nin parçası olduğunu ilan etti.",
+   "gun": "5 Kasım 1880",
+   "yer": "Rotuma"
+  },
+  {
+   "kimlik": "m-995336",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1888-10-26",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Cook Adaları İngiliz himayesine alındı",
+   "d": "HMS Hyacinth'in kaptanı 26 Ekim ile 4 Kasım 1888 arasında Cook takımadasında himaye ilan etti; dokuz adada İngiliz bayrağı çekildi.",
+   "gun": "26 Ekim 1888",
+   "yer": "Avarua (Rarotonga), Aitutaki"
+  },
+  {
+   "kimlik": "m-995337",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1842-04-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Chatham Adaları Yeni Zelanda Kolonisi'ne katıldı",
+   "d": "İngiliz Kraliyeti, Nisan 1842'de Yeni Zelanda Kolonisi için çıkardığı fermana Chatham Adaları'nı da aldı.",
+   "gun": "Nisan 1842",
+   "yer": "Chatham Adaları (Rēkohu)"
+  },
+  {
+   "kimlik": "m-995338",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1864-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Maori kralı Tāwhiao King Country'ye çekildi",
+   "d": "Waikato'yu yitiren Tāwhiao ve yandaşları 1864'te Puniu Irmağı'nın güneyine sığındı. Karargâhı birkaç yıl bugünkü Te Kūiti'nin yakınındaki Tokangamutu'daydı; bölgeye bu yüzden King Country dendi.",
+   "gun": "1864 (yıl)",
+   "yer": "Te Kūiti (Tokangamutu)"
+  },
+  {
+   "kimlik": "m-995339",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1883-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "King Country'nin kapalılığı sona erdi",
+   "d": "Tāwhiao 1881'de Alexandra'da (bugünkü Pirongia) silahlarını bıraktı. 1883'te Te Kooti bağışlandı ve Maori isyancıları için genel af ilan edildi; o zamana kadar Puniu'nun güneyinde Maori şeflerinin hükmü geçiyordu.",
+   "gun": "1883 (yıl)",
+   "yer": "Te Kūiti (Tokangamutu)"
+  },
+  {
+   "kimlik": "m-995340",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1942-03-08",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Japonya Lae ve Salamaua'yı, iki gün sonra Finschhafen'i işgal etti",
+   "d": "Japon kuvvetleri 8 Mart 1942 gecesi Salamaua ile Lae'ye direnişle karşılaşmadan çıktı, 10 Mart'ta Finschhafen'e girdi. Lae, Yeni Gine'deki Japon üslerinden biri oldu.",
+   "gun": "8 Mart 1942",
+   "yer": "Lae, Finschhafen"
+  },
+  {
+   "kimlik": "m-995341",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1942-12-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Japonya Madang'ı işgal etti",
+   "d": "Japon 18. Ordusu 1942'nin sonunda Yeni Gine'nin kuzey kıyısındaki Wewak ve Madang'a asker çıkardı, kıyıdaki mevzileri güçlendirdi.",
+   "gun": "Aralık 1942",
+   "yer": "Madang"
+  },
+  {
+   "kimlik": "m-995342",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1943-09-16",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Avustralya kuvvetleri Lae'yi geri aldı",
+   "d": "Doğudan kıyı boyunca ilerleyen kuvvetlerle Nadzab'dan karadan gelen Avustralya tugayları 16 Eylül 1943'te Lae'ye girdi.",
+   "gun": "16 Eylül 1943",
+   "yer": "Lae"
+  },
+  {
+   "kimlik": "m-995343",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1943-10-02",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Avustralya kuvvetleri Finschhafen'i geri aldı",
+   "d": "Avustralya 20. Tugayı 22 Eylül 1943'te Finschhafen yakınında karaya çıkarıldı; kasaba 2 Ekim'de alındı.",
+   "gun": "2 Ekim 1943",
+   "yer": "Finschhafen"
+  },
+  {
+   "kimlik": "m-995344",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1944-04-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Madang Japon işgalinden kurtarıldı",
+   "d": "Amerikan birlikleri Şubat 1944'te Saidor yakınındaki Avustralya kuvvetleriyle birleşti; Japonlar geri çekilirken Madang Nisan 1944'te kurtarıldı.",
+   "gun": "Nisan 1944",
+   "yer": "Madang"
+  },
+  {
+   "kimlik": "m-995345",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1945-09-06",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Rabaul ve Bougainville'deki Japon kuvvetleri teslim oldu",
+   "d": "Rabaul'daki Japon kuvvetleri 6 Eylül 1945'te teslim oldu. Kieta'nın da bulunduğu Bougainville'de teslim töreni 8 Eylül'de yapıldı.",
+   "gun": "6 Eylül 1945",
+   "yer": "Herbertshöhe (Kokopo) — Rabaul, Kieta"
+  },
+  {
+   "kimlik": "m-995346",
+   "dosya": "data/kronoloji_cok_okyanusya.js",
+   "t": "1862-03-13",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "yeni": true,
+   "b": "Queensland'in sınırı batıya, 138. doğu boylamına genişletildi",
+   "d": "13 Mart 1862 tarihli kraliyet beratı, 26. güney paralelinin kuzeyinde 141. ile 138. doğu boylamları arasındaki toprağı ve Carpentaria Körfezi'ndeki adaları Yeni Güney Galler'den alıp Queensland'e bağladı.",
+   "gun": "13 Mart 1862",
+   "yer": "Queensland"
   },
   {
    "kimlik": "m-997801",
@@ -49271,6 +50318,24 @@
    ]
   },
   {
+   "kunye": "tonga-kralligi",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Kral I. George Tupou'nun adaları birleştirip kurduğu krallık; 1900'de İngiliz himayesine girdi, himaye 4 Haziran 1970'te sona erdi.",
+   "tabi": [
+    {
+     "f": "1900-05-18",
+     "t": "1970-06-04",
+     "ust": "ingiltere",
+     "tur": "himaye",
+     "yazi": "İngiltere himayesinde",
+     "kaynak": "The Statesman's Year-Book, Tonga bölümü özeti (link.springer.com/chapter/10.1007/978-1-349-74027-7_283, özet okundu): «The protectorate was dissolved on 4 June 1970»; başlangıç m-028622"
+    }
+   ]
+  },
+  {
    "kunye": "bretanya",
    "alanlar": [
     "tabi"
@@ -49507,6 +50572,13 @@
      "kaynak": "TDV «Maldivler» (C. Avcı; m-016352 kaydındaki alıntı): «Maldivler 1887’de İngiltere’nin himayesini resmen kabul etti»; yalnız yıl · bitiş: bağımsızlık, 26 Temmuz 1965 (m-030679)"
     }
    ]
+  },
+  {
+   "kunye": "palau",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Anayasa 9 Temmuz 1980'de onaylandı, özerk hükûmet 1 Ocak 1981'de kuruldu; ABD vesayeti 1 Ekim 1994'te bitti ve serbest birleşme başladı."
   },
   {
    "kunye": "monako",
@@ -50191,6 +51263,13 @@
     "ozet"
    ],
    "ozet": "Peter Minuit 29 Mart 1638'de Delaware'deki araziyi yerli reislerden satın alarak Fort Christina'yı kurdu; Stuyvesant'ın Hollanda kuvvetleri 25 Eylül 1655'te Fort Christina'yı teslim aldı."
+  },
+  {
+   "kunye": "rarotonga",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Sözlü geleneğe göre Tangi'ia (Tahiti) ve Karika (Samoa) ile yaklaşık 1250'de yerleşildi. Tek devlet değil, beş ariki şefliği vardı. İngiliz himayesi 26 Ekim - 4 Kasım 1888 arasında ada ada ilan edildi."
   },
   {
    "kunye": "bagdat-memlukleri",
@@ -51492,6 +52571,15 @@
    "kalan": "m-015203"
   },
   {
+   "kimlik": "m-015308",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1840-02-06",
+   "b": "Waitangi Antlaşması imzalandı — Yeni Zelanda kolonileşti",
+   "kalan": "m-015309"
+  },
+  {
    "kimlik": "m-015353",
    "dal": [
     "DOGU-ASYA-0101"
@@ -51871,6 +52959,15 @@
    "t": "1955-01-01",
    "b": "Bahâvelpûr Pencap eyaletine katıldı, nevvâblık sona erdi",
    "kalan": "m-018616"
+  },
+  {
+   "kimlik": "m-018782",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1980-07-30",
+   "b": "Yeni Hebridler Kondominyumu sona erdi, Vanuatu bağımsız oldu",
+   "kalan": "m-018783"
   },
   {
    "kimlik": "m-023530",
@@ -55913,8 +57010,7 @@
     "DOGU-ASYA5-0101"
    ],
    "t": "1825-12-03",
-   "b": "Van Diemen's Land Yeni Güney Galler'den ayrıldı",
-   "kalan": "m-014968"
+   "b": "Van Diemen's Land Yeni Güney Galler'den ayrıldı"
   },
   {
    "kimlik": "m-027193",
@@ -56106,6 +57202,15 @@
    "kalan": "m-015286"
   },
   {
+   "kimlik": "m-027411",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1840-02-06",
+   "b": "Waitangi Antlaşması, Maori şefleri ile İngiltere arasında imzalandı",
+   "kalan": "m-015309"
+  },
+  {
    "kimlik": "m-027439",
    "dal": [
     "DOGUASYA4-0101"
@@ -56176,6 +57281,15 @@
    "t": "1845-01-01",
    "b": "Tranquebar ve Serampore İngiliz Doğu Hindistan Şirketi'ne satıldı (Nikobarlar Danimarka'da kaldı); Serampore Ekim-Kasım başı, Tranquebar sonbahar 1845 - Şubat 1846 arasında teslim edildi.",
    "kalan": "m-015390"
+  },
+  {
+   "kimlik": "m-027477",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1845-12-04",
+   "b": "I. George Tupou, Tonga adalarını birleştirdi",
+   "kalan": "m-027478"
   },
   {
    "kimlik": "m-027483",
@@ -56537,6 +57651,14 @@
    "t": "1872-04-06",
    "b": "1870-71 Anglo-Hollanda antlaşmaları gereği Hollanda Altın Kıyısı, Elmina dahil, İngiltere'ye devredildi.",
    "kalan": "m-986010"
+  },
+  {
+   "kimlik": "m-028046",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1874-10-10",
+   "b": "Cakobau Nasova'da Devir Senedi'ni imzaladı; Fiji İngiltere'ye devredildi."
   },
   {
    "kimlik": "m-028096",
@@ -57405,6 +58527,14 @@
    "kalan": "m-949904"
   },
   {
+   "kimlik": "m-029731",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1943-11-20",
+   "b": "ABD kuvvetleri Tarawa Atolü'ne saldırdı; Gilbert Adaları Japon işgalinden kurtarıldı."
+  },
+  {
    "kimlik": "m-029732",
    "dal": [
     "BIRLESIK16"
@@ -57873,6 +59003,15 @@
    "kalan": "m-018717"
   },
   {
+   "kimlik": "m-030764",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1968-01-31",
+   "b": "Nauru bağımsız Nauru Cumhuriyeti olur; vesayet biter",
+   "kalan": "m-018718"
+  },
+  {
    "kimlik": "m-030793",
    "dal": [
     "BIRLESIK16"
@@ -57880,6 +59019,15 @@
    "t": "1969-07-28",
    "b": "Swat, Dir ve Chitral Pakistan'a tam entegre edildi",
    "kalan": "m-018725"
+  },
+  {
+   "kimlik": "m-030802",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1970-01-01",
+   "b": "Tonga 1970'te Milletler Topluluğu'na katıldı (kendi hükümdarlı üye).",
+   "kalan": "m-030812"
   },
   {
    "kimlik": "m-030843",
@@ -57954,6 +59102,15 @@
    "kalan": "m-031084"
   },
   {
+   "kimlik": "m-031198",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1980-07-30",
+   "b": "Kondominyum sona erdi, Vanuatu bağımsız oldu",
+   "kalan": "m-018783"
+  },
+  {
    "kimlik": "m-031260",
    "dal": [
     "Y1912-0101"
@@ -57999,6 +59156,14 @@
    "kalan": "m-018791"
   },
   {
+   "kimlik": "m-031377",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1986-10-21",
+   "b": "Vesayet anlaşması Marshall Adaları Cumhuriyeti için sona erdi."
+  },
+  {
    "kimlik": "m-031488",
    "dal": [
     "BIRLESIK16"
@@ -58024,6 +59189,24 @@
    "t": "1990-08-02",
    "b": "Irak Kuveyt'i işgal etti; 28 Ağustos'ta 19. vilayet ilan edildi.",
    "kalan": "m-991052"
+  },
+  {
+   "kimlik": "m-031517",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1990-12-22",
+   "b": "BM Güvenlik Konseyi 683 sayılı kararla (14-1) Marshall Adaları, Mikronezya Federe Devletleri ve Kuzey Mariana için Pasifik Adaları Vesayet Yönetimi'ni sona erdirdi.",
+   "kalan": "m-031520"
+  },
+  {
+   "kimlik": "m-031519",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1990-12-22",
+   "b": "BM Güvenlik Konseyi 683 sayılı kararla Mikronezya Federe Devletleri için vesayet yönetimini sona erdirdi.",
+   "kalan": "m-031520"
   },
   {
    "kimlik": "m-031524",
@@ -58070,6 +59253,14 @@
    "t": "1992-01-01",
    "b": "Bosna-Hersek bağımsızlık ilan etti",
    "kalan": "m-018850"
+  },
+  {
+   "kimlik": "m-031796",
+   "dal": [
+    "OKYANUSYA-0101"
+   ],
+   "t": "1994-10-01",
+   "b": "ABD ile Serbest Birleşme Sözleşmesi yürürlüğe girer; vesayet biter"
   },
   {
    "kimlik": "m-031852",

@@ -74,12 +74,6 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"12 Şubat 1902 = kuruluş seferinin yere VARDIĞI gün; rapor ayrı bir resmî kuruluş günü vermiyor",
   ic_not_d:"Haritadaki Merauke 1902-02-12 kırılmasını kapatır." },
 
-{ kimlik:"m-016611","toprak":true,  t:"1901-01-01", b:"Avustralya Milletler Topluluğu (federasyon) ilan edildi", tur:"kurulus", onem:5, dunya:3, kapsam:"ic",
-  etiket:["kurulus","birlesme","anayasa","konu-siyasi","avustralya"], yer_id:"Sydney", odak_yer:["Sydney","Tazmanya (Aborijin Tazmanyalılar)"], taraflar:["avustralya","yeni-guney-galler","van-diemens-land","bati-avustralya","guney-avustralya","viktorya-kolonisi","queensland"],
-  d:"Altı İngiliz kolonisi (Yeni Güney Galler, Viktorya, Queensland, Güney Avustralya, Batı Avustralya, Tazmanya) 1900 tarihli Commonwealth Anayasası uyarınca 1 Ocak 1901'de tek federal devlet olarak birleşti; ilk Genel Vali Sydney'de yemin etti. Federasyon, Avustralya kıtasının siyasî haritada tek devletin adı altına girdiği andır.",
-  kaynak:"Commonwealth of Australia Constitution Act 1900 (63 & 64 Vict. c. 12) · National Archives of Australia / Museum of Australian Democracy, «Federation» sayfaları. Sayfa verilmedi (açılmadı).",
-  gun:"1 Ocak 1901 (Anayasa'nın yürürlüğe girdiği gün; hafızadan, kurumsal sayfa açılmadı)",
-  ic_not_d:"AVUSTRALYA-II (29 Ekim 2026): kolonilerin künyeleri eklendi (yeni-guney-galler, van-diemens-land, bati-avustralya, guney-avustralya, viktorya-kolonisi, queensland, kuzey-bolgesi-sa); 1901 öncesi yerleşim zincirleri artık `ingiltere` değil bu koloni kimliklerini taşır. Kaynak: Commonwealth Constitution Act 1900 yürürlüğü 1 Ocak 1901 (NAA / aph.gov.au, arama sonuçlarından okundu)." },
 
 // ── AVUSTRALYA-DENETIM (28 Ekim 2026): eksik ana dönüm noktaları ──
 // Keşifler · kolonilerin ayrılışı · Fiji/Samoa/Papua/Hawaii paylaşımı · Aborijin hakları.
@@ -107,18 +101,12 @@ window.KRONOLOJI_COK_OKYANUSYA = [
 
 
 { kimlik:"m-013961","toprak":false,  t:"1779-02-14", b:"Cook Kealakekua Körfezi'nde Hawaiilerle çatışmada öldürüldü", tur:"olum", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","olum","hawaii-seflikleri"], yer_id:"", odak_yer:["Hawaii Adaları (Birleşme Öncesi — moku/aliʻi sistemi)"], taraflar:["hawaii-seflikleri"],
+  etiket:["konu-siyasi","olum","hawaii-seflikleri"], yer_id:"", odak_yer:["Hawaii Adası (iç kesim)"], taraflar:["hawaii-seflikleri"],
   d:"Cook, Hawaii Adası'nda Kealakekua Körfezi'nde bir kayığın çalınmasından doğan olayda başşef Kalaniʻōpuʻu'yu rehin almaya kalkınca 14 Şubat 1779'da çıkan çatışmada öldü. Olay, Avrupa–Hawaii ilişkilerinin ilk büyük krizidir; ada, birleşmeden önce Kalaniʻōpuʻu ve Kahekili gibi şefler arasında bölünmüştü.",
   kaynak:"US National Park Service, «Cook Landing Site, HI» (nps.gov/places/cook-landing-site.htm) — sayfa AÇILDI: «On February 14, Cook went ashore with nine Marines ... Cook and four Marines were killed» (Kealakekua Körfezi).",
   gun:"14 Şubat 1779 (NPS sayfası)",
   ic_not_d:"Doğrulama 28 Ekim 2026: gün NPS sayfasıyla doğrulandı (sayfa yılı ayrıca vurgulamaz; yıl 1778-79 seferinin akışından). Kalaniʻōpuʻu'yu rehin alma ayrıntısı bu sayfada okunmadı (yardımcı cümle)." },
 
-{ kimlik:"m-014968","ic_not_ikiz":"DOGU-ASYA5-0101: silinen ikiz m-027187 1825-12-03 «Van Diemen's Land Yeni Güney Galler'den ayrıldı» (data/devletler.js)","toprak":true,  t:"1825-12-03", b:"Van Diemen's Land (Tazmanya) Yeni Güney Galler'den ayrılıp ayrı İngiliz kolonisi oldu", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kurulus","idari","ingiltere"], yer_id:"Hobart", odak_yer:["Hobart","Tazmanya (Aborijin Tazmanyalılar)"], taraflar:["ingiltere","yeni-guney-galler","van-diemens-land"],
-  d:"Van Diemen's Land, Hobart'ta kurulan mahkûm yerleşmesinden beri Yeni Güney Galler'e bağlıydı. Kolonicilerin dilekçeleri üzerine çıkarılan kraliyet kararıyla 3 Aralık 1825'te ayrıldı, kendi yasama ve yürütme kurullarını aldı. Koloni 1 Ocak 1856'da Tasmania adını aldı.",
-  kaynak:"Museum of Australian Democracy, «Creating a Nation» zaman çizelgesi (explore.moadoph.gov.au/timelines/creating-a-nation.html) — sayfa AÇILDI: «3 December 1825: An Order-in-Council separates Van Diemen's Land from New South Wales». · MoAD «Creating a Nation»",
-  gun:"3 Aralık 1825 (MoAD zaman çizelgesi)",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün MoAD ile doğrulandı. MoAD olayı «Order-in-Council» diye anar (kararname 1825 ortası, yürürlük/ilan 3 Aralık); maddedeki «ayrı vali George Arthur» cümlesi bu sayfada okunmadı. · DOGU-ASYA5-0101: «ayrı vali George Arthur atandı» ve «1803-04» okunan sayfada yok, çıkarıldı" },
 
 { kimlik:"m-015057","toprak":true,  t:"1829-06-18", b:"Swan River Kolonisi (Batı Avustralya) Kaptan Stirling tarafından ilan edildi", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","kurulus","idari","ingiltere"], yer_id:"Perth", taraflar:["ingiltere","bati-avustralya"],
@@ -155,7 +143,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"6 Haziran 1859 (Letters Patent'in imza günü, Queensland Günü) — kolonide ilan: 10 Aralık 1859",
   ic_not_d:"Doğrulama 28 Ekim 2026: 6 Haziran 1859 Letters Patent günü olarak doğrulandı (MoAD bunu «proclaimed» diye anar, QSA ayrıntı verir: yerel ilan 10 Aralık 1859). Madde, kurumsal Queensland Günü'nü esas alır. · DOGU-ASYA5-0101: Queensland State Archives sayfası yeniden okundu (01.01.2027); «başkent Brisbane» cümlesi sayfada yok, çıkarıldı" },
 
-{ kimlik:"m-016055","toprak":true,  t:"1874-10-10", b:"Fiji, Cakobau'nun imzaladığı Devir Senedi ile Britanya'ya bağlandı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
+{ kimlik:"m-016055","odak_yer":["Levuka","Suva"],"toprak":true,  t:"1874-10-10", b:"Fiji, Cakobau'nun imzaladığı Devir Senedi ile Britanya'ya bağlandı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","toprak-kazanc","ingiltere"], yer_id:"Levuka", taraflar:["ingiltere","fiji-kolonisi","fiji-cakobau"],
   d:"Fiji'nin yarı bağımsız Cakobau Krallığı, 10 Ekim 1874'te Nasova'da (Levuka) Devir Senedi'ni imzalayarak adaları Kraliçe Victoria'ya devretti; koloninin ilk yıllarında Levuka merkezdi, Suva 1882'de başkent oldu.",
   kaynak:"ANU Press, «Paramountcy, Parity, Privilege» (press-files.anu.edu.au/downloads/press/p22441/mobile/ch02.html) — sayfa AÇILDI: Cakobau önderliğindeki şefler Fiji'yi Devir Senedi ile 10 Ekim 1874'te Birleşik Krallık'a devretti.",
@@ -239,19 +227,7 @@ window.KRONOLOJI_COK_OKYANUSYA = [
 
 
 
-{ kimlik:"m-015309","toprak":true,  t:"1840-02-06", b:"Waitangi Antlaşması: Birleşik Kabileler Konfederasyonu dönemi sona erdi, Kuzey Maori İngiliz egemenliğini tanıdı", tur:"antlasma", onem:4, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","antlasma","toprak-kayip","yeni-zelanda"], yer_id:"Waitangi (Bay of Islands)", taraflar:["yeni-zelanda-birlesik-kabileler","yeni-zelanda","ingiltere","maori-iwi"],
-  d:"1835'te Waitangi'de bağımsızlık bildirisini imzalayan Kuzey Maori rangatira, 6 Şubat 1840'ta Waitangi Antlaşması ile İngiliz Tacı'nın egemenliğini tanıdı; 1835 konfederasyonu bu tarihte yerini Yeni Zelanda kolonisine bıraktı.",
-  kaynak:"Atlasın mevcut kronoloji_ingiltere maddesi (6 Şubat 1840 Waitangi Antlaşması); DigitalNZ 32375930 (He Whakaputanga 28 Ekim 1835, Waitangi) — sayfa AÇILDI. Archives New Zealand antlaşma zaman çizelgesi sayfası boş döndü (açılamadı).",
-  ic_not_ham_gun:"6 Şubat 1840 (mevcut atlas maddesi; Archives NZ sayfası açılamadı)", gun:"6 Şubat 1840",
-  ic_not_d:"Doğrulama 29 Ekim 2026: bu madde yer/taraf bağlı kayıttır (kronoloji_ingiltere'deki aynı günlü genel madde yer_id/taraflar taşımıyor). 1835 konfederasyonu ile 1840 antlaşması arasındaki hukuki devir ayrıntısı (tartışmalı: İngilizce/Maori metin farkı) bu maddeye alınmadı." },
 
-{ kimlik:"m-018782","toprak":true,  t:"1980-07-30", b:"Yeni Hebridler Kondominyumu sona erdi, Vanuatu bağımsız oldu", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",
-  etiket:["konu-siyasi","kurulus","bagimsizlik","vanuatu"], yer_id:"Port Vila", taraflar:["yeni-hebridler-kondominyumu","vanuatu"],
-  d:"Britanya ve Fransa'nın 1906'dan beri ortak yönettiği Yeni Hebridler, 30 Temmuz 1980'de Vanuatu Cumhuriyeti olarak bağımsızlığını kazandı.",
-  kaynak:"Office of the Historian, Vanuatu (history.state.gov/countries/vanuatu) — sayfa AÇILDI: «gained its independence on July 30, 1980»; «previously had been under the joint sovereignty of a condominium between France and the United Kingdom».",
-  gun:"30 Temmuz 1980 (Office of the Historian)",
-  ic_not_d:"Doğrulama 29 Ekim 2026: gün Office of the Historian ile doğrulandı. Kondominyumun 1906 başlangıç günü (20 Ekim) UK Parlamentosu antlaşma kaydının arama özetinden gelir, kayıt sayfası 500 verdi." },
 
 { kimlik:"m-016585","odak_yer":["Garapan (Saipan)","Songsong (Rota)"],"toprak":true,  t:"1899-11-17", b:"İspanya Kuzey Mariana Adaları'nın idaresini Almanya'ya fiilen devretti (Saipan)", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","toprak-kazanc","almanya"], yer_id:"Garapan (Saipan)", taraflar:["ispanya","almanya"],
@@ -259,5 +235,5 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   kaynak:"D.H.R. Spennemann (Charles Sturt University), «Introduction», CNMI Bibliography (marshall.csu.edu.au/CNMI/CNMIBIB/Introduction.html): «On 17 November 1899 at four in the afternoon, the Spanish government formally handed the reigns of administration» (Saipan kaydındaki alıntı; sayfa yeniden açılmadı).",
   gun:"17 Kasım 1899 (Spennemann)",
   ic_not_d:"Doğrulama 29 Ekim 2026: gün Garapan kaydındaki alıntıdan devralındı. Antlaşma imza günü 12 Şubat 1899 kronoloji_sinir_nokta3'te ayrı maddedir (satış kararı); bu madde fiilî devri anlatır. «Tinian ve Rota da geçti» cümlesi kaynakta ayrıca okunmadı (aynı idarenin kapsamı)." },
-
+{"kimlik":"m-995346","t":"1862-03-13","gun":"13 Mart 1862","taraflar":["queensland","yeni-guney-galler","ingiltere"],"b":"Queensland'in sınırı batıya, 138. doğu boylamına genişletildi","d":"13 Mart 1862 tarihli kraliyet beratı, 26. güney paralelinin kuzeyinde 141. ile 138. doğu boylamları arasındaki toprağı ve Carpentaria Körfezi'ndeki adaları Yeni Güney Galler'den alıp Queensland'e bağladı.","tur":"antlasma","onem":2,"dunya":1,"kapsam":"dis","etiket":["konu-idari"],"yer":"Queensland","odak_yer":["Brisbane"],"kaynak":"Letters Patent altering the western boundary of Queensland, 1862 (foundingdocs.gov.au, çevriyazı okundu): «to the northward of the twenty sixth parallel of South Latitude and between the one hundred and forty first and one hundred and thirty eighth Meridians of East Longitude»","ic_not":"OKYANUSYA-0101: harita değişmez (Avustralya'nın içi bugünkü hâlinde kalır, B-DOGUASYA5-0101-10). Belgenin sayfa başlığı 6 Haziran 1862 der, metni 13 Mart."}
 ];

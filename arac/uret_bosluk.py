@@ -242,7 +242,7 @@ def _bos_pencereler(y):
 PENCERE = {
     "Tamanrasset": ("1750-01-01", "1902-01-01", "neden: Kel Ahaggar konfederasyonu ~1750'den teşkilatlı; 1902 Tit (Fransız) sonrası biter"),
     "Hoggar": ("1750-01-01", "1902-01-01", "Tamanrasset kaydıyla aynı Kel Ahaggar konfederasyonu (zincir komşudan)"),
-    "Hawaii Adaları (Birleşme Öncesi — moku/aliʻi sistemi)": (None, "1795-01-01", "neden: 1795 Kamehameha I birleştirmesine kadar ayrı moku/aliʻi sistemleri"),
+    "Hawaii Adası (iç kesim)": (None, "1795-01-01", "neden: 1795 Kamehameha I birleştirmesine kadar ayrı moku/aliʻi sistemleri"),
     "Bau (Fiji Konfederasyonları)": (None, "1874-10-10", "neden: 1874 İngiliz ilhakına kadar üç konfederasyon; gün Suva kaydından"),
     "Aotearoa Māori Yerleşimi (Kuzey Adası içi)": (None, "1840-02-06", "neden: 1840 Waitangi'ye kadar merkezî devlet yok; gün Whangārei kaydından"),
     "Te Waipounamu Māori Yerleşimi (Güney Ada içi)": (None, "1840-02-06", "neden: 1840'a kadar merkezî devlet yok; gün Whangārei kaydından"),

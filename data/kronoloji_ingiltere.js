@@ -1035,11 +1035,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Rowland Hill'in önerisiyle mesafeden bağımsız, önceden ödemeli tek bir penny ücretle işleyen posta sistemi ve dünyanın ilk yapışkanlı posta pulu (Penny Black) uygulamaya girdi. Reform, iletişimi ucuzlatıp yaygınlaştırarak sonraki on yıllarda dünya çapında örnek alındı.",
   kaynak:"Oxford Reference overview (OUP), «Uniform Penny Postage» https://www.oxfordreference.com/display/10.1093/oi/authority.20110803110658259 — «Uniform Penny Postage came into operation in Britain on 10 January 1840» ; el-kitabi" },
 
-{ kimlik:"m-015308","toprak":true,  t:"1840-02-06", b:"Waitangi Antlaşması imzalandı — Yeni Zelanda kolonileşti", tur:"antlasma",
-  onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kazanc","birlesik-krallik","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Britanya Tacı ile çok sayıda Māori şefi arasında imzalanan antlaşma, Britanya egemenliğini tanırken Māori topluluklarına toprak ve kaynak hakları güvencesi vaat etti. Antlaşmanın İngilizce ve Māorice metinleri arasındaki farklar, sonraki yüzyıl boyunca hukukî ve siyasî tartışmalara konu oldu.",
-  kaynak:"A Dictionary of World History (OUP), «Waitangi, Treaty of (6 February 1840)» https://www.oxfordreference.com/display/10.1093/acref/9780199685691.001.0001/acref-9780199685691-e-3866 — «Waitangi, Treaty of (6 February 1840) A treaty between Maori chiefs and the British government» ; el-kitabi", yer_kon:[-35.268,174.079] },
 
 { kimlik:"m-015313","toprak":true,  t:"1840-07-15", b:"Londra Sözleşmesi — Kavalalı'ya karşı Osmanlı desteklendi", tur:"ittifak",
   onem:4, dunya:3, kapsam:"dis", etiket:["ittifak","diplomasi","birlesik-krallik","konu-diplomasi"],
