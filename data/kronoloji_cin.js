@@ -205,7 +205,7 @@ window.KRONOLOJI_CIN = [
   d:"Yongle, dönemin bilinen bütün klasik, tarih, felsefe ve bilim metinlerini tek külliyatta toplayan devasa bir ansiklopedi projesi başlattı. 1408'de tamamlanan eser, elle yazılmış 22.937 fasikülle dünyanın o güne dek üretilmiş en hacimli genel ansiklopedisiydi.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-009182","toprak":true,  odak_yer:["Hanoi (Thăng Long)","Nanking (Nanjing)"], taraflar:["ming-hanedani"], t:"1406-01-01", b:"Ming, Đại Ngu'yu (Vietnam) işgal etti", tur:"savas",
+{ kimlik:"m-009182","toprak":true,  odak_yer:["Hanoi (Thăng Long)"], taraflar:["ming-hanedani"], t:"1406-01-01", b:"Ming, Đại Ngu'yu (Vietnam) işgal etti", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
   yer_id:"", odak_kimlik:["ho-hanedani"],
   d:"Hồ hanedanının Ming'e karşı taht gasbı bahane edilerek Ming orduları Vietnam'ı işgal edip doğrudan eyalet olarak ilhak etti. İşgal, 1427'de Lê Lợi'nin direnişiyle geri püskürtülene dek yirmi yıl sürdü.",
@@ -241,11 +241,6 @@ window.KRONOLOJI_CIN = [
   d:"Yongle, beşinci Moğol seferinden dönerken yolda öldü. Yirmi iki yıllık saltanatı, Zheng He seferleri ve Yasak Şehir'le Ming'in en görkemli dönemi sayılır.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-009429","toprak":true,  taraflar:["ming-hanedani"], t:"1427-01-01", b:"Ming, Vietnam'dan çekildi — Lê hanedanı kuruldu", tur:"toprak-kayip",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri","konu-hanedan"],
-  yer_id:"", odak_yer:["Hanoi (Thăng Long)"],
-  d:"Lê Lợi önderliğindeki Lam Sơn ayaklanması yirmi yıllık Ming işgalini bitirdi; Ming orduları çekilip Vietnam bağımsızlığını (Lê hanedanı) yeniden kazandı. Yenilgi, Ming'in güneye doğru doğrudan ilhak siyasetini terk etmesine yol açtı.",
-  kaynak:"The Cambridge History of China, cilt 7 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
 { kimlik:"m-009662","toprak":false,  taraflar:["ming-hanedani"], t:"1449-09-01", b:"Tumu Krizi — Oyratlar Ming imparatorunu esir aldı", tur:"savas",
   onem:5, dunya:2, kapsam:"dis", etiket:["askeri","konu-askeri"],
@@ -381,9 +376,9 @@ window.KRONOLOJI_CIN = [
   d:"Matteo Ricci ile âlim-devlet adamı Xu Guangqi, Öklid'in Elementler'inin ilk altı kitabını Çinceye çevirip Batı geometrisini Çin bilim çevrelerine tanıttı. Çeviri, Cizvit-Çin bilimsel işbirliğinin en kalıcı ürünlerinden biri oldu.",
   kaynak:"The Cambridge History of China, cilt 8 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-012148","toprak":true,  taraflar:["ming-hanedani"], t:"1616-01-01", kesinlik:"yil", gun:"1616", ic_not_gun:"DENETIM-CIN-MOGOL-1028: eski t 1616-05-15 kaynaksızdı (1636 Qing ilan gününün kopyası görünüyor; kaynak yalnız 1616 yılını veriyor). Gün Qing Taizu shilu / Çin takvimi tablosuyla doğrulanamadı ⇒ yıl hassasiyeti (CLAUDE.md: tarih uydurma).", b:"Nurhaci \"Sonraki Jin\"i (Qing'in öncülü) ilan etti", tur:"kurulus",
+{ kimlik:"m-012148","odak_yer":["Hetu Ala (Xinbin)"],"toprak":true,  taraflar:["ming-hanedani"], t:"1616-01-01", kesinlik:"yil", gun:"1616", ic_not_gun:"DENETIM-CIN-MOGOL-1028: eski t 1616-05-15 kaynaksızdı (1636 Qing ilan gününün kopyası görünüyor; kaynak yalnız 1616 yılını veriyor). Gün Qing Taizu shilu / Çin takvimi tablosuyla doğrulanamadı ⇒ yıl hassasiyeti (CLAUDE.md: tarih uydurma).", b:"Nurhaci \"Sonraki Jin\"i (Qing'in öncülü) ilan etti", tur:"kurulus",
   onem:4, dunya:2, kapsam:"ic", etiket:["kurulus","hukumdar","konu-siyasi","konu-hanedan"],
-  yer_id:"Mukden (Şenyang)",
+  yer_id:"Hetu Ala (Xinbin)",
   d:"Mançu boylarını Sekiz Sancak sistemi altında birleştiren Nurhaci, kendisini han ilan edip \"Sonraki Jin\" hanedanını kurdu. Bu devlet, oğlu Hong Taiji'nin 1636'da Qing adını almasıyla imparatorluğa dönüşecekti.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
@@ -697,7 +692,7 @@ window.KRONOLOJI_CIN = [
 
 { kimlik:"m-015745","toprak":false,  taraflar:["qing-hanedani"], t:"1861-08-22", b:"Xianfeng, Rehe'de öldü; beş yaşındaki oğlu Tongzhi veliaht oldu", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["hukumdar","siyaset","konu-siyasi","konu-kisiler","konu-hanedan"],
-  yer_id:"Pekin (Hanbalık)",
+  yer_id:"Cehol (Chengde)",
   d:"Xianfeng, Rehe'deki av sarayında öldü; sekiz kişilik bir naiplik heyetini veliaht oğluna vasi bıraktı.",
   kaynak:"Qing shi gao j.20 «Wenzong» (zh.wikisource.org/wiki/清史稿/卷20; açıldı, okundu): 咸豐十一年 «秋七月…癸卯，上崩於行宮，年三十一» → 癸卯 = Gregoryen 1861-08-22 (JDN); The Cambridge History of China, cilt 10",
   ic_not:"Takvim: ganzhi 癸卯 (咸豐十一年七月) → 1861-08-22 (Gregoryen, JDN; sınama 乙卯=0220-11-25). İkincil kaynaklar (Vikipedi türevi) 22 Ağustos'u aynı verir (sayılmadı); ikinci birincil/akademik kaynak OKUNMADI. Eski tek madde (1861-11-01) ölüm + darbe + nâiplik'i karıştırıyordu: üçe ayrıldı (ölüm 08-22, Xinyou darbesi 11-08, nâiplik 12-02). Çeviri/olay_taraf anahtarı yok (grep)." },
