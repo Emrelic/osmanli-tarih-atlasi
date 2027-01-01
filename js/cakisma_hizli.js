@@ -126,11 +126,13 @@
   function yenidenCiz() {
     if (typeof devletGuncelle !== "function" || typeof suanki === "undefined") return;
     try {
-      devletImza = null;            // aynı imzada erken çıkışı aş
-      devletGuncelle(suanki);
+      var ciz = function () {
+        devletImza = null;          // aynı imzada erken çıkışı aş
+        devletGuncelle(suanki);
+      };
       // d_katman yaslaması devlet kaynağına yazmış olabilir; yeniden yazım onu
-      // sildi ⇒ imzasını boşaltıp yeniden planlat.
-      if (typeof _dYaslaPlanla === "function") { _dYaslaImza = null; _dYaslaPlanla(suanki); }
+      // siler ⇒ yaslamayı o yeniden planlar.
+      if (typeof _dYaslaYenidenCiz === "function") _dYaslaYenidenCiz(ciz); else ciz();
     } catch (e) { console.warn("ÇAKIŞMA HIZLI: yeniden çizim attı:", e); }
   }
   function bitti(m) {
@@ -164,6 +166,10 @@
     };
   }
 
+  // Ekrandaki günün düzeltmesi hesaplanıyor mu? (d_katman: bitince gövdeler yeniden yazılacak)
+  window.cakismaSurer = function () {
+    return !!isci && !(sonIstenen in SONUC) && !!(zaman || kosan);
+  };
   window.cakismaGider = function (fs) {
     if (!window.polygonClipping || !fs || fs.length < 2) return esGider(fs);
     var a = anahtarKur(fs);

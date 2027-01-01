@@ -39,6 +39,46 @@ self.onmessage = function (e) {
   try { self.postMessage({ is: e.data.is, d: coz(e.data.g) }); }
   catch (er) { self.postMessage({ is: e.data.is, hata: String(er) }); }
 };
+// Kesişim yalnız VAR MI diye sorulur (sonucu kullanılmaz) ⇒ kutusu ötekinin hiçbir poligonuna
+// değmeyen poligon girmez, cevap aynıdır. YASLAMA-HIZ-3012: çiftlerin çoğu komşu iki büyük
+// gövdedir ve kesişmez; süre bütün dünyadaki adaların taranmasına gidiyordu.
+var KUTU = new WeakMap();
+function polKutu(p) { var k = KUTU.get(p); if (!k) KUTU.set(p, k = bbox([p])); return k; }
+function deger(a, b) { return a[2] >= b[0] && b[2] >= a[0] && a[3] >= b[1] && b[3] >= a[1]; }
+function kesisim(k, kk, b, bk) {
+  k = k.filter(function (p) { return deger(polKutu(p), bk); });
+  b = b.filter(function (p) { var q = polKutu(p); return deger(q, kk) && k.some(function (r) { return deger(polKutu(r), q); }); });
+  k = k.filter(function (p) { var q = polKutu(p); return b.some(function (r) { return deger(polKutu(r), q); }); });
+  // Her gövdenin ötekinin kutusu dışındaki zinciri kısaltılır (HIZ2-0101): ortak alan iki kutunun
+  // kesişimindedir, orada bütün kenarlar aynen durur ⇒ "var mı" cevabı değişmez.
+  var o = [Math.max(kk[0], bk[0]), Math.max(kk[1], bk[1]), Math.min(kk[2], bk[2]), Math.min(kk[3], bk[3])];
+  k = yerel(k, o); b = yerel(b, o);
+  return k.length && b.length ? pc.intersection(k, b) : null;
+}
+// d_katman.js `_dYerel` ile aynı yöntem: kutunun aynı yanında art arda duran köşelerin yalnız ilki ve sonuncusu kalır.
+function yerel(mp, kt) {
+  var pay = 0.01, a = kt[0] - pay, b = kt[1] - pay, c = kt[2] + pay, d = kt[3] + pay, out = [];
+  function yan(k) { return (k[0] < a ? 1 : k[0] > c ? 2 : 0) | (k[1] < b ? 4 : k[1] > d ? 8 : 0); }
+  function kis(r) {
+    var n = r.length, y = [r[0]], i = 0;
+    if (n < 60) return r;
+    while (i < n - 1) {
+      var ort = yan(r[i]) & yan(r[i + 1]), j = i + 1;
+      while (ort && j < n - 1 && (ort & yan(r[j + 1]))) ort &= yan(r[++j]);
+      y.push(r[j]); i = j;
+    }
+    return y;
+  }
+  mp.forEach(function (p) {
+    var q = [];
+    for (var ri = 0; ri < p.length; ri++) {
+      var r = kis(p[ri]);
+      if (r.length >= 4) q.push(r); else if (!ri) return;      // dış halka kutuya hiç değmiyor
+    }
+    if (q.length) out.push(q);
+  });
+  return out;
+}
 function coz(g) {
   var c = g.map(function (x) { return x.c; });
   var bs = c.map(function (k) { return k ? bbox(k) : null; });
@@ -57,7 +97,7 @@ function coz(g) {
       var k = ONBELLEK[anahtar];
       if (k === undefined) {
         try {
-          var kes = pc.intersection(c[kucuk], c[buyuk]);
+          var kes = kesisim(c[kucuk], bs[kucuk], c[buyuk], bs[buyuk]);
           k = (kes && kes.length) ? pc.difference(c[buyuk], c[kucuk]) : null;
         } catch (er) { k = null; }
         ONBELLEK[anahtar] = k;
