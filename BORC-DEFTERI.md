@@ -4849,3 +4849,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-650 (01.01.2027, HAVVA, harita gezisi): m-027158 (Puerto Cabello, 1823): teslim günü Kasım olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-651 (01.01.2027, HAVVA, harita gezisi): m-014975 ve m-014976 (Chiloé, 1826): Tantauco Antlaşması 14 ve 15 Ocak diye iki gün yazılmış, doğrusu 18-19 Ocak olabilir; ilkinin kaynağı yalnız Britannica, ikincisinin sayfası doğrulanmamış. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-652 (01.01.2027, HAVVA, harita gezisi): m-039158 (Küba, 1899): kaynağı yalnız Britannica 1911, kurala göre sayılmaz. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-653 (01.01.2027, HAVVA, harita gezisi): m-030520 ve m-030519 (Goa, 1961): kaynakları yalnız Vikipedi ve haber sitesi. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-654 (01.01.2027, HAVVA, harita gezisi): m-030277 (Sudan, 1956): kaynağı Vikipedi ve "TDV 'Sudan'". Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-655 (01.01.2027, HAVVA, harita gezisi): m-030303 (Sudan, 1956): Halil hükûmetinin Temmuz 1956'da kurulduğu teyitsiz, madde 1 Ocak'ta duruyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-656 (01.01.2027, HAVVA, harita gezisi): m-018558 (Faroe, 1948): iç özerklik atlasta sahip değişimi sayılıyor; Danimarka'ya bağlılık gösterilmeli mi. Dış kaynak denenmedi.
