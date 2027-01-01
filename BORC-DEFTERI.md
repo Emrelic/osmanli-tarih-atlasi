@@ -6336,10 +6336,20 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-AFRIKA1912B-0101-9 (denenmedi): Habeş şehirlerinin 1941'de kurtuluş günleri; 51 noktanın işgali Gondar'ın teslimine (27 Kasım 1941) bağlı.
 - [ ] B-AFRIKA1912B-0101-10 (açılamadı): m-030943, 21 Ekim 1974 Lourenço Marques olayları ve ölü sayısı; Cahen makalesi (impactum-journals.uc.pt) bağlantı vermedi.
 - [ ] B-AFRIKA1912B-0101-11 (bulunamadı): Fulbert Youlou'nun ilk devlet başkanlığı bilgisi silinen m-030460'taydı; kaynağı zayıf olduğundan m-018658'e taşınmadı.
-- [ ] B-AFRIKA1912B-0101-12 (gelmedi): EMRELIC 341-425; bu pakette yok. UMIT 271-340 AFRIKA1912C-0101’de işlendi.
+- [x] B-AFRIKA1912B-0101-12 (KAPANDI): EMRELIC 341-525 AFRIKA1912D-0101’de, UMIT 271-340 AFRIKA1912C-0101’de işlendi.
 
 ### AFRIKA1912C-0101 (1 Ocak 2027)
 - [ ] B-AFRIKA1912C-0101-1 (açılamadı): Puntland'ın ilan günü; m-031941 1 Ağustos 1998 der, Crisis Group'un 5 Mayıs 1998'i yalnız arama özetinde görüldü (crisisgroup.org 403). Seçilen varsayılan: Puntland haritada ayrı sahip değildir, toprak Somali Cumhuriyeti'nde kalır.
 - [ ] B-AFRIKA1912C-0101-2 (denenmedi): Praslin ve öteki Seyşel adaları için nokta ve kaynak.
 - [ ] B-AFRIKA1912C-0101-3 (denenmedi): 1977-1978 Somali işgalinin Ogaden ve Somali çölü noktalarındaki günleri; 1941 sonrası İngiliz askerî idaresi de bu iki noktada `isg:` olarak yazılı değil (B-ERITRE-SOMALI-3012-2 ile aynı). Seçilen varsayılan: işgal yazılmadı, sahip Verder ile aynı. 1908 kısmı KAPANDI: Hertslet III, s. 1223, md. IV. Verder, Kebrî Dehar, Gode, Kelâfo ve Dolo Odo'nun Habeşistan başlangıcı hâlâ 1897-01-01 (ayrı iş).
 - [ ] B-AFRIKA1912C-0101-4 (okunmadı): Ondangva'nın Güney Afrika'ca işgal günü; Shiweda «1915» der, atlas Kvanyama'nın sonu olan 6 Şubat 1917'yi kullanıyor (B-338 ile aynı soru; Hayes okunmadı). Günü çekmek ovambo künyesi ve Ondjiva ile birlikte ayrı iştir.
+
+### AFRIKA1912D-0101 (1 Ocak 2027)
+- [ ] B-AFRIKA1912D-0101-1 (denenmedi): Cabo Juby'nin (Tarfaya) 1912-1916 sahibi; 27 Kasım 1912 antlaşması ile 1916 İspanyol yerleşmesi arasında harita boş.
+- [ ] B-AFRIKA1912D-0101-2 (bu turda aranmadı): Cabo Juby'nin Fas'a fiilî devir günü; harita 10 Nisan 1958, antlaşma 1 Nisan, bir aktarım 19 Mayıs (m-030365 notu).
+- [ ] B-AFRIKA1912D-0101-3 (karar gerekir): Cezayir'in sahipliği 3 mü 5 Temmuz 1962'de mi değişmeli; Fransa'nın tanıma bildirisi 3 Temmuz günlü (okundu). Seçilen varsayılan: harita 5 Temmuz'da kaldı (76 nokta).
+- [ ] B-AFRIKA1912D-0101-4 (açılamadı): Mandera (Kenya) noktası; Syracuse 202, Warwick tezi bağlantı vermedi. Natural Earth koordinatı Somali tarafını gösteriyor.
+- [ ] B-AFRIKA1912D-0101-5 (denenmedi): Doğu Transvaal'da Güney Afrika noktası (Middelburg ya da Barberton); Svaziland boyalı kopuk adanın sebebi bu boşluk olabilir.
+- [ ] B-AFRIKA1912D-0101-6 (koordinat bulunamadı): Qacha's Nek noktası; kaynağı var (Lagden 1909, II, 1904 sayımı), ama Natural Earth koordinatı Güney Afrika tarafına düşüyor.
+- [ ] B-AFRIKA1912D-0101-7 (denenmedi): Tibesti bölge noktasının 1914-1919 sahibi; B-AFRIKA1912B-0101-8 ile birlikte ele alınmalı.
+- [ ] B-AFRIKA1912D-0101-8 (hüküm verilemedi): EMRELIC'in iki boyasız karesi: tubu-tibesti 1913-01-01#1 ve yukari-volta-burkina 1960-08-05#1.
