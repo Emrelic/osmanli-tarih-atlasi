@@ -3447,3 +3447,12 @@ Omar Bongo'nun ölümü: D. Ehazouambela, Cahiers d'études africaines 206-207 (
 
 ## Ç-BORC-AFRIKA-METIN-0101-169 (m-943203, 1 Ocak 2027)
 Balša III'ün mirası (1421): TDV «karadag»: Zeta'yı miras olarak Sırp despotuna bıraktı · D. Papović, Radovi ZHP 53/2 (2021), s. 47-67: Despot Stefan'ın vâris atandığına dair kesin dönem kaynağı yok. DURUM: AÇIK (başlık tarafsız yazıldı; iki görüş metinde duruyor).
+
+## Ç-BATI2-0101-1 — Nancy’nin ilk Fransız işgalinin sonu: 1661 / 1663 (1 Ocak 2027, DUZELT-BATI2-0101)
+1661 Vincennes Antlaşması dükalığı iade etti · Parisot II s. 56: Fransızlar Nancy’de «jusqu’au mois d’août 1663» kaldı. KARAR: isg bitişi 1663-08 (fiilî boşaltma), antlaşma metinde. DURUM: KAPALI.
+
+## Ç-BATI2-0101-2 — Elmina’nın İngiltere’ye geçişi: 1871 / 1872 (1 Ocak 2027, DUZELT-BATI2-0101)
+Claridge: sözleşme 25 Şubat 1871, onay 17 Şubat 1872, teslim 6 Nisan 1872. KARAR: sahiplik imza günüyle, teslime kadar isg hollanda. DURUM: KAPALI.
+
+## Ç-BATI2-0101-3 — Perth ve Dumfries’in geri alınışı: 1312 / 1313 (1 Ocak 2027, DUZELT-BATI2-0101)
+Hume Brown I s. 127: 1311 Linlithgow’dan sonra Perth, Roxburgh, Dumfries, Edinburgh «in rapid succession», yıl ayrılmaz. KARAR: 1313 (yıl, beyanlı); ikinci kaynak okunmadı. DURUM: AÇIK.

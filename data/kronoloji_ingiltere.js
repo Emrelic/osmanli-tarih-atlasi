@@ -184,11 +184,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"I. Edward, İskoç kralı John Balliol'un Fransa ile ittifak kurmasına karşılık İskoçya'ya girdi; Berwick şehrinin yağmalanması ve büyük bir katliamla başlayan sefer birkaç ay içinde Balliol'u tahttan indirdi. İskoç bağımsızlık savaşlarının (1296-1357) ilk perdesidir.",
   kaynak:"The Kings and Queens of Britain (OUP), «John Balliol» https://www.oxfordreference.com/display/10.1093/acref/9780199559220.001.0001/acref-9780199559220-e-47 — «Hostilities began in March 1296, but after Edward sacked Berwick» ; el-kitabi", yer_kon:[55.7715,-2.0031], ic_not_t:"gün yalnız güvensiz kaynakta: 1296-03-30; güvenilir kaynağın tarihi: 1296-03; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-007838","toprak":false,  t:"1297-09-11", b:"Stirling Köprüsü Savaşı — Wallace İngilizleri yendi", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","savas","iskocya","ingiltere","konu-askeri","konu-imar","konu-ulastirma"],
-  yer_id:"",
-  d:"William Wallace ve Andrew Moray komutasındaki İskoç kuvvetleri, dar Stirling köprüsünde geçişi bekleyen İngiliz ordusunu ağır bir yenilgiye uğrattı. Zafer, İskoç direnişini bölgesel bir ayaklanmadan ulusal bir harekete dönüştürdü.",
-  kaynak:"A Dictionary of British History (OUP), «Stirling Bridge, battle of» https://www.oxfordreference.com/display/10.1093/acref/9780191758027.001.0001/acref-9780191758027-e-3282 — «On 11 September 1297 a large English army ... was caught by William Wallace» ; el-kitabi", yer_kon:[56.1289,-3.933] },
 
 { kimlik:"m-007846","toprak":false,  t:"1298-07-22", b:"Falkirk Savaşı — I. Edward Wallace'ı yendi", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["askeri","savas","iskocya","ingiltere","konu-askeri"],

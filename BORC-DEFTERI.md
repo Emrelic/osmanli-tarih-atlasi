@@ -5978,3 +5978,27 @@ Hüküm listesi: `denetim/DUZELTME-ITALYA-0101.tsv` · motor işleri: `denetim/M
 - [ ] B-BIRLESIK16-0101-JAPON1573 (1.01.2027, denenmedi): 1573-08-15 kırılması 25 Japon noktasında birden yazılı; m-011564 yalnız Kyoto'yu anar. Kyoto dışındaki 24 yer maddede adıyla geçmiyor ve kendi tanıkları yok: Hiraizumi, Aizu-Wakamatsu, Dazaifu, Edo, Funai, Gifu, Hakata, Hakodate, Himeji, Kagoşima, Kamakura, Kanazawa, Kumamoto, Matsumae, Nagazaki, Nara, Niigata, Odawara, Okayama, Osaka, Sakai, Sunpu, Tsuşima, Yamaguchi. Gün de teyitsiz (bkz. B-DUZELT-ASYA-METIN-0101-6).
 - [ ] B-BIRLESIK16-0101-HETUALA (1.01.2027): 2s açığı, Hetu Ala (Xinbin) 1616-02-17. Maddesi var (m-012148, ikizi m-025521), ama `kronoloji_cin.js` Değişmez 2 evreninde değil. Madde evrendeki bir dosyaya taşınmalı ya da evren genişletilmeli; yapılmadı.
 - [ ] B-BIRLESIK16-0101-SARDINYA1720 (1.01.2027, denenmedi): 2 Eylül 1720'de ada devri üç maddede: m-013306 («Avusturya'dan»), m-013308 («İspanya'dan … doğdu») ve unvan için m-013304. İlk ikisi aynı olay gibi; «İspanya'dan» ifadesi m-013306 ile çelişiyor. Birleştirme kararı verilmedi.
+
+## DUZELT-BATI2-0101 (KASA’nın Batı Avrupa 2 bulguları, 1 Ocak 2027, dal duzelt-bati2-0101)
+Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MOTOR-LISTE-BATI2-0101.md`
+- [ ] B-BATI2-0101-01 (okunmadı): satır 7 (m-038797, m-038806) — Elmina kıyıda tek nokta; iç bölge hinterland dolgusu motor işidir (MOTOR-LISTE).
+- [ ] B-BATI2-0101-02 (okunmadı): satır 9 (m-014712) — madde tabanda düzelmiş; Middelburg’un 1809 İngiliz ve 1813-14 Fransız işgal günleri okunmadı (Blok IV yalnız 26 Aralık 1809 çekilişini verir).
+- [ ] B-BATI2-0101-03 (okunmadı): satır 26 (m-022261) — Bouillon: koordinat hazır (GeoNames 49.79324, 5.06703); La Tour d’Auvergne dükalığının künyesi ve boyası yok (MOTOR-LISTE).
+- [ ] B-BATI2-0101-04 (okunmadı): satır 35 (m-008820, m-008826) — Nevers ve Rethel 1384: Treccani EI «nevers» Burgonya hanedanını doğrular; 1404 sonrası küçük kolun (Nevers kontları) günleri ve toprağın hangi renkte kalacağı okunmadı.
+- [ ] B-BATI2-0101-05 (okunmadı): satır 44 (m-024732) — Dijon ve Mâcon 1477: krallık fiefi olarak tahta dönüş günü tutuldu; fiilî giriş günü (Şubat 1477) ve isg ayrımı okunmadı.
+- [ ] B-BATI2-0101-06 (okunmadı): Tournai 1513-09-19..1518 İngiliz işgali isg olarak yazılmadı: kayıt duzelt-postit3-0101 dalında değişti, iki dal birleşince eklenmeli (Pirenne III; 1518 yalnız yıl).
+- [ ] B-BATI2-0101-07 (denenmedi): Yeni nokta adayları: Béthune, Saint-Dié, Péronne, Abbeville, Saint-Quentin, Bouillon.
+- [ ] B-BATI2-0101-08 (okunmadı): Brüksel ve öteki Belçika kentleri 1792-11..1793-03 Fransız işgali günleri; Liège’in 1793’te boşaltıldığı gün.
+- [ ] B-BATI2-0101-09 (okunmadı): Curaçao’nun fiilî iade günleri (1803 ve 1816); R. Jordaan tezinin yalnız tanıtım sayfası açıldı.
+- [ ] B-BATI2-0101-10 (okunmadı): Lille 1297-1302 ve Douai 1297-1302, 1710-1712, 1914-1918 işgal günleri.
+- [ ] B-BATI2-0101-11 (okunmadı): Brugge Matinleri 18 Mayıs 1302 günü: Pirenne I yalnız «venredi» der; Gent ve Brugge’ye 1300 giriş günleri.
+- [ ] B-BATI2-0101-12 (okunmadı): Bar-le-Duc ve Lunéville: 1281-1431 kontluk dönemi, 1453-1485 Bar’ın ayrılığı, 1633-1661 işgali; Épinal 1444-1466 Fransa koruması.
+- [ ] B-BATI2-0101-13 (okunmadı): Venlo 1580’ler, 1632-1637, 1702-1715 el değiştirmeleri; 1830 ve 1940-45 kent günleri.
+- [ ] B-BATI2-0101-14 (okunmadı): Glasgow ve Inverness 1304-1308 sonrası İngiliz garnizonu; 1298-1303 arası beş kent; Perth 1332-1339.
+- [ ] B-BATI2-0101-15 (okunmadı): Nijmegen ve Arnhem’in 1672 teslim ve 1674 boşaltma günleri; Gelre 1477-1492 Habsburg dönemi.
+- [ ] B-BATI2-0101-16 (okunmadı): Arras’ın 1477 alınış günü; Nancy’ye 1633 giriş günü (taramada rakam bozuk, atlas 25 Eylül).
+- [ ] B-BATI2-0101-17 (okunmadı): Man 1313-1333 arasında kimin elinde olduğu (Moore s. 192-193: çekişmeli).
+- [ ] B-BATI2-0101-18 (okunmadı): Kotte ve Sitavaka’nın 1796 öncesi durumu ve kentlere ayrı giriş günleri; isg başlangıcı Kolombo teslimidir.
+- [ ] B-BATI2-0101-19 (bulunamadı): m-012348 (Bonaire, Aruba, Sint Eustatius 1636) için Britannica 1911 yerine akademik kaynak; Treccani «Curaçao» yalnız kısmen karşılıyor.
+- [ ] B-BATI2-0101-20 (açılamadı): dbnl.org 429 ve militarymaps.rct.uk 403 verdi, ikinci istek gönderilmedi.
+- [ ] B-BATI2-0101-21 (denenmedi): Épinal, Lunéville, Bar-le-Duc, Douai, Venlo 1940-1945 işgal uçlarını adıyla anan madde yok; uçlar komşu kayıttan beyanlı.
