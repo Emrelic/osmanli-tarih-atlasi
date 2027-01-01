@@ -4906,3 +4906,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-707 (01.01.2027, HAVVA, harita gezisi): m-026480 ve m-014045 (Merv, 1785): veride şehir aynı gün Buhara'ya geçiyor, maddeler Merv'i anmıyor; alınış yılı kaynakla bulunmalı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-708 (01.01.2027, HAVVA, harita gezisi): m-027149 (Brezilya, 1822): Dom Pedro'nun imparator oluşu yalnız Britannica'ya dayanıyor; akademik teyit gerekiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-709 (01.01.2027, HAVVA, harita gezisi): m-027952 ve m-027954 (Paraguay, 1870): toprağın Brezilya'ya katılışı yalnız Britannica'ya dayanıyor ve 1872 antlaşmasından önceye yazılmış. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-710 (01.01.2027, HAVVA, harita gezisi): m-028965 (Kiev, 1918): bağımsızlık ilanı 22 Ocak mı, 25 Ocak mı; maddede takvim beyanı yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-711 (01.01.2027, HAVVA, harita gezisi): m-017302 (Harkov, 1918): şehrin Almanlarca alınışı 8 Nisan olabilir, veride 19 Nisan. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-712 (01.01.2027, HAVVA, harita gezisi): m-018715 ve m-018716 (Lahic, Mukallâ, Seyûn, 1967): sultanlıklar 30 Kasım'dan önce, Ağustos-Ekim'de düşmüş olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-713 (01.01.2027, HAVVA, harita gezisi): Kırım, 1918 (Sivastopol, Akmescid): veride kesintisiz Sovyet Rusya; Alman işgali ve Kırım hükûmeti dönemi eksik olabilir. Dış kaynak denenmedi.
