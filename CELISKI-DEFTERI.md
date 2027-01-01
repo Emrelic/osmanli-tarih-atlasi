@@ -3424,6 +3424,9 @@ Kalgan: 26 Ağustos 1937 (IMTFE, haritanın dayanağı) · 27 Ağustos (Japan Ye
 ## Ç-POSTIT2-0101-2 — Çin 1945: işgalin bitişi genel teslim mi, bölge teslimi mi (1 Ocak 2027)
 Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık 1945 (中国受降档案, saac.gov.cn). KARAR: bölge töreninin günü yazıldı (Pekin, Jinan ve Qingdao’da kullanılan ölçüt); Xuzhou ve Jiujiang buna göre düzeldi. DURUM: KAPANDI.
 
+## Ç-POSTIT2-0101-5 — Bhamo 1942’de ne gün alındı (1 Ocak 2027)
+3 Mayıs 1942 (Royal Institute of International Affairs, Chronology of the Second World War, 1947, s. 123, İngiliz) · 3 Mayıs (The Japan Year Book 1942-43 günlüğü, Japon) · 4 Mayıs (M. H. Williams, Chronology 1941-1945, CMH Pub 11-1, ABD ordusu). Üçü de okundu. KARAR: birbirinden bağımsız iki kaynakla 3 Mayıs; Katha ve Namkham Bhamo’nun gününü izler. DURUM: KAPANDI.
+
 ## Ç-POSTIT2-0101-4 — Veracruz’un 1867’de teslimi (1 Ocak 2027)
 27 Haziran (La guerre du Mexique, s. 198-199) · 28 Haziran (Niox, bölüm özeti). KARAR: madde 27 Haziran; haritada dönem imparatorluk künyesinin son günü 21 Haziran’da kapanır. DURUM: AÇIK.
 

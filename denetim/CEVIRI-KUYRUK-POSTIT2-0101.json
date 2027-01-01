@@ -253,7 +253,7 @@
     "gun"
    ],
    "b": "Çin'deki Japon orduları bölge bölge teslim oldu",
-   "d": "Nanking'deki genel teslimden sonra Japon orduları bulundukları bölgelerde ayrı törenlerle silah bıraktı: 4 Eylül 1945'te Amoy, 13 Eylül'de Taiyuan ve Datong çevresi, 14'ünde Nanchang ve Jiujiang, 15'inde Changsha ve Hengyang, 16'sında Kanton, 18'inde Wuchang ve Huangzhou, 20'sinde Xinyang çevresi, 22'sinde Zhengzhou, Kaifeng ve Anyang, 24'ünde Xuzhou, Haizhou ve Anqing, 28'inde Swatow, Chaozhou, Hohhot ve Baotou, 10 Ekim'de Tientsin, Baoding, Zhengding ve Handan.",
+   "d": "Nanking'deki genel teslimden sonra Japon orduları bulundukları bölgelerde ayrı törenlerle silah bıraktı: 4 Eylül 1945'te Zhejiang ve Amoy bölgesi, 13 Eylül'de Taiyuan ve Datong çevresi, 14'ünde Nanchang ve Jiujiang, 15'inde Changsha ve Hengyang, 16'sında Kanton, 18'inde Wuchang ve Huangzhou, 20'sinde Xinyang çevresi, 22'sinde Zhengzhou, Kaifeng ve Anyang, 24'ünde Xuzhou, Haizhou ve Anqing bölgesi, 28'inde Swatow, Chaozhou, Hohhot ve Baotou, 10 Ekim'de Tientsin, Baoding, Zhengding ve Handan.",
    "gun": "16 Eylül 1945"
   },
   {
@@ -319,8 +319,8 @@
     "gun"
    ],
    "b": "Japonlar Mandalay'ı ve Kuzey Burma'yı aldı",
-   "d": "Japonlar 19 Nisan 1942'de Yenangyaung petrol sahasını, 29 Nisan'da Burma Yolu'nun başındaki Lashio'yu aldı. Nisan sonunda Mandalay, Ava, Meiktila, Pagan ve Pakokku, mayıs başında Shwebo, Katha, Bhamo, Namkham ve Mrauk U çevresi ellerine geçti. Myitkyina 8 Mayıs'ta, Kengtung 28 Mayıs'ta alındı; Çin'e giden kara yolu kapandı.",
-   "gun": "30 Nisan 1942"
+   "d": "Japonlar 19 Nisan 1942'de Yenangyaung petrol sahasını, 29 Nisan'da Burma Yolu'nun başındaki Lashio'yu aldı. İngilizler ve Çinliler 1 Mayıs'ta Mandalay'ı boşalttı, şehir aynı gün Japonların eline geçti. Meiktila, Ava, Pagan ve Pakokku çevresi bu günlerde, Bhamo 3 Mayıs'ta alındı; mayıs başında Shwebo, Katha, Namkham ve Mrauk U çevresi de işgal edildi. Myitkyina 8 Mayıs'ta, Kengtung 28 Mayıs'ta alındı; Çin'e giden kara yolu kapandı.",
+   "gun": "1 Mayıs 1942"
   },
   {
    "kimlik": "m-385230",
@@ -451,7 +451,7 @@
     "gun"
    ],
    "b": "Ural ve Sibirya şehirleri Kolçak yönetimine geçti",
-   "d": "18 Kasım 1918 Omsk darbesiyle Direktuvar'ın yerini Amiral Kolçak aldı. Yekaterinburg, Zmeinogorsk, Minusinsk ve İlimsk gibi Direktuvar'a bağlı şehirler onun yönetimine girdi.",
+   "d": "18 Kasım 1918 Omsk darbesiyle Direktuvar'ın yerini Amiral Kolçak aldı. Yekaterinburg, Ufa, Zmeinogorsk, Minusinsk ve İlimsk gibi Direktuvar'a bağlı şehirler onun yönetimine girdi.",
    "gun": "18 Kasım 1918"
   },
   {
@@ -473,7 +473,7 @@
     "gun"
    ],
    "b": "Kolçak'ın ordusu Ufa'yı aldı",
-   "d": "Kolçak'ın bahar taarruzunda Ufa 13 Mart 1919'da Beyazların eline geçti. İlerleyiş ilkbaharda buzların çözülmesiyle durdu.",
+   "d": "Kolçak'ın bahar taarruzunda Ufa 13 Mart 1919'da yeniden Beyazların eline geçti. İlerleyiş ilkbaharda buzların çözülmesiyle durdu.",
    "gun": "13 Mart 1919"
   },
   {
@@ -682,7 +682,7 @@
     "gun"
    ],
    "b": "Oaxaca Fransızlara teslim oldu",
-   "d": "Porfirio Díaz'ın savunduğu Oaxaca kuşatmadan sonra 8 Şubat 1865'te düştü. Mitla, Zaachila ve Tilantongo yöreleri imparatorluğa geçti.",
+   "d": "Porfirio Díaz'ın savunduğu Oaxaca kuşatmadan sonra 8 Şubat 1865'te düştü. Şehir ile Mitla, Zaachila ve Tilantongo yöreleri imparatorluğa geçti.",
    "gun": "8 Şubat 1865"
   },
   {
@@ -781,7 +781,7 @@
     "gun"
    ],
    "b": "Porfirio Díaz Oaxaca'yı geri aldı",
-   "d": "Miahuatlán zaferinden sonra Porfirio Díaz 30 Ekim 1866'da Oaxaca'yı aldı. Mitla, Zaachila ve Tilantongo yöreleri cumhuriyete döndü.",
+   "d": "Miahuatlán zaferinden sonra Porfirio Díaz 30 Ekim 1866'da Oaxaca'yı aldı. Şehir ile Mitla, Zaachila ve Tilantongo yöreleri cumhuriyete döndü.",
    "gun": "30 Ekim 1866"
   },
   {
@@ -836,7 +836,7 @@
     "gun"
    ],
    "b": "Golok boyları Qing'e bağlandı",
-   "d": "Yukarı Sarı Irmak'taki Tibetli Golok boylarının beyleri 1721'de Qing hanedanına bağlandı ve yüzbaşı unvanı aldı. Bugünkü Madoi ve Maqên yöresinde yönetim yine yerel beylerin elinde kaldı.",
+   "d": "Yukarı Sarı Irmak'taki Tibetli Golok boylarının beyleri 1721'de Qing hanedanına bağlandı ve yüzbaşı ve binbaşı unvanları aldı. Bugünkü Madoi ve Maqên yöresinde yönetim yine yerel beylerin elinde kaldı.",
    "gun": "1721 [yalnız yıl]"
   },
   {
@@ -858,7 +858,7 @@
     "gun"
    ],
    "b": "Gwadar Umman'a katıldı",
-   "d": "Kalat Hanı 1784'te Gwadar'ı kendisine sığınan Umman şehzadesi Seyyid Sultan'a bırakmıştı. Seyyid Sultan 1792'de Maskat'ta tahtı ele geçirince liman Umman'a katıldı ve 166 yıl onun elinde kaldı.",
+   "d": "Kalat Hanı 1784'te Gwadar'ı kendisine sığınan Umman şehzadesi Seyyid Sultan'a bırakmıştı. Seyyid Sultan 1792'de Maskat'ta tahtı ele geçirince liman Umman'a katıldı ve 166 yıl Umman'da kaldı.",
    "gun": "1792 [yalnız yıl]"
   },
   {
@@ -871,6 +871,28 @@
    "b": "Pakistan Gwadar'ı Umman'dan satın aldı",
    "d": "Pakistan, Mekran kıyısındaki Gwadar'ı 8 Eylül 1958'de Umman sultanından satın aldı. Liman 1792'den beri Umman'a bağlıydı.",
    "gun": "8 Eylül 1958"
+  },
+  {
+   "kimlik": "m-385280",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Çekoslovak Lejyonu Ufa'ya girdi",
+   "d": "Volga'dan doğuya ilerleyen Çekoslovak Lejyonu Temmuz 1918'in ilk haftasında Ufa'ya ulaştı ve şehir Sovyet yönetiminden çıktı. 8 Eylül'de burada toplanan Ufa Devlet Konferansı'nda Samara ve Omsk hükümetleri ortak bir yönetim kurmak için görüştü.",
+   "gun": "Temmuz 1918 başı"
+  },
+  {
+   "kimlik": "m-385281",
+   "alan": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "b": "Kızıl Ordu Ufa'yı aldı",
+   "d": "Kızıl Ordu 1918'in son gününde Ufa'yı Kolçak'ın birliklerinden aldı. Şehir iki buçuk ay sonra yeniden el değiştirdi.",
+   "gun": "31 Aralık 1918"
   }
  ],
  "yer_adi": [
