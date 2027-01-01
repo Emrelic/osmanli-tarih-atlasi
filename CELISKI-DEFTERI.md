@@ -3343,3 +3343,15 @@ Stankiewicz 2022 s. 44 dn. 7 (okundu): «8 lutego 1813 roku Warszawa była już 
 
 ## Ç-DOGU-0101-9 — Litvanya-Moskova ateşkesi 1537: 17 / 18 Şubat (1 Ocak 2027, DUZELT-DOGU-AVRUPA-0101)
 Kolankowski 1936 s. 232 (okundu): 17 Şubat · Temushev 2009 s. 138-139 (önceki oturum okudu): 18 Şubat. KARAR: 18 Şubat kaldı (konuya özel monografi); üçüncü kaynak DENENMEDİ. AÇIK.
+
+## Ç-AMERIKA-0101-1 — Sitka'daki Rus karakolunun yıkılışı 1802: Ocak / Haziran (1 Ocak 2027, DUZELT-AMERIKA-0101)
+NPS Sitka (okundu): yalnız 1802 · eski künye maddesi m-026732: 1 Haziran, kaynaksız. KARAR: yıl düzeyi, 1802-01-01. AÇIK (B-AMERIKA-0101-02).
+
+## Ç-AMERIKA-0101-2 — Jamestown 1607: 13 / 23 Mayıs (1 Ocak 2027, DUZELT-AMERIKA-0101)
+Encyclopedia Virginia (okundu): 13 Mayıs, Jülyen · atlas m-012061: 23 Mayıs, Gregoryen. KARAR: aynı gün; 1582 sonrası Gregoryen kuralıyla 23 Mayıs. KAPANDI.
+
+## Ç-AMERIKA-0101-3 — Batı Yerleşimi'nin terki: 1342 / 1350 / 1360 (1 Ocak 2027, DUZELT-AMERIKA-0101)
+Silinen mükerrerler: 1350 ve dolayı 1342 · m-008572 kaynağı: yaklaşık 1360. KARAR: harita 1360'ta kalır, metin yaklaşıklığı söyler. Üçüncü kaynak DENENMEDİ. AÇIK.
+
+## Ç-AMERIKA-0101-4 — Şili'nin el değiştirmesi: 12 Şubat 1817 / 12 Şubat 1818 (1 Ocak 2027, DUZELT-AMERIKA-0101)
+LoC Chile: A Country Study 8 (okundu): Chacabuco, 12 Şubat 1817, Santiago geri alındı · atlas künyesi: cumhuriyet bağımsızlık ilanıyla 1818. KARAR: harita değişmedi. AÇIK (B-AMERIKA-0101-21).
