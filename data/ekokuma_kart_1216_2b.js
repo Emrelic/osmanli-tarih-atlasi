@@ -60,7 +60,7 @@ window.EKOKUMA_KART_1216_2B = [
   "tur": "savas",
   "baslik": "Fort Jesus: yapımından Umman kuşatmasına",
   "olay": [
-   "1698-12-13|Fort Jesus'un düşüşü — Portekiz çağının sonu, Svahili kıyısının Umman nüfuzuna girmesi"
+   "1698-12-13|Fort Jesus düştü: Mombasa Umman'ın eline geçti"
   ],
   "kisa": "Mombasa'daki Fort Jesus 1593-95'te Portekizlilerce yapıldı; 1696-98 kuşatmasının ardından Portekizliler çıkarıldı.",
   "metin": "Britannica 1911'e göre Mombasa kalesi 1593-1595'te Portekizlilerce yapıldı ve 'Jesus Kalesi' diye bilinir. Umman imamının üç yıl süren kuşatması 1696-98 arasındadır ve Portekiz garnizonu çok az kişiye inmiştir. Madde, 1728-29'da kısa bir Portekiz dönüşünden sonra Portekizlilerin Maskat Araplarınca kesin olarak çıkarıldığını da yazar. Düşüş günü EB'de yoktur.",

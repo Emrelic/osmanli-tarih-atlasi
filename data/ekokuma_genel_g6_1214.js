@@ -89,7 +89,7 @@ window.EKOKUMA_GENEL_G6_1214 = [
 
 { id:"tartisma-venezuela-5-temmuz-1811-bildiri-mi-acta-mi", tur:"tartisma",
   baslik:"Venezuela bağımsızlığı hangi gün? 5 Temmuz'da oy, 7 Temmuz'da Acta, 14 Temmuz'da ilan",
-  olay:["1811-07-05|Venezuela bağımsızlık bildirisi — Güney Amerika'nın ilk cumhuriyeti"],
+  olay:["1811-07-05|Venezuela bağımsızlığını ilan etti"],
   kisa:"Meşhur «Acta de la Independencia» 5 Temmuz 1811 tarihini taşır, ama o gün oy verilip bağımsızlık ilan edildi; Acta metni ertesi gün yazılıp 7'sinde onaylandı ve imzalar çoğu kaynağın söylediğinden sonra atıldı.",
   metin:"Pérez Vila'ya göre kurucu Kongre'de oylama 5 Temmuz 1811 öğleden sonra 14.30 civarında bitti ve başkan «bağımsızlığın ilan edildiğini» duyurdu; aynı günün akşam oturumunda bir Acta yazılması kararlaştırıldı, görev Juan Germán Roscio ile Kongre sekreteri Francisco Isnardi'ye verildi. Acta 7 Temmuz'da okunup onaylandı, 8'inde Yürütme'ye sunuldu ve 14 Temmuz pazar günü bando, top atışı ve bayrakla «yayımlandı»; metin yine de «5 Temmuz» tarihli basıldı, Pérez Vila'ya göre imza günü büyük ihtimalle 7 Temmuz'dur. Meşhur Lovera ve Tovar y Tovar tabloları «Acta'nın imzalanışı»nı 5 Temmuz'da gösterir; Pérez Vila bunun tarihî gerçekle birebir uymadığını yazar.",
   kesinlik:"tartismali",

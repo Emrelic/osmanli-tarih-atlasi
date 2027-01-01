@@ -214,7 +214,6 @@ KRONOLOJI_BALKAN	1484-01-01	Cetinje Manastırı kuruldu	dayanak: standart akadem
 KRONOLOJI_BALKAN	1490-01-01	Đurađ Crnojević babasının yerine geçti	dayanak: standart akademik kaynak.
 KRONOLOJI_BALKAN	1493-01-01	Đurađ Crnojević, Balkanlar'ın ilk Kiril matbaasını Cetine'de kurdu	'do početka 1493' hazırlık
 KRONOLOJI_BALKAN	1493-01-01	Đurađ Crnojević, Balkanlar'ın ilk Kiril matbaasını Cetine'de kurdu	gün kaynakta okunmadı — atlas günü teyitsiz]
-KRONOLOJI_BALKAN	1496-01-01	Đurađ Crnojević Venedik'e kaçtı, yerine kardeşi Stefan Osmanlı'nın onayıyla geçti	dayanak: standart akademik kaynak.
 KRONOLOJI_BALKAN	1528-01-01	İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu	sancak sonu) [yalnız yıl/ay teyitli
 KRONOLOJI_BALKAN	1528-01-01	İskender Bey öldü, Karadağ Sancağı İşkodra'ya bağlı özerk birim oldu	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_BALKAN	1697-01-01	Danilo I Petrović-Njegoš vladika seçildi — kalıtsal piskopos-prenslik başladı	madde 1697 [tarih çelişkili
@@ -1668,7 +1667,7 @@ KRONOLOJI_DOGU_AFRIKA	1505-08-14	Mombasa'nın top ateşiyle yağmalanması	gün 
 KRONOLOJI_DOGU_AFRIKA	1513-01-02	Portekizlilerin Dehlek'e çıkışı	"geri dönen Diego Lopes de Sequeira kumandasındaki Portekiz kuvvetleri Dehlek'i işgal edip yaktılar (1520)"
 KRONOLOJI_DOGU_AFRIKA	1530-01-01	Kilve tarihinin João de Barros tarafından tercümesi — 'Kilve Kroniği'	"Uman Kültür Bakanlığı ise aynı nüshayı es-Selve fî aḫbâri Kilve adıyla bastırdı (1985)"
 KRONOLOJI_DOGU_AFRIKA	1594-01-01	Mombasa adasının Portekiz ile sultan arasında ikiye bölünmesi	"1596'da sultana ... gümrük gelirlerinin üçte birinden yararlanma imkânı tanındı"
-KRONOLOJI_DOGU_AFRIKA	1698-12-13	Fort Jesus'un düşüşü — Portekiz çağının sonu, Svahili kıyısının Umman nüfuzuna girmesi	gün data/devletler.js `svahili-sehirleri` künyesinden devralındı
+KRONOLOJI_DOGU_AFRIKA	1698-12-13	Fort Jesus düştü: Mombasa Umman'ın eline geçti	gün data/devletler.js `svahili-sehirleri` künyesinden devralındı
 KRONOLOJI_DOGU_AFRIKA	1331-01-02	İbn Battûta'nın Sultan Ebû Bekir b. Ömer dönemindeki Makdişu'yu ziyareti	"XIV-XV. yüzyıl: Makdişu tarihinin en refah bulduğu zaman dilimi"
 KRONOLOJI_DOGU_AFRIKA	1585-01-02	Makdişu'nun Emîr Ali Bey eliyle Osmanlı Devleti'ne bağlanması	"XVI. yüzyıl: Muzaffer Sülâlesi — yönetim bu hanedan eline geçmiştir"
 KRONOLOJI_DOGU_AFRIKA	1700-01-01	Ecuran Sultanlığı'nın dağılması ve Geledi ile yerel sultanlıkların doğuşu	data/devletler.js `somali` künyesi: "Ecuran Sultanlığı dağıldı, yerine Geledi ve diğer yerel sultanlıklar kuruldu"
@@ -3052,7 +3051,7 @@ KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1891-09-01	Japonya Volkan (Kazan) Adaları'nı,
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1891-09-01	Japonya Volkan (Kazan) Adaları'nı, Iwo Jima dahil, ilhak etti	30.12.2026: Kotobank «硫黄島» (日本大百科全書): «1891年9月の勅令第190号» ile Japon toprağı — ay teyidi (Eylül 1891)
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1891-09-01	Japonya Volkan (Kazan) Adaları'nı, Iwo Jima dahil, ilhak etti	gün metinde yok.
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1939-02-10	Japon deniz kuvvetleri Hainan'a çıktı; Haikou 10 Şubat 1939'da alındı, ada Japon işgaline girdi	ikincil teyit
-KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1945-09-02	Japonya'nın genel teslimi: Kuril adaları Sovyet, Ogasawara ve Volkan adaları ABD, Hainan Çin Cumhuriyeti denetimine geçti	adalardaki fiilî devir günleri ayrıca teyitsiz.
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1945-09-02	Japonya'nın genel teslimi: Kuril, Ogasawara ve Volkan adaları ile Hainan Japonya'nın elinden çıktı	adalardaki fiilî devir günleri ayrıca teyitsiz.
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1946-02-02	SSCB Yüksek Sovyeti Divanı kararnamesiyle Kuril adaları ve Güney Sahalin RSFSR'ye katıldı	akademik teyit aranacak
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1968-06-26	ABD, Ogasawara ve Volkan (Iwo Jima) adalarının yönetimini Japonya'ya iade etti	nippon.com, 'Ogasawara Islands: 50 Years After Reversion' (2018, ikincil)
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1919-06-28	Versay Antlaşması (md. 119, md. 156): Almanya Pasifik adaları ve Kiaochow (Qingdao) üzerindeki haklarından vazgeçti; Japon işgali (1914) hukuken Japon yönetimine döndü	«ARTICLE 156. Germany renounces, in favour of Japan, all her rights, title and privileges particularly those concerning 
@@ -3141,8 +3140,8 @@ KRONOLOJI_SINIR_AFRIKA	1894-05-05	İngiltere ile İtalya Somali'deki nüfuz böl
 KRONOLOJI_SINIR_AFRIKA	1862-03-11	Fransa Danakil reislerinden Obok’u satın aldı	atlasta kayıtlı)
 KRONOLOJI_SINIR_AFRIKA	1889-03-10	Yohannes’in ölümüyle Şeva Kralı Menelik imparatorluğa geçti	ölüm günü: UNESCO GHA VII ve Encyclopaedia Aethiopica (m-016396 kaydındaki okuma)
 KRONOLOJI_SINIR_AFRIKA	1897-01-01	Fransızlar Gurma ülkesinin işgalini tamamladı	gün teyitsiz]
-KRONOLOJI_SINIR_AFRIKA	1915-01-01	Portekiz yönetimi Angola’nın iç kesimlerine yayıldı, Matamba krallığı sona erdi	kuzeyde, Kongo bölgesindeki direniş 1915’e kadar sürdü (BEYANLI YAKLAŞIKLIK: kaynak Matamba’yı adıyla anmaz)
-KRONOLOJI_SINIR_AFRIKA	1885-02-27	Almanya, Usagara ve çevresini himayesine aldı: Kilosa, Mpvapva ve Morogoro	okundu 01.01.2027)
+KRONOLOJI_SINIR_AFRIKA	1915-01-01	Portekiz yönetimi Angola’nın iç kesimlerine yayıldı	kuzeyde, Kongo bölgesindeki direniş 1915’e kadar sürdü (BEYANLI YAKLAŞIKLIK: kaynak Matamba’yı adıyla anmaz)
+KRONOLOJI_SINIR_AFRIKA	1885-02-27	Almanya, Usagara ve çevresini himayesine aldı	okundu 01.01.2027)
 KRONOLOJI_SINIR_AKDENIZ3	-0412-01-01	Archelaos Pella’yı Makedonya’nın başkenti yaptı (MÖ 413-399 arası)	t: «Conquistata di Romani (168 a.C.)»
 KRONOLOJI_SINIR_AKDENIZ3	-0412-01-01	Archelaos Pella’yı Makedonya’nın başkenti yaptı (MÖ 413-399 arası)	«A. continuò a essere una città importante anche dopo l'occupazione romana»
 KRONOLOJI_SINIR_AKDENIZ3	-0699-01-01	I. Perdikkas Argead hanedanını kurdu; ilk başkent Aigai (geleneksel, MÖ VII. yy)	f künye yüzyıl işaretidir)
@@ -3410,7 +3409,7 @@ KRONOLOJI_SINIR_ASYA	1354-01-01	Phagmodrupa Tibet'in yönetimini ele geçirdi	a�
 KRONOLOJI_SINIR_ASYA	1354-01-01	Phagmodrupa Tibet'in yönetimini ele geçirdi	kronoloji: «1358 Byang-chub rGyal-mtshan of Phag-mo-gru (1302-1364) formally takes over power from Sa-skya.»
 KRONOLOJI_SINIR_ASYA	1552-01-01	Hasanüddin Demak'tan ayrıldı, Bentem bağımsız sultanlık oldu	onun döneminde bağımsız oldu
 KRONOLOJI_SINIR_ASYA	1856-03-24	Nepal–Tibet savaşı antlaşmayla bitti: Tibet yıllık vergi ödemeyi kabul etti	bu dalda okunmadı)
-KRONOLOJI_SINIR_ASYA	1859-04-20	Lizbon Antlaşması: Timor’da ilk Hollanda–Portekiz sınırı	gün: Marques dos Santos, O sistema jurídico de Timor-Leste (FD-ULisboa
+KRONOLOJI_SINIR_ASYA	1859-04-20	Lizbon Antlaşması: Timor’da Hollanda–Portekiz sınırı	gün: Marques dos Santos, O sistema jurídico de Timor-Leste (FD-ULisboa
 KRONOLOJI_SINIR_ASYA	1864-06-16	Rus ordusu Evliya-Ata'yı hücumla aldı — kale Hokand Hanlığı'ndan çıktı	içindekiler)
 KRONOLOJI_SINIR_ASYA	1920-07-03	Japonya kuzey Sahalin'i işgal edeceğini ilan etti	kotobank.jp/word/尼港事件 (改訂新版 世界大百科事典
 KRONOLOJI_SINIR_ASYA	1920-07-03	Japonya kuzey Sahalin'i işgal edeceğini ilan etti	01.01.2027 okundu): «日本政府は7月3日，同事件の解決の保障として北樺太の占領を宣言し同地への出兵が行われた»
@@ -3424,6 +3423,7 @@ KRONOLOJI_SINIR_ASYA	1450-01-01	Cihan Şah Bayburt, Kiğı ve Kelkit vadisini de
 KRONOLOJI_SINIR_ASYA	1392-01-01	Dilâver Han Malva’yı Dhâr’dan yönetiyordu	1401: Imperial Gazetteer of India XVII (Oxford 1908), «Mālwā», s. 103
 KRONOLOJI_SINIR_ASYA	1644-11-11	Qing ordusu Taiyuan’ı aldı	juan 233 (Yechen)
 KRONOLOJI_SINIR_ASYA	1674-05-25	Chaozhou garnizonu Qing’e başkaldırdı	juan 474
+KRONOLOJI_SINIR_ASYA	1677-06-03	Shang Zhixin teslim oldu, Kanton Qing’e döndü	juan 474: «命之信襲平南親王»
 KRONOLOJI_SINIR_ASYA	1676-03-01	Shang Zhixin Kanton’da Wu Sangui’ye katıldı	juan 6 (Kangxi 15, 4. ay)
 KRONOLOJI_SINIR_ASYA	1802-07-20	Nguyễn Ánh Thăng Long'a girdi: Tây Sơn yönetimi sona erdi	AY-TAKVIMI-3012
 KRONOLOJI_SINIR_ASYA	1674-04-21	Geng Jingzhong Fujian'da Qing'e başkaldırdı	AY-TAKVIMI-3012
@@ -3748,8 +3748,6 @@ KRONOLOJI_SINIR_BENELUX	1795-10-01	Stavelot–Malmedy, Limburg ve Lüksemburg do
 KRONOLOJI_SINIR_BENELUX	1813-11-30	Prens Willem'in Scheveningen'e çıkışı: Leiden, Delft ve Arnhem bağımsız Hollanda'ya döndü	atlas sınır kronolojisi 1813-11-30 (Arnhem, Lahey)
 KRONOLOJI_SINIR_BENELUX	1813-11-30	Prens Willem'in Scheveningen'e çıkışı: Leiden, Delft ve Arnhem bağımsız Hollanda'ya döndü	ikincil
 KRONOLOJI_SINIR_BENELUX	1813-11-30	Prens Willem'in Scheveningen'e çıkışı: Leiden, Delft ve Arnhem bağımsız Hollanda'ya döndü	SINIR-BENELUX
-KRONOLOJI_SINIR_BENELUX	1814-05-04	Carnot Anvers’i Müttefiklere teslim etti	ikincil
-KRONOLOJI_SINIR_BENELUX	1814-05-04	Carnot Anvers’i Müttefiklere teslim etti	SINIR-BENELUX
 KRONOLOJI_SINIR_BENELUX	1814-05-30	Paris Antlaşması: Kuzey Brabant Fransız yönetiminden çıktı	napoleon-empire.org, First Peace of Paris tam metin
 KRONOLOJI_SINIR_BENELUX	1814-05-30	Paris Antlaşması: Kuzey Brabant Fransız yönetiminden çıktı	historion.iovan.net (Blok) — «Done at Paris, the 30th of May, in the year of our Lord 1814. / Holland, placed under the 
 KRONOLOJI_SINIR_BENELUX	1890-11-23	III. Willem öldü: Lüksemburg Hollanda tacından ayrıldı	monarchie.lu (Luxembourg Grand-Ducal Court), 'History of the Nassau dynasty' — «until 1890, when the Grand Ducal crown r
@@ -3801,7 +3799,7 @@ KRONOLOJI_SINIR_BENELUX	1810-07-09	Doğu Frizya Hollanda ile birlikte Fransa'ya 
 KRONOLOJI_SINIR_BENELUX	1813-11-01	Prusya Doğu Frizya'yı geri aldı	gün teyidi ikincil)
 KRONOLOJI_SINIR_BENELUX	1815-06-09	Viyana Nihai Senedi: Doğu Frizya Hannover'e verildi	gün teyidi ikincil)
 KRONOLOJI_SINIR_BEYLIK3012	1391-01-01	Alaşehir (Philadelphia) Osmanlı'ya geçti	bugün açılmadı): 1391'de fethedilinceye kadar Türklerin eline geçmeyen tek Bizans şehri
-KRONOLOJI_SINIR_BEYLIK3012	1455-10-31	Yeni Foça Osmanlı’ya geçti: Cenevizlilerin şap tekeli sona erdi	ayrıca Balard, La Romanie génoise
+KRONOLOJI_SINIR_BEYLIK3012	1455-10-31	Yeni Foça Osmanlı’ya geçti	ayrıca Balard, La Romanie génoise
 KRONOLOJI_SINIR_BIT3012	1644-03-16	Li Zicheng'in ordusu Taiyuan'ı aldı: Ming idaresi sona erdi	ay kaynakla uyumlu, takvim tablosuyla ayrıca doğrulanmadı
 KRONOLOJI_SINIR_BIT3012	1149-10-01	VI. Ermengol IV. Ramon Berenguer'le Lleida'yı fethetti; Lleida ortak lordluk oldu	co-lordship of Lleida lasted until 1236»
 KRONOLOJI_SINIR_BURGUND_SEPTIMANIA	0462-01-01	Narbonne: Vizigotlar şehre yerleşti, Roma yönetimi sona erdi (Septimania'nın başlangıcı)	castalialibrary.substack.com özeti): Theodoric II, Agrippinus'un çağrısıyla Gotları Narbonne'a yerleştirdi (462)
@@ -3813,9 +3811,9 @@ KRONOLOJI_SINIR_CIN_MS317	1367-12-03	Yizhou Xu Da'ya kapılarını açtı; Ju, H
 KRONOLOJI_SINIR_CIN_MS317	1367-12-20	Xu Da Yidu'yu aldı; Linzi ve Jiaozhou Ming'e geçti	01.01.2027 okundu): «大將軍徐達師克益都…遂徇下壽光、臨淄、昌樂、高苑等縣，及濰膠、博興等州»
 KRONOLOJI_SINIR_CIN_MS317	1367-12-26	Kong Xixue Qufu'da Ming ordusunu karşıladı	01.01.2027 okundu): «孔希學，聞大軍至，率曲阜縣尹孔希章…迎見興祖於軍門…兗州以東州縣皆來降»
 KRONOLOJI_SINIR_CIN_MS317	1367-12-28	Jinan savaşmadan Ming'e teslim oldu	01.01.2027 okundu): «大將軍徐達至濟南…平章達朵兒只進巴等，以城降»
-KRONOLOJI_SINIR_CIN_MS317	1367-12-28	Hu Tingrui Fujian'ın kuzey kapısı Shaowu'yu aldı	01.01.2027 okundu): «征南將軍胡廷瑞至邵武，元將軍李宗茂以城降»
+KRONOLOJI_SINIR_CIN_MS317	1367-12-28	Hu Tingrui Shaowu'yu aldı	01.01.2027 okundu): «征南將軍胡廷瑞至邵武，元將軍李宗茂以城降»
 KRONOLOJI_SINIR_CIN_MS317	1367-12-30	Mizhou (Zhucheng) savunucusu Shao Li Xu Da'ya teslim oldu	01.01.2027 okundu): «密州守將邵禮，詣徐達降»
-KRONOLOJI_SINIR_CIN_MS317	1368-01-16	Dengzhou ve Laizhou Ming'e teslim oldu; Yantai kıyısı el değiştirdi	01.01.2027 okundu): «元登州守將董卓…萊州守將安然遣李榮及福山等縣官，各奉圖、籍來降»
+KRONOLOJI_SINIR_CIN_MS317	1368-01-16	Dengzhou ve Laizhou Ming'e teslim oldu	01.01.2027 okundu): «元登州守將董卓…萊州守將安然遣李榮及福山等縣官，各奉圖、籍來降»
 KRONOLOJI_SINIR_CIN_MS317	1368-01-18	Tang He denizden gelip Fuzhou'yu aldı	01.01.2027 okundu): «庚午，征南將軍湯和率師克福州»
 KRONOLOJI_SINIR_CIN_MS317	1368-01-24	Laiyang Fu Youde'ye teslim oldu	01.01.2027 okundu): «參政傅友德兵至萊陽，世家寶詣軍門降»
 KRONOLOJI_SINIR_CIN_MS317	1368-02-09	Ming ordusu Jianning'i (Jian'ou) aldı	01.01.2027 okundu): «壬辰，克建寧。時征南將軍胡廷美督兵攻建寧益急»
@@ -3823,7 +3821,7 @@ KRONOLOJI_SINIR_CIN_MS317	1368-02-20	Tingzhou ve Quanzhou'nun şehirleri Ming'e 
 KRONOLOJI_SINIR_CIN_MS317	1368-04-09	Ming donanması Chaozhou'ya vardı; He Zhen Guangdong'un mühürlerini gönderdi	01.01.2027 okundu): «征南將軍廖永忠舟師至潮州，何真遣其都事劉克佐詣軍門，上其印章并所部圖籍»
 KRONOLOJI_SINIR_CIN_MS317	1368-04-18	He Zhen teslim oldu, Kanton ve Guangdong Ming'e geçti	01.01.2027 okundu): «征南將軍廖永忠至廣州之東莞縣，何真率官屬迎見»
 KRONOLOJI_SINIR_CIN_MS317	1368-04-18	He Zhen teslim oldu, Kanton ve Guangdong Ming'e geçti	01.01.2027 okundu): «辛丑…廖永忠師至廣州，元守臣何真降，廣東平»
-KRONOLOJI_SINIR_CIN_MS317	1368-05-07	Junzhou, Xuzhou ve Chenzhou komutanları teslim oldu; Xinzheng Ming'e geçti	01.01.2027 okundu): «元福昌守帥知院張興、鈞州守將哈剌魯、守許州右丞謝孚、陳州知院楊崇各遣人詣大將軍送款»
+KRONOLOJI_SINIR_CIN_MS317	1368-05-07	Junzhou, Xuzhou ve Chenzhou komutanları Ming'e teslim oldu	01.01.2027 okundu): «元福昌守帥知院張興、鈞州守將哈剌魯、守許州右丞謝孚、陳州知院楊崇各遣人詣大將軍送款»
 KRONOLOJI_SINIR_CIN_MS317	1368-05-26	Wuzhou savaşmadan Ming'e kapılarını açtı	01.01.2027 okundu): «兵至梧州境，元達魯花赤拜住率官吏父老迎降»
 KRONOLOJI_SINIR_CIN_MS317	1368-06-20	Hainan ve Leizhou'nun Yuan komutanları Ming'e bağlandı	01.01.2027 okundu): «元海南、海北道元帥羅福等遣使來降，海南分府元帥陳乾富亦相繼歸附»
 KRONOLOJI_SINIR_CIN_MS317	1368-06-20	Hainan ve Leizhou'nun Yuan komutanları Ming'e bağlandı	01.01.2027 okundu): «六月…甲辰，海南、海北諸道降»
@@ -3848,7 +3846,7 @@ KRONOLOJI_SINIR_CIN_MS317	1372-07-03	Feng Sheng Gansu koridorunu açtı; Ganzhou
 KRONOLOJI_SINIR_CIN_MS317	1372-07-03	Feng Sheng Gansu koridorunu açtı; Ganzhou (Zhangye) Ming'e geçti	01.01.2027 okundu): «治甘州路。洪武五年十一月置甘肅衛»
 KRONOLOJI_SINIR_CIN_MS317	1373-01-24	Xining Ming muhafızlığı oldu	01.01.2027 okundu): «乃改西寧州為衛，以喃哥為指揮»
 KRONOLOJI_SINIR_CIN_MS317	1404-02-12	Ming, Dunhuang'da Shazhou muhafızlığını kurdu	01.01.2027 okundu): «元為沙州路…永樂二年，酋長困即來、買住率眾來歸。命置沙州衛，授二人指揮使»
-KRONOLOJI_SINIR_CIN_MS317	1369-01-09	Xu Da Taiyuan'ı aldı; Kuokuo Temür Gansu'ya kaçtı, Shanxi Ming denetimine girdi	WebFetch aracıyla okundu)
+KRONOLOJI_SINIR_CIN_MS317	1369-01-09	Xu Da Taiyuan'ı aldı; Köke Temür Gansu'ya kaçtı, Shanxi Ming denetimine girdi	WebFetch aracıyla okundu)
 KRONOLOJI_SINIR_CIN_MS317	1369-04-12	Xu Da Fengyuan'a (Xi'an) ulaştı, Yuan komutanı Zhang Sidao kaçtı	WebFetch aracıyla okundu)
 KRONOLOJI_SINIR_CIN_MS317	1369-09-22	Xu Da Qingyang'ı aldı, Zhang Liangchen idam edildi, Shaanxi'nin geri kalanı Ming'e geçti	WebFetch aracıyla okundu)
 KRONOLOJI_SINIR_CIN_MS317	1369-09-22	Xu Da Qingyang'ı aldı, Zhang Liangchen idam edildi, Shaanxi'nin geri kalanı Ming'e geçti	koordinat: Qingyang (standart coğrafî değer)
@@ -3878,7 +3876,7 @@ KRONOLOJI_SINIR_CIN_MS317	1382-01-15	Ming, Wumeng ve Jianchang'da vilayet kurdu	
 KRONOLOJI_SINIR_CIN_MS317	1639-01-01	Sunid ve Abaga boyları Qing'e katıldı	01.01.2027 okundu): «冬，騰機思、叟塞各率屬自喀爾喀來歸»
 KRONOLOJI_SINIR_CIN_MS317	1639-01-01	Sunid ve Abaga boyları Qing'e katıldı	01.01.2027 okundu): «崇德四年，額齊格諾顏多爾濟自喀爾喀來歸»
 KRONOLOJI_SINIR_CIN_MS317	1644-01-06	Li Zicheng'in birlikleri Yulin, Ningxia ve Qingyang'ı aldı	01.01.2027 okundu): «丁巳，李自成陷榆林…寧夏、慶陽相繼陷»
-KRONOLOJI_SINIR_CIN_MS317	1644-04-25	Pekin düşünce güneydeki Ming şehirleri direnişi sürdürdü	01.01.2027 okundu): «自成歸西安，復遣賊陷漢中，降總兵趙光遠»
+KRONOLOJI_SINIR_CIN_MS317	1644-04-25	Pekin düştü; güneydeki Ming toprakları Güney Ming'e kaldı	01.01.2027 okundu): «自成歸西安，復遣賊陷漢中，降總兵趙光遠»
 KRONOLOJI_SINIR_CIN_MS317	1644-08-02	Li Zicheng'in birlikleri Hanzhong'u aldı	01.01.2027 okundu): «自成歸西安，復遣賊陷漢中，降總兵趙光遠，進略保寧»
 KRONOLOJI_SINIR_CIN_MS317	1658-06-28	Qing ordusu Guiyang'a girdi	01.01.2027 okundu): «甲子，官軍復沅靖，進取貴陽、平越、鎮遠等府»
 KRONOLOJI_SINIR_CIN_MS317	1658-06-28	Qing ordusu Guiyang'a girdi	01.01.2027 okundu): «兩軍會貴陽，進忠遁去»
@@ -3908,8 +3906,8 @@ KRONOLOJI_SINIR_CIN_MS317	1674-03-01	Sichuan Wu Sangui'ye katıldı	01.01.2027 o
 KRONOLOJI_SINIR_CIN_MS317	1674-03-01	Sichuan Wu Sangui'ye katıldı	01.01.2027 okundu): «提督鄭蛟麟，總兵譚弘、吳之茂反四川»
 KRONOLOJI_SINIR_CIN_MS317	1659-03-07	Ming ordusu Dali'de yenildi, Yongli Birmanya sınırına kaçtı	01.01.2027 okundu): «After the Ming troops were defeated at Tali, Yunnan (March 7), Chu Yu-lang fled the next day to T‘e
 KRONOLOJI_SINIR_CIN_MS317	1659-03-07	Ming ordusu Dali'de yenildi, Yongli Birmanya sınırına kaçtı	01.01.2027 okundu): «取騰越，追至南甸，乃振旅自永昌、大理、姚安還…及景東、蒙化、麗江、東川、鎮雄諸土司，先後來降»
-KRONOLOJI_SINIR_CIN_MS317	1659-01-25	Wu Sangui Yunnan'ı Qing adına aldı — Güney Ming'in son toprağı elden gitti	01.01.2027 okundu)
-KRONOLOJI_SINIR_CIN_MS317	1659-01-25	Wu Sangui Yunnan'ı Qing adına aldı — Güney Ming'in son toprağı elden gitti	01.01.2027 okundu): «庚子，多尼克雲南，以捷聞»
+KRONOLOJI_SINIR_CIN_MS317	1659-01-25	Qing ordusu Kunming'i aldı, Yunnan Qing idaresine geçti	01.01.2027 okundu)
+KRONOLOJI_SINIR_CIN_MS317	1659-01-25	Qing ordusu Kunming'i aldı, Yunnan Qing idaresine geçti	01.01.2027 okundu): «庚子，多尼克雲南，以捷聞»
 KRONOLOJI_SINIR_CIN_MS317	1673-12-28	Üç Vasal İsyanı başladı: Wu Sangui Kunming'de ayaklandı	01.01.2027 okundu): «吳三桂反，殺雲南巡撫朱國治，貴州提督李本深、巡撫曹申吉俱降賊，總督甘文焜死之»
 KRONOLOJI_SINIR_CIN_MS317	1673-12-28	Üç Vasal İsyanı başladı: Wu Sangui Kunming'de ayaklandı	01.01.2027 okundu): «遣馬寶將兵前驅向貴陽，李本深謀應之»
 KRONOLOJI_SINIR_CIN_MS317	1674-03-26	Wu Sangui Changsha'yı aldı	01.01.2027 okundu): «甲寅，吳三桂陷長沙，副將黃正卿叛應之，旁陷衡州»
@@ -4263,7 +4261,7 @@ KRONOLOJI_SINIR_DOGU_500_1281	1644-04-25	Ming Hanedanı egemenliği sona erdi; y
 KRONOLOJI_SINIR_DOGU_500_1281	1644-06-06	Qing Hanedanı (Mançu) egemenliğine geçti — Leshou	açıldı, okundu): «己丑，大軍抵燕京，故明文武諸臣士庶郊迎五里外。睿親王多爾袞入居武英殿。»
 KRONOLOJI_SINIR_DOGU_500_1281	1644-06-06	Qing Hanedanı (Mançu) egemenliğine geçti — Leshou	«八月丙辰朔…戊辰，免景州、河間、阜城、青縣本年額賦。» (Hejian Shunzhi 1/8’de Qing idaresinde) | BEYANLI YAKLAŞIKLIK: Hejian’ın Qing’e geçiş günü 
 KRONOLOJI_SINIR_DOGU_500_1281	1912-02-12	Son imparator Puyi tahttan çekildi: Qing hanedanı sona erdi, Çin Cumhuriyeti'ne geçildi	açıldı, okundu): «特率皇帝將統治權公諸全國，定為共和立憲國體» — «宣統三年十二月二十五日 中華民國元年（1912年）2月12日» | BEYANLI YAKLAŞIKLIK: 1937–45 Japon işgali 
-KRONOLOJI_SINIR_DOGU_500_1281	1949-10-01	Çin Halk Cumhuriyeti egemenliğine geçti — Leshou	açıldı, okundu): «一九四九年十月一日 … 宣告中華人民共和國的成立，並決定北京爲中華人民共和國的首都。» | BEYANLI YAKLAŞIKLIK: Hebei’nin fiilî KKP denetimi 1947–O
+KRONOLOJI_SINIR_DOGU_500_1281	1949-10-01	Çin Halk Cumhuriyeti kuruldu, başkenti Pekin oldu	açıldı, okundu): «一九四九年十月一日 … 宣告中華人民共和國的成立，並決定北京爲中華人民共和國的首都。» | BEYANLI YAKLAŞIKLIK: Hebei’nin fiilî KKP denetimi 1947–O
 KRONOLOJI_SINIR_DOGU_500_1281	0842-01-01	Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz — Yarlung	açıldı, okundu): «from the death of Srong-brtsan-sgam-po in 650 until the murder of Glang-dar-ma about 842 there was a s
 KRONOLOJI_SINIR_DOGU_500_1281	0842-01-01	Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz — Yarlung	«Within a short time Ral-pa-can’s brother and successor, Glang-dar-ma … suffered the same fate. There was no acknowledge
 KRONOLOJI_SINIR_DOGU_500_1281	0842-01-01	Tibet İmparatorluğu (Tubo / Yarlung) egemenliği sona erdi; yerin sahibi belirsiz — Yarlung	«But about 866 civil war broke out on such a scale»
@@ -4424,7 +4422,7 @@ KRONOLOJI_SINIR_GUNEY_G8	1390-01-01	Lukeni lua Nimi, Kongo Krallığı'nı kurdu
 KRONOLOJI_SINIR_GUNEY_G8	1394-01-01	Nşare Bamum krallığını kurdu	devletler.js “bamum” künye kronolojisi (kaynak: kamerun — TDV gövdesi okundu. TDV kamerun Fumban'ı önemli şehir sayar, k
 KRONOLOJI_SINIR_GUNEY_G8	1394-01-01	Nşare Bamum krallığını kurdu	1394 hânedan başlangıcı akademik dayanaktır.)
 KRONOLOJI_SINIR_GUNEY_G8	1400-01-01	Oyo-Ile'de Yoruba krallığı kuruldu	devletler.js “oyo-imparatorlugu” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standart 
-KRONOLOJI_SINIR_GUNEY_G8	1405-01-01	Aïr Tuaregleri Agadez Sultanlığı’nı kurdu	metin okunmadı)
+KRONOLOJI_SINIR_GUNEY_G8	1405-01-01	Aïr Tuareglerinin Agadez Sultanlığı ortaya çıktı	metin okunmadı)
 KRONOLOJI_SINIR_GUNEY_G8	1428-01-01	Tenochtitlan, Texcoco ve Tlacopan Üçlü İttifak'ı kurdu	devletler.js “aztek-imparatorlugu” künye kronolojisi (kaynak: bulunamadı — TDV'de müstakil maddesi yok, dayanak: standar
 KRONOLOJI_SINIR_GUNEY_G8	1430-01-01	Lupaqa lideri Cari, İnka ile gizli ittifakı sayesinde Colla ordusunu Paucarcolla'da yendi	devletler.js “colla-krallik” künye kronolojisi (kaynak: Maria Rostworowski, History of the Inca Realm (cev. Iceland), Ca
 KRONOLOJI_SINIR_GUNEY_G8	1430-01-01	Lupaqa lideri Cari, İnka ile gizli ittifakı sayesinde Colla ordusunu Paucarcolla'da yendi	devletler.js “lupaqa-krallik” künye kronolojisi (kaynak: Maria Rostworowski, History of the Inca Realm, Cambridge Univer
@@ -4519,11 +4517,11 @@ KRONOLOJI_SINIR_HALEF_1923_2000	1945-06-29	Sovyetler Birliği-Çekoslovakya antl
 KRONOLOJI_SINIR_HALEF_1923_2000	1946-02-01	Macaristan Cumhuriyeti ilan edildi, Naiplik donemi sona erdi (Budin, Pest, Estergon, Segedin)	1946. évi I. törvénycikk (Magyarország államformájáról), net.jogtar.hu/ezer-ev-torveny?docid=94600001.TV — «Magyarország
 KRONOLOJI_SINIR_HALEF_1923_2000	1946-07-15	Surakarta Özel Bölgesi dondurularak Surakarta (Solo) Endonezya Cumhuriyeti'nin doğrudan idaresine alındı	düz istemciyle açıldı 30.12.2026)
 KRONOLOJI_SINIR_HALEF_1923_2000	1946-07-15	Surakarta Özel Bölgesi dondurularak Surakarta (Solo) Endonezya Cumhuriyeti'nin doğrudan idaresine alındı	aynı yazarın Jurnal Hukum IUS QUIA IUSTUM 20/3 (2013) makalesi okunmadı (403)
-KRONOLOJI_SINIR_HALEF_1923_2000	1946-06-18	Italya Kralligi cumhuriyete donustu: Yargitay referandum sonuclarini kesinlestirdi, Roma ve butun Italya cumhuriyet oldu	dipnot 25: Corte suprema di cassazione, ordinanza 18 giugno 1946, Il Foro Italiano 1944-46, I, coll. 529-537
+KRONOLOJI_SINIR_HALEF_1923_2000	1946-06-18	İtalya Krallığı cumhuriyete dönüştü: Yargıtay referandum sonuçlarını kesinleştirdi	dipnot 25: Corte suprema di cassazione, ordinanza 18 giugno 1946, Il Foro Italiano 1944-46, I, coll. 529-537
 KRONOLOJI_SINIR_HALEF_1923_2000	1947-10-26	Cammu-Keşmir Maharacası Hindistan'a katılma belgesini imzaladı (Srinagar, Cammu, Leh)	bu turda okunmadı)
 KRONOLOJI_SINIR_HALEF_1923_2000	1947-12-15	Saar Anayasasi kabul edildi, Saar Fransa ile ekonomik birlik icinde ozerk protektorat oldu (Saarbrucken)	bpb (Bundeszentrale für politische Bildung), Deutschland Chronik, '15. Dezember 1947' — «politischen Unabhängigkeit des 
 KRONOLOJI_SINIR_HALEF_1923_2000	1948-05-14	Filistin Mandasi sona erdi, Israil Devleti ilan edildi (Kudus bati kesimi, Akka, Yafa)	'the moment of the termination of the Mandate being tonight ... 6th Iyar, 5708 (15th May, 1948)'
-KRONOLOJI_SINIR_HALEF_1923_2000	1949-05-23	Federal Almanya Cumhuriyeti kurulur: Temel Yasa ilan edilir, Batı Almanya'nın Berlin (batı kesimi), Hamburg, Münih, Frankfurt, Köln, Stuttgart vb. Müttefik işgal bölgelerinden yeni devlete geçer	"Mit der Unterzeichnung des Grundgesetzes in Bonn wurde am 23. Mai 1949 die Bundesrepublik Deutschland gegründet."
+KRONOLOJI_SINIR_HALEF_1923_2000	1949-05-23	Federal Almanya Cumhuriyeti kuruldu: Temel Yasa ilan edildi	"Mit der Unterzeichnung des Grundgesetzes in Bonn wurde am 23. Mai 1949 die Bundesrepublik Deutschland gegründet."
 KRONOLOJI_SINIR_HALEF_1923_2000	1950-04-01	Somali'nin eski İtalyan sömürgesi İngiliz askerî idaresinden İtalya'nın BM vesayetine geçer; Mogadişu, Merka, Baydoa vb.	eritre-somali-3012 30.12.2026
 KRONOLOJI_SINIR_HALEF_1923_2000	1950-05-02	Fransa, Çandernagor'u (Chandannagar) fiilen Hindistan Cumhuriyeti'ne devretti.	fiilî devir 2 Mayıs 1950, imza 2 Şubat 1951, yürürlük 9 Haziran 1952)
 KRONOLOJI_SINIR_HALEF_1923_2000	1950-05-02	Fransa, Çandernagor'u (Chandannagar) fiilen Hindistan Cumhuriyeti'ne devretti.	'tam madde metni' kontrol edilmeli.
@@ -4758,6 +4756,7 @@ KRONOLOJI_SINIR_MADDESIZ3012	1343-07-08	Kalisz Barışı: Kujawy ve Dobrzyń top
 KRONOLOJI_SINIR_MADDESIZ3012	1941-04-16	Almanlar Prekmurje'yi Macaristan'a devretti	okupacijskemeje.si (Sloven işgal sınırları araştırma projesi)
 KRONOLOJI_SINIR_MADDESIZ3012	1945-07-09	Fransızlar Pfalz'daki işgal bölgesini devraldı	regionalgeschichte.net, Mainz
 KRONOLOJI_SINIR_MADDESIZ3012	1808-03-02	Rus birlikleri Helsinki'ye girdi	«Kun sotaa ei ollutkaan» (Jyväskylä Üniversitesi yüksek lisans tezi, 2022, URN:NBN:fi:jyu-202206163383)
+KRONOLOJI_SINIR_MADDESIZ3012	1864-02-18	Prusya birlikleri Kolding'i aldı, savaş Danimarka Krallığı'na sıçradı	«De preussisk-østrigske krigsplaner og krigsførelse 1864» (krigsvidenskab.dk): 18 Şubat
 KRONOLOJI_SINIR_MADDESIZ3012	1348-01-01	Olsztyn kuruldu	kuruluş 1348
 KRONOLOJI_SINIR_MADDESIZ3012	1940-06-22	Fransa-Almanya Ateşkesi Rethondes'de (Compiègne ormanı) imzalandı	birincil metin neşri
 KRONOLOJI_SINIR_MADDESIZ3012	1940-06-22	Fransa-Almanya Ateşkesi Rethondes'de (Compiègne ormanı) imzalandı	okundu), «Armistice 1940»: «signé à Rethondes… 18h36 heure d'été allemande»
@@ -5471,20 +5470,19 @@ KRONOLOJI_SINIR_ONCE1281_GERIYE	1215-01-01	Büst: gurlular (şensebânîler) hâ
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1229-01-01	Béziers: fransa krallığı hâkimiyeti başladı (öncesi kaynakta belirsiz)	«Fortificata nel 1289, Richelieu demolì le sue mura nel 1632». Gün yok → yıl
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1229-01-01	Béziers: fransa krallığı hâkimiyeti başladı (öncesi kaynakta belirsiz)	TDV dışı kaynak (elle doğrulama).
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1229-01-01	Béziers: fransa krallığı hâkimiyeti başladı (öncesi kaynakta belirsiz)	VERI-MS1-1281
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Auxerre, Béziers, Carcassonne, Laon, Meaux, Senlis: Fransa Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	«Dinnanzi a Laon avvennero, il 9 e 10 febbraio 1815» — Fransa idaresi tanığı
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Auxerre, Béziers, Carcassonne, Laon, Meaux, Senlis: Fransa Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	sürekliliği beyanlı.
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Auxerre, Béziers, Carcassonne, Laon, Meaux, Senlis: Fransa Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	sürekliliği beyanlı.
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Auxerre, Béziers, Carcassonne, Laon, Meaux, Senlis: Fransa Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	1802 sonrası aynı egemenliğin sürekliliği beyanlıdır (kaynak 1802’yi adıyla verir).
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Auxerre, Béziers, Carcassonne, Laon, Meaux, Senlis: Fransa Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	sürekliliği beyanlı.
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Auxerre, Béziers, Carcassonne, Laon, Meaux, Senlis: Fransa Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	aynı egemenliğin sürekliliği beyanlı.
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Auxerre, Béziers, Carcassonne, Laon, Meaux, Senlis: Fransa Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	aynı egemenliğin sürekliliği beyanlı.
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Auxerre, Béziers, Carcassonne, Laon, Meaux, Senlis: Fransa Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	VERI-MS1-1281
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Auxerre, Béziers, Carcassonne, Laon, Meaux, Senlis: Fransa Krallığı → Fransa (1792 sonrası — Cumhuriyet/İmparatorluk/Restorasyon)	VERI-MS1-1281
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti	«Dinnanzi a Laon avvennero, il 9 e 10 febbraio 1815» — Fransa idaresi tanığı
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti	sürekliliği beyanlı.
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti	sürekliliği beyanlı.
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti	1802 sonrası aynı egemenliğin sürekliliği beyanlıdır (kaynak 1802’yi adıyla verir).
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti	sürekliliği beyanlı.
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti	aynı egemenliğin sürekliliği beyanlı.
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti	aynı egemenliğin sürekliliği beyanlı.
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti	VERI-MS1-1281
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1792-09-22	Krallığın kaldırılmasıyla taşra şehirleri de Fransa Cumhuriyeti’ne geçti	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1240-10-01	Carcassonne: fransa krallığı hâkimiyeti başladı (öncesi kaynakta belirsiz)	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1073-01-01	Mazara del Vallo: sicilya krallığı (norman sicilya kontluğu dahil) hâkimiyeti başladı (öncesi kaynakta belirsiz)	gün yok)
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1073-01-01	Mazara del Vallo: sicilya krallığı (norman sicilya kontluğu dahil) hâkimiyeti başladı (öncesi kaynakta belirsiz)	VERI-MS1-1281
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1282-03-30	Sicilya Akşamı: ada Anjou yönetiminden çıktı	VERI-MS1-1281
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1282-03-30	Sicilya Akşamı: ada Anjou yönetiminden çıktı	VERI-MS1-1281
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1282-03-30	Sicilya Akşamı: ada Anjou yönetiminden çıktı	«il 30 agosto sbarcò a Trapani»
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1282-08-30	Mazara del Vallo, Taormina: Sicilya Krallığı (Aragon/Trinacria) hâkimiyeti başladı	online «riacquistò lo statuto di città demaniale nel 1531». BEYANLI YAKLAŞIKLIK: f, sicilya-aragon künye başlangıcı (Ara
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1282-08-30	Mazara del Vallo, Taormina: Sicilya Krallığı (Aragon/Trinacria) hâkimiyeti başladı	şehir adıyla tek tanık 1675.
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1282-08-30	Mazara del Vallo, Taormina: Sicilya Krallığı (Aragon/Trinacria) hâkimiyeti başladı	VERI-MS1-1281
@@ -5573,7 +5571,7 @@ KRONOLOJI_SINIR_ONCE1281_GERIYE	1221-01-01	Dumbarton: iskoçya krallığı hâki
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1079-01-01	Taormina: sicilya krallığı (norman sicilya kontluğu dahil) hâkimiyeti başladı (öncesi kaynakta belirsiz)	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1311-07-13	Legnano: Visconti Senyörlüğü (Milano) hâkimiyeti başladı	kale yıkım/yapım şehir sahipliğini kanıtlamaz.
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1311-07-13	Legnano: Visconti Senyörlüğü (Milano) hâkimiyeti başladı	VERI-MS1-1281
-KRONOLOJI_SINIR_ONCE1281_GERIYE	1859-06-04	Legnano Avusturya’dan Sardinya-Piyemonte’ye geçti	VERI-MS1-1281
+KRONOLOJI_SINIR_ONCE1281_GERIYE	1859-06-04	Magenta’dan sonra Lombardiya Avusturya’dan Sardinya-Piyemonte’ye geçti	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1861-03-17	Legnano İtalya Krallığı’na girdi	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1101-01-01	Barbastro: aragon tacı hâkimiyeti başladı (öncesi kaynakta belirsiz)	VERI-MS1-1281
 KRONOLOJI_SINIR_ONCE1281_GERIYE	1479-01-19	Barbastro: Aragon Tacı → İspanya (Kastilya-Aragon)	VERI-MS1-1281
@@ -5918,7 +5916,7 @@ KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1368-01-01	Charles Thopia Draç'ı ele ge�
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1392-01-01	Kruya'da Thopia hâkimiyeti sona erdi: George'un ölümüyle kasaba Helena'ya kaldı	hassasiyet: yıl
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1402-01-01	Nikola Thopia Kruya'yı ailesi adına geri aldı	hassasiyet: yıl
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1478-09-01	Osmanlılar Drivasto'yu ve dört gün sonra Leş'i Venedik'ten aldı	30.12.2026 okundu, m-010054 kaynağı): Drivasto 1 Eylül 1478
-KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1571-01-01	Gozzadini ailesi Sifnos'a döndü; Osmanlı'ya haraç ödeyen son Latin beyliği	aile Osmanlı'ya haraç ödeyerek yedi adada (Sifnos, Termiye, Kimolos, Polinos, Folegandros, Gyaros, Sikinos) sürdü, 1617'
+KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1571-01-01	Gozzadini ailesi Sifnos'a döndü ve Osmanlı'ya haraç ödeyerek yerinde kaldı	aile Osmanlı'ya haraç ödeyerek yedi adada (Sifnos, Termiye, Kimolos, Polinos, Folegandros, Gyaros, Sikinos) sürdü, 1617'
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1617-01-01	Gozzadini ailesinin Kiklad adaları Osmanlı yönetimine alındı	aile Osmanlı'ya haraç ödeyerek yedi adada (Sifnos, Termiye, Kimolos, Polinos, Folegandros, Gyaros, Sikinos) sürdü, 1617'
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1415-01-01	Nikola Thopia öldü; Kruya'nın idaresi Osmanlı vasalı Gjon Kastrioti'ye geçti	hassasiyet: yıl
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1968-11-11	Maldivler'de cumhuriyet yeniden ilân edildi: İbrâhim Nâsır ilk cumhurbaşkanı oldu	gün: Maldivler Cumhurbaşkanlığı Ofisi (presidency.gov.mv/PO/FormerPresident/6): «Ibrahim Nasir was sworn in as the first
@@ -6620,6 +6618,7 @@ OLAYLAR_AVMAC_B_1029	1867-05-29	Ausgleich (Uzlaşma): Macar Diyeti 1867:XII say�
 OLAYLAR_AVMAC_B_1029	1867-06-08	Franz Joseph ve Elisabeth Buda'da Macaristan kralı ve kraliçesi olarak taç giydi	klasik monografi, hakemli değil, modern ikinci kaynak okunmadı
 OLAYLAR_AVMAC_C_1029	1918-11-11	İmparator I. Karl devlet işlerine katılmaktan vazgeçtiğini bildirdi (Avusturya için)	Dikkat: GÜN DOĞRULANMADI
 OLAYLAR_AVMAC_C_1029	1918-11-16	Macar Millî Konseyi Macaristan Halk Cumhuriyeti'ni ilân etti — Károlyi önderliğinde monarşi resmen kalktı	cumhuriyet günü yok)
+OLAYLAR_AVMAC_C_1029	1919-03-21	Béla Kun hükûmeti Macar Sovyet Cumhuriyeti'ni ilân etti	önderler 1 Ağustos'ta Avusturya'ya kaçtı
 OLAYLAR_AVMAC_C_1029	1945-04-13	Kızıl Ordu Viyana'yı ele geçirdi — Viyana Savaşı sona erdi	vienna.at 70 Jahre Befreiung
 OLAYLAR_AVMAC_FINAL_1029	1703-01-01	II. Ferenc Rákóczi önderliğinde Habsburg karşıtı Kuruc ayaklanması başladı	1704'te Viyana tehdidi ve Linienwall
 OLAYLAR_AVMAC_FINAL_1029	1703-01-01	II. Ferenc Rákóczi önderliğinde Habsburg karşıtı Kuruc ayaklanması başladı	Dikkat: gün DOĞRULANMADI
@@ -6781,6 +6780,7 @@ OLAYLAR_EK12	1814-02-04	Danzig'de Rus-Prusya ikili iktidarı sona erdi — Napol
 OLAYLAR_EK12	1814-02-04	Danzig'de Rus-Prusya ikili iktidarı sona erdi — Napolyon'un serbest şehri Prusya'ya döndü	kuruluş: '… traktatów … francusko-pruskiego z 9 VII 1807 zawartych w Tylży …'
 OLAYLAR_EK12	1815-05-03	Viyana'da Krakov serbest, bağımsız ve tarafsız şehir ilân edildi	gün: Hertslet No. 14 (künyeden)
 OLAYLAR_EK12	1893-01-01	Bornu, Râbih b. Zübeyr'in hâkimiyetine girdi	'1896'ya kadar ülkenin tamamını ele geçiren ve Dikeo'yu merkez edinen Râbih 1900'de Fransız sömürge ordusu tarafından ma
+OLAYLAR_EK13	1570-01-19	Uluç Ali Paşa'nın Tunus'u alışı — Hafsî-İspanyol düzeninin sonu	düz metni okundu 1.01.2027, sayfa numarası metinde yok): Ekim 1569 yürüyüşü ve «près de Badja» muharebesi
 OLAYLAR_EK13	1505-01-01	Santa Cruz do Cabo de Gué'nin kuruluşu — Agadir'de Portekiz kalesi	in Mogador (Essaouira) in 1506 ... in Mazagão (El Jadida), in 1514»»
 OLAYLAR_EK13	1550-01-01	Arzila'nın boşaltılması — Portekiz kuzey kıyısını daraltıyor	eve.fcsh.unl.pt/pt/lugares/arzila) 1549-1550 verir
 OLAYLAR_EK13	1521-07-27	Portekiz'in Bahreyn'i alışı — Cebrî hâkimiyetinin sonu	gezi-arap7 30.12.2026
@@ -7375,7 +7375,7 @@ OLAYLAR_NAPOLYON_ITALYA_1028	1799-01-23	Partenopa Cumhuriyeti ilan edildi: Frans
 OLAYLAR_NAPOLYON_ITALYA_1028	1799-06-13	Kardinal Ruffo Napoli'yi geri aldı: Partenopa Cumhuriyeti sona erdi, Bourbon yönetimi döndü	künye partenopea-cumhuriyeti (devletler.js, t 1799-06-13)
 OLAYLAR_NAPOLYON_ITALYA_1028	1799-06-13	Kardinal Ruffo Napoli'yi geri aldı: Partenopa Cumhuriyeti sona erdi, Bourbon yönetimi döndü	atlas kronoloji_italya.js:328 aynı gün — ikinci kaynak aranıyor | KAYNAK (okundu, 2026-12-07): Giglioli, Naples in 1799,
 OLAYLAR_NAPOLYON_ITALYA_1028	1808-04-02	Napolyon Marche'yi İtalya Krallığı'na kattı: Ancona Metauro departmanının merkezi oldu	ikincil) — ikinci kaynak aranıyor
-OLAYLAR_NAPOLYON_ITALYA_1028	1807-12-10	Etrurya Krallığı sona erdi: Toskana Fransız işgaline girdi	ikincil — ikinci kaynak aranıyor)
+OLAYLAR_NAPOLYON_ITALYA_1028	1807-12-10	Etrurya Krallığı sona erdi: Toskana Fransız işgaline girdi	«i reali il 10 dicembre 1807 abbandonavano Firenze»
 OLAYLAR_NAPOLYON_ITALYA_1028	1814-07-15	IV. Francesco Modena Dükü olarak yönetime geçti: Este-Habsburg dükalığı restore edildi	«il nuovo duca entrava finalmente in città il 15 luglio» 1814.
 OLAYLAR_NAPOLYON_ITALYA_1028	1814-05-01	Toskana III. Ferdinando adına devralındı: Fransız yönetiminin ardından dükalık geri döndü	storiadifirenze.org (Comune di Firenze), «giugno 1814: esordio della contraddittoria restaurazione lorenese»
 OLAYLAR_NAPOLYON_ITALYA_1028	1128-01-01	Taranto Apulya Dükalığı'ndan Sicilya Krallığı'na geçti (II. Ruggero)	atlas künye apulya-dukaligi t 1128-01-01

@@ -1873,7 +1873,7 @@ window.OLAY_TARAF = {
  "1314-11-29|IV. Philippe öldü; X. Louis (Hutin) Fransa kralı oldu": ["fransa"],
  "1315-01-01|İstanköy'ün (Kos) Saint Jean şövalyelerince alınması": ["rodos-sovalyeleri"],
  "1315-04-28|Memlük ordusu Malatya'ya girdi — şehir İlhanlı'dan Memlük idaresine geçti": ["memluk","ilhanli"],
- "1317-01-09|V. Philippe Reims'te taç giydi (X. Louis'nin ölümünden sonra regent iken, yeğeni I. Jean'ın ölümüyle kendini kral ilan etmişti)": ["fransa"],
+ "1317-01-01|V. Philippe Reims'te taç giydi (X. Louis'nin ölümünden sonra regent iken, yeğeni I. Jean'ın ölümüyle kendini kral ilan etmişti)": ["fransa"],
  "1318-07-25|I. Jacopo da Carrara Padova'nın koruyucu ve valisi seçildi: Padova Komünü tek senyöre geçti": ["padova-komunu","padova-carrara"],
  "1322-01-01|Gazi Çelebi'nin ölümünden sonra Sinop Candaroğulları'na geçti": ["candar","pervane","ilhanli"],
  "1322-01-03|V. Philippe öldü; IV. Charles Fransa kralı oldu": ["fransa"],
