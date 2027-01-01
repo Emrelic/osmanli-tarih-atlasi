@@ -6388,7 +6388,7 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-HAVVABOSLUK-0101-9 (bulunamadı): Palembang 1821 Hollanda işgalinin günü ve kaynağı (Hall yalnız 1825 doğrudan idareyi verir; Andaya 1993 ve Ricklefs 2008 okunmadı); m-014867'nin Ternate sürgünü cümlesi de teyitsiz.
 - [ ] B-HAVVABOSLUK-0101-10 (bulunamadı): Kotawaringin'in 1830 devri; Hall 1817 antlaşmasında adı geçmez.
 - [ ] B-HAVVABOSLUK-0101-11 (bulunamadı): Alor ve Rote'nin 1653'te VOC'a geçişi (Hägerdal 2012 okunmadı).
-- [ ] B-HAVVABOSLUK-0101-12 (denenmedi): Vilnius 1939-45 (litvanya, sovyet-rusya, ostland `s:`) ve Danzig 1939-45 aynı «tanınmayan ilhak `isg:`» ölçütüyle gözden geçirilmeli; kararda adı geçmediği için dokunulmadı.
+- [x] B-HAVVABOSLUK-0101-12 (denenmedi): Vilnius 1939-45 (litvanya, sovyet-rusya, ostland `s:`) ve Danzig 1939-45 aynı «tanınmayan ilhak `isg:`» ölçütüyle gözden geçirilmeli; kararda adı geçmediği için dokunulmadı. KAPANDI (1 Ocak 2027, koordinatör kararı): aynı kural uygulandı, ikisi de `isg:`.
 - [ ] B-HAVVABOSLUK-0101-13 (açılamadı): Pinsk'in Temmuz 1944'te alınış günü (yadvashem.org 403) Brest-Litovsk gününden; Yazlofça'nın 1941/1944 günleri Bucaş'tan alındı, beyanlı. Grodno: Encyclopaedia Judaica 22 Haziran 1941 / 14 Temmuz 1944, atlas 23 Haziran / 16 Temmuz.
 - [ ] B-HAVVABOSLUK-0101-14 (bulunamadı): Cânet (Djanet) 2 Mart 1916'dan sonra Fransızlara ne zaman döndü? IRD PDF'i açılamadı, Salifou yalnız kaybı anar. Gün bulununca `isg: senusi` yazılacak.
 - [ ] B-HAVVABOSLUK-0101-15 (açılamadı): Köprülü ve İştip'in 26 Eylül 1918'de alınışı (1914-1918-online zaman aşımı); veri 29 Eylül.
@@ -6398,8 +6398,9 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-HAVVABOSLUK-0101-19 (denenmedi): Kaiping (Shangdu) noktası yok (1369, m-008660).
 - [ ] B-HAVVABOSLUK-0101-20 (denenmedi): Makao 1557-1887 `s: portekiz`: yerleşim izni mi egemenlik mi?
 - [ ] B-HAVVABOSLUK-0101-21 (bulunamadı): Japonların Kore'ye çıkış günü 23 Mayıs 1592'nin okunur akademik dayanağı (kotobank yalnız ay verir).
-- [ ] B-HAVVABOSLUK-0101-22 (denenmedi): Kore 1592-98: Pusan altı yıl garnizonlu; 1768 öncesi kuralı `s:` ister, Seul ve Pyongyang ile birlikte karar gerekir. Varsayılan: `isg:` kaldı.
+- [x] B-HAVVABOSLUK-0101-22 (denenmedi): Kore 1592-98: Pusan altı yıl garnizonlu; 1768 öncesi kuralı `s:` ister, Seul ve Pyongyang ile birlikte karar gerekir. Varsayılan: `isg:` kaldı. KAPANDI (1 Ocak 2027, koordinatör kararı): bugünkü hâl kalır.
 - [ ] B-HAVVABOSLUK-0101-23 (denenmedi): Ulsan noktası yok (1598, m-011930).
 - [ ] B-HAVVABOSLUK-0101-24 (denenmedi): Cezîretülhadrâ'nın 1333'te Merînîlere geçişinin maddesi yok; TDV kapalı.
 - [ ] B-HAVVABOSLUK-0101-25 (denenmedi): Salobreña noktası yok (1489).
 - [ ] B-HAVVABOSLUK-0101-26 (bulunamadı): Varna, Şumnu, Prevadi, Balçık'ta 1878-79 Rus işgalinin günleri; eldeki kaynaklarda yok.
+- [ ] B-HAVVABOSLUK-0101-27 (bulunamadı): Vilnius'un 13 Temmuz 1944'te, Danzig'in 30 Mart 1945'te alınış günlerinin akademik dayanağı (eldekiler fandom/Vikipedi; Encyclopaedia Judaica Litvanya için 12 Temmuz 1944 der). Danzig'de sahiplik günü Polonya kararnamesine dayanır, etkilenmez.

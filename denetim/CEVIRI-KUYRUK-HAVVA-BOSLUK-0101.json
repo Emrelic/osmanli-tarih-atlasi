@@ -1,5 +1,5 @@
 {
- "not": "HAVVABOSLUK-0101: metni, günü ya da yer alanı değişen, yeni ve silinen maddeler; polonya ve polonya-genel-hukumeti künyelerinin özeti de değişti; çeviri yapılmadı",
+ "not": "HAVVABOSLUK-0101: metni, günü ya da yer alanı değişen, yeni ve silinen maddeler; polonya, polonya-genel-hukumeti ve danzig-serbest-sehri künyelerinin özeti de değişti; çeviri yapılmadı",
  "maddeler": [
   {
    "kimlik": "m-008645",
@@ -142,6 +142,11 @@
    "t": "1939-09-17"
   },
   {
+   "kimlik": "m-018070",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-09-19"
+  },
+  {
    "kimlik": "m-018072",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1939-09-22"
@@ -155,6 +160,16 @@
    "kimlik": "m-018079",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1939-10-12"
+  },
+  {
+   "kimlik": "m-018082",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-10-28"
+  },
+  {
+   "kimlik": "m-018124",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1940-08-03"
   },
   {
    "kimlik": "m-018178",
@@ -340,6 +355,11 @@
    "kimlik": "m-972712",
    "dosya": "data/olaylar_ek20.js",
    "t": "1677-10-01"
+  },
+  {
+   "kimlik": "m-972713",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1941-06-24"
   },
   {
    "kimlik": "m-991213",
@@ -615,6 +635,7 @@
   }
  ],
  "kunyeler": [
+  "danzig-serbest-sehri",
   "polonya",
   "polonya-genel-hukumeti"
  ]
