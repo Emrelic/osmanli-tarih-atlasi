@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1368,
+  "madde": 1395,
   "silinen": 711,
   "kunye": 57
  },
@@ -6810,6 +6810,18 @@
    "d": "Lozan'ın 15. maddesiyle Türkiye, Batnoz (Patmos) dahil On İki Ada'ya (Dodecanese) ilişkin bütün hak ve unvanlarından İtalya lehine vazgeçti; adalar 1912'den beri fiilen İtalyan işgalindeydi. 12. madde ise Limni, Semadirek, Midilli, Sakız, Sisam ve Nikarya'nın Yunan egemenliğini teyit etti. Bozbaba (Ay Strati) ile Fornoz (Fourni) 1912'den beri Yunan elindeydi ve Lozan'dan sonra da Yunanistan'da kaldı. İmroz, Bozcaada ve Tavşan adaları ise Türkiye'de kaldı."
   },
   {
+   "kimlik": "m-017753",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1923-09-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "d": "Etiyopya 1923 yılında Amerika Birleşik Devletleri ve Fransızların teşvikiyle Milletler Cemiyeti'ne girdi. Sömürgeleşmemiş pek az Afrika devletinden birinin milletlerarası sisteme kabulü, o yıl Doğu Afrika'nın en önemli hadisesidir."
+  },
+  {
    "kimlik": "m-017765",
    "dosya": "data/kronoloji_cok_1923_1945.js",
    "t": "1923-12-21",
@@ -7816,16 +7828,38 @@
    "yer": "Batavia (Cakarta), Wetar, Kisar, Leti"
   },
   {
+   "kimlik": "m-018599",
+   "dosya": "data/kronoloji_cok_safrika_denetim_1028.js",
+   "t": "1952-10-20",
+   "alanlar": [
+    "b",
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_t": "1952-01-01",
+   "eski_b": "Mau Mau isyanı sürerken Jomo Kenyatta baş sorumlu olarak tutuklandı, ülke genelinde 100.000'den fazla kişi hapse atıldı",
+   "b": "Mau Mau isyanı sürerken Jomo Kenyatta ve öteki önderler tutuklandı",
+   "gun": "20 Ekim 1952"
+  },
+  {
    "kimlik": "m-018601",
    "dosya": "data/kronoloji_cok_safrika_denetim_1029.js",
-   "t": "1952-10-01",
+   "t": "1952-10-20",
    "alanlar": [
-    "d"
+    "b",
+    "d",
+    "gun"
    ],
    "dal": [
     "AFRIKA-METIN-0101"
    ],
-   "d": "Ekim 1952'de Kenya sömürge yönetimi olağanüstü hâl ilan etti ve Jomo Kenyatta ile KAU yöneticilerini tutukladı. 24 Ekim 1952 tarihli bir ABD Dışişleri belgesi, olağanüstü hâlin ilanından beri üç gün geçtiğini yazar; ilan Ekim 1952'nin üçüncü haftasındadır."
+   "eski_t": "1952-10-01",
+   "eski_b": "Kenya'da Mau Mau isyanı üzerine olağanüstü hâl ilan edildi (Ekim 1952)",
+   "b": "Kenya'da Mau Mau isyanı üzerine olağanüstü hâl ilan edildi",
+   "d": "Ekim 1952'de Kenya sömürge yönetimi olağanüstü hâl ilan etti ve Jomo Kenyatta ile KAU yöneticilerini tutukladı. 24 Ekim 1952 tarihli bir ABD Dışişleri belgesi, olağanüstü hâlin ilanından beri üç gün geçtiğini yazar; ilan Ekim 1952'nin üçüncü haftasındadır.",
+   "gun": "20 Ekim 1952"
   },
   {
    "kimlik": "m-018608",
@@ -9673,6 +9707,19 @@
    "b": "Ahuitzotl'un orduları Zapotek-Mixtek ittifakına saldırıp Guiengola'yı yaklaşık yedi ay kuşattı; kaynaklar savaşı 1497-1502 arasında tarihler, sonuç tartışmalıdır."
   },
   {
+   "kimlik": "m-024909",
+   "dosya": "data/devletler.js",
+   "t": "1507-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Portekizliler Mozambik adasında liman ve deniz üssü kurdu; ada sonraki yüzyıllarda sömürgenin merkezi oldu.",
+   "b": "Portekiz hâkimiyeti Mozambik adasına yayıldı."
+  },
+  {
    "kimlik": "m-024934",
    "dosya": "data/devletler.js",
    "t": "1510-03-01",
@@ -10024,6 +10071,19 @@
     "AMERIKA-0101"
    ],
    "eski_t": "1607-01-01"
+  },
+  {
+   "kimlik": "m-025501",
+   "dosya": "data/devletler.js",
+   "t": "1612-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Andrianjaka tahta çıktı; son büyük Vazimba kalesi Analamanga tepesini ele geçirip surlu Rova'yı kurarak Antananarivo'nun çekirdeğini oluşturdu (fetih tarihi 1610 ya da 1625 diye tahmin ediliyor).",
+   "b": "Merina kralı Andrianjaka (hükümdarlığı 1610-1630) Vazimbaların yerleştiği Analamanga'yı fethetti."
   },
   {
    "kimlik": "m-025521",
@@ -10565,7 +10625,7 @@
    ],
    "eski_t": "1750-07-30",
    "eski_b": "Ratsimilaho'nun kızı Bety, Sainte-Marie (Nosy Boraha) adasını Fransa'ya devretti.",
-   "b": "Fransızlar Sainte-Marie (Nosy Boraha) adasını ele geçirdi."
+   "b": "Fransızlar Sainte-Marie (Nosy Boraha) adasını müzakereyle aldı."
   },
   {
    "kimlik": "m-026241",
@@ -11046,6 +11106,19 @@
    "eski_b": "Merina kralı Radama I, dört Betsileo krallığını (Lalangina, Isandra, Manandriana, Arindrano) fethedip yeniden örgütledi",
    "b": "Betsileo krallıkları I. Radama’nın üstünlüğü altına girdi",
    "d": "Güneye ilerleyen Merina ordusu burada büyük bir direnişle karşılaşmadı; bölge zaten Merina etkisindeydi. Krallıklar 1830’ların başında bir eyalet olarak yeniden düzenlendi."
+  },
+  {
+   "kimlik": "m-026919",
+   "dosya": "data/devletler.js",
+   "t": "1810-12-03",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "İngilizler Commodore Rowley komutasında adayı Fransa'dan aldı.",
+   "b": "Fransız adası Ile de France (Mauritius) İngilizlere teslim oldu."
   },
   {
    "kimlik": "m-026934",
@@ -12076,6 +12149,16 @@
    "yer": "Toro"
   },
   {
+   "kimlik": "m-028073",
+   "dosya": "data/devletler.js",
+   "t": "1876-07-13",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_t": "1876-01-01"
+  },
+  {
    "kimlik": "m-028077",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1877-01-01",
@@ -12264,6 +12347,19 @@
    "b": "1884'te Owambo, Portekiz ile Alman sömürge alanları arasında kâğıt üzerinde bölündü; 1915'e dek işgal edilmedi."
   },
   {
+   "kimlik": "m-028203",
+   "dosya": "data/devletler.js",
+   "t": "1884-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Tanimun öldü; seçilen Ibrahim Goto'yu kardeşi Sulayman dan Aisa savaşta yenip tahta çıktı ve Bornu'nun tanımasını toplar ve tüfek armağanıyla aldı.",
+   "b": "Damagaram sultanı Tanimun öldü."
+  },
+  {
    "kimlik": "m-028226",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1885-06-05",
@@ -12364,6 +12460,19 @@
    "eski_t": "1887-01-01",
    "eski_b": "İkinci antlaşmayla Nijer'in batı yakası Fransızlara bırakıldı",
    "b": "Samori Ture ikinci antlaşmayla Nijer’in sol yakasını Fransızlara bıraktı"
+  },
+  {
+   "kimlik": "m-028289",
+   "dosya": "data/devletler.js",
+   "t": "1888-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_b": "Gambiya Sierra Leone'den ayrilarak ayri koloni oldu.",
+   "b": "Gambiya Sierra Leone'den ayrılarak ayrı koloni oldu."
   },
   {
    "kimlik": "m-028306",
@@ -12467,6 +12576,20 @@
    "eski_t": "1892-01-01"
   },
   {
+   "kimlik": "m-028387",
+   "dosya": "data/devletler.js",
+   "t": "1892-03-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_t": "1892-01-01",
+   "eski_b": "Kongo Serbest Devleti askerî kolu Yangala'nın başkentine varır; Yangala sınırlı yetkiyi korumak için Belçikalılara boyun eğer.",
+   "b": "Kongo Serbest Devleti askerî kolu Yangala'nın başkentine varır; Yangala Belçikalılara boyun eğer."
+  },
+  {
    "kimlik": "m-028397",
    "dosya": "data/devletler.js",
    "t": "1893-01-01",
@@ -12531,6 +12654,19 @@
    ],
    "eski_b": "12 Mayis 1894 Anglo-Kongo Antlasmasi, Bahrulgazal havzasini (Zande sultanliklarinin bulundugu bolge) somurge gucleri arasinda paylastirma surecini baslatti; Zande sultanliklari Ingiliz Sudani, Belcika Kongosu ve Fransiz Ekvatoral Afrikasi arasinda bolundu.",
    "b": "12 Mayıs 1894 Anglo-Kongo Antlaşması, Bahrülgazal havzasını (Zande sultanlıklarının bulunduğu bölge) sömürge güçleri arasında paylaştırma sürecini başlattı; Zande sultanlıkları İngiliz Sudanı, Belçika Kongosu ve Fransız Ekvatoral Afrikası arasında bölündü."
+  },
+  {
+   "kimlik": "m-028447",
+   "dosya": "data/devletler.js",
+   "t": "1895-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Njoya, iç çekişmeler sırasında Banyo lamidosu Umaru ile ittifak kurdu; Adamawa kuvvetleri Fumban'a girerek isyanı bastırdı (1897'ye kadar).",
+   "b": "1890'ların ortasında çıkan iç savaş, Banyo lamidosu Umaru'nun Njoya'ya yardımıyla bastırıldı."
   },
   {
    "kimlik": "m-028498",
@@ -12690,6 +12826,20 @@
    "yer": "Zinder"
   },
   {
+   "kimlik": "m-028611",
+   "dosya": "data/devletler.js",
+   "t": "1900-09-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_t": "1900-01-01",
+   "eski_b": "Britanya Haziran 1900'de başşehir Pretoria'yı işgal etti ve Eylül 1900'de Transvaal'i resmen ilhak ettiğini ilân etti",
+   "b": "Britanya Eylül 1900'de Transvaal'i resmen ilhak ettiğini ilân etti"
+  },
+  {
    "kimlik": "m-028623",
    "dosya": "data/devletler.js",
    "t": "1900-06-26",
@@ -12784,6 +12934,16 @@
    "yer": "Svaziland"
   },
   {
+   "kimlik": "m-028692",
+   "dosya": "data/devletler.js",
+   "t": "1904-10-24",
+   "alanlar": [],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_t": "1904-01-01"
+  },
+  {
    "kimlik": "m-028693",
    "dosya": "data/devletler.js",
    "t": "1904-01-01",
@@ -12847,6 +13007,19 @@
    "eski_b": "Büyük güçler askerlerini çekerken denizciler Hanya kalesindeki bayrak direğini indirdi (güçler 13 Temmuz 1909'da 26 Temmuz'da çekileceğini bildirmişti).",
    "b": "Büyük güçlerin denizcileri Hanya kalesindeki Yunan bayrağının direğini kesti",
    "d": "Dört devlet son askerlerini 26 Temmuz 1909’da adadan çekince Giritliler Hanya limanının girişindeki kaleye Yunan bayrağı çekti. Osmanlı Devleti protesto etti. Adada bayrağı indirecek kimse bulunamayınca dört devlet karaya birer bölük denizci çıkardı ve 18 Ağustos’ta direği kesti."
+  },
+  {
+   "kimlik": "m-028880",
+   "dosya": "data/devletler.js",
+   "t": "1914-11-16",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Maritz isyanı (Boer isyanı): Batı Transvaal'daki asi Beyers kuvvetleri yenildi, Beyers Vaal Nehri'nde boğuldu; isyan bastırıldı.",
+   "b": "Maritz isyanı (Boer isyanı): Batı Transvaal'daki asi Beyers kuvvetleri yenildi; Beyers 8 Aralık 1914'te Vaal Nehri'nde boğuldu; isyan bastırıldı."
   },
   {
    "kimlik": "m-028891",
@@ -12926,6 +13099,19 @@
    "b": "İngilizler 1920 başında Derviş hareketini yenilgiye uğrattı."
   },
   {
+   "kimlik": "m-029175",
+   "dosya": "data/devletler.js",
+   "t": "1920-03-17",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_b": "Çad, Ubangi-Şari'den ayrılarak ayrı sömürge statüsü kazanır.",
+   "b": "Çad, Fransız Ekvator Afrikası genel valiliğine doğrudan bağlı sömürge oldu."
+  },
+  {
    "kimlik": "m-029262",
    "dosya": "data/devletler.js",
    "t": "1921-01-01",
@@ -12948,6 +13134,19 @@
    "eski_t": "1921-09-22"
   },
   {
+   "kimlik": "m-029355",
+   "dosya": "data/devletler.js",
+   "t": "1923-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Kolonin başkenti Boma'dan Léopoldville'e taşınır.",
+   "b": "Sömürge hükümeti yönetim merkezini Boma'dan Léopoldville'e taşımaya karar verdi."
+  },
+  {
    "kimlik": "m-029384",
    "dosya": "data/devletler.js",
    "t": "1924-05-14",
@@ -12965,7 +13164,7 @@
   {
    "kimlik": "m-029647",
    "dosya": "data/devletler.js",
-   "t": "1940-01-01",
+   "t": "1940-11-01",
    "alanlar": [
     "b"
    ],
@@ -13136,9 +13335,35 @@
    "eski_t": "1961-09-19"
   },
   {
+   "kimlik": "m-030601",
+   "dosya": "data/devletler.js",
+   "t": "1963-08-15",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Sendikaların öncülüğündeki üç günlük 'Trois Glorieuses' ayaklanması Youlou'yu istifaya zorladı; yönetim geçici olarak subaylara kaldı.",
+   "b": "'Trois Glorieuses' adıyla anılan halk ayaklanması Devlet Başkanı Youlou'yu istifaya zorladı."
+  },
+  {
+   "kimlik": "m-030641",
+   "dosya": "data/devletler.js",
+   "t": "1964-02-17",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Subaylar darbeyle Devlet Başkanı Léon M'ba'yı devirip bir Devrim Komitesi kurdu; 18 Şubat'ta Jean-Hilaire Aubame başkanlığında geçici hükümet ilan edildi.",
+   "b": "Genç subaylar darbeyle Devlet Başkanı Léon M'ba'yı devirdi; Jean-Hilaire Aubame çevresinde «devrimci» bir hükümet kuruldu."
+  },
+  {
    "kimlik": "m-030642",
    "dosya": "data/devletler.js",
-   "t": "1964-01-01",
+   "t": "1964-02-18",
    "alanlar": [],
    "dal": [
     "GIZLI-BORC-0101"
@@ -13148,12 +13373,31 @@
   {
    "kimlik": "m-030661",
    "dosya": "data/devletler.js",
-   "t": "1964-01-01",
-   "alanlar": [],
+   "t": "1964-09-01",
+   "alanlar": [
+    "b"
+   ],
    "dal": [
     "GIZLI-BORC-0101"
    ],
-   "eski_t": "1964-09-25"
+   "eski_t": "1964-09-25",
+   "eski_b": "FRELIMO kuzey Mozambik'te silahlı bağımsızlık savaşını başlattı.",
+   "b": "FRELIMO Mozambik'te silahlı bağımsızlık savaşını başlattı."
+  },
+  {
+   "kimlik": "m-030691",
+   "dosya": "data/devletler.js",
+   "t": "1966-01-01",
+   "alanlar": [
+    "b",
+    "gun"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Albay Jean-Bédel Bokassa gece darbesiyle Dacko'yu devirip yönetime el koydu, 1959 anayasasını ve meclisi kaldırdı.",
+   "b": "Albay Jean-Bédel Bokassa darbeyle yönetimi aldı; Devlet Başkanı Dacko ev hapsine konuldu.",
+   "gun": "1 Ocak 1966"
   },
   {
    "kimlik": "m-030701",
@@ -13168,6 +13412,19 @@
    "eski_t": "1966-05-24",
    "eski_b": "Ordu (Amin) Buganda Kabaka'sı Mutesa II'nin sarayına saldırır; Kabaka sürgüne kaçar.",
    "b": "1966'daki darbe Buganda monarşisini sürgüne zorladı."
+  },
+  {
+   "kimlik": "m-030727",
+   "dosya": "data/devletler.js",
+   "t": "1967-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Eylül 1967 anayasası Uganda'yı cumhuriyet ilan eder, geleneksel krallıkları kaldırır.",
+   "b": "1967'de yürürlüğe giren cumhuriyet anayasasıyla geleneksel krallıklar kaldırılır."
   },
   {
    "kimlik": "m-030755",
@@ -13209,6 +13466,19 @@
    "b": "İngiliz antlaşmaları feshedilir; BAE ertesi gün, 2 Aralık'ta kurulur"
   },
   {
+   "kimlik": "m-030871",
+   "dosya": "data/devletler.js",
+   "t": "1972-05-18",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_b": "Cumhurbaşkanı Tsiranana hükûmeti feshetti ve tam yetkiyi General Gabriel Ramanantsoa komutasındaki orduya devretti; Birinci Cumhuriyet sona erdi.",
+   "b": "Cumhurbaşkanı Tsiranana tam yetkiyi General Gabriel Ramanantsoa komutasındaki orduya devretti; Birinci Cumhuriyet sona erdi."
+  },
+  {
    "kimlik": "m-030882",
    "dosya": "data/devletler.js",
    "t": "1972-12-13",
@@ -13218,6 +13488,19 @@
     "GIZLI-BORC-0101"
    ],
    "eski_t": "1972-12-08"
+  },
+  {
+   "kimlik": "m-030974",
+   "dosya": "data/devletler.js",
+   "t": "1975-06-15",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Ulusal Askerî Direktörlük Yüzbaşı (deniz) Didier Ratsiraka'yı devlet başkanı seçti.",
+   "b": "Didier Ratsiraka, askerî direktörlüğün yerini alan yönetimde Yüksek Devrim Konseyi başkanı oldu."
   },
   {
    "kimlik": "m-030999",
@@ -13233,6 +13516,20 @@
    "b": "FNLA Ambriz'de Angola Demokratik Halk Cumhuriyeti'ni ilan etti; FNLA ve UNITA'nın ortak devrim konseyi hükümeti Huambo'da kuruldu"
   },
   {
+   "kimlik": "m-031019",
+   "dosya": "data/devletler.js",
+   "t": "1976-11-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_t": "1976-01-01",
+   "eski_b": "Bagaza kansız darbeyle yönetimi alır.",
+   "b": "Albay Jean-Baptiste Bagaza darbeyle yönetimi alır."
+  },
+  {
    "kimlik": "m-031057",
    "dosya": "data/devletler.js",
    "t": "1976-01-01",
@@ -13241,6 +13538,19 @@
     "ZAYIF-KAYNAK-0101"
    ],
    "eski_t": "1976-12-15"
+  },
+  {
+   "kimlik": "m-031067",
+   "dosya": "data/devletler.js",
+   "t": "1977-03-18",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Devlet başkanı Marien Ngouabi suikastla öldürüldü; yönetimi Kongo Emek Partisi Askerî Komitesi devraldı.",
+   "b": "Devlet Başkanı Marien Ngouabi suikastla öldürüldü."
   },
   {
    "kimlik": "m-031073",
@@ -13255,12 +13565,30 @@
   {
    "kimlik": "m-031124",
    "dosya": "data/devletler.js",
-   "t": "1979-01-01",
-   "alanlar": [],
-   "dal": [
-    "GIZLI-BORC-0101"
+   "t": "1979-02-09",
+   "alanlar": [
+    "b"
    ],
-   "eski_t": "1979-02-05"
+   "dal": [
+    "GIZLI-BORC-0101",
+    "BORC-0101B"
+   ],
+   "eski_t": "1979-02-05",
+   "eski_b": "Parti Merkez Komitesi Yhombi-Opango'yu görevden aldı; Denis Sassou-Nguesso 8 Şubat'ta yönetimi üstlendi.",
+   "b": "Denis Sassou-Nguesso devlet başkanı oldu."
+  },
+  {
+   "kimlik": "m-031151",
+   "dosya": "data/devletler.js",
+   "t": "1979-08-03",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Yarbay Teodoro Obiang Nguema yeğeni Macías'a karşı darbe yaptı; Macías devrildi ve Devrimci Askerî Konsey'in başına Obiang geçti.",
+   "b": "Yarbay Teodoro Obiang Nguema, amcası Francisco Macías Nguema'yı darbeyle devirdi."
   },
   {
    "kimlik": "m-031225",
@@ -13271,6 +13599,19 @@
     "ZAYIF-KAYNAK-0101"
    ],
    "eski_t": "1981-05-04"
+  },
+  {
+   "kimlik": "m-031235",
+   "dosya": "data/devletler.js",
+   "t": "1981-09-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "General André Kolingba darbeyle Dacko'yu devirip Askerî Ulusal Kurtarma Komitesi başkanı olarak yönetime geçti.",
+   "b": "General André Kolingba darbeyle yönetime geçti."
   },
   {
    "kimlik": "m-031312",
@@ -13448,12 +13789,17 @@
   {
    "kimlik": "m-031918",
    "dosya": "data/devletler.js",
-   "t": "1997-01-01",
-   "alanlar": [],
-   "dal": [
-    "GIZLI-BORC-0101"
+   "t": "1997-10-01",
+   "alanlar": [
+    "b"
    ],
-   "eski_t": "1997-10-15"
+   "dal": [
+    "GIZLI-BORC-0101",
+    "BORC-0101B"
+   ],
+   "eski_t": "1997-10-15",
+   "eski_b": "Angola destekli Sassou-Nguesso güçleri Brazzaville'i ele geçirdi, Lissouba kaçtı; Sassou-Nguesso 25 Ekim'de yeniden devlet başkanı oldu.",
+   "b": "Denis Sassou-Nguesso Ekim ayında yeniden devlet başkanlığı görevine başladı."
   },
   {
    "kimlik": "m-031931",
@@ -13509,24 +13855,46 @@
    "b": "Fomboni Çerçeve Anlaşması: Komorlar'da taraflar ulusal uzlaşma için anlaşmaya vardı."
   },
   {
+   "kimlik": "m-032084",
+   "dosya": "data/devletler.js",
+   "t": "2002-04-13",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Sınır Komisyonu nihai kararını açıkladı; Badme Eritre'ye verildi, Etiyopya reddetti.",
+   "b": "Eritre-Etiyopya Sınır Komisyonu kararını açıkladı."
+  },
+  {
    "kimlik": "m-032095",
    "dosya": "data/devletler.js",
-   "t": "2003-01-01",
-   "alanlar": [],
-   "dal": [
-    "GIZLI-BORC-0101"
+   "t": "2003-03-01",
+   "alanlar": [
+    "b"
    ],
-   "eski_t": "2003-03-15"
+   "dal": [
+    "GIZLI-BORC-0101",
+    "BORC-0101B"
+   ],
+   "eski_t": "2003-03-15",
+   "eski_b": "General François Bozizé'nin isyancı kuvvetleri Bangui'yi alıp Patassé'yi devirdi ve Bozizé devlet başkanı oldu.",
+   "b": "General François Bozizé yönetimi ele geçirdi."
   },
   {
    "kimlik": "m-032196",
    "dosya": "data/devletler.js",
-   "t": "2009-01-01",
-   "alanlar": [],
-   "dal": [
-    "GIZLI-BORC-0101"
+   "t": "2009-06-08",
+   "alanlar": [
+    "b"
    ],
-   "eski_t": "2009-06-08"
+   "dal": [
+    "GIZLI-BORC-0101",
+    "BORC-0101B"
+   ],
+   "eski_b": "Yaklaşık 42 yıldır devlet başkanı olan Omar Bongo Ondimba bir İspanyol hastanesinde öldü; Rose Francine Rogombé 10 Haziran'da geçici devlet başkanı oldu.",
+   "b": "Devlet Başkanı Omar Bongo Ondimba Barcelona'da öldü."
   },
   {
    "kimlik": "m-032203",
@@ -13537,6 +13905,19 @@
     "ZAYIF-KAYNAK-0101"
    ],
    "eski_t": "2010-05-24"
+  },
+  {
+   "kimlik": "m-032223",
+   "dosya": "data/devletler.js",
+   "t": "2013-03-24",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BORC-0101B"
+   ],
+   "eski_b": "Séléka isyancı koalisyonu Bangui'yi ve başkanlık sarayını ele geçirdi; Bozizé kaçtı ve Michel Djotodia yönetime geçti.",
+   "b": "Bangui düştü ve Bozizé devrildi."
   },
   {
    "kimlik": "m-032235",
@@ -14758,11 +15139,14 @@
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1421-04-28",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
     "TOPRAKSIZ-0101"
    ],
+   "eski_b": "Balša III öldü; Zeta ve Bar mirası Despot Stefan'a kaldı",
+   "b": "Balša III öldü; Zeta için Venedik ve Sırp Despotluğu çekişti",
    "d": "Zeta'nın son Balšić hükümdarı III. Balša, 28 Nisan 1421'de dayısı Despot Stefan Lazarević'in Belgrad'daki sarayında vârissiz öldü; Despot mirasçı olarak davrandı. TDV'ye göre Balšić ailesinin son idarecisi Zeta'yı miras olarak Sırp despotuna bırakmıştı. Venedik Mayıs'ta Balša'nın şehirlerini aldı, Despot Ağustos'ta orduyla Zeta'ya geldi. Balšić hâkimiyeti böylece sona erdi ve Crnojević ailesinin yükselişine kadar süren ara dönem başladı."
   },
   {
