@@ -1,3 +1,27 @@
+# GENEL durum — 01.01.2027 03:15 — MACAIR 27 ARALIK-B (genel koordinatör)
+
+Emre 02:22'de yattı: "sabaha kadar kontrol sende, bütün bilgisayarları kullan, tüm dünyayı kontrol et"; diskte yer açma izni verdi. YAYIN ONAYI VERMEDİ.
+
+## Sabah Emre'ye sorulacak
+1. Sabah yayını: `yayin-sabah-0101` b344c29068 (~/atlas-cizim-0101; hızlı renklenme 7dfc522c23 + telefon donma düzeltmesi f7a5220420). Kapı --kuru çıkış 0 (denetle 0, denetle_yayin 0). Boş karo kusuru (HAVVA, Newfoundland 1829-06-06) inceleniyor: ~/atlas-karo-0101; sonuç yayını etkileyebilir.
+2. Telefon ekranını beğendi mi (11:07 hatırlatması). 3. Tahiti 1842-1880 himaye (acelesiz). 4. Abonelikli siteler: JSTOR ve MUSE EMRELIC'te robot doğrulaması çıkardı, durduruldu.
+
+## İlk yayın (yeni harita bekliyor)
+birlesik15 33d65c0b80 + çeviri = `yedek-mac-0101/ceviri` 06ab485dbe (~/atlas-ceviri-0101; 29 dil, açık borç 0, paket + damga hazır). Koşu 1231b bitince iniş zinciri bunun üstüne. Bitiş uyanışı b55o0ip0e.
+
+## İkinci yayın: birlesik16 7b4c448ab9 (yedekli)
+İçinde: Afrika2, Balkan-Doğu metin, Afrika metin, Fransa, odak, post-it, f7a5220420, zayıf kaynak, Balkan birleşik (harita + Fetret + topraksız), gizli borç, İran, Osmanlı. Tam denetle çıkış 2, tek ✗ eski 8k. Çeviri kuyruğu 677 madde + 27 künye: çeviri, BATI ve LAB da girince BİR kez yapılacak.
+Girecek: BATI 50478e14b9 (denetimde) · LAB duzelt-anadolu-bati-0101 (son küçük şartlar LAB'da; 36 ortak kayıt önerisi scratchpad/lab-ab-denetim/c/cakisma-oneri.tsv; Sakız'da kalan m-011455; m-024370'in "Bursa 1410"u m-009252'ye).
+Girmeyecek: kamera kodu 1221fd3246 (kusur çekim aracındaymış).
+
+## Makineler
+KASA Doğu Avrupa 199 → İtalya 514 · HAVVA Güney Asya + Amerika (1.381 kare, 292 kesin hata) · UMIT Afrika ~400 · LAB Doğu Asya (Ming bakılıyor, Qing çekiliyor), metin kolu bekliyor (41 ikiz + 41 iç not) · EMRELIC durdu (⑱'den 148 satır borçta). Yeni Opus araştırması yok. 08:25'te HAVVA/UMIT/LAB ağır işi durdurur.
+Kullanım 03:14'te %36, Cuma tavanı %46.
+
+## Mac diski: 39 biten worktree silindi (dallar origin'de), 60 GB boş. Eski koşu klasörlerine (~90 GB) dokunulmadı.
+
+## Kapalı siteler
+TDV (02.01 00:30'a kadar), dergipark.org.tr (02.01 sabahı, seyrek), iranicaonline, core.ac.uk, palestine-studies, ora.ox.ac.uk, hls-dhs-dss, revistas.uma.es, state.gov arşivi, nationalarchives.gov.uk, qdl.qa, researchgate, un-ilibrary, ojs.inz.si, dspace.library.uu.nl, anpuh.org.br, durham.ac.uk (403); uni-muenster, digi.ub.uni-heidelberg, dumas.ccsd.cnrs.fr, ueaeprints (robot); JSTOR, Cambridge, Oxford, Brill, MUSE (izin yok).
 # GENEL durum — 01.01.2027 ~02:30 — MACAIR 27 ARALIK-B (genel koordinatör)
 
 ## Emre'nin son istekleri
