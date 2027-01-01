@@ -2197,7 +2197,9 @@ function _atlamaBak() {
   if (a.adim === 2) {
     a.adim = 3;
     _atlamaKos(function () {
-      if (typeof _dSinirGuncelle === "function") { _dSinirGuncelle(suanki); _dYaslaPlanla(suanki); }
+      if (typeof _dSinirGuncelle !== "function") return;
+      if (!harita.getSource("d-sinir-hat")) _dKatmaniKur();   // "load" d_katman inmeden geçtiyse
+      _dSinirGuncelle(suanki); _dYaslaPlanla(suanki);
     });
     return;
   }
@@ -2370,6 +2372,7 @@ function _dolguTabiMi(r, t) {
   return r.tb.tabi;
 }
 // DOLGU-TABI-3012 SON
+var dolguHam = {};              // o günün kesilmemiş dolgusu: d_katman hattı aşan parçaları bundan keser
 function dolguGuncelle(t) {
   if (!dolgular.length || _atlamaBekliyor()) return;
   var acik = true;
@@ -2391,17 +2394,24 @@ function dolguGuncelle(t) {
     if (ft.properties.renk !== _rk) ft.properties.renk = _rk;
     imza += i + (_rk === (DOLGU_RENK[r.k] || "#8e0b22") ? ";" : "t;");
     fs.push(ft);
-    var k = kb[r.k] || (kb[r.k] = { imza: "", renk: _rk, parca: [] });
+    var k = kb[r.k] || (kb[r.k] = { imza: "", renk: _rk, parca: [], renkler: [] });
     k.imza += i + ",";
     k.parca.push(ft.geometry);
+    k.renkler.push(_rk);                     // Osmanlı dolgusunda doğrudan ve tâbi parça bir aradadır (#717)
   }
   if (imza === dolguImza) return;
   dolguImza = imza;
-  kenarB = kb;
+  kenarB = dolguHam = kb;
   kenarIste();
   try {
     harita.getSource("dolgu").setData({ type: "FeatureCollection", features: fs });
   } catch (e) { /* kaynak henüz kurulmadı — stil geç yüklenebilir */ }
+  // Ham dolgu yazıldı: hatta dayanmış hâli silindi. `guncelle` dışındaki yollarda (dilim ya da yedek
+  // dosya inince) da yeniden dayansın; süren iş varsa sonucunu zaten yazacak.
+  if (typeof _dYaslaPlanla === "function") {
+    if (!_dYaslaIsi) _dYaslaImza = null;
+    setTimeout(function () { try { _dYaslaPlanla(suanki); } catch (e) { /* D hazır değil */ } }, 0);
+  }
   // MOTOR-YAMA-5GUN-B-1118 (Emre, karar 9): "yalnız 1281 öncesi" kapsam kısıtı/rozeti KALKTI —
   // dolgu bütün zamanlar için aynı katmandır; anahtar da rozet de yok (index.html).
 }
@@ -3825,8 +3835,9 @@ harita.on("load", function () {
   harita.addSource("devlet", agirKaynak());
   harita.addSource("devlet-kenar", agirKaynak());     // DOLGU-KENAR-1211: çizgiler A ∪ dolgu kenarından
   kenarBagla("devlet");
+  // Kenar yumuşatması kapalı: gövde ile dolgu dikişinde ülke içi ince çizgi yapıyordu; kenarı zaten "devlet-cizgi" örter.
   harita.addLayer({ id: "devlet-dolgu", type: "fill", source: "devlet",
-    paint: { "fill-color": ["get", "renk"], "fill-opacity": 1 } });
+    paint: { "fill-color": ["get", "renk"], "fill-antialias": false, "fill-opacity": 1 } });
 
   harita.addLayer({ id: "devlet-cizgi", type: "line", source: "devlet-kenar",
     paint: { "line-color": ["get", "renk"], "line-width": 1.5, "line-opacity": 0.85 } });
@@ -4067,6 +4078,7 @@ harita.on("load", function () {
   harita.addLayer({ id: "dolgu-b-alan", type: "fill", source: "dolgu",
     layout: { visibility: "visible" },
     paint: { "fill-color": ["coalesce", ["get", "renk"], "#8e0b22"],
+             "fill-antialias": false,        // yoksa A ile dikişte ülkenin içinde ince çizgi görünür (#295, #388)
              "fill-opacity": 1 } }, harita.getLayer("devlet-cizgi") ? "devlet-cizgi" : undefined);
 
   // 🆕 C ÇİZİM KATMANI (11 Eylül 2026, SEMA-C-0911.md §8) — window.HUKUKI_
@@ -7295,7 +7307,8 @@ function isgalGuncelle(t) {
                             // #664: üretici `avusturya`ya sabit "Avusturya-Macaristan"
                             // yazıyor (1788'de çağdışı); o günkü adı künye verir.
                             isgalci: ig.ad === ig.id || ig.id === "avusturya" ? devletAdi(ig.id, t) : ig.ad },
-              geometry: { type: "MultiPolygon", coordinates: ig.parca } });
+              geometry: { type: "MultiPolygon",
+                          coordinates: typeof _dIsgalParca === "function" ? _dIsgalParca(i, ig.parca) : ig.parca } });
   }
   harita.getSource("isgal").setData({ type: "FeatureCollection",
     features: fs.map(function (f) {
@@ -15191,6 +15204,20 @@ function _farkOzeti(degisim) {
 // degisim: [{i, once, sonra}] · onceStr: "YYYY-MM-DD" · kirilma/sonIdx: gün indeksi
 // 🆕 `kademe` (DALGA-0074 H-0013) — verilirse üç kademe düğmeleri eklenir.
 // `aynı gün` kutusu bunu VERMEZ (o bir antlaşma değil): orada davranış birebir eski.
+// 30.12.2026 (İskoçya 1707-05-12) — POSTIT-150'nin deliği antlaşma OLMAYAN maddede de
+// vardı: o gün dönemi olmayan noktanın peteği haritada komşusunun rengindedir ama
+// yanıp sönmüyordu. Yalnız maddeye bağlı bir değişimle AYNI once→sonra çiftini alan
+// petek döner; çağıran kenarını çizmez (kendi başına bölge değil).
+// `onceStr` kırılmadan önceki gün → [{ i, once, sonra }]
+function _emilenDegisim(degisim, onceStr) {
+  var SG = window.SUZGEC, cift = {}, var_ = {};
+  if (!SG || !SG.emilenSahipsizler || !degisim.length) return [];
+  degisim.forEach(function (d) { cift[d.once + ">" + d.sonra] = 1; var_[d.i] = 1; });
+  return SG.emilenSahipsizler(window.YERLESIMLER || [], degisim.map(function (d) { return d.i; }),
+                              onceStr, onceStr, SG.gunKaydir(onceStr, 1), null)
+    .filter(function (e) { return !var_[e.i] && cift[e.k1 + ">" + e.k3]; })
+    .map(function (e) { return { i: e.i, once: e.k1, sonra: e.k3 }; });
+}
 function _farkKutusuCiz(o, kutuEl, yazi, degisim, anaMetin, onceStr, kirilma, sonIdx, kademe) {
   var Y = window.YERLESIMLER || [], liste = [];
   var x0 = 180, y0 = 90, x1 = -180, y1 = -90;
@@ -15228,6 +15255,11 @@ function _farkKutusuCiz(o, kutuEl, yazi, degisim, anaMetin, onceStr, kirilma, so
     liste.push({ pi: ANT_FARK.petAd[Y[e.i].ad], once: SAYDAM, sonra: SAYDAM, ad: Y[e.i].ad, kenar: 0, saydamKoyu: true,
                  savasOncesi: _sahipRengi(e.k1), fiili: _sahipRengi(e.k2), antSonrasi: _sahipRengi(e.k3),
                  k1: e.k1, k3: e.k3 });
+  });
+  // Dönemsiz noktaların petekleri (bkz. _emilenDegisim); antlaşmada bunu kademe yapar.
+  if (!kademe) _emilenDegisim(degisim, onceStr).forEach(function (e) {
+    liste.push({ pi: ANT_FARK.petAd[Y[e.i].ad], once: _sahipRengi(e.once), sonra: _sahipRengi(e.sonra), ad: Y[e.i].ad, kenar: 0,
+                 savasOncesi: SAYDAM, fiili: _sahipRengi(e.once), antSonrasi: _sahipRengi(e.sonra), k1: "", k3: e.sonra });
   });
   var fsYerel = [];
   // Bölge geometrisi: PETEK_GOVDE[pi] → PETEK_GOVDE_PARCA poligonları (MultiPolygon).
@@ -19470,15 +19502,16 @@ function maddeyeDarKirp(o) {
   function oynat() {
     var G = window.PETEK_GOVDE, P = window.PETEK_GOVDE_PARCA, fs = [];
     if (!G || !P) { if (tamGun) oncesiSonrasiKirp(o.gi); return; }
-    r.secilen.forEach(function (d) {
+    var emilen = _emilenDegisim(r.secilen, SG.gunKaydir(K.gun, -1));
+    r.secilen.concat(emilen).forEach(function (d, n) {
       var y = Y[d.i], ix = y ? G[ANT_FARK.petAd[y.ad]] : null;
       if (!ix || !ix.length) return;
       var once = _sahipRengi(d.once), sonra = _sahipRengi(d.sonra);
       fs.push({ type: "Feature",
                 // POSTIT-144: `koyu` burada kazananın tonuydu (antlaşma kutusu kaybedeninkini
                 // veriyordu) — iki yol aynı dili konuşsun.
-                properties: { once: once, sonra: sonra, koyu: koyuTon(once), koyuSonra: koyuTon(sonra), ad: y.ad, kenar: 1,
-                              savasOncesi: once, fiili: once },
+                properties: { once: once, sonra: sonra, koyu: koyuTon(once), koyuSonra: koyuTon(sonra), ad: y.ad,
+                              kenar: n < r.secilen.length ? 1 : 0, savasOncesi: once, fiili: once },
                 geometry: { type: "MultiPolygon", coordinates: ix.map(function (j) { return P[j]; }) } });
     });
     if (!fs.length) { if (tamGun) oncesiSonrasiKirp(o.gi); return; }

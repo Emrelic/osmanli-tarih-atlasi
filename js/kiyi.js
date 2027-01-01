@@ -152,7 +152,10 @@ var BOS = { type: "FeatureCollection", features: [] };
 function katmanKur() {
   if (harita.getLayer("kiyi-su")) return true;
   if (!harita.getLayer("devlet-dolgu") || !harita.getLayer("koridor-yol-kasa")) return false;
-  harita.addSource("kiyi-su", { type: "geojson", maxzoom: 9, buffer: 8, tolerance: 0.3, data: BOS });
+  // KARO-0101: tolerance 0 ŞART. Karo sadeleştirmesi sık kıyıda halkaları kendiyle kestiriyor, üçgenleme
+  // şaşıyor ve maske o karoda KARAYI da deniz boyuyordu (Newfoundland 5/10/10). Ölçüldü, kusurlu karo
+  // 0,3 → 0: z4 14 → 3 · z5 18 → 0 · z6 3 → 2.
+  harita.addSource("kiyi-su", { type: "geojson", maxzoom: 9, buffer: 8, tolerance: 0, data: BOS });
   harita.addSource("kiyi-hat", { type: "geojson", maxzoom: 9, buffer: 24, tolerance: 0.3, data: BOS,
     attribution: ["©", "OpenStreetMap", "ODbL"].join(" ") });      // lisans şartı; özel ad, çevrilmez
   // Bütün dolguların ALTINDA: Esri kıyısı ile gerçek kıyı arasındaki şerit kara rengi olur.
