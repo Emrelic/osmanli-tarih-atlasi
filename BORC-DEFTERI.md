@@ -4682,3 +4682,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-483 (01.01.2027, HAVVA, harita gezisi): m-031459 (Bulgaristan, 1989): Jivkov'un devlet görevinden ayrılışı 10 değil 17 Kasım olabilir; tek kaynak akademik değil. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-484 (01.01.2027, HAVVA, harita gezisi): m-031891 (Arnavutluk, 1997): "2 milyondan fazla kişi" ilk saadet zincirinin değil, bütün zincirlerin katılımcı sayısı olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-485 (01.01.2027, HAVVA, harita gezisi): m-031908 (Arnavutluk, 1997): Meidani'nin seçimi 23 değil 24 Temmuz olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-486 (01.01.2027, HAVVA, harita gezisi): m-031565 (Makedonya, 1991): madde 17 Eylül (Meclis ilanı), harita 8 Eylül'de (referandum) değişiyor; hangi günün esas olduğu belirsiz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-487 (01.01.2027, HAVVA, harita gezisi): m-018581 (Yunan İç Savaşı, 1949): Grammos'un düşüşü 28 değil 30 Ağustos olabilir; verideki Oxford alıntısı 30 Ağustos diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-488 (01.01.2027, HAVVA, harita gezisi): m-030920 (Yunanistan, 1973): Ioannidis darbesi yalnız eTwinning sayfasına ve gazeteye dayanıyor. Akademik kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-489 (01.01.2027, HAVVA, harita gezisi): m-030939 (Yunanistan, 1974): cuntanın düşüşü Vikipedi ve eTwinning'e dayanıyor. Akademik kaynak denenmedi.
