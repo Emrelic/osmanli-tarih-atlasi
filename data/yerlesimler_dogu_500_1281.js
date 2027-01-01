@@ -192,7 +192,7 @@ window.YERLESIMLER_DOGU_500_1281 = [
   "kaynak": "koordinat: GeoNames 1842943 'Kimhae' (35.23417, 128.88111) + Wikidata Q42082 Gimhae (35.23417, 128.88111) + OpenStreetMap Nominatim 'Gimhae' (35.2279, 128.8895); üç tanık 1,2 km içinde"
  },
  {
-  "ad": "Goryeong (Daegaya)",
+  "ad": "Goryeong (Daegaya)", "isg": [{"f": "1950-08-03", "t": "1950-09-25", "d": "kuzey-kore", "kaynak": "DOGUASYA4-0101: giriş: R. E. Appleman, South to the Naktong, North to the Yalu (CMH 1961), bl. 15 (koreanwaronline.com/history/Appleman metni, okundu): son ABD-ROK birlikleri 3 Ağustos 06.30'da Koryong köprüsünden Naktong'un doğusuna geçti · çıkış komşudan (Jinju 25 Eylül), BEYANLI YAKLAŞIKLIK · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}],
   "tur": "sehir",
   "lat": 35.731,
   "lon": 128.269,
@@ -254,7 +254,7 @@ window.YERLESIMLER_DOGU_500_1281 = [
   "kaynak": "koordinat: Wikidata Q50207 Goryeong County (35.73028, 128.26889) + OpenStreetMap Nominatim 'Goryeong-eup' (35.7331, 128.2688; 35.7294, 128.2714); iki tanık 1 km içinde (GeoNames cities1000'de kayıt yok) · ABİ MERKEZ: Taegu (Daegu) — 2 günden yakın (Emre ölçütü: kesin bağ); DEM yürüyüşü 1.1 gün (motor ölçeği: gün = 8 saat × 5,04 km/saat), ikinci aday Sangju (Sangju, 尙州) 2.4 gün; kaynakta idarî bağ bulunamadı. BEYANLI YAKLAŞIKLIK (denetim/ABI-MERKEZ-K4-1118.md)"
  },
  {
-  "ad": "Sabi (Buyeo)",
+  "ad": "Sabi (Buyeo)", "isg": [{"f": "1950-07-14", "t": "1950-09-28", "d": "kuzey-kore", "kaynak": "DOGUASYA4-0101: ABİ MERKEZ: Kongcu (Gongju) — Kum ırmağı boyunda Kongju'nun güneybatı komşusu. BEYANLI YAKLAŞIKLIK: bu yerin kendi günü okunmadı. R. E. Appleman, South to the Naktong, North to the Yalu (CMH 1961), bl. 10 ve 28 (koreanwaronline.com/history/Appleman metni, okundu) · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."}],
   "tur": "sehir",
   "lat": 36.275,
   "lon": 126.91,

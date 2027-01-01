@@ -428,11 +428,6 @@ window.KRONOLOJI_CIN = [
   d:"Ming'in son sarayının imparatoru Yongli, sığındığı Birmanya'dan Wu Sangui'nin kuvvetlerince teslim alınıp Kunming'de idam edildi. Ming hanedan direnişi böylece anakarada kesin olarak sona erdi.",
   kaynak:"cin--ulke" },
 
-{ kimlik:"m-012644","toprak":true,  taraflar:["qing-hanedani"], t:"1662-02-01", b:"Koxinga Tayvan'ı Hollandalılardan aldı", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Tainan",
-  d:"Ming loyalisti Zheng Chenggong (Koxinga), Hollanda Doğu Hindistan Şirketi'nin Tayvan'daki kalesini kuşatıp adayı ele geçirdi. Zheng ailesi, adada 1683'e dek Qing'e karşı bağımsız bir üs sürdürecekti.",
-  kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
 
 
