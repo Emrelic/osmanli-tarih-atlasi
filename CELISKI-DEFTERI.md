@@ -3735,3 +3735,9 @@ Encyclopedia of Ukraine: 15 Mart 1943 · Voyenizdat 1985 rehberi «Освобо�
 
 ## Ç-DEVLETSIZ1-0101-2 (Verona'nın Venedik'e dönüşü, 1 Ocak 2027)
 m-038683: 17 Ocak 1517 · Treccani, Dizionario Biografico, «Gritti, Andrea»: 7 Ocak 1517 · Enciclopedia Italiana «Verona»: yalnız 1509-17. KARAR: AÇIK; harita maddenin günüyle (17 Ocak) çizildi, üçüncü kaynak okunmadı.
+
+## Ç-DEVLETSIZ2-0101-1 (Pakistan'ın kuruluş günü, 1 Ocak 2027)
+TDV (kayıttaki aktarım): plan 14 Ağustos 1947'de fiilen uygulandı · Indian Independence Act 1947, s. 1(1) (kayıttaki alıntı): 15 Ağustos · Office of the Historian (history.state.gov, okundu): iki dominyon 15 Ağustos 1947'de kuruldu. KARAR: 15 Ağustos; m-018531 taşındı, harita zaten bu gündeydi.
+
+## Ç-DEVLETSIZ2-0101-2 (Bălți ve Tuna kıyısı 1941, 1 Ocak 2027)
+Voyenizdat 1985 rehberi: Bălți 7 Temmuz, İsmail ve Reni 19 Temmuz · eski metin (RFE/RL, IPN; Rotaru'nun ikincil aktarımı): Bălți 9 Temmuz, İsmail ve Kili 22 Temmuz. KARAR: AÇIK; okunan tek kaynak rehber olduğu için onun günleri yazıldı, Romen kaynağı okunmadı.

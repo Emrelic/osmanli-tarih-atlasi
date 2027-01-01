@@ -6437,3 +6437,13 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-DEVLETSIZ1-0101-16 (bulunamadı): Katye'nin boşaltılma günü (B-SINIR-1223-2'deki en geç gün, 22 Şubat 1976, beyanla kullanıldı; protokol metni bu oturumda açılmadı). Bûbiyân işgal günleri Abdalî kaydından alındı, BM belgesi bu oturumda açılmadı.
 - [ ] B-DEVLETSIZ1-0101-17 (denenmedi): Marie-Galante (Guadeloupe, Fransız): yerleşim noktası yok; kaynaklı nokta eklenmedi, komşu peteğin (Dominika) rengi görünür.
 - [ ] B-DEVLETSIZ1-0101-18 (KASA'ya): birleşmede çatışma beklenen satırlar — duzelt-toplu-kural-0101 ile ortak: Viyana, Tallinn, Riga, Pärnu, Tartu, Narva, Jelgava, Smolensk, Gomel, Porkhov, Staraya Russa, Addis, Verona komşuları. İki tarafın `isg:`/`s:` değişikliği birlikte alınmalı; ayrıca çeviri borcu denetim/CEVIRI-KUYRUK-DEVLETSIZ1-0101.json.
+
+## DEVLETSIZ2 düzeltme borçları (1 Ocak 2027, duzelt-devletsiz2-0101)
+- [ ] B-DEVLETSIZ2-0101-1 (denenmedi): 1626-1635 İsveç işgalinde Memel, Pillau ve Tczew (Dirschau): giriş ve çıkış günleri okunmadı; Marienburg'un 1626 günü Elbing'den alındı (beyanlı).
+- [ ] B-DEVLETSIZ2-0101-2 (açılamadı): Karakoyunlu maddeleri (Musul 1366 ve 1375, Kazvin 1428 ve 1447, Tiflis 1440; m-008625, m-008721, m-009442, m-009643, m-009570) haritada görünmüyor; TDV ve Iranica kapalıydı. TDV açılınca «karakoyunlular» ve «cihan-sah» yeniden okunmalı.
+- [ ] B-DEVLETSIZ2-0101-3 (açılamadı): Ekim 1782 Rus işgali (m-014011): TDV «şahin-giray» kapalı; Bahçesaray, Kefe ve Akmescid için `isg:` yazılmadı.
+- [ ] B-DEVLETSIZ2-0101-4 (denenmedi): Potop (1655-1657): Poznan için okunan Kościelniak (doi 10.12797/SH.62.2019.01.03): İsveçliler 29 Temmuz 1655'te girdi, 1656 Paskalyasından sonra Brandenburg'a bıraktı, Brandenburglular 1657'de çıkarıldı. Bitiş günü ile Varşova, Krakov ve öteki şehirlerin günleri okunmadı; harita yarım kalmasın diye yazılmadı.
+- [ ] B-DEVLETSIZ2-0101-5 (denenmedi): Batı Kudüs için ayrı nokta ve 1948-1967 sahipliği (egemenlik mi işgal mi) kararı ve kaynağı yok; Kudüs tek noktayla Ürdün işgalinde görünüyor.
+- [ ] B-DEVLETSIZ2-0101-6 (denenmedi): Reni noktasının 1991 öncesi dönemi yok (rehber: 19 Temmuz 1941 işgal, 26 Ağustos 1944 geri alınış okundu; 1918-1940 zinciri okunmadı). Kili'nin 1941 günü okunmadı.
+- [ ] B-DEVLETSIZ2-0101-7 (denenmedi): Varşova'da Rus garnizonunun şehri Prusya'ya bıraktığı gün okunmadı; işgal üçüncü taksim günüyle bitirildi.
+- [ ] B-DEVLETSIZ2-0101-8 (denenmedi): m-018194'ün eski 22 Temmuz 1941 günü ikincil aktarımdı; Romen akademik kaynağı okunmadı, rehberin 19 Temmuz günüyle karşılaştırılmalı. Bălți'de de rehber 7 Temmuz, eski metin 9 Temmuz der (Ç-DEVLETSIZ2-0101-2).

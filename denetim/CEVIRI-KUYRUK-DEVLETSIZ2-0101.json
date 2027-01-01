@@ -1,0 +1,65 @@
+{
+ "not": "duzelt-devletsiz2-0101: yeni, metni/günü değişen ya da dosyası taşınan maddeler (18aec779d8 tabanına göre)",
+ "maddeler": [
+  {
+   "kimlik": "m-018193",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1941-07-16"
+  },
+  {
+   "kimlik": "m-018194",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1941-07-19",
+   "eski_t": "1941-07-22"
+  },
+  {
+   "kimlik": "m-018316",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1944-03-29"
+  },
+  {
+   "kimlik": "m-018351",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1944-08-24"
+  },
+  {
+   "kimlik": "m-018531",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-08-15",
+   "eski_t": "1947-08-14"
+  },
+  {
+   "kimlik": "m-018560",
+   "dosya": "kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-05-14"
+  },
+  {
+   "kimlik": "m-018347",
+   "dosya": "kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-08-25"
+  },
+  {
+   "kimlik": "m-981047",
+   "dosya": "olaylar_ek16.js",
+   "t": "1626-07-15"
+  },
+  {
+   "kimlik": "m-012266",
+   "dosya": "olaylar_ek16.js",
+   "t": "1629-09-26",
+   "eski_t": "1629-09-16",
+   "eski_dosya": "kronoloji_isvec.js"
+  },
+  {
+   "kimlik": "m-981048",
+   "dosya": "olaylar_ek16.js",
+   "t": "1635-09-12"
+  },
+  {
+   "kimlik": "m-014244",
+   "dosya": "olaylar_ek16.js",
+   "t": "1794-11-04",
+   "eski_dosya": "kronoloji_lehistan.js"
+  }
+ ]
+}

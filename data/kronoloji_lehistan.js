@@ -231,7 +231,7 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Żółkiewski'nin kuvvetleri kat kat büyük bir Rus-İsveç ordusunu bozguna uğrattı ve Polonya garnizonu Moskova Kremlin'ine girdi. Rus tarihyazımının \"Karışıklıklar Devri\" dediği dönemin bu evresi, Polonya anlatısında doğuda erişilen en uç noktadır.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Klušino mūšis» https://www.vle.lt/straipsnis/klusino-musis/ — «Vyko 1610 07 04 prie Klušino» ; el-kitabi", yer_kon:[55.658,34.93] },
 
-{ kimlik:"m-012174","toprak":true,  t:"1618-12-11", b:"Deulino Mütarekesi — Smolensk ve Çernigov kazanıldı", tur:"antlasma",
+{ kimlik:"m-012174","odak_yer":["Smolensk","Çernigov","Novgorod-Seversk"],"toprak":true,  t:"1618-12-11", b:"Deulino Mütarekesi — Smolensk ve Çernigov kazanıldı", tur:"antlasma",
   onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
   yer_id:"",
   d:"Moskova ile yapılan on dört buçuk yıllık mütareke Rzeczpospolita'ya doğuda en geniş sınırlarını verdi. Cumhuriyet bu tarihte yaklaşık bir milyon kilometrekareyle Avrupa'nın en büyük devletlerinden biriydi.",
@@ -470,11 +470,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Tırpanlarla silahlanmış köylü birlikleri Rus topçusunu ele geçirerek muharebeyi kazandı. Zafer askerî olarak küçük ama simgesel olarak büyüktü: mücadele ilk kez soyluların ötesine geçmişti.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «1794 sukilimas» https://www.vle.lt/straipsnis/n1794-sukilimas/ — «04 04 ties Racławicais (Kielcų vaivadija) sumušė Rusijos kariuomenės dalinį» ; el-kitabi", yer_kon:[50.3297,20.2322] },
 
-{ kimlik:"m-014244","toprak":true,  t:"1794-11-04", b:"Praga katliamı — Varşova'nın düşüşü", tur:"savas",
-  onem:4, dunya:2, kapsam:"ic", etiket:["savas","toprak-kayip","konu-askeri"],
-  yer_id:"Varşova",
-  d:"Suvorov'un kuvvetleri Varşova'nın Vistül'ün sağ yakasındaki mahallesini ele geçirirken binlerce sivil öldürüldü; şehir iki gün sonra teslim oldu. Ayaklanma bastırıldı ve devletin son direnci kırıldı.",
-  kaynak:"Encyklopedia PWN, «Praga» https://encyklopedia.pwn.pl/haslo/Praga;3961645.html (site 2026'da kapalı; Wayback kopyası 20240418) — «4 XI 1794 szturm wojsk ros. A. Suworowa na szańce» ; el-kitabi" },
 
 
 // ═════════════ V. DEVLETSİZ YÜZYIL (1795-1918) — seyrek ═════════════
