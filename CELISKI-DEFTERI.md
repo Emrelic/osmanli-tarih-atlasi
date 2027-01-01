@@ -3783,3 +3783,12 @@ TDV: 11 Kasım 1912 · W. Miller (1923, XVIII. bölüm sonu, okundu): ada meclis
 
 ## Ç-TOPLUKURAL-0101-9 (Gazne garnizonunun iç kaleyi boşaltması, 1 Ocak 2027)
 J. W. Kaye III, s. 160: Kandehar’a gelen ilk haberde 8 Mart 1842 · aynı eser, s. 163: 6 Mart 1842 (anlatı). KARAR: KAPANDI, 6 Mart; ilk haber yerli ulaktandır.
+
+## Ç-DEVLETSIZ2-0101-1 (Pakistan'ın kuruluş günü, 1 Ocak 2027)
+TDV (kayıttaki aktarım): plan 14 Ağustos 1947'de fiilen uygulandı · Indian Independence Act 1947, s. 1(1) (kayıttaki alıntı): 15 Ağustos · Office of the Historian (history.state.gov, okundu): iki dominyon 15 Ağustos 1947'de kuruldu. KARAR: 15 Ağustos; m-018531 taşındı, harita zaten bu gündeydi.
+
+## Ç-DEVLETSIZ2-0101-2 (Bălți ve Tuna kıyısı 1941, 1 Ocak 2027)
+Voyenizdat 1985 rehberi: Bălți 7 Temmuz, İsmail ve Reni 19 Temmuz · eski metin (RFE/RL, IPN; Rotaru'nun ikincil aktarımı): Bălți 9 Temmuz, İsmail ve Kili 22 Temmuz. KARAR: AÇIK; okunan tek kaynak rehber olduğu için onun günleri yazıldı, Romen kaynağı okunmadı.
+
+## Ç-DEVLETSIZ2-0101-3 (Truk'un teslim günü 1945, 1 Ocak 2027)
+U.S. Marine Corps tarihi c. V (böl. III-3) ve Cressman, Official Chronology: 2 Eylül 1945 · Chronik des Seekrieges (wlb-stuttgart.de): 3 Eylül. KARAR: 2 Eylül (iki ABD resmî tarihi); harita bu güne bağlı değil, Weno'da `isg:` bayrak günüyle (25 Kasım) başlar.

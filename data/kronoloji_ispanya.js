@@ -549,7 +549,7 @@ window.KRONOLOJI_ISPANYA = [
   d:"Amiral John Jervis ve komodor Horatio Nelson komutasındaki İngiliz filosu, sayıca üstün İspanyol donanmasını Aziz Vincent Burnu açıklarında yendi; yenilgi, San Ildefonso ittifakının İspanya'ya deniz gücü açısından bedelini gösterdi.",
   kaynak:"Gran Enciclopèdia Catalana, «Carles IV d’Espanya» https://www.enciclopedia.cat/gran-enciclopedia-catalana/carles-iv-despanya — «els anglesos, que l’atacaven repetidament (batalla del cap San Vicente, 1797)» ; standart akademik kaynak", yer_kon:[37.02,-9], ic_not_t:"gün yalnız güvensiz kaynakta: 1797-02-14; güvenilir kaynağın tarihi: 1797; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
-{ kimlik:"m-014388","toprak":true,  t:"1800-01-01", b:"Üçüncü San Ildefonso Antlaşması — Louisiana Fransa'ya geri verildi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
+{ kimlik:"m-014388","odak_yer":["New Orleans"],"toprak":true,  t:"1800-01-01", b:"Üçüncü San Ildefonso Antlaşması — Louisiana Fransa'ya geri verildi", tur:"antlasma", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
   d:"Napolyon'un baskısıyla İspanya, 1763'te devraldığı Louisiana'yı gizli bir antlaşmayla Fransa'ya iade etti; toprak üç yıl sonra Fransa tarafından ABD'ye satılacaktı (Louisiana Satın Alımı).",
   kaynak:"Gran Enciclopèdia Catalana, «Louisiana» https://www.enciclopedia.cat/gran-enciclopedia-catalana/louisiana-0 — «França la recuperà el 1800, i el 1803 la vengué als EUA» ; standart akademik kaynak", yer_kon:[40.8975,-4.0075], ic_not_t:"gün yalnız güvensiz kaynakta: 1800-10-01; güvenilir kaynağın tarihi: 1800; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
