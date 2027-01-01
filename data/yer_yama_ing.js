@@ -43,9 +43,6 @@ window.YER_YAMA_ING = [
 { dosya:"kronoloji_ingiltere.js", t:"1348-01-01", b:"Kara Ölüm İngiltere'ye ulaştı",
   eksik_nokta:{ ad:"Melcombe (Weymouth)", enlem:50.6151, boylam:-2.459, kaynak:"standart akademik kaynak — Kara Ölüm İngiltere'ye ilk kez Melcombe (bugünkü Weymouth) limanından girdi, Haziran 1348" } },
 
-{ dosya:"kronoloji_ingiltere.js", t:"1360-01-01", b:"Brétigny Antlaşması",
-  eksik_nokta:{ ad:"Brétigny", enlem:48.43, boylam:1.49, kaynak:"standart akademik kaynak — Brétigny Antlaşması, Chartres yakınındaki Brétigny köyünde görüşüldü; ⚠️ konum hafif belirsiz, birden fazla \"Brétigny\" yerleşimi var Fransa'da, bu Chartres yakınındakidir" } },
-
 { dosya:"kronoloji_ingiltere.js", t:"1387-01-01", b:"Chaucer'ın Canterbury Hikâyeleri'ni yazmaya başlaması",
   kapsam_genis:true, not:"Bir yazım sürecinin başlangıcı — Chaucer'ın o dönem hangi konumda yazdığı belgelenmemiş, tek noktaya sığmaz" },
 

@@ -6046,6 +6046,28 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-POSTIT2-0101-10 (1.01.2027): #639 ve #647 yeni künye ve boya bekler: denetim/MOTOR-LISTE-POSTIT2-0101.md. Minsk, Vilnius, Grodno, Šiauliai 1243 için bu turda yeni arama yapılmadı.
 - [ ] B-POSTIT2-0101-11 (1.01.2027): #737 Gwadar’ın 8 Eylül 1958 günü tek dergi makalesine dayanır; UK Treaties kaydı 6739 HTTP 500 verdi: açılamadı. Çâhbahâr’ın Umman dönemi (1792 sonrası, Lorimer s. 603) araştırılmadı.
 
+## DUZELT-BATI3-0101 (KASA’nın Batı Avrupa 2 bulguları, satır 67-113; 1 Ocak 2027, dal duzelt-bati3-0101)
+Hüküm listesi: `denetim/DUZELTME-BATI3-0101.tsv` · motor işi: `denetim/MOTOR-LISTE-BATI3-0101.md`
+- [ ] B-BATI3-0101-01 (denenmedi): satır 76 (habsburg-hollandasi) — Den Briel noktası yok; Hollanda ve Zeeland kentlerinin 1572-1581 isyan dönemi için kent kent gün okunmadı.
+- [ ] B-BATI3-0101-02 (okunmadı): satır 84 (monako) — Ventimiglia, Sanremo, Imperia noktası: Treccani «Ventimiglia» 1505’e dek sık el değişimi anlatır, dilimler gün/yılla yazılamadı.
+- [ ] B-BATI3-0101-03 (denenmedi): satır 88 (luksemburg-kontlugu) — m-023726 kaynağı Vikipedi; akademik kaynak bu turda aranmadı.
+- [ ] B-BATI3-0101-04 (okunmadı): satır 99 (avusturya-hollandasi) — Belçika Birleşik Devletleri’nin künyesi ve boyası yok (MOTOR-LISTE-BATI3-0101).
+- [ ] B-BATI3-0101-05 (okunmadı): Yeni nokta adayları: Agen, Saintes, Angoulême, Rodez, Tarbes (1360-1369), Zutphen, Deventer, Zwolle.
+- [ ] B-BATI3-0101-06 (denenmedi): Guyenne’e 1324-1327 Fransız el koyması; m-024575 ve m-024579 (1451-1452) için akademik kaynak.
+- [ ] B-BATI3-0101-07 (okunmadı): m-023846: 24 Mayıs 1337 gününün dayanağı Sumption açılmadı; Tout yalnız yaz der.
+- [ ] B-BATI3-0101-08 (denenmedi): m-024107, m-025150 (Gelre 1379, 1538), m-024836 (Utrecht 1496), m-024450, m-024496, m-024772, m-025775, m-025868 (Hainaut) Vikipedi’ye dayanıyor.
+- [ ] B-BATI3-0101-09 (okunmadı): Gelre kentlerinin 1480-1492 Habsburg ve 1504-1506 dönemleri; Oversticht’in 1522-1528 Gelre yönetimi: kent günleri yok.
+- [ ] B-BATI3-0101-10 (okunmadı): Monako: 1317-1331 arasındaki kaybın yılı; 1341 satın alması ile 1331 anlatısının çelişmesi; 1918 Fransız himayesinin bitişi; m-028798 kaynağı.
+- [ ] B-BATI3-0101-11 (okunmadı): Konfederasyon dönemi (1642-1649): Tuam, Castlebar, Ennis, Tralee, Mullingar, Cavan, Monaghan, Sligo, Donegal, Omagh, Armagh; m-025668, 025698, 025699 eski takvim günleri ve kaynakları.
+- [ ] B-BATI3-0101-12 (okunmadı): 1792-93: Gent, Brugge, Ypres, Nieuwpoort, Charleroi, Hoogstraten işgal günleri (Chuquet, Jemappes s. 146-147 okundu: kentlerin alındığını yazar, gün vermez; Kerenveyer’in 15 Kasım 1792 mektubu ancak en geç günü verir, boşaltılma orada geçmez); Leuven’e giriş, Mons ve Tournai’nin boşaltılma günü.
+- [ ] B-BATI3-0101-13 (okunmadı): Avignon 1476-1483 ve 1536 Fransız işgallerinin günleri.
+- [ ] B-BATI3-0101-14 (okunmadı): Besançon’un 1668 teslimi 6 mı 7 Şubat mı (Rousset kapı önüne varışı 6 Şubat verir).
+- [ ] B-BATI3-0101-15 (okunmadı): Carpentras’a özgü 1663, 1664, 1688 ve 1689 günleri; günler Avignon’dan alındı.
+- [ ] B-BATI3-0101-16 (bulunamadı): m-009213: Harlech’in düştüğü yıl için akademik kaynak; Cadw sayfası açılamadı (403).
+- [ ] B-BATI3-0101-17 (denenmedi): m-015119 (On Gün Seferi) Britannica ve Vikipedi’ye dayanıyor; Pirenne VII s. 32: ateşkes 2 Ağustos’ta bozuldu, ordu iki gün sonra girdi.
+- [ ] B-BATI3-0101-18 (okunmadı): m-013772: 10 Mayıs 1765 kraliyet onayı günü; manxnotebook sayfası yalnız yılı verir.
+- [ ] B-BATI3-0101-19 (okunmadı): Castell y Bere’nin 1404-1409 durumu Harlech’ten devralındı; kaleye özgü cümle yok.
+- [ ] B-BATI3-0101-20 (bulunamadı): Monako etiketinin anahtarı «Monako (Monaco-Ville Kayaligi)» Türkçe harfsiz; yeniden adlandırma motor girdisini de etkilediği için ayrı iş.
 ## BORC-0101D — örtüsüz kırılma günleri (1.01.2027)
 - [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
 - [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
@@ -6074,3 +6096,10 @@ Hüküm listesi: `denetim/DUZELTME-BATI2-0101.tsv` · motor işleri: `denetim/MO
 - [ ] B-DOGUASYA3-0101-19 (bulunamadı): Çamdo ve Markam'ın 1909 sonunda alındığı gün (harita 1909-12-01 kullanıyor, yıl düzeyi, beyanlı), Derge beyliğinin 1727-1908 bağlılık biçimi, 1950-10-19 dışında Doğu Tibet yerlerinin işgal günleri.
 - [ ] B-DOGUASYA3-0101-20 (bulunamadı): sanzan künyesine `tabi:` yazılmadı. Okunan kaynaklar (kotobank 南山, 北山, 琉球王国) Ming'in üç kralı ayrı yıllarda tanıdığını (冊封; 1372 haraç, 1380, 1383) söyler, himaye ya da egemenlik devri demez; tek kimlik üç krallığı taşıdığı için gün de tek değil.
 - [ ] B-DOGUASYA3-0101-21 (koşu sonrası ölçülecek): Wake Adası motorun kara dosyasında yok (motor_kara.geojson; denetim ölçümü), nokta kıyının 1,35 km dışında. Koşudan sonra boyanıp boyanmadığına bakılsın. Rota ve Saipan'da meiji-japonya ucu 1947-07-18, künye 1947-05-03'te bitiyor; ikisi birlikte ele alınmalı.
+## KUTSAL-0101 — işgal mi sahiplik mi (1 Ocak 2027, dal duzelt-kutsal-0101)
+- [x] B-KUTSAL-0101-1: KAPANDI 1.01.2027 (koordinatör kararı): 1736-39’da Niş, Azak, Özi, Hotin `s:`; Or Kapı, Yaş, Karasubazar kısa baskın/geçiş, `isg:`.
+- [x] B-KUTSAL-0101-2: KAPANDI 1.01.2027 (koordinatör kararı): Poti 1809-12 ve 1828-29 `isg:`, sahip Edirne 1829’da değişir. Sohum 1810’dan Akkerman’a (1826-10-07) dek `isg:`: Bükreş md. 6 iadeyi öngördü, Rusya vermedi, Osmanlı kaybı 1826’da kabul etti. Adakale ayrı sebep notuyla `s:` kaldı.
+- [ ] B-KUTSAL-0101-KARAR (Emre onayı bekliyor; koordinatör önerisi): "1768 öncesi kendi idaresine katılan yer `s:`; 1768 sonrası sahip barışla değişir, öncesi `isg:`". Öneriye göre yazıldı: Meciboj, Priştine, Prizren, Kosova Ovası, Niş 1737, Azak 1736-39, Özi 1737-39, Hotin 1739 (`s:`); Poti 1809-12 ve 1828-29, Sohum 1810-26 (`isg:`). Niş, Azak, Özi ve Hotin’de kale alındı, garnizon kondu; idareye katıldığı okunmadı, `s:` yalnız tutarlılık içindir. Onaylanmazsa geri çevrilir.
+- [ ] B-KUTSAL-0101-3 (gün DENENMEDİ): Butrint 1716 Osmanlı dönemi `isg:`, uçları yıl sınırı; aynı seferdeki Ayamavra ve Çuha `s:`. Gün okununca `s:` olmalı.
+- [ ] B-KUTSAL-0101-4 (gün açık makalede BULUNAMADI): Bar (Podolya) haritada 1672-1699 kesintisiz Osmanlı. Zapadenko - Leskiv 2022: Aralık 1673’te Bar hâlâ Osmanlı’daydı; Ekim 1676’da Leh garnizonundaydı, Haziran 1678’de çıkma emri aldı; 1684 sonrasında Osmanlı Kamaniçe dışındaki Podolya’yı fiilen elinde tutmuyordu. Lehlere geçiş (1674-76 arası) ve çıkış günü yazmıyor; Kołodziejczyk 1994 okunmalı. Aynı makale Yazlofça’nın Aralık 1673 başında Osmanlılarca boşaltıldığını, Lehlerin Zinkiv, Sataniv ve Yahilnytsia’yı geri aldığını da yazar; kayıtlarla karşılaştırılmadı.
+- [ ] B-KUTSAL-0101-5 (gün DENENMEDİ): Meciboj’un 1672-08-27 günü Kamaniçe’nin günüdür; aynı makale Osmanlı’nın kaleye 1673 başında yerleştiğini yazar.

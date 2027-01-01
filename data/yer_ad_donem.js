@@ -4,6 +4,10 @@
 //   etiket "" ise yer o günden sonra haritada işaretlenmez (terk edilmiş yerleşim; toprağı kalır).
 // Okuyan: js/app.js yerAdiTarihte(). Yeni satır akademik ya da resmî kaynakla yazılır.
 window.YER_AD_DONEM = {
+  // BATI3-0101: ayraçtaki ülke eki kayıt anahtarını ayırt eder; Belçika 1830'dan önce yoktur, etikette yazılmaz.
+  "Neufchâteau (Belçika)": [["1000-01-01", "Neufchâteau"]],
+  // Ayraçtaki ek yalnız kayıt anahtarıdır (BATI3-0101).
+  "Monako (Monaco-Ville Kayaligi)": [["1281-01-01", "Monako"]],
   // Osmanlı adı: TDV İslâm Ansiklopedisi «Budin» maddesi (islamansiklopedisi.org.tr/budin; yerleşim kaydının
   // `kaynak:` alanı). Başlangıç günü kronoloji m-010817 (1526 teslim), 1686 ucu yerleşimin `d:` ucu.
   // Buda: kale 1241 sonrasında kuruldu (TDV budin, Treccani Budapest; yerleşim kaydı). Yıl.

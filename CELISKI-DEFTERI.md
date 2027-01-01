@@ -3491,6 +3491,9 @@ Kalgan: 26 Ağustos 1937 (IMTFE, haritanın dayanağı) · 27 Ağustos (Japan Ye
 ## Ç-POSTIT2-0101-2 — Çin 1945: işgalin bitişi genel teslim mi, bölge teslimi mi (1 Ocak 2027)
 Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık 1945 (中国受降档案, saac.gov.cn). KARAR: bölge töreninin günü yazıldı (Pekin, Jinan ve Qingdao’da kullanılan ölçüt); Xuzhou ve Jiujiang buna göre düzeldi. DURUM: KAPANDI.
 
+## Ç-POSTIT2-0101-6 — Kaifeng ve Anqing 1938’de ne gün alındı (1 Ocak 2027)
+Kaifeng: 6 Haziran 1938 öğleden sonra (China Year Book 1939, bl. XV) · 6 Haziran (The Japan Year Book 1939-40, günlük) · 5 Haziran (aynı yıllığın anlatı bölümü, s. 1072 yöresi). Anqing: 12 Haziran 1938 (China Year Book 1939) · 12 Haziran gecesi (The Japan Year Book 1939-40, anlatı) · 13 Haziran (aynı yıllığın günlüğü). Hepsi okundu; Japon yıllığı kendi içinde bir gün ayrılır. KARAR: China Year Book ile Japon yıllığının bir bölümünün birleştiği günler: Kaifeng 6, Anqing 12 Haziran; haritada ve m-385208’de gün değişmedi. DURUM: KAPANDI.
+
 ## Ç-POSTIT2-0101-5 — Bhamo 1942’de ne gün alındı (1 Ocak 2027)
 3 Mayıs 1942 (Royal Institute of International Affairs, Chronology of the Second World War, 1947, s. 123, İngiliz) · 3 Mayıs (The Japan Year Book 1942-43 günlüğü, Japon) · 4 Mayıs (M. H. Williams, Chronology 1941-1945, CMH Pub 11-1, ABD ordusu). Üçü de okundu. KARAR: birbirinden bağımsız iki kaynakla 3 Mayıs; Katha ve Namkham Bhamo’nun gününü izler. DURUM: KAPANDI.
 
@@ -3500,6 +3503,26 @@ Nanking genel teslimi 9 Eylül 1945 · bölge törenleri 4 Eylül – 27 Aralık
 ## Ç-POSTIT2-0101-3 — Ural ve Sibirya 1919-1920 günleri (1 Ocak 2027)
 Yekaterinburg: 17 Temmuz 1919 (Stewart 1933, haritaya yazıldı); başka gün veren okunmuş kaynak yok, tek kaynaklı. Perm: 3 Temmuz 1919 (Stewart) · 1 Temmuz (Başkurt Ansiklopedisi, KASA okuması 30.12.2026). Çita: partizanlar 20-21 Ekim 1920 gecesi girdi (Stewart) · haritada 10 Kasım 1920. KARAR: Perm 3 Temmuz; Çita değişmedi, ikinci kaynak bulunamadı. DURUM: AÇIK.
 
+## Ç-BATI3-0101-1 — Avignon’un 1768 işgali: 11 Haziran / 11 Aralık (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Avignone»: karar 9 Haziran, işgal «dall’11 dicembre seguente» · Joudou s. 413: «Louis XV s’étant emparé d’Avignon le 11 juin 1768». KARAR: 11 Haziran (karardan iki gün sonra; Treccani’de ay yanlışı olası). DURUM: AÇIK (üçüncü kaynak okunmadı).
+
+## Ç-BATI3-0101-2 — Avignon’un ikinci işgali: 1668-1669 / 1688-1689 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «2 ottobre 1668 … 20 ottobre 1669» · Pastor XXXII: La Trousse 13 Eylül 1688’de buyruk aldı, Ekim 1688’de kenti aldı; anlatılan regalia ve elçilik çekişmesi 1688’dedir. KARAR: 1688-10 (ay) ve 1689-10-20. DURUM: KAPALI.
+
+## Ç-BATI3-0101-3 — Ypres 1302’de ne zaman taraf değiştirdi (1 Ocak 2027, DUZELT-BATI3-0101)
+Pirenne I iki ayrı şey söyler: s. 419 (mayıs) zanaatkârlar kapıları Gui de Namur’a açtırdı; zafer anlatısında Ypres patriciyenin elindeydi, haber gelince zanaatkârlar yönetimi devirdi. KARAR: harita 11 Temmuz 1302’de kalır, madde Ypres’i anmaz. DURUM: AÇIK.
+
+## Ç-BATI3-0101-4 — Champagne’ın Fransa tacına katılması: 1284 / 1314 / 1364 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Champagne»: 1284 kişisel birlik, kesin katılım 1364 · eski madde 1314 (özet sayfa). KARAR: renk 1284’ten Fransa, metinde 1364. DURUM: KAPALI.
+
+## Ç-BATI3-0101-5 — Utrecht’in V. Karl’a geçişi: 20 / 21 Ekim 1528 (1 Ocak 2027, DUZELT-BATI3-0101)
+eski kayıt 20 Ekim (Vikipedi) · Pirenne III ve Treccani «Utrecht» 21 Ekim. KARAR: 21 Ekim, çift teyit. DURUM: KAPALI.
+
+## Ç-BATI3-0101-6 — Monako’nun Grimaldilere dönüşü: 1331 / 1341 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Principato di Monaco»: 1317 ve 1331’de geri alındı · Treccani «Grimaldi»: Carlo 1341’de Spinola’lardan satın aldı. KARAR: 1317-1357 Grimaldi, beyanlı. DURUM: AÇIK.
+
+## Ç-BATI3-0101-7 — Avignon ve Comtat’ın geri verilmesi: 10 / 23 Nisan 1774 (1 Ocak 2027, DUZELT-BATI3-0101)
+Treccani «Avignone»: işgal «durò sino al 10 aprile 1774» · B. Thomas, Éditions du CTHS, 2015 (books.openedition.org/cths/1263): «Avignon et le Comtat sont rendus au pape Clément XIV le 23 avril 1774». KARAR: Avignon 10 Nisan, Carpentras (Comtat) 23 Nisan; üçüncü kaynak okunmadı. DURUM: AÇIK.
 ## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
 Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
 

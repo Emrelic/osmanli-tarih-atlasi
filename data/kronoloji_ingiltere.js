@@ -253,11 +253,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Kara Prens Edward komutasındaki İngiliz kuvvetleri Fransız ordusunu bozguna uğratıp Kral II. Jean'ı esir aldı. Fransa'nın kralsız kalması ülkeyi derin bir siyasî krize sürükledi ve İngiltere'ye ağır bir fidye kazandırdı.",
   kaynak:"A Dictionary of World History (OUP), «Poitiers, Battle of (19 September 1356)» https://www.oxfordreference.com/display/10.1093/acref/9780199685691.001.0001/acref-9780199685691-e-2929 — «Poitiers, Battle of (19 September 1356)» ; el-kitabi" },
 
-{ kimlik:"m-008571","toprak":true,  t:"1360-01-01", b:"Brétigny Antlaşması", tur:"antlasma",
-  onem:3, dunya:3, kapsam:"dis", etiket:["antlasma","toprak-kazanc","ingiltere","konu-askeri","konu-diplomasi"],
-  yer_id:"",
-  d:"Fransa, ağır bir fidye karşılığında Akitanya başta olmak üzere geniş toprakları tam egemenlikle İngiltere'ye bıraktı ve III. Edward karşılığında Fransız tahtı iddiasından vazgeçti. Barış kısa sürdü; savaş 1369'da yeniden alevlendi.",
-  kaynak:"A Dictionary of British History (OUP), «Brétigny, treaty of» https://www.oxfordreference.com/display/10.1093/acref/9780191758027.001.0001/acref-9780191758027-e-498 — «negotiations commenced in May 1360 at Brétigny, near Chartres» ; el-kitabi", yer_kon:[48.43,1.49], ic_not_t:"gün yalnız güvensiz kaynakta: 1360-05-08; güvenilir kaynağın tarihi: 1360-05; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
 
 // ═════════════ C) 14. YÜZYIL SONU BUHRANI (1376-1399) ═════════════
 
@@ -1912,11 +1907,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Gloucester Dükü Richard (sonradan III. Richard) Ağustos 1482'de Berwick'i İskoçlardan aldı; kent o günden beri kesintisiz İngiliz topraklarıdır.",
   kaynak:"Newcastle University Special Collections, «Berwick-upon-Tweed: The fortified town» https://blogs.ncl.ac.uk/speccoll/?p=2186 — TDV dışı kaynak, akademik teyit bekler", yer_kon:[55.7715,-2.0031], ic_not_t:"gün yalnız Ağustos 1482 (ay) kaynakta; yıla indirildi (TEYIT-KARAR-1014 ilkesi)" },
 
-{ kimlik:"m-009149","toprak":true,  t:"1404-01-01", b:"Glyndŵr Aberystwyth ve Harlech kalelerini aldı", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kazanc","ingiltere","galler","konu-askeri"],
-  yer_id:"",
-  d:"Owain Glyndŵr 1404'te Aberystwyth ve Harlech kalelerini ele geçirdi ve batı Galler'in hâkimi oldu; Harlech onun karargâhı ve ailesinin yurdu oldu.",
-  kaynak:"Dictionary of Welsh Biography, 'OWAIN GLYNDWR (c. 1354 - 1416)' https://biography.wales/article/s-OWAI-GLY-1354.html: 'The capture of Aberystwyth and Harlech in 1404 made him master of west Wales from sea to sea' — gün yok", yer_kon:[52.8606,-4.1089], ic_not_t:"yalnız yıl kaynakta; YYYY-01-01 (yıl hassasiyeti)" },
 
 { kimlik:"m-009202","toprak":true,  t:"1408-01-01", b:"Aberystwyth Kalesi İngilizlere teslim oldu", tur:"toprak-kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","ingiltere","galler","konu-askeri"],
@@ -1924,11 +1914,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Prens Henry'nin 1407'de başlattığı kuşatmanın ardından Aberystwyth Kalesi 1408 sonbaharında İngilizlere teslim oldu.",
   kaynak:"owain-glyndwr.wales (Sieges & Castles) 23 Eylül 1408; DWB 'OWAIN GLYNDWR' kaybı yılsız anar — TDV dışı kaynak, akademik teyit bekler (R. R. Davies, The Revolt of Owain Glyn Dŵr, OUP 1995)", yer_kon:[52.4153,-4.0829], ic_not_t:"gün yalnız popüler kaynakta (23 Eylül 1408); yıla indirildi" },
 
-{ kimlik:"m-009213","toprak":true,  t:"1409-01-01", b:"Harlech Kalesi İngilizlerce geri alındı; Glyndŵr son toprağını yitirdi", tur:"toprak-kayip",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","ingiltere","galler","konu-askeri"],
-  yer_id:"",
-  d:"Aylarca süren kuşatma ve sert kışın ardından Harlech Şubat 1409'da teslim oldu; Glyndŵr'ün elinde tuttuğu son kale gitti, ailesi esir düştü.",
-  kaynak:"Dictionary of Welsh Biography, 'OWAIN GLYNDWR' https://biography.wales/article/s-OWAI-GLY-1354.html (kaybı yılsız anar: 'finally the loss of Aberystwyth and Harlech'); 1409 başı ikincil kaynaklardan (owain-glyndwr.wales; bazı kaynaklar 1408) — TDV dışı kaynak, akademik teyit bekler", yer_kon:[52.8606,-4.1089], ic_not_t:"1408 sonu / Şubat 1409 çelişkisi; gün yok, 1409-01-01 BEYANLI YAKLAŞIKLIK" },
 
 { kimlik:"m-007820","toprak":true,  t:"1296-01-01", b:"Edinburgh Kalesi üç günlük kuşatmanın ardından İngilizlerin eline geçti", tur:"toprak-kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","iskocya","ingiltere","konu-askeri"],

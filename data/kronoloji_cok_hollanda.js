@@ -284,8 +284,8 @@ window.KRONOLOJI_COK_HOLLANDA = [
   onem:3, dunya:2, kapsam:"dis", etiket:["hukumdar","konu-siyasi","benelux"],
   devlet:"belcika", devletler:["belcika"], yer_id:"Brüksel",
   gun:"21 Temmuz 1831",
-  d:"Ulusal Kongre'nin seçtiği Saxe-Coburg'lu Leopold 21 Temmuz 1831'de Brüksel'de anayasaya yemin edip taç giydi (bugünkü Belçika ulusal bayramı). Hollanda'nın 2-12 Ağustos 1831 'On Gün Seferi' ancak Fransız-İngiliz müdahalesiyle durdu.",
-  kaynak:"Britannica «Leopold I (king of Belgium)»; Wikipedia «Leopold I of Belgium» · ikincil kaynak" },
+  d:"Leopold, Place Royale'de kendisine okunan anayasaya yemin etti; yüz bir pare top atışı Belçikalılara bir kralları olduğunu duyurdu. Ulusal Kongre de aynı gün egemenliğini devretti. Hollanda kralı ağustos başında 50.000 kişilik orduyla saldırdı; Belçika'yı Fransız-İngiliz müdahalesi kurtardı.",
+  kaynak:"H. Pirenne, Histoire de Belgique VII (archive.org histoiredebelgiq07pireuoft, okundu 01.01.2027), s. 30-32: «L’inauguration du roi eut lieu le 21 juillet» · Treccani, Enciclopedia Italiana «Belgio» (https://www.treccani.it/enciclopedia/belgio_(Enciclopedia-Italiana)/, okundu 01.01.2027): «L’intervento franco-inglese salvò il Belgio»", ic_not:"BATI3-0101: Britannica ve Vikipedi düştü. «Ulusal bayram» ve «2-12 Ağustos» okunan kaynaklarda yok, metinden çıktı; Pirenne: ateşkes 2 Ağustos’ta bozuldu, ordu iki gün sonra girdi." },
 
 { kimlik:"m-018098","toprak":false,  t:"1940-05-14", b:"Rotterdam bombalandı", tur:"savas",
   onem:4, dunya:2, kapsam:"dis", etiket:["savas","konu-siyasi","benelux"],
