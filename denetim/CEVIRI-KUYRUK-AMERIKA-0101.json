@@ -1,0 +1,698 @@
+{
+ "not": "DUZELT-AMERIKA-0101: metni ya da günü değişen ve yeni maddeler; ceviri_* dosyalarına dokunulmadı.",
+ "maddeler": [
+  {
+   "kimlik": "m-026934",
+   "dosya": "data/devletler.js",
+   "t": "1811-05-18",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Charrúa savaşçıları, José Artigas'ın bağımsızlık ordusu safında Las Piedras Muharebesi'nde İspanyol kuvvetlerine karşı savaştı"
+  },
+  {
+   "kimlik": "m-026084",
+   "dosya": "data/devletler.js",
+   "t": "1721-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Asunción toprak sahipleri Cizvit ticaret ve emek tekeline karşı ayaklandı"
+  },
+  {
+   "kimlik": "m-026253",
+   "dosya": "data/devletler.js",
+   "t": "1754-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "İspanya ile Portekiz, antlaşmayla kararlaştırılan toprak paylaşımını zorla uygulatmak için misyonlara ortak saldırı başlattı"
+  },
+  {
+   "kimlik": "m-025777",
+   "dosya": "data/devletler.js",
+   "t": "1659-02-16",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Marajó halklarının önderleri, kalabalık bir toplulukla Küllerin Çarşambası günü beklenmedik biçimde Belém'e gelerek Vieira'nın barış önerisine yanıt verdi."
+  },
+  {
+   "kimlik": "m-027344",
+   "dosya": "data/devletler.js",
+   "t": "1836-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Marajó ve çevre adalarındaki son Aruã toplulukları Cabanagem ayaklanması yıllarında (1834-1836) büyük olasılıkla ortadan kalktı"
+  },
+  {
+   "kimlik": "m-026430",
+   "dosya": "data/devletler.js",
+   "t": "1778-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Peter Pond, yerli rehberlerin gösterdiği Methye Geçidi'ni aşarak Athabasca bölgesine ulaştı ve Athabasca Irmağı kıyısında kışladı; Dene topluluklarıyla doğrudan kürk ticareti başladı."
+  },
+  {
+   "kimlik": "m-027290",
+   "dosya": "data/devletler.js",
+   "t": "1832-05-14",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Stillman's Run: Binbaşı Stillman komutasındaki yaklaşık 275 Illinois milisi, yaklaşık 40 Sauk savaşçısı karşısında panikle dağıldı; bu ağır yenilgi Illinois Valisi'nin 7.000 kişilik güç toplamasına yol açtı."
+  },
+  {
+   "kimlik": "m-026477",
+   "dosya": "data/devletler.js",
+   "t": "1784-08-01",
+   "alanlar": []
+  },
+  {
+   "kimlik": "m-026314",
+   "dosya": "data/devletler.js",
+   "t": "1763-02-10",
+   "alanlar": []
+  },
+  {
+   "kimlik": "m-023515",
+   "dosya": "data/devletler.js",
+   "t": "1281-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ponka toplulukları"
+  },
+  {
+   "kimlik": "m-023516",
+   "dosya": "data/devletler.js",
+   "t": "1281-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Occaneechi topluluğu Roanoke Irmağı'ndaki adada"
+  },
+  {
+   "kimlik": "m-025857",
+   "dosya": "data/devletler.js",
+   "t": "1676-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Bacon Ayaklanması sırasında adadaki yerleşimleri basıldı; topluluk dağıldı"
+  },
+  {
+   "kimlik": "m-026490",
+   "dosya": "data/devletler.js",
+   "t": "1786-01-03",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Hopewell Antlaşması: Choctaw, ABD'nin korumasına karşılık 69.120 akre toprağı devretti."
+  },
+  {
+   "kimlik": "m-026811",
+   "dosya": "data/devletler.js",
+   "t": "1805-11-16",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Mount Dexter Antlaşması: Choctaw yaklaşık 4.142.720 akre toprağı ABD'ye devretti, karşılığında yılda 48.000 dolar ödenek bağlandı; o güne dek en büyük devir."
+  },
+  {
+   "kimlik": "m-026994",
+   "dosya": "data/devletler.js",
+   "t": "1814-08-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Fort Jackson Antlaşması imzalandı: Creek Konfederasyonu, bugünkü güney Georgia ve orta Alabama'da 21 milyon akreden fazla toprağını ABD'ye devretti"
+  },
+  {
+   "kimlik": "m-025483",
+   "dosya": "data/devletler.js",
+   "t": "1607-05-23",
+   "alanlar": []
+  },
+  {
+   "kimlik": "m-024837",
+   "dosya": "data/devletler.js",
+   "t": "1497-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ahuitzotl'un orduları Zapotek-Mixtek ittifakına saldırıp Guiengola'yı yaklaşık yedi ay kuşattı; kaynaklar savaşı 1497-1502 arasında tarihler, sonuç tartışmalıdır."
+  },
+  {
+   "kimlik": "m-025873",
+   "dosya": "data/devletler.js",
+   "t": "1680-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Pueblo Ayaklanması İspanyolları geçici olarak Yeni Meksika'dan çıkardı; atlar kuzey ve doğu kabilelerine yayıldı."
+  },
+  {
+   "kimlik": "m-026425",
+   "dosya": "data/devletler.js",
+   "t": "1777-09-08",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Venezuela eyaletleri idarî ve askerî bakımdan Yeni Granada'dan ayrılıp Venezuela Genel Kaptanlığı'na bağlandı."
+  },
+  {
+   "kimlik": "m-026692",
+   "dosya": "data/devletler.js",
+   "t": "1800-10-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "San Ildefonso Antlaşması: İspanya, Louisiana'yı belirli koşullar yerine geldikten sonra Fransa'ya geri vermeyi gizlice üstlendi."
+  },
+  {
+   "kimlik": "m-026415",
+   "dosya": "data/devletler.js",
+   "t": "1776-07-02",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Kıta Kongresi bağımsızlık lehinde oy verdi."
+  },
+  {
+   "kimlik": "m-027041",
+   "dosya": "data/devletler.js",
+   "t": "1816-06-19",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Seven Oaks'ta Kuzeybatı Şirketi'ne bağlı Métis'ler, Red River Kolonisi Valisi Semple ve yirmi kadar adamını öldürdü; iki şirket arasındaki kürk savaşı doruğa çıktı, Métis ayrı bir siyasî özne olarak belirdi."
+  },
+  {
+   "kimlik": "m-025745",
+   "dosya": "data/devletler.js",
+   "t": "1654-01-26",
+   "alanlar": []
+  },
+  {
+   "kimlik": "m-027153",
+   "dosya": "data/devletler.js",
+   "t": "1823-09-18",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Moultrie Creek Antlaşması: Seminoller orta Florida'da 4 milyon akrelik bölgeye yerleştirildi (18 Eylül 1823)."
+  },
+  {
+   "kimlik": "m-013637",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1750-01-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İspanya ve Portekiz, Güney Amerika'da toprak alışverişini fiilî işgal ilkesine (uti possidetis) dayandıran Madrid Antlaşması'nı imzaladı; antlaşma Portekiz Brezilyası'na bugünkü sınırlarına yakın bir genişlik tanıyor, Colonia do Sacramento'nun İspanya'ya, yedi misyonun (Sete Povos) Portekiz'e bırakılmasını öngörüyordu. Antlaşma 1761'de iptal edildi."
+  },
+  {
+   "kimlik": "m-014950",
+   "dosya": "data/kronoloji_cok_ince_kuzey_amerika.js",
+   "t": "1825-02-12",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Georgia temsilcilerinin rüşvetle kazandığı Creek önderi William McIntosh, eyaletteki bütün Muscogee topraklarını devreden antlaşmayı imzaladı. Creek meclisi bu ihaneti idamla cezalandırmaya karar verdi. 24 Ocak 1826'da Washington'da imzalanan yeni antlaşma Indian Springs Antlaşması'nı geçersiz saydı ve Creek ulusu Georgia'daki topraklarının çoğunu bu antlaşmayla bıraktı."
+  },
+  {
+   "kimlik": "m-038187",
+   "dosya": "data/kronoloji_iran_a2.js",
+   "t": "0293-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "II. Behram'ın ölümünden sonra Nirsih (293-302) Sâsânî tahtına geçti. Hükümdarlığı sırasında Roma ile savaşa girdi."
+  },
+  {
+   "kimlik": "m-002274",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0665-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kuşan Devleti'nin ve arkasından hüküm süren Kâbilşâhîler hânedanının yıkılmasından sonra Türkşâhîler dönemi başladı; Müslümanlar 44/664'te Kâbil'de Türkşâhî hükümdarını haraca bağlamıştı."
+  },
+  {
+   "kimlik": "m-008572",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1360-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Batı Yerleşimi (Vestribygð) terk edildi",
+   "d": "Grönland'daki Norveçli yerleşiminin batı kolu 14. yüzyılın ortalarında terk edildi. Kimi çalışmalar tarihi 1340'lara, kimileri 1360 dolayına koyar; yıl yaklaşıktır."
+  },
+  {
+   "kimlik": "m-009670",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1450-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "1450 dolayında Spiro tören merkezi kullanımdan düştü",
+   "d": "Spiro'daki tören merkezi 15. yüzyılın ortasında kullanımdan düştü. Tarih yaklaşıktır."
+  },
+  {
+   "kimlik": "m-010991",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1537-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Quesada'nın seferi Chibcha (Muisca) siyasi yapısını çökertti",
+   "d": "Gonzalo Jiménez de Quesada'nın seferiyle Muisca siyasi yapısı çöktü."
+  },
+  {
+   "kimlik": "m-011034",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1539-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İspanya'nın Küba valisi Florida'ya çıktı ve kuvvetleriyle iç bölgelere ilerledi",
+   "d": "Küba valisinin kuvvetleri Florida'dan iç bölgelere ilerledi; üç dört yıl içinde Kuzey Amerika'nın güneydoğu kesimlerini ve Mississippi Nehri'ni keşfetti."
+  },
+  {
+   "kimlik": "m-011237",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1553-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Lautaro önderliğindeki Araukanlar Pedro de Valdivia'yı yenip öldürdü",
+   "d": "Mapuçe ordusu Tucapel kalesini yıktı; yardıma koşan vali Pedro de Valdivia'nın bütün adamları öldü. Kaçan Valdivia da yakalanıp öldürüldü. Lautaro bir zamanlar Valdivia'nın hizmetindeydi."
+  },
+  {
+   "kimlik": "m-011332",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1558-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Şef Caupolicán'ın idamından sonra İspanyollar Mapuçeleri Biobío'nun güneyine itti",
+   "d": "Lautaro'nun 1557'de ölümünden sonra direnişi sürdüren Caupolicán ihanetle yakalanıp 1558'de idam edildi. İspanyollar ardından Mapuçeleri Biobío Irmağı'nın güneyine itti."
+  },
+  {
+   "kimlik": "m-025633",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1638-03-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Peter Minuit, Delaware'de Christina Irmağı kıyısını satın aldı; Yeni İsveç ve Fort Christina kuruldu",
+   "d": "Kalmar Nyckel ve Fogel Grip gemileri Mart ortasında Delaware'e girdi. Beş yerli reis 29 Mart 1638'de ırmak kıyısındaki toprağı Minuit'e sattı; ardından İsveç arması dikildi. Burada kurulan Fort Christina, Delaware vadisindeki ilk kalıcı Avrupa yerleşimi oldu."
+  },
+  {
+   "kimlik": "m-025753",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1655-09-25",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Stuyvesant'ın kuvvetleri Fort Christina'yı aldı; Yeni İsveç, Yeni Hollanda'ya katıldı",
+   "d": "Kürk ticaretindeki denetimini güçlendirmek isteyen Hollanda Fort Christina'ya saldırdı. Kalenin teslim olmasıyla Yeni İsveç kolonisi sona erdi."
+  },
+  {
+   "kimlik": "m-026715",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1802-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Tlingitler Sitka'daki Rus karakolunu yıktı",
+   "d": "Tlingit savaşçıları 1802'de Sitka'daki Rus karakoluna saldırıp onu yok etti. Ruslar iki yıl boyunca buraya dönemedi."
+  },
+  {
+   "kimlik": "m-026789",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1804-10-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Sitka Muharebesi: Ruslar mevkiyi geri aldı ve Novoarkhangelsk'i kurdu",
+   "d": "Baranov'un kuvvetleri 1 Ekim 1804'te Tlingit kalesine saldırdı. Tlingitler birkaç gün sonra çekildi; Ruslar tepedeki Tlingit yerleşimini tahkim edip Novoarkhangelsk'i kurdu."
+  },
+  {
+   "kimlik": "m-027673",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1858-03-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Ponka Antlaşması: Ponkalar ayrılan küçük bir alan dışındaki topraklarını ABD'ye bıraktı",
+   "d": "Washington'da 12 Mart 1858'de imzalanan antlaşmayla Ponkalar topraklarını bıraktı; onlara Niobrara yakınında bir yerleşim alanı ayrıldı. Antlaşma 8 Mart 1859'da onaylandı."
+  },
+  {
+   "kimlik": "m-027295",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1832-10-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Pontotoc Creek Antlaşması: Çikasav ulusu Mississippi'nin doğusundaki topraklarını ABD'ye bıraktı",
+   "d": "Çikasav meclisi 20 Ekim 1832'de Pontotoc Deresi'ndeki meclis evinde General John Coffee ile antlaşma imzaladı. Ulus, eyalet yasalarına tabi kılınmaktan bunaldığını belirtti ve o gün yaşadığı ülkenin tamamını bıraktı."
+  },
+  {
+   "kimlik": "m-027304",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1833-10-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Pavniler Platte Nehri'nin güneyindeki topraklarını ABD'ye bıraktı",
+   "d": "Dört Pavni kolunun reisleri 9 Ekim 1833'te Platte üzerindeki Büyük Pavni köyünde antlaşma imzaladı. Nehrin güneyindeki toprak ABD'ye geçti; köylerini kuzey yakaya taşıyacak olan Büyük Pavnilere yıllık ödenek bağlandı."
+  },
+  {
+   "kimlik": "m-026476",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1784-08-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Şelihov Kodiak'ta Üç Aziz Körfezi yerleşimini kurdu; Alutiiq direnişi kırıldı",
+   "d": "Grigori Şelihov Ağustos 1784'te Kodiak Adası'ndaki Üç Aziz Körfezi'nde ilk kalıcı Rus yerleşimini kurdu. Yerleşim, Alaska'nın keşfi ve kolonileştirilmesi için üs oldu."
+  },
+  {
+   "kimlik": "m-024089",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1375-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Chimú Krallığı kuzeye yayılıp Túcume'deki Sicán ülkesini fethetti",
+   "d": "Chimú Krallığı 1375 dolayında kuzeye doğru genişlemeye başladı ve yolu üzerindeki Sicánları fethetti. Geç Sicán evresinin başkenti Túcume yakınındaydı."
+  },
+  {
+   "kimlik": "m-024448",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1428-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Azcapotzalco egemenliği yıkıldı: Tepanek Savaşı sona erdi"
+  },
+  {
+   "kimlik": "m-024725",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1476-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Chincha Krallığı savaşmadan İnka egemenliğine girdi",
+   "d": "Güney kıyısındaki zengin Chincha Krallığı İnka'ya kan dökülmeden boyun eğdi."
+  },
+  {
+   "kimlik": "m-024551",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1450-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Minchançaman döneminde Chimor, Chillón vadisinden Tumbes'e uzanan azami sınırına ulaştı",
+   "d": "Chimú'nun ikinci genişleme evresi 1450 dolayında tamamlandı; krallık güneyde Chillón vadisinden kuzeyde Tumbes'e kadar uzandı. Kısa süre sonra İnka ordularına yenik düştü."
+  },
+  {
+   "kimlik": "m-026318",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1763-02-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Paris Antlaşması: İspanya Florida'yı İngiltere'ye bıraktı",
+   "d": "İspanya, Yedi Yıl Savaşları'nı bitiren antlaşmayla Florida'yı St. Augustine ve Pensacola ile birlikte İngiltere'ye devretti; karşılığında Havana'yı geri aldı."
+  },
+  {
+   "kimlik": "m-967101",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1776-08-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Yukarı Peru, Peru Valiliği'nden ayrılıp Río de la Plata Valiliği'ne bağlandı",
+   "d": "1776'da kurulan Río de la Plata Genel Valiliği, Charcas Audiencia'sının yönettiği Yukarı Peru'yu da içine aldı."
+  },
+  {
+   "kimlik": "m-967102",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1810-07-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Peru Valisi Abascal Yukarı Peru'yu yeniden Lima'ya bağladı",
+   "d": "Buenos Aires'teki Mayıs Devrimi'nden sonra Charcas, Potosí ve La Paz Lima'dan destek istedi. Abascal 13 Temmuz 1810'da bu eyaletleri, Buenos Aires valisi görevine dönene dek Peru Valiliği'ne bağladı. Bölge sonraki yıllarda Buenos Aires ordularıyla kralcıların savaş alanı oldu."
+  },
+  {
+   "kimlik": "m-967103",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1676-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bacon'ın adamları Roanoke Irmağı'ndaki Occaneechi yerleşimini basıp yağmaladı",
+   "d": "Nathaniel Bacon önce Occaneechileri Susquehannocklara karşı savaşa soktu, ardından müttefiklerine saldırdı. Topluluğun sonraki köyü, yaklaşık 1680-1710 arasında, bugünkü Hillsborough yakınında Eno Irmağı kıyısındaydı."
+  },
+  {
+   "kimlik": "m-023657",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1300-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Mesa Verde ve Dört Köşe büyük ölçüde terk edildi; halk güneye göçtü",
+   "d": "Ata Pueblo halkı birkaç on yıl içinde Mesa Verde'yi bütünüyle bıraktı. 1300 dolayında kaya evleri boşalmıştı."
+  },
+  {
+   "kimlik": "m-024565",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1450-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Casa Grande kullanımdan düştü; büyük Hohokam merkezleri terk edildi",
+   "d": "Hohokam'ın büyük merkezî yerleşmeleri 1355-1450 arasında terk edildi. Casa Grande de 1450 dolayında artık kullanılmıyordu."
+  },
+  {
+   "kimlik": "m-028077",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1877-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Ponkalar Niobrara'daki yurtlarından zorla çıkarılıp bugünkü Oklahoma'ya sürüldü",
+   "d": "Ponka reisleri önerilen yeni alanı gezip reddetti, ama hükûmet kabileyi 1877 ilkbaharında zorla göçürdü. Kötü hava ve yetersiz hazırlık yüzünden yürüyüş felakete dönüştü; olay Ponka Gözyaşı Yolu diye anılır."
+  },
+  {
+   "kimlik": "m-967104",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1775-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kitkahahki Pavnileri Republican Irmağı kıyısında büyük bir köy kurdu",
+   "d": "Köyde yaklaşık 1775'ten 1830'a kadar oturuldu. Zebulon Pike'ın 1806'da ziyaret ettiği Pavni köyü burasıydı."
+  },
+  {
+   "kimlik": "m-026321",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1763-06-02",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Ojibwe savaşçıları, bagataway oyunu bahanesiyle Fort Michilimackinac'ı Britanyalılardan ele geçirdi",
+   "d": "Pontiac Ayaklanması sırasında Ojibwe savaşçıları 2 Haziran 1763'te kalenin önünde bagataway oynar gibi yapıp içeri girdi. Britanya ordusu kaleye 1764'te döndü."
+  },
+  {
+   "kimlik": "m-967105",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1764-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Britanya ordusu Fort Michilimackinac'a döndü",
+   "d": "Ojibwelerin 1763'te ele geçirdiği kaleye Britanya ordusu ertesi yıl yeniden yerleşti."
+  },
+  {
+   "kimlik": "m-967108",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1700-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Ponkalar 18. yüzyıl başında Niobrara vadisine yerleşti",
+   "d": "Ponkalar Niobrara ile Missouri'nin birleştiği yöredeki yurtlarına en geç 18. yüzyıl başında yerleşmişti."
+  },
+  {
+   "kimlik": "m-967109",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1700-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Çikasavların ana köyleri bugünkü Tupelo çevresinde toplandı",
+   "d": "Çikasavlar 17. yüzyılda bugünkü Starkville yöresinden kuzeye göçtü. 18. yüzyılda bugünkü Tupelo çevresinde birbirine yakın köylerde yaşıyorlardı."
+  },
+  {
+   "kimlik": "m-967106",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1680-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Occaneechiler Eno Irmağı kıyısında yeni bir köy kurdu",
+   "d": "Bacon'ın baskınından sonra topluluğun köyü bugünkü Hillsborough yakınındaydı; burada yaklaşık 1680-1710 arasında oturuldu."
+  },
+  {
+   "kimlik": "m-967107",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1710-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Eno Irmağı kıyısındaki Occaneechi köyü boşaldı",
+   "d": "Bugünkü Hillsborough yakınındaki köy 1710 dolayında terk edildi; yöre İngiliz Carolina kolonisinde kaldı."
+  },
+  {
+   "kimlik": "m-015786",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1863-06-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransız ordusu Mexico City'ye girdi",
+   "d": "General Forey komutasındaki Fransız kuvvetleri 10 Haziran 1863'te çatışmasız biçimde başkente girdi. III. Napolyon'un Meksika seferi ertesi yıl Maximilian'ı tahta çıkardı, 1867'de onun idamıyla sona erdi."
+  },
+  {
+   "kimlik": "m-007587",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1277-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Verona'da Della Scala (Scaligeri) senyörlüğü başladı",
+   "d": "Mastino della Scala komün makamlarıyla yönettiği Verona'da hiçbir zaman resmen senyör olmamıştı. 1277'den sonra şehir Della Scala ailesinin senyörlüğüne geçti."
+  },
+  {
+   "kimlik": "m-007312",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1259-10-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ezzelino 1 Ekim 1259'da öldü. Eylül sonunda Mastino della Scala yeniden podestà seçilmişti, bu kez halkın podestàsı olarak; komün kurumları 1277'ye dek sürdü ve Mastino resmen senyör olmadı."
+  },
+  {
+   "kimlik": "m-038835",
+   "dosya": "data/kronoloji_venedik_savaslar_seri.js",
+   "t": "1666-05-15",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sadrazam Fâzıl Ahmed Paşa, Girit seferine çıktı."
+  },
+  {
+   "kimlik": "m-000691",
+   "dosya": "data/olaylar_arkeoloji_zincir.js",
+   "t": "-0330-10-22",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Babil, Uruk noktalarında sahiplik Ahameniş (Pers) İmparatorluğu'ndan Büyük İskender İmparatorluğu'na geçti. İskender Babil'i MÖ 331'de aldı."
+  },
+  {
+   "kimlik": "m-001227",
+   "dosya": "data/olaylar_arkeoloji_zincir.js",
+   "t": "0263-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Deng Ai'nin ordusu Çengdu'ya girdi ve hükümdar Liu Shan teslim oldu; Shu Han'ın başkenti Cao Wei'nin eline geçti."
+  },
+  {
+   "kimlik": "m-001425",
+   "dosya": "data/olaylar_arkeoloji_zincir.js",
+   "t": "0400-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Kuzey Liang'a bağlı Dunhuang'da altı komutanlık Li Hao'yu başa geçirdi; şehir Kuzey Liang'dan ayrıldı."
+  },
+  {
+   "kimlik": "m-010900",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1532-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Ancona Cumhuriyeti'nin komünal özgürlüğü 1532'de VII. Clemens döneminde Papalık'ın doğrudan egemenliğine girmesiyle sona erdi."
+  },
+  {
+   "kimlik": "m-011048",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1540-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Tuz Savaşı sonunda Baglioni senyörlüğü kalktı, III. Paulus Rocca Paolina'nın inşasını başlattı; Perugia Komünü'nün fiilî bağımsızlığı sona erdi."
+  },
+  {
+   "kimlik": "m-004628",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1059-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Robert Guiscard'ın dükalığı (1059) Calabria'yı kapsadı; Cosenza Bizans'tan Norman dükalığına geçti."
+  },
+  {
+   "kimlik": "m-004629",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1059-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Robert Guiscard'ın dükalığı (1059) Calabria'yı kapsadı; Reggio Bizans'tan Norman dükalığına geçti."
+  }
+ ]
+}

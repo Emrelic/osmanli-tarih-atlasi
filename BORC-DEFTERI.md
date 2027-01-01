@@ -5744,3 +5744,36 @@ Harita düzeltmeleri Koşu 1231b’ye yetişmedi; 1231b’den sonraki ilk tam ko
 - [ ] B-DOGU-0101-21 (Smolensk 1522): ateşkesin 14 Eylül günü OKUNMADI (BRE künyesinden geliyor); Kolankowski 1936 s. 224 yalnız Eylül der. Krom’un kitabı aramada BULUNAMADI, Crummey OKUNMADI. Harita ve madde ay düzeyinde.
 - [ ] B-DOGU-0101-22 (Varşova 1813): Rus ordusunun giriş günü BULUNAMADI; Stankiewicz yalnız 8 Şubat’ta şehrin zaten işgalde olduğunu verir. Ay düzeyinde.
 - [ ] B-DOGU-0101-23 (Gorodets 1392): Howorth II/1 s. 250 bu turda AÇILAMADI (archive.org historyofmongols02howo 404); alıntı GEZI-ALTINORDA-3012 kaydından.
+- [ ] B-AMERIKA-0101-01 (Michilimackinac 1764): Britanya ordusunun dönüş günü BULUNAMADI (DCB yalnız yıl); işgal bitişi 1764-01-01 beyanla.
+- [ ] B-AMERIKA-0101-02 (Sitka 1802): yıkımın günü BULUNAMADI (NPS yalnız yıl); harita 1802-01-01. 1804'te Tlingit çekilişinin günü OKUNMADI; harita çatışma günü 1 Ekim.
+- [ ] B-AMERIKA-0101-03 (eksik noktalar, DENENMEDİ): Fort Dummer, Chateau Bay, Like-a-Fishhook, Mocoço, Piura, Socorro. Koordinat ve dönem kaynağı aranmadı.
+- [ ] B-AMERIKA-0101-04 (yıl başına yazılmış günler): m-025873 (Apaçi, 1680) ve m-025289 (St. Augustine 1565-01-01; yerleşim 1565-09-08). Gün için bu oturumda kaynak OKUNMADI, değiştirilmedi.
+- [ ] B-AMERIKA-0101-05 (New Orleans 1800-1803, St. Louis 1764): San Ildefonso koşullu ön antlaşma (Avalon, okundu); Louisiana 1800-10-01'den mi, 1801 ya da 1803 devrinden mi Fransa olmalı? Fiilî devir günü OKUNMADI, harita kesintisiz İspanya. St. Louis 'yeni-ispanya', New Orleans 'ispanya': kimlik birliği DENENMEDİ.
+- [ ] B-AMERIKA-0101-06 (Yeni İsveç): Fort Casimir noktası açılmadı (DENENMEDİ). Günler artık Johnson 1914'ten (okundu); 29 Mart 1638'in takvimi kaynakta belirtilmemiş. 1664'te Delaware'in ayrı teslim günü OKUNMADI.
+- [ ] B-AMERIKA-0101-07 (Moultrie Creek, m-027153): 4 milyon akre sayısı OKUNMADI; dos.fl.gov 403 verdi.
+- [ ] B-AMERIKA-0101-08 (m-026823): merkezin Sitka'ya taşınma yılı 1806 mı 1808 mi, DENENMEDİ.
+- [ ] B-AMERIKA-0101-09 (Zapicán, m-026934): adın 1811'e bağlandığı kaynak yok, metinden çıkarıldı; 16. yüzyıl kaynağı DENENMEDİ.
+- [x] B-AMERIKA-0101-10 (Yukarı Peru): ÖDENDİ 01.01.2027: 1 Ağustos 1776 cédulası ve 13 Temmuz 1810 Abascal bandosu okundu (belge transkripsiyonu). Cochabamba, Oruro, Tarija metinde adıyla geçmez (beyanlı). Aynı bölgenin küçük noktaları için bkz. -31.
+- [ ] B-AMERIKA-0101-11 (Nuuk 1721-1728): Danimarka idaresi 1721 mi 1728 mi, DENENMEDİ; nokta 1728'e dek boş.
+- [ ] B-AMERIKA-0101-12 (kaynaksız dilimler, DENENMEDİ): Ossossané/Sainte-Marie 1649 Fransa, Odanak 1725, Nova Scotia doğusu 1713, Listuguj ve Madawaska 1761, Moundville 1450 Çoktav, Spiro 1450 Viçita, Etowah 1733.
+- [ ] B-AMERIKA-0101-13 (devredilen bölgelerde nokta yok, DENENMEDİ): Utah Ute, French Broad/Holston Çeroki, Mississippi Çoktav, güney Georgia ve orta Alabama Krik, Sete Povos misyonları.
+- [ ] B-AMERIKA-0101-14 (Aleut): Unalaska'da 1784/1787 öncesi dilim ve Aleut künyesinin Kodiak olayıyla bitmesi DENENMEDİ.
+- [ ] B-AMERIKA-0101-15 (fetih günleri): Cholula 1519 (18 Ekim yalnız arama özetinde görüldü, OKUNMADI), Tzintzicha'nın idamı 1530 (UNAM metinlerinde gün BULUNAMADI), Michoacán Temmuz 1522, Zapotek 1521/1523, Muisca 1537, 17 Nisan 1535. İkiz künye: tututepec ve tututepec-krallik (birleştirme DENENMEDİ). revistas.inah.gob.mx 403.
+- [ ] B-AMERIKA-0101-16 (Orta Amerika 1821-1823): San Salvador, Comayagua, Omoa boşluğu ve Meksika İmparatorluğu dönemi DENENMEDİ.
+- [ ] B-AMERIKA-0101-17 (gün farkları, DENENMEDİ): Colonia 1680-01-01/01-20, Küllerin Çarşambası 1659 (Gregoryen 26 Şubat, madde 16 Şubat), Calchaquí 1665/1667.
+- [ ] B-AMERIKA-0101-18 (zayıf dayanak, DENENMEDİ): 1767 misyonların terk edilişi yalnız Britannica'ya dayanıyor; Ranquel künyesinin 1281 başlangıcı; Ganga Zumba 1678/1680.
+- [ ] B-AMERIKA-0101-19 (And kuzeyi): Kuélap/Chachapoya için boya anahtarı yok (motor listesi); Teyuna'nın 1281 sonrası dilimi için kaynak OKUNMADI.
+- [ ] B-AMERIKA-0101-20 (Peru, DENENMEDİ): kıyı boşlukları (Chillón-Santa, Nazca-Camaná), Chan Chan ve Túcume 1532-11-16, Hatun Colla 1533-01-01, kuzey Peru 1820-1821, Quito Kasım/Aralık 1812.
+- [ ] B-AMERIKA-0101-21 (Şili): Santiago 12 Şubat 1817'de geri alındı (LoC Chile 8, okundu) ama sili-cumhuriyeti künyesi 1818-02-12'de başlıyor; künye kararı gerekli. Patria Vieja 1810-1814, Valdivia 1599-1645 ve ispanya/ispanyol-peru kimlik birliği DENENMEDİ.
+- [ ] B-AMERIKA-0101-22 (Guayaquil Ekim 1820 - Temmuz 1822): bağımsız cunta için künye ve boya yok (motor listesi).
+- [ ] B-AMERIKA-0101-23 (Yeni Granada 1723-1739): ara dönemin sahibi DENENMEDİ; harita beyanla sürdürüyor.
+- [ ] B-AMERIKA-0101-24 (Lima 1838): Bulnes ordusunun giriş ve çıkış günü BULUNAMADI (Memoria Chilena yalnız Ağustos 1838 der); isg yazılmadı.
+- [ ] B-AMERIKA-0101-25 (toplu, DENENMEDİ): denetim/DUZELTME-AMERIKA-0101.tsv'de "denenmedi" yazan satırlar (sahte kama, biçim kusuru ve kaynak isteyen adaylar); m-029759 (Wang Jingwei'nin öldüğü kent OKUNMADI).
+- [x] B-AMERIKA-0101-26 (yer_yama): KAPANDI 01.01.2027: bağımsız denetim ölçtü, data/yer_yama_1923_1945.js 9 Ekim 2026'dan beri karantinada; index.html, paketle.py ve girdi_listesi.py okumuyor. Tek tehlike: elle _sahiplik_uygula.py --yaz ya da yama_uygula.js eski dilimleri geri yazar.
+- [ ] B-AMERIKA-0101-27 (site engelleri): 403: treaties.okstate.edu, ncpedia.org, tshaonline.org, historians.org, whc.unesco.org, enciclopedia.banrepcultural.org, ancientnc.web.unc.edu, revistas.inah.gob.mx, thecanadianencyclopedia.ca, dos.fl.gov. Yanıt yok ya da 5xx: noticonquista.unam.mx, nmu.edu, nps.gov/mnrr. İkinci istek gönderilmedi.
+- [ ] B-AMERIKA-0101-28 (sıra dosyası): data/kronoloji_sira.json yeniden üretilmedi (birleştirmede üretilecek). Meksika 1863-06-10 maddesi yazıldı, o bölüm KAPANDI.
+- [ ] B-AMERIKA-0101-29 (Britannica dayanağı): m-010991 (Muisca 1537) yalnız Britannica'ya dayanıyor; akademik kaynak BULUNAMADI (LoC Colombia 5 bu olayı anlatmıyor). m-011332'nin Biobío cümlesi LoC Chile 5'te DOĞRULANMADI.
+- [ ] B-AMERIKA-0101-30 (künye başlangıçları): ponka ve cikasav künyeleri f 1281 atlas ufkudur; Niobrara 18. yüzyıl başından, Tupelo 17. yüzyıldan tanıklı. 1700 öncesi yurtlar (Omaha'yla ortak; Starkville yöresi) için nokta DENENMEDİ. Cegielski ve Lieb 2011 (Native South 4) abonelikli, OKUNMADI.
+- [ ] B-AMERIKA-0101-31 (Yukarı Peru'nun küçük noktaları): 1776-08-01 ve 1810-07-13 dilimleri yalnız altı şehre yazıldı; ötekiler ÖLÇÜLMEDİ.
+- [ ] B-AMERIKA-0101-32 (Võru 1784-08-21): yer adlı madde yok; kayıttaki kaynak şehrin resmî sitesi, akademik kaynak DENENMEDİ. Eski borçtur, bu dal üretmedi.
+- [ ] B-AMERIKA-0101-33 (site engelleri, ek): PUCP 403, Dialnet zaman aşımı (denetçi); digital.ncdcr.gov 403, revistas.uaa.mx zaman aşımı, escholarship.org 202 (bu tur). İkinci istek gönderilmedi.
