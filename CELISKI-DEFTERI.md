@@ -3744,3 +3744,12 @@ Voyenizdat 1985 rehberi: Bălți 7 Temmuz, İsmail ve Reni 19 Temmuz · eski met
 
 ## Ç-DEVLETSIZ2-0101-3 (Truk'un teslim günü 1945, 1 Ocak 2027)
 U.S. Marine Corps tarihi c. V (böl. III-3) ve Cressman, Official Chronology: 2 Eylül 1945 · Chronik des Seekrieges (wlb-stuttgart.de): 3 Eylül. KARAR: 2 Eylül (iki ABD resmî tarihi); harita bu güne bağlı değil, Weno'da `isg:` bayrak günüyle (25 Kasım) başlar.
+
+## Ç-SAVAS-ISGAL-0101-1 (Laon'un işgali 1914, 1 Ocak 2027)
+Principal Events 1914-1918 (HMSO 1922): 30 Ağustos 1914 · kayıttaki il idaresi günü: 2 Eylül 1914. Bitişte (13 Ekim 1918) ikisi birleşir. KARAR: AÇIK; haritada 2 Eylül kaldı, üçüncü kaynak okunmadı.
+
+## Ç-SAVAS-ISGAL-0101-2 (Bulgarların Dobruca'dan çıkışı 1918, 1 Ocak 2027)
+Principal Events 1914-1918: son Bulgar birlikleri 3 Aralık 1918'de çıktı · FRUS 1919 (kayıttaki aktarım): idare en geç Köstence 8, Silistre 18, Dobriç 23 Aralık'ta çekilecek (son süre). KARAR: AÇIK; haritada son süre günleri kaldı (askerin çıkışı ile idarenin devri ayrı olabilir).
+
+## Ç-SAVAS-ISGAL-0101-3 (Hırvatistan'daki Alman-İtalyan işgal hattı 1941, 1 Ocak 2027)
+Dizdar 2005: Samobor-Glina-Dvor-Jajce-Fojnica-Višegrad · DA Pam 20-243 (1954): Višegrad-Saraybosna-Banja Luka ve kuzeyi. KARAR: Dizdar'ın hattı (yer yer sayar); Saraybosna, Yayça, Bosna Novi'si ve Vişegrad hattın üzerinde sayılıp Alman bölgesinde gösterildi (beyanlı).
