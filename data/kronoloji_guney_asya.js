@@ -55,7 +55,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-008471","toprak":true,  taraflar:["sind"], t:"1351-01-01", b:"Semmâ hânedanı Sind'de hâkimiyeti ele geçirdi", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
   etiket:["kurulus","hanedan","konu-siyasi","konu-hanedan"], yer_id:"Tatta (Thatta)",
   d:"Yerli Semmâ kabilesi Sûmrâ idaresine son vererek Sind'e hâkim oldu; hânedan reisleri 'Câm' unvanını taşıdı. Semmâ dönemi XVI. yüzyıla kadar sürecek ve Tatta'yı bölgenin ilim ve mimarî merkezine dönüştürecekti.", ic_not_d:"LAB-3112 d’den taşındı: [Sind — Semmâ]",
-  kaynak:"sind (TDV): \"Hindu Semmâ kabilesi tarafından zaptedildi (1351) ve XVI. yüzyıla kadar onların hâkimiyeti altında kaldı\"" },
+  kaynak:"sind (TDV): \"Hindu Semmâ kabilesi tarafından zaptedildi (1351) ve XVI. yüzyıla kadar onların hâkimiyeti altında kaldı\"", ic_not_gasya0101:"GASYA-0101: ikizleri m-023964 bu maddeye birleştirildi. Silinen metinler: m-023964 (1351-01-01): «Samma hânedanı Sûmraların yerini aldı, merkez Tatta oldu»" },
 
 { kimlik:"m-008591","toprak":false,  taraflar:["sind"], t:"1362-01-01", b:"Fîrûz Şah Tuğluk'un birinci Sind seferi başarısızlıkla sonuçlandı", tur:"savas", onem:3, dunya:2, kapsam:"dis",
   etiket:["askeri","sefer","konu-askeri"], yer_id:"Tatta (Thatta)",
@@ -85,7 +85,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-010700","toprak":true,  taraflar:["sind"], t:"1520-01-01", b:"Şah Beg Ergun Tatta'yı ele geçirdi; Sind Türk asıllı Ergun hânedanına geçti", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis",
   etiket:["fetih","hanedan","konu-askeri","konu-hanedan"], yer_id:"Tatta (Thatta)",
   d:"Kandehar'dan Bâbür'ün baskısıyla güneye inen Şah Beg, Câm Fîrûz'u yenerek Tatta'ya girdi ve şehri yağmaladı. Semmâ hâkimiyeti sona erdi; Sind, Orta Asya kökenli bir askerî hânedanın eline geçti. (Kaynaklarda 1520 ve 1521 tarihleri birlikte geçer.)", ic_not_d:"LAB-3112 d’den taşındı: [Sind — Ergunlu]",
-  kaynak:"sind (TDV): \"XVI. yüzyılda Türk asıllı Argun hânedanının eline geçti\"; tarih için Cambridge History of India, III" },
+  kaynak:"sind (TDV): \"XVI. yüzyılda Türk asıllı Argun hânedanının eline geçti\"; tarih için Cambridge History of India, III", ic_not_gasya0101:"GASYA-0101: ikizleri m-025005 bu maddeye birleştirildi. Silinen metinler: m-025005 (1520-01-01): «Şah Beg Ergun Sind'i alıp Ergunlu (Argun) idaresini kurdu»" },
 
 { kimlik:"m-010781","toprak":false,  taraflar:["sind"], t:"1524-01-01", ic_not_t:"TDV İslâm Ansiklopedisi 'Hüseyin Şah Argun': 'Şah Bey'in 1524'te ölümü üzerine yerine ... oğlu Hüseyin Şah geçti' (Şah Hasan = Hüseyin Şah). Eski yıl 1522 Bâbür'ün Kandehar'ı alışıdır. Yalnız yıl (gün yok). (KASA SALI kuyruğu L2-31; KASA PAZAR 4 Kasım 2026)", b:"Şah Beg Ergun öldü, yerine oğlu Şah Hasan geçti", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-kisiler","konu-hanedan"], yer_id:"Tatta (Thatta)",
@@ -125,7 +125,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-011813","toprak":true,  taraflar:["sind","babur-imparatorlugu"], t:"1591-01-01", b:"Aşağı Sind (Tatta) Bâbürlü topraklarına katıldı", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
   etiket:["fetih","son","konu-askeri","konu-siyasi"], yer_id:"Tatta (Thatta)",
   d:"Abdürrahim Hân-ı Hânân kumandasındaki ordu Mirza Cânî Beg Tarhan'ı yenerek Tatta'yı aldı; iki yüz yetmiş yıl süren yerli hânedanlar dönemi kapandı ve Sind bir Bâbürlü sûbesine dönüştü. İndus deltası, Agra'nın Hint Okyanusu'na açılan kapısı oldu.", ic_not_d:"LAB-3112 d’den taşındı: [Sind / Bâbürlü]",
-  kaynak:"sind (TDV): \"1591'de merkezi Tatta (Thatta) olan Aşağı Sind zaptedilmek suretiyle Bâbürlü topraklarına katıldı\"" },
+  kaynak:"sind (TDV): \"1591'de merkezi Tatta (Thatta) olan Aşağı Sind zaptedilmek suretiyle Bâbürlü topraklarına katıldı\"", yer:"Tatta (Thatta) · Sehvan (Sehwan)" },
 
 { kimlik:"m-012434","toprak":false,  taraflar:["sind","babur-imparatorlugu"], t:"1643-01-01", b:"Tatta'da Cami-i Mescid'in inşasına başlandı", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["mimari","cami","imar","konu-din","konu-kultur","konu-imar"], yer_id:"Tatta (Thatta)",
@@ -147,7 +147,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Şah Cû Risâlo adlı divanıyla Sindî'yi bir edebiyat dili hâline getiren mutasavvıf şair, halk destanlarını tasavvufî bir dille yeniden yazdı. Sind kimliğinin bugün de en güçlü ortak zemini onun şiiridir — bir dilin klasiği, çoğu zaman bir devletten uzun yaşar.", ic_not_d:"yer_id boş: Bhit Şah atlasın yerleşim kayıtlarında yok. · LAB-3112 d’den taşındı: [Sind]",
   kaynak:"Annemarie Schimmel, Sindhi Literature (A History of Indian Literature, Wiesbaden 1974; archive.org SindhiLiterature-AnnemarieSchimmel tam metin okundu): Şâh Abdüllatîf 1689 doğumlu, 'there he died in 1752' (Bhit); H. T. Sorley, Shah Abdul Latif of Bhit: His Poetry, Life and Times (Oxford UP 1940; archive.org shahabdullatifofbhit) s.1689-1752 ve zaman çizelgesi '1752 Death of Abdul Latif Shah at Bhit'" },
 
-{ kimlik:"m-013661","toprak":true,  taraflar:["sind"], t:"1754-01-01", b:"Ahmed Şah Dürrânî Sind'i ele geçirdi", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-013661","toprak":true,  taraflar:["sind"], t:"1754-01-01", b:"Ahmed Şah Dürrânî Sind'i vergiye bağladı", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","tabiiyet","konu-askeri","konu-siyasi"], yer_id:"Şikârpûr",
   d:"Afgan hükümdarı, Nâdir Şah'ın mirasını devralarak Kalhora idaresini kendine bağladı; Sind bundan sonra Kâbil'e vergi ödeyen bir tâbi bölge sayıldı. Şikârpûr, Afgan-Hint ticaretinin ve Sindî sarraflarının merkezi olarak yükseldi.", ic_not_d:"LAB-3112 d’den taşındı: [Sind]",
   kaynak:"sind (TDV); ahmed-sah-durrani (TDV)" },
@@ -160,17 +160,17 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-014017","toprak":true,  taraflar:["sind"], t:"1783-01-01", b:"Talpur sülâlesinden Mîr Feth Ali Han Sind'e hâkim oldu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
   etiket:["hanedan","kurulus","konu-siyasi","konu-hanedan"], yer_id:"Haydarâbâd (Sind)",
   d:"Belûç asıllı Talpurlar, Halani'de Kalhora ordusunu yenerek idareyi devraldı ve merkezi Haydarâbâd'a taşıdı. 'Mîr'ler ülkeyi aile kolları arasında paylaşarak yönettiler — bu paylaşımlı yapı altmış yıl sonra İngilizler karşısındaki en büyük zaafları olacaktı.", ic_not_d:"LAB-3112 d’den taşındı: [Sind — Talpur]",
-  kaynak:"sind (TDV): \"1783'te Tâlpûr sülâlesinden Mîr Feth Ali Han Sind'e hâkim olduysa da\"" },
+  kaynak:"sind (TDV): \"1783'te Tâlpûr sülâlesinden Mîr Feth Ali Han Sind'e hâkim olduysa da\"", ic_not_gasya0101:"GASYA-0101: ikizleri m-026462 bu maddeye birleştirildi. Silinen metinler: m-026462 (1783-01-01): «Talpur emîrleri Kalhoraları devirip Sind'e hâkim oldu»" },
 
 { kimlik:"m-015000","toprak":false,  odak_yer:["Aror (Alor, Rohri yakını)","Haydarâbâd (Sind)"], taraflar:["sind"], t:"1827-01-01", b:"Sindî şairi Sachal Sarmast öldü", tur:"kultur", onem:3, dunya:1, kapsam:"ic",
   etiket:["edebiyat","tasavvuf","konu-kisiler","konu-din","konu-sanat","konu-kultur"], yer_id:"", odak_kimlik:["sind"],
   d:"Yedi dilde şiir söylediği rivayet edilen mutasavvıf şair, vahdet-i vücûd düşüncesini halk diline taşıdı. Şah Abdüllatîf'ten sonra Sindî edebiyatının ikinci büyük adıdır.", ic_not_d:"yer_id boş: Daraza atlasın yerleşim kayıtlarında yok. · LAB-3112 d’den taşındı: [Sind — Talpur]",
   kaynak:"bulunamadı — TDV'de müstakil madde bulunamadı; dayanak: Annemarie Schimmel, Pearls from the Indus; 19.12.2026: yeni kaynak okunmadı" },
 
-{ kimlik:"m-015274","toprak":true,  taraflar:["sind"], t:"1839-02-01", b:"İngiliz kuvvetleri Karaçi'yi işgal etti", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-015274","toprak":true,  taraflar:["sind"], t:"1839-02-03", b:"İngiliz kuvvetleri Karaçi'yi işgal etti", tur:"isgal", onem:4, dunya:3, kapsam:"dis",
   etiket:["isgal","liman","konu-askeri","konu-ulastirma"], yer_id:"Karaçi",
   d:"Birinci Afgan Savaşı'na giden ordunun ikmal hattını güvenceye almak için donanma Karaçi'yi topa tuttu ve şehri aldı. Talpur mîrleri, İndus'un serbest seyrüseferini ve İngiliz garnizonunu kabul eden bir antlaşmaya zorlandı.", ic_not_d:"LAB-3112 d’den taşındı: [Sind — Talpur]",
-  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.22 Sind s.400-401: 1839'da Bombay'dan gönderilen yedek kuvvet Karaçi yakınında Manora kalesini işgal etti; c.15 Karachi madde: 1838 nüfus 14.000, Talpur dönemi" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.22 Sind s.400-401: 1839'da Bombay'dan gönderilen yedek kuvvet Karaçi yakınında Manora kalesini işgal etti; c.15 Karachi madde: 1838 nüfus 14.000, Talpur dönemi · H. H. Dodwell (ed.), The Cambridge History of India V: British India (Cambridge 1929; archive.org cambridgehistory035098mbp, okundu) s. 527: «on 3 February, 1839, Karachi passed into the hands of the English»", kesinlik:"gun", ic_not_gasya0101:"GASYA-0101: haritadaki kırılma gününe alındı; Imperial Gazetteer yalnız 1839 der.", gun:"3 Şubat 1839" },
 
 { kimlik:"m-015361","toprak":true,  taraflar:["sind","ingiliz-hindistani"], t:"1843-02-17", b:"Miyânî Muharebesi: Talpur ordusu Napier karşısında bozguna uğradı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","yenilgi","son","konu-askeri","konu-siyasi"], yer_id:"Haydarâbâd (Sind)",
@@ -255,12 +255,12 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-013799","toprak":true,  taraflar:["nepal"], t:"1768-09-25", b:"Pritvi Narayan Şah Katmandu'yu ele geçirdi", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"ic",
   etiket:["fetih","birlesme","konu-askeri","konu-siyasi"], yer_id:"Katmandu",
   d:"Yıllarca süren kuşatma ve abluka, İndra Câtrâ bayramının kalabalığından yararlanılan bir baskınla sonuçlandı; Cayaprakâş Malla kaçtı. Modern Nepal devletinin kuruluş günü sayılan bu tarih, üç asırlık Malla bölünmüşlüğünün sonudur.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Gorkha]",
-  kaynak:"Daniel Wright (ed.), History of Nepal, translated from the Parbatiya (Cambridge 1877), archive.org/details/india.history.resource.646, Gorkha bölümü: \"14th of Bhadon Sudi, N.S. 888 (A.D. 1768), Prithwinarayana entered Kantipur\"; Soy listesi: Pazar günü 14 Bhadon Sudi, S.1825 (1768)" },
+  kaynak:"Daniel Wright (ed.), History of Nepal, translated from the Parbatiya (Cambridge 1877), archive.org/details/india.history.resource.646, Gorkha bölümü: \"14th of Bhadon Sudi, N.S. 888 (A.D. 1768), Prithwinarayana entered Kantipur\"; Soy listesi: Pazar günü 14 Bhadon Sudi, S.1825 (1768)", ic_not_gasya0101:"GASYA-0101: ikizleri m-026356 bu maddeye birleştirildi. Silinen metinler: m-026356 (1768-09-25): «Prithvi Narayan Şah Katmandu'yu alıp vadiyi Gorkha yönetiminde birleştirdi»" },
 
 { kimlik:"m-013809","toprak":true,  taraflar:["nepal"], t:"1769-01-01", b:"Patan ve Bhaktapur da alındı; vadi tek yönetimde birleşti", tur:"birlesme", onem:5, dunya:2, kapsam:"ic",
   etiket:["fetih","birlesme","son","konu-askeri","konu-siyasi"], yer_id:"Katmandu",
   d:"Katmandu'nun düşmesinden birkaç ay sonra öteki iki Malla başşehri de teslim oldu. Başşehir Katmandu'ya taşındı ve Gorkha hânedanı, doğuya ve batıya doğru genişlemesini buradan yürüttü.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Gorkha]",
-  kaynak:"nepal (TDV): \"Katmandu bu dönemde ülkenin başşehri oldu\"; ayrıntı: L. Stiller, a.g.e." },
+  kaynak:"nepal (TDV): \"Katmandu bu dönemde ülkenin başşehri oldu\"; ayrıntı: L. Stiller, a.g.e.", ic_not_gasya0101:"GASYA-0101: ikizleri m-026363 bu maddeye birleştirildi. Silinen metinler: m-026363 kaynağı: 🔴 KÜNYENİN KENDİ f:/t: GÜNÜNE DAYANILMADI — bulunamadı (TDV), standart akademik kaynak, çevrimiçi ikincil kaynaklarla ('Battle of Bhaktapur') BAĞIMSIZ doğrulandı. | m-026363 (1769-01-01): «Bhaktapur Savaşı'nda Prithvi Narayan Shah zafer kazanıp Kathmandu Vadisi'nin tamamının denetimini ele geçirdi»" },
 
 { kimlik:"m-014068","toprak":false,  taraflar:["nepal"], t:"1788-01-01", b:"Nepal-Tibet savaşı başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","ticaret","konu-askeri","konu-ekonomi"], yer_id:"Şigatse",
@@ -282,10 +282,6 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Terai sınırındaki karakol anlaşmazlıkları Doğu Hindistan Şirketi'nin savaş ilânıyla sonuçlandı. Dört koldan yürüyen İngiliz ordusu, dağ savaşında beklemediği bir direnişle karşılaştı; Gorkha askerinin ünü — ve sonraki 'Gurkha' alaylarının kökeni — bu savaştan doğdu.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Gorkha]",
   kaynak:"nepal (TDV): \"1814-1816 yıllarındaki İngiliz-Nepal savaşı\"; ayrıntı: John Pemble, The Invasion of Nepal" },
 
-{ kimlik:"m-014798","toprak":true,  taraflar:["nepal","ingiliz-hindistani"], t:"1816-03-04", b:"Sugauli Antlaşması onaylandı; Terai'nin büyük kısmı İngilizler'e geçti", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
-  etiket:["antlasma","toprak-kayip","konu-askeri","konu-diplomasi"], yer_id:"Katmandu",
-  d:"Nepal, Sikkim ve Kumaon-Garhwal üzerindeki iddialarından vazgeçti, verimli Terai topraklarının büyük kısmını bıraktı ve Katmandu'da bir İngiliz mukimi kabul etti. Krallık bağımsız kaldı ama dış siyaseti bundan sonra Kalküta'nın gölgesinde yürüdü.", ic_not_d:"LAB-3112 d’den taşındı: [Nepal — Gorkha]",
-  kaynak:"nepal (TDV): \"Suguali Antlaşması ile nüfusun yoğunlaştığı Terai topraklarının büyük kısmı İngilizler'e geçti\"" },
 
 { kimlik:"m-015410","toprak":false,  taraflar:["nepal"], t:"1846-09-14", b:"Kot Katliamı: Jung Bahadur Rana iktidarı ele geçirdi", tur:"darbe", onem:5, dunya:2, kapsam:"ic",
   etiket:["darbe","siyaset","darbe-siyasi","konu-siyasi","konu-darbe"], yer_id:"Katmandu",
@@ -323,10 +319,6 @@ window.KRONOLOJI_GUNEY_ASYA = [
 // künye: racput  ·  1281-01-01 → 1923-10-29  ·  642 yıl
 // ═══════════════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-007888","toprak":true,  odak_yer:["Çitor"], taraflar:["racput"], t:"1301-07-01", ic_not_t:"[yalnız yıl teyitli; gün teyitsiz] P. Jackson, NCHI 3 (CUP 2010) s.~111: 700/1301 — yalnız yıl; eski gün 1301-07-11 desteksiz (KASA SALI kuyruğu, teyit kampanyası kuralı, KASA 4 Kasım 2026)", b:"Alâeddin Halacî Ranthambor'u aldı; Hammîradeva öldürüldü", tur:"savas", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","kusatma","toprak-kayip","konu-askeri","konu-kisiler"], yer_id:"",
-  d:"Bir yıl süren kuşatmanın ardından düşen Ranthambor, Delhi Sultanlığı'nın Racputana'ya ilk büyük darbesidir. Kale düşerken kadınların toplu olarak ateşe atlaması (cevher), Racput destan geleneğinin kurucu sahnelerinden biri oldu.", ic_not_d:"yer_id boş: Ranthambor atlasın yerleşim kayıtlarında yok. · LAB-3112 d’den taşındı: [Racput — Çevhân]",
-  kaynak:"Cambridge History of India III: Turks and Afghans (ed. W. Haig, 1928), archive.org/details/cambridgehistory0000wols, V. bölüm s.103-105 (Alâeddin'in Ranthambhor kuşatması), Rajputana bölümü s.518: \"assault was delivered on July 10, 1301\"; Imperial Gazetteer of India (1908 Oxford baskısı) c.21 (Rajputana) \"in 1301... Hamir Deo Chauhan\" · TARİH (30.12.2026 HAVVA, ay düzeyi): Elliot & Dowson, History of India III (archive.org), Tarih-i Alai: 3 Zilkade 700 = Temmuz 1301" },
 
 
 { kimlik:"m-007994","toprak":true,  odak_yer:["Çitor"], taraflar:["racput"], t:"1311-01-01", b:"Calor'un düşmesiyle Racputana'nın batı direnişi kırıldı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
@@ -362,17 +354,17 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-010956","toprak":true,  taraflar:["racput"], t:"1535-01-01", b:"Gucerât Sultanı Bahadır Şah Çitor'u aldı; kalede ikinci cevher yaşandı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","kusatma","konu-askeri"], yer_id:"Çitor (Chittorgarh)",
   d:"Rânâ Sangâ'nın ölümünden sonra zayıflayan Mevâr, Gucerât ordusunun kuşatmasına dayanamadı. Kale kısa süre sonra geri alındıysa da Mevâr'ın Racputana'daki önderliği bir daha eski gücüne kavuşmadı.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mevâr]",
-  kaynak:"gucerat (TDV) — Bahadır Şah'ın kuzey seferleri; ayrıntı: Cambridge History of India, IV" },
+  kaynak:"gucerat (TDV) — Bahadır Şah'ın kuzey seferleri; ayrıntı: Cambridge History of India, IV", ic_not_t:"GASYA-0101: madde haritadaki kırılma gününe alındı; 8 Mart 1535 günü CHI III'te arandı, bulunamadı (yalnız yıl) — [yalnız yıl teyitli; gün teyitsiz].", kesinlik:"yil", gun:"1535 (yıl)", ic_not:"GASYA-0101: W. Haig (ed.), The Cambridge History of India III: Turks and Afghans (Cambridge 1928; archive.org in.ernet.dli.2015.76553, okundu) s. 330-331: kuşatma anlatılır, gün yok; s. 531: «Chitor fell in 1534» · Ç-GASYA-0101-6 · [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-011397","toprak":false,  taraflar:["racput"], t:"1562-01-01", b:"Amber Racası Bhâra Mel kızını Ekber Şah'a vererek Bâbürlü ittifakını kurdu", tur:"evlilik", onem:5, dunya:3, kapsam:"dis",
   etiket:["ittifak","evlilik","siyaset","konu-siyasi","konu-diplomasi","konu-hanedan"], yer_id:"Caypûr (Jaipur)",
   d:"Kachvâhâ hânedanının itaat arzı ve akrabalık bağı, Bâbürlü idaresinde Hindulara üst düzey görev yolunu açtı. Bu tek evlilik, imparatorluğun sonraki yüz elli yılını taşıyacak Racput subay sınıfını doğurdu — Ekber'in en kalıcı siyasî buluşu bir savaş değil bir akrabalıktı. (Amber, Caypûr'un hemen kuzeyindedir; şehir 1727'de buraya taşındı.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı · LAB-3112 d’den taşındı: [Racput — Amber / Bâbürlü]",
   kaynak:"ekber-sah (TDV): \"Câypûr Racası Bhar Mel 1562'de Ekber Şah'a itaat arzederek kızını ona verdi. Böylece Racpût tesiri Bâbürlü sarayında nüfuz kazandı\"" },
 
-{ kimlik:"m-011488","toprak":true,  taraflar:["racput","babur-imparatorlugu"], t:"1568-02-23", b:"Ekber Şah Çitor'u fethetti", tur:"savas", onem:5, dunya:2, kapsam:"dis",
+{ kimlik:"m-011488","toprak":true,  taraflar:["racput","babur-imparatorlugu","guhila-mevar"], t:"1568-02-23", b:"Ekber Şah Çitor'u fethetti", tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","kusatma","toprak-kayip","konu-askeri"], yer_id:"Çitor (Chittorgarh)",
   d:"Dört ay süren kuşatmanın ardından kale düştü; Ekber, direnişin sürmesini engellemek için kalenin savunucularını ve halkını kılıçtan geçirtti. Mevâr merkezini bir daha geri alamadı ve başşehrini batıdaki dağlık Udeypûr'a taşıdı.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mevâr / Bâbürlü]",
-  kaynak:"ekber-sah (TDV): fethedilen yerler arasında \"Çitor\" sayılır; tarih ve ayrıntı: Cambridge History of India, IV" },
+  kaynak:"ekber-sah (TDV): fethedilen yerler arasında \"Çitor\" sayılır; tarih ve ayrıntı: Cambridge History of India, IV · ekber-sah (TDV, içerik okundu 2026-08-21) · G. N. Sharma, Mewar and the Mughal Emperors (Agra, 1962) · John F. Richards, The Mughal Empire (Cambridge UP, 1993). Sayfa verilmedi.", ic_not_gasya0101:"GASYA-0101: ikizleri m-011487, m-025307, m-011484 bu maddeye birleştirildi. Silinen metinler: m-011487 (1568-02-23): «Ekber Şah Çitor Kalesi'ni fethetti» — Dört aylık kuşatma sonunda Mevar Racputlarının merkezi Çitor'u alan Ekber, Racputlarla ilerleyen yıllarda evlilik ittifakları yoluyla kalıcı bir uzlaşma kuracak, birçok Racput beyini imparatorluk hizmetine (mansabdâr) alacaktı. | m-025307 (1568-01-01): «Ekber Çitor'u kuşatıp aldı, Racput direnişinin merkezi kırıldı» | m-011484 (1568-01-01): «Ekber Çitor'u kuşatıp aldı - Mevar Udaipur'a taşındı» — Babürlü Ekber'in 1567-1568 kuşatmasıyla Çitor düştü; Mevar Ranası II. Udai Singh dağlara çekildi ve yeni başkent Udaipur'u kurdu." },
 
 { kimlik:"m-011358","toprak":false,  taraflar:["racput"], t:"1559-01-01", b:"Rânâ Udey Singh Udeypûr'u kurdu", tur:"kurulus", onem:4, dunya:1, kapsam:"ic",
   etiket:["sehircilik","baskent","konu-siyasi","konu-idari","konu-imar"], yer_id:"Udeypûr (Udaipur)",
@@ -394,10 +386,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Ressam Nisârüddin'in Çâvend'de tamamladığı Râgamâlâ albümü, tarihi kesin olarak bilinen ilk Racput minyatür dizisidir. Bâbürlü sarayının İran etkisindeki üslûbundan ayrı, parlak renkli ve halk anlatısına yakın bir resim dili burada kuruldu. (Çâvend, Udeypûr yakınlarındaki geçici başşehirdir.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı · LAB-3112 d’den taşındı: [Racput — Mevâr]",
   kaynak:"Kumar Sangram Singh, Mewar Painting (Nawalgarh; archive.org mewarpainting250215std tam metin): 'Amar Singh (1597-1620)... a set of Raga-Mala painted at Chavanda in 1605... executed by Nirsaradi'; Moti Chandra'dan: 'The beginning of the Mewar school, at least as seen in 1605...'" },
 
-{ kimlik:"m-012142","toprak":true,  taraflar:["racput","babur-imparatorlugu"], t:"1615-02-05", b:"Mevâr, Cihangir'le antlaşma yaparak Bâbürlü üstünlüğünü kabul etti", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-012142","toprak":true,  taraflar:["racput","babur-imparatorlugu","guhila-mevar"], t:"1615-02-05", b:"Mevâr, Cihangir'le antlaşma yaparak Bâbürlü üstünlüğünü kabul etti", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","tabiiyet","konu-siyasi","konu-diplomasi"], yer_id:"Udeypûr (Udaipur)",
   d:"Şehzade Hurrem'in (Şah Cihan) yürüttüğü sefer sonunda Rânâ Amar Singh anlaşmaya oturdu. Mevâr, Racput devletleri arasında en son boyun eğen oldu; buna karşılık rânâ'nın bizzat saraya gitmemesi ve kız vermemesi kabul edildi — teslimiyet, şartları pazarlık edilmiş bir teslimiyetti.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mevâr / Bâbürlü]",
-  kaynak:"sah-cihan (TDV): \"Bâbürlü ordusunda ilk önemli faaliyeti 1024'te (1615) Racpûtlar'a karşı başarıyla tamamladığı Mevar seferidir\"" },
+  kaynak:"sah-cihan (TDV): \"Bâbürlü ordusunda ilk önemli faaliyeti 1024'te (1615) Racpûtlar'a karşı başarıyla tamamladığı Mevar seferidir\" · Sharma, Mewar and the Mughal Emperors (1962) · Richards, The Mughal Empire (1993). Sayfa verilmedi.", ic_not_gasya0101:"GASYA-0101: ikizleri m-025517, m-012140 bu maddeye birleştirildi. Silinen metinler: m-025517 (1615-01-01): «Mevar, Bâbürlülerle uzlaşarak özerkliğini koruyan bir düzene geçti» | m-012140 (1615-01-01): «Mevar-Babürlü antlaşması - Amar Singh Cihangir'in üstünlüğünü kabul etti» — Uzun süren Babürlü baskısından sonra Rana Amar Singh barış yaptı; Çitor Mevar'a iade edildi, Rana'nın sarayda bulunması şartı kaldırıldı.", yer:"Udeypûr (Udaipur) · Çitor (Chittorgarh)" },
 
 { kimlik:"m-012613","toprak":false,  taraflar:["racput","babur-imparatorlugu"], t:"1659-03-23", b:"Dârâ Şükûh, Ecmîr yakınlarındaki Deorâî'de bozguna uğradı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","taht-kavgasi","konu-askeri","konu-hanedan"], yer_id:"Ecmîr (Ajmer)",
@@ -419,10 +411,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Oğlu Ekber'in isyanı üzerine cepheyi kapatmak zorunda kalan padişah Mevâr'la anlaştı; Mârvâr'ın direnişi ise yıllarca sürdü. İmparatorluk aynı anda Dekken'de, Racputana'da ve kendi hânedanı içinde savaşıyordu.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mevâr / Bâbürlü]",
   kaynak:"evrengzib (TDV): \"Evrengzîb Ecmîr'de ordugâh kurup savaşı yakından takip ettiği sırada oğlu Ekber Şah'ın isyan etmesi üzerine Rânâ Rac Singh'le barış antlaşması yaptı (1681)\"" },
 
-{ kimlik:"m-013131","toprak":true,  taraflar:["racput"], t:"1707-01-01", b:"Acît Singh Codhpûr'u geri aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-013131","toprak":true,  taraflar:["racput"], t:"1707-03-03", b:"Acît Singh Codhpûr'u geri aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
   etiket:["toprak-kazanc","bagimsizlik","konu-askeri","konu-siyasi"], yer_id:"Codhpûr (Jodhpur)",
   d:"Evrengzîb'in ölümüyle Mârvâr, otuz yıl süren Bâbürlü işgalinden kurtuldu. Racput devletleri bundan sonra imparatorluğun tâbisi değil, taht kavgalarında taraf tutan bağımsız güçler gibi davrandı.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mârvâr]",
-  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.14 (Jodhpur State, History): \"On Aurangzeb's death in 1707 Ajit Singh proceeded to Jodhpur... recovered his capital\"; archive.org/details/imperialgazettee14grea" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.14 (Jodhpur State, History): \"On Aurangzeb's death in 1707 Ajit Singh proceeded to Jodhpur... recovered his capital\"; archive.org/details/imperialgazettee14grea", ic_not_t:"GASYA-0101: madde haritadaki kırılma gününe (Evrengzîb'in ölümü, 3 Mart 1707) alındı; CHI IV s. 320-321 ölüm haberi üzerine Codhpûr'u geri aldığını yazar, gün vermez.", kesinlik:"yil", gun:"1707 (yıl)", ic_not:"GASYA-0101: Imperial Gazetteer of India XIV (1908), «Jodhpur State»: Acît Singh Evrengzîb'in 1707'deki ölümü üzerine başkenti geri aldı; yazılı gün ölüm günüdür (3 Mart 1707), alınış günü okunmadı · [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-013141","toprak":false,  taraflar:["racput"], t:"1708-01-01", b:"Mevâr, Mârvâr ve Amber üçlü Racput ittifakını kurdu", tur:"ittifak", onem:4, dunya:2, kapsam:"ic",
   etiket:["ittifak","siyaset","konu-siyasi","konu-diplomasi"], yer_id:"Udeypûr (Udaipur)",
@@ -449,10 +441,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Maratha akınlarının Racputana'ya yayılması üzerine bütün racalar bir araya geldi ve ortak savunma sözü verdi. Karar kâğıt üstünde kaldı; birkaç yıl içinde devletler ayrı ayrı Marathalarla anlaşmayı tercih etti. (Hurda, Ecmîr'in güneyindedir.)", ic_not_d:"yer_id yakın kayıtlı yerleşime bağlandı; konum açıklaması okur metninde bırakıldı · LAB-3112 d’den taşındı: [Racput]",
   kaynak:"bulunamadı — dayanak: Satish Chandra, Parties and Politics at the Mughal Court; Cambridge History of India, IV; 19.12.2026: EB1911'de arandı, tarih bulunamadı" },
 
-{ kimlik:"m-014822","toprak":true,  taraflar:["racput"], t:"1818-01-06", b:"Mevâr İngilizler'le tâbilik antlaşması imzaladı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
+{ kimlik:"m-014822","toprak":true,  taraflar:["racput"], t:"1818-01-13", b:"Mevâr İngilizler'le tâbilik antlaşması imzaladı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","tabiiyet","somurge","konu-siyasi","konu-diplomasi"], yer_id:"Udeypûr (Udaipur)",
   d:"Maratha ve Pindârî yağmalarından bunalan Mevâr, dış siyasetini Doğu Hindistan Şirketi'ne devretti ve koruma karşılığında vergi ödemeyi kabul etti. Aynı yıl içinde Mârvâr, Bîkâner, Caypûr ve Caysalmer de benzer antlaşmalar imzaladı; Racputana bir bütün olarak İngiliz himayesine girdi.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mevâr]",
-  kaynak:"C. U. Aitchison, Treaties… c.III (Rajputana), Udaipur No. I (https://archive.org/download/india.history.resource.84884/84884_djvu.txt) — ««Done at Delhi, this 13th day of January»» (KASA SALI kuyruğu L2-89; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — TDV'de Racput maddesi yok. Dayanak: Cambridge History of India, V; C. U. Aitchison, Treaties, Engagements and Sanads (Racputana cildi)", ic_not_kaynak:"(EMRELİC okuması)" },
+  kaynak:"C. U. Aitchison, A Collection of Treaties, Engagements and Sanads III (Rajputana; archive.org india.history.resource.84884, okundu), Udaipur No. I, md. 10 ve imza satırı: «Done at Delhi, this 13th day of January»", ic_not_kaynak:"(EMRELİC okuması)", kesinlik:"gun", gun:"13 Ocak 1818" },
 
 { kimlik:"m-015626","toprak":false,  taraflar:["racput"], t:"1857-06-01", b:"Racput devletleri Hindistan ayaklanmasında İngiliz idaresine bağlı kaldı", tur:"siyaset", onem:4, dunya:3, kapsam:"dis",
   etiket:["siyaset","isyan","konu-siyasi","konu-isyan"], yer_id:"Ecmîr (Ajmer)",
@@ -472,7 +464,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-009818","toprak":true,  taraflar:["ladak"], t:"1460-01-01", b:"Lhaçen Bhagan Namgyal hânedanını kurdu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic",
   etiket:["kurulus","hanedan","konu-siyasi","konu-hanedan"], yer_id:"Leh (Ladakh)",
   d:"Basgo ve Şey beylikleri arasında bölünmüş ülkeyi birleştiren Bhagan, 'zafer' anlamına gelen Namgyal adını hânedan adı yaptı. Bu hânedan, dört asır boyunca Ladakh'ı yönetecek ve Orta Asya'nın en yüksek irtifadaki devletini ayakta tutacaktı.", ic_not_d:"LAB-3112 d’den taşındı: [Ladakh — Namgyal]",
-  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), IV. bölüm (s.24-26, 28)" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), IV. bölüm (s.24-26, 28)", ic_not_gasya0101:"GASYA-0101: ikizleri m-024619 bu maddeye birleştirildi. Silinen metinler: m-024619 (1460-01-01): «Bhagan, Leh halkıyla ittifak kurup Maryul kralı Lodrö Chokden'i tahttan indirerek 'Namgyal' (muzaffer) soyadını aldı ve hanedanı kurdu»" },
 
 { kimlik:"m-010899","toprak":false,  taraflar:["ladak"], t:"1532-01-01", b:"Mirza Haydar Duglat'ın seferi Ladakh'ı yağmaladı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","akin","konu-askeri"], yer_id:"Leh (Ladakh)",
@@ -502,7 +494,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-012791","toprak":false,  taraflar:["ladak"], t:"1679-01-01", b:"Tibet-Ladakh-Bâbürlü Savaşı başladı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","din","ittifak","konu-askeri","konu-diplomasi","konu-din"], yer_id:"Leh (Ladakh)",
   d:"Ladakh'ın Bhutan yanlısı Drukpa tarikatını desteklemesi, Lhasa'daki Gelugpa hükûmetini harekete geçirdi ve Tibet-Moğol ordusu Ladakh'a girdi. Bir mezhep çekişmesinden doğan savaş, üç devleti — Ladakh, Tibet ve Bâbürlü Keşmir'ini — aynı cepheye taşıdı.", ic_not_d:"LAB-3112 d’den taşındı: [Ladakh — Namgyal]",
-  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), VII. bölüm (s.69-72): Tibet-Moğol seferi emri 7 Temmuz 1679; Ra-la mK'ar-dmar savaşı sonbahar 1679" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), VII. bölüm (s.69-72): Tibet-Moğol seferi emri 7 Temmuz 1679; Ra-la mK'ar-dmar savaşı sonbahar 1679", ic_not_gasya0101:"GASYA-0101: ikizleri m-025883 bu maddeye birleştirildi. Silinen metinler: m-025883 (1681-01-01): «Tibet-Ladakh-Moğol savaşı başladı, krallık Bâbürlü yardımıyla ayakta kaldı»" },
 
 { kimlik:"m-012822","toprak":false,  taraflar:["ladak","babur-imparatorlugu"], t:"1683-01-01", b:"Bâbürlü yardımı Basgo kuşatmasını kaldırdı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"], yer_id:"Leh (Ladakh)",
@@ -512,12 +504,12 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-012843","toprak":true,  taraflar:["ladak"], t:"1684-01-01", b:"Tingmosgang Antlaşması Ladakh-Tibet sınırını çizdi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","sinir","ticaret","konu-idari","konu-diplomasi","konu-ekonomi"], yer_id:"Leh (Ladakh)",
   d:"Antlaşma Ladakh'ın batı sınırını Lhari akarsuyunda sabitledi, Batı Tibet'i Lhasa'ya bıraktı ve Ladakh'ın Lhasa'ya üç yılda bir hediye göndermesini şart koştu. Yün ticareti tekeli de düzenlendi; bu metin, XX. yüzyıla kadar bölgedeki sınır tartışmalarının dayanağı oldu.", ic_not_d:"LAB-3112 d’den taşındı: [Ladakh — Namgyal]",
-  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), VII. bölüm (s.76-80): Tibet-Ladakh antlaşması 1684 baharında; 6. 'Brug-c'en'in Ladakh misyonu" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), VII. bölüm (s.76-80): Tibet-Ladakh antlaşması 1684 baharında; 6. 'Brug-c'en'in Ladakh misyonu", ic_not_gasya0101:"GASYA-0101: ikizleri m-025900 bu maddeye birleştirildi. Silinen metinler: m-025900 (1684-01-01): «Savaş, Tingmosgang (Temisgam) Antlaşması ile sona erdi: sınır Demchok'a çekildi, Ladakh'a pashmina tekeli verildi, karşılığında Lhasa'ya üç yılda bir haraç ve Tibet Budizmi'ni koruma yükümlülüğü getirildi»" },
 
 { kimlik:"m-015190","toprak":true,  taraflar:["ladak"], t:"1834-01-01", b:"Zorâver Singh'in Dogra ordusu Ladakh'ı fethetti", tur:"isgal", onem:5, dunya:3, kapsam:"dis",
   etiket:["isgal","son","toprak-kayip","konu-askeri","konu-siyasi"], yer_id:"Leh (Ladakh)",
   d:"Cammû racası Gulâb Singh'in kumandanı, kış şartlarında dağ geçitlerini aşarak Ladakh'a girdi ve Namgyal hânedanının bağımsızlığına son verdi. Krallık Cammû'ya bağlandı; 1846'da kurulacak Cammû-Keşmir prensliğinin en büyük parçası bu fetihle elde edildi.", ic_not_d:"LAB-3112 d’den taşındı: [Ladakh — Namgyal]",
-  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), IX. bölüm (s.139-146): Zorawar Singh Ladakh seferi (Temmuz 1834'te Kaştvar'dan yürüdü)" },
+  kaynak:"L. Petech, The Kingdom of Ladakh c. 950-1842 A.D. (Roma 1977; archive.org dli.pahar.3498 tam metin), IX. bölüm (s.139-146): Zorawar Singh Ladakh seferi (Temmuz 1834'te Kaştvar'dan yürüdü)", ic_not_gasya0101:"GASYA-0101: m-027314 (1834-01-01) da birleştirildi: «Zorâver Singh'in Dogra seferi krallığı sona erdirdi»" },
 
 // ═══════════════════════════════════════════════════════════════════════════
 // TRAVANKUR — Venâd → Travankur Krallığı
@@ -535,20 +527,20 @@ window.KRONOLOJI_GUNEY_ASYA = [
   kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part III-IV (Ravi Varma Kulasekhara, sayfa kaydedilmedi): '46 yaşında, yani 1312 veya 1313'te, Vegavati kıyısında Kançipuram'da taç giydi'" },
 
 
-{ kimlik:"m-012633","toprak":true,  taraflar:["travankur"], t:"1661-01-01", b:"Hollandalılar Kolam'ı Portekizliler'den aldı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-012633","toprak":true,  taraflar:["travankur","portekiz","hollanda"], t:"1661-12-08", b:"Hollandalılar Kolam'ı Portekizliler'den aldı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["deniz","somurge","ticaret","konu-askeri","konu-siyasi","konu-ekonomi"], yer_id:"Kolam (Quilon)",
   d:"Hollanda Doğu Hindistan Şirketi'nin Malabar seferi, Portekiz'in bir buçuk asırlık baharat tekelini sona erdirdi. Venâd bundan sonra Hollanda ile hem ticaret ortağı hem rakip olarak yaşamak zorunda kaldı.", ic_not_d:"LAB-3112 d’den taşındı: [Travankur — Venâd]",
-  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part IV ('Dutch' bölümü, sayfa kaydedilmedi: Van Goens Aralık 1661'de Kollam önüne geldi, Kollam'ı aldı; 1662 Ekim Kochi)" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part IV ('Dutch' bölümü, sayfa kaydedilmedi: Van Goens Aralık 1661'de Kollam önüne geldi, Kollam'ı aldı; 1662 Ekim Kochi)", kesinlik:"ay", gun:"Aralık 1661", ic_not_t:"GASYA-0101: madde haritadaki kırılmayla aynı güne alındı; Nagam Aiya Aralık 1661 der, CHI V s. 49 donanmanın Ekim 1661'de göründüğünü yazar; 8 Aralık günü teyitsiz." },
 
 { kimlik:"m-013411","toprak":true,  taraflar:["travankur"], t:"1729-01-01", b:"Marthanda Varma tahta çıktı; Travankur Krallığı kuruldu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
   etiket:["kurulus","hukumdar","reform","konu-siyasi","konu-hanedan","konu-islahat"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"Feodal beylerin (Ettuveettil Pillamar) vesayetini kanlı biçimde kıran genç hükümdar, dağınık Venâd'ı merkezî bir krallığa dönüştürdü ve modern Travankur'un kurucusu sayıldı. Düzenli ordu, düzenli vergi ve tek merkez — üçü de onun eseridir.", ic_not_d:"LAB-3112 d’den taşındı: [Travankur]",
-  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), s.333 ve 'Modern History' girişi: Martanda Varma 904 M.E. (1729 A.D.) tahta çıktı; 'founder of modern Travancore'" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), s.333 ve 'Modern History' girişi: Martanda Varma 904 M.E. (1729 A.D.) tahta çıktı; 'founder of modern Travancore'", ic_not_gasya0101:"GASYA-0101: ikizleri m-026121 bu maddeye birleştirildi. Silinen metinler: m-026121 (1729-01-01): «Marthanda Varma tahta geçip küçük beylikleri birleştirdi»" },
 
 { kimlik:"m-013569","toprak":false,  taraflar:["travankur","hollanda-dogu-hint"],yer_id:"Kolaçel (Colachel)",  t:"1741-08-10", b:"Kolaçel Muharebesi: Travankur, Hollanda Doğu Hindistan Şirketi'ni yendi", tur:"savas", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","zafer","somurge","konu-askeri","konu-siyasi"],
   d:"Marthanda Varma'nın ordusu, Hollanda çıkarma kuvvetini sahilde bozguna uğrattı ve kumandan De Lannoy dahil çok sayıda esir aldı. Bir Asya devletinin bir Avrupa sömürge şirketini açık muharebede yenmesi nâdirdi; Hollanda'nın Malabar'daki yayılması bu günden sonra durdu.", ic_not_d:"yer_id: Kolaçel (Colachel) atlas noktası (KASA 09.12: birleşimde düşen boş yer_id kaldırıldı). · LAB-3112 d’den taşındı: [Travankur]",
-  kaynak:"P. Shungoonny Menon, A History of Travancore (1878), https://archive.org/details/ahistorytravanc00menogoog (19.12.2026 okundu). Kaynağın verdiği: 1741 (Malabar yılı 916); gün okunmadı [yalnız yıl teyitli; gün teyitsiz]" },
+  kaynak:"P. Shungoonny Menon, A History of Travancore (1878), https://archive.org/details/ahistorytravanc00menogoog (19.12.2026 okundu). Kaynağın verdiği: 1741 (Malabar yılı 916); gün okunmadı [yalnız yıl teyitli; gün teyitsiz]", ic_not_gasya0101:"GASYA-0101: ikizleri m-026184, m-026186 bu maddeye birleştirildi. Silinen metinler: m-026184 kaynağı: 🔴 KÜNYENİN KENDİ f:/t: GÜNÜNE DAYANILMADI — bulunamadı (TDV), standart akademik kaynak, çevrimiçi ikincil kaynaklarla ('Travancore-Dutch War') BAĞIMSIZ doğrulandı. | m-026184 (1741-01-01): «Travankur, Colachel Savaşı'nda Hollanda Doğu Hindistan Şirketi'ni kesin biçimde yendi; Hollanda'nın Güney Hindistan'daki askerî gücü fiilen sona erdi» | m-026186 (1741-08-10): «Kolaçel'de Hollanda Doğu Hindistan Şirketi kuvvetleri yenildi»" },
 
 { kimlik:"m-013593","toprak":false,  taraflar:["travankur"], t:"1745-01-01", b:"De Lannoy Travankur ordusunu Avrupa usulünde yeniden düzenledi", tur:"askeri", onem:4, dunya:2, kapsam:"ic",
   etiket:["askeri","reform","teknoloji","konu-askeri","konu-bilim","konu-islahat"], yer_id:"Trivandrum (Thiruvananthapuram)",
@@ -568,7 +560,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-014478","toprak":true,  taraflar:["travankur","ingiliz-hindistani"], t:"1805-01-01", b:"Travankur İngilizler'le tâbilik antlaşması imzaladı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
   etiket:["antlasma","tabiiyet","somurge","konu-siyasi","konu-diplomasi"], yer_id:"Trivandrum (Thiruvananthapuram)",
   d:"Yardımcı kuvvet (subsidiary alliance) düzenine bağlanan krallık, ağır bir yıllık ödeme karşılığında iç işlerinde serbest kaldı. Bağımsız dış siyaset sona erdi; Travankur, İngiliz Hindistanı'nın en büyük prensliklerinden biri olarak XX. yüzyıla girdi.", ic_not_d:"LAB-3112 d’den taşındı: [Travankur]",
-  kaynak:"C. U. Aitchison, Treaties, Engagements and Sanads c.X (Madras), içindekiler (https://archive.org/download/in.ernet.dli.2015.206811/2015.206811.A-Collection_djvu.txt) — ««dated 12th January 1805»» (KASA SALI kuyruğu L2-84; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — dayanak: C. U. Aitchison, Treaties, Engagements and Sanads; Cambridge History of India, V", ic_not_kaynak:"(EMRELİC okuması)" },
+  kaynak:"C. U. Aitchison, Treaties, Engagements and Sanads c.X (Madras), içindekiler (https://archive.org/download/in.ernet.dli.2015.206811/2015.206811.A-Collection_djvu.txt) — ««dated 12th January 1805»» (KASA SALI kuyruğu L2-84; KASA PAZAR 4 Kasım 2026) · önceki: bulunamadı — dayanak: C. U. Aitchison, Treaties, Engagements and Sanads; Cambridge History of India, V", ic_not_kaynak:"(EMRELİC okuması)", ic_not_gasya0101:"GASYA-0101: m-026796 (1805-01-01) da birleştirildi: «Krallık İngiliz himâyesine girdi, tahtı korundu»" },
 
 { kimlik:"m-014585","toprak":false,  taraflar:["travankur"], t:"1809-01-11", b:"Velu Thampi Dalavâ Kundara Bildirisi'ni okuyarak İngilizler'e karşı ayaklandı", tur:"isyan", onem:5, dunya:2, kapsam:"dis",
   etiket:["isyan","direnis","konu-isyan"], yer_id:"Kolam (Quilon)",
@@ -653,7 +645,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-014980","toprak":true,  taraflar:["manipur"], t:"1826-02-24", b:"Yandabo Antlaşması Manipûr'un bağımsızlığını tanıdı", tur:"antlasma", onem:5, dunya:4, kapsam:"dis",
   etiket:["antlasma","bagimsizlik","konu-siyasi","konu-diplomasi"], yer_id:"İmphâl (Manipûr)",
   d:"Birinci İngiliz-Burma Savaşı'nı bitiren antlaşmayla Burma, Manipûr ve Assam üzerindeki iddialarından vazgeçti; Gambhîr Singh tahta döndü. Bir Himalaya-Burma sınır krallığının kaderi, iki büyük gücün masasında belirlendi.", ic_not_d:"LAB-3112 d’den taşındı: [Manipûr — Ningthouca]",
-  kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'Treaty of Yandabo, 24 February 1826' - Gambhir Singh'in bagimsizligi tanindi" },
+  kaynak:"Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'Treaty of Yandabo, 24 February 1826' - Gambhir Singh'in bagimsizligi tanindi", ic_not_gasya0101:"GASYA-0101: ikizleri m-027199 bu maddeye birleştirildi. Silinen metinler: m-027199 (1826-02-24): «Yandabo Antlaşması'nın 2. maddesiyle Ava Kralı Manipûr üzerindeki iddialarından vazgeçip Gambhir Singh'i bağımsız hükümdar tanıdı; Birmanya işgali resmen sona erdi»" },
 
 { kimlik:"m-015191","toprak":true,  taraflar:["manipur"], t:"1834-01-09", kesinlik:"gun", ic_not_t:"LAB-3112: t 1834-01-01 → 1834-01-09; dayanak: 9 Ocak 1834'te Kabaw'i Ava'ya devretti · LAB-3112c (sayfa görülmedi, geri dönüş): t 1834-01-09 → 1834-01-01 (eski yıl günü); aday: 9 Ocak 1834; Kamei, A History of Modern Manipur (archive.org) bu turda açılmadı; kayıttaki dayanak: Gangmumei Kamei, A History of Modern Manipur (1826-2000) (archive.org, tam metin okundu): 'Cession of Kabaw Valley, 1834': Grant ve Pemberton 9 Ocak 1834'te Kabaw'i Ava'ya devretti · LAB-3112d (sayfa açıldı, gün görüldü): t 1834-01-01 → 1834-01-09; Kamei, A History of Modern Manipur (archive.org tam metin): «The cession of the Kabaw Valley occurred on 9 January, 1834»", b:"Kabav vadisi İngiliz hakemliğiyle Burma'ya bırakıldı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["sinir","toprak-kayip","konu-askeri","konu-idari"], yer_id:"", odak_yer:["İmphâl (Manipûr)", "Ava (İnwa)"],
@@ -720,7 +712,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-010173","toprak":true,  taraflar:["racput"], t:"1488-01-01", b:"Rao Bîka Bîkâner'i kurdu", tur:"sehircilik", onem:4, dunya:1, kapsam:"ic",
   etiket:["sehircilik","kurulus","konu-siyasi","konu-imar"], yer_id:"Bikaner",
   d:"Mârvâr hânedanından ayrılan Rao Bîka, Thar çölünün kuzeyinde kendi devletini kurdu. Çöl ortasında bir başşehir kurmak, su ve kervan yolu denetimini elinde tutmakla mümkündü; Bîkâner iki asır boyunca Multan-Delhi kervan hattının anahtarı oldu.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Bîkâner]",
-  kaynak:"Imperial Gazetteer of India, Provincial Series: Rajputana (1908) (archive.org in.ernet.dli.2015.207013, tam metin okundu), Bikaner State bolumu s. 402: Bika 1485'te kaleyi kurdu, sehrin insasina 1488'de baslandi" },
+  kaynak:"Imperial Gazetteer of India, Provincial Series: Rajputana (1908) (archive.org in.ernet.dli.2015.207013, tam metin okundu), Bikaner State bolumu s. 402: Bika 1485'te kaleyi kurdu, sehrin insasina 1488'de baslandi · Imperial Gazetteer of India, c. VIII (Oxford, 1908), 'Bikaner State'", ic_not_gasya0101:"GASYA-0101: ikizleri m-010172 bu maddeye birleştirildi. Silinen metinler: m-010172 (1488-01-01): «Rao Bîka, Bîkâner şehrini kurup ayrı bir Rathor devleti oluşturdu» — Rao Codha'nın oğlu Rao Bîka, Thar çölünün kuzeyinde Cangaldeş bölgesini fethederek kendi adını taşıyan Bîkâner'i kurdu; Bîkâner, Mârvâr'dan ayrı bir Racput devleti olarak 1947'ye kadar sürdü." },
 
 { kimlik:"m-011136","toprak":false,  taraflar:["racput"], t:"1547-01-01", b:"Mîrâ Bâî'nin bhakti şiiri Racputana'da yayıldı", tur:"din", onem:4, dunya:2, kapsam:"ic",
   etiket:["edebiyat","din","kadin","konu-din","konu-kultur","konu-sosyal"], yer_id:"Çitor (Chittorgarh)",

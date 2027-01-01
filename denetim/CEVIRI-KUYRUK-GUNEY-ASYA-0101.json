@@ -1,0 +1,1359 @@
+{
+ "not": "DUZELT-GUNEY-ASYA-0101: metni ya da günü değişen ve yeni maddeler. ceviri_* dosyalarına dokunulmadı.",
+ "silinen": [
+  "m-007759",
+  "m-007856",
+  "m-007888",
+  "m-007908",
+  "m-007934",
+  "m-008088",
+  "m-009284",
+  "m-009693",
+  "m-010172",
+  "m-010455",
+  "m-010761",
+  "m-011394",
+  "m-011434",
+  "m-011484",
+  "m-011487",
+  "m-012140",
+  "m-013689",
+  "m-013691",
+  "m-013725",
+  "m-014406",
+  "m-014798",
+  "m-023577",
+  "m-023580",
+  "m-023581",
+  "m-023624",
+  "m-023632",
+  "m-023639",
+  "m-023673",
+  "m-023749",
+  "m-023753",
+  "m-023754",
+  "m-023825",
+  "m-023852",
+  "m-023854",
+  "m-023893",
+  "m-023925",
+  "m-023964",
+  "m-024260",
+  "m-024341",
+  "m-024373",
+  "m-024383",
+  "m-024385",
+  "m-024386",
+  "m-024481",
+  "m-024482",
+  "m-024487",
+  "m-024491",
+  "m-024554",
+  "m-024568",
+  "m-024569",
+  "m-024572",
+  "m-024573",
+  "m-024619",
+  "m-024868",
+  "m-024887",
+  "m-024912",
+  "m-024921",
+  "m-024945",
+  "m-024969",
+  "m-025005",
+  "m-025038",
+  "m-025064",
+  "m-025065",
+  "m-025066",
+  "m-025076",
+  "m-025108",
+  "m-025152",
+  "m-025192",
+  "m-025255",
+  "m-025265",
+  "m-025280",
+  "m-025286",
+  "m-025292",
+  "m-025293",
+  "m-025294",
+  "m-025295",
+  "m-025296",
+  "m-025307",
+  "m-025310",
+  "m-025345",
+  "m-025348",
+  "m-025350",
+  "m-025363",
+  "m-025413",
+  "m-025425",
+  "m-025433",
+  "m-025434",
+  "m-025517",
+  "m-025644",
+  "m-025758",
+  "m-025759",
+  "m-025763",
+  "m-025883",
+  "m-025900",
+  "m-025912",
+  "m-025914",
+  "m-026005",
+  "m-026106",
+  "m-026121",
+  "m-026172",
+  "m-026184",
+  "m-026186",
+  "m-026257",
+  "m-026274",
+  "m-026275",
+  "m-026295",
+  "m-026325",
+  "m-026335",
+  "m-026356",
+  "m-026363",
+  "m-026462",
+  "m-026547",
+  "m-026610",
+  "m-026611",
+  "m-026660",
+  "m-026667",
+  "m-026702",
+  "m-026737",
+  "m-026796",
+  "m-027193",
+  "m-027199",
+  "m-027314",
+  "m-027457",
+  "m-027475",
+  "m-027483",
+  "m-038703",
+  "m-038952"
+ ],
+ "maddeler": [
+  {
+   "kimlik": "m-024533",
+   "dosya": "data/devletler.js",
+   "t": "1448-01-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Seyyid sultanı Âlem Şah Delhi'yi bir valiye bırakıp temelli Bedâûn'a çekildi",
+   "eski_t": "1447-01-01"
+  },
+  {
+   "kimlik": "m-024364",
+   "dosya": "data/devletler.js",
+   "t": "1411-02-26",
+   "alanlar": [
+    "t"
+   ],
+   "b": "Ahmed Şah devleti pekiştirdi, Ahmedâbâd başkent oldu",
+   "eski_t": "1411-01-01"
+  },
+  {
+   "kimlik": "m-027068",
+   "dosya": "data/devletler.js",
+   "t": "1818-04-02",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Mârvâr ve Mevâr'dan sonra Caypûr da antlaşma yaptı; Racput devletleri İngiliz Doğu Hindistan Şirketi'nin himâyesine girdi",
+   "eski_t": "1818-01-01"
+  },
+  {
+   "kimlik": "m-024830",
+   "dosya": "data/devletler.js",
+   "t": "1490-01-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Melik Ahmed Nizâm Şah kurduğu Ahmednagar şehrini başkent yaptı",
+   "eski_t": "1495-01-01"
+  },
+  {
+   "kimlik": "m-023833",
+   "dosya": "data/devletler.js",
+   "t": "1336-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Musunuri nâyakları Telingana'yı Delhi Sultanlığı'ndan geri aldı",
+   "eski_t": "1336-01-01"
+  },
+  {
+   "kimlik": "m-024668",
+   "dosya": "data/devletler.js",
+   "t": "1467-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Purushottama Deva Orissa tahtına çıktı; Kondavidu ve kuzey Andhra'yı Vijayanagara'ya kaptırdı",
+   "eski_t": "1467-01-01"
+  },
+  {
+   "kimlik": "m-026341",
+   "dosya": "data/devletler.js",
+   "t": "1766-11-12",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Nizam, kuzeydoğu kıyısını (Vişâkapatnam ve Râcahmundry yöresi) askerî destek karşılığında İngiliz Doğu Hindistan Şirketi'ne bıraktı; antlaşma 1768'de yenilendi",
+   "eski_t": "1766-01-01"
+  },
+  {
+   "kimlik": "m-026339",
+   "dosya": "data/devletler.js",
+   "t": "1765-08-16",
+   "alanlar": [
+    "b"
+   ],
+   "b": "İlâhâbâd Antlaşması: Şücâüddevle'ye Avad geri verildi, İlâhâbâd ve Kora imparator Şah Âlem'e bırakıldı",
+   "eski_t": "1765-08-16"
+  },
+  {
+   "kimlik": "m-024761",
+   "dosya": "data/devletler.js",
+   "t": "1481-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Hüseyin Şah, Sirsa Savaşı'nı kaybedip topraklarının önemli kısmını Lûdîler'e bıraktı; başkenti Cavnpur da Behlûl'ün eline geçti",
+   "eski_t": "1481-01-01"
+  },
+  {
+   "kimlik": "m-024777",
+   "dosya": "data/devletler.js",
+   "t": "1479-01-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Behlûl Lûdî Cavnpur'u aldı; Şarkî toprakları Delhi'ye katıldı",
+   "eski_t": "1483-01-01"
+  },
+  {
+   "kimlik": "m-023764",
+   "dosya": "data/devletler.js",
+   "t": "1323-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Pandya ülkesi Delhi'nin Mâbâr valiliği oldu; Madurai Sultanlığı 1334'te bu valilikten doğacaktı",
+   "eski_t": "1323-01-01"
+  },
+  {
+   "kimlik": "m-024389",
+   "dosya": "data/devletler.js",
+   "t": "1412-01-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "VI. Parâkramabâhu tahta çıktı ve başkentini Kotte'ye taşıyıp Kotte Krallığı'nı kurdu; bu krallık Seylan'ı birleştiren son yerli krallık oldu",
+   "eski_t": "1415-01-01"
+  },
+  {
+   "kimlik": "m-026299",
+   "dosya": "data/devletler.js",
+   "t": "1761-06-12",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Bharatpûr Racası Suraj Mal, Bâbürlü başkenti Agra'yı ele geçirdi",
+   "eski_t": "1761-06-12"
+  },
+  {
+   "kimlik": "m-027276",
+   "dosya": "data/devletler.js",
+   "t": "1831-10-19",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Kötü yönetim gerekçesiyle İngilizler Mysore'u doğrudan yönetime aldı, Mysore Komisyonu'nu kurdu",
+   "eski_t": "1831-10-19"
+  },
+  {
+   "kimlik": "m-026945",
+   "dosya": "data/devletler.js",
+   "t": "1812-10-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Kolhapur racası İngilizlerle kalıcı antlaşma yaptı: bazı kaleleri ve Malvan limanını bıraktı, korsanlıktan vazgeçti, toprakları dış saldırıya karşı güvenceye alındı",
+   "eski_t": "1812-10-01"
+  },
+  {
+   "kimlik": "m-026770",
+   "dosya": "data/devletler.js",
+   "t": "1803-12-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Deogaon Antlaşması: II. Raghuji Bhonsle Kattak'ı ve Bâlâsor'u İngilizlere bıraktı",
+   "eski_t": "1803-12-17"
+  },
+  {
+   "kimlik": "m-025643",
+   "dosya": "data/devletler.js",
+   "t": "1640-03-13",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Hollanda Doğu Hindistan Şirketi Galle Kalesi'ni Portekiz'den aldı",
+   "eski_t": "1640-03-13"
+  },
+  {
+   "kimlik": "m-024934",
+   "dosya": "data/devletler.js",
+   "t": "1510-03-01",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Albuquerque Goa'yı Âdilşâhîlerin elinden direnişsiz aldı; şehir mayısta kaybedilecekti",
+   "eski_t": "1510-02-17"
+  },
+  {
+   "kimlik": "m-024936",
+   "dosya": "data/devletler.js",
+   "t": "1510-11-25",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Albuquerque Goa'yı ikinci kez alıp kalıcı üs yaptı",
+   "eski_t": "1510-12-09"
+  },
+  {
+   "kimlik": "m-025848",
+   "dosya": "data/devletler.js",
+   "t": "1674-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "François Martin Pondişeri'ye yerleşti; karakol onun yönetiminde Fransızların ticaret merkezi oldu",
+   "eski_t": "1674-01-01"
+  },
+  {
+   "kimlik": "m-025935",
+   "dosya": "data/devletler.js",
+   "t": "1693-09-06",
+   "alanlar": [
+    "t"
+   ],
+   "b": "Hollandalılar Pondicherry'yi aldı; 1699'da Ryswick ile iade",
+   "eski_t": "1693-01-01"
+  },
+  {
+   "kimlik": "m-025393",
+   "dosya": "data/devletler.js",
+   "t": "1584-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Naranarayan öldü; batıda Lakshmi Narayan Bâbürlülere tâbi oldu",
+   "eski_t": "1584-01-01"
+  },
+  {
+   "kimlik": "m-026151",
+   "dosya": "data/devletler.js",
+   "t": "1733-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ovadaki Tippera toprakları Bâbürlü İmparatorluğu'na katıldı; Hill Tippera dışarıda kaldı",
+   "eski_t": "1733-01-01"
+  },
+  {
+   "kimlik": "m-200024",
+   "dosya": "data/kronoloji_bosluk1219_a.js",
+   "t": "1623-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Nurpur Racası Jagat Singh Chamba'yı ele geçirdi; Rac Janardan öldürüldü",
+   "eski_t": "1623-01-01"
+  },
+  {
+   "kimlik": "m-200026",
+   "dosya": "data/kronoloji_bosluk1219_a.js",
+   "t": "1641-12-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bâbürlü şehzadesi Murad Baksh, Chamba Zamindarı Prithvi Chand'ı raca unvanı ve mansabıyla saraya gönderdi",
+   "eski_t": "1641-12-26"
+  },
+  {
+   "kimlik": "m-200027",
+   "dosya": "data/kronoloji_bosluk1219_a.js",
+   "t": "1648-03-15",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Şah Cihan dönemi Bâbürlü bildirisi: Bhalai parganası Chamba toprağı sayıldı",
+   "eski_t": "1648-03-15"
+  },
+  {
+   "kimlik": "m-039594",
+   "dosya": "data/kronoloji_bosluk1219_a.js",
+   "t": "1666-03-28",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Evrengzîb'in görevlisi Bhalai ve Bhadrawah parganalarını Chamba'ya devretti",
+   "eski_t": "1666-03-28"
+  },
+  {
+   "kimlik": "m-200034",
+   "dosya": "data/kronoloji_bosluk1219_a.js",
+   "t": "1473-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Rayamalla Mevar tahtına çıktı (1473-1509); babasını öldüren kardeşi Udaya'nın ardından düzen sağlandı",
+   "eski_t": "1473-01-01"
+  },
+  {
+   "kimlik": "m-200036",
+   "dosya": "data/kronoloji_bosluk1219_a.js",
+   "t": "1578-04-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bâbürlü komutanı Şahbaz Han Kelwara, Kumbhalgarh, Gogunda ve Udeypûr'u aldı; Pratap Chavand'a çekildi",
+   "eski_t": "1578-04-04"
+  },
+  {
+   "kimlik": "m-003673",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0943-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Bhartripatta II'nin Ahar yazıtı: Aghata (Ahar) Medapata başkenti",
+   "eski_t": "0943-01-01"
+  },
+  {
+   "kimlik": "m-007892",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "1301-07-11",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Alâeddin Halacî Ranthambhor'u aldı; Hammiradeva ölünce hanedan sona erdi",
+   "eski_t": "1301-07-11"
+  },
+  {
+   "kimlik": "m-010762",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "1523-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Ahom-Chutiya savaşı (1513-1523) Chutiya ülkesinin ilhakıyla bitti",
+   "eski_t": "1523-01-01"
+  },
+  {
+   "kimlik": "m-014397",
+   "dosya": "data/kronoloji_cok_ince_guney_asya.js",
+   "t": "1801-11-10",
+   "alanlar": [
+    "t",
+    "d"
+   ],
+   "b": "Avad, Şirket'le antlaşmayla topraklarının yaklaşık yarısını bıraktı",
+   "eski_t": "1801-01-01"
+  },
+  {
+   "kimlik": "m-014421",
+   "dosya": "data/kronoloji_cok_ince_guney_asya.js",
+   "t": "1802-07-29",
+   "alanlar": [
+    "t"
+   ],
+   "b": "Baroda'nın Gaikvad hükümdarı İngiliz Şirketi ile tâbi ittifak antlaşması yaptı",
+   "eski_t": "1802-01-01"
+  },
+  {
+   "kimlik": "m-015367",
+   "dosya": "data/kronoloji_cok_ince_guney_asya.js",
+   "t": "1843-12-29",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Mahârâcpur ve Panniar savaşları: İngilizler Gvalyar ordusunu yendi",
+   "eski_t": "1843-12-29"
+  },
+  {
+   "kimlik": "m-008666",
+   "dosya": "data/kronoloji_cok_orta_asya2.js",
+   "t": "1370-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Firuz Şah Tuğluk, Malik Raja'ya Talner ve Karvand iktâlarını verdi — Fârûkîler'in Handeş'teki başlangıcı",
+   "eski_t": "1370-01-01"
+  },
+  {
+   "kimlik": "m-013661",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1754-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Ahmed Şah Dürrânî Sind'i vergiye bağladı",
+   "eski_t": "1754-01-01"
+  },
+  {
+   "kimlik": "m-015274",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1839-02-03",
+   "alanlar": [
+    "t"
+   ],
+   "b": "İngiliz kuvvetleri Karaçi'yi işgal etti",
+   "eski_t": "1839-02-01"
+  },
+  {
+   "kimlik": "m-013131",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1707-03-03",
+   "alanlar": [
+    "t"
+   ],
+   "b": "Acît Singh Codhpûr'u geri aldı",
+   "eski_t": "1707-01-01"
+  },
+  {
+   "kimlik": "m-014822",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1818-01-13",
+   "alanlar": [
+    "t"
+   ],
+   "b": "Mevâr İngilizler'le tâbilik antlaşması imzaladı",
+   "eski_t": "1818-01-06"
+  },
+  {
+   "kimlik": "m-012633",
+   "dosya": "data/kronoloji_guney_asya.js",
+   "t": "1661-12-08",
+   "alanlar": [
+    "t"
+   ],
+   "b": "Hollandalılar Kolam'ı Portekizliler'den aldı",
+   "eski_t": "1661-01-01"
+  },
+  {
+   "kimlik": "m-007821",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1296-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Alâeddin Halacî amcası Celâlüddin'i öldürterek tahta geçti",
+   "eski_t": "1296-01-01"
+  },
+  {
+   "kimlik": "m-008225",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1334-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Mâbâr (Madurai) valisi Celâleddin Ahsan Şah Delhi'den ayrıldı, Madurai Sultanlığı kuruldu",
+   "eski_t": "1334-01-01"
+  },
+  {
+   "kimlik": "m-009036",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1398-12-17",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Timur Delhi'yi işgal edip yağmaladı",
+   "eski_t": "1398-12-17"
+  },
+  {
+   "kimlik": "m-009283",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1414-05-28",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Hızır Han Seyyid hanedanını kurdu",
+   "eski_t": "1414-05-28"
+  },
+  {
+   "kimlik": "m-011310",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1556-11-05",
+   "alanlar": [
+    "d"
+   ],
+   "b": "İkinci Pânipat Savaşı: Bayram Han, Hemu'yu yenip Delhi'yi kurtardı",
+   "eski_t": "1556-11-05"
+  },
+  {
+   "kimlik": "m-007830",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1299-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Delhi Sultanlığı Gucerât'ı fethetti; başkent Patan ve Kanbâyet limanı alındı",
+   "eski_t": "1299-01-01"
+  },
+  {
+   "kimlik": "m-011755",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1586-10-15",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Ekber'in ordusu Srinagar'a girdi, Keşmir ilhak edildi",
+   "eski_t": "1586-01-01"
+  },
+  {
+   "kimlik": "m-011972",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1601-01-10",
+   "alanlar": [
+    "d"
+   ],
+   "b": "İngiliz Doğu Hindistan Şirketi Londra'da imtiyaz fermanıyla kuruldu",
+   "eski_t": "1601-01-10"
+  },
+  {
+   "kimlik": "m-012215",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1622-06-22",
+   "alanlar": [
+    "t"
+   ],
+   "b": "Safevîler Kandehar'ı Bâbürlülerden geri aldı",
+   "eski_t": "1622-06-01"
+  },
+  {
+   "kimlik": "m-012880",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1686-09-22",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Evrengzîb Bîcâpur Sultanlığı'nı ilhak etti",
+   "eski_t": "1686-09-22"
+  },
+  {
+   "kimlik": "m-013359",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1724-10-11",
+   "alanlar": [
+    "t"
+   ],
+   "b": "Nizamülmülk Haydarâbâd Nizamlığı'nı fiilen bağımsız kurdu",
+   "eski_t": "1724-01-01"
+  },
+  {
+   "kimlik": "m-013690",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1757-06-23",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Plasi Savaşı: İngiliz Doğu Hindistan Şirketi Bengal Nevabı Sirâceddevle'yi yenip Bengal'e hâkim oldu",
+   "eski_t": "1757-06-23"
+  },
+  {
+   "kimlik": "m-011433",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1565-01-05",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Talikota Savaşı: Dekken sultanlıkları ittifakı Vijayanagara'yı yendi",
+   "eski_t": "1565-01-05"
+  },
+  {
+   "kimlik": "m-012575",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1656-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Bîcâpur'da Gol Gumbaz'ın inşası tamamlandı",
+   "eski_t": "1656-01-01"
+  },
+  {
+   "kimlik": "m-009080",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1401-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Dilâver Han bağımsızlığını ilan etti, Mâlvâ Sultanlığı doğdu",
+   "eski_t": "1401-01-01"
+  },
+  {
+   "kimlik": "m-010888",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1531-03-17",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Gucerât Sultanı Bahadır Şah Mandu'yu aldı, Mâlvâ'yı ilhak etti",
+   "eski_t": "1531-01-01"
+  },
+  {
+   "kimlik": "m-011016",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1538-04-06",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Şîr Şah Sûrî, Bengal Sultanlığı'nı fethetti",
+   "eski_t": "1538-04-06"
+  },
+  {
+   "kimlik": "m-013128",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1707-03-03",
+   "alanlar": [
+    "t",
+    "d"
+   ],
+   "b": "Maratha gücü Peşvalar önderliğinde gevşek bir konfederasyona dönüştü",
+   "eski_t": "1707-01-01"
+  },
+  {
+   "kimlik": "m-200141",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1398-09-24",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Timur kalabalık bir ordunun başında İndus nehrini aştı",
+   "eski_t": "1398-09-24"
+  },
+  {
+   "kimlik": "m-200143",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1545-05-23",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Şîr Şah Sûr, Kālincar kuşatması sırasında öldürüldü",
+   "eski_t": "1545-05-23"
+  },
+  {
+   "kimlik": "m-985401",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1484-11-21",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Gucerât Sultanı Mahmud Begarha Çampâner kalesini aldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985402",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1398-05-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Timur'un torunu Pîr Muhammed Mültan'ı aldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985403",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1399-03-06",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Timur, Mültan ile Lahor'un yönetimini Hızır Han'a bırakıp Hindistan'dan ayrıldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985404",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1524-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bâbür Lahor'u aldı; Lahor ve Siyâlkot'a kendi beylerini bıraktı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985408",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1556-10-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Sûrîlerin komutanı Hemu Agra'yı ve Delhi'yi Bâbürlülerden aldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985409",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1773-09-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Benâres antlaşması: İlâhâbâd ve Kora Avad nevabına verildi",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985416",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1510-05-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bîcâpur ordusu Goa'yı geri aldı, Albuquerque şehirden çekildi",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-008972",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1394-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Cavnpur valisi Delhi'den bağımsızlaştı, Şarkî Sultanlığı doğdu",
+   "eski_t": "1394-01-01"
+  },
+  {
+   "kimlik": "m-011482",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1568-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Kral Mukunda öldürüldü, Orissa bağımsızlığını Bengal'in Afgan hükümdarlarına kaptırdı",
+   "eski_t": "1568-01-01"
+  },
+  {
+   "kimlik": "m-011546",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1574-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Nizamşâhîler Berâr'ı ilhak etti, İmâdşâhî hânedanlığı sona erdi",
+   "eski_t": "1572-01-01"
+  },
+  {
+   "kimlik": "m-953006",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1526-04-21",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Delhi Sultanlığı yıkıldı; Ganj boyu ve Bihar Afgan beylerinin elinde kaldı",
+   "eski_t": "1526-04-21"
+  },
+  {
+   "kimlik": "m-985405",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1526-11-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Hümâyun doğu seferinde Cavnpur'u ve Ganj boyunu aldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985415",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1527-05-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bâbürlüler Etâve'yi aldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985406",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1526-11-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Gvalyar kalesi Bâbür'ün adamlarına teslim edildi",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985407",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1529-03-21",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Çunâr'ı tutan Tâc Han Bâbür'e boyun eğdi",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985410",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1638-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bâbürlüler Kamrup'u düzene soktu, Guvahati valilik merkezi oldu",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985411",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1658-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Ahomlar taht kavgasından yararlanıp Guvahati'yi aldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985412",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1662-02-04",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Mîr Cümle Guvahati'yi geri aldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985413",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1667-11-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Laçit Barphukan Guvahati'yi Bâbürlülerden aldı",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-985414",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1679-03-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Bar Phukan Guvahati'yi Bâbürlülere teslim etti",
+   "eski_t": null
+  },
+  {
+   "kimlik": "m-002274",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0665-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Kâbilşâhîler'in yerini Türkşâhîler aldı: Kâbil Türk Şâhî hanedanına geçti",
+   "eski_t": "0665-01-01"
+  },
+  {
+   "kimlik": "m-007832",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1299-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Gucerât'ın alınışıyla Wadhwan Vaghela'dan Delhi Sultanlığı'na geçti",
+   "eski_t": "1297-01-01"
+  },
+  {
+   "kimlik": "m-008391",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1347-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Banavasi, Vijayanagara İmparatorluğu'nun yönetimine girdi",
+   "eski_t": "1347-01-01"
+  },
+  {
+   "kimlik": "m-014361",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1799-05-04",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Tîpû Sultan'ın yenilgisiyle Banavasi İngiliz Hindistanı'na geçti",
+   "eski_t": "1799-01-01"
+  },
+  {
+   "kimlik": "m-008054",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1318-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kalyani ve Thane, Yadava Hanedanı'ndan Delhi Sultanlığı'na geçti",
+   "eski_t": "1318-01-01"
+  },
+  {
+   "kimlik": "m-008401",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1347-08-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kalyani, Delhi Sultanlığı'ndan Behmenî Sultanlığı'na geçti",
+   "eski_t": "1347-08-03"
+  },
+  {
+   "kimlik": "m-010183",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1490-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kalyani, Behmenî Sultanlığı'ndan Bîcâpur'un Âdilşâhî Sultanlığı'na geçti",
+   "eski_t": "1490-01-01"
+  },
+  {
+   "kimlik": "m-012881",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1686-09-22",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kalyani, Bîcâpur'un Âdilşâhî Sultanlığı'ndan Bâbürlü İmparatorluğu'na geçti",
+   "eski_t": "1686-09-22"
+  },
+  {
+   "kimlik": "m-013374",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1724-10-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kalyani, Bâbürlü İmparatorluğu'ndan Haydarâbâd Nizamlığı'na geçti",
+   "eski_t": "1724-10-11"
+  },
+  {
+   "kimlik": "m-018570",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1948-09-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kalyani, Haydarâbâd Nizamlığı'ndan Hindistan'a geçti",
+   "eski_t": "1948-09-17"
+  },
+  {
+   "kimlik": "m-010929",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1534-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Thane, Gucerât Sultanlığı'ndan Portekiz'e geçti",
+   "eski_t": "1534-01-01"
+  },
+  {
+   "kimlik": "m-013499",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1737-04-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Marathalar Thane'yi Portekiz'den aldı",
+   "eski_t": "1737-04-01"
+  },
+  {
+   "kimlik": "m-009194",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1407-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Wadhwan, Delhi Sultanlığı'ndan Gucerât Sultanlığı'na geçti",
+   "eski_t": "1407-01-01"
+  },
+  {
+   "kimlik": "m-011560",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1572-11-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Wadhwan, Gucerât Sultanlığı'ndan Bâbürlü İmparatorluğu'na geçti",
+   "eski_t": "1572-11-20"
+  },
+  {
+   "kimlik": "m-013129",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1707-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Wadhwan, Bâbürlü İmparatorluğu'ndan Marathalara geçti",
+   "eski_t": "1707-01-01"
+  },
+  {
+   "kimlik": "m-014539",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1807-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Wadhwan, Maratha üstünlüğünden İngiliz Hindistanı'nın denetimine geçti",
+   "eski_t": "1807-01-01"
+  },
+  {
+   "kimlik": "m-007854",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1299-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Gucerât'ın alınışıyla Dholka Vaghela'dan Delhi Sultanlığı'na geçti",
+   "eski_t": "1299-01-01"
+  },
+  {
+   "kimlik": "m-013479",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1736-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dholka, Bâbürlü İmparatorluğu'ndan Marathalara geçti",
+   "eski_t": "1736-01-01"
+  },
+  {
+   "kimlik": "m-013563",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1741-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dholka, Marathalardan Bâbürlü İmparatorluğu'na geri döndü",
+   "eski_t": "1741-01-01"
+  },
+  {
+   "kimlik": "m-013685",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1757-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dholka, Bâbürlü İmparatorluğu'ndan yeniden Marathalara geçti",
+   "eski_t": "1757-01-01"
+  },
+  {
+   "kimlik": "m-014443",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1803-02-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dholka, Marathalardan İngiliz Hindistanı'na geçti",
+   "eski_t": "1803-02-18"
+  },
+  {
+   "kimlik": "m-014978",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1826-02-24",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Sadiya, Ahom Krallığı'ndan İngiliz Hindistanı'na geçti",
+   "eski_t": "1826-02-24"
+  },
+  {
+   "kimlik": "m-010674",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1518-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Dambadeniya Kotte Krallığı'nın yönetiminde kaldı",
+   "eski_t": "1518-01-01"
+  },
+  {
+   "kimlik": "m-009686",
+   "dosya": "data/kronoloji_sinir_hint_1115b.js",
+   "t": "1451-04-19",
+   "alanlar": [
+    "t",
+    "b"
+   ],
+   "b": "Behlûl Lûdî Delhi'yi aldı; Seyyid hanedanı sona erdi, Lûdî hanedanı başladı",
+   "eski_t": "1451-01-01"
+  },
+  {
+   "kimlik": "m-010573",
+   "dosya": "data/kronoloji_sinir_hint_1115b.js",
+   "t": "1515-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Biswa Singha iktidara yükseldi: Koç Bihar (Cooch Behar) bölgesinde Koch krallığı kuruldu.",
+   "eski_t": "1515-01-01"
+  },
+  {
+   "kimlik": "m-015390",
+   "dosya": "data/kronoloji_sinir_hint_1115b.js",
+   "t": "1845-02-22",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Danimarka, Tranquebar ve Serampore'u Doğu Hindistan Şirketi'ne sattı (devir antlaşması).",
+   "eski_t": "1845-02-22"
+  },
+  {
+   "kimlik": "m-008274",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1338-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fahreddin Mübârek Şah Sonârgâon'da bağımsızlığını ilan etti; Doğu Bengal Delhi'den koptu",
+   "eski_t": "1338-01-01"
+  },
+  {
+   "kimlik": "m-011612",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1576-07-12",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Racmahal Savaşı: Bâbürlüler Bengal Sultanlığı'nın son hanedanı Karrânîleri yendi; Bengal Bâbürlü yönetimine geçti",
+   "eski_t": "1576-07-12"
+  },
+  {
+   "kimlik": "m-013263",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1717-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Bâbürlü hükümdarı Ferruhsiyer, Murşid Kulı Han'ı Bengal valisi (sûbedâr) yaptı; Bengal fiilen özerk bir nevablık oldu",
+   "eski_t": "1717-01-01"
+  },
+  {
+   "kimlik": "m-011843",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1593-03-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "I. Râcasinha'nın ölümüyle Sitavaka Krallığı çöktü; Sitavaka (Avissawella) Portekizlilere geçti",
+   "eski_t": "1593-03-17"
+  },
+  {
+   "kimlik": "m-011901",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1597-05-27",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Dharmapala'nın ölümüyle Kotte Krallığı, bağış belgesi uyarınca Portekiz tacına geçti",
+   "eski_t": "1597-05-27"
+  },
+  {
+   "kimlik": "m-012579",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1656-05-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Hollanda Doğu Hindistan Şirketi Kolombo'yu teslim aldı; Kotte ve çevresindeki Portekiz toprakları Hollanda'ya geçti",
+   "eski_t": "1656-05-12"
+  },
+  {
+   "kimlik": "m-014279",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1796-02-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kolombo'nun teslimiyle Kotte ve Hollanda Seylanı İngilizlere geçti",
+   "eski_t": "1796-02-15"
+  }
+ ]
+}

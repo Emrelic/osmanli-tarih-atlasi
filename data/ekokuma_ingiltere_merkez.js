@@ -91,7 +91,7 @@ window.EKOKUMA_INGILTERE_MERKEZ = [
 
 { id:"ingiltere-plassey-1757", tur:"sebep-sonuc",
   baslik:"Plassey (1757): Bir Ticaret Şirketi Nasıl Devlet Oldu",
-  olay:["1757-06-23|Plassey"],
+  olay:["1757-06-23|Plasi"],
   kisa:"Clive, Nevvabın komutanı Mir Cafer'i gizlice satın aldığı için küçük bir orduyla Bengal nevvabını yendi; savaşın asıl sonucu Şirketin 1765'te Bengal'in vergi toplama hakkını (diwani) almasıdır.",
   metin:"Savaş. 23 Haziran 1757'de Hugli kıyısında, Kalküta'nın yaklaşık 160 km kuzeyindeki Plassey (Palaşi) yakınlarında Robert Clive'ın yaklaşık 3.000 kişilik Doğu Hindistan Şirketi ordusu (2.100 Hintli sipahi, yaklaşık 800 Avrupalı), Bengal Nevvabı Siraç-üd-Devle'nin yaklaşık 50.000 kişilik ordusunu (16.000 süvari, 50 top; topçuyu Fransız subaylar yönetiyordu) yendi. İngiliz kaybı 22 ölü, 50 yaralı; nevvab tarafı 500'den fazla kayıp verdi.\n\nSatın alınan zafer. Şirket ve Jagat Seth bankacı ailesi, Siraç yenilirse nevvablığı kendisine vereceklerini vaat ederek komutanlardan Mir Cafer'i gizlice kazanmıştı. Mir Cafer süvariyi savaşa sokmadı; sonra Siraç öldürüldü ve Mir Cafer nevvab yapıldı, ama imzaladığı antlaşmalarla Bengal'in denetimini İngilizlere bırakan bir kukla oldu.\n\nSonuç. Clive Bengal valisi oldu; Fransızlar Bengal'de güç olmaktan çıktı. 1765'te Şirket, Büyük Moğol İmparatoru II. Şah Alem'den Bengal'in vergi ve gümrük gelirini toplama hakkını (diwani) aldı. Şirket yalnız bir ticaret kuruluşu olmaktan çıkıp büyük bir idarî ve askerî aygıt kuran siyasî-askerî güç oldu. Encyclopedia.com'a göre 1757'den sonra Şirket Bengal'in doğrudan yöneticisi oldu; 1773 Regulating Act ve 1784 India Act Londra'nın Şirket üzerindeki denetimini artırdı, 1818'e dek (Maratha savaşı) yarımadanın hemen tamamı doğrudan ya da dolaylı Şirket denetimine girdi.",
   kesinlik:"kismen",
@@ -100,7 +100,7 @@ window.EKOKUMA_INGILTERE_MERKEZ = [
 
 { id:"ingiltere-hindistan-yasasi-1858", tur:"sebep-sonuc",
   baslik:"1858: Doğu Hindistan Şirketi Gitti, Taç Geldi",
-  olay:["1858-08-02|Londra","1757-06-23|Plassey"],
+  olay:["1858-08-02|Londra","1757-06-23|Plasi"],
   kisa:"1857 isyanının bastırılmasının ardından 1858'de İngiliz Tacı Şirketin elindeki toprakları ve yönetimi doğrudan devraldı; Plassey'den beri süren 'ticaret şirketi devleti' devri kapandı.",
   metin:"Arka plan. Şirket 1757'den beri Bengal'i, 1799'da Mysore'u, 1818'de Marathaları, 1849'da Pencap'ı (Sihlerin yenilgisiyle) ele geçirmiş, 1824'te Burma'nın bir kısmını almıştı; 1773 Regulating Act ve 1784 India Act Londra denetimini artırmıştı. 1857'de çıkan 'Hint İsyanı' (Indian Mutiny) 1858'de bastırıldı.\n\nDevir. Encyclopedia.com'a göre 1858'de İngiliz Tacı Şirketin mülklerini devralıp Hindistan'ı doğrudan yönetmeye başladı. Bu devri hukuken yapan metin 21 & 22 Vict c 106 numaralı 'Government of India Act 1858'dir (legislation.gov.uk sayfası başlığı ve künyeyi veriyor).\n\nSonrası. 1876'da Kraliçe Victoria Hindistan İmparatoriçesi ilan edildi; imparatorluk 1918'de dünya karasının yaklaşık dörtte birine ulaştı.",
   kesinlik:"kismen",

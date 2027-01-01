@@ -3355,3 +3355,30 @@ Silinen mükerrerler: 1350 ve dolayı 1342 · m-008572 kaynağı: yaklaşık 136
 
 ## Ç-AMERIKA-0101-4 — Şili'nin el değiştirmesi: 12 Şubat 1817 / 12 Şubat 1818 (1 Ocak 2027, DUZELT-AMERIKA-0101)
 LoC Chile: A Country Study 8 (okundu): Chacabuco, 12 Şubat 1817, Santiago geri alındı · atlas künyesi: cumhuriyet bağımsızlık ilanıyla 1818. KARAR: harita değişmedi. AÇIK (B-AMERIKA-0101-21).
+
+## Ç-GASYA-0101-1 — Fârûkîler'in bağımsızlığı: 1370 / 1382 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+TDV: 772 H. / 1370 · W. Haig, Cambridge History of India III (1928) s. 294 (okundu): 1382. KARAR: TDV günü kaldı (TDV'ye karşı tek kaynak); m-008664, m-008792 metni iki aşamayı ayrı anlatır. Üçüncü kaynak DENENMEDİ. AÇIK.
+
+## Ç-GASYA-0101-2 — Deogaon Antlaşması: 15 / 17 Aralık 1803 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+H. H. Dodwell (ed.), Cambridge History of India V (1929) s. 374 (okundu): 15 Aralık · C. U. Aitchison, A Collection of Treaties, Engagements and Sunnuds III (Kalküta 1863) s. 97 (okundu), antlaşma metninin imza satırı: «Done in Camp at Deogaum, this 17th December 1803». KARAR: 17 Aralık; antlaşma metni ikincil anlatıya üstündür. KAPANDI.
+
+## Ç-GASYA-0101-3 — Cavnpur'un Lûdîlere geçişi: 1479 / 1481-82 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+W. Haig, Cambridge History of India III s. 234, 257-258, 677 (okundu): 1479 · TDV «Şarkî Sultanlığı»: 886/1481 Sirsa yenilgisi, ertesi yıl başkent. KARAR: veride zaten yazılı olan 1479 kaldı, madde yıl düzeyinde ona uyduruldu; ikinci bağımsız kaynak DENENMEDİ. AÇIK.
+
+## Ç-GASYA-0101-4 — Şîr Şah'ın ölümü: 22 / 23 Mayıs 1545 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+W. Haig – R. Burn (eds.), Cambridge History of India IV s. 55 (okundu): 22 Mayıs · TDV: 11 Rebîülevvel 952 / 23 Mayıs. KARAR: TDV günü kaldı. AÇIK.
+
+## Ç-GASYA-0101-5 — Ma'ber (Madurai) Sultanlığı'nın başlangıcı: 734/1334 / 735 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+P. Jackson 2010 s. 117: 734/1334 (m-008225'in önceki okuması) · Cambridge History of India III s. 148-149 (okundu): 735 H. (1 Eylül 1334 - 20 Ağustos 1335), sultan isyan üzerine 5 Ocak 1335'te yola çıktı. KARAR: 1334, yıl düzeyi; iki kaynak 1334 sonbaharında kesişir. KAPANDI.
+
+## Ç-GASYA-0101-6 — Çitor'un Bahadır Şah'a düşüşü: 1534 / 1535 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+W. Haig (ed.), Cambridge History of India III (okundu): s. 330-331 kuşatmayı gün vermeden anlatır, s. 531 «Chitor fell in 1534» · atlas maddesi m-010956: 1535 (8 Mart 1535 gününün okunan kaynağı yok). KARAR: 1535 yıl düzeyinde kaldı, dilim ve madde 1535-01-01; üçüncü kaynak DENENMEDİ. AÇIK.
+
+## Ç-GASYA-0101-7 — Berâr'ın ilhakı: 1572 / 1574 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+TDV «İmâdşâhîler» (önceki okuma; bu turda açılmadı): Murtazâ Nizamşah 1572'de girdi · W. Haig (ed.), Cambridge History of India III s. 430 (okundu): «absorbed by Ahmadnagar in 1574». KARAR: m-011546 iki aşamayı ayrı anlatır (sefer 1572, ilhak 1574); gün yıl düzeyi. AÇIK.
+
+## Ç-GASYA-0101-8 — Celâleddin Fîrûz'un öldürülmesi ve Alâeddin'in hükümdarlığı: 19 / 29 Temmuz 1296 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+TDV «Fîrûz Şah Halacî»: 17 Ramazan 695 / 19 Temmuz · TDV «Alâeddin Halacî»: 29 Temmuz (ikisi de önceki okuma) · W. Haig (ed.), Cambridge History of India III s. 98 (okundu): «proclaimed king in his camp on July 19, 1296». KARAR: 19 Temmuz (hicrî gün ve CHI aynı); m-007821 metnine yazıldı. KAPANDI.
+
+## Ç-GASYA-0101-9 — Mültan'ın Pîr Muhammed'e teslimi: 1397 / Mayıs 1398 (1 Ocak 2027, DUZELT-GUNEY-ASYA-0101)
+TDV «Tuğluklular»: 1397 (önceki okuma) · W. Haig (ed.), Cambridge History of India III s. 194 (okundu): «In May, 1398, he was compelled to surrender». Aynı yerde Pîr Muhammed'in İndus'u 1397 sonunda geçtiği yazılır. KARAR: sefer 1397 sonu, teslim Mayıs 1398; dilim ay düzeyinde 1398-05-01. Üçüncü kaynak DENENMEDİ. AÇIK.

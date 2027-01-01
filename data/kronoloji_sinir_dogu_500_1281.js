@@ -5081,10 +5081,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
  { "kimlik":"m-011334","toprak":true, 
   "t": "1558-01-01",
   "devlet": "portekiz",
-  "taraflar": [
-   "portekiz",
-   "maldivler-sultanligi"
-  ],
+  "taraflar": ["portekiz","maldivler-sultanligi"],
   "b": "Portekiz Maldivleri (Malé) işgal etti",
   "tur": "toprak-kazanc",
   "onem": 2,
@@ -5098,19 +5095,16 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "d": "Sultan Ali b. Abdurrahman 965/1558'de Portekizlilerle çarpışmada öldürüldü ve 'eş-Şehîd' diye anıldı; adalar Portekiz kumandanı Adiri Adiri'nin yönetimine verildi. Müslüman halk Muhammed Takurufânu ve kardeşlerinin önderliğinde direndi.",
-  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"Maldivler 965-981 (1558-1573) yılları arasında Portekiz işgali altında kaldı\"",
+  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"Maldivler 965-981 (1558-1573) yılları arasında Portekiz işgali altında kaldı\" · Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr/maldivler): 965-981 (1558-1573) Portekiz işgali. [gün teyitsiz]",
   "kesinlik": "yil",
   "sinir_id": [],
   "gun": "965/1558",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Hicrî 965 (1557-10-24 … 1558-10-13 Jülyen, ±2 gün) ile 1558'in kesişiminin ilk günü 1558-01-01."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Hicrî 965 (1557-10-24 … 1558-10-13 Jülyen, ±2 gün) ile 1558'in kesişiminin ilk günü 1558-01-01.","ic_not_gasya0101":"GASYA-0101: ikizleri m-025265 bu maddeye birleştirildi. Silinen metinler: m-025265 (1558-01-01): «Portekizliler Maldivler'i işgal etti; adalar Portekiz kumandanının yönetimine verildi.»"
  },
  { "kimlik":"m-011571","toprak":true, 
   "t": "1573-05-03",
   "devlet": "maldivler-sultanligi",
-  "taraflar": [
-   "maldivler-sultanligi",
-   "portekiz"
-  ],
+  "taraflar": ["maldivler-sultanligi","portekiz"],
   "b": "Portekizliler Maldivlerden çıkarıldı (Malé)",
   "tur": "toprak-kazanc",
   "onem": 2,
@@ -5124,11 +5118,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281"
   ],
   "d": "981/1573'te Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu 'el-Kebîr' unvanıyla sultan ilân edildi. Saltanatı (1573-1585) Maldivlerin en huzurlu dönemlerinden biri sayılır.",
-  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"981’de (1573) Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu sultan ilân edildi\"",
+  "kaynak": "Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/maldivler (22.10.2026'da okundu), «Maldivler»: \"981’de (1573) Portekizliler adalardan çıkarıldı ve Muhammed Takurufânu sultan ilân edildi\" · Casim Avcı, «Maldivler», TDV İslâm Ansiklopedisi (islamansiklopedisi.org.tr/maldivler). [yıl TDV; gün teyitsiz]",
   "kesinlik": "yil",
   "sinir_id": [],
   "gun": "981/1573",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Gün: hicrî 981'in ilk günü (1573-05-03 … 1574-04-22 Jülyen, aritmetik takvim, ±2 gün)."
+  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV adalardan genel olarak söz eder, Malé'ye özgü tanık yok. Gün: hicrî 981'in ilk günü (1573-05-03 … 1574-04-22 Jülyen, aritmetik takvim, ±2 gün).","ic_not_gasya0101":"GASYA-0101: ikizleri m-025350 bu maddeye birleştirildi. Silinen metinler: m-025350 (1573-05-03): «Portekizliler adalardan çıkarıldı; Muhammed Takurufânu sultan ilân edildi.»"
  },
  { "kimlik":"m-001741","toprak":true, 
   "t": "0552-02-10",
@@ -9142,13 +9136,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Kaynak: Upper Burma state 1297–1555; atlas künyesi ava f=1313 → künye düzeltme önerisi 1297 (Pinya’nın kuruluşu Harvey’de 1312)."
  },
  { "kimlik":"m-007832","toprak":true, 
-  "t": "1297-01-01",
+  "t": "1299-01-01",
   "devlet": "delhi-sultanligi",
   "taraflar": [
    "delhi-sultanligi",
    "caulukya"
   ],
-  "b": "Delhi Sultanlığı Wadhwan'yi Çaulukya'dan devraldı — Wadhwan",
+  "b": "Gucerât'ın alınışıyla Wadhwan Vaghela'dan Delhi Sultanlığı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9161,11 +9155,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Wadhwan yerleşiminin sahibi Çaulukya iken Delhi Sultanlığı oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Delhi Sultanlığı'nın Gucerât seferiyle Vaghela hâkimiyeti sona erdi; Wadhwan, bölgenin merkezi Patan'la birlikte Delhi yönetimine girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. VIII: Kathiawar, Bombay 1884 (archive.org in.ernet.dli.2015.281422): “in a.d. 1297-98 he conquered Somnd^th-Patan ... and subdued at all events the Nd;gher portion of Sorath” [OCR] ; W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols): “In 1297 ‘Ala-ud-din resolved to undertake the conquest of the Hindu kingdom of Gujarat ... Ulugh Khan and Nusrat Khan were selected for the task and invested and took its ancient capital, Anhilvara” ; The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “For nearly a century (1298-1392) governors were sent to Gujarat by the Sultans of Delhi” | BEYANLI YAKLAŞIKLIK: Wadhwan'ın adıyla Delhi'ye bağlanışı açılan kaynaklarda yok; IG8 Delhi eyaletinin 'yalnız Patan, Cambay, Baroda, Broach çevresini' kapsadığını, Kathiawar Hindu beylerinin ancak Muhammed b. Tuğluk (1347-50) ile geçici itaat ettiğini yazar. Çelişki: Gazetteer/CHI 1297-98, IG8 1298; atlas vaghela t=1299",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Yıl çelişkisi 1297/1298/1299 ic_not'ta."
+  "ic_not": "Yıl çelişkisi 1297/1298/1299 ic_not'ta. · GASYA-0101: t 1297 → 1299 (Lal s. 83-86; merkez Patan'dan devralma)."
  },
  { "kimlik":"m-011274","toprak":true, 
   "t": "1555-01-01",
@@ -9395,7 +9389,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "taraflar": [
    "vijayanagara"
   ],
-  "b": "Vijayanagara İmparatorluğu egemenliğine geçti — Banavasi",
+  "b": "Banavasi, Vijayanagara İmparatorluğu'nun yönetimine girdi",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9407,11 +9401,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi boşluk (sahipsiz) iken Vijayanagara İmparatorluğu oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Banavasi, yeni kurulan Vijayanagara İmparatorluğu'nun topraklarına katıldı.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, VI: The Delhi Sultanate (Bhavan, Bombay; archive.org hcip-6-delhi-sultanate-ed.-r.-c.-majumdar_202512; açıldı, okundu): «Marapa, who conquered in A.D. 1347 Male-nadu and Banavasi, became its first governor»; «Madhava mantrin, who was in charge of the Banavasi country, defeated the Turushkas, captured the port of Goa and reduced the seven Konkanas to subjection (A.D. 1380)»; The Imperial Gazetteer of India, XIV, «North Kanara» md. (Oxford 1908; archive.org imperialgazette03offigoog; açıldı, okundu): «In the sixteenth century … Kanara was subject to the Vijayanagar kings … after the crushing defeat at Talikota (1565) … the local chiefs of Kanara assumed independence.»",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Vijayanagara’nın Banavasi’yi alışı 1347 (Marapa, HCIP VI); Talikota 1565 (yıl)."
+  "ic_not": "Vijayanagara’nın Banavasi’yi alışı 1347 (Marapa, HCIP VI); Talikota 1565 (yıl). · GASYA-0101: önceki dilim atlasta __BOSLUK__ idi; d'deki «boşluk (sahipsiz)» ifadesi buraya taşındı."
  },
  { "kimlik":"m-011428","toprak":true, 
   "t": "1565-01-01",
@@ -9463,13 +9457,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Gün yok (yıl); künye meysur f=1761."
  },
  { "kimlik":"m-014361","toprak":true, 
-  "t": "1799-01-01",
+  "t": "1799-05-04",
   "devlet": "ingiliz-hindistani",
   "taraflar": [
    "ingiliz-hindistani",
    "meysur"
   ],
-  "b": "İngiliz Hindistanı (Şirket ve Taç Dönemi) egemenliğine geçti — Banavasi",
+  "b": "Tîpû Sultan'ın yenilgisiyle Banavasi İngiliz Hindistanı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9481,7 +9475,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi Meysûr Sultanlığı (Haydar Ali / Tipu Sultan) iken İngiliz Hindistanı (Şirket ve Taç Dönemi) oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Seringapatam'ın düşüşü ve Tîpû Sultan'ın ölümünden sonra İngilizler Sonda ile Kanara'nın ghat üstündeki kesimini ilhak etti; Banavasi bu topraklardaydı.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "The Imperial Gazetteer of India, XIV, «North Kanara» md. (Oxford 1908; archive.org imperialgazette03offigoog; açıldı, okundu): «After the defeat and death of Tipu at Seringapatam, Sonda was annexed by the British in 1799. It included the Kanara country above the ghats … This, with the coast tract taken from Haidar, was attached to the Madras Presidency in 1799»; «In that year [1861] … North Kanara was transferred to the Presidency of Bombay.» | BEYANLI YAKLAŞIKLIK: kaynak yalnız 1799 yılını verir (Seringapatam’ın düşüşü 4 Mayıs 1799 — gün kaynağı açılmadı)", "ic_not_kaynak":"künye meysur t=1799-05-04.",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9544,7 +9538,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "delhi-sultanligi",
    "yadava"
   ],
-  "b": "Delhi Sultanlığı Kalyani'yi Yadava Hanedanı'dan devraldı — Kalyani",
+  "b": "Kalyani ve Thane, Yadava Hanedanı'ndan Delhi Sultanlığı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9557,7 +9551,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Kalyani yerleşiminin sahibi Yadava Hanedanı iken Delhi Sultanlığı oldu. Thane yerleşiminin sahibi Yadava Hanedanı iken Delhi Sultanlığı oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir. ‖ … Tarih yıl hassasiyetindedir.",
+  "d": "Delhi Sultanlığı Devâgirî'deki Yadava Hanedanı'na son verince ona bağlı Kalyani ve Thane de sultanlığın yönetimine girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir. ‖ … Tarih yıl hassasiyetindedir.",
   "kaynak": "The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “After several revolts the last of the Yadavas was put to death in 1318, and the Deccan became a Muhammadan province.” ; W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols), Mubarak Khalji bölümü: Mubarak 1317'de Deogir'e yürüdü, Harpal yakalanıp öldürüldü, “Mubarak spent the rainy season of 1318 at Deogir, once more parcelled out Maharashtra among Muslim officers” | BEYANLI YAKLAŞIKLIK: Kalyani'nin adıyla Delhi'ye geçişini veren doğrudan tanık bulunamadı; IG8'e göre Muhammed b. Tuğluk'un Dekken eyaleti Bîdar ve Gulbarga'yı içeriyordu (Kalyani Bîdar bölgesinde) ‖ Gazetteer of the Bombay Presidency, vol. XIII part II: Thana, Bombay 1882, ch. VII «History» (archive.org in.ernet.dli.2015.531207), Musalmans 1300-1500: “After the fall of Devgiri (1318) the Emperor Mubarik I. ... ordered his outposts to be extended to the sea” ; “Under the Emperor of Delhi, Thana was governed by a military officer or malik” (Jordanus-Oderic 1321-24) ; “Under the strong rule of Muhammad Tughlik (1325-1350) the Musalmans probably maintained their supremacy in the north Konkan” | BEYANLI YAKLAŞIKLIK: bitiş yılı 1350, Gazetteer'ın Muhammed Tuğluk dönemi sınırıdır; 1347'de Bahmanîlerin ayrılmasından sonra Thana ile bağ 'çok zayıf' (aynı bölüm)",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9570,7 +9564,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "behmeni",
    "delhi-sultanligi"
   ],
-  "b": "Behmenî Sultanlığı Kalyani'yi Delhi Sultanlığı'dan devraldı — Kalyani",
+  "b": "Kalyani, Delhi Sultanlığı'ndan Behmenî Sultanlığı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9583,7 +9577,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Kalyani yerleşiminin sahibi Delhi Sultanlığı iken Behmenî Sultanlığı oldu.",
+  "d": "Dekken'de Behmenî Sultanlığı kurulunca Kalyani, Delhi Sultanlığı'ndan kopup yeni sultanlığın toprağı oldu.",
   "kaynak": "W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols), Bahmanî bölümü: “On August 3, 1347, he was acclaimed by the assembled nobles of the Deccan under the title of Abu‘l-Muzaffar ‘Ala-ud-din Bahman Shah” ; TDV İslâm Ansiklopedisi, «Behmenîler» (Enver Konukçu), https://islamansiklopedisi.org.tr/behmeniler: “Behmenîler 1347-1527 yılları arasında Hindistan’ın Dekken bölgesinde hüküm süren bir hânedan” | BEYANLI YAKLAŞIKLIK: Kalyani'nin adıyla Bahmanî'ye geçişini veren doğrudan tanık bulunamadı; Bahmanî çekirdek toprağı Gulbarga-Bîdar'dı ve IG8 Tuğluk Dekken eyaletine Bîdar'ı sayar",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -9596,7 +9590,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "bicapur",
    "behmeni"
   ],
-  "b": "Âdilşâhî (Bîcâpûr) Kalyani'yi Behmenî Sultanlığı'dan devraldı — Kalyani",
+  "b": "Kalyani, Behmenî Sultanlığı'ndan Bîcâpur'un Âdilşâhî Sultanlığı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9609,7 +9603,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Kalyani yerleşiminin sahibi Behmenî Sultanlığı iken Âdilşâhî (Bîcâpûr) oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Behmenî Sultanlığı parçalanırken Kalyani, Bîcâpur'daki Âdilşâhî Sultanlığı'nın payına düştü.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “together with Naldrug and Kalyani, was usually held by Bijapur, though the Ahmadnagar kings claimed it” ; TDV İslâm Ansiklopedisi, «Behmenîler» (Enver Konukçu), https://islamansiklopedisi.org.tr/behmeniler: “Bîcâpûr’da Âdilşâhîler (1489-1686), Ahmednagar’da Nizamşâhîler (1490-1633) ... ve Bîder’de de Berîdşâhîler (1487-1619) Behmenîler’in halefleri olarak ortaya çıktılar” ; W. Haig & R. Burn (eds.), The Cambridge History of India, vol. IV: The Mughul Period, Cambridge 1937 (archive.org cambridgehistory04raps): 1636 barışında Bîcâpûr “was allowed to retain possession of Naldrug and eastern Kalyani” | BEYANLI YAKLAŞIKLIK: IG8 'usually' (çoğunlukla) der; Ahmednagar ve Bîdar (Berîdşâhî) arasında el değişimi gün/yıl olarak sayılamadı",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9622,7 +9616,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "babur-imparatorlugu",
    "bicapur"
   ],
-  "b": "Bâbürlü İmparatorluğu Kalyani'yi Âdilşâhî (Bîcâpûr)'dan devraldı — Kalyani",
+  "b": "Kalyani, Bîcâpur'un Âdilşâhî Sultanlığı'ndan Bâbürlü İmparatorluğu'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9635,7 +9629,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Kalyani yerleşiminin sahibi Âdilşâhî (Bîcâpûr) iken Bâbürlü İmparatorluğu oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Evrengzîb'in Bîcâpur'u almasıyla Kalyani de Bâbürlü yönetimine girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "W. Haig & R. Burn (eds.), The Cambridge History of India, vol. IV: The Mughul Period, Cambridge 1937 (archive.org cambridgehistory04raps), Bîcâpûr bölümü: “when Aurangzib captured Bijapur in 1686” ; The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bidar District» maddesi (archive.org dli.ernet.11615): Kalyani Bîdar bölgesi sınırında bir jâgîr (Haydarabad Devleti) | BEYANLI YAKLAŞIKLIK: CHI IV yalnız yıl (1686) verir; gün 22 Eylül, bicapur künyesinden alındı (gün komşudan: bicapur künyesi t=1686-09-22; zincirleme devralma değildir, künye kendi kaynağına dayanır); Kalyani'nin adıyla Bâbürlü'ye geçişini veren doğrudan tanık yok",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9648,7 +9642,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "haydarabad-nizam",
    "babur-imparatorlugu"
   ],
-  "b": "Haydarabad Nizamlığı Kalyani'yi Bâbürlü İmparatorluğu'dan devraldı — Kalyani",
+  "b": "Kalyani, Bâbürlü İmparatorluğu'ndan Haydarâbâd Nizamlığı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9661,7 +9655,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Kalyani yerleşiminin sahibi Bâbürlü İmparatorluğu iken Haydarabad Nizamlığı oldu.",
+  "d": "Nizâmülmülk'ün Dekken'de kurduğu Haydarâbâd Nizamlığı, Kalyani'yi de Bâbürlü İmparatorluğu'ndan devraldı.",
   "kaynak": "W. Haig & R. Burn (eds.), The Cambridge History of India, vol. IV: The Mughul Period, Cambridge 1937 (archive.org cambridgehistory04raps), ch. XII-XIII «Muhammad Shah» ve «The Hyderabad State (1724-1762)»: “The two armies met at Shakarkhelda in Berar on 11 October.” ; “The battle of Fathkhelda marks the establishment in the Deccan of Nizam-ul-Mulk’s hereditary rule” ; The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bidar District» maddesi (archive.org dli.ernet.11615): “the jdgir of Kalyani (population, 36,205 ; villages, 72)” Bidar District, Hyderabad State sınırında | BEYANLI YAKLAŞIKLIK: Kalyani'yi adıyla Nizam'a bağlayan 1724 tanığı yok; 1908 IG Haydarabad Devleti içinde Kalyani jâgîri der",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -9674,12 +9668,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "hindistan-cumhuriyeti",
    "haydarabad-nizam"
   ],
-  "b": "Hindistan Kalyani'yi Haydarabad Nizamlığı'dan devraldı — Kalyani",
+  "b": "Kalyani, Haydarâbâd Nizamlığı'ndan Hindistan'a geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Kalyani",
+  "yer": "Kalyani · Devagiri (Devletâbâd) · Varangal (Warangal) · Raycur (Raichur)",
   "yer_id": "Kalyani (Basavakalyan)",
   "etiket": [
    "toprak-degisimi",
@@ -9687,7 +9681,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Kalyani yerleşiminin sahibi Haydarabad Nizamlığı iken Hindistan oldu. Bu olayla Devagiri (Devletâbâd), Varangal ve Raycur (Haydarabad Devleti) Hindistan'a geçti.",
+  "d": "Haydarâbâd Nizamlığı Hindistan'a katılınca Kalyani de Hindistan toprağı oldu.",
   "kaynak": "V. P. Menon, The Story of the Integration of the Indian States, 1956 (archive.org dli.ernet.527198): “On the evening of 17 September, the Hyderabad army surrendered. On the 18 th the Indian troops, under Major-General Chaudhuri, entered Hyderabad City.” ; “On 17 September Laik Ali and his cabinet tendered their resignations.” | t=2000-12-31 yalnız ufuk işareti · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): V. P. Menon, The Story of the Integration of the Indian States (1956), archive.org dli.ernet.527198 tam metin — açıldı, okundu (Haydarabad bölümü)",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -9725,7 +9719,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "portekiz",
    "gucerat-sultanligi"
   ],
-  "b": "Portekiz Thane'yi Gucerat Sultanlığı'dan devraldı — Thane",
+  "b": "Thane, Gucerât Sultanlığı'ndan Portekiz'e geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9738,7 +9732,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Thane, Gucerat Sultanlığı'ndan Portekiz'e geçti.",
+  "d": "Thane, Gucerât Sultanlığı'nın Portekiz'e bıraktığı yerlerle birlikte Portekiz yönetimine girdi.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. XIII part II: Thana, Bombay 1882, ch. VII «History» (archive.org in.ernet.dli.2015.531207): “In 1534, when Bassein and Salsette were ceded to the Portuguese” ; “On their transfer to the Portuguese in 1534, the Thana coast was made a separate charge” ; H. H. Dodwell (ed.), The Cambridge History of India, vol. V: British India 1497-1858, Cambridge 1929 (archive.org cambridgehistory035098mbp), Portekiz bölümü: “He had already, in 1534, made considerable concessions, ceding the island of Bassein with all its dependencies and revenues to the Portuguese.” | BEYANLI YAKLAŞIKLIK: Gazetteer aynı bölümde antlaşmayı '(1533)' diye de yazar, dipnotta 'Faria gives 1534'; gün (23 Aralık) açılan akademik kaynakta okunmadı",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9751,7 +9745,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "maratha",
    "portekiz"
   ],
-  "b": "Maratha Thane'yi Portekiz'dan devraldı — Thane",
+  "b": "Marathalar Thane'yi Portekiz'den aldı",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9764,7 +9758,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Thane yerleşiminin sahibi Portekiz iken Maratha oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Gün/yıl hassasiyeti: ay.",
+  "d": "Thane, Portekiz'in Bassein çevresindeki topraklarıyla birlikte Maratha hâkimiyetine girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Gün/yıl hassasiyeti: ay.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. XIII part II: Thana, Bombay 1882, ch. VII «History» (archive.org in.ernet.dli.2015.531207): “The Marathas next (April 1737) attacked Salsette ... At Thana, though the fort was well advanced, the defences were unfinished. The captain fled to Karanja, and though the garrison made a gallant defence, successfully driving back two assaults, in the end they were forced to capitulate.” | BEYANLI YAKLAŞIKLIK: kaynak yalnız ay verir (Nisan 1737); gün yok, ayın ilk günü seçildi",
   "kesinlik": "ay",
   "sinir_id": [],
@@ -9803,7 +9797,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "gucerat-sultanligi",
    "delhi-sultanligi"
   ],
-  "b": "Gucerat Sultanlığı Wadhwan'yi Delhi Sultanlığı'dan devraldı — Wadhwan",
+  "b": "Wadhwan, Delhi Sultanlığı'ndan Gucerât Sultanlığı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9816,7 +9810,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Wadhwan yerleşiminin sahibi Delhi Sultanlığı iken Gucerat Sultanlığı oldu. Dholka yerleşiminin sahibi Delhi Sultanlığı iken Gucerat Sultanlığı oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir. ‖ … Tarih yıl hassasiyetindedir.",
+  "d": "Gucerât Delhi'den kopup bağımsız sultanlık olunca Wadhwan da yeni sultanlığın toprağı oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir. ‖ … Tarih yıl hassasiyetindedir.",
   "kaynak": "The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “Zafar Khan ... was left more and more to himself ... and finally assumed the title of king in 1407” ; Gazetteer of the Bombay Presidency, vol. VIII: Kathiawar, Bombay 1884 (archive.org in.ernet.dli.2015.281422), Wadhwan maddesi: Wadhwan parganası Gucerat padişahı Ahmed adına yazılmış bir Vikram 1613 (A.D. 1556-57) kitâbesinde zikredilir (Sultan Ahmed II dönemi) | BEYANLI YAKLAŞIKLIK: kitâbe Wadhwan'ın Gucerat sultanlığına bağlı bir pargana olduğunu 16. yy ortası için gösterir ‖ The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “The last governor, Zafar Khan ... finally assumed the title of king in 1407.” ; Gazetteer of the Bombay Presidency, vol. IV: Ahmedabad, Bombay 1879 (archive.org dli.ministry.08145): Dholka Gucerat padişahları ve valileri dönemi 'town and fort, the quarters of a Local governor' | BEYANLI YAKLAŞIKLIK: Dholka'nın adıyla 1407 tanığı yok; Ahmedâbâd ülkesine bağlı kasaba", "ic_not_kaynak":"1407 başlangıcı IG8 künye tarihidir",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9829,7 +9823,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "babur-imparatorlugu",
    "gucerat-sultanligi"
   ],
-  "b": "Bâbürlü İmparatorluğu Wadhwan'yi Gucerat Sultanlığı'dan devraldı — Wadhwan",
+  "b": "Wadhwan, Gucerât Sultanlığı'ndan Bâbürlü İmparatorluğu'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9842,7 +9836,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Wadhwan yerleşiminin sahibi Gucerat Sultanlığı iken Bâbürlü İmparatorluğu oldu. ‖ Dholka yerleşiminin sahibi Gucerat Sultanlığı iken Bâbürlü İmparatorluğu oldu.",
+  "d": "Ekber'in Gucerât'ı almasıyla Wadhwan Bâbürlü İmparatorluğu'na katıldı.",
   "kaynak": "W. Haig & R. Burn (eds.), The Cambridge History of India, vol. IV: The Mughul Period, Cambridge 1937 (archive.org cambridgehistory04raps), Akbar bölümü: “He arrived at Ahmadabad on 20 November, and the khutba was recited in his name.” ; Gazetteer of the Bombay Presidency, vol. VIII: Kathiawar, Bombay 1884 (archive.org in.ernet.dli.2015.281422), Wadhwan maddesi: 17. yy başında Wadhwan 'thânahdâr' (imparatorluk memuru) idaresindedir, c.1630'da Rajoji bu thânahdâr'ın hizmet kiracısı olarak yerleşir | BEYANLI YAKLAŞIKLIK: Akbar'ın Ahmedâbâd'a girişi Gucerat'ın fethinin günüdür; Wadhwan'ın o günkü teslimi ayrı tarihli değil ‖ W. Haig & R. Burn (eds.), The Cambridge History of India, vol. IV: The Mughul Period, Cambridge 1937 (archive.org cambridgehistory04raps): “He arrived at Ahmadabad on 20 November, and the khutba was recited in his name.” ; The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “until the province was conquered by Akbar in 1572” | BEYANLI YAKLAŞIKLIK: Dholka'nın adıyla teslim günü yok, Ahmedâbâd'ın Akbar'a girişi günü alındı",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -9855,7 +9849,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "maratha",
    "babur-imparatorlugu"
   ],
-  "b": "Maratha Wadhwan'yi Bâbürlü İmparatorluğu'dan devraldı — Wadhwan",
+  "b": "Wadhwan, Bâbürlü İmparatorluğu'ndan Marathalara geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9868,7 +9862,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Wadhwan yerleşiminin sahibi Bâbürlü İmparatorluğu iken Maratha oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Gucerât'ta Bâbürlü gücü zayıflarken Wadhwan Maratha hâkimiyetine girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. VIII: Kathiawar, Bombay 1884 (archive.org in.ernet.dli.2015.281422), Wadhwan maddesi: Arjansing ve Abhesing 'Kota'dan ordu getirip Bhagatsing'i Wadhwan darbarında öldürdü ve ülkeyi 1707'de paylaştı; Arjansing Wadhwan'ın tek hâkimi olup thânahdâr'ı kovdu' [OCR: thdnahddr] ; ch. VII içeriği: “Mai’athas (a.d. 1704-1807) ; Colonel Walker s Settlement (a.d. 1807-8)” ; “Peshwa’s lieutenant, entered Jhalavdd to collect tribute” | BEYANLI YAKLAŞIKLIK: Wadhwan'da yerel Jhala hanedanı iç egemenliği sürdürdü; Maratha Kathiawar haracı üst-hükümdarlığı yazıldı; Wadhwan'ın Maratha'ya adıyla bağlandığı gün yok", "ic_not_kaynak":"(ardıl kimliği atlasta yok)",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9881,7 +9875,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "ingiliz-hindistani",
    "maratha"
   ],
-  "b": "İngiliz Hindistanı Wadhwan'yi Maratha'dan devraldı — Wadhwan",
+  "b": "Wadhwan, Maratha üstünlüğünden İngiliz Hindistanı'nın denetimine geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9894,7 +9888,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Wadhwan yerleşiminin sahibi Maratha iken İngiliz Hindistanı oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Albay Walker'ın Kathiawar düzenlemesiyle bölgenin beyleri Gaikvad'a verecekleri yıllık haracı İngiliz yönetimi aracılığıyla ödemeyi kabul etti; Wadhwan da bu düzene girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. VIII: Kathiawar, Bombay 1884 (archive.org in.ernet.dli.2015.281422), Walker Düzenlemesi: “No chief can claim land held by another, on the score that it was in his possession before the date of Walker’s settlement in 1807” ; “The chiefs agreed to pay the Gaikwar a fixed yearly tribute through the British Government” ; “In 1820 an officer of Government styled a Political Agent was placed in Kathiawar.” | BEYANLI YAKLAŞIKLIK: 1807-08 fiilen İngiliz paramountcy başlangıcı; Gazetteer 'British Paramount (1820)' başlığı kullanır; Wadhwan prenslik olarak iç özerk",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9907,7 +9901,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "delhi-sultanligi",
    "vaghela"
   ],
-  "b": "Delhi Sultanlığı Dholka'yi Vaghela'dan devraldı — Dholka",
+  "b": "Gucerât'ın alınışıyla Dholka Vaghela'dan Delhi Sultanlığı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9920,7 +9914,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Dholka yerleşiminin sahibi Vaghela iken Delhi Sultanlığı oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Delhi Sultanlığı'nın Gucerât seferiyle Vaghela hâkimiyeti sona erdi; Dholka, bölgenin merkezi Patan'la birlikte Delhi yönetimine girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “Their kingdom shrank to a jiart of northern Gujarat ... subdued it in a single campaign (1298)” [OCR: Dholka/Vâghela devleti Alaf Han'ın tek seferiyle (1298) boyun eğdirildi] ; W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols): “In 1297 ‘Ala-ud-din resolved to undertake the conquest of the Hindu kingdom of Gujarat” ; Gazetteer of the Bombay Presidency, vol. IV: Ahmedabad, Bombay 1879 (archive.org dli.ministry.08145), Dholka maddesi: “Under the Musalmén kings and viceroys, though never a place of great consequence, Dholka is often mentioned as a town and fort, the quarters of a Local governor” [OCR] | BEYANLI YAKLAŞIKLIK: fetih yılı kaynaklarda 1297/1298; atlas vaghela dilimi t=1299'da bittiği için dilim 1299'dan başlatıldı",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9933,7 +9927,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "maratha",
    "babur-imparatorlugu"
   ],
-  "b": "Maratha Dholka'yi Bâbürlü İmparatorluğu'dan devraldı — Dholka",
+  "b": "Dholka, Bâbürlü İmparatorluğu'ndan Marathalara geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9946,7 +9940,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Dholka yerleşiminin sahibi Bâbürlü İmparatorluğu iken Maratha oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Gucerât'ta Bâbürlü gücü zayıflarken Dholka Maratha hâkimiyetine girdi.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. IV: Ahmedabad, Bombay 1879 (archive.org dli.ministry.08145), Dholka maddesi: “Dholka seems to have been taken by the Marathas in 1736; to have been recovered by the Viceroy in 1741; to have again fallen into the Gaikwar’s hands in 1757; and to have remained with him till its cession to the British in 1804.” | BEYANLI YAKLAŞIKLIK: Gazetteer 'seems' (görünüyor) der; yıl hassasiyeti",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9959,7 +9953,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "babur-imparatorlugu",
    "maratha"
   ],
-  "b": "Bâbürlü İmparatorluğu Dholka'yi Maratha'dan devraldı — Dholka",
+  "b": "Dholka, Marathalardan Bâbürlü İmparatorluğu'na geri döndü",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9972,7 +9966,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Dholka yerleşiminin sahibi Maratha iken Bâbürlü İmparatorluğu oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Bâbürlü yönetimi Gucerât'taki Dholka'yı Marathalardan geri aldı.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. IV: Ahmedabad, Bombay 1879 (archive.org dli.ministry.08145), Dholka maddesi: “to have been recovered by the Viceroy in 1741” (aynı cümle)",
   "kesinlik": "yil",
   "sinir_id": []
@@ -9984,7 +9978,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "maratha",
    "babur-imparatorlugu"
   ],
-  "b": "Maratha Dholka'yi Bâbürlü İmparatorluğu'dan devraldı — Dholka",
+  "b": "Dholka, Bâbürlü İmparatorluğu'ndan yeniden Marathalara geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9997,7 +9991,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Dholka yerleşiminin sahibi Bâbürlü İmparatorluğu iken Maratha oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Dholka, Gucerât'taki Bâbürlü yönetiminin sona ermesiyle yeniden Maratha hâkimiyetine girdi.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. IV: Ahmedabad, Bombay 1879 (archive.org dli.ministry.08145), Dholka maddesi: “to have again fallen into the Gaikwar’s hands in 1757” (aynı cümle)",
   "kesinlik": "yil",
   "sinir_id": []
@@ -10009,7 +10003,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "ingiliz-hindistani",
    "maratha"
   ],
-  "b": "İngiliz Hindistanı Dholka'yi Maratha'dan devraldı — Dholka",
+  "b": "Dholka, Marathalardan İngiliz Hindistanı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10022,37 +10016,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Dholka yerleşiminin sahibi Maratha iken İngiliz Hindistanı oldu.",
+  "d": "Dholka, Gucerât'taki Maratha hâkimiyetinden çıkıp İngiliz Doğu Hindistan Şirketi'nin yönetimine girdi.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. IV: Ahmedabad, Bombay 1879 (archive.org dli.ministry.08145), ch. VIII «Land Administration»: “the following year (February 18th, 1803) for the support of a subsidiary force, Dholka was handed over by the Gaikwar” [OCR yazımı: «in tho following ear (February 18th, 1803) ... holka was handod over by the Géikwar»]",
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "Çelişki: aynı cildin Dholka şehir maddesi 'British in 1804' der; ch. VIII 18 Şubat 1803 (Aitchison, Treaties IV) — gün kaynaklı olan alındı. Önceki ham dosyadaki 13 Haziran 1817 (Poona) YANLIŞTI: 1817 Ahmedâbâd/Daskroi/Viramgam devridir, Dholka değil."
- },
- { "kimlik":"m-010761","toprak":true, 
-  "t": "1523-01-01",
-  "devlet": "ahom",
-  "taraflar": [
-   "ahom",
-   "chutiya"
-  ],
-  "b": "Ahom Krallığı Sadiya'yi Chutiya'dan devraldı — Sadiya",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Sadiya",
-  "yer_id": "Sadiya",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000",
-   "kuyruk-dogrulandi"
-  ],
-  "d": "Sadiya yerleşiminin sahibi Chutiya iken Ahom Krallığı oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
-  "kaynak": "E. A. Gait, A History of Assam, Calcutta 1906 (archive.org historyofassam0000edwa): “The whole Chutiya country was now annexed, and a new officer of State, who was called the Sadiya Khowa Gohain, was appointed to administer it.” ; “the Sadiya Khowa Gohain, who ruled at Sadiya, and whose appointment dates from the overthrow of the Chutiya kingdom in 1523” | BEYANLI YAKLAŞIKLIK: 1817-1825 Birmanya işgali Sadiya'yı da etkiledi (Gait: “Their bands ... shut up the Sadiya Khowa Gohain within his stockades”); Sadiya Khowa Gohain Ahom hâkimiyeti adına yönetmeyi sürdürdü",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "Çaldıran gibi gün yok; yalnız yıl 1523. Ahom künyesi t=1826-01-01; Yandabo 24 Şubat 1826 (künye düzeltme önerisi)."
  },
  { "kimlik":"m-014978","toprak":true, 
   "t": "1826-02-24",
@@ -10061,7 +10029,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "ingiliz-hindistani",
    "ahom"
   ],
-  "b": "İngiliz Hindistanı Sadiya'yi Ahom Krallığı'dan devraldı — Sadiya",
+  "b": "Sadiya, Ahom Krallığı'ndan İngiliz Hindistanı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -10074,7 +10042,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Sadiya yerleşiminin sahibi Ahom Krallığı iken İngiliz Hindistanı oldu. Bu antlaşmayla Assam (Gauhâtî, Sibsâgar), Arakan (Mrauk U, Sandoway) ve Tenasserim (Moulmein, Tavoy, Mergui) İngiliz Hindistanı'na geçti.",
+  "d": "Yandabo Antlaşması'yla Sadiya'nın da içinde bulunduğu Assam (Gauhâtî, Sibsâgar), Arakan (Mrauk U, Sandoway) ve Tenasserim (Moulmein, Tavoy, Mergui) İngiliz Hindistanı'na geçti.",
   "kaynak": "E. A. Gait, A History of Assam, Calcutta 1906 (archive.org historyofassam0000edwa): “By the treaty of Yandabo, which was concluded on the 24th February, 1826, he agreed, amongst other things, to abstain from all interference in the affairs of the countries which now constitute the province of Assam” [OCR boşlukları düzeltildi] ; “With the exception, therefore, of two tracts in Upper Assam, viz., Sadiya and Matak, it was decided, for a time at least, to administer the country as a British province.” ; “In 1842 a proclamation was issued announcing the incorporation of Matak and Sadiya in British territory.” | BEYANLI YAKLAŞIKLIK: 1826-1842 arası Sadiya Khowa Gohain (Khamti) İngiliz koruması altında ayrı idare edildi; resmî katılış 1842; 1839'da Sadiya garnizonuna Khamti saldırısı (Albay White öldü) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Yandabo Antlaşması, 24 Şubat 1826, md.2-4 — documentsdedroitinternational.fr (R. Le Boeuf), Traité de Yandaboo — metin: Martens, N.R. t.VI pt.2 n°173 s.894-898",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -10083,10 +10051,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
  { "kimlik":"m-010674","toprak":true, 
   "t": "1518-01-01",
   "devlet": "seylan-sinhala",
-  "taraflar": [
-   "seylan-sinhala"
-  ],
-  "b": "Dambadeniya: Seylan Sinhala krallıkları hâkimiyeti sona erdi, sahibi kaynakta bulunamayan boşluk — Dambadeniya",
+  "taraflar": ["seylan-sinhala","kotte-krallik"],
+  "b": "Dambadeniya Kotte Krallığı'nın yönetiminde kaldı",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10099,11 +10065,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Dambadeniya yerleşiminin sahibi Seylan Sinhala krallıkları iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Dambadeniya: Seylan Sinhala krallıkları yönetiminden sonra yerin sahibi kaynakta bulunamadı; harita bu dönemi boş gösterir.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Dambadeniya yerleşiminin sahibi Seylan Sinhala krallıkları iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Parâkramabâhu'nun uzun saltanatı 1518'de sona erdi; Dambadeniya yöresi kıyıdaki Kotte Krallığı'na bağlı kaldı, 1597'de Kotte ile birlikte Portekizlilere geçti.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Dambadeniya (Yedi Korale) bölgesinin 1518-1815 arası sahibi (Kotte, Sitavaka, Portekiz Seylanı, Kandy ve Hollanda Seylanı arasında el değiştirdi). Açılan kaynaklar: W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols) (yalnız 1527'ye kadar); J. E. Tennent, Ceylon: An Account of the Island, vol. II, London 1859, Part VI «Modern History» ve Part X «The Ruined Cities» (archive.org in.ernet.dli.2015.47867): 1803-04 harekâtı için “the operations of Dambedenia, in the Seven Cories” ve “not one British soldier was left within the dominions of Kandy” (Dambadeniya'nın 1803'te Kandy ülkesi içinde olduğunu gösterir ama başlangıç yılını vermez). Dambadeniya adıyla 1518-1803 arası sahip tanığı bulunamadı",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Kandy 1815-03-02'ye kadar hâkim olduğu için uç kaynaklı; ortası beyanlı boşluk."
+  "ic_not": "Kandy 1815-03-02'ye kadar hâkim olduğu için uç kaynaklı; ortası beyanlı boşluk. · GASYA-0101: «sahibi bulunamayan boşluk» metni bayattı; dilim artık kotte-krallik."
  },
  { "kimlik":"m-014765","toprak":true, 
   "t": "1815-03-02",

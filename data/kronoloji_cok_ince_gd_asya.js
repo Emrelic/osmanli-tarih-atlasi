@@ -95,10 +95,10 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
 
 // ── KONBAUNG (BİRMANYA) ───────────────────────────────────────────
 { kimlik:"m-014979","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", odak_yer:["Kalküta"], t:"1826-02-24", k:"siyasi",tur:"siyasi", b:"Yandabo Antlaşması — Birinci Anglo-Birman Savaşı sona erdi, Arakan ve Tenasserim İngiltere'ye geçti",
-  gun:"24 Şubat 1826", yer:"Yandabo",
+  gun:"24 Şubat 1826", yer:"Yandabo · Sibsâgar (Rangpûr)",
   d:"Konbaung Hanedanı, yenilgisinin ardından imzaladığı antlaşmayla Arakan ve Tenasserim kıyılarını, Assam'daki ve Manipur üzerindeki iddialarını bıraktı ve büyük bir tazminat ödemeyi kabul etti. Bu, Birmanya'nın İngiliz Hindistanı tarafından parça parça kuşatılmasının ilk aşamasıdır.",
   kaynak:"Htin Aung, A History of Burma (Columbia UP, 1967) · Michael Aung-Thwin & Maitrii Aung-Thwin, A History of Myanmar since Ancient Times (Reaktion, 2012). Sayfa verilmedi.",
-  taraflar:["konbaung","ingiliz-hindistani","ingiliz-burma"], etiket:["konu-diplomasi","konu-siyasi"] },
+  taraflar:["konbaung","ingiliz-hindistani","ingiliz-burma","ahom"], etiket:["konu-diplomasi","konu-siyasi"], ic_not_gasya0101:"GASYA-0101: ikizleri m-027193 bu maddeye birleştirildi. Silinen metinler: m-027193 (1826-01-01): «Yandabo Antlaşması Assam'ı İngiliz Doğu Hindistan Şirketi'ne bıraktı»" },
 
 { kimlik:"m-015538","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", t:"1852-12-20", k:"siyasi",tur:"siyasi", b:"İngiltere Pegu eyaletini ilhak etti — Birmanya denizle bağını yitirdi", yer_id:"Pegu",
   gun:"20 Aralık 1852", yer:"Rangoon",
