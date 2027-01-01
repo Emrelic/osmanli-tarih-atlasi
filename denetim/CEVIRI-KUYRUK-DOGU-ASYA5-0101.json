@@ -1,0 +1,215 @@
+{
+ "not": "DUZELT-DOGU-ASYA5-0101: metni değişen, yeni ve silinen maddeler; hosut, azuchi-momoyama, guney-ming, tungning künyelerinin ozet alanı ve van-diemens-land ad_donem adları («Van Diemen's Land Kolonisi», «Tasmania Kolonisi») da değişti; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-026575",
+   "dosya": "data/devletler.js",
+   "t": "1795-01-01"
+  },
+  {
+   "kimlik": "m-026506",
+   "dosya": "data/devletler.js",
+   "t": "1788-01-26"
+  },
+  {
+   "kimlik": "m-025407",
+   "dosya": "data/devletler.js",
+   "t": "1590-07-31",
+   "eski_t": "1590-01-01"
+  },
+  {
+   "kimlik": "m-025677",
+   "dosya": "data/devletler.js",
+   "t": "1644-06-19"
+  },
+  {
+   "kimlik": "m-025776",
+   "dosya": "data/devletler.js",
+   "t": "1659-03-23",
+   "eski_t": "1659-01-07"
+  },
+  {
+   "kimlik": "m-025729",
+   "dosya": "data/devletler.js",
+   "t": "1650-01-01"
+  },
+  {
+   "kimlik": "m-026617",
+   "dosya": "data/devletler.js",
+   "t": "1797-01-01"
+  },
+  {
+   "kimlik": "m-027343",
+   "dosya": "data/devletler.js",
+   "t": "1836-01-01"
+  },
+  {
+   "kimlik": "m-026581",
+   "dosya": "data/devletler.js",
+   "t": "1795-01-01"
+  },
+  {
+   "kimlik": "m-012639",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1662-06-01",
+   "eski_t": "1662-01-01"
+  },
+  {
+   "kimlik": "m-014610",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1810-01-01"
+  },
+  {
+   "kimlik": "m-014968",
+   "dosya": "data/kronoloji_cok_okyanusya.js",
+   "t": "1825-12-03"
+  },
+  {
+   "kimlik": "m-015667",
+   "dosya": "data/kronoloji_cok_okyanusya.js",
+   "t": "1859-06-06"
+  },
+  {
+   "kimlik": "m-014758",
+   "dosya": "data/kronoloji_cok_once1281_hint_amerika.js",
+   "t": "1815-01-01"
+  },
+  {
+   "kimlik": "m-995200",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-10-22",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995201",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-10-23",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995202",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-10-31",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995203",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-11-04",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995204",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-11-05",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995205",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-11-08",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995206",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-11-09",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995207",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1911-12-02",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995208",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1637-01-01",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995209",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1724-03-30",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-011495",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1568-10-16"
+  },
+  {
+   "kimlik": "m-995210",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1843-02-25",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-995211",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1843-07-31",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-025621",
+   "dosya": "data/devletler.js",
+   "t": "1636-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025660",
+   "dosya": "data/devletler.js",
+   "t": "1642-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-025690",
+   "dosya": "data/devletler.js",
+   "t": "1645-06-08",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-026061",
+   "dosya": "data/devletler.js",
+   "t": "1717-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-026103",
+   "dosya": "data/devletler.js",
+   "t": "1724-01-01",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027187",
+   "dosya": "data/devletler.js",
+   "t": "1825-12-03",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027449",
+   "dosya": "data/devletler.js",
+   "t": "1843-02-25",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027455",
+   "dosya": "data/devletler.js",
+   "t": "1843-07-31",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027708",
+   "dosya": "data/devletler.js",
+   "t": "1859-06-06",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-027787",
+   "dosya": "data/devletler.js",
+   "t": "1863-07-06",
+   "silindi": true
+  }
+ ]
+}

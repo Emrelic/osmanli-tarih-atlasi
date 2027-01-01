@@ -3561,3 +3561,12 @@ Tibet Özerk Bölgesi Hazırlık Komitesi: ICJ 1959 raporunun kronolojisi açıl
 
 ## Ç-DOGUASYA3-0101-4 (m-991845, 1 Ocak 2027)
 Batı Tibet'in Lhasa'ya bağlanması: Petech 1678-1683 (savaş 1681-1683) · Z. Ahmad 1679-1684 (Petech dipnotundan) · Snellgrove-Richardson kronolojisi 1684. KARAR: 1683, yıl düzeyi.
+
+## Ç-DOGUASYA5-0101-1 (Xining, Leidu; m-995208, 1 Ocak 2027)
+Hoşut Hanlığı'nın merkezi: atlas 1636-1724 Xining ve Leidu'yu Hoşut sayıyordu · Ming shi j.330 Xining'i 1643-44'te Li Zicheng'in aldığını yazar · Qing shi gao j.522 Kokonor Moğollarının Xining sınırı dışında yaşadığını, 1648'de Xining'e girme isteklerinin şikâyet konusu olduğunu yazar. KARAR: Xining ve Leidu Ming, Dashun, Qing; Hoşut yurdu Kokonor ve Kaydam noktalarında.
+
+## Ç-DOGUASYA5-0101-2 (m-995208, 1 Ocak 2027)
+Gûşi Han'ın Çogtu'yu yenmesi: HCCA V 1637 · kotobank 顧実汗 1636 kışı. KARAR: 1637, yıl düzeyi; üçüncü kaynak okunmadı.
+
+## Ç-DOGUASYA5-0101-3 (m-025407, 1 Ocak 2027)
+Odawara'nın teslimi: kotobank 世界大百科 ve 日本大百科全書 çizelgesi 7. ay · 日本大百科全書 maddesi 6. ay sonu. KARAR: 7. ay, ay düzeyi.
