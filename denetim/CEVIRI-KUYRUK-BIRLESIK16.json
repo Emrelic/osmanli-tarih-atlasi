@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1914,
-  "silinen": 812,
-  "kunye": 89
+  "madde": 1974,
+  "silinen": 828,
+  "kunye": 91
  },
  "maddeler": [
   {
@@ -719,6 +719,21 @@
    "d": "XIII. yüzyılın ikinci yarısında pek çok defa el değiştiren Yanya 1318'de yeniden Bizans'a katıldı, ancak bir dereceye kadar özerkliğini korudu; Epir Despotluğu'nun merkezi Arta'ya kaydı. Şehir, 1204'ten sonra Mikael Angelos'un kurduğu Epir Despotluğu'nun elinde bulunmuştu."
   },
   {
+   "kimlik": "m-008093",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1322-01-01",
+   "alanlar": [
+    "b",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Urasoe Gusuku: Okinawa üçe ayrıldı, Chuzan krallığı Sanzan döneminin bir kolu oldu (c.1322)",
+   "b": "Okinawa üç krallığa ayrıldı",
+   "yer": "Urasoe Gusuku, Nakijin Gusuku, Shimajiri-Ōzato Gusuku, Nago, Naha"
+  },
+  {
    "kimlik": "m-008151",
    "dosya": "data/kronoloji_bizans.js",
    "t": "1328-05-24",
@@ -1002,6 +1017,21 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Venedik’e yenilen Ceneviz donanmasına yardım için Orhan Bey 1352’de Kadıköy ve Üsküdar’a atlı birlikler gönderdi. Osmanlı kuvvetleri bu yıllarda Çamlıca ve Doğancılar çevresindeki önemli yerleri de tuttu."
+  },
+  {
+   "kimlik": "m-008505",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1354-01-01",
+   "alanlar": [
+    "b",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Phagmodrupa mezhebi iç savaşı kazanıp Tibet'in idaresini ele geçirdi",
+   "b": "Phagmodrupa Tibet'in yönetimini ele geçirdi",
+   "yer": "Yarlung, Lhasa, Şigatse, Gyantse, Çamdo"
   },
   {
    "kimlik": "m-008508",
@@ -1889,6 +1919,23 @@
    "d": "3 Temmuz 1428 Delft Antlaşması'yla Wittelsbach'lı Jacoba, Burgonya Dükü Philip'i Hollanda, Zeeland ve Hainaut'nun naibi ve varisi olarak tanıdı, unvanlarını korudu; 1433'te devir tamamlandı."
   },
   {
+   "kimlik": "m-009451",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1429-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Shimajiri-Ōzato Gusuku (Nanzan merkezi, Itoman): Sanzan dönemi sona erdi, Çuzan hükümdarı Şo Haşi Okinava'yı birleştirip Ryukyu Krallığı'nı kurdu (Nanzan'ın başkenti).",
+   "b": "Şo Haşi Okinawa'yı birleştirdi, Ryukyu Krallığı kuruldu",
+   "d": "Çuzan kralı Şo Haşi 1429'da Nanzan kralı Taromai'yi yendi. Okinawa'daki üç krallık böylece tek elde birleşti ve Ryukyu Krallığı doğdu.",
+   "yer": "Okinawa"
+  },
+  {
    "kimlik": "m-009468",
    "dosya": "data/olaylar_sessiz_borc_0919.js",
    "t": "1430-01-01",
@@ -2021,6 +2068,21 @@
    ],
    "eski_t": "1448-01-20",
    "gun": "1448"
+  },
+  {
+   "kimlik": "m-009662",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1449-09-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Tumu Krizi — Oyratlar Ming imparatorunu esir aldı",
+   "b": "Tumu Muharebesi: Oyratlar Ming imparatorunu esir aldı",
+   "d": "Oyrat önderi Esen Tayşi 1449'da 20 bin atlıyla Çin'e girdi, Ming ordusunu yendi ve imparator Yingzong'u esir aldı. Pekin'e yürüdü ama kenti alamadı. Ertesi yıl barış yapıldı ve imparator ülkesine döndü."
   },
   {
    "kimlik": "m-009670",
@@ -3680,15 +3742,21 @@
    "dosya": "data/kronoloji_cok_ince_gd_asya.js",
    "t": "1609-05-04",
    "alanlar": [
+    "b",
     "d",
-    "gun"
+    "gun",
+    "yer"
    ],
    "dal": [
-    "DOGU-ASYA2-0101"
+    "DOGU-ASYA2-0101",
+    "DOGU-ASYA3-0101"
    ],
    "eski_t": "1609-01-01",
-   "d": "Satsuma beyi Shimazu, Edo şogunluğunun onayıyla üç bin kişilik bir orduyu Ryukyu'ya gönderdi. Kral Shō Nei teslim oldu, başkent Şuri'nin kalesi boşaltıldı ve kral Kagoşima'ya götürüldü. Krallık adıyla sürdü ama Satsuma'ya vergi verdi; Ming'e, sonra Qing'e bağlılığını da koruyarak iki tarafa birden tâbi oldu.",
-   "gun": "4 Mayıs 1609 (Keichō 14, 4. ay 1. gün)"
+   "eski_b": "Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi",
+   "b": "Satsuma Ryukyu'yu işgal etti, krallık Japonya'ya ve Çin'e birden bağlandı",
+   "d": "Satsuma beyi Shimazu, Tokugawa Ieyasu'nun onayıyla Ryukyu'ya üç bin kişilik bir ordu gönderdi. Ordu yolda Amami Ōshima ve Tokunoshima'yı vurdu; kral Şo Nei teslim oldu, başkent Şuri'nin kalesi boşaltıldı. Krallık yaşamayı sürdürdü ama hem Satsuma'ya hem Çin'e bağlı kaldı.",
+   "gun": "4 Mayıs 1609 (Keichō 14, 4. ay 1. gün)",
+   "yer": "Şuri"
   },
   {
    "kimlik": "m-012099",
@@ -3870,6 +3938,21 @@
     "ASYA-METIN-0101"
    ],
    "d": "Hirado'dan çıkarılıp yapay Dejima adacığına kapatılan Hollanda Doğu Hindistan Şirketi acentesi, 1858'e kadar burada kısıtlı kaldı ve sakoku boyunca Japonya'nın Batı'yla tek resmî temas noktası oldu; yıllık raporlar (fūsetsu-gaki) ve Hollandaca kitaplar aracılığıyla süzülen bilgi, 18. yüzyılda 'Rangaku' (Hollanda Bilimi) hareketinin kaynağını oluşturacaktı."
+  },
+  {
+   "kimlik": "m-012416",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1642-01-01",
+   "alanlar": [
+    "b",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Tsang krallığının Güşi Han'ın Hoşut Moğolları eliyle yıkılması ve Lhasa merkezli Ganden Phodrang yönetiminin kurulması; Sakya Manastırı çevresi yeni yönetime bağlandı",
+   "b": "Güşi Han Tsang krallığını yıktı, Dalay Lama yönetimi kuruldu",
+   "yer": "Sakya Manastırı, Lhasa, Şigatse, Gyantse, Çamdo, Yarlung, Nyima, Xainza, Nagqu, Saga, Ngamring"
   },
   {
    "kimlik": "m-012451",
@@ -4595,6 +4678,21 @@
    "eski_b": "Sardinya İspanya'dan Savoy hânedanına geçti — Sardinya Krallığı doğdu",
    "b": "Sardinya İspanya'dan Savoya hânedanına geçti — Sardinya Krallığı doğdu",
    "d": "İspanya Veraset Savaşı'nı kapatan düzenlemelerin son halkasında Sardinya adası İspanya'dan alınarak Savoya hânedanına verildi; Savoya dükü karşılığında Sicilya'yı bıraktı ve Sardinya Kralı unvanını aldı. Cagliari ve Sassari böylece iki yüzyıllık İspanyol idaresinden çıktı. Doğan Sardinya Krallığı, bir buçuk asır sonra İtalyan birliğini kuracak devletin çekirdeğidir — yani 1870'te Roma'ya giren İtalya Krallığı'nın kökü buraya iner."
+  },
+  {
+   "kimlik": "m-013309",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1720-09-24",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Qing ordusu Lhasa'ya girdi — Cungar işgali sona erdi, Qing himayesi başladı",
+   "b": "Qing ordusu Lhasa'ya girdi, Tibet Qing himayesine alındı",
+   "d": "Kangxi'nin Tibet'e gönderdiği iki ordudan Galbi komutasındaki Siçuan kolu Lhasa'yı direnişsiz aldı; Cungarlar bütün kuvvetlerini kuzeyden gelen orduya karşı toplamıştı. Cungarların çekilmesiyle Tibet Qing himayesine girdi. Mançu imparatoru Tibet'in üst hükümdarı sayıldı, ama bu bağ bir antlaşmaya dayanmıyordu."
   },
   {
    "kimlik": "m-013334",
@@ -7067,13 +7165,15 @@
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1868-01-03",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "ASYA-METIN-0101",
     "DOGU-ASYA2-0101"
    ],
-   "d": "Kyoto sarayında Satsuma-Chōshū koalisyonunun genç İmparator Meiji adına yayımladığı 'imparatorluk yönetiminin restorasyonu' fermanıyla 675 yıllık şogunluk sistemi ve Tokugawa bakufu kaldırıldı, siyasi otorite imparatora geçti. Boşin Savaşı'nın (1868-1869) ardından kesinleşen bu değişim, Japonya'yı bir nesil içinde sanayileşmiş bir dünya gücüne dönüştürecek reform dalgasının başlangıcıydı. Edo (Tokyo) ise kalenin Mayıs 1868'deki teslimine kadar Tokugawaların elinde kaldı. Oki Adası yeni yönetime geçti."
+   "d": "Kyoto sarayında Satsuma-Chōshū koalisyonunun genç İmparator Meiji adına yayımladığı 'imparatorluk yönetiminin restorasyonu' fermanıyla 675 yıllık şogunluk sistemi ve Tokugawa bakufu kaldırıldı, siyasi otorite imparatora geçti. Boşin Savaşı'nın (1868-1869) ardından kesinleşen bu değişim, Japonya'yı bir nesil içinde sanayileşmiş bir dünya gücüne dönüştürecek reform dalgasının başlangıcıydı. Edo (Tokyo) ise kalenin Mayıs 1868'deki teslimine kadar Tokugawaların elinde kaldı. Oki Adası yeni yönetime geçti.",
+   "yer": "Kyoto, Naze, Isen, Wadomari, Chabana"
   },
   {
    "kimlik": "m-015952",
@@ -7218,6 +7318,23 @@
    "eski_t": "1878-08-03",
    "eski_b": "Berlin Antlaşması yürürlüğe girdi: Güney Besarabya Rusya'ya döndü",
    "b": "Berlin Antlaşması: Güney Besarabya Rusya’ya döndü"
+  },
+  {
+   "kimlik": "m-016182",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1879-03-27",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Shimajiri-Ōzato Gusuku (Nanzan merkezi, Itoman): Ryukyu Krallığı kaldırıldı, Meiji Japonyası Ryukyu'yu Okinawa vilayeti olarak ilhak etti.",
+   "b": "Ryukyu Krallığı kaldırıldı, Okinawa vilayeti kuruldu",
+   "d": "Meiji hükûmetinin görevlisi Matsuda Michiyuki, 27 Mart 1879'da 300 asker ve 160'tan fazla polisle gelip Ryukyu tarafına hanlığın kaldırıldığını ve Okinawa vilayetinin kurulduğunu bildirdi. Şuri Kalesi'nin 31 Mart'a dek boşaltılmasını istedi.",
+   "yer": "Şuri, Kumejima"
   },
   {
    "kimlik": "m-016188",
@@ -7475,12 +7592,42 @@
    "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
    "t": "1895-05-23",
    "alanlar": [
+    "b",
     "d"
    ],
    "dal": [
-    "ASYA-METIN-0101"
+    "ASYA-METIN-0101",
+    "DOGU-ASYA3-0101"
    ],
-   "d": "Şimonoseki Antlaşması'yla adanın Japonya'ya devredilmesine karşı Qing valisi Tang Jingsong başkanlığında Formosa Cumhuriyeti örgütlendi; 23 Mayıs 1895 tarihli manifesto adaya duyuruldu. Japonlar Taipei'ye 7 Haziran'da girene dek Taipei, Cumhuriyet yönetimindeydi. Kaohsiung ve Taichung da Cumhuriyet yönetimine girdi."
+   "eski_b": "Formosa Cumhuriyeti ilan edildi: Taipei ve Tainan Japon sahipliğinden Cumhuriyet yönetimine geçti",
+   "b": "Tayvan'da Formosa Cumhuriyeti ilan edildi",
+   "d": "Şimonoseki Antlaşması'yla adanın Japonya'ya devredilmesine karşı Qing valisi Tang Jingsong başkanlığında Formosa Cumhuriyeti örgütlendi; 23 Mayıs 1895 tarihli bildiri yeni hükûmeti adaya duyurdu."
+  },
+  {
+   "kimlik": "m-016498",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1895-06-07",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Japon birlikleri Taipei'ye girdi: Taipei Formosa Cumhuriyeti'nden Japonya'ya geçti",
+   "b": "Japon birlikleri Taipei'ye girdi"
+  },
+  {
+   "kimlik": "m-016501",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1895-10-21",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Tainan düştü: Formosa Cumhuriyeti sona erdi, Tainan Japonya'ya geçti",
+   "b": "Tainan düştü, Formosa Cumhuriyeti sona erdi"
   },
   {
    "kimlik": "m-016514",
@@ -7681,7 +7828,7 @@
    "eski_b": "Çin Cumhuriyeti egemenliğine geçti — Leshou",
    "b": "Son imparator Puyi tahttan çekildi: Qing hanedanı sona erdi, Çin Cumhuriyeti'ne geçildi",
    "d": "Altı yaşındaki imparator Puyi adına çıkarılan ferman, iki yüz altmış sekiz yıllık Qing hanedanına ve Çin'deki imparatorluk düzenine son verdi. Yönetim, Yuan Shikai önderliğindeki cumhuriyete devredildi. Qing'in elindeki bütün topraklar (Pekin, Nanking, Kanton, Kaşgar, Mukden dahil) Çin Cumhuriyeti'ne geçti. Kuzeyde Leshou, Kanton'un güneyinde Nantou; kuzeybatıda Qingyang, Pingliang, Tianshui ve Hanzhong; güneybatıda Langzhong, Mianyang, Qujing, Anshun, Zunyi, Kangding ve Litang; kıyıda Haizhou; bozkırda Dolon Nor; Mançurya'da Fushun, Kaiyuan, Tieling, Hetu Ala ve Hailar da bu topraklar arasındaydı. Batı Moğolistan'da Kobdo, Ölgiy ve Uvs havzası, Ağustos 1912'de Moğolların eline geçene kadar Cumhuriyet'e bağlı sayıldı. İli'nin güneyindeki Tekes vadisi ve Yulduz havzası ile Tibet platosunun doğusundaki Madoi (Maduo) ve Maqên (Maqin) de cumhuriyete geçen topraklar arasındaydı.",
-   "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin)"
+   "yer": "Pekin, Leshou, Nantou (Xin’an), Tekes vadisi, Yulduz havzası, Madoi (Maduo), Maqên (Maqin), Kobdo, Ölgiy, Uvs havzası"
   },
   {
    "kimlik": "m-016869",
@@ -7694,6 +7841,25 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Balkan Savaşı'nın başında Yunanistan 30 Ekim 1912'de Taşoz'u işgal etti. Semadirek'in işgali kimi kaynakta aynı güne, kimi kaynakta 1 Kasım 1912'ye tarihlenir."
+  },
+  {
+   "kimlik": "m-016872",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1912-12-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_t": "1912-11-01",
+   "eski_b": "Dış Moğolistan ve Tibet fiilî bağımsızlıklarını ilan etti",
+   "eski_dosya": "data/kronoloji_cin.js",
+   "b": "Çin birlikleri Lhasa'dan çıkarıldı, Tibet fiilen bağımsız oldu",
+   "d": "Tibetlilerle Qing ve Çin birlikleri arasındaki savaş 1911 sonunda başladı. Lhasa'daki Çin askerleri Ağustos 1912'de ilk, Aralık 1912'de ikinci teslim anlaşmasını imzalayıp Tibet'ten ayrıldı; son komutanları Nisan 1913'te gitti.",
+   "yer": "Lhasa"
   },
   {
    "kimlik": "m-016907",
@@ -8502,6 +8668,24 @@
    "d": "27 Kasım 1919'da imzalanan Neuilly Antlaşması (md. 27(1), 37, 38) Bulgaristan'ın batı sınırını su bölümü çizgisinden ayırarak Çariçin, Bosilegrad ve Ustrumca bölgelerini SHS'ye bıraktı. Hattı uluslararası bir komisyon 1920–1922'de 1:25.000 ölçekli 29 paftayla işaretledi."
   },
   {
+   "kimlik": "m-017514",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1920-07-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_t": "1920-07-01",
+   "eski_b": "Japonya kuzey Sahalin'i işgal etti",
+   "b": "Japonya kuzey Sahalin'i işgal edeceğini ilan etti",
+   "d": "Japon hükûmeti, Nikolayevsk olayı çözülünceye dek güvence olarak kuzey Sahalin'i işgal edeceğini 3 Temmuz 1920'de duyurdu. 20 Ocak 1925 Pekin Sözleşmesi çekilmeyi en geç 15 Mayıs 1925'e bağladı.",
+   "gun": "3 Temmuz 1920"
+  },
+  {
    "kimlik": "m-017530",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1920-02-07",
@@ -9264,6 +9448,26 @@
    "d": "Reichskommissariat Ukraine 1 Eylül 1941'de resmen kuruldu (başkent Rivne; Volhynia, Polisia, Sağ Yaka Ukrayna ve Poltava bölgesinin bir kısmı; Reichskommissar Erich Koch). Kiev (19 Eylül 1941'de alındı), Bila Tserkva (Belaya Tserkov), Berdiçev (Berdychiv) ve Vinnitsa (Vinnytsia) bu idarede yer alır; sivil idare kurulmadan önce, Temmuz-Ağustos 1941'de bölge askerî idare altındaydı."
   },
   {
+   "kimlik": "m-018244",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1942-03-09",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_t": "1942-03-08",
+   "eski_b": "Cava'daki Hollanda kuvvetleri Japonya'ya teslim oldu — Hollanda Doğu Hint idaresi sona erdi",
+   "b": "Hollanda Doğu Hint Adaları Japonya'ya teslim oldu",
+   "d": "Cava'daki Hollanda kuvvetleri teslim oldu; Genel Vali van Starkenborgh tutuklandı. Hollanda Doğu Hint Adaları 1945'e dek Japon idaresinde kaldı.",
+   "gun": "9 Mart 1942",
+   "yer": "Batavia, Yogyakarta, Surakarta"
+  },
+  {
    "kimlik": "m-018292",
    "dosya": "data/olaylar_napolyon_italya_1028.js",
    "t": "1943-09-23",
@@ -9474,12 +9678,14 @@
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1945-04-01",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "ASYA-METIN-0101"
    ],
-   "d": "1 Nisan 1945'te Okinawa'ya çıkan ABD kuvvetleri aynı gün Nimitz Bildirisi ile adada Japon İmparatorluğu'nun yürütme yetkisini sona erdirdi; Okinawa Muharebesi başladı. Naha, Nago, Hirara (Miyakojima), Ishigaki yerleşimleri sonraki ABD Ryukyu askerî idaresi (USMGR, 1945-1950; ardından USCAR) alanına girdi; idarenin resmî oturuşu muharebe sonrası (22 Haziran 1945) alınır. Bu olayla Okinawa'daki Itoman (Shimajiri-Ōzato), Urasoe ve Nakijin gusukuları ABD askerî idaresine geçti."
+   "d": "1 Nisan 1945'te Okinawa'ya çıkan ABD kuvvetleri aynı gün Nimitz Bildirisi ile adada Japon İmparatorluğu'nun yürütme yetkisini sona erdirdi; Okinawa Muharebesi başladı. Naha, Nago, Hirara (Miyakojima), Ishigaki yerleşimleri sonraki ABD Ryukyu askerî idaresi (USMGR, 1945-1950; ardından USCAR) alanına girdi; idarenin resmî oturuşu muharebe sonrası (22 Haziran 1945) alınır. Bu olayla Okinawa'daki Itoman (Shimajiri-Ōzato), Urasoe ve Nakijin gusukuları ABD askerî idaresine geçti.",
+   "yer": "Okinawa, Kumejima"
   },
   {
    "kimlik": "m-018440",
@@ -9601,7 +9807,7 @@
     "BATI-0101"
    ],
    "d": "Sovyet Kuril harekâtı 18 Ağustos'ta Şumşu'ya çıkarmayla başlamış, güney adalara 28 Ağustos-5 Eylül arasında ulaşmıştır. Ogasawara/Volkan adaları teslimden sonra ABD askerî idaresine, Hainan'daki Japon birlikleri teslimle Çin Cumhuriyeti'ne geçti. Bu teslimle birlikte Sovyet işgalindeki Etorofu adası (28 Ağustos-4 Eylül) Sovyetler Birliği denetimine geçti. Hollanda Doğu Hint Adaları’ndaki Japon işgali de bu teslimle hukuken sona erdi.",
-   "yer": "Kuril Adaları, Ogasawara, Volkan Adaları, Hainan, Leti, Kisar, Wetar"
+   "yer": "Kuril Adaları, Ogasawara, Volkan Adaları, Hainan, Leti, Kisar, Wetar, Naze, Isen, Wadomari, Chabana, Wake Adası"
   },
   {
    "kimlik": "m-018499",
@@ -9697,7 +9903,8 @@
    "t": "1947-05-03",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "ASYA-METIN-0101",
@@ -9705,7 +9912,8 @@
    ],
    "eski_b": "Japonya'da Meiji Anayasasi yerine yeni Anayasa yururluge girdi, Japonya Devleti donemi basladi",
    "b": "Japonya'da Meiji Anayasası yerine yeni Anayasa yürürlüğe girdi, Japonya Devleti dönemi başladı",
-   "d": "3 Kasım 1946'da ilan edilen Japonya Anayasası 3 Mayıs 1947'de yürürlüğe girdi; egemenlik halka geçti, imparator devletin ve halkın birliğinin simgesi oldu, 9. madde savaştan feragat etti ve devlet parlamenter sisteme geçti. Okinawa dışındaki bütün Japonya, işgal altında olmakla birlikte, bu tarihte Japonya Devleti dönemine geçti. Oki Adası da bu düzenin içindedir."
+   "d": "3 Kasım 1946'da ilan edilen Japonya Anayasası 3 Mayıs 1947'de yürürlüğe girdi; egemenlik halka geçti, imparator devletin ve halkın birliğinin simgesi oldu, 9. madde savaştan feragat etti ve devlet parlamenter sisteme geçti. Okinawa dışındaki bütün Japonya, işgal altında olmakla birlikte, bu tarihte Japonya Devleti dönemine geçti. Oki Adası da bu düzenin içindedir.",
+   "yer": "Tokyo, Kyoto, Osaka, Nagoya, Hiroşima, Nagazaki, Sendai, Sapporo, Naze, Isen, Wadomari, Chabana"
   },
   {
    "kimlik": "m-018541",
@@ -9908,6 +10116,23 @@
    ],
    "d": "Lahey Yuvarlak Masa Konferansı sonucunda Kraliçe Juliana 27 Aralık 1949'da Amsterdam'da egemenliği Endonezya Birleşik Devletleri'ne devretti; Batı Yeni Gine Hollanda'da kaldı. Bu devirle Banda Açe, Medan, Palembang, Semarang, Bancarmasin, Makassar çevresi, Ambon ve Kupang dahil 69 yerleşim (Hollanda Doğu Hint Adaları) Endonezya'ya geçti. Timor’un kuzeydoğusundaki Wetar, Kisar ve Leti adaları da Endonezya’ya geçti.",
    "yer": "Batavia (Cakarta), Wetar, Kisar, Leti"
+  },
+  {
+   "kimlik": "m-018596",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1951-05-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "On Yedi Madde Anlaşması: Tibet, Çin Halk Cumhuriyeti egemenliğini kabul eder; Lhasa, Şigatse, Gyantse, Çamdo",
+   "b": "On Yedi Madde Anlaşması: Tibet Çin Halk Cumhuriyeti'ne bağlandı",
+   "d": "Çamdo'nun Ekim 1950'de alınmasından sonra Pekin'deki Tibet heyeti, Tibet'i Çin Halk Cumhuriyeti'ne bağlayan on yedi maddelik anlaşmayı 23 Mayıs 1951'de imzaladı. Dalay Lama, Hindistan'a sığındıktan sonra Haziran 1959'da anlaşmayı reddetti.",
+   "yer": "Lhasa, Şigatse, Gyantse, Çamdo, Yarlung, Sakya Manastırı, Nyima, Xainza, Nagqu, Saga, Ngamring, Gar, Rutog, Markam"
   },
   {
    "kimlik": "m-018599",
@@ -10231,6 +10456,18 @@
    "d": "Britanya 1 Aralik 1971'de Korfez himaye antlasmalarini feshetti; 2 Aralik'ta alti emirlik BAE'yi ilan etti. Ras el-Hayme 10 Subat 1972'de katildi. Bu olayla Dubai, Acman ve Ummu'l-Kuveyn Birleşik Arap Emirlikleri'ne geçti."
   },
   {
+   "kimlik": "m-018737",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1972-05-15",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Naha, Nago, Hirara, Ishigaki, Kumejima"
+  },
+  {
    "kimlik": "m-018738",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1973-06-01",
@@ -10295,6 +10532,18 @@
     "ASYA-METIN-0101"
    ],
    "d": "14 Nisan 1975 referandumunda oyların yaklaşık %97,5'i Hindistan'la birleşmeyi destekledi; Lok Sabha 23 Nisan, Rajya Sabha 15 Mayıs'ta 36. Anayasa Değişikliği'ni kabul etti, başkanlık onayı 16 Mayıs 1975'te verildi. Sikkim, 371F maddesiyle Hindistan'ın 22. eyaleti oldu, Chogyal monarşisi kaldırıldı."
+  },
+  {
+   "kimlik": "m-018798",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1986-11-03",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Saipan, House of Taga (Tinian), Songsong (Rota)"
   },
   {
    "kimlik": "m-018804",
@@ -11454,6 +11703,21 @@
    "b": "Mankup (Theodoro) bir yazıtta ilk kez anıldı; Altın Orda gerilerken çevresinde ayrı bir prenslik belirdi"
   },
   {
+   "kimlik": "m-023952",
+   "dosya": "data/devletler.js",
+   "t": "1350-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Kral Seii'nin ölümünden sonra veliaht tahttan indirildi, Urasoe hâkimi Satto Chūzan tahtına çıkarıldı.",
+   "b": "Satto Çuzan tahtına çıktı",
+   "d": "Satto 1350'de Çuzan kralının veliahtını indirip kendisi kral oldu ve yeni bir hanedan başlattı."
+  },
+  {
    "kimlik": "m-023985",
    "dosya": "data/devletler.js",
    "t": "1356-01-03",
@@ -11561,6 +11825,18 @@
    "d": "Kıbrıs Krallığı'nın başında I. Petro'nun (Pierre de Lusignan) yönettiği bir Haçlı filosu Rodos'tan hareketle İskenderiye önlerine geldi ve şehri üç gün boyunca ele geçirip ağır biçimde yağmaladı; müslüman, hıristiyan ve yahudi ahali ayrım gözetmeksizin katliama uğradı. Haçlılar'ın Mısır'a yaptıkları seferlerin sonuncusu sayılan bu baskın, Memlük donanmasının Akdeniz'deki zafiyetini açıkça gösterdi ve Avrupa'yla ticari ilişkilerde uzun süreli bir güvensizlik yarattı."
   },
   {
+   "kimlik": "m-024054",
+   "dosya": "data/devletler.js",
+   "t": "1368-09-14",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "d": "Yuan hanedanı 1368'de çökünce son imparator Toghon Temür Pekin'i bırakıp ordusuyla Moğolistan'a döndü. Karakurum yeniden Moğol hanlarının merkezi oldu."
+  },
+  {
    "kimlik": "m-024063",
    "dosya": "data/devletler.js",
    "t": "1370-08-01",
@@ -11572,6 +11848,21 @@
    ],
    "eski_t": "1370-01-01",
    "gun": "Ağustos 1370 (yalnız ay biliniyor)"
+  },
+  {
+   "kimlik": "m-024081",
+   "dosya": "data/devletler.js",
+   "t": "1372-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Ming elçi gönderip Ryūkyū'yü haraca çağırdı; Chūzan Kralı Satto kardeşi Taiki'yi haraç heyetiyle gönderdi.",
+   "b": "Çuzan kralı Satto Ming'e ilk haraç heyetini gönderdi",
+   "d": "Satto, Ming imparatoru Hongwu'nun çağrısına uyarak 1372'de kardeşi Taiki'yi gönderdi. Ryukyu ile Çin arasındaki haraç ilişkisi böyle başladı."
   },
   {
    "kimlik": "m-024089",
@@ -11590,6 +11881,21 @@
    "b": "Chimú Krallığı kuzeye yayılıp Túcume'deki Sicán ülkesini fethetti",
    "d": "Chimú Krallığı 1375 dolayında kuzeye doğru genişlemeye başladı ve yolu üzerindeki Sicánları fethetti. Geç Sicán evresinin başkenti Túcume yakınındaydı.",
    "yer": "Túcume"
+  },
+  {
+   "kimlik": "m-024116",
+   "dosya": "data/devletler.js",
+   "t": "1380-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Nanzan (Sannan) Kralı Shōsatto Ming'e ilk elçilik heyetini gönderdi; Nanzan'ın Ming ilişkisi 1396'ya dek sürdü.",
+   "b": "Nanzan kralı Ming'in tanımasını aldı",
+   "d": "Nanzan kralı Şosatto 1380'de Ming'den «Ryukyu ülkesi Sannan kralı» unvanını aldı ve Çin'le haraç ticaretine girdi."
   },
   {
    "kimlik": "m-024124",
@@ -11615,6 +11921,21 @@
    ],
    "eski_b": "Toktamış ordusu Nijni Novgorod'a yaklaşınca Dmitri oğulları Vasili ve Semyon'u Han'a gönderdi; Semyon'lar Moskova'nın teslimini sağladı.",
    "b": "Toktamış ordusu Nijni Novgorod'a yaklaşınca Dmitri oğulları Vasili ve Semyon'u Han'a gönderdi; oğulları Moskova'nın teslim olmasını sağladı."
+  },
+  {
+   "kimlik": "m-024142",
+   "dosya": "data/devletler.js",
+   "t": "1383-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Hokuzan (Sanhoku) Kralı Hanishi Ming'e ilk elçilik heyetini gönderdi; Hokuzan'ın son Ming teması 1416'dadır.",
+   "b": "Hokuzan kralı Ming'in tanımasını aldı",
+   "d": "Hokuzan kralı Hanişi, Çuzan ve Nanzan'ın ardından 1383'te Ming'den «Ryukyu ülkesi Sanhoku kralı» unvanını aldı."
   },
   {
    "kimlik": "m-024146",
@@ -11790,6 +12111,21 @@
    "gun": "Ocak 1403"
   },
   {
+   "kimlik": "m-024339",
+   "dosya": "data/devletler.js",
+   "t": "1406-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Shō Hashi, Chūzan Kralı Bunei'yi devirip babası Shishō'yu tahta çıkardı.",
+   "b": "Şo Haşi Çuzan'ı ele geçirdi",
+   "d": "Şo Haşi 1406'da Çuzan kralı Bunei'yi devirdi ve babası Şişo'yu Çuzan kralı yaptı."
+  },
+  {
    "kimlik": "m-024387",
    "dosya": "data/devletler.js",
    "t": "1415-01-01",
@@ -11815,6 +12151,21 @@
    "eski_t": "1415-01-01",
    "eski_b": "1412'de Gampola kralı olan VI. Parakramabahu başkentini Kotte'ye taşıyıp Kotte Krallığı'nı kurdu; bu krallık yarım yüzyıl içinde adanın en güçlü Sinhala devleti oldu",
    "b": "VI. Parâkramabâhu tahta çıktı ve başkentini Kotte'ye taşıyıp Kotte Krallığı'nı kurdu; bu krallık Seylan'ı birleştiren son yerli krallık oldu"
+  },
+  {
+   "kimlik": "m-024397",
+   "dosya": "data/devletler.js",
+   "t": "1416-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Chuzan, kuzeydeki Hokuzan'ı fethetti",
+   "b": "Çuzan, Hokuzan'ı fethetti",
+   "d": "Şo Haşi 1416'da Hokuzan kralı Hananchi'yi yenerek kuzey krallığına son verdi; Hokuzan'ın merkezi Nakijin Kalesi düştü."
   },
   {
    "kimlik": "m-024435",
@@ -11871,6 +12222,22 @@
    "b": "Yanya, Sinan Paşa'ya teslim oldu; despotluk Arta'da Tocco ailesinin elinde 1449'a kadar sürdü"
   },
   {
+   "kimlik": "m-024488",
+   "dosya": "data/devletler.js",
+   "t": "1481-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_t": "1435-01-01",
+   "eski_b": "Rinpungpa beyleri Phagmodrupa'yı gölgede bırakıp Tsang'a hâkim oldu",
+   "b": "Rinpungpa beyleri Phagmodrupa'nın elinden iktidarı aldı",
+   "d": "Phagmodrupa, Sakya'yı yendikten yaklaşık 130 yıl sonra iktidarı Rinpung beylerine kaptırdı."
+  },
+  {
    "kimlik": "m-024525",
    "dosya": "data/devletler.js",
    "t": "1444-01-19",
@@ -11893,6 +12260,21 @@
     "BALKAN-DOGU-0101"
    ],
    "gun": "Aralık 1446"
+  },
+  {
+   "kimlik": "m-024532",
+   "dosya": "data/devletler.js",
+   "t": "1450-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Amami Ōshima Ryukyu askerî denetiminde (fetih 1440larda; 1450de Koreli kazazedeler tanıklık etti).",
+   "b": "Amami Ōshima Ryukyu denetiminde",
+   "d": "Ryukyu, Amami Ōshima'yı 1440'larda ele geçirdi. 1450'de adaya düşen Koreli kazazedeler krallığın denetimine tanıklık etti."
   },
   {
    "kimlik": "m-024533",
@@ -12127,6 +12509,21 @@
    "yer": "Nancy"
   },
   {
+   "kimlik": "m-024728",
+   "dosya": "data/devletler.js",
+   "t": "1477-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Shō Shin tahta çıktı (1477-1526); krallık merkezî düzene ve geniş ada hâkimiyetine kavuştu.",
+   "b": "Şo Şin Ryukyu tahtına çıktı",
+   "d": "Şo Şin 1477'de 12 yaşında üçüncü kral oldu ve elli yıl hüküm sürdü. Merkezi Şuri olan krallığın toprağı kuzeyde Amami adalarından güneyde Yaeyama adalarına uzandı."
+  },
+  {
    "kimlik": "m-024729",
    "dosya": "data/devletler.js",
    "t": "1477-08-19",
@@ -12228,6 +12625,21 @@
    "yer": "Saluzzo"
   },
   {
+   "kimlik": "m-024794",
+   "dosya": "data/devletler.js",
+   "t": "1487-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Dayan Han dağılmış Moğol kanatlarını yeniden birleştirdi",
+   "b": "Dayan Han Moğol kabilelerini yeniden birleştirdi",
+   "d": "Hatun Manduhay'ın küçük yaşta tahta çıkardığı, Cengiz Han soyundan Batu Möngke Dayan Han, bağımsızlaşan Moğol beylerini yeniden merkeze bağladı. Karşısındaki en güçlü rakip İsmail 1486'dan önce yenilip öldü."
+  },
+  {
    "kimlik": "m-024799",
    "dosya": "data/devletler.js",
    "t": "1488-08-19",
@@ -12283,6 +12695,21 @@
    ],
    "eski_b": "Ahuitzotl'un orduları Zapotek-Miksek ittifakına saldırıp Guiengola'yı yaklaşık yedi ay kuşattı; kaynaklar savaşı 1497-1502 arasında tarihler, sonuç tartışmalıdır.",
    "b": "Ahuitzotl'un orduları Zapotek-Mixtek ittifakına saldırıp Guiengola'yı yaklaşık yedi ay kuşattı; kaynaklar savaşı 1497-1502 arasında tarihler, sonuç tartışmalıdır."
+  },
+  {
+   "kimlik": "m-024861",
+   "dosya": "data/devletler.js",
+   "t": "1500-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Ishigaki'de Oyake Akahachi ayaklanması çıktı; Shō Shin yaklaşık 3000 asker ve 46 gemiyle bastırdı, Sakishima adaları krallığa katıldı.",
+   "b": "Ryukyu, Yaeyama isyanını bastırdı",
+   "d": "Yaeyama'da Oyake Akahachi krallığa karşı ayaklandı. Şo Şin 1500'de isyanı bastırdı ve Yaeyama'yı krallığa bağladı; Kume adasının başrahibesi de sefere katıldı."
   },
   {
    "kimlik": "m-024909",
@@ -12553,6 +12980,21 @@
    "b": "Ergeme (Ermes) Muharebesi: Rus ordusu Livonya kuvvetlerini ezdi; Philipp Schall von Bell esir alınıp Moskova'da idam edildi."
   },
   {
+   "kimlik": "m-025291",
+   "dosya": "data/devletler.js",
+   "t": "1565-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Tsangpa hânedanı Rinpungpa'nın yerini aldı, Şigatse merkez oldu",
+   "b": "Tsang valileri Tibet'te iktidarı aldı",
+   "d": "Rinpung beylerinin Tsang valileri 1565'e gelindiğinde Tibet'in büyük bölümünü ele geçirmişti; Tsang kralları diye anıldılar."
+  },
+  {
    "kimlik": "m-025299",
    "dosya": "data/devletler.js",
    "t": "1565-09-12",
@@ -12740,6 +13182,21 @@
     "AMERIKA-0101"
    ],
    "eski_t": "1607-01-01"
+  },
+  {
+   "kimlik": "m-025497",
+   "dosya": "data/devletler.js",
+   "t": "1609-05-07",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Kral Shō Nei Satsuma'ya esir alınıp Kagoshima'ya, oradan Edo'ya götürüldü; yaklaşık iki yıl sonra serbest bırakıldı.",
+   "b": "Kral Şo Nei esir alınıp Japonya'ya götürüldü",
+   "d": "Kral Şo Nei, Şuri Kalesi'nin açılmasından sonra Satsuma'ya götürüldü. Ertesi yıl Shimazu Iehisa'nın yanında Sunpu'da Tokugawa Ieyasu'nun, Edo'da şogun Hidetada'nın huzuruna çıktı. Satsuma'ya bağlılık yemini ettikten sonra ülkesine dönmesine izin verildi."
   },
   {
    "kimlik": "m-025501",
@@ -14733,6 +15190,21 @@
    "b": "Kırım Harbi'nde Ömer Paşa'nın ordusu Megrelya'ya girdi ve Zugdidi'yi aldı; işgal Kasım-Aralık 1855'te sürdü."
   },
   {
+   "kimlik": "m-027627",
+   "dosya": "data/devletler.js",
+   "t": "1854-07-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Perry'nin dönüşünden sonra ABD ile Loochoo Anlaşması imzalandı; Ryukyu Batı devletleriyle antlaşma yapan ilk Doğu Asya yapılarından oldu.",
+   "b": "ABD ile Ryukyu arasında dostluk antlaşması imzalandı",
+   "d": "Amiral Perry ile Ryukyu Krallığı 11 Temmuz 1854'te antlaşma imzaladı. Ryukyu, gelen Amerikalılara iyi davranmayı, erzak, odun ve su sağlamayı kabul etti. Ardından 1855'te Fransa, 1859'da Hollanda ile de antlaşma yapıldı."
+  },
+  {
    "kimlik": "m-027635",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1855-01-01",
@@ -15131,6 +15603,21 @@
    "yer": "Griquatown, Kimberley"
   },
   {
+   "kimlik": "m-028006",
+   "dosya": "data/devletler.js",
+   "t": "1872-10-16",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Meiji hükûmeti tek taraflı olarak Ryukyu Krallığı'nı Ryukyu Hanlığı (han) ilan etti.",
+   "b": "Meiji hükûmeti Ryukyu Krallığı'nı hanlığa çevirdi",
+   "d": "Meiji hükûmeti Ryukyu'yu Japon toprağına katma yolunda ilk adımı attı: Kral Şo Tay'ı «Ryukyu hanı beyi» ilan edip Japon soyluları arasına aldı. Çin'le bağ sürdüğü için ülkenin kime ait olduğu tartışması bitmedi."
+  },
+  {
    "kimlik": "m-028012",
    "dosya": "data/devletler.js",
    "t": "1873-01-01",
@@ -15175,6 +15662,22 @@
    "d": "Kraliyet fermanı Altın Sahili ile Lagos’u Batı Afrika Yerleşimleri’nden ayırıp tek koloni yaptı. Akra ve kıyı ardı, Aşanti’nin aynı yıl yenilmesinden sonra bu idareye girdi.",
    "gun": "24 Temmuz 1874",
    "yer": "Altın Sahili"
+  },
+  {
+   "kimlik": "m-028060",
+   "dosya": "data/devletler.js",
+   "t": "1875-07-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_t": "1875-07-10",
+   "eski_b": "Japonya Ryukyu'ya Çin'e haraç ilişkisini kesmesini emretti.",
+   "b": "Japonya Ryukyu'nun Çin'le bağını kesmesini istedi",
+   "d": "Mayıs 1875'te Ryukyu işiyle görevlendirilen Matsuda Michiyuki temmuzda adaya geldi. Çin'e haraç gönderilmesinin ve Çin'den tanınma alınmasının yasaklanmasını, Meiji takviminin kullanılmasını ve Şo Tay'ın Tokyo'ya gelmesini istedi."
   },
   {
    "kimlik": "m-028065",
@@ -15532,6 +16035,21 @@
     "GIZLI-BORC-0101"
    ],
    "eski_t": "1888-11-28"
+  },
+  {
+   "kimlik": "m-028316",
+   "dosya": "data/devletler.js",
+   "t": "1889-02-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Meiji Anayasası kabul edildi",
+   "b": "Meiji Anayasası ilan edildi",
+   "d": "Japonya İmparatorluğu Anayasası 11 Şubat 1889'da ilan edildi, 29 Kasım 1890'da yürürlüğe girdi. Yedi bölüm ve 76 maddeden oluşuyor, Prusya anayasasını örnek alıyordu."
   },
   {
    "kimlik": "m-028341",
@@ -16011,6 +16529,24 @@
    "yer": "Svaziland"
   },
   {
+   "kimlik": "m-028687",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1904-08-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "İngiliz Younghusband seferi Lhasa'ya girdi",
+   "eski_dosya": "data/devletler.js",
+   "b": "İngiliz birlikleri Lhasa'ya girdi",
+   "d": "Tibetlilerle doğrudan ilişki kurmak isteyen İngiltere'nin Hindistan'dan gönderdiği, Younghusband'ın yönettiği silahlı heyet 3 Ağustos 1904'te Lhasa'ya vardı. 13. Dalay Lama Moğolistan'a kaçmıştı.",
+   "yer": "Lhasa"
+  },
+  {
    "kimlik": "m-028692",
    "dosya": "data/devletler.js",
    "t": "1904-10-24",
@@ -16096,6 +16632,22 @@
     "DOGU-ASYA2-0101"
    ],
    "d": "Urga'daki Budist önder Jebtsundamba Hutuktu, Qing'de devrim sürerken hükümdarlık unvanı aldı. Halha vangları ve zasakları ona bağlandı; Dış Moğolistan Qing'den ayrıldı."
+  },
+  {
+   "kimlik": "m-028813",
+   "dosya": "data/devletler.js",
+   "t": "1913-01-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_t": "1913-01-01",
+   "eski_b": "13. Dalai Lama Lhasa'ya döndü; Tibet fiilen bağımsız, Moğolistan'la karşılıklı bağımsızlık tanındı",
+   "b": "13. Dalay Lama Lhasa'ya döndü",
+   "d": "24 Haziran 1912'de Darjeeling'den yola çıkan 13. Dalay Lama 17 Ocak 1913'te Lhasa'ya ulaştı. Tibet 1913 başında bağımsızlığını ilan etti."
   },
   {
    "kimlik": "m-028824",
@@ -16330,6 +16882,18 @@
    "b": "İngilizler Berbera'ya çıkarma yapıp İngiliz Somalisi'ni geri almaya başladı."
   },
   {
+   "kimlik": "m-029688",
+   "dosya": "data/devletler.js",
+   "t": "1942-02-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "d": "Singapur'un İngiliz komutanı Percival, 15 Şubat 1942'de Japon komutanı Yamashita'ya koşulsuz teslim oldu. Hint, İngiliz ve Avustralya birliklerinden 64.000'den fazla asker teslim alındı; Malaya seferi böylece sona erdi."
+  },
+  {
    "kimlik": "m-029689",
    "dosya": "data/devletler.js",
    "t": "1942-02-23",
@@ -16341,6 +16905,21 @@
    ],
    "eski_b": "Ljubljana kenti dikenli telle çevrildi; tel halka 23 Şubat'ta saat 14'te kapandı ve girişçıkış kararnameyle sınırlandı (Yüksek Komiser Grazioli ve Gen. Robotti emriyle).",
    "b": "Ljubljana kenti dikenli telle çevrildi; tel halka 23 Şubat'ta saat 14'te kapandı ve giriş-çıkış kararnameyle sınırlandı (Yüksek Komiser Grazioli ve Gen. Robotti emriyle)."
+  },
+  {
+   "kimlik": "m-029690",
+   "dosya": "data/devletler.js",
+   "t": "1942-02-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Japonlar Timor'u ele geçirmiş oldu (Bali 18 Şubat'ta işgal edilmişti).",
+   "b": "Japonlar Timor'da Avustralya birliğini teslim aldı",
+   "d": "15 Şubat 1942'de Hollanda ve İngiliz kuvvetleri Sumatra'daki Palembang'dan çekildi, 18 Şubat gecesi Japonlar Bali'ye çıktı. Timor'daki Avustralya birliği 23 Şubat sabahı teslim oldu."
   },
   {
    "kimlik": "m-029703",
@@ -16367,6 +16946,21 @@
    ],
    "eski_b": "Slovenya Partizanları Ljubljana bölgesini kurtardı; il kaldırıldı (OZAK bitişi için kesin gün bulunamadı).",
    "b": "Slovenya Partizanları Ljubljana bölgesini kurtardı; il kaldırıldı."
+  },
+  {
+   "kimlik": "m-029915",
+   "dosya": "data/devletler.js",
+   "t": "1946-11-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Yeni Japonya Anayasası ilan edildi; imparator simgesel konuma indi, savaş hakkı reddedildi.",
+   "b": "Japonya Anayasası ilan edildi",
+   "d": "Japonya'nın yeni anayasası 3 Kasım 1946'da ilan edildi, 3 Mayıs 1947'de yürürlüğe girdi."
   },
   {
    "kimlik": "m-029951",
@@ -16421,6 +17015,22 @@
    "b": "Sultanlık kaldırıldı, kısa ömürlü bir cumhuriyet ilan edildi; sultanlık sonradan geri geldi"
   },
   {
+   "kimlik": "m-030280",
+   "dosya": "data/devletler.js",
+   "t": "1956-04-22",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_t": "1956-01-01",
+   "eski_b": "Dalai Lama başkanlığında Tibet Özerk Bölgesi Hazırlık Komitesi kuruldu.",
+   "b": "Tibet Özerk Bölgesi Hazırlık Komitesi kuruldu",
+   "d": "Dalay Lama'nın başında bulunduğu komite, Tibet'i Çin Halk Cumhuriyeti içinde özerk bölgeye dönüştürme hazırlığını üstlendi."
+  },
+  {
    "kimlik": "m-030303",
    "dosya": "data/devletler.js",
    "t": "1956-01-01",
@@ -16452,6 +17062,37 @@
    "d": "Fas aynı yıl bağımsız olmuştu. Yaklaşık otuz üç yıl süren uluslararası yönetim böylece sona erdi.",
    "gun": "29 Ekim 1956",
    "yer": "Tanca"
+  },
+  {
+   "kimlik": "m-030407",
+   "dosya": "data/devletler.js",
+   "t": "1959-03-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_b": "Lhasa'da Çin yönetimine karşı Tibet ayaklanması başladı; Dalay Lama Hindistan'a kaçtı.",
+   "b": "Lhasa'da Tibet ayaklanması başladı",
+   "d": "10 Mart 1959'da kalabalıklar, Dalay Lama'nın tek başına Çin karargâhına gitmesini engellemek için sarayının çevresinde toplandı. 17 Mart'ta saraya top atıldı, ertesi gün Dalay Lama kaçtı; 19 Mart'ta Lhasa'da çatışma başladı. Pekin 28 Mart'ta Tibet hükûmetini feshetti, Dalay Lama 31 Mart'ta Hindistan'a ulaştı."
+  },
+  {
+   "kimlik": "m-030412",
+   "dosya": "data/devletler.js",
+   "t": "1959-06-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_t": "1959-04-18",
+   "eski_b": "Hindistan'a ulaşan Dalai Lama On Yedi Madde Anlaşması'nı reddetti.",
+   "b": "Dalay Lama On Yedi Madde Anlaşması'nı reddetti",
+   "d": "Hindistan'a sığınan Dalay Lama, 20 Haziran 1959'da Mussoorie'deki basın toplantısında anlaşmayı tanımadığını açıkladı. Hindistan hükûmeti on gün sonra ayrı bir Tibet hükûmeti tanımadığını bildirdi."
   },
   {
    "kimlik": "m-030478",
@@ -17524,6 +18165,18 @@
    "yer": "Saumur, Quimper, Saint-Malo, Caen, Troyes, Orléans, Tours, Bourges, Angers, Le Mans, Poitiers, La Rochelle, Bayonne, Bordo, Dijon, Besançon, Toul, Nancy, Longwy, Dole, Melun, Fontainebleau, Vendôme, Auxerre, Verdun, Autun, Chalon-sur-Saône, Beaune, Belfort, Gex, Épinal, Lunéville, Bar-le-Duc, Douai"
   },
   {
+   "kimlik": "m-039267",
+   "dosya": "data/kronoloji_hollanda_b.js",
+   "t": "1942-01-11",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "d": "10-11 Ocak 1942 gecesi Japon askerleri Hollanda Doğu Hint Adaları'na girdi; 11 Ocak'ta Tarakan'a çıktılar ve Manado'yu hızla ele geçirdiler. 29 Ocak'ta Pontianak işgal edildi, 4 Şubat'ta Ambon'daki Avustralya garnizonu teslim oldu. Hollanda ordusu ilerleyişi durduramadı; sömürge 9 Mart'ta teslim oldu."
+  },
+  {
    "kimlik": "m-039277",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1944-08-25",
@@ -17781,11 +18434,13 @@
    "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
    "t": "1942-03-09",
    "alanlar": [
+    "d",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "DOGU-ASYA3-0101"
    ],
+   "d": "Java'daki Hollanda kuvvetlerinin teslimiyle (9 Mart 1942) Hollanda Doğu Hint Adaları 2 Eylül 1945'e dek sürecek Japon askerî işgaline girdi; egemenlik hukuken Hollanda'da kaldı. Dış adaların fiilî işgal günleri farklıdır (Borneo, Sulawesi, Timor Ocak–Şubat 1942; Yeni Gine Nisan 1942).",
    "yer": "Atapupu, Barito Hulu, Fakfak, Leti, Kisar, Wetar"
   },
   {
@@ -20374,6 +21029,25 @@
     "BIRLESIK16"
    ],
    "yer": "Turbat, Panjgur, Gwadar"
+  },
+  {
+   "kimlik": "m-944105",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1609-05-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "eski_t": "1609-01-01",
+   "eski_b": "Satsuma seferi Amami Adaları üzerinden Okinawa'ya ilerledi; Amami Satsuma yönetimine geçti",
+   "eski_dosya": "data/devletler.js",
+   "b": "Satsuma Amami adalarını Ryukyu'dan ayırdı",
+   "d": "Satsuma, Ryukyu'yu yenince Amami Ōshima, Kikai, Tokunoshima, Okinoerabu ve Yoron adalarını krallıktan ayırdı. Bu beş ada doğrudan Kagoşima hanının yönetimine geçti.",
+   "yer": "Naze (Amami Ōshima), Isen (Tokunoshima), Wadomari (Okinoerabu), Chabana (Yoron)"
   },
   {
    "kimlik": "m-945025",
@@ -26279,6 +26953,18 @@
    "yer": "Edo (Tokyo), Oki (Okinoshima)"
   },
   {
+   "kimlik": "m-991049",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1953-12-25",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Naze (Amami Ōshima), Isen, Wadomari, Chabana"
+  },
+  {
    "kimlik": "m-991052",
    "dosya": "data/kronoloji_sinir_ortadogu.js",
    "t": "1990-08-02",
@@ -27850,6 +28536,278 @@
    "yer": "Hotan"
   },
   {
+   "kimlik": "m-991840",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1918-08-16",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Japon birlikleri Sibirya seferinde Nikolayevsk'i işgal etti",
+   "d": "Bir Japon taburu 12 Ağustos 1918'de Vladivostok'a çıktı. 16 Ağustos'ta karaya çıkan Japon deniz piyadeleri Nikolayevsk'i işgal etti.",
+   "yer": "Nikolayevsk, Vladivostok"
+  },
+  {
+   "kimlik": "m-991841",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1920-02-29",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Nikolayevsk'teki Japon garnizonu teslim oldu",
+   "d": "Japon garnizonu 29 Şubat 1920'de teslim oldu. Şehir 27 Mayıs 1920'de yakıldı; Japon yardım kuvveti 3 Haziran'da ulaştı.",
+   "yer": "Nikolayevsk"
+  },
+  {
+   "kimlik": "m-991842",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1920-04-05",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Japon ordusu Vladivostok'u işgal etti",
+   "d": "4-5 Nisan 1920 gecesi Japon birlikleri Vladivostok'taki bütün stratejik noktaları ele geçirdi; 5 Nisan sabahı Nikolsk ve Habarovsk'a da saldırdı. General Oi bunu Rus silahlı gruplarının saldırısıyla gerekçelendirdi.",
+   "yer": "Vladivostok"
+  },
+  {
+   "kimlik": "m-991843",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1895-06-03",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Japon ordusu Keelung'u aldı",
+   "d": "Mayıs sonunda Tayvan'a çıkan Japon birlikleri dağ yollarından Keelung'a yürüdü; 3 Haziran sabahı başlayan saldırıda akşama dek bütün tabyaları susturdu. Aynı gün öğleyin, denizde yapılan törenle adanın egemenliği Japonya'ya devredildi.",
+   "yer": "Keelung"
+  },
+  {
+   "kimlik": "m-991844",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1941-12-23",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Wake Adası Japonların eline geçti",
+   "d": "Yaklaşık 450 ABD deniz piyadesinin savunduğu Wake, 11 Aralık 1941'deki ilk çıkarma girişimini püskürttü. Japonlar 23 Aralık'ta gece yarısından sonra karaya çıktı; garnizon yaklaşık on bir saat dayandıktan sonra teslim oldu.",
+   "yer": "Wake Adası"
+  },
+  {
+   "kimlik": "m-991845",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1683-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Batı Tibet Lhasa'ya bağlandı",
+   "d": "Moğol asıllı lama Ganden Tsewang, 1678-1683 yıllarındaki seferlerle Batı Tibet'i (Ngari) Lhasa yönetimi adına ele geçirdi. Savaşta karşı taraf Ladakh'tı.",
+   "yer": "Gar, Rutog"
+  },
+  {
+   "kimlik": "m-991846",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1727-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ile Tibet arasındaki sınır Bum La'da işaretlendi",
+   "d": "1727'de Batang'ın güneybatısındaki Bum La geçidine bir sınır taşı dikildi. Taşın batısı, Mançu imparatorunun üst egemenliğinde Dalay Lama'nın yönetimine verildi; doğusundaki Tibet beyleri Çin'e bağlı yarı bağımsız beyler sayıldı. Düzen yaklaşık iki yüzyıl sürdü.",
+   "yer": "Derge, Markam"
+  },
+  {
+   "kimlik": "m-991847",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1751-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Tibet'te Dalay Lama ve dört üyeli konsey yönetimi kuruldu",
+   "d": "1750'de Tibet'in son «kralı» öldürüldükten sonra yönetim Dalay Lama'ya ve dört bakanlı konseye geçti. Qing himayesi 1751'de son biçimini aldı ve bazı değişikliklerle 1912'ye dek sürdü."
+  },
+  {
+   "kimlik": "m-991848",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1793-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Qing, Tibet'teki ambanların yetkisini artırdı",
+   "d": "Gorkhaların Tibet'ten çıkarılmasından sonra 1793 fermanlarıyla Lhasa'daki iki Qing temsilcisi (amban) Dalay Lama ve Pançen Lama ile eş düzeye getirildi ve yönetimi gözetmekle görevlendirildi. Dalay Lama imparatora yalnız onlar aracılığıyla yazabilecekti. Sonraki imparatorlar döneminde Qing'in Tibet'teki gücü iyice zayıfladı."
+  },
+  {
+   "kimlik": "m-991849",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1904-09-07",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "İngiltere ile Tibet Lhasa Sözleşmesi'ni imzaladı",
+   "d": "Sözleşme 7 Eylül 1904'te Çin'le değil doğrudan Tibetlilerle imzalandı. Tibet, Gyantse ve Gartok'ta İngilizlere yeni pazarlar açmayı ve savaş tazminatı ödemeyi kabul etti. Younghusband'ın heyeti 23 Eylül sabahı Lhasa'dan ayrıldı.",
+   "yer": "Lhasa"
+  },
+  {
+   "kimlik": "m-991850",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1910-02-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Lhasa'yı işgal etti, Dalay Lama Hindistan'a kaçtı",
+   "d": "Çao Erh-feng'in birlikleri 1909 sonunda Çamdo, Draya ve Markam'ı aldı. Siçuan'dan gelen yaklaşık iki bin kişilik kol 12 Şubat 1910'da Lhasa'ya girdi; 13. Dalay Lama Hindistan'a kaçtı. 1910 yazında Çamdo, Draya ve Markam Çin ilçelerine dönüştürüldü.",
+   "yer": "Lhasa"
+  },
+  {
+   "kimlik": "m-991851",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1950-10-19",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Çin Halk Kurtuluş Ordusu Çamdo'yu aldı",
+   "d": "Çin kuvvetleri 7 Ekim 1950'de Doğu Tibet'e girdi ve 19 Ekim'de Çamdo'yu aldı.",
+   "yer": "Çamdo"
+  },
+  {
+   "kimlik": "m-991852",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1918-04-30",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Tibetliler Çamdo'yu Çin'den geri aldı",
+   "d": "Aylarca süren kuşatmanın sonunda Çamdo'daki Çin garnizonunun komutanı General Peng, Nisan 1918 sonunda teslim oldu. Garnizonun yarısından fazlası çatışmada ya da hastalıktan ölmüştü. Binlerce Çinli esir Lhasa'ya götürüldü, sonra Hindistan üzerinden ülkesine gönderildi.",
+   "yer": "Çamdo, Derge, Markam"
+  },
+  {
+   "kimlik": "m-991853",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1912-08-20",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Moğollar Kobdo'yu Çin'den aldı",
+   "d": "Prens Damdin Surun komutasındaki Moğol ordusu Ağustos 1912'de Kobdo'ya girdi. Çin valisi az sayıda askerle direndi; çatışma şehirde geçti, kale teslim oldu. Şehir yağmalandı ve yıkıldı, 200 Çinli öldürüldü. Vali ve sağ kalanlar Rus birliklerince Koş-Agaç'a götürüldü.",
+   "gun": "Ağustos 1912",
+   "yer": "Kobdo, Ölgiy, Uvs havzası"
+  },
+  {
+   "kimlik": "m-991854",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1909-12-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Qing birlikleri Çamdo ve Markam'ı aldı",
+   "d": "1909'un sonuna doğru birkaç bin Çin askeri Batang ve Derge'de toplandı. Kısa süre sonra önce Çamdo, ardından Draya ve Markam çatışmasız işgal edildi; yerel Tibet birlikleri dağıldı.",
+   "gun": "1909 sonu",
+   "yer": "Çamdo, Markam"
+  },
+  {
+   "kimlik": "m-991855",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1942-02-10",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "yeni": true,
+   "b": "Japonlar Makassar'a çıktı",
+   "d": "Japonlar Borneo ve Celebes'i ele geçirmeyi sürdürdü. 6 Şubat 1942'de Borneo'nun doğu kıyısındaki Samarinda ellerindeydi; 10 Şubat'ta Celebes'teki Makassar'a çıktılar, 13 Şubat'ta Bancarmasin'i aldılar.",
+   "yer": "Samarinda, Makassar, Bancarmasin"
+  },
+  {
    "kimlik": "m-992701",
    "dosya": "data/kronoloji_cok_cezayir.js",
    "t": "1836-01-13",
@@ -28481,6 +29439,48 @@
      "t": "1910-08-29",
      "ust": "meiji-japonya",
      "kaynak": "kotobank.jp/word/日韓保護条約 (改訂新版 世界大百科事典) (01.01.2027 okundu): «1905年11月17日に締結した条約…この条約によって韓国は日本の〈保護国〉とされ»"
+    }
+   ]
+  },
+  {
+   "kunye": "ryukyu",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1609-05-04",
+     "t": "1868-01-03",
+     "ust": "edo-bakufu",
+     "tur": "himaye",
+     "yazi": "Satsuma'ya ve Çin'e bağlı",
+     "kaynak": "kotobank.jp/word/琉球処分 (日本大百科全書; 01.01.2027 okundu): Satsuma doğrudan yönetici, Çin'le haraç ve kral tanıma ilişkisi sürdü; «日支両属» · kotobank.jp/word/沖縄 (改訂新版 世界大百科事典; 01.01.2027 okundu): «1609年薩摩藩に征服されてからのちも中国との通交は持続し，日中両属の形が続いた» · süzeren Edo şogunluğunun hanı Satsuma'dır; şogunluk ona izin verdi"
+    },
+    {
+     "f": "1868-01-03",
+     "t": "1879-03-27",
+     "ust": "meiji-japonya",
+     "tur": "himaye",
+     "yazi": "Japonya'ya bağlı",
+     "kaynak": "kotobank.jp/word/琉球処分 (日本大百科全書; 01.01.2027 okundu): 1871'de Kagoşima idaresine, 1872'de Ryukyu hanı; 1875'te Çin'e haraç yasaklandı, 27 Mart 1879'da ilga"
+    }
+   ]
+  },
+  {
+   "kunye": "tibet-ganden-phodrang",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "5. Dalay Lama'nın Moğol Güşi Han'ın desteğiyle kurduğu Budist din yönetimi. 1720'de Qing himayesine girdi, içişlerinde özerk kaldı. Qing'in 1912'de yıkılmasından sonra fiilen bağımsız yaşadı, 1951 anlaşmasıyla Çin Halk Cumhuriyeti'ne bağlandı; Lhasa hükûmeti 1959'da feshedildi.",
+   "tabi": [
+    {
+     "f": "1720-09-24",
+     "t": "1912-02-12",
+     "ust": "qing-hanedani",
+     "tur": "himaye",
+     "yazi": "Qing himayesinde",
+     "kaynak": "L. Petech, China and Tibet in the Early XVIIIth Century (archive.org tam metin; 01.01.2027 okundu), s. 260 «the organization of the protectorate took its final shape … till its end in 1912»; Snellgrove & Richardson, A Cultural History of Tibet (1968; archive.org a-cultural-history-of-tibet; 01.01.2027 okundu): «technically the overlord of Tibet; the relationship was based on no treaty»; E. Teichman, Travels of a Consular Officer in Eastern Tibet (Cambridge UP, 1922; 01.01.2027 okundu): «as far as its internal affairs were concerned, an autonomous State»"
     }
    ]
   },
@@ -29666,6 +30666,15 @@
    "kalan": "m-008572"
   },
   {
+   "kimlik": "m-008506",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1354-01-01",
+   "b": "Tibet (Phagmodrupa · Rinpungpa · Tsangpa) egemenliğine geçti — Yarlung",
+   "kalan": "m-008505"
+  },
+  {
    "kimlik": "m-008532",
    "dal": [
     "DOGU-ASYA-0101"
@@ -30377,6 +31386,15 @@
    "kalan": "m-038876"
   },
   {
+   "kimlik": "m-013307",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1720-09-24",
+   "b": "Qing kuvvetleri Lhasa'ya girdi — Tibet himayeye alındı",
+   "kalan": "m-013309"
+  },
+  {
    "kimlik": "m-013607",
    "dal": [
     "BIRLESIK16"
@@ -30962,6 +31980,15 @@
    "t": "1948-02-04",
    "b": "Seylan/Sri Lanka Dambadeniya'yi İngiliz Seylanı'dan devraldı — Dambadeniya",
    "kalan": "m-018552"
+  },
+  {
+   "kimlik": "m-018597",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1951-05-23",
+   "b": "Çin Halk Cumhuriyeti egemenliğine geçti — Yarlung",
+   "kalan": "m-018596"
   },
   {
    "kimlik": "m-018613",
@@ -31603,6 +32630,15 @@
    "kalan": "m-624002"
   },
   {
+   "kimlik": "m-023982",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1354-01-01",
+   "b": "Cangçub Gyaltsen, Sakya-Yuan düzenini devirip Phagmodrupa yönetimini kurdu",
+   "kalan": "m-008505"
+  },
+  {
    "kimlik": "m-023989",
    "dal": [
     "BIRLESIK16"
@@ -32215,6 +33251,24 @@
    "kalan": "m-009447"
   },
   {
+   "kimlik": "m-024453",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1429-01-01",
+   "b": "Shō Hashi, üç Okinawa krallığını birleştirdi",
+   "kalan": "m-009451"
+  },
+  {
+   "kimlik": "m-024458",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1429-01-01",
+   "b": "Chuzan, güneydeki Nanzan'ı da fethedip Shō Hashi önderliğinde Ryukyu Krallığı'nı kurdu",
+   "kalan": "m-009451"
+  },
+  {
    "kimlik": "m-024465",
    "dal": [
     "BIRLESIK16"
@@ -32330,6 +33384,15 @@
    "t": "1443-04-25",
    "b": "Papa IV. Eugenius Oddantonio da Montefeltro'yu Urbino dükü yapar.",
    "kalan": "m-009601"
+  },
+  {
+   "kimlik": "m-024545",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1449-09-01",
+   "b": "Tumu'da Oyratlar Ming imparatorunu esir aldı",
+   "kalan": "m-009662"
   },
   {
    "kimlik": "m-024553",
@@ -33565,6 +34628,15 @@
    "kalan": "m-012294"
   },
   {
+   "kimlik": "m-025617",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1635-01-01",
+   "b": "Ligdan Han'ın ölümünden sonra oğlu Ejei, Yuan mührüyle Mançulara teslim oldu",
+   "kalan": "m-012343"
+  },
+  {
    "kimlik": "m-025625",
    "dal": [
     "DOGU-ASYA-0101"
@@ -33599,6 +34671,24 @@
    "t": "1640-03-13",
    "b": "Hollandalılar Galle Kalesi'ni Portekiz'den aldı",
    "kalan": "m-025643"
+  },
+  {
+   "kimlik": "m-025657",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1642-01-01",
+   "b": "5. Dalai Lama, Güşi Han'ın askerî desteğiyle Tibet'in tek hâkimi oldu",
+   "kalan": "m-012416"
+  },
+  {
+   "kimlik": "m-025663",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1642-01-01",
+   "b": "Hoşut lideri Gûşi Han Tsangpa'yı devirip iktidarı V. Dalai Lama'ya verdi",
+   "kalan": "m-012416"
   },
   {
    "kimlik": "m-025669",
@@ -33950,6 +35040,15 @@
    "t": "1717-10-01",
    "b": "Kral Pamheiba (Garibaniwaz), Vaişnavist Hinduizm'e resmen geçip bunu krallığın resmî dini ilan etti; yerli Meitei inanç geleneklerine (Sanamahizm) karşı saray içi dirençle karşılaştı",
    "kalan": "m-013264"
+  },
+  {
+   "kimlik": "m-026074",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1720-09-24",
+   "b": "Qing orduları Cungarları kovup Tibet'i himayesine aldı",
+   "kalan": "m-013309"
   },
   {
    "kimlik": "m-026080",
@@ -35599,6 +36698,15 @@
    "kalan": "m-028711"
   },
   {
+   "kimlik": "m-028726",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1905-09-05",
+   "b": "Rus-Japon Savaşı'nı kazanarak büyük güç statüsü kazandı",
+   "kalan": "m-016689"
+  },
+  {
    "kimlik": "m-028757",
    "dal": [
     "BIRLESIK16"
@@ -35678,6 +36786,15 @@
    "t": "1912-02-12",
    "b": "Son imparator Puyi tahttan feragat etti, Çin Cumhuriyeti ilan edildi",
    "kalan": "m-016825"
+  },
+  {
+   "kimlik": "m-028829",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1912-11-01",
+   "b": "Dış Moğolistan ve Tibet fiilî bağımsızlıklarını ilân etti",
+   "kalan": "m-016872"
   },
   {
    "kimlik": "m-028836",
@@ -35957,6 +37074,24 @@
    "t": "1940-11-30",
    "b": "Japonya Nanjing hükûmetini tanıdı; Japonya-Mançukuo-Çin ortak bildirisiyle resmî ilişkiler kuruldu (Temel İlişkiler Antlaşması).",
    "kalan": "m-018143"
+  },
+  {
+   "kimlik": "m-029687",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1942-01-02",
+   "b": "Japon kuvvetleri direnişsiz Manila'ya girdi; Filipinler'in Japon askerî işgali başladı (Bataan 9 Nisan, Corregidor 6 Mayıs 1942'de düştü).",
+   "kalan": "m-018233"
+  },
+  {
+   "kimlik": "m-029692",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1942-03-09",
+   "b": "Korgeneral Hein ter Poorten Java'daki Hollanda/Müttefik kuvvetlerini (yaklaşık 20.000 asker) teslim etti; Hollanda Doğu Hint Adaları Japon askerî idaresine girdi.",
+   "kalan": "m-018244"
   },
   {
    "kimlik": "m-029717",
@@ -36344,6 +37479,15 @@
    "t": "1959-03-28",
    "b": "Başbakan Zhou Enlai'nin Devlet Konseyi emriyle eski Tibet yerel hükûmeti (Kashag) feshedildi, yetkiler Hazırlık Komitesi'ne devredildi.",
    "kalan": "m-018640"
+  },
+  {
+   "kimlik": "m-030413",
+   "dal": [
+    "DOGU-ASYA3-0101"
+   ],
+   "t": "1959-04-29",
+   "b": "Dalai Lama sürgünde Kashag'ı yeniden kurdu (Hindistan).",
+   "neden": "kalan yok: yalnız Vikipedi aynası; metni borçta (B-DOGUASYA3-0101-12)"
   },
   {
    "kimlik": "m-030463",

@@ -409,6 +409,8 @@ KRONOLOJI_BOSLUK1219_D	1886-10-07	Kölelik Küba'da kesin olarak kaldırıldı	k
 KRONOLOJI_BOSLUK1219_E	0268-01-01	Cezîme el-Ebraş Tedmür Kraliçesi Zenobia tarafından öldürüldü; Tenûh yurdu Lahmîler'e geçti	'TENÛH' md., E. Azizova, c. 40, s. 468-469 (AÇILDI) — 'Cezîme'nin Zenobia tarafından öldürülmesinden sonra ... Lahmîler'
 KRONOLOJI_CIN	1402-07-13	Jingnan seferi bitti — Zhu Di Nanjing'e girdi	açıldı, okundu): 建文四年六月 «乙丑…至金川門，穀王橞、李景隆等開門納王，都城遂陷» → 乙丑 = Jülyen 1402-07-13
 KRONOLOJI_CIN	1402-07-17	Zhu Di Yongle unvanıyla tahta çıktı	açıldı, okundu): 建文四年六月 «己巳…詣奉天殿即皇帝位» → 己巳 = Jülyen 1402-07-17
+KRONOLOJI_CIN	1449-09-01	Tumu Muharebesi: Oyratlar Ming imparatorunu esir aldı	01.01.2027 okundu): «In 1449 Esen Taishi entered China with 20,000 cavalry … the emperor was taken prisoner»
+KRONOLOJI_CIN	1449-09-01	Tumu Muharebesi: Oyratlar Ming imparatorunu esir aldı	okundu): 1449, 8. ayın 15'i
 KRONOLOJI_CIN	1521-05-27	Jiajing İmparatoru tahta çıktı	açıldı, okundu): Zhengde 16. yıl 3. ay «丙寅，武宗崩»
 KRONOLOJI_CIN	1616-02-17	Nurhaci "Sonraki Jin"i (Qing'in öncülü) ilan etti	01.01.2027 okundu): «天命元年丙辰春正月壬申朔，上卽位，建元天命，定國號曰金»
 KRONOLOJI_CIN	1799-02-07	Qianlong (Taishang Huang) öldü; Jiaqing fiilen tek başına yönetime geçti	açıldı, okundu): «四年正月壬戌崩，壽八十有九»
@@ -1128,8 +1130,11 @@ KRONOLOJI_COK_INCE_BATI_AFRIKA	1900-01-01	Yaa Asantewaa savaşı — Aşantiler 
 KRONOLOJI_COK_INCE_DG_AFRIKA	1884-01-01	Portekiz birlikleri Angola'dan Lunda topraklarına girdi	okundu 1.01.2027), s. 189: Mushidi’nin ayaklanması 1905-1909
 KRONOLOJI_COK_INCE_GD_ASYA	1862-06-05	Saigon Antlaşması — Fransa Cochinchina'nın üç eyaletini aldı	birincil metin neşri
 KRONOLOJI_COK_INCE_GD_ASYA	1862-06-05	Saigon Antlaşması — Fransa Cochinchina'nın üç eyaletini aldı	okundu), «Cochinchine, Vietnam, traité de Saigon, 1862» sayfası (tarih listesi)
-KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi	kotobank.jp/word/琉球征服 (改訂新版 世界大百科事典) (01.01.2027 okundu): «09年3月樺山久高を大将に3000余を出兵。4月1日尚寧が降伏，同4日首里城を開城した»
-KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti — Krallık Japon ve Çin çifte tâbiliğine girdi	01.01.2027): 慶長14年4月1日 = 1609-05-04
+KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti, krallık Japonya'ya ve Çin'e birden bağlandı	kotobank.jp/word/琉球 (百科事典マイペディア
+KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti, krallık Japonya'ya ve Çin'e birden bağlandı	01.01.2027 okundu): «与論，沖之永良部（おきのえらぶ），徳之島，奄美大島，喜界の5島を琉球の版図から割譲させた»
+KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti, krallık Japonya'ya ve Çin'e birden bağlandı	kotobank.jp/word/琉球征服 (改訂新版 世界大百科事典) (01.01.2027 okundu): «09年3月樺山久高を大将に3000余を出兵。4月1日尚寧が降伏，同4日首里城を開城した»
+KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti, krallık Japonya'ya ve Çin'e birden bağlandı	01.01.2027): 慶長14年4月1日 = 1609-05-04
+KRONOLOJI_COK_INCE_GD_ASYA	1942-03-09	Hollanda Doğu Hint Adaları Japonya'ya teslim oldu	01.01.2027 okundu): «On March 9, 1942, the Netherlands Indies government surrendered»
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1576-08-01	Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması	beş adamın kaybı
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1576-08-01	Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması	yakalanan İnuk'un Londra'da ölümü
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1870-07-15	Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi	devir "15 July 1870"
@@ -2142,6 +2147,7 @@ KRONOLOJI_HOLLANDA_B	1806-01-08	Blaauwberg Muharebesi: İngilizler Kap'ta Batav 
 KRONOLOJI_HOLLANDA_B	1830-01-01	Van den Bosch Java'ya vali olarak geldi: Kültür Sistemi (Cultivation System) başladı	he made him governor general and sent him to Java in 1830.»
 KRONOLOJI_HOLLANDA_B	1830-01-01	Van den Bosch Java'ya vali olarak geldi: Kültür Sistemi (Cultivation System) başladı	«in 1870 passed an agrarian and land reform law ... This in effect ended the system»
 KRONOLOJI_HOLLANDA_B	1873-01-01	Aceh Savaşı başladı: Hollanda Hint Adaları ordusu Banda Aceh'e saldırdı, Köhler öldü	and in March 1873 the government of Batavia declared war upon Achin ... A Dutch force landed at Achin in April 1873»
+KRONOLOJI_HOLLANDA_B	1942-01-11	Japonya Hollanda Doğu Hint Adaları'na saldırdı	01.01.2027 okundu), 11, 29, 30 Ocak ve 4 Şubat
 KRONOLOJI_HOLLANDA_B	1947-03-25	Linggadjati Anlaşması imzalandı: Cumhuriyet, Hollanda'nın eklediği açıklamayı tanımadı	«15 nov ontwerp-akkoord van Linggadjati» (1946)
 KRONOLOJI_HOLLANDA_B	1948-12-18	İkinci polis harekâtı (Operatie Kraai): Cumhuriyet liderleri tutuklandı	gevangenneming republikeinse leiders»
 KRONOLOJI_HOLLANDA_C	1623-02-23	Amboina'da 'komplo' ortaya çıkarıldı: Hollandalılar İngiliz tüccarları tutukladı, Towerson ve dokuz kişi sonradan idam edildi	«condemned the said Japanese and others English to the number of ten to be put to death ... pardoning four other accompl
@@ -3051,6 +3057,16 @@ KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1945-09-02	Japonya'nın genel teslimi: Kuril ad
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1946-02-02	SSCB Yüksek Sovyeti Divanı kararnamesiyle Kuril adaları ve Güney Sahalin RSFSR'ye katıldı	akademik teyit aranacak
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1968-06-26	ABD, Ogasawara ve Volkan (Iwo Jima) adalarının yönetimini Japonya'ya iade etti	nippon.com, 'Ogasawara Islands: 50 Years After Reversion' (2018, ikincil)
 KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1919-06-28	Versay Antlaşması (md. 119, md. 156): Almanya Pasifik adaları ve Kiaochow (Qingdao) üzerindeki haklarından vazgeçti; Japon işgali (1914) hukuken Japon yönetimine döndü	«ARTICLE 156. Germany renounces, in favour of Japan, all her rights, title and privileges particularly those concerning 
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1942-03-09	Hollanda Doğu Hint Adaları Japon askerî işgaline girdi: Atapupu, Barito Hulu, Fakfak ve öteki adalar	01.01.2027 okundu): «On March 9, 1942, the Netherlands Indies government surrendered»
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1918-08-16	Japon birlikleri Sibirya seferinde Nikolayevsk'i işgal etti	01.01.2027 okundu)
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1920-02-29	Nikolayevsk'teki Japon garnizonu teslim oldu	01.01.2027 okundu)
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1920-04-05	Japon ordusu Vladivostok'u işgal etti	01.01.2027 okundu)
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1941-12-23	Wake Adası Japonların eline geçti	01.01.2027 okundu)
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1941-12-23	Wake Adası Japonların eline geçti	01.01.2027 okundu), 11 ve 23 Aralık 1941
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1609-05-04	Satsuma Amami adalarını Ryukyu'dan ayırdı	kotobank.jp/word/琉球 (百科事典マイペディア
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1609-05-04	Satsuma Amami adalarını Ryukyu'dan ayırdı	01.01.2027 okundu): «与論，沖之永良部（おきのえらぶ），徳之島，奄美大島，喜界の5島を琉球の版図から割譲させた»
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1609-05-04	Satsuma Amami adalarını Ryukyu'dan ayırdı	kotobank.jp/word/奄美諸島 ve 与論島 (01.01.2027 okundu)
+KRONOLOJI_SINIR_ADALAR_DOGU_ASYA	1942-02-10	Japonlar Makassar'a çıktı	01.01.2027 okundu), 6, 10 ve 13 Şubat 1942
 KRONOLOJI_SINIR_AFRIKA	1920-12-17	Milletler Cemiyeti Konseyi Güneybatı Afrika'yı Güney Afrika Birliği'ne C-tipi manda olarak verdi	«Namibia gains independence from South Africa» (21 Mart 1990)
 KRONOLOJI_SINIR_AFRIKA	1920-12-17	Milletler Cemiyeti Konseyi Güneybatı Afrika'yı Güney Afrika Birliği'ne C-tipi manda olarak verdi	künye guneybati-afrika-mandasi kaynağı: manda metni (AALCO) «Made at Geneva on the 17th day of December, 1920»
 KRONOLOJI_SINIR_AFRIKA	1922-07-20	Milletler Cemiyeti Konseyi Tanganyika'nın İngiliz B-mandasını onayladı	genel Milletler Cemiyeti mandate kronolojisi (20 Temmuz 1922) — ikinci bağımsız kaynakla TEYİT edilmedi
@@ -3391,10 +3407,14 @@ KRONOLOJI_SINIR_ASYA	1371-03-15	Yuan valisi Liu Yi Liaodong'u Ming'e teslim etti
 KRONOLOJI_SINIR_ASYA	1336-01-01	Harihara ve Bukka, Tuğluk yönetimine karşı Vijayanagara devletini kurdu	yıl künyeden: R. Sewell, A Forgotten Empire
 KRONOLOJI_SINIR_ASYA	1336-01-01	Harihara ve Bukka, Tuğluk yönetimine karşı Vijayanagara devletini kurdu	gün teyitsiz]
 KRONOLOJI_SINIR_ASYA	1351-01-01	Ayutthaya Krallığı kuruldu, Sukhothai'nin bölgesel üstünlüğü sarsıldı	ve 'By an unusual coincidence, 1350 saw ... the accession of Ramadhipati, the founder of Ayutthaya, the unifier of the c
+KRONOLOJI_SINIR_ASYA	1354-01-01	Phagmodrupa Tibet'in yönetimini ele geçirdi	açıldı, okundu): «in 1354 he triumphed over all his enemies, even attacking and occupying Sa-skya itself»
+KRONOLOJI_SINIR_ASYA	1354-01-01	Phagmodrupa Tibet'in yönetimini ele geçirdi	kronoloji: «1358 Byang-chub rGyal-mtshan of Phag-mo-gru (1302-1364) formally takes over power from Sa-skya.»
 KRONOLOJI_SINIR_ASYA	1552-01-01	Hasanüddin Demak'tan ayrıldı, Bentem bağımsız sultanlık oldu	onun döneminde bağımsız oldu
 KRONOLOJI_SINIR_ASYA	1856-03-24	Nepal–Tibet savaşı antlaşmayla bitti: Tibet yıllık vergi ödemeyi kabul etti	bu dalda okunmadı)
 KRONOLOJI_SINIR_ASYA	1859-04-20	Lizbon Antlaşması: Timor’da ilk Hollanda–Portekiz sınırı	gün: Marques dos Santos, O sistema jurídico de Timor-Leste (FD-ULisboa
 KRONOLOJI_SINIR_ASYA	1864-06-16	Rus ordusu Evliya-Ata'yı hücumla aldı — kale Hokand Hanlığı'ndan çıktı	içindekiler)
+KRONOLOJI_SINIR_ASYA	1920-07-03	Japonya kuzey Sahalin'i işgal edeceğini ilan etti	kotobank.jp/word/尼港事件 (改訂新版 世界大百科事典
+KRONOLOJI_SINIR_ASYA	1920-07-03	Japonya kuzey Sahalin'i işgal edeceğini ilan etti	01.01.2027 okundu): «日本政府は7月3日，同事件の解決の保障として北樺太の占領を宣言し同地への出兵が行われた»
 KRONOLOJI_SINIR_ASYA	1675-01-01	Şivâcî Kolhapûr'u (ve Ponda'yı) Bîcâpûr'dan alıp Maratha egemenliğine kattı	«Bahlol Khan … (in June 1673) took post at Kolhapur»
 KRONOLOJI_SINIR_ASYA	1463-01-01	Gürcü Krallığı parçalanırken Svaneti ayrı bir prenslik hâline geldi	atlas künyesi «svaneti»
 KRONOLOJI_SINIR_ASYA	1074-01-01	Kars 1074'te Gürcü Krallığı'na bağlıydı	kayıttaki alıntıdan)
@@ -3420,6 +3440,26 @@ KRONOLOJI_SINIR_ASYA	1658-05-11	Qing ordusu Chongqing’i aldı	juan 236 (Li Guo
 KRONOLOJI_SINIR_ASYA	1758-10-28	Hotan Qing’e teslim oldu	«壬子，烏什城降»
 KRONOLOJI_SINIR_ASYA	1647-12-26	Yang Zhan Chengdu’yu Qing’den geri aldı	12. ay: «展兵長驅至成都… 展復成都»
 KRONOLOJI_SINIR_ASYA	1652-11-01	Liu Wenxiu Chengdu’yu geri aldı	10. aydaki Baoning yenilgisinden sonra «文秀以兵戍成都、連昌、雅州、黎州、瀘州、敘州»
+KRONOLOJI_SINIR_ASYA	1683-01-01	Batı Tibet Lhasa'ya bağlandı	01.01.2027 okundu): «who had conquered mNa’-ris for Tibet in 1678-1683»
+KRONOLOJI_SINIR_ASYA	1683-01-01	Batı Tibet Lhasa'ya bağlandı	dipnot: Tibetan-Ladakhi-Mughal war 1681-1683
+KRONOLOJI_SINIR_ASYA	1683-01-01	Batı Tibet Lhasa'ya bağlandı	01.01.2027 okundu): 1684 Ladakh savaşı
+KRONOLOJI_SINIR_ASYA	1727-01-01	Qing ile Tibet arasındaki sınır Bum La'da işaretlendi	01.01.2027 okundu), s. 2-3
+KRONOLOJI_SINIR_ASYA	1751-01-01	Tibet'te Dalay Lama ve dört üyeli konsey yönetimi kuruldu	01.01.2027 okundu), s. 260 ve yönetici listesi: «Dalai-Lama with council of four bka’-blon 1751-1951»
+KRONOLOJI_SINIR_ASYA	1793-01-01	Qing, Tibet'teki ambanların yetkisini artırdı	01.01.2027 okundu), s. 7
+KRONOLOJI_SINIR_ASYA	1904-08-03	İngiliz birlikleri Lhasa'ya girdi	01.01.2027 okundu), II. bölüm
+KRONOLOJI_SINIR_ASYA	1904-09-07	İngiltere ile Tibet Lhasa Sözleşmesi'ni imzaladı	icj.org
+KRONOLOJI_SINIR_ASYA	1904-09-07	İngiltere ile Tibet Lhasa Sözleşmesi'ni imzaladı	01.01.2027 okundu), belge 3: «Signed at Lhasa, September 7, 1904»
+KRONOLOJI_SINIR_ASYA	1904-09-07	İngiltere ile Tibet Lhasa Sözleşmesi'ni imzaladı	01.01.2027 okundu)
+KRONOLOJI_SINIR_ASYA	1904-09-07	İngiltere ile Tibet Lhasa Sözleşmesi'ni imzaladı	01.01.2027 okundu), s. 325
+KRONOLOJI_SINIR_ASYA	1910-02-12	Qing ordusu Lhasa'yı işgal etti, Dalay Lama Hindistan'a kaçtı	01.01.2027 okundu), s. 27-30
+KRONOLOJI_SINIR_ASYA	1910-02-12	Qing ordusu Lhasa'yı işgal etti, Dalay Lama Hindistan'a kaçtı	01.01.2027 okundu)
+KRONOLOJI_SINIR_ASYA	1912-12-01	Çin birlikleri Lhasa'dan çıkarıldı, Tibet fiilen bağımsız oldu	01.01.2027 okundu)
+KRONOLOJI_SINIR_ASYA	1912-12-01	Çin birlikleri Lhasa'dan çıkarıldı, Tibet fiilen bağımsız oldu	01.01.2027 okundu): «1913 Eviction of Chinese from Tibet»
+KRONOLOJI_SINIR_ASYA	1950-10-19	Çin Halk Kurtuluş Ordusu Çamdo'yu aldı	icj.org
+KRONOLOJI_SINIR_ASYA	1950-10-19	Çin Halk Kurtuluş Ordusu Çamdo'yu aldı	01.01.2027 okundu), kronoloji: «October 19, 1950. Chamdo is captured»
+KRONOLOJI_SINIR_ASYA	1918-04-30	Tibetliler Çamdo'yu Çin'den geri aldı	01.01.2027 okundu), s. 54-56
+KRONOLOJI_SINIR_ASYA	1912-08-20	Moğollar Kobdo'yu Çin'den aldı	01.01.2027 okundu), s. 117, 222
+KRONOLOJI_SINIR_ASYA	1909-12-01	Qing birlikleri Çamdo ve Markam'ı aldı	01.01.2027 okundu), s. 26, 115
 KRONOLOJI_SINIR_ASYA3_1024	-0840-01-01	Zhou'da Gonghe naipliği başladı: Kral Li Haojing çevresinden Zhi'ye kaçtı, devleti ileri gelenler yönetti	tablo önsözü «厲王遂奔于彘，亂自京師始，而共和行政焉»
 KRONOLOJI_SINIR_ASYA3_1024	-0402-01-01	Zhou Kralı Weilie Han hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri	tablo satırları MÖ yıl başlığı taşır): MÖ 403 satırı «魏、韓、趙始列為諸侯», Han sütunu «六。初為侯。»
 KRONOLOJI_SINIR_ASYA3_1024	-0402-01-01	Zhou Kralı Weilie Wei hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri	tablo satırları MÖ yıl başlığı taşır): MÖ 403 satırı «魏、韓、趙始列為諸侯», Wei sütunu «二十二。初為侯。»
@@ -3494,6 +3534,7 @@ KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1950-01-01	Sipsòng Panna krallığı ortadan k
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1950-01-01	Sipsòng Panna krallığı ortadan kaldırıldı: Chiang Hung (Jinghong) tam olarak Çin Halk Cumhuriyeti idaresine girdi	s. 259: Çin'in doğrudan idare denemesi 1729'da başladı
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1950-01-01	Sipsòng Panna krallığı ortadan kaldırıldı: Chiang Hung (Jinghong) tam olarak Çin Halk Cumhuriyeti idaresine girdi	«Ke Shuxun ... stationed at the capital Chiang Rung (Jinghong)» 1913'te, ancak «Ke found it impossible to directly gover
 KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1950-01-01	Sipsòng Panna krallığı ortadan kaldırıldı: Chiang Hung (Jinghong) tam olarak Çin Halk Cumhuriyeti idaresine girdi	s. 257: son hükümdar Cao Mòm Kham Lü (Dao Shixun) 1947-1950
+KRONOLOJI_SINIR_ASYA_ZINCIR_1024	1895-06-03	Japon ordusu Keelung'u aldı	01.01.2027 okundu), s. 84-86
 KRONOLOJI_SINIR_AVRUPA_BATI	1650-09-13	Dunbar Muharebesi: Cromwell'in zaferi güney İskoçya'yı açtı	«He marched unopposed to Edinburgh and captured the city by December 1650.»
 KRONOLOJI_SINIR_AVRUPA_BATI	1650-09-13	Dunbar Muharebesi: Cromwell'in zaferi güney İskoçya'yı açtı	3 Ocak 1651) teslim oldu
 KRONOLOJI_SINIR_AVRUPA_BATI	1810-07-09	Hollanda Krallığı Fransa’ya ilhak edildi (Rambouillet Kararnamesi)	ikincil
@@ -4039,10 +4080,10 @@ KRONOLOJI_SINIR_DOGU_500_1281	0647-01-01	Kannauj: Harşa'nın ölümü, imparato
 KRONOLOJI_SINIR_DOGU_500_1281	0700-01-01	Yaşovarman Kannauj'da hüküm sürmeye başladı (c.700)	700-740 kaynağın kendi aralığı (onyil).
 KRONOLOJI_SINIR_DOGU_500_1281	0700-01-01	Cholula'da Olmeca-Xicalanca dönemi başlıyor (yaklaşık bilgi, dönem başı)	atıf
 KRONOLOJI_SINIR_DOGU_500_1281	0783-01-01	Kannauj tahtında Ayudha hanedanı: Indrayudha 783'te hüküm sürüyor	«Nagabhata defeated Chakrayudha and conquered his kingdom.» | Ayudha hanedanı atlasta künyesiz → kunye_yeni.js `ayudha-k
-KRONOLOJI_SINIR_DOGU_500_1281	1322-01-01	Urasoe Gusuku: Okinawa üçe ayrıldı, Chuzan krallığı Sanzan döneminin bir kolu oldu (c.1322)	«大元延祐元年甲寅玉城王子御即位» (1314). BEYANLI YAKLAŞIKLIK: Urasoe'nin 1187'de Ryukyu başkenti olduğu yalnız XVII. yy. kroniğine daya
-KRONOLOJI_SINIR_DOGU_500_1281	1322-01-01	Urasoe Gusuku: Okinawa üçe ayrıldı, Chuzan krallığı Sanzan döneminin bir kolu oldu (c.1322)	«國別レテ為三中山王山南王山北王トソ申ケル» (Tamagusuku'nun 1314'te tahta çıkışından sonra ülkenin üçe ayrılışı
-KRONOLOJI_SINIR_DOGU_500_1281	1322-01-01	Urasoe Gusuku: Okinawa üçe ayrıldı, Chuzan krallığı Sanzan döneminin bir kolu oldu (c.1322)	yıl verilmez, hükümdarlık süresi 23 yıl) | BEYANLI YAKLAŞIKLIK: 1314-1322 arası aynı hükümdarlık (Tamagusuku) sürer
-KRONOLOJI_SINIR_DOGU_500_1281	1322-01-01	Urasoe Gusuku: Okinawa üçe ayrıldı, Chuzan krallığı Sanzan döneminin bir kolu oldu (c.1322)	aksi hâlde 1314-1322 hayalet devlet olur.
+KRONOLOJI_SINIR_DOGU_500_1281	1322-01-01	Okinawa üç krallığa ayrıldı	«大元延祐元年甲寅玉城王子御即位» (1314). BEYANLI YAKLAŞIKLIK: Urasoe'nin 1187'de Ryukyu başkenti olduğu yalnız XVII. yy. kroniğine daya
+KRONOLOJI_SINIR_DOGU_500_1281	1322-01-01	Okinawa üç krallığa ayrıldı	«國別レテ為三中山王山南王山北王トソ申ケル» (Tamagusuku'nun 1314'te tahta çıkışından sonra ülkenin üçe ayrılışı
+KRONOLOJI_SINIR_DOGU_500_1281	1322-01-01	Okinawa üç krallığa ayrıldı	yıl verilmez, hükümdarlık süresi 23 yıl) | BEYANLI YAKLAŞIKLIK: 1314-1322 arası aynı hükümdarlık (Tamagusuku) sürer
+KRONOLOJI_SINIR_DOGU_500_1281	1322-01-01	Okinawa üç krallığa ayrıldı	aksi hâlde 1314-1322 hayalet devlet olur.
 KRONOLOJI_SINIR_DOGU_500_1281	0942-01-01	Wadhwan Chapalardan Gujarat Chaulukyalarına geçti	t=1243 Cain geleneğine göre Visala'nın kral oluşu (aşağıdaki Vaghela dilimi). `caulukya` künyesi f=1000 'kuşak ucu' → f≤
 KRONOLOJI_SINIR_DOGU_500_1281	1070-01-01	Polonnaruva Çolalardan Sinhala krallığına geçti (Vijayabahu I, c.1070)	açıldı, okundu): «Vijayabahu (A.D. 1055-1110) of Ceylon took advantage of the anarchy in the Chola empire before the acc
 KRONOLOJI_SINIR_DOGU_500_1281	1070-01-01	Polonnaruva Çolalardan Sinhala krallığına geçti (Vijayabahu I, c.1070)	son: «… Pandya was deposed by Magha (or Magha) who came from Kalinga with 24,000 soldiers … Magha (c. A.D. 1214-35) then
@@ -4230,11 +4271,6 @@ KRONOLOJI_SINIR_DOGU_500_1281	0842-01-01	Tibet İmparatorluğu (Tubo / Yarlung) 
 KRONOLOJI_SINIR_DOGU_500_1281	1264-01-01	Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) egemenliğine geçti — Yarlung	açıldı, okundu): «’Phags-pa (1235-80) so won the confidence of Kublai Khan (soon to be chief of all the Mongols and Empe
 KRONOLOJI_SINIR_DOGU_500_1281	1264-01-01	Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) egemenliğine geçti — Yarlung	kronoloji: «1249 Sa-skya Pandit is appointed Tibetan Viceroy by the Mongols.» | BEYANLI YAKLAŞIKLIK: Sakya idaresinin Ya
 KRONOLOJI_SINIR_DOGU_500_1281	1264-01-01	Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) egemenliğine geçti — Yarlung	künye f=1264 ile uyumlu seçildi, kesin yıl teyitsiz.
-KRONOLOJI_SINIR_DOGU_500_1281	1354-01-01	Tibet (Phagmodrupa · Rinpungpa · Tsangpa) egemenliğine geçti — Yarlung	açıldı, okundu): «in 1354 he triumphed over all his enemies, even attacking and occupying Sa-skya itself»
-KRONOLOJI_SINIR_DOGU_500_1281	1354-01-01	Tibet (Phagmodrupa · Rinpungpa · Tsangpa) egemenliğine geçti — Yarlung	kronoloji: «1358 Byang-chub rGyal-mtshan of Phag-mo-gru (1302-1364) formally takes over power from Sa-skya.»
-KRONOLOJI_SINIR_DOGU_500_1281	1951-05-23	Çin Halk Cumhuriyeti egemenliğine geçti — Yarlung	açıldı, okundu): «On May 23rd 1951, the "Seventeen Point Agreement of the Central People’s Government and the Local Gove
-KRONOLOJI_SINIR_DOGU_500_1281	1951-05-23	Çin Halk Cumhuriyeti egemenliğine geçti — Yarlung	atlas künyesi tibet-ganden-phodrang t=1959-03-28 (Ganden Phodrang yerel hükûmeti 1959’a dek sürdü)
-KRONOLOJI_SINIR_DOGU_500_1281	1951-05-23	Çin Halk Cumhuriyeti egemenliğine geçti — Yarlung	sözleşme imza günü işaret.
 KRONOLOJI_SINIR_DOGU_500_1281	1351-01-01	Ayutthaya Krallığı (Siyam) egemenliğine geçti — Nakhon Pathom	açıldı, okundu): «Ayutthaya … founded in 1350, and Bangkok, founded in 1782. We will see later that Ayutthaya was founde
 KRONOLOJI_SINIR_DOGU_500_1281	1351-01-01	Ayutthaya Krallığı (Siyam) egemenliğine geçti — Nakhon Pathom	açıldı, okundu
 KRONOLOJI_SINIR_DOGU_500_1281	1350-01-01	Thane: Delhi Sultanlığı hâkimiyeti sona erdi, sahibi kaynakta bulunamayan boşluk — Thane	“Some parts of the Thana coast may in name have remained subordinate to Gujarat.”
@@ -4490,6 +4526,11 @@ KRONOLOJI_SINIR_HALEF_1923_2000	1949-05-23	Federal Almanya Cumhuriyeti kurulur: 
 KRONOLOJI_SINIR_HALEF_1923_2000	1950-04-01	Somali'nin eski İtalyan sömürgesi İngiliz askerî idaresinden İtalya'nın BM vesayetine geçer; Mogadişu, Merka, Baydoa vb.	eritre-somali-3012 30.12.2026
 KRONOLOJI_SINIR_HALEF_1923_2000	1950-05-02	Fransa, Çandernagor'u (Chandannagar) fiilen Hindistan Cumhuriyeti'ne devretti.	fiilî devir 2 Mayıs 1950, imza 2 Şubat 1951, yürürlük 9 Haziran 1952)
 KRONOLOJI_SINIR_HALEF_1923_2000	1950-05-02	Fransa, Çandernagor'u (Chandannagar) fiilen Hindistan Cumhuriyeti'ne devretti.	'tam madde metni' kontrol edilmeli.
+KRONOLOJI_SINIR_HALEF_1923_2000	1951-05-23	On Yedi Madde Anlaşması: Tibet Çin Halk Cumhuriyeti'ne bağlandı	açıldı, okundu): «On May 23rd 1951, the "Seventeen Point Agreement of the Central People’s Government and the Local Gove
+KRONOLOJI_SINIR_HALEF_1923_2000	1951-05-23	On Yedi Madde Anlaşması: Tibet Çin Halk Cumhuriyeti'ne bağlandı	atlas künyesi tibet-ganden-phodrang t=1959-03-28 (Ganden Phodrang yerel hükûmeti 1959’a dek sürdü)
+KRONOLOJI_SINIR_HALEF_1923_2000	1951-05-23	On Yedi Madde Anlaşması: Tibet Çin Halk Cumhuriyeti'ne bağlandı	sözleşme imza günü işaret.
+KRONOLOJI_SINIR_HALEF_1923_2000	1951-05-23	On Yedi Madde Anlaşması: Tibet Çin Halk Cumhuriyeti'ne bağlandı	icj.org
+KRONOLOJI_SINIR_HALEF_1923_2000	1951-05-23	On Yedi Madde Anlaşması: Tibet Çin Halk Cumhuriyeti'ne bağlandı	01.01.2027 okundu)
 KRONOLOJI_SINIR_HALEF_1923_2000	1952-09-15	Eritre, Etiyopya ile federasyona girer; İngiliz askerî idaresi sona erer, Asmara ve Masavva	eritre-somali-3012 30.12.2026
 KRONOLOJI_SINIR_HALEF_1923_2000	1953-06-18	Mısır krallığı kaldırılır, Cumhuriyet ilan edilir; Kahire, İskenderiye, Süveyş, Asvan vb.	zayıf, yalnız gün için): 'On June 18, Egypt was declared a republic, and the monarchy was abolished'
 KRONOLOJI_SINIR_HALEF_1923_2000	1957-01-01	Saar Protektorası siyasî olarak Federal Almanya'ya katılır; Saarbrücken	bpb, Deutschland Chronik, '1. Januar 1957'
@@ -4749,6 +4790,7 @@ KRONOLOJI_SINIR_NOKTA2	1573-08-15	Oda Nobunaga son şogun Yoshiaki'yi sürdü: M
 KRONOLOJI_SINIR_NOKTA2	1857-09-21	Delhi İngilizlerin eline geçti: II. Bahadır Şah teslim oldu, Bâbürlü hükümdarlığı fiilen sona erdi	«the last king of the house of Timour gave up his arms to an English subaltern» — 21 Eylül bununla ikinci kaynaktan teyi
 KRONOLOJI_SINIR_NOKTA2	1857-09-21	Delhi İngilizlerin eline geçti: II. Bahadır Şah teslim oldu, Bâbürlü hükümdarlığı fiilen sona erdi	6 Kasım 1862’de öldü (13 Cemâziyelevvel 1279)
 KRONOLOJI_SINIR_NOKTA2	1607-07-01	IV. Henri'nin fermanıyla Foix Kontluğu dahil kişisel mülkleri Fransa tacına bağlandı	aynı eser XVI, n° 93: Navarra ve Béarn, 19 Ekim 1620
+KRONOLOJI_SINIR_NOKTA2	1642-01-01	Güşi Han Tsang krallığını yıktı, Dalay Lama yönetimi kuruldu	01.01.2027 okundu): «1642 Gu-shri Khan, leader of Qogot Mongols, defeats Karma bs Tan-skyong and sets up Vth Dalai Lama 
 KRONOLOJI_SINIR_NOKTA2	1782-04-06	Chaophraya Chakri Siyam tahtına çıktı (I. Rama): Thonburi devrilip Chakri hanedanı kuruldu; Lan Na/Lamphun üzerindeki Siyam üstünlüğü Chakri hanedanına geçti	6 Nisan günü okunan metinde yok
 KRONOLOJI_SINIR_NOKTA2	1867-01-16	Megrelya (Odişi) Prensliği'ne Rusya son verdi, Prens I. Niko Dadiani tahttan çekilip Zugdidi ve Megrelya doğrudan Rusya'ya katıldı	çevrimiçi aktarım https://vostlit.narod.ru/Texts/Dokumenty/Gruz/XIX/1860-1880/Ukaz_04_01_1867/text.htm
 KRONOLOJI_SINIR_NOKTA2	1868-01-03	Meiji Restorasyonu: Edo bakufu'nun yerine imparatorluk yönetimi ilan edildi	kotobank '戊辰戦争' (https://kotobank.jp/word/戊辰戦争-133002): Kaitei Shinpan Sekai Daihyakka Jiten
@@ -4782,6 +4824,9 @@ KRONOLOJI_SINIR_NOKTA2	1868-05-03	Edo Kalesi savaşsız teslim edildi, Tokugawa 
 KRONOLOJI_SINIR_NOKTA2	1868-05-03	Edo Kalesi savaşsız teslim edildi, Tokugawa yönetimi bitti	kotobank.jp/word/奥羽越列藩同盟 (日本大百科全書) (01.01.2027 okundu): «9月に入ると仙台、会津が降伏し、列藩同盟は名実ともに崩壊した»
 KRONOLOJI_SINIR_NOKTA2	1868-05-03	Edo Kalesi savaşsız teslim edildi, Tokugawa yönetimi bitti	kotobank.jp/word/戊辰戦争 (共同通信ニュース用語解説): «翌69年、北海道・函館の五稜郭に立てこもっていた榎本武揚率いる旧幕府軍が降伏し、終結した»
 KRONOLOJI_SINIR_NOKTA3	1276-11-21	Viyana Baris'i ile Bohemya Krali II. Ottokar Avusturya'yi birakti; Wiener Neustadt Avusturya Dukaligi'nden Kutsal Roma / Almanya'ya (Kral I. Rudolf) gecti.	gun: Almanca kaynak ozeti, dogrudan sayfa cekimiyle dogrulanmadi
+KRONOLOJI_SINIR_NOKTA3	1429-01-01	Şo Haşi Okinawa'yı birleştirdi, Ryukyu Krallığı kuruldu	kotobank.jp/word/沖縄 (日本大百科全書
+KRONOLOJI_SINIR_NOKTA3	1429-01-01	Şo Haşi Okinawa'yı birleştirdi, Ryukyu Krallığı kuruldu	01.01.2027 okundu): «1429年、彼は山南王他魯毎をも倒し、ここについに念願の統一王朝樹立に成功する»
+KRONOLOJI_SINIR_NOKTA3	1429-01-01	Şo Haşi Okinawa'yı birleştirdi, Ryukyu Krallığı kuruldu	01.01.2027 okundu): «1429年，尚巴志が沖縄本島の北山・中山・南山の3王国を統一して樹立した王国»
 KRONOLOJI_SINIR_NOKTA3	1840-11-19	Taberiye Osmanlı idaresine döndü	gezi-arap6 30.12.2026
 KRONOLOJI_SINIR_NOKTA3	1801-04-12	Ranjit Singh Lahor'da Maharaca ilan edildi; Sih misl'leri konfederasyonu Sih İmparatorluğu'na dönüştü.	gün 11/12 okunaksız)
 KRONOLOJI_SINIR_OKYANUSYA	1884-11-06	Ingiltere, Yeni Gine'nin guney kiyisinda himaye ilan etti	gün: Lyne 1885)
@@ -6218,7 +6263,8 @@ OLAYLAR_2S_0919	1668-01-01	Marquette Sault Ste. Marie'de Fransız misyonunu kurd
 OLAYLAR_2S_0919	1668-01-01	Hudson's Bay Company'nin ilk karakolu (Waskaganish) kuruldu	hassasiyet: YIL
 OLAYLAR_2S_0919	1700-01-01	İspanyol sömürge yönetimi Pitic'i (Hermosillo) kurdu	hassasiyet: YIL
 OLAYLAR_2S_0919	1717-11-30	Cungarlar Lhasa'yı bastı — Lajang Han öldürüldü, Tibet Cungar işgaline girdi	hassasiyet: GÜN
-OLAYLAR_2S_0919	1720-09-24	Qing ordusu Lhasa'ya girdi — Cungar işgali sona erdi, Qing himayesi başladı	hassasiyet: GÜN
+OLAYLAR_2S_0919	1720-09-24	Qing ordusu Lhasa'ya girdi, Tibet Qing himayesine alındı	hassasiyet: GÜN
+OLAYLAR_2S_0919	1720-09-24	Qing ordusu Lhasa'ya girdi, Tibet Qing himayesine alındı	01.01.2027 okundu)
 OLAYLAR_2S_0919	1721-01-01	Aguayo seferi Los Adaes presidyosunu kurdu	hassasiyet: YIL
 OLAYLAR_2S_0919	1722-01-01	Baraba bozkırında Rus Kainsk karakolu kuruldu	hassasiyet: YIL
 OLAYLAR_2S_0919	1743-01-01	Uy ırmağı kıyısında Rus Troitsk kalesi kuruldu	hassasiyet: YIL

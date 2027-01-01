@@ -2174,7 +2174,7 @@ window.OLAY_TARAF = {
  "1717-11-30|Cungarlar Lhasa'yı bastı — Lajang Han öldürüldü, Tibet Cungar işgaline girdi": ["cungar","hosut","tibet-ganden-phodrang"],
  "1718-05-01|San Antonio de Valero misyonu kuruldu — İspanyol Teksas'ının çekirdeği": ["yeni-ispanya"],
  "1720-09-02|Sardinya İspanya'dan Savoya hânedanına geçti — Sardinya Krallığı doğdu": ["ispanya","habsburg","sardinya-piyemonte"],
- "1720-09-24|Qing ordusu Lhasa'ya girdi — Cungar işgali sona erdi, Qing himayesi başladı": ["cungar","qing-hanedani","tibet-ganden-phodrang"],
+ "1720-09-24|Qing ordusu Lhasa'ya girdi, Tibet Qing himayesine alındı": ["cungar","qing-hanedani","tibet-ganden-phodrang"],
  "1721-01-01|Aguayo seferi Los Adaes presidyosunu kurdu": ["ispanya","yeni-ispanya"],
  "1722-01-01|Baraba bozkırında Rus Kainsk karakolu kuruldu": ["rusya"],
  "1722-09-03|Rus kuvvetlerinin Derbend'i alması: I. Petro'nun Hazar seferi": ["rusya","safevi"],
