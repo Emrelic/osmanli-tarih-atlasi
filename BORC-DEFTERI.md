@@ -4520,3 +4520,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-321 (01.01.2027, HAVVA, harita gezisi): m-026934 (Charrua, 1811): Zapicán adı bu yıl için anakronik görünüyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-322 (01.01.2027, HAVVA, harita gezisi): m-025115 / m-010907 (İnka): Chan Chan ve Túcume, hükümdarın esir alındığı gün İspanya'ya geçiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-323 (01.01.2027, HAVVA, harita gezisi): m-025117 / m-010920 (İnka): Titicaca ve Vilcashuamán, Cusco'dan yaklaşık 10 ay önce (1533-01-01) İspanya'ya geçiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-324 (01.01.2027, HAVVA, harita gezisi): m-015367 (Gvalyar, 1843): metin İngiliz denetiminden söz ediyor, künyede himaye etiketi yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-325 (01.01.2027, HAVVA, harita gezisi): m-026082 (Baroda): gövdeden güneye inen ince kama biçim kusuru olabilir, nedeni ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-326 (01.01.2027, HAVVA, harita gezisi): m-014421 (Broaç, 1802): şehir İngiliz görünüyor; 1783-1803 arası Sindiya'da olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-327 (01.01.2027, HAVVA, harita gezisi): m-026945 (Kolhapur, 1812): antlaşmanın himaye hükmü künyede yok; "limanı barış düzenine indirmek" ifadesi bozuk olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-328 (01.01.2027, HAVVA, harita gezisi): m-200054 (Maldivler, 1525): Mamale'yi kovaladığı yazılan Vicente Sodré'nin 1503'te ölmüş olması gerekiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-329 (01.01.2027, HAVVA, harita gezisi): m-200055 (Maldivler, 1607): metin "Şubat 1607" diyor, madde günü 1 Ocak. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-330 (01.01.2027, HAVVA, harita gezisi): m-039604 (Maldivler, 1753): Sultan'ın Hayder Ali'ye götürülmesi anakronizm olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-331 (01.01.2027, HAVVA, harita gezisi): m-039612 (Maldivler, 1798): mektuplaşmanın himaye sayılması şüpheli, künyede himaye etiketi yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-332 (01.01.2027, HAVVA, harita gezisi): Paramara künyesi: 1301'de hiç toprağı yok (Mandu ve Uccayn racput, Dhâr beyanlı boşluk). Düzeltilmedi.
