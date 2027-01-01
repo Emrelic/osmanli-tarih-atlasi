@@ -4487,3 +4487,10 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-288 (01.01.2027, HAVVA, harita gezisi): m-026692 (Louisiana, 1800): gizli San Ildefonso devri ile 1803 fiilî devri arasında New Orleans hangi boyada olmalı? Veride 1803-12-20'ye dek İspanya, madde 1800'de Fransa'ya döndü diyor. Karar gerekiyor, dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-289 (01.01.2027, HAVVA, harita gezisi): m-008007 (Venâd, 1312): metin Madurai'nin alındığını söylüyor, veri Madurai'yi 1311-1335 arası Delhi'ye veriyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-290 (01.01.2027, HAVVA, harita gezisi): m-010393 (Kolam, 1503): bir ticaret evinin kuruluşu Kolam'ı ve geniş iç bölgeyi Portekiz'e geçiriyor; kaynak notu toprağın Travankur'un olduğunu söylüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-291 (01.01.2027, HAVVA, harita gezisi): m-027153 (Seminole): "4 milyon dönüm" akre olabilir; gün 1 Ocak, metin Eylül diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-292 (01.01.2027, HAVVA, harita gezisi): Seminole maddeleri: kaynak olarak Britannica ve Vikipedi yazılı, akademik kaynak gerekiyor. Denenmedi.
+- [ ] B-GEZI-HAVVA-3112-293 (01.01.2027, HAVVA, harita gezisi): m-027050 (Seminole, 1817): karede Florida'da sahte bir kama var, nedeni ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-294 (01.01.2027, HAVVA, harita gezisi): m-024565 (Hohokam): boya 1281'de bitiyor, yurdun terki 1355-1450 arası anlatılıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-295 (01.01.2027, HAVVA, harita gezisi): m-025031 (Yeni İspanya): aynı İspanyol yönetimi iki kimlikle iki ayrı renkte; bilinçli mi belli değil. Denenmedi.
+- [ ] B-GEZI-HAVVA-3112-296 (01.01.2027, HAVVA, harita gezisi): m-010961 (Yeni İspanya, 1535): 17 Nisan günü kaynaksız, kaydın kendisi de öyle yazıyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-297 (01.01.2027, HAVVA, harita gezisi): m-026823 (Rus Amerikası): merkezin Sitka'ya taşınması 1806 yerine 1808 olabilir. Dış kaynak denenmedi.
