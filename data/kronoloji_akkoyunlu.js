@@ -163,11 +163,6 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"Karayülük Osman Bey, Çekim'i Âmid (Diyarbakır) önünde mağlûp etti. Âmid, Akkoyunlu'nun bu tarihten sonra bir asır boyunca merkezi olacak şehirdir.", ic_not_d:"künye de başkenti 'Diyarbekir → Tebriz' diye kaydeder.",
   kaynak:"akkoyunlular" },
 
-{ kimlik:"m-009215","toprak":true,  t:"1409-01-01", b:"Mardin kuşatıldı, Artuklu hânedanı sona erdi", gun:"H. 813 / 1409", ic_not_gun:"H. 813 / 1409 — yıl hassasiyeti · TDV `akkoyunlular`, `karakoyunlular`, `uzun-hasan` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","kusatma","karakoyunlu","konu-askeri","konu-hanedan"],
-  yer_id:"Mardin",
-  d:"813 (1409) yılında Mardin kuşatıldı ve şehirdeki Artuklu hânedanı sona erdi; bölgedeki üstünlük Kara Yûsuf'un elindeki Karakoyunlu'ya geçti. Üç asırlık bir hanedanın tasfiyesi, Doğu Anadolu'da artık yalnız Türkmen konfederasyonlarının hüküm süreceğini ilân etti.",
-  kaynak:"akkoyunlular · karakoyunlular" },
 
 { kimlik:"m-009258","toprak":false,  odak_yer:["Ergani"], t:"1412-01-01", b:"Ergani yakınında Kara Yûsuf'a yenilgi", gun:"1412", ic_not_gun:"1412 — yıl hassasiyeti · TDV `akkoyunlular`, `uzun-hasan`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","savas","karakoyunlu","konu-askeri"],
@@ -276,11 +271,6 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"862 (1458) yılında Uzun Hasan ilk Gürcistan seferine çıktı; Tiflis'i yağmaladı ve altı kale ele geçirdi. Kafkasya'ya yönelen dört seferin ilkidir ve Akkoyunlu'nun artık kendi çekirdek bölgesinin dışına taşan bir güç olduğunu gösterir.",
   kaynak:"uzun-hasan" },
 
-{ kimlik:"m-009826","toprak":true,  t:"1461-08-15", b:"Uzun Hasan Trabzon’un fethini engelleyemedi", kesinlik:"gun", gun:"15 Ağustos 1461", ic_not_gun:"Gün Y. Yücel, Belleten 49/194 (1985): «çoktan Trabzon’a sahip olmuştu (15 Ağustos 1461)». TDV `uzun-hasan` ve `akkoyunlular` yalnız H. 865 / 1461 verir (GEZI-BEYLIK-3012)", tur:"siyaset",
-  onem:4, dunya:3, kapsam:"dis", etiket:["siyaset","osmanli","hanedan","toprak-kayip","konu-askeri","konu-siyasi","konu-hanedan"],
-  yer_id:"Trabzon",
-  d:"865 (1461) yılında Fâtih Sultan Mehmed Trabzon'u fethetti ve Uzun Hasan buna engel olamadı. Uzun Hasan daha önce Trabzon Komnenos hanedanından Despina Hatun ile evlenerek imparatorluk ailesiyle bağ kurmuştu. Bir asır önce Akkoyunlu'nun akın düzenlediği devletin Osmanlı eliyle ortadan kaldırılması, iki devletin Doğu Anadolu'da karşı karşıya geldiği ilk andır — Otlukbeli'ne giden sürecin başlangıcıdır.",
-  kaynak:"uzun-hasan · akkoyunlular · Y. Yücel, «Fatih’in Trabzon’u Fethi Öncesinde Osmanlı-Trabzon-Akkoyunlu İlişkileri», Belleten 49/194 (1985), https://belleten.gov.tr/tam-metin/1862/tur" },
 
 { kimlik:"m-009839","toprak":true,  t:"1462-01-01", b:"Hasankeyf alındı, Eyyûbî kalıntısı sona erdi; Bayburt katıldı", gun:"H. 866 / 1462", ic_not_gun:"H. 866 / 1462 — yıl hassasiyeti · TDV `uzun-hasan`, `akkoyunlular`, `karakoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"fetih",
   onem:4, dunya:1, kapsam:"dis", etiket:["askeri","toprak","fetih","konu-askeri"],
@@ -300,11 +290,6 @@ window.KRONOLOJI_AKKOYUNLU = [
   d:"869 (1465) yılında Harput, Dulkadıroğulları'ndan fethedildi. Fırat'ın yukarı havzasındaki bu kazanç, Akkoyunlu'nun batı sınırını Osmanlı nüfuz sahasının kıyısına taşıdı.",
   kaynak:"akkoyunlular · uzun-hasan" },
 
-{ kimlik:"m-009904", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] cihan-sah; D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı","toprak":true,  yer_kon:[39.1,40.4], ic_not_odak:"ODAK-3112: Bingöl baskını · konum: atlasın m-009902 maddesi", t:"1467-11-10", b:"Bingöl baskını — Cihan Şah öldürüldü, Karakoyunlu çöktü", tur:"savas",
-  onem:5, dunya:2, kapsam:"dis", etiket:["askeri","savas","karakoyunlu","donum-noktasi","toprak","konu-askeri","konu-siyasi","konu-kisiler"],
-  yer_id:"",
-  d:"12 Rebîülâhir 872 (10 Kasım 1467) günü Uzun Hasan, Karakoyunlu hükümdarı Cihan Şah'ı Bingöl civarında bir şafak baskınıyla öldürdü; altı bin asker, Cihan Şah'ın iki oğlu (Muhammedî ve Yûsuf) ile bütün emîrleri esir alındı. Bir asırdır Akkoyunlu'nun önünü kesen rakip hanedan bu tek gecede tasfiye edildi ve Azerbaycan, Irak ve İran'ın kapıları açıldı.", ic_not_d:"⚠️ Bingöl'ün atlas kaydı YOKTUR. `dunya:2` var olan kayıttan DEVRALINDI.",
-  kaynak:"TDV `uzun-hasan`: \"Cihan Şah kaçmaya çalışırken öldürüldü. … (12 Rebîülâhir 872 / 10 Kasım 1467). Bu zafer bir devletin çöküşü, diğer bir devletin doğuşu anlamına geliyordu.\" · karakoyunlular · cihan-sah", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı) | daha önce künyede 1467-01-01 yazılıydı, kaynaksızdı" },
 
 // ───────────────────────── UZUN HASAN · İMPARATORLUK (1468-1478)
 

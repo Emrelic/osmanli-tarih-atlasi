@@ -101,10 +101,6 @@ window.KRONOLOJI_HABSBURG = [
 // ══════════════════════════════════════════════════════════════════
 
 
-{ kimlik:"m-010871","toprak":false,  t:"1529-09-27", b:"I. Viyana Kuşatması", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Viyana",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Kanûnî Sultan Süleyman Viyana önlerine geldi ve şehri kuşattı; kuşatma kaldırıldı, ama Osmanlı ordusunun Habsburg başkentinin surlarına dayanması Avrupa'da derin bir sarsıntı yarattı. Avusturya anlatısında 1529 ve 1683, Türk savaşlarının iki dönüm noktasıdır.",
-  kaynak:"Die Welt der Habsburger: \"the two sieges of Vienna in 1529 and 1683 as their key turning points\" · TDV `avusturya`", ic_not_kaynak:"depo savaslar.js (1529-09-27)" },
 
 { kimlik:"m-010905","toprak":false,  t:"1532-08-05", b:"Güns (Kőszeg) kuşatması ve Alaman seferinin dönüşü", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -167,10 +163,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"On üç yıl sürecek savaş başladı; iki taraf da kesin sonuç alamadı ama Macaristan yıkıma uğradı. Savaş Habsburg maliyesini imparatorluk yardımlarına ve Alman prenslerine bağımlı hâle getirdi.",
   kaynak:"TDV `avusturya`: \"1593-1606 arası devam eden savaş\"", ic_not_kaynak:"depo savaslar.js (savas_basi 1593-07-01)" },
 
-{ kimlik:"m-011895","toprak":true,  t:"1596-10-26", b:"Haçova bozgunu", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","konu-askeri"],
-  d:"Haçova'da Habsburg-Erdel ordusu ağır yenilgi aldı ve Eğri Osmanlı eline geçti. Yenilgi, Uzun Savaş'ın Habsburg tarafında beklentileri düşürdü.",
-  kaynak:"TDV İslâm Ansiklopedisi, «macaristan» ve «avusturya» arama özeti: Haçova meydan savaşı 1596 [yalnız yıl teyitli; gün 26 Ekim teyitsiz]", yer_kon:[47.82,20.72] },
 
 { kimlik:"m-011937", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI (kaynak 'in the years around 1600' diyor)","toprak":false,  t:"1600-01-01", b:"Tycho Brahe ve Kepler'in Prag sarayında buluşması", tur:"kultur", onem:3, dunya:4, kapsam:"ic", etiket:["bilim","kultur","konu-bilim","konu-kultur","konu-imar","konu-kesif"], yer_id:"Prag",
   d:"II. Rudolf'un Prag sarayında astronomlar Tycho Brahe ile Johannes Kepler aynı anda görevliydi. Brahe'nin gözlem verileri Kepler'in eline geçti ve gezegen hareketleri yasalarının yolunu açtı; modern astronominin doğduğu masa bir Habsburg sarayındaydı.",
@@ -261,10 +253,6 @@ window.KRONOLOJI_HABSBURG = [
 
 
 
-{ kimlik:"m-012897","toprak":false,  t:"1687-08-12", b:"İkinci Mohaç (Harşan) zaferi", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Mohaç",
-  etiket:["askeri","konu-askeri"],
-  d:"Lorraine'li Karl komutasındaki ordu, 1526'daki bozgunun yaşandığı yerin yakınında Osmanlı ordusunu ağır yenilgiye uğrattı. Habsburg tarihyazımı bu simetriyi özellikle vurgular: Mohaç'ta kaybedilen Mohaç'ta geri alınmıştır.",
-  kaynak:"atlasın savaş kaydı (1687-08-12)", ic_not:"16.12 MAC OKUYUCU K5 [teyit]: Mac okuyucu (K5, E-78) BULUNDU, tek kaynak, çift teyit YOK: 12 Ağustos 1687; \"1687. augusztus 12-én\"; Hadtörténelmi Közlemények 2014/1, https://epa.oszk.hu/00000/00018/00030/pdf/EPA00018_hadtortenelmi_2014_1_103-132.pdf | [01.01.2027: kaynak alanından taşınan çalışma notu] depo savaslar.js (1687-08-12)" },
 
 { kimlik:"m-012907", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI Dikkat: ÖNEM DÜŞÜRÜLDÜ (5 → 4): ilk yazımda tacın \"kalıtsal kabulü\" ve direnme hakkının kaldırılışı 1687'ye bağlanmıştı; okunan kaynak kalıtsallığın Macar meclislerince teyidini 1699 Karlofça SONRASINA yerleştiriyor. Kaynağın söylemediğini iddia etmemek için hem ifade hem önem geri çekildi — 5 vermek için 'dönüm noktası' hükmünü taşıyan bir kaynak gerekiyordu, bulunamadı","toprak":true,  t:"1687-12-09", b:"Pressburg Diyeti — Macar tacının Habsburg'da pekişmesi", tur:"reform", onem:4, dunya:1, kapsam:"ic", yer_id:"Bratislava",
   etiket:["anayasa","hanedan","konu-hanedan","konu-islahat","konu-hukuk"],
@@ -302,10 +290,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"VI. Karl'ın veba adağı olarak yaptırdığı Karlskirche'nin inşasına Johann Bernhard Fischer von Erlach'ın planlarıyla başlandı. Roma sütunlarını Bizans kubbesiyle ve barok cepheyle birleştiren yapı, imparatorluğun evrensellik iddiasının taştan ifadesi sayılır.",
   kaynak:"Die Welt der Habsburger / Wien Geschichte Wiki, 'Karlskirche': \"The construction of the Karlskirche in Vienna began in 1714 according to plans by Johann Bernhard Fischer von Erlach\" · gün doğrulanmadı" },
 
-{ kimlik:"m-013255", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `varadin` slug CANLI","toprak":false,  t:"1716-08-05", b:"Varadin (Petrovaradin) zaferi", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"Varadin (Petrovaradin)",
-  etiket:["askeri","konu-askeri"],
-  d:"Prens Eugen komutasındaki Avusturya kuvvetleri Osmanlı ordusunu Varadin'de ağır yenilgiye uğrattı. Zafer, ertesi yıl Belgrad'ın alınmasının yolunu açtı.",
-  kaynak:"TDV `avusturya`: \"Prens Eugène idaresindeki Avusturya kuvvetleri…Osmanlı ordusunu Varadin'de ağır bir yenilgiye uğratmış (1716)\" · TDV `varadin` madde CANLI", ic_not_kaynak:"depo savaslar.js (1716-08-05)" },
 
 { kimlik:"m-013270", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `belgrad` slug CANLI","toprak":true,  t:"1717-08-18", b:"Belgrad'ın alınması", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Belgrad",
   etiket:["askeri","toprak-kazanc","konu-askeri"],

@@ -122,10 +122,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Büyük Üstat Heredia'nın himayesinde Plutarkhos'un Paralel Hayatlar'ı ve Thukydides'in bölümleri Rodos'ta Yunancadan Aragon diline çevrildi. Bunlar, bu eserlerin bir Batı halk diline yapılan ilk çevirileri arasındadır ve İtalyan hümanizmine kaynaklık etti. Şövalye devletinin yalnız bir kale değil, Doğu-Batı arasında bir bilgi geçidi olduğunu gösteren en açık delildir.",
   kaynak:"Luttrell, 'Greek Histories translated and compiled for Juan Fernández de Heredia', Speculum 35 (1960) · yıl kesin, gün bilinmiyor" },
 
-{ kimlik:"m-009015", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:3` — macaristan dosyasıyla hizalandı","toprak":false,  odak_yer:["Niğbolu"], t:"1396-09-25", b:"Niğbolu Savaşı'na katılım ve büyük üstadın esaretten kurtuluşu", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
-  etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
-  d:"Büyük Üstat Philibert de Naillac, Haçlı ordusuyla Niğbolu'ya katıldı; bozgundan sonra Tuna'dan gemiyle kaçarak kurtuldu. Naillac, esir düşen Haçlı soylularının fidyesinin toplanmasında aracılık etti. Yenilgi, tarikatı Balkan seferlerinden uzaklaştırıp deniz savunmasına yoğunlaştırdı.",
-  kaynak:"Setton, The Papacy and the Levant, c. I · TDV 'nigbolu-savasi' md. · macaristan dosyasıyla hizalandı" },
 
 { kimlik:"m-009122","toprak":true,  t:"1402-12-15", b:"Timur'un İzmir Kalesi'ni alması — Anadolu köprübaşının kaybı", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"İzmir",
   etiket:["askeri","toprak-kayip","konu-askeri","konu-imar","konu-ulastirma"],
@@ -271,10 +267,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   kaynak:"Mallia-Milanes (ed.), Hospitaller Malta 1530-1798 · Setton, The Papacy and the Levant, c. IV" },
 
 
-{ kimlik:"m-011440", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:3` — ispanya dosyasıyla BİREBİR hizalandı","toprak":false,  t:"1565-05-18", b:"Büyük Malta Kuşatması'nın başlaması", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Malta",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Mustafa Paşa ve Piyale Paşa kumandasındaki Osmanlı donanması Malta'ya ulaştı ve karaya asker çıkarıldı. Kuvvet yaklaşık iki yüz kırk gemi ve otuz beş bin askerdi; tarikatın elinde ise yardımcılarla birlikte dokuz bin kadar savaşçı vardı. Kuşatma dört ay sürecek ve tarikatın kaderini belirleyecektir.",
-  kaynak:"TDV 'malta' md.: 18 Şevval 972 / 19 May 1565 adaya varış; sefer 26 Şâban 972 / 29 Mart 1565'te İstanbul'dan hareket · ispanya dosyasıyla BİREBİR hizalandı" },
 
 { kimlik:"m-011443","toprak":true,  t:"1565-06-23", b:"Saint Elmo Kalesi'nin düşüşü", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Malta",
   etiket:["askeri","kusatma","konu-askeri"],

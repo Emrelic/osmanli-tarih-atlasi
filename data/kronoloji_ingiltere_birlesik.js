@@ -5,12 +5,6 @@
 // Kimlik verilmedi (araç verir). Mevcut kronoloji_ingiltere.js maddeleriyle kopya yoktur.
 window.KRONOLOJI_INGILTERE_BIRLESIK = [
 
-{ taraflar: ["ingiltere", "fransa"], kimlik:"m-038613","toprak":false,  t:"1450-04-15", b:"Formigny Savaşı — İngiliz Normandiya ordusu yok edildi", tur:"toprak-kayip",
-  onem:4, dunya:2, kapsam:"dis", etiket:["savas","toprak-kayip","ingiltere","konu-askeri"],
-  yer_id:"",
-  d:"Sir Thomas Kyriell komutasındaki İngiliz ordusu, Caen kuşatmasını kaldırmaya yürürken Formigny yakınında Fransız-Breton kuvvetlerince durduruldu ve yenildi. Yenilgi, Henry V'in fethettiği Normandiya'nın Fransızlarca geri alınmasının yolunu açtı.",
-  kaynak:"EBSCO Research Starters, «English Are Driven from France» https://www.ebsco.com/research-starters/history/english-are-driven-france — «early on April 15 found the road back to Carentan blocked»; HistoryOfWar.org, «Battle of Formigny, 15 April 1450» https://www.historyofwar.org/articles/battles_formigny.html — «reoccupy Normandy, originally conquered by Henry V»",
-  ic_not:"Gün iki kaynakta 15 Nisan 1450 (okundu). Kayıp sayısı kaynaklar arasında çelişir (historyofwar ~4000 İngiliz ölü; öteki kaynaklar çok daha düşük): d:'de rakam verilmedi. Atlas künyesine dokunulmadı." },
 
 { taraflar: ["ingiltere", "fransa"], kimlik:"m-038618","toprak":true,  t:"1450-08-12", b:"Cherbourg teslim oldu — Normandiya tümüyle kaybedildi", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","ingiltere","konu-askeri"],

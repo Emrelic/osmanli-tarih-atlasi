@@ -420,13 +420,6 @@ window.KRONOLOJI_COK_TUNUS = [
   ic_not_ham_gun:"1869 (gün kullanılmadı — bkz. ic_not_d)", gun:"1869",
   ic_not_d:"TDV `mehmed-sadik-pasa` 'Fransa’nın zorlamasıyla 5 Temmuz 1969 tarihinde bir milletlerarası maliye komisyonu kuruldu' der — yıl açıkça dizgi hatası (1869). Gün (5 Temmuz) bu kusurlu cümleden devralınmadı; koordinatör kabul ederse t:'1869-07-05' yapılabilir." },
 
-{ kimlik:"m-015996","toprak":false,  t:"1871-10-24", b:"Ferman ile Tunus valiliği Mehmed Sâdık Paşa ailesine irsî olarak verildi", tur:"diplomasi", onem:5, dunya:2, kapsam:"dis",
-  etiket:["diplomasi","konu-diplomasi","konu-siyasi"], yer_id:"Tunus", taraflar:["tunus-ocagi"],
-  d:"Fransa'nın Prusya'ya yenilmesini fırsat bilen Mehmed Sâdık Paşa, Hayreddin Paşa'yı ikinci kez İstanbul'a gönderdi. Çıkan fermanla Tunus'un Osmanlı'ya bağlılığı teyit edildi, valilik veraseten Hüseynî ailesine verildi; hutbe ve para padişah adına olacak, iç işler serbest, yabancı devletlerle siyasî antlaşma yasak olacaktı. Fransa fermanı tanımadı.",
-  kaynak:"TDV `huseyniler`: \"9 Şâban 1288 (24 Ekim 1871) tarihli fermanla Tunus’un Osmanlı Devleti’ne bağlılığı ve valiliğin veraseten Mehmed Sâdık Paşa ailesine verildiği teyit edildi.\"",
-  ic_not_ham_gun:"24 Ekim 1871 (9 Şâban 1288); TDV `tunus` 23 Ekim der", gun:"24 Ekim 1871 (9 Şâban 1288)",
-  celiski:"TDV `huseyniler`: \"9 Şâban 1288 (24 Ekim 1871) tarihli fermanla\" ↔ TDV `tunus`: \"23 Ekim 1871 tarihli fermanla Tunus Emirliği, doğrudan İstanbul’a bağlı kalmak üzere Mehmed Sâdık Paşa ve evlâdına veraset usulüyle verildi.\"",
-  ic_not_d:"Harita 1705-1881 tâbi çiziyor; bu ferman tâbiliği hukuken teyit eder, kırılma gerektirmez." },
 
 { kimlik:"m-016042","toprak":false,  t:"1873-10-21", b:"Hayreddin Paşa reîs-i müdîrân (başvezir) oldu", tur:"reform", onem:4, dunya:1, kapsam:"ic",
   etiket:["reform","konu-idari"], yer_id:"Tunus", taraflar:["tunus-ocagi"],

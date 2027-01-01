@@ -11,7 +11,7 @@ window.EKOKUMA_ROMA_D = [
 
 { id:"tartisma-dorduncu-hacli-sapma-kuramlari-harris", tur:"tartisma", yayin_adayi:false,
   baslik:"IV. Haçlı Seferi İstanbul'a neden saptı? İki yüzyıllık tartışma",
-  olay:["1204-04-13|IV. Haçlı Seferi'nin İstanbul'u alması"],
+  olay:["1204-04-13|Dördüncü Haçlı Seferi İstanbul’u zaptetti"],
   kisa:"Sefer Mısır'a gidecekti. Tarihçiler sapmayı komplo, medeniyetler çatışması, kazalar zinciri ya da Bizans dış politikasının yanlış anlaşılması olarak açıkladı; kesin hüküm yok.",
   metin:"Sefer 1198'de Papa III. Innocentius'un çağrısıyla Mısır'a yönelik ilan edildi, ama İstanbul'u aldı. Villehardouin kazalar zincirini anlattı: Venedik'e borç, Zara, sonra Bizans prensi Alexios'un yardım vaadi. On dokuzuncu yüzyılda yazarlar suçlu aradı: Venedik'i, Montferrat Markisi Bonifacio'yu, Švabya Philipp'i, papayı. Harris'in özetine göre yirminci yüzyılda önce 'kazalar' kuramı, sonra Bizans-Batı düşmanlığının birikmesi öne çıktı; 2003'te Harris ve Angold iki karma açıklama sundu. Harris'e göre tartışma artık tek bir sebebi aramıyor, geniş bağlamı ve tesadüfü birlikte tartıyor.",
   kesinlik:"tartismali",
@@ -21,7 +21,7 @@ window.EKOKUMA_ROMA_D = [
 
 { id:"tartisma-venedik-misir-gizli-antlasma-hopf-hanotaux", tur:"tartisma", yayin_adayi:true,
   baslik:"Venedik, sefere Mısır'la anlaşıp yön mü değiştirtti? 'Belge' çöktü",
-  olay:["1204-04-13|IV. Haçlı Seferi'nin İstanbul'u alması"],
+  olay:["1204-04-13|Dördüncü Haçlı Seferi İstanbul’u zaptetti"],
   kisa:"1868'de bulunduğu sanılan 13 Mayıs 1202 tarihli Venedik–Mısır antlaşması, 1877'de Hanotaux'ya göre çok daha geç bir döneme aittir; 'Venedik ihaneti' kuramı bilimde çöktü.",
   metin:"Mas Latrie, Ernoul'un anlatısına dayanarak Venedikliler'in Mısır sultanıyla gizli anlaşıp seferi ticari çıkar için Bizans'a yönelttiğini ileri sürdü. 1868'de Karl Hopf, bu antlaşmanın 13 Mayıs 1202 tarihli metnini bulduğunu iddia etti. Gabriel Hanotaux 1877'de, söz konusu metnin 1202'de yapılamayacağını, daha geç, belki 1208 ya da 1212 dolaylarında olduğunu gösterdi. Harris'e göre bu, kuramı ciddi bilimde bitirdi; ama popüler kitaplarda yaşadı ve Nicol'ın Byzantium and Venice'inde bile izine rastlanır. Queller'in 1977 tarihli anlatısı büyük ölçüde bu kuramı çürütmek için yazılmıştır.",
   kesinlik:"tartismali",

@@ -170,7 +170,7 @@ window.EKOKUMA_GENEL_G1_1214 = [
 { id:"tartisma-harre-683-uc-gun-mubah-iddiasi-ve-ravileri",
   tur:"tartisma",
   baslik:"Harre 683: ‘Medine üç gün mubah kılındı’ anlatısı nereden geliyor? Râvîler ve kaynaklar nasıl okunuyor?",
-  olay:["0683-08-27|Harre Savaşı: Emevî ordusu Medine'yi ele geçirip yağmaladı"],
+  olay:["0683-08-27|Harre Savaşı: Emevî ordusu Medineliler'i yendi"],
   kisa:"Hocaoğlu (2025), Harre'de Müslim b. Ukbe'nin orduya Medine'yi ‘üç gün mubah’ kıldığı ve cinsel saldırı yapıldığı anlatılarının hangi kaynak ve râvîlere dayandığını inceler; şiddet ve yağmanın kesin olduğunu, bu ayrıntıların ise tartışmalı olduğunu söyler.",
   metin:"Harre'de Medineliler 27 Zilhicce 63 / 27 Ağustos 683'te Müslim b. Ukbe'nin ordusuna yenildi; kaynaklar Medine'nin üç gün ‘mubah’ kılındığını ve sahabe kızlarına saldırıldığını da anlatır. Hocaoğlu'na göre cinsel saldırı haberini veren ilk iki kaynak Yâkûbî'nin Târîh'i ile İbn Kuteybe'ye nispet edilen el-İmâme ve's-siyâse'dir; ikisi de bu haberi senetsiz aktarır, dayandıkları Ebû Mihnef ve Medâ'inî ise hadis eleştirmenlerince zayıf sayılır. Taberî'de aynı olayı anlatan başka râvîler, İbn Sa'd, Belâzurî ve İbnü'l-Esir böyle bir haber vermez; makale, ‘savaşın şiddeti kesin’ ama anlatının ‘daha trajik gösterilmiş olabileceğini’ söyler.",
   kesinlik:"tartismali",

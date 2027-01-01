@@ -103,12 +103,6 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"«Constantinople Convention of the Suez Canal», Wikisource (metin) https://en.wikisource.org/wiki/Constantinople_Convention_of_the_Suez_Canal — «Done at Constantinople, the 29th day of the month of October, in the year 1888»; Madde I: «The Suez Maritime Canal shall always be free and open, in time of war as in time of peace»",
   ic_not:"Gün metnin kapanış satırından okundu; sayfa başlığında görünen 2 Mart 1888 taslak günüdür. Başka bir kaynakta onay değişim günü 22 Aralık ile 28 Aralık arasında çelişir; ratifikasyon yazılmadı." },
 
-{ taraflar: ["ingiltere", "mehdi"], kimlik:"m-039157","toprak":true,  t:"1898-09-02", b:"Omdurman Savaşı — Kitchener Mehdî devletini yendi", tur:"savas",
-  onem:4, dunya:3, kapsam:"dis", etiket:["savas","ingiltere","misir","afrika","konu-askeri"],
-  yer_id:"Hartum",
-  d:"Kitchener komutasındaki Anglo-Mısır ordusu modern tüfek ve makineli tüfeklerle Halife Abdullah'ın Mehdî ordusunu Omdurman'da yok etti. Savaş Mehdî gücünü fiilen ortadan kaldırdı; Halife Kasım 1899'a dek yakalanmadı.",
-  kaynak:"National Army Museum, «The Battle of Omdurman» https://www.nam.ac.uk/whats-on/battle-omdurman — 2 Eylül 1898; «effectively dismantled the Mahdist power»; «Egypt and Sudan» https://www.nam.ac.uk/explore/egypt-and-sudan — Mehdîler ~27.000 kayıp, Anglo-Mısır 43 ölü",
-  ic_not:"Gün NAM sayfasında okundu (iki sayfa). Aynı gün kronoloji_misir.js ve devletler.js'te kayıtlı; bu madde İngiliz yönüdür. KAMERA ODAĞI (KASA 09.12): atlasta 'Omdurman' noktası yok; odak en yakın kayıtlı yer 'Hartum'e verildi — BEYANLI YAKLAŞIKLIK." },
 
 { kimlik:"m-039164","toprak":false,  t:"1902-01-30", b:"İngiliz-Japon İttifakı imzalandı", tur:"antlasma",
   onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","ingiltere","japonya","konu-diplomasi"],

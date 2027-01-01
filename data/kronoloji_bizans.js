@@ -129,11 +129,6 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"TDV İslâm Ansiklopedisi 'Galata' maddesi (Saint-Michel Kilisesi adı ilk kez 1296'da geçer) — okunan: 1296 (yalnız kilisenin ilk anılışı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
 // ═══════════ II. OSMANLI'NIN DOĞUŞU ve KATALANLAR (1300-1330) ═══════════
-{ kimlik:"m-007901","toprak":false,  odak_yer:["Karabiga"], t:"1302-07-27", b:"Koyunhisar (Bapheus) — Osman Gazi'nin ilk zaferi", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["savas","toprak-kayip","konu-askeri"],
-  yer_id:"",
-  d:"Pachymeres'in kaydına göre Yalova yakınında yapılan savaşta Osman Gazi imparatorluk kuvvetlerini yendi. Bu, Osmanlı Beyliği ile Bizans arasındaki ilk meydan savaşıdır ve Bizans'ın Bitinya'daki şehirlerinin birer birer kuşatılmasının önünü açtı.",
-  kaynak:"bizans" },
 
 
 { kimlik:"m-007940","toprak":false,  t:"1305-04-30", b:"Roger de Flor öldürüldü — Katalan İntikamı başladı", tur:"isyan",
@@ -433,11 +428,6 @@ window.KRONOLOJI_BIZANS = [
   d:"II. Manuel, Korint berzahını kapatan altı millik suru yeniden yaptırdı ve masrafını Moralı toprak sahiplerine yükledi. Sur otuz yıl sonra topla yıkılacaktı; Bizans'ın son büyük inşa hamlesi buydu.",
   kaynak:"A. A. Vasiliev, History of the Byzantine Empire 324–1453, University of Wisconsin Press 1952, «Manuel II (1391-1425) and the Turks» https://www.ellopos.net/elpenor/vasilief/manuel-ii.asp?pg=11 — «In 1415, Manuel himself visited the Peloponnesus, where his second son Theodore was Despot» ; el-kitabi" },
 
-{ kimlik:"m-009317","toprak":false,  t:"1416-05-29", b:"Venedik Gelibolu açıklarında Osmanlı donanmasını yendi", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"Gelibolu",
-  d:"Venedik filosu Osmanlı donanmasını ağır bir yenilgiye uğrattı ve Ege'de birkaç yıllık bir denge sağladı. Bizans bu zaferin tarafı değildi — kendi denizinde artık yalnız seyirciydi.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mehmed I» https://islamansiklopedisi.org.tr/mehmed-i — «1 Rebîülâhir 819 / 29 Mayıs 1416» ; el-kitabi" },
 
 { kimlik:"m-009377","toprak":false,  t:"1421-06-25", b:"II. Murad tahta çıktı — Bizans 'şehzade kozu'nu oynadı", tur:"siyaset",
   onem:5, dunya:2, kapsam:"dis", etiket:["siyaset","savas","konu-askeri","konu-siyasi","konu-hanedan"],
@@ -447,11 +437,6 @@ window.KRONOLOJI_BIZANS = [
   ic_not_t:"eski gün 1421-05-26 TDV'de yok; iki TDV maddesi (ham metin 14 Ekim 2026 okundu) 23 Cemâziyelâhir 824 / 25 Haziran 1421 der (karşılık TDV'nin, çeviri yapılmadı). 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014); padisahlar.js I. Mehmed bitişi (1421-05 → 1421-06) birlikte düzeltildi." },
 
 
-{ kimlik:"m-009400","toprak":true,  t:"1423-09-14", b:"Selanik Venedik'e devredildi — savunulamayan şehrin satışı", tur:"toprak-kayip",
-  onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"Selanik",
-  d:"Despot Andronikos, savunamadığı şehri Venedik'e teslim etti. Bizans artık kendi şehirlerini koruyamadığı için başkalarına devrediyordu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Selânik» https://islamansiklopedisi.org.tr/selanik — «Selânik'teki Venedik idaresini (1423-1430) şehrin tarihinde görülen en kederli dönem diye nitelemiştir» [yalnız yıl teyitli; gün teyitsiz] ; el-kitabi" },
 
 { kimlik:"m-009408","toprak":true,  t:"1424-02-22", b:"Yeni tâbiyet antlaşması — haraç geri geldi", tur:"antlasma",
   onem:4, dunya:2, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
@@ -534,11 +519,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Papanın elçisi kardinal Isidoros birliği Ayasofya'da resmen ilan etti. Halkın büyük bölümü ayine katılmayı reddetti ve şehir, kuşatmaya bölünmüş bir hâlde girdi.",
   kaynak:"bizans" },
 
-{ kimlik:"m-009720","toprak":false,  t:"1453-04-06", b:"İstanbul kuşatması başladı", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"İstanbul",
-  d:"Osmanlı ordusu surların önünde mevzilendi ve o güne kadar görülmemiş büyüklükte toplarla ateşe başladı. Şehri savunanların sayısı yedi bin dolayındaydı; on dört kilometrelik surlar için bu, her yüz metreye elli kişi demekti.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mehmed II» https://islamansiklopedisi.org.tr/mehmed-ii — «26 Rebîülevvel - 20 Cemâziyelevvel 857 (6 Nisan - 29 Mayıs 1453)» ; el-kitabi" },
 
 
 { kimlik:"m-009723","toprak":false,  t:"1453-05-23", b:"Beklenen Batı filosu yok — son umut kesildi", tur:"savas",

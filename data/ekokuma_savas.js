@@ -358,8 +358,8 @@ window.EKOKUMA_SAVAS = [
   "kesinlik": "kesin",
   "olay": [
     "1596-10-26|Haçova",
-    "1596-10-26|Haçova bozgunu",
-    "1596-10-26|Kırım kuvvetleri",
+    "1596-10-26|Haçova Meydan Muharebesi",
+    "1596-10-26|Haçova Meydan Muharebesi",
     "1596-10-12",
     "1596-06-20"
   ],
@@ -526,7 +526,7 @@ window.EKOKUMA_SAVAS = [
   bag:"İki görüş çelişmez, ölçek konusunda ayrışır: biri yoklamayı yangını tutuşturan kıvılcım, öteki zaten yanan bir ateşe dökülen yakıt gibi görür. Kesin olan, Haçova'nın askerî zaferinin Anadolu'da bir iç güvenlik bedeli doğurduğudur; zafer 1606'ya kadar süren savaşın gidişini de değiştirmedi.",
   not:"Zaferden sonra Cigalazâde'nin, Eğri'ye gelmeyip savaşa az kuvvet gönderen Kırım Hanı Gazi Giray'ı azlettirmesi de rakiplerince aleyhine kullanıldı.",
   kesinlik:"tartismali",
-  olay:["1596-10-26|Haçova","1596-10-26|Haçova bozgunu","1599-01-01|Karayazıcı"],
+  olay:["1596-10-26|Haçova","1596-10-26|Haçova Meydan Muharebesi","1599-01-01|Karayazıcı"],
   kaynak:"TDV: hacova-meydan-savasi · TDV: cigalazade-sinan-pasa · TDV: celali-isyanlari" , "ic_not": "16.12 TEYİT2 [tek]: Teyitli: 1596 Mezőkeresztes zaferi; yoklamada bulunmayan sipahiler firari sayılıp aranmış/idam edilmiş, toprakları alınmış, kaçanlar Celâlî güçlerine katılmış. FARK: kaynak emri Kuyucu Murad Paşa'ya yazar; kart Cigalazade Sinan Paşa'ya; 30.000 sayısı kaynakta yok. [k1: EBSCO Research Starters, Great Jelali Revolts (ebsco.com/research-starters/history/great-jelali-revolts/)]"}
 
 ];

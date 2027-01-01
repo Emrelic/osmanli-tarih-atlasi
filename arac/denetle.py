@@ -4478,8 +4478,6 @@ BILINEN_AYRI = {
      "Kyros Lidya'yı yendi; Anadolu Pers İmparatorluğu'na katıldı"),  # no 6 AYRI: Pasargad dönemi / Lidya fethi
     ('Persepolis: Ahameniş (Pers) İmparatorluğu dönemi başlar',
      "Ahameniş Darius Gandhara'yı fethetti: Taksila bölgesi Gandhara krallığından Pers İmparatorluğu'na geçti"),  # no 8 AYRI: Persepolis / Gandhara
-    ("Hannibal Mago Selinus ve Himera'yı yıktı: Kartaca batı Sicilya'ya yerleşti",
-     "Kartacalılar Selinous'u yıktı (MÖ 409)"),  # no 10 GORUNUM: Selinus yıkımı
     ("Zhou Kralı Weilie Han hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri",
      "Zhou Kralı Weilie Wei hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri"),  # no 11 AYRI: Zhou: Han / Wei ayrı tanıma
     ("Zhou Kralı Weilie Han hanedanını lord olarak tanıdı: Jin'in üç bölünmüş devletinden biri",
@@ -4490,8 +4488,6 @@ BILINEN_AYRI = {
      "Latium: Latium düzenlendi (Latin Savaşı sonu): bölge Roma Cumhuriyeti'ne bağlandı"),  # no 14 AYRI: Capua / Latium
     ('Babil, Uruk: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu',
      'Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu'),  # no 16 AYRI: Babil / Ekbatana
-    ("Ahameniş İmparatorluğu / Kyros II'nin Persis krallığı: Ahameniş Devleti sona erer (III. Dareios, 330)",
-     'Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu'),  # no 17 AYRI: Ahameniş sonu / Ekbatana devri
     ("Zhang Han Yong Kralı oldu, başkent Feiqiu: Feiqiu (Xingping) Yong Krallığı'na geçti",
      "Han Feiqiu'yu aldı, Zhang Han öldü: Feiqiu Yong Krallığı'ndan Han'a geçti"),  # no 26 AYRI: Feiqiu iki ayrı el değiştirme
     ("Han hanedanının kuruluşu - Liu Bang'ın imparator ilanı (MÖ 202): Batı Han hanedanı kurulur",

@@ -126,12 +126,6 @@ window.KRONOLOJI_GURCISTAN = [
   d:"Osmanlı Devleti, Gürcistan Krallığı'nın parçalanma sürecindeyken Karadeniz kıyısındaki Acaristan bölgesini (Batum ve çevresi) fethetti; bu, Osmanlı'nın Gürcü topraklarındaki ilk kalıcı kazanımıdır ve bir yüzyıl sonraki Çıldır Eyaleti genişlemesinin öncüsüdür.",
   kaynak:"gurcistan (TDV, madde: gurcistan — 'Acaristan (Batum) ve çevresi 1479'da fethedildi')" },
 
-{ kimlik:"m-010200","toprak":true,  odak_yer:["Tiflis","Kutaisi","Telavi"], t:"1490-01-01", b:"Krallığın Kartli, Kaheti ve İmereti'ye bölünmesi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",
-  etiket:["siyaset","bolunme","konu-siyasi"],
-  yer_id:"", kapsam_genis:true,
-  ic_not_t:"#631: 1490 — M. Kapanadze (Kutaisi 2005) s.3 · R. Metreveli, Bull. Georg. Natl. Acad. Sci. 15/3 (2021) s.110 — krallığın bölünmesi 1490'da tanındı (antlaşmalar 1491-1492). Kakheti için 1465-1466 (Metreveli 2021 s.110; Toumanoff 1951) anlatıları ayrı bir fiilî ayrılıktır; İki kaynak üç krallığı birlikte verir.",
-  d:"I. Alexandre'ın (1412-1442) ölümünden sonraki veraset kavgaları krallığı üçe böldü: Kartli, Kaheti ve İmereti. TDV bölünmeyi kesin bir güne bağlamıyor, genel olarak Alexandre sonrası dönemi işaret ediyor; 1490 standart akademik tarihyazımının kabul ettiği kesinleşme tarihidir.",
-  kaynak:"gurcistan · M. Kapanadze, გაერთიანების ტენდენციები XVI-XVII სს. საქართველოში (Kutaisi 2005) s.3 · R. Metreveli, «Critical Periods in the History of Georgia (15th Century)», Bull. Georg. Natl. Acad. Sci. 15/3 (2021) s.110" },
 
 { kimlik:"m-010201","toprak":true,  t:"1490-01-01", b:"Samçhe (Meskheti) Atabekliği'nin tam bağımsızlaşması", tur:"bolunme", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","bolunme","konu-siyasi"],
@@ -147,11 +141,6 @@ window.KRONOLOJI_GURCISTAN = [
 
 {"kimlik":"m-011281", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] amasya-antlasmasi (TDV, zaten doğrulanmış — bkz. data/kronoloji_iran.js)","toprak":true,"odak_yer":["Amasya","Kutaisi","Tiflis"],"t":"1555-05-29","b":"Amasya Antlaşması — Gürcistan'ın Osmanlı-Safevî nüfuz bölgelerine bölünmesi","tur":"antlasma","onem":5,"dunya":3,"kapsam":"dis","etiket":["antlasma","diplomasi","toprak","konu-askeri","konu-diplomasi"],"yer_id":"","kapsam_genis":true,"devletler":["OSMANLI","safevi","imereti","megrelya-prensligi","guria-prensligi","gurcistan"],"d":"Osmanlı ile Safevî arasındaki ilk resmî barış antlaşması Gürcistan'ı da taksim etti: batısı (İmereti, Megrelya/Dadyan, Güryel ve Kartli'nin bir kısmı) Osmanlı, doğusu (Kaheti ve Kartli'nin çoğu) Safevî nüfuz bölgesi sayıldı. Gürcü tarafının hiç katılmadığı bu taksim, ülkenin kendi rızası dışında iki imparatorluk arasında paylaşılmasının ilk resmî belgesidir.","kaynak":"amasya-antlasmasi (TDV)","ic_not_birlesim":"KIRIM-3112 (30.12.2026), aynı olayın ikiz maddeleri birleştirildi; silinen: m-025250 1555-05-29 «Amasya Barışı ile Osmanlı-Safevî nüfuz bölgelerine bölündü» (devletler.js)"},
 
-{ kimlik:"m-011652", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] cildir-savasi (TDV, zaten doğrulanmış — bkz. data/olaylar_ek2.js) + ahiska (TDV — 'Ahıska atabegleri, Lala Mustafa Paşa’nın Çıldır Savaşı (1578) sonunda Osmanlı idaresine girdiler')","toprak":false,  t:"1578-08-09", b:"Çıldır Zaferi — Osmanlı ordusu Safevî kuvvetlerini yendi", tur:"savas", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","savas","konu-askeri"],
-  yer_id:"Ardahan",
-  d:"Lala Mustafa Paşa ve Özdemiroğlu Osman Paşa komutasındaki Osmanlı ordusu Safevî kuvvetlerini Çıldır'da ağır bir yenilgiye uğrattı. Bu zafer Kafkasya'nın kapılarını Osmanlı'ya açtı; on beş gün içinde Tiflis'in fethi ve Ahıska atabegliğinin Osmanlı idaresine girmesiyle sonuçlandı.",
-  kaynak:"cildir-savasi (TDV) + ahiska (TDV — 'Ahıska atabegleri, Lala Mustafa Paşa’nın Çıldır Savaşı (1578) sonunda Osmanlı idaresine girdiler')" },
 
 { kimlik:"m-011655", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `gurcistan`: \"24 Ağustos’ta Tiflis şehrini savaşsız ele geçirdiler\" (künyedeki mükerrer maddeden taşındı; birebirliği sınandı; önceki tırnaklı özetleme TDV gövdesinde birebir YOKTU, kaldırıldı); D2'de TDV günü yazılmıştı; mükerrer olarak kaldırıldı","toprak":true,  t:"1578-08-24", b:"Tiflis'in Lala Mustafa Paşa tarafından fethi", tur:"fetih", onem:5, dunya:3, kapsam:"dis",
   etiket:["askeri","fetih","konu-askeri"],

@@ -210,11 +210,6 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   kaynak:"Ralph S. Kuykendall, The Hawaiian Kingdom, cilt 1 (University of Hawaii Press, 1938). Sayfa verilmedi. · https://www.nps.gov/parkhistory/online_books/kona/history5a.htm ; https://ags.hawaii.gov/archives/online-exhibitions/centennial-exhibit/kuhina-nui-1819-1864/king-kamehameha-ii/",
   taraflar:["hawaii-kralligi"], etiket:["konu-siyasi"] },
 
-{ kimlik:"m-015321","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1840-10-08", k:"siyasi",tur:"siyasi", b:"Hawaii ilk anayasasını yayımladı — mutlak monarşi sınırlandı",
-  gun:"8 Ekim 1840", yer:"Honolulu", yer_id:"Honolulu", kisiler:"Kamehameha III",
-  d:"Kamehameha III, 1840 anayasasıyla Hawaii'ye yazılı bir hukuk düzeni, iki meclisli bir yasama organı ve bağımsız yargı getirdi. Arazi sistemi (Mahele, 1848) ve yabancıların toprak edinmesi bu çerçevede gelişti. Anayasayla bir yüksek mahkeme kuruldu.",
-  kaynak:"Ralph S. Kuykendall, The Hawaiian Kingdom, cilt 1 (University of Hawaii Press, 1938). Sayfa verilmedi. · https://ags.hawaii.gov/archives/online-exhibitions/centennial-exhibit/kuhina-nui-1819-1864/king-kamehameha-iii/ ; http://www.hawaiihistory.org/index.cfm?fuseaction=ig.page&PageID=285",
-  taraflar:["hawaii-kralligi"], etiket:["konu-siyasi"] },
 
 
 // ── RYUKYU KRALLIĞI ────────────────────────────────────────────────

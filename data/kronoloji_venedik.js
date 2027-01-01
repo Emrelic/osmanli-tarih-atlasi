@@ -146,10 +146,6 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"Treccani, 'La conquista della terraferma' (Terraferma genişlemesi) · Dikkat: şehirlerin ALINIŞ GÜNLERİ doğrulanmadı" },
 
 
-{ kimlik:"m-009316","toprak":false,  t:"1416-05-29", b:"Gelibolu deniz savaşı — Osmanlı donanmasının imhası", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Gelibolu",
-  etiket:["askeri","konu-askeri"],
-  d:"Pietro Loredan komutasındaki Venedik donanması Gelibolu önünde Osmanlı donanmasını dağıttı. İki devletin ilk büyük deniz çatışmasıdır ve Venedik'in bir asır sürecek denizdeki üstünlüğünü tescil etti.",
-  kaynak:"TDV `venedik`: ilk çatışma dönemi 1415-1419, Osmanlı donanmasının imhasıyla", ic_not_kaynak:"depo `data/savaslar.js` (1416-05-29)" },
 
 { kimlik:"m-009364", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":true,  t:"1420-10-01", b:"Friuli'nin fethi — Aquileia patrikliğinin sonu", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Udine",
   etiket:["toprak-kazanc","askeri","konu-askeri","konu-din"],
@@ -220,11 +216,6 @@ window.KRONOLOJI_VENEDIK = [
   kaynak:"Treccani, Enciclopedia Italiana 'Carlo VIII re di Francia' (https://www.treccani.it/enciclopedia/carlo-viii-re-di-francia_(Enciclopedia-Italiana)/) (özetten görüldü) «Ma, finalmente, il 22 agosto 1494 C. lasciava Vienne: il 9 settembre era ad Asti» (Alp geçişi günü verilmiyor).",
   ic_not:"V9c: atlas t=1494-09-01 (ay başı) tam bir olaya bağlı değil; kaynak 22 Ağustos'ta Vienne'den hareket, 9 Eylül'de Asti. İstilanın 'başlama günü' tanımı belirsiz; t değişmedi, DOĞRULANMADI damgası sürer. | [01.01.2027: kaynak alanından taşınan çalışma notu] Treccani, Enciclopedia Italiana 'Carlo VIII re di Francia' (https://www.treccani.it/enciclopedia/carlo-viii-re-di-francia_(Enciclopedia-Italiana)/) — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): «Ma, finalmente, il 22 agosto 1494 C. lasciava Vienne: il 9 settembre era ad Asti» (Alp geçişi günü verilmiyor).", kapsam_genis:true },
 
-{ kimlik:"m-010270","toprak":false,  t:"1495-07-06", b:"Fornovo ve Venedik Ligi", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
-  d:"Venedik'in öncülük ettiği lig, Fransız ordusunu Fornovo'da karşıladı ve İtalya'dan çekilmesini sağladı. Cumhuriyet kısa bir süre için yarımadanın hakemi gibi göründü; bu görüntü on üç yıl sonra Cambrai'yi doğuracaktı.",
-  kaynak:"Treccani, Storia di Venezia, M. E. Mallett, 'Venezia e la politica italiana: 1454-1530', https://www.treccani.it/enciclopedia/venezia-e-la-politica-italiana-1454-1530_(Storia-di-Venezia)/ — «Il 6 luglio, mentre scendeva a valle dagli Appennini, trovò ad attenderlo a Fornovo l'esercito della Lega»",
-  ic_not:"DOĞRULANDI (V9a, Treccani Mallett): 6 Temmuz (1495). | [01.01.2027: kaynak alanından taşınan çalışma notu] KOORDİNATÖR OKUDU (Mac tarayıcısı, 9 Aralık 2026; birebir cümle; V9a ajan özeti tek başına sayılmadı): Treccani, Storia di Venezia, M. E. Mallett, 'Venezia e la politica italiana: 1454-1530', https://www.treccani.it/enciclopedia/venezia-e-la-politica-italiana-1454-1530_(Storia-di-Venezia)/ — «Il 6 luglio, mentre scendeva a valle dagli Appennini, trovò ad attenderlo a Fornovo l'esercito della Lega»", yer_kon:[44.7075,10.1075] },
 
 { kimlik:"m-010297","toprak":false,  odak_yer:["Venedik","İskenderiye","Beyrut"], t:"1498-05-20", b:"Ümit Burnu yolunun açılması — baharat tekelinin kırılması", tur:"kriz", onem:5, dunya:5, kapsam:"dis", yer_id:"", kapsam_genis:true,
   etiket:["ekonomi","kriz","konu-siyasi","konu-ekonomi"],
@@ -297,10 +288,6 @@ window.KRONOLOJI_VENEDIK = [
 
 {"kimlik":"m-011537","toprak":true,"t":"1571-08-01","b":"Magosa'nın düşüşü — Kıbrıs'ın kaybı","tur":"toprak-kayip","onem":4,"dunya":3,"kapsam":"dis","yer_id":"Magosa","etiket":["askeri","toprak-kayip","konu-askeri"],"d":"On bir aylık savunmanın ardından Magosa teslim oldu ve Kıbrıs'ın fethi tamamlandı. Komutan Marcantonio Bragadin'in öldürülmesi, Venedik'te İnebahtı seferinin en güçlü propaganda gerekçesi oldu.","kaynak":"TDV `kibris` (gövdesi okundu): \"9 Rebîülevvel 979'da (1 Ağustos 1571) Magosa'nın iltihakıyla tamamlanmıştır\"","kesinlik":"gun"},
 
-{ kimlik:"m-011542", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `inebahti` slug CANLI (gövdesi OKUNMADI)","toprak":false,  t:"1571-10-07", b:"İnebahtı (Lepanto) deniz zaferi", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"İnebahtı",
-  etiket:["askeri","ittifak","konu-askeri","konu-diplomasi"],
-  d:"Kutsal Birlik donanması İnebahtı'da Osmanlı donanmasını imha etti; Venedik kadırgaları filonun en büyük tek unsuruydu. Zafer Avrupa'da çağ açan bir olay gibi kutlandı, ama Kıbrıs geri alınamadı ve Osmanlı donanması bir yıl içinde yeniden kuruldu — Venedik tarihyazımı bu tezadı özellikle işler.",
-  kaynak:"TDV `inebahti` madde CANLI (gövdesi OKUNMADI)", ic_not_kaynak:"depo `data/savaslar.js` (1571-10-07)" },
 
 { kimlik:"m-011570","odak_yer":["Lefkoşa","Magosa"],"toprak":true,  t:"1573-03-07", b:"Osmanlı-Venedik Antlaşması — Kıbrıs'ın terki", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
   etiket:["antlasma","toprak-kayip","ekonomi","konu-askeri","konu-diplomasi","konu-ekonomi"],
@@ -362,10 +349,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Malta seferi diye İstanbul'dan çıkan Osmanlı donanması Navarin'den ayrıldıktan sonra asıl hedefin Girit olduğunu açıkladı ve Hanya'nın kuzeybatısındaki Aya Todori adası önüne geldi; adadaki iki Venedik kalesi iki günde alındı. Yirmi dört yıl sürecek savaş, Venedik tarihinin en uzun ve en pahalı mücadelesi oldu.",
   kaynak:"Metin Menekşe, \"17. Yüzyılda Osmanlı Devleti’nde Makbul iken Maktul Olan Bir Devlet Adamı: Kaptan-ı Derya Silahdâr Yusuf Paşa (1604-1646)\", Stratejik ve Sosyal Araştırmalar Dergisi 5/3 (2021), DOI 10.30692/sisad.987261: \"Bundan sonra donanma, 23 Haziran günü, Hanya’nın kuzeybatısındaki Aya Todori Adası önüne gelmiş ve Girit sahiline çok yakın olan bu adadaki iki kale iki günde zapt edilmiştir\" — cümle donanmanın ada önüne gelişini tarihliyor · aynı makalede Kâtib Çelebi aktarımı: \"Rebî‘ülâhırın yirmi sekizinde (23 Haziran 1645) muhâsara etdiklerinde\" · Atlasın devlet kaydındaki \"Girit (Kandiye) Savaşı başladı\" maddesinin (1645-01-01, mükerrer silmede kaldırıldı) olayı BUDUR", "taraflar":["venedik", "girit-venedik"], "ic_not_ikiz":"IKIZ-BALKAN-HARITA-0101: devletler.js 1645-06-24 «Girit Savaşı başladı: Osmanlı kuvvetleri 24 Haziran 1645’te Hanya önünde siper kazdı, kale 22 Ağustos’ta teslim alındı.» (m-025689) kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: S. Pekdoğan, «Girit Seferi’nin İlk Safhasına Işık Tutan Bir Kaynak: Pîrî Paşazâde Hüseyin ve Eseri Târih-i Feth-i Hanya», Akademik Tarih ve Araştırmalar Dergisi 12 (2025), 58-87 (https://dergipark.org.tr/tr/download/article-file/4619822): 24 Haziran · «Girit’in Fethine Işık Tutan Bir Eser: Tevârîh-i Cezîre-i Girid», Trakya Üniversitesi Sosyal Bilimler Dergisi 2019, 433-451 (https://dergipark.org.tr/tr/download/article-file/746097): 29 Cemâziyelâhir 1055 = 22 Ağustos 1645 · Enciclopedia Italiana «Creta»: çıkarma Haziran 1645 (okundu 31.12.2026)" },
 
-{ kimlik:"m-012467", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI ¦ Dikkat: TDV `hanya` slug'ı ÖLÜ (302, ölçüldü); mükerrer olarak kaldırıldı | KAYNAKNOT2: kaynak alanından çıkan: Dikkat: TDV `hanya` maddesi ÖLÜ (302, ölçüldü); mükerrer olarak kaldırıldı ¦ madde 1006'da BÖLÜNDÜ: \"savaşın başlaması\" kısmı 1645-06-23 maddesine geçti ¦ gün doğrulanmadı","toprak":true,  t:"1645-08-22", b:"Hanya'nın fethi — elli dört günlük kuşatmanın sonu", ic_not_ham_gun:"22 Ağustos 1645 — Hanya Kalesi'nin fethi (Menekşe 2021) · Dikkat: aynı makalede 19 Ağustos 1645 Venedik'in TESLİM TEKLİFİ günüdür (Adıyeke 2002 aktarımı) ve makalenin İngilizce özeti fethi yanlışlıkla \"August 19, 1645\" diye veriyor — makale kendi içinde uyumsuz, BEYAN", gun:"22 Ağustos 1645", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Hanya",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Osmanlı ordusu elli dört gün süren bir kuşatmadan sonra Hanya Kalesi'ni aldı; Yusuf Paşa \"Hanya Fâtihi\" unvanını kazandı.",
-  kaynak:"TDV `girit` (gövdesi okundu): \"elli dört gün süren bir kuşatmadan sonra Hanya Kalesi'ni aldı\" (1055/1645) · TDV `venedik`: 1645-1669 dönemi · gün: Metin Menekşe, \"17. Yüzyılda Osmanlı Devleti’nde Makbul iken Maktul Olan Bir Devlet Adamı: Kaptan-ı Derya Silahdâr Yusuf Paşa (1604-1646)\", Stratejik ve Sosyal Araştırmalar Dergisi 5/3 (2021), DOI 10.30692/sisad.987261: \"22 Ağustos 1645 tarihinde Hanya Kalesi’ni fethederek “Hanya Fâtihi” unvanını almıştır.\" — cümle kalenin fethini tarihliyor", ic_not_kaynak:"daha önce künyede 1645-01-01 yazılıydı, kaynaksız (yıl hassasiyeti)" },
 
 { kimlik:"m-012473", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: GÜN DOĞRULANMADI","toprak":false,  t:"1646-03-01", b:"Patrisyenliğin satışa çıkarılması — savaşın anayasal bedeli", tur:"reform", onem:5, dunya:1, kapsam:"ic", yer_id:"Venedik",
   etiket:["anayasa","ekonomi","konu-ekonomi","konu-islahat","konu-hukuk"],
@@ -410,10 +393,6 @@ window.KRONOLOJI_VENEDIK = [
   d:"Morosini'nin Eğriboz'u geri alma girişimi savunma karşısında kırıldı ve ordu salgınla eridi. Venedik'in Ege'deki en değerli kaybını telafi etme umudu burada bitti.",
   kaynak:"atlasın savaş kaydı (1688-10-20)" },
 
-{ kimlik:"m-012978", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Dikkat: gün DOĞRULANMADI","toprak":true,  t:"1692-01-01", b:"Granbosa Kalesi'nin kaybı", tur:"toprak-kayip", onem:2, dunya:1, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Girit'in kuzeybatısındaki Granbosa Kalesi Osmanlılar tarafından alındı ve adada kalan üç Venedik mevziinden biri düştü.",
-  kaynak:"TDV `girit` (gövdesi okundu): \"Granbosa Kalesi ise 1692 yılında ele geçirilmişti\" · gün doğrulanmadı", ic_not_kaynak:"depo `savaslar.js` (1692-01-01)", yer_kon:[35.6119,23.5814] },
 
 { kimlik:"m-012998","toprak":true,  t:"1694-09-21", b:"Sakız'ın alınması", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"dis", yer_id:"Sakız",
   etiket:["askeri","toprak-kazanc","konu-askeri"],

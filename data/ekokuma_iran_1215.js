@@ -76,7 +76,7 @@ window.EKOKUMA_IRAN_1215 = [
 {
   id: "iran-nadir-sah-hindistan-ganimeti-1739", tur: "tartisma-meselesi", yayin_adayi: false,
   baslik: "Nadir Şah'ın Hindistan ganimeti: Tavus Tahtı ve Kohinoor nasıl kayboldu?",
-  olay: ["1739-03-13|Nadir Şah'ın Hindistan seferi — Delhi'nin yağmalanması"],
+  olay: ["1739-03-13|Nadir Şah Delhi'yi işgal edip yağmaladı"],
   kisa: "Delhi seferinin ganimeti için verilen rakamlar tek kaynağa dayanır; Kohinoor adının Nadir'e verilmesi rivayeti kanıtsızdır.",
   metin: "Sevinç (2011), ganimetin 500 milyon rupi değerinde olduğunu, altın-gümüş paranın bir deveye yük edildiğini, Kuh-i Nur ve Tavus Tahtı'nın İran'a götürüldüğünü ve halka üç yıl vergi muafiyeti verildiğini yazar; bu rakam okunan tek kaynaktadır ve metinde yazım hatası içeren bir ifade vardır, bu yüzden 'kaynağa göre' denilir. Şahin (2023), Kuh-i Nur'un Tavus Tahtı ile İran'a götürüldüğünü, 'Kuh-i Nur' adını Nadir'in verdiği rivayetinin Ball'ın Bernier notuna dayandığını ve Tavernier ile çeliştiğini, 1747'den sonra taşın Ahmed Şah Dürrani'ye geçtiğini yazar. Yazıcı (2019) Delhi'ye girişi 9 Mart 1739 olarak, ganimet sayımında muhasebecilerin aciz kaldığını (Esterabadi) anlatır. Çağdaş tarihçilerin (Esterabadi, Fraser) rakamları abartılı olabilir. Kart katliam ayrıntısı içermez.",
   kesinlik: "tartismali",

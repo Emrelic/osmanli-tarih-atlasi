@@ -270,10 +270,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"II. Felipe'nin Madrid yakınında yaptırdığı manastır-saray-türbe kompleksi, hem kraliyet gücünün hem Karşı-Reform dindarlığının simgesi olarak tasarlandı. Mimar Juan Bautista de Toledo'nun ölümünden sonra projeyi Juan de Herrera tamamladı.",
   kaynak:"standart akademik kaynak (Kamen, kültür bölümü)" },
 
-{ kimlik:"m-011441","toprak":false,  t:"1565-05-19", gun:"19 Mayıs 1565 donanma Malta önünde (TDV); karaya çıkış 21 Mayıs — Batı literatürü 18 Mayıs der, TDV esas", b:"Malta Kuşatması başladı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Malta",
-  etiket:["askeri","kusatma","konu-askeri"],
-  d:"Osmanlı donanması, Malta Şövalyeleri'nin adasını kuşattı; İspanya kralı II. Felipe'nin egemenliği altındaki Sicilya Krallığı, kuşatma boyunca şövalyelere destek ve erzak sağladı.", ic_not_d:"TDV `malta-kusatmasi` maddesi ölçülmüş ve zayıf/erişilemez çıktığından bu madde standart akademik kaynağa dayanıyor.",
-  kaynak:"TDV `malta` (İdris Bostan): donanma 18 Şevval (19 Mayıs) Malta önüne geldi, 20 Şevval (21 Mayıs) karaya çıktı" },
 
 { kimlik:"m-011446","toprak":false,  t:"1565-09-08", gun:"8 Eylül 1565 kuşatma kalktı (TDV); Don García'nın yardım kuvveti 6 Eylül'de karaya çıkmıştı", b:"İspanyol \"Büyük Yardım\" filosu kuşatmayı kırdı", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"Malta",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -705,10 +701,6 @@ window.KRONOLOJI_ISPANYA = [
   d:"Papa III. Paulus'un fermanıyla Santo Domingo'da kurulan üniversite, Amerika kıtasındaki ilk yükseköğretim kurumu oldu; İspanya'nın sömürge idaresini yalnız askerî-ekonomik değil kurumsal-eğitimsel bir proje olarak da kurduğunun erken kanıtıdır.",
   kaynak:"standart akademik kaynak (Elliott, The Old World and the New)", yer_id:"Santo Domingo" },
 
-{ kimlik:"m-011125","toprak":false,  t:"1545-12-13", b:"Trent Konsili açıldı — İspanyol teologların öncü rolü", tur:"din", onem:3, dunya:4, kapsam:"dis", 
-  etiket:["din","felsefe","konu-din"],
-  d:"Katolik Kilisesi'nin Reform'a karşı kendini yeniden tanımladığı konsile İspanyol teologlar (Domingo de Soto başta olmak üzere) doktrin tartışmalarında belirleyici katkılar sundu; II. Felipe konsil kararlarını İspanya'da harfiyen uygulatarak Karşı-Reform'un en sıkı takipçisi kimliğini pekiştirdi.",
-  kaynak:"standart akademik kaynak (Kamen, Spain 1469-1714)", yer_id:"Trento" },
 
 { kimlik:"m-011186","toprak":false,  t:"1550-08-15", b:"Valladolid Tartışması — Las Casas ile Sepúlveda karşı karşıya", tur:"felsefe", onem:4, dunya:3, kapsam:"ic", yer_id:"Valladolid",
   etiket:["felsefe","hukuk","sosyal","konu-din","konu-sosyal","konu-hukuk"],

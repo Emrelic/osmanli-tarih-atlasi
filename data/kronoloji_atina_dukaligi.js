@@ -13,10 +13,6 @@
 //    için kayıptır. `dunya` değerleri BİREBİR aynıdır.
 window.KRONOLOJI_ATINA_DUKALIGI = [
 
-{ kimlik:"m-006421","toprak":true,  t:"1204-04-13", b:"IV. Haçlı Seferi'nin İstanbul'u alması", tur:"siyaset", onem:5, dunya:4, kapsam:"dis", yer_id:"İstanbul",
-  etiket:["siyaset","toprak-kazanc","konu-askeri","konu-siyasi"],
-  d:"Haçlılar İstanbul'u aldı ve Bizans toprakları Latin beyleri arasında paylaşıldı. Orta Yunanistan, Selânik Kralı Boniface de Montferrat'ın payına düştü ve oradan bir vassala verilecekti. Atina Dukalığı bu paylaşımın doğrudan ürünüdür.",
-  kaynak:"TDV 'atina' md.: \"1204: Haçlılar tarafından ele geçirilen şehir\" · Lock, The Franks in the Aegean 1204-1500", ic_not_kaynak:"`dunya:4`" },
 
 { kimlik:"m-006401","toprak":true,  t:"1204-01-01", b:"Otto de la Roche'un Atina beyi olması — dukalığın kuruluşu", tur:"kurulus", onem:5, dunya:2, kapsam:"dis", yer_id:"Atina",
   etiket:["kurulus","toprak-kazanc","konu-askeri","konu-siyasi"],

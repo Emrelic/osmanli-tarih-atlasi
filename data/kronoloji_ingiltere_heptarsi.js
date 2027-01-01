@@ -29,11 +29,6 @@ window.KRONOLOJI_INGILTERE_HEPTARSI = [
   kaynak:"Bede, Historia Ecclesiastica I.15 (Fordham çevirisi, https://sourcebooks.web.fordham.edu/basis/bede-book1.asp): \"In the year of our Lord 449 ... The two first commanders are said to have been Hengist and Horsa\"; Anglo-Saxon Chronicle 449 (Ingram, https://avalon.law.yale.edu/medieval/ang05.asp): \"Hengest and Horsa, invited by Wurtgern ... landed in Britain\"",
   ic_not:"Yalnız yıl teyitli (YYYY-01-01). Tarih Bede/ASC geleneğidir; arkeolojik ve modern akademik tartışmada tam yıl kesin sayılmaz." },
 
-{ taraflar: ["sussex-kralligi"], kimlik:"m-038192","toprak":true,  t:"0477-01-01", b:"Ælle ve oğulları Güney Sakson kıyısına çıktı (Sussex'in geleneksel kuruluşu)", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
-  etiket:["siyaset","goc","konu-siyasi"], yer_id:"",
-  d:"Chronicle'a göre Ælle üç oğlu Cymen, Wlencing ve Cissa ile üç gemide Britanya'ya geldi; sonraki kayıtlarda Andred kalesini kuşatıp içindekileri öldürdü. Bu, Sussex (Güney Saksonlar) krallığının geleneksel başlangıcı sayılır.",
-  kaynak:"Anglo-Saxon Chronicle 477 ve 490 (Ingram, https://avalon.law.yale.edu/medieval/ang05.asp): \"This year came Ella to Britain, with his three sons, Cymen, and Wlenking, and Cissa, in three ships\"",
-  ic_not:"Yalnız yıl teyitli. ASC'nin erken yıl dizisi sonradan derlenmiş geleneksel kronolojidir; Ingram çevirisi yazım biçimi 'Ella'." },
 
 { taraflar: ["wessex"], kimlik:"m-038193","toprak":true,  t:"0519-01-01", b:"Cerdic ve Cynric Batı Sakson (Wessex) yönetimini üstlendi", tur:"kurulus", onem:3, dunya:1, kapsam:"ic",
   etiket:["siyaset","konu-siyasi"], yer_id:"Winchester",
@@ -115,11 +110,7 @@ window.KRONOLOJI_INGILTERE_HEPTARSI = [
   kaynak:"Anglo-Saxon Chronicle 793, Whitelock (ed.) 1961 s.35-36 (Ulvund web neşri, https://www.hist.uib.no/grunnfag/kjelder/789_793_the.html): \"the ravages of heathen men miserably destroyed God's church on Lindisfarne, with plunder and slaughter\", 8 June; English Heritage, Lindisfarne Priory (https://www.english-heritage.org.uk/visit/places/lindisfarne-priory/history/viking-raid): 8 June 793",
   ic_not:"ÇELİŞKİ: Ingram çevirisi (ang08.asp) ASC metnindeki 'ides of January'den altıncı gün (8 Ocak) verir; Whitelock çevirisi ve English Heritage 8 Haziran verir (ASC'deki 'Ocak' bir yazıcı hatası sayılır). İki kaynak (Whitelock 1961 + English Heritage) 8 Haziran'ı seçer; Britannica okunamadı (403). 8 Haziran alındı." },
 
-{ taraflar: ["mercia"], kimlik:"m-038239","toprak":false,  t:"0796-07-29", b:"Mercia Kralı Offa öldü", tur:"hukumdar", onem:5, dunya:1, kapsam:"ic",
-  etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"",
-  d:"Chronicle, Mercia kralı Offa'nın ölümünü kaydeder. Offa, Heptarşi'nin en güçlü kralıydı; Kent, Sussex ve Doğu Anglia üzerindeki üstünlüğü ölümüyle çözülmeye başladı.",
-  kaynak:"Anglo-Saxon Chronicle 796 (Ingram, https://avalon.law.yale.edu/medieval/ang08.asp): \"This year Offa, king of the Mercians, died on the fourth before the kalends of August\"",
-  ic_not:"ÇELİŞKİ: Aynı Ingram sayfasında 794 girişi 'fourth day before the ides of August' (10 Ağustos) verir; 796 girişi 'fourth before the kalends of August' = 29 Temmuz. Yıl 796, gün 29 Temmuz seçildi (Ingram'ın 796 girişi); üçüncü kaynak okunmadı. Jülyen gün." },
+{ taraflar:["mercia"], kimlik:"m-038239", toprak:false, t:"0796-07-29", b:"Mercia Kralı Offa öldü", tur:"hukumdar", onem:5, dunya:1, kapsam:"ic", etiket:["siyaset", "hukumdar", "konu-siyasi"], yer_id:"", d:"Chronicle, Mercia kralı Offa'nın ölümünü kaydeder. Offa, Heptarşi'nin en güçlü kralıydı; Kent, Sussex ve Doğu Anglia üzerindeki üstünlüğü ölümüyle çözülmeye başladı.", kaynak:"Anglo-Saxon Chronicle 796 (Ingram, https://avalon.law.yale.edu/medieval/ang08.asp): \"This year Offa, king of the Mercians, died on the fourth before the kalends of August\"", ic_not:"ÇELİŞKİ: Aynı Ingram sayfasında 794 girişi 'fourth day before the ides of August' (10 Ağustos) verir; 796 girişi 'fourth before the kalends of August' = 29 Temmuz. Yıl 796, gün 29 Temmuz seçildi (Ingram'ın 796 girişi); üçüncü kaynak okunmadı. Jülyen gün.", odak_yer:["Tamworth"], ic_not_ikiz:"İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. «Offa ölür» (m-020858, devletler.js, 0796-07-29) kaynak sayılmayan atıf: Britannica 'Offa'" },
 
 { taraflar: ["wessex"], kimlik:"m-038248","toprak":false,  t:"0865-01-01", b:"Büyük Pagan Ordu Thanet'e çıktı ve Kent'le barış yaptı", tur:"isgal", onem:5, dunya:2, kapsam:"ic",
   etiket:["askeri","konu-askeri"], yer_id:"",

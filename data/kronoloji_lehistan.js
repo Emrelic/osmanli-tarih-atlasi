@@ -301,11 +301,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Tahtı bırakırken cumhuriyetin komşuları tarafından paylaşılacağını söylediği konuşma, Polonya hafızasında bir kehanet olarak anılır. Yüz yıl sonra taksimler bu sözü doğrulayacaktı.",
   kaynak:"el-kitabi" },
 
-{ kimlik:"m-012742","toprak":true,  t:"1672-08-27", b:"Kamaniçe düştü — Podolya Osmanlı'ya geçti", tur:"toprak-kayip",
-  onem:5, dunya:3, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri"],
-  yer_id:"Kamaniçe",
-  d:"Dokuz günlük kuşatmanın ardından Avrupa'nın en güçlü kalelerinden sayılan Kamaniçe Osmanlılara teslim oldu (3 Cemâziyelevvel 1083). Polonya anlatısında bu, Hristiyan Avrupa'nın kalkanı olma iddiasının en ağır yarası ve cumhuriyetin savunamaz hâle geldiğinin kanıtıdır.",
-  kaynak:"kamanice" },
 
 // onem:4 — Kamaniçe'nin düşüşü 5'lik dönüm noktası; Bucaş onun hukukî
 // sonucu. Ayrı bir "dönüm noktası" iddiası kaynakla savunulamayacağı için

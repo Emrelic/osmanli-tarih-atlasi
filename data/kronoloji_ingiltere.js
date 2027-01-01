@@ -209,10 +209,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"II. Edward'ın büyük ordusu, Robert Bruce'un çok daha küçük İskoç kuvveti karşısında ağır bir bozguna uğradı; savaş, İskoç bağımsızlığının fiilen güvence altına alındığı dönüm noktası sayılır. Yenilgi II. Edward'ın iktidarını da derinden sarstı.",
   kaynak:"A Dictionary of World History (OUP), «Bannockburn, Battle of (24 June 1314)» https://www.oxfordreference.com/display/10.1093/acref/9780199685691.001.0001/acref-9780199685691-e-348 — «Bannockburn, Battle of (24 June 1314)» ; el-kitabi", yer_kon:[56.09,-3.91] },
 
-{ kimlik:"m-008160","toprak":true,  t:"1328-05-04", b:"Edinburgh-Northampton Antlaşması — İskoç bağımsızlığı tanındı", tur:"antlasma",
-  onem:5, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kayip","iskocya","ingiltere","konu-askeri","konu-diplomasi"],
-  d:"III. Edward'ın naipliği döneminde imzalanan antlaşmayla İngiltere, Robert Bruce'u İskoçya kralı ve İskoçya'nın bağımsızlığını resmen tanıdı. Barış kısa sürdü; III. Edward reşit olduktan sonra antlaşmayı tanımayıp savaşı yeniden başlattı.",
-  kaynak:"The Oxford Companion to British History (OUP), «Northampton, treaty of (1328)» https://www.oxfordreference.com/display/10.1093/acref/9780199677832.001.0001/acref-9780199677832-e-3107 — «On 4 May 1328 Edward III ... recognized Robert I (Bruce) as king» ; el-kitabi", yer_id:"Edinburg", ic_not_t:"eski gün 1328-05-01 yalnız güvensiz kaynakta (el-kitabi); Oxford Companion: 4 Mayıs 1328 (Northampton onayı; Edinburgh imzası 17 Mart 1328). 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014)" },
 
 // ═════════════ B) YÜZYIL SAVAŞLARI'NIN BAŞLANGICI (1327-1360) ═════════════
 
@@ -505,12 +501,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"II. Felipe'nin İngiltere'yi istila etmek üzere gönderdiği 130 gemilik büyük donanma, İngiliz filosunun taktikleri ve ardından gelen fırtınalarla ağır kayıplar vererek dağıldı; Gravelines açıklarındaki çarpışma dönüm noktası oldu. Zafer, İngiltere'nin bağımsızlığını pekiştirdi ve deniz gücü olarak yükselişinin sembolü hâline geldi.",
   kaynak:"The Oxford Companion to British History (OUP), «Armada, Spanish» https://www.oxfordreference.com/display/10.1093/acref/9780199677832.001.0001/acref-9780199677832-e-208 — «fireship attack on the night of 7 August, and on the following day» ; el-kitabi", yer_kon:[51.009,2.098] },
 
-{ kimlik:"m-011971","toprak":false,  t:"1601-01-10", b:"Doğu Hindistan Şirketi'ne kraliyet fermanı verildi", tur:"kurulus",
-  onem:5, dunya:5, ic_not_dunya:"KRON-BOLGE-1110 (Emre, 10 Kasım 2026, öneri listesi onayı): 3→5 — İngiliz Doğu Hindistan Şirketi — sömürge çağının kurucu kuruluşu", kapsam:"dis", etiket:["ekonomi","kurulus","ingiltere","konu-siyasi","konu-ekonomi"],
-  yer_id:"Londra",
-  ic_not_ham_gun:"GREGORYEN 10 Ocak 1601 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 31 Aralık 1600 Jülyen/eski üslup · eski not: 31 Aralık 1600 JÜLYEN (İngiliz eski takvimi; Gregoryen 10 Ocak 1601)", gun:"10 Ocak 1601 (Jülyen takvimiyle 31 Aralık 1600)",
-  d:"Elizabeth, Asya ile ticareti tekelinde toplayan Doğu Hindistan Şirketi'ne on beş yıllık bir ferman verdi. Şirket, sonraki iki buçuk yüzyılda salt bir ticaret kuruluşundan Hindistan'ın fiilî hükümdarına dönüşecek bir yapının temelini attı.",
-  kaynak:"A Dictionary of Economics (OUP), «East India Company» https://www.oxfordreference.com/display/10.1093/acref/9780198759430.001.0001/acref-9780198759430-e-4309 — «granted a Royal Charter on 31 December 1600» ; el-kitabi" },
 
 // ═════════════ I) ERKEN STUART DÖNEMİ VE İÇ SAVAŞ (1603-1660) ═════════════
 
@@ -1140,11 +1130,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Disraeli'nin öncülük ettiği Berlin Kongresi, Ayastefanos Antlaşması'nın Rusya'ya tanıdığı aşırı kazanımları geriye çekerek Osmanlı topraklarının büyük bölümünü Osmanlı'da bıraktı; Disraeli bunu 'onurlu bir barış' olarak Britanya'ya sundu. Antlaşma, Balkanlar'ın sınırlarını yeniden çizerek 20. yüzyıl başına kadar sürecek bölgesel gerginliklerin de zeminini oluşturdu.",
   kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_rusya.js ve kronoloji_habsburg.js ile BİREBİR eşleştirildi" },
 
-{ kimlik:"m-016255","toprak":true,  t:"1882-09-13", b:"Tell el-Kebir Savaşı — Britanya Mısır'ı işgal etti", tur:"isgal",
-  onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","birlesik-krallik","konu-askeri"],
-  yer_id:"Kahire",
-  d:"Mısır'da Urabi Paşa önderliğindeki millî hareketin Britanya çıkarlarını tehdit etmesi üzerine Britanya kuvvetleri Tell el-Kebir'de Mısır ordusunu kesin biçimde yendi ve Kahire'ye girdi. İşgal fiilen kalıcı hâle geldi; Mısır'ın Osmanlı'ya bağlılığı nominal olarak 1914'e kadar sürdü.",
-  kaynak:"ingiltere (TDV) + misir (TDV)" },
 
 { kimlik:"m-016280","toprak":false,  t:"1884-01-01", b:"Uluslararası Meridyen Konferansı Greenwich'i başlangıç meridyeni kabul etti", tur:"bilim",
   onem:4, dunya:3, kapsam:"ic", etiket:["bilim","idari","birlesik-krallik","konu-idari","konu-diplomasi","konu-bilim"],
@@ -1623,12 +1608,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"İngiliz İç Savaşı'nda Kral'a karşı savaşan İngiliz Parlamentosu, askerî destek karşılığında İskoç Kovenantçılarla Presbiteryenliği her iki krallıkta da yerleştirmeyi öngören bir ittifak imzaladı. İttifak, İskoç ordusunun İngiltere'deki iç savaşa doğrudan katılmasını sağladı.",
   kaynak:"The Oxford Companion to British History (OUP) via encyclopedia.com, «Solemn League and Covenant» https://www.encyclopedia.com/philosophy-and-religion/christianity/protestant-denominations/solemn-league-and-covenant — «sworn by members of the House of Commons on 25 September» ; el-kitabi", yer_id:"Edinburg" },
 
-{ kimlik:"m-012536","toprak":false,  t:"1650-09-13", b:"Dunbar Savaşı — Cromwell İskoçya'yı yendi", tur:"savas",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","savas","iskocya","konu-askeri"],
-  yer_id:"",
-  ic_not_ham_gun:"GREGORYEN 13 Eylül 1650 (CLAUDE.md Takvim, Emre 4 Kasım 2026; UMIT EK-julyen-oneri) — kaynak günü 3 Eylül 1650 Jülyen/eski üslup · eski not: 3 Eylül 1650 JÜLYEN (İngiliz eski takvimi; Gregoryen 13 Eylül 1650)", gun:"13 Eylül 1650 (Jülyen takvimiyle 3 Eylül 1650)",
-  d:"II. Charles'ı kral tanıyan İskoçlara karşı sefer düzenleyen Cromwell, sayıca üstün İskoç ordusunu Dunbar'da beklenmedik bir taktikle bozguna uğrattı. Zafer, Cromwell'in İskoçya'yı fiilen fethedip İngiliz Commonwealth'ine bağlamasının önünü açtı.",
-  kaynak:"The Oxford Companion to British History (OUP) via encyclopedia.com, «Dunbar, battle of» https://www.encyclopedia.com/history/modern-europe/wars-and-battles/battle-dunbar — «On 2 September Cromwell's army … was bottled up at Dunbar» ; el-kitabi", yer_kon:[55.997,-2.515] },
 
 { kimlik:"m-012936","toprak":false,  t:"1689-08-06", b:"Killiecrankie Savaşı — ilk Jakobit ayaklanması", tur:"savas",
   onem:3, dunya:1, kapsam:"ic", etiket:["askeri","savas","isyan","iskocya","konu-askeri","konu-isyan"],

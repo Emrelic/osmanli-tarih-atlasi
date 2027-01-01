@@ -3828,3 +3828,15 @@ Nisbet Bain 1908, s. 185: 22 Ekim 1612 (Jülyen; 1 Kasım) · Bol'shaya rossiysk
 
 ## Ç-SAVAS-ISGAL-0101-5 (Yueyang'ın alınışı 1938, 1 Ocak 2027)
 Japan Year Book 1939-40, günlük: 11 Kasım 1938 · China Year Book 1939: 12 Kasım. KARAR: AÇIK; haritada 11 Kasım kaldı, üçüncü kaynak okunmadı.
+
+## Ç-IKIZ6-0101-1 (Mauretania kralı Ptolemaios'un ölüm yeri ve ilhakın günü, 1 Ocak 2027)
+m-001087: Lugdunum'da öldürüldü, krallık 44'te Claudius zamanında eyalet oldu · m-001085: Roma'ya çağrıldı, 42 · m-019911: Roma'da öldürüldü. KARAR: AÇIK; hakem araştırması yapılmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ6-0101-2 (Valensiya'nın I. Jaume'ye geçtiği gün, 1 Ocak 2027)
+m-006966: 28 Eylül 1238 · m-006965: 22 Eylül 1238 (Gran Enciclopèdia Catalana alıntısı). KARAR: AÇIK; teslim antlaşması ile giriş ayrı günler olabilir, kaynaklar bu turda açılmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ6-0101-3 (Zadar'ın Dördüncü Haçlı Seferi'nce alındığı gün, 1 Ocak 2027)
+m-006360: 15 Kasım 1202 (TDV Haçlılar) · m-038448: 18 Kasım 1202 (Božilov 2009; aynı yazı Faral'ın 24 Kasım'ını varsayım sayar). KARAR: AÇIK; 18 Kasım için ikinci bağımsız kaynak aranmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ6-0101-4 (Rus ordusunun 1806'da Dinyester'i geçtiği gün, 1 Ocak 2027)
+m-014531: 23 Kasım 1806 (Jülyen 11 Kasım; gün teyitsiz) · m-014534: 30 Kasım 1806 (TDV Akkirman). KARAR: AÇIK; geçiş günü ile Akkirman'ın alınışı ayrı olabilir, maddeler birleştirilmedi.

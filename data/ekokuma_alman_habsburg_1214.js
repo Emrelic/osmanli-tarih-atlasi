@@ -224,7 +224,7 @@ window.EKOKUMA_ALMAN_HABSBURG_1214 = [
 
 { id:"ah-kagit-parcasi-1914", tur:"savas-hikayesi",
   baslik:"'Bir kâğıt parçası için mi?' Berlin'de savaştan önceki son görüşme",
-  olay:["1914-08-04|Almanya'nın Belçika'yı işgali"],
+  olay:["1914-08-04|Almanya Belçika'yı işgale başladı, İngiltere Almanya'ya savaş ilan etti"],
   kisa:"Britanya elçisinin raporuna göre Alman başbakanı, Belçika'nın tarafsızlığını koruyan antlaşma için 'bir kâğıt parçası' dedi.",
   metin:"4 Ağustos 1914'te Alman birlikleri Belçika'ya girmişti. Britanya elçisi Edward Goschen, gece yarısına kadar ilerlemenin durdurulmasını istedi; dışişleri bakanı Jagow bunun mümkün olmadığını söyledi. Elçi sonra Başbakan Bethmann Hollweg'in yanına gitti ve onu çok sarsılmış buldu. Raporuna göre başbakan yirmi dakika kadar konuştu: Britanya yalnızca 'tarafsızlık' sözcüğü için, 'bir kâğıt parçası' için akraba bir ulusla savaşa giriyordu. Goschen ise verilen sözü tutmanın ülkesi için bir onur meselesi, bir 'ölüm kalım' konusu olduğunu söyledi.",
   kesinlik:"iddia",

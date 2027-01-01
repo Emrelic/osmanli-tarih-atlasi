@@ -124,11 +124,7 @@ window.KRONOLOJI_ANADOLU = [
 
 // ───────────────────────── KARAMANOĞULLARI (1256-1487) — kaynak: karamanogullari (TDV, tam gövde okundu)
 
-{ taraflar: ["karaman"], kimlik:"m-007239","toprak":true,  t:"1256-01-01", b:"Karaman Bey, Ermenek-Mut yöresinde beyliğin temelini attı", tur:"kurulus",
-  onem:5, dunya:1, kapsam:"ic", etiket:["kurulus","askeri","konu-askeri","konu-siyasi"],
-  yer_id:"Ermenek",
-  d:"Anadolu Selçuklu Devleti'nin Moğol baskısıyla otoritesinin çöktüğü bir dönemde, Karaman Bey Toros dağlarının kuzey eteklerinde Ermenek-Mut yöresinde bağımsız bir güç olarak ortaya çıktı. Kardeşi Nûre Sûfî ile birlikte hareket etti; TDV bu doğuşu Selçuklu otoritesinin bölgede çözülmesine bağlıyor.",
-  kaynak:"karamanogullari" },
+{ taraflar:["karaman"], kimlik:"m-007239", toprak:true, t:"1256-01-01", b:"Karaman Bey, Ermenek-Mut yöresinde beyliğin temelini attı", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", etiket:["kurulus", "askeri", "konu-askeri", "konu-siyasi"], yer_id:"Ermenek", d:"Anadolu Selçuklu Devleti'nin Moğol baskısıyla otoritesinin çöktüğü bir dönemde, Karaman Bey Toros dağlarının kuzey eteklerinde Ermenek-Mut yöresinde bağımsız bir güç olarak ortaya çıktı. Babası Nûre Sûfî ile birlikte hareket etti; beyliğin doğuşu Selçuklu otoritesinin bölgede çözülmesine bağlanır.", kaynak:"karamanogullari", odak_yer:["Karaman", "Ermenek"], ic_not_ikiz:"İKİZ6-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Anadolu Selçuklu Devleti'nin Moğol baskısıyla otoritesinin çöktüğü bir dönemde, Karaman Bey Toros dağlarının kuzey eteklerinde Ermenek-Mut yöresinde bağımsız bir güç olarak ortaya çıktı. Kardeşi Nûre Sûfî ile birlikte hareket etti; TDV bu doğuşu Selçuklu otoritesinin bölgede çözülmesine bağlıyor.» ‖ «Karaman Bey, Ermenek-Mut yöresinde faaliyete başladı (babası Nûre Sûfî ile)» (m-023290, devletler.js, 1256-01-01) notu: Düzeltme 9 Aralık 2026: 'kardeşi'→'babası'; dayanak: islamansiklopedisi.org.tr/karamanogullari (babası da Nûre Sûfî diye anılan Nûreddin Bey); LAB denetimi: DOĞRU" },
 
 
 { kimlik:"m-007578","toprak":false,  taraflar:["karaman"], t:"1276-01-01", b:"Şemseddin Mehmed Bey, Ermenek subaşılığına getirildi", tur:"hukumdar",
@@ -408,11 +404,6 @@ window.KRONOLOJI_ANADOLU = [
 
 { kimlik:"m-004769", toprak:true, taraflar:["buyuk-selcuklu", "bizans", "selcuklu"], t:"1071-08-26", b:"Malazgirt zaferi Anadolu'nun kapısını açtı", tur:"savas", onem:5, dunya:5, kapsam:"dis", etiket:["Malazgirt", "Büyük Selçuklu", "Bizans", "konu-askeri"], yer_id:"", d:"Büyük Selçuklu Sultanı Alparslan, Bizans İmparatoru IV. Romanos Diogenes'i Malazgirt'te ağır bir yenilgiye uğrattı; bu zafer Türkmen boylarının önündeki son büyük engeli kaldırarak Anadolu'nun kapılarını açtı. Anadolu Selçuklu Devleti'ni kuracak olan I. Süleyman Şah da bu fetih dalgasının içinde yer aldı.", ic_not_d:"(TDV `selcuklular` maddesinin taşıdığı baştaki bağlam; devletin kendisi 1075'te kurulacaktır.)", kaynak:"selcuklular", yer_kon:[39.1467, 42.5397], kunye_disi:true, odak_yer:["İznik"], ic_not_ikiz:"İKİZ-0101: aynı olayı anlatan maddeler birleştirildi. «Malazgirt zaferi Anadolu'nun kapısını açtı» (m-022088, devletler.js, 1071-08-26)" },
 
-{ kimlik:"m-004806","toprak":true,  ayni:"m-004846", taraflar:["selcuklu"], t:"1078-01-01", ic_not:"Çelişki: TDV «İznik» ana metni 1078, aynı madde Azîmî'den 1075 (467) fethini de aktarır. Yerleşim dilimi ve m-004846 ile aynı yıl (1078) alındı; CELISKI-DEFTERI Ç-POSTIT-1216-1 (post-it #227).", b:"I. Süleyman Şah tarafından kuruldu, İznik başkent oldu", tur:"kurulus",
-  onem:5, dunya:2, kapsam:"ic", etiket:["kurulus", "İznik", "Süleyman Şah", "konu-siyasi"],
-  yer_id:"İznik",
-  d:"Malazgirt sonrası Anadolu'ya yayılan Türkmen beyleri arasından I. Süleyman Şah, İznik'i merkez edinerek Anadolu Selçuklu Devleti'ni kurdu. Devlet, kısa sürede Batı Anadolu'da Bizans'a karşı en güçlü Türk siyasi teşekkülü hâline geldi.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-004864","toprak":false,  odak_yer:["İznik"], taraflar:["selcuklu"], t:"1080-01-01", b:"Fetih sonrası nüfus ve iskân politikası", tur:"sosyal",
   onem:2, dunya:1, kapsam:"ic", etiket:["iskan", "göç", "tehcir", "Rumlar", "konu-sosyal", "konu-demografi"],
@@ -462,11 +453,6 @@ window.KRONOLOJI_ANADOLU = [
   kaynak:"selcuklular" },
 
 
-{ kimlik:"m-005210","toprak":true,  taraflar:["selcuklu"], t:"1106-09-02", b:"Malatya'nın fethi", tur:"toprak-kazanc",
-  onem:3, dunya:2, kapsam:"ic", etiket:["Malatya", "fetih", "konu-askeri"],
-  yer_id:"Malatya",
-  d:"Danişmendli Gümüştegin Gazi'nin ölümünün ardından I. Kılıcarslan, doğunun mâmur şehirlerinden Malatya'yı 1 Muharrem 500 / 2 Eylül 1106'da ele geçirdi.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-005223","toprak":false,  taraflar:["selcuklu"], t:"1107-07-13", b:"I. Kılıcarslan'ın Habur Nehri'nde ölümü", tur:"son",
   onem:3, dunya:2, kapsam:"dis", etiket:["Kılıcarslan", "Muhammed Tapar", "ölüm", "konu-siyasi", "konu-kisiler"],
@@ -590,11 +576,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Gıyâseddin Keyhusrev ve kız kardeşi Gevher Nesibe Hatun tarafından Kayseri'de Gevher Nesibe Darüşşifası ve bitişiğindeki Gıyâseddin Keyhusrev Tıp Medresesi kuruldu; Anadolu Selçuklu döneminin en erken şifahane-tıp medresesi kompleksidir.",
   kaynak:"bimaristan" },
 
-{ kimlik:"m-006478","toprak":true,  taraflar:["selcuklu"], t:"1207-01-01", b:"Antalya'nın fethi", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Antalya", "liman", "fetih", "konu-askeri", "konu-ulastirma"],
-  yer_id:"Antalya",
-  d:"I. Gıyâseddin Keyhusrev, ikinci sultanlığı döneminde Denizli ve Antalya yörelerini ele geçirdi (603/1207); Antalya'nın fethi Selçuklu ticaretine büyük katkı sağladı.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-006543","toprak":false,  taraflar:["selcuklu"], t:"1211-01-01", b:"I. Keyhusrev'in Alaşehir'de ölümü", tur:"son",
   onem:3, dunya:2, kapsam:"dis", etiket:["Laskaris", "İznik Rum İmparatorluğu", "ölüm", "konu-siyasi", "konu-kisiler"],
@@ -701,11 +682,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Anadolu Selçuklu döneminde Çankırı'da Atabey Ferruh Hastahanesi 1235 yılında inşa edildi.",
   kaynak:"bimaristan" },
 
-{ kimlik:"m-006946","toprak":false,  taraflar:["selcuklu"], t:"1237-05-31", b:"I. Alâeddin Keykubad'ın ölümü", tur:"son",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Keykubad", "ölüm", "zehirlenme", "konu-siyasi", "konu-kisiler"],
-  yer_id:"Kayseri",
-  d:"Anadolu Selçuklu Devleti'nin altın çağını yaşatan I. Alâeddin Keykubad, 4 Şevval 634 / 31 Mayıs 1237'de bir ziyafette zehirlenerek öldü ve Konya'ya defnedildi. Ölümüyle devletin yükseliş devri sona erdi, yerine geçen oğlu II. Gıyâseddin Keyhusrev ile çöküş devri başladı.",
-  kaynak:"keykubad-i" },
 
 { kimlik:"m-006991","toprak":false,  odak_yer:["Hısn-ı Mansûr (Adıyaman)","Malatya","Kırşehir"], taraflar:["selcuklu"], t:"1240-01-01", b:"Babaîler İsyanı", tur:"isyan",
   onem:5, dunya:2, kapsam:"ic", etiket:["Babaîler", "Baba İlyas", "Baba İshak", "Türkmenler", "konu-isyan"],
@@ -763,11 +739,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Moğol kumandanı Baycu'nun Anadolu'dan ayrılmasından sonra II. İzzeddin Keykâvus, 14 Rebîülâhir 655 / 1 Mayıs 1257'de Konya'da tekrar tahta oturtuldu.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-007300","toprak":true,  taraflar:["selcuklu"], t:"1259-01-01", b:"Ülkenin Mengü Han kararıyla ikiye bölünmesi", tur:"bolunme",
-  onem:4, dunya:2, kapsam:"dis", etiket:["Moğollar", "Mengü Han", "bölünme", "konu-siyasi"],
-  yer_id:"Konya",
-  d:"Büyük Moğol Kağanı Mengü Han'ın yarlığıyla Anadolu Selçuklu ülkesi II. İzzeddin Keykâvus ile IV. Kılıcarslan arasında ikiye bölündü (657/1259); Kızılırmak'ın doğusu Kılıcarslan'a bırakıldı.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-007385","toprak":false,  taraflar:["selcuklu"], t:"1262-01-01", b:"II. Keykâvus'un Bizans'a sığınması ve Dobruca'ya Türkmen yerleşimi", tur:"vassal",
   onem:3, dunya:3, kapsam:"dis", etiket:["Bizans", "Dobruca", "Sarı Saltuk", "göç", "konu-siyasi", "konu-demografi"],
@@ -879,11 +850,6 @@ window.KRONOLOJI_ANADOLU = [
   kaynak:"ilgazi-necmeddin" },
 
 
-{ kimlik:"m-005371","toprak":false,  taraflar:["artuklu"], t:"1122-11-19", b:"Necmeddin İlgazi vefat etti, Timurtaş tahta çıktı", tur:"hukumdar",
-  onem:3, dunya:2, kapsam:"ic", etiket:["hukumdar", "İlgazi", "Timurtaş", "konu-hanedan"],
-  yer_id:"Mardin",
-  d:"Mardin kolunun kurucusu Necmeddin İlgazi 17 Ramazan 516 (19 Kasım 1122) tarihinde yolculuk sırasında vefat etti. Yerine oğlu Timurtaş geçti; Timurtaş döneminde Halep üzerindeki Artuklu hâkimiyeti bir süre daha sürdü.",
-  kaynak:"ilgazi-necmeddin" },
 
 { kimlik:"m-005606","toprak":false,  taraflar:["artuklu"], t:"1144-01-01", b:"Fahreddin Kara Arslan Hasankeyf tahtına çıktı", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["hukumdar", "Hasankeyf", "Kara Arslan", "konu-hanedan"],
@@ -909,11 +875,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Musul Atabegi Seyfeddin Gazi, Mardin Artukluları üzerine yıkıcı bir sefer düzenledi ve şehri tahrip etti. Bu saldırı, Artukluların 12. yüzyıl ortasında Musul Atabegliği ile girdiği gerilimli komşuluk ilişkisinin bir örneğidir.",
   kaynak:"mardin" },
 
-{ kimlik:"m-005690","toprak":true,  taraflar:["artuklu"], t:"1150-01-01", b:"Kara Arslan Harput ve Gerger'i Artuklu topraklarına kattı", tur:"toprak-kazanc",
-  onem:3, dunya:2, kapsam:"ic", etiket:["toprak-kazanc", "Harput", "Gerger", "konu-askeri"],
-  yer_id:"Harput (Elazığ)",
-  d:"Fahreddin Kara Arslan, saltanatı sırasında Harput ve Gerger kalelerini ele geçirerek Hasankeyf koluna bağladı. Böylece Hasankeyf ve Harput kolları bir süre için aynı hükümdarın idaresinde birleşti.",
-  kaynak:"artuklular" },
 
 { kimlik:"m-005707","toprak":false,  taraflar:["artuklu"], t:"1152-01-01", b:"Necmeddin Alpı Mardin tahtına çıktı", tur:"hukumdar",
   onem:1, dunya:1, kapsam:"ic", etiket:["hukumdar", "Mardin", "Alpı", "konu-hanedan"],
@@ -1025,11 +986,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Moğollar 1252'den itibaren Diyarbekir-Mardin bölgesine girmeye başladı; İlhanlı hükümdarı Hülâgû, 1257'de kumandanı Yaşmut'u Meyyâfârikīn'in (Silvan) fethiyle görevlendirdi. Mardin Artukluları bu tarihten sonra fiilen Moğol/İlhanlı tâbiliğine girdi.",
   kaynak:"artuklular", yer_kon:[38.1394,41.0125] },
 
-{ kimlik:"m-007334","toprak":false,  taraflar:["artuklu"], t:"1260-01-01", b:"Necmeddin Gazi öldü, Kara Arslan Mardin tahtına çıktı", tur:"hukumdar",
-  onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar", "Mardin", "Kara Arslan", "konu-kisiler", "konu-hanedan"],
-  yer_id:"Mardin",
-  d:"I. Necmeddin Gazi'nin ölümü üzerine Mardin Artuklu tahtına Kara Arslan geçti. Saltanatı boyunca beylik, İlhanlı tâbiliği altında sınırlı bir özerklikle varlığını sürdürdü.",
-  kaynak:"artuklular" },
 
 { kimlik:"m-007792","toprak":false,  taraflar:["artuklu"], t:"1293-01-01", b:"Kara Arslan öldü, Şemseddin Dâvud ve ardından II. Necmeddin Gazi tahta çıktı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar", "Mardin", "Davud", "konu-kisiler", "konu-hanedan"],
@@ -1097,11 +1053,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Mecdüddin Îsâ, yükselen Akkoyunlu beyi Kara Osman'a karşı giriştiği muharebede 809'da (1406) öldürüldü. Yerine geçen Şehâbeddin Ahmed, beyliğin son üç yılına başkanlık edecekti.",
   kaynak:"artuklular" },
 
-{ taraflar: ["artuklu", "karakoyunlu"], kimlik:"m-009217","toprak":true,  t:"1409-01-01", b:"Mardin Karakoyunlu Kara Yûsuf'a teslim edildi, Artuklu Beyliği sona erdi", tur:"son",
-  onem:5, dunya:2, kapsam:"dis", etiket:["son", "Mardin", "Karakoyunlu", "Kara Yusuf", "konu-siyasi"],
-  yer_id:"Mardin",
-  d:"Son Mardin Artuklu hükümdarı Şehâbeddin Ahmed, artan Karakoyunlu baskısı karşısında direnemeyip Mardin'i Kara Yûsuf'a teslim etti. Böylece 1102'de Sökmen Bey'in Hasankeyf'i almasıyla başlayan Artuklu hâkimiyeti, üç yüzyıllık serüveninin ardından tarihe karıştı.",
-  kaynak:"artuklular" },
 
 
 // ═══════════════════ DULKADİROĞULLARI (1337-1522) ═══════════════════
@@ -1276,11 +1227,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Turnadağ Savaşı'nda Alâüddevle'nin ölümünün ardından Şehsuvaroğlu Ali Bey beyliğin başına geçti ve Osmanlı hâkimiyetini tanıyarak tâbi statüsünde yönetime devam etti. Bu, beyliğin bağımsızlığının fiilen sona erdiği ama tüzel varlığının yedi yıl daha sürdüğü bir dönemin başlangıcıydı.",
   kaynak:"dulkadirogullari" },
 
-{ kimlik:"m-010615","toprak":false,  odak_yer:["Halep","Elbistan"], taraflar:["dulkadir"], t:"1516-08-24", b:"Ali Bey Mercidâbık Savaşı'na katıldı", tur:"savas",
-  onem:3, dunya:5, kapsam:"dis", etiket:["Mercidâbık", "Memlük", "Osmanlı", "konu-askeri"],
-  yer_id:"", kapsam_genis:true,
-  d:"Osmanlı'ya tâbi olan Şehsuvaroğlu Ali Bey, Yavuz Sultan Selim'in Memlüklere karşı yürüttüğü Mercidâbık Savaşı'na Osmanlı ordusu safında katıldı. Bu katılım, beyliğin Osmanlı'ya bağlılığının askerî bir kanıtıydı.",
-  kaynak:"dulkadirogullari" },
 
 
 { kimlik:"m-010682","toprak":false,  odak_yer:["Hattuşa","Kırşehir"], taraflar:["dulkadir"], t:"1519-01-01", b:"Bozoklu Şeyh Celâl isyanının bastırılmasına katkı", tur:"isyan",

@@ -446,11 +446,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Bethlen'in ölümüyle Erdel'in 'altın çağı' sona erdi; ardılı I. Rákóczi György döneminde prenslik bir süre daha istikrarını korusa da, torunu II. Rákóczi György'nin 1657'deki talihsiz Lehistan seferi Erdel'in çöküşünü başlatacaktı.",
   kaynak:"akademik: Kontler (2002), s. 159-160" },
 
-{ kimlik:"m-012585","toprak":false,  t:"1657-01-01", devlet:"erdel", b:"II. Rákóczi György'nin talihsiz Lehistan seferi", tur:"savas", onem:4, dunya:2, kapsam:"dis",
-  etiket:["askeri","kriz","konu-askeri","konu-siyasi"],
-  yer_id:"", odak_yer:["Varşova"],
-  d:"Osmanlı'nın açık izni olmadan İsveç ile birlikte Lehistan'a giren Rákóczi'nin ordusu Tatar kuvvetlerince imha edildi; felaket, Osmanlı'nın Erdel üzerindeki denetimini sertleştirmesine ve prensliğin bir daha toparlanamayacağı bir çöküş sürecine yol açtı.",
-  kaynak:"akademik: Kontler (2002), s. 160-161", kapsam_genis:true },
 
 { kimlik:"m-012628","toprak":true,  t:"1660-08-27", devlet:"erdel", b:"Nagyvárad'ın Osmanlı'ya düşmesi", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -483,11 +478,6 @@ window.KRONOLOJI_MACARISTAN = [
   kaynak:"TDV `tokoli-imre` (sayfa okundu): \"15 Ekim 1685'te Serdar Melek İbrâhim Paşa'nın emriyle Varad Beylerbeyi Ahmed Paşa kendisine yardım için gelen İmre Tököli'yi yakalattı\" · \"2 Ocak 1686'da Belgrad'da serbest bırakıldığında Orta Macar Krallığı artık ortadan kalkmıştı\" · akademik: Kontler (2002), s. 166 · Düzeltme: başlık 15 Ekim'i Kassa'nın kaybına bağlıyordu; TDV o günü tutuklanmaya veriyor, Kassa'nın teslim günü bulunamadı" },
 
 
-{ kimlik:"m-012898","toprak":false,  t:"1687-08-12", devlet:"macaristan-habsburg", b:"İkinci Mohaç (Harsány) zaferi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","konu-askeri"],
-  yer_id:"Mohaç",
-  d:"Habsburg-Kutsal İttifak ordusu, Osmanlı kuvvetlerini 1526'daki bozgun alanına yakın bir yerde yenerek Macaristan'ın büyük bölümünün kurtarılış sürecini hızlandırdı; zafer sembolik olarak 'Mohaç'ın intikamı' diye anıldı.",
-  kaynak:"akademik: Kontler (2002), s. 166-167" },
 
 { kimlik:"m-012908","toprak":false,  t:"1687-12-09", devlet:"macaristan-habsburg", b:"Pressburg Diyeti — Macar tacının Habsburg hanedanında kalıtsallaşması", tur:"reform", onem:5, dunya:1, kapsam:"ic",
   etiket:["reform","kanun","kriz","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
@@ -713,11 +703,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Prusya karşısındaki ağır yenilgi, Habsburg monarşisinin Almanya'daki üstünlüğünü bitirirken Viyana'yı Macaristan'la bir an önce anlaşmaya zorladı; savaş sonrası müzakereler sekiz ay içinde Ausgleich'ı doğurdu.",
   kaynak:"akademik: Kontler (2002), s. 238-239", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı tarih, dunya:4", yer_kon:[50.2092,15.8328] },
 
-{ kimlik:"m-015869","toprak":false,  t:"1867-02-17", devlet:"macaristan-habsburg", b:"Andrássy Gyula'nın Macaristan başbakanı olması", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","idari","konu-idari","konu-hanedan"],
-  yer_id:"Peşte",
-  d:"1849'da idam edilmiş bir Kuruc önderinin torunu ve gıyaben idama mahkûm edilmiş bir sürgün olan Andrássy, Ausgleich müzakerelerinin sonuçlanmasından hemen önce ilk anayasal Macar hükümetinin başına geçti; atanması, uzlaşmanın artık fiilen kesinleştiğinin işaretiydi.",
-  kaynak:"akademik: Kontler (2002), s. 239-240" },
 
 
 { kimlik:"m-015878","toprak":false,  t:"1867-06-08", devlet:"macaristan-habsburg", b:"I. Ferenc József'in Budin'de Macar kralı olarak taç giymesi", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
@@ -814,11 +799,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Ady Endre başta olmak üzere bir kuşak genç şair ve yazarı bir araya getiren dergi, Macar edebiyatını taşra romantizminden koparıp Avrupa modernizmiyle buluşturdu; dergi 1941'e dek yayımlanarak 20. yüzyıl Macar edebiyatının en etkili platformu oldu.",
   kaynak:"akademik: Kontler (2002), s. 261-262" },
 
-{ kimlik:"m-016951","toprak":false,  t:"1914-07-28", devlet:"macaristan-habsburg", b:"Avusturya-Macaristan'ın Sırbistan'a savaş ilanı", tur:"savas", onem:5, dunya:5, kapsam:"dis",
-  etiket:["askeri","siyaset","konu-askeri","konu-siyasi"],
-  
-  d:"Macar Başbakanı Tisza István, hükümet toplantılarında savaşa en son razı olan isim olsa da nihayetinde savaş kararını destekledi; Macaristan, ortak ordu içindeki geniş askere alma katkısıyla Birinci Dünya Savaşı'na tam olarak girdi.",
-  kaynak:"akademik: Kontler (2002), s. 265-266", ic_not_kaynak:"bkz. `kronoloji_habsburg.js` aynı olay, dunya:5 (BİREBİR aynı)", yer_kon:[47.7113,13.6221], yer_id:"Viyana" },
 
 { kimlik:"m-017364","toprak":false,  t:"1918-10-31", devlet:"macaristan-habsburg", b:"Aster Devrimi (Őszirózsás forradalom) — Károlyi Mihály'nın iktidara gelmesi", tur:"isyan", onem:5, dunya:3, kapsam:"ic",
   etiket:["isyan","siyaset","hukumdar","konu-siyasi","konu-isyan","konu-hanedan"],

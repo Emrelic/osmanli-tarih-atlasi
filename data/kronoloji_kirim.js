@@ -86,11 +86,6 @@ window.KRONOLOJI_KIRIM = [
   yer_id:"",
   d:"Hacı Giray'ın oğullarından Mengli Giray, kardeşleriyle giriştiği mücadele sonunda tahta çıktı; hanlık boyunca üç kez tahta çıkıp inecektir.",
   kaynak:"kirim (TDV)", yer_kon:[44.736,33.919] },
-{ kimlik:"m-010006","toprak":true,  t:"1475-06-06", b:"Gedik Ahmed Paşa komutasındaki Osmanlı donanması Kefe'yi ve Ceneviz kıyı kolonilerini fethetti", tur:"savas", onem:5, dunya:4, kapsam:"dis",
-  etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Kefe",
-  d:"Osmanlı donanması Kefe başta olmak üzere Kırım'ın güney kıyısındaki Ceneviz kolonilerini ele geçirdi; kıyı şeridi doğrudan Osmanlı sancağı haline getirildi. Cenevizliler tarafından hapiste tutulan Mengli Giray bu fetih sırasında serbest bırakıldı.",
-  kaynak:"giray, kirim (TDV)" },
 { kimlik:"m-010011","toprak":true,  t:"1475-07-01", b:"Mengli Giray Osmanlı hâkimiyetini resmen tanıdı — Kırım Hanlığı Osmanlı'ya tâbi oldu", tur:"vassal", onem:5, dunya:4, kapsam:"dis",
   etiket:["siyaset","tabiiyet","konu-siyasi"],
    kapsam_genis:true,
@@ -244,11 +239,6 @@ window.KRONOLOJI_KIRIM = [
   yer_id:"",
   d:"1591 seferinin ardından Kırım ile Rusya arasında geçici bir barış dönemi başladı.",
   kaynak:"gazi-giray-ii (TDV)", kapsam_genis:true },
-{ kimlik:"m-011896","toprak":false,  t:"1596-10-26", b:"Kırım kuvvetleri Haçova (Mezőkeresztes) Meydan Savaşı'na katıldı; Gazi Giray savaş sonrası kısa süreliğine azledildi", tur:"savas", onem:3, dunya:2, kapsam:"dis",
-  etiket:["askeri","ittifak","darbe-askeri","konu-askeri","konu-diplomasi","konu-darbe"],
-  yer_id:"",
-  d:"Osmanlı-Habsburg cephesinde savaşın kaderini belirleyen Haçova Meydan Muharebesi'ne Kırım kuvvetleri de katıldı. Savaşın ardından Gazi Giray bir süre görevden alındıysa da üç ay içinde yeniden tahta çıktı.",
-  kaynak:"gazi-giray-ii (TDV)", ic_not_kaynak:"tarih data/kronoloji_habsburg.js:173 ile birebir", yer_kon:[47.82,20.72] },
 { kimlik:"m-011980","toprak":false,  t:"1602-01-01", b:"II. Gazi Giray, Peçuy'da kışlarken şiirler yazdı ve Peçuylu İbrahim'e hat sanatını öğretti", tur:"kultur", onem:2, dunya:1, kapsam:"ic",
   etiket:["edebiyat","kultur","konu-kultur"],
   
@@ -313,11 +303,6 @@ window.KRONOLOJI_KIRIM = [
   kaynak:"kirim, giray (TDV)", yer_kon:[49.0808,32.6494] },
 
 // === F) VİYANA'DAN PRUT'A (1683-1711) ========================================
-{ kimlik:"m-012831","toprak":false,  t:"1683-09-12", b:"Murad Giray komutasındaki Kırım kuvvetleri II. Viyana Kuşatması'na katıldı", tur:"savas", onem:3, dunya:5, kapsam:"dis",
-  etiket:["askeri","konu-askeri"],
-  
-  d:"Kırım kuvvetleri, Osmanlı ordusunun bir parçası olarak II. Viyana Kuşatması'na katıldı. Kuşatmanın Kahlenberg'de bozgunla sonuçlanması sırasında Murad Giray'ın kuvvetlerinin çatışmada yeterince aktif rol almadığı yönündeki suçlamalar, hanın kısa süre sonra görevden alınmasına zemin hazırladı.",
-  kaynak:"kirim (TDV, genel anlatım)", ic_not_kaynak:"tarih ve dunya puanı data/kronoloji_habsburg.js:271 ile birebir eşleştirildi", yer_id:"Viyana" },
 { kimlik:"m-012887","toprak":false,  t:"1687-01-01", b:"Rus Kumandan Golitsyn'in ilk Kırım seferi, bozkırın yakılması taktiğiyle püskürtüldü", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","konu-askeri"],
   yer_id:"Or Kapı (Ferahkirman)",

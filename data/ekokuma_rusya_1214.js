@@ -68,7 +68,7 @@ window.EKOKUMA_RUSYA_1214 = [
 
 { id:"rus14-novgorod-1136-kovulan-knez", tur:"tartisma",
   baslik:"Novgorodlular knezlerini hangi üç suçlamayla kovdu?",
-  olay:["1136-01-01|Novgorod'da knez kovuldu"],
+  olay:["1136-01-01|Novgorod: Novgorod Cumhuriyeti hâkimiyeti başladı"],
   kisa:"1136'da halk Knez Vsevolod'u ailesiyle birlikte hapsetti, yeni knez bulunana kadar da bırakmadı.",
   metin:"Knez Vsevolod Novgorodlulara 'aranızda ölmek istiyorum' diye haça yemin etmişti, ama 1132'de Yaropolk'un emriyle Pereyaslavl'a gitti. Oradan çıkarılınca Novgorod'a döndü. 1136'da Novgorodlular Pskov ve Ladoga halkını da çağırıp onu kovmayı görüştü. Vsevolod 28 Mayıs'ta ailesiyle birlikte piskoposun avlusuna kapatıldı; başında her gün otuz silahlı adam nöbet tuttu. Yıllık üç suçlama sayar: köylüleri gözetmiyordu, Pereyaslavl'da başa geçmek istemişti, savaşta da birliğinin önünden atıyla uzaklaşmış ve kararsız emirler vermişti. 15 Temmuz'da şehirden çıkarıldı; 19 Temmuz'da Svyatoslav Olgoviç Çernigov'dan geldi.",
   kesinlik:"kesin",

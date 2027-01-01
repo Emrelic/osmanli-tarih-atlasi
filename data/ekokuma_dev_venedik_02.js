@@ -193,7 +193,7 @@ window.EKOKUMA_DEVVENEDIK02 = [
   "ic_not_teyit": "Bu turda okunanlar: Sait Emre Çiftçi'nin OTAM makalesi (Türkçe, tam); Giuseppe Gullino, 'Loredan, Pietro' (Dizionario Biografico, İtalyanca) ve aynı yazarın 'Le frontiere navali' çalışmasının Gelibolu'yu anlatan alt bölümü (bölümün tamamı değil). Gullino'nun Manfroni'den ve Çiftçi'nin Dukas, Sanudo ile Loredan raporundan aktardığı sayılar, sözler ve manevra ayrıntıları karta alınmadı.",
   "baslik": "Osmanlı'nın genç donanması Gelibolu'da Venedik'le karşılaşınca",
   "olay": [
-    "1416-05-29|Gelibolu deniz savaşı"
+    "1416-05-29|Gelibolu deniz yenilgisi (Venedik)"
   ],
   "kisa": "Venedik amiralinin elindeki talimat saldırı emri vermiyordu. 29 Mayıs 1416'da Gelibolu önünde yaşananlar ise Osmanlı donanması için bir felaket oldu.",
   "devlet": "venedik",
