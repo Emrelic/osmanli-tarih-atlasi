@@ -4226,7 +4226,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"General Nobuyuki Abe ile Wang Jingwei Nanking'de Japonya-Çin Temel İlişkiler Antlaşması'nı ve ek anlaşmaları imzaladı. Japonya işgal altındaki Çin'deki kukla hükûmeti resmen tanıdı ve askerî varlığını antlaşmaya bağladı. Japonya-Mançukuo-Çin ortak bildirisiyle de resmî ilişkiler kuruldu.",
   kaynak:"Boyle, China and Japan at War 1937-1945 (1972) · FRUS Japan 1931–1941 c. II d. 73 'Treaty and Agreements Between Japan and the Wang Ching-wei Regime in Japanese-occupied China, Signed at Nanking, November 30, 1940' https://history.state.gov/historicaldocuments/frus1931-41v02/d73 (özet)" },
 
-{ kimlik:"m-018144","toprak":true,  t:"1941-01-01",
+{ "ic_not": "BORC-0101C BALKAN-0101-60: Nisan 1941 (kayıttaki LoC incelemesi). · eski gün 1941-01-01", kimlik:"m-018144","toprak":true,  t:"1941-04-01",
   b:"Bulgaristan Batı Trakya ve Yugoslav Makedonyası'nı işgal etti",
   tur:"isgal",
   onem:4,
@@ -4256,7 +4256,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"Glenn S. Hamilton, 'Italy Invades British Somaliland', EBSCO Research Starters https://www.ebsco.com/research-starters/history/italy-invades-british-somaliland (özet: Mart 1941 Aden'den geri alma seferi) · LoC Country Study Somalia 12.htm http://countrystudies.us/somalia/12.htm (özet: Mart 1941 İngiliz karşı saldırısı kuzey Somali'yi yeniden işgal etti)",
   ic_not_d:"Kaynak yalnız AY veriyor (Mart 1941); kural gereği t=1941-01-01 — sıralamada 20 Ocak ve Keren maddelerinden ÖNCE görünür, editör dikkat. · GÜNCEL (LAB-3112): bu nottaki yıl düzeyi eskidi, t artık 1941-03-01" },
 
-{ kimlik:"m-018146","toprak":true,  t:"1941-01-01",
+{ "ic_not": "BORC-0101C BALKAN-0101-54: Nisan 1941 (kayıttaki USHMM tablosu). · eski gün 1941-01-01", kimlik:"m-018146","toprak":true,  t:"1941-04-01",
   b:"Macaristan Bačka ve Baranja'yı ilhak etti",
   tur:"toprak-kazanc",
   onem:4,
@@ -6323,7 +6323,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Sovyet denetimindeki doğu Macaristan'da Geçici Millî Meclis ve komünistlerin ağırlıkta olduğu bir geçici hükümet kuruldu. Budapeşte'de Ok-Haç yönetimi sürerken ülkede iki hükümet oluştu; geçici hükümet Ocak 1945'te mütareke imzaladı.",
   kaynak:"LoC Country Study Hungary 'Postwar Hungary' http://countrystudies.us/hungary/36.htm : \"On December 22, 1944, a provisional government emerged in Debrecen\"" },
 
-{ kimlik:"m-018404","toprak":false,  t:"1945-01-01",
+{ "ic_not": "BORC-0101C BALKAN-0101-1: Ağustos 1945 (kayıttaki LoC kronolojisi). · eski gün 1945-01-01", kimlik:"m-018404","toprak":false,  t:"1945-08-01",
   b:"Toprak reformu başladı, kilise mülkleri devletleştirildi",
   tur:"rejim",
   onem:2,
@@ -6353,7 +6353,7 @@ window.KRONOLOJI_COK_1923_1945 = [
   kaynak:"LoC Country Study Albania 'Table A. Chronology' http://countrystudies.us/albania/4.htm : \"1945 January Communist provisional government agrees to restore Kosovo to Yugoslavia as an autonomous region\" · USHMM 'Axis Invasion of Yugoslavia' (1941'de Kosova-Metohija'nın Arnavutluk'a bağlanması)",
   ic_not_d:"GÜN BULUNAMADI (Ocak 1945). Toprak kırılması: Kosova'nın fiilî devri 1944 sonu Partizan harekâtıyla da ilgili — senkron için gün aranmalı." },
 
-{ kimlik:"m-018406","toprak":false,  t:"1945-01-01",
+{ "ic_not": "BORC-0101C BALKAN-0101-55: Nisan 1945 (kayıttaki LoC kronolojisi). · eski gün 1945-01-01", kimlik:"m-018406","toprak":false,  t:"1945-04-01",
   b:"Yugoslavya Arnavutluk'taki komünist hükümeti tanıdı",
   tur:"diplomasi",
   onem:2,

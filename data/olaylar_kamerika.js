@@ -23,7 +23,7 @@ window.OLAYLAR_KAMERIKA = [
     ],
     "b": "Britanya, Arktik Takımadalar'ı Kanada'ya devretti",
     "gun": "1 Eylül 1880",
-    "yer": "Arktik Takımadalar (Ellesmere Adası, Devon Adası, Melville Adası, Baffin)",
+    "yer": "Arktik Takımadalar (Ellesmere Adası, Devon Adası, Melville Adası, Baffin, Kuzey Ellesmere, Cornwallis Adası (Resolute), Bathurst Adası (Kanada Arktiği), Prince Patrick Adası)",
     "yer_id": "Iglulik",
     "kisiler": "Britanya Hükûmeti, Kanada Dominyonu",
     "kapsam": "dis",

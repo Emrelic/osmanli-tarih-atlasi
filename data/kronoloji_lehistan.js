@@ -363,11 +363,11 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Kahlenberg tepelerinden inen birleşik ordunun başında Sobieski, tarihin en büyük süvari hücumlarından birini yönetti ve iki aydır süren kuşatma bir günde dağıldı. Polonya ulusal anlatısında Viyana, \"Avrupa'nın kalkanı\" iddiasının doruğudur ve kralın imparatora yazdığı \"geldik, gördük, Tanrı fethetti\" sözü hafızaya kazınmıştır. Aynı gün Osmanlı tarihyazımında bir felaket olarak anılır — bu fark tesadüf değil, iki milletin kendi anlatısıdır.",
   kaynak:"el-kitabi" },
 
-{ "gun": "Mart 1684", kimlik:"m-012838","toprak":false,  t:"1684-01-01", b:"Kutsal İttifak'a katılım (Linz)", tur:"ittifak",
+{ "ic_not": "BORC-0101C BALKAN-0101-80: Mart 1684 (kayıttaki TDV alıntısı). · eski başlık «Kutsal İttifak'a katılım (Linz)» | BORCC-DENETIM-0101: t 1684-01-01 → 1684-03-01", "gun": "Mart 1684", kimlik:"m-012838","toprak":false,  t:"1684-03-01", b:"Polonya Kutsal İttifak'a katıldı", tur:"ittifak",
   onem:4, dunya:4, kapsam:"dis", etiket:["ittifak","diplomasi","konu-diplomasi"],
   yer_id:"",
   d:"Papalık öncülüğünde Avusturya, Venedik ve Polonya Osmanlı'ya karşı ittifak kurdu; Rusya 1686'da katıldı. Cumhuriyet on altı yıl sürecek bir savaşa girdi ve bu savaş onu Rusya ile aynı safta buluşturarak siyasî bağımlılığın kapısını araladı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Polonya» (Kemal Beydilli) https://islamansiklopedisi.org.tr/polonya — «Polonya Mart 1684’te Avusturya, Venedik ve papalık arasında yapılan ... Kutsal İttifak’a girip» ; el-kitabi", yer_kon:[48.3069,14.2858], ic_not_t:"gün yalnız güvensiz kaynakta: 1684-03-05; güvenilir kaynağın tarihi: 1684-03; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)" },
+  kaynak:"TDV İslâm Ansiklopedisi, «Polonya» (Kemal Beydilli) https://islamansiklopedisi.org.tr/polonya — «Polonya Mart 1684’te Avusturya, Venedik ve papalık arasında yapılan ... Kutsal İttifak’a girip» ; el-kitabi", yer_kon:[48.3069,14.2858], ic_not_t:"gün yalnız güvensiz kaynakta: 1684-03-05; güvenilir kaynağın tarihi: 1684-03; 14 Ekim 2026 Emre kararıyla yıla indirildi (TEYIT-KARAR-1014)", kesinlik:"ay" },
 
 { kimlik:"m-013019","toprak":false,  t:"1696-06-17", b:"III. Jan Sobieski öldü", tur:"son",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-kisiler"],

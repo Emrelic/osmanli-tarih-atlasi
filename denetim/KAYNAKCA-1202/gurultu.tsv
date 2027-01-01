@@ -256,8 +256,6 @@ KRONOLOJI_BALKAN	1400-01-01	Stećci mezar taşları geleneğinin altın çağı	
 KRONOLOJI_BALKAN	1404-01-01	Büyük Dük Hrvoje Vukčić Hrvatinić'in yükselişi — derebeylerin krallar üzerindeki gücü	gün teyitsiz]
 KRONOLOJI_BALKAN	1414-01-01	Osmanlı'ya ilk haraç kabulü	veri (mevcut data/devletler.js kaydı, t:'1414-01-01')
 KRONOLOJI_BALKAN	1435-01-01	Stjepan Vukčić Kosača'nın fiilî özerkliği — krallığın parçalanması hızlanıyor	veri (mevcut data/devletler.js `hersek` kaydı, t:'1435-01-01')
-KRONOLOJI_BALKAN	1448-01-20	Stjepan Vukčić Kosača'nın 'Herceg' unvanı — Hersek Dukalığı'nın doğuşu	belge tarihi (20 Ocak 1448) standart akademik derleme (CEEOL) ile teyit edildi.
-KRONOLOJI_BALKAN	1448-01-20	Stjepan Vukčić Kosača'nın 'Herceg' unvanı — Hersek Dukalığı'nın doğuşu	gün teyitsiz]
 KRONOLOJI_BALKAN	1450-01-01	Gümüş madenciliği ve Dubrovnik ticareti — krallığın iktisadi omurgası	standart akademik kaynak ('Battle for Silver: Srebrenica Between Bosnian Kings and Serbian Despots in the 15th Century',
 KRONOLOJI_BALKAN	1459-01-01	Bosna Kilisesi'nin tasfiyesi — Papalık baskısıyla zorunlu ihtida	standart akademik kaynak (Paweł Cholewicki, akademik makale, 1459 Purge).
 KRONOLOJI_BALKAN	1461-11-01	Stjepan Tomašević'in tahta çıkışı — haracı reddedip Papalık'tan yardım istemesi	veri (mevcut data/devletler.js kaydı, t:'1461-11-01')
@@ -295,14 +293,12 @@ KRONOLOJI_BIZANS	1296-01-01	Venedik-Ceneviz savaşı Boğaz'a taşındı, Galata
 KRONOLOJI_BIZANS	1305-04-30	Roger de Flor öldürüldü — Katalan İntikamı başladı	el-kitabi
 KRONOLOJI_BIZANS	1321-01-01	Birinci iç savaş başladı — dede ile torun karşı karşıya	el-kitabi
 KRONOLOJI_BIZANS	1317-01-01	Bursa ablukası başladı — kuşatma değil, kuşatılmış şehir	el-kitabi
-KRONOLOJI_BIZANS	1328-01-01	III. Andronikos tahta çıktı — iç savaş sona erdi	el-kitabi
 KRONOLOJI_BIZANS	1329-06-01	Pelekanon bozgunu — Anadolu'yu kurtarma girişimi çöktü	el-kitabi
 KRONOLOJI_BIZANS	1337-01-01	İzmit (Nikomedia) düştü — Bitinya bütünüyle kaybedildi	el-kitabi
 KRONOLOJI_BIZANS	1341-06-15	III. Andronikos öldü — ikinci iç savaş başladı	el-kitabi
 KRONOLOJI_BIZANS	1341-01-01	Hesykhast tartışması sinoda taşındı	el-kitabi
 KRONOLOJI_BIZANS	1342-01-01	Selanik'te Zelot yönetimi kuruldu	el-kitabi
 KRONOLOJI_BIZANS	1343-01-01	Devlet iflası — taç mücevherleri Venedik'e rehin verildi	el-kitabi
-KRONOLOJI_BIZANS	1346-01-01	Stefan Dušan 'Sırpların ve Rumların imparatoru' ilan edildi	el-kitabi
 KRONOLOJI_BIZANS	1347-02-02	Kantakuzenos başkente girdi — iç savaş bitti	el-kitabi
 KRONOLOJI_BIZANS	1347-01-01	Kara Ölüm İstanbul'a ulaştı	el-kitabi
 KRONOLOJI_BIZANS	1348-01-01	Ceneviz gümrük savaşı — Galata'nın geliri başkenti geçti	gün kaynakta okunmadı — atlas günü teyitsiz]
@@ -504,8 +500,8 @@ KRONOLOJI_COK_1923_1945	1943-06-04	Arjantin'de 1943 askerî darbesi: Castillo de
 KRONOLOJI_COK_1923_1945	1943-10-01	Danimarka Yahudileri toplamaya başlandı; binlercesi İsveç'e kaçırıldı	“some 7,200 Jews and 700 of their non-Jewish relatives traveled to safety in Sweden, which accepted the Danish refugees.
 KRONOLOJI_COK_1923_1945	1943-11-08	Lübnan Meclisi manda kısıtlamalarını anayasadan kaldırdı	"21 Eylül 1943’te toplanan meclis kırk dört oyla Hûrî’yi cumhurbaşkanlığına seçti."
 KRONOLOJI_COK_1923_1945	1944-02-25	Arjantin'de Ramírez yetkiyi Farrell'e bıraktı; ABD yeni rejimi tanımadı	'United Officers Group (GOU)' (GOU 23 Şubat 1944'te dağıldı) (özet)
-KRONOLOJI_COK_1923_1945	1945-01-01	Toprak reformu başladı, kilise mülkleri devletleştirildi	about half of arable land eventually redistributed to peasants from large landowners
-KRONOLOJI_COK_1923_1945	1945-01-01	Toprak reformu başladı, kilise mülkleri devletleştirildi	most church properties nationalized."
+KRONOLOJI_COK_1923_1945	1945-08-01	Toprak reformu başladı, kilise mülkleri devletleştirildi	about half of arable land eventually redistributed to peasants from large landowners
+KRONOLOJI_COK_1923_1945	1945-08-01	Toprak reformu başladı, kilise mülkleri devletleştirildi	most church properties nationalized."
 KRONOLOJI_COK_1923_1945	1945-02-02	Ekvador Japonya ile 7 Aralık 1941'den beri savaş hâlinde olduğunu ilan etti	belge 821 (özet)
 KRONOLOJI_COK_1923_1945	1945-02-07	Paraguay kararname-kanunla Mihver'e savaş ilan etti	belge 1039 (Roosevelt'ten Morínigo'ya, 8 Şubat 1945) (özet)
 KRONOLOJI_COK_1923_1945	1945-05-29	Fransızlar Şam'ı top ve uçakla bombaladı; İngiliz müdahalesiyle ateşkes geldi	"Çatışmaların yoğunlaşması üzerine İngiltere’nin müdahalesiyle ateşkes sağlandı, Fransa antlaşma taleplerinden vazgeçti 
@@ -2730,7 +2726,7 @@ KRONOLOJI_LEHISTAN	1668-09-16	II. Jan Kazimierz tahttan çekildi — çöküş u
 KRONOLOJI_LEHISTAN	1674-05-21	III. Jan Sobieski kral seçildi	el-kitabi
 KRONOLOJI_LEHISTAN	1683-03-31	Habsburg ile savunma ittifakı imzalandı	el-kitabi
 KRONOLOJI_LEHISTAN	1683-09-12	Viyana — Sobieski'nin Kahlenberg hücumu kuşatmayı kırdı	el-kitabi
-KRONOLOJI_LEHISTAN	1684-01-01	Kutsal İttifak'a katılım (Linz)	el-kitabi
+KRONOLOJI_LEHISTAN	1684-03-01	Polonya Kutsal İttifak'a katıldı	el-kitabi
 KRONOLOJI_LEHISTAN	1696-06-17	III. Jan Sobieski öldü	el-kitabi
 KRONOLOJI_LEHISTAN	1697-01-01	Sakson elektörü II. August (Güçlü) taç giydi	el-kitabi
 KRONOLOJI_LEHISTAN	1700-01-01	Büyük Kuzey Savaşı Polonya topraklarında başladı	el-kitabi
@@ -2879,7 +2875,6 @@ KRONOLOJI_PORTEKIZ	1500-01-01	Casa da Índia kuruldu — baharat tekelinin idare
 KRONOLOJI_PORTEKIZ	1502-01-01	Cartaz sistemi kuruldu — Hint Okyanusu ticareti izne bağlandı	standart akademik kronoloji, çapraz doğrulama (Cartaz sisteminin 1502'de Vasco da Gama'nın ikinci seferiyle başlatılması
 KRONOLOJI_PORTEKIZ	1505-08-14	Mombasa'nın top ateşiyle yağmalanması	standart akademik kronoloji, çapraz doğrulama ('Battle of Mombasa (1505)' — akademik özet kaynak)
 KRONOLOJI_PORTEKIZ	1508-03-01	Chaul Deniz Savaşı — Hint Okyanusu'nda ilk Portekiz yenilgisi	standart akademik kronoloji, çapraz doğrulama ('Battle of Chaul' — akademik özet kaynak)
-KRONOLOJI_PORTEKIZ	1509-02-03	Diu Deniz Savaşı — Hint Okyanusu'nda Portekiz üstünlüğü kesinleşti	güncel akademik kaynak aranmalı]
 KRONOLOJI_PORTEKIZ	1512-01-01	Ordenações Manuelinas — birleşik hukuk kodu yürürlüğe girdi	19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı
 KRONOLOJI_PORTEKIZ	1514-01-01	Belém Kulesi'nin inşaatı başladı	standart akademik kronoloji, çapraz doğrulama (Belém Tower inşaat tarihleri 1514-1520)
 KRONOLOJI_PORTEKIZ	1515-04-01	Hürmüz'ün ikinci kez alınması — Basra Körfezi'nin kilidi	standart akademik kronoloji, çapraz doğrulama
@@ -3404,6 +3399,7 @@ KRONOLOJI_SINIR_ASYA	1645-04-03	Dodo Hulao Geçidi'nden çıktı: Henan'ın tama
 KRONOLOJI_SINIR_ASYA	1371-03-15	Yuan valisi Liu Yi Liaodong'u Ming'e teslim etti	juan 41: 洪武四年七月 定遼都衛 kuruldu
 KRONOLOJI_SINIR_ASYA	1336-01-01	Harihara ve Bukka, Tuğluk yönetimine karşı Vijayanagara devletini kurdu	yıl künyeden: R. Sewell, A Forgotten Empire
 KRONOLOJI_SINIR_ASYA	1336-01-01	Harihara ve Bukka, Tuğluk yönetimine karşı Vijayanagara devletini kurdu	gün teyitsiz]
+KRONOLOJI_SINIR_ASYA	1351-01-01	Ayutthaya Krallığı kuruldu, Sukhothai'nin bölgesel üstünlüğü sarsıldı	ve 'By an unusual coincidence, 1350 saw ... the accession of Ramadhipati, the founder of Ayutthaya, the unifier of the c
 KRONOLOJI_SINIR_ASYA	1552-01-01	Hasanüddin Demak'tan ayrıldı, Bentem bağımsız sultanlık oldu	onun döneminde bağımsız oldu
 KRONOLOJI_SINIR_ASYA	1856-03-24	Nepal–Tibet savaşı antlaşmayla bitti: Tibet yıllık vergi ödemeyi kabul etti	bu dalda okunmadı)
 KRONOLOJI_SINIR_ASYA	1859-04-20	Lizbon Antlaşması: Timor’da ilk Hollanda–Portekiz sınırı	gün: Marques dos Santos, O sistema jurídico de Timor-Leste (FD-ULisboa
@@ -7515,6 +7511,7 @@ OLAYLAR_P0917KOSU13	1864-03-04	Ruslar Tuapse'deki eski Velyaminovski kalesini ye
 OLAYLAR_P0917KOSU13	1864-03-04	Ruslar Tuapse'deki eski Velyaminovski kalesini yeniden aldı	kalenin adını vermez)
 OLAYLAR_POSTIT_665	1384-01-30	Franş-Konte Burgonya Dükü Cesur Philippe'in eline geçti	gün komşudan: m-008826 (30 Ocak 1384, Louis de Male'in ölümü
 OLAYLAR_POSTIT_665	1493-05-23	Senlis Antlaşması: Franş-Konte Habsburglara bırakıldı	gün komşudan: m-038646 (Lemonnier)
+OLAYLAR_POSTIT_665	1930-11-05	Norveç Sverdrup Adaları'nda Kanada egemenliğini tanıdı	başlık okundu, metin taranmış görüntü)
 OLAYLAR_SEHIR_ILK	1779-01-01	Kırım'dan gelen Rumlar Azak kıyısında Mariupol'ü kurdu	назначен в 1784 г. уездн. г. Екатеринославского наместничества'
 OLAYLAR_SEHIR_ILK	1784-01-01	Ahtiar koyunda Rus donanma limanı Sivastopol kuruldu	'В 1804 г. С. назначен главным портом черноморского флота'
 OLAYLAR_SEHIR_ILK	1368-01-20	İbrail ilk kez anılır — Vlaicu Vodă'nın Braşovlu tüccarlara imtiyaz belgesi	birincil belge DRH B I, açılmadı)
