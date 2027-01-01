@@ -3523,6 +3523,30 @@ Treccani «Principato di Monaco»: 1317 ve 1331’de geri alındı · Treccani �
 
 ## Ç-BATI3-0101-7 — Avignon ve Comtat’ın geri verilmesi: 10 / 23 Nisan 1774 (1 Ocak 2027, DUZELT-BATI3-0101)
 Treccani «Avignone»: işgal «durò sino al 10 aprile 1774» · B. Thomas, Éditions du CTHS, 2015 (books.openedition.org/cths/1263): «Avignon et le Comtat sont rendus au pape Clément XIV le 23 avril 1774». KARAR: Avignon 10 Nisan, Carpentras (Comtat) 23 Nisan; üçüncü kaynak okunmadı. DURUM: AÇIK.
+## Ç-Y1912-0101-1 — León’un ayaklananlara geçişi: 19 / 20 Temmuz 1936 (1 Ocak 2027, DUZELT-Y1912-0101)
+Sevilla Üniversitesi kronolojisi 19 · León Üniversitesi yayını 20 Temmuz. KARAR: 20 Temmuz (yerel çalışma). DURUM: AÇIK.
+
+## Ç-Y1912-0101-2 — Málaga’nın düşüşü: 7 / 8 Şubat 1937 (1 Ocak 2027, DUZELT-Y1912-0101)
+Aynı kitap iki günü de verir (giriş 7, işgal 8). KARAR: 8 Şubat. DURUM: AÇIK.
+
+## Ç-Y1912-0101-3 — Menorka’nın teslimi: 8 / 9 / 11 Şubat 1939 (1 Ocak 2027, DUZELT-Y1912-0101)
+Santacreu · Balear Adaları Üniversitesi yayını. KARAR: 9 Şubat. DURUM: AÇIK.
+
+## Ç-Y1912-0101-4 — Son Alman birliklerinin Yunanistan’dan çıkışı: 1 / 2 Kasım 1944 (1 Ocak 2027, DUZELT-Y1912-0101)
+Woodhouse (Balkan Studies) 1 Kasım · DA Pam 20-243 «On 2 November the last organized German units to evacuate Greece crossed the border». KARAR: 1 Kasım; fark bir gün, madde notunda beyanlı. DURUM: AÇIK.
+
+## Ç-Y1912-0101-5 — Zanella’nın başkanlığı: 5 / 8 Ekim 1921 (1 Ocak 2027, DUZELT-Y1912-0101)
+Eski kayıt 5 Ekim (Vikipedi) · Treccani DBI: 5 Ekim Kurucu Meclisin açılışı, 8 Ekim başkanlık. KARAR: 8 Ekim. DURUM: KAPALI.
+
+## Ç-Y1912-0101-6 — Motril’in alınışı: Ocak / Şubat 1937 (1 Ocak 2027, DUZELT-Y1912-0101)
+Labrador Sierra (Cuadernos de Arte 55, 2024, s. 5; Gil Bracero 2004’ten) 10 Ocak 1937 · atlas kaydı Málaga’nın (8 Şubat) ardına koyar. KARAR: kayıt ay düzeyinde, beyanlı. DURUM: AÇIK.
+
+## Ç-Y1912-0101-7 — Tiran’ın başkent oluşu: 1920 / 1923 (1 Ocak 2027, DUZELT-Y1912-0101)
+Hrvatska enciklopedija 1920 · Treccani (1937) 1923. KARAR: 1920 (yıl). DURUM: AÇIK.
+
+## Ç-Y1912-0101-8 — Selanik’in boşaltılması: 30 / 31 Ekim 1944 (1 Ocak 2027, DUZELT-Y1912-0101)
+Hnilicka s. 41 «erst am 30. 10. 44 geräumt», s. 44 31 Ekim · Hronologija s. 898 çekilişi 31 Ekim altında anar. KARAR: 30 Ekim. DURUM: AÇIK.
+
 ## Ç-BORC-B-TOPLA-3112-138 (m-232838, 1 Ocak 2027)
 Millî sınırlandırma onayı: MSU «Seventeen Moments», 'Central Asian Republics Defined': October 27, 1925 · atlas ve N. Hatunoğlu (2016): 27 Ekim 1924. DURUM: AÇIK (atlas 1924; MSU yılı yayıncı hatası görünüyor, ikinci bağımsız teyit okunmadı).
 

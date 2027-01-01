@@ -1,0 +1,1034 @@
+{
+ "not": "Y1912-0101: metni ya da tarihi değişen ve yeni maddeler; silinenlerin çevirisi düşer",
+ "silinen": [
+  "m-028826",
+  "m-025388",
+  "m-024817",
+  "m-024732",
+  "m-028757",
+  "m-026835",
+  "m-023686",
+  "m-024059",
+  "m-030855",
+  "m-031083",
+  "m-031610",
+  "m-029468",
+  "m-029659",
+  "m-031273",
+  "m-031260",
+  "m-031269",
+  "m-031274",
+  "m-024474",
+  "m-024733",
+  "m-026342",
+  "m-029242",
+  "m-029252",
+  "m-029243",
+  "m-029754",
+  "m-030579",
+  "m-028004",
+  "m-028913",
+  "m-028987",
+  "m-039215",
+  "m-008058",
+  "m-015095",
+  "m-016422",
+  "m-012323",
+  "m-009496",
+  "m-010123",
+  "m-009512",
+  "m-010030"
+ ],
+ "maddeler": [
+  {
+   "kimlik": "m-029149",
+   "dosya": "data/devletler.js",
+   "t": "1919-09-10",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Saint-Germain Antlaşması imzalandı: Avusturya eski Habsburg topraklarından vazgeçti",
+   "d": ""
+  },
+  {
+   "kimlik": "m-028920",
+   "dosya": "data/devletler.js",
+   "t": "1916-07-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Somme'un ilk günü Beaumont-Hamel'de Newfoundland Alayı 801 kişiden yaklaşık 255'i öldü, 386'sı yaralandı; ertesi gün yoklamada yalnız 68 kişi kaldı.",
+   "d": ""
+  },
+  {
+   "kimlik": "m-029524",
+   "dosya": "data/devletler.js",
+   "t": "1936-10-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Franco devlet başkanı ilan edildi, Burgos'ta Teknik Devlet Cuntası kuruldu",
+   "d": ""
+  },
+  {
+   "kimlik": "m-030762",
+   "dosya": "data/devletler.js",
+   "t": "1968-09-13",
+   "alanlar": [],
+   "b": "Arnavutluk, Çekoslovakya'nın işgali üzerine Varşova Paktı'ndan çekildi.",
+   "d": "",
+   "eski_t": "1968-01-01"
+  },
+  {
+   "kimlik": "m-031336",
+   "dosya": "data/devletler.js",
+   "t": "1985-04-11",
+   "alanlar": [],
+   "b": "Enver Hoxha öldü; yerine Ramiz Alia geçti.",
+   "d": "",
+   "eski_t": "1985-01-01"
+  },
+  {
+   "kimlik": "m-031740",
+   "dosya": "data/devletler.js",
+   "t": "1993-11-09",
+   "alanlar": [
+    "b"
+   ],
+   "b": "HVO tankının 8 Kasım'da vurduğu Mostar'daki Eski Köprü (Stari Most) 9 Kasım'da çöktü.",
+   "d": "",
+   "eski_t": "1993-11-08"
+  },
+  {
+   "kimlik": "m-029296",
+   "dosya": "data/devletler.js",
+   "t": "1921-10-08",
+   "alanlar": [],
+   "b": "Özerkçi Riccardo Zanella serbest devletin başkanı oldu.",
+   "d": "",
+   "eski_t": "1921-10-05"
+  },
+  {
+   "kimlik": "m-029753",
+   "dosya": "data/devletler.js",
+   "t": "1944-10-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Nedić hükûmeti Belgrad'dan Macaristan üzerinden tahliye edildi ve dağıldı.",
+   "d": "",
+   "eski_t": "1944-10-04"
+  },
+  {
+   "kimlik": "m-030105",
+   "dosya": "data/devletler.js",
+   "t": "1950-12-05",
+   "alanlar": [],
+   "b": "Hint-Sikkim Antlaşması: Sikkim Hindistan himayesi oldu",
+   "d": "",
+   "eski_t": "1950-01-01"
+  },
+  {
+   "kimlik": "m-029379",
+   "dosya": "data/devletler.js",
+   "t": "1924-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Rızâ Han (sonraki Rızâ Şah Pehlevî) Şeyh Haz'al'ın iktidarına son verip Mevlâ Abdülali'yi yeniden Müşa'şa'ların reisi olarak tanıdı.",
+   "d": ""
+  },
+  {
+   "kimlik": "m-029291",
+   "dosya": "data/devletler.js",
+   "t": "1921-08-23",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Faysal Irak kralı olarak tahta çıktı; İngiliz Mezopotamya idaresi sona erdi",
+   "d": ""
+  },
+  {
+   "kimlik": "m-017505",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1919-11-27",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Neuilly Antlaşması — Bulgaristan ile barış",
+   "d": "27 Kasım 1919'da Bulgaristan ile Neuilly Antlaşması imzalandı. Yunanistan bu antlaşmayla Bulgaristan'dan Batı Trakya'yı aldı. Bulgaristan böylece Ege Denizi'ne çıkışını yitirdi; ağır savaş tazminatı ve askerî kısıtlamalar da kabul etti. Dobruca'nın tamamı Romanya'da kaldı."
+  },
+  {
+   "kimlik": "m-016848",
+   "dosya": "data/kronoloji_cok_yunanistan.js",
+   "t": "1912-10-10",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Yunan hükümeti Girit ile meclislerin birleşmesini kabul etti",
+   "d": "Hâmî devletler Girit'in Yunanistan'la birleşmesine yıllarca izin vermemişti. Balkan Harbi'nin başlangıcında Yunan hükümeti 10 Ekim 1912'de iki meclisin birleşmesine muvafakat ederek Girit'i topraklarına kattı. 26 Ekim'de Yunan genel valisi Dragumis adanın idaresini ele aldı. Osmanlı açısından ada ancak 1913 Londra ve Bükreş antlaşmalarıyla elden çıktı."
+  },
+  {
+   "kimlik": "m-984001",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-07-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Melilla garnizonu ayaklandı: Melilla, Ceuta ve Fas kıyısındaki İspanyol üsleri Milliyetçilerin eline geçti",
+   "d": "İspanya İç Savaşı 17 Temmuz 1936'da Melilla'da başladı. Melilla garnizonu cumhuriyet hükûmetine karşı ayaklanan ilk garnizon oldu; Afrika ordusu da ayaklandı."
+  },
+  {
+   "kimlik": "m-984002",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-07-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kanarya Adaları'nda ayaklanma",
+   "d": "Ayaklanma 18 Temmuz 1936'da Kanarya Adaları'na yayıldı. Ayaklananlar 17 Ağustos'ta Tenerife'deki tutuklularını Cabo Juby üzerinden Villa Cisneros'a gönderdi; oradaki garnizon da onların elindeydi."
+  },
+  {
+   "kimlik": "m-984003",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-07-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "León'da ve Galiçya garnizonlarında ayaklanma: León Milliyetçilerin eline geçti",
+   "d": "León'da askerî ayaklanma 20 Temmuz 1936'da oldu ve neredeyse hiç direniş görmeden başarıya ulaştı; ilin büyük bölümüne hızla yayıldı. Aynı gün Galiçya garnizonları da ayaklandı."
+  },
+  {
+   "kimlik": "m-984004",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-07-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Sevilla'dan gelen Milliyetçi birlikler Huelva'yı aldı",
+   "d": "Sevilla'dan yola çıkan birlikler 28-29 Temmuz 1936'da Huelva'yı ele geçirdi."
+  },
+  {
+   "kimlik": "m-984005",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-08-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Cumhuriyetçiler İbiza ile Formentera'yı geri aldı",
+   "d": "Valensiya ve Barselona'dan gelen cumhuriyetçi kuvvetler 7-9 Ağustos 1936'da İbiza ile Formentera'yı zorlanmadan işgal etti. Adalar bir ay sonra yeniden el değiştirdi."
+  },
+  {
+   "kimlik": "m-984006",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-09-20",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Milliyetçiler İbiza ile Formentera'yı aldı",
+   "d": "Falanjistler ile Mayorka'daki ordu 19-20 Eylül 1936'da İtalyanların yardımıyla İbiza ve Formentera'yı işgal etti."
+  },
+  {
+   "kimlik": "m-984007",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-08-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Granada garnizonu Sevilla'dan gelen Milliyetçi birliklerle bağlantı kurdu",
+   "d": "Granada'daki ayaklanmış garnizon 12 Ağustos 1936'da Sevilla'dan gelen birliklerle bağlantı kurdu."
+  },
+  {
+   "kimlik": "m-984008",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-09-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Milliyetçi birlikler Talavera'yı aldı",
+   "d": "Madrid'e doğru ilerleyen ayaklanmış birlikler 3 Eylül 1936'da Talavera'yı ele geçirdi."
+  },
+  {
+   "kimlik": "m-984009",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-09-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Mola'nın birlikleri San Sebastián'ı aldı",
+   "d": "Mola'nın birlikleri 5 Eylül 1936'da Irún'u alarak Bask ülkesinin Fransa sınırıyla bağını kesti. 13 Eylül'de San Sebastián'a girdi."
+  },
+  {
+   "kimlik": "m-984010",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-09-16",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Milliyetçi birlikler Ronda üzerine yürüdü",
+   "d": "Ayaklanmış birlikler 3 Eylül 1936'da Ronda dağlık bölgesinde ilerlemeye başladı; asıl hedef Ronda şehriydi. Plana göre şehir 16 Eylül'de alınacaktı. Plan gecikti, 13 Eylül'de önce Grazalema'ya saldırıldı."
+  },
+  {
+   "kimlik": "m-984011",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-09-27",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Varela'nın birlikleri Toledo'yu aldı, Alcázar kuşatması sona erdi",
+   "d": "Albay Varela'nın birlikleri 27 Eylül 1936'da Toledo'ya ulaştı ve Alcázar'ı savunanları kurtardı."
+  },
+  {
+   "kimlik": "m-984012",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1937-02-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Milliyetçiler Málaga'yı aldı",
+   "d": "Milliyetçi birlikler 8 Şubat 1937'de Málaga'yı işgal etti."
+  },
+  {
+   "kimlik": "m-984013",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1938-03-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Milliyetçiler Barbastro'yu aldı; cumhuriyetin 43. tümeni yukarı Cinca'da kuşatıldı",
+   "d": "Barbastro 28 Mart 1938'de düştü. Navarra kolordusu Benasque ve Aran vadisi yönünde ilerledi; cumhuriyetin 43. tümeni Cinca'nın yukarı kesiminde kuşatıldı."
+  },
+  {
+   "kimlik": "m-984014",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1938-04-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Lleida düştü; Navarra kolordusu Aran vadisine yöneldi",
+   "d": "Barbastro'nun ardından Navarra kolordusu Benasque ve Aran vadisi yönünde ilerledi. Lleida 4 Nisan 1938'de düştü."
+  },
+  {
+   "kimlik": "m-984015",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1939-01-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Milliyetçi birlikler Tortosa'yı aldı",
+   "d": "105. tümen 13 Ocak 1939'da Ebro boyunca ilerleyip denize ulaştı; Tortosa da bu ilerleyişte ele geçti."
+  },
+  {
+   "kimlik": "m-984016",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1939-02-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Franco'nun birlikleri Girona'ya girdi; Vic ve la Seu d'Urgell de düştü",
+   "d": "Vic 1 Şubat 1939'da işgal edildi. Navarra'nın 4. tümeni ile İtalyan Littorio birliği 4 Şubat'ta Girona'ya girdi. İki tabur ertesi gün öğle vakti la Seu d'Urgell'e girdi."
+  },
+  {
+   "kimlik": "m-984017",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1939-02-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Milliyetçiler Puigcerdà'ya girdi: Katalonya seferi sona erdi",
+   "d": "Castelló d'Empúries 9 Şubat 1939'da alındı. 10 Şubat'ta Puigcerdà'ya girildi ve Bourg-Madame köprüsüne bayrak çekildi. Katalonya seferi aynı gün bitti."
+  },
+  {
+   "kimlik": "m-984018",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1939-02-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Menorka teslim oldu",
+   "d": "Menorka 9 Şubat 1939'da Franco'nun birliklerine teslim oldu. Ada, Balearlar'da cumhuriyetin elinde kalan son yerdi."
+  },
+  {
+   "kimlik": "m-984019",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1939-03-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Milliyetçi birlikler Cuenca, Ciudad Real ve Jaén'e ulaştı",
+   "d": "Cumhuriyet cephesi çökünce Milliyetçi birlikler 29 Mart 1939'da Cuenca, Guadalajara, Albacete, Ciudad Real ve Jaén'e ulaştı; binlerce esir alındı."
+  },
+  {
+   "kimlik": "m-984020",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1939-03-31",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Alicante, Almería, Murcia ve Cartagena düştü: son askerî hedef de alındı",
+   "d": "Milliyetçi birlikler 30 Mart 1939'da Valensiya ve Alicante'ye, 31 Mart'ta Almería, Murcia ve Cartagena'ya ulaştı."
+  },
+  {
+   "kimlik": "m-018176",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-05-18",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Roma Antlaşmaları: Dalmaçya kıyısının büyük kısmı İtalya'ya bırakıldı",
+   "d": "Roma Antlaşmaları ile İtalya-Hırvatistan sınırı belirlendi: Bağımsız Hırvat Devleti, Split dahil Dalmaçya kıyısının geniş kesimlerinin İtalya'ya ilhakını, İtalya ile gümrük birliğini ve Savoia hanedanından bir kralı kabul etti. Kıyı şeridi İtalyan, iç bölge NDH olarak ayrıldı. İtalyan 2. ordusu Split ve Šibenik'e 15 Nisan'da, 9. ordu Cetinje ve Kotor'a 17 Nisan'da girmişti. Antlaşmayla Krk ve Rab gibi adalar da ilhak edildi; Pag, Brač ve Hvar Hırvat devletinde kaldı."
+  },
+  {
+   "kimlik": "m-984021",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-04-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Yugoslavya teslim oldu: İtalyan birlikleri Dalmaçya ve Karadağ'ı işgal etti",
+   "d": "İtalyan 2. ordusu 15 Nisan 1941'de Split ve Šibenik'e girdi. 9. ordu 17 Nisan'da Nikšić, Cetinje ve Kotor'a ulaştı; Yugoslavya aynı gün teslim oldu."
+  },
+  {
+   "kimlik": "m-018144",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-04-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bulgaristan Yugoslav Makedonyası'nı işgal etti: Üsküp, Manastır ve Ohri Bulgar idaresine geçti",
+   "d": "Alman yüksek komutanlığının izniyle Bulgar birlikleri 19 Nisan 1941'de Makedonya'yı işgal ve ilhaka başladı. Kalkandelen, Gostivar, Kırçova, Debre ve Struga ilçeleri bunun dışında kaldı; buraları İtalya işgal edip Arnavutluk'a bağladı.",
+   "eski_t": "1941-04-01"
+  },
+  {
+   "kimlik": "m-984022",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-04-22",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Viyana'da Yugoslavya paylaşıldı: Kosova'nın büyük kısmı İtalyan Arnavutluğu'na bağlandı",
+   "d": "Almanya ile İtalya 21-22 Nisan 1941'de Viyana'da işgal bölgelerini ayırdı. Kosova'nın en büyük bölümü İtalya'nın denetimindeki Arnavutluk'a, Mitroviça çevresi Sırbistan'a bağlandı; Gilan ile Kaçanik çevresini Bulgarlar işgal etti."
+  },
+  {
+   "kimlik": "m-984023",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-04-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Alman birlikleri Slovenya'nın kuzeyini işgal etti: Maribor, Ptuj ve Celje düştü",
+   "d": "Alman birlikleri 8 Nisan 1941'de Maribor'a, 9 Nisan'da Ptuj'a, 11 Nisan'da Celje'ye girdi. Almanya bu bölgeyi kendine bağladı."
+  },
+  {
+   "kimlik": "m-984024",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-04-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Macar birlikleri Bačka'ya girdi",
+   "d": "Macar birlikleri 11 Nisan 1941'de sınırı geçip Bačka ve Baranya'ya ilerledi. Macaristan bölgeyi ilhak etti."
+  },
+  {
+   "kimlik": "m-984025",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-04-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Sırbistan ve Banat Alman askerî işgali altına girdi",
+   "d": "Alman zırhlı birlikleri 9 Nisan 1941'de Niş ile Prokuplje'yi aldı. Alman birlikleri 12-13 Nisan'da Belgrad'a girdi; Yugoslavya 17 Nisan'da teslim oldu. Sırbistan ile Banat Almanya'nın işgali altında kaldı."
+  },
+  {
+   "kimlik": "m-984026",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1943-09-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İtalya teslim oldu: Dalmaçya, Karadağ ve Kosova'da İtalyan idaresi sona erdi",
+   "d": "İtalya'nın 8 Eylül 1943'te teslim olmasıyla İtalyan birlikleri çözüldü. Kıyının bir bölümünü partizanlar aldı; Alman birlikleri Šibenik'i, 27 Eylül'de Split'i ele geçirdi."
+  },
+  {
+   "kimlik": "m-984027",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-09-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bulgaristan saf değiştirdi: Almanlar Makedonya şehirlerini Bulgarlardan aldı",
+   "d": "Bulgaristan 8 Eylül 1944'te Almanya'ya savaş açtı. Alman birlikleri Manastır'daki 5.000 Bulgar askerinin silahını aldı, Üsküp'ü ve Vardar demiryolunu ele geçirdi. Debre'ye ve Pirot'a Yugoslav partizanları girdi."
+  },
+  {
+   "kimlik": "m-984028",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-11-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Üsküp kurtarıldı: Alman birlikleri Makedonya'dan çekildi",
+   "d": "Yugoslav Halk Kurtuluş Ordusu 4 Kasım 1944'te Manastır'a, 5 Kasım'da Ustrumca'ya, 7 Kasım'da Ohri'ye girdi. Üsküp 13 Kasım'da alındı."
+  },
+  {
+   "kimlik": "m-984029",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-11-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Peç, Prizren ve Priştine kurtarıldı: Kosova Yugoslavya'ya döndü",
+   "d": "Partizan birlikleri 17 Kasım 1944'te Peç'i, 18 Kasım'da Arnavut 5. tugayıyla birlikte Prizren'i aldı. 19 Kasım'da Bulgar tümenleri ve 25. Sırp tugayı Priştine'ye girdi."
+  },
+  {
+   "kimlik": "m-984030",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-10-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Split ve Dalmaçya kıyısı kurtarıldı",
+   "d": "Partizan tümenleri 26 Ekim 1944'te Split'e, 27-28 Ekim gecesi Trogir'e, 3 Kasım'da Šibenik'e girdi. Almanlar Zadar'ı Ekim sonunda boşalttı; Herceg Novi 28 Ekim'de kurtuldu."
+  },
+  {
+   "kimlik": "m-984031",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-11-21",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Cetinje, Kotor ve Bar kurtarıldı",
+   "d": "Cetinje 13 Kasım 1944'te alındı. Boka tugayı 21 Kasım'da Kotor'a, birkaç gün sonra Bar'a girdi."
+  },
+  {
+   "kimlik": "m-984032",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1945-05-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Maribor, Ptuj ve Celje'de Alman işgali sona erdi",
+   "d": "Yugoslav birlikleri Bulgar tümenleriyle birlikte 9 Mayıs 1945'te Ptuj'u, 10 Mayıs'ta Maribor'u aldı. Celje çevresindeki Alman birlikleri de bu günlerde silah bıraktı."
+  },
+  {
+   "kimlik": "m-984033",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-10-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Partizanlar güney Bačka'ya girdi: Macar işgali sona erdi",
+   "d": "Partizan birlikleri Ekim 1944'te Bačka Palanka çevresindeki köyleri ele geçirdi. Novi Sad 23-24 Ekim gecesi kurtuldu."
+  },
+  {
+   "kimlik": "m-984034",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-10-14",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kızıl Ordu ve partizanlar Banat ile Morava vadisini kurtardı",
+   "d": "Valjevo 18 Eylül 1944'te, Loznica 24 Eylül'de, Negotin 30 Eylül'de alındı. Versec 2 Ekim'de, Petrovgrad (Becskerek) ve Novi Bečej 3 Ekim'de kurtuldu. Leskovac ile Vranje 11 Ekim'de, Ćuprija 13 Ekim'de, Niş ile Kruševac 14 Ekim'de, Požarevac 15 Ekim'de, Semendire 16 Ekim'de, Jagodina 17 Ekim'de, Kragujevac 21 Ekim'de, Šabac 26 Ekim'de alındı."
+  },
+  {
+   "kimlik": "m-984035",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-12-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Novi Pazar ve Çaçak kurtarıldı",
+   "d": "Sırp tugayları 30 Kasım 1944'te Novi Pazar'ı aldı. Çaçak üç günlük çarpışmanın ardından 2-3 Aralık gecesi kurtuldu."
+  },
+  {
+   "kimlik": "m-984036",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-09-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Partizanlar Yayça ile Tuzla'yı aldı",
+   "d": "Partizanlar 9 Eylül 1944'te Yayça'yı, Eylül ortasında 27. tümenle Tuzla'yı ele geçirdi."
+  },
+  {
+   "kimlik": "m-984037",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-10-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Partizanlar Hersek'i ve Dalmaçya art bölgesini aldı: Bileća, Trebinje, Livno ve Sinj düştü",
+   "d": "Bileća 2 Ekim 1944'te, Trebinje 5 Ekim'de, Livno 10 Ekim'de alındı. Sinj 25 Ekim'de, Imotski 28 Ekim'de kurtuldu."
+  },
+  {
+   "kimlik": "m-984038",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-10-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Partizanlar Petrovaradin ve Karlofça'yı aldı",
+   "d": "7. Voyvodina tugayı 23 Ekim 1944'te Petrovaradin ile Karlofça'ya girdi. Sremska Mitrovica beş günlük çarpışmanın ardından 1 Kasım'da alındı."
+  },
+  {
+   "kimlik": "m-984039",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-12-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Partizanlar Knin'i aldı",
+   "d": "Knin çevresinde dokuz gün süren çarpışmalar Aralık 1944 başında Yugoslav birliklerinin zaferiyle bitti."
+  },
+  {
+   "kimlik": "m-984040",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1945-02-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Yugoslav birlikleri doğu ve orta Bosna'da ilerledi: Vişegrad, Zvornik ve Travnik alındı",
+   "d": "Foça 11 Ocak 1945'te, Vişegrad 15 Şubat'ta, Travnik ile Zvornik 19 Şubat'ta, Konjic 3 Mart'ta alındı."
+  },
+  {
+   "kimlik": "m-984045",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1945-01-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Partizanlar Foça'yı aldı",
+   "d": "6. Karadağ tugayı 11 Ocak 1945'te Foça'ya girdi; şehri tutan çetnikler Goražde yönüne çekildi."
+  },
+  {
+   "kimlik": "m-984041",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1945-04-06",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Saraybosna kurtarıldı; Bihaç, Osijek ve Brod cephesi çöktü",
+   "d": "Yugoslav ordusu 28 Mart 1945'te Bihaç'ı, 6 Nisan'da Saraybosna'yı aldı. Bijeljina 2-3 Nisan gecesi, Visoko 7 Nisan'da, Osijek 14 Nisan'da, Bosanski Brod 20 Nisan'da, Bosanska Krupa 24 Nisan'da kurtuldu."
+  },
+  {
+   "kimlik": "m-984042",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1945-05-07",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Yugoslav birlikleri Sisak, Karlovac ve Varaždin'i aldı",
+   "d": "Yugoslav birlikleri 30 Nisan 1945'te Jasenovac'a, 5-6 Mayıs gecesi Sisak'a, 7 Mayıs'ta Karlovac ile Varaždin'e girdi. Bosanski Novi 1 Mayıs'ta alınmıştı."
+  },
+  {
+   "kimlik": "m-984046",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-04-30",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Yunanistan'da çarpışmalar bitti: ülke Alman, İtalyan ve Bulgar işgal bölgelerine ayrıldı",
+   "d": "Almanya Selanik'le birlikte batı Makedonya'yı, Türkiye sınırı boyunu, Atina çevresini ve Türkiye'ye yakın kuzey Ege adalarını işgal etti. Batı Trakya Bulgaristan'a verildi. Anakaranın kalanı, İyon adaları ve güney Ege adaları İtalya'nın bölgesi oldu. Milos, Çuha ve İskiros adaları da Alman bölgesinde kaldı."
+  },
+  {
+   "kimlik": "m-984047",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-06-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Girit'in işgalini tamamladı",
+   "d": "20 Mayıs 1941'de hava indirmesiyle başlayan saldırıda Hanya 26 Mayıs'ta düştü; İtalyanlar 28 Mayıs'ta Sitia'ya çıktı. Alman birlikleri 1 Haziran'da Sfakia'ya ulaştı. Adanın doğusu İtalyan, kalanı Alman bölgesi oldu."
+  },
+  {
+   "kimlik": "m-984048",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1943-09-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İtalya teslim oldu: Almanlar Yunanistan'daki İtalyan bölgesini aldı",
+   "d": "İtalya 8 Eylül 1943'te Müttefiklere teslim oldu. Alman ordusu Yunanistan'da o güne dek İtalyanların elinde olan bölgelerin denetimini devraldı."
+  },
+  {
+   "kimlik": "m-984049",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-09-15",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Ege adalarını boşalttı",
+   "d": "Alman birlikleri Ağustos 1944 sonunda Yunan adalarını boşaltmaya başladı. Garnizonlar anakaraya beklediklerinden çok daha kolay çekildi; üstün İngiliz donanması ve hava kuvveti çekilişi yakından izlemekle yetindi."
+  },
+  {
+   "kimlik": "m-984050",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-10-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Almanlar Yunanistan'ın güneyini boşalttı",
+   "d": "Ordu Grubu E, Ağustos 1944 sonunda Korfu-Yanya-Kalabaka-Olympos hattının güneyindeki birliklerini geri çekme kararı aldı. Kefalonya garnizonu ve güneybatıdaki birlikler Arta-Yanya yolundan çekildi. Atina 12 Ekim'de boşaltıldı."
+  },
+  {
+   "kimlik": "m-984051",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-11-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Son Alman birlikleri Yunanistan'dan ayrıldı",
+   "d": "Selanik 30 Ekim 1944'te boşaltıldı. Ordu Grubu E'nin son birlikleri 1 Kasım 1944'te sınırı geçip Yugoslavya'ya girdi. Yunan anakarasında işgal sona erdi; Girit ile bazı adalardaki garnizonlar yerinde kaldı."
+  },
+  {
+   "kimlik": "m-984052",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1945-05-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Girit ve Milos'taki Alman garnizonları Almanya'nın teslimiyle işgale son verdi",
+   "d": "Yunan anakarası 1944 sonbaharında boşaltılınca Girit, Rodos ve başka adalarda 26.500 Alman askeri mahsur kaldı. İşgal Almanya'nın Mayıs 1945'teki teslimine kadar sürdü. Milos'taki garnizon da bu teslimle silah bıraktı."
+  },
+  {
+   "kimlik": "m-984053",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1992-04-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Sırp kuvvetleri Zvornik'i aldı; Doğu Bosna'da Foça ve Vişegrad da düştü",
+   "d": "Sırp kuvvetleri 8 Nisan 1992'de Zvornik'e saldırdı ve şehri bir günde aldı. Foça'ya saldırı da 8 Nisan'da başladı; şehir ay bitmeden Sırp denetimine girdi. Yugoslav ordusunun Užice Kolordusu 14 Nisan dolaylarında Vişegrad'a girdi. Banaluka ve Trebinye Bosna Sırp yönetiminin merkezleri arasındaydı."
+  },
+  {
+   "kimlik": "m-984054",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1992-05-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Sırp yönetimi Bosanski Novi'yi kuşattı ve Müslümanlara silah bırakma ültimatomu verdi",
+   "d": "Belediyenin Sırp kriz kurulu Mayıs 1992'de Müslümanlardan silahlarını teslim etmelerini istedi. Ardından Sırp kuvvetleri çevredeki Blagaj Japra'ya saldırdı; ay sonunda şehirdeki cami ateşe verildi."
+  },
+  {
+   "kimlik": "m-031821",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1995-05-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Bljesak (Şimşek) Harekâtı: Hırvat ordusu Batı Slavonya'yı ve Jasenovac'ı Krajina'dan aldı",
+   "d": "Hırvat kuvvetleri 1-2 Mayıs 1995'te Posavina ve Batı Slavonya'da 500 kilometrekareden fazla toprağı geri aldı. Kasım 1991'den beri işgal altındaki Jasenovac da Mayıs 1995'te kurtuldu."
+  },
+  {
+   "kimlik": "m-984055",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1945-05-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Yugoslav ordusu Trieste, Gorizia ve Fiume'yi aldı: Adriyatik kıyısında Alman idaresi sona erdi",
+   "d": "Yugoslav 4. ordusu Nisan 1945 sonunda Trieste'ye yürüdü; şehir ve Gorizia Mayıs başında sokak çarpışmalarıyla alındı. Fiume 3 Mayıs'ta düştü. Alman 97. kolordusu Ilirska Bistrica yönüne çekildi."
+  },
+  {
+   "kimlik": "m-028845",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1913-07-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Romanya II. Balkan Savaşı'na girdi ve Güney Dobruca'yı işgal etti",
+   "d": "Romanya 10 Temmuz 1913'te Bulgaristan'a karşı savaşa girdi. Romen ordusu kuzey Bulgaristan'ı işgal etti ve direniş görmeden Sofya yakınlarına ilerledi. Güney Dobruca'nın Romanya'ya geçişi 10 Ağustos'ta Bükreş Antlaşması'yla tanındı."
+  },
+  {
+   "kimlik": "m-984056",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1982-04-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Arjantin Güney Georgia'yı işgal etti",
+   "d": "Arjantin kuvvetleri, Falkland çıkarmasının ertesi günü Güney Georgia'yı işgal etti. Adadaki küçük İngiliz deniz piyadesi birliği direndi."
+  },
+  {
+   "kimlik": "m-031265",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1982-04-25",
+   "alanlar": [
+    "d"
+   ],
+   "b": "İngiliz kuvvetleri Güney Georgia'yı geri aldı.",
+   "d": "İngiliz birlikleri 25 Nisan 1982'de Güney Georgia'ya çıkıp Grytviken'e ilerledi. Oradaki Arjantin komutanı aynı gün teslim oldu."
+  },
+  {
+   "kimlik": "m-984058",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1943-11-22",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Sisam Almanlara teslim oldu",
+   "d": "Leros 17 Kasım 1943'te Almanların eline geçti. Sisam beş gün sonra teslim oldu."
+  },
+  {
+   "kimlik": "m-984057",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1945-06-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Yugoslav birlikleri Trieste ve Gorizia'dan çekildi: şehirler Müttefik askerî idaresine geçti",
+   "d": "9 Haziran 1945 Belgrad Anlaşması Trieste'yi, Gorizia üzerinden Avusturya'ya giden yolları ve Pula'yı Müttefik başkomutanının denetimine bıraktı. Yugoslav birlikleri 12 Haziran sabahına dek belirlenen hattın gerisine çekilecekti. Müttefik askerî hükûmeti 12 Haziran'da Trieste'de kuruldu, 14 Haziran'da Gorizia'da işlemeye başladı."
+  },
+  {
+   "kimlik": "m-984059",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1936-09-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Santa Isabel (Malabo) Milliyetçilerin eline geçti",
+   "d": "Fernando Poo adasındaki Santa Isabel'de sömürge valisi 18 Eylül 1936'da görevden alındı. Yetkileri Serrano üstlendi ve 19 Eylül'de savaş hâli ilan edildi. Anakaradaki Bata 14 Ekim'de alındı."
+  },
+  {
+   "kimlik": "m-029253",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1920-12-24",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Kanlı Noel: İtalyan ordusu D'Annunzio'nun elindeki Fiume'ye saldırdı",
+   "d": "D'Annunzio kendisine gönderilen ültimatomu reddetti. İtalyan birlikleri 24 Aralık 1920'de şehre saldırdı."
+  },
+  {
+   "kimlik": "m-030854",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1972-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Mısır, Libya ve Suriye'nin kurduğu Arap Cumhuriyetleri Federasyonu yürürlüğe girdi",
+   "d": "Federasyon Libya lideri Muammer Kaddafi'nin girişimiydi. Anlaşma Eylül 1971'de üç ülkede halk oyuna sunuldu ve 1 Ocak 1972'de yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-031084",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1977-11-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Arap Cumhuriyetleri Federasyonu resmen sona erdi",
+   "d": "Mısır, Libya ve Suriye arasındaki federasyon resmen 19 Kasım 1977'ye dek sürdü; gerçekte hiç işlememişti."
+  },
+  {
+   "kimlik": "m-031261",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1982-04-02",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Arjantin Falkland Adaları'nı işgal etti",
+   "d": "Arjantin kuvvetleri 2 Nisan 1982'de adaların merkezine hem karadan hem denizden saldırdı. İngiliz deniz piyadeleri vali konağını savundu; vali işgalin ardından adalardan ayrıldı."
+  },
+  {
+   "kimlik": "m-031268",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1982-05-21",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "İngiliz birlikleri San Carlos'a çıktı",
+   "d": "20 Mayıs'ı 21 Mayıs'a bağlayan gece İngiliz birlikleri Doğu Falkland'daki San Carlos bölgesine çıkarma yaptı ve adalarda yeniden sağlam bir üs kurdu. Arjantin kuvvetleri çıkarmanın kendisini ciddi biçimde engelleyemedi."
+  },
+  {
+   "kimlik": "m-984060",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1614-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Berkinzade Süleyman Paşa Tiran kasabasını kurdu",
+   "d": "Tiran'ın çekirdeği 1614 dolaylarında kuruldu. İlk yapılar cami, hamam ve çarşıydı."
+  },
+  {
+   "kimlik": "m-984061",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1944-11-17",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Tiran kurtuldu: Almanlar Arnavutluk'un başkentini bıraktı",
+   "d": "Tiran muharebesi 19 gün sürdü. Alman birlikleri şehirden ancak 17 Kasım 1944'te ayrılabildi."
+  },
+  {
+   "kimlik": "m-984062",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1920-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Tiran Arnavutluk'un başkenti oldu",
+   "d": "Tiran 1920'de Arnavutluk'un başkenti oldu. Şehir 1923'ten sonra hızla büyüdü; nüfusu 17.000'den 1930'da yaklaşık 31.000'e çıktı."
+  },
+  {
+   "kimlik": "m-018586",
+   "dosya": "data/kronoloji_sinir_hint_1115b.js",
+   "t": "1949-10-15",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Tripura (Hill Tippera) Hindistan'a katıldı: Manikya krallığı sona erdi, Agartala Hindistan'a geçti.",
+   "d": "İngiliz tescilli prenslik olan Tripura (Hill Tippera) 15 Ekim 1949'da Hindistan'a katıldı."
+  },
+  {
+   "kimlik": "m-017861",
+   "dosya": "data/kronoloji_sinir_iberya_1115c.js",
+   "t": "1931-04-14",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Madrid: II. Cumhuriyet ilan edildi",
+   "d": "14 Nisan 1931'de Madrid ve Barselona'da cumhuriyet ilan edildi; Alcalá-Zamora başkanlığında geçici hükûmet kuruldu."
+  },
+  {
+   "kimlik": "m-018048",
+   "dosya": "data/kronoloji_sinir_iberya_1115c.js",
+   "t": "1939-04-01",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Madrid: iç savaş bitti; İspanya'da II. Cumhuriyet'in toprak denetimi sona erdi",
+   "d": "II. Cumhuriyet dönemi 1 Nisan 1939'da biter; Cumhuriyetçi bölgenin kalanı Milliyetçilerin eline geçti. Franco iç savaşı kesin ve koşulsuz zaferle bitirdi. Savaş boyunca Milliyetçilerin yönettiği şehirler ve adalar da bu günden sonra haritada İspanya rengine döner."
+  },
+  {
+   "kimlik": "m-949905",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1944-12-15",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Karadağ'da Alman işgali sona erdi",
+   "d": "Alman birlikleri çekilince Karadağ yeniden Yugoslav yönetimine geçti. Cetinje 13 Kasım, Podgorica 18 Aralık 1944'te kurtuldu; çarpışmalar Ocak 1945'te bitti."
+  },
+  {
+   "kimlik": "m-017511",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1920-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Neuilly Antlaşması'nın Bulgaristan–SHS sınırı: Çaribrod, Bosilegrad ve Ustrumca SHS'ye",
+   "d": "27 Kasım 1919'da imzalanan Neuilly Antlaşması (md. 27(1), 37, 38) Bulgaristan'ın batı sınırını su bölümü çizgisinden ayırarak Çaribrod, Bosilegrad ve Ustrumca bölgelerini SHS'ye bıraktı. Hattı uluslararası bir komisyon 1920–1922'de 1:25.000 ölçekli 29 paftayla işaretledi."
+  },
+  {
+   "kimlik": "m-029713",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1943-09-08",
+   "alanlar": [
+    "d"
+   ],
+   "b": "İtalya teslim oldu: Ljubljana İli fiilen Alman denetimine geçti",
+   "d": "İtalya'nın ateşkesi üzerine Alman birlikleri Ljubljana'yı işgal etti; il kısa süre sonra Adriyatik Kıyı Harekât Bölgesi'ne bağlandı. Hitler 10 Eylül 1943'te bu bölgeyi kurdu; Udine, Gorizia, Trieste, Pula ve Fiume illeri de Alman idaresine girdi."
+  },
+  {
+   "kimlik": "m-018462",
+   "dosya": "data/olaylar_bk_zincir_1024.js",
+   "t": "1945-05-06",
+   "alanlar": [
+    "d"
+   ],
+   "b": "Bağımsız Hırvat Devleti (NDH) çöktü: Zagreb'in terk edilmesi başladı, devlet kurumları dağıldı",
+   "d": "Alman askerî yenilgisinin ardından NDH ortadan kalktı; devlet kurumları 6 Mayıs'a kadar işledi, o gün Zagreb'in boşaltılması başladı. Yugoslav birlikleri şehre 8 Mayıs'ta girdi."
+  },
+  {
+   "kimlik": "m-017970",
+   "dosya": "data/olaylar_lab19_2s.js",
+   "t": "1936-07-18",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Sevilla, Valladolid ve Burgos'ta ayaklanma: Cádiz, Córdoba ve Granada da Milliyetçilerin eline geçti",
+   "d": "İspanya İç Savaşı'nı başlatan askerî ayaklanma 18 Temmuz 1936'da Kanarya Adaları'nda, Sevilla'da, Valladolid'de ve Burgos'ta patlak verdi. Gran Enciclopèdia Catalana Sevilla'yı 'Andalucía'daki isyanın üssü' olarak anar. Bu şehirler ayaklanmayla Milliyetçi (İspanya Cumhuriyeti'ne karşı) yönetime geçti. Sevilla'yı Cádiz ile Córdoba izledi. Granada'da da ayaklanma başarılı oldu."
+  },
+  {
+   "kimlik": "m-017971",
+   "dosya": "data/olaylar_lab19_2s.js",
+   "t": "1936-07-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Zaragoza, Pamplona, Oviedo, Salamanca, Zamora ve Palma'da ayaklanma: şehirler Milliyetçilerin eline geçti",
+   "d": "Askerî ayaklanma 19 Temmuz 1936'da Zaragoza'da, Pamplona'da, Vitoria'da, Oviedo'da, Salamanca'da ve Palma'da (Mayorka) patlak verdi. Gran Enciclopèdia Catalana bu şehirleri 19 Temmuz ayaklanmaları arasında sayar. Mayorka (Palma) bu tarihten itibaren Milliyetçi yönetime geçer. Zamora da aynı gün ayaklananlara geçti."
+  }
+ ]
+}
