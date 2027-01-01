@@ -245,12 +245,7 @@ window.KRONOLOJI_COK_DERIN_ASYA_AFRIKA_1024 = [
   kaynak:"Kim Busik, Samguk sagi (Baekje bölümü) · Lee Ki-baik (1984). Sayfa verilmedi.",
   taraflar:["tamna"], etiket:["konu-askeri"],
   ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
-{ kimlik:"m-005201","toprak":true,  onem:4, dunya:1, bolge_onem:2, puan_s:"v2",yer_id:"Ceccu (Jeju)",  t:"1105-01-01", k:"siyasi", tur:"son", b:"Goryeo Tamna'yı idarî bölge (gun) yaptı - bağımsız krallık sona erdi",
-  gun:"1105 (yıl)", kisiler:"Sukjong",
-  d:"Goryeo Sukjong döneminde Tamna doğrudan idare altına alınarak bir bölge haline getirildi; böylece adanın özerk krallık statüsü bitti.",
-  kaynak:"Goryeosa (Goryeo tarihi) · Lee Ki-baik (1984). Sayfa verilmedi.",
-  taraflar:["tamna"], etiket:["konu-siyasi"],
-  ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
+{ kimlik:"m-005201", toprak:true, onem:4, dunya:1, bolge_onem:2, puan_s:"v2", yer_id:"Ceccu (Jeju)", t:"1105-01-01", k:"siyasi", tur:"son", b:"Goryeo Tamna'yı idarî bölge (gun) yaptı - bağımsız krallık sona erdi", gun:"Sukjong 10. yıl (1105)", kisiler:"Sukjong", d:"Goryeo Sukjong döneminde Tamna doğrudan idare altına alınarak Tamna-gun adıyla bir bölge haline getirildi; böylece adanın özerk krallık statüsü bitti.", kaynak:"Goryeosa (Goryeo tarihi) · Lee Ki-baik (1984). Sayfa verilmedi. · Goryeosa j.57 Jiri-ji 2, Tamna-hyeon — zh.wikisource.org/wiki/高麗史/卷五十七 (okundu): «太祖二十一年，耽羅國太子末老來朝，賜星主、王子爵。肅宗十年，改乇羅，爲耽羅郡。毅宗時，爲縣令官。…元宗十一年，逆賊金通精，領三別抄，入據作亂，越四年，王命金方慶，討平之。忠烈王三年，元爲牧馬場。二十年，王朝元，請還耽羅，…以耽羅，還隷于我。翊年。乙未，改爲濟州»", taraflar:["tamna"], etiket:["konu-siyasi"], ic_not_kaynak:"Hafızadan; sayfa sınanmadı.", odak_yer:["Ceccu"], ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Goryeo Sukjong döneminde Tamna doğrudan idare altına alınarak bir bölge haline getirildi; böylece adanın özerk krallık statüsü bitti.» ‖ «Tamna Goryeo'ya Tamna-gun olarak katıldı» (m-022340, devletler.js, 1105-01-01 · Sukjong 10. yıl (1105))" },
 
 // -- GAYA KONFEDERASYONU -----------------------------------------------
 { kimlik:"m-001424","toprak":false,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"0400-01-01", k:"askeri", tur:"savas", b:"Goguryeo'nun Silla yardımıyla Gaya'ya seferi - Geumgwan Gaya zayıfladı",

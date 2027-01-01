@@ -435,27 +435,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙辰 → 583-04-15."
  },
- { "kimlik":"m-001949","toprak":false,  "odak_yer":["Taiyuan"], 
-  "t": "0617-06-23",
-  "b": "Li Yuan Taiyuan'da Sui'ye karşı ayaklandı",
-  "tur": "isyan",
-  "onem": 5,
-  "dunya": 3,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-askeri"
-  ],
-  "yer": "Taiyuan (Jinyang)",
-  "taraflar": [
-   "tang",
-   "sui"
-  ],
-  "d": "Taiyuan muhafızı Li Yuan, Wang Wei ve Gao Junya'yı Liu Zhenghui'nin ihbarıyla idam ettirerek açıkça ayaklandı. Bu Tang hanedanının doğrudan başlangıcıdır.",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «五月甲子，高祖與威、君雅視事，太宗密嚴兵於外，以備非常。遣開陽府司馬劉政會告威等謀反，即斬之以徇，遂起義兵» — https://zh.wikisource.org/wiki/舊唐書/卷1 | Sui shu juan 4: «五月辛酉 … 甲子，唐公起義師於太原» — https://zh.wikisource.org/wiki/隋書/卷04",
-  "gun": "大業十三年五月甲子",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 甲子 → 617-06-23 (çift teyit: Jiu Tang shu ve Sui shu aynı ganzhi gününü verir)."
- },
  { "kimlik":"m-001953","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0617-12-12",
   "b": "Li Yuan Daxing'i (Chang'an) ele geçirdi; Sui küçük hükümdarı Yang You tahta çıkarıldı",
@@ -642,27 +621,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "開皇五年五月 (gün yok)",
   "kesinlik": "ay",
   "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. «五年五月» ibaresinde \"5. yıl\" Sui Kaihuang 5 (585) varsayıldı; metin yıl çerçevesini açıkça yazmıyor."
- },
- { "kimlik":"m-001866","toprak":true,  "odak_yer":["Luoyang"], 
-  "t": "0587-10-26",
-  "b": "Sui, Hou Liang'i ilga etti; Xiao Cong Chang'an'a götürüldü",
-  "tur": "son",
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Jiangling",
-  "taraflar": [
-   "hou-liang-xi-liang",
-   "sui"
-  ],
-  "d": "Xiao Cong Chang'an'a çağrılınca amcası Xiao Yan ve kardeşi Chen'e kaçtı; Sui, Liang ülkesini kaldırıp Jiangling'e af ilan etti ve Xiao Cong'u \"Ju Kralı\" yaptı.",
-  "kaynak": "Wei Zheng vd., Sui shu (636), juan 1 «Gaozu shang» (開皇七年): «九月乙酉，梁安平王蕭巖掠於其國，以奔陳。辛卯，廢梁國，曲赦江陵。以梁主蕭琮為柱國，封莒國公» — https://zh.wikisource.org/wiki/隋書/卷01 | Zhou shu juan 48: «隋文帝於是廢梁國，曲赦江陵死罪，給民復十年 … 自詧初即位，歲在乙亥，至是，歲在丁未，凡三十有三歲矣» — https://zh.wikisource.org/wiki/周書/卷48",
-  "gun": "開皇七年九月辛卯",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 辛卯 → 587-10-26 (DEVLET_LISTESI hesabı ile aynı)."
  },
  { "kimlik":"m-001747","toprak":true,  "odak_yer":["Xi'an"], 
   "t": "0553-01-01",
@@ -2690,28 +2648,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Kaifeng'e giriş günü 甲子 = 947-07-01 sinir dosyasında.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 戊辰 → Jülyen 0947-07-05 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0947-07-10; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003744","toprak":true,  "odak_yer":["Kaifeng"], 
-  "t": "0951-02-13",
-  "b": "Guo Wei Kaifeng'de imparator ilan etti: Sonraki Zhou",
-  "tur": "kurulus",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Kaifeng",
-  "taraflar": [
-   "sonraki-zhou-5hanedan",
-   "sonraki-han-5hanedan"
-  ],
-  "d": "Han imparatorunun öldürülmesinden sonra ordu desteğiyle Guo Wei tahta çıktı ve ülke adını Zhou koydu; Han hanedanından Liu Chong aynı ay içinde Taiyuan'da bağımsızlığını ilan etti.",
-  "kaynak": "Ouyang Xiu, Xin Wudai shi, juan 11 «Zhou ben ji» (zh.wikisource.org/wiki/新五代史/卷11, okundu): 「廣順元年春正月丁卯，皇帝即位，大赦，改元，國號周。……戊寅，漢劉崇自立于太原。」",
-  "gun": "Guangshun 1. yıl 1. ay 丁卯 günü",
-  "kesinlik": "gun",
-  "ic_not": "Künye iskeleti «gün kaynakta kesin değil» diyor; 丁卯 = 951-02-13 JDN hesabıyla bulundu (girdi f ile aynı).",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁卯 → Jülyen 0951-02-13 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0951-02-18; 1582 öncesi gün Jülyen kalır"
- },
  { "kimlik":"m-003779","toprak":true,  "odak_yer":["Datong"], 
   "t": "0959-04-08",
   "b": "Zhou Shizong Kitan'ın elindeki Hebei sınır geçitlerini aldı (Waqiao, Yijin, Ningzhou, Yingzhou)",
@@ -4693,29 +4629,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "12. ay Jülyen'de 938 sonu/939 başına düşebilir; ay-gün çevrilemedi, yıl düzeyinde (938-01-01, kesinlik yil)."
  },
- { "kimlik":"m-007500","toprak":true,  "odak_yer":["Kaesong"], 
-  "t": "1270-11-17",
-  "b": "Samseongbyeolcho Jeju'yu (Tamna) ele geçirdi",
-  "tur": "isgal",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "yer": "Ceccu (Jeju)",
-  "taraflar": [
-   "sambyeolcho-rejimi",
-   "goryeo"
-  ],
-  "d": "Goryeosa 1270'in 11. ayında «eşkıyanın Jeju'yu aldığını» kaydeder; Jiri-ji aynı olayı Kim Tong-jeong'un Samseongbyeolcho ile Tamna'ya girip yönetimi ele geçirmesi olarak anlatır.",
-  "kaynak": "Goryeosa j.26 Wonjong 11 — zh.wikisource.org/wiki/高麗史/卷二十六 (okundu): «冬十月…十一月己亥，賊陷濟州。閏月乙酉，…» | Goryeosa j.57 Jiri-ji 2, Tamna-hyeon — zh.wikisource.org/wiki/高麗史/卷五十七 (okundu): «太祖二十一年，耽羅國太子末老來朝，賜星主、王子爵。肅宗十年，改乇羅，爲耽羅郡。毅宗時，爲縣令官。…元宗十一年，逆賊金通精，領三別抄，入據作亂，越四年，王命金方慶，討平之。忠烈王三年，元爲牧馬場。二十年，王朝元，請還耽羅，…以耽羅，還隷于我。翊年。乙未，改爲濟州»",
-  "gun": "Wonjong 11. yıl 11. ay (己亥 günü)",
-  "kesinlik": "gun",
-  "ic_not": "Giriş «十一月己亥»: 己亥 günü ay içinde 11. ayın ilk günlerine düşer (ay başı yaklaşık 1270-11-14); ganzhi ile 1270-11-17. Kaynak «賊» der, Kim Tong-jeong adını Jiri-ji verir; iki kayıt birleştirilmiştir (1270 yılı Jiri-ji'de «元宗十一年»).",
-  "ic_not_takvim": "Ay-günes takvimi gün adı (ganzhi) 己亥 -> Jülyen 1270-11-17 (JDN hesabı, sınama: 乙巳 = 960-02-04; 戊申 = 1135-01-19 KOJA_REF ile uyumlu); Gregoryen karsiligi 1270-11-24"
- },
  { "kimlik":"m-007541","toprak":true,  "odak_yer":["Pekin"], 
   "t": "1273-07-21",
   "b": "Yuan, Jeju'ya darugachi (Mongol valisi) atadı",
@@ -5843,28 +5756,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Majumdar Kadaram=Kedah özdeşliğini kabul eden Coedès/Blagden çizgisini izler; bazı Çin elçiliklerinin Kadaram'dan mı Srivijaya'dan mı geldiği belirsizdir."
  },
- { "kimlik":"m-004297","toprak":false,  "odak_yer":["Lopburi"], 
-  "t": "1022-01-01",
-  "b": "Lopburi yazıtı: Suryavarman I döneminde Lavo'da Khmer varlığı (1022-25)",
-  "tur": "siyaset",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "yer": "Lopburi",
-  "taraflar": [
-   "angkor-kmer",
-   "lavo"
-  ],
-  "d": "Lopburi'de bulunan, Suryavarman I döneminden 1022-25 tarihli yazıt iki Budist okulundan keşişlerin ve yoga yapan Brahmanların Lavo'da yan yana yaşadığını söyler; Khmer yazıtları 11. yy'da Menam havzasında Khmer yerleşimini gösterir.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-1: «Evidence of the Khmer occupation in the lower Menam in the eleventh century is given by a group of inscriptions from Lopburi, at least one of which emanates from Suryavarman I.» · «An inscription of 1022-25 tells us that during Suryavarman I's reign monks belonging to two schools of Buddhism (bhikshu mahayana and sthavira) and Brahmans practicing the exercises of Yoga (tapasvi yogi) lived side by side in Lavo.»",
-  "gun": "1022-25 aralığı; aralığın ilk yılı alındı",
-  "kesinlik": "yil",
-  "ic_not": "Khmer yönetiminin başladığı kesin gün kaynakta yok; yazıt 'en geç' tanığıdır (BEYANLI YAKLAŞIKLIK: yerleşim zinciri 1022'de lavo → angkor-kmer kırılır)."
- },
  { "kimlik":"m-004734","toprak":true,  "odak_yer":["Kançipuram (Kanchipuram)"], 
   "t": "1069-01-01",
   "b": "Virarajendra Chola Kadaram'ı yeniden fethedip kralı eski yerine koydu (≈1069-70'ten önce)",
@@ -6344,28 +6235,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1225 (yıl)",
   "kesinlik": "yil",
   "ic_not": "Liste kısmen 1178 Ling-wai Tai-ta'dan alınmadır (Coedès XI-4); Pagan iddiası nominal."
- },
- { "kimlik":"m-006954","toprak":true,  "odak_yer":["Sukhothai"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1238-01-01",
-  "tur": "isyan",
-  "b": "İki Thai şefi Sukhothai'deki Khmer komutanını yendi ve Thai krallığının merkezini kurdu",
-  "taraflar": [
-   "sukhothai",
-   "angkor-kmer"
-  ],
-  "yer": "Sukhothai",
-  "d": "Hall: 1238'de iki T'ai şefi, Angkor imparatorluğunun kuzeybatı kesiminin o zamanki başkenti Sukhot'ai'daki Khmer komutanını saldırıp yendi ve orada bir T'ai krallığının merkezini kurdu.",
-  "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7 (Angkor sonrası): «In 1238 two T'ai chiefs attacked and defeated the Khmer commander at Sukhot'ai»",
-  "gun": "1238 (yıl)",
-  "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ: Coedès 'around 1220' (Indraditya'nın taç giyişi, Bölüm XII-5) verir; Hall 1238. Mevcut sukhothai künyesi f=1238 (Hall ile uyumlu). İki tarih de beyan."
  },
  { "kimlik":"m-007039","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
@@ -7513,28 +7382,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Atlas Kediri künyesinde 1135 maddesi zaten var (tekrar etmemek için bu madde hükümdar sırasını Coedès'e bağlar); Majumdar 1135/1136 belgeleri."
  },
- { "kimlik":"m-006955","toprak":true,  "odak_yer":["Sukhothai"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1238-01-01",
-  "tur": "toprak-kazanc",
-  "b": "İki Tay şefi Sukhothai'daki Khmer komutanını yenip orada Tay krallığının merkezini kurdu",
-  "taraflar": [
-   "sukhothai",
-   "angkor-kmer"
-  ],
-  "yer": "Sukhothai",
-  "d": "Hall: 1238'de iki T'ai şefi Sukhot'ai'daki Khmer komutanına saldırıp onu yendi; Sukhothai o sırada Angkor imparatorluğunun kuzeybatı kesiminin başkentiydi. Orada Rama Khamheng döneminde güçlenecek T'ai krallığının merkezini kurdular. Coedès: Pha Muang ile Bang Klang Thao Khmer valisini Sukhothai'dan kovdu; Bang Klang Thao orada Sri Indrapatindraditya unvanıyla kral oldu.",
-  "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7: «In 1238 two T’ai chiefs attacked and defeated the Khmer commander at Sukhot’ai» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-5: «the two allies drove the Cambodian governor out of Sukhothai»",
-  "gun": "1238 (yıl; Hall)",
-  "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ: Coedès olayı kesin tarihlemez; Indraditya'nın taç giymesini Rama Khamhaeng'in saltanatından geriye giderek 'around 1220' hesaplar (XII-5); Hall 1238. Hall alındı (sukhothai künyesi f=1238 ile tutarlı), Coedès ic_not'ta."
- },
+ { "kimlik": "m-006955", "toprak": true, "odak_yer": ["Sukhothai"], "onem": 2, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "t": "1238-01-01", "tur": "toprak-kazanc", "b": "İki Tay şefi Sukhothai'daki Khmer komutanını yenip orada Tay krallığının merkezini kurdu", "taraflar": ["sukhothai", "angkor-kmer"], "yer": "Sukhothai", "d": "1238'de Tay şefleri Pha Muang ile Bang Klang Thao, Angkor imparatorluğunun kuzeybatı kesiminin o zamanki başkenti Sukhothai'daki Khmer komutanını yenip şehirden kovdu. Bang Klang Thao burada Sri Indrapatindraditya (Sri Indraditya) unvanıyla kral oldu; Sukhothai, Rama Khamheng döneminde güçlenecek Tay krallığının merkezi oldu.", "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7: «In 1238 two T’ai chiefs attacked and defeated the Khmer commander at Sukhot’ai» | Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XII-5: «the two allies drove the Cambodian governor out of Sukhothai» · Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 7 (Angkor sonrası): «In 1238 two T'ai chiefs attacked and defeated the Khmer commander at Sukhot'ai»", "gun": "1238 (yıl; Hall)", "kesinlik": "yil", "ic_not": "ÇELİŞKİ: Coedès olayı kesin tarihlemez; Indraditya'nın taç giymesini Rama Khamhaeng'in saltanatından geriye giderek 'around 1220' hesaplar (XII-5); Hall 1238. Hall alındı (sukhothai künyesi f=1238 ile tutarlı), Coedès ic_not'ta.", "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Hall: 1238'de iki T'ai şefi Sukhot'ai'daki Khmer komutanına saldırıp onu yendi; Sukhothai o sırada Angkor imparatorluğunun kuzeybatı kesiminin başkentiydi. Orada Rama Khamheng döneminde güçlenecek T'ai krallığının merkezini kurdular. Coedès: Pha Muang ile Bang Klang Thao Khmer valisini Sukhothai'dan kovdu; Bang Klang Thao orada Sri Indrapatindraditya unvanıyla kral oldu.» ‖ «İki Thai şefi Sukhothai'deki Khmer komutanını yendi ve Thai krallığının merkezini kurdu» (m-006954, kronoloji_cok_dogu_500_1281.js, 1238-01-01 · 1238 (yıl)) metni: «Hall: 1238'de iki T'ai şefi, Angkor imparatorluğunun kuzeybatı kesiminin o zamanki başkenti Sukhot'ai'daki Khmer komutanını saldırıp yendi ve orada bir T'ai krallığının merkezini kurdu.» notu: ÇELİŞKİ: Coedès 'around 1220' (Indraditya'nın taç giyişi, Bölüm XII-5) verir; Hall 1238. Mevcut sukhothai künyesi f=1238 (Hall ile uyumlu). İki tarih de beyan. ‖ «Sri Indraditya, Khmer'den bağımsızlığını ilan etti» (m-023192, devletler.js, 1238-01-01)" },
  { "kimlik":"m-007688","toprak":false,  "odak_yer":["Sukhothai"], 
   "onem": 2,
   "dunya": 1,
@@ -9477,28 +9325,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Yıl astronomik çıkarımdır (Majumdar: \"appear to suggest\")."
  },
- { "kimlik":"m-003079","toprak":true,  "sonra":["m-003081"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Halife Mütevekkil'in öldürülmesinin (247/861) ardından»", "odak_yer":["Mansûre"], 
-  "t": "0861-03-17",
-  "b": "Abbâsî valisi Ömer b. Abdülazîz el-Hebbârî Mansûre'de bağımsızlığını ilan etti",
-  "tur": "bolunme",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Mansura (Sind)",
-  "taraflar": [
-   "habbari",
-   "abbasi"
-  ],
-  "d": "Halife Mütevekkil'in öldürülmesinin (247/861) ardından Abbâsî Sind valisi Ömer b. Abdülazîz el-Hebbârî bağımsızlığını ilan etti. Saffârî emîrlerine verildiği dönem dışında Sind, Gazneliler'in gelişine kadar Hebbârîler tarafından yönetildi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Sind» maddesi (Azmi Özcan), https://islamansiklopedisi.org.tr/sind (22.10.2026'da okundu), «Sind»: \"Halife Mütevekkil-Alellah’ın öldürülmesini (247/861) takiben bağımsızlığını ilân etti\" | TDV İslâm Ansiklopedisi, «Sind» maddesi (Azmi Özcan), https://islamansiklopedisi.org.tr/sind (22.10.2026'da okundu), «Sind»: \"Sind bundan sonra Gazneliler’in gelişine kadar Hebbârîler tarafından yönetildi\"",
-  "gun": "247/861",
-  "kesinlik": "yil",
-  "ic_not": "TDV olay yılını 861 verir; gün yok. Hicrî çevirisi:",
-  "ic_not_takvim": "Hicrî 247 yılı (0861-03-17 … 0862-03-06 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 861: kesişimin ilk günü 0861-03-17 alındı; kaynak günü vermiyor."
- },
+ { "kimlik": "m-003079", "toprak": true, "sonra": ["m-003081"], "sira_dayanak": "mantıksal (kaynaksız) — maddenin kendi metni: «Halife Mütevekkil'in öldürülmesinin (247/861) ardından»", "odak_yer": ["Mansûre"], "t": "0861-03-17", "b": "Abbâsî valisi Ömer b. Abdülazîz el-Hebbârî Mansûre'de bağımsızlığını ilan etti", "tur": "bolunme", "onem": 4, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi", "sind"], "yer": "Mansura (Sind)", "taraflar": ["habbari", "abbasi"], "d": "Halife Mütevekkil'in öldürülmesinin (247/861) ardından Abbâsî Sind valisi Ömer b. Abdülazîz el-Hebbârî bağımsızlığını ilan etti. Saffârî emîrlerine verildiği dönem dışında Sind, Gazneliler'in gelişine kadar Hebbârîler tarafından yönetildi.", "kaynak": "TDV İslâm Ansiklopedisi, «Sind» maddesi (Azmi Özcan), https://islamansiklopedisi.org.tr/sind (22.10.2026'da okundu), «Sind»: \"Halife Mütevekkil-Alellah’ın öldürülmesini (247/861) takiben bağımsızlığını ilân etti\" | TDV İslâm Ansiklopedisi, «Sind» maddesi (Azmi Özcan), https://islamansiklopedisi.org.tr/sind (22.10.2026'da okundu), «Sind»: \"Sind bundan sonra Gazneliler’in gelişine kadar Hebbârîler tarafından yönetildi\" · TDV İslâm Ansiklopedisi, «SİND» (https://islamansiklopedisi.org.tr/sind): «Abbâsî Valisi Ömer b. Abdülazîz el-Hebbârî, Halife Mütevekkil-Alellah’ın öldürülmesini (247/861) takiben bağımsızlığını ilân etti.»", "gun": "247/861", "kesinlik": "yil", "ic_not": "TDV olay yılını 861 verir; gün yok. Hicrî çevirisi:", "ic_not_takvim": "Hicrî 247 yılı (0861-03-17 … 0862-03-06 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 861: kesişimin ilk günü 0861-03-17 alındı; kaynak günü vermiyor.", "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Hebbârî valisi Ömer b. Abdülazîz Mütevekkil'in öldürülmesinden sonra Sind'de bağımsızlığını ilân eder (247/861)» (m-003078, kronoloji_cok_ms1_1000_asya.js, 0861-03-17 · 247 (861) (yalnız yıl biliniyor)) metni: «Abbâsî valisi Ömer b. Abdülazîz el-Hebbârî Halife Mütevekkil'in öldürülmesinin ardından bağımsızlığını ilân etti; Sind bundan sonra Gazneliler'in gelişine kadar Hebbârîler tarafından yönetildi (Saffârîlere devir dışında).» notu: 247 (861) (yıl; gün kaynaktan alınmadı) / Hicrî 247 (17 Mart 861 - 6 Mart 862) ∩ 861 → ilk gün 0861-03-17 (tabular). Gerçek olay yıl içinde, Mütevekkil'in öldürülmesinden sonra; gün belirsiz." },
  { "kimlik":"m-003149","toprak":false,  "odak_yer":["Bhutambilika"], "t": "0874-01-01",
   "b": "II. Ranaka'nın bilinen tarihi 874",
   "tur": "hukumdar",
@@ -9657,28 +9484,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Olay tarihi \"civarı\"; hicrî çeviri izi:",
   "ic_not_takvim": "Hicrî 313 yılı (0925-03-29 … 0926-03-18 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ milâdî 925: kesişimin ilk günü 0925-03-29 alındı; kaynak günü vermiyor."
- },
- { "kimlik":"m-003666","toprak":true,  "odak_yer":["Patan"], 
-  "t": "0942-01-01",
-  "b": "Gujarat Chaulukyası Mularaja Chapa egemenliğine son verdi; Addanaka-desa Chaulukyalara geçti",
-  "tur": "toprak-kayip",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "toprak-degisimi"
-  ],
-  "yer": "Wadhwan (Vardhamana)",
-  "taraflar": [
-   "caulukya",
-   "chapa-vardhamana"
-  ],
-  "d": "Chaulukya Mularaja Dharanivaraha'nın krallığını işgal edip tahtını ele geçirdi ve onu Saurashtra'dan sürdü; Anahilapataka'daki öteki Chapa koluna da son verdi. Geleneksel tarih 941-42 olup yazıtla desteklenir.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Minor Dynasties of Gujarat and Kathiawar: The Chapas»: \"who captured his throne and drove him out of Saura\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Minor Dynasties of Gujarat and Kathiawar: The Chapas»: \"that Mularaja put an end to thet rule of the Chapas\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «The Minor Dynasties of Gujarat and Kathiawar: The Chapas»: \"The traditional date of the end of the rule of the Chapas and the accession of the Chaulukya Mularaja in A.D. 941-42 is corroborated by an epigraphic record\"",
-  "gun": "941-42",
-  "kesinlik": "yil",
-  "ic_not": "Çelişki/Beyan: 941-42 Anahilapataka kolunun sonu için verilir; Vardhamana kolunun düşüş yılı ayrıca belirtilmez, aynı olay olarak alınmıştır (BEYANLI YAKLAŞIKLIK). Hikâyenin ayrıntıları efsanevi sayılır, Mularaja'nın Chapaları bitirmesi kesin."
  },
  { "kimlik":"m-003741","toprak":false,  "odak_yer":["Ecmîr"], 
   "t": "0951-01-01",
@@ -10587,28 +10392,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: hanedan değişim günü bilinmez; 1201 Arimalla'nın bilinen ilk tarihidir. Girdi künye t=1200; `nepal` kimliğine devir 1201-01-01."
  },
- { "kimlik":"m-006521","toprak":true,  "odak_yer":["Delhi"], 
-  "t": "1210-01-01",
-  "b": "Aram Şah devrinde Pratihara (Parihar) reisi Vigraha Müslümanları yenip Gwalior'u aldı (1210-11)",
-  "tur": "toprak-kayip",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "toprak-degisimi"
-  ],
-  "yer": "Gvalyar (Gwalior)",
-  "taraflar": [
-   "gurjara-pratihara",
-   "delhi-sultanligi"
-  ],
-  "d": "Kutbeddin Aybeg'in oğlu Aram Şah'ın zayıf yönetiminde (1210-11) Pratihara reisi Vigraha Müslümanları yenip ailesinin Gwalior'daki üstünlüğünü kurdu; oğlu Malayavarman 1220'de tahttadır. Iltutmish sonradan Gwalior'u fethetti (yıl bu kaynakta yok), Naravarman 1247'de tahtta görülür, Balban Gwalior'u 1258'de aldı.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kachchhapaghatas»: \"During the weak rule of Aram Shah (A.D. 1210-11), son of Qutb-ud-din, the Pratihara chief Vigraha established the supremacy of his family in Gwalior by defeating the Muslims\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kachchhapaghatas»: \"Balban conquered Gwalior in A.D. 1258\"",
-  "gun": "1210-11",
-  "kesinlik": "yil",
-  "ic_not": "Pratihara (Parihar) Gwalior kolu için atlasta devlet kimliği yok: 1210-1281 dilimleri yazılmadı (yama devam_gerekli)."
- },
  { "kimlik":"m-006522","toprak":true,  "odak_yer":["Polonnaruwa"], 
   "t": "1210-01-01",
   "b": "Lokesvara Güney Hindistan'dan gelip Polonnaruva'da dokuz ay hüküm sürdü (c.1210-11)",
@@ -10725,28 +10508,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "c. 1236-71",
   "kesinlik": "onyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK: 1235-1281 arası Polonnaruva zincirinde `seylan-sinhala` genel Sinhala kimliği kullanıldı; şehrin fiilî sahibi kimi zaman Tamil/Magha yönetimiydi (Majumdar: hiçbir kral adaya tam hâkim değil)."
- },
- { "kimlik":"m-007507","toprak":true,  "odak_yer":["Devagiri"], 
-  "t": "1271-01-01",
-  "b": "Yadava Mahadeva Kuzey Konkan'ı ilhak etti, Silahara Somesvara deniz savaşında öldü",
-  "tur": "toprak-kayip",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "toprak-degisimi"
-  ],
-  "yer": "Thane",
-  "taraflar": [
-   "yadava",
-   "silahara"
-  ],
-  "d": "Yadava Mahadeva (1261'de tahta çıktı) Kuzey Konkan'ı ilhak etti: Silahara kralı Somesvara onunla bir deniz savaşında öldü. Mahadeva ülkeye Jaitugi'yi vali atadı.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Yadavas of Devagiri»: \"The Silahara king Somes vara lost his life in a naval engagement with him\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Yadavas of Devagiri»: \"Mahadeva succeeded him on the throne in A.D. 1261\"",
-  "gun": "1261-1271 arası",
-  "kesinlik": "onyil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: Majumdar fetih yılını vermez; Mahadeva 1261'de tahta çıktı, saltanat sonu c.1271 (kaynakta okunmadı). MS1 künye t=1265 bu oturumda doğrulanamadı; 1271-01-01 üst sınır olarak alındı."
  },
  { "kimlik":"m-008026","toprak":true, "odak_yer":["Simraungarh","Katmandu"],
   "t": "1314-01-01",
@@ -11139,27 +10900,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 1202-1203 (Majumdar V)",
   "kesinlik": "yil",
   "ic_not": "Aralığın başı yazıldı."
- },
- { "kimlik":"m-006370","toprak":true,  "odak_yer":["Gaur"], 
-  "t": "1204-01-01",
-  "b": "Muhammed Bahtiyâr Halacî Bengal'i fethetti (Gaur/Lakhnautî)",
-  "tur": "toprak-kazanc",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Gaur (Lakhnautî)",
-  "taraflar": [
-   "gurlu",
-   "sena"
-  ],
-  "d": "Bengal'in Müslümanlarca fethi, Gurlu komutanı Türk Muhammed Bahtiyâr Halacî tarafından gerçekleştirildi; Sena hanedanı Bengal'deki üstünlüğünü yitirdi.",
-  "kaynak": "Azmi Özcan, «Bengal», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/bengal (22.10.2026'da okundu), «Bengal»: \"Bengal’in müslümanlar tarafından fethi, 1203-1204 yıllarında Türk kumandanı Muhammed Bahtiyâr Halacî tarafından gerçekleştirilmiştir\"",
-  "gun": "1204 (yalnız yıl; TDV 1203-1204)",
-  "kesinlik": "yil",
-  "ic_not": "TDV aralık verir (1203-1204); aralığın başı yazıldı. | HAKEM 17.12 (HAVVA): gün 1203-01-01 -> 1204-01-01. Kaynak: Eaton, The Rise of Islam and the Bengal Frontier (1993) giriş ve böl.1; Fuad, İSTEM 20/40 (2022) s.473-482 (yalnız yıl)."
  },
  { kimlik:"m-006443","toprak":false,  odak_yer:["Gauhâtî (Guwahati)"],
   "t": "1205-01-01",
@@ -13293,30 +13033,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Çelişki: Jiu Tang shu 198 Taizong'un Kuça'yı aldıktan hemen sonra Anxi'yi buraya taşıdığını, Gaozong'un sonra Dört Garnizon'u bıraktığını (「棄龜茲等四鎮」) söyler; Jiu Tang 4 yeniden kuruluşu 顯慶三年 (658) altında anar. Yıl hassasiyeti, ay/gün verilmedi."
  },
- { "kimlik":"m-002294","toprak":true,  "odak_yer":["Kuça"], 
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0670-04-25",
-  "b": "Tibet Kuça Bahuan'ı aldı, Tang Dört Garnizon'u kaldırdı",
-  "tur": "savas",
-  "taraflar": [
-   "tibet-imparatorlugu",
-   "tang",
-   "khotan"
-  ],
-  "yer": "Kuça",
-  "d": "Tibet 咸亨元年 baharında on sekiz ilçeyi aldı ve Hotan ile birleşip Kuça'ya bağlı Bahuan (撥換城) kalesini düşürdü; Tang Anxi Dört Garnizon'unu kaldırdı.",
-  "kaynak": "Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (咸亨元年): «夏四月，吐蕃寇陷白州等一十八州，又與於闐合眾襲龜茲撥換城，陷之。罷安西四鎮。» · Jiu Tang shu (Liu Xu vd., 945) juan 198 «Xirong» (Wikisource 舊唐書/卷198): «其後吐蕃大入，焉耆已西四鎮城堡，並為賊所陷。»",
-  "gun": "咸亨元年夏四月 (ayın günü kaynakta yok)",
-  "kesinlik": "ay",
-  "ic_not": "ÇELİŞKİ: Xin Tang shu 221 shang «儀鳳時 (676-679), 吐蕃攻焉耆以西，四鎮皆沒» der; Jiu Tang 5 ise 675-676'da Kuça kralı Bai Suji'nin (庚午) ve Hotan'ın (上元二年) Tang'a bağlı elçi gönderdiğini yazar. Tibet'in Dört Garnizon'u 670'te mi 676-679'da mı aldığı iki Çin kaynağı arasında çelişkilidir; Jiu Tang 5 (gün-ay verdiği) esas alındı. Hotan'ın Tibet'le «合眾» ifadesi Jiu Tang 5'te geçer, 675'te Tang yanında Tibet'le savaşan olarak anılır — kaynaklar çelişkili, `ic_not`ta beyan. ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): Jiu Tang shu juan 5 + Xin Tang shu (Ouyang Xiu vd., 1060) juan 3, zh.wikisource.org/wiki/新唐書/卷003 (咸亨元年 四月癸卯: 吐蕃陷龜茲撥換城，廢安西四鎮; 癸卯 = 670-04-25 Jülyen; metin zh.wikisource transkripsiyonundan okundu).",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 咸亨元年夏四月 ayı başı → Jülyen 0670-04-25; astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile), ±1-2 gün; Jülyen kalır (1582 öncesi)."
- },
  { "kimlik":"m-002374","toprak":true,  "odak_yer":["Hotan","Kuça"], 
   "onem": 4,
   "dunya": 1,
@@ -13870,28 +13586,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Karluk'un Abbâsî'ye dönüş yılı TDV Taşkent'te verilmez. TDV Karluklar IX. yüzyıl için «Taşkent, Fergana ve Kâşgar’ı ilhak ederek» der (tarihsiz)."
  },
- { "kimlik":"m-004021","toprak":true,  "odak_yer":["Taşkent"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0990-01-01",
-  "b": "Taşkent Karahanlı hâkimiyetine girdi (X. yüzyıl sonları)",
-  "tur": "siyaset",
-  "taraflar": [
-   "karahanli",
-   "samani"
-  ],
-  "yer": "Taşkent",
-  "d": "IV. (X.) yüzyılın sonlarında Karahanlı hükümdarı Ebü'l-Hasan Ali Arslan Han ile Sâmânî Horasan valisi Simcûrî'nin Ceyhun'u sınır kabul eden anlaşmasıyla Taşkent Karahanlı hâkimiyetine girdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Taşkent» md., https://islamansiklopedisi.org.tr/taskent: «IV. (X.) yüzyılın sonlarında Karahanlı Hükümdarı Ebü’l-Hasan Ali Arslan Han’ın Sâmânîler’in Horasan valisi Ebû Ali es-Simcûrî ile yaptığı anlaşmaya göre Sâmânî topraklar Ceyhun nehri sınır kabul edilerek paylaşılınca Taşkent Karahanlı hâkimiyetine girmiş oldu.» · TDV İslâm Ansiklopedisi, «Karahanlılar» md., https://islamansiklopedisi.org.tr/karahanlilar: «Hârun Buğra Han … 990’da İsfîcâb’ı zaptetti.»",
-  "gun": "IV. (X.) yüzyılın sonları (yıl TDV Taşkent'te yok)",
-  "kesinlik": "yuzyil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: TDV Taşkent yalnız «X. yüzyılın sonlarında» der; Ali Arslan Han'ın ölümü 388 Muharrem sonu (Ocak 998) TDV Karahanlılar, İsfîcâb 990, Siriderya Katvan'a dek 996 anlaşması. 990 (Hârun Buğra'nın İsfîcâb'ı alması) çıpa olarak seçildi; gerçek yıl 990-998 aralığındadır. Yıl TDV'de bulunamadı."
- },
  { "kimlik":"m-005574","toprak":true,  "odak_yer":["Nîşâbur"], 
   "onem": 3,
   "dunya": 1,
@@ -13959,28 +13653,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "54 (674)",
   "kesinlik": "yil",
   "ic_not": "Hicrî 54 = 673-12-16 → 674-12-04; 674 ile kesişim ilk günü 0674-01-01 (yıl hassasiyeti)."
- },
- { "kimlik":"m-002432","toprak":true,  "odak_yer":["Buhara"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0709-01-01",
-  "b": "Kuteybe b. Müslim Buhara'da direnişi kırdı, Arap garnizonu yerleşti",
-  "tur": "savas",
-  "taraflar": [
-   "emevi",
-   "buhara-hudat"
-  ],
-  "yer": "Buhara",
-  "d": "Kuteybe 87-90 (706-709) seferleri sonunda Buhara halkı ve Türk müttefiklerinin direnişini kırıp şehre Arap garnizonu yerleştirdi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Buhara» md., https://islamansiklopedisi.org.tr/buhara: «Emevîler’in meşhur kumandanlarından Horasan Valisi Kuteybe b. Müslim 87-90 (706-709) yılları arasındaki seferleri sonunda Buhara halkıyla o yöredeki Türk müttefiklerinin mukavemetini kırdı ve şehre bir Arap garnizonu yerleştirdi.»",
-  "gun": "87-90 (706-709)",
-  "kesinlik": "yil",
-  "ic_not": "Seferlerin sonu 90 H (708-11-20 → 709-11-08) ∩ 709 → 0709-01-01 alındı."
  },
  { "kimlik":"m-002439", "odak_yer":["Buhara"], 
   "onem": 2,
@@ -14070,29 +13742,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV iki tarih verir (166/782 Fazl b. Süleyman; 168/784 Nerşahî sur başlangıcı); 168 H başı (tablo) 0784-07-24."
  },
- { "kimlik":"m-003150","toprak":true,  "odak_yer":["Buhara"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0874-01-01",
-  "b": "Sâmânî İsmâil Buhara valisi oldu; şehir Sâmânîler'e geçti",
-  "tur": "siyaset",
-  "taraflar": [
-   "samani",
-   "saffari",
-   "tahiri-horasan"
-  ],
-  "yer": "Buhara",
-  "d": "Ya'kūb b. Leys'in Tâhirîler'i ortadan kaldırması üzerine şehir halkı Sâmânî Semerkant hâkimi Nasr b. Ahmed'e başvurdu; Nasr kardeşi İsmâil'i Buhara valisi atadı (260/874); şehir 389 (999) yılına kadar Sâmânîler tarafından idare edildi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Buhara» md., https://islamansiklopedisi.org.tr/buhara: «260 (874) yılına kadar Buhara Sâmânîler’e bağlı değildi. Doğrudan Horasan’daki Tâhirîler’e bağlı bir valinin idaresindeydi.» · «Nasr da küçük kardeşi İsmâil’i Buhara valiliğine tayin etti (260/874). Böylece Buhara 389 (999) yılına kadar Sâmânîler tarafından idare edildi.»",
-  "gun": "260 (874)",
-  "kesinlik": "yil",
-  "ic_not": "Hicrî 260 (873-10-27 → 874-10-16) ∩ 874 → ilk gün 0874-01-01. Ya'kūb b. Leys'in Tâhirî sonrası kısa Buhara hutbesi TDV'de tarihsiz."
- },
  { "kimlik":"m-001779","toprak":true,  "odak_yer":["Karakurum"], 
   "onem": 2,
   "dunya": 1,
@@ -14159,27 +13808,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Xue yantuo (Sir-Tarduş) vasalı Kırgızlar bu olaydan sonra Tang'a bağlandı; xueyantuo künyesi bu kümede yok (bozkir1 yazdı, main'de değil) → taraflar'da gösterilmedi."
  },
- { "kimlik":"m-002695","toprak":true,  "odak_yer":["Ordu-Balık"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0758-01-01",
-  "b": "Uygur Kağanı Moyen-çor Kırgızları Uygur hakanlığına bağladı",
-  "tur": "isgal",
-  "taraflar": [
-   "uygur-kaganligi",
-   "kirgiz-erken"
-  ],
-  "yer": "Yenisey havzası",
-  "d": "Uygur Kağanı Moyen-çor Kırgızları Uygur Hakanlığı'na bağladı (758); 840'ta Kırgızlar Uygur devletini yıkıp Ötüken'de kendi hâkimiyetlerini kurdu.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Kırgızlar» md., https://islamansiklopedisi.org.tr/kirgizlar: «Kırgızlar daha sonra Uygur Kağanı Moyen-çor tarafından Uygur Hakanlığı’na bağlandılar (758). Ancak 840’ta şiddetli bir hücumla Uygur Devleti’ni yıkarak Ötüken’de kendi hâkimiyetlerini kurdular»",
-  "gun": "758",
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-002695", "toprak": true, "odak_yer": ["Ordu-Balık"], "onem": 3, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "t": "0758-01-01", "b": "Uygur Kağanı Moyen-çor Kırgızları Uygur hakanlığına bağladı", "tur": "isgal", "taraflar": ["uygur-kaganligi", "kirgiz-erken"], "yer": "Yenisey havzası", "d": "Uygur Kağanı Moyen-çor Yenisey Kırgızları'nı Uygur Hakanlığı'na bağladı (758); 840'ta Kırgızlar Uygur devletini yıkıp Ötüken'de kendi hâkimiyetlerini kurdu.", "kaynak": "TDV İslâm Ansiklopedisi, «Kırgızlar» md., https://islamansiklopedisi.org.tr/kirgizlar: «Kırgızlar daha sonra Uygur Kağanı Moyen-çor tarafından Uygur Hakanlığı’na bağlandılar (758). Ancak 840’ta şiddetli bir hücumla Uygur Devleti’ni yıkarak Ötüken’de kendi hâkimiyetlerini kurdular» · TDV İslâm Ansiklopedisi, 'Kırgızlar' (https://islamansiklopedisi.org.tr/kirgizlar)", "gun": "758", "kesinlik": "yil", "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Uygur Kağanı Moyen-çor Kırgızları Uygur Hakanlığı'na bağladı (758); 840'ta Kırgızlar Uygur devletini yıkıp Ötüken'de kendi hâkimiyetlerini kurdu.» ‖ «Uygur kağanı Moyen-çor, Yenisey Kırgızları'nı Uygur hâkimiyeti altına alır.» (m-020798, devletler.js, 0758-01-01)" },
  { "kimlik":"m-007009","toprak":false,  "odak_yer":["Almalık"], 
   "onem": 2,
   "dunya": 1,
@@ -14307,28 +13936,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ (yıl): TDV Altın Orda 1241 verir; atlas künyesi altinorda f=1242 (künye düzeltme önerisi f=1241, RAPOR.md). TDV Saray md.: Saray'ın adını ilk kez 1254'te Rubrucklu William anar."
  },
- { "kimlik":"m-007238","toprak":true,  "odak_yer":["Donets bozkırı"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1256-01-01",
-  "b": "Berke Han Altın Orda tahtına çıkıp Galiçya kralını yeniden itaat altına aldı",
-  "tur": "siyaset",
-  "taraflar": [
-   "altinorda",
-   "galicya-volhinya"
-  ],
-  "yer": "Saray",
-  "d": "Batu Han'ın 1256'daki ölümü ve oğulları Sertak ve Ulakçı'nın aynı yıl ölümü üzerine Berke Han tahta çıktı; hükümdar olur olmaz bağımsızlığını ilân eden Galiçya kralını tekrar itaat altına almayı başardı.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Altın Orda Hanlığı» md., https://islamansiklopedisi.org.tr/altin-orda-hanligi: «Batu Han’ın 1256’da ölümünden sonra yerine geçen oğulları Sertak ve Ulakçı’nın da aynı yıl içinde ölmeleri üzerine Batu Han’ın kardeşi Berke, han oldu. … Nitekim hükümdar olur olmaz, bağımsızlığını ilân eden Galiçya kralını tekrar itaat altına almayı başardı.»",
-  "gun": "1256",
-  "kesinlik": "yil",
-  "ic_not": "Berke'nin tahta çıkışı kronoloji_cok_once1281_iran.js'te zaten var (1256-01-01); buradaki madde Galiçya itaatini ekler. TDV Batu'nun doğrudan ardılını «oğulları Sertak ve Ulakçı» olarak verir."
- },
+ { "kimlik": "m-007238", "toprak": true, "odak_yer": ["Donets bozkırı"], "onem": 3, "dunya": 2, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "t": "1256-01-01", "b": "Berke Han Altın Orda tahtına çıkıp Galiçya kralını yeniden itaat altına aldı", "tur": "siyaset", "taraflar": ["altinorda", "galicya-volhinya"], "yer": "Saray · Saray (Selitrennoye)", "d": "Batu Han'ın 1255 sonu-1256 başındaki ölümünden sonra oğulları Sertak ve Ulakçı kısa aralıklarla öldü ve Batu'nun müslüman kardeşi Berke tahta geçti. Berke hükümdar olur olmaz bağımsızlığını ilân eden Galiçya kralını yeniden itaat altına aldı, Polonya'ya akınlar yaptırdı.", "kaynak": "TDV İslâm Ansiklopedisi, «Altın Orda Hanlığı» md., https://islamansiklopedisi.org.tr/altin-orda-hanligi: «Batu Han’ın 1256’da ölümünden sonra yerine geçen oğulları Sertak ve Ulakçı’nın da aynı yıl içinde ölmeleri üzerine Batu Han’ın kardeşi Berke, han oldu. … Nitekim hükümdar olur olmaz, bağımsızlığını ilân eden Galiçya kralını tekrar itaat altına almayı başardı.» · TDV: berke-han (BERKE HAN)", "gun": "1256", "kesinlik": "yil", "ic_not": "Berke'nin tahta çıkışı kronoloji_cok_once1281_iran.js'te zaten var (1256-01-01); buradaki madde Galiçya itaatini ekler. TDV Batu'nun doğrudan ardılını «oğulları Sertak ve Ulakçı» olarak verir.", "kisiler": "Berke Han, Sertak, Ulakçı", "yer_id": "Saray (Selitrennoye)", "ic_not_ikiz": "İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Batu Han'ın 1256'daki ölümü ve oğulları Sertak ve Ulakçı'nın aynı yıl ölümü üzerine Berke Han tahta çıktı; hükümdar olur olmaz bağımsızlığını ilân eden Galiçya kralını tekrar itaat altına almayı başardı.» ‖ «Berke Han Altın Orda tahtına çıktı» (m-007236, kronoloji_cok_once1281_iran.js, 1256-01-01 · 1256 sonu (gün/ay bilinmiyor)) metni: «Batu Han'ın 1255 sonu-1256 başındaki ölümünden sonra oğulları Sertak ve Ulakçı kısa aralıklarla öldü ve Batu'nun müslüman kardeşi Berke tahta geçti. Berke Galiçya isyanını bastırdı, Polonya'ya akınlar yaptırdı.» notu: '1256 sonu' — ay kesin değil; 1256-01-01 yazıldı ve gun'de beyan edildi. Batu'nun ölüm tarihi TDV'de kesin değil ('1255 sonları veya 1256 başları') — ayrı madde yazılmadı." },
  { "kimlik":"m-007631","toprak":false,  "odak_yer":["Donets bozkırı"], 
   "onem": 3,
   "dunya": 1,
@@ -15503,26 +15111,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "890 yılına doğru",
   "kesinlik": "yil",
   "ic_not": "«yılına doğru» yaklaşıklığı; Gao zincirine yazılmadı (aynı TDV maddesi 1009-10’da Zâ hânedanının merkezi Gao’ya taşıdığını söyler; iki cümle arasındaki ilişki TDV’de açıklanmaz)."
- },
- { "kimlik":"m-004805", "odak_yer":["Tırgan (Traghan)"], 
-  "t": "1075-01-01",
-  "b": "Hummay Benî Dûkû hânedanının yerine Kânim’de Seyfiyye (Benî Hummay) hânedanını başlattı",
-  "tur": "hukumdar",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "kanem-bornu"
-  ],
-  "d": "Berberî asıllı Zegāveler’in Manan’da kurduğu Benî Dûkû Krallığı’nın son hâkimi Abdülcelîl’in (1071-1075) oğlu Hummay (1075-1086) bölge tarihinde yeni bir devir açtı; Kânim Devleti ona nisbetle Benî Hummay (Seyfiyye) diye anılır.",
-  "kaynak": "TDV İslâm Ansiklopedisi «KÂNİM» (https://islamansiklopedisi.org.tr/kanim) — okundu: «Kânim’e ilk yerleşenlerin ziraatçı ve hayvan yetiştiren So (Sao) toplumu olduğu, daha sonra Berberî asıllı Zegāveler’in bölgeyi ele geçirdikleri ve merkezi Manan’da Benî Dûkū Krallığı’nı kurdukları bilinmektedir» · «Benî Dûkū’nun son hâkimi Abdülcelîl olup (1071-1075) bölge tarihinde yeni bir devir açan bunun oğlu Hummay’dır (1075-1086)»",
-  "gun": "1075",
-  "kesinlik": "yil",
-  "ic_not": "Zağava (Zegāve) için künye YAZILMADI: TDV kuruluş yılı vermez (yalnız son hükümdar 1071-75); girdi f=0800 «taslak» doğrulanamadı; Zağava/Benî Dûkû kanem-bornu künyesinin (f=0800) öncesi/içi sayıldı. TDV: Kânim’in başkentinin Manan’daki yeri çözülmedi."
  },
  { "kimlik":"m-001628","toprak":false,  "odak_yer":["Yaxchilán"], 
   "onem": 2,

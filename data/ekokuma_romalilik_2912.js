@@ -29,7 +29,7 @@ window.EKOKUMA_ROMALILIK_2912 = [
 
 { id:"rom2912-476-alametler", tur:"sebep-sonuc",
   baslik:"476'da imparatorluk alametleri İstanbul'a gitti",
-  olay:["0476-09-04|Son Bati Roma imparatoru"],
+  olay:["0476-09-04|Odoakar Ravenna'yı aldı; Paulus öldürüldü, Romulus Augustulus tahttan indirildi: Batı Roma sona erdi"],
   kisa:"Odoakar Batı'da yeni bir imparator çıkarmadı; saray alametlerini Konstantinopolis'e yolladı.",
   metin:"Odoakar, Senato'ya Doğu imparatoru Zenon'a bir elçilik yollattı: iki yarıya tek imparator yetiyordu; kendisi İtalya'yı «patricius» unvanıyla yönetmek istiyordu. Zenon onu tahttan indirilen Julius Nepos'a yönlendirdi, ama mektubunda ona yine de patricius diye seslendi. Yıllar sonra, Theodoric zamanında yapılan barışta İmparator Anastasius, Odoakar'ın Konstantinopolis'e göndermiş olduğu bütün saray alametlerini geri yolladı.",
   kesinlik:"kesin",

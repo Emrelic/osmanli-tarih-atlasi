@@ -229,11 +229,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
 
 // ───────────────────────── KARA YÛSUF · YÜKSELİŞ (1406-1420)
 
-{ kimlik:"m-009190","toprak":false,  odak_yer:["Tebriz"], t:"1406-10-15", b:"Aras kıyısında Ebû Bekir Mirza'ya karşı zafer", tur:"savas",
-  onem:5, dunya:2, kapsam:"dis", etiket:["askeri","savas","timur","konu-askeri"],
-  yer_id:"",
-  d:"2 Cemâziyelevvel 809 (15 Ekim 1406) günü Kara Yûsuf, Aras nehri kıyısında Timurlu şehzadesi Ebû Bekir Mirza'yı mağlûp etti. Sürgünden dönüşünün ilk büyük zaferidir ve Karakoyunlu'nun Azerbaycan'a yeniden yerleşmesinin başlangıcı sayılır.", ic_not_d:"⚠️ Savaş bir nehir kıyısında geçtiği için `yer_id` boş bırakıldı; atlas verisinde nehir kaydı yoktur.",
-  kaynak:"karakoyunlular" },
 
 
 { kimlik:"m-009216","toprak":true,  t:"1409-01-01", b:"Akkoyunlular yenildi, Artuklu hânedanı sona erdi", gun:"H. 813 / 1409", ic_not_gun:"H. 813 / 1409 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas",

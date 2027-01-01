@@ -247,11 +247,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Varna bozgunundan sonra kralsız kalan ülkede soylu meclisi, küçük yaştaki V. László adına Hunyadi'yi naip seçti; Hunyadi bu makamda 1453'e kadar fiilî devlet başkanı olarak kaldı.",
   kaynak:"akademik: Engel (2001), s. 293-295", yer_id:"Peşte" },
 
-{ kimlik:"m-009655","toprak":false,  t:"1448-10-17", devlet:"macaristan", b:"İkinci Kosova Savaşı", tur:"savas", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"",
-  d:"Hunyadi'nin komutasındaki haçlı ordusu, II. Murad karşısında üç gün süren savaşta ağır biçimde yenildi; Sırp Despotu Brankoviç'in tarafsız kalması Hunyadi'nin geri çekilişini daha da zorlaştırdı. Bozgun, Balkanlar'da büyük ölçekli bir haçlı seferinin son ciddi girişimi oldu.",
-  kaynak:"TDV `kosova`: İkinci Kosova Savaşı'nın Osmanlı zaferiyle sonuçlandığı, Hunyadi'nin ordusunun dağıldığı anlatılır", yer_kon:[42.63,21.12] },
 
 { kimlik:"m-009776","toprak":false,  t:"1456-07-22", devlet:"macaristan", b:"Nándorfehérvár (Belgrad) Kuşatmasının püskürtülmesi", tur:"savas", onem:5, dunya:4, kapsam:"dis",
   etiket:["askeri","kusatma","konu-askeri"],

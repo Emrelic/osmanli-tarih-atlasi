@@ -33,11 +33,6 @@ window.KRONOLOJI_VENEDIK_1463_1503 = [
   ic_not:"Tek kaynak (TDV Mehmed II); hicrî-miladî karşılığı TDV'nin verdiği gibi alındı. Kruya'nın teslimi (1478-06-16) atlasta mevcut. Jülyen (1582 öncesi, kaynak günü)." },
 
 
-{ kimlik:"m-038653","toprak":true,  t:"1499-08-26", devlet:"osmanli", devletler:["osmanli","venedik"], b:"İnebahtı Venedik'ten Osmanlı'ya teslim oldu", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"İnebahtı",
-  etiket:["toprak-kazanc","savas","konu-askeri"],
-  d:"Rumeli Beylerbeyi Mustafa Paşa'nın 1499 yazında kuşattığı İnebahtı'daki Venedikliler 26 Ağustos'ta kasabayı Osmanlı'ya teslim etti; yaklaşık bir asırlık Venedik hâkimiyeti bitti.",
-  kaynak:"AÇILDI/OKUNDU: TDV İslâm Ansiklopedisi «İnebahtı» (islamansiklopedisi.org.tr/inebahti) — «26 Ağustos’ta kasabayı Osmanlılar’a teslim ettiler»; «1499 yazında burayı kuşatma altına aldı»; «1499 yılına kadar hemen hemen bir asır boyunca Venedikliler hâkim oldu» · Kaynaklar ayrışıyor: AÇILDI/OKUNDU TDV «Kemal Reis» (islamansiklopedisi.org.tr/kemal-reis) — «21 Muharrem 905’te (28 Ağustos 1499) İnebahtı’nın teslim olmasından sonra»",
-  ic_not:"İKİ TDV MADDESİ ÇELİŞİYOR: yer maddesi «İnebahtı» 26 Ağustos, şahıs maddesi «Kemal Reis» 28 Ağustos (21 Muharrem 905). Yer maddesi esas alındı (olayın kendi maddesi); üçüncü bağımsız akademik kaynak OKUNMADI, hakemli karar YAPILMADI — CELISKI-DEFTERI adayı. Atlasta m-010320 1499-08-28 'Sapienza (Zonchio) Deniz Zaferi' başlığıyla duruyor; bu gün TDV Kemal Reis'e göre İnebahtı'nın teslim gününe denk düşer ve Sapienza'yı (TDV Kemal Reis: 28 Temmuz 1499) tarihliyor gibi görünür — kayıt kontrol edilmeli. Jülyen (1582 öncesi, kaynak günü). | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: AÇILDI/OKUNDU TDV «Kemal Reis» (islamansiklopedisi.org.tr/kemal-reis) — «21 Muharrem 905’te (28 Ağustos 1499) İnebahtı’nın teslim olmasından sonra»" },
 
 { kimlik:"m-038654","toprak":true,  t:"1500-08-15", devlet:"osmanli", devletler:["osmanli","venedik"], b:"Koron Osmanlı donanmasına teslim oldu — Modon'un ardından ikinci Venedik üssü", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"dis", yer_id:"Koron",
   etiket:["toprak-kazanc","savas","konu-askeri"],

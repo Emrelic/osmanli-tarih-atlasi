@@ -499,10 +499,6 @@ window.KRONOLOJI_ALMANYA = [
   d:"Kral I. Wilhelm, ordu bütçesi krizini aşmak için Otto von Bismarck'ı başbakanlığa getirdi. Bismarck, meclise karşı \"demir ve kan\" konuşmasıyla meşhur olan sert bir güç siyaseti izleyerek dokuz yıl içinde Alman birleşmesini kendi şartlarıyla gerçekleştirdi.",
   kaynak:"Blackbourn — Bismarck'ın 23 Eylül 1862 başbakanlık ataması" },
 
-{ kimlik:"m-015802","toprak":false,  t:"1864-02-01", devlet:"prusya", b:"İkinci Schleswig Savaşı'nın başlaması", tur:"savas", onem:3, dunya:2, kapsam:"dis", yer_id:"Kiel",
-  etiket:["askeri","toprak-kazanc","brandenburg-prusya","konu-askeri"],
-  d:"Prusya ve Avusturya, Danimarka'ya karşı ortak bir savaşla Schleswig ve Holstein dukalıklarını ele geçirdi. Savaş sonrası iki dukalığın ortak yönetimi (Gastein Sözleşmesi, 1865) kısa sürede Prusya-Avusturya çekişmesinin bahanesine dönüştü ve 1866 savaşına yol açtı.",
-  kaynak:"Blackbourn — İkinci Schleswig Savaşı'nın 1 Şubat 1864'te başlaması" },
 
 { kimlik:"m-015854","toprak":false,  t:"1866-08-23", devlet:"prusya", b:"Prag Barışı — Avusturya'nın Alman meselesinden çekilmesi", tur:"antlasma", onem:5, dunya:4, kapsam:"ic", yer_id:"Prag",
   etiket:["diplomasi","bolunme","brandenburg-prusya","konu-siyasi","konu-diplomasi"],

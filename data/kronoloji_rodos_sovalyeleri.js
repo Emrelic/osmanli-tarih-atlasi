@@ -192,10 +192,6 @@ window.KRONOLOJI_RODOS_SOVALYELERI = [
   d:"Tarikatın vice-chancellor'ı Guillaume Caoursin'in Obsidionis Rhodiae urbis descriptio adlı eseri Venedik ve Ulm'da basıldı ve kısa sürede birçok dile çevrildi. Bu, bir askerî olayın matbaa aracılığıyla Avrupa kamuoyuna ulaştırıldığı ilk örneklerdendir. Şövalyeler böylece bir savaşı kazandıktan sonra onun anlatısını da kazanmayı öğrendiler.",
   kaynak:"Setton, The Papacy and the Levant, c. II · Vatin (1994) · basım yılı 1480-1481 arası, gün bilinmiyor" },
 
-{ kimlik:"m-010129","toprak":false,  t:"1482-07-29", b:"Cem Sultan'ın Rodos'a sığınması", tur:"diplomasi", onem:5, dunya:3, kapsam:"dis", yer_id:"Rodos",
-  etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
-  d:"II. Bayezid'e karşı taht mücadelesini kaybeden Cem Sultan Rodos'a sığındı ve d'Aubusson tarafından karşılandı. Tarikat, Cem'i kısa süre sonra Fransa'ya gönderdi ve onu Osmanlı'ya karşı bir rehin-koz olarak kullandı. Bayezid'in Rodos'a yıllık ödeme yapmasını sağlayan bu düzenleme, adaya kırk yıllık bir barış kazandırdı.",
-  kaynak:"TDV 'cem-sultan' md. · Vatin, L'Ordre de Saint-Jean-de-Jérusalem... 1480-1522" },
 
 { kimlik:"m-010190","toprak":false,  odak_yer:["Rodos"], t:"1489-03-13", b:"Cem Sultan'ın papalığa devri", tur:"diplomasi", onem:4, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["diplomasi","konu-diplomasi"],

@@ -446,12 +446,6 @@ window.KRONOLOJI_BIZANS = [
   kaynak:"TDV İslâm Ansiklopedisi, «Murad II» https://islamansiklopedisi.org.tr/murad-ii — «Murad Osmanlı tahtına çıktı (23 Cemâziyelâhir 824 / 25 Haziran 1421)» ; TDV «Mehmed I»: «I. Mehmed 23 Cemâziyelâhir 824'te (25 Haziran 1421) Edirne'de vefat ettiğinde Murad Bursa'da tahta çıktı» ; el-kitabi",
   ic_not_t:"eski gün 1421-05-26 TDV'de yok; iki TDV maddesi (ham metin 14 Ekim 2026 okundu) 23 Cemâziyelâhir 824 / 25 Haziran 1421 der (karşılık TDV'nin, çeviri yapılmadı). 14 Ekim 2026 Emre kararı (TEYIT-KARAR-1014); padisahlar.js I. Mehmed bitişi (1421-05 → 1421-06) birlikte düzeltildi." },
 
-{ kimlik:"m-009389","toprak":false,  t:"1422-06-10", b:"II. Murad İstanbul'u kuşattı", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"İstanbul",
-  d:"Osmanlı ordusu ilk kez topla desteklenen düzenli bir kuşatma başlattı; Anadolu'da çıkan şehzade isyanı üzerine kuşatma kaldırıldı. Bizans için bu, fetret devrinin kazandırdığı nefes payının bittiğinin haberiydi.",
-  kaynak:"Kushch, T. V., \"Turetskaya osada i shturm Konstantinopolya 1422 g.: voenno-politicheskiy aspekt\" [The Ottoman Siege and Assault of Constantinople in 1422], Vestnik Volgogradskogo gos. universiteta, Ser. 4, 22/5 (2017), s. 261-270, DOI 10.15688/jvolsu4.2017.5.24 — Schreiner, Die byzantinischen Kleinchroniken, Chr. 13/1-4, 22/34'e dayanarak: \"Осада длилась три месяца – с 10 июня по 6 сентября 1422 года\" (kuşatma 10 Haziran - 6 Eylül 1422) · TDV `bizans` · TDV `murad-ii`: \"II. Murad bunun arkasından Bizans üzerine yürüdü (Receb 825 / Haziran 1422). Elli günden fazla süren kuşatma sonuç vermedi.\"", ic_not_kaynak:"`istanbul`",
-  ic_not_gun:"⚠️ TDV kendi içinde üç ayrı değer veriyor (§4⑥, bildirildi): `bizans` \"Kuşatma 8 Haziran 1422'de başladı\" · `istanbul` \"II. Murad'ın 15 Haziran 1422'deki muhasara teşebbüsü\" · `murad-ii` \"Bizans üzerine yürüdü (Receb 825 / Haziran 1422)\". Kushch 8 ve 15 Haziran'ı Sphrantzes'in kronolojisi olarak aktarıp 'tarihlerde pek kesin değil' der (8 Haziran: Mihal Bey'in gönderilişi · 15 Haziran: sultanın gelişi); daha güvenilir saydığı kısa kronikler 10 Haziran öncü kuvvetin gelişi, 20 Haziran sultanın katılışı der. MGGP-NOT BEYANI ('06-08 KAYNAKSIZ, akademik kaynak turu bekliyor') KAPANDI: W52b/1006 günü 06-08'den 06-10'a çekti. KRONO-CELISKI-1006 §3.2 notu (1 Receb 825 ≈ 21 Haziran; 06-08 ve 06-10 Receb'e düşmez) çelişki DEĞİL: `murad-ii` cümlesi sultanın yürüyüşünü tarihler ve Kushch'a göre sultan 20 Haziran'da katıldı; 10 Haziran öncü kuvvetin gelişidir (§4 ⑧)." },
 
 { kimlik:"m-009400","toprak":true,  t:"1423-09-14", b:"Selanik Venedik'e devredildi — savunulamayan şehrin satışı", tur:"toprak-kayip",
   onem:4, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
@@ -509,11 +503,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Korint berzahını kapatan sur II. Murad tarafından topla yıkıldı ve Mora yağmalandı. Despotluk haraca bağlandı; imparatorluğun son toprak parçası da güvencesizdi.",
   kaynak:"TDV İslâm Ansiklopedisi, «Murad II» https://islamansiklopedisi.org.tr/murad-ii — «Surlar ele geçirilip yıkıldı (21 Ramazan / 10 Aralık)» ; el-kitabi" },
 
-{ kimlik:"m-009654","toprak":false,  odak_yer:["Balkanlar"], t:"1448-10-17", b:"II. Kosova — Balkanlar'daki son haçlı umudu bitti", tur:"savas",
-  onem:4, dunya:3, kapsam:"dis", etiket:["savas","konu-askeri"],
-  yer_id:"",
-  d:"Hunyadi'nin ordusu üç günlük muharebede yenildi. Bizans'ı kurtarabilecek son kara ordusu da dağıldı ve başkent tamamen yalnız kaldı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Murad II» https://islamansiklopedisi.org.tr/murad-ii — «Macarlar yenildi (18-21 Şâban 852 / 17-20 Ekim 1448)» ; el-kitabi" },
 
 { kimlik:"m-009659","toprak":false,  odak_yer:["Karabiga"], t:"1449-01-06", b:"XI. Konstantinos son imparator oldu — taç Mistra'da giyildi", tur:"hukumdar",
   onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],

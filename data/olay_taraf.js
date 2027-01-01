@@ -511,7 +511,6 @@ window.OLAY_TARAF = {
  "-1749-01-01|Klasik Kerma (Kerma Classique): Klasik Kerma başlar": ["kerma"],
  "-1753-01-01|Hammurabi Kanunları steli dikildi": ["babil-eski"],
  "-1760-01-01|Hammurabi Mari'yi aldı; iki yıl sonra surlarını yıktırdı": ["babil-eski","mari-lim"],
- "-1760-01-01|Mari: Eski Babil (Amorit) Krallığı dönemi başladı": ["babil-eski","mari-lim"],
  "-1762-01-01|Hammurabi Larsa'yı alıp Rim-Sin I'i yendi; güney Mezopotamya Babil'e bağlandı": ["babil-eski","larsa"],
  "-1762-01-01|Ur: Eski Babil (Amorit) Krallığı dönemi başladı": ["babil-eski"],
  "-1769-01-01|Waira-jirca seramik evresi (Huánuco havzası, Jancao): Wairajirca seramiği başlar (Jancao)": ["kotosh-dini-gelenek"],

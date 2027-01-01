@@ -197,10 +197,6 @@ window.KRONOLOJI_VENEDIK = [
 // ══════════════════════════════════════════════════════════════════
 
 
-{ kimlik:"m-009948", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `egriboz` slug CANLI (gövdesi OKUNMADI) ¦ Dikkat: GÜN DOĞRULANMADI","toprak":true,  t:"1470-07-12", b:"Eğriboz'un (Negroponte) kaybı", tur:"toprak-kayip", onem:4, dunya:2, kapsam:"dis", yer_id:"Eğriboz",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Ege'deki en değerli Venedik üssü olan Eğriboz Osmanlı eline geçti. Kaybın Venedik'te yarattığı şok, bir deniz imparatorluğunun artık savunmada olduğunun ilk açık kabulüdür.",
-  kaynak:"TDV `egriboz` madde CANLI (gövdesi OKUNMADI) · gün doğrulanmadı" },
 
 { kimlik:"m-010036", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Treccani, DBI 'MALVEZZI, Ludovico' — AJAN OKUDU (WebFetch özeti; Mac teyidi bekliyor): https://www.treccani.it/enciclopedia/ludovico-malvezzi_(Dizionario-Biografico)/ — «il 30 ottobre quattro squadre di uomini d'arme di Venezia si scontrarono a Gradisca d'Isonzo con i Turchi»","toprak":false,  t:"1477-10-30", b:"Osmanlı akıncılarının Friuli'ye ulaşması", tur:"savas", onem:4, dunya:2, kapsam:"dis", yer_id:"Udine",
   etiket:["askeri","konu-askeri"],

@@ -202,7 +202,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "kimdir-yusuf-b-tasfin",
   "baslik": "Yûsuf b. Tâşfîn kimdir?",
   "olay": [
-   "1086-06-30|Yûsuf b. Tâşfîn Murâbıt ordusuyla Endülüs'e geçti"
+   "1086-06-30|Yûsuf b. Tâşfîn Cezîretülhadrâ'ya (Algeciras) çıktı; Endülüs'e birinci geçiş"
   ],
   "kisa": "Mağrib'i birleştiren, Zellâka'da Kastilya'yı yenip tâife emirliklerini kendine bağlayan Murâbıt emîri.",
   "metin": "Yûsuf b. Tâşfîn, Abdullah b. Yâsîn'in başlattığı Murâbıt hareketinin ikinci büyük mimarıdır. Ebû Bekir b. Ömer döneminde Mağrib'in yönetimi ona geçti ve 'Emîrü'l-Müslimîn' unvanıyla hükmetti. Endülüs'teki tâife emirlikleri birbirleriyle çatışıp Hıristiyan krallıklara haraç verirken çağrı üzerine boğazı geçti; 1086'da Zellâka'da Kastilya Kralı VI. Alfonso'yu yendi. Sonraki seferlerinde Kurtuba, İşbîliye, Belensiye ve Batalyevs'i aldı; Sarakusta Hûdîleri dışındaki Müslüman emirlikler Murâbıt hâkimiyetine girdi. Batı İslam dünyasının toprakları ilk kez aynı elde toplandı. 1106'da öldü.",
@@ -216,7 +216,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "hatirlandi-yusuf-b-tasfin",
   "baslik": "Yûsuf b. Tâşfîn nasıl hatırlandı?",
   "olay": [
-   "1086-06-30|Yûsuf b. Tâşfîn Murâbıt ordusuyla Endülüs'e geçti"
+   "1086-06-30|Yûsuf b. Tâşfîn Cezîretülhadrâ'ya (Algeciras) çıktı; Endülüs'e birinci geçiş"
   ],
   "kisa": "Cihad için gelen kurtarıcı mı, tâife emirliklerine son veren fatih mi?",
   "metin": "Zellâka'dan sonra Yûsuf'un ganimetleri Endülüs'e bırakıp Merakeş'e dönmesi ve Endülüs'ü korumak için asker bırakması, yalnız cihad için geldiğinin göstergesi sayılmıştır. Fakat o gittikten sonra Alfonso yeniden saldırınca emirler onu tekrar çağırdı; sonunda Yûsuf emirliklerin topraklarını kendi devletine kattı. Müslümanlarla savaşacağı için önce büyük âlimlerden fetva aldı; aralarında Gazzâlî'nin de bulunduğu rivayet edilir. Modern çalışmada onun dönemi Murâbıtların yükseliş çağı olarak değerlendirilir ve unvanını hak ettiği söylenir. Fethin, tâife hükümdarları bakımından devletlerinin sonu olduğu da unutulmamalıdır.",

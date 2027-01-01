@@ -74,13 +74,6 @@ window.KRONOLOJI_COK_INGILTERE = [
   d:"1581'den beri Osmanlı ticaretini tekelinde tutan ve İstanbul elçilerini de uzun süre besleyen Levant Company, serbest ticaret eğiliminin güçlenmesiyle kaldırıldı; Osmanlı pazarı bütün İngiliz tüccarlarına açıldı. Bu, 1838 Balta Limanı'na giden yolun ilk adımıdır.",
   kaynak:"TDV `ingiltere`: \"ekonomide beliren liberal eğilimler çerçevesinde 1825’te Levant Şirketi lağvedilmiş ve Osmanlı pazarının bütün İngiliz tüccarlara açılması öngörülmüştü\"" },
 
-{ kimlik:"m-015264","toprak":false,  t:"1838-08-16", b:"Balta Limanı Ticaret Antlaşması — İngiltere'ye tekelsiz serbest ticaret", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","ekonomi","konu-ekonomi","konu-diplomasi"],
-  devlet:"ingiltere", yer_id:"İstanbul",
-  ic_not_ham_gun:"16 Ağustos 1838 (TDV `baltalimani-muahedesi`)", gun:"16 Ağustos 1838",
-  d:"Mehmed Ali Paşa'ya karşı İngiliz desteğine muhtaç olan Bâbıâli, Reşid Paşa'nın Baltalimanı'ndaki yalısında gizlice yürütülen görüşmelerden sonra İngiltere ile ticaret antlaşması imzaladı. Yed-i vâhid denen devlet tekelleri kaldırıldı ve İngiliz tüccarı iç ticarette ayrıcalıklı konuma geldi; aynı şartlar Kasım'da Fransa'ya da tanındı. Antlaşma İngiltere'nin Osmanlı pazarındaki üstünlüğünün hukukî temeli oldu.",
-  kaynak:"TDV `baltalimani-muahedesi`: \"16 Ağustos 1838 tarihinde yapılan Osmanlı-İngiliz ticaret muahedesi\"; İngiliz tarafında Bulwer ve Başkonsolos Cartwright; Fransızların \"25 Kasım 1838’de\" aynı şartlarla imzası; 1828'den beri yed-i vâhid tekelleri · TDV `ingiltere`: \"İngilizler’i bile şaşırtan acele bir kararla 1838’de\"",
-  ic_not_d:"Çekirdekte Osmanlı gözünden aynı gün madde var (olaylar_ek2 'Balta Limanı Ticaret Antlaşması') — bu madde İngiltere künyesi içindir. dunya:3 önerim; çekirdek maddede dunya alanı yok, çapraz sınanamadı." },
 
 { kimlik:"m-015567","toprak":false,  t:"1854-03-28", b:"Britanya Rusya'ya savaş ilân etti — Kırım Savaşı'na Osmanlı'nın yanında girdi", tur:"savas",
   onem:5, dunya:3, kapsam:"dis", etiket:["savas","ittifak","konu-askeri","konu-diplomasi"],

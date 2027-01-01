@@ -113,12 +113,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: muvahhidler — 'Ebû Yûsuf el-Mansûr (1184-1199)'",
   gun:"1184 — TDV yalnız saltanat aralığı verir; gün yok" },
 
-{ kimlik:"m-006152","toprak":true,  t:"1187-01-01", b:"Ebû Yûsuf el-Mansûr Tunus'u Benî Gāniye'den geri aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Tunus", taraflar:["muvahhidler"],
-  yer_id:"Tunus",
-  d:"Muvahhid halifesi el-Mansûr Tunus'u yeniden hâkimiyeti altına aldı, ancak Benî Gāniye'yi İfrîkıye'den tamamen çıkaramadı. Bu meşguliyet Kastilya'nın Endülüs'e yeni akınlar düzenlemesine fırsat verdi.",
-  kaynak:"TDV: muvahhidler — 'Ebû Yûsuf el-Mansûr, 583’te (1187) Tunus’u geri aldıysa da Benî Gāniye’yi bölgeden tamamen çıkaramadı'",
-  gun:"583 (1187) — TDV yıl verir" },
 
 { kimlik:"m-006297","toprak":false,  t:"1199-01-01", b:"Muhammed Nâsır-Lidînillâh Muvahhid tahtına çıktı", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Merakeş", taraflar:["muvahhidler"],
@@ -249,12 +243,7 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
 
 { kimlik:"m-004657", toprak:true, t:"1062-01-01", b:"Hammâdî hükümdarı Bulukkîn b. Muhammed Fas şehrini ele geçirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic", etiket:["toprak-kazanc", "konu-askeri"], yer:"Fas", taraflar:["hammadiler"], yer_id:"Fas (Fez)", d:"Biskre reislerini itaat altına alan Bulukkîn b. Muhammed, Fas'taki Zenâte kabilesi üzerine yürüyerek Fas şehrini zaptetti. Hammâdîler bu mücadelede Mağrib'e yeni yerleşen Benî Hilâl'in Esbec ve Adî kollarından destek gördü, ama zamanla onların kuklası hâline geldi.", kaynak:"TDV: hammadiler — 'Fas’taki Zenâte kabilesi üzerine yürüyüp Fas şehrini de ele geçirdi (454/1062)' · https://islamansiklopedisi.org.tr/hammadiler", gun:"454 (1062) — TDV yıl verir", odak_yer:["Bicâye"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Bulukkîn b. Muhammed Fas'ı ele geçirdi (454, 1062).» (m-022029, devletler.js, 1062-01-15)" },
 
-{ kimlik:"m-004954","toprak":true,  t:"1087-01-01", b:"Ceneviz-Piza donanması Zîrî başşehri Mehdiye'yi ve Zevîle'yi işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"ic",
-  etiket:["isgal","konu-askeri"], yer:"Mehdiye · Zevîle", taraflar:["ziriler"],
-  yer_id:"Mehdiye",
-  d:"Zîrî donanmasının İtalya kıyılarına akınlarına misilleme olarak Ceneviz ile Piza'nın ortak donanması Mehdiye ve Zevîle'yi işgal etti. Temîm b. Muiz saldırıyı durdurmak için büyük bir fidye ödemek zorunda kaldı.",
-  kaynak:"TDV: ziriler — '480’de (1087) Ceneviz-Piza müttefik donanması Mehdiye ve Zevîle’yi işgal etti. Temîm bu saldırıyı durdurmak için 100.000 (veya 30.000, 80.000) dinar ödemek zorunda kaldı'",
-  gun:"480 (1087) — TDV yıl verir" },
+{ kimlik:"m-004954", toprak:true, t:"1087-01-01", b:"Ceneviz-Piza donanması Zîrî başşehri Mehdiye'yi ve Zevîle'yi işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"ic", etiket:["isgal", "konu-askeri"], yer:"Mehdiye · Zevîle", taraflar:["ziriler"], yer_id:"Mehdiye", d:"Zîrî donanmasının İtalya kıyılarına akınlarına misilleme olarak Ceneviz ile Piza'nın ortak donanması Mehdiye ve Zevîle'yi işgal etti. Temîm b. Muiz saldırıyı durdurmak için büyük bir fidye ödemek zorunda kaldı.", kaynak:"TDV: ziriler — '480’de (1087) Ceneviz-Piza müttefik donanması Mehdiye ve Zevîle’yi işgal etti. Temîm bu saldırıyı durdurmak için 100.000 (veya 30.000, 80.000) dinar ödemek zorunda kaldı' · https://islamansiklopedisi.org.tr/ziriler", gun:"480 (1087)", odak_yer:["Kayrevan"], ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. «Ceneviz-Piza donanması Mehdiye ve Zevîle'yi işgal etti; Temîm b. Muiz büyük bir bedel ödemek zorunda kaldı (480, 1087).» (m-022190, devletler.js, 1087-04-08)" },
 
 { kimlik:"m-004971","toprak":false,  t:"1089-01-01", b:"Nâsır b. Alennâs öldü; yerine oğlu Mansûr geçti", tur:"hukumdar", onem:1, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Bicâye", taraflar:["hammadiler"],
@@ -314,13 +303,7 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   gun:"1068 — TDV (Dîvân'a dayanarak) yıl verir",
   ic_not_t:"kanem-bornu iskeletinde '1075 Hanedan İslâmiyet'i kabul etti' var; bu madde FARKLI rivayettir, iki kaynak çelişir — TDV ikisini de anar." },
 
-{ kimlik:"m-004804","toprak":true,  t:"1075-01-01", b:"Benî Dûkū'nun yerine Hummay ile Seyfiyye (Benî Seyf) hânedanı başladı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","konu-siyasi"], yer:"Kânim", taraflar:["kanem-bornu"],
-  yer_id:"Mao (Kanem)",
-  d:"Zegāveler'in kurduğu Benî Dûkū Krallığı'nın son hâkimi Abdülcelîl'in (1071-1075) ardından oğlu Hummay tahta geçti ve bölge tarihinde yeni bir devir açtı. Devlet ona nisbetle Benî Hummay, soy efsanesine göre Seyfiyye hânedanı diye anıldı; Fizan'daki İbâzî Benî Hattâb Emirliği ile ilk ilişkiler bu dönemde kuruldu.",
-  kaynak:"TDV: kanim — 'Benî Dûkū’nun son hâkimi Abdülcelîl olup (1071-1075) bölge tarihinde yeni bir devir açan bunun oğlu Hummay’dır (1075-1086)'",
-  gun:"1075 — TDV yalnız saltanat aralığı verir",
-  ic_not_t:"Aynı yıl kanem-bornu iskeletinde 'Hanedan İslâmiyet'i kabul etti' maddesi var; bu madde HANEDAN DEĞİŞİMİDİR (b farklı)." },
+{ kimlik:"m-004804", toprak:true, t:"1075-01-01", b:"Benî Dûkū'nun yerine Hummay ile Seyfiyye (Benî Seyf) hânedanı başladı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic", etiket:["hukumdar", "konu-siyasi", "dogu-500-1281"], yer:"Kânim", taraflar:["kanem-bornu"], yer_id:"Mao (Kanem)", d:"Berberî asıllı Zegāveler'in Manan'da kurduğu Benî Dûkū Krallığı'nın son hâkimi Abdülcelîl'in (1071-1075) ardından oğlu Hummay (1075-1086) tahta geçti ve bölge tarihinde yeni bir devir açtı. Kânim Devleti ona nisbetle Benî Hummay, soy efsanesine göre Seyfiyye hânedanı diye anıldı; Fizan'daki İbâzî Benî Hattâb Emirliği ile ilk ilişkiler bu dönemde kuruldu.", kaynak:"TDV: kanim — 'Benî Dûkū’nun son hâkimi Abdülcelîl olup (1071-1075) bölge tarihinde yeni bir devir açan bunun oğlu Hummay’dır (1075-1086)' · TDV İslâm Ansiklopedisi «KÂNİM» (https://islamansiklopedisi.org.tr/kanim) — okundu: «Kânim’e ilk yerleşenlerin ziraatçı ve hayvan yetiştiren So (Sao) toplumu olduğu, daha sonra Berberî asıllı Zegāveler’in bölgeyi ele geçirdikleri ve merkezi Manan’da Benî Dûkū Krallığı’nı kurdukları bilinmektedir» · «Benî Dûkū’nun son hâkimi Abdülcelîl olup (1071-1075) bölge tarihinde yeni bir devir açan bunun oğlu Hummay’dır (1075-1086)»", gun:"1075", ic_not_t:"Aynı yıl kanem-bornu iskeletinde 'Hanedan İslâmiyet'i kabul etti' maddesi var; bu madde HANEDAN DEĞİŞİMİDİR (b farklı).", odak_yer:["Tırgan (Traghan)"], ic_not_ikiz:"İKİZ5-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Zegāveler'in kurduğu Benî Dûkū Krallığı'nın son hâkimi Abdülcelîl'in (1071-1075) ardından oğlu Hummay tahta geçti ve bölge tarihinde yeni bir devir açtı. Devlet ona nisbetle Benî Hummay, soy efsanesine göre Seyfiyye hânedanı diye anıldı; Fizan'daki İbâzî Benî Hattâb Emirliği ile ilk ilişkiler bu dönemde kuruldu.» ‖ «Hummay Benî Dûkû hânedanının yerine Kânim’de Seyfiyye (Benî Hummay) hânedanını başlattı» (m-004805, kronoloji_cok_dogu_500_1281.js, 1075-01-01 · 1075) metni: «Berberî asıllı Zegāveler’in Manan’da kurduğu Benî Dûkû Krallığı’nın son hâkimi Abdülcelîl’in (1071-1075) oğlu Hummay (1075-1086) bölge tarihinde yeni bir devir açtı; Kânim Devleti ona nisbetle Benî Hummay (Seyfiyye) diye anılır.» notu: Zağava (Zegāve) için künye YAZILMADI: TDV kuruluş yılı vermez (yalnız son hükümdar 1071-75); girdi f=0800 «taslak» doğrulanamadı; Zağava/Benî Dûkû kanem-bornu künyesinin (f=0800) öncesi/içi sayıldı. TDV: Kânim’in başkentinin Manan’daki yeri çözülmedi." },
 
 { kimlik:"m-004933","toprak":false,  t:"1086-01-01", b:"Dûneme b. Hummay Kânim tahtına geçti", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-askeri"], yer:"Kânim", taraflar:["kanem-bornu"],

@@ -935,7 +935,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-adududdevle",
   "baslik": "Adudüddevle kimdir?",
   "olay": [
-   "0949-07-01|İmâdüddevle Ali öldü; Adudüddevle Fars hâkimi olarak amcasının yerine geçti",
+   "0949-07-02|Adudüddevle Fars hâkimi oldu (amcası İmâdüddevle Ali’nin ölümü)",
    "0977-12-23|Adudüddevle Bağdat'ta Bahtiyâr'ı bertaraf edip halifenin huzuruna çıktı: Büveyhî Irak koluna Adudüddevle hâkim oldu",
    "0983-03-26|Adudüddevle Bağdat'ta öldü; Büveyhî birliği çözülmeye başladı"
   ],
@@ -951,7 +951,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-adududdevle",
   "baslik": "Adudüddevle'nin vakıf ve ilim mirası",
   "olay": [
-   "0949-07-01|İmâdüddevle Ali öldü; Adudüddevle Fars hâkimi olarak amcasının yerine geçti",
+   "0949-07-02|Adudüddevle Fars hâkimi oldu (amcası İmâdüddevle Ali’nin ölümü)",
    "0977-12-23|Adudüddevle Bağdat'ta Bahtiyâr'ı bertaraf edip halifenin huzuruna çıktı: Büveyhî Irak koluna Adudüddevle hâkim oldu",
    "0983-03-26|Adudüddevle Bağdat'ta öldü; Büveyhî birliği çözülmeye başladı"
   ],
