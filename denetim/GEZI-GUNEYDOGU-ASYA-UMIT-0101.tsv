@@ -59,3 +59,8 @@ G-6	malaka-sultanligi	1477-01-01#1	tabanda-duzelmis	Madde Kedah, Terengganu, Pah
 G-6	brunei-sultanligi	1884-01-01#1	tabanda-duzelmis	Padas-Klias bırakılıyor, Beaufort haritada hâlâ Brunei; data: 1884-01-01'den kuzey-borneo.
 G-6	brunei-sultanligi	1885-01-01#1	tabanda-duzelmis	Trusan Sarawak'a bırakılıyor, Long Semado hâlâ Brunei; data: 1885-01-01'den sarawak-brooke.
 G-6	brunei-sultanligi	1905-01-01#1	tabanda-duzelmis	Lawas Sarawak'a geçiyor, haritada Lawas hâlâ Brunei; data: 1905-01-01'den sarawak-brooke.
+G-7	brunei-sultanligi	1962-12-08#1	tabanda-duzelmis	Lawas, Long Semado (Trusan) ve Long Bawan (Krayan) Brunei boyalı (1967, 1979, 1984 karelerinde de); data: Lawas/Trusan Sarawak-Malezya, Krayan Hollanda Hindi-Endonezya.
+G-7	ming-annam-idaresi	1408-09-01#1	kesin	Ming'in Đại Việt idaresi yalnız Hanoi-Bac Ninh çevresinde küçük bir ada; Thanh Hoa, Vinh, Hai Phong, Lạng Sơn vb. doğrudan 'Ming Hanedanı' boyalı. Data (tabanda da) böyle; 1409-1426 karelerinde de aynı.
+G-7	ming-annam-idaresi	1407-01-01#1	kuşku	Madde Haziran 1407'deki yakalanışı anlatıyor ama günü 01-01; haritada o gün Hồ Hanedanı duruyor.
+G-7	le-hanedani	1428-01-01#1	kuşku	Lê hanedanının kuruluş maddesinin gününde harita Ming boyalı; data kırılması 1428-01-03 (2 gün sonra).
+G-7	kamboc-kralligi	1991-10-23#1	kamera	Paris Barış Anlaşması maddesinde kamera Fransa'ya gidiyor, Kamboçya görünmüyor.
