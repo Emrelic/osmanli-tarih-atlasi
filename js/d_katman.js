@@ -1326,11 +1326,53 @@ function _dKutudakiler(mp, kt) {
   }
   return out.length === mp.length ? mp : out;
 }
+// HIZ2-0101 — YEREL GÖVDE. Dev gövdenin (20-25 bin köşe) tamamı her küçük şeritle ayrı ayrı
+// kesiliyordu (1951: 2.560 kesişime 11,6 milyon köşe). kt kutusuna değmeyen delik düşer; kutunun aynı
+// yanında (batı/doğu/güney/kuzey) art arda duran köşelerin yalnız ilki ve sonuncusu kalır: aradaki
+// kenarlar da kestirme de o yarı düzlemdedir, kutuya değmez; kutuya değen kenarlar KENDİ
+// uçlarıyla durur ⇒ kutunun içi aynıdır. Yalnız sonucu kt içinde kalan kesimde kullanılır.
+function _dYerel(mp, kt) {
+  var pay = 0.01, a = kt[0] - pay, b = kt[1] - pay, c = kt[2] + pay, d = kt[3] + pay;
+  var yakin = _dKutudakiler(mp, kt), out = [];
+  for (var i = 0; i < yakin.length; i++) {
+    var p = yakin[i], q = [];
+    for (var ri = 0; ri < p.length; ri++) {
+      var r = _dZincirKis(p[ri], a, b, c, d);
+      if (r.length >= 4) q.push(r); else if (!ri) break;      // dış halka kutuya hiç değmiyor
+    }
+    if (q.length) out.push(q);
+  }
+  return out;
+}
+function _dZincirKis(r, a, b, c, d) {
+  var n = r.length;
+  if (n < 60) return r;                                        // küçük halkada kazanç yok
+  function yan(k) { return (k[0] < a ? 1 : k[0] > c ? 2 : 0) | (k[1] < b ? 4 : k[1] > d ? 8 : 0); }
+  var y = [r[0]], i = 0;
+  while (i < n - 1) {
+    var ort = yan(r[i]) & yan(r[i + 1]), j = i + 1;
+    while (ort && j < n - 1 && (ort & yan(r[j + 1]))) ort &= yan(r[++j]);
+    y.push(r[j]); i = j;
+  }
+  return y;
+}
+// Büyüyen pay (dağıtılmış parçaların birleşimi): yeni parçaya kutusu değmeyen poligonları o
+// parçanın kesimine de birleşimine de girmez, olduğu gibi durur (pay zaten kesim çıktısıdır: ayrık).
+function* _dPayDus(g, pay) {
+  var yakin = pay ? _dYerel(pay, _dKutu(g)) : [];
+  return yakin.length ? yield* _dPcA("difference", [g, yakin]) : g;
+}
+function* _dPayKat(pay, g) {
+  if (!pay) return g;
+  var kt = _dKutu(g), yakin = [], uzak = [];
+  pay.forEach(function (p) { (_dKutudakiler([p], kt).length ? yakin : uzak).push(p); });
+  return yakin.length ? (yield* _dPcA("union", [yakin, g])).concat(uzak) : uzak.concat(g);
+}
 // Engelleri tek tek düşer. Biri düşmüyorsa 1e-4 dereceye (~10 m) yuvarlanmış hâliyle
 // denenir; o da olmazsa hata yukarı çıkar (engeli atlamak komşu hattın yerini verirdi).
 function* _dSiraylaDusAdim(g, engel) {
   for (var i = 0; i < engel.length && g.length; i++) {
-    var yakin = _dKutudakiler(engel[i], _dKutu(g));
+    var yakin = _dYerel(engel[i], _dKutu(g));
     if (!yakin.length) continue;
     try { g = yield* _dPcA("difference", [g, yakin]); }
     catch (e) { g = yield* _dPcA("difference", [_dYuvarla4(g), _dYuvarla4(yakin)]); }
@@ -1385,7 +1427,7 @@ function* _dSeritlerKumeAdim(kayitlar) {
           // Kutusu değen kapsamın da yalnız kutuya değen poligonları (D-KATMAN-HIZ-1218):
           // ötekiler şeritle kesişmez, birleşimi boşuna büyütürdü.
           var engel = kapsanan.filter(function (c) { return _dKutuDeger(c.kt, kt); })
-                              .map(function (c) { return _dKutudakiler(c.g, kt); })
+                              .map(function (c) { return _dYerel(c.g, kt); })
                               .filter(function (g) { return g.length; });
           try {
             var E = engel.length > 1 ? (yield* _dPcA("union", engel)) : engel[0];
@@ -1858,7 +1900,7 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
         // Gövdenin şerit kutusuna değmeyen poligonları (adalar, uzak parçalar)
         // kesişime girmez: sonucu değiştirmezler, yalnız taramayı uzatırlar.
         var ktSol = _dKutu(s.sol), ktSag = _dKutu(s.sag);
-        var grSol = _dKutudakiler(x.gr.poli, ktSol), gsSag = _dKutudakiler(x.gs.poli, ktSag);
+        var grSol = _dYerel(x.gr.poli, ktSol), gsSag = _dYerel(x.gs.poli, ktSag);
         // sağ tarafın sol şeride taşan gövdesi → sol tarafa geçer
         // Ülke halkası (#216): içerisi BÜTÜNÜYLE ülkenindir — motorun peteği
         // halkayı hiç içermeyebilir (ölçüldü: San Marino gövdesi Monte Titano'nun
@@ -1872,8 +1914,8 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
         // YÖN DOĞRULAMASI: `sol_taraf` beyanı ters ya da hat yanlış yöne
         // çizilmişse yaslama gövdeleri TAKAS ederdi. Her iki tarafın gövdesi
         // kendi yanında, öbür yandakinden BÜYÜK olmalı; değilse dokunulmaz.
-        var solDogru = _dAlanKm2((yield* _dPcA("intersection", [s.sol, _dKutudakiler(x.gs.poli, ktSol)]))), solYanlis = _dAlanKm2(b);
-        var sagDogru = _dAlanKm2((yield* _dPcA("intersection", [s.sag, _dKutudakiler(x.gr.poli, ktSag)]))), sagYanlis = _dAlanKm2(a);
+        var solDogru = _dAlanKm2((yield* _dPcA("intersection", [s.sol, _dYerel(x.gs.poli, ktSol)]))), solYanlis = _dAlanKm2(b);
+        var sagDogru = _dAlanKm2((yield* _dPcA("intersection", [s.sag, _dYerel(x.gr.poli, ktSag)]))), sagYanlis = _dAlanKm2(a);
         // Tek yan taşması ters beyan DEĞİLDİR (Emre, 24 Eylül — AT–HU/FR–CH
         // 1923): Burgenland'de Avusturya noktası yok ⇒ Macar gövdesi hattın öbür
         // yanında kendi yanındakinden BÜYÜK; eski kural tam da düzeltilmesi
@@ -1906,7 +1948,7 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
           for (var ui = 0; ui < x.ucuncu.length; ui++) {
             var u = x.ucuncu[ui];
             if (!komsu[sahip + "|" + u.hk]) continue;
-            var yakin = _dKutudakiler(u.poli, kutu);
+            var yakin = _dYerel(u.poli, kutu);
             if (!yakin.length) continue;
             try {
               var c = (yield* _dPcA("intersection", [serit, yakin]));
@@ -1951,9 +1993,9 @@ function* _dYaslaAdim(gun, isler, atlanan, imza, sonucAnahtari) {
   yield* _dHepsi(_dGrupla(yamalar.length, function (i) { return yamalar[i].kimden; }).map(function* (grup) {
     for (var gi = 0; gi < grup.length; gi++) {
       var y = yamalar[grup[gi]], g = y.g;
-      try { if (alinan[y.kimden]) g = (yield* _dPcA("difference", [g, alinan[y.kimden]])); } catch (e) { continue; }
+      try { g = yield* _dPayDus(g, alinan[y.kimden]); } catch (e) { continue; }
       if (!g.length) continue;
-      try { alinan[y.kimden] = alinan[y.kimden] ? (yield* _dPcA("union", [alinan[y.kimden], g])) : g; }
+      try { alinan[y.kimden] = yield* _dPayKat(alinan[y.kimden], g); }
       catch (e) { alinan[y.kimden] = alinan[y.kimden].concat(g); }
       pay[grup[gi]] = g;
       yield;
@@ -2152,7 +2194,7 @@ function* _dDolguKesAdim(isler, kumeler) {
       var s = kume[x.kayit.id], cift = [[s.sol, gk, sk], [s.sag, sk, gk]];
       for (var j = 0; j < 2; j++) {
         if (!cift[j][0].length) continue;
-        var yakin = _dKutudakiler(govde(cift[j][1]), _dKutu(cift[j][0]));
+        var yakin = _dYerel(govde(cift[j][1]), _dKutu(cift[j][0]));
         if (!yakin.length) continue;
         var c = yield* _dPcA("intersection", [cift[j][0], yakin]);
         if (c.length) parca[2 * i + j] = { c: c, kimden: cift[j][1], kime: cift[j][2] };
@@ -2165,9 +2207,9 @@ function* _dDolguKesAdim(isler, kumeler) {
     for (var gi = 0; gi < grup.length; gi++) {
       var q = parca[grup[gi]], c = q.c, k = q.kimden;
       try {
-        if (ver[k]) c = yield* _dPcA("difference", [c, ver[k]]);
+        c = yield* _dPayDus(c, ver[k]);
         if (!c.length) continue;
-        ver[k] = ver[k] ? (yield* _dPcA("union", [ver[k], c])) : c;
+        ver[k] = yield* _dPayKat(ver[k], c);
         q.son = c;
       } catch (e) { console.warn("D YASLAMA: " + k + " dolgu payı kesilemedi:", e); }
       yield;

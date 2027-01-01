@@ -98,3 +98,14 @@ Yerel sunucu, başsız Chrome, YÜK ALTINDA (1 dk yükü 4-20, harita üretimi s
 Açılış (1453, 4 çift): perde ortancası 4,48 → 4,75 sn (aralıklar iç içe); perde + yaslama 7,7 → 6,5 sn.
 Ölçülmedi: 6 işçiyle süre ve bellek, art arda uzak yıl gezmede bellek (iki denemede de 2 GB'ı aştı), gerçek telefon, Safari.
 Kalan küçük iz: ülke içi ince çizgiler kalkınca yerlerinde yer yer 1-2 piksellik soluk çizik görünüyor (1945 Venezuela, 2000 Mısır).
+
+## İkinci tur: yerel gövde (01.01.2027, dal `hiz2-0101`)
+Sebep: 1951'de 634 hat için 23.805 kesim isteği, 106 işçi-saniye. En büyük pay (27 sn), 20-45 bin köşelik gövdelerin bütün hâlde
+küçük şeritlerle kesilmesi (2.560 kesişim, 11,6 milyon köşe). `_dYerel` gövdenin şerit kutusu dışındaki zincirini kısaltır (1,4 milyon köşe),
+`_dPayDus`/`_dPayKat` büyüyen payın uzak poligonlarını kesime sokmaz: 106 → 59 işçi-sn. Ekrana değen işler toplamın ~%20-25'i.
+Aynı makine, 2 işçi, yük altında (eski · yeni, sn): 1951 72,1/66,2/69,7 · 42,4/45,3/46,3; 2000 95,3/98,6 · 58,5/66,1; 1914 49,6/59,2 · 34,4/39,3.
+Çıktı: 1453 ve 1683 birebir; 1914, 1951, 2000'de birebir DEĞİL (toplam simetrik fark 19, 456, 350 km², iki taraf ayrı sayılır). Büyük farklar
+eskinin kütüphane hatası: Walcheren (164 km²) Belçika'daydı, Negev'de 64 km² Mısır'daydı; yenide Hollanda ve İsrail'de.
+Kalan pay: gövde birleştirme (22 sn, 15'i düşen ve yeniden denenen kesimler), şerit kurulumu (17 sn), şerit engelleri (10 sn).
+Yapılmadı: görünen alan önce (şerit yalnız kutusu değen hatlara bağlıdır, mümkün; yaslama sırası yeniden yazılır), koşuda önceden hesap.
+İşçi mesajlarını düz diziye paketlemek denendi: %1-5, alınmadı.
