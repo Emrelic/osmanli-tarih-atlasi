@@ -9136,7 +9136,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Kaynak: Upper Burma state 1297–1555; atlas künyesi ava f=1313 → künye düzeltme önerisi 1297 (Pinya’nın kuruluşu Harvey’de 1312)."
  },
  { "kimlik":"m-007832","toprak":true, 
-  "t": "1297-01-01",
+  "t": "1299-01-01",
   "devlet": "delhi-sultanligi",
   "taraflar": [
    "delhi-sultanligi",
@@ -9159,7 +9159,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Gazetteer of the Bombay Presidency, vol. VIII: Kathiawar, Bombay 1884 (archive.org in.ernet.dli.2015.281422): “in a.d. 1297-98 he conquered Somnd^th-Patan ... and subdued at all events the Nd;gher portion of Sorath” [OCR] ; W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols): “In 1297 ‘Ala-ud-din resolved to undertake the conquest of the Hindu kingdom of Gujarat ... Ulugh Khan and Nusrat Khan were selected for the task and invested and took its ancient capital, Anhilvara” ; The Imperial Gazetteer of India, vol. VIII, Oxford 1908, «Bombay Presidency: History», s. 282-285 (archive.org dli.ernet.11615): “For nearly a century (1298-1392) governors were sent to Gujarat by the Sultans of Delhi” | BEYANLI YAKLAŞIKLIK: Wadhwan'ın adıyla Delhi'ye bağlanışı açılan kaynaklarda yok; IG8 Delhi eyaletinin 'yalnız Patan, Cambay, Baroda, Broach çevresini' kapsadığını, Kathiawar Hindu beylerinin ancak Muhammed b. Tuğluk (1347-50) ile geçici itaat ettiğini yazar. Çelişki: Gazetteer/CHI 1297-98, IG8 1298; atlas vaghela t=1299",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Yıl çelişkisi 1297/1298/1299 ic_not'ta."
+  "ic_not": "Yıl çelişkisi 1297/1298/1299 ic_not'ta. · GASYA-0101: t 1297 → 1299 (Lal s. 83-86; merkez Patan'dan devralma)."
  },
  { "kimlik":"m-011274","toprak":true, 
   "t": "1555-01-01",
@@ -9457,13 +9457,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Gün yok (yıl); künye meysur f=1761."
  },
  { "kimlik":"m-014361","toprak":true, 
-  "t": "1799-01-01",
+  "t": "1799-05-04",
   "devlet": "ingiliz-hindistani",
   "taraflar": [
    "ingiliz-hindistani",
    "meysur"
   ],
-  "b": "İngiliz Hindistanı (Şirket ve Taç Dönemi) egemenliğine geçti — Banavasi",
+  "b": "Tîpû Sultan'ın yenilgisiyle Banavasi İngiliz Hindistanı'na geçti",
   "tur": "toprak-kazanc",
   "onem": 2,
   "dunya": 1,
@@ -9475,7 +9475,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi Meysûr Sultanlığı (Haydar Ali / Tipu Sultan) iken İngiliz Hindistanı (Şirket ve Taç Dönemi) oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Seringapatam'ın düşüşü ve Tîpû Sultan'ın ölümünden sonra İngilizler Sonda ile Kanara'nın ghat üstündeki kesimini ilhak etti; Banavasi bu topraklardaydı.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "The Imperial Gazetteer of India, XIV, «North Kanara» md. (Oxford 1908; archive.org imperialgazette03offigoog; açıldı, okundu): «After the defeat and death of Tipu at Seringapatam, Sonda was annexed by the British in 1799. It included the Kanara country above the ghats … This, with the coast tract taken from Haidar, was attached to the Madras Presidency in 1799»; «In that year [1861] … North Kanara was transferred to the Presidency of Bombay.» | BEYANLI YAKLAŞIKLIK: kaynak yalnız 1799 yılını verir (Seringapatam’ın düşüşü 4 Mayıs 1799 — gün kaynağı açılmadı)", "ic_not_kaynak":"künye meysur t=1799-05-04.",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9673,7 +9673,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
-  "yer": "Kalyani",
+  "yer": "Kalyani · Devagiri (Devletâbâd) · Varangal (Warangal) · Raycur (Raichur)",
   "yer_id": "Kalyani (Basavakalyan)",
   "etiket": [
    "toprak-degisimi",
@@ -10051,10 +10051,8 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
  { "kimlik":"m-010674","toprak":true, 
   "t": "1518-01-01",
   "devlet": "seylan-sinhala",
-  "taraflar": [
-   "seylan-sinhala"
-  ],
-  "b": "Dambadeniya: Seylan Sinhala krallıkları hâkimiyeti sona erdi, sahibi kaynakta bulunamayan boşluk — Dambadeniya",
+  "taraflar": ["seylan-sinhala","kotte-krallik"],
+  "b": "Dambadeniya Kotte Krallığı'nın yönetiminde kaldı",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10067,11 +10065,11 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Dambadeniya yerleşiminin sahibi Seylan Sinhala krallıkları iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Dambadeniya: Seylan Sinhala krallıkları yönetiminden sonra yerin sahibi kaynakta bulunamadı; harita bu dönemi boş gösterir.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
+  "ic_not_ham_d":"Dambadeniya yerleşiminin sahibi Seylan Sinhala krallıkları iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Parâkramabâhu'nun uzun saltanatı 1518'de sona erdi; Dambadeniya yöresi kıyıdaki Kotte Krallığı'na bağlı kaldı, 1597'de Kotte ile birlikte Portekizlilere geçti.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih için yalnız yıl biliniyor.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Dambadeniya (Yedi Korale) bölgesinin 1518-1815 arası sahibi (Kotte, Sitavaka, Portekiz Seylanı, Kandy ve Hollanda Seylanı arasında el değiştirdi). Açılan kaynaklar: W. Haig (ed.), The Cambridge History of India, vol. III: Turks and Afghans, Cambridge 1928 (archive.org cambridgehistory03wols) (yalnız 1527'ye kadar); J. E. Tennent, Ceylon: An Account of the Island, vol. II, London 1859, Part VI «Modern History» ve Part X «The Ruined Cities» (archive.org in.ernet.dli.2015.47867): 1803-04 harekâtı için “the operations of Dambedenia, in the Seven Cories” ve “not one British soldier was left within the dominions of Kandy” (Dambadeniya'nın 1803'te Kandy ülkesi içinde olduğunu gösterir ama başlangıç yılını vermez). Dambadeniya adıyla 1518-1803 arası sahip tanığı bulunamadı",
   "kesinlik": "yil",
   "sinir_id": [],
-  "ic_not": "Kandy 1815-03-02'ye kadar hâkim olduğu için uç kaynaklı; ortası beyanlı boşluk."
+  "ic_not": "Kandy 1815-03-02'ye kadar hâkim olduğu için uç kaynaklı; ortası beyanlı boşluk. · GASYA-0101: «sahibi bulunamayan boşluk» metni bayattı; dilim artık kotte-krallik."
  },
  { "kimlik":"m-014765","toprak":true, 
   "t": "1815-03-02",

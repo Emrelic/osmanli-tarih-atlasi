@@ -408,11 +408,11 @@ window.KRONOLOJI_COK_INCE_GUNEY_ASYA = [
     ic_not_kaynak:"eser bu oturumda açılmadı; yıl standart literatürde ihtilafsız",
     taraflar:["bengal-nevabligi"], etiket:["konu-siyasi"] },
   { kimlik:"m-013642","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"1751-01-01", k:"antlasma",tur:"antlasma", b:"Alîverdi Han, Maratha akınlarını Orissa'yı bırakıp haraç ödeyerek durdurdu",
-    gun:"(kaynak yıl verir)", yer:"Bengal", yer_id:"Murşidâbâd",
+    gun:"(kaynak yıl verir)", yer:"Kattak (Cuttack) · Puri · Bâlâsor (Balasore) · Murşidâbâd", yer_id:"Kattak (Cuttack)",
     kisiler:"Alîverdi Han",
     d:"1742'den beri Bengal'i yağmalayan Nagpur Maratha akınlarına son vermek için Alîverdi Han, Orissa'nın fiilen Marathalara bırakıldığı ve Bengal'in yıllık haraç ödediği bir antlaşma yaptı.",
-    kaynak:"P. J. Marshall, Bengal: The British Bridgehead, Eastern India 1740–1828 (The New Cambridge History of India II.2, Cambridge UP, 1987)",
+    kaynak:"P. J. Marshall, Bengal: The British Bridgehead, Eastern India 1740–1828 (The New Cambridge History of India II.2, Cambridge UP, 1987) · W. Haig – R. Burn (eds.), The Cambridge History of India IV: The Mughul Period (Cambridge 1937; archive.org, okundu), s. 407-408",
     ic_not_kaynak:"eser bu oturumda açılmadı; yıl standart literatürde ihtilafsız",
-    taraflar:["bengal-nevabligi","maratha"], etiket:["konu-siyasi"] },
+    taraflar:["bengal-nevabligi","maratha"], etiket:["konu-siyasi"], odak_yer:["Kattak (Cuttack)","Murşidâbâd"] },
 
 ];

@@ -125,7 +125,7 @@ window.KRONOLOJI_GUNEY_ASYA = [
 { kimlik:"m-011813","toprak":true,  taraflar:["sind","babur-imparatorlugu"], t:"1591-01-01", b:"Aşağı Sind (Tatta) Bâbürlü topraklarına katıldı", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis",
   etiket:["fetih","son","konu-askeri","konu-siyasi"], yer_id:"Tatta (Thatta)",
   d:"Abdürrahim Hân-ı Hânân kumandasındaki ordu Mirza Cânî Beg Tarhan'ı yenerek Tatta'yı aldı; iki yüz yetmiş yıl süren yerli hânedanlar dönemi kapandı ve Sind bir Bâbürlü sûbesine dönüştü. İndus deltası, Agra'nın Hint Okyanusu'na açılan kapısı oldu.", ic_not_d:"LAB-3112 d’den taşındı: [Sind / Bâbürlü]",
-  kaynak:"sind (TDV): \"1591'de merkezi Tatta (Thatta) olan Aşağı Sind zaptedilmek suretiyle Bâbürlü topraklarına katıldı\"" },
+  kaynak:"sind (TDV): \"1591'de merkezi Tatta (Thatta) olan Aşağı Sind zaptedilmek suretiyle Bâbürlü topraklarına katıldı\"", yer:"Tatta (Thatta) · Sehvan (Sehwan)" },
 
 { kimlik:"m-012434","toprak":false,  taraflar:["sind","babur-imparatorlugu"], t:"1643-01-01", b:"Tatta'da Cami-i Mescid'in inşasına başlandı", tur:"kultur", onem:4, dunya:2, kapsam:"ic",
   etiket:["mimari","cami","imar","konu-din","konu-kultur","konu-imar"], yer_id:"Tatta (Thatta)",
@@ -351,10 +351,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Biyâne yakınlarındaki Hânüvâ'da toplanan Racput konfederasyonu, Bâbür'ün ateşli silah ve araba istihkâmına dayalı düzeni karşısında dağıldı. Pânîpet Delhi'yi verdi, Hânüvâ Hindistan'ı verdi: bu yenilgiden sonra Racput devletleri bir daha ortak bir imparatorluk iddiası taşıyamadı. Savaş alanı bugünkü Bharatpûr çevresindedir.", ic_not_d:"yer_id: Hânüvâ kayıtlarda yok · LAB-3112 d’den taşındı: [Racput — Mevâr / Bâbürlü]",
   kaynak:"babur (TDV): \"taraflar Biyâne yakınlarındaki Hânüvâ'da karşılaştılar\" ve \"Çitor Racası Rânâ Sangâ'ya karşı kazanılan zafer\"" },
 
-{ kimlik:"m-010956","toprak":true,  taraflar:["racput"], t:"1535-01-01", b:"Gucerât Sultanı Bahadır Şah Çitor'u aldı; kalede ikinci cevher yaşandı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
+{ kimlik:"m-010956","toprak":true,  taraflar:["racput"], t:"1535-03-08", b:"Gucerât Sultanı Bahadır Şah Çitor'u aldı; kalede ikinci cevher yaşandı", tur:"savas", onem:4, dunya:2, kapsam:"dis",
   etiket:["askeri","kusatma","konu-askeri"], yer_id:"Çitor (Chittorgarh)",
   d:"Rânâ Sangâ'nın ölümünden sonra zayıflayan Mevâr, Gucerât ordusunun kuşatmasına dayanamadı. Kale kısa süre sonra geri alındıysa da Mevâr'ın Racputana'daki önderliği bir daha eski gücüne kavuşmadı.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mevâr]",
-  kaynak:"gucerat (TDV) — Bahadır Şah'ın kuzey seferleri; ayrıntı: Cambridge History of India, IV" },
+  kaynak:"gucerat (TDV) — Bahadır Şah'ın kuzey seferleri; ayrıntı: Cambridge History of India, IV", ic_not_t:"GASYA-0101: madde haritadaki kırılma gününe alındı; 8 Mart 1535 günü CHI III'te arandı, bulunamadı (yalnız yıl) — [yalnız yıl teyitli; gün teyitsiz]." },
 
 { kimlik:"m-011397","toprak":false,  taraflar:["racput"], t:"1562-01-01", b:"Amber Racası Bhâra Mel kızını Ekber Şah'a vererek Bâbürlü ittifakını kurdu", tur:"evlilik", onem:5, dunya:3, kapsam:"dis",
   etiket:["ittifak","evlilik","siyaset","konu-siyasi","konu-diplomasi","konu-hanedan"], yer_id:"Caypûr (Jaipur)",
@@ -411,10 +411,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   d:"Oğlu Ekber'in isyanı üzerine cepheyi kapatmak zorunda kalan padişah Mevâr'la anlaştı; Mârvâr'ın direnişi ise yıllarca sürdü. İmparatorluk aynı anda Dekken'de, Racputana'da ve kendi hânedanı içinde savaşıyordu.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mevâr / Bâbürlü]",
   kaynak:"evrengzib (TDV): \"Evrengzîb Ecmîr'de ordugâh kurup savaşı yakından takip ettiği sırada oğlu Ekber Şah'ın isyan etmesi üzerine Rânâ Rac Singh'le barış antlaşması yaptı (1681)\"" },
 
-{ kimlik:"m-013131","toprak":true,  taraflar:["racput"], t:"1707-01-01", b:"Acît Singh Codhpûr'u geri aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
+{ kimlik:"m-013131","toprak":true,  taraflar:["racput"], t:"1707-03-03", b:"Acît Singh Codhpûr'u geri aldı", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
   etiket:["toprak-kazanc","bagimsizlik","konu-askeri","konu-siyasi"], yer_id:"Codhpûr (Jodhpur)",
   d:"Evrengzîb'in ölümüyle Mârvâr, otuz yıl süren Bâbürlü işgalinden kurtuldu. Racput devletleri bundan sonra imparatorluğun tâbisi değil, taht kavgalarında taraf tutan bağımsız güçler gibi davrandı.", ic_not_d:"LAB-3112 d’den taşındı: [Racput — Mârvâr]",
-  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.14 (Jodhpur State, History): \"On Aurangzeb's death in 1707 Ajit Singh proceeded to Jodhpur... recovered his capital\"; archive.org/details/imperialgazettee14grea" },
+  kaynak:"Imperial Gazetteer of India (1908 Oxford baskısı) c.14 (Jodhpur State, History): \"On Aurangzeb's death in 1707 Ajit Singh proceeded to Jodhpur... recovered his capital\"; archive.org/details/imperialgazettee14grea", ic_not_t:"GASYA-0101: madde haritadaki kırılma gününe (Evrengzîb'in ölümü, 3 Mart 1707) alındı; CHI IV s. 320-321 ölüm haberi üzerine Codhpûr'u geri aldığını yazar, gün vermez." },
 
 { kimlik:"m-013141","toprak":false,  taraflar:["racput"], t:"1708-01-01", b:"Mevâr, Mârvâr ve Amber üçlü Racput ittifakını kurdu", tur:"ittifak", onem:4, dunya:2, kapsam:"ic",
   etiket:["ittifak","siyaset","konu-siyasi","konu-diplomasi"], yer_id:"Udeypûr (Udaipur)",
@@ -527,10 +527,10 @@ window.KRONOLOJI_GUNEY_ASYA = [
   kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part III-IV (Ravi Varma Kulasekhara, sayfa kaydedilmedi): '46 yaşında, yani 1312 veya 1313'te, Vegavati kıyısında Kançipuram'da taç giydi'" },
 
 
-{ kimlik:"m-012633","toprak":true,  taraflar:["travankur"], t:"1661-01-01", b:"Hollandalılar Kolam'ı Portekizliler'den aldı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-012633","toprak":true,  taraflar:["travankur","portekiz","hollanda"], t:"1661-12-08", b:"Hollandalılar Kolam'ı Portekizliler'den aldı", tur:"savas", onem:4, dunya:3, kapsam:"dis",
   etiket:["deniz","somurge","ticaret","konu-askeri","konu-siyasi","konu-ekonomi"], yer_id:"Kolam (Quilon)",
   d:"Hollanda Doğu Hindistan Şirketi'nin Malabar seferi, Portekiz'in bir buçuk asırlık baharat tekelini sona erdirdi. Venâd bundan sonra Hollanda ile hem ticaret ortağı hem rakip olarak yaşamak zorunda kaldı.", ic_not_d:"LAB-3112 d’den taşındı: [Travankur — Venâd]",
-  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part IV ('Dutch' bölümü, sayfa kaydedilmedi: Van Goens Aralık 1661'de Kollam önüne geldi, Kollam'ı aldı; 1662 Ekim Kochi)" },
+  kaynak:"V. Nagam Aiya, The Travancore State Manual I (Trivandrum 1906; archive.org dli.ernet.234524 tam metin), Part IV ('Dutch' bölümü, sayfa kaydedilmedi: Van Goens Aralık 1661'de Kollam önüne geldi, Kollam'ı aldı; 1662 Ekim Kochi)", kesinlik:"ay", gun:"Aralık 1661", ic_not_t:"GASYA-0101: madde haritadaki kırılmayla aynı güne alındı; Nagam Aiya Aralık 1661 der, CHI V s. 49 donanmanın Ekim 1661'de göründüğünü yazar; 8 Aralık günü teyitsiz." },
 
 { kimlik:"m-013411","toprak":true,  taraflar:["travankur"], t:"1729-01-01", b:"Marthanda Varma tahta çıktı; Travankur Krallığı kuruldu", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
   etiket:["kurulus","hukumdar","reform","konu-siyasi","konu-hanedan","konu-islahat"], yer_id:"Trivandrum (Thiruvananthapuram)",
