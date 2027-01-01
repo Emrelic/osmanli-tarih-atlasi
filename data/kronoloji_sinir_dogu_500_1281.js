@@ -94,7 +94,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 6 «Zetian»: «九月九日壬午，革唐命，改國號為周。改元為天授，大赦天下» — https://zh.wikisource.org/wiki/舊唐書/卷6 | gün: 壬午 = 690-10-16",
   "sinir_id": []
  },
- { "kimlik":"m-002413", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-002413", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «n tahta çıkışından kısa süre sonra ülke adı Tang'a döndü, \"Shendu\" yeniden \"Dongdu\" oldu. ‖ Zhongzong döneminde ülke adı Tang'a döndü. ‖ Luoyang yerleşiminin sahibi Wu Zhou (Wu Zetian) iken Tang oldu.»","toprak":true, 
   "t": "0705-03-03",
   "devlet": "tang",
   "taraflar": [
@@ -113,7 +113,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Zhongzong'un tahta çıkışından kısa süre sonra ülke adı Tang'a döndü, \"Shendu\" yeniden \"Dongdu\" oldu. ‖ Zhongzong döneminde ülke adı Tang'a döndü. ‖ Luoyang yerleşiminin sahibi Wu Zhou (Wu Zetian) iken Tang oldu.",
+  "d": "Zhongzong'un tahta çıkışından kısa süre sonra ülke adı Tang'a döndü, \"Shendu\" yeniden \"Dongdu\" oldu. ‖ Zhongzong döneminde ülke adı Tang'a döndü. ‖ Luoyang: Wu Zhou (Wu Zetian) yönetimi sona erdi, Tang yönetimi başladı.",
   "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 7 «Zhongzong ji»: «二月甲寅，復國號，依舊為唐。社稷、宗廟 … 神都依舊為東都» — https://zh.wikisource.org/wiki/舊唐書/卷7 | gün: 甲寅 = 705-03-03 ‖ Jiu Tang shu juan 7 «神都依舊為東都»; bitiş Tang t=907-06-01 | BÖLÜNDÜ (kuyrukcin): cin1'in tek parça 'tang 705→907' dilimi, cin2'nin an-lushan-yan dilimleriyle ÇAKIŞIYORDU; Tang dilimi 756-01-18'de kesildi (Jiu Tang shu 9: 「丁酉，祿山陷東京」).",
   "sinir_id": []
  },
@@ -163,7 +163,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Linghu Defen vd., Zhou shu (636), juan 3 «Xiaomin di»: «元年春正月辛丑 … 魏帝遜于大司馬府» — https://zh.wikisource.org/wiki/周書/卷03 | gün: 辛丑 (1. ay) = 557-02-15",
   "sinir_id": []
  },
- { "kimlik":"m-001962", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») · «Zincirde devir günü olarak bu resmî tarih alındı (617-12-12 işgal günü ayrı maddede)» de çıkarıldı","toprak":true, 
+ { "kimlik":"m-001962", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») · «Zincirde devir günü olarak bu resmî tarih alındı (617-12-12 işgal günü ayrı maddede)» de çıkarıldı | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «n 617 sonundan beri Chang'an'ı Sui adına (Yang You) yönetiyordu; 618-06-18'de Sui imparatoru feragat edip Li Yuan Tang'ı ilan etti. ‖ Nanking (Nanjing) yerleşiminin sahibi Sui Hanedanı iken Tang oldu.»","toprak":true, 
   "t": "0618-06-18",
   "devlet": "tang",
   "taraflar": [
@@ -182,7 +182,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Li Yuan 617 sonundan beri Chang'an'ı Sui adına (Yang You) yönetiyordu; 618-06-18'de Sui imparatoru feragat edip Li Yuan Tang'ı ilan etti. ‖ Nanking (Nanjing) yerleşiminin sahibi Sui Hanedanı iken Tang oldu.",
+  "d": "Li Yuan 617 sonundan beri Chang'an'ı Sui adına (Yang You) yönetiyordu; 618-06-18'de Sui imparatoru feragat edip Li Yuan Tang'ı ilan etti. ‖ Nanking (Nanjing): Sui Hanedanı yönetimi sona erdi, Tang yönetimi başladı.",
   "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «甲子，高祖即皇帝位於太極殿 … 改隋義寧二年為唐武德元年» — https://zh.wikisource.org/wiki/舊唐書/卷1 | gün: 甲子 = 618-06-18 ‖ Jiu Tang shu, juan 1 «甲子，高祖即皇帝位於太極殿» (618-06-18; cin1 sui diliminin bitişi) · BEYAN: 618-624 arası Jiangnan'daki rakip rejimler (Du Fuwei, Fu Gongshi vb.) ve 624-902 arası Tang valilikleri için şehir adıyla (Danyang/Shengzhou/Jinling) devir kaynağı OKUNMADI; Tang hanedan egemenliği nominal olarak yazıldı (BEYANLI YAKLAŞIKLIK; Yang Wu künye f=0902-01-01'e kadar). Bitiş: Xin Wudai shi, juan 61 «Wu shi jia» (zh.wikisource.org/wiki/新五代史/卷61): 「昇州刺史馮弘鐸來附」 (Yang Xingmi'ye bağlanış, yıl verilmiyor; Wu künyesi 902).",
   "sinir_id": []
  },
@@ -350,7 +350,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «五月己未，秦王大破竇建德之眾於武牢，擒建德，河北悉平» — https://zh.wikisource.org/wiki/舊唐書/卷1 | gün: 己未 = 621-05-28; BEYAN: «河北悉平» bölgesel; Leshou özgü gün yok (BEYANLI YAKLAŞIKLIK)",
   "sinir_id": []
  },
- { "kimlik":"m-002669","toprak":true, 
+ { "kimlik":"m-002669", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «yang’a girdi, Tang’ın yerel yetkililerini öldürdü; An Lushan bölgeyi eline geçirip yeni rejimini (Yan) kurmak üzere Luoyang’ı kendine merkez yaptı. (Luoyang sahibi Tang Hanedanı → Yan (An Lushan, 大燕))»","toprak":true, 
   "t": "0756-01-18",
   "devlet": "an-lushan-yan",
   "taraflar": [
@@ -369,14 +369,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Fanyang’da ayaklanan An Lushan’ın ordusu Tang’ın Doğu Başkenti Luoyang’a girdi, Tang’ın yerel yetkililerini öldürdü; An Lushan bölgeyi eline geçirip yeni rejimini (Yan) kurmak üzere Luoyang’ı kendine merkez yaptı. (Luoyang sahibi Tang Hanedanı → Yan (An Lushan, 大燕))",
+  "d": "Fanyang’da ayaklanan An Lushan’ın ordusu Tang’ın Doğu Başkenti Luoyang’a girdi, Tang’ın yerel yetkililerini öldürdü; An Lushan bölgeyi eline geçirip yeni rejimini (Yan) kurmak üzere Luoyang’ı kendine merkez yaptı.",
   "kaynak": "Liu Xu vd., Jiu Tang shu, juan 9 «Xuanzong ji xia» (zh.wikisource.org/wiki/舊唐書/卷9; açıldı, okundu): «丁酉，祿山陷東京，殺留守李憕、中丞盧奕、判官蔣清。»",
   "gun": "755 (Tianbao 14), 12. ay, ganzhi 丁酉 (Jülyen 756-01-18)",
   "kesinlik": "gun",
   "ic_not": "ÇELİŞKİ: aynı eserin juan 10’u «十二月丁未，陷東京» der (丁酉 = 756-01-18, 丁未 = 756-01-28); juan 9 seçildi. Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 755 12. ay (Jülyen 756 Ocak). Yan’ın resmî ilanı (756 1. ay) bu günden sonradır: künye f=0756-01-01 Luoyang’ın düşüşünden önce başlar — Luoyang dilimi An Lushan’ın askerî egemenliğini (devlet adı sonradan) \"an-lushan-yan\" olarak yazar (BEYANLI).",
   "sinir_id": []
  },
- { "kimlik":"m-002678","toprak":true, 
+ { "kimlik":"m-002678", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Banavasi yerleşiminin sahibi Badami (Erken) Calukya iken Rastrakuta Hanedanı oldu. Tarih on yıl hassasiyetindedir.»","toprak":true, 
   "t": "0757-01-01",
   "devlet": "rastrakuta",
   "taraflar": [
@@ -395,13 +395,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi Badami (Erken) Calukya iken Rastrakuta Hanedanı oldu. Tarih on yıl hassasiyetindedir.",
+  "d": "Banavasi: Badami (Erken) Calukya yönetimi sona erdi, Rastrakuta Hanedanı yönetimi başladı. Tarih on yıl hassasiyetindedir.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, IV: The Age of Imperial Kanauj (Bhavan, Bombay 1955; archive.org ageofimperialkan04bhar; açıldı, okundu): «The period of Rashtrakuta ascendancy in the Deccan from about A.D. 753 to 975»; «Dantidurga had defeated Kirtivarman, but had not extinguished his power. The Chalukya emperor retired to Karnatak»; «Krishna bestowed upon him the governorship of Banavasi 12000» | BEYANLI YAKLAŞIKLIK: Banavasi’nin (Karnataka) fiilî geçişi Dantidurga (c. 753) sonrası Krishna I döneminde; yıl onyıl hassasiyetinde.",
   "kesinlik": "onyil",
   "sinir_id": [],
   "ic_not": "Dantidurga’nın Çalukya’yı yenmesi c. 753; Krishna I (c. 756–) Banavasi bölgesini aldı; künye rastrakuta f=0755."
  },
- { "kimlik":"m-002709","toprak":true, 
+ { "kimlik":"m-002709", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ümdarlığını (Büyük Yan; Fanyang = Yanjing) ilan edip Bian ve Luoyang’a saldırdı; Luoyang’ı alarak Tang’ın Li Guangbi ordusuyla karşı karşıya geldi. (Luoyang sahibi Tang Hanedanı → Yan (An Lushan, 大燕))»","toprak":true, 
   "t": "0759-09-26",
   "devlet": "an-lushan-yan",
   "taraflar": [
@@ -420,14 +420,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Shi Siming 759’da büyük Yan hükümdarlığını (Büyük Yan; Fanyang = Yanjing) ilan edip Bian ve Luoyang’a saldırdı; Luoyang’ı alarak Tang’ın Li Guangbi ordusuyla karşı karşıya geldi. (Luoyang sahibi Tang Hanedanı → Yan (An Lushan, 大燕))",
+  "d": "Shi Siming 759’da büyük Yan hükümdarlığını (Büyük Yan; Fanyang = Yanjing) ilan edip Bian ve Luoyang’a saldırdı; Luoyang’ı alarak Tang’ın Li Guangbi ordusuyla karşı karşıya geldi.",
   "kaynak": "Jiu Tang shu, juan 200 shang «Shi Siming» (zh.wikisource.org/wiki/舊唐書/卷200上; okundu): «四月，僭稱大號，以周贄為相，以范陽為燕京。九月，寇汴州，節度使許叔冀合于思明，思明益振。又陷洛陽，與太尉光弼相拒。»",
   "gun": "759 (Qianyuan 2), 9. ay (ay ilk günü; Jülyen 759-09-26)",
   "kesinlik": "ay",
   "ic_not": "Qianyuan 2 (759) 9. ay: ay ilk günü (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 759-09-26); gün yok.",
   "sinir_id": []
  },
- { "kimlik":"m-002725", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-002725", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ya kaçtı, Luoyang, Hebei (Heyang), Bian, Zheng, Hua, Xiang, Wei vb. Tang’a döndü. (Luoyang sahibi Yan (An Lushan, 大燕) → Tang Hanedanı) ‖ Luoyang yerleşiminin sahibi Yan (An Lushan, 大燕) iken Tang oldu.»","toprak":true, 
   "t": "0762-11-20",
   "devlet": "an-lushan-yan",
   "taraflar": [
@@ -446,7 +446,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Yong Prensi Li Kuo komutasındaki Tang ordusu Luoyang’ın kuzeyinde Hengshui’de (Heng-su) isyancıları ağır yenilgiye uğrattı; Shi Chaoyi Jizhou’ya kaçtı, Luoyang, Hebei (Heyang), Bian, Zheng, Hua, Xiang, Wei vb. Tang’a döndü. (Luoyang sahibi Yan (An Lushan, 大燕) → Tang Hanedanı) ‖ Luoyang yerleşiminin sahibi Yan (An Lushan, 大燕) iken Tang oldu.",
+  "d": "Yong Prensi Li Kuo komutasındaki Tang ordusu Luoyang’ın kuzeyinde Hengshui’de (Heng-su) isyancıları ağır yenilgiye uğrattı; Shi Chaoyi Jizhou’ya kaçtı, Luoyang, Hebei (Heyang), Bian, Zheng, Hua, Xiang, Wei vb. Tang’a döndü. ‖ Luoyang: Yan (An Lushan, 大燕) yönetimi sona erdi, Tang yönetimi başladı.",
   "kaynak": "Jiu Tang shu, juan 11 «Daizong ji» (zh.wikisource.org/wiki/舊唐書/卷11; açıldı, okundu): «壬申，王師次洛陽北郊。甲戌，戰於橫水，賊大敗，俘斬六萬計。史朝義奔冀州。乙亥，雍王奏收東京、河陽、汴、鄭、滑、相、魏等州。» ‖ Jiu Tang shu juan 7 «神都依舊為東都»; bitiş Tang t=907-06-01 | BÖLÜNDÜ (kuyrukcin): Tang dilimi 762-11-20'de (Jiu Tang shu 11: 「壬申，王師次洛陽北郊。…乙亥，雍王奏收東京…」) yeniden başlar; bitiş 907-06-01 değişmedi.",
   "gun": "762 (Baoying 1), 10. ay, ganzhi 乙亥 (Jülyen 762-11-20)",
   "kesinlik": "gun",
@@ -505,7 +505,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Yıl 881 (ZZTJ 254 Zhonghe 1: \"權夏州節度使\"); tam vali atanışı ZZTJ’de 882 bölümünde olabilir (okunmadı). Künye f=0881-01-01 ile uyumlu.",
   "sinir_id": []
  },
- { "kimlik":"m-003276","toprak":true, 
+ { "kimlik":"m-003276", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ardından Tang sarayı Hedong valisi Li Keyong’un unvanını Jin Prensi’ne yükseltti; Taiyuan (Jinyang) Shatuo prensliğinin merkezi oldu. (Taiyuan sahibi Tang Hanedanı → Jin (Li Keyong, Shatuo prensliği))»","toprak":true, 
   "t": "0896-01-01",
   "devlet": "tang-jin-shatuo-prensligi",
   "taraflar": [
@@ -524,14 +524,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Wang Xingyu’nun yenilgisinin ardından Tang sarayı Hedong valisi Li Keyong’un unvanını Jin Prensi’ne yükseltti; Taiyuan (Jinyang) Shatuo prensliğinin merkezi oldu. (Taiyuan sahibi Tang Hanedanı → Jin (Li Keyong, Shatuo prensliği))",
+  "d": "Wang Xingyu’nun yenilgisinin ardından Tang sarayı Hedong valisi Li Keyong’un unvanını Jin Prensi’ne yükseltti; Taiyuan (Jinyang) Shatuo prensliğinin merkezi oldu.",
   "kaynak": "Sima Guang, Zizhi tongjian, juan 260 (zh.wikisource.org/wiki/資治通鑑/卷260; açıldı, okundu; Qianning 2 (895) 12. ay, Jülyen 0896-01-01): «乙未，進李克用爵晉王，加李罕之兼侍中。»; Xin Wudai shi, juan 4 (zh.wikisource.org/wiki/新五代史/卷04; okundu): «拜克用「忠正平難功臣」，封晉王。»",
   "gun": "1 Ocak 896 (Jülyen; Qianning 2, 12. ay, 乙未)",
   "kesinlik": "gun",
   "ic_not": "D4D-2 (14 Kasım 2026): ZZTJ juan 260 乾寧二年 12. ay 乙未 (aynı ayın 甲申'i Jülyen 895-12-21; gan-zhi→JDN) = Jülyen 0896-01-01; künye f 0902-01-01 → 0896-01-01 genişletildi (devletler.js ic_not_f). Eski not: yıl 895 (Çin yılı Qianning 2). Li Keyong Hedong valisi olarak 883’ten beri Taiyuan’dadır; Tang resmî egemen kaldı — BEYANLI YAKLAŞIKLIK. D4D-3 (14 Kasım 2026) HAKEMLİ KARAR (kaynak çelişkisi): Jiu Tangshu juan 20 上 (zh.wikisource.org/wiki/舊唐書/卷20上, okundu) 乾寧二年 «十二月甲申朔，制以李克用守太師、中書令，進封晉王» → ay başı = Jülyen 0895-12-21 (gan-zhi JDN formülüyle yeniden hesaplandı: 甲申 = 0895-12-21, 乙未 = 0896-01-01; ortalama yeni ay ≈ 20 Ara 895, 甲申朔'la uyumlu; NAOJ/Sinocal sorgulanamadı). Jiu Wudai shi juan 26 (Wuhuang ji; okundu) 乾寧二年 «乙未，天子賜武皇為忠貞平難功臣，進封晉王» ve ZZTJ 乙未 verir; Xin Wudai shi juan 4 yalnız «封晉王» (ay 11 diye okunur, gün yok); Xin Tangshu juan 10 (Zhaozong ji, okundu) 895 yazısında Jin wang cümlesi YOKTUR. Sonuç: 12. ay ay-başı fermanı 甲申朔 (0895-12-21, JTS) ile 乙未 (0896-01-01, ZZTJ + JWDS, gün 12) arasında 11 gün fark; ZZTJ ve JWDS aynı gün (ikisi de Shilu'dan türer — bağımsız çift teyit sayılmaz), JTS bir tek kaynak olarak 甲申 verir, gün eşitliği teyit çıkmadığından kayıttaki 乙未 = 0896-01-01 KALIR; 11 gün farkı, unvanın ferman günü (甲申朔?) ile ilanı/işlenişi (乙未) arasındaki fark olabilir — kesin hüküm verilemedi. Cambridge HC c.3/5, Wang Gungwu okunmadı. Karar DEĞİŞMEDİ (künye f 0896-01-01).",
   "sinir_id": []
  },
- { "kimlik":"m-003317","toprak":true, 
+ { "kimlik":"m-003317", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «önetimini sona erdirip Nanzhao’nun ikinci hanedanını kurdu ve ülke adını Da Changhe koydu. Yangjumie/Dali yöresi Da Changhe’nin merkezi oldu. (Dali sahibi Nanzhao Krallığı → Da Changhe (大長和) Krallığı)»","toprak":true, 
   "t": "0902-01-01",
   "devlet": "da-changhe",
   "taraflar": [
@@ -550,14 +550,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Zheng Maisi, Meng ailesinin yönetimini sona erdirip Nanzhao’nun ikinci hanedanını kurdu ve ülke adını Da Changhe koydu. Yangjumie/Dali yöresi Da Changhe’nin merkezi oldu. (Dali sahibi Nanzhao Krallığı → Da Changhe (大長和) Krallığı)",
+  "d": "Zheng Maisi, Meng ailesinin yönetimini sona erdirip Nanzhao’nun ikinci hanedanını kurdu ve ülke adını Da Changhe koydu. Yangjumie/Dali yöresi Da Changhe’nin merkezi oldu.",
   "kaynak": "Ulrich Theobald, «Nanzhao 南詔» (chinaknowledge.de/History/Altera/nanzhao.html; açıldı, okundu; kaynakça: Bryson 2015, Cahiers d’Extrême-Asie 24): «In 902 Zheng Maisi 鄭買嗣, a descendant of Zheng Hui, usurped the throne and ended the rule of the Meng family of Nanzhao. … changed the name of the country to Da Changhe 大長和.»",
   "gun": "902 — ay/gün yok",
   "kesinlik": "yil",
   "ic_not": "Aynı kaynak tablo 2’de Zheng Maisi saltanatını 903–909 verir (902 darbe, 903 saltanat başı). Ayrıntılı birincil kaynak bulunamadı (Xin Tang shu 222, ZZTJ 263–265, Song shi 488, Xin Wudai 74 tarandı: Zheng Maisi geçmiyor).",
   "sinir_id": []
  },
- { "kimlik":"m-003318", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003318", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ve Wu Kralı (吳王) yaptı; Huainan’ın merkezi Yangzhou Wu devletinin başkenti oldu. (Yangzhou sahibi Tang Hanedanı → Wu (Yang Wu) Krallığı) ‖ Nanking (Nanjing) yerleşiminin sahibi Tang iken Yang Wu oldu.»","toprak":true, 
   "t": "0902-01-01",
   "devlet": "yang-wu",
   "taraflar": [
@@ -576,7 +576,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Tang imparatoru Zhaozong Yang Xingmi’yi Doğu Yönü Komutanı ve Wu Kralı (吳王) yaptı; Huainan’ın merkezi Yangzhou Wu devletinin başkenti oldu. (Yangzhou sahibi Tang Hanedanı → Wu (Yang Wu) Krallığı) ‖ Nanking (Nanjing) yerleşiminin sahibi Tang iken Yang Wu oldu.",
+  "d": "Tang imparatoru Zhaozong Yang Xingmi’yi Doğu Yönü Komutanı ve Wu Kralı (吳王) yaptı; Huainan’ın merkezi Yangzhou Wu devletinin başkenti oldu. ‖ Nanking (Nanjing): Tang yönetimi sona erdi, Yang Wu yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 61 «Wu shijia» (zh.wikisource.org/wiki/新五代史/卷61; açıldı, okundu): «是歲，唐昭宗在岐，遣江淮宣諭使李儼拜行密東面諸道行營都統、檢校太師、中書令，封吳王。» ‖ Xin Wudai shi, juan 61 «Wu shi jia»: 「昇州刺史馮弘鐸來附」 ; 「徐溫領昇州刺史，治舟師於金陵」 ; 「十四年，徐溫徙治金陵」 ; 「七月，改昇州大都督府為金陵府，拜徐溫金陵尹」 ‖ BİTİŞ: cin3 guney-tang başlangıcı 937-11-10 (Xin Wudai shi 62: 「十月，溥遣攝太尉楊璘傳位於昪，國號齊，改元昇元」).", "ic_not_kaynak":"(Shengzhou/Jinling Wu'ya bağlı; yıl düzeyi: Yang Wu künye f=0902-01-01)",
   "gun": "902 (Tianfu 2) — ay/gün yok",
   "kesinlik": "yil",
@@ -720,7 +720,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Zhenming 3 = 917; ay/gün kaynakta yok.",
   "sinir_id": []
  },
- { "kimlik":"m-003460","toprak":false, 
+ { "kimlik":"m-003460", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «tı ve bir savunma valisi atadı. Liaoyang Liao’nun Doğu Bölgesi’nin merkezi olarak yükseldi (928 Nanjing, 938 Dongjing). (Liaoyang sahibi Balhae (Bohai/Parhae) Krallığı → Liao Hanedanı (Kitan / Hıtay))»","toprak":false, 
   "t": "0919-04-01",
   "devlet": "liao-hanedani",
   "taraflar": [
@@ -739,14 +739,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Abaoji Liaoyang’ın eski surlu kentini onarıp Han ve Bohai hanelerini yerleştirdi, adını Dongping Komutanlığı yaptı ve bir savunma valisi atadı. Liaoyang Liao’nun Doğu Bölgesi’nin merkezi olarak yükseldi (928 Nanjing, 938 Dongjing). (Liaoyang sahibi Balhae (Bohai/Parhae) Krallığı → Liao Hanedanı (Kitan / Hıtay))",
+  "d": "Abaoji Liaoyang’ın eski surlu kentini onarıp Han ve Bohai hanelerini yerleştirdi, adını Dongping Komutanlığı yaptı ve bir savunma valisi atadı. Liaoyang Liao’nun Doğu Bölgesi’nin merkezi olarak yükseldi (928 Nanjing, 938 Dongjing).",
   "kaynak": "Tuotuo vd., Liao shi, juan 2 «Taizu xia» (zh.wikisource.org/wiki/遼史/卷2; açıldı, okundu): «二月丙寅，修遼陽故城，以漢民、渤海戶實之，改為東平郡，置防禦使。»",
   "gun": "919 (Shence 4), 2. ay, ganzhi 丙寅 (Jülyen 919-04-01)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Shence 4 2. ay 丙寅 = 919-04-01 (Gregoryen 919-04-06). Liaoyang’ın 919 öncesi sahibi bu kümede yok (Bohai/harap).",
   "sinir_id": []
  },
- { "kimlik":"m-003475","toprak":true, 
+ { "kimlik":"m-003475", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi. Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu. (Zhengding sahibi Zhao (Wang Rong, 趙) → Jin (Li Keyong, Shatuo prensliği))»","toprak":true, 
   "t": "0921-02-11",
   "devlet": "tang-jin-shatuo-prensligi",
   "taraflar": [
@@ -765,14 +765,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Komutan Zhang Wenli ve Wang Deming’in askerleri Zhao Prensi Wang Rong’u öldürüp Wang ailesini kırdı; Zhang Wenli Jin Kralı Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi. Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu. (Zhengding sahibi Zhao (Wang Rong, 趙) → Jin (Li Keyong, Shatuo prensliği))",
+  "d": "Komutan Zhang Wenli ve Wang Deming’in askerleri Zhao Prensi Wang Rong’u öldürüp Wang ailesini kırdı; Zhang Wenli Jin Kralı Li Cunxu’dan \"Zhenzhou emanet valisi\" unvanı istedi. Zhenzhou fiilen asi Zhang’ın elinde, nominal olarak Jin’in vassalı oldu.",
   "kaynak": "Ouyang Xiu, Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十八年正月，…趙將張文禮弒其君鎔，文禮來請命。二月，以文禮為鎮州兵馬留後。»; Zizhi tongjian, juan 271 (zh.wikisource.org/wiki/資治通鑑/卷271; okundu): «張文禮遣使告亂於晉王，且奉箋勸進，因求節鉞。…遣節度判官盧質承製授文禮成德留後。»",
   "gun": "921 (Tianyou 18), 1. ay (ay ilk günü; ganzhi yok)",
   "kesinlik": "ay",
   "ic_not": "Tianyou 18 (921) 1. ay: ay ilk günü seçildi (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 921-02-11); tam gün kaynakta yok. Künye t=0921-01-01 ise 0921-02-11’e (ya da öldürme günü bulunursa) düzeltilmeli.",
   "sinir_id": []
  },
- { "kimlik":"m-003493","toprak":true, 
+ { "kimlik":"m-003493", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Taiyuan sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Beş Hanedan))»","toprak":true, 
   "t": "0923-05-13",
   "devlet": "sonraki-tang-5hanedan",
   "taraflar": [
@@ -791,14 +791,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "ic_not_ham_d":"Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Pekin (Hanbalık) sahibi tang-jin-shatuo-prensligi → sonraki-tang-5hanedan) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Zhengding sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Bes Hanedan)) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Taiyuan sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Bes Hanedan))", "d": "Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Pekin (Hanbalık) sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Zhengding sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Taiyuan sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Beş Hanedan))",
+  "ic_not_ham_d":"Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Pekin (Hanbalık) sahibi tang-jin-shatuo-prensligi → sonraki-tang-5hanedan) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Zhengding sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Bes Hanedan)) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Taiyuan sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Bes Hanedan))", "d": "Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. (Pekin (Hanbalık) sahibi Jin (Li Keyong, Shatuo prensliği) → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu. ‖ Jin Kralı Li Cunxu Weizhou’da imparator ilan etti, devlet adını Tang koydu; Weizhou Doğu Başkent, Taiyuan Batı Başkent (sonra Kuzey Başkent), Zhenzhou Kuzey Başkent oldu.",
   "kaynak": "Xin Wudai shi, juan 5 «Tang benji» (zh.wikisource.org/wiki/新五代史/卷05; okundu): «同光元年…夏四月己巳，皇帝即位，大赦，改元，國號唐。…以魏州為東京，太原為西京，鎮州為北都。»",
   "gun": "923 (Tongguang 1), 4. ay, ganzhi 己巳 (Jülyen 923-05-13)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 4. ay 己巳 = 923-05-13 (Gregoryen 923-05-18).",
   "sinir_id": []
  },
- { "kimlik":"m-003497", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003497", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «nan’daki toprakları Sonraki Tang’a geçti. (Luoyang sahibi Sonraki Liang (Beş Hanedan) → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Xi'an (Chang'an) yerleşiminin sahibi Sonraki Liang iken Sonraki Tang oldu.»","toprak":true, 
   "t": "0923-11-19",
   "devlet": "sonraki-tang-5hanedan",
   "taraflar": [
@@ -817,14 +817,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Li Cunxu’nun Yunzhou’ya baskını, Zhongdu ve Caozhou’nun alınması ve Kaifeng’in düşmesiyle Sonraki Liang yıkıldı; son imparator Zhu Zhen bir gün önce (戊寅, 923-11-18) ölmüştü. Liang’ın Kaifeng, Luoyang ve Henan’daki toprakları Sonraki Tang’a geçti. (Jingzhou sahibi Sonraki Liang (Beş Hanedan) → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Li Cunxu’nun Yunzhou’ya baskını, Zhongdu ve Caozhou’nun alınması ve Kaifeng’in düşmesiyle Sonraki Liang yıkıldı; son imparator Zhu Zhen bir gün önce (戊寅, 923-11-18) ölmüştü. Liang’ın Kaifeng, Luoyang ve Henan’daki toprakları Sonraki Tang’a geçti. (Kaifeng sahibi Sonraki Liang (Beş Hanedan) → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Li Cunxu’nun Yunzhou’ya baskını, Zhongdu ve Caozhou’nun alınması ve Kaifeng’in düşmesiyle Sonraki Liang yıkıldı; son imparator Zhu Zhen bir gün önce (戊寅, 923-11-18) ölmüştü. Liang’ın Kaifeng, Luoyang ve Henan’daki toprakları Sonraki Tang’a geçti. (Luoyang sahibi Sonraki Liang (Beş Hanedan) → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Xi'an (Chang'an) yerleşiminin sahibi Sonraki Liang iken Sonraki Tang oldu.",
+  "d": "Li Cunxu’nun Yunzhou’ya baskını, Zhongdu ve Caozhou’nun alınması ve Kaifeng’in düşmesiyle Sonraki Liang yıkıldı; son imparator Zhu Zhen bir gün önce (戊寅, 923-11-18) ölmüştü. Liang’ın Kaifeng, Luoyang ve Henan’daki toprakları Sonraki Tang’a geçti. ‖ Li Cunxu’nun Yunzhou’ya baskını, Zhongdu ve Caozhou’nun alınması ve Kaifeng’in düşmesiyle Sonraki Liang yıkıldı; son imparator Zhu Zhen bir gün önce (戊寅, 923-11-18) ölmüştü. Liang’ın Kaifeng, Luoyang ve Henan’daki toprakları Sonraki Tang’a geçti. ‖ Li Cunxu’nun Yunzhou’ya baskını, Zhongdu ve Caozhou’nun alınması ve Kaifeng’in düşmesiyle Sonraki Liang yıkıldı; son imparator Zhu Zhen bir gün önce (戊寅, 923-11-18) ölmüştü. Liang’ın Kaifeng, Luoyang ve Henan’daki toprakları Sonraki Tang’a geçti. ‖ Xi'an (Chang'an): Sonraki Liang yönetimi sona erdi, Sonraki Tang yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 3 «Liang benji san» (zh.wikisource.org/wiki/新五代史/卷03; okundu): «戊寅，皇帝崩。梁亡。»; juan 5 «Tang benji» (zh.wikisource.org/wiki/新五代史/卷05; okundu): «冬十月壬申，如鄆州以襲梁。甲戌，取中都。丁丑，取曹州。己卯，滅梁。» ‖ Xin Wudai shi, juan 3 «Liang benji san» (zh.wikisource.org/wiki/新五代史/卷03; okundu): «戊寅，皇帝崩。梁亡。»; juan 5 «Tang benji» (zh.wikisource.org/wiki/新五代史/卷05; okundu): «冬十月壬申，如鄆州以襲梁。甲戌，取中都。丁丑，取曹州。己卯，滅梁。» ‖ bitiş: Xin Wudai shi, juan 7 «Tang Fei Di benji» (zh.wikisource.org/wiki/新五代史/卷07; okundu): «甲戌，契丹及晉人至于潞州。丁丑，至自河陽。辛巳，皇帝崩。〈年五十一，帝自焚死，晉高祖命葬其燼骨於徽陵域中。〉» | ABİ MERKEZ: Luoyang (hanedan başkenti zinciri; cin2/cin3 yamasındaki aynı devir günleri) — Xi'an (Chang'an)'ın bu hanedanların valiliğine bağlı olduğu varsayımı; şehir adıyla devir kaynağı okunmadı, yerel isyan/özerklik dönemleri ayrıca okunmadı (BEYANLI YAKLAŞIKLIK).",
   "gun": "923 (Longde 3 / Tongguang 1), 10. ay, ganzhi 己卯 (Jülyen 923-11-19)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 10. ay 己卯 = 923-11-19, 戊寅 = 923-11-18 (Gregoryen 923-11-24). Luoyang’a imparator girişi (11. ay 甲子) 924-01-03; Luoyang devri düşüşün ilk günü sayıldı (BEYANLI YAKLAŞIKLIK).",
   "sinir_id": []
  },
- { "kimlik":"m-003500","toprak":true, 
+ { "kimlik":"m-003500", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « gidip Zhuangzong’a bağlandı; Tang ona Nanping Kralı (南平王) unvanını verdi (925). Jingzhou Nanping/Jingnan’ın merkezi. (Jingzhou sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Nan Ping (Jingnan) Krallığı)»","toprak":true, 
   "t": "0924-01-01",
   "devlet": "nan-ping-jingnan",
   "taraflar": [
@@ -843,14 +843,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Liang’ın yıkılışından sonra Gao Jixing Luoyang’a gidip Zhuangzong’a bağlandı; Tang ona Nanping Kralı (南平王) unvanını verdi (925). Jingzhou Nanping/Jingnan’ın merkezi. (Jingzhou sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Nan Ping (Jingnan) Krallığı)",
+  "d": "Liang’ın yıkılışından sonra Gao Jixing Luoyang’a gidip Zhuangzong’a bağlandı; Tang ona Nanping Kralı (南平王) unvanını verdi (925). Jingzhou Nanping/Jingnan’ın merkezi.",
   "kaynak": "Xin Wudai shi, juan 69 (zh.wikisource.org/wiki/新五代史/卷69; okundu): «梁亡，唐莊宗入洛，下詔慰諭季興，…季興…朝于洛陽。…同光三年，封南平王。»",
   "ic_not_ham_gun":"924 (Tongguang 2) — Jingnan’ın Tang’a bağlanışı: 924 başı (künye f)", "gun": "924",
   "kesinlik": "yil",
   "ic_not": "Yıl: künye f=0924-01-01; kaynaktaki \"同光三年封南平王\" = 925. Nanping unvanı 925; dilim sınırı künyeyi izledi (BEYANLI).",
   "sinir_id": []
  },
- { "kimlik":"m-003520", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003520", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «u; Sichuan Sonraki Tang’a geçti. (Çengdu (Chengdu) sahibi Önceki Shu (Qian Shu) Krallığı → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Çengdu (Chengdu) yerleşiminin sahibi Önceki Shu iken Sonraki Tang oldu.»","toprak":true, 
   "t": "0925-12-08",
   "devlet": "sonraki-tang-5hanedan",
   "taraflar": [
@@ -869,14 +869,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "ic_not_ham_d":"Li Jiji ve Guo Chongtao komutasındaki Tang ordusu Chengdu’ya ilerlerken Önceki Shu imparatoru Wang Yan, Qiqiqiao’da (Yedi Li Köprüsü) teslim oldu; Sichuan Sonraki Tang’a geçti. (Çengdu (Chengdu) sahibi onceki-shu → sonraki-tang-5hanedan) ‖ Çengdu (Chengdu) yerleşiminin sahibi Önceki Shu iken Sonraki Tang oldu. Ayrıntı ve kaynak aşağıdadır.", "d": "Li Jiji ve Guo Chongtao komutasındaki Tang ordusu Chengdu’ya ilerlerken Önceki Shu imparatoru Wang Yan, Qiqiqiao’da (Yedi Li Köprüsü) teslim oldu; Sichuan Sonraki Tang’a geçti. (Çengdu (Chengdu) sahibi Önceki Shu (Qian Shu) Krallığı → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Çengdu (Chengdu) yerleşiminin sahibi Önceki Shu iken Sonraki Tang oldu.",
+  "ic_not_ham_d":"Li Jiji ve Guo Chongtao komutasındaki Tang ordusu Chengdu’ya ilerlerken Önceki Shu imparatoru Wang Yan, Qiqiqiao’da (Yedi Li Köprüsü) teslim oldu; Sichuan Sonraki Tang’a geçti. (Çengdu (Chengdu) sahibi onceki-shu → sonraki-tang-5hanedan) ‖ Çengdu (Chengdu) yerleşiminin sahibi Önceki Shu iken Sonraki Tang oldu. Ayrıntı ve kaynak aşağıdadır.", "d": "Li Jiji ve Guo Chongtao komutasındaki Tang ordusu Chengdu’ya ilerlerken Önceki Shu imparatoru Wang Yan, Qiqiqiao’da (Yedi Li Köprüsü) teslim oldu; Sichuan Sonraki Tang’a geçti. (Çengdu (Chengdu) sahibi Önceki Shu (Qian Shu) Krallığı → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Çengdu (Chengdu): Önceki Shu yönetimi sona erdi, Sonraki Tang yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十一月丁未，高麗遣使者來。己酉，王衍降。»; juan 63: «魏王繼岌至成都，衍君臣面縛輿櫬，出降于七里亭。» ‖ Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十一月丁未，高麗遣使者來。己酉，王衍降。»; juan 63: «魏王繼岌至成都，衍君臣面縛輿櫬，出降于七里亭。»; devir maddesi cin3’e ait (bu kümede kaynak okunmadı) — BEYANLI sınır. | DÜZELTME (kuyrukcin): cin2 diliminin t'si 934-01-01 (yıl düzeyi) idi, cin3 sonraki-shu diliminin f=934-03-16'sı ile arasında 74 günlük boşluk kalıyordu; t=934-03-16 yapıldı (Sima Guang ZZTJ 278: 「己巳，知祥卽皇帝位于成都」; cin3).", "ic_not_kaynak":"bitiş: Sonraki Shu künyesi f=0934-01-01 (cin3): Meng Zhixiang’ın Sonraki Shu’su",
   "gun": "925 (Tongguang 3), 11. ay, ganzhi 己酉 (Jülyen 925-12-08)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Tongguang 3 (925) 11. ay 己酉 = 925-12-08 (Gregoryen 925-12-13). Künye t=0925-01-01 ise 0925-12-08 olmalı.",
   "sinir_id": []
  },
- { "kimlik":"m-003626","toprak":true, 
+ { "kimlik":"m-003626", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «i Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan)) ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.»","toprak":true, 
   "t": "0936-11-28",
   "devlet": "liao-hanedani",
   "taraflar": [
@@ -896,14 +896,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "ic_not_ham_d":"Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu. (Pekin (Hanbalık) sahibi sonraki-tang-5hanedan → liao-hanedani) ‖ Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle imparator ilan edip devlet adını Jin koydu; kuruluş bildirisinde Youzhou (Pekin), Yunzhou (Datong) dahil On Altı Vilayet Kitan’a bırakıldı. (Taiyuan sahibi Sonraki Tang (Shatuo, Bes Hanedan) → Sonraki Jin (Shatuo, Bes Hanedan)) ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.", "d": "Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu. (Pekin (Hanbalık) sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Liao Hanedanı (Kitan / Hıtay)) ‖ Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle imparator ilan edip devlet adını Jin koydu; kuruluş bildirisinde Youzhou (Pekin), Yunzhou (Datong) dahil On Altı Vilayet Kitan’a bırakıldı. (Taiyuan sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan)) ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.",
+  "ic_not_ham_d":"Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu. (Pekin (Hanbalık) sahibi sonraki-tang-5hanedan → liao-hanedani) ‖ Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle imparator ilan edip devlet adını Jin koydu; kuruluş bildirisinde Youzhou (Pekin), Yunzhou (Datong) dahil On Altı Vilayet Kitan’a bırakıldı. (Taiyuan sahibi Sonraki Tang (Shatuo, Bes Hanedan) → Sonraki Jin (Shatuo, Bes Hanedan)) ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.", "d": "Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu. (Pekin (Hanbalık) sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Liao Hanedanı (Kitan / Hıtay)) ‖ Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle imparator ilan edip devlet adını Jin koydu; kuruluş bildirisinde Youzhou (Pekin), Yunzhou (Datong) dahil On Altı Vilayet Kitan’a bırakıldı. ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.",
   "kaynak": "Xin Wudai shi, juan 8 «Jin benji» (zh.wikisource.org/wiki/新五代史/卷08; okundu): «十一月丁酉，皇帝即位，…國號晉。以幽、涿、薊、檀、順、瀛、莫、蔚、朔、雲、應、新、媯、儒、武、寰州入于契丹。» ‖ Ouyang Xiu, Xin Wudai shi, juan 8 «Jin ben ji» (zh.wikisource.org/wiki/新五代史/卷08, okundu): 「十一月丁酉，皇帝即位，……國號晉。以幽、涿、薊、檀、順、瀛、莫、蔚、朔、雲、應、新、媯、儒、武、寰州入于契丹。」 · Ouyang Xiu, Xin Wudai shi, juan 7 «Tang Fei-di ben ji» (zh.wikisource.org/wiki/新五代史/卷07, okundu): 「丁酉，契丹立晉。閏月甲子，楊光遠殺張敬達，……辛巳，皇帝崩。〈年五十一，帝自焚死，晉高祖命葬其燼骨於徽陵域中。〉」",
   "gun": "936, 11. ay, ganzhi 丁酉 (Jülyen 936-11-28)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 11. ay 丁酉 = 936-11-28. Bildiri (936-11-28) devri başlatır; harita-belge teslimi Liao shi 4’e göre 938-11 (bkz. kronoloji). Devir günü Xin Wudai’yi izledi (BEYANLI: fiilî teslim 936–938 arası).",
   "sinir_id": []
  },
- { "kimlik":"m-003691", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003691", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «u aldı ve Wang ailesinin Min devletine son verdi; Fuzhou Güney Tang’ın eline geçti. (Fuzhou sahibi Min Krallığı → Güney Tang (Nan Tang) Krallığı) ‖ Fuzhou yerleşiminin sahibi Min iken Güney Tang oldu.»","toprak":true, 
   "t": "0945-01-01",
   "devlet": "min-krallik",
   "taraflar": [
@@ -922,14 +922,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Güney Tang ordusu Jianzhou’yu aldı ve Wang ailesinin Min devletine son verdi; Fuzhou Güney Tang’ın eline geçti. (Fuzhou sahibi Min Krallığı → Güney Tang (Nan Tang) Krallığı) ‖ Fuzhou yerleşiminin sahibi Min iken Güney Tang oldu.",
+  "d": "Güney Tang ordusu Jianzhou’yu aldı ve Wang ailesinin Min devletine son verdi; Fuzhou Güney Tang’ın eline geçti. ‖ Fuzhou: Min yönetimi sona erdi, Güney Tang yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 68 (zh.wikisource.org/wiki/新五代史/卷68; okundu): «〈晉開運三年丙午，南唐保大四年也。是歲，李景兵破建州，王氏滅。江南錄云：「保大三年，虜王氏之族，遷于金陵。」謬也。〉» ‖ Xin Wudai shi, juan 62 (zh.wikisource.org/wiki/新五代史/卷62): 「福州將李仁達殺王繼昌自稱留後，泉州將留從効亦殺其刺史黃紹頗，皆送款於文徽」 ; 「以延政為饒州節度使、李仁達為福州節度使、留從効為清源軍節度使」 (Güney Tang, Fuzhou'yu Li Rengda aracılığıyla nominal bağladı; yıl düzeyi) · BEYAN: Min'in dağılışı (cin2 t=945-01-01) sonrası Fuzhou'nun fiilî sahibi yerel komutan Li Rengda'dır; Güney Tang vasalliği BEYANLI YAKLAŞIKLIK. ‖ BİTİŞ: Wuyue'nin Fuzhou'yu alışı Xin Wudai shi 67'de (zh.wikisource.org/wiki/新五代史/卷67): 「…遂取福州而還，由是諸將皆服。佐立七年，襲封吳越國王…開運四年，佐卒」 — YIL KAYNAKTA YOK: en geç 開運四年 (947) Qian Zuo'nun ölümü; 947-01-01 üst sınır olarak yazıldı (kesinlik yil; ZZTJ 285-286 açılmadı).",
   "gun": "945/946 — kaynaklar çelişir (Xin Wudai 946, Jiangnan lu 945) — ay/gün yok",
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Xin Wudai 946 (Kaiyun 3 = Baoda 4), Jiangnan lu 945 (Baoda 3); Xin Wudai ikincisini \"yanlış\" der, yani 946. Künye t=0945-01-01. Seçim: künye (945) korundu; Fuzhou’nun fiilî Güney Tang’a geçişi Jianzhou’nun düşüşünden sonradır.",
   "sinir_id": []
  },
- { "kimlik":"m-003736", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003736", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « Tang ordusu Chu’yu ele geçirdi ve Ma ailesi Jinling’e götürüldü. (Changsha sahibi Chu (Ma Chu) Krallığı → Güney Tang (Nan Tang) Krallığı) ‖ Changsha yerleşiminin sahibi Chu (Ma) iken Güney Tang oldu.»","toprak":true, 
   "t": "0951-01-01",
   "devlet": "chu-ma",
   "taraflar": [
@@ -948,14 +948,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Ma ailesinin kardeş kavgasında Ma Xi’e Güney Tang’a bağlandı, Güney Tang ordusu Chu’yu ele geçirdi ve Ma ailesi Jinling’e götürüldü. (Changsha sahibi Chu (Ma Chu) Krallığı → Güney Tang (Nan Tang) Krallığı) ‖ Changsha yerleşiminin sahibi Chu (Ma) iken Güney Tang oldu.",
+  "d": "Ma ailesinin kardeş kavgasında Ma Xi’e Güney Tang’a bağlandı, Güney Tang ordusu Chu’yu ele geçirdi ve Ma ailesi Jinling’e götürüldü. ‖ Changsha: Chu (Ma) yönetimi sona erdi, Güney Tang yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 66 (zh.wikisource.org/wiki/新五代史/卷66; okundu): «〈殷自唐乾寧三年入湖南，至周廣順元年，凡五十七年，餘具年譜注。〉»; «希萼遂臣於李景，景冊封希萼楚王» ‖ Xin Wudai shi, juan 62 «Nan Tang shi jia» (zh.wikisource.org/wiki/新五代史/卷62): 「九年秋，楚人囚希萼於衡山，立其弟希崇，附于景，楚國大亂。景遣信州刺史邊鎬攻楚，破潭州，盡遷馬氏之族于金陵。…以邊鎬為湖南節度使」 (保大九年 = 951 sonbaharı; yıl düzeyi: cin2 chu-ma t=951-01-01 ile hizalı) ‖ BİTİŞ: 「十年，…楚人皆怨而叛，其將劉言攻邊鎬，鎬不能守，遯歸」 (952, yıl düzeyi).",
   "gun": "951 (Guangshun 1) — ay/gün yok",
   "kesinlik": "yil",
   "ic_not": "Guangshun 1 = 951; ay/gün kaynakta yok. Changsha’nın Güney Tang’dan sonraki zinciri (Wuping vd.) bu kümede yok.",
   "sinir_id": []
  },
- { "kimlik":"m-003810", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003810", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ti. Aynı yıl 9. ayda ailesiyle başkente gitti; Nanping kaldırıldı. (Jingzhou sahibi Nan Ping (Jingnan) Krallığı → Song Hanedanı (Çin)) ‖ Jingzhou yerleşiminin sahibi Nan Ping (Jingnan) iken Song oldu.»","toprak":true, 
   "t": "0963-01-01",
   "devlet": "nan-ping-jingnan",
   "taraflar": [
@@ -974,14 +974,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Song ordusu Hunan seferi için \"kent dışından geçiş\" sözüyle Jiangling’e vardı; öncü birlikler kente girdi, Gao Jichong valilik mührünü teslim etti. Aynı yıl 9. ayda ailesiyle başkente gitti; Nanping kaldırıldı. (Jingzhou sahibi Nan Ping (Jingnan) Krallığı → Song Hanedanı (Çin)) ‖ Jingzhou yerleşiminin sahibi Nan Ping (Jingnan) iken Song oldu.",
+  "d": "Song ordusu Hunan seferi için \"kent dışından geçiş\" sözüyle Jiangling’e vardı; öncü birlikler kente girdi, Gao Jichong valilik mührünü teslim etti. Aynı yıl 9. ayda ailesiyle başkente gitti; Nanping kaldırıldı. ‖ Jingzhou: Nan Ping (Jingnan) yönetimi sona erdi, Song yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 69 (zh.wikisource.org/wiki/新五代史/卷69; okundu): «建隆四年，太袓命慕容延釗等討之。延釗假道荊南，約以兵過城外。…前鋒遽入其城。繼冲…即詣延釗納牌印，…乾德元年，…九月，…率其將吏、宗族五百餘人朝于京師» ‖ cin2 nan-ping-jingnan bitişi 963-01-01 (Xin Wudai shi 69: Gao Jichong 963 teslim; yıl düzeyi) · Song'un Jingzhou (Jiangling fu) egemenliği Song shi 47'de «京湖宣撫…知江陵府» ifadeleriyle görülür ‖ BİTİŞ: Yuan shi, juan 8 (zh.wikisource.org/wiki/元史/卷008): 「丁未，阿里海牙遣郎中張鼎齎詔入江陵，宋…湖制置朱禩孫，湖北制置副使高達，京西湖北提刑青陽夢炎、李湜始出降」 ; 「阿里海牙入江陵，分道遣使招諭未下州郡」 (至元十二年 4. ay 丁未 = 1275-05-03 Jülyen) · Song shi, juan 47: 「戊申，京湖宣撫朱禩孫、湖北制置副使高達以江陵降，京湖北路相繼皆下」 (德祐元年 4. ay 戊申 = 1275-05-04; iki kaynak 1 gün farklı: Yuan shi esas).",
   "gun": "963 (Jianlong 4 = Qiande 1) — Song ordusunun Jingzhou’ya girişi (ay yok)",
   "kesinlik": "yil",
   "ic_not": "Jianlong 4 (963) = Qiande 1; ay/gün yok, YYYY-01-01 kuralı (devir 963’ün ilk yarısı).",
   "sinir_id": []
  },
- { "kimlik":"m-003891", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003891", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ve saray-hazineyi yaktırdı; Song’a teslim oldu. Güney Han kaldırıldı. (Kanton (Guangzhou) sahibi Güney Han (Nan Han) Krallığı → song) ‖ Kanton (Guangzhou) yerleşiminin sahibi Güney Han iken Song oldu.»","toprak":true, 
   "t": "0971-02-28",
   "devlet": "guney-han-10krallik",
   "taraflar": [
@@ -1000,7 +1000,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "ic_not_ham_d":"Pan Mei komutasındaki Song ordusu Maqi’de Güney Han savunmasını kırdı; Liu Chang önce elçi gönderdi, sonra savunma düzenlemeye kalktı ve saray-hazineyi yaktırdı; Song’a teslim oldu. Güney Han kaldırıldı. (Kanton (Guangzhou) sahibi guney-han-10krallik → song) ‖ Kanton (Guangzhou) yerleşiminin sahibi Güney Han iken Song oldu. Ayrıntı ve kaynak aşağıdadır.", "d": "Pan Mei komutasındaki Song ordusu Maqi’de Güney Han savunmasını kırdı; Liu Chang önce elçi gönderdi, sonra savunma düzenlemeye kalktı ve saray-hazineyi yaktırdı; Song’a teslim oldu. Güney Han kaldırıldı. (Kanton (Guangzhou) sahibi Güney Han (Nan Han) Krallığı → song) ‖ Kanton (Guangzhou) yerleşiminin sahibi Güney Han iken Song oldu.",
+  "ic_not_ham_d":"Pan Mei komutasındaki Song ordusu Maqi’de Güney Han savunmasını kırdı; Liu Chang önce elçi gönderdi, sonra savunma düzenlemeye kalktı ve saray-hazineyi yaktırdı; Song’a teslim oldu. Güney Han kaldırıldı. (Kanton (Guangzhou) sahibi guney-han-10krallik → song) ‖ Kanton (Guangzhou) yerleşiminin sahibi Güney Han iken Song oldu. Ayrıntı ve kaynak aşağıdadır.", "d": "Pan Mei komutasındaki Song ordusu Maqi’de Güney Han savunmasını kırdı; Liu Chang önce elçi gönderdi, sonra savunma düzenlemeye kalktı ve saray-hazineyi yaktırdı; Song’a teslim oldu. Güney Han kaldırıldı. (Kanton (Guangzhou) sahibi Güney Han (Nan Han) Krallığı → song) ‖ Kanton (Guangzhou): Güney Han yönetimi sona erdi, Song yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 65 (zh.wikisource.org/wiki/新五代史/卷65; okundu): «開寶四年正月，平英、雄二州，…二月，師度馬逕，鋹遣其右僕射蕭漼奉表降。…乃盡焚其府庫、宮殿。…師次白田，鋹素衣白馬以降。» ‖ cin2 guney-han bitişi 971-02-28 (Xin Wudai shi 65: 「開寶四年…二月，師度馬逕，鋹遣其右僕射蕭漼奉表降」; 「師次白田，鋹素衣白馬以降」) ‖ BİTİŞ: Song shi, juan 47 «Gong di ji» (zh.wikisource.org/wiki/宋史/卷047): 「閏月庚戌，王道夫棄廣州遁。壬戌，淩震遁。癸亥，大軍入廣州。」 (祥興元年 閏11. ay 癸亥: 閏11. ay ilk günü 庚戌 = 1278-12-16 Jülyen → 癸亥 = 1278-12-29) · BEYAN: 1276-1278 arasında Guangzhou birçok kez el değiştirdi (Song shi 47: 「六月丙子，雄飛入廣州」 景炎元年; 「壬子，趙溍入廣州」; 「十二月辛酉朔，趙溍棄廣州遁」; 景炎二年 「二月，大軍至廣州，縣人趙若岡以城降」; 「四月，…張鎮孫襲廣州取之」; 「十一月，塔出圍廣州。庚寅，張鎮孫以城降」; 祥興元年 「十五年正月，大軍夷廣州城」; 「三月…廣州都統淩震、轉運判官王道夫取廣州」) · Yuan shi 10: 「廣州張鎮孫叛，犯廣州」; son KALICI Yuan girişi 1278-12-29 alındı (BEYANLI YAKLAŞIKLIK; aradaki gidiş gelişler ayrı dilim yazılmadı).",
   "gun": "971 (Kaibao 4), 2. ay (ay ilk günü; Jülyen 971-02-28)",
   "kesinlik": "ay",
@@ -1086,7 +1086,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Tiansheng 6 = 1028; ay/gün yok. Künye t=1036-01-01: Ganzhou Uygur Krallığı’nın kendisi Ganzhou 1028’de düşünce sona ermiş sayılmalı (künye t 1028 olmalı; Gua-Sha-Su 1035/36 ayrı).",
   "sinir_id": []
  },
- { "kimlik":"m-004423","toprak":true, 
+ { "kimlik":"m-004423", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «hazhou (Dunhuang) ve Suzhou’yu alıp Guiyi Jun’a son verdi; Shazhou Dangxiang yönetimine geçti. (Dunhuang sahibi Guiyi Jun (Dunhuang/Shazhou Askerî Valiliği) → Xiazhou Dangxiang Yönetimi (Dingnan jun))»","toprak":true, 
   "t": "1036-01-01",
   "devlet": "xiazhou-dangxiang",
   "taraflar": [
@@ -1105,14 +1105,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Li Yuanhao Qinghai yönünde Tibetli Gusiluo’ya yönelirken Guazhou, Shazhou (Dunhuang) ve Suzhou’yu alıp Guiyi Jun’a son verdi; Shazhou Dangxiang yönetimine geçti. (Dunhuang sahibi Guiyi Jun (Dunhuang/Shazhou Askerî Valiliği) → Xiazhou Dangxiang Yönetimi (Dingnan jun))",
+  "d": "Li Yuanhao Qinghai yönünde Tibetli Gusiluo’ya yönelirken Guazhou, Shazhou (Dunhuang) ve Suzhou’yu alıp Guiyi Jun’a son verdi; Shazhou Dangxiang yönetimine geçti.",
   "kaynak": "Song shi, juan 485 (okundu; Jingyou 2 bölümü): «又攻青唐、安二、宗哥、帶星嶺諸城，…遂取瓜、沙、肅三州。»",
   "gun": "1035/1036 — kaynaklar çelişir (Song shi 485: Jingyou 2 = 1035) — ay yok",
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: Song shi 485 anlatıda bu fethi Jingyou 2 (1035) altında anar; künye t=1036-01-01 (Xu zizhi tongjian changbian 1036 verir, okunmadı). Seçim: künye (1036).",
   "sinir_id": []
  },
- { "kimlik":"m-004436", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-004436", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «evleti) ‖ Zhangye (Ganzhou) yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Batı Xia oldu. ‖ Dunhuang yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Batı Xia oldu.»","toprak":true, 
   "t": "1038-01-01",
   "devlet": "bati-xia",
   "taraflar": [
@@ -1132,14 +1132,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281",
    "zincir-basi"
   ],
-  "ic_not_ham_d":"Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. (Zhangye (Ganzhou) sahibi xiazhou-dangxiang → bati-xia) ‖ Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. (Dunhuang sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) → Batı Xia (Tangut) Devleti) ‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur. ‖ Zhangye (Ganzhou) yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Batı Xia oldu. Ayrıntı ve kaynak aşağıdadır. ‖ Dunhuang yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Batı Xia oldu. Ayrıntı ve kaynak aşağıdadır.", "d": "Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. (Zhangye (Ganzhou) sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) → Batı Xia (Tangut) Devleti) ‖ Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. (Dunhuang sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) → Batı Xia (Tangut) Devleti) ‖ Zhangye (Ganzhou) yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Batı Xia oldu. ‖ Dunhuang yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Batı Xia oldu.",
+  "ic_not_ham_d":"Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. (Zhangye (Ganzhou) sahibi xiazhou-dangxiang → bati-xia) ‖ Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. (Dunhuang sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) → Batı Xia (Tangut) Devleti) ‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur. ‖ Zhangye (Ganzhou) yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Batı Xia oldu. Ayrıntı ve kaynak aşağıdadır. ‖ Dunhuang yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Batı Xia oldu. Ayrıntı ve kaynak aşağıdadır.", "d": "Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. (Zhangye (Ganzhou) sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) → Batı Xia (Tangut) Devleti) ‖ Li Yuanhao altar kurdurup imparator ilan etti, devlet adını Büyük Xia koydu; Xiazhou Dangxiang yönetimi Batı Xia devletine dönüştü, Hexi (Ganzhou, Shazhou) Batı Xia’nın bir parçası oldu. ‖ Zhangye (Ganzhou): Xiazhou Dangxiang Yönetimi (Dingnan jun) yönetimi sona erdi, Batı Xia yönetimi başladı. ‖ Dunhuang: Xiazhou Dangxiang Yönetimi (Dingnan jun) yönetimi sona erdi, Batı Xia yönetimi başladı.",
   "kaynak": "Song shi, juan 485 (okundu): «宋寶元元年，…遂築壇受冊，即皇帝位，時年三十。»; «元昊既悉有夏、銀、綏、宥、靜、靈、鹽、會、勝、甘、涼、瓜、沙、肅» ‖ Tuotuo vd., Song shi, juan 485 «Waiguo 1: Xia guo shang» (zh.wikisource.org/wiki/宋史/卷485, okundu): 「乾興元年……明年，攻慶州柔遠砦，……德明城懷遠鎮為興州以居。」 · BEYAN: Xia devleti 1038'de ilan edildi; Xingzhou 1023'te Li Deming tarafından kuruldu (kronoloji maddesi) ‖ Song Lian vd., Yuan shi, juan 60 «Dili zhi 3» (zh.wikisource.org/wiki/元史/卷060): 「甘州路…」; Zhangye (Ganzhou) Xia tarafında: Yuan shi 60 «山丹州…宋初為夏國所有，置甘肅軍» · Song shi 485 (cin2 piece: Ganzhou 1028 alındı); Xia kuruluşu 1038 (cin2/cin3 xiazhou-dangxiang bitişi) ‖ BİTİŞ (YIL DÜZEYİ): Yuan shi, juan 1 (zh.wikisource.org/wiki/元史/卷001): 「二十一年〔丙戌〕春…夏，避暑於渾垂山。取甘、肅等州。」 (1226 yazı; gün/ay yok: YYYY-01-01 kuralı). ‖ Yuan shi, juan 60 «Dili zhi 3» (zh.wikisource.org/wiki/元史/卷060): 「沙州路，唐為沙州，又為燉煌郡。宋仍為沙州，景祐初，西夏陷瓜、沙、肅三州，盡得河西故地。金因之。元太祖二十二年，破其城以隸八都大王。」 (景祐初 = 1034-1038; cin2 xiazhou-dangxiang 1036-1038 ile Xia hâkimiyeti 1038 künyesine bağlanır; yıl düzeyi) ‖ BİTİŞ (YIL DÜZEYİ): 「元太祖二十二年，破其城以隸八都大王」 (1227; gün/ay yok: YYYY-01-01 kuralı; Batı Xia künye t=1227-01-01 ile aynı).", "ic_not_kaynak":"(künye f) | 1023-1038 sahibi künye genişletilince (bati-xia f) eklenmeli. kur=1023-01-01 (Xingzhou) önerilir.",
   "ic_not_ham_gun":"1038 (Baoyuan 1) — ay/gün yok (künye t/f=1038-01-01)", "gun": "1038 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "Baoyuan 1 = 1038; kaynak ay vermiyor (Song shi 485’te «築壇受冊»).",
   "sinir_id": []
  },
- { "kimlik":"m-005301", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-005301", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Dongjing ve çevre Jin’e geçti. Liao Liaoyang’ı kaybetti. (Liaoyang sahibi Liao Hanedanı (Kitan / Hıtay) → Jin Hanedanı (Jurchen, Kuzey Çin)) ‖ Liaoyang yerleşiminin sahibi Liao iken Jin (Curçen) oldu.»","toprak":true, 
   "t": "1116-06-12",
   "devlet": "liao-hanedani",
   "taraflar": [
@@ -1158,7 +1158,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Liao Dongjing’de (Liaoyang) ayaklanan Gao Yongchang Jin’den yardım istedi; Wanyan Wolu komutasındaki Jin ordusu Yongchang’ı yenip yakaladı, Dongjing ve çevre Jin’e geçti. Liao Liaoyang’ı kaybetti. (Liaoyang sahibi Liao Hanedanı (Kitan / Hıtay) → Jin Hanedanı (Jurchen, Kuzey Çin)) ‖ Liaoyang yerleşiminin sahibi Liao iken Jin (Curçen) oldu.",
+  "d": "Liao Dongjing’de (Liaoyang) ayaklanan Gao Yongchang Jin’den yardım istedi; Wanyan Wolu komutasındaki Jin ordusu Yongchang’ı yenip yakaladı, Dongjing ve çevre Jin’e geçti. Liao Liaoyang’ı kaybetti. ‖ Liaoyang: Liao yönetimi sona erdi, Jin (Curçen) yönetimi başladı.",
   "kaynak": "Jin shi, juan 2 «Taizu ben ji» (zh.wikisource.org/wiki/金史/卷2; açıldı, okundu): «閏月，高永昌據東京，使撻不野來求援。…五月，斡魯等敗永昌，撻不野擒永昌以獻，戮之于軍。東京州縣及南路系遼女直皆降。» ‖ Jin shi, juan 2 «Taizu ben ji» (zh.wikisource.org/wiki/金史/卷2): 「閏月，高永昌據東京，使撻不野來求援。…五月，斡魯等敗永昌，撻不野擒永昌以獻，戮之于軍。東京州縣及南路系遼女直皆降。」 (Shouguo 2 5. ay, ay ilk günü 1116-06-12 Jülyen) ‖ BİTİŞ: Jin shi, juan 14 «Xuanzong ji shang» (zh.wikisource.org/wiki/金史/卷14): 「冬十月丙戌朔，翰林侍…遼東賊蒲鮮萬奴僭號，改元天泰」 (貞祐三年 10. ay 丙戌朔 = 1215-10-24 Jülyen) · Yuan shi, juan 1: 「冬十月，金宣撫蒲鮮萬奴據遼東，僭稱天王，國號大真，改元天泰」.",
   "gun": "1116 (Shouguo 2), 5. ay (ay ilk günü; Jülyen 1116-06-12)",
   "kesinlik": "ay",
@@ -1291,7 +1291,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Üç ayrı kaynak yılı 937 verir (滇略, 讀史方輿紀要); süre çelişkisi künyede."
  },
- { "kimlik":"m-003640", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003640", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ının tahtı bırakmasının ardından Xu Gao (Li Bian) Jinling'de imparator ilan edilip ülke adını Tang koydu; Jinling Güney Tang başkenti oldu. ‖ Yangzhou yerleşiminin sahibi Yang Wu iken Güney Tang oldu.»","toprak":true, 
   "t": "0937-11-10",
   "devlet": "guney-tang",
   "taraflar": [
@@ -1310,7 +1310,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Wu hükümdarının tahtı bırakmasının ardından Xu Gao (Li Bian) Jinling'de imparator ilan edilip ülke adını Tang koydu; Jinling Güney Tang başkenti oldu. ‖ Yangzhou yerleşiminin sahibi Yang Wu iken Güney Tang oldu.",
+  "d": "Wu hükümdarının tahtı bırakmasının ardından Xu Gao (Li Bian) Jinling'de imparator ilan edilip ülke adını Tang koydu; Jinling Güney Tang başkenti oldu. ‖ Yangzhou: Yang Wu yönetimi sona erdi, Güney Tang yönetimi başladı.",
   "kaynak": "Sima Guang, Zizhi tongjian, juan 281 (zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷281, okundu): 「丙寅，吳主命江夏王璘奉璽綬于齊。……冬，十月，甲申，齊王誥卽皇帝位于金陵，大赦，改元昇元，國號唐。」 ‖ Xin Wudai shi, juan 62 (zh.wikisource.org/wiki/新五代史/卷62): 「十月，溥遣攝太尉楊璘傳位於昪，國號齊，改元昇元」 (937-11-10; cin3) ‖ BİTİŞ: Xin Wudai shi, juan 12 «Zhou Shizong ji» (zh.wikisource.org/wiki/新五代史/卷12): 「五年…三月壬午朔，如泰州。丁亥，復如揚州。…己亥，克淮南十有四州，以江為界。」 (顯德五年 3. ay 己亥 = 958-04-09 Jülyen; 3. ay 壬午朔 = 958-03-23) · BEYAN: 顯德三年(956) 「丙戌，取揚州」 (Zhou aldı) ve aynı yıl 「揚、光、舒、滁州復入于唐」 (Tang geri aldı) — kalıcı devir 958-04-09'a alındı.",
   "gun": "Tianfu 2. yıl 10. ay 甲申 günü",
   "kesinlik": "gun",
@@ -1318,7 +1318,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Mevcut künye iskeleti 0937-11-11 (kurulus) verir; ganzhi 甲申 = 937-11-10 (正月甲寅朔 = 937-02-13 hizası). Bir gün fark; atlas künyesi düzeltmesi önerilir.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 0937-11-10 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0937-11-15; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003709", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003709", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «isi atadı ve şehre Kitan, Xi ve Balhae birlikleri yerleşti. ‖ Xi'an (Chang'an) yerleşiminin sahibi Sonraki Jin iken Sonraki Han oldu. ‖ Zhengding yerleşiminin sahibi Sonraki Jin iken Sonraki Han oldu.»","toprak":true, 
   "t": "0947-01-10",
   "devlet": "liao-hanedani",
   "taraflar": [
@@ -1338,7 +1338,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Jin'den dönen general Zhang Yanze Kaifeng'e girip vali Sang Weihan'ı öldürdü ve Xin Wudai shi «Kitan Jin'i yok etti» diye kaydeder; Liao imparatorunun şehre girişi ZZ'ye göre 947-01-25. ‖ Jin'in yıkılması üzerine Kitan, eski başmühürdar Liu Xi'yi Luoyang valisi atadı ve şehre Kitan, Xi ve Balhae birlikleri yerleşti. ‖ Xi'an (Chang'an) yerleşiminin sahibi Sonraki Jin iken Sonraki Han oldu. ‖ Zhengding yerleşiminin sahibi Sonraki Jin iken Sonraki Han oldu.",
+  "d": "Jin'den dönen general Zhang Yanze Kaifeng'e girip vali Sang Weihan'ı öldürdü ve Xin Wudai shi «Kitan Jin'i yok etti» diye kaydeder; Liao imparatorunun şehre girişi ZZ'ye göre 947-01-25. ‖ Jin'in yıkılması üzerine Kitan, eski başmühürdar Liu Xi'yi Luoyang valisi atadı ve şehre Kitan, Xi ve Balhae birlikleri yerleşti. ‖ Xi'an (Chang'an): Sonraki Jin yönetimi sona erdi, Sonraki Han yönetimi başladı. ‖ Zhengding: Sonraki Jin yönetimi sona erdi, Sonraki Han yönetimi başladı.",
   "kaynak": "Ouyang Xiu, Xin Wudai shi, juan 9 «Jin Chu-di ben ji» (zh.wikisource.org/wiki/新五代史/卷09, okundu): 「十二月己未，……壬戌，奉國都指揮使王清及契丹戰于滹沱，敗績，死之。杜威、李守貞、張彥澤以其軍叛降于契丹。……壬申，張彥澤犯京師，殺開封尹桑維翰。契丹滅晉。」 · Sima Guang, Zizhi tongjian, juan 286 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷286, okundu): 「春，正月，丁亥朔，百官遙辭晉主於城北，……迎契丹主，伏路側請罪。」 ‖ Sima Guang, Zizhi tongjian, juan 286 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷286, okundu): 「契丹主以前燕京留守劉晞爲西京留守」; 「契丹遣契丹將述軋、……奚王拽剌、……勃海將高謨翰戍洛陽」 · Ouyang Xiu, Xin Wudai shi, juan 9 «Jin Chu-di ben ji» (zh.wikisource.org/wiki/新五代史/卷09, okundu): 「十二月己未，……壬戌，奉國都指揮使王清及契丹戰于滹沱，敗績，死之。杜威、李守貞、張彥澤以其軍叛降于契丹。……壬申，張彥澤犯京師，殺開封尹桑維翰。契丹滅晉。」 ‖ Sima Guang, Zizhi tongjian, juan 287 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷287, okundu): 「丙辰，帝至洛陽，入居宮中；汴州百官奉表來迎。」 · BEYAN: ZZ 287: 「是日，劉晞棄洛陽，奔大梁」 (6. ay, Liu Xi'nin ayrılış günü ayrıca belirtilmedi). | ABİ MERKEZ: Luoyang (hanedan başkenti zinciri; cin2/cin3 yamasındaki aynı devir günleri) — Xi'an (Chang'an)'ın bu hanedanların valiliğine bağlı olduğu varsayımı; şehir adıyla devir kaynağı okunmadı, yerel isyan/özerklik dönemleri ayrıca okunmadı (BEYANLI YAKLAŞIKLIK). | BEYAN: 947-01-10→947-06-23 Liao işgal aralığı Xi'an (Chang'an) için okunmadı; Han'a bağlandı (Han ilanı: Xin Wudai shi 10 «辛未，皇帝即位，稱天福十二年»; Han'ın başkente girişi 947-06-23). ‖ Sima Guang, Zizhi tongjian, juan 287 (Hu Sanxing notlu; zh.wikisource.org/wiki/資治通鑒_(胡三省音注)/卷287, okundu): 「丙辰，帝至洛陽，入居宮中；汴州百官奉表來迎。」 · BEYAN: ZZ 287: 「是日，劉晞棄洛陽，奔大梁」 (6. ay, Liu Xi'nin ayrılış günü ayrıca belirtilmedi). | ABİ MERKEZ: Luoyang (hanedan başkenti zinciri; cin2/cin3 yamasındaki aynı devir günleri) — Zhengding'ın bu hanedanların valiliğine bağlı olduğu varsayımı; şehir adıyla devir kaynağı okunmadı, yerel isyan/özerklik dönemleri ayrıca okunmadı (BEYANLI YAKLAŞIKLIK). | BEYAN: 947-01-10→947-06-23 Liao işgal aralığı Zhengding için okunmadı; Han'a bağlandı (Han ilanı: Xin Wudai shi 10 «辛未，皇帝即位，稱天福十二年»; Han'ın başkente girişi 947-06-23).",
   "gun": "Kaiyun 3. yıl 12. ay 壬申 günü",
   "kesinlik": "gun",
@@ -1427,7 +1427,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Kitan'ın atadığı vali Xiao Han, kukla Li Congyi'yi bırakıp çekildi (ZZ 287); Xin Wudai 10: 「六月丙辰，次河陽，殺李從益及其母于京師」. Şehrin Han'a geçişi Han imparatorunun şehre girdiği gün (甲子) sayıldı; Xiao Han'ın ayrılış günü ayrıca verilmedi.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲子 → Jülyen 0947-07-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0947-07-06; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003742", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003742", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Sonraki Zhou'nun kuruluşuyla Luoyang de Zhou'ya bağlandı. ‖ Xi'an (Chang'an) yerleşiminin sahibi Sonraki Han iken Sonraki Zhou oldu. ‖ Zhengding yerleşiminin sahibi Sonraki Han iken Sonraki Zhou oldu.»","toprak":true, 
   "t": "0951-02-13",
   "devlet": "sonraki-zhou-5hanedan",
   "taraflar": [
@@ -1446,7 +1446,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Ordunun desteğiyle Guo Wei tahta çıkıp ülke adını Zhou koydu; Kaifeng Sonraki Han'dan Sonraki Zhou'ya geçti. ‖ Sonraki Zhou'nun kuruluşuyla Luoyang de Zhou'ya bağlandı. ‖ Xi'an (Chang'an) yerleşiminin sahibi Sonraki Han iken Sonraki Zhou oldu. ‖ Zhengding yerleşiminin sahibi Sonraki Han iken Sonraki Zhou oldu.",
+  "d": "Ordunun desteğiyle Guo Wei tahta çıkıp ülke adını Zhou koydu; Kaifeng Sonraki Han'dan Sonraki Zhou'ya geçti. ‖ Sonraki Zhou'nun kuruluşuyla Luoyang de Zhou'ya bağlandı. ‖ Xi'an (Chang'an): Sonraki Han yönetimi sona erdi, Sonraki Zhou yönetimi başladı. ‖ Zhengding: Sonraki Han yönetimi sona erdi, Sonraki Zhou yönetimi başladı.",
   "kaynak": "Ouyang Xiu, Xin Wudai shi, juan 11 «Zhou ben ji» (zh.wikisource.org/wiki/新五代史/卷11, okundu): 「廣順元年春正月丁卯，皇帝即位，大赦，改元，國號周。……戊寅，漢劉崇自立于太原。」 ‖ Ouyang Xiu, Xin Wudai shi, juan 11 «Zhou ben ji» (zh.wikisource.org/wiki/新五代史/卷11, okundu): 「廣順元年春正月丁卯，皇帝即位，大赦，改元，國號周。……戊寅，漢劉崇自立于太原。」 · BEYAN: BEYANLI YAKLAŞIKLIK (ABİ MERKEZ: Kaifeng): Luoyang'ın kendi teslim günü kaynakta ayrı değil. | ABİ MERKEZ: Luoyang (hanedan başkenti zinciri; cin2/cin3 yamasındaki aynı devir günleri) — Xi'an (Chang'an)'ın bu hanedanların valiliğine bağlı olduğu varsayımı; şehir adıyla devir kaynağı okunmadı, yerel isyan/özerklik dönemleri ayrıca okunmadı (BEYANLI YAKLAŞIKLIK). ‖ Ouyang Xiu, Xin Wudai shi, juan 11 «Zhou ben ji» (zh.wikisource.org/wiki/新五代史/卷11, okundu): 「廣順元年春正月丁卯，皇帝即位，大赦，改元，國號周。……戊寅，漢劉崇自立于太原。」 · BEYAN: BEYANLI YAKLAŞIKLIK (ABİ MERKEZ: Kaifeng): Luoyang'ın kendi teslim günü kaynakta ayrı değil. | ABİ MERKEZ: Luoyang (hanedan başkenti zinciri; cin2/cin3 yamasındaki aynı devir günleri) — Zhengding'ın bu hanedanların valiliğine bağlı olduğu varsayımı; şehir adıyla devir kaynağı okunmadı, yerel isyan/özerklik dönemleri ayrıca okunmadı (BEYANLI YAKLAŞIKLIK).",
   "gun": "Guangshun 1. yıl 1. ay 丁卯 günü",
   "kesinlik": "gun",
@@ -1480,7 +1480,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Künye f=0951-02-24 ile örtüşür.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 戊寅 → Jülyen 0951-02-24 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0951-03-01; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003784", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003784", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « Zhou iken Song oldu. ‖ Yangzhou yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Changsha yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Luoyang yerleşiminin sahibi Sonraki Zhou iken Song oldu.»","toprak":true, 
   "t": "0960-02-04",
   "devlet": "song",
   "taraflar": [
@@ -1501,7 +1501,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Zhou imparatorunun tahttan çekilmesinin ertesi günü Zhao Kuangyin genel af çıkarıp ülke adını Song koydu; başkent Kaifeng Song'un oldu. ‖ Leshou yerleşiminin sahibi boşluk (sahipsiz) iken Song Hanedanı (Çin) oldu. ‖ Zhao Kuangyin Song'u ilan ettiğinde Luoyang (Batı Başkent) Zhou'dan Song'a geçti. ‖ Xi'an (Chang'an) yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Zhengding yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Yangzhou yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Changsha yerleşiminin sahibi Sonraki Zhou iken Song oldu. ‖ Luoyang yerleşiminin sahibi Sonraki Zhou iken Song oldu.",
+  "d": "Zhou imparatorunun tahttan çekilmesinin ertesi günü Zhao Kuangyin genel af çıkarıp ülke adını Song koydu; başkent Kaifeng Song'un oldu. ‖ Leshou: boşluk (sahipsiz) yönetimi sona erdi, Song Hanedanı (Çin) yönetimi başladı. ‖ Zhao Kuangyin Song'u ilan ettiğinde Luoyang (Batı Başkent) Zhou'dan Song'a geçti. ‖ Xi'an (Chang'an): Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Zhengding: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Yangzhou: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Changsha: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı. ‖ Luoyang: Sonraki Zhou yönetimi sona erdi, Song yönetimi başladı.",
   "kaynak": "Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001, okundu): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Ouyang Xiu, Xin Wudai shi, juan 12 «Zhou Gong-di ben ji» (zh.wikisource.org/wiki/新五代史/卷12, okundu): 「七年春正月甲辰，遜于位。宋興。」 ‖ Takvim: 乙巳 (Song shi) → Jülyen 0960-02-04 | Song shi j.1 «Taizu 1» (zh.wikisource.org/wiki/宋史/卷001; açıldı, okundu): «建隆元年 春正月乙巳，大赦，改元，定有天下之號曰宋。»; Song shi j.86 «Dili 2» (zh.wikisource.org/wiki/宋史/卷086; açıldı, okundu), 河間府: «樂壽，望。至道三年，自深州來隸。» (Leshou Song idaresinde: önce Shen zhou’ya, 997’den Hejian fu’ya bağlı) | BEYANLI YAKLAŞIKLIK: Hejian çevresi Song–Liao sınırının Song tarafında; Leshou’ya özgü 960’taki devir günü yok, Song’un ilan günü işaret. ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001, okundu): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) ‖ BİTİŞ: Tuotuo vd., Jin shi, juan 3 «Taizong ji» (zh.wikisource.org/wiki/金史/卷3): 「十月丙子朔，京兆府降。」 (天會七年 10. ay 丙子朔 = 1129-11-14 Jülyen); önceki giriş: 「宗翰復遣婁室攻下同、華、京兆、鳳翔，擒宋經制使傅亮。」 (天會六年 2. ay) — BEYAN: 1128'deki ilk fetih ile 1129-10 'teslim' arasındaki Song geri alımı kaynakta ayrıca okunmadı; kalıcı Jin devri 1129-11-14. Song'un Chang'an (Yongxing jun lu / Jingzhao fu) egemenliği Song shi coğrafya bölümünden okunmadı (Song shi 87; açılmadı) — Jin shi'nin 'Song valisi Fu Liang esir' ifadesi Song egemenliğini dolaylı teyit eder. ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) ‖ BİTİŞ: Jin shi, juan 3 (zh.wikisource.org/wiki/金史/卷3): 「辛未，宗望破…克真定，殺其守李邈。」 (天會四年 9. ay 辛未 = 1126-09-26 Jülyen; 『克真定』; metindeki 井陘 sentence'ı «辛未，宗望破宋…師閔于井陘，取天威軍»). Song egemenliği (Zhending fu / Hebei) bu kümede Song shi coğrafyasından okunmadı. ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) ‖ BİTİŞ: Yuan shi, juan 9 «Shizu ji 6» (zh.wikisource.org/wiki/元史/卷009): 「秋七月乙未，行中書省…乙巳，朱煥以揚州降」 (至元十三年 7. ay 乙巳 = 1276-08-23 Jülyen) ; 「乙亥，斬宋淮東制置使李庭芝、都統姜才于揚州市」. Song egemenliği (Yangzhou, Huainan) Song shi 47'de 「庚午，大元兵至揚子橋，揚州都撥發官雷大震出戰死」 (德祐元年 4. ay) gibi ifadelerden dolaylı görülür; Song shi coğrafya bölümü açılmadı. ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) · Xin Wudai shi 66: 「建隆三年，行逢病，…行逢卒，子保權立。」 (Zhou Xingfeng 962 ölümü; Song idaresi 963'te tamamlanır — Song shi 483; açılmadı) ‖ BİTİŞ: Song shi, juan 47 (zh.wikisource.org/wiki/宋史/卷047): 「德祐二年春正月丁卯朔，大元兵自元年十月圍潭州，湖南安撫兼知州李芾拒守三月，大小戰數十合，力盡將破，芾闔門死」 · Yuan shi, juan 9: 「十三年春正月丁卯朔，克潭州，宋安撫使李芾盡室自焚死」 (至元十三年 1. ay 丁卯 = 1276-01-18 Jülyen; iki kaynak aynı gün). ‖ Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource.org/wiki/宋史/卷001): 「建隆元年春正月乙巳，大赦，改元，定有天下之號曰宋。」 · Xin Wudai shi, juan 12: 「七年春正月甲辰，遜于位。宋興。」 (Song'un kuruluşu 960-02-04; Zhou çocuk imparatorunun feragati 960-02-03 BEYANI: Kaifeng yamasıyla aynı) ‖ BİTİŞ: Tuotuo vd., Jin shi, juan 3 «Taizong ji» (zh.wikisource.org/wiki/金史/卷3): 「十一月甲子，宗翰自太原趨汴。…乙亥，宗翰克隆德府。活女渡盟津。西京、永安軍、鄭州皆降。」 (天會四年 11. ay 乙亥 = 1126-11-29 Jülyen; 『西京』 = Song Xijing/Henan fu = Luoyang; 乙亥–庚辰 arası 1126-11-29..12-04 ±5 gün belirsizlik) · BEYAN: Jin shi 3 (天會六年 2. ay) 「遷洛陽、襄陽、穎昌、汝、鄭、均、房、唐、鄧、陳、蔡之民于河北」 — 1127-1128 Song/Jin aralığı ve Qi (Liu Yu, 1130-1137) dönemi Jin'e yazıldı; da-qi-liu-yu kimliği atlas'ta yok — BEYANLI YAKLAŞIKLIK.", "ic_not_kaynak":"(cin3 künyesinde)",
   "gun": "Jianlong 1. yıl 1. ay 乙巳 günü",
   "kesinlik": "gun",
@@ -1509,7 +1509,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Zhou çocuk imparatorunun feragati 960-02-03 (甲辰).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙巳 → Jülyen 0960-02-04 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0960-02-09; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003837", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003837", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Song ordusu 66 günlük seferin sonunda Chengdu'yu aldı; Meng Chang teslim yazısını gönderdi ve Sichuan Song'a bağlandı. ‖ Çengdu (Chengdu) yerleşiminin sahibi Sonraki Shu iken Song oldu.»","toprak":true, 
   "t": "0965-02-17",
   "devlet": "song",
   "taraflar": [
@@ -1528,14 +1528,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Song ordusu 66 günlük seferin sonunda Chengdu'yu aldı; Meng Chang teslim yazısını gönderdi ve Sichuan Song'a bağlandı. ‖ Çengdu (Chengdu) yerleşiminin sahibi Sonraki Shu iken Song oldu.",
+  "d": "Song ordusu 66 günlük seferin sonunda Chengdu'yu aldı; Meng Chang teslim yazısını gönderdi ve Sichuan Song'a bağlandı. ‖ Çengdu (Chengdu): Sonraki Shu yönetimi sona erdi, Song yönetimi başladı.",
   "kaynak": "Tuotuo vd., Song shi, juan 2 «Taizu ben ji 2» (zh.wikisource.org/wiki/宋史/卷002, okundu): 「乾德三年春正月癸酉朔……甲戌，王全斌克劍門，……乙酉，蜀主孟昶降。得州四十五、縣一百九十八、户五十三萬四千三十有九。」 ‖ cin3 sonraki-shu bitişi 965-02-17 (Song Chengdu'yu aldı; Song shi 2) ‖ BİTİŞ (AY DÜZEYİ): Song Lian vd., Yuan shi, juan 2 «Taizong ji» (zh.wikisource.org/wiki/元史/卷002): 「冬十月，闊端入成都。」 (太宗八年丙申 = 1236; 10. ay ilk günü 1236-10-31 Jülyen) · BEYAN: Song shi 42: 「戊寅，復成都府」 (端平三年 11. ay = 1236-12-24 Jülyen civarı: Song geri aldı) ve sonraki yeniden düşüş (Song shi 43: 「大元兵入蜀，權成都府馮有碩…死於官守」) tek bir kalıcı gün olarak okunamadı; Yuan shi 3 (憲宗八年 = 1258): 「宋四川制置使蒲澤之攻成都」 ve 「都元帥紐隣留密里火者、劉黑馬等守成都」, Song shi 44 (寶祐六年): 「蜀中將帥雖未克復成都」 — 1258'de Chengdu'nun Moğol elinde olduğu kesin; devir günü olarak 1236 giriş ayı alındı (BEYANLI YAKLAŞIKLIK; 1236-12 Song geri alımı ve 1239 civarı yeniden Moğol fethi atlandı).",
   "gun": "Qiande 3. yıl 1. ay 乙酉 günü",
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙酉 → Jülyen 0965-02-17 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0965-02-22; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003919", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003919", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Song generali Cao Bin Shengzhou'yu (Jinling/Nanjing) aldı ve Güney Tang hükümdarı Li Yu'yu esir etti. ‖ Nanking (Nanjing) yerleşiminin sahibi Güney Tang iken Song oldu.»","toprak":true, 
   "t": "0976-01-01",
   "devlet": "song",
   "taraflar": [
@@ -1554,7 +1554,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Song generali Cao Bin Shengzhou'yu (Jinling/Nanjing) aldı ve Güney Tang hükümdarı Li Yu'yu esir etti. ‖ Nanking (Nanjing) yerleşiminin sahibi Güney Tang iken Song oldu.",
+  "d": "Song generali Cao Bin Shengzhou'yu (Jinling/Nanjing) aldı ve Güney Tang hükümdarı Li Yu'yu esir etti. ‖ Nanking (Nanjing): Güney Tang yönetimi sona erdi, Song yönetimi başladı.",
   "kaynak": "Tuotuo vd., Song shi, juan 3 «Taizu ben ji 3» (zh.wikisource.org/wiki/宋史/卷003, okundu): 「冬十月己亥朔……十一月辛未，……乙未，曹彬克昇州，俘其國主煜，江南平，凡得州十九、軍三、縣一百八十、戶六十五萬五千六十。」 ‖ cin3 guney-tang bitişi 976-01-01 (yıl düzeyi; Song, Jinling'i 975-976 kışında aldı) ‖ BİTİŞ: Song Lian vd., Yuan shi, juan 8 «Shizu ji 5» (zh.wikisource.org/wiki/元史/卷008): 「庚午，大軍次建康府，宋沿江制置使趙溍南走，都統、權兵馬司事徐王榮、翁福、茅世雄等及鎮軍曹旺以城降」 (至元十二年 2. ay 庚午 = 1275-03-27 Jülyen) · Song shi, juan 47: 「癸酉，都統徐旺榮迎大元兵入建康府」 (德祐元年 3. ay 癸酉 ≈ 1275-03-30; iki kaynak 3 gün farkı: Yuan shi esas alındı).",
   "gun": "Kaibao 8. yıl 11. ay 乙未 günü",
   "kesinlik": "gun",
@@ -1562,7 +1562,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Künye t=975-01-01 bir yıl erken (bkz. kronoloji maddesi).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0976-01-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0976-01-06; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003941", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003941", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Wuyue kralı Qian Chu 13 vilayeti Song'a sundu; Wuyue başkenti Hangzhou Song'a geçti. ‖ Fuzhou yerleşiminin sahibi Wuyue iken Song oldu.»","toprak":true, 
   "t": "0978-06-09",
   "devlet": "song",
   "taraflar": [
@@ -1581,7 +1581,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Wuyue kralı Qian Chu 13 vilayeti Song'a sundu; Wuyue başkenti Hangzhou Song'a geçti. ‖ Fuzhou yerleşiminin sahibi Wuyue iken Song oldu.",
+  "d": "Wuyue kralı Qian Chu 13 vilayeti Song'a sundu; Wuyue başkenti Hangzhou Song'a geçti. ‖ Fuzhou: Wuyue yönetimi sona erdi, Song yönetimi başladı.",
   "kaynak": "Tuotuo vd., Song shi, juan 4 «Taizong ben ji 1» (zh.wikisource.org/wiki/宋史/卷004, okundu): 「夏四月乙卯朔……五月乙酉，赦漳、泉，仍給復一年。錢俶獻其兩浙諸州，凡得州十三、軍一、縣八十六、戶五十五萬六百八十、兵一十一萬五千三十六。」 ‖ Song shi, juan 4 (zh.wikisource.org/wiki/宋史/卷004): 「五月乙酉，…錢俶獻其兩浙諸州」 (978-06-09; Fuzhou Hangzhou'dan devralındı, BEYANLI YAKLAŞIKLIK) ‖ BİTİŞ: Song shi, juan 47 «Gong di ji» (zh.wikisource.org/wiki/宋史/卷047): 「十有一月…癸丑，大軍至福安府，知府王剛中以城降」 (景炎元年 11. ay 癸丑 = 1276-12-29 Jülyen) · BEYAN: 景炎元年 5. ay Duanzong'un Fuzhou'da tahta çıkışı (「宜中等乃立昰于福州，以爲宋主，改元景炎…改福州爲福安府」) Song hanedanı içinde; 景炎二年 (1277) 7-9. ay Song/Yuan gidiş gelişleri («九月…也的迷失將兵復取邵武，入福州») tek kalıcı gün vermiyor; 1276-12-29 devri esas.",
   "gun": "Taiping Xingguo 3. yıl 5. ay 乙酉 günü",
   "kesinlik": "gun",
@@ -1616,7 +1616,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Eski şehir 979-06-15'te yakıldı; atlas noktası bugünkü Taiyuan (Yangqu yakını).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 0979-06-03 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0979-06-08; 1582 öncesi gün Jülyen kalır"
  },
- { kimlik:"m-006766", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» · «Ayrıntı ve kaynak aşağıdadır.» · «‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true,  odak_yer:["Karaşar (Yanqi)","Andican"],
+ { kimlik:"m-006766", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» · «Ayrıntı ve kaynak aşağıdadır.» · «‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «an'ın son seferinde Batı Xia hükümdarı Li Xian altıncı ayda teslim oldu; başkent Zhongxing/Xingqing Moğol İmparatorluğu'na geçti. ‖ Dunhuang yerleşiminin sahibi Batı Xia iken Moğol İmparatorluğu oldu.»","toprak":true,  odak_yer:["Karaşar (Yanqi)","Andican"],
   "t": "1227-01-01",
   "devlet": "cagatay",
   "taraflar": [
@@ -1637,7 +1637,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281",
    "zincir-basi"
   ],
-  "d": "Karaşar (Yanqi) yerleşiminin sahibi Moğol İmparatorluğu iken Çağatay Hanlığı oldu. ‖ Kuça (Kuqa) yerleşiminin sahibi Moğol İmparatorluğu iken Çağatay Hanlığı oldu. ‖ Cizzah yerleşiminin sahibi Moğol İmparatorluğu iken Çağatay Hanlığı oldu. ‖ Hotan yerleşiminin sahibi Moğol İmparatorluğu iken Çağatay Hanlığı oldu. ‖ Endican Çağatay Hanlığı egemenliğine geçti: Cengiz Han ulusunu paylaştırdı; Fergana/Mâverâünnehir Çağatay payına düştü (1227). ‖ Hokand Çağatay Hanlığı egemenliğine geçti: Cengiz Han ulusunu paylaştırdı; Fergana/Mâverâünnehir Çağatay payına düştü (1227). ‖ Cengiz Han'ın son seferinde Batı Xia hükümdarı Li Xian altıncı ayda teslim oldu; başkent Zhongxing/Xingqing Moğol İmparatorluğu'na geçti. ‖ Dunhuang yerleşiminin sahibi Batı Xia iken Moğol İmparatorluğu oldu.",
+  "d": "Karaşar (Yanqi): Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Kuça (Kuqa): Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Cizzah: Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Hotan: Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Endican Çağatay Hanlığı egemenliğine geçti: Cengiz Han ulusunu paylaştırdı; Fergana/Mâverâünnehir Çağatay payına düştü (1227). ‖ Hokand Çağatay Hanlığı egemenliğine geçti: Cengiz Han ulusunu paylaştırdı; Fergana/Mâverâünnehir Çağatay payına düştü (1227). ‖ Cengiz Han'ın son seferinde Batı Xia hükümdarı Li Xian altıncı ayda teslim oldu; başkent Zhongxing/Xingqing Moğol İmparatorluğu'na geçti. ‖ Dunhuang: Batı Xia yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi (22.10.2026'da okundu): «1227-1370 yılları arasında Mâverâünnehir, Yedisu ve Doğu Türkistan’da hüküm süren bir hânedan.» | BEYANLI YAKLAŞIKLIK: Karaşar adı geçmez; Doğu Türkistan Çağatay payı. Mevcut zincir cagatay 1281-01-01. ‖ TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi (22.10.2026'da okundu): «1227-1370 yılları arasında Mâverâünnehir, Yedisu ve Doğu Türkistan’da hüküm süren bir hânedan.» | BEYANLI YAKLAŞIKLIK: Kuça adı geçmez. Mevcut zincir cagatay 1281-01-01. ‖ TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi (22.10.2026'da okundu): «1227-1370 yılları arasında Mâverâünnehir, Yedisu ve Doğu Türkistan’da hüküm süren bir hânedan.» | BEYANLI YAKLAŞIKLIK (Üsrûşene adı geçmez; Mâverâünnehir Çağatay payı). Mevcut zincir cagatay 1281-01-01 ile sürekli. ‖ TDV İslâm Ansiklopedisi, «Kâşgar» md., https://islamansiklopedisi.org.tr/kasgar (22.10.2026'da okundu): «Cengiz Han, Moğol töresince ülkesini oğulları arasında taksim edince Kâşgar Çağatay Han’ın payına düştü (1227).» | TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «Kubilay ile Çağatay Hükümdarı Barak Han arasındaki mücadeleler sırasında Hoten Çağatay kuvvetlerince yağmalandı (1266).» | BEYANLI YAKLAŞIKLIK: Hoten adıyla Çağatay payı yalnız Kâşgar için okunur; Hoten 1227-1270 arası Çağatay ve Moğol Büyük Han (Mahmud Yalavaç bölgesi) arasında gidip geldi. ‖ TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi: «1227-1370 yılları arasında Mâverâünnehir, Yedisu ve Doğu Türkistan’da hüküm süren bir hânedan.» · TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Çağatay ulusu XIV. yüzyılda batı ve doğu olarak iki düşman cepheye ayrılınca Fergana bu iki devlet arasında bölüşülemedi» | BEYAN: Fergana'nın Çağatay payına düştüğü TDV Fergana'da açıkça yazılmaz (Mâverâünnehir genel cümlesi; TDV Kâşgar Çağatay payı 1227); Mahmud-Mesud Yalvaç valiliği (Çağatay adına) TDV Fergana, Mâverâünnehir hâkimi Mesud Yalvaç Algu devri TDV Çağatay. | BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi: «1227-1370 yılları arasında Mâverâünnehir, Yedisu ve Doğu Türkistan’da hüküm süren bir hânedan.» · TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Çağatay ulusu XIV. yüzyılda batı ve doğu olarak iki düşman cepheye ayrılınca Fergana bu iki devlet arasında bölüşülemedi» | BEYAN: Fergana'nın Çağatay payına düştüğü TDV Fergana'da açıkça yazılmaz (Mâverâünnehir genel cümlesi; TDV Kâşgar Çağatay payı 1227); Mahmud-Mesud Yalvaç valiliği (Çağatay adına) TDV Fergana, Mâverâünnehir hâkimi Mesud Yalvaç Algu devri TDV Çağatay. | BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi: «1227-1370 yılları arasında Mâverâünnehir, Yedisu ve Doğu Türkistan’da hüküm süren bir hânedan.» · «Çünkü Almalığ devletin kuruluşundan beri başşehirdi.» (İbn Battûta'ya atıfla) | BEYAN: 1269-1271 sonrası Kaydu'nun İli havzasını alması (TDV Çağatay) bu yamada Çağatay hanlığı içinde tutuldu ‖ Song Lian vd., Yuan shi, juan 1 «Taizu ben ji» (zh.wikisource.org/wiki/元史/卷001, okundu): 「六月，金遣完顏合周、奧屯阿虎來請和。……是月，夏主李晛降。」; 「秋七月壬午，不豫。己丑，崩于薩里川哈老徒之行宮。」 ‖ Yuan shi 60 「元太祖二十二年，破其城以隸八都大王」 (1227) · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · ic_not: Shazhou'nun Çağatay/«Batu» vb. ulus paylaşımı ('八都大王') kaynakta atanan prens; Yuan merkezî yönetimi 1260 sonrası: Yuan shi 60 「十七年，升為沙州路總管府」.", "ic_not_kaynak":"(atlas mevcut zincir 1281 `cagatay` ile uyumlu) | ilk dilim f=1227 `cagatay` künyesi f. | BİTİŞ: Moğol künye t=1260-01-01",
   "ic_not_ham_gun":"1227-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1227 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -3636,7 +3636,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "1181-82",
   "ic_not": "Gün yok."
  },
- { "kimlik":"m-006041", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006041", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Merv (Mari) yerleşiminin sahibi Horasan ve Gazne Oğuz Hâkimiyeti iken Sultan Şah Emirliği oldu. ‖ Serahs yerleşiminin sahibi Horasan ve Gazne Oğuz Hâkimiyeti iken Sultan Şah Emirliği oldu.»","toprak":true, 
   "t": "1181-01-01",
   "devlet": "sultan-sah-emirligi",
   "taraflar": [
@@ -3655,7 +3655,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Horasan ve Gazne Oğuz Hâkimiyeti iken Sultan Şah Emirliği oldu. ‖ Serahs yerleşiminin sahibi Horasan ve Gazne Oğuz Hâkimiyeti iken Sultan Şah Emirliği oldu.",
+  "d": "Merv (Mari): Horasan ve Gazne Oğuz Hâkimiyeti yönetimi sona erdi, Sultan Şah Emirliği yönetimi başladı. ‖ Serahs: Horasan ve Gazne Oğuz Hâkimiyeti yönetimi sona erdi, Sultan Şah Emirliği yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «Sultan Şah, Horasan’a yönelerek Merv, Serahs ve Tûs’a hâkim oldu (576/1181).» · «Daha sonra Sultan Şah’ın önemli merkezlerinden Serahs’ı ele geçirdiği sırada Sultan Şah vefat etti (589/1193).» | TDV İslâm Ansiklopedisi, «Hârizmşahlar» md., https://islamansiklopedisi.org.tr/harizmsahlar (22.10.2026'da okundu): «Gurlular’a sığınan Sultan Şah ise daha sonra Karahıtaylar’ın yardımı ile Merv ve Tûs şehirlerinde bir emirlik kurdu.» | 576 H = 1180-05-28→1181-05-17 ∩ 1181 → 1181-01-01; 589 H başı 1193-01-07 (589 H ∩ 1193). ‖ TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «Sultan Şah, Horasan’a yönelerek Merv, Serahs ve Tûs’a hâkim oldu (576/1181).» · «Daha sonra Sultan Şah’ın önemli merkezlerinden Serahs’ı ele geçirdiği sırada Sultan Şah vefat etti (589/1193).» | TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «ardından bütün Horasan’la birlikte şehir ve çevresine Hârizmşahlar hâkim oldu (1193).» | BEYAN: 589 H başı 1193-01-07; mevcut zincir harizmsah 1193-01-01 ile hizalı (yıl hassasiyeti).",
   "ic_not_ham_gun":"1181-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1181 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -4608,7 +4608,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "1003",
   "ic_not": "Önceki sahip (Utpala/Didda hanedanları) başka kümenin işi; bu dilim 1003'ten başlar."
  },
- { "kimlik":"m-004738","toprak":true, 
+ { "kimlik":"m-004738", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ra) Sinhala krallığının başkenti Vijayarajapura oldu. ‖ Anuradhapura yerleşiminin sahibi Çola (Chola) İmparatorluğu iken Seylan Sinhala Krallıkları (Portekiz Öncesi) oldu. Tarih yıl hassasiyetindedir.»","toprak":true, 
   "t": "1070-01-01",
   "devlet": "polonnaruwa",
   "taraflar": [
@@ -4630,7 +4630,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Vijayabahu I Seylan'ı Çola boyunduruğundan kurtardı; Çola üssü olan Polonnaruva (Pulatthinagara) Sinhala krallığının başkenti Vijayarajapura oldu. ‖ Anuradhapura yerleşiminin sahibi Çola (Chola) İmparatorluğu iken Seylan Sinhala Krallıkları (Portekiz Öncesi) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Vijayabahu I Seylan'ı Çola boyunduruğundan kurtardı; Çola üssü olan Polonnaruva (Pulatthinagara) Sinhala krallığının başkenti Vijayarajapura oldu. ‖ Anuradhapura: Çola (Chola) İmparatorluğu yönetimi sona erdi, Seylan Sinhala Krallıkları (Portekiz Öncesi) yönetimi başladı. Tarih yıl hassasiyetindedir.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Ceylon»: \"from the Chola yoke about A.D. 1070\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Ceylon»: \"Vijayabahu changed the name of the city from Pulatthinagara (Polonnaruva) to Vijayarajapura\" ‖ R. C. Majumdar (ed.), The History and Culture of the Indian People, V: The Struggle for Empire (Bhavan, Bombay; archive.org hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512; açıldı, okundu): «Vijayabahu (A.D. 1055-1110) of Ceylon took advantage of the anarchy in the Chola empire before the accession of Kulottunga, captured Polonnaruva about A.D. 1070, crowned himself king of Ceylon in A.D. 1073, and became independent of the Cholas»; Parakramabahu I: «The city of Pulatthinagara (Polonnaruva) and old Anuradhapura, destroyed by the Cholas, were rebuilt by him»; son: «… Pandya was deposed by Magha (or Magha) who came from Kalinga with 24,000 soldiers … Magha (c. A.D. 1214-35) then ascended the throne» (Pandya kökenli Parakrama Pandya, 1211-14) | BEYANLI YAKLAŞIKLIK: Vijayabahu’nun merkezi Polonnaruva; Anuradhapura onun/halefinin alanında yazıldı.",
   "kesinlik": "onyil",
   "sinir_id": [],
@@ -4741,7 +4741,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "1172",
   "ic_not": "`kesmir` kimliği devletler.js'te 1000-1586 künyeli genel Keşmir devletidir; hanedan değişimi aynı devletin içindedir (sahip kimliği olarak yaklaşık)."
  },
- { "kimlik":"m-006169","toprak":true, 
+ { "kimlik":"m-006169", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Banavasi yerleşiminin sahibi Batı Çalukya (Kalyani Çalukyaları) iken Hoysala Hanedanı oldu. Tarih yıl hassasiyetindedir. ‖ Bhillama IV. Somesvara'dan Kalyana'yı aldı.»","toprak":true, 
   "t": "1189-01-01",
   "devlet": "hoysala",
   "taraflar": [
@@ -4763,7 +4763,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Banavasi yerleşiminin sahibi Batı Çalukya (Kalyani Çalukyaları) iken Hoysala Hanedanı oldu. Tarih yıl hassasiyetindedir. ‖ Bhillama IV. Somesvara'dan Kalyana'yı aldı.",
+  "d": "Banavasi: Batı Çalukya (Kalyani Çalukyaları) yönetimi sona erdi, Hoysala Hanedanı yönetimi başladı. Tarih yıl hassasiyetindedir. ‖ Bhillama IV. Somesvara'dan Kalyana'yı aldı.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, V: The Struggle for Empire (Bhavan, Bombay; archive.org hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512; açıldı, okundu): «Mallideva of a collateral branch of the Sinda family was at this time ruling Banavasi and Santalige as a feudatory under the Hoysalas.»; «By the year A.D. 1213 Singhana conquered the whole of Banavasi and Santalige and reached the banks of the Tunga river.» | BEYANLI YAKLAŞIKLIK: Çalukya’dan Hoysala’ya geçiş günü/yılı kaynakta yok («declare independence about this time», c. 1190’lar) ‖ R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Later Chalukyas and Kalachuris of Kalyana»: \"He was deprived of his sovereignty of the Deccan by the Yadava Bhillama in or before that year\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Yadavas of Devagiri»: \"He wrested from Somesvara IV not only Kalyana, the capital of the Chalukyas\"", "ic_not_kaynak":"künye bati-calukya t=1189.",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -4821,7 +4821,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "1201",
   "ic_not": "BEYANLI YAKLAŞIKLIK: Majumdar \"muhtemelen kurucu\" der; 1201 bilinen ilk tarihtir. Aynı devlet içinde hanedan değişimi; `nepal` künyesi 1000'den başlayan genel Nepal devletidir."
  },
- { "kimlik":"m-006329", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006329", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Merv (Mari) yerleşiminin sahibi Hârizmşahlar iken Gurlular oldu.»","toprak":true, 
   "t": "1201-01-01",
   "devlet": "gurlu",
   "taraflar": [
@@ -4840,7 +4840,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Hârizmşahlar iken Gurlular oldu.",
+  "d": "Merv (Mari): Hârizmşahlar yönetimi sona erdi, Gurlular yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Gurlular» md., https://islamansiklopedisi.org.tr/gurlular (22.10.2026'da okundu): «Sultan Alâeddin Tekiş’in 1200 yılında ölümü üzerine Gurlular Hârizmşahlar’a karşı savaş açtılar ve Nîşâbur’u kolaylıkla ele geçirdiler. Ertesi yıl Mervüşşahcân’ı, ardından Serah bölgesini zaptettiler.» | TDV İslâm Ansiklopedisi, «Hârizmşahlar» md., https://islamansiklopedisi.org.tr/harizmsahlar (22.10.2026'da okundu): «Alâeddin Nîşâbur, Merv ve Serahs’ı zaptetti (1204).» | f/t yıl hassasiyetinde; TDV Nîşâbur Hârizmşah dönüşünü 1202 verir (Nîşâbur), TDV Hârizmşahlar 1204 (üç şehir): çelişki ic_not’ta.",
   "ic_not_ham_gun":"1201-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1201 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -4973,7 +4973,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "gun": "1186"
  },
- { "kimlik":"m-006751", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006751", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Zhangye (Ganzhou) yerleşiminin sahibi Batı Xia iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1226-01-01",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -4992,7 +4992,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Zhangye (Ganzhou) yerleşiminin sahibi Batı Xia iken Moğol İmparatorluğu oldu.",
+  "d": "Zhangye (Ganzhou): Batı Xia yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "Yuan shi, juan 1 「取甘、肅等州」 (1226) · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元»); Zhangye 1226'da önce düştü.", "ic_not_kaynak":"BİTİŞ: Moğol künye t=1260-01-01 | ic_not: Batı Xia künye t=1227-01-01",
   "ic_not_ham_gun":"1226-01-01 (Jülyen; kaynak ifadesine göre yıl düzeyi)", "gun": "1226 (yalnız yıl biliniyor; Jülyen takvimi)",
   "kesinlik": "yil",
@@ -5051,7 +5051,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "gun": "yaklaşık 1245-1260 sonrası",
   "ic_not": "BEYANLI YAKLAŞIKLIK: yıl yok; 1260 Minhaj'ın Sena için verdiği en geç yıl."
  },
- { "kimlik":"m-007322", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» · «Ayrıntı ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-007322", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» · «Ayrıntı ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «du. ‖ Luoyang yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Taiyuan yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Xining yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu.»","toprak":true, 
   "t": "1260-01-01",
   "devlet": "cagatay",
   "taraflar": [
@@ -5071,7 +5071,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Taraz (Evliya-Ata) yerleşiminin sahibi Moğol İmparatorluğu iken Çağatay Hanlığı oldu. ‖ Bâmiyan yerleşiminin sahibi Moğol İmparatorluğu iken Çağatay Hanlığı oldu. ‖ Karakurum yerleşiminin sahibi Moğol İmparatorluğu iken Yuan Hanedanı oldu. ‖ Kâbil yerleşiminin sahibi Moğol İmparatorluğu iken Çağatay Hanlığı oldu. ‖ Zhangye (Ganzhou) yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Xi'an (Chang'an) yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Pekin (Hanbalık) yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Çengdu (Chengdu) yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Zhengding yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Dunhuang yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Liaoyang yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Luoyang yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Taiyuan yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu. ‖ Xining yerleşiminin sahibi Moğol İmparatorluğu iken Yuan oldu.",
+  "d": "Taraz (Evliya-Ata): Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Bâmiyan: Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Karakurum: Moğol İmparatorluğu yönetimi sona erdi, Yuan Hanedanı yönetimi başladı. ‖ Kâbil: Moğol İmparatorluğu yönetimi sona erdi, Çağatay Hanlığı yönetimi başladı. ‖ Zhangye (Ganzhou): Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Xi'an (Chang'an): Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Pekin (Hanbalık): Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Çengdu (Chengdu): Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Zhengding: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Dunhuang: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Liaoyang: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Luoyang: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Taiyuan: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı. ‖ Xining: Moğol İmparatorluğu yönetimi sona erdi, Yuan yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi (22.10.2026'da okundu): «Algu da Arık-Buka adına Türkistan’da faaliyet göstermeye başladı. Çağatay Hanlığı toprakları yanında Hârizm ve Afganistan’ı da ele geçiren Algu, Kubilay Han’ın da desteğiyle Batu Han zamanında Altın Orda’ya geçmiş olan Çu ve Yedisu havzalarını yeniden Çağatay Hanlığı topraklarına kattı.» | BEYANLI YAKLAŞIKLIK: Talas adı geçmez; Çu-Yedisu’nun Algu eliyle Çağatay’a dönüşü (1260-1266) alınmıştır. Mevcut zincir cagatay 1281-01-01. ‖ ABİ MERKEZ: Gazne — Bâmiyân Gazne’nin kuzeybatısındadır ve kaderini Gazne ile paylaşmıştır: TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi (22.10.2026'da okundu): «Çağatay Hanlığı toprakları yanında Hârizm ve Afganistan’ı da ele geçiren Algu» · «Çağatay hanı oldu (1260-1266)» | TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Ardından Çağataylılar yöreye hâkim oldular.» | BEYANLI YAKLAŞIKLIK: Bâmiyân adı geçmiyor; Afganistan’ın Çağatay’a geçişi 1260-1266 (Algu) alınmıştır. Mevcut zincir 1281’de __BOSLUK__ (1281→1893) ile başlıyor: mevcut kayıttaki delik ayrı bir borçtur. ‖ TDV İslâm Ansiklopedisi, «Karakorum» md., https://islamansiklopedisi.org.tr/karakorum (22.10.2026'da okundu): «Mengü Kağan’ın halefi Kubilay Han (1260-1294) Moğol İmparatorluğu’nun başkentini Şangdu/Hanbalık (Çin kaynaklarında Ta-tu, bugünkü Pekin) şehrine nakletti. Kubilay’a isyan eden kardeşi Arıkboğa (Arıg Buka) aynı yıl Karakorum’a hâkim olduysa da şehir Kubilay tarafından şiddetli bir muhasaradan sonra geri alındı.» | TDV İslâm Ansiklopedisi, «Karakorum» md., https://islamansiklopedisi.org.tr/karakorum (22.10.2026'da okundu): «1277’de bir ara Ögedey’in torunu Kaydu Kağan’ın egemenliğine girdi» | BEYAN: Arıkboğa’nın kısa hâkimiyeti ve 1277’de “bir ara” Kaydu Kağan’ın egemenliği ayrı dilim yapılmadı; mevcut zincir yuan-hanedani 1281-01-01 ile sürekli. ‖ TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi (22.10.2026'da okundu): «Çağatay Hanlığı toprakları yanında Hârizm ve Afganistan’ı da ele geçiren Algu» · «Çağatay hanı oldu (1260-1266)» | ABİ MERKEZ: Gazne (TDV Gazne “Ardından Çağataylılar yöreye hâkim oldular.”). Mevcut zincir cagatay 1281-01-01 ile sürekli. ‖ Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · Yuan shi 60: 「甘州路…八年，改甘州路總管府」. ‖ Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») ‖ Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · Pekin (Yanjing/Zhongdu) Yuan Dadu'su olarak 1264-1267 sonrası başkent ‖ Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · Yuan shi 4: 「詔諭成都路侍郎張威安撫元、忠、綿、資、卭、彭等州」 (中統元年: Chengdu lu Yuan'da). ‖ Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») ‖ Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · Yuan shi 60: 「十七年，升為沙州路總管府，瓜州隸焉」 (至元十七年 = 1280).", "ic_not_kaynak":"Yuan'ın Xi'an üzerindeki egemenliği (Moğol → Yuan, aynı hâkimiyet sürerken hanedan adı değişimi) künye devridir. | hanedan adı devri künye devridir.",
   "ic_not_ham_gun":"1260-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1260 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -5147,7 +5147,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "ay"
  },
- { "kimlik":"m-001763", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-001763", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « yerleşiminin sahibi Eftalit (Beyaz Hun) Krallığı iken Sâsânî İmparatorluğu oldu. ‖ Belh Sâsânî İmparatorluğu egemenliğine geçti: Eftalit devletinin yıkılışı sonrası Belh Sâsânî merzübânlığında kaldı.»","toprak":true, 
   "t": "0557-01-01",
   "devlet": "eftalit",
   "taraflar": [
@@ -5166,7 +5166,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Gazne yerleşiminin sahibi Eftalit (Beyaz Hun) Krallığı iken sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Herat yerleşiminin sahibi Eftalit (Beyaz Hun) Krallığı iken Sâsânî İmparatorluğu oldu. ‖ Belh Sâsânî İmparatorluğu egemenliğine geçti: Eftalit devletinin yıkılışı sonrası Belh Sâsânî merzübânlığında kaldı.",
+  "d": "Gazne: Eftalit (Beyaz Hun) Krallığı yönetimi sona erdi, sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Herat yerleşiminin sahibi Eftalit (Beyaz Hun) Krallığı iken Sâsânî İmparatorluğu yönetimi başladı. ‖ Belh Sâsânî İmparatorluğu egemenliğine geçti: Eftalit devletinin yıkılışı sonrası Belh Sâsânî merzübânlığında kaldı.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Gazne 557-869 sahibi: TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Gazne mahallî siyasî teşekküllerce idare edildi.» · «VIII. yüzyıl başında Gazne’yi ziyaret eden Huei-ch’ao burada birçok ibadethânenin bulunduğunu, şehrin Sha-Tarkan adlı bir Türk tarafından yönetildiğini söyler.» | TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Zemindâver ve Zâbülistan hâkimi Zunbil’in yanına kaçtı.» | Yerel teşekküller (Sha-Tarkan, Zunbiller/Zâbülistan hâkimleri) için atlas kimliği ve künyesi yok; Kâbil’in Türkşâhî kimliğini bu dilime taşımak kaynaksız yaklaşıklık olur → boşluk. t=0869-01-01: Ya‘kūb’un Gazne’yi alışı (255/869). ‖ BEYANLI YAKLAŞIKLIK: TDV Herat Eftalit sonrası ve fetih arası egemeni adıyla söylemez; ABİ MERKEZ: Belh (Horasan marzbanlığı) — TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh (22.10.2026'da okundu): «Sâsânîler döneminde (226-651) burada Horasan» | TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Hz. Osman’ın Basra valisi Abdullah b. Âmir’in gönderdiği Ahnef b. Kays idaresindeki ordu Horasan’ı 31 (652) yılında fethedince Herat da sulh yoluyla müslümanların eline geçti» | BEYAN: fetih TDV Herat’ta 31 (652); sasani künyesi t=0651-01-01 olduğundan t=651-01-01 (künye düzeltme önerisi: Herat için 652). hulefa-yi-rasidin künyesi f=0632-06-08 t=0661-07-29; sasani künyesi t=0651-01-01 (Yezdicerd III ölümü) → 651-01-01 yıl hassasiyetiyle alındı. ‖ TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh: «Sâsânîler döneminde (226-651) burada Horasan merzübânlarından biri kalırdı» | BEYAN: TDV Tohâristan 558’den sonra Batı Göktürk yöneticilerinin Tohâristan’a Tong Şad Tseki’yi gönderdiğini söyler; TDV Belh Sâsânî merzübânını esas aldı (Belh Ceyhun’un güneyinde); Göktürk idaresi ikincil/kuzey Tohâristan olarak okundu. 557 yıl hassasiyetli (ay/gün yok).",
   "ic_not_ham_gun":"0557-01-01 (kaynak ifadesine göre yüzyıl düzeyi)", "gun": "557 (yalnız yıl biliniyor)",
   "kesinlik": "yuzyil",
@@ -5221,7 +5221,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002216", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; yeni sahibi kaynakta belirsiz: Sâsânî düşüşünden Arap fethine kadar Belh’in sahibi kaynakta tek devlete bağlanamadı.» · «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002216", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; yeni sahibi kaynakta belirsiz: Sâsânî düşüşünden Arap fethine kadar Belh’in sahibi kaynakta tek devlete bağlanamadı.» · «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «n Hulefâ-yi Râşidîn Devri oldu. ‖ Serahs yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu. ‖ Herat yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu.»","toprak":true, 
   "t": "0651-01-01",
   "devlet": "sasani",
   "taraflar": [
@@ -5240,7 +5240,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Belh Sâsânî İmparatorluğu egemenliğinden çıktı; Arap fethine kadar kime bağlı olduğu belirsizdir. ‖ Merv (Mari) yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu. ‖ Nîşâbur yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu. ‖ Serahs yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu. ‖ Herat yerleşiminin sahibi Sâsânî İmparatorluğu iken Hulefâ-yi Râşidîn Devri oldu.",
+  "d": "Belh Sâsânî İmparatorluğu egemenliğinden çıktı; Arap fethine kadar kime bağlı olduğu belirsizdir. ‖ Merv (Mari): Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Nîşâbur: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Serahs: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı. ‖ Herat: Sâsânî İmparatorluğu yönetimi sona erdi, Hulefâ-yi Râşidîn Devri yönetimi başladı.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: TDV Belh «İslâm egemenliğine hangi tarihte girdiği kesin olarak belli değildir» (653 Ahnef b. Kays 700.000 dirhem haraç; 662-63 veya 664 fetih); TDV Tohâristan yabguluğunun merkezini 656-660’ta Kunduz güneyindeki Vervâlîz’e koyar. Abi merkez adayları (Merv, Kunduz) Belh’in kaderini paylaştığını gösteren kaynak bulunamadı ‖ TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Hz. Osman’ın Basra valisi, Horasan emîri ve sâhibü’l-ceyşi olan Abdullah b. Âmir’in emrindeki kuvvetlerin gerçekleştirdiği fetih harekâtı sırasında ele geçirilen Merv’in merzübânı 2.200.000 dirhemlik bir haraç karşılığında Araplar’la anlaşma yoluna gitmişti» | TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «Hz. Osman devrinde Basra Valisi Abdullah b. Âmir’in emrinde İran ve Horasan’daki fetihlere kumandan olarak katılan Abdullah b. Hâzim tarafından fethedildi (31/651-52).» | hulefa-yi-rasidin künyesi f=0632-06-08 t=0661-07-29; sasani künyesi t=0651-01-01 (Yezdicerd III ölümü) → 651-01-01 yıl hassasiyetiyle alındı. ‖ TDV İslâm Ansiklopedisi, «Nîşâbûr» md., https://islamansiklopedisi.org.tr/nisabur--iran (22.10.2026'da okundu): «Nîşâbur, Sâsânî Hükümdarı III. Yezdicerd’in İslâm orduları karşısında yenilmesinin ardından Vali Kanâreng’in teslim olmasıyla 30 veya 31 (651-652) yılında Basra Valisi Abdullah b. Âmir’in eline geçti.» | hulefa-yi-rasidin künyesi f=0632-06-08 t=0661-07-29; sasani künyesi t=0651-01-01 (Yezdicerd III ölümü) → 651-01-01 yıl hassasiyetiyle alındı. BEYAN: Hz. Ali-Muâviye mücadelesindeki isyanla kontrolden çıkıp Muâviye zamanında 42 (662) yeniden itaat altına alındı (kısa kesinti). ‖ TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «Hz. Osman devrinde Basra Valisi Abdullah b. Âmir’in emrinde İran ve Horasan’daki fetihlere kumandan olarak katılan Abdullah b. Hâzim tarafından fethedildi (31/651-52).» | hulefa-yi-rasidin künyesi f=0632-06-08 t=0661-07-29; sasani künyesi t=0651-01-01 (Yezdicerd III ölümü) → 651-01-01 yıl hassasiyetiyle alındı. ‖ TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Hz. Osman’ın Basra valisi Abdullah b. Âmir’in gönderdiği Ahnef b. Kays idaresindeki ordu Horasan’ı 31 (652) yılında fethedince Herat da sulh yoluyla müslümanların eline geçti; ancak Emevîler’in ilk zamanlarında meydana gelen iç savaşlar sırasında elden çıktı ve 41’de (661) yeniden fethedildi.» | f=0651-01-01 yıl yaklaşımı (fetih 31/652); t=0661-07-29 hulefa künye t (TDV: 41/661’de yeniden fethedildi; “elden çıktı” dönemi ayrı dilim yapılmadı — BEYAN).",
   "sinir_id": [],
   "kesinlik": "yil"
@@ -5510,7 +5510,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "AH 127 (744-10-?) ∩ 745 → 0745-01-01 yıl hassasiyeti"
  },
- { "kimlik":"m-002742", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002742", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «enliğine geçti: Karluklar Kâşgar'ı aldı (Karluk devleti kurulurken; TDV Kâşgar 750, TDV Karluklar IX. yüzyıl ilhak). ‖ Taraz (Evliya-Ata) yerleşiminin sahibi Türgiş Kağanlığı iken Karluk Devleti oldu.»","toprak":true, 
   "t": "0766-01-01",
   "devlet": "karluk",
   "taraflar": [
@@ -5530,7 +5530,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Suyab/Ak-Beşim Karluk Devleti (Yabgu -> Kara-ordu) egemenliğine geçti: Karluklar Tokmok ve Talas’ı alıp Balasagun yakınında Kara-ordu merkezli devlet kurdu (766). ‖ Kâşgar Karluk Devleti (Yabgu -> Kara-ordu) egemenliğine geçti: Karluklar Kâşgar'ı aldı (Karluk devleti kurulurken; TDV Kâşgar 750, TDV Karluklar IX. yüzyıl ilhak). ‖ Taraz (Evliya-Ata) yerleşiminin sahibi Türgiş Kağanlığı iken Karluk Devleti oldu.",
+  "d": "Suyab/Ak-Beşim Karluk Devleti (Yabgu -> Kara-ordu) egemenliğine geçti: Karluklar Tokmok ve Talas’ı alıp Balasagun yakınında Kara-ordu merkezli devlet kurdu (766). ‖ Kâşgar Karluk Devleti (Yabgu -> Kara-ordu) egemenliğine geçti: Karluklar Kâşgar'ı aldı (Karluk devleti kurulurken; TDV Kâşgar 750, TDV Karluklar IX. yüzyıl ilhak). ‖ Taraz (Evliya-Ata): Türgiş Kağanlığı yönetimi sona erdi, Karluk Devleti yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Karluklar» md., https://islamansiklopedisi.org.tr/karluklar: «Tokmok ve Talas’ı zaptederek 766 yılında burada başşehri Balasagun yakınlarındaki Kara-ordu olan bir devlet kurdular» ‖ TDV İslâm Ansiklopedisi, «Kâşgar» md., https://islamansiklopedisi.org.tr/kasgar: «Daha önce buranın sahibi olan Karluklar 750’de şehri tekrar ele geçirdiler ve bölgede Türk idaresini yeniden kurdular. Ardından şehre Uygurlar hâkim oldu» · TDV İslâm Ansiklopedisi, «Karluklar» md., https://islamansiklopedisi.org.tr/karluklar: «766 yılında burada başşehri Balasagun yakınlarındaki Kara-ordu olan bir devlet kurdular … IX. yüzyılda ise büyük bir gelişme gösterdi ve Taşkent, Fergana ve Kâşgar’ı ilhak ederek sınırlarını Siriderya nehrine kadar genişletti.» | BEYAN: TDV Kâşgar 'Uygurlar hâkim oldu' der (tarih yok); Karluk dilimi 0766-0840 yaklaşıklık: TDV iki ifadesi (750 / IX. yüzyıl ilhak) çelişir; Uygur hâkimiyeti dilimi yazılamadı (tarih yok). ‖ TDV İslâm Ansiklopedisi, Hüseyin Salman, \"Karluklar\" md., 2001, https://islamansiklopedisi.org.tr/karluklar («Daha sonra da yıkılma sürecine giren Kara Türgiş Kağanlığı’nın iki büyük idare merkezi Tokmok ve Talas’ı zaptederek 766 yılında burada başşehri Balasagun yakınlarındaki Kara-ordu olan bir devlet kurdular.»)",
   "sinir_id": [],
   "kesinlik": "yil"
@@ -5559,7 +5559,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002999", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002999", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Hotan yerleşiminin sahibi Uygur Kağanlığı iken Hotan (Yutian) Krallığı oldu.»","toprak":true, 
   "t": "0840-01-01",
   "devlet": "khotan",
   "taraflar": [
@@ -5578,7 +5578,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Hotan yerleşiminin sahibi Uygur Kağanlığı iken Hotan (Yutian) Krallığı oldu.",
+  "d": "Hotan: Uygur Kağanlığı yönetimi sona erdi, Hotan (Yutian) Krallığı yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «Hoten hükümdarlarının kendilerini Türkler’in ve Tibetliler’in beyi olarak tanıttıkları, Çin ve Tibet sınırında oturdukları, nahiyelerde sorumlu beylerin bulunduğu, bölgeden 70.000 muharip çıktığı ve ayrıca Hoten nehrinden yeşim taşı elde edildiği verilen bilgiler arasındadır» | TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «Hoten daha sonra Karahıtaylar’ın eline geçti.» | BEYANLI YAKLAŞIKLIK: Hudûdü’l-âlem’in (X. yy) anlattığı yerel Hoten hükümdarları khotan künyesine bağlandı; 840 f: Uygur Kağanlığı’nın yıkılışı (TDV Hoten); t=1006: khotan künye t (TDV Karahanlılar 1006 olayları).", "ic_not_kaynak":"(khotan künyesi f=0500, t=1006)",
   "ic_not_ham_gun":"0840-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "840 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -5739,7 +5739,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK: 1157 Behram Şah'ın ölüm yılı (alt sınır); Hüsrev Şah'ın Gazne'yi terk yılı kaynakta yok.",
   "sinir_id": []
  },
- { "kimlik":"m-006581", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006581", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «1215'te Sığnak'ı Kıpçaklardan aldıktan sonra Gazne'yi aldı ve oğlu Celâleddin'e verdi; Gurlu varlığı sona erdi. ‖ Hârizmşah Muhammed Gazne'yi aldı ve oğlu Celâleddin'e verdi (Gurlu varlığı sona erdi).»","toprak":true, 
   "t": "1215-01-01",
   "devlet": "harizmsah",
   "taraflar": [
@@ -5758,7 +5758,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Bâmiyan yerleşiminin sahibi Gurlular iken Hârizmşahlar oldu. ‖ Hârizmşah Muhammed 1215'te Sığnak'ı Kıpçaklardan aldıktan sonra Gazne'yi aldı ve oğlu Celâleddin'e verdi; Gurlu varlığı sona erdi. ‖ Hârizmşah Muhammed Gazne'yi aldı ve oğlu Celâleddin'e verdi (Gurlu varlığı sona erdi).",
+  "d": "Bâmiyan: Gurlular yönetimi sona erdi, Hârizmşahlar yönetimi başladı. ‖ Hârizmşah Muhammed 1215'te Sığnak'ı Kıpçaklardan aldıktan sonra Gazne'yi aldı ve oğlu Celâleddin'e verdi; Gurlu varlığı sona erdi. ‖ Hârizmşah Muhammed Gazne'yi aldı ve oğlu Celâleddin'e verdi (Gurlu varlığı sona erdi).",
   "kaynak": "ABİ MERKEZ: Gazne — Bâmiyân Gazne’nin kuzeybatısındadır ve kaderini Gazne ile paylaşmıştır: TDV İslâm Ansiklopedisi, «Hârizmşahlar» md., https://islamansiklopedisi.org.tr/harizmsahlar (22.10.2026'da okundu): «Aynı yıl Gazne’yi aldı ve oğlu Celâleddin’e verdi» | TDV İslâm Ansiklopedisi, «Gurlular» md., https://islamansiklopedisi.org.tr/gurlular (22.10.2026'da okundu): «Bâmiyân ve Tohâristan Kolu Fahreddin Mesud 540 (1145) Şemseddin Muhammed 558 (1163) Bahâeddin Sâm 588 (1192) Celâleddin Ali 602-612 (1206-1215)» | BEYANLI YAKLAŞIKLIK: Bâmiyân kolunun 1215’te Hârizmşah’a geçişi doğrudan okunmadı; kolun son hükümdarı 612/1215’te biter. t = Celâleddin’in Gazne’den kaçışı (Gazne zinciriyle aynı gün). ‖ TDV İslâm Ansiklopedisi, Aydın Taneri, \"Hârizmşahlar\" md., 1997, https://islamansiklopedisi.org.tr/harizmsahlar («Aynı yıl Gazne’yi aldı ve oğlu Celâleddin’e verdi; ayrıca Fars Atabegi Sa‘d b. Zengî ile Azerbaycan Atabegi Özbek’i yenerek itaatlerini sağladı.»)",
   "ic_not_ham_gun":"1215-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1215 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -5814,7 +5814,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Şâban 429 ∩ Mayıs 1038 = 1038-05-09. Hicrî tarih tabloyla (aritmetik hicrî takvim, Jülyen) çevrildi; ±1 gün belirsizdir. Kaynak yalnız hicrî yıl/ay ve milâdî yıl/ay verdiği için hicrî aralık ∩ kaynağın milâdî ayı kesişiminin ilk günü alındı.",
   "sinir_id": []
  },
- { kimlik:"m-004467", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true,  odak_yer:["Taraz (Evliya-Ata)","Andican"],
+ { kimlik:"m-004467", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «egemenliğine geçti: Karahanlı bölündü; Fergana Batı Karahanlılar'da kaldı (1041-1042). ‖ Hokand Batı Karahanlılar egemenliğine geçti: Karahanlı bölündü; Fergana Batı Karahanlılar'da kaldı (1041-1042).»","toprak":true,  odak_yer:["Taraz (Evliya-Ata)","Andican"],
   "t": "1041-01-01",
   "devlet": "dogu-karahanli",
   "taraflar": [
@@ -5834,14 +5834,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Aynüddevle Muhammed ve Böri Tegin İbrâhim Mâverâünnehir'de bağımsız devlet kurunca Karahanlılar Doğu ve Batı diye ikiye ayrıldı; Talas ve İsfîcâb Doğu Karahanlı Buğra Han Muhammed'in payı oldu. ‖ Cizzah yerleşiminin sahibi Karahanlılar iken Batı Karahanlılar oldu. ‖ Taşkent Doğu Karahanlılar egemenliğine geçti: Karahanlı bölündü; Taşkent Doğu Karahanlılar'da kaldı (1041-1042). ‖ Endican Batı Karahanlılar egemenliğine geçti: Karahanlı bölündü; Fergana Batı Karahanlılar'da kaldı (1041-1042). ‖ Hokand Batı Karahanlılar egemenliğine geçti: Karahanlı bölündü; Fergana Batı Karahanlılar'da kaldı (1041-1042).",
+  "d": "Aynüddevle Muhammed ve Böri Tegin İbrâhim Mâverâünnehir'de bağımsız devlet kurunca Karahanlılar Doğu ve Batı diye ikiye ayrıldı; Talas ve İsfîcâb Doğu Karahanlı Buğra Han Muhammed'in payı oldu. ‖ Cizzah: Karahanlılar yönetimi sona erdi, Batı Karahanlılar yönetimi başladı. ‖ Taşkent Doğu Karahanlılar egemenliğine geçti: Karahanlı bölündü; Taşkent Doğu Karahanlılar'da kaldı (1041-1042). ‖ Endican Batı Karahanlılar egemenliğine geçti: Karahanlı bölündü; Fergana Batı Karahanlılar'da kaldı (1041-1042). ‖ Hokand Batı Karahanlılar egemenliğine geçti: Karahanlı bölündü; Fergana Batı Karahanlılar'da kaldı (1041-1042).",
   "kaynak": "TDV İslâm Ansiklopedisi, Abdülkerim Özaydın, \"Karahanlılar\" md., 2001, https://islamansiklopedisi.org.tr/karahanlilar («Mâverâünnehir’in tamamına hâkim olup burada bağımsız bir devlet kurdular (433/1041-42).») | TDV İslâm Ansiklopedisi, Abdülkerim Özaydın, \"Karahanlılar\" md., 2001, https://islamansiklopedisi.org.tr/karahanlilar («Muhammed (muhtemelen Kâşgarlı Mahmud’un dedesidir) Buğra Han sıfatı ile Talas ve İsfîcâb’ı, diğer kardeşi Mahmud ise devletin en doğudaki eyaletini idare edecekti.») ‖ ABİ MERKEZ: Semerkant — Üsrûşene Semerkant’ın doğusundadır, Mâverâünnehir’de aynı egemenler zincirinde yer alır: TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant (22.10.2026'da okundu): «V. (XI.) yüzyılın ilk yarısında hânedan mensuplarının mücadelelerine sahne olan şehir devletin 1046’da ikiye bölünmesi sırasında Batı Karahanlılar’da kaldı.» | BEYANLI YAKLAŞIKLIK: Üsrûşene doğrudan anılmıyor; bati-karahanli künye f=1041 (TDV Semerkant bölünmeyi 1046 verir: künyede 5 yıl fark, künye düzeltme önerisi). ‖ TDV İslâm Ansiklopedisi, «Karahanlılar» md., https://islamansiklopedisi.org.tr/karahanlilar: «Batı Karahanlılar’ın büyük kağanı Tamgaç Han Böri Tegin İbrâhim b. Nasr Fergana’yı tekrar zaptetti, Doğu Karahanlılar’ın hâkimiyetindeki Şâş ve diğer bazı yerleri de ele geçirdi.» · «Bu durum devletin ikiye ayrıldığı 1041-1042 yıllarına kadar sürmüştür.» | BEYAN: Şâş'ın 1041-1042 bölünmesinden itibaren Doğu'da olduğu TDV'de ayrıca yazılmaz; 1059 olayından geriye çıkarım (BEYANLI). ‖ TDV İslâm Ansiklopedisi, «Karahanlılar» md., https://islamansiklopedisi.org.tr/karahanlilar: «Ebû Nasr Ahmed b. Ali büyük hakan olarak iktidarı elinde bulunduruyor, kardeşi Nasr b. Ali de ona tâbi olarak başta Mâverâünnehir olmak üzere Fergana’dan itibaren devletin batıdaki topraklarını idare ediyordu. Bu durum devletin ikiye ayrıldığı 1041-1042 yıllarına kadar sürmüştür.» | BEYAN: Doğu Karahanlıların Fergana'nın bazı topraklarını (Özkent) zaptı geçici (TDV Karahanlılar 1032, 1056); 1090 Selçuklu hâkimiyeti (TDV Endican) vasallık sayıldı. | BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Karahanlılar» md., https://islamansiklopedisi.org.tr/karahanlilar: «Ebû Nasr Ahmed b. Ali büyük hakan olarak iktidarı elinde bulunduruyor, kardeşi Nasr b. Ali de ona tâbi olarak başta Mâverâünnehir olmak üzere Fergana’dan itibaren devletin batıdaki topraklarını idare ediyordu. Bu durum devletin ikiye ayrıldığı 1041-1042 yıllarına kadar sürmüştür.» | BEYAN: Doğu Karahanlıların Fergana'nın bazı topraklarını (Özkent) zaptı geçici (TDV Karahanlılar 1032, 1056); 1090 Selçuklu hâkimiyeti (TDV Endican) vasallık sayıldı. | BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).",
   "gun": "yıl",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK (ABİ MERKEZ: Balasagun/Kâşgar).",
   "sinir_id": []
  },
- { "kimlik":"m-004468", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-004468", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Herat yerleşiminin sahibi Büyük Selçuklu Devleti iken Gazneliler oldu. ‖ Belh yerleşiminin sahibi Büyük Selçuklu Devleti iken Gazneliler oldu.»","toprak":true, 
   "t": "1041-01-01",
   "devlet": "gazneli",
   "taraflar": [
@@ -5860,14 +5860,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Herat yerleşiminin sahibi Büyük Selçuklu Devleti iken Gazneliler oldu. ‖ Belh yerleşiminin sahibi Büyük Selçuklu Devleti iken Gazneliler oldu.",
+  "d": "Herat: Büyük Selçuklu Devleti yönetimi sona erdi, Gazneliler yönetimi başladı. ‖ Belh: Büyük Selçuklu Devleti yönetimi sona erdi, Gazneliler yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Mevdûd zamanında (1041-1049) tekrar Gazneli hâkimiyetine girdi. Selçuklular şehri ele geçirmek için her yıl yeni bir saldırı düzenledilerse de ancak Sultan Alparslan zamanında almayı başardılar» | TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh (22.10.2026'da okundu): «Alparslan’ın hükümdarlığı sırasında (1064-1072)» | BEYANLI YAKLAŞIKLIK: Selçuklu’nun Herat’ı alış yılı yok; Alparslan’ın hükümdarlığının başı (1064) alt sınır alındı; gerçek devir 1064-1072 arasıdır. ‖ TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh (22.10.2026'da okundu): «sürekli Selçuklu egemenliğine ise Gazneliler’den Mevdûd döneminde girdi (1043).» | BEYANLI YAKLAŞIKLIK: 1040-1043 arasında Belh’in Gazneli’ye dönüşü TDV’de “geçici Selçuklu → sürekli Selçuklu 1043” anlatımından çıkarım; ara geçiş günü yok.",
   "ic_not_ham_gun":"1041-01-01 (kaynak ifadesine göre onyıl düzeyi)", "gun": "1041 (yalnız yıl biliniyor)",
   "kesinlik": "onyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-005456", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-005456", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «inin sahibi Koço (Turfan) Uygur Devleti — İdikutlar iken Karahıtaylar oldu. ‖ Yeh-lü Ta-şi Balasagun'a gelip Kâşgar, Beşbalık ve Hoten'i tâbi kılarak Karahıtay Devleti'ni kurdu; batı sınırı Ceyhun'du.»","toprak":true, 
   "t": "1130-01-01",
   "devlet": "karahitay",
   "taraflar": [
@@ -5887,7 +5887,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Karaşar (Yanqi) yerleşiminin sahibi Koço (Turfan) Uygur Devleti — İdikutlar iken Karahıtaylar oldu. ‖ Kuça (Kuqa) yerleşiminin sahibi Koço (Turfan) Uygur Devleti — İdikutlar iken Karahıtaylar oldu. ‖ Yeh-lü Ta-şi Balasagun'a gelip Kâşgar, Beşbalık ve Hoten'i tâbi kılarak Karahıtay Devleti'ni kurdu; batı sınırı Ceyhun'du.",
+  "d": "Karaşar (Yanqi): Koço (Turfan) Uygur Devleti — İdikutlar yönetimi sona erdi, Karahıtaylar yönetimi başladı. ‖ Kuça (Kuqa): Koço (Turfan) Uygur Devleti — İdikutlar yönetimi sona erdi, Karahıtaylar yönetimi başladı. ‖ Yeh-lü Ta-şi Balasagun'a gelip Kâşgar, Beşbalık ve Hoten'i tâbi kılarak Karahıtay Devleti'ni kurdu; batı sınırı Ceyhun'du.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Karahıtaylar» md., https://islamansiklopedisi.org.tr/karahitaylar (22.10.2026'da okundu): «Doğuda Beşbalık’tan başlayarak Turfan, Karaşar ve Kuça’da oturan Uygur Türkleri, kuzeyde Aşağı İli’de oturan Karluklar, güneybatıda Mâverâünnehir ve Kuzey Afganistan halkları, Doğu İran’da da müslüman Türkler ve diğer bazı kavimler Karahıtaylar’a tâbi idiler.» · «Kâşgar, Beşbalık ve Hoten’i de kendine tâbi kılıp başşehri Balasagun olan Karahıtay Devleti’ni kurdu (1130).» | f=1130-01-01 Karahıtay kuruluşu (yıl); t=1209-01-01: İdikut Barçuk’un Cengiz’e bağlanışı (TDV Uygurlar). ‖ TDV İslâm Ansiklopedisi, «Karahıtaylar» md., https://islamansiklopedisi.org.tr/karahitaylar (22.10.2026'da okundu): «Doğuda Beşbalık’tan başlayarak Turfan, Karaşar ve Kuça’da oturan Uygur Türkleri, kuzeyde Aşağı İli’de oturan Karluklar, güneybatıda Mâverâünnehir ve Kuzey Afganistan halkları, Doğu İran’da da müslüman Türkler ve diğer bazı kavimler Karahıtaylar’a tâbi idiler.» | f=1130-01-01 Karahıtay kuruluşu; t=1209-01-01: İdikut Barçuk’un Cengiz’e bağlanışı (TDV Uygurlar). ‖ TDV İslâm Ansiklopedisi, Ahmet Taşağıl, \"Karahıtaylar\" md., 2001, https://islamansiklopedisi.org.tr/karahitaylar («Kâşgar, Beşbalık ve Hoten’i de kendine tâbi kılıp başşehri Balasagun olan Karahıtay Devleti’ni kurdu (1130).»)",
   "ic_not_ham_gun":"1130-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1130 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -5920,7 +5920,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "ay"
  },
- { "kimlik":"m-002293", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002293", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «bo / Yarlung) egemenliğine geçti: Tibet Dört Garnizon'u aldı, Kâşgar Tibet hâkimiyetine girdi (Jiu Tang 5/198, ay hassasiyeti). ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Tibet İmparatorluğu oldu.»","toprak":true, 
   "t": "0670-04-25",
   "devlet": "tibet-imparatorlugu",
   "taraflar": [
@@ -5939,13 +5939,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Kuça Tibet İmparatorluğu (Tubo / Yarlung) egemenliğine geçti: Tibet Bahuan'ı aldı, Dört Garnizon kaldırıldı; Kuça Tibet hâkimiyetine girdi (Jiu Tang 5, ay hassasiyeti). ‖ Kâşgar Tibet İmparatorluğu (Tubo / Yarlung) egemenliğine geçti: Tibet Dört Garnizon'u aldı, Kâşgar Tibet hâkimiyetine girdi (Jiu Tang 5/198, ay hassasiyeti). ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Tibet İmparatorluğu oldu.",
+  "d": "Kuça Tibet İmparatorluğu (Tubo / Yarlung) egemenliğine geçti: Tibet Bahuan'ı aldı, Dört Garnizon kaldırıldı; Kuça Tibet hâkimiyetine girdi (Jiu Tang 5, ay hassasiyeti). ‖ Kâşgar Tibet İmparatorluğu (Tubo / Yarlung) egemenliğine geçti: Tibet Dört Garnizon'u aldı, Kâşgar Tibet hâkimiyetine girdi (Jiu Tang 5/198, ay hassasiyeti). ‖ Hotan: Tang Hanedanı yönetimi sona erdi, Tibet İmparatorluğu yönetimi başladı.",
   "kaynak": "Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (咸亨元年): «夏四月，吐蕃寇陷白州等一十八州，又與於闐合眾襲龜茲撥換城，陷之。罷安西四鎮。» · Jiu Tang shu (Liu Xu vd., 945) juan 198 «Xirong» (Wikisource 舊唐書/卷198): «其後吐蕃大入，焉耆已西四鎮城堡，並為賊所陷。» | BEYAN: Kuça şehrinin kendisi için ayrı fetih günü yok; Dört Garnizon kaldırıldı (670-04). Xin Tang 221 shang Tibet fethini 儀鳳 (676-679) verir ve Jiu Tang 5 675-676'da Kuça kralı Bai Suji'nin Tang'a elçi gönderdiğini yazar — çelişki; Jiu Tang 5 esas alındı. Çin ay-güneş takvimi → Jülyen: 咸亨元年夏四月 ayı başı → 0670-04-25; astronomik ay/zhongqi hesabı, ±1-2 gün; Jülyen kalır (1582 öncesi). ‖ Jiu Tang shu (Liu Xu vd., 945) juan 198 «Xirong» (Wikisource 舊唐書/卷198): «其後吐蕃大入，焉耆已西四鎮城堡，並為賊所陷。» · Jiu Tang shu juan 5 «Gaozong ji xia» (Wikisource 舊唐書/卷5) (咸亨元年): «罷安西四鎮。» | BEYAN: Kâşgar için ayrı gün yok; Dört Garnizon'un düşüşü (670-04). Jiu Tang 5 咸亨四年十二月丙午 «疏勒二國王入朝請降» (673) ve Xin Tang 221 shang «儀鳳時，吐蕃破其國» (676-679) ile çelişkili; Jiu Tang 5 (670) esas alındı. Çin ay-güneş takvimi → Jülyen: 咸亨元年夏四月 ayı başı → 0670-04-25; astronomik ay/zhongqi hesabı, ±1-2 gün; Jülyen kalır (1582 öncesi). ‖ 舊唐書 juan 5 (zh.wikisource.org/wiki/舊唐書/卷5): «吐蕃寇陷白州等一十八州，又與於闐合眾襲龜茲撥換城，陷之。罷安西四鎮。» | 舊唐書 juan 198 (zh.wikisource.org/wiki/舊唐書/卷198): «其後吐蕃大入，焉耆已西四鎮城堡，並為賊所陷。» | BEYANLI YAKLAŞIKLIK: Hotan’ın Tibet idaresine giriş günü ayrı yok; Dört Garnizon’un kaldırılışı (670-04) ve Tibet-Hotan ittifakı. t=692-11-14: Jiu Tang 198 “長壽元年…克復龜茲、於闐等四鎮” (Kuça zinciriyle aynı gün). Ay-güneş → Jülyen: Kuça zinciri ±1-2 gün.", "ic_not_kaynak":"(denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile) | (denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile) | (bozkir3 _cal.py)",
   "sinir_id": [],
   "kesinlik": "ay",
   "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Jiu Tangshu 5 + Salman, Belleten 54/211 (1990): 670 de Tibet baskını, Dört Garnizon terk."
  },
- { "kimlik":"m-002373", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002373", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ng Hanedanı oldu. ‖ Hotan yerleşiminin sahibi Tibet İmparatorluğu iken Tang Hanedanı oldu. ‖ Kâşgar Tang Hanedanı egemenliğine geçti: Wang Xiaojie Tibet'i yendi, Kâşgar Dört Garnizon ile Tang'a döndü.»","toprak":true, 
   "t": "0692-12-08",
   "devlet": "tang",
   "taraflar": [
@@ -5964,7 +5964,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Kuça (Kuqa) yerleşiminin sahibi Tibet İmparatorluğu iken Tang Hanedanı oldu. ‖ Hotan yerleşiminin sahibi Tibet İmparatorluğu iken Tang Hanedanı oldu. ‖ Kâşgar Tang Hanedanı egemenliğine geçti: Wang Xiaojie Tibet'i yendi, Kâşgar Dört Garnizon ile Tang'a döndü.",
+  "d": "Kuça (Kuqa): Tibet İmparatorluğu yönetimi sona erdi, Tang Hanedanı yönetimi başladı. ‖ Hotan: Tibet İmparatorluğu yönetimi sona erdi, Tang Hanedanı yönetimi başladı. ‖ Kâşgar Tang Hanedanı egemenliğine geçti: Wang Xiaojie Tibet'i yendi, Kâşgar Dört Garnizon ile Tang'a döndü.",
   "kaynak": "舊唐書 juan 198 (zh.wikisource.org/wiki/舊唐書/卷198): «則天臨朝，長壽元年，武威軍總管王孝傑、阿史那忠節大破吐蕃，克復龜茲、於闐等四鎮，自此復於龜茲置安西都護府» | 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | f: Jiu Tang 6 «冬十月» 長壽元年 (692-11-14; bozkir3 hesabı); t=791-01-01 yıl (貞元七年): Anxi ile bağ koptu, Kuça’nın Tibet’e fiilî düşüş yılı okunmadı (BEYAN). ‖ 舊唐書 juan 198 (zh.wikisource.org/wiki/舊唐書/卷198): «則天臨朝，長壽元年，武威軍總管王孝傑、阿史那忠節大破吐蕃，克復龜茲、於闐等四鎮» | 舊唐書 juan 6 (zh.wikisource.org/wiki/舊唐書/卷6): «冬十月，武威軍總管王孝傑大破吐蕃，復龜茲、于闐、疏勒、碎葉鎮。» | 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | BEYAN: t=0791-01-01 yıl (貞元七年 ≈ 791; yıl numarası sayfa bağlamından, ay/gün yok): Beiting 790’da düştü, Anxi (Dört Garnizon) ile bağ 791’de koptu; Hotan’ın fiilî düşüş yılı okunmadı. TDV Hoten 744’ten itibaren Hoten’i Uygur Kağanlığı sınırlarında sayar → bu yüzden ÇELİŞKİ: aşağıdaki dilim TDV’yi (esas) izler; 744-791 arası Çin kaynağında Tang garnizonu görünür. ‖ Jiu Tang shu juan 6 «Zetian ji» (Wikisource 舊唐書/卷6) (長壽元年): «冬十月，武威軍總管王孝傑大破吐蕃，復龜茲、于闐、疏勒、碎葉鎮。» · Xin Tang shu (Ouyang Xiu vd., 1060) juan 221 shang «Xiyu» (Wikisource 新唐書/卷221上): «開元十六年，始遣大理正喬夢松攝鴻臚少卿，冊其君安定為疏勒王。天寶十二載，首領裴國良來朝，授折沖都尉» | BEYAN: bitiş 0766-01-01 karluk künyesinin f'sidir (hayalet devlet önlemi). ÇELİŞKİ: TDV Kâşgar «Karluklar 750’de şehri tekrar ele geçirdiler» der (TDV Karluklar md. devleti 766'da kurulmuş sayar); Çin metni Pei Guoliang'ın 753'te Tang unvanı aldığını yazar — üç kaynak çelişkili, çözüm RAPOR.md künye düzeltme önerisi (karluk f 0750). TDV 715 Kuteybe akını (TDV Kâşgar) kalıcı hâkimiyet sayılmadı. Çin ay-güneş takvimi → Jülyen: 長壽元年冬十月 ayı başı → 0692-11-14; astronomik ay/zhongqi hesabı, ±1-2 gün; Jülyen kalır (1582 öncesi).", "ic_not_kaynak":"(denetim/dogu/cin2/_cal.py işlevleri, gün-sayacı gz() ile)",
   "ic_not_ham_gun":"0692-11-14 (kaynak ifadesine göre ay düzeyi)", "gun": "0692-12-08",
   "kesinlik": "gun",
@@ -6140,7 +6140,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002603", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002603", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «re bağımsız kalıp ihmale uğradı; 918’de İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti. ‖ Buhara Abbâsî Hilâfeti egemenliğine geçti: Emevîlerden Abbâsîlere geçiş; Buhara Abbâsî Horasan valiliği altında.»","toprak":true, 
   "t": "0750-01-01",
   "devlet": "abbasi",
   "taraflar": [
@@ -6159,14 +6159,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Emevî Hilâfeti iken Abbâsî Hilâfeti oldu. ‖ Semerkant yerleşiminin sahibi Emevî Hilâfeti iken Abbâsî Hilâfeti oldu. ‖ Nîşâbur yerleşiminin sahibi Emevî Hilâfeti iken Abbâsî Hilâfeti oldu. ‖ Serahs yerleşiminin sahibi Emevî Hilâfeti iken Abbâsî Hilâfeti oldu. ‖ Herat yerleşiminin sahibi Emevî Hilâfeti iken Abbâsî Hilâfeti oldu. ‖ Belh yerleşiminin sahibi Emevî Hilâfeti iken Abbâsî Hilâfeti oldu. ‖ Emevîler 750’de sona erdi; Fizan coğrafî şartları sebebiyle uzun süre bağımsız kalıp ihmale uğradı; 918’de İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti. ‖ Buhara Abbâsî Hilâfeti egemenliğine geçti: Emevîlerden Abbâsîlere geçiş; Buhara Abbâsî Horasan valiliği altında.",
+  "d": "Merv (Mari): Emevî Hilâfeti yönetimi sona erdi, Abbâsî Hilâfeti yönetimi başladı. ‖ Semerkant: Emevî Hilâfeti yönetimi sona erdi, Abbâsî Hilâfeti yönetimi başladı. ‖ Nîşâbur: Emevî Hilâfeti yönetimi sona erdi, Abbâsî Hilâfeti yönetimi başladı. ‖ Serahs: Emevî Hilâfeti yönetimi sona erdi, Abbâsî Hilâfeti yönetimi başladı. ‖ Herat: Emevî Hilâfeti yönetimi sona erdi, Abbâsî Hilâfeti yönetimi başladı. ‖ Belh: Emevî Hilâfeti yönetimi sona erdi, Abbâsî Hilâfeti yönetimi başladı. ‖ Emevîler 750’de sona erdi; Fizan coğrafî şartları sebebiyle uzun süre bağımsız kalıp ihmale uğradı; 918’de İbn Hattâb el-Hevvârî’nin hâkimiyetine geçti. ‖ Buhara Abbâsî Hilâfeti egemenliğine geçti: Emevîlerden Abbâsîlere geçiş; Buhara Abbâsî Horasan valiliği altında.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Me’mûn’un iç karışıklıkların artması üzerine Bağdat’a dönmesinin ardından Horasan Tâhir b. Hüseyin’e verildi. Merv de Tâhirî hânedanının idare merkezi oldu.» | f=750-01-01 yıl (bk. önceki dilim). Me’mûn Merv’i 809-818 arasında merkez yaptı (TDV Merv). ‖ TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant (22.10.2026'da okundu): «Abbâsîler döneminde 159’da (775-76) ortaya çıkan Mukanna‘ el-Horasânî taraftarı Mübeyyiza’nın isyanları dört yıl devam etti. 190’da (805-806) başlayan ve Abbâsîler’in bölgede hâkimiyetini sarsan Râfi‘ b. Leys isyanı da dört yıl sonra bastırılabildi (194/810).» | f=750-01-01 yıl (Emevî→Abbâsî; abbasi künye f=749-11-28). ‖ TDV İslâm Ansiklopedisi, «Nîşâbûr» md., https://islamansiklopedisi.org.tr/nisabur--iran (22.10.2026'da okundu): «Emevîler devrinde ve Abbâsî hâkimiyetinin başlarında Merv’in gerisinde kalan Nîşâbur’un asıl gelişimi Tâhirîler’den Abdullah b. Tâhir’in (830-844) idare merkezini Merv’den buraya taşımasıyla başladı.» ‖ TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «799-802 yılları arasında Horasan Valisi İbn Mâhân’a karşı Nesâ’da ayaklanan Ebü’l-Hasîb Vüheyb b. Abdullah bölgedeki diğer bazı şehirlerin yanı sıra Serahs’a da hâkim oldu ve 186’da (802) Nesâ’da öldürüldü.» | BEYAN: Ebü’l-Hasîb’in 799-802 kısa hâkimiyeti ayrı dilim yapılmadı. ‖ TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Peygamberlik iddiasında bulunduğu rivayet edilen Üstadsîs’in isyanına Heratlılar da katıldı ve isyan güçlükle bastırıldı (150/767).» · «Herat 204’te (819-20), Abbâsîler’in Horasan valisi Gassân b. Abbâd tarafından Sâmânîler’den Ebü’l-Fazl İlyâs b. Esed’in, onun ölümünden sonra da oğlu Muhammed’in idaresine verildi.» | f=0750-01-01 yıl (abbasi künye f=749-11-28). BEYAN: 819-20’de Sâmânî ailesinden İlyâs b. Esed Abbâsî valisi olarak atandı (Sâmânî devleti sonradan kuruldu; dilim sahibi Abbâsî). ‖ TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh (22.10.2026'da okundu): «Abbâsîler’in ilk dönemlerinde adı pek geçmeyen Belh’i Hârûnürreşîd döneminde (786-809) kumandan Ali b. Mâhân, âsi Râfi‘ b. Leys b. Nasr’a karşı üs olarak kullandı.» | f=0750-01-01 yıl (Emevî→Abbâsî; abbasi künyesi f=0749-11-28). t=0821-05-06 tahiri-horasan künye f. ‖ BOŞLUK BEYANI: arandı, bulunamadı: Zevîle/Fizan’ın 750-918 arası devlet sahibi — TDV İslâm Ansiklopedisi «FİZAN» (https://islamansiklopedisi.org.tr/fizan) — okundu: «Coğrafî şartları sebebiyle uzun süre bağımsız kalan ve ihmale uğrayan Fizan» | TDV İslâm Ansiklopedisi «EMEVÎLER» (https://islamansiklopedisi.org.tr/emeviler) — okundu: «Hulefâ-yi Râşidîn’den sonra 661-750 yılları arasında hüküm süren ilk İslâm hânedanı» | TDV rustemiler, aglebiler, abbasiler Fizan’dan söz etmez ‖ TDV İslâm Ansiklopedisi, «Buhara» md., https://islamansiklopedisi.org.tr/buhara: «133 (750-51) yılında Şerîk b. Şeyh’in Abbâsîler’e karşı isyanı üzerine Ebû Müslim’in kumandanı Ziyâd b. Sâlih Buharhudât’ın yardımıyla isyanı bastırdı.» · «Emevîler zamanında ve Abbâsîler’in ilk devrinde Buhara’da yerli hükümdardan başka Merv’deki Horasan valisi tarafından tayin edilen bir emîr veya âmil bulunuyordu.» · «Hârûnürreşîd’in emîri Herseme b. A‘yen tarafından bastırıldı (193/809).» | BEYAN: bitiş 0821-05-06 Tâhirî (Horasan) künyesinin f'sidir; TDV Buhara Tâhirî bağlılığının başlangıcını tarihlemez (TDV: III. (IX.) yy'da valiler Merv'den Nîşâbur'a taşındı).",
   "ic_not_ham_gun":"0750-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "750 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-002919", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002919", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «î Hilâfeti iken Tâhirîler oldu. ‖ Belh yerleşiminin sahibi Abbâsî Hilâfeti iken Tâhirîler oldu. ‖ Buhara Tâhirîler (Horasan) egemenliğine geçti: Buhara Horasan Tâhirîlerine bağlı vali idaresine girdi.»","toprak":true, 
   "t": "0821-05-06",
   "devlet": "tahiri-horasan",
   "taraflar": [
@@ -6185,7 +6185,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Abbâsî Hilâfeti iken Tâhirîler oldu. ‖ Semerkant yerleşiminin sahibi Abbâsî Hilâfeti iken Tâhirîler oldu. ‖ Nîşâbur yerleşiminin sahibi Abbâsî Hilâfeti iken Tâhirîler oldu. ‖ Serahs yerleşiminin sahibi Abbâsî Hilâfeti iken Tâhirîler oldu. ‖ Herat yerleşiminin sahibi Abbâsî Hilâfeti iken Tâhirîler oldu. ‖ Belh yerleşiminin sahibi Abbâsî Hilâfeti iken Tâhirîler oldu. ‖ Buhara Tâhirîler (Horasan) egemenliğine geçti: Buhara Horasan Tâhirîlerine bağlı vali idaresine girdi.",
+  "d": "Merv (Mari): Abbâsî Hilâfeti yönetimi sona erdi, Tâhirîler yönetimi başladı. ‖ Semerkant: Abbâsî Hilâfeti yönetimi sona erdi, Tâhirîler yönetimi başladı. ‖ Nîşâbur: Abbâsî Hilâfeti yönetimi sona erdi, Tâhirîler yönetimi başladı. ‖ Serahs: Abbâsî Hilâfeti yönetimi sona erdi, Tâhirîler yönetimi başladı. ‖ Herat: Abbâsî Hilâfeti yönetimi sona erdi, Tâhirîler yönetimi başladı. ‖ Belh: Abbâsî Hilâfeti yönetimi sona erdi, Tâhirîler yönetimi başladı. ‖ Buhara Tâhirîler (Horasan) egemenliğine geçti: Buhara Horasan Tâhirîlerine bağlı vali idaresine girdi.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Me’mûn’un iç karışıklıkların artması üzerine Bağdat’a dönmesinin ardından Horasan Tâhir b. Hüseyin’e verildi. Merv de Tâhirî hânedanının idare merkezi oldu. Ancak daha sonra merkez Nîşâbur’a nakledildi.» | f=821-05-06 tahiri künye f. t=873-08-01: Tâhirî idaresinin sonu (TDV Saffârîler Nîşâbur 873-08) — Merv’de Tâhirî temsilcilerin IX. yy sonunda emirlik yaptığı TDV Merv’de yazılı (aşağıdaki dilime BEYAN). ‖ TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant (22.10.2026'da okundu): «Halife Me’mûn, bu isyanın bastırılmasında büyük yararlıklar gösteren Sâmânî ailesinden Nûh b. Esed’i 204 (819) yılında Semerkant, diğer üç kardeşini de Mâverâünnehir’deki diğer vilâyetlere vali tayin etti. Horasan’da hüküm süren Tâhirîler’e tâbi olan Nûh b. Esed ve kardeşleri, Ya‘kūb b. Leys’in 259’da (873) Tâhirîler’e son vermesinin ardından Saffârîler’e bağlandı.» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «Nîşâbur’u istilâ edip Tâhirîler’in buradaki idaresine son verdi (Şevval 259 / Ağustos 873).» ‖ TDV İslâm Ansiklopedisi, «Nîşâbûr» md., https://islamansiklopedisi.org.tr/nisabur--iran (22.10.2026'da okundu): «Nîşâbur’un asıl gelişimi Tâhirîler’den Abdullah b. Tâhir’in (830-844) idare merkezini Merv’den buraya taşımasıyla başladı. Şehir 259 (873) yılında Saffârî Emîri Ya‘kūb b. Leys’in eline geçti.» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «Nîşâbur’u istilâ edip Tâhirîler’in buradaki idaresine son verdi (Şevval 259 / Ağustos 873).»; t=873-08-01 ay hassasiyeti (Ağustos 873). ‖ BEYANLI YAKLAŞIKLIK: ABİ MERKEZ: Nîşâbur/Merv (Tâhirî Horasan merkezi) — TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Horasan Tâhir b. Hüseyin’e verildi. Merv de Tâhirî hânedanının idare merkezi oldu.» | TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «Bazı kaynaklarda IX ve X. yüzyıllarda Serahs’ın büyüklük bakımından Merv’in yarısı kadar olduğu kaydedilmiştir.» | Serahs’a özgü Tâhirî tanıklığı okunmadı. ‖ TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Tâhirîler ve Saffârîler’in hâkimiyetinin ardından 297’de (909) Ebû Nâsır Ahmed b. İsmâil’in eliyle Sâmânîler’in hâkimiyetine geçen şehirde» | TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Daha sonra Sîstan ve Afganistan’ın bir kısmını itaat altına alan Ya‘kūb, Tâhirîler’in yönetimindeki Herat’ı zaptetti, ardından Bûşenc’e hâkim oldu.» · «Ya‘kūb da Zerenc’de kendi adına hutbe okutarak bağımsızlığını ilân etti (253/867).» | BEYANLI YAKLAŞIKLIK: Herat’ın Ya‘kūb’a geçiş yılı TDV’de yok; “Bûşenc’ten önce” ve 253/867 bağımsızlık ilanı öncesi → 867-01-11 (253 H = 867-01-11→868-01-01, ∩ 867 ilk günü; Herat’ın alışı en geç bu tarihte). tahiri-horasan künye f=0821-05-06. ‖ TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh (22.10.2026'da okundu): «Sonraları Abbâsîler’den bağımsız olarak Horasan’da hüküm süren Tâhirîler’in eline geçen şehir bu dönemde Bânîcûrî emîrlerinin idaresinde kaldı.» · «Ancak 870’te (veya 871) Ya‘kūb b. Leys tarafından şehirden çıkarıldı.» | BEYAN: Belh fiilen Tâhirîlere bağlı Bânîcûrî emîrlerinin idaresindeydi (Dâvûd b. Abbas, 847); egemenlik Tâhirî’de alındı. t=870: TDV “870’te (veya 871)”, ilk yıl alındı. ‖ TDV İslâm Ansiklopedisi, «Buhara» md., https://islamansiklopedisi.org.tr/buhara: «260 (874) yılına kadar Buhara Sâmânîler’e bağlı değildi. Doğrudan Horasan’daki Tâhirîler’e bağlı bir valinin idaresindeydi.» | BEYAN: başlangıç Tâhirî künyesi f (kaynak: atlas künyesi, TDV Tâhirîler md. okunmadı)", "ic_not_kaynak":"f=821-05-06 tahiri künye f (819’da Nûh b. Esed Semerkant valisi: Abbâsî atamalı Sâmânî ailesi, Tâhirîlere tâbi). t=873-08-01 ay (Ağustos 873). | f=821-05-06 tahiri künye f (Tâhir b. Hüseyin Horasan valisi 205/821) | bitiş Tâhirî künyesi t (0873-01-01).",
   "ic_not_ham_gun":"0821-05-06 (kaynak ifadesine göre yıl düzeyi)", "gun": "0821-05-06 (gün kesin değil)",
   "kesinlik": "yil",
@@ -6414,7 +6414,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "AH 22 (642-11 … 643-11) ∩ 643 → 0643-01-01 yıl hassasiyeti; «müslümanlarla Bizanslılar’ın şehir üzerindeki mücadelesi devam etti» (TDV) — ara el değişimleri modele alınmadı"
  },
- { "kimlik":"m-002260", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002260", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « yerleşiminin sahibi Hulefâ-yi Râşidîn Devri iken Emevî Hilâfeti oldu. ‖ Hulefâ-yi Râşidîn’den sonra 661’de Emevîler iktidara geldi; Trablus Emevî döneminde İbâzî Berberîler’in isyanlarına sahne oldu.»","toprak":true, 
   "t": "0661-07-29",
   "devlet": "emevi",
   "taraflar": [
@@ -6433,7 +6433,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Hulefâ-yi Râşidîn Devri iken Emevî Hilâfeti oldu. ‖ Nîşâbur yerleşiminin sahibi Hulefâ-yi Râşidîn Devri iken Emevî Hilâfeti oldu. ‖ Serahs yerleşiminin sahibi Hulefâ-yi Râşidîn Devri iken Emevî Hilâfeti oldu. ‖ Herat yerleşiminin sahibi Hulefâ-yi Râşidîn Devri iken Emevî Hilâfeti oldu. ‖ Hulefâ-yi Râşidîn’den sonra 661’de Emevîler iktidara geldi; Trablus Emevî döneminde İbâzî Berberîler’in isyanlarına sahne oldu.",
+  "d": "Merv (Mari): Hulefâ-yi Râşidîn Devri yönetimi sona erdi, Emevî Hilâfeti yönetimi başladı. ‖ Nîşâbur: Hulefâ-yi Râşidîn Devri yönetimi sona erdi, Emevî Hilâfeti yönetimi başladı. ‖ Serahs: Hulefâ-yi Râşidîn Devri yönetimi sona erdi, Emevî Hilâfeti yönetimi başladı. ‖ Herat: Hulefâ-yi Râşidîn Devri yönetimi sona erdi, Emevî Hilâfeti yönetimi başladı. ‖ Hulefâ-yi Râşidîn’den sonra 661’de Emevîler iktidara geldi; Trablus Emevî döneminde İbâzî Berberîler’in isyanlarına sahne oldu.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Abbâsî ihtilâli Merv’de patlak verdi. Ebû Müslim-i Horasânî 129’da (747) Araplar’dan çok İranlı köylülerle diğer mevâlîden oluşturduğu ordusunun başında şehre girdiğinde çarpışmayı göze alamayan Emevîler’in son Horasan valisi Nasr b. Seyyâr ailesiyle birlikte kaçmayı tercih etti» | TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «Eyalet merkezi Merv’i Ebû Müslim’e bırakmak zorunda kalan Nasr (9 Cemâziyelevvel 130 / 15 Ocak 748)» | ÇELİŞKİ/BEYAN: Merv’in Ebû Müslim eline geçişi TDV Merv’de 129/747, TDV Serahs’ta 15 Ocak 748 (gün). Abbâsî künyesi f=0749-11-28 olduğundan dilim bitişi 750-01-01 yıl hassasiyetiyle yazıldı (diğer Horasan şehirleriyle aynı); gerçek devir 747/748. Künye düzeltme önerisi: abbasi f→747-06 (Abbâsî ihtilâli) ya da bu dilimi “Abbâsî ihtilâli” kimliğine bağlamak. ‖ TDV İslâm Ansiklopedisi, «Nîşâbûr» md., https://islamansiklopedisi.org.tr/nisabur--iran (22.10.2026'da okundu): «Hz. Ali-Muâviye mücadelesi sırasındaki bir isyanla şehir kontrolden çıktıysa da Muâviye zamanında 42 (662) yılında yine Basra Valisi Abdullah b. Âmir tarafından itaat altına alındı. Emevîler devrinde ve Abbâsî hâkimiyetinin başlarında Merv’in gerisinde kalan Nîşâbur’un»; t=0750-01-01 yıl hassasiyeti (Ebû Müslim 747/748’de Merv’i aldı: bkz. Merv dilimi ÇELİŞKİ notu; abbasi künye f=749-11-28). ‖ TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «Serahs, Emevîler’in son Horasan valisi Nasr b. Seyyâr ile Abbâsî ihtilâlinin önde gelen isimlerinden Ebû Müslim-i Horasânî arasındaki mücadelede de zikredilir. Eyalet merkezi Merv’i Ebû Müslim’e bırakmak zorunda kalan Nasr (9 Cemâziyelevvel 130 / 15 Ocak 748) buradan Serahs’a, ardından Tûs ve Nîşâbur’a çekildi.» | BEYAN: Merv ÇELİŞKİ notuna bk.; Serahs’ta Nasr 15 Ocak 748’de çekildi ‖ TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Şehir, Horasan bölgesiyle beraber Abdülmelik b. Mervân zamanında Abdullah b. Hâzim’den geri alındı (73/692).» · «Herat, Abbâsî Devleti’nin kurulmasıyla sonuçlanan karışıklıklar sırasında Arap kabileleri arasında meydana gelen çatışmalara sahne oldu.» | BEYAN: İbn Hâzim (Zübeyrî) dönemi 64-73/684-692 ve İbnü’l-Eş‘as 702 kısa kesintileri ayrı dilim yapılmadı. ‖ TDV İslâm Ansiklopedisi «EMEVÎLER» (https://islamansiklopedisi.org.tr/emeviler) — okundu: «Hulefâ-yi Râşidîn’den sonra 661-750 yılları arasında hüküm süren ilk İslâm hânedanı» | TDV İslâm Ansiklopedisi «TRABLUSGARP» (https://islamansiklopedisi.org.tr/trablusgarp) — okundu: «Ayrıca Emevîler ve Abbâsîler döneminde Hâricîliğin İbâzıyye koluna mensup Berberîler’in isyanlarına ve egemenliğine sahne oldu» | İÇ NOT: Gün 07-29: atlas emevi künyesi f=0661-07-29 (devir günü TDV emeviler yalnız 661 verir) → yıl hassasiyeti", "ic_not_kaynak":"(künye hayalet olmasın) | f: Emevî künyesi f=0661-07-29 | abbasi künye f=749-11-28 nedeniyle 750-01-01 yıl hassasiyeti. | Hulefâ künye t ile aynı gün kullanıldı",
   "ic_not_ham_gun":"0661-07-29 (kaynak ifadesine göre yıl düzeyi)", "gun": "0661-07-29 (gün kesin değil)",
   "kesinlik": "yil",
@@ -6671,7 +6671,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Kunye (ms1) f=0800 yuzyil; kaynak acilmadi, UNESCO ile celismiyor (6.-10. yy)."
  },
- { "kimlik":"m-003387","toprak":true, 
+ { "kimlik":"m-003387", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «lebî başkenti 18 Mart 909’da düştü). ‖ Son Ağlebî emiri Ziyâdetullah 18 Mart 909’da Mısır’a kaçtı; İfrîkıye Fâtımî hâkimiyetine girdi. ‖ Kartaca yerleşiminin sahibi Ağlebîler iken Fâtımî Devleti oldu.»","toprak":true, 
   "t": "0909-03-18",
   "devlet": "fatimi",
   "taraflar": [
@@ -6692,7 +6692,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Son Ağlebî emiri Ziyâdetullah 18 Mart 909’da Mısır’a kaçtı; Ağlebîler’den sonra Sefâkus Fâtımî hâkimiyetine girdi. ‖ Ağlebîler yıkılınca Kafsa 296’da (909) Fâtımîler’in eline geçti; ilk yıllarda şiddetli mezhep çatışmaları yaşandı. ‖ Ağlebîler’in ardından Trablus Fâtımîler’in hâkimiyetine girdi (Ağlebî başkenti 18 Mart 909’da düştü). ‖ Son Ağlebî emiri Ziyâdetullah 18 Mart 909’da Mısır’a kaçtı; İfrîkıye Fâtımî hâkimiyetine girdi. ‖ Kartaca yerleşiminin sahibi Ağlebîler iken Fâtımî Devleti oldu.",
+  "d": "Son Ağlebî emiri Ziyâdetullah 18 Mart 909’da Mısır’a kaçtı; Ağlebîler’den sonra Sefâkus Fâtımî hâkimiyetine girdi. ‖ Ağlebîler yıkılınca Kafsa 296’da (909) Fâtımîler’in eline geçti; ilk yıllarda şiddetli mezhep çatışmaları yaşandı. ‖ Ağlebîler’in ardından Trablus Fâtımîler’in hâkimiyetine girdi (Ağlebî başkenti 18 Mart 909’da düştü). ‖ Son Ağlebî emiri Ziyâdetullah 18 Mart 909’da Mısır’a kaçtı; İfrîkıye Fâtımî hâkimiyetine girdi. ‖ Kartaca: Ağlebîler yönetimi sona erdi, Fâtımî Devleti yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi «AĞLEBÎLER» (https://islamansiklopedisi.org.tr/aglebiler) — okundu: «18 Mart 909’da götürebileceği kadar eşyayı yanına alarak Mısır’a kaçtı» | TDV İslâm Ansiklopedisi «FÂTIMÎLER» (https://islamansiklopedisi.org.tr/fatimiler) — okundu: «Ebû Abdullah, Ağlebîler’in başşehri Rakkāde’yi ele geçirip son emîrleri olan Ziyâdetullah’ı şehirden çıkarmayı başardı (296/909)» | TDV İslâm Ansiklopedisi «SEFÂKUS» (https://islamansiklopedisi.org.tr/sefakus) — okundu: «Ağlebîler’den sonra Fâtımî hâkimiyetine giren Sefâkus» | İÇ NOT: Gün Ağlebî devlet merkezinin düşüşünün günüdür (18 Mart 909, Jülyen); Sefâkus’un tam el değiştirme günü kaynakta yok → kesinlik gün ama devir günü başkentin düşüşüne bağlanmıştır ‖ TDV İslâm Ansiklopedisi «KAFSA» (https://islamansiklopedisi.org.tr/kafsa) — okundu: «296’da (909) Fâtımîler’in eline geçen Kafsa’da ilk yıllarda şiddetli mezhep çatışmaları yaşandı» | TDV İslâm Ansiklopedisi «AĞLEBÎLER» (https://islamansiklopedisi.org.tr/aglebiler) — okundu: «18 Mart 909’da götürebileceği kadar eşyayı yanına alarak Mısır’a kaçtı» | TDV İslâm Ansiklopedisi «FÂTIMÎLER» (https://islamansiklopedisi.org.tr/fatimiler) — okundu: «Ebû Abdullah, Ağlebîler’in başşehri Rakkāde’yi ele geçirip son emîrleri olan Ziyâdetullah’ı şehirden çıkarmayı başardı (296/909)» | İÇ NOT: Gün 03-18 Ağlebî başkentinin düşüşüne bağlı alt sınırdır (TDV aglebiler 18 Mart 909); Kafsa’nın el değiştirme günü TDV’de yok → kesinlik yıl ‖ TDV İslâm Ansiklopedisi «TRABLUSGARP» (https://islamansiklopedisi.org.tr/trablusgarp) — okundu: «Ağlebîler’in ardından Trablusgarp, Fâtımîler’in ve Zîrîler’in hâkimiyetine girdi» | TDV İslâm Ansiklopedisi «AĞLEBÎLER» (https://islamansiklopedisi.org.tr/aglebiler) — okundu: «18 Mart 909’da götürebileceği kadar eşyayı yanına alarak Mısır’a kaçtı» | TDV İslâm Ansiklopedisi «FÂTIMÎLER» (https://islamansiklopedisi.org.tr/fatimiler) — okundu: «Ebû Abdullah, Ağlebîler’in başşehri Rakkāde’yi ele geçirip son emîrleri olan Ziyâdetullah’ı şehirden çıkarmayı başardı (296/909)» | İÇ NOT: Gün 03-18 başkentin düşüşüne bağlı alt sınır; Trablus’un devir yılı TDV’de yok → yıl ‖ ABİ MERKEZ: Kayrevan (İfrîkıye merkezi) — bağ: TDV kafsa «Hassân, Kafsa’yı İfrîkıye’nin üç bölgesinden birinin merkezi haline getirdi»; BEYANLI YAKLAŞIKLIK: bu yerleşimin kendi sahibi için ayrı kaynak bulunamadı, Kayrevan zincirine bağlandı | TDV İslâm Ansiklopedisi «AĞLEBÎLER» (https://islamansiklopedisi.org.tr/aglebiler) — okundu: «18 Mart 909’da götürebileceği kadar eşyayı yanına alarak Mısır’a kaçtı» | TDV İslâm Ansiklopedisi «FÂTIMÎLER» (https://islamansiklopedisi.org.tr/fatimiler) — okundu: «Ebû Abdullah, Ağlebîler’in başşehri Rakkāde’yi ele geçirip son emîrleri olan Ziyâdetullah’ı şehirden çıkarmayı başardı (296/909)» | İÇ NOT: Gün başkentin düşüşüne bağlı; Kâbis’in tam el değiştirme günü kaynakta yok ‖ TDV İslâm Ansiklopedisi «Ağlebîler», https://islamansiklopedisi.org.tr/aglebiler (açıldı 22.10.2026): «Son Ağlebî hükümdarı III. Ziyâdetullah … 18 Mart 909’da götürebileceği kadar eşyayı yanına alarak Mısır’a kaçtı»; TDV İslâm Ansiklopedisi «Fâtımîler», https://islamansiklopedisi.org.tr/fatimiler (açıldı 22.10.2026): «Ebû Abdullah, Ağlebîler’in başşehri Rakkāde’yi ele geçirip son emîrleri olan Ziyâdetullah’ı şehirden çıkarmayı başardı (296/909)» | ABİ MERKEZ: Kayrevan/Rakkâde",
   "gun": "18 Mart 909 (gün)",
   "kesinlik": "gun",
@@ -6776,7 +6776,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Tilimsân’ın Fâtımî’ye geri dönüşü TDV’de açık söylenmez; Ya‘lâ’nın ölümü ve «Mağrib’in Fâtımîler’in elinden çıkması» (TDV) arasında Fâtımî nominal üstünlüğü BEYANLI YAKLAŞIKLIK; AH 347 kesişimi alt sınır || ic_not_takvim: Hicrî 347 yılı (Jülyen 0958-03-25 … 0959-03-13; sivil tablo hesabı, ±1-2 gün) ∩ kaynağın miladî yılı 958 → kesişimin ilk günü 0958-03-25; gün KAYNAKTA YOK, alt sınırdır"
  },
- { "kimlik":"m-003898","toprak":true,  "sonra":["m-003906"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Fâtımîler’in Mısır’a intikalinden sonra Trablus Zîrîler’in hâkimiyetine girdi»",
+ { "kimlik":"m-003898", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «asiyetindedir. ‖ Fâtımî Halifesi Muiz Mısır’a giderken İfrîkıye’yi Zîrîler’e bıraktı; Sefâkus Zîrî idaresine girdi. ‖ Fâtımîler’in Mısır’a intikalinin ardından Kafsa Zîrîler’in egemenliğine bırakıldı.»","toprak":true,  "sonra":["m-003906"], "sira_dayanak":"mantıksal (kaynaksız) — maddenin kendi metni: «Fâtımîler’in Mısır’a intikalinden sonra Trablus Zîrîler’in hâkimiyetine girdi»",
   "t": "0972-01-01",
   "devlet": "ziriler",
   "taraflar": [
@@ -6797,7 +6797,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Fâtımîler’in Mısır’a intikalinden sonra Trablus Zîrîler’in hâkimiyetine girdi; XI. yüzyılda Zenâteli vali Saîd b. Hazrûn Benî Zuğbe tarafından öldürülüp yerel hâkimiyet el değiştirdi (tarihsiz, modele alınmadı). ‖ Fâtımî Halifesi Muiz idare merkezini Mısır’a taşıyıp bölgeden ayrıldı (361/972); Mağrib Fâtımîler’in elinden çıktı ve Tilimsân Zenâte, Zîrî, Benî Hilâl arasında hâkimiyet mücadelelerine sahne oldu. ‖ Muiz-Lidînillâh Bulukkîn’i Mağrib valisi tayin edip Mısır’a taşındı; Zîrîler fiilen bağımsız hareket etti. ‖ Kartaca yerleşiminin sahibi Fâtımî Devleti iken Zîrîler (Kuzey Afrika) oldu. Tarih yıl hassasiyetindedir. ‖ Fâtımî Halifesi Muiz Mısır’a giderken İfrîkıye’yi Zîrîler’e bıraktı; Sefâkus Zîrî idaresine girdi. ‖ Fâtımîler’in Mısır’a intikalinin ardından Kafsa Zîrîler’in egemenliğine bırakıldı.",
+  "d": "Fâtımîler’in Mısır’a intikalinden sonra Trablus Zîrîler’in hâkimiyetine girdi; XI. yüzyılda Zenâteli vali Saîd b. Hazrûn Benî Zuğbe tarafından öldürülüp yerel hâkimiyet el değiştirdi (tarihsiz, modele alınmadı). ‖ Fâtımî Halifesi Muiz idare merkezini Mısır’a taşıyıp bölgeden ayrıldı (361/972); Mağrib Fâtımîler’in elinden çıktı ve Tilimsân Zenâte, Zîrî, Benî Hilâl arasında hâkimiyet mücadelelerine sahne oldu. ‖ Muiz-Lidînillâh Bulukkîn’i Mağrib valisi tayin edip Mısır’a taşındı; Zîrîler fiilen bağımsız hareket etti. ‖ Kartaca: Fâtımî Devleti yönetimi sona erdi, Zîrîler (Kuzey Afrika) yönetimi başladı. Tarih yıl hassasiyetindedir. ‖ Fâtımî Halifesi Muiz Mısır’a giderken İfrîkıye’yi Zîrîler’e bıraktı; Sefâkus Zîrî idaresine girdi. ‖ Fâtımîler’in Mısır’a intikalinin ardından Kafsa Zîrîler’in egemenliğine bırakıldı.",
   "kaynak": "TDV İslâm Ansiklopedisi «TRABLUSGARP» (https://islamansiklopedisi.org.tr/trablusgarp) — okundu: «Ağlebîler’in ardından Trablusgarp, Fâtımîler’in ve Zîrîler’in hâkimiyetine girdi» · «V. (XI.) yüzyılda Benî Hilâl kabilesinin Kuzey Afrika’ya göçü sırasında kabilenin Benî Zuğbe kolu Trablusgarp’a girdi ve şehrin valisi Zenâteli Saîd b. Hazrûn’u öldürerek buraya hâkim oldu» | TDV İslâm Ansiklopedisi «ZÎRÎLER» (https://islamansiklopedisi.org.tr/ziriler) — okundu: «Fâtımî Halifesi Muiz-Lidînillâh, Bulukkîn’i Mağrib valiliğine tayin ederek Kayrevan’a yerleştirdi (361/972) ve devletin idare merkezini Mısır’a naklederek bölgeden ayrıldı» | İÇ NOT: BEYANLI YAKLAŞIKLIK + ÇELİŞKİ: TDV ziriler 978’de «Trablus ve Sicilya dışındaki» valilikleri Bulukkîn’e bıraktı (Trablus Zîrî’ye verilmedi); TDV trablusgarp «Fâtımîler’in ve Zîrîler’in hâkimiyeti» der. Atlas künyesi trablus-benihazrun (1001-1146, Vikipedi kaynaklı) kullanılmadı: TDV Hazrûn’u «vali» ve Benî Zuğbe’yi sonraki hâkim yapar; tarih verilmez. Yerel hâkimiyet (Hazrûn/Zuğbe) modele alınmadı ‖ BOŞLUK BEYANI: arandı, bulunamadı: Tilimsan’ın 972-1080 arası tek sahibi — TDV İslâm Ansiklopedisi «TİLİMSÂN» (https://islamansiklopedisi.org.tr/tilimsan) — okundu: «Mağrib’in Fâtımîler’in elinden çıkması ve ardından Benî Hilâl Arapları’nın bölgeye akın etmesiyle Tilimsân hâkimiyet mücadelelerine sahne oldu» · «1080 yılında Murâbıt Hükümdarı Yûsuf b. Tâşfîn, Tilimsân ve çevresindeki Zenâte Berberîleri’nin hâkimiyetine son verip» | TDV İslâm Ansiklopedisi «ZÎRÎLER» (https://islamansiklopedisi.org.tr/ziriler) — okundu: «Fâtımî Halifesi Muiz-Lidînillâh, Bulukkîn’i Mağrib valiliğine tayin ederek Kayrevan’a yerleştirdi (361/972) ve devletin idare merkezini Mısır’a naklederek bölgeden ayrıldı» | TDV ifren: «Şâle’den Tâdlâ’ya … üçüncü Benî İfren emirliği» Tilimsân’ı kapsamaz; Yıfrenî kimliği 958 sonrası Tilimsân için kullanılmadı ‖ ABİ MERKEZ: Kayrevan (İfrîkıye merkezi) — bağ: TDV kafsa «Hassân, Kafsa’yı İfrîkıye’nin üç bölgesinden birinin merkezi haline getirdi»; BEYANLI YAKLAŞIKLIK: bu yerleşimin kendi sahibi için ayrı kaynak bulunamadı, Kayrevan zincirine bağlandı | TDV İslâm Ansiklopedisi «ZÎRÎLER» (https://islamansiklopedisi.org.tr/ziriler) — okundu: «Fâtımî Halifesi Muiz-Lidînillâh, Bulukkîn’i Mağrib valiliğine tayin ederek Kayrevan’a yerleştirdi (361/972) ve devletin idare merkezini Mısır’a naklederek bölgeden ayrıldı» ‖ TDV İslâm Ansiklopedisi «Zîrîler», https://islamansiklopedisi.org.tr/ziriler (açıldı 22.10.2026): «Fâtımî Halifesi Muiz-Lidînillâh, Bulukkîn’i Mağrib valiliğine tayin ederek Kayrevan’a yerleştirdi (361/972) ve devletin idare merkezini Mısır’a naklederek bölgeden ayrıldı»; «Kuzey Afrika Zîrîleri (972-1148)» | BEYANLI YAKLAŞIKLIK: 1052–1062 arasında Tunus’ta Benî Hilâl/Hammâdî vesâyeti kısa aralıklarla (TDV «Tunus»: «Tunus kısa aralıklarla Zîrîler’in ve Hammâdîler’in eline geçtiyse de…») — tarihsiz olduğundan ayrı dilim açılmadı, Zîrî çizgisinde bırakıldı; ABİ MERKEZ: Kayrevan/Tunus ‖ TDV İslâm Ansiklopedisi «SEFÂKUS» (https://islamansiklopedisi.org.tr/sefakus) — okundu: «Fâtımîler’in Mısır’a intikalinden sonra Zîrîler’in idaresine bırakıldı» | TDV İslâm Ansiklopedisi «ZÎRÎLER» (https://islamansiklopedisi.org.tr/ziriler) — okundu: «Fâtımî Halifesi Muiz-Lidînillâh, Bulukkîn’i Mağrib valiliğine tayin ederek Kayrevan’a yerleştirdi (361/972) ve devletin idare merkezini Mısır’a naklederek bölgeden ayrıldı» | İÇ NOT: AH 361 (971-10-24 … 972-10-11) ∩ 972 → ilk gün 0972-01-01, yıl hassasiyeti ‖ TDV İslâm Ansiklopedisi «KAFSA» (https://islamansiklopedisi.org.tr/kafsa) — okundu: «Kafsa, Fâtımîler’in Mısır’a intikalinin ardından Zîrîler’in egemenliğine bırakıldı» | TDV İslâm Ansiklopedisi «ZÎRÎLER» (https://islamansiklopedisi.org.tr/ziriler) — okundu: «Fâtımî Halifesi Muiz-Lidînillâh, Bulukkîn’i Mağrib valiliğine tayin ederek Kayrevan’a yerleştirdi (361/972) ve devletin idare merkezini Mısır’a naklederek bölgeden ayrıldı» | İÇ NOT: AH 361 ∩ 972 → 0972-01-01 yıl hassasiyeti",
   "gun": "972 (yıl)",
   "kesinlik": "yil",
@@ -6907,7 +6907,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-004653","toprak":true, 
+ { "kimlik":"m-004653", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « Câmî emirliği kuruldu; Zîrîler Sûse-Kâbis arasındaki sahil şeridine sıkıştı. ‖ Kartaca yerleşiminin sahibi Zîrîler (Kuzey Afrika) iken Benî Horasan (Tunus) Emirliği oldu. Tarih yıl hassasiyetindedir.»","toprak":true, 
   "t": "1062-01-01",
   "devlet": "kabis-emirligi",
   "taraflar": [
@@ -6929,7 +6929,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Benî Hilâl istilâsı sırasında Kâbis’te Benî Câmî emirliği kuruldu; Zîrîler Sûse-Kâbis arasındaki sahil şeridine sıkıştı. ‖ Kartaca yerleşiminin sahibi Zîrîler (Kuzey Afrika) iken Benî Horasan (Tunus) Emirliği oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Benî Hilâl istilâsı sırasında Kâbis’te Benî Câmî emirliği kuruldu; Zîrîler Sûse-Kâbis arasındaki sahil şeridine sıkıştı. ‖ Kartaca: Zîrîler (Kuzey Afrika) yönetimi sona erdi, Benî Horasan (Tunus) Emirliği yönetimi başladı. Tarih yıl hassasiyetindedir.",
   "kaynak": "TDV İslâm Ansiklopedisi «TUNUS» (https://islamansiklopedisi.org.tr/tunus) — okundu: «Bedevîlerin çıkardığı kargaşa sırasında … Kābis’te Benî Câmî … emirlikleri kuruldu» | TDV İslâm Ansiklopedisi «ZÎRÎLER» (https://islamansiklopedisi.org.tr/ziriler) — okundu: «Muiz döneminde (1062-1108) Benî Hilâl’in istilâsı Zîrîler’i Sûse ve Kābis arasındaki sahil şeridine hapsetti» | f=1062: MS1 künyesi (kabis-emirligi f; Vikipedi/Baadj kaynaklı atıf, açılmadı) | İÇ NOT: TDV bu emirliği YILLANDIRMAZ; 1062 yalnız ikincil — BEYANLI; TDV sefakus: Hammû 493/1099’da «Kābis emîrine sığındı» (emirlik 1099’da hâlâ ayrı) ‖ TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «Abdülhakk’ın 1062’de bağımsızlığını ilân etmesiyle Tunus şehrinde Horasânîler dönemi başladı» ve «Horasânîler’in başşehri olarak kaldığı dönemde (1062-1159)» | BEYANLI YAKLAŞIKLIK: Kartaca için abi merkez Tunus (TDV «Tunus»: Kartaca «bugün Tunus şehrinin banliyösü»); ABİ MERKEZ: Tunus", "ic_not_kaynak":"(MS1 künyesi)",
   "gun": "1062 (yıl)",
   "kesinlik": "yil",
@@ -7239,7 +7239,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Michael E. Moseley, The Incas and Their Ancestors, rev. ed., Thames & Hudson, 2001, böl. 1 'Introduction' (archive.org: the-incas-and-their-ancestors-second-revised-edition-michael-edward-moseley-z-lib.org, OCR metin; bölüm 9 gövdesi bu metinde YOK, okunamadı): \"the archaeological record indicates that Inca political development began as a gradual process shortly after AD 1000\" | ms1 künyesi (kuzco-krallik; yeniden yazılmadı): 'Killke Cuzco was apparently a young señorío, likely confederated with Chokepukio by about AD 1200' (Moseley 2001, böl. 9; açılamadı)", "ic_not_kaynak":"f=1200: ms1 künye f.",
   "sinir_id": []
  },
- { "kimlik":"m-006859", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006859", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Xi'an (Chang'an) yerleşiminin sahibi Jin (Curçen) iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1231-10-10",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -7258,14 +7258,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Xi'an (Chang'an) yerleşiminin sahibi Jin (Curçen) iken Moğol İmparatorluğu oldu.",
+  "d": "Xi'an (Chang'an): Jin (Curçen) yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "Jin shi, juan 17 «慶山奴棄京兆東還» (正大八年 9. ay 丙申 = 1231-10-10) · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · BEYAN: Jin'in terk ettiği şehre Moğol yönetiminin fiilî giriş günü kaynakta okunmadı; terk günü devir alındı (BEYANLI YAKLAŞIKLIK).", "ic_not_kaynak":"BİTİŞ: Moğol künye t=1260-01-01 (yıl düzeyi)",
   "ic_not_ham_gun":"1231-10-10 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1231-10-10 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "BEYANLI YAKLAŞIKLIK içerir (kaynak alanına bak). Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-005404", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-005404", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Luoyang yerleşiminin sahibi Song iken Jin (Curçen) oldu.»","toprak":true, 
   "t": "1126-11-29",
   "devlet": "jin-hanedani",
   "taraflar": [
@@ -7284,14 +7284,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Luoyang yerleşiminin sahibi Song iken Jin (Curçen) oldu.",
+  "d": "Luoyang: Song yönetimi sona erdi, Jin (Curçen) yönetimi başladı.",
   "kaynak": "Jin shi, juan 3 (1126-11-29; üstte) ‖ BİTİŞ: Jin shi, juan 18 «Aizong ji xia» (zh.wikisource.org/wiki/金史/卷18): 「六月己卯，官奴及其党…中京留守、權參政烏林答胡土棄城奔蔡」 ; 「壬午，中京破，留守兼便宜總帥強伸死之」 (天興二年 6. ay 壬午 = 1233-07-17 Jülyen; Jin 'Zhongjing' = Luoyang) · BEYAN: Jin shi 17 「三月丁亥，大元軍平中京，留守撒合輦投水死」 (天興元年 3. ay 丁亥 = 1232-03-29) Moğol ilk 'pacify'; Jin'in geri aldığı ve 1233-07-17'de kesin düştüğü kabul edildi (iki ifade arasında açıkça 'geri alma' kaydı okunmadı) — BEYANLI YAKLAŞIKLIK.",
   "ic_not_ham_gun":"1126-11-29 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1126-11-29 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "BEYANLI YAKLAŞIKLIK içerir (kaynak alanına bak). Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-007567", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-007567", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Jingzhou yerleşiminin sahibi Song iken Yuan oldu.»","toprak":true, 
   "t": "1275-05-03",
   "devlet": "yuan-hanedani",
   "taraflar": [
@@ -7310,14 +7310,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Jingzhou yerleşiminin sahibi Song iken Yuan oldu.",
+  "d": "Jingzhou: Song yönetimi sona erdi, Yuan yönetimi başladı.",
   "kaynak": "Yuan shi, juan 8 「阿里海牙入江陵」 (1275-05-03).",
   "ic_not_ham_gun":"1275-05-03 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1275-05-03 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): Yuan shi, juan 8 «阿里海牙入江陵» (1275-05-03) + Tuotuo vd., Song shi, juan 47, 德祐元年四月戊申 «以江陵降» (Song tarafı kaydı; metin zh.wikisource transkripsiyonundan okundu; 戊申 günü Jülyen hesabıyla 1275-05-04, yani 1 gün fark; Song shi ile Yuan shi kısmen aynı kaynak geleneğidir).",
   "sinir_id": []
  },
- { "kimlik":"m-006887", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006887", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Taiyuan yerleşiminin sahibi Jin (Curçen) iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1234-02-09",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -7336,14 +7336,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Taiyuan yerleşiminin sahibi Jin (Curçen) iken Moğol İmparatorluğu oldu.",
+  "d": "Taiyuan: Jin (Curçen) yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "Tuotuo vd., Jin shi, juan 18 «Aizong ji xia» (zh.wikisource.org/wiki/金史/卷18): 「己酉，承麟即皇帝位。…帝自縊于幽蘭軒。…末帝為亂兵所害，金亡。」 (天興三年 1. ay 己酉 = 1234-02-09 Jülyen; Jin künye t ile aynı) · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元»)", "ic_not_kaynak":"BİTİŞ: Moğol künye t=1260-01-01",
   "ic_not_ham_gun":"1234-02-09 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1234-02-09 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; Boyle'a göre ay aralığı 2 Şubat-3 Mart 1234 ile uyumlu): Tuotuo vd., Jin shi, juan 18 «Aizong ji xia» (zh.wikisource.org/wiki/金史/卷18) + Rashid al-Din, Cami'ü't-tevarih, Boyle çevirisi (Successors of Genghis Khan, 1971) s. 40: Altan-Khan (Aizong) Ts'ai-chou'da yakıldı, Kitay ülkelerinin fethi morin yil = at yılı, Cemaziyelevvel 631 [2 Şubat-3 Mart 1234].",
   "sinir_id": []
  },
- { "kimlik":"m-005402", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-005402", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Zhengding yerleşiminin sahibi Song iken Jin (Curçen) oldu.»","toprak":true, 
   "t": "1126-09-26",
   "devlet": "jin-hanedani",
   "taraflar": [
@@ -7362,14 +7362,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Zhengding yerleşiminin sahibi Song iken Jin (Curçen) oldu.",
+  "d": "Zhengding: Song yönetimi sona erdi, Jin (Curçen) yönetimi başladı.",
   "kaynak": "Jin shi, juan 3 «克真定» (1126-09-26) ‖ BİTİŞ: Jin shi, juan 17 «Aizong ji shang» (zh.wikisource.org/wiki/金史/卷17): 「夏四月辛卯朔，恆山公武仙自真定府來奔。」 (正大二年 4. ay 辛卯朔 = 1225-05-09 Jülyen) · BEYAN: Yuan shi 1: 「木華黎徇地至真定，武仙出降。以史天倪為河北西路兵馬都元帥」 (1218) ; 「武仙以真定叛，殺史天倪。」; Jin shi 15: 「甲辰，威州刺史武仙…尋進仙權知真定府事」, 「真定招撫使武仙」 — 1218-1225 arası Wu Xian (Jin 'Hengshan gong') yönetiminde Jin-Moğol arası gidiş gelişler tek bir kalıcı gün vermiyor; Wu Xian'ın şehri terk ettiği gün (1225-05-09) Moğol devri alındı (BEYANLI YAKLAŞIKLIK).",
   "ic_not_ham_gun":"1126-09-26 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1126-09-26 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "BEYANLI YAKLAŞIKLIK içerir (kaynak alanına bak). Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006748", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006748", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Zhengding yerleşiminin sahibi Jin (Curçen) iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1225-05-09",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -7388,14 +7388,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Zhengding yerleşiminin sahibi Jin (Curçen) iken Moğol İmparatorluğu oldu.",
+  "d": "Zhengding: Jin (Curçen) yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "Jin shi, juan 17 «恆山公武仙自真定府來奔» (1225-05-09) · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · BEYAN: Şehre Moğol (Shi Tianze) yönetiminin giriş günü kaynakta okunmadı; Wu Xian'ın ayrılışı devir sayıldı.", "ic_not_kaynak":"BİTİŞ: Moğol künye t=1260-01-01",
   "ic_not_ham_gun":"1225-05-09 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1225-05-09 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "BEYANLI YAKLAŞIKLIK içerir (kaynak alanına bak). Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006931", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006931", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Çengdu (Chengdu) yerleşiminin sahibi Song iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1236-10-31",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -7414,14 +7414,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Çengdu (Chengdu) yerleşiminin sahibi Song iken Moğol İmparatorluğu oldu.",
+  "d": "Çengdu (Chengdu): Song yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "Yuan shi, juan 2 「冬十月，闊端入成都。」 (1236, 10. ay) · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · ic_not: Yuan shi 3 «宋四川制置使蒲澤之攻成都» (1258).", "ic_not_kaynak":"BİTİŞ: Moğol künye t=1260-01-01",
   "ic_not_ham_gun":"1236-10-31 (Jülyen; kaynak ifadesine göre ay ilk günü düzeyi)", "gun": "1236-10-31 (Jülyen takvimi)",
   "kesinlik": "ay",
   "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003777", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003777", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Yangzhou yerleşiminin sahibi Güney Tang iken Sonraki Zhou oldu.»","toprak":true, 
   "t": "0958-04-09",
   "devlet": "sonraki-zhou-5hanedan",
   "taraflar": [
@@ -7440,14 +7440,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Yangzhou yerleşiminin sahibi Güney Tang iken Sonraki Zhou oldu.",
+  "d": "Yangzhou: Güney Tang yönetimi sona erdi, Sonraki Zhou yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 12 「己亥，克淮南十有四州，以江為界」 (958-04-09) ‖ BİTİŞ: Zhou'nun sonu 960-02-04 (cin3 Kaifeng zinciri; Tuotuo vd., Song shi, juan 1 «Taizu ben ji 1» (zh.wikisource…).",
   "ic_not_ham_gun":"0958-04-09 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "0958-04-09 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-007582", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-007582", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Yangzhou yerleşiminin sahibi Song iken Yuan oldu.»","toprak":true, 
   "t": "1276-08-23",
   "devlet": "yuan-hanedani",
   "taraflar": [
@@ -7466,14 +7466,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Yangzhou yerleşiminin sahibi Song iken Yuan oldu.",
+  "d": "Yangzhou: Song yönetimi sona erdi, Yuan yönetimi başladı.",
   "kaynak": "Yuan shi, juan 9 「乙巳，朱煥以揚州降」 (1276-08-23) · 「置行御史臺于揚州」 (至元十四年) Yuan idaresinin sürdüğünü gösterir.",
   "ic_not_ham_gun":"1276-08-23 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1276-08-23 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003704", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003704", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Fuzhou yerleşiminin sahibi Güney Tang iken Wuyue oldu.»","toprak":true, 
   "t": "0947-01-01",
   "devlet": "wuyue",
   "taraflar": [
@@ -7492,14 +7492,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Fuzhou yerleşiminin sahibi Güney Tang iken Wuyue oldu.",
+  "d": "Fuzhou: Güney Tang yönetimi sona erdi, Wuyue yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 67 「遂取福州而還」 (Wuyue Fuzhou'yu aldı; yıl 947 BEYANLI üst sınır) ‖ BİTİŞ: Song shi, juan 4 (cin3 Hangzhou yaması): 「五月乙酉，…錢俶獻其兩浙諸州」 (Wuyue → Song, 978-06-09; Hangzhou ile aynı devir) · BEYAN: Fuzhou'nun Wuyue'ya fiilen bağlı kalışı 978'e kadar (Xin Wudai 67 sayfa notundan, cin2 sınır maddesinin aktardığı «自唐乾寧二年…至皇朝太平興國三年國除» — doğrulanmadı; Xin Wudai 67 gövdesi: 「太平興國三年，詔俶來朝，俶舉族歸于京師，國除」); şehir adıyla 978 teslim kaydı okunmadı (Hangzhou'dan devralındı — BEYANLI YAKLAŞIKLIK).",
   "ic_not_ham_gun":"0947-01-01 (Jülyen; kaynak ifadesine göre yıl düzeyi)", "gun": "947 (yalnız yıl biliniyor; Jülyen takvimi)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK içerir (kaynak alanına bak). Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-007618", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-007618", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kanton (Guangzhou) yerleşiminin sahibi Song iken Yuan oldu.»","toprak":true, 
   "t": "1278-12-29",
   "devlet": "yuan-hanedani",
   "taraflar": [
@@ -7518,14 +7518,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Kanton (Guangzhou) yerleşiminin sahibi Song iken Yuan oldu.",
+  "d": "Kanton (Guangzhou): Song yönetimi sona erdi, Yuan yönetimi başladı.",
   "kaynak": "Song shi 47 「癸亥，大軍入廣州」 (1278-12-29).",
   "ic_not_ham_gun":"1278-12-29 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1278-12-29 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003748", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-003748", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Changsha yerleşiminin sahibi Güney Tang iken Sonraki Zhou oldu.»","toprak":true, 
   "t": "0952-01-01",
   "devlet": "sonraki-zhou-5hanedan",
   "taraflar": [
@@ -7544,14 +7544,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Changsha yerleşiminin sahibi Güney Tang iken Sonraki Zhou oldu.",
+  "d": "Changsha: Güney Tang yönetimi sona erdi, Sonraki Zhou yönetimi başladı.",
   "kaynak": "Xin Wudai shi, juan 66 «Chu shi jia» (zh.wikisource.org/wiki/新五代史/卷66): 「周廣順三年，言奉表京師，以邀封爵。…乃升朗州為武平軍，在武安軍上，以言為節度使，因以武安授進逵」 ; 「顯德元年，拜行逢武清軍節度使，權知潭州軍府事」 · BEYAN: 952-963 Tanzhou'nun (Changsha) fiilî sahibi Liu Yan / Wang Kui / Zhou Xingfeng'in Wuping-Wu'an jun valilikleridir; Sonraki Zhou/Song nominal egemenliği altında yazıldı (BEYANLI YAKLAŞIKLIK).", "ic_not_kaynak":"(müstakil devlet künyesi yok)",
   "ic_not_ham_gun":"0952-01-01 (Jülyen; kaynak ifadesine göre yıl düzeyi)", "gun": "952 (yalnız yıl biliniyor; Jülyen takvimi)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK içerir (kaynak alanına bak). Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-007579", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-007579", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Changsha yerleşiminin sahibi Song iken Yuan oldu.»","toprak":true, 
   "t": "1276-01-18",
   "devlet": "yuan-hanedani",
   "taraflar": [
@@ -7570,14 +7570,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Changsha yerleşiminin sahibi Song iken Yuan oldu.",
+  "d": "Changsha: Song yönetimi sona erdi, Yuan yönetimi başladı.",
   "kaynak": "Yuan shi 9 「克潭州」 (1276-01-18) · Yuan shi 9 (至元十四年): 「潭州行省遣使上言：「廣南西路慶遠、欝林…皆降」」 (Tanzhou'da Yuan eyalet idaresi).",
   "ic_not_ham_gun":"1276-01-18 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1276-01-18 (Jülyen takvimi)",
   "kesinlik": "gun",
   "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; ay düzeyinde uyumlu): Yuan shi, juan 9 «克潭州» (1276-01-18) + Tuotuo vd., Song shi, juan 47, 德祐二年春正月丁卯朔 (丁卯 = Jülyen 1276-01-18, hesapla): Tanzhou kuşatması 1275-10'dan, Li Fu ölümü ve şehrin düşüşü 1276 Ocak (metin zh.wikisource transkripsiyonundan okundu).",
   "sinir_id": []
  },
- { "kimlik":"m-006595", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-006595", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Liaoyang yerleşiminin sahibi Jin (Curçen) iken Doğu Xia (Pu-xian Wannu) oldu.»","toprak":true, 
   "t": "1215-10-24",
   "devlet": "dongxia",
   "taraflar": [
@@ -7596,14 +7596,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Liaoyang yerleşiminin sahibi Jin (Curçen) iken Doğu Xia (Pu-xian Wannu) oldu.",
+  "d": "Liaoyang: Jin (Curçen) yönetimi sona erdi, Doğu Xia (Pu-xian Wannu) yönetimi başladı.",
   "kaynak": "Jin shi 14 「遼東賊蒲鮮萬奴僭號，改元天泰」 (1215-10-24) · Yuan shi 1 「據遼東，僭稱天王，國號大真」 ‖ BİTİŞ (AY DÜZEYİ): Yuan shi, juan 1: 「十一年丙子春，還廬…冬十月，蒲鮮萬奴降，以其子帖哥入侍」 (1216, 10. ay ilk günü 1216-11-11 Jülyen) · BEYANLI YAKLAŞIKLIK: kaynaklarda şehir adı 'Liaoyang/Dongjing' ile Wannu hâkimiyeti açıkça geçmez (yalnız 『遼東』); Yuan shi, juan 119 'Muqali: 「乙亥，裨將蕭也先以計平定東京」' (gün yıl vermez; 1214-1215) Moğol'un Dongjing'i aldığını gösterir — iki ifade çelişkili: Wannu rejimi 1215-10'dan itibaren 'Liaodong'u elinde tuttuğu varsayıldı; atlas 'dongxia' künyesi f=1215-01-01 ile hizalı.",
   "ic_not_ham_gun":"1215-10-24 (Jülyen; kaynak ifadesine göre ay ilk günü düzeyi)", "gun": "1215-10-24 (Jülyen takvimi)",
   "kesinlik": "ay",
   "ic_not": "BEYANLI YAKLAŞIKLIK içerir (kaynak alanına bak). Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006612", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006612", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Ayrıntı ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Liaoyang yerleşiminin sahibi Doğu Xia (Pu-xian Wannu) iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1216-11-11",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -7622,14 +7622,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Liaoyang yerleşiminin sahibi Doğu Xia (Pu-xian Wannu) iken Moğol İmparatorluğu oldu.",
+  "d": "Liaoyang: Doğu Xia (Pu-xian Wannu) yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "Yuan shi 1 「冬十月，蒲鮮萬奴降，以其子帖哥入侍」 (1216-11-11) ; Yuan shi 2: 「五年癸巳…九月，擒萬奴」 (1233) · Song Lian vd., Yuan shi, juan 4 «Shizu ji 1» (zh.wikisource.org/wiki/元史/卷004): 「中統元年春三月戊辰朔，車駕至開平。…辛卯，帝即皇帝位」 ; «丙戌，建元中統，詔曰…可自庚申年五月十九日，建元為中統元年» · devir günü künye f=1260-01-01 (YIL DÜZEYİ; gerçek ilan 1260 3. ay 辛卯, ad 'Da Yuan' 1271: Yuan shi 7 «可建國號曰大元») · BEYAN: Wannu 1217'de ayrılıp 'Doğu Xia' kurdu; Liaoyang'ın bu dönemde Moğol mu Wannu mu elinde olduğu şehir adıyla okunmadı — BEYANLI YAKLAŞIKLIK.", "ic_not_kaynak":"(künye 1215-1233) | BİTİŞ: Moğol künye t=1260-01-01",
   "ic_not_ham_gun":"1216-11-11 (Jülyen; kaynak ifadesine göre ay ilk günü düzeyi)", "gun": "1216-11-11 (Jülyen takvimi)",
   "kesinlik": "ay",
   "ic_not": "BEYANLI YAKLAŞIKLIK içerir (kaynak alanına bak). Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-005479", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-005479", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Xining yerleşiminin sahibi Song iken Jin (Curçen) oldu.»","toprak":true, 
   "t": "1131-01-31",
   "devlet": "jin-hanedani",
   "taraflar": [
@@ -7648,14 +7648,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Xining yerleşiminin sahibi Song iken Jin (Curçen) oldu.",
+  "d": "Xining: Song yönetimi sona erdi, Jin (Curçen) yönetimi başladı.",
   "kaynak": "Jin shi, juan 3 「宗弼、阿盧補撫定鞏、洮、河、樂、西寧、蘭、廓、積石等州」 (1131-01) ‖ BİTİŞ: Jin shi, juan 16 «Xuanzong ji xia» (zh.wikisource.org/wiki/金史/卷16): 「己酉，夏人陷西寧州，尚書省都事僕散奴失不坐誅，駙馬都尉徒單壽春奪官一階，杖六十。」 (興定四年 9. ay 己酉 = 1220-10-20 Jülyen).",
   "ic_not_ham_gun":"1131-01-31 (Jülyen; kaynak ifadesine göre ay ilk günü düzeyi)", "gun": "1131-01-31 (Jülyen takvimi)",
   "kesinlik": "ay",
   "ic_not": "Çin ay-güneş takvimi → Jülyen çevirisi ±1 gün (cin2/_cal.py). Kuyrukcin yama dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006673", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir»)","toprak":true, 
+ { "kimlik":"m-006673", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Xining yerleşiminin sahibi Jin (Curçen) iken Batı Xia oldu.»","toprak":true, 
   "t": "1220-10-20",
   "devlet": "bati-xia",
   "taraflar": [
@@ -7674,7 +7674,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Xining yerleşiminin sahibi Jin (Curçen) iken Batı Xia oldu.",
+  "d": "Xining: Jin (Curçen) yönetimi sona erdi, Batı Xia yönetimi başladı.",
   "kaynak": "Jin shi, juan 16 「夏人陷西寧州」 (1220-10-20) ‖ BİTİŞ (AY DÜZEYİ): Yuan shi, juan 1 «Taizu ji» (zh.wikisource.org/wiki/元史/卷001): 「二十二年丁亥春…三月，破洮、河、西寧二州。」 (1227, 3. ay ilk günü 1227-03-19 Jülyen) · ic_not: Yuan shi dipnotu 『洮、河、西寧』 'iki' yerine 'üç' önerir (Jin shi 26).",
   "ic_not_ham_gun":"1220-10-20 (Jülyen; kaynak ifadesine göre gün düzeyi)", "gun": "1220-10-20 (Jülyen takvimi)",
   "kesinlik": "gun",
@@ -7706,7 +7706,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006968", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006968", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Astrahan yerleşiminin sahibi Kıpçaklar (Kumanlar) — Deşt-i Kıpçak iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1239-01-01",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -7725,14 +7725,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Astrahan yerleşiminin sahibi Kıpçaklar (Kumanlar) — Deşt-i Kıpçak iken Moğol İmparatorluğu oldu.",
+  "d": "Astrahan: Kıpçaklar (Kumanlar) — Deşt-i Kıpçak yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Kıpçaklar» md., https://islamansiklopedisi.org.tr/kipcaklar (22.10.2026'da okundu): «1238’de Rusya’nın kuzeyi tamamen Cengiz’in torunu Batu Han’ın eline geçti.» · «Başbuğ Köten kumandasındaki Kıpçak kuvvetleri Don ve Donets havzasında darmadağın oldu, kaçabilenler Macaristan’a sığındılar (1239).» | BEYANLI YAKLAŞIKLIK: Astrahan adı geçmez; TDV Kıpçaklar kuruluşu 1241 verir: çelişki künyede.", "ic_not_kaynak":"(künye 1242) | Kıpçak bozkırının Moğol istilâsı (1239 Köten yenilgisi) bu şehrin bulunduğu İdil aşağı havzasını da kapsar varsayıldı. Altın Orda künyesi f=1242",
   "ic_not_ham_gun":"1239-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1239 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Kıpçaklar» md. + Gökbel, Balkanlarda Osmanlı Öncesi Kuman/Kıpçak Türkleri, JUHIS 3 (2020) s. 99-111: «1239'da Doneç havzasında Batu Han yönetimindeki Moğol güçleri ile Kumanlar arasındaki savaşta Kuman ordusu yenilmiş ve Kotyan (Köten) önderliğindeki 40 binin üzerinde Kuman Macaristan'a sığınmıştır».",
   "sinir_id": []
  },
- { "kimlik":"m-007029", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» · «‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
+ { "kimlik":"m-007029", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» · «‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Astrahan yerleşiminin sahibi Moğol İmparatorluğu iken Altın Orda oldu.»","toprak":true, 
   "t": "1242-01-01",
   "devlet": "altinorda",
   "taraflar": [
@@ -7752,14 +7752,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-500-1281",
    "zincir-basi"
   ],
-  "d": "Astrahan yerleşiminin sahibi Moğol İmparatorluğu iken Altın Orda oldu.",
+  "d": "Astrahan: Moğol İmparatorluğu yönetimi sona erdi, Altın Orda yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Kıpçaklar» md., https://islamansiklopedisi.org.tr/kipcaklar (22.10.2026'da okundu): «Kıpçak ülkesi Moğol istilâsına uğrayıp bölgede Altın Orda Devleti’nin kurulmasından sonra (1241) Kıpçaklar’ın hiçbir rolü ve kuvveti kalmadı.» | altinorda künyesi f=1242-01-01 (TDV Kıpçaklar 1241: 1 yıllık fark künyede; öneri: altinorda f→1241). Mevcut zincir altinorda 1281-01-01 ile sürekli. ‖ TDV İslâm Ansiklopedisi, «Saray» md., https://islamansiklopedisi.org.tr/saray--sehir: «Cengiz Han’ın torunu Batu Han tarafından II. Kıpçak seferi dönüşünde İdil (Volga) nehrinin sol kıyısındaki bir düzlükte kurulmuştur.» · «Saray şehrinin adını ilk defa 1254’te Fransisken rahibi Rubrucklu William zikreder. Ona göre burası Batu Han tarafından yeni inşa edilmiş» · TDV İslâm Ansiklopedisi, «Altın Orda Hanlığı» md., https://islamansiklopedisi.org.tr/altin-orda-hanligi: «Batu Han nihayet … 1241 yılında İdil nehrinin aşağı mecrasına dönerek “Orda” merkezini kurdu.»; TDV Altın Orda 1241 verir. Gerçek kuruluş 1241-1254 arası (TDV Saray: ilk tanık 1254). BEYAN: şehir 0500-1241 arasında yoktu (TDV: Batu tarafından kuruldu).", "ic_not_kaynak":"(künye düzeltme önerisi, RAPOR.md) | f=1242-01-01 altinorda künyesinin f'sidir (hayalet devlet önlemi)",
   "ic_not_ham_gun":"1242-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1242 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003121", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003121", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Belh yerleşiminin sahibi Tâhirîler iken Saffârîler oldu.»","toprak":true, 
   "t": "0870-01-01",
   "devlet": "saffari",
   "taraflar": [
@@ -7778,14 +7778,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Belh yerleşiminin sahibi Tâhirîler iken Saffârîler oldu.",
+  "d": "Belh: Tâhirîler yönetimi sona erdi, Saffârîler yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh (22.10.2026'da okundu): «Saffârîler’den Amr b. Leys bu bölgeyi egemenliği altına almasına rağmen Belh’in Ebû Dâvûd’un elinde kaldığı anlaşılmaktadır.» · «Amr b. Leys’in Belh civarında Sâmânîler’e esir düşmesi üzerine burası da onların eline geçti (900).» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «İsmâil b. Ahmed, Amr’ı Belh yakınında mağlûp ve esir etti (15 Rebîülâhir 287 / 19 Nisan 900).» | BEYAN: Belh Bânîcûrî Ebû Dâvûd’un elinde kalmaya devam etti (Saffârî’ye tâbi/nominal). Bitiş günü TDV Saffârîler’in gün verdiği 19 Nisan 900 (bozkir2’deki 0900-01-07 = 287 H başı yerine; TDV Saffârîler günü esas).",
   "ic_not_ham_gun":"0870-01-01 (kaynak ifadesine göre gün düzeyi)", "gun": "0870-01-01",
   "kesinlik": "gun",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-004491", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-004491", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Belh yerleşiminin sahibi Gazneliler iken Büyük Selçuklu Devleti oldu.»","toprak":true, 
   "t": "1043-01-01",
   "devlet": "buyuk-selcuklu",
   "taraflar": [
@@ -7804,14 +7804,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Belh yerleşiminin sahibi Gazneliler iken Büyük Selçuklu Devleti oldu.",
+  "d": "Belh: Gazneliler yönetimi sona erdi, Büyük Selçuklu Devleti yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh (22.10.2026'da okundu): «Alparslan’ın hükümdarlığı sırasında (1064-1072) oğlu Ayaz Belh’e vali oldu (1072).» · «Sultan Sencer döneminde (1118-1157) İmâdüddin Kamaç adında bir valinin yönettiği Belh parlaklığını korudu.» | TDV İslâm Ansiklopedisi, «Sencer» md., https://islamansiklopedisi.org.tr/sencer (22.10.2026'da okundu): «Sencer 14 veya 24 Rebîülevvel 552 (26 Nisan veya 6 Mayıs 1157) tarihinde vefat etti» | BEYAN: 1152’de Gurlular’dan Alâeddin Hüseyin Belh’i aldı, ertesi yıl Oğuzlar yağmaladı ve Mahmud Han’a itaat arz ettiler (TDV Belh); bu kısa el değişimleri ayrı dilim yapılmadı. t=1157-04-26: Sencer’in ölümü (TDV iki gün verir: 26 Nisan veya 6 Mayıs; ilki alındı). buyuk-selcuklu künyesi t=1157-01-01 → künye düzeltme önerisi: 1157-04-26.",
   "ic_not_ham_gun":"1043-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1043 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-005779", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-005779", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « ve Gazne Oğuz Hâkimiyeti oldu. ‖ Herat yerleşiminin sahibi Büyük Selçuklu Devleti iken Horasan ve Gazne Oğuz Hâkimiyeti oldu. ‖ Belh yerleşiminin sahibi Büyük Selçuklu Devleti iken Karahıtaylar oldu.»","toprak":true, 
   "t": "1157-04-26",
   "devlet": "horasan-oguz-hakimiyeti",
   "taraflar": [
@@ -7832,14 +7832,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Büyük Selçuklu Devleti iken Horasan ve Gazne Oğuz Hâkimiyeti oldu. ‖ Nîşâbur yerleşiminin sahibi Büyük Selçuklu Devleti iken Müeyyed Ay-aba ve Halefleri Emirliği oldu. ‖ Serahs yerleşiminin sahibi Büyük Selçuklu Devleti iken Horasan ve Gazne Oğuz Hâkimiyeti oldu. ‖ Herat yerleşiminin sahibi Büyük Selçuklu Devleti iken Horasan ve Gazne Oğuz Hâkimiyeti oldu. ‖ Belh yerleşiminin sahibi Büyük Selçuklu Devleti iken Karahıtaylar oldu.",
+  "d": "Merv (Mari): Büyük Selçuklu Devleti yönetimi sona erdi, Horasan ve Gazne Oğuz Hâkimiyeti yönetimi başladı. ‖ Nîşâbur: Büyük Selçuklu Devleti yönetimi sona erdi, Müeyyed Ay-aba ve Halefleri Emirliği yönetimi başladı. ‖ Serahs: Büyük Selçuklu Devleti yönetimi sona erdi, Horasan ve Gazne Oğuz Hâkimiyeti yönetimi başladı. ‖ Herat: Büyük Selçuklu Devleti yönetimi sona erdi, Horasan ve Gazne Oğuz Hâkimiyeti yönetimi başladı. ‖ Belh: Büyük Selçuklu Devleti yönetimi sona erdi, Karahıtaylar yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Oğuzlar’ın ardından önce Hârizmşah Alâeddin Tekiş’e isyan eden kardeşi Sultan Şah’ın ve daha sonra kısa bir süre için Gurlular’ın ve tekrar Hârizmşahlar’ın hâkimiyetine giren Merv» | TDV İslâm Ansiklopedisi, «Sencer» md., https://islamansiklopedisi.org.tr/sencer (22.10.2026'da okundu): «Esir sultanla birlikte Merv’e gelen Oğuzlar kendisini şeklen hükümdar olarak tanımaya devam ettiler.» | BEYANLI YAKLAŞIKLIK: Merv’de Oğuz hâkimiyetinin 1157-1181 arası sürekliliği TDV Merv’in sıralamasından (Oğuzlar → Sultan Şah) çıkarım; Müeyyed Ay-aba 1158’de Oğuzları yenip Merv’e girdi (TDV Müeyyed Ay-aba) — geçici. f: Sencer’in ölümü; t=1181: TDV Tekiş «Sultan Şah… Horasan’a yönelerek Merv, Serahs ve Tûs’a hâkim oldu (576/1181)». ‖ TDV İslâm Ansiklopedisi, «Nîşâbûr» md., https://islamansiklopedisi.org.tr/nisabur--iran (22.10.2026'da okundu): «Sultan Sencer’in ölümünün ardından Müeyyed Ay-aba ile halefleri Doğan Şah ve Sencer Şah, Nîşâbur’da hüküm sürdüler.» | TDV İslâm Ansiklopedisi, «Müeyyed Ay-aba» md., https://islamansiklopedisi.org.tr/mueyyed-ay-aba (22.10.2026'da okundu): «Müeyyed Ay-aba, Sultan Sencer’in kurtuluşuyla ölümü arasında geçen yedi aylık sürede (Ekim-Kasım 1156 - Nisan 1157) Nîşâbur’u vali olarak idare etti.» | TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «Alâeddin Tekiş kardeşinin bu faaliyetlerine» · «Horasan’a bir sefer düzenlemeye mecbur etti (582/1186); 583 (1187) baharında bölgenin önemli şehri Nîşâbur’u ele geçirdi.» | BEYAN: Müeyyed Ay-aba 1160’ta Mahmud Han’ın atamasıyla Nîşâbur-Tûs emîri, 1162’de bağımsız “melik” oldu (TDV Müeyyed Ay-aba); 1174’te öldü, halefleri Doğan Şah ve Sencer Şah ‖ TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «552 (1157) yılında Sultan Sencer’in ölümüyle Büyük Selçuklu Devleti’nin tarihe karışması sonucunda Serahs bir süre Oğuzlar’ın elinde kaldı;» | TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «Sultan Şah, Horasan’a yönelerek Merv, Serahs ve Tûs’a hâkim oldu (576/1181).» | BEYANLI YAKLAŞIKLIK: “bir süre” ifadesi; bitiş 1181 (Sultan Şah) kaynakta başka sınır yok. ‖ TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Herat Sencer’in ölümünden (552/1157) sonra Oğuzlar’ın hâkimiyetine girdi. Oğuzlar şehirde kendi emîrleri adına hutbe okuttular. Emîr Ay Tegin’in ölümü üzerine ise Herat halk tarafından Sencer’in eski kumandanlarından Müeyyed Ay-aba’ya teslim edildi (559/1164).» | 559 H = 1163-11-30→1164-11-18; ∩ 1164 → 1164-01-01. ‖ TDV İslâm Ansiklopedisi, «Belh» md., https://islamansiklopedisi.org.tr/belh (22.10.2026'da okundu): «Arkasından şehrin egemenliği Karahıtaylar’a geçti ve Gurlular’dan Bahâeddin Sâm b. Muhammed, Karahıtaylar’a bağlı Türk valisi ölünce burayı işgal etti (1198) ve Gurlu Devleti topraklarına kattı.» | TDV İslâm Ansiklopedisi, «Karahıtaylar» md., https://islamansiklopedisi.org.tr/karahitaylar (22.10.2026'da okundu): «güneyde ise Belh, Tirmiz ve Hoten’e dayanıyordu.» | BEYANLI YAKLAŞIKLIK: Belh’in Karahıtay’a geçiş tarihi TDV’de yok; f=1157-04-26 Büyük Selçuklu’nun fiilen sona erdiği gün (alt sınır). Karahıtay’ın 1198’e kadar Belh’te dolaysız ya da vasal Türk valisiyle hâkim olduğu TDV Belh’ten okunur.", "ic_not_kaynak":"bu iç yapı tek emirlik künyesinde toplandı. t: 583 H = 1187-03-13→1188-03-02, bahar → ∩ 1187 ilk günü 1187-03-13.",
   "ic_not_ham_gun":"1157-04-26 (kaynak ifadesine göre onyıl düzeyi)", "gun": "1157-04-26 (gün kesin değil)",
   "kesinlik": "onyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003140", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003140", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Saffârîler oldu. ‖ Nîşâbur yerleşiminin sahibi Tâhirîler iken Saffârîler oldu. ‖ Buhara yerleşiminin sahibi Tâhirîler iken Saffârîler oldu. ‖ Serahs yerleşiminin sahibi Tâhirîler iken Saffârîler oldu.»","toprak":true, 
   "t": "0873-08-01",
   "devlet": "saffari",
   "taraflar": [
@@ -7858,14 +7858,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Tâhirîler iken Saffârîler oldu. ‖ Semerkant yerleşiminin sahibi Tâhirîler iken Saffârîler oldu. ‖ Nîşâbur yerleşiminin sahibi Tâhirîler iken Saffârîler oldu. ‖ Buhara yerleşiminin sahibi Tâhirîler iken Saffârîler oldu. ‖ Serahs yerleşiminin sahibi Tâhirîler iken Saffârîler oldu.",
+  "d": "Merv (Mari): Tâhirîler yönetimi sona erdi, Saffârîler yönetimi başladı. ‖ Semerkant: Tâhirîler yönetimi sona erdi, Saffârîler yönetimi başladı. ‖ Nîşâbur: Tâhirîler yönetimi sona erdi, Saffârîler yönetimi başladı. ‖ Buhara: Tâhirîler yönetimi sona erdi, Saffârîler yönetimi başladı. ‖ Serahs: Tâhirîler yönetimi sona erdi, Saffârîler yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «Nîşâbur’u istilâ edip Tâhirîler’in buradaki idaresine son verdi (Şevval 259 / Ağustos 873).» | TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Bununla birlikte III. (IX.) yüzyıl sonlarında Tâhirî hânedanından temsilcilerin Merv’de emirlik yaptığı bilinmektedir.» | BEYANLI YAKLAŞIKLIK: ABİ MERKEZ: Nîşâbur (Ya‘kūb’un Horasan merkezi). Merv için şehre özgü Saffârî tanıklığı okunmadı; TDV Merv Tâhirî temsilcilerin Merv’de emirlik yaptığını söyler (Saffârî’ye vasal ya da bağımsız). t=900-04-19 Amr’ın esir düştüğü gün (TDV Saffârîler: «Amr’ın esir düşmesinin ardından Horasan’a Sâmânîler hâkim oldu»). ‖ TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant (22.10.2026'da okundu): «Ya‘kūb b. Leys’in 259’da (873) Tâhirîler’e son vermesinin ardından Saffârîler’e bağlandı. Halife Mu‘temid-Alellah’ın iki yıl sonra bir menşurla bütün Mâverâünnehir’i Nasr b. Ahmed’e verdiğini bildirmesinin ardından Sâmânîler müstakil bir devlet haline geldi (261/874-75).» | f ay hassasiyeti; t=874-10-16: 261 H ∩ 874 ilk günü (bozkir2 f ile aynı). ‖ TDV İslâm Ansiklopedisi, «Nîşâbûr» md., https://islamansiklopedisi.org.tr/nisabur--iran (22.10.2026'da okundu): «Şehir 259 (873) yılında Saffârî Emîri Ya‘kūb b. Leys’in eline geçti. Saffârîler zamanında gelişmesini sürdüren Nîşâbur» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «Nîşâbur’u istilâ edip Tâhirîler’in buradaki idaresine son verdi (Şevval 259 / Ağustos 873).» · «Amr’ın esir düşmesinin ardından Horasan’a Sâmânîler hâkim oldu.» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «İsmâil b. Ahmed, Amr’ı Belh yakınında mağlûp ve esir etti (15 Rebîülâhir 287 / 19 Nisan 900).» | BEYAN: Hucistânî’nin Nîşâbur’da bağımsızlığı (880-882; 268/882’de öldürüldü, TDV Saffârîler) ayrı dilim yapılmadı. t=900-04-19. ‖ TDV İslâm Ansiklopedisi, «Buhara» md., https://islamansiklopedisi.org.tr/buhara: «Buhara Emîri Ya‘kūb b. Leys es-Saffâr’ın Tâhirîler’i ortadan kaldırması üzerine Ya‘kūb Buhara’da kısa bir müddet Horasan hükümdarı olarak tanındı ve adına hutbe okundu.» | BEYAN: kısa dönem tarihsiz; 0873-01-01 Tâhirî künyesi t, 0874-01-01 Sâmânî TDV 260/874 → bir yıllık BEYANLI aralık. | f: bozkir3’te 0873-01-01; Tâhirî sonu ile hizalamak için 873-08-01. ‖ BEYANLI YAKLAŞIKLIK: ABİ MERKEZ: Nîşâbur (Ya‘kūb’un Horasan merkezi) — TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «Nîşâbur’u istilâ edip Tâhirîler’in buradaki idaresine son verdi (Şevval 259 / Ağustos 873).» · «Amr’ın esir düşmesinin ardından Horasan’a Sâmânîler hâkim oldu.» | Serahs’a özgü Saffârî tanıklığı okunmadı; t=900-04-19 (TDV Saffârîler).",
   "ic_not_ham_gun":"0873-08-01 (kaynak ifadesine göre ay düzeyi)", "gun": "0873-08-01 (gün kesin değil)",
   "kesinlik": "ay",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003113", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003113", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kâbil yerleşiminin sahibi Hindu Şâhîler iken Saffârîler oldu. ‖ Bâmiyan yerleşiminin sahibi yokken Saffârîler oldu. ‖ Gazne yerleşiminin sahibi yokken Saffârîler oldu.»","toprak":true, 
   "t": "0869-01-01",
   "devlet": "saffari",
   "taraflar": [
@@ -7884,7 +7884,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Kâbil yerleşiminin sahibi Hindu Şâhîler iken Saffârîler oldu. ‖ Bâmiyan yerleşiminin sahibi yokken Saffârîler oldu. ‖ Gazne yerleşiminin sahibi yokken Saffârîler oldu.",
+  "d": "Kâbil: Hindu Şâhîler yönetimi sona erdi, Saffârîler yönetimi başladı. ‖ Bâmiyan yerleşiminin sahibi yokken Saffârîler oldu. ‖ Gazne yerleşiminin sahibi yokken Saffârîler oldu.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Kâbil» md., https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu): «Müslümanların Kâbil ve civarında tam hâkimiyet kurmaları Sicistan’daki Saffârîler dönemine rastlar.» | TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Ya‘kūb bu sırada Gazne’yi aldı, Zâbülistan’ı ele geçirip Gerdiz’i haraca bağladı ve Kâbil’e kadar ilerledi (255/869).» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «İsmâil b. Ahmed, Amr’ı Belh yakınında mağlûp ve esir etti (15 Rebîülâhir 287 / 19 Nisan 900).» | BEYAN: hint1’deki 0850-0869 Hindu Şâhî dilimi 869’da biter (Majumdar 870); Saffârî egemenliğinin Kâbil’de ne kadar sürdüğü TDV’de yok; t=900-04-19 Saffârîlerin Horasan’ı yitirdiği gün (yaklaşıklık). ‖ TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «hâkimiyet sahasını Gazne, Gerdiz ve Kabûl-Bâmiyân bölgesine kadar genişletti» | TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Ya‘kūb bu sırada Gazne’yi aldı, Zâbülistan’ı ele geçirip Gerdiz’i haraca bağladı ve Kâbil’e kadar ilerledi (255/869).» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «İsmâil b. Ahmed, Amr’ı Belh yakınında mağlûp ve esir etti (15 Rebîülâhir 287 / 19 Nisan 900).» | BEYANLI YAKLAŞIKLIK: Bâmiyân’ın Saffârî’ye geçiş yılı doğrudan okunmadı; 255/869 seferi (Gazne, Kâbil) sonrası bölge Saffârî genişlemesinde sayıldı; 255 H ∩ 869 → 869-01-01. t = Amr’ın Belh yakınında esir düştüğü gün (TDV Saffârîler). ‖ TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Ya‘kūb bu sırada Gazne’yi aldı, Zâbülistan’ı ele geçirip Gerdiz’i haraca bağladı ve Kâbil’e kadar ilerledi (255/869).» | TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «IX. yüzyılda ise Saffârî nüfuzu Gazne kapılarına kadar yayıldı.» | TDV İslâm Ansiklopedisi, «Saffârîler» md., https://islamansiklopedisi.org.tr/saffariler (22.10.2026'da okundu): «İsmâil b. Ahmed, Amr’ı Belh yakınında mağlûp ve esir etti (15 Rebîülâhir 287 / 19 Nisan 900).» | 255 H ∩ 869 → 869-01-01 (255 H 868-12-20→869-12-09). t: Amr’ın esir düştüğü gün.",
   "ic_not_ham_gun":"0869-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "869 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
@@ -7914,7 +7914,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "yuzyil",
   "sinir_id": []
  },
- { "kimlik":"m-003306", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003306", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «n Sâmânîler oldu. ‖ Nîşâbur yerleşiminin sahibi Saffârîler iken Sâmânîler oldu. ‖ Serahs yerleşiminin sahibi Saffârîler iken Sâmânîler oldu. ‖ Gazne yerleşiminin sahibi Saffârîler iken Sâmânîler oldu.»","toprak":true, 
   "t": "0900-04-19",
   "devlet": "samani",
   "taraflar": [
@@ -7934,14 +7934,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Saffârîler iken Sâmânîler oldu. ‖ Kâbil yerleşiminin sahibi Saffârîler iken Hindu Şâhîler oldu. ‖ Bâmiyan yerleşiminin sahibi Saffârîler iken Sâmânîler oldu. ‖ Nîşâbur yerleşiminin sahibi Saffârîler iken Sâmânîler oldu. ‖ Serahs yerleşiminin sahibi Saffârîler iken Sâmânîler oldu. ‖ Gazne yerleşiminin sahibi Saffârîler iken Sâmânîler oldu.",
+  "d": "Merv (Mari): Saffârîler yönetimi sona erdi, Sâmânîler yönetimi başladı. ‖ Kâbil: Saffârîler yönetimi sona erdi, Hindu Şâhîler yönetimi başladı. ‖ Bâmiyan: Saffârîler yönetimi sona erdi, Sâmânîler yönetimi başladı. ‖ Nîşâbur: Saffârîler yönetimi sona erdi, Sâmânîler yönetimi başladı. ‖ Serahs: Saffârîler yönetimi sona erdi, Sâmânîler yönetimi başladı. ‖ Gazne: Saffârîler yönetimi sona erdi, Sâmânîler yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, Aydın Usta, \"Sâmânîler\" md., 2009, https://islamansiklopedisi.org.tr/samaniler («Saffârî Emîri Amr b. Leys’i Belh savaşında yenerek esir aldı ve onu Bağdat’a gönderdi (287/900). Bu başarısından dolayı kendisine halife tarafından Horasan, Taberistan ve Deylem’in hâkimiyet menşurları verildi.») | TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Şehrin, Tâhirîler’in ardından Sâmânîler’in hâkimiyetine girmesi ve başşehrin Buhara’ya taşınması üzerine eski önemini büsbütün kaybetmeye başladığı anlaşılmaktadır.» | f: bozkir2’de 0900-01-07; TDV Saffârîler gün verdiği için 900-04-19. ‖ BEYANLI YAKLAŞIKLIK: Kâbil’in Saffârî’den çıkışı ve Hindu Şâhî’ye dönüşü TDV’de yok; R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Central and Western India»: \"Kallar, a Brahmana minister of king Lagaturman of this dynasty, overthrew his master and occupied the throne.\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. IV: The Age of Imperial Kanauj, Bharatiya Vidya Bhavan, Bombay 1955 (archive.org: ageofimperialkan04bhar, tam metin okundu), «Central and Western India»: \"Lalliya could not keep Kabul under his control for a long time.\" | «Saffâr, Ya‘kūb b. Leys», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu), «Saffâr, Ya‘kūb b. Leys»: \"Ya‘kūb bu sırada Gazne’yi aldı, Zâbülistan’ı ele geçirip Gerdiz’i haraca bağladı ve Kâbil’e kadar ilerledi (255/869).\" | f=0850 YÜZYIL (ikinci yarının alt sınırı); t=0869: TDV 255/869 (Majumdar 870). | TDV İslâm Ansiklopedisi, «Kâbil» md., https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu): «Kâbil’in İslâmlaşması ise Sâmânîler’in Horasan valileri Alp Tegin (ö. 963) ve Sebük Tegin (ö. 997) dönemlerinde başlayıp Gazneli Mahmud zamanında tamamlanmıştır.» | Sebük Tegin’in 986’da Hindu Şâhî racasını yenip Kâbil’e hâkim olduğu bozkir2 sınır maddesi/TDV Gazneliler (dilim sonu). ‖ ABİ MERKEZ: Gazne — Bâmiyân Gazne’nin kuzeybatısındadır ve kaderini Gazne ile paylaşmıştır: TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Şehrin X. yüzyılda Sâmânîler’in hâkimiyetinde bulunduğu anlaşılmaktadır.» | BEYANLI YAKLAŞIKLIK: Bâmiyân’ın Sâmânî/Lavik idaresindeki durumu doğrudan okunmadı; Gazne zinciri devralındı. t=963-01-12: Alp Tegin’in Gazne’yi alış günü (TDV Gazne). ‖ TDV İslâm Ansiklopedisi, Aydın Usta, \"Sâmânîler\" md., 2009, https://islamansiklopedisi.org.tr/samaniler («Saffârî Emîri Amr b. Leys’i Belh savaşında yenerek esir aldı ve onu Bağdat’a gönderdi (287/900). Bu başarısından dolayı kendisine halife tarafından Horasan, Taberistan ve Deylem’in hâkimiyet menşurları verildi.») | TDV İslâm Ansiklopedisi, «Nîşâbûr» md., https://islamansiklopedisi.org.tr/nisabur--iran (22.10.2026'da okundu): «Saffârîler zamanında gelişmesini sürdüren Nîşâbur, Sâmânîler tarafından Merv’in yerine askerî-idarî merkez haline getirildi» | f: bozkir2’de 0900-01-07; TDV Saffârîler gün verdiği için 900-04-19. ‖ TDV İslâm Ansiklopedisi, Aydın Usta, \"Sâmânîler\" md., 2009, https://islamansiklopedisi.org.tr/samaniler («Saffârî Emîri Amr b. Leys’i Belh savaşında yenerek esir aldı ve onu Bağdat’a gönderdi (287/900). Bu başarısından dolayı kendisine halife tarafından Horasan, Taberistan ve Deylem’in hâkimiyet menşurları verildi.») | TDV İslâm Ansiklopedisi, «Serahs» md., https://islamansiklopedisi.org.tr/serahs (22.10.2026'da okundu): «X. yüzyılda Sâmânîler’in idaresinde olan şehir onların yıkılmasının ardından Gazneliler’in eline geçti.» | f: bozkir2’de 0900-01-07; TDV Saffârîler gün verdiği için 900-04-19. ‖ TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Şehrin X. yüzyılda Sâmânîler’in hâkimiyetinde bulunduğu anlaşılmaktadır.» · «Alp Tegin’in yerine geçen oğlu Ebû İshak İbrâhim zamanında (963-966) Levik hânedanından Ebû Ali Gazne’yi işgal etti.» | BEYANLI YAKLAŞIKLIK: Saffârî→Sâmânî geçiş günü ve Levik (Lavik) hânedanının (Sâmânî vasalı) idaresi okunmadı; f=900-04-19 Horasan’ın Sâmânî’ye geçtiği gün (TDV Saffârîler) alt sınırdır.",
   "ic_not_ham_gun":"0900-04-19 (kaynak ifadesine göre yıl düzeyi)", "gun": "0900-04-19 (gün kesin değil)",
   "kesinlik": "yil",
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003815", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003815", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Bâmiyan yerleşiminin sahibi Sâmânîler iken Gazneliler oldu. ‖ Gazne yerleşiminin sahibi Sâmânîler iken Gazneliler oldu.»","toprak":true, 
   "t": "0963-01-12",
   "devlet": "gazneli",
   "taraflar": [
@@ -7960,14 +7960,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Bâmiyan yerleşiminin sahibi Sâmânîler iken Gazneliler oldu. ‖ Gazne yerleşiminin sahibi Sâmânîler iken Gazneliler oldu.",
+  "d": "Bâmiyan: Sâmânîler yönetimi sona erdi, Gazneliler yönetimi başladı. ‖ Gazne: Sâmânîler yönetimi sona erdi, Gazneliler yönetimi başladı.",
   "kaynak": "ABİ MERKEZ: Gazne — Bâmiyân Gazne’nin kuzeybatısındadır ve kaderini Gazne ile paylaşmıştır: TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Sâmânîler’in hizmetinde bir Türk kumandanı olan Alp Tegin 13 Zilhicce 351’de (12 Ocak 963) Gazne’yi ele geçirdi.» | TDV İslâm Ansiklopedisi, «Behram Şah» md., https://islamansiklopedisi.org.tr/behram-sah (22.10.2026'da okundu): «Behram Şah Gazne’nin kuzeybatısındaki Bâmiyân Kalesi’ne sığındı, Arslanşah da Gazne’ye hâkim oldu.» | BEYANLI YAKLAŞIKLIK: Bâmiyân’ın Gazneli idaresine giriş günü ve Selçuklu vasallığı (Sencer 1117, 1135 Gazne) okunmadı; Behram Şah’ın (1117-1157) Bâmiyân Kalesi’ne sığınması bölgenin Gazneli ülkesinde olduğunu gösterir. t = Gurlu Bâmiyân kolunun kuruluşu (TDV Gurlular 540/1145). ‖ TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Sâmânîler’in hizmetinde bir Türk kumandanı olan Alp Tegin 13 Zilhicce 351’de (12 Ocak 963) Gazne’yi ele geçirdi.» | TDV İslâm Ansiklopedisi, Erdoğan Merçil, \"Gazneliler\" md., 1996, https://islamansiklopedisi.org.tr/gazneliler («burayı ele geçirdi (Zilhicce 351 / Ocak 963).») | TDV İslâm Ansiklopedisi, Erdoğan Merçil, \"Gazneliler\" md., 1996, https://islamansiklopedisi.org.tr/gazneliler («Behram Şah yeniden Gazne’ye hâkim olduysa da (547/1152) Gazneliler artık çöküş sürecine girmişti.») | f: bozkir2’de 0963-01-01 (ay hassasiyeti); TDV Gazne günü verdiği için 963-01-12. gazneli künyesi f=0963-01-01 → sorun yok.", "ic_not_kaynak":"(f künyeden sonra)",
   "ic_not_ham_gun":"0963-01-12 (kaynak ifadesine göre gün düzeyi)", "gun": "0963-01-12",
   "kesinlik": "gun",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-005621", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-005621", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Bâmiyan yerleşiminin sahibi Gazneliler iken Gurlular oldu.»","toprak":true, 
   "t": "1145-06-24",
   "devlet": "gurlu",
   "taraflar": [
@@ -7986,14 +7986,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Bâmiyan yerleşiminin sahibi Gazneliler iken Gurlular oldu.",
+  "d": "Bâmiyan: Gazneliler yönetimi sona erdi, Gurlular yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, Iqtidar Husain Siddiqui, \"Gurlular\" md., 1996, https://islamansiklopedisi.org.tr/gurlular («Bâmiyân ve Tohâristan Kolu Fahreddin Mesud 540 (1145) Şemseddin Muhammed 558 (1163) Bahâeddin Sâm 588 (1192) Celâleddin Ali 602-612 (1206-1215)») | TDV İslâm Ansiklopedisi, Iqtidar Husain Siddiqui, \"Gurlular\" md., 1996, https://islamansiklopedisi.org.tr/gurlular («Bunun üzerine onların aleyhine amcaları Bâmiyân hâkimi Fahreddin Mesud ile iş birliğine girdi.»)",
   "ic_not_ham_gun":"1145-06-24 (kaynak ifadesine göre yıl düzeyi)", "gun": "1145-06-24 (gün kesin değil)",
   "kesinlik": "yil",
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006698", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006698", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «minin sahibi Hârizmşahlar iken Moğol İmparatorluğu oldu. ‖ Gazne yerleşiminin sahibi Hârizmşahlar iken Moğol İmparatorluğu oldu. ‖ Kâbil yerleşiminin sahibi Hârizmşahlar iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1221-11-26",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -8012,7 +8012,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Bâmiyan yerleşiminin sahibi Hârizmşahlar iken Moğol İmparatorluğu oldu. ‖ Gazne yerleşiminin sahibi Hârizmşahlar iken Moğol İmparatorluğu oldu. ‖ Kâbil yerleşiminin sahibi Hârizmşahlar iken Moğol İmparatorluğu oldu.",
+  "d": "Bâmiyan: Hârizmşahlar yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı. ‖ Gazne: Hârizmşahlar yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı. ‖ Kâbil: Hârizmşahlar yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "ABİ MERKEZ: Gazne — Bâmiyân Gazne’nin kuzeybatısındadır ve kaderini Gazne ile paylaşmıştır: TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Gazne, Cihansûz hadisesinden sonra en büyük tahribata 1221’de mâruz kalmış ve eski canlılığını kaybetmiştir.» | TDV İslâm Ansiklopedisi, «Kâbil» md., https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu): «Cengiz Han’ın saldırısı ile de harabeye döndü.» | BEYANLI YAKLAŞIKLIK: Bâmiyân adı geçmiyor. t=1260-01-01: mogol-imparatorlugu künye t; TDV Çağatay’a göre Algu Afganistan’ı 1260’ta aldı (sonraki dilim). ‖ TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Moğollar Ögedey Han kumandasında Gazne önlerine geldiler. Ögedey halkı acımasızca kılıçtan geçirdi» · «Gazne, Cihansûz hadisesinden sonra en büyük tahribata 1221’de mâruz kalmış ve eski canlılığını kaybetmiştir.» | TDV İslâm Ansiklopedisi, «Hârizmşahlar» md., https://islamansiklopedisi.org.tr/harizmsahlar (22.10.2026'da okundu): «Celâleddin»; TDV Gazne “Kısa süren Moğol fırtınasından sonra… Ardından Çağataylılar” (yıl vermez). BEYAN: TDV Gazne’de Ögedey’in komutanlığı yazılır (tarihsel olarak Cengiz Han’ın Afganistan seferi 1221). ‖ TDV İslâm Ansiklopedisi, «Kâbil» md., https://islamansiklopedisi.org.tr/kabil--afganistan (22.10.2026'da okundu): «Cengiz Han’ın saldırısı ile de harabeye döndü.» | TDV İslâm Ansiklopedisi, «Gazne» md., https://islamansiklopedisi.org.tr/gazne (22.10.2026'da okundu): «Gazne, Cihansûz hadisesinden sonra en büyük tahribata 1221’de mâruz kalmış ve eski canlılığını kaybetmiştir.» | BEYANLI YAKLAŞIKLIK: ABİ MERKEZ Gazne (zincir devralındı)", "ic_not_kaynak":"f=1221-11-26: Celâleddin’in Gazne’den ayrıldığı/İndus yenilgisi (bozkir2’deki dilim sonu). t=1260-01-01: mogol-imparatorlugu künye t | t=1260-01-01 mogol künye t.",
   "ic_not_ham_gun":"1221-11-26 (kaynak ifadesine göre yıl düzeyi)", "gun": "1221-11-26 (gün kesin değil)",
   "kesinlik": "yil",
@@ -8044,7 +8044,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003254", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003254", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Cizzah yerleşiminin sahibi Üsrûşana Afşinleri iken Sâmânîler oldu.»","toprak":true, 
   "t": "0893-03-23",
   "devlet": "samani",
   "taraflar": [
@@ -8063,14 +8063,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Cizzah yerleşiminin sahibi Üsrûşana Afşinleri iken Sâmânîler oldu.",
+  "d": "Cizzah: Üsrûşana Afşinleri yönetimi sona erdi, Sâmânîler yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Üsrûşene» md., https://islamansiklopedisi.org.tr/usrusene (22.10.2026'da okundu): «280 (893) yılında Sâmânî topraklarına katılan Üsrûşene daha sonra Karahanlılar’ın hâkimiyeti altına girerek» | f: TDV Üsrûşene 280 (893); 280 H = 893-03-23→894-03-13 ∩ 893 → kesişimin ilk günü 893-03-23 (bozkir4’teki sınır maddesi 893-01-01 idi: 81 gün fark). t=999-10-14: Buhara’nın Karahanlı’ya geçtiği gün (ABİ MERKEZ Buhara, Sâmânî başşehri).",
   "ic_not_ham_gun":"0893-03-23 (kaynak ifadesine göre yıl düzeyi)", "gun": "0893-03-23 (gün kesin değil)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-005579", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-005579", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Cizzah yerleşiminin sahibi Batı Karahanlılar iken Karahıtaylar oldu.»","toprak":true, 
   "t": "1141-09-09",
   "devlet": "karahitay",
   "taraflar": [
@@ -8089,14 +8089,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Cizzah yerleşiminin sahibi Batı Karahanlılar iken Karahıtaylar oldu.",
+  "d": "Cizzah: Batı Karahanlılar yönetimi sona erdi, Karahıtaylar yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Üsrûşene» md., https://islamansiklopedisi.org.tr/usrusene (22.10.2026'da okundu): «bunu Karahıtaylar, Moğollar, Timurlular, Özbekler ve Türkistan hanlıkları egemenliği takip etti.» | TDV İslâm Ansiklopedisi, «Karahıtaylar» md., https://islamansiklopedisi.org.tr/karahitaylar (22.10.2026'da okundu): «Katvân savaşında ağır bir bozguna uğrattı (5 Safer 536 / 9 Eylül 1141).» | BEYANLI YAKLAŞIKLIK: ABİ MERKEZ: Semerkant — Üsrûşene Semerkant’ın doğusundadır, Mâverâünnehir’de aynı egemenler zincirinde yer alır: Katvân sonrası Karahıtay Mâverâünnehir’e (Semerkant, Buhara) hâkim oldu; Üsrûşene adıyla Karahıtay tanıklığı yalnız sıra olarak (TDV Üsrûşene). t=1211-01-01: karahitay künye t (Küçlüğ’ün Gürhan’ı devirişi, TDV Karahıtaylar); Semerkant’ın Hârizmşah’a geçişi bu aralıkta (Buhara 1207, Semerkant mevcut zincirde 1212) — BEYAN.",
   "ic_not_ham_gun":"1141-09-09 (kaynak ifadesine göre gün düzeyi)", "gun": "1141-09-09",
   "kesinlik": "gun",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006537", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006537", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Taraz (Evliya-Ata) yerleşiminin sahibi Karahıtaylar iken Küçlüğ Yönetimindeki Karahıtay oldu. ‖ Cizzah yerleşiminin sahibi Karahıtaylar iken Hârizmşahlar oldu.»","toprak":true, 
   "t": "1211-01-01",
   "devlet": "kuclug-karahitay",
   "taraflar": [
@@ -8116,14 +8116,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Taraz (Evliya-Ata) yerleşiminin sahibi Karahıtaylar iken Küçlüğ Yönetimindeki Karahıtay oldu. ‖ Cizzah yerleşiminin sahibi Karahıtaylar iken Hârizmşahlar oldu.",
+  "d": "Taraz (Evliya-Ata): Karahıtaylar yönetimi sona erdi, Küçlüğ Yönetimindeki Karahıtay yönetimi başladı. ‖ Cizzah: Karahıtaylar yönetimi sona erdi, Hârizmşahlar yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Karahıtaylar» md., https://islamansiklopedisi.org.tr/karahitaylar (22.10.2026'da okundu): «Böylece Karahıtaylar’a son darbeyi vuran Küçlüğ kayınpederi Ch’e-lu-ku’yu esir ederek bu devlete son verdi (1211).» | TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «Güçlüg ondan daha erken davranıp Gürhan’ı esir aldı ve Karahıtaylar’ın başına geçti (1211).» · «Müslümanları bu durumdan Cengiz Han’ın Cebe Noyan kumandasında gönderdiği Moğol kuvvetleri kurtardı (1218).» | BEYANLI YAKLAŞIKLIK: ABİ MERKEZ: Balasagun (Karahıtay başşehri, Taraz’ın bağlı olduğu merkez) — Taraz adı geçmez. Hârizmşah Muhammed’in 1210’da Talas’ta (veya İlâmış sahrasında) Tayangu’yu yendiği (TDV Karahıtaylar) olayın Taraz’a hâkimiyet getirip getirmediği okunmadı. ‖ ABİ MERKEZ: Semerkant — Üsrûşene Semerkant’ın doğusundadır, Mâverâünnehir’de aynı egemenler zincirinde yer alır: TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant (22.10.2026'da okundu): «Semerkant XIII. yüzyılın başlarında Hârizmşahlar’ın egemenliği altına girdi.» · «Muharrem 617 / Mart 1220» | BEYANLI YAKLAŞIKLIK (Üsrûşene adı geçmez).",
   "ic_not_ham_gun":"1211-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1211 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006671", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006671", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Cizzah yerleşiminin sahibi Hârizmşahlar iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1220-03-01",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -8142,14 +8142,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Cizzah yerleşiminin sahibi Hârizmşahlar iken Moğol İmparatorluğu oldu.",
+  "d": "Cizzah: Hârizmşahlar yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "ABİ MERKEZ: Semerkant — Üsrûşene Semerkant’ın doğusundadır, Mâverâünnehir’de aynı egemenler zincirinde yer alır: TDV İslâm Ansiklopedisi, «Semerkant» md., https://islamansiklopedisi.org.tr/semerkant (22.10.2026'da okundu): «Buhara’dan sonra Semerkant üzerine yürüyen Cengiz Han kuşatmanın dördüncü günü teslim olmak zorunda kalan şehri tahrip etti (Muharrem 617 / Mart 1220).» | BEYANLI YAKLAŞIKLIK (Üsrûşene adı geçmez)", "ic_not_kaynak":"f: Mart 1220 ay hassasiyeti, ayın 1’i. t=1227-01-01: Çağatay künye f.",
   "ic_not_ham_gun":"1220-03-01 (kaynak ifadesine göre ay düzeyi)", "gun": "1220-03-01 (gün kesin değil)",
   "kesinlik": "ay",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Semerkant» md. + Juvaini, History of the World-Conqueror (Boyle 1958) I, XVIII. bölüm dn. 22: Semerkant'ın düşüşü 617 AH, Cüzcani'ye göre 10 Muharrem 617 = 19 Mart 1220.",
   "sinir_id": []
  },
- { "kimlik":"m-003107", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003107", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Herat yerleşiminin sahibi Tâhirîler iken Saffârîler oldu.»","toprak":true, 
   "t": "0867-01-11",
   "devlet": "saffari",
   "taraflar": [
@@ -8168,14 +8168,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Herat yerleşiminin sahibi Tâhirîler iken Saffârîler oldu.",
+  "d": "Herat: Tâhirîler yönetimi sona erdi, Saffârîler yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Saffâr, Ya‘kūb b. Leys» md., https://islamansiklopedisi.org.tr/saffar-yakub-b-leys (22.10.2026'da okundu): «Tâhirîler’in yönetimindeki Herat’ı zaptetti» | TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Tâhirîler ve Saffârîler’in hâkimiyetinin ardından 297’de (909) Ebû Nâsır Ahmed b. İsmâil’in eliyle Sâmânîler’in hâkimiyetine geçen şehirde» | BEYANLI YAKLAŞIKLIK: Herat’ın Saffârî’den Sâmânî’ye geçişi TDV Herat’ta 297/909 (297 H = 909-09-20→910-09-09; ∩ 909 ilk günü 909-09-20); Amr’ın 900’deki esareti sonrası Herat bir süre Tâhirî/yerel kaldıysa bu dilim sahibini yaklaşık verir; dilim sonu TDV Herat’tan alındı (bozkir2’de 900-01-07 idi).",
   "ic_not_ham_gun":"0867-01-11 (kaynak ifadesine göre yıl düzeyi)", "gun": "0867-01-11 (gün kesin değil)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003396", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003396", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Herat yerleşiminin sahibi Saffârîler iken Sâmânîler oldu.»","toprak":true, 
   "t": "0909-09-20",
   "devlet": "samani",
   "taraflar": [
@@ -8194,14 +8194,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Herat yerleşiminin sahibi Saffârîler iken Sâmânîler oldu.",
+  "d": "Herat: Saffârîler yönetimi sona erdi, Sâmânîler yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Sâmânîler’in Horasan’a vali olarak gönderdikleri Gazneli Sebük Tegin’le beraber Türkler’in hâkimiyet devri başladı (384/994).» | TDV İslâm Ansiklopedisi, Aydın Usta, \"Sâmânîler\" md., 2009, https://islamansiklopedisi.org.tr/samaniler («Saffârî Emîri Amr b. Leys’i Belh savaşında yenerek esir aldı ve onu Bağdat’a gönderdi (287/900). Bu başarısından dolayı kendisine halife tarafından Horasan, Taberistan ve Deylem’in hâkimiyet menşurları verildi.») | f: bozkir2’de 0900-01-07 idi; TDV Herat’ın şehre özgü tarihi 297/909.",
   "ic_not_ham_gun":"0909-09-20 (kaynak ifadesine göre yıl düzeyi)", "gun": "0909-09-20 (gün kesin değil)",
   "kesinlik": "yil",
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-004681", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-004681", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Herat yerleşiminin sahibi Gazneliler iken Büyük Selçuklu Devleti oldu.»","toprak":true, 
   "t": "1064-01-01",
   "devlet": "buyuk-selcuklu",
   "taraflar": [
@@ -8220,14 +8220,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Herat yerleşiminin sahibi Gazneliler iken Büyük Selçuklu Devleti oldu.",
+  "d": "Herat: Gazneliler yönetimi sona erdi, Büyük Selçuklu Devleti yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Herat Sencer’in ölümünden (552/1157) sonra Oğuzlar’ın hâkimiyetine girdi.» | TDV İslâm Ansiklopedisi, «Sencer» md., https://islamansiklopedisi.org.tr/sencer (22.10.2026'da okundu): «Sencer 14 veya 24 Rebîülevvel 552 (26 Nisan veya 6 Mayıs 1157) tarihinde vefat etti» | f: BEYANLI YAKLAŞIKLIK (yukarıdaki dilim). t=1157-04-26: Sencer’in ölümü (TDV iki gün verir; ilki).",
   "ic_not_ham_gun":"1064-01-01 (kaynak ifadesine göre onyıl düzeyi)", "gun": "1064 (yalnız yıl biliniyor)",
   "kesinlik": "onyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-005844", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-005844", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Herat yerleşiminin sahibi Horasan ve Gazne Oğuz Hâkimiyeti iken Müeyyed Ay-aba ve Halefleri Emirliği oldu.»","toprak":true, 
   "t": "1164-01-01",
   "devlet": "muayyed-ay-aba-emirligi",
   "taraflar": [
@@ -8246,14 +8246,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Herat yerleşiminin sahibi Horasan ve Gazne Oğuz Hâkimiyeti iken Müeyyed Ay-aba ve Halefleri Emirliği oldu.",
+  "d": "Herat: Horasan ve Gazne Oğuz Hâkimiyeti yönetimi sona erdi, Müeyyed Ay-aba ve Halefleri Emirliği yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Herat» md., https://islamansiklopedisi.org.tr/herat (22.10.2026'da okundu): «Herat Sencer’in ölümünden (552/1157) sonra Oğuzlar’ın hâkimiyetine girdi. Oğuzlar şehirde kendi emîrleri adına hutbe okuttular. Emîr Ay Tegin’in ölümü üzerine ise Herat halk tarafından Sencer’in eski kumandanlarından Müeyyed Ay-aba’ya teslim edildi (559/1164).» · «Herat 571’de (1175-76) Gurlular’ın» | TDV İslâm Ansiklopedisi, «Müeyyed Ay-aba» md., https://islamansiklopedisi.org.tr/mueyyed-ay-aba (22.10.2026'da okundu): «Bu olayın ardından Mahmud Han, Müeyyed Ay-aba’yı Nîşâbur ve Tûs şehirleriyle yörelerinin emirliğine tayin etti (555/1160).» | BEYAN: Müeyyed Ay-aba 569/1174’te (9 Zilhicce 569 / 11 Temmuz 1174) öldü; ölümünden Gurlu fethine (571/1175-76) kadar Herat’ın sahibi TDV’de yok → emirlik varisleri (Doğan Şah, Sencer Şah; TDV Nîşâbur) yaklaşık alındı. mevcut zincir gurlu 1175-01-01 (TDV 571 = 1175-07-?..1176-07; yıl).",
   "ic_not_ham_gun":"1164-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1164 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-002800", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-002800", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ynaklarda bilinmeyen duruma geçti. ‖ Kuça (Kuqa) yerleşiminin sahibi Tang Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Uygur Kağanlığı oldu.»","toprak":true, 
   "t": "0791-01-01",
   "devlet": "tang",
   "taraflar": [
@@ -8272,14 +8272,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Karaşar (Yanqi) yerleşiminin sahibi Tang Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Kuça (Kuqa) yerleşiminin sahibi Tang Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Uygur Kağanlığı oldu.",
+  "d": "Karaşar (Yanqi): Tang Hanedanı yönetimi sona erdi, sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Kuça (Kuqa) yerleşiminin sahibi Tang Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti. ‖ Hotan yerleşiminin sahibi Tang Hanedanı iken Uygur Kağanlığı yönetimi başladı.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Karaşar 791-911 sahibi: 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Diğer kabileler Doğu Türkistan’a göç edip Turfan, Kuça, Karaşar şehirlerine ve civarına yerleştiler.» · «911’de bağımsız hale gelen Uygur Devleti güneyde Tibet, Batı Türkistan’da Karluk bölgesiyle sınırlıydı.» | Tibet (790’lardan) / Uygur Kağanlığı / Kansu-Turfan Uygurları dönemi için Karaşar adıyla tek sahip okunmadı → boşluk. t=911-01-01 TDV Uygurlar. ‖ BOŞLUK BEYANI: arandı, bulunamadı: Kuça 791-911 sahibi: 舊唐書 juan 196下 (zh.wikisource.org/wiki/舊唐書/卷196下): «自是安西阻絕，莫知存否。» | TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Diğer kabileler Doğu Türkistan’a göç edip Turfan, Kuça, Karaşar şehirlerine ve civarına yerleştiler.» | Tibet (790’lardan) / Uygur dönemi için Kuça adıyla tek sahip okunmadı → boşluk (Karaşar zinciriyle aynı). t=911-01-01 koco-uygur künye f / TDV Uygurlar. ‖ TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «744 yılında kurulan Büyük Uygur Kağanlığı sınırlarına dahil olan Hoten, bu devirde ve özellikle bu devletin 840 yılında Kırgızlar tarafından yıkılması üzerine bölgenin yoğun biçimde Uygur göçmenlerince iskân edilmesinden sonra tamamen Türkleşti» | ÇELİŞKİ BEYANI: TDV Hoten 744-840 boyunca Hoten’i Uygur Kağanlığı içinde sayar; Çin kaynakları (Jiu Tang) 744-791 Tang Anxi garnizonunu, 791 sonrası Anxi kopukluğunu anlatır ve Tibet idaresini sayfalarda açmaz. TDV esas alındı: 791-840 Uygur Kağanlığı; 744-791 Tang yazıldı (Tang 198/6 Anxi garnizonu). Tibet’in 791-840 Hotan idaresi (Çin/Tibet kaynakları) okunmadı.", "ic_not_kaynak":"(koco-uygur künye f)",
   "ic_not_ham_gun":"0791-01-01 (kaynak ifadesine göre yüzyıl düzeyi)", "gun": "791 (yalnız yıl biliniyor)",
   "kesinlik": "yuzyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006628", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006628", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Taraz (Evliya-Ata) yerleşiminin sahibi Küçlüğ Yönetimindeki Karahıtay iken Moğol İmparatorluğu oldu. ‖ Hotan yerleşiminin sahibi Küçlüğ Yönetimindeki Karahıtay iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1218-01-01",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -8298,14 +8298,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Taraz (Evliya-Ata) yerleşiminin sahibi Küçlüğ Yönetimindeki Karahıtay iken Moğol İmparatorluğu oldu. ‖ Hotan yerleşiminin sahibi Küçlüğ Yönetimindeki Karahıtay iken Moğol İmparatorluğu oldu.",
+  "d": "Taraz (Evliya-Ata): Küçlüğ Yönetimindeki Karahıtay yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı. ‖ Hotan: Küçlüğ Yönetimindeki Karahıtay yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Kâşgar» md., https://islamansiklopedisi.org.tr/kasgar (22.10.2026'da okundu): «Cengiz Han’ın Cebe Noyan kumandasında gönderdiği kuvvetlerin şehri ele geçirmesiyle (1218) birlikte ibadetler serbest bırakıldı.» | TDV İslâm Ansiklopedisi, «Çağatay Hanlığı» md., https://islamansiklopedisi.org.tr/cagatay-hanligi (22.10.2026'da okundu): «Batu Han zamanında Altın Orda’ya geçmiş olan Çu ve Yedisu havzalarını yeniden Çağatay Hanlığı topraklarına kattı.» | BEYANLI YAKLAŞIKLIK: Cebe’nin 1218 seferi Küçlüğ’ü ortadan kaldırdı (TDV Hoten/Kâşgar); Taraz adı geçmez. 1218-1260: ulus ayrımı (Çağatay payı 1227 Mâverâünnehir/Yedisu; Çu-Yedisu Batu zamanında Altın Orda’ya geçmiş) Talas için okunamadı → birleşik Moğol İmparatorluğu yazıldı. ‖ TDV İslâm Ansiklopedisi, «Kâşgar» md., https://islamansiklopedisi.org.tr/kasgar (22.10.2026'da okundu): «Cengiz Han’ın Cebe Noyan kumandasında gönderdiği kuvvetlerin şehri ele geçirmesiyle (1218) birlikte ibadetler serbest bırakıldı.» | TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «Ögedey Han zamanında (1227-1241) Türkistan, Mâverâünnehir, Otrar, Uygur ülkesi, Hoten, Kâşgar, Cend, Hârizm ve Fergana toprakları Vezir Mahmud Yalavaç ve oğlu Mesud Bey’in idaresine bırakılmıştı.» | BEYAN: 1218 Kâşgar için verilir; Hoten TDV Hoten’de Cebe’nin kurtarışıyla aynı cümlede (1218).",
   "ic_not_ham_gun":"1218-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1218 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-007485", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-007485", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Hotan yerleşiminin sahibi Çağatay Hanlığı iken Yuan Hanedanı oldu.»","toprak":true, 
   "t": "1270-01-01",
   "devlet": "yuan-hanedani",
   "taraflar": [
@@ -8324,14 +8324,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Hotan yerleşiminin sahibi Çağatay Hanlığı iken Yuan Hanedanı oldu.",
+  "d": "Hotan: Çağatay Hanlığı yönetimi sona erdi, Yuan Hanedanı yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «1270 yıllarında Hoten Kubilay Han’a, Yârkend ise Çağatay Hükümdarı Kaydu Han’a bağlı idi.» | BEYANLI YAKLAŞIKLIK: “1270 yıllarında” on yıl düzeyinde; başlangıç ve bitiş günü yok (f=1270-01-01 onyıl başı). yuan-hanedani künyesi f=1260-01-01. Mevcut zincir cagatay 1281-01-01.",
   "ic_not_ham_gun":"1270-01-01 (kaynak ifadesine göre onyıl düzeyi)", "gun": "1270 (yalnız yıl biliniyor)",
   "kesinlik": "onyil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi; yalnız Hotan kısmı): TDV İslâm Ansiklopedisi «Hoten» md. + Biran, Qaidu and the Rise of the Independent Mongol State in Central Asia (1997): Kubilay 1271'de Hotan'da nüfus sayımı, 1272'de Hotan ve Kaşgar'a sanatkâr gönderdi, 1274 başında Hotan ve Yarkend yakınında 13 menzil kurdu; Hotan Kubilay yönetimindeydi.",
   "sinir_id": []
  },
- { "kimlik":"m-003996", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-003996", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kâbil yerleşiminin sahibi Hindu Şâhîler iken Gazneliler oldu.»","toprak":true, 
   "t": "0986-05-13",
   "devlet": "gazneli",
   "taraflar": [
@@ -8350,7 +8350,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Kâbil yerleşiminin sahibi Hindu Şâhîler iken Gazneliler oldu.",
+  "d": "Kâbil: Hindu Şâhîler yönetimi sona erdi, Gazneliler yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, Erdoğan Merçil, \"Gazneliler\" md., 1996, https://islamansiklopedisi.org.tr/gazneliler («Neticede çetin savaşlardan sonra Hindûşâhî racası mağlûp edildi ve Sebük Tegin Kâbil nehri boyunca Peşâver’e kadar ilerlemeye ve orada İslâmiyet’in tohumlarını atmaya muvaffak oldu (376/986-87).») | TDV İslâm Ansiklopedisi, Iqtidar Husain Siddiqui, \"Gurlular\" md., 1996, https://islamansiklopedisi.org.tr/gurlular («Gur ve Garcistan, Bâmiyân, Belh, Büst, Horasan, Gazne, Kâbil, Kirman, Lahor»)",
   "ic_not_ham_gun":"0986-05-13 (kaynak ifadesine göre yıl düzeyi)", "gun": "0986-05-13 (gün kesin değil)",
   "kesinlik": "yil",
@@ -8430,7 +8430,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006496", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006496", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Karaşar (Yanqi) yerleşiminin sahibi Karahıtaylar iken Moğol İmparatorluğu oldu. ‖ Kuça (Kuqa) yerleşiminin sahibi Karahıtaylar iken Moğol İmparatorluğu oldu.»","toprak":true, 
   "t": "1209-01-01",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -8449,14 +8449,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Karaşar (Yanqi) yerleşiminin sahibi Karahıtaylar iken Moğol İmparatorluğu oldu. ‖ Kuça (Kuqa) yerleşiminin sahibi Karahıtaylar iken Moğol İmparatorluğu oldu.",
+  "d": "Karaşar (Yanqi): Karahıtaylar yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı. ‖ Kuça (Kuqa): Karahıtaylar yönetimi sona erdi, Moğol İmparatorluğu yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Turfan Uygur Devleti 1209’da Cengiz Han’a bağlanıp 1368 yılına kadar Moğol idaresinde varlığını sürdürdü.» | TDV İslâm Ansiklopedisi, «Hoten» md., https://islamansiklopedisi.org.tr/hoten (22.10.2026'da okundu): «Ögedey Han zamanında (1227-1241) Türkistan, Mâverâünnehir, Otrar, Uygur ülkesi, Hoten, Kâşgar, Cend, Hârizm ve Fergana toprakları Vezir Mahmud Yalavaç ve oğlu Mesud Bey’in idaresine bırakılmıştı.» | BEYANLI YAKLAŞIKLIK: Karaşar adı geçmez; Uygur ülkesi dahilindeki Karaşar Moğol idaresine Koço ile birlikte girdi varsayıldı (Küçlüğ’ün 1211-1218 hâkimiyeti Kâşgar-Hoten ağırlıklıydı; Karaşar’a uzandığı okunmadı). ‖ TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar (22.10.2026'da okundu): «Turfan Uygur Devleti 1209’da Cengiz Han’a bağlanıp 1368 yılına kadar Moğol idaresinde varlığını sürdürdü.» | BEYANLI YAKLAŞIKLIK: Kuça adı geçmez (Karaşar ile aynı gerekçe).",
   "ic_not_ham_gun":"1209-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1209 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi «Uygurlar» md. + Juvaini, History of the World-Conqueror (Boyle 1958) I, s. 44 dn. 4: İdikut Barçuk'un Karahıtay şahnesini öldürüp Cengiz'e bağlanması «hem Çin kaynaklarına hem Reşidüddin'e göre 1209'da» olmuştur.",
   "sinir_id": []
  },
- { "kimlik":"m-006236", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006236", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Merv (Mari) yerleşiminin sahibi Sultan Şah Emirliği iken Hârizmşahlar oldu.»","toprak":true, 
   "t": "1193-01-07",
   "devlet": "harizmsah",
   "taraflar": [
@@ -8475,14 +8475,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Sultan Şah Emirliği iken Hârizmşahlar oldu.",
+  "d": "Merv (Mari): Sultan Şah Emirliği yönetimi sona erdi, Hârizmşahlar yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «Sultan Şah vefat etti (589/1193).» | TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Oğuzlar’ın ardından önce Hârizmşah Alâeddin Tekiş’e isyan eden kardeşi Sultan Şah’ın ve daha sonra kısa bir süre için Gurlular’ın ve tekrar Hârizmşahlar’ın hâkimiyetine giren Merv» | BEYANLI YAKLAŞIKLIK: Sultan Şah’ın ölümünden sonra Merv’in Tekiş’e geçişi TDV’de açık yazılı değil; Tekiş’in Serahs’ı alması ve Sultan Şah’ın vefatı sırasındaki gelişmelerden çıkarım. t=1201: TDV Gurlular «Ertesi yıl Mervüşşahcân’ı» (Tekiş’in 1200 ölümünden sonraki yıl).",
   "ic_not_ham_gun":"1193-01-07 (kaynak ifadesine göre yıl düzeyi)", "gun": "1193-01-07 (gün kesin değil)",
   "kesinlik": "yil",
   "ic_not": "BEYANLI YAKLAŞIKLIK/BOŞLUK içerir (kaynak alanına bak). kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006384", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006384", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Merv (Mari) yerleşiminin sahibi Gurlular iken Hârizmşahlar oldu.»","toprak":true, 
   "t": "1204-01-01",
   "devlet": "harizmsah",
   "taraflar": [
@@ -8501,14 +8501,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Merv (Mari) yerleşiminin sahibi Gurlular iken Hârizmşahlar oldu.",
+  "d": "Merv (Mari): Gurlular yönetimi sona erdi, Hârizmşahlar yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Hârizmşahlar» md., https://islamansiklopedisi.org.tr/harizmsahlar (22.10.2026'da okundu): «Alâeddin Nîşâbur, Merv ve Serahs’ı zaptetti (1204).» | TDV İslâm Ansiklopedisi, «Merv» md., https://islamansiklopedisi.org.tr/merv (22.10.2026'da okundu): «Moğol istilâsı sırasında Cengiz Han’ın oğlu Tuluy tarafından yağma ve tahrip edildiği gibi (1221) halkı da kılıçtan geçirildi» | Mevcut zincir mogol-imparatorlugu 1221-01-01 ile sürekli (TDV Nîşâbur: Moğol 15 Safer 618 / 10 Nisan 1221 Nîşâbur; Merv ayrı gün yok).",
   "ic_not_ham_gun":"1204-01-01 (kaynak ifadesine göre yıl düzeyi)", "gun": "1204 (yalnız yıl biliniyor)",
   "kesinlik": "yil",
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006156", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006156", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Nîşâbur yerleşiminin sahibi Müeyyed Ay-aba ve Halefleri Emirliği iken Hârizmşahlar oldu.»","toprak":true, 
   "t": "1187-03-13",
   "devlet": "harizmsah",
   "taraflar": [
@@ -8527,14 +8527,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Nîşâbur yerleşiminin sahibi Müeyyed Ay-aba ve Halefleri Emirliği iken Hârizmşahlar oldu.",
+  "d": "Nîşâbur: Müeyyed Ay-aba ve Halefleri Emirliği yönetimi sona erdi, Hârizmşahlar yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Tekiş, Alâeddin» md., https://islamansiklopedisi.org.tr/tekis-alaeddin (22.10.2026'da okundu): «583 (1187) baharında bölgenin önemli şehri Nîşâbur’u ele geçirdi. Böylece Horasan’ın batısını kendisine bağladığı gibi Mâzenderan’ı da hâkimiyeti altına aldı.» · «20 Ramazan 596 (4 Temmuz 1200) tarihinde Nesâ civarında vefat etti.» | f: 583 H ilk günü (bahar); t=1200-07-04: Tekiş’in ölüm günü (TDV Tekiş).",
   "ic_not_ham_gun":"1187-03-13 (kaynak ifadesine göre ay düzeyi)", "gun": "1187-03-13 (gün kesin değil)",
   "kesinlik": "ay",
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-006326", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.»","toprak":true, 
+ { "kimlik":"m-006326", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Nîşâbur yerleşiminin sahibi Hârizmşahlar iken Gurlular oldu.»","toprak":true, 
   "t": "1200-07-04",
   "devlet": "gurlu",
   "taraflar": [
@@ -8553,7 +8553,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "Nîşâbur yerleşiminin sahibi Hârizmşahlar iken Gurlular oldu.",
+  "d": "Nîşâbur: Hârizmşahlar yönetimi sona erdi, Gurlular yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi, «Gurlular» md., https://islamansiklopedisi.org.tr/gurlular (22.10.2026'da okundu): «Sultan Alâeddin Tekiş’in 1200 yılında ölümü üzerine Gurlular Hârizmşahlar’a karşı savaş açtılar ve Nîşâbur’u kolaylıkla ele geçirdiler.» | TDV İslâm Ansiklopedisi, «Nîşâbûr» md., https://islamansiklopedisi.org.tr/nisabur--iran (22.10.2026'da okundu): «Onların ardından Hârizmşahlar’la Gurlular arasında birkaç defa el değiştiren şehir, nihayet Sultan Alâeddin Muhammed b. Tekiş tarafından kesin olarak Hârizmşah topraklarına katıldı (598/1202).» | f=1200-07-04 Tekiş’in ölümü (alt sınır; Gurlu’nun fiilî alış günü yok). Çelişki: TDV Hârizmşahlar Alâeddin’in Nîşâbur, Merv ve Serahs’ı zaptını 1204 verir; TDV Nîşâbur 598/1202 (mevcut zincir 1202-01-01).",
   "ic_not_ham_gun":"1200-07-04 (kaynak ifadesine göre yıl düzeyi)", "gun": "1200-07-04 (gün kesin değil)",
   "kesinlik": "yil",
@@ -8597,7 +8597,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "İmza 1910-08-22, yürürlük/ilan 1910-08-29 (Japon hükûmet yanıtı)."
  },
- { "kimlik":"m-018501","toprak":true, 
+ { "kimlik":"m-018501", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) oldu. Bu teslimle 38. paralelin güneyindeki İnçon, Ganghwa, Kongcu, Çungcu, Concu, Taegu, Kyongcu ve Ceccu ABD Ordusu Askerî Hükûmeti'ne geçti.»","toprak":true, 
   "t": "1945-09-09",
   "devlet": "abd-ordu-askeri-hukumeti-kore",
   "taraflar": [
@@ -8616,13 +8616,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Goryeong yerleşiminin sahibi Japon Kore'si (Chōsen Genel Valiliği) iken Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) oldu. ‖ Gimhae yerleşiminin sahibi Japon Kore'si (Chōsen Genel Valiliği) iken Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) oldu. ‖ Jindo yerleşiminin sahibi Japon Kore'si (Chōsen Genel Valiliği) iken Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) oldu. ‖ Sabi yerleşiminin sahibi Japon Kore'si (Chōsen Genel Valiliği) iken Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) oldu. Bu teslimle 38. paralelin güneyindeki İnçon, Ganghwa, Kongcu, Çungcu, Concu, Taegu, Kyongcu ve Ceccu ABD Ordusu Askerî Hükûmeti'ne geçti.",
+  "d": "Goryeong: Japon Kore'si (Chōsen Genel Valiliği) yönetimi sona erdi, Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) yönetimi başladı. ‖ Gimhae: Japon Kore'si (Chōsen Genel Valiliği) yönetimi sona erdi, Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) yönetimi başladı. ‖ Jindo: Japon Kore'si (Chōsen Genel Valiliği) yönetimi sona erdi, Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) yönetimi başladı. ‖ Sabi: Japon Kore'si (Chōsen Genel Valiliği) yönetimi sona erdi, Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) yönetimi başladı. Bu teslimle 38. paralelin güneyindeki İnçon, Ganghwa, Kongcu, Çungcu, Concu, Taegu, Kyongcu ve Ceccu ABD Ordusu Askerî Hükûmeti'ne geçti.",
   "kaynak": "Kore Genel Valisi Abe Nobuyuki’nin teslim belgesi (Yale Avalon Project, avalon.law.yale.edu/wwii/j2.asp; açıldı, okundu): «Signed at SEOUL, KOREA, at 1630 hours on the 9th day of September 1945. NOBUYUKI ABE»; «the Commanding General, UNITED STATES ARMY FORCES IN KOREA, is the duly authorized representative of the Commander-in-Chief, UNITED STATES ARMY FORCES, PACIFIC, and that I am completely and immediately to carry out and put into effect his instructions» | BEYANLI YAKLAŞIKLIK: Japon teslimi 15 Ağustos 1945’te ilan edildi; 38. paralel güneyinde yetki devri bu belgeyle 9 Eylül 1945’te; ABD askerî idaresinin ilanı/örgütlenmesi ayrıca (açılmadı). · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1945 v.VI d.776, MacArthur'un 1 No'lu Bildirisi, Yokohama 7 Eylül 1945 (history.state.gov/historicaldocuments/frus1945v06/d776) + Abe Nobuyuki teslim belgesi (Avalon wwii/j2.asp)",
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "38. paralel güneyi için devir günü teslim belgesinin günüdür (9 Eylül 1945, saat 16.30)."
  },
- { "kimlik":"m-018567","toprak":true, 
+ { "kimlik":"m-018567", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « (USAMGIK, 38. paralel güneyi) iken Kore Cumhuriyeti (Güney Kore) oldu. Bu kuruluşla 38. paralelin güneyindeki İnçon, Ganghwa, Kongcu, Çungcu, Concu, Taegu, Kyongcu ve Ceccu Kore Cumhuriyeti'ne geçti.»","toprak":true, 
   "t": "1948-08-15",
   "devlet": "guney-kore",
   "taraflar": [
@@ -8641,13 +8641,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Goryeong yerleşiminin sahibi Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) iken Kore Cumhuriyeti (Güney Kore) oldu. ‖ Gimhae yerleşiminin sahibi Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) iken Kore Cumhuriyeti (Güney Kore) oldu. ‖ Jindo yerleşiminin sahibi Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) iken Kore Cumhuriyeti (Güney Kore) oldu. ‖ Sabi yerleşiminin sahibi Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) iken Kore Cumhuriyeti (Güney Kore) oldu. Bu kuruluşla 38. paralelin güneyindeki İnçon, Ganghwa, Kongcu, Çungcu, Concu, Taegu, Kyongcu ve Ceccu Kore Cumhuriyeti'ne geçti.",
+  "d": "Goryeong: Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) yönetimi sona erdi, Kore Cumhuriyeti (Güney Kore) yönetimi başladı. ‖ Gimhae: Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) yönetimi sona erdi, Kore Cumhuriyeti (Güney Kore) yönetimi başladı. ‖ Jindo: Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) yönetimi sona erdi, Kore Cumhuriyeti (Güney Kore) yönetimi başladı. ‖ Sabi: Kore'de ABD Ordusu Askerî Hükûmeti (USAMGIK, 38. paralel güneyi) yönetimi sona erdi, Kore Cumhuriyeti (Güney Kore) yönetimi başladı. Bu kuruluşla 38. paralelin güneyindeki İnçon, Ganghwa, Kongcu, Çungcu, Concu, Taegu, Kyongcu ve Ceccu Kore Cumhuriyeti'ne geçti.",
   "kaynak": "Foreign Relations of the United States 1948, VI, Editorial Note (history.state.gov/historicaldocuments/frus1948v06/d870; açıldı, okundu): «The invitation to General and Mrs. MacArthur to attend the ceremonies inaugurating the new Korean Government on August 15 was accepted.» | BEYANLI YAKLAŞIKLIK: 15 Ağustos 1948 yeni hükûmetin açılış töreni; ABD idaresinden resmî yetki devri belgeleri (Rhee–Hodge notları) açılmadı. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1948 v.VI d.870, Editorial Note (history.state.gov/historicaldocuments/frus1948v06/d870)",
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "Açılış töreni 15 Ağustos 1948 (FRUS); bazı fotoğraf alt yazıları 14 Ağustos der (Truman Library) — resmî tarih 15 Ağustos."
  },
- { "kimlik":"m-004049","toprak":true, 
+ { "kimlik":"m-004049", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Xiazhou yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Song Hanedanı (Çin) oldu.»","toprak":true, 
   "t": "0994-05-06",
   "devlet": "song",
   "taraflar": [
@@ -8666,14 +8666,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Xiazhou yerleşiminin sahibi Xiazhou Dangxiang Yönetimi (Dingnan jun) iken Song Hanedanı (Çin) oldu.",
+  "d": "Xiazhou: Xiazhou Dangxiang Yönetimi (Dingnan jun) yönetimi sona erdi, Song Hanedanı (Çin) yönetimi başladı.",
   "kaynak": "Song shi j.5: «李繼隆帥師入夏州»; Xu zizhi tongjian changbian j.35 (zh.wikisource.org/wiki/續資治通鑑長編/卷035; açıldı, okundu), Chunhua 5: «甲申，上聞趙保忠既成擒，詔以趙光嗣為夏州團練使，高文岯為綏州團練使» (Song, Xiazhou’ya kendi valisini atadı) | Takvim: 三月乙亥 = Jülyen 0994-05-06 (gan-zhi çevrimi)",
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "Song ordusunun Xiazhou’ya girişi: 三月乙亥 = 994-05-06 (Julyen). Yalnız 10 gün süren Song tutuşu; sonra şehir yıkım kararı.",
   "ic_not_takvim": "Song shi 三月乙亥 (994) = Jülyen 0994-05-06; Changbian 甲申 = 0994-05-15"
  },
- { "kimlik":"m-005423","toprak":true, 
+ { "kimlik":"m-005423", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Leshou yerleşiminin sahibi Song Hanedanı (Çin) iken Jin Hanedanı (Jurchen, Kuzey Çin) oldu. Gün/yıl hassasiyeti: ay.»","toprak":true, 
   "t": "1127-10-31",
   "devlet": "jin-hanedani",
   "taraflar": [
@@ -8692,14 +8692,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Song Hanedanı (Çin) iken Jin Hanedanı (Jurchen, Kuzey Çin) oldu. Gün/yıl hassasiyeti: ay.",
+  "d": "Leshou: Song Hanedanı (Çin) yönetimi sona erdi, Jin Hanedanı (Jurchen, Kuzey Çin) yönetimi başladı. Gün/yıl hassasiyeti: ay.",
   "kaynak": "Takvim: Jin shi j.3, Tianhui 5, 9. ay 辛亥 → Jülyen 1127-10-31 | Jin shi j.3 «Taizong» (zh.wikisource.org/wiki/金史/卷3; açıldı, okundu): «九月丁未…辛亥，賜元帥右監軍完顏希尹、萬戶銀朮可券書，除赦所不原，餘並勿論。闍母取河間，大敗宋兵于莫州，雄州降。» ; Jin shi j.25 «Dili 2» (zh.wikisource.org/wiki/金史/卷25; açıldı, okundu): «獻州，下，刺史。本樂壽縣，天會七年升為壽州，天德三年更今名。» (Leshou Jin idaresinde; 1129’da Shou zhou, 1151’de Xian zhou) | BEYANLI YAKLAŞIKLIK: Hejian’ın düşüşü 辛亥’den sonra, 9. ayın içinde (undated); 辛亥 günü üst/alt sınır işaret.",
   "kesinlik": "ay",
   "sinir_id": [],
   "ic_not": "Hejian fu’nun Jin’e geçişi (Leshou bağlı): Jin shi j.3 gün vermez, 辛亥 satırından sonra yazılmıştır → gün hassasiyeti ay.",
   "ic_not_takvim": "Jin shi Tianhui 5 (= 1127) 9. ay 辛亥 = Jülyen 1127-10-31 (gan-zhi çevrimi); Hejian’ın alınışı bu günden sonra, aynı ay içinde"
  },
- { "kimlik":"m-006564","toprak":true, 
+ { "kimlik":"m-006564", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Leshou yerleşiminin sahibi Jin Hanedanı (Jurchen, Kuzey Çin) iken Moğol İmparatorluğu (bölünmemiş) oldu. Gün/yıl hassasiyeti: ay.»","toprak":true, 
   "t": "1213-12-30",
   "devlet": "mogol-imparatorlugu",
   "taraflar": [
@@ -8718,14 +8718,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Jin Hanedanı (Jurchen, Kuzey Çin) iken Moğol İmparatorluğu (bölünmemiş) oldu. Gün/yıl hassasiyeti: ay.",
+  "d": "Leshou: Jin Hanedanı (Jurchen, Kuzey Çin) yönetimi sona erdi, Moğol İmparatorluğu (bölünmemiş) yönetimi başladı. Gün/yıl hassasiyeti: ay.",
   "kaynak": "Takvim: Jin shi j.14, Zhenyou 1, 11. ay 癸未 → Jülyen 1213-12-30 | Jin shi j.14 «Xuanzong 1» (zh.wikisource.org/wiki/金史/卷14; açıldı, okundu): «大元兵徇觀州，刺史高守約死之。又徇河間府、滄州。»; Yuan shi j.1 «Taizu» (zh.wikisource.org/wiki/元史/卷001; açıldı, okundu), 8. yıl: «帝與皇子拖雷為中軍，取雄、霸、莫、安、河間、滄、景、獻、深、祁、蠡、冀、恩、濮、開、滑、博、濟、泰安、濟南、濱、棣、益都、淄、濰、登、萊、沂等郡。»; Yuan shi j.2 «Taizong» (zh.wikisource.org/wiki/元史/卷002; açıldı, okundu), 1236: «果魯干，河間府» (Hejian Moğol hanedanına appanage) | BEYANLI YAKLAŞIKLIK: Jin shi j.14, 1214 başı: «同知觀州軍州事張開復河間府滄、獻等州並屬縣十有三» (Jin kısa süre geri aldı); 1213–1220’ler arası el değiştirmeler yıl düzeyinde izlenmedi; Moğol idaresi yazıldı.",
   "kesinlik": "ay",
   "sinir_id": [],
   "ic_not": "Moğol akını Hejian/Xian’a Aralık 1213 sonu–Ocak 1214 başı (Jin shi), Yuan shi 1 «8. yıl,河北郡縣盡拔». Jin 1214 baharında yeniden aldığını yazar; kalıcı Moğol kontrolü sonraki yıllarda → BEYANLI.",
   "ic_not_takvim": "Jin shi Zhenyou 1, 11. ay 癸未 = Jülyen 1213-12-30 (gan-zhi çevrimi); 12. ay 丁酉朔 = 1214-01-13; Hejian’ın alınışı bu iki gün arası"
  },
- { "kimlik":"m-007345","toprak":true, 
+ { "kimlik":"m-007345", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Leshou yerleşiminin sahibi Moğol İmparatorluğu (bölünmemiş) iken Yuan Hanedanı (Moğol Çin) oldu.»","toprak":true, 
   "t": "1260-05-05",
   "devlet": "yuan-hanedani",
   "taraflar": [
@@ -8744,7 +8744,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Moğol İmparatorluğu (bölünmemiş) iken Yuan Hanedanı (Moğol Çin) oldu.",
+  "d": "Leshou: Moğol İmparatorluğu (bölünmemiş) yönetimi sona erdi, Yuan Hanedanı (Moğol Çin) yönetimi başladı.",
   "kaynak": "Takvim: Yuan shi j.4, Zhongtong 1, 3. ay 辛卯 → Jülyen 1260-05-05 | Yuan shi j.4 «Shizu 1» (zh.wikisource.org/wiki/元史/卷004; açıldı, okundu): «中統元年 春三月戊辰朔，車駕至開平…辛卯，帝即皇帝位»; Yuan shi j.58 «Dili 1» (zh.wikisource.org/wiki/元史/卷058; açıldı, okundu): «河間路… 唐瀛州。宋河間府。元至元二年，置河間路總管府。»; Ming shi j.40 «Dili 1» (zh.wikisource.org/wiki/明史/卷40; açıldı, okundu): «獻府南。元獻州。洪武初，省州治樂壽縣入焉。» (Yuan’da Xian zhou, Hejian lu)",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -8841,7 +8841,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Ferman gün olarak Gregoryen 1912-02-12; Leshou için ayrı devir günü yok (ülke çapında). DOGU-ASYA-0101: yeni nokta ya da düzeltilen dönem ucu için yer adları eklendi. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür."
  },
- { "kimlik":"m-018583","toprak":true, 
+ { "kimlik":"m-018583", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Leshou yerleşiminin sahibi Çin Cumhuriyeti iken Çin Halk Cumhuriyeti oldu.»","toprak":true, 
   "t": "1949-10-01",
   "devlet": "cin-halk-cumhuriyeti",
   "taraflar": [
@@ -8860,7 +8860,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Leshou yerleşiminin sahibi Çin Cumhuriyeti iken Çin Halk Cumhuriyeti oldu.", "ic_not_d":"LAB-3112 d’den taşındı: önceki metin: «83 yerleşim (KKP denetimindeki Çin)»",
+  "d": "Leshou: Çin Cumhuriyeti yönetimi sona erdi, Çin Halk Cumhuriyeti yönetimi başladı.", "ic_not_d":"LAB-3112 d’den taşındı: önceki metin: «83 yerleşim (KKP denetimindeki Çin)»",
   "kaynak": "«中華人民共和國中央人民政府公告» (zh.wikisource.org/wiki/中華人民共和國中央人民政府公告; açıldı, okundu): «一九四九年十月一日 … 宣告中華人民共和國的成立，並決定北京爲中華人民共和國的首都。» | BEYANLI YAKLAŞIKLIK: Hebei’nin fiilî KKP denetimi 1947–Ocak 1949 (Pekin); Hejian/Leshou için yer-özgü tarih açılan kaynaklarda yok, ilan günü işaret. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): FRUS 1949, Vol. VIII (The Far East: China), d619, Clubb'dan Dışişlerine, Peiping 1 Ekim 1949 (https://history.state.gov/historicaldocuments/frus1949v08/d619) ; FRUS 1949 Vol. VIII, bölüm VIII başlığı (7 Ekim–31 Aralık 1949) (https://history.state.gov/historicaldocuments/frus1949v08/ch8)",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -8890,7 +8890,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Langdarma suikastı «about 842» (Snellgrove & Richardson)."
  },
- { "kimlik":"m-007412","toprak":true, 
+ { "kimlik":"m-007412", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Yarlung yerleşiminin sahibi boşluk (sahipsiz) iken Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) oldu. Tarih on yıl hassasiyetindedir.»","toprak":true, 
   "t": "1264-01-01",
   "devlet": "sakya",
   "taraflar": [
@@ -8908,7 +8908,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Yarlung yerleşiminin sahibi boşluk (sahipsiz) iken Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) oldu. Tarih on yıl hassasiyetindedir.",
+  "d": "Yarlung: boşluk (sahipsiz) yönetimi sona erdi, Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) yönetimi başladı. Tarih on yıl hassasiyetindedir.",
   "kaynak": "Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «’Phags-pa (1235-80) so won the confidence of Kublai Khan (soon to be chief of all the Mongols and Emperor of China), that he became in effect the Mongol’s vassal-ruler of Tibet»; kronoloji: «1249 Sa-skya Pandit is appointed Tibetan Viceroy by the Mongols.» | BEYANLI YAKLAŞIKLIK: Sakya idaresinin Yarlung (Nêdong) çevresine fiilî erişimi ve başlangıç yılı kaynakta 1249–1260’lar arası; künye f=1264 ile uyumlu seçildi, kesin yıl teyitsiz.",
   "kesinlik": "onyil",
   "sinir_id": [],
@@ -9012,7 +9012,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Wood: Taksin Ekim 1767’de Bangkok’u aldı, Burma kampı altı ay sonra (Ekim–Kasım); gün verilmez → ay hassasiyeti (ayın 1’i işaret)."
  },
- { "kimlik":"m-014004","toprak":true, 
+ { "kimlik":"m-014004", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Nakhon Pathom yerleşiminin sahibi Thonburi Krallığı (Siyam) iken Siyam Krallığı (Rattanakosin / Chakri Hanedanı) oldu. Gün/yıl hassasiyeti: ay.»","toprak":true, 
   "t": "1782-04-06",
   "devlet": "siyam-chakri",
   "taraflar": [
@@ -9031,7 +9031,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Nakhon Pathom yerleşiminin sahibi Thonburi Krallığı (Siyam) iken Siyam Krallığı (Rattanakosin / Chakri Hanedanı) oldu. Gün/yıl hassasiyeti: ay.",
+  "d": "Nakhon Pathom: Thonburi Krallığı (Siyam) yönetimi sona erdi, Siyam Krallığı (Rattanakosin / Chakri Hanedanı) yönetimi başladı. Gün/yıl hassasiyeti: ay.",
   "kaynak": "W. A. R. Wood, A History of Siam (1924; archive.org in.ernet.dli.2015.505353; açıldı, okundu; OCR gürültüsü alıntıda düzeltildi): «Chao P’ya Chakri arrived at Bangkok, with a large force, on April 20th. … Chao P’ya Chakri was at once proclaimed King of Siam, with the title of King Rama T’ibodi.» (Taksin 30 Mart 1782’de tahttan çekildi, sonra idam edildi); Coedès: «Bangkok, founded in 1782» | BEYANLI YAKLAŞIKLIK: yer-özgü tanık yok; Siyam/Tayland 1939’da Tayland adını aldı (aynı devlet).",
   "kesinlik": "ay",
   "sinir_id": [],
@@ -9137,7 +9137,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Konbaung’un sonu: Mandalay’ın işgali/Thibaw’ın teslimi ≈ 28-29 Kasım 1885 (Hall: «a fortnight later» 14 Kasım’dan); ilhak ilanı 1 Ocak 1886 (Hall). Atlas künyesi konbaung t=1885-11-29: künye düzeltme önerisi 1886-01-01 (Halin’in ilhakı ilanla)."
  },
- { "kimlik":"m-016344","toprak":true, 
+ { "kimlik":"m-016344", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Halin yerleşiminin sahibi Konbaung Hanedanı (Birmanya) iken İngiliz Burması oldu.»","toprak":true, 
   "t": "1886-01-01",
   "devlet": "ingiliz-burma",
   "taraflar": [
@@ -9156,13 +9156,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi Konbaung Hanedanı (Birmanya) iken İngiliz Burması oldu.",
+  "d": "Halin: Konbaung Hanedanı (Birmanya) yönetimi sona erdi, İngiliz Burması yönetimi başladı.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «Hence on 1 January 1886 a proclamation was issued annexing the territories formerly governed by King Thibaw to the British dominions»; «Burma therefore was united as a province of British India»",
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "İlhak ilanı 1886-01-01 (Hall); işgal Kasım 1885’te."
  },
- { "kimlik":"m-018550","toprak":true, 
+ { "kimlik":"m-018550", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « iken Birmanya Birliği (Myanmar) oldu. Bu yasayla Pagan, Ava, Prome, Mrauk U, Bhamo, Myitkyina, Loikaw ve Lashio dahil 28 yerleşim (Burma, Karenni Devletleri dahil) bağımsız Birmanya Birliği'ne geçti.»","toprak":true, 
   "t": "1948-01-04",
   "devlet": "myanmar-birmanya",
   "taraflar": [
@@ -9181,12 +9181,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Halin yerleşiminin sahibi İngiliz Burması iken Birmanya Birliği (Myanmar) oldu. Bu yasayla Pagan, Ava, Prome, Mrauk U, Bhamo, Myitkyina, Loikaw ve Lashio dahil 28 yerleşim (Burma, Karenni Devletleri dahil) bağımsız Birmanya Birliği'ne geçti.",
+  "d": "Halin: İngiliz Burması yönetimi sona erdi, Birmanya Birliği (Myanmar) yönetimi başladı. Bu yasayla Pagan, Ava, Prome, Mrauk U, Bhamo, Myitkyina, Loikaw ve Lashio dahil 28 yerleşim (Burma, Karenni Devletleri dahil) bağımsız Birmanya Birliği'ne geçti.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia (Macmillan, London 1968; archive.org bdad-a-history-of-south-east-asia-by-d-g-e-hall-history; açıldı, okundu): «on 4 January 1948 Sir Hubert Rance formally handed over charge to the republic’s first president, a Shan chieftain, the Sawbwa of Yawnghwe, Sao Shwe Thaik» · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Burma Independence Act 1947 (11 Geo. 6 c. 3), md. 1(1)-(3), King's Printer PDF (https://www.legislation.gov.uk/ukpga/Geo6/11-12/3/pdfs/ukpga_19470003_en.pdf)",
   "kesinlik": "gun",
   "sinir_id": []
  },
- { "kimlik":"m-001909","toprak":true, 
+ { "kimlik":"m-001909", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Banavasi yerleşiminin sahibi Kadamba (Banavasi) Hanedanı iken Badami (Erken) Calukya oldu. Tarih on yıl hassasiyetindedir.»","toprak":true, 
   "t": "0610-01-01",
   "devlet": "badami-calukya",
   "taraflar": [
@@ -9205,13 +9205,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi Kadamba (Banavasi) Hanedanı iken Badami (Erken) Calukya oldu. Tarih on yıl hassasiyetindedir.",
+  "d": "Banavasi: Kadamba (Banavasi) Hanedanı yönetimi sona erdi, Badami (Erken) Calukya yönetimi başladı. Tarih on yıl hassasiyetindedir.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, III: The Classical Age (Bharatiya Vidya Bhavan, Bombay; archive.org classicalage03bhar; açıldı, okundu): «Bhogi-varman (c. 606-610), son of Aja-varman, tried to re-establish the independence of his dynasty, but was overpowered by Pulakesin II, who besieged Banavasi, an event mentioned in his Aihole inscription. The Kadamba dynasty came to an end with the death, probably in battle, of Bhogi-varman and of his son.»; «In the south Pulakesin II besieged and reduced Vanavasi, the capital of the Kadambas»",
   "kesinlik": "onyil",
   "sinir_id": [],
   "ic_not": "Bhogivarman c. 606–610; Pulakesin II tahta 610."
  },
- { "kimlik":"m-003914","toprak":true, 
+ { "kimlik":"m-003914", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Banavasi yerleşiminin sahibi Rastrakuta Hanedanı iken Batı Çalukya (Kalyani Çalukyaları) oldu. Tarih yıl hassasiyetindedir.»","toprak":true, 
   "t": "0975-01-01",
   "devlet": "bati-calukya",
   "taraflar": [
@@ -9230,13 +9230,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi Rastrakuta Hanedanı iken Batı Çalukya (Kalyani Çalukyaları) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Banavasi: Rastrakuta Hanedanı yönetimi sona erdi, Batı Çalukya (Kalyani Çalukyaları) yönetimi başladı. Tarih yıl hassasiyetindedir.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, IV: The Age of Imperial Kanauj (Bhavan, Bombay 1955; archive.org ageofimperialkan04bhar; açıldı, okundu): «Taila became the overlord of the Deccan by A.D. 975»; R. C. Majumdar (ed.), The History and Culture of the Indian People, V: The Struggle for Empire (Bhavan, Bombay; archive.org hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512; açıldı, okundu): «Taila’s feudatory Brahmarasa governed Banavasi 12000 and Santalige 1000»; Someshvara IV: «Kamadevarasa of Banavasi and Hanungal, Hoysala Ballala II of Dorasamudra, and Vijaya Pandya of Nolambavadi were his feudatories»",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "Taila II 973–74’te Rastrakuta Karka II’yi yendi (HCIP V), 975’te Deccan efendisi (HCIP IV)."
  },
- { "kimlik":"m-006557","toprak":true, 
+ { "kimlik":"m-006557", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Banavasi yerleşiminin sahibi Hoysala Hanedanı iken Yadava Hanedanı (Devagiri) oldu. Tarih yıl hassasiyetindedir.»","toprak":true, 
   "t": "1213-01-01",
   "devlet": "yadava",
   "taraflar": [
@@ -9255,13 +9255,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi Hoysala Hanedanı iken Yadava Hanedanı (Devagiri) oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Banavasi: Hoysala Hanedanı yönetimi sona erdi, Yadava Hanedanı (Devagiri) yönetimi başladı. Tarih yıl hassasiyetindedir.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, V: The Struggle for Empire (Bhavan, Bombay; archive.org hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512; açıldı, okundu): «By the year A.D. 1213 Singhana conquered the whole of Banavasi and Santalige and reached the banks of the Tunga river.»; son: «In AD 1305 Ballala III himself led an army against Ramachandra and wrested from him Banavasi, Santalige, and Kogali.» | BEYANLI YAKLAŞIKLIK: aynı sayfada 1308/1305 yılları OCR’da karışık; 1305 seçildi.",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "HCIP V (OCR): Ballala III’ün Banavasi’yi Yadava Ramachandra’dan alışı «AD 1305» (yakınında «AD 1308» da geçer); onyıl içinde."
  },
- { "kimlik":"m-007935","toprak":true, 
+ { "kimlik":"m-007935", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Banavasi yerleşiminin sahibi Yadava Hanedanı (Devagiri) iken Hoysala Hanedanı oldu.»","toprak":true, 
   "t": "1305-01-01",
   "devlet": "hoysala",
   "taraflar": [
@@ -9280,7 +9280,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi Yadava Hanedanı (Devagiri) iken Hoysala Hanedanı oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Banavasi: Yadava Hanedanı (Devagiri) yönetimi sona erdi, Hoysala Hanedanı yönetimi başladı.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, V: The Struggle for Empire (Bhavan, Bombay; archive.org hcip-5-struggle-for-empire-ed.-r.-c.-majumdar_202512; açıldı, okundu): «In AD 1305 Ballala III himself led an army against Ramachandra and wrested from him Banavasi, Santalige, and Kogali.»; R. C. Majumdar (ed.), The History and Culture of the Indian People, VI: The Delhi Sultanate (Bhavan, Bombay; archive.org hcip-6-delhi-sultanate-ed.-r.-c.-majumdar_202512; açıldı, okundu): «disaster fell upon him towards the close of A.D. 1342 … murdered him» (Ballala III’ün sonu)",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9333,7 +9333,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Vijayanagara’nın Banavasi’yi alışı 1347 (Marapa, HCIP VI); Talikota 1565 (yıl). · GASYA-0101: önceki dilim atlasta __BOSLUK__ idi; d'deki «boşluk (sahipsiz)» ifadesi buraya taşındı."
  },
- { "kimlik":"m-011428","toprak":true, 
+ { "kimlik":"m-011428", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Banavasi yerleşiminin sahibi Vijayanagara İmparatorluğu iken Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi) oldu.»","toprak":true, 
   "t": "1565-01-01",
   "devlet": "nayak-devletleri",
   "taraflar": [
@@ -9352,12 +9352,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi Vijayanagara İmparatorluğu iken Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi) oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Banavasi: Vijayanagara İmparatorluğu yönetimi sona erdi, Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi) yönetimi başladı.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "The Imperial Gazetteer of India, XIV, «North Kanara» md. (Oxford 1908; archive.org imperialgazette03offigoog; açıldı, okundu): «Eventually, after the crushing defeat at Talikota (1565) and the sack of the capital city of Vijayanagar, the local chiefs of Kanara assumed independence.»; «After the fall of Vijayanagar, the Keladi chiefs of Bednur assumed independence»; «the chiefs of Sonda and Bednur tendered their submission and tributes» (Mughal 1686) | BEYANLI YAKLAŞIKLIK: 1565–1763 arası Bijapur gücü (Marathalara dek ~1675), Mughal (1686 sonrası) ve Maratha (1700 sonrası) yerel Sonda/Keladi nayakları üzerindeki üstünlükleri yıl düzeyinde izlenmedi; nayak devletleri yazıldı.",
   "kesinlik": "yil",
   "sinir_id": []
  },
- { "kimlik":"m-013743","toprak":true, 
+ { "kimlik":"m-013743", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Banavasi yerleşiminin sahibi Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi) iken Meysûr Sultanlığı (Haydar Ali / Tipu Sultan) oldu.»","toprak":true, 
   "t": "1763-01-01",
   "devlet": "meysur",
   "taraflar": [
@@ -9376,7 +9376,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Banavasi yerleşiminin sahibi Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi) iken Meysûr Sultanlığı (Haydar Ali / Tipu Sultan) oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
+  "d": "Banavasi: Nâyak Beylikleri (Madurai, Tancûr, Cinci, Keladi) yönetimi sona erdi, Meysûr Sultanlığı (Haydar Ali / Tipu Sultan) yönetimi başladı.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
   "kaynak": "The Imperial Gazetteer of India, XIV, «North Kanara» md. (Oxford 1908; archive.org imperialgazette03offigoog; açıldı, okundu): «In 1763 Haidar Ali captured Bednur and obtained an immense booty. Sonda and the sea-coast were also subdued by him … Tipu lost Honavar in 1783.»",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -9407,7 +9407,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Yıl hassasiyeti: Sonda 1799’da ilhak (IGI XIV); gün yok."
  },
- { "kimlik":"m-018536","toprak":true, 
+ { "kimlik":"m-018536", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: « iken Hindistan oldu. Bu yasayla Bombay, Kalküta, Madras, Leknev, Patna, Kanpûr, Puri ve Gauhâtî dahil 66 yerleşim (Britanya Hindistanı'nın Pakistan dışındaki eyaletleri) Hindistan Dominyonu'na geçti.»","toprak":true, 
   "t": "1947-08-15",
   "devlet": "hindistan-cumhuriyeti",
   "taraflar": [
@@ -9427,12 +9427,12 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Banavasi yerleşiminin sahibi İngiliz Hindistanı (Şirket ve Taç Dönemi) iken Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26) oldu. ‖ Wadhwan yerleşiminin sahibi İngiliz Hindistanı iken Hindistan oldu. ‖ Dholka yerleşiminin sahibi İngiliz Hindistanı iken Hindistan oldu. ‖ Sadiya yerleşiminin sahibi İngiliz Hindistanı iken Hindistan oldu. ‖ Thane yerleşiminin sahibi İngiliz Hindistanı iken Hindistan oldu. Bu yasayla Bombay, Kalküta, Madras, Leknev, Patna, Kanpûr, Puri ve Gauhâtî dahil 66 yerleşim (Britanya Hindistanı'nın Pakistan dışındaki eyaletleri) Hindistan Dominyonu'na geçti.",
+  "d": "Banavasi: İngiliz Hindistanı (Şirket ve Taç Dönemi) yönetimi sona erdi, Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26) yönetimi başladı. ‖ Wadhwan: İngiliz Hindistanı yönetimi sona erdi, Hindistan yönetimi başladı. ‖ Dholka: İngiliz Hindistanı yönetimi sona erdi, Hindistan yönetimi başladı. ‖ Sadiya: İngiliz Hindistanı yönetimi sona erdi, Hindistan yönetimi başladı. ‖ Thane: İngiliz Hindistanı yönetimi sona erdi, Hindistan yönetimi başladı. Bu yasayla Bombay, Kalküta, Madras, Leknev, Patna, Kanpûr, Puri ve Gauhâtî dahil 66 yerleşim (Britanya Hindistanı'nın Pakistan dışındaki eyaletleri) Hindistan Dominyonu'na geçti.",
   "kaynak": "Indian Independence Act 1947, md.1(1) (en.wikisource.org/wiki/Indian_Independence_Act_1947; açıldı, okundu): «As from the fifteenth day of August, nineteen hundred and forty-seven, two independent Dominions shall be set up in India, to be known respectively as India and Pakistan.» ‖ V. P. Menon, The Story of the Integration of the Indian States, 1956 (archive.org dli.ernet.527198): “The States in Kathiawar comprised the fourteen salute States of Junagadh, Nawanagar, Bhavnagar, Dhrangadhra, Porbandar, Morvi, Gondal, Jafrabad, Wankaner, Palitana, Dhrol, Limbdi, Rajkot and Wadhwan” ; “The rulers of all the States geographically contiguous to India, with the exception of Junagadh and two small States under Muslim rulers in Kathiawar, had signed the Instrument of Accession and the Standstill Agreement by 15 August.” ; Indian Independence Act 1947, s.7, https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/section/7/enacted: “the suzerainty of His Majesty over the Indian States lapses” | t=2000-12-31 yalnız ufuk işareti ‖ “As from the fifteenth day of August, nineteen hundred and forty-seven, two independent Dominions shall be set up in India, to be known respectively as India and Pakistan” (Indian Independence Act 1947, s.1, https://www.legislation.gov.uk/ukpga/Geo6/10-11/30/section/1/enacted) | t=2000-12-31 yalnız ufuk işareti · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): Indian Independence Act 1947 (10 & 11 Geo. 6 c. 30), md. 1(1), 2(1), 7(1)(b) (metin: en.wikisource.org/wiki/Indian_Independence_Act_1947)",
   "kesinlik": "gun",
   "sinir_id": []
  },
- { "kimlik":"m-018559","toprak":true, 
+ { "kimlik":"m-018559", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Chamba yerleşiminin sahibi Chamba Krallığı iken Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26) oldu.»","toprak":true, 
   "t": "1948-04-15",
   "devlet": "hindistan-cumhuriyeti",
   "taraflar": [
@@ -9451,7 +9451,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Chamba yerleşiminin sahibi Chamba Krallığı iken Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26) oldu.",
+  "d": "Chamba: Chamba Krallığı yönetimi sona erdi, Hindistan (Dominyon 1947; Cumhuriyet 1950-01-26) yönetimi başladı.",
   "kaynak": "V. P. Menon, The Story of the Integration of the Indian States (Orient Longmans 1956; archive.org dli.ernet.527198; açıldı, okundu): «These States were therefore taken over as a Chief Commissioner’s province on 15 April 1948.» (Himachal Pradesh); NITI Aayog Library, Himachal Pradesh Annual Plan 1995-96 özeti (digitallibrary.niti.gov.in/items/741c0a7f-f940-4b62-8c51-2da6ddd41a6d; WebFetch ile açıldı — özet metin, tam metin birebir sınanmadı): 15 Nisan 1948’de ~30 prenslik devletin birleşmesiyle Himachal Pradesh; birleşen devletler listesinde Chamba var | BEYANLI YAKLAŞIKLIK: Menon’un metni Chamba’yı adıyla saymaz (yalnız Punjab Tepe Devletleri); Chamba’nın katılışı NITI özetinden.",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -9690,7 +9690,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Gazetteer başka bir yerde Salsette'nin 'taken by the Marathas in 1739' (Bassein düşüşü) der; Thana kalesi 1737 anlatısındadır."
  },
- { "kimlik":"m-013895","toprak":true, 
+ { "kimlik":"m-013895", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Thane yerleşiminin sahibi Maratha iken İngiliz Hindistanı oldu.»","toprak":true, 
   "t": "1774-12-28",
   "devlet": "ingiliz-hindistani",
   "taraflar": [
@@ -9710,7 +9710,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Thane yerleşiminin sahibi Maratha iken İngiliz Hindistanı oldu.",
+  "d": "Thane: Maratha yönetimi sona erdi, İngiliz Hindistanı yönetimi başladı.",
   "kaynak": "Gazetteer of the Bombay Presidency, vol. XIII part II: Thana, Bombay 1882, ch. VII «History» (archive.org in.ernet.dli.2015.531207): “On the 28th, after a serious repulse, the fort was carried by assault and most of the garrison were put to the sword.” ; “By the first of January 1775, Salsette and its dependencies, including Bassein, were in the possession of the British.” (Aralık 1774, General Gordon, Thana seferi)",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -10048,7 +10048,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Gün 2 Nisan 1558: açılan akademik kaynaklarda yok (yalnız ikincil web: Chiang Mai Chronicle'a atıfla); Harvey: Chiengmai 1557 seferi ve 1558 (Hmannan II.339), Hall: 1558. Gün lan-na künyesi t=1558-04-02'den alındı (gün komşudan, künyenin kendi kaynağı açılmadı)."
  },
- { "kimlik":"m-011346","toprak":true, 
+ { "kimlik":"m-011346", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Phayao yerleşiminin sahibi Lan Na iken Toungoo oldu.»","toprak":true, 
   "t": "1558-04-02",
   "devlet": "toungoo",
   "taraflar": [
@@ -10068,7 +10068,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Phayao yerleşiminin sahibi Lan Na iken Toungoo oldu.",
+  "d": "Phayao: Lan Na yönetimi sona erdi, Toungoo yönetimi başladı.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed), 1662-64 Siyam işgali ve isyanı: “a Burmese prince was again installed as a vassal of Ava. It was to remain under Burmese control until 1727.” ; G. E. Harvey, History of Burma, London 1925 (archive.org historyofburmafr00harv): Bayinnaung 'Chiengmai paid elephants, horses, lacquer and silks' | BEYANLI YAKLAŞIKLIK: kaynaklar Chiengmai krallığını anar, Phayao'yu adıyla anmaz; Siyam 1662-64 işgali (Hall) kısa süreli, ayrı dilim yapılmadı",
   "kesinlik": "gun",
   "sinir_id": [],
@@ -10124,7 +10124,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Hall 1764; Harvey ifadesi yıl vermez."
  },
- { "kimlik":"m-013897","toprak":true, 
+ { "kimlik":"m-013897", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Phayao yerleşiminin sahibi Konbaung iken Thonburi oldu. Gün/yıl hassasiyeti: ay.»","toprak":true, 
   "t": "1775-01-01",
   "devlet": "tonburi",
   "taraflar": [
@@ -10144,7 +10144,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "d": "Phayao yerleşiminin sahibi Konbaung iken Thonburi oldu. Gün/yıl hassasiyeti: ay.",
+  "d": "Phayao: Konbaung yönetimi sona erdi, Thonburi yönetimi başladı. Gün/yıl hassasiyeti: ay.",
   "kaynak": "D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): “In January 1775 he took the city and immediately hurried south to undertake the defence of the homeland.” | BEYANLI YAKLAŞIKLIK: Phayao adıyla anılmıyor; Lan Na Siyam vassalı olarak sayıldı; ayın ilk günü seçildi",
   "kesinlik": "ay",
   "sinir_id": [],
@@ -10176,7 +10176,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "t=2000-12-31 ufuk işareti."
  },
- { "kimlik":"m-002831","toprak":true, 
+ { "kimlik":"m-002831", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kartaca yerleşiminin sahibi Abbâsî Hilâfeti iken Ağlebîler oldu. Tarih yıl hassasiyetindedir.»","toprak":true, 
   "t": "0800-02-01",
   "devlet": "aglebi",
   "taraflar": [
@@ -10195,14 +10195,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Abbâsî Hilâfeti iken Ağlebîler oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Kartaca: Abbâsî Hilâfeti yönetimi sona erdi, Ağlebîler yönetimi başladı. Tarih yıl hassasiyetindedir.",
   "kaynak": "TDV İslâm Ansiklopedisi «Ağlebîler», https://islamansiklopedisi.org.tr/aglebiler (açıldı 22.10.2026): «AĞLEBÎ EMÎRLERİ 1. İbrâhim b. Ağleb 184 (800)» ve madde başlığı «İfrîkıye, Cezayir ve Sicilya’da hüküm süren bir İslâm hânedanı (800-909)» | ABİ MERKEZ: Kayrevan — «Eski Kartaca şehrinin yerini alan Kayrevan başşehir olmak üzere kurulan hânedan»",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "Takvim: hicrî 184 = 0800-02-01…0801-01-19 (tabular, Jülyen) ∩ 800 → kesişimin ilk günü 0800-02-01; TDV yalnız yıl verir (yıl hassasiyeti).",
   "ic_not_takvim": "Takvim: hicrî 184 = 0800-02-01…0801-01-19 (tabular, Jülyen) ∩ 800 → kesişimin ilk günü 0800-02-01; TDV yalnız yıl verir (yıl hassasiyeti)."
  },
- { "kimlik":"m-005790","toprak":true, 
+ { "kimlik":"m-005790", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kartaca yerleşiminin sahibi Benî Horasan (Tunus) Emirliği iken Muvahhidler Devleti oldu. Tarih yıl hassasiyetindedir.»","toprak":true, 
   "t": "1159-01-01",
   "devlet": "muvahhidler",
   "taraflar": [
@@ -10221,13 +10221,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Benî Horasan (Tunus) Emirliği iken Muvahhidler Devleti oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Kartaca: Benî Horasan (Tunus) Emirliği yönetimi sona erdi, Muvahhidler Devleti yönetimi başladı. Tarih yıl hassasiyetindedir.",
   "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «Horasânîler varlıklarını 1159 yılına kadar devam ettirdiler» ve «Kısa süren Muvahhidler döneminde İbn Tûmert’in görüşleri uyarınca…» | BEYANLI YAKLAŞIKLIK: TDV «Muvahhidler»: «Benî Gāniye … Tunus’u istilâ etti (580/1184). Ebû Yûsuf el-Mansûr, 583’te (1187) Tunus’u geri aldı» — atlasta Benî Gāniye künyesi olmadığından 1184–1187 ayrı dilim açılmadı; ABİ MERKEZ: Tunus",
   "kesinlik": "yil",
   "sinir_id": [],
   "ic_not": "Muvahhid alışının ay/günü TDV’de yok (hicrî 554 = 1159-01-23…1160-01-11, tabular); yıl hassasiyeti."
  },
- { "kimlik":"m-006825","toprak":true, 
+ { "kimlik":"m-006825", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kartaca yerleşiminin sahibi Muvahhidler Devleti iken Hafsîler (Tunus) oldu. Gün/yıl hassasiyeti: ay.»","toprak":true, 
   "t": "1229-12-01",
   "devlet": "hafsi",
   "taraflar": [
@@ -10246,7 +10246,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Muvahhidler Devleti iken Hafsîler (Tunus) oldu. Gün/yıl hassasiyeti: ay.",
+  "d": "Kartaca: Muvahhidler Devleti yönetimi sona erdi, Hafsîler (Tunus) yönetimi başladı. Gün/yıl hassasiyeti: ay.",
   "kaynak": "TDV İslâm Ansiklopedisi «Hafsîler», https://islamansiklopedisi.org.tr/hafsiler (açıldı 22.10.2026): «Ebû Zekeriyyâ, 627 yılı başında (Aralık 1229) İdrîs el-Me’mûn’un inançlarının Ehl-i sünnet’e ters düştüğünü ileri sürerek Muvahhidler’le irtibatını koparıp onlar adına hutbe okunmasına son verdi ve “emîr” unvanıyla bağımsızlığını ilân ederek Hafsî hânedanının gerçek kurucusu oldu»; TDV İslâm Ansiklopedisi «Muvahhidler», https://islamansiklopedisi.org.tr/muvahhidler: «24 Receb 625 (29 Haziran 1228) tarihinde ele geçirdiği Tunus’u Muvahhidler adına yöneten…» | BEYANLI YAKLAŞIKLIK: 1534–1574 arası el değişimleri (Hayreddin Paşa 1534; V. Karl, Temmuz 1535, Hafsî sultanı Mevlây Hasan’ı yeniden tahta oturttu; 1569 Osmanlı; 1573 İspanyol, Hafsî VI. Muhammed — TDV «Tunus») tarihleri günsüz olduğundan ayrı dilim açılmadı, Hafsî çizgisinde bırakıldı; ABİ MERKEZ: Tunus",
   "kesinlik": "ay",
   "sinir_id": [],
@@ -10326,7 +10326,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "gun",
   "sinir_id": [], "ic_not_ikiz":"LAB2-3112 birleştirme: tunus-krallik künyesindeki 1956-03-20 «Fransa-Tunus protokolü: Bardo Antlaşması feshedildi, Tunus bağımsız krallık oldu.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: https://uca.edu/politicalscience/dadm-project/middle-eastnorth-africapersian-gulf-region/tunisia-1956-present.", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «20 Mart 1956’da Tunus bağımsızlığına kavuşurken Hüseynî ailesinden Emîn Bey on dokuzuncu bey sıfatıyla … 27 Temmuz 1957 tarihine kadar Tunus kralı oldu» · University of Central Arkansas, DADM: Tunisia 1956-present"
  },
- { "kimlik":"m-018630","toprak":true, 
+ { "kimlik":"m-018630", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kartaca yerleşiminin sahibi Tunus Krallığı (Hüseynî) iken Tunus Cumhuriyeti oldu.»","toprak":true, 
   "t": "1957-07-27",
   "devlet": "tunus",
   "taraflar": [
@@ -10345,13 +10345,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kartaca yerleşiminin sahibi Tunus Krallığı (Hüseynî) iken Tunus Cumhuriyeti oldu.",
+  "d": "Kartaca: Tunus Krallığı (Hüseynî) yönetimi sona erdi, Tunus Cumhuriyeti yönetimi başladı.",
   "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «27 Temmuz 1957 tarihine kadar Tunus kralı oldu. Bu tarihte Tunus Cumhuriyeti ilân edildi; Hüseynî ailesinin saltanatı sona erip … Habîb Burgiba ilk devlet başkanı olarak bütün yetkileri eline aldı»",
   "kesinlik": "gun",
   "sinir_id": [],
   "ic_not": "ÇELİŞKİ: ham dosyada 25 Temmuz 1957 (kaynaksız, açılmamıştı) ↔ TDV 27 Temmuz 1957; TDV esas."
  },
- { "kimlik":"m-006984","toprak":true, 
+ { "kimlik":"m-006984", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kumbî Sâlih yerleşiminin sahibi boşluk (sahipsiz) iken Mali İmparatorluğu oldu. Tarih yıl hassasiyetindedir.»","toprak":true, 
   "t": "1240-01-01",
   "devlet": "mali-imparatorlugu",
   "taraflar": [
@@ -10369,7 +10369,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "d": "Kumbî Sâlih yerleşiminin sahibi boşluk (sahipsiz) iken Mali İmparatorluğu oldu. Tarih yıl hassasiyetindedir.",
+  "d": "Kumbî Sâlih: boşluk (sahipsiz) yönetimi sona erdi, Mali İmparatorluğu yönetimi başladı. Tarih yıl hassasiyetindedir.",
   "kaynak": "TDV İslâm Ansiklopedisi «Mali», https://islamansiklopedisi.org.tr/mali (açıldı 22.10.2026): «Mema Tunkara, Susu Kante, Hingui Niakhaté ve Diara adlı dört küçük krallığa ayrılan Gāne, 1240 yılında Mali İmparatorluğu tarafından topraklarının tamamının ele geçirilmesiyle tarih sahnesinden silindi»; TDV İslâm Ansiklopedisi «Gâne», https://islamansiklopedisi.org.tr/gane: «Yeri tartışmalı olmakla birlikte … Kumbîsâlih harabelerinin bu şehre ait olduğu sanılmaktadır» | BEYANLI YAKLAŞIKLIK: TDV Kumbîsâlih’i yalnız Gāne başşehri olarak «sanır» ve 1240’ı ülke düzeyinde verir; kentin kendi teslim günü okunmadı; 1240–1400 arası Mali çizgisinde ara el değişimi tanığı yok.",
   "kesinlik": "yil",
   "sinir_id": [],
