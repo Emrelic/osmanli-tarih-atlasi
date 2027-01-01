@@ -1,3 +1,28 @@
+# GENEL — 01.01.2027 20:15 — MACAIR 27 ARALIK-B (genel koordinatör)
+
+## Yapılan
+- YAYIN 20:00 (Emre onayı): hiz2, origin/main 14ba14c102. Canlı dosya özeti aynı; 1458 Eflak ve 1683 bilgisayarda bakıldı. Gerçek telefonda denenmedi (Emre bakacak).
+- Afrika 1912+ gezisi ve düzeltmesi bitti (HAVVA, UMIT, EMRELIC). Doğu Asya ve Okyanusya (KASA) bitti.
+- birlesik16 @ efd712b071 (yedek-mac-0101/birlesik16): AFRIKA B/C/D, KAYNAKNOT, KASA-SON, BRITANNICA1, HAVVA-BOSLUK içinde.
+
+## Yapılmakta
+- Yeni harita (koşu 1231b) dolgusu: 20:12'de 220/272 dilim; sonra birleştirme (~4 sa). Uyanış b55o0ip0e. Bitince inis1231b/dolgu_sonrasi.sh, tam denetle, görsel bakış, kapı --kuru, Emre onayı. Taban ~/atlas-inis-1231b (55ce728742); main 14ba14c102 merge edilecek.
+- Birleştirici: İKİZ (27681017fb, GİRER) + main birleşiyor. Sırada TOPLU-KURAL, DEVLETSIZ1, İKİZ2.
+- TOPLU-KURAL ece32fe97a (yedek toplu-kural): 2. denetim turunda.
+- DEVLETSIZ1 67d09cff6f (yedek devletsiz1): ŞARTLI (Jan Mayen); düzeltmesi devletsiz2 dalının ilk commit'i.
+- DEVLETSIZ2: UMIT 1-480 + EMRELIC 481-680 satırları düzeltiliyor (~/atlas-postit2-0101).
+- İKİZ2 7de8aa748e (yedek ikiz2): denetimde. Kalan ~2.656 öbek (tahmin ~2.400 gerçek ikiz): denetim/IKIZ-ADAY2-0101.tsv, 41 hazır hüküm IKIZ-HAZIR2-0101.json.
+- HAVVA: toprak değiştiren 1.066 kare (tek kol; ~03:00; %68'de DUR). KASA: kapsam boşlukları, önce Osmanlı 158. EMRELIC: devletsiz 481-580, 00:37'de TDV işi (hatırlatma 67df395d). UMIT boşta. LAB cevap vermiyor.
+
+## Kararlar (01.01)
+- Genel Hükûmet (Polonya 1939-45), Alsas-Mosel, Danzig, Vilnius: eski sahip + işgal taraması. Cezayir 3.7.1962. Sisam 24.7.1923'e dek Osmanlı tâbi, isg yunanistan 15.3.1913. Küba 1898-1902 isg abd. Caracas 5.7.1811. Batı Sahra: Sahra Cumhuriyeti + Fas isg (Emre'ye bildirildi, itiraz gelmedi). Musul: LOZAN-1223 kararı geçerli.
+- Britannica: ilk 100 bitti; kalan 1.290 (~16 milyon token, ~11 sa) Emre'nin bedel kararına kadar BAŞLAMAZ.
+
+## Emre'den beklenen
+- Telefonda 1683 oynatma denemesi. Sabah yeni harita yayın onayı. Sonra: Baltık 1940-91 işgal taraması mı; Britannica bedeli.
+
+## Haftalık kullanım
+- 20:12'de %64; 1 Ocak tavanı %70 (Emre).
 # GENEL koordinasyon notu: 01.01.2027 öğleden sonra (MACAIR 27 ARALIK-B)
 
 Tavan bugün %70 (14:00 civarı %55). Main: ea2e7548b4. Yayın her pakette Emre'den ayrı onay ister.
