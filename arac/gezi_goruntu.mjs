@@ -96,6 +96,8 @@ for (let i = 0; i < L.length; i++) {
     const surer=()=>(typeof _atlama!=='undefined'&&!!_atlama)||(typeof _dYaslaIsi!=='undefined'&&!!_dYaslaIsi);
     const yb=Date.now();let bos=Date.now();while(Date.now()-bos<1200&&Date.now()-yb<90000){await new Promise(r=>setTimeout(r,150));if(surer())bos=Date.now();}
     const ham=surer(),yas=' · '+(ham?'HAM (yaslama 90 sn içinde bitmedi)':'yaslandı '+Math.round((Date.now()-yb)/1000)+' sn');if(!ham)await new Promise(r=>setTimeout(r,700));
+    // EL DEĞİŞTİRME SAHNESİ (01.01.2027): site önce eski sahibin rengini gösterir, iki kez yanıp söner. Bitmeden çekilen kare ESKİ sahibi gösteriyordu.
+    if(typeof ANIM!=='undefined'&&ANIM&&typeof ANIM.bitince==='function')await Promise.race([new Promise(r=>{try{ANIM.bitince(r)}catch(e){r()}}),new Promise(r=>setTimeout(r,20000))]);await new Promise(r=>setTimeout(r,600));
     let bosta=false;for(let k=0;k<3&&!bosta;k++){bosta=await new Promise(r=>{let b=false;const t=setTimeout(()=>{if(!b){b=true;r(false)}},15000);harita.once('idle',()=>{if(!b){b=true;clearTimeout(t);r(true)}});harita.triggerRepaint();});}
     let durdu=false;{const yer=()=>{const c=harita.getCenter();return c.lng.toFixed(4)+','+c.lat.toFixed(4)+','+harita.getZoom().toFixed(3)};for(let k=0;k<10&&!durdu;k++){const y=yer();await new Promise(r=>setTimeout(r,1200));durdu=y===yer()&&!harita.isMoving()&&harita.areTilesLoaded();}}
     if(bosta){await new Promise(r=>setTimeout(r,400));await new Promise(r=>{const t=setTimeout(r,8000);harita.once('idle',()=>{clearTimeout(t);r()});harita.triggerRepaint();});}
