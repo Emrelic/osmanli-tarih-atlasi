@@ -4514,3 +4514,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-315 (01.01.2027, HAVVA, harita gezisi): m-027197 (Bharatpur, 1826): İngiliz himayesindeki prens devleti, künyede himaye etiketi yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-316 (01.01.2027, HAVVA, harita gezisi): m-026853 (Cunagadh, 1807): İngiliz üstünlüğü kabul ediliyor, künyede himaye etiketi yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-317 (01.01.2027, HAVVA, harita gezisi): m-010391 (Koçin, 1503): veri şehri doğrudan Portekiz yapıyor, madde racanın izninden söz ediyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-318 (01.01.2027, HAVVA, harita gezisi): m-025878 (Colonia'nın kuruluşu): madde 1680-01-20, veri 1680-01-01; hangisi doğru? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-319 (01.01.2027, HAVVA, harita gezisi): m-026346 (Guaraní misyonları): "otuz reduccion terk edildi" yalnız Britannica'ya dayanıyor, akademik kaynak gerekiyor. Denenmedi.
+- [ ] B-GEZI-HAVVA-3112-320 (01.01.2027, HAVVA, harita gezisi): m-027344 (Charrua): "ortadan kalktı" ifadesi kaynaktaki "probably, 1834-36" kaydından daha kesin. Kaynak metni açılmadı.
+- [ ] B-GEZI-HAVVA-3112-321 (01.01.2027, HAVVA, harita gezisi): m-026934 (Charrua, 1811): Zapicán adı bu yıl için anakronik görünüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-322 (01.01.2027, HAVVA, harita gezisi): m-025115 / m-010907 (İnka): Chan Chan ve Túcume, hükümdarın esir alındığı gün İspanya'ya geçiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-323 (01.01.2027, HAVVA, harita gezisi): m-025117 / m-010920 (İnka): Titicaca ve Vilcashuamán, Cusco'dan yaklaşık 10 ay önce (1533-01-01) İspanya'ya geçiyor. Dış kaynak denenmedi.
