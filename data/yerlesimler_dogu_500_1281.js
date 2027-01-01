@@ -9,69 +9,7 @@ window.YERLESIMLER_DOGU_500_1281 = [
   "lon": 91.7834,
   "g": 1,
   "k": 3,
-  "s": [
-   {
-    "f": "0500-01-01",
-    "t": "0629-01-01",
-    "d": "yarlung-krallik",
-    "kesinlik": "yil",
-    "kaynak": "SAHİP yarlung-krallik: DOGU-500-1281 BOŞLUK BEYANI geri yazıldı (ZINCIR-ORTA, 24 Ekim 2026; boya durumu denetim/ILERLEME-BOYA-BEKLEYEN-ORTA.tsv) — dayanak aşağıdadır · BEYANLI YAKLAŞIKLIK: Yarlung vadisi merkezi olarak Tsetang/Nêdong seçildi (bu oturumun çıkarımı). TDV «Tibet»: «Diğer önemli şehirleri Xigatze (Shigatse), Gyantse, Qamdo (Chamdo) ve Nedong’dur.» — https://islamansiklopedisi.org.tr/tibet (okundu) ; Xin Tang shu 216 shang: Tubo soy kütüğü (Yarlung adını anmaz). f=0500-01-01 UFUK SINIR İŞARETİDİR (pencere başı: sahiplik öncesinden sürüyor)"
-   },
-   {
-    "f": "0629-01-01",
-    "t": "0842-01-01",
-    "d": "tibet-imparatorlugu",
-    "kesinlik": "yil",
-    "kaynak": "Songtsen Gampo 629 (Britannica «crowned 629», atıf; açılmadı). Bitiş: mevcut tibet-imparatorlugu iskeleti «0842-01-01 Langdarma öldürüldü; imparatorluk parçalandı, Yumtan Yarlung'da rakip krallık kurdu» (data/devletler.js; atıf). Zincir burada bitiyor: 842 sonrası Yumtan/Yarlung hanedanı bu oturumda kaynaklanmadı (cin2+)."
-   },
-   {
-    "f": "0842-01-01",
-    "t": "1264-01-01",
-    "d": "__BOSLUK__",
-    "kesinlik": "yil",
-    "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «from the death of Srong-brtsan-sgam-po in 650 until the murder of Glang-dar-ma about 842 there was a succession of eight kings»; «Within a short time Ral-pa-can’s brother and successor, Glang-dar-ma … suffered the same fate. There was no acknowledged heir of the royal line»; «But about 866 civil war broke out on such a scale»; «Despite all their internal feuds since the break-up of the kingdom in 842» — Yarlung vadisini tutan tek bir siyasî sahip kaynakta adlandırılmıyor; parçalanma çağında yerel beyler/soylular (atlas kimliği yok)."
-   },
-   {
-    "f": "1264-01-01",
-    "t": "1354-01-01",
-    "d": "sakya",
-    "kesinlik": "onyil",
-    "kaynak": "Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «’Phags-pa (1235-80) so won the confidence of Kublai Khan (soon to be chief of all the Mongols and Emperor of China), that he became in effect the Mongol’s vassal-ruler of Tibet»; kronoloji: «1249 Sa-skya Pandit is appointed Tibetan Viceroy by the Mongols.» | BEYANLI YAKLAŞIKLIK: Sakya idaresinin Yarlung (Nêdong) çevresine fiilî erişimi ve başlangıç yılı kaynakta 1249–1260’lar arası; künye f=1264 ile uyumlu seçildi, kesin yıl teyitsiz."
-   },
-   {
-    "f": "1354-01-01",
-    "t": "1642-01-01",
-    "d": "tibet",
-    "kesinlik": "yil",
-    "kaynak": "Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «in 1354 he triumphed over all his enemies, even attacking and occupying Sa-skya itself»; kronoloji: «1358 Byang-chub rGyal-mtshan of Phag-mo-gru (1302-1364) formally takes over power from Sa-skya.»"
-   },
-   {
-    "f": "1642-01-01",
-    "t": "1720-09-24",
-    "d": "tibet-ganden-phodrang",
-    "kesinlik": "yil",
-    "kaynak": "Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): kronoloji: «1642 Gu-shri Khan, leader of Qogot Mongols, defeats Karma bs Tan-skyong and sets up Vth Dalai Lama as ruler of Tibet.» | BEYANLI YAKLAŞIKLIK: Qing amban/himaye dönemi (1720–1912) ve 1912–50 fiilî bağımsızlık atlas künyesi tibet-ganden-phodrang içinde sayıldı."
-   },
-   {
-    "f": "1720-09-24",
-    "t": "1912-02-12",
-    "d": "qing-hanedani",
-    "kaynak": "gün komşudan: Lhasa zinciri (ABİ MERKEZ: Lhasa; 2026-12-30 gezi) · BEYANLI YAKLAŞIKLIK · L. Petech, China and Tibet in the Early 18th Century (Brill, 1950), s.68 (yalnız 1720 başlangıcı) | UÇ BEYANI: 1912-02-12 ucu bu yer için okunmuş metinde ayrıca gösterilmedi; künyeden alındı"
-   },
-   {
-    "f": "1912-02-12",
-    "t": "1951-05-23",
-    "d": "tibet-ganden-phodrang",
-    "kaynak": "gün komşudan: Lhasa zinciri (ABİ MERKEZ: Lhasa; 2026-12-30 gezi) · BEYANLI YAKLAŞIKLIK | UÇ BEYANI: 1912-02-12 ve 1951-05-23 uçları bu yer için okunmuş metinde ayrıca gösterilmedi; künye ya da komşu nokta kırılmasından alındı"
-   },
-   {
-    "f": "1951-05-23",
-    "t": "2000-12-31",
-    "d": "cin-halk-cumhuriyeti",
-    "kesinlik": "gun",
-    "kaynak": "Ohio State Univ. Origins, J. Y. Lama, «The Seventeen Point Agreement: China’s Occupation of Tibet» (origins.osu.edu/milestones/seventeen-point-agreement-seventy-years-china-s-occupation-tibet; açıldı, okundu): «On May 23rd 1951, the \"Seventeen Point Agreement of the Central People’s Government and the Local Government of Tibet on Measures for the Peaceful Liberation of Tibet\" was signed.» | BEYANLI YAKLAŞIKLIK: Dalai Lama’nın onayı 24 Ekim 1951, PLA Lhasa’ya Eylül 1951’de; atlas künyesi tibet-ganden-phodrang t=1959-03-28 (Ganden Phodrang yerel hükûmeti 1959’a dek sürdü); sözleşme imza günü işaret."
-   }
-  ],
+  "s": [{"f":"0500-01-01","t":"0629-01-01","d":"yarlung-krallik","kesinlik":"yil","kaynak":"SAHİP yarlung-krallik: DOGU-500-1281 BOŞLUK BEYANI geri yazıldı (ZINCIR-ORTA, 24 Ekim 2026; boya durumu denetim/ILERLEME-BOYA-BEKLEYEN-ORTA.tsv) — dayanak aşağıdadır · BEYANLI YAKLAŞIKLIK: Yarlung vadisi merkezi olarak Tsetang/Nêdong seçildi (bu oturumun çıkarımı). TDV «Tibet»: «Diğer önemli şehirleri Xigatze (Shigatse), Gyantse, Qamdo (Chamdo) ve Nedong’dur.» — https://islamansiklopedisi.org.tr/tibet (okundu) ; Xin Tang shu 216 shang: Tubo soy kütüğü (Yarlung adını anmaz). f=0500-01-01 UFUK SINIR İŞARETİDİR (pencere başı: sahiplik öncesinden sürüyor)"},{"f":"0629-01-01","t":"0842-01-01","d":"tibet-imparatorlugu","kesinlik":"yil","kaynak":"Songtsen Gampo 629 (Britannica «crowned 629», atıf; açılmadı). Bitiş: mevcut tibet-imparatorlugu iskeleti «0842-01-01 Langdarma öldürüldü; imparatorluk parçalandı, Yumtan Yarlung'da rakip krallık kurdu» (data/devletler.js; atıf). Zincir burada bitiyor: 842 sonrası Yumtan/Yarlung hanedanı bu oturumda kaynaklanmadı (cin2+)."},{"f":"0842-01-01","t":"1264-01-01","d":"__BOSLUK__","kesinlik":"yil","kaynak":"BOŞLUK BEYANI: arandı, bulunamadı: Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «from the death of Srong-brtsan-sgam-po in 650 until the murder of Glang-dar-ma about 842 there was a succession of eight kings»; «Within a short time Ral-pa-can’s brother and successor, Glang-dar-ma … suffered the same fate. There was no acknowledged heir of the royal line»; «But about 866 civil war broke out on such a scale»; «Despite all their internal feuds since the break-up of the kingdom in 842» — Yarlung vadisini tutan tek bir siyasî sahip kaynakta adlandırılmıyor; parçalanma çağında yerel beyler/soylular (atlas kimliği yok)."},{"f":"1264-01-01","t":"1354-01-01","d":"sakya","kesinlik":"onyil","kaynak":"Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «’Phags-pa (1235-80) so won the confidence of Kublai Khan (soon to be chief of all the Mongols and Emperor of China), that he became in effect the Mongol’s vassal-ruler of Tibet»; kronoloji: «1249 Sa-skya Pandit is appointed Tibetan Viceroy by the Mongols.» | BEYANLI YAKLAŞIKLIK: Sakya idaresinin Yarlung (Nêdong) çevresine fiilî erişimi ve başlangıç yılı kaynakta 1249–1260’lar arası; künye f=1264 ile uyumlu seçildi, kesin yıl teyitsiz."},{"f":"1354-01-01","t":"1642-01-01","d":"tibet","kesinlik":"yil","kaynak":"Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «in 1354 he triumphed over all his enemies, even attacking and occupying Sa-skya itself»; kronoloji: «1358 Byang-chub rGyal-mtshan of Phag-mo-gru (1302-1364) formally takes over power from Sa-skya.»"},{"f":"1642-01-01","t":"1951-05-23","d":"tibet-ganden-phodrang","kaynak":"Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): kronoloji: «1642 Gu-shri Khan, leader of Qogot Mongols, defeats Karma bs Tan-skyong and sets up Vth Dalai Lama as ruler of Tibet.» | BEYANLI YAKLAŞIKLIK: Qing amban/himaye dönemi (1720–1912) ve 1912–50 fiilî bağımsızlık atlas künyesi tibet-ganden-phodrang içinde sayıldı. · 1720-1912 Qing himayesi sahiplik değil bağlılıktır, künyede gösterilir: L. Petech, China and Tibet in the Early XVIIIth Century (archive.org tam metin; 01.01.2027 okundu), s. 260 «the organization of the protectorate took its final shape … till its end in 1912»; Snellgrove & Richardson, A Cultural History of Tibet (1968; archive.org a-cultural-history-of-tibet; 01.01.2027 okundu): «technically the overlord of Tibet; the relationship was based on no treaty»; E. Teichman, Travels of a Consular Officer in Eastern Tibet (Cambridge UP, 1922; 01.01.2027 okundu): «as far as its internal affairs were concerned, an autonomous State» · DOGU-ASYA3-0101"},{"f":"1951-05-23","t":"2000-12-31","d":"cin-halk-cumhuriyeti","kesinlik":"gun","kaynak":"Ohio State Univ. Origins, J. Y. Lama, «The Seventeen Point Agreement: China’s Occupation of Tibet» (origins.osu.edu/milestones/seventeen-point-agreement-seventy-years-china-s-occupation-tibet; açıldı, okundu): «On May 23rd 1951, the \"Seventeen Point Agreement of the Central People’s Government and the Local Government of Tibet on Measures for the Peaceful Liberation of Tibet\" was signed.» | BEYANLI YAKLAŞIKLIK: Dalai Lama’nın onayı 24 Ekim 1951, PLA Lhasa’ya Eylül 1951’de; atlas künyesi tibet-ganden-phodrang t=1959-03-28 (Ganden Phodrang yerel hükûmeti 1959’a dek sürdü); sözleşme imza günü işaret."}],
   "kaynak": "koordinat: Wikidata Q247599 «Tsetang» (29.2466, 91.7834) + GeoNames 8067345 «Lhoka» (29.2430, 91.7724); iki tanık arası 1.1 km. Pleiades Asya kapsamında bu alanda kayıt yok.",
   "not": "kur YAZILMADI (Yarlung vadisinin ilk tarihli tanığı yok). Seçim: Yarlung vadisinin ana yerleşimi (Nêdong/Tsetang, 29.25N 91.78E). Chingwa Taktse (Chongye vadisi, ~12 km GB) ve Yumbu Lagang kalesi vadiye aittir, ayrı nokta açılmadı."
  },

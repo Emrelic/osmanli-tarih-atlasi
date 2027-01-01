@@ -475,11 +475,6 @@ window.KRONOLOJI_CIN = [
   d:"Kırk yedi bin küsur karakteri kapsayan Kangxi Zidian, imparatorun emriyle derlenip Çin sözlükçülüğünün standart referansı hâline geldi. Sözlüğün karakter sıralaması, yirminci yüzyıla dek Çince sözlüklerin temel çatısı olarak kullanıldı.",
   kaynak:"The Cambridge History of China, cilt 9 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ kimlik:"m-013307","toprak":true,  taraflar:["qing-hanedani"], t:"1720-09-24", ic_not:"AMDZ2-3012: gun 09-01 idi; Petech s.68: 23/VIII = 24 Eylul 1720 (okundu). Mukerrer: m-013309.", b:"Qing kuvvetleri Lhasa'ya girdi — Tibet himayeye alındı", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],
-  yer_id:"Lhasa",
-  d:"Cungarların Tibet'i işgaline karşılık Kangxi'nin gönderdiği ordu Lhasa'ya girip Cungarları kovdu. Qing bu tarihten sonra Tibet'te kalıcı bir himaye (amban valiliği) sistemi kurdu.",
-  kaynak:"L. Petech, China and Tibet in the Early XVIIIth Century (2. bs., Brill 1972), s.68 (archive.org tam metin)" },
 
 { kimlik:"m-013340","toprak":false,  taraflar:["qing-hanedani"], t:"1722-12-20", b:"Kangxi öldü, Yongzheng tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-kisiler","konu-hanedan"],
@@ -833,11 +828,6 @@ window.KRONOLOJI_CIN = [
   d:"Qing ordusunun en güçlü komutanı Yuan Shikai, feragati sağlamasının karşılığında Sun Yat-sen'den cumhurbaşkanlığını devraldı. Yuan'ın giderek otoriterleşen yönetimi, cumhuriyetin ilk yıllarını istikrarsızlaştıracaktı.",
   kaynak:"The Cambridge History of China, cilt 11 (Cambridge UP) — TDV bu taneciği kapsamıyor" },
 
-{ taraflar: ["mogolistan", "tibet-ganden-phodrang", "cin-cumhuriyeti"], kimlik:"m-016872","toprak":true,  t:"1912-11-01", b:"Dış Moğolistan ve Tibet fiilî bağımsızlıklarını ilan etti", tur:"toprak-kayip",
-  onem:3, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri"],
-  yer_id:"Lhasa",
-  d:"Qing'in çöküşünden yararlanan Dış Moğolistan ve Tibet, merkezî otoritenin zayıflığından yararlanarak kendi bağımsızlıklarını ilan etti. Genç cumhuriyet, iki bölge üzerindeki egemenlik iddiasını sürdürse de fiilî denetimi yeniden kuramadı.",
-  kaynak:"cin--ulke" },
 
 { kimlik:"m-016917","toprak":false,  taraflar:["cin-cumhuriyeti"], t:"1913-07-12", b:"İkinci Devrim — Yuan Shikai'ye karşı ayaklanma bastırıldı", tur:"isyan",
   onem:3, dunya:1, kapsam:"ic", etiket:["isyan","siyaset","konu-siyasi","konu-isyan"],

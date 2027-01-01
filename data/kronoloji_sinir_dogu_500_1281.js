@@ -8914,56 +8914,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Sakya başlangıcı: 1249 (Sa-skya Pandit Mogol Genel Valisi) ile Kublai’nin 1260’lardaki desteği arasında; 1264 künye değeri, onyıl hassasiyeti."
  },
- { "kimlik":"m-008506","toprak":true, 
-  "t": "1354-01-01",
-  "devlet": "tibet",
-  "taraflar": [
-   "tibet",
-   "sakya"
-  ],
-  "b": "Tibet (Phagmodrupa · Rinpungpa · Tsangpa) egemenliğine geçti — Yarlung",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Yarlung",
-  "yer_id": "Yarlung (Nêdong/Tsetang)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000"
-  ],
-  "d": "Yarlung yerleşiminin sahibi Sakya Yönetimi (Moğol-Yuan himayesinde Tibet) iken Tibet (Phagmodrupa · Rinpungpa · Tsangpa) oldu.", "ic_not_d":"LAB-3112 d’den taşındı: Tarih yıl hassasiyetindedir.",
-  "kaynak": "Snellgrove & Richardson, A Cultural History of Tibet (Praeger, New York 1968; archive.org a-cultural-history-of-tibet; açıldı, okundu): «in 1354 he triumphed over all his enemies, even attacking and occupying Sa-skya itself»; kronoloji: «1358 Byang-chub rGyal-mtshan of Phag-mo-gru (1302-1364) formally takes over power from Sa-skya.»",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "1354 fiilî zafer, 1358 resmî iktidar devri (Snellgrove & Richardson); 1354 seçildi."
- },
- { "kimlik":"m-018597","toprak":true, 
-  "t": "1951-05-23",
-  "devlet": "cin-halk-cumhuriyeti",
-  "taraflar": [
-   "cin-halk-cumhuriyeti",
-   "tibet-ganden-phodrang"
-  ],
-  "b": "Çin Halk Cumhuriyeti egemenliğine geçti — Yarlung",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Yarlung",
-  "yer_id": "Yarlung (Nêdong/Tsetang)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000"
-  ],
-  "d": "Yarlung yerleşiminin sahibi Tibet (Dalai Lama Hükûmeti, Ganden Phodrang) iken Çin Halk Cumhuriyeti oldu. Bu olayla Sakya Manastırı (Tibet) Çin Halk Cumhuriyeti egemenliğine geçti.",
-  "kaynak": "Ohio State Univ. Origins, J. Y. Lama, «The Seventeen Point Agreement: China’s Occupation of Tibet» (origins.osu.edu/milestones/seventeen-point-agreement-seventy-years-china-s-occupation-tibet; açıldı, okundu): «On May 23rd 1951, the \"Seventeen Point Agreement of the Central People’s Government and the Local Government of Tibet on Measures for the Peaceful Liberation of Tibet\" was signed.» | BEYANLI YAKLAŞIKLIK: Dalai Lama’nın onayı 24 Ekim 1951, PLA Lhasa’ya Eylül 1951’de; atlas künyesi tibet-ganden-phodrang t=1959-03-28 (Ganden Phodrang yerel hükûmeti 1959’a dek sürdü); sözleşme imza günü işaret. · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): J. Y. Lama, 'The Seventeen Point Agreement: China's Occupation of Tibet', Origins (Ohio State Univ.) — açıldı, okundu",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "Egemenlik devri 17 Madde imza günü (1951-05-23) olarak yazıldı; Tibet yerel hükûmeti 1959’a dek yaşadı (künye ile çakışan ömür). Dalai Lama telgrafla onay 24 Ekim 1951."
- },
  { "kimlik":"m-008468","toprak":true, 
   "t": "1351-01-01",
   "devlet": "ayutthaya",
