@@ -3450,3 +3450,12 @@ Balša III'ün mirası (1421): TDV «karadag»: Zeta'yı miras olarak Sırp desp
 
 ## Ç-POSTIT3-0101-1 — Amr b. Âs Berka'yı ne zaman aldı (1 Ocak 2027)
 UNESCO General History of Africa III, s. 229-231: 22/643 başı, Recep 22 / Nisan-Mayıs 643'te dönüş · Enciclopedia Italiana «Cirenaica» ve Library of Congress (Libya): 21/642. KARAR: 643 (ayrıntılı ve hicrî yıllı anlatım); yıl düzeyi, 1 Ocak 643 = hicrî 22 ∩ 643. DURUM: AÇIK (ikinci bağımsız 643 tanığı okunmadı).
+
+## Ç-BORC-BALKAN-0101-56 (m-031610, 1 Ocak 2027)
+Bosna-Hersek bağımsızlık ilanı: 3 Mart 1992 (Prejudice in the Modern World Reference Library) ile 6 Mart (ICTY metni, arama özetinde; açılmadı). DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-BORC-TOPRAKSIZ-0101-3 (bohtan-emirligi, 1 Ocak 2027)
+Bohtan: TDV «Cizre» Bedirhan Bey'in Cizre mütesellimliğini 1830'dan başlatıyor; borç satırı/atlas 1821 diyor. DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-BORC-IBERYA-ASYA-0101-15 (m-011860, 1 Ocak 2027)
+Lovek'in düşüşü: atlas Temmuz 1594 (Hall); Nhim Sotheavin 1593-94 kışı. Kuşatma: atlas metni «uzun ve çetin» diyordu; Nhim Sotheavin başkente «easily, without any strong resistance» girildiğini yazar (ibare metinden çıkarıldı). DURUM: AÇIK (atlas değiştirilmedi).
