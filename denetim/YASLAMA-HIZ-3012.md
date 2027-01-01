@@ -134,14 +134,24 @@ Başsız Chrome, 2 işçi, 1683; yazının açık kaldığı sn / izlenen sn (te
 | tek tarihte bekleme | 9,4 | 6,5 | 0 | 4,6 | 0 |
 | 15 adım, 2 sn arayla | 34,0 / 39,9 | 30,4 / 37,8 | 0 / 38,5 | 23,6 / 32,8 | 0 / 32,1 |
 | oynatma | 27,1 / 31,6 | 11,6 / 31,1 | 0 / 32,0 | 6,5 / 30,6 | 0 / 30,4 |
-Yeni sürümdeki 0'lar varsayılan kamerada, ekranda yaslanacak hat yokken ölçüldü; 1683'te hat ekrandayken ÖLÇÜLMEDİ. "Yeni" ölçümü
-gün damgasından önceki ara hâlindir, damgadan sonra yinelenmedi. Yazı artık yalnız ekrandaki hat hamsa ve gün değişiminden 1,5 sn
-(oynatırken, art arda günlerde 5 sn) sonra yanar; yandıysa en az 1 sn durur.
+Bu tablodaki 0'lar ara sürümdendir ve kısmen gizlemeydi (telefonda 5-7 sn ham hat yazısız kalıyordu); geçerli ölçüm aşağıdadır.
+Kural: ekrandaki hat aralıksız 1,5 sn ham kaldıysa bildirim yanar, gün değişimi süreyi sıfırlamaz. Oynatırken ve art arda günlerde
+küçük simge, beklerken yazı; telefonda "Sınırlar oturuyor…". 1683, [5,46] z5.5 (ekranda hat var), telefon kipi, sn:
+| | yazı önce (e59f4e5992) | yazı sonra | simge sonra | bildirimsiz en uzun ham, önce → sonra |
+|---|---|---|---|---|
+| bekleme | 6,1 | 6,3 | 0 | 1,1 → 1,0 |
+| 15 adım + bitişi | 26,1 | 1,9 | 31,7 | 4,4 → 1,1 |
+| oynatma 30 sn | 2,3 | 0 | 11,8 | 4,3 → 1,0 |
+Geri kaçma: oturmuş ekran, çakışma sonucu ya da veri dilimi inince ham yazılıyordu. Dilim yapay indirilerek, son hâlden farklı piksel:
+1914 36 → 14.232 → 36, 1951 13 → 1.578 → 13 (e59f4e5992); 17b60c40b9'da ikisinde de geri kaçma yok.
+İşçiler öldürülünce (1683 ve 1951) iş bitti, yazı kapandı; asılan istekler 10 sn'de düştü.
+Bellek (telefon kipi, beş durak, iş bitince JS yığını): 499 · 508 (ea2e7548b4), 497 (d68d99f8c1), 504 · 493 MB (e59f4e5992): fark yok.
+Uzak yıllarda kesintisiz gezinmede bütün sürümler başsız Chrome'da 3 GB sınırına 1-5 dakikada dayandı; 15 dakikalık eğilim ÖLÇÜLEMEDİ.
 Gün damgası: 1870 → 1873 → 1870 → 1871 → 0,3 sn sonra 1870 → kaydırma (işçi 400 ms geciktirildi): 06e616e807 1870 ekranına iki kez 1871
 yazdı ve harita bozuk kaldı; düzeltmeden sonra yanlış yazma yok, son hâl öncekiyle birebir.
 Kaydırma: 1951'de son birleştirme sürerken İber'e atlayınca d68 ham sınırı 6,5 sn yazısız gösterdi; 06e616e807'de yazı açık kaldı.
 İlk tur çakışma işçisini beklemez (bu Mac, 1951, 2 işçi): görünen alan 22,7 → 7,5 sn; 2000: 23,4 → 9,7. Toplam belirgin değişmedi (65 → 57, 89 → 85).
-Son hâl 06e616e807'de 1453, 1683, 1914, 1951, 2000 için d68 ile birebir; gün damgasından sonra bu karşılaştırma YİNELENMEDİ.
+Son hâl 17b60c40b9'da 1453, 1683, 1914, 1951, 2000 için d68 ile birebir.
 Çakışma işçisinin süresi: 2000'de kesişim sınaması 9,8 ve farklar 9,3 sn. Kesişim kutuya kısaltıldı (28,1 → 13,8 sn, düğümde, çıktı birebir).
 Farkı kısaltmak çıktıyı değiştirdi, alınmadı.
 Kaydırma takılması: işçi mesajları değil. Profilde en uzun parça `kenarHesapla`nın ana parçacıktaki birleştirmesi (~0,8 sn), bellek temizliği

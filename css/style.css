@@ -3245,7 +3245,7 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
 /* KUTU-D-1014 — D yaslaması sürerken (ölçüldü: 1923-09-01'de 47 sn) ham gövdenin
    geçici olduğunu söyleyen köşe göstergesi (js/d_katman.js _dYaslaGosterge). */
 .d-yasla-gosterge {
-  position: absolute; left: 10px; bottom: 64px; z-index: 5;
+  position: absolute; left: 8px; top: 8px; z-index: 5;   /* sol alt köşe "İşgal altında" kutusunundur */
   padding: 3px 9px; border-radius: 12px;
   background: rgba(40, 20, 10, 0.78); color: #ffe9b0;
   font-size: 12px; pointer-events: auto;
@@ -3256,6 +3256,7 @@ span.ob-madde-gorsel-kaynak { color: #6b5a33; border-bottom: none; font-style: i
 .d-yasla-gosterge.simge:not(.acik) { padding: 3px 7px; opacity: 0.6; }
 .d-yasla-gosterge.simge:not(.acik) .uzun { display: none; }
 @media (max-width: 700px), (pointer: coarse) {
+  .d-yasla-gosterge { min-width: 32px; min-height: 32px; border-radius: 16px; }
   .d-yasla-gosterge:not(.acik) .uzun { display: none; }
   .d-yasla-gosterge:not(.acik):not(.simge) .kisa { display: inline; }
   .d-yasla-gosterge.acik { max-width: calc(100% - 20px); white-space: normal; text-align: left; }
