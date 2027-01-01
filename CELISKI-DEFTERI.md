@@ -3420,3 +3420,6 @@ Treccani EI «Gama, Vasco da»: 18 Mayıs 1498 · Hrvatska enciklopedija: 20 May
 
 ## Ç-BORC-BALKAN-0101-56 (m-031610, 1 Ocak 2027)
 Bosna-Hersek bağımsızlık ilanı: 3 Mart 1992 (Prejudice in the Modern World Reference Library) ile 6 Mart (ICTY metni, arama özetinde; açılmadı). DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-BORC-TOPRAKSIZ-0101-3 (bohtan-emirligi, 1 Ocak 2027)
+Bohtan: TDV «Cizre» Bedirhan Bey'in Cizre mütesellimliğini 1830'dan başlatıyor; borç satırı/atlas 1821 diyor. DURUM: AÇIK (atlas değiştirilmedi).
