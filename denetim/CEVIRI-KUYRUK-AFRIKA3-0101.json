@@ -13,6 +13,11 @@
    "eski_t": "1887-01-01"
   },
   {
+   "kimlik": "m-028142",
+   "dosya": "data/devletler.js",
+   "t": "1880-09-10"
+  },
+  {
    "kimlik": "m-028623",
    "dosya": "data/devletler.js",
    "t": "1900-06-26"
@@ -127,13 +132,6 @@
    "yeni": true
   },
   {
-   "kimlik": "m-028522",
-   "dosya": "data/kronoloji_sinir_afrika.js",
-   "t": "1898-01-01",
-   "eski_t": "1897-01-01",
-   "eski_dosya": "data/devletler.js"
-  },
-  {
    "kimlik": "m-026220",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1742-01-01",
@@ -169,6 +167,13 @@
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1890-06-30",
    "yeni": true
+  },
+  {
+   "kimlik": "m-028522",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1898-01-01",
+   "eski_t": "1897-01-01",
+   "eski_dosya": "data/devletler.js"
   },
   {
    "kimlik": "m-007868",
