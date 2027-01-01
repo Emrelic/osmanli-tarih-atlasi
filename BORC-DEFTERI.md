@@ -4915,3 +4915,4 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-716 (01.01.2027, HAVVA, harita gezisi): Talas ve Taraz, 1370: 9 Nisan'da Timurlu oluyor, Moğulistan'da kalmış olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-717 (01.01.2027, HAVVA, harita gezisi): Lacangayé (Chaco), 1810-1884: 1810'dan başlayarak Arjantin yazılı; fiilî denetim 1884'e doğru olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-718 (01.01.2027, HAVVA, harita gezisi): Brezilya, 15 Kasım 1889 (ikinci madde): II. Pedro'nun sürgüne çıkışı 17 Kasım olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-719 (01.01.2027, HAVVA, harita gezisi): m-015685 (Tıtvân, 1860-1862): İspanyol işgali veride 1 Ocak 1862'de bitiyor, boşaltma 2 Mayıs 1862 olabilir; boşaltmayı anlatan madde de görülmedi. Dış kaynak denenmedi.
