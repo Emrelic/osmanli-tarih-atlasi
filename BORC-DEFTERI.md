@@ -4529,3 +4529,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-330 (01.01.2027, HAVVA, harita gezisi): m-039604 (Maldivler, 1753): Sultan'ın Hayder Ali'ye götürülmesi anakronizm olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-331 (01.01.2027, HAVVA, harita gezisi): m-039612 (Maldivler, 1798): mektuplaşmanın himaye sayılması şüpheli, künyede himaye etiketi yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-332 (01.01.2027, HAVVA, harita gezisi): Paramara künyesi: 1301'de hiç toprağı yok (Mandu ve Uccayn racput, Dhâr beyanlı boşluk). Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-333 (01.01.2027, HAVVA, harita gezisi): m-013637 (Colonia): veri 1762'ye dek Portekiz, metin "İspanya aldı" diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-334 (01.01.2027, HAVVA, harita gezisi): m-014429 (Peru): Huallaga, Sarayacu ve Pachitea Peru'nun içinde "ispanya" kimliğinde, çevresi "ispanyol-peru". Denenmedi.
+- [ ] B-GEZI-HAVVA-3112-335 (01.01.2027, HAVVA, harita gezisi): m-951040 (Quito, 1812): şehrin geri alınışı Aralık değil Kasım olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-336 (01.01.2027, HAVVA, harita gezisi): m-014753 (Şili): Rancagua ve San Felipe "ispanya", Santiago "ispanyol-peru"; Patria Vieja dönemi ayrılmamış. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-337 (01.01.2027, HAVVA, harita gezisi): m-014811 (Santiago): veride şehir 1818-02-12'de el değiştiriyor, savaş 1817-02-12. Dış kaynak denenmedi.
