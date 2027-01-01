@@ -186,6 +186,93 @@
    "dosya": "data/devletler.js",
    "t": "1633-01-01",
    "silindi": true
+  },
+  {
+   "kimlik": "m-995313",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-09-29",
+   "durum": "yeni"
+  },
+  {
+   "kimlik": "m-995314",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-10-01",
+   "durum": "yeni"
+  },
+  {
+   "kimlik": "m-995315",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-11-24",
+   "durum": "yeni"
+  },
+  {
+   "kimlik": "m-995316",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1946-11-15",
+   "durum": "yeni"
+  },
+  {
+   "kimlik": "m-995317",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-01-01",
+   "durum": "yeni"
+  },
+  {
+   "kimlik": "m-995318",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-07-21",
+   "durum": "yeni"
+  },
+  {
+   "kimlik": "m-995319",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-12-19",
+   "durum": "yeni"
+  },
+  {
+   "kimlik": "m-995320",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-07-01",
+   "durum": "yeni"
+  },
+  {
+   "kimlik": "m-018588",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-12-27",
+   "durum": "d değişti"
+  },
+  {
+   "kimlik": "m-039299",
+   "durum": "silindi",
+   "yerine": "m-995318"
+  },
+  {
+   "kimlik": "m-039302",
+   "durum": "silindi",
+   "yerine": "m-995319"
+  },
+  {
+   "kimlik": "m-944534",
+   "durum": "silindi",
+   "yerine": "m-995320"
+  },
+  {
+   "kimlik": "m-995321",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1625-01-01",
+   "durum": "yeni"
+  },
+  {
+   "kimlik": "m-930104",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1579-01-01",
+   "durum": "d değişti"
+  },
+  {
+   "kimlik": "m-026367",
+   "dosya": "data/devletler.js",
+   "t": "1769-10-10",
+   "durum": "b değişti"
   }
  ]
 }

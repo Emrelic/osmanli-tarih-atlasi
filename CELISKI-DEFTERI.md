@@ -3594,3 +3594,12 @@ Padri savaşının sonu: Ambler iç savaşı 1803-1833, Hollanda fethini 1837 ·
 
 ## Ç-GDASYA-0101-4 (Lavo, m-024175, 1 Ocak 2027)
 Lavo'nun sonu: eski kayıt 1388 (dayanağı okunan metinlerde yok) · Wood 1924 s. 64 Lopburi kuruluşta Ayutthaya'da. KARAR: 1351-03-04.
+
+## Ç-GDASYA-0101-5 (Linggadjati imzası, m-039298, 1 Ocak 2027)
+Parlement.com 25 Mart 1947 · LoC Indonesia 1993 25 Mayıs 1947. KARAR YOK; madde 25 Mart'ta kaldı, bağımsız üçüncü kaynak aranmadı.
+
+## Ç-GDASYA-0101-6 (ikinci polis harekâtı, m-995319, 1 Ocak 2027)
+Canon van Nederland ve Parlement.com 18 Aralık 1948 (harekâtın başı) · LoC 1993 ve Lessmeister 2012 19 Aralık 1948 (Yogyakarta'nın alınışı, tutuklamalar). KARAR: madde kentin alınış günü 19 Aralık'tadır.
+
+## Ç-GDASYA-0101-7 (Yogyakarta'nın boşaltılması, m-995320, 1 Ocak 2027)
+Lessmeister 2012 s. 433 Hollanda Haziran 1949 sonunda çekildi, hükûmet Temmuz başında döndü · Hall 1981 s. 895 Temmuz 1949'da teslim edildi. KARAR: 1949-07-01, ay hassasiyetiyle.
