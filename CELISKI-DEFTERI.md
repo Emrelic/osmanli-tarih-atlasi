@@ -3903,3 +3903,9 @@ Encyclopedia of Ukraine «Simferopol» ve EIU «Сімферополь»: 24 Nis
 
 ## Ç-UKRAYNA1917-0101-8 (Nikolayev'de İtilaf denetiminin başlangıcı, 1 Ocak 2027)
 EIU «Миколаїв»: Aralık 1918 · Kotlyar-Levçenko (UİJ 2019/5, s. 140): Ukrayna Halk Cumhuriyeti Ocak 1919 başında kenti yitirdi, İtilaf Ocak sonu-Şubat başında denetimi aldı. KARAR: AÇIK; haritada 1 Şubat 1919 (ay, beyanlı).
+
+## Ç-TDV-0201-1 (Nova'nın geri alınışı 1539, 2 Ocak 2027)
+Atlas m-011044: 10 Ağustos 1539 · TDV «Preveze Deniz Muharebesi»: 22 Rebîülevvel 946 (7 Ağustos; Lutfi Paşa, Lokmân, Arıkan-Toledo) · Celâlzâde: 24 Ağustos. KARAR: AÇIK; 10 Ağustos'un dayanağı karşılaştırılacak.
+
+## Ç-TDV-0201-2 (1537-1538'de alınan Ege adalarının statüsü, 2 Ocak 2027)
+TDV «Preveze Deniz Muharebesi»: Andros ve Serifos 1538'de ele geçirildi; İstendil ve İskiros daha önce fethedilmişti, 1538'de vergiye bağlandı · Atlas: Andros, Serifos 1566'ya, İstendil 1715'e dek Venedik; İskiros 1538 yazı. KARAR: AÇIK; 1540 ahidnâmesinin ada listesi okunmadı.
