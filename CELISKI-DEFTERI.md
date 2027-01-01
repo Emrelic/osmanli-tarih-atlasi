@@ -3423,3 +3423,6 @@ Bosna-Hersek bağımsızlık ilanı: 3 Mart 1992 (Prejudice in the Modern World 
 
 ## Ç-BORC-TOPRAKSIZ-0101-3 (bohtan-emirligi, 1 Ocak 2027)
 Bohtan: TDV «Cizre» Bedirhan Bey'in Cizre mütesellimliğini 1830'dan başlatıyor; borç satırı/atlas 1821 diyor. DURUM: AÇIK (atlas değiştirilmedi).
+
+## Ç-BORC-IBERYA-ASYA-0101-15 (m-011860, 1 Ocak 2027)
+Lovek'in düşüşü: atlas Temmuz 1594; Nhim Sotheavin 1593-94 kışı. DURUM: AÇIK (atlas değiştirilmedi).

@@ -181,10 +181,10 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Memlük emîri Hüseyin el-Kürdî'nin Gücerat donanmasıyla birleşik filosu, Chaul limanında Lourenço de Almeida komutasındaki küçük bir Portekiz kuvvetini yendi; Lourenço'nun gemisi battı, kendisi öldü. Bu, Portekiz'in Hint Okyanusu'na girişinden beri aldığı ilk deniz yenilgisiydi ve babası Vali Francisco de Almeida'yı ertesi yıl Diu'da intikam seferine yöneltti.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama ('Battle of Chaul' — akademik özet kaynak); TDV `diu` maddesinin arka planını oluşturur" },
 
-{ kimlik:"m-010480","toprak":false,  t:"1509-02-03", b:"Diu Deniz Savaşı — Hint Okyanusu'nda Portekiz üstünlüğü kesinleşti", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Diu",
+{ "ic_not": "BORC-0101C IBERYA-ASYA-0101-11: 3 Şubat 1509 (Whiteway).", kimlik:"m-010480","toprak":false,  t:"1509-02-03", b:"Diu Deniz Savaşı — Hint Okyanusu'nda Portekiz üstünlüğü kesinleşti", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Diu",
   etiket:["askeri","toprak-kazanc","ticaret","konu-askeri","konu-ekonomi"],
   d:"Vali Francisco de Almeida, oğlunun Chaul'daki ölümünün intikamını almak için Memlük-Gücerat-Kalikut birleşik donanmasını Diu açıklarında kesin bir yenilgiye uğrattı. Zafer, Kızıldeniz-Akdeniz baharat güzergâhının Memlük tekelini kalıcı olarak kırdı ve Portekiz'e bir asır sürecek Hint Okyanusu deniz üstünlüğünü kazandırdı.",
-  kaynak:"R. S. Whiteway, The Rise of Portuguese Power in India 1497-1550 (1899), https://archive.org/stream/riseofportuguese00whituoft/riseofportuguese00whituoft_djvu.txt (19.12.2026 okundu). Kaynağın verdiği: 3 Şubat 1509 [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]" },
+  kaynak:"R. S. Whiteway, The Rise of Portuguese Power in India 1497-1550 (1899), https://archive.org/stream/riseofportuguese00whituoft/riseofportuguese00whituoft_djvu.txt — «The Portuguese advanced on February 3rd, and from midday to nightfall there was a confused melee,» · R. S. Whiteway, The Rise of Portuguese Power in India 1497-1550 (1899), https://archive.org/stream/riseofportuguese00whituoft/riseofportuguese00whituoft_djvu.txt (19.12.2026 okundu). Kaynağın verdiği: 3 Şubat 1509 [ansiklopedi düzeyi; güncel akademik kaynak aranmalı]" },
 
 { kimlik:"m-010502","toprak":true,  t:"1510-11-25", b:"Goa'nın fethi — Estado da Índia'nın başkenti", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"dis", yer_id:"Goa",
   etiket:["askeri","toprak-kazanc","konu-askeri"],
