@@ -17,7 +17,7 @@
 
 window.KRONOLOJI_COK_1923_1945 = [
 
-{ kimlik:"m-017765","ic_not_ikiz":"HAVVA1850-0101: 1923-10-29 «Nepal, İngiltere ile tam bağımsızlığını tanıyan antlaşmayı müzakere ediyordu» kaydı aynı olaydı, buraya birleştirildi. Eski metni: I. Dünya Savaşı'nda İngiltere'ye verilen asker desteğinin karşılığı olarak Nepal'in bağımsızlığını açıkça tanıyan antlaşma bu yıl içinde imzalandı (21 Aralık 1923). Krallık, Hint alt kıtasında hiç sömürgeleşmeden kalan tek büyük devlet olarak kaldı. Birleşen kaydın kaynağı: nepal (TDV): \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923)\". ic_not_d: Atlasın ufku 29 Ekim 1923'te bittiği için madde bu güne yerleştirildi; antlaşmanın gerçek tarihi metinde açıkça yazılıdır. · LAB-3112 d’den taşındı: [Nepal — Rana].","toprak":true,  t:"1923-12-21",
+{ kimlik:"m-017765","ic_not":"ASYA-METIN-0101 aynı birleştirmeyi yapıyor (m-017763)","ic_not_ikiz":"HAVVA1850-0101: 1923-10-29 «Nepal, İngiltere ile tam bağımsızlığını tanıyan antlaşmayı müzakere ediyordu» kaydı aynı olaydı, buraya birleştirildi. Eski metni: I. Dünya Savaşı'nda İngiltere'ye verilen asker desteğinin karşılığı olarak Nepal'in bağımsızlığını açıkça tanıyan antlaşma bu yıl içinde imzalandı (21 Aralık 1923). Krallık, Hint alt kıtasında hiç sömürgeleşmeden kalan tek büyük devlet olarak kaldı. Birleşen kaydın kaynağı: nepal (TDV): \"Nepal I. Dünya Savaşı'nın ardından tam bağımsızlığını ilân etti (1923)\". ic_not_d: Atlasın ufku 29 Ekim 1923'te bittiği için madde bu güne yerleştirildi; antlaşmanın gerçek tarihi metinde açıkça yazılıdır. · LAB-3112 d’den taşındı: [Nepal — Rana].","toprak":true,  t:"1923-12-21",
   b:"İngiltere-Nepal Dostluk Antlaşması: Nepal'in bağımsızlığı teyit edildi",
   tur:"bagimsizlik",
   onem:5,

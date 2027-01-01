@@ -3410,4 +3410,7 @@ TDV «Tilimsân»: şehir 1511’de İspanyolların eline geçti, 1517’de Oru�
 TDV «Uganda»: 1888’deki sürgünden iki yıl sonra · UNESCO General History of Africa VII, s. 162: 1889. KARAR: Şubat 1890 (TDV ile uyumlu; ilk dönüş 1889’da olmuş olabilir). DURUM: AÇIK.
 
 ## Ç-HAVVA1850-0101-3 — Segu Fransızlara ne zaman geçti: 1890 / 1893 (1 Ocak 2027, DUZELT-HAVVA1850-0101)
-UNESCO General History of Africa VII: Archinard Segu’yu Mart 1890’da aldı · atlasın TDV’ye dayanan kaydı: 1893. KARAR: TDV günü kaldı (TDV’ye karşı ikinci bağımsız kaynak okunmadı). DURUM: AÇIK.
+UNESCO General History of Africa VII kendi içinde iki ay verir: s. 122 «in April 1890», s. 126 «In March 1890» Archinard Segu’yu aldı · atlasın TDV’ye dayanan kaydı: 1893. KARAR: TDV günü kaldı (TDV’ye karşı ikinci bağımsız kaynak okunmadı). DURUM: AÇIK.
+
+## Ç-HAVVA1850-0101-4 — Cerbe 1347-1360’lar kimindi (1 Ocak 2027, DUZELT-HAVVA1850-0101)
+TDV «Cerbe»: 1334’ten 1480’e dek Hafsî (haritanın dayanağı) · TDV «Ammâroğulları»: 1347’de Muhammed b. Sâbit adayı aldı (m-023926); aynı madde 1355’te «Kābis ve Cerbe hâkimi» İbn Mekkî’yi verir (m-594002) · E. Mercier, Histoire de l’Afrique septentrionale II: Hafsî komutanı adayı İbn Mekkî’den 1360’ların başında aldı (OCR’de yıl bozuk). KARAR: harita Hafsî kaldı (TDV’ye karşı iki bağımsız okunmuş kaynak yok). Sıradaki kaynak: İbn Haldûn, de Slane çevirisi. DURUM: AÇIK.

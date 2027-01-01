@@ -128,11 +128,6 @@
    "t": "1858-06-17"
   },
   {
-   "kimlik": "m-030056",
-   "dosya": "data/devletler.js",
-   "t": "1949-03-01"
-  },
-  {
    "kimlik": "m-028228",
    "dosya": "data/devletler.js",
    "t": "1884-01-01",
@@ -215,7 +210,8 @@
   {
    "kimlik": "m-015557",
    "dosya": "data/kronoloji_cok_orta_asya2.js",
-   "t": "1853-12-11"
+   "t": "1854-02-01",
+   "eski_t": "1853-12-11"
   },
   {
    "kimlik": "m-016289",
@@ -286,9 +282,20 @@
    "eski_t": "1878-08-03"
   },
   {
+   "kimlik": "m-018573",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-03-01"
+  },
+  {
    "kimlik": "m-018611",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1954-11-01"
+  },
+  {
+   "kimlik": "m-027646",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1855-05-01",
+   "eski_t": "1855-05-07"
   },
   {
    "kimlik": "m-016188",
@@ -435,6 +442,12 @@
    "kimlik": "m-028158",
    "eski_dosya": "data/devletler.js",
    "eski_t": "1881-03-25",
+   "silindi": true
+  },
+  {
+   "kimlik": "m-030056",
+   "eski_dosya": "data/devletler.js",
+   "eski_t": "1949-03-01",
    "silindi": true
   },
   {
