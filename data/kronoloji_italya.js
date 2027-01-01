@@ -438,10 +438,6 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"XIV. Louis, cumhuriyetin İspanya'ya kadırga satmasını bahane ederek donanmasını Cenova'ya gönderdi; şehir günlerce bombalandı, doge bizzat Versailles'a gidip özür dilemek zorunda kaldı — küçük bir cumhuriyetin büyük güçler karşısındaki kırılganlığının açık göstergesi.",
   kaynak:"Enciclopedia Italiana, \"Genova\", Treccani https://www.treccani.it/enciclopedia/genova_(Enciclopedia-Italiana)/ — okunan: 1684-05-17" },
 
-{ kimlik:"m-013606","toprak":false,  devlet:"cenova", t:"1746-12-05", b:"Balilla İsyanı — Avusturya işgaline karşı halk ayaklanması", tur:"isyan", onem:3, dunya:1, kapsam:"ic", yer_id:"Cenova",
-  etiket:["ceneviz","isyan","konu-isyan"],
-  d:"Avusturya Veraset Savaşı sırasında şehri işgal eden Avusturya kuvvetlerine karşı, Balilla lakaplı bir çocuğun attığı taşla başladığı söylenen halk ayaklanması, işgalcileri birkaç gün içinde kovdu — Cenova yurtseverlik anlatısının en çok tekrarlanan efsanesidir. Avusturyalı askerler bir havan topunu çamurdan çıkarmak için halkı zorlarken Giovan Battista Perasso (Balilla) adlı çocuğun attığı taşla mahalle ayaklandı; beş gün içinde işgal ordusu şehirden atıldı. Olay, İtalyan birleşme hareketinin ilk halk kahramanlığı efsanesi olarak XIX. yüzyılda yeniden keşfedildi.",
-  kaynak:"Treccani, Enciclopedia Italiana on line, balilla, https://www.treccani.it/enciclopedia/balilla/ — okunan: 5 dicembre 1746 · Graziani, Histoire de Gênes; Kirk, Genoa and the Sea" },
 
 { kimlik:"m-013795","toprak":true,  devlet:"cenova", t:"1768-05-15", b:"Korsika'nın Fransa'ya satılması", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis", yer_id:"Bastia (Korsika)",
   etiket:["ceneviz","toprak-kayip","antlasma","konu-askeri","konu-diplomasi"],

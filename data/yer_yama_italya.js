@@ -181,11 +181,6 @@ window.YER_YAMA_ITALYA = [
   yer_id:"Kefe",
   kaynak:"TDV kefe — kusatma ve salginin cikis noktasi" },
 
-{ dosya:"kronoloji_italya.js", t:"1379-08-16",
-  b:"Chioggia'nın ele geçirilmesi — Venedik lagününe girilmesi",
-  eksik_nokta:{ ad:"Chioggia", enlem:45.219, boylam:12.279 },
-  kaynak:"Venedik lagununun guney kapisi Chioggia — standart akademik cografi referans + maddenin kendi kaynak alani" },
-
 { dosya:"kronoloji_italya.js", t:"1381-08-08",
   b:"Torino Barışı — Chioggia Savaşı'nın sona ermesi",
   yer_id:"Torino",
@@ -255,11 +250,6 @@ window.YER_YAMA_ITALYA = [
   b:"Montaperti Savaşı — Siena'nın Floransa'yı ağır yenilgiye uğratması",
   eksik_nokta:{ ad:"Montaperti", enlem:43.32, boylam:11.451 },
   kaynak:"Muharebe Siena'nin doğusundaki Montaperti tepesinde — standart akademik cografi referans + maddenin kendi kaynak alani" },
-
-{ dosya:"kronoloji_italya.js", t:"1348-01-01",
-  b:"Kara Ölüm'ün Siena'yı vurması — katedral genişletme projesinin terki",
-  yer_id:"Siena",
-  kaynak:"Maddenin konusu Siena'daki salgin — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
 { dosya:"kronoloji_italya.js", t:"1555-04-17",
   b:"Siena'nın Floransa-İspanyol kuvvetlerine teslimi",
@@ -367,7 +357,7 @@ window.YER_YAMA_ITALYA = [
   kaynak:"Savas ilani Roma'da; TDV trablusgarp-savasi" },
 
 { dosya:"kronoloji_italya.js", t:"1911-10-05",
-  b:"Trablus'un işgali",
+  b:"İtalyanların Trablus'a çıkması",
   yer_id:"Trablus",
   kaynak:"TDV trablusgarp" },
 
