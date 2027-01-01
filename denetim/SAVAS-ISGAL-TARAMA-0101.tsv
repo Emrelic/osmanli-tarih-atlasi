@@ -31,7 +31,7 @@ dönem	ülke (savaş başı sahibi)	nokta	isg önce	isg sonra	sahipliği işgalc
 1939-45	almanya	133	131	131	131	131	0	1945 Müttefik işgali; s: bölge künyeleri bu işin dışında
 1939-45	arnavutluk-bagimsiz	18	0	18	0	0	18	
 1939-45	avustralya	151	6	6	0	0	0	
-1939-45	avusturya-cumhuriyet	23	23	23	23	23	0	Anschluss s: almanya; bu işte dokunulmadı (borç)
+1939-45	avusturya-cumhuriyet	23	23	23	23	23	0	Anschluss s: almanya KALIR (koordinatör kararı; 1943 Moskova Bildirisi beyanlı)
 1939-45	belcika	33	30	33	3	0	3	
 1939-45	bolivya-cumhuriyeti	31	1	1	0	0	0	
 1939-45	brunei-sultanligi	4	4	4	0	0	0	
@@ -71,7 +71,7 @@ dönem	ülke (savaş başı sahibi)	nokta	isg önce	isg sonra	sahipliği işgalc
 1939-45	meiji-japonya	78	6	6	0	0	0	
 1939-45	norvec	34	32	32	0	0	0	
 1939-45	oniki-ada-italyan	13	13	13	0	0	0	
-1939-45	polonya	44	44	44	14	14	0	1939-41 Sovyet katılımı s:; sonradan sınır oldu, dokunulmadı
+1939-45	polonya	44	44	44	14	14	0	kural ihlali yok: 14 nokta 16.8.1945 sınır antlaşmasıyla SSCB'ye geçti (m-972707); 1939-45 isg Sovyet, Alman, Sovyet
 1939-45	portekiz-timor	8	8	8	0	0	0	
 1939-45	romanya-kralligi	94	4	4	38	38	0	1940 devirleri antlaşma/ültimatomla; dokunulmadı
 1939-45	sarawak-brooke	11	10	10	0	0	0	Niah kıyısı borçta
