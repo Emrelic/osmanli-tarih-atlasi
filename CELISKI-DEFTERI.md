@@ -3768,3 +3768,15 @@ m-000697: Nisan 330 · m-019547: Mayıs MÖ 330 (m-000696'nın metni de Mayıs d
 
 ## Ç-IKIZ5-0101-2 (Muş'un Rus işgalinden ilk geri alınışı, 1 Ocak 2027)
 m-017151: 7 Ağustos 1916 (8 Ağustos da geçer) · m-017147: 26 Temmuz 1916. İki gün arasında 12-13 gün vardır; Rumî/Milâdî takvim farkı olabilir, doğrulanmadı. KARAR: AÇIK; kaynaklar bu turda açılmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ6-0101-1 (Mauretania kralı Ptolemaios'un ölüm yeri ve ilhakın günü, 1 Ocak 2027)
+m-001087: Lugdunum'da öldürüldü, krallık 44'te Claudius zamanında eyalet oldu · m-001085: Roma'ya çağrıldı, 42 · m-019911: Roma'da öldürüldü. KARAR: AÇIK; hakem araştırması yapılmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ6-0101-2 (Valensiya'nın I. Jaume'ye geçtiği gün, 1 Ocak 2027)
+m-006966: 28 Eylül 1238 · m-006965: 22 Eylül 1238 (Gran Enciclopèdia Catalana alıntısı). KARAR: AÇIK; teslim antlaşması ile giriş ayrı günler olabilir, kaynaklar bu turda açılmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ6-0101-3 (Zadar'ın Dördüncü Haçlı Seferi'nce alındığı gün, 1 Ocak 2027)
+m-006360: 15 Kasım 1202 (TDV Haçlılar) · m-038448: 18 Kasım 1202 (Božilov 2009; aynı yazı Faral'ın 24 Kasım'ını varsayım sayar). KARAR: AÇIK; 18 Kasım için ikinci bağımsız kaynak aranmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ6-0101-4 (Rus ordusunun 1806'da Dinyester'i geçtiği gün, 1 Ocak 2027)
+m-014531: 23 Kasım 1806 (Jülyen 11 Kasım; gün teyitsiz) · m-014534: 30 Kasım 1806 (TDV Akkirman). KARAR: AÇIK; geçiş günü ile Akkirman'ın alınışı ayrı olabilir, maddeler birleştirilmedi.

@@ -1,0 +1,2968 @@
+{
+ "not": "IKIZ6-0101: metni ya da başlığı değişen kalan maddeler, aynı dizide sırası kayan kardeşler ve silinen maddeler; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-000625",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "-0408-01-01"
+  },
+  {
+   "kimlik": "m-002148",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0641-01-01"
+  },
+  {
+   "kimlik": "m-007325",
+   "dosya": "data/kronoloji_cok_once1281_anadolu.js",
+   "t": "1260-01-01"
+  },
+  {
+   "kimlik": "m-007335",
+   "dosya": "data/kronoloji_anadolu.js",
+   "t": "1260-01-01"
+  },
+  {
+   "kimlik": "m-003637",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0937-01-11"
+  },
+  {
+   "kimlik": "m-010201",
+   "dosya": "data/kronoloji_gurcistan.js",
+   "t": "1490-01-01"
+  },
+  {
+   "kimlik": "m-010202",
+   "dosya": "data/kronoloji_gurcistan.js",
+   "t": "1490-01-01"
+  },
+  {
+   "kimlik": "m-007292",
+   "dosya": "data/kronoloji_cok_once1281_anadolu.js",
+   "t": "1259-01-01"
+  },
+  {
+   "kimlik": "m-007293",
+   "dosya": "data/kronoloji_cok_once1281_anadolu.js",
+   "t": "1259-01-01"
+  },
+  {
+   "kimlik": "m-003864",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0969-01-01"
+  },
+  {
+   "kimlik": "m-003865",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0969-01-01"
+  },
+  {
+   "kimlik": "m-006229",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "1192-09-01"
+  },
+  {
+   "kimlik": "m-000884",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "-0167-06-22"
+  },
+  {
+   "kimlik": "m-005622",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "1145-06-23"
+  },
+  {
+   "kimlik": "m-000376",
+   "dosya": "data/olaylar_arkeoloji_d3-hint-cin.js",
+   "t": "-1045-01-01"
+  },
+  {
+   "kimlik": "m-008497",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1353-01-01"
+  },
+  {
+   "kimlik": "m-013928",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1776-08-01"
+  },
+  {
+   "kimlik": "m-005684",
+   "dosya": "data/kronoloji_cok_once1281_anadolu.js",
+   "t": "1150-01-01"
+  },
+  {
+   "kimlik": "m-007239",
+   "dosya": "data/kronoloji_anadolu.js",
+   "t": "1256-01-01"
+  },
+  {
+   "kimlik": "m-000528",
+   "dosya": "data/olaylar_antik_yakin_dogu.js",
+   "t": "-0596-03-16"
+  },
+  {
+   "kimlik": "m-002758",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "0775-01-01"
+  },
+  {
+   "kimlik": "m-006539",
+   "dosya": "data/kronoloji_cok_once1281_dogu_asya.js",
+   "t": "1211-01-01"
+  },
+  {
+   "kimlik": "m-010621",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1516-09-27"
+  },
+  {
+   "kimlik": "m-011148",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1548-08-01"
+  },
+  {
+   "kimlik": "m-002149",
+   "dosya": "data/olaylar_ortacag_cin.js",
+   "t": "0641-01-01"
+  },
+  {
+   "kimlik": "m-039086",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1870-09-02"
+  },
+  {
+   "kimlik": "m-005860",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1165-01-01"
+  },
+  {
+   "kimlik": "m-009719",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1453-04-06"
+  },
+  {
+   "kimlik": "m-017583",
+   "dosya": "data/kronoloji_sinir_avrupa_orta.js",
+   "t": "1920-08-11"
+  },
+  {
+   "kimlik": "m-003606",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0935-01-01"
+  },
+  {
+   "kimlik": "m-007339",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1260-01-01"
+  },
+  {
+   "kimlik": "m-006187",
+   "dosya": "data/kronoloji_cok_once1281_ortadogu.js",
+   "t": "1190-01-01"
+  },
+  {
+   "kimlik": "m-016394",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1889-02-11"
+  },
+  {
+   "kimlik": "m-005986",
+   "dosya": "data/olaylar_ortacag_bati_avrupa.js",
+   "t": "1176-05-29"
+  },
+  {
+   "kimlik": "m-011474",
+   "dosya": "data/olaylar_alm_1115b.js",
+   "t": "1567-03-31"
+  },
+  {
+   "kimlik": "m-003638",
+   "dosya": "data/olaylar_ortacag_cin.js",
+   "t": "0937-01-11"
+  },
+  {
+   "kimlik": "m-016962",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1914-08-03"
+  },
+  {
+   "kimlik": "m-005369",
+   "dosya": "data/olaylar_alm_1115b.js",
+   "t": "1122-09-23"
+  },
+  {
+   "kimlik": "m-010654",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1517-03-30"
+  },
+  {
+   "kimlik": "m-002429",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "0708-11-20"
+  },
+  {
+   "kimlik": "m-002880",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "0813-01-01"
+  },
+  {
+   "kimlik": "m-006517",
+   "dosya": "data/kronoloji_cok_once1281_ortadogu.js",
+   "t": "1210-01-01"
+  },
+  {
+   "kimlik": "m-930204",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1815-01-07"
+  },
+  {
+   "kimlik": "m-002873",
+   "dosya": "data/kronoloji_cok_ms1_1000_iber_balkan.js",
+   "t": "0811-07-26"
+  },
+  {
+   "kimlik": "m-014284",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1796-05-15"
+  },
+  {
+   "kimlik": "m-012828",
+   "dosya": "data/olaylar.js",
+   "t": "1683-09-12"
+  },
+  {
+   "kimlik": "m-007415",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1264-01-01"
+  },
+  {
+   "kimlik": "m-010193",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1490-01-01"
+  },
+  {
+   "kimlik": "m-001244",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "0272-01-01"
+  },
+  {
+   "kimlik": "m-572032",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1861-03-10"
+  },
+  {
+   "kimlik": "m-015289",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1839-07-14"
+  },
+  {
+   "kimlik": "m-039076",
+   "dosya": "data/kronoloji_sinir_almanya_1866.js",
+   "t": "1866-10-03"
+  },
+  {
+   "kimlik": "m-002835",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0801-01-01"
+  },
+  {
+   "kimlik": "m-009649",
+   "dosya": "data/olaylar_sessiz_borc_0919.js",
+   "t": "1448-01-01"
+  },
+  {
+   "kimlik": "m-006930",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1236-09-22"
+  },
+  {
+   "kimlik": "m-006947",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1237-05-31"
+  },
+  {
+   "kimlik": "m-016952",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1914-07-28"
+  },
+  {
+   "kimlik": "m-001268",
+   "dosya": "data/olaylar_antik_yakin_dogu.js",
+   "t": "0298-01-01"
+  },
+  {
+   "kimlik": "m-007302",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "1259-01-01"
+  },
+  {
+   "kimlik": "m-038320",
+   "dosya": "data/kronoloji_iran_b1.js",
+   "t": "0994-02-16"
+  },
+  {
+   "kimlik": "m-009222",
+   "dosya": "data/kronoloji_cok_ispanya.js",
+   "t": "1409-06-26"
+  },
+  {
+   "kimlik": "m-009433",
+   "dosya": "data/olaylar_p0917kosu13.js",
+   "t": "1427-01-01"
+  },
+  {
+   "kimlik": "m-007349",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1260-07-13"
+  },
+  {
+   "kimlik": "m-016634",
+   "dosya": "data/olaylar_ek7.js",
+   "t": "1902-01-15"
+  },
+  {
+   "kimlik": "m-016221",
+   "dosya": "data/olaylar.js",
+   "t": "1881-05-12"
+  },
+  {
+   "kimlik": "m-000385",
+   "dosya": "data/olaylar_arkeoloji_zincir.js",
+   "t": "-0939-01-01"
+  },
+  {
+   "kimlik": "m-007343",
+   "dosya": "data/olaylar_t5_1000b.js",
+   "t": "1260-03-01"
+  },
+  {
+   "kimlik": "m-003867",
+   "dosya": "data/olaylar_kurulus_geri_1021.js",
+   "t": "0969-01-01"
+  },
+  {
+   "kimlik": "m-001245",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0273-01-01"
+  },
+  {
+   "kimlik": "m-017534",
+   "dosya": "data/olaylar_p0049.js",
+   "t": "1920-02-11"
+  },
+  {
+   "kimlik": "m-001214",
+   "dosya": "data/olaylar_antik_yakin_dogu.js",
+   "t": "0244-01-01"
+  },
+  {
+   "kimlik": "m-007684",
+   "dosya": "data/olaylar_avmac_a_1029.js",
+   "t": "1282-12-27"
+  },
+  {
+   "kimlik": "m-010870",
+   "dosya": "data/olaylar.js",
+   "t": "1529-09-27"
+  },
+  {
+   "kimlik": "m-004643",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1061-01-01"
+  },
+  {
+   "kimlik": "m-007312",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1259-10-01"
+  },
+  {
+   "kimlik": "m-001177",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0200-01-01"
+  },
+  {
+   "kimlik": "m-014928",
+   "dosya": "data/olaylar_0073_iran_yanya.js",
+   "t": "1823-07-28"
+  },
+  {
+   "kimlik": "m-016272",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1883-10-20"
+  },
+  {
+   "kimlik": "m-011393",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1561-11-28"
+  },
+  {
+   "kimlik": "m-015726",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1861-02-02"
+  },
+  {
+   "kimlik": "m-001303",
+   "dosya": "data/olaylar_once1000_1019.js",
+   "t": "0330-05-11"
+  },
+  {
+   "kimlik": "m-003885",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0971-01-01"
+  },
+  {
+   "kimlik": "m-028680",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1903-06-25"
+  },
+  {
+   "kimlik": "m-000977",
+   "dosya": "data/olaylar_antik_misir_nubya.js",
+   "t": "-0046-01-01"
+  },
+  {
+   "kimlik": "m-001254",
+   "dosya": "data/kronoloji_cok_ms1_1000_batiavrupa.js",
+   "t": "0286-01-01"
+  },
+  {
+   "kimlik": "m-004246",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "1016-01-01"
+  },
+  {
+   "kimlik": "m-004274",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1019-01-01"
+  },
+  {
+   "kimlik": "m-004503",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "1044-01-01"
+  },
+  {
+   "kimlik": "m-007070",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1245-01-01"
+  },
+  {
+   "kimlik": "m-015469",
+   "dosya": "data/olaylar_napolyon_italya_1028.js",
+   "t": "1849-02-09"
+  },
+  {
+   "kimlik": "m-003288",
+   "dosya": "data/kronoloji_arabistan.js",
+   "t": "0897-01-01"
+  },
+  {
+   "kimlik": "m-005112",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1100-01-01"
+  },
+  {
+   "kimlik": "m-006325",
+   "dosya": "data/olaylar_lab19_2s.js",
+   "t": "1200-05-13"
+  },
+  {
+   "kimlik": "m-011162",
+   "dosya": "data/kronoloji_sinir_guney_g8.js",
+   "t": "1549-01-01"
+  },
+  {
+   "kimlik": "m-013192",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1711-07-21"
+  },
+  {
+   "kimlik": "m-004605",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1057-01-01"
+  },
+  {
+   "kimlik": "m-002252",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0660-08-29"
+  },
+  {
+   "kimlik": "m-015031",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1828-04-26"
+  },
+  {
+   "kimlik": "m-984021",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1941-04-17"
+  },
+  {
+   "kimlik": "m-017239",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1917-11-07"
+  },
+  {
+   "kimlik": "m-011915",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1598-01-29"
+  },
+  {
+   "kimlik": "m-000676",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "-0337-01-01"
+  },
+  {
+   "kimlik": "m-006907",
+   "dosya": "data/olaylar_ortacag_bizans_balkan.js",
+   "t": "1235-01-01"
+  },
+  {
+   "kimlik": "m-010088",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1480-08-11"
+  },
+  {
+   "kimlik": "m-008959",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1393-06-01"
+  },
+  {
+   "kimlik": "m-014768",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1815-04-07"
+  },
+  {
+   "kimlik": "m-005332",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "1118-12-19"
+  },
+  {
+   "kimlik": "m-018568",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-09-09"
+  },
+  {
+   "kimlik": "m-017014",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1914-11-06"
+  },
+  {
+   "kimlik": "m-012562",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1654-01-26"
+  },
+  {
+   "kimlik": "m-007665",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1281-08-15"
+  },
+  {
+   "kimlik": "m-001272",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0304-01-01"
+  },
+  {
+   "kimlik": "m-005755",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1156-01-01"
+  },
+  {
+   "kimlik": "m-002714",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0761-08-01"
+  },
+  {
+   "kimlik": "m-002830",
+   "dosya": "data/olaylar_kurulus_geri_1021.js",
+   "t": "0800-01-01"
+  },
+  {
+   "kimlik": "m-018612",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1954-12-15"
+  },
+  {
+   "kimlik": "m-017351",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1918-10-24"
+  },
+  {
+   "kimlik": "m-012977",
+   "dosya": "data/olaylar.js",
+   "t": "1692-01-01"
+  },
+  {
+   "kimlik": "m-001286",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "0315-01-01"
+  },
+  {
+   "kimlik": "m-010656",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1517-04-13"
+  },
+  {
+   "kimlik": "m-946253",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1187-02-01"
+  },
+  {
+   "kimlik": "m-006958",
+   "dosya": "data/olaylar_ortacag_bozkir.js",
+   "t": "1238-01-01"
+  },
+  {
+   "kimlik": "m-016265",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1883-01-19"
+  },
+  {
+   "kimlik": "m-016560",
+   "dosya": "data/olaylar_ek9.js",
+   "t": "1898-09-02"
+  },
+  {
+   "kimlik": "m-008361",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1345-01-01"
+  },
+  {
+   "kimlik": "m-008949",
+   "dosya": "data/olaylar_2s_1019.js",
+   "t": "1392-10-26"
+  },
+  {
+   "kimlik": "m-016413",
+   "dosya": "data/kronoloji_dogu_afrika.js",
+   "t": "1890-07-01"
+  },
+  {
+   "kimlik": "m-008881",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1387-11-18"
+  },
+  {
+   "kimlik": "m-940640",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1650-09-13"
+  },
+  {
+   "kimlik": "m-014861",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1820-11-01"
+  },
+  {
+   "kimlik": "m-000907",
+   "dosya": "data/olaylar_antik_yakin_dogu.js",
+   "t": "-0137-01-01"
+  },
+  {
+   "kimlik": "m-009833",
+   "dosya": "data/olaylar.js",
+   "t": "1461-08-15"
+  },
+  {
+   "kimlik": "m-007540",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1273-07-21"
+  },
+  {
+   "kimlik": "m-006146",
+   "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
+   "t": "1187-01-01"
+  },
+  {
+   "kimlik": "m-016088",
+   "dosya": "data/kronoloji_ozbek.js",
+   "t": "1876-03-02"
+  },
+  {
+   "kimlik": "m-013254",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1716-08-05"
+  },
+  {
+   "kimlik": "m-000560",
+   "dosya": "data/olaylar_arkeoloji_d3-hint-cin.js",
+   "t": "-0542-01-01"
+  },
+  {
+   "kimlik": "m-000790",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "-0242-01-01"
+  },
+  {
+   "kimlik": "m-007216",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1255-01-01"
+  },
+  {
+   "kimlik": "m-011285",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1555-07-23"
+  },
+  {
+   "kimlik": "m-015320",
+   "dosya": "data/olaylar_ek8.js",
+   "t": "1840-10-08"
+  },
+  {
+   "kimlik": "m-017756",
+   "dosya": "data/olaylar.js",
+   "t": "1923-10-29"
+  },
+  {
+   "kimlik": "m-005029",
+   "dosya": "data/kronoloji_sinir_akdeniz3_1024.js",
+   "t": "1094-06-15"
+  },
+  {
+   "kimlik": "m-006281",
+   "dosya": "data/kronoloji_sinir_once1281_zincir_bati.js",
+   "t": "1198-01-01"
+  },
+  {
+   "kimlik": "m-004458",
+   "dosya": "data/olaylar_ortacag_bizans_balkan.js",
+   "t": "1040-01-01"
+  },
+  {
+   "kimlik": "m-013304",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1720-08-02"
+  },
+  {
+   "kimlik": "m-002546",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0736-01-01"
+  },
+  {
+   "kimlik": "m-011497",
+   "dosya": "data/olaylar_ek13.js",
+   "t": "1570-01-19"
+  },
+  {
+   "kimlik": "m-007266",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1257-03-27"
+  },
+  {
+   "kimlik": "m-007719",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1285-01-01"
+  },
+  {
+   "kimlik": "m-039243",
+   "dosya": "data/kronoloji_sinir_almanya_1919_1949.js",
+   "t": "1935-03-01"
+  },
+  {
+   "kimlik": "m-008124",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1325-01-01"
+  },
+  {
+   "kimlik": "m-011439",
+   "dosya": "data/olaylar_ek2.js",
+   "t": "1565-05-18"
+  },
+  {
+   "kimlik": "m-004328",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1026-01-01"
+  },
+  {
+   "kimlik": "m-000755",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "-0280-01-01"
+  },
+  {
+   "kimlik": "m-004929",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1085-08-30"
+  },
+  {
+   "kimlik": "m-003314",
+   "dosya": "data/kronoloji_arabistan.js",
+   "t": "0901-01-01"
+  },
+  {
+   "kimlik": "m-010386",
+   "dosya": "data/olaylar_ek11.js",
+   "t": "1503-01-01"
+  },
+  {
+   "kimlik": "m-004182",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1009-01-01"
+  },
+  {
+   "kimlik": "m-006357",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1202-06-25"
+  },
+  {
+   "kimlik": "m-006770",
+   "dosya": "data/kronoloji_cok_once1281_dogu_asya.js",
+   "t": "1227-01-01"
+  },
+  {
+   "kimlik": "m-007306",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1259-01-01"
+  },
+  {
+   "kimlik": "m-005726",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1153-07-07"
+  },
+  {
+   "kimlik": "m-005489",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1132-04-22"
+  },
+  {
+   "kimlik": "m-014755",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1814-11-04"
+  },
+  {
+   "kimlik": "m-345016",
+   "dosya": "data/olaylar_postit_589.js",
+   "t": "1386-01-01"
+  },
+  {
+   "kimlik": "m-011972",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1601-01-10"
+  },
+  {
+   "kimlik": "m-016967",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1914-08-04"
+  },
+  {
+   "kimlik": "m-006664",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "1220-01-01"
+  },
+  {
+   "kimlik": "m-005522",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1136-01-01"
+  },
+  {
+   "kimlik": "m-018011",
+   "dosya": "data/kronoloji_cok_1923_1945.js",
+   "t": "1938-04-25"
+  },
+  {
+   "kimlik": "m-038241",
+   "dosya": "data/kronoloji_iran_b1.js",
+   "t": "0837-08-26"
+  },
+  {
+   "kimlik": "m-016990",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1914-09-05"
+  },
+  {
+   "kimlik": "m-004891",
+   "dosya": "data/olaylar_ortacag_bizans_balkan.js",
+   "t": "1082-01-01"
+  },
+  {
+   "kimlik": "m-017277",
+   "dosya": "data/olaylar_p0917dunya.js",
+   "t": "1918-02-24"
+  },
+  {
+   "kimlik": "m-015035",
+   "dosya": "data/olaylar_p0056.js",
+   "t": "1828-05-07"
+  },
+  {
+   "kimlik": "m-003616",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0936-01-08"
+  },
+  {
+   "kimlik": "m-013908",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1775-05-07"
+  },
+  {
+   "kimlik": "m-014927",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1823-07-01"
+  },
+  {
+   "kimlik": "m-002026",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0627-01-01"
+  },
+  {
+   "kimlik": "m-002027",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0627-01-01"
+  },
+  {
+   "kimlik": "m-002028",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0627-01-01"
+  },
+  {
+   "kimlik": "m-001886",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0600-01-01"
+  },
+  {
+   "kimlik": "m-001887",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0600-01-01"
+  },
+  {
+   "kimlik": "m-020661",
+   "dosya": "data/devletler.js",
+   "t": "0690-10-16"
+  },
+  {
+   "kimlik": "m-007333",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "1260-01-01"
+  },
+  {
+   "kimlik": "m-030633",
+   "dosya": "data/devletler.js",
+   "t": "1964-01-12"
+  },
+  {
+   "kimlik": "m-000998",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "-0029-01-01"
+  },
+  {
+   "kimlik": "m-004752",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1071-01-01"
+  },
+  {
+   "kimlik": "m-004753",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1071-01-01"
+  },
+  {
+   "kimlik": "m-009906",
+   "dosya": "data/kronoloji_karakoyunlu.js",
+   "t": "1467-11-10"
+  },
+  {
+   "kimlik": "m-009907",
+   "dosya": "data/kronoloji_karakoyunlu.js",
+   "t": "1467-11-10"
+  },
+  {
+   "kimlik": "m-022986",
+   "dosya": "data/devletler.js",
+   "t": "1204-04-13"
+  },
+  {
+   "kimlik": "m-003931",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0977-01-01"
+  },
+  {
+   "kimlik": "m-002206",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0649-01-19"
+  },
+  {
+   "kimlik": "m-009682",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1450-04-15"
+  },
+  {
+   "kimlik": "m-018739",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1973-07-10"
+  },
+  {
+   "kimlik": "m-027074",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1818-02-12"
+  },
+  {
+   "kimlik": "m-000906",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "-0137-01-01"
+  },
+  {
+   "kimlik": "m-018615",
+   "dosya": "data/olaylar_avmac_c_1029.js",
+   "t": "1955-05-15"
+  },
+  {
+   "kimlik": "m-600021",
+   "dosya": "data/olaylar_postit_595.js",
+   "t": "1857-05-02"
+  },
+  {
+   "kimlik": "m-009545",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1438-01-01"
+  },
+  {
+   "kimlik": "m-014628",
+   "dosya": "data/kronoloji_cok_guney_amerika.js",
+   "t": "1810-09-18"
+  },
+  {
+   "kimlik": "m-012187",
+   "dosya": "data/kronoloji_arabistan.js",
+   "t": "1624-01-01"
+  },
+  {
+   "kimlik": "m-003981",
+   "dosya": "data/kronoloji_cok_ms1_1000_iber_balkan.js",
+   "t": "0984-01-01"
+  },
+  {
+   "kimlik": "m-003218",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0888-01-01"
+  },
+  {
+   "kimlik": "m-008403",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1347-11-21"
+  },
+  {
+   "kimlik": "m-006110",
+   "dosya": "data/olaylar_ortacag_bizans_balkan.js",
+   "t": "1185-01-01"
+  },
+  {
+   "kimlik": "m-017382",
+   "dosya": "data/kronoloji_cok_1dunya_A.js",
+   "t": "1918-11-11"
+  },
+  {
+   "kimlik": "m-002262",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0661-07-29"
+  },
+  {
+   "kimlik": "m-011124",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1545-12-13"
+  },
+  {
+   "kimlik": "m-004465",
+   "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
+   "t": "1041-01-01"
+  },
+  {
+   "kimlik": "m-001108",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0063-01-01"
+  },
+  {
+   "kimlik": "m-001563",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0480-01-01"
+  },
+  {
+   "kimlik": "m-038206",
+   "dosya": "data/kronoloji_iran_a2.js",
+   "t": "0627-01-01"
+  },
+  {
+   "kimlik": "m-015973",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1871-01-18"
+  },
+  {
+   "kimlik": "m-011877",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1595-08-23"
+  },
+  {
+   "kimlik": "m-006784",
+   "dosya": "data/kronoloji_sinir_akdeniz3_1024.js",
+   "t": "1228-01-01"
+  },
+  {
+   "kimlik": "m-038239",
+   "dosya": "data/kronoloji_ingiltere_heptarsi.js",
+   "t": "0796-07-29"
+  },
+  {
+   "kimlik": "m-015995",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1871-10-24"
+  },
+  {
+   "kimlik": "m-006482",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1207-01-01"
+  },
+  {
+   "kimlik": "m-038188",
+   "dosya": "data/kronoloji_iran_a2.js",
+   "t": "0309-01-01"
+  },
+  {
+   "kimlik": "m-008773",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1381-01-01"
+  },
+  {
+   "kimlik": "m-009540",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1438-01-01"
+  },
+  {
+   "kimlik": "m-038486",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "t": "1252-01-01"
+  },
+  {
+   "kimlik": "m-009562",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1439-08-27"
+  },
+  {
+   "kimlik": "m-003486",
+   "dosya": "data/olaylar_ortacag_bozkir.js",
+   "t": "0922-05-12"
+  },
+  {
+   "kimlik": "m-002239",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0658-01-01"
+  },
+  {
+   "kimlik": "m-002257",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0661-01-01"
+  },
+  {
+   "kimlik": "m-005211",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1106-09-02"
+  },
+  {
+   "kimlik": "m-006592",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1215-01-01"
+  },
+  {
+   "kimlik": "m-005887",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "1169-01-01"
+  },
+  {
+   "kimlik": "m-015950",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1870-07-15"
+  },
+  {
+   "kimlik": "m-001602",
+   "dosya": "data/kronoloji_cok_ms1_1000_batiavrupa.js",
+   "t": "0500-01-01"
+  },
+  {
+   "kimlik": "m-001986",
+   "dosya": "data/kronoloji_cok_ms1_1000_asya.js",
+   "t": "0621-01-01"
+  },
+  {
+   "kimlik": "m-017268",
+   "dosya": "data/kronoloji_cok_ukrayna.js",
+   "t": "1918-02-09"
+  },
+  {
+   "kimlik": "m-012220",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1623-11-28"
+  },
+  {
+   "kimlik": "m-008681",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1371-01-01"
+  },
+  {
+   "kimlik": "m-015762",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1862-05-16"
+  },
+  {
+   "kimlik": "m-007310",
+   "dosya": "data/olaylar_ortacag_bozkir.js",
+   "t": "1259-09-12"
+  },
+  {
+   "kimlik": "m-016648",
+   "dosya": "data/olaylar_2s_1019.js",
+   "t": "1903-03-15"
+  },
+  {
+   "kimlik": "m-009435",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1427-06-01"
+  },
+  {
+   "kimlik": "m-001883",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0600-01-01"
+  },
+  {
+   "kimlik": "m-010522",
+   "dosya": "data/kronoloji_ozbek.js",
+   "t": "1512-01-01"
+  },
+  {
+   "kimlik": "m-003124",
+   "dosya": "data/kronoloji_cok_ms1_1000_batiavrupa.js",
+   "t": "0870-01-01"
+  },
+  {
+   "kimlik": "m-002364",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0690-10-16"
+  },
+  {
+   "kimlik": "m-004703",
+   "dosya": "data/olaylar_ortacag_italya_dogu_avrupa.js",
+   "t": "1066-09-25"
+  },
+  {
+   "kimlik": "m-002103",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "0635-01-01"
+  },
+  {
+   "kimlik": "m-000761",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "-0277-01-01"
+  },
+  {
+   "kimlik": "m-018167",
+   "dosya": "data/olaylar_bk_zincir_1024.js",
+   "t": "1941-04-10"
+  },
+  {
+   "kimlik": "m-011225",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1552-08-20"
+  },
+  {
+   "kimlik": "m-017305",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1918-04-25"
+  },
+  {
+   "kimlik": "m-008163",
+   "dosya": "data/kronoloji_sinir_italya_1115b.js",
+   "t": "1328-09-10"
+  },
+  {
+   "kimlik": "m-001119",
+   "dosya": "data/kronoloji_sinir_zincir_antik2_1024.js",
+   "t": "0072-01-01"
+  },
+  {
+   "kimlik": "m-991263",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1863-08-19"
+  },
+  {
+   "kimlik": "m-014889",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1821-06-24"
+  },
+  {
+   "kimlik": "m-000276",
+   "dosya": "data/olaylar_antik_yakin_dogu.js",
+   "t": "-1599-01-01"
+  },
+  {
+   "kimlik": "m-005372",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1122-11-19"
+  },
+  {
+   "kimlik": "m-004949",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1086-10-23"
+  },
+  {
+   "kimlik": "m-004779",
+   "dosya": "data/olaylar_ortacag_italya_dogu_avrupa.js",
+   "t": "1072-01-01"
+  },
+  {
+   "kimlik": "m-010776",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1524-01-01"
+  },
+  {
+   "kimlik": "m-001558",
+   "dosya": "data/kronoloji_sinir_zincir_antik2_1024.js",
+   "t": "0477-01-01"
+  },
+  {
+   "kimlik": "m-005086",
+   "dosya": "data/kronoloji_sinir_zincir_avrupa_h.js",
+   "t": "1098-01-01"
+  },
+  {
+   "kimlik": "m-000431",
+   "dosya": "data/olaylar_antik_yakin_dogu.js",
+   "t": "-0744-01-01"
+  },
+  {
+   "kimlik": "m-003039",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0849-01-01"
+  },
+  {
+   "kimlik": "m-000786",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "-0250-01-01"
+  },
+  {
+   "kimlik": "m-039230",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "t": "1922-10-25"
+  },
+  {
+   "kimlik": "m-014952",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1825-02-24"
+  },
+  {
+   "kimlik": "m-007321",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1260-01-01"
+  },
+  {
+   "kimlik": "m-004935",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1086-01-01"
+  },
+  {
+   "kimlik": "m-007242",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1256-01-01"
+  },
+  {
+   "kimlik": "m-018680",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-08-06"
+  },
+  {
+   "kimlik": "m-011039",
+   "dosya": "data/olaylar_cinhindi_1115b.js",
+   "t": "1539-01-01"
+  },
+  {
+   "kimlik": "m-012117",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1612-07-06"
+  },
+  {
+   "kimlik": "m-008645",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1368-09-14"
+  },
+  {
+   "kimlik": "m-012896",
+   "dosya": "data/olaylar_ek3.js",
+   "t": "1687-08-12"
+  },
+  {
+   "kimlik": "m-002089",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0633-01-01"
+  },
+  {
+   "kimlik": "m-003738",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortaavrupa_italya.js",
+   "t": "0951-01-01"
+  },
+  {
+   "kimlik": "m-009819",
+   "dosya": "data/kronoloji_sinir_iskandinavya.js",
+   "t": "1460-03-05"
+  },
+  {
+   "kimlik": "m-001269",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0301-01-01"
+  },
+  {
+   "kimlik": "m-002334",
+   "dosya": "data/olaylar_ortacag_ortadogu.js",
+   "t": "0683-08-27"
+  },
+  {
+   "kimlik": "m-000805",
+   "dosya": "data/kronoloji_sinir_asya3_1024.js",
+   "t": "-0222-01-01"
+  },
+  {
+   "kimlik": "m-003208",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0885-06-18"
+  },
+  {
+   "kimlik": "m-016260",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1883-01-01"
+  },
+  {
+   "kimlik": "m-946007",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1639-01-01"
+  },
+  {
+   "kimlik": "m-007370",
+   "dosya": "data/olaylar_t5_1000b.js",
+   "t": "1261-06-09"
+  },
+  {
+   "kimlik": "m-006633",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1218-01-01"
+  },
+  {
+   "kimlik": "m-009595",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1442-06-02"
+  },
+  {
+   "kimlik": "m-001757",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0555-01-07"
+  },
+  {
+   "kimlik": "m-014747",
+   "dosya": "data/kronoloji_sinir_zincir_1281sonra_1024.js",
+   "t": "1814-08-14"
+  },
+  {
+   "kimlik": "m-001813",
+   "dosya": "data/kronoloji_sinir_once1281_zincir_bati.js",
+   "t": "0571-01-01"
+  },
+  {
+   "kimlik": "m-001954",
+   "dosya": "data/olaylar_ortacag_cin.js",
+   "t": "0617-12-12"
+  },
+  {
+   "kimlik": "m-010035",
+   "dosya": "data/kronoloji_cok_fransa.js",
+   "t": "1477-08-19"
+  },
+  {
+   "kimlik": "m-007377",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1262-01-01"
+  },
+  {
+   "kimlik": "m-016527",
+   "dosya": "data/olaylar_ek9.js",
+   "t": "1896-09-23"
+  },
+  {
+   "kimlik": "m-012586",
+   "dosya": "data/kronoloji_cok_romanya.js",
+   "t": "1657-01-01"
+  },
+  {
+   "kimlik": "m-004653",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1062-01-01"
+  },
+  {
+   "kimlik": "m-945114",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1896-06-30"
+  },
+  {
+   "kimlik": "m-010484",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1509-05-17"
+  },
+  {
+   "kimlik": "m-010853",
+   "dosya": "data/kronoloji_italya_sehir.js",
+   "t": "1528-09-12"
+  },
+  {
+   "kimlik": "m-005089",
+   "dosya": "data/kronoloji_cok_once1281_ortadogu.js",
+   "t": "1098-01-01"
+  },
+  {
+   "kimlik": "m-016195",
+   "dosya": "data/kronoloji_orta_asya.js",
+   "t": "1879-09-01"
+  },
+  {
+   "kimlik": "m-007900",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1302-07-27"
+  },
+  {
+   "kimlik": "m-038631",
+   "dosya": "data/kronoloji_rusya_knez.js",
+   "t": "1471-07-14"
+  },
+  {
+   "kimlik": "m-010007",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1475-06-06"
+  },
+  {
+   "kimlik": "m-005798",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1160-01-01"
+  },
+  {
+   "kimlik": "m-004403",
+   "dosya": "data/kronoloji_sinir_once1281_zincir_bati.js",
+   "t": "1032-09-06"
+  },
+  {
+   "kimlik": "m-012744",
+   "dosya": "data/olaylar.js",
+   "t": "1672-10-18"
+  },
+  {
+   "kimlik": "m-008639",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1368-01-01"
+  },
+  {
+   "kimlik": "m-004925",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1085-05-31"
+  },
+  {
+   "kimlik": "m-001339",
+   "dosya": "data/kronoloji_cok_ms1_1000_akdeniz.js",
+   "t": "0378-08-09"
+  },
+  {
+   "kimlik": "m-018695",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1964-01-12"
+  },
+  {
+   "kimlik": "m-018555",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1948-04-01"
+  },
+  {
+   "kimlik": "m-017835",
+   "dosya": "data/kronoloji_sinir_nokta3.js",
+   "t": "1929-02-11"
+  },
+  {
+   "kimlik": "m-004621",
+   "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
+   "t": "1059-01-01"
+  },
+  {
+   "kimlik": "m-008895",
+   "dosya": "data/kronoloji_iran_ardillari.js",
+   "t": "1389-01-01"
+  },
+  {
+   "kimlik": "m-005068",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "1097-01-01"
+  },
+  {
+   "kimlik": "m-039050",
+   "dosya": "data/kronoloji_danimarka_a.js",
+   "t": "1852-05-08"
+  },
+  {
+   "kimlik": "m-014690",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1813-01-23"
+  },
+  {
+   "kimlik": "m-017128",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1916-05-16"
+  },
+  {
+   "kimlik": "m-001247",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "0274-01-01"
+  },
+  {
+   "kimlik": "m-003512",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "0925-01-01"
+  },
+  {
+   "kimlik": "m-003056",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0851-01-01"
+  },
+  {
+   "kimlik": "m-014262",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1795-07-22"
+  },
+  {
+   "kimlik": "m-007367",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1261-03-13"
+  },
+  {
+   "kimlik": "m-007919",
+   "dosya": "data/olaylar_p0049.js",
+   "t": "1303-09-01"
+  },
+  {
+   "kimlik": "m-012510",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1648-10-24"
+  },
+  {
+   "kimlik": "m-038312",
+   "dosya": "data/kronoloji_rusya_kiev.js",
+   "t": "0980-01-01"
+  },
+  {
+   "kimlik": "m-016299",
+   "dosya": "data/olaylar_ek9.js",
+   "t": "1884-06-03"
+  },
+  {
+   "kimlik": "m-007886",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1301-01-01"
+  },
+  {
+   "kimlik": "m-000152",
+   "dosya": "data/olaylar_arkeoloji_zincir.js",
+   "t": "-2449-01-01"
+  },
+  {
+   "kimlik": "m-013472",
+   "dosya": "data/olaylar_p0063.js",
+   "t": "1735-08-12"
+  },
+  {
+   "kimlik": "m-010271",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1495-07-06"
+  },
+  {
+   "kimlik": "m-018624",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1956-04-07"
+  },
+  {
+   "kimlik": "m-002152",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0641-04-09"
+  },
+  {
+   "kimlik": "m-001988",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0621-05-28"
+  },
+  {
+   "kimlik": "m-002563",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0740-01-01"
+  },
+  {
+   "kimlik": "m-008966",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1393-09-01"
+  },
+  {
+   "kimlik": "m-016424",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1891-01-01"
+  },
+  {
+   "kimlik": "m-013528",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1739-03-13"
+  },
+  {
+   "kimlik": "m-005346",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1120-01-01"
+  },
+  {
+   "kimlik": "m-003558",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0929-01-01"
+  },
+  {
+   "kimlik": "m-017488",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1919-08-08"
+  },
+  {
+   "kimlik": "m-010048",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1478-01-15"
+  },
+  {
+   "kimlik": "m-004026",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0991-01-01"
+  },
+  {
+   "kimlik": "m-038355",
+   "dosya": "data/kronoloji_ingiltere_orta.js",
+   "t": "1042-06-08"
+  },
+  {
+   "kimlik": "m-006656",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1220-01-01"
+  },
+  {
+   "kimlik": "m-011650",
+   "dosya": "data/olaylar_ek2.js",
+   "t": "1578-08-09"
+  },
+  {
+   "kimlik": "m-027991",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1871-10-27"
+  },
+  {
+   "kimlik": "m-001670",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0532-01-01"
+  },
+  {
+   "kimlik": "m-003754",
+   "dosya": "data/kronoloji_cok_ms1_1000_batiavrupa.js",
+   "t": "0954-01-01"
+  },
+  {
+   "kimlik": "m-004758",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1071-01-01"
+  },
+  {
+   "kimlik": "m-003412",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0911-09-08"
+  },
+  {
+   "kimlik": "m-011169",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1549-08-15"
+  },
+  {
+   "kimlik": "m-000734",
+   "dosya": "data/olaylar_antik_misir_nubya.js",
+   "t": "-0300-01-01"
+  },
+  {
+   "kimlik": "m-006559",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1213-01-01"
+  },
+  {
+   "kimlik": "m-000640",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "-0395-01-01"
+  },
+  {
+   "kimlik": "m-013374",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1724-10-11"
+  },
+  {
+   "kimlik": "m-000968",
+   "dosya": "data/olaylar_antik_yakin_dogu.js",
+   "t": "-0052-01-01"
+  },
+  {
+   "kimlik": "m-004217",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1013-01-01"
+  },
+  {
+   "kimlik": "m-006338",
+   "dosya": "data/olaylar_ortacag_italya_dogu_avrupa.js",
+   "t": "1201-01-01"
+  },
+  {
+   "kimlik": "m-000695",
+   "dosya": "data/olaylar_arkeoloji_d2-iran-orta-asya.js",
+   "t": "-0329-01-01"
+  },
+  {
+   "kimlik": "m-001998",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0622-09-24"
+  },
+  {
+   "kimlik": "m-018692",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1963-12-12"
+  },
+  {
+   "kimlik": "m-006548",
+   "dosya": "data/kronoloji_sinir_once1281_yerlesim_asya_iran.js",
+   "t": "1212-01-01"
+  },
+  {
+   "kimlik": "m-009211",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1409-01-01"
+  },
+  {
+   "kimlik": "m-017988",
+   "dosya": "data/olaylar_alm_1115b.js",
+   "t": "1937-04-01"
+  },
+  {
+   "kimlik": "m-009902",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1467-11-10"
+  },
+  {
+   "kimlik": "m-010826",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1527-01-01"
+  },
+  {
+   "kimlik": "m-004846",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "1078-01-01"
+  },
+  {
+   "kimlik": "m-016322",
+   "dosya": "data/olaylar_ek6.js",
+   "t": "1885-02-05"
+  },
+  {
+   "kimlik": "m-038496",
+   "dosya": "data/kronoloji_iran_b2.js",
+   "t": "1263-01-01"
+  },
+  {
+   "kimlik": "m-016274",
+   "dosya": "data/olaylar_ek9.js",
+   "t": "1883-11-05"
+  },
+  {
+   "kimlik": "m-006426",
+   "dosya": "data/olaylar_ortacag_bizans_balkan.js",
+   "t": "1204-04-13"
+  },
+  {
+   "kimlik": "m-003935",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "0977-01-01"
+  },
+  {
+   "kimlik": "m-006000",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1177-07-21"
+  },
+  {
+   "kimlik": "m-005446",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1129-01-01"
+  },
+  {
+   "kimlik": "m-005178",
+   "dosya": "data/kronoloji_cok_once1281_anadolu.js",
+   "t": "1104-01-01"
+  },
+  {
+   "kimlik": "m-005067",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1097-01-01"
+  },
+  {
+   "kimlik": "m-003101",
+   "dosya": "data/olaylar_ortacag_iberya_magrib.js",
+   "t": "0866-01-01"
+  },
+  {
+   "kimlik": "m-014447",
+   "dosya": "data/olaylar_avmac_b_1029.js",
+   "t": "1803-02-25"
+  },
+  {
+   "kimlik": "m-004272",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1018-12-20"
+  },
+  {
+   "kimlik": "m-012741",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1672-08-27"
+  },
+  {
+   "kimlik": "m-000845",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "-0201-01-01"
+  },
+  {
+   "kimlik": "m-006867",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1232-01-01"
+  },
+  {
+   "kimlik": "m-014828",
+   "dosya": "data/olaylar_ek4.js",
+   "t": "1818-09-09"
+  },
+  {
+   "kimlik": "m-011273",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1555-01-01"
+  },
+  {
+   "kimlik": "m-001889",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0602-01-01"
+  },
+  {
+   "kimlik": "m-009315",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1416-05-29"
+  },
+  {
+   "kimlik": "m-008782",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1381-04-01"
+  },
+  {
+   "kimlik": "m-016535",
+   "dosya": "data/olaylar_2s_0919.js",
+   "t": "1897-01-01"
+  },
+  {
+   "kimlik": "m-008781",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1381-02-09"
+  },
+  {
+   "kimlik": "m-001418",
+   "dosya": "data/olaylar_antik_misir_nubya.js",
+   "t": "0395-01-17"
+  },
+  {
+   "kimlik": "m-011894",
+   "dosya": "data/olaylar.js",
+   "t": "1596-10-26"
+  },
+  {
+   "kimlik": "m-014774",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1815-06-09"
+  },
+  {
+   "kimlik": "m-000904",
+   "dosya": "data/olaylar_arkeoloji_zincir.js",
+   "t": "-0140-01-01"
+  },
+  {
+   "kimlik": "m-012643",
+   "dosya": "data/olaylar_ek11.js",
+   "t": "1662-01-30"
+  },
+  {
+   "kimlik": "m-002295",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "0670-08-21"
+  },
+  {
+   "kimlik": "m-000583",
+   "dosya": "data/kronoloji_sinir_zincir_avrupa_h.js",
+   "t": "-0509-01-01"
+  },
+  {
+   "kimlik": "m-032496",
+   "dosya": "data/kronoloji_cok_bizans_r4a.js",
+   "t": "1267-01-01"
+  },
+  {
+   "kimlik": "m-013604",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1746-09-04"
+  },
+  {
+   "kimlik": "m-959100",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1356-01-01"
+  },
+  {
+   "kimlik": "m-004992",
+   "dosya": "data/kronoloji_sinir_akdeniz3_1024.js",
+   "t": "1090-09-08"
+  },
+  {
+   "kimlik": "m-016268",
+   "dosya": "data/olaylar_ek9.js",
+   "t": "1883-06-08"
+  },
+  {
+   "kimlik": "m-011517",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1570-07-02"
+  },
+  {
+   "kimlik": "m-006993",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "1240-01-01"
+  },
+  {
+   "kimlik": "m-015870",
+   "dosya": "data/olaylar_avmac_b_1029.js",
+   "t": "1867-02-17"
+  },
+  {
+   "kimlik": "m-012466",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1645-08-22"
+  },
+  {
+   "kimlik": "m-004451",
+   "dosya": "data/kronoloji_sinir_zincir_avrupa_h.js",
+   "t": "1039-01-01"
+  },
+  {
+   "kimlik": "m-001432",
+   "dosya": "data/olaylar_antik_akdeniz.js",
+   "t": "0406-12-31"
+  },
+  {
+   "kimlik": "m-009009",
+   "dosya": "data/olaylar.js",
+   "t": "1396-09-25"
+  },
+  {
+   "kimlik": "m-038210",
+   "dosya": "data/kronoloji_iran_a2.js",
+   "t": "0632-01-01"
+  },
+  {
+   "kimlik": "m-001066",
+   "dosya": "data/kronoloji_cok_ms1_1000_iber_balkan.js",
+   "t": "0017-01-01"
+  },
+  {
+   "kimlik": "m-017072",
+   "dosya": "data/olaylar_ek2.js",
+   "t": "1915-07-11"
+  },
+  {
+   "kimlik": "m-007062",
+   "dosya": "data/olaylar_ortacag_bekleyen_acik.js",
+   "t": "1244-04-19"
+  },
+  {
+   "kimlik": "m-006025",
+   "dosya": "data/olaylar_avmac_a_1029.js",
+   "t": "1180-01-01"
+  },
+  {
+   "kimlik": "m-010367",
+   "dosya": "data/olaylar_ek7.js",
+   "t": "1501-07-01"
+  },
+  {
+   "kimlik": "m-005570",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1141-01-01"
+  },
+  {
+   "kimlik": "m-002401",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0701-01-01"
+  },
+  {
+   "kimlik": "m-004584",
+   "dosya": "data/olaylar_ortacag_italya_dogu_avrupa.js",
+   "t": "1054-02-20"
+  },
+  {
+   "kimlik": "m-000542",
+   "dosya": "data/kronoloji_sinir_zincir_avrupa_h.js",
+   "t": "-0564-01-01"
+  },
+  {
+   "kimlik": "m-005295",
+   "dosya": "data/kronoloji_cok_once1281_ortadogu.js",
+   "t": "1116-01-01"
+  },
+  {
+   "kimlik": "m-006700",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "1221-11-24"
+  },
+  {
+   "kimlik": "m-017288",
+   "dosya": "data/olaylar_p0917dunya.js",
+   "t": "1918-03-12"
+  },
+  {
+   "kimlik": "m-009888",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1466-10-19"
+  },
+  {
+   "kimlik": "m-603001",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1359-01-01"
+  },
+  {
+   "kimlik": "m-008154",
+   "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+   "t": "1328-05-04"
+  },
+  {
+   "kimlik": "m-006576",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1214-07-27"
+  },
+  {
+   "kimlik": "m-010446",
+   "dosya": "data/kronoloji_arabistan.js",
+   "t": "1507-01-01"
+  },
+  {
+   "kimlik": "m-007189",
+   "dosya": "data/kronoloji_cok_once1281_dogu_asya.js",
+   "t": "1253-01-01"
+  },
+  {
+   "kimlik": "m-012232",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1625-06-05"
+  },
+  {
+   "kimlik": "m-017724",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1922-12-06"
+  },
+  {
+   "kimlik": "m-010611",
+   "dosya": "data/olaylar.js",
+   "t": "1516-08-24"
+  },
+  {
+   "kimlik": "m-015946",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1870-03-11"
+  },
+  {
+   "kimlik": "m-011495",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1568-10-16"
+  },
+  {
+   "kimlik": "m-010605",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1516-06-20"
+  },
+  {
+   "kimlik": "m-016253",
+   "dosya": "data/olaylar.js",
+   "t": "1882-09-13"
+  },
+  {
+   "kimlik": "m-000155",
+   "dosya": "data/olaylar_arkeoloji_zincir.js",
+   "t": "-2399-01-01"
+  },
+  {
+   "kimlik": "m-005184",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1104-01-01"
+  },
+  {
+   "kimlik": "m-003397",
+   "dosya": "data/kronoloji_cok_ms1_1000_iber_balkan.js",
+   "t": "0910-01-01"
+  },
+  {
+   "kimlik": "m-003907",
+   "dosya": "data/olaylar_kurulus_geri_1021.js",
+   "t": "0972-10-02"
+  },
+  {
+   "kimlik": "m-018026",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1938-11-02"
+  },
+  {
+   "kimlik": "m-023411",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1276-07-27"
+  },
+  {
+   "kimlik": "m-009399",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1423-09-14"
+  },
+  {
+   "kimlik": "m-010718",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1521-01-01"
+  },
+  {
+   "kimlik": "m-007587",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1277-01-01"
+  },
+  {
+   "kimlik": "m-015807",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1864-06-02"
+  },
+  {
+   "kimlik": "m-007998",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1311-03-15"
+  },
+  {
+   "kimlik": "m-005551",
+   "dosya": "data/olaylar_ortacag_italya_dogu_avrupa.js",
+   "t": "1138-01-01"
+  },
+  {
+   "kimlik": "m-007594",
+   "dosya": "data/kronoloji_cok_once1281_avrupa.js",
+   "t": "1277-01-01"
+  },
+  {
+   "kimlik": "m-002890",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0815-01-01"
+  },
+  {
+   "kimlik": "m-002001",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortaavrupa_italya.js",
+   "t": "0623-01-01"
+  },
+  {
+   "kimlik": "m-015342",
+   "dosya": "data/olaylar_2s_0918.js",
+   "t": "1840-05-01"
+  },
+  {
+   "kimlik": "m-003482",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0922-05-01"
+  },
+  {
+   "kimlik": "m-009344",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1420-01-01"
+  },
+  {
+   "kimlik": "m-038389",
+   "dosya": "data/kronoloji_rusya_kiev.js",
+   "t": "1097-01-01"
+  },
+  {
+   "kimlik": "m-010456",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1507-05-20"
+  },
+  {
+   "kimlik": "m-018685",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-10-09"
+  },
+  {
+   "kimlik": "m-011541",
+   "dosya": "data/olaylar.js",
+   "t": "1571-10-07"
+  },
+  {
+   "kimlik": "m-010659",
+   "dosya": "data/olaylar_2s_0920.js",
+   "t": "1517-04-15"
+  },
+  {
+   "kimlik": "m-004195",
+   "dosya": "data/kronoloji_cok_dogu_500_1281.js",
+   "t": "1010-01-01"
+  },
+  {
+   "kimlik": "m-017551",
+   "dosya": "data/olaylar_2s_0920.js",
+   "t": "1920-04-27"
+  },
+  {
+   "kimlik": "m-000368",
+   "dosya": "data/olaylar_arkeoloji_zincir.js",
+   "t": "-1099-01-01"
+  },
+  {
+   "kimlik": "m-010947",
+   "dosya": "data/olaylar.js",
+   "t": "1534-11-28"
+  },
+  {
+   "kimlik": "m-014125",
+   "dosya": "data/kronoloji_cok_hollanda.js",
+   "t": "1790-01-11"
+  },
+  {
+   "kimlik": "m-010645",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1517-01-24"
+  },
+  {
+   "kimlik": "m-016464",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1893-10-03"
+  },
+  {
+   "kimlik": "m-004136",
+   "dosya": "data/olaylar_ortacag_bizans_balkan.js",
+   "t": "1001-01-01"
+  },
+  {
+   "kimlik": "m-003262",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "0894-01-01"
+  },
+  {
+   "kimlik": "m-009033",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1398-07-01"
+  },
+  {
+   "kimlik": "m-000638",
+   "dosya": "data/kronoloji_sinir_zincir_avrupa_h.js",
+   "t": "-0396-01-01"
+  },
+  {
+   "kimlik": "m-010981",
+   "dosya": "data/olaylar_ek2.js",
+   "t": "1536-02-18"
+  },
+  {
+   "kimlik": "m-001923",
+   "dosya": "data/kronoloji_cok_ms1_1000_ortadogu.js",
+   "t": "0613-01-01"
+  },
+  {
+   "kimlik": "m-007163",
+   "dosya": "data/olaylar_ortacag_italya_dogu_avrupa.js",
+   "t": "1250-12-13"
+  },
+  {
+   "kimlik": "m-008882",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1388-01-01"
+  },
+  {
+   "kimlik": "m-945116",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1896-08-06"
+  },
+  {
+   "kimlik": "m-012158",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1617-03-09"
+  },
+  {
+   "kimlik": "m-006354",
+   "dosya": "data/olaylar_ortacag_anadolu_kafkasya.js",
+   "t": "1202-01-01"
+  },
+  {
+   "kimlik": "m-005197",
+   "dosya": "data/olaylar_ortacag_iran_turan.js",
+   "t": "1104-12-22"
+  },
+  {
+   "kimlik": "m-039738",
+   "dosya": "data/kronoloji_bosluk1219_d.js",
+   "t": "1864-02-01"
+  }
+ ],
+ "silinen": [
+  "m-000624",
+  "m-006228",
+  "m-022894",
+  "m-005619",
+  "m-019198",
+  "m-019200",
+  "m-008491",
+  "m-026418",
+  "m-005690",
+  "m-023290",
+  "m-019347",
+  "m-020823",
+  "m-023041",
+  "m-010622",
+  "m-025206",
+  "m-002147",
+  "m-015957",
+  "m-015958",
+  "m-005859",
+  "m-009720",
+  "m-029212",
+  "m-021345",
+  "m-007324",
+  "m-007334",
+  "m-022877",
+  "m-028316",
+  "m-005985",
+  "m-005984",
+  "m-156701",
+  "m-156711",
+  "m-003636",
+  "m-016961",
+  "m-005368",
+  "m-010655",
+  "m-002427",
+  "m-002428",
+  "m-002878",
+  "m-023030",
+  "m-649002",
+  "m-020894",
+  "m-014283",
+  "m-012831",
+  "m-025893",
+  "m-023356",
+  "m-010200",
+  "m-631001",
+  "m-024808",
+  "m-020032",
+  "m-027743",
+  "m-015290",
+  "m-027867",
+  "m-020872",
+  "m-009650",
+  "m-024535",
+  "m-023186",
+  "m-006946",
+  "m-016951",
+  "m-001266",
+  "m-007291",
+  "m-004047",
+  "m-024353",
+  "m-009430",
+  "m-007348",
+  "m-023326",
+  "m-016635",
+  "m-028653",
+  "m-028652",
+  "m-016222",
+  "m-028165",
+  "m-028164",
+  "m-019210",
+  "m-007342",
+  "m-003863",
+  "m-020033",
+  "m-029171",
+  "m-038183",
+  "m-007683",
+  "m-010871",
+  "m-025098",
+  "m-004645",
+  "m-022017",
+  "m-023313",
+  "m-019970",
+  "m-027157",
+  "m-028194",
+  "m-028193",
+  "m-028195",
+  "m-025276",
+  "m-025278",
+  "m-027738",
+  "m-001302",
+  "m-020091",
+  "m-021557",
+  "m-028670",
+  "m-019853",
+  "m-020041",
+  "m-020042",
+  "m-004241",
+  "m-021778",
+  "m-004497",
+  "m-023240",
+  "m-027544",
+  "m-003282",
+  "m-021138",
+  "m-022302",
+  "m-006324",
+  "m-011163",
+  "m-026030",
+  "m-004609",
+  "m-021990",
+  "m-002253",
+  "m-020620",
+  "m-015032",
+  "m-029661",
+  "m-028931",
+  "m-025437",
+  "m-019528",
+  "m-006903",
+  "m-010089",
+  "m-601002",
+  "m-027024",
+  "m-005331",
+  "m-038397",
+  "m-030033",
+  "m-028879",
+  "m-025747",
+  "m-007664",
+  "m-020058",
+  "m-022646",
+  "m-020803",
+  "m-002827",
+  "m-020868",
+  "m-030234",
+  "m-030235",
+  "m-017350",
+  "m-012978",
+  "m-020070",
+  "m-010657",
+  "m-024991",
+  "m-991265",
+  "m-006952",
+  "m-016266",
+  "m-028190",
+  "m-039157",
+  "m-028559",
+  "m-023836",
+  "m-023908",
+  "m-024216",
+  "m-028347",
+  "m-028352",
+  "m-008880",
+  "m-012536",
+  "m-014862",
+  "m-038162",
+  "m-009826",
+  "m-024631",
+  "m-007541",
+  "m-022856",
+  "m-028074",
+  "m-013255",
+  "m-019377",
+  "m-019638",
+  "m-023288",
+  "m-025252",
+  "m-015321",
+  "m-029370",
+  "m-029368",
+  "m-005036",
+  "m-022249",
+  "m-022926",
+  "m-004457",
+  "m-026079",
+  "m-002548",
+  "m-020735",
+  "m-039681",
+  "m-038489",
+  "m-023553",
+  "m-029495",
+  "m-023772",
+  "m-011440",
+  "m-011441",
+  "m-021817",
+  "m-019596",
+  "m-022177",
+  "m-003310",
+  "m-010392",
+  "m-021722",
+  "m-022964",
+  "m-023125",
+  "m-007300",
+  "m-005727",
+  "m-022631",
+  "m-005490",
+  "m-027001",
+  "m-008858",
+  "m-011971",
+  "m-016966",
+  "m-038457",
+  "m-006659",
+  "m-038404",
+  "m-022511",
+  "m-029565",
+  "m-002987",
+  "m-020961",
+  "m-039191",
+  "m-016989",
+  "m-004888",
+  "m-017274",
+  "m-015034",
+  "m-003617",
+  "m-013909",
+  "m-027155",
+  "m-020599",
+  "m-020598",
+  "m-038613",
+  "m-030907",
+  "m-027075",
+  "m-019765",
+  "m-030251",
+  "m-627002",
+  "m-024501",
+  "m-026917",
+  "m-025559",
+  "m-021611",
+  "m-021108",
+  "m-023929",
+  "m-006107",
+  "m-022829",
+  "m-017380",
+  "m-020622",
+  "m-011125",
+  "m-025194",
+  "m-021897",
+  "m-019926",
+  "m-020226",
+  "m-002025",
+  "m-015971",
+  "m-027982",
+  "m-011878",
+  "m-006787",
+  "m-020858",
+  "m-015996",
+  "m-006475",
+  "m-006478",
+  "m-001278",
+  "m-020064",
+  "m-024123",
+  "m-009547",
+  "m-024497",
+  "m-023278",
+  "m-009563",
+  "m-003487",
+  "m-003485",
+  "m-003484",
+  "m-002243",
+  "m-002255",
+  "m-005209",
+  "m-005210",
+  "m-023063",
+  "m-005888",
+  "m-015952",
+  "m-027958",
+  "m-020253",
+  "m-020495",
+  "m-017267",
+  "m-012221",
+  "m-024073",
+  "m-027769",
+  "m-007309",
+  "m-028677",
+  "m-024445",
+  "m-001885",
+  "m-024944",
+  "m-021048",
+  "m-002365",
+  "m-020660",
+  "m-038370",
+  "m-020555",
+  "m-019607",
+  "m-029660",
+  "m-011226",
+  "m-028982",
+  "m-023789",
+  "m-001120",
+  "m-027793",
+  "m-027129",
+  "m-027130",
+  "m-019106",
+  "m-005371",
+  "m-005370",
+  "m-022187",
+  "m-004776",
+  "m-022096",
+  "m-022090",
+  "m-010780",
+  "m-038192",
+  "m-020220",
+  "m-022277",
+  "m-019250",
+  "m-003042",
+  "m-019632",
+  "m-029345",
+  "m-014953",
+  "m-007332",
+  "m-004931",
+  "m-023291",
+  "m-030552",
+  "m-025158",
+  "m-012118",
+  "m-025505",
+  "m-024054",
+  "m-012897",
+  "m-012898",
+  "m-020546",
+  "m-021449",
+  "m-024622",
+  "m-020057",
+  "m-002333",
+  "m-019654",
+  "m-019655",
+  "m-021104",
+  "m-028187",
+  "m-012391",
+  "m-007369",
+  "m-006632",
+  "m-024518",
+  "m-001758",
+  "m-026997",
+  "m-020397",
+  "m-001953",
+  "m-024729",
+  "m-023341",
+  "m-016528",
+  "m-012585",
+  "m-022019",
+  "m-028487",
+  "m-039569",
+  "m-010852",
+  "m-022280",
+  "m-028131",
+  "m-007901",
+  "m-023668",
+  "m-024704",
+  "m-010008",
+  "m-010006",
+  "m-024723",
+  "m-005801",
+  "m-004404",
+  "m-021851",
+  "m-012746",
+  "m-024052",
+  "m-022174",
+  "m-020119",
+  "m-030630",
+  "m-030631",
+  "m-030635",
+  "m-029973",
+  "m-017836",
+  "m-022004",
+  "m-024188",
+  "m-022268",
+  "m-039728",
+  "m-014691",
+  "m-017127",
+  "m-001246",
+  "m-003513",
+  "m-021293",
+  "m-021007",
+  "m-026589",
+  "m-023334",
+  "m-007918",
+  "m-200126",
+  "m-012514",
+  "m-021599",
+  "m-016300",
+  "m-038521",
+  "m-018972",
+  "m-013471",
+  "m-010270",
+  "m-030291",
+  "m-020578",
+  "m-001989",
+  "m-020744",
+  "m-024226",
+  "m-028369",
+  "m-028370",
+  "m-013527",
+  "m-005350",
+  "m-005349",
+  "m-003563",
+  "m-003562",
+  "m-021324",
+  "m-029145",
+  "m-010047",
+  "m-004027",
+  "m-004487",
+  "m-006661",
+  "m-011652",
+  "m-027992",
+  "m-001675",
+  "m-001672",
+  "m-021466",
+  "m-000997",
+  "m-019870",
+  "m-004751",
+  "m-022080",
+  "m-003413",
+  "m-011168",
+  "m-019579",
+  "m-023046",
+  "m-000639",
+  "m-019466",
+  "m-013359",
+  "m-038173",
+  "m-019846",
+  "m-004210",
+  "m-022952",
+  "m-019548",
+  "m-020498",
+  "m-030618",
+  "m-023044",
+  "m-009217",
+  "m-009215",
+  "m-029543",
+  "m-029542",
+  "m-009905",
+  "m-009904",
+  "m-025077",
+  "m-004806",
+  "m-004842",
+  "m-016323",
+  "m-007400",
+  "m-016276",
+  "m-028196",
+  "m-006421",
+  "m-022984",
+  "m-003930",
+  "m-021584",
+  "m-038432",
+  "m-003100",
+  "m-026759",
+  "m-026747",
+  "m-004270",
+  "m-012742",
+  "m-019697",
+  "m-006861",
+  "m-014829",
+  "m-025245",
+  "m-020451",
+  "m-009316",
+  "m-009317",
+  "m-024127",
+  "m-028521",
+  "m-028519",
+  "m-940642",
+  "m-024126",
+  "m-020139",
+  "m-011896",
+  "m-011895",
+  "m-014784",
+  "m-027026",
+  "m-038159",
+  "m-039698",
+  "m-020636",
+  "m-019395",
+  "m-023367",
+  "m-026202",
+  "m-023999",
+  "m-023998",
+  "m-004993",
+  "m-028191",
+  "m-038738",
+  "m-006986",
+  "m-015869",
+  "m-012467",
+  "m-004452",
+  "m-001431",
+  "m-009013",
+  "m-009012",
+  "m-009015",
+  "m-024248",
+  "m-002076",
+  "m-019896",
+  "m-028904",
+  "m-038481",
+  "m-022790",
+  "m-010368",
+  "m-005574",
+  "m-005573",
+  "m-020679",
+  "m-004583",
+  "m-019368",
+  "m-022391",
+  "m-038462",
+  "m-006699",
+  "m-017286",
+  "m-024663",
+  "m-603002",
+  "m-005445",
+  "m-005444",
+  "m-008160",
+  "m-023057",
+  "m-023058",
+  "m-024911",
+  "m-024907",
+  "m-023281",
+  "m-012233",
+  "m-029348",
+  "m-010615",
+  "m-010613",
+  "m-015947",
+  "m-025315",
+  "m-024977",
+  "m-016255",
+  "m-018974",
+  "m-005177",
+  "m-021212",
+  "m-003906",
+  "m-018027",
+  "m-039661",
+  "m-009400",
+  "m-025016",
+  "m-023421",
+  "m-027813",
+  "m-023716",
+  "m-005545",
+  "m-038509",
+  "m-020903",
+  "m-020499",
+  "m-943305",
+  "m-021281",
+  "m-009349",
+  "m-005066",
+  "m-022272",
+  "m-010444",
+  "m-010457",
+  "m-024913",
+  "m-030561",
+  "m-011542",
+  "m-024992",
+  "m-004194",
+  "m-021732",
+  "m-039218",
+  "m-029185",
+  "m-019186",
+  "m-019188",
+  "m-010946",
+  "m-026527",
+  "m-026526",
+  "m-010648",
+  "m-028412",
+  "m-004126",
+  "m-021128",
+  "m-946266",
+  "m-019465",
+  "m-010982",
+  "m-020469",
+  "m-007162",
+  "m-008885",
+  "m-028504",
+  "m-012160"
+ ]
+}
