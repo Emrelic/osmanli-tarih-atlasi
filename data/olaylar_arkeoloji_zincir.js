@@ -1005,7 +1005,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Xi'an (Chang'an)"
   ]
  },
- { kimlik:"m-000635", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): sahipsiz aralık dönemi sona erer»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır» | DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): sahipsiz aralık sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
+ { kimlik:"m-000635", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): sahipsiz aralık dönemi sona erer»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır» | DOGUASYA4-0101 düzeltme: önceki metin «Memphis (Men-nefer / Mit Rahina): sahipsiz aralık sona eriyor. Bu tarih ayrı bir olay değil, bu dönemin bitişini gösterir.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true,  onem:1, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0401-01-01",
   "k": "diger",
   "b": "Memphis (Men-nefer / Mit Rahina): kaynaklı bilgimiz yeniden başlıyor",
