@@ -1,12 +1,14 @@
-# UMIT raporu — 01.01.2027 akşam — UMIT oturumu (harita gezisi)
-## Yapılan (dal worktree-gezi-afrika-umit-3112 @ 51fba143f8, itildi; main'e bir şey gitmedi)
-- Afrika 1281-1912 gezisi bitti; Güneydoğu Asya 602 maddenin 548'i bakıldı, 47'si elendi; Afrika 1912+ payı (satır 271-340, 64 madde) ve öbek 1 bitti.
-- Bulgular: denetim/GEZI-*-AFRIKA-3112.tsv, GEZI-GUNEYDOGU-ASYA-UMIT-0101.tsv, GEZI-AFRIKA1912-UMIT-0101.tsv. Kuşkular BORC-DEFTERI.md B-AFRIKA-UMIT-3112 (219 satır).
+# UMIT raporu — 01.01.2027 akşam (son) — UMIT oturumu (harita gezisi)
+## Yapılan (dal worktree-gezi-afrika-umit-3112 @ ed0d0d8cac, itildi; main'e bir şey gitmedi)
+- Afrika 1281-1912, Güneydoğu Asya (öbek 1 dahil), Afrika 1912+ payı (271-340), devletsiz liste payı (1-480).
+- Devletsiz 1-480: kesin 18, kuşku 33, kamera 40, tabanda-duzelmis 4. Tablo denetim/GEZI-DEVLETSIZ-UMIT-0101.tsv.
+- Kuşkular BORC-DEFTERI.md B-AFRIKA-UMIT-3112 (252 satır).
 ## Yapılmakta / yarım
-- Yok. Güneydoğu Asya öbek 1'de 7 madde bakılmadı (sunda-pajajaran 1482, pagan 1287, poni 1370/1371/1405, campa ve hariphunchai satırları defterden ölçülür).
+- Yok.
 ## Yapılacak
-- Kuşkuların açık erişimli akademik kaynakla araştırılması (yapılmadı). Yeni görev bekleniyor.
+- Kuşkuların açık erişimli akademik kaynakla araştırılması (yapılmadı).
+- Genel koordinatör talimatı: nöbet/eczane hazırlığı için boşta, oturum açık.
 ## Emre'den beklenen
 - Yok.
 ## Ölçülemeyen
-- "tabanda-duzelmis" satırları yalnız veride doğrulandı; haritada koşudan sonra örneklem gerekir. Ajanların "kesin" bulgularının çoğu ayrıca doğrulanmadı.
+- Ajanların "kesin" bulgularının çoğu ayrıca doğrulanmadı; HAM karelerde sınır biçimine hüküm yok.
