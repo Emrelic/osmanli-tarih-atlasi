@@ -64,3 +64,10 @@ G-7	ming-annam-idaresi	1408-09-01#1	kesin	Ming'in Đại Việt idaresi yalnız 
 G-7	ming-annam-idaresi	1407-01-01#1	kuşku	Madde Haziran 1407'deki yakalanışı anlatıyor ama günü 01-01; haritada o gün Hồ Hanedanı duruyor.
 G-7	le-hanedani	1428-01-01#1	kuşku	Lê hanedanının kuruluş maddesinin gününde harita Ming boyalı; data kırılması 1428-01-03 (2 gün sonra).
 G-7	kamboc-kralligi	1991-10-23#1	kamera	Paris Barış Anlaşması maddesinde kamera Fransa'ya gidiyor, Kamboçya görünmüyor.
+G-8	sulu-sultanligi	1763-01-01#1	tabanda-duzelmis	Madde sultanın Kuzey Borneo kıyısını bırakmasını anlatıyor, haritada kıyı boyasız; data: Marudu ve Kinabatangan 1763-01-01'den sulu-sultanligi.
+G-8	bali-kralliklari	1600-01-01#1	tabanda-duzelmis	Madde Blambangan'ın Gelgel'e bağlı olduğunu söylüyor, haritada Banyuwangi ucu Bali boyalı değil; data: Banyuwangi 1600-1639 bali-kralliklari.
+G-8	bali-kralliklari	1686-01-01#2	tabanda-duzelmis	Sumbawa Bali Krallıkları boyalı; data: Sumbawa 1667-11-18'den hollanda-dogu-hint.
+G-8	bali-kralliklari	1697-01-01#1	tabanda-duzelmis	Blambangan'ın Buleleng'e bağlandığı gün haritada Banyuwangi Bali boyalı değil; data: 1697-01-01'den bali-kralliklari.
+G-8	toungoo	1510-01-01#1	kuşku	Ketumati'nin kuruluşu maddesinde Toungoo Ava boyalı, devlet haritada yok; data Toungoo 1510-10-16'dan (madde günü ile 9 ay ayrık).
+G-8	toungoo	1752-04-23#1	kuşku	Madde Mon isyanının başkenti düşürdüğünü anlatıyor, haritada Ava doğrudan Konbaung; data da 1752-04-23'ten konbaung (Hanthawaddy dönemi yok).
+G-8	portekiz-malaka	1511-08-24#1	tabanda-duzelmis	Fetih günü haritada Johor, Bengkalis ve doğu Sumatra boyasız (delik); data: 1511-08-24'ten malay-sultanliklari.
