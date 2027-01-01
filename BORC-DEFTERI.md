@@ -4581,3 +4581,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-382 (01.01.2027, HAVVA, harita gezisi): m-027690 (Gvalyar, 1858): Sindiya'nın dönüşü 19-20 Haziran olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-383 (01.01.2027, HAVVA, harita gezisi): m-028158 (Meysûr), m-027790 (Koç Bihar), m-028287 (Maldivler): İngiliz himayesi olabilir, künyelerde himaye etiketi yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-384 (01.01.2027, HAVVA, harita gezisi): Biçim şüphesi: m-027665 karesinde Keşmir'in içinde halka, m-027690'da Gvalyar'ın batısında ve m-028434'te Kolhapur'un güneydoğusunda (Badami) boyasız cep var. Nedeni ölçülmedi.
+- [ ] B-GEZI-HAVVA-3112-385 (01.01.2027, HAVVA, harita gezisi): m-027736 (Sikkim, 1861): kaynağı sınav hazırlık sitesi (Drishti IAS, iasgyan); madde himayeyi 1861'de, künye 1890-03-17'de başlatıyor. Akademik kaynak gerekiyor, denenmedi.
+- [ ] B-GEZI-HAVVA-3112-386 (01.01.2027, HAVVA, harita gezisi): Kri, 1876-08-23 (Altı Numaralı Antlaşma): Pukatawagan ve Obedjiwan'ın o gün Kanada'ya geçmesi yanlış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-387 (01.01.2027, HAVVA, harita gezisi): Métis, 1869-11-16: geçici hükûmetin ilan günü 16 Kasım olmayabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-388 (01.01.2027, HAVVA, harita gezisi): Métis, 1885-05-12: ayaklanma Batoche'un düştüğü gün bitmemiş olabilir. Dış kaynak denenmedi.
