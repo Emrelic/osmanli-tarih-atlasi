@@ -71,7 +71,7 @@ window.YERLESIMLER_4FF22B = [
   // künye: hawaii-kralligi 1795-01-01 → 1898-08-12 · baskent:"Honolulu"
   //
   // 🔴 VE BU NOKTA MEVCUT BİR KAYITLA ÇAKIŞMIYOR, ONU TAMAMLIYOR:
-  //   veride `Hawaii Adaları (Birleşme Öncesi — moku/aliʻi sistemi)`
+  //   veride `Hawaii Adası (iç kesim)`
   //   VAR (19,60 / -155,50) ama `tur:bolge` + `kasitli_bosluk:true` ve
   //   1795 ÖNCESİ dönemi işaretliyor ("Polinezyalı yerleşim ~1000-1200,
   //   moku/aliʻi nui sistemi" — yani merkezî devlet YOK).

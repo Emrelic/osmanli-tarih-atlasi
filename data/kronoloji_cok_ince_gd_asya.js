@@ -219,11 +219,6 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   ic_not_t:"Fetih yılı 1778 mi 1779 mu kaynakta değişiyor; 1778 alındı." },
 
 // ── HAWAII KRALLIĞI ────────────────────────────────────────────────
-{ kimlik:"m-014610","ic_not":"DOGU-ASYA5-0101: Britannica ve sayfası verilmeyen Kuykendall kaynaktan çıkarıldı. «İşgal girişimleri başarısız», «müzakereyle», «savaşmadan» cümleleri okunan metinde yok, çıkarıldı; Niihau okunan NPS sayfasında anılmaz. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":true,  onem:4, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Honolulu","Hawaii Adaları (Birleşme Öncesi — moku/aliʻi sistemi)"], t:"1810-01-01", k:"siyasi",tur:"siyasi", b:"Kauai Kamehameha'nın üstünlüğünü tanıdı, adalar tek krallıkta birleşti",
-  gun:"1810 (yıl)", yer:"Kauai", kisiler:"Kamehameha I, Kaumualii",
-  d:"Kauai'nin baş şefi 1810'da Kamehameha'nın üstünlüğünü tanıdı. Böylece Hawaii adalarının tek krallıkta birleşmesi tamamlandı.",
-  kaynak:"National Park Service, Puʻukoholā Heiau NHS, «Stories» (nps.gov/puhe/learn/historyculture/stories.htm; 01.01.2027 okundu): «In early 1795 Kamehameha took Maui, Lana'i, and Moloka'i. With the conquest of O'ahu that year … all the islands but Kaua'i under his control. In 1810 that island's paramount chief acknowledged Kamehameha's supremacy» · L. W. Greene, NPS 1993 (Waimea kaydı)",
-  taraflar:["hawaii-kralligi"], etiket:["konu-siyasi"] },
 
 { kimlik:"m-014837","toprak":false,  onem:4, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Honolulu"], t:"1819-05-08", k:"olum",tur:"olum", b:"Kamehameha I öldü — Kapu sistemi yıkılmaya doğru gitti",
   gun:"8 Mayıs 1819", yer:"Kailua-Kona", kisiler:"Kamehameha I, Kamehameha II, Kaahumanu",
