@@ -17,3 +17,23 @@ E-37	tiris-el-garbiyye	1976-04-14#1	tabanda-duzelmis	Tiris boyası yalnız Dahla
 E-37	tiris-el-garbiyye	1977-01-01#1	kamera	Madde Zuerat'taki baskını anlatıyor; kare Dahla'ya odaklı, Zuerat kadraj dışı.	
 E-37	tiris-el-garbiyye	1979-08-10#1	kamera	Moritanya'nın Tiris'ten çekilmesi anlatılırken kamera Cezayir şehrine/Akdeniz'e gidiyor; Tiris hiç görünmüyor.	
 E-38	tunus	2011-01-14#1	kuşku	Madde 2011 tarihli ama tarih çubuğu/başlık 2000'de kalıyor; harita 2000 yılını gösteriyor (zaman çizgisi sonu).	
+E-33	ifni-ispanyol	1946-07-20#1	tabanda-duzelmis	Sîdî İfni sitede Fas (Fransız himayesi) boyasında; tabanda 1934-04-06..1969-05-13 İspanya (c8723050f, 30.12.2026)	
+E-33	ifni-ispanyol	1958-01-01#1	tabanda-duzelmis	İfni İspanyol eyaleti maddesinde Sîdî İfni sitede Fas boyasında; tabanda İspanya	
+E-33	ifni-ispanyol	1958-04-01#1	tabanda-duzelmis	Madde İfni İspanyol kaldı diyor, sitede Sîdî İfni Fas boyasında; tabanda İspanya	
+E-33	ifni-ispanyol	1934-01-01#1	kamera	Kamera Ifni yerine Madrid/Kastilya üstüne gidiyor (ifni-ispanyol kimliğinde toprak yok; taban yerleşimi d:ispanya kullanıyor, koşuyla düzelmeyebilir)	
+E-33	ifni-ispanyol	1956-04-07#1	kamera	Kamera Ifni yerine Madrid üstünde	
+E-33	ifni-ispanyol	1965-12-16#1	kamera	Kamera Ifni / İspanyol Sahrası yerine Madrid üstünde	
+E-34	ifni-ispanyol	1969-06-30#1	kamera	Kamera Sîdî İfni yerine Madrid üstünde (ayrıca taban devri 1969-05-13, madde 1969-06-30: BOE kaydı yürürlük gününü veriyor, fiilî devir günü ayrı)	
+E-33	ifni-ispanyol	1946-07-20#1	kuşku	İspanyol Batı Afrikası maddesinde Sahra iç kesimi (Smara, Tifariti, Bir Lahlu) boyasız; tabanda bu yerlerin 1946 dönemi yok (Smara kur:1958-01-10)	
+E-33	fas-krallik	1958-04-10#1	tabanda-duzelmis	Sîdî İfni 1958'de sitede Fas boyasında; tabanda 1969-05-13'e dek İspanya	
+E-33	fas-krallik	1961-02-26#1	kuşku	Ajdir çevresinde anakarada İspanya boyalı leke (büyük olasılıkla Alhucemas adacığının peteği taşıyor); tabanda Ajdir fas-krallik, adacık ispanya; 1956 sonrası karelerde sürüyor	
+E-33	fas-krallik	1979-08-14#1	kuşku	Moritanya boyası (#d824c6) İspanya boyasına (#ea0cea) çok yakın: 1976/1979 karelerinde Bîr Mogrein, Zouérat, Fderick İspanyol toprağı gibi okunuyor (tabanda sahip Moritanya)	
+E-34	ispanyol-sahra	1958-01-01#1	kuşku	İspanyol Sahrası'nın doğu/iç yarısı (Smara yönü) boyasız; tabanda Smara dönemi 1958-01-10'da başlıyor (görünme alt sınırı), maddeden 9 gün sonra	
+E-34	italyan-libya	1912-10-18#1	kamera	Kamera Ege/Anadolu'ya oturuyor; Trablusgarb ve Bingazi karenin alt kenarında kalıyor	
+E-34	libya-cumhuriyet-cemahiriye	2011-02-17#1	kamera	Tarih 2011'e gitmiyor (karede yıl 1969, etiket Libya Arap Cumhuriyeti), kamera Akdeniz geneli; atlas verisi 2000-12-31'de bitiyor	
+E-34	libya-cumhuriyet-cemahiriye	2011-08-23#1	kamera	Aynı: 2011 maddesinde karede 1969 durumu (ufuk 2000-12-31)	
+E-34	libya-cumhuriyet-cemahiriye	2011-10-20#1	kamera	Aynı: 2011 maddesinde karede 1969 durumu (ufuk 2000-12-31)	
+E-34	libya-fransiz-fizan	1943-01-01#1	kuşku	"Fransızlar Fizan'ı aldı" maddesinde Fizan (Sebha, Murzuk) düz İtalya boyasında; tabanda Fransız işgali 1943-01-23'te başlıyor, maddeden 22 gün sonra	
+E-34	libya-fransiz-fizan	1947-02-10#1	kamera	Kamera bütün Avrupa'ya açılıyor (z3.1), Fizan alt kenarda	
+E-35	libya-ingiliz-askeri-idaresi	1947-02-10#1	kamera	Kamera bütün Avrupa'ya açılıyor (z3.1), Libya alt kenarda	
+E-35	libya-fransiz-fizan	1949-11-21#1	tabanda-duzelmis	Sitede Zevîle İngiliz idaresinde, Vâv el-Kebîr ve Ramletü Zellâf boyasız; tabanda üçü de Fransız Fizan (1947-02-10..1951-12-24). Aynısı 1949-05-18 ve 1951-10-07 karelerinde	
