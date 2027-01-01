@@ -4558,3 +4558,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-359 (01.01.2027, HAVVA, harita gezisi): Sadiya: beyanlı boşluğun gerekçesi bayat, "chutiya" artık boya listesinde. Düzeltilmedi.
 - [ ] B-GEZI-HAVVA-3112-360 (01.01.2027, HAVVA, harita gezisi): m-024481: başlıkta "(atıf; açılmadı)" iç notu okura görünüyor. Düzeltilmedi.
 - [ ] B-GEZI-HAVVA-3112-361 (01.01.2027, HAVVA, harita gezisi): Okura görünen iç notlar: 23 maddenin başlığında ya da açıklamasında "okunmadı", "açılmadı", "teyitsiz" gibi çalışma notu var (15'i açıklamada "okunmadı"). Liste: denetim/GEZI-IC-NOT-HAVVA-0101.tsv. Adaydır, tek tek okunmadı; metinler düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-362 (01.01.2027, HAVVA, harita gezisi): m-200036 (Mevar, 1578): Kumbhalgarh'ın düşüşü metindeki "Ekim 1578"den önce (Nisan 1578) olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-363 (01.01.2027, HAVVA, harita gezisi): m-200035 (Mevar, 1572): tahta çıkışın yeri Çitor yazılı, şehir o gün Bâbürlü'de; tören yeri Gogunda olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-364 (01.01.2027, HAVVA, harita gezisi): guhila-mevar künyesi: 1311'den sonra Mevar kendi boyası yerine "racput" ile gösteriliyor; bilinçli tercih mi, veride gerekçesi aranmadı.
