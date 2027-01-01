@@ -1,0 +1,1528 @@
+[
+ {
+  "kimlik": "m-026038",
+  "dosya": "data/devletler.js",
+  "t": "1713-07-12",
+  "b": "Utrecht'te İspanya Sicilya'yı II. Vittorio Amedeo'ya bıraktı; Savoya dükü Sicilya kralı oldu.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-026079",
+  "dosya": "data/devletler.js",
+  "t": "1720-08-02",
+  "b": "Savoya Dükü II. Vittorio Amedeo, Sicilya'yı verip Sardinya'yı aldı ve Sardinya kralı unvanını taşımaya başladı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025205",
+  "dosya": "data/devletler.js",
+  "t": "1548-01-01",
+  "b": "V. Karl, Osmanlı donanmasına karşı savunulamayan Piombino'yu I. Cosimo'nun işgal etmesine izin verdi; şehir 1557'de VI. Jacopo Appiani'ye geri verildi, Portoferraio Medici'de kaldı.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-026782",
+  "dosya": "data/devletler.js",
+  "t": "1803-01-01",
+  "b": "Piombino Fransa'ya katıldı; 1805'te Napolyon'un kız kardeşi Elisa'ya prenslik olarak verildi, 1815'te Toskana'ya geçti.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023682",
+  "dosya": "data/devletler.js",
+  "t": "1305-01-01",
+  "b": "Montferrat Paleolog hanedanına geçti.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025355",
+  "dosya": "data/devletler.js",
+  "t": "1574-12-01",
+  "b": "İmparator II. Maximilian Monferrato'yu dukalık yaptı.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025581",
+  "dosya": "data/devletler.js",
+  "t": "1628-01-01",
+  "b": "Mantova Veraset Savaşı (1628-1631) sonunda Monferrato'nun bir kısmı Savoya'ya geçti.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-026669",
+  "dosya": "data/devletler.js",
+  "t": "1799-06-13",
+  "b": "Kardinal Ruffo'nun Sanfedisti ordusu Napoli'ye girdi; Bourbon yönetimi geri geldi ve Partenopa Cumhuriyeti sona erdi.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-026623",
+  "dosya": "data/devletler.js",
+  "t": "1797-06-14",
+  "b": "Napolyon, Cenova Cumhuriyeti'nin yerine Fransız örneğine göre düzenlenen Ligurya Cumhuriyeti'ni kurdu.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-026326",
+  "dosya": "data/devletler.js",
+  "t": "1764-08-06",
+  "b": "İkinci Compiègne Antlaşması: Fransa, Korsika'nın başlıca kalelerinde Cenova adına garnizon tutma hakkını aldı.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-025206",
+  "dosya": "data/devletler.js",
+  "t": "1548-08-01",
+  "b": "Son markiz Gian Gabriele'nin ölümünden sonra Saluzzo'nun toplulukları II. Henri'yi çağırdı; markizlik Fransa'ya geçti.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023875",
+  "dosya": "data/devletler.js",
+  "t": "1341-01-01",
+  "b": "Mastino della Scala Lucca'yı Floransa'ya sattı; şehir ertesi yıl Pisa'nın eline geçti.",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023742",
+  "dosya": "data/devletler.js",
+  "t": "1318-07-25",
+  "b": "Giacomo da Carrara Padova'nın ömür boyu senyörü seçildi; komün yönetimi sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-008621",
+  "dosya": "data/kronoloji_bizans.js",
+  "t": "1366-01-01",
+  "b": "Savoyalı Amadeo Gelibolu'yu geri aldı — tek Batı yardımı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-008621",
+  "dosya": "data/kronoloji_bizans.js",
+  "t": "1366-01-01",
+  "b": "İmparatorun kuzeni olan Savoya kontu küçük bir haçlı filosuyla gelip Gelibolu'yu geri aldı ve Bulgarların elindeki imparatoru kurtardı. Bizans'ın Batı'dan gerçekten aldığı tek somut askerî yardım budur; kale 1376'da yeniden Osmanlılara verilecekti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009487",
+  "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+  "t": "1433-09-22",
+  "b": "Gianfrancesco Gonzaga Mantova markisi oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014276",
+  "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+  "t": "1796-05-09",
+  "b": "Parma dükü Napolyon'la antlaşma yaptı: Fransız birlikleri dukalığa girdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014276",
+  "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+  "t": "1796-05-09",
+  "b": "Fransız ordusu Mayıs 1796'da Piacenza'ya girdi. Dük Ferdinando 9 Mayıs'ta Napolyon'la antlaşma yaptı; ağır bir tazminat ve tablolar karşılığında tahtını korudu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012275",
+  "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+  "t": "1630-07-18",
+  "b": "İmparatorluk ordusu Mantova'yı alıp yağmaladı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-012275",
+  "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+  "t": "1630-07-18",
+  "b": "Mantova Veraset Savaşı'nda uzun kuşatma ve vebayla savunmasız kalan şehri imparatorluk ordusu 18 Temmuz 1630'da aldı ve ağır biçimde yağmaladı. Dük Carlo I papalık topraklarına çekildi; Eylül 1631'de şehrine döndü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-012244",
+  "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
+  "t": "1627-12-26",
+  "b": "Ana Gonzaga kolunun son üç dükü birbiri ardına öldü. II. Vincenzo 26 Aralık 1627'de ölünce yerine vasiyetinde adını verdiği Gonzaga-Nevers kolundan Charles (I. Carlo) geçti. Charles dukalık tahtına ancak kanlı bir mücadeleden sonra sahip olabildi; toprakları yabancı ordularla harap oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015482",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1849-07-03",
+  "b": "Fransa Cumhurbaşkanı Louis-Napolyon Bonapart'ın gönderdiği kuvvetler, Katolik oy tabanını gözeterek Roma Cumhuriyeti'ni bastırdı ve Papa'nın dönüşünü sağladı. Fransız garnizonu 1866 sonuna kadar Roma'da kaldı, 1867'de geri geldi ve 1870'e kadar Papalık Devleti'nin fiilî güvencesi oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015728",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1861-02-13",
+  "b": "Garibaldi'nin seferi ve Piyemonte ordusunun güneye inişinden sonra II. Francesco'nun sığındığı son kale Gaeta, üç aylık kuşatmanın ardından teslim oldu; kral sürgüne çıktı. İki Sicilya Krallığı ortadan kalktı; toprakları 17 Mart 1861'de ilân edilen İtalya Krallığı'na katıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010585",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1515-09-13",
+  "b": "Yeni Fransa Kralı I. François, iki gün süren kanlı bir savaşta İsviçreli paralı askerleri yendi. Zafer Milano yolunu açtı; dükalık sonbaharda yeniden Fransız kontrolüne girdi. Savaş, dönemin en ağır kayıplı çarpışmalarından biri olarak \"devlerin savaşı\" diye anıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011906",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1598-01-12",
+  "b": "Este hanedanı Ferrara'dan feragat etti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-011906",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1598-01-12",
+  "b": "Dük Alfonso II meşru erkek vâris bırakmadan ölünce Papa VIII. Clement, feodal hukuku gerekçe göstererek Ferrara'yı istedi. Cesare d'Este ocak ortasında Faenza'da varılan anlaşmayla şehirden vazgeçti; hanedan payitahtını batıdaki Modena'ya taşıyacaktı. Şehir 29 Ocak'ta teslim edildi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015648",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1858-07-21",
+  "b": "Cavour, Fransa İmparatoru III. Napolyon ile gizlice buluşup Avusturya'ya karşı ortak bir savaş ve savaş sonrası toprak paylaşımı (Piyemonte Lombardiya-Venedik'i alacak, Fransa karşılığında Savoya ve Nice'i alacak) üzerinde anlaştı; bu gizli pazarlık, bir yıl sonraki II. Bağımsızlık Savaşı'nın diplomatik zeminini kurdu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015665",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1859-06-04",
+  "b": "Fransız-Piyemonte kuvvetleri Avusturya ordusunu Magenta'da yenip Milano yolunu açtı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015689",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1860-03-24",
+  "b": "Torino Antlaşması — Nice ve Savoya'nın Fransa'ya devri",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-015689",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1860-03-24",
+  "b": "Plombières'teki gizli sözün gereği yerine getirildi: Piyemonte, Fransız desteğinin karşılığı olarak hanedanın kadim beşiği Savoya'yı ve Nice'i (Garibaldi'nin doğum yeri) Fransa'ya devretti — birleşme sürecinin İtalya'nın kendi eski topraklarından ödediği tek büyük bedeldi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016803",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1911-09-29",
+  "b": "İtalya, Osmanlı Devleti'ne son Kuzey Afrika vilayeti Trablusgarp'ı devretmesi için ültimatom verip reddedilince savaş ilan etti; bu, İtalya'nın birleşmesinden sonraki ilk büyük sömürgeci savaşıydı ve tarihte uçağın askerî amaçla ilk kez kullanıldığı çatışma olarak da anılır. Savaş sonunda Trablusgarp ve Oniki Ada İtalya’nın eline geçecekti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-016805",
+  "dosya": "data/kronoloji_italya.js",
+  "t": "1911-10-05",
+  "b": "İtalyanların Trablus'a çıkması",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-010853",
+  "dosya": "data/kronoloji_italya_sehir.js",
+  "t": "1528-09-12",
+  "b": "Fransız hizmetinden ayrılıp V. Karl'ın yanına geçen amiral Andrea Doria, Fransızları kovdu ve şehre yeni bir düzen verdi: doge iki yıllığına seçilecek, bütün soylu ve zengin aileler yirmi sekiz 'albergo' altında toplanacaktı. Cumhuriyet, 1746'daki üç aylık Avusturya işgali dışında, 1797'ye kadar bu düzenle yaşadı. Doria kendisi hiç doge olmadı — gücünü makamdan değil donanmadan aldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014785",
+  "dosya": "data/kronoloji_italya_sehir.js",
+  "t": "1815-06-09",
+  "b": "Viyana Kongresi senedi: Cenova'nın Sardinya-Piyemonte'ye verilmesi onaylandı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014785",
+  "dosya": "data/kronoloji_italya_sehir.js",
+  "t": "1815-06-09",
+  "b": "Kongre, 1814'te geri getirilen cumhuriyeti tanımadı ve Fransa'ya karşı bir tampon güçlendirmek üzere Cenova'yı Savoya hanedanının Sardinya Krallığı'na bağladı. Şehir ocak ayında devredilmişti; 9 Haziran 1815 tarihli nihaî senet bunu onayladı. Cenovalılar bunu bir ilhak saydı ve Torino yönetimine kırgınlık uzun sürdü. Mazzini'nin cumhuriyetçiliği bu kırgınlığın içinde doğmuştur.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-038757",
+  "dosya": "data/kronoloji_portekiz_a.js",
+  "t": "1580-01-31",
+  "b": "Yaşlı ve bitkin Kardinal Henrique 31 Ocak 1580'de öldü ve tahtı boş bıraktı; Cortes toplantısı sürerken hiçbir halef göstermemişti. Beş talip vardı: İspanya Kralı II. Felipe, Savoya Dükü, Crato Başpriyoru Antonio, Braganza Düşesi Catherine ve Parma'lı Ranuccio.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010980",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1536-01-22",
+  "b": "Bern'in Savoya'ya ait Vaud'yu fethi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-010980",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1536-01-22",
+  "b": "Bern 22 Ocak 1536'da Savoya'ya ait Vaud'ya sefer başlattı; 26 Şubat'a kadar Moudon, Nyon, Gex, Morges, Orbe ve Yverdon alındı, Cenevre kuşatması kaldırıldı. 20 Mart – 21 Nisan arasındaki ikinci seferde Chillon ve Lausanne düştü. Vaud Bern'e geçti; bazı bölgeler Bern ile Fribourg arasında paylaşıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011425",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1564-10-30",
+  "b": "Lausanne Antlaşması — Savoya Vaud'dan vazgeçti, Gex ve Chablais geri verildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-011425",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1564-10-30",
+  "b": "Bern ile Savoya Dükü arasında Lausanne'da imzalanan antlaşmayla dük Vaud'dan kesin olarak vazgeçti. Karşılığında Gex, Chablais, Ternier ve Gaillard'ın 1 Mart 1565'te Savoya'ya geri verilmesi kararlaştırıldı; Bern bu toprakları fiilen ancak Ağustos 1567'de boşalttı. Böylece 1536’dan beri Bern’in tuttuğu Lozan da hukuken Savoya’dan çıktı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013718",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1760-03-24",
+  "b": "Fransa ile Sardinya Krallığı, Savoya ve Nice kontluğu boyunca uzanan ortak sınırlarını Torino'da imzalanan antlaşmayla düzenledi. Bu hat 1792'de Savoya'nın Fransa'ya katılmasına kadar sürdü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014205",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1792-11-27",
+  "b": "Savoya'nın Fransa'ya katılması — Cenevre ve Valais ile sınırlar Fransız oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014205",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1792-11-27",
+  "b": "Ulusal Konvansiyon Savoya'nın Fransa'ya katılması kararını kabul etti; Nice'in katılması 31 Ocak 1793'te onaylandı. Savoya'nın Cenevre ve Valais ile sınırları böylece Fransa'nın sınırı oldu. Cenevre 26 Nisan 1798'de, Valais 12 Kasım 1810'da Fransa'ya katıldı; 1815 Viyana düzenlemesi Savoya'yı Sardinya'ya geri verdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014431",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1802-09-11",
+  "b": "Piyemonte kesin olarak Fransa'ya katıldı. Piyemonte'nin İsviçre ile olan sınırı böylece Fransa'nın sınırı oldu. Bu değişim Pinerolo şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014633",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1810-11-12",
+  "b": "Valais, Simplon departmanı adıyla Fransa'ya katıldı ve Aralık 1813'e kadar Fransız kaldı. Savoya ile Valais arasındaki sınır bu dönemde bir Fransız iç sınırıydı; Valais 1815'te İsviçre Konfederasyonu'na katıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014791",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1815-11-20",
+  "b": "Waterloo'dan sonra imzalanan İkinci Paris Antlaşması, 1814 Birinci Paris Antlaşması'nın çizdiği Fransa sınırını yeniden düzenledi; 1814'te Fransa'ya bırakılan Savoya kısmı da bu düzenlemenin konusuydu. Bu antlaşmayla Chambéry (Savoie) Sardinya'ya geri verildi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014799",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1816-03-16",
+  "b": "Torino Antlaşması — Savoya'dan Cenevre'ye bırakılan komünler ve Cenevre–Savoya sınırı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014799",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1816-03-16",
+  "b": "Viyana Kongresi Nihaî Senedi'nin LXXX. maddesi Savoya'ya ait bazı komünleri İsviçre'ye katılan Cenevre'ye bırakmıştı. Sardinya ile İsviçre Torino'da bu devri uygulayan antlaşmayı imzaladı ve Cenevre'nin güney sınırını çizdi. Bu hat 1860'ta Savoya'nın Fransa'ya geçmesiyle Fransa–İsviçre sınırı oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015731",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1861-03-07",
+  "b": "Torino sınır sözleşmesi — Savoya ve Nice'in devrinden sonra Fransa–Sardinya sınırı çizildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-015731",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1861-03-07",
+  "b": "1860 Torino Antlaşması'nın öngördüğü karma komisyon, Savoya ve Nice'in Fransa'ya geçmesinden sonraki sınırı Torino'da imzalanan sözleşmeyle belirledi. Hat birçok yerde antlaşmada tasarlanandan ayrıldı ve Fransa bazı vadi başlarını kaybetti. On gün sonra İtalya Krallığı ilan edilince bu hat Fransa–İtalya sınırı oldu; 1947'ye kadar yalnız küçük düzeltmeler gördü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008879",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1387-10-18",
+  "b": "Antonio Della Scala 18 Ekim 1387'ye kadar direnebildi ve o gün teslim olmak zorunda kaldı; Verona Gian Galeazzo Visconti'nin eline geçti. Şehir 1405'te Venedik'e bağlandı. Teslim 17-18 Ekim gecesi gerçekleşti. Bu değişim Vicenza şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008995",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1395-05-11",
+  "b": "Kral Wenzel'in beklenen tanıması 11 Mayıs 1395'te geldi; Gian Galeazzo 5 Eylül 1395'te Sant'Ambrogio'da düklük tacını giydi. Milano ile Bergamo, Brescia, Verona, Parma, Piacenza ve Valtellina'yı kapsayan Visconti senyörlüğü böylece Milano Dükalığı oldu. Unvan İmparator Wenzel'e ödenen büyük bir meblağ karşılığında alınmıştı; şehir devletinden hanedanlığa geçiş resmileşti ve Gian Galeazzo ölümüne (1402) kadar dükalığı Kuzey ve Orta İtalya'nın en güçlü devletine dönüştürdü. Bu değişim Vicenza şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015687",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1860-03-22",
+  "b": "11-12 Mart 1860 halkoylamalarının ardından Emilia'nın (Parma, Piacenza, Modena, Bologna, Ferrara) sonuçları 18 Mart'ta Kral Vittorio Emanuele II'ye sunuldu; Toskana'nın (Floransa, Pisa, Siena, Lucca, Elba) Sardinya Krallığı'na birleşme kararnamesi 22 Mart 1860 tarihlidir. Toskana Büyük Dükalığı ile Parma ve Modena dükalıkları böylece sona erdi. Bu halkoylamalarla Piombino ve Orbetello (Toskana) ile Bolonya, Ravenna, Rimini ve Guastalla (Emilia) Sardinya Krallığı'na katıldı. Toskana'da yapılan halkoylamasında ezici çoğunluk Sardinya-Piyemonte Krallığı'na katılım yönünde oy kullandı; üç asırlık ayrı Toskana devleti tarihi burada resmen son buldu. Bu değişim Arezzo, Livorno ve Montalcino şehirlerini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015857",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1866-10-03",
+  "b": "3 Ekim 1866 Viyana Barışı'yla Avusturya, Venedik, Padova, Verona, Mantova, Udine, Belluno ve Feltre'yi kapsayan Veneto'yu İtalya Krallığı'na bıraktı. Antlaşma Prusya-Avusturya Savaşı'nın ardından imzalandı; Venedik ve Veneto Fransa aracılığıyla İtalya'ya geçti ve devir ekim sonundaki plebisitle onaylandı. Bu değişim Vicenza, Treviso ve Rovigo şehirlerini de kapsadı. Bu değişim Chioggia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013615",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1748-10-18",
+  "b": "Aachen Antlaşması: Parma, Piacenza ve Guastalla Don Felipe'ye verildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-013615",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1748-10-18",
+  "b": "Avusturya Veraset Savaşı'nı bitiren Aachen Antlaşması 18 Ekim 1748'de imzalandı. Maria Theresa Parma ve Piacenza dukalıklarını, Guastalla ile birlikte, İspanya infantı Don Felipe'ye bıraktı; Parma'da Bourbon-Parma kolu başladı. Avusturya birlikleri Parma'yı, Sardinya birlikleri Piacenza'yı 1749 başında boşalttı. Guastalla 8 Ocak 1848'de Modena Dükü'ne devredilene kadar Parma'da kaldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-613031",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1815-06-09",
+  "b": "Talleyrand'ın prensliği sona erdi ve şehir yeniden Papalığa bağlandı. Avusturya birlikleri 11 Haziran'da şehri geçici olarak devraldı. Aynı düzen içinde Pontecorvo da Papalığa döndü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-956011",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1716-01-01",
+  "b": "Korfu kuşatması başarısız olunca Schulenburg komutasındaki Venedik kuvvetleri Ayamavra’yı geri aldı. Pasarofça Antlaşması iki yıl sonra adayı Venedik’e bıraktı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-032506",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1294-01-01",
+  "b": "Epir prensesi Thamar’ın Taranto’lu Filippo ile evlenmesi ve İnebahtı ile Vonitsa’nın çeyiz olarak vaat edilmesi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-976004",
+  "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+  "t": "1860-03-18",
+  "b": "Avusturya askeri Haziran 1859’da çekilince Romagna’daki Papalık yönetimi çöktü ve geçici hükûmetler kuruldu. 11-12 Mart 1860 halkoylamasının ardından Bologna, Ferrara, Ravenna ve Rimini Sardinya-Piyemonte’ye katıldı. Bu değişim Reggio nell'Emilia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-949820",
+  "dosya": "data/kronoloji_sinir_beylik3012.js",
+  "t": "1455-10-31",
+  "b": "Yeni Foça Osmanlı’ya geçti: Cenevizlilerin şap tekeli sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-949820",
+  "dosya": "data/kronoloji_sinir_beylik3012.js",
+  "t": "1455-10-31",
+  "b": "Fâtih Sultan Mehmed, 31 Ekim 1455’te Ceneviz Maonası’nın elindeki Yeni Foça’yı aldı. Buradaki şap madenleri Avrupa dokuma sanayiinin boya sabitleyicisini karşılıyor ve Cenova’ya tekel kârı sağlıyordu. Tekelin kırılması, on yıl sonra Papalık’ın Tolfa şap yataklarını işletmesiyle kalıcı hâle geldi. Gattilusio ailesinin elindeki Eski Foça iki ay kadar sonra, 24 Aralık’ta alındı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018518",
+  "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+  "t": "1946-06-18",
+  "b": "2 Haziran 1946 referandumunda monarsi yerine cumhuriyet secildi. Yargitay (Corte di Cassazione) 18 Haziran 1946'da sonuclari kesin olarak ilan etti; Kral Umberto II Temmuz'da ulkeyi terk etti. Devir butun Italyan ana ulkesini ve adalarini kapsar. Bu olayla Milano, Torino, Napoli, Palermo, Venedik dahil İtalya'nın bütün şehirleri İtalya Cumhuriyeti'ne geçti. Bu değişim Vicenza, Treviso, Rovigo, Reggio nell'Emilia, Arezzo, Livorno, Savona, La Spezia, Finale Ligure, Pinerolo ve Montalcino şehirlerini de kapsadı. Bu değişim Pontecorvo şehrini de kapsadı. Bu değişim Chioggia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991041",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1404-01-01",
+  "b": "Gian Galeazzo Visconti'ye 1399'da teslim olan Siena 1404'te yeniden kendi yönetimine döndü. Bu değişim Montalcino şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991035",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1749-03-08",
+  "b": "İspanya infantı Don Felipe, Aachen Antlaşması'yla kendisine verilen dukalığın başkentine 8 Mart 1749'da vardı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-011915",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1598-01-29",
+  "b": "Ferrara papalığa teslim edildi: Este devleti başkentini kaybetti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-011915",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1598-01-29",
+  "b": "Alfonso II meşru erkek vâris bırakmadan ölünce papalık, 1332 vekâletindeki hükmü işletip Ferrara'yı doğrudan kendine bağladı. Cesare d'Este 28 Ocak'ta şehirden ayrıldı, ertesi gün Ferrara papalık temsilcilerine teslim edildi; Este ailesi imparatorluk toprağı olan Modena'ya çekildi ve Modena'nın dükleri olarak yaşadı. Şehir bir hânedan başkenti olmaktan çıkıp taşra kasabasına döndü. Bu değişim Reggio nell'Emilia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985101",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1306-01-01",
+  "b": "Modena Este yönetimini kovdu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985101",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1306-01-01",
+  "b": "Modena 1306’da Azzo VIII d’Este’ye karşı ayaklandı ve yeniden halk yönetimi kurdu. Reggio da aynı yıl Este’den ayrıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985102",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1312-01-01",
+  "b": "Modena Passerino Bonacolsi’nin eline geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985102",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1312-01-01",
+  "b": "Mantova senyörü Passerino Bonacolsi 1312’de Modena’nın yönetimini aldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985103",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1318-01-01",
+  "b": "Modena Bonacolsi’yi kovdu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985103",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1318-01-01",
+  "b": "1318’de Modena’dan çıkarılan Passerino Bonacolsi’nin yerini yaklaşık bir yıl Francesco Pico aldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985104",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1319-11-01",
+  "b": "Bonacolsi Modena’ya döndü",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985104",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1319-11-01",
+  "b": "Passerino Bonacolsi Kasım 1319’da Modena’yı yeniden ele geçirdi; yönetimi 1327’ye kadar sürdü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985105",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1327-01-01",
+  "b": "Modena Bonacolsi yönetiminden çıktı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985105",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1327-01-01",
+  "b": "1327’de Bonacolsi kovuldu. Şehir papalık legatını, sonra İmparator Ludwig’i tanıdı; fiilen Carpi’li Pio ailesi yönetti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985106",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1336-05-13",
+  "b": "Modena Este hanedanına döndü",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985106",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1336-05-13",
+  "b": "Manfredo Pio şehri Mastino della Scala’ya teslim etti, o da anlaşma gereği Este’ye bıraktı. Modena konseyi 13 Mayıs 1336’da Obizzo ve Niccolò d’Este’yi senyör seçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985107",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1510-08-18",
+  "b": "Modena papalık ordusuna teslim oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985107",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1510-08-18",
+  "b": "Cambrai Ligi savaşında II. Julius’un aforoz ettiği Dük I. Alfonso’nun elindeki Modena, 18 Ağustos 1510’da savaşmadan papalık ordusuna teslim oldu. Papalık şehri on yedi yıl elinde tuttu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985108",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1527-06-06",
+  "b": "Dük I. Alfonso Modena’yı geri aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985108",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1527-06-06",
+  "b": "Roma’nın yağmalanmasıyla papalık güçsüz düşünce Ferrara dükü I. Alfonso 6 Haziran 1527’de Modena’ya girdi ve şehri yeniden Este toprağına kattı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985109",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1799-06-01",
+  "b": "Modena Avusturya’nın eline geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985109",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1799-06-01",
+  "b": "Fransız ordusu Lombardiya’dan çekilince Avusturya birlikleri Haziran 1799’da Modena’ya girdi. Şehir bir yıl sonra yeniden Cisalpin Cumhuriyeti’ne döndü. Bu değişim Reggio nell'Emilia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-023675",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1303-01-01",
+  "b": "Giberto da Correggio Parma'nın senyörü oldu: komün yönetimi kesildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023675",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1303-01-01",
+  "b": "Giberto da Correggio 1303'te halkın ve soyluların desteğiyle Parma'nın yönetimini eline aldı. Parmalılar onu 1316'da kovup komünü yeniden kurdu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985110",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1316-01-01",
+  "b": "Parma Giberto da Correggio’yu kovdu, komün geri geldi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985110",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1316-01-01",
+  "b": "Parmalılar 1316’da Giberto da Correggio’dan kesin olarak kurtuldu ve eski komün yasalarını yeniden yürürlüğe koydu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985111",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1322-01-01",
+  "b": "Parma papalığa bağlandı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985111",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1322-01-01",
+  "b": "Parma 1322’de kendini Kutsal Makam’a teslim etti. Şehir ardından Bavyeralı Ludwig’in, Bohemyalı Johann’ın, Rossi ve Della Scala ailelerinin eline geçecekti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985112",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1344-10-23",
+  "b": "Este markisi Obizzo Parma’yı satın aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985112",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1344-10-23",
+  "b": "Azzo da Correggio, üç yıl önce Della Scala’dan aldığı Parma’yı Obizzo d’Este’ye sattı. Este temsilcileri şehri 23 Ekim 1344’te devraldı, Obizzo 10 Kasım’da Parma’ya girdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-023724",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1313-01-01",
+  "b": "Galeazzo Visconti Piacenza'nın senyörü ilan edildi: komün dönemi sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023724",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1313-01-01",
+  "b": "Galeazzo Visconti 1313'te Ghibellinleri destekleyip Alberto Scotti'yi devirdi ve kendini Piacenza senyörü ilan ettirdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985113",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1322-01-01",
+  "b": "Piacenza papalığa geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985113",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1322-01-01",
+  "b": "Obizzo Landi 1322’de Kilise adına Piacenza’yı Visconti’den aldı; şehir kendini papaya verdi. Papalık garnizonu 1335’te Azzone Visconti’nin birlikleriyle çıkarıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-023821",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1334-07-15",
+  "b": "Azzone Visconti Cremona'yı aldı: komünün bağımsızlığı sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023821",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1334-07-15",
+  "b": "Azzone Visconti, Della Scala ve Gonzaga ile birlikte yürüttüğü birkaç aylık seferin sonunda 15 Temmuz 1334'te Cremona'yı ele geçirdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-023932",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1348-01-01",
+  "b": "Alessandria Visconti yönetimine geçti: özgür komün dönemi sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-023932",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1348-01-01",
+  "b": "1198'den beri kendi kendini yöneten Alessandria, iç çekişmelerin ardından 1348'de Visconti senyörlüğüne bağlandı ve sonraki yüzyıllarda Milano'nun yazgısını paylaştı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-024167",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1342-01-01",
+  "b": "Asti Luchino Visconti'nin senyörlüğünü kabul etti: komün dönemi sona erdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-024167",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1342-01-01",
+  "b": "Luchino Visconti'nin Asti üzerindeki senyörlüğü 1342'de başladı. Şehir sonraki yıllarda Visconti ile Monferrato markizleri arasında el değiştirdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985114",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1387-01-01",
+  "b": "Asti, Valentina Visconti’nin çeyizi olarak Orléans dükünün oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985114",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1387-01-01",
+  "b": "Gian Galeazzo Visconti 1387’de Asti’yi, Fransa kralının kardeşi Louis d’Orléans ile evlenen kızı Valentina’nın çeyizine kattı. Fransa’nın İtalya’daki bu dayanağı sonraki yüzyılın savaşlarında üs olacaktı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985115",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1422-01-01",
+  "b": "Asti Filippo Maria Visconti’nin eline geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985115",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1422-01-01",
+  "b": "Charles d’Orléans Azincourt’ta esir düşünce Asti 1422’de, Orléans haklarını koruma gerekçesiyle, Milano dükü Filippo Maria Visconti’ye bırakıldı. Şehir dükün ölümüyle 1447’de Orléans’a döndü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985116",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1516-09-01",
+  "b": "Papa X. Leo Urbino’yu yeğeni Lorenzo de’ Medici’ye verdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985116",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1516-09-01",
+  "b": "Papa X. Leo, Francesco Maria della Rovere’yi dukalıktan çıkardı ve 1 Eylül 1516’da Urbino’yu yeğeni Lorenzo de’ Medici’ye verdi. Francesco Maria, papanın 1 Aralık 1521’de ölmesinden sonra topraklarına döndü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985120",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1361-01-01",
+  "b": "Volterra Floransa’nın denetimine girdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985120",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1361-01-01",
+  "b": "Floransalılar 1361’de Volterra’nın kalesini ele geçirdi. Komün kendi yönetimini bir süre daha korudu; son özerkliği 1472’deki ayaklanmanın bastırılmasıyla bitti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985121",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1350-01-01",
+  "b": "Pepoli kardeşler Bolonya’yı Giovanni Visconti’ye sattı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985121",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1350-01-01",
+  "b": "Zor durumda kalan Giovanni ve Giacomo Pepoli 1350’de Bolonya’yı Milano’nun başpiskoposu ve senyörü Giovanni Visconti’ye sattı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985122",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1354-01-01",
+  "b": "Bolonya Milano’dan ayrıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985122",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1354-01-01",
+  "b": "Giovanni Visconti 1354’te ölünce Bolonya’yı, onun temsilcisi olarak gelen Giovanni da Oleggio kendi adına yönetti. Kardinal Albornoz 1360’ta şehri papalık adına aldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985123",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1402-01-01",
+  "b": "Gian Galeazzo Visconti Bolonya’yı ele geçirdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985123",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1402-01-01",
+  "b": "Giovanni Bentivoglio 1402’de Casalecchio’da yenilip öldürüldü ve Bolonya Milano dükü Gian Galeazzo Visconti’nin eline geçti. Dük aynı yıl öldü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985124",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1403-01-01",
+  "b": "Visconti’nin halefleri Bolonya’yı papaya geri verdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985124",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1403-01-01",
+  "b": "Gian Galeazzo’nun güçsüz halefleri 1403’te Bolonya’yı ve Perugia’yı papaya bıraktı. Bolonya papalık üst egemenliği altında kendi kurumlarıyla yaşamayı sürdürdü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985125",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1400-01-01",
+  "b": "Perugia Gian Galeazzo Visconti’ye bağlandı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985125",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1400-01-01",
+  "b": "Biordo Michelotti’nin 1398’de öldürülmesinden iki yıl sonra Perugia kendini Milano dükü Gian Galeazzo Visconti’ye verdi; 1403’te papaya döndü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985130",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1311-04-15",
+  "b": "Cangrande della Scala Vicenza’yı Padova’dan aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985130",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1311-04-15",
+  "b": "Verona senyörü Cangrande, sürgündeki Vicenzalıların yardımıyla 15 Nisan 1311’de şehri ele geçirdi. Ertesi yıl İmparator VII. Heinrich ona Vicenza vekilliğini verdi; Padova şehri geri almayı başaramadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985131",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1404-04-25",
+  "b": "Vicenza kendini Venedik’e verdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985131",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1404-04-25",
+  "b": "Gian Galeazzo Visconti’nin ölümüyle dükalık dağılırken Vicenza, eski rakibi Padova’nın eline düşmemek için 1404’te Venedik egemenliğini seçti. Şehir 1797’ye kadar Venedik’te kaldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985132",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1339-01-01",
+  "b": "Treviso Venedik’e geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985132",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1339-01-01",
+  "b": "Della Scala ailesi 1339’da Treviso’yu Venedik’e bırakmak zorunda kaldı. Şehir beş yıl sonra törenle bağlılık bildirdi; burası Venedik’in anakaradaki ilk büyük toprağı oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985133",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1381-01-01",
+  "b": "Treviso Avusturya dükü Leopold’a geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985133",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1381-01-01",
+  "b": "Chioggia Savaşı’nın sonunda Treviso 1381’de Avusturya dükü Leopold’un eline geçti ve üç yıl onda kaldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985134",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1384-01-01",
+  "b": "Treviso Carrara ailesinin oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985134",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1384-01-01",
+  "b": "Avusturya dükü Leopold’dan sonra Treviso 1384’te Padova senyörü Carrara ailesine geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985135",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1388-01-01",
+  "b": "Treviso Venedik’e döndü",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985135",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1388-01-01",
+  "b": "Carrara ailesinin dört yıllık yönetiminin ardından Treviso 1388’de yeniden Venedik egemenliğine girdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985136",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1482-01-01",
+  "b": "Venedik Rovigo ve Polesine’yi işgal etti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985136",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1482-01-01",
+  "b": "Ferrara Savaşı sırasında Rovigo 1482’de Venedik’e boyun eğdi. Bölgenin devri iki yıl sonra Bagnolo Barışı’yla kesinleşti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985137",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1409-01-01",
+  "b": "Reggio nell'Emilia Este hanedanına geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985137",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1409-01-01",
+  "b": "Şehri elinde tutan Ottobono Terzi 1409’da Rubiera’da öldürüldü ve Reggio III. Niccolò d’Este’ye geçti. Este yönetimi, 1512-1523 arasındaki papalık dönemi dışında, 1796’ya kadar sürdü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985138",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1384-01-01",
+  "b": "Floransa Arezzo’yu satın aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985138",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1384-01-01",
+  "b": "Fransız komutan Enguerrand de Coucy, ele geçirdiği Arezzo’yu 1384’te 40.000 altın florine Floransa’ya sattı. Şehir özerkliğini kesin olarak yitirdi; sonraki ayaklanmaları sonuç vermedi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985139",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1405-01-01",
+  "b": "Livorno Cenova’nın eline geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985139",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1405-01-01",
+  "b": "Pisa’nın çöküşü sırasında Livorno kalesi ile Porto Pisano 1405’te Cenova’nın denetimine girdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985140",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1421-01-01",
+  "b": "Floransa Livorno’yu Cenova’dan satın aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985140",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1421-01-01",
+  "b": "Cenova 1421’de Livorno’yu ve Porto Pisano’yu 100.000 altın florine Floransa’ya sattı. Floransa böylece denize açılan kendi limanına kavuştu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985141",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1528-01-01",
+  "b": "Cenova Savona’yı kesin olarak boyunduruğuna aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985141",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1528-01-01",
+  "b": "Andrea Doria 1528’de Cenova’yı aldıktan hemen sonra Savona’yı da ele geçirdi. Rakip limanın girişi dolduruldu, ortaçağ komünü sona erdi ve kentin eski çekirdeğine bir kale kuruldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985142",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1598-01-01",
+  "b": "İspanya Finale markizliğini satın aldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985142",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1598-01-01",
+  "b": "Son markiz Sforza Andrea Del Carretto 1598’de Finale’yi İspanya’ya sattı. Ligurya kıyısındaki bu liman, Milano’ya giden İspanyol birliklerinin iskelesi oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985143",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1631-01-01",
+  "b": "Pinerolo Fransa’ya geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985143",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1631-01-01",
+  "b": "Mantova Veraset Savaşı’nın sonunda Alpler’in İtalya tarafındaki Pinerolo kalesi 1631’de Fransa’nın oldu ve kuşaklar boyunca Fransız garnizonu barındırdı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985144",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1706-01-01",
+  "b": "Pinerolo Savoya’ya döndü",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985144",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1706-01-01",
+  "b": "Fransız egemenliğinin sona ermesiyle Pinerolo yeniden Savoya dükünün oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010148",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1484-08-07",
+  "b": "Savaşı bitiren barışla Este devleti, Po'nun kuzeyindeki verimli Polesine bölgesini Venedik'e bıraktı. Toprak kaybı devletin tahıl üretim kapasitesini kalıcı olarak düşürdü. Ferrara bundan sonra genişlemeyi bırakıp bataklık kurutmaya ve kültürel prestije yatırım yapacaktır. Rovigo böylece hukuken Venedik’in oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985150",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1027-05-31",
+  "b": "Trento ve Brixen piskoposlukları dünyevi beylik oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985150",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1027-05-31",
+  "b": "31 Mayıs 1027’de Trento ve Brixen (Bressanone) piskoposlarının hükümranlığı hukuken kuruldu. İmparatorluğa bağlı bu iki kilise beyliği 1803’e kadar yaşadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985151",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1077-04-03",
+  "b": "Aquileia patriği Friuli’nin hükümdarı oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985151",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1077-04-03",
+  "b": "1077’de Friuli’de Aquileia patriğinin yönettiği bir devlet kuruldu. Aquileia, Cividale ve Udine çevresindeki bu kilise devleti 1420’de Venedik’in fethine kadar sürdü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985152",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1399-09-06",
+  "b": "Siena yönetimini Gian Galeazzo Visconti’ye verdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985152",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1399-09-06",
+  "b": "Siena 1399’da, korunmak için yanaştığı Milano dükü Gian Galeazzo Visconti’ye senyörlüğünü verdi. Siena’ya bağlı Montalcino da onun yönetimine girdi; bu durum 1404’e kadar sürdü.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015669",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1859-06-11",
+  "b": "II. Bağımsızlık Savaşı'nda Avusturya ordusu geri çekilince Dük V. Francesco başkenti terk etti ve geçici hükümet kuruldu; ertesi yıl halkoylamasıyla Sardinya-Piyemonte'ye katılım onaylandı. Este ailesinin Modena'da 1288'de başlayan, 1306-1336 arasında kesintiye uğrayan hâkimiyeti böylece bitti. Aile, İtalya dışında hânedan unvanını taşımayı sürdürdü. Bu değişim Reggio nell'Emilia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985160",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1806-06-06",
+  "b": "Napolyon Pontecorvo’ya el koydu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985160",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1806-06-06",
+  "b": "Napolyon, Napoli Krallığı’nın içindeki Papalık toprağı Pontecorvo’ya 6 Haziran 1806’da el koydu ve burayı Mareşal Bernadotte’a prenslik olarak verdi. Bernadotte 1810’da İsveç’e gidince şehir Fransa’ya katıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-985161",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1860-12-07",
+  "b": "Pontecorvo halkoylamasıyla İtalya’ya katıldı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-985161",
+  "dosya": "data/kronoloji_sinir_italya_1115b.js",
+  "t": "1860-12-07",
+  "b": "Pontecorvo halkı Eylül 1860’ta papalık görevlilerini kovdu; papalık askerleri şehri kısa süre geri aldı. 7 Aralık’ta yeni bir ayaklanma ve halkoylamasıyla Pontecorvo İtalya’ya katıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-940663",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1687-07-24",
+  "b": "Patras zaferinden sonra Osmanlılar Mistra'dan çekilmeye başladı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-940646",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1420-06-06",
+  "b": "Tristano Savorgnan 6 Haziran 1420'de Venedik adına Udine'ye zaferle girdi; Gemona 5 Temmuz'da, Venzone 15'inde, San Daniele ve Carnia 16'sında, Marano ve Monfalcone 18 Temmuz'da teslim oldu. Eski patriklik merkezi Aquileia ile Cividale de aynı yıl Venedik’e geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-940648",
+  "dosya": "data/kronoloji_sinir_komsu.js",
+  "t": "1814-04-16",
+  "b": "16 Nisan 1814'te Eugène de Beauharnais Avusturya ile ilk mütarekeyi imzaladı; Avusturyalılar Palmanova, Osoppo, Venedik ve Legnago kalelerini teslim alacaktı ve İtalya Krallığı'nın Veneto'su Avusturya'ya geçti. Bu değişim Vicenza, Treviso, Rovigo ve Reggio nell'Emilia şehirlerini de kapsadı. Bu değişim Chioggia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-951047",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1814-04-16",
+  "b": "İtalya Krallığı dağıldı: Urbino ve Ancona’yı Murat’ın Napoli birlikleri tuttu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-951047",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1814-04-16",
+  "b": "Napolyon’un krallığı nisanda çökünce Urbino sahipsiz kaldı. Napoli kralı Joachim Murat Marche’yi, Ancona ile birlikte, askerleriyle elinde tuttu ve bir yıl sonra İtalya’yı birleştirme çağrısını buradan yaptı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-966101",
+  "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+  "t": "1801-08-12",
+  "b": "Fransa'nın işgal ettiği Toskana, Bourbon-Parma hanedanına Etrurya Krallığı olarak verildi. Yeni kral 12 Ağustos 1801'de başkente girdi. Bu değişim Arezzo, Livorno ve Montalcino şehirlerini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015713",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1860-10-21",
+  "b": "21 Ekim 1860 plebisitinde Napoli kıta eyaletleri 1.302.064 evet, 10.312 hayır oyuyla Vittorio Emanuele II'nin egemenliği altında birleşmeyi kabul etti (Salerno ve Melfi bu eyaletlerdedir). Sonuç 7 Kasım'da resmen kabul edildi, ilhak kararnamesi 17 Aralık 1860'ta çıktı. Halkoylaması Napoli ve Sicilya'da yapıldı; İki Sicilya Sardinya-Piyemonte Krallığı'na (yakında İtalya Krallığı'na) katıldı ve Garibaldi fethettiği toprakları resmen Kral II. Vittorio Emanuele'ye devretti. Bu olayda ilgili yerleşimler: Melfi, Salerno. Abruzzo’nun merkezi L’Aquila da bu oylamayla katıldı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018454",
+  "dosya": "data/kronoloji_sinir_nokta2.js",
+  "t": "1945-04-28",
+  "b": "25 Nisan 1945 genel ayaklanma sonrası RSI çözüldü; Mussolini 28 Nisan'da Clara Petacci ile birlikte partizanlarca idam edildi, Alman kuvvetleri 29 Nisan'da Caserta'da teslim oldu (2 Mayıs'ta yürürlük), RSI savunma bakanı Graziani 1 Mayıs'ta kalan güçlere silah bırakmayı emretti. Bu olayda ilgili yerleşimler: Salo. Salò Cumhuriyeti'nin çöküşüyle Milano, Torino, Cenova, Venedik, Verona, Bolonya ve öteki kuzey İtalya şehirleri İtalya'ya döndü. Bu değişim Vicenza, Treviso, Rovigo, Reggio nell'Emilia, Savona, La Spezia, Finale Ligure ve Pinerolo şehirlerini de kapsadı. Bu değişim Chioggia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-007676",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1282-03-30",
+  "b": "Sicilya Akşamı: ada Anjou yönetiminden çıktı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-007676",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1282-03-30",
+  "b": "Palermo’da 30 Mart 1282’de başlayan ayaklanma bütün adaya yayıldı ve Sicilya Krallığı’nın Anjou yönetimi sona erdi. Mazara del Vallo ile Taormina da öteki Sicilya şehirleri gibi krallıktan ayrıldı; ada 30 Ağustos’ta Aragon kralı III. Pere’yi karşıladı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014804",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1816-12-08",
+  "b": "Sicilya adası Napoli ile birleşti: İki Sicilya Krallığı kuruldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014804",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1816-12-08",
+  "b": "I. Ferdinando 8 Aralık 1816’da Sicilya anayasasını kaldırdı ve İki Sicilya Kralı unvanını aldı; adanın ayrı krallığı sona erdi. Palermo, Messina, Katanya, Sirakuza, Trapani, Agrigento, Gela, Lentini, Taormina, Mazara del Vallo, Misilmeri ve Pantelerya Napoli ile tek krallıkta birleşti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013305",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1720-08-02",
+  "b": "Saluzzo Sardinya-Piyemonte Krallığı’nın parçası oldu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-013305",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1720-08-02",
+  "b": "Savoya dükü II. Vittorio Amedeo 1720’de Sardinya kralı oldu. Hanedanın elindeki Saluzzo el değiştirmedi; yalnız bağlı olduğu devletin adı ve unvanı değişti. Bu değişim Pinerolo şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015734",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1861-03-17",
+  "b": "Saluzzo ve Taormina İtalya Krallığı’na girdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-015734",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1861-03-17",
+  "b": "17 Mart 1861’de İtalya Krallığı ilan edildi. Piyemonte’deki Saluzzo ile Sicilya’daki Taormina, Sardinya-Piyemonte’nin öteki şehirleriyle birlikte yeni krallığın parçası oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015692",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1860-04-09",
+  "b": "Taormina Burbon yönetimine karşı ayaklandı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-015692",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1860-04-09",
+  "b": "Taormina 9 Nisan 1860’ta Burbon yönetiminden ayrıldı. Ada o yılın ekim ayındaki halkoylamasıyla Sardinya-Piyemonte’ye, 1861’de İtalya Krallığı’na katılacaktı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015679",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1859-06-04",
+  "b": "Legnano Avusturya’dan Sardinya-Piyemonte’ye geçti",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-015679",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1859-06-04",
+  "b": "Magenta Savaşı’ndan sonra Avusturya ordusu Lombardiya’yı boşalttı; Milano’nun kuzeybatısındaki Legnano Sardinya-Piyemonte yönetimine girdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015735",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1861-03-17",
+  "b": "Legnano İtalya Krallığı’na girdi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-015735",
+  "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+  "t": "1861-03-17",
+  "b": "17 Mart 1861’de ilan edilen İtalya Krallığı, Sardinya-Piyemonte’nin yerini aldı; Legnano da yeni krallığın şehri oldu.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008629",
+  "dosya": "data/olaylar_ek.js",
+  "t": "1366-08-01",
+  "b": "Gelibolu'nun kaybı (Savoya Haçlı seferi)",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014323",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1797-10-17",
+  "b": "Napolyon Bonapart ile Avusturya temsilcisi Kont Cobenzl arasında 17 Ekim 1797'de imzalanan Campo Formio Antlaşması, bin yıllık Venedik Cumhuriyeti'ni resmen ortadan kaldırdı ve topraklarını paylaştırdı: Adige nehrinin doğusu, İstria ve Dalmaçya kıyısı (Split, Zadar, Şibenik, Kotor dahil) Avusturya'ya bırakıldı, İyon Adaları (Korfu, Kefalonya, Zakynthos, Lefkada, Preveze ve Parga dahil Venedik'in Arnavutluk-Mora kıyısındaki üsleri) ise Fransa'ya geçti. Avusturya ayrıca Alçak Ülkeler'deki (bugünkü Belçika) topraklarını Fransa'ya bıraktı. Habsburg'un ağırlığı böylece Batı Avrupa'dan Adriyatik'e ve Tuna'ya kaydı. Bu değişim Vicenza, Treviso ve Rovigo şehirlerini de kapsadı. Bu değişim Chioggia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-015732",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1861-03-17",
+  "b": "İtalyan parlamentosunun Torino'da yaptığı ilk oturumda 17 Mart 1861'de İtalya Krallığı resmen ilân edildi ve Sardinya-Piyemonte kralı II. Vittorio Emanuele, birleşik İtalya'nın ilk kralı oldu. Yeni krallık, önceki yıl halk oylamalarıyla katılan Toskana, Emilia-Romagna, Napoli ve Sicilya (İki Sicilya) topraklarını Sardinya Krallığı ile birleştiriyordu; Roma (Papalık Devleti) ve Venedik (Avusturya) henüz dışarıda kalıyordu — onlar sırasıyla 1870 ve 1866'da katılacaktır. Bu değişim Reggio nell'Emilia, Arezzo, Livorno, Savona, La Spezia, Finale Ligure, Pinerolo ve Montalcino şehirlerini de kapsadı. Bu değişim Pontecorvo şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014314",
+  "dosya": "data/olaylar_ek16.js",
+  "t": "1797-06-14",
+  "b": "İtalya seferindeki Napolyon'un baskısıyla Cenova'nın 1576 anayasası kaldırıldı; doge ve Altın Kitap soyluluğu ilga edildi. 14 Haziran 1797'de yeni demokratik hükümet kuruldu ve cumhuriyet Ligurya adını aldı. Yedi yüzyıllık Cenova Cumhuriyeti böylece sona erdi; devlet fiilen Fransa'nın uydularından biri oldu. Venedik'ten yalnız bir ay sonra İtalya'nın iki büyük deniz cumhuriyeti aynı elden yıkılmış oldu. Ligurya 1805'te doğrudan Fransa'ya ilhak edilecek, Cenova 1815'te Sardinya-Piyemonte Krallığı'na geçecekti. Bu değişim Savona, La Spezia ve Finale Ligure şehirlerini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010903",
+  "dosya": "data/olaylar_ek2.js",
+  "t": "1532-04-27",
+  "b": "Papa VII. Clemens'in baskısıyla Floransa'nın yönetici komisyonu (Balìa) yeni bir anayasa kabul etti; beş asırlık cumhuriyet rejimi kalkıp Alessandro de' Medici kalıtsal dük ilan edildi ve 1 Mayıs'ta fiilen tahta çıktı. Floransa böylece bağımsız bir şehir cumhuriyetinden Medici hanedanının kalıtsal dükalığına dönüştü. Bu değişim Arezzo ve Livorno şehirlerini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-013308",
+  "dosya": "data/olaylar_ek20.js",
+  "t": "1720-09-02",
+  "b": "Sardinya İspanya'dan Savoya hânedanına geçti — Sardinya Krallığı doğdu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-013308",
+  "dosya": "data/olaylar_ek20.js",
+  "t": "1720-09-02",
+  "b": "İspanya Veraset Savaşı'nı kapatan düzenlemelerin son halkasında Sardinya adası İspanya'dan alınarak Savoya hânedanına verildi; Savoya dükü karşılığında Sicilya'yı bıraktı ve Sardinya Kralı unvanını aldı. Cagliari ve Sassari böylece iki yüzyıllık İspanyol idaresinden çıktı. Doğan Sardinya Krallığı, bir buçuk asır sonra İtalyan birliğini kuracak devletin çekirdeğidir — yani 1870'te Roma'ya giren İtalya Krallığı'nın kökü buraya iner.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-008508",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1354-03-02",
+  "b": "1349-1352 yılları arasında Kantakuzenos'un müttefiki sıfatıyla civarını tanıdıkları Gelibolu'yu Osmanlılar 1354'te ele geçirdiler; şehrin surlarını yıkan büyük deprem fırsatı doğurmuştu. Çimpe'deki dar köprübaşı böylece Boğaz'ın Rumeli yakasında gerçek bir üsse dönüştü ve Trakya'ya açılan kapı ardına kadar aralandı. Gelibolu 1366'da Savoya Haçlı seferiyle elden çıkacak, ancak 1376'daki ikinci fetihle kesin olarak Osmanlı hâkimiyetine girecekti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009770",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1456-01-24",
+  "b": "Meriç nehrinin denize döküldüğü yerdeki Enez, seksen yıldan uzun süredir burayı elinde tutan Ceneviz asıllı Gattilusio ailesinden alındı; buraya bağlı Semadirek adası da aynı harekâtta ele geçirildi. Enez'in düşmesiyle Batı Trakya kıyı şeridi Selanik'ten Gelibolu'ya kadar kesintisiz Osmanlı toprağı hâline geldi. Gattilusiolar bir devlet değil, Cenova himayesindeki bir hânedandı; kuzey Ege'deki Ceneviz aile beyliklerinin tasfiyesi böyle başladı. Ailenin elinde Midilli kaldı; o da altı yıl sonra alınacaktı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-930203",
+  "dosya": "data/olaylar_ek6.js",
+  "t": "1814-04-26",
+  "b": "Fransız birliklerinin çekilmesinin ardından İngiliz komutanı Bentinck eski Cenova Cumhuriyeti'ni geçici hükümetle yeniden kurdu. Bu değişim Savona, La Spezia ve Finale Ligure şehirlerini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-930204",
+  "dosya": "data/olaylar_ek6.js",
+  "t": "1815-01-07",
+  "b": "Viyana'da alınan karar üzerine geçici Cenova hükümeti 26 Aralık 1814'te protestoyla çekildi; şehri elinde tutan İngiliz komutan Dalrymple yönetimi 7 Ocak 1815'te Sardinya Krallığı'na devretti. Bu değişim Savona, La Spezia ve Finale Ligure şehirlerini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014299",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1796-12-27",
+  "b": "Reggio kongresinde Modena, Reggio, Bologna ve Ferrara birleşip Cispadan Cumhuriyeti'ni ilan etti; Este dükalığı fiilen sona erdi. Bu değişim Reggio nell'Emilia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014313",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1797-05-12",
+  "b": "Napolyon'un baskısıyla Büyük Konsey 12 Mayıs 1797'de kendini feshetti, Doge Manin istifa etti; Fransız işgali başladı, Veneto'nun sonraki kaderi Campo Formio'da belirlendi. Bu değişim Vicenza, Treviso ve Rovigo şehirlerini de kapsadı. Bu değişim Chioggia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014320",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1797-07-09",
+  "b": "Napolyon'un fethettiği Lombardiya, Mantova, Bergamo, Brescia, Cispadan Cumhuriyeti (Modena, Reggio, Bologna, Ferrara) ve Romagna tek devlette birleşti. Bu değişim Reggio nell'Emilia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014357",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1798-12-09",
+  "b": "Savoya hanedanı Aralık 1798'de anakara Piyemonte'yi bırakıp Sardinya adasına çekildi, Torino Fransız denetimine girdi (resmî ilhak 11 Eylül 1802).",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014376",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1799-04-27",
+  "b": "Cassano Muharebesi'nin ardından Avusturya-Rus kuvvetleri Lombardiya'ya girdi; Cisalpin Cumhuriyeti çöktü. Ferrara 22 Mayıs’ta Avusturya’nın eline geçti.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014393",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1800-06-04",
+  "b": "Napolyon Milano'da Cisalpin Cumhuriyeti'ni yeniden kurdu. Modena 25 Haziran'da cumhuriyete döndü. Bu değişim Reggio nell'Emilia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014432",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1802-10-09",
+  "b": "Aranjuez Antlaşması'yla (1801) dükalığı Fransa'ya devreden Ferdinando 9 Ekim 1802'de öldü; Parma ve Piacenza Fransız idaresine girdi (resmî ilhak 1808). Guastalla ise Kuzey İtalya’daki cumhuriyete bağlandı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014487",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1805-06-04",
+  "b": "Ligurya Senatosu 25 Mayıs 1805'te ilhakı onayladı; Napolyon 4 Haziran 1805'te kabul etti, Ligurya Cumhuriyeti sona erdi. Bu değişim Savona, La Spezia ve Finale Ligure şehirlerini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010900",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1532-09-20",
+  "b": "Papa VII. Clemens’in birlikleri 20 Eylül 1532’de Ancona’yı baskınla ele geçirdi. Komün özgürlüğü sona erdi, şehir doğrudan Papalık yönetimine girdi.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-018292",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1943-09-23",
+  "b": "Almanların kurtardığı Mussolini, kuzey ve orta İtalya'yı kapsayan İtalyan Sosyal Cumhuriyeti'ni (Salò) Alman askerî denetiminde kurdu; Krallık ve Badoglio hükûmeti güneyde kaldı. Salò Cumhuriyeti'nin kuruluşuyla Venedik, Torino, Cenova, Verona, Bolonya ve öteki kuzey İtalya şehirleri İtalyan Sosyal Cumhuriyeti'ne geçti. Bu değişim Vicenza, Treviso, Rovigo, Reggio nell'Emilia, Savona, La Spezia, Finale Ligure ve Pinerolo şehirlerini de kapsadı. Bu değişim Chioggia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-010984",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1536-05-21",
+  "b": "Cenevre Reformu oyladı: piskopos ve Savoya hâkimiyeti sona erdi, Cenevre Cumhuriyeti doğdu",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014505",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1805-12-26",
+  "b": "Avusturya, eski Venedik topraklarını (Veneto, Friuli, Istria, Dalmaçya) Napolyon'un İtalya Krallığı'na bıraktı. Bu değişim Vicenza, Treviso ve Rovigo şehirlerini de kapsadı. Bu değişim Chioggia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014563",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1807-12-10",
+  "b": "Napolyon Etrurya Krallığı'nı feshetti; naip kraliçe Floransa'dan ayrıldı, Toskana 1808'de Arno, Ombrone ve Méditerranée departmanları olarak Fransa'ya katıldı. Bu değişim Arezzo, Livorno ve Montalcino şehirlerini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014728",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1814-04-11",
+  "b": "Fontainebleau: Parma, Piacenza ve Guastalla Marie-Louise'e verildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014736",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1814-05-20",
+  "b": "Vittorio Emanuele I Torino'ya döndü: Savoya hanedanı restore edildi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-014736",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1814-05-20",
+  "b": "Piyemonte'nin Fransız yönetimi sona erdi; I. Vittorio Emanuele Sardinya'dan Torino'ya dönüp 1770 anayasasını yeniden yürürlüğe koydu. Bu değişim Pinerolo şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014745",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1814-07-15",
+  "b": "Napolyon'un İtalya Krallığı dağılınca Modena ve Reggio Dükalığı Habsburg-Este hanedanına (IV. Francesco) iade edildi. Bu değişim Reggio nell'Emilia şehrini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-991007",
+  "dosya": "data/olaylar_napolyon_italya_1028.js",
+  "t": "1814-05-01",
+  "b": "Napoli birliklerinin Şubat 1814'te girmesiyle Fransız yönetimi sona eren Toskana'da, Rospigliosi 1 Mayıs'ta Palazzo Vecchio'da III. Ferdinando adına yönetimi devraldı. Büyük Dük Floransa'ya Eylül'de döndü. Bu değişim Arezzo, Livorno ve Montalcino şehirlerini de kapsadı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-004399",
+  "dosya": "data/olaylar_ortacag_bati_avrupa.js",
+  "t": "1032-01-01",
+  "b": "Burgonya (Jura Burgonyası/Arles) Krallığı'nın son kralı III. Rudolph (993-1032) mirasçısız ölürken topraklarını imparator II. Conrad'a bıraktı. Bu miras, 13. yüzyıldan sonra Arles Krallığı diye anılan, Jura'dan Aar'a uzanan bugünkü İsviçre'nin bir kısmı ile Franche-Comté, Lyonnais, Dauphiné, Savoya ve Provence'ı içeren imparatorluk haklarının kaynağıdır. 888'den beri krallığın otoritesi Besançon, Basel, Lausanne, Cenevre ve Sion piskoposluklarında tanınmıştı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-004400",
+  "dosya": "data/olaylar_ortacag_bati_avrupa.js",
+  "t": "1032-01-01",
+  "b": "Burgonya (Jura Burgonyası/Arles) Krallığı'nın son kralı III. Rudolph (993-1032) mirasçısız ölürken topraklarını imparator II. Conrad'a bıraktı. Bu miras, 13. yüzyıldan sonra Arles Krallığı diye anılan, Jura'dan Aar'a uzanan bugünkü İsviçre'nin bir kısmı ile Franche-Comté, Lyonnais, Dauphiné, Savoya ve Provence'ı içeren imparatorluk haklarının kaynağıdır. 888'den beri krallığın otoritesi Besançon, Basel, Lausanne, Cenevre ve Sion piskoposluklarında tanınmıştı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-004401",
+  "dosya": "data/olaylar_ortacag_bati_avrupa.js",
+  "t": "1032-01-01",
+  "b": "Burgonya (Jura Burgonyası/Arles) Krallığı'nın son kralı III. Rudolph (993-1032) mirasçısız ölürken topraklarını imparator II. Conrad'a bıraktı. Bu miras, 13. yüzyıldan sonra Arles Krallığı diye anılan, Jura'dan Aar'a uzanan bugünkü İsviçre'nin bir kısmı ile Franche-Comté, Lyonnais, Dauphiné, Savoya ve Provence'ı içeren imparatorluk haklarının kaynağıdır. 888'den beri krallığın otoritesi Besançon, Basel, Lausanne, Cenevre ve Sion piskoposluklarında tanınmıştı.",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-014217",
+  "dosya": "data/olaylar_p0057.js",
+  "t": "1793-01-31",
+  "b": "Savoya'nın Kasım 1792'de katılmasından sonra Fransız Ulusal Konvansiyonu, Sardinya Krallığı'na ait Nice Kontluğu'nun Fransa'ya katılmasını 31 Ocak 1793'te onayladı; bölge Alpes-Maritimes departmanı oldu. Nice, Napolyon'un yenilgisinden sonra 30 Mayıs 1814 tarihli I. Paris Antlaşması'yla Sardinya'ya geri döndü.",
+  "alan": "d"
+ }
+]

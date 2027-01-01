@@ -286,7 +286,7 @@ window.OLAYLAR_P0057 = [
   gun:"31 Ocak 1793",
   ic_not_gun:"Gün Digithèque MJP d1793nice (Archives parlementaires): Konvansiyon katılmayı 31 Ocak 1793'te onayladı; Alpes-Maritimes departmanı 4 Şubat 1793 kararnamesiyle kuruldu. Dönüş: I. Paris Antlaşması 30 Mayıs 1814 (MJP traites/1814paris). TDV bu coğrafyayı kapsamıyor. KUTU-C-1014.",
   yer:"Nice", yer_id:"Nice", kisiler:"",
-  d:"Savoy'un Kasım 1792'de katılmasından sonra Fransız Ulusal Konvansiyonu, Sardinya Krallığı'na ait Nice Kontluğu'nun Fransa'ya katılmasını 31 Ocak 1793'te onayladı; bölge Alpes-Maritimes departmanı oldu. Nice, Napolyon'un yenilgisinden sonra 30 Mayıs 1814 tarihli I. Paris Antlaşması'yla Sardinya'ya geri döndü.",
+  d:"Savoya'nın Kasım 1792'de katılmasından sonra Fransız Ulusal Konvansiyonu, Sardinya Krallığı'na ait Nice Kontluğu'nun Fransa'ya katılmasını 31 Ocak 1793'te onayladı; bölge Alpes-Maritimes departmanı oldu. Nice, Napolyon'un yenilgisinden sonra 30 Mayıs 1814 tarihli I. Paris Antlaşması'yla Sardinya'ya geri döndü.",
   kaynak:"Digithèque MJP (d1793nice, traites/1814paris)" },
 
 { taraflar: ["osmanli"], kimlik:"m-017693","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"ic", t:"1922-04-29", k:"kazanc", etiket:["kurtulus","isgal","konu-askeri"],

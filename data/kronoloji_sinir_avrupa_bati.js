@@ -89,15 +89,15 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"Loire-Atlantique Departman Arşivleri 'Édit d'union 1532' (asıl belge: Archives nationales AE/II/587) · Édit d'Union metni: «Lettres patentes d'août 1532»" },
 
 { kimlik:"m-010980","toprak":true,  odak_yer:["Bern"], t:"1536-01-22", devlet:"isvicre", devletler:["isvicre","savoya"], sinir_id:"dg5-sa-ch-1",
-  b:"Bern'in Savoy'a ait Vaud'yu fethi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+  b:"Bern'in Savoya'ya ait Vaud'yu fethi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["konu-siyasi","isvicre","savoya"],
-  d:"Bern 22 Ocak 1536'da Savoy'a ait Vaud'ya sefer başlattı; 26 Şubat'a kadar Moudon, Nyon, Gex, Morges, Orbe ve Yverdon alındı, Cenevre kuşatması kaldırıldı. 20 Mart – 21 Nisan arasındaki ikinci seferde Chillon ve Lausanne düştü. Vaud Bern'e geçti; bazı bölgeler Bern ile Fribourg arasında paylaşıldı.",
+  d:"Bern 22 Ocak 1536'da Savoya'ya ait Vaud'ya sefer başlattı; 26 Şubat'a kadar Moudon, Nyon, Gex, Morges, Orbe ve Yverdon alındı, Cenevre kuşatması kaldırıldı. 20 Mart – 21 Nisan arasındaki ikinci seferde Chillon ve Lausanne düştü. Vaud Bern'e geçti; bazı bölgeler Bern ile Fribourg arasında paylaşıldı.",
   kaynak:"Historisches Lexikon der Schweiz 'Nägeli, Hans Franz' ve 'Waadt'" },
 
 { kimlik:"m-011425","toprak":true,  odak_yer:["Chambéry"], t:"1564-10-30", devlet:"isvicre", devletler:["isvicre","savoya"], sinir_id:"dg5-sa-ch-1",
-  b:"Lausanne Antlaşması — Savoy Vaud'dan vazgeçti, Gex ve Chablais geri verildi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+  b:"Lausanne Antlaşması — Savoya Vaud'dan vazgeçti, Gex ve Chablais geri verildi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["antlasma","konu-siyasi","isvicre","savoya"],
-  d:"Bern ile Savoy Dükü arasında Lausanne'da imzalanan antlaşmayla dük Vaud'dan kesin olarak vazgeçti. Karşılığında Gex, Chablais, Ternier ve Gaillard'ın 1 Mart 1565'te Savoy'a geri verilmesi kararlaştırıldı; Bern bu toprakları fiilen ancak Ağustos 1567'de boşalttı. Böylece 1536’dan beri Bern’in tuttuğu Lozan da hukuken Savoya’dan çıktı.",
+  d:"Bern ile Savoya Dükü arasında Lausanne'da imzalanan antlaşmayla dük Vaud'dan kesin olarak vazgeçti. Karşılığında Gex, Chablais, Ternier ve Gaillard'ın 1 Mart 1565'te Savoya'ya geri verilmesi kararlaştırıldı; Bern bu toprakları fiilen ancak Ağustos 1567'de boşalttı. Böylece 1536’dan beri Bern’in tuttuğu Lozan da hukuken Savoya’dan çıktı.",
   kaynak:"Historisches Lexikon der Schweiz 'Lausanner Vertrag'" },
 
 { kimlik:"m-011522","toprak":true,  t:"1570-12-13", devlet:"danimarka", devletler:["danimarka","isvec"], sinir_id:"dg6-dk-se-1751-oncesi",
@@ -158,7 +158,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-013718","toprak":true,  t:"1760-03-24", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","fransa"], sinir_id:"dg5-sa-fr-2",
   b:"Torino Antlaşması — Fransa ile Sardinya arasındaki sınırın düzenlenmesi", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"Torino",
   etiket:["sinir","antlasma","konu-siyasi","sardinya-piyemonte","fransa"],
-  d:"Fransa ile Sardinya Krallığı, Savoy ve Nice kontluğu boyunca uzanan ortak sınırlarını Torino'da imzalanan antlaşmayla düzenledi. Bu hat 1792'de Savoy'un Fransa'ya katılmasına kadar sürdü.", ic_not_d:"LAB-3112 d’den taşındı: sürdü; koordinatı haritada yoktur.",
+  d:"Fransa ile Sardinya Krallığı, Savoya ve Nice kontluğu boyunca uzanan ortak sınırlarını Torino'da imzalanan antlaşmayla düzenledi. Bu hat 1792'de Savoya'nın Fransa'ya katılmasına kadar sürdü.", ic_not_d:"LAB-3112 d’den taşındı: sürdü; koordinatı haritada yoktur.",
   kaynak:"Torino Antlaşması 1760 metni (Digithèque MJP, 1760turin; Wenck derlemesi) · BnF katalog kaydı" },
 
 { kimlik:"m-013778","toprak":true,  odak_yer:["Nancy"], ic_not_odak:"ODAK-3112: Lorraine'in merkezi Nancy", t:"1766-02-23", devlet:"fransa", devletler:["fransa","almanya"], sinir_id:"dg5-fr-de-1",
@@ -168,9 +168,9 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"Musée Lorrain (Nancy)" },
 
 { kimlik:"m-014205","toprak":true,  odak_yer:["Cenevre"], t:"1792-11-27", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","sardinya-piyemonte"], sinir_id:"dg5-sa-ch-3",
-  b:"Savoy'un Fransa'ya katılması — Cenevre ve Valais ile sınırlar Fransız oldu", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+  b:"Savoya'nın Fransa'ya katılması — Cenevre ve Valais ile sınırlar Fransız oldu", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","sardinya-piyemonte","isvicre"],
-  d:"Ulusal Konvansiyon Savoy'un Fransa'ya katılması kararını kabul etti; Nice'in katılması 31 Ocak 1793'te onaylandı. Savoy'un Cenevre ve Valais ile sınırları böylece Fransa'nın sınırı oldu. Cenevre 26 Nisan 1798'de, Valais 12 Kasım 1810'da Fransa'ya katıldı; 1815 Viyana düzenlemesi Savoy'u Sardinya'ya geri verdi.",
+  d:"Ulusal Konvansiyon Savoya'nın Fransa'ya katılması kararını kabul etti; Nice'in katılması 31 Ocak 1793'te onaylandı. Savoya'nın Cenevre ve Valais ile sınırları böylece Fransa'nın sınırı oldu. Cenevre 26 Nisan 1798'de, Valais 12 Kasım 1810'da Fransa'ya katıldı; 1815 Viyana düzenlemesi Savoya'yı Sardinya'ya geri verdi.",
   kaynak:"Digithèque MJP (d1792savoie, d1793nice — Archives parlementaires) · HLS 'Genf (Kanton)', 'Wallis'" },
 
 { kimlik:"m-014266","toprak":true,  odak_yer:["Brüksel"], ic_not_odak:"ODAK-3112: ilhak edilen Avusturya Hollandası'nın merkezi", t:"1795-10-01", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","habsburg"], sinir_id:"dg5-guneyhol-fr-3",
@@ -203,7 +203,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014633","toprak":true,  odak_yer:["Sion (Sitten)"], ic_not_odak:"ODAK-3112: Valais'nin merkezi", t:"1810-11-12", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"dg5-sa-ch-3",
   b:"Valais'nin Simplon departmanı olarak Fransa'ya katılması", tur:"toprak-kazanc", onem:2, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","konu-siyasi","fransa-cumhuriyet","isvicre"],
-  d:"Valais, Simplon departmanı adıyla Fransa'ya katıldı ve Aralık 1813'e kadar Fransız kaldı. Savoy ile Valais arasındaki sınır bu dönemde bir Fransız iç sınırıydı; Valais 1815'te İsviçre Konfederasyonu'na katıldı.",
+  d:"Valais, Simplon departmanı adıyla Fransa'ya katıldı ve Aralık 1813'e kadar Fransız kaldı. Savoya ile Valais arasındaki sınır bu dönemde bir Fransız iç sınırıydı; Valais 1815'te İsviçre Konfederasyonu'na katıldı.",
   kaynak:"HLS 'Wallis'" },
 
 { kimlik:"m-014739","toprak":true,  t:"1814-05-30", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","isvicre"], sinir_id:"d1923-fr-ch",
@@ -220,13 +220,13 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
 { kimlik:"m-014791","toprak":true,  odak_yer:["Paris"], t:"1815-11-20", devlet:"fransa-cumhuriyet", devletler:["fransa-cumhuriyet","almanya"], sinir_id:"dg4-fr-de-1815",
   b:"İkinci Paris Antlaşması — Fransa'nın doğu sınırı 1790 hattına yakın biçimde daraltıldı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","fransa-cumhuriyet","almanya","sardinya-piyemonte"],
-  d:"Waterloo'dan sonra imzalanan İkinci Paris Antlaşması, 1814 Birinci Paris Antlaşması'nın çizdiği Fransa sınırını yeniden düzenledi; 1814'te Fransa'ya bırakılan Savoy kısmı da bu düzenlemenin konusuydu. Bu antlaşmayla Chambéry (Savoie) Sardinya'ya geri verildi.", ic_not_d:"Waterloo'dan sonra imzalanan İkinci Paris Antlaşması, 1814 Birinci Paris Antlaşması'nın çizdiği Fransa sınırını yeniden düzenledi; 1814'te Fransa'ya bırakılan Savoy kısmı da bu düzenlemenin konusuydu. Bu hattın 1870'e kadar aynen sürüp sürmediğini açıkça söyleyen bir kaynak bulunamadı; haritada 1815-1871 Fransa–Almanya hattı bu yüzden çizilmiyor.",
+  d:"Waterloo'dan sonra imzalanan İkinci Paris Antlaşması, 1814 Birinci Paris Antlaşması'nın çizdiği Fransa sınırını yeniden düzenledi; 1814'te Fransa'ya bırakılan Savoya kısmı da bu düzenlemenin konusuydu. Bu antlaşmayla Chambéry (Savoie) Sardinya'ya geri verildi.", ic_not_d:"Waterloo'dan sonra imzalanan İkinci Paris Antlaşması, 1814 Birinci Paris Antlaşması'nın çizdiği Fransa sınırını yeniden düzenledi; 1814'te Fransa'ya bırakılan Savoy kısmı da bu düzenlemenin konusuydu. Bu hattın 1870'e kadar aynen sürüp sürmediğini açıkça söyleyen bir kaynak bulunamadı; haritada 1815-1871 Fransa–Almanya hattı bu yüzden çizilmiyor.",
   kaynak:"HLS 'Pariser Frieden' (30 Mayıs 1814 ve 20 Kasım 1815) · IBS No. 12 (1814'te Savoy'un bir kısmı Fransa'ya) · Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): İkinci Paris Antlaşması 20 Kasım 1815, md. 1 §4 — Digithèque MJP https://mjp.univ-perp.fr/traites/1815paris.htm" },
 
 { kimlik:"m-014799","toprak":true,  odak_yer:["Cenevre","Torino"], t:"1816-03-16", devlet:"isvicre", devletler:["isvicre","sardinya-piyemonte"], sinir_id:"dg4-sa-ch-cenevre",
-  b:"Torino Antlaşması — Savoy'dan Cenevre'ye bırakılan komünler ve Cenevre–Savoy sınırı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
+  b:"Torino Antlaşması — Savoya'dan Cenevre'ye bırakılan komünler ve Cenevre–Savoya sınırı", tur:"antlasma", onem:2, dunya:1, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","isvicre","sardinya-piyemonte"],
-  d:"Viyana Kongresi Nihaî Senedi'nin LXXX. maddesi Savoy'a ait bazı komünleri İsviçre'ye katılan Cenevre'ye bırakmıştı. Sardinya ile İsviçre Torino'da bu devri uygulayan antlaşmayı imzaladı ve Cenevre'nin güney sınırını çizdi. Bu hat 1860'ta Savoy'un Fransa'ya geçmesiyle Fransa–İsviçre sınırı oldu.",
+  d:"Viyana Kongresi Nihaî Senedi'nin LXXX. maddesi Savoya'ya ait bazı komünleri İsviçre'ye katılan Cenevre'ye bırakmıştı. Sardinya ile İsviçre Torino'da bu devri uygulayan antlaşmayı imzaladı ve Cenevre'nin güney sınırını çizdi. Bu hat 1860'ta Savoya'nın Fransa'ya geçmesiyle Fransa–İsviçre sınırı oldu.",
   kaynak:"IBS No. 12 Italy–Switzerland (Viyana md. LXXX) · Historisches Lexikon der Schweiz 'Savoyen' (Torino 1816)" },
 
 { kimlik:"m-014801","toprak":true,  odak_yer:["Hollanda","Aachen"], t:"1816-06-26", devlet:"hollanda", devletler:["hollanda","almanya"], sinir_id:"dg4-nl-de-belcika-dogu",
@@ -266,9 +266,9 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"Bermejo García vd., Ceuta y Melilla, frontera terrestre (Observatorio de Ceuta y Melilla, 2020)" },
 
 { kimlik:"m-015731","toprak":true,  odak_yer:["Torino","Nice"], t:"1861-03-07", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","fransa-cumhuriyet"], sinir_id:"dg4-sa-fr-1861",
-  b:"Torino sınır sözleşmesi — Savoy ve Nice'in devrinden sonra Fransa–Sardinya sınırı çizildi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
+  b:"Torino sınır sözleşmesi — Savoya ve Nice'in devrinden sonra Fransa–Sardinya sınırı çizildi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["sinir","antlasma","konu-siyasi","sardinya-piyemonte","fransa-cumhuriyet","italya"],
-  d:"1860 Torino Antlaşması'nın öngördüğü karma komisyon, Savoy ve Nice'in Fransa'ya geçmesinden sonraki sınırı Torino'da imzalanan sözleşmeyle belirledi. Hat birçok yerde antlaşmada tasarlanandan ayrıldı ve Fransa bazı vadi başlarını kaybetti. On gün sonra İtalya Krallığı ilan edilince bu hat Fransa–İtalya sınırı oldu; 1947'ye kadar yalnız küçük düzeltmeler gördü.",
+  d:"1860 Torino Antlaşması'nın öngördüğü karma komisyon, Savoya ve Nice'in Fransa'ya geçmesinden sonraki sınırı Torino'da imzalanan sözleşmeyle belirledi. Hat birçok yerde antlaşmada tasarlanandan ayrıldı ve Fransa bazı vadi başlarını kaybetti. On gün sonra İtalya Krallığı ilan edilince bu hat Fransa–İtalya sınırı oldu; 1947'ye kadar yalnız küçük düzeltmeler gördü.",
   kaynak:"IBS No. 4 France–Italy (Torino 1860-61)" },
 
 { kimlik:"m-015766","toprak":true,  odak_yer:["Melîle (Melilla)","Tanca"], t:"1862-06-21", devlet:"ispanya", devletler:["ispanya","fas"], sinir_id:"dg3-es-ma-melilla-1894-oncesi",

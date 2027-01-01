@@ -112,7 +112,7 @@ window.KRONOLOJI_PORTEKIZ_A = [
 
 { taraflar: ["portekiz"], kimlik:"m-038757","toprak":false,  t:"1580-01-31", b:"Kardinal Kral Henrique öldü — Aviz Hanedanı sona erdi", tur:"hukumdar", onem:5, dunya:2, kapsam:"ic",
   etiket:["hukumdar","veraset","portekiz"], yer_id:"Lizbon",
-  d:"Yaşlı ve bitkin Kardinal Henrique 31 Ocak 1580'de öldü ve tahtı boş bıraktı; Cortes toplantısı sürerken hiçbir halef göstermemişti. Beş talip vardı: İspanya Kralı II. Felipe, Savoy Dükü, Crato Başpriyoru Antonio, Braganza Düşesi Catherine ve Parma'lı Ranuccio.",
+  d:"Yaşlı ve bitkin Kardinal Henrique 31 Ocak 1580'de öldü ve tahtı boş bıraktı; Cortes toplantısı sürerken hiçbir halef göstermemişti. Beş talip vardı: İspanya Kralı II. Felipe, Savoya Dükü, Crato Başpriyoru Antonio, Braganza Düşesi Catherine ve Parma'lı Ranuccio.",
   kaynak:"EB1911 «Portugal»: «Henry died on the 31st of January 1580, and the throne was thus left vacant. There were five principal claimants»; Stephens, Portugal (1908): 'when he died on January 31, 1580, the Cortes ... was still sitting at Lisbon'; TDV «Portekiz»: «halefi olan kardinal Henrique'nin de ölümüyle kraliyet soyu tamamen kesildi (1580)».",
   ic_not:"ÇİFT TEYİT: iki bağımsız eski genel kaynak (EB1911, Stephens) aynı günü verir; TDV yılı verir. Alcântara 25 Ağustos 1580 çelişkisine DOKUNULMADI. portekiz_a." },
 
