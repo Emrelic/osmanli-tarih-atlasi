@@ -20,11 +20,6 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   d:"Tâbi Bulgaristan Prensliği bağımsızlığını ilan etti; Prens Ferdinand çar unvanını aldı. Berlin Antlaşması'ndan kalan Osmanlı-Bulgar sınırı yerinde kaldı, ama hat artık iki bağımsız devlet arasında fiilî bir sınırdı. Osmanlı bağımsızlığı henüz tanımamıştı.",
   kaynak:"TDV bulgaristan (Nazif Kuyucuklu): 'Bulgaristan 5 Ekim 1908 tarihinde bağımsızlığını ilân ettikten sonra'" },
 
-{ kimlik:"m-016757","toprak":false,  t:"1909-04-19", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1909-osm-bg-eski",
-  b:"İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Sofya",
-  etiket:["antlasma","sinir","konu-siyasi"],
-  d:"Rusya'nın aracılığıyla İstanbul'da imzalanan protokolle Osmanlı Devleti Bulgaristan'ın bağımsızlığını tanıdı. Böylece Istranca'daki eski Osmanlı-Bulgar sınırı hukuken iki devlet arasındaki hat oldu; bu kesim bugün de Türkiye-Bulgaristan sınırının parçasıdır.",
-  kaynak:"Ş. Doğan, 'Rus Kaynakları Işığında Bulgaristan'ın Bağımsızlık İlanı', Balkan Araştırma Enstitüsü Dergisi 9/2 (2020) s.322 · IBS No. 49 s.9" },
 
 { kimlik:"m-016908","toprak":true,  t:"1913-05-30", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1913-londra-enez-midye",
   b:"Londra Antlaşması — Enez-Midye hattının batısı Balkan müttefiklerine bırakıldı", tur:"antlasma", onem:5, dunya:3, kapsam:"dis", yer_id:"İstanbul",
@@ -38,11 +33,6 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   d:"II. Balkan Savaşı'nı Osmanlı-Bulgar cephesinde bitiren antlaşmanın 1. maddesi iki devlet arasındaki sınırı tarif etti ve Edirne Osmanlı'da kaldı. Rezve'den Tunca'ya kadarki kesim bugünkü Türkiye-Bulgaristan sınırıyla aynıdır; Tunca batısındaki kesim 1915'te değiştirildi.",
   kaynak:"IBS No. 49 Bulgaria–Turkey (1965) s.9-10: 'signed at Constantinople, September 16/29, 1913' · 'it exactly follows the former Turco-Bulgarian frontier'" },
 
-{ kimlik:"m-016937", t:"1913-11-17", devlet:"osmanli", taraflar:["osmanli","kacar"], hat:"d1913-osm-ir-1",
-  b:"İstanbul Protokolü — Türk-İran sınırının tahdidi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Kasr-ı Şîrîn",
-  etiket:["antlasma","sinir","konu-siyasi"],
-  d:"Osmanlı ve İran temsilcileri İngiliz ve Rus elçileriyle birlikte, 1847 Erzurum Antlaşması'na dayanan Türk-İran sınırının tarifini imzaladı. Karma komisyon Ekim 1914'e kadar hattı Kotur çevresindeki yaklaşık 40 mil dışında yerinde işaretledi. 1923'teki Türkiye-İran sınırı bu hattır; 1932 ve 1937'de üç kesimde değişti.",
-  kaynak:"IBS No. 28 Iran–Turkey (1964) s.5-7 · H. Efe–M. Kızıl, ERZSOSDE X-I (2017) s.77-90" },
 
 
 

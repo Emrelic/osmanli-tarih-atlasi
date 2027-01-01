@@ -10,7 +10,7 @@ window.EKOKUMA_ISLAM_D = [
 
 { id:"tartisma-multan-1006-1008-1010-uc-fetih-gazneli-mahmud", tur:"tartisma", yayin_adayi:true,
   baslik:"Mültan'ı Gazneli Mahmud kaç kez aldı? TDV'ye göre 396 (1006), 398 (1008) ve 400 (1010)",
-  olay:["1006-01-01|Gazneli Mahmud Multan'ı yedi günlük kuşatmayla aldı; Karmatî Ebü'l-Fütûh Serendib'e kaçtı (396/1006)","1010-01-01|Gazneli Mahmud Mültan'ı yeniden aldı ve Sind'i tamamen ele geçirdi"],
+  olay:["1006-01-01|Gazneli Mahmud Mültan’ı yedi günlük kuşatmayla aldı","1010-01-01|Gazneli Mahmud Mültan'ı yeniden aldı ve Sind'i tamamen ele geçirdi"],
   kisa:"TDV'ye göre Gazneli Mahmud Mültan'ı yedi günlük kuşatmadan sonra 396 (1006)'da aldı, mühtedi Suhpal'ın isyanı üzerine 398'de (1008) ve Ebü'l-Fütûh'un dönüşü üzerine 400'de (1010) yeniden zaptetti.",
   metin:"TDV 'Mültan' maddesine göre şehri 10. yüzyılda ziyaret eden Makdisî, orada İsmâilîler'in hâkim olduğunu, halkın çoğunun Şiî olduğunu ve hutbelerde Fâtımî halifesinin adının okunduğunu yazar. Gazneli Mahmud Mültan'ı yedi günlük muhasaradan sonra zaptetti (396/1006), İsmâilîler dışındaki halka eman verdi; şehrin Karmatî hâkimi Ebü'l-Fütûh Dâvûd b. Nasr Serendib'e kaçtı. Mahmud, mühtedi Hindu kumandanı Suhpal'ı (Nevasaşah) yönetici bırakıp ayrıldı; kısa süre sonra Suhpal irtidat edip ayaklandı. Bunun üzerine Mahmud Mültan'ı 398'de (1008), ardından Ebü'l-Fütûh'un şehri yeniden ele geçirmesi sebebiyle 400'de (1010) tekrar zaptetti. TDV 'Mahmûd-ı Gaznevî' maddesi Mültan'ın fethini Karmatîler'i cezalandırmak için yapılan bir sefer olarak anlatır.",
   kesinlik:"iddia",

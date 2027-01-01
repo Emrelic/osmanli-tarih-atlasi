@@ -462,10 +462,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"İmparator Franz, Napolyon'un Fransızların imparatoru olarak taç giymesine karşılık bir ferman yayımlayarak Avusturya imparatoru unvanını aldı. Böylece kalıtsal Avusturya İmparatorluğu kuruldu ve Franz onun ilk imparatoru oldu. Bu, Habsburg ülkelerinin ilk kez tek bir devlet adı altında birleştirilmesidir.",
   kaynak:"Die Welt der Habsburger, 'Gründung des Kaisertums Österreich 1804': \"On August 11, 1804, Emperor Franz issued a patent announcing his assumption of the title and dignity of Emperor of Austria in reaction to Napoleon's coronation\"" },
 
-{ kimlik:"m-014499","toprak":false,  t:"1805-12-02", b:"Austerlitz — Üç İmparator Muharebesi", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  d:"Ruslar ve Avusturyalılar Austerlitz'te kesin biçimde yenildi. Ardından gelen Pressburg Barışı ağır toprak kayıpları getirdi: Venedik, İstriya ve Dalmaçya Fransa'ya, bütün Ön Avusturya Bavyera'ya geçti — yaklaşık üç milyon nüfus.",
-  kaynak:"Die Welt der Habsburger, 'Kaiser Franz II./I. und Napoleon': Austerlitz sonrası Pressburg Barışı, 1000 kare mil / üç milyon nüfus kaybı, Venedik-İstriya-Dalmaçya Fransa'ya, Ön Avusturya Bavyera'ya", yer_kon:[49.0667,16.8667] },
 
 
 { kimlik:"m-014594","toprak":false,  t:"1809-07-06", b:"Wagram bozgunu", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",

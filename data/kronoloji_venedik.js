@@ -511,9 +511,5 @@ window.KRONOLOJI_VENEDIK = [
   d:"Napolyon'un tehdidi altında Büyük Konsey son kez toplandı ve cumhuriyeti feshetme kararı aldı; son doge Ludovico Manin görevi bıraktı. Bin yıllık cumhuriyet bir muharebe verilmeden sona erdi — Venedik belleğinde bu en ağır utanç anıdır.",
   kaynak:"Treccani, 'Manìn, Ludovico': Manin, cumhuriyetin Fransız silahlarıyla devrildiği anda (Mayıs 1797) dogeydi; \"Il doge abbandonò il potere con dignitosa fermezza\" · gün doğrulanmadı (kaynak 'Mayıs 1797' diyor)" },
 
-{ kimlik:"m-014325", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] `dunya:4` — Habsburg dosyasında bu gün YOK; değer ötekiler için REFERANSTIR","toprak":true,  t:"1797-10-17", b:"Campoformio Antlaşması — Venedik'in Avusturya'ya verilmesi", tur:"son", onem:5, dunya:4, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kayip","diplomasi","konu-askeri","konu-siyasi","konu-diplomasi"],
-  d:"Napolyon, Venedik'i ve topraklarını Avusturya'ya bıraktı; bağımsızlık kesin olarak sona erdi ve şehir sonradan Lombardo-Veneto'nun parçası oldu. Venedik'in bir pazarlık kozu olarak devredilmesi, İtalyan tarihyazımında bağımsızlık kaybının simgesi sayılır.",
-  kaynak:"Treccani, 'Manìn, Ludovico': \"Con il trattato di Campoformio (1797) Venezia fu ceduta da Napoleone all'Austria e, perduta l'indipendenza, entrò a far parte del Lombardo-Veneto\" · Habsburg dosyasında bu gün YOK; değer ötekiler için REFERANSTIR", yer_kon:[46.0167,13.1667] },
 
 ];

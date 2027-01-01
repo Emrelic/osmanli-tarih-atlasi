@@ -286,7 +286,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T2_1223 = [
 // ---- 1804-1813 Rus-İran ----
 { id:"sa-rus-iran-1813-seyir", tur:"savas-hikayesi",
   baslik:"Aslandüz ve Lenkeran: savaşı bitiren iki gece",
-  olay:["1813-10-24|Gülistan Antlaşması — Kafkasya'nın büyük kısmı kaybedildi"],
+  olay:["1813-10-24|Gülistan Antlaşması: Kafkasya'daki hanlıklar Rusya'ya bırakıldı"],
   kisa:"Kotlyarevski Aras'ı gizlice geçip gece saldırdı, ardından Lenkeran'ı süngüyle aldı.",
   metin:"Savaşın son perdesini Baddeley anlatır. 1812 güzünde Kotlyarevski Aras'ı fark edilmeden geçti ve Aslandüz'de İran ordusuna gece saldırdı; \"aman yok\" emri vermişti, yine de 537 esir bıraktı. Ardından Aralık ayında Lenkeran kalesine yürüdü. Hücum korkunçtu: Rus kuvvetinin üçte ikisinden çoğu vuruldu, Kotlyarevski üç yara aldı, savunan garnizon süngüden geçirildi. Ateşkesten sonra Ekim 1813'te Gülistan'da bir ön antlaşma imzalandı; Rusya Karabağ, Gence, Şeki, Şirvan, Derbent, Kuba ve Bakü hanlıkları ile Talış'ın bir kısmını aldı.",
   kesinlik:"tartismali",
@@ -296,7 +296,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T2_1223 = [
 
 { id:"sa-rus-iran-1813-rakam", tur:"savas-hikayesi",
   baslik:"Aslandüz'de rakamlar: Rus anlatısının 10 bin ölüsü",
-  olay:["1813-10-24|Gülistan Antlaşması — Kafkasya'nın büyük kısmı kaybedildi"],
+  olay:["1813-10-24|Gülistan Antlaşması: Kafkasya'daki hanlıklar Rusya'ya bırakıldı"],
   kisa:"Kayıp dengesizliği çok büyük aktarılır; ihtiyatla okunmalı.",
   metin:"Baddeley'e göre Aslandüz'de İran yaklaşık 10.000 ölü verdi; Rus kaybı 3 subay ve 124 asker ölü ve yaralıydı; 537 İranlı esir alındı. Lenkeran'da Rus kuvveti yaklaşık 1.000 kişi yitirdi; bu, mevcudunun üçte ikisinden çoktu; 4.000 savunucunun hepsinin öldürüldüğü yazılır. İki ordunun toplam mevcudu bu kısımda verilmez (kaynakta yok). Sayılar esas olarak Rus belgelerine dayanan bir anlatıdan gelir; İran kaynağıyla karşılaştırılmadı.",
   kesinlik:"tartismali",

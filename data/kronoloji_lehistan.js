@@ -261,11 +261,6 @@ window.KRONOLOJI_LEHISTAN = [
   d:"Smolensk kuşatmasını kıran Władysław, Rus tahtı üzerindeki iddiasından vazgeçmesi karşılığında Deulino sınırlarını korudu. Doğu cephesi yirmi yıllığına sustu.",
   kaynak:"Visuotinė lietuvių enciklopedija (VLE), «Polianovkos taika» https://www.vle.lt/straipsnis/polianovkos-taika/ — «taikos sutartis, sudaryta 1634 06 14 Semleve» ; el-kitabi", yer_kon:[55.31,34.48] },
 
-{ kimlik:"m-012503","toprak":false,  t:"1648-05-16", b:"Hmelnitski ayaklanması başladı — Sarı Sular", tur:"isyan",
-  onem:5, dunya:4, kapsam:"ic", etiket:["isyan","savas","konu-askeri","konu-isyan"],
-  yer_id:"",
-  d:"Kazak hatmanı Bohdan Hmelnitski'nin Kırım Tatarlarıyla ittifak kurarak başlattığı ayaklanma, Sarı Sular'da bir Polonya kuvvetini imha etti ve on gün sonra Korsun'da ordunun ana gövdesini yok etti. Polonya tarihyazımı bu tarihi altın çağın bittiği an olarak alır: cumhuriyet bir daha eski gücüne dönemedi.",
-  kaynak:"kazaklar", yer_kon:[48.35,33.5] },
 
 { kimlik:"m-012486","toprak":false,  t:"1648-01-01", b:"II. Jan Kazimierz seçildi", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","konu-siyasi","konu-hanedan"],

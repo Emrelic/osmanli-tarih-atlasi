@@ -97,11 +97,7 @@ window.KRONOLOJI_SIRBISTAN = [
 
 // ───────────────────────── NEMANJİÇ KRALLIĞI/İMPARATORLUĞU (1217-1402)
 
-{ taraflar: ["sirbistan-nemanjic"], kimlik:"m-006620","toprak":true,  t:"1217-01-01", b:"Sırbistan Krallığı ilan edildi (Stefan İlk-Taçlı)", tur:"kurulus",
-  onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","siyaset","konu-siyasi"],
-  yer_id:"",
-  d:"Stefan Nemanja'nın oğlu Stefan, papadan aldığı taçla kendini kral ilan etti ve Nemanjić hanedanının krallığını kurdu.", ic_not_d:"Bu tarih Sırp devlet geleneğinin başlangıcı sayılır ve devletler.js'teki `sirbistan-nemanjic` künyesinin f: tarihidir.",
-  kaynak:"TDV `sirbistan`: '1217'de burada Sırbistan Krallığı ilân edildi.'" },
+{ taraflar:["sirbistan-nemanjic"], kimlik:"m-006620", toprak:true, t:"1217-01-01", b:"Sırbistan Krallığı ilan edildi (Stefan İlk-Taçlı)", tur:"kurulus", onem:5, dunya:2, kapsam:"ic", etiket:["kurulus", "siyaset", "konu-siyasi"], yer_id:"", d:"Stefan Nemanja'nın oğlu Stefan, papadan aldığı taçla kendini kral ilan etti ve Nemanjić hanedanının krallığını kurdu.", ic_not_d:"Bu tarih Sırp devlet geleneğinin başlangıcı sayılır ve devletler.js'teki `sirbistan-nemanjic` künyesinin f: tarihidir.", kaynak:"TDV `sirbistan`: '1217'de burada Sırbistan Krallığı ilân edildi.' · Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža), madde: srbija, https://www.enciklopedija.hr/clanak/srbija (19.12.2026 okundu). Kaynağın verdiği: 1217 (Stefan kral olarak taç giydi; papa Honorius III tacı) [yalnız yıl teyitli; gün teyitsiz]", odak_yer:["Serez"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Stefan Prvovenčani (İlk Taçlı) Sırbistan Krallığı'nı ilan etti» (m-023071, devletler.js, 1217-01-01) kaynak sayılmayan atıf: 30.12.2026: Hrvatska enciklopedija «Nemanjići», Pravoslavnaya Entsiklopediya «Nemaniçi» (yalnız 1217) arandı, gün bulunamadı" },
 
 { kimlik:"m-008189","toprak":false,  taraflar:["sirbistan-nemanjic"], t:"1331-01-01", b:"Stefan Duşan tahta çıktı", tur:"hukumdar",
   onem:4, dunya:1, kapsam:"ic", etiket:["hukumdar","konu-hanedan"],
@@ -245,11 +241,6 @@ window.KRONOLOJI_SIRBISTAN = [
   d:"1875'te Bosna-Hersek'te başlayan Hristiyan köylü ayaklanmalarının Balkanlar'a yayılması üzerine Sırbistan ve Karadağ Osmanlı Devleti'ne savaş ilan etti; Sırp ordusu Rus gönüllü general Çernayev komutasında saldırıya geçti ama yenilgiye uğradı — nihai bağımsızlık ancak 1877-78 Osmanlı-Rus Savaşı'nın sonunda gelecektir.",
   kaynak:"TDV `sirbistan`: '1875'te Bosna-Hersek'te başlayan isyanlar üzerine Sırbistan ve Karadağ Osmanlı Devleti'ne karşı savaşa girdi.' Gün: akademik (Jelavich)." },
 
-{ kimlik:"m-016152","toprak":true,  odak_yer:["Belgrad"], taraflar:["sirbistan-prensligi"], t:"1878-03-03", b:"Ayastefanos (San Stefano) Antlaşması — bağımsızlık ilk kez tanındı", tur:"antlasma",
-  onem:4, dunya:3, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],
-  yer_id:"",
-  d:"1877-78 Osmanlı-Rus Savaşı'nı bitiren Ayastefanos Antlaşması'yla Osmanlı Devleti, Romanya, Karadağ ve Sırbistan'ın bağımsızlıklarını ilk kez kabul etti; Sırbistan'a Niş şehri de verildi.", ic_not_d:"Antlaşma, Avrupa devletlerinin (özellikle İngiltere'nin) itirazıyla dört ay sonra Berlin'de yeniden ele alınacaktır. dunya puanı kronoloji_rusya.js'teki aynı olayla eşleştirildi.",
-  kaynak:"TDV `ayastefanos-antlasmasi`: 'Osmanlı Devleti Romanya, Karadağ ve Sırbistan'ın bağımsızlıklarını kabul edecekti'", ic_not_kaynak:"kronoloji_rusya.js (1878-03-03, dunya:3)." },
 
 
 // ───────────────────────── SIRBİSTAN KRALLIĞI (1882-1918)

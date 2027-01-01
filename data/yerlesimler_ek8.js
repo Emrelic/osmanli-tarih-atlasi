@@ -304,7 +304,7 @@ window.YERLESIMLER_EK8 = [
 //    Norveç faaliyetine karşı 1911'de resmen ilân etti. 1877 seçildi çünkü
 //    idarenin BAŞLADIĞI gündür, ilân edildiği değil.
 //    🔴 TDV'YE BASMIYOR — §4 gereği işaretli, itiraza açık.
-{ ad:"Svalbard", tur:"bolge", lat:78.2300, lon:15.7348, g:0, k:0, d:[], s:[{"f":"1925-08-14","t":"2000-12-31","d":"norvec","kaynak":"Store norske leksikon, «Svalbards historie» (snl.no): takımadalar 14 Ağustos 1925'te resmen Norveç'in parçası oldu; öncesi sahipsiz topraktı (terra nullius)."}],
+{ ad:"Svalbard", tur:"bolge", lat:78.2300, lon:15.7348, g:0, k:0, d:[], kaynak:"Store norske leksikon, «Svalbards historie» (snl.no)", s:[{"f":"1925-08-14","t":"2000-12-31","d":"norvec","kaynak":"Store norske leksikon, «Svalbards historie» (snl.no): takımadalar 14 Ağustos 1925'te resmen Norveç'in parçası oldu; öncesi sahipsiz topraktı (terra nullius)."}],
   kasitli_bosluk:true,bos:"insansiz", neden:"Terra nullius. Svalbard antlaşması 1920-02-09'da imzalandı ama 1925-08-14'te yürürlüğe girdi — Norveç hükümranlığı atlasın penceresi bittikten SONRA başlıyor. Pencerenin tamamında sahipsiz olması DOĞRUDUR." },
   // ⚠️ maske: Longyearbyen (78,2200/15,6500) fiyortta, 2,2 km içeri alındı.
 

@@ -2,23 +2,23 @@
 
 ```
 {
- "toplam": 22847,
+ "toplam": 22684,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 87,
  "guvensiz": 55,
- "taninmayan": 3954,
- "guvenli": 14136,
- "ikincil": 4613,
+ "taninmayan": 3940,
+ "guvenli": 14009,
+ "ikincil": 4591,
  "kaynakliMadde": 0,
- "madde": 22539,
- "kaynak": 17872,
+ "madde": 22401,
+ "kaynak": 17940,
  "hashCarpisma": 1,
- "cipak": 946,
- "tdv": 1542,
+ "cipak": 947,
+ "tdv": 1543,
  "okunmadi": 230,
- "kaynaksizBorc": 216
+ "kaynaksizBorc": 214
 }
 ```
 
@@ -28,13 +28,13 @@ En çok geçen 25 kaynak:
 2. archive.org/details/theindianizedstatesofsoutheastasia — 166 parça
 3. Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968) — 144 parça
 4. Riasanovsky & Steinberg, A History of Russia — 144 parça
-5. TDV İslâm Ansiklopedisi, «bizans» — 137 parça
-6. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 — 117 parça
+5. TDV İslâm Ansiklopedisi, «bizans» — 136 parça
+6. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 — 115 parça
 7. Cambridge Medieval History III (1922), Germany and the Western Empire — 99 parça
-8. TDV İslâm Ansiklopedisi, «karakoyunlular» — 82 parça
+8. TDV İslâm Ansiklopedisi, «karakoyunlular» — 80 parça
 9. TDV İslâm Ansiklopedisi, «gurcistan» — 76 parça
 10. The Cambridge Medieval History, IV: The Byzantine Empire, Part I: Byzantium and its Neighbours — 74 parça
-11. TDV İslâm Ansiklopedisi, «bulgaristan» — 69 parça
+11. TDV İslâm Ansiklopedisi, «bulgaristan» — 68 parça
 12. Kontler (2002) — 67 parça
 13. archive.org/details/cambridgemedieva0004unse_l9b3 — 67 parça
 14. TDV İslâm Ansiklopedisi, «birinci-dunya-savasi» — 66 parça
@@ -46,6 +46,6 @@ En çok geçen 25 kaynak:
 20. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 — 60 parça
 21. Britannica, «History of China: The Sui dynasty» — 59 parça
 22. TDV İslâm Ansiklopedisi, «yemen» — 57 parça
-23. Encyclopaedia Britannica — 55 parça
-24. TDV İslâm Ansiklopedisi, «eyyubiler» — 55 parça
+23. TDV İslâm Ansiklopedisi, «eyyubiler» — 56 parça
+24. Encyclopaedia Britannica — 54 parça
 25. TDV İslâm Ansiklopedisi, «bosna-hersek» — 49 parça

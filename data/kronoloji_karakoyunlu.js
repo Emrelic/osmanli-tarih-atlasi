@@ -99,11 +99,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
 
 // ───────────────────────── KURULUŞ · BAYRAM HOCA (1351-1380)
 
-{ kimlik:"m-008470","toprak":true,  t:"1351-01-01", b:"Bayram Hoca bağımsızlığını kazandı — Karakoyunlu Devleti'nin doğuşu", gun:"1351", ic_not_gun:"1351 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kurulus",
-  onem:5, dunya:2, kapsam:"ic", etiket:["kurulus","askeri","toprak","konu-askeri","konu-siyasi"],
-  yer_id:"Erciş",
-  d:"Van-Erciş bölgesindeki Karakoyunlu Türkmen oymaklarının başındaki Bayram Hoca, kendisine bağlı bulunduğu Sutaylar hükümdarı Akçasakal Hüseyin Bey'i mağlûp ederek bağımsızlığını ilân etti ve aynı hamleyle Musul'u ele geçirdi. Bu tarih, Karakoyunlu'nun bir oymak birliğinden bir devlete dönüştüğü andır; hanedan bundan sonra Doğu Anadolu'da Celâyirliler'in karşısında bağımsız bir güç olarak anılacaktır.",
-  kaynak:"karakoyunlular" },
 
 { kimlik:"m-008625","toprak":true,  t:"1366-01-01", b:"Celâyirli Sultan Üveys Musul'u geri aldı", gun:"H. 767 / 1366", ic_not_gun:"H. 767 / 1366 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -245,11 +240,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
   d:"2 Cemâziyelevvel 809 (15 Ekim 1406) günü Kara Yûsuf, Aras nehri kıyısında Timurlu şehzadesi Ebû Bekir Mirza'yı mağlûp etti. Sürgünden dönüşünün ilk büyük zaferidir ve Karakoyunlu'nun Azerbaycan'a yeniden yerleşmesinin başlangıcı sayılır.", ic_not_d:"⚠️ Savaş bir nehir kıyısında geçtiği için `yer_id` boş bırakıldı; atlas verisinde nehir kaydı yoktur.",
   kaynak:"karakoyunlular" },
 
-{ kimlik:"m-009207", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] daha önce künyede 1406-01-01 \"Kara Yûsuf, Celâyirlileri yenip Tebriz'i ele geçirdi\" yazılıydı, kaynaksız, yılı ve rakibi yanlıştı; D2'de düzeltilmişti; mükerrer olarak kaldırıldı","toprak":true,  t:"1408-04-13", b:"Serdrûd zaferi — Azerbaycan Karakoyunlu'nun oldu", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["askeri","savas","toprak","timur","konu-askeri"],
-  yer_id:"Tebriz",
-  d:"16 Zilkade 810 (13 Nisan 1408) günü Kara Yûsuf, Tebriz yakınlarındaki Serdrûd'da Timurlular'a karşı ikinci büyük zaferini kazandı ve Azerbaycan'ın hâkimiyetini kesin olarak eline aldı. Bu, Karakoyunlu'nun bir bölge beyliğinden Timurlu ardılı bir devlete dönüştüğü tarihtir.", ic_not_d:"⚠️ Savaş yeri Serdrûd'un atlas kaydı yoktur; `yer_id` en yakın kayıtlı merkez olan Tebriz'e verildi ve bu tercih burada AÇIKÇA yazılmıştır.",
-  kaynak:"TDV `karakoyunlular`: \"Tebriz yakınlarındaki Serdrûd’da yapılan ikinci savaşı da Yûsuf Bey kazandı (16 Zilkade 810 / 13 Nisan 1408). Serdrûd zaferi Kara Yûsuf’a Azerbaycan’ı kazandırdı.\" · daha önce devlet kaydında 1406-01-01 \"Kara Yûsuf, Celâyirlileri yenip Tebriz'i ele geçirdi\" yazılıydı, kaynaksız, yılı ve rakibi yanlıştı", ic_not_kaynak:"(künyedeki mükerrer maddeden taşındı; birebirliği sınandı)" },
 
 { kimlik:"m-009216","toprak":true,  t:"1409-01-01", b:"Akkoyunlular yenildi, Artuklu hânedanı sona erdi", gun:"H. 813 / 1409", ic_not_gun:"H. 813 / 1409 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"savas",
   onem:5, dunya:2, kapsam:"dis", etiket:["askeri","savas","akkoyunlu","toprak","konu-askeri","konu-hanedan"],

@@ -185,33 +185,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Fuzhou'ya özgü devir günü yok: merkezî gün 'en geç tanıktan'. Wu künyesi 222'de başlar; sun-wu künye f bu paketle 0212-01-01'e genişletildi (aynı polity: Sun'ların Jiangdong rejimi).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 乙卯 (延康元年 10. ay) → Jülyen 0220-11-25 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0220-11-25; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001191","toprak":true, 
-  "t": "0220-12-10",
-  "devlet": "cao-wei",
-  "taraflar": [
-   "cao-wei",
-   "dogu-han"
-  ],
-  "b": "Cao Pi tahta çıktı, Han sona erdi: Luoyang Wei'ye geçti",
-  "tur": "toprak-kazanc",
-  "onem": 4,
-  "dunya": 3,
-  "kapsam": "dis",
-  "yer": "Luoyang",
-  "yer_id": "Luoyang",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-sanguo"
-  ],
-  "d": "Han imparatoru Xian'ın 220-11-25'te (乙卯) feragat fermanı yayımlamasının ardından Cao Pi 220-12-10'da (庚午) tahta çıktı ve Han (Doğu Han) sona erdi; Wei kuruldu. Luoyang Wei'nin başkenti oldu (Cao Pi 12. ayda şehre girdi, sarayı yeniden kurdurdu).",
-  "kaynak": "Chen Shou, Sanguozhi, Wei zhi 2 «Wendi ji» (zh.wikisource.org/wiki/三國志/卷02, açıldı, okundu) — 「惟延康元年十月乙卯，皇帝曰：咨爾魏王」 ; 「十二月，初營洛陽宮，戊午幸洛陽」 · Fan Ye, Hou Han shu 9 «Xiandi ji» — 「冬十月乙卯，皇帝遜位，魏王丕稱天子」 (Fuzhou/Changsha/Chang'an tarihçe kayıtlarında okundu)",
-  "ic_not_ham_gun":"10 Aralık 220 (Jülyen; ganzhi 庚午)", "gun": "10 Aralık 220 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "Ana metin 庚午 (220-12-10) verir; Xiandi zhuan alıntısı 辛未 (220-12-11). AKADEMİK ÇAPRAZ KONTROL (KAYNAK-DOGRULA, 24 Ekim 2026): Rafe de Crespigny, 'The Three Kingdoms and Western Jin: A History of China in the Third Century AD, I', East Asian History 1 (1991), s. 1-36 (eastasianhistory.org EAH01_01.pdf): 'on 11 December 220 by Western reckoning, the new ruler of Wei received the abdication of the last emperor of Han' — yani akademik anlatı 辛未 (Xiandi zhuan / Zizhi tongjian) okumasını izler, birincil metin neşri (zh.wikisource Sanguozhi ana metni) 庚午'dur; ikisi 1 gün ayrışır. Atlasın 220-12-10'u birincil ana metne dayanır, 1 günlük varyant bu iki kaynakla beyan edilmiştir (Değişmez 2 ±30 gün etkilenmez); Emre isterse 11 Aralık'a çekilir. Feragat fermanı günü 乙卯 = 220-11-25. Künye dogu-han t ve cao-wei f bu paketle 0220-12-10'a çekildi (önceki 0220-01-01 yıl düzeyiydi).",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 庚午 (延康元年 10. ay) → Jülyen 0220-12-10 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0220-12-10; 1582 öncesi gün Jülyen kalır"
- },
+ { "kimlik": "m-001191", "toprak": true, "t": "0220-12-10", "devlet": "cao-wei", "taraflar": ["cao-wei", "dogu-han"], "b": "Cao Pi tahta çıktı, Han sona erdi: Luoyang Wei'ye geçti", "tur": "toprak-kazanc", "onem": 4, "dunya": 3, "kapsam": "dis", "yer": "Luoyang", "yer_id": "Luoyang", "etiket": ["toprak-degisimi", "konu-askeri", "cin-sanguo"], "d": "Han imparatoru Xian'ın 220-11-25'te (乙卯) feragat fermanı yayımlamasının ardından Cao Pi 220-12-10'da (庚午) tahta çıktı ve Han (Doğu Han) sona erdi; Wei kuruldu. Luoyang Wei'nin başkenti oldu (Cao Pi 12. ayda şehre girdi, sarayı yeniden kurdurdu).", "kaynak": "Chen Shou, Sanguozhi, Wei zhi 2 «Wendi ji» (zh.wikisource.org/wiki/三國志/卷02, açıldı, okundu) — 「惟延康元年十月乙卯，皇帝曰：咨爾魏王」 ; 「十二月，初營洛陽宮，戊午幸洛陽」 · Fan Ye, Hou Han shu 9 «Xiandi ji» — 「冬十月乙卯，皇帝遜位，魏王丕稱天子」 (Fuzhou/Changsha/Chang'an tarihçe kayıtlarında okundu) · Sanguozhi 2 (Wendi ji)", "ic_not_ham_gun": "10 Aralık 220 (Jülyen; ganzhi 庚午)", "gun": "10 Aralık 220 (Jülyen takvimi)", "kesinlik": "gun", "sinir_id": [], "ic_not": "Ana metin 庚午 (220-12-10) verir; Xiandi zhuan alıntısı 辛未 (220-12-11). AKADEMİK ÇAPRAZ KONTROL (KAYNAK-DOGRULA, 24 Ekim 2026): Rafe de Crespigny, 'The Three Kingdoms and Western Jin: A History of China in the Third Century AD, I', East Asian History 1 (1991), s. 1-36 (eastasianhistory.org EAH01_01.pdf): 'on 11 December 220 by Western reckoning, the new ruler of Wei received the abdication of the last emperor of Han' — yani akademik anlatı 辛未 (Xiandi zhuan / Zizhi tongjian) okumasını izler, birincil metin neşri (zh.wikisource Sanguozhi ana metni) 庚午'dur; ikisi 1 gün ayrışır. Atlasın 220-12-10'u birincil ana metne dayanır, 1 günlük varyant bu iki kaynakla beyan edilmiştir (Değişmez 2 ±30 gün etkilenmez); Emre isterse 11 Aralık'a çekilir. Feragat fermanı günü 乙卯 = 220-11-25. Künye dogu-han t ve cao-wei f bu paketle 0220-12-10'a çekildi (önceki 0220-01-01 yıl düzeyiydi).", "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 庚午 (延康元年 10. ay) → Jülyen 0220-12-10 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0220-12-10; 1582 öncesi gün Jülyen kalır", "odak_yer": ["Luoyang"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Cao Pi Han'ın feragatini kabul edip Wei imparatoru olur (10. ay 庚午 = 220-12-10).» (m-019984, devletler.js, 0220-12-10) kaynak sayılmayan atıf: https://www.britannica.com/topic/Wei-kingdom" },
  { "kimlik":"m-001192","toprak":true, 
   "t": "0220-12-10",
   "devlet": "cao-wei",
@@ -293,33 +267,7 @@ window.KRONOLOJI_SINIR_CIN_SANGUO = [
   "ic_not": "Ana metin 庚午 (220-12-10) verir; Xiandi zhuan alıntısı 辛未 (220-12-11). AKADEMİK ÇAPRAZ KONTROL (KAYNAK-DOGRULA, 24 Ekim 2026): Rafe de Crespigny, 'The Three Kingdoms and Western Jin: A History of China in the Third Century AD, I', East Asian History 1 (1991), s. 1-36 (eastasianhistory.org EAH01_01.pdf): 'on 11 December 220 by Western reckoning, the new ruler of Wei received the abdication of the last emperor of Han' — yani akademik anlatı 辛未 (Xiandi zhuan / Zizhi tongjian) okumasını izler, birincil metin neşri (zh.wikisource Sanguozhi ana metni) 庚午'dur; ikisi 1 gün ayrışır. Atlasın 220-12-10'u birincil ana metne dayanır, 1 günlük varyant bu iki kaynakla beyan edilmiştir (Değişmez 2 ±30 gün etkilenmez); Emre isterse 11 Aralık'a çekilir. Feragat fermanı günü 乙卯 = 220-11-25. Künye dogu-han t ve cao-wei f bu paketle 0220-12-10'a çekildi (önceki 0220-01-01 yıl düzeyiydi).",
   "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 庚午 (延康元年 10. ay) → Jülyen 0220-12-10 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0220-12-10; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-001230","toprak":true, 
-  "t": "0266-02-08", 
-  "devlet": "bati-jin",
-  "taraflar": [
-   "bati-jin",
-   "cao-wei"
-  ],
-  "b": "Sima Yan Wei'yi sona erdirip Jin'i kurdu: Luoyang Jin'e geçti",
-  "tur": "toprak-kazanc",
-  "onem": 4,
-  "dunya": 3,
-  "kapsam": "dis",
-  "yer": "Luoyang",
-  "yer_id": "Luoyang",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "cin-sanguo"
-  ],
-  "d": "Wei imparatoru Cao Huan 266-02-04'te (壬戌) feragat fermanını yayımladı; Sima Yan 266-02-08'de (丙寅) güney banliyöde kurduğu sunakta tahta çıktı ve Batı Jin kuruldu. Luoyang Batı Jin'in başkenti oldu.",
-  "kaynak":"Fang Xuanling vd., Jin shu juan 3 (Wudi ji) — birincil metin, Wikisource neşri (basılı neşri ayrıca doğrulanamadı); Chen Shou, Sanguozhi, Wei zhi juan 4 (Chenliu Wang ji) (https://zh.wikisource.org/wiki/晉書/卷003) — «「冬十二月丙寅，設壇于南郊」; 「禮畢，即洛陽宮幸太極前殿」; Wei zhi: 「十二月壬戌，天祿永終，歷數在晉」» · Chen Shou, Sanguozhi, Wei zhi 4 (zh.wikisource.org/wiki/三國志/卷04, açıldı, okundu) — 「十二月壬戌，天祿永終，歷數在晉」 · Fang Xuanling vd., Jin shu 3 (zh.wikisource.org/wiki/晉書/卷003, açıldı, okundu) — 「冬十二月丙寅，設壇于南郊」",
-  "ic_not_ham_gun":"8 Şubat 266 (Jülyen; ganzhi 丙寅)", "gun": "8 Şubat 266 (Jülyen takvimi)",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "BEYAN: Britannica 'Jin 265' der — Çin yıl adı (咸熙二年); 12. ay Jülyen 266 Şubat'ına düşer. AKADEMİK: de Crespigny (East Asian History 2, 1991, s. 143-165) Batı Jin'i Çin yıl sayımıyla '265-317' diye başlıklandırır; Batı takvimi günü 266-02-08 (丙寅) Jin shu ana metninden ve ganzhi hesabından gelir — 265/266 çelişki değil takvim farkıdır (de Crespigny'nin metninde gün verilmez, doğrulanamadı). Künye cao-wei t ve bati-jin f bu paketle 0266-02-08'e çekildi (önceki 0265-01-01). | [01.01.2027: kaynak alanından taşınan çalışma notu] Fang Xuanling vd., Jin shu juan 3 (Wudi ji) — birincil metin, Wikisource neşri (basılı neşir künyesi doğrulanamadı); Chen Shou, Sanguozhi, Wei zhi juan 4 (Chenliu Wang ji) (https://zh.wikisource.org/wiki/晉書/卷003) — «「冬十二月丙寅，設壇于南郊」 ; 「禮畢，即洛陽宮幸太極前殿」 ; Wei zhi: 「十二月壬戌，天祿永終，歷數在晉」» (KASA SALI kuyruğu 51; KASA PAZAR 4 Kasım 2026)",
-  "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 (泰始元年 12. ay) → Jülyen 0266-02-08 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0266-02-08; 1582 öncesi gün Jülyen kalır"
- },
+ { "kimlik": "m-001230", "toprak": true, "t": "0266-02-08", "devlet": "bati-jin", "taraflar": ["bati-jin", "cao-wei"], "b": "Sima Yan Wei'yi sona erdirip Jin'i kurdu: Luoyang Jin'e geçti", "tur": "toprak-kazanc", "onem": 4, "dunya": 3, "kapsam": "dis", "yer": "Luoyang", "yer_id": "Luoyang", "etiket": ["toprak-degisimi", "konu-askeri", "cin-sanguo"], "d": "Wei imparatoru Cao Huan 266-02-04'te (壬戌) feragat fermanını yayımladı; Sima Yan 266-02-08'de (丙寅) güney banliyöde kurduğu sunakta tahta çıktı ve Batı Jin kuruldu. Luoyang Batı Jin'in başkenti oldu.", "kaynak": "Fang Xuanling vd., Jin shu juan 3 (Wudi ji) — birincil metin, Wikisource neşri (basılı neşri ayrıca doğrulanamadı); Chen Shou, Sanguozhi, Wei zhi juan 4 (Chenliu Wang ji) (https://zh.wikisource.org/wiki/晉書/卷003) — «「冬十二月丙寅，設壇于南郊」; 「禮畢，即洛陽宮幸太極前殿」; Wei zhi: 「十二月壬戌，天祿永終，歷數在晉」» · Chen Shou, Sanguozhi, Wei zhi 4 (zh.wikisource.org/wiki/三國志/卷04, açıldı, okundu) — 「十二月壬戌，天祿永終，歷數在晉」 · Fang Xuanling vd., Jin shu 3 (zh.wikisource.org/wiki/晉書/卷003, açıldı, okundu) — 「冬十二月丙寅，設壇于南郊」", "ic_not_ham_gun": "8 Şubat 266 (Jülyen; ganzhi 丙寅)", "gun": "8 Şubat 266 (Jülyen takvimi)", "kesinlik": "gun", "sinir_id": [], "ic_not": "BEYAN: Britannica 'Jin 265' der — Çin yıl adı (咸熙二年); 12. ay Jülyen 266 Şubat'ına düşer. AKADEMİK: de Crespigny (East Asian History 2, 1991, s. 143-165) Batı Jin'i Çin yıl sayımıyla '265-317' diye başlıklandırır; Batı takvimi günü 266-02-08 (丙寅) Jin shu ana metninden ve ganzhi hesabından gelir — 265/266 çelişki değil takvim farkıdır (de Crespigny'nin metninde gün verilmez, doğrulanamadı). Künye cao-wei t ve bati-jin f bu paketle 0266-02-08'e çekildi (önceki 0265-01-01). | [01.01.2027: kaynak alanından taşınan çalışma notu] Fang Xuanling vd., Jin shu juan 3 (Wudi ji) — birincil metin, Wikisource neşri (basılı neşir künyesi doğrulanamadı); Chen Shou, Sanguozhi, Wei zhi juan 4 (Chenliu Wang ji) (https://zh.wikisource.org/wiki/晉書/卷003) — «「冬十二月丙寅，設壇于南郊」 ; 「禮畢，即洛陽宮幸太極前殿」 ; Wei zhi: 「十二月壬戌，天祿永終，歷數在晉」» (KASA SALI kuyruğu 51; KASA PAZAR 4 Kasım 2026)", "ic_not_takvim": "ic_not_takvim: Çin ay-güneş takvimi ganzhi gün adı 丙寅 (泰始元年 12. ay) → Jülyen 0266-02-08 (JDN hesabı; sınama: 乙卯 = 220-11-25, 丁酉 = 311-07-13) = Gregoryen 0266-02-08; 1582 öncesi gün Jülyen kalır", "odak_yer": ["Luoyang"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Sima Yan Cao hanedanını devirip Jin'i kurdu.» (m-020024, devletler.js, 0266-02-08) kaynak sayılmayan atıf: https://www.britannica.com/topic/Jin-dynasty-China-AD-265-316-317-317-420 · https://www.britannica.com/summary/Jin-dynasty-China-AD-265-316-317-317-420 ‖ «Sima Yan Wei'yi sonlandırıp Jin'i kurar.» (m-020025, devletler.js, 0266-02-08) kaynak sayılmayan atıf: https://www.britannica.com/topic/Jin-dynasty-China-AD-265-316-317-317-420 notu: #580: b'den tasinan kaynak/calisma notu: (Britannica 265/266; Cao Huan'ın feragati Şubat 266'ya düşebilir)" },
  { "kimlik":"m-001231","toprak":true, 
   "t": "0266-02-08",
   "devlet": "bati-jin",

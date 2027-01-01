@@ -83,7 +83,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "yayin_adayi": false,
  "baslik": "V. Haçlı Seferi: Dimyat alındı, Mansûre'de ne bozdu?",
  "olay": [
-  "1219-11-05|V. Haçlı Seferi Dimyat'ı"
+  "1219-11-05|Haçlılar Dimyat'ı ele geçirdi (V. Haçlı Seferi)"
  ],
  "kisa": "1217-1221 seferi Dimyat'ı 5 Kasım 1219'da aldı; Mansûre yönündeki hamle bozguna uğradı ve 1221'de sekiz yıllık mütarekeyle çekildi.",
  "metin": "■ NE ZAMAN/NEREDE\n1217-1221; Mısır, Dimyat.\n\n■ TARAFLAR VE İTTİFAKLAR\nHaçlılar / Mısır Eyyûbîleri (el-Melikü'l-Kâmil).\n\n■ KOMUTANLAR/ÖNDERLER\nMacar Kralı Andreas, Avusturya Dükü Leopold, Jean de Brienne, Kardinal Pelagius.\n\n■ KUVVET VE KAYIP\nKaynakta sayı bulunamadı.\n\n■ SEBEP\nKudüs'ü Mısır üzerinden geri almak.\n\n■ SEYİR\n1) Dimyat'ın alınışı (5 Kasım 1219). 2) Mansûre'ye yürüyüş ve bozgun. 3) Ağustos 1221'de mütareke.\n\n■ SONUÇ\nSekiz yıllık mütareke; Haçlılar Mısır'dan çekildi.\n\n■ HARİTADA\nDimyat kısa süre Haçlılarda kalır, sonra iade edilir.",

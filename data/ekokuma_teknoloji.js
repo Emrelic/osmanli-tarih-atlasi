@@ -31,7 +31,7 @@ window.EKOKUMA_TEKNOLOJI = [
 
 { id:"tekno-suveys-1869", tur:"teknik-bilimsel",
   baslik:"Süveyş Kanalı'nın onayı neden 1866'ya kadar gecikti?",
-  olay:["1869-11-17|Süveyş Kanalı açıldı"],
+  olay:["1869-11-17|Süveyş Kanalı'nın açılışı: Mısır üzerinden Hint yolunun kısalması"],
   kisa:"Süveyş Kanalı imtiyazı 1854 ve 1856'da Mısır valisinden alındı; Bâbıâli'nin onayı İngiliz baskısıyla gecikti ve ancak 19 Mart 1866'da verildi. Kanal 1869'da açıldı.",
   metin:"Ferdinand de Lesseps kanal imtiyazını 1854 ve 1856'da Mısır valisi Said Paşa'dan aldı; ama Mısır Osmanlı toprağıydı ve Bâbıâli'nin onayı gerekiyordu. İngiliz baskısı yüzünden onay yıllarca gecikti ve ancak 19 Mart 1866'da verilebildi (Fatma Uygur'un arşiv ve basın taramasına göre). Kanal 1869'un Kasım ayında açıldı.",
   teknoloji:{ ne:"Akdeniz ile Kızıldeniz'i birleştiren kanal", nereden_geldi:"Lesseps'in 1854 ve 1856 imtiyazları (Mısır valisi Said Paşa)", yayilma:"(bu kartta kaynaksız olduğu için çıkarıldı)", direnc:"Bâbıâli onayının İngiliz baskısıyla gecikmesi (onay 19 Mart 1866)", etki:"(bu kartta kaynaksız olduğu için çıkarıldı)", hassasiyet:"yıl" },

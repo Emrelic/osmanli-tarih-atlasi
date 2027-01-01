@@ -3995,7 +3995,6 @@ BILINEN_AYRI = {
     # 6 çift: DOĞU 500-1281 — aynı şablon/olay, AYRI yer ve/veya AYRI gün (her çift okundu; istisna_yaz.py docstring).
     ('Herat: Gazneli hâkimiyeti sona erdi, Selçuklu hâkimiyeti başladı', "Dandanakan Savaşı: Selçuklular Gazneli ordusunu bozguna uğrattı; Horasan Gazneliler'in elinden çıktı"),
     ('Kumbî Sâlih: Ebû Bekir b. Ömer öldü; Gāne dört küçük krallığa bölündü, devlet kimliği yok', 'Ebû Bekir b. Ömer öldü (480, 1087).'),
-    ("Lahor Gazneliler'den Gurlular'a geçti (Hüsrev Melik teslim)", "Gurlular hileyle Lahor'da Hüsrev Melik'i esir alarak Gazneli Devleti'ne son verdi"),
     ('Liaoyang: sahip Jin (Curçen) → Doğu Xia (Pu-xian Wannu)', 'Liaoyang: sahip Doğu Xia (Pu-xian Wannu) → Moğol İmparatorluğu'),
     # ==== DOGU-500-1281 BILINEN_AYRI SONU ====
     # 🆕 21 KASIM 2026 — LAB19, EMRELİC kararı: 6 GÖRÜNÜM ÇİFTİ (olaylar_p0917taraf.js × kronoloji_sinir_*).
@@ -4003,10 +4002,7 @@ BILINEN_AYRI = {
     # görünür (app.js çok taraflı bindirme aynı t+b'yi bir kez ekler). Biri silinirse bir görünüm kaybolur ⇒ BİRLEŞTİRİLMEZ.
     # Sınav: iki kayıt da okundu (aynı gün, aynı kaynak; p0917taraf kaydı kişiler/puan alanlı, sınır kaydı devlet/taraflar/hat alanlı).
     ("İkinci Fransız-Osmanlı düzenlemesi — Tunus-Trablusgarp sınırı Gadames'e kadar uzatıldı", "Fransız–Osmanlı düzenlemesi — Tunus–Trablusgarp sınırı Gadames'e kadar uzatıldı"),
-    ('Refah Anlaşması — Osmanlı ile Mısır Hidivliği arasındaki Refah-Taba hattı tarif edildi', 'Refah Anlaşması — Osmanlı ile Mısır Hidivliği arasındaki Refah–Taba hattı tarif edildi'),
-    ("İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı", "İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı"),
     ("Trablus Sözleşmesi — Tunus ile Trablusgarp vilayeti arasındaki sınır Ras Ecdir'den Gadames'e çizildi", "Trablus Sözleşmesi — Tunus ile Trablusgarp vilayeti arasındaki sınır Ras Ecdir'den Gadames'e çizildi"),
-    ('İstanbul Protokolü — Türk-İran sınırının tahdidi', 'İstanbul Protokolü — Türk-İran sınırının tahdidi'),
     # ⭐ DENETIM-K27-1016 — 16 Ekim 2026. İki BAŞLIK çifti, AYRI YER + AYRI GÜN (yalnız kalıp ortak: 'X'in … teslimi'):
     # Gence 1735-07-09 (TDV gence) ↔ Revan 1735-10-03 (TDV nadir-sah--iran) — Nâdir'in 1735 seferinin İKİ ayrı teslimi, 86 gün arayla;
     # Darfur 1883-12-23 (Slatin'in teslimi, TDV darfur) ↔ Tokar 1884-02-20 (Royle s.275-276) — Batı ve Doğu Sudan, 59 gün arayla.
@@ -4574,8 +4570,6 @@ BILINEN_AYRI = {
      "Osmanlı-İki Sicilya (Napoli) Savunma İttifakı — Fransa'ya karşı ortak dava"),  # no 124 AYRI: Rus ittifakı / Napoli ittifakı
     ('Tilsit Antlaşması — Prusya topraklarının yarısını kaybetti, Varşova Dukalığı kuruldu',
      "Tilsit: Prusya Doğu Frizya'yı bıraktı; bölge Hollanda Krallığı'na verildi"),  # no 125 PARCA: Tilsit (parça: Doğu Frizya)
-    ("Gülistan Antlaşması — Kafkasya'nın büyük kısmı kaybedildi",
-     "Gülistan Antlaşması: Kafkasya'daki hanlıklar Rusya'ya bırakıldı"),  # no 127 GORUNUM: Gülistan
     ("Sugauli ile Kali'nin batısı İngiliz idaresine geçti — Kumaon'un Tibet sınırı İngiliz sınırı oldu",
      'Sugauli Antlaşması yürürlükte — Nepal ovalarını İngilizlere bıraktı'),  # no 128 PARCA: Sugauli (iki ayrı sınır kesimi)
     ('Yakutsk – Srednekolimsk – Nijnekolimsk (Cochrane, Kolıma yolu)',
@@ -4604,8 +4598,6 @@ BILINEN_AYRI = {
      "Bükreş Antlaşması: Yunanistan–Bulgaristan sınırı Belasica'dan Rodoplar'a çizildi"),  # no 146 PARCA: Bükreş 1913 (Yunan-Sırp / Yunan-Bulgar)
     ('İstanbul Protokolü — Türk-İran sınırının tahdidi',
      'İstanbul Protokolü: Osmanlı–İran sınırı ayrıntılı olarak çizildi (Irak kesimi)'),  # no 147 PARCA: İstanbul Protokolü 1913 (genel / Irak kesimi)
-    ('İstanbul Protokolü: Osmanlı–İran sınırı ayrıntılı olarak çizildi (Irak kesimi)',
-     'İstanbul Protokolü — Türk-İran sınırının tahdidi'),  # no 148 PARCA: İstanbul Protokolü 1913 (Irak kesimi / genel)
     ("Hokand'da Türkistan (Hokand) Muhtariyeti ilan edildi: Hokand Sovyet Rusya'dan ayrıldı",
      "Bolşevik kuvvetleri Türkistan (Hokand) Muhtariyeti'ni dağıttı: Hokand Sovyet Rusya'ya geçti"),  # no 149 AYRI: Hokand ilanı / dağıtılması
     ("Villa Giusti Mütarekesi — Avusturya-Macaristan silâh bıraktı, Trento ve Trieste İtalya'ya geçti",

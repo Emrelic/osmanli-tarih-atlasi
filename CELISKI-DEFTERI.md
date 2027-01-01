@@ -3741,3 +3741,18 @@ Encyclopedia of Ukraine: 15 Mart 1943 · Voyenizdat 1985 rehberi «Освобо�
 
 ## Ç-DEVLETSIZ1-0101-2 (Verona'nın Venedik'e dönüşü, 1 Ocak 2027)
 m-038683: 17 Ocak 1517 · Treccani, Dizionario Biografico, «Gritti, Andrea»: 7 Ocak 1517 · Enciclopedia Italiana «Verona»: yalnız 1509-17. KARAR: AÇIK; harita maddenin günüyle (17 Ocak) çizildi, üçüncü kaynak okunmadı.
+
+## Ç-IKIZ2-0101-1 (Akkâ'nın Haçlılara teslimi, 1 Ocak 2027)
+m-006207, m-006208: TDV «Haçlılar» (kayıttaki alıntı): 11 Temmuz 1191 · m-006209, m-022883: TDV «Selâhaddîn-i Eyyûbî» (kayıttaki atıf): 17 Cemâziyelâhir 587 / 12 Temmuz 1191. KARAR: AÇIK; TDV kendi içinde iki gün veriyor, üçüncü kaynak aranmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ2-0101-2 (Prizren Arnavut Cemiyeti'nin kuruluşu, 1 Ocak 2027)
+m-016157: TDV «Prizren» (kayıttaki alıntı): 10 Haziran 1878 · m-028099: TDV «Arnavutluk» (kayıttaki atıf): 13 Haziran 1878. KARAR: AÇIK; üçüncü kaynak aranmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ2-0101-3 (Uygur Kağanlığı'nın kuruluş yılı, 1 Ocak 2027)
+m-002574: TDV «Türk» (kayıttaki alıntı): 744 · m-002578: TDV «Uygurlar» (kayıttaki alıntı): 745. KARAR: AÇIK; maddeler birleştirilmedi.
+
+## Ç-IKIZ2-0101-4 (Hüsrev Şah'ı Gazne'den çıkaran güç, 1 Ocak 2027)
+m-005776: Gurlular; TDV «Gazneliler» (kayıttaki alıntı) yalnız Hüsrev Şah'ın Gazne'yi bırakıp Lahor'a yerleştiğini söyler · m-005768: Oğuzlar; Majumdar (ed.), The Struggle for Empire (1957), kayıttaki alıntı: "driven out of Ghazni by the Ghuzz". KARAR: AÇIK; maddeler birleştirilmedi.
+
+## Ç-IKIZ2-0101-5 (Selâhaddin'in Dımaşk'ı alışı, 1 Ocak 2027)
+m-005952: TDV «Şam» (kayıttaki alıntı): yalnız yıl, 570/1174; gün 1174-01-01 yer tutucusu · m-005963: TDV «Eyyûbîler» (kayıttaki alıntı): 12 Ekim 1174 Mısır'dan hareket günü, şehre giriş günü değil. KARAR: AÇIK; giriş gününü veren kaynak okunmadı, maddeler birleştirilmedi.

@@ -1499,7 +1499,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-seyfuddevle",
   "baslik": "Seyfüddevle kimdir?",
   "olay": [
-   "0944-10-29|Seyfüddevle Halep'e girdi: Hamdânîler'in Halep kolu kuruldu",
+   "0944-10-29|Seyfüddevle Halep'e girdi; Hamdânîler'in Halep kolu kuruldu",
    "0967-02-08|Seyfüddevle Halep'te öldü; oğlu Sa'düddevle yerine geçti"
   ],
   "kisa": "Halep Hamdânî emirliğinin kurucusu ve Bizans sınırının savunucusu.",
@@ -1514,7 +1514,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-seyfuddevle",
   "baslik": "Seyfüddevle nasıl hatırlandı?",
   "olay": [
-   "0944-10-29|Seyfüddevle Halep'e girdi: Hamdânîler'in Halep kolu kuruldu",
+   "0944-10-29|Seyfüddevle Halep'e girdi; Hamdânîler'in Halep kolu kuruldu",
    "0967-02-08|Seyfüddevle Halep'te öldü; oğlu Sa'düddevle yerine geçti"
   ],
   "kisa": "Şair el-Mütenebbî'nin methiyelerindeki kahraman emir olarak.",

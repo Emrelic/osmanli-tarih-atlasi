@@ -19,7 +19,7 @@ window.EKOKUMA_MAC2_DEVLET_I_1215 = [
 
 { id:"tartisma-ebul-heyca-abdullah-musul-valiligi-904-905", tur:"tartisma",
   baslik:"Ebü'l-Heycâ Abdullah b. Hamdân Musul valiliğine 904'te mi 905'te mi getirildi?",
-  olay:["0905-11-02|Ebü'l-Heycâ Abdullah b. Hamdân Musul valiliğine getirildi: Hamdânî hâkimiyetinin başlangıcı"],
+  olay:["0905-11-02|Ebü'l-Heycâ Abdullah b. Hamdân Musul valiliğine getirildi"],
   kisa:"Lane-Poole atamayı '904 (hicrî 292)' diye yazar; atlas 905-11-02 günü veriyor. Hicrî 292 yılı hem 904 hem 905'e taşar, bu yüzden iki tarih çelişmeyebilir; ama gün belli değildir.",
   metin:"Lane-Poole (The Mohammadan Dynasties, Hamdanids bölümü): 'in 904 (292) Abu-l-Hayja Abd-Allah b. Hamdan was appointed governor of Mosil and its dependencies; and from this time the power of the Hamdanids greatly increased.' Okunan yer bu cümleden ibarettir; gün/ay yok. Cambridge Medieval History IV ve V Ebü'l-Heycâ'nın atamasını anmaz (yalnız Musul'daki Hamdânî ailesini genel olarak; Seyfüddevle ve Hasan'ı).",
   kesinlik:"orta",

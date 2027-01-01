@@ -1,0 +1,345 @@
+{
+ "not": "Okunmuş, 200 sınırı yüzünden UYGULANMAMIŞ birleşim hükümleri. kal=kalan, sil=silinecek, b/d/e=yeni başlık/metin/[eski,yeni] parça, g=gün, k=gerekçe. belirsiz:true olanda kaynak ya da gün çelişkisi önce karara bağlanır.",
+ "islemler": [
+  {
+   "n": 1,
+   "kal": "m-017199",
+   "sil": [
+    "m-017196"
+   ],
+   "belirsiz": true
+  },
+  {
+   "n": 8,
+   "kal": "m-018100",
+   "sil": [
+    "m-029629"
+   ],
+   "belirsiz": true
+  },
+  {
+   "n": 23,
+   "kal": "m-006207",
+   "sil": [
+    "m-006208"
+   ],
+   "d": "Hıttîn ve Kudüs'ün kaybı Avrupa'da III. Haçlı Seferi'ni doğurdu. Fransa kralı Philippe 20 Nisan, İngiltere kralı Richard 8 Haziran 1191'de Akkâ kuşatmasına katıldı. Şiddetli hücumlar karşısında müslüman garnizon Selâhaddin'in izni olmadan şehri teslim etti. Akkâ, Kudüs Krallığı'nın yeni merkezi oldu ve 1291'e kadar Haçlı elinde kaldı.",
+   "belirsiz": true
+  },
+  {
+   "n": 30,
+   "kal": "m-015317",
+   "sil": [
+    "m-015318"
+   ],
+   "d": "İngiliz-Avusturya donanması Beyrut'u topa tuttu; Lübnan dağlarında Mısır idaresine karşı ayaklanan halka silah dağıtıldı. İbrâhim Paşa'nın Suriye'deki kontrolü iç isyan ve dış müdahale arasında çöktü; dokuz yıllık Suriye işgalinin sonu görünüyordu."
+  },
+  {
+   "n": 41,
+   "kal": "m-012128",
+   "sil": [
+    "m-012127"
+   ]
+  },
+  {
+   "n": 59,
+   "kal": "m-015259",
+   "sil": [
+    "m-015260"
+   ]
+  },
+  {
+   "n": 95,
+   "kal": "m-001436",
+   "sil": [
+    "m-020154"
+   ]
+  },
+  {
+   "n": 133,
+   "kal": "m-016721",
+   "sil": [
+    "m-016719"
+   ]
+  },
+  {
+   "n": 143,
+   "kal": "m-007355",
+   "sil": [
+    "m-023329"
+   ]
+  },
+  {
+   "n": 144,
+   "kal": "m-008477",
+   "sil": [
+    "m-023966"
+   ]
+  },
+  {
+   "n": 149,
+   "kal": "m-002574",
+   "sil": [
+    "m-002572",
+    "m-002573"
+   ],
+   "d": "Uygurlar 744'te Basmılları bozguna uğratıp Ötüken'de Büyük Uygur Kağanlığı'nı kurdu; kağanlığın ilanı için 745 yılı da verilir. Orhon-Selenge merkezli Moğolistan hâkimiyeti izledi.",
+   "belirsiz": true
+  },
+  {
+   "n": 154,
+   "kal": "m-009795",
+   "sil": [
+    "m-009794"
+   ],
+   "k": "Yaş: silinen maddede on beş, kalanda on dört yazıyordu; aynı kaynağa (Engel 2001) dayanıyorlar, kalan metin değiştirilmedi.",
+   "belirsiz": true
+  },
+  {
+   "n": 167,
+   "kal": "m-016947",
+   "sil": [
+    "m-016946"
+   ],
+   "d": "28 Haziran 1914'te Avusturya-Macaristan veliahdı ile eşi Saraybosna'da bir Sırp milliyetçisi tarafından öldürüldü. Suikast otuz gün içinde Avrupa'yı savaşa sürükleyen krizi başlattı; İttifak ve İtilâf devletlerinin zincirleme olarak birbirine savaş açmasına yol açtı."
+  },
+  {
+   "n": 177,
+   "kal": "m-038217",
+   "sil": [
+    "m-002229",
+    "m-020609"
+   ]
+  },
+  {
+   "n": 179,
+   "kal": "m-001524",
+   "sil": [
+    "m-038191",
+    "m-020211"
+   ],
+   "d": "Sâsânî hükümdarı Fîrûz doğuda Akhunlar'la (Eftalit) yaptığı savaşta esir düştü ve ağır şartlarla barışa razı oldu; sonra Doğu İran yağmalandı, Fîrûz'un ordusu yok edilip kendisi öldürüldü."
+  },
+  {
+   "n": 180,
+   "kal": "m-001667",
+   "sil": [
+    "m-038195",
+    "m-020305"
+   ],
+   "d": "Sâsânîlerin en meşhur hükümdarlarından I. Hüsrev (Enûşirvân) 531'de babası Kubâd'ın yerine tahta geçti ve 48 yıl hüküm sürdü (531-579). Yönetimi yeniden örgütledi, vergi, arazi ve ordu reformları yaptı, Mazdek hareketini bastırdı."
+  },
+  {
+   "n": 181,
+   "kal": "m-001871",
+   "sil": [
+    "m-020432"
+   ]
+  },
+  {
+   "n": 182,
+   "kal": "m-002320",
+   "sil": [
+    "m-002319",
+    "m-020643"
+   ],
+   "d": "Kûfe'ye gelmekte olan Hz. Hüseyin'in yolu Ubeydullah b. Ziyâd'ın kuvvetlerince kesildi; 10 Muharrem 61'de (10 Ekim 680) Kerbelâ'daki çarpışmada Hz. Hüseyin ve beraberindekilerin tamamına yakını öldürüldü."
+  },
+  {
+   "n": 183,
+   "kal": "m-002344",
+   "sil": [
+    "m-002343",
+    "m-020654"
+   ],
+   "d": "Suriye'de Emevî hânedanının dağılması tehlikesi karşısında Câbiye görüşmelerinden Mervân b. Hakem 3 Zilkade 64'te (22 Haziran 684) halife olarak çıktı; Yezîd'in oğlu Hâlid birinci, Amr b. Saîd ikinci veliaht kabul edildi."
+  },
+  {
+   "n": 184,
+   "kal": "m-002884",
+   "sil": [
+    "m-002883",
+    "m-020899"
+   ],
+   "d": "Emîn'le Me'mûn arasındaki iç savaş Bağdat'ın uzun kuşatmasıyla sonuçlandı; Emîn 24 Muharrem 198 gecesi (24 Eylül 813) öldürüldü. Savaş Arap ve İranlı unsurların iktidar mücadelesi olarak yorumlanır; Me'mûn'un galibiyeti Arapları devlet idaresinden uzaklaştırdı."
+  },
+  {
+   "n": 185,
+   "kal": "m-002893",
+   "sil": [
+    "m-020906"
+   ]
+  },
+  {
+   "n": 186,
+   "kal": "m-002974",
+   "sil": [
+    "m-002973",
+    "m-020955"
+   ],
+   "d": "Bizans seferi sırasında 18 Receb 218'de (9 Ağustos 833) ölen Me'mûn'un yerine bazı kumandanlar oğlu Abbas'ı istedi; Afşin başta Türk kumandanlar kardeşi Mu'tasım'ı destekledi. Mu'tasım Bağdat'a dönüp taç giydi ve ordunun ağırlığını Türklere kaydırdı."
+  },
+  {
+   "n": 187,
+   "kal": "m-002991",
+   "sil": [
+    "m-038242",
+    "m-002990",
+    "m-020962"
+   ],
+   "d": "Me'mûn'dan beri bastırılamayan, Azerbaycan'da yaklaşık yirmi yıl Abbâsî ordularını yıpratan Hürremî isyanı, Mu'tasım'ın Afşin'i Cibâl ve Azerbaycan'a göndermesiyle sona erdi. Karargâhı Bezz'i kaybeden Bâbek bir Ermeni'nin yanına sığındıktan sonra yakalandı; Afşin onu Berzend'e, oradan halifenin emriyle Sâmerrâ'ya götürdü. 3 Safer 223'te (4 Ocak 838) halifenin huzurunda el ve ayakları kesilerek idam edildi; Mu'tasım Müslüman hükümdarlara zafernâmeler gönderdi."
+  },
+  {
+   "n": 188,
+   "kal": "m-003179",
+   "sil": [
+    "m-003178",
+    "m-038258",
+    "m-021083"
+   ],
+   "d": "Saffârî hânedanının kurucusu Ya'kūb b. Leys, Abbâsîler'e karşı yeni hazırlıklar içindeyken 14 Şevval 265'te (9 Haziran 879) öldü. Vasiyeti üzerine kardeşi Amr hânedanın başına geçti; küçük kardeş Ali kabul etmediyse de ordu Amr'a biat etti. Amr hemen Halife Mu'temid'e itaatini bildirdi, halife ona bazı vilâyetlerin idaresini ve Bağdat şurtalığını verdi."
+  },
+  {
+   "n": 189,
+   "kal": "m-003241",
+   "sil": [
+    "m-003237",
+    "m-021119"
+   ],
+   "d": "Türk kumandanların baskısından kurtulmak isteyen Mu'temid 892'de hilâfet merkezini Sâmerrâ'dan Bağdat'a nakletti; 56 yıllık 'Sâmerrâ devri' sona erdi. Merkezin dönmesi halifenin siyasî nüfuzunu fazla artırmadı."
+  },
+  {
+   "n": 194,
+   "kal": "m-006204",
+   "sil": [
+    "m-022880"
+   ]
+  },
+  {
+   "n": 197,
+   "kal": "m-013737",
+   "sil": [
+    "m-013736",
+    "m-013735"
+   ],
+   "d": "Alman asıllı çariçe Katerina, muhafız subaylarının (bir kısmı âşığı) desteğiyle eşi III. Petro'yu devirip tahta çıktı; Petro birkaç gün sonra şüpheli koşullarda öldürüldü. 1796'ya dek süren 34 yıllık saltanatı Rusya'nın toprak olarak en büyük genişlemesine ve \"Aydınlanmış Otokrasi\" söylemine sahne oldu; Kırım'ın ilhakı (1783), Polonya paylaşımları ve Osmanlı'ya karşı iki büyük savaş onun döneminde oldu."
+  },
+  {
+   "n": 199,
+   "kal": "m-039385",
+   "sil": [
+    "m-031429"
+   ]
+  },
+  {
+   "n": 206,
+   "kal": "m-017141",
+   "sil": [
+    "m-017140"
+   ],
+   "d": "Batı Cephesi'nde 1 Temmuz 1916'da Somme Muharebesi başladı; Britanya ordusu, tarihinin en kanlı günü olan ilk günde yaklaşık 57.000 kayıp verdi. İngilizler 15 Eylül'de bu cephede tankı ilk kez kullandı. Beş ay süren taarruz yalnızca birkaç kilometrelik toprak kazandırdı ve siper savaşının insan maliyetinin en yaygın simgesi oldu."
+  },
+  {
+   "n": 212,
+   "kal": "m-000548",
+   "sil": [
+    "m-038141",
+    "m-019369"
+   ],
+   "d": "Anşan kralı Kyros, Medya kralı Astyages'e karşı ayaklandı; onu yenip tutsak aldı ve Med krallarının şehri Ekbatana'yı ele geçirdi. Nabonid Kroniği olayı Nabonid'in 6. yılına (MÖ 550/549) koyar. Medya Krallığı böylece sona erdi, Ahameniş İmparatorluğu doğdu ve İran platosu ilk kez Persler eliyle birleşti.",
+   "b": "Kyros Medya kralı Astyages'i yenip Ekbatana'yı (Hamedan) aldı",
+   "belirsiz": true
+  },
+  {
+   "n": 214,
+   "kal": "m-011769",
+   "sil": [
+    "m-011768",
+    "m-025405"
+   ],
+   "k": "Yaş: silinen maddede on yedi yazıyordu; iki madde de aynı kaynağa dayanıyor, kalan metin değiştirilmedi.",
+   "belirsiz": true
+  },
+  {
+   "n": 216,
+   "kal": "m-003764",
+   "sil": [
+    "m-003763",
+    "m-021472"
+   ]
+  },
+  {
+   "n": 218,
+   "kal": "m-003162",
+   "sil": [
+    "m-038253",
+    "m-003161",
+    "m-021070"
+   ],
+   "d": "Receb 262'de (Nisan 876) Ya'kūb, Bağdat'a 50 mil mesafedeki Deyrülâkūl'de Abbâsî kuvvetlerine karşı hayatında ilk defa yenildi; Saffârî ilerleyişi Irak'ta durdu. Ya'kūb öcünü almak için hazırlık yaparken, üç yıl sonra öldü."
+  },
+  {
+   "n": 223,
+   "kal": "m-011415",
+   "sil": [
+    "m-025284"
+   ]
+  },
+  {
+   "n": 229,
+   "kal": "m-012845",
+   "sil": [
+    "m-012838",
+    "m-012847",
+    "m-012846"
+   ],
+   "d": "Papalığın öncülüğünde Avusturya, Lehistan ve Venedik arasında Osmanlı'ya karşı Kutsal İttifak (Mukaddes İttifak) kuruldu; 1686'da Rusya da katıldı. Böylece imparatorluk on altı yıl sürecek çok cepheli bir savaşa girdi. Savaş Lehistan'ı Rusya ile aynı safta buluşturarak siyasî bağımlılığın kapısını araladı; Girit'i kaybetmiş Venedik için kayıplarını telafi etmenin son fırsatıydı."
+  },
+  {
+   "n": 230,
+   "kal": "m-003159",
+   "sil": [
+    "m-021069"
+   ]
+  },
+  {
+   "n": 231,
+   "kal": "m-002037",
+   "sil": [
+    "m-020515"
+   ]
+  },
+  {
+   "n": 232,
+   "kal": "m-002638",
+   "sil": [
+    "m-002633",
+    "m-020785",
+    "m-020783"
+   ]
+  },
+  {
+   "n": 234,
+   "kal": "m-001934",
+   "sil": [
+    "m-039565",
+    "m-020477"
+   ]
+  },
+  {
+   "n": 235,
+   "kal": "m-015128",
+   "sil": [
+    "m-015129"
+   ],
+   "d": "Napolyon'u 1799'da durduran kale, altı ay boyunca direndi. Kuşatma, Mısır ordusunun modern topçusunun ilk büyük sınavıydı; Mısır'ın artık bölgenin en güçlü kara ordusuna sahip olduğunu gösterdi."
+  },
+  {
+   "n": 236,
+   "kal": "m-005768",
+   "sil": [
+    "m-022651"
+   ]
+  }
+ ]
+}

@@ -142,11 +142,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Karaman Bey'in oğlu Mehmed Bey, Ermenek subaşılığına atanarak beyliğin başına geçti ve Akdeniz kıyısına doğru genişleme siyaseti izlemeye başladı.",
   kaynak:"karamanogullari" },
 
-{ taraflar: ["karaman", "selcuklu"], kimlik:"m-007602","toprak":true,  t:"1277-05-14", b:"Mehmed Bey Konya'yı ele geçirip Türkçeyi resmî dil ilan etti", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Karamanoğulları» Mehmed Bey'in Konya'yı alışını «9 Zilhicce 675 / 14 Mayıs 1277» verir (hicrî ve milâdî gün birlikte); atlasın eski 13 Mayıs günü kaynaksızdı (13 Mayıs günü başka maddelerde Karaman'dan «gün komşudan» devralınmıştı). ≥2 bağımsız akademik kaynak TDV'ye karşı çıkmadı (İnalcık, Emecen, Uzunçarşılı OKUNMADI) → TDV günü.", tur:"toprak-kazanc",
-  onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kazanc","idari","kultur","konu-askeri","konu-idari","konu-kultur"],
-  yer_id:"Konya",
-  d:"Mehmed Bey, Selçuklu tahtına Cimri lakaplı Alâeddin Siyavuş'u oturtarak Konya'yı ele geçirdi ve kendisi vezir oldu. Bu sırada divanda, medresede ve resmî dairelerde Türkçe dışında dil kullanılmasını yasakladığı rivayet edilir — Anadolu'da Türkçenin resmî dil ilanı olarak anılan en erken örneklerdendir. Hâkimiyet kısa sürdü.",
-  kaynak:"karamanogullari" },
+{ taraflar:["karaman", "selcuklu"], kimlik:"m-007602", toprak:true, t:"1277-05-14", b:"Mehmed Bey Konya'yı ele geçirip Türkçeyi resmî dil ilan etti", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Karamanoğulları» Mehmed Bey'in Konya'yı alışını «9 Zilhicce 675 / 14 Mayıs 1277» verir (hicrî ve milâdî gün birlikte); atlasın eski 13 Mayıs günü kaynaksızdı (13 Mayıs günü başka maddelerde Karaman'dan «gün komşudan» devralınmıştı). ≥2 bağımsız akademik kaynak TDV'ye karşı çıkmadı (İnalcık, Emecen, Uzunçarşılı OKUNMADI) → TDV günü.", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kazanc", "idari", "kultur", "konu-askeri", "konu-idari", "konu-kultur"], yer_id:"Konya", d:"Mehmed Bey, Selçuklu tahtına Cimri lakaplı Alâeddin Siyavuş'u oturtarak Konya'yı ele geçirdi ve kendisi vezir oldu. Bu sırada divanda, medresede ve resmî dairelerde Türkçe dışında dil kullanılmasını yasakladığı rivayet edilir — Anadolu'da Türkçenin resmî dil ilanı olarak anılan en erken örneklerdendir. Hâkimiyet kısa sürdü.", kaynak:"karamanogullari", odak_yer:["Ermenek"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Mehmed Bey Konya'yı kısa süreliğine ele geçirip Türkçeyi resmî dil ilan etti» (m-023429, devletler.js, 1277-05-14) kaynak sayılmayan atıf: TDV «Karamanoğulları» Mehmed Bey'in Konya'yı alışını «9 Zilhicce 675 / 14 Mayıs 1277» verir (hicrî ve milâdî gün birlikte); atlasın eski 13 Mayıs günü kaynaksızdı (13 Mayıs günü başka maddelerde Karaman'dan «gün komşudan» devralınmıştı). ≥2 bağımsız akademik kaynak TDV'ye karşı çıkmadı (İnalcık, Emecen, Uzunçarşılı OKUNMADI) → TDV günü. notu: [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ-1113 BEYLİKLER: TDV «Karamanoğulları» Mehmed Bey'in Konya'yı alışını «9 Zilhicce 675 / 14 Mayıs 1277» verir (hicrî ve milâdî gün birlikte); atlasın eski 13 Mayıs günü kaynaksızdı (13 Mayıs günü başka maddelerde Karaman'dan «gün komşudan» devralınmıştı). ≥2 bağımsız akademik kaynak TDV'ye karşı çıkmadı (İnalcık, Emecen, Uzunçarşılı OKUNMADI) → TDV günü." },
 
 { kimlik:"m-007607","toprak":false,  odak_yer:["Silifke","Ermenek"], taraflar:["karaman"], t:"1277-11-01", b:"Mehmed Bey, Moğollara karşı İç İl'de savaşırken öldü", tur:"son",
   onem:4, dunya:1, kapsam:"dis", etiket:["savas","hukumdar","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -286,11 +282,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Yıldırım Bayezid, esir aldığı Alâeddin Bey'i idam ettirdi ve beyliğin topraklarının büyük bölümünü doğrudan ilhak etti; yalnızca İç İl bölgesi Şeyh Hasan yönetiminde bağımsızlığını bir süre daha korudu.",
   kaynak:"karamanogullari" },
 
-{ taraflar: ["timurlu", "karaman"], kimlik:"m-009107","toprak":true,  sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi", tur:"kurulus",
-  onem:4, dunya:1, kapsam:"ic", etiket:["kurulus","ittifak","konu-siyasi","konu-diplomasi"],
-  yer_id:"",
-  d:"Timur, Ankara Savaşı'nda Yıldırım Bayezid'i yenip esir aldıktan sonra, ölçülü bir siyasetle Alâeddin Bey'in oğulları Mehmed ve Ali Bey'e babalarının topraklarını iade etti; beylik böylece yeniden kuruldu.", ic_not_d:"⚠️ Ankara Savaşı'nın kendisi bu dosyada ayrı bir madde olarak TEKRARLANMADI — bkz. `kronoloji_timurlu.js`; bu madde yalnız Karamanoğulları'nın kendi restorasyonunu anlatır.",
-  kaynak:"karamanogullari", kapsam_genis:true, ic_not:"LAB2-3112: Tek kaynak (TDV Karamanoğulları, F. Sümer, c.24): iade 'Ankara Savaşı’ndan (1402) sonra' — gün/ay yok. t 1402-07-28 Ankara Savaşı günüdür, en erken sınır olarak seçildi (BEYANLI YAKLAŞIKLIK); gerçek iade Timur'un Anadolu'dan çekilmesinden (1403) önce, 1402 sonbaharı-kışına düşebilir." },
+{ taraflar:["timurlu", "karaman"], kimlik:"m-009107", toprak:true, sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur, Alâeddin'in oğullarına toprakları geri verdi", tur:"kurulus", onem:4, dunya:1, kapsam:"ic", etiket:["kurulus", "ittifak", "konu-siyasi", "konu-diplomasi"], yer_id:"", d:"Timur, Ankara Savaşı'nda Yıldırım Bayezid'i yenip esir aldıktan sonra, ölçülü bir siyasetle Alâeddin Bey'in oğulları Mehmed ve Ali Bey'e babalarının topraklarını iade etti; beylik böylece yeniden kuruldu.", ic_not_d:"⚠️ Ankara Savaşı'nın kendisi bu dosyada ayrı bir madde olarak TEKRARLANMADI — bkz. `kronoloji_timurlu.js`; bu madde yalnız Karamanoğulları'nın kendi restorasyonunu anlatır.", kaynak:"karamanogullari", kapsam_genis:true, ic_not:"LAB2-3112: Tek kaynak (TDV Karamanoğulları, F. Sümer, c.24): iade 'Ankara Savaşı’ndan (1402) sonra' — gün/ay yok. t 1402-07-28 Ankara Savaşı günüdür, en erken sınır olarak seçildi (BEYANLI YAKLAŞIKLIK); gerçek iade Timur'un Anadolu'dan çekilmesinden (1403) önce, 1402 sonbaharı-kışına düşebilir.", odak_yer:["Ankara"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Ankara Savaşı sonrası Timur'un desteğiyle yeniden kuruldu» (m-024308, devletler.js, 1402-07-28)" },
 
 
 { kimlik:"m-009285","toprak":true,  taraflar:["karaman"], t:"1414-06-01", b:"Beyşehir, Seydişehir ve Akşehir Çelebi Mehmed'e bırakıldı", tur:"toprak-kayip",
@@ -917,11 +909,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Halktan zorla para toplayan III. Alâeddin Keykubad tahttan uzaklaştırılıp II. Mesud 702 (1302) yılında ikinci defa tahta çıkarıldı; bu dönemi de başarısız geçen II. Mesud 708'de (1308) öldü.",
   kaynak:"selcuklular" },
 
-{ taraflar: ["selcuklu", "ilhanli"], kimlik:"m-007964","toprak":true,  t:"1308-01-01", b:"Son Selçuklu sultanının ölümüyle devlet fiilen sona erdi", tur:"son",
-  onem:5, dunya:3, kapsam:"ic", etiket:["son", "II. Mesud", "konu-siyasi", "konu-kisiler"],
-  yer_id:"Konya",
-  d:"İkinci kez tahta çıkan II. Mesud'un 708 (1308) yılında ölümüyle Anadolu Selçuklu Devleti'nin sultanlar zinciri sona erdi; devlet fiilen dağılmış, toprakları çoktan beri Moğol valilerinin ve Anadolu beyliklerinin eline geçmişti. Selçuklu'nun bıraktığı siyasi miras üzerine kurulan beylikler arasından Osmanlı, birliği yeniden sağlayacaktı.",
-  kaynak:"selcuklular" },
 
 
 // ═══════════════════ ARTUKOĞULLARI (1102-1409) ═══════════════════
@@ -944,11 +931,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Artuk Bey'in oğlu Necmeddin İlgazi, maiyetindeki Türkmenlerle Mardin'e gidip idareyi ele aldı ve 500 (1106) yılında Selçuklu Devleti'ne tâbi olarak Artukluların Mardin kolunu kurdu. Bu kol üç asra yakın sürecek ve Artuklu hânedanının en uzun ömürlü kolu olacaktı — 1409'a kadar ayakta kalacaktı.",
   kaynak:"artuklular" },
 
-{ kimlik:"m-005269","toprak":true,  taraflar:["artuklu"], t:"1112-01-01", b:"Belek b. Behrâm Harput'a hâkim oldu, Harput kolu doğdu", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Harput", "Belek", "Çubukoğulları", "konu-askeri", "konu-kisiler"],
-  yer_id:"Harput (Elazığ)",
-  d:"1085 civarında Çubuk Bey tarafından kurulan Çubukoğulları Beyliği'nin merkezi olan Harput, Artuklu beyi Belek b. Behrâm tarafından ele geçirilerek bu küçük beyliğe son verildi. Böylece Harput ve çevresindeki Palu, Çemişkezek toprakları Artuklu hâkimiyetine girdi ve Harput kolunun temeli atıldı.",
-  kaynak:"harput" },
 
 { kimlik:"m-005308","toprak":true,  taraflar:["artuklu"], t:"1117-05-05", b:"İlgazi Halep'in idaresini ele aldı", tur:"toprak-kazanc",
   onem:4, dunya:2, kapsam:"dis", etiket:["Halep", "İlgazi", "Selçuklu", "konu-askeri"],
@@ -956,11 +938,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Haçlı baskısı altında bunalan Halep ileri gelenlerinin daveti üzerine şehre giden Necmeddin İlgazi, Muharrem 511 (Mayıs 1117) tarihinde idareyi ele aldı. Bu adımla Halep'teki Selçuklu meliklik yönetimi fiilen sona erdi ve Mardin Artukluları bölgenin en güçlü Müslüman gücü hâline geldi.",
   kaynak:"ilgazi-necmeddin" },
 
-{ kimlik:"m-005340","toprak":false,  taraflar:["artuklu"], t:"1119-06-28", b:"Tel İfrîn (Sarmada) Savaşı'nda Haçlı ordusu imha edildi", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["savas", "Haclilar", "Sarmada", "Roger", "konu-askeri"],
-  yer_id:"Halep",
-  d:"Necmeddin İlgazi, Antakya Prinkepsi Roger de Salerno komutasındaki Haçlı ordusunu Tel İfrîn vadisinde 17 Rebîülevvel 513 (28 Haziran 1119) tarihinde ağır bir yenilgiye uğrattı; Haçlı tarihçileri bu bozgunu 'Ager Sanguinis' (Kan Tarlası) olarak andı. Zafer, Mardin Artuklularının bölgedeki Haçlı varlığına karşı en büyük başarılarından biri oldu.",
-  kaynak:"ilgazi-necmeddin" },
 
 { kimlik:"m-005371","toprak":false,  taraflar:["artuklu"], t:"1122-11-19", b:"Necmeddin İlgazi vefat etti, Timurtaş tahta çıktı", tur:"hukumdar",
   onem:3, dunya:2, kapsam:"ic", etiket:["hukumdar", "İlgazi", "Timurtaş", "konu-hanedan"],
@@ -1094,17 +1071,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Nâsırüddin Mahmud'un ölümü üzerine Hasankeyf-Âmid Artuklu tahtına oğlu Melik Mesud geçti. Onun saltanatı, kolun 1232'deki Eyyûbî ilhakıyla sona erecek son dönemdi.",
   kaynak:"hasankeyf", yer_id:"Diyarbakır" },
 
-{ taraflar: ["eyyubi", "artuklu"], kimlik:"m-006865","toprak":true,  t:"1232-01-01", b:"El-Melikü'l-Kâmil Hasankeyf'i ilhak etti, Hasankeyf kolu sona erdi", tur:"son",
-  onem:5, dunya:2, kapsam:"dis", etiket:["son", "Hasankeyf", "Eyyubi", "Kamil", "konu-siyasi"],
-  yer_id:"",
-  d:"Eyyûbî hükümdarı el-Melikü'l-Kâmil önce Âmid'i, ardından 629 (1232) yılında Hasankeyf'i işgal ederek Artukluların Hasankeyf koluna son verdi. Şehir ve çevresi, el-Melikü'l-Kâmil'in oğlu es-Sâlih Eyyûb'un idaresine bırakıldı; böylece beyliğin en eski kolu 130 yıllık hâkimiyetinin ardından tarih sahnesinden çekildi.",
-  kaynak:"hasankeyf", yer_kon:[37.7128,41.4067] },
 
-{ kimlik:"m-006889","toprak":true,  taraflar:["artuklu"], t:"1234-08-01", b:"Anadolu Selçukluları Harput Kalesi'ni fethetti, Harput kolu sona erdi", tur:"toprak-kayip",
-  onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip", "Harput", "Selcuklu", "son", "konu-askeri", "konu-siyasi"],
-  yer_id:"Harput (Elazığ)",
-  d:"Anadolu Selçuklu Sultanlığı, Ağustos 1234'te kumandan Kemâleddin Kamyar'ı Harput Kalesi'ni fethetmekle görevlendirdi. Kale ele geçirilince Artukluların Harput kolu sona erdi ve bölge Selçuklu hâkimiyetine girdi.",
-  kaynak:"harput" },
 
 { kimlik:"m-006973","toprak":false,  taraflar:["artuklu"], t:"1239-01-01", b:"Artuk Arslan öldü, I. Necmeddin Gazi Mardin tahtına çıktı", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["hukumdar", "Mardin", "Necmeddin Gazi", "konu-kisiler", "konu-hanedan"],
@@ -1393,11 +1360,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Şehsuvaroğlu Ali Bey, Şam beylerbeyi Canbirdi Gazâlî'nin Osmanlı'ya karşı başlattığı ayaklanmanın bastırılmasında Osmanlı kuvvetlerine destek verdi: sefere katılması için kendisine emir gönderilmişti ve isyancı ordu 27 Ocak 1521'de Mastaba'da bozguna uğradı. Bu, beyliğin son yıllarında Osmanlı'ya sadakatinin bir başka göstergesiydi.",
   kaynak:"TDV `canbirdi-gazali`: '27 Ocak 1521'de yapılan savaşta Canbirdi'nin ordusu bozguna uğradı.' · 'Dulkadırlı Şehsuvaroğlu Ali Bey ve Ramazanoğlu Pîrî Bey'e sefere katılmaları için emirler gönderildi.' · önceki dayanak: dulkadirogullari · (yazım TDV'ye uyduruldu: Canberdi → Canbirdi; `canberdi-gazali` slugu 302 ÖLÜ)" },
 
-{ taraflar: ["osmanli", "dulkadir"], kimlik:"m-010747","toprak":true,  t:"1522-01-01", b:"Maraş merkezli Osmanlı eyaleti kuruldu", tur:"idari",
-  onem:5, dunya:2, kapsam:"dis", etiket:["ilhak", "eyalet", "Maraş", "konu-siyasi", "konu-idari"],
-  yer_id:"Maraş",
-  d:"Şehsuvaroğlu Ali Bey'in öldürülmesinin ardından Dulkadır ülkesi doğrudan Osmanlı topraklarına katıldı ve Maraş merkez olmak üzere bir beylerbeyilik/eyalet hâline getirildi. Böylece iki yüzyıla yakın süredir Osmanlı-Memlük arasında tampon bölge olan beylik, idarî olarak da Osmanlı sistemine dâhil oldu.",
-  kaynak:"dulkadirogullari" },
 
 
 // ═══════════════════ AYDINOĞULLARI (1308-1425) ═══════════════════
@@ -1512,11 +1474,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Aydınoğulları'na bağlı yardımcı birlikler, I. Kosova Savaşı'nda Osmanlı ordusu safında yer aldı. Bu katılım, beyliğin Yıldırım Bayezid dönemine doğru giderek artan Osmanlı bağımlılığının bir işaretiydi.",
   kaynak:"aydinogullari", yer_kon:[42.63,21.12] },
 
-{ taraflar: ["aydin", "osmanli"], kimlik:"m-008912","toprak":true,  t:"1390-01-01", b:"İsa Bey'in Yıldırım Bayezid'e tabi olması, ilk ilhak", tur:"vassal",
-  onem:5, dunya:2, kapsam:"ic", etiket:["Bayezid", "tabiiyet", "ilhak", "İsa Bey", "konu-siyasi"],
-  yer_id:"", kapsam_genis:true,
-  d:"Yıldırım Bayezid'in Batı Anadolu beyliklerine yönelik seferi sonrasında İsa Bey Osmanlı tabiiyetini kabul etti; beylik toprakları fiilen Osmanlı idaresine geçti. İsa Bey'e yalnız Tire çevresinin idaresi bırakıldı.",
-  kaynak:"aydinogullari" },
+{ taraflar:["aydin", "osmanli"], kimlik:"m-008912", toprak:true, t:"1390-01-01", b:"İsa Bey'in Yıldırım Bayezid'e tabi olması, ilk ilhak", tur:"vassal", onem:5, dunya:2, kapsam:"ic", etiket:["Bayezid", "tabiiyet", "ilhak", "İsa Bey", "konu-siyasi"], yer_id:"", kapsam_genis:true, d:"Yıldırım Bayezid'in Batı Anadolu beyliklerine yönelik seferi sonrasında İsa Bey Osmanlı tabiiyetini kabul etti; beylik toprakları fiilen Osmanlı idaresine geçti. İsa Bey'e yalnız Tire çevresinin idaresi bırakıldı.", kaynak:"aydinogullari", odak_yer:["Birgi"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Yıldırım Bayezid ilk kez ilhak etti» (m-024198, devletler.js, 1390-01-01)" },
 
 { kimlik:"m-008919","toprak":true,  taraflar:["aydin"], t:"1390-06-01", b:"Tire'nin İsa Bey'e bırakılan idari merkez olması", tur:"idari",
   onem:3, dunya:1, kapsam:"ic", etiket:["Tire", "idari merkez", "İsa Bey", "konu-idari"],
@@ -1524,11 +1482,7 @@ window.KRONOLOJI_ANADOLU = [
   d:"Bayezid'e tabi olduktan sonra İsa Bey'e beyliğin eski topraklarından yalnızca Tire ve çevresinin yönetimi bırakıldı. Bu düzenleme, beyliğin siyasi varlığını sınırlı biçimde 1390 sonrasına taşıyan idari çerçeveyi oluşturdu.",
   kaynak:"aydinogullari" },
 
-{ taraflar: ["aydin", "timurlu"], kimlik:"m-009108","toprak":true,  sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş", tur:"kurulus",
-  onem:5, dunya:1, kapsam:"ic", etiket:["Timur", "Ankara Savaşı", "yeniden kuruluş", "konu-siyasi"],
-  yer_id:"", kapsam_genis:true,
-  d:"Timur'un Ankara Savaşı'nda Yıldırım Bayezid'i yenilgiye uğratmasının ardından, Anadolu beylikleri arasında Aydınoğulları toprakları da eski hânedan mensuplarına iade edildi. Bu, beyliğin kısa süreli ikinci varlık döneminin başlangıcıdır.",
-  kaynak:"aydinogullari" },
+{ taraflar:["aydin", "timurlu"], kimlik:"m-009108", toprak:true, sonra:["m-009096"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş»", t:"1402-07-28", b:"Ankara Savaşı sonrası Timur'un toprakları iadesi, yeniden kuruluş", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", etiket:["Timur", "Ankara Savaşı", "yeniden kuruluş", "konu-siyasi"], yer_id:"", kapsam_genis:true, d:"Timur'un Ankara Savaşı'nda Yıldırım Bayezid'i yenilgiye uğratmasının ardından, Anadolu beylikleri arasında Aydınoğulları toprakları da eski hânedan mensuplarına iade edildi. Bu, beyliğin kısa süreli ikinci varlık döneminin başlangıcıdır.", kaynak:"aydinogullari", odak_yer:["Birgi"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Timur sonrası kısa süreli yeniden kuruldu» (m-024307, devletler.js, 1402-07-28)" },
 
 { kimlik:"m-009130","toprak":false,  odak_yer:["Birgi","İzmir","Ayasuluk (Selçuk)"], taraflar:["aydin"], t:"1403-01-01", b:"Musa Bey'in ölümü, II. Umur'un cülûsu", tur:"hukumdar",
   onem:2, dunya:1, kapsam:"ic", etiket:["Musa Bey", "II. Umur", "cülus", "konu-kisiler", "konu-hanedan"],
@@ -1575,11 +1529,6 @@ window.KRONOLOJI_ANADOLU = [
 
 // ═══════════════════ KİLİKYA ERMENİ KRALLIĞI (1199-1375) ═══════════════════
 
-{ taraflar: ["kilikya-ermeni"], kimlik:"m-006304","toprak":true,  t:"1199-01-06", b:"Levon (I/II), Tarsus'ta taç giyip ilk kral oldu", tur:"kurulus",
-  onem:5, dunya:2, kapsam:"ic", etiket:["kurulus", "taç", "Levon", "konu-siyasi", "konu-hanedan"],
-  yer_id:"Tarsus",
-  d:"Levon, Tarsus Katedrali'nde Kutsal Roma İmparatoru VI. Heinrich'in gönderdiği tacı giyerek Kilikya Ermeni Krallığı'nın ilk kralı oldu; papalık temsilcisi tarafından da kutsandı. Böylece bölgedeki Ermeni beyliği resmen bir krallığa dönüştü (Bournoutian 2006, s.32).",
-  kaynak:"Bournoutian, A Concise History of the Armenian People (2006)" },
 
 { kimlik:"m-006335","toprak":false,  taraflar:["kilikya-ermeni"], t:"1201-01-01", b:"Cenevizlilerle ticaret antlaşması, ayrıcalıklar Venedik'e de genişletildi", tur:"ekonomi",
   onem:3, dunya:2, kapsam:"dis", etiket:["Ceneviz", "Venedik", "ticaret", "konu-ekonomi"],

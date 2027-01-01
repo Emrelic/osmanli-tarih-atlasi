@@ -49,10 +49,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 // I. MERÎNÎLER (1196-1549)
 // ══════════════════════════════════════════════════════════════════
 
-{ taraflar: ["merini"], kimlik:"m-006267","toprak":true,  t:"1196-01-01", b:"Abdülhak b. Mahyû, Zenâte Merînî boyunun beyliğini kurdu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"",
-  etiket:["hanedan","konu-siyasi","konu-hanedan"],
-  d:"Abdülhak, henüz Muvahhid hizmetindeyken Zenâte Berberî boyu Merînîlerin beyliğini kurdu; hanedanın kuruluşu olarak kabul edilir. Bağımsızlaşma bir asrı bulacak bir sürece yayıldı.",
-  kaynak:"TDV `meriniler`: 592/1196'da Abdülhak tahta geçti, hanedanın kurucusu olarak kabul edildi" },
+{ taraflar:["merini"], kimlik:"m-006267", toprak:true, t:"1196-01-01", b:"Abdülhak b. Mahyû, Zenâte Merînî boyunun beyliğini kurdu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"", etiket:["hanedan", "konu-siyasi", "konu-hanedan"], d:"Abdülhak, henüz Muvahhid hizmetindeyken Zenâte Berberî boyu Merînîlerin beyliğini kurdu; hanedanın kuruluşu olarak kabul edilir. Bağımsızlaşma bir asrı bulacak bir sürece yayıldı.", kaynak:"TDV `meriniler`: 592/1196'da Abdülhak tahta geçti, hanedanın kurucusu olarak kabul edildi · TDV «Merînîler» (1196-1465) [yalnız yıl teyitli; gün teyitsiz]", odak_yer:["Fas"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Abdülhak b. Mahyû, Zenâte Merînî boyunun beyliğini kurdu (henüz Muvahhid hizmetinde)» (m-022914, devletler.js, 1196-01-01) notu: [01.01.2027: kaynak alanından taşınan çalışma notu] yıl künyeden: TDV «Merînîler» (1196-1465) [yalnız yıl teyitli; gün teyitsiz]" },
 
 { kimlik:"m-006604","toprak":false,  taraflar:["merini"], t:"1216-01-01", b:"Tâze'de Muvahhid ordusuna zafer", tur:"savas", onem:3, dunya:1, kapsam:"dis", 
   etiket:["askeri","konu-askeri"],
@@ -268,10 +265,7 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Hafsîler, Tunus'ta sonraki medrese mimarisine örnek teşkil edecek Şemmâiyye Medresesi'ni inşa ettirdi.",
   kaynak:"TDV `tunus`: Şemmâiyye Medresesinin inşası (1249)" },
 
-{ kimlik:"m-007493","toprak":false,  taraflar:["hafsi"], t:"1270-07-18", b:"Sekizinci Haçlı Seferi püskürtüldü", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Tunus",
-  etiket:["askeri","konu-askeri","afet","afet-salgin"],
-  d:"Fransa Kralı IX. Louis'nin başında bulunduğu büyük bir Haçlı ordusu Tunus sahillerine saldırdı; veba salgını kralın ve askerlerinin büyük bölümünü telef etti, sefer Tunus surlarına ulaşamadan dağıldı. Ortaçağ Haçlı seferleri döneminin son büyük deniz aşırı seferlerinden biriydi.",
-  kaynak:"TDV `tunus`: \"büyük bir Haçlı ordusunun başında Tunus sahillerine saldırdı… veba salgını yüzünden kral ve askerlerin büyük bölümü telef oldu\" (1270)" },
+{ kimlik:"m-007493", toprak:false, taraflar:["hafsi"], t:"1270-07-18", b:"Sekizinci Haçlı Seferi püskürtüldü", tur:"savas", onem:5, dunya:4, kapsam:"dis", yer_id:"Tunus", etiket:["askeri", "konu-askeri", "afet", "afet-salgin"], d:"Fransa Kralı IX. Louis'nin başında bulunduğu büyük bir Haçlı ordusu Tunus sahillerine saldırdı; veba salgını kralın ve askerlerinin büyük bölümünü telef etti, sefer Tunus surlarına ulaşamadan dağıldı. Ortaçağ Haçlı seferleri döneminin son büyük deniz aşırı seferlerinden biriydi.", kaynak:"TDV `tunus`: \"büyük bir Haçlı ordusunun başında Tunus sahillerine saldırdı… veba salgını yüzünden kral ve askerlerin büyük bölümü telef oldu\" (1270)", odak_yer:["Tunus"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «IX. Louis'nin (Fransa) Tunus'a yönelik Sekizinci Haçlı Seferi'ni püskürttü» (m-023386, devletler.js, 1270-01-01)" },
 
 { kimlik:"m-007740","toprak":false,  taraflar:["hafsi"], t:"1287-01-01", b:"Mehdiye Pizalı-Cenevizli korsanlarca yağmalandı", tur:"savas", onem:2, dunya:2, kapsam:"dis", yer_id:"Mehdiye",
   etiket:["askeri","konu-askeri"],
@@ -306,10 +300,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
 // IV. ZEYYÂNÎLER (TİLİMSAN/ABDÜLVÂDÎLER, 1236-1554)
 // ══════════════════════════════════════════════════════════════════
 
-{ taraflar: ["zeyyani"], kimlik:"m-006904","toprak":true,  t:"1235-01-01", b:"Yağmurasen b. Zeyyân Tilimsan'da hanedanını kurdu", tur:"kurulus", onem:5, dunya:1, kapsam:"ic", yer_id:"Tilimsan",
-  etiket:["hanedan","konu-siyasi","konu-hanedan"],
-  d:"Yağmurasen b. Zeyyân, Abdülvâdî Berberîlerinin reisliğinde Tilimsan merkezli hanedanını kurdu; Merînî ve Hafsî hanedanları arasına sıkışmış üçüncü büyük Mağrib devleti doğdu.",
-  kaynak:"TDV `tilimsan`: Zeyyânîler'in kuruluşu (Yağmurasen b. Zeyyân, 632/1235)" },
 
 { kimlik:"m-007861","toprak":false,  taraflar:["zeyyani"], t:"1299-01-01", b:"Merînî kuşatması — şehir 120.000 can pahasına düşmedi", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"Tilimsan",
   etiket:["askeri","kusatma","konu-askeri"],
@@ -387,10 +377,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"Turgut Reis, Trablusgarp beylerbeyi olarak atandı; dokuz yıl sürecek yönetimi boyunca Osmanlı hâkimiyetini Fizan'a kadar genişletti.",
   kaynak:"TDV `trablusgarp`: Turgut Reis beylerbeyilikle atandı; dokuz yıllık yönetim dönemi başladı (Fizan'a kadar) (1556)" },
 
-{ kimlik:"m-013182","toprak":true,  taraflar:["trablusgarp-ocagi"], t:"1711-01-01", b:"Ahmed Karamanlı özerk hanedanlığını kurdu", tur:"bolunme", onem:5, dunya:2, kapsam:"ic", yer_id:"Trablus",
-  etiket:["hanedan","konu-siyasi","konu-hanedan"],
-  d:"Ahmed Karamanlı, merkezî Osmanlı idaresinden fiilen bağımsız bir hanedan kurarak Trablusgarp'ı yarı bağımsız bir eyalete dönüştürdü; hanedan 1835'e kadar sürecekti.",
-  kaynak:"TDV `trablusgarp`: Yarı bağımsız eyalet konumuna geçiş; Karamanlı ailesinin yönetimi başladı (1711)" },
 
 { kimlik:"m-014408","toprak":false,  taraflar:["trablusgarp-ocagi"], t:"1801-05-14", b:"ABD ile Birinci Barbary Savaşı başladı", tur:"savas", onem:4, dunya:4, kapsam:"dis", yer_id:"Trablus",
   etiket:["askeri","konu-askeri"],
@@ -402,10 +388,6 @@ window.KRONOLOJI_KUZEYAFRIKA = [
   d:"ABD ile Trablusgarp arasındaki savaş bir antlaşmayla sona erdi; Yusuf Karamanlı bağımsız bir güç olarak Batı'yla doğrudan savaşıp masaya oturabildiğini göstermiş oldu.",
   kaynak:"TDV `trablusgarp`: Barbary savaşlarının 1805'te sona ermesi — gün TDV maddesinde verilmiyor, ABD tarihyazımından (Trablusgarp Antlaşması, 10 Haziran 1805) alındı, ayrıca doğrulanmalı" },
 
-{ kimlik:"m-015209","toprak":true,  taraflar:["trablusgarp-ocagi"], t:"1835-01-01", b:"Osmanlı doğrudan idareyi yeniden tesis etti", tur:"toprak-kazanc", onem:5, dunya:2, kapsam:"ic", yer_id:"Trablus",
-  etiket:["reform","konu-askeri","konu-islahat"],
-  d:"Osmanlı, Karamanlı hanedanına son vererek Trablusgarp'ta doğrudan idareyi yeniden kurdu; vilayette Tanzimat ve yeni teşkilat (teşkîlât-ı cedîde) uygulamaya konuldu.",
-  kaynak:"TDV `trablusgarp`: \"Tekrar merkeze bağlanan Trablusgarp'ta Tanzimat ve teşkîlât-ı cedîde\" (1835)" },
 
 
 

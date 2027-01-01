@@ -496,11 +496,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Birlik görüşmeleri için giden heyetteki Georgios Gemistos Plethon, Floransa'da Platon üzerine verdiği derslerle Medici çevresini derinden etkiledi ve Platon Akademisi'nin kurulmasına yol açtı. Bizans siyasî olarak biterken, taşıdığı Yunan mirası İtalyan Rönesansı'na aktarıldı — imparatorluğun dünya tarihine en kalıcı katkısı bu aktarımdır.",
   kaynak:"Cambridge Medieval History vol. VII (Decline of Empire and Papacy), Cambridge UP 1932; archive.org in.ernet.dli.2015.179600, Renaissance bölümü: Mart 1438'de Yunan heyeti Ferrara Konsili'ne geldi; Plethon ve Bessarion heyet üyesi, Bessarion İtalya'da kaldı — okunan: 1438 (Mart; konsil Ocak 1439'da Floransa'ya taşındı) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-009559","toprak":false,  t:"1439-07-06", b:"Floransa birliği ilan edildi", tur:"ittifak",
-  onem:5, dunya:3, kapsam:"dis", etiket:["diplomasi","siyaset","konu-siyasi","konu-diplomasi"],
-  yer_id:"Floransa",
-  d:"Ortodoks ve Katolik kiliselerinin birleştiği ilan edildi; imza atmayan tek piskopos Efesli Markos oldu. Bizans anlatısında birlik, devleti kurtarmak için inancın satılması olarak algılandı ve halk tarafından reddedildi: \"Latin serpuşu yerine Türk sarığı\" sözü bu yılların ürünüdür.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Bizans» https://islamansiklopedisi.org.tr/bizans — «Floransa'da ilân edilen (6 Temmuz 1439) union hiçbir fayda sağlamadı» ; el-kitabi" },
 
 { kimlik:"m-009616","toprak":false,  t:"1444-11-10", b:"Varna bozgunu — birliğin karşılığı olan haçlı seferi çöktü", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["savas","konu-askeri"],

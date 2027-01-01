@@ -227,12 +227,6 @@ window.KRONOLOJI_GURCISTAN = [
   d:"Osmanlılar, Kartli ve büyük şehirleri Tiflis ile Gori'yi ele geçirip ihtida eden İbrahim'i (Kartli Çarı Vahtang'ın oğlu) yurtluk-ocaklık olarak tayin etti. Rusya'ya sığınan Vahtang VI bir daha ülkesine dönemedi; Gürcü tahtı artık doğrudan Osmanlı tayiniyle dolduruluyordu.",
   kaynak:"gurcistan (TDV — 'Osmanlılar ise Kartli ve onun büyük şehirleri Tiflis ve Gori'yi alıp burayı yurtluk ve ocaklık olarak Kartli Çarı Vahtang'ın oğlu olup ihtida eden İbrâhim'e verdiler')" },
 
-{ kimlik:"m-013369","toprak":true,  t:"1724-06-24", b:"İstanbul Mukâsemenâmesi — Gürcistan'ın Osmanlı-Rusya arasında paylaşılması", tur:"toprak-kayip", onem:5, dunya:4, kapsam:"dis",
-  etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],
-  yer_id:"", kapsam_genis:true, odak_yer:["Tiflis"],
-  ic_not:"odak_yer YALNIZ kamera içindir: antlaşma İstanbul'da imzalandı, konusu Gürcistan'ın paylaşımıdır; Tiflis Osmanlı'nın 1723'te aldığı Gürcü başkentidir. Künyenin 1723-06-15..1735-08-12 arası gövdesi olmadığı için sekme gövdeye uçamıyordu. | [01.01.2027: kaynak alanından taşınan çalışma notu] ahmed-iii (TDV, zaten doğrulanmış — bkz. data/olaylar_ek5.js)",
-  d:"Çöken Safevî ülkesi üzerinde Osmanlı ile Rusya'nın karşı karşıya gelmesini önlemek için imzalanan taksim antlaşmasıyla Gürcistan, Şirvan ve Azerbaycan Osmanlı'ya, Hazar'ın batı-güney kıyıları Rusya'ya bırakıldı. Gürcistan'ın kendi rızası olmaksızın iki büyük gücün masasında paylaşılması, ülkenin 18. yüzyıldaki konumunu özetleyen bir andır.",
-  kaynak:"ahmed-iii (TDV)" },
 
 { kimlik:"m-013493","toprak":true,  t:"1736-09-01", b:"İstanbul Antlaşması — Osmanlı'nın on üç yıllık işgalin ardından Gürcistan'dan çekilmesi", tur:"siyaset", onem:4, dunya:3, kapsam:"dis",
   etiket:["antlasma","siyaset","konu-siyasi","konu-diplomasi"],
@@ -244,11 +238,6 @@ window.KRONOLOJI_GURCISTAN = [
 // === D) NADİR ŞAH DÖNEMİ VE KARTLİ-KAHETİ BİRLEŞMESİ (1744-1801) =============
 
 
-{ kimlik:"m-014025","toprak":true,  t:"1783-08-04", b:"Georgievsk Antlaşması — Kartli-Kaheti Rusya himayesine girdi", tur:"antlasma", onem:5, dunya:3, kapsam:"dis",
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  yer_id:"Tiflis",
-  d:"II. Herakli, Osmanlı ve İran baskısına karşı güvence arayışıyla Rusya ile bir himaye antlaşması imzaladı; Kartli-Kaheti dış politikasını Rusya'ya devretti ve karşılığında askerî koruma vaadi aldı. Bu antlaşma, on sekiz yıl sonraki tam ilhakın hukuki zeminini hazırladı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «gurcistan» (islamansiklopedisi.org.tr/gurcistan): Kartli Çarı II. Irakli Rusya himayesini tercih etti, anlaşma 1783 [yalnız yıl teyitli; gün 4 Ağustos teyitsiz]" },
 
 { kimlik:"m-014251","toprak":true,  t:"1795-01-01", b:"Ağa Muhammed Han'ın Tiflis'i tamamen tahrip etmesi", tur:"savas", onem:5, dunya:2, kapsam:"dis",
   etiket:["askeri","savas","konu-askeri"],
