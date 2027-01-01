@@ -83,10 +83,10 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"I. Fernando'nun vârissiz ölümüyle Portekiz tahtı Kastilya kralına kalma tehlikesiyle karşılaştı; Lizbon halkı ve esnafı, Aviz Şövalyeleri büyük üstadı João'yu (gayrimeşru bir kraliyet oğlu) hükümdar naibi ilan etti. İki yıl sürecek bir bağımsızlık savaşının fitili burada ateşlendi.",
   kaynak:"standart akademik kronoloji (Britannica, 'Battle of Aljubarrota'); TDV `portekiz` bu iki yılı 'bağımsız devlet' sürekliliği içinde anar" },
 
-{ kimlik:"m-008840","toprak":true,  yer_kon:[39.653,-8.821], ic_not_odak:"ODAK-3112: Aljubarrota savaş alanı · konum: atlasın m-008839 maddesi", t:"1385-08-14", b:"Aljubarrota Savaşı — Aviz hanedanı ve bağımsızlık kesinleşti", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"",
+{ kimlik:"m-008840", "ic_not": "Kaynak, kitap tanıtımıdır (Medievalista 40, PDF s. 1). İngiliz okçuları, ordu büyüklüğü ve Windsor cümleleri kaynakta yok, çıkarıldı. · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":true,  yer_kon:[39.653,-8.821], ic_not_odak:"ODAK-3112: Aljubarrota savaş alanı · konum: atlasın m-008839 maddesi", t:"1385-08-14", b:"Aljubarrota Savaşı — Portekiz, Kastilya ordusunu yendi", tur:"savas", onem:5, dunya:2, kapsam:"dis", yer_id:"",
   etiket:["askeri","hanedan","toprak-kazanc","konu-askeri","konu-hanedan"],
-  d:"João'nun (I. João) komutasındaki Portekiz ordusu, İngiliz okçularının da desteğiyle, sayıca çok daha kalabalık bir Kastilya ordusunu Aljubarrota'da ağır bir yenilgiye uğrattı. Zafer Aviz hanedanının tahtını kesinleştirdi ve Portekiz'in iki asır sürecek bağımsızlığını güvenceye aldı; İngiltere ile ittifak (1386 Windsor Antlaşması) bu zaferin doğrudan mirasıdır.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama: Britannica 'Battle of Aljubarrota' (14 Ağustos 1385)" },
+  d:"I. João'nun Portekiz ordusu 14 Ağustos 1385'te Aljubarrota'da Kastilya ordusunu yendi.",
+  kaynak:"Carlos Filipe Afonso, \"Aljubarrota: a batalha que derrotou os castelhanos e mudou o curso da história de Portugal\" tanıtımı, Medievalista 40 (2026), doi.org/10.34619/vrho-nvia: savaş 14 Ağustos 1385 · https://doi.org/10.34619/vrho-nvia · «combate travado em 14 de agosto de 1385» (okundu)" },
 
 /* m-009303 -> kronoloji_sinir_iberya3012.js (30.12.2026) */
 

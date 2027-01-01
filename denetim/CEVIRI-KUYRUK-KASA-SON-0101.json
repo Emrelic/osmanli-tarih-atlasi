@@ -138,6 +138,12 @@
    "dosya": "data/kronoloji_cok_okyanusya.js",
    "t": "1911-01-01",
    "islem": "silindi"
+  },
+  {
+   "kimlik": "m-995609",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1939-06-23",
+   "islem": "yeni"
   }
  ]
 }

@@ -305,10 +305,10 @@ window.KRONOLOJI_BALKAN = [
   d:"Karadağ'a bırakılan, daha önce yerleşik ve verimli bölgelerin ilhakı, şehirli Müslüman nüfusun sürülmesi ve göçüyle birlikte yürüdü; bu süreç 1912'ye kadar sürdü.",
   kaynak:"TDV `karadag`: 'Coğrafî genişlemeye daha çok şehir ahalisinden oluşan müslüman nüfusun kovulması ve imhası eşlik etti.'" },
 
-{ kimlik:"m-016697","toprak":false,  taraflar:["karadag"], t:"1905-12-19", b:"İlk anayasa (Ustav) ilan edildi — meşruti prenslik", tur:"siyaset",
+{ kimlik:"m-016697", "ic_not": "Kaynak Britannica yerine yenilendi; kaynakta karşılığı okunmayan cümleler çıkarıldı. · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":false,  taraflar:["karadag"], t:"1905-12-19", b:"İlk anayasa (Ustav) ilan edildi — meşruti prenslik", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["kanun","idari","islahat","konu-siyasi","konu-idari","konu-islahat","konu-hukuk"], yer_id:"Cetinje",
-  d:"1905 Rus Devrimi'nin dalgasıyla halkın baskısı sonucu Prens Nikola 222 maddelik ilk yazılı anayasayı ilan etti; Karadağ meşruti monarşiye dönüştü, Cetinje'de ilk parlamento açıldı.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Montenegro», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Montenegro (19.12.2026 okundu). Kaynağın verdiği: 19 Aralık 1905 (yeni anayasa ilan edildi, 62 seçilmiş mebuslu Skupshtina)" },
+  d:"Prens Nikola, 19 Aralık 1905'te Cetinje'de toplanan kurucu mecliste Karadağ'ın ilk anayasasını ilan etti.",
+  kaynak:"Andrija B. Mirović, \"Nikoljdanski ustav\", Vesnik pravne istorije 5/2 (2024), s. 116 (epub.ius.bg.ac.rs): kurucu meclis 6/19 Aralık 1905'te Çetine'de toplandı; Knez Nikola Karadağ'ın ilk anayasasını halka bahşetti · https://epub.ius.bg.ac.rs/index.php/Vesnik/article/download/661/680/1329 · «која је одржана 6/19. 12. 1905. године на Цетињу» (okundu)" },
 
 { taraflar: ["karadag"], kimlik:"m-016776", ic_not_umit_3012:"30.12.2026 gün teyidi: 28 Ağustos 1910 — Enciclopedia Italiana «Montenegro» (treccani.it/enciclopedia/montenegro_%28Enciclopedia-Italiana%29/): 'il 28 agosto 1910 quello di re'; 1911 EB «Montenegro» (wikisource) aynı gün. Alttaki 'gün kaynakta okunmadı' notu bununla kapanmıştır.","toprak":true,  t:"1910-08-28", b:"I. Nikola kral ilan edildi — prenslik krallığa dönüştü", tur:"hukumdar",
   onem:4, dunya:2, kapsam:"ic", etiket:["hukumdar","konu-hanedan"], yer_id:"Cetinje",
@@ -845,10 +845,10 @@ window.KRONOLOJI_BALKAN = [
   d:"Gazeteci Alexandros Pallis'in İncil'i halk diline (dimotiki) çevirip tefrika etmesi, 'kutsal metnin bayağılaştırıldığı' iddiasıyla büyük bir toplumsal öfkeye yol açtı. 'Kara Perşembe' olarak anılan gösterilerde sekiz kişi öldü; olay, Yunanistan'ın on yıllarca süren 'dil sorununun' (katharevousa/dimotiki) en şiddetli sahnesi oldu.",
   kaynak:"'The History of Greece' (2012, archive.org/details/historyofgreece0000thom): 'Evangelika (gospel) riots broke out in November 1901 after the poet Alexandros Pallis ...'; Strolling Through Athens (2004): 'first (Evangeliaka), in November 1901' — okunan: 1901-11 (ay) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-016745","toprak":true,  taraflar:["yunanistan"], t:"1908-10-06", b:"Girit Millî Meclisi'nin Yunanistan'a katılımı (enosis) ilanı", tur:"siyaset",
-  onem:5, dunya:3, kapsam:"dis", etiket:["siyaset","toprak-kazanc","konu-askeri","konu-siyasi"], yer_id:"Kandiye (Girit)",
-  d:"Bulgaristan'ın bağımsızlığını ilan etmesi ve Bosna-Hersek'in Avusturya-Macaristan tarafından ilhak edilmesiyle aynı haftada, Girit Millî Meclisi de adanın Yunanistan Krallığı'na katıldığını resmen ilan etti. Osmanlı topraklarının her yanında protestolar patlak verdi; büyük devletler ilhakı tanımadıklarını bildirseler de fiilî durumu değiştirmediler.",
-  kaynak:"TDV `girit`: 'Girit Millî Meclisi, Bosna-Hersek'in Avusturya-Macaristan tarafından ilhakı ve Bulgaristan'ın istiklâlini ilân etmesi üzerine adanın Yunanistan Krallığı'na katılmasını resmen ilân edince buna karşı Osmanlı topraklarının her tarafından protestolar yağdırıldı.'" },
+{ kimlik:"m-016745", "ic_not": "GÜN 1908-10-06 → 1908-10-07: TDV gün vermez, 6 Ekim'in dayanağı yoktu; m-028762 ile aynı olay. Yer Kandiye → Hanya · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":true,  taraflar:["yunanistan"], t:"1908-10-07", b:"Girit'in Yunanistan'a katıldığı (enosis) ilan edildi", tur:"siyaset",
+  onem:5, dunya:3, kapsam:"dis", etiket:["siyaset","toprak-kazanc","konu-askeri","konu-siyasi"], yer_id:"Hanya",
+  d:"Bulgaristan'ın bağımsızlık ilanı ve Bosna-Hersek'in ilhakıyla aynı haftada, 7 Ekim 1908'de Hanya'da adanın Yunanistan'a katıldığı ilan edildi; Girit Meclisi kararı 12 Ekim'de onayladı. Osmanlı topraklarında protestolar yapıldı. Ada hukuken 30 Mayıs 1913'e dek Osmanlı'ya bağlı kaldı.",
+  kaynak:"TDV `girit`: 'Girit Millî Meclisi, Bosna-Hersek'in Avusturya-Macaristan tarafından ilhakı ve Bulgaristan'ın istiklâlini ilân etmesi üzerine adanın Yunanistan Krallığı'na katılmasını resmen ilân edince buna karşı Osmanlı topraklarının her tarafından protestolar yağdırıldı.' · gün: C. Kerofilas, Eleftherios Venizelos (1915), s. 47-48 ve I. Foukaraki, Yunan Açık Üniversitesi tezi (2022), s. 50 (okundu)" },
 
 { kimlik:"m-016766","toprak":false,  taraflar:["yunanistan"], t:"1909-08-28", b:"Gudi (Goudi) Darbesi", tur:"siyaset",
   onem:4, dunya:2, kapsam:"ic", etiket:["siyaset","darbe","darbe-askeri","konu-siyasi","konu-darbe"], yer_id:"Atina",

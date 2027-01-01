@@ -228,10 +228,10 @@ window.KRONOLOJI_HOLLANDA = [
 
 // IV. GERİLEME, CUMHURİYETİN SONU VE KRALLIK (1700-1830)
 
-{ kimlik:"m-013209","toprak":true,  t:"1713-04-11", b:"Utrecht Antlaşması — büyük güçlükten çıkış", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Utrecht",
+{ kimlik:"m-013209", "ic_not": "Kaynak Britannica yerine yenilendi; kaynakta karşılığı okunmayan cümleler çıkarıldı. · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":true,  t:"1713-04-11", b:"Utrecht Antlaşmaları imzalandı", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", etiket:["antlasma","diplomasi","konu-diplomasi"], yer_id:"Utrecht",
   gun:"11 Nisan 1713 Gregoryen",
-  d:"İspanya Veraset Savaşı'nı bitiren antlaşmalar Utrecht'te imzalandı ve cumhuriyet güney sınırında bir kale hattı (Barrière) kazandı. Ama savaşın borcu devleti tüketmişti; Hollanda bundan sonra büyük güç siyasetinden çekildi ve ikinci sıra bir devlet oldu.",
-  kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Utrecht, Treaty of», https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Utrecht,_Treaty_of (19.12.2026 okundu). Kaynağın verdiği: 11 Nisan 1713 (Utrecht ana antlaşmaları imzalandı)" },
+  d:"İspanya Veraset Savaşı'nı bitiren antlaşmalardan yedisi 11 Nisan 1713'te Utrecht'te imzalandı. Cumhuriyetin güneydeki kale hattı (Barrière) 15 Kasım 1715'te Anvers'te yapılan antlaşmayla düzenlendi.",
+  kaynak:"Madeleine Haehl, Françoise Hildesheimer, \"L'enregistrement des traités (XVIe-XVIIIe siècle)\", Diplomatique et diplomatie, Publications de l'École nationale des chartes, s. 141-162 (books.openedition.org/enc/4397), § 66: 11 Nisan 1713'te Utrecht'te yedi antlaşma imzalandı; Fransa-Büyük Britanya antlaşmasının metni (Digithèque MJP, mjp.univ-perp.fr/traites/1713utrecht.htm): \"A Utrecht le 11e jour d'avril 1713\" · https://books.openedition.org/enc/4397 · «Sept traités sont signés à Utrecht le 11 avril 1713 par le roi» (okundu) · Barrière: Yves Krumenacker, «Les églises de la Barrière», Entre calvinistes et catholiques, PUR 2010, § 4 (books.openedition.org/pur/103817) (okundu)" },
 
 { kimlik:"m-014255","toprak":true,  t:"1795-01-19", b:"Batavya Cumhuriyeti — Fransız işgali ve eski düzenin sonu", tur:"son", onem:5, dunya:3, kapsam:"ic", etiket:["anayasa","isyan","konu-siyasi","konu-isyan","konu-islahat","konu-hukuk"], yer_id:"Amsterdam",
   d:"Fransız orduları donmuş nehirleri geçerek ülkeyi işgal etti; stadhouder İngiltere'ye kaçtı ve Birleşik Provinsler sona erdi. Yerine kurulan Batavya Cumhuriyeti, 1579 Utrecht Birliği'nin iki yüz on altı yıllık düzenini kaldırıp merkezî bir üniter devlet kurdu.",

@@ -106,10 +106,10 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"IV. Philip'in adamları Guillaume de Nogaret önderliğinde Anagni'deki papalık sarayını bastı, VIII. Boniface'i üç gün tutsak tuttu. Papa kısa süre sonra öldü; olay, ortaçağ papalığının Fransa krallığı karşısındaki gücünün sonunu simgeler ve altı yıl içinde papalığın Avignon'a taşınmasının zeminini hazırlar.",
   kaynak:"Cambridge Medieval History vol. VII (Decline of Empire and Papacy), Cambridge UP 1932; archive.org in.ernet.dli.2015.179600 ch. I s.16; Treccani Enciclopedia dei Papi 'Bonifacio VIII' — okunan: 7 Eylül 1303", yer_kon:[41.735,13.152] },
 
-{ kimlik:"m-007977","toprak":false,  devlet:"papalik", t:"1309-03-09", b:"Avignon Papalığı'nın başlaması", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", 
+{ kimlik:"m-007977", "ic_not": "GÜN TEYİTSİZ: 9 Mart yalnız Britannica'daydı; kesinlik aya, t 1309-03-01'e indirildi. T. di Carpegna Falconieri (UGA 2019, kronoloji) resmî nakil için 21 Mart verir. · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", "gun": "Mart 1309", "kesinlik": "ay","toprak":false,  devlet:"papalik", t:"1309-03-01", b:"Papa V. Clement Avignon'a geldi — Avignon Papalığı'nın başlangıcı", tur:"kurulus", onem:5, dunya:4, kapsam:"dis", 
   etiket:["papalik","kriz","konu-siyasi"],
-  d:"V. Clement, papalık dairesini Roma'dan Fransa'nın güneyindeki Avignon'a taşıdı; papalar burada yaklaşık yetmiş yıl (\"Babil sürgünü\" olarak anılan dönem) Fransız krallarının etkisi altında yaşadı. Roma'nın dinî ve siyasî ağırlığı bu süre boyunca ciddi biçimde zayıfladı.",
-  kaynak:"Encyclopaedia Britannica, 'Clement V': \"He arrived there on March 9, 1309\"", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_id:"Avignon" },
+  d:"Papa V. Clement Mart 1309'da Avignon'a geldi. Kente yerleşmek niyetinde değildi, ama papalar orada kaldı.",
+  kaynak:"Paul Payan, «Avignon, cité des papes ?», À l'assaut du Palais, Éditions Universitaires d'Avignon 2021, § 16 (https://books.openedition.org/eua/5865): «Lorsqu'il arrive sur les bords du Rhône, en mars 1309» (okundu)",  yer_id:"Avignon" },
 
 { kimlik:"m-008409","toprak":false,  devlet:"papalik", t:"1348-01-01", b:"Kara Ölüm Avignon'u vurur", tur:"salgin", onem:3, dunya:3, kapsam:"ic", 
   etiket:["papalik","kriz","konu-siyasi","afet","afet-salgin"],
@@ -263,10 +263,10 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"II. Mehmed'in ölümünün ardından Osmanlı garnizonu tahliye olunca, Napoli Kralı I. Ferrante'nin oğlu Calabria Dükü Alfonso komutasındaki kuvvetler şehri geri aldı; bir yıllık işgal İtalya'nın hafızasında derin iz bıraktı.", ic_not_d:"eski kaynak: bulunamadı — gün YAKLAŞIK, standart akademik konsensüs; data/devletler.js embedded notundaki \"1481'de geri alındı\" ile uyumlu, gün ayrıca doğrulanmadı",
   kaynak:"bayezid-ii (TDV): Türk garnizonu Napoli kuvvetlerine teslim oldu (10 Eylül 1481) — gün DOĞRULANDI · otranto-seferi" },
 
-{ kimlik:"m-010267","toprak":true,  devlet:"napoli", t:"1495-02-22", b:"Charles VIII'in Napoli'ye girmesi — İtalyan Savaşları'nın açılışı", tur:"isgal", onem:5, dunya:5, kapsam:"dis", yer_id:"Napoli",
+{ kimlik:"m-010267", "ic_not": "Kaynak Britannica yerine yenilendi; kaynakta karşılığı okunmayan cümleler çıkarıldı. · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":true,  devlet:"napoli", t:"1495-02-22", b:"Charles VIII'in Napoli'ye girmesi — İtalyan Savaşları'nın açılışı", tur:"isgal", onem:5, dunya:5, kapsam:"dis", yer_id:"Napoli",
   etiket:["napoli","isgal","askeri","konu-askeri"],
-  d:"Fransa Kralı VIII. Charles, Napoli tahtı üzerindeki Anjou iddiasını öne sürerek İtalya'yı boydan boya geçip Napoli'ye girdi ve kendini kral ilan etti. Girişi kısa sürdü — bir İtalyan Ligi bir yıl içinde onu geri çekilmeye zorladı — ama olay, altmış beş yıl sürecek İtalyan Savaşları'nı başlattı ve İtalya'yı Fransız-İspanyol-Habsburg rekabetinin savaş alanına çevirdi.",
-  kaynak:"Encyclopaedia Britannica, 'Charles VIII': \"Charles entered Naples in triumph on Feb. 22, 1495, and was crowned there on May 12\"", ic_not_kaynak:"(WebSearch ile alıntılandı)" },
+  d:"Fransa Kralı VIII. Charles, Anjou hanedanının Napoli üzerindeki hakkını öne sürüp İtalya'ya girdi ve 22 Şubat 1495'te Napoli'ye ulaştı. Karşısında bir birlik kuruldu; Fornovo çarpışmasından (6 Temmuz 1495) sonra Fransa'ya döndü.",
+  kaynak:"Federico Chabod, \"Carlo VIII re di Francia\", Enciclopedia Italiana, 1931 (treccani.it): Napoli'ye giriş 22 Şubat 1495 · https://www.treccani.it/enciclopedia/carlo-viii-re-di-francia_(Enciclopedia-Italiana)/ · «entrava in Roma, e infine in Napoli, il 22 febbraio 1495» (okundu)" },
 
 { kimlik:"m-010271","toprak":false,  devlet:"napoli", t:"1495-07-06", b:"Fornovo Savaşı — İtalyan Ligi'nin Fransızları geri püskürtmesi", tur:"savas", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["napoli","askeri","konu-askeri"],
@@ -502,16 +502,16 @@ window.KRONOLOJI_COK_ITALYA = [
   d:"V. Karl ve Papa X. Leo'nun kurduğu ittifak, Milano'yu Fransızlardan geri alıp Francesco II Sforza'yı yeniden dük ilan etti; ama dükalık artık fiilen İmparator'un vesayeti altında bir taşra yönetimine dönüşmüştü.",
   kaynak:"Treccani DBI «Francesco II Sforza»: 20 Kasım 1521'de şehir alındı (Milano yerleşim kaydındaki okuma)", ic_not:"ITALYA-0101: gün 19 → 20 Kasım; EB 1911 (1522) kaynak olamaz" },
 
-{ kimlik:"m-010797","toprak":false,  devlet:"milano-dukaligi", t:"1525-02-24", b:"Pavia Savaşı — Fransa Kralı'nın esir düşmesi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
+{ kimlik:"m-010797", "ic_not": "Kaynak Britannica yerine yenilendi; kaynakta karşılığı okunmayan cümleler çıkarıldı. · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","toprak":false,  devlet:"milano-dukaligi", t:"1525-02-24", b:"Pavia Savaşı — Fransa Kralı'nın esir düşmesi", tur:"savas", onem:5, dunya:5, kapsam:"dis", yer_id:"",
   etiket:["milano","askeri","toprak-kayip","konu-askeri"],
-  d:"İmparator V. Karl'ın kuvvetleri, Milano'yu geri almaya çalışan I. François'in ordusunu Pavia'da imha etti; kralın kendisi esir düştü. Savaş, Habsburg üstünlüğünün İtalya'da kesin biçimde tesis edildiği dönüm noktasıdır ve Avrupa güç dengesini bir nesil boyunca V. Karl lehine değiştirdi.",
-  kaynak:"Encyclopaedia Britannica, 'Battle of Pavia': \"The Battle of Pavia on February 24, 1525, resulted in the annihilation of the French army and the capture of King Francis I by Habsburg forces\"", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_kon:[45.185,9.156] },
+  d:"V. Karl'ın ordusu 24 Şubat 1525'te Pavia önünde Fransa Kralı I. François'yı yendi. Tutsak düşen kral Haziran'da İspanya'ya götürüldü. Zafer, İtalya'da İspanyol üstünlüğünü kesinleştirdi.",
+  kaynak:"Gaspare De Caro, \"Avalos, Ferdinando Francesco d', marchese di Pescara\", Dizionario Biografico degli Italiani 4 (1962) (treccani.it): Pescara 24 Şubat 1525'te Pavia önünde I. François'yı baskına uğrattı; zafer İtalya'da İspanyol üstünlüğünü kesinleştirdi; tutsak kral Haziran 1525'te İspanya'ya götürüldü · https://www.treccani.it/enciclopedia/avalos-ferdinando-francesco-d-marchese-di-pescara_(Dizionario-Biografico)/ · «il 24 febbr. 1525, di fronte a Pavia, l'A. sorprese Francesco I» (okundu)",  yer_kon:[45.185,9.156] },
 
 
-{ kimlik:"m-011362", devlet:"milano-dukaligi", t:"1559-04-03", b:"Cateau-Cambrésis Antlaşması — İspanyol Milano'sunun teyidi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
+{ kimlik:"m-011362", "ic_not": "Kaynak Britannica yerine yenilendi; kaynakta karşılığı okunmayan cümleler çıkarıldı. · BRITANNICA1-0101 · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.", devlet:"milano-dukaligi", t:"1559-04-03", b:"Cateau-Cambrésis Antlaşması — İtalya Savaşları sona erdi", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["milano","antlasma","diplomasi","konu-diplomasi"],
-  d:"Fransa'yı İtalyan Savaşları'ndan kesin olarak çekilmeye zorlayan antlaşma, İspanya'nın Milano ve Napoli üzerindeki hâkimiyetini uluslararası hukukta tescil etti; altmış beş yıl süren savaşlar dönemi böylece kapandı ve İtalya'da bir buçuk asır sürecek İspanyol üstünlüğü dönemi başladı.",
-  kaynak:"Encyclopaedia Britannica, 'Peace of Cateau-Cambrésis': \"The Peace of Cateau-Cambrésis (April 3, 1559) was an agreement marking the end of the 65-year (1494-1559) struggle between France and Spain for the control of Italy, leaving Habsburg Spain the dominant power there for the next 150 years ... Henry also restored Corsica to Genoa and renounced his hereditary claim to Milan\"", ic_not_kaynak:"(WebSearch ile alıntılandı)", yer_kon:[50.101,3.545] },
+  d:"Fransa Kralı II. Henri, İspanya ile imzaladığı antlaşmayla İtalya üzerindeki iddialarından vazgeçti. Savoya dükünün topraklarını, Korsika'yı ve Milano düklüğündeki Valence'ı geri verdi; Milano Habsburgların elinde kaldı.",
+  kaynak:"Cateau-Cambrésis Antlaşması (Fransa-İspanya) metni, Digithèque MJP (mjp.univ-perp.fr/traites/1559cateau.htm): 3 Nisan 1559 · https://mjp.univ-perp.fr/traites/1559cateau.htm · «le troisiéme jour du mois d'Avril l'an mille cinq cens cinquante neuf» (okundu) · aynı sayfanın girişi: «reconnaît l'Italie centrale et le Milanais aux Habsbourg ou à leurs alliés»; md. XXIII Valence (okundu)",  yer_kon:[50.101,3.545] },
 
 { kimlik:"m-012270","toprak":false,  devlet:"milano-dukaligi", t:"1630-01-01", b:"Milano vebası", tur:"salgin", onem:3, dunya:2, kapsam:"ic", yer_id:"Milano",
   etiket:["milano","kriz","konu-siyasi","afet","afet-salgin"],

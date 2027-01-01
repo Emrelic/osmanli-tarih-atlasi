@@ -25,7 +25,7 @@ window.EKOKUMA_PAPALIK_A = [
 
 { id:"tartisma-avignon-papaligi-yillari-1305-1309-1377-1378", tur:"tartisma", yayin_adayi:false,
   baslik:"Avignon Papalığı hangi yıllar arasında? 1305, 1309, 1377, 1378 ve 1403 aynı dönemin farklı sınırları",
-  olay:["1309-03-09|Avignon Papalığı'nın başlaması","1309-01-01|Papalığın Avignon'a taşınması"],
+  olay:["1309-03-01|Papa V. Clement Avignon'a geldi — Avignon Papalığı'nın başlangıcı","1309-01-01|Papalığın Avignon'a taşınması"],
   kisa:"Kaynaklar Avignon dönemini 1305-1378, 1309-1377, 1305-1376 ve 1305-1403 diye farklı sınırlandırır; ölçüt 'seçim yılı mı, yerleşme yılı mı, Roma'ya dönüş mü' sorusuna göre değişir.",
   metin:"Abdurrahmanoğlu'nun 2024 makalesi, papalığın 1309'da Avignon'a yerleştiğini ve 1377'ye kadar orayı yönettiğini, bu sürede yedi papanın makamda bulunduğunu yazar; Avignon'a ilk yerleşen papa V. Clemens'tir. Aynı yazarın dayandığı doktora tezi ise 'Avignon Papalığı: 1305-1378' başlığını taşır. Kaynakçadaki iki eser de başlıklarında farklı aralık verir: Mollat'nın The Popes at Avignon 1305-1378 ve Renouard'ın The Avignon Papacy 1305-1403. TDV 'Papalık' maddesi ise '1305-1376 ve 1378-1403 yılları arasında yaşanan Avignon Papalığı krizi' diye iki ayrı aralık yazar. Bu kaynaklarda ayrımın nedeni açıklanmaz; 1305'in V. Clemens'in seçim yılı olması bir çıkarımdır.",
   kesinlik:"tartismali",

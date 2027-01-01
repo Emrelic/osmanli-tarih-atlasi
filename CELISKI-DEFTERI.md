@@ -3678,3 +3678,15 @@ Kuruluş: 19 Ağustos 1887 (Gonçalves Fernandes vd., urbe 8/1, 2016) · 1891 (U
 
 ## Ç-KASASON-0101-1 (Moğolistan'ın bağımsızlık günü, 1 Ocak 2027)
 Bağımsızlık ilanı 1 Aralık 1911 (LoC Country Studies; EMSCAT 2687) · Bogd Han'ın tahta çıkışı 28 Aralık 1911 (LoC) · atlas 29 Aralık 1911 (m-348001; okunan akademik dayanağı yok). KARAR: gün değişmedi; 29 Aralık'ı destekleyen ikinci kaynak aranmadı. AÇIK.
+
+## Ç-BRITANNICA1-0101-1 (m-038688 Bogesund, 1 Ocak 2027)
+10 Ocak 1520 (Colding, Dansk Biografisk Leksikon) · 18 Ocak (Watson 1889, s. 63-64) · 19 Ocak (Nordisk familjebok 27, imzasız). KARAR: iki bağımsız kaynak aynı günde birleşmiyor, 19 Ocak kaldı. AÇIK.
+
+## Ç-BRITANNICA1-0101-2 (m-025060 Santa Marta'nın kuruluşu, 1 Ocak 2027)
+29 Temmuz 1526 (Gómara neşri, Casa de Velázquez, böl. 71 not 1) · 29 Temmuz 1525 (yaygın tarih; Banco de la República ikisini de anar). J. O. Melo'nun 1526 dediği doğrudan görülmedi. KARAR: okunan tek akademik kaynak 1526 dediği için madde ve kırılma birlikte 1526'ya taşındı (yıl hassasiyeti). 1525'i savunan akademik kaynak okunursa yeniden açılır. AÇIK.
+
+## Ç-BRITANNICA1-0101-3 (m-025237 Tucapel, 1 Ocak 2027)
+24-25 Aralık 1553 (Bibar kroniği, González Vargas - Rosati Aguerre 2011, s. 63) · 1 Ocak 1554 (D'Orfond Guéranger 2021). KARAR: 25 Aralık 1553 kaldı. AÇIK.
+
+## Ç-BRITANNICA1-0101-4 (gün değişen beş madde, 1 Ocak 2027)
+İsveç anayasası 21 Ağustos 1772 · Birlik ve Güvenlik Senedi 21 Şubat 1789 · Paris ateşkesi 28 Ocak 1871 · VI. João'nun Lizbon'a çıkışı 4 Temmuz 1821 · Girit'in birleşme ilanı 7 Ekim 1908. Her biri iki bağımsız kaynakta okundu (maddelerin kaynak alanı); eski günler yalnız Britannica'daydı. KAPALI.

@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3543,
+  "madde": 3624,
   "silinen": 959,
   "kunye": 114
  },
@@ -12862,6 +12862,18 @@
    "gun": "19 Mayıs 1291"
   },
   {
+   "kimlik": "m-007780",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1292-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Kertanagara, Kubilay Han'ın donanması Cava'ya varmadan önce Kediri prensi Cayakatvang'ın saldırısında öldürüldü. Singhasari Krallığı böylece sona erdi."
+  },
+  {
    "kimlik": "m-007821",
    "dosya": "data/kronoloji_hindistan.js",
    "t": "1296-01-01",
@@ -13162,6 +13174,24 @@
    "gun": "5 Ekim 1308"
   },
   {
+   "kimlik": "m-007977",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1309-03-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_t": "1309-03-09",
+   "eski_b": "Avignon Papalığı'nın başlaması",
+   "b": "Papa V. Clement Avignon'a geldi — Avignon Papalığı'nın başlangıcı",
+   "d": "Papa V. Clement Mart 1309'da Avignon'a geldi. Kente yerleşmek niyetinde değildi, ama papalar orada kaldı.",
+   "gun": "Mart 1309"
+  },
+  {
    "kimlik": "m-007998",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1311-03-15",
@@ -13280,6 +13310,18 @@
    ],
    "eski_t": "1328-01-01",
    "gun": "24 Mayıs 1328"
+  },
+  {
+   "kimlik": "m-008161",
+   "dosya": "data/olaylar_fransa_kontrol_1027.js",
+   "t": "1328-05-29",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "VI. Philippe 29 Mayıs 1328'de Reims Katedrali'nde taç giydi. Valois hanedanının ilk kralı oldu."
   },
   {
    "kimlik": "m-008166",
@@ -13976,6 +14018,18 @@
    "d": "Delhi Sultanı Fîrûz Şah Tuğluk, Tapti vadisindeki Talner ve Karvand bölgelerini Malik Raja'ya iktâ olarak verdi. Malik Raja bu topraklardan çevresini genişletti ve bölge sonradan Handeş adıyla anıldı. Verilişin kendisi bir vasallık ilişkisidir; bağımsızlık ayrı bir maddededir (1382)."
   },
   {
+   "kimlik": "m-008676",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1370-11-17",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "III. Kazimierz'in ölümünden sonra Macaristan kralı Anjou'lu Layoş 17 Kasım 1370'te Krakov'da, Wawel katedralinde Polonya kralı olarak taç giydi. Töreni Gniezno başpiskoposu yönetti."
+  },
+  {
    "kimlik": "m-008683",
    "dosya": "data/kronoloji_sinir_cin_ms317.js",
    "t": "1371-08-03",
@@ -14109,6 +14163,21 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Osmanlı akıncı kuvvetleriyle Zeta arasındaki ilk çatışma bu yılda yaşandı. Bu, Osmanlı'nın Balkanlar'daki genişlemesinin Zeta'ya ilk kez fiilen değdiği an olarak önemlidir."
+  },
+  {
+   "kimlik": "m-008840",
+   "dosya": "data/kronoloji_portekiz.js",
+   "t": "1385-08-14",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Aljubarrota Savaşı — Aviz hanedanı ve bağımsızlık kesinleşti",
+   "b": "Aljubarrota Savaşı — Portekiz, Kastilya ordusunu yendi",
+   "d": "I. João'nun Portekiz ordusu 14 Ağustos 1385'te Aljubarrota'da Kastilya ordusunu yendi."
   },
   {
    "kimlik": "m-008879",
@@ -14776,6 +14845,18 @@
    "gun": "Mart 1438"
   },
   {
+   "kimlik": "m-009545",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1438-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Ayutthaya kralı II. Boromoraca, 1438'de oğlu Ramesuen'i Phitsanulok valisi yaptı. Eski Sukhothai krallığından kalan topraklar Ayutthaya'nın bir eyaleti oldu."
+  },
+  {
    "kimlik": "m-009588",
    "dosya": "data/kronoloji_cok_ince_avrupa_amerika.js",
    "t": "1442-02-01",
@@ -15431,6 +15512,18 @@
    "d": "Crnojević Matbaası'nın ilk ürünü olan Oktoih Prvoglasnik, Kilise Slavcası'nın Sırp redaksiyonuyla basılan ilk kitaptı. Basım günü kitabın kendisinde kayıtlıdır."
   },
   {
+   "kimlik": "m-010267",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1495-02-22",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Fransa Kralı VIII. Charles, Anjou hanedanının Napoli üzerindeki hakkını öne sürüp İtalya'ya girdi ve 22 Şubat 1495'te Napoli'ye ulaştı. Karşısında bir birlik kuruldu; Fornovo çarpışmasından (6 Temmuz 1495) sonra Fransa'ya döndü."
+  },
+  {
    "kimlik": "m-010272",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1495-07-21",
@@ -15690,6 +15783,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Ada Osmanlı idaresine bağlandı ve kalıcı bir muhafız kuvveti yerleştirildi; Süleymaniye Külliyesi ile şehrin yeniden canlandırılmasına girişildi. Şövalye dönemi kapanmış, adanın dört yüz yıl sürecek Osmanlı dönemi başlamıştır."
+  },
+  {
+   "kimlik": "m-010797",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1525-02-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "V. Karl'ın ordusu 24 Şubat 1525'te Pavia önünde Fransa Kralı I. François'yı yendi. Tutsak düşen kral Haziran'da İspanya'ya götürüldü. Zafer, İtalya'da İspanyol üstünlüğünü kesinleştirdi."
   },
   {
    "kimlik": "m-010817",
@@ -16109,6 +16214,20 @@
    "yer": "Moskova, Vyazma, Gorodets"
   },
   {
+   "kimlik": "m-011149",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1548-04-01",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "I. Zygmunt 1 Nisan 1548'de öldü. Oğlu II. Zygmunt August tek hükümdar oldu.",
+   "gun": "1 Nisan 1548"
+  },
+  {
    "kimlik": "m-011160",
    "dosya": "data/kronoloji_sinir_guney_g8.js",
    "t": "1549-01-01",
@@ -16222,6 +16341,18 @@
    "d": "Floransa Dükü Cosimo I'in İspanyol destekli ordusu, Gian Giacomo Medici komutasında gece Porta Camollia kalesini ele geçirip şehri kuşattı; kadınlar surlarda çalıştı, kuşatma boyunca nüfusun büyük kısmı açlıktan ya da hastalıktan öldü. Savunmayı Fransız hizmetindeki Piero Strozzi yönetti. Kuşatma, Rönesans İtalyası'nın son bağımsız cumhuriyetinin son direnişidir."
   },
   {
+   "kimlik": "m-011273",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1555-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Toungoo hükümdarı Bayinnaung 1555'te Ava üzerine yürüdü ve şehri ilk saldırıda aldı. Şan devletlerini 1556-1559 arasındaki üç seferle kendine bağladı."
+  },
+  {
    "kimlik": "m-011301",
    "dosya": "data/olaylar_p0044.js",
    "t": "1556-01-01",
@@ -16307,6 +16438,21 @@
     "DOGUASYA4-0101"
    ],
    "d": "Phayao: Lan Na yönetimi sona erdi, Toungoo yönetimi başladı."
+  },
+  {
+   "kimlik": "m-011362",
+   "dosya": "data/kronoloji_italya.js",
+   "t": "1559-04-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Cateau-Cambrésis Antlaşması — İspanyol Milano'sunun teyidi",
+   "b": "Cateau-Cambrésis Antlaşması — İtalya Savaşları sona erdi",
+   "d": "Fransa Kralı II. Henri, İspanya ile imzaladığı antlaşmayla İtalya üzerindeki iddialarından vazgeçti. Savoya dükünün topraklarını, Korsika'yı ve Milano düklüğündeki Valence'ı geri verdi; Milano Habsburgların elinde kaldı."
   },
   {
    "kimlik": "m-011365",
@@ -18001,6 +18147,21 @@
    "d": "Fransa ile Prusya arasındaki antlaşmayla Prusya Kralı prenslikteki haklarından vazgeçti ve Orange Fransa’ya katıldı. Prusya prens unvanını korudu; karşılığında Neuchâtel’i ve Yukarı Gelre’nin bir bölümünü aldı."
   },
   {
+   "kimlik": "m-013209",
+   "dosya": "data/kronoloji_hollanda.js",
+   "t": "1713-04-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Utrecht Antlaşması — büyük güçlükten çıkış",
+   "b": "Utrecht Antlaşmaları imzalandı",
+   "d": "İspanya Veraset Savaşı'nı bitiren antlaşmalardan yedisi 11 Nisan 1713'te Utrecht'te imzalandı. Cumhuriyetin güneydeki kale hattı (Barrière) 15 Kasım 1715'te Anvers'te yapılan antlaşmayla düzenlendi."
+  },
+  {
    "kimlik": "m-013217",
    "dosya": "data/kronoloji_cok_romanya.js",
    "t": "1714-01-01",
@@ -18264,6 +18425,38 @@
    ],
    "d": "Nâdir'in Ruslara karşı yürüttüğü mücadele sonunda Şubat 1732'de Reşt Antlaşması imzalandı; günü bilinmiyor. Antlaşmayla Astarâbâd ve Mâzenderan İran'a geri verildi, Rus kuvvetleri Gîlân ile Talış'ı boşaltmayı üstlendi. Dağıstan'ın güneyi ile Derbend ve Bakü'nün İran'a geçişi kimi kaynaklarda bu antlaşmaya, kimilerinde 1735 Gence Antlaşması'na bağlanır.",
    "yer": "Reşt, Mahmudâbâd, Bender Enzeli, Lenkeran, Astara"
+  },
+  {
+   "kimlik": "m-013447",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1733-09-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Stanisław Leszczyński Varşova'da ikinci kez kral seçildi (II. August'ın ölümünden sonra)",
+   "b": "Stanisław Leszczyński ikinci kez kral seçildi (II. August'ın ölümünden sonra)",
+   "d": "II. August'ın ölümünden sonra Stanisław Leszczyński 12 Eylül 1733'te büyük çoğunlukla kral seçildi. 5 Ekim'de Rus baskısıyla III. August seçilince Gdansk'a sığındı."
+  },
+  {
+   "kimlik": "m-013448",
+   "dosya": "data/kronoloji_cok_lehistan.js",
+   "t": "1733-10-05",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "III. August azınlık seçmenle kral seçildi (Lehistan Veraset Savaşı)",
+   "b": "III. August Rus baskısı altında kral seçildi (Lehistan Veraset Savaşı)",
+   "d": "Saksonya Elektörü III. August, Rus birliklerinin baskısı altında 5 Ekim 1733'te kral seçildi. Rakibi Leszczyński Gdansk'a sığındı, kent 1734 başında kuşatıldı.",
+   "gun": "5 Ekim 1733"
   },
   {
    "kimlik": "m-013452",
@@ -21431,6 +21624,18 @@
    "d": "General Julio A. Roca komutasındaki Arjantin ordusu 1879 seferinde Río Negro kıyısına ulaştı ve sınır bu ırmağa taşındı. Sefer, 1878 tarihli 947 sayılı yasanın uygulamasıydı; kalan yerli toprakları 1885’e kadar ele geçirildi."
   },
   {
+   "kimlik": "m-016191",
+   "dosya": "data/kronoloji_misir.js",
+   "t": "1879-06-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Padişah, Mısır'ın borç krizinde Hidiv İsmail Paşa'yı 26 Haziran 1879'da görevden aldı. Yerine oğlu Tevfik Paşa hidiv oldu."
+  },
+  {
    "kimlik": "m-016202",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1880-01-01",
@@ -21670,6 +21875,21 @@
    "d": "Anglo-Manipûr Savaşı'nın ardından direnişin iki önderi İmphâl'de halka açık biçimde asıldı. İdam günü Manipûr'da bugün Vatanseverler Günü olarak anılır; Meitei siyasî hâfızasının en güçlü sembollerinden biridir."
   },
   {
+   "kimlik": "m-016468",
+   "dosya": "data/kronoloji_cok_ince_dg_afrika.js",
+   "t": "1894-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "İngilizler Bunyoro hükümdarı Kabarega'yı tahttan indirdi",
+   "b": "İngilizler Bunyoro'ya saldırdı; Kabarega ülkesinden çıkarıldı",
+   "d": "İngilizler 1894'te Bunyoro'yu ele geçirmeye başladı. Hükümdar Kabarega yenilip ülkesinden çıkarıldı, Nisan 1899'da yakalanıp sürüldü. Bunyoro 30 Haziran 1896'da Uganda himayesine katıldı."
+  },
+  {
    "kimlik": "m-016475",
    "dosya": "data/kronoloji_dogu_afrika.js",
    "t": "1894-06-18",
@@ -21870,6 +22090,34 @@
    "eski_b": "Portsmouth Antlaşması — Sahalin 50. paralelden bölündü",
    "b": "Portsmouth Antlaşması Rus-Japon Savaşı'nı bitirdi; Sahalin 50. paralelden bölündü",
    "d": "ABD Başkanı Theodore Roosevelt'in arabuluculuğuyla New Hampshire'da imzalanan antlaşma Rus-Japon Savaşı'nı sona erdirdi. Rusya, Kore'deki Japon nüfuzunu tanıdı; Güney Sahalin'i ve Liaodong kirasını (Port Arthur dahil) Japonya'ya bıraktı. 9. madde 50. kuzey paralelini Sahalin'de Japonya'nın kuzey sınırı yaptı; ek madde karma sınır komisyonu kurdu. Komisyon 1906–1907'de dört astronomik ve on yedi ara taş dikti. Savaş tazminatı alınamaması Japon kamuoyunda hayal kırıklığı yaratıp Hibiya Ayaklanması'nı tetikledi."
+  },
+  {
+   "kimlik": "m-016697",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1905-12-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Prens Nikola, 19 Aralık 1905'te Cetinje'de toplanan kurucu mecliste Karadağ'ın ilk anayasasını ilan etti."
+  },
+  {
+   "kimlik": "m-016745",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1908-10-07",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_t": "1908-10-06",
+   "eski_b": "Girit Millî Meclisi'nin Yunanistan'a katılımı (enosis) ilanı",
+   "b": "Girit'in Yunanistan'a katıldığı (enosis) ilan edildi",
+   "d": "Bulgaristan'ın bağımsızlık ilanı ve Bosna-Hersek'in ilhakıyla aynı haftada, 7 Ekim 1908'de Hanya'da adanın Yunanistan'a katıldığı ilan edildi; Girit Meclisi kararı 12 Ekim'de onayladı. Osmanlı topraklarında protestolar yapıldı. Ada hukuken 30 Mayıs 1913'e dek Osmanlı'ya bağlı kaldı."
   },
   {
    "kimlik": "m-016747",
@@ -27163,6 +27411,19 @@
    "b": "Montferrat Paleolog hanedanına geçti."
   },
   {
+   "kimlik": "m-023684",
+   "dosya": "data/devletler.js",
+   "t": "1305-01-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Delhi Sultanlığı Paramâraları fethetti; Mâlva hanedanı sona erdi",
+   "b": "Delhi Sultanlığı Mandu'yu aldı; Mâlva racası Mahlak Deva öldürüldü, Mâlva sultanlığa katıldı"
+  },
+  {
    "kimlik": "m-023685",
    "dosya": "data/devletler.js",
    "t": "1305-04-30",
@@ -27951,6 +28212,19 @@
    "gun": "Temmuz 1429"
   },
   {
+   "kimlik": "m-024460",
+   "dosya": "data/devletler.js",
+   "t": "1429-05-08",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Jeanne d'Arc önderliğinde Orléans kuşatması kaldırılır; Fransız direnişinin dönüm noktası.",
+   "b": "Jeanne d'Arc'ın da katıldığı yardım ordusu Orléans'a ulaştıktan sonra İngilizler kuşatmayı bırakır."
+  },
+  {
    "kimlik": "m-024468",
    "dosya": "data/devletler.js",
    "t": "1430-10-09",
@@ -27962,6 +28236,19 @@
    ],
    "eski_b": "Ekim 1430'da Yanya Sinan Paşa'ya teslim oldu; despotluk sona erdi (Sphrantzes'e göre)",
    "b": "Yanya, Sinan Paşa'ya teslim oldu; despotluk Arta'da Tocco ailesinin elinde 1449'a kadar sürdü"
+  },
+  {
+   "kimlik": "m-024475",
+   "dosya": "data/devletler.js",
+   "t": "1431-07-02",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Bulgnéville Savaşı: Antoine de Vaudémont, René d'Anjou'yu yenip esir alır; Lorraine veraset çekişmesi sürer.",
+   "b": "Bulgnéville Savaşı: Antoine de Vaudémont, René d'Anjou'yu yener; René esir düşer ve Burgonya dükü Philippe le Bon'a teslim edilir."
   },
   {
    "kimlik": "m-024488",
@@ -28077,6 +28364,19 @@
     "BALKAN-HARITA-0101"
    ],
    "eski_t": "1453-01-01"
+  },
+  {
+   "kimlik": "m-024588",
+   "dosya": "data/devletler.js",
+   "t": "1453-07-17",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Castillon Savaşı: Fransız ordusu Talbot'un İngiliz-Gaskon ordusunu yener; Yüzyıl Savaşları fiilen biter.",
+   "b": "Castillon Savaşı: Fransız ordusu Talbot'un ordusunu yener; Talbot ölür, Yüzyıl Savaşları fiilen biter."
   },
   {
    "kimlik": "m-024589",
@@ -28398,6 +28698,19 @@
    "b": "Le Verger Antlaşması: Saint-Aubin yenilgisinin ardından Dük II. François, kızlarını kralın izni olmadan evlendirmemeyi ve Saint-Malo ile Fougères'i Fransa'ya bırakmayı kabul etti."
   },
   {
+   "kimlik": "m-024800",
+   "dosya": "data/devletler.js",
+   "t": "1488-09-09",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Dük II. François ölür; kızı Anne (Anne de Bretagne) on bir yaşında dükalığın başına geçer.",
+   "b": "Dük II. François ölür; yerine kızı Anne (Anne de Bretagne) geçer."
+  },
+  {
    "kimlik": "m-024819",
    "dosya": "data/devletler.js",
    "t": "1492-03-01",
@@ -28577,6 +28890,16 @@
    ],
    "eski_b": "Pfalz/Bavyera'lı Henry Utrecht piskoposu olur (1524-1528; piskoposluk listesi 1529'a dek gösterir).",
    "b": "Bavyeralı Heinrich Utrecht piskoposu oldu"
+  },
+  {
+   "kimlik": "m-025060",
+   "dosya": "data/devletler.js",
+   "t": "1526-07-29",
+   "alanlar": [],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_t": "1525-07-29"
   },
   {
    "kimlik": "m-025063",
@@ -30274,6 +30597,19 @@
    "b": "III. Polonya Bölüşümü'nde son dük Peter von Biron çekildi, Kurland Rusya'ya katıldı"
   },
   {
+   "kimlik": "m-026586",
+   "dosya": "data/devletler.js",
+   "t": "1795-05-10",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Coro'da José Leonardo Chirino önderliğinde köle ve zenci ayaklanması başladı.",
+   "b": "Coro'da José Leonardo Chirino önderliğinde köleler ve özgür siyahlar ayaklandı."
+  },
+  {
    "kimlik": "m-026604",
    "dosya": "data/devletler.js",
    "t": "1775-01-01",
@@ -30438,6 +30774,19 @@
    "yer": "Kattak (Cuttack) · Puri · Bâlâsor (Balasore)"
   },
   {
+   "kimlik": "m-026772",
+   "dosya": "data/devletler.js",
+   "t": "1803-12-30",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "İkinci Anglo-Maratha Savaşı sonrası Surji-Anjangaon Antlaşması ile Sindiya, Ganj-Cemna Doab'ı, Delhi-Ağra bölgesini ve başka toprakları İngilizlere bıraktı (Gvalyar/Gohad 1805 revizyonuyla kısmen iade edildi).",
+   "b": "İkinci Anglo-Maratha Savaşı sonrası Surji-Anjangaon Antlaşması ile Sindiya, Ganj ile Cemna arasındaki Doab'ı ve başka toprakları İngilizlere bıraktı (Gvalyar ve Gohad 1805 antlaşmasıyla geri verildi)."
+  },
+  {
    "kimlik": "m-026782",
    "dosya": "data/devletler.js",
    "t": "1803-01-01",
@@ -30512,6 +30861,19 @@
     "DOGU-AVRUPA-0101"
    ],
    "eski_t": "1806-01-01"
+  },
+  {
+   "kimlik": "m-026846",
+   "dosya": "data/devletler.js",
+   "t": "1806-08-12",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Buenos Aires halkı ve milisler şehri İngilizlerden geri aldı (Reconquista).",
+   "b": "Liniers'in kuvvetleri Buenos Aires'i İngilizlerden geri aldı (Reconquista)."
   },
   {
    "kimlik": "m-026866",
@@ -30619,6 +30981,19 @@
    "d": "Napolyon’un Rusya seferi çöktükten sonra ilerleyen Rus ordusu Varşova’yı aldı; şehir 8 Şubat 1813’te artık Rusların elindeydi. Dukalık fiilen sona erdi; hukukî varlığı 9 Haziran 1815’te Viyana’da bitti.",
    "gun": "en geç 8 Şubat 1813",
    "yer": "Varşova"
+  },
+  {
+   "kimlik": "m-026985",
+   "dosya": "data/devletler.js",
+   "t": "1814-05-03",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Restorasyon — XVIII. Louis Paris'e girdi, Bourbon hanedanı geri döndü (1830'a dek; Yüz Gün sonrası 8 Temmuz 1815'te yeniden)",
+   "b": "Restorasyon — XVIII. Louis Paris'e girdi, Bourbon hanedanı geri döndü"
   },
   {
    "kimlik": "m-026991",
@@ -30981,6 +31356,32 @@
    ],
    "eski_b": "Cabanagem ayaklanmasının ardından Marajó ve çevre adalarındaki son Aruã toplulukları ortadan kalktı",
    "b": "Marajó ve çevre adalarındaki son Aruã toplulukları Cabanagem ayaklanması yıllarında (1834-1836) büyük olasılıkla ortadan kalktı"
+  },
+  {
+   "kimlik": "m-027346",
+   "dosya": "data/devletler.js",
+   "t": "1836-04-21",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "San Jacinto Muharebesi'nde Sam Houston komutasındaki Teksas ordusu General Santa Anna'yı kesin biçimde yendi; fiilî bağımsızlık kazanıldı",
+   "b": "San Jacinto Muharebesi'nde Sam Houston komutasındaki Teksas ordusu General Santa Anna'yı kesin biçimde yendi; Santa Anna ertesi gün yakalandı"
+  },
+  {
+   "kimlik": "m-027364",
+   "dosya": "data/devletler.js",
+   "t": "1837-10-13",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "General Valée komutasındaki Fransız ordusu Konstantin kuşatmasını kazanıp şehri aldı; son bey Ahmed Bey 1848'e kadar dağlarda direndi ama beyliğin fiilî sonu budur.",
+   "b": "Fransız ordusu Konstantin'i kuşatıp aldı; son bey Ahmed Bey 1848'e kadar güneyde direndi ama beyliğin fiilî sonu budur."
   },
   {
    "kimlik": "m-027385",
@@ -31508,6 +31909,19 @@
    "yer": "Miramare (Trieste); Tenochtitlan (Mexico City), Puebla de los Ángeles, Azcapotzalco"
   },
   {
+   "kimlik": "m-027812",
+   "dosya": "data/devletler.js",
+   "t": "1864-06-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Hong Xiuquan Nanjing'de öldü, yerine 15 yaşındaki oğlu Hong Tianguifu geçti.",
+   "b": "Hong Xiuquan Nanjing'de öldü, yerine oğlu Hong Tianguifu geçti."
+  },
+  {
    "kimlik": "m-027823",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1865-01-01",
@@ -31867,6 +32281,32 @@
    "yer": "Kokstad"
   },
   {
+   "kimlik": "m-028101",
+   "dosya": "data/devletler.js",
+   "t": "1878-07-13",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Berlin Kongresi ile Avusturya-Macaristan idareyi devraldı",
+   "b": "Berlin Antlaşması Avusturya-Macaristan'a Bosna-Hersek'i işgal ve idare yetkisi verdi; işgal 29 Temmuz'da başladı"
+  },
+  {
+   "kimlik": "m-028102",
+   "dosya": "data/devletler.js",
+   "t": "1878-07-13",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Berlin Kongresi ile Bulgaristan'dan ayrı, Osmanlı'ya bağlı özerk vilayet olarak kuruldu",
+   "b": "Berlin Antlaşması Doğu Rumeli'yi Bulgaristan'dan ayrı, Osmanlı'ya bağlı özerk vilayet olarak düzenledi"
+  },
+  {
    "kimlik": "m-028114",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1879-01-01",
@@ -32006,6 +32446,19 @@
    "d": "Elli yıllık doğrudan İngiliz idaresi sona erdi; reşit olan X. Chamarajendra Wodeyar yönetimi devraldı. Devir belgesi racanın yetkilerini tanımlıyor, askerî yardım yerine ödenen vergiyi artırıyordu. Ardından bir Temsilciler Meclisi kuruldu."
   },
   {
+   "kimlik": "m-028162",
+   "dosya": "data/devletler.js",
+   "t": "1881-04-29",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Gun War Basotho'nun fiilî zaferiyle sona erdi.",
+   "b": "Gun War'da hakem kararı verildi: savaştan Basotho galip çıktı, ama Masupha karara uymadı."
+  },
+  {
    "kimlik": "m-028187",
    "dosya": "data/devletler.js",
    "t": "1883-01-01",
@@ -32043,6 +32496,19 @@
    ],
    "eski_b": "Tanimun öldü; seçilen Ibrahim Goto'yu kardeşi Sulayman dan Aisa savaşta yenip tahta çıktı ve Bornu'nun tanımasını toplar ve tüfek armağanıyla aldı.",
    "b": "Damagaram sultanı Tanimun öldü."
+  },
+  {
+   "kimlik": "m-028213",
+   "dosya": "data/devletler.js",
+   "t": "1884-02-27",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Londra Konvansiyonu batı sınırını yeniden çizdi ve Britanya'nın metbûluk iddiasına yapılan bütün atıfları metinden çıkardı",
+   "b": "Londra Konvansiyonu güneybatı sınırını yeniden çizdi ve Britanya'nın metbûluk iddiasına yapılan bütün atıfları metinden çıkardı"
   },
   {
    "kimlik": "m-028226",
@@ -32417,6 +32883,19 @@
    "b": "Japon birlikleri Baguashan tabyasını ve Changhua'yı aldı."
   },
   {
+   "kimlik": "m-028484",
+   "dosya": "data/devletler.js",
+   "t": "1895-12-29",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Jameson Baskını başladı: İngiliz görevlileri ve maden sanayii önderleri Transvaal hükûmetini devirmek için silâhlı bir akın düzenledi ve 2 Ocak 1896'da başarısız oldu",
+   "b": "Jameson Baskını başladı: Cecil Rhodes'un planladığı silahlı akın 2 Ocak 1896'da Doornkop yakınında teslimle bitti"
+  },
+  {
    "kimlik": "m-028498",
    "dosya": "data/devletler.js",
    "t": "1896-05-20",
@@ -32600,6 +33079,19 @@
    "d": "Kânim ile Damergu Fransız, merkezî Bornu İngiliz, Dikva ile güney kesimi Alman yönetimine bağlandı.",
    "gun": "en geç 1902",
    "yer": "Zinder, Damagaram"
+  },
+  {
+   "kimlik": "m-028588",
+   "dosya": "data/devletler.js",
+   "t": "1899-03-21",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "İngiliz-Fransız bildirisi Nil-Kongo su bölümünü iki nüfuz alanının sınırı yaptı; Borku Fransız payına bırakıldı.",
+   "b": "İngiliz-Fransız bildirisi Nil-Kongo su bölümünü iki nüfuz alanının sınırı yaptı; 15. paralelin kuzeyindeki Fransız bölgesinin doğu sınırı çizildi."
   },
   {
    "kimlik": "m-028608",
@@ -32888,6 +33380,20 @@
    "eski_b": "Prens Yorgi istifa edince Ekim 1906'da Zaimis yüksek komiser atandı.",
    "b": "Prens Yorgi istifa edince Eylül 1906’da Aleksandros Zaimis yüksek komiser seçildi",
    "gun": "Eylül 1906"
+  },
+  {
+   "kimlik": "m-028762",
+   "dosya": "data/devletler.js",
+   "t": "1908-10-07",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_t": "1908-10-12",
+   "eski_b": "Yunanistan'a katılım tek taraflı ilan edildi (tanınmadı)",
+   "b": "Hanya'da Yunanistan'la birleşme ilan edildi; ada hukuken Osmanlı'ya bağlı kaldı"
   },
   {
    "kimlik": "m-028772",
@@ -33220,6 +33726,19 @@
    "b": "Çad, Fransız Ekvator Afrikası genel valiliğine doğrudan bağlı sömürge oldu."
   },
   {
+   "kimlik": "m-029227",
+   "dosya": "data/devletler.js",
+   "t": "1920-09-25",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Sîb Antlaşması: iç bölge imamlığa özerklik, kıyı Mascat sultanına",
+   "b": "Sîb Antlaşması: sultanlık ile imamlık birbirinin özerkliğini tanıdı"
+  },
+  {
    "kimlik": "m-029253",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1920-12-24",
@@ -33253,6 +33772,32 @@
    "eski_b": "Estonya, Letonya ve Litvanya ile birlikte Milletler Cemiyeti'ne kabul edildi.",
    "b": "Estonya Milletler Cemiyeti'ne kabul edildi.",
    "gun": "Eylül 1921"
+  },
+  {
+   "kimlik": "m-029279",
+   "dosya": "data/devletler.js",
+   "t": "1921-04-24",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Fiume seçmeni Sforza çözümünü, yani Fiume'nin bağımsız serbest devlet olmasını ve limanın ortak yönetimini oy ile onayladı.",
+   "b": "Fiume Serbest Devleti'nin Kurucu Meclisi seçildi; bağımsızlık yanlısı Özerkçi liste kazandı."
+  },
+  {
+   "kimlik": "m-029289",
+   "dosya": "data/devletler.js",
+   "t": "1921-08-23",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Faysal bin Hüseyin, Bağdat'ta İngiliz mandası altında Irak Kralı ilan edildi",
+   "b": "Faysal bin Hüseyin İngiliz mandası altındaki Irak'ta kral olarak taç giydi"
   },
   {
    "kimlik": "m-029291",
@@ -35354,6 +35899,72 @@
    "d": "Daniil Aleksandroviç 1301’de Ryazan’a yürüyüp knez Konstantin’i esir etti. Oğlu Yuri birkaç yıl sonra Konstantin’i öldürttü ve Kolomna’yı elinde tuttu. Ryazan şehri Ryazan knezliğinde kaldı; Moskova 1303’te Mojaysk’ı da aldı."
   },
   {
+   "kimlik": "m-038688",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1520-01-19",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Börgerund (Bogesund) Muharebesi — Naip Sten Sture ölümcül yaralandı",
+   "b": "Bogesund Muharebesi — Naip Sten Sture yaralandı",
+   "d": "II. Christian'ın ordusu Bogesund'da Naip Sten Sture'nin ordusuyla karşılaştı. Sture çarpışmanın başında yaralandı, İsveç ordusu geri çekildi. Sture Stockholm'e dönüş yolunda öldü."
+  },
+  {
+   "kimlik": "m-038692",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1520-09-07",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Sten Sture'nin dul eşi Christina Gyllenstjerna, af güvencesi karşılığında Stockholm'ü teslim etti. Kentin anahtarları 7 Eylül 1520'de II. Christian'a verildi ve kral kente girdi."
+  },
+  {
+   "kimlik": "m-038694",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1520-11-04",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "II. Christian Stockholm katedralinde İsveç kralı olarak taç giydi (meshedildi)",
+   "b": "II. Christian Stockholm katedralinde İsveç kralı olarak taç giydi",
+   "d": "II. Christian, Stockholm'ün tesliminden sonra 1 Kasım 1520'de Brunkeberg'de kalıtsal kral olarak biat aldı. 4 Kasım'da Stockholm katedralinde taç giydi."
+  },
+  {
+   "kimlik": "m-038716",
+   "dosya": "data/kronoloji_ispanya_b.js",
+   "t": "1541-06-26",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Almagro'nun yandaşları 26 Haziran 1541'de Lima'da Francisco Pizarro'yu öldürdü. Bir yıl önce atanmış olan Vaca de Castro yoldaydı."
+  },
+  {
+   "kimlik": "m-038731",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1566-04-05",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Yaklaşık dört yüz soylu 5 Nisan 1566'da Naip Margaret'e bir dilekçe sundu ve engizisyonun kaldırılmasını istedi. Muhaliflerin 'Geuzen' (dilenciler) adı, naibin bir danışmanına atfedilen sözden gelir."
+  },
+  {
    "kimlik": "m-038738",
    "dosya": "data/kronoloji_venedik_cambrai_1573.js",
    "t": "1570-07-02",
@@ -35391,6 +36002,33 @@
    "d": "Eflak, Boğdan ve Erdel'i kısa süre tek elde birleştiren Cesur Mihai, Gorosló zaferinden sonra imparatorluk komutanı Basta ile başkomutanlık yüzünden bozuştu ve Basta'nın subayları tarafından öldürüldü. Erdel Habsburgların elinde kaldı. Báthory ancak daha sonra, Osmanlı ve Tatar desteğiyle geri döndü."
   },
   {
+   "kimlik": "m-038771",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1611-07-26",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "İsveç birlikleri Büyük Novgorod'u işgal etti",
+   "b": "İsveç birlikleri Novgorod'a saldırdı ve kenti ele geçirdi",
+   "d": "İsveç birlikleri 26 Temmuz 1611'de şafakta Novgorod'a saldırdı ve kentin Sofya yakasına girdi. Ertesi gün Kremlin'e girdiler; kentle sözleşme 4 Ağustos'ta yapıldı."
+  },
+  {
+   "kimlik": "m-038778",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1619-04-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Sinod, 13 Kasım 1618'de açıldı ve Arminius yanlısı Remonstrantları 14 Ocak 1619'da toplantıdan çıkardı. Kanonlar 16, 18 ve 23 Nisan 1619 oturumlarında onaylandı; üç nüshayı bütün delegeler imzaladı."
+  },
+  {
    "kimlik": "m-038784",
    "dosya": "data/kronoloji_isvec_a.js",
    "t": "1621-08-23",
@@ -35415,6 +36053,45 @@
    "d": "Kral, tek çocuğu ve vâris kızı Kristina'yı kollarında tutarak Stockholm'de toplanan zümrelere veda etti; savaşa 'savaş sevdasından değil' kendini savunmak ve ezilen Protestanları kurtarmak için girdiğini 'Yüce Tanrı'nın huzurunda' ilan etti. Bir hafta sonra filo yola çıktı, Haziran'ın sonunda ordu Peenemünde'ye çıktı."
   },
   {
+   "kimlik": "m-038793",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1631-01-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "İsveç ile Fransa 23 Ocak 1631'de Bärwalde'de ittifak yaptı. Fransa, İsveç'e yılda 400.000 riksdaler ödemeyi üstlendi."
+  },
+  {
+   "kimlik": "m-038810",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1652-05-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Goodwin Kumulları çarpışması: Tromp ile Blake tutuştu, İngiliz-Hollanda savaşı fiilen başladı",
+   "b": "Dover açığında Tromp ile Blake çarpıştı: İngiliz-Hollanda savaşının ilk çatışması",
+   "d": "İngiliz amirali Blake ile Hollandalı Tromp 29 Mayıs 1652'de Dover açığında çarpıştı. Kıvılcım, bayrak indirme anlaşmazlığıydı."
+  },
+  {
+   "kimlik": "m-038832",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1665-06-13",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "İkinci İngiliz-Hollanda Savaşı'nın ilk büyük deniz muharebesi Lowestoft açığında yapıldı. Hollanda başkomutanı Opdam'ın gemisi havaya uçtu, Hollanda filosu yenildi."
+  },
+  {
    "kimlik": "m-038835",
    "dosya": "data/kronoloji_venedik_savaslar_seri.js",
    "t": "1666-05-15",
@@ -35425,6 +36102,88 @@
     "AMERIKA-0101"
    ],
    "d": "Sadrazam Fâzıl Ahmed Paşa, Girit seferine çıktı."
+  },
+  {
+   "kimlik": "m-038836",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1666-06-11",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Muharebe 11-14 Haziran 1666'da sürdü; Hollanda filosunu De Ruyter, İngiliz filosunu Monk yönetti. İlk gün Tromp'un filosu Hollanda hattının solundaydı. Üçüncü gün Monk batıya çekildi, akşam Rupert'in filosu göründü."
+  },
+  {
+   "kimlik": "m-038850",
+   "dosya": "data/kronoloji_hollanda_a.js",
+   "t": "1672-06-07",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "De Ruyter, 91 hat gemilik filosuyla Southwold Körfezi'nde demirli 101 gemilik İngiliz-Fransız filosuna kuzeydoğu rüzgârıyla saldırdı."
+  },
+  {
+   "kimlik": "m-038853",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1675-06-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Elektör Friedrich Wilhelm, İsveç ordusunu 28 Haziran 1675'te Fehrbellin'de yendi. Çarpışma İsveçlilerin geri çekilirken verdiği bir savaştı, ama Brandenburg ordusunun gücünü gösterdi."
+  },
+  {
+   "kimlik": "m-038855",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1679-06-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Saint-Germain Antlaşması — Brandenburg fethettiği İsveç Pomeranya'sını geri verdi",
+   "b": "Saint-Germain Antlaşması — Brandenburg, İsveç'e karşı kazançlarından vazgeçti",
+   "d": "Müttefikleri Fransa ile ayrı barış yapınca yalnız kalan Brandenburg Elektörü, 29 Haziran 1679'da Saint-Germain'de barışa zorlandı."
+  },
+  {
+   "kimlik": "m-038856",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1679-09-02",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Fontainebleau Barışı — Danimarka fethettiği İsveç topraklarını iade etmeye zorlandı",
+   "b": "Fontainebleau Barışı — Danimarka ile İsveç barış yaptı",
+   "d": "Danimarka ile İsveç 2 Eylül 1679'da Fontainebleau'da barış antlaşması imzaladı."
+  },
+  {
+   "kimlik": "m-038859",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1682-01-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_t": "1682-12-19",
+   "eski_b": "Dört zümre XI. Karl'ın yasama yetkisini kabul etti — mutlakiyetin hukuki temeli",
+   "b": "Zümreler XI. Karl'a tek başına yasa yapma hakkı verdi",
+   "d": "1682 Riksdag'ında XI. Karl, zümrelere kendisine onların onayı olmadan yasa yapma hakkı veren bir kararı kabul ettirdi."
   },
   {
    "kimlik": "m-038873",
@@ -35470,6 +36229,35 @@
    "d": "II. George'a karşı yürüyen Fransız ordusu Spessart eteğindeki Dettingen'de yenildi. II. George birliklerini bizzat savaşta yönetti; görevdeki bir İngiliz hükümdarının orduyu bizzat savaşta yönettiği son örnek oldu. Lavisse'e göre müttefikler 'Höchstädt'ten sonraki Marlborough'nun durumuna' geldi, ama kendi tereddütleri Fransa'yı istilâdan kurtardı; Noailles ile de Broglie Strasbourg altına çekilip Alsace'ı korumaya baktı."
   },
   {
+   "kimlik": "m-038918",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1772-08-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_t": "1772-08-20",
+   "d": "19 Ağustos darbesinden iki gün sonra III. Gustav zümreleri topladı ve yeni anayasayı kabul ettirdi. Anayasa kralın otoritesini geri getirdi, Diyet'in yetkilerini sınırladı."
+  },
+  {
+   "kimlik": "m-038927",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1789-02-21",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_t": "1789-02-17",
+   "eski_b": "Birlik ve Güvenlik Senedi — III. Gustav soyluların muhalefetini aşıp güçlü kraliyet yönetimi kurdu",
+   "b": "Birlik ve Güvenlik Senedi — III. Gustav yetkilerini genişletti",
+   "d": "III. Gustav, soyluların muhalefetini aşmak için Birlik ve Güvenlik Senedi'ni 21 Şubat 1789'da zümrelere okuttu. Üç alt zümre kabul etti, soylular reddetti. Senet 3 Nisan'da ilan edildi ve Diyet'in yasa önerme hakkını kaldırdı."
+  },
+  {
    "kimlik": "m-038958",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1802-03-25",
@@ -35486,6 +36274,45 @@
    "yer": "Port of Spain, San José de Oruña, Scarborough (Tobago), Kolombo, Kotte, Yafna (Jaffna), Sitavaka (Avissawella), Willemstad"
   },
   {
+   "kimlik": "m-038965",
+   "dosya": "data/kronoloji_portekiz_c.js",
+   "t": "1808-08-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "İngiliz birlikleri 1 Ağustos 1808'de Mondego Körfezi'nde karaya çıkmaya başladı. Wellesley 17 Ağustos'ta Roliça'ya yürüdü, 21 Ağustos'ta Vimeiro'da Junot'yu yendi."
+  },
+  {
+   "kimlik": "m-038975",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1812-04-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Petersburg Sözleşmesi — İsveç ile Rusya, Napolyon karşıtı gizli ittifak kurdu",
+   "b": "Petersburg Antlaşması — İsveç ile Rusya ittifak kurdu",
+   "d": "İsveç ile Rusya 5 Nisan 1812'de Petersburg'da, 9 Nisan'da Stockholm'de ittifak antlaşması imzaladı. Rusya karşılığında Norveç'in İsveç'e geçmesini destekleyecekti."
+  },
+  {
+   "kimlik": "m-038976",
+   "dosya": "data/kronoloji_ispanya_b.js",
+   "t": "1812-07-22",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Wellington, 22 Temmuz 1812'de Salamanca yakınında Marmont'un Fransız ordusunu yendi. Kral Joseph bir süre sonra Madrid'i boşalttı."
+  },
+  {
    "kimlik": "m-038982",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1814-08-13",
@@ -35498,6 +36325,113 @@
    ],
    "d": "İngiltere ile Birleşik Hollanda Prensliği’nin imzaladığı sözleşmeyle İngiltere, 1803 başında Hollanda’nın elinde olan sömürgelerin çoğunu geri vermeyi kabul etti; Surinam da bunların arasındaydı. Kap Kolonisi ile Güney Amerika’daki Demerara, Essequibo ve Berbice ise İngiltere’de kaldı.",
    "yer": "Londra, Kap (Cape Town), Stellenbosch, Svellendam, Graaff-Reinet, Georgetown (Stabroek), New Amsterdam (Berbice), Kyk-over-al (Essequibo), Willemstad"
+  },
+  {
+   "kimlik": "m-038984",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1815-03-01",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Napolyon, sürgünde olduğu Elba'dan dönüp 1 Mart 1815'te Golfe-Juan'da karaya çıktı. 20 Mart'ta Paris'e girdi.",
+   "gun": "1 Mart 1815"
+  },
+  {
+   "kimlik": "m-038985",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1815-03-20",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Napolyon Tuileries Sarayı'na yeniden girdi (Restorasyon kesintiye uğradı)",
+   "b": "Napolyon Paris'e döndü (Restorasyon kesintiye uğradı)",
+   "d": "Golfe-Juan'a çıkışından on dokuz gün sonra Napolyon 20 Mart 1815'te Paris'e girdi. Tuileries Sarayı onun için hazırlanmıştı.",
+   "gun": "20 Mart 1815"
+  },
+  {
+   "kimlik": "m-038988",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1819-02-15",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "II. Venezuela Kongresi 15 Şubat 1819'da Angostura'da açıldı; seçilmiş 31 milletvekilinden 26'sı katıldı. Bolívar açılışta yetkisini halkın temsilcilerine devretti."
+  },
+  {
+   "kimlik": "m-038993",
+   "dosya": "data/kronoloji_portekiz_c.js",
+   "t": "1821-07-04",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_t": "1821-07-03",
+   "d": "VI. João 4 Temmuz 1821'de Lizbon'da karaya çıktı ve Anayasa Esasları'na yemin etti. Oğlu Pedro Brezilya'da naip kaldı."
+  },
+  {
+   "kimlik": "m-038997",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1822-07-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Iturbide 21 Temmuz 1822'de Meksiko Katedrali'nde I. Agustín adıyla imparator olarak taç giydi. Ocak 1823'te ona karşı ilk ayaklanmalar başladı."
+  },
+  {
+   "kimlik": "m-038998",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1822-09-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "San Martín 20 Eylül 1822'de Lima'da yetki kuşağını çıkarıp iktidarı bıraktı. Aynı oturumda egemen Kongre'nin kurulduğunu ilan etti."
+  },
+  {
+   "kimlik": "m-039001",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1823-01-28",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Halkın taleplerini dinlemeye zorlanan O'Higgins, 28 Ocak 1823'te iktidarı Eyzaguirre, Infante ve Errázuriz'den oluşan bir cuntaya bıraktı. Altı ay sonra Peru'ya sürgüne gitti."
+  },
+  {
+   "kimlik": "m-039003",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1823-09-01",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Bolívar Lima'ya geldi: İspanyol Valiliği'ne karşı ordu örgütlemeye başladı",
+   "b": "Bolívar Peru'ya vardı ve Lima'da törenle karşılandı",
+   "d": "Bolívar 1 Eylül 1823'te Peru'ya vardı ve Lima'da törenle karşılandı. Ülkede iki rakip başkan vardı; Riva Agüero'nun kendine bağlı ordusu sürüyordu."
   },
   {
    "kimlik": "m-039004",
@@ -35550,6 +36484,36 @@
    "gun": "Aralık 1858 (yalnız ay biliniyor)"
   },
   {
+   "kimlik": "m-039067",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1861-10-31",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Britanya, Fransa ve İspanya 31 Ekim 1861'de Londra'da Meksika'ya ortak müdahale sözleşmesi imzaladı. İttifak 9 Nisan 1862'de Orizaba'da bozuldu; İspanyol ve İngiliz birlikleri çekildi."
+  },
+  {
+   "kimlik": "m-039089",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1871-01-28",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_t": "1871-01-29",
+   "eski_b": "Paris teslim oldu",
+   "b": "Paris teslim oldu, ateşkes imzalandı",
+   "d": "Fransa ile Almanya 28 Ocak 1871'de Versay'da 21 günlük ateşkes imzaladı. Kuşatma altındaki Paris teslim oldu.",
+   "gun": "28 Ocak 1871"
+  },
+  {
    "kimlik": "m-039114",
    "dosya": "data/kronoloji_romanya_a.js",
    "t": "1877-04-26",
@@ -35580,6 +36544,45 @@
    "d": "Berlin Antlaşması Besarabya’nın güneyini Rusya’ya geri verirken Dobruca’yı Romanya’ya bırakmıştı. Bölge o güne kadar Rus idaresindeydi. Rumen birlikleri 26 Kasım 1878’de İbrail’den Tuna’yı geçti; Tulça, Köstence, Babadağı, İshakçı, Hırsova ve Maçin’i içine alan bölgede Rumen idaresi aralık başında kuruldu."
   },
   {
+   "kimlik": "m-039120",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1879-03-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Şili birliklerinin Antofagasta'yı işgalinden sonra Bolivya Cumhurbaşkanı 1 Mart 1879'da Şili'ye savaş ilan etti."
+  },
+  {
+   "kimlik": "m-039125",
+   "dosya": "data/kronoloji_amerika_a.js",
+   "t": "1881-01-13",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Şili ordusu 13 Ocak 1881'de Chorrillos çevresindeki San Juan hattını, 15 Ocak'ta Miraflores'i aştı. Lima 17 Ocak'ta teslim oldu."
+  },
+  {
+   "kimlik": "m-039132",
+   "dosya": "data/kronoloji_ispanya_b.js",
+   "t": "1885-11-25",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "XII. Alfonso öldü: Restorasyon düzeninin ilk kralı ölüme gitti",
+   "b": "İspanya Kralı XII. Alfonso öldü",
+   "d": "XII. Alfonso 25 Kasım 1885 sabahı El Pardo Sarayı'nda öldü. Başbakan Cánovas istifasını naip kraliçeye sundu."
+  },
+  {
    "kimlik": "m-039133",
    "dosya": "data/kronoloji_ortaasya_a.js",
    "t": "1885-12-11",
@@ -35590,6 +36593,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Kızıl Arvat'tan 136 mil ilerleyen Transhazar hattının ilk treni, yeni kurulmuş Transhazar vilayetinin 1882'de başkenti yapılan Aşkabad'a vardı. Hat, 1884'te ilhak edilen Merv'e ve oradan Semerkant'a uzatılmak üzere sürdürüldü."
+  },
+  {
+   "kimlik": "m-039158",
+   "dosya": "data/kronoloji_ispanya_b.js",
+   "t": "1899-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "İspanya 1 Ocak 1899'da Havana'daki vali sarayında Küba üzerindeki egemenliğini resmen bıraktı. General Brooke askerî vali olarak göreve başladı."
   },
   {
    "kimlik": "m-039165",
@@ -35611,9 +36626,22 @@
     "d"
    ],
    "dal": [
+    "BRITANNICA1-0101",
     "DOGUASYA4-0101"
    ],
-   "d": "Storting'in 7 Haziran'daki tek taraflı kararının ardından Norveç'te yapılan halk oylaması birliğin dağılması yönünde sonuç verdi. Bunun ardından Karlstad'da iki ülke delegeleri 31 Ağustos'ta toplandı, 23 Eylül'de anlaşmaya vardı; Riksdag Ekim'de düzenlemeyi onayladı."
+   "d": "Storting'in 7 Haziran 1905'te birliği feshetmesinden sonra Norveç'te halk oylaması yapıldı: 368.208 kişi evet, 184 kişi hayır dedi. İki ülkenin temsilcileri 31 Ağustos - 23 Eylül arasında Karlstad'da birliğin barışçı biçimde sona ermesinde anlaştı."
+  },
+  {
+   "kimlik": "m-039178",
+   "dosya": "data/kronoloji_isvec_a.js",
+   "t": "1907-05-14",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Birinci Meclis, oy hakkı sorunu için özel komisyonun hazırladığı uzlaşma önerisini 14 Mayıs 1907'de 29'a karşı 110 oyla kabul etti. Öneri İkinci Meclis seçimlerine nispi temsil getiriyordu."
   },
   {
    "kimlik": "m-039203",
@@ -35827,6 +36855,18 @@
    "d": "Ewenetem'den sonra yaklaşık 1795-1888 arasında hüküm süren Eze Nri (Enweleana), Nri tarihinde dörtlü gerileme döneminin üçüncü ismidir; 1889'da Obalike'nin tahta çıkışından önce Nri hegemonyası yalnız Nri'nin hemen çevresindeki yerlerle sınırlıydı. Enweleana'nın saltanat eşyaları İç Savaş sonrası bulunup Nri'deki Odinani Müzesi'nde korunur."
   },
   {
+   "kimlik": "m-039613",
+   "dosya": "data/kronoloji_bosluk1219_b.js",
+   "t": "1805-12-02",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "d": "Austerlitz Savaşı 2 Aralık 1805'te Moravya'da, Austerlitz köyünün karşısında yapıldı."
+  },
+  {
    "kimlik": "m-039659",
    "dosya": "data/kronoloji_bosluk1219_c.js",
    "t": "1271-01-01",
@@ -36035,6 +37075,21 @@
     "BIRLESIK16"
    ],
    "eski_t": "1500-04-01"
+  },
+  {
+   "kimlik": "m-200133",
+   "dosya": "data/kronoloji_bosluk1219_b.js",
+   "t": "1469-05-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "eski_b": "Macar Matthias Corvinus Olomouc'ta Bohemya kralı ilan edildi; Brno işgal edildi",
+   "b": "Macar Kralı Matthias Corvinus Olomouc'ta Bohemya kralı seçtirildi",
+   "d": "Matthias Corvinus, Bohemya Kralı Poděbradlı Jiří'ye karşı 3 Mayıs 1469'da Olomouc'ta kendini Bohemya kralı seçtirdi."
   },
   {
    "kimlik": "m-200141",
@@ -51321,6 +52376,44 @@
    "d": "Sühbaatar'ın birlikleri 18 Mart 1921'de sınır kasabası Maymaçin'e saldırdı; Çin garnizonu ertesi gün kasabayı yağmalayıp çekildi. Devrimci hükûmet kasabaya Altanbulag adını verdi.",
    "gun": "19 Mart 1921",
    "yer": "Maymaçin (Altanbulag)"
+  },
+  {
+   "kimlik": "m-995609",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1939-06-23",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "KASA-SON-0101"
+   ],
+   "yeni": true,
+   "b": "Japon birlikleri Dinghai'yi işgal etti",
+   "d": "Japon birlikleri 23 Haziran 1939'da Zhoushan adasındaki Dinghai kentini işgal etti.",
+   "gun": "23 Haziran 1939",
+   "yer": "Dinghai (Zhoushan)"
+  },
+  {
+   "kimlik": "m-995610",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1651-10-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "BRITANNICA1-0101"
+   ],
+   "yeni": true,
+   "b": "Qing ordusu Zhoushan adasını Ming yanlılarından aldı",
+   "d": "Ch'en Chin komutasındaki Qing kuvvetleri 15 Ekim 1651'de Zhoushan'ı aldı. Ada iki yıldır Ming prensi Lu'nun merkeziydi; prens, Zhang Mingzhen'in korumasında güneye, Amoy'a kaçtı.",
+   "gun": "15 Ekim 1651",
+   "yer": "Dinghai (Zhoushan)"
   },
   {
    "kimlik": "m-997801",
