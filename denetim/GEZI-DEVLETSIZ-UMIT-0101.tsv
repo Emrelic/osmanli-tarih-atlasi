@@ -8,3 +8,16 @@ D-1	KRONOLOJI_AKKOYUNLU:1500-01-01:0	1500-01-01	kuşku	Madde devletin resmen iki
 D-2	KRONOLOJI_ALTINORDA:1437-01-01:0	1437-01-01	kesin	Madde 1437'de Kazan Hanlığı'nın ayrıldığını söylüyor; 1437-01-01 karesinde Kazan Altın Orda (veri: altinorda 1281-1438-01-01, kazan 1438'den). Madde ile kırılma yılı uyumsuz.
 D-2	KRONOLOJI_ARABISTAN:1547-01-01:1	1547-01-01	kesin	Madde Osmanlı'nın Lahsa'yı 1547'de Basra beylerbeyiliğine bağladığını söylüyor; haritada Lahsa boş/boyasız (veri: __BOSLUK__ 1524-10-29..1550-01-01).
 D-2	KRONOLOJI_ATINA_DUKALIGI:1395-01-01:0	1395-01-01	tabanda-duzelmis	1395-01-01 karesinde Atina, Atina Dukalığı boyasında (Venedik değil). e38307f665 verisinde venedik 1395-1402 var; yayındaki koşu 1228 boyası henüz yansıtmıyor.
+D-3	KRONOLOJI_BIZANS:1352-01-01:0	1352-01-01	kuşku	Madde 1352-01-01'de Çimpe'nin alındığını söylüyor; o gün haritada Çimpe Bizans (veri: Osmanlı 1352-03-01'den, maddeyle 59 gün ara).
+D-3	KRONOLOJI_BIZANS:1355-12-20:0	1355-12-20	kamera	Dušan'ın ölümü maddesinde kamera Karabiga'ya gidiyor; Sırp devleti karenin batı kenarında kalıyor/görünmüyor.
+D-3	KRONOLOJI_BIZANS:1363-01-01:0	1363-01-01	kesin	Madde Filibe'nin 1363'te düştüğünü söylüyor; haritada Filibe Bulgar Çarlığı (veri: Osmanlı 1372-06-01'den). Madde-veri uyumsuz.
+D-3	KRONOLOJI_BIZANS:1428-05-01:0	1428-05-01	kamera	Mistra/Mora maddesi; yer olarak Karabiga yazılı, kamera Marmara'ya gidiyor, Mora kenarda.
+D-3	KRONOLOJI_BIZANS:1430-01-01:0	1430-01-01	kamera	Mora maddesi; yer olarak Karabiga yazılı, kamera Marmara'ya gidiyor, Mora kenarda.
+D-3	KRONOLOJI_BIZANS:1460-05-30:0	1460-05-30	kamera	Mora Despotluğu maddesi; yer olarak Karabiga yazılı, kamera Marmara'ya gidiyor (Mora yalnız geniş ölçekte görünüyor).
+D-4	KRONOLOJI_COK_1923_1945:1924-01-11:0	1924-01-11	kuşku	Madde Oniki Ada'nın 1924'te İtalyan toprağı olduğunu söylüyor; haritada etiket hâlâ 'İtalya'nın Oniki Ada işgali' (veri kimliği oniki-ada-italyan; 1932 karesinde de aynı).
+D-4	KRONOLOJI_COK_1923_1945:1924-05-08:0	1924-05-08	kamera	Klaipeda maddesi; kamera Paris'e gidiyor, Memel karede yok.
+D-4	KRONOLOJI_COK_1923_1945:1924-10-27:0	1924-10-27	kuşku	Madde Harezm'in 1924-10-27'de kalktığını söylüyor; o gün haritada Harezm Halk Sovyet Cumhuriyeti duruyor (veri: 1924-11-30'a kadar, 34 gün ara). Özbek/Türkmen SSC ayrımı da yok (tek SSCB boyası).
+D-4	KRONOLOJI_COK_1923_1945:1925-08-14:0	1925-08-14	kesin	Madde Svalbard'ın Norveç'e katıldığını söylüyor; takımada haritada boyasız (veri: Svalbard kaydında sahiplik dönemi yok).
+D-4	KRONOLOJI_COK_1923_1945:1926-06-05:0	1926-06-05	kamera	Ankara Antlaşması/Musul maddesi; kamera Türkiye'de kalıyor, Musul karede yok.
+D-4	KRONOLOJI_COK_1923_1945:1929-06-03:0	1929-06-03	kamera	Lima Antlaşması maddesi; kamera Peru'nun ortasına gidiyor, Tacna-Arika karede yok.
+D-4	KRONOLOJI_COK_1923_1945:1931-07-10:0	1931-07-10	kamera	Doğu Grönland maddesi; kamera İskandinavya'da, Grönland karede yok.
