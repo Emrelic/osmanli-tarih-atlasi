@@ -48,3 +48,14 @@ G-5	majapahit	1397-01-01#1	tabanda-duzelmis	Madde Palembang'ın Majapahit'e kat�
 G-5	majapahit	1350-01-01#1	kuşku	Doğu Cava'da (yaklaşık 113.2 D, 8 G) Majapahit içinde kırmızı çizgili küçük bir kama/ada parçası; biçim artığı olabilir.
 G-5	timor-beylikleri	1769-10-10#1	kuşku	Harita bütün Doğu Timor'u Portekiz boyuyor; tabanda iç beylik noktaları (Niki-Niki, Maliana, Viqueque, Baucau vb.) 1769-10-10'dan 1859'a __BOSLUK__ (sonraki koşuda delik görünür), madde ise beyliklerin sömürge düzenine bağlandığını söylüyor.
 G-5	ava	1510-01-01#1	kuşku	Madde Toungoo'nun bağımsızlık ilanını anlatıyor, haritada o gün Toungoo hâlâ Ava; data Toungoo 1510-10-16'dan (madde günü ile kırılma 9 ay ayrık).
+G-6	ayutthaya	1351-01-01#1	kesin	Madde Ayutthaya'nın kuruluşunu anlatıyor, haritada o gün Ayutthaya şehri Sukhothai boyalı (yalnız Nakhon Pathom çevresinde küçük parça); data: Ayutthaya 1351-03-04'ten (madde günü ile veri çelişiyor).
+G-6	ayutthaya	1584-05-01#1	tabanda-duzelmis	Madde bağlılığın reddini anlatıyor, haritada Lopburi çevresi hâlâ Toungoo adacığı; data: Lopburi 1584-05-01'den ayutthaya.
+G-6	ayutthaya	1767-04-07#1	tabanda-duzelmis	Başkentin düşüşü gününde Ayutthaya, Lopburi, Suphan Buri boyasız; data: 1767-04-07'den konbaung (sonraki koşuda sınanmalı).
+G-6	lan-xang	1707-01-01#1	kuşku	Madde üç krallığa bölünmeyi anlatıyor, haritada tek 'Laos Krallıkları' boyası; data'da Luang Prabang ve Vientiane ayrı kimlik.
+G-6	malaka-sultanligi	1400-01-01#1	tabanda-duzelmis	Haritada kuruluş gününde doğu Sumatra (Siak, Indragiri, Jambi) Malaka boyalı; data: 1477'ye dek malay-sultanliklari (Rengat 1459'dan malaka).
+G-6	malaka-sultanligi	1403-01-01#1	tabanda-duzelmis	Aynı: doğu Sumatra Malaka boyalı.
+G-6	malaka-sultanligi	1414-01-01#1	tabanda-duzelmis	Aynı: doğu Sumatra Malaka boyalı.
+G-6	malaka-sultanligi	1477-01-01#1	tabanda-duzelmis	Madde Kedah, Terengganu, Pahang'ın Malaka'da olduğunu anlatıyor, haritada Malay Sultanlıkları; data: üçü 1477-01-01'den malaka-sultanligi.
+G-6	brunei-sultanligi	1884-01-01#1	tabanda-duzelmis	Padas-Klias bırakılıyor, Beaufort haritada hâlâ Brunei; data: 1884-01-01'den kuzey-borneo.
+G-6	brunei-sultanligi	1885-01-01#1	tabanda-duzelmis	Trusan Sarawak'a bırakılıyor, Long Semado hâlâ Brunei; data: 1885-01-01'den sarawak-brooke.
+G-6	brunei-sultanligi	1905-01-01#1	tabanda-duzelmis	Lawas Sarawak'a geçiyor, haritada Lawas hâlâ Brunei; data: 1905-01-01'den sarawak-brooke.
