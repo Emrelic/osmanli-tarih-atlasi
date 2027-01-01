@@ -83,7 +83,7 @@ window.YERLESIMLER_4FF22B = [
   // ⚠️ TDV'de madde YOK ve bu ÖLÇÜLDÜ: hawaii · honolulu · havai = 302.
   //   `§4` kırmızı çizgisi gereği dayanak AKADEMİK ve künyede yazılı.
   {
-    ad: "Honolulu", kur:"1281-01-01", kesinlik:"yil", 
+    ad: "Honolulu","isg":[{"f":"1843-02-25","t":"1843-07-31","d":"ingiltere","kesinlik":"gun","kaynak":"Hawaiʻi State Archives, «Lā Hoʻihoʻi Ea» sergisi (ags.hawaii.gov; 01.01.2027 okundu): 25 Şubat 1843, III. Kamehameha: «We do hereby cede the Group of Islands known as the Hawaiian (Sandwich) Islands unto the Right Honorable Lord George Paulet» · bitiş: 31 Temmuz 1843: «Articles of Restoration … between His Majesty Kamehameha III … and Rear Admiral Thomas» · devir bütün ada grubunu kapsar, yerlerin tek tek işgali okunmadı: BEYANLI YAKLAŞIKLIK · DOGU-ASYA5-0101"}], kur:"1281-01-01", kesinlik:"yil", 
     // 🔴 MÜKERRER `s:` VE `kaynak:` KALDIRILDI — 10 Eylül 2026.
     //   Bu obje ikisini de İKİ KEZ taşıyordu; JS SONUNCUYU alır.
     //   Düşen `s:` yalnız `abd` 1898→1923 taşıyordu, yani 1795-1898
