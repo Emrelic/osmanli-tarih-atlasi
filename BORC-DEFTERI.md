@@ -4766,3 +4766,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-567 (01.01.2027, HAVVA, harita gezisi): m-030961 (Etiyopya, 1975): sosyalizm ilanı 20 Aralık 1974 olabilir, 21 Mart 1975 yalnız monarşinin kaldırılışı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-568 (01.01.2027, HAVVA, harita gezisi): m-030945 (Etiyopya, 1974): Tafari Benti'nin başkanlığı 23 değil 28 Kasım 1974 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-569 (01.01.2027, HAVVA, harita gezisi): m-031506 (Fildişi Sahili, 1990): tek kaynağı Britannica, kurala göre sayılmaz. Akademik teyit denenmedi.
+- [ ] B-GEZI-HAVVA-3112-570 (01.01.2027, HAVVA, harita gezisi): m-029329 ve m-017697 (Kamerun, 1922-1960): Fransız Kamerunu mandası haritada Fransa boyasıyla ve adsız duruyor; ayrı künyeyle mi gösterilecek, karar gerekiyor (kaynak gerektirmiyor).
+- [ ] B-GEZI-HAVVA-3112-571 (01.01.2027, HAVVA, harita gezisi): m-030424 (1960): madde günü 1 Ocak, metin Ekim 1960 diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-572 (01.01.2027, HAVVA, harita gezisi): m-028821, m-029847, m-030479, m-030822, m-031744, m-032012, m-029919, m-029918, m-029913, m-030424, m-030510 (Afrika 1912 sonrası): kaynakları yalnız Britannica, Vikipedi, rulers.org ya da worldstatesmen; kurala göre sayılmaz. Akademik teyit denenmedi.
