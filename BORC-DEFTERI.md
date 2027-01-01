@@ -4565,3 +4565,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-366 (01.01.2027, HAVVA, harita gezisi): m-025745 (Hollanda'nın Brezilya'dan atılışı): madde 1654-01-01, veri 1654-01-26. Düzeltilmedi.
 - [ ] B-GEZI-HAVVA-3112-367 (01.01.2027, HAVVA, harita gezisi): m-025875 (Palmares): Ganga Zumba'nın yerleşmesi ve ölümü 1680 yerine 1678 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-368 (01.01.2027, HAVVA, harita gezisi): Yanlış kamera yeri, toplu düzeltme: m-027350, m-027361, m-027366 ve 1839-01-06 Buin maddesinde "San Clemente" yazılmış; olayların yeriyle ilgisi yok. Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-369 (01.01.2027, HAVVA, harita gezisi): m-023843 (Zeyyânîler): Merînî hâkimiyeti 11 yıl sürdüğü hâlde metin "kısa süreliğine" diyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-370 (01.01.2027, HAVVA, harita gezisi): m-027297 (Abdülkadir): Medea, Miliana, Şerşel, Dellîs ve öteki yerler ilan günü emirliğe geçiyor, fiilî giriş günleri belirsiz. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-371 (01.01.2027, HAVVA, harita gezisi): m-027453 (Abdülkadir, 1843): Fas'a sığınma, Smala baskınıyla aynı güne (16 Mayıs 1843) yazılmış. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-372 (01.01.2027, HAVVA, harita gezisi): m-027465 / m-027505 (Abdülkadir): emirliğin toprağı 1844-05-08'de bitiyor, devlet 1847-12-23'e kadar sürüyor. Dış kaynak denenmedi.
