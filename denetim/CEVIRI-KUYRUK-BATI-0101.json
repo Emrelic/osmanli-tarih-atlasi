@@ -1,0 +1,1010 @@
+{
+ "not": "DUZELT-BATI-0101: metni, günü değişen ya da yeni maddeler; ceviri_* dosyalarına dokunulmadı.",
+ "silinen": [
+  "m-009696",
+  "m-012567",
+  "m-012781",
+  "m-013124",
+  "m-014742",
+  "m-039026"
+ ],
+ "maddeler": [
+  {
+   "kimlik": "m-011965",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1601-01-17",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lyon Antlaşması: Fransa Saluzzo’yu Savoya’ya verdi, Bresse, Bugey ve Gex’i aldı",
+   "d": "IV. Henri ile Savoya Dükü I. Carlo Emanuele arasındaki antlaşma toprakları takas etti. Fransa Saluzzo markiliğinden vazgeçti; karşılığında Bresse, Bugey ve Gex’i aldı.",
+   "eski_t": "1601-01-01"
+  },
+  {
+   "kimlik": "m-012497",
+   "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+   "t": "1648-03-23",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Adadaki Fransız ve Hollandalı yerleşimciler toprağı paylaştı: kuzey, Marigot ile, Fransızların; güney, Philipsburg ile, Hollandalıların oldu."
+  },
+  {
+   "kimlik": "m-012754",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1673-07-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "XIV. Louis’nin ordusu Vauban’ın siperleriyle yürüttüğü kuşatmayı kentin teslimiyle bitirdi. Maastricht, Fransa-Hollanda Savaşı’nın sonuna kadar Fransız işgalinde kaldı."
+  },
+  {
+   "kimlik": "m-012760",
+   "dosya": "data/kronoloji_hindistan.js",
+   "t": "1673-02-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Pondişeri’ye yerleşti",
+   "d": "Valgondapuram valisi Şir Han Lodi, Fransızlara kıyıda bir yer verdi; Bellanger de Lespinay Şubat’ta yerleşti. François Martin 14 Ocak 1674’te geldi ve Eylül’den sonra karakolu bir avuç adamla ayakta tuttu. Kent zamanla Fransız Hindistanı’nın merkezi oldu.",
+   "eski_t": "1674-07-04"
+  },
+  {
+   "kimlik": "m-012780",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1678-08-10",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Nijmegen Barışı: Fransa Maastricht’i Hollanda’ya geri verdi",
+   "d": "Fransa ile Hollanda Cumhuriyeti 10 Ağustos’ta Nijmegen’de barış yaptı ve Fransa işgal ettiği Hollanda topraklarını, Maastricht dahil, boşalttı. İspanya ile barış ertesi ay ayrıca imzalandı."
+  },
+  {
+   "kimlik": "m-013161",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1709-09-03",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Marlborough ile Savoyalı Eugen’in ordusu yaz boyunca süren kuşatmayı 3 Eylül’de Tournai kalesinin teslimiyle bitirdi. Kent Fransız elinden çıktı; Fransa ondan 1713 Utrecht Barışı’yla vazgeçti."
+  },
+  {
+   "kimlik": "m-013207",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1713-04-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Utrecht: Prusya, Orange Prensliği’ni Fransa’ya bıraktı",
+   "d": "Fransa ile Prusya arasındaki antlaşmayla Prusya Kralı prenslikteki haklarından vazgeçti ve Orange Fransa’ya katıldı. Prusya prens unvanını korudu; karşılığında Neuchâtel’i ve Yukarı Gelre’nin bir bölümünü aldı. Nassau vârisleri bunu tanımadı."
+  },
+  {
+   "kimlik": "m-013594",
+   "dosya": "data/kronoloji_cok_hollanda.js",
+   "t": "1745-05-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fontenoy Muharebesi: Fransa Avusturya Hollandası’nı işgale başladı",
+   "d": "Fransa, Tournai yakınındaki Fontenoy’da İngiliz, Hollanda, Hannover ve Avusturya birliklerinden oluşan orduyu yendi. İzleyen iki yılda Avusturya Hollandası’nın büyük bölümünü işgal etti ve 1749 başına kadar elinde tuttu."
+  },
+  {
+   "kimlik": "m-013624",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1749-01-28",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Zeeuws-Vlaanderen ile Avusturya Hollandası’nı boşalttı",
+   "d": "Aachen Barışı’nın (1748) ardından Terneuzen ile Hulst’taki Fransız işgali 28 Ocak’ta bitti. Avusturya Hollandası’nın boşaltılması 23 Ocak’ta başladı; Mons’tan son birlikler 24 Şubat’ta ayrıldı."
+  },
+  {
+   "kimlik": "m-014030",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1783-09-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Versailles Antlaşması: İngiltere, Florida ile Menorka’yı İspanya’ya bıraktı",
+   "d": "Amerikan Bağımsızlık Savaşı’nda Fransa’nın yanında savaşan İspanya, 1763’te yitirdiği Florida’yı ve 1713’ten beri İngiliz mülkü olan Menorka’yı geri aldı. Mobile, Pensacola ve Menorka zaten İspanyol kuvvetlerinin elindeydi. Cebelitarık ise kuşatmaya karşın İngiltere’de kaldı."
+  },
+  {
+   "kimlik": "m-014203",
+   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
+   "t": "1792-10-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Prusyalılar Verdun ile Longwy’yi boşalttı",
+   "d": "Geri çekilen Prusya ordusu Verdun’ü 14 Ekim’de bıraktı. Longwy’nin iadesi 18 Ekim’de kararlaştırıldı, kale kapısı 22 Ekim’de Fransızlara verildi.",
+   "eski_t": "1792-10-01"
+  },
+  {
+   "kimlik": "m-014740",
+   "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+   "t": "1814-05-30",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa, savaşta yitirdiği sömürgelerin çoğunu geri aldı, ama Saint Lucia ile Tobago’yu İngiltere’ye bıraktı. Onlarca kez el değiştirmiş olan Saint Lucia 1979’a kadar İngiliz yönetiminde kalacaktı."
+  },
+  {
+   "kimlik": "m-014936",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1824-03-17",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiltere ve Hollanda, Boğaz’ın kuzeyindeki Malay yarımadasını İngiliz, güneydeki adalar dünyasını (Sumatra, Riau-Lingga, Cava) Hollanda etki alanı kabul eden bir antlaşma imzaladı. Hollanda Malaka’yı, İngiltere de Bencoolen ile Sumatra’daki mülklerini bıraktı; kentlerin teslimi 1 Mart 1825’e kondu. Tek bir Malay kültür alanı iki sömürgeye bölündü; bugünkü Malezya-Endonezya sınırının kökeni budur."
+  },
+  {
+   "kimlik": "m-015354",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1842-08-29",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Nanking Antlaşması: Çin Hong Kong Adası’nı İngiltere’ye bıraktı",
+   "d": "Birinci Afyon Savaşı’nı bitiren antlaşmayla Qing imparatoru Hong Kong Adası’nı İngiltere’ye bıraktı. Karşıdaki Kowloon 1860’ta, Yeni Topraklar 1898’de eklenecekti."
+  },
+  {
+   "kimlik": "m-015684",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1860-01-28",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiltere Miskito Krallığı üzerindeki himayesini bıraktı ve kıyının Nikaragua egemenliğinde olduğunu kabul etti. Miskito halkına özyönetimli bir bölge ayrıldı; bu bölge 1894’te doğrudan Nikaragua yönetimine girdi."
+  },
+  {
+   "kimlik": "m-015703",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1859-04-20",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Lizbon Antlaşması: Timor’da ilk Hollanda–Portekiz sınırı",
+   "d": "Lizbon’da imzalanan sınır ve toprak değişimi antlaşması Timor’u batıda Hollanda, doğuda Portekiz arasında böldü. Çizgi yerel beylerin eski bağlılıklarını izliyordu ve iki tarafın da karşı yarıda enklavları kaldı. Onaylar Ağustos 1860’ta değişildi.",
+   "eski_t": "1860-08-23"
+  },
+  {
+   "kimlik": "m-018496",
+   "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
+   "t": "1945-09-02",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Sovyet Kuril harekâtı 18 Ağustos'ta Şumşu'ya çıkarmayla başlamış, güney adalara 28 Ağustos-5 Eylül arasında ulaşmıştır. Ogasawara/Volkan adaları teslimden sonra ABD askerî idaresine, Hainan'daki Japon birlikleri teslimle Çin Cumhuriyeti'ne geçti. Bu teslimle birlikte Sovyet işgalindeki Etorofu adası (28 Ağustos-4 Eylül) Sovyetler Birliği denetimine geçti. Hollanda Doğu Hint Adaları’ndaki Japon işgali de bu teslimle hukuken sona erdi."
+  },
+  {
+   "kimlik": "m-038873",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1706-05-23",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Ramillies Savaşı: Marlborough Fransızları bozdu, İspanyol Hollandası düştü",
+   "d": "İspanya Veraset Savaşı’nda Marlborough Dükü komutasındaki müttefik ordu Ramillies’te Fransızları bozdu. Brabant ile Flandre kentleri birbiri ardına düştü, Anvers 6 Haziran’da alındı. Ülke Habsburg adayı III. Karl adına ele geçirildi, ama yönetimi İngiliz ve Hollandalı temsilciler elinde tuttu."
+  },
+  {
+   "kimlik": "m-038982",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-08-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiltere ile Birleşik Hollanda Prensliği’nin imzaladığı sözleşmeyle İngiltere, 1803 başında Hollanda’nın elinde olan sömürgelerin çoğunu geri vermeyi kabul etti; Surinam da bunların arasındaydı. Kap Kolonisi ile Güney Amerika’daki Demerara, Essequibo ve Berbice ise İngiltere’de kaldı."
+  },
+  {
+   "kimlik": "m-344002",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1900-12-01",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa, Guyana’nın iç kesiminde Rio Branco’ya kadar uzanan bir şerit istiyordu. İsviçre Federal Konseyi bu isteği reddetti; sınırı Oyapok ırmağı ile Tumuc-Humac dağlarının su bölümü çizdi. Şeridin güneyi Brezilya’da, sırtın kuzeyi Fransız Guyanası’nda kaldı; bölgedeki yerli topluluklar kendi köylerinde yaşamayı sürdürdü."
+  },
+  {
+   "kimlik": "m-345101",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1891-05-25",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fransa ile Hollanda, Maroni ırmağının yukarı kolları arasındaki toprağı paylaşamıyordu. Hakem seçilen Rus İmparatoru III. Aleksandr sınırı Awa (Lawa) ırmağına koydu. Tartışmalı altın bölgesini de kapsayan batı yakası Hollanda’da, Maripasoula yöresinin bulunduğu doğu yakası Fransa’da kaldı; Oyana ve Trio toplulukları kendi köylerinde yaşamayı sürdürdü."
+  },
+  {
+   "kimlik": "m-940640",
+   "dosya": "data/kronoloji_sinir_avrupa_bati.js",
+   "t": "1650-09-13",
+   "alanlar": [
+    "d"
+   ],
+   "d": "İngiliz Parlamento ordusunun Dunbar’daki zaferi güney İskoçya’yı Cromwell’e açtı. Cromwell, Edinburgh ile Leith’i direnişle karşılaşmadan işgal etti; Edinburgh Kalesi ise Ocak 1651 başına kadar dayandı."
+  },
+  {
+   "kimlik": "m-940641",
+   "dosya": "data/kronoloji_sinir_karayip_adalar.js",
+   "t": "1655-05-20",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Cromwell’in «Batı Tasarısı» seferi Hispaniola’da bozguna uğrayınca Penn ile Venables Jamaika’ya yöneldi. İngilizler 20 Mayıs’ta adaya çıktı; İspanyol yönetimi bir hafta sonra teslim antlaşmasını imzaladı. İspanya adadan ancak 1670’te vazgeçti."
+  },
+  {
+   "kimlik": "m-943382",
+   "dosya": "data/kronoloji_sinir_ortadogu.js",
+   "t": "1904-03-18",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Yukarı Avlakî İngiliz himayesine girdi",
+   "d": "Nisâb’daki Yukarı Avlakî sultanı 18 Mart’ta himaye antlaşmasını imzaladı; Said’deki Yukarı Avlakî şeyhi aynı adımı 8 Aralık 1903’te atmıştı. Osmanlı Yemeni ile İngiliz himayesi arasındaki sınır 1914’te Londra’da onaylandı.",
+   "eski_t": "1904-01-01"
+  },
+  {
+   "kimlik": "m-946214",
+   "dosya": "data/olaylar_ek10.js",
+   "t": "1854-12-13",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransız birlikleri Sûf vahalarına girdi",
+   "d": "Tuggurt’un düşüşünden sonra Fransız birlikleri 13 Aralık’ta Sûf’a vardı, birkaç gün içinde merkez el-Vâdî’ye ulaştı ve bölge Fransız idaresine girdi.",
+   "eski_t": "1854-12-16"
+  },
+  {
+   "kimlik": "m-951005",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1781-05-08",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Gálvez Pensacola’yı aldı: Batı Florida İspanyol işgaline girdi",
+   "d": "9 Mart’ta başlayan kuşatma 8 Mayıs’ta sonuçlandı ve İngiltere Meksika Körfezi kıyısındaki son limanını yitirdi. Bölge 1783 barışıyla hukuken de İspanya’ya geçti."
+  },
+  {
+   "kimlik": "m-951044",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1334-06-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Edward Balliol Güney İskoçya’yı İngiltere’ye bıraktı: Edinburgh ile Dumfries de devredildi",
+   "d": "Newcastle’da verilen belgeyle Tweed ile Forth arasındaki Berwick, Roxburgh, Peebles, Selkirk, Dumfries ve Edinburgh kontlukları III. Edward’a geçti; iki hafta içinde bölgeye İngiliz şerifleri atandı. İskoçlar devri tanımadı ve yıllarca savaştı."
+  },
+  {
+   "kimlik": "m-952038",
+   "dosya": "data/kronoloji_sinir_iberya3012.js",
+   "t": "1812-12-02",
+   "alanlar": [
+    "t",
+    "d"
+   ],
+   "d": "Wellington’ın Burgos’tan çekilmesiyle Fransızlar 1 Kasım’da Madrid’e girmiş, 8 Kasım’da onu izlemek için çıkmıştı. Joseph Bonaparte 2 Aralık’ta başkente döndü.",
+   "eski_t": "1812-12-01"
+  },
+  {
+   "kimlik": "m-959731",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1794-07-11",
+   "alanlar": [
+    "d"
+   ],
+   "d": "Fleurus zaferinden sonra Avusturyalılar ve İngilizler geri çekildi. Fransızlar 9 Temmuz’da Brüksel’e girdi; Jourdan ile Pichegru iki gün sonra orada buluştu. Leuven 15, Namur 17, Anvers 23 Temmuz’da alındı."
+  },
+  {
+   "kimlik": "m-959732",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1794-07-27",
+   "alanlar": [
+    "t"
+   ],
+   "eski_t": "1794-07-28"
+  },
+  {
+   "kimlik": "m-959747",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1803-06-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Tobago’yu geri aldı",
+   "d": "Amiens Barışı bozulunca İngilizler Haziran sonunda Saint Lucia’nın ardından Tobago’yu yeniden işgal etti. Ada 1814 barışıyla kesin olarak İngiltere’nin oldu.",
+   "eski_t": "1803-05-18"
+  },
+  {
+   "kimlik": "m-959800",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1713-07-13",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Utrecht: İspanya Cebelitarık ile Menorka’yı İngiltere’ye bıraktı",
+   "d": "İngiltere ile İspanya arasındaki Utrecht antlaşması, savaşta alınan iki yeri hukuken de İngiltere’ye verdi. Cebelitarık 1704’ten, Menorka 1708’den beri işgal altındaydı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959801",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1337-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Dumfries’te denetimi yitirdi",
+   "d": "İngiltere’nin üç yıl önce devraldığı kontlukta düzenli idare kurulamadı. Şerif Eustace Maxwell 1337’de Bruce tarafına geçince Dumfries yeniden İskoçların oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959802",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1799-08-22",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Surinam kaleleri İngilizlere teslim edildi",
+   "d": "16 Ağustos’ta teslim çağrısı alan Hollandalı yönetim altı gün sonra kaleleri açtı. Sözleşme koloniyi İngiliz koruması altına koydu; hukukî sahip değişmedi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959803",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1802-12-03",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Surinam Batavya Cumhuriyeti’ne geri verildi",
+   "d": "Amiens Barışı’nın ardından Paramaribo’da Batavya bayrağı çekildi ve İngiliz birlikleri aynı akşam koloniden ayrıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959804",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1804-05-06",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Surinam’ı yeniden aldı",
+   "d": "Savaş yeniden başlayınca İngilizler koloniye döndü ve Zeelandia Kalesi’ne bayrak çekti. Ertesi gün yayımlanan bildiri Surinam’ı fethedilmiş toprak saydı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959805",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1816-02-26",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Surinam’ı Hollanda’ya teslim etti",
+   "d": "Londra’da 1814’te imzalanan sözleşmenin söz verdiği iade bir buçuk yıl sonra gerçekleşti. Yeni vali van Panhuys ertesi gün bildirisini yayımladı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959806",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1824-03-17",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Londra Antlaşması: Hollanda Malaka’yı İngiltere’ye bıraktı",
+   "d": "Antlaşmanın onuncu maddesi Malaka kentini ve kalesini İngiltere’ye verdi, on üçüncü maddesi teslimi ertesi yılın 1 Mart’ına bıraktı. Hollanda idaresi o güne kadar kentte kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959807",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1825-03-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Hollandalılar Malaka’yı İngiliz komiserine teslim etti",
+   "d": "1824 antlaşmasının teslim için koyduğu günde kent İngiliz komiseri Cracroft’a verildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959808",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1826-11-27",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Malaka ile Singapur, Penang idaresine bağlandı",
+   "d": "Malakka Boğazı’ndaki üç İngiliz yerleşimi 1826’da tek yönetim altında toplandı; merkez Penang’dı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959809",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1708-07-07",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Gent ile Brugge’ü geri aldı",
+   "d": "Vendôme, kentteki gizli yandaşlarının yardımıyla 5 Temmuz’da Gent’e girdi; Brugge iki gün sonra teslim oldu. Müttefiklerin 11 Temmuz’da Oudenaarde’de kazandığı zafer bu başarıyı kısa sürede boşa çıkardı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959810",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1708-12-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Lille’den sonra Gent ile Brugge’ü de bıraktı",
+   "d": "Lille 9 Aralık’ta teslim oldu. Arkası kesilen Gent garnizonu savaşmadan kenti verdi, Brugge’deki birlikler de Saint-Omer’in gerisine çekildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959811",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1709-10-20",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Mons Müttefiklere teslim oldu",
+   "d": "Eylül’deki kanlı Malplaquet savaşı Müttefikleri durduramadı. Kuşatılan Mons 20 Ekim’de teslim oldu; Güney Felemenk’te Fransızların elinde yalnız Namur ile Lüksemburg yöresi kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959812",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1715-11-15",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Barrier Antlaşması: Müttefik yönetimi Belçika’yı Avusturya’ya bıraktı",
+   "d": "Elli iki oturum süren pazarlığın sonunda İmparator ülkeyi teslim aldı. Karşılığında Hollanda’ya sınır kalelerinde garnizon tutma hakkı ile Yukarı Gelre’de bazı yerler verildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959813",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1744-06-26",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Ypres XV. Louis’nin ordusuna teslim oldu",
+   "d": "Fransa savaşı Avusturya Hollandası’na taşıdı ve sınır kaleleri birkaç hafta içinde düştü. Ypres üç haftadan biraz uzun dayandı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959814",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1745-05-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Tournai Fransızlara teslim oldu",
+   "d": "Fontenoy zaferi kuşatma altındaki kentin kurtuluş umudunu bitirdi. Kent 23 Mayıs’ta kapılarını açtı, kale 20 Haziran’a kadar direndi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959815",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1745-07-10",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Gent’i, ardından Brugge’ü aldı",
+   "d": "Müttefik ordusu Brüksel’i korumakla yetinince Flandre savunmasız kaldı. Gent 10 Temmuz’da, Brugge 18 Temmuz’da düştü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959816",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1745-09-05",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Nieuwpoort Fransızlara teslim oldu",
+   "d": "Oostende’nin 23 Ağustos’ta düşmesinden iki hafta sonra Nieuwpoort da alındı ve Flandre bütünüyle Fransızların eline geçti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959817",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1746-02-20",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Brüksel Fransızlara teslim oldu",
+   "d": "Kış ortasında kuşatılan kent iyi tahkim edilmemişti ve kısa sürede düştü. Avusturya Hollandası’nın yönetim merkezi üç yıl Fransız işgalinde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959818",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1746-05-31",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Anvers kalesi Fransızlara teslim oldu",
+   "d": "Kuşatma 21 Mayıs’ta başlamıştı; kale on gün sonra düştü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959819",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1746-07-10",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Mons ile Charleroi’yı aldı",
+   "d": "Fransızlar bu yaz Hainaut ile Sambre kalelerini tek tek düşürdü. Mons 10 Temmuz’da, Charleroi 2 Ağustos’ta teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959820",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1746-09-30",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Namur kalesi Fransızlara teslim oldu",
+   "d": "Kent 19 Eylül’de, kale 30 Eylül’de düştü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959821",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1642-09-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Perpignan Fransızlara teslim oldu",
+   "d": "XIII. Louis’nin de yanına geldiği kuşatma kenti açlığa mahkûm etti; İspanyol garnizonu Eylül’de teslim oldu. Roussillon hukuken 1659’a kadar İspanya’nın sayıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959822",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1792-08-23",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Longwy Prusya ordusuna teslim oldu",
+   "d": "Fransa’ya giren Prusya ordusu sınırdaki kaleyi aldı; garnizon ertesi sabah çıktı. On gün sonra Verdun de düştü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959823",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1762-02-13",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Martinik İngilizlere teslim oldu",
+   "d": "Yedi Yıl Savaşı’nda adanın teslim sözleşmesi 13 Şubat’ta imzalandı; İngilizler iki gün sonra Saint-Pierre’e girdi. Ada barışla Fransa’ya geri verilecekti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959824",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1763-07-08",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Martinik Fransa’ya geri verildi",
+   "d": "Şubat’ta imzalanan Paris Antlaşması adayı Fransa’ya bırakmıştı. Yeni Fransız vali 8 Temmuz’da karaya çıktı ve üç gün sonra göreve başladı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959825",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1794-03-20",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Martinik’i yeniden aldı",
+   "d": "Fort-Royal kenti ile Fort Louis 20 Mart’ta düştü, son garnizon 23 Mart’ta teslim oldu. Ada Amiens Barışı’na kadar İngiliz işgalinde kaldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959826",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1802-09-03",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Amiens Barışı’yla Martinik Fransa’ya döndü",
+   "d": "Adayı teslim alacak Fransız seferi 3 Eylül’de vardı ve İngilizler ardından çekildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959827",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-02-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Martinik’i üçüncü kez aldı",
+   "d": "Saint-Pierre Şubat başında direnmeden teslim oldu. Adanın son savunma yeri Fort Desaix 24 Şubat’ta beyaz bayrak çekti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959828",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1814-12-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İngilizler Martinik’ten çekildi",
+   "d": "Paris Barışı adayı Fransa’ya bırakmıştı. İngilizler Saint-Pierre’i 2 Aralık’ta, Fort-Royal ile son mevkileri 9 Aralık’ta boşalttı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959829",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1853-12-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Si Hamza Vargla’yı Fransa adına aldı",
+   "d": "Fransa’nın halifesi Si Hamza vahaya girdi. Vargla o güne kadar yerli şeyhlerin yönetimindeydi; ertesi yıl Tuggurt ile Sûf vahaları da Fransız idaresine geçti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959830",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1810-02-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Oviedo’ya yerleşti",
+   "d": "Kent 31 Ocak’ta alınıp hemen boşaltılmıştı. Fransızlar 14 Şubat’ta döndü ve Asturias’ın başkentini on altı ay elinde tuttu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959831",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1811-06-14",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Oviedo’yu boşalttı",
+   "d": "Marmont ile Soult güneyde Wellington’a karşı birleşirken kuzeydeki birlikler toplandı ve Oviedo 14 Haziran’da bırakıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959832",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1811-11-06",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Oviedo’yu yeniden aldı",
+   "d": "Kent 6 Kasım’da bir kez daha işgal edildi; bu işgal ertesi yılın başında bitti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959833",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1812-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Oviedo’dan çekildi",
+   "d": "1811 Kasım’ında başlayan işgal yeni yılın başında sona erdi. Fransızlar Mayıs’ta bir kez daha dönecekti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959834",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1812-05-17",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar son kez Oviedo’ya girdi",
+   "d": "Mayıs ortasında alınan kent dört hafta sonra, 14 Haziran’da kesin olarak boşaltıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959835",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1812-11-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Madrid’i bir haftalığına geri aldı",
+   "d": "Hill’in birlikleri 31 Ekim’de kentten çekildi. Fransız süvarisi 1 Kasım’da, piyadesi ertesi gün girdi; son Fransız birlikleri 8 Kasım’da Wellington’ın ardından ayrıldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959836",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1812-08-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Fransızlar Ronda’yı boşalttı",
+   "d": "Endülüs’ten genel çekilme sırasında Ronda garnizonu Ağustos’un ikinci yarısında istihkâmları havaya uçurup Granada yönüne çekildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959837",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-03-12",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Soult’un ordusu Chaves’e girdi",
+   "d": "Galiçya’dan gelen Fransız ordusu 9 Mart’ta sınırı geçti. Chaves garnizonu teslim oldu ve Fransızlar 12 Mart’ta kente girdi; Soult birkaç gün sonra Braga’ya yürüdü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959838",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1809-03-25",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Silveira Chaves’i geri aldı",
+   "d": "Soult güneye ilerlerken General Silveira 20 Mart’ta 6.000 kişiyle kentin önüne geldi. Kaleye çekilen Fransız garnizonu beş gün sonra teslim oldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959839",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1898-06-09",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Çin Yeni Toprakları 99 yıllığına İngiltere’ye kiraladı",
+   "d": "Pekin’de imzalanan sözleşmeyle Kowloon’un kuzeyindeki topraklar ve çevredeki adalar Hong Kong kolonisine eklendi. Kira 1 Temmuz 1898’de başladı ve 1997’de bitti.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959840",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1903-10-21",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Yukarı Yâfi’ İngiliz himayesine girdi",
+   "d": "Aden’in kuzeyindeki Yukarı Yâfi’ tek elden yönetilmiyordu; kesimlerin reisleri 1903 boyunca ayrı ayrı antlaşma yaptı. Ülkenin unvanlı başı Sultan Kahtan 21 Ekim’de imzaladı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959841",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1903-12-29",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Beyhan şerifi İngiliz himayesini kabul etti",
+   "d": "Beyhan şerifi Ahmed, Aden’de ülkesini İngiliz korumasına alan antlaşmayı imzaladı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959842",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1777-02-24",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "İspanyollar Santa Catarina adasını aldı",
+   "d": "Cevallos’un filosu 23 Şubat’ta adanın kuzeyine asker çıkardı. Ertesi gün ilk kale İspanyol bayrağını çekti ve ada neredeyse savaşsız teslim edildi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959843",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1778-07-31",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Santa Catarina Portekiz’e geri verildi",
+   "d": "1 Ekim 1777’deki San Ildefonso Antlaşması adanın iadesini öngörüyordu. Portekizli albay Veiga Cabral adayı 31 Temmuz 1778’de İspanyollardan teslim aldı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959844",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1551-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Cizvitler Vitória’ya yerleşti",
+   "d": "Espírito Santo kaptanlığının Vitória kasabası bu yıl ilk kez kaynaklarda görünür; Cizvitler Nisan 1551’de buradaki ilk evlerini kurdu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959845",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1648-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Paranaguá kasaba oldu",
+   "d": "Körfezdeki Portekiz yerleşmesi kasaba (vila) ilân edildi; bugünkü Paraná’nın en eski kentidir.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959846",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1673-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Dias Velho Santa Catarina adasına yerleşti",
+   "d": "São Paulo’dan gelen Francisco Dias Velho Desterro yerleşmesini başlattı. Yerleşme bir korsan saldırısıyla dağıldı, 1726’da kasaba olarak yeniden örgütlendi.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959847",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1665-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Leti beyleri Hollanda Doğu Hint Şirketi’ne bağlandı",
+   "d": "Timor’un doğusundaki Leti’nin beyleri şirketle bağlılık sözleşmesi yaptı ve bunu 1674’te yeniledi. 1668’de adaya yerleşmek isteyen Portekizliler geri püskürtüldü.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959848",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1668-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Kisar Hollanda Doğu Hint Şirketi’ne bağlandı",
+   "d": "Timor’un kuzeydoğusundaki Kisar şirketle sözleşme yaptı; adada Vollenhoven kalesi kuruldu.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-959849",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1882-01-01",
+   "alanlar": [
+    "t",
+    "b",
+    "d"
+   ],
+   "b": "Hollanda Wetar’a yeniden görevli yerleştirdi",
+   "d": "18. yüzyılın sonunda çekilen Hollanda görevlisinin yerine 1882’de yenisi atandı; ada o arada Avrupa denetiminin dışında kalmıştı.",
+   "yeni": true
+  },
+  {
+   "kimlik": "m-976006",
+   "dosya": "data/kronoloji_sinir_benelux.js",
+   "t": "1713-04-11",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "b": "Fransa Ypres ile Tournai’yi bıraktı (Utrecht Barışı)",
+   "d": "1678’den beri Fransa’nın elindeki Ypres ile 1668’de kazandığı, 1709’da yitirdiği Tournai, 1713 Utrecht Barışı’yla Fransa’dan ayrıldı. İki kent, Güney Felemenk’in kalanıyla Avusturya Habsburglarına bırakıldı."
+  },
+  {
+   "kimlik": "m-991002",
+   "dosya": "data/olaylar_kamerika.js",
+   "t": "1780-03-14",
+   "alanlar": [
+    "b"
+   ],
+   "b": "Gálvez Mobile’ı aldı: Batı Florida kıyısı İspanyol işgaline girdi"
+  }
+ ]
+}
