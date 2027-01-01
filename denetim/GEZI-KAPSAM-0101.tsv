@@ -1,1499 +1,1501 @@
-devlet	madde	bakilan	bakilmayan	makine	yuruyor	sitede_gizli	yayinda_henuz_yok	bos	mac_sayiyor_defteri_yok	en_az_bos	mac_dokumu_3112	mac_durum
-osmanli	3048	2153	895	KASA 1205, EMRELIC 725	0	1	115	779	0	779	-	-
-sovyet-rusya	132	39	93	-	0	0	16	77	0	77	0	hic
-ingiltere	459	336	123	KASA 151, HAVVA 82	0	1	77	45	0	45	86	yarim
-misir-kavalali	148	103	45	KASA 95	0	0	1	44	3	41	102	yarim
-qing-hanedani	220	118	102	ELENEN 51, KASA 28	0	0	66	36	0	36	24	yarim
-polonya	46	13	33	-	0	0	1	32	0	32	0	hic
-zaporojye	35	3	32	-	0	0	0	32	0	32	0	hic
-macaristan	100	41	59	KASA 33	0	0	11	48	19	29	58	yarim
-ming-hanedani	150	71	79	ELENEN 52	0	0	50	29	0	29	10	yarim
-sirbistan-prensligi	35	1	34	-	0	0	2	32	5	27	5	yarim
-fransa-cumhuriyet	402	299	103	KASA 130, HAVVA 108	0	0	76	27	0	27	115	yarim
-granada	47	20	27	HAVVA 18	0	0	0	27	0	27	0	hic
-buhara	83	18	65	-	0	0	2	63	40	23	40	yarim
-merini	65	10	55	-	0	0	0	55	32	23	32	yarim
-hollanda-dogu-hint	63	34	29	ELENEN 18, UMIT 8	0	0	6	23	0	23	13	yarim
-kazak-hanligi	60	2	58	-	0	0	0	58	36	22	36	yarim
-serbedariler	39	3	36	-	0	0	0	36	14	22	14	yarim
-rusya	401	359	42	EMRELIC 261, KASA 51	0	0	20	22	0	22	290	yarim
-tbmm-turkiye	53	31	22	EMRELIC 19	0	0	0	22	0	22	0	hic
-bosna-eyaleti	18	0	18	-	0	0	0	18	0	18	0	hic
-bulgaristan-prensligi	24	5	19	HAVVA 1	0	1	1	17	0	17	0	hic
-macaristan-habsburg	121	54	67	EMRELIC 42, KASA 9	0	0	24	43	27	16	81	yarim
-yunanistan	126	19	107	-	0	0	1	106	91	15	91	yarim
-eflak	61	6	55	-	0	0	9	46	31	15	31	yarim
-konfedere-devletler	18	3	15	HAVVA 3	0	0	0	15	0	15	0	hic
-kilikya-fransiz	13	0	13	-	0	0	0	13	0	13	0	hic
-mehdi	34	10	24	-	0	0	0	24	12	12	12	yarim
-antalya-italyan	12	0	12	-	0	0	0	12	0	12	0	hic
-guney-rusya-beyaz	12	0	12	-	0	0	0	12	0	12	0	hic
-cungar	27	5	22	-	0	0	3	19	8	11	8	yarim
-finlandiya	11	0	11	-	0	0	0	11	0	11	0	hic
-norvec	11	0	11	-	0	0	0	11	0	11	0	hic
-polonya-halk	11	0	11	-	0	0	0	11	0	11	0	hic
-turkiye-cumhuriyeti	12	1	11	-	0	0	0	11	0	11	0	hic
-uzak-dogu-cumhuriyeti	12	0	12	-	0	1	0	11	0	11	0	hic
-yuan-hanedani	50	11	39	ELENEN 7	0	0	28	11	0	11	2	yarim
-hive	41	8	33	-	0	0	0	33	23	10	23	yarim
-irlanda-cumhuriyeti	10	0	10	-	0	0	0	10	0	10	0	hic
-isvec	86	51	35	EMRELIC 26, KASA 24	0	0	25	10	0	10	50	yarim
-suud-ikinci	17	0	17	-	0	0	0	17	8	9	8	yarim
-bati-ukrayna-halk-cumhuriyeti	12	3	9	-	0	0	0	9	0	9	0	hic
-fransa	259	186	73	HAVVA 85, KASA 69	0	0	64	9	0	9	91	yarim
-kktc	9	0	9	-	0	0	0	9	0	9	0	hic
-litvanya	16	7	9	-	0	0	0	9	0	9	0	hic
-moskova	55	46	9	EMRELIC 16, KASA 14	0	0	0	9	0	9	29	yarim
-belcika	34	23	11	EMRELIC 13, KASA 3	0	1	2	8	0	8	15	yarim
-italya-cumhuriyeti	8	0	8	-	0	0	0	8	0	8	0	hic
-izlanda	10	1	9	KASA 1	0	0	1	8	0	8	0	hic
-kibris-ingiliz-kolonisi	9	0	9	-	0	0	1	8	0	8	0	hic
-rusya-gecici-hukumet	13	4	9	-	0	0	1	8	0	8	0	hic
-vatikan	8	0	8	-	0	0	0	8	0	8	0	hic
-umman	55	8	47	-	0	1	1	45	38	7	38	yarim
-hafsi	38	4	34	-	0	0	0	34	27	7	27	az kaldi
-arnavutluk-bagimsiz	32	5	27	-	0	0	1	26	19	7	19	yarim
-kert	17	1	16	-	0	0	1	15	8	7	8	yarim
-kacar	78	61	17	EMRELIC 56	0	0	4	13	6	7	63	yarim
-azerbaycan-cumhuriyeti	7	0	7	-	0	0	0	7	0	7	0	hic
-danzig-serbest-sehri	11	1	10	-	0	3	0	7	0	7	0	hic
-epir-despotlugu	25	13	12	HAVVA 13	0	0	5	7	0	7	0	hic
-ifni-ispanyol	10	1	9	ELENEN 1	0	2	0	7	0	7	0	hic
-irlanda-serbest-devlet	8	0	8	-	0	1	0	7	0	7	0	hic
-kibris-turk-federe-devleti	7	0	7	-	0	0	0	7	0	7	0	hic
-litvanya-cumhuriyeti-yeniden	7	0	7	-	0	0	0	7	0	7	0	hic
-luksemburg	11	2	9	KASA 1	0	2	0	7	0	7	0	hic
-toungoo	16	9	7	UMIT 5, ELENEN 1	0	0	0	7	0	7	8	yarim
-hokand	45	16	29	-	0	0	2	27	21	6	21	yarim
-turkmen	24	3	21	-	0	0	0	21	15	6	15	yarim
-ermenistan-cumhuriyeti	6	0	6	-	0	0	0	6	0	6	0	hic
-feroe-adalari	6	0	6	-	0	0	0	6	0	6	0	hic
-finlandiya-demokratik-cumhuriyeti	7	0	7	-	0	1	0	6	0	6	0	hic
-gurcistan-cumhuriyeti	6	0	6	-	0	0	0	6	0	6	0	hic
-ingiliz-tanca	6	0	6	-	0	0	0	6	0	6	0	hic
-ispanyol-halkulvad	7	0	7	-	0	0	1	6	0	6	0	hic
-kibris-cumhuriyeti	6	0	6	-	0	0	0	6	0	6	0	hic
-kolcak-omsk-hukumeti	23	10	13	-	0	0	7	6	0	6	0	hic
-orta-litvanya	6	0	6	-	0	0	0	6	0	6	0	hic
-senusi	29	21	8	HAVVA 11, ELENEN 5	0	0	2	6	0	6	0	hic
-gran-kolombiya	32	5	27	-	0	0	0	27	22	5	22	yarim
-ebulhayr-ozbek-ulusu	12	0	12	-	0	0	0	12	7	5	7	yarim
-bahreyn	11	0	11	-	0	0	0	11	6	5	6	yarim
-belarus	6	0	6	-	0	1	0	5	0	5	0	hic
-cenova	160	145	15	KASA 133, EMRELIC 28	0	0	10	5	0	5	38	yarim
-estonya-cumhuriyeti-yeniden	5	0	5	-	0	0	0	5	0	5	0	hic
-habsburg-hollandasi	37	24	13	KASA 13	0	1	7	5	0	5	0	hic
-ickerya	5	0	5	-	0	0	0	5	0	5	0	hic
-kefe-gazaria	6	1	5	-	0	0	0	5	0	5	0	hic
-konbaung	20	12	8	UMIT 5, ELENEN 3	0	0	3	5	0	5	7	yarim
-mataram-sultanligi	16	11	5	UMIT 10	0	0	0	5	0	5	5	yarim
-mayorka	14	9	5	HAVVA 9	0	0	0	5	0	5	0	hic
-moldova-demokratik-cum	5	0	5	-	0	0	0	5	0	5	0	hic
-ukrayna	5	0	5	-	0	0	0	5	0	5	0	hic
-yeni-granada-valiligi	21	16	5	HAVVA 12	0	0	0	5	0	5	0	hic
-yeni-ispanya	36	31	5	HAVVA 28	0	0	0	5	0	5	0	hic
-sadi	40	1	39	-	0	0	1	38	34	4	34	yarim
-yemen-zeydi	37	1	36	-	0	0	1	35	31	4	31	yarim
-ukrayna-halk-cumhuriyeti	35	3	32	-	0	0	0	32	28	4	28	yarim
-benin-kralligi	9	0	9	-	0	0	0	9	5	4	5	yarim
-safevi	59	49	10	EMRELIC 44	0	0	3	7	3	4	48	yarim
-turkistan-ossc	10	0	10	-	0	3	0	7	3	4	3	yarim
-afsar	26	19	7	EMRELIC 16	0	0	2	5	1	4	18	yarim
-akrotiri-dekelya	5	0	5	-	0	0	1	4	0	4	0	hic
-alman-ukrayna	4	0	4	-	0	0	0	4	0	4	0	hic
-barbados-ingiliz	10	3	7	EMRELIC 3	0	2	1	4	0	4	3	yarim
-daglik-karabag	4	0	4	-	0	0	0	4	0	4	0	hic
-finlandiya-buyuk-dukaligi	9	5	4	KASA 4	0	0	0	4	0	4	0	hic
-habsburg	230	212	18	EMRELIC 185, KASA 15	0	0	14	4	0	4	202	az kaldi
-ingiliz-kuzey-amerika	29	24	5	HAVVA 19	0	0	1	4	0	4	0	hic
-irlanda-dail-cumhuriyeti	5	1	4	-	0	0	0	4	0	4	0	hic
-izlanda-norvec-danimarka	11	7	4	KASA 7	0	0	0	4	0	4	0	hic
-kibris-ingiliz-ussler	4	0	4	-	0	0	0	4	0	4	0	hic
-letonya-cumhuriyeti-yeniden	5	0	5	-	0	1	0	4	0	4	0	hic
-navarra	22	18	4	HAVVA 18	0	0	0	4	0	4	0	hic
-piza	15	10	5	KASA 6	0	0	1	4	0	4	0	hic
-polonya-genel-hukumeti	5	0	5	-	0	1	0	4	0	4	0	hic
-polonya-iii-cumhuriyet	4	0	4	-	0	0	0	4	0	4	0	hic
-rif-cumhuriyeti	5	1	4	-	0	0	0	4	0	4	0	hic
-sahra-arap-demokratik-cumhuriyeti	4	0	4	-	0	0	0	4	0	4	0	hic
-tiris-el-garbiyye	5	1	4	ELENEN 1	0	0	0	4	0	4	0	hic
-tonburi	12	8	4	UMIT 5	0	0	0	4	0	4	7	yarim
-transdinyester	4	0	4	-	0	0	0	4	0	4	0	hic
-yunan-izmir-bolgesi	4	0	4	-	0	0	0	4	0	4	0	hic
-zeyyani	30	25	5	HAVVA 24	0	0	1	4	0	4	0	hic
-sili-cumhuriyeti	38	0	38	-	0	0	0	38	35	3	35	az kaldi
-portekiz	169	126	43	KASA 107, EMRELIC 16	0	0	10	33	30	3	140	az kaldi
-mogulistan	31	7	24	-	0	3	0	21	18	3	18	yarim
-afgan-durrani	20	7	13	-	0	0	0	13	10	3	10	yarim
-incu	14	2	12	-	0	0	0	12	9	3	9	yarim
-transkaspi-hukumeti	13	2	11	-	0	0	0	11	8	3	8	yarim
-yarkent-hanligi	10	0	10	-	0	0	1	9	6	3	6	yarim
-harezm-halk-cumhuriyeti	8	0	8	-	0	1	0	7	4	3	4	yarim
-lur-i-buzurg	7	0	7	-	0	0	0	7	4	3	4	yarim
-kuca-hocalari	6	0	6	-	0	0	0	6	3	3	3	yarim
-abhazya-cumhuriyeti	3	0	3	-	0	0	0	3	0	3	0	hic
-acre-isyancilari	3	0	3	-	0	0	0	3	0	3	-	-
-brunei-sultanligi	19	15	4	UMIT 11, ELENEN 2	0	1	0	3	0	3	13	yarim
-hollanda	129	105	24	KASA 60, EMRELIC 53	0	0	21	3	0	3	62	yarim
-inka-imparatorlugu	11	8	3	HAVVA 7	0	0	0	3	0	3	0	hic
-ispanyol-oran-2	3	0	3	-	0	0	0	3	0	3	0	hic
-itilaf-isgal-kuvvetleri	15	12	3	HAVVA 12	0	0	0	3	0	3	0	hic
-memel-bolgesi	6	2	4	-	0	1	0	3	0	3	0	hic
-moldova	3	0	3	-	0	0	0	3	0	3	0	hic
-ostland	3	0	3	-	0	0	0	3	0	3	0	hic
-polonya-naiplik-kralligi	3	0	3	-	0	0	0	3	0	3	0	hic
-rusya-federasyonu	3	0	3	-	0	0	0	3	0	3	0	hic
-sakiz-maona	14	10	4	HAVVA 9	0	0	1	3	0	3	0	hic
-svalbard	3	0	3	-	0	0	0	3	0	3	0	hic
-tanca-bolgesi	3	0	3	-	0	0	0	3	0	3	0	hic
-triyeste-serbest-toprak	4	0	4	-	0	0	1	3	0	3	0	hic
-vichy-fransasi	3	0	3	-	0	0	0	3	0	3	0	hic
-aragon	54	24	30	EMRELIC 13	0	0	1	29	27	2	43	az kaldi
-yakub-beg	23	4	19	-	0	0	1	18	16	2	16	yarim
-letonya	19	0	19	-	0	1	1	17	15	2	15	yarim
-suud-ucuncu	18	1	17	-	0	0	1	16	14	2	14	yarim
-kalmuk-hanligi	11	4	7	-	0	0	0	7	5	2	5	yarim
-lehistan	32	26	6	EMRELIC 22, KASA 1	0	0	1	5	3	2	27	yarim
-tacikistan	5	0	5	-	0	0	0	5	3	2	3	yarim
-kazakistan	4	0	4	-	0	0	0	4	2	2	2	yarim
-cin-cumhuriyeti	36	22	14	KASA 22, ELENEN 10	0	0	11	3	1	2	23	yarim
-karakoyunlu	17	13	4	EMRELIC 13	0	0	1	3	1	2	14	yarim
-ahaya-prinkepsligi	23	21	2	HAVVA 16	0	0	0	2	0	2	0	hic
-aztek-imparatorlugu	7	5	2	HAVVA 4	0	0	0	2	0	2	0	hic
-creek-konfederasyonu	7	5	2	HAVVA 5	0	0	0	2	0	2	0	hic
-ingiliz-becuanaland	8	5	3	HAVVA 5, UMIT 2	0	1	0	2	0	2	0	hic
-ispanyol-peru	53	46	7	HAVVA 44	0	2	3	2	0	2	0	hic
-ispanyol-santo-domingo	7	4	3	EMRELIC 3	0	1	0	2	0	2	3	yarim
-kanal-adalari	2	0	2	-	0	0	0	2	0	2	0	hic
-kefalonya-palatin	13	9	4	HAVVA 6	0	0	2	2	0	2	0	hic
-lan-xang	6	4	2	UMIT 3, ELENEN 1	0	0	0	2	0	2	4	yarim
-malaka-sultanligi	8	6	2	UMIT 6	0	0	0	2	0	2	5	yarim
-malta-ingiliz	5	0	5	-	0	3	0	2	0	2	0	hic
-mezrui-mombasa	3	1	2	UMIT 1	0	0	0	2	0	2	-	-
-ming-annam-idaresi	12	8	4	UMIT 7, ELENEN 1	0	1	1	2	0	2	0	hic
-mora-despotlugu	41	38	3	HAVVA 38	0	0	1	2	0	2	0	hic
-norvec-isvec-birligi	9	7	2	KASA 7	0	0	0	2	0	2	0	hic
-pasifik-adalari-vesayet-toprak	12	7	5	KASA 7	0	0	3	2	0	2	0	hic
-poni	4	2	2	ELENEN 1	0	0	0	2	0	2	0	hic
-purus-madeira-halklari	2	0	2	-	0	0	0	2	0	2	0	hic
-sunda-pajajaran	10	8	2	UMIT 5, ELENEN 2	0	0	0	2	0	2	0	hic
-tanca-uluslararasi-bolge	2	0	2	-	0	0	0	2	0	2	0	hic
-tannu-tuva	2	0	2	-	0	0	0	2	0	2	0	hic
-uryanhay-himayesi	4	2	2	-	0	0	0	2	0	2	0	hic
-bizans	67	21	46	-	0	0	1	45	44	1	44	az kaldi
-peru-cumhuriyeti	37	4	33	-	0	0	0	33	32	1	32	yarim
-paraguay-cumhuriyeti	17	0	17	-	0	0	0	17	16	1	16	az kaldi
-kesiri-sultanligi	12	0	12	-	0	1	0	11	10	1	10	az kaldi
-hurmuz-sultanligi	8	0	8	-	0	0	0	8	7	1	7	yarim
-gilan-sovyet-cumhuriyeti	7	0	7	-	0	0	0	7	6	1	6	yarim
-halep-devleti	7	0	7	-	0	0	0	7	6	1	6	yarim
-idrisi-asir	12	1	11	-	0	1	3	7	6	1	6	yarim
-mazenderan-marasi	8	1	7	-	0	0	0	7	6	1	6	yarim
-sam-devleti	7	0	7	-	0	0	0	7	6	1	6	yarim
-alas-ozerkligi	6	0	6	-	0	1	0	5	4	1	4	yarim
-ikinci-meksika-imparatorlugu	27	0	27	-	0	2	20	5	4	1	4	yarim
-lur-i-kucek	5	0	5	-	0	0	0	5	4	1	4	yarim
-trucial-states	7	1	6	-	0	0	1	5	4	1	4	yarim
-turkistan-muhtariyeti-hokand	5	0	5	-	0	0	0	5	4	1	4	yarim
-turkmenistan	5	0	5	-	0	0	0	5	4	1	4	yarim
-alman-dogu-afrikasi	11	4	7	UMIT 1, ELENEN 1	0	3	1	3	2	1	5	yarim
-dogu-turkistan-islam-cumhuriyeti	2	0	2	-	0	0	0	2	1	1	1	yarim
-orta-amerika-federasyonu	11	7	4	EMRELIC 6	0	2	0	2	1	1	7	yarim
-agadez-sultanligi	13	11	2	UMIT 8, HAVVA 6	0	0	1	1	0	1	0	hic
-alman-guneybati-afrikasi	15	8	7	UMIT 6, HAVVA 6, ELENEN 2	0	6	0	1	0	1	0	hic
-arborea	4	3	1	KASA 3	0	0	0	1	0	1	0	hic
-atina-dukaligi	17	15	2	HAVVA 12	0	0	1	1	0	1	0	hic
-ava	8	7	1	UMIT 4	0	0	0	1	0	1	6	yarim
-bagimsiz-samoa	5	4	1	KASA 4	0	0	0	1	0	1	0	hic
-bali-kralliklari	7	6	1	UMIT 4, ELENEN 2	0	0	0	1	0	1	0	hic
-banjar-sultanligi	5	4	1	UMIT 4	0	0	0	1	0	1	0	hic
-bugis-kralliklari	5	4	1	UMIT 4	0	0	0	1	0	1	0	hic
-cherokee	6	5	1	HAVVA 5	0	0	0	1	0	1	0	hic
-cohor-sultanligi	8	7	1	UMIT 7	0	0	0	1	0	1	6	yarim
-euboea-negroponte	6	5	1	HAVVA 4	0	0	0	1	0	1	0	hic
-fransiz-guyanasi	10	9	1	EMRELIC 9	0	0	0	1	0	1	9	az kaldi
-gattilusio	10	7	3	HAVVA 6	0	0	2	1	0	1	0	hic
-ge-kayapo-halklari	1	0	1	-	0	0	0	1	0	1	0	hic
-guatemala	14	13	1	HAVVA 13	0	0	0	1	0	1	0	hic
-guney-osetya	2	1	1	-	0	0	0	1	0	1	0	hic
-hanthawaddy	10	6	4	UMIT 5	0	0	3	1	0	1	0	hic
-hariphunchai	1	0	1	-	0	0	0	1	0	1	0	hic
-ho-hanedani	5	4	1	UMIT 3, ELENEN 1	0	0	0	1	0	1	0	hic
-hollanda-antilleri	6	5	1	EMRELIC 5	0	0	0	1	0	1	5	yarim
-ingiliz-uganda-himayesi	4	3	1	UMIT 2	0	0	0	1	0	1	2	yarim
-ispanyol-filipinler	9	8	1	UMIT 5, ELENEN 2	0	0	0	1	0	1	5	yarim
-ispanyol-sahra	5	3	2	HAVVA 3	0	0	1	1	0	1	0	hic
-kacar-esterabad	8	7	1	EMRELIC 7	0	0	0	1	0	1	5	yarim
-kartli-kralligi	22	19	3	KASA 18	0	0	2	1	0	1	0	hic
-katalan	8	6	2	HAVVA 4	0	0	1	1	0	1	0	hic
-kongre-polonyasi	24	22	2	KASA 7	0	0	1	1	0	1	0	hic
-korsika-cumhuriyeti	8	5	3	KASA 5	0	2	0	1	0	1	0	hic
-kosta-rika-cumhuriyeti	9	6	3	HAVVA 6	0	2	0	1	0	1	0	hic
-lamuri	1	0	1	-	0	0	0	1	0	1	0	hic
-laos-kralliklari	8	7	1	UMIT 6	0	0	0	1	0	1	4	yarim
-lorraine-dukaligi	14	8	6	KASA 8	0	0	5	1	0	1	0	hic
-los-altos	2	1	1	-	0	0	0	1	0	1	0	hic
-luksemburg-hollanda-birligi	6	4	2	KASA 3	0	1	0	1	0	1	0	hic
-macushi-wapishana-halklari	2	1	1	-	0	0	0	1	0	1	0	hic
-malta	3	0	3	-	0	2	0	1	0	1	0	hic
-malta-kolonisi	5	1	4	KASA 1	0	3	0	1	0	1	0	hic
-man-adasi	8	5	3	KASA 5	0	1	1	1	0	1	0	hic
-mato-grosso-rondonia-halklari	1	0	1	-	0	0	0	1	0	1	0	hic
-mogolistan	10	8	2	KASA 8, ELENEN 1	0	0	1	1	0	1	8	yarim
-monako	11	3	8	KASA 3	0	0	7	1	0	1	0	hic
-moravya-markgraflik	12	10	2	KASA 10	0	1	0	1	0	1	0	hic
-muisca-konfederasyonu	10	7	3	HAVVA 5	0	2	0	1	0	1	0	hic
-mundurucu-halklari	1	0	1	-	0	0	0	1	0	1	0	hic
-mutapa	5	4	1	UMIT 4, HAVVA 4	0	0	0	1	0	1	0	hic
-nauru-cumhuriyeti	6	5	1	KASA 5	0	0	0	1	0	1	0	hic
-ovambo	5	3	2	UMIT 3, HAVVA 3, yürüyor:UMIT 1	1	0	0	1	0	1	0	hic
-oyana-trio-halklari	2	1	1	-	0	0	0	1	0	1	0	hic
-pagan	5	4	1	ELENEN 2, UMIT 1	0	0	0	1	0	1	3	yarim
-papalik	92	66	26	KASA 54, EMRELIC 41	0	0	25	1	0	1	42	yarim
-papua-yeni-gine	8	6	2	KASA 6	0	1	0	1	0	1	0	hic
-parma	23	15	8	KASA 12, EMRELIC 9	0	6	1	1	0	1	14	yarim
-piza-ikinci-cumhuriyet	3	2	1	KASA 1	0	0	0	1	0	1	0	hic
-rio-de-la-plata-valiligi	8	6	2	HAVVA 5	0	0	1	1	0	1	0	hic
-ruanda-urundi-mandasi	8	2	6	yürüyor:UMIT 5, ELENEN 2	5	0	0	1	0	1	0	hic
-salo-cumhuriyeti	5	0	5	-	0	4	0	1	0	1	0	hic
-samudra-pasai	7	6	1	UMIT 5, ELENEN 1	0	0	0	1	0	1	0	hic
-san-devletleri	8	7	1	UMIT 5, ELENEN 1	0	0	0	1	0	1	0	hic
-sardinya-piyemonte	43	39	4	KASA 24, EMRELIC 21	0	0	3	1	0	1	25	yarim
-savoya	28	18	10	KASA 16, EMRELIC 12	0	0	9	1	0	1	18	yarim
-sukhothai	7	5	2	UMIT 3, ELENEN 1	0	0	1	1	0	1	5	yarim
-teksas-cumhuriyeti	5	4	1	HAVVA 4	0	0	0	1	0	1	0	hic
-timor-beylikleri	5	4	1	UMIT 4	0	0	0	1	0	1	0	hic
-xingu-halklari	1	0	1	-	0	0	0	1	0	1	0	hic
-yanomami-halklari	8	7	1	HAVVA 7	0	0	0	1	0	1	0	hic
-zeta	19	18	1	HAVVA 17	0	0	0	1	0	1	0	hic
-memluk	207	49	158	-	0	0	3	155	155	0	194	az kaldi
-ispanya	382	206	176	EMRELIC 34	0	0	44	132	132	0	185	az kaldi
-habesistan	126	9	117	-	0	0	4	113	113	0	134	az kaldi
-abd	160	63	97	-	0	0	2	95	95	0	120	yarim
-tunus-ocagi	60	5	55	KASA 3	0	0	0	55	55	0	62	bitti
-karadag	62	9	53	-	0	0	1	52	52	0	62	az kaldi
-fas	62	9	53	yürüyor:EMRELIC 5, ELENEN 1	5	0	1	47	47	0	49	yarim
-trablusgarp-ocagi	45	3	42	-	0	0	0	42	42	0	45	bitti
-cezayir-ocagi	44	1	43	-	0	0	2	41	41	0	45	bitti
-bogdan	46	7	39	-	0	0	1	38	38	0	41	bitti
-bulgaristan-kralligi	59	20	39	-	0	0	1	38	38	0	49	yarim
-sirbistan-kralligi	53	17	36	-	0	0	1	35	35	0	40	yarim
-kastilya	62	28	34	EMRELIC 22	0	0	0	34	34	0	60	az kaldi
-adal	35	2	33	-	0	0	1	32	32	0	39	az kaldi
-somali	35	4	31	-	0	0	0	31	31	0	34	bitti
-erdel	38	6	32	-	0	0	2	30	30	0	39	bitti
-misir-eyaleti	30	2	28	-	0	0	0	28	28	0	32	bitti
-sirbistan-nemanjic	32	5	27	-	0	0	1	26	26	0	28	yarim
-arjantin-cumhuriyeti	29	4	25	-	0	0	0	25	25	0	26	bitti
-timurlu	55	25	30	-	0	0	5	25	25	0	42	yarim
-bolivya-cumhuriyeti	25	1	24	-	0	0	0	24	24	0	24	bitti
-brezilya-imparatorlugu	24	0	24	-	0	0	0	24	24	0	24	az kaldi
-muzafferi	27	4	23	-	0	0	0	23	23	0	28	az kaldi
-meksika	56	7	49	-	0	0	27	22	22	0	23	yarim
-brezilya-cumhuriyeti	23	3	20	-	0	0	0	20	20	0	20	az kaldi
-cezayir-fransiz	32	9	23	yürüyor:EMRELIC 1, ELENEN 1	1	0	2	20	20	0	33	bitti
-bosna-kralligi	20	1	19	-	0	0	0	19	19	0	28	bitti
-portekiz-brezilyasi	35	11	24	-	0	0	5	19	19	0	29	bitti
-estonya	21	2	19	-	0	0	1	18	18	0	19	yarim
-tunus-beyligi-fransiz	22	4	18	ELENEN 3	0	0	0	18	18	0	24	bitti
-hicaz-kralligi	20	3	17	-	0	0	1	16	16	0	18	az kaldi
-kanada	23	7	16	-	0	0	0	16	16	0	22	bitti
-ingiliz-sudani	19	4	15	-	0	0	0	15	15	0	19	az kaldi
-kanem-bornu	19	3	16	-	0	0	1	15	15	0	17	yarim
-misir-kralligi	15	0	15	-	0	0	0	15	15	0	15	bitti
-portekiz-angola	21	5	16	-	0	0	1	15	15	0	20	bitti
-uruguay-cumhuriyeti	17	2	15	-	0	0	0	15	15	0	17	bitti
-arnavutluk-osmanli	14	0	14	-	0	0	0	14	14	0	17	bitti
-gilan-kiya	15	1	14	-	0	0	0	14	14	0	14	yarim
-lubnan-emirligi	15	0	15	-	0	0	1	14	14	0	15	bitti
-afganistan	26	13	13	-	0	0	0	13	13	0	19	yarim
-banglades	13	0	13	-	0	0	0	13	13	0	13	bitti
-galzay	15	2	13	-	0	0	0	13	13	0	15	az kaldi
-sokoto	21	8	13	-	0	0	0	13	13	0	20	az kaldi
-filistin-mandasi	12	0	12	-	0	0	0	12	12	0	13	az kaldi
-funj	15	3	12	-	0	0	0	12	12	0	13	az kaldi
-irak-kralligi	14	1	13	-	0	1	0	12	12	0	13	az kaldi
-israil-devleti	12	0	12	-	0	0	0	12	12	0	12	bitti
-kolombiya-cumhuriyeti	13	1	12	-	0	0	0	12	12	0	12	bitti
-nijerya	12	0	12	-	0	0	0	12	12	0	13	bitti
-suud-birinci	18	6	12	-	0	0	0	12	12	0	12	yarim
-misir-sultanligi	13	2	11	-	0	0	0	11	11	0	15	bitti
-tanzanya	12	0	12	-	0	1	0	11	11	0	12	az kaldi
-transvaal	15	2	13	-	0	0	2	11	11	0	14	bitti
-turk-misir-sudani	12	1	11	-	0	0	0	11	11	0	12	bitti
-arnavutluk-iskenderbey	14	4	10	-	0	0	0	10	10	0	24	bitti
-bulgar-carligi	16	6	10	-	0	0	0	10	10	0	16	yarim
-darfur	12	2	10	-	0	0	0	10	10	0	12	az kaldi
-filistin-devleti	11	0	11	-	0	0	1	10	10	0	16	bitti
-guneybati-afrika-mandasi	10	0	10	-	0	0	0	10	10	0	12	bitti
-harfusogullari	10	0	10	-	0	0	0	10	10	0	10	bitti
-ingiliz-seylan	11	1	10	-	0	0	0	10	10	0	12	bitti
-lubnan-cumhuriyeti	10	0	10	-	0	0	0	10	10	0	12	bitti
-mali-imparatorlugu	13	3	10	-	0	0	0	10	10	0	15	bitti
-merina	13	3	10	UMIT 1	0	0	0	10	10	0	11	yarim
-oranj	12	0	12	-	0	0	2	10	10	0	12	bitti
-pakistan	13	0	13	-	0	1	2	10	10	0	13	bitti
-sirbistan-eyaleti	12	2	10	-	0	0	0	10	10	0	12	bitti
-sirp-despotlugu	18	3	15	-	0	0	5	10	10	0	14	yarim
-zulu-kralligi	11	1	10	-	0	0	0	10	10	0	13	bitti
-irak-cumhuriyeti	9	0	9	-	0	0	0	9	9	0	18	bitti
-iskenderun-sancagi-ozel-idare	9	0	9	-	0	0	0	9	9	0	9	bitti
-kongo-serbest-devleti	14	5	9	-	0	0	0	9	9	0	15	bitti
-portekiz-gine	9	0	9	-	0	0	0	9	9	0	9	bitti
-portekiz-mozambik	19	3	16	UMIT 1	0	4	3	9	9	0	11	yarim
-sammar	10	1	9	-	0	0	0	9	9	0	9	yarim
-ukrayna-devleti-1918	10	1	9	-	0	0	0	9	9	0	11	az kaldi
-umman-zengibar	18	8	10	-	0	0	1	9	9	0	17	bitti
-yemen-cumhuriyeti	9	0	9	-	0	0	0	9	9	0	10	bitti
-asanti	14	3	11	-	0	0	3	8	8	0	12	bitti
-bosna-isgal	11	3	8	-	0	0	0	8	8	0	14	bitti
-fas-krallik	10	0	10	-	0	0	2	8	8	0	10	az kaldi
-guney-yemen	8	0	8	-	0	0	0	8	8	0	9	bitti
-ingiliz-tanganika-mandasi	8	0	8	-	0	0	0	8	8	0	9	bitti
-katar	9	0	9	-	0	0	1	8	8	0	9	bitti
-kongo-kinsasa	8	0	8	-	0	0	0	8	8	0	9	bitti
-kuveyt	8	0	8	-	0	0	0	8	8	0	9	az kaldi
-misir-cumhuriyeti	8	0	8	-	0	0	0	8	8	0	9	bitti
-suriye-cumhuriyeti-1946	8	0	8	-	0	0	0	8	8	0	9	bitti
-suriye-lubnan-mandasi	8	0	8	-	0	0	0	8	8	0	10	az kaldi
-yemen-arap-cumhuriyeti	8	0	8	-	0	0	0	8	8	0	9	bitti
-alevi-devleti-lazkiye	7	0	7	-	0	0	0	7	7	0	7	bitti
-astarhan	8	0	8	-	0	0	1	7	7	0	9	bitti
-cagatay	8	1	7	-	0	0	0	7	7	0	8	yarim
-cebel-durzi-devleti	7	0	7	-	0	0	0	7	7	0	7	yarim
-guney-afrika-birligi	16	2	14	-	0	6	1	7	7	0	13	az kaldi
-italya	93	80	13	EMRELIC 72, KASA 21	0	3	3	7	7	0	85	yarim
-italyan-libya	7	0	7	-	0	0	0	7	7	0	7	bitti
-libya-krallik	7	0	7	-	0	0	0	7	7	0	8	bitti
-misir-suriye-idaresi	9	0	9	-	0	1	1	7	7	0	9	az kaldi
-oeta-bati-fransiz	7	0	7	-	0	0	0	7	7	0	7	bitti
-oeta-guney	7	0	7	-	0	0	0	7	7	0	7	bitti
-siyera-leon	7	0	7	-	0	0	0	7	7	0	7	bitti
-sri-lanka	7	0	7	-	0	0	0	7	7	0	9	bitti
-tahiri	9	2	7	-	0	0	0	7	7	0	9	az kaldi
-benihalid	7	1	6	-	0	0	0	6	6	0	14	bitti
-campa	6	0	6	-	0	0	0	6	6	0	8	bitti
-celili-musul	6	0	6	-	0	0	0	6	6	0	6	bitti
-dahomey	12	4	8	UMIT 2, ELENEN 1	0	0	2	6	6	0	10	yarim
-danimarka	84	67	17	KASA 43	0	0	11	6	6	0	61	yarim
-don-kazak	6	0	6	-	0	0	0	6	6	0	6	bitti
-fransiz-bati-afrika	9	1	8	-	0	1	1	6	6	0	8	yarim
-futa-callon	8	0	8	-	0	1	1	6	6	0	7	yarim
-gambiya	6	0	6	-	0	0	0	6	6	0	6	bitti
-gana	6	0	6	-	0	0	0	6	6	0	6	yarim
-kuayti-sultanligi	8	0	8	-	0	2	0	6	6	0	7	yarim
-libya-fransiz-fizan	6	0	6	-	0	0	0	6	6	0	6	bitti
-libya-ingiliz-askeri-idaresi	7	0	7	-	0	1	0	6	6	0	7	yarim
-misir-arap-cumhuriyeti	6	0	6	-	0	0	0	6	6	0	8	bitti
-mozambik	7	0	7	-	0	0	1	6	6	0	9	bitti
-sani-emirligi	7	1	6	-	0	0	0	6	6	0	7	bitti
-songhay-imparatorlugu	10	4	6	-	0	0	0	6	6	0	9	bitti
-yeni-fransa	8	2	6	-	0	0	0	6	6	0	8	bitti
-alman-kamerun	15	3	12	UMIT 1	0	4	3	5	5	0	6	yarim
-altinorda	22	16	6	EMRELIC 15	0	0	1	5	5	0	22	yarim
-belcika-kongo	10	1	9	HAVVA 1	0	3	1	5	5	0	6	yarim
-buyuk-lubnan-devleti	6	0	6	-	0	0	1	5	5	0	6	yarim
-cebri	5	0	5	-	0	0	0	5	5	0	5	bitti
-fas-ispanyol-himayesi	7	1	6	-	0	1	0	5	5	0	9	bitti
-fransiz-cinhindi	17	11	6	UMIT 7, ELENEN 1	0	0	1	5	5	0	19	az kaldi
-fransiz-ekvator-afrikasi	11	0	11	-	0	3	3	5	5	0	5	yarim
-fransiz-misir-seferi	5	0	5	-	0	0	0	5	5	0	5	bitti
-gine-bissau	5	0	5	-	0	0	0	5	5	0	5	bitti
-hindistan-cumhuriyeti	9	0	9	-	0	4	0	5	5	0	11	bitti
-ingiliz-kenya-kolonisi	5	0	5	-	0	0	0	5	5	0	5	bitti
-liberya	12	4	8	-	0	0	3	5	5	0	11	yarim
-misir-gazze-idaresi	5	0	5	-	0	0	0	5	5	0	6	bitti
-ozbekistan	5	0	5	-	0	0	0	5	5	0	5	yarim
-suriye-arap-kralligi	6	1	5	-	0	0	0	5	5	0	6	yarim
-suudi-arabistan	7	0	7	-	0	0	2	5	5	0	7	bitti
-tunus-krallik	7	2	5	ELENEN 2	0	0	0	5	5	0	8	bitti
-angola	4	0	4	-	0	0	0	4	4	0	6	bitti
-arap-birligi-irak-urdun	4	0	4	-	0	0	0	4	4	0	4	bitti
-buhara-halk-cumhuriyeti	8	1	7	-	0	0	3	4	4	0	5	yarim
-cebel-i-lubnan-mutasarrifligi	11	0	11	-	0	0	7	4	4	0	11	bitti
-dogu-turkistan-cumhuriyeti-gulca	5	0	5	-	0	1	0	4	4	0	4	yarim
-kirgizistan	4	0	4	-	0	0	0	4	4	0	4	yarim
-kongo-kralligi	5	1	4	-	0	0	0	4	4	0	5	bitti
-lubnan-kaymakamliklari	5	0	5	-	0	0	1	4	4	0	5	bitti
-mekke-serifligi	6	2	4	-	0	0	0	4	4	0	6	bitti
-nogay	27	23	4	EMRELIC 18	0	0	0	4	4	0	23	bitti
-oyo-imparatorlugu	5	1	4	-	0	0	0	4	4	0	5	bitti
-sabah-emirligi	4	0	4	-	0	0	0	4	4	0	4	bitti
-sarawak-brooke	8	4	4	UMIT 3, ELENEN 1	0	0	0	4	4	0	9	bitti
-suriye-arap-cumhuriyeti	4	0	4	-	0	0	0	4	4	0	10	bitti
-tancur-maratha	4	0	4	-	0	0	0	4	4	0	4	bitti
-tunus	4	0	4	-	0	0	0	4	4	0	4	yarim
-umman-ic-imamlik	4	0	4	-	0	0	0	4	4	0	5	bitti
-urdun-hasimi-krallik	4	0	4	-	0	0	0	4	4	0	4	bitti
-zimbabve	5	0	5	-	0	0	1	4	4	0	9	yarim
-aden-kolonisi	4	0	4	-	0	1	0	3	3	0	5	bitti
-alman-togo	11	6	5	-	0	2	0	3	3	0	10	yarim
-ayutthaya	11	6	5	UMIT 4, ELENEN 1	0	0	2	3	3	0	8	yarim
-berar	4	0	4	-	0	0	1	3	3	0	5	bitti
-birlesik-arap-cumhuriyeti	3	0	3	-	0	0	0	3	3	0	4	bitti
-birlesik-arap-devletleri	3	0	3	-	0	0	0	3	3	0	3	bitti
-birlesik-arap-emirlikleri	3	0	3	-	0	0	0	3	3	0	5	bitti
-gurcistan	25	22	3	EMRELIC 16	0	0	0	3	3	0	19	yarim
-ifat-sultanligi	6	3	3	-	0	0	0	3	3	0	11	bitti
-ingiliz-guney-rodezya	5	2	3	UMIT 1, ELENEN 1	0	0	0	3	3	0	6	yarim
-ingiliz-nijerya	11	8	3	-	0	0	0	3	3	0	11	bitti
-madagaskar-fransiz	4	1	3	-	0	0	0	3	3	0	4	bitti
-nebhani	3	0	3	-	0	0	0	3	3	0	3	bitti
-ogedey-ulusu	3	0	3	-	0	0	0	3	3	0	3	bitti
-rozvi	5	2	3	-	0	0	0	3	3	0	6	bitti
-siyam-chakri	27	21	6	UMIT 8, ELENEN 6	0	2	1	3	3	0	19	yarim
-sudan-cumhuriyeti	5	0	5	-	0	1	1	3	3	0	4	yarim
-urdun-emirligi	3	0	3	-	0	0	0	3	3	0	5	bitti
-belarus-halk-cumhuriyeti	3	0	3	-	0	1	0	2	2	0	2	yarim
-celayirli	34	32	2	EMRELIC 30	0	0	0	2	2	0	34	az kaldi
-demak	7	5	2	UMIT 4	0	0	0	2	2	0	6	yarim
-ekvador-cumhuriyeti	9	7	2	EMRELIC 7	0	0	0	2	2	0	9	az kaldi
-fas-fransiz-himayesi	6	1	5	yürüyor:EMRELIC 2, ELENEN 1	2	0	1	2	2	0	7	bitti
-futa-toro	4	2	2	-	0	0	0	2	2	0	4	bitti
-ilhanli	80	76	4	EMRELIC 75	0	0	2	2	2	0	83	az kaldi
-ispanyol-kuba	12	9	3	EMRELIC 9	0	1	0	2	2	0	11	yarim
-le-hanedani	11	8	3	UMIT 3, ELENEN 1	0	0	1	2	2	0	10	az kaldi
-libya-cumhuriyet-cemahiriye	2	0	2	-	0	0	0	2	2	0	5	bitti
-nebhani-umman	3	1	2	-	0	0	0	2	2	0	3	yarim
-nguyen-hanedani	7	5	2	UMIT 4	0	0	0	2	2	0	7	yarim
-angkor-kmer	4	3	1	UMIT 3	0	0	0	1	1	0	4	yarim
-banten-sultanligi	11	9	2	UMIT 9	0	0	1	1	1	0	11	az kaldi
-dominik-cumhuriyeti	13	12	1	EMRELIC 12	0	0	0	1	1	0	13	az kaldi
-filipin-malolos-cumhuriyeti	6	5	1	UMIT 4, ELENEN 1	0	0	0	1	1	0	6	yarim
-haiti	12	9	3	EMRELIC 9	0	1	1	1	1	0	12	yarim
-hollanda-guyanasi	16	11	5	EMRELIC 11	0	0	4	1	1	0	14	az kaldi
-ingiliz-guyanasi	15	12	3	EMRELIC 11	0	2	0	1	1	0	13	yarim
-ingiliz-malaya	12	10	2	UMIT 8	0	0	1	1	1	0	7	bitti
-italyan-somali	4	1	3	ELENEN 1	0	1	1	1	1	0	2	yarim
-kamboc-kralligi	12	10	2	UMIT 8, ELENEN 1	0	1	0	1	1	0	11	yarim
-kazan	34	31	3	EMRELIC 31	0	0	2	1	1	0	49	az kaldi
-kirim	10	9	1	EMRELIC 8	0	0	0	1	1	0	13	az kaldi
-kuzey-borneo	5	3	2	UMIT 2, ELENEN 1	0	1	0	1	1	0	6	yarim
-lan-na	7	6	1	UMIT 3, ELENEN 1	0	0	0	1	1	0	6	yarim
-litvanya-buyuk-dukalik	48	45	3	EMRELIC 31, KASA 2	0	0	2	1	1	0	51	az kaldi
-maya-sehir-devletleri	6	4	2	EMRELIC 4	0	0	1	1	1	0	6	bitti
-milano-dukaligi	48	39	9	KASA 32, EMRELIC 31	0	0	8	1	1	0	41	az kaldi
-nguyen-beyligi	12	11	1	UMIT 10, ELENEN 1	0	0	0	1	1	0	8	bitti
-palembang-sultanligi	6	5	1	UMIT 5	0	0	0	1	1	0	5	bitti
-panama-cumhuriyeti	12	11	1	EMRELIC 10	0	0	0	1	1	0	11	az kaldi
-sao-tome-ve-principe	1	0	1	-	0	0	0	1	1	0	1	bitti
-sulu-sultanligi	8	7	1	UMIT 5, ELENEN 2	0	0	0	1	1	0	7	bitti
-ternate-sultanligi	10	9	1	UMIT 5, ELENEN 2	0	0	0	1	1	0	10	bitti
-trinidad-tobago-ingiliz	8	6	2	EMRELIC 6	0	1	0	1	1	0	8	yarim
-usfuri	1	0	1	-	0	0	0	1	1	0	1	yarim
-venezuela-cumhuriyeti	23	22	1	EMRELIC 22	0	0	0	1	1	0	23	bitti
-zend	20	19	1	EMRELIC 18	0	0	0	1	1	0	21	bitti
-abd-ordu-askeri-hukumeti-kore	11	11	0	HAVVA 9, ELENEN 2, KASA 2	0	0	0	0	0	0	0	hic
-abdulkadir	16	14	2	HAVVA 14	0	0	2	0	0	0	0	hic
-abenaki	8	6	2	HAVVA 6	0	2	0	0	0	0	0	hic
-abhazya-prensligi	10	8	2	KASA 8	0	0	2	0	0	0	0	hic
-ace-sultanligi	7	7	0	UMIT 5, ELENEN 2	0	0	0	0	0	0	7	yarim
-adamava	8	7	1	HAVVA 7, UMIT 6, ELENEN 1	0	1	0	0	0	0	0	hic
-adar	3	2	1	UMIT 2, HAVVA 2	0	1	0	0	0	0	0	hic
-afar-issa-fransiz-bolgesi	8	5	3	UMIT 3, ELENEN 2	0	3	0	0	0	0	0	hic
-afrasiyabiler	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-ahiler	4	4	0	EMRELIC 4	0	0	0	0	0	0	0	hic
-ahmednagar	9	8	1	HAVVA 5	0	0	1	0	0	0	4	yarim
-ahom	19	16	3	HAVVA 12	0	0	3	0	0	0	0	hic
-aiz	6	5	1	HAVVA 4	0	0	1	0	0	0	0	hic
-akitanya-dukaligi	7	6	1	KASA 6	0	0	1	0	0	0	0	hic
-akkoyunlu	26	24	2	EMRELIC 20	0	0	2	0	0	0	19	az kaldi
-akwamu	3	1	2	UMIT 1, HAVVA 1	0	0	2	0	0	0	0	hic
-alaiye	7	7	0	EMRELIC 7	0	0	0	0	0	0	0	hic
-alessandria-komunu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-aleut	7	5	2	HAVVA 5	0	0	2	0	0	0	0	hic
-alman-isgali-karadag	5	1	4	HAVVA 1	0	4	0	0	0	0	0	hic
-alman-konfederasyonu	24	24	0	KASA 24	0	0	0	0	0	0	0	hic
-almanya	389	355	34	KASA 176, EMRELIC 168	0	0	34	0	0	0	173	yarim
-almanya-birlesik	7	7	0	KASA 7	0	0	0	0	0	0	0	hic
-almanya-demokratik-cumhuriyeti	12	12	0	KASA 12	0	0	0	0	0	0	0	hic
-almanya-federal-cumhuriyeti-bati	10	10	0	KASA 10	0	0	0	0	0	0	0	hic
-almanya-muttefik-isgali	6	5	1	KASA 5	0	1	0	0	0	0	0	hic
-alutiiq	4	2	2	HAVVA 2	0	1	1	0	0	0	0	hic
-amasya-emirligi	3	0	3	-	0	0	3	0	0	0	-	-
-ambrosian-cumhuriyeti	2	0	2	-	0	0	2	0	0	0	-	-
-amerikan-filipinleri	5	5	0	UMIT 5	0	0	0	0	0	0	5	yarim
-amerikan-samoasi	4	3	1	HAVVA 3, yürüyor:HAVVA 1	1	0	0	0	0	0	0	hic
-ammarogullari	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-ancona-cumhuriyeti	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-andorra	13	13	0	HAVVA 13	0	0	0	0	0	0	0	hic
-anglo-korsika-krallik	6	4	2	KASA 4	0	1	1	0	0	0	0	hic
-angola-gecis-hukumeti	5	5	0	UMIT 5	0	0	0	0	0	0	0	hic
-angola-unita-fnla	4	4	0	ELENEN 2, UMIT 2	0	0	0	0	0	0	0	hic
-anhalt-dukaligi	9	4	5	KASA 4	0	2	3	0	0	0	0	hic
-antandroy	10	3	7	UMIT 3, HAVVA 3	0	7	0	0	0	0	0	hic
-antemoro	9	6	3	UMIT 5, HAVVA 4	0	3	0	0	0	0	0	hic
-antigua-barbuda	9	7	2	EMRELIC 7	0	2	0	0	0	0	8	yarim
-apaci-ovalar	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-aquileia-patrikligi	6	4	2	KASA 3	0	0	2	0	0	0	0	hic
-arakan	8	7	1	UMIT 4, ELENEN 1	0	0	1	0	0	0	5	yarim
-arap-cumhuriyetleri-federasyonu	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-argun	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic
-arma	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic
-arnavutluk-alman-himayesi	3	0	3	-	0	1	2	0	0	0	0	hic
-arnavutluk-cumhuriyeti	12	12	0	HAVVA 12	0	0	0	0	0	0	0	hic
-arnavutluk-halk-cumhuriyeti	10	6	4	HAVVA 6	0	0	4	0	0	0	0	hic
-arnavutluk-italyan-koruma	10	10	0	HAVVA 10	0	0	0	0	0	0	0	hic
-aro-konfederasyonu	4	4	0	HAVVA 4, UMIT 3, ELENEN 1	0	0	0	0	0	0	0	hic
-artuklu	12	12	0	EMRELIC 12	0	0	0	0	0	0	0	hic
-arua	10	8	2	HAVVA 8	0	2	0	0	0	0	0	hic
-aruba-ozerk	6	5	1	EMRELIC 5	0	1	0	0	0	0	5	yarim
-arvanid-sancagi	11	10	1	HAVVA 7	0	0	1	0	0	0	0	hic
-asti-komunu	1	1	0	-	0	0	0	0	0	0	0	hic
-ata-pueblo	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-augsburg-imparatorluk-sehri	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-avad	9	7	2	HAVVA 7	0	0	2	0	0	0	0	hic
-avar-hanligi	1	1	0	-	0	0	0	0	0	0	-	-
-avignon-venaissin	10	3	7	KASA 3	0	1	6	0	0	0	0	hic
-avustralya	15	14	1	HAVVA 13, yürüyor:HAVVA 1, KASA 1	1	0	0	0	0	0	0	hic
-avusturya-cumhuriyet	15	15	0	KASA 14	0	0	0	0	0	0	0	hic
-avusturya-hollandasi	30	11	19	KASA 5	0	2	17	0	0	0	0	hic
-avusturya-ikinci-cumhuriyet	6	6	0	KASA 6	0	0	0	0	0	0	0	hic
-aydin	34	34	0	EMRELIC 34	0	0	0	0	0	0	36	bitti
-aymara-senyorlukler	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-azcapotzalco-tepanek	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-azerbaycan-demokratik-cumhuriyeti	16	14	2	KASA 14	0	0	2	0	0	0	0	hic
-azerbaycan-milli-hukumeti	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-azuchi-momoyama	19	16	3	KASA 15, ELENEN 7	0	0	3	0	0	0	6	yarim
-baban-emirligi	11	10	1	HAVVA 10	0	0	1	0	0	0	0	hic
-babur-imparatorlugu	124	109	15	HAVVA 105	0	0	15	0	0	0	11	yarim
-babur-kabil	9	8	1	HAVVA 8	0	0	1	0	0	0	3	yarim
-baden	13	13	0	EMRELIC 10, KASA 3	0	0	0	0	0	0	10	yarim
-badusbani	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-bagdat-memlukleri	8	7	1	HAVVA 6	0	0	1	0	0	0	0	hic
-bagirmi	3	3	0	HAVVA 3, UMIT 2, ELENEN 1	0	0	0	0	0	0	0	hic
-bahama-ingiliz	7	1	6	EMRELIC 1	0	5	1	0	0	0	1	yarim
-bahamalar	5	4	1	EMRELIC 4	0	0	1	0	0	0	5	yarim
-bahavelpur	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-baku-hanligi	7	6	1	KASA 6	0	0	1	0	0	0	0	hic
-bali-kralliklari-pejeng	2	2	0	UMIT 2	0	0	0	0	0	0	0	hic
-bali-warmadewa	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic
-bambara	11	8	3	ELENEN 6, HAVVA 5, UMIT 1	0	0	3	0	0	0	0	hic
-bamum	6	4	2	HAVVA 4, UMIT 3	0	1	1	0	0	0	0	hic
-banda-adalari	4	4	0	UMIT 4	0	0	0	0	0	0	0	hic
-banda-gbaya	7	7	0	UMIT 7, HAVVA 7	0	0	0	0	0	0	0	hic
-barbados	7	5	2	EMRELIC 5	0	1	1	0	0	0	6	yarim
-baroda	10	4	6	HAVVA 4	0	6	0	0	0	0	0	hic
-basuto	5	5	0	UMIT 5, HAVVA 5	0	0	0	0	0	0	0	hic
-basutoland	6	5	1	HAVVA 5, UMIT 4	0	1	0	0	0	0	0	hic
-batav-cumhuriyeti	25	23	2	KASA 17	0	0	2	0	0	0	0	hic
-bate	3	1	2	UMIT 1, HAVVA 1	0	0	2	0	0	0	0	hic
-bati-avustralya	5	5	0	KASA 5	0	0	0	0	0	0	0	hic
-bati-col-aborijin	1	1	0	-	0	0	0	0	0	0	0	hic
-bati-hint-federasyonu	6	5	1	EMRELIC 5	0	0	1	0	0	0	8	bitti
-bavyera	30	25	5	EMRELIC 21, KASA 4	0	0	5	0	0	0	21	yarim
-bavyera-konsey-cumhuriyeti	5	3	2	KASA 3	0	1	1	0	0	0	0	hic
-bedahsan-mirligi	1	0	1	-	0	0	1	0	0	0	-	-
-behmeni	12	12	0	HAVVA 12	0	0	0	0	0	0	6	yarim
-belize	9	9	0	EMRELIC 9	0	0	0	0	0	0	10	bitti
-beloozero-knezligi	5	2	3	KASA 2	0	2	1	0	0	0	0	hic
-bemba	9	7	2	UMIT 7, HAVVA 7	0	2	0	0	0	0	0	hic
-bengal-nevabligi	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic
-bengal-sultanligi	12	12	0	HAVVA 8	0	0	0	0	0	0	0	hic
-beothuk	8	6	2	HAVVA 6	0	1	1	0	0	0	0	hic
-berabis	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic
-berg-buyuk-dukaligi	10	10	0	KASA 10	0	0	0	0	0	0	0	hic
-bergamo-komunu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-berlin-bati	5	5	0	KASA 5	0	0	0	0	0	0	0	hic
-bern-cumhuriyeti	6	5	1	KASA 5	0	0	1	0	0	0	0	hic
-betsileo	5	3	2	UMIT 3, HAVVA 3	0	2	0	0	0	0	0	hic
-betsimisaraka	7	3	4	UMIT 3, HAVVA 3	0	3	1	0	0	0	0	hic
-bharatpur-cat	5	4	1	HAVVA 4	0	1	0	0	0	0	0	hic
-bhopal	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-bhopal-eyaleti-1949	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-bhutan	9	8	1	HAVVA 8	0	0	1	0	0	0	0	hic
-biafra	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-bicapur	16	15	1	HAVVA 10	0	0	1	0	0	0	6	yarim
-bidar	6	6	0	HAVVA 3	0	0	0	0	0	0	0	hic
-bima-sultanligi	8	5	3	UMIT 4	0	0	3	0	0	0	0	hic
-bingazi-emirligi	7	1	6	yürüyor:EMRELIC 5, ELENEN 1	5	1	0	0	0	0	6	yarim
-birlesik-iyon-adalari	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-birom-plato	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic
-bohemya	27	27	0	KASA 27	0	0	0	0	0	0	0	hic
-bohemya-moravya-protektorasi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic
-bohtan-emirligi	7	7	0	HAVVA 6	0	0	0	0	0	0	0	hic
-bologna-komunu	6	2	4	KASA 2	0	0	4	0	0	0	0	hic
-bonacolsi	11	7	4	KASA 7	0	0	4	0	0	0	0	hic
-bono-manso	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic
-bophuthatswana	4	0	4	-	0	4	0	0	0	0	0	hic
-borgu	5	4	1	HAVVA 4, UMIT 3, ELENEN 1	0	1	0	0	0	0	0	hic
-bosna-hersek	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-bosna-sirp-cumhuriyeti	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-botsvana	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-brabant-dukaligi	10	6	4	KASA 4	0	1	3	0	0	0	0	hic
-brandenburg-markgrafligi	2	1	1	-	0	0	1	0	0	0	0	hic
-brandenburg-prusya	17	17	0	KASA 17	0	0	0	0	0	0	0	hic
-braunschweig-luneburg-dukaligi	2	1	1	KASA 1	0	0	1	0	0	0	0	hic
-bremen-sehri	10	9	1	KASA 9	0	1	0	0	0	0	0	hic
-brescia-komunu	2	2	0	KASA 1	0	0	0	0	0	0	0	hic
-bretanya	17	10	7	KASA 9	0	0	7	0	0	0	0	hic
-brixen-piskoposlugu	7	5	2	KASA 5	0	0	2	0	0	0	0	hic
-budjak-ordasi	8	2	6	KASA 2	0	0	6	0	0	0	8	bitti
-buganda	30	27	3	HAVVA 22, ELENEN 16, UMIT 6	0	0	3	0	0	0	0	hic
-bulgaristan-cumhuriyeti	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-bulgaristan-halk	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic
-buna	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic
-bundela-orcha	5	3	2	HAVVA 3	0	1	1	0	0	0	0	hic
-bundu	8	8	0	HAVVA 8, UMIT 6, ELENEN 2	0	0	0	0	0	0	0	hic
-bunyoro	10	10	0	HAVVA 8, UMIT 4, ELENEN 2	0	0	0	0	0	0	0	hic
-burgonya	42	34	8	KASA 17	0	0	8	0	0	0	0	hic
-burhaneddin	14	12	2	EMRELIC 11	0	0	2	0	0	0	11	bitti
-burundi	4	4	0	HAVVA 4, UMIT 3	0	0	0	0	0	0	0	hic
-burundi-cumhuriyeti	5	2	3	HAVVA 2	0	0	3	0	0	0	0	hic
-burundi-krallik	5	4	1	HAVVA 3, ELENEN 1	0	1	0	0	0	0	0	hic
-buton	7	7	0	UMIT 7	0	0	0	0	0	0	0	hic
-buyuk-polonya-dukaligi	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-cabo-juby-ispanyol	7	0	7	yürüyor:EMRELIC 7	7	0	0	0	0	0	0	hic
-cad	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-cad-gunt	8	8	0	HAVVA 6, ELENEN 2	0	0	0	0	0	0	0	hic
-cahokia	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-cammu-kesmir	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-candar	9	9	0	EMRELIC 9	0	0	0	0	0	0	5	yarim
-cape-hollanda	9	8	1	UMIT 8, HAVVA 8	0	1	0	0	0	0	0	hic
-cape-ingiliz	9	7	2	HAVVA 7, ELENEN 4, UMIT 3	0	2	0	0	0	0	0	hic
-carnaro-naiplik	6	5	1	HAVVA 4	0	1	0	0	0	0	0	hic
-carrara	10	8	2	KASA 6	0	0	2	0	0	0	0	hic
-caulukya	2	2	0	-	0	0	0	0	0	0	0	hic
-cavnpur-sultanligi	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic
-cebelitarik-ingiliz	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-cebu-racaligi	4	4	0	UMIT 2, ELENEN 1	0	0	0	0	0	0	0	hic
-cekoslovakya	27	27	0	KASA 26	0	0	0	0	0	0	0	hic
-cekya	3	3	0	KASA 3	0	0	0	0	0	0	0	hic
-cemisgezek-beyligi	4	4	0	EMRELIC 4	0	0	0	0	0	0	0	hic
-cenevre-cumhuriyeti	4	4	0	KASA 4	0	0	0	0	0	0	0	hic
-cenova-1814	3	0	3	-	0	0	3	0	0	0	-	-
-cenub-i-garbi-kafkas	8	7	1	KASA 7	0	0	1	0	0	0	0	hic
-cerkez	26	26	0	KASA 23	0	0	0	0	0	0	19	yarim
-cezayir	7	0	7	yürüyor:EMRELIC 7	7	0	0	0	0	0	7	bitti
-cezayir-gpra	5	0	5	yürüyor:EMRELIC 4	4	1	0	0	0	0	4	yarim
-chalandritsa-baronluk	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-chamba	14	14	0	HAVVA 14	0	0	0	0	0	0	0	hic
-chamorro	17	12	5	HAVVA 12, yürüyor:HAVVA 5, KASA 1	5	0	0	0	0	0	0	hic
-champagne-kontlugu	2	2	0	KASA 2	0	0	0	0	0	0	0	hic
-champasak-krallik	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic
-charrua	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-chimu-krallik	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic
-chincha	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-choctaw	10	10	0	HAVVA 10	0	0	0	0	0	0	0	hic
-cholula	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-chutiya	3	3	0	-	0	0	0	0	0	0	0	hic
-chuzan-krallik	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-cibuti	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-cikasav	6	4	2	HAVVA 4	0	0	2	0	0	0	0	hic
-cimma-sultanligi	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-cin-halk-cumhuriyeti	11	9	2	HAVVA 8, ELENEN 1, KASA 1	0	0	2	0	0	0	15	bitti
-cin-sovyet-cumhuriyeti	4	3	1	HAVVA 3	0	1	0	0	0	0	5	bitti
-ciskei	4	0	4	-	0	4	0	0	0	0	0	hic
-cizre-botan	14	12	2	EMRELIC 12	0	0	2	0	0	0	0	hic
-cizre-emirligi	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-cobaniler	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic
-cobanogullari	4	4	0	EMRELIC 4	0	0	0	0	0	0	0	hic
-colla-krallik	4	4	0	HAVVA 2	0	0	0	0	0	0	0	hic
-colof	5	5	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-como-komunu	2	2	0	KASA 2	0	0	0	0	0	0	0	hic
-cremona-komunu	1	0	1	-	0	0	1	0	0	0	0	hic
-crnojevic-zetasi	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-cunagadh	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-dacu	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-dagbon	7	6	1	HAVVA 6, UMIT 5	0	1	0	0	0	0	0	hic
-dahlak-sultanligi	5	5	0	UMIT 5, HAVVA 5	0	0	0	0	0	0	0	hic
-dahomey-benin	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-damagaram	6	3	3	UMIT 3, HAVVA 3	0	0	3	0	0	0	0	hic
-dan-guro	3	3	0	HAVVA 3, UMIT 2	0	0	0	0	0	0	0	hic
-danimarka-bati-hint	5	5	0	EMRELIC 5	0	0	0	0	0	0	6	bitti
-danimarka-hindistani	13	8	5	HAVVA 7	0	5	0	0	0	0	0	hic
-danzig-serbest-sehri-1807	4	4	0	KASA 4	0	0	0	0	0	0	0	hic
-darul-kuti	6	5	1	HAVVA 5, UMIT 4, ELENEN 1	0	1	0	0	0	0	0	hic
-dashun	18	16	2	HAVVA 16	0	0	2	0	0	0	0	hic
-dauphine-viennois	4	1	3	KASA 1	0	3	0	0	0	0	0	hic
-daxi-zhang	10	10	0	HAVVA 7, ELENEN 3, KASA 3	0	0	0	0	0	0	0	hic
-dejanovic-prensligi	5	4	1	HAVVA 4	0	1	0	0	0	0	0	hic
-delhi-halaci	3	3	0	HAVVA 2	0	0	0	0	0	0	4	yarim
-delhi-ludi	7	6	1	HAVVA 5	0	0	1	0	0	0	5	yarim
-delhi-memluk	1	1	0	HAVVA 1	0	0	0	0	0	0	1	yarim
-delhi-seyyid	4	3	1	HAVVA 2	0	0	1	0	0	0	5	yarim
-delhi-sultanligi	49	46	3	HAVVA 45	0	0	3	0	0	0	11	yarim
-delhi-tugluk	10	9	1	HAVVA 9	0	0	1	0	0	0	4	yarim
-della-scala	14	9	5	KASA 8	0	0	5	0	0	0	0	hic
-demokratik-kampucya	7	6	1	UMIT 3, ELENEN 3	0	1	0	0	0	0	9	bitti
-dendi	5	2	3	UMIT 1, HAVVA 1	0	0	3	0	0	0	0	hic
-dene	13	12	1	HAVVA 11	0	1	0	0	0	0	0	hic
-denyanke	8	5	3	UMIT 5, HAVVA 5	0	3	0	0	0	0	0	hic
-derbent-hanligi	3	3	0	KASA 2	0	0	0	0	0	0	0	hic
-dervis-devleti	7	4	3	UMIT 3, HAVVA 3	0	2	1	0	0	0	0	hic
-deseret	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-deva-samatata	1	1	0	-	0	0	0	0	0	0	0	hic
-diaguita-calchaqui-konfederasyonu	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic
-dobruca-despotlugu	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-dogu-ganga	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-dogu-macar-kralligi	28	9	19	KASA 8	0	0	19	0	0	0	0	hic
-dogu-slavonya-untaes	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-dogu-sumatra-sultanliklari	6	3	3	UMIT 3	0	3	0	0	0	0	0	hic
-doguhebei-ozerk	4	1	3	HAVVA 1	0	3	0	0	0	0	0	hic
-dominika	6	4	2	EMRELIC 4	0	2	0	0	0	0	5	yarim
-dubrovnik	8	7	1	HAVVA 7	0	0	1	0	0	0	0	hic
-dukagin	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic
-dulkadir	46	46	0	EMRELIC 45	0	0	0	0	0	0	45	bitti
-ebuzabi-seyhligi	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic
-edo-bakufu	31	29	2	KASA 28, ELENEN 19	0	0	2	0	0	0	7	yarim
-ekvator-ginesi	7	5	2	HAVVA 4, ELENEN 1	0	2	0	0	0	0	0	hic
-el-salvador-cumhuriyeti	7	7	0	EMRELIC 7	0	0	0	0	0	0	7	bitti
-elsass-lothringen	7	4	3	KASA 4	0	2	1	0	0	0	0	hic
-empuries	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-endonezya-cumhuriyeti	4	4	0	UMIT 4	0	0	0	0	0	0	5	bitti
-endonezya-dogu-timor	12	12	0	UMIT 9, ELENEN 3	0	0	0	0	0	0	13	bitti
-eretna	12	12	0	EMRELIC 9	0	0	0	0	0	0	9	yarim
-eritre	6	4	2	HAVVA 3, ELENEN 1	0	0	2	0	0	0	0	hic
-eritre-federasyon	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-eritre-ingiliz-askeri-idaresi	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-ermenistan-demokratik-cumhuriyeti	21	20	1	KASA 19	0	0	1	0	0	0	0	hic
-esrefogullari	6	6	0	EMRELIC 6	0	0	0	0	0	0	0	hic
-etiyopya-derg	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-etiyopya-federal	3	2	1	HAVVA 2	0	0	1	0	0	0	0	hic
-etiyopya-gecis-hukumeti	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-etowah	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-etrurya-kralligi	1	0	1	-	0	0	1	0	0	0	-	-
-eve-notse	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic
-evfat	13	13	0	HAVVA 13, ELENEN 8, UMIT 4	0	0	0	0	0	0	0	hic
-eyyubi-hama	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-eyyubi-hisnikeyfa	6	6	0	EMRELIC 5	0	0	0	0	0	0	0	hic
-ezo-cumhuriyeti	6	6	0	HAVVA 4, ELENEN 2, KASA 2	0	0	0	0	0	0	0	hic
-falkland-arjantin-isgali	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-falkland-ingiliz	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-fante	7	6	1	UMIT 5, HAVVA 5	0	1	0	0	0	0	0	hic
-farukiler	6	5	1	HAVVA 4	0	0	1	0	0	0	0	hic
-fed-malay-devletleri	4	4	0	UMIT 4	0	0	0	0	0	0	3	yarim
-federe-olmayan-malay-devletleri	5	5	0	UMIT 4	0	0	0	0	0	0	1	yarim
-ferrara	52	39	13	KASA 38	0	0	13	0	0	0	0	hic
-fetret-isa	5	5	0	EMRELIC 5	0	0	0	0	0	0	0	hic
-fetret-mehmed	7	7	0	EMRELIC 6	0	0	0	0	0	0	0	hic
-fetret-musa	7	7	0	HAVVA 5	0	0	0	0	0	0	0	hic
-fetret-suleyman	8	7	1	HAVVA 6	0	0	1	0	0	0	0	hic
-fezzan	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-fiji	11	2	9	HAVVA 2, KASA 2	0	9	0	0	0	0	0	hic
-fiji-cakobau	4	2	2	HAVVA 2	0	2	0	0	0	0	0	hic
-fiji-kolonisi	4	1	3	KASA 1	0	0	3	0	0	0	0	hic
-fildisi-sahili	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-filipin-commonwealth	8	8	0	UMIT 7, ELENEN 1	0	0	0	0	0	0	6	yarim
-filipin-racaliklari	4	4	0	UMIT 4	0	0	0	0	0	0	5	yarim
-filipinler-cumhuriyeti	3	3	0	UMIT 3	0	0	0	0	0	0	6	bitti
-fipa-nyakyusa	5	3	2	UMIT 3, HAVVA 3	0	0	2	0	0	0	0	hic
-fiume-serbest-devleti	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic
-flandre	14	11	3	KASA 10	0	0	3	0	0	0	0	hic
-floransa	24	21	3	KASA 21, EMRELIC 19	0	0	3	0	0	0	20	yarim
-foix-kontlugu	4	0	4	-	0	3	1	0	0	0	0	hic
-formosa-cumhuriyeti	10	8	2	ELENEN 4, KASA 4, HAVVA 4	0	0	2	0	0	0	0	hic
-franche-comte	5	3	2	KASA 1	0	0	2	0	0	0	0	hic
-frankfurt-serbest-sehri	7	6	1	KASA 6	0	0	1	0	0	0	0	hic
-fransiz-birligi	4	4	0	HAVVA 3, ELENEN 1	0	0	0	0	0	0	0	hic
-fransiz-hindistani	8	5	3	HAVVA 5	0	1	2	0	0	0	0	hic
-fransiz-kamerun-mandasi	11	10	1	HAVVA 9, ELENEN 1	0	1	0	0	0	0	0	hic
-fransiz-komorlari	5	5	0	HAVVA 5, UMIT 1	0	0	0	0	0	0	0	hic
-fransiz-somali	14	3	11	HAVVA 3	0	3	8	0	0	0	0	hic
-fransiz-togo	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic
-frizya-ozgurlugu	5	3	2	KASA 3	0	2	0	0	0	0	0	hic
-gabon	4	2	2	ELENEN 1, HAVVA 1	0	0	2	0	0	0	0	hic
-galata-pera	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic
-galicya-volhinya	4	4	0	EMRELIC 3, KASA 1	0	0	0	0	0	0	6	yarim
-gambiya-kolonisi	4	0	4	-	0	3	1	0	0	0	0	hic
-gambiya-mandinka	7	6	1	HAVVA 5, UMIT 4, ELENEN 2	0	0	1	0	0	0	0	hic
-garbi-trakya	6	5	1	HAVVA 5	0	1	0	0	0	0	0	hic
-gdansk-kral-sehri	6	3	3	KASA 3	0	1	2	0	0	0	0	hic
-gelre-dukaligi	12	7	5	KASA 3	0	3	2	0	0	0	0	hic
-gence-hanligi	11	9	2	KASA 9	0	0	2	0	0	0	0	hic
-germiyan	9	9	0	EMRELIC 8	0	0	0	0	0	0	9	bitti
-gilbert-ellice-kolonisi	7	4	3	HAVVA 4, yürüyor:HAVVA 3	3	0	0	0	0	0	0	hic
-gine	3	3	0	HAVVA 2, ELENEN 1	0	0	0	0	0	0	0	hic
-girit-devleti	11	10	1	HAVVA 10	0	0	1	0	0	0	0	hic
-girit-venedik	9	6	3	HAVVA 6	0	0	3	0	0	0	0	hic
-glyndwr-galler	3	3	0	KASA 3	0	0	0	0	0	0	0	hic
-golkonda	9	9	0	HAVVA 7	0	0	0	0	0	0	4	yarim
-gond-kralliklari	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-gonja	5	5	0	UMIT 5, HAVVA 5	0	0	0	0	0	0	0	hic
-goryeo	7	3	4	KASA 3	0	0	4	0	0	0	4	yarim
-gova-makassar	7	7	0	UMIT 6	0	0	0	0	0	0	5	bitti
-gozleroglu	2	2	0	EMRELIC 2	0	0	0	0	0	0	0	hic
-graubunden	5	5	0	KASA 5	0	0	0	0	0	0	0	hic
-grenada	5	4	1	EMRELIC 4	0	0	1	0	0	0	8	yarim
-grenada-devrimci-hukumet	7	4	3	EMRELIC 4	0	3	0	0	0	0	4	yarim
-griqua	9	7	2	HAVVA 7, UMIT 6, ELENEN 1	0	0	2	0	0	0	0	hic
-gronland-dan	6	5	1	HAVVA 5	0	1	0	0	0	0	0	hic
-guadeloupe	5	3	2	EMRELIC 3	0	0	2	0	0	0	4	yarim
-guanche-politileri	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-guarani-misyonlari	10	10	0	HAVVA 10	0	0	0	0	0	0	0	hic
-guatemala-kaptanligi	9	5	4	EMRELIC 4	0	4	0	0	0	0	5	yarim
-gucerat-sultanligi	17	13	4	HAVVA 10	0	0	4	0	0	0	0	hic
-guge	4	1	3	HAVVA 1	0	3	0	0	0	0	0	hic
-guhila-mevar	14	13	1	HAVVA 10	0	0	1	0	0	0	0	hic
-guney-afrika-cumhuriyeti	6	6	0	HAVVA 5, ELENEN 1	0	0	0	0	0	0	0	hic
-guney-arabistan-federasyonu	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-guney-avustralya	7	7	0	KASA 7	0	0	0	0	0	0	0	hic
-guney-kore	12	12	0	HAVVA 12	0	0	0	0	0	0	13	bitti
-guney-ming	23	10	13	KASA 10	0	0	13	0	0	0	4	yarim
-guney-saray-nanbokucho	4	1	3	HAVVA 1	0	2	1	0	0	0	0	hic
-guney-sudan-ozerk-bolge	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-guney-vietnam	6	6	0	ELENEN 3, UMIT 3	0	0	0	0	0	0	7	bitti
-gurcistan-demokratik-cumhuriyeti	18	13	5	KASA 12	0	2	3	0	0	0	0	hic
-guria-prensligi	15	14	1	KASA 13	0	0	1	0	0	0	0	hic
-gurma	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic
-guyana	5	5	0	EMRELIC 5	0	0	0	0	0	0	6	bitti
-gvalyar	9	7	2	HAVVA 5	0	2	0	0	0	0	0	hic
-gwynedd	5	3	2	KASA 2	0	0	2	0	0	0	0	hic
-gyaaman	4	4	0	UMIT 4, HAVVA 3	0	0	0	0	0	0	0	hic
-haciemir	9	9	0	EMRELIC 9	0	0	0	0	0	0	0	hic
-hail-ibn-ali	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic
-hainaut-kontlugu	8	2	6	KASA 2	0	6	0	0	0	0	0	hic
-hamburg-sehri	9	7	2	KASA 7	0	1	1	0	0	0	0	hic
-hamid	6	6	0	EMRELIC 6	0	0	0	0	0	0	6	bitti
-hannover	31	23	8	EMRELIC 17, KASA 3	0	0	8	0	0	0	19	yarim
-hanse-birligi	8	7	1	KASA 7	0	1	0	0	0	0	0	hic
-hatay-devleti	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic
-haudenosaunee	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic
-hausa-sehir-devletleri	16	16	0	HAVVA 16, UMIT 5	0	0	0	0	0	0	0	hic
-hawaii-cumhuriyeti	3	3	0	KASA 3	0	0	0	0	0	0	0	hic
-hawaii-kralligi	13	13	0	KASA 13	0	0	0	0	0	0	0	hic
-hawaii-seflikleri	9	9	0	KASA 8	0	0	0	0	0	0	0	hic
-hayda	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic
-haydarabad-nizam	14	13	1	HAVVA 11	0	0	1	0	0	0	7	yarim
-hehe	4	3	1	UMIT 3, HAVVA 3	0	1	0	0	0	0	0	hic
-helvetik-cumhuriyeti	14	13	1	KASA 13	0	1	0	0	0	0	0	hic
-herat-emirligi	3	0	3	-	0	0	3	0	0	0	-	-
-herero	9	7	2	HAVVA 7, UMIT 4, ELENEN 3	0	2	0	0	0	0	0	hic
-hersek	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic
-herzeg-bosna	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic
-hessen-darmstadt	5	0	5	-	0	0	5	0	0	0	-	-
-hessen-kassel	4	0	4	-	0	0	4	0	0	0	-	-
-hessen-landgrafligi	8	8	0	KASA 7	0	0	0	0	0	0	0	hic
-hidatsa	8	8	0	HAVVA 6	0	0	0	0	0	0	0	hic
-hirvatistan	12	12	0	HAVVA 12	0	0	0	0	0	0	0	hic
-hirvatistan-bagimsiz	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-hohokam	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-hollanda-brezilyasi	11	11	0	HAVVA 10	0	0	0	0	0	0	0	hic
-hollanda-formosa	7	5	2	HAVVA 4	0	0	2	0	0	0	0	hic
-hollanda-kontlugu	5	4	1	KASA 2	0	1	0	0	0	0	0	hic
-hollanda-malaka	8	7	1	UMIT 6	0	0	1	0	0	0	4	yarim
-hollanda-seylani	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic
-honduras-cumhuriyeti	11	11	0	EMRELIC 11	0	0	0	0	0	0	11	bitti
-hong-kong-ingiliz	7	7	0	HAVVA 6	0	0	0	0	0	0	0	hic
-hosut	4	2	2	KASA 1	0	0	2	0	0	0	0	hic
-hoysala	5	5	0	HAVVA 3	0	0	0	0	0	0	0	hic
-ibadan	4	3	1	UMIT 3, HAVVA 3	0	0	1	0	0	0	0	hic
-imereti	12	12	0	KASA 11	0	0	0	0	0	0	0	hic
-inancogullari	6	6	0	EMRELIC 6	0	0	0	0	0	0	0	hic
-indor	10	5	5	HAVVA 5	0	5	0	0	0	0	0	hic
-ingiliz-altin-kiyisi	4	3	1	HAVVA 3, UMIT 1	0	0	1	0	0	0	0	hic
-ingiliz-basutoland	6	5	1	HAVVA 5, UMIT 4	0	1	0	0	0	0	0	hic
-ingiliz-burma	9	8	1	UMIT 6	0	0	1	0	0	0	7	yarim
-ingiliz-gambiya	9	5	4	HAVVA 5, UMIT 3	0	2	2	0	0	0	0	hic
-ingiliz-hindistani	62	56	6	HAVVA 47	0	0	6	0	0	0	25	yarim
-ingiliz-hondurasi	11	5	6	EMRELIC 5	0	6	0	0	0	0	5	yarim
-ingiliz-kamerun	4	1	3	HAVVA 1	0	2	1	0	0	0	0	hic
-ingiliz-kuzey-rodezya	8	5	3	HAVVA 5, UMIT 2	0	2	1	0	0	0	0	hic
-ingiliz-mauritius	5	2	3	HAVVA 2, UMIT 1	0	2	1	0	0	0	0	hic
-ingiliz-mezopotamya-idaresi	11	11	0	HAVVA 9	0	0	0	0	0	0	0	hic
-ingiliz-nyasaland	13	8	5	HAVVA 8, UMIT 3, ELENEN 1	0	4	1	0	0	0	0	hic
-ingiliz-siyera-leon	8	8	0	HAVVA 8, UMIT 4	0	0	0	0	0	0	0	hic
-ingiliz-svaziland	5	1	4	HAVVA 1	0	2	2	0	0	0	0	hic
-ingiliz-togoland	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic
-ingiltere-irlanda-krallik	5	4	1	HAVVA 4	0	0	1	0	0	0	5	bitti
-inuit	8	6	2	HAVVA 6	0	0	2	0	0	0	0	hic
-iran	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic
-irlanda	8	8	0	KASA 8	0	0	0	0	0	0	0	hic
-iskocya	26	15	11	KASA 7	0	0	11	0	0	0	3	yarim
-iskodra-pasaligi	11	9	2	HAVVA 9	0	0	2	0	0	0	0	hic
-ispanya-cumhuriyet-1	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-ispanya-cumhuriyet-2	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-ispanya-milliyetci	21	21	0	HAVVA 21	0	0	0	0	0	0	0	hic
-ispanyol-florida	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-ispanyol-formosa	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-ispanyol-oran-1	2	1	1	HAVVA 1	0	0	1	0	0	0	0	hic
-isvec-birlik-oncesi	21	20	1	EMRELIC 20	0	0	1	0	0	0	24	az kaldi
-isvicre	43	39	4	EMRELIC 22, KASA 15	0	0	4	0	0	0	22	yarim
-italya-napolyon	17	13	4	KASA 11, EMRELIC 9	0	1	3	0	0	0	12	yarim
-italyan-dogu-afrikasi	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-italyan-eritre	4	1	3	HAVVA 1	0	1	2	0	0	0	0	hic
-italyan-karadag	2	1	1	HAVVA 1	0	0	1	0	0	0	0	hic
-itilaf-emaneti	9	9	0	KASA 9	0	0	0	0	0	0	0	hic
-izmir-haclisi	4	3	1	EMRELIC 3	0	0	1	0	0	0	0	hic
-jamaika	7	5	2	EMRELIC 5	0	0	2	0	0	0	8	yarim
-jamaika-ingiliz	8	7	1	EMRELIC 7	0	0	1	0	0	0	7	yarim
-japon-kore	3	3	0	ELENEN 2, KASA 2, HAVVA 1	0	0	0	0	0	0	6	yarim
-japon-tayvani	8	5	3	HAVVA 2, ELENEN 1, KASA 1	0	2	1	0	0	0	6	bitti
-japonya-devleti	12	11	1	HAVVA 11	0	1	0	0	0	0	15	bitti
-jayakatwang-kadiri	3	3	0	UMIT 2	0	0	0	0	0	0	0	hic
-joseon	17	9	8	KASA 9, ELENEN 1	0	0	8	0	0	0	8	yarim
-jukun-kvararafa	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-kaabu	2	1	1	UMIT 1, HAVVA 1	0	0	1	0	0	0	0	hic
-kabartay	9	8	1	KASA 8	0	0	1	0	0	0	6	yarim
-kadamba-goa	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-kaffa-kralligi	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-kafkas-imamligi	11	11	0	KASA 11	0	0	0	0	0	0	6	yarim
-kaheti-kralligi	14	12	2	KASA 12	0	0	2	0	0	0	0	hic
-kakatiya	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic
-kalacuri-ratnapura	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-kalat-hanligi	6	5	1	HAVVA 5	0	0	1	0	0	0	0	hic
-kalikut	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-kalusa	9	8	1	HAVVA 8	0	0	1	0	0	0	0	hic
-kamakura	3	3	0	KASA 3, ELENEN 2	0	0	0	0	0	0	1	yarim
-kamata	4	4	0	HAVVA 2	0	0	0	0	0	0	0	hic
-kamba	5	4	1	UMIT 4, HAVVA 4	0	1	0	0	0	0	0	hic
-kamerun	4	1	3	ELENEN 1	0	2	1	0	0	0	0	hic
-kampucya-halk-cumhuriyeti	11	10	1	UMIT 10	0	1	0	0	0	0	11	bitti
-kandy	9	9	0	HAVVA 9	0	0	0	0	0	0	5	yarim
-kanem-tubu	8	8	0	HAVVA 8, UMIT 7	0	0	0	0	0	0	0	hic
-kaonde-ila	4	4	0	UMIT 4, HAVVA 3	0	0	0	0	0	0	0	hic
-kaqchikel-kralligi	7	7	0	EMRELIC 7	0	0	0	0	0	0	7	bitti
-karabag-hanligi	12	12	0	KASA 12	0	0	0	0	0	0	12	yarim
-karagve	7	6	1	HAVVA 6, UMIT 5, ELENEN 1	0	1	0	0	0	0	0	hic
-karaman	65	63	2	EMRELIC 63	0	0	2	0	0	0	59	bitti
-karenni	1	1	0	-	0	0	0	0	0	0	-	-
-karesi	7	6	1	EMRELIC 5	0	0	1	0	0	0	7	bitti
-karga	7	6	1	HAVVA 5	0	1	0	0	0	0	0	hic
-karintiya-dukaligi	2	2	0	KASA 2	0	0	0	0	0	0	0	hic
-karnata-mithila	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic
-karnatik	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic
-karniola-dukaligi	8	7	1	HAVVA 7	0	1	0	0	0	0	0	hic
-karpat-ukrayna	3	3	0	KASA 3	0	0	0	0	0	0	0	hic
-kasance	12	12	0	UMIT 12, HAVVA 12	0	0	0	0	0	0	0	hic
-kasim	16	16	0	EMRELIC 15	0	0	0	0	0	0	17	az kaldi
-katagan-mirligi	1	0	1	-	0	0	1	0	0	0	-	-
-katanga	5	5	0	HAVVA 4, ELENEN 1	0	0	0	0	0	0	0	hic
-kayor	5	5	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-kazak-hetmanligi	9	9	0	KASA 6	0	0	0	0	0	0	0	hic
-kazembe	11	7	4	HAVVA 6, UMIT 4, ELENEN 3	0	3	1	0	0	0	0	hic
-kebbi	5	3	2	UMIT 3, HAVVA 3	0	0	2	0	0	0	0	hic
-kedah-kadaram	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic
-kenedugu	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-kenmu	5	5	0	HAVVA 5	0	0	0	0	0	0	6	yarim
-kenya	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-kenya-kuzey-halklari	8	3	5	UMIT 3, HAVVA 3	0	5	0	0	0	0	0	hic
-kesmir	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic
-kevkev	1	1	0	UMIT 1, HAVVA 1	0	0	0	0	0	0	0	hic
-khmer-cumhuriyeti	7	6	1	UMIT 4, ELENEN 2	0	1	0	0	0	0	8	bitti
-kibris-ingiliz	5	5	0	EMRELIC 5	0	0	0	0	0	0	0	hic
-kibris-krallik	17	17	0	EMRELIC 17	0	0	0	0	0	0	0	hic
-kibris-venedik	9	9	0	EMRELIC 9	0	0	0	0	0	0	0	hic
-kiev-knezligi-litvanya	4	2	2	KASA 2	0	1	1	0	0	0	0	hic
-kilikya-ermeni	22	22	0	EMRELIC 22	0	0	0	0	0	0	0	hic
-kilkenny-konfederasyonu	8	0	8	-	0	3	5	0	0	0	0	hic
-kilva-sultanligi	7	7	0	HAVVA 5, UMIT 3, ELENEN 1	0	0	0	0	0	0	0	hic
-kiribati	7	5	2	HAVVA 5	0	2	0	0	0	0	0	hic
-klamath	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic
-koch-bihar	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-kocin	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-koeln-elektorlugu	4	3	1	KASA 2	0	0	1	0	0	0	0	hic
-kolathunad	1	0	1	-	0	0	1	0	0	0	-	-
-kolhapur	10	6	4	HAVVA 5	0	4	0	0	0	0	0	hic
-komanci	9	6	3	HAVVA 6	0	2	1	0	0	0	0	hic
-komorlar	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-kong-vattara	9	5	4	HAVVA 5, UMIT 4	0	3	1	0	0	0	0	hic
-kongo-brazzaville	11	3	8	HAVVA 2, ELENEN 1	0	5	3	0	0	0	0	hic
-konstantin-beyligi	4	3	1	HAVVA 2	0	0	1	0	0	0	0	hic
-kore-gecici-hukumeti	4	2	2	HAVVA 2	0	1	1	0	0	0	0	hic
-kosova-brankovic	2	1	1	HAVVA 1	0	0	1	0	0	0	0	hic
-kosova-golge-cumhuriyeti	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-kotte-krallik	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic
-krakow-serbest-sehri	6	5	1	KASA 4	0	0	1	0	0	0	0	hic
-kraliyet-prusyasi	5	4	1	KASA 4	0	0	1	0	0	0	0	hic
-kri	10	10	0	HAVVA 9	0	0	0	0	0	0	0	hic
-kru-grebo	3	2	1	UMIT 2, HAVVA 2	0	0	1	0	0	0	0	hic
-kuba	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-kuba-cumhuriyeti	13	13	0	EMRELIC 13	0	0	0	0	0	0	14	bitti
-kuba-hanligi	12	12	0	KASA 11	0	0	0	0	0	0	0	hic
-kubadogullari	8	0	8	-	0	0	8	0	0	0	-	-
-kudus-kralligi	4	2	2	HAVVA 2	0	0	2	0	0	0	0	hic
-kumuk-samhalligi	5	5	0	KASA 5	0	0	0	0	0	0	4	yarim
-kurland-dukaligi	10	4	6	KASA 4	0	0	6	0	0	0	11	bitti
-kutai	6	2	4	UMIT 2	0	4	0	0	0	0	0	hic
-kutai-martapura	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic
-kutlughanli	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-kuzco-krallik	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-kuzey-bolgesi-sa	2	2	0	KASA 2	0	0	0	0	0	0	0	hic
-kuzey-borneo-tac-kolonisi	3	3	0	UMIT 3	0	0	0	0	0	0	4	bitti
-kuzey-kore	9	9	0	HAVVA 9	0	0	0	0	0	0	11	bitti
-kuzey-kore-sovyet-idaresi	11	10	1	HAVVA 8, ELENEN 2, KASA 2	0	1	0	0	0	0	0	hic
-kuzey-yuan	40	18	22	KASA 17, ELENEN 5	0	0	22	0	0	0	4	yarim
-ladak	13	12	1	HAVVA 11	0	0	1	0	0	0	0	hic
-lahic-sultanligi	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic
-lakota	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-langkasuka	2	2	0	UMIT 1	0	0	0	0	0	0	0	hic
-lao-issara-hukumeti	2	2	0	UMIT 2	0	0	0	0	0	0	0	hic
-laos-demokratik-halk-cumhuriyeti	9	8	1	UMIT 7, ELENEN 1	0	1	0	0	0	0	10	bitti
-laos-kralligi	4	4	0	UMIT 4	0	0	0	0	0	0	4	bitti
-launggyet	2	2	0	UMIT 1	0	0	0	0	0	0	0	hic
-lavo	4	1	3	UMIT 1	0	0	3	0	0	0	0	hic
-lesoto	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-liechtenstein	6	4	2	KASA 4	0	0	2	0	0	0	0	hic
-liege-piskoposlugu	28	18	10	KASA 17	0	0	10	0	0	0	0	hic
-ligurya-cumhuriyeti	6	3	3	KASA 2	0	2	1	0	0	0	0	hic
-lihtenstayn	8	7	1	KASA 7	0	1	0	0	0	0	0	hic
-liptako	5	5	0	HAVVA 5, UMIT 4	0	0	0	0	0	0	0	hic
-livonya-tarikati	4	2	2	KASA 2	0	2	0	0	0	0	3	yarim
-ljubljana-ili	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-loango	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-lombardiya-venedik	5	5	0	KASA 5	0	0	0	0	0	0	0	hic
-louisiana	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-lozi	6	6	0	HAVVA 6, UMIT 4	0	0	0	0	0	0	0	hic
-luang-prabang-krallik	4	4	0	ELENEN 2, UMIT 1	0	0	0	0	0	0	0	hic
-luba	6	6	0	HAVVA 6, UMIT 4	0	0	0	0	0	0	0	hic
-lubeck-sehri	10	6	4	KASA 6	0	4	0	0	0	0	0	hic
-lucca-cumhuriyeti	8	8	0	KASA 8, EMRELIC 7	0	0	0	0	0	0	9	yarim
-lucca-dukaligi	5	2	3	EMRELIC 2, KASA 2	0	3	0	0	0	0	3	yarim
-lucca-gecici-1814	3	0	3	-	0	0	3	0	0	0	-	-
-luksemburg-dukaligi	6	5	1	KASA 3	0	1	0	0	0	0	0	hic
-luksemburg-kontlugu	6	5	1	KASA 5	0	1	0	0	0	0	0	hic
-lunda-imparatorlugu	6	6	0	UMIT 5, HAVVA 5	0	0	0	0	0	0	0	hic
-lupaqa-krallik	4	3	1	HAVVA 1	0	0	1	0	0	0	0	hic
-luwu	5	4	1	UMIT 4	0	0	1	0	0	0	0	hic
-mac-hanedani	4	4	0	UMIT 4	0	0	0	0	0	0	6	bitti
-macar-sovyet-cumhuriyeti	3	3	0	KASA 3	0	0	0	0	0	0	0	hic
-macaristan-cumhuriyeti	4	4	0	KASA 4	0	0	0	0	0	0	0	hic
-macaristan-halk	4	4	0	KASA 4	0	0	0	0	0	0	0	hic
-macaristan-halk-cumhuriyeti	8	4	4	KASA 3	0	2	2	0	0	0	0	hic
-macaristan-naiplik	19	19	0	KASA 18	0	0	0	0	0	0	0	hic
-madagaskar	6	0	6	-	0	3	3	0	0	0	0	hic
-madurai-sultanligi	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic
-magdeburg-basepiskoposlugu	11	8	3	KASA 8	0	1	2	0	0	0	0	hic
-magindanao-sultanligi	5	5	0	UMIT 5	0	0	0	0	0	0	0	hic
-mahra-sultanligi	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-mainz-elektorlugu	6	3	3	KASA 2	0	0	3	0	0	0	0	hic
-majapahit	11	11	0	UMIT 5, ELENEN 5	0	0	0	0	0	0	10	bitti
-makao-portekiz	7	6	1	HAVVA 6	0	1	0	0	0	0	0	hic
-makdisu-sultanligi	6	6	0	HAVVA 6, UMIT 2	0	0	0	0	0	0	0	hic
-makedonya	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-malavi	8	5	3	HAVVA 5	0	1	2	0	0	0	0	hic
-malay-sultanliklari	7	7	0	UMIT 4	0	0	0	0	0	0	7	bitti
-malaya-birligi	3	3	0	UMIT 2, ELENEN 1	0	0	0	0	0	0	4	bitti
-maldivler-cumhuriyeti	6	5	1	HAVVA 5	0	0	1	0	0	0	0	hic
-maldivler-sultanligi	18	17	1	HAVVA 17	0	0	1	0	0	0	0	hic
-malezya	7	7	0	UMIT 7	0	0	0	0	0	0	10	az kaldi
-mali	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-mali-federasyonu	4	3	1	HAVVA 2, ELENEN 1	0	1	0	0	0	0	0	hic
-maliseet	7	7	0	HAVVA 6	0	0	0	0	0	0	0	hic
-malta-fransiz	4	4	0	KASA 3	0	0	0	0	0	0	0	hic
-malva-sultanligi	7	6	1	HAVVA 3	0	0	1	0	0	0	0	hic
-mancukuo	2	2	0	HAVVA 2	0	0	0	0	0	0	4	bitti
-mandan	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-mangbetu	8	6	2	UMIT 5, HAVVA 5	0	1	1	0	0	0	0	hic
-mangkunegaran	7	3	4	UMIT 2, ELENEN 1	0	4	0	0	0	0	0	hic
-manica	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-manipur	21	17	4	HAVVA 17	0	0	4	0	0	0	0	hic
-mantua	13	6	7	KASA 5	0	1	6	0	0	0	0	hic
-maori-iwi	4	3	1	HAVVA 2, KASA 1, yürüyor:HAVVA 1	1	0	0	0	0	0	0	hic
-maori-kingitanga	6	5	1	KASA 4	0	0	1	0	0	0	0	hic
-mapuche-araukanya	11	11	0	HAVVA 11	0	0	0	0	0	0	0	hic
-mapungubwe	1	1	0	UMIT 1, HAVVA 1	0	0	0	0	0	0	0	hic
-maratha	30	27	3	HAVVA 20	0	0	3	0	0	0	10	yarim
-maravi	9	9	0	HAVVA 9, UMIT 8	0	0	0	0	0	0	0	hic
-marshall-adalari	4	2	2	HAVVA 2, KASA 1	0	2	0	0	0	0	0	hic
-marshall-irojlari	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-martinik	10	2	8	EMRELIC 2	0	0	8	0	0	0	2	yarim
-massina	8	8	0	HAVVA 6, UMIT 3	0	0	0	0	0	0	0	hic
-matabele	5	5	0	HAVVA 5, UMIT 4	0	0	0	0	0	0	0	hic
-matamba	5	4	1	UMIT 4, HAVVA 4	0	0	1	0	0	0	0	hic
-mayapan-birligi	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-mazovya-dukaligi	2	2	0	KASA 1	0	0	0	0	0	0	0	hic
-mecklenburg	8	8	0	KASA 8	0	0	0	0	0	0	0	hic
-mecklenburg-dukaligi	10	8	2	KASA 8	0	0	2	0	0	0	0	hic
-mecklenburg-schwerin	12	5	7	KASA 5	0	7	0	0	0	0	0	hic
-mecklenburg-strelitz	12	2	10	KASA 2	0	10	0	0	0	0	0	hic
-medine-emirligi	2	1	1	HAVVA 1	0	0	1	0	0	0	0	hic
-megrelya-prensligi	14	5	9	KASA 5	0	8	1	0	0	0	0	hic
-meiji-japonya	54	43	11	KASA 42, ELENEN 24	0	0	11	0	0	0	29	yarim
-melayu-jambi	2	2	0	-	0	0	0	0	0	0	0	hic
-mengjiang	5	3	2	HAVVA 3	0	2	0	0	0	0	0	hic
-mentese	6	6	0	EMRELIC 5	0	0	0	0	0	0	5	bitti
-merina-oncesi	9	4	5	UMIT 4, HAVVA 4	0	4	1	0	0	0	0	hic
-meskalero-apaci	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-metis	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-meysur	12	11	1	HAVVA 11	0	0	1	0	0	0	7	yarim
-meysur-racaligi	9	5	4	HAVVA 5	0	4	0	0	0	0	10	az kaldi
-miami	4	3	1	HAVVA 3	0	0	1	0	0	0	0	hic
-mikmak	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-mikronezya-federe-devletleri	5	1	4	KASA 1	0	4	0	0	0	0	0	hic
-modena	2	2	0	EMRELIC 2, KASA 2	0	0	0	0	0	0	3	bitti
-modena-komunu	7	1	6	-	0	0	6	0	0	0	0	hic
-mogolistan-halk-cumhuriyeti	6	4	2	HAVVA 4	0	1	1	0	0	0	6	bitti
-mohave	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-montferrat-markizligi	8	7	1	KASA 4	0	0	1	0	0	0	0	hic
-moriori	3	3	0	KASA 3	0	0	0	0	0	0	0	hic
-moritanya	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-moritanya-emirlikleri	12	12	0	UMIT 12, HAVVA 12	0	0	0	0	0	0	0	hic
-morityus	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-mossi-vagadugu	6	6	0	HAVVA 6, UMIT 4	0	0	0	0	0	0	0	hic
-moundville	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-mozambik-gecis-hukumeti	4	4	0	HAVVA 3, ELENEN 1	0	0	0	0	0	0	0	hic
-multan-langah	7	3	4	HAVVA 3	0	4	0	0	0	0	0	hic
-muntefik-basra	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic
-muromachi	16	13	3	KASA 13, ELENEN 5	0	0	3	0	0	0	13	yarim
-musasa	13	9	4	HAVVA 8	0	0	4	0	0	0	0	hic
-mutahharten	11	11	0	EMRELIC 10	0	0	0	0	0	0	0	hic
-myanmar-birmanya	7	7	0	UMIT 6, ELENEN 1	0	0	0	0	0	0	7	bitti
-mzab-konfederasyonu	2	0	2	-	0	0	2	0	0	0	-	-
-nagpur-bhonsle	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic
-nahcivan-hanligi	9	8	1	KASA 8	0	0	1	0	0	0	0	hic
-nahua-sehir-devletleri	10	6	4	HAVVA 6	0	4	0	0	0	0	0	hic
-naksa-dukaligi	3	2	1	HAVVA 2	0	0	1	0	0	0	0	hic
-nama-orlam	11	7	4	HAVVA 5, UMIT 4	0	3	1	0	0	0	0	hic
-namibya	2	1	1	HAVVA 1	0	1	0	0	0	0	0	hic
-namibya-gecici-ulusal-birlik-hukumeti	8	7	1	HAVVA 5, ELENEN 2	0	1	0	0	0	0	0	hic
-nanjing-wang-jingwei	5	3	2	HAVVA 3	0	0	2	0	0	0	0	hic
-napoli	54	52	2	KASA 47, EMRELIC 43	0	0	2	0	0	0	54	az kaldi
-nassau	12	8	4	KASA 8	0	3	1	0	0	0	0	hic
-natal-kolonisi	8	3	5	HAVVA 3, UMIT 2	0	0	5	0	0	0	0	hic
-natalia	5	1	4	UMIT 1, HAVVA 1	0	0	4	0	0	0	0	hic
-natchez	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic
-nauru-kabileleri	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-nauru-vesayeti	6	4	2	HAVVA 4, yürüyor:HAVVA 1	1	1	0	0	0	0	0	hic
-navaho	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-nayak-devletleri	12	12	0	HAVVA 7	0	0	0	0	0	0	0	hic
-ndongo	12	11	1	UMIT 11, HAVVA 11	0	1	0	0	0	0	0	hic
-nepal	40	39	1	HAVVA 36	0	0	1	0	0	0	11	yarim
-newfoundland-dominyonu	10	9	1	HAVVA 9	0	0	1	0	0	0	0	hic
-newfoundland-komisyon-hukumeti	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-nez-perce	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-ngonde	8	6	2	UMIT 6, HAVVA 6	0	2	0	0	0	0	0	hic
-ngoni	7	4	3	UMIT 3, HAVVA 3	0	1	2	0	0	0	0	hic
-nijer	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-nijer-deltasi	5	4	1	HAVVA 4, UMIT 3	0	0	1	0	0	0	0	hic
-nijni-novgorod-suzdal	8	5	3	KASA 5	0	3	0	0	0	0	0	hic
-nikaragua-cumhuriyeti	13	13	0	EMRELIC 13	0	0	0	0	0	0	13	bitti
-nkore	8	5	3	HAVVA 5, UMIT 4	0	3	0	0	0	0	0	hic
-norse-gronland	4	3	1	HAVVA 3	0	1	0	0	0	0	0	hic
-norvec-1814	8	8	0	KASA 5	0	0	0	0	0	0	0	hic
-norvec-kralligi	7	7	0	KASA 5	0	0	0	0	0	0	0	hic
-novgorod	9	8	1	KASA 8	0	0	1	0	0	0	0	hic
-nri	11	9	2	HAVVA 9, UMIT 2	0	2	0	0	0	0	0	hic
-nube	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-nurnberg-imparatorluk-sehri	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-nuu-cah-nulth	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic
-nuxalk	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-nyamvezi	11	8	3	HAVVA 8, UMIT 6	0	2	1	0	0	0	0	hic
-occaneechi	8	6	2	HAVVA 5	0	0	2	0	0	0	0	hic
-ojibwe	11	10	1	HAVVA 10	0	0	1	0	0	0	0	hic
-on-uc-koloni	8	7	1	HAVVA 6	0	0	1	0	0	0	0	hic
-oniki-ada-italyan	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic
-orange-prensligi	6	1	5	-	0	5	0	0	0	0	0	hic
-oranj-nehri-kolonisi	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-orissa	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-orkney-kontlugu	2	2	0	KASA 2	0	0	0	0	0	0	0	hic
-orta-afrika-cumhuriyeti	4	0	4	-	0	2	2	0	0	0	0	hic
-orta-afrika-imparatorlugu	3	0	3	yürüyor:UMIT 3	3	0	0	0	0	0	0	hic
-orta-macar-kralligi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic
-ovimbundu	8	7	1	UMIT 7, HAVVA 7	0	1	0	0	0	0	0	hic
-ozak	6	5	1	HAVVA 5	0	1	0	0	0	0	0	hic
-padova-carrara	7	6	1	KASA 3	0	0	1	0	0	0	0	hic
-padova-komunu	2	0	2	-	0	0	2	0	0	0	0	hic
-pagaruyung	6	5	1	ELENEN 3, UMIT 2	0	0	1	0	0	0	0	hic
-palmares	10	9	1	HAVVA 8	0	0	1	0	0	0	0	hic
-pampa-patagonya-halklari	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-panama-kanali-bolgesi	11	11	0	EMRELIC 11	0	0	0	0	0	0	11	bitti
-pandya	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-papua-yeni-gine-avustralya	8	7	1	KASA 7	0	0	1	0	0	0	0	hic
-paramara	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic
-parma-komunu	3	1	2	KASA 1	0	0	2	0	0	0	0	hic
-partenopea-cumhuriyeti	3	3	0	KASA 3	0	0	0	0	0	0	0	hic
-pasundan-devleti	3	3	0	UMIT 2, ELENEN 1	0	0	0	0	0	0	0	hic
-pathet-lao-hukumeti	4	4	0	UMIT 4	0	0	0	0	0	0	0	hic
-pavia-komunu	1	0	1	-	0	0	1	0	0	0	0	hic
-pavni	10	8	2	HAVVA 8	0	0	2	0	0	0	0	hic
-payut	10	5	5	HAVVA 5	0	5	0	0	0	0	0	hic
-pedi	6	5	1	UMIT 5, HAVVA 5	0	0	1	0	0	0	0	hic
-perlak	2	2	0	UMIT 1, ELENEN 1	0	0	0	0	0	0	0	hic
-peru-bolivya-konfederasyonu	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-perugia-komunu	2	1	1	KASA 1	0	0	1	0	0	0	0	hic
-pervane	7	7	0	EMRELIC 7	0	0	0	0	0	0	0	hic
-pfalz	19	14	5	KASA 13	0	2	3	0	0	0	0	hic
-phayao	2	2	0	ELENEN 1, UMIT 1	0	0	0	0	0	0	0	hic
-piacenza-komunu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-pingnan	9	9	0	HAVVA 7, ELENEN 1, KASA 1	0	0	0	0	0	0	0	hic
-piombino	12	5	7	KASA 4	0	6	1	0	0	0	0	hic
-polonya-erken	88	84	4	EMRELIC 65, KASA 14	0	0	4	0	0	0	95	bitti
-pomeranya-dukaligi	2	1	1	KASA 1	0	1	0	0	0	0	0	hic
-pomerelya-dukaligi	2	0	2	-	0	0	2	0	0	0	-	-
-ponka	5	3	2	HAVVA 3	0	0	2	0	0	0	0	hic
-pontianak	8	3	5	UMIT 3	0	5	0	0	0	0	0	hic
-portekiz-cumhuriyet	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-portekiz-hindistani-goa	12	4	8	HAVVA 4	0	5	3	0	0	0	0	hic
-portekiz-malaka	6	5	1	UMIT 5	0	1	0	0	0	0	6	bitti
-portekiz-seylani	12	2	10	HAVVA 2	0	10	0	0	0	0	0	hic
-portekiz-timor	3	3	0	UMIT 3	0	0	0	0	0	0	0	hic
-powhatan	4	3	1	HAVVA 3	0	0	1	0	0	0	0	hic
-powys	2	1	1	KASA 1	0	0	1	0	0	0	0	hic
-prilep-mrnjavcevic	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-provence-kontlugu	2	2	0	KASA 2	0	0	0	0	0	0	0	hic
-prusya	119	102	17	EMRELIC 76, KASA 18	0	0	17	0	0	0	77	yarim
-prusya-dukaligi	9	9	0	EMRELIC 9	0	0	0	0	0	0	9	bitti
-pskov	10	5	5	KASA 4	0	4	1	0	0	0	0	hic
-pueblo-bagimsizligi	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-puerto-riko	8	8	0	EMRELIC 8	0	0	0	0	0	0	8	bitti
-puntland	1	0	1	yürüyor:UMIT 1	1	0	0	0	0	0	0	hic
-purepecha-imparatorlugu	6	3	3	HAVVA 3	0	2	1	0	0	0	0	hic
-qing-halha-aymaklari	4	4	0	KASA 4	0	0	0	0	0	0	0	hic
-queensland	4	3	1	KASA 3	0	0	1	0	0	0	0	hic
-rabih	8	6	2	UMIT 6, HAVVA 6	0	2	0	0	0	0	0	hic
-racput	36	32	4	HAVVA 22	0	0	4	0	0	0	0	hic
-ramazanoglu	17	16	1	EMRELIC 14	0	0	1	0	0	0	12	bitti
-ranquel	8	6	2	HAVVA 6	0	0	2	0	0	0	0	hic
-ranthambore-cauhan	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic
-rapa-nui	8	6	2	HAVVA 6	0	2	0	0	0	0	0	hic
-rarotonga	7	6	1	HAVVA 6, yürüyor:HAVVA 1	1	0	0	0	0	0	0	hic
-ren-konfederasyonu	11	10	1	KASA 10	0	1	0	0	0	0	0	hic
-resuli	11	10	1	HAVVA 10	0	0	1	0	0	0	0	hic
-revan-hanligi	9	8	1	KASA 8	0	0	1	0	0	0	0	hic
-riga-baspiskoposlugu	3	3	0	KASA 3	0	0	0	0	0	0	0	hic
-riga-hur-sehri	2	2	0	KASA 2	0	0	0	0	0	0	0	hic
-rimini-malatesta	3	3	0	KASA 2	0	0	0	0	0	0	0	hic
-rodezya-nyasaland-federasyonu	4	0	4	yürüyor:UMIT 4	4	0	0	0	0	0	0	hic
-rodezya-udi	4	0	4	yürüyor:UMIT 4	4	0	0	0	0	0	0	hic
-rodos-sovalyeleri	15	10	5	HAVVA 7	0	0	5	0	0	0	0	hic
-roma-cumhuriyeti-1798	9	5	4	KASA 4	0	4	0	0	0	0	0	hic
-roma-cumhuriyeti-1849	6	3	3	KASA 2	0	3	0	0	0	0	0	hic
-romanya	18	18	0	HAVVA 18	0	0	0	0	0	0	0	hic
-romanya-cumhuriyeti	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-romanya-halk	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-romanya-kralligi	38	36	2	HAVVA 36	0	0	2	0	0	0	0	hic
-rostov-knezligi	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-ruanda	4	3	1	UMIT 3, HAVVA 3, yürüyor:UMIT 1	1	0	0	0	0	0	0	hic
-ruanda-cumhuriyeti	5	1	4	yürüyor:UMIT 3, ELENEN 1	3	0	1	0	0	0	0	hic
-ruperts-land	10	10	0	HAVVA 10	0	0	0	0	0	0	0	hic
-rus-amerikasi	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic
-ryazan	11	10	1	KASA 8	0	1	0	0	0	0	0	hic
-ryukyu	11	10	1	KASA 9, ELENEN 1	0	0	1	0	0	0	11	yarim
-ryukyu-abd-idaresi	6	5	1	HAVVA 5	0	1	0	0	0	0	0	hic
-ryukyu-shunten-eiso	4	4	0	HAVVA 2, ELENEN 2, KASA 2	0	0	0	0	0	0	0	hic
-saar-havzasi-mandasi	8	4	4	KASA 4	0	4	0	0	0	0	0	hic
-saar-protektorati	5	5	0	KASA 5	0	0	0	0	0	0	0	hic
-sahaptin	4	3	1	HAVVA 3	0	0	1	0	0	0	0	hic
-sahibata	7	7	0	EMRELIC 7	0	0	0	0	0	0	0	hic
-saint-domingue	6	6	0	EMRELIC 6	0	0	0	0	0	0	7	bitti
-saint-kitts-nevis	10	6	4	EMRELIC 6	0	1	3	0	0	0	8	yarim
-saint-lucia	9	4	5	EMRELIC 4	0	1	4	0	0	0	5	yarim
-saint-vincent-grenadinler	8	8	0	EMRELIC 8	0	0	0	0	0	0	9	bitti
-sakalava-boina	5	4	1	UMIT 3, HAVVA 2	0	0	1	0	0	0	0	hic
-sakalava-menabe	10	5	5	HAVVA 5, UMIT 4	0	4	1	0	0	0	0	hic
-saksonya	28	25	3	EMRELIC 22, KASA 1	0	0	3	0	0	0	24	yarim
-saksonya-weimar	12	4	8	KASA 4	0	7	1	0	0	0	0	hic
-sakya	7	2	5	HAVVA 2	0	5	0	0	0	0	0	hic
-saluzzo-markizligi	9	3	6	KASA 2	0	1	5	0	0	0	0	hic
-salzburg-prens-basepiskoposlugu	10	8	2	KASA 8	0	2	0	0	0	0	0	hic
-samoa-kralligi	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic
-samos-prensligi	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-samtshe-atabegligi	8	7	1	KASA 7	0	0	1	0	0	0	0	hic
-san-fan	22	10	12	HAVVA 10	0	0	12	0	0	0	0	hic
-san-marino	6	4	2	KASA 3	0	2	0	0	0	0	0	hic
-sanzan	8	7	1	KASA 7	0	0	1	0	0	0	0	hic
-sarawak-tac-kolonisi	6	6	0	UMIT 5, ELENEN 1	0	0	0	0	0	0	7	bitti
-sardinya-aragon	11	4	7	KASA 4	0	5	2	0	0	0	0	hic
-sarki-rumeli	5	3	2	HAVVA 2	0	2	0	0	0	0	0	hic
-saruhan	5	4	1	EMRELIC 4	0	1	0	0	0	0	5	bitti
-saudeleur	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-sauk	8	7	1	HAVVA 7	0	1	0	0	0	0	0	hic
-savni	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic
-schleswig-holstein	19	15	4	KASA 13	0	0	4	0	0	0	0	hic
-schleswig-holstein-1848	8	7	1	KASA 7	0	1	0	0	0	0	0	hic
-sealibe	1	0	1	-	0	0	1	0	0	0	-	-
-sebinkarahisar-emirligi	1	1	0	EMRELIC 1	0	0	0	0	0	0	0	hic
-secwepemc	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-seki-hanligi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic
-selcuklu	6	6	0	EMRELIC 6	0	0	0	0	0	0	0	hic
-seminole	8	7	1	HAVVA 7	0	0	1	0	0	0	0	hic
-senegal	6	0	6	yürüyor:UMIT 6	6	0	0	0	0	0	0	hic
-senegambiya	5	0	5	yürüyor:UMIT 3	3	1	1	0	0	0	0	hic
-septinsular	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-seylan-sinhala	9	8	1	HAVVA 6	0	0	1	0	0	0	5	yarim
-seyseller	1	0	1	yürüyor:UMIT 1	1	0	0	0	0	0	0	hic
-shewa	6	1	5	UMIT 1, HAVVA 1	0	2	3	0	0	0	0	hic
-shs-devleti	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic
-sibir-hanligi	26	26	0	EMRELIC 24	0	0	0	0	0	0	28	bitti
-sibirya-gecici-hukumeti	5	1	4	-	0	0	4	0	0	0	-	-
-sican	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-sicilya-aragon	20	19	1	EMRELIC 14, KASA 13	0	0	1	0	0	0	17	yarim
-sicilya-komunu	3	0	3	-	0	0	3	0	0	0	-	-
-sicilya-kralligi	3	3	0	KASA 3	0	0	0	0	0	0	0	hic
-sidamo-kralliklari	2	1	1	UMIT 1, HAVVA 1	0	0	1	0	0	0	0	hic
-siena	27	25	2	EMRELIC 23, KASA 22	0	1	1	0	0	0	32	yarim
-sih-imparatorlugu	8	8	0	HAVVA 8	0	0	0	0	0	0	6	yarim
-sih-konfederasyonu	4	4	0	HAVVA 4	0	0	0	0	0	0	5	yarim
-sikkim-krallik	7	4	3	HAVVA 4	0	1	2	0	0	0	0	hic
-silezya-piast	3	2	1	KASA 2	0	1	0	0	0	0	0	hic
-sili-kaptanligi	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-sind	34	33	1	HAVVA 24	0	0	1	0	0	0	0	hic
-sine-salum	5	5	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-singapur	7	7	0	UMIT 7	0	0	0	0	0	0	8	bitti
-singapur-kolonisi	4	4	0	UMIT 3, ELENEN 1	0	0	0	0	0	0	4	bitti
-singhasari	2	2	0	UMIT 2	0	0	0	0	0	0	0	hic
-sipsong-panna	10	10	0	UMIT 9, ELENEN 1	0	0	0	0	0	0	0	hic
-sirbistan-nedic	3	2	1	HAVVA 2	0	0	1	0	0	0	0	hic
-sirp-krajina-cumhuriyeti	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-sirp-voyvodaligi	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-sirvan-hanligi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic
-sirvansah	7	7	0	KASA 7	0	0	0	0	0	0	0	hic
-sistan-mihribani	4	3	1	HAVVA 3	0	0	1	0	0	0	0	hic
-sitavaka-krallik	4	3	1	HAVVA 3	0	1	0	0	0	0	0	hic
-slovakya	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-slovakya-cumhuriyeti	4	4	0	KASA 4	0	0	0	0	0	0	0	hic
-slovenya	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic
-smolensk-knezligi	4	2	2	KASA 1	0	0	2	0	0	0	0	hic
-solima-yalunka	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic
-solomon-adalari	8	0	8	-	0	8	0	0	0	0	0	hic
-somali-cumhuriyeti	5	0	5	yürüyor:UMIT 5	5	0	0	0	0	0	0	hic
-somali-ingiliz-askeri-idaresi	6	0	6	yürüyor:UMIT 6	6	0	0	0	0	0	0	hic
-somali-ingiliz-himayesi	5	0	5	yürüyor:UMIT 2	2	2	1	0	0	0	0	hic
-somali-italyan-vesayet	4	0	4	yürüyor:UMIT 4	4	0	0	0	0	0	0	hic
-somali-ulusal-gecis-hukumeti	4	1	3	yürüyor:UMIT 3, ELENEN 1	3	0	0	0	0	0	0	hic
-somaliland-1960	1	1	0	ELENEN 1	0	0	0	0	0	0	0	hic
-somaliland-cumhuriyeti	1	0	1	yürüyor:UMIT 1	1	0	0	0	0	0	0	hic
-sosoni	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic
-spiro	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-sumra	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-sur-hanedani	14	12	2	HAVVA 6	0	0	2	0	0	0	0	hic
-surakarta	6	5	1	UMIT 5	0	1	0	0	0	0	7	bitti
-surinam	4	4	0	EMRELIC 4	0	0	0	0	0	0	4	bitti
-sutayogullari	8	8	0	EMRELIC 8	0	0	0	0	0	0	0	hic
-suve-emirligi	2	2	0	UMIT 1, HAVVA 1	0	0	0	0	0	0	0	hic
-svahili-sehirleri	31	31	0	HAVVA 31, UMIT 2	0	0	0	0	0	0	0	hic
-svaneti	11	6	5	KASA 6	0	4	1	0	0	0	0	hic
-svazi	6	4	2	UMIT 4, HAVVA 4	0	0	2	0	0	0	0	hic
-svaziland	3	0	3	yürüyor:EMRELIC 3	3	0	0	0	0	0	0	hic
-swat-devleti	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-taceddin	9	9	0	EMRELIC 6	0	0	0	0	0	0	8	bitti
-tahiti	21	20	1	KASA 20	0	0	1	0	0	0	0	hic
-taino-seflikleri	1	1	0	EMRELIC 1	0	0	0	0	0	0	2	bitti
-taiping	21	7	14	HAVVA 7	0	0	14	0	0	0	0	hic
-tairona	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-talis-hanligi	9	7	2	KASA 6	0	1	1	0	0	0	4	yarim
-tambralinga	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic
-tanganika	7	1	6	yürüyor:EMRELIC 5, ELENEN 1	5	0	1	0	0	0	0	hic
-taranto-prensligi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic
-tay-son	7	7	0	UMIT 5, ELENEN 1	0	0	0	0	0	0	7	yarim
-tazmanya-aborijinleri	5	5	0	HAVVA 5, KASA 2	0	0	0	0	0	0	0	hic
-teke	12	11	1	EMRELIC 8	0	0	1	0	0	0	10	bitti
-tekrur	9	7	2	HAVVA 7, UMIT 5	0	0	2	0	0	0	0	hic
-teodoro	4	3	1	KASA 3	0	0	1	0	0	0	0	hic
-teuton-devleti	24	20	4	KASA 17	0	0	4	0	0	0	16	yarim
-tibet	4	3	1	KASA 3	0	0	1	0	0	0	6	yarim
-tibet-ganden-phodrang	30	17	13	KASA 17, ELENEN 12	0	0	13	0	0	0	9	yarim
-tidore-sultanligi	4	4	0	UMIT 3, ELENEN 1	0	0	0	0	0	0	5	bitti
-tilantongo-mixtek	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-timor-leste	4	4	0	UMIT 4	0	0	0	0	0	0	0	hic
-tio	5	5	0	HAVVA 5, UMIT 4	0	0	0	0	0	0	0	hic
-tirol-kontlugu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-tiv	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic
-tlingit	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic
-togo	3	0	3	yürüyor:EMRELIC 3	3	0	0	0	0	0	0	hic
-tokat-emirligi	2	0	2	-	0	0	2	0	0	0	-	-
-tondo	1	0	1	-	0	0	1	0	0	0	0	hic
-tonga-kralligi	5	3	2	KASA 3	0	0	2	0	0	0	0	hic
-topia	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic
-toro	6	5	1	UMIT 4, HAVVA 4	0	1	0	0	0	0	0	hic
-torva	4	4	0	HAVVA 4, UMIT 3	0	0	0	0	0	0	0	hic
-toskana	19	18	1	KASA 15, EMRELIC 13	0	0	1	0	0	0	17	yarim
-touggourt	4	0	4	-	0	1	3	0	0	0	0	hic
-trablus-kontlugu	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic
-trabzon-rum	32	32	0	EMRELIC 27	0	0	0	0	0	0	36	az kaldi
-tran-hanedani	4	4	0	UMIT 3	0	0	0	0	0	0	4	yarim
-transkafkasya	13	13	0	KASA 13	0	0	0	0	0	0	0	hic
-transkei	5	0	5	yürüyor:EMRELIC 1	1	4	0	0	0	0	0	hic
-travankur	23	22	1	HAVVA 20	0	0	1	0	0	0	0	hic
-trento-piskoposlugu	16	15	1	KASA 15	0	0	1	0	0	0	0	hic
-trinh-lordlari	5	5	0	UMIT 5	0	0	0	0	0	0	5	bitti
-trinidad-tobago	7	6	1	EMRELIC 6	0	0	1	0	0	0	8	bitti
-tripura-manikya	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic
-tsvana	9	8	1	HAVVA 7, UMIT 5	0	0	1	0	0	0	0	hic
-tuareg-accer	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-tuareg-adag	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic
-tuareg-ahaggar	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-tuareg-air	4	4	0	HAVVA 4, UMIT 3	0	0	0	0	0	0	0	hic
-tuareg-ivellemmedan	5	5	0	UMIT 5, HAVVA 4	0	0	0	0	0	0	0	hic
-tubu-tibesti	9	6	3	HAVVA 6, UMIT 5, yürüyor:EMRELIC 2	2	1	0	0	0	0	0	hic
-tui-tonga-imparatorlugu	12	5	7	HAVVA 5, KASA 1	0	7	0	0	0	0	0	hic
-tunciler	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-tungning	8	8	0	KASA 8	0	0	0	0	0	0	0	hic
-tututepec	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-tututepec-krallik	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-tuvalu	6	0	6	-	0	6	0	0	0	0	0	hic
-tver	8	5	3	KASA 3	0	3	0	0	0	0	0	hic
-uganda	5	0	5	yürüyor:EMRELIC 2	2	0	3	0	0	0	0	hic
-uganda-protektorasi	4	1	3	yürüyor:EMRELIC 2, UMIT 1, HAVVA 1	2	1	0	0	0	0	0	hic
-unmik-kosova	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-untac	10	10	0	UMIT 7, ELENEN 3	0	0	0	0	0	0	0	hic
-untaet	3	3	0	UMIT 2, ELENEN 1	0	0	0	0	0	0	0	hic
-untea	6	6	0	KASA 6	0	0	0	0	0	0	0	hic
-urbino-dukaligi	13	5	8	KASA 4	0	6	2	0	0	0	0	hic
-urgell	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic
-ute	13	13	0	HAVVA 13	0	0	0	0	0	0	0	hic
-utrecht-piskoposlugu	5	3	2	KASA 3	0	1	1	0	0	0	0	hic
-vaday	15	15	0	HAVVA 15, UMIT 13	0	0	0	0	0	0	0	hic
-vaghela	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic
-valais-cumhuriyeti	2	2	0	KASA 2	0	0	0	0	0	0	0	hic
-valensiya-kralligi	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic
-valo	5	5	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-van-diemens-land	4	4	0	KASA 4	0	0	0	0	0	0	0	hic
-vanuatu-topluluklari	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-varsova-dukaligi	12	9	3	KASA 7	0	0	3	0	0	0	0	hic
-vasulu	12	10	2	HAVVA 8, UMIT 7	0	0	2	0	0	0	0	hic
-vedday-sultanligi	8	7	1	UMIT 7, HAVVA 7	0	1	0	0	0	0	0	hic
-veligosti-damala-baronluk	1	1	0	-	0	0	0	0	0	0	0	hic
-venda	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic
-venda-bantustan	5	0	5	-	0	5	0	0	0	0	0	hic
-vendat	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic
-venedik	165	152	13	EMRELIC 130, KASA 12	0	0	13	0	0	0	119	az kaldi
-venedik-1848	7	4	3	KASA 4	0	1	2	0	0	0	0	hic
-venezuela-genel-kaptanligi	5	5	0	EMRELIC 5	0	0	0	0	0	0	6	bitti
-venezuela-ilk-cumhuriyet	11	0	11	-	0	0	11	0	0	0	-	-
-vercelli-komunu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-verona-scaliger	7	7	0	KASA 5	0	0	0	0	0	0	0	hic
-vidin-carligi	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic
-vientiane-krallik	3	3	0	UMIT 2	0	0	0	0	0	0	0	hic
-vietnam-dc	3	3	0	UMIT 3	0	0	0	0	0	0	7	bitti
-vietnam-imparatorlugu-1945	4	3	1	UMIT 2, ELENEN 1	0	1	0	0	0	0	4	yarim
-vijayanagara	7	7	0	HAVVA 6	0	0	0	0	0	0	6	yarim
-viktorya-kolonisi	3	3	0	HAVVA 3, KASA 1	0	0	0	0	0	0	0	hic
-visconti	26	20	6	KASA 11	0	0	6	0	0	0	0	hic
-visconti-signoria	8	8	0	KASA 6	0	0	0	0	0	0	0	hic
-vollayta-kralligi	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic
-waiwai-halki	1	1	0	-	0	0	0	0	0	0	0	hic
-weihaiwei-ingiliz	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-westfalya-krallik	11	9	2	KASA 9	0	1	1	0	0	0	0	hic
-whydah-kralligi	1	0	1	-	0	0	1	0	0	0	-	-
-wicita	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-wurttemberg	15	15	0	EMRELIC 10, KASA 5	0	0	0	0	0	0	11	yarim
-xhosa	8	8	0	UMIT 8, HAVVA 8	0	0	0	0	0	0	0	hic
-yadava	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic
-yafna	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-yao	7	4	3	HAVVA 4, UMIT 3	0	3	0	0	0	0	0	hic
-yaroslavl-knezligi	3	2	1	KASA 2	0	1	0	0	0	0	0	hic
-yatenga	10	10	0	UMIT 10, HAVVA 10	0	0	0	0	0	0	0	hic
-yavapai	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-yeke	6	4	2	UMIT 4, HAVVA 4	0	1	1	0	0	0	0	hic
-yeni-guney-galler	16	15	1	KASA 15	0	0	1	0	0	0	0	hic
-yeni-hebridler-kondominyumu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic
-yeni-hollanda	8	7	1	HAVVA 6	0	0	1	0	0	0	0	hic
-yeni-ispanya-ilk-donem	13	9	4	HAVVA 8	0	4	0	0	0	0	0	hic
-yeni-isvec	5	2	3	HAVVA 2	0	1	2	0	0	0	0	hic
-yeni-zelanda	16	13	3	HAVVA 13, KASA 4, yürüyor:HAVVA 3	3	0	0	0	0	0	0	hic
-yeni-zelanda-birlesik-kabileler	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic
-yesilburun	5	1	4	yürüyor:EMRELIC 4, ELENEN 1	4	0	0	0	0	0	0	hic
-yogyakarta	5	5	0	UMIT 4, ELENEN 1	0	0	0	0	0	0	7	bitti
-yugoslavya	23	22	1	HAVVA 20	0	0	1	0	0	0	0	hic
-yugoslavya-federal	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic
-yugoslavya-federal-cumhuriyeti	10	8	2	HAVVA 8	0	1	1	0	0	0	0	hic
-yukari-volta-burkina	6	0	6	yürüyor:EMRELIC 6	6	0	0	0	0	0	0	hic
-yukari-volta-somurgesi	2	0	2	yürüyor:EMRELIC 2	2	0	0	0	0	0	0	hic
-yunanistan-cumhuriyeti	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic
-yunanistan-gecici-demokratik-hukumet	4	1	3	HAVVA 1	0	2	1	0	0	0	0	hic
-yupik	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic
-zahir-el-omer-seyhligi	9	8	1	HAVVA 8	0	0	1	0	0	0	0	hic
-zakafkasya-sfsc	6	6	0	KASA 6	0	0	0	0	0	0	0	hic
-zambiya	4	0	4	yürüyor:EMRELIC 1	1	1	2	0	0	0	0	hic
-zapotek-krallik	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic
-zende	7	5	2	EMRELIC 5, UMIT 4	0	2	0	0	0	0	0	hic
-zengibar-bagimsiz-sultanlik	1	1	0	ELENEN 1	0	0	0	0	0	0	0	hic
-zengibar-halk-cumhuriyeti	8	4	4	yürüyor:EMRELIC 4, ELENEN 2	4	0	0	0	0	0	0	hic
-zerma	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic
-zevave	1	0	1	-	0	0	1	0	0	0	-	-
-zeyla-emirlik	2	2	0	HAVVA 2, UMIT 1	0	0	0	0	0	0	0	hic
-zimbabve-kralligi	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic
-zimbabve-rodezya	6	2	4	yürüyor:EMRELIC 4, ELENEN 2	4	0	0	0	0	0	0	hic
-zuni	10	7	3	HAVVA 7	0	3	0	0	0	0	0	hic
+devlet	madde	bakilan	bakilmayan	makine	yuruyor	sitede_gizli	yayinda_henuz_yok	bos	mac_sayiyor_defteri_yok	en_az_bos	mac_dokumu_3112	mac_durum	bos_toprak_degistiren	bos_toprak_degistirmeyen	bos_toprak_yazili_degil
+osmanli	3048	2768	280	MAC 1520, KASA 1205, EMRELIC 725	0	1	114	165	0	165	-	-	158	6	1
+sovyet-rusya	132	39	93	-	0	0	16	77	0	77	0	hic	63	10	4
+misir-kavalali	148	103	45	KASA 95	0	0	1	44	3	41	102	yarim	41	3	0
+qing-hanedani	220	118	102	ELENEN 51, KASA 28	0	0	66	36	0	36	24	yarim	22	13	1
+ingiltere	459	349	110	KASA 151, HAVVA 82	0	1	77	32	0	32	86	yarim	21	3	8
+polonya	46	13	33	-	0	0	1	32	0	32	0	hic	24	2	6
+zaporojye	35	4	31	-	0	0	0	31	0	31	0	hic	17	9	5
+macaristan	100	41	59	KASA 33	0	0	11	48	19	29	58	yarim	3	35	10
+ming-hanedani	150	71	79	ELENEN 52	0	0	50	29	0	29	10	yarim	27	1	1
+sirbistan-prensligi	35	1	34	-	0	0	2	32	5	27	5	yarim	8	23	1
+fransa-cumhuriyet	402	300	102	KASA 130, HAVVA 108	0	0	76	26	0	26	115	yarim	15	3	8
+hollanda-dogu-hint	63	34	29	ELENEN 18, UMIT 8	0	0	6	23	0	23	13	yarim	20	2	1
+kazak-hanligi	60	2	58	-	0	0	0	58	36	22	36	yarim	21	28	9
+merini	65	11	54	-	0	0	0	54	32	22	32	yarim	41	9	4
+tbmm-turkiye	53	31	22	EMRELIC 19	0	0	0	22	0	22	0	hic	12	0	10
+buhara	83	21	62	-	0	0	2	60	40	20	40	yarim	35	19	6
+bosna-eyaleti	18	0	18	-	0	0	0	18	0	18	0	hic	0	14	4
+bulgaristan-prensligi	24	5	19	HAVVA 1	0	1	1	17	0	17	0	hic	3	9	5
+yunanistan	126	19	107	-	0	0	1	106	91	15	91	yarim	53	39	14
+macaristan-habsburg	121	57	64	EMRELIC 42, KASA 9	0	0	22	42	27	15	81	yarim	3	37	2
+konfedere-devletler	18	3	15	HAVVA 3	0	0	0	15	0	15	0	hic	15	0	0
+serbedariler	39	24	15	MAC 13	0	0	0	15	0	15	14	yarim	5	8	2
+bizans	67	54	13	MAC 42	0	0	0	13	0	13	44	az kaldi	11	0	2
+kilikya-fransiz	13	0	13	-	0	0	0	13	0	13	0	hic	1	0	12
+mehdi	34	10	24	-	0	0	0	24	12	12	12	yarim	14	5	5
+antalya-italyan	12	0	12	-	0	0	0	12	0	12	0	hic	0	0	12
+granada	47	35	12	HAVVA 18	0	0	0	12	0	12	0	hic	12	0	0
+guney-rusya-beyaz	12	0	12	-	0	0	0	12	0	12	0	hic	6	0	6
+cungar	27	5	22	-	0	0	3	19	8	11	8	yarim	14	1	4
+hafsi	38	26	12	MAC 26	0	0	0	12	1	11	27	az kaldi	11	1	0
+finlandiya	11	0	11	-	0	0	0	11	0	11	0	hic	4	0	7
+norvec	11	0	11	-	0	0	0	11	0	11	0	hic	2	0	9
+polonya-halk	11	0	11	-	0	0	0	11	0	11	0	hic	0	0	11
+turkiye-cumhuriyeti	12	1	11	-	0	0	0	11	0	11	0	hic	0	0	11
+uzak-dogu-cumhuriyeti	12	0	12	-	0	1	0	11	0	11	0	hic	4	0	7
+yuan-hanedani	50	11	39	ELENEN 7	0	0	28	11	0	11	2	yarim	6	3	2
+hive	41	8	33	-	0	0	0	33	23	10	23	yarim	13	15	5
+irlanda-cumhuriyeti	10	0	10	-	0	0	0	10	0	10	0	hic	0	0	10
+isvec	86	51	35	EMRELIC 26, KASA 24	0	0	25	10	0	10	50	yarim	3	1	6
+suud-ikinci	17	0	17	-	0	0	0	17	8	9	8	yarim	9	0	8
+bati-ukrayna-halk-cumhuriyeti	12	3	9	-	0	0	0	9	0	9	0	hic	5	0	4
+kktc	9	0	9	-	0	0	0	9	0	9	0	hic	0	0	9
+litvanya	16	7	9	-	0	0	0	9	0	9	0	hic	6	0	3
+italya-cumhuriyeti	8	0	8	-	0	0	0	8	0	8	0	hic	0	0	8
+izlanda	10	1	9	KASA 1	0	0	1	8	0	8	0	hic	1	0	7
+kibris-ingiliz-kolonisi	9	0	9	-	0	0	1	8	0	8	0	hic	0	0	8
+rusya	401	373	28	EMRELIC 261, MAC 135, KASA 51	0	0	20	8	0	8	290	yarim	6	2	0
+vatikan	8	0	8	-	0	0	0	8	0	8	0	hic	0	0	8
+umman	55	8	47	-	0	1	1	45	38	7	38	yarim	18	19	8
+arnavutluk-bagimsiz	32	5	27	-	0	0	1	26	19	7	19	yarim	17	5	4
+azerbaycan-cumhuriyeti	7	0	7	-	0	0	0	7	0	7	0	hic	0	0	7
+danzig-serbest-sehri	11	1	10	-	0	3	0	7	0	7	0	hic	0	0	7
+ifni-ispanyol	10	1	9	ELENEN 1	0	2	0	7	0	7	0	hic	0	0	7
+irlanda-serbest-devlet	8	0	8	-	0	1	0	7	0	7	0	hic	3	0	4
+kibris-turk-federe-devleti	7	0	7	-	0	0	0	7	0	7	0	hic	0	0	7
+litvanya-cumhuriyeti-yeniden	7	0	7	-	0	0	0	7	0	7	0	hic	0	0	7
+luksemburg	11	2	9	KASA 1	0	2	0	7	0	7	0	hic	0	0	7
+rusya-gecici-hukumet	13	5	8	-	0	0	1	7	0	7	0	hic	3	1	3
+hokand	45	16	29	-	0	0	2	27	21	6	21	yarim	16	8	3
+turkmen	24	3	21	-	0	0	0	21	15	6	15	yarim	5	11	5
+kacar	78	62	16	EMRELIC 56, MAC 56	0	0	4	12	6	6	63	yarim	12	0	0
+aragon	54	43	11	MAC 39, EMRELIC 13	0	0	1	10	4	6	43	az kaldi	10	0	0
+belcika	34	25	9	EMRELIC 13, KASA 3	0	1	2	6	0	6	15	yarim	1	1	4
+ermenistan-cumhuriyeti	6	0	6	-	0	0	0	6	0	6	0	hic	0	0	6
+feroe-adalari	6	0	6	-	0	0	0	6	0	6	0	hic	0	0	6
+finlandiya-demokratik-cumhuriyeti	7	0	7	-	0	1	0	6	0	6	0	hic	0	0	6
+gurcistan-cumhuriyeti	6	0	6	-	0	0	0	6	0	6	0	hic	0	0	6
+ingiliz-tanca	6	0	6	-	0	0	0	6	0	6	0	hic	0	0	6
+ispanyol-halkulvad	7	0	7	-	0	0	1	6	0	6	0	hic	0	0	6
+kibris-cumhuriyeti	6	0	6	-	0	0	0	6	0	6	0	hic	0	0	6
+kolcak-omsk-hukumeti	23	10	13	-	0	0	7	6	0	6	0	hic	4	0	2
+orta-litvanya	6	0	6	-	0	0	0	6	0	6	0	hic	2	0	4
+senusi	29	21	8	HAVVA 11, ELENEN 5	0	0	2	6	0	6	0	hic	5	0	1
+gran-kolombiya	32	5	27	-	0	0	0	27	22	5	22	yarim	13	6	8
+ebulhayr-ozbek-ulusu	12	0	12	-	0	0	0	12	7	5	7	yarim	4	0	8
+bahreyn	11	0	11	-	0	0	0	11	6	5	6	yarim	5	0	6
+eflak	61	45	16	MAC 29	0	0	9	7	2	5	31	yarim	4	1	2
+belarus	6	0	6	-	0	1	0	5	0	5	0	hic	0	0	5
+estonya-cumhuriyeti-yeniden	5	0	5	-	0	0	0	5	0	5	0	hic	0	0	5
+ickerya	5	0	5	-	0	0	0	5	0	5	0	hic	0	0	5
+kefe-gazaria	6	1	5	-	0	0	0	5	0	5	0	hic	0	0	5
+konbaung	20	12	8	UMIT 5, ELENEN 3	0	0	3	5	0	5	7	yarim	5	0	0
+mataram-sultanligi	16	11	5	UMIT 10	0	0	0	5	0	5	5	yarim	5	0	0
+moldova-demokratik-cum	5	0	5	-	0	0	0	5	0	5	0	hic	1	0	4
+toungoo	16	11	5	UMIT 5, ELENEN 1	0	0	0	5	0	5	8	yarim	5	0	0
+ukrayna	5	0	5	-	0	0	0	5	0	5	0	hic	0	0	5
+yeni-granada-valiligi	21	16	5	HAVVA 12	0	0	0	5	0	5	0	hic	5	0	0
+yemen-zeydi	37	1	36	-	0	0	1	35	31	4	31	yarim	21	10	4
+ukrayna-halk-cumhuriyeti	35	3	32	-	0	0	0	32	28	4	28	yarim	23	1	8
+benin-kralligi	9	0	9	-	0	0	0	9	5	4	5	yarim	0	1	8
+turkistan-ossc	10	0	10	-	0	3	0	7	3	4	3	yarim	4	0	3
+afsar	26	19	7	EMRELIC 16, MAC 13	0	0	2	5	1	4	18	yarim	4	1	0
+akrotiri-dekelya	5	0	5	-	0	0	1	4	0	4	0	hic	0	0	4
+alman-ukrayna	4	0	4	-	0	0	0	4	0	4	0	hic	0	0	4
+barbados-ingiliz	10	3	7	EMRELIC 3	0	2	1	4	0	4	3	yarim	0	0	4
+daglik-karabag	4	0	4	-	0	0	0	4	0	4	0	hic	0	0	4
+epir-despotlugu	25	17	8	HAVVA 13	0	0	4	4	0	4	0	hic	4	0	0
+finlandiya-buyuk-dukaligi	9	5	4	KASA 4	0	0	0	4	0	4	0	hic	0	0	4
+habsburg	230	212	18	EMRELIC 185, MAC 121, KASA 15	0	0	14	4	0	4	202	az kaldi	1	2	1
+ingiliz-kuzey-amerika	29	24	5	HAVVA 19	0	0	1	4	0	4	0	hic	3	1	0
+irlanda-dail-cumhuriyeti	5	1	4	-	0	0	0	4	0	4	0	hic	0	0	4
+izlanda-norvec-danimarka	11	7	4	KASA 7	0	0	0	4	0	4	0	hic	1	0	3
+kert	17	12	5	MAC 7	0	0	1	4	0	4	8	yarim	0	4	0
+kibris-ingiliz-ussler	4	0	4	-	0	0	0	4	0	4	0	hic	0	0	4
+letonya-cumhuriyeti-yeniden	5	0	5	-	0	1	0	4	0	4	0	hic	0	0	4
+mayorka	14	10	4	HAVVA 9	0	0	0	4	0	4	0	hic	4	0	0
+polonya-genel-hukumeti	5	0	5	-	0	1	0	4	0	4	0	hic	0	0	4
+polonya-iii-cumhuriyet	4	0	4	-	0	0	0	4	0	4	0	hic	0	0	4
+rif-cumhuriyeti	5	1	4	-	0	0	0	4	0	4	0	hic	0	0	4
+sahra-arap-demokratik-cumhuriyeti	4	0	4	-	0	0	0	4	0	4	0	hic	0	0	4
+tiris-el-garbiyye	5	1	4	ELENEN 1	0	0	0	4	0	4	0	hic	0	0	4
+tonburi	12	8	4	UMIT 5	0	0	0	4	0	4	7	yarim	4	0	0
+transdinyester	4	0	4	-	0	0	0	4	0	4	0	hic	0	0	4
+yeni-ispanya	36	32	4	HAVVA 28	0	0	0	4	0	4	0	hic	4	0	0
+yunan-izmir-bolgesi	4	0	4	-	0	0	0	4	0	4	0	hic	0	0	4
+zeyyani	30	26	4	HAVVA 24	0	0	0	4	0	4	0	hic	3	1	0
+sili-cumhuriyeti	38	0	38	-	0	0	0	38	35	3	35	az kaldi	17	7	14
+sadi	40	2	38	-	0	0	1	37	34	3	34	yarim	21	14	2
+mogulistan	31	7	24	-	0	3	0	21	18	3	18	yarim	14	1	6
+afgan-durrani	20	7	13	-	0	0	0	13	10	3	10	yarim	1	0	12
+transkaspi-hukumeti	13	2	11	-	0	0	0	11	8	3	8	yarim	3	0	8
+yarkent-hanligi	10	0	10	-	0	0	1	9	6	3	6	yarim	5	0	4
+harezm-halk-cumhuriyeti	8	0	8	-	0	1	0	7	4	3	4	yarim	2	0	5
+kuca-hocalari	6	0	6	-	0	0	0	6	3	3	3	yarim	2	1	3
+sirbistan-nemanjic	32	26	6	MAC 24	0	0	1	5	2	3	28	yarim	5	0	0
+timurlu	55	46	9	MAC 38	0	0	4	5	2	3	42	yarim	5	0	0
+safevi	59	53	6	EMRELIC 44, MAC 43	0	0	2	4	1	3	48	yarim	4	0	0
+abhazya-cumhuriyeti	3	0	3	-	0	0	0	3	0	3	0	hic	0	0	3
+acre-isyancilari	3	0	3	-	0	0	0	3	0	3	-	-	3	0	0
+brunei-sultanligi	19	15	4	UMIT 11, ELENEN 2	0	1	0	3	0	3	13	yarim	3	0	0
+hollanda	129	105	24	KASA 60, EMRELIC 53	0	0	21	3	0	3	62	yarim	3	0	0
+incu	14	11	3	MAC 9	0	0	0	3	0	3	9	yarim	1	2	0
+ispanyol-oran-2	3	0	3	-	0	0	0	3	0	3	0	hic	0	0	3
+itilaf-isgal-kuvvetleri	15	12	3	HAVVA 12	0	0	0	3	0	3	0	hic	3	0	0
+memel-bolgesi	6	2	4	-	0	1	0	3	0	3	0	hic	0	0	3
+moldova	3	0	3	-	0	0	0	3	0	3	0	hic	0	0	3
+ostland	3	0	3	-	0	0	0	3	0	3	0	hic	0	0	3
+polonya-naiplik-kralligi	3	0	3	-	0	0	0	3	0	3	0	hic	0	0	3
+rusya-federasyonu	3	0	3	-	0	0	0	3	0	3	0	hic	0	0	3
+sakiz-maona	14	10	4	HAVVA 9	0	0	1	3	0	3	0	hic	3	0	0
+svalbard	3	0	3	-	0	0	0	3	0	3	0	hic	0	0	3
+tanca-bolgesi	3	0	3	-	0	0	0	3	0	3	0	hic	0	0	3
+triyeste-serbest-toprak	4	0	4	-	0	0	1	3	0	3	0	hic	0	0	3
+vichy-fransasi	3	0	3	-	0	0	0	3	0	3	0	hic	0	0	3
+yakub-beg	23	4	19	-	0	0	1	18	16	2	16	yarim	6	7	5
+letonya	19	0	19	-	0	1	1	17	15	2	15	yarim	5	1	11
+suud-ucuncu	18	1	17	-	0	0	1	16	14	2	14	yarim	6	0	10
+kastilya	62	53	9	MAC 53, EMRELIC 22	0	0	0	9	7	2	60	az kaldi	9	0	0
+kalmuk-hanligi	11	4	7	-	0	0	0	7	5	2	5	yarim	3	0	4
+lehistan	32	26	6	EMRELIC 22, MAC 8, KASA 1	0	0	1	5	3	2	27	yarim	0	0	5
+tacikistan	5	0	5	-	0	0	0	5	3	2	3	yarim	0	0	5
+kazakistan	4	0	4	-	0	0	0	4	2	2	2	yarim	0	0	4
+cin-cumhuriyeti	36	22	14	KASA 22, ELENEN 10	0	0	11	3	1	2	23	yarim	0	0	3
+karakoyunlu	17	13	4	EMRELIC 13, MAC 11	0	0	1	3	1	2	14	yarim	3	0	0
+creek-konfederasyonu	7	5	2	HAVVA 5	0	0	0	2	0	2	0	hic	2	0	0
+fransa	259	193	66	HAVVA 85, KASA 69	0	0	64	2	0	2	91	yarim	2	0	0
+ispanyol-peru	53	46	7	HAVVA 44	0	2	3	2	0	2	0	hic	2	0	0
+ispanyol-santo-domingo	7	4	3	EMRELIC 3	0	1	0	2	0	2	3	yarim	0	0	2
+kanal-adalari	2	0	2	-	0	0	0	2	0	2	0	hic	0	0	2
+malaka-sultanligi	8	6	2	UMIT 6	0	0	0	2	0	2	5	yarim	2	0	0
+malta-ingiliz	5	0	5	-	0	3	0	2	0	2	0	hic	0	0	2
+mezrui-mombasa	3	1	2	UMIT 1	0	0	0	2	0	2	-	-	2	0	0
+ming-annam-idaresi	12	8	4	UMIT 7, ELENEN 1	0	1	1	2	0	2	0	hic	2	0	0
+norvec-isvec-birligi	9	7	2	KASA 7	0	0	0	2	0	2	0	hic	0	0	2
+pasifik-adalari-vesayet-toprak	12	7	5	KASA 7	0	0	3	2	0	2	0	hic	0	0	2
+poni	4	2	2	ELENEN 1	0	0	0	2	0	2	0	hic	0	0	2
+purus-madeira-halklari	2	0	2	-	0	0	0	2	0	2	0	hic	2	0	0
+sunda-pajajaran	10	8	2	UMIT 5, ELENEN 2	0	0	0	2	0	2	0	hic	2	0	0
+tanca-uluslararasi-bolge	2	0	2	-	0	0	0	2	0	2	0	hic	1	0	1
+tannu-tuva	2	0	2	-	0	0	0	2	0	2	0	hic	0	0	2
+uryanhay-himayesi	4	2	2	-	0	0	0	2	0	2	0	hic	0	0	2
+peru-cumhuriyeti	37	4	33	-	0	0	0	33	32	1	32	yarim	15	4	14
+paraguay-cumhuriyeti	17	0	17	-	0	0	0	17	16	1	16	az kaldi	5	0	12
+halep-devleti	7	0	7	-	0	0	0	7	6	1	6	yarim	1	0	6
+idrisi-asir	12	1	11	-	0	1	3	7	6	1	6	yarim	3	0	4
+sam-devleti	7	0	7	-	0	0	0	7	6	1	6	yarim	2	0	5
+alas-ozerkligi	6	0	6	-	0	1	0	5	4	1	4	yarim	2	0	3
+ikinci-meksika-imparatorlugu	27	0	27	-	0	2	20	5	4	1	4	yarim	4	0	1
+trucial-states	7	1	6	-	0	0	1	5	4	1	4	yarim	3	0	2
+turkistan-muhtariyeti-hokand	5	0	5	-	0	0	0	5	4	1	4	yarim	2	0	3
+turkmenistan	5	0	5	-	0	0	0	5	4	1	4	yarim	0	0	5
+alman-dogu-afrikasi	11	4	7	UMIT 1, ELENEN 1	0	3	1	3	2	1	5	yarim	1	0	2
+dogu-turkistan-islam-cumhuriyeti	2	0	2	-	0	0	0	2	1	1	1	yarim	0	0	2
+kanem-bornu	19	16	3	MAC 15	0	0	1	2	1	1	17	yarim	2	0	0
+orta-amerika-federasyonu	11	7	4	EMRELIC 6	0	2	0	2	1	1	7	yarim	2	0	0
+agadez-sultanligi	13	11	2	UMIT 8, HAVVA 6	0	0	1	1	0	1	0	hic	1	0	0
+ahaya-prinkepsligi	23	22	1	HAVVA 16	0	0	0	1	0	1	0	hic	1	0	0
+atina-dukaligi	17	15	2	HAVVA 12	0	0	1	1	0	1	0	hic	1	0	0
+ava	8	7	1	UMIT 4	0	0	0	1	0	1	6	yarim	1	0	0
+bagimsiz-samoa	5	4	1	KASA 4	0	0	0	1	0	1	0	hic	0	0	1
+bali-kralliklari	7	6	1	UMIT 4, ELENEN 2	0	0	0	1	0	1	0	hic	1	0	0
+banjar-sultanligi	5	4	1	UMIT 4	0	0	0	1	0	1	0	hic	1	0	0
+bugis-kralliklari	5	4	1	UMIT 4	0	0	0	1	0	1	0	hic	1	0	0
+cenova	160	149	11	KASA 133, EMRELIC 28	0	0	10	1	0	1	38	yarim	1	0	0
+cherokee	6	5	1	HAVVA 5	0	0	0	1	0	1	0	hic	1	0	0
+cohor-sultanligi	8	7	1	UMIT 7	0	0	0	1	0	1	6	yarim	1	0	0
+euboea-negroponte	6	5	1	HAVVA 4	0	0	0	1	0	1	0	hic	1	0	0
+fransiz-guyanasi	10	9	1	EMRELIC 9	0	0	0	1	0	1	9	az kaldi	1	0	0
+ge-kayapo-halklari	1	0	1	-	0	0	0	1	0	1	0	hic	1	0	0
+gilan-sovyet-cumhuriyeti	7	6	1	MAC 6	0	0	0	1	0	1	6	yarim	1	0	0
+guatemala	14	13	1	HAVVA 13	0	0	0	1	0	1	0	hic	1	0	0
+guney-osetya	2	1	1	-	0	0	0	1	0	1	0	hic	0	0	1
+hanthawaddy	10	6	4	UMIT 5	0	0	3	1	0	1	0	hic	1	0	0
+hariphunchai	1	0	1	-	0	0	0	1	0	1	0	hic	1	0	0
+ho-hanedani	5	4	1	UMIT 3, ELENEN 1	0	0	0	1	0	1	0	hic	1	0	0
+hollanda-antilleri	6	5	1	EMRELIC 5	0	0	0	1	0	1	5	yarim	0	0	1
+hurmuz-sultanligi	8	7	1	MAC 7	0	0	0	1	0	1	7	yarim	1	0	0
+inka-imparatorlugu	11	10	1	HAVVA 7	0	0	0	1	0	1	0	hic	1	0	0
+ispanyol-filipinler	9	8	1	UMIT 5, ELENEN 2	0	0	0	1	0	1	5	yarim	1	0	0
+ispanyol-sahra	5	3	2	HAVVA 3	0	0	1	1	0	1	0	hic	0	0	1
+kacar-esterabad	8	7	1	EMRELIC 7, MAC 5	0	0	0	1	0	1	5	yarim	0	1	0
+kartli-kralligi	22	19	3	KASA 18	0	0	2	1	0	1	0	hic	1	0	0
+katalan	8	6	2	HAVVA 4	0	0	1	1	0	1	0	hic	1	0	0
+kongre-polonyasi	24	22	2	KASA 7	0	0	1	1	0	1	0	hic	0	0	1
+korsika-cumhuriyeti	8	5	3	KASA 5	0	2	0	1	0	1	0	hic	0	0	1
+kosta-rika-cumhuriyeti	9	6	3	HAVVA 6	0	2	0	1	0	1	0	hic	1	0	0
+lamuri	1	0	1	-	0	0	0	1	0	1	0	hic	0	1	0
+lan-xang	6	5	1	UMIT 3, ELENEN 1	0	0	0	1	0	1	4	yarim	1	0	0
+laos-kralliklari	8	7	1	UMIT 6	0	0	0	1	0	1	4	yarim	1	0	0
+lorraine-dukaligi	14	8	6	KASA 8	0	0	5	1	0	1	0	hic	0	0	1
+los-altos	2	1	1	-	0	0	0	1	0	1	0	hic	1	0	0
+luksemburg-hollanda-birligi	6	4	2	KASA 3	0	1	0	1	0	1	0	hic	0	0	1
+lur-i-buzurg	7	6	1	MAC 4	0	0	0	1	0	1	4	yarim	1	0	0
+lur-i-kucek	5	4	1	MAC 3	0	0	0	1	0	1	4	yarim	1	0	0
+macushi-wapishana-halklari	2	1	1	-	0	0	0	1	0	1	0	hic	1	0	0
+malta	3	0	3	-	0	2	0	1	0	1	0	hic	0	0	1
+malta-kolonisi	5	1	4	KASA 1	0	3	0	1	0	1	0	hic	0	0	1
+man-adasi	8	5	3	KASA 5	0	1	1	1	0	1	0	hic	0	0	1
+mato-grosso-rondonia-halklari	1	0	1	-	0	0	0	1	0	1	0	hic	1	0	0
+mazenderan-marasi	8	7	1	MAC 6	0	0	0	1	0	1	6	yarim	1	0	0
+mogolistan	10	8	2	KASA 8, ELENEN 1	0	0	1	1	0	1	8	yarim	0	0	1
+monako	11	3	8	KASA 3	0	0	7	1	0	1	0	hic	0	0	1
+moravya-markgraflik	12	10	2	KASA 10	0	1	0	1	0	1	0	hic	0	0	1
+muisca-konfederasyonu	10	7	3	HAVVA 5	0	2	0	1	0	1	0	hic	1	0	0
+mundurucu-halklari	1	0	1	-	0	0	0	1	0	1	0	hic	1	0	0
+nauru-cumhuriyeti	6	5	1	KASA 5	0	0	0	1	0	1	0	hic	0	0	1
+oyana-trio-halklari	2	1	1	-	0	0	0	1	0	1	0	hic	1	0	0
+pagan	5	4	1	ELENEN 2, UMIT 1	0	0	0	1	0	1	3	yarim	1	0	0
+papua-yeni-gine	8	6	2	KASA 6	0	1	0	1	0	1	0	hic	0	0	1
+parma	23	15	8	KASA 12, EMRELIC 9	0	6	1	1	0	1	14	yarim	1	0	0
+piza-ikinci-cumhuriyet	3	2	1	KASA 1	0	0	0	1	0	1	0	hic	0	0	1
+portekiz-mozambik	19	11	8	MAC 10, UMIT 1	0	4	3	1	0	1	11	yarim	1	0	0
+rio-de-la-plata-valiligi	8	6	2	HAVVA 5	0	0	1	1	0	1	0	hic	0	1	0
+salo-cumhuriyeti	5	0	5	-	0	4	0	1	0	1	0	hic	0	0	1
+samudra-pasai	7	6	1	UMIT 5, ELENEN 1	0	0	0	1	0	1	0	hic	0	1	0
+san-devletleri	8	7	1	UMIT 5, ELENEN 1	0	0	0	1	0	1	0	hic	1	0	0
+sardinya-piyemonte	43	39	4	KASA 24, EMRELIC 21	0	0	3	1	0	1	25	yarim	1	0	0
+savoya	28	18	10	KASA 16, EMRELIC 12	0	0	9	1	0	1	18	yarim	1	0	0
+sukhothai	7	5	2	UMIT 3, ELENEN 1	0	0	1	1	0	1	5	yarim	0	0	1
+teksas-cumhuriyeti	5	4	1	HAVVA 4	0	0	0	1	0	1	0	hic	1	0	0
+timor-beylikleri	5	4	1	UMIT 4	0	0	0	1	0	1	0	hic	1	0	0
+xingu-halklari	1	0	1	-	0	0	0	1	0	1	0	hic	1	0	0
+yanomami-halklari	8	7	1	HAVVA 7	0	0	0	1	0	1	0	hic	1	0	0
+abd	160	65	95	-	0	0	2	93	93	0	120	yarim	61	26	6
+ispanya	382	248	134	MAC 72, EMRELIC 34	0	0	44	90	90	0	185	az kaldi	67	14	9
+karadag	62	9	53	-	0	0	1	52	52	0	62	az kaldi	19	28	5
+fas	62	9	53	yürüyor:EMRELIC 5, ELENEN 1	5	0	1	47	47	0	49	yarim	23	18	6
+bulgaristan-kralligi	59	20	39	-	0	0	1	38	38	0	49	yarim	21	12	5
+sirbistan-kralligi	53	17	36	-	0	0	1	35	35	0	40	yarim	16	12	7
+misir-eyaleti	30	2	28	-	0	0	0	28	28	0	32	bitti	5	21	2
+arjantin-cumhuriyeti	29	4	25	-	0	0	0	25	25	0	26	bitti	8	7	10
+bolivya-cumhuriyeti	25	1	24	-	0	0	0	24	24	0	24	bitti	11	3	10
+brezilya-imparatorlugu	24	0	24	-	0	0	0	24	24	0	24	az kaldi	7	9	8
+meksika	56	7	49	-	0	0	27	22	22	0	23	yarim	8	5	9
+brezilya-cumhuriyeti	23	3	20	-	0	0	0	20	20	0	20	az kaldi	8	0	12
+bosna-kralligi	20	1	19	-	0	0	0	19	19	0	28	bitti	6	13	0
+portekiz-brezilyasi	35	11	24	-	0	0	5	19	19	0	29	bitti	8	9	2
+estonya	21	2	19	-	0	0	1	18	18	0	19	yarim	6	1	11
+portekiz	169	142	27	KASA 107, EMRELIC 16	0	0	10	17	17	0	140	az kaldi	9	2	6
+hicaz-kralligi	20	3	17	-	0	0	1	16	16	0	18	az kaldi	6	2	8
+kanada	23	7	16	-	0	0	0	16	16	0	22	bitti	8	5	3
+misir-kralligi	15	0	15	-	0	0	0	15	15	0	15	bitti	2	0	13
+uruguay-cumhuriyeti	17	2	15	-	0	0	0	15	15	0	17	bitti	1	1	13
+arnavutluk-osmanli	14	0	14	-	0	0	0	14	14	0	17	bitti	0	6	8
+lubnan-emirligi	15	0	15	-	0	0	1	14	14	0	15	bitti	0	0	14
+afganistan	26	13	13	-	0	0	0	13	13	0	19	yarim	4	0	9
+banglades	13	0	13	-	0	0	0	13	13	0	13	bitti	0	0	13
+ingiliz-sudani	19	6	13	-	0	0	0	13	13	0	19	az kaldi	4	0	9
+filistin-mandasi	12	0	12	-	0	0	0	12	12	0	13	az kaldi	4	0	8
+funj	15	3	12	-	0	0	0	12	12	0	13	az kaldi	3	3	6
+irak-kralligi	14	1	13	-	0	1	0	12	12	0	13	az kaldi	0	0	12
+israil-devleti	12	0	12	-	0	0	0	12	12	0	12	bitti	0	0	12
+kolombiya-cumhuriyeti	13	1	12	-	0	0	0	12	12	0	12	bitti	5	0	7
+nijerya	12	0	12	-	0	0	0	12	12	0	13	bitti	0	0	12
+suud-birinci	18	6	12	-	0	0	0	12	12	0	12	yarim	7	1	4
+misir-sultanligi	13	2	11	-	0	0	0	11	11	0	15	bitti	3	1	7
+tanzanya	12	0	12	-	0	1	0	11	11	0	12	az kaldi	0	0	11
+turk-misir-sudani	12	1	11	-	0	0	0	11	11	0	12	bitti	0	0	11
+arnavutluk-iskenderbey	14	4	10	-	0	0	0	10	10	0	24	bitti	1	5	4
+darfur	12	2	10	-	0	0	0	10	10	0	12	az kaldi	3	4	3
+filistin-devleti	11	0	11	-	0	0	1	10	10	0	16	bitti	0	0	10
+harfusogullari	10	0	10	-	0	0	0	10	10	0	10	bitti	0	0	10
+ingiliz-seylan	11	1	10	-	0	0	0	10	10	0	12	bitti	1	0	9
+kesiri-sultanligi	12	1	11	-	0	1	0	10	10	0	10	az kaldi	2	0	8
+lubnan-cumhuriyeti	10	0	10	-	0	0	0	10	10	0	12	bitti	0	0	10
+merina	13	3	10	UMIT 1	0	0	0	10	10	0	11	yarim	6	2	2
+pakistan	13	0	13	-	0	1	2	10	10	0	13	bitti	0	0	10
+bulgar-carligi	16	7	9	-	0	0	0	9	9	0	16	yarim	4	2	3
+irak-cumhuriyeti	9	0	9	-	0	0	0	9	9	0	18	bitti	0	0	9
+iskenderun-sancagi-ozel-idare	9	0	9	-	0	0	0	9	9	0	9	bitti	0	0	9
+portekiz-gine	9	0	9	-	0	0	0	9	9	0	9	bitti	1	0	8
+sammar	10	1	9	-	0	0	0	9	9	0	9	yarim	5	0	4
+ukrayna-devleti-1918	10	1	9	-	0	0	0	9	9	0	11	az kaldi	6	1	2
+umman-zengibar	18	8	10	-	0	0	1	9	9	0	17	bitti	4	0	5
+yemen-cumhuriyeti	9	0	9	-	0	0	0	9	9	0	10	bitti	0	0	9
+asanti	14	3	11	-	0	0	3	8	8	0	12	bitti	1	1	6
+bosna-isgal	11	3	8	-	0	0	0	8	8	0	14	bitti	1	2	5
+fas-krallik	10	0	10	-	0	0	2	8	8	0	10	az kaldi	0	0	8
+guney-yemen	8	0	8	-	0	0	0	8	8	0	9	bitti	0	0	8
+katar	9	0	9	-	0	0	1	8	8	0	9	bitti	0	1	7
+kongo-kinsasa	8	0	8	-	0	0	0	8	8	0	9	bitti	0	0	8
+kuveyt	8	0	8	-	0	0	0	8	8	0	9	az kaldi	0	0	8
+misir-cumhuriyeti	8	0	8	-	0	0	0	8	8	0	9	bitti	0	0	8
+suriye-cumhuriyeti-1946	8	0	8	-	0	0	0	8	8	0	9	bitti	0	0	8
+suriye-lubnan-mandasi	8	0	8	-	0	0	0	8	8	0	10	az kaldi	3	0	5
+yemen-arap-cumhuriyeti	8	0	8	-	0	0	0	8	8	0	9	bitti	0	0	8
+alevi-devleti-lazkiye	7	0	7	-	0	0	0	7	7	0	7	bitti	0	0	7
+astarhan	8	0	8	-	0	0	1	7	7	0	9	bitti	1	2	4
+cagatay	8	1	7	-	0	0	0	7	7	0	8	yarim	3	1	3
+cebel-durzi-devleti	7	0	7	-	0	0	0	7	7	0	7	yarim	1	0	6
+italya	93	80	13	EMRELIC 72, KASA 21	0	3	3	7	7	0	85	yarim	7	0	0
+italyan-libya	7	0	7	-	0	0	0	7	7	0	7	bitti	2	0	5
+libya-krallik	7	0	7	-	0	0	0	7	7	0	8	bitti	0	0	7
+misir-suriye-idaresi	9	0	9	-	0	1	1	7	7	0	9	az kaldi	2	0	5
+oeta-bati-fransiz	7	0	7	-	0	0	0	7	7	0	7	bitti	0	0	7
+oeta-guney	7	0	7	-	0	0	0	7	7	0	7	bitti	0	0	7
+siyera-leon	7	0	7	-	0	0	0	7	7	0	7	bitti	0	0	7
+sri-lanka	7	0	7	-	0	0	0	7	7	0	9	bitti	0	0	7
+benihalid	7	1	6	-	0	0	0	6	6	0	14	bitti	3	2	1
+campa	6	0	6	-	0	0	0	6	6	0	8	bitti	2	1	3
+celili-musul	6	0	6	-	0	0	0	6	6	0	6	bitti	0	0	6
+dahomey	12	4	8	UMIT 2, ELENEN 1	0	0	2	6	6	0	10	yarim	1	0	5
+danimarka	84	67	17	KASA 43	0	0	11	6	6	0	61	yarim	0	0	6
+don-kazak	6	0	6	-	0	0	0	6	6	0	6	bitti	0	0	6
+futa-callon	8	0	8	-	0	1	1	6	6	0	7	yarim	2	0	4
+gambiya	6	0	6	-	0	0	0	6	6	0	6	bitti	0	0	6
+kuayti-sultanligi	8	0	8	-	0	2	0	6	6	0	7	yarim	1	0	5
+libya-fransiz-fizan	6	0	6	-	0	0	0	6	6	0	6	bitti	0	0	6
+libya-ingiliz-askeri-idaresi	7	0	7	-	0	1	0	6	6	0	7	yarim	0	0	6
+misir-arap-cumhuriyeti	6	0	6	-	0	0	0	6	6	0	8	bitti	0	0	6
+mozambik	7	0	7	-	0	0	1	6	6	0	9	bitti	0	0	6
+sani-emirligi	7	1	6	-	0	0	0	6	6	0	7	bitti	0	1	5
+tahiri	9	3	6	-	0	0	0	6	6	0	9	az kaldi	0	0	6
+yeni-fransa	8	2	6	-	0	0	0	6	6	0	8	bitti	2	0	4
+alman-kamerun	15	3	12	UMIT 1	0	4	3	5	5	0	6	yarim	4	0	1
+altinorda	22	16	6	EMRELIC 15	0	0	1	5	5	0	22	yarim	5	0	0
+buyuk-lubnan-devleti	6	0	6	-	0	0	1	5	5	0	6	yarim	1	0	4
+cebri	5	0	5	-	0	0	0	5	5	0	5	bitti	1	0	4
+fas-ispanyol-himayesi	7	1	6	-	0	1	0	5	5	0	9	bitti	0	0	5
+fransiz-cinhindi	17	11	6	UMIT 7, ELENEN 1	0	0	1	5	5	0	19	az kaldi	5	0	0
+fransiz-misir-seferi	5	0	5	-	0	0	0	5	5	0	5	bitti	0	1	4
+gine-bissau	5	0	5	-	0	0	0	5	5	0	5	bitti	0	0	5
+hindistan-cumhuriyeti	9	0	9	-	0	4	0	5	5	0	11	bitti	0	0	5
+liberya	12	4	8	-	0	0	3	5	5	0	11	yarim	0	0	5
+misir-gazze-idaresi	5	0	5	-	0	0	0	5	5	0	6	bitti	0	0	5
+ozbekistan	5	0	5	-	0	0	0	5	5	0	5	yarim	0	0	5
+suriye-arap-kralligi	6	1	5	-	0	0	0	5	5	0	6	yarim	2	0	3
+suudi-arabistan	7	0	7	-	0	0	2	5	5	0	7	bitti	0	0	5
+angola	4	0	4	-	0	0	0	4	4	0	6	bitti	0	0	4
+arap-birligi-irak-urdun	4	0	4	-	0	0	0	4	4	0	4	bitti	0	0	4
+buhara-halk-cumhuriyeti	8	1	7	-	0	0	3	4	4	0	5	yarim	0	0	4
+cebel-i-lubnan-mutasarrifligi	11	0	11	-	0	0	7	4	4	0	11	bitti	0	0	4
+dogu-turkistan-cumhuriyeti-gulca	5	0	5	-	0	1	0	4	4	0	4	yarim	0	0	4
+kirgizistan	4	0	4	-	0	0	0	4	4	0	4	yarim	0	0	4
+lubnan-kaymakamliklari	5	0	5	-	0	0	1	4	4	0	5	bitti	1	0	3
+mekke-serifligi	6	2	4	-	0	0	0	4	4	0	6	bitti	0	0	4
+nogay	27	23	4	EMRELIC 18	0	0	0	4	4	0	23	bitti	4	0	0
+oyo-imparatorlugu	5	1	4	-	0	0	0	4	4	0	5	bitti	1	0	3
+sabah-emirligi	4	0	4	-	0	0	0	4	4	0	4	bitti	0	0	4
+sarawak-brooke	8	4	4	UMIT 3, ELENEN 1	0	0	0	4	4	0	9	bitti	4	0	0
+suriye-arap-cumhuriyeti	4	0	4	-	0	0	0	4	4	0	10	bitti	0	0	4
+tancur-maratha	4	0	4	-	0	0	0	4	4	0	4	bitti	0	0	4
+umman-ic-imamlik	4	0	4	-	0	0	0	4	4	0	5	bitti	1	0	3
+urdun-hasimi-krallik	4	0	4	-	0	0	0	4	4	0	4	bitti	0	0	4
+zimbabve	5	0	5	-	0	0	1	4	4	0	9	yarim	0	0	4
+aden-kolonisi	4	0	4	-	0	1	0	3	3	0	5	bitti	0	0	3
+alman-togo	11	6	5	-	0	2	0	3	3	0	10	yarim	0	0	3
+berar	4	0	4	-	0	0	1	3	3	0	5	bitti	0	0	3
+birlesik-arap-cumhuriyeti	3	0	3	-	0	0	0	3	3	0	4	bitti	0	0	3
+birlesik-arap-devletleri	3	0	3	-	0	0	0	3	3	0	3	bitti	0	0	3
+birlesik-arap-emirlikleri	3	0	3	-	0	0	0	3	3	0	5	bitti	0	0	3
+gurcistan	25	22	3	EMRELIC 16	0	0	0	3	3	0	19	yarim	0	0	3
+nebhani	3	0	3	-	0	0	0	3	3	0	3	bitti	0	0	3
+ogedey-ulusu	3	0	3	-	0	0	0	3	3	0	3	bitti	1	0	2
+rozvi	5	2	3	-	0	0	0	3	3	0	6	bitti	0	0	3
+siyam-chakri	27	21	6	UMIT 8, ELENEN 6	0	2	1	3	3	0	19	yarim	3	0	0
+sudan-cumhuriyeti	5	0	5	-	0	1	1	3	3	0	4	yarim	0	0	3
+urdun-emirligi	3	0	3	-	0	0	0	3	3	0	5	bitti	0	0	3
+belarus-halk-cumhuriyeti	3	0	3	-	0	1	0	2	2	0	2	yarim	0	0	2
+celayirli	34	32	2	EMRELIC 30, MAC 30	0	0	0	2	2	0	34	az kaldi	2	0	0
+demak	7	5	2	UMIT 4	0	0	0	2	2	0	6	yarim	2	0	0
+ekvador-cumhuriyeti	9	7	2	EMRELIC 7	0	0	0	2	2	0	9	az kaldi	1	0	1
+erdel	38	35	3	MAC 34	0	0	1	2	2	0	39	bitti	0	2	0
+fas-fransiz-himayesi	6	1	5	yürüyor:EMRELIC 2, ELENEN 1	2	0	1	2	2	0	7	bitti	0	0	2
+futa-toro	4	2	2	-	0	0	0	2	2	0	4	bitti	0	0	2
+ilhanli	80	76	4	EMRELIC 75, MAC 75	0	0	2	2	2	0	83	az kaldi	0	1	1
+ispanyol-kuba	12	9	3	EMRELIC 9	0	1	0	2	2	0	11	yarim	0	0	2
+le-hanedani	11	8	3	UMIT 3, ELENEN 1	0	0	1	2	2	0	10	az kaldi	2	0	0
+libya-cumhuriyet-cemahiriye	2	0	2	-	0	0	0	2	2	0	5	bitti	0	0	2
+nebhani-umman	3	1	2	-	0	0	0	2	2	0	3	yarim	1	0	1
+nguyen-hanedani	7	5	2	UMIT 4	0	0	0	2	2	0	7	yarim	2	0	0
+sirp-despotlugu	18	11	7	MAC 9	0	0	5	2	2	0	14	yarim	2	0	0
+adal	35	33	2	MAC 33	0	0	1	1	1	0	39	az kaldi	1	0	0
+angkor-kmer	4	3	1	UMIT 3	0	0	0	1	1	0	4	yarim	1	0	0
+ayutthaya	11	8	3	UMIT 4, ELENEN 1	0	0	2	1	1	0	8	yarim	1	0	0
+banten-sultanligi	11	10	1	UMIT 9	0	0	0	1	1	0	11	az kaldi	1	0	0
+bogdan	46	44	2	MAC 41	0	0	1	1	1	0	41	bitti	1	0	0
+cezayir-ocagi	44	41	3	MAC 39	0	0	2	1	1	0	45	bitti	1	0	0
+dominik-cumhuriyeti	13	12	1	EMRELIC 12	0	0	0	1	1	0	13	az kaldi	1	0	0
+filipin-malolos-cumhuriyeti	6	5	1	UMIT 4, ELENEN 1	0	0	0	1	1	0	6	yarim	1	0	0
+galzay	15	14	1	MAC 13	0	0	0	1	1	0	15	az kaldi	1	0	0
+habesistan	126	121	5	MAC 117	0	0	4	1	1	0	134	az kaldi	1	0	0
+haiti	12	9	3	EMRELIC 9	0	1	1	1	1	0	12	yarim	1	0	0
+hollanda-guyanasi	16	11	5	EMRELIC 11	0	0	4	1	1	0	14	az kaldi	1	0	0
+ingiliz-guyanasi	15	12	3	EMRELIC 11	0	2	0	1	1	0	13	yarim	1	0	0
+ingiliz-malaya	12	10	2	UMIT 8	0	0	1	1	1	0	7	bitti	1	0	0
+kazan	34	31	3	EMRELIC 31	0	0	2	1	1	0	49	az kaldi	1	0	0
+kirim	10	9	1	EMRELIC 8, MAC 8	0	0	0	1	1	0	13	az kaldi	0	0	1
+kuzey-borneo	5	3	2	UMIT 2, ELENEN 1	0	1	0	1	1	0	6	yarim	1	0	0
+lan-na	7	6	1	UMIT 3, ELENEN 1	0	0	0	1	1	0	6	yarim	1	0	0
+maya-sehir-devletleri	6	4	2	EMRELIC 4	0	0	1	1	1	0	6	bitti	1	0	0
+memluk	207	204	3	MAC 184	0	0	2	1	1	0	194	az kaldi	1	0	0
+milano-dukaligi	48	39	9	KASA 32, EMRELIC 31	0	0	8	1	1	0	41	az kaldi	1	0	0
+nguyen-beyligi	12	11	1	UMIT 10, ELENEN 1	0	0	0	1	1	0	8	bitti	1	0	0
+palembang-sultanligi	6	5	1	UMIT 5	0	0	0	1	1	0	5	bitti	1	0	0
+panama-cumhuriyeti	12	11	1	EMRELIC 10	0	0	0	1	1	0	11	az kaldi	0	0	1
+sao-tome-ve-principe	1	0	1	-	0	0	0	1	1	0	1	bitti	0	0	1
+somali	35	34	1	MAC 30	0	0	0	1	1	0	34	bitti	1	0	0
+sulu-sultanligi	8	7	1	UMIT 5, ELENEN 2	0	0	0	1	1	0	7	bitti	1	0	0
+ternate-sultanligi	10	9	1	UMIT 5, ELENEN 2	0	0	0	1	1	0	10	bitti	1	0	0
+trinidad-tobago-ingiliz	8	6	2	EMRELIC 6	0	1	0	1	1	0	8	yarim	0	0	1
+usfuri	1	0	1	-	0	0	0	1	1	0	1	yarim	0	0	1
+venezuela-cumhuriyeti	23	22	1	EMRELIC 22	0	0	0	1	1	0	23	bitti	1	0	0
+zend	20	19	1	EMRELIC 18, MAC 18	0	0	0	1	1	0	21	bitti	0	1	0
+abd-ordu-askeri-hukumeti-kore	11	11	0	HAVVA 9, ELENEN 2, KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+abdulkadir	16	14	2	HAVVA 14	0	0	2	0	0	0	0	hic	0	0	0
+abenaki	8	6	2	HAVVA 6	0	2	0	0	0	0	0	hic	0	0	0
+abhazya-prensligi	10	8	2	KASA 8	0	0	2	0	0	0	0	hic	0	0	0
+ace-sultanligi	7	7	0	UMIT 5, ELENEN 2	0	0	0	0	0	0	7	yarim	0	0	0
+adamava	8	7	1	HAVVA 7, UMIT 6, ELENEN 1	0	1	0	0	0	0	0	hic	0	0	0
+adar	3	2	1	UMIT 2, HAVVA 2	0	1	0	0	0	0	0	hic	0	0	0
+afar-issa-fransiz-bolgesi	8	5	3	UMIT 3, ELENEN 2	0	3	0	0	0	0	0	hic	0	0	0
+afrasiyabiler	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+ahiler	4	4	0	EMRELIC 4	0	0	0	0	0	0	0	hic	0	0	0
+ahmednagar	9	8	1	HAVVA 5	0	0	1	0	0	0	4	yarim	0	0	0
+ahom	19	16	3	HAVVA 12	0	0	3	0	0	0	0	hic	0	0	0
+aiz	6	5	1	HAVVA 4	0	0	1	0	0	0	0	hic	0	0	0
+akitanya-dukaligi	7	6	1	KASA 6	0	0	1	0	0	0	0	hic	0	0	0
+akkoyunlu	26	24	2	EMRELIC 20, MAC 19	0	0	2	0	0	0	19	az kaldi	0	0	0
+akwamu	3	1	2	UMIT 1, HAVVA 1	0	0	2	0	0	0	0	hic	0	0	0
+alaiye	7	7	0	EMRELIC 7	0	0	0	0	0	0	0	hic	0	0	0
+alessandria-komunu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+aleut	7	5	2	HAVVA 5	0	0	2	0	0	0	0	hic	0	0	0
+alman-guneybati-afrikasi	15	9	6	UMIT 6, HAVVA 6, ELENEN 2	0	6	0	0	0	0	0	hic	0	0	0
+alman-isgali-karadag	5	1	4	HAVVA 1	0	4	0	0	0	0	0	hic	0	0	0
+alman-konfederasyonu	24	24	0	KASA 24	0	0	0	0	0	0	0	hic	0	0	0
+almanya	389	355	34	KASA 176, EMRELIC 168	0	0	34	0	0	0	173	yarim	0	0	0
+almanya-birlesik	7	7	0	KASA 7	0	0	0	0	0	0	0	hic	0	0	0
+almanya-demokratik-cumhuriyeti	12	12	0	KASA 12	0	0	0	0	0	0	0	hic	0	0	0
+almanya-federal-cumhuriyeti-bati	10	10	0	KASA 10	0	0	0	0	0	0	0	hic	0	0	0
+almanya-muttefik-isgali	6	5	1	KASA 5	0	1	0	0	0	0	0	hic	0	0	0
+alutiiq	4	2	2	HAVVA 2	0	1	1	0	0	0	0	hic	0	0	0
+amasya-emirligi	3	0	3	-	0	0	3	0	0	0	-	-	0	0	0
+ambrosian-cumhuriyeti	2	0	2	-	0	0	2	0	0	0	-	-	0	0	0
+amerikan-filipinleri	5	5	0	UMIT 5	0	0	0	0	0	0	5	yarim	0	0	0
+amerikan-samoasi	4	3	1	HAVVA 3, yürüyor:HAVVA 1	1	0	0	0	0	0	0	hic	0	0	0
+ammarogullari	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+ancona-cumhuriyeti	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+andorra	13	13	0	HAVVA 13	0	0	0	0	0	0	0	hic	0	0	0
+anglo-korsika-krallik	6	4	2	KASA 4	0	1	1	0	0	0	0	hic	0	0	0
+angola-gecis-hukumeti	5	5	0	UMIT 5	0	0	0	0	0	0	0	hic	0	0	0
+angola-unita-fnla	4	4	0	ELENEN 2, UMIT 2	0	0	0	0	0	0	0	hic	0	0	0
+anhalt-dukaligi	9	4	5	KASA 4	0	2	3	0	0	0	0	hic	0	0	0
+antandroy	10	3	7	UMIT 3, HAVVA 3	0	7	0	0	0	0	0	hic	0	0	0
+antemoro	9	6	3	UMIT 5, HAVVA 4	0	3	0	0	0	0	0	hic	0	0	0
+antigua-barbuda	9	7	2	EMRELIC 7	0	2	0	0	0	0	8	yarim	0	0	0
+apaci-ovalar	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+aquileia-patrikligi	6	4	2	KASA 3	0	0	2	0	0	0	0	hic	0	0	0
+arakan	8	7	1	UMIT 4, ELENEN 1	0	0	1	0	0	0	5	yarim	0	0	0
+arap-cumhuriyetleri-federasyonu	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+arborea	4	4	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+argun	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+arma	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+arnavutluk-alman-himayesi	3	0	3	-	0	1	2	0	0	0	0	hic	0	0	0
+arnavutluk-cumhuriyeti	12	12	0	HAVVA 12	0	0	0	0	0	0	0	hic	0	0	0
+arnavutluk-halk-cumhuriyeti	10	6	4	HAVVA 6	0	0	4	0	0	0	0	hic	0	0	0
+arnavutluk-italyan-koruma	10	10	0	HAVVA 10	0	0	0	0	0	0	0	hic	0	0	0
+aro-konfederasyonu	4	4	0	HAVVA 4, UMIT 3, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+artuklu	12	12	0	EMRELIC 12	0	0	0	0	0	0	0	hic	0	0	0
+arua	10	8	2	HAVVA 8	0	2	0	0	0	0	0	hic	0	0	0
+aruba-ozerk	6	5	1	EMRELIC 5	0	1	0	0	0	0	5	yarim	0	0	0
+arvanid-sancagi	11	10	1	HAVVA 7	0	0	1	0	0	0	0	hic	0	0	0
+asti-komunu	1	1	0	-	0	0	0	0	0	0	0	hic	0	0	0
+ata-pueblo	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+augsburg-imparatorluk-sehri	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+avad	9	7	2	HAVVA 7	0	0	2	0	0	0	0	hic	0	0	0
+avar-hanligi	1	1	0	-	0	0	0	0	0	0	-	-	0	0	0
+avignon-venaissin	10	3	7	KASA 3	0	1	6	0	0	0	0	hic	0	0	0
+avustralya	15	14	1	HAVVA 13, yürüyor:HAVVA 1, KASA 1	1	0	0	0	0	0	0	hic	0	0	0
+avusturya-cumhuriyet	15	15	0	KASA 14	0	0	0	0	0	0	0	hic	0	0	0
+avusturya-hollandasi	30	11	19	KASA 5	0	2	17	0	0	0	0	hic	0	0	0
+avusturya-ikinci-cumhuriyet	6	6	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+aydin	34	34	0	EMRELIC 34	0	0	0	0	0	0	36	bitti	0	0	0
+aymara-senyorlukler	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+azcapotzalco-tepanek	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+azerbaycan-demokratik-cumhuriyeti	16	14	2	KASA 14	0	0	2	0	0	0	0	hic	0	0	0
+azerbaycan-milli-hukumeti	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+aztek-imparatorlugu	7	7	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+azuchi-momoyama	19	16	3	KASA 15, ELENEN 7	0	0	3	0	0	0	6	yarim	0	0	0
+baban-emirligi	11	10	1	HAVVA 10	0	0	1	0	0	0	0	hic	0	0	0
+babur-imparatorlugu	124	109	15	HAVVA 105	0	0	15	0	0	0	11	yarim	0	0	0
+babur-kabil	9	8	1	HAVVA 8	0	0	1	0	0	0	3	yarim	0	0	0
+baden	13	13	0	EMRELIC 10, KASA 3	0	0	0	0	0	0	10	yarim	0	0	0
+badusbani	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+bagdat-memlukleri	8	7	1	HAVVA 6	0	0	1	0	0	0	0	hic	0	0	0
+bagirmi	3	3	0	HAVVA 3, UMIT 2, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+bahama-ingiliz	7	1	6	EMRELIC 1	0	5	1	0	0	0	1	yarim	0	0	0
+bahamalar	5	4	1	EMRELIC 4	0	0	1	0	0	0	5	yarim	0	0	0
+bahavelpur	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+baku-hanligi	7	6	1	KASA 6	0	0	1	0	0	0	0	hic	0	0	0
+bali-kralliklari-pejeng	2	2	0	UMIT 2	0	0	0	0	0	0	0	hic	0	0	0
+bali-warmadewa	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+bambara	11	8	3	ELENEN 6, HAVVA 5, UMIT 1	0	0	3	0	0	0	0	hic	0	0	0
+bamum	6	4	2	HAVVA 4, UMIT 3	0	1	1	0	0	0	0	hic	0	0	0
+banda-adalari	4	4	0	UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+banda-gbaya	7	7	0	UMIT 7, HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+barbados	7	5	2	EMRELIC 5	0	1	1	0	0	0	6	yarim	0	0	0
+baroda	10	4	6	HAVVA 4	0	6	0	0	0	0	0	hic	0	0	0
+basuto	5	5	0	UMIT 5, HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+basutoland	6	5	1	HAVVA 5, UMIT 4	0	1	0	0	0	0	0	hic	0	0	0
+batav-cumhuriyeti	25	23	2	KASA 17	0	0	2	0	0	0	0	hic	0	0	0
+bate	3	1	2	UMIT 1, HAVVA 1	0	0	2	0	0	0	0	hic	0	0	0
+bati-avustralya	5	5	0	KASA 5	0	0	0	0	0	0	0	hic	0	0	0
+bati-col-aborijin	1	1	0	-	0	0	0	0	0	0	0	hic	0	0	0
+bati-hint-federasyonu	6	5	1	EMRELIC 5	0	0	1	0	0	0	8	bitti	0	0	0
+bavyera	30	25	5	EMRELIC 21, KASA 4	0	0	5	0	0	0	21	yarim	0	0	0
+bavyera-konsey-cumhuriyeti	5	3	2	KASA 3	0	1	1	0	0	0	0	hic	0	0	0
+bedahsan-mirligi	1	0	1	-	0	0	1	0	0	0	-	-	0	0	0
+behmeni	12	12	0	HAVVA 12	0	0	0	0	0	0	6	yarim	0	0	0
+belcika-kongo	10	6	4	MAC 5, HAVVA 1	0	3	1	0	0	0	6	yarim	0	0	0
+belize	9	9	0	EMRELIC 9	0	0	0	0	0	0	10	bitti	0	0	0
+beloozero-knezligi	5	2	3	KASA 2	0	2	1	0	0	0	0	hic	0	0	0
+bemba	9	7	2	UMIT 7, HAVVA 7	0	2	0	0	0	0	0	hic	0	0	0
+bengal-nevabligi	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+bengal-sultanligi	12	12	0	HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+beothuk	8	6	2	HAVVA 6	0	1	1	0	0	0	0	hic	0	0	0
+berabis	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+berg-buyuk-dukaligi	10	10	0	KASA 10	0	0	0	0	0	0	0	hic	0	0	0
+bergamo-komunu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+berlin-bati	5	5	0	KASA 5	0	0	0	0	0	0	0	hic	0	0	0
+bern-cumhuriyeti	6	5	1	KASA 5	0	0	1	0	0	0	0	hic	0	0	0
+betsileo	5	3	2	UMIT 3, HAVVA 3	0	2	0	0	0	0	0	hic	0	0	0
+betsimisaraka	7	3	4	UMIT 3, HAVVA 3	0	3	1	0	0	0	0	hic	0	0	0
+bharatpur-cat	5	4	1	HAVVA 4	0	1	0	0	0	0	0	hic	0	0	0
+bhopal	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+bhopal-eyaleti-1949	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+bhutan	9	8	1	HAVVA 8	0	0	1	0	0	0	0	hic	0	0	0
+biafra	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+bicapur	16	15	1	HAVVA 10	0	0	1	0	0	0	6	yarim	0	0	0
+bidar	6	6	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+bima-sultanligi	8	5	3	UMIT 4	0	0	3	0	0	0	0	hic	0	0	0
+bingazi-emirligi	7	1	6	yürüyor:EMRELIC 5, ELENEN 1	5	1	0	0	0	0	6	yarim	0	0	0
+birlesik-iyon-adalari	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+birom-plato	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+bohemya	27	27	0	KASA 27	0	0	0	0	0	0	0	hic	0	0	0
+bohemya-moravya-protektorasi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+bohtan-emirligi	7	7	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+bologna-komunu	6	2	4	KASA 2	0	0	4	0	0	0	0	hic	0	0	0
+bonacolsi	11	7	4	KASA 7	0	0	4	0	0	0	0	hic	0	0	0
+bono-manso	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+bophuthatswana	4	0	4	-	0	4	0	0	0	0	0	hic	0	0	0
+borgu	5	4	1	HAVVA 4, UMIT 3, ELENEN 1	0	1	0	0	0	0	0	hic	0	0	0
+bosna-hersek	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+bosna-sirp-cumhuriyeti	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+botsvana	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+brabant-dukaligi	10	6	4	KASA 4	0	1	3	0	0	0	0	hic	0	0	0
+brandenburg-markgrafligi	2	1	1	-	0	0	1	0	0	0	0	hic	0	0	0
+brandenburg-prusya	17	17	0	KASA 17	0	0	0	0	0	0	0	hic	0	0	0
+braunschweig-luneburg-dukaligi	2	1	1	KASA 1	0	0	1	0	0	0	0	hic	0	0	0
+bremen-sehri	10	9	1	KASA 9	0	1	0	0	0	0	0	hic	0	0	0
+brescia-komunu	2	2	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+bretanya	17	10	7	KASA 9	0	0	7	0	0	0	0	hic	0	0	0
+brixen-piskoposlugu	7	5	2	KASA 5	0	0	2	0	0	0	0	hic	0	0	0
+budjak-ordasi	8	2	6	KASA 2	0	0	6	0	0	0	8	bitti	0	0	0
+buganda	30	27	3	HAVVA 22, ELENEN 16, UMIT 6	0	0	3	0	0	0	0	hic	0	0	0
+bulgaristan-cumhuriyeti	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+bulgaristan-halk	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+buna	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+bundela-orcha	5	3	2	HAVVA 3	0	1	1	0	0	0	0	hic	0	0	0
+bundu	8	8	0	HAVVA 8, UMIT 6, ELENEN 2	0	0	0	0	0	0	0	hic	0	0	0
+bunyoro	10	10	0	HAVVA 8, UMIT 4, ELENEN 2	0	0	0	0	0	0	0	hic	0	0	0
+burgonya	42	34	8	KASA 17	0	0	8	0	0	0	0	hic	0	0	0
+burhaneddin	14	12	2	EMRELIC 11	0	0	2	0	0	0	11	bitti	0	0	0
+burundi	4	4	0	HAVVA 4, UMIT 3	0	0	0	0	0	0	0	hic	0	0	0
+burundi-cumhuriyeti	5	2	3	HAVVA 2	0	0	3	0	0	0	0	hic	0	0	0
+burundi-krallik	5	4	1	HAVVA 3, ELENEN 1	0	1	0	0	0	0	0	hic	0	0	0
+buton	7	7	0	UMIT 7	0	0	0	0	0	0	0	hic	0	0	0
+buyuk-polonya-dukaligi	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+cabo-juby-ispanyol	7	0	7	yürüyor:EMRELIC 7	7	0	0	0	0	0	0	hic	0	0	0
+cad	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+cad-gunt	8	8	0	HAVVA 6, ELENEN 2	0	0	0	0	0	0	0	hic	0	0	0
+cahokia	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+cammu-kesmir	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+candar	9	9	0	EMRELIC 9	0	0	0	0	0	0	5	yarim	0	0	0
+cape-hollanda	9	8	1	UMIT 8, HAVVA 8	0	1	0	0	0	0	0	hic	0	0	0
+cape-ingiliz	9	7	2	HAVVA 7, ELENEN 4, UMIT 3	0	2	0	0	0	0	0	hic	0	0	0
+carnaro-naiplik	6	5	1	HAVVA 4	0	1	0	0	0	0	0	hic	0	0	0
+carrara	10	8	2	KASA 6	0	0	2	0	0	0	0	hic	0	0	0
+caulukya	2	2	0	-	0	0	0	0	0	0	0	hic	0	0	0
+cavnpur-sultanligi	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic	0	0	0
+cebelitarik-ingiliz	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+cebu-racaligi	4	4	0	UMIT 2, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+cekoslovakya	27	27	0	KASA 26	0	0	0	0	0	0	0	hic	0	0	0
+cekya	3	3	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+cemisgezek-beyligi	4	4	0	EMRELIC 4	0	0	0	0	0	0	0	hic	0	0	0
+cenevre-cumhuriyeti	4	4	0	KASA 4	0	0	0	0	0	0	0	hic	0	0	0
+cenova-1814	3	0	3	-	0	0	3	0	0	0	-	-	0	0	0
+cenub-i-garbi-kafkas	8	7	1	KASA 7	0	0	1	0	0	0	0	hic	0	0	0
+cerkez	26	26	0	KASA 23	0	0	0	0	0	0	19	yarim	0	0	0
+cezayir	7	0	7	yürüyor:EMRELIC 7	7	0	0	0	0	0	7	bitti	0	0	0
+cezayir-fransiz	32	30	2	MAC 28, ELENEN 1	0	0	2	0	0	0	33	bitti	0	0	0
+cezayir-gpra	5	4	1	MAC 4	0	1	0	0	0	0	4	yarim	0	0	0
+chalandritsa-baronluk	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+chamba	14	14	0	HAVVA 14	0	0	0	0	0	0	0	hic	0	0	0
+chamorro	17	12	5	HAVVA 12, yürüyor:HAVVA 5, KASA 1	5	0	0	0	0	0	0	hic	0	0	0
+champagne-kontlugu	2	2	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+champasak-krallik	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+charrua	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+chimu-krallik	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+chincha	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+choctaw	10	10	0	HAVVA 10	0	0	0	0	0	0	0	hic	0	0	0
+cholula	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+chutiya	3	3	0	-	0	0	0	0	0	0	0	hic	0	0	0
+chuzan-krallik	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+cibuti	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+cikasav	6	4	2	HAVVA 4	0	0	2	0	0	0	0	hic	0	0	0
+cimma-sultanligi	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+cin-halk-cumhuriyeti	11	9	2	HAVVA 8, ELENEN 1, KASA 1	0	0	2	0	0	0	15	bitti	0	0	0
+cin-sovyet-cumhuriyeti	4	3	1	HAVVA 3	0	1	0	0	0	0	5	bitti	0	0	0
+ciskei	4	0	4	-	0	4	0	0	0	0	0	hic	0	0	0
+cizre-botan	14	12	2	EMRELIC 12	0	0	2	0	0	0	0	hic	0	0	0
+cizre-emirligi	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+cobaniler	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+cobanogullari	4	4	0	EMRELIC 4	0	0	0	0	0	0	0	hic	0	0	0
+colla-krallik	4	4	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+colof	5	5	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+como-komunu	2	2	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+cremona-komunu	1	0	1	-	0	0	1	0	0	0	0	hic	0	0	0
+crnojevic-zetasi	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+cunagadh	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+dacu	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+dagbon	7	6	1	HAVVA 6, UMIT 5	0	1	0	0	0	0	0	hic	0	0	0
+dahlak-sultanligi	5	5	0	UMIT 5, HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+dahomey-benin	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+damagaram	6	3	3	UMIT 3, HAVVA 3	0	0	3	0	0	0	0	hic	0	0	0
+dan-guro	3	3	0	HAVVA 3, UMIT 2	0	0	0	0	0	0	0	hic	0	0	0
+danimarka-bati-hint	5	5	0	EMRELIC 5	0	0	0	0	0	0	6	bitti	0	0	0
+danimarka-hindistani	13	8	5	HAVVA 7	0	5	0	0	0	0	0	hic	0	0	0
+danzig-serbest-sehri-1807	4	4	0	KASA 4	0	0	0	0	0	0	0	hic	0	0	0
+darul-kuti	6	5	1	HAVVA 5, UMIT 4, ELENEN 1	0	1	0	0	0	0	0	hic	0	0	0
+dashun	18	16	2	HAVVA 16	0	0	2	0	0	0	0	hic	0	0	0
+dauphine-viennois	4	1	3	KASA 1	0	3	0	0	0	0	0	hic	0	0	0
+daxi-zhang	10	10	0	HAVVA 7, ELENEN 3, KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+dejanovic-prensligi	5	4	1	HAVVA 4	0	1	0	0	0	0	0	hic	0	0	0
+delhi-halaci	3	3	0	HAVVA 2	0	0	0	0	0	0	4	yarim	0	0	0
+delhi-ludi	7	6	1	HAVVA 5	0	0	1	0	0	0	5	yarim	0	0	0
+delhi-memluk	1	1	0	HAVVA 1	0	0	0	0	0	0	1	yarim	0	0	0
+delhi-seyyid	4	3	1	HAVVA 2	0	0	1	0	0	0	5	yarim	0	0	0
+delhi-sultanligi	49	46	3	HAVVA 45	0	0	3	0	0	0	11	yarim	0	0	0
+delhi-tugluk	10	9	1	HAVVA 9	0	0	1	0	0	0	4	yarim	0	0	0
+della-scala	14	9	5	KASA 8	0	0	5	0	0	0	0	hic	0	0	0
+demokratik-kampucya	7	6	1	UMIT 3, ELENEN 3	0	1	0	0	0	0	9	bitti	0	0	0
+dendi	5	2	3	UMIT 1, HAVVA 1	0	0	3	0	0	0	0	hic	0	0	0
+dene	13	12	1	HAVVA 11	0	1	0	0	0	0	0	hic	0	0	0
+denyanke	8	5	3	UMIT 5, HAVVA 5	0	3	0	0	0	0	0	hic	0	0	0
+derbent-hanligi	3	3	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+dervis-devleti	7	4	3	UMIT 3, HAVVA 3	0	2	1	0	0	0	0	hic	0	0	0
+deseret	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+deva-samatata	1	1	0	-	0	0	0	0	0	0	0	hic	0	0	0
+diaguita-calchaqui-konfederasyonu	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+dobruca-despotlugu	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+dogu-ganga	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+dogu-macar-kralligi	28	9	19	KASA 8	0	0	19	0	0	0	0	hic	0	0	0
+dogu-slavonya-untaes	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+dogu-sumatra-sultanliklari	6	3	3	UMIT 3	0	3	0	0	0	0	0	hic	0	0	0
+doguhebei-ozerk	4	1	3	HAVVA 1	0	3	0	0	0	0	0	hic	0	0	0
+dominika	6	4	2	EMRELIC 4	0	2	0	0	0	0	5	yarim	0	0	0
+dubrovnik	8	7	1	HAVVA 7	0	0	1	0	0	0	0	hic	0	0	0
+dukagin	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+dulkadir	46	46	0	EMRELIC 45	0	0	0	0	0	0	45	bitti	0	0	0
+ebuzabi-seyhligi	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+edo-bakufu	31	29	2	KASA 28, ELENEN 19	0	0	2	0	0	0	7	yarim	0	0	0
+ekvator-ginesi	7	5	2	HAVVA 4, ELENEN 1	0	2	0	0	0	0	0	hic	0	0	0
+el-salvador-cumhuriyeti	7	7	0	EMRELIC 7	0	0	0	0	0	0	7	bitti	0	0	0
+elsass-lothringen	7	4	3	KASA 4	0	2	1	0	0	0	0	hic	0	0	0
+empuries	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+endonezya-cumhuriyeti	4	4	0	UMIT 4	0	0	0	0	0	0	5	bitti	0	0	0
+endonezya-dogu-timor	12	12	0	UMIT 9, ELENEN 3	0	0	0	0	0	0	13	bitti	0	0	0
+eretna	12	12	0	EMRELIC 9	0	0	0	0	0	0	9	yarim	0	0	0
+eritre	6	4	2	HAVVA 3, ELENEN 1	0	0	2	0	0	0	0	hic	0	0	0
+eritre-federasyon	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+eritre-ingiliz-askeri-idaresi	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+ermenistan-demokratik-cumhuriyeti	21	20	1	KASA 19	0	0	1	0	0	0	0	hic	0	0	0
+esrefogullari	6	6	0	EMRELIC 6	0	0	0	0	0	0	0	hic	0	0	0
+etiyopya-derg	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+etiyopya-federal	3	2	1	HAVVA 2	0	0	1	0	0	0	0	hic	0	0	0
+etiyopya-gecis-hukumeti	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+etowah	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+etrurya-kralligi	1	0	1	-	0	0	1	0	0	0	-	-	0	0	0
+eve-notse	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+evfat	13	13	0	HAVVA 13, ELENEN 8, UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+eyyubi-hama	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+eyyubi-hisnikeyfa	6	6	0	EMRELIC 5	0	0	0	0	0	0	0	hic	0	0	0
+ezo-cumhuriyeti	6	6	0	HAVVA 4, ELENEN 2, KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+falkland-arjantin-isgali	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+falkland-ingiliz	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+fante	7	6	1	UMIT 5, HAVVA 5	0	1	0	0	0	0	0	hic	0	0	0
+farukiler	6	5	1	HAVVA 4	0	0	1	0	0	0	0	hic	0	0	0
+fed-malay-devletleri	4	4	0	UMIT 4	0	0	0	0	0	0	3	yarim	0	0	0
+federe-olmayan-malay-devletleri	5	5	0	UMIT 4	0	0	0	0	0	0	1	yarim	0	0	0
+ferrara	52	39	13	KASA 38	0	0	13	0	0	0	0	hic	0	0	0
+fetret-isa	5	5	0	EMRELIC 5	0	0	0	0	0	0	0	hic	0	0	0
+fetret-mehmed	7	7	0	EMRELIC 6	0	0	0	0	0	0	0	hic	0	0	0
+fetret-musa	7	7	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+fetret-suleyman	8	7	1	HAVVA 6	0	0	1	0	0	0	0	hic	0	0	0
+fezzan	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+fiji	11	2	9	HAVVA 2, KASA 2	0	9	0	0	0	0	0	hic	0	0	0
+fiji-cakobau	4	2	2	HAVVA 2	0	2	0	0	0	0	0	hic	0	0	0
+fiji-kolonisi	4	1	3	KASA 1	0	0	3	0	0	0	0	hic	0	0	0
+fildisi-sahili	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+filipin-commonwealth	8	8	0	UMIT 7, ELENEN 1	0	0	0	0	0	0	6	yarim	0	0	0
+filipin-racaliklari	4	4	0	UMIT 4	0	0	0	0	0	0	5	yarim	0	0	0
+filipinler-cumhuriyeti	3	3	0	UMIT 3	0	0	0	0	0	0	6	bitti	0	0	0
+fipa-nyakyusa	5	3	2	UMIT 3, HAVVA 3	0	0	2	0	0	0	0	hic	0	0	0
+fiume-serbest-devleti	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic	0	0	0
+flandre	14	11	3	KASA 10	0	0	3	0	0	0	0	hic	0	0	0
+floransa	24	21	3	KASA 21, EMRELIC 19	0	0	3	0	0	0	20	yarim	0	0	0
+foix-kontlugu	4	0	4	-	0	3	1	0	0	0	0	hic	0	0	0
+formosa-cumhuriyeti	10	8	2	ELENEN 4, KASA 4, HAVVA 4	0	0	2	0	0	0	0	hic	0	0	0
+franche-comte	5	3	2	KASA 1	0	0	2	0	0	0	0	hic	0	0	0
+frankfurt-serbest-sehri	7	6	1	KASA 6	0	0	1	0	0	0	0	hic	0	0	0
+fransiz-bati-afrika	9	7	2	MAC 7	0	1	1	0	0	0	8	yarim	0	0	0
+fransiz-birligi	4	4	0	HAVVA 3, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+fransiz-ekvator-afrikasi	11	5	6	MAC 5	0	3	3	0	0	0	5	yarim	0	0	0
+fransiz-hindistani	8	5	3	HAVVA 5	0	1	2	0	0	0	0	hic	0	0	0
+fransiz-kamerun-mandasi	11	10	1	HAVVA 9, ELENEN 1	0	1	0	0	0	0	0	hic	0	0	0
+fransiz-komorlari	5	5	0	HAVVA 5, UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+fransiz-somali	14	3	11	HAVVA 3	0	3	8	0	0	0	0	hic	0	0	0
+fransiz-togo	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+frizya-ozgurlugu	5	3	2	KASA 3	0	2	0	0	0	0	0	hic	0	0	0
+gabon	4	2	2	ELENEN 1, HAVVA 1	0	0	2	0	0	0	0	hic	0	0	0
+galata-pera	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+galicya-volhinya	4	4	0	EMRELIC 3, KASA 1	0	0	0	0	0	0	6	yarim	0	0	0
+gambiya-kolonisi	4	0	4	-	0	3	1	0	0	0	0	hic	0	0	0
+gambiya-mandinka	7	6	1	HAVVA 5, UMIT 4, ELENEN 2	0	0	1	0	0	0	0	hic	0	0	0
+gana	6	6	0	MAC 6	0	0	0	0	0	0	6	yarim	0	0	0
+garbi-trakya	6	5	1	HAVVA 5	0	1	0	0	0	0	0	hic	0	0	0
+gattilusio	10	8	2	HAVVA 6	0	0	2	0	0	0	0	hic	0	0	0
+gdansk-kral-sehri	6	3	3	KASA 3	0	1	2	0	0	0	0	hic	0	0	0
+gelre-dukaligi	12	7	5	KASA 3	0	3	2	0	0	0	0	hic	0	0	0
+gence-hanligi	11	9	2	KASA 9	0	0	2	0	0	0	0	hic	0	0	0
+germiyan	9	9	0	EMRELIC 8	0	0	0	0	0	0	9	bitti	0	0	0
+gilan-kiya	15	15	0	MAC 14	0	0	0	0	0	0	14	yarim	0	0	0
+gilbert-ellice-kolonisi	7	4	3	HAVVA 4, yürüyor:HAVVA 3	3	0	0	0	0	0	0	hic	0	0	0
+gine	3	3	0	HAVVA 2, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+girit-devleti	11	10	1	HAVVA 10	0	0	1	0	0	0	0	hic	0	0	0
+girit-venedik	9	6	3	HAVVA 6	0	0	3	0	0	0	0	hic	0	0	0
+glyndwr-galler	3	3	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+golkonda	9	9	0	HAVVA 7	0	0	0	0	0	0	4	yarim	0	0	0
+gond-kralliklari	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+gonja	5	5	0	UMIT 5, HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+goryeo	7	3	4	KASA 3	0	0	4	0	0	0	4	yarim	0	0	0
+gova-makassar	7	7	0	UMIT 6	0	0	0	0	0	0	5	bitti	0	0	0
+gozleroglu	2	2	0	EMRELIC 2	0	0	0	0	0	0	0	hic	0	0	0
+graubunden	5	5	0	KASA 5	0	0	0	0	0	0	0	hic	0	0	0
+grenada	5	4	1	EMRELIC 4	0	0	1	0	0	0	8	yarim	0	0	0
+grenada-devrimci-hukumet	7	4	3	EMRELIC 4	0	3	0	0	0	0	4	yarim	0	0	0
+griqua	9	7	2	HAVVA 7, UMIT 6, ELENEN 1	0	0	2	0	0	0	0	hic	0	0	0
+gronland-dan	6	5	1	HAVVA 5	0	1	0	0	0	0	0	hic	0	0	0
+guadeloupe	5	3	2	EMRELIC 3	0	0	2	0	0	0	4	yarim	0	0	0
+guanche-politileri	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+guarani-misyonlari	10	10	0	HAVVA 10	0	0	0	0	0	0	0	hic	0	0	0
+guatemala-kaptanligi	9	5	4	EMRELIC 4	0	4	0	0	0	0	5	yarim	0	0	0
+gucerat-sultanligi	17	13	4	HAVVA 10	0	0	4	0	0	0	0	hic	0	0	0
+guge	4	1	3	HAVVA 1	0	3	0	0	0	0	0	hic	0	0	0
+guhila-mevar	14	13	1	HAVVA 10	0	0	1	0	0	0	0	hic	0	0	0
+guney-afrika-birligi	16	9	7	MAC 9	0	6	1	0	0	0	13	az kaldi	0	0	0
+guney-afrika-cumhuriyeti	6	6	0	HAVVA 5, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+guney-arabistan-federasyonu	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+guney-avustralya	7	7	0	KASA 7	0	0	0	0	0	0	0	hic	0	0	0
+guney-kore	12	12	0	HAVVA 12	0	0	0	0	0	0	13	bitti	0	0	0
+guney-ming	23	10	13	KASA 10	0	0	13	0	0	0	4	yarim	0	0	0
+guney-saray-nanbokucho	4	1	3	HAVVA 1	0	2	1	0	0	0	0	hic	0	0	0
+guney-sudan-ozerk-bolge	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+guney-vietnam	6	6	0	ELENEN 3, UMIT 3	0	0	0	0	0	0	7	bitti	0	0	0
+guneybati-afrika-mandasi	10	10	0	MAC 10	0	0	0	0	0	0	12	bitti	0	0	0
+gurcistan-demokratik-cumhuriyeti	18	13	5	KASA 12	0	2	3	0	0	0	0	hic	0	0	0
+guria-prensligi	15	14	1	KASA 13	0	0	1	0	0	0	0	hic	0	0	0
+gurma	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+guyana	5	5	0	EMRELIC 5	0	0	0	0	0	0	6	bitti	0	0	0
+gvalyar	9	7	2	HAVVA 5	0	2	0	0	0	0	0	hic	0	0	0
+gwynedd	5	3	2	KASA 2	0	0	2	0	0	0	0	hic	0	0	0
+gyaaman	4	4	0	UMIT 4, HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+habsburg-hollandasi	37	29	8	KASA 13	0	1	7	0	0	0	0	hic	0	0	0
+haciemir	9	9	0	EMRELIC 9	0	0	0	0	0	0	0	hic	0	0	0
+hail-ibn-ali	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+hainaut-kontlugu	8	2	6	KASA 2	0	6	0	0	0	0	0	hic	0	0	0
+hamburg-sehri	9	7	2	KASA 7	0	1	1	0	0	0	0	hic	0	0	0
+hamid	6	6	0	EMRELIC 6	0	0	0	0	0	0	6	bitti	0	0	0
+hannover	31	23	8	EMRELIC 17, KASA 3	0	0	8	0	0	0	19	yarim	0	0	0
+hanse-birligi	8	7	1	KASA 7	0	1	0	0	0	0	0	hic	0	0	0
+hatay-devleti	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+haudenosaunee	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+hausa-sehir-devletleri	16	16	0	HAVVA 16, UMIT 5	0	0	0	0	0	0	0	hic	0	0	0
+hawaii-cumhuriyeti	3	3	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+hawaii-kralligi	13	13	0	KASA 13	0	0	0	0	0	0	0	hic	0	0	0
+hawaii-seflikleri	9	9	0	KASA 8	0	0	0	0	0	0	0	hic	0	0	0
+hayda	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic	0	0	0
+haydarabad-nizam	14	13	1	HAVVA 11	0	0	1	0	0	0	7	yarim	0	0	0
+hehe	4	3	1	UMIT 3, HAVVA 3	0	1	0	0	0	0	0	hic	0	0	0
+helvetik-cumhuriyeti	14	13	1	KASA 13	0	1	0	0	0	0	0	hic	0	0	0
+herat-emirligi	3	0	3	-	0	0	3	0	0	0	-	-	0	0	0
+herero	9	7	2	HAVVA 7, UMIT 4, ELENEN 3	0	2	0	0	0	0	0	hic	0	0	0
+hersek	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic	0	0	0
+herzeg-bosna	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic	0	0	0
+hessen-darmstadt	5	0	5	-	0	0	5	0	0	0	-	-	0	0	0
+hessen-kassel	4	0	4	-	0	0	4	0	0	0	-	-	0	0	0
+hessen-landgrafligi	8	8	0	KASA 7	0	0	0	0	0	0	0	hic	0	0	0
+hidatsa	8	8	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+hirvatistan	12	12	0	HAVVA 12	0	0	0	0	0	0	0	hic	0	0	0
+hirvatistan-bagimsiz	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+hohokam	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+hollanda-brezilyasi	11	11	0	HAVVA 10	0	0	0	0	0	0	0	hic	0	0	0
+hollanda-formosa	7	5	2	HAVVA 4	0	0	2	0	0	0	0	hic	0	0	0
+hollanda-kontlugu	5	4	1	KASA 2	0	1	0	0	0	0	0	hic	0	0	0
+hollanda-malaka	8	7	1	UMIT 6	0	0	1	0	0	0	4	yarim	0	0	0
+hollanda-seylani	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+honduras-cumhuriyeti	11	11	0	EMRELIC 11	0	0	0	0	0	0	11	bitti	0	0	0
+hong-kong-ingiliz	7	7	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+hosut	4	2	2	KASA 1	0	0	2	0	0	0	0	hic	0	0	0
+hoysala	5	5	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+ibadan	4	3	1	UMIT 3, HAVVA 3	0	0	1	0	0	0	0	hic	0	0	0
+ifat-sultanligi	6	6	0	MAC 6	0	0	0	0	0	0	11	bitti	0	0	0
+imereti	12	12	0	KASA 11	0	0	0	0	0	0	0	hic	0	0	0
+inancogullari	6	6	0	EMRELIC 6	0	0	0	0	0	0	0	hic	0	0	0
+indor	10	5	5	HAVVA 5	0	5	0	0	0	0	0	hic	0	0	0
+ingiliz-altin-kiyisi	4	3	1	HAVVA 3, UMIT 1	0	0	1	0	0	0	0	hic	0	0	0
+ingiliz-basutoland	6	5	1	HAVVA 5, UMIT 4	0	1	0	0	0	0	0	hic	0	0	0
+ingiliz-becuanaland	8	7	1	HAVVA 5, UMIT 2	0	1	0	0	0	0	0	hic	0	0	0
+ingiliz-burma	9	8	1	UMIT 6	0	0	1	0	0	0	7	yarim	0	0	0
+ingiliz-gambiya	9	5	4	HAVVA 5, UMIT 3	0	2	2	0	0	0	0	hic	0	0	0
+ingiliz-guney-rodezya	5	5	0	MAC 4, UMIT 1, ELENEN 1	0	0	0	0	0	0	6	yarim	0	0	0
+ingiliz-hindistani	62	56	6	HAVVA 47	0	0	6	0	0	0	25	yarim	0	0	0
+ingiliz-hondurasi	11	5	6	EMRELIC 5	0	6	0	0	0	0	5	yarim	0	0	0
+ingiliz-kamerun	4	1	3	HAVVA 1	0	2	1	0	0	0	0	hic	0	0	0
+ingiliz-kenya-kolonisi	5	5	0	MAC 5	0	0	0	0	0	0	5	bitti	0	0	0
+ingiliz-kuzey-rodezya	8	5	3	HAVVA 5, UMIT 2	0	2	1	0	0	0	0	hic	0	0	0
+ingiliz-mauritius	5	2	3	HAVVA 2, UMIT 1	0	2	1	0	0	0	0	hic	0	0	0
+ingiliz-mezopotamya-idaresi	11	11	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+ingiliz-nijerya	11	11	0	MAC 10	0	0	0	0	0	0	11	bitti	0	0	0
+ingiliz-nyasaland	13	8	5	HAVVA 8, UMIT 3, ELENEN 1	0	4	1	0	0	0	0	hic	0	0	0
+ingiliz-siyera-leon	8	8	0	HAVVA 8, UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+ingiliz-svaziland	5	1	4	HAVVA 1	0	2	2	0	0	0	0	hic	0	0	0
+ingiliz-tanganika-mandasi	8	8	0	MAC 8	0	0	0	0	0	0	9	bitti	0	0	0
+ingiliz-togoland	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+ingiliz-uganda-himayesi	4	4	0	UMIT 2, MAC 1	0	0	0	0	0	0	2	yarim	0	0	0
+ingiltere-irlanda-krallik	5	4	1	HAVVA 4	0	0	1	0	0	0	5	bitti	0	0	0
+inuit	8	6	2	HAVVA 6	0	0	2	0	0	0	0	hic	0	0	0
+iran	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+irlanda	8	8	0	KASA 8	0	0	0	0	0	0	0	hic	0	0	0
+iskocya	26	15	11	KASA 7	0	0	11	0	0	0	3	yarim	0	0	0
+iskodra-pasaligi	11	9	2	HAVVA 9	0	0	2	0	0	0	0	hic	0	0	0
+ispanya-cumhuriyet-1	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+ispanya-cumhuriyet-2	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+ispanya-milliyetci	21	21	0	HAVVA 21	0	0	0	0	0	0	0	hic	0	0	0
+ispanyol-florida	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+ispanyol-formosa	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+ispanyol-oran-1	2	1	1	HAVVA 1	0	0	1	0	0	0	0	hic	0	0	0
+isvec-birlik-oncesi	21	20	1	EMRELIC 20	0	0	1	0	0	0	24	az kaldi	0	0	0
+isvicre	43	39	4	EMRELIC 22, KASA 15	0	0	4	0	0	0	22	yarim	0	0	0
+italya-napolyon	17	13	4	KASA 11, EMRELIC 9	0	1	3	0	0	0	12	yarim	0	0	0
+italyan-dogu-afrikasi	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+italyan-eritre	4	1	3	HAVVA 1	0	1	2	0	0	0	0	hic	0	0	0
+italyan-karadag	2	1	1	HAVVA 1	0	0	1	0	0	0	0	hic	0	0	0
+italyan-somali	4	2	2	MAC 2, ELENEN 1	0	1	1	0	0	0	2	yarim	0	0	0
+itilaf-emaneti	9	9	0	KASA 9	0	0	0	0	0	0	0	hic	0	0	0
+izmir-haclisi	4	3	1	EMRELIC 3	0	0	1	0	0	0	0	hic	0	0	0
+jamaika	7	5	2	EMRELIC 5	0	0	2	0	0	0	8	yarim	0	0	0
+jamaika-ingiliz	8	7	1	EMRELIC 7	0	0	1	0	0	0	7	yarim	0	0	0
+japon-kore	3	3	0	ELENEN 2, KASA 2, HAVVA 1	0	0	0	0	0	0	6	yarim	0	0	0
+japon-tayvani	8	5	3	HAVVA 2, ELENEN 1, KASA 1	0	2	1	0	0	0	6	bitti	0	0	0
+japonya-devleti	12	11	1	HAVVA 11	0	1	0	0	0	0	15	bitti	0	0	0
+jayakatwang-kadiri	3	3	0	UMIT 2	0	0	0	0	0	0	0	hic	0	0	0
+joseon	17	9	8	KASA 9, ELENEN 1	0	0	8	0	0	0	8	yarim	0	0	0
+jukun-kvararafa	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+kaabu	2	1	1	UMIT 1, HAVVA 1	0	0	1	0	0	0	0	hic	0	0	0
+kabartay	9	8	1	KASA 8	0	0	1	0	0	0	6	yarim	0	0	0
+kadamba-goa	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+kaffa-kralligi	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+kafkas-imamligi	11	11	0	KASA 11	0	0	0	0	0	0	6	yarim	0	0	0
+kaheti-kralligi	14	12	2	KASA 12	0	0	2	0	0	0	0	hic	0	0	0
+kakatiya	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+kalacuri-ratnapura	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+kalat-hanligi	6	5	1	HAVVA 5	0	0	1	0	0	0	0	hic	0	0	0
+kalikut	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+kalusa	9	8	1	HAVVA 8	0	0	1	0	0	0	0	hic	0	0	0
+kamakura	3	3	0	KASA 3, ELENEN 2	0	0	0	0	0	0	1	yarim	0	0	0
+kamata	4	4	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+kamba	5	4	1	UMIT 4, HAVVA 4	0	1	0	0	0	0	0	hic	0	0	0
+kamboc-kralligi	12	11	1	UMIT 8, ELENEN 1	0	1	0	0	0	0	11	yarim	0	0	0
+kamerun	4	1	3	ELENEN 1	0	2	1	0	0	0	0	hic	0	0	0
+kampucya-halk-cumhuriyeti	11	10	1	UMIT 10	0	1	0	0	0	0	11	bitti	0	0	0
+kandy	9	9	0	HAVVA 9	0	0	0	0	0	0	5	yarim	0	0	0
+kanem-tubu	8	8	0	HAVVA 8, UMIT 7	0	0	0	0	0	0	0	hic	0	0	0
+kaonde-ila	4	4	0	UMIT 4, HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+kaqchikel-kralligi	7	7	0	EMRELIC 7	0	0	0	0	0	0	7	bitti	0	0	0
+karabag-hanligi	12	12	0	KASA 12, MAC 9	0	0	0	0	0	0	12	yarim	0	0	0
+karagve	7	6	1	HAVVA 6, UMIT 5, ELENEN 1	0	1	0	0	0	0	0	hic	0	0	0
+karaman	65	63	2	EMRELIC 63	0	0	2	0	0	0	59	bitti	0	0	0
+karenni	1	1	0	-	0	0	0	0	0	0	-	-	0	0	0
+karesi	7	6	1	EMRELIC 5	0	0	1	0	0	0	7	bitti	0	0	0
+karga	7	6	1	HAVVA 5	0	1	0	0	0	0	0	hic	0	0	0
+karintiya-dukaligi	2	2	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+karnata-mithila	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+karnatik	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+karniola-dukaligi	8	7	1	HAVVA 7	0	1	0	0	0	0	0	hic	0	0	0
+karpat-ukrayna	3	3	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+kasance	12	12	0	UMIT 12, HAVVA 12	0	0	0	0	0	0	0	hic	0	0	0
+kasim	16	16	0	EMRELIC 15	0	0	0	0	0	0	17	az kaldi	0	0	0
+katagan-mirligi	1	0	1	-	0	0	1	0	0	0	-	-	0	0	0
+katanga	5	5	0	HAVVA 4, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+kayor	5	5	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+kazak-hetmanligi	9	9	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+kazembe	11	7	4	HAVVA 6, UMIT 4, ELENEN 3	0	3	1	0	0	0	0	hic	0	0	0
+kebbi	5	3	2	UMIT 3, HAVVA 3	0	0	2	0	0	0	0	hic	0	0	0
+kedah-kadaram	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+kefalonya-palatin	13	11	2	HAVVA 6	0	0	2	0	0	0	0	hic	0	0	0
+kenedugu	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+kenmu	5	5	0	HAVVA 5	0	0	0	0	0	0	6	yarim	0	0	0
+kenya	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+kenya-kuzey-halklari	8	3	5	UMIT 3, HAVVA 3	0	5	0	0	0	0	0	hic	0	0	0
+kesmir	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic	0	0	0
+kevkev	1	1	0	UMIT 1, HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+khmer-cumhuriyeti	7	6	1	UMIT 4, ELENEN 2	0	1	0	0	0	0	8	bitti	0	0	0
+kibris-ingiliz	5	5	0	EMRELIC 5	0	0	0	0	0	0	0	hic	0	0	0
+kibris-krallik	17	17	0	EMRELIC 17	0	0	0	0	0	0	0	hic	0	0	0
+kibris-venedik	9	9	0	EMRELIC 9	0	0	0	0	0	0	0	hic	0	0	0
+kiev-knezligi-litvanya	4	2	2	KASA 2	0	1	1	0	0	0	0	hic	0	0	0
+kilikya-ermeni	22	22	0	EMRELIC 22	0	0	0	0	0	0	0	hic	0	0	0
+kilkenny-konfederasyonu	8	0	8	-	0	3	5	0	0	0	0	hic	0	0	0
+kilva-sultanligi	7	7	0	HAVVA 5, UMIT 3, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+kiribati	7	5	2	HAVVA 5	0	2	0	0	0	0	0	hic	0	0	0
+klamath	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic	0	0	0
+koch-bihar	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+kocin	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+koeln-elektorlugu	4	3	1	KASA 2	0	0	1	0	0	0	0	hic	0	0	0
+kolathunad	1	0	1	-	0	0	1	0	0	0	-	-	0	0	0
+kolhapur	10	6	4	HAVVA 5	0	4	0	0	0	0	0	hic	0	0	0
+komanci	9	6	3	HAVVA 6	0	2	1	0	0	0	0	hic	0	0	0
+komorlar	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+kong-vattara	9	5	4	HAVVA 5, UMIT 4	0	3	1	0	0	0	0	hic	0	0	0
+kongo-brazzaville	11	3	8	HAVVA 2, ELENEN 1	0	5	3	0	0	0	0	hic	0	0	0
+kongo-kralligi	5	5	0	MAC 5	0	0	0	0	0	0	5	bitti	0	0	0
+kongo-serbest-devleti	14	14	0	MAC 14	0	0	0	0	0	0	15	bitti	0	0	0
+konstantin-beyligi	4	3	1	HAVVA 2	0	0	1	0	0	0	0	hic	0	0	0
+kore-gecici-hukumeti	4	2	2	HAVVA 2	0	1	1	0	0	0	0	hic	0	0	0
+kosova-brankovic	2	1	1	HAVVA 1	0	0	1	0	0	0	0	hic	0	0	0
+kosova-golge-cumhuriyeti	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+kotte-krallik	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+krakow-serbest-sehri	6	5	1	KASA 4	0	0	1	0	0	0	0	hic	0	0	0
+kraliyet-prusyasi	5	4	1	KASA 4	0	0	1	0	0	0	0	hic	0	0	0
+kri	10	10	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+kru-grebo	3	2	1	UMIT 2, HAVVA 2	0	0	1	0	0	0	0	hic	0	0	0
+kuba	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+kuba-cumhuriyeti	13	13	0	EMRELIC 13	0	0	0	0	0	0	14	bitti	0	0	0
+kuba-hanligi	12	12	0	KASA 11	0	0	0	0	0	0	0	hic	0	0	0
+kubadogullari	8	0	8	-	0	0	8	0	0	0	-	-	0	0	0
+kudus-kralligi	4	2	2	HAVVA 2	0	0	2	0	0	0	0	hic	0	0	0
+kumuk-samhalligi	5	5	0	KASA 5	0	0	0	0	0	0	4	yarim	0	0	0
+kurland-dukaligi	10	4	6	KASA 4	0	0	6	0	0	0	11	bitti	0	0	0
+kutai	6	2	4	UMIT 2	0	4	0	0	0	0	0	hic	0	0	0
+kutai-martapura	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+kutlughanli	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+kuzco-krallik	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+kuzey-bolgesi-sa	2	2	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+kuzey-borneo-tac-kolonisi	3	3	0	UMIT 3	0	0	0	0	0	0	4	bitti	0	0	0
+kuzey-kore	9	9	0	HAVVA 9	0	0	0	0	0	0	11	bitti	0	0	0
+kuzey-kore-sovyet-idaresi	11	10	1	HAVVA 8, ELENEN 2, KASA 2	0	1	0	0	0	0	0	hic	0	0	0
+kuzey-yuan	40	18	22	KASA 17, ELENEN 5	0	0	22	0	0	0	4	yarim	0	0	0
+ladak	13	12	1	HAVVA 11	0	0	1	0	0	0	0	hic	0	0	0
+lahic-sultanligi	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+lakota	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+langkasuka	2	2	0	UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+lao-issara-hukumeti	2	2	0	UMIT 2	0	0	0	0	0	0	0	hic	0	0	0
+laos-demokratik-halk-cumhuriyeti	9	8	1	UMIT 7, ELENEN 1	0	1	0	0	0	0	10	bitti	0	0	0
+laos-kralligi	4	4	0	UMIT 4	0	0	0	0	0	0	4	bitti	0	0	0
+launggyet	2	2	0	UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+lavo	4	1	3	UMIT 1	0	0	3	0	0	0	0	hic	0	0	0
+lesoto	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+liechtenstein	6	4	2	KASA 4	0	0	2	0	0	0	0	hic	0	0	0
+liege-piskoposlugu	28	18	10	KASA 17	0	0	10	0	0	0	0	hic	0	0	0
+ligurya-cumhuriyeti	6	3	3	KASA 2	0	2	1	0	0	0	0	hic	0	0	0
+lihtenstayn	8	7	1	KASA 7	0	1	0	0	0	0	0	hic	0	0	0
+liptako	5	5	0	HAVVA 5, UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+litvanya-buyuk-dukalik	48	46	2	EMRELIC 31, MAC 6, KASA 2	0	0	2	0	0	0	51	az kaldi	0	0	0
+livonya-tarikati	4	2	2	KASA 2	0	2	0	0	0	0	3	yarim	0	0	0
+ljubljana-ili	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+loango	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+lombardiya-venedik	5	5	0	KASA 5	0	0	0	0	0	0	0	hic	0	0	0
+louisiana	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+lozi	6	6	0	HAVVA 6, UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+luang-prabang-krallik	4	4	0	ELENEN 2, UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+luba	6	6	0	HAVVA 6, UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+lubeck-sehri	10	6	4	KASA 6	0	4	0	0	0	0	0	hic	0	0	0
+lucca-cumhuriyeti	8	8	0	KASA 8, EMRELIC 7	0	0	0	0	0	0	9	yarim	0	0	0
+lucca-dukaligi	5	2	3	EMRELIC 2, KASA 2	0	3	0	0	0	0	3	yarim	0	0	0
+lucca-gecici-1814	3	0	3	-	0	0	3	0	0	0	-	-	0	0	0
+luksemburg-dukaligi	6	5	1	KASA 3	0	1	0	0	0	0	0	hic	0	0	0
+luksemburg-kontlugu	6	5	1	KASA 5	0	1	0	0	0	0	0	hic	0	0	0
+lunda-imparatorlugu	6	6	0	UMIT 5, HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+lupaqa-krallik	4	3	1	HAVVA 1	0	0	1	0	0	0	0	hic	0	0	0
+luwu	5	4	1	UMIT 4	0	0	1	0	0	0	0	hic	0	0	0
+mac-hanedani	4	4	0	UMIT 4	0	0	0	0	0	0	6	bitti	0	0	0
+macar-sovyet-cumhuriyeti	3	3	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+macaristan-cumhuriyeti	4	4	0	KASA 4	0	0	0	0	0	0	0	hic	0	0	0
+macaristan-halk	4	4	0	KASA 4	0	0	0	0	0	0	0	hic	0	0	0
+macaristan-halk-cumhuriyeti	8	4	4	KASA 3	0	2	2	0	0	0	0	hic	0	0	0
+macaristan-naiplik	19	19	0	KASA 18	0	0	0	0	0	0	0	hic	0	0	0
+madagaskar	6	0	6	-	0	3	3	0	0	0	0	hic	0	0	0
+madagaskar-fransiz	4	4	0	MAC 3	0	0	0	0	0	0	4	bitti	0	0	0
+madurai-sultanligi	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+magdeburg-basepiskoposlugu	11	8	3	KASA 8	0	1	2	0	0	0	0	hic	0	0	0
+magindanao-sultanligi	5	5	0	UMIT 5	0	0	0	0	0	0	0	hic	0	0	0
+mahra-sultanligi	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+mainz-elektorlugu	6	3	3	KASA 2	0	0	3	0	0	0	0	hic	0	0	0
+majapahit	11	11	0	UMIT 5, ELENEN 5	0	0	0	0	0	0	10	bitti	0	0	0
+makao-portekiz	7	6	1	HAVVA 6	0	1	0	0	0	0	0	hic	0	0	0
+makdisu-sultanligi	6	6	0	HAVVA 6, UMIT 2	0	0	0	0	0	0	0	hic	0	0	0
+makedonya	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+malavi	8	5	3	HAVVA 5	0	1	2	0	0	0	0	hic	0	0	0
+malay-sultanliklari	7	7	0	UMIT 4	0	0	0	0	0	0	7	bitti	0	0	0
+malaya-birligi	3	3	0	UMIT 2, ELENEN 1	0	0	0	0	0	0	4	bitti	0	0	0
+maldivler-cumhuriyeti	6	5	1	HAVVA 5	0	0	1	0	0	0	0	hic	0	0	0
+maldivler-sultanligi	18	17	1	HAVVA 17	0	0	1	0	0	0	0	hic	0	0	0
+malezya	7	7	0	UMIT 7	0	0	0	0	0	0	10	az kaldi	0	0	0
+mali	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+mali-federasyonu	4	3	1	HAVVA 2, ELENEN 1	0	1	0	0	0	0	0	hic	0	0	0
+mali-imparatorlugu	13	13	0	MAC 12	0	0	0	0	0	0	15	bitti	0	0	0
+maliseet	7	7	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+malta-fransiz	4	4	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+malva-sultanligi	7	6	1	HAVVA 3	0	0	1	0	0	0	0	hic	0	0	0
+mancukuo	2	2	0	HAVVA 2	0	0	0	0	0	0	4	bitti	0	0	0
+mandan	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+mangbetu	8	6	2	UMIT 5, HAVVA 5	0	1	1	0	0	0	0	hic	0	0	0
+mangkunegaran	7	3	4	UMIT 2, ELENEN 1	0	4	0	0	0	0	0	hic	0	0	0
+manica	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+manipur	21	17	4	HAVVA 17	0	0	4	0	0	0	0	hic	0	0	0
+mantua	13	6	7	KASA 5	0	1	6	0	0	0	0	hic	0	0	0
+maori-iwi	4	3	1	HAVVA 2, KASA 1, yürüyor:HAVVA 1	1	0	0	0	0	0	0	hic	0	0	0
+maori-kingitanga	6	5	1	KASA 4	0	0	1	0	0	0	0	hic	0	0	0
+mapuche-araukanya	11	11	0	HAVVA 11	0	0	0	0	0	0	0	hic	0	0	0
+mapungubwe	1	1	0	UMIT 1, HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+maratha	30	27	3	HAVVA 20	0	0	3	0	0	0	10	yarim	0	0	0
+maravi	9	9	0	HAVVA 9, UMIT 8	0	0	0	0	0	0	0	hic	0	0	0
+marshall-adalari	4	2	2	HAVVA 2, KASA 1	0	2	0	0	0	0	0	hic	0	0	0
+marshall-irojlari	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+martinik	10	2	8	EMRELIC 2	0	0	8	0	0	0	2	yarim	0	0	0
+massina	8	8	0	HAVVA 6, UMIT 3	0	0	0	0	0	0	0	hic	0	0	0
+matabele	5	5	0	HAVVA 5, UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+matamba	5	4	1	UMIT 4, HAVVA 4	0	0	1	0	0	0	0	hic	0	0	0
+mayapan-birligi	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+mazovya-dukaligi	2	2	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+mecklenburg	8	8	0	KASA 8	0	0	0	0	0	0	0	hic	0	0	0
+mecklenburg-dukaligi	10	8	2	KASA 8	0	0	2	0	0	0	0	hic	0	0	0
+mecklenburg-schwerin	12	5	7	KASA 5	0	7	0	0	0	0	0	hic	0	0	0
+mecklenburg-strelitz	12	2	10	KASA 2	0	10	0	0	0	0	0	hic	0	0	0
+medine-emirligi	2	2	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+megrelya-prensligi	14	5	9	KASA 5	0	8	1	0	0	0	0	hic	0	0	0
+meiji-japonya	54	43	11	KASA 42, ELENEN 24	0	0	11	0	0	0	29	yarim	0	0	0
+melayu-jambi	2	2	0	-	0	0	0	0	0	0	0	hic	0	0	0
+mengjiang	5	3	2	HAVVA 3	0	2	0	0	0	0	0	hic	0	0	0
+mentese	6	6	0	EMRELIC 5	0	0	0	0	0	0	5	bitti	0	0	0
+merina-oncesi	9	4	5	UMIT 4, HAVVA 4	0	4	1	0	0	0	0	hic	0	0	0
+meskalero-apaci	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+metis	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+meysur	12	11	1	HAVVA 11	0	0	1	0	0	0	7	yarim	0	0	0
+meysur-racaligi	9	5	4	HAVVA 5	0	4	0	0	0	0	10	az kaldi	0	0	0
+miami	4	3	1	HAVVA 3	0	0	1	0	0	0	0	hic	0	0	0
+mikmak	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+mikronezya-federe-devletleri	5	1	4	KASA 1	0	4	0	0	0	0	0	hic	0	0	0
+modena	2	2	0	EMRELIC 2, KASA 2	0	0	0	0	0	0	3	bitti	0	0	0
+modena-komunu	7	1	6	-	0	0	6	0	0	0	0	hic	0	0	0
+mogolistan-halk-cumhuriyeti	6	4	2	HAVVA 4	0	1	1	0	0	0	6	bitti	0	0	0
+mohave	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+montferrat-markizligi	8	7	1	KASA 4	0	0	1	0	0	0	0	hic	0	0	0
+mora-despotlugu	41	40	1	HAVVA 38	0	0	1	0	0	0	0	hic	0	0	0
+moriori	3	3	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+moritanya	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+moritanya-emirlikleri	12	12	0	UMIT 12, HAVVA 12	0	0	0	0	0	0	0	hic	0	0	0
+morityus	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+moskova	55	55	0	MAC 22, EMRELIC 16, KASA 14	0	0	0	0	0	0	29	yarim	0	0	0
+mossi-vagadugu	6	6	0	HAVVA 6, UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+moundville	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+mozambik-gecis-hukumeti	4	4	0	HAVVA 3, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+multan-langah	7	3	4	HAVVA 3	0	4	0	0	0	0	0	hic	0	0	0
+muntefik-basra	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+muromachi	16	13	3	KASA 13, ELENEN 5	0	0	3	0	0	0	13	yarim	0	0	0
+musasa	13	10	3	HAVVA 8	0	0	3	0	0	0	0	hic	0	0	0
+mutahharten	11	11	0	EMRELIC 10	0	0	0	0	0	0	0	hic	0	0	0
+mutapa	5	5	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+muzafferi	27	27	0	MAC 27	0	0	0	0	0	0	28	az kaldi	0	0	0
+myanmar-birmanya	7	7	0	UMIT 6, ELENEN 1	0	0	0	0	0	0	7	bitti	0	0	0
+mzab-konfederasyonu	2	0	2	-	0	0	2	0	0	0	-	-	0	0	0
+nagpur-bhonsle	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic	0	0	0
+nahcivan-hanligi	9	8	1	KASA 8	0	0	1	0	0	0	0	hic	0	0	0
+nahua-sehir-devletleri	10	6	4	HAVVA 6	0	4	0	0	0	0	0	hic	0	0	0
+naksa-dukaligi	3	2	1	HAVVA 2	0	0	1	0	0	0	0	hic	0	0	0
+nama-orlam	11	7	4	HAVVA 5, UMIT 4	0	3	1	0	0	0	0	hic	0	0	0
+namibya	2	1	1	HAVVA 1	0	1	0	0	0	0	0	hic	0	0	0
+namibya-gecici-ulusal-birlik-hukumeti	8	7	1	HAVVA 5, ELENEN 2	0	1	0	0	0	0	0	hic	0	0	0
+nanjing-wang-jingwei	5	3	2	HAVVA 3	0	0	2	0	0	0	0	hic	0	0	0
+napoli	54	52	2	KASA 47, EMRELIC 43	0	0	2	0	0	0	54	az kaldi	0	0	0
+nassau	12	8	4	KASA 8	0	3	1	0	0	0	0	hic	0	0	0
+natal-kolonisi	8	3	5	HAVVA 3, UMIT 2	0	0	5	0	0	0	0	hic	0	0	0
+natalia	5	1	4	UMIT 1, HAVVA 1	0	0	4	0	0	0	0	hic	0	0	0
+natchez	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+nauru-kabileleri	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+nauru-vesayeti	6	4	2	HAVVA 4, yürüyor:HAVVA 1	1	1	0	0	0	0	0	hic	0	0	0
+navaho	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+navarra	22	22	0	HAVVA 18	0	0	0	0	0	0	0	hic	0	0	0
+nayak-devletleri	12	12	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+ndongo	12	11	1	UMIT 11, HAVVA 11	0	1	0	0	0	0	0	hic	0	0	0
+nepal	40	39	1	HAVVA 36	0	0	1	0	0	0	11	yarim	0	0	0
+newfoundland-dominyonu	10	9	1	HAVVA 9	0	0	1	0	0	0	0	hic	0	0	0
+newfoundland-komisyon-hukumeti	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+nez-perce	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+ngonde	8	6	2	UMIT 6, HAVVA 6	0	2	0	0	0	0	0	hic	0	0	0
+ngoni	7	4	3	UMIT 3, HAVVA 3	0	1	2	0	0	0	0	hic	0	0	0
+nijer	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+nijer-deltasi	5	4	1	HAVVA 4, UMIT 3	0	0	1	0	0	0	0	hic	0	0	0
+nijni-novgorod-suzdal	8	5	3	KASA 5	0	3	0	0	0	0	0	hic	0	0	0
+nikaragua-cumhuriyeti	13	13	0	EMRELIC 13	0	0	0	0	0	0	13	bitti	0	0	0
+nkore	8	5	3	HAVVA 5, UMIT 4	0	3	0	0	0	0	0	hic	0	0	0
+norse-gronland	4	3	1	HAVVA 3	0	1	0	0	0	0	0	hic	0	0	0
+norvec-1814	8	8	0	KASA 5	0	0	0	0	0	0	0	hic	0	0	0
+norvec-kralligi	7	7	0	KASA 5	0	0	0	0	0	0	0	hic	0	0	0
+novgorod	9	8	1	KASA 8	0	0	1	0	0	0	0	hic	0	0	0
+nri	11	9	2	HAVVA 9, UMIT 2	0	2	0	0	0	0	0	hic	0	0	0
+nube	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+nurnberg-imparatorluk-sehri	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+nuu-cah-nulth	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+nuxalk	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+nyamvezi	11	8	3	HAVVA 8, UMIT 6	0	2	1	0	0	0	0	hic	0	0	0
+occaneechi	8	6	2	HAVVA 5	0	0	2	0	0	0	0	hic	0	0	0
+ojibwe	11	10	1	HAVVA 10	0	0	1	0	0	0	0	hic	0	0	0
+on-uc-koloni	8	7	1	HAVVA 6	0	0	1	0	0	0	0	hic	0	0	0
+oniki-ada-italyan	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+orange-prensligi	6	1	5	-	0	5	0	0	0	0	0	hic	0	0	0
+oranj	12	10	2	MAC 10	0	0	2	0	0	0	12	bitti	0	0	0
+oranj-nehri-kolonisi	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+orissa	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+orkney-kontlugu	2	2	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+orta-afrika-cumhuriyeti	4	0	4	-	0	2	2	0	0	0	0	hic	0	0	0
+orta-afrika-imparatorlugu	3	0	3	yürüyor:UMIT 3	3	0	0	0	0	0	0	hic	0	0	0
+orta-macar-kralligi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+ovambo	5	4	1	UMIT 3, HAVVA 3, yürüyor:UMIT 1	1	0	0	0	0	0	0	hic	0	0	0
+ovimbundu	8	7	1	UMIT 7, HAVVA 7	0	1	0	0	0	0	0	hic	0	0	0
+ozak	6	5	1	HAVVA 5	0	1	0	0	0	0	0	hic	0	0	0
+padova-carrara	7	6	1	KASA 3	0	0	1	0	0	0	0	hic	0	0	0
+padova-komunu	2	0	2	-	0	0	2	0	0	0	0	hic	0	0	0
+pagaruyung	6	5	1	ELENEN 3, UMIT 2	0	0	1	0	0	0	0	hic	0	0	0
+palmares	10	9	1	HAVVA 8	0	0	1	0	0	0	0	hic	0	0	0
+pampa-patagonya-halklari	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+panama-kanali-bolgesi	11	11	0	EMRELIC 11	0	0	0	0	0	0	11	bitti	0	0	0
+pandya	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+papalik	92	67	25	KASA 54, EMRELIC 41	0	0	25	0	0	0	42	yarim	0	0	0
+papua-yeni-gine-avustralya	8	7	1	KASA 7	0	0	1	0	0	0	0	hic	0	0	0
+paramara	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+parma-komunu	3	1	2	KASA 1	0	0	2	0	0	0	0	hic	0	0	0
+partenopea-cumhuriyeti	3	3	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+pasundan-devleti	3	3	0	UMIT 2, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+pathet-lao-hukumeti	4	4	0	UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+pavia-komunu	1	0	1	-	0	0	1	0	0	0	0	hic	0	0	0
+pavni	10	8	2	HAVVA 8	0	0	2	0	0	0	0	hic	0	0	0
+payut	10	5	5	HAVVA 5	0	5	0	0	0	0	0	hic	0	0	0
+pedi	6	5	1	UMIT 5, HAVVA 5	0	0	1	0	0	0	0	hic	0	0	0
+perlak	2	2	0	UMIT 1, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+peru-bolivya-konfederasyonu	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+perugia-komunu	2	1	1	KASA 1	0	0	1	0	0	0	0	hic	0	0	0
+pervane	7	7	0	EMRELIC 7	0	0	0	0	0	0	0	hic	0	0	0
+pfalz	19	14	5	KASA 13	0	2	3	0	0	0	0	hic	0	0	0
+phayao	2	2	0	ELENEN 1, UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+piacenza-komunu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+pingnan	9	9	0	HAVVA 7, ELENEN 1, KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+piombino	12	5	7	KASA 4	0	6	1	0	0	0	0	hic	0	0	0
+piza	15	14	1	KASA 6	0	0	1	0	0	0	0	hic	0	0	0
+polonya-erken	88	84	4	EMRELIC 65, MAC 65, KASA 14	0	0	4	0	0	0	95	bitti	0	0	0
+pomeranya-dukaligi	2	1	1	KASA 1	0	1	0	0	0	0	0	hic	0	0	0
+pomerelya-dukaligi	2	0	2	-	0	0	2	0	0	0	-	-	0	0	0
+ponka	5	3	2	HAVVA 3	0	0	2	0	0	0	0	hic	0	0	0
+pontianak	8	3	5	UMIT 3	0	5	0	0	0	0	0	hic	0	0	0
+portekiz-angola	21	20	1	MAC 18	0	0	1	0	0	0	20	bitti	0	0	0
+portekiz-cumhuriyet	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+portekiz-hindistani-goa	12	4	8	HAVVA 4	0	5	3	0	0	0	0	hic	0	0	0
+portekiz-malaka	6	5	1	UMIT 5	0	1	0	0	0	0	6	bitti	0	0	0
+portekiz-seylani	12	2	10	HAVVA 2	0	10	0	0	0	0	0	hic	0	0	0
+portekiz-timor	3	3	0	UMIT 3	0	0	0	0	0	0	0	hic	0	0	0
+powhatan	4	3	1	HAVVA 3	0	0	1	0	0	0	0	hic	0	0	0
+powys	2	1	1	KASA 1	0	0	1	0	0	0	0	hic	0	0	0
+prilep-mrnjavcevic	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+provence-kontlugu	2	2	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+prusya	119	102	17	EMRELIC 76, KASA 18	0	0	17	0	0	0	77	yarim	0	0	0
+prusya-dukaligi	9	9	0	EMRELIC 9	0	0	0	0	0	0	9	bitti	0	0	0
+pskov	10	5	5	KASA 4	0	4	1	0	0	0	0	hic	0	0	0
+pueblo-bagimsizligi	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+puerto-riko	8	8	0	EMRELIC 8	0	0	0	0	0	0	8	bitti	0	0	0
+puntland	1	0	1	yürüyor:UMIT 1	1	0	0	0	0	0	0	hic	0	0	0
+purepecha-imparatorlugu	6	3	3	HAVVA 3	0	2	1	0	0	0	0	hic	0	0	0
+qing-halha-aymaklari	4	4	0	KASA 4	0	0	0	0	0	0	0	hic	0	0	0
+queensland	4	3	1	KASA 3	0	0	1	0	0	0	0	hic	0	0	0
+rabih	8	6	2	UMIT 6, HAVVA 6	0	2	0	0	0	0	0	hic	0	0	0
+racput	36	32	4	HAVVA 22	0	0	4	0	0	0	0	hic	0	0	0
+ramazanoglu	17	16	1	EMRELIC 14	0	0	1	0	0	0	12	bitti	0	0	0
+ranquel	8	6	2	HAVVA 6	0	0	2	0	0	0	0	hic	0	0	0
+ranthambore-cauhan	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+rapa-nui	8	6	2	HAVVA 6	0	2	0	0	0	0	0	hic	0	0	0
+rarotonga	7	6	1	HAVVA 6, yürüyor:HAVVA 1	1	0	0	0	0	0	0	hic	0	0	0
+ren-konfederasyonu	11	10	1	KASA 10	0	1	0	0	0	0	0	hic	0	0	0
+resuli	11	10	1	HAVVA 10	0	0	1	0	0	0	0	hic	0	0	0
+revan-hanligi	9	8	1	KASA 8	0	0	1	0	0	0	0	hic	0	0	0
+riga-baspiskoposlugu	3	3	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+riga-hur-sehri	2	2	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+rimini-malatesta	3	3	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+rodezya-nyasaland-federasyonu	4	0	4	yürüyor:UMIT 4	4	0	0	0	0	0	0	hic	0	0	0
+rodezya-udi	4	0	4	yürüyor:UMIT 4	4	0	0	0	0	0	0	hic	0	0	0
+rodos-sovalyeleri	15	11	4	HAVVA 7	0	0	4	0	0	0	0	hic	0	0	0
+roma-cumhuriyeti-1798	9	5	4	KASA 4	0	4	0	0	0	0	0	hic	0	0	0
+roma-cumhuriyeti-1849	6	3	3	KASA 2	0	3	0	0	0	0	0	hic	0	0	0
+romanya	18	18	0	HAVVA 18	0	0	0	0	0	0	0	hic	0	0	0
+romanya-cumhuriyeti	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+romanya-halk	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+romanya-kralligi	38	36	2	HAVVA 36	0	0	2	0	0	0	0	hic	0	0	0
+rostov-knezligi	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+ruanda	4	3	1	UMIT 3, HAVVA 3, yürüyor:UMIT 1	1	0	0	0	0	0	0	hic	0	0	0
+ruanda-cumhuriyeti	5	1	4	yürüyor:UMIT 3, ELENEN 1	3	0	1	0	0	0	0	hic	0	0	0
+ruanda-urundi-mandasi	8	4	4	yürüyor:UMIT 4, ELENEN 2	4	0	0	0	0	0	0	hic	0	0	0
+ruperts-land	10	10	0	HAVVA 10	0	0	0	0	0	0	0	hic	0	0	0
+rus-amerikasi	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+ryazan	11	10	1	KASA 8	0	1	0	0	0	0	0	hic	0	0	0
+ryukyu	11	10	1	KASA 9, ELENEN 1	0	0	1	0	0	0	11	yarim	0	0	0
+ryukyu-abd-idaresi	6	5	1	HAVVA 5	0	1	0	0	0	0	0	hic	0	0	0
+ryukyu-shunten-eiso	4	4	0	HAVVA 2, ELENEN 2, KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+saar-havzasi-mandasi	8	4	4	KASA 4	0	4	0	0	0	0	0	hic	0	0	0
+saar-protektorati	5	5	0	KASA 5	0	0	0	0	0	0	0	hic	0	0	0
+sahaptin	4	3	1	HAVVA 3	0	0	1	0	0	0	0	hic	0	0	0
+sahibata	7	7	0	EMRELIC 7	0	0	0	0	0	0	0	hic	0	0	0
+saint-domingue	6	6	0	EMRELIC 6	0	0	0	0	0	0	7	bitti	0	0	0
+saint-kitts-nevis	10	6	4	EMRELIC 6	0	1	3	0	0	0	8	yarim	0	0	0
+saint-lucia	9	4	5	EMRELIC 4	0	1	4	0	0	0	5	yarim	0	0	0
+saint-vincent-grenadinler	8	8	0	EMRELIC 8	0	0	0	0	0	0	9	bitti	0	0	0
+sakalava-boina	5	4	1	UMIT 3, HAVVA 2	0	0	1	0	0	0	0	hic	0	0	0
+sakalava-menabe	10	5	5	HAVVA 5, UMIT 4	0	4	1	0	0	0	0	hic	0	0	0
+saksonya	28	25	3	EMRELIC 22, KASA 1	0	0	3	0	0	0	24	yarim	0	0	0
+saksonya-weimar	12	4	8	KASA 4	0	7	1	0	0	0	0	hic	0	0	0
+sakya	7	2	5	HAVVA 2	0	5	0	0	0	0	0	hic	0	0	0
+saluzzo-markizligi	9	3	6	KASA 2	0	1	5	0	0	0	0	hic	0	0	0
+salzburg-prens-basepiskoposlugu	10	8	2	KASA 8	0	2	0	0	0	0	0	hic	0	0	0
+samoa-kralligi	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+samos-prensligi	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+samtshe-atabegligi	8	7	1	KASA 7	0	0	1	0	0	0	0	hic	0	0	0
+san-fan	22	10	12	HAVVA 10	0	0	12	0	0	0	0	hic	0	0	0
+san-marino	6	4	2	KASA 3	0	2	0	0	0	0	0	hic	0	0	0
+sanzan	8	7	1	KASA 7	0	0	1	0	0	0	0	hic	0	0	0
+sarawak-tac-kolonisi	6	6	0	UMIT 5, ELENEN 1	0	0	0	0	0	0	7	bitti	0	0	0
+sardinya-aragon	11	5	6	KASA 4	0	5	1	0	0	0	0	hic	0	0	0
+sarki-rumeli	5	3	2	HAVVA 2	0	2	0	0	0	0	0	hic	0	0	0
+saruhan	5	4	1	EMRELIC 4	0	1	0	0	0	0	5	bitti	0	0	0
+saudeleur	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+sauk	8	7	1	HAVVA 7	0	1	0	0	0	0	0	hic	0	0	0
+savni	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+schleswig-holstein	19	15	4	KASA 13	0	0	4	0	0	0	0	hic	0	0	0
+schleswig-holstein-1848	8	7	1	KASA 7	0	1	0	0	0	0	0	hic	0	0	0
+sealibe	1	0	1	-	0	0	1	0	0	0	-	-	0	0	0
+sebinkarahisar-emirligi	1	1	0	EMRELIC 1	0	0	0	0	0	0	0	hic	0	0	0
+secwepemc	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+seki-hanligi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+selcuklu	6	6	0	EMRELIC 6	0	0	0	0	0	0	0	hic	0	0	0
+seminole	8	7	1	HAVVA 7	0	0	1	0	0	0	0	hic	0	0	0
+senegal	6	0	6	yürüyor:UMIT 6	6	0	0	0	0	0	0	hic	0	0	0
+senegambiya	5	0	5	yürüyor:UMIT 3	3	1	1	0	0	0	0	hic	0	0	0
+septinsular	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+seylan-sinhala	9	8	1	HAVVA 6	0	0	1	0	0	0	5	yarim	0	0	0
+seyseller	1	0	1	yürüyor:UMIT 1	1	0	0	0	0	0	0	hic	0	0	0
+shewa	6	1	5	UMIT 1, HAVVA 1	0	2	3	0	0	0	0	hic	0	0	0
+shs-devleti	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+sibir-hanligi	26	26	0	EMRELIC 24	0	0	0	0	0	0	28	bitti	0	0	0
+sibirya-gecici-hukumeti	5	1	4	-	0	0	4	0	0	0	-	-	0	0	0
+sican	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+sicilya-aragon	20	19	1	EMRELIC 14, KASA 13	0	0	1	0	0	0	17	yarim	0	0	0
+sicilya-komunu	3	0	3	-	0	0	3	0	0	0	-	-	0	0	0
+sicilya-kralligi	3	3	0	KASA 3	0	0	0	0	0	0	0	hic	0	0	0
+sidamo-kralliklari	2	1	1	UMIT 1, HAVVA 1	0	0	1	0	0	0	0	hic	0	0	0
+siena	27	25	2	EMRELIC 23, KASA 22	0	1	1	0	0	0	32	yarim	0	0	0
+sih-imparatorlugu	8	8	0	HAVVA 8	0	0	0	0	0	0	6	yarim	0	0	0
+sih-konfederasyonu	4	4	0	HAVVA 4	0	0	0	0	0	0	5	yarim	0	0	0
+sikkim-krallik	7	4	3	HAVVA 4	0	1	2	0	0	0	0	hic	0	0	0
+silezya-piast	3	2	1	KASA 2	0	1	0	0	0	0	0	hic	0	0	0
+sili-kaptanligi	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+sind	34	33	1	HAVVA 24	0	0	1	0	0	0	0	hic	0	0	0
+sine-salum	5	5	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+singapur	7	7	0	UMIT 7	0	0	0	0	0	0	8	bitti	0	0	0
+singapur-kolonisi	4	4	0	UMIT 3, ELENEN 1	0	0	0	0	0	0	4	bitti	0	0	0
+singhasari	2	2	0	UMIT 2	0	0	0	0	0	0	0	hic	0	0	0
+sipsong-panna	10	10	0	UMIT 9, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+sirbistan-eyaleti	12	12	0	MAC 12	0	0	0	0	0	0	12	bitti	0	0	0
+sirbistan-nedic	3	2	1	HAVVA 2	0	0	1	0	0	0	0	hic	0	0	0
+sirp-krajina-cumhuriyeti	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+sirp-voyvodaligi	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+sirvan-hanligi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+sirvansah	7	7	0	KASA 7	0	0	0	0	0	0	0	hic	0	0	0
+sistan-mihribani	4	3	1	HAVVA 3	0	0	1	0	0	0	0	hic	0	0	0
+sitavaka-krallik	4	3	1	HAVVA 3	0	1	0	0	0	0	0	hic	0	0	0
+slovakya	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+slovakya-cumhuriyeti	4	4	0	KASA 4	0	0	0	0	0	0	0	hic	0	0	0
+slovenya	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+smolensk-knezligi	4	2	2	KASA 1	0	0	2	0	0	0	0	hic	0	0	0
+sokoto	21	21	0	MAC 19	0	0	0	0	0	0	20	az kaldi	0	0	0
+solima-yalunka	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+solomon-adalari	8	0	8	-	0	8	0	0	0	0	0	hic	0	0	0
+somali-cumhuriyeti	5	0	5	yürüyor:UMIT 5	5	0	0	0	0	0	0	hic	0	0	0
+somali-ingiliz-askeri-idaresi	6	0	6	yürüyor:UMIT 6	6	0	0	0	0	0	0	hic	0	0	0
+somali-ingiliz-himayesi	5	0	5	yürüyor:UMIT 2	2	2	1	0	0	0	0	hic	0	0	0
+somali-italyan-vesayet	4	0	4	yürüyor:UMIT 4	4	0	0	0	0	0	0	hic	0	0	0
+somali-ulusal-gecis-hukumeti	4	1	3	yürüyor:UMIT 3, ELENEN 1	3	0	0	0	0	0	0	hic	0	0	0
+somaliland-1960	1	1	0	ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+somaliland-cumhuriyeti	1	0	1	yürüyor:UMIT 1	1	0	0	0	0	0	0	hic	0	0	0
+songhay-imparatorlugu	10	10	0	MAC 8	0	0	0	0	0	0	9	bitti	0	0	0
+sosoni	9	9	0	HAVVA 9	0	0	0	0	0	0	0	hic	0	0	0
+spiro	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+sumra	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+sur-hanedani	14	12	2	HAVVA 6	0	0	2	0	0	0	0	hic	0	0	0
+surakarta	6	5	1	UMIT 5	0	1	0	0	0	0	7	bitti	0	0	0
+surinam	4	4	0	EMRELIC 4	0	0	0	0	0	0	4	bitti	0	0	0
+sutayogullari	8	8	0	EMRELIC 8	0	0	0	0	0	0	0	hic	0	0	0
+suve-emirligi	2	2	0	UMIT 1, HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+svahili-sehirleri	31	31	0	HAVVA 31, UMIT 2	0	0	0	0	0	0	0	hic	0	0	0
+svaneti	11	6	5	KASA 6	0	4	1	0	0	0	0	hic	0	0	0
+svazi	6	4	2	UMIT 4, HAVVA 4	0	0	2	0	0	0	0	hic	0	0	0
+svaziland	3	0	3	yürüyor:EMRELIC 3	3	0	0	0	0	0	0	hic	0	0	0
+swat-devleti	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+taceddin	9	9	0	EMRELIC 6	0	0	0	0	0	0	8	bitti	0	0	0
+tahiti	21	20	1	KASA 20	0	0	1	0	0	0	0	hic	0	0	0
+taino-seflikleri	1	1	0	EMRELIC 1	0	0	0	0	0	0	2	bitti	0	0	0
+taiping	21	7	14	HAVVA 7	0	0	14	0	0	0	0	hic	0	0	0
+tairona	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+talis-hanligi	9	7	2	KASA 6, MAC 2	0	1	1	0	0	0	4	yarim	0	0	0
+tambralinga	1	1	0	UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+tanganika	7	1	6	yürüyor:EMRELIC 5, ELENEN 1	5	0	1	0	0	0	0	hic	0	0	0
+taranto-prensligi	6	6	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+tay-son	7	7	0	UMIT 5, ELENEN 1	0	0	0	0	0	0	7	yarim	0	0	0
+tazmanya-aborijinleri	5	5	0	HAVVA 5, KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+teke	12	11	1	EMRELIC 8	0	0	1	0	0	0	10	bitti	0	0	0
+tekrur	9	7	2	HAVVA 7, UMIT 5	0	0	2	0	0	0	0	hic	0	0	0
+teodoro	4	3	1	KASA 3	0	0	1	0	0	0	0	hic	0	0	0
+teuton-devleti	24	20	4	KASA 17	0	0	4	0	0	0	16	yarim	0	0	0
+tibet	4	3	1	KASA 3	0	0	1	0	0	0	6	yarim	0	0	0
+tibet-ganden-phodrang	30	17	13	KASA 17, ELENEN 12	0	0	13	0	0	0	9	yarim	0	0	0
+tidore-sultanligi	4	4	0	UMIT 3, ELENEN 1	0	0	0	0	0	0	5	bitti	0	0	0
+tilantongo-mixtek	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+timor-leste	4	4	0	UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+tio	5	5	0	HAVVA 5, UMIT 4	0	0	0	0	0	0	0	hic	0	0	0
+tirol-kontlugu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+tiv	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+tlingit	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+togo	3	0	3	yürüyor:EMRELIC 3	3	0	0	0	0	0	0	hic	0	0	0
+tokat-emirligi	2	0	2	-	0	0	2	0	0	0	-	-	0	0	0
+tondo	1	0	1	-	0	0	1	0	0	0	0	hic	0	0	0
+tonga-kralligi	5	3	2	KASA 3	0	0	2	0	0	0	0	hic	0	0	0
+topia	7	6	1	HAVVA 6	0	0	1	0	0	0	0	hic	0	0	0
+toro	6	5	1	UMIT 4, HAVVA 4	0	1	0	0	0	0	0	hic	0	0	0
+torva	4	4	0	HAVVA 4, UMIT 3	0	0	0	0	0	0	0	hic	0	0	0
+toskana	19	18	1	KASA 15, EMRELIC 13	0	0	1	0	0	0	17	yarim	0	0	0
+touggourt	4	0	4	-	0	1	3	0	0	0	0	hic	0	0	0
+trablus-kontlugu	5	5	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+trablusgarp-ocagi	45	45	0	MAC 45	0	0	0	0	0	0	45	bitti	0	0	0
+trabzon-rum	32	32	0	EMRELIC 27	0	0	0	0	0	0	36	az kaldi	0	0	0
+tran-hanedani	4	4	0	UMIT 3	0	0	0	0	0	0	4	yarim	0	0	0
+transkafkasya	13	13	0	KASA 13	0	0	0	0	0	0	0	hic	0	0	0
+transkei	5	0	5	yürüyor:EMRELIC 1	1	4	0	0	0	0	0	hic	0	0	0
+transvaal	15	13	2	MAC 12	0	0	2	0	0	0	14	bitti	0	0	0
+travankur	23	22	1	HAVVA 20	0	0	1	0	0	0	0	hic	0	0	0
+trento-piskoposlugu	16	15	1	KASA 15	0	0	1	0	0	0	0	hic	0	0	0
+trinh-lordlari	5	5	0	UMIT 5	0	0	0	0	0	0	5	bitti	0	0	0
+trinidad-tobago	7	6	1	EMRELIC 6	0	0	1	0	0	0	8	bitti	0	0	0
+tripura-manikya	6	6	0	HAVVA 6	0	0	0	0	0	0	0	hic	0	0	0
+tsvana	9	8	1	HAVVA 7, UMIT 5	0	0	1	0	0	0	0	hic	0	0	0
+tuareg-accer	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+tuareg-adag	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+tuareg-ahaggar	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+tuareg-air	4	4	0	HAVVA 4, UMIT 3	0	0	0	0	0	0	0	hic	0	0	0
+tuareg-ivellemmedan	5	5	0	UMIT 5, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+tubu-tibesti	9	6	3	HAVVA 6, UMIT 5, yürüyor:EMRELIC 2	2	1	0	0	0	0	0	hic	0	0	0
+tui-tonga-imparatorlugu	12	5	7	HAVVA 5, KASA 1	0	7	0	0	0	0	0	hic	0	0	0
+tunciler	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+tungning	8	8	0	KASA 8	0	0	0	0	0	0	0	hic	0	0	0
+tunus	4	4	0	MAC 4	0	0	0	0	0	0	4	yarim	0	0	0
+tunus-beyligi-fransiz	22	22	0	MAC 22, ELENEN 3	0	0	0	0	0	0	24	bitti	0	0	0
+tunus-krallik	7	7	0	MAC 7, ELENEN 2	0	0	0	0	0	0	8	bitti	0	0	0
+tunus-ocagi	60	60	0	MAC 57, KASA 3	0	0	0	0	0	0	62	bitti	0	0	0
+tututepec	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+tututepec-krallik	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+tuvalu	6	0	6	-	0	6	0	0	0	0	0	hic	0	0	0
+tver	8	5	3	KASA 3	0	3	0	0	0	0	0	hic	0	0	0
+uganda	5	0	5	yürüyor:EMRELIC 2	2	0	3	0	0	0	0	hic	0	0	0
+uganda-protektorasi	4	1	3	yürüyor:EMRELIC 2, UMIT 1, HAVVA 1	2	1	0	0	0	0	0	hic	0	0	0
+unmik-kosova	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+untac	10	10	0	UMIT 7, ELENEN 3	0	0	0	0	0	0	0	hic	0	0	0
+untaet	3	3	0	UMIT 2, ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+untea	6	6	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+urbino-dukaligi	13	5	8	KASA 4	0	6	2	0	0	0	0	hic	0	0	0
+urgell	1	1	0	HAVVA 1	0	0	0	0	0	0	0	hic	0	0	0
+ute	13	13	0	HAVVA 13	0	0	0	0	0	0	0	hic	0	0	0
+utrecht-piskoposlugu	5	3	2	KASA 3	0	1	1	0	0	0	0	hic	0	0	0
+vaday	15	15	0	HAVVA 15, UMIT 13	0	0	0	0	0	0	0	hic	0	0	0
+vaghela	3	3	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+valais-cumhuriyeti	2	2	0	KASA 2	0	0	0	0	0	0	0	hic	0	0	0
+valensiya-kralligi	5	4	1	HAVVA 4	0	0	1	0	0	0	0	hic	0	0	0
+valo	5	5	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+van-diemens-land	4	4	0	KASA 4	0	0	0	0	0	0	0	hic	0	0	0
+vanuatu-topluluklari	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+varsova-dukaligi	12	9	3	KASA 7	0	0	3	0	0	0	0	hic	0	0	0
+vasulu	12	10	2	HAVVA 8, UMIT 7	0	0	2	0	0	0	0	hic	0	0	0
+vedday-sultanligi	8	7	1	UMIT 7, HAVVA 7	0	1	0	0	0	0	0	hic	0	0	0
+veligosti-damala-baronluk	1	1	0	-	0	0	0	0	0	0	0	hic	0	0	0
+venda	4	4	0	UMIT 4, HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+venda-bantustan	5	0	5	-	0	5	0	0	0	0	0	hic	0	0	0
+vendat	5	5	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+venedik	165	152	13	EMRELIC 130, MAC 41, KASA 12	0	0	13	0	0	0	119	az kaldi	0	0	0
+venedik-1848	7	4	3	KASA 4	0	1	2	0	0	0	0	hic	0	0	0
+venezuela-genel-kaptanligi	5	5	0	EMRELIC 5	0	0	0	0	0	0	6	bitti	0	0	0
+venezuela-ilk-cumhuriyet	11	0	11	-	0	0	11	0	0	0	-	-	0	0	0
+vercelli-komunu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+verona-scaliger	7	7	0	KASA 5	0	0	0	0	0	0	0	hic	0	0	0
+vidin-carligi	7	7	0	HAVVA 7	0	0	0	0	0	0	0	hic	0	0	0
+vientiane-krallik	3	3	0	UMIT 2	0	0	0	0	0	0	0	hic	0	0	0
+vietnam-dc	3	3	0	UMIT 3	0	0	0	0	0	0	7	bitti	0	0	0
+vietnam-imparatorlugu-1945	4	3	1	UMIT 2, ELENEN 1	0	1	0	0	0	0	4	yarim	0	0	0
+vijayanagara	7	7	0	HAVVA 6	0	0	0	0	0	0	6	yarim	0	0	0
+viktorya-kolonisi	3	3	0	HAVVA 3, KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+visconti	26	20	6	KASA 11	0	0	6	0	0	0	0	hic	0	0	0
+visconti-signoria	8	8	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+vollayta-kralligi	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+waiwai-halki	1	1	0	-	0	0	0	0	0	0	0	hic	0	0	0
+weihaiwei-ingiliz	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+westfalya-krallik	11	9	2	KASA 9	0	1	1	0	0	0	0	hic	0	0	0
+whydah-kralligi	1	0	1	-	0	0	1	0	0	0	-	-	0	0	0
+wicita	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+wurttemberg	15	15	0	EMRELIC 10, KASA 5	0	0	0	0	0	0	11	yarim	0	0	0
+xhosa	8	8	0	UMIT 8, HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+yadava	6	6	0	HAVVA 5	0	0	0	0	0	0	0	hic	0	0	0
+yafna	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+yao	7	4	3	HAVVA 4, UMIT 3	0	3	0	0	0	0	0	hic	0	0	0
+yaroslavl-knezligi	3	2	1	KASA 2	0	1	0	0	0	0	0	hic	0	0	0
+yatenga	10	10	0	UMIT 10, HAVVA 10	0	0	0	0	0	0	0	hic	0	0	0
+yavapai	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+yeke	6	4	2	UMIT 4, HAVVA 4	0	1	1	0	0	0	0	hic	0	0	0
+yeni-guney-galler	16	15	1	KASA 15	0	0	1	0	0	0	0	hic	0	0	0
+yeni-hebridler-kondominyumu	1	1	0	KASA 1	0	0	0	0	0	0	0	hic	0	0	0
+yeni-hollanda	8	7	1	HAVVA 6	0	0	1	0	0	0	0	hic	0	0	0
+yeni-ispanya-ilk-donem	13	9	4	HAVVA 8	0	4	0	0	0	0	0	hic	0	0	0
+yeni-isvec	5	2	3	HAVVA 2	0	1	2	0	0	0	0	hic	0	0	0
+yeni-zelanda	16	13	3	HAVVA 13, KASA 4, yürüyor:HAVVA 3	3	0	0	0	0	0	0	hic	0	0	0
+yeni-zelanda-birlesik-kabileler	2	2	0	HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+yesilburun	5	1	4	yürüyor:EMRELIC 4, ELENEN 1	4	0	0	0	0	0	0	hic	0	0	0
+yogyakarta	5	5	0	UMIT 4, ELENEN 1	0	0	0	0	0	0	7	bitti	0	0	0
+yugoslavya	23	22	1	HAVVA 20	0	0	1	0	0	0	0	hic	0	0	0
+yugoslavya-federal	3	3	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+yugoslavya-federal-cumhuriyeti	10	8	2	HAVVA 8	0	1	1	0	0	0	0	hic	0	0	0
+yukari-volta-burkina	6	0	6	yürüyor:EMRELIC 6	6	0	0	0	0	0	0	hic	0	0	0
+yukari-volta-somurgesi	2	0	2	yürüyor:EMRELIC 2	2	0	0	0	0	0	0	hic	0	0	0
+yunanistan-cumhuriyeti	8	8	0	HAVVA 8	0	0	0	0	0	0	0	hic	0	0	0
+yunanistan-gecici-demokratik-hukumet	4	1	3	HAVVA 1	0	2	1	0	0	0	0	hic	0	0	0
+yupik	4	4	0	HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+zahir-el-omer-seyhligi	9	8	1	HAVVA 8	0	0	1	0	0	0	0	hic	0	0	0
+zakafkasya-sfsc	6	6	0	KASA 6	0	0	0	0	0	0	0	hic	0	0	0
+zambiya	4	0	4	yürüyor:EMRELIC 1	1	1	2	0	0	0	0	hic	0	0	0
+zapotek-krallik	4	4	0	HAVVA 4	0	0	0	0	0	0	0	hic	0	0	0
+zende	7	5	2	EMRELIC 5, UMIT 4	0	2	0	0	0	0	0	hic	0	0	0
+zengibar-bagimsiz-sultanlik	1	1	0	ELENEN 1	0	0	0	0	0	0	0	hic	0	0	0
+zengibar-halk-cumhuriyeti	8	4	4	yürüyor:EMRELIC 4, ELENEN 2	4	0	0	0	0	0	0	hic	0	0	0
+zerma	3	3	0	UMIT 3, HAVVA 3	0	0	0	0	0	0	0	hic	0	0	0
+zeta	19	19	0	HAVVA 17	0	0	0	0	0	0	0	hic	0	0	0
+zevave	1	0	1	-	0	0	1	0	0	0	-	-	0	0	0
+zeyla-emirlik	2	2	0	HAVVA 2, UMIT 1	0	0	0	0	0	0	0	hic	0	0	0
+zimbabve-kralligi	2	2	0	UMIT 2, HAVVA 2	0	0	0	0	0	0	0	hic	0	0	0
+zimbabve-rodezya	6	2	4	yürüyor:EMRELIC 4, ELENEN 2	4	0	0	0	0	0	0	hic	0	0	0
+zulu-kralligi	11	11	0	MAC 11	0	0	0	0	0	0	13	bitti	0	0	0
+zuni	10	7	3	HAVVA 7	0	3	0	0	0	0	0	hic	0	0	0
+(devlete bağlı değil · toprak değiştiren)	1476	0	1476	-	0	19	0	1457	0	1457	-	kapsama alındı; bakılıp bakılmadığı deftere yazılmamış	1457	0	0
+(devlete bağlı değil · toprak değiştirmeyen ya da yazılı değil)	2077	0	2077	-	0	0	0	2077	0	0	-	kapsam dışı	0	2014	63
