@@ -6249,3 +6249,35 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-SEVERIN-0101-6 (bulunamadı): Majdanpek'in 1882 öncesi yerleşim kanıtı ve zinciri. Vişesav kalesinin kesin yeri; Poreç'in 1458-1730 arası ve Sırbistan'a katılma günü; Golubac'ın 1689-1830 arası kendi günleri (zincir Pasarofça'dan). Açılamadı: academia.edu 32079076 (Golubac, 14. yy; 403), spomenici.heritage.gov.rs. Okunmadı: Ćirković, Golubac u srednjem veku (1968); G. Simić, Srednjovekovni grad Golubac (2012); TDV güvercinlik (kapalı).
 - [ ] B-SEVERIN-0101-7 (bulunamadı): Strehaia'nın ilk belge yılı ve banlığın Severin'den oraya taşınma günü. Haçeg için 1526-1556 arası kendi günleri (zincir Szászsebes'ten).
 - [ ] B-SEVERIN-0101-8 (açılamadı): doctorate.ulbsibiu.ro (Bănuț tezi, bağlantı yok), old.cimec.ro (Udrea, ad çözülmedi), library.hungaricana.hu (Mediaevalia Transilvanica 2001-2002, 403). TDV fethulislam/vidin bugün denenmedi (kapalı).
+
+### DUZELT-GD-ASYA-0101 (1.01.2027)
+
+- [ ] B-GDASYA-0101-01 (motor): Buton adası motorun kara katmanında yok; Baubau yalnız kamera noktası, zincir hazır (MOTOR-LISTE-GD-ASYA-0101). İslâm'a geçiş yılı da çelişkili (Ç-GDASYA-0101-2).
+- [ ] B-GDASYA-0101-02 (bulunamadı): Luwu: 1905 seferinin günü ve Luwu sözleşmesi; Palopo'dan önceki merkez Malangke için koordinatı okunmuş nokta. lobo.journals.yorku.ca makaleleri denenmedi (site daha önce 403 verdi).
+- [ ] B-GDASYA-0101-03 (bulunamadı): Pagaruyung: 1821 antlaşmasının günü (arama yalnız Vikipedi verdi), 1685 antlaşması (m-025902, kaynağı yok) ve 1833 bitişinin krallığın sonu olduğunu söyleyen kaynak; Hadler (JAS) Cambridge'de kapalı, Dobbin 1977 bulunamadı.
+- [ ] B-GDASYA-0101-04 (bulunamadı): Banten Girang'ın alınışı 1526 ya da 1527 başı (m-039529, Miksic), Banten kırılması 1527-06-22; okunan Hall gün vermez, Ricklefs 1523-24 der.
+- [ ] B-GDASYA-0101-05 (bulunamadı): Sipsong Panna (1568) ve Şan beyliklerinin (1556-59, Harvey s. 165) Birmanya himayesi: başlangıç okundu, bitişi okunmadığı için künyeye tabi yazılmadı; Harvey Anaukpetlun'un (1605-28) Kenghung'u geri aldığını yazar.
+- [ ] B-GDASYA-0101-06 (motor): Banda Neira 1512-1621 veride doğru, haritada boyanmıyor.
+- [ ] B-GDASYA-0101-07 (açılamadı): Ternate (1663 sonrası) ve Tidore (1667: Hall «forced the ruler of Tidore to recognize Dutch overlordship») himayesi ile Nuku'nun 1801'i: Andaya 1993 ve Widjojo 2009 (Brill) açılmadı; künyeye tabi yazılmadı.
+- [ ] B-GDASYA-0101-08 (açılamadı): Timor iç noktaları 1769-1859: Hägerdal, Lords of the Land (açık erişim) library.oapen.org'da 500 verdi.
+- [ ] B-GDASYA-0101-09 (motor): Lan Xang 1707 bölünmesi iki ayrı boya ister.
+- [ ] B-GDASYA-0101-10 (motor): 28 Kasım 1975 Doğu Timor ilanı: dokuz gün, künye ve boya yok; Portekiz sahipliği duruyor.
+- [ ] B-GDASYA-0101-11 (denenmedi): Mangkunegaran (1757) için ayrı nokta (Wonogiri, Matesih); Hall ülkesinin yer listesini vermez.
+- [ ] B-GDASYA-0101-12 (bulunamadı): Saygon 25 Ağustos - Eylül 1945 Việt Minh denetimi: okunan LoC Fransızların şehri geri aldığı günü yazmaz; vietnam-dc künyesi 2 Eylül'de başlar.
+- [ ] B-GDASYA-0101-13 (denenmedi): Malolos Cumhuriyeti 1899: LoC (okundu) Malolos 31 Mart 1899'da düştü, başkent San Isidro'ya geçti, Kasım'da düzenli ordu dağıldı; cumhuriyetin elindeki öteki yerler aranmadı.
+- [x] B-GDASYA-0101-14 (karar uygulandı, 1 Ocak 2027): Endonezya 1945-1949: egemenlik devrine (27.12.1949) dek s: Hollanda, Cumhuriyet'in fiilen tuttuğu yer isg: endonezya-cumhuriyeti. Denetimi okunan 9 nokta işlendi (denetim/DUZELTME-GD-ASYA-0101-B14.tsv); kalan noktalar B-GDASYA-0101-20..25.
+- [ ] B-GDASYA-0101-15 (bulunamadı): Wetar için kaynaklı nokta (Ilwaki, GeoNames -7.93474/126.42864); okunan kitaplarda adı geçmiyor.
+- [ ] B-GDASYA-0101-16 (bulunamadı): Việt Bắc (Cao Bằng, Lạng Sơn) 1945-47 Việt Minh denetimi: LoC (okundu) Fransızların 1947 sonbaharında Çin sınırına yürüyüp bölgenin çoğunu geri aldığını yazar; yerlerin günü yok.
+- [ ] B-GDASYA-0101-17 (bulunamadı): Dien Bien Phu vadisinin 1954 öncesi sahiplik zinciri; nokta yalnız kamera için eklendi.
+- [ ] B-GDASYA-0101-18 (bulunamadı): Syriam (Philip de Brito, 1599-1613) ve 1752-1754'te Mon elinde kalan öteki Yukarı Birmanya kentleri (Pagan, Toungoo, Myingyan); yalnız Ava ve Prome okundu.
+- [ ] B-GDASYA-0101-19 (beklemede): UMIT'in GEZI-GUNEYDOGU-ASYA-UMIT-0101 listesinin son öbekleri gelmedi; gelenler 116 satırdır.
+- [ ] B-GDASYA-0101-20 (bulunamadı): Tegal, Pekalongan, Rembang, Jepara, Kudus, Purwokerto, Malang, Pasuruan, Blitar, Ponorogo, Bojonegoro, Banyuwangi, Trowulan, Demak, Sumenep: 15.11.1946-21.07.1947 Cumhuriyet denetimi ve Van Mook hattının hangi yanında kaldıkları. Lessmeister 2012 s. 237 yalnız alanı verir (Batavia-Semarang arası ve Surabaya'nın doğusu işgal edildi), kent adı vermez; BM belgesi S/542 (okundu) hattın ayrıntılı tarifini atlar. Haritada Hollanda.
+- [ ] B-GDASYA-0101-21 (bulunamadı): Sumatra'da Açe dışı noktalar (Bengkulu, Jambi, Lampung, Sibolga, Barus, Painan, Indrapura, Pagaruyung, Siak, Rengat, Kuala Simpang ve ötekiler): Cumhuriyet denetiminin başı ve sonu. Okunan: 1947 öncesi Hollanda yalnız Medan, Padang, Palembang kentlerindeydi (Lessmeister s. 237). Haritada Hollanda.
+- [ ] B-GDASYA-0101-22 (bulunamadı): Batavia, Semarang, Bandung, Bogor, Medan, Padang, Palembang: 2 Eylül 1945 sonrası Japon/Cumhuriyet/İngiliz/Hollanda el değiştirme günleri. Okunan: Eylül'de Batavia, Surabaya ve Semarang'ın geniş kesimleri silahlı Endonezyalılara geçmeye başladı (Lessmeister s. 77; gün ve sınır yok). Öteki Cava-Sumatra noktalarında Japon bitişi genel teslim günü 1945-09-02 kaldı.
+- [ ] B-GDASYA-0101-23 (bulunamadı): Banten, Madiun, Cirebon'da Cumhuriyet denetiminin 15.11.1946 öncesi başlangıcı; Banten, Surakarta ve Madiun'un Aralık 1948'deki kendi alınış günleri; Surakarta, Banten ve Madiun'un 1949 ateşkesi sonrası geri dönüş günleri. 19.12.1948'den sonra haritada Hollanda.
+- [ ] B-GDASYA-0101-24 (açılamadı): apps.dtic.mil AD1022242 (403), dfat.gov.au tarihî belgeler (bağlantı hatası), library.oapen.org Merdeka (500), Leiden deposu Brocades Zaalberg 2015 (robot). Denenmedi: FRUS 1947 c. VI (Wisconsin), Cribb atlası, Kahin 1952.
+- [ ] B-GDASYA-0101-25 (bulunamadı): Açe 1945-1947: kendi yönetimi için künye yok, Cumhuriyet'e katılma günü okunmadı (Sulistiyanto 2001 yalnız 1947); Batavia ve Surabaya'da İngiliz işgal döneminin bitişi.
+- [ ] B-GDASYA-0101-26 (bulunamadı): Pegu'da Arakan işgalinin bitiş günü (haritada 1600-01-01); Dili'ye taşınmanın 10 Ekim 1769 günü.
+- [ ] B-GDASYA-0101-27 (denenmedi): m-025041, m-025026, m-025260, m-025902'nin kaynak alanı tabandan boş; okunmuş akademik kaynak eklenmeli.
+- [ ] B-GDASYA-0101-28 (bulunamadı): Pakuan'ın düşüşü için 1579 yılı (Hall yalnız 1570'ler; aramada çıkan 8 Mayıs 1579 blog ve haber kaynaklı, kullanılmadı); Bogor'un Mataram'a geçiş yılı (1625 Surabaya'nın düşüşüdür); Bogor'un Pasundan dönemi.
+- [ ] B-GDASYA-0101-29 (beklemede): dünyada kur/bit ile çelişen etkisiz dilimler (denetim/KUR-BIT-CELISKI-0101.tsv); öteki paketlerdekiler sahiplerine dağıtılacak. Samudra Pasai 1281-1292 (GD-39): m-023520'nin dayanağı TDV metni açılamadı, nokta 1292'de başlar.

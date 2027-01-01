@@ -6944,7 +6944,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere sonrası (1347); künye t=1347 bu son tanığa dayanır."
  },
- { "kimlik":"m-008615","toprak":false,  "odak_yer":["Trowulan"], 
+ { "kimlik":"m-008615","toprak":false,  "odak_yer":["Patani"], 
   "t": "1365-01-01",
   "b": "Nagarakritagama Langkasuka'yı Majapahit bağlıları arasında sayar (1365)",
   "tur": "siyaset",
@@ -6964,7 +6964,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm XIII-4: «the Nagarakritagama, in 1365, enumerates the following as possessions of Majapahit: On the Malay Peninsula: Pahang, Hujung Tanah (Johore), Lengkasuka» · Bölüm XII-7: «Marco Polo speaks of the kingdom of Lochac, that is, Langkasuka on the Malay Peninsula.»",
   "gun": "1365 (yıl); gün yok",
   "kesinlik": "yil",
-  "ic_not": "Pencere sonrası (1365): künyenin son tanığı olduğu için yazıldı; 'bağlı' sayılması Cava vassallığının efektifliğini kanıtlamaz."
+  "ic_not": "Pencere sonrası (1365): künyenin son tanığı olduğu için yazıldı; 'bağlı' sayılması Cava vassallığının efektifliğini kanıtlamaz. | GD-ASYA-0101: odak Trowulan → Patani (Langkasuka Patani çevresindedir)"
  },
  { "kimlik":"m-003168","toprak":false,  "odak_yer":["Angkor"], 
   "onem": 2,
@@ -8226,7 +8226,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Cebu'ya varış günü bu oturumda okunan kaynaklarda yok."
  },
- { "kimlik":"m-011438","toprak":true,  "odak_yer":["Legazpi","Cebu"], 
+ { "kimlik":"m-011438","ic_not_ikiz":"GD-ASYA-0101: silinen ikiz m-025287 1565-01-01 «Legazpi seferi Cebu'da ilk İspanyol yerleşimini kurdu.» (data/devletler.js) · GD-ASYA-0101: silinen ikiz m-025298 1565-04-27 «Miguel López de Legazpi, Cebu'ya çıkarıp Filipinler'deki ilk kalıcı İspanyol yerleşimini kurdu — Maynila'dan 6 yıl önceki ilk adım» (data/devletler.js)","toprak":true,  "odak_yer":["Legazpi","Cebu"], 
   "onem": 2,
   "dunya": 1,
   "kapsam": "dis",
@@ -8237,13 +8237,10 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "t": "1565-04-27",
   "tur": "isgal",
   "b": "Legazpi Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu",
-  "taraflar": [
-   "ispanya",
-   "cebu-racaligi"
-  ],
+  "taraflar": ["ispanya","cebu-racaligi","ispanyol-filipinler","filipin-racaliklari"],
   "yer": "Cebu",
   "d": "Miguel Lopez de Legaspi 1564 sonunda Meksika'dan yola çıktı ve izleyen Nisan'da Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu; 1572'deki ölümünden önce Cebu, Leyte, Panay, Mindoro ve Luzon ovasında İspanyol denetimini yaydı.",
-  "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm İspanyollar Filipinler'de: «late in 1564, Miguel Lopez de Legaspi» · «landed on Cebu and planted the first Spanish settlement there»",
+  "kaynak": "Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm İspanyollar Filipinler'de: «late in 1564, Miguel Lopez de Legaspi» · «landed on Cebu and planted the first Spanish settlement there» · R. E. Dolan (ed.), Philippines: A Country Study (Library of Congress, 1991/1993; DTIC ADA264998, okundu), bl. 1: 1565 (gün yazmaz)",
   "gun": "1565-04-27 (Cuma)",
   "kesinlik": "gun",
   "ic_not": "UMIT-1115 maritim: gün Legazpi'nin kendi seyir raporundan (Blair & Robertson, The Philippine Islands 1493-1803, cilt 2, Project Gutenberg #13280: «we reached the port of Çibu on Friday, April 27, 1565») ve aynı ciltteki Legazpi seferi anlatısından («did not reach their destination until the twenty-seventh and thirtieth of April»); iki ayrı belge, tam metin okundu. Hall yalnız 'Nisan' der, TDV filipinler yalnız 1565. Cebu kasabasının ele geçirilişi 28 Nisan (aynı cilt, özet)."

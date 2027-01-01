@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3258,
-  "silinen": 880,
-  "kunye": 98
+  "madde": 3288,
+  "silinen": 896,
+  "kunye": 99
  },
  "maddeler": [
   {
@@ -12391,14 +12391,32 @@
   {
    "kimlik": "m-008466",
    "dosya": "data/kronoloji_sinir_asya.js",
-   "t": "1351-01-01",
+   "t": "1351-03-04",
    "alanlar": [
-    "d"
+    "d",
+    "gun",
+    "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "GD-ASYA-0101"
    ],
-   "d": "U Thong (I. Ramathibodi), Chao Phraya, Lop Buri ve Pa Sak nehirlerinin birleştiği adada Ayutthaya'yı başkent yaparak yeni bir Tay krallığı kurdu. Coedès'e göre bu hükümdar Syam (Sukhothai) ile Lavo'yu (Lopburi) birleştirdi. Saray kültürünü Angkor örneğine göre biçimlendiren bu devlet, zamanla Sukhothai'yi, kuzeydeki Lan Na'yı ve Tenasserim kıyılarını nüfuzu altına aldı. Kuruluş için 1350 yılı da verilir; kroniğin verdiği gün ise 4 Mart 1351'e denk gelir."
+   "eski_t": "1351-01-01",
+   "d": "U Thong (I. Ramathibodi), Chao Phraya, Lop Buri ve Pa Sak nehirlerinin birleştiği adada Ayutthaya'yı başkent yaparak yeni bir Tay krallığı kurdu. Coedès'e göre bu hükümdar Syam (Sukhothai) ile Lavo'yu (Lopburi) birleştirdi. Saray kültürünü Angkor örneğine göre biçimlendiren bu devlet, zamanla Sukhothai'yi, kuzeydeki Lan Na'yı ve Tenasserim kıyılarını nüfuzu altına aldı. Kuruluş için 1350 yılı da verilir; kroniğin verdiği gün ise 4 Mart 1351'e denk gelir.",
+   "gun": "4 Mart 1351",
+   "yer": "Ayutthaya, Lopburi, Tavoy (Dawei), Mergui (Myeik), Nakhon Si Thammarat, Songkhla, Phuket (Thalang), Chanthaburi, Kanchanaburi, Phetchaburi, Trang, Chumphon, Surat Thani, Suphan Buri"
+  },
+  {
+   "kimlik": "m-008468",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1351-03-04",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "eski_t": "1351-01-01",
+   "gun": "4 Mart 1351"
   },
   {
    "kimlik": "m-008482",
@@ -13235,6 +13253,18 @@
    "eski_b": "Gucerat Sultanlığı Wadhwan'yi Delhi Sultanlığı'dan devraldı — Wadhwan",
    "b": "Wadhwan, Delhi Sultanlığı'ndan Gucerât Sultanlığı'na geçti",
    "d": "Gucerât Delhi'den kopup bağımsız sultanlık olunca Wadhwan da yeni sultanlığın toprağı oldu."
+  },
+  {
+   "kimlik": "m-009199",
+   "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
+   "t": "1407-06-16",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Hanoi (Thăng Long), Cao Bằng, Lạng Sơn, Huế (Phú Xuân), Hai Phong, Nam Dinh, Thanh Hoa, Vinh, Son Tay, Ninh Binh, Bac Giang, Quang Tri"
   },
   {
    "kimlik": "m-009203",
@@ -20181,6 +20211,18 @@
    "b": "Nachtigal, Togo kıyısında yerel şefle antlaşma imzaladı; Alman Togolandı himayesi başladı"
   },
   {
+   "kimlik": "m-016342",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1885-11-28",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "yer": "Mandalay, Halin"
+  },
+  {
    "kimlik": "m-016344",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1886-01-01",
@@ -23147,7 +23189,7 @@
    "eski_b": "Japonya'nın genel teslimi: Kuril adaları Sovyet, Ogasawara ve Volkan adaları ABD, Hainan Çin Cumhuriyeti denetimine geçti",
    "b": "Japonya'nın genel teslimi: Kuril, Ogasawara ve Volkan adaları ile Hainan Japonya'nın elinden çıktı",
    "d": "Sovyet birlikleri Ağustos sonu ile Eylül başında Kuril adalarını işgal etti. Ogasawara/Volkan adaları teslimden sonra ABD askerî idaresine, Hainan'daki Japon birlikleri teslimle Çin Cumhuriyeti'ne geçti. Hollanda Doğu Hint Adaları’ndaki Japon işgali de bu teslimle hukuken sona erdi.",
-   "yer": "Kuril Adaları, Ogasawara, Volkan Adaları, Hainan, Leti, Kisar, Wetar, Naze, Isen, Wadomari, Chabana, Wake Adası, Etorofu, Matsumoto, Yoshino"
+   "yer": "Kuril Adaları, Ogasawara, Volkan Adaları, Hainan, Leti, Kisar, Wetar, Naze, Isen, Wadomari, Chabana, Wake Adası, Etorofu, Matsumoto, Yoshino, Palopo, Pagaruyung, Pakuan Pajajaran"
   },
   {
    "kimlik": "m-018499",
@@ -23728,13 +23770,16 @@
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1949-12-27",
    "alanlar": [
+    "d",
     "yer"
    ],
    "dal": [
+    "GD-ASYA-0101",
     "BATI-0101",
     "METIN-A-0101"
    ],
-   "yer": "Batavia (Cakarta), Wetar, Kisar, Leti"
+   "d": "Lahey Yuvarlak Masa Konferansı sonucunda Kraliçe Juliana 27 Aralık 1949'da Amsterdam'da egemenliği Endonezya Birleşik Devletleri'ne devretti; Batı Yeni Gine Hollanda'da kaldı. Böylece Banda Açe, Medan, Palembang, Semarang, Bancarmasin, Makassar çevresi, Ambon ve Kupang ile Cumhuriyet'in yönettiği Yogyakarta ve Surakarta egemenlik bakımından da Endonezya'ya geçti.",
+   "yer": "Batavia (Cakarta), Wetar, Kisar, Leti, Palopo, Pagaruyung, Pakuan Pajajaran"
   },
   {
    "kimlik": "m-018596",
@@ -25902,6 +25947,20 @@
    "yer": "Asti"
   },
   {
+   "kimlik": "m-024175",
+   "dosya": "data/devletler.js",
+   "t": "1351-03-04",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "eski_t": "1388-01-01",
+   "eski_b": "Lavo (Lopburi) sona erdi",
+   "b": "Lavo (Lopburi) Ayutthaya Krallığı'na katıldı"
+  },
+  {
    "kimlik": "m-024187",
    "dosya": "data/kronoloji_sinir_komsu.js",
    "t": "1389-01-01",
@@ -26962,6 +27021,16 @@
    "eski_t": "1569-01-01"
   },
   {
+   "kimlik": "m-025334",
+   "dosya": "data/devletler.js",
+   "t": "1571-06-24",
+   "alanlar": [],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "eski_t": "1571-01-01"
+  },
+  {
    "kimlik": "m-025335",
    "dosya": "data/devletler.js",
    "t": "1571-01-01",
@@ -27593,6 +27662,16 @@
    "yer": "Besançon"
   },
   {
+   "kimlik": "m-025818",
+   "dosya": "data/devletler.js",
+   "t": "1669-12-08",
+   "alanlar": [],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "eski_t": "1669-01-01"
+  },
+  {
    "kimlik": "m-025819",
    "dosya": "data/devletler.js",
    "t": "1669-01-01",
@@ -28174,6 +28253,19 @@
    "eski_t": "1768-01-01",
    "eski_b": "Rusya Akkirman, Bender, Kili ve İsmail kalelerini işgal etti; Küçük Kaynarca (1774) ile iade",
    "b": "Rusya İsmail, Kili, Bender ve Akkirman’ı ele geçirdi; Küçük Kaynarca (1774) ile geri verdi"
+  },
+  {
+   "kimlik": "m-026367",
+   "dosya": "data/devletler.js",
+   "t": "1769-10-10",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "eski_b": "Portekiz idaresi Dili'ye taşındı, beylikler sömürge düzenine bağlandı",
+   "b": "Portekiz idaresi Lifau'dan Dili'ye taşındı, beylikler sömürge düzenine bağlandı"
   },
   {
    "kimlik": "m-026380",
@@ -33205,7 +33297,7 @@
     "DOGU-ASYA3-0101"
    ],
    "d": "Java'daki Hollanda kuvvetlerinin teslimiyle (9 Mart 1942) Hollanda Doğu Hint Adaları 2 Eylül 1945'e dek sürecek Japon askerî işgaline girdi; egemenlik hukuken Hollanda'da kaldı. Dış adaların fiilî işgal günleri farklıdır (Borneo, Sulawesi, Timor Ocak–Şubat 1942; Yeni Gine Nisan 1942).",
-   "yer": "Atapupu, Barito Hulu, Fakfak, Leti, Kisar, Wetar"
+   "yer": "Atapupu, Barito Hulu, Fakfak, Leti, Kisar, Wetar, Palopo, Pagaruyung, Pakuan Pajajaran"
   },
   {
    "kimlik": "m-232332",
@@ -35197,6 +35289,20 @@
    ],
    "eski_b": "Geçici hükümet Sardinya'ya katılma kararını protesto ederek çekildi; şehir İngiliz komutana kaldı.",
    "b": "Geçici hükümet Sardinya'ya katılma kararını protesto ederek çekildi; İngiliz temsilciler Cenova'yı ocak başında Sardinya'ya devretti."
+  },
+  {
+   "kimlik": "m-930104",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1579-01-01",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "d": "Banten hükümdarı Molana Yusuf 1579 dolaylarında Pajajaran'ın başkenti Pakuan'ı aldı ve hükümdar ailesini öldürttü; Sunda Krallığı ortadan kalktı. Priangan yaylasında Sumedang Larang beyliği kaldı.",
+   "yer": "Bandung, Pakuan Pajajaran, Ciaruteun yazıtı"
   },
   {
    "kimlik": "m-930203",
@@ -46769,6 +46875,424 @@
    "yer": "Honolulu, Hilo, Lahaina, Waimea (Kauai)"
   },
   {
+   "kimlik": "m-995300",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1428-01-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Lê Lợi Ming yönetimine son verip Lê hanedanını kurdu",
+   "d": "Ming'e karşı ayaklanmanın önderi Lê Lợi 1428'de tahta çıktı. Kurduğu Lê hanedanının tahtını 1527'de Mạc ailesi aldı.",
+   "gun": "1428 (yıl)",
+   "yer": "Hanoi (Thăng Long), Cao Bằng, Lạng Sơn, Huế (Phú Xuân), Hai Phong, Nam Dinh, Thanh Hoa, Vinh, Son Tay, Ninh Binh, Bac Giang, Quang Tri, Bac Ninh (Vu Ninh / Long Bien bolgesi)"
+  },
+  {
+   "kimlik": "m-995301",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1510-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Minkyinyo Ketumati'yi (bugünkü Toungoo) kurdu, Toungoo Ava'dan ayrı bir güç oldu",
+   "d": "Toungoo beyi Minkyinyo, Prome ve Yukarı Birmanya'daki isyancı prenslerle birlikte Ava'ya karşı durdu. 1510'da bugünkü Toungoo olan Ketumati'yi kurdu, surların içine bir göl kazdırdı.",
+   "gun": "1510 (yıl)",
+   "yer": "Toungoo"
+  },
+  {
+   "kimlik": "m-995302",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1599-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Arakan ve Toungoo Pegu'yu aldı",
+   "d": "Arakan kuvvetleri Syriam limanını aldı, Toungoo'nun askerleriyle birleşip 1599'da Pegu'yu kuşattı ve kral teslim oldu. Toungoo çekilirken kenti Arakanlılara bıraktı; onlar da Pegu'yu yaktı.",
+   "gun": "1599 (yıl)",
+   "yer": "Pegu"
+  },
+  {
+   "kimlik": "m-995303",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1752-04-23",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Monlar Ava'yı aldı, Toungoo hanedanı sona erdi",
+   "d": "Mon komutanı Talaban'ın ordusu Nisan 1752'de Ava'yı ele geçirdi; Toungoo hanedanının son kralı tahttan indirildi. Mon ordusunun büyük bölümü Pegu'ya döndü, Talaban Ava ülkesinde yetersiz kuvvetle kaldı.",
+   "gun": "Nisan 1752",
+   "yer": "Ava, Prome"
+  },
+  {
+   "kimlik": "m-995304",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1753-12-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Alaungpaya Ava'yı Monlardan geri aldı",
+   "d": "Alaungpaya Aralık 1753'te Ava'yı kuşattı. Pegu'dan yardım gelmeyince Monlar kenti geceleyin gizlice boşaltıp ırmak boyunca çekildi.",
+   "gun": "Aralık 1753",
+   "yer": "Ava"
+  },
+  {
+   "kimlik": "m-995305",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1754-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Prome Alaungpaya'nın yanına geçti",
+   "d": "Tutsak Ava kralının Pegu'da öldürülmesi üzerine deltadaki Birmanlar ayaklandı ve Prome'a girdi; Mon garnizonu kaçtı. Ava'dan çekilen Mon ordusu kenti kuşattı, Alaungpaya yardıma geldi.",
+   "gun": "1754 (yıl)",
+   "yer": "Prome"
+  },
+  {
+   "kimlik": "m-995306",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1621-02-07",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Bima hükümdarı La Ka'i İslâm'a geçti",
+   "d": "Bima hükümdarı La Ka'i 7 Şubat 1621'de İslâm'ı kabul etti ve Abdul Kahir adını aldı. Onu Sumatralı iki din adamı, Datuk ri Bandang ile Datuk ri Tiro eğitti.",
+   "gun": "7 Şubat 1621",
+   "yer": "Bima (Sumbawa)"
+  },
+  {
+   "kimlik": "m-995307",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1633-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Gova, Bima krallığını yendi",
+   "d": "Gova, batı Sumbawa'dan sonra 1633'te Bima'yı da ele geçirdi. Tambora, Sanggar ve Dompu krallıkları kısa süre sonra aynı sonu yaşadı.",
+   "gun": "1633 (yıl)",
+   "yer": "Bima (Sumbawa)"
+  },
+  {
+   "kimlik": "m-995308",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1667-11-18",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Gova, Bongaya Antlaşması'yla Bima'dan vazgeçti",
+   "d": "Gova, 18 Kasım 1667'de imzaladığı Bongaya Antlaşması'yla Bima üzerindeki üstünlüğünü bıraktı. Hollanda Doğu Hindistan Şirketi Gova'ya yardım eden Bima beyini sürdü, yerine kendisine yakın görünen bir bey koydu.",
+   "gun": "18 Kasım 1667",
+   "yer": "Bima (Sumbawa)"
+  },
+  {
+   "kimlik": "m-995309",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1908-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Bima, Hollanda Hindistanı'nın parçası oldu",
+   "d": "Sultan İbrahim 1908'de Hollanda ile uzun siyasi sözleşmeyi yaptı. Sözleşme Bima'yı Hollanda Hindistanı'nın parçası saydı; sömürge yönetimi zorla vergi toplamaya başladı.",
+   "gun": "1908 (yıl)",
+   "yer": "Bima (Sumbawa)"
+  },
+  {
+   "kimlik": "m-995310",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1905-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hollanda Luwu ülkesine yönetimini yerleştirdi",
+   "d": "Hollanda 1905'te yönetimini Luwu'ya ve kuzeyindeki Toraja yaylalarına yaydı. Luwu'nun merkezi Palopo'da sonradan bir Hollanda asistan-rezidanı oturdu.",
+   "gun": "1905 (yıl)",
+   "yer": "Palopo"
+  },
+  {
+   "kimlik": "m-995311",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1821-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Hollanda Padri Savaşı'na girdi, Minangkabau yaylasını işgale başladı",
+   "d": "Padri din adamlarıyla geleneksel önderler arasındaki çatışmada önderler Hollanda'yı yardıma çağırdı. Hollanda 1821'de savaşa girdi; iç yaylaların işgali 1820'lerde ilerledi. Minangkabau kral ailesi daha 1815'te öldürülmüştü.",
+   "gun": "1821 (yıl)",
+   "yer": "Pagaruyung"
+  },
+  {
+   "kimlik": "m-995312",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1833-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Minangkabau iç savaşı sona erdi, yayla Hollanda yönetiminde kaldı",
+   "d": "Padri hareketi ile soylu aileler ve Pagaruyung sarayı çevresindeki topluluklar 1803'ten 1833'e dek savaştı. Hollanda Bonjol'u kuşatıp aldı ve Batı Sumatra'nın fethini 1837'de tamamladı.",
+   "gun": "1833 (yıl)",
+   "yer": "Pagaruyung"
+  },
+  {
+   "kimlik": "m-995313",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-09-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "İngiliz birlikleri Batavia'ya çıktı, Cumhuriyet hükûmetini iş başında buldu",
+   "d": "Müttefikler, kendi birlikleri gelene dek düzeni korumayı teslim olan Japon ordusuna bırakmıştı. 29 Eylül 1945'te Batavia'ya (Cakarta) çıkan İngilizler Japonları silahsızlandıracak, savaş esirleriyle gözaltındakileri koruyacaktı. Karşılarında Sukarno'nun işleyen hükûmetini buldular ve ondan iş birliği istediler.",
+   "gun": "29 Eylül 1945",
+   "yer": "Batavia (Cakarta)"
+  },
+  {
+   "kimlik": "m-995314",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-10-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Cumhuriyet yanlıları Surabaya'da Japonları yendi, kentin yönetimini aldı",
+   "d": "Genç milliyetçiler ile yerel Cumhuriyet ordusu Ekim 1945 başında Surabaya'daki Japonları yendi ve büyük silah stoklarını ele geçirdi. Japon residentine gönderilen nota, bütün yönetim işlerinin artık Endonezyalıların elinde olacağını bildirdi.",
+   "gun": "Ekim 1945 başı",
+   "yer": "Surabaya"
+  },
+  {
+   "kimlik": "m-995315",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-11-24",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Surabaya Savaşı bitti, kent Cumhuriyet'in elinden çıktı",
+   "d": "28 Ekim 1945'te İngiliz birlikleriyle silahlı gençler arasında çatışma çıktı; İngiliz komutan Mallaby ve yüzlerce asker öldü. İngilizlerin karşı saldırısıyla başlayan ve 10-24 Kasım arasında süren savaş binlerce cana mal oldu. Bağımsızlık mücadelesinin bu en kanlı çarpışması müttefikleri Cumhuriyet'i muhatap almaya zorladı.",
+   "gun": "24 Kasım 1945",
+   "yer": "Surabaya"
+  },
+  {
+   "kimlik": "m-995316",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1946-11-15",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Linggadjati'de Hollanda, Cumhuriyet'in fiilî yetkisini tanıdı",
+   "d": "Cirebon yakınındaki Linggadjati'de varılan anlaşmayla Hollanda, Cumhuriyet'in Java, Madura ve Sumatra'daki fiilî yetkisini tanıdı. Hollanda'nın elinde Batavia çevresi, Bogor ile Bandung'a uzanan dar koridor ve Semarang, Surabaya, Medan, Padang, Palembang kentleri vardı. Banten, Cirebon ve Madiun Cumhuriyet tarafında kaldı.",
+   "gun": "15 Kasım 1946",
+   "yer": "Cirebon, Banten, Madiun"
+  },
+  {
+   "kimlik": "m-995317",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Açe, Endonezya Cumhuriyeti'ne katıldı",
+   "d": "Hollanda, bağımsızlık savaşı boyunca Açe'ye dokunmadı; Açe de başlangıçta sömürge öncesindeki bağımsızlığına döndüğünü düşünüyordu. Sukarno 1947'de özerklik ve İslâm hukuku sözü vererek Açe'yi Cumhuriyet'e katılmaya razı etti.",
+   "gun": "1947 (yıl)",
+   "yer": "Banda Açe, Meulaboh, Samudra Pasai"
+  },
+  {
+   "kimlik": "m-995318",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1947-07-21",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Birinci polis harekâtı: Hollanda Cumhuriyet'in topraklarına girdi",
+   "d": "Linggadjati'nin uygulanmasında anlaşma çıkmayınca Hollanda 21 Temmuz 1947'de harekâta geçti. Cirebon dahil Cumhuriyet'in limanlarını, Batavia ile Semarang arasını, Surabaya'nın doğusunu ve Palembang'ın petrol alanlarını işgal etti. Java'da Cumhuriyet'e batı uçta bir kesim ile Yogyakarta ve Surakarta çevresi kaldı. İki taraf 4 Ağustos'ta Güvenlik Konseyi'nin ateşkesini ilke olarak kabul etti.",
+   "gun": "21 Temmuz 1947",
+   "yer": "Cirebon"
+  },
+  {
+   "kimlik": "m-995319",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1948-12-19",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "İkinci polis harekâtı: Hollanda Yogyakarta'yı aldı",
+   "d": "Hollanda paraşütçüleri Yogyakarta yakınındaki Maguwo havaalanına indi ve 19 Aralık 1948'de Cumhuriyet'in başkentini aldı. Sukarno, Hatta ve öteki önderler tutuklandı. Hollanda, Cumhuriyet'in elinde kalan toprakları da işgal etti; General Sudirman birliklerine direnişi sürdürme emri verdi.",
+   "gun": "19 Aralık 1948",
+   "yer": "Yogyakarta, Surakarta (Solo), Banten, Madiun"
+  },
+  {
+   "kimlik": "m-995320",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1949-07-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Yogyakarta Cumhuriyet'e geri verildi",
+   "d": "Güvenlik Konseyi, Hollanda'dan Cumhuriyet'in başkentini geri vermesini istedi. Hollanda birlikleri Haziran 1949 sonunda Yogyakarta'dan çekildi; Sukarno ile Hatta Temmuz başında kente döndü.",
+   "gun": "Temmuz 1949",
+   "yer": "Yogyakarta"
+  },
+  {
+   "kimlik": "m-995321",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1625-01-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "yeni": true,
+   "b": "Mataram, Surabaya'yı aldı ve Batavia'nın güneyine yayıldı",
+   "d": "Surabaya uzun bir direnişten sonra 1625'te Mataram'a boyun eğdi. Ardından Sultan Agung denetimini batıya, Batavia'nın güneyine yaydı; burası Pajajaran'ın yıkılışından sonra ıssızlaşmıştı. Sıradaki hedefi Banten'di.",
+   "gun": "1625 (yıl)",
+   "yer": "Pakuan Pajajaran, Surabaya"
+  },
+  {
    "kimlik": "m-997801",
    "dosya": "data/kronoloji_sinir_balkan2_3012.js",
    "t": "1359-01-01",
@@ -48211,6 +48735,22 @@
     "ozet"
    ],
    "ozet": "Muhammed b. Felâh'ın kurduğu aşırı Şiî Müşa'şa' hareketi Ocak 1442'de Hüveyze'ye yerleşip burayı merkez yaptı; Safevîler'in 1508'de bölgeyi bağlamasından sonra hânedan vali olarak sürdü."
+  },
+  {
+   "kunye": "bima-sultanligi",
+   "alanlar": [
+    "ozet",
+    "tabi"
+   ],
+   "ozet": "Doğu Sumbawa'daki krallık; hükümdarı La Ka'i 1621'de İslâm'a geçti. 1633'te Gova'ya yenildi, 1667'den sonra Hollanda Doğu Hindistan Şirketi'nin üstünlüğünde sürdü, 1908'de Hollanda Hindistanı'na katıldı.",
+   "tabi": [
+    {
+     "f": "1667-11-18",
+     "t": "1908-01-01",
+     "ust": "hollanda-dogu-hint",
+     "kaynak": "L. Y. Andaya, The Heritage of Arung Palakka (KITLV 1981, OAPEN açık erişim, okundu), s. 280; Subari ve Anwar, Yupa: Historical Studies Journal 8/2 (2024), s. 263-272 (jurnal.fkip.unmul.ac.id, okundu)"
+    }
+   ]
   },
   {
    "kunye": "natalia",
@@ -51228,6 +51768,15 @@
    "kalan": "m-009414"
   },
   {
+   "kimlik": "m-024446",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1428-01-01",
+   "b": "Lê Lợi, Ming işgaline son verip hanedanı kurdu",
+   "kalan": "m-995300"
+  },
+  {
    "kimlik": "m-024452",
    "dal": [
     "BIRLESIK16"
@@ -51836,6 +52385,24 @@
    "kalan": "m-937003"
   },
   {
+   "kimlik": "m-024930",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1510-01-01",
+   "b": "Toungoo beyi Minkyinyo, Ketumati'yi (bugünkü Toungoo) kurdu",
+   "kalan": "m-995301"
+  },
+  {
+   "kimlik": "m-024931",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1510-01-01",
+   "b": "Toungoo (Mingyi Nyo önderliğinde), nominal üst otoritesi Ava'dan bağımsızlığını ilân etti",
+   "kalan": "m-995301"
+  },
+  {
    "kimlik": "m-024939",
    "dal": [
     "BIRLESIK16"
@@ -52250,6 +52817,15 @@
    "kalan": "m-011417"
   },
   {
+   "kimlik": "m-025287",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1565-01-01",
+   "b": "Legazpi seferi Cebu'da ilk İspanyol yerleşimini kurdu.",
+   "kalan": "m-011438"
+  },
+  {
    "kimlik": "m-025292",
    "dal": [
     "GUNEY-ASYA-0101"
@@ -52293,6 +52869,15 @@
    "t": "1565-01-05",
    "b": "Talikota'da Dekken ittifakının içinde Vijayanagara'ya karşı savaştı",
    "kalan": "m-011433"
+  },
+  {
+   "kimlik": "m-025298",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1565-04-27",
+   "b": "Miguel López de Legazpi, Cebu'ya çıkarıp Filipinler'deki ilk kalıcı İspanyol yerleşimini kurdu — Maynila'dan 6 yıl önceki ilk adım",
+   "kalan": "m-011438"
   },
   {
    "kimlik": "m-025303",
@@ -52467,6 +53052,15 @@
    "kalan": "m-011843"
   },
   {
+   "kimlik": "m-025429",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1595-01-01",
+   "b": "Arakan, Portekiz yardımıyla doğudaki Pegu'yu ele geçirdi",
+   "kalan": "m-995302"
+  },
+  {
    "kimlik": "m-025433",
    "dal": [
     "GUNEY-ASYA-0101"
@@ -52582,6 +53176,15 @@
    "t": "1620-01-01",
    "b": "Pilgrim'ler Plymouth Kolonisi'ni kurdu.",
    "kalan": "m-012194"
+  },
+  {
+   "kimlik": "m-025549",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1621-02-07",
+   "b": "Hükümdar La Ka'i İslâm'a geçip Abdul Kahir adını aldı; Sumatralı iki din adamı eğitti.",
+   "kalan": "m-995306"
   },
   {
    "kimlik": "m-025561",
@@ -53304,6 +53907,15 @@
    "kalan": "m-013650"
   },
   {
+   "kimlik": "m-026249",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1752-04-23",
+   "b": "Mon isyanı başkenti düşürdü, hanedan sona erdi",
+   "kalan": "m-995303"
+  },
+  {
    "kimlik": "m-026257",
    "dal": [
     "GUNEY-ASYA-0101"
@@ -53421,6 +54033,15 @@
    "t": "1768-09-25",
    "b": "Prithvi Narayan Shah, Kathmandu'yu alıp Nepal Krallığı'nın kuruluşunu resmen ilân etti; başkentini Gorkha'dan Kathmandu'ya taşıdı",
    "kalan": "m-013799"
+  },
+  {
+   "kimlik": "m-026360",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1769-01-01",
+   "b": "Yönetim merkezi Topasses baskısı/Hollanda tehdidiyle Lifau'dan Dili'ye taşındı.",
+   "kalan": "m-026367"
   },
   {
    "kimlik": "m-026363",
@@ -53709,6 +54330,15 @@
    "t": "1802-07-29",
    "b": "Anandrao Gaekwad'ın Baroda devleti İngiliz Doğu Hindistan Şirketi ile yardımcı kuvvet (subsidiary) antlaşması imzaladı (1805'te kesinleşti).",
    "kalan": "m-014421"
+  },
+  {
+   "kimlik": "m-026745",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1803-01-01",
+   "b": "Padri hareketi başladı, kraliyet ailesi ile çatışmaya girdi",
+   "kalan": "m-026750"
   },
   {
    "kimlik": "m-026777",
@@ -54025,6 +54655,15 @@
    "t": "1832-11-22",
    "b": "Batı Cezayir kabileleri tarafından emîrü'l-mü'minîn ilan edildi",
    "kalan": "m-039015"
+  },
+  {
+   "kimlik": "m-027300",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1833-01-01",
+   "b": "Padri Savaşı sonunda hânedan tükendi, bölge Hollanda idaresine geçti",
+   "kalan": "m-995312"
   },
   {
    "kimlik": "m-027308",
@@ -55353,6 +55992,15 @@
    "kalan": "m-018166"
   },
   {
+   "kimlik": "m-029685",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1942-01-01",
+   "b": "Japonya Kuzey Borneo'yu işgal etti, şirket yönetimi fiilen sona erdi.",
+   "kalan": "m-232988"
+  },
+  {
    "kimlik": "m-029687",
    "dal": [
     "DOGU-ASYA3-0101"
@@ -56300,6 +56948,24 @@
    "kalan": "m-018415"
   },
   {
+   "kimlik": "m-039299",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1947-07-21",
+   "b": "Birinci polis harekâtı (Operatie Product): Hollanda Java ve Sumatra'nın bir kısmını işgale girişti",
+   "kalan": "m-995318"
+  },
+  {
+   "kimlik": "m-039302",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1948-12-18",
+   "b": "İkinci polis harekâtı (Operatie Kraai): Cumhuriyet liderleri tutuklandı",
+   "kalan": "m-995319"
+  },
+  {
    "kimlik": "m-039331",
    "dal": [
     "LAB3-0101"
@@ -56361,6 +57027,24 @@
    "t": "1860-01-01",
    "b": "Antlaşmayla, 1816'da İngilizlere bırakılan Oudh sınırındaki etek arazisi Nepal'e geri verildi",
    "kalan": "m-015717"
+  },
+  {
+   "kimlik": "m-944505",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1633-01-01",
+   "b": "Gova, Bima krallığını yendi",
+   "kalan": "m-995307"
+  },
+  {
+   "kimlik": "m-944534",
+   "dal": [
+    "GD-ASYA-0101"
+   ],
+   "t": "1949-07-01",
+   "b": "Güvenlik Konseyi'nin çağrısından sonra Hollanda Yogyakarta'yı cumhuriyete geri verdi",
+   "kalan": "m-995320"
   }
  ]
 }
