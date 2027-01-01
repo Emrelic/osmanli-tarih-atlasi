@@ -1,0 +1,44 @@
+[
+ {
+  "kimlik": "m-009809",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1459-09-09",
+  "b": "Amasra'nın Cenevizlilerden alınışı",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009809",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1459-09-09",
+  "b": "Amasra'nın Cenevizlilerden alınışı",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009809",
+  "dosya": "data/olaylar_ek5.js",
+  "t": "1459-09-09",
+  "b": "Amasra'nın Cenevizlilerden alınışı",
+  "alan": "gun"
+ },
+ {
+  "kimlik": "m-009811",
+  "dosya": "data/kronoloji_italya_sehir.js",
+  "t": "1459-09-09",
+  "b": "Amasra kolonisinin Osmanlı'ya düşmesi",
+  "alan": "b"
+ },
+ {
+  "kimlik": "m-009811",
+  "dosya": "data/kronoloji_italya_sehir.js",
+  "t": "1459-09-09",
+  "b": "Amasra kolonisinin Osmanlı'ya düşmesi",
+  "alan": "d"
+ },
+ {
+  "kimlik": "m-009811",
+  "dosya": "data/kronoloji_italya_sehir.js",
+  "t": "1459-09-09",
+  "b": "Amasra kolonisinin Osmanlı'ya düşmesi",
+  "alan": "gun"
+ }
+]
