@@ -920,31 +920,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "Shouguo 2 (1116) 5. ay: ay ilk günü (Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 1116-06-12); gün yok. Gao Yongchang’ın kısa \"Büyük Yuan\" rejimi (Şubat–Haziran 1116) Liao’ya yazıldı — BEYANLI YAKLAŞIKLIK.",
   "sinir_id": []
  },
- { "kimlik":"m-003547","toprak":true, 
-  "t": "0928-01-01",
-  "devlet": "da-tianxing",
-  "taraflar": [
-   "da-tianxing"
-  ],
-  "b": "Zhao Shanzheng Da Tianxing'i kurdu; Dali Da Tianxing başkenti oldu",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Dali",
-  "yer_id": "Dali",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Dali (Yangjümie) Dachanghe'den Zhao Shanzheng'in Da Tianxing devletine geçti.",
-  "kaynak": "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」 · Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」",
-  "gun": "Tiancheng 3. yıl (928); gün yok",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "Önceki sahip (da-changhe, 902-928) bu kümenin dışında; Dali'nin 902-928 dilimi başka kümede."
- },
+ { "kimlik": "m-003547", "toprak": true, "t": "0928-01-01", "devlet": "da-tianxing", "taraflar": ["da-tianxing", "da-changhe", "nanzhao"], "b": "Zhao Shanzheng Da Tianxing'i kurdu; Dali Da Tianxing başkenti oldu", "tur": "toprak-kazanc", "onem": 2, "dunya": 1, "kapsam": "dis", "yer": "Dali", "yer_id": "Dali", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Dachanghe (Da Changhe) hanedanının son hükümdarı Zheng Long'u öldüren Yang Ganzhen, kendi adamı Zhao Shanzheng'i tahta çıkardı; Zheng ailesinin 927'deki sonunun ardından 928'de Da Tianxing devleti kuruldu. Dali (Yangjümie) ve yöresi Dachanghe'den Da Tianxing'e geçti. Zhao'nun hükümdarlığı yaklaşık on ay sürdü.", "kaynak": "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」 · Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」 · Theobald, chinaknowledge.de «Nanzhao» (okundu): «The Zheng family ruled until 927 and was then replaced by 趙善政 (r. 928-929), ruler of Da Tianxing 大天興, who was again followed by Yang Ganzhen 楊干真 (r. 930-937)…»", "gun": "Tiancheng 3. yıl (928); gün yok", "kesinlik": "yil", "sinir_id": [], "ic_not": "Önceki sahip (da-changhe, 902-928) bu kümenin dışında; Dali'nin 902-928 dilimi başka kümede.", "odak_yer": ["Dali"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Dali (Yangjümie) Dachanghe'den Zhao Shanzheng'in Da Tianxing devletine geçti.» ‖ «Zhao Shanzheng Dali'de Da Tianxing devletini ilan etti» (m-003552, kronoloji_cok_dogu_500_1281.js, 0928-01-01 · Sonraki Tang Mingzong Tiancheng 3. yıl (928); gün yok) metni: «Dachanghe hanedanının son hükümdarı Zheng Long'u öldüren Yang Ganzhen, kendi adamı Zhao Shanzheng'i tahta çıkardı ve devlet adı Da Tianxing oldu. Hükümdarlık yaklaşık on ay sürdü.» notu: Yıl: 滇載記/讀史方輿紀要/萬曆雲南通志üçü Tiancheng 3 (928) der; 萬曆雲南通志 ayrıca Tiancheng 1 (926)'da Zheng Long'un öldürülüp Zhao'nun dikildiğini söyler (devlet adı 3. yılda). Kaynaklar Ming-Qing derlemesidir. ‖ «Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu» (m-003551, kronoloji_cok_dogu_500_1281.js, 0928-01-01 · 927/928) metni: «Da Changhe 927’de Zheng ailesinin sonuyla yıkıldı; 928’de Zhao Shanzheng Da Tianxing devletini kurdu (Yang Ganzhen’in desteğiyle). Dali yöresi Da Tianxing’e geçti.» notu: ÇELİŞKİ: aynı kaynak tabloda Da Changhe için 903–927, Da Tianxing için 928–929; başka derlemeler (Vikipedi aynası) 927/928 farkını ve Yang Ganzhen’in rolünü farklı verir. Seçim: künye t=0928-01-01 (girdi) korundu. ‖ «Zhao Shanzheng Da Tianxing devletini ilan etti» (m-021312, devletler.js, 0928-01-01) ‖ «Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu; Da Changhe sona erdi» (m-021314, devletler.js, 0928-01-01)" },
  { "kimlik":"m-003557","toprak":true, 
   "t": "0929-01-01",
   "devlet": "da-yining",
@@ -1020,32 +996,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "BEYANLI YAKLAŞIKLIK: Meng Zhixiang Chengdu'a 926-02 (同光四年正月戊辰) vali olarak girdi (Xin Wudai 64) ve 933'te «Shu Kralı» olarak atandı (四年二月癸亥); imparatorluk ilanı resmi bağımsızlık günü sayıldı.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 己巳 → Jülyen 0934-03-16 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0934-03-21; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003630","toprak":true, 
-  "t": "0937-01-01",
-  "devlet": "dali-kralligi",
-  "taraflar": [
-   "dali-kralligi",
-   "da-yining"
-  ],
-  "b": "Duan Siping Dali Krallığı'nı kurdu; Dali yeni krallığın başkenti oldu",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Dali",
-  "yer_id": "Dali",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Duan Siping Yang Ganzhen'i yenip Dali'de krallığını ilan etti.",
-  "kaynak": "Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」 · Dian lüe (Siku quanshu), juan 7 (zh.wikisource.org/wiki/滇畧_(四庫全書本)/卷07, okundu): 「三年趙善政僣號大天興國干貞尋廢之自立僣號大義寧國　後晉天福元年通海節度使段思平討楊干貞干貞走死　二年段思平自立僣號大理國居羊苴咩城」",
-  "gun": "Tianfu 2. yıl (937); gün yok",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "ic_not": "Üç ayrı kaynak yılı 937 verir (滇略, 讀史方輿紀要); süre çelişkisi künyede."
- },
+ { "kimlik": "m-003630", "toprak": true, "t": "0937-01-01", "devlet": "dali-kralligi", "taraflar": ["dali-kralligi", "da-yining"], "b": "Duan Siping Dali Krallığı'nı kurdu; Dali yeni krallığın başkenti oldu", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Dali", "yer_id": "Dali", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Duan Siping Yang Ganzhen'i yenip ortadan kaldırdı, Dali'yi (Yangjümie) başkent yaptı; Zhao ve Yang hanedanları toplam dokuz yıl (928-937) ayakta kalmıştı.", "kaynak": "Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」 · Dian lüe (Siku quanshu), juan 7 (zh.wikisource.org/wiki/滇畧_(四庫全書本)/卷07, okundu): 「三年趙善政僣號大天興國干貞尋廢之自立僣號大義寧國　後晉天福元年通海節度使段思平討楊干貞干貞走死　二年段思平自立僣號大理國居羊苴咩城」 · Yang 2009", "gun": "Tianfu 2. yıl (937); gün yok", "kesinlik": "yil", "sinir_id": [], "ic_not": "Üç ayrı kaynak yılı 937 verir (滇略, 讀史方輿紀要); süre çelişkisi künyede.", "odak_yer": ["Dali"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Duan Siping Yang Ganzhen'i yenip Dali'de krallığını ilan etti.» ‖ «Duan Siping Dali Krallığı'nı kurdu; Da Yining sona erdi» (m-003633, kronoloji_cok_dogu_500_1281.js, 0937-01-01 · Sonraki Jin Tianfu 2. yıl (937); gün yok) metni: «Duan Siping Yang Ganzhen'i ortadan kaldırıp Dali'yi (Yangjümie) başkent yaptı; Zhao ve Yang hanedanları toplam dokuz yıl (928-937) ayakta kalmıştı.» notu: Dali künyesinin kuruluş maddesi (937-01-01) ile aynı olay; burada Da Yining'in sonu. ‖ «Duan Siping Dali Krallığı'nı kurdu» (m-021362, devletler.js, 0937-01-01) ‖ «Duan Siping Yang Ganzhen'i yendi; Da Yining sona erdi, Dali Krallığı kuruldu» (m-021364, devletler.js, 0937-01-01)" },
  { "kimlik":"m-003640", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «ının tahtı bırakmasının ardından Xu Gao (Li Bian) Jinling'de imparator ilan edilip ülke adını Tang koydu; Jinling Güney Tang başkenti oldu. ‖ Yangzhou yerleşiminin sahibi Yang Wu iken Güney Tang oldu.»","toprak":true, 
   "t": "0937-11-10",
   "devlet": "guney-tang",
@@ -3917,33 +3868,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil). | [01.01.2027: kaynak alanından taşınan çalışma notu] Ayudha hanedanı atlasta künyesiz → kunye_yeni.js `ayudha-kannauj` önerisi (boya gerekli). BEYAN: f=783 İNDRAYUDHA'NIN İLK TARİHLİ TANIĞI (cülus yılı değil); Vatsaraja'nın (Pratihara) ve Dharmapala'nın (Pala) vasal/tâbi kılma girişimleri M4'te anlatılır, Kannauj tahtı Ayudha elinde kaldı (puppet). t=815 Nagabhata II.",
   "sinir_id": []
  },
- { "kimlik":"m-004980","toprak":true, 
-  "t": "1090-01-01",
-  "devlet": "gahadavala",
-  "taraflar": [
-   "gahadavala",
-   "rashtrakuta-kannauj"
-  ],
-  "b": "Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı (1090)",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Kannauc",
-  "yer_id": "Kannauc",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "kuyruk2b"
-  ],
-  "d": "Chandradeva Kannauj'u Raştrakûta Gopala'dan alıp Banaras'ı ikinci başkent yaptı; yazıtları 1090-1100 arasını kapsar.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «The inscriptions of Chandradeva, the dates of which range from A.D. 1090 to 1100, prove that he was in possession of Kanauj, Banaras, and Ayodhya.» | TDV İslâm Ansiklopedisi, «Hindistan», https://islamansiklopedisi.org.tr/hindistan (22.10.2026'da okundu): «Gahadavalalar (Kannevc, 1090-1193)» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «after conquering Delhi and Ajmer from the Chahamanas, advanced with a large army against Jayachandra in A.D. 1193» | Kaynaklar ayrışıyor: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı.", "ic_not_kaynak":"(ic_not)",
-  "kesinlik": "yil",
-  "gun": "1090-01-01",
-  "ic_not": "Yıl hassasiyeti: yazıtların ilk yılı; gün yok. | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı.",
-  "sinir_id": []
- },
+ { "kimlik": "m-004980", "toprak": true, "t": "1090-01-01", "devlet": "gahadavala", "taraflar": ["gahadavala", "rashtrakuta-kannauj"], "b": "Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı (1090)", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Kannauc", "yer_id": "Kannauc", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "kuyruk2b"], "d": "Chandradeva Kannauj'u Raştrakûta Gopala'dan alıp Banaras'ı ikinci başkent yaptı; yazıtları 1090-1100 arasını kapsar.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «The inscriptions of Chandradeva, the dates of which range from A.D. 1090 to 1100, prove that he was in possession of Kanauj, Banaras, and Ayodhya.» | TDV İslâm Ansiklopedisi, «Hindistan», https://islamansiklopedisi.org.tr/hindistan (22.10.2026'da okundu): «Gahadavalalar (Kannevc, 1090-1193)» | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «after conquering Delhi and Ajmer from the Chahamanas, advanced with a large army against Jayachandra in A.D. 1193» | Kaynaklar ayrışıyor: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı. · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «seized the throne of Kanauj from the Rashtrakuta ruler Gopala»", "ic_not_kaynak": "(ic_not)", "kesinlik": "yil", "gun": "1090-01-01", "ic_not": "Yıl hassasiyeti: yazıtların ilk yılı; gün yok. | [01.01.2027: kaynak alanından taşınan çalışma notu] ÇELİŞKİ: TDV Gahadavala Kannevc 1090-1193 (esas alındı); M5 Chandawar savaşını 1193'te verir ama Harishchandra'nın 1197'de Kanauj'u elinde tuttuğunu söyler (kuyruk için bkz. sonraki dilim); Kuzey Hindistan yayınlarında 1194 de geçer, açılmadı.", "sinir_id": [], "odak_yer": ["Kannauc"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı» (m-022217, devletler.js, 1090-01-01)" },
  { "kimlik":"m-006230","toprak":true, 
   "t": "1193-01-01",
   "devlet": "gurlu",
@@ -10222,29 +10147,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. VI: The Delhi Sultanate, Bharatiya Vidya Bhavan, Bombay 1960 (archive.org: delhisultanate00bhar, tam metin okundu), «Sind: The Sumras»: \"domination of the Saffarids (A.D. 872-903) in Sind and the rise of two separate States, namely, Multan and Mansurah, after the fall of that dynasty\" | TDV İslâm Ansiklopedisi, «Mültan» maddesi, https://islamansiklopedisi.org.tr/multan (22.10.2026'da okundu), «Mültan»: \"375 (985) yılında şehri gören Muhammed b. Ahmed el-Makdisî, buraya İsmâilîler’in hâkim bulunduğunu\" | TDV İslâm Ansiklopedisi, «Mültan» maddesi, https://islamansiklopedisi.org.tr/multan (22.10.2026'da okundu), «Mültan»: \"Gazneli Mahmud Mültan’ı yedi günlük bir muhasaradan sonra zaptetti (396/1006)\" | başlangıç 903, Saffârî idaresinin sonu (yıl); bitiş 396/1006, hicrî ve milâdî yılın ortak ilk günü 1 Ocak 1006. Kaynaklar ayrışıyor: Majumdar VI 1010, TDV 396/1006 + yeniden zaptlar 1008/1010: TDV esas.",
   "sinir_id": []
  },
- { "kimlik":"m-005284", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] f=1114 bağımsızlık (yazıt); 1218-1281 sürekliliği için tanık YOK: BEYANLI SÜREKLİLİK. Ratanpur'un 1079'dan itibaren ikinci başkent oluşu: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"It was probably during his reign that Ratanpur was made the second capital of his family\"", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Ratanpur: Kalachuri Hanedanı — Ratnapura (Ratanpur) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Ratanpur Kalaçurileri 1114'te bağımsız oldu.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
-  "t": "1114-01-01",
-  "devlet": "kalacuri-ratnapura",
-  "taraflar": [
-   "kalacuri-ratnapura"
-  ],
-  "ic_not_ham_b":"Ratanpur: kalacuri-ratnapura egemenliği başladı", "b": "Ratanpur: Kalaçuriler bağımsız oldu",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Ratanpur",
-  "yer_id": "Ratanpur",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "zincir-basi"
-  ],
-  
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"in A.D. 1114, became independent during the latter part of Yasahkarna\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"He reigned at least up to A.D. 1218, but nothing definitely is known of his successor\" | Ratanpur'un 1079'dan itibaren ikinci başkent oluşu: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"It was probably during his reign that Ratanpur was made the second capital of his family\"", "ic_not_kaynak":"(künye t=null)",
-  "sinir_id": []
- },
+ { "kimlik": "m-005284", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] f=1114 bağımsızlık (yazıt); 1218-1281 sürekliliği için tanık YOK: BEYANLI SÜREKLİLİK. Ratanpur'un 1079'dan itibaren ikinci başkent oluşu: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"It was probably during his reign that Ratanpur was made the second capital of his family\"", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Ratanpur: Kalachuri Hanedanı — Ratnapura (Ratanpur) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Jajalladeva I 1114 tarihli yazıt bıraktı ve Tripuri Kalachurilerinin gücünün Yasahkarna'nın saltanatının son döneminde azalması üzerine bağımsız oldu; Chakrakota Naga reisi Somesvara'yı tutsak aldı, Suvarnapura (Sonpur) şefi Bhujavala'yı yendi.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»", "toprak": true, "t": "1114-01-01", "devlet": "kalacuri-ratnapura", "taraflar": ["kalacuri-ratnapura", "kalacuri-tripuri"], "ic_not_ham_b": "Ratanpur: kalacuri-ratnapura egemenliği başladı", "b": "Ratanpur: I. Jajalladeva Tripuri Kalaçurilerinden bağımsız oldu", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Ratanpur", "yer_id": "Ratanpur", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "zincir-basi", "konu-siyasi"], "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"in A.D. 1114, became independent during the latter part of Yasahkarna\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"He reigned at least up to A.D. 1218, but nothing definitely is known of his successor\" | Ratanpur'un 1079'dan itibaren ikinci başkent oluşu: R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"It was probably during his reign that Ratanpur was made the second capital of his family\" · R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur» (s. 64-65)", "ic_not_kaynak": "(künye t=null)", "sinir_id": [], "odak_yer": ["Tripuri"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Ratanpur Kalaçurileri 1114'te bağımsız oldu.» ‖ önceki başlık: «Ratanpur: Kalaçuriler bağımsız oldu» ‖ «I. Jajalladeva Tripuri Kalachurilerinden bağımsız oldu (1114 tarihli yazıt)» (m-005286, kronoloji_cok_dogu_500_1281.js, 1114-01-01 · 1114 (yazıt)) notu: BEYANLI YAKLAŞIKLIK: bağımsızlık yılı yazıt tarihinden alındı (Majumdar: \"latter part of Yasahkarna's reign\"). ‖ «Kalachuri Hanedanı — Ratnapura (Ratanpur) kuruldu / ilk kaynaklı tanık» (m-022379, devletler.js, 1114-01-01) notu: (yalnız yılı biliniyor)" },
  { "kimlik":"m-004328", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: Sonârgâon'a özgü Varman tanığı yok; Varmanlar 'Doğu Bengal'e egemen' ve başkentleri Vikramapura — Majumdar V Sonargaon'u Narayanganj bölgesinde bir pargana olarak anar. f=1026 'ikinci çeyrek' için çeyrek başı (YÜZYIL). ¦ BEYANLI YAKLAŞIKLIK: Dakka'ya özgü Varman tanığı yok; Vikramapura'nın (Munshiganj) ≈30 km kuzeyindeki Doğu Bengal toprağı. f=1026 'ikinci çeyrek' çeyrek başı (YÜZYIL).", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Sonârgâon: Varman Hanedanı (Vikramapura, Doğu Bengal) egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Varmanlar XI. yüzyılın ikinci çeyreğinde Doğu Bengal'de başa geçti; başkentleri Vikramapura'ydı. Sonârgâon'un onlara bağlandığı yıl kesin değil.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
   "t": "1026-01-01",
   "devlet": "varman-vanga",

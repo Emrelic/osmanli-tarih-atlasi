@@ -2326,27 +2326,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Metin Tianxian 3 bölümünde (ay yok); DEVLET_LISTESI dongdan künyesi t=0929-01-01 (928 sonu). 928-01-01 (yil) yazıldı ama yerleşim zincirinde bitiş 929-01-01 (kesişim beyanı)."
  },
- { "kimlik":"m-003551","toprak":true,  "odak_yer":["Dali Eski Kenti"], 
-  "t": "0928-01-01",
-  "b": "Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu",
-  "tur": "bolunme",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Dali",
-  "taraflar": [
-   "da-changhe",
-   "nanzhao"
-  ],
-  "d": "Da Changhe 927’de Zheng ailesinin sonuyla yıkıldı; 928’de Zhao Shanzheng Da Tianxing devletini kurdu (Yang Ganzhen’in desteğiyle). Dali yöresi Da Tianxing’e geçti.",
-  "kaynak": "Theobald, chinaknowledge.de «Nanzhao» (okundu): «The Zheng family ruled until 927 and was then replaced by 趙善政 (r. 928-929), ruler of Da Tianxing 大天興, who was again followed by Yang Ganzhen 楊干真 (r. 930-937)…»",
-  "gun": "927/928",
-  "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ: aynı kaynak tabloda Da Changhe için 903–927, Da Tianxing için 928–929; başka derlemeler (Vikipedi aynası) 927/928 farkını ve Yang Ganzhen’in rolünü farklı verir. Seçim: künye t=0928-01-01 (girdi) korundu."
- },
  { "kimlik":"m-003595","toprak":true,  "odak_yer":["Fuzhou"], 
   "t": "0933-01-01",
   "b": "Wang Lin (Wang Yanjun) imparator ilan etti: Büyük Min (Longqi dönemi)",
@@ -2728,46 +2707,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Astronomik yıl: MÖ 703 → -0702. Kuruluş tarihi bulunamadı."
  },
- { "kimlik":"m-003552","toprak":true,  "odak_yer":["Dali"], 
-  "t": "0928-01-01",
-  "b": "Zhao Shanzheng Dali'de Da Tianxing devletini ilan etti",
-  "tur": "kurulus",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Dali",
-  "taraflar": [
-   "da-tianxing"
-  ],
-  "d": "Dachanghe hanedanının son hükümdarı Zheng Long'u öldüren Yang Ganzhen, kendi adamı Zhao Shanzheng'i tahta çıkardı ve devlet adı Da Tianxing oldu. Hükümdarlık yaklaşık on ay sürdü.",
-  "kaynak": "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」 · Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」",
-  "gun": "Sonraki Tang Mingzong Tiancheng 3. yıl (928); gün yok",
-  "kesinlik": "yil",
-  "ic_not": "Yıl: 滇載記/讀史方輿紀要/萬曆雲南通志üçü Tiancheng 3 (928) der; 萬曆雲南通志 ayrıca Tiancheng 1 (926)'da Zheng Long'un öldürülüp Zhao'nun dikildiğini söyler (devlet adı 3. yılda). Kaynaklar Ming-Qing derlemesidir."
- },
- { "kimlik":"m-003560","toprak":true,  "odak_yer":["Dali"], 
-  "t": "0929-01-01",
-  "b": "Yang Ganzhen Zhao Shanzheng'i devirdi; Da Tianxing sona erdi",
-  "tur": "son",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Dali",
-  "taraflar": [
-   "da-tianxing",
-   "da-yining"
-  ],
-  "d": "Zhao Shanzheng'in Yang Ganzhen'e karşı tutumu soğuyunca Yang, ileri gelenleri rüşvetle yanına çekip Zhao'yu indirdi; Zhao on ay tahtta kalmıştı.",
-  "kaynak": "Nanzhao yeshi (Hu Wei baskısı) (zh.wikisource.org/wiki/南詔野史_(胡蔚本), okundu): 「明宗己丑天成四年，善政待干貞，恩禮寖衰，……干貞恃功怨望，遂賂結諸臣，廢善政而自立。善政在位僅十月。」「楊干貞於後唐明宗己丑天成四年奪大天興國趙善政之位，改國號曰大義甯國」",
-  "gun": "Sonraki Tang Mingzong Tiancheng 4. yıl (929); gün yok",
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-003560", "toprak": true, "odak_yer": ["Dali"], "t": "0929-01-01", "b": "Yang Ganzhen Zhao Shanzheng'i devirdi; Da Tianxing sona erdi", "tur": "son", "onem": 2, "dunya": 1, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Dali", "taraflar": ["da-tianxing", "da-yining"], "d": "Zhao Shanzheng'in Yang Ganzhen'e karşı tutumu soğuyunca Yang, ileri gelenleri rüşvetle yanına çekip Zhao'yu indirdi; Zhao on ay tahtta kalmıştı.", "kaynak": "Nanzhao yeshi (Hu Wei baskısı) (zh.wikisource.org/wiki/南詔野史_(胡蔚本), okundu): 「明宗己丑天成四年，善政待干貞，恩禮寖衰，……干貞恃功怨望，遂賂結諸臣，廢善政而自立。善政在位僅十月。」「楊干貞於後唐明宗己丑天成四年奪大天興國趙善政之位，改國號曰大義甯國」", "gun": "Sonraki Tang Mingzong Tiancheng 4. yıl (929); gün yok", "kesinlik": "yil", "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Yang Ganzhen Zhao Shanzheng'i devirdi; Da Tianxing sona erdi» (m-021322, devletler.js, 0929-01-01)" },
  { kimlik:"m-003561","toprak":true,  odak_yer:["Dali"],
   "t": "0929-01-01",
   "b": "Yang Ganzhen Da Yining devletini kurdu",
@@ -2852,27 +2792,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "丁酉 = 936-11-28 JDN hesabı (Gregoryen 936-12-03). Youzhou/Yunzhou için atlas yerleşim kaydı olmadığı için tur toprak değil «antlasma».",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 0936-11-28 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0936-12-03; 1582 öncesi gün Jülyen kalır"
- },
- { "kimlik":"m-003633","toprak":true,  "odak_yer":["Dali"], 
-  "t": "0937-01-01",
-  "b": "Duan Siping Dali Krallığı'nı kurdu; Da Yining sona erdi",
-  "tur": "son",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Dali",
-  "taraflar": [
-   "da-yining",
-   "dali-kralligi"
-  ],
-  "d": "Duan Siping Yang Ganzhen'i ortadan kaldırıp Dali'yi (Yangjümie) başkent yaptı; Zhao ve Yang hanedanları toplam dokuz yıl (928-937) ayakta kalmıştı.",
-  "kaynak": "Gu Zuyu, Dushi fangyu jiyao, juan 113 (zh.wikisource.org/wiki/讀史方輿紀要/卷一百十三, okundu): 「後唐天成三年國號大天興，明年稱大義寧，〈楊干貞殺鄭隆亶而推其黨趙善政立之，國號大天興。僅十月，干貞自取之，國號大義寧，於是段思平起兵討平之。趙氏、楊氏得國共九年。〉石晉天福二年屬於大理。」 · Dian lüe (Siku quanshu), juan 7 (zh.wikisource.org/wiki/滇畧_(四庫全書本)/卷07, okundu): 「三年趙善政僣號大天興國干貞尋廢之自立僣號大義寧國　後晉天福元年通海節度使段思平討楊干貞干貞走死　二年段思平自立僣號大理國居羊苴咩城」",
-  "gun": "Sonraki Jin Tianfu 2. yıl (937); gün yok",
-  "kesinlik": "yil",
-  "ic_not": "Dali künyesinin kuruluş maddesi (937-01-01) ile aynı olay; burada Da Yining'in sonu."
  },
  { "kimlik":"m-003637","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0937-01-11",
@@ -3301,28 +3220,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Mevcut künye iskeleti 1099 işgal, 1102 ilhak ve t=1104-01-01 verir; Song shi 18/19/492'ye göre kalıcı Song hâkimiyeti 1104'tedir (aşağıdaki iki madde).",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 己未 → Jülyen 1099-10-06 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1099-10-12; 1582 öncesi gün Jülyen kalır"
- },
- { "kimlik":"m-005191","toprak":true,  "odak_yer":["Kaifeng"], 
-  "t": "1104-05-08",
-  "b": "Song Qingtang'ı yeniden aldı; Tsongkha sona erdi",
-  "tur": "son",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Xining",
-  "taraflar": [
-   "tsongkha",
-   "song"
-  ],
-  "d": "Wang Hou komutasındaki Song ordusu Huangzhou ve Shanzhou'yu (Qingtang) yeniden aldı; Shanzhou Longyou Genel Valiliği yapıldı. Tsongkha yönetimi sona erdi.",
-  "kaynak": "Tuotuo vd., Song shi, juan 19 «Huizong ben ji 1», Chongning 3 (zh.wikisource.org/wiki/宋史/卷019, okundu): 「夏四月乙卯，復鄯州，建為隴右都護府。」; 「五月……甲申，改鄯州為西寧州，仍為隴右節度。」 · Tuotuo vd., Song shi, juan 492 «Waiguo 8: Tubo Gusiluo» (zh.wikisource.org/wiki/宋史/卷492, okundu): 「元符二年七月，贍取邈川。八月，瞎征自青唐脫身來降。……九月，贍軍至青唐，隴拶出降。以邈川為湟州，青唐為鄯州。」; 「閏九月，……贍棄青唐歸」; 「崇寧元年，卒。三年，王厚復湟、鄯。」; 「明道初，……廝囉集兵殺逋奇，徙居青唐。」",
-  "gun": "Chongning 3. yıl 4. ay 乙卯 günü",
-  "kesinlik": "gun",
-  "ic_not": "Künye iskeleti t=1104-01-01 yıl düzeyinde, 1102 ilhak maddesi Song shi ile örtüşmez (kaynakta 1102 yok; 崇寧元年 yalnız bir ölüm kaydı). Gün 乙卯 = 1104-05-08 (ay hizası: 五月甲申 = 1104-06-06 ile sınandı).",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙卯 → Jülyen 1104-05-08 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 1104-05-15; 1582 öncesi gün Jülyen kalır"
  },
  { "kimlik":"m-005193","toprak":false,  "odak_yer":["Xining"], 
   "t": "1104-06-06",
@@ -11040,27 +10937,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1112",
   "kesinlik": "yil"
  },
- { "kimlik":"m-005286","toprak":true,  "odak_yer":["Tripuri"], 
-  "t": "1114-01-01",
-  "b": "I. Jajalladeva Tripuri Kalachurilerinden bağımsız oldu (1114 tarihli yazıt)",
-  "tur": "bolunme",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Ratanpur",
-  "taraflar": [
-   "kalacuri-ratnapura",
-   "kalacuri-tripuri"
-  ],
-  "d": "Jajalladeva I 1114 tarihli yazıt bıraktı ve Tripuri Kalachurilerinin gücünün Yasahkarna'nın saltanatının son döneminde azalması üzerine bağımsız oldu; Chakrakota Naga reisi Somesvara'yı tutsak aldı, Suvarnapura (Sonpur) şefi Bhujavala'yı yendi.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur»: \"in A.D. 1114, became independent during the latter part of Yasahkarna\"",
-  "gun": "1114 (yazıt)",
-  "kesinlik": "yil",
-  "ic_not": "BEYANLI YAKLAŞIKLIK: bağımsızlık yılı yazıt tarihinden alındı (Majumdar: \"latter part of Yasahkarna's reign\")."
- },
  { "kimlik":"m-005319", "odak_yer":["Katmandu"], 
   "t": "1118-01-01",
   "b": "Sivadeva (1118-1123) ile Nayakot Thakurileri yeniden iktidarda; Kirttipura kuruldu",
@@ -14522,29 +14398,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "Jiu Tang shu (Liu Xu vd., 945) juan 198 «Xirong» (Wikisource 舊唐書/卷198): «開元十六年，復冊立尉遲伏師為于闐王，數遣使朝貢。»",
   "gun": "開元十六年",
   "kesinlik": "yil"
- },
- { "kimlik":"m-005460","toprak":true,  "odak_yer":["Balasagun"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1130-01-01",
-  "b": "Karahıtaylar Kâşgar, Beşbalık ve Hoten'i kendine tâbi kıldı",
-  "tur": "isgal",
-  "taraflar": [
-   "karahitay",
-   "dogu-karahanli",
-   "khotan"
-  ],
-  "yer": "Hotan",
-  "d": "Yeh-lü Ta-şi 1130 baharında Balasagun'a geldi ve Kâşgar, Beşbalık ve Hoten'i tâbi kılıp Karahıtay Devleti'ni kurdu.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Karahıtaylar» md., https://islamansiklopedisi.org.tr/karahitaylar: «Kâşgar, Beşbalık ve Hoten’i de kendine tâbi kılıp başşehri Balasagun olan Karahıtay Devleti’ni kurdu (1130).»",
-  "gun": "1130 baharı (gün yok)",
-  "kesinlik": "yil",
-  "ic_not": "1128'deki ilk girişte Doğu Karahanlı Arslan Han Ahmed Karahıtay'ı yendi (TDV Karahıtaylar). Hotan bu pencerede Karahanlı hakimiyetindeydi (1006 üst sınır)."
  },
  { "kimlik":"m-001472","toprak":false,  "odak_yer":["Datong"], 
   "onem": 2,

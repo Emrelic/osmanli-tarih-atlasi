@@ -51,11 +51,6 @@ window.KRONOLOJI_IRAN_B1 = [
   kaynak:"TDV İslâm Ansiklopedisi, «Sâmânîler» (https://islamansiklopedisi.org.tr/samaniler) — okundu: «295’te (907) vefat eden İsmâil b. Ahmed’in yerine oğlu Ahmed geçti»; «Taberistan ve Deylem 287 (900) ve 291 (904) yıllarında yapılan iki seferle Sâmânîler’e bağlandı.»",
   ic_not:"Hicrî 295 (≈907-10-13 → 908-09-30) ∩ 907 → ilk gün 907-10-13 (tabular, ±2 gün). Yalnız YIL teyitli. Taberistan seferleri ayrı kayıtlarda (0900-01-07/11) zaten var." },
 
-{ taraflar: ["ziyari", "samani"], kimlik:"m-038282","toprak":true,  t:"0935-01-01", b:"Merdâvîc İsfahan’da Türk askerlerince öldürüldü; kardeşi Veşmgîr Cürcân’ı Sâmânîler’den aldı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
-  etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Isfahan",
-  d:"Ziyârî hânedanının kurucusu Merdâvîc, hizmetindeki bir grup Türk askerince İsfahan’da öldürüldü. Kardeşi Veşmgîr aynı yıl yerine geçti ve Sâmânî ordusunu Taberistan’dan uzaklaştırıp Cürcân’ı yeniden zaptetti; Ziyârî devleti Büveyhîler’in yükselişinin gölgesinde Taberistan–Cürcân’a sıkıştı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Ziyârîler» (https://islamansiklopedisi.org.tr/ziyariler) — okundu: Merdâvîc «aynı yıl hizmetinde bulunan bir grup Türk askeri tarafından İsfahan’da öldürülünce»; «Veşmgîr, Sâmânî ordusunu Taberistan’dan uzaklaştırıp Cürcân’ı zaptetti (323/935).»",
-  ic_not:"Hicrî 323 (≈934-12-12 → 935-11-30) ∩ 935 → ilk gün 935-01-01; 'yalnız yıl teyitli'. Bazı kaynaklar Merdâvîc’in ölümünü ve Büveyhîler’in yükselişini 934-35 olarak anlatır — bu metinde kesin gün yok. Mevcut 0928-01-01 kuruluş kaydı ve 0943 Veşmgîr–Rey kaydı ayrı olaylardır." },
 
 { taraflar: ["buveyhi"], kimlik:"m-038289","toprak":true,  t:"0949-07-02", b:"Adudüddevle Fars hâkimi oldu (amcası İmâdüddevle Ali’nin ölümü)", tur:"hukumdar", onem:4, dunya:2, kapsam:"ic",
   etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Şiraz",

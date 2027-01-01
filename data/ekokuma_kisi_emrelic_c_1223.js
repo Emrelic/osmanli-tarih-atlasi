@@ -510,7 +510,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
    "id": "kimdir-hakem-2",
    "baslik": "II. Hakem kimdir?",
    "olay": [
-     "0961-10-15|III. Abdurrahman öldü; II. Hakem halife oldu"
+     "0961-10-15|III. Abdurrahman Kurtuba'da öldü (2 Ramazan 350); hilâfet II. Hakem'e geçti."
    ],
    "kisa": "Kitap tutkusuyla 'Bilge Halife' diye anılan Kurtuba halifesi (961-976).",
    "metin": "II. Hakem, III. Abdurrahman'ın oğlu olarak çocuk yaşta veliaht yapıldı, iyi bir öğrenim gördü ve 961'de babasının ardından halife oldu; yaklaşık on altı yıl hüküm sürdü. Fıkıh, neseb ve tarihte uzmanlaştı, kitaplarına kendi eliyle notlar düştü. Kahire, Dımaşk, Bağdat, Mekke, Medine ve Kayrevan'da kitap toplayan adamlar görevlendirdi. Medînetüzzehrâ saray kütüphanesinde 400.000'e yakın kitap bulunduğu rivayet edilir. Yoksul ve yetim çocuklar için ücretsiz okullar açtırdı; Kurtuba'da bunların sayısı yirmi yediye ulaştı, hocaların maaşları halifenin özel hazinesinden ödendi.",
@@ -524,7 +524,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
    "id": "hatirlandi-hakem-2",
    "baslik": "II. Hakem nasıl hatırlandı?",
    "olay": [
-     "0961-10-15|III. Abdurrahman öldü; II. Hakem halife oldu"
+     "0961-10-15|III. Abdurrahman Kurtuba'da öldü (2 Ramazan 350); hilâfet II. Hakem'e geçti."
    ],
    "kisa": "Siyasetten çok ilimle anılır; kütüphanesinin sonu mirasının kırılganlığını gösterir.",
    "metin": "Kaynaklar II. Hakem'in siyasî ve askerî başarılarından çok ilim ve kültüre katkısından söz eder; Kurtuba onun devrinde İslam dünyasının üç büyük ilim merkezinden biri sayıldı. Kaynaklarda 'kitap kurdu' ve kitapların sığmadığı bir kütüphanenin sahibi olarak geçer. Şair İbn Şuhays yetimler için açtığı okulları şiirle övdü; tarihçi İbn İzârî bunu onun en hayırlı işlerinden saydı. Hollandalı tarihçi Dozy de dönemi övgüyle değerlendirdi. Ancak sonraki yöneticiler özellikle felsefe kitaplarının yakılmasını emredince, bu canlılık kısa zamanda söndü. Makale yazarları mirasını hem parlaklığıyla hem de bu kesintiyle anlatır.",

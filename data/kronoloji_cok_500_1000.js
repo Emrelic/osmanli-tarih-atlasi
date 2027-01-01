@@ -71,17 +71,7 @@ window.KRONOLOJI_COK_500_1000 = [
     kaynak:"TDV: ihsidiler — 'Muhammed b. Tuğç Dımaşk’a gitti ve orada öldü (Zilhicce 334 / Temmuz 946)'",
     taraflar:["ihsidi","hamdani-halep"], etiket:["konu-siyasi"] },
 
-  { kimlik:"m-003775","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"0958-03-25", k:"toprak-kayip", tur:"siyasi", b:"Büveyhî Muizzüddevle Musul'u aldı; Nâsırüddevle Halep'e sığındı",
-    gun:"347 H. / 958 (TDV yıl verir)", yer:"Musul", yer_id:"Musul", kisiler:"Nâsırüddevle · Muizzüddevle · Seyfüddevle",
-    d:"Yıllık vergi konusunda anlaşılamayınca Muizzüddevle Musul ve Nusaybin'i ele geçirdi; Nâsırüddevle kardeşi Seyfüddevle'ye sığındı, vergi taahhüdüyle Musul'a döndü.",
-    kaynak:"TDV: hamdaniler — 'Nâsırüddevle Halep emîri olan kardeşi Seyfüddevle’ye sığındı (347/958)'",
-    taraflar:["hamdani-musul","buveyhi","hamdani-halep"], etiket:["toprak-kayip","konu-askeri"] },
 
-  { kimlik:"m-003825","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2", t:"0964-01-19", k:"isgal",tur:"isgal", b:"Musul yeniden Büveyhî işgaline uğradı; yönetim Ebû Tağlib Gazanfer'e verildi",
-    gun:"353 H. / 964 (TDV yıl verir)", yer:"Musul", yer_id:"Musul", kisiler:"Muizzüddevle · Ebû Tağlib Gazanfer · Nâsırüddevle",
-    d:"Taahhüt yerine getirilmeyince Muizzüddevle Musul'u tekrar işgal etti; şehrin yönetimi Nâsırüddevle'nin oğlu Ebû Tağlib Gazanfer'e verildi, Nâsırüddevle Erdümüşt'e sürüldü.",
-    kaynak:"TDV: hamdaniler — 'Musul Muizzüddevle tarafından tekrar işgal edildi ve şehrin yönetimi … Ebû Tağlib Gazanfer’e verildi (353/964)'",
-    taraflar:["hamdani-musul","buveyhi"], etiket:["konu-askeri"] },
 
   { kimlik:"m-003813","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", t:"0963-01-01", k:"vassal",tur:"vassal", b:"Fâtımî ordusu Sicilmâse'de Semkû'yu devirip Fâtımî nüfuzunu tanıyan el-Mu'tez'i emîr yaptı",
     gun:"352 H. / 963 (TDV yıl verir)", yer:"Sicilmâse", yer_id:"Sicilmâse (Tâfilelt)", kisiler:"Semkû el-Müntasır · Ebû Muhammed el-Mu'tez",

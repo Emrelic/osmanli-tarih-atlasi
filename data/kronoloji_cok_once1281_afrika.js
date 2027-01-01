@@ -48,12 +48,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
 
 // ─── MAĞRİB: Murâbıtlar ─────────────────────────────────────────────
 
-{ kimlik:"m-004647","toprak":true,  t:"1061-01-01", b:"Ebû Bekir b. Ömer, Fas bölgesinin yönetimini amcazadesi Yûsuf b. Tâşfîn'e bırakıp Sahrâ'ya döndü", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","konu-siyasi"], yer:"Mağrib-i Aksâ", taraflar:["murabitlar"],
-  odak_yer:["Fas","Merakeş"],
-  d:"Bergavâta'yı itaat altına alan Murâbıt emîri Ebû Bekir b. Ömer, Sahrâ'daki Lemtûne ile Cüdâle kabileleri arasında çıkan ihtilâfı çözmek için güneye gitti. Kuzeydeki toprakların yönetimini amcazadesi Yûsuf b. Tâşfîn'e bıraktı; bu devir, Yûsuf'un yükselişinin başlangıcı oldu.",
-  kaynak:"TDV: murabitlar (MURÂBITLAR) — 'Fas bölgesinin yönetimini amcazadesi Yûsuf b. Tâşfîn’e bırakıp bu ihtilâfı çözmek için Sahrâ’ya gitti (453/1061)'",
-  gun:"453 (1061) — TDV yıl verir" },
 
 { kimlik:"m-004787","toprak":false,  t:"1073-01-01", b:"Ebû Bekir b. Ömer, Merakeş yakınlarında tahtını Yûsuf b. Tâşfîn'e devretti", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Merakeş", taraflar:["murabitlar"],
@@ -83,12 +77,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: murabitlar — 'Daha sonra Sebte’ye (Ceuta) hâkim oldu (477/1084)'",
   gun:"477 (1084) — TDV yıl verir" },
 
-{ kimlik:"m-004953","toprak":false,  t:"1087-01-01", b:"Ebû Bekir b. Ömer öldü; Murâbıtlar'ın Batı Sudan'daki nüfuzu zayıfladı", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
-  etiket:["hukumdar","toprak-kayip","konu-siyasi"], yer:"Batı Sudan (Sahrâ)", taraflar:["murabitlar"],
-  odak_yer:["Tişît","Nema","Timbuktu"],
-  d:"Gāne'yi fethederek Batı Sudan'ı ve altın madenlerini Murâbıt hâkimiyetine sokan Ebû Bekir b. Ömer, mahallî çatışmalardan birinde öldü. Ölümüyle Murâbıtlar'ın güneydeki kuvvet ve nüfuzu zayıfladı ve bölgeye istikrarsızlık hâkim oldu.",
-  kaynak:"TDV: murabitlar — 'Ebû Bekir 480’de (1087) öldü'; TDV: gane — 'Murâbıt lideri Ebû Bekir b. Ömer mahallî çatışmaların birinde öldürülünce (1087) Gāne toprakları üzerindeki kuvvet ve nüfuzları zayıfladı'",
-  gun:"480 (1087) — TDV yıl verir" },
 
 { kimlik:"m-005559","toprak":false,  t:"1139-01-01", b:"Murâbıtlar Muvahhidler'e karşı büyük bir zafer kazandı", tur:"savas", onem:2, dunya:1, kapsam:"ic",
   etiket:["savas","konu-askeri"], yer:"Mağrib-i Aksâ", taraflar:["murabitlar","muvahhidler"],
@@ -298,12 +286,7 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: ziriler — '11 Zilhicce 443’te (14 Nisan 1052) Kābis ile Kayrevan arasındaki Hayderan’da meydana gelen savaşta Muiz ağır bir yenilgiye uğradı'",
   gun:"11 Zilhicce 443 / 14 Nisan 1052 — GÜN kaynaktan" },
 
-{ kimlik:"m-004657","toprak":true,  t:"1062-01-01", b:"Hammâdî hükümdarı Bulukkîn b. Muhammed Fas şehrini ele geçirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Fas", taraflar:["hammadiler"],
-  yer_id:"Fas (Fez)",
-  d:"Biskre reislerini itaat altına alan Bulukkîn b. Muhammed, Fas'taki Zenâte kabilesi üzerine yürüyerek Fas şehrini zaptetti. Hammâdîler bu mücadelede Mağrib'e yeni yerleşen Benî Hilâl'in Esbec ve Adî kollarından destek gördü, ama zamanla onların kuklası hâline geldi.",
-  kaynak:"TDV: hammadiler — 'Fas’taki Zenâte kabilesi üzerine yürüyüp Fas şehrini de ele geçirdi (454/1062)'",
-  gun:"454 (1062) — TDV yıl verir" },
+{ kimlik:"m-004657", toprak:true, t:"1062-01-01", b:"Hammâdî hükümdarı Bulukkîn b. Muhammed Fas şehrini ele geçirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic", etiket:["toprak-kazanc", "konu-askeri"], yer:"Fas", taraflar:["hammadiler"], yer_id:"Fas (Fez)", d:"Biskre reislerini itaat altına alan Bulukkîn b. Muhammed, Fas'taki Zenâte kabilesi üzerine yürüyerek Fas şehrini zaptetti. Hammâdîler bu mücadelede Mağrib'e yeni yerleşen Benî Hilâl'in Esbec ve Adî kollarından destek gördü, ama zamanla onların kuklası hâline geldi.", kaynak:"TDV: hammadiler — 'Fas’taki Zenâte kabilesi üzerine yürüyüp Fas şehrini de ele geçirdi (454/1062)' · https://islamansiklopedisi.org.tr/hammadiler", gun:"454 (1062) — TDV yıl verir", odak_yer:["Bicâye"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Bulukkîn b. Muhammed Fas'ı ele geçirdi (454, 1062).» (m-022029, devletler.js, 1062-01-15)" },
 
 { kimlik:"m-004954","toprak":true,  t:"1087-01-01", b:"Ceneviz-Piza donanması Zîrî başşehri Mehdiye'yi ve Zevîle'yi işgal etti", tur:"isgal", onem:3, dunya:2, kapsam:"ic",
   etiket:["isgal","konu-askeri"], yer:"Mehdiye · Zevîle", taraflar:["ziriler"],

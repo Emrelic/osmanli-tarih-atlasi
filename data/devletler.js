@@ -10403,11 +10403,9 @@ window.DEVLETLER = [
   kaynak:"TDV: murabitlar (MURÂBITLAR, İsmail Yiğit)",
   kronoloji:[
     { kimlik:"m-021983", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl künyeden: TDV «Murâbıtlar»: 448/1056 [yalnız yıl teyitli; gün teyitsiz]", odak_yer:["Merakeş"], t:"1056-01-01", tur:"kurulus", b:"Murâbıtlar Ağmât'ı Zenâte'den alıp geçici başşehir yaptı; devlet kuruldu", kaynak:"TDV «Murâbıtlar»: 448/1056 [yalnız yıl teyitli; gün teyitsiz]" },
-    { kimlik:"m-022018", odak_yer:["Merakeş"], t:"1061-01-26", tur:"hukumdar", b:"Fas bölgesinin yönetimi Yûsuf b. Tâşfîn'e bırakıldı (453, 1061).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022028", odak_yer:["Merakeş"], t:"1062-01-15", tur:"kurulus", b:"Ebû Bekir b. Ömer Merakeş şehrinin inşasına başladı (454, 1062).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022133", odak_yer:["Merakeş"], t:"1076-08-05", tur:"toprak-kazanc", b:"Murâbıtlar Gāne devletinin başşehrini ele geçirdi (469, 1076-77).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022184", odak_yer:["Merakeş"], t:"1086-10-23", tur:"savas", b:"Yûsuf b. Tâşfîn Zellâka'da Kastilya ordusunu yendi (12 Receb 479).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
-    { kimlik:"m-022189", odak_yer:["Merakeş"], t:"1087-04-08", tur:"hukumdar", b:"Ebû Bekir b. Ömer öldü (480, 1087).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022346", odak_yer:["Merakeş"], t:"1106-09-04", tur:"hukumdar", b:"Yûsuf b. Tâşfîn Merakeş'te öldü; yerine oğlu Ali b. Yûsuf geçti", kaynak:"TDV: murabitlar: '(3 Muharrem 500 / 4 Eylül 1106)'" },
     { kimlik:"m-022353", odak_yer:["Merakeş"], t:"1108-01-01", tur:"savas", b:"Ali b. Yûsuf Uclés'te Hıristiyan ordusuna karşı zafer kazandı (501, 1108).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022546", odak_yer:["Merakeş"], t:"1139-08-28", tur:"savas", b:"Murâbıtlar Muvahhidler karşısında zafer kazandı (534, 1139-40).", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
@@ -10469,7 +10467,6 @@ window.DEVLETLER = [
     { kimlik:"m-021756", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl künyeden: TDV «Zîrîler»: 405/1015 [yalnız yıl teyitli; gün teyitsiz]", odak_yer:["Bicâye"], t:"1015-01-01", tur:"kurulus", b:"Hammâd b. Bulukkîn, Zîrîler'den ayrılıp Kal‘atü Benî Hammâd merkezli bağımsız devletini kurdu", kaynak:"TDV «Zîrîler»: 405/1015 [yalnız yıl teyitli; gün teyitsiz]" },
     { kimlik:"m-021826", odak_yer:["Bicâye"], t:"1028-01-01", tur:"hukumdar", b:"Hammâd b. Bulukkîn öldü; yerine oğlu Kāid geçti.", kaynak:"https://islamansiklopedisi.org.tr/hammadiler" },
     { kimlik:"m-021977", odak_yer:["Bicâye"], t:"1054-04-12", tur:"hukumdar", b:"Muhsin b. Kāid dokuz aylık saltanatın ardından öldürüldü (446, 1054).", kaynak:"https://islamansiklopedisi.org.tr/hammadiler" },
-    { kimlik:"m-022029", odak_yer:["Bicâye"], t:"1062-01-15", tur:"toprak-kazanc", b:"Bulukkîn b. Muhammed Fas'ı ele geçirdi (454, 1062).", kaynak:"https://islamansiklopedisi.org.tr/hammadiler" },
     { kimlik:"m-022062", odak_yer:["Bicâye"], t:"1068-01-01", tur:"hukumdar", b:"Nâsır b. Alennâs hükümet merkezini kurduğu Bicâye'ye taşıdı", gun:"461 (1068-69) — TDV yıl verir", kaynak:"TDV: hammadiler — «Nâsır 461 (1068-69) yılında hükümet merkezini buraya taşıdı»" },
     { kimlik:"m-022210", odak_yer:["Bicâye"], t:"1089-01-01", tur:"hukumdar", b:"Mansûr tahta çıktı; hânedanın ilk sikkelerini bastırdı ve Murâbıtlar'la savaştı.", kaynak:"https://islamansiklopedisi.org.tr/hammadiler" },
     { kimlik:"m-022342", odak_yer:["Bicâye"], t:"1105-01-01", tur:"hukumdar", b:"Azîz tahta çıktı; barışçı bir dönem başladı.", kaynak:"https://islamansiklopedisi.org.tr/hammadiler" },
@@ -10487,9 +10484,6 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-021595", odak_yer:["Sicilmâse"], t:"0979-07-29", tur:"savas", b:"Bulukkîn b. Zîrî Hazrûn b. Fülfûl'ü öldürdü; oğlu Vânüdîn şehri koruyamayıp ayrıldı (369, 979).", kaynak:"https://islamansiklopedisi.org.tr/magrave" },
     { kimlik:"m-021614", odak_yer:["Sicilmâse"], t:"0985-01-01", tur:"savas", b:"Mansûr b. Bulukkîn'in Fas ve Sicilmâse'ye gönderdiği ordu başarısız oldu (374, 985).", kaynak:"https://islamansiklopedisi.org.tr/ziriler" },
-    { kimlik:"m-021681", odak_yer:["Sicilmâse"], t:"1000-01-01", tur:"toprak-kazanc", b:"Vânüdîn Sicilmâse'yi geri aldı (390, 1000).", kaynak:"https://islamansiklopedisi.org.tr/magrave" },
-    { kimlik:"m-021767", odak_yer:["Sicilmâse"], t:"1016-06-10", tur:"siyaset", b:"Vânüdîn bağımsızlığını ilan edip Melviye ve Sufrûy'a yayıldı; Sicilmâse en güçlü Mağrâve emirliği oldu (407, 1016).", kaynak:"https://islamansiklopedisi.org.tr/magrave" },
-    { kimlik:"m-021965", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl künyeden: TDV «Sicilmâse»: 445/1053 [yalnız yıl teyitli; gün teyitsiz]", odak_yer:["Sicilmâse"], t:"1053-01-01", tur:"son", b:"Murâbıtlar Sicilmâse'yi ele geçirdi", kaynak:"TDV «Sicilmâse»: 445/1053 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"gane", ad:"Gāne (Gana) Devleti", tur:"devlet", bolge:"bati-afrika",
@@ -10594,7 +10588,6 @@ window.DEVLETLER = [
     { kimlik:"m-021428", odak_yer:["Kaifeng"], t:"0947-01-01", tur:"savas", b:"Taizong Kaifeng'e engelsiz girdi, Geç Jin'i yıktı ve devletin adını Büyük Liao olarak benimsedi.", kaynak:"https://en.wikipedia.org/wiki/Liao_dynasty ; http://www.chinaknowledge.de/History/Song/liao-event.html" },
     { kimlik:"m-021546", odak_yer:["Datong"], t:"0969-03-12", tur:"hukumdar", b:"İmparator Muzong altı hizmetlisi tarafından öldürüldü; Jingzong (Yelü Xian) tahta çıktı.", kaynak:"https://en.wikipedia.org/wiki/Liao_dynasty ; http://www.chinaknowledge.de/History/Song/liao-event.html" },
     { kimlik:"m-021606", odak_yer:["Datong"], t:"0982-01-01", tur:"hukumdar", b:"Çocuk yaştaki Shengzong tahta çıktı; annesi İmparatoriçe Dul Xiao naiplik yaptı ve Liao'nun en uzun saltanatı (982-1031) başladı.", kaynak:"https://en.wikipedia.org/wiki/Emperor_Shengzong_of_Liao ; http://www.chinaknowledge.de/History/Song/liao-event.html" },
-    { kimlik:"m-021708", odak_yer:["Datong"], t:"1005-01-01", tur:"antlasma", b:"Chanyuan Antlaşması: Song, Liao'ya yıllık gümüş ve ipek ödemeyi kabul etti", kaynak:"CHC6 (Twitchett & Tietze 1994)" },
     { kimlik:"m-022050", odak_yer:["Datong"], t:"1066-01-01", tur:"siyaset", b:"Daozong, 983'ten beri kullanılan Büyük Kitan adını bırakıp devlet adını yeniden Büyük Liao yaptı.", kaynak:"https://en.wikipedia.org/wiki/Liao_dynasty (Names bölümü) ; http://www.chinaknowledge.de/History/Song/liao-event.html" },
     { kimlik:"m-022384", odak_yer:["Datong"], t:"1114-01-01", tur:"isyan", b:"Wanyan Aguda önderliğindeki Jurchenler Liao'ya açıkça başkaldırıp Ningjiang sınır kasabasına saldırdı ve Liao'nun gönderdiği orduyu yendi.", kaynak:"https://en.wikipedia.org/wiki/Jin%E2%80%93Liao_wars ; http://www.chinaknowledge.de/History/Song/jinn-event.html" },
     { kimlik:"m-022413", odak_yer:["Datong"], t:"1120-01-01", tur:"toprak-kayip", b:"Jin, Liao'nun Üst Başkenti Shangjing'i (Linhuang) ele geçirdi.", kaynak:"https://en.wikipedia.org/wiki/Jin%E2%80%93Liao_wars ; http://www.chinaknowledge.de/History/Song/jinn-event.html" },
@@ -10634,7 +10627,6 @@ window.DEVLETLER = [
   ozet:"Nanzhao'nun ardılı olarak Yunnan'da Duan ailesinin kurduğu Budist krallık; Song'la haraç ilişkisi sürdürdü, Kubilay'ın 1253 seferiyle Moğol idaresine girdi, Duan ailesi Yuan altında yerel yönetici olarak kaldı.",
   kaynak:"Bin Yang, Between Winds and Clouds: The Making of Yunnan (Columbia UP, 2009) · Charles Backus, The Nan-chao Kingdom and T'ang China's Southwestern Frontier (Cambridge UP, 1981). Sayfa verilmedi (bu oturumda açılmadı).",
   kronoloji:[
-    { kimlik:"m-021362", odak_yer:["Dali"], t:"0937-01-01", tur:"kurulus", b:"Duan Siping Dali Krallığı'nı kurdu", kaynak:"Yang 2009" },
     { kimlik:"m-021604", odak_yer:["Dali"], t:"0982-01-01", tur:"vassal", b:"Dali kendi isteğiyle Song'a haraç ilişkisi kurdu (965'te Song'u Sonraki Shu'nun fethi nedeniyle tebrik etmişti).", kaynak:"https://en.wikipedia.org/wiki/Dali_Kingdom (Yang 2008a'ya dayanır)" },
     { kimlik:"m-022247", odak_yer:["Dali"], t:"1094-01-01", tur:"siyaset", b:"Eski başbakan Gao Shengtai Kral Duan Zhengming'i tahttan çekilmeye zorladı ve devletin adını Dazhong yaptı.", kaynak:"ChinaKnowledge.de (Ulrich Theobald), «Dali 大理» http://www.chinaknowledge.de/History/Altera/dali.html — «Duan Zhengming 段正明 (r. 1081-1094)» ve «Usurper: Gao Shengtai 高昇泰 (r. 1095), Kingdom of Da Zhong 大中國» ; https://en.wikipedia.org/wiki/Dali_Kingdom (Bryson 2016, s.38'e dayanır) ; https://en.wikipedia.org/wiki/Gao_Shengtai" },
     { kimlik:"m-022263", odak_yer:["Dali"], t:"1096-01-01", tur:"siyaset", b:"Gao Shengtai öldü; tahta Duan Zhengchun geçip Dali adını geri getirdi, Gao ailesi başbakanlık makamında etkin kaldı.", kaynak:"ChinaKnowledge.de (Ulrich Theobald), «Dali 大理» http://www.chinaknowledge.de/History/Altera/dali.html — «The period from 1096 on is called \"Later Dali\"» ; https://en.wikipedia.org/wiki/Dali_Kingdom (Bryson 2016, s.38'e dayanır)" },
@@ -10672,7 +10664,6 @@ window.DEVLETLER = [
     { kimlik:"m-021600", odak_yer:["Hanoi (Thăng Long)"], t:"0981-01-01", tur:"savas", b:"Song ordusu Hou Renbao komutasında Đại Cồ Việt'i işgal etti; Lê Hoàn Bạch Đằng'da yenilgiden sonra Song ordusunu püskürttü.", kaynak:"https://en.wikipedia.org/wiki/Song%E2%80%93%C4%90%E1%BA%A1i_C%E1%BB%93_Vi%E1%BB%87t_war ; Kiernan (2019)" },
     { kimlik:"m-021605", odak_yer:["Đà Nẵng (Tourane)"], t:"0982-01-01", tur:"savas", b:"Lê Hoàn, Champa'ya deniz seferi düzenleyip Paramesvaravarman'ı öldürdü ve Indrapura'yı yıktı.", kaynak:"Coedès, The Indianized States of Southeast Asia (1975), s. 124-125" },
     { kimlik:"m-021706", odak_yer:["Hanoi (Thăng Long)"], t:"1005-01-01", tur:"hukumdar", b:"Lê Hoàn'ın ölümünün ardından oğlu Lê Trung Tông öldürülüp Lê Long Đĩnh (Lê Ngọa Triều) tahta çıktı.", kaynak:"https://en.wikipedia.org/wiki/Anterior_L%C3%AA_dynasty ; Taylor, A History of the Vietnamese (2013)" },
-    { kimlik:"m-021725", odak_yer:["Hanoi (Thăng Long)"], t:"1009-01-01", tur:"son", b:"Lý Công Uẩn tahta çıktı, Erken Lê hanedanı sona erdi", kaynak:"Taylor 2013" }
   ]
 },
 { id:"ly-hanedani", ad:"Lý Hanedanı (Đại Việt)", tur:"hanedanlik", bolge:"guneydogu-asya",
@@ -10682,7 +10673,6 @@ window.DEVLETLER = [
   ozet:"Başkenti Thăng Long'a taşıyıp devlete 'Đại Việt' adını veren, Song'a karşı 1075-77 savaşını kazanan ve Champa'dan kuzey vilayetleri alan Vietnam hanedanı; tahtın Trần ailesine geçmesiyle sona erdi.",
   kaynak:"K. W. Taylor, A History of the Vietnamese (Cambridge UP, 2013). Sayfa verilmedi (bu oturumda açılmadı). TDV: vietnam 302 (ölü slug).",
   kronoloji:[
-    { kimlik:"m-021721", odak_yer:["Hanoi"], t:"1009-01-01", tur:"kurulus", b:"Lý Công Uẩn tahta çıktı, Lý hanedanı kuruldu", kaynak:"Taylor 2013" },
     { kimlik:"m-021731", odak_yer:["Hanoi"], t:"1010-01-01", tur:"baskent", b:"Başkent Hoa Lư'dan Đại La'ya taşındı ve Thăng Long adını aldı.", kaynak:"Taylor, K.W., A History of the Vietnamese, Cambridge UP 2013, s.60-109 (yıl düzeyi; Wikipedia 'Timeline of the Lý dynasty' dizelgesi üzerinden okundu)" },
     { kimlik:"m-021785", odak_yer:["Hanoi"], t:"1020-01-01", tur:"savas", b:"Lý Phật Mã (sonraki Lý Thái Tông) Champa kuvvetlerini yendi.", kaynak:"Taylor, A History of the Vietnamese, CUP 2013, s.60-109 (Wikipedia 'Timeline of the Lý dynasty' üzerinden)" },
     { kimlik:"m-021828", odak_yer:["Hanoi"], t:"1028-01-01", tur:"hukumdar", b:"Lý Công Uẩn öldü, en büyük oğlu Lý Thái Tông tahta çıktı ve üç kardeşin saldırısını bastırdı.", kaynak:"Taylor, A History of the Vietnamese, CUP 2013, s.60-109 (Wikipedia 'Timeline of the Lý dynasty' üzerinden)" },
@@ -10925,15 +10915,11 @@ window.DEVLETLER = [
   kaynak:"TDV: selcuklular (SELÇUKLULAR) [Suriye Selçukluları bölümü]",
   kronoloji:[
     { kimlik:"m-022143", odak_yer:["Halep"], t:"1079-01-01", tur:"kurulus", b:"Tutuş Dımaşk'ı Atsız'dan aldı; Suriye Selçuklu Devleti kuruldu", kaynak:"selcuklular" },
-    { kimlik:"m-022182", odak_yer:["Halep"], t:"1086-07-11", tur:"toprak-kazanc", b:"Tutuş Halep'i bir süre kuşattıktan sonra ele geçirdi.", kaynak:"TDV İslâm Ansiklopedisi, Tutuş, https://islamansiklopedisi.org.tr/tutus" },
-    { kimlik:"m-022236", odak_yer:["Halep"], t:"1092-01-01", kesinlik:"yil", tur:"siyaset", b:"Melikşah'ın ölümünü öğrenen Tutuş sultanlığını ilân etti (Kasım 1092).", kaynak:"TDV İslâm Ansiklopedisi, Tutuş, https://islamansiklopedisi.org.tr/tutus (gün yok; ay Kasım 1092)" },
     { kimlik:"m-022246", odak_yer:["Halep"], t:"1093-04-02", tur:"savas", b:"Tutuş Mudayye'de İbrâhim b. Kureyş'in ordusunu yendi (2 Rebîülevvel 486).", kaynak:"TDV İslâm Ansiklopedisi, Tutuş, https://islamansiklopedisi.org.tr/tutus" },
     { kimlik:"m-022274", odak_yer:["Halep"], t:"1097-08-28", tur:"siyaset", b:"Rıdvan Halep'te Fâtımî halifesi adına hutba okuttu; Sünnî tepki üzerine yaklaşık dört hafta sonra vazgeçip Abbâsî halifesinden özür diledi (17 Ramazan 490).", kaynak:"TDV İslâm Ansiklopedisi, Rıdvân b. Tutuş, https://islamansiklopedisi.org.tr/ridvan-b-tutus" },
     { kimlik:"m-022307", odak_yer:["Antakya"], t:"1100-07-05", tur:"savas", b:"Rıdvan, Antakya Prinkepsi Bohemund'un ordusuna yenildi (25 Şaban 493).", kaynak:"TDV İslâm Ansiklopedisi, Rıdvân b. Tutuş, https://islamansiklopedisi.org.tr/ridvan-b-tutus" },
-    { kimlik:"m-022337", odak_yer:["Halep"], t:"1104-01-01", kesinlik:"yil", tur:"toprak-kazanc", b:"Dukak'ın ölümü üzerine Rıdvan Dımaşk'ı alıp kendi adına hutba okuttu ve sikke bastırdı (Haziran 1104).", kaynak:"TDV İslâm Ansiklopedisi, Rıdvân b. Tutuş, https://islamansiklopedisi.org.tr/ridvan-b-tutus (gün yok; ay Haziran 1104)" },
     { kimlik:"m-022344", odak_yer:["Halep"], t:"1105-04-20", tur:"savas", b:"Rıdvan, Artah'ta Tankred'e yenildi (3 Şaban 498).", kaynak:"TDV İslâm Ansiklopedisi, Rıdvân b. Tutuş, https://islamansiklopedisi.org.tr/ridvan-b-tutus" },
     { kimlik:"m-022378", odak_yer:["Halep"], t:"1113-12-10", tur:"hukumdar", b:"Rıdvan Halep'te öldü; yerine oğlu Ebû Şücâ Alparslan geçti (28 Cemâziyelâhir 507).", kaynak:"TDV İslâm Ansiklopedisi, Rıdvân b. Tutuş, https://islamansiklopedisi.org.tr/ridvan-b-tutus" },
-    { kimlik:"m-022395", odak_yer:["Mardin","Halep"], t:"1117-01-01", tur:"yikilis", b:"Mardin Artuklu hükümdarı İlgazi Halep'e hâkim oldu; Suriye Selçuklularının Halep kolu sona erdi", kaynak:"selcuklular" }
   ]
 },
 { id:"irak-selcuklu", ad:"Irak Selçukluları", tur:"sultanlik", bolge:"iran",
@@ -11004,14 +10990,12 @@ window.DEVLETLER = [
   ozet:"Türkistan'da kurulan ilk müslüman Türk hânedanı; 999'da Sâmânî başşehri Buhara'yı alarak Mâverâünnehir'e hâkim oldu. Ali ve Hasan kolları arasındaki çekişmeler 1041'de devletin Doğu ve Batı Karahanlılar olarak ikiye ayrılmasıyla sonuçlandı.",
   kaynak:"TDV: karahanlilar (KARAHANLILAR)",
   kronoloji:[
-    { kimlik:"m-021638", odak_yer:["Semerkant","Buhara"], t:"0992-01-01", tur:"toprak-kazanc", b:"Hârun Buğra Han 992 başlarında Semerkant'ı ve ardından Buhara'yı ele geçirdi; Karahanlılar Mâverâünnehir'e ilk kez girdi.", kaynak:"TDV İslâm Ansiklopedisi, Karahanlılar maddesi (Abdülkerim Özaydın), https://islamansiklopedisi.org.tr/karahanlilar ; Hârun Buğra Han maddesi, https://islamansiklopedisi.org.tr/harun-bugra-han" },
     { kimlik:"m-021654", odak_yer:["Gazne"], t:"0996-01-01", tur:"antlasma", b:"Gazne valisi Sebük Tegin'in aracılığıyla yapılan anlaşmayla Seyhun (Sirderya) ötesi topraklar Karahanlılar'da bırakıldı.", kaynak:"TDV İslâm Ansiklopedisi, Karahanlılar maddesi, https://islamansiklopedisi.org.tr/karahanlilar (386/996)" },
     { kimlik:"m-021707", odak_yer:["Balasagun"], t:"1005-01-01", tur:"siyaset", b:"Son Sâmânî mirasçısı İsmâil b. Nûh öldürüldü; Sâmânî varisliği ortadan kalktı.", kaynak:"TDV İslâm Ansiklopedisi, Karahanlılar maddesi, https://islamansiklopedisi.org.tr/karahanlilar (395/1005)" },
     { kimlik:"m-021765", odak_yer:["Balasagun"], t:"1016-01-01", tur:"savas", b:"Karahanlılar Balasagun yakınında Kıtanlar'ı yendi.", kaynak:"TDV İslâm Ansiklopedisi, Karahıtaylar maddesi, https://islamansiklopedisi.org.tr/karahitaylar" },
     { kimlik:"m-021813", odak_yer:["Balasagun"], t:"1025-01-01", tur:"hukumdar", b:"Yûsuf Kadır Han Özkent'e hâkim oldu, ertesi yıl Balasagun'u aldı; doğuda Kadır Han kolu güçlendi.", kaynak:"TDV İslâm Ansiklopedisi, Karahanlılar maddesi, https://islamansiklopedisi.org.tr/karahanlilar (416/1025)" },
     { kimlik:"m-021819", odak_yer:["Balasagun"], t:"1026-01-01", tur:"bolunme", b:"Ali Tegin Mâverâünnehir'de fiilen bağımsız hükümdar oldu; batıda ayrı bir Karahanlı kolunun temeli atıldı.", kaynak:"TDV İslâm Ansiklopedisi, Karahanlılar maddesi, https://islamansiklopedisi.org.tr/karahanlilar (417/1026)" },
     { kimlik:"m-021849", odak_yer:["Balasagun"], t:"1032-01-01", kesinlik:"yil", tur:"hukumdar", b:"Yûsuf Kadır Han ölümüne yakın dönemde (Aralık 1032) oğlu Arslan Han Süleyman'a bıraktı; Ali Tegin aynı yıl Tamgaç Buğra Karahakan unvanını aldı.", kaynak:"TDV İslâm Ansiklopedisi, Karahanlılar maddesi, https://islamansiklopedisi.org.tr/karahanlilar (Kadır Han Muharrem 424 / Aralık 1032; Ali Tegin 423/1032)" },
-    { kimlik:"m-021905", odak_yer:["Balasagun"], t:"1041-01-01", tur:"yikilis", b:"Böri Tegin İbrâhim ve Aynüddevle Muhammed Mâverâünnehir'de bağımsız devlet kurdu; Karahanlılar Doğu ve Batı olarak ikiye ayrıldı", kaynak:"karahanlilar" }
   ]
 },
 { id:"dogu-karahanli", ad:"Doğu Karahanlılar", tur:"hanlik", bolge:"orta-asya",
@@ -11042,7 +11026,6 @@ window.DEVLETLER = [
   ozet:"1041'de Mâverâünnehir'de bağımsızlaşan Karahanlı kolu; 1074'ten itibaren Selçuklu, 1141 Katvân savaşından sonra Karahıtay tâbiiyetinde yaşadı ve 1212'de Hârizmşah Alâeddin Muhammed'in Semerkant'ı alıp Osman Han'ı öldürtmesiyle sona erdi.",
   kaynak:"TDV: karahanlilar (KARAHANLILAR)",
   kronoloji:[
-    { kimlik:"m-021898", odak_yer:["Semerkant"], t:"1041-01-01", tur:"kurulus", b:"Aynüddevle Muhammed ile Böri Tegin İbrâhim Mâverâünnehir'de Batı Karahanlı devletini kurdu", kaynak:"karahanlilar" },
     { kimlik:"m-022203", odak_yer:["Semerkant"], t:"1089-01-01", tur:"hanedan", b:"Melikşah Ahmed Han'ı esir alınca Batı Karahanlılar Selçuklular'a tâbi kılındı", kaynak:"karahanlilar" },
     { kimlik:"m-022552", sonra:["m-005577","m-005580"], sira_dayanak:"mantıksal (kaynaksız) — maddenin kendi metni: «Katvân'dan sonra III. İbrâhim Karahıtay himayesinde Semerkant tahtına geçti»", odak_yer:["Semerkant"], t:"1141-01-01", tur:"hanedan", b:"Katvân'dan sonra III. İbrâhim Karahıtay himayesinde Semerkant tahtına geçti", kaynak:"karahanlilar" },
     { kimlik:"m-023044", odak_yer:["Semerkant"], t:"1212-01-01", tur:"yikilis", b:"Hârizmşah Alâeddin Muhammed Semerkant'ı aldı, Osman Han'ı öldürttü; Karahanlılar sona erdi", kaynak:"karahanlilar" }
@@ -11057,7 +11040,6 @@ window.DEVLETLER = [
   ozet:"Liao hânedanından Yeh-lü Ta-şi'nin Türkistan'da kurduğu, başşehri Balasagun olan Moğol asıllı devlet; 1141 Katvân zaferiyle Mâverâünnehir'i ve Hârizm'i vergiye bağladı, 1211'de Nayman Küçlük tarafından yıkıldı.",
   kaynak:"TDV: karahitaylar (KARAHITAYLAR)",
   kronoloji:[
-    { kimlik:"m-022467", odak_yer:["Balasagun"], t:"1130-01-01", tur:"kurulus", b:"Yeh-lü Ta-şi Balasagun'u merkez yaparak Karahıtay Devleti'ni kurdu", kaynak:"karahitaylar" },
     { kimlik:"m-022518", odak_yer:["Hucend"], t:"1137-01-01", tur:"savas", b:"Yeh-lü Ta-şi Hucend yakınında Sencer'in tayin ettiği Batı Karahanlı hâkimi Mahmud b. Muhammed'i yendi.", kaynak:"TDV İslâm Ansiklopedisi, Karahıtaylar maddesi, https://islamansiklopedisi.org.tr/karahitaylar (531/1137)" },
     { kimlik:"m-022555", odak_yer:["Balasagun"], t:"1141-09-09", tur:"savas", b:"Katvan Muharebesi: Karahıtaylar Sultan Sencer'i yendi ve Mâverâünnehir'e hâkim oldu.", kaynak:"TDV İslâm Ansiklopedisi, Karahıtaylar maddesi, https://islamansiklopedisi.org.tr/karahitaylar (9 Eylül 1141 / 5 Safer 536)" },
     { kimlik:"m-022754", odak_yer:["Balasagun"], t:"1172-12-11", tur:"siyaset", b:"Karahıtay desteğiyle Alâeddin Tekiş Hârizmşah tahtına çıktı.", kaynak:"TDV İslâm Ansiklopedisi, Karahıtaylar maddesi, https://islamansiklopedisi.org.tr/karahitaylar (568/1173) · V. V. Barthold, Turkestan Down to the Mongol Invasion, 3. bs., London 1968 (Cüveynî'ye dayanarak: 22 Rebîülâhir 568) · C. E. Bosworth, The Cambridge History of Iran c.5, 1968 (567/1172)", ic_not:"16.12 HAKEMLİ KARAR (yeni-dunya-duzelt-1216-3): t 1173-01-01 → 1172-12-11; ikiz m-005938 ile birlikte taşındı. TDV karahitaylar 568/1173 ↔ Bosworth CHI5 + Barthold yıl 1172 (iki bağımsız kaynak). Gün tek kaynak: Barthold/Cüveynî 22 Rebîülâhir 568 = 11 Aralık 1172 (Jülyen)." },
@@ -11116,7 +11098,6 @@ window.DEVLETLER = [
   ozet:"Deylem asıllı Şiî hânedan; Fars, Kirman, Cibâl ve Irak'ta dört kol hâlinde hüküm sürdü, 945'ten 1055'e kadar Bağdat'ta Abbâsî halifeliğini denetledi.",
   kaynak:"TDV: buveyhiler (BÜVEYHÎLER)",
   kronoloji:[
-    { kimlik:"m-021334", odak_yer:["Hemedan"], t:"0932-01-01", tur:"kurulus", b:"Büveyhî Ali İsfahan'ı işgal etti; hânedan İran'ın batısında hâkimiyet kurmaya başladı", kaynak:"buveyhiler" },
     { kimlik:"m-021343", odak_yer:["Hemedan"], t:"0934-01-01", tur:"toprak-kazanc", b:"Ali (İmâdüddevle) Abbâsî valisi Yâkūt'u yener ve Şîraz'ı alır; Fars Büveyhî merkezi olur.", kaynak:"TDV İslâm Ansiklopedisi, BÜVEYHÎLER, https://islamansiklopedisi.org.tr/buveyhiler" },
     { kimlik:"m-021531", odak_yer:["Hemedan"], t:"0967-01-01", tur:"hukumdar", b:"Muizzüddevle ölür (356/967).", kaynak:"TDV İslâm Ansiklopedisi, BÜVEYHÎLER, https://islamansiklopedisi.org.tr/buveyhiler" },
     { kimlik:"m-021587", odak_yer:["Hemedan"], t:"0978-01-01", tur:"hukumdar", b:"Adudüddevle Bahtiyâr'ı bertaraf edip Irak'ın denetimini ele alır (367/978); Büveyhîler en geniş sınırlarına onun döneminde ulaşır.", kaynak:"TDV İslâm Ansiklopedisi, BÜVEYHÎLER, https://islamansiklopedisi.org.tr/buveyhiler ; ADUDÜDDEVLE, https://islamansiklopedisi.org.tr/adududdevle" },
@@ -11138,14 +11119,11 @@ window.DEVLETLER = [
   ozet:"Gîlânlı Merdâvîc b. Ziyâr'ın Taberistan ve Cürcân'da kurduğu Sünnî Deylemli hânedan; XI. yüzyılda Gazneli, sonra Selçuklu tâbiiyetinde yaşadı.",
   kaynak:"TDV: ziyariler (ZİYÂRÎLER)",
   kronoloji:[
-    { kimlik:"m-021346", odak_yer:["Esterâbâd"], t:"0935-01-01", tur:"hukumdar", b:"Merdâvîc İsfahan'da Türk askerlerince öldürülür; kardeşi Veşmgîr yerine geçer (323/935).", kaynak:"TDV İslâm Ansiklopedisi, ZİYÂRÎLER, https://islamansiklopedisi.org.tr/ziyariler" },
     { kimlik:"m-021532", odak_yer:["Esterâbâd"], t:"0967-01-01", tur:"hukumdar", b:"Veşmgîr av sırasında ölür (357/967).", kaynak:"TDV İslâm Ansiklopedisi, ZİYÂRÎLER, https://islamansiklopedisi.org.tr/ziyariler" },
     { kimlik:"m-021555", odak_yer:["Esterâbâd"], t:"0971-01-01", tur:"hukumdar", b:"Halife Mutî-Lillâh Bisütun'u Taberistan, Cürcân ve çevresinin hükümdarı olarak tanır ve Zahîrüddevle unvanını verir (360/971).", kaynak:"TDV İslâm Ansiklopedisi, ZİYÂRÎLER, https://islamansiklopedisi.org.tr/ziyariler" },
     { kimlik:"m-021589", odak_yer:["Esterâbâd"], t:"0978-01-01", kesinlik:"yil", tur:"hukumdar", b:"Bisütun Esterâbâd'da ölür (Receb 367 / Şubat 978); kardeşi Kābûs'un hükümdarlığı başlar.", kaynak:"TDV İslâm Ansiklopedisi, ZİYÂRÎLER, https://islamansiklopedisi.org.tr/ziyariler ; Bisütun'un ardılı için GCRIS Ziyârîds (928-1090), https://gcris.yyu.edu.tr/entities/publication/2ecd4311-1fed-4d4e-84d6-23336414d7ab" },
-    { kimlik:"m-021667", odak_yer:["Esterâbâd"], t:"0998-01-01", kesinlik:"yil", tur:"hukumdar", b:"Sâmânî sürgününden dönen Kābûs, Mecdüddevle'yi yenerek Cürcân'daki Ziyârî tahtını geri alır (Şaban 388 / Ağustos 998).", kaynak:"TDV İslâm Ansiklopedisi, ZİYÂRÎLER, https://islamansiklopedisi.org.tr/ziyariler" },
     { kimlik:"m-021744", odak_yer:["Esterâbâd"], t:"1012-01-01", tur:"siyaset", b:"Ordu Kābûs'u tahttan indirir, yerine oğlu Menûçihr geçer (402/1012).", kaynak:"TDV İslâm Ansiklopedisi, ZİYÂRÎLER, https://islamansiklopedisi.org.tr/ziyariler" },
     { kimlik:"m-021832", odak_yer:["Esterâbâd"], t:"1029-01-01", tur:"hukumdar", b:"Menûçihr ölür (420/1029); hânedan 500.000 dinar ödenerek ayakta tutulmuştu.", kaynak:"TDV İslâm Ansiklopedisi, ZİYÂRÎLER, https://islamansiklopedisi.org.tr/ziyariler" },
-    { kimlik:"m-021906", odak_yer:["Esterâbâd"], t:"1041-01-01", tur:"tabiiyet", b:"Tuğrul Bey Cürcân'ı aldı; Ziyârîler Selçuklulara tâbi oldu", kaynak:"ziyariler" },
     { kimlik:"m-022221", odak_yer:["Esterâbâd"], t:"1090-01-01", tur:"yikilis", b:"Nizârî-İsmâilîler Ziyârî hânedanına son verdi", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (yıl yaklaşık)", kaynak:"ziyariler" }
   ]
 },
@@ -11159,13 +11137,9 @@ window.DEVLETLER = [
   ozet:"Büveyhîlerle akraba Deylemli hânedan; İsfahan ve Hemedan'da hüküm sürdü, 1051'de İsfahan'ı Selçuklulara bırakıp Yezd'de Selçuklu tâbii olarak devam etti.",
   kaynak:"TDV: kakuyiler (KÂKÛYÎLER) · TDV: yezd (YEZD)",
   kronoloji:[
-    { kimlik:"m-021713", odak_yer:["Isfahan"], t:"1007-01-01", tur:"kurulus", b:"Alâüddevle Muhammed İsfahan'a vali tayin edildi; Kâkûyî hânedanının temeli atıldı (1007'den önce)", kaynak:"kakuyiler" },
     { kimlik:"m-021801", odak_yer:["Hemedan"], t:"1023-01-01", tur:"toprak-kazanc", b:"Alâüddevle Muhammed Hemedan'a yürür ve Semâüddevle'nin hâkimiyetine son verir (414 / 1023-24).", kaynak:"TDV İslâm Ansiklopedisi, KÂKÛYÎLER, https://islamansiklopedisi.org.tr/kakuyiler" },
     { kimlik:"m-021852", odak_yer:["Isfahan"], t:"1033-01-01", tur:"vassal", b:"Sultan Mesud, Alâüddevle'yi vergi karşılığı İsfahan emîri olarak kabul eder (424/1033).", kaynak:"TDV İslâm Ansiklopedisi, KÂKÛYÎLER, https://islamansiklopedisi.org.tr/kakuyiler" },
-    { kimlik:"m-021880", odak_yer:["Isfahan"], t:"1038-01-01", kesinlik:"yil", tur:"toprak-kazanc", b:"Alâüddevle Rey'i alır, ardından terk eder (Cemâziyelevvel 429 / Şubat 1038).", kaynak:"TDV İslâm Ansiklopedisi, KÂKÛYÎLER, https://islamansiklopedisi.org.tr/kakuyiler" },
     { kimlik:"m-021901", odak_yer:["Dînever"], t:"1041-01-01", kesinlik:"yil", tur:"hukumdar", b:"Alâüddevle Muhammed Dînever dönüşünde ölür (Muharrem 433 / Eylül 1041).", kaynak:"TDV İslâm Ansiklopedisi, KÂKÛYÎLER, https://islamansiklopedisi.org.tr/kakuyiler" },
-    { kimlik:"m-021933", odak_yer:["Hemedan"], t:"1047-01-01", tur:"toprak-kayip", b:"Kinkever Kalesi teslim olur; Hemedan doğrudan Selçuklu denetimine geçer (439/1047).", kaynak:"TDV İslâm Ansiklopedisi, KÂKÛYÎLER, https://islamansiklopedisi.org.tr/kakuyiler" },
-    { kimlik:"m-021952", odak_yer:["Yezd"], t:"1051-01-01", tur:"toprak-kayip", b:"Ferâmurz bir yıllık kuşatmadan sonra İsfahan'ı Selçuklulara teslim etti; Cibâl hâkimiyeti bitti, Yezd iktâ olarak kaldı", kaynak:"kakuyiler" },
     { kimlik:"m-022032", odak_yer:["Bağdat"], t:"1063-01-01", tur:"hukumdar", b:"Ebû Mansûr Ferâmurz Tuğrul Bey'le Bağdat yolculuğunda ölür (455/1063).", kaynak:"TDV İslâm Ansiklopedisi, KÂKÛYÎLER, https://islamansiklopedisi.org.tr/kakuyiler" },
     { kimlik:"m-022257", odak_yer:["Isfahan"], t:"1095-01-01", tur:"hukumdar", b:"Alâüddevle Ali, Berkyaruk ile Tutuş arasında Rey yakınındaki savaşta ölür (488/1095).", kaynak:"TDV İslâm Ansiklopedisi, KÂKÛYÎLER, https://islamansiklopedisi.org.tr/kakuyiler" },
     { kimlik:"m-022409", odak_yer:["Sâve"], t:"1119-09-10", tur:"savas", b:"Gerşâsb b. Ali, Sâve savaşında Sultan Sencer'in yanında yer alır.", kaynak:"TDV İslâm Ansiklopedisi, KÂKÛYÎLER, https://islamansiklopedisi.org.tr/kakuyiler ; savaşın günü: SELÇUKLULAR, https://islamansiklopedisi.org.tr/selcuklular" },
@@ -11331,17 +11305,13 @@ window.DEVLETLER = [
   ozet:"Şâzencan aşiretinden Kürt hânedan; Hulvân, Karmîsîn (Kirmanşah), Dînever ve Şehrizor çevresinde hüküm sürdü, 1050'den sonra Selçuklulara tâbi oldu.",
   kaynak:"TDV: annaziler (ANNÂZÎLER)",
   kronoloji:[
-    { kimlik:"m-021635", odak_yer:["Kirmanşah"], t:"0991-01-01", tur:"kurulus", b:"Ebü'l-Feth Muhammed b. Annâz Hulvân'da hüküm sürmeye başladı", kaynak:"annaziler" },
-    { kimlik:"m-021658", odak_yer:["Kirmanşah"], t:"0997-01-01", tur:"toprak-kazanc", b:"Ebü'l-Feth Muhammed Dakūkā'yı ele geçirir.", kaynak:"TDV İslâm Ansiklopedisi, ANNÂZÎLER, https://islamansiklopedisi.org.tr/annaziler" },
     { kimlik:"m-021734", odak_yer:["Kirmanşah"], t:"1010-01-01", tur:"hukumdar", b:"Ebü'l-Feth Hulvân'da ölür; oğlu Hüsâmüddevle Ebü'ş-Şevk Fâris yerine geçer.", kaynak:"TDV İslâm Ansiklopedisi, ANNÂZÎLER, https://islamansiklopedisi.org.tr/annaziler" },
     { kimlik:"m-021749", odak_yer:["Kirmanşah"], t:"1014-01-01", tur:"toprak-kazanc", b:"Bedr b. Hasanveyh'in öldürülmesinin ardından Ebü'ş-Şevk Karmîsîn'i alır.", kaynak:"TDV İslâm Ansiklopedisi, ANNÂZÎLER, https://islamansiklopedisi.org.tr/annaziler" },
     { kimlik:"m-021830", odak_yer:["Kirmanşah"], t:"1029-01-01", tur:"savas", b:"Ebü'ş-Şevk Büveyhîlerin yardımıyla Oğuzların ilerleyişini durdurur.", kaynak:"TDV İslâm Ansiklopedisi, ANNÂZÎLER, https://islamansiklopedisi.org.tr/annaziler" },
     { kimlik:"m-021893", odak_yer:["Kirmanşah"], t:"1040-01-01", tur:"savas", b:"Kardeşi Mühelhil, Ebü'l-Feth'i yenip esir alır.", kaynak:"TDV İslâm Ansiklopedisi, ANNÂZÎLER, https://islamansiklopedisi.org.tr/annaziler" },
     { kimlik:"m-021929", odak_yer:["Kirmanşah"], t:"1046-01-01", kesinlik:"yil", tur:"hukumdar", b:"Ebü'ş-Şevk Sîrvân'da ölür (Ramazan 437 / Nisan 1046).", kaynak:"TDV İslâm Ansiklopedisi, ANNÂZÎLER, https://islamansiklopedisi.org.tr/annaziler" },
-    { kimlik:"m-021948", odak_yer:["Şehrizor"], t:"1050-01-01", tur:"tabiiyet", b:"Mühelhil Tuğrul Bey'e itaat etti; Tuğrul Annâzîleri Sîrvân, Dakūkā, Şehrizor ve Samgan'a yeniden yerleştirdi", kaynak:"annaziler" },
     { kimlik:"m-021967", odak_yer:["Kirmanşah"], t:"1053-01-01", tur:"savas", b:"Sa'dî, Mühelhil'i yenip esir alır.", kaynak:"TDV İslâm Ansiklopedisi, ANNÂZÎLER, https://islamansiklopedisi.org.tr/annaziler" },
     { kimlik:"m-022349", odak_yer:["Kirmanşah"], t:"1107-01-01", kesinlik:"yil", tur:"hukumdar", b:"Sürhâb b. Bedr ölür (Şevval 500 / Haziran 1107); yerine Ebû Mansûr geçer.", kaynak:"TDV İslâm Ansiklopedisi, ANNÂZÎLER, https://islamansiklopedisi.org.tr/annaziler" },
-    { kimlik:"m-022394", odak_yer:["Kirmanşah"], t:"1117-01-01", tur:"yikilis", b:"Annâzî hânedanı sona erdi (İbnü'l-Esîr'in 130 yıl kaydına göre)", kaynak:"annaziler" }
   ]
 },
 { id:"musafiri", ad:"Müsâfirîler (Sellârîler, Kengerîler)", tur:"hanedanlik", bolge:"iran",
@@ -11355,13 +11325,10 @@ window.DEVLETLER = [
   kaynak:"TDV: musafiriler (MÜSÂFİRÎLER)",
   kronoloji:[
     { kimlik:"m-021387", odak_yer:["Erdebil"], t:"0942-01-01", tur:"kurulus", b:"Vehsûdân ve Merzübân babalarını indirip Şemîrân'da idareyi aldı; Târum ve Azerbaycan kolları ayrıldı", kaynak:"musafiriler" },
-    { kimlik:"m-021392", odak_yer:["Erdebil"], t:"0943-01-01", tur:"toprak-kazanc", b:"Merzübân Azerbaycan, Arrân ve İrmîniye'nin denetimini ele alır (330-331 / 942-943).", kaynak:"TDV İslâm Ansiklopedisi, MÜSÂFİRÎLER, https://islamansiklopedisi.org.tr/musafiriler" },
     { kimlik:"m-021401", odak_yer:["Erdebil"], t:"0944-01-01", tur:"isgal", b:"Ruslar Arrân'ın başkenti Berdea'yı işgal eder (332/944).", kaynak:"TDV İslâm Ansiklopedisi, MÜSÂFİRÎLER, https://islamansiklopedisi.org.tr/musafiriler" },
     { kimlik:"m-021433", odak_yer:["Kazvin"], t:"0949-01-01", tur:"savas", b:"Merzübân Kazvin yakınında yenilip hapsedilir (338 / 949-50); babası Muhammed b. Müsâfir kısa süre yeniden başa geçer.", kaynak:"TDV İslâm Ansiklopedisi, MÜSÂFİRÎLER, https://islamansiklopedisi.org.tr/musafiriler" },
     { kimlik:"m-021476", odak_yer:["Erdebil"], t:"0957-01-01", kesinlik:"yil", tur:"hukumdar", b:"Merzübân Ramazan 346'da (Aralık 957) ölür; yerine Cüstân geçer.", kaynak:"TDV İslâm Ansiklopedisi, MÜSÂFİRÎLER, https://islamansiklopedisi.org.tr/musafiriler" },
     { kimlik:"m-021528", odak_yer:["Erdebil"], t:"0966-01-01", tur:"savas", b:"İbrâhim, Vehsûdân'a yenilir ve Rüknüddevle'ye sığınır (355/966).", kaynak:"TDV İslâm Ansiklopedisi, MÜSÂFİRÎLER, https://islamansiklopedisi.org.tr/musafiriler" },
-    { kimlik:"m-021593", odak_yer:["Erdebil"], t:"0979-01-01", tur:"toprak-kayip", b:"Azerbaycan Revvâdîlerin eline geçti; Müsâfirîler Târum'a çekildi (979 veya 980)", kaynak:"musafiriler" },
-    { kimlik:"m-021662", odak_yer:["Erdebil"], t:"0997-01-01", tur:"toprak-kazanc", b:"Fahrüddevle ölür; Sellâr İbrâhim b. Merzübân Zencân, Ebher, Sühreverd ve Târum'u alır (387/997).", kaynak:"TDV İslâm Ansiklopedisi, MÜSÂFİRÎLER, https://islamansiklopedisi.org.tr/musafiriler" },
     { kimlik:"m-021833", odak_yer:["Erdebil"], t:"1029-01-01", tur:"vassal", b:"Gazneli Mahmud Rey'i alır; Mesud Sellâr İbrâhim'i yenip vergiye bağlar (420/1029).", kaynak:"TDV İslâm Ansiklopedisi, MÜSÂFİRÎLER, https://islamansiklopedisi.org.tr/musafiriler" },
     { kimlik:"m-022026", odak_yer:["Erdebil"], t:"1062-01-01", tur:"tabiiyet", b:"Tuğrul Bey Târum'a sefer yapıp Melik Müsâfir'e ağır vergi koydu (son tanıklık)", kaynak:"musafiriler" }
   ]
@@ -11417,7 +11384,6 @@ window.DEVLETLER = [
   ozet:"Orta İdil-Kama havzasında, 922'de İslâm'ı kabul eden ve 965'te Hazar üstünlüğünden kurtulan ticaret devleti. 1236'da Batu Han'ın seferiyle yakılıp yıkıldı; sonra Altın Orda'ya yarı bağımlı yaşadı.",
   kaynak:"TDV: idil-bulgar-hanligi (İDİL BULGAR HANLIĞI) · bulgar (BULGAR)",
   kronoloji:[
-    { kimlik:"m-021518", odak_yer:["Bulgar (Bolgar)"], t:"0965-01-01", tur:"kurulus", b:"İdil Bulgarları Hazar üstünlüğünden kurtulup tam bağımsız oldu", kaynak:"idil-bulgar-hanligi" },
     { kimlik:"m-021613", odak_yer:["Vladimir","Kiev"], t:"0985-01-01", tur:"savas", b:"Kiev Büyük Prensi Vladimir İdil Bulgarlarına sefer düzenler; sonuçsuz sefer sonrası yapılan anlaşma yaklaşık bir asır barışçıl ilişkilerin temeli olur.", kaynak:"Encyclopedia.com, 'Vladimir I' (https://www.encyclopedia.com/people/history/russian-soviet-and-cis-history-biographies/vladimir-i)" },
     { kimlik:"m-023089", odak_yer:["Rostov"], t:"1220-01-01", tur:"savas", b:"Rostov ve Ustyug birlikleri Kama boyundaki Bulgar şehir ve köylerini yağmalar; Bulgarlar barış ister, Yuri II ilk teklifi reddeder.", kaynak:"Encyclopedia.com, 'Yuri Vsevolodovich' (https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/yuri-vsevolodovich)" },
     { kimlik:"m-023093", odak_yer:["Novgorod","Vladimir"], t:"1221-01-01", tur:"antlasma", b:"Vladimir Büyük Prensi Yuri II üçüncü Bulgar elçiliğinin ardından barışı kabul eder; Aşağı Novgorod kalesi Volga-Oka kavşağında kurulur.", kaynak:"Encyclopedia.com, 'Yuri Vsevolodovich' (https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/yuri-vsevolodovich)" },
@@ -12117,7 +12083,6 @@ window.DEVLETLER = [
     { kimlik:"m-022165", odak_yer:["Musul"], t:"1084-01-01", tur:"toprak-kayip", b:"Melikşah Musul'a sefer düzenleyip Ukaylî topraklarını yeniden dağıttı (477/1084).", kaynak:"TDV İslâm Ansiklopedisi, Ukaylîler maddesi, https://islamansiklopedisi.org.tr/ukayliler" },
     { kimlik:"m-022175", odak_yer:["Musul"], t:"1085-06-20", tur:"hukumdar", b:"Müslim b. Kureyş, Süleyman b. Kutalmış'a karşı Kurzâhil'de (Afrin Nehri) savaşırken öldürüldü (24 Safer 478).", kaynak:"TDV İslâm Ansiklopedisi, Ukaylîler ve Müslim b. Kureyş maddeleri, https://islamansiklopedisi.org.tr/ukayliler ; https://islamansiklopedisi.org.tr/muslim-b-kureys" },
     { kimlik:"m-022245", odak_yer:["Musul"], t:"1093-01-01", tur:"siyaset", b:"İbrâhim b. Müslim, Tutuş'a boyun eğmediği için öldürüldü (486/1093).", kaynak:"TDV İslâm Ansiklopedisi, Ukaylîler maddesi, https://islamansiklopedisi.org.tr/ukayliler" },
-    { kimlik:"m-022266", odak_yer:["Musul"], t:"1096-01-01", tur:"son", b:"Kürboğa Musul'u aldı; Ukaylîler'in Musul hâkimiyeti sona erdi", kaynak:"TDV: ukayliler", gun:"Kasım 1096 (gün bilinmiyor)" }
   ]
 },
 { id:"mezyedi", ad:"Mezyedîler", tur:"emirlik", bolge:"mezopotamya",
@@ -12214,13 +12179,9 @@ window.DEVLETLER = [
   kaynak:"TDV: hamdaniler (HAMDÂNÎLER)",
   kronoloji:[
     { kimlik:"m-021416", odak_yer:["Remle"], t:"0946-08-26", tur:"savas", b:"Seyfüddevle Remle'de Kâfûr'a yenildi (335/946).", kaynak:"TDV İslâm Ansiklopedisi, Seyfüddevle el-Hamdânî, https://islamansiklopedisi.org.tr/seyfuddevle-el-hamdani (gün yok; hicrî 335 ∩ 946 ilk günü)" },
-    { kimlik:"m-021421", odak_yer:["Halep"], t:"0947-01-01", tur:"toprak-kayip", b:"İhşîdîler karşısında ikinci yenilgiden sonra (335/947 baharı) Halep İhşîdîler'e geçti; 336'da anlaşmayla Seyfüddevle Halep'e kalıcı yerleşti.", kaynak:"TDV İslâm Ansiklopedisi, Seyfüddevle el-Hamdânî, https://islamansiklopedisi.org.tr/seyfuddevle-el-hamdani" },
     { kimlik:"m-021444", odak_yer:["Halep"], t:"0950-01-01", tur:"savas", b:"Kapadokya seferi pusuya düştü ve ağır kayıpla bitti (Gazvetü'l-musîbe).", kaynak:"TDV İslâm Ansiklopedisi, Seyfüddevle el-Hamdânî, https://islamansiklopedisi.org.tr/seyfuddevle-el-hamdani" },
     { kimlik:"m-021477", odak_yer:["Halep"], t:"0957-01-01", tur:"toprak-kayip", b:"Nikephoros Phokas Hadeş'i geri aldı.", kaynak:"TDV İslâm Ansiklopedisi, Seyfüddevle el-Hamdânî, https://islamansiklopedisi.org.tr/seyfuddevle-el-hamdani" },
-    { kimlik:"m-021503", odak_yer:["Halep"], t:"0962-01-01", kesinlik:"yil", tur:"isgal", b:"Nikephoros Phokas Halep'i istilâ edip tahrip etti (Zilkade 351 / Aralık 962); şehir uzun süre toparlanamadı.", kaynak:"TDV İslâm Ansiklopedisi, Seyfüddevle el-Hamdânî, https://islamansiklopedisi.org.tr/seyfuddevle-el-hamdani (gün yok; ay Aralık 962)" },
     { kimlik:"m-021533", odak_yer:["Halep"], t:"0967-02-08", tur:"hukumdar", b:"Seyfüddevle Halep'te öldü; yerine oğlu Ebü'l-Meâlî Sa'düddevle geçti.", kaynak:"TDV İslâm Ansiklopedisi, Seyfüddevle el-Hamdânî, https://islamansiklopedisi.org.tr/seyfuddevle-el-hamdani (24 Safer 356)" },
-    { kimlik:"m-021696", odak_yer:["Halep"], t:"1002-01-01", tur:"siyaset", b:"Atabey Lü'lü' Fâtımîler'le anlaşıp Maarretünnu'mân'ı aldı (392/1002); Halep'te gerçek iktidar Hamdânî prenslerinden Lü'lü''ye geçti.", kaynak:"TDV İslâm Ansiklopedisi, Maarretünnu‘mân, https://islamansiklopedisi.org.tr/maarretunnuman (gün yok)" },
-    { kimlik:"m-021704", odak_yer:["Halep"], t:"1004-01-01", tur:"son", b:"Lü'lü' Hamdânî prenslerini sürdü; Halep kolu sona erdi", kaynak:"TDV: hamdaniler", ic_not_t:"hicrî 394 = 1003-04, TDV 1004 verir" }
   ]
 },
 { id:"numeyri", ad:"Nümeyrîler (Nümeyroğulları)", tur:"emirlik", bolge:"mezopotamya",
@@ -12249,7 +12210,6 @@ window.DEVLETLER = [
     { kimlik:"m-021656", odak_yer:["Kahire"], t:"0996-10-14", tur:"hukumdar", b:"Azîz-Billâh'ın ölümü üzerine on bir yaşındaki Hâkim-Biemrillâh halife oldu (28 Ramazan 386).", kaynak:"https://islamansiklopedisi.org.tr/hakim-biemrillah" },
     { kimlik:"m-021793", odak_yer:["Kahire"], t:"1021-02-13", tur:"hukumdar", b:"Halife Hâkim Mukattam tepesine çıktıktan sonra bir daha görülmedi (27 Şevval 411).", kaynak:"https://islamansiklopedisi.org.tr/hakim-biemrillah" },
     { kimlik:"m-021953", odak_yer:["Bâdis"], t:"1051-05-16", tur:"toprak-kayip", b:"Zîrî emîri Muiz b. Bâdis İfrîkıye'de hutbeyi Abbâsîler adına okutarak Fâtımîler'den koptu (443/1051; hicrî yılın ilk günü).", kaynak:"https://islamansiklopedisi.org.tr/mustansir-billah-el-fatimi" },
-    { kimlik:"m-022005", odak_yer:["Bağdat"], t:"1059-01-01", tur:"siyaset", b:"Besâsîrî Bağdat'ı ele geçirip hutbeyi Fâtımî halifesi Müstansır adına okuttu (13 Zilkade 450).", kaynak:"https://islamansiklopedisi.org.tr/mustansir-billah-el-fatimi" },
     { kimlik:"m-022102", odak_yer:["Kahire","Akkâ"], t:"1073-01-01", kesinlik:"yil", tur:"siyaset", b:"Kıtlık ve iç karışıklık sırasında Akkâ valisi Bedr el-Cemâlî Kahire'ye çağrıldı, İldeniz'in tutuklanmasıyla vezirliği ve idareyi ele aldı (Ocak 1073).", kaynak:"https://islamansiklopedisi.org.tr/bedr-el-cemali" },
     { kimlik:"m-022120", odak_yer:["Kahire"], t:"1075-08-17", tur:"toprak-kayip", b:"Selçuklu emîri Atsız Filistin'e hâkim oldu ve Dımaşk'ı alarak Suriye'deki Fâtımî hâkimiyetine son verdi (468/1075; hicrî yılın ilk günü).", kaynak:"https://islamansiklopedisi.org.tr/mustansir-billah-el-fatimi" },
     { kimlik:"m-022250", odak_yer:["Kahire"], t:"1094-12-29", tur:"hukumdar", b:"Müstansır-Billâh öldü; vezir Efdal Müsta'lî'yi halife ilan etti, bu olay Fâtımî İsmâilîliği'nin Müsta'liyye ve Nizâriyye diye ikiye ayrılmasına yol açtı (18 Zilhicce 487).", kaynak:"https://islamansiklopedisi.org.tr/mustansir-billah-el-fatimi ; https://islamansiklopedisi.org.tr/efdal-b-bedr-el-cemali" },
@@ -12266,18 +12226,10 @@ window.DEVLETLER = [
   ozet:"Benî Kilâb kabilesinden Sâlih b. Mirdâs'ın 1024'te Halep'te kurduğu Şiî Arap emirliği; Fâtımîler ile Bizans arasında denge siyaseti güttü, 1080'de Ukaylî Müslim b. Kureyş şehri alınca sona erdi.",
   kaynak:"TDV: mirdasiler (MİRDÂSÎLER, Erdoğan Merçil)",
   kronoloji:[
-    { kimlik:"m-021803", odak_yer:["Halep"], t:"1024-01-01", tur:"kurulus", b:"Sâlih b. Mirdâs Halep'i aldı; Mirdâsî emirliği kuruldu", kaynak:"TDV: mirdasiler", gun:"415 (1024) (TDV yıl verir)", ic_not_t:"hicrî 415 = 1024-25; TDV 1024 yazar" },
     { kimlik:"m-021829", odak_yer:["Halep"], t:"1029-01-01", kesinlik:"yil", tur:"hukumdar", b:"Sâlih b. Mirdâs Fâtımî seferinde öldü (Rebîülâhir 420 / Mayıs 1029); yerine oğlu Şibhüddevle Nasr Halep'e hâkim oldu.", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler; Sâlih b. Mirdâs, https://islamansiklopedisi.org.tr/salih-b-mirdas (gün yok; ay Mayıs 1029)" },
     { kimlik:"m-021838", odak_yer:["Halep"], t:"1030-01-01", kesinlik:"yil", tur:"savas", b:"Mirdâsî kuvvetleri Azâz yakınında Bizans ordusunu yendi (Şaban 421 / Ağustos 1030).", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler (gün yok)" },
-    { kimlik:"m-021881", odak_yer:["Halep"], t:"1038-01-01", kesinlik:"yil", tur:"hukumdar", b:"Nasr b. Sâlih Fâtımîler'le çarpışmada öldü (Şaban 429 / Mayıs 1038); Fâtımî komutan Anuş Tegin Halep'e girdi.", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler (gün yok)" },
-    { kimlik:"m-021914", odak_yer:["Halep"], t:"1042-01-01", tur:"hukumdar", b:"Anuş Tegin'in ölümünden sonra Halep halkı kapıları Simâl b. Sâlih'e açtı (433/1042).", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler (hicrî 433 ∩ 1042)" },
-    { kimlik:"m-021991", odak_yer:["Halep","Akkâ"], t:"1057-01-01", tur:"siyaset", b:"Simâl Halep'i Fâtımîler'e bırakıp Akkâ'ya çekildi.", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler" },
-    { kimlik:"m-022013", odak_yer:["Halep"], t:"1060-01-01", tur:"savas", b:"Mirdâsîler Funeydik'te Fâtımîler'i yendi; Mahmûd Halep'i aldı, Fâtımîler kuzey Suriye'den çekildi.", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler" },
-    { kimlik:"m-022044", odak_yer:["Halep"], t:"1065-04-20", tur:"savas", b:"Mahmûd Mercidâbık'ta amcası Atıyye'yi yendi ve üç aydan uzun kuşatmadan sonra Halep'i aldı.", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler; Mercidâbık Muharebesi, https://islamansiklopedisi.org.tr/mercidabik-muharebesi (11 Cemâziyelevvel 457)" },
-    { kimlik:"m-022078", odak_yer:["Halep"], t:"1070-07-31", tur:"vassal", b:"Mahmûd Selçuklu hâkimiyetini kabul edip Abbâsî halifesi ve Sultan Alparslan adına hutbe okuttu (19 Şevval 462).", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler" },
     { kimlik:"m-022119", odak_yer:["Halep"], t:"1075-01-01", tur:"hukumdar", b:"Mahmûd öldü; yerine Celâlüddevle Nasr b. Mahmûd geçti.", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler" },
     { kimlik:"m-022129", odak_yer:["Halep"], t:"1076-01-01", kesinlik:"yil", tur:"hukumdar", b:"Celâlüddevle Nasr Türkmenler tarafından öldürüldü (Şevval 468 / Mayıs 1076); yerine Sâbık b. Mahmûd geçti.", kaynak:"TDV İslâm Ansiklopedisi, Mirdâsîler, https://islamansiklopedisi.org.tr/mirdasiler (gün yok)" },
-    { kimlik:"m-022150", odak_yer:["Halep"], t:"1080-06-18", tur:"son", b:"Ukaylî Müslim b. Kureyş Halep'e girdi; Mirdâsî hâkimiyeti sona erdi (iç kale Ekim 1080)", kaynak:"TDV: mirdasiler", taraflar:"['mirdasi', 'ukayli']", gun:"26 Zilhicce 472 / 18 Haziran 1080" }
   ]
 },
 { id:"boriler", ad:"Dımaşk Atabegliği (Tuğteginliler / Börîler)", tur:"atabeglik", bolge:"suriye-filistin",
@@ -12325,7 +12277,6 @@ window.DEVLETLER = [
   ozet:"Fâtımî valisinin ölümüyle 1070'te bağımsızlığını ilân eden Trablusşam kadısı İbn Ammâr'ın ailesi; Cebele'den Beyrut'a kıyıyı tuttu, Haçlı kuşatmalarına yıllarca direndi, 1109'da Trablusşam ve Cebele'nin düşmesiyle sona erdi.",
   kaynak:"TDV: trablussam; ibn-ammar-fahrulmulk (Abdülkerim Özaydın)",
   kronoloji:[
-    { kimlik:"m-022071", odak_yer:["Trablusşam"], t:"1070-01-01", tur:"kurulus", b:"Kadı Emînüddevle İbn Ammâr Trablusşam'da bağımsızlık ilân etti", kaynak:"TDV: trablussam", gun:"462 (1070) (TDV yıl verir)", ic_not_t:"hicrî 462 = 1069-70; TDV 1070 yazar" },
     { kimlik:"m-022091", odak_yer:["Trablusşam"], t:"1072-01-01", tur:"siyaset", b:"Hasan b. Ammâr çocuksuz ölünce yeğenleri Celâlülmülk Ali ile Fahrülmülk arasında iktidar mücadelesi başladı; Celâlülmülk yönetime geçti.", kaynak:"TDV İslâm Ansiklopedisi, Ammâroğulları, https://islamansiklopedisi.org.tr/ammarogullari--trablussam" },
     { kimlik:"m-022098", odak_yer:["Trablusşam"], t:"1073-01-01", tur:"toprak-kazanc", b:"Kadı İbn Suleyha Cebele'yi Ammâroğulları'na devretti.", kaynak:"TDV İslâm Ansiklopedisi, Ammâroğulları, https://islamansiklopedisi.org.tr/ammarogullari--trablussam" },
     { kimlik:"m-022288", odak_yer:["Trablusşam"], t:"1099-01-01", kesinlik:"yil", tur:"hukumdar", b:"Celâlülmülk'ün ölümü üzerine kardeşi Fahrülmülk Ebû Ali Ammâr emirliğin başına geçti (Şaban 492 / Haziran-Temmuz 1099).", kaynak:"TDV İslâm Ansiklopedisi, Ammâroğulları, https://islamansiklopedisi.org.tr/ammarogullari--trablussam; İbn Ammâr, Fahrülmülk, https://islamansiklopedisi.org.tr/ibn-ammar-fahrulmulk (gün yok)" },
@@ -12345,7 +12296,6 @@ window.DEVLETLER = [
   ozet:"I. Haçlı Seferi'nin 1099'da Kudüs'ü Fâtımîlerden almasıyla kurulan Latin krallığı; 1187 Hıttîn'den sonra Akkâ merkezli kıyı devletine dönüştü, 1291'de Memlükler Akkâ'yı alınca çöktü ve son kalesi Atlit ağustosta boşaltıldı.",
   kaynak:"TDV: kudus #3 (Haçlılar Dönemi, Işın Demirkent); haclilar",
   kronoloji:[
-    { kimlik:"m-022291", odak_yer:["Kudüs"], t:"1099-07-15", tur:"kurulus", b:"Haçlılar Kudüs'ü Fâtımîlerden aldı; Kudüs Krallığı kuruldu", kaynak:"TDV: kudus", taraflar:"['kudus-kralligi', 'fatimi']", gun:"23 Şâban 492 / 15 Temmuz 1099" },
     { kimlik:"m-022308", odak_yer:["Kudüs"], t:"1100-12-25", tur:"hukumdar", b:"Baudouin (I. Baldwin), Patrik Daimbert tarafından Beytlehem'deki Doğuş Kilisesi'nde taç giyerek Kudüs'ün ilk kralı oldu; Godfrey'in 'Kutsal Kabir Savunucusu' unvanı krallığa dönüştü.", kaynak:"Timeline of the Kingdom of Jerusalem (Wikipedia, dayanak olarak ikinci kaynakla birlikte); Columbia Encyclopedia, 'Jerusalem, Latin Kingdom of' (encyclopedia.com): I. Baldwin hükümdarlığı 1100" },
     { kimlik:"m-022482", odak_yer:["Kudüs"], t:"1131-09-14", tur:"hukumdar", b:"Anjou Kontu Fulk ile Melisende, Kutsal Kabir Kilisesi'nde kral ve kraliçe olarak taç giydi; II. Baldwin'in ölümüyle Anjou hanedanı Kudüs tahtına geçti.", kaynak:"H. E. Mayer, \"Studies in the History of Queen Melisende of Jerusalem\", Dumbarton Oaks Papers 26 (1972) 93-182, s. 99 ve 114 (14 Eylül 1131'de Kudüs'te seçimsiz taç giyme/kutsanma; Kutsal Kabir yeri Mayer'de açık yazılmaz) · Encyclopedia.com, 'Fulk' ve 'Melisende' maddeleri (14 Eylül 1131; Kutsal Kabir Kilisesi) · çift teyit (gün) · Timeline of the Kingdom of Jerusalem (Wikipedia)" },
     { kimlik:"m-022632", odak_yer:["Kudüs"], t:"1153-08-23", tur:"toprak-kazanc", b:"III. Baldwin Fâtımîlerin elindeki Askalan'ı (Ascalon) teslim aldı; Filistin kıyısındaki son Müslüman limanı krallığa katıldı.", kaynak:"Britannica, 'Baldwin III' (Ağustos 1153); gün: Timeline of the Kingdom of Jerusalem (Wikipedia)" },
@@ -12362,8 +12312,6 @@ window.DEVLETLER = [
   ozet:"I. Haçlı Seferi'nde Antakya'nın alınmasıyla Bohemund'un kurduğu Norman prinkepsliği; Halep ve Zengîlerle sürekli savaştı, 1268'de Memlük Sultanı Baybars Antakya'yı alınca sona erdi (kalan Lazkiye 1287'de düştü).",
   kaynak:"TDV: haclilar (Antakya Prinkepsliği 1098-1268); antakya",
   kronoloji:[
-    { kimlik:"m-022284", odak_yer:["Antakya"], t:"1098-06-03", tur:"kurulus", b:"Haçlılar Antakya'yı aldı; Bohemund Antakya Prinkepsliği'ni kurdu", kaynak:"TDV: haclilar", gun:"3 Haziran 1098", ic_not_t:"Selçuklu emîri Yağısıyan'ın şehri; Büyük Selçuklu kimliği taraflar listesinde yok" },
-    { kimlik:"m-022329", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Britannica, Tancred of Hauteville, https://www.britannica.com/biography/Tancred-of-Hauteville (arama alıntısı; 403, doğrudan okunamadı)", odak_yer:["Antakya"], t:"1104-01-01", tur:"hukumdar", b:"Esir Bohemund'un yerine vekil olan Tancred, Bohemund'un 1104'te Avrupa'ya dönmesiyle Antakya'yı kalıcı olarak yönetmeye başladı.", kaynak:"Britannica, Tancred of Hauteville, https://www.britannica.com/biography/Tancred-of-Hauteville (arama alıntısı; doğrudan görülmedi)" },
     { kimlik:"m-022601", odak_yer:["Antakya"], t:"1149-01-01", tur:"savas", b:"Antakya Prinkepsi Raymond de Poitiers, Nûreddin Mahmud Zengî ile savaşta öldü; Nûreddin Antakya çevresinde geniş akınlar yaptı.", kaynak:"TDV İslâm Ansiklopedisi, Haçlılar, https://islamansiklopedisi.org.tr/haclilar; Kudüs, https://islamansiklopedisi.org.tr/kudus" },
     { kimlik:"m-022685", odak_yer:["Antakya"], t:"1161-01-01", tur:"siyaset", b:"Prinkepsin vekil kocası Renaud de Châtillon Nûreddin'e esir düştü; Konstance'ın oğlu III. Bohemund yönetime geçti.", kaynak:"TDV İslâm Ansiklopedisi, Haçlılar, https://islamansiklopedisi.org.tr/haclilar" },
     { kimlik:"m-022712", odak_yer:["Antakya"], t:"1164-08-10", tur:"savas", b:"Nûreddin Hârim önünde Haçlı ordusuna büyük zafer kazandı; iki gün sonra Hârim Kalesi fethedildi (19 Ramazan 559).", kaynak:"TDV İslâm Ansiklopedisi, Nûreddin Zengî, Mahmud, https://islamansiklopedisi.org.tr/nureddin-zengi-mahmud" },
@@ -12378,11 +12326,8 @@ window.DEVLETLER = [
   ozet:"Baudouin de Boulogne'un 1098'de Urfa'da kurduğu ilk Haçlı devleti; 1144'te Zengî Urfa'yı fethetti, Fırat'ın batısında Tel Bâşir merkezli kalıntısı 1150'de II. Josselin'in esir düşmesiyle dağıldı.",
   kaynak:"TDV: haclilar (Urfa Kontluğu 1098-1144, Işın Demirkent)",
   kronoloji:[
-    { kimlik:"m-022281", odak_yer:["Urfa"], t:"1098-03-10", tur:"kurulus", b:"Baudouin de Boulogne Urfa'da hâkimiyetini ilân etti; ilk Haçlı devleti kuruldu", kaynak:"TDV: haclilar", gun:"10 Mart 1098" },
     { kimlik:"m-022283", odak_yer:["Urfa"], t:"1098-05-04", tur:"savas", b:"Kürboğa'nın Selçuklu ordusu Urfa'yı üç hafta kuşattı (4-25 Mayıs 1098) ve alamadan çekildi.", kaynak:"Belleten, Urfa Haçlı Kontluğu makalesi, https://belleten.gov.tr/tam-metin/2088/tur" },
-    { kimlik:"m-022311", odak_yer:["Urfa"], t:"1101-01-01", tur:"siyaset", b:"Baudouin du Bourg Fırat'ın batısındaki toprakları Joscelin de Courtenay'e verdi.", kaynak:"Belleten, Urfa Haçlı Kontluğu makalesi, https://belleten.gov.tr/tam-metin/2088/tur" },
     { kimlik:"m-022352", odak_yer:["Urfa"], t:"1108-01-01", tur:"hukumdar", b:"Baudouin du Bourg Çavlı tarafından fidye karşılığı serbest bırakıldı ve Urfa'ya döndü.", kaynak:"Belleten, Urfa Haçlı Kontluğu makalesi, https://belleten.gov.tr/tam-metin/2088/tur" },
-    { kimlik:"m-022400", odak_yer:["Kudüs","Urfa"], t:"1118-01-01", tur:"hukumdar", b:"Baudouin I'in ölümü üzerine Urfa kontu Baudouin du Bourg Kudüs kralı seçildi (ilkbahar 1118).", kaynak:"Belleten, Urfa Haçlı Kontluğu makalesi, https://belleten.gov.tr/tam-metin/2088/tur" },
     { kimlik:"m-022403", odak_yer:["Urfa"], t:"1119-01-01", tur:"hukumdar", b:"Joscelin kontluğun yönetimini üstlendi (güz 1119).", kaynak:"Belleten, Urfa Haçlı Kontluğu makalesi, https://belleten.gov.tr/tam-metin/2088/tur" },
     { kimlik:"m-022424", odak_yer:["Urfa"], t:"1122-09-13", tur:"savas", b:"Belek, Joscelin ve adamlarını pusuya düşürüp esir aldı.", kaynak:"Belleten, Urfa Haçlı Kontluğu makalesi, https://belleten.gov.tr/tam-metin/2088/tur" },
     { kimlik:"m-022572", odak_yer:["Urfa"], t:"1144-11-28", tur:"savas", b:"Zengî Urfa kuşatmasını başlattı.", kaynak:"Belleten, Urfa Haçlı Kontluğu makalesi, https://belleten.gov.tr/tam-metin/2088/tur" },
@@ -12397,7 +12342,6 @@ window.DEVLETLER = [
   ozet:"Raymond de Saint-Gilles'in başlattığı kuşatmanın 1109'da Trablusşam'ın düşmesiyle sonuçlanmasıyla kurulan dördüncü Haçlı devleti; genellikle Kudüs Krallığı'na bağlı kaldı, 1289'da Kalavun şehri alınca sona erdi.",
   kaynak:"TDV: haclilar (Trablus Kontluğu 1109-1289); trablussam",
   kronoloji:[
-    { kimlik:"m-022357", odak_yer:["Trablusşam"], t:"1109-07-12", tur:"kurulus", b:"Haçlılar Trablusşam'ı aldı; Trablus Kontluğu kuruldu", kaynak:"TDV: trablussam", taraflar:"['trablus-kontlugu', 'fatimi']", gun:"11 Zilhicce 502 / 12 Temmuz 1109", ic_not_t:"Şehir 1108'den beri Fâtımî hâkimiyetindeydi (trablussam)" },
     { kimlik:"m-022617", odak_yer:["Trablusşam"], t:"1152-01-01", tur:"hukumdar", b:"II. Raymond Haşhaşîler tarafından Trablus kapısında öldürüldü (Haşhaşîlerin kaydedilen ilk Hıristiyan kurbanı); oğlu III. Raymond kont oldu.", kaynak:"Britannica, 'Raymond III' (babasının 1152'deki suikastı); History of the County of Tripoli (Wikipedia, ikinci); Medievalists.net, 'The County of Tripoli: A Forgotten Past' (N. Mallat, 2024)" },
     { kimlik:"m-022654", odak_yer:["Trablusşam"], t:"1157-01-01", tur:"felaket", b:"Büyük deprem Trablusşam'ı vurdu (552/1157).", kaynak:"TDV İslâm Ansiklopedisi, 'Trablusşam' maddesi (1157 ve 1201 depremleri)" },
     { kimlik:"m-022708", odak_yer:["Trablusşam"], t:"1164-01-01", tur:"siyaset", b:"III. Raymond, Nûreddin Mahmud Zengî'ye esir düştü (Harim savaşı yılı); 1172'ye dek esaret süresince kontluk naiplerle yönetildi.", kaynak:"Britannica, 'Raymond III' (1164'te Nûreddin'e esir, 1172'de serbest); TDV, 'Nûreddin Zengî, Mahmud' maddesi (Ağustos 1164 Harim)" },
@@ -12497,11 +12441,8 @@ window.DEVLETLER = [
     { kimlik:"m-021553", odak_yer:["Remle"], t:"0970-01-01", tur:"toprak-kayip", b:"Fâtımîler Mısır'ı aldıktan sonra Karmatîler Dımaşk ve Remle'yi kaybetti (359).", kaynak:"https://islamansiklopedisi.org.tr/karmatiler" },
     { kimlik:"m-021557", odak_yer:["Kahire","Remle"], t:"0971-01-01", tur:"savas", b:"Hasan el-A'sam Dımaşk ve Remle'yi yeniden aldı, Kahire'yi kuşattı ancak geri çekilmek zorunda kaldı (360).", kaynak:"https://islamansiklopedisi.org.tr/karmatiler" },
     { kimlik:"m-021566", odak_yer:["Kahire"], t:"0973-01-01", tur:"savas", b:"Hasan el-A'sam Mısır'a kara ve denizden saldırıp Kahire'yi yeniden kuşattı; Azîz-Billâh'a yenilerek kuşatmayı kaldırdı (362).", kaynak:"https://islamansiklopedisi.org.tr/karmatiler" },
-    { kimlik:"m-021610", odak_yer:["Basra"], t:"0983-01-01", tur:"toprak-kazanc", b:"Karmatîler Basra'ya saldırıp şehri vergiye bağladı (373).", kaynak:"https://islamansiklopedisi.org.tr/karmatiler" },
     { kimlik:"m-021641", odak_yer:["Lahsa"], t:"0992-01-01", tur:"savas", b:"Ukaylî Asfar Karmatîleri kesin yenilgiye uğrattı (382).", kaynak:"https://islamansiklopedisi.org.tr/karmatiler" },
-    { kimlik:"m-022057", odak_yer:["Katîf"], t:"1067-01-01", tur:"toprak-kayip", b:"Karmatîler yerel isyanlar sonucu önce Bahreyn adasındaki, ardından Katîf'teki hâkimiyetini kaybetti (459).", kaynak:"https://islamansiklopedisi.org.tr/karmatiler" },
     { kimlik:"m-022069", odak_yer:["Lahsa"], t:"1069-01-01", tur:"savas", b:"Abdullah b. Ali el-Uyûnî saldırıya geçip Lahsâ'yı kuşattı; kuşatma yedi yıl sürdü (462; Lahsâ maddesi Uyûnî devletini 1073 verir).", kaynak:"https://islamansiklopedisi.org.tr/karmatiler" },
-    { kimlik:"m-022130", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün künyenin Lahsa kaydından: TDV bahreyn ve lahsa, hicrî yılın ilk günü ¦ gezi-arap6 30.12.2026", odak_yer:["Lahsa"], t:"1076-08-05", tur:"son", b:"Lahsâ Uyûnîler'e düştü, Bahreyn Karmatî devleti sona erdi", kaynak:"gün devlet kaydının Lahsa kaydından: TDV bahreyn ve lahsa, hicrî yılın ilk günü · önceki: TDV: karmatiler" }
   ]
 },
 { id:"uyuni", ad:"Uyûnîler", tur:"emirlik", bolge:"arabistan",
@@ -12527,7 +12468,6 @@ window.DEVLETLER = [
   ozet:"Ali b. Muhammed es-Suleyhî'nin Fâtımî halifesine sembolik bağlılıkla kurduğu İsmâilî Yemen hanedanı; Yemen'i birleştirdi, 1063'te Mekke'ye hâkim oldu. Seyyide Hürre Ervâ'nın uzun naipliğinden sonra 1138'de onun ölümüyle topraklarının çoğu Zürey‘îler'e geçti.",
   kaynak:"TDV: suleyhiler (SULEYHÎLER)",
   kronoloji:[
-    { kimlik:"m-021931", odak_yer:["Sana"], t:"1047-01-01", tur:"kurulus", b:"Ali es-Suleyhî Cebelimesâr'ı alarak isyan etti, Suleyhî hanedanı kuruldu", kaynak:"TDV: suleyhiler" },
     { kimlik:"m-021936", odak_yer:["Sana"], t:"1048-01-01", tur:"toprak-kazanc", b:"Ali es-Suleyhî San'a'yı alıp merkezi yaptı.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (440; TDV Yemen maddesi 439-440 / 1047-1048 verir)", kaynak:"https://islamansiklopedisi.org.tr/suleyhiler" },
     { kimlik:"m-021955", odak_yer:["Sana"], t:"1052-01-01", tur:"savas", b:"Zeydî imam Ebü'l-Feth ed-Deylemî Necdülcâh'ta yenilip öldürüldü (444).", kaynak:"https://islamansiklopedisi.org.tr/suleyhiler" },
     { kimlik:"m-021997", odak_yer:["Sana"], t:"1058-01-01", tur:"savas", b:"Suleyhî, Necâh ve müttefiklerini Zerâib'de yendi (450).", kaynak:"https://islamansiklopedisi.org.tr/suleyhiler" },
@@ -12537,7 +12477,6 @@ window.DEVLETLER = [
     { kimlik:"m-022065", odak_yer:["Zebîd"], t:"1068-01-01", tur:"savas", b:"Mükerrem Zebîd yakınında Necâhîler'i yenip annesini kurtardı ve San'a'ya döndü (460).", kaynak:"https://islamansiklopedisi.org.tr/suleyhiler" },
     { kimlik:"m-022164", odak_yer:["Sana"], t:"1084-01-01", tur:"hukumdar", b:"Mükerrem öldü; eşi Seyyide Hürre Ervâ bint Ahmed devleti devraldı (477).", kaynak:"https://islamansiklopedisi.org.tr/suleyhiler" },
     { kimlik:"m-022199", odak_yer:["Sana"], t:"1088-01-01", tur:"baskent", b:"Seyyide Ervâ Suleyhî merkezini San'a'dan Zûcible'ye taşıdı ve San'a'da valiler bıraktı (481).", kaynak:"https://islamansiklopedisi.org.tr/hemdaniler" },
-    { kimlik:"m-022214", odak_yer:["Zebîd"], t:"1089-01-01", tur:"toprak-kayip", b:"Zebîd Necâhîler tarafından yeniden alındı (482).", kaynak:"https://islamansiklopedisi.org.tr/suleyhiler" },
     { kimlik:"m-022280", odak_yer:["Sana"], t:"1098-01-01", tur:"toprak-kayip", b:"San'a Suleyhî denetiminden çıktı; Hâtim b. Gaşîm Hemdânî sultanlığını ilân etti (491-492).", kaynak:"https://islamansiklopedisi.org.tr/yemen" },
     { kimlik:"m-022538", odak_yer:["Sana"], t:"1138-01-01", tur:"son", b:"Seyyide Hürre Ervâ öldü; Suleyhî toprakları çoğunlukla Zürey‘îler'e geçti", kaynak:"TDV: suleyhiler" }
   ]
@@ -12566,10 +12505,8 @@ window.DEVLETLER = [
   ozet:"Ziyâdîler'in Habeş asıllı âzatlılarından Necâh'ın Tihâme'de Zebîd merkezli kurduğu Sünnî-Şâfiî hanedan. Suleyhîlerle bir asır Zebîd için savaştı; 1159'da Ali b. Mehdî'nin Zebîd'i almasıyla sona erdi.",
   kaynak:"TDV: necahiler (NECÂHÎLER)",
   kronoloji:[
-    { kimlik:"m-021794", odak_yer:["Zebîd"], t:"1022-01-01", tur:"kurulus", b:"Necâh Zebîd'de tahta çıktı, Necâhî devleti kuruldu", kaynak:"TDV: necahiler" },
     { kimlik:"m-022008", odak_yer:["Zebîd"], t:"1060-01-01", tur:"toprak-kayip", b:"Ali b. Muhammed es-Suleyhî, hediye ettiği cariye eliyle Necâh'ı zehirletti ve Zebîd'i aldı (452).", kaynak:"https://islamansiklopedisi.org.tr/necahiler" },
     { kimlik:"m-022054", odak_yer:["Zebîd"], t:"1067-01-01", tur:"savas", b:"Necâh'ın büyük oğlu Saîd el-Ahvel, Mehcem yakınında Ali es-Suleyhî'yi saldırıyla öldürdü (459; Necâhîler maddesi 473/1081 alternatifini de anar).", kaynak:"https://islamansiklopedisi.org.tr/suleyhiler" },
-    { kimlik:"m-022205", odak_yer:["Zebîd"], t:"1089-01-01", tur:"toprak-kazanc", b:"Ceyyâş b. Necâh Zebîd'i son kez geri alıp Necâhî hâkimiyetini yeniden kurdu (482).", kaynak:"https://islamansiklopedisi.org.tr/necahiler" },
     { kimlik:"m-022356", odak_yer:["Zebîd"], t:"1109-01-01", tur:"hukumdar", b:"I. Fâtik'in ölümüyle küçük oğlu Mansûr hükümdar oldu; amcası İbrâhim Zebîd'i ele geçirdi (503).", kaynak:"https://islamansiklopedisi.org.tr/necahiler" },
     { kimlik:"m-022429", odak_yer:["Zebîd"], t:"1123-01-01", tur:"hukumdar", b:"Vezir Enîs, yetişkinliğe ulaşan Mansûr'u öldürdü (517).", kaynak:"https://islamansiklopedisi.org.tr/necahiler" },
     { kimlik:"m-022471", odak_yer:["Zebîd"], t:"1130-01-01", tur:"siyaset", b:"Ümmü Fâtik Alem vezir Mennullah'ı öldürtüp Züreyk'i vezir atadı (524).", kaynak:"https://islamansiklopedisi.org.tr/necahiler" },
@@ -12663,15 +12600,12 @@ window.DEVLETLER = [
   kaynak:"TDV İslâm Ansiklopedisi — 'ENDÜLÜS' — https://islamansiklopedisi.org.tr/endulus ; 'ABDURRAHMAN I' — https://islamansiklopedisi.org.tr/abdurrahman-i ; 'ABDURRAHMAN III' — https://islamansiklopedisi.org.tr/abdurrahman-iii",
   kronoloji:[
     { kimlik:"m-021227", odak_yer:["Kurtuba"], t:"0912-10-16", tur:"hukumdar", b:"III. Abdurrahman, dedesi Emir Abdullah'ın yerine emir oldu ve dağılmakta olan merkezî otoriteyi yeniden kurmaya girişti.", kaynak:"https://islamansiklopedisi.org.tr/abdurrahman-iii" },
-    { kimlik:"m-021317", odak_yer:["Kurtuba"], t:"0928-01-17", tur:"isyan", b:"Son direniş merkezi Hafs'ın teslimiyle İbn Hafsûn isyanı tümüyle bastırıldı.", kaynak:"https://islamansiklopedisi.org.tr/abdurrahman-iii" },
     { kimlik:"m-021360", odak_yer:["Kurtuba"], t:"0936-11-19", tur:"siyaset", b:"Kurtuba yakınında Sierra Morena eteklerinde hilâfetin yeni merkezi Medînetüzzehrâ'nın inşasına başlandı (1 Muharrem 325).", kaynak:"https://islamansiklopedisi.org.tr/medinetuzzehra" },
-    { kimlik:"m-021495", odak_yer:["Kurtuba"], t:"0961-10-15", tur:"hukumdar", b:"III. Abdurrahman Kurtuba'da öldü (2 Ramazan 350); hilâfet II. Hakem'e geçti.", kaynak:"https://islamansiklopedisi.org.tr/abdurrahman-iii ; https://islamansiklopedisi.org.tr/endulus" },
     { kimlik:"m-021581", odak_yer:["Kurtuba"], t:"0976-10-02", tur:"hukumdar", b:"II. Hakem'in ölümünün ardından on bir-on iki yaşındaki II. Hişâm halife oldu.", kaynak:"https://islamansiklopedisi.org.tr/hisam-ii" },
     { kimlik:"m-021697", odak_yer:["Kurtuba"], t:"1002-01-01", tur:"hukumdar", b:"Hâcib Mansûr b. Ebû Âmir, Kastilya'ya yaptığı 52. seferden sonra Medînetüsâlim'de öldü.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (392/1002; kaynak yılı verir, gün yok)", kaynak:"https://islamansiklopedisi.org.tr/mansur-ibn-ebu-amir" },
     { kimlik:"m-021726", odak_yer:["Kurtuba"], t:"1009-01-17", tur:"ic-savas", b:"Muhammed el-Mehdî Kurtuba Sarayı'na girip II. Hişâm'ı tahttan indirdi ve halife ilân etti; hilâfet fitne dönemine girdi.", kaynak:"https://islamansiklopedisi.org.tr/hisam-ii" },
     { kimlik:"m-021728", odak_yer:["Kurtuba"], t:"1009-11-08", tur:"hukumdar", b:"Süleyman el-Müstaîn halife oldu; kısa sürede tahtın el değiştirmeleri başladı.", kaynak:"https://islamansiklopedisi.org.tr/hisam-ii" },
     { kimlik:"m-021737", odak_yer:["Kurtuba"], t:"1010-07-23", tur:"hukumdar", b:"Mehdî'nin öldürülmesinin ardından II. Hişâm yeniden tahta çıkarıldı.", kaynak:"https://islamansiklopedisi.org.tr/hisam-ii" },
-    { kimlik:"m-021747", odak_yer:["Kurtuba"], t:"1013-01-01", tur:"isgal", b:"Süleyman el-Müstaîn ve taraftarları Kurtuba'ya girip II. Hişâm'ı yeniden tahttan indirdi; şehirde en az altmış âlim öldürüldü.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (403/1013; kaynak yılı verir, gün yok)", kaynak:"https://islamansiklopedisi.org.tr/hisam-ii" },
     { kimlik:"m-021843", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl künyeden: TDV «Endülüs»: Endülüs Emevîleri 756-1031 [yalnız yıl teyitli; gün teyitsiz]", odak_yer:["Kurtuba"], t:"1031-01-01", tur:"son", b:"Kurtuba ileri gelenleri hilâfeti ilga etti, Emevî sülâlesi sürgün edildi", kaynak:"TDV «Endülüs»: Endülüs Emevîleri 756-1031 [yalnız yıl teyitli; gün teyitsiz] · 30.12.2026: Hrvatska enciklopedija «Kordopski kalifat» (gün bulunamadı) arandı, gün bulunamadı · 30.12.2026: Treccani, Enciclopedia Italiana «Spagna» — 1031'de Kurtuba halifeliği ilga edildi [yıl teyitli]" }
   ]
 },
@@ -12697,8 +12631,6 @@ window.DEVLETLER = [
     { kimlik:"m-022201", odak_yer:["Kurtuba"], t:"1088-04-02", tur:"siyaset", b:"Yûsuf b. Tâşfîn tâife emirlerinin daveti üzerine ilkbaharda ikinci kez Endülüs'e geçti (481/1088).", kaynak:"https://islamansiklopedisi.org.tr/abbadiler" },
     { kimlik:"m-022222", odak_yer:["Kurtuba"], t:"1090-03-12", tur:"isgal", b:"Yûsuf b. Tâşfîn üçüncü geçişinde Gırnata ve Mâleka'yı Murâbıtlar adına aldı (483/1090); tâifelerin tasfiyesi başladı.", kaynak:"https://islamansiklopedisi.org.tr/murabitlar" },
     { kimlik:"m-022239", odak_yer:["Kurtuba"], t:"1092-01-01", tur:"son", b:"Murâbıtlar Karmûne, Kurtuba ve İşbîliye'yi zaptederek Abbâdîler hânedanına son verdi.", kaynak:"https://islamansiklopedisi.org.tr/abbadiler" },
-    { kimlik:"m-022322", odak_yer:["Kurtuba"], t:"1102-01-01", tur:"isgal", b:"Belensiye (Valencia) zaptedildi (495/1102).", kaynak:"https://islamansiklopedisi.org.tr/hudiler" },
-    { kimlik:"m-022366", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] yıl künyeden: TDV «Hûdîler»: 503/1110 [yalnız yıl teyitli; gün teyitsiz]", odak_yer:["Kurtuba"], t:"1110-01-01", tur:"son", b:"Sarakusta Murâbıtlara geçti: son büyük tâife de ilhak edildi", kaynak:"TDV «Hûdîler»: 503/1110 [yalnız yıl teyitli; gün teyitsiz]" }
   ]
 },
 { id:"leon-kralligi", ad:"León Krallığı", tur:"krallik", bolge:"iberya",
@@ -12893,7 +12825,6 @@ window.DEVLETLER = [
     { kimlik:"m-022176", odak_yer:["Kefalonya"], t:"1085-07-17", tur:"hukumdar", b:"Robert Guiscard Kefalonya'da ölür; vâris tayin ettiği Roger Borsa Apulya dükü olur.", kaynak:"Britannica, 'Robert', https://www.britannica.com/biography/Robert-duke-of-Apulia ; Britannica, 'Roger', https://www.britannica.com/biography/Roger-duke-of-Apulia" },
     { kimlik:"m-022194", odak_yer:["Taranto"], t:"1088-01-01", tur:"toprak-kayip", b:"Roger Borsa ile Bohemund arasındaki barışla Bohemund'a Taranto prensliği verilir; dükalıktan ayrılır.", kaynak:"Università di Bari, 'Taranto: da università feudale a università demaniale', https://www.uniba.it/it/elenco-siti-tematici/altri-siti-tematici/ius-regni/taranto-da-universita-feudale-a-universita-demaniale ; Les Mondes normands, https://mondes-normands.caen.fr/angleterre/histoires/medit/6/medit6_2.htm" },
     { kimlik:"m-022370", odak_yer:["Melfi"], t:"1111-01-01", tur:"hukumdar", b:"Roger Borsa ölür; yerine oğlu II. William geçer.", kaynak:"Britannica, 'Roger', https://www.britannica.com/biography/Roger-duke-of-Apulia ; Britannica, 'House of Hauteville', https://www.britannica.com/topic/House-of-Hauteville" },
-    { kimlik:"m-022445", odak_yer:["Melfi"], t:"1127-01-01", kesinlik:"yil", tur:"hukumdar", b:"Dük II. William çocuksuz ölür (Haziran/Temmuz 1127); Hauteville soyu Apulya'da tükenir, II. Roger mirası talep eder.", kaynak:"Encyclopaedia Britannica 11. baskı, 'Roger II. of Sicily', https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Roger_II._of_Sicily ; Britannica, 'Roger II', https://www.britannica.com/biography/Roger-II" },
     { kimlik:"m-022457", odak_yer:["Melfi"], t:"1128-01-01", tur:"birlesme", b:"Dükalık Sicilya kontu II. Roger'e geçer", kaynak:"Dizionario Biografico degli Italiani, «Ruggero II, re di Sicilia», Treccani, https://www.treccani.it/enciclopedia/ruggero-ii-re-di-sicilia_(Dizionario-Biografico)/ (19.12.2026 okundu). Kaynağın verdiği: 22 Ağustos 1128" }
   ]
 },
@@ -13228,7 +13159,6 @@ window.DEVLETLER = [
     { kimlik:"m-021445", odak_yer:["Dvin"], t:"0951-01-01", tur:"kurulus", b:"Muhammed b. Şeddâd Dvin'i ele geçirip hânedanı kurdu", kaynak:"TDV: seddadiler" },
     { kimlik:"m-021554", odak_yer:["Gence"], t:"0971-01-01", tur:"toprak-kazanc", b:"Fazl ile Ali el-Leşkerî Gence'yi ele geçirdi", kaynak:"TDV: seddadiler (360/971)" },
     { kimlik:"m-021973", odak_yer:["Dvin"], t:"1054-01-01", tur:"tabi", b:"Tuğrul Bey Gence önlerine gelince Ebü'l-Esvâr Selçuklulara itaat arzetti", kaynak:"TDV: seddadiler" },
-    { kimlik:"m-022114", odak_yer:["Gence"], t:"1075-01-01", tur:"son", b:"Melikşah'ın emîri Savtegin Arrân'ı zaptetti; Gence kolu sona erdi", kaynak:"TDV: seddadiler (468/1075-76); Iranica SHADDADIDS (1075)" }
   ]
 },
 { id:"seddadiler-ani", ad:"Şeddâdîler (Ani kolu)", tur:"emirlik", bolge:"kafkasya",
@@ -13239,7 +13169,6 @@ window.DEVLETLER = [
   ozet:"Alparslan'ın 1064'te fethettiği Ani'nin idaresini Ebü'l-Esvâr'ın oğlu Menûçihr'e vermesiyle doğan Selçuklu vasalı emirlik; Gürcüler şehri üç kez aldı (1124, 1161, 1175), üçüncüsünde kol sona erdi.",
   kaynak:"TDV: seddadiler (ŞEDDÂDÎLER); Encyclopaedia Iranica, A. Peacock, 'SHADDADIDS'",
   kronoloji:[
-    { kimlik:"m-022035", odak_yer:["Ani"], t:"1064-01-01", tur:"kurulus", b:"Ani'yi fetheden Alparslan şehrin idaresini Şeddâdî Menûçihr'e verdi", kaynak:"TDV: seddadiler" },
     { kimlik:"m-022683", odak_yer:["Ani"], t:"1161-01-01", tur:"toprak-kayip", b:"Din adamları ayaklanıp Ani'yi Gürcü kralına teslim etti; V. Fazl'ın emirliği sona erdi", kaynak:"TDV: seddadiler" },
     { kimlik:"m-022700", odak_yer:["Ani"], t:"1163-01-01", tur:"toprak-kazanc", b:"Arslanşah ve İldeniz'in ordusu Giorgi'yi yendi; Ani iade edildi, Şehinşah vali oldu", kaynak:"TDV: seddadiler (558/1163)" },
     { kimlik:"m-022772", odak_yer:["Tiflis"], t:"1175-01-01", tur:"son", b:"Gürcü Kralı Giorgi Ani'yi üçüncü kez zaptedip Şehinşah'ı Tiflis'e götürdü; Ani kolu sona erdi", kaynak:"TDV: seddadiler" }
@@ -13505,7 +13434,6 @@ window.DEVLETLER = [
     { kimlik:"m-021208", odak_yer:["Bağdat"], t:"0909-01-01", tur:"siyaset", b:"Tâhir ve kardeşi Ya'kūb yakalanıp Bağdat'a gönderildi.", kaynak:"https://islamansiklopedisi.org.tr/saffariler" },
     { kimlik:"m-021513", odak_yer:["Zerenc"], t:"0963-04-04", tur:"hukumdar", b:"Ebû Ca'fer öldürüldü; yerine oğlu Halef es-Saffâr geçti (Rebîülevvel 352/Nisan 963).", kaynak:"https://islamansiklopedisi.org.tr/saffariler" },
     { kimlik:"m-021685", odak_yer:["Zerenc"], t:"1000-01-01", tur:"vassal", b:"Halef, 100.000 dinar ödemeyi ve hutbeyi Sultan Mahmud adına okutmayı kabul ederek barış sağladı.", kaynak:"https://islamansiklopedisi.org.tr/saffariler" },
-    { kimlik:"m-021702", odak_yer:["Zerenc"], t:"1003-01-01", tur:"son", b:"Gazneli Mahmud Sîstan'ı alıp Halef'i ele geçirdi; Saffârîler sona erdi", kaynak:"TDV: saffariler: '(393/1003)'" }
   ]
 },
 { id:"sacogullari", ad:"Sâcoğulları (Azerbaycan)", tur:"hanedanlik", bolge:"kafkasya",
@@ -13555,8 +13483,6 @@ window.DEVLETLER = [
   kronoloji:[
     { kimlik:"m-021345", odak_yer:["Kahire"], t:"0935-01-01", kesinlik:"yil", tur:"kurulus", b:"Muhammed b. Tuğç yeniden Mısır valiliğine atandı; İhşîdî dönemi başladı (Ağustos 935)", kaynak:"TDV: ihsidiler: '(Ramazan 323 / Ağustos 935)'" },
     { kimlik:"m-021382", odak_yer:["Bağdat"], t:"0940-06-24", tur:"savas", b:"Muhammed b. Tuğç Arîş'te Bağdat'ın hâkimi İbn Râiḳ'i yendi (15 Ramazan 328).", kaynak:"https://islamansiklopedisi.org.tr/ihsidiler" },
-    { kimlik:"m-021383", odak_yer:["Remle"], t:"0940-09-10", tur:"antlasma", b:"Lücûn'da İbn Râiḳ yeniden yenildi; ardından Remle'yi sınır kabul eden bir düzenleme yapıldı (4 Zilhicce 328).", kaynak:"https://islamansiklopedisi.org.tr/ihsidiler" },
-    { kimlik:"m-021406", odak_yer:["Kahire"], t:"0944-08-24", tur:"hukumdar", b:"Halife Müttakî-Lillâh Mısır yönetimini otuz yıl süreyle Muhammed b. Tuğç'a verdi ve oğlu Ünûcûr'un veliahtlığını kabul etti (333/944; hicrî yılın ilk günü).", kaynak:"https://islamansiklopedisi.org.tr/ihsidiler" },
     { kimlik:"m-021415", odak_yer:["Eski Kahire (Babilon Kalesi)"], t:"0946-07-04", tur:"hukumdar", b:"Muhammed b. Tuğç el-İhşîd Dımaşk'ta öldü; oğlu Ünûcûr, Kâfûr'un vesayetinde geçti (Zilhicce 334 / Temmuz 946; ayın ilk günü).", kaynak:"https://islamansiklopedisi.org.tr/ihsidiler" },
     { kimlik:"m-021490", odak_yer:["Eski Kahire (Babilon Kalesi)"], t:"0960-03-03", tur:"hukumdar", b:"Ünûcûr öldü; kardeşi Ali b. Muhammed yönetime geçti, Kâfûr'un etkisi sürdü (349/960; hicrî yılın ilk günü).", kaynak:"https://islamansiklopedisi.org.tr/ihsidiler" },
     { kimlik:"m-021529", odak_yer:["Eski Kahire (Babilon Kalesi)"], t:"0966-01-01", tur:"hukumdar", b:"Ali b. Muhammed öldü (355/966).", kaynak:"https://islamansiklopedisi.org.tr/ihsidiler" },
@@ -13598,7 +13524,6 @@ window.DEVLETLER = [
     { kimlik:"m-021295", odak_yer:["Fas"], t:"0925-03-29", tur:"toprak-kayip", b:"Hasan el-Haccâm ihanetle yakalandı; Fâtımîler İdrîsî merkezini yeniden ele geçirdi (313, 925).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021350", odak_yer:["Fas"], t:"0935-01-01", tur:"toprak-kazanc", b:"Hacerünnesr İdrîsîleri Fâtımî ordusuyla birlikte hareket edip atalarının topraklarının çoğunu geri aldı (323, 935).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021431", odak_yer:["Fas"], t:"0948-07-11", tur:"hukumdar", b:"Kāsım Kennûn öldü; yerine Ebü'l-Ayş Ahmed geçti (337, 948).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
-    { kimlik:"m-021491", odak_yer:["Fas"], t:"0960-11-13", tur:"isgal", b:"Fâtımî komutanı Cevher es-Sıkıllî Fas'ı ele geçirdi (20 Ramazan 349).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021569", odak_yer:["Fas"], t:"0974-01-01", tur:"toprak-kayip", b:"II. Hasan Hacerünnesr'de Endülüs Emevî kuvvetlerine teslim oldu (363, 974).", kaynak:"https://islamansiklopedisi.org.tr/idrisiler" },
     { kimlik:"m-021616", odak_yer:["Fas"], t:"0985-01-01", tur:"son", b:"Son İdrîsî II. Hasan, Hâcib el-Mansûr'un adamlarınca öldürüldü; hânedan sona erdi", kaynak:"TDV: idrisiler: '(375/985)'" }
   ]
@@ -13636,7 +13561,6 @@ window.DEVLETLER = [
     { kimlik:"m-021098", odak_yer:["Sicilmâse"], t:"0883-07-11", tur:"hukumdar", b:"Muhammed öldü; amcası II. Elyesa' emirliğe geçti (270, 883).", kaynak:"https://islamansiklopedisi.org.tr/midrariler" },
     { kimlik:"m-021211", odak_yer:["Sicilmâse"], t:"0909-08-26", tur:"isgal", b:"Ebû Abdullah eş-Şiî Sicilmâse'yi kuşatıp Ubeydullah el-Mehdî'yi hapisten kurtardı; emir II. Elyesa' hapse atıldı (6 Zilhicce 296).", kaynak:"https://islamansiklopedisi.org.tr/midrariler" },
     { kimlik:"m-021216", odak_yer:["Sicilmâse"], t:"0910-08-11", tur:"isyan", b:"Midrârî liderleri ayaklanıp Fâtımî valisini ve muhafızlarını öldürerek bölgeye yeniden hâkim oldu (Zilhicce 297, Ağustos 910; ayın ilk günü).", kaynak:"https://islamansiklopedisi.org.tr/midrariler" },
-    { kimlik:"m-021399", odak_yer:["Sicilmâse"], t:"0943-01-01", tur:"isyan", b:"İbn Vâsûl (Muhammed b. Feth) isyanla yönetimi ele geçirip Semkû el-Müntasır'ı hapsetti (331, 943).", kaynak:"https://islamansiklopedisi.org.tr/midrariler" },
     { kimlik:"m-021482", odak_yer:["Sicilmâse"], t:"0958-03-25", tur:"isgal", b:"Fâtımî komutanı Cevher es-Sıkıllî Sicilmâse'ye girdi; İbn Vâsûl yakalandı (347, 958).", kaynak:"https://islamansiklopedisi.org.tr/midrariler" },
     { kimlik:"m-021511", odak_yer:["Sicilmâse"], t:"0963-01-30", tur:"hukumdar", b:"Ebû Muhammed Abdullah el-Mu'tez Fâtımî desteğiyle Midrârî emirliğine getirildi (352, 963).", kaynak:"https://islamansiklopedisi.org.tr/midrariler" },
   ]
@@ -13648,15 +13572,8 @@ window.DEVLETLER = [
   ozet:"Tağlib kabilesinden Hamdân ailesinin Musul ve el-Cezîre'de hüküm süren kolu; Büveyhî baskısı ve Ebû Tağlib Gazanfer'in ölümüyle fiilen sona erdi. (kaynak: TDV, madde: hamdaniler)",
   kaynak:"TDV: hamdaniler (HAMDÂNÎLER)",
   kronoloji:[
-    { kimlik:"m-021326", odak_yer:["Halep","Musul"], t:"0929-03-02", tur:"hukumdar", b:"Ebü'l-Heycâ öldü; hânedan Musul ve Halep kollarına ayrıldı, Musul'da Nâsırüddevle Hasan öne çıktı", kaynak:"TDV: hamdaniler: '(17 Muharrem 317 / 2 Mart 929)'" },
-    { kimlik:"m-021347", odak_yer:["Musul"], t:"0935-01-01", tur:"siyaset", b:"Nâsırüddevle Hasan amcası Saîd'i öldürtüp Musul'u geri aldı ve halifenin gönderdiği İbn Mukle'nin kuvvetlerini bozdu (323/935).", kaynak:"TDV İslâm Ansiklopedisi, Hamdânîler maddesi, https://islamansiklopedisi.org.tr/hamdaniler" },
     { kimlik:"m-021390", odak_yer:["Musul"], t:"0942-01-01", tur:"siyaset", b:"Hasan, emîrülümerâ İbn Râik'i ortadan kaldırdı; halife onu 'nâsırüddevle' unvanıyla emîrülümerâ tayin etti (330/942).", kaynak:"TDV İslâm Ansiklopedisi, Hamdânîler maddesi, https://islamansiklopedisi.org.tr/hamdaniler" },
-    { kimlik:"m-021397", odak_yer:["Musul"], t:"0943-01-01", tur:"toprak-kayip", b:"Türk kumandanı Tüzün Hamdânîler'i Musul'dan çıkardı (332/943).", kaynak:"TDV İslâm Ansiklopedisi, Hamdânîler maddesi, https://islamansiklopedisi.org.tr/hamdaniler" },
-    { kimlik:"m-021473", odak_yer:["Nusaybin","Musul"], t:"0956-01-01", tur:"isgal", b:"Büveyhî Muizzüddevle Musul ve Nusaybin'i ele geçirdi (345/956-57).", kaynak:"TDV İslâm Ansiklopedisi, Hamdânîler maddesi, https://islamansiklopedisi.org.tr/hamdaniler" },
-    { kimlik:"m-021480", odak_yer:["Halep","Musul"], t:"0958-01-01", tur:"siyaset", b:"Nâsırüddevle Halep'teki kardeşi Seyfüddevle'ye sığındı; kardeşinin borcu üstlenmesiyle Musul'a döndü (347/958).", kaynak:"TDV İslâm Ansiklopedisi, Hamdânîler maddesi, https://islamansiklopedisi.org.tr/hamdaniler" },
-    { kimlik:"m-021516", odak_yer:["Musul"], t:"0964-01-01", tur:"isgal", b:"Muizzüddevle Musul'u yeniden işgal edip yönetimi Ebû Tağlib Gazanfer'e verdi (353/964).", kaynak:"TDV İslâm Ansiklopedisi, Hamdânîler maddesi, https://islamansiklopedisi.org.tr/hamdaniler" },
     { kimlik:"m-021545", odak_yer:["Musul"], t:"0969-01-01", kesinlik:"yil", tur:"hukumdar", b:"Nâsırüddevle Erdümüşt'te öldü (Rebîülevvel 358, Ocak-Şubat 969).", kaynak:"TDV İslâm Ansiklopedisi, Hamdânîler maddesi, https://islamansiklopedisi.org.tr/hamdaniler" },
-    { kimlik:"m-021596", odak_yer:["Musul","Remle"], t:"0979-07-29", tur:"son", b:"Ebû Tağlib Gazanfer Remle'de öldürüldü; Hamdânîler'in Musul ve el-Cezîre hâkimiyeti fiilen sona erdi", kaynak:"TDV: hamdaniler: '(369/979)'" }
   ]
 },
 { id:"hazar-kaganligi", ad:"Hazar Kağanlığı", tur:"hanlik", bolge:"sibirya-bozkir",
@@ -13702,7 +13619,6 @@ window.DEVLETLER = [
     { kimlik:"m-021170", odak_yer:["Zebîd"], t:"0902-01-01", tur:"hukumdar", b:"İbrâhim b. Muhammed öldü (289); kardeşi Ebü'l-Ceyş İshak yaklaşık yetmiş yıl sürecek hükümdarlığa geçti.", kaynak:"https://islamansiklopedisi.org.tr/ziyadiler" },
     { kimlik:"m-021241", odak_yer:["Zebîd"], t:"0914-01-01", tur:"felaket", b:"Karmatîler Zebîd'e zarar verdi (302).", kaynak:"https://islamansiklopedisi.org.tr/yemen" },
     { kimlik:"m-021602", odak_yer:["Zebîd"], t:"0981-01-01", tur:"hukumdar", b:"Ebü'l-Ceyş İshak öldü (371); çocuk emîrler dönemi başladı ve idare köle asıllı vezirlerin (Reşîd, sonra Hüseyin b. Selâme) eline geçti.", kaynak:"https://islamansiklopedisi.org.tr/ziyadiler" },
-    { kimlik:"m-021770", odak_yer:["Zebîd"], t:"1017-01-01", tur:"son", b:"Köle Nefîs son Ziyâdî emîri İbrâhim b. Abdullah'ı öldürüp tahtı ele geçirdi", kaynak:"TDV: ziyadiler: '(407/1017)'" }
   ]
 },
 // =========== 1946-2000 EKLEMESI (13 Ekim 2026) — kronoloji:[] = doldurulacak; kaynak sutunu dogrulama turu ciktisidir ===========
@@ -15963,14 +15879,9 @@ window.DEVLETLER = [
     { kimlik:"m-022745", odak_yer:["Murcia"], t:"1171-01-01", tur:"toprak-kayip", b:"Yeni Muvahhid seferi Baza, Lorca ve Cezîre'yi aldı.", kaynak:"TDV İslâm Ansiklopedisi 'İbn Merdenîş' (islamansiklopedisi.org.tr/ibn-merdenis)" }
   ] },
 { id:"amalfi-cumhuriyeti", ad:"Amalfi Cumhuriyeti/Dükalığı", tur:"denizci-cumhuriyet", bolge:"italya", f:"1000-01-01", t:"1131-01-01", baskent:"Amalfi", ozet:"9. yy ortasında Napoli'den ayrılan denizci cumhuriyet; II. Roger 1131'de ilhak etti, Pisa 1135 ve 1137'de yağmaladı. (f pencere; Vikipedi 1 Eylül 839)", kaynak:"Treccani Enciclopedia, 'Amalfi' (treccani.it/enciclopedia/amalfi/) — «sottomessa dai Normanni e annessa da Ruggero II al Regno di Sicilia (1131), depredata dai Pisani (1135)»", ic_not:"DUNYA-1102 hücre 4 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica 'Amalfi' (1131 II. Roger)) dayanak olamaz, değiştirildi. t=1131 yıl düzeyinde teyit. f pencere: Treccani 'verso la metà del 9° sec. ... si rese indipendente' (künyenin Pisa 1137 notu için Treccani 1135 veriyor). Gün okunmadı.", kronoloji:[
-    { kimlik:"m-021889", odak_yer:["Salerno"], t:"1039-01-01", tur:"toprak-kayip", b:"Salerno Prensi Guaimario Norman paralı askerlerinin desteğiyle Amalfi dükalığını ele geçirir.", kaynak:"Treccani, Amalfi (Enciclopedia Italiana) https://www.treccani.it/enciclopedia/amalfi_(Enciclopedia-Italiana)/" },
-    { kimlik:"m-021954", odak_yer:["Salerno"], t:"1052-01-01", tur:"isyan", b:"Amalfililer Dük Mansone'yi kovup Salerno vesayetinden kurtulmaya çalışır.", kaynak:"Treccani, Amalfi (Enciclopedia Italiana) https://www.treccani.it/enciclopedia/amalfi_(Enciclopedia-Italiana)/" },
-    { kimlik:"m-022099", odak_yer:["Salerno"], t:"1073-01-01", tur:"toprak-kayip", b:"Amalfi Salerno baskısına karşı Roberto il Guiscardo'ya başvurur; Normanlar şehri işgal eder ve bağımsızlık sona erer.", kaynak:"Treccani, Amalfi (Enciclopedia Italiana) https://www.treccani.it/enciclopedia/amalfi_(Enciclopedia-Italiana)/" },
     { kimlik:"m-022195", odak_yer:["Amalfi"], t:"1088-01-01", tur:"isyan", b:"Guiscardo'nun ölümü üzerine Amalfi isyan edip Gisulfo'yu dük ilan eder; Gisulf'un hükmü yalnız bir yıl sürer.", kaynak:"Treccani, Amalfi (Enciclopedia Italiana); Britannica, Gisulph II https://www.britannica.com/biography/Gisulph-II" },
-    { kimlik:"m-022209", odak_yer:["Amalfi"], t:"1089-01-01", tur:"toprak-kayip", b:"Dük Ruggero Amalfi'yi yeniden ele geçirir.", kaynak:"Treccani, Amalfi (Enciclopedia Italiana) https://www.treccani.it/enciclopedia/amalfi_(Enciclopedia-Italiana)/" },
     { kimlik:"m-022265", odak_yer:["Amalfi"], t:"1096-01-01", tur:"isyan", b:"Yeni isyanla Marino Sebaste dük olur.", kaynak:"Treccani, Amalfi (Enciclopedia Italiana) https://www.treccani.it/enciclopedia/amalfi_(Enciclopedia-Italiana)/" },
     { kimlik:"m-022306", odak_yer:["Amalfi"], t:"1100-01-01", tur:"toprak-kayip", b:"Normanlar Marino Sebaste isyanını bastırır.", kaynak:"Treccani, Amalfi (Enciclopedia Italiana) https://www.treccani.it/enciclopedia/amalfi_(Enciclopedia-Italiana)/" },
-    { kimlik:"m-022481", odak_yer:["Sicilya","Amalfi"], t:"1131-01-01", tur:"son", b:"Amalfi, II. Roger'in Sicilya devletine katilir.", kaynak:"Britannica 'Amalfi' (1131 II. Roger)" }
   ] },
 { id:"napoli-dukaligi", ad:"Napoli Dükalığı", tur:"dukalik", bolge:"italya", f:"0763-01-01", t:"1137-01-01", baskent:"Napoli", ozet:"Bizans'a bağlı dükalıkla başlayıp fiilen bağımsızlaşan dükalık; VII. Sergius 1137'de II. Roger'ın üstünlüğünü kabul etti (ilhak 1139 diye anılır). f: eski pencere 1000'di (ITALYA-1029b); 763 = II. Stefanos'un Konstantinopolis'ten Roma'ya yönelmesi (661'de ilk dük Basil atanmıştı; ikincil kaynaklar — Treccani/TDV teyidi aranıyor).", kaynak:"Enciclopedia Italiana (Treccani), 'Napoli' (1934); treccani.it/enciclopedia/napoli_(Enciclopedia-Italiana)/ (ilk 100000 karakter okundu) — «Sergio VII (1123?-1137) ... una deputazione napoletana consegna in Benevento al re vittorioso le chiavi della città»", ic_not:"DUNYA-1102 hücre 3 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (1911 Encyclopaedia Britannica 'Roger II of Sicily' (1137); 1139 tarihi ikincil) dayanak olamaz, değiştirildi. EI: Stefano I (755-800) 763'te papalığı tanıdı; bağımsızlık 'sostanzialmente raggiunta nel secolo successivo' (yani 763 bağımsızlık tarihi değil). t 1137 EI'de Sergio VII son yılı; ama Benevento'da anahtar teslimi II. Innocentius'un esiri olduğu 1139 olaylarına bağlanıyor — çelişki beyanlı, karar verilmedi.", kronoloji:[
     { kimlik:"m-021835", odak_yer:["Capua"], t:"1030-01-01", tur:"ittifak", b:"Dük IV. Sergius, Capua Prensi Pandulf'a karşı destek karşılığı Norman Rainulf'a Aversa'yı verir; Güney İtalya'da ilk Norman kontluğu doğar.", kaynak:"Britannica, Rainulf https://www.britannica.com/biography/Rainulf ; Aversa https://www.britannica.com/place/Aversa" },
@@ -17586,7 +17497,6 @@ window.DEVLETLER = [
     { kimlik:"m-021846", odak_yer:["Xining"], t:"1032-01-01", tur:"baskent", b:"Merkez Kuozhou'dan Qingtang'a taşındı.", kaynak:"Lockwood, JAOS (gün bulunamadı)" },
     { kimlik:"m-022287", odak_yer:["Xining"], t:"1099-01-01", tur:"isgal", b:"Song kuvvetleri Tsongkha'yı işgal etti.", kaynak:"Lockwood, JAOS ; Twitchett-Fairbank CHC 6 (gün bulunamadı)" },
     { kimlik:"m-022318", odak_yer:["Xining"], t:"1102-01-01", tur:"toprak-kayip", b:"Song Qingtang'ı ilhak edip adını Xining yaptı.", kaynak:"Lockwood, JAOS (gün bulunamadı)" },
-    { kimlik:"m-022334", odak_yer:["Xining"], t:"1104-01-01", tur:"son", b:"Tsongkha krallığı sona erdi.", kaynak:"Lockwood, JAOS (gün bulunamadı)" }
   ] },
 { id:"kongo-serbest-devleti", ad:"Kongo Serbest Devleti", tur:"devlet-ii-leopold", bolge:"orta-afrika", f:"1885-01-01", t:"1908-11-15", baskent:"Boma", ozet:"Berlin Konferansı (1884-85) tanıdığı, II. Leopold'ün şahsî mülkü; Belçika parlamentosu 1908'de ilhak etti, 15 Kasım 1908'de Boma'da devir töreni yapıldı.", kaynak:"TDV İslâm Ansiklopedisi, 'Kongo Demokratik Cumhuriyeti' — «15 Kasım 1908 tarihinde ülkeyi resmen sömürgeleştirdi. / Bağımsız Kongo Devleti’ni kurdu (1885).»", ic_not:"DUNYA-1102 hücre 18 (KASA, 2 Kasım 2026): teyit tek kaynak. Önceki kaynak (Britannica, Congo Free State (1885-1908); EBSCO Research Starters (Belgium Confi) dayanak olamaz, değiştirildi. t gün teyit (TDV). Koloni Tüzüğü 18 Ekim 1908 (yalnız arama özeti, açılmadı). f=1885 yıl hassasiyetinde; TDV yalnız yıl verir. EBSCO/Britannica dayanağı bırakılmalı.", kronoloji:[
     { kimlik:"m-028229", odak_yer:["Boma"], t:"1885-01-01", kesinlik:"yil", tur:"kurulus", b:"Berlin Konferansı'nın ardından II. Leopold'ün şahsî mülkü olarak Kongo Serbest Devleti kuruldu (Genel Senet Şubat 1885).", kaynak:"EBSCO Research Starters https://www.ebsco.com/research-starters/history/belgium-confiscates-congo-free-state-king-leopold-ii ; Britannica 'Congo Free State'", ic_not_b:"AFRIKA-3112: eski başlık: «Berlin Konferansı'nın ardından II. Leopold'ün şahsî mülkü olarak Kongo Serbest Devleti kuruldu (Genel Senet Şubat 1885; gün alınmadı).»; dayanak: iç veri dili çıkarıldı; bilgi gerekiyorsa ic_not'a taşınsın." },
@@ -17634,9 +17544,7 @@ window.DEVLETLER = [
     { kimlik:"m-022669", odak_yer:["Tunus"], t:"1159-01-01", tur:"son", b:"Abdülmü'min'in Muvahhid ordusu Tunus'u alır; Mehdiye kuşatması 1159-60'ta Norman varlığını bitirir.", kaynak:"Runciman, A History of the Crusades III, Ch. XIII (search.library.wisc.edu/digital/ALYOXG7V45YSNF9D); Wikipedia Almohad conquest of Norman Africa (ikincil); gün bulunamadı" }
   ] },
 { id:"trablus-benihazrun", ad:"Benî Hazrun (Trablus) Emirliği", tur:"emirlik", bolge:"kuzey-afrika", f:"1001-01-01", t:"1146-01-01", baskent:"Trablus", ozet:"Magravî Benî Hazrun ailesi Trablus'u Zirîlerden bağımsız yönetti; kıtlıkla halkın kovmasının ardından 1146'da Sicilya Kralı II. Roger Trablus'u aldı.", kaynak:"TDV İslâm Ansiklopedisi, 'MAĞRÂVE' (islamansiklopedisi.org.tr/magrave) ve 'TRABLUSGARP' (islamansiklopedisi.org.tr/trablusgarp) — «391-541 (1001-1146) yılları arasında hüküm süren bu hânedana dair çok az bilgi bulunmaktadır. / 541’de (1146) şehir Sicilya’dan gelen Normanlar’ın eline geçtiyse ... / 554’te (1159) Trablusgarp Muvahh»", ic_not:"DUNYA-1102 hücre 15-16 (KASA, 2 Kasım 2026): teyit çift teyit (iki TDV maddesi). Önceki kaynak (Wikipedia Banu Khazrun/Norman expedition to Tripoli 1143 (ikincil); Mondes norma) dayanak olamaz, değiştirildi. f 1001-01-01: 391 H (1000-12-07..1001-11-26) ∩ 1001 -> 1001-01-01, künye ile aynı. t: 541 H başı ~1146-06-20 (tablo ±2 gün) — yıl-düzeyi uyum, gün tahmini hicrî kuralından; düşük öncelikli, uygulanmayabilir. TDV Trablusgarp '12 yıl sonra halk Normanlar'ı çıkardı' ve Muvahhid 554/1159 diyor: 1146 sonrası Trablus sahipliği (Norman 1146-~1158) ayrı dönem olarak sorgulanmalı. TDV Mağrâve: Fülfül b. Saîd Trablus'u ele geçirdi, günü yok; Said b. Hazrûn TDV Trablusgarp'ta Benî Zuğbe tarafından öldürülen vali olarak geçer (hanedan ayrımı).", kronoloji:[
-    { kimlik:"m-021687", odak_yer:["Trablus"], t:"1001-01-01", tur:"kurulus", b:"Fülfûl b. Saîd Trablusgarp'ı alıp Benî Hazrûn hânedanını kurdu (391, 1001).", kaynak:"https://islamansiklopedisi.org.tr/magrave" },
     { kimlik:"m-021942", odak_yer:["Trablus"], t:"1049-06-05", tur:"siyaset", b:"Fâtımî veziri el-Yâzûrî Zuğbe reisini Trablusgarp ve Kābis emiri tayin edince Benî Hilâl batıya yöneldi (441, 1049).", kaynak:"https://islamansiklopedisi.org.tr/hilal-beni-hilal" },
-    { kimlik:"m-021957", odak_yer:["Trablus"], t:"1052-04-14", tur:"savas", b:"Hayderan'da Muiz b. Bâdîs Hilâlî Araplara yenildi; Trablus çevresi Zîrî denetiminden çıktı (11 Zilhicce 443).", kaynak:"https://islamansiklopedisi.org.tr/ziriler" },
     { kimlik:"m-022562", odak_yer:["Trablus"], t:"1143-01-01", tur:"savas", b:"II. Roger'in Trablus'u almak için açtığı sefer başarısız olur; Sfax ele geçer.", kaynak:"Runciman, A History of the Crusades III, Ch. XIII 'Moslem North Africa' (search.library.wisc.edu/digital/ALYOXG7V45YSNF9D); Wikipedia Norman expedition to Tripoli (1143), ikincil" },
     { kimlik:"m-022580", odak_yer:["Trablus"], t:"1146-01-01", tur:"son", b:"Kıtlık yüzünden halk Benî Hazrun'u kovar; II. Roger Trablus'u alır.", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (bazı kaynaklar 1146 veya 1147)", kaynak:"Runciman, A History of the Crusades III, Ch. XIII (Wisconsin dijital); Wikipedia Banu Khazrun (ikincil)" }
   ] },
@@ -20015,11 +19923,7 @@ window.DEVLETLER = [
 { id:"magrave-fas", ad:"Mağrâve Emirliği (Fes)", tur:"emirlik", bolge:"kuzey-afrika", f:"0955-04-27", ic_not_f:"TDV magrave: 'Muhammed b. Hayr'ı Fas şehri valiliğine getirdi (344/955-56)' — YIL (344 = 955-04-27 … 956-04-14 Jülyen). Hicrî 344 ∩ 955-56 ∩ 955 → kesişimin ilk günü 0955-04-27 (Jülyen tablo, ±1 gün). Önceki 0955-05-02 Gregoryen karşılıktı; atlas Jülyen kullanır.", t:"1070-01-01", baskent:"Fes", ozet:"Zenâte'nin Mağrâve kolu; Muhammed b. Hayr 344'te (955-56) Fes valisi atandı; Fâtımî (960), Zîrî-Mansûr (979-984) ve Benî İfren (1033) kesintileriyle sürüp 462'de (1070) Murâbıtlar'ca sona erdi. f: hicrî 344 ∩ 955-56 = 344'ün ilk günü (1 Muharrem 344 = 955-04-27 Jülyen, tablo hesabı ±1 gün); t: kaynak yalnız yıl veriyor (hicrî 462 = 1069-10-26/1070-10-14), 1070-01-01 alındı.", kaynak:"TDV İslâm Ansiklopedisi, MAĞRÂVE, https://islamansiklopedisi.org.tr/magrave (Fes bölümü); ayrıca https://islamansiklopedisi.org.tr/ifren-beni-ifren", kronoloji:[
     { kimlik:"m-021470", odak_yer:["Fas (Fez)"], t:"0955-04-27", tur:"kurulus", b:"Emevî Halifesi III. Abdurrahman, Muhammed b. Hayr'ı Fas valiliğine getirir.", kaynak:"TDV İslâm Ansiklopedisi, MAĞRÂVE https://islamansiklopedisi.org.tr/magrave" },
     { kimlik:"m-021622", odak_yer:["Fas (Fez)"], t:"0987-01-01", tur:"hukumdar", b:"Hâcib el-Mansûr, Zîrî b. Atıyye'yi Fas valiliğine atar.", kaynak:"TDV, MAĞRÂVE (377/987)" },
-    { kimlik:"m-021646", odak_yer:["Vecde"], t:"0993-01-01", tur:"toprak-kazanc", b:"Zîrî b. Atıyye Fâtımî valisi Yeddû b. Ya'lâ'yı yenip Fas'ı geri alır; Vecde'yi kurmaya başlar.", kaynak:"TDV, MAĞRÂVE (383/993)" },
-    { kimlik:"m-021661", odak_yer:["Endülüs"], t:"0997-01-01", tur:"savas", b:"Zîrî, Endülüs Emevî kuvvetlerine yenilip Sahrâ'ya çekilir.", kaynak:"TDV, MAĞRÂVE (387/997)" },
     { kimlik:"m-021693", odak_yer:["Sicilmâse"], t:"1001-01-01", tur:"hukumdar", b:"Zîrî b. Atıyye ölür; yerine oğlu Muiz geçer, Sicilmâse dışındaki Fas'ın yönetimi ona verilir.", kaynak:"TDV, MAĞRÂVE (391/1001)" },
-    { kimlik:"m-021854", odak_yer:["Fas (Fez)"], t:"1033-01-01", tur:"toprak-kayip", b:"Benî İfren, Fas şehrini Hamâme b. Muiz'den alır.", kaynak:"TDV, MAĞRÂVE (424/1033); https://islamansiklopedisi.org.tr/ifren-beni-ifren" },
-    { kimlik:"m-022076", odak_yer:["Fas (Fez)"], t:"1070-01-01", tur:"son", b:"Murâbıt hükümdarı Yûsuf b. Tâşfîn Fas'ı alır, Mağrâve emirliği sona erer.", kaynak:"TDV, MAĞRÂVE (462/1070)" }
   ] },
 { id:"teotihuacan", ad:"Teotihuacan Şehir Devleti", tur:"devlet", bolge:"orta-amerika", f:"-0099-01-01", t:"0550-01-01", baskent:"Teotihuacan", ozet:"Meksika Havzası'nda yerleşim MÖ 100-MS 1 (Patlachique evresi) arasında başladı (MÖ 100); MS 250-350 civarı zirvede 85-125 bin nüfuslu merkez. 'Büyük Yangın' ~MS 550±25 (archaeomagnetik) siyasi çöküş sayılır; yıllar yaklaşık.", kaynak:"Cambridge Core, Teotihuacan kronolojisi makalesi https://www.cambridge.org/core/product/2DD984699F1C4531D949944A84371529/core-reader (Patlachique 100 BC-AD 1; Büyük Yangın AD 550±25)", kronoloji:[
     { kimlik:"m-019802", odak_yer:["Teotihuacan"], t:"-0099-01-01", tur:"kurulus", b:"Meksika Havzası'nda Teotihuacan yerleşimi başladı", ic_not_b:"#580: b'den tasinan kaynak/calisma notu: (Patlachique evresi, MÖ 100-MS 1; yıl yaklaşık)", kaynak:"https://www.cambridge.org/core/product/2DD984699F1C4531D949944A84371529/core-reader" },
@@ -21891,7 +21795,7 @@ window.DEVLETLER = [
   kesinlik:{"f": "yil", "t": "yil"},
   boya_gerekli:true,
   ic_not:"VERI-MS1-1281 · DEVLET-LISTESI devri · doğrulama: kismen-okundu · Taslak değeri: 742-1066. TDV: Ebû Kurre'nin Sufrî imamlığı 765 (Tilimsan merkezli, 767-776 Berberî isyanı); IX. yy'da Benî İfren İdrîsî hâkimiyetini kabul etti (kesintili); Yaʿlâ b. Muhammed (Fâtımî karşısında) İfkân emirliğini kurdu, 958'de öldürüldü; Şâle emirliği 1066 Murâbıt. Vikipedi: Tilimsan İfrenî hanedanı 950-1066 ya da 742-1066 diye çelişik; Ya'lâ'nın ölümü 954 (Ravdü'l-Kırtâs) / 958 (İbn Haldûn). Bu kayıt sürekli tek devlet değil, ardışık İfrenî emirliklerinin zarfıdır; 765-IX. yy ile 929-958 İfkân/Tilimsan emirliği ayrı dönemler olarak bölünebilir. Sala için ayrı kayıt eklendi.",
-  kronoloji:[ { kimlik:"m-022047", odak_yer:["Tilimsan"], t:"1066-01-01", kesinlik:"yil", tur:"son", b:"Yıfrenîler (Benî Yıfren - Tilimsan/Sala) sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Sabri Hizmetli, 'İFREN (Benî İfren)', TDV İslâm Ansiklopedisi (https://islamansiklopedisi.org.tr/ifren-beni-ifren) — Ebû Kurre 148/765'te imam ilan etti; Yaʿlâ b. Muhammed İfkân emirliği 958'de Cevher'in elinde öldü; Şâle emirliği 1066'da Murâbıtlar'ca sona erdi (okundu)" }] },
+  kronoloji:[ ] },
 { id:"sahra-sanhaca",
   ad:"Sahra Sanhâceleri / Evdeguşt Emirliği",
   tur:"konfederasyon",
@@ -22449,7 +22353,7 @@ window.DEVLETLER = [
   kesinlik:{"f": "yil", "t": "yil"},
   boya_gerekli:true,
   ic_not:"VERI-MS1-1281 · DEVLET-LISTESI devri · doğrulama: kismen-okundu · taslak | taslak f=1026 idi; TDV Yahyâ el-Muûtelî'nin Mâleka'dan 414/1023'te göründüğünü yazar (Mâleka tabanı 1021-23 arası başladı, kesin gün yok). t = hicrî 449 ∩ 1057 ilk günü (tablo, ±2 gün); TDV başlık 1058. Hammûdîler Kurtuba ve İşbîliye'de de (1016-1027) hüküm sürdü — bu kayıt yalnız Mâleka kolu.",
-  kronoloji:[{ kimlik:"m-021799", odak_yer:["Málaga"], t:"1023-01-01", kesinlik:"yil", tur:"kurulus", b:"Hammudiler (Malaga Taifesi) kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Hammûdîler md., TDV İslâm Ansiklopedisi, islamansiklopedisi.org.tr/hammudiler: hânedan 1016-1058; Mâleka'da 427'ye (1035) kadar Yahyâ, 449'a (1057) kadar halefleri hüküm sürdü" }, { kimlik:"m-021995", odak_yer:["Málaga"], t:"1057-03-10", kesinlik:"yil", tur:"son", b:"Hammudiler (Malaga Taifesi) sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Hammûdîler md., TDV İslâm Ansiklopedisi, islamansiklopedisi.org.tr/hammudiler: hânedan 1016-1058; Mâleka'da 427'ye (1035) kadar Yahyâ, 449'a (1057) kadar halefleri hüküm sürdü" }] },
+  kronoloji:[{ kimlik:"m-021799", odak_yer:["Málaga"], t:"1023-01-01", kesinlik:"yil", tur:"kurulus", b:"Hammudiler (Malaga Taifesi) kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Hammûdîler md., TDV İslâm Ansiklopedisi, islamansiklopedisi.org.tr/hammudiler: hânedan 1016-1058; Mâleka'da 427'ye (1035) kadar Yahyâ, 449'a (1057) kadar halefleri hüküm sürdü" }, ] },
 { id:"valensiya-amiriler",
   ad:"Amiriler (Belensiye Taifesi)",
   tur:"taifa-emirligi",
@@ -22488,7 +22392,7 @@ window.DEVLETLER = [
   kesinlik:{"f": "yil", "t": "yil"},
   boya_gerekli:true,
   ic_not:"VERI-MS1-1281 · DEVLET-LISTESI devri · doğrulama: okundu · taslak | KISALTILDI: taslak t=1262 idi (Niebla'nın sonraki Abbâdî/Murâbıt/İbn Mahfûz dönemleri bu kayıt değil). Yahsubî emirliği 1054'te Abbâdîler'e katıldı (TDV başlığı). 1054 sonrası Niebla'nın bağımsız evresi (İbn Mahfûz, 13. yy) ayrı kayıt adayı; kaynak okunmadı.",
-  kronoloji:[{ kimlik:"m-021800", odak_yer:["Niebla"], t:"1023-01-01", kesinlik:"yil", tur:"kurulus", b:"Niebla Taifesi kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Yahsubîler md., TDV İslâm Ansiklopedisi, islamansiklopedisi.org.tr/yahsubiler: \"Endülüs'te Leble ve civarında hüküm süren hânedan (1023-1054)\"; Ahmed b. Yahyâ Leble'de hüküm sürmeye başladı (414/1023-24)" }, { kimlik:"m-021972", odak_yer:["Niebla"], t:"1054-01-01", kesinlik:"yil", tur:"son", b:"Niebla Taifesi sona erdi", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Yahsubîler md., TDV İslâm Ansiklopedisi, islamansiklopedisi.org.tr/yahsubiler: \"Endülüs'te Leble ve civarında hüküm süren hânedan (1023-1054)\"; Ahmed b. Yahyâ Leble'de hüküm sürmeye başladı (414/1023-24)" }] },
+  kronoloji:[{ kimlik:"m-021800", odak_yer:["Niebla"], t:"1023-01-01", kesinlik:"yil", tur:"kurulus", b:"Niebla Taifesi kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"Yahsubîler md., TDV İslâm Ansiklopedisi, islamansiklopedisi.org.tr/yahsubiler: \"Endülüs'te Leble ve civarında hüküm süren hânedan (1023-1054)\"; Ahmed b. Yahyâ Leble'de hüküm sürmeye başladı (414/1023-24)" }, ] },
 { id:"tortosa-lleida",
   ad:"Turtusa-Larida Taifeleri",
   tur:"taifa-emirligi",
@@ -23297,7 +23201,7 @@ window.DEVLETLER = [
   kesinlik:{"f": "yil", "t": "yil"},
   boya_gerekli:true,
   ic_not:"GUNEY-ASYA-DENETIM-1027: t=1750-01-01 (yıl) — Ratanpur kolu Maratha fethiyle 1741'de (IGI c.8 s.224: Bhaskar Pant istilası; c.21 s.51 \"took Ratanpur and annexed the kingdom\"), son raca Raghunath Singh'in azli 1745 (IGI c.10 s.15); Raipur kolu 1750'ye dek (IGI c.21 s.51: \"Between 1750 and 1818 ... governed by the Marathas\"). Yerleşim dönemleri Ratanpur 1741, Raipur 1750'de kırılır; künye iki kolu birlikte kapsar. VERI-MS1-1281 · DEVLET-LISTESI devri · doğrulama: kismen-okundu · Majumdar V: Kalingaraja 11. yüzyılın ilk yıllarında Tummana'dan Tripuri vasalı olarak hüküm sürdü; Prithvideva 1079'da; Jajalladeva I'in bilinen yazıtı 1114, Yashahkarna'nın saltanatının son döneminde (Tripuri gücü azalırken) bağımsızlaştı. f=1114 EN ERKEN BİLİNEN bağımsız yazıt (bağımsızlaşma yılı kaynakta yok; 11. yy başı vasal evre). t: kaynakta 1281 sonrasına uzanır (okunmadı) → null.",
-  kronoloji:[{ kimlik:"m-022379", odak_yer:["Ratanpur"], t:"1114-01-01", kesinlik:"yil", tur:"kurulus", b:"Kalachuri Hanedanı — Ratnapura (Ratanpur) kuruldu / ilk kaynaklı tanık", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «The Kalachuris of Ratanpur» (s. 64-65)" },
+  kronoloji:[
 { kimlik:"m-026232", odak_yer:["Raipur"], t:"1750-01-01", kesinlik:"yil", tur:"son", b:"Raipur kolunun Nagpur Bhonsle yönetimine geçmesiyle Kalachuri (Haihaya) devleti sona erdi (Ratanpur kolu 1741, son raca azli 1745)", ic_not_b:"(yalnız yılı biliniyor)", kaynak:"The Imperial Gazetteer of India, c.21 «Raipur District» s.51 (Oxford 1908; dsal.uchicago.edu); c.8 «Bilaspur District» s.223-224; c.10 «Central Provinces» s.15-17" }] },
 { id:"koch-bihar","tabi":[{"f":"1773-04-05","t":"1947-08-15","ust":"ingiltere","tur":"himaye","yazi":"İngiltere himayesinde","kaynak":"The Imperial Gazetteer of India, X (Oxford 1908; archive.org nüshası, okundu 1.01.2027), Cooch Behar State: «bears date April 5, 1773. By the third clause the Raja acknowledged subjection to the East India Company» · bitiş: Hindistan’ın bağımsızlığı (öteki prensliklerle aynı gün, BEYANLI)"}],
   ad_donem:[{f:"1515-01-01", t:"1949-01-01", ad:"Koch Bihar", kaynak:"Yalın harita adı: künye adındaki «/», «—» ya da yıl eki haritaya yazılmaz (ad değişikliği iddiası yok)."}],
@@ -24343,12 +24247,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "KAYNAK ZAYIFLIĞI: Da Changhe için birincil Çin kaynağı bu oturumda bulunamadı (Xin Tang shu 222, ZZTJ 262–265, Song shi 488, Xin Wudai 74, Nanzhao yeshi tarandı: Zheng Maisi geçmiyor); yalnız chinaknowledge.de (ansiklopedik, akademik kaynakçalı) açıldı. İkinci bir hakemli kaynak (Backus 1981 «The Nan-chao Kingdom and T’ang China’s Southwestern Frontier»; Yang Bin) aranmalı. ÇELİŞKİ: aynı kaynak başka yerde «903–927» verir; başka derlemeler 927/928 farkını verir — künye t=0928-01-01 (girdi) korundu.",
   kronoloji: [
-    { kimlik:"m-021314", odak_yer:["Dali Eski Kenti"], 
-      t: "0928-01-01",
-      tur: "son",
-      b: "Zheng ailesi yıkıldı: Zhao Shanzheng Da Tianxing’i kurdu; Da Changhe sona erdi",
-      kaynak: "Theobald, chinaknowledge.de «Nanzhao» (okundu): «The Zheng family ruled until 927 and was then replaced by 趙善政 (r. 928-929), ruler of Da Tianxing 大天興, who was again followed by Yang Ganzhen 楊干真 (r. 930-937)…»"
-    }
   ]
 },
 {
@@ -24368,18 +24266,6 @@ window.DEVLETLER = [
   boya_gerekli: true,
   ic_not: "f=928 (Tiancheng 3) üç kaynakta aynı (滇載記, 讀史方輿紀要, 萬曆雲南通志); t=929 读史方輿紀要「明年稱大義寧」+ 南詔野史 (Tiancheng 4 = 929) ile örtüşür. Gün/ay yok: yalnız yıl. Kaynaklar Ming-Qing dönemi derlemeleridir (birincil değil); çağdaş akademik kaynak (Backus, The Nan-chao Kingdom; Cambridge History of China cilt 3/6 Dali bölümleri) AÇILMADI — atıf, doğrulama değil. Yardımcı (dayanak değil): web özetlerinde Da Tianxing 928 olarak da geçer.",
   kronoloji: [
-    { kimlik:"m-021312", odak_yer:["Dali"], 
-      t: "0928-01-01",
-      tur: "kurulus",
-      b: "Zhao Shanzheng Da Tianxing devletini ilan etti",
-      kaynak: "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」"
-    },
-    { kimlik:"m-021322", odak_yer:["Dali"], 
-      t: "0929-01-01",
-      tur: "son",
-      b: "Yang Ganzhen Zhao Shanzheng'i devirdi; Da Tianxing sona erdi",
-      kaynak: "Nanzhao yeshi (Hu Wei baskısı) (zh.wikisource.org/wiki/南詔野史_(胡蔚本), okundu): 「明宗己丑天成四年，善政待干貞，恩禮寖衰，……干貞恃功怨望，遂賂結諸臣，廢善政而自立。善政在位僅十月。」「楊干貞於後唐明宗己丑天成四年奪大天興國趙善政之位，改國號曰大義甯國」"
-    }
   ]
 },
 {
@@ -24405,12 +24291,6 @@ window.DEVLETLER = [
       b: "Yang Ganzhen Da Yining devletini kurdu",
       kaynak: "Anonim (Ming), Dian zai ji (zh.wikisource.org/wiki/滇載記, okundu): 「趙氏名善政，為封氏清平。楊於真既殺滅鄭氏，遂拔善政而立之。後唐明宗之天成三年也。改國號曰大天興。立僅十月，於真又奪之，而為楊氏。」"
     },
-    { kimlik:"m-021364", odak_yer:["Dali"], 
-      t: "0937-01-01",
-      tur: "son",
-      b: "Duan Siping Yang Ganzhen'i yendi; Da Yining sona erdi, Dali Krallığı kuruldu",
-      kaynak: "Dian lüe (Siku quanshu), juan 7 (zh.wikisource.org/wiki/滇畧_(四庫全書本)/卷07, okundu): 「三年趙善政僣號大天興國干貞尋廢之自立僣號大義寧國　後晉天福元年通海節度使段思平討楊干貞干貞走死　二年段思平自立僣號大理國居羊苴咩城」"
-    }
   ]
 },
 {
@@ -25500,12 +25380,6 @@ window.DEVLETLER = [
       b: "Raştrakûta Chandra Mahmud'un istilasını izleyen karışıklıkta Kannauj'a hâkim oldu",
       kaynak: "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Northern India during 11th and 12th centuries — Kanauj»: «Chandra, who seems to have established his supremacy over Kanauj during the period of disorder that followed the invasion of Mahmud of Ghazni.»"
     },
-    { kimlik:"m-022217", odak_yer:["Kannauc"], 
-      t: "1090-01-01",
-      tur: "son",
-      b: "Gahadavala Chandradeva Kannauj tahtını Raştrakûta Gopala'dan aldı",
-      kaynak: "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kanauj — the Gahadavalas»: «seized the throne of Kanauj from the Rashtrakuta ruler Gopala»"
-    }
   ]
 },
 {
