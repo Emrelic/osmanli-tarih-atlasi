@@ -4621,3 +4621,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-422 (01.01.2027, HAVVA, harita gezisi): Solwezi: 1700-1899 arası Bemba sayılması şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-423 (01.01.2027, HAVVA, harita gezisi): m-016285 (Buganda): tek dayanağı Britannica, akademik kaynak gerekiyor. Denenmedi.
 - [ ] B-GEZI-HAVVA-3112-424 (01.01.2027, HAVVA, harita gezisi): m-016593 (Buganda, 1900): okur metninde iç çalışma notu duruyor ("Mengo zinciri 1900'de...", "pencere işaretiydi"). Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-425 (01.01.2027, HAVVA, harita gezisi): m-030180 (Maldivler, 1953-1954): cumhuriyet dönemi veride yok, sultanlık kesintisiz sürüyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-426 (01.01.2027, HAVVA, harita gezisi): m-028897 (Swat, 1915): Kalam ve Madyan'ın 24 Nisan 1915'te Swat'a ait olduğu şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-427 (01.01.2027, HAVVA, harita gezisi): m-029992 (Kharan): yerleşim noktası yok; Washuk 15 Ağustos 1947'den beri Pakistan, Kharan'a bağlılığı sınanmalı. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-428 (01.01.2027, HAVVA, harita gezisi): m-030056 (Kolhapur, 1949): başlıkta devredilen devletin adı yok. Düzeltilmedi.
+- [ ] B-GEZI-HAVVA-3112-429 (01.01.2027, HAVVA, harita gezisi): Boyasız alan (8-a-guney-asya-m02 kare 009 ve 013): Las Bela'nın batısındaki güney kıyı ve Doğu Bhutan boyasız görünüyor; nedeni ölçülmedi, kareler sınır oturmadan çekildi.
