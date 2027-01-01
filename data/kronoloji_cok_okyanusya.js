@@ -113,12 +113,12 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"14 Şubat 1779 (NPS sayfası)",
   ic_not_d:"Doğrulama 28 Ekim 2026: gün NPS sayfasıyla doğrulandı (sayfa yılı ayrıca vurgulamaz; yıl 1778-79 seferinin akışından). Kalaniʻōpuʻu'yu rehin alma ayrıntısı bu sayfada okunmadı (yardımcı cümle)." },
 
-{ kimlik:"m-014968","toprak":true,  t:"1825-12-03", b:"Van Diemen's Land (Tazmanya) Yeni Güney Galler'den ayrılıp ayrı İngiliz kolonisi oldu", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",
+{ kimlik:"m-014968","ic_not_ikiz":"DOGU-ASYA5-0101: silinen ikiz m-027187 1825-12-03 «Van Diemen's Land Yeni Güney Galler'den ayrıldı» (data/devletler.js)","toprak":true,  t:"1825-12-03", b:"Van Diemen's Land (Tazmanya) Yeni Güney Galler'den ayrılıp ayrı İngiliz kolonisi oldu", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","kurulus","idari","ingiltere"], yer_id:"Hobart", odak_yer:["Hobart","Tazmanya (Aborijin Tazmanyalılar)"], taraflar:["ingiltere","yeni-guney-galler","van-diemens-land"],
-  d:"Tazmanya, 1803–04'te Yeni Güney Galler'in bağımlısı olarak yerleşilmişti; 3 Aralık 1825'te ayrı bir koloni ilan edildi ve ayrı vali (George Arthur) atandı. Koloni, 1856'da 'Tasmania' adını aldı.",
-  kaynak:"Museum of Australian Democracy, «Creating a Nation» zaman çizelgesi (explore.moadoph.gov.au/timelines/creating-a-nation.html) — sayfa AÇILDI: «3 December 1825: An Order-in-Council separates Van Diemen's Land from New South Wales».",
+  d:"Van Diemen's Land, Hobart'ta kurulan mahkûm yerleşmesinden beri Yeni Güney Galler'e bağlıydı. Kolonicilerin dilekçeleri üzerine çıkarılan kraliyet kararıyla 3 Aralık 1825'te ayrıldı, kendi yasama ve yürütme kurullarını aldı. Koloni 1 Ocak 1856'da Tasmania adını aldı.",
+  kaynak:"Museum of Australian Democracy, «Creating a Nation» zaman çizelgesi (explore.moadoph.gov.au/timelines/creating-a-nation.html) — sayfa AÇILDI: «3 December 1825: An Order-in-Council separates Van Diemen's Land from New South Wales». · MoAD «Creating a Nation»",
   gun:"3 Aralık 1825 (MoAD zaman çizelgesi)",
-  ic_not_d:"Doğrulama 28 Ekim 2026: gün MoAD ile doğrulandı. MoAD olayı «Order-in-Council» diye anar (kararname 1825 ortası, yürürlük/ilan 3 Aralık); maddedeki «ayrı vali George Arthur» cümlesi bu sayfada okunmadı." },
+  ic_not_d:"Doğrulama 28 Ekim 2026: gün MoAD ile doğrulandı. MoAD olayı «Order-in-Council» diye anar (kararname 1825 ortası, yürürlük/ilan 3 Aralık); maddedeki «ayrı vali George Arthur» cümlesi bu sayfada okunmadı. · DOGU-ASYA5-0101: «ayrı vali George Arthur atandı» ve «1803-04» okunan sayfada yok, çıkarıldı" },
 
 { kimlik:"m-015057","toprak":true,  t:"1829-06-18", b:"Swan River Kolonisi (Batı Avustralya) Kaptan Stirling tarafından ilan edildi", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","kurulus","idari","ingiltere"], yer_id:"Perth", taraflar:["ingiltere","bati-avustralya"],
@@ -148,12 +148,12 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   gun:"1 Temmuz 1851 (ayrılığın yürürlüğe girdiği gün — Founding Documents)",
   ic_not_d:"Doğrulama 28 Ekim 2026: gün doğrulandı. MoAD'ın zaman çizelgesi aynı olayı yasanın yılına (1850) bağlar; madde 1851 yürürlük gününü kullanır, doğrudur." },
 
-{ kimlik:"m-015667","toprak":true,  t:"1859-06-06", b:"Queensland Yeni Güney Galler'den ayrılıp ayrı koloni oldu", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",
+{ kimlik:"m-015667","ic_not_ikiz":"DOGU-ASYA5-0101: silinen ikiz m-027708 1859-06-06 «Moreton Bay bölgesi Queensland adıyla ayrıldı» (data/devletler.js)","toprak":true,  t:"1859-06-06", b:"Queensland Yeni Güney Galler'den ayrılıp ayrı koloni oldu", tur:"kurulus", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","kurulus","idari","ingiltere"], yer_id:"Brisbane", taraflar:["ingiltere","yeni-guney-galler","queensland"],
-  d:"Kraliçe Victoria'nın 6 Haziran 1859 tarihli Letters Patent'i ile Moreton Bay bölgesi Yeni Güney Galler'den ayrılarak Queensland Kolonisi oldu; başkent Brisbane. Ayrılık Brisbane'de 10 Aralık 1859'da halka ilan edildi (Queensland State Archives).",
-  kaynak:"Queensland State Archives blogu, «Why do we celebrate Queensland Day on 6 June?» (blogs.archives.qld.gov.au/2020/06/05/why-do-we-celebrate-queensland-day-on-6-june/) — sayfa AÇILDI: 6 Haziran 1859'da Kraliçe Victoria Letters Patent'i imzaladı; ayrılık kolonide 10 Aralık 1859'da ilan edildi · MoAD «Creating a Nation» zaman çizelgesi: «6 June 1859».",
+  d:"Kraliçe Victoria'nın 6 Haziran 1859 tarihli beratıyla Yeni Güney Galler'den ayrılan topraklarda Queensland Kolonisi kuruldu. Ayrılık, Vali Bowen'ın bildirisiyle 10 Aralık 1859'da Brisbane'de halka okundu.",
+  kaynak:"Queensland State Archives blogu, «Why do we celebrate Queensland Day on 6 June?» (blogs.archives.qld.gov.au/2020/06/05/why-do-we-celebrate-queensland-day-on-6-june/) — sayfa AÇILDI: 6 Haziran 1859'da Kraliçe Victoria Letters Patent'i imzaladı; ayrılık kolonide 10 Aralık 1859'da ilan edildi · MoAD «Creating a Nation» zaman çizelgesi: «6 June 1859». · MoAD «Creating a Nation»; Queensland State Archives blogu",
   gun:"6 Haziran 1859 (Letters Patent'in imza günü, Queensland Günü) — kolonide ilan: 10 Aralık 1859",
-  ic_not_d:"Doğrulama 28 Ekim 2026: 6 Haziran 1859 Letters Patent günü olarak doğrulandı (MoAD bunu «proclaimed» diye anar, QSA ayrıntı verir: yerel ilan 10 Aralık 1859). Madde, kurumsal Queensland Günü'nü esas alır." },
+  ic_not_d:"Doğrulama 28 Ekim 2026: 6 Haziran 1859 Letters Patent günü olarak doğrulandı (MoAD bunu «proclaimed» diye anar, QSA ayrıntı verir: yerel ilan 10 Aralık 1859). Madde, kurumsal Queensland Günü'nü esas alır. · DOGU-ASYA5-0101: Queensland State Archives sayfası yeniden okundu (01.01.2027); «başkent Brisbane» cümlesi sayfada yok, çıkarıldı" },
 
 { kimlik:"m-016055","toprak":true,  t:"1874-10-10", b:"Fiji, Cakobau'nun imzaladığı Devir Senedi ile Britanya'ya bağlandı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
   etiket:["konu-siyasi","toprak-kazanc","ingiltere"], yer_id:"Levuka", taraflar:["ingiltere","fiji-kolonisi","fiji-cakobau"],
@@ -221,10 +221,10 @@ window.KRONOLOJI_COK_OKYANUSYA = [
   ic_not_ham_gun:"7 Mart 1831 (WA Heritage Council inHerit kaydı)", gun:"7 Mart 1831",
   ic_not_d:"Doğrulama 29 Ekim 2026: gün inHerit kaydıyla doğrulandı. «Albany adını sonraki yıl aldı» cümlesi bu kayıtta okunmadı (arama özetinde 1832 geçti; bu oturumda sınanmadı)." },
 
-{ kimlik:"m-015788","toprak":true,  t:"1863-07-06", b:"Kuzey Bölgesi Yeni Güney Galler'den Güney Avustralya'ya bağlandı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
+{ kimlik:"m-015788","ic_not":"DOGU-ASYA5-0101: harita bu gün değişmez: Kuzey Bölgesi'nin iç noktaları yerli topluluk künyelerinde, sömürge dilimi yerleşmelerle (Darwin 1869) başlar; kıta içi boyama kararı B-DOGUASYA5-0101.","ic_not_ikiz":"DOGU-ASYA5-0101: silinen ikiz m-027787 1863-07-06 «Kuzey Bölgesi Yeni Güney Galler'den Güney Avustralya'ya bağlandı» (data/devletler.js)","toprak":true,  t:"1863-07-06", b:"Kuzey Bölgesi Yeni Güney Galler'den Güney Avustralya'ya bağlandı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
   etiket:["konu-siyasi","idari","toprak-kazanc","ingiltere"], yer_id:"Darwin (Palmerston)", taraflar:["yeni-guney-galler","guney-avustralya","kuzey-bolgesi-sa"],
   d:"Kıtanın kuzeyindeki Kuzey Bölgesi'nin idaresi 6 Temmuz 1863'te Yeni Güney Galler'den Güney Avustralya'ya geçti; Palmerston (Darwin) bu idare altında 1869'da kuruldu. Bölge 1 Ocak 1911'de federal yönetime devredilene dek Güney Avustralya'ya bağlı kaldı.",
-  kaynak:"Museum of Australian Democracy, «Creating a Nation» zaman çizelgesi — sayfa AÇILDI: «6 July 1863: Northern Territory administration transfers from New South Wales to South Australia». Australian Bureau of Statistics, Year Book Australia (ausstats.abs.gov.au, 1973 bölüm 28): 1863 'Royal Letters Patent' (arama özetinde okundu).",
+  kaynak:"Museum of Australian Democracy, «Creating a Nation» zaman çizelgesi — sayfa AÇILDI: «6 July 1863: Northern Territory administration transfers from New South Wales to South Australia». Australian Bureau of Statistics, Year Book Australia (ausstats.abs.gov.au, 1973 bölüm 28): 1863 'Royal Letters Patent' (arama özetinde okundu). · MoAD «Creating a Nation»",
   gun:"6 Temmuz 1863 (MoAD zaman çizelgesi)",
   ic_not_d:"Doğrulama 29 Ekim 2026: gün MoAD ile doğrulandı; ABS yıllıkları yalnız '1863' der. Bu tarihten önce bölge (kıtanın 129–138°D arası kuzeyi) Yeni Güney Galler'in idari iddiasındaydı; o dönemde haritada yerleşim noktası yok." },
 

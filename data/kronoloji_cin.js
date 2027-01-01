@@ -422,11 +422,11 @@ window.KRONOLOJI_CIN = [
   d:"Yedi yaşındaki Xuanye, naiplerin vesayeti altında Kangxi unvanıyla tahta çıktı. Altmış bir yıl sürecek saltanatı, Qing'in konsolidasyonunun ve toprak genişlemesinin altın çağı olacaktı.",
   kaynak:"cin--ulke" },
 
-{ taraflar: ["qing-hanedani", "guney-ming"], kimlik:"m-012639","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025788 1662-01-01 «Yongli teslim alınıp idam edildi, Ming direnişi anakarada bitti» (data/devletler.js)","toprak":true,  t:"1662-01-01", b:"Yongli yakalanıp idam edildi — Güney Ming direnişi bitti", tur:"son",
+{ taraflar: ["qing-hanedani", "guney-ming"], kimlik:"m-012639","ic_not":"DOGU-ASYA5-0101: 1662-01-01 → Haziran 1662 (Hummel ay verir). «Ming direnişi anakarada kesin sona erdi» cümlesinin kaynağı okunmadı, çıkarıldı. Haritada Güney Ming'in son yeri 1659'da elden çıkar; imparator Birmanya'da topraksızdı. Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","gun":"Haziran 1662","kesinlik":"ay","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025788 1662-01-01 «Yongli teslim alınıp idam edildi, Ming direnişi anakarada bitti» (data/devletler.js)","toprak":true,  t:"1662-06-01", b:"Son Ming imparatoru Yongli Kunming'de öldürüldü", tur:"son",
   onem:4, dunya:2, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi","konu-kisiler"],
   yer_id:"Kunming",
-  d:"Ming'in son sarayının imparatoru Yongli, sığındığı Birmanya'dan Wu Sangui'nin kuvvetlerince teslim alınıp Kunming'de idam edildi. Ming hanedan direnişi böylece anakarada kesin olarak sona erdi.",
-  kaynak:"cin--ulke" },
+  d:"Birmanya'ya sığınan Yongli imparatoru 22 Ocak 1662'de Wu Sangui'ye teslim edildi, 30 Nisan'da Kunming'e götürüldü ve haziranda küçük oğluyla birlikte boğduruldu.",
+  kaynak:"A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period (Washington 1943-44; archive.org, okundu), «Chu Yu-lang»: «Two days later Chu and his household were delivered to Wu and taken to Yunnanfu (April 30) where he and his young son … were put to death in June by strangulation with a bowstring»" },
 
 { kimlik:"m-012644","toprak":true,  taraflar:["qing-hanedani"], t:"1662-02-01", b:"Koxinga Tayvan'ı Hollandalılardan aldı", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["askeri","toprak-kazanc","konu-askeri"],

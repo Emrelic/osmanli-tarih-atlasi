@@ -123,11 +123,6 @@ window.KRONOLOJI_JAPONYA = [
   kaynak:"Encyclopaedia Britannica 11. baskı (1911) «Japan» §VIII Foreign Intercourse, https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Japan/08_Foreign_Intercourse · Catholic Encyclopedia (1913) «Japan», https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Japan (19.12.2026 okundu). Kaynağın verdiği: 15 Ağustos 1549" },
 
 // === C) AZUCHİ-MOMOYAMA — BİRLEŞME (1568-1615) ================================
-{ "ic_not": "IKIZ-ASYA-0101: birleştirilen m-025314 (devletler.js, t 1568-10-16, b «Nobunaga Kyoto'ya girip Ashikaga Yoshiaki'yi şogun yaptı, birleştirme başladı»)", "odak_yer": ["Kyoto"], kimlik:"m-011495", taraflar:["azuchi-momoyama"], t:"1568-10-16", ic_not_takvim:"Eiroku 11/9/26 (ay-güneş) = Jülyen 1568-10-16 (NAOJ); eski 10-18 şogun atama günü 10/18 = 1568-11-07 ile karışmıştı", b:"Oda Nobunaga Kyoto'ya girdi, birleşme süreci başladı", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
-  etiket:["askeri","siyaset","kurulus","konu-askeri","konu-siyasi"],
-  yer_id:"Kyoto",
-  d:"Owari beyi Nobunaga, Ashikaga Yoshiaki'yi şogun makamına oturtarak başkenti ele geçirdi; bu, bir buçuk asırlık Sengoku parçalanmasına son verecek üç aşamalı birleşme sürecinin (Nobunaga → Hideyoshi → Ieyasu) ilk adımıydı.", ic_not_d:"LAB-3112 d’den taşındı: [Azuchi-Momoyama]",
-  kaynak:"30.12.2026: Kotobank «足利義昭», «織田信長» 1568 yılı 9. ayını verir; NAOJ 永禄11年9月26日 = 16 Ekim 1568; ayın 26'sı metinde okunmadı." },
 { kimlik:"m-011540","toprak":false,  taraflar:["azuchi-momoyama"], t:"1571-09-30", ic_not_takvim:"Genki 2/9/12 (ay-güneş) = Jülyen 1571-09-30 (NAOJ); olay günü arama özeti [Ö]", b:"Nobunaga, Enryaku-ji manastırını yakıp yıktı", tur:"din", onem:3, dunya:2, kapsam:"ic",
   etiket:["din","askeri","yikim","konu-askeri","konu-din"],
   yer_id:"",
