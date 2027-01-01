@@ -3997,7 +3997,6 @@ BILINEN_AYRI = {
     ('Kumbî Sâlih: Ebû Bekir b. Ömer öldü; Gāne dört küçük krallığa bölündü, devlet kimliği yok', 'Ebû Bekir b. Ömer öldü (480, 1087).'),
     ("Lahor Gazneliler'den Gurlular'a geçti (Hüsrev Melik teslim)", "Gurlular hileyle Lahor'da Hüsrev Melik'i esir alarak Gazneli Devleti'ne son verdi"),
     ('Liaoyang: sahip Jin (Curçen) → Doğu Xia (Pu-xian Wannu)', 'Liaoyang: sahip Doğu Xia (Pu-xian Wannu) → Moğol İmparatorluğu'),
-    ("Phagmodrupa mezhebi iç savaşı kazanıp Tibet'in idaresini ele geçirdi", 'Tibet (Phagmodrupa · Rinpungpa · Tsangpa) egemenliğine geçti — Yarlung'),
     # ==== DOGU-500-1281 BILINEN_AYRI SONU ====
     # 🆕 21 KASIM 2026 — LAB19, EMRELİC kararı: 6 GÖRÜNÜM ÇİFTİ (olaylar_p0917taraf.js × kronoloji_sinir_*).
     # Aynı olay iki dosyada bilerek duruyor: olaylar_* küresel olay listesinde, kronoloji_sinir_* devlet künyelerinde
@@ -4044,8 +4043,6 @@ BILINEN_AYRI = {
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
     ("Letonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Riga, Daugavpils, Cēsis, Rēzekne)",
      "Estonya, SSCB Yüksek Sovyeti kararıyla Sovyetler Birliği'ne katıldı (Tallinn, Narva, Tartu, Pärnu)"),
-    ("Japonya Kore'deki teslim belgesini imzaladı; güney Kore (Seul, Pusan, Incheon) ABD Ordu Askerî Hükümeti idaresine geçti",
-     "Kore'de Japon teslimiyeti: 38. paralelin kuzeyi (Pyongyang, Kaesong, Hamhung) Sovyet idaresinde"),
     ("Malaya Birliği kuruldu; Federe olmayan Malay devletleri (Johor, Muar) birliğe katıldı",
      "Malaya Birliği kuruldu; Federe Malay Devletleri ile Penang ve Malaka Birliğe katıldı"),
     ("Ingiliz Hindistani bolundu: Hindistan Dominyonu (Delhi, Agra, Benares, Ahmedabad, Nagpur vb.) bagimsiz oldu",
@@ -4514,8 +4511,6 @@ BILINEN_AYRI = {
      'Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu'),  # no 16 AYRI: Babil / Ekbatana
     ("Ahameniş İmparatorluğu / Kyros II'nin Persis krallığı: Ahameniş Devleti sona erer (III. Dareios, 330)",
      'Ekbatana, Hemedan: Ahameniş (Pers) İmparatorluğu → Büyük İskender İmparatorluğu'),  # no 17 AYRI: Ahameniş sonu / Ekbatana devri
-    ('Babil, Uruk: Büyük İskender İmparatorluğu (Argead nominal) → Selevkos İmparatorluğu',
-     'Pasargad, Susa: Büyük İskender İmparatorluğu (Argead nominal) → sahipsiz aralık; IV. Aleksandros öldürüldü'),  # no 18 AYRI: Babil→Selevkos / Pasargad→sahipsiz
     ("Zhang Han Yong Kralı oldu, başkent Feiqiu: Feiqiu (Xingping) Yong Krallığı'na geçti",
      "Han Feiqiu'yu aldı, Zhang Han öldü: Feiqiu Yong Krallığı'ndan Han'a geçti"),  # no 26 AYRI: Feiqiu iki ayrı el değiştirme
     ("Han hanedanının kuruluşu - Liu Bang'ın imparator ilanı (MÖ 202): Batı Han hanedanı kurulur",
@@ -4532,12 +4527,8 @@ BILINEN_AYRI = {
      'Raetia: Roma eyaleti oldu'),  # no 36 PARCA: Raetia (parça)
     ("Raetia ve Noricum Roma'ya katıldı: Tiberius ve Drusus Alp ötesini aldı",
      "Noricum: Roma'ya boyun eğdi, Roma eyaleti oldu"),  # no 37 PARCA: Noricum (parça)
-    ("Wang Mang tahta çıktı: Dunhuang ve Zhangye (Ganzhou) Batı Han'dan sahipsiz aralığa geçti",
-     "Wang Mang Yüksek Tapınak'ta altın sandık vasiyetini alıp gerçek imparator oldu: Chang'an Han'dan Xin Hanedanı'na geçti"),  # no 38 GORUNUM: Wang Mang tahta çıktı
     ("Hâkimiyet değişimi — Chang'an (Xi'an): Önceki Qin (前秦) → Batı Yan (西燕, Murong Chong)",
      "Hâkimiyet değişimi — Chang'an (Xi'an): Batı Yan (西燕, Murong Chong) → Sonraki Qin (後秦, Yao hanedanı)"),  # no 41 AYRI: Chang'an iki ayrı el değiştirme
-    ('Dunhuang: Kuzey Liang (北涼) → sahipsiz aralık',
-     "Faxian Dunhuang'dan Taklamakan'ı geçip Hotan'a yürüyor"),  # no 42 AYRI: Dunhuang / Faxian
     ("Ebû Tâlib vefat etti (Hatice'den yaklaşık bir ay sonra, Şevval)",
      'Hz. Hatice vefat etti (10 Ramazan / 19 Nisan 620); Ebû Tâlib ~bir ay sonra — «hüzün yılı»'),  # no 45 AYRI: Ebû Tâlib / Hatice vefatları
     ('Doğu Göktürk Devleti Çinliler tarafından ortadan kaldırıldı',
@@ -4568,8 +4559,6 @@ BILINEN_AYRI = {
      'Ahlat: hârizmşahlar (anuştegin hânedanı) hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 89 AYRI: Ahlat başlangıç / son
     ('Harran: Eyyûbî Sultanlığı → Anadolu (Türkiye) Selçuklu Devleti',
      'Harran: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 90 AYRI: Harran başlangıç / son
-    ('Harran: ilhanlı devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)',
-     'Harran: ilhanlı devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 93 AYRI: Harran başlangıç / son
     ('Karagve krallığı kuruldu',
      "Torva krallığı Khami'de kuruldu"),  # no 99 AYRI: Karagve / Torva
     ("Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu",
@@ -4614,8 +4603,6 @@ BILINEN_AYRI = {
      'Pamir notaları — Vahan koridorunun doğu ucu Çin sınırına dayandı'),  # no 139 PARCA: Pamir notaları (Zorkul / Vahan)
     ("İngiliz–Rus Pamir notaları — Afgan–Rus sınırı Zorkul'a ve Pamir'e uzatıldı",
      "Pamir'de Rus–Çin sınırı antlaşmasız kaldı"),  # no 140 PARCA: Pamir notaları (Rus-Çin)
-    ('Formosa Cumhuriyeti ilan edildi: Taipei ve Tainan Japon sahipliğinden Cumhuriyet yönetimine geçti',
-     "Japon birlikleri Taipei'ye girdi: Taipei Formosa Cumhuriyeti'nden Japonya'ya geçti"),  # no 141 AYRI: Formosa Cumhuriyeti ilanı / Japon girişi
     ("Bulgaristan'ın bağımsızlığı ve Bosna'nın ilhakı",
      'Bulgaristan bağımsızlığını ilan etti — Romanya ile sınırı artık bağımsız krallığın sınırı'),  # no 142 PARCA: Bulgar bağımsızlığı (şemsiye / Romanya sınırı)
     ("Bulgaristan'ın bağımsızlığı ve Bosna'nın ilhakı",
