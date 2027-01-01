@@ -4794,3 +4794,12 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-595 (01.01.2027, HAVVA, harita gezisi): m-012811 (Bahçesaray Antlaşması, 1681): doğru gün 13 Şubat mı, Ocak mı; takvim çevirisi sınanmalı. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-596 (01.01.2027, HAVVA, harita gezisi): m-013199 (Zaporojye, 1712): Babıâli'nin Orlik'i tanıması Zaporijya'da tâbilik doğuruyor mu. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-597 (01.01.2027, HAVVA, harita gezisi): m-013147 (Zaporojye, 1708): 1 Kasım günü Baturin'in yakılışına ve Skoropadski'nin seçimine uymuyor olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-598 (01.01.2027, HAVVA, harita gezisi): m-029130 (Polonya, 1919): Versay maddesi m-017521 ile mükerrer olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-599 (01.01.2027, HAVVA, harita gezisi): m-940612, m-940613, m-940614, m-940619 (Polonya, 1919-1920): Rivne ve Minsk tek maddede, günler ay beyanlı ya da ikili; her şehre ayrı gün gerekiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-600 (01.01.2027, HAVVA, harita gezisi): m-029138 ve m-017477 (Batı Ukrayna Halk Cumhuriyeti'nin sonu, 1919): 17 Temmuz mu 1 Temmuz mu. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-601 (01.01.2027, HAVVA, harita gezisi): m-029075 ve m-940609 (Minsk, 1918-1919): Kızıl Ordu'nun girişi 5 Ocak 1919 mu 10 Aralık 1918 mi. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-602 (01.01.2027, HAVVA, harita gezisi): m-940803 (Polonya savaşları, 1918-1921): bazı şehirler sahiplik, bazıları işgal diye yazılmış; 1768 ölçütünün buraya nasıl uygulanacağı karar istiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-603 (01.01.2027, HAVVA, harita gezisi): m-940805 (Stanisławów, 1919): 10 Eylül'de Stanisławów ve Bucaş İtilaf emanetine geçmiyor, komşuları geçiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-604 (01.01.2027, HAVVA, harita gezisi): m-940618 (Brest-Litovsk, 1919-1920): Polonya denetimi veride hiç yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-605 (01.01.2027, HAVVA, harita gezisi): m-039220 (Białystok, 1920): Sovyet işgali veride yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-606 (01.01.2027, HAVVA, harita gezisi): m-017457 (Polonya, 1919): okura görünen metinde iç not ve "Britannica/EU" ifadesi var; metin düzeltilmeli. Dış kaynak denenmedi.
