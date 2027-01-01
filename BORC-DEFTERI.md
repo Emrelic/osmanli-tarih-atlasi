@@ -4910,3 +4910,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-711 (01.01.2027, HAVVA, harita gezisi): m-017302 (Harkov, 1918): şehrin Almanlarca alınışı 8 Nisan olabilir, veride 19 Nisan. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-712 (01.01.2027, HAVVA, harita gezisi): m-018715 ve m-018716 (Lahic, Mukallâ, Seyûn, 1967): sultanlıklar 30 Kasım'dan önce, Ağustos-Ekim'de düşmüş olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-713 (01.01.2027, HAVVA, harita gezisi): Kırım, 1918 (Sivastopol, Akmescid): veride kesintisiz Sovyet Rusya; Alman işgali ve Kırım hükûmeti dönemi eksik olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-714 (01.01.2027, HAVVA, harita gezisi): KARAR BEKLİYOR (genel koordinatör): Bulgaristan'ın Osmanlı'ya bağlılığı haritada 5 Ekim 1908 ilan gününde bitiyor; Osmanlı tanıması 19 Nisan 1909. Mora kararındaki ölçü (tanınmaya dek Osmanlı) burada da geçerli mi? Öneri: evet, bağlılık 19 Nisan 1909'da bitsin, 1909 günü kaynakla teyit edilsin.
+- [ ] B-GEZI-HAVVA-3112-715 (01.01.2027, HAVVA, harita gezisi): m-944012 sonrası (Tesalya, 1382-1394): veride doğrudan Bizans; yerel Angelos yönetimi 1390'lara dek sürmüş olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-716 (01.01.2027, HAVVA, harita gezisi): Talas ve Taraz, 1370: 9 Nisan'da Timurlu oluyor, Moğulistan'da kalmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-717 (01.01.2027, HAVVA, harita gezisi): Lacangayé (Chaco), 1810-1884: 1810'dan başlayarak Arjantin yazılı; fiilî denetim 1884'e doğru olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-718 (01.01.2027, HAVVA, harita gezisi): Brezilya, 15 Kasım 1889 (ikinci madde): II. Pedro'nun sürgüne çıkışı 17 Kasım olabilir. Dış kaynak denenmedi.
