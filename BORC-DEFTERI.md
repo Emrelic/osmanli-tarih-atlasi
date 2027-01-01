@@ -4428,3 +4428,9 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-229 (01.01.2027, HAVVA, harita gezisi): m-023925 ve m-008400 (Behmenîler, 1347): Goa ve kıyı Andhra'nın o yıl Behmenî oluşunun yerel tanığı yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-230 (01.01.2027, HAVVA, harita gezisi): "Maratha Wadhwan'ı devraldı" (1707-01-01, data/kronoloji_sinir_dogu_500_1281.js:9858): kaydın alıntısı Maratha'ya geçişi göstermiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-231 (01.01.2027, HAVVA, harita gezisi): m-010214 (Gülberge, 1492): Berîdşâhî'ye geçişi dilimin alıntısı göstermiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-232 (01.01.2027, HAVVA, harita gezisi): Vijayanagara 1347-01-01: Varangal'ın 1336-1424 arasında güneydeki "Nâyak Beylikleri" adıyla boyanması yanlış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-233 (01.01.2027, HAVVA, harita gezisi): Vijayanagara 1509-01-01: Cinci'nin, devletin en güçlü gününde ayrı Nâyak devleti sayılması şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-234 (01.01.2027, HAVVA, harita gezisi): Vijayanagara 1565-01-01: Banavasi'nin Talikota'dan önce Nâyaklara geçmesi sıra hatası olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-235 (01.01.2027, HAVVA, harita gezisi): Vijayanagara 1646-01-01: Vellor ve Arkot'un 1646-1656 arasında sahipsiz kalması şüpheli. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-236 (01.01.2027, HAVVA, harita gezisi): Maratha 1659-01-01: Şivâcî'nin elindeki Pûne ve Raygad 1674'e dek Âdilşâhî renginde. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-237 (01.01.2027, HAVVA, harita gezisi): Maratha 1751-01-01: Orissa'nın antlaşmadan önce Bengal Nevablığı yerine Bâbürlü boyanması şüpheli. Dış kaynak denenmedi.
