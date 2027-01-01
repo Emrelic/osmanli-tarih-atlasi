@@ -49,12 +49,12 @@ B-OSMANLI-3112-97	4685	açılamadı	Kurukin’in metni açılmadı; gün değiş
 B-OSMANLI-3112-98	4686	açılamadı	Kurukin’in metni açılmadı; gün değişmedi	-	-	
 B-ORTAAVRUPA-3112-5		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
 B-OSMANLI-3112-74		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
-B-ITALYA-0101-12		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
-B-BATI3-0101-01		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
+B-ITALYA-0101-12	5858	denenmedi	veri görüldü: 1859 ucu Zürih gününde (10 Kasım). 1796-05-15 > 1797-07-09 fransa-cumhuriyet s: olarak yazılı; 1768 sonrası kuralına göre işgal olmalı, bütün Lombardiya grubu birlikte taşınmalı	-	-	
+B-BATI3-0101-01	6052	denenmedi	künye kararı gerekir: hollanda dilimleri 26 Temmuz 1581’de başlar, 1572-1581 isyancı yönetim için künye yok	-	-	
 B-K2-KURULUS-0101-3		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
-B-OSMANLI-3112-81		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
+B-OSMANLI-3112-81	4669	bulunamadı	ARANDI: antlaşmanın 1847 İngilizce çevirisi (ikinci elden, kurdistanica.com, yalnız arama özeti) Kotur ve Makü kalelerini iki tarafın yıkacağını söyler, sahibini yazmaz; S. Ateş’in makalesi kapalı (Cambridge)	-	-	
 B-YUNANISYAN-0101-3		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
-B-ORTAAVRUPA-3112-4		denenmedi	öncelik 1; bu turda ele alınmadı, borç açık			
+B-ORTAAVRUPA-3112-4	4717	kısmen çözüldü	Lutsk isg avusturya 1915-08-31 > 1916-06-07 (m-939011, m-939012). Ventspils ve Kovel 1915 günü BULUNAMADI (yalnız Vikipedi türü); öteki maddeler denenmedi	Rauchensteiner s. 452, 527; DHM LeMO	Lutsk (Łuck); m-939011, m-939012	bütün cümleler kaynakta görüldü
 B-SD-HAVVA-1223-1		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
 B-DUZELT-TOPRAKSIZ-0101-15		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
 B-DOGU-0101-11		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
@@ -65,7 +65,7 @@ B-BALKAN-HARITA-0101-10		denenmedi	öncelik 2; bu turda ele alınmadı, borç a�
 B-DUZELT-TOPRAKSIZ-0101-11		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
 B-DUZELT-TOPRAKSIZ-0101-27		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
 B-DUZELT-TOPRAKSIZ-0101-30		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
-B-AFRIKA3-0101-04		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
+B-AFRIKA3-0101-04	5825	açılamadı	ARANDI: 16 Kasım 1898 yalnız UNISA tezinin arama özetinde (site kapalı); scientiamilitaria.journals.ac.za zaman aşımı, NWU tezinde gün yok	-	-	
 B-ITALYA-0101-29		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
 B-ITALYA-0101-34		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
 B-AFRIKA1912D-0101-2		denenmedi	öncelik 2; bu turda ele alınmadı, borç açık			
