@@ -4638,3 +4638,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-439 (01.01.2027, HAVVA, harita gezisi): m-039576 (Maldivler, 1968): referandum Mart'ta, madde günü 1 Ocak. Bu turda dış kaynak denenmedi; iç not, akademik teyit bulunamadığını yazıyor.
 - [ ] B-GEZI-HAVVA-3112-440 (01.01.2027, HAVVA, harita gezisi): m-039575 (Maldivler): Hithadhoo ve Kulhudhuffushi 1968 öncesinde sahipsiz görünüyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-441 (01.01.2027, HAVVA, harita gezisi): Dir ve Chitral: 1912 sonrasında ne yerleşim noktası ne devlet kaydı var. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-442 (01.01.2027, HAVVA, harita gezisi): m-029431 (Newfoundland, 1927): Labrador kararının yalnız yılı yazılı (1 Ocak), gerçek gün 1 Mart 1927 olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-443 (01.01.2027, HAVVA, harita gezisi): Doğu ve Kuzeydoğu Grönland (1933 sonrası): noktaların sahiplik listesi boş (yerlesimler_ek12.js satır 92 ve 95), doğu kıyısı boyasız kalıyor. 1933 kararından sonrası için Danimarka yazılmalı mı, karar verilmedi; dış kaynak denenmedi.
