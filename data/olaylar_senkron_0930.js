@@ -191,7 +191,7 @@ window.OLAYLAR_SENKRON_0930 = [
 { taraflar: ["osmanli"], kimlik:"m-012770","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", kapsam:"ic", t:"1676-09-19", k:"kayip", etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi"],
   b:"Doroşenko Çehrin'i Samoyloviç'e teslim etti",
   gun:"19 Eylül 1676",
-  yer:"Çehrin (Çigirin)", yer_id:"Çehrin (Çigirin)", kisiler:"Petro Doroşenko, İvan Samoyloviç, Grigoriy Romodanovski",
+  yer:"Çehrin (Çigirin), Çehrin, Çerkasi, Kaniv", yer_id:"Çehrin (Çigirin)", kisiler:"Petro Doroşenko, İvan Samoyloviç, Grigoriy Romodanovski",
   d:"Osmanlı himayesindeki Sağ Yaka hatmanı Petro Doroşenko, başkenti Çehrin'i 19 Eylül 1676'da Sol Yaka hatmanı Samoyloviç ve Rus kuvvetlerine teslim etti. Osmanlılar Doroşenko'yu görevden alıp yerine Yuri Hmelnitski'yi getirdi; Çehrin'deki Rus garnizonunu çıkarmak için 1677'de yapılan kuşatma başarısız kaldı, kale ancak 21 Ağustos 1678'de alındı.",
   kaynak:"Encyclopedia of Ukraine (CIUS) «Doroshenko, Petro»: 'surrendered to Samoilovych on 19 September 1676' · TDV cehrin-seferi (1677, 1678)",
   ic_not_d:"KUTU-B-1014 (0052/H-0123): haritada Çehrin isg:rusya 1676-09-19 → 1678-08-21. Doroşenko'nun Osmanlı himayesi (1669-1676) Emre kararıyla (13 Ekim, Hetmanlık künyesi açılmadı) ayrı kimlik olarak çizilmez. EoU takvimi belirtmiyor." },

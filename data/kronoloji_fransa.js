@@ -916,10 +916,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Almanya'nın bir savaş gemisini Agadir'e göndererek Fas'taki Fransız nüfuzuna meydan okuduğu kriz, Fransa'nın Kongo'dan toprak tavizi vermesiyle çözüldü ama Fas üzerindeki Fransız himayesini de kesinleştirdi. Kriz, Almanya'ya karşı İngiliz-Fransız dayanışmasını daha da pekiştiren gerginlik dizisinin son büyük halkasıydı.",
   kaynak:"Larousse, Encyclopédie, «Agadir» https://www.larousse.fr/encyclopedie/ville/Agadir/104201 — «amena la signature de la convention franco-allemande du 4 novembre 1911»", yer_id:"Berlin" },
 
-{ kimlik:"m-016829", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Maroc : histoire» https://www.larousse.fr/encyclopedie/divers/Maroc_histoire/185554 — «un traité de protectorat (convention de Fès, 30 mars 1912)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":true,  t:"1912-03-30", b:"Fas Antlaşması — Fransız himayesinin resmîleşmesi", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"dis", yer_id:"",
-  etiket:["antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Fes Antlaşması, Fas Sultanlığı'nı resmen Fransız himayesi altına aldı; ülkenin iç idaresi Sultan'da kalsa da dış ilişkiler ve ordu Fransız Genel Vali'nin denetimine geçti. Himaye rejimi, 1956'daki bağımsızlığa kadar sürecekti.",
-  kaynak:"Larousse, Encyclopédie, «Maroc : histoire» https://www.larousse.fr/encyclopedie/divers/Maroc_histoire/185554 — «un traité de protectorat (convention de Fès, 30 mars 1912)»", yer_kon:[34.033,-5] },
 
 { kimlik:"m-016954", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Jean Jaurès» https://www.larousse.fr/encyclopedie/personnage/Jean_Jaur%C3%A8s/125645 — «il est abattu d'un coup de revolver par Raoul Villain ... (31 juillet 1914)» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":false,  t:"1914-07-31", b:"Jean Jaurès'in suikastı", tur:"olum", onem:4, dunya:2, kapsam:"ic", yer_id:"Paris",
   etiket:["siyaset","olum","suikast","konu-siyasi","konu-kisiler"],
@@ -991,9 +987,5 @@ window.KRONOLOJI_FRANSA = [
   d:"Fransa, Kilikya'daki (Adana-Maraş-Antep) işgal kuvvetlerini geri çekmeyi ve Türkiye Büyük Millet Meclisi hükümetini fiilen tanımayı kabul ederek Millî Mücadele karşısındaki ilk büyük itilaf devleti geri adımını attı. TDV maddesi bu antlaşmayı Hatay'ın (İskenderun Sancağı) özel statüsünün de başlangıcı olarak kaydeder.",
   kaynak:"TDV `fransa` maddesi (canlı) — 20 Ekim 1921: Ankara Antlaşması (Hatay'ın özel statüsü)", yer_id:"Ankara" },
 
-{ kimlik:"m-017743", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] dunya:5, iki taraflı bir barışın ötesinde yeni bir devletin uluslararası tanınmasını sağlaması nedeniyle","toprak":true,  t:"1923-07-24", b:"Lozan Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", 
-  etiket:["antlasma","diplomasi","konu-diplomasi"],
-  ic_not_ham_d:"Fransa'nın da imzacısı olduğu Lozan, Sevr'i tamamen geçersiz kılıp Türkiye Cumhuriyeti'nin bağımsızlığını ve bugünkü sınırlarının büyük bölümünü uluslararası hukukta tescil etti. TDV maddesi kaydını burada kapatır; bu atlasın kapsamı da (1281-1923) bu antlaşmayla son buluyor.", d:"Fransa'nın da imzacısı olduğu Lozan, Sevr'i tamamen geçersiz kılıp Türkiye Cumhuriyeti'nin bağımsızlığını ve bugünkü sınırlarının büyük bölümünü uluslararası hukukta tescil etti. TDV maddesi anlatımını burada bitirir.",
-  kaynak:"TDV `fransa` maddesi (canlı) — \"1923: Lozan Antlaşması\"", yer_id:"Lozan" },
 
 ];

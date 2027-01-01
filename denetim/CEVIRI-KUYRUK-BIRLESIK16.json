@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3644,
-  "silinen": 963,
-  "kunye": 116
+  "madde": 3699,
+  "silinen": 1017,
+  "kunye": 121
  },
  "maddeler": [
   {
@@ -13890,11 +13890,15 @@
    "dosya": "data/kronoloji_cin.js",
    "t": "1368-09-14",
    "alanlar": [
+    "d",
+    "gun",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "HAVVA-BOSLUK-0101"
    ],
+   "d": "Ming ordusu Tongzhou'yu alınca son Yuan imparatoru Toghon Temür Shangdu'ya çekildi. Xu Da 14 Eylül 1368'de Yuan başkenti Dadu'ya (Hanbalık, bugünkü Pekin) girdi; ambarları ve arşivleri mühürletti, askerin yağmasını yasakladı. Yuan sarayı bozkırda sürdü.",
+   "gun": "14 Eylül 1368",
    "yer": "Pekin (Hanbalık), Dandong (Andong)"
   },
   {
@@ -13989,6 +13993,18 @@
    "eski_dosya": "data/kronoloji_cok_fransa.js",
    "d": "Burgonya Dükü Cesur Philippe, Flandre Kontu Louis de Male'in tek kızı Marguerite ile Gent'te evlendi. Marguerite Flandre, Nevers, Rethel, Artois ve Burgonya kontluklarının vârisiydi; Fransa Kralı V. Charles, İngiliz bir prensin Flandre'ye yerleşmesini önlemek için papadan dispens engeli çıkartıp bu evliliği sağlamıştı. Karşılığında Lille ve Douai Flandre kontuna geri verildi. Evlilik, Valois Burgonya'sını Alçak Ülkeler'e taşıyan büyümenin temelidir.",
    "yer": "Gent, Lille, Douai"
+  },
+  {
+   "kimlik": "m-008660",
+   "dosya": "data/kronoloji_cin_ming_1115b.js",
+   "t": "1369-07-20",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Hongwu 2'nin 6. ayında Chang Yuchun Yuan'ın yazlık başkenti Kaiping'i (Shangdu) aldı; Toghon Temür bozkıra, Yingchang'a doğru kaçtı. Bir yıl sonra, 23 Mayıs 1370'te orada öldü."
   },
   {
    "kimlik": "m-008661",
@@ -16838,6 +16854,18 @@
    "d": "Wanli 20'nin 3. ayında emekli yardımcı komutan Bo Bai valiyi Dang Xin'i ve başmüfettişi öldürüp Ningxia şehrine hâkim oldu. Aynı yıl Ming, Japon istilası karşısında Kore'ye de asker göndermekteydi."
   },
   {
+   "kimlik": "m-011834",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1592-05-23",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Japonya'yı birleştiren Toyotomi Hideyoshi'nin ordusu 1592'de Pusan'a çıkarak Kore'yi istila etti. Ming Çin'i Joseon'un yanında savaşa girdi: Ming komutanı Li Rusong 1593 başında Kore'ye vardı ve ülkenin büyük bölümü Japonlardan geri alındı. Aynı yılın sonundaki ateşkeste Japonlar yarımadanın güney kıyısını ellerinde tutuyordu."
+  },
+  {
    "kimlik": "m-011843",
    "dosya": "data/kronoloji_sinir_nokta3.js",
    "t": "1593-03-17",
@@ -17446,6 +17474,18 @@
    "yer": "Edinburg, Glasgow, Falkirk, Dunkeld, Perth (İskoçya), Aberdeen, Inverness, Dumfries, Kirkwall (Orkney), Wick, Stornoway, Iona (Hebridler), Dumbarton"
   },
   {
+   "kimlik": "m-012558",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1654-01-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "1648'den beri Lehistan-Litvanya'ya karşı ayaklanan Kazakların Hetmanı Bohdan Hmelnitski, Moskova'dan Vasili Buturlin başkanlığında gelen heyetin katıldığı 18 Ocak 1654 (Jülyen 8 Ocak) tarihli Pereyaslav Radası'nda Çar I. Aleksey Mihayloviç'e bağlılık yemini etti. Anlaşma ilkbaharda Moskova'da tamamlandı: çar Zaporog ordusuna 6 Nisan tarihli bir berat verdi ve ilişkinin şartları on bir maddede toplandı. Hetmanlık bundan sonra Moskova çarının himayesindeydi; Lehistan-Litvanya ile Rusya arasındaki sınır ise 1667 Andrusovo Mütarekesi'yle çizilecekti."
+  },
+  {
    "kimlik": "m-012562",
    "dosya": "data/kronoloji_sinir_maddesiz3012.js",
    "t": "1654-01-26",
@@ -17690,6 +17730,30 @@
    "yer": "Kamaniçe (Kamianets-Podilskyi), Podolya, Meciboj (Mejibuji)"
   },
   {
+   "kimlik": "m-012744",
+   "dosya": "data/olaylar.js",
+   "t": "1672-10-18",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Bucaş, Podolya, Braslav (Bratslav), Vinnitsa, Uman, Çerkasi, Kaniv"
+  },
+  {
+   "kimlik": "m-012746",
+   "dosya": "data/kronoloji_cok_ukrayna.js",
+   "t": "1672-10-18",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Kamaniçe, Uman, Çerkasi, Kaniv, Braslav, Vinnitsa"
+  },
+  {
    "kimlik": "m-012754",
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1673-06-30",
@@ -17742,6 +17806,30 @@
    "d": "Valgondapuram valisi Şir Han Lodi, Fransızlara kıyıda bir yer verdi; Bellanger de Lespinay Şubat’ta yerleşti. François Martin 14 Ocak 1674’te geldi ve Eylül’den sonra karakolu bir avuç adamla ayakta tuttu. Kent zamanla Fransız Hindistanı’nın merkezi oldu."
   },
   {
+   "kimlik": "m-012770",
+   "dosya": "data/olaylar_senkron_0930.js",
+   "t": "1676-09-19",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Çehrin (Çigirin), Çehrin, Çerkasi, Kaniv"
+  },
+  {
+   "kimlik": "m-012771",
+   "dosya": "data/kronoloji_cok_ukrayna.js",
+   "t": "1676-09-19",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Çehrin, Çerkasi, Kaniv"
+  },
+  {
    "kimlik": "m-012780",
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1678-08-10",
@@ -17792,6 +17880,18 @@
     "BIRLESIK16"
    ],
    "yer": "Taos Pueblo, Hawikuh (Hawikku, Zuni)"
+  },
+  {
+   "kimlik": "m-012811",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1681-02-13",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Çehrin seferlerinin ardından yürütülen görüşmeler sonunda Özü (Dinyeper) nehri sınır kabul edilerek Osmanlı Devleti ile Rusya arasında yirmi yıllık bir barış imzalandı. Kiev dahil Sol Yaka Ukraynası Moskova'ya bırakıldı; Kazaklar Dinyeper'de balık avlayıp tuz çıkarabilecek, Tatarlar sürülerini iki yakada otlatabilecekti."
   },
   {
    "kimlik": "m-012813",
@@ -18459,6 +18559,18 @@
    "gun": "5 Ekim 1733"
   },
   {
+   "kimlik": "m-013449",
+   "dosya": "data/kronoloji_cok_ukrayna.js",
+   "t": "1734-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Oleşki (Aleşki) Seçi'nin 1728'de bırakılmasından sonra da Kırım Hanlığı topraklarında kalan Zaporojyeliler 1734'te Rus denetimindeki Ukrayna'ya döndü ve Podpilna ırmağı üzerinde Yeni Seç'i kurdu. Bu son Seç 1775'te Rus ordusunca yıkıldı."
+  },
+  {
    "kimlik": "m-013452",
    "dosya": "data/kronoloji_italya.js",
    "t": "1734-05-25",
@@ -18786,6 +18898,18 @@
    "yer": "Roseau, Kingstown, St. George's, Scarborough (Tobago)"
   },
   {
+   "kimlik": "m-013766",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1764-11-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Rusya Hetman makamını 1764'te kaldırdı (Rozumovski'nin zorunlu istifası, Kasım 1764); yetki Küçük Rusya Kolejyumu'na geçti. Çernigov, Baturin, Poltava, Lubnı ve Novgorod-Seversk Hetmanlıktan doğrudan Rus idaresine geçti. 1782'de alaylar da kaldırılınca Hetmanlığın kendine özgü kurumları tarihe karıştı."
+  },
+  {
    "kimlik": "m-013772",
    "dosya": "data/kronoloji_sinir_nokta2.js",
    "t": "1765-05-10",
@@ -18985,6 +19109,18 @@
     "ASYA-METIN-0101"
    ],
    "eski_t": "1786-01-01"
+  },
+  {
+   "kimlik": "m-014061",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1787-01-01",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "1785'teki taht kavgasında Hollanda Doğu Hint Kumpanyası kendi adayını Banjar tahtına çıkardı; yeni sultan iki yıl sonra Kumpanya'yı metbu tanıdı. Hollandalılar 1797'de Banjarmasin'den çekildi, 1817'de geri dönüp yeni bir antlaşma yaptı."
   },
   {
    "kimlik": "m-014199",
@@ -21566,6 +21702,21 @@
    "d": "Preslav bu tarihte Bulgaristan Prensliği'nin yönetimine girdi."
   },
   {
+   "kimlik": "m-016166",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1878-07-13",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "Berlin Antlaşması: Romanya bağımsız, Kuzey Dobruca Romanya'ya; Bulgaristan Prensliği kurulur",
+   "b": "Berlin Antlaşması: Romanya bağımsız, Kuzey Dobruca Romanya'ya; Bulgaristan Prensliği kuruldu",
+   "d": "Berlin Kongresi'nin sonunda imzalanan antlaşmayla Romanya'nın bağımsızlığı tanındı; Besarabya'yı Rusya'ya vermesine karşılık Tulça ve Dobruca Romanya'ya verildi. Ayastefanos'un öngördüğü büyük Bulgaristan üçe bölündü: Osmanlı'ya tâbi, iç işlerinde serbest, Tuna ile Balkanlar arasında Sofya, Niğbolu, Ziştovi, Rusçuk, Silistre, Varna, Şumnu, Lofça ve Tırnova'yı içine alan Bulgaristan Prensliği; ayrı idareli Doğu Rumeli vilâyeti; doğrudan Osmanlı'da kalan Makedonya."
+  },
+  {
    "kimlik": "m-016171",
    "dosya": "data/kronoloji_balkan.js",
    "t": "1878-08-01",
@@ -21590,6 +21741,18 @@
    "eski_t": "1878-08-03",
    "eski_b": "Berlin Antlaşması yürürlüğe girdi: Güney Besarabya Rusya'ya döndü",
    "b": "Berlin Antlaşması: Güney Besarabya Rusya’ya döndü"
+  },
+  {
+   "kimlik": "m-016173",
+   "dosya": "data/kronoloji_cok_bosna.js",
+   "t": "1878-08-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Berlin Kongresi'nin verdiği işgal yetkisiyle 29 Temmuz'da sınırı geçen Avusturya-Macaristan ordusu, yerli Müslümanların örgütlediği direnişi kırarak 19 Ağustos'ta Saraybosna'ya girdi; General Filipović'in birlikleri şehri sokak sokak çarpışarak aldı. Bosna'daki direniş başkentin düşüşünden sonra da iki ay sürdü."
   },
   {
    "kimlik": "m-016182",
@@ -21690,11 +21853,16 @@
    "dosya": "data/kronoloji_sinir_okyanusya.js",
    "t": "1884-11-04",
    "alanlar": [
+    "b",
+    "d",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "HAVVA-BOSLUK-0101"
    ],
+   "eski_b": "Almanya, Yeni Gine'nin kuzey kiyisini ilhak etti (141. meridyen siniri fiilen basladi)",
+   "b": "Almanya, Yeni Gine'nin kuzey kıyısını ilhak etti (141. meridyen sınırı fiilen başladı)",
+   "d": "1884'te Britanya Yeni Gine'nin güney kıyısında bir himaye ilan ederken Almanya kuzey kıyısını (Hollanda sınırının doğusunu) ilhak etti. Alman bayrağı 4 Kasım 1884'te Mioko adasında çekildi. Hollanda bölgesiyle sınır, 141. meridyen boyunca fiilen tanındı.",
    "yer": "Lae, Finschhafen, Madang, Herbertshöhe (Kokopo) — Rabaul"
   },
   {
@@ -21702,14 +21870,17 @@
    "dosya": "data/kronoloji_sinir_okyanusya.js",
    "t": "1884-11-06",
    "alanlar": [
+    "b",
     "d",
     "gun",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "HAVVA-BOSLUK-0101"
    ],
    "eski_t": "1884-01-01",
+   "eski_b": "Ingiltere, Yeni Gine'nin guney kiyisinda himaye ilan etti",
+   "b": "İngiltere, Yeni Gine'nin güney kıyısında himaye ilan etti",
    "d": "Almanya'nın kuzey kıyısını ilhak ettiği aynı yıl, Britanya Yeni Gine'nin güney kıyısında (Hollanda sınırının doğusunda) bir himaye ilan etti (Commodore Erskine bildirisi, 6 Kasım 1884, Port Moresby); 1888'de doğrudan ilhak/sömürgeye çevrildi. Kesin bir sınır antlaşması 1895'e kadar beklendi.",
    "gun": "6 Kasım 1884 (Erskine bildirisinin tarihi — çağdaş anlatım, Lyne 1885)",
    "yer": "Port Moresby, Samarai"
@@ -21762,6 +21933,18 @@
    "b": "Nachtigal, Togo kıyısında yerel şefle antlaşma imzaladı; Alman Togolandı himayesi başladı"
   },
   {
+   "kimlik": "m-016335",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1885-09-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "18 Eylül sabahı Filibe'de bir darbeyle Doğu Rumeli valisi görevden alındı ve özerk vilâyetin Bulgaristan Prensliği'yle birleştiği ilan edildi; Osmanlı'nın askerî müdahale tehdidi Avrupa güçlerinin baskısıyla gerçekleşmedi. Doğu Rumeli'nin tamamı (Filibe, Eski Zağra, Tatarpazarcığı, İslimye, Hasköy, Burgaz, Aydos, Elhova) fiilen Bulgaristan Prensliği'ne geçti."
+  },
+  {
    "kimlik": "m-016342",
    "dosya": "data/kronoloji_sinir_asya.js",
    "t": "1885-11-28",
@@ -21784,6 +21967,20 @@
     "DOGUASYA4-0101"
    ],
    "d": "Halin: Konbaung Hanedanı (Birmanya) yönetimi sona erdi, İngiliz Burması yönetimi başladı."
+  },
+  {
+   "kimlik": "m-016364",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1887-07-07",
+   "alanlar": [
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Battenberg'in 1886'da zorla tahttan indirilmesinin ardından bir yıl süren prenssiz dönemin sonunda, Sakson-Coburg-Gotha hanedanından Ferdinand yeni prens seçildi. Naiplerden Stefan Stambolov aynı yıl başbakan oldu. Rusya ve öteki büyük devletler Ferdinand'ı 1896'ya kadar meşru prens saymadı; Ferdinand 1908'de bağımsızlığı ilan edecekti.",
+   "gun": "7 Temmuz 1887 (Jülyen 25 Haziran)"
   },
   {
    "kimlik": "m-016370",
@@ -22786,19 +22983,40 @@
    "d": "18 Şubat 1916'daki Muş işgali kısa sürdü ve şehir 26 Temmuz'da geri alındı. Şehrin 1 Mayıs 1917'de kesin olarak kurtarıldığı da bildirilir; bu, arada ikinci bir Rus işgali yaşandığını düşündürür, ancak bu işgalin başlangıç günü bilinmiyor."
   },
   {
-   "kimlik": "m-017174",
-   "dosya": "data/kronoloji_cok_1dunya_B.js",
-   "t": "1916-12-01",
+   "kimlik": "m-017154",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1916-08-17",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "Timor sınırını düzenleyen protokol — Maucatar ve Noimuti değişimi",
+   "b": "Timor sınırını düzenleyen protokol — Maucatar ve Noemuti değişimi",
+   "d": "La Haye'de 1 Ekim 1904'te imzalanan sözleşme Hollanda'nın Maucatar enklavını Portekiz'e, Portekiz'in Noemuti enklavını Hollanda'ya bırakıyordu. Oecussi'nin doğu sınırı üzerindeki anlaşmazlık 25 Haziran 1914'te hakem kararıyla çözüldü; sınırı düzenleyen protokol 17 Ağustos 1916'da imzalandı.",
+   "yer": "Noemuti, Maucatar"
+  },
+  {
+   "kimlik": "m-017174",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1916-12-13",
+   "alanlar": [
+    "b",
+    "d",
+    "gun"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101",
     "AFRIKA3-0101"
    ],
+   "eski_t": "1916-12-01",
    "eski_b": "Senûsî ve Tevârik kuvvetleri Agadez'i Fransız işgalinden kurtardı",
-   "b": "Senûsî ve Tevârik kuvvetleri Agadez’deki Fransızlara saldırdı",
-   "d": "Senûsîlerin Büyük Sahra’daki mücadelesi bu dönemde en üst seviyeye çıktı. Senûsî ve Tevârik kuvvetleri Agadez’deki Fransız karakolunu 13 Aralık 1916’dan 3 Mart 1917’ye dek kuşattı, karakol düşmedi. 1 Aralık’ta papaz Charles de Foucauld Tevâriklerce öldürülmüştü."
+   "b": "Senûsî ve Tevârik kuvvetleri Agadez'deki Fransız karakolunu kuşattı",
+   "d": "Kaocen'in yönettiği Tevârik ve Senûsî kuvvetleri Agadez'deki Fransız karakolunu 13 Aralık 1916'dan 3 Mart 1917'ye dek kuşattı, karakol düşmedi. Kuşatmadan önce, 1 Aralık'ta, papaz Charles de Foucauld Tevâriklerce öldürülmüştü.",
+   "gun": "13 Aralık 1916"
   },
   {
    "kimlik": "m-017181",
@@ -22812,6 +23030,21 @@
    ],
    "eski_t": "1917-01-01",
    "gun": "Nisan 1917"
+  },
+  {
+   "kimlik": "m-017188",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-03-03",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "Fransız kuvvetleri Agadez'i yeniden aldı",
+   "b": "Zinder'den gelen Fransız kuvveti Agadez kuşatmasını kaldırdı",
+   "d": "13 Aralık 1916'da başlayan kuşatma 3 Mart 1917'de Zinder'den gelen büyük Fransız kuvvetinin karakola ulaşmasıyla bitti; karakol bu süre boyunca düşmemişti. Ardından Agadez ve Ingall'de yaklaşık 130 kişi idam edildi."
   },
   {
    "kimlik": "m-017197",
@@ -23076,15 +23309,17 @@
    "d": "Almanya ile imzalanan ateşkesin ikinci maddesi Belçika, Fransa, Lüksemburg ve Alsas-Loren'in kısa bir süre içinde tahliyesini ve Müttefik birliklerince işgalini öngördü. Alsas-Loren böylece 1870 sınırına kadar fiilen Fransız idaresine geçti; Alsas'ın İsviçre ile, Lorraine'in Lüksemburg ile olan sınırları da yeniden Fransa'nın fiilî sınırı oldu. Hukukî devir Versay Antlaşması'nın yürürlüğünü bekledi; antlaşmanın 51. maddesi egemenliği geriye yürür biçimde ateşkes gününden başlattı."
   },
   {
-   "kimlik": "m-017384",
-   "dosya": "data/olaylar_ok109.js",
+   "kimlik": "m-017383",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
    "t": "1918-11-11",
    "alanlar": [
+    "d",
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "HAVVA-BOSLUK-0101"
    ],
+   "d": "Józef Piłsudski 10 Kasım 1918'de Varşova'ya döndü. Almanya'nın ateşkesi imzaladığı 11 Kasım'da Naiplik Konseyi ordunun komutasını ona verdi, birkaç gün sonra millî hükûmeti kurma görevini de bıraktı; 11 Kasım bağımsız Polonya'nın doğuş günü sayılır.",
    "yer": "Varşova, Suwałki"
   },
   {
@@ -23231,6 +23466,18 @@
    "yer": "Budapeşte (Peşte, Óbuda), Estergon, Eğri, Kanije, İstolni Belgrad, Yanıkkale (Győr), Kalocsa, Segedin (Szeged), Şimontorna, Hatvan, Vaç, Solnok, Tokaj, Sopron, Gyula, Debrecen, Szombathely, Sen Gotar, Vasvár, Novigrad, Peçuy, Mohaç, Zigetvar, Barcs, Varad (Oradea), Yanova (Ineu), Szatmár, Világos (Şiria), Munkács, Murska Sobota, Lendava, Eisenstadt"
   },
   {
+   "kimlik": "m-017452",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1919-04-21",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Harekât 19 Nisan 1919'da Polonya süvarisinin şehre saldırmasıyla başladı; üç gün süren çatışmadan sonra Polonya birlikleri 21 Nisan'da Wilno'yu Kızıl Ordu'dan aldı. Litvanya şehir üzerindeki iddiasını sürdürdü ve Vilnius sorunu iki savaş arası Litvanya-Polonya ilişkilerine damgasını vurdu."
+  },
+  {
    "kimlik": "m-017457",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1919-05-16",
@@ -23238,9 +23485,10 @@
     "d"
    ],
    "dal": [
+    "HAVVA-BOSLUK-0101",
     "BALKAN-DOGU-0101"
    ],
-   "d": "Mayıs 1919'da Polonya ordusu Lutsk'u Ukrayna Kholm Tümeni'nden aldı; Volodymyr-Volynskyi de 1919'da Polonya'ya döndü. Böylece bölge, Riga Antlaşması'ndan (18 Mart 1921) önce fiilen Polonya'ya geçmişti."
+   "d": "Mayıs 1919'da Polonya ordusu Lutsk'u Ukrayna Kholm Tümeni'nden aldı; Volodymyr-Volynskyi de 1919'da Polonya'nın eline geçti."
   },
   {
    "kimlik": "m-017485",
@@ -23460,6 +23708,18 @@
    "d": "12 Haziran 1920'de Bolşevikler Kiev'i yeniden işgal etti; Riga barışı (18 Mart 1921) sonrası Sovyet idaresi kalıcı oldu. Bu tarih Kiev Valiliği'ndeki Bila Tserkva (Belaya Tserkov), Fastov (Fastiv), Kaniv (Kanev), Çerkasi (Cherkasy), Uman, Çehrin (Çigirin), Berdiçev (Berdychiv) ve komşu Jitomir (Zhytomyr) için de yaklaşık olarak geçerlidir."
   },
   {
+   "kimlik": "m-017568",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1920-07-12",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Sovyet Rusya 12 Temmuz 1920'de Litvanya'yla imzaladığı antlaşmada Vilnius'un Litvanya'ya verilmesini kabul etti; karşılığında Litvanya Sovyet birliklerinin topraklarından geçmesine razı oldu. Kızıl Ordu şehri 14 Temmuz'da Polonya'dan aldı, Litvanya birlikleri 26 Ağustos'ta devraldı."
+  },
+  {
    "kimlik": "m-017572",
    "dosya": "data/kronoloji_fransa.js",
    "t": "1920-07-24",
@@ -23530,6 +23790,21 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Saint-Germain md. 49-50 uyarınca yapılan oylamada Klagenfurt havzasının güneyindeki 1. bölgede oyların %59,04'ü Avusturya'dan yana çıktı ve Karintiya sınırı Karavankeler üzerinde kesinleşti. Bölge 18 Kasım 1920'de plebisit komisyonunca Avusturya'ya devredildi."
+  },
+  {
+   "kimlik": "m-017593",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1920-10-12",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "Żeligowski Vilnius'u aldı: Orta Litvanya Cumhuriyeti ilan edildi",
+   "b": "Żeligowski Vilnius'ta Orta Litvanya'nın kuruluşunu ilan etti",
+   "d": "9 Ekim 1920'de Vilnius'u alan General Żeligowski 12 Ekim'de Orta Litvanya'nın kuruluşunu ilan etti ve bir geçici yönetim komisyonu atadı. Vilnius Litvanya'dan Orta Litvanya'ya geçti."
   },
   {
    "kimlik": "m-017594",
@@ -23660,6 +23935,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Versay md. 99 ile Almanya'nın Müttefiklere bıraktığı Memel bölgesi, Büyükelçiler Konferansı'nın 16 Şubat 1923 kararıyla şartlı olarak ve özerk bölge statüsüyle Litvanya'ya tahsis edildi. Devir sözleşmesi 8 Mayıs 1924'te imzalandı ve 25 Ağustos 1925'te yürürlüğe girdi; Almanya ile sınır Versay md. 28 hattıdır."
+  },
+  {
+   "kimlik": "m-017747",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1923-07-24",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "24 Temmuz 1923'te imzalanan Lozan Antlaşması Sevr'i geçersiz kıldı; Türkiye'nin bağımsızlığı ve bugünkü sınırlarının büyük bölümü uluslararası hukukta tescil edildi. Sevr'in Yunanistan'a sağladığı kazanımlar ortadan kalktı ve Yunanistan'ın kuruluşundan beri süren toprak genişlemesi durdu. Fransa da antlaşmayı imzalayan devletler arasındaydı."
   },
   {
    "kimlik": "m-017748",
@@ -23984,12 +24271,15 @@
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1939-09-17",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "HAVVA-BOSLUK-0101",
     "BALKAN-DOGU-0101"
    ],
-   "d": "17 Eylül 1939 sabahı Polonya elçisine verilen Sovyet notası Polonya devletinin çöktüğünü öne sürdü; Kızıl Ordu yaklaşık sabah 5'te Polonya sınırını geçti. Eylem Molotov-Ribbentrop Paktı gizli protokolündeki nüfuz bölüşümüne dayanıyordu. Bu harekâtla Kovel, Lutsk, Volodymyr (Batı Volhinya) ve Yazlovets (Doğu Galiçya) Sovyet denetimine geçti. Batı Ukrayna ile Batı Belarus Kasım 1939'da resmen SSCB'ye katıldı."
+   "d": "Kızıl Ordu 17 Eylül 1939'da doğudan Polonya'ya girdi. Harekât, Alman-Sovyet Paktı'nın gizli protokolündeki nüfuz bölüşümüne dayanıyordu. Kovel, Lutsk, Volodymyr (Batı Volhinya) ve Yazlovets (Doğu Galiçya) da Sovyet denetimine geçti. SSCB bu toprakları kendine kattı; toprak, Polonya ile 16 Ağustos 1945'te imzalanan sınır antlaşmasına kadar hukuken Polonya'nındı.",
+   "yer": "Lvov, Brest-Litovsk, Grodno, Pinsk, Rivne, Kovel, Lutsk, Volodymyr-Volynskyi, Ternopil, Stanisławów, Bucaş, Yazlofça"
   },
   {
    "kimlik": "m-018069",
@@ -24004,31 +24294,76 @@
    "d": "Almanya'nın 1 Eylül saldırısından on altı gün sonra Sovyetler Birliği doğu Polonya'yı işgal etti; Polonya hükûmeti aynı gün ülkeyi terk etti. 28 Eylül'de iki devlet Polonya'yı gizli protokol doğrultusunda Bug hattı boyunca paylaştı. Böylece Polonya'nın doğu yarısı Sovyet yönetimine geçti."
   },
   {
-   "kimlik": "m-018075",
-   "dosya": "data/kronoloji_sinir_once1281_geriye.js",
-   "t": "1939-10-06",
+   "kimlik": "m-018070",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-09-19",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Sovyet birlikleri 19 Eylül 1939'da Vilnius'a girdi; şehirde birinci Sovyet işgali başladı."
+  },
+  {
+   "kimlik": "m-018072",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-09-22",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Lvov, Haliç"
+  },
+  {
+   "kimlik": "m-018076",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-10-26",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101",
+    "BALKAN-DOGU-0101"
+   ],
+   "eski_t": "1939-10-06",
+   "eski_b": "Poznań, Łódź ve Toruń Alman Reich'ına katıldı (Wartheland / Danzig-Batı Prusya), Generalgouvernement'a bağlanmadı",
+   "b": "Poznań, Łódź ve Toruń Alman Reich'ına katıldı (Wartheland ve Danzig-Batı Prusya)",
+   "d": "Almanya 26 Ekim 1939'da işgal ettiği Polonya'nın Yukarı Silezya, Batı Prusya, Pomeranya, Poznań ve Ciechanów bölgeleriyle Łódź bölgesinin bir bölümünü Reich'a kattı. Poznań ile Łódź'un bir bölümü Wartheland'ı, eski Polonya koridoru Danzig'le birlikte Danzig-Batı Prusya'yı oluşturdu. Kalan bölge merkezi Krakov'da olan Genel Hükûmet'e bağlandı; öteki bölge merkezleri Varşova, Radom ve Lublin'di.",
+   "gun": "26 Ekim 1939",
+   "yer": "Poznan, Łódź, Toruń, Krakov, Varşova, Lublin, Kielce, Radom, Częstochowa, Płock"
+  },
+  {
+   "kimlik": "m-018079",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1939-10-12",
    "alanlar": [
     "b",
     "d"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "HAVVA-BOSLUK-0101"
    ],
-   "eski_b": "Haliç: polonya cumhuriyeti (ıı. cumhuriyet) hâkimiyeti sona erdi (devralan kaynakta belirsiz)",
-   "b": "Haliç'te Polonya Cumhuriyeti (II. Cumhuriyet) hâkimiyeti sona erdi",
-   "d": "Polonya Cumhuriyeti'nin Haliç'teki hâkimiyeti bu tarihte sona erdi."
+   "eski_b": "Hitler'in kararnamesiyle Polonya Genel Valiliği kuruldu (Varşova, Lublin, Radom, Kielce, Częstochowa vd.)",
+   "b": "Hitler'in kararnamesiyle işgal altındaki Polonya'da Genel Hükûmet kuruldu (Varşova, Lublin, Radom, Kielce, Częstochowa)",
+   "d": "Hitler 12 Ekim 1939 tarihli kararnameyle, Reich'a doğrudan katılmayan işgal altındaki Polonya topraklarını Genel Vali Hans Frank yönetiminde Genel Hükûmet (Generalgouvernement) adıyla bir işgal idaresine bağladı; kararname 26 Ekim 1939'da yürürlüğe girdi. Poznań ile Łódź bölgesinin bir bölümü Wartheland'a, Katowice dahil Yukarı Silezya'nın Polonya kesimi Silezya eyaletine bağlandı."
   },
   {
-   "kimlik": "m-018076",
+   "kimlik": "m-018082",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
-   "t": "1939-10-06",
+   "t": "1939-10-28",
    "alanlar": [
     "d"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "HAVVA-BOSLUK-0101"
    ],
-   "d": "Hitler'in 8 Ekim 1939 kararnamesiyle Pomeranya, Silezya ve Poznań eyaletleri ile Łódź eyaletinin bir bölümü (Łódź şehri dahil) Reich'a katıldı; Wartheland (Poznań, Łódź/Litzmannstadt) ve Danzig-Westpreussen (Toruń) kuruldu. Bu üç şehir Generalgouvernement'ta DEĞİL, Alman toprağıdır (Kraków, Varşova, Lublin, Kielce, Radom, Częstochowa GG'dedir). Hukuki katılım 26 Ekim 1939'da gerçekleşti; 6 Ekim ise Polonya'nın fiilî son günüdür."
+   "d": "Sovyetler Birliği 10 Ekim 1939 antlaşmasıyla Vilnius'u Litvanya'ya bıraktı; Litvanya birlikleri 28 Ekim 1939'da bölgeye girip idareyi üstlendi."
   },
   {
    "kimlik": "m-018088",
@@ -24180,6 +24515,18 @@
    "d": "Ateşkesi onaylamak için Vichy'de toplanan Senato ve Temsilciler Meclisi, Laval'in ısrarıyla Pétain'e yeni anayasa çıkarma yetkisi verdi (569 kabul, 80 ret, 18 çekimser). Ertesi gün Pétain 'Fransız Devleti'nin başına geçti, hükümet Vichy'de kaldı. Üçüncü Cumhuriyet böylece fiilen sona erdi; anayasal olarak askıya alınan düzen hukuken 9 Ağustos 1944 Ordonnance'ına dek sürmüş sayıldı."
   },
   {
+   "kimlik": "m-018124",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1940-08-03",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Yüksek Sovyet, Litvanya Seimas'ının talebini kabul ederek 3 Ağustos 1940'ta Litvanya SSC'yi SSCB'ye aldı; Sovyet ültimatomu 14 Haziran 1940'tı."
+  },
+  {
    "kimlik": "m-018125",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1940-08-05",
@@ -24292,6 +24639,18 @@
    "yer": "Split, Split (Spalato), Şibenik (Sebenico), Trogir, Klis, Vrana (Urana), Nadin, Uzunada (Dugi Otok), Korçula (Kurzola), Vis (Lissa), Mliyet (Mljet), Krk (Veglia), Rab (Arbe), Kotor (Cattaro), Herseknovi (Herceg Novi), Cetinje, Podgorica, Bar (Antivari), Žabljak Crnojevića, Pljevlja (Taşlıca)"
   },
   {
+   "kimlik": "m-018178",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1941-06-27",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Alman ordusu 27 Haziran 1941'de Białystok'u işgal etti; şehir Genel Hükûmet'e değil Bezirk Bialystok olarak Doğu Prusya yönetimine bağlandı."
+  },
+  {
    "kimlik": "m-018183",
    "dosya": "data/olaylar_ek16.js",
    "t": "1941-06-23",
@@ -24323,12 +24682,18 @@
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1941-06-30",
    "alanlar": [
-    "d"
+    "b",
+    "d",
+    "yer"
    ],
    "dal": [
+    "HAVVA-BOSLUK-0101",
     "BALKAN-DOGU-0101"
    ],
-   "d": "Birinci Sovyet işgali 30 Haziran 1941'de sona erdi; Almanlar Lvov'u aldı ve şehir Generalgouvernement'ın Galizien (Galiçya) Bölgesi merkezi oldu (Haziran 1941-Temmuz 1944). Bu tarih Haliç için de yaklaşık olarak geçerlidir."
+   "eski_b": "Alman işgali: Lvov, Polonya Genel Hükûmeti'nin Galizien Bölgesi merkezi oldu",
+   "b": "Almanlar Lvov'u aldı; şehir Genel Hükûmet'in Galiçya Bölgesi'nin merkezi oldu",
+   "d": "Birinci Sovyet işgali 30 Haziran 1941'de sona erdi; Almanlar Lvov'u aldı ve şehir Genel Hükûmet'in Galiçya Bölgesi'nin merkezi oldu (Haziran 1941-Temmuz 1944).",
+   "yer": "Lvov, Haliç, Przemyśl, Ternopil, Stanisławów, Bucaş, Yazlofça"
   },
   {
    "kimlik": "m-018188",
@@ -24546,12 +24911,15 @@
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1944-07-27",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "HAVVA-BOSLUK-0101",
     "BALKAN-DOGU-0101"
    ],
-   "d": "Sovyet Ordusu 27 Temmuz 1944'te Lvov'a savaşsız girdi; Alman idaresi sona erdi. Bu tarih Haliç için de yaklaşık olarak geçerlidir."
+   "d": "Sovyet Ordusu 27 Temmuz 1944'te Lvov'a savaşsız girdi; Alman idaresi sona erdi. Bu tarih Haliç için de yaklaşık olarak geçerlidir.",
+   "yer": "Lvov, Haliç, Stanisławów, Yazlofça, Przemyśl"
   },
   {
    "kimlik": "m-018344",
@@ -24559,14 +24927,19 @@
    "t": "1944-07-28",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "gun",
+    "yer"
    ],
    "dal": [
+    "HAVVA-BOSLUK-0101",
     "BALKAN-DOGU-0101"
    ],
    "eski_b": "Kizil Ordu Brest-Litovsk'u Alman isgalinden kurtardi",
    "b": "Kızıl Ordu Brest-Litovsk'u Alman işgalinden kurtardı",
-   "d": "Kızıl Ordu, 1944'teki Bagration Harekâtı sırasında Brest-Litovsk'u Alman işgalinden kurtardı."
+   "d": "Kızıl Ordu, 1944'teki Bagration Harekâtı sırasında Brest-Litovsk'u Alman işgalinden kurtardı.",
+   "gun": "28 Temmuz 1944 (gün kesin değil)",
+   "yer": "Brest-Litovsk, Pinsk"
   },
   {
    "kimlik": "m-018347",
@@ -24686,16 +25059,36 @@
    "eski_t": "1945-01-01"
   },
   {
+   "kimlik": "m-018407",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-01-17",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "Sovyet ve Polonya birlikleri Varsova'yi kurtardi; Genel Hukumet topraklari Lublin merkezli Polonya yonetimine gecti",
+   "b": "Sovyet ve Polonya birlikleri Varşova'ya girdi; Genel Hükûmet toprakları Lublin merkezli Polonya yönetimine geçti",
+   "d": "Sovyet birlikleri ve 1. Polonya Ordusu 17 Ocak 1945'te Varşova'nın yıkık sol yakasına girdi. Almanlar Radom'dan 16, Częstochowa'dan 17, Krakov'dan 18-19 Ocak'ta çıktı ve Genel Hükûmet çözüldü. Vistül'ün doğusundaki Lublin, Chełm, Zamość, Przemyśl ve Białystok Temmuz 1944'te Alman işgalinden çıkmıştı; cephe batıya kayınca buralar ve Suwałki çevresi cephe gerisinde kaldı. O güne dek geçici başkent Lublin'di.",
+   "yer": "Varşova, Krakov, Częstochowa, Kielce, Radom, Katowice, Płock, Włocławek, Dobrzyń nad Wisłą, Lublin, Chełm, Zamość, Białystok, Suwałki, Przemyśl"
+  },
+  {
    "kimlik": "m-018408",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1945-01-19",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "HAVVA-BOSLUK-0101",
     "BALKAN-DOGU-0101"
    ],
-   "d": "Sovyet birlikleri 19 Ocak 1945'te Łódź'u (Litzmannstadt) kurtardı; şehir Alman Wartheland idaresinden çıktı ve Polonya Halk idaresine girdi. Poznań ve Toruń Ocak 1945'te kuşatıldı, Şubat 1945'te düştü; günü bilinmiyor."
+   "d": "Sovyet birlikleri 19 Ocak 1945'te Łódź'u (Litzmannstadt) kurtardı; şehir Alman Wartheland idaresinden çıktı ve Polonya Halk idaresine girdi.",
+   "yer": "Łódź, Brześć Kujawski, Gniezno, Bydgoszcz, Inowrocław"
   },
   {
    "kimlik": "m-018410",
@@ -24714,12 +25107,15 @@
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
    "t": "1945-02-01",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "HAVVA-BOSLUK-0101",
     "BALKAN-DOGU-0101"
    ],
-   "d": "Toruń'da Alman işgali 1 Şubat 1945'te sona erdi; Sovyet birlikleri şehre girdi. Şehir büyük ölçüde zarar görmeden kurtuldu ve Polonya Halk idaresine geçti."
+   "d": "Toruń'da Alman işgali 1 Şubat 1945'te sona erdi; Sovyet birlikleri şehre girdi. Şehir büyük ölçüde zarar görmeden kurtuldu ve Polonya Halk idaresine geçti.",
+   "yer": "Torun, Toruń, Chełmno, Chojnice"
   },
   {
    "kimlik": "m-018415",
@@ -24732,6 +25128,37 @@
     "BIRLESIK16"
    ],
    "d": "Stalin, Roosevelt ve Churchill Kırım'da toplandı; savaş sonrası Avrupa'yı, Almanya'nın işgal bölgelerini ve Polonya sınırlarını da görüştüler. Sovyetler Almanya'nın tesliminden iki-üç ay sonra Japonya'ya savaş açmayı kabul etti; karşılığında Güney Sahalin ve Kuril Adaları'nın Sovyetlere verilmesi, Dış Moğolistan'da mevcut durumun korunması ve Mançurya'da liman ve demiryolu haklarının iadesi kararlaştırıldı."
+  },
+  {
+   "kimlik": "m-018426",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1945-02-23",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Poznan, Poznań, Grudziądz"
+  },
+  {
+   "kimlik": "m-018437",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-03-30",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "Kızıl Ordu Gdansk'ı (Danzig) Almanya'dan aldı; şehir Polonya idaresine geçti",
+   "b": "Danzig Polonya idaresine geçti: Gdansk Voyvodalığı kuruldu",
+   "d": "Varşova'daki Polonya hükûmeti 30 Mart 1945 kararnamesiyle Gdansk Voyvodalığı'nı kurdu. Eski Danzig Serbest Şehri'nin bütün toprağı ile Gdynia, Kartuzy, Tczew ve komşu ilçeler yeni voyvodalığa girdi; Polonya hukuku kararnamenin yürürlüğe girdiği 7 Nisan'dan başlayarak burada da uygulandı. Potsdam Konferansı ağustosta Danzig'i Polonya idaresine bırakan düzenlemeyi kabul etti.",
+   "gun": "30 Mart 1945 (kararname; yürürlük 7 Nisan 1945)",
+   "yer": "Gdansk, Gdańsk, Gdynia, Tczew, Puck, Kartuzy, Żywiec"
   },
   {
    "kimlik": "m-018438",
@@ -25735,6 +26162,21 @@
     "ASYA-METIN-0101"
    ],
    "d": "States Reorganisation Act 1956 uyarınca 1 Kasım 1956'da Part C eyaleti Bhopal, Madhya Bharat ve Vindhya Pradesh ile birleştirilerek yeni Madhya Pradesh eyaletine katıldı; Bhopal eyalet başkenti oldu."
+  },
+  {
+   "kimlik": "m-018629",
+   "dosya": "data/kronoloji_cok_hollanda.js",
+   "t": "1957-03-25",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "Roma Antlaşması: Avrupa Ekonomik Topluluğu",
+   "b": "Roma Antlaşmaları: Avrupa Ekonomik Topluluğu ve Euratom kuruldu",
+   "d": "Belçika, Federal Almanya, Fransa, Hollanda, İtalya ve Lüksemburg 25 Mart 1957'de Roma'da Avrupa Ekonomik Topluluğu'nu ve Avrupa Atom Enerjisi Topluluğu'nu (Euratom) kuran antlaşmaları imzaladı."
   },
   {
    "kimlik": "m-018630",
@@ -29390,18 +29832,6 @@
    "b": "Askia Nuh, Songhay direnişini Dendi’ye taşıdı"
   },
   {
-   "kimlik": "m-025423",
-   "dosya": "data/devletler.js",
-   "t": "1592-05-23",
-   "alanlar": [
-    "d"
-   ],
-   "dal": [
-    "DOGU-ASYA2-0101"
-   ],
-   "d": "Japonya'yı birleştiren Toyotomi Hideyoshi, Ming'e giden yolu açmak için yüz elli bini aşkın askeri Kore'ye gönderdi. Ordu Pusan'a çıktı, iki hafta içinde güneyin başlıca şehirlerini, Haziran'da Seul'ü aldı. Savaş Hideyoshi'nin 1598'deki ölümüne kadar sürdü."
-  },
-  {
    "kimlik": "m-025427",
    "dosya": "data/devletler.js",
    "t": "1594-01-01",
@@ -30574,9 +31004,9 @@
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "HAVVA-BOSLUK-0101"
    ],
-   "yer": "Philadelphia, Fort Christina (Wilmington, Delaware), Occaneechi adası (Roanoke Irmağı)"
+   "yer": "Philadelphia, Fort Christina (Wilmington, Delaware), Occaneechi adası (Roanoke Irmağı), Richmond (Virjinya)"
   },
   {
    "kimlik": "m-026425",
@@ -32764,6 +33194,22 @@
    "gun": "Ağustos 1886"
   },
   {
+   "kimlik": "m-028265",
+   "dosya": "data/devletler.js",
+   "t": "1886-04-05",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_t": "1886-03-24",
+   "eski_b": "Tophane Senedi büyük güç elçileri ile Osmanlı arasında imzalandı; Bulgar prensi Doğu Rumeli genel valisi sayılarak birlik resmîleşti.",
+   "b": "Tophane Senedi imzalandı; Bulgaristan prensi Doğu Rumeli genel valisi sayıldı",
+   "d": "Büyük devletlerin İstanbul'daki temsilcileri 5 Nisan 1886'da, Doğu Rumeli'nin idaresini Berlin Antlaşması'nın 17. maddesine göre Bulgaristan prensine bırakan protokolü imzaladı. Genel valilik görevi beş yılda bir devletlerin onayıyla yenilenecekti."
+  },
+  {
    "kimlik": "m-028274",
    "dosya": "data/devletler.js",
    "t": "1887-03-25",
@@ -33798,16 +34244,6 @@
    "b": "Somme'un ilk günü Beaumont-Hamel'de Newfoundland Alayı 801 kişiden yaklaşık 255'i öldü, 386'sı yaralandı; ertesi gün yoklamada yalnız 68 kişi kaldı."
   },
   {
-   "kimlik": "m-028930",
-   "dosya": "data/devletler.js",
-   "t": "1916-12-13",
-   "alanlar": [],
-   "dal": [
-    "GIZLI-BORC-0101"
-   ],
-   "eski_t": "1916-12-17"
-  },
-  {
    "kimlik": "m-028933",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1917-02-06",
@@ -33845,6 +34281,20 @@
    "gun": "Ocak 1919"
   },
   {
+   "kimlik": "m-029075",
+   "dosya": "data/devletler.js",
+   "t": "1918-12-10",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_t": "1919-01-05",
+   "eski_b": "Bolşevikler Minsk'e girdi; BHC hükûmeti fiilen sona erdi (hükûmet sürgündeydi).",
+   "b": "Kızıl Ordu Minsk'e girdi; Alman koruması altında ilan edilen Belarus Halk Cumhuriyeti'nin Minsk'teki varlığı sona erdi."
+  },
+  {
    "kimlik": "m-029101",
    "dosya": "data/devletler.js",
    "t": "1919-04-01",
@@ -33872,17 +34322,16 @@
    "b": "Amritsar katliamı: İngiliz birlikleri Calliyanvala Bağı’nda toplanan kalabalığa ateş açtı"
   },
   {
-   "kimlik": "m-029110",
+   "kimlik": "m-029147",
    "dosya": "data/devletler.js",
-   "t": "1919-04-19",
+   "t": "1919-09-10",
    "alanlar": [
-    "b"
+    "yer"
    ],
    "dal": [
-    "BALKAN-DOGU-0101"
+    "HAVVA-BOSLUK-0101"
    ],
-   "eski_b": "Polonya kuvvetleri Wilno'yu (Vilnius) Sovyet Rusya'dan alıp doğrudan Litvanya ordusuyla temasa geçti; 1920 sonuna kadar sürecek Polonya-Litvanya sınır çatışmalarının fiilî başlangıcı oldu (Senn 1966)",
-   "b": "Polonya kuvvetleri Wilno'yu (Vilnius) Sovyet Rusya'dan alıp doğrudan Litvanya ordusuyla temasa geçti; 1920 sonuna kadar sürecek Polonya-Litvanya sınır çatışmalarının fiilî başlangıcı oldu"
+   "yer": "Lvov, Haliç, Ternopil, Yazlofça, Stanisławów, Bucaş"
   },
   {
    "kimlik": "m-029149",
@@ -33936,6 +34385,21 @@
    ],
    "eski_b": "Sîb Antlaşması: iç bölge imamlığa özerklik, kıyı Mascat sultanına",
    "b": "Sîb Antlaşması: sultanlık ile imamlık birbirinin özerkliğini tanıdı"
+  },
+  {
+   "kimlik": "m-029232",
+   "dosya": "data/devletler.js",
+   "t": "1920-10-09",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "General Żeligowski'nin Polonya birlikleri Vilnius'u ele geçirdi, başkent Kaunas'a taşındı",
+   "b": "General Żeligowski'nin Polonya birlikleri Vilnius'u Litvanya'dan aldı",
+   "d": "Żeligowski'nin tümeni, Piłsudski'yle gizli anlaşma içinde hareket ederken Polonya komutanlığına karşı ayaklanmış gibi yaptı ve 9 Ekim 1920'de Vilnius'u aldı. Üç gün sonra şehirde Orta Litvanya'nın kuruluşu ilan edildi. Litvanya'nın başkenti aynı ay Kaunas oldu."
   },
   {
    "kimlik": "m-029253",
@@ -34043,6 +34507,18 @@
    ],
    "eski_b": "Kolonin başkenti Boma'dan Léopoldville'e taşınır.",
    "b": "Sömürge hükümeti yönetim merkezini Boma'dan Léopoldville'e taşımaya karar verdi."
+  },
+  {
+   "kimlik": "m-029359",
+   "dosya": "data/devletler.js",
+   "t": "1923-03-15",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Lvov, Haliç, Ternopil, Yazlofça, Stanisławów, Bucaş"
   },
   {
    "kimlik": "m-029379",
@@ -34154,6 +34630,20 @@
    ],
    "eski_b": "Franco devlet başkanı ilan edildi, Burgos'ta hükûmet kurdu",
    "b": "Franco devlet başkanı ilan edildi, Burgos'ta Teknik Devlet Cuntası kuruldu"
+  },
+  {
+   "kimlik": "m-029614",
+   "dosya": "data/devletler.js",
+   "t": "1939-10-06",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "Son Polonya birliklerinin direnişi 6 Ekim 1939'da sona erdi; Batı ve Orta Polonya Alman işgaline girdi.",
+   "yer": "Krakov, Częstochowa, Kielce, Radom, Lublin, Chełm, Zamość, Włocławek, Dobrzyń nad Wisłą, Płock, Łódź, Katowice, Poznań, Gniezno, Inowrocław, Brześć Kujawski, Toruń, Kulm, Bydgoszcz, Grudziądz, Chojnice, Tczew, Puck, Kartuzy, Gdynia, Żywiec"
   },
   {
    "kimlik": "m-029647",
@@ -34643,6 +35133,18 @@
    "b": "Yeni anayasayla kısmen seçilmiş Temsilciler Meclisi kuruldu (19 seçilmiş, 8 şef üyesi); seçim eşit çıktı, Pierre Sarr N'Jie şeflerin desteğiyle Baş Bakan oldu."
   },
   {
+   "kimlik": "m-030429",
+   "dosya": "data/devletler.js",
+   "t": "1960-01-01",
+   "alanlar": [
+    "gun"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "gun": "1960"
+  },
+  {
    "kimlik": "m-030478",
    "dosya": "data/devletler.js",
    "t": "1961-01-01",
@@ -34699,19 +35201,6 @@
    ],
    "eski_b": "Seçimlerde Jawara'nın PPP'si çoğunluk kazandı; Dawda Jawara ilk Başbakan oldu, Sir John Paul son vali olarak atandı (yıl; gün bulunamadı).",
    "b": "Seçimlerde Jawara'nın PPP'si çoğunluk kazandı; Dawda Jawara ilk Başbakan oldu, Sir John Paul son vali olarak atandı."
-  },
-  {
-   "kimlik": "m-030535",
-   "dosya": "data/devletler.js",
-   "t": "1962-03-18",
-   "alanlar": [
-    "b"
-   ],
-   "dal": [
-    "AFRIKA1912D-0101"
-   ],
-   "eski_b": "Evian Anlaşmaları Cezayir Savaşı'nı bitirdi; Cezayir 5 Temmuz 1962'de bağımsız oldu",
-   "b": "Évian Anlaşmaları Cezayir Savaşı'nı bitirdi; Fransa 3 Temmuz 1962'de bağımsızlığı tanıdı, 5 Temmuz resmî bağımsızlık günü oldu"
   },
   {
    "kimlik": "m-030544",
@@ -35609,6 +36098,21 @@
    ],
    "eski_b": "Nicéphore Soglo seçimle Kérékou'nun yerine geçti.",
    "b": "Nicéphore Soglo cumhurbaşkanı seçildi."
+  },
+  {
+   "kimlik": "m-031623",
+   "dosya": "data/devletler.js",
+   "t": "1992-02-07",
+   "alanlar": [
+    "b",
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "Maastricht Antlaşması imzalandı, Avrupa Birliği kuruldu",
+   "b": "Maastricht Antlaşması imzalandı; Avrupa Birliği'nin kuruluşu kararlaştırıldı",
+   "d": "Maastricht'te 7 Şubat 1992'de imzalanan antlaşma ortak para, dış politika ve güvenlik ile adalet ve içişlerinde işbirliğinin kurallarını koydu. Avrupa Birliği antlaşmanın 1 Kasım 1993'te yürürlüğe girmesiyle resmen kuruldu."
   },
   {
    "kimlik": "m-031641",
@@ -36947,6 +37451,30 @@
    "d": "Pilsudski ile Petlura'nın Varşova Antlaşması (21 Nisan 1920) sonrası Polonya-Ukrayna kuvvetleri 25 Nisan'da, 1919'dan beri süren savaşın yeni bir evresini açarak Kiev'e ilerledi; 7 Mayıs'ta şehir alındı, Haziran'da Kızıl Ordu karşı taarruzla Polonya'ya yürüdü. Savaş 18 Mart 1921'deki Riga Barışı'yla bitti."
   },
   {
+   "kimlik": "m-039225",
+   "dosya": "data/kronoloji_polonya.js",
+   "t": "1921-03-18",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Riga, Brest-Litovsk"
+  },
+  {
+   "kimlik": "m-039249",
+   "dosya": "data/kronoloji_polonya.js",
+   "t": "1939-09-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Varşova, Suwałki"
+  },
+  {
    "kimlik": "m-039250",
    "dosya": "data/kronoloji_polonya.js",
    "t": "1939-09-17",
@@ -36957,6 +37485,18 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Polonya batıdan Alman saldırısı altındayken Sovyetler Birliği 17 Eylül 1939'da doğudan istila etti ve Polonya'nın kaderini mühürledi. Riga Barışı sınırı fiilen kalktı; Eylül sonunda Almanya ile Sovyetler Polonya'yı Bug nehri hattında paylaştı."
+  },
+  {
+   "kimlik": "m-039252",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "t": "1939-09-28",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yer": "Moskova, Przemyśl"
   },
   {
    "kimlik": "m-039258",
@@ -37009,6 +37549,33 @@
    ],
    "eski_dosya": "data/kronoloji_cok_fransa_c.js",
    "yer": "Paris"
+  },
+  {
+   "kimlik": "m-039324",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1956-03-20",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_dosya": "data/kronoloji_cok_fransa_c.js",
+   "d": "Christian Pineau ile Tahar ben Ammar'ın Paris'te imzaladığı protokol Fransa'nın «Tunus'un bağımsızlığını ciddiyetle tanıdığını» yazıyordu. Fransız himayesi sona erdi; Tunus, Hüseynî ailesinden Emîn Bey'in yönetiminde bağımsız bir krallık oldu.",
+   "yer": "Tunus, Kartaca, Benzert, Bin Gerdân, Bâce, Cap Nègre"
+  },
+  {
+   "kimlik": "m-039340",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1962-03-18",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "d": "7-18 Mart Évian müzakereleri 18 Mart'ta bitti; hükûmet bildirileri 19 Mart tarihli olup 20 Mart'ta Resmî Gazete'de yayımlandı, ateşkes 19 Mart'ta yürürlüğe girdi. Cezayir devleti tam egemenlik kullanacak, frank bölgesinde kalacak, Mers-el-Kébir üssü Fransa'ya 15 yıl kiralanacaktı. Fransa Cezayir'in bağımsızlığını 3 Temmuz 1962'de tanıdı; 5 Temmuz millî bağımsızlık günü sayıldı."
   },
   {
    "kimlik": "m-039379",
@@ -37398,6 +37965,21 @@
     "GUNEY-ASYA-0101"
    ],
    "d": "Hindu Racpûtlar'a karşı yürüttüğü Kālincar kuşatması sırasında Şîr Şah öldürüldü (11 Rebîülevvel 952 / 23 Mayıs 1545). Yerine oğlu İslâm Şah geçti."
+  },
+  {
+   "kimlik": "m-200151",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1919-09-12",
+   "alanlar": [
+    "b",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "eski_b": "Fransız-İtalyan düzenlemesi: Libya'nın Gadames'ten Tummo'ya batı sınırı çizildi, Fransa İtalya'ya toprak bıraktı",
+   "b": "Fransız-İtalyan düzenlemesi: Libya'nın Gadames'ten Tummo'ya batı sınırı çizildi",
+   "yer": "Djado, Vâdî Tanezzûft"
   },
   {
    "kimlik": "m-200190",
@@ -44020,6 +44602,291 @@
    "d": "Fransız birlikleri Kasım 1919'dan başlayarak Szeged'den çekildi. Şehrin yönetimi 1 Mart 1920'de Macar makamlarına bırakıldı ve işgal sona erdi."
   },
   {
+   "kimlik": "m-972701",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1920-07-28",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Białystok'u (28 Temmuz) ve Brest-Litovsk'u (1 Ağustos) aldı",
+   "d": "Kızıl Ordu 28 Temmuz 1920'de Białystok'a, 1 Ağustos'ta Brest-Litovsk'a girdi. Białystok'ta 30 Temmuz'da Sovyet yanlısı Polonya Geçici Devrim Komitesi kuruldu. Polonya ordusu 19 Ağustos'ta Brest-Litovsk'a, 22-24 Ağustos'ta Białystok'a geri döndü.",
+   "gun": "28 Temmuz 1920 (Białystok), 1 Ağustos 1920 (Brest-Litovsk)",
+   "yer": "Białystok, Brest-Litovsk"
+  },
+  {
+   "kimlik": "m-972702",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1919-02-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Polonya birlikleri Brest-Litovsk çevresini tuttu",
+   "d": "Polonya'nın Polesya harekâtı Şubat 1919'da başladı. Polonya birlikleri o ay Brest-Litovsk çevresinde tuttukları mevzileri korudu; burası Pinsk ve Baranoviçi yönündeki taarruzun üssü oldu.",
+   "gun": "Şubat 1919",
+   "yer": "Brest-Litovsk"
+  },
+  {
+   "kimlik": "m-972703",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1941-06-27",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Alman ordusu Volhinya ve Polesya'yı aldı: Lutsk, Kovel, Rivne, Volodymyr, Pinsk",
+   "d": "Alman birlikleri 25 Haziran 1941'de Volodymyr'e, 27 Haziran'da Lutsk'a, 28 Haziran'da Kovel'e, 29 Haziran'da Rivne'ye, 4 Temmuz'da Pinsk'e girdi.",
+   "gun": "25 Haziran-4 Temmuz 1941",
+   "yer": "Lutsk, Kovel, Rivne, Volodymyr-Volynskyi, Pinsk"
+  },
+  {
+   "kimlik": "m-972704",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-02-02",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Sovyet ordusu Lutsk ve Rivne'yi Almanlardan aldı",
+   "d": "Sovyet ordusu 2 Şubat 1944'te Lutsk'u aldı. Rivne de Şubat 1944'te Alman işgalinden çıktı.",
+   "gun": "2 Şubat 1944 (Lutsk); Rivne Şubat 1944",
+   "yer": "Lutsk, Rivne"
+  },
+  {
+   "kimlik": "m-972705",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-07-06",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Sovyet ordusu Kovel'e (6 Temmuz) ve Volodymyr'e (22 Temmuz) girdi",
+   "d": "Sovyet ordusu 6 Temmuz 1944'te Kovel'e yeniden girdi; Volodymyr 22 Temmuz'da Almanlardan alındı. Doğu Galiçya'daki Bucaş da 21 Temmuz'da Sovyetlerin eline geçti.",
+   "gun": "6 Temmuz 1944 (Kovel), 22 Temmuz 1944 (Volodymyr)",
+   "yer": "Kovel, Volodymyr-Volynskyi, Bucaş"
+  },
+  {
+   "kimlik": "m-972706",
+   "dosya": "data/kronoloji_polonya.js",
+   "t": "1945-07-05",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "ABD ve Britanya Polonya Ulusal Birlik Geçici Hükûmeti'ni tanıdı",
+   "d": "ABD 5 Temmuz 1945'te Varşova'daki Ulusal Birlik Geçici Hükûmeti'yle diplomatik ilişki kurduğunu açıkladı; Britanya da hükûmeti aynı gün tanıdı. Polonya-SSCB sınır antlaşmasını altı hafta sonra bu hükûmet imzaladı.",
+   "gun": "5 Temmuz 1945",
+   "yer": "Varşova; Lvov, Haliç, Ternopil, Stanisławów, Bucaş, Yazlofça, Lutsk, Kovel, Volodymyr-Volynskyi, Rivne, Brest-Litovsk, Pinsk, Grodno, Vilnius, Krakov, Łódź, Częstochowa, Kielce, Radom, Kattowitz, Poznan, Torun, Grudziądz, Chojnice, Bydgoszcz, Żywiec, Tczew, Puck, Kartuzy, Gdynia, Włocławek, Dobrzyń nad Wisłą, Płock, Kulm, Gnezno, Lublin, Chełm, Zamość, Białystok, Suwałki, Inowrocław, Brześć Kujawski, Przemyśl"
+  },
+  {
+   "kimlik": "m-972707",
+   "dosya": "data/kronoloji_polonya.js",
+   "t": "1945-08-16",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Polonya ile SSCB sınır antlaşmasını imzaladı: doğu topraklar Sovyetlere geçti",
+   "d": "Polonya Cumhuriyeti ile SSCB 16 Ağustos 1945'te Moskova'da devlet sınırı antlaşmasını imzaladı. Sınır Curzon hattına çekildi; 1939'da Sovyetlerin işgal ettiği Lvov, Haliç, Ternopil, Stanisławów, Bucaş, Lutsk, Kovel, Volodymyr, Rivne, Brest-Litovsk, Pinsk, Grodno ve Vilnius hukuken de SSCB'ye geçti. Antlaşmayı Polonya adına Osóbka-Morawski, SSCB adına Molotov imzaladı.",
+   "gun": "16 Ağustos 1945",
+   "yer": "Lvov, Haliç, Ternopil, Stanisławów, Bucaş, Yazlofça, Lutsk, Kovel, Volodymyr-Volynskyi, Rivne, Brest-Litovsk, Pinsk, Grodno, Vilnius"
+  },
+  {
+   "kimlik": "m-972708",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1619-09-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Nurhaci Tieling'i aldı",
+   "d": "Nurhaci 1619'da Ming'in kuzeydoğu savunmasını yardı: Kaiyuan 26 Temmuz'da, Tieling 3 Eylül'de Mançuların eline geçti.",
+   "gun": "3 Eylül 1619",
+   "yer": "Tieling"
+  },
+  {
+   "kimlik": "m-972709",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1865-04-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Birlik ordusu Konfedere başkenti Richmond'a girdi",
+   "d": "Petersburg hattı yarılınca General Lee 2 Nisan 1865'te Başkan Davis'e Richmond'un boşaltılması gerektiğini bildirdi; şehir o gün boşaltıldı. Çekilen Konfedere subaylarının ateşe verdiği tütün depolarından yangın yayıldı. Aralarında XXV. Kolordu'nun siyah askerlerinin de bulunduğu Birlik ordusu 3 Nisan'da şehre girdi ve yangını söndürdü.",
+   "gun": "3 Nisan 1865",
+   "yer": "Richmond (Virjinya)"
+  },
+  {
+   "kimlik": "m-972710",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1742-05-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Virginia Meclisi Richmond'u kent olarak tanıdı",
+   "d": "William Byrd'ün James Irmağı'nın kuzey kıyısında 1733'te kurdurduğu Richmond, Mayıs 1742'de Virginia Meclisi'nin kararıyla resmen kent oldu. O sırada 250 kişilik bir nüfusu vardı.",
+   "gun": "Mayıs 1742",
+   "yer": "Richmond (Virjinya)"
+  },
+  {
+   "kimlik": "m-972711",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1920-08-26",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Litvanya birlikleri Vilnius'u Kızıl Ordu'dan devraldı",
+   "d": "12 Temmuz antlaşması ve 6 Ağustos'ta yapılan ek anlaşma uyarınca Litvanya birlikleri 26 Ağustos 1920'de Vilnius'a girdi; şehir 14 Temmuz'dan beri Kızıl Ordu'nun elindeydi.",
+   "gun": "26 Ağustos 1920",
+   "yer": "Vilnius"
+  },
+  {
+   "kimlik": "m-972712",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1677-10-01",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Mataram, Semarang limanını ve çevresini VOC'a bıraktı",
+   "d": "Mataram sultanı I. Amangkurat Hollandalılara sığınmaya giderken Tegalwangi'de öldü; yerine geçen Adipati Anom tahtını ancak onların desteğiyle alabilecek durumdaydı. Ekim 1677'de sunan olarak tanınması karşılığında Hollanda Doğu Hint Kumpanyası'na geniş ticaret ayrıcalıkları verdi; Batavia'nın güneyindeki geniş bir toprağı, Semarang limanını ve çevresini bıraktı.",
+   "gun": "Ekim 1677",
+   "yer": "Semarang"
+  },
+  {
+   "kimlik": "m-972713",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1941-06-24",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Alman birlikleri Vilnius'a girdi",
+   "d": "Alman birlikleri 24 Haziran 1941'de Vilnius'a girdi; şehirdeki birinci Sovyet işgali sona erdi. Aynı yılın eylülünde kalan Yahudi nüfus iki gettoya kapatıldı.",
+   "gun": "24 Haziran 1941",
+   "yer": "Vilnius"
+  },
+  {
+   "kimlik": "m-972714",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-07-24",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Chełm'i (22 Temmuz) ve Lublin'i (24 Temmuz) Almanlardan aldı",
+   "d": "Kızıl Ordu 20 Temmuz 1944'ten sonra Bug'u geçip Lublin bölgesine girdi; 22 Temmuz'da Chełm'i, 24 Temmuz'da Lublin'i Almanlardan aldı. Polonya Ulusal Kurtuluş Komitesi 26 Temmuz'da Moskova'da imzalanan antlaşmayla bölgeyi Kızıl Ordu başkomutanlığının yetkisine bıraktı.",
+   "gun": "22-24 Temmuz 1944",
+   "yer": "Lublin, Chełm, Zamość"
+  },
+  {
+   "kimlik": "m-972715",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-10-24",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "yeni": true,
+   "b": "Kızıl Ordu Suwałki'nin güneyindeki Augustów'u aldı",
+   "d": "Kızıl Ordu ağır çarpışmalardan sonra 24 Ekim 1944'te Suwałki'nin güneyindeki Augustów'u aldı. Augustów ilçesinin kuzeybatısı Ocak 1945 taarruzuna dek Almanların elinde kaldı.",
+   "gun": "24 Ekim 1944",
+   "yer": "Augustów, Suwałki"
+  },
+  {
    "kimlik": "m-976004",
    "dosya": "data/kronoloji_sinir_avrupa_bati.js",
    "t": "1860-03-18",
@@ -47944,9 +48811,9 @@
     "yer"
    ],
    "dal": [
-    "BIRLESIK16"
+    "HAVVA-BOSLUK-0101"
    ],
-   "yer": "Norfolk (Virginia), Occaneechi adası (Roanoke Irmağı)"
+   "yer": "Norfolk (Virginia), Richmond (Virjinya), Occaneechi adası (Roanoke Irmağı)"
   },
   {
    "kimlik": "m-991223",
@@ -53297,6 +54164,13 @@
    "baskent": "Occaneechi adası (Roanoke Irmağı)"
   },
   {
+   "kunye": "polonya",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "123 yıllık paylaşılmışlığın ardından Almanya, Avusturya-Macaristan ve Rusya topraklarından yeniden kurulan devlet; Piłsudski önderliğinde bağımsızlığını Sovyetler'e karşı da savundu. Bkz. [[lehistan]] (eski Lehistan-Litvanya Birliği ile doğrudan devamlılığı yok). Almanya ve SSCB ülkeyi Eylül-Ekim 1939'da işgal etti; sürgündeki hükûmet, büyük devletler 5 Temmuz 1945'te Varşova'daki hükûmeti tanıyana dek Polonya'yı temsil etti."
+  },
+  {
    "kunye": "joseon",
    "alanlar": [
     "tabi"
@@ -53532,6 +54406,13 @@
    ]
   },
   {
+   "kunye": "danzig-serbest-sehri",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Versay Antlaşması'nın 100-108. maddeleriyle Almanya'dan ayrılıp Milletler Cemiyeti'nin korumasına bırakılan, Polonya ile gümrük birliği içindeki serbest şehir. Almanya 1 Eylül 1939'da tek taraflı bir yasayla şehri ilhak etti; Polonya 30 Mart 1945 kararnamesiyle toprağını Gdansk Voyvodalığı'na kattı."
+  },
+  {
    "kunye": "prusya-dukaligi",
    "alanlar": [
     "tabi"
@@ -53758,6 +54639,13 @@
     "ozet"
    ],
    "ozet": "Anayasa 9 Temmuz 1980'de onaylandı, özerk hükûmet 1 Ocak 1981'de kuruldu; ABD vesayeti 1 Ekim 1994'te bitti ve serbest birleşme başladı."
+  },
+  {
+   "kunye": "polonya-halk",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "22 Temmuz 1944 PKWN Manifestosu ile başlayan Sovyet destekli yönetim. ABD ve Britanya 5 Temmuz 1945'te tanıyana dek Polonya'yı dışarıda sürgündeki hükûmet temsil etti. Sejm 29 Aralık 1989'da 'Halk' adını kaldırdı, Senato 30'unda onayladı, yayımla yürürlük 31 Aralık 1989."
   },
   {
    "kunye": "monako",
@@ -54055,6 +54943,20 @@
     "ozet"
    ],
    "ozet": "1641 ayaklanmasından doğan, Kilkenny merkezli Katolik yönetim. Kral Charles'a bağlılığını bildirdi, ama kendi meclisi, konseyi, parası ve ordusu vardı. 1649'da Ormonde'la yapılan barışla dağıldı."
+  },
+  {
+   "kunye": "belarus-halk-cumhuriyeti",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "25 Mart 1918 III. Kurucu Bildirge ile bağımsızlık ilanı (Alman işgali altında, tanınmadı); Kızıl Ordu 10 Aralık 1918'de Minsk'e girdi, 1 Ocak 1919'da Belarus Sovyet Sosyalist Cumhuriyeti ilan edildi."
+  },
+  {
+   "kunye": "polonya-genel-hukumeti",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Alman işgali altındaki Polonya'nın, Reich'a doğrudan katılmayan bölümü için kurulan Alman idaresi. Hitler'in 12 Ekim 1939 kararnamesiyle kuruldu, 26 Ekim 1939'da Hans Frank başında göreve başladı; Ocak 1945 Sovyet ilerleyişiyle çözüldü."
   },
   {
    "kunye": "kraliyet-prusyasi",
@@ -55377,6 +56279,15 @@
    "kalan": "m-011617"
   },
   {
+   "kimlik": "m-011833",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1592-05-23",
+   "b": "Japonya'nın Kore'yi işgali — Ming müdahale etti",
+   "kalan": "m-011834"
+  },
+  {
    "kimlik": "m-012002",
    "dal": [
     "BIRLESIK16"
@@ -55432,6 +56343,24 @@
    "kalan": "m-940634"
   },
   {
+   "kimlik": "m-012556",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1654-01-01",
+   "b": "Pereyaslav — Hetmanlık Moskova çarının himayesine girdi",
+   "kalan": "m-012558"
+  },
+  {
+   "kimlik": "m-012560",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1654-01-18",
+   "b": "Pereyaslav Andı — Kazaklar Moskova himayesine geçti",
+   "kalan": "m-012558"
+  },
+  {
    "kimlik": "m-012567",
    "dal": [
     "BATI-0101"
@@ -55439,6 +56368,15 @@
    "t": "1655-05-20",
    "b": "İngiliz seferi Jamaika'yı İspanya'dan aldı",
    "kalan": "m-940641"
+  },
+  {
+   "kimlik": "m-012596",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1658-01-01",
+   "b": "Hetmanlık yeniden Lehistan'a yöneldi (Hadiç)",
+   "kalan": "m-038822"
   },
   {
    "kimlik": "m-012644",
@@ -55466,6 +56404,33 @@
    "t": "1679-04-02",
    "b": "Evrengzîb gayrimüslimlerden cizyeyi yeniden koydu",
    "kalan": "m-012794"
+  },
+  {
+   "kimlik": "m-012804",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1681-01-01",
+   "b": "Bahçesaray Antlaşması ile Osmanlı-Kırım ve Rusya arasında sınır ve barış düzenlendi",
+   "kalan": "m-012811"
+  },
+  {
+   "kimlik": "m-012808",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1681-01-01",
+   "b": "Bahçesaray Antlaşması — Kiev ve Sol Yaka Moskova'ya bırakıldı",
+   "kalan": "m-012811"
+  },
+  {
+   "kimlik": "m-012873",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1686-05-16",
+   "b": "Ebedî Barış — Ukrayna'nın bölünmesi kesinleşti",
+   "kalan": "m-012872"
   },
   {
    "kimlik": "m-012939",
@@ -55583,6 +56548,15 @@
    "t": "1761-01-14",
    "b": "Marathalar Üçüncü Pânipat'ta ağır yenilgi aldı",
    "kalan": "m-013724"
+  },
+  {
+   "kimlik": "m-013759",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1764-01-01",
+   "b": "Hatmanlık kaldırıldı — yerine Küçük Rusya Kolejyumu",
+   "kalan": "m-013766"
   },
   {
    "kimlik": "m-013796",
@@ -55894,6 +56868,15 @@
    "kalan": "m-016138"
   },
   {
+   "kimlik": "m-016168",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1878-07-13",
+   "b": "Berlin Antlaşması — Bulgaristan Prensliği resmen kuruldu",
+   "kalan": "m-016166"
+  },
+  {
    "kimlik": "m-016312",
    "dal": [
     "BIRLESIK16"
@@ -55901,6 +56884,15 @@
    "t": "1884-11-06",
    "b": "Britanya Yeni Gine'nin güneydoğusunda koruma bölgesi ilan etti (Port Moresby)",
    "kalan": "m-016283"
+  },
+  {
+   "kimlik": "m-016334",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1885-09-18",
+   "b": "Doğu Rumeli'nin Bulgaristan'a katılması",
+   "kalan": "m-016335"
   },
   {
    "kimlik": "m-016421",
@@ -56012,6 +57004,15 @@
    "kalan": "m-016825"
   },
   {
+   "kimlik": "m-016829",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1912-03-30",
+   "b": "Fas Antlaşması — Fransız himayesinin resmîleşmesi",
+   "kalan": "m-016830"
+  },
+  {
    "kimlik": "m-016984",
    "dal": [
     "BIRLESIK16"
@@ -56037,6 +57038,15 @@
    "t": "1918-02-24",
    "b": "Estonya bağımsızlığını ilan etti — Bolşevik çekilişiyle Alman girişi arasında",
    "kalan": "m-017276"
+  },
+  {
+   "kimlik": "m-017384",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1918-11-11",
+   "b": "Polonya'nın bağımsızlığı — Naiplik Konseyi ordunun komutasını Piłsudski'ye verdi",
+   "kalan": "m-017383"
   },
   {
    "kimlik": "m-017498",
@@ -56066,6 +57076,15 @@
    "kalan": "m-017587"
   },
   {
+   "kimlik": "m-017743",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1923-07-24",
+   "b": "Lozan Antlaşması'nın imzalanması",
+   "kalan": "m-017747"
+  },
+  {
    "kimlik": "m-017763",
    "dal": [
     "HAVVA1850-0101"
@@ -56091,6 +57110,24 @@
    "t": "1937-12-29",
    "b": "Yeni İrlanda Anayasası yürürlüğe girdi: devletin adı Éire oldu",
    "kalan": "m-017999"
+  },
+  {
+   "kimlik": "m-018075",
+   "dal": [
+    "HAVVA-BOSLUK-0101",
+    "BALKAN-DOGU-0101"
+   ],
+   "t": "1939-10-06",
+   "b": "Haliç: polonya cumhuriyeti (ıı. cumhuriyet) hâkimiyeti sona erdi (devralan kaynakta belirsiz)"
+  },
+  {
+   "kimlik": "m-018081",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1939-10-26",
+   "b": "Almanya batı Polonya topraklarını ve Danzig'i Reich'a kattı",
+   "kalan": "m-018076"
   },
   {
    "kimlik": "m-018113",
@@ -56162,6 +57199,15 @@
    "t": "1955-01-01",
    "b": "Bahâvelpûr Pencap eyaletine katıldı, nevvâblık sona erdi",
    "kalan": "m-018616"
+  },
+  {
+   "kimlik": "m-018623",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1956-03-20",
+   "b": "Tunus bağımsızlığına kavuştu (Hüseynî krallığı) — Kartaca",
+   "kalan": "m-039324"
   },
   {
    "kimlik": "m-018701",
@@ -57418,6 +58464,15 @@
    "kalan": "m-009283"
   },
   {
+   "kimlik": "m-024393",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1415-01-01",
+   "b": "Portekiz Septe'yi (Ceuta) aldı, kıyı şehirleri kaybı başladı",
+   "kalan": "m-009303"
+  },
+  {
    "kimlik": "m-024398",
    "dal": [
     "BALKAN-DOGU-0101"
@@ -58377,6 +59432,15 @@
    "kalan": "m-011160"
   },
   {
+   "kimlik": "m-025225",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1552-01-01",
+   "b": "Dmytro Vyshnevetsky tarafından örgütlendi",
+   "kalan": "m-011215"
+  },
+  {
    "kimlik": "m-025231",
    "dal": [
     "BIRLESIK16"
@@ -58727,6 +59791,16 @@
    "t": "1591-01-01",
    "b": "Muhammed Kulı, Haydarâbâd'ı kurup başkenti Golkonda'dan oraya taşıdı",
    "kalan": "m-011811"
+  },
+  {
+   "kimlik": "m-025423",
+   "dal": [
+    "HAVVA-BOSLUK-0101",
+    "DOGU-ASYA2-0101"
+   ],
+   "t": "1592-05-23",
+   "b": "Japon Hideyoshi'nin istilası (Imjin Savaşı) başladı (1598'e dek)",
+   "kalan": "m-011834"
   },
   {
    "kimlik": "m-025425",
@@ -59098,6 +60172,15 @@
    "kalan": "m-012482"
   },
   {
+   "kimlik": "m-025706",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1648-01-01",
+   "b": "Bohdan Hmelnitski ayaklanmasıyla Kazak Hetman devleti doğdu",
+   "kalan": "m-012489"
+  },
+  {
    "kimlik": "m-025710",
    "dal": [
     "BIRLESIK16"
@@ -59114,6 +60197,15 @@
    "t": "1650-01-01",
    "b": "Sanhâce imamı Nasr ed-Dîn, Benî Hassân'a karşı Tirtilla savaşında düştü.",
    "kalan": "m-012757"
+  },
+  {
+   "kimlik": "m-025746",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1654-01-18",
+   "b": "Pereyaslav Antlaşması: Hetmanlık Moskova Çarı'na bağlılık yemini etti (Nisan 1654'te Moskova'da sonuçlandı)",
+   "kalan": "m-012558"
   },
   {
    "kimlik": "m-025750",
@@ -59150,6 +60242,15 @@
    "t": "1658-01-01",
    "b": "Evrengzîb tahta çıktı, imparatorluk en geniş sınırlarına ulaştı",
    "kalan": "m-012600"
+  },
+  {
+   "kimlik": "m-025768",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1658-09-16",
+   "b": "Hadiach Antlaşması: Vyhovski Moskova ile bağı koparıp Polonya ile anlaştı (Rus Büyük Dükalığı planı, uygulanmadı)",
+   "kalan": "m-038822"
   },
   {
    "kimlik": "m-025785",
@@ -59737,6 +60838,15 @@
    "t": "1769-01-01",
    "b": "Bhaktapur Savaşı'nda Prithvi Narayan Shah zafer kazanıp Kathmandu Vadisi'nin tamamının denetimini ele geçirdi",
    "kalan": "m-013809"
+  },
+  {
+   "kimlik": "m-026404",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1775-06-16",
+   "b": "II. Katerina tarafından dağıtıldı",
+   "kalan": "m-013912"
   },
   {
    "kimlik": "m-026405",
@@ -60909,12 +62019,39 @@
    "kalan": "m-016166"
   },
   {
+   "kimlik": "m-028109",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1878-07-29",
+   "b": "Avusturya-Macaristan'ın Bosna-Hersek'i işgali başladı; Bosna Müslümanları işgale karşı koydu.",
+   "kalan": "m-016170"
+  },
+  {
+   "kimlik": "m-028110",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1878-07-29",
+   "b": "Avusturya-Macaristan Bosna'yı işgale başladı (Berlin Kongresi kararıyla); Osmanlı idaresi fiilen sona erdi",
+   "kalan": "m-016170"
+  },
+  {
    "kimlik": "m-028111",
    "dal": [
     "BIRLESIK16"
    ],
    "t": "1878-10-20",
    "b": "Avusturya-Macaristan işgali tamamlandı; Osmanlı hâkimiyet dönemi sona erdi.",
+   "kalan": "m-016177"
+  },
+  {
+   "kimlik": "m-028112",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1878-10-20",
+   "b": "Avusturya-Macaristan işgali tamamlandı",
    "kalan": "m-016177"
   },
   {
@@ -60972,6 +62109,15 @@
    "kalan": "m-028226"
   },
   {
+   "kimlik": "m-028248",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1885-09-18",
+   "b": "Filibe'de Doğu Rumeli'nin Bulgaristan Prensliği'yle birleştiği ilan edildi; Krastevich Osmanlı'dan asker istenmesine engel oldu.",
+   "kalan": "m-016335"
+  },
+  {
    "kimlik": "m-028249",
    "dal": [
     "HAVVA1850-0101"
@@ -60989,6 +62135,15 @@
    "t": "1886-01-01",
    "b": "Bunyoro ordusu Rwengabi savaşında daha büyük Buganda ordusunu yenip batı Buganda'nın bir kısmını işgal etti (Şubat 1886).",
    "neden": "kalan yok: yalnız Vikipedi; yayından çekildi, metni borçta (B-METINA-0101-01)"
+  },
+  {
+   "kimlik": "m-028278",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1887-01-01",
+   "b": "Stambolov başbakan oldu; Saksen-Coburg-Gotha'lı Ferdinand Bulgar tahtını kabul etti.",
+   "kalan": "m-016364"
   },
   {
    "kimlik": "m-028286",
@@ -61370,6 +62525,15 @@
    "kalan": "m-016825"
   },
   {
+   "kimlik": "m-028819",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1912-03-30",
+   "b": "Fes Antlaşması ile Fransız himayesine girdi",
+   "kalan": "m-016830"
+  },
+  {
    "kimlik": "m-028826",
    "dal": [
     "Y1912-0101"
@@ -61433,6 +62597,16 @@
    "kalan": "m-017134"
   },
   {
+   "kimlik": "m-028930",
+   "dal": [
+    "HAVVA-BOSLUK-0101",
+    "GIZLI-BORC-0101"
+   ],
+   "t": "1916-12-17",
+   "b": "Kaocen'in Tuareg kuvvetleri Agadez Fransız garnizonunu kuşattı; Sultan Taghama'nın yardımı olduğu bildirilir.",
+   "kalan": "m-017174"
+  },
+  {
    "kimlik": "m-028987",
    "dal": [
     "Y1912-0101"
@@ -61487,6 +62661,25 @@
    "kalan": "m-029101"
   },
   {
+   "kimlik": "m-029110",
+   "dal": [
+    "HAVVA-BOSLUK-0101",
+    "BALKAN-DOGU-0101"
+   ],
+   "t": "1919-04-19",
+   "b": "Polonya kuvvetleri Wilno'yu (Vilnius) Sovyet Rusya'dan alıp doğrudan Litvanya ordusuyla temasa geçti; 1920 sonuna kadar sürecek Polonya-Litvanya sınır çatışmalarının fiilî başlangıcı oldu (Senn 1966)",
+   "kalan": "m-017452"
+  },
+  {
+   "kimlik": "m-029130",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1919-06-28",
+   "b": "Versay Antlaşması ile bağımsızlığı uluslararası tanındı",
+   "kalan": "m-017521"
+  },
+  {
    "kimlik": "m-029142",
    "dal": [
     "BIRLESIK16"
@@ -61523,6 +62716,24 @@
    "kalan": "m-017561"
   },
   {
+   "kimlik": "m-029213",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1920-08-15",
+   "b": "Varşova Savaşı'nda Kızıl Ordu'yu durdurdu",
+   "kalan": "m-039219"
+  },
+  {
+   "kimlik": "m-029218",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1920-09-01",
+   "b": "Gouraud Büyük Lübnan Devleti'ni ilan eder (Cebel-i Lübnan + Beyrut, Trablus, Sayda, Bekaa)",
+   "kalan": "m-978402"
+  },
+  {
    "kimlik": "m-029242",
    "dal": [
     "Y1912-0101"
@@ -61550,6 +62761,15 @@
    "kalan": "m-029253"
   },
   {
+   "kimlik": "m-029277",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1921-03-18",
+   "b": "Riga Antlaşması ile Sovyetler'le sınırlar netleşti",
+   "kalan": "m-039225"
+  },
+  {
    "kimlik": "m-029284",
    "dal": [
     "KASA-SON-0101"
@@ -61566,6 +62786,15 @@
    "t": "1922-04-05",
    "b": "Süveyde'de törenle Dürzî Devleti ilan edildi; Salim el-Atraş yönetici",
    "kalan": "m-978403"
+  },
+  {
+   "kimlik": "m-029340",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1922-08-26",
+   "b": "Büyük Taarruz başladı, Yunan ordusu Dumlupınar'da bozguna uğratıldı",
+   "kalan": "m-017703"
   },
   {
    "kimlik": "m-029352",
@@ -61593,6 +62822,15 @@
    "t": "1923-02-16",
    "b": "Müttefikler Konferansı bölgeyi özerk bölge olarak Litvanya'ya devretti.",
    "kalan": "m-017735"
+  },
+  {
+   "kimlik": "m-029365",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1923-07-24",
+   "b": "Lozan Antlaşması ile bağımsızlık uluslararası tanındı",
+   "kalan": "m-017747"
   },
   {
    "kimlik": "m-029371",
@@ -61878,6 +63116,24 @@
    "t": "1944-08-20",
    "b": "Pétain, Belfort yakınında Morvillars Şatosu'nda Alman güçlerince alınıp devlet başkanlığı yetkisini fiilen kullanamaz hale geldi.",
    "kalan": "m-018350"
+  },
+  {
+   "kimlik": "m-029745",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1944-08-25",
+   "b": "Paris kurtarıldı",
+   "kalan": "m-039277"
+  },
+  {
+   "kimlik": "m-029746",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1944-08-25",
+   "b": "Özgür Fransız kuvvetleri Paris'e girdi",
+   "kalan": "m-039277"
   },
   {
    "kimlik": "m-029754",
@@ -62238,6 +63494,24 @@
    "kalan": "m-018611"
   },
   {
+   "kimlik": "m-030232",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1954-11-01",
+   "b": "Cezayir'de FLN'nin silahlı ayaklanması Cezayir Savaşı'nı başlattı",
+   "kalan": "m-039320"
+  },
+  {
+   "kimlik": "m-030288",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1956-03-20",
+   "b": "Fransa Tunus'un bağımsızlığını tanıdı (protektora sona erdi)",
+   "kalan": "m-039324"
+  },
+  {
    "kimlik": "m-030313",
    "dal": [
     "AFRIKA2-0101"
@@ -62301,6 +63575,60 @@
    "kalan": "m-232332"
   },
   {
+   "kimlik": "m-030334",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1957-03-25",
+   "b": "Roma Antlaşmaları imzalandı (AET, Euratom).",
+   "kalan": "m-018629"
+  },
+  {
+   "kimlik": "m-030335",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1957-03-25",
+   "b": "Belçika, Roma Antlaşmaları ile AET ve Euratom'un kurucu altı devletinden biri oldu.",
+   "kalan": "m-018629"
+  },
+  {
+   "kimlik": "m-030336",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1957-03-25",
+   "b": "Lüksemburg, Roma Antlaşmaları ile AET'nin kurucu altı devletinden biri oldu.",
+   "kalan": "m-018629"
+  },
+  {
+   "kimlik": "m-030337",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1957-03-25",
+   "b": "Roma Antlaşması ile AET'nin kurucusu oldu",
+   "kalan": "m-018629"
+  },
+  {
+   "kimlik": "m-030338",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1957-03-25",
+   "b": "Roma Antlaşması'yla AET'nin kurucu üyesi oldu.",
+   "kalan": "m-018629"
+  },
+  {
+   "kimlik": "m-030339",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1957-03-25",
+   "b": "Roma Antlaşması'yla Avrupa Ekonomik Topluluğu'nun kurucu üyesi oldu",
+   "kalan": "m-018629"
+  },
+  {
    "kimlik": "m-030351",
    "dal": [
     "AFRIKA1912-0101"
@@ -62326,6 +63654,15 @@
    "t": "1958-10-02",
    "b": "Gine 'hayır' oyuyla bağımsızlığını ilan etti; Birlik/Topluluktan ayrılan ilk üye oldu.",
    "kalan": "m-018639"
+  },
+  {
+   "kimlik": "m-030388",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1958-10-04",
+   "b": "V. Cumhuriyet anayasası yürürlüğe girdi (De Gaulle dönemi)",
+   "kalan": "m-039332"
   },
   {
    "kimlik": "m-030410",
@@ -62416,6 +63753,24 @@
    "t": "1961-12-19",
    "b": "Vali Vassalo e Silva teslim belgesini imzaladı; Portekiz Hindistanı'nın (Goa, Daman, Diu) varlığı sona erdi.",
    "kalan": "m-018674"
+  },
+  {
+   "kimlik": "m-030534",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1962-03-18",
+   "b": "Évian Anlaşmaları imzalandı; ateşkes 19 Mart'ta yürürlüğe girdi.",
+   "kalan": "m-039340"
+  },
+  {
+   "kimlik": "m-030535",
+   "dal": [
+    "HAVVA-BOSLUK-0101",
+    "AFRIKA1912D-0101"
+   ],
+   "t": "1962-03-18",
+   "b": "Evian Anlaşmaları Cezayir Savaşı'nı bitirdi; Cezayir 5 Temmuz 1962'de bağımsız oldu"
   },
   {
    "kimlik": "m-030557",
@@ -62893,6 +64248,15 @@
    "kalan": "m-018850"
   },
   {
+   "kimlik": "m-031622",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1992-02-07",
+   "b": "Maastricht Antlaşması imzalandı.",
+   "kalan": "m-031623"
+  },
+  {
    "kimlik": "m-031796",
    "dal": [
     "OKYANUSYA-0101"
@@ -63117,6 +64481,15 @@
    "kalan": "m-017572"
   },
   {
+   "kimlik": "m-039220",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1920-08-16",
+   "b": "Varşova Muharebesi: Polonya karşı saldırısı Kızıl Ordu'yu geri attı",
+   "kalan": "m-039219"
+  },
+  {
    "kimlik": "m-039221",
    "dal": [
     "BIRLESIK16"
@@ -63124,6 +64497,15 @@
    "t": "1920-09-01",
    "b": "General Gouraud Büyük Lübnan'ı (Grand-Liban) kurdu",
    "kalan": "m-978402"
+  },
+  {
+   "kimlik": "m-039226",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1921-03-18",
+   "b": "Riga Antlaşması Polonya-Sovyet Savaşı'nı bitirdi",
+   "kalan": "m-039225"
   },
   {
    "kimlik": "m-039257",
@@ -63268,6 +64650,15 @@
    "t": "1949-07-01",
    "b": "Güvenlik Konseyi'nin çağrısından sonra Hollanda Yogyakarta'yı cumhuriyete geri verdi",
    "kalan": "m-995320"
+  },
+  {
+   "kimlik": "m-950112",
+   "dal": [
+    "HAVVA-BOSLUK-0101"
+   ],
+   "t": "1878-08-19",
+   "b": "Saraybosna sokak çatışmalarıyla işgal edildi",
+   "kalan": "m-016173"
   }
  ]
 }

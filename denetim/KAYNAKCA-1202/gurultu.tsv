@@ -234,7 +234,7 @@ KRONOLOJI_BALKAN	1371-09-26	Çirmen (Meriç) Savaşı — Bulgar knezlikleri de 
 KRONOLOJI_BALKAN	1375-01-01	Evtimiy Tırnova Patrikliği'ne getirildi — Tırnova Edebiyat Okulu zirvede	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_BALKAN	1877-08-21	Şıpka Geçidi Savunması — Bulgar gönüllüleri ve Rus ordusu geçidi tuttu	gün kaynakta okunmadı — atlas günü teyitsiz]
 KRONOLOJI_BALKAN	1879-04-29	Aleksandr Battenberg Bulgaristan Prensi seçildi	takvim belirtilmemiş)
-KRONOLOJI_BALKAN	1887-07-07	Ferdinand Bulgaristan Prensi seçildi	gün kaynakta okunmadı — atlas günü teyitsiz]
+KRONOLOJI_BALKAN	1887-07-07	Ferdinand Bulgaristan Prensi seçildi	«Stambolov became prime minister in 1887»
 KRONOLOJI_BALKAN	1888-10-01	Sofya Yüksek Okulu kuruldu — Bulgaristan'ın ilk üniversitesi	madde 1888-10-01 [tarih çelişkili]
 KRONOLOJI_BALKAN	1913-07-22	Edirne Osmanlı tarafından geri alındı	sayfa yazılı değildi, yeniden okunmadı)
 KRONOLOJI_BALKAN	1377-01-01	Tvrtko I'in taç giymesi — Bosna Krallığı'nın ilanı	gün akademik kaynaklarda tartışmalı (Ekim 1377 civarı öne sürülüyor ama kesin gün birincil doğrulanamadı).
@@ -395,6 +395,8 @@ KRONOLOJI_BOSLUK1219_D	1707-04-25	Almansa Muharebesi: Berwick Müttefik ordusunu
 KRONOLOJI_BOSLUK1219_D	1863-11-18	IX. Christian Kasım Anayasası'nı imzaladı	«the death of King Frederick VII. on the 15th of November 1863» (AÇILDI)
 KRONOLOJI_BOSLUK1219_D	1886-10-07	Kölelik Küba'da kesin olarak kaldırıldı	kesin kaldırma 1886) (AÇILDI)
 KRONOLOJI_BOSLUK1219_E	0268-01-01	Cezîme el-Ebraş Tedmür Kraliçesi Zenobia tarafından öldürüldü; Tenûh yurdu Lahmîler'e geçti	'TENÛH' md., E. Azizova, c. 40, s. 468-469 (AÇILDI) — 'Cezîme'nin Zenobia tarafından öldürülmesinden sonra ... Lahmîler'
+KRONOLOJI_CIN	1368-09-14	Ming orduları Pekin'i aldı, Yuan sarayı kuzeye çekildi	«庚午，徐達入元都，封府庫圖籍，守宮門，禁士卒侵暴» (Jülyen 14 Eylül 1368)
+KRONOLOJI_CIN	1368-09-14	Ming orduları Pekin'i aldı, Yuan sarayı kuzeye çekildi	doğrudan görülmedi): «Toghon Temür, retired from Beijing and returned to Mongolia with his army»
 KRONOLOJI_CIN	1402-07-13	Jingnan seferi bitti — Zhu Di Nanjing'e girdi	açıldı, okundu): 建文四年六月 «乙丑…至金川門，穀王橞、李景隆等開門納王，都城遂陷» → 乙丑 = Jülyen 1402-07-13
 KRONOLOJI_CIN	1402-07-17	Zhu Di Yongle unvanıyla tahta çıktı	açıldı, okundu): 建文四年六月 «己巳…詣奉天殿即皇帝位» → 己巳 = Jülyen 1402-07-17
 KRONOLOJI_CIN	1449-09-01	Tumu Muharebesi: Oyratlar Ming imparatorunu esir aldı	01.01.2027 okundu): «In 1449 Esen Taishi entered China with 20,000 cavalry … the emperor was taken prisoner»
@@ -875,10 +877,9 @@ KRONOLOJI_COK_FRANSA_C	1954-07-20	Cenevre Antlaşması: Hindiçini Savaşı sona
 KRONOLOJI_COK_FRANSA_C	1954-07-20	Cenevre Antlaşması: Hindiçini Savaşı sona erdi, Vietnam ikiye bölündü	okundu): «Geneva Accords of 20 July 1954»
 KRONOLOJI_COK_FRANSA_C	1954-11-01	FLN «Cezayir Halkına Çağrı»: silahlı mücadele başladı	birincil metin neşri
 KRONOLOJI_COK_FRANSA_C	1954-11-01	FLN «Cezayir Halkına Çağrı»: silahlı mücadele başladı	okundu), «Appel au peuple algérien du 1er novembre 1954»
+KRONOLOJI_COK_FRANSA_C	1954-11-01	FLN «Cezayir Halkına Çağrı»: silahlı mücadele başladı	doğrudan sayfa doğrulanmadı)
 KRONOLOJI_COK_FRANSA_C	1955-11-16	V. Muhammed Fas tahtına döndü	birincil metin neşri
 KRONOLOJI_COK_FRANSA_C	1955-11-16	V. Muhammed Fas tahtına döndü	okundu), «Indépendance du Maroc, 1956»
-KRONOLOJI_COK_FRANSA_C	1956-03-20	Tunus'un bağımsızlığı: Paris protokolü	birincil metin neşri
-KRONOLOJI_COK_FRANSA_C	1956-03-20	Tunus'un bağımsızlığı: Paris protokolü	okundu), «Indépendance de la Tunisie»
 KRONOLOJI_COK_FRANSA_C	1957-07-25	Tunus'ta monarşi kaldırıldı, cumhuriyet ilan edildi	birincil metin neşri
 KRONOLOJI_COK_FRANSA_C	1957-07-25	Tunus'ta monarşi kaldırıldı, cumhuriyet ilan edildi	okundu), «Indépendance de la Tunisie»: 25 Temmuz 1957
 KRONOLOJI_COK_FRANSA_C	1958-05-13	Cezayir'de 13 Mayıs krizi: Kurtuluş Komitesi kuruldu	ansiklopedi, destek düzeyi
@@ -1060,7 +1061,6 @@ KRONOLOJI_COK_HOLLANDA	1831-08-02	On Gün Seferi — Hollanda Belçika'ya girdi	
 KRONOLOJI_COK_HOLLANDA	1914-10-16	Yser Muharebesi başladı — Belçika'nın son köşesi	ikincil
 KRONOLOJI_COK_HOLLANDA	1915-04-22	İkinci Ypres Muharebesi — ilk geniş gaz saldırısı	ikincil
 KRONOLOJI_COK_HOLLANDA	1951-04-18	Paris Antlaşması: Avrupa Kömür ve Çelik Topluluğu	ikincil
-KRONOLOJI_COK_HOLLANDA	1957-03-25	Roma Antlaşması: Avrupa Ekonomik Topluluğu	ikincil
 KRONOLOJI_COK_INCE_ANADOLU_IRAN	1379-01-01	Tâceddin Bey Niksar'da Kadı Burhâneddin ile Eretna kuvvetlerini bozdu, Eretna'ya vergiyi kesip bağımsızlaştı	781'den (1379) itibaren de bağımsız hareket etmeye başladı')
 KRONOLOJI_COK_INCE_ANADOLU_IRAN	1380-04-07	Mar'aşîler Mîrândeşt'te Rüstemdâr Meliki Kubâd'ı yendi	ertesi yıl Lekter'de yapılan, Melik Kubâd'ın öldürüldüğü ikinci savaşta Rüstemdâr ordusunu tamamen dağıttılar')
 KRONOLOJI_COK_INCE_ANADOLU_IRAN	1385-02-12	Seyyid Kemâleddin Esterâbâd'da Timur'a itaat etti	arkasından da onun adına sikke bastırdı (Hâfız-ı Ebrû, II, 628)')
@@ -1081,6 +1081,8 @@ KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti, krallık Ja
 KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti, krallık Japonya'ya ve Çin'e birden bağlandı	01.01.2027 okundu): «与論，沖之永良部（おきのえらぶ），徳之島，奄美大島，喜界の5島を琉球の版図から割譲させた»
 KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti, krallık Japonya'ya ve Çin'e birden bağlandı	kotobank.jp/word/琉球征服 (改訂新版 世界大百科事典) (01.01.2027 okundu): «09年3月樺山久高を大将に3000余を出兵。4月1日尚寧が降伏，同4日首里城を開城した»
 KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti, krallık Japonya'ya ve Çin'e birden bağlandı	01.01.2027): 慶長14年4月1日 = 1609-05-04
+KRONOLOJI_COK_INCE_GD_ASYA	1787-01-01	Banjar Sultanı VOC ile antlaşma yaptı — sultanlık Hollanda'ya vasal oldu	«withdrawal from Banjermasin in 1797»
+KRONOLOJI_COK_INCE_GD_ASYA	1787-01-01	Banjar Sultanı VOC ile antlaşma yaptı — sultanlık Hollanda'ya vasal oldu	«The establishment of Dutch sovereignty over Banjermasin in January 1817»
 KRONOLOJI_COK_INCE_GD_ASYA	1942-03-09	Hollanda Doğu Hint Adaları Japonya'ya teslim oldu	01.01.2027 okundu): «On March 9, 1942, the Netherlands Indies government surrendered»
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1576-08-01	Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması	beş adamın kaybı
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1576-08-01	Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması	yakalanan İnuk'un Londra'da ölümü
@@ -1572,8 +1574,8 @@ KRONOLOJI_COK_SAFRIKA_DENETIM_1029	1902-05-31	Vereeniging Barış Antlaşması: 
 KRONOLOJI_COK_SAFRIKA_DENETIM_1029	1952-10-20	Kenya'da Mau Mau isyanı üzerine olağanüstü hâl ilan edildi	belge 24 Ekim 1952 tarihli
 KRONOLOJI_COK_SENKRON_0930	1526-08-29	Mohaç Meydan Savaşı: II. Lajos öldü, Macar ve Bohemya tahtları boş kaldı	bu tarih savaşın çarşamba günü yapılması sebebiyle 29 Ağustos’a denk düşer)"
 KRONOLOJI_COK_SENKRON_0930	1526-08-29	Mohaç Meydan Savaşı: II. Lajos öldü, Macar ve Bohemya tahtları boş kaldı	"II. Layoş’un ölümü, ... Arşidük Ferdinand’ın akrabalık bağı dolayısıyla Macar tahtı verasetinde hak iddiasına"
-KRONOLOJI_COK_SENKRON_0930	1878-07-13	Berlin Antlaşması: Romanya bağımsız, Kuzey Dobruca Romanya'ya; Bulgaristan Prensliği kurulur	birleşen kayıttan)
-KRONOLOJI_COK_SENKRON_0930	1878-07-13	Berlin Antlaşması: Romanya bağımsız, Kuzey Dobruca Romanya'ya; Bulgaristan Prensliği kurulur	birleşen kayıttan, 19.12.2026 okundu)
+KRONOLOJI_COK_SENKRON_0930	1878-07-13	Berlin Antlaşması: Romanya bağımsız, Kuzey Dobruca Romanya'ya; Bulgaristan Prensliği kuruldu	birleşen kayıttan)
+KRONOLOJI_COK_SENKRON_0930	1878-07-13	Berlin Antlaşması: Romanya bağımsız, Kuzey Dobruca Romanya'ya; Bulgaristan Prensliği kuruldu	19.12.2026 okundu)
 KRONOLOJI_COK_SENKRON_0930	1921-11-02	Hâil İbn Suûd'a teslim olur: Şammar (Reşîdî) emirliği sona erer	gün: Madawi Al-Rasheed, A History of Saudi Arabia (Cambridge 2002)
 KRONOLOJI_COK_SENKRON_0930	1918-11-11	Polonya Cumhuriyeti bağımsızlığını kazanır: Alman işgal idaresi çöker	yalnız askerî yetki 11 Kasım teyitli, sivil yetki devri 14 Kasım)
 KRONOLOJI_COK_SENKRON_0930	1918-11-11	Polonya Cumhuriyeti bağımsızlığını kazanır: Alman işgal idaresi çöker	hr: ilk hükûmet 7 Kasım Lublin
@@ -1583,9 +1585,8 @@ KRONOLOJI_COK_TUNUS	1543-01-01	Mevlây Hasan tahttan uzaklaştırıldı, yerine 
 KRONOLOJI_COK_TUNUS	1554-01-01	İspanyollar Mehdiye'yi tahkimatını yıkıp Osmanlılara bıraktı	metin okundu)
 KRONOLOJI_COK_TUNUS	1631-01-01	Murad Bey paşalıkla beylerbeyi oldu — Murâdîler dönemi başladı	yerine oğlu Hammûde Bey Tunus mirlivâlığına getirildi."
 KRONOLOJI_COK_UKRAYNA	1648-01-01	Hmelnitski ayaklanması — Kazak Hetmanlığı doğdu	«Hetman state»
-KRONOLOJI_COK_UKRAYNA	1654-01-01	Pereyaslav — Hetmanlık Moskova çarının himayesine girdi	«Hetman state»
+KRONOLOJI_COK_UKRAYNA	1648-01-01	Hmelnitski ayaklanması — Kazak Hetmanlığı doğdu	gün yok)
 KRONOLOJI_COK_UKRAYNA	1700-07-03	İstanbul Antlaşması — Hetmanlık Tatar akınlarından korundu	«Hetman state» (1700)
-KRONOLOJI_COK_UKRAYNA	1764-01-01	Hatmanlık kaldırıldı — yerine Küçük Rusya Kolejyumu	1782)
 KRONOLOJI_COK_UKRAYNA	1917-11-20	Merkezî Rada Ukrayna Halk Cumhuriyeti'ni ilan etti	25 Ocak 1918)
 KRONOLOJI_COK_UKRAYNA	1918-04-29	Skoropadski darbesi — Hetmanlık yeniden kuruldu (Ukrayna Devleti)	«Ukrainian National Republic»
 KRONOLOJI_COK_VENEDIK	1311-01-01	Pag halkı Venedik Cumhuriyeti'nin hâkimiyetini gönüllü tanıdı	1244: «kralj Bela IV. dodijelio status slobodnoga kraljevskoga grada»
@@ -2410,7 +2411,7 @@ KRONOLOJI_JAPONYA	1543-09-23	Portekizliler Tanegaşima'ya ulaşıp ateşli silah
 KRONOLOJI_JAPONYA	1543-09-23	Portekizliler Tanegaşima'ya ulaşıp ateşli silahı Japonya'ya tanıttı	gün teyitsiz]
 KRONOLOJI_JAPONYA	1543-09-23	Portekizliler Tanegaşima'ya ulaşıp ateşli silahı Japonya'ya tanıttı	30.12.2026: Kotobank «鉄砲伝来» (1543), «種子島時尭» (8. ayda varış) okundu
 KRONOLOJI_JAPONYA	1543-09-23	Portekizliler Tanegaşima'ya ulaşıp ateşli silahı Japonya'ya tanıttı	ayın 25'i (『鉄炮記』) metinde okunmadı.
-KRONOLOJI_JAPONYA	1592-05-23	Hideyoshi Kore'yi işgal etti — Ming müdahale etti (Imjin Savaşı)	madde 23 Mayıs [tarih çelişkili]
+KRONOLOJI_JAPONYA	1592-05-23	Hideyoshi Kore'yi işgal etti — Ming müdahale etti (Imjin Savaşı)	kotobank.jp/word/文禄慶長の役 (改訂新版 世界大百科事典): «1592年4月，日本軍は釜山に上陸し壬辰倭乱（文禄の役）が始まる»
 KRONOLOJI_JAPONYA	1614-01-28	Tokugawa şogunluğu Hıristiyanlığı tamamen yasakladı	madde 28 Ocak. NDL Nichiran çizelgesi: 1613 ülke çapında yasak [tarih çelişkili]
 KRONOLOJI_JAPONYA	1615-06-04	Osaka Kalesi düştü, Toyotomi hanesi tükendi	01.01.2027): 慶長20年5月8日 = 1615-06-04
 KRONOLOJI_JAPONYA	1635-08-03	Sankin-kōtai (dönüşümlü ikamet) sistemi resmileştirildi	madde 1635 [tarih çelişkili]
@@ -2616,6 +2617,11 @@ KRONOLOJI_OZBEK	1842-05-01	Muhammed Ali Han'ın Buhara Emiri tarafından idamı	
 KRONOLOJI_OZBEK	1569-01-01	Osmanlı'nın Astrahan/Don-Volga seferi	maddeye özel kaynak yazılmadı
 KRONOLOJI_POLONYA	1241-04-09	Legnica (Liegnitz) Muharebesi — Moğollar Batılı ordu karşısında üstün geldi	aynı sayfa: Hungary lay open to conquest... the death of Ogotai Khan in December 1241... returned to Karakorum
 KRONOLOJI_POLONYA	1649-08-18	Zboriv Antlaşması — Hmelnitski ile Lehistan; Kazak Hetmanlığı'nın sınırı çizildi	aynı ansiklopedide 'Cossack-Polish War' maddesi anlaşmayı 28 Ağustos olarak verir
+KRONOLOJI_POLONYA	1920-08-16	Varşova Muharebesi — Piłsudski Wieprz'den karşı saldırıya geçti, Kızıl Ordu bozuldu	okundu): "the Battle of Warsaw and Wieprz counteroffensive took place on 16 August"
+KRONOLOJI_POLONYA	1920-08-16	Varşova Muharebesi — Piłsudski Wieprz'den karşı saldırıya geçti, Kızıl Ordu bozuldu	gün yok) [olay teyitli
+KRONOLOJI_POLONYA	1920-08-16	Varşova Muharebesi — Piłsudski Wieprz'den karşı saldırıya geçti, Kızıl Ordu bozuldu	tarih teyitsiz]
+KRONOLOJI_POLONYA	1921-03-18	Riga Barışı — Polonya, Sovyet Rusya ve Sovyet Ukrayna savaşı sona erdirdi, doğu sınırı çizildi	sınırı belirledi, Ukraynalı ve Belaruslular Polonya ile Sovyet Rusya arasında bölüştürüldü
+KRONOLOJI_POLONYA	1945-08-16	Polonya ile SSCB sınır antlaşmasını imzaladı: doğu topraklar Sovyetlere geçti	md. 1 «linii Curzona»
 KRONOLOJI_POLONYA	1989-04-05	Yuvarlak Masa Anlaşması — Dayanışma yasallaştı, kısmen serbest seçim ve Senato geri geldi	polishfreedom.pl, 'Round Table Agreement' (polishfreedom.pl/en/round-table-agreement/index.htm): "The actual round-table
 KRONOLOJI_POLONYA	1989-06-04	Polonya'da yarı serbest seçim — Dayanışma Sejm'de açık bütün sandalyeleri kazandı	polishfreedom.pl: "A crushing victory of the opposition in the election of 4 June 1989"
 KRONOLOJI_POLONYA	1989-06-04	Polonya'da yarı serbest seçim — Dayanışma Sejm'de açık bütün sandalyeleri kazandı	historycentral.com: "first semi-free elections to be held in Poland on June 4, 1989"
@@ -2774,8 +2780,6 @@ KRONOLOJI_RUSYA_SSCB	1919-03-02	Komünist Enternasyonal (Komintern) Moskova'da k
 KRONOLOJI_RUSYA_SSCB	1920-04-25	Polonya-Sovyet Savaşı: Polonya ordusu Kiev taarruzuna geçti	okundu): "the Polish Kiev offensive began on 25 April 1920, Kiev was captured on 7 May"
 KRONOLOJI_RUSYA_SSCB	1920-04-28	Kızıl Ordu Bakü'ye girdi, Azerbaycan Sovyet Cumhuriyeti kuruldu	sayfa 403, açılamadı) | Azerbaijan's lost statehood: the Post-1980s historiography of occupation (cyberleninka.ru/articl
 KRONOLOJI_RUSYA_SSCB	1920-04-28	Kızıl Ordu Bakü'ye girdi, Azerbaycan Sovyet Cumhuriyeti kuruldu	zırhlı tren baskını 27-28 Nisan 1920
-KRONOLOJI_RUSYA_SSCB	1920-08-16	Varşova Muharebesi: Polonya karşı saldırısı Kızıl Ordu'yu geri attı	okundu): "the Battle of Warsaw and Wieprz counteroffensive took place on 16 August"
-KRONOLOJI_RUSYA_SSCB	1921-03-18	Riga Antlaşması Polonya-Sovyet Savaşı'nı bitirdi	sınırı belirledi, Ukraynalı ve Belaruslular Polonya ile Sovyet Rusya arasında bölüştürüldü
 KRONOLOJI_RUSYA_SSCB	1922-10-25	Uzak Doğu Cumhuriyeti Halk Devrim Ordusu Vladivostok'u aldı, Rus İç Savaşı fiilen sona erdi	okundu): ele geçirme 25 Ekim 1922
 KRONOLOJI_RUSYA_SSCB	1922-10-25	Uzak Doğu Cumhuriyeti Halk Devrim Ordusu Vladivostok'u aldı, Rus İç Savaşı fiilen sona erdi	okundu): Vladivostok Konsolos Yardımcısı telgrafı, Japon son nakliyesi 'dün öğleden sonra' ayrıldı, 'triumphal entry of 
 KRONOLOJI_RUSYA_SSCB	1924-10-14	Orta Asya'da ulusal sınırlandırma: VTsIK Özbek ve Türkmen ayrı cumhuriyetlerinin kurulmasını onayladı	okundu)
@@ -2848,8 +2852,8 @@ KRONOLOJI_SINIR_AFRIKA	1684-01-01	Changamire Dombo'nun Rozvi devleti kuruldu —
 KRONOLOJI_SINIR_AFRIKA	1840-01-01	Mzilikazi'nin Ndebele (Matabele) devleti Zimbabve platosuna yerleşti — Rozvi hâkimiyeti sona erdi	sayfa.py oku ham, 5 Kasım 2026): «Bundan daha etkilisi Ndebele Devleti’ni kuran Mzilikazi güçlerinin istilâsıdır. Bölge 
 KRONOLOJI_SINIR_AFRIKA	1840-01-01	Mzilikazi'nin Ndebele (Matabele) devleti Zimbabve platosuna yerleşti — Rozvi hâkimiyeti sona erdi	«Zimbabve tarihinde etkili olan ikinci Bantu göçü 1830’larda bu defa güneyden geldi.»
 KRONOLOJI_SINIR_AFRIKA	1910-06-16	Lado Enklavı Belçika Kongosu'ndan Sudan Hükûmeti'ne devredildi; Mongalla vilayetine bağlandı	aynı cevap: HC Written Answers 26 Feb 1912 vol 34 c1154W (Sir E. Grey).
-KRONOLOJI_SINIR_AFRIKA	1919-09-12	Fransız-İtalyan düzenlemesi: Libya'nın Gadames'ten Tummo'ya batı sınırı çizildi, Fransa İtalya'ya toprak bıraktı	this arrangement also delimited French and Italian territories from Ghudamis southward to Tummo»
-KRONOLOJI_SINIR_AFRIKA	1919-09-12	Fransız-İtalyan düzenlemesi: Libya'nın Gadames'ten Tummo'ya batı sınırı çizildi, Fransa İtalya'ya toprak bıraktı	aynı seri No. 2, «Libya – Niger Boundary»: «Italian Arrangement of September 12, 1919».
+KRONOLOJI_SINIR_AFRIKA	1919-09-12	Fransız-İtalyan düzenlemesi: Libya'nın Gadames'ten Tummo'ya batı sınırı çizildi	this arrangement also delimited French and Italian territories from Ghudamis southward to Tummo»
+KRONOLOJI_SINIR_AFRIKA	1919-09-12	Fransız-İtalyan düzenlemesi: Libya'nın Gadames'ten Tummo'ya batı sınırı çizildi	aynı seri No. 2, «Libya – Niger Boundary»: «Italian Arrangement of September 12, 1919».
 KRONOLOJI_SINIR_AFRIKA	1976-02-26	İspanya Batı Sahra'daki varlığını kesin olarak sona erdirdi (Madrid Bildirgesi md. 2)	son gün 28 Şubat 1976.
 KRONOLOJI_SINIR_AFRIKA	1889-05-02	Vuçale (Uccialli) Antlaşması: Asmara, Halai ve Soganeiti İtalyan sınırı içinde kaldı	imza «corresponding to the 2nd May, 1889»
 KRONOLOJI_SINIR_AFRIKA	1912-01-01	Portekiz, Ovambo krallıklarından Evale'yi ele geçirdi	danışman P. Hayes), s. 18-19 (Hayes, JSAS 1993, s. 90'a atıfla
@@ -3140,6 +3144,8 @@ KRONOLOJI_SINIR_ASYA	1552-01-01	Hasanüddin Demak'tan ayrıldı, Bentem bağıms
 KRONOLOJI_SINIR_ASYA	1555-01-01	Bayinnaung Ava'yı Şan beylerinden alarak Yukarı Birmanya'yı Toungoo'ya bağladı	«In 1555 Bayinnaung advanced on Ava» (okundu)
 KRONOLOJI_SINIR_ASYA	1859-04-20	Lizbon Antlaşması: Timor’da Hollanda–Portekiz sınırı	gün: Marques dos Santos, O sistema jurídico de Timor-Leste (FD-ULisboa
 KRONOLOJI_SINIR_ASYA	1864-06-16	Rus ordusu Evliya-Ata'yı hücumla aldı — kale Hokand Hanlığı'ndan çıktı	içindekiler)
+KRONOLOJI_SINIR_ASYA	1916-08-17	Timor sınırını düzenleyen protokol — Maucatar ve Noemuti değişimi	«agreed to grant Portugal the Dutch enclave of Maucatar … and to the Netherlands the Portuguese enclave of Noimuti»
+KRONOLOJI_SINIR_ASYA	1916-08-17	Timor sınırını düzenleyen protokol — Maucatar ve Noemuti değişimi	17 Ağustos 1916 protokolü ve fiilî değişim: N. Deeley, The International Boundaries of East Timor (IBRU 2001) ve S. Farr
 KRONOLOJI_SINIR_ASYA	1920-07-03	Japonya kuzey Sahalin'i işgal edeceğini ilan etti	kotobank.jp/word/尼港事件 (改訂新版 世界大百科事典
 KRONOLOJI_SINIR_ASYA	1920-07-03	Japonya kuzey Sahalin'i işgal edeceğini ilan etti	01.01.2027 okundu): «日本政府は7月3日，同事件の解決の保障として北樺太の占領を宣言し同地への出兵が行われた»
 KRONOLOJI_SINIR_ASYA	1675-01-01	Şivâcî Kolhapûr'u (ve Ponda'yı) Bîcâpûr'dan alıp Maratha egemenliğine kattı	«Bahlol Khan … (in June 1673) took post at Kolhapur»
@@ -3601,6 +3607,7 @@ KRONOLOJI_SINIR_CIN_MS317	1382-01-02	Fu Youde Baishi Nehri'nde Yuan ordusunu boz
 KRONOLOJI_SINIR_CIN_MS317	1618-05-09	Nurhaci Fushun'u aldı	koordinat: Fushun (standart coğrafî değer)
 KRONOLOJI_SINIR_CIN_MS317	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	koordinat: Kaiyuan (Liaoning
 KRONOLOJI_SINIR_CIN_MS317	1619-07-26	Mançular Kaiyuan'ı aldı, Ma Lin savaşta öldü	standart coğrafî değer)
+KRONOLOJI_SINIR_CIN_MS317	1619-09-03	Nurhaci Tieling'i aldı	aynı eser, Li Ch'eng-liang maddesi: Tieling'e «the onslaught of Nurhaci»
 KRONOLOJI_SINIR_CIN_MS317	1369-05-12	Xu Da Qinzhou'yu (Tianshui) aldı	01.01.2027 okundu): «大将军徐达师至秦州马跑泉元守将吕德张义等遁去»
 KRONOLOJI_SINIR_CIN_MS317	1370-06-17	Hanzhong savaşmadan Ming'e geçti	01.01.2027 okundu): «合兵攻興元。興元守將劉思中、知院金慶祥迎降»
 KRONOLOJI_SINIR_CIN_MS317	1371-05-18	Fu Youde kuzeyden Sichuan'a girdi, Mianzhou'yu (Mianyang) aldı	01.01.2027 okundu): «夏四月丙戌，傅友德克階州，文、隆、綿三州相繼下»
@@ -4083,12 +4090,17 @@ KRONOLOJI_SINIR_HALEF_1923_2000	1938-10-01	Münih Antlaşması: Südet bölgesi 
 KRONOLOJI_SINIR_HALEF_1923_2000	1938-10-01	Münih Antlaşması: Südet bölgesi Almanya'ya geçti — Alman işgali 1-10 Ekim 1938 (Broumov, Jeseník)	'…be occupied by German troops by the 10th of October'
 KRONOLOJI_SINIR_HALEF_1923_2000	1938-11-02	Birinci Viyana Hakemliği ile Ungvár (Uzhhorod) ve Munkács (Mukacheve) çevreleri Çekoslovakya'dan Macaristan'a verildi	atı
 KRONOLOJI_SINIR_HALEF_1923_2000	1939-03-14	Slovak Meclisi bağımsızlığı ilan etti; Slovakya Çekoslovakya'dan ayrıldı (Bratislava, Nitra, Trenčín, Levice vd.)	slovensko.sk, Levice yerleşim sayfası
+KRONOLOJI_SINIR_HALEF_1923_2000	1939-09-17	Kızıl Ordu Polonya'ya girdi; Lvov, Brest-Litovsk, Grodno, Pinsk, Rivne dahil doğu Polonya Sovyet denetimine geçti	doğrudan görülmedi)
+KRONOLOJI_SINIR_HALEF_1923_2000	1939-10-12	Hitler'in kararnamesiyle işgal altındaki Polonya'da Genel Hükûmet kuruldu (Varşova, Lublin, Radom, Kielce, Częstochowa)	«came into force on 26 October 1939»
 KRONOLOJI_SINIR_HALEF_1923_2000	1940-06-28	SSCB ültimatomu üzerine Romanya Besarabya ve Kuzey Bukovina'yı bıraktı (Akkirman, Çernovitz, Hotin, Bender, İsmail vd.)	okundu)
 KRONOLOJI_SINIR_HALEF_1923_2000	1940-09-07	Craiova Antlaşması ile Romanya Güney Dobruca'yı (Silistre, Hacıoğlupazarcığı) Bulgaristan'a devretti	önceki kaynak: https://iris.uniroma3.it/handle/11590/153733
 KRONOLOJI_SINIR_HALEF_1923_2000	1943-11-22	Lubnan Fransiz mandasindan bagimsizligini kazandi (Trablusşam, Sayda, Ba'lebek, Sur)	birincil metin neşri
 KRONOLOJI_SINIR_HALEF_1923_2000	1943-11-22	Lubnan Fransiz mandasindan bagimsizligini kazandi (Trablusşam, Sayda, Ba'lebek, Sur)	okundu), «Constitution Libanaise»: «22 novembre 1943 — Indépendance effective
 KRONOLOJI_SINIR_HALEF_1923_2000	1943-11-22	Lubnan Fransiz mandasindan bagimsizligini kazandi (Trablusşam, Sayda, Ba'lebek, Sur)	les troupes françaises évacuent le territoire en 1946»
 KRONOLOJI_SINIR_HALEF_1923_2000	1944-03-29	Kızıl Ordu Çernovitz'i geri aldı — Kuzey Bukovina ve Kuzey Besarabya Sovyet idaresine döndü	«Khotyn»: 'In April 1944 it was incorporated into the Ukrainian SSR'
+KRONOLOJI_SINIR_HALEF_1923_2000	1956-03-20	Tunus'un bağımsızlığı: Paris protokolü	birincil metin neşri
+KRONOLOJI_SINIR_HALEF_1923_2000	1956-03-20	Tunus'un bağımsızlığı: Paris protokolü	okundu), «Indépendance de la Tunisie»
+KRONOLOJI_SINIR_HALEF_1923_2000	1945-03-30	Danzig Polonya idaresine geçti: Gdansk Voyvodalığı kuruldu	yayım ve yürürlük 7 Nisan 1945
 KRONOLOJI_SINIR_HALEF_1923_2000	1945-06-29	Sovyetler Birliği-Çekoslovakya antlaşmasıyla Karpat Ukraynası (Ungvar, Munkács) SSCB'ye devredildi	okundu): antlaşma 'signed in Moscow on June 29, 1945'
 KRONOLOJI_SINIR_HALEF_1923_2000	1945-06-29	Sovyetler Birliği-Çekoslovakya antlaşmasıyla Karpat Ukraynası (Ungvar, Munkács) SSCB'ye devredildi	metin British and Foreign State Papers cxlv s.1096
 KRONOLOJI_SINIR_HALEF_1923_2000	1945-06-29	Sovyetler Birliği-Çekoslovakya antlaşmasıyla Karpat Ukraynası (Ungvar, Munkács) SSCB'ye devredildi	okundu): "Czechoslovakia ceded former Subcarpathian Ruthenia to the USSR in a treaty signed on 29 June 1945"
@@ -4228,10 +4240,20 @@ KRONOLOJI_SINIR_KOMSU	1743-01-01	Hacı Çelebi Nâdir Şah’a karşı Şeki Han
 KRONOLOJI_SINIR_KOMSU	1736-03-08	Talış Hanlığı kuruldu: Nâdir Şah Seyyid Abbas’ı Talış hanı ilan etti	1747’den sonraki on bir mahalle arasında Astara
 KRONOLOJI_SINIR_KOMSU	1747-06-20	Revan Hanlığı müstakil hâle geldi	1747'de öldürülünce Mîr Mehdî müstakil bir Revan Hanlığı oluşturdu')
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1918-12-14	Direktuvar Kiev'i aldı: Hetman rejimi çöktü, UNR yeniden	'Directory of the Ukrainian National Republic'
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1941-06-27	Alman ordusu Volhinya ve Polesya'yı aldı: Lutsk, Kovel, Rivne, Volodymyr, Pinsk	«fell to the Germans on June 27»
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1941-06-27	Alman ordusu Volhinya ve Polesya'yı aldı: Lutsk, Kovel, Rivne, Volodymyr, Pinsk	«June 28, 1941»
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1941-06-27	Alman ordusu Volhinya ve Polesya'yı aldı: Lutsk, Kovel, Rivne, Volodymyr, Pinsk	«June 29»
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1941-06-27	Alman ordusu Volhinya ve Polesya'yı aldı: Lutsk, Kovel, Rivne, Volodymyr, Pinsk	«Pinsk fell to the Germans on July 4, 1941»
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1944-07-06	Sovyet ordusu Kovel'e (6 Temmuz) ve Volodymyr'e (22 Temmuz) girdi	«freed from the Germans on July 22, 1944»
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1944-07-06	Sovyet ordusu Kovel'e (6 Temmuz) ve Volodymyr'e (22 Temmuz) girdi	«On July 21, 1944, when Soviet forces definitively entered the city»
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1919-04-29	Polonya ordusu Grodno'yu tümüyle aldı	«27 kwietnia w Grodnie pojawiły się oddziały polskie, które rozbroiły białoruskich huzarów… 29 kwietnia 1919 r. Wojsko P
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1920-07-28	Kızıl Ordu Białystok'u (28 Temmuz) ve Brest-Litovsk'u (1 Ağustos) aldı	«1 sierpnia ➜ … do Brześcia nad Bugiem»
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1920-07-28	Kızıl Ordu Białystok'u (28 Temmuz) ve Brest-Litovsk'u (1 Ağustos) aldı	«19 sierpnia ➜ Wojsko Polskie wkroczyło do Brześcia»
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1920-07-28	Kızıl Ordu Białystok'u (28 Temmuz) ve Brest-Litovsk'u (1 Ağustos) aldı	«22–24 sierpnia ➜ … do Łomży i Białegostoku»
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1918-11-28	Hetman karşıtı ayaklanma: Direktuvar birlikleri Poltava'ya girdi	«Вранці 28 листопада до Полтави прибули козаки 2-го полку Запорізької дивізії»
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1919-01-12	Bogun alayı Çernigov'u aldı	«Надвечір 12 січня населення міста зібралося на мітинг»
-KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1920-10-12	Żeligowski Vilnius'u aldı: Orta Litvanya Cumhuriyeti ilan edildi	dzieje.pl (PAP/Polsk. Ak. portalı) '95 lat temu gen. Lucjan Żeligowski zajął Wilno'
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1920-10-12	Żeligowski Vilnius'ta Orta Litvanya'nın kuruluşunu ilan etti	dzieje.pl (PAP/Polsk. Ak. portalı) '95 lat temu gen. Lucjan Żeligowski zajął Wilno'
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1941-06-24	Alman birlikleri Vilnius'a girdi	«On September 6, 1941, the remaining Jews were herded into two ghettos»
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1941-12-25	Japon kuvvetleri Hong Kong'u aldı	'On August 30, Rear Admiral Sir Cecil Harcourt arrived' (1945)
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1945-08-30	İngiliz donanması Hong Kong'a döndü; Japon işgali sona erdi	'On August 30, Rear Admiral Sir Cecil Harcourt arrived' (1945)
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1920-04-22	Japon kuvvetleri Aleksandrovsk'a çıktı (Kuzey Sahalin işgalinin başlangıcı)	14.5.1925 Japon karargâhının bayrağı indirildi
@@ -4241,9 +4263,13 @@ KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1362-01-01	Kiev Litvanya'ya geçti: Gedimi
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1471-01-01	Kiev Knezliği kaldırıldı, Kiev Voyvodalığı kuruldu	'Semen Olelkovych'
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1471-01-01	Kiev Knezliği kaldırıldı, Kiev Voyvodalığı kuruldu	'Kyiv voivodeship'
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1699-01-26	Karlofça Antlaşması: Kamaniçe, Bar (Podolya) ve Sağ Yaka Ukrayna Lehistan'a döndü	başlık/gövde düzeltmesi
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1764-11-21	Hetman makamı kaldırıldı: Çernigov, Baturin, Poltava, Lubnı, Novgorod-Seversk Rus idaresinde	1782)
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1772-08-05	Birinci Taksim: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı (Elbląg), Rusya Beyaz Rusya'yı aldı	dzieje.pl https://dzieje.pl/node/10678
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1772-08-05	Birinci Taksim: Avusturya Galiçya'yı (Lvov, Haliç, Yazlofça), Prusya Kraliyet Prusyası'nı (Elbląg), Rusya Beyaz Rusya'yı aldı	gün doğrulanmadı
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1795-10-24	Üçüncü Taksim: Lehistan-Litvanya Birliği ortadan kalktı (Białystok, Brest-Litovsk, Grodno, Częstochowa, Varşova, Krakov, Lublin paylaşıldı)	paylaşımı 3 Mart 1795'e koyar
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1939-10-26	Poznań, Łódź ve Toruń Alman Reich'ına katıldı (Wartheland ve Danzig-Batı Prusya)	8 Ekim 1939 kararnamesi, doğrudan görülmedi)
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1944-07-24	Kızıl Ordu Chełm'i (22 Temmuz) ve Lublin'i (24 Temmuz) Almanlardan aldı	«Lublin»: «On July 24, 1944 the Red Army liberated Lublin»
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1944-10-24	Kızıl Ordu Suwałki'nin güneyindeki Augustów'u aldı	«północno-zachodnia część powiatu pozostawała pod panowaniem niemieckim aż do styczniowej ofensywy Armii Czerwonej w 194
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1340-04-07	Galiçya-Volhinya Knezliği sona erdi: Lvov, Haliç, Chełm, Kovel, Lutsk, Volodymyr ve Rivne Litvanya yönetiminde	'Lviv'
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1340-04-07	Galiçya-Volhinya Knezliği sona erdi: Lvov, Haliç, Chełm, Kovel, Lutsk, Volodymyr ve Rivne Litvanya yönetiminde	'Kholm'
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1340-04-07	Galiçya-Volhinya Knezliği sona erdi: Lvov, Haliç, Chełm, Kovel, Lutsk, Volodymyr ve Rivne Litvanya yönetiminde	gün teyitsiz]
@@ -4254,6 +4280,8 @@ KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1915-06-03	Avusturya-Alman orduları Przem
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1915-06-03	Avusturya-Alman orduları Przemyśl'i geri aldı	dzieje.pl «Kalendarium I wojny światowej» (3 Haziran Przemyśl alındı)
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1921-04-18	İtalya Dalmaçya adalarını Yugoslavya'ya bıraktı (Rapallo boşaltması)	hrcak.srce.hr/file/369555
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1917-07-01	Rus işgali Ternopil'de sona erdi	yalnız ay)
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1919-02-01	Polonya birlikleri Brest-Litovsk çevresini tuttu	«miały bazę do dalszej ofensywy»
+KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1919-02-01	Polonya birlikleri Brest-Litovsk çevresini tuttu	yönler «Brześć-Pińsk oraz Brześć-Baranowicze»
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1919-05-22	Bolşevikler UNR'nin geçici başkenti Rivne'yi aldı	«5 травня евакуювалися у Радивилів»
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1919-05-22	Bolşevikler UNR'nin geçici başkenti Rivne'yi aldı	«ними [більшовиками] 22–23 травня 1919 року захоплено Острог, Рівне, Здолбунів»
 KRONOLOJI_SINIR_LEHISTAN_UKRAYNA_1028	1920-08-03	Kızıl Ordu Lutsk'u ve Kovel'i aldı	«4 серпня 7-а стрілецька дивізія… окупували м. Ковель»
@@ -4364,6 +4392,7 @@ KRONOLOJI_SINIR_NOKTA2	1642-01-01	Güşi Han Tsang krallığını yıktı, Dalay
 KRONOLOJI_SINIR_NOKTA2	1642-01-01	Güşi Han Tsang krallığını yıktı, Dalay Lama yönetimi kuruldu	01.01.2027 okundu): «41年大軍を率いて中央チベットに向い，翌年初め…蔵巴汗を滅ぼしてダライ・ラマ5世を推戴し»
 KRONOLOJI_SINIR_NOKTA2	1662-02-01	Zeelandia Kalesi'nde Hollanda valisi Coyett, Koxinga'ya teslim oldu; Hollanda Formosa'sı Tungning'e geçti	okundu), «Chêng Ch'êng-kung»: «On April 30, 1661, Cheng appeared before Castle Zeelandia … After a siege of nine months 
 KRONOLOJI_SINIR_NOKTA2	1782-04-06	Chaophraya Chakri Siyam tahtına çıktı (I. Rama): Thonburi devrilip Chakri hanedanı kuruldu; Lan Na/Lamphun üzerindeki Siyam üstünlüğü Chakri hanedanına geçti	6 Nisan günü okunan metinde yok
+KRONOLOJI_SINIR_NOKTA2	1865-04-03	Birlik ordusu Konfedere başkenti Richmond'a girdi	«The Union army that occupied Richmond and extinguished the fire»
 KRONOLOJI_SINIR_NOKTA2	1867-01-16	Megrelya (Odişi) Prensliği'ne Rusya son verdi, Prens I. Niko Dadiani tahttan çekilip Zugdidi ve Megrelya doğrudan Rusya'ya katıldı	çevrimiçi aktarım https://vostlit.narod.ru/Texts/Dokumenty/Gruz/XIX/1860-1880/Ukaz_04_01_1867/text.htm
 KRONOLOJI_SINIR_NOKTA2	1868-01-03	Meiji Restorasyonu: Edo bakufu'nun yerine imparatorluk yönetimi ilan edildi	kotobank '戊辰戦争' (https://kotobank.jp/word/戊辰戦争-133002): Kaitei Shinpan Sekai Daihyakka Jiten
 KRONOLOJI_SINIR_NOKTA2	1895-04-17	Şimonoseki Antlaşması: Qing Tayvan'ı, Penghu'yu ve Liaodong'u Japonya'ya bıraktı	from thence to Haicheng
@@ -4400,7 +4429,7 @@ KRONOLOJI_SINIR_NOKTA3	1429-01-01	Şo Haşi Okinawa'yı birleştirdi, Ryukyu Kra
 KRONOLOJI_SINIR_NOKTA3	1429-01-01	Şo Haşi Okinawa'yı birleştirdi, Ryukyu Krallığı kuruldu	01.01.2027 okundu): «1429年、彼は山南王他魯毎をも倒し、ここについに念願の統一王朝樹立に成功する»
 KRONOLOJI_SINIR_NOKTA3	1429-01-01	Şo Haşi Okinawa'yı birleştirdi, Ryukyu Krallığı kuruldu	01.01.2027 okundu): «1429年，尚巴志が沖縄本島の北山・中山・南山の3王国を統一して樹立した王国»
 KRONOLOJI_SINIR_NOKTA3	1801-04-12	Ranjit Singh Lahor'da Maharaca ilan edildi; Sih misl'leri konfederasyonu Sih İmparatorluğu'na dönüştü.	gün 11/12 okunaksız)
-KRONOLOJI_SINIR_OKYANUSYA	1884-11-06	Ingiltere, Yeni Gine'nin guney kiyisinda himaye ilan etti	gün: Lyne 1885)
+KRONOLOJI_SINIR_OKYANUSYA	1884-11-06	İngiltere, Yeni Gine'nin güney kıyısında himaye ilan etti	gün: Lyne 1885)
 KRONOLOJI_SINIR_OKYANUSYA	1694-01-01	İspanyollar Rota'ya boyun eğdirdi	a year later he subdued Tinian and Saipan»
 KRONOLOJI_SINIR_OKYANUSYA	1942-09-15	Japon deniz piyadeleri Tarawa'ya yerleşti	okundu), böl. 4
 KRONOLOJI_SINIR_OKYANUSYA	1943-11-23	ABD kuvvetleri Tarawa'yı Japonlardan aldı	okundu), böl. 9
@@ -5422,6 +5451,7 @@ OLAYLAR_EK16	1815-06-09	Viyana Kongresi Nihai Senedi — Napolyon sonrası Avrup
 OLAYLAR_EK16	1815-06-09	Viyana Kongresi Nihai Senedi — Napolyon sonrası Avrupa haritası yeniden çizildi	birincil belge neşri
 OLAYLAR_EK16	1815-06-09	Viyana Kongresi Nihai Senedi — Napolyon sonrası Avrupa haritası yeniden çizildi	1815vienne2.htm, md. 65-121)
 OLAYLAR_EK16	1617-03-09	Stolbova Antlaşması — Rusya Baltık kıyısını (İngriya) İsveç'e kaybetti	geri verilen kaleler: antlaşma metni, «Столбовскій мирный договоръ», СПб. 1857 (russportal.ru)
+OLAYLAR_EK16	1654-01-18	Pereyaslav Radası — Zaporojye Kazakları Rus çarına bağlılık yemini etti	«Hetman state»
 OLAYLAR_EK16	1654-10-03	Smolensk'in Rusya tarafından geri alınışı	3 Ekim Gregoryen) sancaklarını bırakıp şehirden çıktı
 OLAYLAR_EK16	1891-01-01	Müleydâ Savaşı — İkinci Suud Devleti'nin sonu, Necid Râşidîler'e geçti	«Reşîdîler» maddesi: Riyad 1891-1902 Reşîdîler yönetiminde (okundu 24.11.2026) [yalnız yıl teyitli
 OLAYLAR_EK16	1891-01-01	Müleydâ Savaşı — İkinci Suud Devleti'nin sonu, Necid Râşidîler'e geçti	gün teyitsiz — Müleyda gün/ay bulunamadı]
@@ -5453,7 +5483,6 @@ OLAYLAR_EK16	1795-03-28	Kurland ve Semigallia Dükalığı Rusya'ya katıldı �
 OLAYLAR_EK16	1945-05-08	Kurland Cebi teslim oldu — Kurland Ordu Grubu Govorov'a teslimiyet imzaladı	kitap teyit bekler
 OLAYLAR_EK16	1943-09-25	Smolensk Kızıl Ordu'ca kurtarıldı	weekend.rambler.ru) — yalnız arama özetinden
 OLAYLAR_EK16	1943-09-25	Smolensk Kızıl Ordu'ca kurtarıldı	metin doğrudan görülmedi
-OLAYLAR_EK16	1919-04-21	Polonya kuvvetleri Vilnius'u (Wilno) Sovyetlerden aldı	atak günü 19 Nisan)
 OLAYLAR_EK16	1939-03-22	Litvanya Alman ültimatomunu kabul etti — Memel Bölgesi Almanya'ya devredildi	atlasın memel-bolgesi kaydı (1939-03-23)
 OLAYLAR_EK16	1500-07-14	Vedroşa Muharebesi — Moskova, Litvanya ordusunu yendi; Bryansk ve Seversk toprakları Moskova'da kaldı	okunmadı)
 OLAYLAR_EK16	1307-01-01	Polotsk Knezliği Litvanya Büyük Dükalığı'na geçti	yıl düzeyi — gün kaynakta yok [yalnız yıl teyitli
@@ -5497,6 +5526,7 @@ OLAYLAR_EK20	1715-01-01	Danimarka Bremen ve Verden'i bedel karşılığında Han
 OLAYLAR_EK20	1715-01-01	Danimarka Bremen ve Verden'i bedel karşılığında Hannover'e bıraktı	1715'te bedel karşılığı Hannover'e
 OLAYLAR_EK20	1715-01-01	Danimarka Bremen ve Verden'i bedel karşılığında Hannover'e bıraktı	1719 barışlarıyla kesinleşme
 OLAYLAR_EK20	1677-01-01	Mataram, Batı ve Orta Priangan'ı antlaşmayla VOC'a bıraktı	1705 antlaşmasıyla bütün Priangan VOC'a
+OLAYLAR_EK20	1677-10-01	Mataram, Semarang limanını ve çevresini VOC'a bıraktı	aynı yer, s. 348: «died at Tegalwangi, leaving his successor, Adipati Anom, completely dependent upon the Dutch»
 OLAYLAR_EK20	1681-01-01	Cirebon VOC himayesine girdi	1705 antlaşmasıyla bütün Priangan VOC'a
 OLAYLAR_EK20	1705-01-01	Mataram bütün Priangan'ı VOC'a bıraktı	1705 antlaşmasıyla bütün Priangan VOC'a
 OLAYLAR_EK20	1479-01-25	Kastri ve Thermisi Venedik'in Anabolu ülkesine bırakıldı	okundu) s. 460-462: Hermione'nin yeri "Kastri" adını taşır
@@ -5942,8 +5972,6 @@ OLAYLAR_OK109	1920-06-04	Banat bölüşüldü, Temeşvar Romanya'ya bırakıldı
 OLAYLAR_OK109	1920-06-04	Banat bölüşüldü, Temeşvar Romanya'ya bırakıldı (Trianon md. 27/3 ve 45)	md. 27: 'aliniatul 3 -frontiera cu România'
 OLAYLAR_OK109	1920-06-04	Banat bölüşüldü, Temeşvar Romanya'ya bırakıldı (Trianon md. 27/3 ve 45)	'Tımışvar şehri Romanya Krallığı’na katıldı.'
 OLAYLAR_OK109	1919-11-27	Neuilly Antlaşması — Bulgaristan Batı Trakya'yı ve Ege kıyısını kaybetti	"Neuilly" aramasi bu maddede 0 sonuç verir. `neuilly` slugu 302 (ÖLÜ).
-OLAYLAR_OK109	1918-11-11	Polonya'nın bağımsızlığı — Naiplik Konseyi ordunun komutasını Piłsudski'ye verdi	'On November 11, the Regency Council put Piłsudski in charge of the army, and a few days later entrusted him with the ta
-OLAYLAR_OK109	1918-11-11	Polonya'nın bağımsızlığı — Naiplik Konseyi ordunun komutasını Piłsudski'ye verdi	hr: ilk hükûmet 7 Kasım Lublin
 OLAYLAR_OK109	1918-11-14	Sırp ordusu Timișoara'yı (Temeşvar) işgal etti — Banat'ın Sırp askerî idaresi başladı	akademik kaynak BULUNAMADI
 OLAYLAR_OK109	1919-07-22	Romen birlikleri Lugoj'a (Lugos) ulaştı — Banat'ın doğusunda Romen idaresi	ikinci, bağımsız gazete: Ziua de Vest (04.08.2015) — 'la întâmpinarea glorioasei armate române, la 22 iulie 1919. Popula
 OLAYLAR_OK109	1919-07-22	Romen birlikleri Lugoj'a (Lugos) ulaştı — Banat'ın doğusunda Romen idaresi	kurumsal tanık, BÖLGE/AY: MNIR Muzeul Virtual al Unirii (mvu.ro) — 'The Romanian administration was installed in the bum

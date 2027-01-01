@@ -3677,20 +3677,6 @@ window.KRONOLOJI_COK_1923_1945 = [
   d:"Savaşın başlamasının ardından Türkiye İngiltere ve Fransa ile karşılıklı yardım antlaşması imzaladı; ancak 'Sovyet Çekincesi' adlı ek protokole dayanarak müttefiklerinin yanında savaşa girmedi.",
   kaynak:"TDV İslâm Ansiklopedisi 'TÜRKİYE' https://islamansiklopedisi.org.tr/turkiye : \"Bunun üzerine Türkiye 19 Ekim 1939’da Fransa ve İngiltere ile bir üçlü ittifak (Karşılıklı Yardım Antlaşması veya Ankara Antlaşması) imzaladı, fakat Rusya ile çatışmaya girmemek için aynı zamanda imzalanan ve “Sovyet Çekincesi” adı verilen ek protokole dayanarak müttefiklerinin yanında savaşa girmedi.\"" },
 
-{ kimlik:"m-018081","toprak":true,  t:"1939-10-26",
-  b:"Almanya batı Polonya topraklarını ve Danzig'i Reich'a kattı",
-  tur:"ilhak",
-  onem:4,
-  dunya:4,
-  kapsam:"dis",
-  etiket:["ilhak", "toprak-kazanc", "konu-askeri"],
-  taraflar:["almanya"],
-  gun:"26 Ekim 1939 (USHMM)",
-  yer:"Poznań",
-  yer_kon:[52.41, 16.93],
-  d:"Almanya, işgal ettiği Polonya'nın Yukarı Silezya, Batı Prusya, Pomeranya, Poznań, Ciechanów ve Łódź'un bir kısmını Danzig Serbest Şehri ile birlikte doğrudan Reich'a kattı. Kalan işgal bölgesi Genel Valilik olarak ayrı yönetildi.",
-  kaynak:"USHMM '1939: Key Dates' https://encyclopedia.ushmm.org/content/en/article/1939-key-dates : \"October 26 Germany annexes the former Polish regions of Upper Silesia, West Prussia, Pomerania, Poznan, Ciechanow (Zichenau), part of Lodz, and the Free City of Danzig (Gdansk).\"",
-  ic_not_d:"Polonya künyesi 1939-10-06'da kapanıyor; bu yüzden taraflara polonya konmadı. IMT kararı Danzig'in katılışını 1 Eylül 1939'a tarihliyor (judviol) — iki ayrı hukukî adım." },
 
 
 

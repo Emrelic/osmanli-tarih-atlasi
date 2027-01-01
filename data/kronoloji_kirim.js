@@ -326,11 +326,6 @@ window.KRONOLOJI_KIRIM = [
   yer_id:"",
   d:"Murad Giray'ın 1683'e kadar sürecek hanlığı başladı; aynı yıl Osmanlı Sadrazamı Kara Mustafa Paşa'nın Ukrayna'daki Çehrin (Chyhyryn) Kalesi'ni ele geçirdiği sefere Kırım kuvvetleriyle katıldı.",
   kaynak:"kirim, giray (TDV)", yer_kon:[49.0808,32.6494] },
-{ kimlik:"m-012804","toprak":true,  t:"1681-01-01", b:"Bahçesaray Antlaşması ile Osmanlı-Kırım ve Rusya arasında sınır ve barış düzenlendi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis",
-  etiket:["diplomasi","konu-diplomasi"],
-  yer_id:"Bahçesaray",
-  d:"Osmanlı Devleti ile Rusya arasında Bahçesaray'da imzalanan antlaşma, Dinyeper havzasındaki sınırları düzenledi ve yirmi yıllık bir ateşkes öngördü; hanlığın adının bir antlaşmaya doğrudan verilmesi, Kırım'ın bölge diplomasisindeki merkezî konumunu gösterir.",
-  kaynak:"bahcesaray (TDV)" },
 
 // === F) VİYANA'DAN PRUT'A (1683-1711) ========================================
 { kimlik:"m-012831","toprak":false,  t:"1683-09-12", b:"Murad Giray komutasındaki Kırım kuvvetleri II. Viyana Kuşatması'na katıldı", tur:"savas", onem:3, dunya:5, kapsam:"dis",

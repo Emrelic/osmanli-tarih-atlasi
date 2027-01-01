@@ -67,16 +67,16 @@ window.KRONOLOJI_COK_BOSNA = [
 // ───────────────────────── AVUSTURYA-MACARİSTAN İŞGALİ (bosna-isgal)
 
 { kimlik:"m-016173","toprak":true,  t:"1878-08-19", b:"Saraybosna Avusturya-Macaristan ordusuna düştü", tur:"isgal",
-  onem:4, dunya:2, kapsam:"dis", etiket:["isgal","savas","konu-askeri"],
+  onem:4, dunya:2, kapsam:"dis", etiket:["isgal", "savas", "konu-askeri", "toprak-kayip"],
   yer_id:"Saraybosna", devletler:["bosna-isgal","habsburg"],
-  d:"Berlin Kongresi'nin verdiği işgal yetkisiyle 29 Temmuz'da sınırı geçen Avusturya-Macaristan ordusu, yerli Müslümanların örgütlediği direnişi sokak çatışmalarıyla kırarak Saraybosna'ya girdi. Direniş başkentin düşüşünden sonra da iki ay sürdü.",
-  kaynak:"N. Malcolm, Bosnia: A Short History (1994) — 19 Ağustos 1878. TDV `bosna-hersek`: 'Bosna müslümanları Avusturya-Macaristan'ın işgaline karşı koydular.'" },
+  d:"Berlin Kongresi'nin verdiği işgal yetkisiyle 29 Temmuz'da sınırı geçen Avusturya-Macaristan ordusu, yerli Müslümanların örgütlediği direnişi kırarak 19 Ağustos'ta Saraybosna'ya girdi; General Filipović'in birlikleri şehri sokak sokak çarpışarak aldı. Bosna'daki direniş başkentin düşüşünden sonra da iki ay sürdü.",
+  kaynak:"N. Malcolm, Bosnia: A Short History (1994) — 19 Ağustos 1878. TDV `bosna-hersek`: 'Bosna müslümanları Avusturya-Macaristan'ın işgaline karşı koydular.' · K.K. Kriegs-Archiv, Die Occupation Bosniens und der Hercegovina durch k. k. Truppen im Jahre 1878 (Wien 1879; archive.org/details/dieoccupationbo00austgoog)", ic_not_ikiz:"HAVVABOSLUK-0101: olaylar_ek10.js 1878-08-19 «Saraybosna sokak çatışmalarıyla işgal edildi» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen metin: Halk direnişine rağmen Filipović’in ordusu 19 Ağustos’ta Saraybosna’yı sokak sokak çarpışarak aldı. Bosna’daki direniş ekim ayına kadar sürdü. Birleşen kaydın kaynağı: K.K. Kriegs-Archiv, Die Occupation Bosniens und der Hercegovina durch k. k. Truppen im Jahre 1878 (Wien 1879; archive.org/details/dieoccupationbo00austgoog)" },
 
 { "taraflar": ["bosna-isgal","habsburg"], kimlik:"m-016177","toprak":true,  t:"1878-10-20", b:"Bosna-Hersek'in işgali tamamlandı", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-askeri"],
   yer_id:"", odak_yer:"Saraybosna", devletler:["bosna-isgal","habsburg"],
   d:"Üç ay süren çatışmalardan sonra son direniş odakları da bastırıldı ve Avusturya-Macaristan bütün Bosna-Hersek'i denetimine aldı. Hukuken Osmanlı egemenliği 1908 ilhakına kadar sürdü; fiilî idare ise Viyana'ya geçmişti.",
-  kaynak:"TDV `bosna-hersek`: '29 Temmuz'da başlayan işgal 20 Ekim 1878'de tamamlandı.' · TDV İslâm Ansiklopedisi, BOSNA-HERSEK maddesi, https://islamansiklopedisi.org.tr/bosna-hersek" },
+  kaynak:"TDV `bosna-hersek`: '29 Temmuz'da başlayan işgal 20 Ekim 1878'de tamamlandı.' · TDV İslâm Ansiklopedisi, BOSNA-HERSEK maddesi, https://islamansiklopedisi.org.tr/bosna-hersek · TDV bosna-hersek: «29 Temmuz’da başlayan işgal 20 Ekim 1878’de tamamlandı.»", ic_not_ikiz:"HAVVABOSLUK-0101: devletler.js 1878-10-20 «Avusturya-Macaristan işgali tamamlandı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: TDV bosna-hersek: «29 Temmuz’da başlayan işgal 20 Ekim 1878’de tamamlandı.»" },
 
 { kimlik:"m-016184","toprak":true,  t:"1879-04-21", b:"İstanbul Sözleşmesi — işgalin şartları ve Yenipazar garnizonları", tur:"antlasma",
   onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","konu-diplomasi"],

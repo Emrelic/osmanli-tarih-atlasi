@@ -1,0 +1,659 @@
+{
+ "not": "HAVVABOSLUK-0101: metni, günü ya da yer alanı değişen, yeni ve silinen maddeler; belarus-halk-cumhuriyeti, polonya, polonya-halk, polonya-genel-hukumeti ve danzig-serbest-sehri künyelerinin özeti de değişti; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-008645",
+   "dosya": "data/kronoloji_cin.js",
+   "t": "1368-09-14"
+  },
+  {
+   "kimlik": "m-008660",
+   "dosya": "data/kronoloji_cin_ming_1115b.js",
+   "t": "1369-07-20"
+  },
+  {
+   "kimlik": "m-011834",
+   "dosya": "data/kronoloji_japonya.js",
+   "t": "1592-05-23"
+  },
+  {
+   "kimlik": "m-012558",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1654-01-18"
+  },
+  {
+   "kimlik": "m-012744",
+   "dosya": "data/olaylar.js",
+   "t": "1672-10-18"
+  },
+  {
+   "kimlik": "m-012746",
+   "dosya": "data/kronoloji_cok_ukrayna.js",
+   "t": "1672-10-18"
+  },
+  {
+   "kimlik": "m-012770",
+   "dosya": "data/olaylar_senkron_0930.js",
+   "t": "1676-09-19"
+  },
+  {
+   "kimlik": "m-012771",
+   "dosya": "data/kronoloji_cok_ukrayna.js",
+   "t": "1676-09-19"
+  },
+  {
+   "kimlik": "m-012811",
+   "dosya": "data/olaylar_ek5.js",
+   "t": "1681-02-13"
+  },
+  {
+   "kimlik": "m-013449",
+   "dosya": "data/kronoloji_cok_ukrayna.js",
+   "t": "1734-01-01"
+  },
+  {
+   "kimlik": "m-013766",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1764-11-21"
+  },
+  {
+   "kimlik": "m-014061",
+   "dosya": "data/kronoloji_cok_ince_gd_asya.js",
+   "t": "1787-01-01"
+  },
+  {
+   "kimlik": "m-016166",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1878-07-13"
+  },
+  {
+   "kimlik": "m-016173",
+   "dosya": "data/kronoloji_cok_bosna.js",
+   "t": "1878-08-19"
+  },
+  {
+   "kimlik": "m-016282",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1884-11-04"
+  },
+  {
+   "kimlik": "m-016283",
+   "dosya": "data/kronoloji_sinir_okyanusya.js",
+   "t": "1884-11-06"
+  },
+  {
+   "kimlik": "m-016335",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1885-09-18"
+  },
+  {
+   "kimlik": "m-016364",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1887-07-07"
+  },
+  {
+   "kimlik": "m-017154",
+   "dosya": "data/kronoloji_sinir_asya.js",
+   "t": "1916-08-17"
+  },
+  {
+   "kimlik": "m-017174",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1916-12-13"
+  },
+  {
+   "kimlik": "m-017188",
+   "dosya": "data/kronoloji_cok_1dunya_B.js",
+   "t": "1917-03-03"
+  },
+  {
+   "kimlik": "m-017383",
+   "dosya": "data/kronoloji_cok_senkron_0930.js",
+   "t": "1918-11-11"
+  },
+  {
+   "kimlik": "m-017452",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1919-04-21"
+  },
+  {
+   "kimlik": "m-017457",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1919-05-16"
+  },
+  {
+   "kimlik": "m-017568",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1920-07-12"
+  },
+  {
+   "kimlik": "m-017593",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1920-10-12"
+  },
+  {
+   "kimlik": "m-017747",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1923-07-24"
+  },
+  {
+   "kimlik": "m-018068",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1939-09-17"
+  },
+  {
+   "kimlik": "m-018070",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-09-19"
+  },
+  {
+   "kimlik": "m-018072",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-09-22"
+  },
+  {
+   "kimlik": "m-018076",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-10-26"
+  },
+  {
+   "kimlik": "m-018079",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1939-10-12"
+  },
+  {
+   "kimlik": "m-018082",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1939-10-28"
+  },
+  {
+   "kimlik": "m-018124",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1940-08-03"
+  },
+  {
+   "kimlik": "m-018178",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1941-06-27"
+  },
+  {
+   "kimlik": "m-018186",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1941-06-30"
+  },
+  {
+   "kimlik": "m-018343",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-07-27"
+  },
+  {
+   "kimlik": "m-018344",
+   "dosya": "data/olaylar_ek16.js",
+   "t": "1944-07-28"
+  },
+  {
+   "kimlik": "m-018407",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-01-17"
+  },
+  {
+   "kimlik": "m-018408",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1945-01-19"
+  },
+  {
+   "kimlik": "m-018412",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1945-02-01"
+  },
+  {
+   "kimlik": "m-018426",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1945-02-23"
+  },
+  {
+   "kimlik": "m-018437",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1945-03-30"
+  },
+  {
+   "kimlik": "m-018629",
+   "dosya": "data/kronoloji_cok_hollanda.js",
+   "t": "1957-03-25"
+  },
+  {
+   "kimlik": "m-026416",
+   "dosya": "data/kronoloji_sinir_maddesiz3012.js",
+   "t": "1776-07-04"
+  },
+  {
+   "kimlik": "m-028265",
+   "dosya": "data/devletler.js",
+   "t": "1886-04-05"
+  },
+  {
+   "kimlik": "m-029075",
+   "dosya": "data/devletler.js",
+   "t": "1918-12-10"
+  },
+  {
+   "kimlik": "m-029147",
+   "dosya": "data/devletler.js",
+   "t": "1919-09-10"
+  },
+  {
+   "kimlik": "m-029232",
+   "dosya": "data/devletler.js",
+   "t": "1920-10-09"
+  },
+  {
+   "kimlik": "m-029359",
+   "dosya": "data/devletler.js",
+   "t": "1923-03-15"
+  },
+  {
+   "kimlik": "m-029614",
+   "dosya": "data/devletler.js",
+   "t": "1939-10-06"
+  },
+  {
+   "kimlik": "m-030429",
+   "dosya": "data/devletler.js",
+   "t": "1960-01-01"
+  },
+  {
+   "kimlik": "m-031623",
+   "dosya": "data/devletler.js",
+   "t": "1992-02-07"
+  },
+  {
+   "kimlik": "m-039225",
+   "dosya": "data/kronoloji_polonya.js",
+   "t": "1921-03-18"
+  },
+  {
+   "kimlik": "m-039249",
+   "dosya": "data/kronoloji_polonya.js",
+   "t": "1939-09-01"
+  },
+  {
+   "kimlik": "m-039252",
+   "dosya": "data/kronoloji_rusya_sscb.js",
+   "t": "1939-09-28"
+  },
+  {
+   "kimlik": "m-039324",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1956-03-20"
+  },
+  {
+   "kimlik": "m-039340",
+   "dosya": "data/kronoloji_cok_fransa_c.js",
+   "t": "1962-03-18"
+  },
+  {
+   "kimlik": "m-200151",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1919-09-12"
+  },
+  {
+   "kimlik": "m-972701",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1920-07-28"
+  },
+  {
+   "kimlik": "m-972702",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1919-02-01"
+  },
+  {
+   "kimlik": "m-972703",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1941-06-27"
+  },
+  {
+   "kimlik": "m-972704",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-02-02"
+  },
+  {
+   "kimlik": "m-972705",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-07-06"
+  },
+  {
+   "kimlik": "m-972706",
+   "dosya": "data/kronoloji_polonya.js",
+   "t": "1945-07-05"
+  },
+  {
+   "kimlik": "m-972707",
+   "dosya": "data/kronoloji_polonya.js",
+   "t": "1945-08-16"
+  },
+  {
+   "kimlik": "m-972708",
+   "dosya": "data/kronoloji_sinir_cin_ms317.js",
+   "t": "1619-09-03"
+  },
+  {
+   "kimlik": "m-972709",
+   "dosya": "data/kronoloji_sinir_nokta2.js",
+   "t": "1865-04-03"
+  },
+  {
+   "kimlik": "m-972710",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1742-05-01"
+  },
+  {
+   "kimlik": "m-972711",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1920-08-26"
+  },
+  {
+   "kimlik": "m-972712",
+   "dosya": "data/olaylar_ek20.js",
+   "t": "1677-10-01"
+  },
+  {
+   "kimlik": "m-972713",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1941-06-24"
+  },
+  {
+   "kimlik": "m-972714",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-07-24"
+  },
+  {
+   "kimlik": "m-972715",
+   "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
+   "t": "1944-10-24"
+  },
+  {
+   "kimlik": "m-991213",
+   "dosya": "data/kronoloji_sinir_amerika.js",
+   "t": "1861-04-17"
+  }
+ ],
+ "silinen": [
+  {
+   "kimlik": "m-011833",
+   "t": "1592-05-23",
+   "b": "Japonya'nın Kore'yi işgali — Ming müdahale etti"
+  },
+  {
+   "kimlik": "m-012556",
+   "t": "1654-01-01",
+   "b": "Pereyaslav — Hetmanlık Moskova çarının himayesine girdi"
+  },
+  {
+   "kimlik": "m-012560",
+   "t": "1654-01-18",
+   "b": "Pereyaslav Andı — Kazaklar Moskova himayesine geçti"
+  },
+  {
+   "kimlik": "m-012596",
+   "t": "1658-01-01",
+   "b": "Hetmanlık yeniden Lehistan'a yöneldi (Hadiç)"
+  },
+  {
+   "kimlik": "m-012804",
+   "t": "1681-01-01",
+   "b": "Bahçesaray Antlaşması ile Osmanlı-Kırım ve Rusya arasında sınır ve barış düzenlendi"
+  },
+  {
+   "kimlik": "m-012808",
+   "t": "1681-01-01",
+   "b": "Bahçesaray Antlaşması — Kiev ve Sol Yaka Moskova'ya bırakıldı"
+  },
+  {
+   "kimlik": "m-012873",
+   "t": "1686-05-16",
+   "b": "Ebedî Barış — Ukrayna'nın bölünmesi kesinleşti"
+  },
+  {
+   "kimlik": "m-013759",
+   "t": "1764-01-01",
+   "b": "Hatmanlık kaldırıldı — yerine Küçük Rusya Kolejyumu"
+  },
+  {
+   "kimlik": "m-016168",
+   "t": "1878-07-13",
+   "b": "Berlin Antlaşması — Bulgaristan Prensliği resmen kuruldu"
+  },
+  {
+   "kimlik": "m-016334",
+   "t": "1885-09-18",
+   "b": "Doğu Rumeli'nin Bulgaristan'a katılması"
+  },
+  {
+   "kimlik": "m-016829",
+   "t": "1912-03-30",
+   "b": "Fas Antlaşması — Fransız himayesinin resmîleşmesi"
+  },
+  {
+   "kimlik": "m-017384",
+   "t": "1918-11-11",
+   "b": "Polonya'nın bağımsızlığı — Naiplik Konseyi ordunun komutasını Piłsudski'ye verdi"
+  },
+  {
+   "kimlik": "m-017743",
+   "t": "1923-07-24",
+   "b": "Lozan Antlaşması'nın imzalanması"
+  },
+  {
+   "kimlik": "m-018075",
+   "t": "1939-10-06",
+   "b": "Haliç'te Polonya Cumhuriyeti (II. Cumhuriyet) hâkimiyeti sona erdi"
+  },
+  {
+   "kimlik": "m-018081",
+   "t": "1939-10-26",
+   "b": "Almanya batı Polonya topraklarını ve Danzig'i Reich'a kattı"
+  },
+  {
+   "kimlik": "m-018623",
+   "t": "1956-03-20",
+   "b": "Tunus bağımsızlığına kavuştu (Hüseynî krallığı) — Kartaca"
+  },
+  {
+   "kimlik": "m-024393",
+   "t": "1415-01-01",
+   "b": "Portekiz Septe'yi (Ceuta) aldı, kıyı şehirleri kaybı başladı"
+  },
+  {
+   "kimlik": "m-025225",
+   "t": "1552-01-01",
+   "b": "Dmytro Vyshnevetsky tarafından örgütlendi"
+  },
+  {
+   "kimlik": "m-025423",
+   "t": "1592-05-23",
+   "b": "Japon Hideyoshi'nin istilası (Imjin Savaşı) başladı (1598'e dek)"
+  },
+  {
+   "kimlik": "m-025706",
+   "t": "1648-01-01",
+   "b": "Bohdan Hmelnitski ayaklanmasıyla Kazak Hetman devleti doğdu"
+  },
+  {
+   "kimlik": "m-025746",
+   "t": "1654-01-18",
+   "b": "Pereyaslav Antlaşması: Hetmanlık Moskova Çarı'na bağlılık yemini etti (Nisan 1654'te Moskova'da sonuçlandı)"
+  },
+  {
+   "kimlik": "m-025768",
+   "t": "1658-09-16",
+   "b": "Hadiach Antlaşması: Vyhovski Moskova ile bağı koparıp Polonya ile anlaştı (Rus Büyük Dükalığı planı, uygulanmadı)"
+  },
+  {
+   "kimlik": "m-026404",
+   "t": "1775-06-16",
+   "b": "II. Katerina tarafından dağıtıldı"
+  },
+  {
+   "kimlik": "m-028109",
+   "t": "1878-07-29",
+   "b": "Avusturya-Macaristan'ın Bosna-Hersek'i işgali başladı; Bosna Müslümanları işgale karşı koydu."
+  },
+  {
+   "kimlik": "m-028110",
+   "t": "1878-07-29",
+   "b": "Avusturya-Macaristan Bosna'yı işgale başladı (Berlin Kongresi kararıyla); Osmanlı idaresi fiilen sona erdi"
+  },
+  {
+   "kimlik": "m-028112",
+   "t": "1878-10-20",
+   "b": "Avusturya-Macaristan işgali tamamlandı"
+  },
+  {
+   "kimlik": "m-028248",
+   "t": "1885-09-18",
+   "b": "Filibe'de Doğu Rumeli'nin Bulgaristan Prensliği'yle birleştiği ilan edildi; Krastevich Osmanlı'dan asker istenmesine engel oldu."
+  },
+  {
+   "kimlik": "m-028278",
+   "t": "1887-01-01",
+   "b": "Stambolov başbakan oldu; Saksen-Coburg-Gotha'lı Ferdinand Bulgar tahtını kabul etti."
+  },
+  {
+   "kimlik": "m-028819",
+   "t": "1912-03-30",
+   "b": "Fes Antlaşması ile Fransız himayesine girdi"
+  },
+  {
+   "kimlik": "m-028930",
+   "t": "1916-12-13",
+   "b": "Kaocen'in Tuareg kuvvetleri Agadez Fransız garnizonunu kuşattı; Sultan Taghama'nın yardımı olduğu bildirilir."
+  },
+  {
+   "kimlik": "m-029110",
+   "t": "1919-04-19",
+   "b": "Polonya kuvvetleri Wilno'yu (Vilnius) Sovyet Rusya'dan alıp doğrudan Litvanya ordusuyla temasa geçti; 1920 sonuna kadar sürecek Polonya-Litvanya sınır çatışmalarının fiilî başlangıcı oldu"
+  },
+  {
+   "kimlik": "m-029130",
+   "t": "1919-06-28",
+   "b": "Versay Antlaşması ile bağımsızlığı uluslararası tanındı"
+  },
+  {
+   "kimlik": "m-029213",
+   "t": "1920-08-15",
+   "b": "Varşova Savaşı'nda Kızıl Ordu'yu durdurdu"
+  },
+  {
+   "kimlik": "m-029218",
+   "t": "1920-09-01",
+   "b": "Gouraud Büyük Lübnan Devleti'ni ilan eder (Cebel-i Lübnan + Beyrut, Trablus, Sayda, Bekaa)"
+  },
+  {
+   "kimlik": "m-029277",
+   "t": "1921-03-18",
+   "b": "Riga Antlaşması ile Sovyetler'le sınırlar netleşti"
+  },
+  {
+   "kimlik": "m-029340",
+   "t": "1922-08-26",
+   "b": "Büyük Taarruz başladı, Yunan ordusu Dumlupınar'da bozguna uğratıldı"
+  },
+  {
+   "kimlik": "m-029365",
+   "t": "1923-07-24",
+   "b": "Lozan Antlaşması ile bağımsızlık uluslararası tanındı"
+  },
+  {
+   "kimlik": "m-029745",
+   "t": "1944-08-25",
+   "b": "Paris kurtarıldı"
+  },
+  {
+   "kimlik": "m-029746",
+   "t": "1944-08-25",
+   "b": "Özgür Fransız kuvvetleri Paris'e girdi"
+  },
+  {
+   "kimlik": "m-030232",
+   "t": "1954-11-01",
+   "b": "Cezayir'de FLN'nin silahlı ayaklanması Cezayir Savaşı'nı başlattı"
+  },
+  {
+   "kimlik": "m-030288",
+   "t": "1956-03-20",
+   "b": "Fransa Tunus'un bağımsızlığını tanıdı (protektora sona erdi)"
+  },
+  {
+   "kimlik": "m-030334",
+   "t": "1957-03-25",
+   "b": "Roma Antlaşmaları imzalandı (AET, Euratom)."
+  },
+  {
+   "kimlik": "m-030335",
+   "t": "1957-03-25",
+   "b": "Belçika, Roma Antlaşmaları ile AET ve Euratom'un kurucu altı devletinden biri oldu."
+  },
+  {
+   "kimlik": "m-030336",
+   "t": "1957-03-25",
+   "b": "Lüksemburg, Roma Antlaşmaları ile AET'nin kurucu altı devletinden biri oldu."
+  },
+  {
+   "kimlik": "m-030337",
+   "t": "1957-03-25",
+   "b": "Roma Antlaşması ile AET'nin kurucusu oldu"
+  },
+  {
+   "kimlik": "m-030338",
+   "t": "1957-03-25",
+   "b": "Roma Antlaşması'yla AET'nin kurucu üyesi oldu."
+  },
+  {
+   "kimlik": "m-030339",
+   "t": "1957-03-25",
+   "b": "Roma Antlaşması'yla Avrupa Ekonomik Topluluğu'nun kurucu üyesi oldu"
+  },
+  {
+   "kimlik": "m-030388",
+   "t": "1958-10-04",
+   "b": "V. Cumhuriyet anayasası yürürlüğe girdi (De Gaulle dönemi)"
+  },
+  {
+   "kimlik": "m-030534",
+   "t": "1962-03-18",
+   "b": "Évian Anlaşmaları imzalandı; ateşkes 19 Mart'ta yürürlüğe girdi."
+  },
+  {
+   "kimlik": "m-030535",
+   "t": "1962-03-18",
+   "b": "Évian Anlaşmaları Cezayir Savaşı'nı bitirdi; Fransa 3 Temmuz 1962'de bağımsızlığı tanıdı, 5 Temmuz resmî bağımsızlık günü oldu"
+  },
+  {
+   "kimlik": "m-031622",
+   "t": "1992-02-07",
+   "b": "Maastricht Antlaşması imzalandı."
+  },
+  {
+   "kimlik": "m-039220",
+   "t": "1920-08-16",
+   "b": "Varşova Muharebesi: Polonya karşı saldırısı Kızıl Ordu'yu geri attı"
+  },
+  {
+   "kimlik": "m-039226",
+   "t": "1921-03-18",
+   "b": "Riga Antlaşması Polonya-Sovyet Savaşı'nı bitirdi"
+  },
+  {
+   "kimlik": "m-950112",
+   "t": "1878-08-19",
+   "b": "Saraybosna sokak çatışmalarıyla işgal edildi"
+  }
+ ],
+ "kunyeler": [
+  "belarus-halk-cumhuriyeti",
+  "danzig-serbest-sehri",
+  "polonya",
+  "polonya-genel-hukumeti",
+  "polonya-halk"
+ ]
+}

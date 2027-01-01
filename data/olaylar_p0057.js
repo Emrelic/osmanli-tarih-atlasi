@@ -210,7 +210,7 @@ window.OLAYLAR_P0057 = [
   gun:"26 Ağustos 1922",
   yer:"Afyon, Kocatepe", yer_id:"Karahisâr-ı Sâhib (Afyon)", kisiler:"Mustafa Kemal Paşa",
   d:"Sakarya'dan sonra bir yıl süren hazırlığın ardından Türk ordusu Afyon cephesinde genel taarruza geçti. TDV'nin Millî Mücadele ve Kütahya maddelerine göre Büyük Taarruz 26 Ağustos 1922 sabahı Afyon'dan başladı ve Yunan ordusunun direnişi kısa sürede kırıldı.",
-  kaynak:"milli-mucadele · kutahya · usak" },
+  kaynak:"milli-mucadele · kutahya · usak", ic_not_ikiz:"HAVVABOSLUK-0101: devletler.js 1922-08-26 «Büyük Taarruz başladı, Yunan ordusu Dumlupınar'da bozguna uğratıldı» kaydı bu maddeyle aynı olaydı, buraya birleştirildi." },
 
 {"taraflar":["osmanli"],"kimlik":"m-017704","toprak":true,"onem":3,"dunya":1,"bolge_onem":2,"puan_s":"v2","kapsam":"ic","t":"1922-08-27","k":"kazanc","etiket":["savas","kurtulus","konu-askeri"],"b":"Afyon'un kurtuluşu","gun":"27 Ağustos 1922","yer":"Afyon","yer_id":"Karahisâr-ı Sâhib (Afyon)","kisiler":"Mustafa Kemal Paşa","d":"Taarruzun ikinci gününde Yunan cephesi Afyon önlerinde yarıldı. TDV'nin Afyonkarahisar maddesine göre bizzat Mustafa Kemal Paşa'nın kumanda ettiği Büyük Taarruz sonunda Yunan kuvvetleri bozguna uğratıldı ve şehir 27 Ağustos 1922'de kurtarıldı. Bu gün Afyon'un kurtuluş günü olarak kutlanır.","kaynak":"afyonkarahisar","odak_yer":["Karahisâr-ı Sâhib (Afyon)"],"ic_not":"KASA bulgusu 172 · duzelt-leh-3112"},
 

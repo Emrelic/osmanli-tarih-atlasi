@@ -2,22 +2,22 @@
 
 ```
 {
- "toplam": 22980,
+ "toplam": 22976,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 87,
  "guvensiz": 55,
- "taninmayan": 3932,
- "guvenli": 14274,
- "ikincil": 4630,
+ "taninmayan": 3930,
+ "guvenli": 14266,
+ "ikincil": 4636,
  "kaynakliMadde": 0,
- "madde": 22666,
- "kaynak": 17698,
+ "madde": 22663,
+ "kaynak": 17742,
  "hashCarpisma": 1,
  "cipak": 944,
  "tdv": 1534,
- "okunmadi": 230,
+ "okunmadi": 228,
  "kaynaksizBorc": 216
 }
 ```
@@ -34,7 +34,7 @@ En çok geçen 25 kaynak:
 8. TDV İslâm Ansiklopedisi, «karakoyunlular» — 82 parça
 9. The Cambridge Medieval History, IV: The Byzantine Empire, Part I: Byzantium and its Neighbours — 74 parça
 10. TDV İslâm Ansiklopedisi, «gurcistan» — 73 parça
-11. TDV İslâm Ansiklopedisi, «bulgaristan» — 70 parça
+11. TDV İslâm Ansiklopedisi, «bulgaristan» — 69 parça
 12. Kontler (2002) — 67 parça
 13. archive.org/details/cambridgemedieva0004unse_l9b3 — 67 parça
 14. TDV İslâm Ansiklopedisi, «birinci-dunya-savasi» — 66 parça

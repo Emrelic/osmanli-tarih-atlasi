@@ -10299,30 +10299,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kesinlik": "gun",
   "sinir_id": [], "ic_not_ikiz":"LAB2-3112 birleştirme: tunus-beyligi-fransiz künyesindeki 1881-05-12 «Bardo Antlaşması ile Tunus Fransız himayesine girdi» kaydı aynı olaydı, buraya alındı.", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «12 Mayıs 1881’de Tunus beyi ile Bardo Antlaşması’nı imzalayarak bu eyaleti kendi himayelerine aldıklarını duyurdular» · TDV: tunus"
  },
- { "kimlik":"m-018623","toprak":true, 
-  "t": "1956-03-20",
-  "devlet": "tunus-krallik",
-  "taraflar": [
-   "tunus-krallik",
-   "tunus-beyligi-fransiz"
-  ],
-  "b": "Tunus bağımsızlığına kavuştu (Hüseynî krallığı) — Kartaca",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Kartaca",
-  "yer_id": "Kartaca (Carthage)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-siyasi",
-   "dogu-kuyruk-1281-2000"
-  ],
-  "d": "20 Mart 1956'da Tunus Fransız himayesinden çıkıp Hüseynî hânedanı yönetiminde bağımsız bir krallık oldu. Kartaca da bu krallığın toprağıydı.",
-  "kaynak": "TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus : «20 Mart 1956’da Tunus bağımsızlığına kavuşurken Hüseynî ailesinden Emîn Bey on dokuzuncu bey sıfatıyla … 27 Temmuz 1957 tarihine kadar Tunus kralı oldu» · University of Central Arkansas, DADM: Tunisia 1956-present",
-  "kesinlik": "gun",
-  "sinir_id": [], "ic_not_ikiz":"LAB2-3112 birleştirme: tunus-krallik künyesindeki 1956-03-20 «Fransa-Tunus protokolü: Bardo Antlaşması feshedildi, Tunus bağımsız krallık oldu.» kaydı aynı olaydı, buraya alındı. Birleşen kaydın kaynağı: https://uca.edu/politicalscience/dadm-project/middle-eastnorth-africapersian-gulf-region/tunisia-1956-present.", "ic_not_kaynak":"LAB2-3112: kaynak alanından iç notlar ayıklandı; önceki: TDV İslâm Ansiklopedisi «Tunus», https://islamansiklopedisi.org.tr/tunus (açıldı 22.10.2026): «20 Mart 1956’da Tunus bağımsızlığına kavuşurken Hüseynî ailesinden Emîn Bey on dokuzuncu bey sıfatıyla … 27 Temmuz 1957 tarihine kadar Tunus kralı oldu» · University of Central Arkansas, DADM: Tunisia 1956-present"
- },
  { "kimlik":"m-018630", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Kartaca yerleşiminin sahibi Tunus Krallığı (Hüseynî) iken Tunus Cumhuriyeti oldu.»","toprak":true, 
   "t": "1957-07-27",
   "devlet": "tunus",

@@ -250,11 +250,11 @@ window.KRONOLOJI_COK_INCE_GD_ASYA = [
   ic_not_d:"`gova-makassar` künyesi t:1667-11-18 (Bungaya) ile bitiyor ama Somba Opu 1669'da düştü; künye penceresi iki yıl erken bitmiş olabilir — bu yüzden taraf olarak yalnız bugis + hollanda yazıldı, Gova künyeye bağlanamadı." },
 
 // ── BANJAR ─────────────────────────────────────────────────────────
-{ kimlik:"m-014061","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Batavia"], t:"1787-01-01", k:"siyasi",tur:"siyasi", b:"Banjar Sultanı VOC ile antlaşma yaptı — sultanlık Hollanda'ya vasal oldu",
-  gun:"1787 (yıl)", yer:"Banjarmasin", kisiler:"Tahmidullah II",
-  ic_not_ham_d:"Sultan Tahmidullah II, Hollanda Doğu Hindistan Şirketi ile 1787'de yaptığı antlaşmayla tahtını Hollanda'nın korumasına bıraktı, bazı bölgeleri ve ticaret tekelini Şirket'e devretti. Sultanlık bu tarihten sonra Hollanda'ya tâbi bir devlet olarak kaldı; 1860'ta ilga edildi (künyenin bitişi).", d:"Sultan Tahmidullah II, Hollanda Doğu Hindistan Şirketi ile 1787'de yaptığı antlaşmayla tahtını Hollanda'nın korumasına bıraktı, bazı bölgeleri ve ticaret tekelini Şirket'e devretti. Sultanlık bu tarihten sonra Hollanda'ya tâbi bir devlet olarak kaldı; 1860'ta ilga edildi.",
-  kaynak:"M. C. Ricklefs, A History of Modern Indonesia since c. 1200 (Stanford UP, 4. bs., 2008). Sayfa verilmedi.",
-  taraflar:["banjar-sultanligi","hollanda-dogu-hint"], etiket:["konu-siyasi","konu-diplomasi"] },
+{ kimlik:"m-014061","toprak":true,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", odak_yer:["Bancarmasin"], t:"1787-01-01", k:"siyasi",tur:"siyasi", b:"Banjar Sultanı VOC ile antlaşma yaptı — sultanlık Hollanda'ya vasal oldu",
+  gun:"1787 (yıl)", yer:"Banjarmasin", 
+  ic_not_ham_d:"Sultan Tahmidullah II, Hollanda Doğu Hindistan Şirketi ile 1787'de yaptığı antlaşmayla tahtını Hollanda'nın korumasına bıraktı, bazı bölgeleri ve ticaret tekelini Şirket'e devretti. Sultanlık bu tarihten sonra Hollanda'ya tâbi bir devlet olarak kaldı; 1860'ta ilga edildi (künyenin bitişi).", d:"1785'teki taht kavgasında Hollanda Doğu Hint Kumpanyası kendi adayını Banjar tahtına çıkardı; yeni sultan iki yıl sonra Kumpanya'yı metbu tanıdı. Hollandalılar 1797'de Banjarmasin'den çekildi, 1817'de geri dönüp yeni bir antlaşma yaptı.",
+  kaynak:"D. G. E. Hall, A History of South-East Asia (4. bs. 1981, okundu): «A dynastic upheaval in 1785 enabled them to gain a stronger hold by placing their candidate upon the throne, and two years later he recognized the Dutch East India Company as his sovereign lord» · «withdrawal from Banjermasin in 1797» · «The establishment of Dutch sovereignty over Banjermasin in January 1817»",
+  taraflar:["banjar-sultanligi","hollanda-dogu-hint"], etiket:["konu-siyasi","konu-diplomasi"], yer_id:"Bancarmasin", ic_not_kaynak:"HAVVABOSLUK-0101: önceki kaynak Ricklefs 2008 (sayfasız, okunmadı); ondan gelen cümleler çıkarıldı." },
 
 // ── PALEMBANG ──────────────────────────────────────────────────────
 { kimlik:"m-014867","toprak":true,  onem:4, dunya:1, bolge_onem:3, puan_s:"v2", t:"1821-01-01", k:"askeri",tur:"askeri", b:"Hollanda Palembang'ı işgal etti — Sultan Mahmud Badaruddin II sürgüne gönderildi",
