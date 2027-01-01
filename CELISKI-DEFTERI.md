@@ -3663,3 +3663,9 @@ Alınış: 26-27 Temmuz 1967 ve 27 Temmuz 1967 (Omeni, aynı makalenin iki yeri)
 
 ## Ç-AFRIKA1912-0101-5 (Gaborone, 1 Ocak 2027)
 Yönetimin Mahikeng'den taşınması: 1964 ve 1965 (Mgadla, aynı makalenin iki yeri). KARAR: 1965. AÇIK.
+
+## Ç-AFRIKA1912B-0101-1 (Fumban, 1 Ocak 2027)
+Fransız idaresine geçiş: 1916 sonu (Orosz 2015, par. 12) · aynı makalenin 10. notu «Circonscription de Foumban, Rapport politique … 1-31 mai 1916» raporunu anar; Moberly (s. 422) paylaşımı Mart 1916 dolayında anlatır, yer adı vermez. KARAR: 1916, yıl düzeyi (1 Aralık vekil). AÇIK.
+
+## Ç-AFRIKA1912B-0101-2 (Bucumbura, 1 Ocak 2027)
+Belçika birliklerinin girişi: 6 Haziran 1916, saat 18 (Lederer, arşiv dipnotlu) · 2 Haziran (VRT, 19.9.2016; hakemli değil). KARAR: 6 Haziran. KAPALI.
