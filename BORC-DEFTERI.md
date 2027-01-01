@@ -4784,3 +4784,6 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-585 (01.01.2027, HAVVA, harita gezisi): m-018217 (Gondar, 1941): madde teslimi 27 Kasım'a, veri Habeşistan'daki işgalin sonunu 30 Kasım'a koyuyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-586 (01.01.2027, HAVVA, harita gezisi): m-017964 (Habeşistan, 1941): güneybatı ve orta Habeşistan'da işgalin toplu olarak 30 Kasım 1941'e dek sürmesi şüpheli. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-587 (01.01.2027, HAVVA, harita gezisi): Güney Kasai (Kongo, 1960-62): ne madde ne Bakwanga noktası var. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-588 (01.01.2027, HAVVA, harita gezisi): m-030943 (Mozambik, 1974): 21 Ekim olayı ve "yüzlerce beyaz öldü" bilgisi, 7-10 Eylül'ü anlatan tek makaleye dayanıyor olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-589 (01.01.2027, HAVVA, harita gezisi): m-032003 (Nijer, 1999): Tandja 24 Kasım'da seçildi, göreve 22 Aralık 1999'da başlamış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-590 (01.01.2027, HAVVA, harita gezisi): m-031855, m-030927, m-031403, m-031552, m-031703, m-031860, m-031969, m-032003 (Afrika 1912 sonrası): tek kaynakları Britannica, kurala göre sayılmaz. Akademik teyit denenmedi.
