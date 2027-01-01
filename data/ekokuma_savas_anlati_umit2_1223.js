@@ -805,7 +805,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Sisin içinde kazanılan, bir hatayla kaybedilen savaş: Konya'da Reşid Mehmed Paşa esir düştü",
   "olay": [
-   "1832-12-21|Konya Meydan Muharebesi — Osmanlı sadrazamının esir alınması"
+   "1832-12-21|Konya Meydan Muharebesi: sadrazam esir düştü"
   ],
   "kisa": "21 Aralık 1832'de yoğun sis altında yapılan muharebede, üstünlüğü ele geçiren Osmanlı ordusu serdar-ı ekrem Reşid Mehmed Paşa'nın Mısır atlıları arasına girip esir düşmesiyle çözüldü.",
   "metin": "Mısır ordusu Kasım 1832'de Konya'ya gelip Aslım bataklığını arkasına alarak şehrin doğusunda mevzilendi; sağ kanatta İbrahim Paşa, solda Süleyman Paşa vardı. Çoğu Rumeli'den toplanmış, eğitimsiz Osmanlı ordusu 20 Aralık'ta Dokuzun Hanı'nda ordugâh kurdu; sağ kanatta serdar-ı ekrem Reşid Mehmed Paşa, solda Şam Valisi Hacı Ali Paşa duruyordu. 21 Aralık sabahı yoğun sis Osmanlı toplarını işlemez kıldı; süvarileri 08.30'da saldırdı ama savunmayı aşamadı, piyade Mısır sol kanadını bozdu fakat İbrahim Paşa durumu toparladı. Akşama doğru üstünlük Osmanlılardaydı; Reşid Mehmed Paşa askerini cesaretlendirmek için öne çıktı, kendi askeri sanıp Mısır atlıları arasına girdi ve esir alındı. Gece yarısına dek savaşan ordu haberi Dokuzun Hanı'nda öğrenince paniğe kapıldı ve Akşehir'e çekildi.",
@@ -830,7 +830,7 @@ window.EKOKUMA_SAVAS_ANLATI_UMIT2_1223 = [
   "tur": "savas-hikayesi",
   "baslik": "Konya 1832'nin hesabı: 65 bin Osmanlı, 20 bin Mısırlı ve birbirini tutmayan ölü sayıları",
   "olay": [
-   "1832-12-21|Konya Meydan Muharebesi — Osmanlı sadrazamının esir alınması"
+   "1832-12-21|Konya Meydan Muharebesi: sadrazam esir düştü"
   ],
   "kisa": "Kış'a göre Osmanlı ordusu 65.000, Mısır ordugâhı 20.000 kişiydi; kayıplar Mısır'da 300 ölü 500 yaralı, Osmanlı'da 1.500 ölü 2.000 yaralı, ama başka yazarlar 15.000-30.000 Osmanlı ölüsü verir.",
   "metin": "Salih Kış'a göre Akşehir'de toplanan Osmanlı birliklerinin mevcudu 65.000 kişiydi; çoğunluğu Rumeli'den gelen Arnavut ve Boşnak askerlerdi. Konya'daki Mısır ordugâhında ise 20.000 asker vardı, çoğu fellahtı; aşiret ve gönüllü katılımları da anılır. Mısır'ın 36 topu vardı; Osmanlı topçusunun 'sayıca üstün' olduğu yazılır ama rakamı verilmez. Kış'ın verdiği zayiat: Mısır 300 ölü, 500 yaralı; Osmanlı 1.500 ölü, 2.000 yaralı. Aynı makale, Rıfat Uçarol ve Enver Ziya Karal'ın Osmanlı kaybını 30.000, Erik Jan Zürcher'in 15.000 ölü verdiğini yazar ve bu rakamları abartılı bulur. Reşid Mehmed Paşa'nın esir düşmesinin ardından Rumeli'den toplanan yaklaşık 10.000 paralı Arnavut ve Boşnak askerin ordudan firar ettiği de aktarılır.",

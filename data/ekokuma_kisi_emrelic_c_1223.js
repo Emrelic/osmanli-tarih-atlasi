@@ -62,7 +62,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "kimdir-melik-kamil",
   "baslik": "el-Melikü'l-Kâmil kimdir?",
   "olay": [
-   "1229-02-24|Sultan el-Kâmil, İmparator II. Friedrich ile yaptığı antlaşmayla Kudüs'ü sınırlı koşullarla Haçlılara bıraktı."
+   "1229-02-24|Kâmil-II. Friedrich antlaşması: Kudüs Haçlılara bırakıldı"
   ],
   "kisa": "Kudüs'ü 1229'da diplomasiyle II. Friedrich'e bırakan Eyyûbî Mısır sultanı.",
   "metin": "el-Melikü'l-Kâmil, Âdil'in oğlu ve Eyyûbîlerin Mısır sultanıydı. Dımaşk hâkimi kardeşi Muazzam 1227'de ölünce güney Suriye ve Filistin'de otoritesini kurma fırsatı doğdu; tam o sırada imparator II. Friedrich Haçlı ordusuyla geldi. Uzun görüşmelerden sonra 1229'da Yafa Antlaşması yapıldı: Harem-i Şerif Müslümanların elinde kalacak, Kudüs, Beytüllahim, Nâsıra ve Sayda çevresi Hıristiyanlara bırakılacak, şehir on yıl boyunca tahkim edilmeyecekti. Sultan umumi tepkiden çekinerek öteki Eyyûbî meliklerine de yemin ettirdi. İki hükümdar felsefe, geometri ve doğa bilgisi üzerine de yazıştı.",
@@ -76,7 +76,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
   "id": "hatirlandi-melik-kamil",
   "baslik": "el-Melikü'l-Kâmil nasıl hatırlandı?",
   "olay": [
-   "1229-02-24|Sultan el-Kâmil, İmparator II. Friedrich ile yaptığı antlaşmayla Kudüs'ü sınırlı koşullarla Haçlılara bıraktı."
+   "1229-02-24|Kâmil-II. Friedrich antlaşması: Kudüs Haçlılara bırakıldı"
   ],
   "kisa": "Kudüs'ün teslimi İslam dünyasında tepki çekti; Friedrich'le dostluğu ise Batı'da da kınandı.",
   "metin": "Kâmil, Kudüs'ü boşaltınca İslam dünyasında tepkiler yükseldi. Sultan kendini savunmak için Abbâsî halifesine ve doğuya elçi gönderdi; Haçlılara yalnız harap kilise ve manastırların bırakıldığını, Mescid-i Aksâ'nın Müslümanlarda kaldığını, Müslüman valilerin hâkimiyetinin sürdüğünü duyurdu. Fakat Müslümanları yatıştıramadı. Karşı tarafta da papa, aforozlu Friedrich'in yaptığı antlaşmayı tanımadı. Modern çalışmalarda ise olay, Kudüs'ün ilk kez barış yoluyla Hıristiyanlara bırakılması ve iki hükümdarın ilmî yazışması yönüyle Haçlı seferleri tarihinde bir istisna sayılır; antlaşma, ihlallere rağmen Kâmil'in ölümüne kadar sürdü.",

@@ -126,7 +126,7 @@ window.EKOKUMA_HAVVA_ISLAM_1215 = [
   ic_not:"Tek kaynak. TDV 'Haziran 747' der, atlas 0747-01-01: ay çelişkisi (ÇELİŞKİ 2); düzeltme adayı 0747-06. İkinci kaynak okunmadı: yayin_adayi:false. || TEK CİDDİ KAYNAK (Emre kararı 22.12.2026): TDV İslâm Ansiklopedisi, «ebu-muslim-i-horasani» maddesi; sayfa metni Chrome'da tam açıldı, kartın bütün yıl/gün/rakamları sayfada bulundu, kartın TDV dışı/okunmamış öğeleri kartta zaten beyanlı (25.12.2026, ek-okuma-teyit-1225). Eski ikinci-kaynak şartı 22.12 kuralıyla kalktı." },
 { id:"sebep-sonuc-merv-nasr-748", tur:"sebep-sonuc",
   baslik:"Merv'in düşmesi Horasan'ı Emevîlerden nasıl kopardı?",
-  olay:["0748-01-15|Nasr b. Seyyâr Merv'i terk etti; Horasan Abbâsî ihtilâlcilerinin eline geçti"],
+  olay:["0748-01-15|Nasr b. Seyyâr Horasan'ın merkezi Merv'i Abbâsî isyancılara bıraktı"],
   kisa:"Ebû Müslim 15 Ocak 748'de Horasan merkezi Merv'i alınca Emevî valisi Nasr b. Seyyâr Serahs, Tûs ve Nîşâbur'a çekildi.",
   metin:"Ebû Müslim Merverrûz, Herat, Nesâ, Ebîverd ve Belh'i aldıktan sonra Yemânî kabilelerin lideri Ali b. Kirmânî ile anlaştı. TDV'ye göre 9 Cemâziyelevvel 130 (15 Ocak 748) tarihinde Horasan eyaletinin merkezi Merv ele geçirildi ve Nasr b. Seyyâr sırasıyla Serahs, Tûs ve Nîşâbur'a çekilmek zorunda kaldı. Ertesi yıl Kahtabe b. Şebîb'in ordusu Tûs yakınında Nasr'ı yendi; Nasr Kûmis'e kaçtı. Böylece Horasan'daki Emevî güçleri çöktü.",
   kesinlik:"kesin", yayin_adayi:true,

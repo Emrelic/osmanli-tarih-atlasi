@@ -3714,3 +3714,18 @@ Encyclopedia of Ukraine, «Buchach Peace Treaty» (okundu): 16 Ekim 1672 · TDV 
 
 ## Ç-HAVVABOSLUK-0101-5 (Lublin'in Almanlardan alınışı, 1 Ocak 2027)
 Encyclopaedia Judaica, «Lublin» (okundu): 24 Temmuz 1944 · IPN Przystanek Historia, «Wróg przed nami, wróg za nami» (no. 124927, okundu): şehir «ostatecznie zajęty 25 lipca». KARAR: AÇIK; 24 Temmuz kullanıldı, fark bir gün (çarpışma 22-25 Temmuz arasında sürdü).
+
+## Ç-IKIZ-0101-1 (Niş'in geri alınışı, 1 Ocak 2027)
+m-940113: C. Falls, Military Operations Macedonia, c.2, s. 274 (kayıttaki atıf): muharebe 10 Ekim 1918'de başladı, Sırplar öğleyin şehirdeydi; kaynak giriş gününü ayrıca yazmaz · m-017348: 1914-1918-online, Tasić ve Bjelajac (kayıttaki atıf): 12 Ekim 1918. KARAR: AÇIK; iki madde birleştirilmedi.
+
+## Ç-IKIZ-0101-2 (Tantauco Antlaşması'nın günü, 1 Ocak 2027)
+m-014975: 14 Ocak 1826, kayıtta gün teyitsiz · m-014976: 15 Ocak 1826, Collier ve Sater (2004), kayıtta sayfa doğrulanmadı; gezi notu 18-19 Ocak'ı da anar. KARAR: AÇIK; gün veren bir kaynak okunmadı, iki madde birleştirilmedi.
+
+## Ç-IKIZ-0101-3 (Dimyat'ın VII. Haçlı Seferi'nde alınışı, 1 Ocak 2027)
+m-007132: Monfrin, CRAI 120/2 (1976) 268-285 (kayıttaki alıntı): 6 Haziran 1249 · m-007133: TDV «Eyyûbîler» (kayıttaki alıntı): 8 Haziran 1249. KARAR: AÇIK; üçüncü kaynak aranmadı, iki madde birleştirilmedi.
+
+## Ç-IKIZ-0101-4 (Kudüs'ü Haçlılara bırakan Kâmil-Friedrich antlaşması, 1 Ocak 2027)
+m-006821: TDV «Eyyûbîler» (kayıttaki alıntı): 24 Şubat 1229 · m-023141 (kudus-kralligi künyesi): 18 Şubat 1229, kayıttaki dayanak Vikipedi ile Columbia Encyclopedia. KARAR: AÇIK; TDV günü kalır, 18 Şubat için akademik kaynak okunmadı, künye maddesi birleştirilmedi.
+
+## Ç-IKIZ-0101-5 (İzladi Derbendi muharebesi: gün ve sonuç, 1 Ocak 2027)
+m-009605 (Osmanlı listesi): Osmanlı savunması geçitte tutundu; TDV «Murad II» (kayıttaki alıntı) haçlıların durdurulduğunu, 24 Kasım 1443 gününü verir · m-024522 (macaristan künyesi): Osmanlı kuvvetleri bozguna uğradı; kayıttaki dayanak TDV «İzladi» ve «Macaristan», gün 12 Aralık 1443 (Cîmpeanu 2024, Babinger). KARAR: AÇIK; gün önceki hakemle 12 Aralık, sonuç anlatısı çelişik olduğu için birleştirilmedi.

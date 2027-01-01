@@ -21,13 +21,6 @@ window.KRONOLOJI_OZBEK = [
 
 // ══════════════ BUHARA — ŞEYBÂNÎ DÖNEMİ (1500-1599) ══════════════
 
-{ taraflar: ["buhara", "timurlu"], kimlik:"m-010332","toprak":true,  t:"1500-01-01",
-  b:"Şeybânî Han Buhara'yı ele geçirdi, Şeybânî devletinin kuruluşu",
-  tur:"kurulus", onem:5, dunya:2, kapsam:"dis",
-  etiket:["askeri","toprak-kazanc","kurulus","buhara","konu-askeri","konu-siyasi"],
-  yer_id:"Buhara",
-  d:"Özbek boylarının başındaki Muhammed Şeybânî Han, çökmekte olan Timurlu hâkimiyetindeki Mâverâünnehir'e girip Buhara'yı aldı; 905-913/1500-1507 arasında bölgenin hemen bütün şehirleri sırayla Şeybânî hâkimiyetine geçecekti. Bu, Timurlu-sonrası Orta Asya'da üç asır sürecek Özbek hanlıkları çağının başlangıcıdır.",
-  kaynak:"TDV, madde: seybaniler" },
 
 // m-010362 (Semerkant 1501) data/olaylar_2s_0919.js'e taşındı (EMRELIC 11.12.2026: s: kırılması oldu).
 

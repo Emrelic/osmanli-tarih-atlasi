@@ -262,11 +262,6 @@ window.KRONOLOJI_GURCISTAN = [
   d:"II. Herakli'nin ölümüyle Kartli-Kaheti tahtına oğlu XII. Georgi geçti; kısa süren bu son saltanat, üç yıl sonra Rusya'nın doğrudan ilhakıyla sona erecekti.",
   kaynak:"ESBE (Brockhaus-Efron) «Грузия», https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%93%D1%80%D1%83%D0%B7%D0%B8%D1%8F (19.12.2026 okundu). Kaynağın verdiği: 1798 (ESBE: Ираклию († 1798) наследовал Георгий XIII — ESBE sayısı XIII; gün yok) [yalnız yıl teyitli; gün teyitsiz]" },
 
-{ kimlik:"m-014416","toprak":true,  t:"1801-09-24", b:"Kartli-Kaheti Çarlığı'nın Rusya tarafından ilhakı", tur:"son", onem:5, dunya:4, kapsam:"dis",
-  etiket:["toprak-kayip","siyaset","konu-askeri","konu-siyasi"],
-  yer_id:"Tiflis",
-  d:"Çar I. Aleksandr'ın 12 Eylül 1801 (Jülyen; Gregoryen karşılığı 24 Eylül — t alanı HAVVA koşusu sonrası toplu düzeltilecek) tarihli manifestosuyla Kartli-Kaheti Çarlığı feshedilip doğrudan Rusya'nın bir eyaleti ilan edildi; 793 yıl önce III. Bagrat'ın kurduğu Gürcistan Krallığı'nın son ve en büyük parçası böylece bağımsızlığını tamamen yitirdi. Bu ilhak, Osmanlı-İran-Rusya üçgeninde Transkafkasya'nın kalıcı olarak Rusya'ya geçişinin başlangıç noktasıdır.",
-  kaynak:"gurcistan (TDV, madde: gurcistan — '12 Eylül 1801 tarihli emirle Rusya'nın bir eyaleti ilân')" },
 
 // === E) İMERETİ'NİN AYRI YAZGISI (1804-1810) =================================
 { kimlik:"m-014463","toprak":true,  t:"1804-05-07", b:"İmereti ve Guriya'nın Rusya ile birleşmesi", tur:"antlasma", onem:4, dunya:2, kapsam:"dis",

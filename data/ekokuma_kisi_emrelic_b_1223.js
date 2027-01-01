@@ -305,7 +305,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-gazneli-mahmud",
   "baslik": "Gazneli Mahmud nasıl hatırlandı?",
   "olay": [
-   "0998-01-01|Mahmud, kardeşi İsmâil'i yenip Gazneli tahtına çıktı"
+   "0998-03-03|Mahmud kardeşi İsmâil'i yenerek Gazneli tahtına çıktı"
   ],
   "kisa": "Şairlerin dünya hükümdarı, savaş kitaplarının örnek komutanı.",
   "metin": "Gazneli Mahmud'un adı övgü edebiyatında cihan hükümdarı olarak yaşadı. Avfî'nin aktardığı bir şiir Kayser'i onun sakisi, Hint hükümdarı Çaypal'i muhafızı, Çin imparatorunu perdecisi sayar; Acem'de adalet gösterdiğini söyler. Askerlik üzerine yazan Fahr-i Müdebbir, ordu sevkinde, akıllılıkta, yiğitlikte ve işi vaktinde yapmada Sultan Mahmud gibi olunmasını öğütler. Kaynaklar onu İslâm dünyasında sultan unvanını kullanan ilk hükümdar olarak da anar. Arslan Durdu gibi modern araştırmacılar idarecilik ve teşkilatçılığını, ardında sağlam temelli bir devlet bırakmasını vurgular. Bu anlatılar övgü ağırlıklıdır; seferlerinin Hindistan'da bıraktığı hatıra ayrı bir tartışmadır.",
@@ -1442,7 +1442,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "III. Yezdicerd kimdir?",
   "olay": [
    "0632-01-01|III. Yezdicerd çocuk yaşta tahta çıkarıldı",
-   "0651-01-01|III. Yezdicerd Merv'de öldürüldü; Sâsânî devleti sona erdi"
+   "0651-01-01|III. Yezdicerd Merv'de öldürüldü: Sâsânî İmparatorluğu sona erdi"
   ],
   "kisa": "Taht kavgalarıyla zayıflamış devletin başına genç yaşta geçen son Sâsânî hükümdarı.",
   "metin": "Taht kavgalarında erkek veliahtların birçoğu öldürülünce ülkenin ileri gelenleri hanedandan genç III. Yezdicerd'i tahta oturttu; tahta çıkışında yaşı için 15, 20 ve 21 rivayetleri vardır. Zamanla yönetimi eline aldı, orduyu yeniden düzenledi. Ancak İslam fetihleri hızlandı: başkent Medâin alınınca kaçmak zorunda kaldı, Nihâvend yenilgisinden sonra ordusu dağıldı. Gittiği şehirlerde yerel yöneticilerden umduğu desteği bulamadı. Sonunda Horasan'da Merv'de ihanete uğrayıp öldürüldü; Sâsânî devleti böylece sona erdi. Ölüm yılı için kaynaklar 650-653 arasında farklı tarihler verir.",
@@ -1457,7 +1457,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "III. Yezdicerd nasıl hatırlandı?",
   "olay": [
    "0632-01-01|III. Yezdicerd çocuk yaşta tahta çıkarıldı",
-   "0651-01-01|III. Yezdicerd Merv'de öldürüldü; Sâsânî devleti sona erdi"
+   "0651-01-01|III. Yezdicerd Merv'de öldürüldü: Sâsânî İmparatorluğu sona erdi"
   ],
   "kisa": "İslam tarihçilerince şeytanlaştırılmayan, ülkesini savunan bir hükümdar.",
   "metin": "Usluer'e göre İslam tarihçileri Yezdicerd'i anlatırken çoğunlukla tarafsız kalmaya çalışmıştır: Müslümanlarla savaşmış olmasına rağmen onu şeytanlaştırılmış bir figür olarak öne çıkarmazlar; bazı pasajlarda ülkesini savunan ve direnen bir imparator olarak tasvir edilir. Sonunu anlatan rivayetler ise çeşitlidir: kimine göre yalnız ve kılık değiştirmiş hâlde bir değirmene sığınmıştır. Oğlu Fîrûz'un Türklerin himayesinde yaşadığı, kızlarının evlilikleri konusunda ise kaynakların ihtilaflı olduğu aktarılır.",
@@ -1529,7 +1529,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-muizzuddevle",
   "baslik": "Muizzüddevle kimdir?",
   "olay": [
-   "0945-12-19|Büveyhî Ahmed (Muizzüddevle) Bağdat'a girdi; Abbâsî halifesi Büveyhî vesayetine girdi",
+   "0945-12-19|Büveyhî Ahmed (Muizzüddevle) Bağdat'a girdi; şehir Büveyhî hâkimiyetine geçti",
    "0967-04-01|Muizzüddevle öldü; oğlu Bahtiyâr Büveyhî Irak emîri oldu"
   ],
   "kisa": "Bağdat'a girip Abbâsî halifesini sembolik bir konuma indiren Büveyhî emiri.",
@@ -1544,7 +1544,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-muizzuddevle",
   "baslik": "Muizzüddevle nasıl hatırlandı?",
   "olay": [
-   "0945-12-19|Büveyhî Ahmed (Muizzüddevle) Bağdat'a girdi; Abbâsî halifesi Büveyhî vesayetine girdi",
+   "0945-12-19|Büveyhî Ahmed (Muizzüddevle) Bağdat'a girdi; şehir Büveyhî hâkimiyetine geçti",
    "0967-04-01|Muizzüddevle öldü; oğlu Bahtiyâr Büveyhî Irak emîri oldu"
   ],
   "kisa": "Yargıya müdahalesi tepki çeken güçlü emir.",

@@ -6411,3 +6411,9 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-HAVVABOSLUK-0101-32 (denenmedi): Kwidzyn ve Malbork Ocak 1945'ten `s: polonya-halk`; komşu Elbing'de 5 Haziran/2 Ağustos 1945 düzeni var, aynı ölçüte indirilmeli.
 - [ ] B-HAVVABOSLUK-0101-33 (açılamadı): doğrudan görülmeyen kaynaklar: TDV «Kamaniçe» (Bucaş günü), IPN Szubarczyk (8 Ekim 1939 kararnamesi), RIHA Journal, Deeley (IBRU) ve Farram (17 Ağustos 1916 Timor protokolü), Qing shi gao (Tieling), Cambridge History of China c. 8.
 - [ ] B-HAVVABOSLUK-0101-34 (denenmedi): Belarus Halk Cumhuriyeti'nin Minsk'in kaybından sonra sürgünde bir hükûmetle sürdüğü bilgisi için akademik kaynak okunmadı; cümle m-029075'e ve künyeye yazılmadı. Künye bitişi (10 Aralık 1918) Minsk'in kaybıdır, BEYANLI YAKLAŞIKLIK.
+
+## IKIZ-0101 (1 Ocak 2027, dal duzelt-ikiz-0101)
+- [ ] B-IKIZ-0101-1 (denenmedi): 2.712 aday ikiz öbeği okunmadı; iş ~300 birleştirme sınırında durduruldu. Öncelik sıralı liste: denetim/IKIZ-ADAY-0101.tsv; tarayıcı: arac/ikiz_tara.js.
+- [ ] B-IKIZ-0101-2 (denenmedi): beş gün/sonuç çelişkisi için hakem araştırması yapılmadı (Ç-IKIZ-0101-1..5: Niş 1918, Tantauco 1826, Dimyat 1249, Kudüs 1229, İzladi 1443); maddeler birleştirilmedi.
+- [ ] B-IKIZ-0101-3 (denenmedi): 204 maddenin çevirisi bayat olabilir: denetim/CEVIRI-KUYRUK-IKIZ-0101.json.
+- [ ] B-IKIZ-0101-4 (denenmedi): Bor isyanı (16 Mayıs 1983) iki ayrı künyede duruyor (m-031292 sudan-cumhuriyeti, m-031293 guney-sudan-ozerk-bolge); tek çok taraflı maddeye taşınması gerekir.

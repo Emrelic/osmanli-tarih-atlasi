@@ -127,7 +127,7 @@ window.EKOKUMA_GENEL_G3_1214 = [
 
 { id:"sebep-sonuc-vestfalya-1648-pfalz-sekizinci-secicilik", tur:"sebep-sonuc",
   baslik:"Vestfalya'da Kış Kralı davası: Bavyera'ya bırakılan seçicilik, Pfalz'a ise «sekizinci» seçicilik",
-  olay:["1648-10-24|Vestfalya Barışı'nın imzalanması"],
+  olay:["1648-10-24|Vestfalya Barışı — Otuzyıl savaşları sona erdi, Kutsal Roma'nın birliği çözüldü"],
   kisa:"Avalon'daki Münster Antlaşması metnine göre seçici unvanı ve Üst Pfalz Bavyera Dükü Maximilian'da kaldı; Pfalz Kontu Karl Ludwig için Altın Bulla'ya göre ‘sekizinci’ yeni bir seçicilik kuruldu ve Alt Pfalz iade edildi.",
   metin:"Madde XII'ye göre Pfalz seçicilik unvanı, bütün hakları ve Üst Pfalz ile Cham Kontluğu, Maximilian ve Wilhelm kolunun erkek soyunda kalır; XIV'e göre İmparator ve Reich ‘kamu huzuru için’ Karl Ludwig ve Rudolf kolu soyu için sekizinci bir seçicilik kurulmasını kabul eder; XV'e göre Bohemya karışıklığından önceki Alt Pfalz topraklarının tümü iade edilir. XVIII, Wilhelm kolunun erkek soyu tükenirse Üst Pfalz'ın ve Bavyera seçiciliğinin Pfalz'a döneceğini, o zaman sekizinci seçiciliğin kalkacağını söyler. Hutchinson'a göre Friedrich 1621'de imparatorluk yasağıyla unvanlarından yoksun bırakılmış, seçici yetkisi 1623'te Bavyera Dükü'ne geçmişti.",
   kesinlik:"kesin",

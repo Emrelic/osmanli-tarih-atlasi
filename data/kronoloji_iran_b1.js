@@ -118,11 +118,6 @@ window.KRONOLOJI_IRAN_B1 = [
   kaynak:"TDV İslâm Ansiklopedisi, «Sebük Tegin» (https://islamansiklopedisi.org.tr/sebuk-tegin) — okundu: «Madru Mûy köyünde vefat etti (Şâban 387 / Ağustos 997)»; Caypal yenilgisi «(376/986)».",
   ic_not:"Hicrî Şâban 387 (≈997-07-?? tabular) ∩ Ağustos 997 → ayın ilk günü olarak 997-08-10 (Şâban 387 ≈ 997-08-10 → 09-07); ay hassasiyeti, gün teyitsiz. Taht mücadelesi cümlesi 'Gazneliler' maddesinden: Mahmud kardeşi İsmâil’i yenip tahta çıktı (388/998)." },
 
-{ taraflar: ["gazneli"], kimlik:"m-038322","toprak":false,  t:"0998-03-02", b:"Mahmud kardeşi İsmâil’i yenip Gazne tahtına çıktı", tur:"hukumdar", onem:5, dunya:3, kapsam:"ic",
-  etiket:["siyaset","hukumdar","konu-siyasi"], yer_id:"Gazne",
-  d:"Sebük Tegin’in vasiyetiyle tahta geçen İsmâil’i yenen Mahmud, Rebîülevvel 388’de (Mart 998) Gazneli tahtına çıktı. Bu andan itibaren Gazneli Devleti Hindistan, Horasan ve Hârezm’e uzanan bir imparatorluğa dönüşür.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Mahmûd-ı Gaznevî» (https://islamansiklopedisi.org.tr/mahmud-i-gaznevi) — okundu: Gazneli tahtına «Rebîülevvel 388 (Mart 998)»; «Gazneliler» maddesi: «İsmail’i mağlûp ederek Gazneli tahtını ele geçirdi (388/998)».",
-  ic_not:"Gün YOK: ay hassasiyeti. Rebîülevvel 388 ≈ 998-03-02 → 03-30 (tabular) ∩ Mart 998 → ilk gün 998-03-02. devletler.js’teki 0998-01-01 yalnız-yıl kaydının ay-hassas karşılığı. İki TDV maddesi uyumlu (bağımsız teyit değil)." },
 
 { taraflar: ["abbasi", "gazneli"], kimlik:"m-038323","toprak":false,  t:"0999-11-14", b:"Halife Kādir-Billâh Mahmud’a Yemînüddevle ve Emînü’l-mille unvanını verdi", tur:"idari", onem:3, dunya:2, kapsam:"dis",
   etiket:["siyaset","idari","konu-siyasi"], yer_id:"Bağdat",

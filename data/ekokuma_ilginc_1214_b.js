@@ -9,7 +9,7 @@ window.EKOKUMA_ILGINC_1214_B = [
 
 { id:"ilginc-mustasim-olum", tur:"tartisma", yayin_adayi:false,
   baslik:"Son Abbâsî halifesi nasıl öldü? Aç bırakılan, halıya sarılan, çuvalda ezilen",
-  olay:["1258-02-10|Halife Müsta‘sım Hülâgû'ya teslim oldu; Bağdat düştü, Abbâsî hilâfeti yıkıldı"],
+  olay:["1258-02-10|Moğollar Bağdat'ı aldı; Abbâsî hilâfetinin sonu"],
   kisa:"Halifenin teslimi belgelidir; ölüm biçimi ise kaynaktan kaynağa değişir: altın tabakla aç bırakma, halıya sarılıp ezilme, çuval, Hülâgû'nun eliyle öldürülme.",
   metin:"Teslim ile ölümü ayırmak gerekir. Yule-Cordier'in Marco Polo notlarına göre Bağdat 5 Şubat 1258'de alındı, halife 10 Şubat'ta Hülâgû'ya teslim oldu. Reşîdüddîn, halifenin 14 Safer 656 (20 Şubat 1258) Çarşamba akşamı Vakf köyünde, en büyük oğlu ve beş harem ağasıyla öldürüldüğünü yazar; yani gün sayısı belgeli çekirdeğe en yakın kısımdır. Ölüm biçimi ise anlatıdır. Marco Polo'ya göre Hülâgû, hazine kulesinde biriktirilen altını halifeye yemesini söyleyerek onu dört gün aç bırakır ve halife orada ölür. Aynı hikâyeyi Hayton, Ricold, Pachymeres ve Joinville'e bağlayan not, İbnü'l-Furât'ın aktardığı sürümde altın, gümüş ve mücevher dolu tabakların getirildiğini, sonra halife ile oğlunun çuvallara konup çiğnenerek öldürüldüğünü kaydeder. Vassâf'a göre kana susamış kılıcın halife kanına bulaşmaması için halı içine sarılıp ezildi. Ermeni tarihçiler Hülâgû'nun onu kendi eliyle öldürdüğünü yazar; Marino Sanuto ise boğazına erimiş altın döküldüğünü anlatır, ki bu Crassus hikâyesinin aktarılmış hâli sayılır. Neggaz'a göre bu çeşitlilik tesadüf değil: her yazar halifenin sonunu kendi okuyucusuna Abbâsî iktidarı hakkında bir yorum olarak kurmuştur.",
   ilgi:["ibret-verici","korkunc","gizemli"],

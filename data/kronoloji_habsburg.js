@@ -467,10 +467,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Ruslar ve Avusturyalılar Austerlitz'te kesin biçimde yenildi. Ardından gelen Pressburg Barışı ağır toprak kayıpları getirdi: Venedik, İstriya ve Dalmaçya Fransa'ya, bütün Ön Avusturya Bavyera'ya geçti — yaklaşık üç milyon nüfus.",
   kaynak:"Die Welt der Habsburger, 'Kaiser Franz II./I. und Napoleon': Austerlitz sonrası Pressburg Barışı, 1000 kare mil / üç milyon nüfus kaybı, Venedik-İstriya-Dalmaçya Fransa'ya, Ön Avusturya Bavyera'ya", yer_kon:[49.0667,16.8667] },
 
-{ kimlik:"m-014524","toprak":true,  t:"1806-08-06", b:"Kutsal Roma İmparatorluğu'nun sonu", tur:"son", onem:5, dunya:5, kapsam:"ic", yer_id:"Viyana",
-  etiket:["anayasa","hanedan","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
-  d:"Franz, Kutsal Roma imparatoru unvanından çekildi ve 844 yıllık imparatorluk sona erdi. Habsburg hanedanının dört yüz yıllık taç tekeli böylece bitti; hanedan artık yalnız kendi ülkelerinin hükümdarıydı.",
-  kaynak:"Die Welt der Habsburger, 'Kaiser Franz II./I. und Napoleon': \"On August 6, 1806, Franz abdicated as Emperor of the Holy Roman Empire, bringing to an end an existence spanning 844 years\"" },
 
 { kimlik:"m-014594","toprak":false,  t:"1809-07-06", b:"Wagram bozgunu", tur:"savas", onem:3, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["askeri","toprak-kayip","konu-askeri"],
@@ -492,10 +488,6 @@ window.KRONOLOJI_HABSBURG = [
   d:"Napolyon'un yenilgisinden sonra Avrupa'nın yeni düzenini kurmak üzere büyük güçler Viyana'da toplandı. Metternich kendisini \"Avrupa'nın arabacısı\" olarak görüyordu; kongre, Avusturya'nın kıta siyasetinin merkezine oturduğu andır ve Avusturya ulusal belleğinde imparatorluğun en parlak sahnesi sayılır.",
   kaynak:"Die Welt der Habsburger, 'Franz I. und das Kaisertum Österreich': Metternich kendini Viyana Kongresi'nde \"Kutscher Europas\" olarak görüyordu; kongre Napolyon sonrası yeni siyasî düzeni kurma çabasıydı · Dikkat: açılış GÜNÜ doğrulanmadı" },
 
-{ kimlik:"m-014775","toprak":true,  t:"1815-06-09", b:"Viyana Kongresi Nihaî Senedi", tur:"antlasma", onem:4, dunya:5, kapsam:"dis", yer_id:"Viyana",
-  etiket:["antlasma","toprak-kazanc","diplomasi","konu-askeri","konu-diplomasi"],
-  d:"Nihaî senetle Avusturya Lombardiya-Venedik'i aldı, Alman Konfederasyonu'nun başkanlığını üstlendi ve İtalya'daki üstünlüğünü kurdu. Belçika'dan çekilip Kuzey İtalya'ya yerleşen imparatorluk, bundan sonraki elli yıl boyunca İtalyan ve Alman birlik hareketlerinin karşısındaki güç olacaktı.",
-  kaynak:"Wien Geschichte Wiki, 'Wiener Kongress (1814/1815)', https://www.geschichtewiki.wien.gv.at/Wiener_Kongress_(1814/1815) — Schlussakte 9 Haziran 1815'te imzalandı; gün teyit" },
 
 // ══════════════════════════════════════════════════════════════════
 // VII. METTERNICH DÜZENİ, 1848 VE İKİ BÜYÜK YENİLGİ (1815-1866)

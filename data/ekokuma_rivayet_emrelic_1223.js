@@ -159,7 +159,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Ayasofya'nın adını melek mi koydu?",
   kisa:"Bizans halk anlatısında beyazlar giymiş bir melek, bekçi çocuğa görünür.",
   metin:"Osmanlı anlatıcılarının da yararlandığı Bizans \"Patria\" geleneğinde şöyle anlatılır: Ustalar kahvaltıdayken inşaatın başında mimarın oğlu bekçi kalır. Beyaz giysili bir hadım kılığında bir melek görünür; çocuğa, \"Tanrı'nın yapısı\", yani Kutsal Hikmet çabuk bitsin diye ustaları çağırmasını söyler. Kendisinin Tanrı'nın sözüyle buraya atandığını, çocuk dönene kadar bekleyeceğini de ekler. Ustalar çocuğu imparatora götürür, yapıya Ayasofya (Kutsal Hikmet) adı verilir.\n\nBu bir inşaat kaydı değil, yapının kutsallığını anlatan halk anlatısıdır. 15. yüzyıl Osmanlı yazarı bu sahneyi değiştirip rüyadaki ermişe ve Hızır'a yer açtı.",
-  kesinlik:"rivayet", olay:["1453-05-29|İstanbul'un fethi — Bizans İmparatorluğu sona erdi"],
+  kesinlik:"rivayet", olay:["1453-05-29|İstanbul'un fethi: Bizans İmparatorluğu sona erer, Kuzey Sporad adaları Venedik'e sığınır"],
   kaynak:"Günseli Gürel, YILLIK: Annual of Istanbul Studies 6 (2024), s. 9-29 (Patria anlatısı; A. Berger neşrine atıf)",
   yayin_adayi:true, ic_not:"23.12 okundu. Patria neşri ayrıca okunmadı." },
 
@@ -327,7 +327,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"İmparatorun elindeki küre düşerse",
   kisa:"Bir anlatıya göre Ayasofya önündeki atlı heykelin elindeki altın küre, fethin işareti sayılırdı.",
   metin:"Orhan Şaik Gökyay'dan aktarıldığına göre Bizans döneminde Ayasofya'nın önünde bir sütun üstünde Iustinianos'un atlı heykeli dururdu ve elinde altın bir küre vardı. İmparatorun dünyayı elinde tuttuğuna inanılıyor, bu kürenin, yani «kızıl elma»nın yere düşmesi Bizans dahil birçok ülkenin Türklerce alınacağının ve imparatorluğun çöküşünün işareti sayılıyordu. Kitabesinde «Bu top benim elimde durduğu sürece dünyaya sahibim» yazdığı ve Iustinianos'un «Beni yıkacak kimse buradan geçecektir» dediği de rivayet edilir.\n\nAynı heykel için başka anlatılar da vardır: İslam coğrafyacıları havadaki sağ elin insanları İstanbul'a çağırdığını, küredeki tılsımın ise şehri koruduğunu söyler.",
-  kesinlik:"rivayet", olay:["1453-05-29|İstanbul'un fethi — Bizans İmparatorluğu sona erdi"],
+  kesinlik:"rivayet", olay:["1453-05-29|İstanbul'un fethi: Bizans İmparatorluğu sona erer, Kuzey Sporad adaları Venedik'e sığınır"],
   kaynak:"Oğuz Şentürk, \"Hâkimiyetin Sembolü: Kızılelma\", Türk Dünyası Araştırmaları 123/242 (2019), s. 131-140 (O. Ş. Gökyay ve O. Turan aktarımı)",
   yayin_adayi:true, ic_not:"23.12 okundu. Gökyay'ın maddesi ayrıca okunmadı." },
 
@@ -351,7 +351,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Târık gemileri yaktı mı?",
   kisa:"Meşhur sahne, fetihten yaklaşık dört yüzyıl sonra yazılmış bir metinde geçer.",
   metin:"Anlatıya göre Târık b. Ziyâd boğazı geçip kendi adını alan dağın dibine demirledi, gemileri yaktı ve arkadaşlarına «Savaşın ya da ölün!» dedi. Bu sözler, yazarı bilinmeyen Fethu'l-Endelüs adlı eserde (1102 dolayı) yer alır; aynı metin Târık'ın dağda uyurken Peygamber'i rüyasında gördüğünü de anlatır.\n\nKiley Foster, Endülüs'ün fethini anlatan ilk Arapça kaynağın olaydan bir yüzyılı aşkın süre sonra yazıldığını, 12. ve 13. yüzyıl anlatılarının ise çok daha süslü olduğunu vurgular. Bu yüzden yakılan gemiler 711'in tutanağı değil, sonraki kuşakların fetih hikâyesinin parçasıdır.",
-  kesinlik:"rivayet", olay:["0711-01-01|Târık b. Ziyâd Endülüs'e (İspanya) geçti"],
+  kesinlik:"rivayet", olay:["0711-04-28|Târık b. Ziyâd Cebelitârık'a çıktı: Endülüs fethi başladı"],
   kaynak:"Kiley McIntosh Foster, Reinterpreting the Conquest: 9th-13th Century Portrayals of Andalusi History, Cornell Üniversitesi doktora tezi (2020), s. 33-34 ve giriş",
   yayin_adayi:true, ic_not:"23.12 okundu (ilgili bölümler). Fethu'l-Endelüs doğrudan okunmadı. Son cümledeki değerlendirme kaynak sıralamasından yapılan özettir." },
 
@@ -359,7 +359,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Gemide görülen rüya",
   kisa:"Fethin meşruluğu, Peygamber'in Târık'a müjde verdiği bir rüyayla anlatılır.",
   metin:"Endülüs anlatılarında Târık b. Ziyâd savaştan önce Peygamber'i rüyasında görür ve fetih müjdesini alır. Foster'a göre bu rüya hikâyesi ilk kez 10. yüzyılda Emevî Endülüs'ünde ortaya çıktı; sonraki metinlerde ayrıntıları değişti. Kimi anlatıda rüya gemide, boğazı geçerken; Fethu'l-Endelüs'te ise dağın dibine varınca görülür. İbn Beşküvâl'den aktarılan biçimde Peygamber ve dört halife suyun üstünde yürüyerek Târık'ın yanından geçer.\n\nPeygamber ona Müslümanlara iyi davranmasını ve verilen ahde uymasını emreder. Foster, rüyanın fethi önceden takdir edilmiş ve meşru göstermeye yaradığını belirtir.",
-  kesinlik:"rivayet", olay:["0711-01-01|Târık b. Ziyâd Endülüs'e (İspanya) geçti"],
+  kesinlik:"rivayet", olay:["0711-04-28|Târık b. Ziyâd Cebelitârık'a çıktı: Endülüs fethi başladı"],
   kaynak:"Kiley McIntosh Foster, Cornell Üniversitesi doktora tezi (2020), s. 33-37",
   yayin_adayi:true, ic_not:"23.12 okundu (ilgili bölümler). Arapça asıllar okunmadı." },
 
@@ -367,7 +367,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Süleyman'ın sofrası Endülüs'te mi bulundu?",
   kisa:"Fetih anlatılarında Kral Süleyman'a ait olduğu söylenen mücevherli bir sofra dolaşır.",
   metin:"Endülüs kaynakları, fetih sırasında Hz. Süleyman'a ait olduğu söylenen görkemli bir sofranın bulunduğunu anlatır. İlk anan İbn Habîb'e göre değerli maden ve taşlarla kaplı sofrayı Tuleytula'yı (Toledo) alan Mûsâ b. Nusayr buldu; birçok başka kaynak ise bulanın Târık olduğunu söyler. Bir anlatıda Mûsâ onu kıskanır, ikisi de Şam'a halifenin huzuruna çağrılır; Mûsâ buluşu kendine mal etmeye kalkınca Târık onu zekâsıyla alt eder.\n\nRâzî'ye göre sofra Endülüs'e, Kudüs'ü Nabukadnezar ile birlikte ele geçiren İşbân adlı hükümdar tarafından getirilmişti. Bazı araştırmacılar motifin Doğu kökenli olduğu kanısındadır.",
-  kesinlik:"rivayet", olay:["0711-01-01|Târık b. Ziyâd Endülüs'e (İspanya) geçti"],
+  kesinlik:"rivayet", olay:["0711-04-28|Târık b. Ziyâd Cebelitârık'a çıktı: Endülüs fethi başladı"],
   kaynak:"Kiley McIntosh Foster, Cornell Üniversitesi doktora tezi (2020), giriş ve «The Table of Solomon» bölümü (s. 112-113)",
   yayin_adayi:true, ic_not:"23.12 okundu (ilgili bölümler)." },
 
@@ -391,7 +391,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"«Şu küçük çelebi büyüsün»",
   kisa:"Menkıbeye göre Hacı Bayram Veli, İstanbul'u alacak kişinin beşikteki şehzade olduğunu söyler.",
   metin:"Fethin beş yüzüncü yılında derlenen menkıbelerden birine göre Hacı Bayram Veli Edirne'ye geldiğinde Fatih iki yaşındaydı. Babası Sultan Murad, «Şeyhim, İstanbul'u alabilecek miyim?» diye sorar. Hacı Bayram susar; padişah yalvarınca bir süre murakabeye dalar, sonra başını kaldırıp şehrin fethinin ona nasip olmadığını söyler: «Şu küçük çelebi hele büyüsün de seninle o zaman konuşuruz!»\n\nAbdülkadir Emeksiz, fetihle ilgili efsanelerin çoğunlukla olaydan sonra oluştuğunu hatırlatır; bu anlatı da sonucu bilinen bir fethi geriye dönük olarak müjdeler.",
-  kesinlik:"rivayet", olay:["1453-05-29|İstanbul'un fethi — Bizans İmparatorluğu sona erdi"],
+  kesinlik:"rivayet", olay:["1453-05-29|İstanbul'un fethi: Bizans İmparatorluğu sona erer, Kuzey Sporad adaları Venedik'e sığınır"],
   kaynak:"Abdülkadir Emeksiz, \"Efsanelerin İstanbul'u: Fetih ve Fatih\", İstanbul'un Fethi, Fatih ve Dönemi Sempozyumu II (Fatih Sempozyumları 2005-2006), s. 148-159",
   yayin_adayi:true, ic_not:"23.12 okundu. Menkıbenin asıl derlemesi doğrudan okunmadı." },
 
@@ -399,7 +399,7 @@ window.EKOKUMA_RIVAYET_EMRELIC_1223 = [
   baslik:"Hızır surların üstünde",
   kisa:"Anlatıya göre Akşemseddin fethin gününü bildi ve Hızır'ı askerin önünde gördü.",
   metin:"Bir anlatıya göre Akşemseddin fethin vaktini önceden söylemişti. Kendisine «Gaybı nereden bildin de hüküm verdin?» diye sorulunca, kardeşi Hızır ile ilm-i ledün yoluyla Konstantiniyye'nin fetih vaktini yokladıklarını anlatır. Kalenin alındığı gün Hızır'ı askerin önünde hisara yürürken görmüş, fetihten sonra da onu kale duvarının üstüne çıkmış, ayaklarını sarkıtıp otururken bulmuştur.\n\nEmeksiz'e göre Molla Fenari, Hacı Bayram ve Akşemseddin anlatıları fatihin kim olacağı konusunda birleşir. Akşemseddin'in Fatih'e yazdığı, onu fethe teşvik eden bir mektubu da Topkapı arşivindedir; mektup belge, Hızır sahnesi ise rivayettir.",
-  kesinlik:"rivayet", olay:["1453-05-29|İstanbul'un fethi — Bizans İmparatorluğu sona erdi"],
+  kesinlik:"rivayet", olay:["1453-05-29|İstanbul'un fethi: Bizans İmparatorluğu sona erer, Kuzey Sporad adaları Venedik'e sığınır"],
   kaynak:"Abdülkadir Emeksiz, \"Efsanelerin İstanbul'u: Fetih ve Fatih\", s. 148-159",
   yayin_adayi:true, ic_not:"23.12 okundu." },
 

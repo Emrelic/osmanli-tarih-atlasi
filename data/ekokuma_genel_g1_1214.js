@@ -89,7 +89,7 @@ window.EKOKUMA_GENEL_G1_1214 = [
 { id:"sebep-sonuc-harran-1104-arka-bolugun-savasmamasi",
   tur:"sebep-sonuc",
   baslik:"Harran 1104: Antakya ve Urfa Latinleri neden yenildi, yenilginin bedeli ne oldu?",
-  olay:["1104-05-07|Harran Savaşı: Antakya ve Urfa Haçlıları Sökmen ile Çökürmüş'e yenildi"],
+  olay:["1104-05-07|Harran Savaşı: Sökmen ile Çökürmüş Haçlıları yendi, Urfa Kontu Baudouin esir düştü"],
   kisa:"Stevenson'a göre ilk Latin bölüğü (Baudouin ve Joscelin) bozuldu ve esir düştü, Bohemund ile Tancred'in arka bölüğü savaşa girmedi; yenilgi Antakya'nın tutunuşunu zayıflattı ve Bohemund'un Avrupa'ya gidişine yol açtı.",
   metin:"Stevenson, Harran'ı 1104 baharında kuşatan Antakya ve Urfa Latinlerinin yaklaşan Müslüman orduya karşı çıktığını, iki gün sonraki savaşta Baudouin ile Joscelin'in komuta ettiği ilk bölüğün bozulup ikisinin esir düştüğünü yazar. Bohemund ile Tancred'in arka bölüğü savaşmadı, geri çekilirken Belih nehri geçişinde ağır kayıp verdi. Yenilgiden sonra Ermeniler Halep emirine yönelmeye hazırdı, Rum donanması Lazkiye limanını aldı; Bohemund yaz sonunda Avrupa'ya gitti (Stevenson, bunun kararını ‘muhtemelen’ Lazkiye'nin kaybına bağlar).",
   kesinlik:"tartismali",

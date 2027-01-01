@@ -10,7 +10,7 @@ window.EKOKUMA_ISLAM_B = [
 
 { id:"tartisma-kosedag-1243-iki-gun-ibn-bibi-ve-ibnul-adim", tur:"tartisma", yayin_adayi:true,
   baslik:"Kösedağ Savaşı hangi gün oldu? İbn Bîbî 1 Temmuz, İbnü'l-Adîm 3 Temmuz 1243 der",
-  olay:["1243-07-01|Kösedağ Savaşı'nda Moğollara ağır yenilgi"],
+  olay:["1243-07-01|Kösedağ Savaşı: Baycu Noyan'ın Moğol ordusu Selçuklu ordusunu yendi; Selçuklular Moğollar'a yıllık vergi vermeyi kabul etti"],
   kisa:"TDV'ye göre İbn Bîbî savaşı 11 Muharrem 641'e (1 Temmuz 1243), o günlerde yaşayan İbnü'l-Adîm 13 Muharrem'e (3 Temmuz) koyar. Atlas 1 Temmuz'u kullanır.",
   metin:"TDV 'Kösedağ Savaşı' maddesine göre Anadolu Selçuklu ordusu Moğollar karşısında yenildi. Tecrübeli kumandanlar ovaya inilmemesini savundu; kaynaklara göre savaştan önceki geceyi sultanla içki ve eğlenceyle geçiren genç kumandanlar 20.000 kişilik seçme bir kuvvetin yeteceğine Gıyâseddin Keyhusrev'i ikna etti. Ertesi gün bu birlik ovaya inip saldırdı, Moğollar düzmece kaçış ve çevirme taktiğiyle ordunun âdeta tamamını yok etti; emîrler ve devlet adamları sultanın yanına uğramadan kaçmaya başladı. Gün konusunda TDV iki kayıt verir: İbn Bîbî 641 yılının 11 Muharremi (1 Temmuz 1243), o günlerde hayatta olan İbnü'l-Adîm 13 Muharremi (3 Temmuz).",
   kesinlik:"tartismali",
