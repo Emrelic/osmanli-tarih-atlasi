@@ -424,11 +424,7 @@ window.KRONOLOJI_ANADOLU = [
 
 // ═══════════════════ ANADOLU (TÜRKİYE) SELÇUKLU DEVLETİ (1075-1308) ═══════════════════
 
-{ kimlik:"m-004769","toprak":true,  taraflar:["buyuk-selcuklu","bizans"], t:"1071-08-26", b:"Malazgirt zaferi Anadolu'nun kapısını açtı", tur:"savas",
-  onem:5, dunya:5, kapsam:"dis", etiket:["Malazgirt", "Büyük Selçuklu", "Bizans", "konu-askeri"],
-  yer_id:"",
-  d:"Büyük Selçuklu Sultanı Alparslan, Bizans İmparatoru IV. Romanos Diogenes'i Malazgirt'te ağır bir yenilgiye uğrattı; bu zafer Türkmen boylarının önündeki son büyük engeli kaldırarak Anadolu'nun kapılarını açtı. Anadolu Selçuklu Devleti'ni kuracak olan I. Süleyman Şah da bu fetih dalgasının içinde yer aldı.", ic_not_d:"(TDV `selcuklular` maddesinin taşıdığı baştaki bağlam; devletin kendisi 1075'te kurulacaktır.)",
-  kaynak:"selcuklular", yer_kon:[39.1467,42.5397] },
+{ kimlik:"m-004769", toprak:true, taraflar:["buyuk-selcuklu", "bizans", "selcuklu"], t:"1071-08-26", b:"Malazgirt zaferi Anadolu'nun kapısını açtı", tur:"savas", onem:5, dunya:5, kapsam:"dis", etiket:["Malazgirt", "Büyük Selçuklu", "Bizans", "konu-askeri"], yer_id:"", d:"Büyük Selçuklu Sultanı Alparslan, Bizans İmparatoru IV. Romanos Diogenes'i Malazgirt'te ağır bir yenilgiye uğrattı; bu zafer Türkmen boylarının önündeki son büyük engeli kaldırarak Anadolu'nun kapılarını açtı. Anadolu Selçuklu Devleti'ni kuracak olan I. Süleyman Şah da bu fetih dalgasının içinde yer aldı.", ic_not_d:"(TDV `selcuklular` maddesinin taşıdığı baştaki bağlam; devletin kendisi 1075'te kurulacaktır.)", kaynak:"selcuklular", yer_kon:[39.1467, 42.5397], kunye_disi:true, odak_yer:["İznik"], ic_not_ikiz:"İKİZ-0101: aynı olayı anlatan maddeler birleştirildi. «Malazgirt zaferi Anadolu'nun kapısını açtı» (m-022088, devletler.js, 1071-08-26)" },
 
 { kimlik:"m-004806","toprak":true,  ayni:"m-004846", taraflar:["selcuklu"], t:"1078-01-01", ic_not:"Çelişki: TDV «İznik» ana metni 1078, aynı madde Azîmî'den 1075 (467) fethini de aktarır. Yerleşim dilimi ve m-004846 ile aynı yıl (1078) alındı; CELISKI-DEFTERI Ç-POSTIT-1216-1 (post-it #227).", b:"I. Süleyman Şah tarafından kuruldu, İznik başkent oldu", tur:"kurulus",
   onem:5, dunya:2, kapsam:"ic", etiket:["kurulus", "İznik", "Süleyman Şah", "konu-siyasi"],
@@ -491,11 +487,6 @@ window.KRONOLOJI_ANADOLU = [
   kaynak:"selcuklular",
   ic_not_kaynak:"IZNIK-1097-1010: başlık 'I. Haçlı Seferi İznik'i aldı' idi — TDV'ye göre şehir Haçlılara DEĞİL Bizans'a teslim edildi (D206). TDV `iznik` gövdesi GET 200 (10 Ekim 2026), birebir: \"… gören Türkler, Bizans Kumandanı Manuel Butumites’le anlaşarak şehri ona teslim ettiler (19 Haziran 1097).\" · TDV `haclilar`: \"Yardım alma ümidi kalmayan İznik garnizonu da şehri Bizans imparatoruna teslim etmeyi tercih etti (19 Haziran 1097). İznik’i ele geçirip yağmalayamayan Haçlılar bir hafta sonra …\" · TDV `selcuklular` (kaynak alanı) yalnız ay verir: \"… İznik kaybedildi (Haziran 1097) …\"; gün iznik/haclilar'dan. · TDV `konya`: \"Selçuklular’ın İznik’i 19 Haziran 1097’de Bizans’a teslim etmesi üzerine Selçuklu hükümdar ailesi tarafından Konya başşehir olarak seçildi.\"" },
 
-{ kimlik:"m-005079","toprak":false,  taraflar:["selcuklu"], t:"1097-07-01", b:"Eskişehir (Dorylaion) yenilgisi", tur:"idari",
-  onem:4, dunya:4, kapsam:"dis", etiket:["Konya", "başkent", "I. Haçlı Seferi", "konu-idari"],
-  yer_id:"Eskişehir",
-  d:"İznik'in kaybından sonra I. Kılıcarslan'ın ordusu Eskişehir yakınında Haçlı ordusuna yenildi (Temmuz 1097). Selçuklular Marmara ve Batı Anadolu'yu Bizans'a bırakıp Orta Anadolu'ya çekilmek zorunda kaldı; Kılıcarslan Konya'yı devletin yeni merkezi yaptı.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-005147","toprak":false,  taraflar:["selcuklu"], t:"1101-01-01", b:"Niksar'da Haçlı ordusunun yok edilmesi", tur:"savas",
   onem:3, dunya:3, kapsam:"dis", etiket:["Haçlı Seferi", "Danişmendliler", "ittifak", "konu-askeri", "konu-diplomasi"],
@@ -743,11 +734,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. Alâeddin Keykubad, biri Konya-Aksaray, diğeri Kayseri-Sivas yolu üzerinde olmak üzere Sultan Hanı adını taşıyan iki muhteşem kervansaray yaptırdı; bu yapılar ticaret yollarının güvenliğini sağlama politikasının simgesi oldu.",
   kaynak:"keykubad-i" },
 
-{ taraflar: ["selcuklu", "harizmsah"], kimlik:"m-006834","toprak":false,  t:"1230-01-01", b:"Yassıçemen Savaşı", tur:"savas",
-  onem:4, dunya:4, kapsam:"dis", etiket:["Celâleddin Harizmşah", "Eyyûbîler", "ittifak", "konu-askeri", "konu-diplomasi"],
-  yer_id:"Erzincan",
-  d:"I. Alâeddin Keykubad, Eyyûbî müttefikleriyle birlikte Erzincan yakınındaki Yassıçemen'de Celâleddin Harizmşah'ın ordusunu 627 (1230) yılında ağır bir yenilgiye uğrattı; bu zaferle Selçuklu sınırları doğuda Erzurum ötesine ve Van gölü havzasına ulaştı.",
-  kaynak:"keykubad-i" },
 
 { kimlik:"m-006839","toprak":false,  taraflar:["selcuklu"], t:"1230-06-01", b:"Ahi Evran'ın esnaf teşkilatını kurması", tur:"sosyal",
   onem:3, dunya:1, kapsam:"ic", etiket:["Ahilik", "esnaf", "Ahi Evran", "konu-ekonomi", "konu-din", "konu-sosyal"],
@@ -797,11 +783,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Malatya doğumlu mutasavvıf Sadreddin Konevî, hocası İbnü'l-Arabî'nin ölümünden sonra yaklaşık 1241'de Konya'ya yerleşti; burada devlet adamları ve âlimlerle yakın ilişkiler kurdu, Mevlânâ Celâleddîn-i Rûmî ile yakın dostluk geliştirdi.",
   kaynak:"sadreddin-konevi" },
 
-{ kimlik:"m-007050","toprak":false,  taraflar:["selcuklu"], t:"1243-07-01", b:"Kösedağ Savaşı'nda Moğollara ağır yenilgi", tur:"savas",
-  onem:5, dunya:4, kapsam:"dis", etiket:["Kösedağ", "Moğollar", "yenilgi", "konu-askeri"],
-  yer_id:"",
-  d:"II. Gıyâseddin Keyhusrev komutasındaki Selçuklu ordusu, Sivas-Erzincan arasındaki Kösedağ'da Moğol kumandanı Baycu Noyan'ın kuvvetlerine ağır bir yenilgiye uğradı. Bozgun, Anadolu Selçuklu Devleti'nin bağımsız bir güç olarak sonunun başlangıcı sayılır; ardından gelen tâbiiyet antlaşmasıyla devlet fiilen Moğol/İlhanlı vesayetine girdi.",
-  kaynak:"selcuklular", yer_kon:[40.02,37.85] },
 
 { kimlik:"m-007053","toprak":true,  taraflar:["selcuklu"], t:"1243-07-15", b:"Kösedağ sonrası Moğollara tâbiiyet antlaşması", tur:"vassal",
   onem:4, dunya:4, kapsam:"dis", etiket:["Moğollar", "haraç", "İlhanlı", "konu-siyasi", "konu-diplomasi"],
@@ -893,11 +874,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Vezir Muînüddin Süleyman Pervâne, Tokat'ta Gökmedrese adıyla da bilinen darüşşifasını 1275 yılında yaptırdı.",
   kaynak:"bimaristan" },
 
-{ kimlik:"m-007599","toprak":false,  taraflar:["selcuklu"], t:"1277-04-15", b:"Elbistan Savaşı: Baybars'ın Moğolları yenmesi", tur:"savas",
-  onem:4, dunya:4, kapsam:"dis", etiket:["Memlükler", "Baybars", "Moğollar", "konu-askeri"],
-  yer_id:"Elbistan",
-  d:"Muînüddin Pervâne'nin çağrısı üzerine Anadolu'ya gelen Memlük Sultanı Baybars, Elbistan ovasında Moğol ordusunu ağır bir yenilgiye uğrattı (Zilkade 675 / Nisan 1277) ve Kayseri'de büyük sevgi gösterileriyle karşılandı; ancak Pervâne'nin kararsız tutumu yüzünden Anadolu'yu Moğol tahakkümünden kurtarma girişimi sonuçsuz kaldı.",
-  kaynak:"selcuklular", ic_not:"HAKEM 17.12 (HAVVA): gün 1277-04-01 -> 1277-04-15. Kaynak: Fırat Üniv. SBD (DergiPark 715900): 10 Zilkade 675 / 15 Nisan 1277; Keleş, TDA 123/242 (2019) s.63-72." },
 
 { kimlik:"m-007603","toprak":true,  taraflar:["selcuklu"], t:"1277-05-14", b:"Cimri hadisesi: Karamanoğlu'nun Konya'yı ele geçirmesi", tur:"isyan",
   onem:4, dunya:1, kapsam:"ic", etiket:["Karamanoğulları", "Cimri", "Alâeddin Siyavuş", "konu-isyan"],
@@ -1391,11 +1367,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Yavuz Sultan Selim'in Safevîler üzerine düzenlediği Çaldıran seferi sırasında Alâüddevle Bozkurt Bey, istenen desteği göndermeyi reddetti. Bu tutum, Osmanlı-Dulkadır ilişkilerini bozarak bir yıl sonraki Turnadağ Savaşı'nın zeminini hazırladı.",
   kaynak:"dulkadirogullari" },
 
-{ taraflar: ["dulkadir", "osmanli", "memluk"], kimlik:"m-010582","toprak":true,  t:"1515-06-13", ic_not_gun:"ÇELİŞKİ-1113 BEYLİKLER: TDV «Dulkadiroğulları» 13 Haziran 1515 (Ördekli, Göksun-Andırın) verir; olaylar_ek5 ve künye tabi zaten 13 Haziran; atlasın künye/kronoloji günü 12 Haziran'dı → TDV günü. Turnadağ adı TDV'de geçmez.", b:"Turnadağ Savaşı'nda Alâüddevle Yavuz'a yenilip öldürüldü", tur:"savas",
-  onem:5, dunya:3, kapsam:"dis", etiket:["Turnadağ", "Yavuz", "Alâüddevle", "yenilgi", "konu-askeri", "konu-kisiler"],
-  yer_id:"",
-  d:"Çaldıran seferine destek vermeyi reddeden Alâüddevle Bozkurt Bey'e karşı Yavuz Sultan Selim'in gönderdiği ordu, Turnadağ'da (Ördekli mevkii, Göksun-Andırın) Dulkadır kuvvetlerini ağır bir yenilgiye uğrattı; Alâüddevle savaş meydanında öldürüldü. Bu yenilgi, beyliğin bağımsızlığının fiilen sona erdiği dönüm noktasıdır — bir gün sonra yerine geçen Şehsuvaroğlu Ali Bey Osmanlı tâbiiyetini kabul edecekti. Dulkadiroğulları'nın tampon konumu böylece fiilen sona erdi ve Osmanlı, Memlük sınırına doğrudan komşu oldu.",
-  kaynak:"TDV İslâm Ansiklopedisi, «dulkadirogullari» (islamansiklopedisi.org.tr/dulkadirogullari)", yer_kon:[38.2,37.2] },
 
 { kimlik:"m-010583","toprak":true,  odak_yer:["Elbistan","Maraş"], taraflar:["dulkadir"], t:"1515-06-13", b:"Şehsuvaroğlu Ali Bey Osmanlı'ya tâbi oldu", tur:"vassal",
   onem:5, dunya:1, kapsam:"dis", etiket:["Osmanlı", "tabiiyet", "Ali Bey", "konu-siyasi"],
@@ -1486,11 +1457,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Umur Bey, Kantakuzenos'a destek amacıyla 380 gemi ve yaklaşık 20.000 askerden oluşan büyük bir donanmayla Trakya'ya çıktı. Bu, Aydınoğulları donanmasının kaydedilen en büyük deniz aşırı seferlerinden biriydi.",
   kaynak:"umur-bey", odak_kimlik:["aydin"], kapsam_genis:true },
 
-{ taraflar: ["aydin", "rodos-sovalyeleri"], kimlik:"m-008359","toprak":true,  t:"1344-10-28", b:"İzmir Liman Kalesi'nin Haçlılar tarafından alınması", tur:"toprak-kayip",
-  onem:5, dunya:3, kapsam:"dis", etiket:["İzmir", "liman", "Haçlı seferi", "kayıp", "konu-askeri", "konu-ulastirma"],
-  yer_id:"İzmir",
-  d:"Papalık, Venedik, Kıbrıs ve Hospitalier şövalyelerinin kurduğu Haçlı donanması (Aziz Birliği donanması), yaklaşık iki buçuk yıllık kuşatma baskısının ardından İzmir'in liman kesimini (Aşağı Kale) ele geçirdi. Umur Bey buna karşı ölene kadar sürecek bir baskı ve kuşatma politikası izledi. 1348'de kaleyi geri almaya çalışırken öldü; liman kalesi 1402'ye dek Latinlerin elinde kaldı.",
-  kaynak:"aydinogullari · Kenneth M. Setton, The Papacy and the Levant 1204-1571, c. I (American Philosophical Society, 1976)", ic_not_ikiz:"IKIZ-3112: kronoloji_rodos_sovalyeleri.js 1344-10-28 «İzmir Limanı Kalesi'nin Haçlı birliğince alınması» kaydı bu maddeyle aynı olaydı, buraya birleştirildi. Birleşen kaydın kaynağı: Kenneth M. Setton, The Papacy and the Levant 1204-1571, c. I (American Philosophical Society, 1976)" },
 
 { kimlik:"m-008368","toprak":false,  taraflar:["aydin"], t:"1345-01-17", b:"Umur Bey'in müttefik Türk donanmalarıyla Haçlı filosunu yenmesi", tur:"savas",
   onem:3, dunya:2, kapsam:"dis", etiket:["Haçlı donanması", "deniz savaşı", "ittifak", "konu-askeri", "konu-diplomasi"],

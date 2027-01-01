@@ -65,20 +65,8 @@ window.KRONOLOJI_INGILTERE_BIRLESIK2 = [
   kaynak:"UK Parliament, Hansard, «Neutrality of Belgium Treaty» (yazılı cevap, 5 Ağu. 1914) https://api.parliament.uk/historic-hansard/written-answers/1914/aug/05/neutrality-of-belgium-treaty — «signed at London on 19th April, 1839»; Madde VII: «Belgium … shall form an independent and perpetually neutral State»",
   ic_not:"Gün Hansard sayfasında okundu; metin çevirisi Hansard'dandır. Aynı gün devletler.js ve Hollanda/Avrupa dosyalarında kayıtlı; bu madde İngiliz yönüdür." },
 
-{ taraflar: ["ingiltere", "abd"], kimlik:"m-039025","toprak":true,  t:"1842-08-09", b:"Webster-Ashburton Antlaşması — Maine/New Brunswick sınırı çizildi", tur:"antlasma",
-  onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","ingiltere","kanada","konu-diplomasi"],
-  yer_id:"", odak_yer:["Madawaska (Maliseet)"],
-  d:"Britanya ile ABD arasında Washington'da imzalanan antlaşma, Maine ile Britanya Kuzey Amerikası (New Brunswick) arasındaki sınırı St. Croix'dan Saint-Laurent'e uzanan hatla belirledi.",
-  kaynak:"Avalon Project (Yale Law School), «Webster-Ashburton Treaty» https://avalon.law.yale.edu/19th_century/br-1842.asp — «Done, in duplicate, at Washington, the ninth day of August, Anno Domini one thousand eight hundred and forty-two»; Madde I (sınır tarifi)",
-  ic_not:"Gün metnin kapanış satırından okundu. Aynı gün kronoloji_sinir_amerika.js'te ABD yönüyle var." },
 
 
-{ taraflar: ["ingiltere", "abd"], kimlik:"m-039032","toprak":true,  t:"1846-06-15", b:"Oregon Antlaşması — Britanya-ABD sınırı 49. paralel olarak belirlendi", tur:"antlasma",
-  onem:3, dunya:2, kapsam:"dis", etiket:["antlasma","toprak-kayip","ingiltere","kanada","konu-diplomasi"],
-  yer_id:"", odak_yer:["Victoria (Fort Victoria)","Fort Langley","Fort Colvile"],
-  d:"Washington'da imzalanan antlaşmayla Oregon sorunu çözüldü: sınır 49. paralel boyunca Vancouver Adası'nı ayıran kanalın ortasına, oradan Juan de Fuca Boğazı yoluyla Pasifik'e uzandı. Vancouver Adası Britanya'da kaldı.",
-  kaynak:"Avalon Project (Yale Law School), «Oregon Treaty» https://avalon.law.yale.edu/19th_century/br-1846.asp — Madde I (49. paralel; «the middle of the channel which separates the continent from Vancouver's Island»); «Done at Washington, the fifteenth day of June … one thousand eight hundred and forty-six»",
-  ic_not:"Gün metnin kapanış satırından okundu. Aynı gün kronoloji_sinir_amerika.js'te ABD yönüyle var." },
 
 { taraflar: ["ingiliz-hindistani"], kimlik:"m-039057", t:"1857-09-14", b:"Delhi'ye hücum — Hint İsyanı'nın dönüm noktası", tur:"savas",
   onem:4, dunya:3, kapsam:"dis", etiket:["savas","isyan","ingiltere","hindistan","konu-askeri"],

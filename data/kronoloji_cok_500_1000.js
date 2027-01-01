@@ -17,11 +17,6 @@ window.KRONOLOJI_COK_500_1000 = [
     kaynak:"TDV: hulefa-yi-rasidin — '16’da (637) Şeyzer, Kınnesrîn, Halep, bir yıl sonra Antakya'",
     taraflar:["hulefa-yi-rasidin","bizans"], etiket:["toprak-kazanc","konu-askeri"] },
 
-  { kimlik:"m-002157","toprak":false,  onem:5, dunya:4, bolge_onem:5, puan_s:"v2", t:"0642-01-01", k:"savas",tur:"savas", b:"Nihâvend Savaşı: Sâsânî ordusu yenildi",
-    gun:"21 H. / 642 (TDV yıl verir)", yer:"Nihâvend", yer_id:"Nihâvend", kisiler:"III. Yezdicerd",
-    d:"Kādisiye'den sonra Nihâvend'de de yenilen Sâsânîler'in son hükümdarı III. Yezdicerd doğuya çekilip topraklarını peyderpey teslim etmek zorunda kaldı.",
-    kaynak:"TDV: sasaniler — 'Nihâvend (21/642) savaşlarında Sâsânîler’i yenilgiye uğratarak'",
-    taraflar:["hulefa-yi-rasidin","sasani"], etiket:["toprak-kazanc","konu-askeri"] },
 
   { kimlik:"m-002222","toprak":false,  onem:3, dunya:2, bolge_onem:3, puan_s:"v2", t:"0652-01-01", k:"savas",tur:"savas", b:"Selmân b. Rebîa Derbend'i aşıp Hazar başşehri Belencer'e kadar ilerledi",
     gun:"32 H. / 652-53 (TDV yıl verir)", yer:"Derbend (Bâbülebvâb)", yer_id:"Derbend", kisiler:"Selmân b. Rebîa",

@@ -568,11 +568,6 @@ window.KRONOLOJI_BIZANS = [
   d:"Yardım filosunu aramak için gizlice gönderilen brik, Ege'de hiçbir şey bulamadan geri döndü ve haberi imparatora bildirdi. Mürettebat dönmemeyi tartışmış, sonunda \"imparatoru bilgisiz bırakmamak\" için dönmüştü. Bizans anlatısında bu an, şehrin artık kendi başına olduğunun anlaşıldığı andır.",
   kaynak:"TDV İslâm Ansiklopedisi 'İstanbul' maddesi (kuşatma anlatısı) — okunan: 23 Mayıs 1453 (II. Mehmed şehre elçi gönderdi; kuşatma yedi haftadır sürüyor, yardım umudu zayıflıyor) [yalnız yıl/ay teyitli; gün kaynakta okunmadı — atlas günü teyitsiz]" },
 
-{ kimlik:"m-009726","toprak":true,  t:"1453-05-29", b:"İstanbul'un fethi — Bizans İmparatorluğu sona erdi", tur:"son",
-  onem:5, dunya:5, kapsam:"dis", etiket:["toprak-kayip","savas","konu-askeri","konu-siyasi"],
-  yer_id:"İstanbul",
-  d:"Elli üç günlük kuşatmanın ardından şehir alındı; son imparator XI. Konstantinos surlarda savaşırken öldü ve cesedi kesin olarak teşhis edilemedi. Bin yüz yıllık Doğu Roma İmparatorluğu sona erdi. Bu tarih hem Osmanlı hem Bizans hem de Avrupa tarihyazımında bir çağın kapanışı sayılır — Osmanlı için bir dönüm noktası, Bizans için son, dünya için devletler sisteminin yeniden kurulduğu andır.",
-  kaynak:"bizans" },
 
 { kimlik:"m-009823","toprak":true,  odak_yer:["Karabiga"], t:"1460-05-30", b:"Mora Despotluğu ilhak edildi — son Bizans toprağı", tur:"son",
   onem:5, dunya:2, kapsam:"dis", etiket:["toprak-kayip","konu-askeri","konu-siyasi"],

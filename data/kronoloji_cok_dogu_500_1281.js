@@ -891,27 +891,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "«末» → 556 seçildi (Gong Di 554-556)."
  },
- { "kimlik":"m-002051","toprak":true,  "odak_yer":["Yarlung"], 
-  "t": "0629-01-01",
-  "b": "Songtsen Gampo tahta çıktı: Yarlung krallığı Tibet İmparatorluğu'na dönüşmeye başladı",
-  "tur": "hukumdar",
-  "onem": 5,
-  "dunya": 3,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Yarlung vadisi → Lhasa",
-  "taraflar": [
-   "yarlung-krallik",
-   "tibet-imparatorlugu"
-  ],
-  "d": "Yarlung hanedanının soyundan gelen Songtsen Gampo (Çin kaynaklarında Qizong Nongzan) 629'da hükümdar oldu; Çin kaynakları onu \"yürekli ve yetenekli\" diye anar ve \"Batı bölgesi devletlerinin ona boyun eğdiğini\" yazar. Devlet onun döneminde Tibet imparatorluğuna dönüştü.",
-  "kaynak": "Britannica, «Srong-brtsan-sgam-po»: «was a Tibetan king (crowned 629) who extended his dominion to include Nepal and parts of India and China» — atıf; açılmadı | Ouyang Xiu - Song Qi, Xin Tang shu (1060), juan 216 shang «Tubo shang»: «其後有君長曰瘕悉董摩，董摩生佗土度，佗土生揭利失若，揭利生勃弄若，勃弄生詎素若，詎素生論贊索，論贊生棄宗弄贊 … 西域諸國共臣之» — https://zh.wikisource.org/wiki/新唐書/卷216上", "ic_not_kaynak":"(mevcut data/kronoloji_cok_ms1_1000_asya.js kaydındaki alıntı)",
-  "ic_not_ham_gun":"629 (yıl; gün kaynaktan alınmadı)", "gun": "629 (yalnız yıl biliniyor)",
-  "kesinlik": "yil",
-  "ic_not": "Britannica tarihi (629) mevcut MS1 kaydından devralındı; Xin Tang shu soy kütüğünü verir ama taç giyme yılı yazmaz. TDV «Tibet»: «VII. yüzyılda Srong Btsan Sgam Po adında yetenekli bir kral … başşehir Lhasa kuruldu» (yıl vermez). Çelişki: iskelet 627 / tubo künyesi 618."
- },
  { "kimlik":"m-002092","toprak":false,  "odak_yer":["Tibet"], 
   "t": "0634-01-01",
   "b": "Tibet ilk elçisini Tang sarayına gönderdi",
@@ -14389,28 +14368,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "833",
   "kesinlik": "yil"
  },
- { "kimlik":"m-003007","toprak":true, "odak_yer":["Ordu-Balık (Ordu-Baliq)","Beşbalık","Balasagun (Ak-Beşim)"],
-  "onem": 5,
-  "dunya": 3,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "t": "0840-01-01",
-  "b": "Kırgızlar 100.000 atlıyla Uygur şehrini yıkıp kağanlığı dağıttı; Uygurlar Kansu, Turfan-Beşbalık ve Karluk yönüne dağıldı",
-  "tur": "bolunme",
-  "taraflar": [
-   "kirgiz-yenisey",
-   "uygur",
-   "karluk"
-  ],
-  "yer": "Ordu-Balık (Karabalgasun)",
-  "d": "Kırgız komutanı Julumohe (Jiu Tang: Julumo He) Uygur başkentini yıktı, Uygur Kağanlığı sona erdi; on beş boy batıda Karluklara, bir kol Kansu’ya (Gansu Uygur), bir kol Turfan-Koço-Beşbalık’a göç etti.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Uygurlar» md., https://islamansiklopedisi.org.tr/uygurlar: «840 yılındaki Kırgız saldırısı kağanlığın sonunu getirdi» | «On beş Uygur kabilesi batıya Karluklar’a gitti. Diğer bir grup Çin’in kuzeyindeki Kansu vilâyetine göç etti» | Jiu Tang shu juan 195 «Huihe» (Wikisource 舊唐書/卷195): «走引黠戛斯領十萬騎破回鶻城，殺{{PUA|}}馺，斬掘羅勿，燒蕩殆盡，回鶻散奔諸蕃» — https://zh.wikisource.org/wiki/舊唐書/卷195",
-  "gun": "840",
-  "kesinlik": "yil",
-  "ic_not": "Jiu Tang 195 «開成» yılları arasında olduğunu (gün ve ay vermez) gösterir; TDV 840. Kırgız komutanının adı Jiu Tang’da «句錄末賀» (Julumohe) — metin PUA karakterli aktarım (Wikisource), yıl 840 TDV’den. Jiu Tang 195’te «Kırgız» yerine «黠戛斯» yazılır."
- },
  { "kimlik":"m-003678","toprak":false,  "odak_yer":["Buhara"], 
   "onem": 2,
   "dunya": 1,
@@ -15529,28 +15486,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "TDV 819-820 verir; kesişim/ilk gün 0819-01-01."
  },
- { "kimlik":"m-004095","toprak":true,  "odak_yer":["Buhara"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0999-10-01",
-  "b": "İlig Han Nasr Buhara'yı aldı, Fergana Karahanlılar'ın eline geçti",
-  "tur": "isgal",
-  "taraflar": [
-   "karahanli",
-   "samani"
-  ],
-  "yer": "Kâsân (Guishan)",
-  "d": "İlig Han Nasr Ekim 999'da Buhara'yı zaptedip Sâmânî Hükümdarı Abdülmelik'i Özkent'e sürdükten sonra Fergana Karahanlılar'ın eline geçti ve idare merkezi Özkent'e taşındı.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «İlig Han Nasr’ın Ekim 999’da Buhara’yı zaptederek Sâmânî Hükümdarı Abdülmelik’i Özkent’e sürmesinden sonra Fergana Karahanlılar’ın eline geçti ve idare merkezi Özkent’e taşındı.»",
-  "gun": "Ekim 999 (gün yok)",
-  "kesinlik": "ay",
-  "ic_not": "TDV Karahanlılar md.: Buhara 389 (999) alındı; ay (Ekim) TDV Fergana'dan; gün yok, ayın ilk günü alındı. || 16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: çift teyit + gün düzeltmesi: TDV «fergana» \"Ekim 999\" (k1) + Barthold (k2) 23 Ekim 999 Pazartesi (Jülyen). Kayıttaki 0999-10-01 \"ayın ilk günü\" yer tutucudur ve kuralen senkronu bozar (\"ay verilmiş ama gün alınmamış\"); gün artık biliniyor. Fergana'nın Karahanlı eline geçişi Barthold'ta ayrıca tarihlenmedi. Konvansiyon: hicrî yıl, kaynağın mîlâdî yılıyla kesiştirildi; 1582 öncesi gün Jülyen yazılır (Barthold günleri Jülyen hâliyle verir: 23 Ekim 999 Jülyen Pazartesi, hicrî tablo ile tutarlı). k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: V. V. Barthold, Turkestan Down to the Mongol Invasion, 3. baskı (C. E. Bosworth ek bölümüyle), E. J. W. Gibb Memorial N.S. V, Luzac, London 1968, Ch. II «Central Asia down to the twelfth century» ve «Chronological Summary of Events» (s. 520-526); tam metin: https://archive.org/details/barthold-1968-turkestan-down-to-the-mongol-invasion (djvu.txt okundu) — Ch. II: \"On Monday, October 23, 999, the ilak occupied Bukhara... Abd-al-Malik and all the other members of the dynasty were dispatched to Uzgand, whither the ilak himself returned\"] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 0999-10-01 → 0999-10-23 (Barthold Ch. II); gun alanı güncellensin."
- },
  { "kimlik":"m-005573","toprak":true,  "odak_yer":["Semerkant"], 
   "onem": 3,
   "dunya": 1,
@@ -15974,28 +15909,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Hicrî 260 (873-10-27 → 874-10-16) ∩ 874 → ilk gün 0874-01-01. Ya'kūb b. Leys'in Tâhirî sonrası kısa Buhara hutbesi TDV'de tarihsiz."
  },
- { "kimlik":"m-004096","toprak":true,  "odak_yer":["Buhara"], 
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0999-10-01",
-  "b": "İlig Han Nasr Buhara'yı aldı, Sâmânî devleti fiilen sona erdi",
-  "tur": "isgal",
-  "taraflar": [
-   "karahanli",
-   "samani"
-  ],
-  "yer": "Buhara",
-  "d": "İlig Han Nasr 389 (999) yılında hiçbir mukavemetle karşılaşmadan Sâmânî başşehri Buhara'yı zaptetti, hânedan mensuplarını Özkent'e sürdü, kendi valilerini atadı.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Karahanlılar» md., https://islamansiklopedisi.org.tr/karahanlilar: «997’de Buhara üzerine yürüyen, ancak başarılı olamayan İlig Han Nasr iki yıl sonra hiçbir mukavemetle karşılaşmadan Sâmânî başşehri Buhara’yı zaptetti (389/999). Hânedan mensuplarını Özkent’e sürdü, bölgeye kendi valilerini tayin edip Özkent’e döndü.» · TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «İlig Han Nasr’ın Ekim 999’da Buhara’yı zaptederek …»",
-  "gun": "389 / Ekim 999",
-  "kesinlik": "ay",
-  "ic_not": "Ay (Ekim) TDV Fergana'dan; TDV Karahanlılar yalnız 389/999 verir; gün yok. || 16.12 YENİ-DÜNYALAR DENETİMİ [duzeltme]: çift teyit + gün düzeltmesi: TDV «karahanlilar» 389/999 + «fergana» Ekim 999 (k1) + Barthold (k2) 23 Ekim 999 Pazartesi (Jülyen; hicrî Zilkade 389 içinde). Kayıttaki 0999-10-01 ay başı yer tutucudur; gün artık kaynaklı. Konvansiyon: hicrî yıl, kaynağın mîlâdî yılıyla kesiştirildi; 1582 öncesi gün Jülyen yazılır (Barthold günleri Jülyen hâliyle verir: 23 Ekim 999 Jülyen Pazartesi, hicrî tablo ile tutarlı). k1 = kayıttaki mevcut kaynak alıntısı; bu denetimde k1 sayfası yeniden açılmadı (alıntı kayıttan alındı), k2 doğrudan okundu. [k2: V. V. Barthold, Turkestan Down to the Mongol Invasion, 3. baskı (C. E. Bosworth ek bölümüyle), E. J. W. Gibb Memorial N.S. V, Luzac, London 1968, Ch. II «Central Asia down to the twelfth century» ve «Chronological Summary of Events» (s. 520-526); tam metin: https://archive.org/details/barthold-1968-turkestan-down-to-the-mongol-invasion (djvu.txt okundu) — Ch. II: \"On Monday, October 23, 999, the ilak occupied Bukhara without opposition and seized the Samanid treasury.\"] ÖNERİ (uygulanmadı, karar KASA/Emre): t: 0999-10-01 → 0999-10-23 (Barthold Ch. II); m-004095 ile aynı olay (iki kayıt: Fergana/Samanî bakış açısı)."
- },
  { "kimlik":"m-001779","toprak":true,  "odak_yer":["Karakurum"], 
   "onem": 2,
   "dunya": 1,
@@ -16273,28 +16186,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). TDV Tokta-Beki’nin ölümünü 1197’ye koyar; öteki kaynaklarda (Moğolların Gizli Tarihi) Tokta’nın 1208’de öldüğü anlatılır — çelişki ayrıca beyan: TDV esas alındı, Gizli Tarih okunmadı (atıf; açılmadı)."
  },
- { "kimlik":"m-006395","toprak":false,  "odak_yer":["Verhneudinsk"], 
-  "t": "1204-01-01",
-  "b": "Naiman Tayang Han ile Merkit Kutuku’nun ittifakı Timuçin’ce yurtlarında basılıp dağıtıldı",
-  "tur": "savas",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "naiman",
-   "merkit",
-   "mogol-imparatorlugu"
-  ],
-  "d": "Öngüt hükümdarı Alakuş Tigin’in haberi üzerine Timuçin, Nayman hükümdarı Tayang Han ile Merkit hükümdarı Kutuku’nun ittifakını ve onlara katılan Katagin, Salciyut gibi kavimleri yurtlarında basıp dağıttı.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «1204 yılında Ongut Hükümdarı Alakuş Tigin, Timuçin’e haber göndererek Nayman Hükümdarı Tayang Han’ın Merkit Hükümdarı Kutuku ile anlaşma yaptığını … haber verdi. Timuçin süratle hazırlıklarını tamamlayarak müttefik kuvvetleri yurtlarında bastı ve hepsini dağıttı.»",
-  "gun": "1204",
-  "kesinlik": "yil",
-  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi, Mustafa Kafalı, Cengiz Han md. (1993) + Anıl Yasin Oğuz (çev.), Naymanlar Türk mü Yoksa Moğol mu?, ETÜSBED 12, Nisan 2021 (https://dergipark.org.tr/tr/download/article-file/1553782): 1204 Nayman-Moğol savaşı."
- },
  { "kimlik":"m-006501", "odak_yer":["Karakurum"], 
   "t": "1209-01-01",
   "b": "Moğollar Merkit hükümdarını öldürdü; kardeşleri ve çocukları Uygur ülkesine kaçtı",
@@ -16380,28 +16271,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "1202",
   "kesinlik": "yil",
   "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce)."
- },
- { "kimlik":"m-006396","toprak":false,  "odak_yer":["Verhneudinsk"], 
-  "t": "1204-01-01",
-  "b": "Tayang Han’ın Nayman müttefik gücü Timuçin’ce yurdunda dağıtıldı",
-  "tur": "savas",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "taraflar": [
-   "naiman",
-   "merkit",
-   "mogol-imparatorlugu"
-  ],
-  "d": "Tayang Han, Merkit Kutuku ile anlaşıp Katagin ve Salciyut gibi kavimlerle birleşmişti; Timuçin bu müttefik güçleri yurtlarında basıp dağıttı. Nayman devleti bu yenilgiyle ortadan kalktı.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Cengiz Han» md. (Mustafa Kafalı, 1993), https://islamansiklopedisi.org.tr/cengiz-han: «Timuçin süratle hazırlıklarını tamamlayarak müttefik kuvvetleri yurtlarında bastı ve hepsini dağıttı.»",
-  "gun": "1204",
-  "kesinlik": "yil",
-  "ic_not": "taraflar: 1206 öncesi Timuçin’in Moğol birliği için atlasta ayrı kimlik yok; ardıl «mogol-imparatorlugu» kimliği kullanıldı (1206 künye başlangıcıdır, madde ondan önce). TDV 1206 maddesinde Tayang Han’ı hâlâ anar (aynı md.: «1206 yılında, Nayman Tayang Han, Ong Han ve Kutuku-Beki başta olmak üzere bütün bozkır hükümdarlarını hâkimiyeti altında toplamıştı») — Tayang’ın 1204’te mi 1206’ya kadar mı ayakta kaldığı TDV’de iç çelişkidir; künye t=1204 (savaş yılı) seçildi. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV İslâm Ansiklopedisi 'Cengiz Han' md. (Kafalı) + Ruth W. Dunnell, The Cambridge History of the Mongol Empire (CUP 2023) bölüm 1, önizleme PDF s.54: 'By the end of 1204, the Naiman-led resistance had been shattered'; Tayang Han adı ve gün bu pasajda yok."
  },
  { "kimlik":"m-006490","toprak":false,  "odak_yer":["Karakurum"], 
   "t": "1208-01-01",

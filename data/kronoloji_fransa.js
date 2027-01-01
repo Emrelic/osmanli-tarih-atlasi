@@ -376,10 +376,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Mazarin'in ağır vergi politikalarına karşı Paris Parlamentosu'nun direnişiyle başlayan Fronde, kısa sürede soylu isyanlarına dönüşerek beş yıl sürdü ve genç XIV. Louis'yi bir ara başkentten kaçmak zorunda bıraktı. Bu deneyim, kralın sonradan Versay'a ve merkezî otoriteye olan bağlılığını doğrudan şekillendirdi.",
   kaynak:"standart ders kitabı bilgisi (bu madde için kaynak doğrudan görülmedi)" },
 
-{ kimlik:"m-012512","toprak":true,  t:"1648-10-24", b:"Vestfalya Barışı'nın imzalanması", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", 
-  etiket:["antlasma","diplomasi","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Otuz Yıl Savaşları'nı bitiren antlaşmalar dizisinde Fransa, Alsace'ın büyük bölümünü kazandı ve Kutsal Roma-Germen İmparatorluğu'nun parçalanmışlığını garanti ederek kıtanın en güçlü devleti konumuna yerleşti. Vestfalya, modern devletler sisteminin egemenlik ilkesini kuran antlaşma olarak kabul edilir.",
-  kaynak:"TDV İslâm Ansiklopedisi, «almanya» ve «devlet» maddeleri (arama özeti, islamansiklopedisi.org.tr/arama/?q=vestfalya-antlasmasi): Vestfalya Barışı 1648 [yalnız yıl teyitli; gün teyitsiz]", yer_id:"Münster" },
 
 { kimlik:"m-012615", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Jules Mazarin» https://www.larousse.fr/encyclopedie/personnage/Jules_Mazarin/132464 — «aboutirent à la signature le 7 novembre du traité des Pyrénées» ; standart ders kitabı bilgisi — WebFetch ile doğrulanmadı","toprak":true,  t:"1659-11-07", b:"Pireneler Antlaşması", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"",
   etiket:["antlasma","toprak-kazanc","evlilik","konu-askeri","konu-diplomasi","konu-hanedan"],
@@ -546,10 +542,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Yeni kurulan Fransız gönüllü ordusu, Prusya-Avusturya müdahale kuvvetini Valmy'de durdurdu; Goethe bu zaferin ardından 'burada ve bugün dünya tarihinde yeni bir çağ başlıyor' diye yazdı. Zafer, Cumhuriyet'in askerî meşruiyetini ilk kez kanıtladı.",
   kaynak:"Larousse, Encyclopédie, «bataille de Valmy» https://www.larousse.fr/encyclopedie/divers/bataille_de_Valmy/148149 — «bataille de Valmy (20 septembre 1792)»", yer_kon:[49.05,4.767] },
 
-{ kimlik:"m-014201", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] TDV `fransa` maddesi ve `data/devletler.js:fransa` notu — \"22 Eylül'de de cumhuriyet ilân edildi\"","toprak":true,  t:"1792-09-22", b:"I. Fransız Cumhuriyeti'nin ilanı", tur:"kurulus", onem:5, dunya:4, kapsam:"ic", yer_id:"Paris",
-  etiket:["anayasa","kurulus","hanedan","konu-siyasi","konu-hanedan","konu-islahat","konu-hukuk"],
-  d:"Yeni seçilen Ulusal Konvansiyon, ilk oturumunda oybirliğiyle monarşiyi kaldırıp Cumhuriyet'i ilan etti; aynı gün Fransa'da yeni bir takvim yılının (Cumhuriyet takvimi, Yıl I) başlangıcı sayıldı.", ic_not_d:"`data/devletler.js`teki `fransa` künyesi bu tarihte kapanıp `fransa-cumhuriyet` künyesi açılıyor — VERİ DEVLET tarafından TDV `fransa` maddesiyle çapraz doğrulanmış tarih (22 Eylül).",
-  kaynak:"TDV `fransa` maddesi — \"22 Eylül'de de cumhuriyet ilân edildi\"" },
 
 { kimlik:"m-014212", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Larousse, Encyclopédie, «Louis XVI» https://www.larousse.fr/encyclopedie/personnage/Louis_XVI/130432 — «Louis XVI est guillotiné le 21 janvier 1793, à 10 heures 20» ; standart ders kitabı bilgisi — dunya:5, Avrupa monarşi sisteminin doğrudan tehdit algısı nedeniyle","toprak":false,  t:"1793-01-21", b:"XVI. Louis'nin idamı", tur:"olum", onem:5, dunya:5, kapsam:"ic", yer_id:"Paris",
   etiket:["hanedan","siyaset","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
@@ -972,10 +964,6 @@ window.KRONOLOJI_FRANSA = [
   d:"Konferans, Sykes-Picot'nun öngördüğü paylaşımı Milletler Cemiyeti manda sistemi çerçevesinde resmîleştirdi: Suriye ve Lübnan Fransız, Filistin ve Irak İngiliz mandası oldu. TDV maddesi bu tarihi doğrudan kaydeder; karar, bugünkü Suriye-Lübnan sınırlarının uluslararası hukuktaki temelidir.",
   kaynak:"TDV `fransa` maddesi (canlı) — 25 Nisan 1920: San Remo Antlaşması", yer_kon:[43.817,7.776] },
 
-{ "ic_not": "BORC-0101D: aynı gün aynı savaşı anlatan m-039215 bu maddeye birleştirildi (silinen başlık «Meysalun (Han Meyselûn): Fransızlar Suriyelileri yendi, Faysal dönemi sona erdi»; ikinci kaynağı TDV «Suriye»).", kimlik:"m-017572","toprak":true,  t:"1920-07-24", b:"Meysalun Savaşı — Fransa'nın Şam'ı işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", yer_id:"", devlet:"fransa-cumhuriyet",
-  etiket:["isgal","askeri","konu-askeri"],
-  d:"Fransız kuvvetleri, Kral Faysal'ın kısa ömürlü Arap Krallığı'nın direnişini Beyrut-Şam arasında, Han Meyselûn'da kırıp Şam'a girdi; Suriye mandası böylece fiilen kuruldu. Zafer, San Remo kararlarının silah zoruyla hayata geçirilmesiydi ve Fransız-Arap ilişkilerinde uzun vadeli bir güvensizliğin başlangıcı oldu.",
-  kaynak:"Elizabeth F. Thompson, How the West Stole Democracy from the Arabs, Atlantic Monthly Press, 2020 (LSE'deki giriş bölümü, PDF s. 2), https://researchonline.lse.ac.uk/id/eprint/124999/1/Thompson_a_democratic_constitution_for_christians_and_muslims_published.pdf — «On July 24, the invading French defeated the Syrian army at the battle of Maysalun.» · TDV İslâm Ansiklopedisi, «HÂŞİMÎLER (Hasan)» https://islamansiklopedisi.org.tr/hasimiler--hasan — «24 Temmuz’da cereyan eden Meyselûn Savaşı’nın ardından Fransızlar Şam’ı işgal edip» · TDV İslâm Ansiklopedisi, «Suriye» (Cengiz Tomar) — «Han Meyselûn'da Fransızlar'ın Suriyeliler'i ağır bir yenilgiye uğratması»", yer_kon:[33.53,36.06] },
 
 { kimlik:"m-017581","toprak":true,  t:"1920-08-10", b:"Sevr Antlaşması'nın imzalanması", tur:"antlasma", onem:4, dunya:4, kapsam:"dis", yer_id:"",
   etiket:["antlasma","diplomasi","toprak-kayip","konu-askeri","konu-diplomasi"],

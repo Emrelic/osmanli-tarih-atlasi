@@ -301,10 +301,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Sayıca çok daha kalabalık bir Fransız ordusuna karşı V. Henry'nin yorgun ve hastalıklı ordusu, çamurlu arazide uzun yay okçularının etkisiyle ezici bir zafer kazandı. Zafer, İngiltere'nin Yüzyıl Savaşları'ndaki son büyük yükselişini başlattı.",
   kaynak:"The Oxford Dictionary of the Middle Ages (OUP), «Agincourt» https://www.oxfordreference.com/display/10.1093/acref/9780198662624.001.0001/acref-9780198662624-e-0137 — «which on 25 October 1415 was the site of the greatest English victory» ; el-kitabi", yer_kon:[50.4667,2.1428] },
 
-{ kimlik:"m-009357", t:"1420-05-21", b:"Troyes Antlaşması — V. Henry Fransız tahtının vârisi ilan edildi", tur:"antlasma",
-  onem:5, dunya:4, kapsam:"dis", etiket:["antlasma","toprak-kazanc","ingiltere","konu-askeri","konu-diplomasi"],
-  d:"Deli VI. Charles, kendi oğlunu mirastan dışlayarak V. Henry'yi Fransa tahtının vârisi ve naibi ilan etti; Henry ayrıca Charles'ın kızı Catherine ile evlendi. Antlaşma, İngiliz ve Fransız taçlarını fiilen tek bir hanedan altında birleştirmeyi öngörüyordu.",
-  kaynak:"A Dictionary of British History (OUP), «Troyes, treaty of» https://www.oxfordreference.com/display/10.1093/acref/9780191758027.001.0001/acref-9780191758027-e-3477 — «By this Anglo-French treaty, ratified on 21 May, Henry V became heir» ; el-kitabi", yer_id:"Troyes" },
 
 { kimlik:"m-009390","toprak":false,  t:"1422-09-01", b:"VI. Henry bebek yaşta kral oldu", tur:"hukumdar",
   onem:3, dunya:1, kapsam:"ic", etiket:["siyaset","hanedan","ingiltere","konu-siyasi","konu-hanedan"],
@@ -1291,11 +1287,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Petrol sahalarını ve Basra Körfezi'ni güvence altına almak amacıyla gönderilen Britanya Hint Seferi Kuvveti, Basra'ya çıkarak Mezopotamya Cephesi'ni açtı. Cephe, sonraki üç yılda Bağdat'ın alınmasına kadar uzanacak uzun bir kampanyaya dönüşecekti.",
   kaynak:"el-kitabi" },
 
-{ kimlik:"m-017029","toprak":true,  t:"1914-12-18", b:"Britanya Mısır üzerinde himaye ilan etti", tur:"isgal",
-  onem:4, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kazanc","birlesik-krallik","konu-askeri"],
-  yer_id:"Kahire",
-  d:"Osmanlı'nın savaşa girmesiyle Mısır'ın nominal Osmanlı bağlılığını sürdürmesi artık mümkün olmadığından Britanya, Mısır üzerinde resmî bir himaye ilan etti; Hidivlik kaldırılıp yerine sultanlık unvanı getirildi. Bu adım, 1882'den beri fiilen süren işgali hukuken de tamamladı.",
-  kaynak:"ingiltere (TDV)" },
 
 { kimlik:"m-017053","toprak":false,  t:"1915-04-25", b:"Gelibolu çıkarmaları başladı", tur:"savas",
   onem:5, dunya:4, kapsam:"dis", etiket:["askeri","savas","birlesik-krallik","konu-askeri"],
@@ -1881,11 +1872,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Yasa, İrlanda'yı ayrı parlamentolara sahip iki bölgeye ('Kuzey İrlanda' ve 'Güney İrlanda') ayırdı; kuzeydeki altı vilayet Birleşik Krallık'ta kalmayı tercih edip kendi Stormont parlamentosunu kurdu. Düzenleme, bir yıl sonra imzalanacak İngiliz-İrlanda Antlaşması'nın önünü hazırlayan fiilî bölünmeyi tescilledi.",
   kaynak:"legislation.gov.uk, «Government of Ireland Act 1920» (10 & 11 Geo. 5 c. 67), as enacted https://www.legislation.gov.uk/ukpga/Geo5/10-11/67/introduction/enacted — «An Act to provide for the better Government of Ireland. [23rd December 1920.]» ; el-kitabi" },
 
-{ kimlik:"m-017723","toprak":true,  t:"1922-12-06", b:"İrlanda Serbest Devleti resmen kuruldu", tur:"kurulus",
-  onem:5, dunya:2, kapsam:"ic", etiket:["siyaset","kurulus","bolunme","irlanda","konu-siyasi"],
-  yer_id:"Dublin",
-  d:"Bir önceki yıl imzalanan İngiliz-İrlanda Antlaşması'nın öngördüğü geçiş sürecinin sonunda, Britanya İmparatorluğu içinde geniş özerkliğe sahip İrlanda Serbest Devleti resmen ilan edildi. Kuruluş, sekiz yüzyıla yakın süren İngiliz/Britanya hâkimiyetinin güney İrlanda'da fiilen sona erdiği andır; kuzeydeki altı vilayet Birleşik Krallık'ta kalmayı sürdürdü.",
-  kaynak:"The Oxford Companion to British History (OUP) via encyclopedia.com, «Anglo-Irish treaty» https://www.encyclopedia.com/history/modern-europe/british-and-irish-history/anglo-irish — «accepted the treaty on 7 January 1922 … it came into effect on 6 December» ; el-kitabi" },
 
 // ═════════════ Berwick el değiştirmeleri (haritadaki Berwick-upon-Tweed s: zinciri için, Değişmez 2) ═════════════
 

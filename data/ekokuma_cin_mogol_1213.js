@@ -39,7 +39,7 @@ window.EKOKUMA_CIN_MOGOL_1213 = [
 
 { id:"mogol-tusi-bagdat-1258-tesvik-meselesi", tur:"tartisma",
   baslik:"Bağdat'ın yıkımında Nasîrüddîn-i Tûsî'nin payı: teşvik mi, güvence mi?",
-  olay:["1258-02-10|Bağdat'ın zaptı — Abbâsî hilâfetinin sonu"],
+  olay:["1258-02-10|Moğollar Bağdat'ı aldı; Abbâsî hilâfetinin sonu"],
   kisa:"Hülâgû halifeyi öldürmekten çekinirken astronom-vezir Tûsî'nin 'felaket olmaz' diye güvence verdiği anlatılır; İbn Teymiyye'ye göre o teşvik etti, başka alimler bunu şüpheyle karşılar.",
   metin:"Selami Saygın'a göre Hülâgû'nun sarayında Sünni müneccim Hüsameddin, Bağdat seferinin zorluğunu anlatıp onu caydırmaya çalıştı; Tûsî ise geçmişte halifelerin öldürülmesinin dünya düzenini bozmadığını söyleyip seferi kolay ve başarılı gösterdi. Bağdat alındıktan sonra Hülâgû, halifeyi öldürmenin felakete yol açacağı yönündeki uyarı yüzünden tereddüt edince Tûsî yine felaket olmayacağına teminat verdi; halife 10 Şubat 1258'de teslim oldu ve sonradan öldürüldü; ölüm biçimi İbn Kesîr'e göre çuval veya halı içinde atlara ezdirilmektir, TDV ise üç oğluyla hapsedilip işkenceyle öldürüldüğünü yazar. İbn Teymiyye ve İbn Kayyım Tûsî'yi suçlar; Hilmi Ziya Ülken ise İbn Kesîr'e dayanarak onun yıkımda payı olmadığını, bazı bilginlerin bu görüşü şüpheyle karşıladığını yazar.",
   kesinlik:"tartismali", yayin_adayi:false,

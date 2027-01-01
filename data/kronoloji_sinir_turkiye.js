@@ -44,17 +44,7 @@ window.KRONOLOJI_SINIR_TURKIYE = [
   d:"Osmanlı ve İran temsilcileri İngiliz ve Rus elçileriyle birlikte, 1847 Erzurum Antlaşması'na dayanan Türk-İran sınırının tarifini imzaladı. Karma komisyon Ekim 1914'e kadar hattı Kotur çevresindeki yaklaşık 40 mil dışında yerinde işaretledi. 1923'teki Türkiye-İran sınırı bu hattır; 1932 ve 1937'de üç kesimde değişti.",
   kaynak:"IBS No. 28 Iran–Turkey (1964) s.5-7 · H. Efe–M. Kızıl, ERZSOSDE X-I (2017) s.77-90" },
 
-{ kimlik:"m-017082", t:"1915-09-06", devlet:"osmanli", taraflar:["osmanli","bulgaristan-kralligi"], hat:"d1915-osm-bg",
-  b:"Sofya Sözleşmesi — Osmanlı-Bulgar sınırının düzeltilmesi", tur:"antlasma", onem:3, dunya:2, kapsam:"dis", yer_id:"Dimetoka",
-  etiket:["antlasma","sinir","konu-siyasi"],
-  d:"Bulgaristan'ın savaşa Osmanlı yanında girmesi öncesinde imzalanan sözleşme, 1913 İstanbul Antlaşması'nın Osmanlı-Bulgar sınırını düzeltti. Hattın Doğu Trakya kesimi 1921'de Neuilly komisyonunca işaretlendi ve Lozan'da teyit edildi.",
-  kaynak:"IBS No. 49 Bulgaria–Turkey (1965) s.10-12 — 'signed at Sofia, August 24 (September 6), 1915'" },
 
-{ "ic_not": "BORC-0101C BALKAN-0101-59: Temmuz 1920 (kayıttaki TDV alıntısı, Edirne). | BORCC-DENETIM-0101: t 1920-01-01 → 1920-07-26 (ay TDV'den; 26 Temmuz Edirne'nin yerleşim kırılması günü, gün komşudan)", "gun": "Temmuz 1920", kimlik:"m-017510","toprak":true,  t:"1920-07-26", devlet:"yunanistan", taraflar:["yunanistan","bulgaristan-kralligi"], hat:"d1920-yunan-isgal-bg",
-  b:"Doğu Trakya'nın Yunan işgali — Bulgar sınırında fiilî taraf değişti", tur:"isgal", onem:3, dunya:2, kapsam:"dis", yer_id:"Edirne",
-  etiket:["isgal","sinir","konu-siyasi","konu-askeri"],
-  d:"Temmuz 1920'de Yunan ordusu Edirne dahil Doğu Trakya'yı işgal etti. Hukukî Osmanlı-Bulgar hattı değişmedi, ama hattın Türk yakasında fiilen Yunan idaresi kuruldu. Sevr Antlaşması hiç yürürlüğe girmediği için bu durum hukukî değil fiilîdir. İşgal Mudanya Mütarekesi'yle sona erdi.",
-  kaynak:"TDV edirne (M. Tayyib Gökbilgin): 'Temmuz 1920'de Yunan işgaline uğradı' — gün vermiyor", kesinlik:"ay" },
 
 
 { kimlik:"m-017661", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] Yer teyidi (DUNYA-1102 D(b), 3 Kasım 2026): International Boundary Study No. 29, Turkey–U.S.S.R. (library.law.fsu.edu/.../ibs029.pdf) — açıldı, okundu", t:"1921-10-13", devlet:"tbmm-turkiye", taraflar:["tbmm-turkiye","sovyet-rusya"], hat:"d1923-tr-sscb-ermenistan",

@@ -134,10 +134,6 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Bartolomeu Dias komutasındaki üç gemilik filo, Afrika'nın güney ucunu dolaşarak Hint Okyanusu'na açıldı; kıyı boyunca dönüş yolunda burnu 'Fırtınalar Burnu' diye adlandırdı, kral II. João ise umut dolu bir isim tercih ederek 'Ümit Burnu' dedi. Bu, Avrupa'dan Hindistan'a doğrudan deniz yolunun teknik olarak mümkün olduğunu kanıtladı.",
   kaynak:"TDV `portekiz`: \"1486: Bartolomeu Diaz Ümitburnu'nu dolaştı\" · standart akademik kronoloji yılı 1488 olarak teyit eder (varış tarihi)" },
 
-{ "taraflar": ["ispanya"], kimlik:"m-010258", t:"1494-06-07", b:"Tordesillas Antlaşması — dünya iki devlet arasında bölüşüldü", tur:"antlasma", onem:5, dunya:5, kapsam:"dis", yer_id:"", odak_yer:"Valladolid",
-  etiket:["diplomasi","antlasma","toprak-kazanc","konu-askeri","konu-diplomasi"],
-  d:"Papa'nın hakemliğiyle Portekiz ve Kastilya-Aragon, Yeşil Burun Adaları'nın 370 fersah batısından geçen bir hat boyunca dünyayı iki nüfuz alanına böldü: Portekiz hattın doğusunu (Afrika, Hindistan yolu, sonradan Brezilya'nın bir kısmı), Kastilya batısını aldı. Bu, Avrupa dışı dünyanın iki güç tarafından resmen paylaşıldığı ilk antlaşmadır.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (EHNE, 'Treaty of Tordesillas, June 7, 1494'; Britannica)" },
 
 { kimlik:"m-010274","toprak":false,  t:"1495-10-25", b:"I. Manuel tahta çıktı", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic", yer_id:"Lizbon",
   etiket:["hanedan","konu-hanedan"],

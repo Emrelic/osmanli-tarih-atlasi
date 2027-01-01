@@ -176,11 +176,6 @@ window.KRONOLOJI_MACARISTAN = [
   d:"Mária ile evlenen Zsigmond, soylu meclisi tarafından kral seçildi; elli yıl sürecek saltanatı boyunca hem Macaristan'ı hem giderek büyüyen bir Osmanlı tehdidini yönetmek zorunda kalacaktı. Erken saltanatı, kraliyet otoritesini kabul ettirmek için soylularla sürekli mücadeleyle geçti.",
   kaynak:"akademik: Engel (2001), s. 195-201" },
 
-{ kimlik:"m-009011","toprak":false,  t:"1396-09-25", devlet:"macaristan", b:"Niğbolu Savaşı — Haçlı ordusunun bozgunu", tur:"savas", onem:5, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  
-  d:"Zsigmond'un çağrısıyla toplanan Avrupa haçlı ordusu, Yıldırım Bayezid karşısında Niğbolu'da ağır bir yenilgiye uğradı; Zsigmond kendisi güçlükle kaçabildi. Bozgun, Osmanlı'nın Tuna sınırındaki ilerleyişini artık hiçbir koalisyonun tek seferde durduramayacağını gösterdi ve Macaristan'ı sürekli bir sınır savaşı devletine dönüştürdü.",
-  kaynak:"TDV `nigbolu`: Niğbolu Savaşı'nın Haçlı ordusunun bozgunuyla sonuçlandığı ve Zsigmond'un canını güçlükle kurtardığı anlatılır", yer_id:"Niğbolu" },
 
 { kimlik:"m-009154","toprak":false,  odak_yer:["Peşte"], t:"1404-04-06", devlet:"macaristan", b:"Placetum regium — kraliyet onayı olmadan papalık fermanlarının yürürlüğe girmemesi", tur:"kanun", onem:2, dunya:1, kapsam:"ic",
   etiket:["kanun","din","idari","konu-idari","konu-din","konu-hukuk"],

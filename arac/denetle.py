@@ -4007,7 +4007,6 @@ BILINEN_AYRI = {
     ("İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı", "İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı"),
     ("Trablus Sözleşmesi — Tunus ile Trablusgarp vilayeti arasındaki sınır Ras Ecdir'den Gadames'e çizildi", "Trablus Sözleşmesi — Tunus ile Trablusgarp vilayeti arasındaki sınır Ras Ecdir'den Gadames'e çizildi"),
     ('İstanbul Protokolü — Türk-İran sınırının tahdidi', 'İstanbul Protokolü — Türk-İran sınırının tahdidi'),
-    ('Sofya Sözleşmesi — Osmanlı-Bulgar sınırının düzeltilmesi', 'Sofya Sözleşmesi — Osmanlı-Bulgar sınırının düzeltilmesi'),
     # ⭐ DENETIM-K27-1016 — 16 Ekim 2026. İki BAŞLIK çifti, AYRI YER + AYRI GÜN (yalnız kalıp ortak: 'X'in … teslimi'):
     # Gence 1735-07-09 (TDV gence) ↔ Revan 1735-10-03 (TDV nadir-sah--iran) — Nâdir'in 1735 seferinin İKİ ayrı teslimi, 86 gün arayla;
     # Darfur 1883-12-23 (Slatin'in teslimi, TDV darfur) ↔ Tokar 1884-02-20 (Royle s.275-276) — Batı ve Doğu Sudan, 59 gün arayla.
@@ -4055,8 +4054,6 @@ BILINEN_AYRI = {
      "Travankur ve Koçin devletleri birleşir; Travankur-Koçin Birliği Hindistan'a katılır ve Trivandrum başkent olur"),
     ("Bhopal Devleti Hindistan Birliği'ne katılır ve Başkomiser idaresindeki Bhopal Eyaleti olur; Bhopâl",
      "Manipur Devleti Hindistan Birliği'ne katılır; İmphâl Başkomiser idaresine girer"),
-    ("Misir (Kahire, Iskenderiye, Port Said, Sina dahil) Suriye ile birlesip Birlesik Arap Cumhuriyeti'ne donustu",
-     "Suriye (Halep, Sam, Hama, Humus, Rakka) Misir ile birlesip Birlesik Arap Cumhuriyeti'nin Suriye Bolgesi oldu"),
     ("Fransız Togosu (Notse) bağımsız Togo Cumhuriyeti oldu",
      "Fransız Dahomeyi (Abomey, Nikki) bağımsız Dahomey Cumhuriyeti oldu"),
     ("İtalyan Somali Vesayeti (Mogadişu, Merka, Baydoa, Kismayo) bağımsız Somali Cumhuriyeti oldu",
@@ -4543,10 +4540,6 @@ BILINEN_AYRI = {
      'Horasan, Kûmis ve Kûhistan kasabaları Selçuklu hâkimiyetine girdi'),  # no 71 AYRI: Herat / Horasan kasabaları (ayrı yer)
     ('Pekin (Hanbalık): Liao Hanedanı (Kitan / Hıtay) → Jin Hanedanı (Jurchen, Kuzey Çin)',
      'Pekin (Hanbalık): Jin Hanedanı (Jurchen, Kuzey Çin) → Song Hanedanı (Çin)'),  # no 78 AYRI: Pekin iki ayrı el değiştirme
-    ("Turanşah Yemen'i fetheder, Eyyûbî Yemen kolu başlar",
-     "Turanşah'ın Eyyûbî kuvvetleri Zebîd'i aldı, Mehdî Abdünnebî ile kardeşi Ahmed esir düştü."),  # no 81 PARCA: Yemen fethi (parça: Zebîd)
-    ("Turanşah Yemen'i fetheder, Eyyûbî Yemen kolu başlar",
-     'Sana: Yemen Hemdânîleri (San‘a) → Yemen Eyyûbîleri'),  # no 82 PARCA: Yemen fethi (parça: Sana)
     ('Meyyâfârikīn: Artukoğulları (Artuklu Beyliği) → Ahlatşahlar (Sökmenliler, Şâh-İ Ermenler)',
      'Meyyâfârikīn: Ahlatşahlar (Sökmenliler, Şâh-İ Ermenler) → Eyyûbî Sultanlığı'),  # no 83 AYRI: Meyyâfârikīn iki ayrı el değiştirme
     ("III. Bohemund, Selahaddin'in Kudüs Krallığı'nın büyük bölümünü almasından sonra prinkepslik için güvence aldı.",
@@ -4625,16 +4618,8 @@ BILINEN_AYRI = {
      "Bolşevikler Kiev'i yeniden aldı"),  # no 153 AYRI: Kiev 1919 / sonraki Bolşevik alışı
     ('Hârizm Halk Cumhuriyeti ilân edildi',
      'Buhara Halk Sovyet Cumhuriyeti ilan edildi'),  # no 157 AYRI: Hârizm / Buhara cumhuriyetleri
-    ("Filistin'de İngiliz sivil manda idaresi kuruldu — Osmanlı'dan alınan topraklarda askerî yönetimin sonu",
-     "Filistin'de sivil manda yönetimi — Refah (1906) hattının Filistin yakası askerî idareden çıkıyor"),  # no 158 PARCA: Filistin sivil manda (genel / Refah hattı)
     ("Milletler Cemiyeti Konseyi Güneybatı Afrika'yı Güney Afrika Birliği'ne C-tipi manda olarak verdi",
      "Milletler Cemiyeti, eski Alman Yeni Ginesi'nin C-mandasını Avustralya'ya verdi"),  # no 159 AYRI: Güneybatı Afrika / Yeni Gine mandaları
-    ('Mısır Krallığı ilan edildi — Sultan Ahmed Fuâd kral unvanını aldı',
-     'Mısır Krallığı ilân edildi — Sudan kondominyumunun Mısır yakası krallığa geçti'),  # no 161 PARCA: Mısır Krallığı (şemsiye / Sudan yakası)
-    ('Mısır Krallığı ilan edildi — Sultan Ahmed Fuâd kral unvanını aldı',
-     'Mısır Krallığı ilân edildi — Refah–Taba hattının Mısır yakası krallığa geçiyor'),  # no 162 PARCA: Mısır Krallığı (şemsiye / Refah-Taba)
-    ('Mısır Krallığı ilân edildi — Sudan kondominyumunun Mısır yakası krallığa geçti',
-     'Mısır Krallığı ilân edildi — Refah–Taba hattının Mısır yakası krallığa geçiyor'),  # no 163 PARCA: Mısır Krallığı (Sudan / Refah-Taba)
     ('Büyükelçiler Konferansı Çekoslovakya–Romanya sınırını karara bağladı',
      "Büyükelçiler Konferansı Polonya'nın doğu sınırlarını tanıdı: Romanya sınırı"),  # no 164 AYRI: Çekoslovakya-Romanya / Polonya doğu sınırı
     ("Büyükelçiler Konferansı Polonya'nın doğu sınırlarını tanıdı: Romanya sınırı",

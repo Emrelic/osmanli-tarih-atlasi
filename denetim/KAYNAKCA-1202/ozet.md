@@ -2,38 +2,38 @@
 
 ```
 {
- "toplam": 22976,
+ "toplam": 22808,
  "dosyaMadde": 0,
  "halka": 0,
  "bos": 2,
  "bulunamadi": 87,
  "guvensiz": 55,
- "taninmayan": 3930,
- "guvenli": 14266,
- "ikincil": 4636,
+ "taninmayan": 3922,
+ "guvenli": 14131,
+ "ikincil": 4611,
  "kaynakliMadde": 0,
- "madde": 22663,
- "kaynak": 17742,
+ "madde": 22500,
+ "kaynak": 17859,
  "hashCarpisma": 1,
- "cipak": 944,
- "tdv": 1534,
- "okunmadi": 228,
+ "cipak": 946,
+ "tdv": 1541,
+ "okunmadi": 230,
  "kaynaksizBorc": 216
 }
 ```
 
 En çok geçen 25 kaynak:
 
-1. TDV İslâm Ansiklopedisi, «selcuklular» — 194 parça
+1. TDV İslâm Ansiklopedisi, «selcuklular» — 192 parça
 2. archive.org/details/theindianizedstatesofsoutheastasia — 166 parça
-3. Riasanovsky & Steinberg, A History of Russia — 145 parça
-4. Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968) — 144 parça
-5. TDV İslâm Ansiklopedisi, «bizans» — 138 parça
+3. Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968) — 144 parça
+4. Riasanovsky & Steinberg, A History of Russia — 144 parça
+5. TDV İslâm Ansiklopedisi, «bizans» — 137 parça
 6. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 — 117 parça
 7. Cambridge Medieval History III (1922), Germany and the Western Empire — 99 parça
 8. TDV İslâm Ansiklopedisi, «karakoyunlular» — 82 parça
-9. The Cambridge Medieval History, IV: The Byzantine Empire, Part I: Byzantium and its Neighbours — 74 parça
-10. TDV İslâm Ansiklopedisi, «gurcistan» — 73 parça
+9. TDV İslâm Ansiklopedisi, «gurcistan» — 76 parça
+10. The Cambridge Medieval History, IV: The Byzantine Empire, Part I: Byzantium and its Neighbours — 74 parça
 11. TDV İslâm Ansiklopedisi, «bulgaristan» — 69 parça
 12. Kontler (2002) — 67 parça
 13. archive.org/details/cambridgemedieva0004unse_l9b3 — 67 parça
@@ -45,7 +45,7 @@ En çok geçen 25 kaynak:
 19. The Cambridge Medieval History, IV: The Eastern Roman Empire (717-1453), Cambridge 1923, Chronological Table, s. 899-907 (archive.org/details/cambridgemedieva04buryuoft) — 62 parça
 20. R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 — 60 parça
 21. Britannica, «History of China: The Sui dynasty» — 59 parça
-22. Encyclopaedia Britannica — 57 parça
-23. TDV İslâm Ansiklopedisi, «yemen» — 57 parça
+22. TDV İslâm Ansiklopedisi, «yemen» — 57 parça
+23. Encyclopaedia Britannica — 55 parça
 24. TDV İslâm Ansiklopedisi, «eyyubiler» — 55 parça
-25. TDV İslâm Ansiklopedisi, «sirbistan» — 50 parça
+25. TDV İslâm Ansiklopedisi, «bosna-hersek» — 49 parça

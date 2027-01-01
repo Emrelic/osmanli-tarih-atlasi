@@ -64,7 +64,7 @@ window.EKOKUMA_ONEM_BIZANS_1214 = [
 
 { id:"onem-biz-b-kudus-1229-tac", tur:"tartisma",
   baslik:"Friedrich Kudüs'te tacı kendi eliyle mi taktı? Latin mektup, Müslüman sessizlik",
-  olay:["1229-02-24|Kâmil-II. Friedrich antlaşması"],
+  olay:["1229-02-24|Kâmil-II. Friedrich antlaşması: Kudüs Haçlılara bırakıldı"],
   kisa:"Antlaşmadan sonra Friedrich Kutsal Kabir Kilisesi'nde taç giydi. Eskiden ‘kendini taçlandırma’ denen bu sahneyi yeni araştırma başka okuyor; Müslüman kaynaklar ise tacı hiç anmıyor.",
   metin:"Haçlı seferinin tanığı Hermann von Salza'nın Roma'ya mektubu (MGH Const. 2, nr. 123, s. 167) sahneyi tek cümleyle anlatır: imparator tacı kutsanmadan sunaktan aldı ve geleneğe uygun biçimde tahta taşıdı; ayini dinlemedi. 20. yüzyıla dek bu ‘kendi kendini taçlandırma’ sayıldı. Mayer ve Kluger'e dayanan yeni okuma ise bunu kurucu olmayan bir ‘taçlı’ gösteri sayar: aforozlu biri kurucu taç giyemezdi, Kudüs kralı hukuken oğlu Konrad'dı. Patrik ertesi Pazartesi kutsal yerleri interdikt altına aldı. Müslüman kaynaklar tacı anmaz; öfkeleri antlaşmayadır. Sibt İbnü'l-Cevzî Şam'da Kudüs için yas tutan bir vaaz verdi, kimileri Sultan Kâmil'i ihanetle suçladı.",
   kesinlik:"tartismali",

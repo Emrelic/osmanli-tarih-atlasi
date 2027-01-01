@@ -107,7 +107,7 @@ window.EKOKUMA_KIRILMA_1214 = [
 
 { id:"kirilma-kiev-1240", yayin_adayi:false, tur:"tartisma",
   baslik:"Kiev 1240: “Kiev Rusya'sı”nın sonu ve “Tatar boyunduruğu”nun başı mı?",
-  olay:["1240-12-06|Kiev, Batu Han'ın Moğol ordusuna düştü"],
+  olay:["1240-12-06|Moğollar Kiev'i zaptedip tahrip etti"],
   kisa:"Rus tarihyazımı Moğol egemenliğini 1237-1240 fethiyle 1480 arasına koyar, ama “boyunduruk” sözcüğü o dönemin Rus kaynaklarında bulunmaz; Kiev'in düşüşü bir sürecin son halkasıdır.",
   metin:"Halperin'e göre “Tatar boyunduruğu” terimi, Moğol/Tatar egemenliğini 1237-1240 fethinden 1480'deki “kurtuluş”a kadar anlatmak için neredeyse herkesçe kullanılır; ama 13.-15. yüzyıl Rus kaynaklarının hiçbirinde geçmez. Halperin 1984'te terimin Slavcada ilk kez 17. yüzyılın ikinci yarısında görüldüğünü göstermiş, bunu bir anakronizm saymıştır. Ostrowski Latince ilk kullanımı 1575'te bulmuş, Seleznev ise 13. yüzyıldan iki Latince atıf göstererek terimin bilindiğini savunmuştur; Halperin buna İncil bilen herkesin “boyunduruk”tan “Tatar boyunduruğu”na bağımsız ulaşabileceğiyle karşılık verir. Rus yazıcıları ayrıca fethi “şehirlerin esir alınması” diye anlatır; Halperin bunu egemenlik değişimini küçültme çabası sayar. Yani Kiev'in düşüşü, tarihyazımında bir dönemin başı gibi sunulsa da süreç 1237'de başlar; terim ve sınır sonradan kurulmuştur.",
   kesinlik:"tartismali",

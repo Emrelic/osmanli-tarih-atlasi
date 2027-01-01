@@ -397,7 +397,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "kimdir-konstantinos11",
   "baslik": "XI. Konstantinos kimdir?",
   "olay": [
-   "1453-05-29|İstanbul'un fethi — Bizans İmparatorluğu sona erdi"
+   "1453-05-29|İstanbul'un fethi: Bizans İmparatorluğu sona erer, Kuzey Sporad adaları Venedik'e sığınır"
   ],
   "kisa": "XI. Konstantinos, Mistra despotluğundan tahta çıkan ve 1453'te İstanbul savunmasında ölen son Bizans imparatorudur.",
   "metin": "II. Manuel'in oğlu Konstantinos İstanbul'da doğdu. Kardeşi VIII. Ioannes İtalya'dayken 1437 Kasım'ından 1440 Şubat'ına kadar imparatorluğa naiplik etti. Mistra despotluğunu kardeşi Theodoros'tan aldı ve 1445-1446'da Teselya ile Beotia'da Türklerle savaştı. VIII. Ioannes 1448'de ölünce tahta geçti. Aralık 1452'de Batı'dan yardım alabilmek için Rum kilisesinin Roma ile birleşmesini ilan ettirdi; bu bir halk ayaklanmasına yol açtı, fakat şehri savunma zorunluluğu ayaklanmanın önüne geçti. II. Mehmed'in kuşattığı İstanbul 29 Mayıs 1453'te düştü; Konstantinos savaşırken öldü.",

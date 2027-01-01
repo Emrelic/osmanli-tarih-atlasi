@@ -22,7 +22,7 @@ window.EKOKUMA_OSMANLI_HAKEM = [
 
 { id:"tartisma-selanik-1912-teslim-gunu-tdv-26-ekim", tur:"tartisma", yayin_adayi:true,
   baslik:"Selanik 1912: 26 Ekim mi, 8 Kasım mı? Takvim farkı ve kaynakların dağınık günleri",
-  olay:["1912-11-08|Selanik'in alınması","1912-11-08|Hasan Tahsin Paşa Selanik'i Yunanlılara bıraktı"],
+  olay:["1912-11-08|Hasan Tahsin Paşa Selanik'i Yunanlılara bıraktı","1912-11-08|Hasan Tahsin Paşa Selanik'i Yunanlılara bıraktı"],
   kisa:"TDV Vali Hasan Tahsin Paşa'nın Selanik'i 26 Ekim 1912'de Yunanlılar'a bıraktığını yazar; bu, Osmanlı'daki eski takvim gününe uyar ve Gregoryen karşılığı 8 Kasım'dır; atlas 8 Kasım yazar.",
   metin:"TDV 'Selânik' maddesine göre I. Balkan Savaşı sırasında Ekim 1912'de Yunan ordusu güneyden, Bulgar ordusu kuzeyden Selânik'e doğru hareket etti. Vali Hasan Tahsin Paşa şehri 26 Ekim 1912'de Yunanlılar'a bıraktı. Türk ve Mûsevî nüfusun bir kısmı savaş döneminde kaçmış ya da Türkiye'ye göçmüştü. Şehir halkının ve özellikle yahudilerin protestolarına rağmen Selânik 1913 Bükreş Antlaşması ile Yunan Devleti'nin parçası kaldı. 1912'de Rumî (Jülyen) takvimi ile Gregoryen arasında 13 gün fark vardı; bu hesapla 26 Ekim 1912, 8 Kasım 1912 olur.",
   kesinlik:"tartismali",

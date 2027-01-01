@@ -203,12 +203,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Hülâgû, yaklaşık 130.000 kişilik ordusuyla batıya yürürken ilk hedefi, Sultan Melikşah ve Hârizmşah Alâeddin Tekiş dahil birçok hükümdarın alamadığı Alamut Kalesi'ydi. 1256'da kale düştü ve İsmâilî Nizârî devleti sona erdi. Hülâgû bu zaferden sonra bastırdığı paralara Büyük Han Mengü'nün yanına kendi adını da koydurarak ilhanlığını kurduğunu dünyaya duyurdu.", ic_not_d:"⚠️ YER HAKKINDA: Alamut Kalesi'nin veride kendi kaydı yoktur; madde kalenin bağlı olduğu bölgenin merkezi Kazvin'e bağlandı.",
   kaynak:"ilhanlilar" },
 
-{ kimlik:"m-007286","toprak":true,  taraflar:["ilhanli"], t:"1258-02-10", b:"Bağdat'ın zaptı — Abbâsî hilâfetinin sonu", tur:"savas",
-  onem:5, dunya:5, kapsam:"dis", etiket:["askeri","toprak","din","yikim","konu-askeri","konu-din"],
-  yer_id:"Bağdat",
-  d:"Hülâgû 1258'de Bağdat'ı zaptederek beş yüz yıllık Abbâsî hilâfetini ortadan kaldırdı; son halife Müsta'sım-Billâh öldürüldü, şehir günlerce yağmalandı ve Beytülhikme'nin kitapları Dicle'ye atıldı. İslâm dünyasının siyasî merkezi ortadan kalktı ve hilâfet fikri Kahire'ye taşındı. Bu olay yalnız bir şehrin düşmesi değil, İslâm siyasî tarihinde bir çağın kapanmasıdır.",
-  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): ilhanlilar maddesi + Jackson, The Mongols and the West, 2018, s.119-120 (Bağdat 6 Şubat 1258'de alındı, Halife el-Müstasım idam edildi: 1258).",
-  kaynak:"ilhanlilar" },
 
 { kimlik:"m-007301","toprak":false,  taraflar:["ilhanli"], t:"1259-01-01", b:"Merâga Rasathanesi kuruldu — Nasîrüddin Tûsî'nin yönetiminde", gun:"1259", ic_not_gun:"1259 — yıl hassasiyeti · TDV `ilhanlilar`, `celayirliler`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"bilim",
   onem:4, dunya:4, kapsam:"ic", etiket:["bilim","astronomi","kurum","imar","konu-burokrasi","konu-bilim","konu-imar"],
@@ -216,12 +210,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Hülâgû, Alamut'tan yanına aldığı âlim Nasîrüddin Tûsî'nin yönetiminde Merâga'da bir rasathane kurdurdu. Çin'den Endülüs'e kadar uzanan bir coğrafyadan gelen astronomlar burada çalıştı; on iki yıllık gözlemin ürünü olan Zîc-i İlhânî yüzyıllar boyunca kullanılan bir yıldız cetveli oldu. Merâga modeli Semerkant'ta Uluğ Bey'in, İstanbul'da Takıyyüddin'in rasathanelerine örnek olmuştur — İlhanlı istilâsının en kalıcı olumlu mirası budur.",
   kaynak:"ilhanlilar" },
 
-{ kimlik:"m-007353","toprak":false,  taraflar:["ilhanli"], t:"1260-09-03", b:"Aynicâlût Savaşı — Moğol ilerleyişi Memlükler karşısında durdu", tur:"savas",
-  onem:5, dunya:5, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"", odak_yer:"Nablus",
-  d:"Hülâgû, ağabeyi Mengü'nün ölümü üzerine Karakorum'a giderken ordusunu Ketboğa Noyan'a bıraktı. Filistin'de Aynicâlût'ta Memlük Sultanı Kutuz Moğol ordusunu bozguna uğrattı (3 Eylül 1260) ve Ketboğa öldürüldü. İlhanlı kuvvetleri Fırat kıyılarına çekildi; Suriye, Filistin ve Kuzey Irak tahliye edildi. Moğol istilâsı Mısır ve Mağrib'e hiç ulaşamadı — İslâm dünyasının batı yarısı bu savaşla kurtuldu.", ic_not_d:"⚠️ YER HAKKINDA: Aynicâlût (Ayn Câlût) veride kayıtlı değildir.",
-  "ic_not": "ÇİFT TEYİT (UMIT 16.12.2026, gün düzeyi): ilhanlilar maddesi + Jackson, The Mongols and the West, 2018, s.122 (3 Eylül 1260 Ayn Câlût; Memlük zaferi, Moğollar Suriye'de durduruldu).",
-  kaynak:"ilhanlilar" },
 
 { kimlik:"m-007426","toprak":false,  taraflar:["ilhanli"], t:"1265-02-08", b:"Hülâgû'nun ölümü — devlet Amuderya'dan Fırat'a uzanıyordu", tur:"olum",
   onem:4, dunya:2, kapsam:"ic", etiket:["olum","hukumdar","konu-kisiler","konu-hanedan"],
@@ -454,11 +442,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"İlkân Noyan'ın torunu Emîr Hüseyin'in oğlu Hasan, Ebû Said'in kendisinden boşatarak evlendiği eski karısı Bağdat Hatun ile gizlice haberleştiği ve hükümdara suikast hazırladığı iddiasıyla idama mahkûm edildi; hânedana yakınlığı ve Argun Han'ın kızı olan annesinin araya girmesiyle affedilerek Kemah Kalesi'ne gönderildi, bir yıl sonra da Anadolu valiliğine tayin edildi (1333). İki yıl sonra İlhanlı mirasının en güçlü tâlibi bu adam olacaktır.",
   kaynak:"hasan-i-buzurg" },
 
-{ kimlik:"m-008244","toprak":true,  taraflar:["ilhanli"], t:"1335-11-30", b:"Ebû Said Bahadır Han'ın ölümü — İlhanlı Devleti fiilen dağıldı", ic_not_ham_gun:"13 Rebîülâhir 736 / 30 Kasım 1335 (TDV `ebu-said-bahadir-han`)", gun:"13 Rebîülâhir 736 / 30 Kasım 1335", tur:"son",
-  onem:5, dunya:2, kapsam:"ic", etiket:["olum","hukumdar","bolunme","kriz","konu-siyasi","konu-kisiler","konu-hanedan"],
-  yer_id:"Tebriz",
-  d:"İlhanlı hükümdarlarının en büyüklerinden sayılan Ebû Said, 1335 yılında henüz otuz yaşında iken öldü veya zehirlenerek öldürüldü. Vâris bırakmadan ölmesi devletin parçalanmasına ve yerini mahallî hânedanların almasına yol açtı: Celâyirliler, Karakoyunlular, Muzafferîler, Horasan Serbedârîleri ve Eretnaoğulları bu boşluktan doğdu.", ic_not_d:"⚠️ Devletin künyesi 1353'e kadar sürer, çünkü kukla ilhanlar 1353'e kadar tahta çıkarılmaya devam etmiştir; 1335 devletin BİTİŞİ değil, FİİLEN dağılışıdır.",
-  kaynak:"ilhanlilar · ebu-said-bahadir-han (TDV: \"13 Rebîülâhir 736'da (30 Kasım 1335) Karabağ'da öldü\")" },
 
 // ═════════════════════════════════════════════════════════════════════
 // II. FETRET · 1335-1357 — ÇOBANLILAR · TOGA TİMURLULAR · KUKLA İLHANLAR
@@ -626,11 +609,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"İki kardeş arasındaki mücadele 1384'te Ahmed'in Bayezid'i esir alması ile sonuçlandı. Ahmed devleti yeniden tek elde topladı, ancak aynı yıllarda Timur Kuzey İran ile Ermenistan'ı ele geçirmeye başlamıştı: birlik, çok geç kurulmuştu.",
   kaynak:"celayirliler" },
 
-{ kimlik:"m-008965","toprak":true,  taraflar:["celayirli"], t:"1393-08-29", b:"Timur Bağdat'ı zaptetti — Celâyirliler Anadolu'ya kaçtı", tur:"isgal",
-  onem:5, dunya:3, kapsam:"dis", etiket:["askeri","toprak-kayip","isgal","konu-askeri"],
-  yer_id:"Bağdat",
-  d:"Timur'un 1393'ten itibaren Bağdat, Diyarbekir ve el-Cezîre bölgelerini ele geçirmesi Ahmed Celâyir'i önce kaçmaya, sonra Memlük sultanına sığınmaya mecbur etti.", ic_not_d:"📌 Bu madde `data/olaylar_ek5.js`te de vardır ve bu dosya onu TEKRARLAMAK için değil, Celâyirli tarihinin zincirini kırmamak için taşır — `dunya` puanı ORADAN devralınmıştır.",
-  kaynak:"celayirliler" },
 
 { kimlik:"m-008977","toprak":true,  taraflar:["celayirli"], t:"1394-01-01", b:"Ahmed Celâyir Memlük yardımıyla Bağdat'a döndü", gun:"1394", ic_not_gun:"1394 — yıl hassasiyeti · TDV `celayirliler`, `ilhanlilar`, `muzafferiler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"toprak-kazanc",
   onem:4, dunya:1, kapsam:"dis", etiket:["askeri","toprak","ittifak","konu-askeri","konu-diplomasi"],

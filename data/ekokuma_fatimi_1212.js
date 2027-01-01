@@ -11,7 +11,7 @@ window.EKOKUMA_FATIMI = [
 
 { id:"fatimi-cevher-sikilli-kimdir", tur:"kimdir",
   baslik:"Cevher es-Sıkıllî kimdir? Mısır'ı alıp Kahire'nin temelini atan komutan",
-  olay:["0969-07-06|Cevher es-Sıkıllî Fustat'a girdi: Fâtımîler Mısır'ı İhşîdîler'den aldı"],
+  olay:["0969-07-06|Kumandan Cevher es-Sıkıllî Fustat'a girerek Mısır'ı fethetti; İhşîdîler sona erdi"],
   kisa:"Slav asıllı Sicilyalı bir köle olarak yetişen Cevher, önce Mağrib'i, sonra Mısır'ı Fâtımîler'e kazandırdı ve Kahire'nin temelini attı.",
   metin:"Cevher, küçük yaşta esir alınmış Slav asıllı bir Sicilyalıydı; halife Muiz onu 958'de Mağrib seferinin başına getirdi. 20.000 askerle Berberî güçlerini yendi, 13 Kasım 960'ta Fas'ı aldı ve Mağrib'i kısa süre Fâtımî idaresinde topladı. Bu başarı Mısır seferini de ona verdirdi: 969'da Fustat'a girdi, Katâi'nin kuzeyinde saray ve sur inşaatına başladı; burası sonradan Kahire adını aldı. Muiz gelene dek Mısır'ı bağımsız bir hükümdar gibi yönetti, ilk yıl 3.400.000 dinar vergi topladı. 974'te komutanlıktan azledildi; 28 Ocak 992'de öldü.",
   kesinlik:"kesin",

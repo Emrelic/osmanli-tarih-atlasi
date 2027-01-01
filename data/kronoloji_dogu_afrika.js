@@ -868,10 +868,6 @@ window.KRONOLOJI_DOGU_AFRIKA = [
   d:"İsyanın bastırılmasının ardından Portekizliler 1632'de Mombasa'yı Hindistan'ın Goa şehrindeki idarî merkezlerine bağladılar. Doğu Afrika artık müstakil bir eyalet değil, Estado da Índia'nın bir uç karakoludur.",
   kaynak:"TDV `mombasa`: \"Portekizliler 1632'de Mombasa'yı Hindistan'ın Goa şehrindeki idarî merkezlerine bağladılar\"" },
 
-{ kimlik:"m-012527","toprak":true,  taraflar:["svahili-sehirleri"], t:"1650-01-01", b:"Ya'rubî hânedanının Maskat'ı Portekizlilerden alması ve Svahili kıyısının umut kapısı", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Mombasa",
-  etiket:["askeri","ittifak","konu-askeri","konu-diplomasi","konu-hanedan"],
-  d:"1650'de Maskat'ı Portekizlilerin elinden alan Ummanlı Ya'rubî hânedanı Mombasalılar için bir ümit kaynağı oldu; Mombasalılar yardım istemek üzere Umman'a bir heyet yolladılar. Umman, 1652-1688 ve 1696-1698 yıllarında Doğu Afrika sahilini kurtarmak için savaşlar yapacaktır.",
-  kaynak:"TDV `mombasa`: \"1650'de Maskat'ı Portekizliler'in elinden alan Umanlı Ya'rubî hânedanı Mombasalılar için bir ümit kaynağı oldu\" · TDV `kilve`: \"Ya'rubî hânedanı 1652-1688 ve 1696-1698 yılları arasında Doğu Afrika sahilini Portekizliler'den kurtarmak için savaşlar yaptı\"" },
 
 { taraflar: ["portekiz","umman","umman-zengibar","svahili-sehirleri","kilva-sultanligi"], "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] gün data/devletler.js `svahili-sehirleri` künyesinden devralındı", kimlik:"m-013045","toprak":true,  t:"1698-12-13", b:"Fort Jesus düştü: Mombasa Umman'ın eline geçti", tur:"savas", onem:5, dunya:3, kapsam:"dis", yer_id:"Mombasa",
   etiket:["askeri","toprak","konu-askeri"],

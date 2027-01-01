@@ -18,7 +18,7 @@ window.EKOKUMA_ISLAM_C = [
 
 { id:"tartisma-dorylaion-1097-turkler-30-haziran-hucum-1-temmuz-geri-cekilis", tur:"tartisma", yayin_adayi:true,
   baslik:"Eskişehir (Dorylaion) 1097: 'Yenilgi' mi, geri çekilme mi? TDV'ye göre Türkler 30 Haziran'da saldırdı, 1 Temmuz'da çekildi",
-  olay:["1097-07-01|Selçuklu-Dânişmendli ordusu Eskişehir ovasında I. Haçlı ordusuna yenildi"],
+  olay:["1097-07-01|Dorylaion (Eskişehir) Savaşı: Haçlılar I. Kılıcarslan'ı yendi, şehir Bizans'a döndü"],
   kisa:"TDV'ye göre Kılıcarslan 30 Haziran 1097'de Haçlı karargâhına hücum etti; arkadan gelen ikinci Haçlı ordusu yüzünden birleşmeyi önleyemeyince 1 Temmuz'da fazla kayıp vermeden ordusunu çekti.",
   metin:"TDV 'I. Kılıcarslan' maddesine göre Haçlıların Eskişehir'e ilerlediğini öğrenen Kılıcarslan ordusunu Sarısu (Bathys) ovasının yamaçlarına yerleştirdi. Türkler 30 Haziran 1097'de hücuma geçip Haçlı karargâhını kuşattı. Arkadan gelen ikinci Haçlı ordusu karşısında şaşıran Türkler iki ordunun birleşmesini önleyemedi. Haçlılar saldırıya geçince Kılıcarslan, fazla kayıp vermemek için ordusunu hızla geri çekti (1 Temmuz 1097). Ardından Kılıcarslan, kendilerinden çok fazla olan Haçlılar'a karşı doğrudan savaşa girmeyip su kaynaklarını bozma ve yiyeceği yok etme taktiğini seçti. Haçlılar iki gün sonra Eskişehir'den Akşehir üzerinden Konya'ya yürüdü; Türkler Konya'yı boşaltmıştı.",
   kesinlik:"iddia",

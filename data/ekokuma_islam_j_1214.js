@@ -8,7 +8,7 @@ window.EKOKUMA_ISLAM_J = [
 
 { id:"islam-j-merv-15-ocak-748-ebu-muslim", tur:"tartisma", yayin_adayi:true,
   baslik:"Ebû Müslim Merv'e ne zaman girdi? Siyah bayraktan Horasan'ın merkezine",
-  olay:["0748-01-15|Ebû Müslim Horasan'ın merkezi Merv'i aldı; son Emevî valisi Nasr b. Seyyâr çekildi"],
+  olay:["0748-01-15|Nasr b. Seyyâr Horasan'ın merkezi Merv'i Abbâsî isyancılara bıraktı"],
   kisa:"TDV'ye göre ihtilâlin siyah bayrağı Haziran 747'de Sifezenç'te açıldı, Ebû Müslim Horasan'ın merkezi Merv'i 15 Ocak 748'de aldı; Nasr b. Seyyâr Serahs, Tûs ve Nîşâbur'a çekildi.",
   metin:"TDV 'Ebû Müslim-i Horasânî' maddesine göre Ebû Müslim, İmam İbrâhim'in emriyle Haziran 747'de Merv'e bağlı Sifezenç köyünde siyah bayrağı açarak ihtilâli resmen başlattı. Sonra Merverrûz, Herat, Nesâ, Ebîverd ve Belh'i aldı; Yemânî kabilelerin lideri Ali b. Kirmânî ile anlaştıktan sonra 9 Cemâziyelevvel 130'da (15 Ocak 748) Horasan'ın merkezi Merv'i ele geçirdi. Emevîler'in son Horasan valisi Nasr b. Seyyâr bunun üzerine sırasıyla Serahs, Tûs ve Nîşâbur'a çekildi. Ertesi yıl Kahtabe b. Şebîb komutasındaki ihtilâl ordusu Nasr'ı Tûs yakınlarında yendi ve Nasr Kûmis'e kaçtı.",
   kesinlik:"kesin",

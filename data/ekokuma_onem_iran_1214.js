@@ -78,7 +78,7 @@ window.EKOKUMA_ONEM_IRAN_1214 = [
 
 { id:"onem-iran-b-gazne-gulam-komutanlar", yayin_adayi:true, tur:"hanedan",
   baslik:"Gazneli hanedanını köle komutanlar kurdu: gulâm kimdi, tahtı kim veriyordu?",
-  olay:["0963-01-01|Alp Tegin Levikler"],
+  olay:["0963-01-01|Alp Tegin Gazne'yi Levikler'den alarak Gazneli Devleti'nin temelini attı"],
   kisa:"Alptegin de, tahta çıkan Sebüktegin de Sâmânî sarayında satın alınmış gulâmdı. Hanedanın ilk yıllarında tahtı komutanlar verip aldı; bu yüzden Gazneliler ordudan doğan bir devlet gibi okunur.",
   metin:"Alptegin, Sâmânî emîri Ahmed b. İsmâil'e köle olarak satılmıştı. Nasr b. Ahmed onu azat etti; Nûh b. Nasr döneminde birliklerin başına geçti, sonra hâcibü'l-hüccâb oldu. Abdülmelik saraydaki nüfuzunu kırmak için onu 961-962'de Horasan valiliğine gönderdi. Emîr ölünce Alptegin bir veliaht önerdi, saray ise Mansûr b. Nûh'u seçti; arası bozulan Alptegin Belh'ten Gazne'ye geçip Levik hanedanını yendi.\n\nHanedanın ilk halefleri de komutanlardı: Alptegin'in oğlu Ebû İshâk İbrâhim (963-966), ardından Bilgetegin ve Böritegin. Böritegin yetersiz bulunarak komutanlarca 976-977'de indirildi; yerine Alptegin'in has gulâmı Sebüktegin getirildi. Sebüktegin'i de Alptegin Buhârâ'da satın almıştı. Merçil'e göre ‘gulâm’ sözünün karşılığı basit bir ‘köle’ değildir: eğitim görür, hizmet ettiği kariyerde yükselir, hatta devlet kurabilirdi; örnekleri Alptegin ve Sebüktegin'dir.",
   kesinlik:"kesin",
@@ -87,7 +87,7 @@ window.EKOKUMA_ONEM_IRAN_1214 = [
 
 { id:"onem-iran-b-mahmud-sultan-unvani", tur:"hukuk-kurum", yayin_adayi:true,
   baslik:"Mahmud'un “sultan”lığı: unvanı kim, ne zaman verdi? Kaynaklar ayrışıyor",
-  olay:["0998-01-01|Mahmud, kardeşi İsmâil"],
+  olay:["0998-03-03|Mahmud kardeşi İsmâil'i yenerek Gazneli tahtına çıktı"],
   kisa:"Gazneli Mahmud İslam dünyasında ‘sultan’ denen ilk hükümdar sayılır; ama bu unvanın ne zaman ve kimden geldiği kaynaklara göre değişir. Halifenin 999'da verdiği lakaplar daha iyi bilinir.",
   metin:"Mahmud kardeşi İsmâil'i yenip Horasan'a hâkim olunca hutbeyi halife el-Kâdir-Billâh adına okuttu; halife elçisini kabul etti ve Zilhicce 389 / Kasım 999'da ona Yemînüddevle ve Emînülmille lakaplarını verdi (Durdu; Aydın). Bundan önce Sâmânî II. Nûh'tan ‘Seyfüddevle’ almıştı. Durdu'nun aktardığına göre Mahmud, Karahanlılara Zâhirüddevle gibi lakaplar verilirken kendisinin geri bırakılmasına halifeye sitem etti.\n\n‘Sultan’ için anlatılar ayrışır: Nizâmülmülk ve İbnü'l-Esîr ilk sultanın Mahmud olduğunu söyler; Cûzcânî ona ‘hilâfet merkezince sultan diye hitap edilen ilk’ der; Şebânkâreî unvanın İlek'in ordusunun bozulduğu gün verildiğini yazar; Aydın'ın aktardığı Merçil'e göre halife ‘sultan’ı Somnât seferinden (1026) sonra verdi; Durdu ise 1014'te sancak, hil‘at ve menşûrla ‘Nizâmüddîn’ lakabının geldiğini yazar. Sikkelerde ‘sultan’ ancak Sultan İbrâhim'den itibaren görülür.",
   kesinlik:"tartismali",
@@ -96,7 +96,7 @@ window.EKOKUMA_ONEM_IRAN_1214 = [
 
 { id:"onem-iran-b-buhara-saray-kutuphanesi-ibn-sina", tur:"tartisma", yayin_adayi:false,
   baslik:"İbn Sînâ Sâmânî sarayının kütüphanesini yaktı mı? Rivayetin izi",
-  olay:["0999-01-01|Karahanlılar Buhara"],
+  olay:["0999-10-23|Karahanlı İlig Han Nasr Buhara'ya girdi; Sâmânî ailesi Özkent'e sürüldü, devlet fiilen sona erdi"],
   kisa:"İbn Sînâ otobiyografisinde Nûh b. Mansûr'un kütüphanesine girişini anlatır. Kütüphanenin yanmasını ve suçun ona yüklenmesini ise okunan kaynaklar bir yüzyıl sonraki biyografiye bağlar.",
   metin:"Otobiyografiye göre genç İbn Sînâ hükümdar Nûh b. Mansûr'u tedavi edince sarayın kütüphanesine girme izni aldı: çok odalı bir yapıydı, adını bile bilmediği, ne önce ne sonra göremediği kitaplar gördü, okudu, her bilimde kimin nereye vardığını kavradı (Gutas, SEP; Willinsky'nin çevirisi). Gutas otobiyografiyi hayatı için ‘en geniş kaynak’ sayar, bazı yeteneklerine dair haberleri ise abartılı ve menkıbevî bulur.\n\nYangın anlatısı başka yerdedir. İbn Fündük'ün 12. yüzyıl ortasındaki biyografisi, kütüphanenin yandığı konusunda görüş birliği olduğunu, bir hasmın da İbn Sînâ'nın bilimleri yalnız kendine saklamak için yaktığını söylediğini yazar. Reisman'a göre bu cümle büyük olasılıkla uydurmadır. Alıntılanan otobiyografi bölümünde yangın geçmez. Sâmânîler 999'da Karahanlıların Buhara'ya girmesiyle çöktü; İlig Han son emîr Abdülmelik'i ve hanedanı Özkent'e götürüp hapsetti (Duman).",
   kesinlik:"rivayet",

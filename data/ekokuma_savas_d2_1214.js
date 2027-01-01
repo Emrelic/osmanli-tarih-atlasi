@@ -133,7 +133,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "baslik": "Nihâvend: 'Fetihlerin fethi' Sâsânî devletini nasıl bitirdi?",
  "olay": [
   "0642-01-01|Nihâvend Savaşı: Sâsânî direnişi",
-  "0642-01-01|Nihâvend Savaşı: Sâsânî ordusu"
+  "0642-01-01|Nihâvend Savaşı: Sâsânî direnişi İran platosunda çöktü"
  ],
  "kisa": "642'de Nu'mân b. Mukarrin komutasındaki Müslüman ordusu Nihâvend'de Sâsânî ordusunu bozdu; İran platosu açıldı.",
  "metin": "■ NE ZAMAN / NEREDE\n21/642 (TDV 'Nu'mân b. Mukarrin' maddesi; bazı kaynaklar 641), Nihâvend, İran platosu.\n\n■ TARAFLAR\nRâşid Halifeliği (Basra ve Kûfe orduları); Sâsânî Devleti (III. Yezdicerd'in topladığı ordu).\n\n■ KOMUTANLAR\nNu'mân b. Mukarrin (atı sürçüp düşerek öldü, TDV); Sâsânî komutan Fîrûzân (İngilizce kaynaklarda öldüğü yazılır).\n\n■ KUVVET VE KAYIP\nKaynakta sayı bulunamadı.\n\n■ SEBEP\nYezdicerd'in Nihâvend'de yeni ordu toplaması; Hz. Ömer'in karşı ordu hazırlatması.\n\n■ SEYİR\nNu'mân geri çekilip düşmanı açığa çekti; İngilizce özetlere göre Sâsânî ordusu dar geçitlerde sıkıştı ve iki gün üç gece savaşıldı.\n\n■ SONUÇ\nMüslüman zaferi; Sâsânî devletinin toparlanamaması, İran'ın fethinin önünün açılması.\n\n■ HARİTADA\nİran platosunun Halifelik'e geçişi.",
@@ -373,7 +373,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "yayin_adayi": false,
  "baslik": "Dorylaion: Haçlılar Selçuklu pususundan nasıl kurtuldu?",
  "olay": [
-  "1097-07-01|Eskişehir ovasında"
+  "1097-07-01|Dorylaion (Eskişehir) Savaşı: Haçlılar I. Kılıcarslan'ı yendi, şehir Bizans'a döndü"
  ],
  "kisa": "1 Temmuz 1097'de Kılıç Arslan ve Dânişmendliler, Eskişehir ovasında Haçlı öncü kuvvetini pusuya düşürdü; ana kuvvetin yetişmesiyle Haçlılar kazandı.",
  "metin": "■ NE ZAMAN / NEREDE\n1 Temmuz 1097, Dorylaion (Eskişehir) ovası.\n\n■ TARAFLAR\nI. Haçlı Seferi'nin birlikleri; Anadolu Selçukluları ile Dânişmendliler.\n\n■ KOMUTANLAR\nBohemund ile Robert (Normandiya) ve Stephen (Blois) öncü kolda; Kılıç Arslan.\n\n■ KUVVET VE KAYIP\nHaçlı ~25.000 ↔ Türk ~30.000; başka kaynaklar Türk gücünü 6.000-7.000, Haçlı öncüyü ~20.000 verir (tartışmalı). Albert of Aix'e göre kayıp 4.000 Haçlı ve 3.000 Türk.\n\n■ SEBEP\nHaçlıların İznik'ten sonra Anadolu'dan Antakya'ya yürümesi; Kılıç Arslan'ın Dânişmendlilerle uzlaşıp birleşmesi.\n\n■ SEYİR\nBohemund'un öncü kolu iki taraflı pusuya düştü; ok atıcı süvariler Haçlı savunma çizgisini kıramadı; ana kol yetişip Türk ordugâhını ele geçirdi.\n\n■ SONUÇ\nKılıç Arslan bir daha Haçlıları meydan muharebesinde karşılayamadı; Haçlılar Ekim'de Antakya'ya vardı.\n\n■ HARİTADA\nHaçlıların Anadolu'da güneydoğuya geçişi; Selçuklu başkentinin Konya'ya kayması.",
@@ -405,8 +405,8 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "yayin_adayi": false,
  "baslik": "Harran: Haçlıların Doğu'daki ilerleyişi neden burada durdu?",
  "olay": [
-  "1104-05-07|Harran Savaşı: Artukoğlu",
-  "1104-05-07|Harran Savaşı: Antakya"
+  "1104-05-07|Harran Savaşı: Sökmen ile Çökürmüş Haçlıları yendi, Urfa Kontu Baudouin esir düştü",
+  "1104-05-07|Harran Savaşı: Sökmen ile Çökürmüş Haçlıları yendi, Urfa Kontu Baudouin esir düştü"
  ],
  "kisa": "7 Mayıs 1104'te Sökmen ve Çökürmüş, Harran'da Antakya ve Urfa Haçlılarını bozdu; II. Baudouin esir alındı.",
  "metin": "■ NE ZAMAN / NEREDE\n7 Mayıs 1104; Harran (Belîh ırmağı çevresi).\n\n■ TARAFLAR\nAntakya Prensliği ve Urfa Kontluğu; Artukoğlu Sökmen ve Musul Emiri Çökürmüş (Jikirmish).\n\n■ KOMUTANLAR\nBohemund, Tancred, II. Baudouin (Urfa), Josselin; Sökmen, Çökürmüş.\n\n■ KUVVET VE KAYIP\nKaynakta sayı bulunamadı.\n\n■ SEBEP\nHaçlıların Harran'a yönelen saldırısı; Müslüman emirlerin birleşmesi. Önce kimin saldırdığı kaynakta tartışılır.\n\n■ SEYİR\nHaçlı ordusu bozuldu; Bohemund ve Tancred az adamla Urfa'ya kaçtı. Baudouin yakalandı; Çökürmüş onu Sökmen'in ordugâhından alıp Musul'a götürdü (özet anlatım).\n\n■ SONUÇ\nTancred Urfa'da vekil oldu; Baudouin ve Josselin 1108-1109'da serbest bırakıldı (kaynaklar farklı). Haçlı genişlemesinin dönüm noktası sayılır.\n\n■ HARİTADA\nHaçlıların Fırat ötesine yayılmasının durması.",
@@ -710,7 +710,7 @@ window.EKOKUMA_SAVAS_D2_1214 = [
  "yayin_adayi": false,
  "baslik": "İzmir 1344: Haçlı donanması limanı aldı, ama şehri neden alamadı?",
  "olay": [
-  "1344-10-28|İzmir Limanı","1344-10-28|İzmir Liman Kalesi'nin Haçlılar tarafından alınması"
+  "1344-10-28|İzmir Limanı","1344-10-28|İzmir Limanı'nın Haçlı donanmasına kaybı — Aydınoğulları'nın deniz gücü kırıldı"
  ],
  "kisa": "28 Ekim 1344'te papalık destekli Haçlı donanması İzmir Limanı Kalesi'ni ani baskınla aldı; Umur Bey yukarı şehre (Kadifekale) çekildi.",
  "metin": "■ NE ZAMAN / NEREDE — 28 Ekim 1344 (bir kaynak Haziran 1344 der); İzmir limanı ve liman kalesi; amfibi baskın, sonra kuşatma.\n\n■ TARAFLAR — Papalık destekli Haçlı ittifakı: Venedik, Ceneviz, Kıbrıs Krallığı, Rodos Şövalyeleri, Naksos Dükü ↔ Aydınoğulları Beyliği.\n\n■ KOMUTANLAR — Henri d'Asti (Haçlı donanma komutanı, özet) ↔ Umur Bey.\n\n■ KUVVET VE KAYIP — Kaynakta sayı bulunamadı.\n\n■ SEBEP — Aydınoğlu donanmasının Ege'de akınları; VI. Clemens'in Haçlı ilanı.\n\n■ SEYİR — Liman kalesi ele geçirildi; Umur Bey iç kısımlara çekildi, üst kaleyi korudu; Latinlerin 17 Ocak 1345'te kale dışına saldırısı Umur tarafından püskürtüldü.\n\n■ SONUÇ — Umur Bey 1345'te (bir kaynak 1348) öldü; kardeşi Hızır Bey 1348'de Latinlere gümrük payı ve konsolosluk tanıyan antlaşma yaptı (papalık onayı kaynaklarda ayrışır).\n\n■ HARİTADA — İzmir limanı Latin elinde, yukarı şehir Aydınoğlu elinde; Aydınoğlu deniz gücü kırıldı.",

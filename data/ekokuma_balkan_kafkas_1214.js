@@ -86,7 +86,7 @@ window.EKOKUMA_BALKAN_KAFKAS_1214 = [
 
 { id:"tartisma-kartli-kaheti-1801-uc-bildiri-uc-tarih", tur:"tartisma",
   baslik:"Kartli-Kaheti'nin sonu: üç Rus bildirisi, üç tarih",
-  olay:["1801-09-24|Kartli-Kaheti Çarlığı'nın Rusya tarafından ilhakı"],
+  olay:["1801-09-24|Kartli-Kaheti (Doğu Gürcistan) Rusya'ya ilhak edildi"],
   kisa:"Gürcü krallığını kaldıran karar tek günde verilmedi: I. Pavel 22 Aralık 1800'de ilhakı imzaladı, 18 Ocak 1801'de ilan edildi, I. Aleksandr 12 Eylül 1801'de krallığı resmen kaldırdı.",
   metin:"Morkva'ya göre XII. Giorgi krallığı Rusya'ya katmayı kendisi önermişti (1800 ortası). I. Pavel 22 Aralık 1800'de Kartli-Kaheti'nin Rusya'ya katılması manifestosunu imzaladı; Giorgi bir hafta sonra (28 Aralık 1800) öldü ve haberi hiç duymadı. Manifesto 18 Ocak 1801'de Gürcülere ilan edildi, varisi David için bu ‘ani’ bir darbeydi. I. Aleksandr ise Gürcistan'ı himaye altında tutmak yerine krallığı kaldırmaya karar verdi ve 12 Eylül 1801 manifestosuyla ilhakı tamamladı. Aynı gün yerel yönetimi tanımlayan ikinci bir fermân da çıktı.",
   kesinlik:"kesin",

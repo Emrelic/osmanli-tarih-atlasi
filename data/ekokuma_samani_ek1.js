@@ -48,7 +48,7 @@ window.EKOKUMA_SAMANI_EK1 = [
   teyit: "okundu",
   yayin_adayi: true,
   baslik: "Sâmânî devleti nasıl bitti, son şehzade devleti neden geri getiremedi?",
-  olay: ["0999-10-01|Sâmânî devleti fiilen"],
+  olay: ["0999-10-23|Karahanlı İlig Han Nasr Buhara'ya girdi; Sâmânî ailesi Özkent'e sürüldü, devlet fiilen sona erdi"],
   kisa: "İlig Han Buhara'ya direnişsiz girdi; hanedan Özkent'e götürüldü. Kaçan Ebû İbrahim İsmail devleti dirilteyim derken 1004-1005'te öldü.",
   metin: "Merv yenilgisinden sonra Sâmânî komutanları Buhara'da toplanıp Horasan'ı geri almayı planlıyordu. Batı Karahanlı hükümdarı İlig Han bunu duyunca Özkent'ten Buhara'ya yürüdü. Abdullah Duman'a göre önce II. Abdülmelik'e yardım etmeye geldiğini bildirdi; karşılamaya giden Beytüzün ve Yinaltekin gibi komutanları tutuklattı. Emîrlik sarayına direnişsiz girdi (10 Zilkâde 389/23 Ekim 999). Gizlenen II. Abdülmelik bulunup Özkent'e götürüldü, orada öldü.\n\nHapsedilen hanedan üyelerinden Ebû İbrahim İsmail b. Nûh, 390/999-1000'de bir cariyenin kıyafetiyle kaçtı. Buhara'da saklandı, sonra Harizm'e gidip el-Muntasır lakabını aldı. Hâcibi Arslan Bâlû'nun baskınıyla Buhara'yı geri aldı.\n\nAma Duman'a göre bu çaba sonuç vermedi. Muntasır, 395/1004-1005'te bir çölde gezgin Arap obalarınca öldürüldü; Duman'a göre olaya üzülen Mahmud, ölüm emrini veren oba reisini yakalatıp öldürttü.",
   kesinlik: "kesin",

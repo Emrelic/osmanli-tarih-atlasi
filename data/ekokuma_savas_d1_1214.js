@@ -99,7 +99,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "baslik": "VII. Haçlı Seferi: IX. Louis Mısır'da neden esir düştü?",
  "olay": [
   "1249-06-05|IX. Louis Dimyat önüne",
-  "1249-06-08|IX. Louis Dimyat'ı ele geçirdi"
+  "1249-06-08|Aziz Louis (IX. Louis) komutasındaki Haçlılar Dimyat'ı ele geçirdi."
  ],
  "kisa": "IX. Louis 1249'da Dimyat'ı aldı; Mansûre sonrası 1250'de geri çekilirken esir düştü, fidyeyle serbest kaldı ve 1254'te döndü.",
  "metin": "■ NE ZAMAN/NEREDE\n1248-1254; Mısır (Dimyat, Mansûre), sonra Akkâ.\n\n■ TARAFLAR VE İTTİFAKLAR\nFransa/Haçlılar / Eyyûbîler (sonra Memlük geçişi).\n\n■ KOMUTANLAR/ÖNDERLER\nIX. Louis (Saint Louis).\n\n■ KUVVET VE KAYIP\nKaynakta sayı bulunamadı.\n\n■ SEBEP\nMısır'ı alıp Kudüs'ü geri kazanmak.\n\n■ SEYİR\n1) Dimyat 1249. 2) Mansûre yenilgisi ve geri çekiliş (Nisan 1250). 3) Dimyat'ın teslimi (6 Mayıs 1250, Küre/DİA) ve Louis'in serbest bırakılması.\n\n■ SONUÇ\nFidye 1 milyon Bizans altını; Louis dört yıl Akkâ'da kaldı, 1254'te Fransa'ya döndü.\n\n■ HARİTADA\nHaçlılar Mısır'da kalıcı toprak kazanmaz.",
@@ -439,7 +439,7 @@ window.EKOKUMA_SAVAS_D1_1214 = [
  "yayin_adayi": false,
  "baslik": "Balkan Savaşları: dört küçük devlet Osmanlı'yı Rumeli'den nasıl çıkardı, sonra neden birbirine düştü?",
  "olay": [
-  "1912-10-18|Balkan Savaşları'na giriş",
+  "1912-10-18|Birinci Balkan Savaşı'na giriş",
   "1912-10-08|I. Balkan Savaşı'nın başlaması",
   "1912-10-08|ilk Balkan devleti"
  ],
