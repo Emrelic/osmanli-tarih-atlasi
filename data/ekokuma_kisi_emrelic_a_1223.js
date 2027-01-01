@@ -551,7 +551,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "kimdir-septimius-severus",
   "baslik": "Septimius Severus kimdir?",
   "olay": [
-   "0198-01-01|Septimius Severus Ktesifon'u aldı"
+   "0198-01-01|Septimius Severus Mezopotamya'yı eyalet yaptı; Ktesifon yağmalandı"
   ],
   "kisa": "Septimius Severus, 193 iç savaşından ordunun desteğiyle çıkan ve Severus hanedanını kuran Afrikalı imparatordur.",
   "metin": "Leptis Magna'da atlı sınıfından bir ailede doğdu; Marcus Aurelius döneminde senatörlük kariyerine girdi. Commodus ve Pertinax öldürüldükten sonra 193'te Pannonia lejyonları onu Carnuntum'da imparator ilan etti. Roma'ya yürüdü; Didius Julianus öldürüldü. Praetorian birliğini dağıtıp yeniden kurdu. 194'te Pescennius Niger'i İssos yakınında yendi, sonra Albinus'u Lyon yakınında bozguna uğrattı. 197'den itibaren Partlara karşı yürüdü, Seleucia, Babil ve Ktesiphon'u aldı. Papinianus, Ulpianus, Paulus gibi hukukçuları yönetime kattı. Şubat 211'de Eburacum'da hastalıktan öldü.",
@@ -565,7 +565,7 @@ window.EKOKUMA_KISI_EMRELIC_A_1223 = [
   "id": "hatirlandi-septimius-severus",
   "baslik": "Septimius Severus nasıl hatırlandı?",
   "olay": [
-   "0198-01-01|Septimius Severus Ktesifon'u aldı"
+   "0198-01-01|Septimius Severus Mezopotamya'yı eyalet yaptı; Ktesifon yağmalandı"
   ],
   "kisa": "Momigliano ona eyaletlilerin eşitliğini ilerleten ama despotik monarşiyi de pekiştiren hükümdar gözüyle bakar.",
   "metin": "Arnaldo Momigliano'ya göre Severus imparatorlukta eyaletlilerin eşitlenmesine güçlü bir ivme verdi; bu süreci Caracalla hukuken son noktasına götürdü. Ama aynı ruhu despotik monarşiye bağladı: eğitimli sınıflara karşı orduya dayanmak zorunda kalan bu rejim orduyu zayıflattı, halkı vergiyle ezdi ve Roma'nın çöküşünü hazırladı. Momigliano iç kavgalarda kararlı ve becerikli bulduğu imparatorun gerçek bir komutanlık yeteneği göstermediğini de yazar. Kaynaklarda otobiyografisi kayıptır; Cassius Dio'nun ilgili kitapları ise parçalar hâlindedir.",

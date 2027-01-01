@@ -1,0 +1,14 @@
+{
+ "not": "Hükmü verilmiş (BİRLEŞTİR) ama maddesi başka dalda değiştiği için bekleyen birleşimler; o dal inince uygulanır. IKIZ-HAZIR3-0101.json'un yerine geçer.",
+ "islemler": [
+  {
+   "n": 8,
+   "kal": "m-018100",
+   "sil": [
+    "m-029629"
+   ],
+   "bekliyor": "başka dalda değişen madde: m-018100",
+   "ky": "silinenin kaynağı (Parlement.com) kalana eklenir"
+  }
+ ]
+}

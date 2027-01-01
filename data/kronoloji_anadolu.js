@@ -430,11 +430,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Kuruluş yıllarında Selçuklular, Bizans idaresindeki Batı Anadolu'ya akın yaptıklarında ele geçirdikleri Rum ailelerini kendi ülkelerine göç ettirip geniş araziler, çiftçilik araçları vererek beş yıl vergiden muaf tutuyordu; din ve milliyet farkı gözetmeyen bu adil yönetim sebebiyle Bizans idaresindeki bazı Rumlar da kendiliğinden Selçuklu topraklarına göç ediyordu.",
   kaynak:"selcuklular", kapsam_genis:true },
 
-{ kimlik:"m-004880","toprak":true,  taraflar:["selcuklu"], t:"1081-01-01", b:"Süleyman Şah - Bizans barış antlaşması (Drakon Çayı sınırı)", tur:"antlasma",
-  onem:3, dunya:3, kapsam:"dis", etiket:["Bizans", "antlaşma", "sınır", "konu-idari", "konu-diplomasi"],
-  yer_id:"İzmit",
-  d:"I. Süleyman Şah ile İmparator I. Aleksios Komnenos arasında yapılan antlaşmayla İzmit-İstanbul arasındaki Drakon (Dragos) çayı iki devlet arasında sınır kabul edildi. Bizans kaynaklarına göre Selçuklu hükümdarı Boğaziçi kıyılarında gümrük daireleri kurdurup gemilerden vergi almaktaydı.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-004890","toprak":true,  taraflar:["selcuklu"], t:"1082-01-01", b:"Süleyman Şah sultan unvanını aldı", tur:"hukumdar",
   onem:2, dunya:2, kapsam:"ic", etiket:["unvan", "Süleyman Şah", "konu-hanedan"],
@@ -648,11 +643,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"I. İzzeddin Keykâvus, Abbâsî Halifesi Nâsır-Lidînillâh'ın elçisi Şehâbeddin es-Sühreverdî vasıtasıyla fütüvvet teşkilatına girdi (1214); bu olay Anadolu'da Ahiliğin ortaya çıkışının başlangıcı kabul edilir.",
   kaynak:"selcuklular" },
 
-{ kimlik:"m-006578","toprak":true,  taraflar:["selcuklu"], t:"1214-11-02", b:"Sinop'un fethi", tur:"toprak-kazanc",
-  onem:4, dunya:2, kapsam:"ic", etiket:["Sinop", "liman", "Trabzon Rum", "konu-askeri", "konu-ulastirma"],
-  yer_id:"Sinop",
-  d:"I. İzzeddin Keykâvus, Karadeniz'in önemli limanı Sinop'u 26 Cemâziyelâhir 611 / 2 Kasım 1214'te fethetti; Trabzon Rum İmparatoru'nu esaretten kurtararak Trabzon'u 1243'e kadar Selçuklu'ya tâbi kıldı.",
-  kaynak:"keykavus-i" },
 
 { kimlik:"m-006605","toprak":true,  taraflar:["selcuklu"], t:"1216-01-22", b:"Antalya'nın Franklardan geri alınması", tur:"toprak-kazanc",
   onem:3, dunya:2, kapsam:"ic", etiket:["Antalya", "Franklar", "konu-askeri"],
@@ -714,11 +704,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Moğol istilâsı endişesiyle 1219 sonlarında Belh'ten ayrılan Bahâeddin Veled, Malatya, Erzincan, Akşehir ve yedi yıl kaldığı Lârende (Karaman) üzerinden geçerek yaklaşık 1226-1228'de oğlu Celâleddin (Mevlânâ) ile birlikte Konya'ya yerleşti.",
   kaynak:"bahaeddin-veled" },
 
-{ kimlik:"m-006789","toprak":true,  taraflar:["selcuklu"], t:"1228-01-01", b:"Mengücükoğulları Beyliği'nin ilhakı", tur:"toprak-kazanc",
-  onem:3, dunya:1, kapsam:"ic", etiket:["Mengücükoğulları", "Erzincan", "konu-askeri"],
-  yer_id:"Erzincan",
-  d:"I. Alâeddin Keykubad 625 (1228) yılında Erzincan-Kemah çevresindeki Mengücükoğulları Beyliği'ni ortadan kaldırarak topraklarını Selçuklu Devleti'ne kattı.",
-  kaynak:"keykubad-i" },
 
 { kimlik:"m-006814","toprak":false,  taraflar:["selcuklu"], t:"1229-01-01", b:"Sultan Hanı kervansaraylarının inşası", tur:"ekonomi",
   onem:3, dunya:1, kapsam:"ic", etiket:["kervansaray","ticaret yolu","Sultan Hanı","imar","konu-ekonomi","konu-imar"],
@@ -794,11 +779,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"II. Gıyâseddin Keyhusrev 1246'da yaklaşık yirmi beş yaşında Alâiye'de öldü. Devlet adamları oğlu II. İzzeddin Keykâvus'u Akşehir'in Altuntaş köyünde sultan ilân etti (643/1246).",
   kaynak:"keyhusrev-ii" },
 
-{ kimlik:"m-007128","toprak":false,  taraflar:["selcuklu"], t:"1249-01-01", b:"Üç kardeşin müşterek saltanatının başlaması", tur:"idari",
-  onem:3, dunya:1, kapsam:"ic", etiket:["müşterek saltanat", "Celâleddin Karatay", "konu-idari", "konu-hanedan"],
-  yer_id:"Konya",
-  d:"Emîr Celâleddin Karatay, çıkan taht krizini çözmek için II. İzzeddin Keykâvus, IV. Rükneddin Kılıcarslan ve II. Alâeddin Keykubad'ı birlikte sultan ilân etti; üçü adına hutbe okunup para bastırıldı. Böylece Anadolu Selçuklu tarihinde ilk müşterek saltanat devri başladı (1249-1254).",
-  kaynak:"keykavus-ii" },
 
 { kimlik:"m-007170","toprak":false,  taraflar:["selcuklu"], t:"1251-01-01", b:"Karatay Medresesi'nin inşası", tur:"mimari",
   onem:3, dunya:1, kapsam:"ic", etiket:["Karatay Medresesi","Konya","mimari","imar","konu-imar","konu-egitim"],

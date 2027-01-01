@@ -265,12 +265,6 @@ window.KRONOLOJI_COK_DERIN_ASYA_AFRIKA_1024 = [
   kaynak:"Kim Busik, Samguk sagi (Silla bölümü) · Lee Ki-baik (1984). Sayfa verilmedi.",
   taraflar:["gaya-konfederasyonu"], etiket:["konu-askeri"],
   ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
-{ kimlik:"m-001786","toprak":true,  onem:5, dunya:1, bolge_onem:3, puan_s:"v2", t:"0562-01-01", k:"askeri", tur:"son", b:"Silla Daegaya'yı fethetti - Gaya Konfederasyonu sona erdi",
-  gun:"562 (yıl)", kisiler:"Jinheung (Silla)",
-  d:"Silla Kralı Jinheung'un ordusu Daegaya'yı alarak son Gaya devletini ortadan kaldırdı; Nakdong vadisi tümüyle Silla'ya geçti.",
-  kaynak:"Kim Busik, Samguk sagi (Silla bölümü) · Lee Ki-baik (1984). Sayfa verilmedi.",
-  taraflar:["gaya-konfederasyonu"], etiket:["konu-askeri"],
-  ic_not_kaynak:"Hafızadan; sayfa sınanmadı."},
 
 // -- KERAİT ------------------------------------------------------------
 { kimlik:"m-004176","toprak":false,  onem:3, dunya:1, bolge_onem:2, puan_s:"v2", t:"1007-01-01", k:"kultur-sanat", tur:"siyasi", b:"Kerait hanı ve halkı Nasturî Hristiyanlığa geçti (geleneksel tarih)",

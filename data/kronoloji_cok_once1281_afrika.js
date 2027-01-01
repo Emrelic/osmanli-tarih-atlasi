@@ -56,19 +56,7 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: murabitlar — 'Dönüşte Merakeş yakınlarında Yûsuf b. Tâşfîn ve kalabalık ordusu tarafından karşılandı (465/1073)'",
   gun:"465 (1072-73) — TDV '1073' verir; gün yok" },
 
-{ kimlik:"m-004837","toprak":true,  t:"1077-01-01", b:"Yûsuf b. Tâşfîn, Mağrib-i Aksâ'nın sahil şehri Tanca'yı ele geçirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Tanca", taraflar:["murabitlar"],
-  yer_id:"Tanca",
-  d:"Merakeş'te hâkimiyetini sağlamlaştıran Yûsuf b. Tâşfîn kuzeye yönelerek Mağrib-i Aksâ'nın önemli liman şehri Tanca'yı aldı. Bu fetih Murâbıtlar'ın Cebelitârık Boğazı'na ulaşmasının ilk adımıydı.",
-  kaynak:"TDV: murabitlar — 'Mağrib-i Aksâ’nın önemli sahil şehri Tanca’yı ele geçirdi (470/1077-78)'",
-  gun:"470 (1077-78) — TDV yıl verir; ilk milâdî yıl yazıldı" },
 
-{ kimlik:"m-004862","toprak":true,  t:"1080-01-01", b:"Murâbıtlar Vecde, Tilimsân ve Vehrân'ı alıp Cezayir şehrine kadar ulaştı", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Tilimsân · Vehrân · Cezayir", taraflar:["murabitlar"],
-  yer_id:"Cezayir", odak_yer:["Tilimsan","Oran","Cezayir"],
-  d:"Yûsuf b. Tâşfîn Mağrib-i Evsat'a yönelerek Vecde, Tilimsân ve Vehrân'ı zaptetti ve Cezayir şehrine kadar ilerledi. Cezayir'de yaptırdığı Câmiu'l-kebîr günümüze ulaştı. Murâbıt sınırı böylece doğuda Hammâdî topraklarına dayandı.",
-  kaynak:"TDV: murabitlar — 'Mağrib-i Evsat’a yönelerek Vecde (Vücde), Tilimsân ve Vehrân’ı alıp Cezayir şehrine kadar ulaştı (1080)'",
-  gun:"1080 — TDV yıl verir" },
 
 { kimlik:"m-004904","toprak":true,  t:"1084-01-01", b:"Murâbıtlar Sebte'yi (Ceuta) ele geçirdi", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
   etiket:["toprak-kazanc","konu-askeri"], yer:"Sebte", taraflar:["murabitlar"],
@@ -109,13 +97,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: muvahhidler (MUVAHHİDLER) — 'onun ölümünün (14 Ramazan 524 / 21 Ağustos 1130) ardından Abdülmü’min el-Kûmî tarafından gerçekleştirildi'",
   gun:"14 Ramazan 524 / 21 Ağustos 1130 — GÜN kaynaktan" },
 
-{ kimlik:"m-005805","toprak":true,  t:"1160-01-21", b:"Muvahhidler Mehdiye'yi Normanlar'dan geri aldı", tur:"toprak-kazanc", onem:3, dunya:2, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Mehdiye", taraflar:["muvahhidler"],
-  yer_id:"Mehdiye",
-  d:"Son Zîrî emîri Hasan b. Ali'nin teşvikiyle İfrîkıye'ye yönelen Abdülmü'min el-Kûmî, 1148'den beri Normanlar'ın elinde bulunan Mehdiye'yi geri aldı. Şehre bir Muvahhid valisi yerleştirildi, Hasan b. Ali'nin de Zevîle'de oturmasına izin verildi. Böylece Mağrib-i Aksâ'dan Trablus'a kadar bütün Kuzey Afrika tek devletin elinde birleşti.",
-  kaynak:"TDV: ziriler — '10 Muharrem 555 (21 Ocak 1160) tarihinde Mehdiye geri alınınca şehre bir Muvahhid valisi yerleştirildi'",
-  gun:"10 Muharrem 555 / 21 Ocak 1160 — GÜN kaynaktan",
-  ic_not_t:"Norman tarafı (Sicilya Krallığı) devletler.js'te künye olarak YOK (ölçüldü) — ONCE1281-AVRUPA açarsa taraflara eklenebilir." },
 
 { kimlik:"m-005835","toprak":false,  t:"1163-01-01", b:"Abdülmü'min el-Kûmî'nin yerine oğlu Ebû Ya'kūb Yûsuf geçti", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Merakeş", taraflar:["muvahhidler"],
@@ -124,13 +105,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: muvahhidler — 'Ebû Ya‘kūb Yûsuf b. Abdülmü’min (1163-1184)'; TDV: hafsiler — Abdülmü'min dönemi '(1130-1163)'",
   gun:"1163 — TDV yalnız saltanat aralığı verir; gün yok" },
 
-{ kimlik:"m-006091","toprak":true,  t:"1184-04-14", b:"Benî Gāniye Mağrib'e geçip Bicâye, Cezayir, Milyâne ve Tunus'u istilâ etti", tur:"toprak-kayip", onem:3, dunya:1, kapsam:"ic",
-  etiket:["toprak-kayip","konu-askeri"], yer:"Bicâye · Cezayir · Tunus", taraflar:["muvahhidler"],
-  yer_id:"Bicâye", odak_yer:["Bicâye","Cezayir","Tunus"],
-  d:"Murâbıtlar'ın devamı olarak Balear adalarını elinde tutan Benî Gāniye, Ebû Ya'kūb Yûsuf'un Portekiz seferinde aldığı yarayla ölmesinden cesaret aldı. Abbâsîler'e bağlandıktan sonra Mağrib'e geçerek Bicâye, Cezayir, Milyâne ve Tunus'u ele geçirdi; İfrîkıye'deki mücadele yarım asır sürdü.",
-  kaynak:"TDV: muvahhidler — 'Benî Gāniye, Abbâsîler’e bağlandıktan sonra Mağrib’e geçerek Bicâye, Cezayir, Milyâne ve Tunus’u istilâ etti (580/1184)'",
-  gun:"580 (1184-85) — TDV '1184' verir",
-  ic_not_t:"Benî Gāniye künyesi YOK; merkezi Balear ⇒ ONCE1281-AVRUPA kapsamı. Açılırsa taraflara eklenmeli." },
 
 { kimlik:"m-006079","toprak":false,  t:"1184-01-01", b:"Ebû Yûsuf el-Mansûr Muvahhid tahtına çıktı", tur:"hukumdar", onem:2, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-siyasi"], yer:"Merakeş", taraflar:["muvahhidler"],
@@ -153,13 +127,6 @@ window.KRONOLOJI_COK_ONCE1281_AFRIKA = [
   kaynak:"TDV: muvahhidler — 'Muhammed Nâsır-Lidînillâh (1199-1213) babasından gücünün zirvesinde bir devlet teslim aldı'",
   gun:"1199 — TDV yalnız saltanat aralığı verir; gün yok" },
 
-{ kimlik:"m-006796","toprak":true,  t:"1228-06-29", b:"Ebû Zekeriyyâ Yahyâ el-Hafsî Muvahhidler adına Tunus'a girip İfrîkıye'nin tamamına hâkim oldu", tur:"toprak-kazanc", onem:3, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-siyasi"], yer:"Tunus", taraflar:["muvahhidler"],
-  yer_id:"Tunus",
-  d:"Kābis valisi Ebû Zekeriyyâ Tunus üzerine yürüyerek kardeşi Ebû Muhammed Abdullah'ı şehirden uzaklaştırdı ve İfrîkıye'nin tamamına hâkim oldu. Henüz Muvahhidler adına hareket ediyordu; bir buçuk yıl sonra bağlılığı koparıp Hafsî hânedanını kuracaktı.",
-  kaynak:"TDV: hafsiler (HAFSÎLER) — '24 Receb 625 (29 Haziran 1228) tarihinde şehre girip … İfrîkıye’nin tamamına hâkim oldu'",
-  gun:"24 Receb 625 / 29 Haziran 1228 — GÜN kaynaktan",
-  ic_not_t:"hafsi künyesi f:1229-01-01 ⇒ bu madde hafsi'ye BAĞLANMADI (pencere öncesi); bağımsızlık 1229 künye iskeletinde." },
 
 // ─── MAĞRİB: Merînîler — Muvahhid tasfiyesi ─────────────────────────
 

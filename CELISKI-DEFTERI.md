@@ -3743,13 +3743,13 @@ Encyclopedia of Ukraine: 15 Mart 1943 · Voyenizdat 1985 rehberi «Освобо�
 m-038683: 17 Ocak 1517 · Treccani, Dizionario Biografico, «Gritti, Andrea»: 7 Ocak 1517 · Enciclopedia Italiana «Verona»: yalnız 1509-17. KARAR: AÇIK; harita maddenin günüyle (17 Ocak) çizildi, üçüncü kaynak okunmadı.
 
 ## Ç-IKIZ2-0101-1 (Akkâ'nın Haçlılara teslimi, 1 Ocak 2027)
-m-006207, m-006208: TDV «Haçlılar» (kayıttaki alıntı): 11 Temmuz 1191 · m-006209, m-022883: TDV «Selâhaddîn-i Eyyûbî» (kayıttaki atıf): 17 Cemâziyelâhir 587 / 12 Temmuz 1191. KARAR: AÇIK; TDV kendi içinde iki gün veriyor, üçüncü kaynak aranmadı, maddeler birleştirilmedi.
+m-006207, m-006208: TDV «Haçlılar» (kayıttaki alıntı): 11 Temmuz 1191 · m-006209, m-022883: TDV «Selâhaddîn-i Eyyûbî» (kayıttaki atıf): 17 Cemâziyelâhir 587 / 12 Temmuz 1191. KARAR (denetçi, 1 Ocak 2027): maddeler m-006207'de birleşti, gün 11 Temmuz kaldı; 12 Temmuz ic_not_ikiz'de beyanlı. Gün için üçüncü kaynak aranmadı: AÇIK.
 
 ## Ç-IKIZ2-0101-2 (Prizren Arnavut Cemiyeti'nin kuruluşu, 1 Ocak 2027)
 m-016157: TDV «Prizren» (kayıttaki alıntı): 10 Haziran 1878 · m-028099: TDV «Arnavutluk» (kayıttaki atıf): 13 Haziran 1878. KARAR: AÇIK; üçüncü kaynak aranmadı, maddeler birleştirilmedi.
 
 ## Ç-IKIZ2-0101-3 (Uygur Kağanlığı'nın kuruluş yılı, 1 Ocak 2027)
-m-002574: TDV «Türk» (kayıttaki alıntı): 744 · m-002578: TDV «Uygurlar» (kayıttaki alıntı): 745. KARAR: AÇIK; maddeler birleştirilmedi.
+m-002574: TDV «Türk» (kayıttaki alıntı): 744 · m-002578: TDV «Uygurlar» (kayıttaki alıntı): 745. KARAR (denetçi, 1 Ocak 2027): m-002572 ve m-002573 m-002574'te birleşti, yıl 744 kaldı; 745 kağanlığın ilanı olarak metinde. Yıl için üçüncü kaynak aranmadı: AÇIK.
 
 ## Ç-IKIZ2-0101-4 (Hüsrev Şah'ı Gazne'den çıkaran güç, 1 Ocak 2027)
 m-005776: Gurlular; TDV «Gazneliler» (kayıttaki alıntı) yalnız Hüsrev Şah'ın Gazne'yi bırakıp Lahor'a yerleştiğini söyler · m-005768: Oğuzlar; Majumdar (ed.), The Struggle for Empire (1957), kayıttaki alıntı: "driven out of Ghazni by the Ghuzz". KARAR: AÇIK; maddeler birleştirilmedi.
@@ -3795,3 +3795,12 @@ U.S. Marine Corps tarihi c. V (böl. III-3) ve Cressman, Official Chronology: 2 
 
 ## Ç-IKIZ3-0101-1 (Kutsal İttifak'ın kuruluş günü, 1 Ocak 2027)
 m-012845 günü 5 Mart 1684 · silinen m-012846'nın kaydındaki Wien Geschichte Wiki («Johann Sobieski»): 27 Mart 1684 · TDV «Polonya» (kayıttaki alıntı): yalnız Mart 1684. Birleşen dört madde de 5 Mart günündeydi, gün değişmedi. KARAR: AÇIK; günü veren akademik kaynak okunmadı.
+
+## Ç-IKIZ4-0101-1 (Karamanoğlu Mehmed Bey'in ölüm günü, 1 Ocak 2027)
+m-007593: Cemâziyelâhir 676 / Kasım 1277 · m-007606: 17 Muharrem 676 / 20 Haziran 1277 (kaynaklar maddelerin kaynak alanında). KARAR: AÇIK; hakem araştırması yapılmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ4-0101-2 (Ogaden Savaşı'nın başlangıç günü, 1 Ocak 2027)
+m-995367: 23 Temmuz 1977 (silinen m-031079 da bu günü taşıyordu) · m-031077: 13 Temmuz 1977. KARAR: AÇIK; hakem araştırması yapılmadı, m-031077 ayrı duruyor.
+
+## Ç-IKIZ4-0101-3 (Mervân b. Muhammed'in 732 Hazar seferinde 40.000 sayısı, 1 Ocak 2027)
+m-002534: 40.000 kişilik İslâm ordusu · m-002532: 40.000 kişilik Hazar kuvveti (10.000 ölü, 7.000 esir) · m-020729: Hazar hakanı bir İslâm ordusunu yener. KARAR: AÇIK; kaynak metni yeniden okunmadı, maddeler birleştirilmedi.

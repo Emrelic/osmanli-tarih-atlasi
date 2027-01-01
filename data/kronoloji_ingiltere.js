@@ -1029,11 +1029,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Britanya, Avusturya, Prusya ve Rusya, Mısır Valisi Kavalalı Mehmed Ali'nin Suriye'yi elinde tutma ve Osmanlı tahtına meydan okuma girişimine karşı Osmanlı Devleti'ni destekleyen bir sözleşme imzaladı. Britanya donanması aynı yıl Suriye kıyısında harekâta katılarak Mehmed Ali'yi geri çekilmeye zorladı.",
   kaynak:"ingiltere (TDV)" },
 
-{ kimlik:"m-015341","toprak":false,  t:"1841-07-13", b:"Londra Boğazlar Sözleşmesi", tur:"antlasma",
-  onem:5, dunya:3, kapsam:"dis", etiket:["antlasma","diplomasi","birlesik-krallik","konu-diplomasi"],
-  yer_id:"Londra",
-  d:"Beş büyük Avrupa gücünün katıldığı sözleşme, İstanbul ve Çanakkale boğazlarının barış zamanında bütün yabancı savaş gemilerine kapalı olmasını uluslararası güvenceye bağladı; bu, tek taraflı Hünkâr İskelesi Antlaşması'nın yerini aldı. Sözleşme, Britanya'nın Rusya'nın Akdeniz'e inmesini önleme stratejisinin diplomatik zaferiydi.",
-  kaynak:"ingiltere (TDV)" },
 
 { kimlik:"m-015409","toprak":false,  t:"1846-06-26", ic_not_t:"Hansard, House of Lords 26 June 1846 (Minutes): 'Received the Royal Assent. Corn Importation ...' — kaldırma yasalaşması 26 Haziran; 25 Haziran Lordlar üçüncü okuması. (KASA SALI kuyruğu L2-364; KASA PAZAR 4 Kasım 2026)", b:"Tahıl Yasaları kaldırıldı — serbest ticaret çağı başladı", tur:"reform",
   onem:5, dunya:2, kapsam:"ic", etiket:["ekonomi","reform","birlesik-krallik","irlanda","konu-ekonomi","konu-islahat"],
@@ -1056,11 +1051,6 @@ window.KRONOLOJI_INGILTERE = [
   d:"Rusya'nın Osmanlı topraklarındaki Ortodoks Hıristiyanlar üzerinde koruyuculuk iddiasıyla başlattığı kriz, Britanya ve Fransa'nın 28 Mart 1854'te Osmanlı yanında savaşa girmesiyle büyük bir Avrupa savaşına dönüştü. Britanya için savaş, Rusya'nın Akdeniz ve Hindistan yolu üzerindeki genişlemesini durdurma stratejisinin parçasıydı.",
   kaynak:"ingiltere (TDV)", ic_not_kaynak:"dunya değeri kronoloji_rusya.js ile BİREBİR eşleştirildi" },
 
-{ kimlik:"m-015575","toprak":false,  t:"1854-09-20", b:"Alma Savaşı", tur:"savas",
-  onem:3, dunya:2, kapsam:"dis", etiket:["askeri","savas","birlesik-krallik","konu-askeri"],
-  yer_id:"",
-  d:"Britanya, Fransa ve Osmanlı kuvvetleri, Kırım'a çıkarma yaptıktan sonra Alma Nehri kıyısında Rus savunma hattını yararak Sivastopol'a doğru ilerlemenin yolunu açtı. Zafer, savaşın asıl uzun kuşatma evresinin (Sivastopol) başlangıcıydı.",
-  kaynak:"A Dictionary of British History (OUP), «Alma, battle of» https://www.oxfordreference.com/display/10.1093/acref/9780191758027.001.0001/acref-9780191758027-e-98 — «battle of, 1854. On 20 September, a week after disembarking in the Crimea» ; el-kitabi", yer_kon:[44.933,33.883] },
 
 { kimlik:"m-015578","toprak":false,  t:"1854-10-25", b:"Balaklava Savaşı — Hafif Tugay'ın Hücumu", tur:"savas",
   onem:3, dunya:1, kapsam:"dis", etiket:["askeri","birlesik-krallik","konu-askeri"],

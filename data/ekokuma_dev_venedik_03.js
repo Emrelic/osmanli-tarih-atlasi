@@ -120,7 +120,7 @@ window.EKOKUMA_DEVVENEDIK03 = [
   ],
   "baslik": "Korfu 1537: adaya inen büyük Osmanlı kuvveti neden geri döndü?",
   "olay": [
-    "1537-08-25|üçüncü savaşın"
+    "1537-08-25|Korfu kuşatması ve Venedik'le savaş"
   ],
   "kisa": "Karaya asker ve top çıkarılmış, surların bir kısmı yıkılmıştı. Yine de kısa süre sonra saldırı durduruldu. Üstelik bir araştırmaya göre Korfu seferin ilk hedefi bile değildi.",
   "tarih_metin": "1537 Ağustos sonu – Eylül (Otman: 25 Ağustos çıkarma, 6 Eylül saldırıların sonu; Gullino: 26 Ağustos varış, 15 Eylül kuşatmanın kaldırılması)",
@@ -423,7 +423,7 @@ window.EKOKUMA_DEVVENEDIK03 = [
   ic_not_teyit:"DBI 'Manin, Daniele' (Gottardi) tam okundu; Manin'in söz ve sorgu alıntıları belge aktarımı olacağı için karta alınmadı.",
   tur:"kimdir",
   baslik:"Hapisten çıkan avukat beş gün sonra nasıl cumhuriyet ilan etti?",
-  olay:["1848-03-22|Arsenal'i ele geçirdi; San Marco Cumhuriyeti ilan edildi, Manin"],
+  olay:["1848-03-22|Manin Venedik Arsenali'ni aldı: San Marco Cumhuriyeti ilan edildi"],
   kisa:"Soyadı son dogeninkiyle aynıydı, ama soyu o aileden gelmiyordu. Daniele Manin, yasal yollarla reform isterken Venedik ayaklanmasının önderi oldu.",
   metin:"Daniele Manin 13 Mayıs 1804'te Venedik'te doğdu. Yahudi kökenli dedesi 1759'da Katolik olmuş ve âdet olduğu üzere kendisini koruyan soylu ailenin soyadını almıştı: Manin. Vaftiz babasının, Cumhuriyet'in son dogesi Ludovico Manin'in adını da benimsemişti.\n\n" +
     "■ ERKEN YETİŞEN HUKUKÇU\n" +

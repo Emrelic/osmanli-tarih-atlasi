@@ -451,7 +451,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-kyros-2",
   "baslik": "II. Kyros kimdir?",
   "olay": [
-   "-0549-01-01|Kyros, Medya kralı Astyages'i yendi",
+   "-0549-01-01|Kyros Medya kralı Astyages'i yenip Ekbatana'yı (Hamedan) aldı",
    "-0529-01-01|Kyros öldü; oğlu Kambyses tahta çıktı"
   ],
   "kisa": "Med egemenliğine son verip Pers İmparatorluğu'nu kuran hükümdar.",
@@ -466,7 +466,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-kyros-2",
   "baslik": "II. Kyros nasıl hatırlandı?",
   "olay": [
-   "-0549-01-01|Kyros, Medya kralı Astyages'i yendi",
+   "-0549-01-01|Kyros Medya kralı Astyages'i yenip Ekbatana'yı (Hamedan) aldı",
    "-0529-01-01|Kyros öldü; oğlu Kambyses tahta çıktı"
   ],
   "kisa": "Ksenophon'un tanrısal erdemli kralı ile Herodotos'un tiranlaşan fanisi.",
@@ -1530,7 +1530,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Muizzüddevle kimdir?",
   "olay": [
    "0945-12-19|Büveyhî Ahmed (Muizzüddevle) Bağdat'a girdi; şehir Büveyhî hâkimiyetine geçti",
-   "0967-04-01|Muizzüddevle öldü; oğlu Bahtiyâr Büveyhî Irak emîri oldu"
+   "0967-04-01|Muizzüddevle Ahmed Bağdat'ta öldü; oğlu Bahtiyâr Irak emîri oldu"
   ],
   "kisa": "Bağdat'a girip Abbâsî halifesini sembolik bir konuma indiren Büveyhî emiri.",
   "metin": "Muizzüddevle, Irak Büveyhîlerinin kurucusudur. 334 (945) yılında Büveyhîler Bağdat'a girince devlet yönetiminin neredeyse tamamı onun eline geçti; 356 (967) yılına kadar hâkim kaldı. Sarayı dışındaki işleri emire bırakan Abbâsî halifesi maaş alan sembolik bir konuma indi. Halifeye yargı, cami ve mescit gibi dinî kurumlar ile Abbâsî soyundan gelenlerin işlerine bakan nakiblik bırakılmıştı. Talibîlerin, yani Ali soyundan gelenlerin nakibliğini ise Muizzüddevle doğrudan kendisine bağladı.",
@@ -1545,7 +1545,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "baslik": "Muizzüddevle nasıl hatırlandı?",
   "olay": [
    "0945-12-19|Büveyhî Ahmed (Muizzüddevle) Bağdat'a girdi; şehir Büveyhî hâkimiyetine geçti",
-   "0967-04-01|Muizzüddevle öldü; oğlu Bahtiyâr Büveyhî Irak emîri oldu"
+   "0967-04-01|Muizzüddevle Ahmed Bağdat'ta öldü; oğlu Bahtiyâr Irak emîri oldu"
   ],
   "kisa": "Yargıya müdahalesi tepki çeken güçlü emir.",
   "metin": "Hacıyev'in anlattığı tabloda Muizzüddevle, fiilî iktidarı elinde tuttuğu hâlde halifenin kalan son alanı olan yargıya da el uzatır. Baş kadılığı ve muhtesipliği belirli bir bedel karşılığında, iltizam usulüyle atamaya başladı; bu ilk kez yapılıyordu. Halife, saygın kişilerin ve kamuoyunun desteğiyle emiri bu uygulamadan vazgeçirdi. Yazara göre Muizzüddevle yargıyı doğrudan kendisine bağlayamadı, ama hâkimiyetinin sonuna kadar bu kurum üzerindeki etkisini sürdürdü.",
@@ -1713,7 +1713,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-ismail-samani",
   "baslik": "İsmâil b. Ahmed (Sâmânî) kimdir?",
   "olay": [
-   "0892-04-03|Nasr b. Ahmed öldü; İsmâil b. Ahmed Sâmânî emîri oldu, Buhara başkent",
+   "0892-04-03|Nasr b. Ahmed'in ölümüyle hâkimiyet İsmâil b. Ahmed'e geçti; Buhara Sâmânî başşehri oldu",
    "0893-03-23|Sâmânî emîri İsmâil b. Ahmed Talas'ı (Tarâz) zaptetti; Sâmânîler doğuda en geniş sınırlarına ulaştı"
   ],
   "kisa": "Sâmânîleri Mâverâünnehir ve Horasan'da tek güç hâline getiren emîr (892-907).",
@@ -1728,7 +1728,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-ismail-samani",
   "baslik": "İsmâil b. Ahmed nasıl hatırlandı?",
   "olay": [
-   "0892-04-03|Nasr b. Ahmed öldü; İsmâil b. Ahmed Sâmânî emîri oldu, Buhara başkent",
+   "0892-04-03|Nasr b. Ahmed'in ölümüyle hâkimiyet İsmâil b. Ahmed'e geçti; Buhara Sâmânî başşehri oldu",
    "0893-03-23|Sâmânî emîri İsmâil b. Ahmed Talas'ı (Tarâz) zaptetti; Sâmânîler doğuda en geniş sınırlarına ulaştı"
   ],
   "kisa": "Kaynaklarda ideal yönetici olarak övülür.",
@@ -2011,7 +2011,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "kimdir-nasruddevle",
   "baslik": "Nasrüddevle (Mervânî) kimdir?",
   "olay": [
-   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğe kattı",
+   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğine kattı",
    "1061-01-01|Nasrüddevle öldü, yerine oğlu Nizâmeddin Nasr geçti"
   ],
   "kisa": "Meyyâfârikîn merkezli Mervânî emirliğinin uzun süre hüküm süren emîri (1011-1061).",
@@ -2026,7 +2026,7 @@ window.EKOKUMA_KISI_EMRELIC_B_1223 = [
   "id": "hatirlandi-nasruddevle",
   "baslik": "Nasrüddevle nasıl hatırlandı?",
   "olay": [
-   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğe kattı",
+   "1024-01-01|Mervânî Nasrüddevle Âmid'i emirliğine kattı",
    "1061-01-01|Nasrüddevle öldü, yerine oğlu Nizâmeddin Nasr geçti"
   ],
   "kisa": "Hayırseverliği, imar işleri ve şehrin refahıyla anılır.",

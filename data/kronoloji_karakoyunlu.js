@@ -100,11 +100,6 @@ window.KRONOLOJI_KARAKOYUNLU = [
 // ───────────────────────── KURULUŞ · BAYRAM HOCA (1351-1380)
 
 
-{ kimlik:"m-008625","toprak":true,  t:"1366-01-01", b:"Celâyirli Sultan Üveys Musul'u geri aldı", gun:"H. 767 / 1366", ic_not_gun:"H. 767 / 1366 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"kayip",
-  onem:3, dunya:1, kapsam:"dis", etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Musul",
-  d:"Celâyirli hükümdarı Sultan Üveys, 767 (1366) yılında Musul'u Karakoyunlular'ın elinden geri aldı ve şehirdeki Karakoyunlu valisi Birdi Hoca'yı hapsetti. Kuruluşundan on beş yıl sonra genç devlet, güneydeki en önemli kazancını kaybetmiş oldu.",
-  kaynak:"karakoyunlular" },
 
 { kimlik:"m-008709","toprak":false,  odak_yer:["Tebriz"], t:"1374-01-01", b:"Sultan Üveys'in ölümü — Celâyirli baskısı gevşedi", gun:"H. 776 / 1374", ic_not_gun:"H. 776 / 1374 — yıl hassasiyeti · TDV `karakoyunlular`, `cihan-sah`, `akkoyunlular` gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"siyaset",
   onem:3, dunya:1, kapsam:"dis", etiket:["olum","siyaset","konu-siyasi","konu-kisiler"],

@@ -839,11 +839,7 @@ window.KRONOLOJI_ORTA_ASYA = [
 
 
 
-{ kimlik:"m-012043","toprak":true,  taraflar:["mogulistan"], t:"1606-01-01", b:"Emîr İsmâil Kâşgar'ın idaresini ele aldı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
-  etiket:["hanedan","hukumdar","konu-hanedan"],
-  yer_id:"Kaşgar",
-  d:"1606'da Çağatay hânedanına mensup Emîr İsmâil Kâşgar'a hâkim oldu. Onun zamanında halk üzerinde büyük nüfuzu bulunan Âfâk Hoca yükselecek ve hanlığın siyasî iradesi hânedandan tarikat şeyhlerine geçecekti.",
-  kaynak:"kasgar (TDV)" },
+{ kimlik:"m-012043", toprak:true, taraflar:["mogulistan", "yarkent-hanligi"], t:"1606-01-01", b:"Emîr İsmâil Kâşgar'ın idaresini ele aldı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic", etiket:["hanedan", "hukumdar", "konu-hanedan"], yer_id:"Kaşgar", d:"1606'da Çağatay hânedanına mensup Emîr İsmâil Kâşgar'a hâkim oldu. Onun zamanında halk üzerinde büyük nüfuzu bulunan Âfâk Hoca yükselecek ve hanlığın siyasî iradesi hânedandan tarikat şeyhlerine geçecekti.", kaynak:"kasgar (TDV)", odak_yer:["Yarkent"], ic_not_ikiz:"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Çağatay hânedanından Emîr İsmâil Kâşgar'ın idaresini eline aldı» (m-025479, devletler.js, 1606-01-01)" },
 
 { taraflar:["yarkent-hanligi", "cungar"], kimlik:"m-012779", toprak:true, t:"1678-01-01", b:"Âfâk Hoca Kalmuk desteğiyle emîr oldu — hocalar dönemi başladı", tur:"din", onem:5, dunya:3, kapsam:"dis", etiket:["din", "siyaset", "isgal", "konu-askeri", "konu-siyasi", "konu-din"], yer_id:"Kaşgar", d:"Halk üzerinde büyük nüfuzu bulunan Âfâk (Appak, Abak) Hoca, Kalmukların yardımıyla 1678'de Kâşgar'ın emîri oldu. Böylece başlayan Hocalar dönemi XIX. yüzyıla kadar devam etti. Dinî bir liderliğin yabancı bir göçebe gücün süngüsüyle siyasî iktidara dönüşmesi, Tarım havzasının iki yüz yıllık kaderini belirledi.", kaynak:"kasgar (TDV)", odak_yer:["Yarkent"], ic_not_ikiz:"İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. «Âfâk Hoca, Kalmuk desteğiyle şehrin emîri oldu; Hocalar dönemi başladı» (m-025863, devletler.js, 1678-01-01)" },
 

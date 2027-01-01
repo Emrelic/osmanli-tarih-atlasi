@@ -6,7 +6,7 @@ window.EKOKUMA_SAMANI_EK1 = [
   teyit: "okundu",
   yayin_adayi: false,
   baslik: "Sâmânîler valilikten devlete nasıl dönüştü?",
-  olay: ["0819-06-28|dört oğlunu"],
+  olay: ["0819-06-28|Halife Me'mûn Sâmânhudât'ın torunlarına Mâverâünnehir'de valilik verdi; Sâmânî hânedanının temeli atıldı"],
   kisa: "Abbâsî valisi olarak başlayan Sâmânî ailesi, Nasr b. Ahmed'in bölgenin bağımsız yöneticisi sayılmasıyla, İsmail b. Ahmed'le de Buhara merkezli devlete dönüştü.",
   metin: "Kaynaklar Sâmânîleri Belh hâkimi Sâmân Hudât'a bağlar; Sâmân Hudât'ın soyu çoğunlukla Behram Çubin'e uzatılır.\n\nDuman'a göre Sâmân Hudât'ın oğlu Esed'in dört oğlunun Harun Reşid döneminde devletin doğu bölgelerinde görev aldığı tahmin edilir. Bunlardan Ahmed, Fergana'ya atandı. Halife Me'mun döneminde Ahmed'in yedi oğluna farklı şehirlerde idarî görevler verildi. Halife Mu'tasım zamanında Ahmed'e Mâverâünnehir'in idaresi verildi. Sonra bölgeye Ahmed'in oğlu Nasr atandı.\n\nNasr'a 261/875'te Mâverâünnehir iktâ olarak verildi; Duman'a göre bu tarihten itibaren müstakil hükümdar sayılır. Nasr 279/892'de ölünce kardeşi İsmail (892-907) başa geçti, Buhara başkent oldu ve İsmail, Sâmânîlerin gerçek anlamda ilk hükümdarı kabul edildi.\n\nKısacası Sâmânîler tek bir fermanla kurulmadı. Aile, birkaç kuşak boyunca halifenin atadığı valilerden, Mâverâünnehir'i fiilen yöneten bir hanedana dönüştü.",
   kesinlik: "kesin",

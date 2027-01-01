@@ -33,11 +33,6 @@ window.KRONOLOJI_COK_MS1_1000_DUNYA = [
   kaynak:"TDV: hazarlar — '705’te Bizans tahtına ikinci defa çıkmayı başaran' II. Iustinianos (695'te sürgünde Hazar hakanına sığınmıştı)",
   gun:"705 — TDV yıl verir; gün yok" },
 
-{ kimlik:"m-002468","toprak":true,  t:"0714-01-01", yer_id:"Derbend", b:"Mesleme b. Abdülmelik Derbend geçidini aldı", tur:"toprak-kazanc", onem:2, dunya:1, kapsam:"ic",
-  etiket:["toprak-kazanc","konu-askeri"], yer:"Derbend (Bâbülebvâb)", taraflar:["emevi","hazar-kaganligi"],
-  d:"Halife I. Velîd dönemi Kafkasya seferlerinde Emevî komutanı Mesleme b. Abdülmelik 708'de bazı şehirleri, 714'te ise Derbend geçidini ele geçirdi; geçit Hazar-Arap sınırının anahtarıydı.",
-  kaynak:"TDV: hazarlar — 'Mesleme b. Abdülmelik ... 714'te Derbend geçidini'",
-  gun:"714 — TDV yıl verir; gün yok" },
 
 { kimlik:"m-002532","toprak":false,  odak_yer:["Derbend"], t:"0732-01-01", b:"Mervân b. Muhammed Derbend'i geçip Belencer'de 40.000 kişilik Hazar kuvvetini yendi; barış yapıldı", tur:"savas", onem:3, dunya:1, kapsam:"ic",
   etiket:["savas","antlasma","konu-askeri"], yer:"Belencer (Kuzey Kafkasya)", taraflar:["emevi","hazar-kaganligi"],
@@ -59,11 +54,6 @@ window.KRONOLOJI_COK_MS1_1000_DUNYA = [
   gun:"968 — TDV '968'den sonra' der; yıl yazıldı (yaklaşık, gün yok)" },
 
 // ── İDİL (VOLGA) BULGARİSTAN ───────────────────────────────────────
-{ kimlik:"m-003468","toprak":false,  t:"0920-01-01", yer_id:"Bulgar (Bolgar)", b:"İdil Bulgar hanı Almış, Müslüman olup Bağdat'a elçi göndererek din âlimi ve mimar istedi", tur:"siyaset", onem:3, dunya:1, kapsam:"ic",
-  etiket:["din","konu-siyasi"], yer:"Bulgar (Orta İdil)", taraflar:["idil-bulgar","abbasi"],
-  d:"Bulgar Hanı Yaltavar oğlu Almış Han Müslüman oldu ve 920'de Abbâsî halifesine elçi göndererek dinî öğretmenler ile cami ve kale yapacak mimarlar istedi. Bu girişim İdil Bulgarları'nın İslâm dünyasıyla resmî ilişkisinin başlangıcıdır.",
-  kaynak:"TDV: bulgar — 'Bulgar Hanı Yaltavar oğlu Almış Han müslüman oldu' ve 920'de Bağdat'a elçi gönderdi; TDV: cuvaslar — 'X. yüzyıl başlarında İslâm dini yayılmaya başladı'",
-  gun:"920 — TDV yıl verir; gün yok" },
 
 { kimlik:"m-003480","toprak":false,  t:"0921-06-21", yer_id:"Bağdat", b:"Halife Muktedir'in elçilik heyeti (İbn Fadlân dahil) Bağdat'tan Bulgar ülkesine yola çıktı", tur:"siyaset", onem:2, dunya:1, kapsam:"ic",
   etiket:["diplomasi","konu-siyasi"], yer:"Bağdat", taraflar:["abbasi","idil-bulgar"],

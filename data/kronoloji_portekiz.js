@@ -401,10 +401,6 @@ window.KRONOLOJI_PORTEKIZ = [
   d:"Portekiz'de kalan babası VI. João'nun aksine Brezilya'da naip bırakılan Prens Pedro, Kortes'in Brezilya'yı yeniden sömürge statüsüne indirme girişimlerine karşı São Paulo yakınındaki Ipiranga deresi kıyısında 'Bağımsızlık ya da Ölüm!' diye bağırıp bağımsızlığı ilan etti. Pedro, aynı yılın sonunda Brezilya İmparatoru I. Pedro olarak taç giydi; Portekiz üç asırlık en büyük sömürgesini kaybetti.",
   kaynak:"standart akademik kronoloji, çapraz doğrulama (Independence of Brazil, 7 Eylül 1822 'Grito do Ipiranga') | KAYNAK (okundu, 2026-12-07): TDV İslâm Ansiklopedisi, Portekiz maddesi (islamansiklopedisi.org.tr/portekiz): Prens Pedro 7 Eylül 1822’de bağımsızlık ilân etti" },
 
-{ kimlik:"m-014962","toprak":true,  t:"1825-08-29", b:"Rio de Janeiro Antlaşması — Portekiz Brezilya'yı tanıdı", tur:"antlasma", onem:4, dunya:3, kapsam:"dis", yer_id:"Rio de Janeiro",
-  etiket:["diplomasi","antlasma","toprak-kayip","konu-askeri","konu-diplomasi"],
-  d:"İngiltere'nin arabuluculuğuyla VI. João, oğlu I. Pedro'nun imparator unvanını ve Brezilya'nın bağımsızlığını resmen tanıdı; karşılığında Portekiz'e ağır bir tazminat ve ticarî ayrıcalıklar sağlandı. Antlaşma, üç asırlık Portekiz-Brezilya bağını hukuken sona erdirdi.",
-  kaynak:"standart akademik kronoloji, çapraz doğrulama (Treaty of Rio de Janeiro, 1825)" },
 
 { kimlik:"m-014987","toprak":false,  odak_yer:["Lizbon"], t:"1826-04-29", b:"Anayasal Karta ilan edildi", tur:"reform", onem:4, dunya:2, kapsam:"ic", yer_id:"", kapsam_genis:true,
   etiket:["anayasa","reform","konu-islahat","konu-hukuk"],

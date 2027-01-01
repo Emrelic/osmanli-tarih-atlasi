@@ -275,11 +275,6 @@ window.KRONOLOJI_MACARISTAN = [
 // IV. MÁTYÁS CORVİNUS'UN ALTIN ÇAĞI (1458-1490)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-009794","toprak":false,  t:"1458-01-24", devlet:"macaristan", b:"Hunyadi Mátyás'ın (Mátyás Corvinus) kral seçilmesi", tur:"kurulus", onem:5, dunya:2, kapsam:"ic",
-  etiket:["hukumdar","hanedan","konu-siyasi","konu-hanedan"],
-  yer_id:"Aquincum-Óbuda-Pest",
-  d:"Buda'yı çevreleyen buzlu Tuna üzerinde toplanan soylu ve halk kitlesi, on beş yaşındaki Mátyás'ı kral ilan etti; bu, yabancı bir hanedan yerine 'yerli' bir soylu ailenin tahta çıktığı istisnaî bir andı. Otuz iki yıllık saltanatı Macaristan'ı Orta Avrupa'nın en güçlü devletlerinden birine dönüştürecekti.",
-  kaynak:"akademik: Engel (2001), s. 301-303" },
 
 { kimlik:"m-009864","toprak":false,  t:"1464-03-29", devlet:"macaristan", b:"Mátyás'ın Székesfehérvár'da (İstolni Belgrad) taç giymesi", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",
   etiket:["hukumdar","konu-hanedan"],
@@ -370,11 +365,6 @@ window.KRONOLOJI_MACARISTAN = [
 // VI. ÜÇE BÖLÜNME — KRALİYET MACARİSTANI, BUDİN EYALETİ, ERDEL (1526-1606)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-010822","toprak":false,  t:"1526-11-10", devlet:"dogu-macar-kralligi", b:"Szapolyai János'un (I. János) rakip kral seçilmesi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",
-  etiket:["hukumdar","bolunme","konu-siyasi","konu-hanedan"],
-  yer_id:"İstolni Belgrad",
-  d:"Mohaç'tan sonra Erdel voyvodası Szapolyai János, ulusal bir soylu meclisi tarafından kral seçildi; aynı yıl içinde bir başka meclis de Habsburglu Ferdinand'ı seçecek ve ülke iki rakip kralın hükümranlık iddiasıyla bölünecekti.",
-  kaynak:"akademik: Engel (2001), s. 360-362" },
 
 
 { kimlik:"m-011015","toprak":true,  t:"1538-02-24", devletler:["macaristan-habsburg","dogu-macar-kralligi"], b:"Nagyvárad Antlaşması — Zápolya-Ferdinand paylaşımı", tur:"antlasma", onem:4, dunya:2, kapsam:"ic",

@@ -298,8 +298,8 @@ window.KRONOLOJI_COK_HOLLANDA = [
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],
   devlet:"hollanda", devletler:["hollanda","almanya"], yer_id:"",
   gun:"15 Mayıs 1940",
-  d:"15 Mayıs 1940'ta General Winkelman Hollanda kara kuvvetlerinin teslimini bildirdi (Zeeland'daki birlikler 17 Mayıs'a dek direndi); Kraliçe Wilhelmina 13 Mayıs'ta Londra'ya gitmişti. 10 Mayıs'ta başlayan Alman saldırısının Hollanda ayağı beş günde bitti.",
-  kaynak:"Britannica «Netherlands — World War II»; Wikipedia «Battle of the Netherlands» · ikincil kaynak" },
+  d:"15 Mayıs 1940'ta General Winkelman Rijsoord'da Hollanda kara kuvvetlerinin teslim belgesini imzaladı (Zeeland'daki birlikler 17 Mayıs'a dek direndi); Kraliçe Wilhelmina 13 Mayıs'ta Londra'ya gitmişti. 10 Mayıs'ta başlayan Alman saldırısının Hollanda ayağı beş günde bitti.",
+  kaynak:"Parlement.com (PDC, Leiden Üniversitesi), «H.G. Winkelman»: teslim belgesi 15 Mayıs 1940, Rijsoord", "ic_not":"İKİZ4-0101: önceki kaynak alanı dayanak olamaz, buraya taşındı: «Britannica «Netherlands — World War II»; Wikipedia «Battle of the Netherlands» · ikincil kaynak»; Zeeland’daki direniş ve Kraliçe’nin gidiş günü yeni kaynakta ayrıca okunmadı.", "ic_not_ikiz":"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. «Almanya karşısında teslim oldu» (m-029629, devletler.js, 1940-05-15) notu: LAB2-3112: t 1940-05-14 → 1940-05-15; dayanak: [tek kaynak] Winkelman teslim kararını 14 Mayıs 1940 akşamı (Rotterdam bombardımanı sonrası) verdi; teslim belgesi 15 Mayıs 1940'ta Rijsoord'da imzalandı (Parlement.com). USHMM'nin 14 Mayıs'ı karar/ilan günü, kronoloji_cok_hollanda 15 Mayıs imza günüdür. / LAB2-3112: önceki kaynak alanı: USHMM-KD: 'the Netherlands surrenders on May 14'" },
 
 { kimlik:"m-018105","odak_yer":["Brüksel","Brüj (Brugge)"],"toprak":true,  t:"1940-05-28", b:"Belçika ordusu teslim oldu", tur:"isgal",
   onem:4, dunya:2, kapsam:"dis", etiket:["isgal","konu-siyasi","benelux"],

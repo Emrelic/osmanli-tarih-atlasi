@@ -146,7 +146,7 @@ window.EKOKUMA_GENEL_G1_1214 = [
 { id:"tartisma-akka-1191-esirler-2600-ve-karsilikli-suclama",
   tur:"tartisma",
   baslik:"Akkâ 1191: 2600 esiri Richard neden idam ettirdi? ‘Selâhaddin şartları yerine getirmedi’ mi, ‘Richard sözünden döndü’ mü?",
-  olay:["1191-07-11|III. Haçlı Seferi: Akkâ garnizonu şehri Haçlılara teslim etti"],
+  olay:["1191-07-11|Akkâ garnizonu şehri Haçlılar'a teslim etti (III. Haçlı Seferi)"],
   kisa:"Akkâ'nın teslim şartları (200 bin dinar, 1500 + 100 esir, Gerçek Haç) üç taksitte ödenecekti; Stevenson, Latin ve Arap kaynakların süre dolunca neden ödeme olmadığı ve Richard'ın 20 Ağustos'ta 2600 esiri idam ettirmesi konusunda ayrıldığını anlatır.",
   metin:"Stevenson'a göre emirlerin 11 Temmuz'da yaptığı teslimde Latinler 200 bin dinar, Gerçek Haç ve (kaynağa göre 1500 + 100 gibi) belirli sayıda esir ister, garnizonun serbest bırakılmasını vaat eder; Selâhaddin şartları üç taksitte üstlenir, ilk vade yaklaşık 11 Ağustos'tur ve sonra 20 Ağustos'a uzar. Batı kaynakları Selâhaddin'in ödeyemediğini, Arap kaynakları ise rehine teklifine rağmen Latinlerin şartlarını ve Richard'ın güvence vermemesini sebep gösterir. Richard, Beha'ya göre canlarının güvence altında olduğu garnizonun 2600 esirini 20 Ağustos Salı günü idam ettirdi; Stevenson bunu ‘ağır bir söz bozma’ sayar.",
   kesinlik:"tartismali",

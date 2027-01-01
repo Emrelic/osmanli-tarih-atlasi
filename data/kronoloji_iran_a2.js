@@ -91,12 +91,6 @@ window.KRONOLOJI_IRAN_A2 = [
   d:"Lucius Verus'un generali Avidius Cassius Part başkentlerini ele geçirdi. Roma Mezopotamya'da Dura-Europos dahil Fırat boyunu elde tuttu; ancak Part devleti ayakta kaldı.",
   kaynak:"Livius.org, 'Ctesiphon' (livius.org/articles/place/ctesiphon/): 165, Avidius Cassius (Lucius Verus'un generali)",
   ic_not:"Yalnız yıl teyitli; gün yok." },
-{ taraflar: ["roma-imp", "part"], kimlik:"m-038179","toprak":true,  t:"0198-01-01", b:"Septimius Severus Ktesifon'u aldı", tur:"toprak-kazanc", onem:3, dunya:3, kapsam:"dis",
-  etiket:["askeri","roma","part"],
-  yer_id:"Ktesiphon",
-  d:"Septimius Severus'un seferi Ktesifon'un üçüncü kez Roma'nın eline düşmesiyle sonuçlandı. Alınan ganimet Part devletini ciddi biçimde zayıflattı; bu zayıflık yirmi yıl sonra Sâsânî ayaklanmasını kolaylaştırdı.",
-  kaynak:"Livius.org, 'Parthian Empire': \"Again, Ctesiphon was captured (198)\"; 'Ctesiphon': 198, Septimius Severus, ganimet Part devletini ciddi biçimde zayıflattı",
-  ic_not:"Yalnız yıl teyitli; gün yok." },
 
 // === C) SÂSÂNÎ'NİN KURULUŞU ve ROMA (224 – 309) =================================
 { taraflar: ["sasani", "part"], kimlik:"m-038180","toprak":true,  t:"0224-04-28", b:"Hürmüzdegân Savaşı: Erdeşîr V. Ardavan'ı (IV. Artabanos) yendi", tur:"savas", onem:5, dunya:5, kapsam:"ic",

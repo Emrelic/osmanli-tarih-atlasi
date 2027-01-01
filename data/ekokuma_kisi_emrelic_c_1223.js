@@ -454,7 +454,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
    "id": "kimdir-sencer",
    "baslik": "Sultan Sencer kimdir?",
    "olay": [
-     "1119-09-10|Sâve Savaşı: Sencer yeğeni Mahmud'u yendi"
+     "1119-09-10|Sâve Savaşı: Sencer yeğeni Mahmud'u yendi; Mâzenderan, Taberistan, Kūmis, Damgan ve Rey'i aldı"
    ],
    "kisa": "En uzun hüküm süren Büyük Selçuklu sultanı; son yıllarında Oğuzlara esir düştü.",
    "metin": "Melikşah'ın oğlu Sencer 1086'da doğdu, Berkyaruk döneminde Horasan'a gönderildi ve kardeşi Muhammed Tapar'ın ölümünden sonra yeğeni Mahmud'u yenerek Büyük Selçuklu tahtına çıktı (1119-1157). Kardeş kavgalarıyla yıpranan devleti toparladı, gücünü ve itibarını artırdı. 1141 Katvan Savaşı'na kadar yenilgi görmedi. 1153'te Oğuzlarla yaptığı savaşı kaybedip esir düştü; yaklaşık üç yıl süren esaretten eşi Terken Hatun'un ölümünden sonra, 1156'da kurtulabildi. Bir yıl sonra 1157'de öldü ve Merv'de yaptırdığı türbeye gömüldü. Büyük Selçuklu Devleti de onunla birlikte sona erdi.",
@@ -468,7 +468,7 @@ window.EKOKUMA_KISI_EMRELIC_C_1223 = [
    "id": "hatirlandi-sencer",
    "baslik": "Sultan Sencer nasıl hatırlandı?",
    "olay": [
-     "1119-09-10|Sâve Savaşı: Sencer yeğeni Mahmud'u yendi"
+     "1119-09-10|Sâve Savaşı: Sencer yeğeni Mahmud'u yendi; Mâzenderan, Taberistan, Kūmis, Damgan ve Rey'i aldı"
    ],
    "kisa": "Övgülerle anılan güçlü sultan; esareti ise Selçuklu tarihinde eşsiz bir çöküş anı.",
    "metin": "Kaynaklar Sencer için Selçuklu hanedanının direği, ailenin büyüğü, âlimi ve akıllısı gibi övgüler kullanır; Câmiü't-Tevârîh onu mübarek bir padişah diye anar ve ölümünden bir yıldan fazla sonra da adına hutbe okunduğunu kaydeder. Öte yandan hatırasının en ağır sayfası esarettir. Oğuzlar başta saygılı davrandı, sonra tutumlarını değiştirdi: sultan gündüz tahta oturtuldu, gece kaçmasın diye demir kafeste tutuldu, zaman zaman aç bırakıldı. Tarihçi Züriye Oruç bunu Selçuklu tarihinde benzeri görülmemiş, önce sultana sonra devlete mal olan bir olay olarak değerlendirir. Halkın onun için Harezm'de iki gün yas tuttuğu da aktarılır.",

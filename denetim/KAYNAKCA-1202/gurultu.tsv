@@ -246,6 +246,7 @@ KRONOLOJI_BALKAN	1395-09-08	Kraliçe Jelena'nın seçilmesi — Bosna'nın tek k
 KRONOLOJI_BALKAN	1400-01-01	Stećci mezar taşları geleneğinin altın çağı	«1400 zirve» ifadesi kaynakta yok, 14. yy. ortasından sandık/sljemenjak biçimleri [olay teyitli
 KRONOLOJI_BALKAN	1400-01-01	Stećci mezar taşları geleneğinin altın çağı	tarih teyitsiz]
 KRONOLOJI_BALKAN	1404-01-01	Büyük Dük Hrvoje Vukčić Hrvatinić'in yükselişi — derebeylerin krallar üzerindeki gücü	gün teyitsiz]
+KRONOLOJI_BALKAN	1435-01-01	Stjepan Vukčić Kosača'nın fiilî özerkliği — krallığın parçalanması hızlanıyor	gün teyitsiz]
 KRONOLOJI_BALKAN	1450-01-01	Gümüş madenciliği ve Dubrovnik ticareti — krallığın iktisadi omurgası	standart akademik kaynak ('Battle for Silver: Srebrenica Between Bosnian Kings and Serbian Despots in the 15th Century',
 KRONOLOJI_BALKAN	1459-01-01	Bosna Kilisesi'nin tasfiyesi — Papalık baskısıyla zorunlu ihtida	standart akademik kaynak (Paweł Cholewicki, akademik makale, 1459 Purge).
 KRONOLOJI_BALKAN	1821-04-22	Patrik V. Grigorios'un idamı	dayanak: standart akademik kaynak (Cambridge Core, Byzantine and Modern Greek Studies).
@@ -390,7 +391,6 @@ KRONOLOJI_BOSLUK1219_D	1609-09-22	Moriskoların sürgün fermanı yayımlandı; 
 KRONOLOJI_BOSLUK1219_D	1707-04-25	Almansa Muharebesi: Berwick Müttefik ordusunu bozdu, Valensiya yolu V. Felipe'ye açıldı	fueroların kaldırılışı: Decretos de Nueva Planta, belge 1 (Repertorio Mayans, Universidad de Zaragoza, okundu)
 KRONOLOJI_BOSLUK1219_D	1863-11-18	IX. Christian Kasım Anayasası'nı imzaladı	«the death of King Frederick VII. on the 15th of November 1863» (AÇILDI)
 KRONOLOJI_BOSLUK1219_D	1886-10-07	Kölelik Küba'da kesin olarak kaldırıldı	kesin kaldırma 1886) (AÇILDI)
-KRONOLOJI_BOSLUK1219_E	0268-01-01	Cezîme el-Ebraş Tedmür Kraliçesi Zenobia tarafından öldürüldü; Tenûh yurdu Lahmîler'e geçti	'TENÛH' md., E. Azizova, c. 40, s. 468-469 (AÇILDI) — 'Cezîme'nin Zenobia tarafından öldürülmesinden sonra ... Lahmîler'
 KRONOLOJI_CIN	1368-01-23	Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi	açıldı, okundu): 洪武元年 «春正月乙亥，祀天地於南郊，即皇帝位» → 乙亥 = Jülyen 1368-01-23 (JDN hesabı
 KRONOLOJI_CIN	1368-01-23	Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi	sınama 乙卯=0220-11-25)
 KRONOLOJI_CIN	1368-01-23	Zhu Yuanzhang, Hongwu unvanıyla imparator ilan edildi	gün Jülyen kalır. (ikinci akademik kaynak okunmadı)
@@ -421,6 +421,7 @@ KRONOLOJI_CIN_MING_1115B	1592-04-19	Ningxia'da emekli komutan Bo Bai isyan edip 
 KRONOLOJI_CIN_MING_1115B	1598-12-14	Japonlar Ulsan'ı terk etti, Ming kuvvetleri iki koldan ilerledi	koordinat: Ulsan (standart coğrafî değer)
 KRONOLOJI_CIN_MING_1115B	1626-02-19	Mançu ordusu Ningyuan'ı kuşattı; Man Gui ve Yuan Chonghuan savundu	koordinat: Ningyuan/Xingcheng (yaklaşık standart coğrafî değer)
 KRONOLOJI_COK_1923_1945	1925-07-01	Suriye'de Sultan Atraş önderliğinde Büyük Dürzî İsyanı başladı	"İlk zamanlar kontrolü kaybeden Fransızlar, Ekim 1925’te Şam’ı havadan ve karadan bombalamalarına rağmen isyan 1927 baha
+KRONOLOJI_COK_1923_1945	1925-07-01	Suriye'de Sultan Atraş önderliğinde Büyük Dürzî İsyanı başladı	[DEMIREL] s.79 'Temmuz 1925'te Sultan el-Atraş liderliğinde'
 KRONOLOJI_COK_1923_1945	1925-02-13	Şeyh Said isyanı başladı	"Şeyh Said geri çekildiyse de 15 Nisan’da Muş ile Varto arasındaki Çarınçur köyünde yakalandı."
 KRONOLOJI_COK_1923_1945	1925-12-05	Medine Suudiler'e teslim oldu	aynı serinin Chronology eki s. 6: 6 Aralık
 KRONOLOJI_COK_1923_1945	1926-05-12	Mayıs Darbesi: Piłsudski yönetimi ele geçirdi	historycentral.com (destekleyici): "His army entered the city on May 12, 1926"
@@ -625,13 +626,11 @@ KRONOLOJI_COK_DOGU_500_1281	0923-11-18	Son Liang imparatoru Zhu Zhen öldü; Son
 KRONOLOJI_COK_DOGU_500_1281	0923-11-18	Son Liang imparatoru Zhu Zhen öldü; Sonraki Liang sona erdi	okundu): «冬十月壬申，如鄆州以襲梁。甲戌，取中都。丁丑，取曹州。己卯，滅梁。»
 KRONOLOJI_COK_DOGU_500_1281	0926-02-17	Liao ordusu Balhae’nin Fuyu kalesini aldı	okundu): «天顯元年春正月己未，白氣貫日。庚申，拔扶餘城，誅其守將。丙寅，命惕隱安端、前北府宰相蕭阿古只等將萬騎為先鋒，遇諲譔老相兵，破之。»
 KRONOLOJI_COK_DOGU_500_1281	0936-05-23	Taiyuan valisi Shi Jingtang Sonraki Tang’a isyan etti	juan 8: «九月，契丹耶律德光入自鴈門，與唐兵戰，敬達大敗。»
-KRONOLOJI_COK_DOGU_500_1281	0936-11-28	Shi Jingtang Kitan’a On Altı Vilayet’i bıraktı (Yanyun)	okundu): «十一月丁酉，皇帝即位，…國號晉。以幽、涿、薊、檀、順、瀛、莫、蔚、朔、雲、應、新、媯、儒、武、寰州入于契丹。»
 KRONOLOJI_COK_DOGU_500_1281	0937-01-11	Son Tang imparatoru kendini yaktı; Sonraki Tang sona erdi	okundu): «甲戌，契丹及晉人至于潞州。丁丑，至自河陽。辛巳，皇帝崩。〈年五十一，帝自焚死，晉高祖命葬其燼骨於徽陵域中。〉»
 KRONOLOJI_COK_DOGU_500_1281	0937-11-06	Yang Pu tahtı Xu Zhigao’ya devretti; Qi (sonra Güney Tang) kuruldu	okundu): «三年，知誥建齊國，立宗廟、社稷，置左、右丞相已下，以金陵為西都，廣陵為東都。冬十月，溥遣江夏王璘奉冊禪位於齊王。»
 KRONOLOJI_COK_DOGU_500_1281	0938-11-25	Jin On Altı Vilayet’in harita-belgelerini sundu; Youzhou "Nanjing" oldu	açıldı, okundu): «十一月甲辰朔，…丙寅，皇帝御宣政殿，…大赦，改元會同。是月，晉復遣趙瑩奉表來賀，以幽、薊、瀛、莫、涿、檀、順、媯、儒、新、武、雲、應、朔、寰、蔚十六州並圖籍來獻。於是詔以皇都為上京，府曰臨潢。升幽州為南京
 KRONOLOJI_COK_DOGU_500_1281	0946-01-01	Güney Tang Min’i yıktı (Xin Wudai 946 verir)	okundu): «〈晉開運三年丙午，南唐保大四年也。是歲，李景兵破建州，王氏滅。江南錄云：「保大三年，虜王氏之族，遷于金陵。」謬也。〉»
 KRONOLOJI_COK_DOGU_500_1281	0955-01-01	Sonraki Zhou Cao Yuanzhong’a Guiyi Jun valiliği ve unvanlar verdi	okundu): «至朱梁時，張氏之後絕，州人推長史曹義金為帥。義金卒，子元忠嗣。周顯德二年來貢，授本軍節度、檢校太尉、同中書門下平章事，鑄印賜之。»
-KRONOLOJI_COK_DOGU_500_1281	0971-02-28	Song Güney Han’ı yıktı; Liu Chang teslim oldu	okundu): «開寶四年正月，平英、雄二州，…二月，師度馬逕，鋹遣其右僕射蕭漼奉表降。…乃盡焚其府庫、宮殿。…師次白田，鋹素衣白馬以降。»
 KRONOLOJI_COK_DOGU_500_1281	0977-01-01	Song, Ganzhou ve Shazhou Uygur kağanına elçi gönderdi	okundu): «太平興國二年冬，遣殿直張璨齎詔諭甘、沙州回鶻可汗外甥，賜以器幣，招致名馬美玉，以備車騎琮璜之用。»
 KRONOLOJI_COK_DOGU_500_1281	0985-02-22	Li Jiqian Yinzhou’yu aldı: Dangxiang ayaklanması	okundu): «乃詐降，誘殺曹光實于葭蘆川，遂襲銀州據之，時雍熙二年二月也。三月，破會州，焚毀城郭而去。»
 KRONOLOJI_COK_DOGU_500_1281	1051-01-01	Minamoto no Yoriyoshi Mutsu valisi oldu; Abe klanıyla Zenkunen savaşı dönemi başladı	okundu): 世界大百科事典（改訂新版）「古くは源頼義が陸奥守になった1051年（永承6）から62年までの12年間を乱の期間と見て」
@@ -661,7 +660,6 @@ KRONOLOJI_COK_DOGU_500_1281	0950-01-01	Khmer akını Nha-trang'da püskürtüld�
 KRONOLOJI_COK_DOGU_500_1281	0982-01-01	Le Hoan Champa başkenti Indrapura'yı yıktı (982)	«Le Hoan organized a retaliatory expedition that cost the life of the Cham sovereign and led to the destruction of the C
 KRONOLOJI_COK_DOGU_500_1281	1017-01-01	Kadaram'dan Çin'e elçilik (1017), kral 'Haji Sumatrabhumi'	«This is proved by the regular despatch of embassies to the court of China throughout the eleventh century A. D.»
 KRONOLOJI_COK_DOGU_500_1281	1022-01-01	Lopburi yazıtı: Suryavarman I döneminde Lavo'da Khmer varlığı (1022-25)	«An inscription of 1022-25 tells us that during Suryavarman I's reign monks belonging to two schools of Buddhism (bhiksh
-KRONOLOJI_COK_DOGU_500_1281	1025-01-01	Rajendra Chola Kadaram'ı aldı: kral Sangramavijayottungavarman esir (MS 1024-5)	«having caught Sangrfima-vijayottungavarman, the king of Kadaram, along with the rutting elephants of his army»
 KRONOLOJI_COK_DOGU_500_1281	1069-01-01	Virarajendra Chola Kadaram'ı yeniden fethedip kralı eski yerine koydu (≈1069-70'ten önce)	«the restoration of the king of Kadaram, after he had acknowledged the suzerainty of Virarajendra»
 KRONOLOJI_COK_DOGU_500_1281	1089-01-01	Kadaram'dan Chola kralına elçilik (MS 1089-90)	«will and friendship between the two states.» (sayfa kırılımı: 184-185)
 KRONOLOJI_COK_DOGU_500_1281	0877-01-01	Indravarman I tahta çıktı; yetkisi Chaudoc'tan Ubon kuzeybatısına uzandı	«His authority extended from the region of Chaudoc, where he dedicated a vimana to Siva in the old sanctuary of Phnom Ba
@@ -683,10 +681,8 @@ KRONOLOJI_COK_DOGU_500_1281	0913-01-01	Daksha Balitung'un ardından tahta çıkt
 KRONOLOJI_COK_DOGU_500_1281	1230-01-01	Tambralinga kralı Chandrabhanu Chaiya'da bağımsız egemen gibi yazıt diktirdi (1230)	«This inscription shows every sign of emanating from an independent sovereign.»
 KRONOLOJI_COK_DOGU_500_1281	1247-01-01	Chandrabhanu'nun Seylan seferi silahlı çatışmaya döndü (1247)	«Around 1270 Chandrabhanu sent a second expedition, this time to demand the tooth relic and the bowl of the Buddha
 KRONOLOJI_COK_DOGU_500_1281	1247-01-01	Chandrabhanu'nun Seylan seferi silahlı çatışmaya döndü (1247)	he suffered a new and serious defeat.»
-KRONOLOJI_COK_DOGU_500_1281	0825-01-01	Thaton'lu ikizler Samala ve Vimala Pegu'yu (Hamsavati) kurdu (bir kronik)	«The chronicles of Pegu, like those of Pagan, give ... which are impossible to verify»
 KRONOLOJI_COK_DOGU_500_1281	1057-01-01	Anoratha Thaton'u kuşatıp aldı; Kral Makuta Pagan'a sürüldü	«The political result of the conquest of Thaton was the submission of the whole delta» | Hall, D. G. E., A History of So
 KRONOLOJI_COK_DOGU_500_1281	0805-01-01	Mi-ch'en kralı Çin'den tanınma aldı (elçilik)	«Mi-ch'en must have been situated on the Gulf of Martaban, perhaps in the region of old Pegu» | Hall, D. G. E., A Histor
-KRONOLOJI_COK_DOGU_500_1281	1001-03-17	Butuan'ın Song sarayına ilk haraç elçiliği	«It appeared on tribute missions again during the next five years»
 KRONOLOJI_COK_DOGU_500_1281	1003-10-03	Kral Ch'i-ling'in elçileri Song sarayına kırmızı papağan ve yerel ürünler sundu	«In October 1003 its King Ch'i-ling sent Minister»
 KRONOLOJI_COK_DOGU_500_1281	1004-01-01	Song sarayı Butuan elçilerinin Çin malı, altın ve gümüşü doğrudan pazardan almasını yasakladı	«new restrictions be imposed to prohibit their dealing directly in the marketplace»
 KRONOLOJI_COK_DOGU_500_1281	1007-01-01	Butuan Kralı Ch'i-ling Champa ile eşit statü istedi; 'Butuan Champa'nın altındadır' denip reddedildi	«Butuan is beneath Champa»
@@ -694,7 +690,6 @@ KRONOLOJI_COK_DOGU_500_1281	1011-01-01	Yeni racası Sri Bata Shaja altın levhal
 KRONOLOJI_COK_DOGU_500_1281	1565-04-27	Legazpi Cebu'ya çıkıp ilk İspanyol yerleşimini kurdu	«landed on Cebu and planted the first Spanish settlement there»
 KRONOLOJI_COK_DOGU_500_1281	1016-01-01	Pralaya: Wurawari prensi Doğu Cava krallığını yıktı; Airlangga dağlara sığındı	«as it was called by the Javanese inscription that tells about the events of 1016»
 KRONOLOJI_COK_DOGU_500_1281	1016-01-01	Pralaya: Wurawari prensi Doğu Cava krallığını yıktı; Airlangga dağlara sığındı	«the young Airlanga, then sixteen years old, took refuge among hermits»
-KRONOLOJI_COK_DOGU_500_1281	1019-01-01	Airlangga resmen taç giydi; yetkisi Surabaya-Pasuruan arası kuzey kıyıyla sınırlıydı	«His authority at that time did not extend beyond a small territory situated on the northern coast of the island between
 KRONOLOJI_COK_DOGU_500_1281	1028-01-01	Airlangga krallığını geri almak için Cava seferlerine başladı (1028-29)	«In 1031 he defeated Adhamapanuda and set fire to his residence»
 KRONOLOJI_COK_DOGU_500_1281	1042-01-01	Airlangga krallığını Janggala ve Panjalu (Kadiri) olarak ikiye böldü	«In fact, although it had precedence and was the theoretical successor of the kingdom of Airlanga, Janggala was soon abs
 KRONOLOJI_COK_DOGU_500_1281	1049-01-01	Airlangga öldü; Belahan hamamına gömüldü	«a stone bearing a chronogram which gives in a sort of rebus the date saka 971, i.e., 1049»
@@ -703,14 +698,13 @@ KRONOLOJI_COK_DOGU_500_1281	1222-01-01	Kadiri Tumapel'e düştü: Ken Angrok Kri
 KRONOLOJI_COK_DOGU_500_1281	1222-01-01	Kadiri Tumapel'e düştü: Ken Angrok Kritajaya'yı yendi	«culminating in the final fall of Kadiri in 1222»
 KRONOLOJI_COK_DOGU_500_1281	1254-01-01	Fiilî iktidar Kritanagara'ya geçti; başkent Kutaraja'nın adı Singhasari oldu	«it was at this time that the capital Kutaraja took the name of Singhasari»
 KRONOLOJI_COK_DOGU_500_1281	1225-01-01	Chao Ju-kua Moluccas'ı (Wu-nu-ku) Cava krallığının (Su-chi-tan) bağlıları arasında sayar	«the information is for various dates and the most recent seems to come after the fall of Kadiri» | Hall, D. G. E., A Hi
-KRONOLOJI_COK_DOGU_500_1281	1262-01-01	Mangrai Chiangrai'yi kurdu	«he took Chiangkhong in 1269 and founded Miiang Fang in 1273»
 KRONOLOJI_COK_DOGU_500_1281	1241-01-01	Trần Cảnh Song sınır bölgelerine kara ve deniz seferi düzenledi (1241-42)	«In 1242, after further campaigning along the border by a Tran general, secure communications were restored between the 
 KRONOLOJI_COK_DOGU_500_1281	1257-01-01	Uriyangqadai Thăng Long'u işgal etti; Trần Cảnh kaçtı, on iki gün sonra Moğol kuvveti çekildi (Birinci Moğol Savaşı)	«From when battle was joined until the Mongols retreated upriver was only twelve days»
 KRONOLOJI_COK_DOGU_500_1281	0795-03-27	Abbâsî komutanı İbrâhim b. Cibrâîl Kâbil'e girdi; Türkşâhî hükümdarı Müslüman olup haraç verdi (179/795)	bunun üzerine Kâbil’de oturan Türkşâhî hükümdarı müslüman oldu ve 1,5 milyon dirhem haraç vermeyi kabul etti."
+KRONOLOJI_COK_DOGU_500_1281	1191-01-01	Birinci Tarain: Muizzüddin Çavhan Prithivi Raj'a yenildi	gün teyitsiz]
 KRONOLOJI_COK_DOGU_500_1281	1523-01-01	Ahom-Chutiya savaşı (1513-1523) Chutiya ülkesinin ilhakıyla bitti	“the Sadiya Khowa Gohain, who ruled at Sadiya, and whose appointment dates from the overthrow of the Chutiya kingdom in 
 KRONOLOJI_COK_DOGU_500_1281	0750-01-01	Karluklar Kâşgar'ı geri aldı, bölgede Türk idaresi yeniden kuruldu	920 civarında Tagan Tegin adlı bir Türk dihkanının idaresindeydi.»
 KRONOLOJI_COK_DOGU_500_1281	0715-01-01	Kuteybe Fergana bölgesinde bazı yerleri aldı, askerlerince öldürüldü	fakat ardından kendi askerleri tarafından öldürüldü ve İslâm ordusu sürekli bir hâkimiyet kuramadan bölgeyi terketmek zo
-KRONOLOJI_COK_DOGU_500_1281	1059-02-17	Batı Karahanlı Tamgaç Han İbrâhim Şâş'ı Doğu Karahanlılardan aldı	«451 (1059) yılından itibaren Şâş, Îlâk, Tünhas ve Fergana’da basılan sikkelerde onun adı mevcuttur.»
 KRONOLOJI_COK_DOGU_500_1281	1210-01-01	Hârizmşah Alâeddin Muhammed İlâmış'ta Karahıtaylar'ı yendi, Mâverâünnehir'e hâkim oldu	daha sonra da İlâmış sahrasında Karahıtay ordusunu tekrar yenerek Endican ve çevresine hâkim oldu (1210).»
 KRONOLOJI_COK_DOGU_500_1281	0674-01-01	Ubeydullah b. Ziyâd Buhara'yı fethetti; Bîdûn Hatun haraca bağlandı	«İslâm hâkimiyeti devamlı olmadı ve şehir zaman zaman müslümanların kontrolünden çıktı.»
 KRONOLOJI_COK_DOGU_500_1281	0728-04-16	Türkler Buhara'yı geçici olarak işgal etti (110 H / 728-29)	110 (728-29) yılında bir ara Buhara’yı da işgal ettiler (Taberî, II, 1514, 1529).»
@@ -720,6 +714,7 @@ KRONOLOJI_COK_DOGU_500_1281	0648-01-01	Kırgız beyi Tang sarayına geldi, Jiank
 KRONOLOJI_COK_DOGU_500_1281	1260-01-01	Algu Hârizm ve Afganistan'ı aldı, Çu ve Yedisu havzalarını Altın Orda'dan geri aldı	«Bu sebeple Algu Çağatay Hanlığı’nın gerçek kurucusu kabul edilmektedir.»
 KRONOLOJI_COK_DOGU_500_1281	0548-01-01	Abasg elçileri Utigur Hunları’ndan korktukları için Justinianus’a gizlice başvurdu	dipnot: «548 A.D.»)
 KRONOLOJI_COK_DOGU_500_1281	0635-01-01	Büyük Bulgar (Magna Bulgaria) devleti kuruldu; Onogur birliği ona bağlandı	ayrıntı açılmadı)
+KRONOLOJI_COK_DOGU_500_1281	1076-01-01	Gāne’nin düşüşü üzerine Susu hâkimleri bağımsızlıklarını ilân etti	gün teyitsiz]
 KRONOLOJI_COK_DOGU_500_1281	0859-01-01	Normanlar (Vikingler) Nekor’a çıkıp şehri yağmaladı	kaynakların hiçbiri AÇILMADI
 KRONOLOJI_COK_DOGU_500_1281	0765-02-27	Yıfrenî Ebû Kurre kendisini imam ilân etti	«Fakat üzerine gönderilen Abbâsî ordusu karşısında tutunamayıp Mağrib-i Aksâ’ya kaçtı»
 KRONOLOJI_COK_DOGU_500_1281	1063-01-04	Hammû b. Mellîl Mehdiye önünde Temîm’e yenildi	«Ancak Mehdiye yakınlarında meydana gelen savaşta Temîm karşısında ağır bir yenilgiye uğradı»
@@ -806,6 +801,7 @@ KRONOLOJI_COK_FRANSA_C	1848-11-04	II. Cumhuriyet Anayasası ilan edildi	sayfa ba
 KRONOLOJI_COK_FRANSA_C	1848-11-04	II. Cumhuriyet Anayasası ilan edildi	metin ayrıntısı tam okunmadı)
 KRONOLOJI_COK_FRANSA_C	1851-12-02	Louis-Napoléon'un darbesi: Ulusal Meclis feshedildi	okundu): «On the night between the 1st and 2nd of December 1851»
 KRONOLOJI_COK_FRANSA_C	1851-12-02	Louis-Napoléon'un darbesi: Ulusal Meclis feshedildi	plebisit 20 Aralık
+KRONOLOJI_COK_FRANSA_C	1854-09-20	Alma Muharebesi: Fransız-İngiliz-Osmanlı kuvvetleri Rusları yendi (Kırım Savaşı)	el-kitabi
 KRONOLOJI_COK_FRANSA_C	1863-08-11	Kamboçya Fransız himayesine girdi (Oudong antlaşması)	birincil metin neşri
 KRONOLOJI_COK_FRANSA_C	1863-08-11	Kamboçya Fransız himayesine girdi (Oudong antlaşması)	okundu), «Protectorat du Cambodge, 1863»: «S.M. l'Empereur des Français accorde sa protection à S.M. le Roi du Cambodge»
 KRONOLOJI_COK_FRANSA_C	1870-09-02	Sedan: III. Napolyon ordusuyla teslim oldu	okundu) «Napoleon III.» (A. Ts.): «On the 2nd of September, Napoleon III. surrendered with 80,000 men»
@@ -1029,7 +1025,6 @@ KRONOLOJI_COK_HOLLANDA	1600-07-02	Nieuwpoort Muharebesi	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1715-11-15	Bariyer Antlaşması — Hollanda güney Alçak Ülkeler'de kale garnizonları kazandı	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1789-10-24	Brabant Devrimi başladı — Avusturya Hollandası'nda ayaklanma	ikincil kaynak, akademik teyit bekler
 KRONOLOJI_COK_HOLLANDA	1940-05-14	Rotterdam bombalandı	ikincil kaynak
-KRONOLOJI_COK_HOLLANDA	1940-05-15	Hollanda ordusu teslim oldu — Alman işgali başladı	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1940-05-28	Belçika ordusu teslim oldu	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1944-09-03	Brüksel kurtarıldı	ikincil kaynak
 KRONOLOJI_COK_HOLLANDA	1944-09-17	Market Garden Harekâtı başladı	ikincil kaynak
@@ -1053,7 +1048,6 @@ KRONOLOJI_COK_HOLLANDA	1831-08-02	On Gün Seferi — Hollanda Belçika'ya girdi	
 KRONOLOJI_COK_HOLLANDA	1914-10-16	Yser Muharebesi başladı — Belçika'nın son köşesi	ikincil
 KRONOLOJI_COK_HOLLANDA	1915-04-22	İkinci Ypres Muharebesi — ilk geniş gaz saldırısı	ikincil
 KRONOLOJI_COK_HOLLANDA	1951-04-18	Paris Antlaşması: Avrupa Kömür ve Çelik Topluluğu	ikincil
-KRONOLOJI_COK_INCE_ANADOLU_IRAN	1379-01-01	Tâceddin Bey Niksar'da Kadı Burhâneddin ile Eretna kuvvetlerini bozdu, Eretna'ya vergiyi kesip bağımsızlaştı	781'den (1379) itibaren de bağımsız hareket etmeye başladı')
 KRONOLOJI_COK_INCE_ANADOLU_IRAN	1380-04-07	Mar'aşîler Mîrândeşt'te Rüstemdâr Meliki Kubâd'ı yendi	ertesi yıl Lekter'de yapılan, Melik Kubâd'ın öldürüldüğü ikinci savaşta Rüstemdâr ordusunu tamamen dağıttılar')
 KRONOLOJI_COK_INCE_ANADOLU_IRAN	1385-02-12	Seyyid Kemâleddin Esterâbâd'da Timur'a itaat etti	arkasından da onun adına sikke bastırdı (Hâfız-ı Ebrû, II, 628)')
 KRONOLOJI_COK_INCE_ANADOLU_IRAN	1297-01-01	Pervâneoğlu Mehmed Bey Konya'da öldü, yerine yeğeni Mühezzebüddin Mesud geçti	yerine kardeşi Mühezzebüddin Ali'nin oğlu Mühezzebüddin Mesud geçti')
@@ -1074,6 +1068,7 @@ KRONOLOJI_COK_INCE_GD_ASYA	1609-05-04	Satsuma Ryukyu'yu işgal etti, krallık Ja
 KRONOLOJI_COK_INCE_GD_ASYA	1787-01-01	Banjar Sultanı VOC ile antlaşma yaptı — sultanlık Hollanda'ya vasal oldu	«withdrawal from Banjermasin in 1797»
 KRONOLOJI_COK_INCE_GD_ASYA	1787-01-01	Banjar Sultanı VOC ile antlaşma yaptı — sultanlık Hollanda'ya vasal oldu	«The establishment of Dutch sovereignty over Banjermasin in January 1817»
 KRONOLOJI_COK_INCE_GD_ASYA	1942-03-09	Hollanda Doğu Hint Adaları Japonya'ya teslim oldu	01.01.2027 okundu): «On March 9, 1942, the Netherlands Indies government surrendered»
+KRONOLOJI_COK_INCE_GUNEY_ASYA	1619-01-01	Bîcâpûr, Berîdşâhî Sultanlığı'nı ortadan kaldırıp Bîdar'ı ilhak etti	gün teyitsiz]
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1576-08-01	Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması	beş adamın kaybı
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1576-08-01	Frobisher'in seferi Baffin kıyısında İnuit ile karşılaştı — ilk kayıtlı İngiliz-İnuit teması	yakalanan İnuk'un Londra'da ölümü
 KRONOLOJI_COK_INCE_KUZEY_AMERIKA	1870-07-15	Rupert's Land ve Kuzeybatı Toprakları Kanada'ya devredildi	devir "15 July 1870"
@@ -1417,9 +1412,11 @@ KRONOLOJI_COK_ONCE1281_AVRUPA	1035-01-01	III. Sancho'nun ölümü: Aragon krall�
 KRONOLOJI_COK_ONCE1281_AVRUPA	1066-01-05	Edward the Confessor ölür; Harold Godwinson (II. Harold) tahta çıkar	canonized 1161
 KRONOLOJI_COK_ONCE1281_AVRUPA	1066-01-05	Edward the Confessor ölür; Harold Godwinson (II. Harold) tahta çıkar	feast day originally January 5, now October 13) was the king of England from 1042 to 1066.'
 KRONOLOJI_COK_ONCE1281_AVRUPA	1072-01-01	Makedonya ayaklanması: Bodin 'Bulgar çarı Petar' ilan edildi	makedonska vlastela proglasila su ga »bugarskim carem« pod imenom Petar'
+KRONOLOJI_COK_ONCE1281_AVRUPA	1097-01-01	VI. Alfonso, Portekiz kontluğunu Burgonyalı Henri ve Teresa'ya verdi	gün teyitsiz]
 KRONOLOJI_COK_ONCE1281_AVRUPA	1112-01-01	III. Ramon Berenguer, Provence varisi Dolça ile evlendi; Provence hakları Barselona'ya geçti	aquell mateix any es casà amb Dolça, hereva de Provença, que li cedí tots els drets sobirans damunt la vasta regió'
 KRONOLOJI_COK_ONCE1281_AVRUPA	1128-01-01	Papa, Apulya dükalığını II. Roger'e tanımak zorunda kalır	lo stesso pontefice dovette concedergli il ducato (1128).'
 KRONOLOJI_COK_ONCE1281_AVRUPA	1144-01-01	Anjou kontu Geoffroi Plantagenet Normandiya'yı fetheder	he finally conquered it in 1144 and ruled there as duke until he gave it to his son Henry (later King Henry II of Englan
+KRONOLOJI_COK_ONCE1281_AVRUPA	1186-01-01	Stefan Nemanja Duklja'nın (Zeta) fethini tamamladı	gün teyitsiz]
 KRONOLOJI_COK_ONCE1281_AVRUPA	1229-12-31	I. Jaume Mayorka şehrini aldı	627 = Kasım 1229–Kasım 1230, 31 Aralık 1229 bu yılın içindedir — çelişki değil, gün aşağıdaki kaynaktan)
 KRONOLOJI_COK_ONCE1281_AVRUPA	1267-09-29	Montgomery Antlaşması: III. Henry, Llywelyn ap Gruffudd'u Galler Prensi tanır	[1] royal.uk 'Edward I Longshanks' https://www.royal.uk/edward-i-longshanks — 'the Peace of Montgomery (1267) had confir
 KRONOLOJI_COK_ONCE1281_AVRUPA	1270-08-25	IX. Louis Tunus seferinde ölür; III. Philippe Fransa kralı	gün aşağıdaki kaynaktan)
@@ -1522,7 +1519,6 @@ KRONOLOJI_COK_RUSYA	1985-03-11	Gorbaçov SBKP Genel Sekreteri seçildi	teyit bek
 KRONOLOJI_COK_RUSYA	1999-12-31	Yeltsin istifa etti — Putin cumhurbaşkanı vekili oldu	teyit bekler]
 KRONOLOJI_COK_RUSYA	1922-12-30	SSCB kuruldu — I. Sovyetler Kongresi Birlik Antlaşması'nı onayladı	teyit bekler]
 KRONOLOJI_COK_RUSYA	1942-08-23	Stalingrad Muharebesi — Alman 6. Ordusu Volga'ya ulaştı, şehir bombalandı	muharebenin başlangıç günü kaynaklara göre değişir
-KRONOLOJI_COK_RUSYA	1955-05-14	Varşova Paktı kuruldu	kitap teyit bekler
 KRONOLOJI_COK_RUSYA	1986-04-26	Çernobil nükleer felaketi	kitap teyit bekler
 KRONOLOJI_COK_RUSYA	1991-08-19	Ağustos darbe girişimi — Gorbaçov devrilmeye çalışıldı	kitap teyit bekler
 KRONOLOJI_COK_RUSYA	1991-12-08	Belovej Anlaşmaları — SSCB'nin feshi ve BDT kuruldu	kitap teyit bekler
@@ -1541,7 +1537,6 @@ KRONOLOJI_COK_RUSYA	1982-11-12	Andropov SBKP Genel Sekreteri seçildi	teyit bekl
 KRONOLOJI_COK_RUSYA	1984-02-13	Çernenko SBKP Genel Sekreteri seçildi	teyit bekler]
 KRONOLOJI_COK_RUSYA	1990-03-15	Gorbaçov SSCB'nin ilk (ve tek) Başkanı seçildi	teyit bekler]
 KRONOLOJI_COK_RUSYA	1991-06-12	Yeltsin Rusya SFSC'nin ilk halk oyuyla seçilmiş Başkanı oldu	teyit bekler]
-KRONOLOJI_COK_RUSYA	1253-01-01	Mindaugas Litvanya Kralı olarak taç giydi	teyit bekler]
 KRONOLOJI_COK_RUSYA	1316-01-01	Gediminas Litvanya Büyük Dükü oldu	teyit bekler]
 KRONOLOJI_COK_RUSYA	1316-01-01	Gediminas Litvanya Büyük Dükü oldu	gün teyitsiz]
 KRONOLOJI_COK_RUSYA	1345-01-01	Algirdas Litvanya Büyük Dükü oldu — Kęstutis ile ikili yönetim	teyit bekler]
@@ -1827,7 +1822,6 @@ KRONOLOJI_HINDISTAN	1724-01-01	Racâ Jai Singh II, Delhi'de Jantar Mantar rasath
 KRONOLOJI_HINDISTAN	1724-01-01	Racâ Jai Singh II, Delhi'de Jantar Mantar rasathanesini kurdu	tarih teyitsiz]
 KRONOLOJI_HINDISTAN	1651-01-01	Fransız gezgin Tavernier, Golkonda elmas madenlerini ziyaret etti	1651-55 seferi için Golkonda ayrıntısı yok [tarih çelişkili]
 KRONOLOJI_HINDISTAN	1666-01-01	Dakka muslini Avrupa pazarlarında 'dokunmuş hava' olarak ün kazandı	19.12.2026: EB1911'de arandı, tarih bulunamadı
-KRONOLOJI_HINDISTAN	1191-01-01	Birinci Terâin (Tarain) Savaşı: Gurlu Muizzüddin, Prithivi Raj karşısında yaralanıp geri çekildi	gün teyitsiz]
 KRONOLOJI_HINDISTAN	1192-01-01	İkinci Terâin Savaşı: Muizzüddin, Prithivi Raj'ı yenip öldürttü; Gurlu hâkimiyeti Sind'den Bengal körfezine yayıldı	gün teyitsiz]
 KRONOLOJI_HINDISTAN	1115-01-01	Gazneli Sultanı III. Mesud öldü	gün teyitsiz]
 KRONOLOJI_HINDISTAN	1367-01-01	Behmenî Sultanı I. Muhammed, Kavthal Zaferi'nin ardından Vicayanagar halkını kılıçtan geçirdi	gün teyitsiz]
@@ -2033,7 +2027,6 @@ KRONOLOJI_INGILTERE	1839-01-01	Dickens'ın Oliver Twist'i tefrika olarak tamamla
 KRONOLOJI_INGILTERE	1840-01-10	Tek Tip Penny Posta uygulaması başladı	el-kitabi
 KRONOLOJI_INGILTERE	1846-06-26	Tahıl Yasaları kaldırıldı — serbest ticaret çağı başladı	el-kitabi
 KRONOLOJI_INGILTERE	1851-05-01	Büyük Sergi — Kristal Saray açıldı	el-kitabi
-KRONOLOJI_INGILTERE	1854-09-20	Alma Savaşı	el-kitabi
 KRONOLOJI_INGILTERE	1854-10-25	Balaklava Savaşı — Hafif Tugay'ın Hücumu	el-kitabi
 KRONOLOJI_INGILTERE	1854-01-01	Florence Nightingale Üsküdar'daki askerî hastaneye ulaştı	el-kitabi
 KRONOLOJI_INGILTERE	1855-09-08	Sivastopol düştü	el-kitabi
@@ -2224,7 +2217,6 @@ KRONOLOJI_IRAN_A2	-0138-01-01	Mithradates I Susa'yı (Elam) aldı	'Arsaces VI Mi
 KRONOLOJI_IRAN_A2	-0128-05-20	VII. Antiokhos Sidetes'in yenilgisi ve ölümü: Selevkos'un İran'a dönüş ümidi bitti	"129: ... the Parthians defeat him"
 KRONOLOJI_IRAN_A2	-0128-05-20	VII. Antiokhos Sidetes'in yenilgisi ve ölümü: Selevkos'un İran'a dönüş ümidi bitti	"After 20 May 129: Antiochus dies by suicide"
 KRONOLOJI_IRAN_A2	-0052-01-01	Carrhae (Harran) Savaşı: Crassus Part'a yenildi	'Parthian Empire': "In 53 BCE, the Roman general Crassus invaded Parthia"
-KRONOLOJI_IRAN_A2	0198-01-01	Septimius Severus Ktesifon'u aldı	'Ctesiphon': 198, Septimius Severus, ganimet Part devletini ciddi biçimde zayıflattı
 KRONOLOJI_IRAN_A2	0226-01-01	Erdeşîr I İran'ın mutlak hükümdarı olarak taç giydi, Ktesifon alındı	'Parthian Empire': "Two years later, he took Ctesiphon"
 KRONOLOJI_IRAN_A2	0240-04-12	Erdeşîr oğlu Şâpûr'la ortak yönetime başladı	"242’de Şâpûr’un tek başına hükümdar kalmasından Erdeşîr’in o sırada öldüğü anlaşılmaktadır"
 KRONOLOJI_IRAN_A2	0244-01-01	III. Gordianus Ktesifon yakınında öldü: Şâpûr I Roma'ya karşı üstün	çatışma 231'de başladı
@@ -2234,7 +2226,6 @@ KRONOLOJI_IRAN_ARDILLARI	1313-01-01	Olcaytu Türbesi (Sultâniye Kümbeti) yapı
 KRONOLOJI_IRAN_ARDILLARI	1313-01-01	Olcaytu Türbesi (Sultâniye Kümbeti) yapıldı	19.12.2026: EB1911 ve açık erişimli temel kitaplarda arandı, bulunamadı
 KRONOLOJI_IRAN_B1	0907-10-13	İsmâil b. Ahmed öldü; oğlu Ahmed geçti	«Taberistan ve Deylem 287 (900) ve 291 (904) yıllarında yapılan iki seferle Sâmânîler’e bağlandı.»
 KRONOLOJI_IRAN_B1	0994-02-16	Sebük Tegin Herat yakınında Ebû Ali ve Fâik’i yendi	«Gazneliler»: «Sebük Tegin ve oğlu Mahmud Horasan’a giderek bu isyancıları mağlûp ettiler (385/995).»
-KRONOLOJI_IRAN_B1	1008-01-04	Mahmud Belh yakınında Karahanlı ordusunu yendi	ikinci yenilgi «410/1019».
 KRONOLOJI_IRAN_B1	1012-01-01	Ziyârî hükümdarı Kābûs devrildi ve öldürüldü; oğlu Menûçihr geçti	«Kābûs da âsi askerler tarafından öldürüldü».
 KRONOLOJI_IRAN_B1	1026-01-08	Mahmud Somnât kalesini aldı	«Gazneliler»: «416-417’deki (1025-1026) Somnât (Sûmenât) seferi».
 KRONOLOJI_IRAN_B1	1030-04-30	Gazneli Mahmud Gazne’de öldü	«Gazneliler»: «Sultan Mahmud’un 421’de (1030) vefatından sonra».
@@ -2612,7 +2603,6 @@ KRONOLOJI_PORTEKIZ	1755-11-02	Pombal, Lizbon'un yeniden inşasını üstlendi	st
 KRONOLOJI_PORTEKIZ	1773-05-25	'Eski Hıristiyan-yeni Hıristiyan' ayrımı kaldırıldı	standart akademik kronoloji, çapraz doğrulama (1773 kan temizliği statülerinin kaldırılması — akademik özet kaynak, 'Mer
 KRONOLOJI_PORTEKIZ	1807-11-29	Kraliyet ailesi Brezilya'ya kaçtı	standart akademik kronoloji, çapraz doğrulama (kraliyet ailesinin 29 Kasım 1807'de yola çıkışı, Junot'nun 30 Kasım'da Li
 KRONOLOJI_PORTEKIZ	1808-03-07	Rio de Janeiro, Portekiz İmparatorluğu'nun fiilî başkenti oldu	standart akademik kronoloji, çapraz doğrulama (Transfer of the Portuguese court to Brazil, Rio de Janeiro'ya varış Mart 
-KRONOLOJI_PORTEKIZ	1825-08-29	Rio de Janeiro Antlaşması — Portekiz Brezilya'yı tanıdı	standart akademik kronoloji, çapraz doğrulama (Treaty of Rio de Janeiro, 1825)
 KRONOLOJI_PORTEKIZ	1826-04-29	Anayasal Karta ilan edildi	standart akademik kronoloji, çapraz doğrulama (Constitutional Charter of 1826, 29 Nisan 1826)
 KRONOLOJI_PORTEKIZ	1828-06-30	Dom Miguel kendini mutlak kral ilan etti — Liberal Savaşlar başladı	standart akademik kronoloji, çapraz doğrulama (Liberal Wars, 1828-1834)
 KRONOLOJI_PORTEKIZ	1834-05-28	Manastırların kaldırılması — dinî tarikatlar tasfiye edildi	standart akademik kronoloji, çapraz doğrulama ('Dissolution of the monasteries in Portugal', kararnamenin 28 Mayıs 1834 
@@ -2851,7 +2841,6 @@ KRONOLOJI_SINIR_AKDENIZ3	-0412-01-01	Archelaos Pella’yı Makedonya’nın baş
 KRONOLOJI_SINIR_AKDENIZ3	-0699-01-01	I. Perdikkas Argead hanedanını kurdu; ilk başkent Aigai (geleneksel, MÖ VII. yy)	«A. continuò a essere una città importante anche dopo l'occupazione romana»
 KRONOLOJI_SINIR_AKDENIZ3	1027-01-01	Caen (Cadomum) Normandiya Dükalığı içinde ilk kez anıldı (1027)	t: «Presa per la Corona di Francia da Filippo Augusto (1204)»
 KRONOLOJI_SINIR_AKDENIZ3	1027-01-01	Caen (Cadomum) Normandiya Dükalığı içinde ilk kez anıldı (1027)	«Normandia» md.: «Riunita alla Corona francese nel 1204». Zincir ilk anılış yılı 1027’den (şehir o devirde var mıydı kur
-KRONOLOJI_SINIR_AKDENIZ3	1091-01-01	Sevilla Murâbıtlar’ın eline geçti, Abbâdî emirliği sona erdi (1091)	«646/1248» III. Fernando
 KRONOLOJI_SINIR_AKDENIZ3	1091-01-01	Kurtuba Murâbıtlar’ın eline geçti (1091)	«1236’da zayıf durumda olan şehir Kastilya-Léon Kralı III. Fernando tarafından kolayca zaptedildi»
 KRONOLOJI_SINIR_AKDENIZ3	1091-01-01	Kurtuba Murâbıtlar’ın eline geçti (1091)	1031’den 1070’e Cehverîler’in cumhuriyeti
 KRONOLOJI_SINIR_AKDENIZ3	1148-01-01	Kurtuba Muvahhidler’in eline geçti (1148)	«1236’da zayıf durumda olan şehir Kastilya-Léon Kralı III. Fernando tarafından kolayca zaptedildi»
@@ -2916,6 +2905,7 @@ KRONOLOJI_SINIR_AMERIKA_AFRIKA3	0778-01-01	Kalasan yazıtı: Panangkaran Tara ta
 KRONOLOJI_SINIR_AMERIKA_AFRIKA3	0824-01-01	Sailendra kralı Samaratunga Cava'da hüküm sürüyor (824); oğlu Balaputra Sumatra'yı yönetiyor	tam metin okundu), «The Beginnings of the Kingdom of Srivijaya» ve «The Sailendras in Java and Sumatra» bölümleri
 KRONOLOJI_SINIR_AMERIKA_AFRIKA3	0907-01-01	907 tarihli yazıt Sanjaya'yı Mataram prensi ve hanedanın ilk kralı olarak gösterir	tam metin okundu), «Java: Sanjaya (732) and the Buddhist Sailendras» bölümü
 KRONOLOJI_SINIR_AMERIKA_AFRIKA3	1019-01-01	Airlangga resmen Doğu Cava kralı olarak taç giydi (1019)	tam metin okundu), «Java: Airlanga (1016-49)» bölümü
+KRONOLOJI_SINIR_AMERIKA_AFRIKA3	1019-01-01	Airlangga resmen Doğu Cava kralı olarak taç giydi (1019)	«His authority at that time did not extend beyond a small territory situated on the northern coast of the island between
 KRONOLOJI_SINIR_AMERIKA_AFRIKA3	1037-01-01	Airlangga düşmanlarını yenip Doğu Cava'nın tahtına tam otoriteyle oturdu (1037)	tam metin okundu), «Java: Airlanga (1016-49)» bölümü
 KRONOLOJI_SINIR_AMERIKA_AFRIKA3	1271-01-01	Jayakatwang Kadiri valisi oldu (1271); 1270'te Bhayaraja, 1280'de Mahisha Rangkah isyanları	tam metin okundu), «Java: The End of the Kingdom of Singhasari (1269-92)…» bölümü
 KRONOLOJI_SINIR_AMERIKA_AFRIKA3	1164-01-01	Singalalar (muhtemelen) Pagan topraklarını işgal etti (1164)	tam metin okundu), «Pagan Dynasty of Burma» bölümü (Alaungsithu-Narathu, 1165)
@@ -3251,6 +3241,7 @@ KRONOLOJI_SINIR_AVRUPA_BATI	1650-09-13	Dunbar Muharebesi: Cromwell'in zaferi gü
 KRONOLOJI_SINIR_AVRUPA_BATI	1650-09-13	Dunbar Muharebesi: Cromwell'in zaferi güney İskoçya'yı açtı	3 Ocak 1651) teslim oldu
 KRONOLOJI_SINIR_AVRUPA_BATI	1810-07-09	Hollanda Krallığı Fransa’ya ilhak edildi (Rambouillet Kararnamesi)	ikincil
 KRONOLOJI_SINIR_AVRUPA_BATI	1810-07-09	Hollanda Krallığı Fransa’ya ilhak edildi (Rambouillet Kararnamesi)	SINIR-BENELUX
+KRONOLOJI_SINIR_AVRUPA_BATI	1810-11-12	Valais'nin Simplon departmanı olarak Fransa'ya katılması	vallesiana.ch Glossar Acte D
 KRONOLOJI_SINIR_AVRUPA_BATI	1830-10-04	Belçika'nın bağımsızlık ilanı — Fransa sınırı fiilen Belçika'nın oldu	«Sauf la citadelle d’Anvers, Maestricht et Luxembourg»
 KRONOLOJI_SINIR_AVRUPA_BATI	1879-06-24	İsviçre–Almanya sınır antlaşması — Untersee ve Konstanz kesimi	fedlex SR 0.132.136.3 (1964 antlaşmasının önceki antlaşmalara atfı)
 KRONOLOJI_SINIR_AVRUPA_BATI	1918-11-03	Villa Giusti Ateşkesi — Güney Tirol'ün Brenner'e kadar İtalyan işgaline bırakılması	d373 (imza bildirimi)
@@ -3630,7 +3621,7 @@ KRONOLOJI_SINIR_CIN_SANGUO	0329-04-14	Liu Yao'nun oğulları Chang'an'ı bırak�
 KRONOLOJI_SINIR_DOGU_500_1281	0577-02-23	Qi'nin Luoyang valisi Zhou unvanı aldı: Luoyang Kuzey Zhou'ya geçti	gerçek devir günü okunmadı
 KRONOLOJI_SINIR_DOGU_500_1281	0619-05-25	Wang Shichong Yue Wang Tong'u indirip Zheng'i kurdu: Luoyang Zheng'in başkenti	619-03-26 adayı reddedildi)
 KRONOLOJI_SINIR_DOGU_500_1281	0705-03-03	Zhongzong Tang adını geri getirdi: Luoyang yeniden Tang "Dongdu"su	bitiş Tang t=907-06-01 | BÖLÜNDÜ (kuyrukcin): cin1'in tek parça 'tang 705→907' dilimi, cin2'nin an-lushan-yan dilimleriy
-KRONOLOJI_SINIR_DOGU_500_1281	0535-01-01	Wen Di Chang'an'da tahta çıktı: Chang'an Batı Wei'nin başkenti oldu	0535-01-01 yıl yaklaşımı
+KRONOLOJI_SINIR_DOGU_500_1281	0535-01-01	Yuwen Tai Yuan Baoju'yu (Wen Di) Chang'an'da tahta çıkardı: Chang'an Batı Wei'nin başkenti oldu	0535-01-01 yıl yaklaşımı
 KRONOLOJI_SINIR_DOGU_500_1281	0618-06-18	Li Yuan Taiji Salonu'nda tahta çıktı: Chang'an Tang'ın başkenti	cin1 sui diliminin bitişi)
 KRONOLOJI_SINIR_DOGU_500_1281	0618-01-01	Xiao Xian başkentini Jiangling'e taşıdı: Jiangling Xiao Xian'ın Liang'ına geçti	«Năm ấy vua Đường đổi Giao-châu, gọi là An-nam Đô-hộ-phủ»
 KRONOLOJI_SINIR_DOGU_500_1281	0629-01-01	Songtsen Gampo tahta çıktı: Yarlung krallığı Tibet İmparatorluğu'na dönüştü	yıl vermez)
@@ -4002,8 +3993,10 @@ KRONOLOJI_SINIR_DOGU_500_1281	0894-01-01	Zhangye: Ganzhou Uygur Krallığı	okun
 KRONOLOJI_SINIR_DOGU_500_1281	0894-01-01	Zhangye: Ganzhou Uygur Krallığı	ilk kaynaklı tanık 977/980
 KRONOLOJI_SINIR_DOGU_500_1281	0502-04-30	Hanoi: Liang (Güney Hanedanı) egemenliği başladı	ayaklanma sonrası Xiao Zi Guangzhou'ya kaçtı → Liang'ın fiilî hâkimiyeti 541-544 arasında Li Ben'e geçti ama 'Yue impara
 KRONOLOJI_SINIR_DOGU_500_1281	0502-04-30	Hanoi: Liang (Güney Hanedanı) egemenliği başladı	resmî devlet kimliği (van-xuan f=0544) 544'te başlar. Liang 502'de kurulur
+KRONOLOJI_SINIR_DOGU_500_1281	1262-01-01	Chiang Rai: Mangrai şehri kurdu	«he took Chiangkhong in 1269 and founded Miiang Fang in 1273»
 KRONOLOJI_SINIR_DOGU_500_1281	1001-03-17	Butuan: Çin'e giden ilk elçiliğin kaydı	«It has had mutual relations with Champa, but not much communication with China» | Butuan'ın 1011'den sonraki (1011-1281
 KRONOLOJI_SINIR_DOGU_500_1281	1001-03-17	Butuan: Çin'e giden ilk elçiliğin kaydı	polity butuan 1281 epok sınırına dek taşındı. | Yaklaşık: 1011-1281 arası sürekliliği için doğrudan tanık yok
+KRONOLOJI_SINIR_DOGU_500_1281	1001-03-17	Butuan: Çin'e giden ilk elçiliğin kaydı	«It appeared on tribute missions again during the next five years»
 KRONOLOJI_SINIR_DOGU_500_1281	0736-01-01	Delhi: Tomaralar'a verilen kuruluş tarihi	yaklaşık).
 KRONOLOJI_SINIR_DOGU_500_1281	1187-01-01	Urasoe Gusuku: Shunten'in tahta çıkışı (vakayinameye göre)	«大元延祐元年甲寅玉城王子御即位» (1314). Yaklaşık: Urasoe'nin 1187'de Ryukyu başkenti olduğu yalnız XVII. yy. kroniğine dayanır
 KRONOLOJI_SINIR_DOGU_500_1281	1187-01-01	Urasoe Gusuku: Shunten'in tahta çıkışı (vakayinameye göre)	«國別レテ為三中山王山南王山北王トソ申ケル» (Tamagusuku'nun 1314'te tahta çıkışından sonra ülkenin üçe ayrılışı
@@ -4121,6 +4114,7 @@ KRONOLOJI_SINIR_IBERYA3012	1544-01-01	Portekizliler Quelimane'de ticaret yeri ku
 KRONOLOJI_SINIR_IBERYA3012	1597-03-11	İspanyollar Amiens'i baskınla aldı	gövde okunmadı)
 KRONOLOJI_SINIR_IBERYA3012	1641-08-01	Hollandalılar Luanda'yı ve Benguela kıyısını ele geçirdi	yeniden okunmadı)
 KRONOLOJI_SINIR_IBERYA3012	1648-08-18	Brezilya'dan gelen Portekiz seferi Luanda'yı geri aldı	yeniden okunmadı)
+KRONOLOJI_SINIR_IBERYA3012	1806-08-12	Buenos Aires İngilizlerden geri alındı	«arrojaron a los ingleses de Buenos Aires el 12 de agosto de 1806» (okundu)
 KRONOLOJI_SINIR_IBERYA_1115C	1926-05-28	Lizbon: askerî darbe I. Cumhuriyet'i sona erdirdi	“the May 28 Movement, as the coup was called”
 KRONOLOJI_SINIR_ITALYA_1115B	1328-09-10	Padova: Cangrande della Scala şehre girdi; Padova Scaligeri hâkimiyetine geçti (Marsilio da Carrara vekil)	birebir alıntı okunmadı) (Marsilio 3 Eylül'de Alman garnizonunu görevden almış, 1 Eylül'de kızı Taddea Mastino'ya nişanl
 KRONOLOJI_SINIR_ITALYA_1115B	1295-01-01	Rimini: Malatesta ailesinin senyörlüğü yerleşti	signoria 1295'e dek süren mücadeleden sonra yerleşti
@@ -4267,6 +4261,7 @@ KRONOLOJI_SINIR_LEVANT3012	1920-09-01	Fransız mandası bölündü: Büyük Lüb
 KRONOLOJI_SINIR_LEVANT3012	1920-09-01	Fransız mandası bölündü: Büyük Lübnan ilan edildi, Şam ve Halep ayrı hükûmetler oldu	1 Eylül günü bu kaynakta yok, şüpheli
 KRONOLOJI_SINIR_LEVANT3012	1925-01-01	Şam ve Halep devletleri birleşti: Suriye Devleti	gün: 5.12.1924 tarihli 2980 sayılı karar, yürürlük 1.1.1925 (Yamaç dn. 15)
 KRONOLOJI_SINIR_LEVANT3012	1925-01-01	Şam ve Halep devletleri birleşti: Suriye Devleti	1924/1925 farkı beyanlı)
+KRONOLOJI_SINIR_LEVANT3012	1936-12-02	Cebel Dürzî Suriye Devleti'ne bağlandı	levant-3012 30.12.2026
 KRONOLOJI_SINIR_LEVANT3012	1746-01-01	Zâhir el-Ömer Akkâ'yı nüfuzu altına aldı	önbellek 29.09.2026): «1746’da onun Akkâ’yı nüfuzu altına aldığına dair bilgiler vardır» … «kendisinden Akkâ mültezimi d
 KRONOLOJI_SINIR_MADDESIZ3012	1298-01-01	Mayorka Krallığı, Aragon'a vasal olma şartıyla II. Jaume'ye geri verildi	okundu: «el regne de Mallorca fou tornat a Jaume II (1298), amb la condició de reconèixer-se feudatari»
 KRONOLOJI_SINIR_MADDESIZ3012	1341-01-01	William Douglas Edinburgh Kalesi'ni İngilizlerden geri aldı	1341'de kralın dönüşü güvenli sayıldı
@@ -4318,6 +4313,7 @@ KRONOLOJI_SINIR_MADDESIZ3012	1883-01-01	Villarrica yeniden işgal edildi — Ara
 KRONOLOJI_SINIR_MADDESIZ3012	1883-01-01	Villegas'ın seferi bitti: Mapuche Pampa'yı ve kuzey Patagonya'yı Arjantin'e yitirdi	yıl teyitli
 KRONOLOJI_SINIR_MADDESIZ3012	1884-04-04	Valparaíso Mütarekesi — Bolivya'nın Pasifik kıyısı fiilen Şili'de kaldı	imza günü 4 Nisan esas alındı.
 KRONOLOJI_SINIR_MADDESIZ3012	1888-09-09	Şili Rapa Nui'yi (Paskalya Adası) ilhak etti	cesion actasını kral Atamu Tekena ve Şefler Konseyi imzaladı.
+KRONOLOJI_SINIR_MADDESIZ3012	1903-11-03	Panama Kolombiya'dan ayrıldığını ilan etti	metin doğrudan görülmedi)
 KRONOLOJI_SINIR_MADDESIZ3012	1904-02-26	Hay–Bunau-Varilla Antlaşması yürürlüğe girdi: Panama Kanalı Bölgesi Amerika Birleşik Devletleri'ne geçti	proclaimed February 26, 1904»
 KRONOLOJI_SINIR_MADDESIZ3012	1930-07-28	Winisk'te 9 Numaralı Antlaşma'ya katılım imzalandı: Hudson Körfezi güneyi Kanada'ya bırakıldı	at Winisk on the 28th day of July, 1930»
 KRONOLOJI_SINIR_MADDESIZ3012	1937-10-21	Franco'nun birlikleri Gijón'u aldı: Asturias'ta cumhuriyetçi yönetim sona erdi	«Guerra Civil Espanyola»: Asturias (Oviedo dışında) cumhuriyetçi kaldı
@@ -4787,10 +4783,13 @@ KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1814-08-14	Moss Sözleşmesi: İsveç-Norv
 KRONOLOJI_SINIR_ZINCIR_1281SONRA_1024	1814-08-14	Moss Sözleşmesi: İsveç-Norveç savaşı bitti, Norveç anayasasını koruyarak birliği kabul etti	«4. august kapitulerte Fredrikstad festning.»
 KRONOLOJI_SINIR_ZINCIR_ANTIK2	-0705-01-01	Taras (Taranto), Sparta’dan gelen göçmenlerce kuruldu (geleneksel MÖ 706)	«la cronologia tradizionale (in Eusebio) assegnava la data del 706 a. C.»
 KRONOLOJI_SINIR_ZINCIR_ANTIK2	0072-01-01	Kommagene IV. Antiokhos’un indirilmesiyle Roma eyaletine katıldı (MS 72)	«la Commagene fu definitivamente ridotta in provincia e unita alla Siria»
+KRONOLOJI_SINIR_ZINCIR_ANTIK2	0268-01-01	Amr b. Adî ilk Lahmî hükümdarı oldu; başşehir Hîre (MS 268)	'TENÛH' md., E. Azizova, c. 40, s. 468-469 (AÇILDI) — 'Cezîme'nin Zenobia tarafından öldürülmesinden sonra ... Lahmîler'
 KRONOLOJI_SINIR_ZINCIR_AVRUPA_H	1110-01-01	Sarakusta halkı Murâbıtları davet etti: Hûdîlerin istiklâli sona erdi (503/1110)	gün teyitsiz]
 KRONOLOJI_SIRBISTAN	1217-01-01	Sırbistan Krallığı ilan edildi (Stefan İlk-Taçlı)	papa Honorius III tacı) [yalnız yıl teyitli
 KRONOLOJI_SIRBISTAN	1217-01-01	Sırbistan Krallığı ilan edildi (Stefan İlk-Taçlı)	gün teyitsiz]
 KRONOLOJI_SIRBISTAN	1355-12-20	Duşan'ın ani ölümü, imparatorluğun parçalanması başladı	gün akademik literatürle doğrulandı.
+KRONOLOJI_SIRBISTAN	1402-01-01	Sırp Despotluğu'nun kuruluşu (Stefan Lazareviç)	yıl-gün verilmiyor [olay teyitli
+KRONOLOJI_SIRBISTAN	1402-01-01	Sırp Despotluğu'nun kuruluşu (Stefan Lazareviç)	tarih teyitsiz]
 KRONOLOJI_SIRBISTAN	1439-08-27	Semendire'nin ilk düşüşü	atlasın sirp-despotlugu kaydı (1439-08-18).
 KRONOLOJI_SIRBISTAN	1444-08-15	Edirne-Segedin Antlaşması ile Semendire ve despotluk toprakları iade edildi	atlasın sirp-despotlugu kaydı
 KRONOLOJI_SIRBISTAN	1903-06-11	Mayıs Darbesi — Obrenović hanedanının sonu, Karađorđević'e geçiş	suikast gecenin ilk saatlerinde)
@@ -5011,6 +5010,7 @@ OLAYLAR_2S_0919	1368-01-01	İnançoğulları Germiyanoğullarının hâkimiyetin
 OLAYLAR_2S_0919	1371-11-01	Selanik despotu Manuel, Serez ve Drama bölgesini Bizans idaresine aldı	kaynak yalnız ay verir
 OLAYLAR_2S_0919	1379-01-01	Tâceddin Bey Eretna ordusunu Niksar'da bozdu, bağımsız hareket etti	781'den (1379) itibaren de bağımsız hareket etmeye başladı."
 OLAYLAR_2S_0919	1379-01-01	Tâceddin Bey Eretna ordusunu Niksar'da bozdu, bağımsız hareket etti	kaynak yalnız yıl verir
+OLAYLAR_2S_0919	1379-01-01	Tâceddin Bey Eretna ordusunu Niksar'da bozdu, bağımsız hareket etti	781'den (1379) itibaren de bağımsız hareket etmeye başladı')
 OLAYLAR_2S_0919	1379-01-01	Timur Harezm'i kesin olarak ele geçirdi	kaynak yalnız yıl verir
 OLAYLAR_2S_0919	1382-01-01	Bosna Kralı I. Tvrtko Herseknovi'yi kurdu	kaynak yalnız yıl verir
 OLAYLAR_2S_0919	1382-01-01	Bosna Kralı I. Tvrtko Herseknovi'yi kurdu	akademik teyit önerilir
@@ -5120,6 +5120,7 @@ OLAYLAR_ANTIK_AKDENIZ	-0275-01-01	Antigonos Gonatas Makedonya kralı oldu: Antig
 OLAYLAR_ANTIK_AKDENIZ	-0279-01-01	Akhaia Birliği yeniden kuruldu: Patrai, Dyme, Tritaia, Pharai	«si riuniva sempre a Egio»
 OLAYLAR_ANTIK_AKDENIZ	-0504-01-01	Korint'in çekilmesiyle Peloponnes Birliği'nin Atina seferi dağıldı	de Ste. Croix, The Origins of the Peloponnesian War (1972)
 OLAYLAR_ANTIK_AKDENIZ	-0549-01-01	Sparta–Tegea antlaşması: Peloponnes Birliği'nin çekirdeği oluştu	de Ste. Croix, G. E. M., The Origins of the Peloponnesian War (Duckworth, 1972)
+OLAYLAR_ANTIK_AKDENIZ	0198-01-01	Septimius Severus Mezopotamya'yı eyalet yaptı; Ktesifon yağmalandı	'Ctesiphon': 198, Septimius Severus, ganimet Part devletini ciddi biçimde zayıflattı
 OLAYLAR_ANTIK_AKDENIZ	0493-03-05	Theodoric Odoacer'ı Ravenna'da öldürttü; İtalya Ostrogot Krallığı'nın oldu	dieci giorni dopo ... lo uccideva'
 OLAYLAR_ANTIK_MISIR_NUBYA	-0029-08-01	Octavianus İskenderiye'ye girdi; Ptolemaios devleti sona erdi, Mısır Roma'ya geçti	«he made Egypt tributary and gave it in charge of Cornelius Gallus»)
 OLAYLAR_ANTIK_MISIR_NUBYA	-0168-01-01	IV. Antiokhos Mısır'a saldırdı; Altıncı Suriye Savaşı'nda Memphis ve Naukratis'e ilerledi	«he sailed down the river to Naucratis. There he treated the inhabitants with humanity»)
@@ -5215,7 +5216,7 @@ OLAYLAR_ARKEOLOJI_PILOT	-9299-01-01	Eriha (Tell es-Sultan): en erken PPN tabakas
 OLAYLAR_ARKEOLOJI_ZINCIR	-0395-01-01	Veii: Etrüsk Şehir Devletleri (Oniki Şehir Birliği) → Roma Cumhuriyeti	şehir alındı. MÖ yılı Livy'de yok (konsül/diktatör Camillus yılı Fasti ile eşleşir).
 OLAYLAR_ARKEOLOJI_ZINCIR	-0403-01-01	Memphis (Men-nefer / Mit Rahina): Ahameniş Mısır'ı (27. Hanedan, 1. Pers egemenliği) dönemi sona erdi	1. Pers hakimiyeti ~402'de bitti
 OLAYLAR_ARKEOLOJI_ZINCIR	-0721-01-01	Samiriye (Samaria / Sebaste): Israil Krallığı (Samiriye) → Yeni Asur İmparatorluğu	halk Halah/Gozan'a surgun [AEBP Israel]
-OLAYLAR_ARKEOLOJI_ZINCIR	-0731-01-01	Şam: Aram-Sam (Dimask) Krallığı → Yeni Asur İmparatorluğu	ayni kaynak
+OLAYLAR_ARKEOLOJI_ZINCIR	-0731-01-01	III. Tiglat-pileser Dımaşk'ı aldı: Aram-Şam Krallığı Asur eyaleti oldu	ayni kaynak
 OLAYLAR_ARKEOLOJI_ZINCIR	-1219-01-01	Babil: Kassit Babil Krallığı → Orta Asur İmparatorluğu	1220'de bir yıl Babil kralı gibi davranır
 OLAYLAR_ARKEOLOJI_ZINCIR	-2143-01-01	Girsu (Lagaş devletinin merkezi): Lagaş II. Hanedanı (Ur-Baba, Gudea, Ur-Ningirsu) dönemi başladı	"karışıklık dönemi" (Şarkalişarri sonrası, MC 2181-2177) | Kaynak: Sallaberger, W. & Schrakamp, I. (eds.) 2015, ARCANE I
 OLAYLAR_ARKEOLOJI_ZINCIR	0009-01-10	Wang Mang tahta çıktı: Batı Han sona erdi, Xin hanedanı kuruldu	«以戊辰直定，御王冠，即真天子位，定有天下之號曰新»
@@ -5410,7 +5411,6 @@ OLAYLAR_EK10	1914-03-31	Yunan ordusu Güney Arnavutluk’tan çekiliyor; Rumlar 
 OLAYLAR_EK10	1854-03-13	Ruslar Kırım Savaşı’nda Soçi’deki Navaginsk kalesini boşalttı	sochirvio.ru PDF, okundu 30.12.2026), PDF s. 114-115
 OLAYLAR_EK10	1864-04-06	Rus birlikleri Soçi’ye döndü ve Dahovski karakolunu kurdu	sochirvio.ru PDF, okundu 30.12.2026), PDF s. 115 ve 462
 OLAYLAR_EK10	1464-01-20	Magosa'nın Kıbrıs Krallığı'na iadesi	okunmadı)
-OLAYLAR_EK10	1882-11-30	Fransa Mîzâb'ı ilhak etti	29 Nisan 1853 himaye antlaşması ve 30 Kasım 1882 bildirisi (Rouard de Card 1906, s. 94
 OLAYLAR_EK10	1330-07-23	Darmstadt şehir oldu	gün: Hessen Devlet Arşivi Darmstadt, B 3 Nr. 46 belgesi
 OLAYLAR_EK11	1581-04-16	İberya Birliği: Portekiz tacı İspanya kralına geçti	gün teyitsiz]
 OLAYLAR_EK12	1560-03-12	Haçlı donanması Cerbe'yi işgal etti — Turgut Paşa'nın üssü elden çıktı	önceki metindeki 'beş ay içinde' ifadesi çıkarıldı (işgal 12 Mart, kale 30 Temmuz).
@@ -5544,6 +5544,7 @@ OLAYLAR_EK17	1534-06-01	Kars'ın kuzeyi ve doğusu: Arpaçay ve Digor Osmanlı i
 OLAYLAR_EK17	1534-06-01	Kars'ın kuzeyi ve doğusu: Arpaçay ve Digor Osmanlı idaresinde	igdir--sehir (Iğdır'ın çıkarılması)
 OLAYLAR_EK17	1485-01-01	Taşkent Moğulistan hanı Yûnus Han'ın idaresine geçti	'Yûnus Han iki yıl sonra vefat edince yerine oğlu Mahmud Han geçti.'
 OLAYLAR_EK17	1799-01-03	Osmanlı-Rus Savunma İttifakı — Fransa'ya karşı ortak savunma	md. 2-6 OCR'da eksik)
+OLAYLAR_EK2	1532-04-27	Floransa Cumhuriyeti dükalığa dönüştü — Alessandro de' Medici	alıntı yeniden okunmadı, kayıttan).
 OLAYLAR_EK20	1807-07-09	Tilsit Antlaşması — Prusya topraklarının yarısını kaybetti, Varşova Dukalığı kuruldu	el-kitabi
 OLAYLAR_EK20	1648-10-24	Vestfalya Barışı — Otuzyıl savaşları sona erdi, Kutsal Roma'nın birliği çözüldü	gün teyitsiz]
 OLAYLAR_EK20	1645-01-01	İsveç Bremen Başpiskoposluğu ile Verden Piskoposluğu topraklarını işgal etti	1648 Osnabrück ile İsveç'e
@@ -5675,6 +5676,7 @@ OLAYLAR_EK8	1914-04-17	II. Nikolay Uryanhay'ın (Tuva) Rus himayesine alınması
 OLAYLAR_EK8	1914-06-01	Rus himayesi Uryanhay yöneticilerine ilan edildi	yazar Tuva eğitim bakanı, yıldönümü bildirisi)
 OLAYLAR_EK8	1916-12-06	Bükreş düştü; İttifak işgali başladı	kitap okunmadı, SCIA 2024 tanıtımı)
 OLAYLAR_EK8	1918-11-11	Alman kuvvetleri mütareke üzerine Eflak'ı boşalttı	kitap okunmadı, SCIA 2024 tanıtımı)
+OLAYLAR_EK9	1882-11-30	Mîzâb vahalarının (Gardâye) ilhakı	29 Nisan 1853 himaye antlaşması ve 30 Kasım 1882 bildirisi (Rouard de Card 1906, s. 94
 OLAYLAR_EK9	1911-10-09	Trablus şehrinin İtalyanlara teslim olması	"8 Ekim 1911 Tobruk işgali"
 OLAYLAR_EK9	1911-10-09	Trablus şehrinin İtalyanlara teslim olması	"16 Ekim 1911 Derne işgali"
 OLAYLAR_EK9	1911-10-09	Trablus şehrinin İtalyanlara teslim olması	"21 Ekim 1911 Bingazi işgali"
@@ -5853,6 +5855,7 @@ OLAYLAR_ILIRYA0072	1806-01-01	Kvarner adalarının Napolyon İtalya Krallığı'
 OLAYLAR_ILIRYA0072	1813-01-01	Avusturya'nın İlirya Eyaletleri'ni ve Dalmaçya'yı geri alması — Napolyon idaresinin sonu	kaynak yalnız yıl verir
 OLAYLAR_ILIRYA0072	1779-01-01	Suûdî-Vehhâbî güçlerinin Hâil emirliğini ele geçirmesi — yönetim Abde aşiretinden İbn Ali ailesindeydi	yerine kardeşi Sâlih geçti (1820)."
 OLAYLAR_ILIRYA0072	1779-01-01	Suûdî-Vehhâbî güçlerinin Hâil emirliğini ele geçirmesi — yönetim Abde aşiretinden İbn Ali ailesindeydi	kaynak yalnız yıl verir
+OLAYLAR_ILIRYA0072	1779-01-01	Suûdî-Vehhâbî güçlerinin Hâil emirliğini ele geçirmesi — yönetim Abde aşiretinden İbn Ali ailesindeydi	terminus ante quem, kuruluş değil
 OLAYLAR_KAMERIKA	1880-09-01	Britanya, Arktik Takımadalar'ı Kanada'ya devretti	'From and after September 1, 1880, all British territories and possessions in North America…' (derleme siteden okundu: c
 OLAYLAR_KAMERIKA	1880-09-01	Britanya, Arktik Takımadalar'ı Kanada'ya devretti	orijinal PDF taranmış görüntü, okunmadı)
 OLAYLAR_KAMERIKA	1880-09-01	Britanya, Arktik Takımadalar'ı Kanada'ya devretti	okuma 24.11.2026. t: 1 Eylül 1880 yürürlük günüdür, doğrulandı.
@@ -5895,6 +5898,7 @@ OLAYLAR_LAB19_2S_P1	0613-05-07	Cobá Stela 6: Initial Series 9.9.0.0.0 (Ruler A)
 OLAYLAR_LAB19_2S_P1	0780-11-26	Cobá Stela 20: Initial Series 9.17.10.0.0 (Ruler C; k'atun sonu)	asıl madde kaynağı, 14.11.2026'da okunmuş): «The Initial Series date in blocks A2-D1 can clearly be identified as 9.17.1
 OLAYLAR_LAB19_2S_P1	0820-02-01	Zebîd'in kuruluşu: Tihâme'de Ziyâdîler'in yönetim merkezi	kaynak yalnız ay verir
 OLAYLAR_LAB19_2S_P1	0855-09-29	Prüm bölüşümü: Lyon ve Provence-Burgonya Rhône toprakları I. Lothar'ın küçük oğlu Karl'ın payına düştü	«Am 23.9.855 ließ L. sich als Mönch in Prüm aufnehmen und starb dort sechs Tage später.»
+OLAYLAR_LAB19_2S_P1	1283-06-08	Malta Deniz Savaşı: Ruggero di Lauria komutasındaki Aragon-Sicilya donanması Anjou donanmasını yendi; Malta Aragon yönetimine geçti	atlas 8 Haziran 1283 — gün değiştirilmedi
 OLAYLAR_LAB19_2S_P1	1324-06-19	Cagliari kalesi teslim oldu — Pisa ile ilk barış	yeniden açılmadı)
 OLAYLAR_LAB19_2S_P1	1324-06-19	Cagliari kalesi teslim oldu — Pisa ile ilk barış	ayrıca 9 Haziran 1326'da Càller'in krala teslimi — iki teslim ayrı maddelerdedir (1324: Pisa kaleyi kral tımarı olarak e
 OLAYLAR_LAB19_2S_P1	1324-06-19	Cagliari kalesi teslim oldu — Pisa ile ilk barış	1326: tam çekilme).
@@ -5914,6 +5918,7 @@ OLAYLAR_LAB19_2S_P1	1919-02-01	Asîr'de Osmanlı'nın çekilmesinden sonra otori
 OLAYLAR_LAB19_2S_P1	1920-06-21	Suûdîler Ebhâ'yı ve dağlık Asîr'i aldı: Âiz ailesinin hâkimiyeti sona erdi	kaynak yalnız yıl verir
 OLAYLAR_LAB19_2S_P1	1169-01-01	Kayseri ve Zamantı Dânişmendlilerden alınarak Selçuklu topraklarına katıldı	kaynak yalnız yıl verir
 OLAYLAR_LAB19_2S_P1	1175-01-01	Sivas, Tokat ve Niksar Dânişmendlilerden alınarak Selçuklu topraklarına katıldı	kaynak yalnız yıl verir
+OLAYLAR_LAB19_2S_P1	1178-10-25	II. Kılıcarslan Malatya'yı aldı: Dânişmendlilerin Malatya kolu sona erdi	dört aylık bir kuşatmadan sonra şehri ele geçirdi (11 Cemâziyelevvel 574 / 25 Ekim 1178) ve Dânişmendliler’in bu koluna 
 OLAYLAR_LAB19_2S_P1	1916-06-16	Cidde Şerif Hüseyin'in isyancı kuvvetlerinin eline geçti	19.11.2026 okundu): «16 Haziran’da Cidde, 17 Eylül’de Tâif düştü.»
 OLAYLAR_LAB19_2S_P1	1916-09-22	Tâif Şerif Hüseyin'in eline geçti	17 Eylül)
 OLAYLAR_LAB19_2S_P1	1037-01-01	Hamâme Temîm'i Fas'tan çıkardı: Mağrâve Emirliği Fas'a döndü	19.11.2026 okundu): «Vecde ve Tenes'e çekilen Hamâme dört yıl sonra Temîm'i Fas'tan çıkardı.»
@@ -6001,6 +6006,8 @@ OLAYLAR_NAPOLYON_ITALYA_1028	1798-12-09	Piyemonte Fransız idaresine alındı; C
 OLAYLAR_NAPOLYON_ITALYA_1028	1799-04-27	Cassano'dan sonra Avusturya-Rus ordusu Cisalpin Cumhuriyeti'ni çökertti	«Il 27 aprile 1799 la Repubblica Cisalpina cadde»
 OLAYLAR_NAPOLYON_ITALYA_1028	1799-09-30	Napoli birlikleri Roma'ya girdi: Roma Cumhuriyeti sona erdi, Papalık yönetimi döndü	maddeye özel kaynak yazılmadı
 OLAYLAR_NAPOLYON_ITALYA_1028	1800-06-04	Napolyon Cisalpin Cumhuriyeti'ni yeniden kurdu	4 Haziran günü akademik kaynakta okunmadı
+OLAYLAR_NAPOLYON_ITALYA_1028	1540-01-01	Baglioni senyörlüğü sona erdi: Perugia III. Paulus'un doğrudan Papalık yönetimine girdi	guelf-ghibelin mücadelesi 1393'e kadar, Biordo Michelotti ile signoria
+OLAYLAR_NAPOLYON_ITALYA_1028	1540-01-01	Baglioni senyörlüğü sona erdi: Perugia III. Paulus'un doğrudan Papalık yönetimine girdi	«La signoria dei Baglioni terminò
 OLAYLAR_NAPOLYON_ITALYA_1028	1351-05-01	Zürih ebedî ittifakla Konfederasyona katıldı: Luzern, Uri, Schwyz ve Unterwalden'e beşinci üye oldu	ikincil)
 OLAYLAR_NAPOLYON_ITALYA_1028	1808-04-02	Napolyon Marche'yi İtalya Krallığı'na kattı: Ancona Metauro departmanının merkezi oldu	ikincil)
 OLAYLAR_NAPOLYON_ITALYA_1028	1807-12-10	Etrurya Krallığı sona erdi: Toskana Fransız işgaline girdi	«i reali il 10 dicembre 1807 abbandonavano Firenze»
@@ -6065,8 +6072,10 @@ OLAYLAR_ORTACAG_BEKLEYEN_ACIK	0934-01-01	Bizans Malatya’yı aldı	934’te Mal
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK	0943-01-01	Rüknüddevle Rey'i Ziyârî Veşmgîr'den alıp Cibâl'e hâkim oldu	böylece Büveyhîler’in Rey ve Cibâl kolu kurulmuş oldu (331/943)."
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK	0961-03-06	Kandiye düştü: Nikephoros Phokas Girit’i geri aldı	'827’den 961’e kadar adada Ebû Hafs Ömer’in ailesinden gelenler hüküm sürdüler'
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK	0998-03-03	Mahmud kardeşi İsmâil'i yenerek Gazneli tahtına çıktı	«Gazneliler» maddesi: «İsmail’i mağlûp ederek Gazneli tahtını ele geçirdi (388/998)».
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK	1018-01-01	Basileios II Ohri’ye girdi: Batı Bulgar başkenti Bizans’ın eline geçti	gün teyitsiz]
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK	1084-03-24	Roma IV. Henry'ye teslim olur; Antipapa III. Clemens (Guibert) tahta çıkarılır, Henry imparator tacı giyer, Gregorius Roma'dan kaçar	am Ostertage (31.3.) vollzog er die Kaiserkrönung H.s und Berthas»
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK	1086-01-01	Siraküza (Syracuse) Normanlara düştü	nel 1087 ... capitolò Castrogiovanni'
+OLAYLAR_ORTACAG_BEKLEYEN_ACIK	1091-02-23	Murâbıtlar İşbîliye'yi Abbâdîler'den aldı	«646/1248» III. Fernando
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK	1175-07-22	Eyyûbîler Aden'i fethetti, Aden'deki Zürey'î hâkimiyeti sona erdi.	kaynak yalnız yıl verir
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK	1202-06-25	Saltuklu hâkimiyeti sona erince Bayburt Anadolu Selçuklu Devleti'ne geçti	gerçek devir 1202-06-25 (bkz. çelişkile
 OLAYLAR_ORTACAG_BEKLEYEN_ACIK	1205-01-01	Selanik Haçlılar’ın eline geçti: Latin Selanik Krallığı	birçok önemli Ortodoks kilisesi (Aziz Dimitrios, Ayasofya vb.) ... Roma Katolik kilisesine dönüştürüldü”
@@ -6089,8 +6098,8 @@ OLAYLAR_ORTACAG_BIZANS_BALKAN	1206-01-01	Kaloyan Dimetoka’ya iki kez saldırd�
 OLAYLAR_ORTACAG_BIZANS_BALKAN	1207-01-01	Marco Sanudo Naksos Dukalığı’nı (Arşipel Dukalığı) kurdu	of the Cyclades Naxos alone offered resistance, and there, in 1207, the bold buccaneer founded a ...” ve “Sanudo did hom
 OLAYLAR_ORTACAG_BIZANS_BALKAN	1229-01-01	Jean de Brienne Latin İmparatoru seçildi	his brother Baldwin II was a boy
 OLAYLAR_ORTACAG_BIZANS_BALKAN	1229-01-01	Jean de Brienne Latin İmparatoru seçildi	and so the next year John of Brienne ... was elected Emperor”
+OLAYLAR_ORTACAG_BIZANS_BALKAN	1235-01-01	Gelibolu İznik İmparatoru III. Ioannes’in eline geçti	kaynak yalnız yıl verir
 OLAYLAR_ORTACAG_BIZANS_BALKAN	1241-01-01	İvan Asen II öldü: Bulgaristan’ın gerilemesi başladı	the decline of Bulgaria begins”
-OLAYLAR_ORTACAG_BIZANS_BALKAN	1261-07-25	İznik birlikleri İstanbul’u geri aldı: Latin İmparatorluğu sona erdi	end of the Latin Empire”
 OLAYLAR_ORTACAG_BIZANS_BALKAN	1281-11-18	Papa IV. Martinus VIII. Mikhail’i aforoz etti: Lyon birliği bozuldu	breach of the Union”
 OLAYLAR_ORTACAG_BOZKIR	1239-10-18	Moğollar Çernigov'u yağmaladı	'The Grand Principality of Chernihiv ceased to exist'
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0682-04-23	Kedukan Bukit yazıtı: Sriwijaya kralı 23 Nisan 682'de sudan-karadan siddhayatra seferine çıktı; bir ay sonra zaferle Sriwijaya'ya döndü	ed. W. F. Vella), Honolulu: East-West Center Press, 1968, bölüm VI.1 («tells us that on April 23, 682, a king began an e
@@ -6098,6 +6107,7 @@ OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0802-01-01	II. Jayavarman Kulen tepesinde (M
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0802-01-01	II. Jayavarman Kulen tepesinde (Mahendraparvata) kraliyet lingasını diktirip Kmer krallığını Cava üstünlüğünden kurtardı; Angkor dönemi başladı	«the establishment in 802 ... of the royal linga on the hill of Kulen»)
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0825-01-01	Mon başkenti Hamsavati (Pegu), Thaton'lu ikiz kardeşler Samala ve Vimala tarafından kuruldu (kroniğe göre 825)	ed. W. F. Vella), Honolulu: East-West Center Press, 1968, s.106-107 (bölüm VII.3
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0825-01-01	Mon başkenti Hamsavati (Pegu), Thaton'lu ikiz kardeşler Samala ve Vimala tarafından kuruldu (kroniğe göre 825)	«a chronicle gives 825 as the date for the foundation of Pegu (Hamsavati) by Samala and Vimala»)
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0825-01-01	Mon başkenti Hamsavati (Pegu), Thaton'lu ikiz kardeşler Samala ve Vimala tarafından kuruldu (kroniğe göre 825)	«The chronicles of Pegu, like those of Pagan, give ... which are impossible to verify»
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0849-01-01	Pagan (Arimaddanapura) şehri kuruldu: İrravadi-Chindwin birleşiminde, Pyu çöküşünden doğan yeni merkez	ed. W. F. Vella), Honolulu: East-West Center Press, 1968, bölüm VII.3 (s.105-107
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0849-01-01	Pagan (Arimaddanapura) şehri kuruldu: İrravadi-Chindwin birleşiminde, Pyu çöküşünden doğan yeni merkez	başlık: «Foundation of Pegu (Hamsavati) in 825 and of Pagan (Arimaddanapura) in 849»)
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0929-01-01	Orta Cava Medang krallığının idari merkezi Wawa döneminde (927-28) doğuya taşındı; Sindok 929'da tahta çıktı (Doğu Cava dönemi)	ed. W. F. Vella), Honolulu: East-West Center Press, 1968, bölüm VIII (Cava Mataram krallığı
@@ -6105,6 +6115,7 @@ OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0929-01-01	Orta Cava Medang krallığının 
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0929-01-01	Orta Cava Medang krallığının idari merkezi Wawa döneminde (927-28) doğuya taşındı; Sindok 929'da tahta çıktı (Doğu Cava dönemi)	ed. W. F. Vella), Honolulu: East-West Center Press, 1968, bölüm VIII (Cava Mataram krallığı
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	0929-01-01	Orta Cava Medang krallığının idari merkezi Wawa döneminde (927-28) doğuya taşındı; Sindok 929'da tahta çıktı (Doğu Cava dönemi)	«Wawa reigned in 927-28 ... the administrative center of the kingdom was moved to the east»)
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	1025-01-01	Chola kralı I. Rajendra'nın deniz seferi: Sriwijaya (Palembang), Pannai ve Kadaram (Kedah) limanları yağmalandı, kral Sangramavijayottunggavarman esir alındı	ed. W. F. Vella), Honolulu: East-West Center Press, 1968, bölüm VIII.1 («the great raid of 1025, details of which are gi
+OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	1025-01-01	Chola kralı I. Rajendra'nın deniz seferi: Sriwijaya (Palembang), Pannai ve Kadaram (Kedah) limanları yağmalandı, kral Sangramavijayottunggavarman esir alındı	«having caught Sangrfima-vijayottungavarman, the king of Kadaram, along with the rutting elephants of his army»
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	1113-01-01	II. Suryavarman iki krallığı birleştirerek tahta çıktı; Brahman Divakara taç giydirdi (Angkor Vat'ın müstakbel banisi)	ed. W. F. Vella), Honolulu: East-West Center Press, 1968, bölüm X.5 ( «Divakara legitimized the coup de force ... by con
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	1177-01-01	Cham donanması Mekong ve Tonle Sap yoluyla Angkor'u basıp yağmaladı; Kmer kralı Tribhuvanaditya öldürüldü	ed. W. F. Vella), Honolulu: East-West Center Press, 1968, bölüm X.5 («The expedition was sent in 1177 ... Angkor was sur
 OLAYLAR_ORTACAG_DOGU_GUNEYDOGU_ASYA	1181-01-01	VII. Jayavarman Cham istilasından dört yıl sonra taç giydi; Angkor'u surlarla ve hendekle çevirip yeniden kurdu (Angkor Thom)	ed. W. F. Vella), Honolulu: East-West Center Press, 1968, s.169-170 («By 1181, four years after the invasion of 1177, Ca
@@ -6121,11 +6132,14 @@ OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1127-01-17	Sultan Sencer Alamut'u kuşattı; ka
 OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1130-01-01	Sultan Mahmûd b. Muhammed Tapar Alamut'u kuşattı; kale alınamadı	«fethi mümkün olmadı»
 OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1157-02-13	Bâvendî Hükümdarı Gazi Rüstem Alamut'u kuşattı; kale alınamadı	«fethi mümkün olmadı»
 OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1204-01-01	Muhammed Bahtiyâr Halacî Sena başşehrini alıp Nadyâ'yı da içine alan Halacî hânedanının temelini attı	kendisi de Leknevtî’yi başşehir yaparak Devkût, Nadyâ, Bang’ı içine alan Halacî hânedanının temellerini attı (1202).»
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1206-01-01	Kutbüddin Aybeg Delhi Sultanlığı'nı kurdu; Gurlu Muizzüddin'in ölümüyle bağımsız sultanlık doğdu	bu gün Lahor'daki tahta çıkıştır, maddenin anlattığı «Delhi bağımsız sultanlığa dönüştü» olayı aynı gün olmayabilir
+OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1206-01-01	Kutbüddin Aybeg Delhi Sultanlığı'nı kurdu; Gurlu Muizzüddin'in ölümüyle bağımsız sultanlık doğdu	gün teyitsiz]
 OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1206-01-01	Muhammed Bahtiyâr Halacî öldü; yerine İzzeddin Muhammed geçti	«öldürülmüştür (1206). Yerine kumandanların desteğini alan İzzeddin Muhammed geçti.»
 OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1206-06-25	Kutbüddin Aybeg Lahor'da tahta çıktı; Gurlu hükümdarı sultan unvanını verdi	«Gurlu Hükümdarı Gıyâseddin Mahmud bu fiilî durumu tasdik ederek Kutbüddin’e sultan unvanını verdi ve saltanat alâmeti o
 OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1225-01-13	İltutmış Bengal'e sefer yapıp bağımsızlığını ilân eden Gıyâseddin Halacî'yi itaat altına aldı	ertesi yıl da Ranthambhor ve Mandor’u fethetti.»
 OLAYLAR_ORTACAG_IRAN_HINT_MAGRIB	1240-04-01	Radıyye Begüm Teberhind Kalesi'nde hapsedildi; Muizzüddin Behram Şah sultan ilân edildi	«Bu haber Delhi’ye ulaşınca İltutmış’ın oğullarından Muizzüddin Behram Şah sultan ilân edildi.»
 OLAYLAR_ORTACAG_IRAN_TURAN	0874-10-16	Halife Mu'temid Nasr b. Ahmed'e Mâverâünnehir'in idaresini verdi; kardeşi İsmâil Buhara valisi oldu	«Nasr, aynı yıl Buhara halkının isteği üzerine kardeşi İsmâil b. Ahmed’i bu şehre vali tayin etti.»
+OLAYLAR_ORTACAG_IRAN_TURAN	1008-01-04	Mahmud Belh civarında Karahanlı Nasr b. Ali ile Yûsuf Kadır Han'ın birleşik ordusunu yendi	ikinci yenilgi «410/1019».
 OLAYLAR_ORTACAG_IRAN_TURAN	1194-01-01	Tekiş Rey yakınında II. Tuğrul'u yenip öldürdü; Irak Selçukluları sona erdi, Irâk-ı Acem Hârizmşahlar'a geçti	590/1194)»
 OLAYLAR_ORTACAG_IRAN_TURAN	1204-01-01	Gurlu Şehâbeddin Hârizm'e gelip Karasu'da Hârizm ordusunu yendi ve Gürgenç'i kuşattı; Karahıtay ordusunun gelmesiyle çekildi	ancak ... Karahıtaylar’ın ordusu gelince geri çekilmek zorunda kaldı»
 OLAYLAR_ORTACAG_IRAN_TURAN	1230-01-01	Celâleddin Anadolu Selçuklu Sultanı I. Alâeddin Keykubad'a Yassıçimen'de yenildi	ölüm «(ö. 629/1231)»
@@ -6134,6 +6148,7 @@ OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA	0812-01-01	Karolenj Toskana Markizliği (Tusc
 OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA	0947-01-01	Hasan b. Ali el-Kelbî Sicilya valisi oldu: Kelbî Emirliği başladı	gün teyitsiz]
 OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA	1004-01-01	Müslüman akıncılar Pisa'yı kısa süreliğine işgal etti	'a Reggio (1005), in Sardegna (1015-16), a Bona in Africa (1034), a Palermo (1063)'
 OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA	1036-01-01	Mstislav'ın ölümüyle Yaroslav tek hükümdar oldu; Peçenekler ağır yenilgiye uğratıldı	'In 1037 he routed an army of Pechenegs'
+OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA	1059-01-01	Guiscard II. Gisulf'un prensliğinden toprak koparmaya başladı	gün teyitsiz]
 OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA	1115-01-01	Kontes Matilda'nın ölümünden sonra Floransa komün özerkliğini kazandı	'i primi consoli risalgono al 1138'
 OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA	1115-01-01	Kontes Matilda'nın ölümünden sonra Floransa komün özerkliğini kazandı	'guerra vittoriosa con Fiesole ... (1125)'
 OLAYLAR_ORTACAG_ITALYA_DOGU_AVRUPA	1157-01-01	Andrey Bogolyubskiy Rostov-Suzdal'ı birleştirdi; Vladimir başkent oldu	gün teyitsiz]
@@ -6273,7 +6288,6 @@ OLAYLAR_T5_1000A	1165-01-01	II. Kılıcarslan Elbistan ve Darende'yi aldı	kayna
 OLAYLAR_T5_1000A	1172-01-01	Rupenî Mleh Tarsus'u Bizans'tan aldı	kaynak yalnız yıl verir
 OLAYLAR_T5_1000A	1174-01-01	İldenizli Pehlivan Tebriz'i aldı	kaynak yalnız yıl verir
 OLAYLAR_T5_1000A	1175-01-01	II. Kılıcarslan Sivas ve Niksar'ı Dânişmendliler'den aldı	kaynak yalnız yıl verir
-OLAYLAR_T5_1000A	1178-10-25	II. Kılıcarslan Malatya'yı aldı, Dânişmendli kolu bitti	dört aylık bir kuşatmadan sonra şehri ele geçirdi (11 Cemâziyelevvel 574 / 25 Ekim 1178) ve Dânişmendliler’in bu koluna 
 OLAYLAR_T5_1000A	1183-04-29	Selâhaddin Âmid'i alıp Artuklu Nûreddin Muhammed'e verdi	böylece İnaloğulları Beyliği tarihe karışmış oldu (4 Muharrem 579 / 29 Nisan 1183)."
 OLAYLAR_T5_1000A	1184-01-01	III. Rupen Adana'yı Haçlılardan geri aldı	kaynak yalnız yıl verir
 OLAYLAR_T5_1000A	1190-01-01	Tikrît Abbâsîler'e geçti	kaynak yalnız yıl verir
@@ -6314,11 +6328,11 @@ OLAYLAR_T5_1000B	1201-03-01	Kaloyan Varna'yı ele geçirdi	kaynak yalnız ay ver
 OLAYLAR_T5_1000B	1202-01-01	Nîşâbur kesin olarak Hârizmşahlara katıldı	kaynak yalnız yıl verir
 OLAYLAR_T5_1000B	1219-01-01	Mansûre kuruldu	kaynak yalnız yıl verir
 OLAYLAR_T5_1000B	1229-01-01	Resûlî Nûreddin Ömer Yemen'i idaresi altına aldı	kaynak yalnız yıl verir
-OLAYLAR_T5_1000B	1235-01-01	İznik İmparatoru Vatatzis Gelibolu'yu geri aldı	kaynak yalnız yıl verir
 OLAYLAR_T5_1000B	1246-01-01	Vatatzis Trakya'ya geçti: Edirne ve Selânik İznik İmparatorluğu'na katıldı	kaynak yalnız yıl verir
 OLAYLAR_T5_1000B	1253-04-01	Kudüs barışla Memlüklere bırakıldı	kaynak yalnız ay verir
 OLAYLAR_T5_1000B	1256-01-01	Kudüs yeniden Eyyûbîlere geçti	kaynak yalnız yıl verir
 OLAYLAR_T5_1000B	1260-03-01	Moğollar Dımaşk'ı aldı	kaynak yalnız ay verir
+OLAYLAR_T5_1000B	1261-07-25	İznik birlikleri İstanbul'a girdi — Bizans İmparatorluğu yeniden kuruldu	end of the Latin Empire”
 OLAYLAR_T5_1000B	1271-01-01	Charles d'Anjou Draç ve Kruya'yı aldı	kaynak yalnız yıl verir
 OLAYLAR_T5_1000B	1284-01-01	Sicilyalılar Cerbe adasını işgal etti	kaynak yalnız yıl verir
 OLAYLAR_T5_1000B	1318-01-01	Yanya yeniden Bizans İmparatorluğu'na katıldı	kaynak yalnız yıl verir

@@ -44,7 +44,7 @@ window.EKOKUMA_ONEM_BIZANS_1214 = [
 
 { id:"onem-biz-a-567-istemi-maniakh-ipek", tur:"tartisma",
   baslik:"Elçiyi İstemi mi, Sogd tüccarı mı gönderdi? Maniakh ve ipek yolu siyaseti",
-  olay:["0567-01-01|İstemi Yabgu Bizans'a elçi gönderdi"],
+  olay:["0567-01-01|İstemi Yabgu Bizans'a elçi heyeti gönderdi: Göktürk–Bizans ittifakı"],
   kisa:"Menandros'a göre fikir Sogd önderi Maniakh'tan çıktı: İran'da ipekleri yakılan Sogdlular Bizans'a döndü. Bunun ticaret mi, Göktürk intikamı mı olduğu tartışılır; tarih de 567/568 diye ayrışır.",
   metin:"Menandros Protektor'un parçalarına göre Sogd tüccarları İstemi'den İran'a ipek satmak için izin istedi; Maniakh önderliğindeki heyet (Toaçay'a göre 567) Hüsrev'e gitti. Hüsrev ipeği heyetin gözü önünde yaktırdı; sonraki heyette bazı Türk elçilerinin zehirlendiği anlatılır. Maniakh bu durumda İstemi'ye Roma ile dostluğun kârlı olacağını söyledi ve kendisi mektup, hediye ham ipek ve ittifak teklifiyle II. Justinos'a gönderildi (568-569). Neden sorusu açıktır: Toaçay'a göre Sogdlular ipek kârını, İstemi ise Sasanilerden öç almayı düşündü; Sinor Sasanilerin Sogdluları rakip tüccar saymasını, Findley Sogdluların doğrudan Bizans ticareti istemesini öne sürer. Maniakh'ın kimliği de oynaktır: Erdemir onu bir yerde “Eftalit önderi”, başka yerde Sogd önderi diye yazar. Madde günü 567, İran heyetinin yılıdır; Bizans heyeti 568-569'dur.",
   kesinlik:"tartismali",
