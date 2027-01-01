@@ -4548,3 +4548,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-349 (01.01.2027, HAVVA, harita gezisi): m-025935 (Pondişeri'nin Hollanda'ya geçişi): verideki 1693-09-06 günü teyit istiyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-350 (01.01.2027, HAVVA, harita gezisi): m-026257 (Danimarka Hindistanı, 1755): İngiliz boyası Sundarban'a yayılıyor; nokta eksiği yüzünden petek emilimi olabilir, ölçülmedi.
 - [ ] B-GEZI-HAVVA-3112-351 (01.01.2027, HAVVA, harita gezisi): m-010453 (Argun): Büst, Leşkergâh ile aynı zinciri mi izlemeli? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-352 (01.01.2027, HAVVA, harita gezisi): m-025596 (Olinda, 1630): madde 16 Şubat, m-012282 ve Recife verisi 2 Mart. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-353 (01.01.2027, HAVVA, harita gezisi): m-026409 (Río de la Plata Valiliği): 1776-01-01, m-013928 ise 1776-08-01. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-354 (01.01.2027, HAVVA, harita gezisi): m-026100 (Yeni Granada, 1723-1739): valilik bu arada kaldırılmıştı, harita sürdürüyor; ara dönemin sahibi kim? Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-355 (01.01.2027, HAVVA, harita gezisi): m-025620 (Arraial do Bom Jesus): kamera yeri Piauí'deki Bom Jesus'a eşleşiyor olabilir. Yerin konumu için dış kaynak denenmedi.
