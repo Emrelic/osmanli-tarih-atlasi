@@ -4400,26 +4400,26 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [ ] LAB-YER: `yer` alanı sitede «📍» satırında okura GÖRÜNÜR. Silinen kısa yer listeleri (22 madde) `yer`e yazıldı; 17-34 adlık dört Japonya listesi (m-008212, m-008254, m-012001, m-015902) yalnız `ic_not_d`de duruyor. Görünmeyen bir alan istenirse şemaya eklenmeli.
 
 ### Sayfası görülmeyen günler (3.-4. tur; TDV sitesi 403 veriyor: afganistan ve abdulaziz-b-suud bir kez denendi, ötekiler denenmedi; eski güne döndü, aday gün ve alıntı `ic_not_t`de)
-- [ ] LAB-GUN-10: m-017783 aday Temmuz 1925. TDV/suriye denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: BULUNAMADI, akademik metin okunmadı; yalnız Vikipedi ve popüler özet çıktı. · arandı 1.01.2027 (0101d): Temmuz 1925 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1925-07-01)
-- [ ] LAB-GUN-11: m-024063 aday Ağustos 1370. TDV/tekeogullari denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: BULUNAMADI, Amadi ve Strambaldi kronikleri okundu, gün vermiyor. · arandı 1.01.2027 (0101d): Ağustos 1370 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1370-08-01)
+- [x] LAB-GUN-10: (KAPANDI, BORC-0101D: Temmuz 1925 (yalnız ay biliniyor)) m-017783 aday Temmuz 1925. TDV/suriye denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: BULUNAMADI, akademik metin okunmadı; yalnız Vikipedi ve popüler özet çıktı. · arandı 1.01.2027 (0101d): Temmuz 1925 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1925-07-01)
+- [x] LAB-GUN-11: (KAPANDI, BORC-0101D: Ağustos 1370 (yalnız ay biliniyor)) m-024063 aday Ağustos 1370. TDV/tekeogullari denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: BULUNAMADI, Amadi ve Strambaldi kronikleri okundu, gün vermiyor. · arandı 1.01.2027 (0101d): Ağustos 1370 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1370-08-01)
 - [x] LAB-GUN-12: m-024294 aday Aralık 1402. TDV/izmir denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: KAPANDI, Aralık 1402 (de Vaivre 2010; TDV «İzmir»).
 - [x] LAB-GUN-13: m-027407 aday 15 Temmuz 1840. TDV/londra-antlasmasi denenmedi (site 403 veriyor). · OSMANLI-0101-2, 1.01.2027: KAPANDI, 15 Temmuz 1840 (Cognasso 1935, tek kaynak).
-- [ ] LAB-GUN-14: m-028887 aday 30 Nisan 1915. Toynbee, Survey 1925 I, s. 274, 287 denenmedi (m-943336 «okundu» der); TDV/asir--suudi-arabistan denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): 30 Nisan 1915 (hakemli makale); m-943336 ile mükerrer olabilir. (gün kırılmaya bağlı, taşınmadı: 1915-04-30)
-- [ ] LAB-GUN-15: m-029400 aday Kasım 1925. FRUS 1925 II belge 75: açılamadı (iki denemede yalnız cilt dizini geldi); Provence denenmedi. · arandı 1.01.2027 (0101d): Kasım 1925 (Provence). (gün kırılmaya bağlı, taşınmadı: 1925-11-01)
+- [x] LAB-GUN-14: (KAPANDI, BORC-0101D: 30 Nisan 1915) m-028887 aday 30 Nisan 1915. Toynbee, Survey 1925 I, s. 274, 287 denenmedi (m-943336 «okundu» der); TDV/asir--suudi-arabistan denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): 30 Nisan 1915 (hakemli makale); m-943336 ile mükerrer olabilir. (gün kırılmaya bağlı, taşınmadı: 1915-04-30)
+- [x] LAB-GUN-15: (KAPANDI, BORC-0101D: Kasım 1925 (yalnız ay biliniyor)) m-029400 aday Kasım 1925. FRUS 1925 II belge 75: açılamadı (iki denemede yalnız cilt dizini geldi); Provence denenmedi. · arandı 1.01.2027 (0101d): Kasım 1925 (Provence). (gün kırılmaya bağlı, taşınmadı: 1925-11-01)
 - [ ] LAB-GUN-16: m-031815 aday Eylül 1995. Oxford «Oslo» kaynağı denenmedi; TDV 1994 der, çelişki açık. · arandı 1.01.2027 (0101d): okunamadı (503): PA-X; 28.09.1995 adayı, TDV 1994 ile çelişiyor.
 - [x] LAB-GUN-17: (KAPANDI, BORC-0101D: Eylül 2000 (kayıttaki TDV alıntısı).) m-032018 aday Eylül 2000. TDV maddesi (kayıtta «TDV-ARF») denenmedi (site 403 veriyor).
 - [x] LAB-GUN-18: (KAPANDI, BORC-0101D: Temmuz 2003 (kayıttaki CRS alıntısı).) m-032092 aday Temmuz 2003. CRS raporu denenmedi (congress.gov RL33487'yi de vermedi).
 - [ ] LAB-GUN-19: m-032314 aday Mart 2025. CRS raporu RL33487 (congress.gov) açılamadı.
 - [x] LAB-GUN-20: (KAPANDI, BORC-0101D: Mart 2025 (kayıttaki CRS alıntısı).) m-032316 aday Mart 2025. CRS raporu denenmedi (congress.gov RL33487'yi de vermedi).
 - [x] LAB-GUN-21: (KAPANDI, BORC-0101D: Ekim 2025 (kayıttaki CRS alıntısı).) m-032318 aday Ekim 2025. CRS raporu denenmedi (congress.gov RL33487'yi de vermedi).
-- [ ] LAB-GUN-22: m-039671 aday Mayıs 1508. Baluken 2021, s. 55-56 denenmedi. · arandı 1.01.2027 (0101d): Mayıs 1508 (Baluken 2021, kayıttaki alıntı). (gün kırılmaya bağlı, taşınmadı: 1508-05-01)
+- [x] LAB-GUN-22: (KAPANDI, BORC-0101D: Mayıs 1508 (yalnız ay biliniyor)) m-039671 aday Mayıs 1508. Baluken 2021, s. 55-56 denenmedi. · arandı 1.01.2027 (0101d): Mayıs 1508 (Baluken 2021, kayıttaki alıntı). (gün kırılmaya bağlı, taşınmadı: 1508-05-01)
 - [x] LAB-GUN-23: m-013150 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1709-08-01 geri yazıldı.
 - [x] LAB-GUN-24: m-015191 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1834-01-09 geri yazıldı.
 - [x] LAB-GUN-25: m-015562 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1854-01-06 geri yazıldı.
 - [x] LAB-GUN-26: m-017182 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1917-12-19 geri yazıldı.
 - [ ] LAB-GUN-27: m-025763 aday Temmuz 1658 (21 ya da 31). TDV/baburluler denenmedi (site 403 veriyor), TDV/evrengzib denenmedi (site 403 veriyor).
 - [ ] LAB-GUN-28: m-028813 aday Ocak 1913. Jagou, RET 78 (2025) açılamadı.
-- [ ] LAB-GUN-29: m-039059 aday Aralık 1858. TDV/baburluler denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): Aralık 1858 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1858-12-01)
+- [x] LAB-GUN-29: (KAPANDI, BORC-0101D: Aralık 1858 (yalnız ay biliniyor)) m-039059 aday Aralık 1858. TDV/baburluler denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): Aralık 1858 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1858-12-01)
 - [x] LAB-GUN-30: m-200055 kapandı (31.12.2026): sayfa açıldı, gün görüldü, 1607-02-01 geri yazıldı.
 - [x] LAB-GUN-31: m-009005 aday Nisan 1396. TDV/nigbolu-savasi denenmedi (site 403 veriyor). · OSMANLI-0101-2, 1.01.2027: KAPANDI, Nisan 1396 (Delaville Le Roulx 1886; TDV alıntısı).
 - [x] LAB-GUN-32: m-016821 aday Mart 1912. TDV/senusi-ahmed-serif denenmedi (site 403 veriyor). · OSMANLI-0101-2, 1.01.2027: KAPANDI, Mart 1912 ay düzeyi; 12 Mart aday.
@@ -4427,14 +4427,14 @@ Araştırma ve çelişki satırları `motor-pencere-3012` dalındadır (f1729544
 - [x] LAB-GUN-34: m-017181 aday Nisan 1917. TDV/senusiyye denenmedi (site 403 veriyor). · OSMANLI-0101, 1.01.2027: KAPANDI, Nisan 1917 (Enciclopedia Italiana; TDV).
 - [x] LAB-GUN-35: m-017802 aday Şubat 1926. TDV/senusiyye denenmedi (site 403 veriyor); TDV/berka 1927 der. · OSMANLI-0101, 1.01.2027: KAPANDI, Şubat 1926 (Desio 1933; TDV «Senûsiyye»).
 - [ ] LAB-GUN-36: m-023934 aday Mayıs 1348. Bowsky makalesi açılamadı (eClass giriş istiyor); Agnolo di Tura kroniği açılamadı (sunucu cevap vermiyor).
-- [ ] LAB-GUN-37: m-039054 aday Aralık 1856. TDV/nasirüddin-sah denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): Aralık 1856 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1856-12-01)
-- [ ] LAB-GUN-38: m-039215 aday Temmuz 1920. TDV/suriye denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): 24 Temmuz 1920 (Thompson). (gün kırılmaya bağlı, taşınmadı: 1920-07-24)
+- [x] LAB-GUN-37: (KAPANDI, BORC-0101D: Aralık 1856 (yalnız ay biliniyor)) m-039054 aday Aralık 1856. TDV/nasirüddin-sah denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): Aralık 1856 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1856-12-01)
+- [x] LAB-GUN-38: (KAPANDI, BORC-0101D: 24 Temmuz 1920) m-039215 aday Temmuz 1920. TDV/suriye denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): 24 Temmuz 1920 (Thompson). (gün kırılmaya bağlı, taşınmadı: 1920-07-24)
 - [ ] LAB-GUN-39: m-011705 aday Temmuz 1581. TDV/kucum-han denenmedi (site 403 veriyor). · TDV bekliyor: TDV gerekiyor; tek aramada Babasan çarpışmasına akademik kaynak çıkmadı.
 - [ ] LAB-GUN-40: m-015830 aday Ocak 1865. TDV/yakub-beg denenmedi (site 403 veriyor). · TDV bekliyor: Kayıtta harfiyen cümle yok; aramada açılacak akademik sayfa çıkmadı (Kim Ho-dong okunmadı).
 - [ ] LAB-GUN-41: m-028024 aday Mart 1873. TDV/hive-hanligi denenmedi (site 403 veriyor). · TDV bekliyor: Kayıtta yalnız iki sözcüklük TDV parçası var; tam cümle için TDV gerekli. Morrison (Cambridge) kapalı.
 - [ ] LAB-GUN-42: m-028961 aday 19 Ocak 1918 (6 Ocak Jülyen). Riasanovsky & Steinberg 2010 ve Cambridge History of Russia III (m-039201'in dayanağı) denenmedi. · arandı 1.01.2027 (0101d): bulunan cümle kararnamenin yayım günü; kayıtta ve sayfada doğrulanmadı.
 - [ ] LAB-GUN-43: m-949804 aday Ağustos 1584; 6 günü kaynaksız. TDV/kucum-han denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): okunamadı (403): Shashkov; Sinodik 6 Ağustos, Skrynnikov 1585 diyor.
-- [ ] LAB-GUN-44: m-010453 aday 19 Mayıs 1507 (7 Muharrem 913). TDV/zunnun-argun denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): 19 Mayıs 1507 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1507-05-19)
+- [x] LAB-GUN-44: (KAPANDI, BORC-0101D: 19 Mayıs 1507) m-010453 aday 19 Mayıs 1507 (7 Muharrem 913). TDV/zunnun-argun denenmedi (site 403 veriyor). · arandı 1.01.2027 (0101d): 19 Mayıs 1507 (kayıttaki TDV alıntısı). (gün kırılmaya bağlı, taşınmadı: 1507-05-19)
 - [ ] LAB-GUN-45: m-029418 aday 10 Ocak 1926. TDV/abdulaziz-b-suud açılamadı (bir kez denendi, 403). ÇELİŞKİ: `t` 8 Ocak (dayanağı kayıtta yok) ↔ TDV 10 Ocak; Ç-LAB-3112-1, hakem bekliyor; site yalnız «Ocak 1926» gösterir. · OSMANLI-0101, 1.01.2027: QDL belgesi AÇILAMADI (403); Ç-LAB-3112-1 açık.
 - [ ] LAB-GUN-46: m-029256 aday 15 Mayıs 1921. MSU sayfası açıldı, 30 Nisan 1920 anayasasıdır, 1921'i vermez; Advantour açıldı («On 15 May 1921 in Khiva, the Second All Khorezm Kurultay was convened») ama gezi sitesidir, akademik dayanak değil.
 - [ ] LAB-GUN-47: m-030889 aday Ekim 1973. FRUS E-9/2 basın açıklaması açıldı: ambargoyu yalnız «1973–1974» diye tarihler, Ekim savaşın ayıdır.
@@ -5978,3 +5978,7 @@ Hüküm listesi: `denetim/DUZELTME-ITALYA-0101.tsv` · motor işleri: `denetim/M
 - [ ] B-BIRLESIK16-0101-JAPON1573 (1.01.2027, denenmedi): 1573-08-15 kırılması 25 Japon noktasında birden yazılı; m-011564 yalnız Kyoto'yu anar. Kyoto dışındaki 24 yer maddede adıyla geçmiyor ve kendi tanıkları yok: Hiraizumi, Aizu-Wakamatsu, Dazaifu, Edo, Funai, Gifu, Hakata, Hakodate, Himeji, Kagoşima, Kamakura, Kanazawa, Kumamoto, Matsumae, Nagazaki, Nara, Niigata, Odawara, Okayama, Osaka, Sakai, Sunpu, Tsuşima, Yamaguchi. Gün de teyitsiz (bkz. B-DUZELT-ASYA-METIN-0101-6).
 - [ ] B-BIRLESIK16-0101-HETUALA (1.01.2027): 2s açığı, Hetu Ala (Xinbin) 1616-02-17. Maddesi var (m-012148, ikizi m-025521), ama `kronoloji_cin.js` Değişmez 2 evreninde değil. Madde evrendeki bir dosyaya taşınmalı ya da evren genişletilmeli; yapılmadı.
 - [ ] B-BIRLESIK16-0101-SARDINYA1720 (1.01.2027, denenmedi): 2 Eylül 1720'de ada devri üç maddede: m-013306 («Avusturya'dan»), m-013308 («İspanya'dan … doğdu») ve unvan için m-013304. İlk ikisi aynı olay gibi; «İspanya'dan» ifadesi m-013306 ile çelişiyor. Birleştirme kararı verilmedi.
+
+## BORC-0101D — örtüsüz kırılma günleri (1.01.2027)
+- [ ] B-ORTU-0101D-1: Debârve 1562-01-01 (yerlesimler_h2_afrika, d.f) kronoloji maddesiz. Kayıt Satarov 2024 s.59-60 (Ocak 1562 Osmanlı dönüşü) diyor; tez bu turda okunmadı, madde yazılmadı. Okununca kronoloji_sinir'e ay hassasiyetli madde.
+- [ ] B-ORTU-0101D-2: Bâne 1585-04-19 (yerlesimler_kalite4, v.f) kronoloji maddesiz. Gün bir BOA hükmünün tarihi (Özcoşar-Açar 2024, DergiPark): tâbiliğin en erken tanığı, el değiştirme olayı değil; makale bu turda okunmadı (DergiPark kapalı). Okununca ya madde yazılmalı ya uç yeniden değerlendirilmeli.
