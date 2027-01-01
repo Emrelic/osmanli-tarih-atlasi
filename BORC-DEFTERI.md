@@ -4576,3 +4576,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-377 (01.01.2027, HAVVA, harita gezisi): m-026932 (Fizan, 1811): veri 1577'den beri Osmanlı, künye sultanlığı 1812'ye dek sürdürüyor; tâbilik mi, doğrudan idare mi? Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-378 (01.01.2027, HAVVA, harita gezisi): Fizan'ın Osmanlı'ya geçişi: 1551, 1574 ve 1577 maddeleri üç ayrı biçimde anlatıyor. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-379 (01.01.2027, HAVVA, harita gezisi): m-039570 (Oran, 1708): madde 1 Ocak, veri ve m-013142 20 Ocak. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-380 (01.01.2027, HAVVA, harita gezisi): m-015606 (Nepal): Kerong ve Kuti cümlesinin yönü ters olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-381 (01.01.2027, HAVVA, harita gezisi): m-028628 (Bhopal, 1901): Abdülhamid ve Reşad'la görüşme cümlesi maddenin kaynak alıntısında yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-382 (01.01.2027, HAVVA, harita gezisi): m-027690 (Gvalyar, 1858): Sindiya'nın dönüşü 19-20 Haziran olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-383 (01.01.2027, HAVVA, harita gezisi): m-028158 (Meysûr), m-027790 (Koç Bihar), m-028287 (Maldivler): İngiliz himayesi olabilir, künyelerde himaye etiketi yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-384 (01.01.2027, HAVVA, harita gezisi): Biçim şüphesi: m-027665 karesinde Keşmir'in içinde halka, m-027690'da Gvalyar'ın batısında ve m-028434'te Kolhapur'un güneydoğusunda (Badami) boyasız cep var. Nedeni ölçülmedi.
