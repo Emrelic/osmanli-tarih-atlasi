@@ -1,7 +1,7 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 1851,
+  "madde": 1852,
   "silinen": 799,
   "kunye": 77
  },
@@ -35,13 +35,17 @@
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "0395-01-17",
    "alanlar": [
+    "b",
     "d",
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
-   "d": "I. Theodosius 17 Ocak 395’te öldü; imparatorluk Arcadius (Doğu) ve Honorius (Batı) arasında kalıcı olarak ikiye bölündü. Mısır (Aegyptus) Doğu Roma idaresine girdi. Bu olayda ilgili yerleşimler: Asyut, Asvan, Süveyş, Reşîd (Rosetta), Demenhûr (Damanhur), Kafrüşşeyh, Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Ebûkîr, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Dâhile, Eski Kahire (Babilon Kalesi), Feremâ, Bubastis, Abydos (Ma'bad Abīdūs). Mısır'ın batısındaki Berka kentleri de (Bingazi, Merc, Beyzâ, Tobruk, Tulmeyse) Doğu payında kaldı.",
+   "eski_b": "Mısır (Aegyptus) Theodosius’un ölümüyle Doğu Roma (Arcadius) payına düştü",
+   "b": "Mısır, Theodosius'un ölümüyle Doğu Roma'nın (Arcadius) payına düştü",
+   "d": "I. Theodosius 17 Ocak 395’te öldü; imparatorluk Arcadius (Doğu) ve Honorius (Batı) arasında kalıcı olarak ikiye bölündü. Mısır (Aegyptus) Doğu Roma idaresine girdi.",
    "yer": "Asyut, Asvan, Süveyş, Reşîd (Rosetta), Demenhûr (Damanhur), Kafrüşşeyh, Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Ebûkîr, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Dâhile, Eski Kahire (Babilon Kalesi), Feremâ, Bubastis, Abydos (Ma'bad Abīdūs), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
   },
   {
@@ -61,13 +65,17 @@
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "0661-07-29",
    "alanlar": [
+    "b",
     "d",
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
-   "d": "Hz. Hasan'ın hilâfeti Muâviye'ye bıraktığı gün (25 Rebîülevvel 41 / 29 Temmuz 661) Mısır şehirleri Emevî Hilâfeti'ne geçti (TDV Mısır: Amr b. Âs 658'den beri Muâviye adına). Bu olayda ilgili yerleşimler: Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi). Mısır'a bağlı Berka kentleri de aynı idareye geçti: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
+   "eski_b": "Hz. Hasan hilâfeti Muâviye'ye bıraktı: Mısır Râşidîn'den Emevî hâkimiyetine geçti — Asyut ve öteki Mısır şehirleri",
+   "b": "Hz. Hasan hilâfeti Muâviye'ye bıraktı: Mısır Emevî hâkimiyetine geçti",
+   "d": "Hz. Hasan hilâfeti 29 Temmuz 661'de Muâviye'ye bıraktı ve Mısır Emevî Hilâfeti'ne geçti. Amr b. Âs 658'den beri Mısır'ı Muâviye adına tutuyordu. Haracı Mısır'ınkine katılan Berka'da da sürekli bir garnizon vardı.",
    "yer": "Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
   },
   {
@@ -88,13 +96,17 @@
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "0750-08-05",
    "alanlar": [
+    "b",
     "d",
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
-   "d": "II. Mervân 26 Zilhicce 132 / 5 Ağustos 750'de Mısır'da (Bûsîr) öldürüldü; Emevî devri sona erdi, Mısır Abbâsî hâkimiyetine girdi. Bu olayda ilgili yerleşimler: Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi). Mısır'a bağlı Berka kentleri de aynı idareye geçti: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
+   "eski_b": "II. Mervân Mısır'da öldürüldü: Mısır Emevîlerden Abbâsîlere geçti — Asyut ve öteki Mısır şehirleri",
+   "b": "II. Mervân Mısır'da öldürüldü: Mısır Emevîlerden Abbâsîlere geçti",
+   "d": "II. Mervân 26 Zilhicce 132 / 5 Ağustos 750'de Mısır'da (Bûsîr) öldürüldü; Emevî devri sona erdi, Mısır Abbâsî hâkimiyetine girdi.",
    "yer": "Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
   },
   {
@@ -106,9 +118,10 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
-   "d": "Ahmed b. Tolun vali vekili olarak Mısır'a girdi; Tolunoğulları'nın temelleri atıldı. Mısır'a bağlı Berka kentleri de onun idaresini izledi: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
+   "d": "Ahmed b. Tolun vali vekili olarak Mısır'a girdi; Tolunoğulları'nın temelleri atıldı. Batıdaki Berka bölgesi de, kimi zaman yalnız adına, Tolunoğullarına bağlandı.",
    "yer": "Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
   },
   {
@@ -116,13 +129,12 @@
    "dosya": "data/olaylar_ortacag_ortadogu.js",
    "t": "0905-01-11",
    "alanlar": [
-    "d",
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
-   "d": "Şeybân b. Ahmed teslim oldu, Abbâsî ordusu Fustat'a girdi; Tolunoğulları yıkıldı (Ocak 905). Mısır'a bağlı Berka kentleri de yeniden Abbâsî idaresine girdi: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse.",
    "yer": "Asyut, Asvan, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Feyyûm, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
   },
   {
@@ -202,13 +214,17 @@
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "1171-09-13",
    "alanlar": [
+    "b",
     "d",
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
-   "d": "Selâhaddîn-i Eyyûbî Fâtımî hilâfetini ortadan kaldırıp Mısır'da Abbâsîler adına hutbe okuttu (10 Muharrem 567 / 13 Eylül 1171); Mısır şehirleri Eyyûbî hâkimiyetine geçti. (Asvan ve Feyyûm'un 969 sonrası zinciri mevcut kayıtlarındadır.) Bu olayda ilgili yerleşimler: Asyut, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi). Batıda Berka kentleri de gevşek biçimde Mısır'a bağlandı: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye.",
+   "eski_b": "Selâhaddîn Fâtımî hilâfetini kaldırdı: Mısır şehirleri Eyyûbî hâkimiyetine geçti — Asyut ve öteki Mısır şehirleri",
+   "b": "Selâhaddîn Fâtımî hilâfetini kaldırdı: Mısır Eyyûbî hâkimiyetine geçti",
+   "d": "Selâhaddîn-i Eyyûbî Fâtımî hilâfetini ortadan kaldırıp Mısır'da Abbâsîler adına hutbe okuttu (10 Muharrem 567 / 13 Eylül 1171); Mısır Eyyûbî hâkimiyetine geçti. Batıdaki Berka bölgesi de, kimi zaman yalnız adına, Eyyûbîlere bağlandı.",
    "yer": "Asyut, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye"
   },
   {
@@ -216,13 +232,17 @@
    "dosya": "data/kronoloji_sinir_antik_roma.js",
    "t": "1250-04-30",
    "alanlar": [
+    "b",
     "d",
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
-   "d": "Turan Şah 30 Nisan 1250'de öldürüldü; Eyyûbîlerin Mısır'daki devri sona erdi, Bahrî Memlûk Devleti kuruldu (648/1250). Bu olayda ilgili yerleşimler: Asyut, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi). Batıda Berka kentleri de gevşek bağlılıkla Memlüklere geçti: Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye.",
+   "eski_b": "Turan Şah öldürüldü: Mısır şehirleri Eyyûbîlerden Bahrî Memlûklere geçti — Asyut ve öteki Mısır şehirleri",
+   "b": "Turan Şah öldürüldü: Mısır Eyyûbîlerden Bahrî Memlûklere geçti",
+   "d": "Turan Şah 30 Nisan 1250'de öldürüldü; Eyyûbîlerin Mısır'daki devri sona erdi, Bahrî Memlûk Devleti kuruldu (648/1250). Batıdaki Berka bölgesi de, kimi zaman yalnız adına, Memlûklere bağlandı.",
    "yer": "Asyut, Demenhûr (Damanhur), Benhâ (Kalyûbiye), Bilbîs (Şarkiye), Fâkûs, Atfîh, Behnesâ, Ahmîm, Kına, Uksur (Luksor), Esna, Edfû, Kûm Ombo, Eski Kahire (Babilon Kalesi), Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye"
   },
   {
@@ -2358,13 +2378,15 @@
    "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
    "t": "1507-05-19",
    "alanlar": [
-    "gun"
+    "gun",
+    "yer"
    ],
    "dal": [
     "BORC-0101D"
    ],
    "eski_t": "1507-05-01",
-   "gun": "19 Mayıs 1507"
+   "gun": "19 Mayıs 1507",
+   "yer": "Eski Kandehar (Şehr-i Köhne), Khan Neshin, Amanzi, Lashkar-Gah, Spin Boldak, Kalât (Zâbul), Tarin Kowt"
   },
   {
    "kimlik": "m-010504",
@@ -2450,9 +2472,10 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
-   "d": "21 Rebîülevvel 923'te (13 Nisan 1517) Tomanbay, yakalanışından yalnızca on dört gün sonra Kahire'de Bâbüzüveyle kapısında asılarak idam edildi. Bu infazla birlikte 1382'den beri süren Burcî Memlük Sultanlığı sona erdi; Mısır, Suriye ve Hicaz Osmanlı hakimiyetine girdi ve halifeliğin sembolik merkezi Kahire'den İstanbul'a taşındı. Memlüklere gevşek biçimde bağlı Berka kentlerinin (Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye, Derne, Ayn el-Ğazâle (Bomba)) Osmanlı'ya ne zaman bağlandıkları kesin değil.",
+   "d": "21 Rebîülevvel 923'te (13 Nisan 1517) Tomanbay, yakalanışından yalnızca on dört gün sonra Kahire'de Bâbüzüveyle kapısında asılarak idam edildi. Bu infazla birlikte 1382'den beri süren Burcî Memlük Sultanlığı sona erdi; Mısır, Suriye ve Hicaz Osmanlı hakimiyetine girdi ve halifeliğin sembolik merkezi Kahire'den İstanbul'a taşındı. Batıdaki Berka bölgesi Memlüklere, kimi zaman yalnız adına, bağlı kalmıştı.",
    "yer": "Sevâkin, Halâib, Akīk, Tokar, Sinkat, Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye, Derne, Ayn el-Ğazâle (Bomba)"
   },
   {
@@ -3285,15 +3308,19 @@
    "dosya": "data/kronoloji_sinir_benelux.js",
    "t": "1581-07-26",
    "alanlar": [
+    "b",
     "d",
     "yer"
    ],
    "dal": [
     "POSTIT3-0101",
     "BATI2-0101",
+    "METIN-B-0101",
     "LAB3-0101"
    ],
-   "d": "26 Temmuz 1581'de Genel Meclis, II. Felipe'nin hükümdarlığını tanımadığını ilan etti. Holland eyaletindeki Leiden ve Delft ile Gelderland'daki Arnhem bu kararla İspanya kralının yönetiminden çıkıp Birleşik Eyaletler'e katıldı. Güneyde isyancıların elindeki Tournai, Ypres ve Nieuwpoort da bu sırada Birleşik Eyaletler'in yanındaydı.",
+   "eski_b": "Vazgeçme Yasası: Leiden, Delft ve Arnhem Birleşik Eyaletler'e geçti",
+   "b": "Vazgeçme Yasası: Birleşik Eyaletler II. Felipe'nin hükümdarlığını tanımadı",
+   "d": "26 Temmuz 1581'de Genel Meclis, II. Felipe'nin hükümdarlığını tanımadığını ilan etti; Birleşik Eyaletler İspanya kralının yönetiminden çıktı. Güneyde isyancıların elindeki Tournai, Ypres ve Nieuwpoort da bu sırada Birleşik Eyaletler'in yanındaydı.",
    "yer": "Leiden, Delft, Arnhem, Lahey (Den Haag), Tournai, Ypres, Nieuwpoort"
   },
   {
@@ -17340,11 +17367,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Tientsin'i aldı",
-   "d": "Temmuz 1937'de Pekin çevresinde büyüyen çatışmalar Tientsin'e sıçradı ve şehir bombalandı. Ağustos başında liman Japon ordusunun elindeydi.",
+   "d": "Tientsin Temmuz 1937'de bombalandı. Ağustos başında şehir Japon ordusunun elindeydi.",
    "gun": "Ağustos 1937 başı",
    "yer": "Tiencin (Tianjin)"
   },
@@ -17359,11 +17387,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Datong'u aldı",
-   "d": "Japon ordusu İç Moğolistan'dan Shanxi'ye yöneldi ve 13 Eylül 1937'de Datong'a girdi. Ertesi gün kentte Japonlara bağlı bir yerel komite kuruldu.",
+   "d": "Japon ordusu Pekin-Suiyuan demiryolu boyunca ilerleyerek 13 Eylül 1937'de Datong'a girdi. Ertesi gün Shanxi'nin kuzeyi için yerel bir komite kuruldu.",
    "gun": "13 Eylül 1937",
    "yer": "Datong"
   },
@@ -17397,11 +17426,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Baotou'ya ulaştı",
-   "d": "Pekin-Suiyuan demiryolunu izleyen Japon kuvveti hattın sonundaki Baotou'yu 17 Ekim 1937'de aldı. Hohhot da aynı ilerleyişte Japon denetimine girdi.",
+   "d": "Japon ordusu 17 Ekim 1937'de Baotou'yu aldı.",
    "gun": "17 Ekim 1937",
    "yer": "Baotou, Hohhot (Kuku-hoto)"
   },
@@ -17416,11 +17446,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Taiyuan'ı aldı",
-   "d": "Shanxi'nin merkezi Taiyuan 9 Kasım 1937'de Japonların eline geçti. Hankou demiryolundaki kol Handan yönünden Henan'a girdi ve 5 Kasım'da Anyang'ı aldı.",
+   "d": "Shanxi'nin merkezi Taiyuan 9 Kasım 1937'de Japonların eline geçti. Pekin-Hankou demiryolu boyunca ilerleyen kol Henan'a girmiş ve 5 Kasım'da Anyang'ı almıştı.",
    "gun": "9 Kasım 1937",
    "yer": "Taiyuan, Anyang, Handan"
   },
@@ -17435,11 +17466,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Shandong'un içlerine yayıldı",
-   "d": "Japonlar 5 Ocak 1938'de Yanzhou'yu aldı; Konfüçyüs'ün şehri Qufu da ellerine geçti. Japon kolları 19 Ocak'ta Shandong demiryolunda birleşince Jiaozhou ve Gaomi çevresi de denetime girdi.",
+   "d": "Japonlar 5 Ocak 1938'de Yanzhou'yu aldı. Jinan'dan ve Qingdao'dan ilerleyen kollar 19 Ocak'ta Shandong demiryolunda birleşti.",
    "gun": "5 Ocak 1938",
    "yer": "Qufu, Jiaozhou (Kiaochow), Gaomi"
   },
@@ -17473,11 +17505,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Kaifeng ve Anqing'i aldı",
-   "d": "Xuzhou'nun düşmesinden sonra batıya yönelen Japonlar 6 Haziran 1938'de Kaifeng'i aldı. Yangtze boyunca ilerleyen ayrı bir kuvvet 12 Haziran'da Anqing'e girdi ve Hankou yolunu açtı.",
+   "d": "Xuzhou'nun düşmesinden sonra batıya yönelen Japonlar 6 Haziran 1938'de Kaifeng'i aldı. Yangtze boyunca ilerleyen deniz birlikleri 12 Haziran'da Anqing'i ele geçirdi.",
    "gun": "6 Haziran 1938",
    "yer": "Kaifeng, Anqing"
   },
@@ -17511,11 +17544,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Wuhan düştü: Japonlar Wuchang'a girdi",
-   "d": "Yangtze üzerindeki Wuhan şehirleri Ekim 1938 sonunda düştü; Japonlar 26 Ekim sabahı Wuchang'a girdi. Demiryolu üzerindeki Xinyang 12 Ekim'de alınmıştı; Huangzhou çevresi de aynı harekâtta Japon denetimine geçti.",
+   "d": "Yangtze üzerindeki Wuhan şehirleri Ekim 1938 sonunda düştü; Japonlar 26 Ekim sabahı Wuchang'a girdi. Demiryolu üzerindeki Xinyang 12 Ekim'de alınmış, deniz birlikleri 20 Ekim'de Huangzhou yakınına ulaşmıştı.",
    "gun": "26 Ekim 1938",
    "yer": "Wuchang (Wuhan), Xinyang, Huangzhou (Zhu)"
   },
@@ -17587,11 +17621,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Fuzhou'dan çekildi",
-   "d": "Japon birlikleri 3 Eylül 1941'de Fuzhou'yu boşalttı; şehir yeniden Çin yönetimine geçti.",
+   "d": "Japon birlikleri 3 Eylül 1941'de Fuzhou'yu boşalttı.",
    "gun": "3 Eylül 1941",
    "yer": "Fuzhou"
   },
@@ -17606,11 +17641,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Wenzhou'ya girdi",
-   "d": "Zhejiang harekâtında güneye inen Japonlar 11 Temmuz 1942'de Wenzhou limanını aldı. Çin kuvvetleri 15 Ağustos'ta şehri geri aldı.",
+   "d": "Zhejiang'ın güneydoğusunda ilerleyen Japonlar 11 Temmuz 1942'de Wenzhou limanını aldı. Çin kuvvetleri 15 Ağustos'ta şehri geri aldı.",
    "gun": "11 Temmuz 1942",
    "yer": "Wenzhou"
   },
@@ -17625,11 +17661,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Çin kuvvetleri Wenzhou'yu geri aldı",
-   "d": "Zhejiang harekâtının sonunda Japonlar kıyıdan çekildi; Wenzhou 15 Ağustos 1942'de yeniden Çin'in eline geçti.",
+   "d": "Karşı taarruza geçen Çin birlikleri 15 Ağustos 1942'de Wenzhou'yu geri aldı.",
    "gun": "15 Ağustos 1942",
    "yer": "Wenzhou"
   },
@@ -17644,11 +17681,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Zhengzhou'yu aldı",
-   "d": "Ichi-Go harekâtı Nisan 1944'te Henan'da başladı. Japonlar Pekin-Hankou demiryolunun kavşağı Zhengzhou'yu 22 Nisan'da aldı.",
+   "d": "Japonlar Nisan 1944'te Henan'da taarruza geçti ve 22 Nisan'da Zhengzhou'yu aldı.",
    "gun": "22 Nisan 1944",
    "yer": "Zhengzhou"
   },
@@ -17663,11 +17701,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Changsha'yı aldı",
-   "d": "Daha önceki saldırılarda düşmeyen Changsha, Ichi-Go harekâtının ikinci evresinde 18 Haziran 1944'te Japonların eline geçti.",
+   "d": "Daha önceki saldırılarda düşmeyen Changsha 18 Haziran 1944'te Japonların eline geçti; Çin birlikleri şehri boşaltmıştı.",
    "gun": "18 Haziran 1944",
    "yer": "Changsha"
   },
@@ -17682,11 +17721,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Hengyang kuşatmanın ardından düştü",
-   "d": "Hengyang'daki Çin garnizonu haftalarca direndi; şehir ve hava üssü 8 Ağustos 1944'te Japonların eline geçti.",
+   "d": "Hengyang'daki Çin garnizonu haftalarca direndi; şehir 8 Ağustos 1944'te Japonların eline geçti.",
    "gun": "8 Ağustos 1944",
    "yer": "Hengyang (Hengzhou)"
   },
@@ -17720,11 +17760,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Çin kuvvetleri Nanning'i geri aldı",
-   "d": "Japonlar Çinhindi'ne giden kara yolunu bırakıp kuzeye çekilirken Çin birlikleri 26 Mayıs 1945'te Nanning'i geri aldı.",
+   "d": "Japonlar Çinhindi'ne giden kara yolunu bırakırken Çin birlikleri 26 Mayıs 1945'te Nanning'i geri aldı.",
    "gun": "26 Mayıs 1945",
    "yer": "Nanning"
   },
@@ -17758,11 +17799,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Çin'deki Japon orduları bölge bölge teslim oldu",
-   "d": "Nanking'deki genel teslimden sonra Japon orduları bulundukları bölgelerde ayrı törenlerle silah bıraktı: 4 Eylül 1945'te Zhejiang ve Amoy bölgesi, 13 Eylül'de Taiyuan ve Datong çevresi, 14'ünde Nanchang ve Jiujiang, 15'inde Changsha ve Hengyang, 16'sında Kanton, 18'inde Wuchang ve Huangzhou, 20'sinde Xinyang çevresi, 22'sinde Zhengzhou, Kaifeng ve Anyang, 24'ünde Xuzhou, Haizhou ve Anqing bölgesi, 28'inde Swatow, Chaozhou, Hohhot ve Baotou, 10 Ekim'de Tientsin, Baoding, Zhengding ve Handan.",
+   "d": "Nanking'deki genel teslimden sonra Japon orduları bulundukları bölgelerde ayrı törenlerle silah bıraktı: 4 Eylül 1945'te Zhejiang ve Amoy, 13 Eylül'de Shanxi (Taiyuan), 14'ünde Nanchang ve Jiujiang, 15'inde Changsha ve Hengyang, 16'sında Kanton, 18'inde Wuhan, 20'sinde Yancheng ve Xiangyang yöresi, 22'sinde Zhengzhou ve Kaifeng, 24'ünde Xuzhou, Haizhou ve Anqing, 28'inde Swatow ve Chaozhou yöresi ile Hohhot, 10 Ekim'de Tientsin ve Baoding.",
    "gun": "16 Eylül 1945",
    "yer": "Kanton (Guangzhou), Amoy (Xiamen), Taiyuan, Datong, Nanchang, Jiujiang, Changsha, Hengyang (Hengzhou), Wuchang (Wuhan), Huangzhou (Zhu), Xinyang, Zhengzhou, Kaifeng, Anyang, Xuzhou, Xuzhou (Pengcheng), Haizhou (Lianyungang), Anqing, Swatow (Shantou), Chaozhou, Hohhot (Kuku-hoto), Baotou, Tiencin (Tianjin), Baoding, Zhengding, Handan"
   },
@@ -17777,11 +17819,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
-   "b": "Jiaozhou ve Gaomi Japon işgalinden çıktı",
-   "d": "Qingdao'daki Japon kuvvetinin 25 Ekim 1945'te teslim olmasıyla limanın gerisindeki Jiaozhou ve Gaomi'de de Japon işgali sona erdi.",
+   "b": "Qingdao'daki Japon kuvveti teslim oldu",
+   "d": "Qingdao'daki Japon kuvveti 25 Ekim 1945'te teslim oldu.",
    "gun": "25 Ekim 1945",
    "yer": "Jiaozhou (Kiaochow), Gaomi"
   },
@@ -17796,11 +17839,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
-   "b": "Qufu'da Japon işgali sona erdi",
-   "d": "Shandong'daki Japon ordusunun 27 Aralık 1945'te Jinan'da teslim olmasıyla Qufu çevresindeki işgal de sona erdi.",
+   "b": "Shandong'daki Japon ordusu Jinan'da teslim oldu",
+   "d": "Shandong'daki Japon ordusu 27 Aralık 1945'te Jinan'da teslim oldu.",
    "gun": "27 Aralık 1945",
    "yer": "Qufu"
   },
@@ -17834,11 +17878,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Moulmein'i aldı",
-   "d": "Japonlar Moei vadisi üzerinden Kawkareik'i geçip 31 Ocak 1942'de Moulmein'e girdi. Salween nehrini aşarak şubat ortasında Thaton'u da aldılar.",
+   "d": "Japonlar Kawkareik'i geçti; İngiliz garnizonu 31 Ocak 1942'de Moulmein'den çekildi. Japonlar şubat ortasında Thaton'u da aldı.",
    "gun": "31 Ocak 1942",
    "yer": "Moulmein (Mawlamyine), Thaton, Moei vadisi batısı (bölge)"
   },
@@ -17853,11 +17898,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Orta Burma'ya ilerledi",
-   "d": "Pegu 7 Mart 1942'de, Rangun ertesi gün düştü; Arakan kıyısındaki Sandoway'in Rangun'la bağı koptu. Kuzeye yönelen Japonlar 30 Mart'ta Toungoo'yu, 2 Nisan'da Prome'yi, 20 Nisan'da Pyinmana'yı aldı; Loikaw ve Salween'in batısı da aynı günlerde elden çıktı.",
+   "d": "İngilizler 7 Mart 1942'de Rangun'u boşalttı, Pegu'daki birlik de çekilme emri aldı. Kuzeye yönelen Japonların önünde 30 Mart'ta Toungoo, 2 Nisan'da Prome, 20 Nisan'da Pyinmana bırakıldı. Loikaw'ın güneyindeki Çin tümeni de nisan ortasında dağıldı.",
    "gun": "30 Mart 1942",
    "yer": "Toungoo, Prome (Pyay), Pegu (Bago), Pyinmana, Loikaw, Salween batısı (bölge), Sandoway (Thandwe)"
   },
@@ -17872,11 +17918,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Japonlar Mandalay'ı ve Kuzey Burma'yı aldı",
-   "d": "Japonlar 19 Nisan 1942'de Yenangyaung petrol sahasını, 29 Nisan'da Burma Yolu'nun başındaki Lashio'yu aldı. İngilizler ve Çinliler 1 Mayıs'ta Mandalay'ı boşalttı, şehir aynı gün Japonların eline geçti. Meiktila, Ava, Pagan ve Pakokku çevresi bu günlerde, Bhamo 3 Mayıs'ta alındı; mayıs başında Shwebo, Katha, Namkham ve Mrauk U çevresi de işgal edildi. Myitkyina 8 Mayıs'ta, Kengtung 28 Mayıs'ta alındı; Çin'e giden kara yolu kapandı.",
+   "d": "Japonlar 19 Nisan 1942'de Yenangyaung petrol sahasına yerleşti; 29 Nisan'da Burma Yolu'nun başındaki Lashio'yu aldı ve Çin'e giden kara yolu kapandı. Müttefikler nisan sonunda Meiktila hattından İravadi'nin kuzeyine çekildi, 1 Mayıs'ta Mandalay'ı boşalttı. Bhamo 3 Mayıs'ta, Myitkyina 8 Mayıs'ta, Kengtung 28 Mayıs'ta alındı; Arakan kıyısındaki Akyab 4 Mayıs'ta boşaltıldı.",
    "gun": "1 Mayıs 1942",
    "yer": "Mandalay, Ava (İnwa), Lashio (Kuzey Hsenwi), Yenangyaung, Meiktila, Pagan, Pakokku, Shwebo, Bhamo, Katha, Namkham, Mrauk U (Arakan), Myitkyina, Kengtung"
   },
@@ -17891,11 +17938,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Müttefikler Myitkyina'yı aldı",
-   "d": "Çin ve ABD birlikleri aylar süren kuşatmadan sonra 3 Ağustos 1944'te Myitkyina'yı aldı. Şehrin hava alanı Çin'e giden ikmal yolunu kısalttı.",
+   "d": "Çin ve ABD birlikleri aylar süren çarpışmalardan sonra 3 Ağustos 1944'te Myitkyina'yı aldı. Bu zafer, Pasifik harekâtının Çin'deki üslerden desteklenmesini kolaylaştırdı.",
    "gun": "3 Ağustos 1944",
    "yer": "Myitkyina"
   },
@@ -17929,11 +17977,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
-   "b": "Kuzey Burma ve Arakan kurtarıldı",
-   "d": "Hint ve İngiliz birlikleri 10 Ocak 1945'te Shwebo'yu temizledi; Çin birlikleri 15 Ocak'ta Namkham'ı aldı ve Burma Yolu'nu açtı. Batı Afrika tümeni 25 Ocak'ta eski Arakan başkenti Mrauk U'ya (Myohaung) girdi.",
+   "b": "Müttefikler Shwebo, Namkham ve Myohaung'u aldı",
+   "d": "İngiliz ve Hint birlikleri 10 Ocak 1945'te Shwebo'yu, Çin birlikleri 15 Ocak'ta Namkham'ı aldı. Batı Afrika tümeni 25 Ocak'ta Arakan'daki Mrauk U'ya (Myohaung) girdi. Çin kuvvetleri 27 Ocak'ta Burma Yolu'nda birleşti ve Çin'e giden kara yolu açıldı.",
    "gun": "15 Ocak 1945",
    "yer": "Namkham, Shwebo, Mrauk U (Arakan)"
   },
@@ -17948,11 +17997,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Hint tümeni Meiktila'yı aldı",
-   "d": "14. Ordu şubat ortasında Pagan ve Pakokku çevresinde İravadi'yi geçti, 4 Mart 1945'te Japon ikmal merkezi Meiktila'yı aldı. Çin birlikleri 7 Mart'ta Lashio'ya girdi.",
+   "d": "Hint birlikleri şubat ortasında Pagan ve Pakokku'yu aldı. Meiktila'nın alınışı 4 Mart 1945'te büyük ölçüde tamamlandı. Çin birlikleri 7 Mart'ta Lashio'ya girdi.",
    "gun": "4 Mart 1945",
    "yer": "Meiktila, Pagan, Pakokku, Lashio (Kuzey Hsenwi)"
   },
@@ -17967,11 +18017,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Müttefikler Mandalay'ı geri aldı",
-   "d": "İngiliz 2. Tümeni 17 Mart 1945'te Ava kalesini aldı; Japonlar 20 Mart'ta Mandalay'daki Dufferin Kalesi'ni bıraktı.",
+   "d": "İngiliz 2. Tümeni 17 Mart 1945'te Ava kalesini aldı. 20 Mart'ta Mandalay'daki Dufferin Kalesi'ne girildi; Japonlar kaleden çekilmişti ve ertesi gün şehirdeki direniş sona erdi.",
    "gun": "20 Mart 1945",
    "yer": "Mandalay, Ava (İnwa)"
   },
@@ -17986,11 +18037,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Müttefikler Rangun'a girdi",
-   "d": "Muson başlamadan güneye inen 14. Ordu 21 Nisan'da Pyinmana'yı, 22 Nisan'da Toungoo ve Yenangyaung'u, 2 Mayıs'ta Pegu ve Prome'yi aldı. Denizden çıkan 26. Hint Tümeni 3 Mayıs 1945'te Japonların bıraktığı Rangun'a girdi; Arakan kıyısındaki Sandoway de mayıs başında temizlendi.",
+   "d": "Güneye inen 14. Ordu 21 Nisan'da Pyinmana'ya ulaştı, 22 Nisan'da Toungoo'ya vardı ve Yenangyaung'u aldı, 2 Mayıs'ta Pegu ve Prome'yi ele geçirdi. Denizden çıkan 26. Hint Tümeni 3 Mayıs 1945'te Rangun'a girdi. Batı Afrika tümeni 9 Mayıs'ta Arakan kıyısındaki Sandoway'e ulaştı.",
    "gun": "3 Mayıs 1945",
    "yer": "Rangun (Yangon), Pegu (Bago), Prome (Pyay), Toungoo, Pyinmana, Yenangyaung, Sandoway (Thandwe)"
   },
@@ -18005,11 +18057,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Burma'nın güneyi ve doğusu Japon işgalinden çıktı",
-   "d": "Savaşın sonuna dek Japonların elinde kalan Moulmein, Thaton, Tavoy, Mergui, Loikaw, Kengtung, Moei vadisinin ve Salween'in batısı, Japonya'nın 2 Eylül 1945'teki genel teslimiyle İngiliz yönetimine döndü.",
+   "d": "Savaşın sonunda Burma'nın güneyinde ve doğusunda kalan Japon kuvvetlerinin işgali, Japonya'nın 2 Eylül 1945'teki teslimiyle sona erdi.",
    "gun": "2 Eylül 1945",
    "yer": "Moulmein (Mawlamyine), Tavoy (Dawei), Mergui (Myeik), Thaton, Loikaw, Kengtung, Moei vadisi batısı (bölge), Salween batısı (bölge)"
   },
@@ -18024,11 +18077,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "İngiliz ve Sovyet birlikleri İran şehirlerine girdi",
-   "d": "25 Ağustos 1941'de başlayan harekâtta Sovyet birlikleri 26 Ağustos'ta Tebriz'e, ertesi gün Urmiye'ye girdi. İran'ın ateşkesinden sonra İngilizler 30 Ağustos'ta Ahvaz'ı, Kirmanşah'ı ve Hemedan'ı işgal etti.",
+   "d": "25 Ağustos 1941'de başlayan harekâtta Sovyet birlikleri 26 Ağustos'ta Tebriz'e, ertesi gün Urmiye'ye girdi. Çatışmalar durunca İngilizler 30 Ağustos'ta Ahvaz'ı ve Kirmanşah'ı işgal etti, aynı gün Hemedan'a ilerledi.",
    "gun": "30 Ağustos 1941",
    "yer": "Ahvaz, Kirmanşah, Hemedan, Tebriz, Urmiye"
   },
@@ -18043,11 +18097,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Çekoslovak Lejyonu Çelyabinsk'i ele geçirdi",
-   "d": "Trans-Sibirya hattındaki Çekoslovak Lejyonu silahsızlandırılmaya direndi ve 27 Mayıs 1918'de Çelyabinsk'i ele geçirdi; 2 Haziran'a kadar Zlatoust'a ulaştı. Bölge Sovyet yönetiminden çıktı ve Omsk'ta kurulan yönetime bağlandı.",
+   "d": "Trans-Sibirya hattındaki Çekoslovak Lejyonu silahsızlandırılmaya direndi ve 27 Mayıs 1918'de Çelyabinsk'i ele geçirdi; 2 Haziran'a kadar Zlatoust'a ulaştı. Bölge Sovyet yönetiminden çıktı.",
    "gun": "27 Mayıs 1918",
    "yer": "Çelyabinsk, Zlatoust"
   },
@@ -18062,13 +18117,14 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
-   "b": "Altay ve Yukarı Yenisey'de Sovyet yönetimi düştü",
-   "d": "Haziran 1918'de Barnaul ve Krasnoyarsk'ta Sovyet yönetimi sona erince Zmeinogorsk ve Minusinsk yöreleri Omsk'taki geçici yönetime geçti. Temmuzda İrkutsk'un alınmasıyla İlimsk çevresi de onları izledi.",
+   "b": "Krasnoyarsk ve İrkutsk'ta Sovyet yönetimi düştü",
+   "d": "Çekoslovak Lejyonu ile Beyaz birlikler Haziran 1918'de Krasnoyarsk'ı, temmuzda İrkutsk'u aldı. Orta Sibirya'da Sovyet yönetimi sona erdi.",
    "gun": "18 Haziran 1918",
-   "yer": "Minusinsk, Zmeinogorsk, İlimsk (Ilimskiy ostrog)"
+   "yer": "Minusinsk, Zmeinogorsk, İlimsk (Ilimskiy ostrog), Barnaul"
   },
   {
    "kimlik": "m-385240",
@@ -18100,11 +18156,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
-   "b": "Ural ve Sibirya şehirleri Kolçak yönetimine geçti",
-   "d": "18 Kasım 1918 Omsk darbesiyle Direktuvar'ın yerini Amiral Kolçak aldı. Yekaterinburg, Ufa, Zmeinogorsk, Minusinsk ve İlimsk gibi Direktuvar'a bağlı şehirler onun yönetimine girdi.",
+   "b": "Ural ve Sibirya Kolçak yönetimine geçti",
+   "d": "18 Kasım 1918'de Omsk'ta beş kişilik Direktuvar devrildi ve Amiral Kolçak bütün yetkiyi üstlendi. Direktuvar'a bağlı Ural ve Sibirya toprakları onun yönetimine geçti.",
    "gun": "18 Kasım 1918",
    "yer": "Yekaterinburg, Zmeinogorsk, Minusinsk, İlimsk (Ilimskiy ostrog), Ufa"
   },
@@ -18176,11 +18233,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Kızıl Ordu Perm ve Yekaterinburg'u aldı",
-   "d": "Kolçak'ın ordusu 3 Temmuz 1919'da Perm'i yitirdi. Kızıl birlikler Ural'ı aşarak 17 Temmuz'da Yekaterinburg'a girdi.",
+   "d": "Kolçak'ın ordusu 3 Temmuz 1919'da Perm'i yitirdi. Kızıl birlikler 17 Temmuz'da Yekaterinburg'a girdi.",
    "gun": "17 Temmuz 1919",
    "yer": "Yekaterinburg, Perm"
   },
@@ -18252,11 +18310,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "İspanyol birlikleri Veracruz'u işgal etti",
-   "d": "Londra Sözleşmesi'ne dayanan ortak müdahalenin ilk kuvveti olarak İspanyollar 17 Aralık 1861'de Veracruz'a çıktı ve Cempoala çevresini de denetledi.",
+   "d": "Londra Sözleşmesi'ne dayanan ortak müdahalenin ilk kuvveti olarak İspanyollar 17 Aralık 1861'de Veracruz'u işgal etti.",
    "gun": "17 Aralık 1861",
    "yer": "Veracruz (Villa Rica de la Vera Cruz), Cempoala (Zempoala)"
   },
@@ -18271,11 +18330,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "İspanyollar çekildi, Veracruz Fransızlara kaldı",
-   "d": "Müttefikler Fransa'nın amaçları konusunda anlaşamayınca İngiltere ve İspanya çekildi. Son İspanyol birlikleri 24 Nisan 1862'de ayrıldı; Veracruz ve Cempoala çevresi Fransız ordusunun elinde kaldı.",
+   "d": "Müttefikler Fransa'nın amaçları konusunda anlaşamayınca İngiltere ve İspanya çekildi. Son İspanyol birlikleri 24 Nisan 1862'de ayrıldı; Veracruz Fransız ordusunun elinde kaldı.",
    "gun": "24 Nisan 1862",
    "yer": "Veracruz (Villa Rica de la Vera Cruz), Cempoala (Zempoala)"
   },
@@ -18290,11 +18350,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
-   "b": "Fransızlar Morelia'yı ve Michoacán'ı işgal etti",
-   "d": "Fransız ve müttefik Meksika birlikleri 30 Kasım 1863'te Morelia'ya direnişsiz girdi. Pátzcuaro gölü çevresindeki Pátzcuaro, Tzintzuntzan ve Ihuatzio da işgal bölgesine katıldı.",
+   "b": "Fransızlar Morelia'yı aldı",
+   "d": "Fransız ve müttefik Meksika birlikleri 30 Kasım 1863'te Morelia'ya direnişsiz girdi.",
    "gun": "30 Kasım 1863",
    "yer": "Pátzcuaro, Tzintzuntzan, Ihuatzio"
   },
@@ -18328,11 +18389,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Campeche teslim oldu, Yucatán imparatorluğa katıldı",
-   "d": "Juárez'i destekleyen Campeche, Mérida'dan gelen kuvvetlerin ve Fransız gemilerinin baskısıyla 22 Ocak 1864'te teslim oldu. Maní, Sotuta ve Chichén Itzá yöresiyle birlikte bütün Yucatán imparatorluğu tanıdı.",
+   "d": "Juárez'i destekleyen Campeche, Mérida'dan gelen kuvvetlerin ve Fransız gemilerinin baskısıyla 22 Ocak 1864'te teslim oldu. Bütün Yucatán imparatorluğu tanıdı.",
    "gun": "22 Ocak 1864",
    "yer": "Campeche (San Francisco de Campeche), Mérida, Maní, Sotuta, Chichén Itzá"
   },
@@ -18366,11 +18428,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Fransız işgalindeki eyaletler Maximilian'ın imparatorluğuna bağlandı",
-   "d": "Maximilian'ın 10 Nisan 1864'te tahtı kabul etmesiyle Fransız ordusunun tuttuğu Veracruz, Cempoala, Guadalajara, Zacatecas, Michoacán'daki Pátzcuaro, Tzintzuntzan ve Ihuatzio ile Yucatán'daki Campeche, Mérida, Maní, Sotuta ve Chichén Itzá yöresi İkinci Meksika İmparatorluğu'na geçti.",
+   "d": "Maximilian 10 Nisan 1864'te Miramar'da Meksika heyetini kabul etti ve tahtı üstlendi. Fransız ordusunun tuttuğu topraklar İkinci Meksika İmparatorluğu'na geçti.",
    "gun": "10 Nisan 1864",
    "yer": "Veracruz (Villa Rica de la Vera Cruz), Cempoala (Zempoala), Guadalajara, Zacatecas, Pátzcuaro, Tzintzuntzan, Ihuatzio, Campeche (San Francisco de Campeche), Mérida, Maní, Sotuta, Chichén Itzá"
   },
@@ -18423,11 +18486,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Fransızlar Saltillo ve Monterrey'i aldı",
-   "d": "General Castagny 20 Ağustos 1864'te Saltillo'yu, 26 Ağustos'ta Monterrey'i işgal etti; Juárez hükûmeti daha kuzeye çekildi.",
+   "d": "General Castagny 20 Ağustos 1864'te Saltillo'yu, 26 Ağustos'ta Monterrey'i işgal etti; Juárez Chihuahua'ya çekildi.",
    "gun": "26 Ağustos 1864",
    "yer": "Monterrey, Saltillo"
   },
@@ -18480,11 +18544,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Fransızlar Acapulco'yu boşalttı",
-   "d": "Haziranda imparatorluk adına işgal edilen Acapulco 14 Aralık 1864'te boşaltıldı; liman cumhuriyetçilere kaldı.",
+   "d": "Haziranda imparatorluk adına işgal edilen Acapulco 14 Aralık 1864'te boşaltıldı; limandaki son birlikler Mazatlán'a taşındı.",
    "gun": "14 Aralık 1864",
    "yer": "Acapulco"
   },
@@ -18499,11 +18564,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Oaxaca Fransızlara teslim oldu",
-   "d": "Porfirio Díaz'ın savunduğu Oaxaca kuşatmadan sonra 8 Şubat 1865'te düştü. Şehir ile Mitla, Zaachila ve Tilantongo yöreleri imparatorluğa geçti.",
+   "d": "Porfirio Díaz'ın savunduğu Oaxaca kuşatmadan sonra 8 Şubat 1865'te düştü.",
    "gun": "8 Şubat 1865",
    "yer": "Antequera (Oaxaca), Mitla, Zaachila, Tilantongo"
   },
@@ -18613,11 +18679,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Matamoros cumhuriyetçilere teslim oldu",
-   "d": "Camargo yenilgisinden sonra savunmasız kalan Matamoros'u General Mejía 23 Haziran 1866'da bıraktı. İmparatorluk ABD sınırındaki kapısını yitirdi.",
+   "d": "Camargo yenilgisinden sonra savunmasız kalan Matamoros'u General Mejía 23 Haziran 1866'da bıraktı.",
    "gun": "23 Haziran 1866",
    "yer": "Matamoros (Refugio)"
   },
@@ -18670,11 +18737,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Porfirio Díaz Oaxaca'yı geri aldı",
-   "d": "Miahuatlán zaferinden sonra Porfirio Díaz 30 Ekim 1866'da Oaxaca'yı aldı. Şehir ile Mitla, Zaachila ve Tilantongo yöreleri cumhuriyete döndü.",
+   "d": "Miahuatlán zaferinden sonra Oaxaca'yı kuşatan Porfirio Díaz şehri 30 Ekim 1866'da teslim aldı ve bütün eyalete hâkim oldu.",
    "gun": "30 Ekim 1866",
    "yer": "Antequera (Oaxaca), Mitla, Zaachila, Tilantongo"
   },
@@ -18708,11 +18776,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Cumhuriyetçiler Guadalajara'yı aldı",
-   "d": "Çekilen bir Fransız birliği yolda yenildi; Guadalajara 19 Aralık 1866'da cumhuriyetçilerin eline geçti.",
+   "d": "İçinde çok sayıda Fransız bulunan bir imparatorluk taburu Zapotlán ile Guadalajara arasında yok edildi; Guadalajara 19 Aralık 1866'da cumhuriyetçilerin eline geçti.",
    "gun": "19 Aralık 1866",
    "yer": "Guadalajara"
   },
@@ -18727,11 +18796,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
-   "b": "İmparatorluk Michoacán'ı bıraktı",
-   "d": "General Méndez Morelia'yı boşaltıp Querétaro'ya çekildi. Pátzcuaro, Tzintzuntzan ve Ihuatzio Şubat 1867'de cumhuriyete döndü.",
+   "b": "İmparatorluk kuvvetleri Morelia'yı bıraktı",
+   "d": "General Méndez Şubat 1867'de Morelia'yı boşaltıp Querétaro'ya çekildi.",
    "gun": "13 Şubat 1867",
    "yer": "Pátzcuaro, Tzintzuntzan, Ihuatzio"
   },
@@ -18746,11 +18816,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Veracruz teslim oldu, imparatorluğun son toprakları cumhuriyete döndü",
-   "d": "Başkentin 21 Haziran 1867'de düşmesinden sonra Veracruz 27 Haziran'da cumhuriyetçilere teslim oldu. Cempoala çevresi ile Yucatán'daki Campeche, Mérida, Maní, Sotuta ve Chichén Itzá yöresi de bu yaz yeniden cumhuriyet yönetimindeydi.",
+   "d": "Başkentin 21 Haziran 1867'de düşmesinden sonra Veracruz 27 Haziran'da teslim oldu, ertesi gün cumhuriyet birlikleri şehre girdi. Yucatán'da da yönetim cumhuriyetçilerdeydi. Temmuz ortasında bütün ülke Juárez'i tanıyordu.",
    "gun": "27 Haziran 1867",
    "yer": "Veracruz (Villa Rica de la Vera Cruz), Cempoala (Zempoala), Campeche (San Francisco de Campeche), Mérida, Maní, Sotuta, Chichén Itzá"
   },
@@ -18765,11 +18836,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Golok boyları Qing'e bağlandı",
-   "d": "Yukarı Sarı Irmak'taki Tibetli Golok boylarının beyleri 1721'de Qing hanedanına bağlandı ve yüzbaşı ve binbaşı unvanları aldı. Bugünkü Madoi ve Maqên yöresinde yönetim yine yerel beylerin elinde kaldı.",
+   "d": "Yukarı Sarı Irmak'taki Tibetli Golok boylarının beyleri 1721'de Qing hanedanına bağlandı, yüzbaşı ve binbaşı unvanları aldı.",
    "gun": "1721 [yalnız yıl]",
    "yer": "Madoi (Maduo), Maqên (Maqin)"
   },
@@ -18803,11 +18875,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Gwadar Umman'a katıldı",
-   "d": "Kalat Hanı 1784'te Gwadar'ı kendisine sığınan Umman şehzadesi Seyyid Sultan'a bırakmıştı. Seyyid Sultan 1792'de Maskat'ta tahtı ele geçirince liman Umman'a katıldı ve 166 yıl Umman'da kaldı.",
+   "d": "Kalat Hanı 1784'te Gwadar'ı kendisine sığınan Umman şehzadesi Seyyid Sultan'a bırakmıştı. Seyyid Sultan 1792'de Maskat'ta tahtı ele geçirince liman Umman'a katıldı.",
    "gun": "1792 [yalnız yıl]",
    "yer": "Gwadar"
   },
@@ -18822,11 +18895,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT2-0101"
+    "POSTIT2-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
-   "b": "Pakistan Gwadar'ı Umman'dan satın aldı",
-   "d": "Pakistan, Mekran kıyısındaki Gwadar'ı 8 Eylül 1958'de Umman sultanından satın aldı. Liman 1792'den beri Umman'a bağlıydı.",
+   "b": "Pakistan Gwadar'ı satın aldı",
+   "d": "Pakistan, Mekran kıyısındaki Gwadar'ı 8 Eylül 1958'de satın aldı. Liman 1792'den beri Umman'a bağlıydı.",
    "gun": "8 Eylül 1958",
    "yer": "Gwadar"
   },
@@ -18886,6 +18960,25 @@
    "d": "8 Eylül 1918'de Ufa'da açılan Devlet Konferansı'nda Samara ve Omsk hükümetleri ortak bir yönetim için uzun süre tartıştı. 23 Eylül'de yetki beş kişilik Direktuvar'a verildi; yeni hükümet Omsk'a yerleşti.",
    "gun": "23 Eylül 1918",
    "yer": "Ufa"
+  },
+  {
+   "kimlik": "m-385283",
+   "dosya": "data/olaylar_p0057.js",
+   "t": "1943-02-17",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "METIN-B-0101"
+   ],
+   "yeni": true,
+   "b": "Japonlar Guangzhouwan'ı işgal etti",
+   "d": "Japon birlikleri 17 Şubat 1943'te Fransa'nın Çin'den kiraladığı Guangzhouwan bölgesini işgal etti; Japon karargâhı bölgeye Fransız makamlarıyla anlaşarak girildiğini açıkladı. Çin hükümeti 24 Şubat'ta Fransa'ya nota verdi ve bölgedeki egemenliğinin kira süresince de sürdüğünü bildirdi.",
+   "gun": "17 Şubat 1943",
+   "yer": "Zhanjiang (Guangzhouwan)"
   },
   {
    "kimlik": "m-572003",
@@ -18996,10 +19089,11 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
    "eski_t": "1810-01-01",
-   "d": "Napolyon'un 14 Ocak 1810 kararnamesiyle Hannover, Elbe'nin sağındaki Lauenburg dışında Westfalya'ya verildi; devir 1 Mart'ta yapıldı. Hannover, Stade, Verden ve Lüneburg krallığa girdi. Aynı yılın sonunda krallık kuzeydeki toprakları Fransa'ya bıraktı.",
+   "d": "Napolyon'un 14 Ocak 1810 kararnamesiyle Hannover, Elbe'nin sağındaki Lauenburg dışında Westfalya'ya verildi; devir 1 Mart'ta yapıldı. Aynı yılın sonunda krallık kuzeydeki toprakları Fransa'ya bıraktı.",
    "gun": "14 Ocak 1810 (kararname)",
    "yer": "Hannover, Stade, Verden, Lüneburg"
   },
@@ -19012,9 +19106,10 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
-   "d": "Fransa, Lippe ağzından Lauenburg'a çekilen hattın kuzeyini kendine kattı. Westfalya Osnabrück ile Minden'i, Berg de Münster'i yitirdi. Stade, Verden ve Lüneburg da Westfalya'dan Fransa'ya geçti.",
+   "d": "Fransa, Lippe ağzından Lauenburg'a çekilen hattın kuzeyini kendine kattı. Westfalya Osnabrück ile Minden'i, Berg de Münster'i yitirdi. Eski Hannover topraklarından Bremen dükalığı, Verden ve Lüneburg'un kuzeyi de Fransa'ya geçti.",
    "yer": "Osnabrück, Münster, Minden, Stade, Verden, Lüneburg"
   },
   {
@@ -25200,12 +25295,14 @@
    "dosya": "data/kronoloji_sinir_adalar_dogu_asya.js",
    "t": "1952-04-28",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
     "ASYA-METIN-0101"
    ],
-   "d": "2 Eylül 1945'te başlayan Müttefik işgali, San Francisco Barış Antlaşması'nın 28 Nisan 1952'de yürürlüğe girmesiyle sona erdi ve Japonya egemenliğini geri aldı. Ryukyu ve Amami adaları ABD yönetiminde kaldı."
+   "d": "2 Eylül 1945'te başlayan Müttefik işgali, San Francisco Barış Antlaşması'nın 28 Nisan 1952'de yürürlüğe girmesiyle sona erdi ve Japonya egemenliğini geri aldı. Ryukyu ve Amami adaları ABD yönetiminde kaldı.",
+   "yer": "Edo (Tokyo), Oki (Okinoshima)"
   },
   {
    "kimlik": "m-991052",
@@ -26892,11 +26989,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Amr b. Âs Berka'yı aldı; bölge Roma İmparatorluğu'ndan (Bizans) çıktı",
-   "d": "Mısır'ı alan Amr b. Âs, 643 başında batıya yürüdü ve Berka'yı neredeyse direnişsiz ele geçirdi. Kentte sürekli bir garnizon bırakıldı. Bingazi, Merc, Beyzâ (Kirene), Tobruk ve Tulmeyse Râşid halifelerin idaresine girdi.",
+   "d": "Mısır'ı alan Amr b. Âs, 643 başında batıya yürüdü ve Berka'yı neredeyse direnişsiz ele geçirdi. Halkı yılda 13.000 dinar haraç ödemeyi kabul etti. Kentte sürekli bir garnizon bırakıldı.",
    "yer": "Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
   },
   {
@@ -26909,11 +27007,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Fâtımîler Berka'yı Abbâsîlerden aldı",
-   "d": "Fâtımîlerin 913-915'te Mısır'a açtığı sefer başarısız kaldı, ama Berka ellerinde kaldı. Bingazi, Merc, Beyzâ (Kirene), Tobruk ve Tulmeyse Fâtımî idaresine geçti.",
+   "d": "Fâtımîlerin 913-915'te Mısır'a açtığı sefer başarısız kaldı, ama Berka ellerinde kaldı.",
    "yer": "Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse"
   },
   {
@@ -26926,11 +27025,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Berka Fâtımîlerden koptu; bölge Benî Süleym'e kaldı",
-   "d": "Berka'daki Benî Kurre'nin emîri Cebbâre b. Muhtâr, Fâtımîleri bırakıp Zîrî emîri Muizz b. Bâdîs'e bağlandı. Ardından gelen göçebe Arap kabilelerinden Benî Hilâl batıya geçti, Berka Benî Süleym'e kaldı. Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse ve Ecdâbiye'de merkezî bir idare kalmadı.",
+   "d": "Berka'daki Benî Kurre'nin emîri Cebbâre b. Muhtâr, Fâtımîleri bırakıp Zîrî emîri Muizz b. Bâdîs'e bağlandı. Ardından gelen göçebe Arap kabilelerinden Benî Hilâl batıya geçti, Berka Benî Süleym'e kaldı.",
    "yer": "Bingazi, Merc, Beyzâ (Kirene), Tobruk, Tulmeyse, Ecdâbiye"
   },
   {
@@ -27028,11 +27128,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Prusya Hannover'i işgal etti ve ilhakını ilan etti",
-   "d": "Fransa ile anlaşan Prusya, birliklerini 27 Ocak 1806'da Hannover'e soktu; 1 Nisan'da ülkeyi kesin olarak kendine kattığını bildirdi. Bu adım Prusya'yı Britanya ile savaşa götürdü.",
+   "d": "Fransa ile anlaşan Prusya, birliklerini 27 Ocak 1806'da Hannover'e soktu; 1 Nisan'da ülkeyi kesin olarak kendine kattığını bildirdi.",
    "yer": "Hannover"
   },
   {
@@ -27045,11 +27146,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Mortier Hannover'i yeniden Fransa adına devraldı",
-   "d": "Prusya'nın Jena'daki yenilgisinden sonra Mareşal Mortier 4 Kasım 1806'da Hannover'i Napolyon adına devraldı. Ülke 1810'da Westfalya'ya verilene kadar Fransız yönetiminde kaldı.",
+   "d": "Prusya'nın Jena'daki yenilgisinden sonra Mareşal Mortier 4 Kasım 1806'da Hannover'i Napolyon adına devraldı. Ülkenin kuzeyi 1810 başına kadar Fransız askerî yönetiminde kaldı.",
    "yer": "Hannover"
   },
   {
@@ -27062,11 +27164,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Hannover hükûmeti yeniden göreve başladı",
-   "d": "Leipzig'den sonra Westfalya ve Fransız idaresi çöktü; Hannover bakanlığı 4 Kasım 1813'te yeniden görevdeydi. Stade, Verden ve Lüneburg Fransa'dan Hannover'e döndü.",
+   "d": "Göhrde'deki yenilgiden sonra Fransızlar Eylül 1813'te Lüneburg'daki garnizonu çekti. Leipzig'den sonra Westfalya idaresi çöktü; Hannover bakanlığı 4 Kasım 1813'te yeniden görevdeydi.",
    "yer": "Stade, Verden, Lüneburg, Hannover"
   },
   {
@@ -27096,11 +27199,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Viyana: Cottbus kesin olarak Prusya'ya döndü",
-   "d": "Viyana Kongresi'nin son senedi, Cottbus çevresini Prusya'nın yeniden kazandığı yerler arasında saydı; Saksonya'nın buradaki hakkı sona erdi.",
+   "d": "Viyana Kongresi'nin son senedi, Cottbus çevresini Prusya'nın tam egemenlikle yeniden aldığı topraklar arasında saydı.",
    "yer": "Cottbus"
   },
   {
@@ -27130,11 +27234,12 @@
     "yer"
    ],
    "dal": [
-    "POSTIT3-0101"
+    "POSTIT3-0101",
+    "METIN-B-0101"
    ],
    "yeni": true,
    "b": "Norveç Sverdrup Adaları'nda Kanada egemenliğini tanıdı",
-   "d": "Otto Sverdrup'un keşfettiği Axel Heiberg, Ellef Ringnes ve komşu adalar üzerindeki Norveç iddiası sona erdi. 8 Ağustos'ta başlayan nota değişimi 5 Kasım 1930'da tamamlandı ve Norveç, adalarda Britanya tacının Kanada adına egemenliğini tanıdı.",
+   "d": "Otto Sverdrup'un haritaladığı Axel Heiberg, Ellef Ringnes ve komşu adalar üzerindeki Norveç iddiası sona erdi. 8 Ağustos'ta başlayan nota değişimi 5 Kasım 1930'da tamamlandı ve Norveç adalarda Kanada egemenliğini resmen tanıdı.",
    "yer": "Axel Heiberg Adası, Ellef Ringnes Adası (Isachsen)"
   }
  ],
