@@ -1,0 +1,64 @@
+{
+ "not": "AFRIKA1912C-0101: metni, günü ya da dosyası değişen ve silinen maddeler; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-200206",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1919-06-28"
+  },
+  {
+   "kimlik": "m-028914",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1916-05-29"
+  },
+  {
+   "kimlik": "m-028933",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1917-02-06"
+  },
+  {
+   "kimlik": "m-995369",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1897-06-04"
+  },
+  {
+   "kimlik": "m-017964",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1936-06-01"
+  },
+  {
+   "kimlik": "m-018217",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1941-11-27"
+  },
+  {
+   "kimlik": "m-018742",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1974-09-12"
+  },
+  {
+   "kimlik": "m-018761",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1976-12-04"
+  },
+  {
+   "kimlik": "m-018774",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-09-21"
+  },
+  {
+   "kimlik": "m-018819",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1991-05-29"
+  },
+  {
+   "kimlik": "m-018865",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1995-08-21"
+  }
+ ],
+ "silinen": [
+  "m-031163",
+  "m-031164"
+ ]
+}

@@ -11,7 +11,7 @@
 // Künyeler (data/devletler.js'ten okundu, madde tarihi pencere içinde):
 //   cezayir-ocagi       1516-01-01 → 1830-07-05
 //   abdulkadir          1832-11-22 → 1847-12-23
-//   cezayir-fransiz     1830-07-05 → 1962-07-05  (atlas 1923-10-29'da biter)
+//   cezayir-fransiz     1830-07-05 → 1962-07-03  (atlas 1923-10-29'da biter)
 //   tunus-ocagi         Tunus-Cezayir savaşlarında ikinci taraf
 // Zeyyânî (zeyyani) maddeleri kronoloji_kuzeyafrika.js'te — burada tekrarlanmadı.
 //

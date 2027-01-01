@@ -1,9 +1,9 @@
 {
  "not": "İkinci yayının (birlesik16-0101) çeviri kuyruğu; çeviri yapılmadı. YALNIZ birlesik15 + çeviri ucuna (yedek-mac-0101/ceviri, 06ab485dbe) göre değişen, yeni ve silinen kayıtlar; ilk yayının kuyruğu CEVIRI-KUYRUK-BIRLESIK15.json'dadır. eski_t / eski_b varsa çeviri anahtarı taşınır.",
  "sayi": {
-  "madde": 3624,
-  "silinen": 959,
-  "kunye": 114
+  "madde": 3644,
+  "silinen": 963,
+  "kunye": 116
  },
  "maddeler": [
   {
@@ -23849,6 +23849,19 @@
    "yer": "Lahey, Doğu Grönland, Kuzeydoğu Grönland"
   },
   {
+   "kimlik": "m-017964",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1936-06-01",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912C-0101",
+    "AFRIKA1912D-0101"
+   ],
+   "yer": "Ogaden, Somali çölü"
+  },
+  {
    "kimlik": "m-017970",
    "dosya": "data/olaylar_lab19_2s.js",
    "t": "1936-07-18",
@@ -24400,6 +24413,19 @@
     "BALKAN-DOGU-0101"
    ],
    "d": "Reichskommissariat Ukraine 1 Eylül 1941'de resmen kuruldu (başkent Rivne; Volhynia, Polisia, Sağ Yaka Ukrayna ve Poltava bölgesinin bir kısmı; Reichskommissar Erich Koch). Kiev (19 Eylül 1941'de alındı), Bila Tserkva (Belaya Tserkov), Berdiçev (Berdychiv) ve Vinnitsa (Vinnytsia) bu idarede yer alır; sivil idare kurulmadan önce, Temmuz-Ağustos 1941'de bölge askerî idare altındaydı."
+  },
+  {
+   "kimlik": "m-018217",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1941-11-27",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912C-0101",
+    "AFRIKA1912D-0101"
+   ],
+   "yer": "Ogaden, Somali çölü"
   },
   {
    "kimlik": "m-018234",
@@ -25919,6 +25945,38 @@
    "yer": "Johannesburg"
   },
   {
+   "kimlik": "m-018679",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-07-03",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "eski_t": "1962-07-05",
+   "eski_b": "Cezayir, Fransa'dan bağımsızlığını ilan etti; Cezayir, Tilimsan, Setif, Biskra, Kolo ve Kabiliye dahil bütün yerler bağımsız devlete geçti.",
+   "b": "Fransa, Cezayir'in bağımsızlığını tanıdı; Cezayir, Tilimsan, Setif, Biskra, Kolo ve Kabiliye dahil bütün yerler bağımsız devlete geçti",
+   "d": "18 Mart 1962 Évian Anlaşmaları ve 1 Temmuz bağımsızlık referandumunun ardından Fransa 3 Temmuz 1962'de Cezayir'in bağımsızlığını resmen tanıdı: cumhurbaşkanı «Fransa Cezayir'in bağımsızlığını ciddiyetle tanır» bildirisini verdi. Oran katliamı 5 Temmuz'da oldu. Geçici Yürütme 5 Temmuz'u millî bağımsızlık günü ilan etti. Bu bağımsızlıkla Cezayir Sahrası’ndaki yerler (Tîmîmûn, Advâr, Reggân, Beşşâr, Cânet, İllîzî vd.) de Fransa’dan Cezayir’e geçti.",
+   "gun": "3 Temmuz 1962",
+   "yer": "Cezayir, Konstantin, Oran, Tilimsan, Annaba, Bicâye, Tamanrasset, Hoggar, Şerşel (Cherchell), Medea (Titteri), Setif, Biskra, Tuggurt, el-Menîa (El Goléa), Blida, Miliana, Dellîs, Tenes, Şelif, Mustagānim, Muaskar, Sîdî Bel Abbès, Ayn Temûşent, Nedrûme, Cicel, Kolo, Sikikde, Mîle, Kalme (Guelma), Sûk Ahrâs, Tebesse, Batna, Berc Bû Areric, Mesîle, Bû Sa'âde, Ağvât, Gardâye, Tâsîlî n'Accer, İllîzî, Cânet (Djanet), İdeles, Abalessa, Mersa'l-Kebîr, Tîzî Vezzû (Kabiliye), Akbû (Benî Abbâs), Tâhert (Tiaret), Cilfe (Djelfa), Vargla (Ouargla), el-Vâdî (Sûf), Hanşele (Khenchela), Aynı Beydâ, Advâr (Tuvât), Tîmîmûn (Gûrâre), Aynı Sâlih (Tîdîkelt), Reggân, Benî Abbâs (Sâvre), Beşşâr (Béchar), Aynussafrâ (Aïn Séfra), Altava (Ouled Mimoun), Tindouf, Bordj Messouda, El Borma (Cezayir), Bir Rebaa, Rhourd el Baguel, El Kala (La Calle)"
+  },
+  {
+   "kimlik": "m-018684",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-10-09",
+   "alanlar": [
+    "d"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "d": "Uganda Himayesi 9 Ekim 1962'de bağımsızlığa kavuştu; Buganda federal statüyle devlete dahil oldu (Mutesa II 1963'te cumhurbaşkanı). Bu olayla Moroto, Masindi ve Mbale (Uganda) Uganda idaresine geçti."
+  },
+  {
    "kimlik": "m-018697",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1964-07-06",
@@ -25999,6 +26057,18 @@
     "BIRLESIK16"
    ],
    "yer": "Gaborone"
+  },
+  {
+   "kimlik": "m-018707",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-10-04",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "yer": "Maseru, Thaba Bosiu, Mokhotlong"
   },
   {
    "kimlik": "m-018711",
@@ -26148,14 +26218,18 @@
    "t": "1974-09-12",
    "alanlar": [
     "b",
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "AFRIKA1912C-0101",
+    "AFRIKA1912D-0101",
     "AFRIKA-METIN-0101"
    ],
    "eski_b": "Derg Haile Selassie'yi tahttan indirdi, Habesistan imparatorlugu Derg yonetimine gecti",
    "b": "Derg Haile Selassie'yi tahttan indirdi, Habeşistan İmparatorluğu Derg yönetimine geçti",
-   "d": "Haziran 1974'te kurulan subay komitesi Derg, 12 Eylül 1974'te imparator Haile Selassie'yi resmen indirip hapsetti ve Geçici Askerî İdare Konseyi adını aldı; monarşi 1975'te resmen kaldırıldı. Bu darbeyle Eritre eyaleti (Asmara, Masavva, Aseb, Dahlak) dahil bütün Etiyopya — Aksum, Adua, Adigrat, Mekelle, Sokota — Derg yönetimine geçti."
+   "d": "Haziran 1974'te kurulan subay komitesi Derg, 12 Eylül 1974'te imparator Haile Selassie'yi resmen indirip hapsetti ve Geçici Askerî İdare Konseyi adını aldı; monarşi 1975'te resmen kaldırıldı. Bu darbeyle Eritre eyaleti (Asmara, Masavva, Aseb, Dahlak) dahil bütün Etiyopya — Aksum, Adua, Adigrat, Mekelle, Sokota — Derg yönetimine geçti.",
+   "yer": "Ogaden, Somali çölü"
   },
   {
    "kimlik": "m-018743",
@@ -26230,6 +26304,23 @@
    "yer": "Gcuva (Butterworth), Umtata"
   },
   {
+   "kimlik": "m-018761",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1976-12-04",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912C-0101"
+   ],
+   "eski_b": "Orta Afrika İmparatorluğu ilan edildi (Berbérati, Bangassou)",
+   "b": "Orta Afrika İmparatorluğu ilan edildi",
+   "d": "Jean-Bédel Bokassa, ülkenin tek partisinin kongresinin ardından 4 Aralık 1976'da imparatorluğu ilan etti; aynı gün imparatorluğu kuran anayasa kabul edildi. Taç giyme töreni bir yıl sonra, 4 Aralık 1977'de yapıldı. Değişiklik bütün ülkeyi kapsadı: Birao, Uanda-Calle, Ndele, Batangafo, Kaga-Bandoro, Bria, Bossangoa, Buar, Bambari, Bangassu, Obo, Zemio, Rafai, Berbérati ve Bangi.",
+   "yer": "Birao, Uanda-Calle, Ndele (Dâru'l-Kûtî), Batangafo, Kaga-Bandoro, Bria, Bossangoa, Buar (Bouar), Bambari, Obo, Zemio, Rafai, Bangi (Bangui), Berbérati, Bangassu"
+  },
+  {
    "kimlik": "m-018771",
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1979-07-12",
@@ -26240,6 +26331,55 @@
     "BIRLESIK16"
    ],
    "yer": "Tarawa (Bairiki), Banaba (Ocean Island), Kiritimati, Kanton"
+  },
+  {
+   "kimlik": "m-018774",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-09-21",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912C-0101",
+    "AFRIKA1912D-0101"
+   ],
+   "eski_b": "Orta Afrika İmparatorluğu sona erdi: Fransa Barracuda harekâtıyla Bokassa'yı devirip Dacko'yu getirdi (Berbérati, Bangassou)",
+   "b": "Bokassa devrildi; Orta Afrika İmparatorluğu sona erdi ve cumhuriyet yeniden kuruldu",
+   "d": "20 Eylül 1979 gecesi Bokassa, Fransa'nın Barracuda harekâtıyla devrildi; Fransız ordusu David Dacko'yu iktidara getirdi. 21 Eylül tarihli anayasa yasası cumhuriyeti yeniden kurdu. Değişiklik bütün ülkeyi kapsadı: Birao, Uanda-Calle, Ndele, Batangafo, Kaga-Bandoro, Bria, Bossangoa, Buar, Bambari, Bangassu, Obo, Zemio, Rafai, Berbérati ve Bangi.",
+   "yer": "Birao, Uanda-Calle, Ndele (Dâru'l-Kûtî), Batangafo, Kaga-Bandoro, Bria, Bossangoa, Buar (Bouar), Bambari, Obo, Zemio, Rafai, Bangi (Bangui), Berbérati, Bangassu"
+  },
+  {
+   "kimlik": "m-018778",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-12-12",
+   "alanlar": [
+    "b",
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "eski_b": "Britanya Salisbury, Bulavayo ve ülkenin geri kalanında Soames valiliğiyle yönetimi devraldı",
+   "b": "Britanya, Güney Rodezya'da yönetimi yeniden üstlendi; ülke sömürge statüsüne döndü",
+   "d": "Lord Soames 12 Aralık 1979'da vali olarak göreve başladı; aynı gün Rodezya yasal düzene döndü. Ülkeyi bağımsızlığa götürecek seçim hazırlıkları bu tarihte başladı. Değişiklik bütün ülkeyi kapsadı: Binga, Salisbury, Hvange, Umtali, Gveru, Danangombe, Khami, Bulavayo, Gvanda, Büyük Zimbabve, Guruve, Karoi, Victoria Falls, Beitbridge, Rutenga, Chiredzi, Mount Darwin ve Mutoko.",
+   "yer": "Binga, Salisbury (Harare), Hvange, Umtali (Mutare), Gveru, Danangombe (Rozvi), Khami, Bulavayo, Gvanda, Büyük Zimbabve, Guruve, Karoi, Victoria Falls, Beitbridge, Rutenga, Chiredzi, Mount Darwin, Mutoko"
+  },
+  {
+   "kimlik": "m-018781",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1980-04-18",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "d": "Britanya 18 Nisan 1980'de yönetimi Zimbabve hükûmetine devretti; Salisbury'nin adı 1982'de Harare oldu. Bağımsızlık Lancaster House Anlaşması'na dayandı. Robert Mugabe başbakan, Canaan Banana devlet başkanı oldu. Bağımsızlık bütün ülkeyi kapsadı: Binga, Salisbury, Hvange, Umtali, Gveru, Danangombe, Khami, Bulavayo, Gvanda, Büyük Zimbabve, Guruve, Karoi, Victoria Falls, Beitbridge, Rutenga, Chiredzi, Mount Darwin ve Mutoko.",
+   "yer": "Binga, Salisbury (Harare), Hvange, Umtali (Mutare), Gveru, Danangombe (Rozvi), Khami, Bulavayo, Gvanda, Büyük Zimbabve, Guruve, Karoi, Victoria Falls, Beitbridge, Rutenga, Chiredzi, Mount Darwin, Mutoko"
   },
   {
    "kimlik": "m-018797",
@@ -26344,6 +26484,19 @@
    ],
    "eski_b": "Somaliland, Somali Cumhuriyeti'nden ayrılarak bağımsızlığını ilan etti; Hargeysa, Berbera, Burao, Zeyla ve Borama bu kapsamda",
    "b": "Somaliland, Somali Cumhuriyeti'nden ayrılarak bağımsızlığını ilan etti (Hargeysa, Berbera, Burao, Zeyla, Borama)"
+  },
+  {
+   "kimlik": "m-018819",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1991-05-29",
+   "alanlar": [
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912C-0101",
+    "AFRIKA1912D-0101"
+   ],
+   "yer": "Ogaden, Somali çölü"
   },
   {
    "kimlik": "m-018821",
@@ -26646,13 +26799,17 @@
    "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
    "t": "1995-08-21",
    "alanlar": [
-    "d"
+    "d",
+    "yer"
    ],
    "dal": [
+    "AFRIKA1912C-0101",
+    "AFRIKA1912D-0101",
     "AFRIKA1912B-0101",
     "AFRIKA-METIN-0101"
    ],
-   "d": "Kurucu Meclis anayasayı 8 Aralık 1994'te kabul etti; 1/1995 sayılı Bildiri ile anayasa 21 Ağustos 1995'te tam olarak yürürlüğe girdi ve Etiyopya Federal Demokratik Cumhuriyeti kuruldu. Bu olayla Aksum, Adua, Adigrat, Sokota ve Vukro (Etiyopya) Etiyopya Federal Demokratik Cumhuriyeti'ne geçti. Ağustos 1995'te kurulan yeni parlamento Meles Zenawi'yi başbakan seçti; cumhurbaşkanlığına Negasso Gidada getirildi."
+   "d": "Kurucu Meclis anayasayı 8 Aralık 1994'te kabul etti; 1/1995 sayılı Bildiri ile anayasa 21 Ağustos 1995'te tam olarak yürürlüğe girdi ve Etiyopya Federal Demokratik Cumhuriyeti kuruldu. Bu olayla Aksum, Adua, Adigrat, Sokota ve Vukro (Etiyopya) Etiyopya Federal Demokratik Cumhuriyeti'ne geçti. Ağustos 1995'te kurulan yeni parlamento Meles Zenawi'yi başbakan seçti; cumhurbaşkanlığına Negasso Gidada getirildi.",
+   "yer": "Ogaden, Somali çölü"
   },
   {
    "kimlik": "m-018866",
@@ -33586,6 +33743,27 @@
    "yer": "Fumban (Bamum)"
   },
   {
+   "kimlik": "m-028914",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1916-05-29",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912C-0101"
+   ],
+   "eski_t": "1916-05-06",
+   "eski_b": "Belçika işgaliyle Alman himayesi sona erdi",
+   "eski_dosya": "data/devletler.js",
+   "b": "Belçika kuvvetleri Kigali'nin ardından Nyanza'ya ulaştı; Ruanda'da Alman himayesi sona erdi",
+   "d": "Kuzey tugayının kolları 6-10 Mayıs 1916 arasında Almanların boşalttığı Kigali'ye girdi. Güney tugayı 29 Mayıs'ta Nyanza'ya ulaştı.",
+   "gun": "29 Mayıs 1916",
+   "yer": "Nyanza (Ruanda), Kigali"
+  },
+  {
    "kimlik": "m-028916",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1916-06-06",
@@ -33628,6 +33806,27 @@
     "GIZLI-BORC-0101"
    ],
    "eski_t": "1916-12-17"
+  },
+  {
+   "kimlik": "m-028933",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1917-02-06",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912C-0101",
+    "AFRIKA1912D-0101"
+   ],
+   "eski_b": "Kral Mandume'nin ölümüyle bağımsızlık sona erdi",
+   "eski_dosya": "data/devletler.js",
+   "b": "Kvanyama kralı Mandume, Güney Afrika kuvvetleriyle Oihole'deki çarpışmada öldü",
+   "d": "270'i aşkın askerden oluşan sefer kuvveti 2 Şubat 1917'de Ondangva'dan yola çıktı. Mandume 6 Şubat'taki Oihole çarpışmasında öldü.",
+   "gun": "6 Şubat 1917",
+   "yer": "Ondangva (Ondonga), Ondjiva (Ovambo)"
   },
   {
    "kimlik": "m-029071",
@@ -34351,6 +34550,19 @@
    "yer": "Tanca"
   },
   {
+   "kimlik": "m-030364",
+   "dosya": "data/devletler.js",
+   "t": "1958-04-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "eski_b": "Angra de Cintra Antlaşması: Cabo Juby (Tarfaya) Fas'a bırakıldı",
+   "b": "Angra de Cintra Antlaşması imzalandı: İspanya, Cabo Juby'yi (Tarfaya) Fas'a bırakmayı kabul etti"
+  },
+  {
    "kimlik": "m-030397",
    "dosya": "data/devletler.js",
    "t": "1959-06-01",
@@ -34487,6 +34699,46 @@
    ],
    "eski_b": "Seçimlerde Jawara'nın PPP'si çoğunluk kazandı; Dawda Jawara ilk Başbakan oldu, Sir John Paul son vali olarak atandı (yıl; gün bulunamadı).",
    "b": "Seçimlerde Jawara'nın PPP'si çoğunluk kazandı; Dawda Jawara ilk Başbakan oldu, Sir John Paul son vali olarak atandı."
+  },
+  {
+   "kimlik": "m-030535",
+   "dosya": "data/devletler.js",
+   "t": "1962-03-18",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "eski_b": "Evian Anlaşmaları Cezayir Savaşı'nı bitirdi; Cezayir 5 Temmuz 1962'de bağımsız oldu",
+   "b": "Évian Anlaşmaları Cezayir Savaşı'nı bitirdi; Fransa 3 Temmuz 1962'de bağımsızlığı tanıdı, 5 Temmuz resmî bağımsızlık günü oldu"
+  },
+  {
+   "kimlik": "m-030544",
+   "dosya": "data/devletler.js",
+   "t": "1962-07-03",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "eski_b": "Fransa bağımsızlığı resmen tanıdı; GPRA Cezayir'e geçti (bağımsızlık günü 5 Temmuz kutlanır).",
+   "b": "Cezayir Cumhuriyeti Geçici Hükümeti (GPRA) Cezayir'e geçti (bağımsızlık günü 5 Temmuz kutlanır)."
+  },
+  {
+   "kimlik": "m-030546",
+   "dosya": "data/devletler.js",
+   "t": "1962-07-03",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "eski_t": "1962-07-05",
+   "eski_b": "Cezayir Bağımsızlık Savaşı (1954-1962) sonunda Cezayir bağımsızlığını ilan etti.",
+   "b": "Cezayir'de Fransız idaresi sona erdi (resmî bağımsızlık günü 5 Temmuz)"
   },
   {
    "kimlik": "m-030564",
@@ -34967,6 +35219,19 @@
    "yer": "Kahire"
   },
   {
+   "kimlik": "m-031085",
+   "dosya": "data/devletler.js",
+   "t": "1977-12-04",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "eski_b": "Bokassa, Napolyon'un taç giymesinin yıldönümüne denk getirilen törenle Bangui'de İmparator I. Bokassa olarak taç giydi; masrafın büyük kısmını Fransa karşıladı.",
+   "b": "Bokassa, Napolyon'un taç giymesinin yıldönümüne denk getirilen törenle Bangi'de imparator olarak taç giydi; törene ülkenin yıllık bütçesi kadar para harcandı"
+  },
+  {
    "kimlik": "m-031090",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1978-03-01",
@@ -35001,6 +35266,20 @@
    "eski_t": "1979-02-05",
    "eski_b": "Parti Merkez Komitesi Yhombi-Opango'yu görevden aldı; Denis Sassou-Nguesso 8 Şubat'ta yönetimi üstlendi.",
    "b": "Denis Sassou-Nguesso devlet başkanı oldu."
+  },
+  {
+   "kimlik": "m-031138",
+   "dosya": "data/devletler.js",
+   "t": "1979-04-01",
+   "alanlar": [
+    "b"
+   ],
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "eski_t": "1979-04-19",
+   "eski_b": "Okul üniforması protestolarının ardından tutuklanan yaklaşık 100 öğrenci Ngaragba Hapishanesi'nde öldürüldü; sonraki yargı soruşturması ve 1987 mahkemesi katliamı Bokassa'ya bağladı.",
+   "b": "Nisan 1979'da Bangi'de toplanan yaklaşık 250 genç Ngaragba Hapishanesi'ne dolduruldu; onlarcası öldü. Afrikalı hukukçulardan oluşan bir komisyon Bokassa'yı sorumlu tuttu"
   },
   {
    "kimlik": "m-031151",
@@ -37169,7 +37448,7 @@
    "yer": "Duala, Yaunde, Kribi, Bertua, Yokadouma, Moloundou, Marua, Garua, Rey Buba, Ngaunder, Banyo, Tibati, Dikva, Buea, Bamenda, Kumba, Fumban (Bamum)"
   },
   {
-   "kimlik": "m-200206",
+   "kimlik": "m-200205",
    "dosya": "data/kronoloji_sinir_afrika.js",
    "t": "1919-06-28",
    "alanlar": [
@@ -37178,7 +37457,21 @@
    "dal": [
     "BIRLESIK16"
    ],
-   "yer": "Kigali, Bucumbura, Gitega (Burundi)"
+   "yer": "Lüderitz, Keetmanshoop, Varmbad, Bethanie, Mariental, Aranos, Rehoboth, Vindhuk, Gobabis, Otjimbingve, Okahandja, Outjo, Grutfontein, Tsumeb, Rundu, Katima Mulilo, Swakopmund, Aus, Aminuis, Aroab, Bagani, Epukiro, Grunau, Koes, Kongola, Maltahohe, Nyangana, Opuwo, Sesfontein, Tsumkwe, Ondangva (Ondonga)"
+  },
+  {
+   "kimlik": "m-200206",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1919-06-28",
+   "alanlar": [
+    "d",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912C-0101"
+   ],
+   "d": "28 Haziran 1919'da imzalanan Versay Antlaşması'nın 119. maddesiyle Almanya, Alman Doğu Afrikası'nın parçası olan Ruanda ve Urundi dahil bütün denizaşırı sömürgeleri üzerindeki hak ve unvanlarından vazgeçti. 1916'da Belçika Kongo kuvvetlerinin askerî olarak işgal ettiği Kigali, Nyanza, Bucumbura ve Gitega böylece hukuken Almanya'dan çıktı; Milletler Cemiyeti mandası 20 Temmuz 1922'de başladı.",
+   "yer": "Kigali, Bucumbura, Gitega (Burundi), Nyanza (Ruanda)"
   },
   {
    "kimlik": "m-200214",
@@ -52226,6 +52519,25 @@
    "yer": "Zeyla, Hargeysa"
   },
   {
+   "kimlik": "m-995369",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1897-06-04",
+   "alanlar": [
+    "b",
+    "d",
+    "gun",
+    "yer"
+   ],
+   "dal": [
+    "AFRIKA1912C-0101"
+   ],
+   "yeni": true,
+   "b": "Britanya ile Habeşistan, İngiliz Somalisi'nin iç sınırında anlaştı",
+   "d": "Rennell Rodd ile Harar valisi Ras Makonnen 4 Haziran 1897'de nota değişti. Sınır 9° kuzey, 44° doğu yakınından 8° kuzey, 47° doğu noktasına düz bir çizgiyle çekildi. Ogaden ve Somali çölünün çizgi güneyindeki kesimi Habeş tarafında kaldı.",
+   "gun": "4 Haziran 1897",
+   "yer": "Ogaden, Somali çölü, Verder, Kebrî Dehar, Gode, Kelâfo, Dolo Odo, İmi, Filtu"
+  },
+  {
    "kimlik": "m-995601",
    "dosya": "data/kronoloji_sinir_asya_zincir_1024.js",
    "t": "1931-11-19",
@@ -52911,6 +53223,22 @@
    ]
   },
   {
+   "kunye": "ruanda",
+   "alanlar": [
+    "tabi"
+   ],
+   "tabi": [
+    {
+     "f": "1897-01-01",
+     "t": "1916-05-29",
+     "ust": "alman-dogu-afrikasi",
+     "tur": "himaye",
+     "yazi": "Alman himayesinde",
+     "kaynak": "TDV ruanda: «Ruanda kralı ve mahallî yönetim varlığını sürdürdü. Alman orduları 1897’de Ruanda’yı tamamen işgal etti»"
+    }
+   ]
+  },
+  {
    "kunye": "burundi",
    "alanlar": [
     "tabi"
@@ -53318,6 +53646,13 @@
     "ozet"
    ],
    "ozet": "Batı Sahra'nın güneyi; 26 Şubat 1976'dan fiilen Moritanya idaresinde, 14 Nisan 1976 Fas-Moritanya paylaşım anlaşmasıyla Moritanya'ya katıldı; Moritanya Ağustos 1979'da çekildi, Fas ilhak etti. (Cezayir Anlaşması 10 Ağustos 1979'da imzalandı; bazı kaynaklar 5 Ağustos yazar.)"
+  },
+  {
+   "kunye": "cezayir",
+   "alanlar": [
+    "ozet"
+   ],
+   "ozet": "Fransa bağımsızlığı 3 Temmuz 1962'de tanıdı; 5 Temmuz resmî bağımsızlık günüdür (Évian Anlaşmaları 18 Mart 1962, referandum 1 Temmuz). Eylül 1962'de Cumhuriyet ilan edildi."
   },
   {
    "kunye": "transkei",
@@ -55836,6 +56171,15 @@
    "t": "1964-10-24",
    "b": "Zambiya bağımsızlığıyla Kasama, Ndola, Livingstone, Solwezi ve Lealui dahil İngiliz Kuzey Rodezya toprakları Zambiya'ya geçti.",
    "kalan": "m-018700"
+  },
+  {
+   "kimlik": "m-018777",
+   "dal": [
+    "AFRIKA1912D-0101"
+   ],
+   "t": "1979-12-12",
+   "b": "Birleşik Krallık Güney Rodezya'da doğrudan yönetimi yeniden kurdu; Mutare dahil",
+   "kalan": "m-018778"
   },
   {
    "kimlik": "m-018782",
@@ -62351,6 +62695,24 @@
    "kalan": "m-018772"
   },
   {
+   "kimlik": "m-031163",
+   "dal": [
+    "AFRIKA1912C-0101"
+   ],
+   "t": "1979-09-20",
+   "b": "Fransız müdahalesi ve darbeyle Bokassa devrildi, imparatorluk kaldırıldı ve Dacko yeniden devlet başkanı oldu.",
+   "kalan": "m-018774"
+  },
+  {
+   "kimlik": "m-031164",
+   "dal": [
+    "AFRIKA1912C-0101"
+   ],
+   "t": "1979-09-20",
+   "b": "Fransız Barracuda operasyonuyla Bokassa devrildi, cumhuriyet geri getirildi",
+   "kalan": "m-018774"
+  },
+  {
    "kimlik": "m-031198",
    "dal": [
     "OKYANUSYA-0101"
@@ -62834,6 +63196,15 @@
    "t": "1960-08-01",
    "b": "Dahomey (Benin) bağımsızlığı ilan edildi",
    "kalan": "m-018651"
+  },
+  {
+   "kimlik": "m-039344",
+   "dal": [
+    "BIRLESIK16"
+   ],
+   "t": "1962-07-03",
+   "b": "Fransa Cezayir'in bağımsızlığını resmen tanıdı",
+   "kalan": "m-018679"
   },
   {
    "kimlik": "m-039521",

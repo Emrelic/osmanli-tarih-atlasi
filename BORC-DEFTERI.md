@@ -3524,7 +3524,7 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 ## B-ERITRE-SOMALI-3012 — İngiliz askerî idaresi `s:`ten `isg:`e (30.12.2026, dal eritre-somali-3012)
 
 - [ ] B-ERITRE-SOMALI-3012-1: Eritre 16 ve Somali 31 nokta düzeltildi. Koşu 1228'e yetişmedi; 1228'den sonraki ilk tam koşuda görünür. denetle, paketle ve surum_damgala koşturulmadı.
-- [ ] B-ERITRE-SOMALI-3012-2 (Ogaden ve Haud, DOKUNULMADI): Dagahbûr, Kebrî Dehar, Verder, Gode, Kelâfo, İmi ve Cîcîga'nın sahibi Etiyopya, doğru; ama İngiliz idaresi `isg:` olarak yazılı değil ve İtalyan işgalinin bitişi (1941-11-30) geç. Ölçülen: Gabredarre 7.3.1941, Dagahbûr 10.3.1941, Cîcîga 17.3.1941 (The Abyssinian Campaigns s. 91 çizelgesi, okundu; birliğin ayrıldığı gün, giriş en geç o gün). Ogaden Mogadişu'daki idareye bağlandı; 31.1.1942 Askerî Sözleşmesi md. 5 bunu imparatorun rızasıyla sürdürdü, «Reserved Areas» ayrı rejimdi (Rodd s. 194-195, okundu). Okunmadı: 19.12.1944 anlaşması metni, 1948 Ogaden devrinin günü (LoC yalnız «1948» der), 29.11.1954 anlaşması (WorldLII ve FCDO 403; Hansard 403). Hangi noktanın 1955'e kadar kaldığı haritayla ölçülmeden yazılmamalı.
+- [ ] B-ERITRE-SOMALI-3012-2 (Ogaden ve Haud, DOKUNULMADI): Dagahbûr, Kebrî Dehar, Verder, Gode, Kelâfo, İmi ve Cîcîga'nın (1 Ocak 2027'den beri Ogaden ve Somali çölü noktalarının da) sahibi Etiyopya, doğru; ama İngiliz idaresi `isg:` olarak yazılı değil ve İtalyan işgalinin bitişi (1941-11-30) geç. Ölçülen: Gabredarre 7.3.1941, Dagahbûr 10.3.1941, Cîcîga 17.3.1941 (The Abyssinian Campaigns s. 91 çizelgesi, okundu; birliğin ayrıldığı gün, giriş en geç o gün). Ogaden Mogadişu'daki idareye bağlandı; 31.1.1942 Askerî Sözleşmesi md. 5 bunu imparatorun rızasıyla sürdürdü, «Reserved Areas» ayrı rejimdi (Rodd s. 194-195, okundu). Okunmadı: 19.12.1944 anlaşması metni, 1948 Ogaden devrinin günü (LoC yalnız «1948» der), 29.11.1954 anlaşması (WorldLII ve FCDO 403; Hansard 403). Hangi noktanın 1955'e kadar kaldığı haritayla ölçülmeden yazılmamalı.
 - [ ] B-ERITRE-SOMALI-3012-3: 23 noktada işgal günü en yakın kaynaklı komşudan (kayıtta «GÜN KOMŞUDAN»). Nakfa, Ceel Dheere, Hudur ve Ceel Buur komşusuna uzaktır.
 - [ ] B-ERITRE-SOMALI-3012-4: 14 kuzey Somali noktasında İtalyan Doğu Afrikası dilimi (1936-06-01) eksikti, eklendi. Aynı noktaların 1927-01-01 başlangıcı Britannica'ya dayanıyor, okunmadı.
 - [ ] B-ERITRE-SOMALI-3012-5: Eritre'nin Fransız Somalisi ve Etiyopya D hatları artık 1947-09-15'te başlıyor; 1941-1947 İtalya hattı (Libya'daki gibi) yazılmadı. Tigray'ın 1.8.1941'e kadar Eritre idaresinde kalması da (Rodd) işlenmedi.
@@ -6358,3 +6358,20 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-BRITANNICA1-0101-5 (m-016468): Kabarega'nın resmen tahttan indirildiği gün: kayıttaki 1894 okunan kaynaklarda yok (Farré yenilgiyi 1898, sürgünü 1899 verir); madde işgalin başlangıcına çevrildi (bulunamadı).
 - [ ] B-BRITANNICA1-0101-6 (m-027955): I. Moşoeşoe'nin ölüm günü (11 Mart 1870): akademik kaynak yok; Journal for Contemporary History (journals.ufs.ac.za) açılamadı, Oliphant ve Maliehe gün vermiyor.
 - [ ] B-BRITANNICA1-0101-7 (m-023684): Mâlva'nın fethi: K. S. Lal 23 Kasım 1305 verir; ikinci bağımsız kaynak bulunursa m-023684, m-007933 ve Mandu, Uccayn, Dhâr kırılmaları 1305-01-01'den birlikte taşınır (denenmedi).
+- [x] B-AFRIKA1912B-0101-12 (KAPANDI): EMRELIC 341-525 AFRIKA1912D-0101’de, UMIT 271-340 AFRIKA1912C-0101’de işlendi.
+
+### AFRIKA1912C-0101 (1 Ocak 2027)
+- [ ] B-AFRIKA1912C-0101-1 (açılamadı): Puntland'ın ilan günü; m-031941 1 Ağustos 1998 der, Crisis Group'un 5 Mayıs 1998'i yalnız arama özetinde görüldü (crisisgroup.org 403). Seçilen varsayılan: Puntland haritada ayrı sahip değildir, toprak Somali Cumhuriyeti'nde kalır.
+- [ ] B-AFRIKA1912C-0101-2 (denenmedi): Praslin ve öteki Seyşel adaları için nokta ve kaynak.
+- [ ] B-AFRIKA1912C-0101-3 (denenmedi): 1977-1978 Somali işgalinin Ogaden ve Somali çölü noktalarındaki günleri; 1941 sonrası İngiliz askerî idaresi de bu iki noktada `isg:` olarak yazılı değil (B-ERITRE-SOMALI-3012-2 ile aynı). Seçilen varsayılan: işgal yazılmadı, sahip Verder ile aynı. 1908 kısmı KAPANDI: Hertslet III, s. 1223, md. IV. Verder, Kebrî Dehar, Gode, Kelâfo, Dolo Odo, İmi ve Filtu'nun Habeşistan başlangıcı 4 Haziran 1897 oldu (beyanlı).
+- [ ] B-AFRIKA1912C-0101-4 (okunmadı): Ondangva'nın Güney Afrika'ca işgal günü; Shiweda «1915» der, atlas Kvanyama'nın sonu olan 6 Şubat 1917'yi kullanıyor (B-338 ile aynı soru; Hayes okunmadı). Günü çekmek ovambo künyesi ve Ondjiva ile birlikte ayrı iştir.
+
+### AFRIKA1912D-0101 (1 Ocak 2027)
+- [ ] B-AFRIKA1912D-0101-1 (denenmedi): Cabo Juby'nin (Tarfaya) 1912-1916 sahibi; 27 Kasım 1912 antlaşması ile 1916 İspanyol yerleşmesi arasında harita boş.
+- [ ] B-AFRIKA1912D-0101-2 (bu turda aranmadı): Cabo Juby'nin Fas'a fiilî devir günü; harita 10 Nisan 1958, antlaşma 1 Nisan, bir aktarım 19 Mayıs (m-030365 notu).
+- [x] B-AFRIKA1912D-0101-3 (KAPANDI, koordinatör kararı 1 Ocak 2027): Cezayir'in sahipliği 3 Temmuz 1962'de değişir; noktalar, iki künye, sınır hatları ve maddeler birlikte taşındı. cezayir-gpra künyesinin sonu (25 Eylül 1962, teyitsiz) değişmedi: sürgün hükümettir, toprağı yok.
+- [ ] B-AFRIKA1912D-0101-4 (açılamadı): Mandera (Kenya) noktası; Syracuse 202, Warwick tezi bağlantı vermedi. Natural Earth koordinatı Somali tarafını gösteriyor.
+- [ ] B-AFRIKA1912D-0101-5 (denenmedi): Doğu Transvaal'da Güney Afrika noktası (Middelburg ya da Barberton); Svaziland boyalı kopuk adanın sebebi bu boşluk olabilir.
+- [ ] B-AFRIKA1912D-0101-6 (koordinat bulunamadı): Qacha's Nek noktası; kaynağı var (Lagden 1909, II, 1904 sayımı), ama Natural Earth koordinatı Güney Afrika tarafına düşüyor.
+- [ ] B-AFRIKA1912D-0101-7 (denenmedi): Tibesti bölge noktasının 1914-1919 sahibi; B-AFRIKA1912B-0101-8 ile birlikte ele alınmalı.
+- [ ] B-AFRIKA1912D-0101-8 (hüküm verilemedi): EMRELIC'in iki boyasız karesi: tubu-tibesti 1913-01-01#1 ve yukari-volta-burkina 1960-08-05#1.

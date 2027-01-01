@@ -3690,3 +3690,12 @@ Bağımsızlık ilanı 1 Aralık 1911 (LoC Country Studies; EMSCAT 2687) · Bogd
 
 ## Ç-BRITANNICA1-0101-4 (gün değişen beş madde, 1 Ocak 2027)
 İsveç anayasası 21 Ağustos 1772 · Birlik ve Güvenlik Senedi 21 Şubat 1789 · Paris ateşkesi 28 Ocak 1871 · VI. João'nun Lizbon'a çıkışı 4 Temmuz 1821 · Girit'in birleşme ilanı 7 Ekim 1908. Her biri iki bağımsız kaynakta okundu (maddelerin kaynak alanı); eski günler yalnız Britannica'daydı. KAPALI.
+
+## Ç-AFRIKA1912C-0101-1 (Orta Afrika İmparatorluğu'nun sonu, 1 Ocak 2027)
+20 Eylül 1979 gecesi devrilme (ICG; MJP) · 21 Eylül 1979 tarihli anayasa yasası (MJP); ikisi okundu. KARAR: sahiplik 21 Eylül'de değişir.
+
+## Ç-AFRIKA1912C-0101-2 (Ondonga'nın işgali, 1 Ocak 2027)
+Atlas: 6 Şubat 1917 · Shiweda (MA tezi, UWC 2005): «The actual occupation took place in 1915»; aynı tez Kvanyama kralı Mandume'nin ölümünü 6 Şubat 1917'ye koyar. KARAR: AÇIK; 1915 için gün okunmadı, atlas günü beyanla kaldı (B-338).
+
+## Ç-AFRIKA1912D-0101-1 (Cezayir'in bağımsızlık günü, 1 Ocak 2027)
+3 Temmuz 1962: Fransa'nın tanıma bildirisi (JORF 4.7.1962, s. 6483; MJP, okundu) · 5 Temmuz 1962: Geçici Yürütme'nin millî bağımsızlık günü saydığı gün (LoC, okundu); IBS No. 96 (Cezayir-Mali) da 5 Temmuz der. KARAR: KAPANDI; sahiplik 3 Temmuz 1962'de değişir, 5 Temmuz metinde resmî bağımsızlık günü olarak anılır.

@@ -65,7 +65,7 @@ window.YERLESIMLER_A78_AFRIKA = [
   neden:"A-AFRIKA-0078: Doğu ve Batı Büyük Erg arası vaha-ksar ('Sahra'nın kilitleri'nden); en yakın nokta Gardâye 226 km, Vargla 278 km — 29-31K/1-7D blokları noktasızdı.",
   not:"kur ÜST SINIR: Annales de Géographie 1900 (Ocak 1900 In Salah harekâtı) — 'Aussitôt la nouvelle connue, 200 hommes furent envoyés d'El Goléa' ⇒ Ocak 1900'de El Goléa'da Fransız garnizonu VAR; aynı metin 'Fort Mac-Mahon'u 'avant-postes extrêmes de notre occupation' sayar. Yaygın '1891 işgali' akademik gövdeden okunamadı (Cairn 'El Goléa, emblème du Sahara' 403) ⇒ güvenli üst sınır 1900 alındı; 1891 doğrulanırsa kur geri çekilir. Ksar çok daha eski (BnF Essentiels: 1888-89 Deporter fotoğrafı, 'ancien ksar') — öncesi FAZ 2.",
   kaynak:"'La France dans le Sahara. L'occupation d'In Salah. La mission Foureau-Lamy', Annales de Géographie IX/44 (1900), persee.fr/doc/geo_0003-4010_1900_num_9_44_6223 (gövde okundu, cümle 20 ve 36) · BnF Essentiels 'Le Ksar d'El-Goléa' (okundu) · koordinat OSM Nominatim 'El Ménia' (30.5837,2.8831)",
-  s:[{f:"1900-01-01",t:"1962-07-05",d:"fransa-cumhuriyet",kesinlik:"yil"},{f:"1962-07-05",t:"2000-12-31",d:"cezayir",kaynak:"Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
+  s:[{"f":"1900-01-01","t":"1962-07-03","d":"fransa-cumhuriyet","kesinlik":"yil"},{"f":"1962-07-03","t":"2000-12-31","d":"cezayir","kaynak":"başlangıç: Fransa'nın tanıma bildirisi, 3 Temmuz 1962 (JORF 4.7.1962, s. 6483; MJP, okundu) · Britannica (ilgili ulke maddeleri); BM/antlasma ve bagimsizlik tarihleri"}] },
 
 // ── GAMBİYA — BİLEREK NOKTA YOK ─────────────────────────────────────────────────────
 // Georgetown (MacCarthy adası, Britannica: 'founded in 1823 by Captain Alexander Grant')

@@ -1,0 +1,93 @@
+{
+ "not": "AFRIKA1912C şart commit'i ve AFRIKA1912D-0101 (Cezayir kararı dahil): metni ya da günü değişen ve silinen maddeler; cezayir künyesinin özeti de değişti; çeviri yapılmadı",
+ "maddeler": [
+  {
+   "kimlik": "m-030535",
+   "dosya": "data/devletler.js",
+   "t": "1962-03-18"
+  },
+  {
+   "kimlik": "m-030546",
+   "dosya": "data/devletler.js",
+   "t": "1962-07-03"
+  },
+  {
+   "kimlik": "m-030364",
+   "dosya": "data/devletler.js",
+   "t": "1958-04-01"
+  },
+  {
+   "kimlik": "m-031085",
+   "dosya": "data/devletler.js",
+   "t": "1977-12-04"
+  },
+  {
+   "kimlik": "m-031138",
+   "dosya": "data/devletler.js",
+   "t": "1979-04-01"
+  },
+  {
+   "kimlik": "m-028933",
+   "dosya": "data/kronoloji_sinir_afrika.js",
+   "t": "1917-02-06"
+  },
+  {
+   "kimlik": "m-017964",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1936-06-01"
+  },
+  {
+   "kimlik": "m-018217",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1941-11-27"
+  },
+  {
+   "kimlik": "m-018679",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-07-03"
+  },
+  {
+   "kimlik": "m-018684",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1962-10-09"
+  },
+  {
+   "kimlik": "m-018707",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1966-10-04"
+  },
+  {
+   "kimlik": "m-018742",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1974-09-12"
+  },
+  {
+   "kimlik": "m-018774",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-09-21"
+  },
+  {
+   "kimlik": "m-018778",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1979-12-12"
+  },
+  {
+   "kimlik": "m-018781",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1980-04-18"
+  },
+  {
+   "kimlik": "m-018819",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1991-05-29"
+  },
+  {
+   "kimlik": "m-018865",
+   "dosya": "data/kronoloji_sinir_halef_1923_2000.js",
+   "t": "1995-08-21"
+  }
+ ],
+ "silinen": [
+  "m-018777"
+ ]
+}
