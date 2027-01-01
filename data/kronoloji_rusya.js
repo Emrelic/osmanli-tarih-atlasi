@@ -159,7 +159,7 @@ window.KRONOLOJI_RUSYA = [
   yer_id:"Moskova",
   d:"IV. İvan'ın 1591'de şüpheli koşullarda ölen küçük oğlu Dmitri olduğunu iddia eden bir kişi, Polonya-Litvanya desteğiyle Rusya'ya girdi; 1605'te Godunov'un ölümünün ardından Moskova'ya girip çar ilan edildi. Kimliği tartışmalı bu figür, Smuta döneminin dış müdahaleye açık kaosunun simgesidir.",
   kaynak:"Riasanovsky & Steinberg, A History of Russia" },
-{ kimlik:"m-012100","ic_not":"EMRELIC-481-530-0101: gün Gregoryene çevrildi, metin okunan kaynakla yazıldı · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür.","ic_not_takvim":"Kaynak günü 20-21 Eylül 1610 Jülyen = 30 Eylül-1 Ekim Gregoryen; eski kayıt (21 Eylül) Jülyen gündü.","gun":"1 Ekim 1610","toprak":true,  t:"1610-10-01", b:"Polonya kuvvetleri Moskova'yı işgal etti", tur:"kayip", onem:4, dunya:3, kapsam:"dis",
+{ kimlik:"m-012100","ic_not":"EMRELIC-481-530-0101: gün Gregoryene çevrildi, metin okunan kaynakla yazıldı · Koşu 1231b'ye yetişmedi; 1231b'den sonraki ilk tam koşuda görünür. · KUSUR4-0101: başlık gövdeyle ve Bain s. 182 ile uyumlu kılındı","ic_not_takvim":"Kaynak günü 20-21 Eylül 1610 Jülyen = 30 Eylül-1 Ekim Gregoryen; eski kayıt (21 Eylül) Jülyen gündü.","gun":"1 Ekim 1610","toprak":true,  t:"1610-10-01", b:"Boyarlar Polonya askerini Kremlin'e aldı", tur:"kayip", onem:4, dunya:3, kapsam:"dis",
   etiket:["askeri","kayip","konu-askeri"],
   yer_id:"Moskova",
   d:"Klushino yenilgisinden sonra Çar Şuyskiy tahttan indirildi. Boyarlar Polonya kralının oğlu Władysław'a bağlılık bildirdi ve 20-21 Eylül (30 Eylül-1 Ekim) gecesi Polonya askerini Kremlin'e aldı. Hetman Żółkiewski kentten ayrılırken birkaç bin kişilik garnizonu Gosiewski'ye bıraktı.",

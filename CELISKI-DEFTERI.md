@@ -3756,3 +3756,6 @@ Dizdar 2005: Samobor-Glina-Dvor-Jajce-Fojnica-Višegrad · DA Pam 20-243 (1954):
 
 ## Ç-SAVAS-ISGAL-0101-4 (Moskova garnizonunun teslimi 1612, 1 Ocak 2027)
 Nisbet Bain 1908, s. 185: 22 Ekim 1612 (Jülyen; 1 Kasım) · Bol'shaya rossiyskaya entsiklopediya (arama özeti): 22 Ekim Kitay-gorod'un alınışı, garnizonun teslimi 27 Ekim (6 Kasım). KARAR: AÇIK; haritada 6 Kasım kaldı, üçüncü kaynak okunmadı.
+
+## Ç-SAVAS-ISGAL-0101-5 (Yueyang'ın alınışı 1938, 1 Ocak 2027)
+Japan Year Book 1939-40, günlük: 11 Kasım 1938 · China Year Book 1939: 12 Kasım. KARAR: AÇIK; haritada 11 Kasım kaldı, üçüncü kaynak okunmadı.
