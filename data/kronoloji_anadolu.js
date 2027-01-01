@@ -430,11 +430,6 @@ window.KRONOLOJI_ANADOLU = [
   d:"Kuruluş yıllarında Selçuklular, Bizans idaresindeki Batı Anadolu'ya akın yaptıklarında ele geçirdikleri Rum ailelerini kendi ülkelerine göç ettirip geniş araziler, çiftçilik araçları vererek beş yıl vergiden muaf tutuyordu; din ve milliyet farkı gözetmeyen bu adil yönetim sebebiyle Bizans idaresindeki bazı Rumlar da kendiliğinden Selçuklu topraklarına göç ediyordu.",
   kaynak:"selcuklular", kapsam_genis:true },
 
-{ kimlik:"m-004880","toprak":true,  taraflar:["selcuklu"], t:"1081-01-01", b:"Süleyman Şah - Bizans barış antlaşması (Drakon Çayı sınırı)", tur:"antlasma",
-  onem:3, dunya:3, kapsam:"dis", etiket:["Bizans", "antlaşma", "sınır", "konu-idari", "konu-diplomasi"],
-  yer_id:"İzmit",
-  d:"I. Süleyman Şah ile İmparator I. Aleksios Komnenos arasında yapılan antlaşmayla İzmit-İstanbul arasındaki Drakon (Dragos) çayı iki devlet arasında sınır kabul edildi. Bizans kaynaklarına göre Selçuklu hükümdarı Boğaziçi kıyılarında gümrük daireleri kurdurup gemilerden vergi almaktaydı.",
-  kaynak:"selcuklular" },
 
 { kimlik:"m-004890","toprak":true,  taraflar:["selcuklu"], t:"1082-01-01", b:"Süleyman Şah sultan unvanını aldı", tur:"hukumdar",
   onem:2, dunya:2, kapsam:"ic", etiket:["unvan", "Süleyman Şah", "konu-hanedan"],

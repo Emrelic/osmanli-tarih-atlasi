@@ -63,13 +63,6 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
   taraflar:["karesi"], etiket:["savas","askeri","konu-askeri"], ic_not_t:"LAB2-3112: t 1334-01-01 → 1334-09-01; dayanak: [yalnız ay teyitli; gün teyitsiz] Hicrî Muharrem 735 = 1334-09-01/1334-09-30 (Jülyen, tablo hesabı) ∩ kaynağın mîlâdî ayı Eylül 1334 → kesişimin ilk günü 1334-09-01 (CLAUDE.md hicrî kuralı). Tek kaynak: TDV Karesioğulları.", kesinlik:"ay", ic_not_gun:"LAB2-3112: önceki gün etiketi «735 Muharremi (Eylül 1334) — TDV karesiogullari; gün yok»" },
 
 // === TÂCEDDİNOĞULLARI (taceddin) ===========================================
-{ kimlik:"m-008746","toprak":true,  t:"1379-01-01", k:"siyaset", tur:"siyaset", onem:4, dunya:1, kapsam:"dis",
-  b:"Tâceddin Bey Niksar'da Kadı Burhâneddin ile Eretna kuvvetlerini bozdu, Eretna'ya vergiyi kesip bağımsızlaştı",
-  gun:"781 (1379) ilkbaharı — TDV taceddinogullari; gün yok",
-  yer_id:"Niksar", d:"1379 ilkbaharında Niksar'a saldıran Kadı Burhâneddin ile Eretna Beyi Alâeddin Ali'nin kuvvetlerini bozan Tâceddin Bey, Eretna Beyliği'ne vergi vermeyi kesti ve bağımsız hareket etmeye başladı. Canik bölgesindeki bu küçük beylik böylece Orta Karadeniz'de Eretna sonrası kargaşanın bağımsız aktörlerinden biri oldu.",
-  ic_not_d:"Niksar'ın atlas yerleşimi bu turda doğrulanmadı ⇒ yer_id boş.",
-  kaynak:"TDV: taceddinogullari ('1379 ilkbaharında Niksar'a saldıran Kadı Burhâneddin ile Eretna Beyi Alâeddin Ali'nin kuvvetlerini bozan Tâceddin Bey, Eretna Beyliği'ne vergi vermeyi kesti; 781'den (1379) itibaren de bağımsız hareket etmeye başladı')",
-  taraflar:["taceddin","eretna"], etiket:["siyaset","konu-siyasi"] },
 
 
 { kimlik:"m-008944","toprak":true,  t:"1392-01-01", k:"siyaset", tur:"siyaset", onem:4, dunya:1, kapsam:"dis",
@@ -96,12 +89,7 @@ window.KRONOLOJI_COK_INCE_ANADOLU_IRAN = [
   taraflar:["esrefogullari"], etiket:["hukumdar","konu-hanedan"] },
 
 // === KUTLUĞHANLILAR (kutlughanli) ==========================================
-{ kimlik:"m-006901","toprak":false,  t:"1235-01-01", k:"olum", tur:"olum", onem:4, dunya:1, kapsam:"dis",
-  b:"Kirman hükümdarı Barak Hâcib öldü — Moğollara yardımından sonra",
-  gun:"1235 (TDV kutlughanlilar gün vermez)",
-  yer_id:"", odak_yer:"Kirman", ic_not_odak:"hanedanın merkezi — ölüm yeri kaynakta yok", d:"Harezmşahların hizmetinden yükselip Kirman'a hâkim olan hanedanın kurucusu Barak Hâcib, Sîstan'ı almaya çalışan Moğol ordusuna yardım ettiği yıl öldü. Barak'ın Moğollarla erken uzlaşması, küçük Kirman hanedanının İlhanlı çağında yarım asır daha yaşamasının temeli oldu.",
-  kaynak:"TDV: kutlughanlilar ('1235'te Sîstan'ı zaptetmeye çalışan Moğol ordusuna yardım eden Barak aynı yıl öldü')",
-  taraflar:["kutlughanli"], etiket:["hukumdar","olum","konu-hanedan"] },
+{ kimlik:"m-006901", toprak:false, t:"1235-01-01", k:"olum", tur:"olum", onem:4, dunya:1, kapsam:"dis", b:"Kirman hükümdarı Barak Hâcib öldü — Moğollara yardımından sonra", gun:"1235 (TDV kutlughanlilar gün vermez)", yer_id:"", odak_yer:"Kirman", ic_not_odak:"hanedanın merkezi — ölüm yeri kaynakta yok", d:"Harezmşahların hizmetinden yükselip Kirman'a hâkim olan hanedanın kurucusu Barak Hâcib, Sîstan'ı almaya çalışan Moğol ordusuna yardım ettiği yıl öldü. Yerine yeğeni ve damadı Kutbüddin Muhammed geçti, ama kısa süre sonra Moğollar Barak'ın oğlu Rükneddin Mübârek Hoca'yı tahta çıkardı. Barak'ın Moğollarla erken uzlaşması, küçük Kirman hanedanının İlhanlı çağında yarım asır daha yaşamasının temeli oldu.", kaynak:"TDV: kutlughanlilar ('1235'te Sîstan'ı zaptetmeye çalışan Moğol ordusuna yardım eden Barak aynı yıl öldü') · TDV: kutlughanlilar (KUTLUĞHANLILAR) · TDV İslâm Ansiklopedisi, «KUTLUĞHANLILAR» https://islamansiklopedisi.org.tr/kutlughanlilar — «1235’te Sîstan’ı zaptetmeye çalışan Moğol ordusuna yardım eden Barak aynı yıl öldü» ; https://kureansiklopedi.com/tr/detay/kutlughanlilar (Kutluğhanlılar maddesi)", taraflar:["kutlughanli", "mogol-imparatorlugu"], etiket:["hukumdar", "olum", "konu-hanedan", "hanedan-degisimi"], kisiler:"Barak Hâcib, Kutbüddin Muhammed, Rükneddin Mübârek Hoca", ic_not_ikiz:"İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Harezmşahların hizmetinden yükselip Kirman'a hâkim olan hanedanın kurucusu Barak Hâcib, Sîstan'ı almaya çalışan Moğol ordusuna yardım ettiği yıl öldü. Barak'ın Moğollarla erken uzlaşması, küçük Kirman hanedanının İlhanlı çağında yarım asır daha yaşamasının temeli oldu.» ‖ «Barak öldü; Kutbüddin Muhammed geçti, Moğollar Rükneddin'i tahta çıkardı» (m-006899, kronoloji_cok_once1281_iran.js, 1235-01-01 · 1235 (gün bilinmiyor)) metni: «Sîstan'ı almaya çalışan Moğol ordusuna yardım eden Barak öldü. Yerine yeğeni Kutbüddin geçti, ama kısa süre sonra Moğollar Barak'ın oğlu Rükneddin'i tahta çıkardı.» notu: taraf düşürüldü [kutlughanli]: aynı olay kronoloji_cok_ince_anadolu_iran.js: \"Kirman hükümdarı Barak Hâcib öldü — Moğollara yardımından sonra\" ile o künyede zaten var. ÇİFT TEYİT (UMIT 16.12.2026, yıl düzeyi): TDV kutlughanlilar + Rashid al-Din, The Successors of Genghis Khan (çev. J. A. Boyle), Columbia UP, 1971 s.78 (1234-35 aralığı). ‖ «Barak Hâcib Moğollara yardım ettikten sonra öldü; yeğeni ve damadı Kutbüddin Muhammed geçti, ardından Moğollar Barak'ın oğlu Rükneddin Mübârek Hoca'yı tahta çıkardı.» (m-023175, devletler.js, 1235-01-01)" },
 
 { kimlik:"m-007257","toprak":false,  t:"1257-01-01", k:"hukumdar", tur:"hukumdar", onem:4, dunya:1, kapsam:"ic",
   b:"Kutluğ Terken Hatun Kirman hükümdarı oldu",

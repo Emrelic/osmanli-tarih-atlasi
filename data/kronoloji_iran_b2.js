@@ -62,11 +62,6 @@ window.KRONOLOJI_IRAN_B2 = [
   ic_not:"DÜZELTME (EMRELİC, 9 Aralık 2026): ajan ay düzeyinde bilinen tarihi ayın 1'ine koymuştu (1153-04-01); CLAUDE.md gereği gün yoksa YYYY-01-01 yazılır, bu yüzden t 1153-01-01 yapıldı (ay: 04 teyitli, gün yok). Yalnız ay teyitli (Nisan 1153 ∩ Muharrem 548); gün teyitsiz → ayın 1'i yazıldı, 'ay hassasiyeti' olarak oku. Çift kaynak (TDV Sencer + TDV Merv) yıl düzeyinde aynı; günü iki TDV maddesi de vermiyor. Merv'in yağma günü yok." },
 
 // === B) HÂRİZMŞAHLAR VE MOĞOL İSTİLASI =====================================
-{ taraflar: ["harizmsah"], kimlik:"m-038449","toprak":true,  t:"1204-01-01", b:"Hârizmşah Alâeddin Muhammed Nîşâbur, Merv ve Serahs'ı zaptetti", tur:"toprak-kazanc", onem:4, dunya:2, kapsam:"ic",
-  etiket:["savas","toprak-kazanc","konu-askeri"], yer_id:"Nîşâbur",
-  d:"Hârizmşah Alâeddin Muhammed, Horasan'ın büyük şehirleri Nîşâbur, Merv ve Serahs'ı ele geçirdi. Bu zaptlar Hârizmşahlar'ı Gûrlular'ın karşısında Horasan'ın hâkimi yaptı ve devletin İran platosuna yayılmasının temelini attı.",
-  kaynak:"TDV İslâm Ansiklopedisi, «Hârizmşahlar» md. (Aydın Taneri), https://islamansiklopedisi.org.tr/harizmsahlar — «Alâeddin Nîşâbur, Merv ve Serahs'ı zaptetti (1204)»",
-  ic_not:"yalnız yıl teyitli; gün/ay yok → YYYY-01-01. «Gûrlular'ın karşısında hâkim yaptı» çıkarımı TDV cümlesinde yok, atlasın Gûrlu künyesinden gelen bağlamdır; kesin hüküm değil." },
 { taraflar: ["mogol-imparatorlugu", "harizmsah"], kimlik:"m-038457","toprak":true,  t:"1220-01-01", b:"Semerkant Moğollar'a teslim oldu", tur:"toprak-kazanc", onem:5, dunya:3, kapsam:"ic",
   etiket:["savas","isgal","konu-askeri"], yer_id:"Semerkant",
   d:"Buhara'nın düşmesinden birkaç hafta sonra Semerkant da Cengiz Han'a teslim oldu. Hârizmşah Muhammed bu sırada şehirleri savunmak yerine batıya çekilmişti; Mâverâünnehir bütünüyle Moğol eline geçti.",

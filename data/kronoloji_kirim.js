@@ -289,11 +289,6 @@ window.KRONOLOJI_KIRIM = [
   
   d:"Osmanlı'ya karşı bağımsız hareket etmeye çalışan İnâyet Giray, IV. Murad'ın emriyle idam edildi; Osmanlı'nın gerektiğinde bir hanı fiilen ortadan kaldırabilecek gücünün açık göstergesi.",
   kaynak:"giray (TDV)", yer_id:"İstanbul" },
-{ kimlik:"m-012368","toprak":true,  t:"1637-06-18", b:"Don Kazakları Azak Kalesi'ni ele geçirdi", tur:"toprak-kayip", onem:4, dunya:3, kapsam:"dis",
-  etiket:["askeri","toprak-kayip","konu-askeri"],
-  yer_id:"Azak",
-  d:"Don Kazakları, Kırım'ın kuzeydoğu sınırındaki kilit kale Azak'ı ele geçirdi ve beş yıl boyunca elinde tuttu (\"Azak Oturumu\"); Osmanlı-Kırım kuvvetleri kaleyi ancak 1642'de geri aldı.",
-  kaynak:"kirim (TDV)", ic_not_kaynak:"data/yerlesimler.js:524 ile tarih birebir örtüşüyor" },
 
 // === E) KAZAK MÜCADELESİ VE OTUZ YIL SAVAŞLARI (1644-1681) ==================
 { kimlik:"m-012444","toprak":false,  t:"1644-01-01", b:"III. İslâm Giray'ın hanlığı başladı; Bahçesaray darphânesinde sikke basımı başladı", tur:"hukumdar", onem:3, dunya:1, kapsam:"ic",

@@ -25,29 +25,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "kaynak": "Linghu Defen vd., Zhou shu (636), juan 6 «Wudi xia»: «甲午，帝入鄴城 … 封齊開府、洛州刺史獨孤永業為應國公» — https://zh.wikisource.org/wiki/周書/卷06 | gün: 甲午 = 577-02-23 ÜST SINIR; gerçek devir günü okunmadı",
   "sinir_id": []
  },
- { "kimlik":"m-001975","toprak":true, 
-  "t": "0619-05-25",
-  "devlet": "sui-zheng-wang-shichong",
-  "taraflar": [
-   "sui-zheng-wang-shichong",
-   "sui"
-  ],
-  "b": "Wang Shichong Yue Wang Tong'u indirip Zheng'i kurdu: Luoyang Zheng'in başkenti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Luoyang",
-  "yer_id": "Luoyang",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Luoyang'daki Sui yönetimi (Yue Wang Tong) Wang Shichong tarafından ilga edildi; Luoyang Zheng devletinin başkenti oldu.",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «夏四月乙巳，王世充篡越王侗位，僭稱天子，國號鄭» — https://zh.wikisource.org/wiki/舊唐書/卷1 | gün: 乙巳 = 619-05-25 (artık ay modeli; 619-03-26 adayı reddedildi)",
-  "sinir_id": []
- },
+ { "kimlik": "m-001975", "toprak": true, "t": "0619-05-25", "devlet": "sui-zheng-wang-shichong", "taraflar": ["sui-zheng-wang-shichong", "sui"], "b": "Wang Shichong Yue Wang Tong'u indirip Zheng'i kurdu: Luoyang Zheng'in başkenti", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Luoyang", "yer_id": "Luoyang", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Luoyang'daki Sui yönetimi başındaki Wang Shichong, Yue Wang Yang Tong'u Hanliang Salonu'nda kendi yerine feragat ettirip \"Zheng\" adıyla imparatorluk ilan etti ve \"Kaiming\" yıl adını koydu. Akrabalarını krallıklara atadı; Luoyang Zheng devletinin başkenti oldu.", "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «夏四月乙巳，王世充篡越王侗位，僭稱天子，國號鄭» — https://zh.wikisource.org/wiki/舊唐書/卷1 | gün: 乙巳 = 619-05-25 (artık ay modeli; 619-03-26 adayı reddedildi) · Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji» (武德二年): «夏四月乙巳，王世充篡越王侗位，僭稱天子，國號鄭» — https://zh.wikisource.org/wiki/舊唐書/卷1 | Jiu Tang shu juan 54: «四月，假為侗詔策禪位，遣兄世惲廢侗於含涼殿，世充僭即皇帝位，建元曰開明，國號鄭» — https://zh.wikisource.org/wiki/舊唐書/卷54", "sinir_id": [], "odak_yer": ["Luoyang"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Luoyang'daki Sui yönetimi (Yue Wang Tong) Wang Shichong tarafından ilga edildi; Luoyang Zheng devletinin başkenti oldu.» ‖ «Wang Shichong Yue Wang Tong'u tahttan indirip Zheng devletini ilan etti» (m-001976, kronoloji_cok_dogu_500_1281.js, 0619-05-25 · 武德二年四月乙巳) metni: «Luoyang'daki Sui yönetimi başındaki Wang Shichong, Yue Wang Yang Tong'u Hanliang Salonu'nda kendi yerine feragat ettirip \"Zheng\" adıyla imparatorluk ilan etti ve \"Kaiming\" yıl adını koydu. Akrabalarını krallıklara atadı.» notu: Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 乙巳 → 619-05-25 (artık 4. ay modeli; 619-03-26 adayı bir ay önce, 60 gün farkla; metin 夏 = yaz, 5. ay sonu seçildi). Çift teyit (juan 1 ve 54)." },
  { "kimlik": "m-001990", "toprak": true, "t": "0621-06-04", "devlet": "tang", "taraflar": ["tang", "sui-zheng-wang-shichong"], "b": "Wang Shichong Luoyang'ı teslim etti: Luoyang Tang'a geçti, Zheng sona erdi", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Luoyang", "yer_id": "Luoyang", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Hulao'da Dou Jiande'nin yakalanmasından yedi gün sonra Wang Shichong ordusuyla Tang ordugâhına gelip teslim oldu; Henan Tang'a katıldı ve Luoyang eski adıyla Tang'ın «Luozhou» merkezi oldu. Shu'ya sürülmesine karar verilen Wang, yola çıkmadan düşmanları tarafından öldürüldü.", "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji»: «丙寅，王世充舉東都降，河南平» — https://zh.wikisource.org/wiki/舊唐書/卷1 | gün: 丙寅 = 621-06-04 · Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji» (武德四年): «丙寅，王世充舉東都降，河南平 … 流王世充於蜀，未發，為仇人所害» — https://zh.wikisource.org/wiki/舊唐書/卷1 · Liu Xu vd., Jiu Tang shu, juan 53-56 (Li Mi: 號為魏公…二月…即位，稱元年; Wang Shichong: 世充僭即皇帝位，建元曰開明，國號鄭; Xiao Xian: 自稱梁王…義寧二年，僭稱皇帝; Xue Ju: 自稱西秦霸王，建元為秦興) — zh.wikisource.org/wiki/舊唐書/卷53-56 (okundu)", "sinir_id": [], "odak_yer": ["Luoyang"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. Silinen maddedeki «Chang'an yoluna çıkmadan» ifadesi alıntılanan Jiu Tang shu cümlesine (流王世充於蜀，未發) göre düzeltildi. önceki metin: «Hulao yenilgisinden bir hafta sonra Wang Shichong ordusuyla teslim oldu; Henan Tang'a katıldı ve Luoyang eski adıyla Tang'ın \"Luozhou\" merkezi oldu.» ‖ önceki başlık: «Wang Shichong Luoyang'ı teslim etti: Luoyang Tang'a geçti» ‖ «Wang Shichong Luoyang'ı teslim etti; Zheng sona erdi» (m-001991, kronoloji_cok_dogu_500_1281.js, 0621-06-04 · 武德四年五月丙寅) metni: «Hulao'da Dou Jiande'nin yakalanmasından yedi gün sonra Wang Shichong ordusuyla Tang ordugahına gelip teslim oldu; Henan Tang'a katıldı. Wang Chang'an yoluna çıkmadan düşmanları tarafından öldürüldü.» notu: Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙寅 → 621-06-04. ‖ «Zheng (Wang Shichong, 鄭) sona erdi» (m-020494, devletler.js, 0621-01-01) notu: (yalnız yılı biliniyor)", "kisiler": "Wang Shichong, Dou Jiande" },
  { "kimlik":"m-002364","toprak":true, 
   "t": "0690-10-16",
@@ -587,33 +565,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": []
  },
  { "kimlik": "m-003520", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «u; Sichuan Sonraki Tang’a geçti. (Çengdu (Chengdu) sahibi Önceki Shu (Qian Shu) Krallığı → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Çengdu (Chengdu) yerleşiminin sahibi Önceki Shu iken Sonraki Tang oldu.»", "toprak": true, "t": "0925-12-08", "devlet": "sonraki-tang-5hanedan", "taraflar": ["sonraki-tang-5hanedan", "onceki-shu"], "b": "Çengdu (Chengdu): Sonraki Tang Sichuan’ı fethetti; Wang Yan Chengdu’da teslim oldu, Önceki Shu sona erdi", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Çengdu (Chengdu)", "yer_id": "Çengdu (Chengdu)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "ic_not_ham_d": "Li Jiji ve Guo Chongtao komutasındaki Tang ordusu Chengdu’ya ilerlerken Önceki Shu imparatoru Wang Yan, Qiqiqiao’da (Yedi Li Köprüsü) teslim oldu; Sichuan Sonraki Tang’a geçti. (Çengdu (Chengdu) sahibi onceki-shu → sonraki-tang-5hanedan) ‖ Çengdu (Chengdu) yerleşiminin sahibi Önceki Shu iken Sonraki Tang oldu. Ayrıntı ve kaynak aşağıdadır.", "d": "Li Jiji ve Guo Chongtao komutasındaki Tang ordusu Chengdu’ya ilerlerken Önceki Shu imparatoru Wang Yan, Qiqiqiao’da (Yedi Li Köprüsü) teslim oldu; Sichuan Sonraki Tang’a geçti.", "kaynak": "Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十一月丁未，高麗遣使者來。己酉，王衍降。»; juan 63: «魏王繼岌至成都，衍君臣面縛輿櫬，出降于七里亭。» ‖ Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十一月丁未，高麗遣使者來。己酉，王衍降。»; juan 63: «魏王繼岌至成都，衍君臣面縛輿櫬，出降于七里亭。»; devir maddesi cin3’e ait (bu kümede kaynak okunmadı). | DÜZELTME (kuyrukcin): cin2 diliminin t'si 934-01-01 (yıl düzeyi) idi, cin3 sonraki-shu diliminin f=934-03-16'sı ile arasında 74 günlük boşluk kalıyordu; t=934-03-16 yapıldı (Sima Guang ZZTJ 278: 「己巳，知祥卽皇帝位于成都」; cin3).", "ic_not_kaynak": "bitiş: Sonraki Shu künyesi f=0934-01-01 (cin3): Meng Zhixiang’ın Sonraki Shu’su", "gun": "925 (Tongguang 3), 11. ay, ganzhi 己酉 (Jülyen 925-12-08)", "kesinlik": "gun", "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Tongguang 3 (925) 11. ay 己酉 = 925-12-08 (Gregoryen 925-12-13). Künye t=0925-01-01 ise 0925-12-08 olmalı. | [01.01.2027: kaynak alanından taşınan çalışma notu] Xin Wudai shi, juan 5 (zh.wikisource.org/wiki/新五代史/卷05; okundu): «十一月丁未，高麗遣使者來。己酉，王衍降。»; juan 63: «魏王繼岌至成都，衍君臣面縛輿櫬，出降于七里亭。»; devir maddesi cin3’e ait (bu kümede kaynak okunmadı) — BEYANLI sınır.", "sinir_id": [], "odak_yer": ["Luoyang"], "ic_not_ikiz": "İKİZ2-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Li Jiji ve Guo Chongtao komutasındaki Tang ordusu Chengdu’ya ilerlerken Önceki Shu imparatoru Wang Yan, Qiqiqiao’da (Yedi Li Köprüsü) teslim oldu; Sichuan Sonraki Tang’a geçti. (Çengdu (Chengdu) sahibi Önceki Shu (Qian Shu) Krallığı → Sonraki Tang (Shatuo, Beş Hanedan)) ‖ Çengdu (Chengdu): Önceki Shu yönetimi sona erdi, Sonraki Tang yönetimi başladı.» ‖ «Sonraki Tang Sichuan’ı fethetti; Wang Yan Chengdu’da teslim oldu, Önceki Shu sona erdi» (m-003521, kronoloji_cok_dogu_500_1281.js, 0925-12-08 · 925 (Tongguang 3), 11. ay, ganzhi 己酉) notu: Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Tongguang 3 (925) 11. ay 己酉 = 925-12-08 (Gregoryen 925-12-13). Künye t=0925-01-01 ise 0925-12-08 olmalı. / Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): Tongguang 3 (925) 11. ay 己酉 = 925-12-08 (Gregoryen 925-12-13). Künye t=0925-01-01 ise 0925-12-08 olmalı." },
- { "kimlik":"m-003626", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «i Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan)) ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.»","toprak":true, 
-  "t": "0936-11-28",
-  "devlet": "liao-hanedani",
-  "taraflar": [
-   "liao-hanedani",
-   "sonraki-tang-5hanedan",
-   "sonraki-jin-5hanedan"
-  ],
-  "b": "Pekin (Hanbalık): Sonraki Jin On Altı Vilayet’i (Youzhou/Pekin ve Yunzhou/Datong dahil) Kitan’a bıraktı",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Pekin (Hanbalık) · Taiyuan",
-  "yer_id": "Pekin (Hanbalık)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "ic_not_ham_d":"Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu. (Pekin (Hanbalık) sahibi sonraki-tang-5hanedan → liao-hanedani) ‖ Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle imparator ilan edip devlet adını Jin koydu; kuruluş bildirisinde Youzhou (Pekin), Yunzhou (Datong) dahil On Altı Vilayet Kitan’a bırakıldı. (Taiyuan sahibi Sonraki Tang (Shatuo, Bes Hanedan) → Sonraki Jin (Shatuo, Bes Hanedan)) ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.", "d": "Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu. (Pekin (Hanbalık) sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Liao Hanedanı (Kitan / Hıtay)) ‖ Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle imparator ilan edip devlet adını Jin koydu; kuruluş bildirisinde Youzhou (Pekin), Yunzhou (Datong) dahil On Altı Vilayet Kitan’a bırakıldı. ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.",
-  "kaynak": "Xin Wudai shi, juan 8 «Jin benji» (zh.wikisource.org/wiki/新五代史/卷08; okundu): «十一月丁酉，皇帝即位，…國號晉。以幽、涿、薊、檀、順、瀛、莫、蔚、朔、雲、應、新、媯、儒、武、寰州入于契丹。» ‖ Ouyang Xiu, Xin Wudai shi, juan 8 «Jin ben ji» (zh.wikisource.org/wiki/新五代史/卷08, okundu): 「十一月丁酉，皇帝即位，……國號晉。以幽、涿、薊、檀、順、瀛、莫、蔚、朔、雲、應、新、媯、儒、武、寰州入于契丹。」 · Ouyang Xiu, Xin Wudai shi, juan 7 «Tang Fei-di ben ji» (zh.wikisource.org/wiki/新五代史/卷07, okundu): 「丁酉，契丹立晉。閏月甲子，楊光遠殺張敬達，……辛巳，皇帝崩。〈年五十一，帝自焚死，晉高祖命葬其燼骨於徽陵域中。〉」",
-  "gun": "936, 11. ay, ganzhi 丁酉 (Jülyen 936-11-28)",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 11. ay 丁酉 = 936-11-28. Bildiri (936-11-28) devri başlatır; harita-belge teslimi Liao shi 4’e göre 938-11 (bkz. kronoloji). Devir günü Xin Wudai’yi izledi (BEYANLI: fiilî teslim 936–938 arası).",
-  "sinir_id": []
- },
+ { "kimlik": "m-003626", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «i Sonraki Tang (Shatuo, Beş Hanedan) → Sonraki Jin (Shatuo, Beş Hanedan)) ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.»", "toprak": true, "t": "0936-11-28", "devlet": "liao-hanedani", "taraflar": ["liao-hanedani", "sonraki-tang-5hanedan", "sonraki-jin-5hanedan"], "b": "Pekin (Hanbalık): Sonraki Jin On Altı Vilayet’i (Youzhou/Pekin ve Yunzhou/Datong dahil) Kitan’a bıraktı", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Pekin (Hanbalık) · Taiyuan · Youzhou (Pekin yöresi)", "yer_id": "Pekin (Hanbalık)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "ic_not_ham_d": "Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu. (Pekin (Hanbalık) sahibi sonraki-tang-5hanedan → liao-hanedani) ‖ Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle imparator ilan edip devlet adını Jin koydu; kuruluş bildirisinde Youzhou (Pekin), Yunzhou (Datong) dahil On Altı Vilayet Kitan’a bırakıldı. (Taiyuan sahibi Sonraki Tang (Shatuo, Bes Hanedan) → Sonraki Jin (Shatuo, Bes Hanedan)) ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.", "d": "Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle Taiyuan'da imparatorluğunu ilan edip devlet adını Jin koydu (Sonraki Jin) ve Kitan’a bağımlılığı kabul etti. Kuruluş bildirisiyle On Altı Vilayet (Youzhou/Pekin, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou/Datong ve Huanzhou) Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu; On Altı Vilayet sonraki yüzyılda Song-Liao sınırını belirledi.", "kaynak": "Xin Wudai shi, juan 8 «Jin benji» (zh.wikisource.org/wiki/新五代史/卷08; okundu): «十一月丁酉，皇帝即位，…國號晉。以幽、涿、薊、檀、順、瀛、莫、蔚、朔、雲、應、新、媯、儒、武、寰州入于契丹。» ‖ Ouyang Xiu, Xin Wudai shi, juan 8 «Jin ben ji» (zh.wikisource.org/wiki/新五代史/卷08, okundu): 「十一月丁酉，皇帝即位，……國號晉。以幽、涿、薊、檀、順、瀛、莫、蔚、朔、雲、應、新、媯、儒、武、寰州入于契丹。」 · Ouyang Xiu, Xin Wudai shi, juan 7 «Tang Fei-di ben ji» (zh.wikisource.org/wiki/新五代史/卷07, okundu): 「丁酉，契丹立晉。閏月甲子，楊光遠殺張敬達，……辛巳，皇帝崩。〈年五十一，帝自焚死，晉高祖命葬其燼骨於徽陵域中。〉」 · Toronto east.library.utoronto.ca/node/28218 · http://www.chinaknowledge.de/History/Song/liao-event.html", "gun": "936, 11. ay, ganzhi 丁酉 (Jülyen 936-11-28)", "kesinlik": "gun", "ic_not": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 11. ay 丁酉 = 936-11-28. Bildiri (936-11-28) devri başlatır; harita-belge teslimi Liao shi 4’e göre 938-11 (bkz. kronoloji). Devir günü Xin Wudai’yi izledi (BEYANLI: fiilî teslim 936–938 arası).", "sinir_id": [], "odak_yer": ["Datong"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu. (Pekin (Hanbalık) sahibi Sonraki Tang (Shatuo, Beş Hanedan) → Liao Hanedanı (Kitan / Hıtay)) ‖ Taiyuan (Hedong) valisi Shi Jingtang, Kitan desteğiyle imparator ilan edip devlet adını Jin koydu; kuruluş bildirisinde Youzhou (Pekin), Yunzhou (Datong) dahil On Altı Vilayet Kitan’a bırakıldı. ‖ Hedong valisi Shi Jingtang Kitan desteğiyle Taiyuan'da imparatorluğunu ilan etti; kendi üssü olan şehir Sonraki Jin'e geçti.» ‖ «Shi Jingtang Kitan’a On Altı Vilayet’i bıraktı (Yanyun)» (m-003627, kronoloji_cok_dogu_500_1281.js, 0936-11-28 · 936, 11. ay, ganzhi 丁酉 (Jülyen 936-11-28)) metni: «Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu.» notu: Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 11. ay 丁酉 = 936-11-28. Bildiri (936-11-28) devri başlatır; harita-belge teslimi Liao shi 4’e göre 938-11 (bkz. kronoloji). Devir günü Xin Wudai’yi izledi (BEYANLI: fiilî teslim 936–938 arası). ‖ «Shi Jingtang Kitan'a on altı vilayeti bıraktı» (m-003628, kronoloji_cok_dogu_500_1281.js, 0936-11-28 · Tianfu 1. yıl 11. ay 丁酉 günü (936-11-28)) metni: «Kitan desteğiyle Taiyuan'da imparatorluğunu ilan eden Shi Jingtang, Youzhou (Pekin), Jizhou, Yunzhou (Datong) ve Shuozhou dahil on altı vilayeti Kitan'a bıraktı; bu «On Altı Vilayet» sonraki yüzyılda Song-Liao sınırını belirledi.» notu: 丁酉 = 936-11-28 JDN hesabı (Gregoryen 936-12-03). Youzhou/Yunzhou için atlas yerleşim kaydı olmadığı için tur toprak değil «antlasma». / Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 0936-11-28 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0936-12-03; 1582 öncesi gün Jülyen kalır ‖ «Kitan'a On Altı Vilayet bırakıldı ve Kitan'a bağımlılık kabul edildi.» (m-021353, devletler.js, 0936-01-01) kaynak sayılmayan atıf: https://www.britannica.com:443/print/article/208994 ‖ «Shi Jingtang Kitan desteğiyle isyan edip Sonraki Tang'ı yıktı; Kitan'a On Altı Vilayet verildi.» (m-021355, devletler.js, 0936-01-01) kaynak sayılmayan atıf: https://www.britannica.com:443/print/article/208994 ‖ «Kitanlar Shi Jingtang'ı Geç Jin imparatoru olarak tahta oturttu; Geç Jin Liao'nun vasalı oldu.» (m-021361, devletler.js, 0936-11-28) kaynak sayılmayan atıf: https://en.wikipedia.org/wiki/Liao_dynasty" },
  { "kimlik":"m-003691", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «u aldı ve Wang ailesinin Min devletine son verdi; Fuzhou Güney Tang’ın eline geçti. (Fuzhou sahibi Min Krallığı → Güney Tang (Nan Tang) Krallığı) ‖ Fuzhou yerleşiminin sahibi Min iken Güney Tang oldu.»","toprak":true, 
   "t": "0945-01-01",
   "devlet": "min-krallik",
@@ -1096,33 +1048,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙酉 → Jülyen 0965-02-17 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0965-02-22; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003919", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Song generali Cao Bin Shengzhou'yu (Jinling/Nanjing) aldı ve Güney Tang hükümdarı Li Yu'yu esir etti. ‖ Nanking (Nanjing) yerleşiminin sahibi Güney Tang iken Song oldu.»","toprak":true, 
-  "t": "0976-01-01",
-  "devlet": "song",
-  "taraflar": [
-   "song",
-   "guney-tang"
-  ],
-  "b": "Cao Bin Jinling'i aldı; Güney Tang Song'a geçti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Nanking (Nanjing)",
-  "yer_id": "Nanking (Nanjing)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Song generali Cao Bin Shengzhou'yu (Jinling/Nanjing) aldı ve Güney Tang hükümdarı Li Yu'yu esir etti. ‖ Nanking (Nanjing): Güney Tang yönetimi sona erdi, Song yönetimi başladı.",
-  "kaynak": "Tuotuo vd., Song shi, juan 3 «Taizu ben ji 3» (zh.wikisource.org/wiki/宋史/卷003, okundu): 「冬十月己亥朔……十一月辛未，……乙未，曹彬克昇州，俘其國主煜，江南平，凡得州十九、軍三、縣一百八十、戶六十五萬五千六十。」 ‖ cin3 guney-tang bitişi 976-01-01 (yıl düzeyi; Song, Jinling'i 975-976 kışında aldı) ‖ BİTİŞ: Song Lian vd., Yuan shi, juan 8 «Shizu ji 5» (zh.wikisource.org/wiki/元史/卷008): 「庚午，大軍次建康府，宋沿江制置使趙溍南走，都統、權兵馬司事徐王榮、翁福、茅世雄等及鎮軍曹旺以城降」 (至元十二年 2. ay 庚午 = 1275-03-27 Jülyen) · Song shi, juan 47: 「癸酉，都統徐旺榮迎大元兵入建康府」 (德祐元年 3. ay 癸酉 ≈ 1275-03-30; iki kaynak 3 gün farkı: Yuan shi esas alındı).",
-  "gun": "Kaibao 8. yıl 11. ay 乙未 günü",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "Künye t=975-01-01 bir yıl erken (bkz. kronoloji maddesi).",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0976-01-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0976-01-06; 1582 öncesi gün Jülyen kalır"
- },
+ { "kimlik": "m-003919", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Song generali Cao Bin Shengzhou'yu (Jinling/Nanjing) aldı ve Güney Tang hükümdarı Li Yu'yu esir etti. ‖ Nanking (Nanjing) yerleşiminin sahibi Güney Tang iken Song oldu.»", "toprak": true, "t": "0976-01-01", "devlet": "song", "taraflar": ["song", "guney-tang"], "b": "Cao Bin Jinling'i aldı; Güney Tang Song'a geçti", "tur": "toprak-kazanc", "onem": 4, "dunya": 2, "kapsam": "dis", "yer": "Nanking (Nanjing)", "yer_id": "Nanking (Nanjing)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Song generali Cao Bin Shengzhou'yu (Jinling/Nanjing) aldı ve Güney Tang hükümdarı Li Yu'yu esir etti; Güney Tang sona erdi. Song 19 vilayet, 3 askerî bölge, 180 ilçe ve 655.060 hane devraldı.", "kaynak": "Tuotuo vd., Song shi, juan 3 «Taizu ben ji 3» (zh.wikisource.org/wiki/宋史/卷003, okundu): 「冬十月己亥朔……十一月辛未，……乙未，曹彬克昇州，俘其國主煜，江南平，凡得州十九、軍三、縣一百八十、戶六十五萬五千六十。」 ‖ cin3 guney-tang bitişi 976-01-01 (yıl düzeyi; Song, Jinling'i 975-976 kışında aldı) ‖ BİTİŞ: Song Lian vd., Yuan shi, juan 8 «Shizu ji 5» (zh.wikisource.org/wiki/元史/卷008): 「庚午，大軍次建康府，宋沿江制置使趙溍南走，都統、權兵馬司事徐王榮、翁福、茅世雄等及鎮軍曹旺以城降」 (至元十二年 2. ay 庚午 = 1275-03-27 Jülyen) · Song shi, juan 47: 「癸酉，都統徐旺榮迎大元兵入建康府」 (德祐元年 3. ay 癸酉 ≈ 1275-03-30; iki kaynak 3 gün farkı: Yuan shi esas alındı).", "gun": "Kaibao 8. yıl 11. ay 乙未 günü", "kesinlik": "gun", "sinir_id": [], "ic_not": "Künye t=975-01-01 bir yıl erken (bkz. kronoloji maddesi).", "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0976-01-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0976-01-06; 1582 öncesi gün Jülyen kalır", "odak_yer": ["Kaifeng"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Song generali Cao Bin Shengzhou'yu (Jinling/Nanjing) aldı ve Güney Tang hükümdarı Li Yu'yu esir etti. ‖ Nanking (Nanjing): Güney Tang yönetimi sona erdi, Song yönetimi başladı.» ‖ «Song ordusu Jinling'i aldı; Güney Tang sona erdi» (m-003922, kronoloji_cok_dogu_500_1281.js, 0976-01-01 · Kaibao 8. yıl 11. ay 乙未 günü (10. ay 己亥朔 = 975-11-06)) metni: «Cao Bin'in ordusu Shengzhou'yu (Jinling/Nanjing) alıp Güney Tang hükümdarı Li Yu'yu esir etti; Song 19 vilayet, 3 askeri bölge, 180 ilçe ve 655.060 hane devraldı.» notu: Künye t=0975-01-01 bir yıl erken: 開寶八年十一月乙未 = 976-01-01 (Jülyen). 十月己亥朔 = 975-11-06 ile ay hizası sınandı. / Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0976-01-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0976-01-06; 1582 öncesi gün Jülyen kalır" },
  { "kimlik":"m-003941", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı («Ayrıntı ve kaynak aşağıdadır» / «harita bu dönemi boş gösterir») | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Wuyue kralı Qian Chu 13 vilayeti Song'a sundu; Wuyue başkenti Hangzhou Song'a geçti. ‖ Fuzhou yerleşiminin sahibi Wuyue iken Song oldu.»","toprak":true, 
   "t": "0978-06-09",
   "devlet": "song",
@@ -1150,33 +1076,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "wuyue künyesinin t değeri (978?) bu kümenin dışındadır. | [01.01.2027: kaynak alanından taşınan çalışma notu] Song shi, juan 4 (zh.wikisource.org/wiki/宋史/卷004): 「五月乙酉，…錢俶獻其兩浙諸州」 (978-06-09; Fuzhou Hangzhou'dan devralındı, BEYANLI YAKLAŞIKLIK) ¦ BEYAN: 景炎元年 5. ay Duanzong'un Fuzhou'da tahta çıkışı (「宜中等乃立昰于福州，以爲宋主，改元景炎…改福州爲福安府」) Song hanedanı içinde; 景炎二年 (1277) 7-9. ay Song/Yuan gidiş gelişleri («九月…也的迷失將兵復取邵武，入福州») tek kalıcı gün vermiyor; 1276-12-29 devri esas.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙酉 → Jülyen 0978-06-09 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0978-06-14; 1582 öncesi gün Jülyen kalır"
  },
- { "kimlik":"m-003953","toprak":true, 
-  "t": "0979-06-03",
-  "devlet": "song",
-  "taraflar": [
-   "song",
-   "kuzey-han-10krallik"
-  ],
-  "b": "Liu Jiyuan teslim oldu; Taiyuan Song'a geçti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Taiyuan",
-  "yer_id": "Taiyuan",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Song Taizong'un Taiyuan kuşatması sonunda Kuzey Han teslim oldu.",
-  "kaynak": "Tuotuo vd., Song shi, juan 4 «Taizong ben ji 1» (zh.wikisource.org/wiki/宋史/卷004, okundu): 「五月己卯朔……癸未，進攻，……是夜，繼元遣使納款。甲申，繼元降，北漢平，凡得州十、縣四十、戶三萬五千二百二十。」; 「戊子，以榆次縣為新并州。」; 「丙申，幸城北，御沙河門樓。盡徙餘民于新城，遣使督之，既出，即命縱火。」",
-  "gun": "Taiping Xingguo 4. yıl 5. ay 甲申 günü",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "Eski şehir 979-06-15'te yakıldı; atlas noktası bugünkü Taiyuan (Yangqu yakını).",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 0979-06-03 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0979-06-08; 1582 öncesi gün Jülyen kalır"
- },
+ { "kimlik": "m-003953", "toprak": true, "t": "0979-06-03", "devlet": "song", "taraflar": ["song", "kuzey-han-10krallik"], "b": "Liu Jiyuan teslim oldu; Taiyuan Song'a geçti", "tur": "toprak-kazanc", "onem": 4, "dunya": 1, "kapsam": "dis", "yer": "Taiyuan", "yer_id": "Taiyuan", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Song imparatoru Taizong'un Taiyuan kuşatması sonunda Kuzey Han imparatoru Liu Jiyuan teslim oldu; Song 10 vilayet, 40 ilçe ve 35.220 hane devraldı.", "kaynak": "Tuotuo vd., Song shi, juan 4 «Taizong ben ji 1» (zh.wikisource.org/wiki/宋史/卷004, okundu): 「五月己卯朔……癸未，進攻，……是夜，繼元遣使納款。甲申，繼元降，北漢平，凡得州十、縣四十、戶三萬五千二百二十。」; 「戊子，以榆次縣為新并州。」; 「丙申，幸城北，御沙河門樓。盡徙餘民于新城，遣使督之，既出，即命縱火。」", "gun": "Taiping Xingguo 4. yıl 5. ay 甲申 günü", "kesinlik": "gun", "sinir_id": [], "ic_not": "Eski şehir 979-06-15'te yakıldı; atlas noktası bugünkü Taiyuan (Yangqu yakını).", "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 0979-06-03 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0979-06-08; 1582 öncesi gün Jülyen kalır", "odak_yer": ["Kaifeng"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Song Taizong'un Taiyuan kuşatması sonunda Kuzey Han teslim oldu.» ‖ «Liu Jiyuan Song'a teslim oldu; Kuzey Han sona erdi» (m-003954, kronoloji_cok_dogu_500_1281.js, 0979-06-03 · Taiping Xingguo 4. yıl 5. ay 甲申 günü (ay başı 己卯朔)) metni: «Song imparatoru Taizong Taiyuan'u kuşatınca Kuzey Han imparatoru Liu Jiyuan teslim oldu; Song 10 vilayet, 40 ilçe ve 35.220 hane devraldı.» notu: Künye t=0979-01-01 yıl düzeyinde; gün 甲申 = 979-06-03. / Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 0979-06-03 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0979-06-08; 1582 öncesi gün Jülyen kalır" },
  { kimlik:"m-006766", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» · «Ayrıntı ve kaynak aşağıdadır.» · «‖ Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.» | DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «an'ın son seferinde Batı Xia hükümdarı Li Xian altıncı ayda teslim oldu; başkent Zhongxing/Xingqing Moğol İmparatorluğu'na geçti. ‖ Dunhuang yerleşiminin sahibi Batı Xia iken Moğol İmparatorluğu oldu.»","toprak":true,  odak_yer:["Karaşar (Yanqi)","Andican"],
   "t": "1227-01-01",
   "devlet": "cagatay",
@@ -3893,32 +3793,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Norman künyesi t=1160-01-01 (ay Ocak); Mehdiye zincirinde 1160-01-12 | [01.01.2027: kaynak alanından taşınan çalışma notu] Kâbis özelinde kaynak bulunamadı: ABİ MERKEZ: Mehdiye (Norman Afrika başkenti) — BEYANLI YAKLAŞIKLIK; Mehdiye zincirinde 1160-01-12"
  },
- { "kimlik":"m-005918","toprak":true, 
-  "t": "1172-01-01",
-  "devlet": "kesmir",
-  "taraflar": [
-   "kesmir",
-   "lohara"
-  ],
-  "b": "Lohara hanedanı sona erdi, Keşmir halkın seçtiği Vuppadeva soyuna geçti",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Srinagar (Keşmir)",
-  "yer_id": "Srinagar (Keşmir)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Vantideva'dan (1165-1172) sonra halk Vuppadeva'yı kral seçti; Srinagar bu yeni (Lohara olmayan) Keşmir hanedanının elinde kaldı.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kashmir: Second Lohara Dynasty»: \"Vantideva (A.D. 1165-1172) one after the other. Vantideva was the last king of the dynasty\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kashmir: Advent of the Muslim Rule»: \"the people elected one Vuppadeva as their king\"",
-  "kesinlik": "yil",
-  "sinir_id": [],
-  "gun": "1172",
-  "ic_not": "`kesmir` kimliği devletler.js'te 1000-1586 künyeli genel Keşmir devletidir; hanedan değişimi aynı devletin içindedir (sahip kimliği olarak yaklaşık)."
- },
+ { "kimlik": "m-005918", "toprak": true, "t": "1172-01-01", "devlet": "kesmir", "taraflar": ["kesmir", "lohara"], "b": "Lohara hanedanı sona erdi, Keşmir halkın seçtiği Vuppadeva soyuna geçti", "tur": "toprak-kazanc", "onem": 4, "dunya": 1, "kapsam": "dis", "yer": "Srinagar (Keşmir)", "yer_id": "Srinagar (Keşmir)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Jayasimha'nın oğlu Paramanuka (1155-1165) ve torunu Vantideva (1165-1172) Lohara hanedanının son krallarıdır. Vantideva'dan sonra halk Vuppadeva'yı kral seçti; onun soyu Keşmir'i 14. yüzyıla dek yönetti, Srinagar bu yeni hanedanın elinde kaldı.", "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kashmir: Second Lohara Dynasty»: \"Vantideva (A.D. 1165-1172) one after the other. Vantideva was the last king of the dynasty\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kashmir: Advent of the Muslim Rule»: \"the people elected one Vuppadeva as their king\"", "kesinlik": "yil", "sinir_id": [], "gun": "1172", "ic_not": "`kesmir` kimliği devletler.js'te 1000-1586 künyeli genel Keşmir devletidir; hanedan değişimi aynı devletin içindedir (sahip kimliği olarak yaklaşık).", "odak_yer": ["Srinagar"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Vantideva'dan (1165-1172) sonra halk Vuppadeva'yı kral seçti; Srinagar bu yeni (Lohara olmayan) Keşmir hanedanının elinde kaldı.» ‖ «Lohara hanedanının son kralı Vantideva'nın saltanatı bitti; halk Vuppadeva'yı kral seçti» (m-005924, kronoloji_cok_dogu_500_1281.js, 1172-01-01 · 1172) metni: «Jayasimha'nın oğlu Paramanuka (1155-1165) ve torunu Vantideva (1165-1172) hanedanın son krallarıdır; Vantideva'dan sonra halk Vuppadeva'yı kral seçti ve onun soyu Keşmir'i 14. yüzyıla dek yönetti.» notu: Girdi künye t=1320 \"Lohara\" adı altında Suhadeva'ya dek uzanır; Majumdar V Lohara hanedanını Vantideva'da (1172) bitirir, sonrası \"elected\" Vuppadeva soyu (aynı Keşmir devleti). Künye t=1172 yazıldı; 1172-1320 `kesmir` kimliğine bırakıldı. ‖ «Lohara hanedanının son kralı Vantideva'nın saltanatı sona erdi» (m-022750, devletler.js, 1172-01-01)" },
  { "kimlik":"m-006169", "ic_not_d_da4": "DOGUASYA4-0101: editör dili düzeltildi, önceki metnin sonu: «Banavasi yerleşiminin sahibi Batı Çalukya (Kalyani Çalukyaları) iken Hoysala Hanedanı oldu. Tarih yıl hassasiyetindedir. ‖ Bhillama IV. Somesvara'dan Kalyana'yı aldı.»","toprak":true, 
   "t": "1189-01-01",
   "devlet": "hoysala",
@@ -5254,30 +5129,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "kesinlik": "yil"
  },
- { "kimlik":"m-002900", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ¦ BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).","toprak":true, 
-  "t": "0819-01-01",
-  "devlet": "samani",
-  "taraflar": [
-   "samani",
-   "abbasi"
-  ],
-  "b": "Fergana'nın yönetimi Vali Gassân b. Abbâd tarafından Sâmânîler'e devredildi",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Endican · Andican · Hokand",
-  "yer_id": "Andican",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281"
-  ],
-  "d": "Endican Sâmânîler egemenliğine geçti: Fergana'nın yönetimi Vali Gassân b. Abbâd tarafından Sâmânîler'e devredildi. ‖ Hokand Sâmânîler egemenliğine geçti: Fergana'nın yönetimi Vali Gassân b. Abbâd tarafından Sâmânîler'e devredildi.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Ayaklanma bastırıldıktan sonra Mâverâünnehir’in çeşitli yerleriyle birlikte Fergana’nın da yönetimi Vali Gassân b. Abbâd (819-820) tarafından Sâmânîler’e devredildi.» | TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Ayaklanma bastırıldıktan sonra Mâverâünnehir’in çeşitli yerleriyle birlikte Fergana’nın da yönetimi Vali Gassân b. Abbâd (819-820) tarafından Sâmânîler’e devredildi.» | TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).",
-  "sinir_id": [],
-  "kesinlik": "yil"
- },
+ { "kimlik": "m-002900", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Andican Fergana vadisinin petek temsilcisidir; TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ¦ BEYANLI YAKLAŞIKLIK (bölge, şehir tanıklığı DEĞİL): Hokand Fergana vadisinin petek temsilcisidir; TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; ABİ MERKEZ: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).", "toprak": true, "t": "0819-01-01", "devlet": "samani", "taraflar": ["samani", "abbasi"], "b": "Fergana'nın yönetimi Vali Gassân b. Abbâd tarafından Sâmânîler'e devredildi", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Endican · Andican · Hokand · Kâsân (Guishan)", "yer_id": "Andican", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "konu-siyasi"], "d": "Ayaklanma bastırıldıktan sonra Mâverâünnehir'in çeşitli yerleriyle birlikte Fergana'nın (Endican, Hokand) yönetimi Vali Gassân b. Abbâd (819-820) tarafından Sâmânîler'e devredildi; İslâm hâkimiyeti IX. yüzyılda kesin kuruldu.", "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Ayaklanma bastırıldıktan sonra Mâverâünnehir’in çeşitli yerleriyle birlikte Fergana’nın da yönetimi Vali Gassân b. Abbâd (819-820) tarafından Sâmânîler’e devredildi.» | TDV Endican: «Tarihi IX. yüzyıla kadar giden bölgenin ismini İbn Havkal Endigân … şeklinde yazmıştır.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı). ‖ TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Ayaklanma bastırıldıktan sonra Mâverâünnehir’in çeşitli yerleriyle birlikte Fergana’nın da yönetimi Vali Gassân b. Abbâd (819-820) tarafından Sâmânîler’e devredildi.» | TDV Hokand: «Şehrin ne zaman kurulduğu hakkında bir bilgi bulunmamakla beraber buranın adının X. yüzyıl Arap coğrafyacılarının eserlerinde geçmesi tarihinin daha da eskiye indiğini gösterir.» Yerleşimin 0500 öncesi var olduğu kanıtlanamadı; bağlı olduğu merkez: Kâsân/Ahsîkes (Fergana başkenti, TDV Fergana). Kâsân koordinat tanığı yok (yeni yerleşim yazılmadı).", "sinir_id": [], "kesinlik": "yil", "odak_yer": ["Buhara"], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «Endican Sâmânîler egemenliğine geçti: Fergana'nın yönetimi Vali Gassân b. Abbâd tarafından Sâmânîler'e devredildi. ‖ Hokand Sâmânîler egemenliğine geçti: Fergana'nın yönetimi Vali Gassân b. Abbâd tarafından Sâmânîler'e devredildi.» ‖ «Fergana'nın yönetimi Sâmânîler'e devredildi» (m-002901, kronoloji_cok_dogu_500_1281.js, 0819-01-01 · 819-820) metni: «Ayaklanma bastırıldıktan sonra Mâverâünnehir'in çeşitli yerleriyle birlikte Fergana'nın yönetimi Vali Gassân b. Abbâd (819-820) tarafından Sâmânîler'e devredildi; İslâm hâkimiyeti IX. yüzyılda kesin kuruldu.» notu: TDV 819-820 verir; kesişim/ilk gün 0819-01-01." },
  { "kimlik": "m-002172", "toprak": true, "t": "0644-11-05", "devlet": "tang", "taraflar": ["tang", "yanqi-karashahr"], "b": "Tang Anxi koruyucusu Guo Xiaoke Yanqi’yi yıkıp kralı Tuqizhi’yi esir aldı", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Karaşar (Yanqi)", "yer_id": "Karaşar (Yanqi)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281"], "d": "Karaşar (Yanqi) 0644-11-05 civarında Tang egemenliğine geçti: Anxi koruyucusu Guo Xiaoke Yanqi kentini baskınla alıp kral Tuqizhi’yi esir etti ve Tang sarayına gönderdi; Yanqi bağımsız krallık olarak sona erdi.", "kaynak": "Jiu Tang shu juan 3 «Taizong ji xia» (Wikisource 舊唐書/卷3), https://zh.wikisource.org/wiki/舊唐書/卷3: «貞觀十八年 … 冬十月辛丑朔，日有蝕之。甲辰，初置太子司議郎官員。甲寅，幸洛陽宮。安西都護郭孝恪帥師滅焉耆，執其王突騎支送行在所。十一月壬寅，車駕至洛陽宮。» | Jiu Tang shu juan 198 «Xirong» (Wikisource 舊唐書/卷198), https://zh.wikisource.org/wiki/舊唐書/卷198: «孝恪倍道兼行，夜至城下，潛遣將士浮水而渡。至曉，一時攀堞，鼓角齊震，城中大擾。孝恪縱兵擊之，虜其王突騎支» | Yaklaşık: atlasın «Karaşar (Yanqi)» noktası (42.06 K, 86.57 D) Yanqi’nin başkenti Yuanqu’yu (Han shu 96: «焉耆國，王治員渠城»; Wei shu 102: «都員渠城，白山南七十里») temsil eder; ikinci koordinat tanığı alınmadı, özdeşlik beyanlı. · Jiu Tang shu juan 3 «Taizong ji xia» (Wikisource 舊唐書/卷3), https://zh.wikisource.org/wiki/舊唐書/卷3: «安西都護郭孝恪帥師滅焉耆，執其王突騎支送行在所。»", "ic_not": "Gün YOK: Jiu Tang 3 olayı Zhenguan 18’in 10. ayı (辛丑朔) girdisinde, 甲寅’den sonra ve 11. aydan önce anar; ay hassasiyeti, ayın ilk günü alındı. Jülyen çevirisi: 貞觀十八年十月辛丑朔 = Jülyen 0644-11-05 (Gregoryen 0644-11-08; 日有蝕之 kaydı o günkü 644 Kasım tutulmasıyla uyumludur); 甲寅 = Jülyen 0644-11-18 — olay girdisi 甲寅’den sonra olduğundan gerçek gün 11-18’den sonra olabilir, ±30 gün içinde kalır. Girdi (bozkir raporu) t=0648 idi; kaynak (JT3) 644 verir — atlas düzelir. | [01.01.2027: kaynak alanından taşınan çalışma notu] BEYANLI YAKLAŞIKLIK: atlasın «Karaşar (Yanqi)» noktası (42.06 K, 86.57 D) Yanqi’nin başkenti Yuanqu’yu (Han shu 96: «焉耆國，王治員渠城»; Wei shu 102: «都員渠城，白山南七十里») temsil eder; ikinci koordinat tanığı alınmadı, özdeşlik beyanlı.", "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: 貞觀十八年(644) 十月 ayı başı (辛丑朔) → Jülyen 0644-11-05 (Gregoryen 0644-11-08); astronomik ay/zhongqi hesabı (denetim/dogu/cin2/_cal.py: `ay 644 10` ve `644 10 辛丑`), ±1 gün; Jülyen kalır (1582 öncesi).", "sinir_id": [], "kesinlik": "ay", "odak_yer": ["Karaşar"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Guo Xiaoke Yanqi’yi yıkıp kral Tuqizhi’yi esir aldı» (m-020588, devletler.js, 0644-11-05)" },
  { "kimlik":"m-001677", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] İÇ NOT: TDV iç çelişkisi: ifrikiye 535, sefakus 533; berberiler 534 (esas alındı) ¦ ABİ MERKEZ: Kartaca — bağ: TDV berberiler «Bizans Kuzey Afrikası’nın idarî merkezi Kartaca idi»; BEYANLI YAKLAŞIKLIK: bu yerleşimin kendi sahibi için ayrı kaynak bulunamadı, İfrîkıye geneli zincire bağlandı","toprak":true, 
   "t": "0534-01-01",
@@ -7225,29 +7077,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "ic_not": "kuyruk2a birleşik önek dilimi devri.",
   "sinir_id": []
  },
- { "kimlik":"m-003466", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Bulgar: İdil (Volga) Bulgar Hanlığı egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "TDV'ye göre Bulgar hanı Almış 920'de Bağdat'a, halifeye elçi göndererek din bilginleri ile cami ve kale yapacak mimarlar istedi.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
-  "t": "0920-01-01",
-  "devlet": "idil-bulgar",
-  "taraflar": [
-   "idil-bulgar"
-  ],
-  "ic_not_ham_b":"Bulgar: idil-bulgar egemenliği başladı", "b": "Bulgar: Almış Han Bağdat'a elçi gönderdi",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Bulgar (Bolgar)",
-  "yer_id": "Bulgar (Bolgar)",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "zincir-basi"
-  ],
-  
-  "kaynak": "TDV İslâm Ansiklopedisi, Nuri Yüce, \"Bulgar\" md., 1992, https://islamansiklopedisi.org.tr/bulgar («Bulgar Hanı Yaltavar oğlu Almış Han müslüman oldu ve 920’de Bağdat’a halifeye elçi göndererek Bulgar halkına İslâm dinini öğretecek din bilginleri ile cami ve kale yapacak mimarlar istedi.») | TDV İslâm Ansiklopedisi, Nuri Yüce, \"Bulgar\" md., 1992, https://islamansiklopedisi.org.tr/bulgar («Bulgar, Biler, Suvar, Oşal, Tetiş gibi önemli kültür ve ticaret merkezleri kuruldu.»)",
-  "sinir_id": []
- },
+ { "kimlik": "m-003466", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Bulgar: İdil (Volga) Bulgar Hanlığı egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Bulgar Hanı Yaltavar oğlu Almış Han Müslüman oldu ve 920'de Bağdat'a, Abbâsî halifesine elçi göndererek din bilginleri ile cami ve kale yapacak mimarlar istedi. Bu girişim İdil Bulgarları'nın İslâm dünyasıyla resmî ilişkisinin başlangıcıdır.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»", "toprak": true, "t": "0920-01-01", "devlet": "idil-bulgar", "taraflar": ["idil-bulgar", "abbasi"], "ic_not_ham_b": "Bulgar: idil-bulgar egemenliği başladı", "b": "İdil Bulgar hanı Almış Müslüman oldu; Bağdat'a elçi gönderip din âlimi ve mimar istedi", "tur": "toprak-kazanc", "onem": 3, "dunya": 1, "kapsam": "dis", "yer": "Bulgar (Bolgar) · Bulgar (Orta İdil)", "yer_id": "Bulgar (Bolgar)", "etiket": ["toprak-degisimi", "konu-askeri", "dogu-500-1281", "zincir-basi", "din", "konu-siyasi"], "kaynak": "TDV İslâm Ansiklopedisi, Nuri Yüce, \"Bulgar\" md., 1992, https://islamansiklopedisi.org.tr/bulgar («Bulgar Hanı Yaltavar oğlu Almış Han müslüman oldu ve 920’de Bağdat’a halifeye elçi göndererek Bulgar halkına İslâm dinini öğretecek din bilginleri ile cami ve kale yapacak mimarlar istedi.») | TDV İslâm Ansiklopedisi, Nuri Yüce, \"Bulgar\" md., 1992, https://islamansiklopedisi.org.tr/bulgar («Bulgar, Biler, Suvar, Oşal, Tetiş gibi önemli kültür ve ticaret merkezleri kuruldu.») · TDV: bulgar — 'Bulgar Hanı Yaltavar oğlu Almış Han müslüman oldu' ve 920'de Bağdat'a elçi gönderdi; TDV: cuvaslar — 'X. yüzyıl başlarında İslâm dini yayılmaya başladı'", "sinir_id": [], "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. önceki metin: «TDV'ye göre Bulgar hanı Almış 920'de Bağdat'a, halifeye elçi göndererek din bilginleri ile cami ve kale yapacak mimarlar istedi.» ‖ önceki başlık: «Bulgar: Almış Han Bağdat'a elçi gönderdi» ‖ «İdil Bulgar hanı Almış, Müslüman olup Bağdat'a elçi göndererek din âlimi ve mimar istedi» (m-003468, kronoloji_cok_ms1_1000_dunya.js, 0920-01-01 · 920 — TDV yıl verir; gün yok) metni: «Bulgar Hanı Yaltavar oğlu Almış Han Müslüman oldu ve 920'de Abbâsî halifesine elçi göndererek dinî öğretmenler ile cami ve kale yapacak mimarlar istedi. Bu girişim İdil Bulgarları'nın İslâm dünyasıyla resmî ilişkisinin başlangıcıdır.»" },
  { "kimlik":"m-005391", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Gerekçe ve kaynak aşağıdadır.» | DOGUASYA4-0101 düzeltme: önceki metin «Karakurum yerleşiminin sahibi Liao Hanedanı iken sahibi kaynaklarda bilinmeyen duruma geçti.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz","toprak":true, 
   "t": "1125-01-01",
   "devlet": "liao-hanedani",
@@ -9445,29 +9275,6 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   ],
   
   "kaynak": "Song shi, juan 490 «Huihu» (zh.wikisource.org/wiki/宋史/卷490; okundu): «太平興國二年冬，遣殿直張璨齎詔諭甘、沙州回鶻可汗外甥，…五年，甘、沙州回鶻可汗夜落紇密禮遏遣使裴溢的等四人，…來獻。» ‖ başlangıç yılı (894) bu kaynakta yok; ilk kaynaklı tanık 977/980", "ic_not_kaynak":"atlas künyesi referans değildir.",
-  "sinir_id": []
- },
- { "kimlik":"m-004395", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] BEYAN: Qingtang Tsongkha başkenti olarak 明道初 (1032-1033) — yıl 1032 alt sınır; Qingtang'ın 1032 öncesi sahibi (Tubo/Tang) bu kümede YOK. kur YAZILMADI.", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Xining: tsongkha egemenliği başladı»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "d": "Tibetli önder Gusiluo, 1032-1033 dolaylarında rakibini öldürtüp Qingtang'a (Xining) yerleşti.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 
-  "t": "1032-01-01",
-  "devlet": "tsongkha",
-  "taraflar": [
-   "tsongkha"
-  ],
-  "b": "Xining: Gusiluo Qingtang'a yerleşti",
-  "tur": "toprak-kazanc",
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "yer": "Xining",
-  "yer_id": "Xining",
-  "etiket": [
-   "toprak-degisimi",
-   "konu-askeri",
-   "dogu-500-1281",
-   "zincir-basi"
-  ],
-  
-  "kaynak": "Tuotuo vd., Song shi, juan 492 «Waiguo 8: Tubo Gusiluo» (zh.wikisource.org/wiki/宋史/卷492, okundu): 「元符二年七月，贍取邈川。八月，瞎征自青唐脫身來降。……九月，贍軍至青唐，隴拶出降。以邈川為湟州，青唐為鄯州。」; 「閏九月，……贍棄青唐歸」; 「崇寧元年，卒。三年，王厚復湟、鄯。」; 「明道初，……廝囉集兵殺逋奇，徙居青唐。」 · Açıklama: Qingtang Tsongkha başkenti olarak 明道初 (1032-1033) — yıl 1032 alt sınır; Qingtang'ın 1032 öncesi sahibi (Tubo/Tang) bu kümede YOK. kur YAZILMADI.",
   "sinir_id": []
  },
  { "kimlik":"m-001609", "d": "Hanoi, Güney Çin'de kurulan Liang Hanedanı'na bağlandı. Kaynak Hanoi'ye özgü gün vermez.", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «Yerleşimin kaynaklı sahiplik zincirinin başlangıç günü budur; bu günden önce için kayıt yoktur.»","toprak":true, 

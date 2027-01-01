@@ -790,11 +790,6 @@ window.KRONOLOJI_IRAN_ARDILLARI = [
   d:"Zeynelâbidîn'in yokluğunda Şîraz'da tahta oturan Mansûr b. Şerefeddin Muzaffer, onu tuzağa düşürüp zindana attı; kurtulup İsfahan'a giden Zeynelâbidîn'in saldırısı sonuçsuz kaldı. Bütün Irak'a hâkim olan Şah Mansûr 793 (1391) yılında onu Horasan'a kadar takip ettirdi ve Rey'de yakalandığında gözlerine mil çektirdi.", ic_not_d:"⚠️ YER HAKKINDA: Rey (Reyy) veride KAYITLI DEĞİLDİR — bu eksik koordinatöre sayıyla bildirilmiştir.",
   kaynak:"muzafferiler" },
 
-{ taraflar: ["muzafferi", "timurlu"], kimlik:"m-008955","toprak":true,  t:"1393-01-01", b:"Şah Mansûr Şîraz önünde yenildi — Muzafferî hânedanının sonu", gun:"H. 795 / 1393", ic_not_gun:"H. 795 / 1393 — yıl hassasiyeti · TDV `muzafferiler`, `ilhanlilar`, `celayirliler`, `serbedariler` … gün/ay vermiyor (KRONO-DOGU-ISLAM-0929 ölçümü)", tur:"son",
-  onem:5, dunya:2, kapsam:"dis", etiket:["son","askeri","hanedan","olum","konu-askeri","konu-siyasi","konu-kisiler","konu-hanedan"],
-  yer_id:"Şiraz",
-  d:"Şah Mansûr, Yahyâ ve İmâdüddin Ahmed ile iş birliği yaparak Timur'a karşı harekete geçti; ancak Şîraz yakınlarındaki savaşta emîrlerinden birinin Timur tarafına geçmesiyle kuvvetlerinin büyük kısmını kaybetti, yenilerek öldürüldü. Onun ve bütün akrabalarının öldürülmesiyle Muzafferî hânedanının hâkimiyeti sona erdi (795/1393). Zeynelâbidîn'in bir oğlu katliamdan kurtulduysa da hânedanı ihya edecek bir faaliyette bulunamamıştır.",
-  kaynak:"muzafferiler" },
 
 // ═════════════════════════════════════════════════════════════════════
 // V. İNCÛLULAR · 1303-1357

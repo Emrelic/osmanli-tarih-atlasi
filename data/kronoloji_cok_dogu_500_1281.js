@@ -1117,27 +1117,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Weiqiao akını 626 (Taizong'un tahta çıkışı); metin tarih vermez, yıl çıkarımı."
  },
  { "kimlik": "m-002044", "toprak": true, "odak_yer": ["Xiazhou"], "t": "0628-05-28", "b": "Liang Shidu amcaoğlu Luoren tarafından öldürüldü; Shuofang Tang'a geçti, Xiazhou kuruldu", "tur": "son", "onem": 3, "dunya": 2, "kapsam": "ic", "etiket": ["konu-siyasi"], "yer": "Shuofang (Xiazhou)", "taraflar": ["sui-liang-liang-shidu", "tang"], "d": "Tang Taizong'un yeni emriyle Chai Shao ve Xue Wanjun Shuofang'ı kuşattı; Liang Shidu'nun amcaoğlu Luoren onu öldürüp şehri teslim etti. Shidu'nun on iki yıllık \"Liang\"ı bitti ve bölge Xiazhou oldu.", "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 2 «Taizong shang» (貞觀二年): «夏四月己卯 … 丙申，契丹內屬。初詔天下州縣並置義倉。夏州賊帥梁師都為其從父弟洛仁所殺，以城降» — https://zh.wikisource.org/wiki/舊唐書/卷2 | Jiu Tang shu juan 56: «其從父弟洛仁斬師都，詣紹降 … 師都自起至滅，凡十二歲。以其地為夏州» — https://zh.wikisource.org/wiki/舊唐書/卷56 · Jiu Tang shu juan 2 ve 56 — okundu", "gun": "貞觀二年四月 (丙申'den sonra)", "kesinlik": "ay", "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 丙申 → 628-05-28; olay satırı 丙申'den sonra ve 5. aydan önce; 628-05-28 alt sınır olarak kullanıldı (hassasiyet ay).", "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Liang Shidu amcaoğlu Luoren tarafından öldürüldü; Shuofang Tang'a geçti» (m-020517, devletler.js, 0628-05-28)" },
- { "kimlik":"m-001976","toprak":true,  "odak_yer":["Luoyang"], 
-  "t": "0619-05-25",
-  "b": "Wang Shichong Yue Wang Tong'u tahttan indirip Zheng devletini ilan etti",
-  "tur": "kurulus",
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Luoyang",
-  "taraflar": [
-   "sui-zheng-wang-shichong",
-   "sui"
-  ],
-  "d": "Luoyang'daki Sui yönetimi başındaki Wang Shichong, Yue Wang Yang Tong'u Hanliang Salonu'nda kendi yerine feragat ettirip \"Zheng\" adıyla imparatorluk ilan etti ve \"Kaiming\" yıl adını koydu. Akrabalarını krallıklara atadı.",
-  "kaynak": "Liu Xu vd., Jiu Tang shu (945), juan 1 «Gaozu ji» (武德二年): «夏四月乙巳，王世充篡越王侗位，僭稱天子，國號鄭» — https://zh.wikisource.org/wiki/舊唐書/卷1 | Jiu Tang shu juan 54: «四月，假為侗詔策禪位，遣兄世惲廢侗於含涼殿，世充僭即皇帝位，建元曰開明，國號鄭» — https://zh.wikisource.org/wiki/舊唐書/卷54",
-  "gun": "武德二年四月乙巳",
-  "kesinlik": "gun",
-  "ic_not": "Çin ay-gün ganzhi (sexagenary) günü Jülyen takvimine hesapla çevrildi (JDN algoritması; ay sınırı ortalama yeni ay + zhongqi kuralıyla; sınama: 甲子=618-06-18, 乙亥=557-11-16, 丙寅=502-04-30, 丙寅=534-11-08 bilinen günlerle örtüştü). 1582 öncesi Jülyen kalır. 乙巳 → 619-05-25 (artık 4. ay modeli; 619-03-26 adayı bir ay önce, 60 gün farkla; metin 夏 = yaz, 5. ay sonu seçildi). Çift teyit (juan 1 ve 54)."
- },
  { "kimlik":"m-001959","toprak":true,  "odak_yer":["Jingzhou (Jiangling)"], 
   "t": "0618-01-01",
   "b": "Xiao Xian başkentini Jiangling'e taşıyıp imparatorluk ilan etti",
@@ -2328,27 +2307,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "ay",
   "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen: Qingtai 3 5. ay ilk günü = 936-05-23 (Gregoryen 936-05-28)."
  },
- { "kimlik":"m-003627","toprak":true,  "odak_yer":["Datong"], 
-  "t": "0936-11-28",
-  "b": "Shi Jingtang Kitan’a On Altı Vilayet’i bıraktı (Yanyun)",
-  "tur": "antlasma",
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Pekin (Hanbalık)",
-  "taraflar": [
-   "liao-hanedani",
-   "sonraki-jin-5hanedan"
-  ],
-  "d": "Shi Jingtang’ın kuruluş bildirisiyle Youzhou, Jizhou, Yingzhou, Moxian, Zhuozhou, Tanzhou, Shunzhou, Xinzhou, Guizhou, Ruzhou, Wuzhou, Weizhou, Yingzhou, Shuozhou, Yunzhou ve Huanzhou Kitan’a bırakıldı. Youzhou Liao’nun Güney Başkenti (938’den) oldu.",
-  "kaynak": "Xin Wudai shi, juan 8 «Jin benji» (zh.wikisource.org/wiki/新五代史/卷08; okundu): «十一月丁酉，皇帝即位，…國號晉。以幽、涿、薊、檀、順、瀛、莫、蔚、朔、雲、應、新、媯、儒、武、寰州入于契丹。»",
-  "gun": "936, 11. ay, ganzhi 丁酉 (Jülyen 936-11-28)",
-  "kesinlik": "gun",
-  "ic_not_takvim": "Çin ay-güneş takvimi → Jülyen (1582 öncesi Jülyen kalır): 11. ay 丁酉 = 936-11-28. Bildiri (936-11-28) devri başlatır; harita-belge teslimi Liao shi 4’e göre 938-11 (bkz. kronoloji). Devir günü Xin Wudai’yi izledi (BEYANLI: fiilî teslim 936–938 arası)."
- },
  { "kimlik":"m-003636","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0937-01-11",
   "b": "Son Tang imparatoru kendini yaktı; Sonraki Tang sona erdi",
@@ -2646,28 +2604,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "滇略「天福元年通海節度使段思平討楊干貞，干貞走死」; 南詔野史「後晉髙祖丙申天福元年，干貞索捕思平」. Yang'ın ölümü ile devletin sonu arasındaki süre kaynaklarda belirsizdir."
  },
- { "kimlik":"m-003628","toprak":true,  "odak_yer":["Datong"], 
-  "t": "0936-11-28",
-  "b": "Shi Jingtang Kitan'a on altı vilayeti bıraktı",
-  "tur": "antlasma",
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Youzhou (Pekin yöresi)",
-  "taraflar": [
-   "sonraki-jin-5hanedan",
-   "liao-hanedani"
-  ],
-  "d": "Kitan desteğiyle Taiyuan'da imparatorluğunu ilan eden Shi Jingtang, Youzhou (Pekin), Jizhou, Yunzhou (Datong) ve Shuozhou dahil on altı vilayeti Kitan'a bıraktı; bu «On Altı Vilayet» sonraki yüzyılda Song-Liao sınırını belirledi.",
-  "kaynak": "Ouyang Xiu, Xin Wudai shi, juan 8 «Jin ben ji» (zh.wikisource.org/wiki/新五代史/卷08, okundu): 「十一月丁酉，皇帝即位，……國號晉。以幽、涿、薊、檀、順、瀛、莫、蔚、朔、雲、應、新、媯、儒、武、寰州入于契丹。」",
-  "gun": "Tianfu 1. yıl 11. ay 丁酉 günü (936-11-28)",
-  "kesinlik": "gun",
-  "ic_not": "丁酉 = 936-11-28 JDN hesabı (Gregoryen 936-12-03). Youzhou/Yunzhou için atlas yerleşim kaydı olmadığı için tur toprak değil «antlasma».",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 丁酉 → Jülyen 0936-11-28 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0936-12-03; 1582 öncesi gün Jülyen kalır"
- },
  { "kimlik":"m-003637","toprak":true,  "odak_yer":["Luoyang"], 
   "t": "0937-01-11",
   "b": "Sonraki Tang'ın son imparatoru Luoyang'da kendini yaktı; Shi Jingtang yönetimi devraldı",
@@ -2885,28 +2821,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Song shi 491 kuruluş yılı vermez; ms1 künyesindeki f=0938 bu sayfada doğrulanmadı — 970 ilk tarihli tanıktır."
  },
- { "kimlik":"m-003922","toprak":true,  "odak_yer":["Kaifeng"], 
-  "t": "0976-01-01",
-  "b": "Song ordusu Jinling'i aldı; Güney Tang sona erdi",
-  "tur": "son",
-  "onem": 4,
-  "dunya": 2,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Nanking (Nanjing)",
-  "taraflar": [
-   "guney-tang",
-   "song"
-  ],
-  "d": "Cao Bin'in ordusu Shengzhou'yu (Jinling/Nanjing) alıp Güney Tang hükümdarı Li Yu'yu esir etti; Song 19 vilayet, 3 askeri bölge, 180 ilçe ve 655.060 hane devraldı.",
-  "kaynak": "Tuotuo vd., Song shi, juan 3 «Taizu ben ji 3» (zh.wikisource.org/wiki/宋史/卷003, okundu): 「冬十月己亥朔……十一月辛未，……乙未，曹彬克昇州，俘其國主煜，江南平，凡得州十九、軍三、縣一百八十、戶六十五萬五千六十。」",
-  "gun": "Kaibao 8. yıl 11. ay 乙未 günü (10. ay 己亥朔 = 975-11-06)",
-  "kesinlik": "gun",
-  "ic_not": "Künye t=0975-01-01 bir yıl erken: 開寶八年十一月乙未 = 976-01-01 (Jülyen). 十月己亥朔 = 975-11-06 ile ay hizası sınandı.",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙未 → Jülyen 0976-01-01 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0976-01-06; 1582 öncesi gün Jülyen kalır"
- },
  { "kimlik":"m-003942","toprak":true,  "odak_yer":["Kaifeng"], 
   "t": "0978-06-09",
   "b": "Wuyue kralı Qian Chu Zhejiang vilayetlerini Song'a bıraktı",
@@ -2928,28 +2842,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "gun",
   "ic_not": "Güney Song'un 1127'de Hangzhou'yu başkent yapması ayrı bir olay.",
   "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 乙酉 → Jülyen 0978-06-09 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0978-06-14; 1582 öncesi gün Jülyen kalır"
- },
- { "kimlik":"m-003954","toprak":true,  "odak_yer":["Kaifeng"], 
-  "t": "0979-06-03",
-  "b": "Liu Jiyuan Song'a teslim oldu; Kuzey Han sona erdi",
-  "tur": "son",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Taiyuan",
-  "taraflar": [
-   "kuzey-han-10krallik",
-   "song"
-  ],
-  "d": "Song imparatoru Taizong Taiyuan'u kuşatınca Kuzey Han imparatoru Liu Jiyuan teslim oldu; Song 10 vilayet, 40 ilçe ve 35.220 hane devraldı.",
-  "kaynak": "Tuotuo vd., Song shi, juan 4 «Taizong ben ji 1» (zh.wikisource.org/wiki/宋史/卷004, okundu): 「五月己卯朔……癸未，進攻，……是夜，繼元遣使納款。甲申，繼元降，北漢平，凡得州十、縣四十、戶三萬五千二百二十。」; 「戊子，以榆次縣為新并州。」; 「丙申，幸城北，御沙河門樓。盡徙餘民于新城，遣使督之，既出，即命縱火。」",
-  "gun": "Taiping Xingguo 4. yıl 5. ay 甲申 günü (ay başı 己卯朔)",
-  "kesinlik": "gun",
-  "ic_not": "Künye t=0979-01-01 yıl düzeyinde; gün 甲申 = 979-06-03.",
-  "ic_not_takvim": "Çin ay-güneş takvimi ganzhi gün adı 甲申 → Jülyen 0979-06-03 (JDN hesabı; sınama: 乙巳 = 960-02-04) = Gregoryen 0979-06-08; 1582 öncesi gün Jülyen kalır"
  },
  { "kimlik":"m-003955","toprak":true,  "odak_yer":["Taiyuan"], 
   "t": "0979-06-15",
@@ -7201,28 +7093,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Pencere (1281) dışı; kronik/TDV'deki 840 kuruluş tarihi kaynakta teyit edilmedi (ms1 künyesi)."
  },
- { "kimlik":"m-002940","toprak":true,  "odak_yer":["Thaton","Pegu"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0825-01-01",
-  "tur": "kurulus",
-  "b": "Thaton'lu ikizler Samala ve Vimala Pegu'yu (Hamsavati) kurdu (bir kronik)",
-  "taraflar": [
-   "thaton-mon",
-   "hamsavati-pegu"
-  ],
-  "yer": "Pegu (Bago)",
-  "d": "Coedès: Ramannadesa'nın (Mon ülkesi) ağırlık merkezi bu dönemde batıya kaydı; bir kronik Pegu'nun (Hamsavati) Thaton'lu ikiz kardeşler Samala ve Vimala tarafından 825'te kurulduğunu söyler. Coedès bu tarihi öteki kroniklerdeki erken/geç tarihlere tercih eder; Pegu ve Pagan kroniklerinin kral listeleri doğrulanamaz.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «a chronicle gives 825 as the date for the foundation of Pegu (Hamsavati) by Samala and Vimala, twin brothers from Thaton» · «The chronicles of Pegu, like those of Pagan, give ... which are impossible to verify»",
-  "gun": "825 (yıl; kronik tarihi)",
-  "kesinlik": "yil",
-  "ic_not": "Kronik tarihi; Coedès 'preferable' der (başka kronikler daha erken/geç tarih verir). Kuruluş yılı kesin değil."
- },
  { "kimlik":"m-004595","toprak":false,  "odak_yer":["Thaton","Pagan"], 
   "onem": 2,
   "dunya": 1,
@@ -7556,29 +7426,7 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Madde yıl düzeyindedir."
  },
- { "kimlik":"m-004482","toprak":true,  "odak_yer":["Surabaya"], 
-  "onem": 2,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "1042-01-01",
-  "tur": "bolunme",
-  "b": "Airlangga krallığını Janggala ve Panjalu (Kadiri) olarak ikiye böldü",
-  "taraflar": [
-   "janggala",
-   "kediri",
-   "kahuripan"
-  ],
-  "yer": "Kahuripan",
-  "d": "Coedès: Airlangga ölümünden önce krallığını ikiye böldü; doğuda Janggala (Malang bölgesi ve Brantas deltası; başkent Kahuripan), batıda Panjalu/Kadiri (Kediri ve Madiun; başkent Daha). Janggala öncelikli ve kuramsal halef olsa da kısa sürede Panjalu'ya emildi. Hall: Airlangga ölümünden yaklaşık dört yıl önce keşiş olmaya çekildi ve bölme yaptı. Majumdar: 1042 Pamotan yazıtı ve aynı yılın Magha ayındaki ferman, Airlangga'nın bu sıralarda dünyadan çekildiğini düşündürür.",
-  "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-4: «Before his death, Airlanga divided his kingdom in two» · «In fact, although it had precedence and was the theoretical successor of the kingdom of Airlanga, Janggala was soon absorbed by Panjalu» | Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 4: «Some four years before his death in 1049 Airlangga retired to a cloister to become a Rishi» | Majumdar, R. C., Ancient Indian Colonies in the Far East, cilt II: Suvarnadvipa, Part I: Political History (Dacca, 1937); archive.org/details/Suvarnadvipa (djvu tam metni okundu), 'The Kingdom of Kadiri' bölümü, s. 276-277: «Airlangga must have left the world some time between the month of MargaSirSa, 1042 A. D., the date of the Pamotan inscription, and the month of Magha of the same year»",
-  "gun": "1042 (yıl; yaklaşık)",
-  "kesinlik": "yil",
-  "ic_not": "ÇELİŞKİ: bölme tarihi Coedès'te yok ('ölümünden önce', ölüm 1049, Belahan kronogramı saka 971); Hall ölümden 'yaklaşık dört yıl önce' (≈1045) der; Majumdar 1042'yi dolaylı çıkarır. 1042 alındı (atlas künyeleri de 1042), kesin değil."
- },
+ { "kimlik": "m-004482", "toprak": true, "odak_yer": ["Surabaya"], "onem": 2, "dunya": 1, "kapsam": "dis", "etiket": ["konu-siyasi", "dogu-500-1281"], "t": "1042-01-01", "tur": "bolunme", "b": "Airlangga krallığını Janggala ve Panjalu (Kadiri) olarak ikiye böldü", "taraflar": ["janggala", "kediri", "kahuripan"], "yer": "Kahuripan", "d": "Airlangga ölümünden önce krallığını ikiye böldü; doğuda Janggala (Malang bölgesi ve Brantas deltası; başkent Kahuripan), batıda Panjalu/Kadiri (Kediri ve Madiun; başkent Daha). Janggala öncelikli ve kuramsal halef olsa da kısa sürede Panjalu'ya emildi. Airlangga ölümünden yaklaşık dört yıl önce keşiş olmaya çekilmişti; 1042 Pamotan yazıtı ve aynı yılın Magha ayındaki ferman, onun bu sıralarda dünyadan çekildiğini düşündürür.", "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm IX-4: «Before his death, Airlanga divided his kingdom in two» · «In fact, although it had precedence and was the theoretical successor of the kingdom of Airlanga, Janggala was soon absorbed by Panjalu» | Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 4: «Some four years before his death in 1049 Airlangga retired to a cloister to become a Rishi» | Majumdar, R. C., Ancient Indian Colonies in the Far East, cilt II: Suvarnadvipa, Part I: Political History (Dacca, 1937); archive.org/details/Suvarnadvipa (djvu tam metni okundu), 'The Kingdom of Kadiri' bölümü, s. 276-277: «Airlangga must have left the world some time between the month of MargaSirSa, 1042 A. D., the date of the Pamotan inscription, and the month of Magha of the same year» · Coedès 1968", "gun": "1042 (yıl; yaklaşık)", "kesinlik": "yil", "ic_not": "ÇELİŞKİ: bölme tarihi Coedès'te yok ('ölümünden önce', ölüm 1049, Belahan kronogramı saka 971); Hall ölümden 'yaklaşık dört yıl önce' (≈1045) der; Majumdar 1042'yi dolaylı çıkarır. 1042 alındı (atlas künyeleri de 1042), kesin değil.", "ic_not_ikiz": "İKİZ4-0101: aynı olayı anlatan maddeler birleştirildi. Görüş sahipleri: bölme ve Janggala'nın emilmesi Coedès; keşişlik Hall; 1042 yazıtı ve fermanı Majumdar. önceki metin: «Coedès: Airlangga ölümünden önce krallığını ikiye böldü; doğuda Janggala (Malang bölgesi ve Brantas deltası; başkent Kahuripan), batıda Panjalu/Kadiri (Kediri ve Madiun; başkent Daha). Janggala öncelikli ve kuramsal halef olsa da kısa sürede Panjalu'ya emildi. Hall: Airlangga ölümünden yaklaşık dört yıl önce keşiş olmaya çekildi ve bölme yaptı. Majumdar: 1042 Pamotan yazıtı ve aynı yılın Magha ayındaki ferman, Airlangga'nın bu sıralarda dünyadan çekildiğini düşündürür.» ‖ «Airlangga ülkesini Janggala ve Panjalu (Kediri) olarak ikiye böldü» (m-021913, devletler.js, 1042-01-01) ‖ «Kahuripan'ın bölünmesiyle Panjalu (Kediri) krallığı doğdu» (m-021907, devletler.js, 1042-01-01)" },
  { "kimlik":"m-004539","toprak":false,  "odak_yer":["Tidore"], 
   "onem": 2,
   "dunya": 1,
@@ -9214,26 +9062,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "Tod 784 verir (Majumdar III)."
  },
- { "kimlik":"m-002744", "odak_yer":["Valabhi"], 
-  "t": "0766-01-01",
-  "b": "VII. Siladitya son bilinen Maitraka kralı (766-7)",
-  "tur": "son",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Valabhi",
-  "taraflar": [
-   "maitraka"
-  ],
-  "d": "VII. Siladitya 766-7'de tahttaydı; hanedanın kısa süre sonra bittiği, Valabhi şehrinin de aynı sıralarda ya da biraz önce yıkıldığı sanılır ('Valabhi'nin yıkımı bir gizemle sarılıdır' — Bühler). Güneybatı Kathiawar daha önce ayrı bir Saindhava krallığı olmuştu.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: \"Siladitya VII is the last known king of Valabhi. He was on the throne in A.D. 766-7, and the rule of the family came to an end probably not long after that.\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. III: The Classical Age, Bharatiya Vidya Bhavan, Bombay 1954 (archive.org: classicalage03bhar, tam metin okundu), «Northern India during A.D. 650-750»: \"The city of Valabhi seems to have been destroyed about the same time or a little earlier.\"",
-  "gun": "A.D. 766-7 (son hibe)",
-  "kesinlik": "yil",
-  "ic_not": "Yıkımın nedeni (Arap akını vs.) kaynakta çözülmemiştir; girdi t=0766 ile uyumlu."
- },
  { "kimlik":"m-002812","toprak":true,  "odak_yer":["Kâbil"], 
   "t": "0795-03-27",
   "b": "Abbâsî komutanı İbrâhim b. Cibrâîl Kâbil'e girdi; Türkşâhî hükümdarı Müslüman olup haraç verdi (179/795)",
@@ -10698,26 +10526,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kesinlik": "yil",
   "ic_not": "ÇELİŞKİ: geç dönem Basavapurana'ya göre Bijjala Basava'nın adamlarınca öldürüldü; Majumdar çağdaş yazıtların tahttan çekilmeyi gösterdiğini söyler."
  },
- { "kimlik":"m-005924", "odak_yer":["Srinagar"], 
-  "t": "1172-01-01",
-  "b": "Lohara hanedanının son kralı Vantideva'nın saltanatı bitti; halk Vuppadeva'yı kral seçti",
-  "tur": "son",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "ic",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Srinagar (Keşmir)",
-  "taraflar": [
-   "lohara"
-  ],
-  "d": "Jayasimha'nın oğlu Paramanuka (1155-1165) ve torunu Vantideva (1165-1172) hanedanın son krallarıdır; Vantideva'dan sonra halk Vuppadeva'yı kral seçti ve onun soyu Keşmir'i 14. yüzyıla dek yönetti.",
-  "kaynak": "R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kashmir: Second Lohara Dynasty»: \"Vantideva (A.D. 1165-1172) one after the other. Vantideva was the last king of the dynasty\" | R. C. Majumdar (ed.), The History and Culture of the Indian People, Vol. V: The Struggle for Empire, Bharatiya Vidya Bhavan, Bombay 1957 (archive.org: struggleforempir05bhar, tam metin okundu), «Kashmir: Advent of the Muslim Rule»: \"the people elected one Vuppadeva as their king\"",
-  "gun": "1172",
-  "kesinlik": "yil",
-  "ic_not": "Girdi künye t=1320 \"Lohara\" adı altında Suhadeva'ya dek uzanır; Majumdar V Lohara hanedanını Vantideva'da (1172) bitirir, sonrası \"elected\" Vuppadeva soyu (aynı Keşmir devleti). Künye t=1172 yazıldı; 1172-1320 `kesmir` kimliğine bırakıldı."
- },
  { "kimlik":"m-005995","toprak":false,  "odak_yer":["Kalyani"], 
   "t": "1177-01-01",
   "b": "II. Somesvara'nın bilinen son yılı; kardeşi II. Sankama tahtta",
@@ -11313,28 +11121,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "gun": "A.D. 1158 ve 1169 (yazıtlar, Majumdar V)",
   "kesinlik": "yil",
   "ic_not": "En erken tarihli yazıt 1158; hanedanın kuruluşu ve Sadhava/Ranadhavala'nın yılları kaynakta yok. Japila'nın yeri Majumdar'da yalnız 'Shahabad Bölgesi' olarak verilir; Rohtasgarh özdeşleştirmesi bu oturumda kaynaklanamadı."
- },
- { "kimlik":"m-005979","toprak":true,  "odak_yer":["Multan"], 
-  "t": "1175-07-22",
-  "b": "Muizzüddin Muhammed Mültan ve Yukarı Sind'deki Karmatî Krallığı'nı aldı",
-  "tur": "toprak-kazanc",
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi"
-  ],
-  "yer": "Multan",
-  "taraflar": [
-   "gurlu",
-   "multan-emirligi"
-  ],
-  "d": "Gurlu sultanı Muizzüddin Muhammed, Hindistan harekâtına Mültan ve Yukarı Sind'deki Karmatî topraklarını ele geçirerek başladı; ardından Sind çölünden Gucerât'a yöneldi.",
-  "kaynak": "Iqtidar Husain Siddiqui, «Gurlular», TDV İslâm Ansiklopedisi, https://islamansiklopedisi.org.tr/gurlular (22.10.2026'da okundu), «Gurlular»: \"Sultan Muizzüddin, önce Mültan ve Yukarı Sind Karmatî Krallığı’nın topraklarını ele geçirdi (571/1175-76)\"",
-  "gun": "571/1175-76 (TDV)",
-  "kesinlik": "yil",
-  "ic_not": "TDV yalnız hicrî yıl ve milâdî yıl çifti verir; gün yok.",
-  "ic_not_takvim": "Hicrî 571 yılı (1175-07-22 … 1176-07-09 Jülyen, aritmetik sivil takvim, ±2 gün) ∩ kaynağın milâdî yılı: kesişimin ilk günü alındı; kaynak günü vermiyor."
  },
  { "kimlik":"m-006012","toprak":false,  "odak_yer":["Multan"], 
   "t": "1178-06-19",
@@ -13358,28 +13144,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "ic_not": "Hicrî 276 ∩ 889: tüm hicrî yılın ilk günü alındı (yıl hassasiyeti). TDV Peçenekler md. başka yerde «898»de Oğuz-Hazar hücumuyla İdil-Yayık yurdunun terk edildiğini söyler (md. içi 889/898 farkı beyan edilir).",
   "ic_not_takvim": "Hicrî tarih tabloyla (aritmetik hicrî takvim, Jülyen) çevrildi; ±1 gün belirsizdir. Kaynak yalnız hicrî yıl/ay ve milâdî yıl/ay verdiği için hicrî aralık ∩ kaynağın milâdî ayı kesişiminin ilk günü alındı."
  },
- { "kimlik":"m-003274","toprak":true,  "odak_yer":["Preslav"], 
-  "t": "0895-03-02",
-  "b": "Peçenekler Simeon'un müttefiki olarak Macarları Pannonia'ya sürdü, Don-Tuna bozkırına hâkim oldu",
-  "tur": "savas",
-  "onem": 4,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-askeri"
-  ],
-  "yer": "Etelköz (Don-Tuna bozkırı)",
-  "taraflar": [
-   "pecenek",
-   "macar-prensligi",
-   "birinci-bulgar"
-  ],
-  "d": "Peçenekler Macarlarla karşılaşıp onları Levedya'dan Etelköz'e, oradan Tuna-Tisa boylarına göç ettirdi; 895'te Bulgar Kralı Simeon'un müttefiki olarak Macarlara saldırıp onları Pannonia'ya gitmek zorunda bıraktı ve Don'dan Tuna'ya uzanan bozkırı hâkimiyetine aldı.",
-  "kaynak": "TDV İslâm Ansiklopedisi, Faruk Sümer, \"Peçenekler\" md., 2007, https://islamansiklopedisi.org.tr/pecenekler («Peçenekler, 282 (895) yılında Bulgar Kralı Simeon’un müttefiki olarak Macarlar’a saldırıp onları bugünkü yurtları olan Pannonia’ya gitmek zorunda bıraktılar ve Ten (Don) ırmağından Tuna nehrine kadar uzanan bozkır bölgesini hâkimiyetleri altına aldılar.»)",
-  "gun": "282/895",
-  "kesinlik": "yil",
-  "ic_not_takvim": "Hicrî tarih tabloyla (aritmetik hicrî takvim, Jülyen) çevrildi; ±1 gün belirsizdir. Kaynak yalnız hicrî yıl/ay ve milâdî yıl/ay verdiği için hicrî aralık ∩ kaynağın milâdî ayı kesişiminin ilk günü alındı."
- },
  { "kimlik":"m-003901","toprak":false,  "odak_yer":["Karabiga"], 
   "t": "0972-01-01",
   "b": "Peçenek başbuğu Küre Bizans müttefiki olarak Svyatoslav'ı yenip öldürdü",
@@ -14099,28 +13863,6 @@ window.KRONOLOJI_COK_DOGU_500_1281 = [
   "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «96 (715) yılında Haccâc tarafından gönderilen takviye birlikleriyle güçlendirdiği ordusu ile tekrar Fergana bölgesine ilerleyen Kuteybe bu defa bazı yerleri ele geçirdi; fakat ardından kendi askerleri tarafından öldürüldü ve İslâm ordusu sürekli bir hâkimiyet kuramadan bölgeyi terketmek zorunda kaldı.»",
   "gun": "96 (715)",
   "kesinlik": "yil"
- },
- { "kimlik":"m-002901","toprak":true,  "odak_yer":["Buhara"], 
-  "onem": 3,
-  "dunya": 1,
-  "kapsam": "dis",
-  "etiket": [
-   "konu-siyasi",
-   "dogu-500-1281"
-  ],
-  "t": "0819-01-01",
-  "b": "Fergana'nın yönetimi Sâmânîler'e devredildi",
-  "tur": "siyaset",
-  "taraflar": [
-   "samani",
-   "abbasi"
-  ],
-  "yer": "Kâsân (Guishan)",
-  "d": "Ayaklanma bastırıldıktan sonra Mâverâünnehir'in çeşitli yerleriyle birlikte Fergana'nın yönetimi Vali Gassân b. Abbâd (819-820) tarafından Sâmânîler'e devredildi; İslâm hâkimiyeti IX. yüzyılda kesin kuruldu.",
-  "kaynak": "TDV İslâm Ansiklopedisi, «Fergana» md., https://islamansiklopedisi.org.tr/fergana: «Ayaklanma bastırıldıktan sonra Mâverâünnehir’in çeşitli yerleriyle birlikte Fergana’nın da yönetimi Vali Gassân b. Abbâd (819-820) tarafından Sâmânîler’e devredildi.»",
-  "gun": "819-820",
-  "kesinlik": "yil",
-  "ic_not": "TDV 819-820 verir; kesişim/ilk gün 0819-01-01."
  },
  { "kimlik":"m-005573","toprak":true,  "odak_yer":["Semerkant"], 
   "onem": 3,

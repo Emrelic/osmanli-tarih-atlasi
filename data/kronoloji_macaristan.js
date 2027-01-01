@@ -365,11 +365,6 @@ window.KRONOLOJI_MACARISTAN = [
 // VI. ÜÇE BÖLÜNME — KRALİYET MACARİSTANI, BUDİN EYALETİ, ERDEL (1526-1606)
 // ══════════════════════════════════════════════════════════════════
 
-{ kimlik:"m-010822","toprak":false,  t:"1526-11-10", devlet:"dogu-macar-kralligi", b:"Szapolyai János'un (I. János) rakip kral seçilmesi", tur:"bolunme", onem:5, dunya:2, kapsam:"ic",
-  etiket:["hukumdar","bolunme","konu-siyasi","konu-hanedan"],
-  yer_id:"İstolni Belgrad",
-  d:"Mohaç'tan sonra Erdel voyvodası Szapolyai János, ulusal bir soylu meclisi tarafından kral seçildi; aynı yıl içinde bir başka meclis de Habsburglu Ferdinand'ı seçecek ve ülke iki rakip kralın hükümranlık iddiasıyla bölünecekti.",
-  kaynak:"akademik: Engel (2001), s. 360-362" },
 
 
 { kimlik:"m-011015","toprak":true,  t:"1538-02-24", devletler:["macaristan-habsburg","dogu-macar-kralligi"], b:"Nagyvárad Antlaşması — Zápolya-Ferdinand paylaşımı", tur:"antlasma", onem:4, dunya:2, kapsam:"ic",
