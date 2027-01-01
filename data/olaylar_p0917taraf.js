@@ -24,9 +24,9 @@ window.OLAYLAR_P0917TARAF = [
 
 { kimlik:"m-016758","toprak":true,  onem:4, dunya:2, bolge_onem:4, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1909-04-19", kesinlik:"gun", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
   b:"İstanbul'da Türk-Bulgar Protokolü — Osmanlı Bulgaristan'ın bağımsızlığını tanıdı",
-  gun:"19 Nisan 1909", yer:"İstanbul", yer_id:"Sofya", kisiler:"",
-  d:"Rusya'nın aracılığıyla İstanbul'da imzalanan protokolle Osmanlı Devleti, altı ay önce tek taraflı ilan edilen Bulgaristan bağımsızlığını resmen tanıdı. Böylece Istranca'daki eski Osmanlı-Bulgar sınırı hukuken de iki bağımsız devlet arasındaki hat oldu; bu kesim bugün de Türkiye-Bulgaristan sınırının parçasıdır.",
-  kaynak:"Ş. Doğan, 'Rus Kaynakları Işığında Bulgaristan'ın Bağımsızlık İlanı', Balkan Araştırma Enstitüsü Dergisi 9/2 (2020) s.322 · IBS No. 49 s.9", duygu:["🤝"] },
+  gun:"19 Nisan 1909", yer:"İstanbul, Eski Zağra, Tatarpazarcığı, İhtiman, Köstendil, Filibe, Sofya, Vidin, Tırnova, Varna, Şumnu, Silistre, Niğbolu, Rusçuk, Plevne, Elhova, Prevadi, Balçık, Hacıoğlupazarcığı, Lofça, İslimye, Ziştovi, Rahova, Tutrakan, Hasköy, Burgaz, Aydos, Preslav, Klokotnitsa, Gabrovo, Küçük Kaynarca, Yanbolu, Kozluca", yer_id:"Sofya", kisiler:"",
+  d:"Rusya'nın aracılığıyla İstanbul'da imzalanan protokolle Osmanlı Devleti, altı ay önce tek taraflı ilan edilen Bulgaristan bağımsızlığını resmen tanıdı. Böylece Istranca'daki eski Osmanlı-Bulgar sınırı hukuken de iki bağımsız devlet arasındaki hat oldu; bu kesim bugün de Türkiye-Bulgaristan sınırının parçasıdır. Bulgaristan’ın Osmanlı Devleti’ne tâbiliği bu günde hukuken sona erdi.",
+  kaynak:"Ş. Doğan, 'Rus Kaynakları Işığında Bulgaristan'ın Bağımsızlık İlanı', Balkan Araştırma Enstitüsü Dergisi 9/2 (2020) s.322 · IBS No. 49 s.9 · J. A. R. Marriott, The Eastern Question (Oxford 1917; archive.org, okundu), s. 372: «on April 19, 1909, the Turkish Parliament formally recognized the independence of Bulgaria» · «Protocole de Constantinople du 6/19 avril 1909» (Annuaire metni; mjp.univ-perp.fr/constit/bg1908.htm, önceki atlas okuması)", duygu:["🤝"], ic_not:"BULGARTABI-0101: tâbilik bu günde biter; 32 yerin kırılması bu maddeye bağlandı. Gün iki kaynaklı (Marriott; protokol metni 6/19 Nisan)." },
 
 { kimlik:"m-016939","toprak":true,  onem:3, dunya:1, bolge_onem:3, puan_s:"v2", tur:"antlasma", kapsam:"ic", t:"1913-11-17", kesinlik:"gun", k:"antlasma", etiket:["antlasma","diplomasi","konu-diplomasi"],
   b:"İstanbul Protokolü — Türk-İran sınırının tahdidi",

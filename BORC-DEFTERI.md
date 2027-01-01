@@ -6479,3 +6479,8 @@ Hüküm listesi: `denetim/DUZELTME-Y1912-0101.tsv`
 - [ ] B-YUNANISYAN-0101-12 (bulunamadı): Sikyon’un 1822 ve 1823 günleri; başlangıç Korint’ten (26 Ocak 1822), Dramalı arası yazılmadı.
 - [ ] B-YUNANISYAN-0101-13 (bulunamadı): Anabolu kentinin teslim günü; Finlay ve Phillips 12 Aralık 1822’yi Palamidi için verir, kent görüşmeden sonra, 24 Aralık’taki İngiliz fırkateyninden önce teslim oldu. Atlas 12 Aralık’ta kaldı.
 - [ ] B-YUNANISYAN-0101-14 (bulunamadı): İbrahim Paşa’nın Tripoliçe’ye girdiği gün (atlas 22 Haziran 1825); Finlay II yalnız 29 Haziran’da Argos’tan oraya döndüğünü verir.
+
+## BULGARTABI-0101 (1 Ocak 2027; Bulgaristan tâbiliği 19 Nisan 1909’a dek)
+
+- [ ] B-BULGARTABI-0101-1 (denenmedi): Protokol metni (mjp.univ-perp.fr) bu turda yeniden açılmadı, önceki atlas okumasına dayanıldı; gün bu turda Marriott 1917, s. 372’de okundu (Marriott tanımayı Osmanlı meclisine bağlar, atlas protokole).
+- [ ] B-BULGARTABI-0101-2 (denenmedi): 1908-10-05 öncesi ve sonrası ayrılan sınır hatları (kronoloji hat kayıtları, d1908-bg-bagimsiz-eski, g3-bg-ro-*-p3/p4, av-srb-bg-timok-*) ilan gününde bırakıldı; fiilî sınır kaydıdır, sahiplik değildir.

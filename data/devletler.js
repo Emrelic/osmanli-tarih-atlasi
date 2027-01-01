@@ -1439,10 +1439,13 @@ window.DEVLETLER = [
   ]
 },
 { id:"bulgaristan-prensligi", ad:"Bulgaristan Prensliği", tur:"prenslik", bolge:"balkanlar",
-  f:"1878-07-13", t:"1908-10-05", baskent:"Sofya", harita:"bulgaristan",
-  tabi:[{f:"1878-07-13", t:"1908-10-05", ust:"osmanli"}],
-  ozet:"Bulgar devlet sürekliliğinin bir evresi (ülke sürekliliği): 93 Harbi sonrası Berlin Antlaşması'yla özerk prenslik doğdu, 5 Ekim 1908'de bağımsızlığını ilan etti.",
+  f:"1878-07-13", t:"1909-04-19", ic_not_t:"BULGARTABI-0101: 1908-10-05 → 1909-04-19; bağımsızlık 5 Ekim 1908’de tek taraflı ilan edildi, tâbilik Osmanlı tanımasıyla bitti (Marriott 1917, s. 372; İstanbul Protokolü 6/19 Nisan 1909).", baskent:"Sofya", harita:"bulgaristan",
+  tabi:[{f:"1878-07-13", t:"1909-04-19", ust:"osmanli"}],
+  ozet:"Bulgar devlet sürekliliğinin bir evresi (ülke sürekliliği): 93 Harbi sonrası Berlin Antlaşması'yla özerk prenslik doğdu, 5 Ekim 1908'de bağımsızlığını ilan etti. Osmanlı Devleti bu bağımsızlığı 19 Nisan 1909'da tanıdı.",
   kaynak:"bulgaristan",
+  ad_donem:[
+    { f:"1908-10-05", t:"1909-04-19", ad:"Bulgaristan Krallığı", kaynak:"Ferdinand 5 Ekim 1908'de bağımsızlığı ve çar unvanını ilan etti (m-016743, m-016739 kaynakları); Osmanlı tanıması 19 Nisan 1909: J. A. R. Marriott, The Eastern Question (Oxford 1917; archive.org, okundu), s. 372: «on April 19, 1909, the Turkish Parliament formally recognized the independence of Bulgaria»" }
+  ],
   kronoloji:[
     { kimlik:"m-028178", odak_yer:["Tırnova"], t:"1883-01-01", tur:"siyaset", b:"Tırnova Anayasası Tsankov ile muhafazakârlar arasındaki anlaşmayla esas olarak yeniden yürürlüğe girdi.", ic_not_b:"(gün bilinmiyor)", kaynak:"Library of Congress Country Studies, Bulgaria, https://countrystudies.us/bulgaria/11.htm" },
     { kimlik:"m-028254", odak_yer:["Sofya"], t:"1885-11-14", tur:"savas", b:"Sırbistan'ın saldırısıyla Sırp-Bulgar Savaşı başladı (14-28 Kasım 1885)", kaynak:"Radio Bulgaria (BNR), Unification of Bulgaria, https://old-news.bnr.bg/en/post/101014831/unification-of-bulgaria-a-real-historical-legend", ic_not:"TOPLUKURAL-0101: savaşın sonucu başlıktan çıkarıldı." },
@@ -1591,7 +1594,7 @@ window.DEVLETLER = [
   ]
 },
 { id:"bulgaristan-kralligi", ad:"Bulgaristan Krallığı (Çarlık)", tur:"krallik", bolge:"balkanlar",
-  f:"1908-10-05", t:"1946-09-15", ic_not_t:"OH bulgaria: 15 Eylül 1946 Halk Cumhuriyeti ilanı · TDV bulgaristan: 8 Eylül 1946 halk oylaması (ÇELİŞKİ DEĞİL: oylama 8, ilan 15)", baskent:"Sofya", harita:"bulgaristan",
+  f:"1908-10-05", ic_not_f:"BULGARTABI-0101: künye ilan gününde başlar; haritada sahiplik Osmanlı tanımasıyla, 19 Nisan 1909’da başlar (m-016758). Arada tâbi prenslik künyesi görünür.", t:"1946-09-15", ic_not_t:"OH bulgaria: 15 Eylül 1946 Halk Cumhuriyeti ilanı · TDV bulgaristan: 8 Eylül 1946 halk oylaması (ÇELİŞKİ DEĞİL: oylama 8, ilan 15)", baskent:"Sofya", harita:"bulgaristan",
   ozet:"Bulgaristan Prensliği'nin (bkz. [[bulgaristan-prensligi]]) bağımsızlığını ilan edip Çar unvanı almasıyla doğan krallık. (15 Eylül 1946'da Halk Cumhuriyeti ilanıyla monarşi sona erdi — OH bulgaria; halk oylaması 8 Eylül — TDV bulgaristan.)",
   kaynak:"bulgaristan",
   kronoloji:[

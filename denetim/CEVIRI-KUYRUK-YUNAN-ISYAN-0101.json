@@ -1,5 +1,5 @@
 {
- "not": "YUNANISYAN-0101 ve SIRPISYAN-0101: metni, günü ya da yer alanı değişen ve yeni maddeler; çeviri yapılmadı",
+ "not": "YUNANISYAN-0101 ve SIRPISYAN-0101, BULGARTABI-0101: metni, günü ya da yer alanı değişen ve yeni maddeler; çeviri yapılmadı",
  "maddeler": [
   {
    "kimlik": "m-972848",
@@ -170,6 +170,31 @@
    "kimlik": "m-015015",
    "dosya": "data/olaylar.js",
    "t": "1827-10-20"
+  },
+  {
+   "kimlik": "m-016739",
+   "dosya": "data/olaylar_ek.js",
+   "t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-016743",
+   "dosya": "data/kronoloji_balkan.js",
+   "t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-016741",
+   "dosya": "data/kronoloji_sinir_komsu.js",
+   "t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-016740",
+   "dosya": "data/kronoloji_sinir_turkiye.js",
+   "t": "1908-10-05"
+  },
+  {
+   "kimlik": "m-016758",
+   "dosya": "data/olaylar_p0917taraf.js",
+   "t": "1909-04-19"
   }
  ],
  "silinen": [
@@ -177,6 +202,7 @@
  ],
  "kunyeler": [
   "yunanistan",
-  "sirbistan-prensligi"
+  "sirbistan-prensligi",
+  "bulgaristan-prensligi"
  ]
 }
