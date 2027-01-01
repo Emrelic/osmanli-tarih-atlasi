@@ -736,11 +736,7 @@ window.OLAYLAR_EK10 = [
   d:"Katzenelnbogen kontlarının soyu 1479'da tükendi. Darmstadt'ın merkez olduğu yukarı kontluk Hessen Landgraflığı'na kaldı.",
   kaynak:"P. Engels, Zeitschrift des Vereins für hessische Geschichte 123 (2018), s. 73-88 (yalnız yıl)", yer_kon:[49.873,8.651] },
 
-{ taraflar:["hessen-darmstadt"], kimlik:"m-301212","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1816-07-12", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
-  b:"Mainz Hessen Büyük Dükalığı'na devredildi",
-  yer:"Mainz, Worms", yer_id:"Mainz", odak_yer:["Mainz","Worms"],
-  d:"Avusturya, Prusya ve Hessen arasında 30 Haziran 1816 tarihiyle yapılan antlaşma uyarınca, 1814'ten beri Avusturya ile Prusya'nın birlikte yönettiği Mainz 12 Temmuz'da Hessen-Darmstadt'a teslim edildi. Worms da aynı yıl büyük dükalığa verildi.",
-  kaynak:"C. Martin, «Mainzer Frage 1814-1816» (https://www.regionalgeschichte.net/bibliothek/aufsaetze/martin-mainzer-frage.html); Mainz şehri, 1816 devir broşürü ve sergi panosu (regionalgeschichte.net); Treccani, Enciclopedia Italiana «Worms» (yalnız yıl)", yer_kon:[49.999,8.273] },
+{ taraflar:["hessen-darmstadt"], kimlik:"m-301212", toprak:true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1816-07-12", k:"kazanc", etiket:["toprak-kazanc", "konu-siyasi"], b:"Mainz Hessen Büyük Dükalığı'na devredildi", yer:"Mainz, Worms", yer_id:"Mainz", odak_yer:["Mainz", "Worms"], d:"Avusturya, Prusya ve Hessen arasında 30 Haziran 1816 tarihiyle yapılan antlaşma uyarınca, 1814'ten beri Avusturya ile Prusya'nın birlikte yönettiği Mainz 12 Temmuz'da Hessen-Darmstadt'a teslim edildi. Worms da aynı yıl büyük dükalığa verildi.", kaynak:"C. Martin, «Mainzer Frage 1814-1816» (https://www.regionalgeschichte.net/bibliothek/aufsaetze/martin-mainzer-frage.html); Mainz şehri, 1816 devir broşürü ve sergi panosu (regionalgeschichte.net); Treccani, Enciclopedia Italiana «Worms» (yalnız yıl) · Mainz şehri, 1816 devir broşürü ve sergi panosu (regionalgeschichte.net); C. Martin, «Mainzer Frage 1814-1816» (https://www.regionalgeschichte.net/bibliothek/aufsaetze/martin-mainzer-frage.html)", yer_kon:[49.999, 8.273], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Mainz Hessen Büyük Dükalığı'na devredildi.» (m-156713, devletler.js, 1816-07-12)" },
 
 { taraflar:["fransa-cumhuriyet"], kimlik:"m-301213","toprak":true, onem:2, dunya:2, bolge_onem:3, puan_s:"v2", kapsam:"dis", t:"1882-11-30", k:"kazanc", etiket:["toprak-kazanc","konu-siyasi"],
   b:"Fransa Mîzâb'ı ilhak etti",

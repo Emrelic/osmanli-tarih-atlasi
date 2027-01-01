@@ -3750,3 +3750,6 @@ m-005776: Gurlular; TDV «Gazneliler» (kayıttaki alıntı) yalnız Hüsrev Şa
 
 ## Ç-IKIZ2-0101-5 (Selâhaddin'in Dımaşk'ı alışı, 1 Ocak 2027)
 m-005952: TDV «Şam» (kayıttaki alıntı): yalnız yıl, 570/1174; gün 1174-01-01 yer tutucusu · m-005963: TDV «Eyyûbîler» (kayıttaki alıntı): 12 Ekim 1174 Mısır'dan hareket günü, şehre giriş günü değil. KARAR: AÇIK; giriş gününü veren kaynak okunmadı, maddeler birleştirilmedi.
+
+## Ç-IKIZ3-0101-1 (Kutsal İttifak'ın kuruluş günü, 1 Ocak 2027)
+m-012845 günü 5 Mart 1684 · silinen m-012846'nın kaydındaki Wien Geschichte Wiki («Johann Sobieski»): 27 Mart 1684 · TDV «Polonya» (kayıttaki alıntı): yalnız Mart 1684. Birleşen dört madde de 5 Mart günündeydi, gün değişmedi. KARAR: AÇIK; günü veren akademik kaynak okunmadı.

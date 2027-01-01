@@ -21,23 +21,5 @@ window.KRONOLOJI_SINIR_CIN_1115B = [
   "sinir_id": [],
   "ic_not": "CIN-1115b: tek kaynak (sözleşme metni); ikinci akademik kaynak (Atwell, Johnston) OKUNMADI. Gün sözleşmenin İMZA günüdür; İngiliz fiilî devralma günü okunmadı. Atlas yerleşim kaydı kur: = bu gün. Hong Kong 'Yeni Bölgeler' sözleşmesi (1898-06-09) ayrı bir kayıttır."
  },
- { "kimlik":"m-017851","toprak":true, 
-  "t": "1930-10-01",
-  "devlet": "cin-cumhuriyeti",
-  "taraflar": ["weihaiwei-ingiliz", "cin-cumhuriyeti"],
-  "b": "Weihaiwei Çin'e iade edildi (kira sona erdi)",
-  "tur": "antlasma",
-  "onem": 2,
-  "dunya": 2,
-  "kapsam": "dis",
-  "yer": "Weihaiwei",
-  "yer_id": "Weihaiwei",
-  "etiket": ["toprak-degisimi", "konu-diplomasi", "cin-1115b"],
-  "d": "18 Nisan 1930'da Nanjing'de imzalanan iki belgeye göre Weihaiwei 1 Ekim 1930'da Çin'e tam egemenlikle geri verildi.",
-  "kaynak": "Britanya Avam Kamarası, Hansard, 5 Mayıs 1930, «Wei-hai-wei (Rendition)» — api.parliament.uk/historic-hansard/commons/1930/may/05/wei-hai-wei-rendition (açıldı, okundu): «signed at Nanking on 18th April last»; «the territory shall be restored in full sovereignty to China on the 1st October next»",
-  "gun": "1 Ekim 1930",
-  "kesinlik": "gun",
-  "sinir_id": [],
-  "ic_not": "CIN-1115b: Hansard planlanan tarihi bildirir («1st October next»); fiilî devrin o gün yapıldığı ikinci kaynakta (arama özeti: Johnston'ın katıldığı tören) görüldü fakat o kaynak açılamadı — OKUNMADI, sayılmadı. Garnizonun çekilişi tarihten bir ay sonrasına kadar uzar (Hansard)."
- }
+ { "kimlik": "m-017851", "toprak": true, "t": "1930-10-01", "devlet": "cin-cumhuriyeti", "taraflar": ["weihaiwei-ingiliz", "cin-cumhuriyeti"], "b": "Weihaiwei Çin'e iade edildi (kira sona erdi)", "tur": "antlasma", "onem": 2, "dunya": 2, "kapsam": "dis", "yer": "Weihaiwei", "yer_id": "Weihaiwei", "etiket": ["toprak-degisimi", "konu-diplomasi", "cin-1115b"], "d": "18 Nisan 1930'da Nanjing'de imzalanan iki belgeye göre Weihaiwei 1 Ekim 1930'da Çin'e tam egemenlikle geri verildi.", "kaynak": "Britanya Avam Kamarası, Hansard, 5 Mayıs 1930, «Wei-hai-wei (Rendition)» — api.parliament.uk/historic-hansard/commons/1930/may/05/wei-hai-wei-rendition (açıldı, okundu): «signed at Nanking on 18th April last»; «the territory shall be restored in full sovereignty to China on the 1st October next» · Hansard, Avam Kamarası, 5 Mayıs 1930, 'Wei-hai-wei (Rendition)' (okundu): iki belge 18 Nisan 1930'da Nanjing'de imzalandı, iade 1 Ekim 1930", "gun": "1 Ekim 1930", "kesinlik": "gun", "sinir_id": [], "ic_not": "CIN-1115b: Hansard planlanan tarihi bildirir («1st October next»); fiilî devrin o gün yapıldığı ikinci kaynakta (arama özeti: Johnston'ın katıldığı tören) görüldü fakat o kaynak açılamadı — OKUNMADI, sayılmadı. Garnizonun çekilişi tarihten bir ay sonrasına kadar uzar (Hansard).", "odak_yer": ["Weihaiwei"], "ic_not_ikiz": "İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Weihaiwei tam egemenlikle Çin'e iade edildi; kira sona erdi.» (m-029444, devletler.js, 1930-10-01)" }
 ];

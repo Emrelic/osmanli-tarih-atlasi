@@ -753,20 +753,7 @@ window.OLAYLAR_ARKEOLOJI_ZINCIR = [
    "Zhangye (Ganzhou)"
   ]
  },
- { kimlik:"m-000910", "ic_not": "[01.01.2027: kaynak alanından taşınan çalışma notu] künye osrhoene — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
-  "t": "-0131-01-01",
-  "k": "diger",
-  "b": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlar",
-  "gun": "MÖ 132",
-  "yer": "Urfa (Edessa / Orhai / Vodina)",
-  "d": "Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.",
-  "kaynak": "Atlasın devlet kaydı («osrhoene»); maddeye özel kaynak yazılmadı",
-  "kaynak_turu": "yazili",
-  "kesinlik": "yil",
-  "odak_yer": [
-   "Urfa"
-  ]
- },
+ { kimlik:"m-000910", ic_not:"[01.01.2027: kaynak alanından taşınan çalışma notu] künye osrhoene — data/devletler.js; nokta kaynağı yerlesimler_mo_*.js", ic_not_d_da4:"DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»", toprak:true, onem:2, dunya:1, bolge_onem:2, puan_s:"v2", kapsam:"dis", bolge:1, t:"-0131-01-01", k:"diger", b:"Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlar", gun:"MÖ 132", yer:"Urfa (Edessa / Orhai / Vodina)", d:"Urfa (Edessa / Orhai / Vodina): Osrhoene (Edessa) Krallığı dönemi başlıyor. Bu tarih ayrı bir olay değil, bu dönemin başlangıcını gösterir.", kaynak:"Atlasın devlet kaydı («osrhoene»); maddeye özel kaynak yazılmadı · Encyclopaedia Iranica, 'Abgar' (J. B. Segal; Vol. I/2, 210-213) — https://www.iranicaonline.org/articles/abgar/ (okundu, Wayback): kral listesi 'the early names and dates should be regarded with caution': Aryu 132-127 B.C. ... Abgar X Frahad 240-42 · Encyclopaedia Iranica, 'Edessa' (okundu): Seleukos gücü II. yy sonunda çökünce küçük krallık", kaynak_turu:"yazili", kesinlik:"yil", odak_yer:["Urfa"], taraflar:["osmanli", "osrhoene"], ic_not_ikiz:"İKİZ3-0101: aynı olayı anlatan maddeler birleştirildi. «Osrhoene (Edessa) Krallığı: başlangıç» (m-019768, devletler.js, -0131-01-01) notu: #580: b'den tasinan kaynak/calisma notu: (Aryu, 132-127 B.C.; ... Maʿnu IX, son of Abgar, 214-40; Abgar X Frahad, son of Maʿnu, 240-42 (Iranica, Abgar))" },
  { kimlik:"m-000898", "ic_not_d_da4": "DOGUASYA4-0101: okura görünen editör notu çıkarıldı: «; ayrıntı ve kaynaklar aşağıdadır»","toprak":true,  onem:2, dunya:1, bolge_onem:2, puan_s:"v2","kapsam": "dis", "bolge": 1, 
   "t": "-0145-01-01",
   "k": "diger",
