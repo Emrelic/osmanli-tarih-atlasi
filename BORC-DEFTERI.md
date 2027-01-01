@@ -4423,3 +4423,8 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-224 (01.01.2027, HAVVA, harita gezisi): m-947002 (Bedahşan): Feyzâbâd'ın bu dönemi veride yok, geçiş haritada görünmüyor; Termez ile Tirmiz mükerrer nokta olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-225 (01.01.2027, HAVVA, harita gezisi): m-012669 (Purandar): kaleler veride 1674'e dek Âdilşâhî. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-226 (01.01.2027, HAVVA, harita gezisi): m-012881 (Kalyani): günü künyeden alınmış, 1657 teslimiyle çelişiyor olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-227 (01.01.2027, HAVVA, harita gezisi): m-013690 (Bengal, 1757): Bengal ve Bihar'ın tümü doğrudan İngiliz boyalı, 1765 Divânî maddesiyle uyuşmuyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-228 (01.01.2027, HAVVA, harita gezisi): m-013773 (İlâhâbâd, 1765): şehir antlaşma günü Avad'a veriliyor, oysa Şah Âlem'e bırakılmış olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-229 (01.01.2027, HAVVA, harita gezisi): m-023925 ve m-008400 (Behmenîler, 1347): Goa ve kıyı Andhra'nın o yıl Behmenî oluşunun yerel tanığı yok. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-230 (01.01.2027, HAVVA, harita gezisi): "Maratha Wadhwan'ı devraldı" (1707-01-01, data/kronoloji_sinir_dogu_500_1281.js:9858): kaydın alıntısı Maratha'ya geçişi göstermiyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-231 (01.01.2027, HAVVA, harita gezisi): m-010214 (Gülberge, 1492): Berîdşâhî'ye geçişi dilimin alıntısı göstermiyor. Dış kaynak denenmedi.
