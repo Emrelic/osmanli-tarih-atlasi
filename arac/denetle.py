@@ -4054,8 +4054,6 @@ BILINEN_AYRI = {
      "Racput devletleri (Codhpur, Caypur, Bikaner, Caysalmer, Bhuc) Hindistan'a katildi; Udaipur/Mewar katilimi 18 Nisan 1948'de"),
     ("Gvalyar ve Indor devletleri Madhya Bharat Birligi'ne katildi (Gvalyar, Uccayn)",
      "İndor Devleti Madhya Bharat Birliği'ne katıldı (İndor)"),
-    ("Kolhapur devleti Bombay Eyaleti’ne katıldı",
-     "Baroda Eyaleti Bombay Eyaleti'ne katılır; Baroda (Vadodara) Hindistan Birliği'ne geçer"),
     ("Bhopal Devleti Hindistan Birliği'ne katılır ve Başkomiser idaresindeki Bhopal Eyaleti olur; Bhopâl",
      "Travankur ve Koçin devletleri birleşir; Travankur-Koçin Birliği Hindistan'a katılır ve Trivandrum başkent olur"),
     ("Bhopal Devleti Hindistan Birliği'ne katılır ve Başkomiser idaresindeki Bhopal Eyaleti olur; Bhopâl",
@@ -4572,8 +4570,6 @@ BILINEN_AYRI = {
      'Harran: anadolu (türkiye) selçuklu devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 90 AYRI: Harran başlangıç / son
     ('Harran: ilhanlı devleti hâkimiyeti başladı (öncesi kaynakta belirsiz)',
      'Harran: ilhanlı devleti hâkimiyeti sona erdi (devralan kaynakta belirsiz)'),  # no 93 AYRI: Harran başlangıç / son
-    ('Sicilya Akşamı: ada Anjou yönetiminden çıktı',
-     'Mazara del Vallo, Taormina: Sicilya Krallığı (Aragon/Trinacria) hâkimiyeti başladı'),  # no 94 AYRI: Sicilya Vesprosu / Aragon başlangıcı (153 gün)
     ('Karagve krallığı kuruldu',
      "Torva krallığı Khami'de kuruldu"),  # no 99 AYRI: Karagve / Torva
     ("Ali Mugâyet Şah Portekizlilere karşı Açe Sultanlığı'nı kurdu",
