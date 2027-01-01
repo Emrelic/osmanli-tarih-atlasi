@@ -102,3 +102,7 @@ G-14	siyam-chakri	1946-06-09#1	tabanda-duzelmis	Tayland 17 Kasım 1946'ya dek Ba
 G-14	ingiliz-malaya	1819-02-06#1	tabanda-duzelmis	Karimun ve Batam (Riau adaları) Singapur ile birlikte İngiliz boyalı (1896 karesinde de Karimun İngiliz); data: hollanda-dogu-hint.
 G-14	ingiliz-malaya	1896-07-01#1	tabanda-duzelmis	Federasyon gününde Kuala Pilah çevresi Malaka ile birlikte İngiliz Malaya renginde ada; data: Kuala Pilah 1896-07-01'den fed-malay-devletleri.
 G-14	nguyen-hanedani	1945-08-30#1	kuşku	Bảo Đại'nin tahttan çekildiği günde Huế Fransız Çinhindi boyalı (Fransız idaresi 9 Mart'ta devrilmişti); data de fransiz-cinhindi 1884-1954, Vietnam İmparatorluğu / geçici hükûmet dönemi yok.
+G-15	fransiz-cinhindi	1859-02-17#1	tabanda-duzelmis	Saygon'un alındığı gün bütün Mekong deltası (Vinh Long, Can Tho, Soc Trang, Rach Gia) Fransız boyalı (1863 karesinde de); data: 1867-06-01'e dek nguyen-hanedani.
+G-15	fransiz-cinhindi	1945-08-25#1	kuşku	Madde Saygon'da yönetimin Japonlardan Việt Minh'e geçtiğini söylüyor; haritada Saygon Fransız Çinhindi boyalı; data de 1859-1954 fransiz-cinhindi.
+G-15	kuzey-borneo	1942-01-01#1	kuşku	Japon işgali maddesinde Kuzey Borneo'da işgal taraması yok (Brunei ve Sarawak'ta var); data: Jesselton/Sandakan'da bu günde isg yok (gün yıl düzeyinde, 01-01).
+G-15	filipin-malolos-cumhuriyeti	1899-01-23#1	kuşku	Cumhuriyet yalnız Malolos çevresinde küçük şerit; Dagupan ve güney Luzon ABD boyalı (data: 1898-12-10'dan abd); Malolos düşünce (03-31) haritada cumhuriyet tamamen yok, madde direnişi 1901'e dek sürdürüyor.
