@@ -4483,3 +4483,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-GEZI-HAVVA-3112-284 (01.01.2027, HAVVA, harita gezisi): m-015190 ve m-027314 (Ladakh): krallığın sonu 1834 değil 1842 olabilir. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-285 (01.01.2027, HAVVA, harita gezisi): m-024886 (Kalikut): Zamorin suikastinin akademik kaynağı yok. Dış kaynak denenmedi.
 - [ ] B-GEZI-HAVVA-3112-286 (01.01.2027, HAVVA, harita gezisi): m-024926 (Kalikut/Koçin): Koçin veride 1503'ten beri doğrudan Portekiz, bağlı krallık olabilir. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-287 (01.01.2027, HAVVA, harita gezisi): m-025795 (Yeni Hollanda, 1664): metin Fort Orange'ın iki hafta sonra teslim olduğunu söylüyor, veri Albany'yi New York'la aynı gün (8 Eylül) İngiltere'ye geçiriyor. Dış kaynak denenmedi.
+- [ ] B-GEZI-HAVVA-3112-288 (01.01.2027, HAVVA, harita gezisi): m-026692 (Louisiana, 1800): gizli San Ildefonso devri ile 1803 fiilî devri arasında New Orleans hangi boyada olmalı? Veride 1803-12-20'ye dek İspanya, madde 1800'de Fransa'ya döndü diyor. Karar gerekiyor, dış kaynak denenmedi.
