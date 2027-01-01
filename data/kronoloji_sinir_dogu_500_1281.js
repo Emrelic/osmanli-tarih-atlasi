@@ -2665,7 +2665,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Aralık ilk yılı alındı; kaynakta 'merkezi Jambi' ifadesi."
  },
- { "kimlik":"m-002966", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «' der. Halin'in sonraki sahibi kaynaklarda yoktur. ‖ 832'de Nanzhao Pyu başkenti Halin'i yağmalayıp 3000 Pyu'yu götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der — Prome'nin sonraki sahibi 1044 öncesi kaynakta yoktur.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Halin: Nanzhao başkenti yağmaladı, 3000 Pyu esir alındı (832); sahip kaynaklardan kaybolur»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz",
+ { "kimlik":"m-002966", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme: önceki metin «' der. Halin'in sonraki sahibi kaynaklarda yoktur. ‖ 832'de Nanzhao Pyu başkenti Halin'i yağmalayıp 3000 Pyu'yu götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der — Prome'nin sonraki sahibi 1044 öncesi kaynakta yoktur.»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz | DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin « başkenti Halin'i yağmalayıp 3000 esiri Yunnanfu'ya götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der. ‖ 832'de Nanzhao Pyu başkenti Halin'i yağmalayıp 3000 Pyu'yu götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der.»", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme: önceki metin «Halin: Nanzhao başkenti yağmaladı, 3000 Pyu esir alındı (832); sahip kaynaklardan kaybolur»; atlasın boşluğu (henüz kaynaklanmamış dönem) okur metnine tarihî iddia olarak yazılmaz",
   "t": "0832-01-01",
   "devlet": "__BOSLUK__",
   "taraflar": [
@@ -2685,7 +2685,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-askeri",
    "dogu-500-1281"
   ],
-  "d": "832'de 'Man isyancıları' (muhtemelen Nanzhao) Pyu başkenti Halin'i yağmalayıp 3000 esiri Yunnanfu'ya götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der. ‖ 832'de Nanzhao Pyu başkenti Halin'i yağmalayıp 3000 Pyu'yu götürdü; Hall 'Pyu devleti burada mı bitti? Duyduğumuz son haber bu' der.",
+  "d": "832'de «Man isyancıları» (muhtemelen Nanzhao) Pyu başkenti Halin'i yağmalayıp 3000 esiri Yunnanfu'ya götürdü; Hall «Pyu devleti burada mı bitti? Duyduğumuz son haber bu» der. Prome'de de Pyu dönemi bununla biter sayılır.",
   "kaynak": "Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «In 832, it abducted three thousand Pyus from the population of the capital Ha-lin to populate the eastern capital of Nanchao, Cha-tung» · Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «Was this the end of the Pyu kingdom? It is the last we hear of it.» ‖ Hall, D. G. E., A History of South-East Asia, 4. baskı (London: Macmillan, 1981); archive.org/details/a-history-of-south-east-asia-4th-ed (djvu tam metni okundu), Bölüm 6: «Was this the end of the Pyu kingdom? It is the last we hear of it.» · Coedès, G., The Indianized States of Southeast Asia, ed. W. F. Vella, çev. S. B. Cowing (Honolulu: East-West Center Press, 1968); archive.org/details/theindianizedstatesofsoutheastasia (djvu tam metni okundu), Bölüm VII-3: «This was the beginning of the Pyu decline.»",
   "gun": "832 (yıl); gün yok",
   "kesinlik": "yil",
@@ -2770,14 +2770,14 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "BEYANLI YAKLAŞIKLIK: Prome'nin geçiş günü kaynakta yok; 1077 üst sınırdır."
  },
- { "kimlik":"m-005110","toprak":true, 
+ { "kimlik":"m-005110", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Nakhon Pathom: Dvaravati dönemi sona eriyor (1100); sahip kaynaklarda belirsiz»","toprak":true, 
   "t": "1100-01-01",
   "devlet": "__BOSLUK__",
   "taraflar": [
    "angkor-kmer",
    "dvaravati"
   ],
-  "ic_not_ham_b":"Nakhon Pathom: Dvaravati künyesi sona eriyor (1100); sahip kaynaklarda belirsiz", "b": "Nakhon Pathom: Dvaravati dönemi sona eriyor (1100); sahip kaynaklarda belirsiz",
+  "ic_not_ham_b":"Nakhon Pathom: Dvaravati künyesi sona eriyor (1100); sahip kaynaklarda belirsiz", "b": "Nakhon Pathom: Dvaravati dönemi sona eriyor (1100)",
   "tur": "siyaset",
   "onem": 2,
   "dunya": 1,
@@ -10074,13 +10074,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "Toungoo künyesi t=1752; 1727'de Chiengmai Birmanya'dan koptu (Hall)."
  },
- { "kimlik":"m-013391","toprak":true, 
+ { "kimlik":"m-013391", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Phayao'da Toungoo yönetimi sona erdi; sonraki dönemde yerin kime bağlı olduğu bilinmiyor.»", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Phayao: Toungoo hâkimiyeti sona erdi — Phayao»","toprak":true, 
   "t": "1727-01-01",
   "devlet": "toungoo",
   "taraflar": [
    "toungoo"
   ],
-  "b": "Phayao: Toungoo hâkimiyeti sona erdi — Phayao",
+  "b": "Phayao: Toungoo hâkimiyeti sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10093,7 +10093,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "dogu-kuyruk-1281-2000",
    "kuyruk-dogrulandi"
   ],
-  "ic_not_ham_d":"Phayao yerleşiminin sahibi Toungoo iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Phayao'da Toungoo yönetimi sona erdi; sonraki dönemde yerin kime bağlı olduğu bilinmiyor.",
+  "ic_not_ham_d":"Phayao yerleşiminin sahibi Toungoo iken sahibi kaynakta bulunamayan beyanlı boşluk oldu. Tarih yıl hassasiyetindedir.", "d": "Phayao'da Toungoo yönetimi sona erdi.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Phayao'nun 1727-1764 arası sahibi. D. G. E. Hall, A History of South-East Asia, 4th ed., London 1981 (archive.org a-history-of-south-east-asia-4th-ed): Chiengmai “ten years earlier had rebelled against Burma” ve 1728'de Birmanya ordusunu yendi (bağımsız Chiengmai); atlasta 1727-1764 Chiengmai/Lan Na kimliği yok (lan-na künyesi t=1558); Phayao'nun yerel statüsü açılan kaynakta yok",
   "kesinlik": "yil",
   "sinir_id": [],
@@ -10375,13 +10375,13 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
   "sinir_id": [],
   "ic_not": "TDV «Mali»: 1235 Kirina zaferi Mali’nin «asıl kuruluş tarihi»; Gāne’nin alınışı 1240 (TDV). Gün yok → yıl hassasiyeti."
  },
- { "kimlik":"m-010718","toprak":true, 
+ { "kimlik":"m-010718", "ic_not_d_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Tilantongo'da Mixtek krallığı yönetiminden sonra yerin kime bağlı olduğu belirsizdir.»", "ic_not_b_da4": "DOGUASYA4-0101 düzeltme (KUSUR-EDITOR3): önceki metin «Tilantongo'da Mixtek krallığı dönemi sona erdi; sonraki yönetim belirsiz»","toprak":true, 
   "t": "1521-01-01",
   "devlet": "tilantongo-mixtek",
   "taraflar": [
    "tilantongo-mixtek"
   ],
-  "b": "Tilantongo'da Mixtek krallığı dönemi sona erdi; sonraki yönetim belirsiz",
+  "b": "Tilantongo'da Mixtek krallığı dönemi sona erdi",
   "tur": "toprak-kayip",
   "onem": 2,
   "dunya": 1,
@@ -10393,7 +10393,7 @@ window.KRONOLOJI_SINIR_DOGU_500_1281 = [
    "konu-siyasi",
    "dogu-kuyruk-1281-2000"
   ],
-  "ic_not_ham_d":"Tilantongo yerleşiminin sahibi Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Tilantongo'da Mixtek krallığı yönetiminden sonra yerin kime bağlı olduğu belirsizdir.",
+  "ic_not_ham_d":"Tilantongo yerleşiminin sahibi Mixtek Krallıkları (Ñuu Dzahui) / Tilantongo iken sahipsiz kaldı (beyanlı boşluk). Tarih yıl hassasiyetindedir.", "d": "Tilantongo'da Mixtek krallığı yönetimi sona erdi.",
   "kaynak": "BOŞLUK BEYANI: arandı, bulunamadı: Tilantongo’nun fetih/teslim yılı ve 1521–1525 arası sahibi. Pohl, J. M. D., «Mixtecs», Encyclopedia of Latin American History and Culture (encyclopedia.com, açıldı 22.10.2026): «At the time of the Spanish arrival in the region, Tilantongo had emerged as the highest-ranked of the Mixtec royal houses» ve «Between 1525 and 1530 many encomiendas had been awarded to conquistadores»; Terraciano (2001) açılmadı.",
   "kesinlik": "yil",
   "sinir_id": []

@@ -44,6 +44,12 @@
    "islem": "degisti"
   },
   {
+   "kimlik": "m-005110",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1100-01-01",
+   "islem": "degisti"
+  },
+  {
    "kimlik": "m-005112",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1100-01-01",
@@ -95,6 +101,18 @@
    "kimlik": "m-008340",
    "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
    "t": "1343-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-013391",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1727-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-010718",
+   "dosya": "data/kronoloji_sinir_dogu_500_1281.js",
+   "t": "1521-01-01",
    "islem": "degisti"
   },
   {
@@ -581,6 +599,54 @@
    "kimlik": "m-943252",
    "dosya": "data/olaylar_ortacag_ortadogu.js",
    "t": "1093-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-004180",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1008-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-005129",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1100-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-005298",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1116-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-005502",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1134-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-005584",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1142-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-005802",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1160-01-01",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-006423",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1204-04-13",
+   "islem": "degisti"
+  },
+  {
+   "kimlik": "m-006544",
+   "dosya": "data/olaylar_t5_1000a.js",
+   "t": "1211-01-01",
    "islem": "degisti"
   }
  ]
