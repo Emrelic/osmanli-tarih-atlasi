@@ -3704,7 +3704,7 @@ Atlas: 6 Şubat 1917 · Shiweda (MA tezi, UWC 2005): «The actual occupation too
 Eski kayıt: 1 Aralık 1916 · A. Salifou, «Kaoucen et le siège d'Agadès», Journal des Africanistes 42-2 (1972), s. 193 (okundu): «du 13 décembre 1916 au 3 mars 1917»; 1 Aralık aynı makalede karakol komutanının değiştiği gündür. KARAR: KAPANDI, 13 Aralık 1916.
 
 ## Ç-HAVVABOSLUK-0101-2 (Kızıl Ordu'nun Minsk'e girişi, 1 Ocak 2027)
-A. S. Melnikova (Mogilev): 10 Aralık 1918 · Digithèque MJP: 1 Ocak 1919 · eski künye kaydı (Nasha Niva, akademik değil): 5 Ocak 1919. KARAR: AÇIK; harita 10 Aralık 1918'i izler, 5 Ocak metinden çıkarıldı, ikinci bağımsız kaynak aranmalı.
+A. S. Melnikova (Mogilev): 10 Aralık 1918 · Digithèque MJP: 1 Ocak 1919 · eski künye kaydı (Nasha Niva, akademik değil): 5 Ocak 1919. KARAR: AÇIK; harita, m-940609, m-029075 ve Belarus Halk Cumhuriyeti künyesinin sonu 10 Aralık 1918'de birleştirildi, 5 Ocak bütünüyle çıkarıldı; ikinci bağımsız kaynak aranmalı (archives.gov.by bağlantıyı kesti, açılamadı).
 
 ## Ç-HAVVABOSLUK-0101-3 (Semarang'ın VOC'a geçişi, 1 Ocak 2027)
 Atlas: 1705 (kaynaksız) · D. G. E. Hall, A History of South-East Asia (1981, okundu): Ekim 1677'de Semarang limanı ve çevresi bırakıldı; 1705 antlaşması Semarang'ı anmaz. KARAR: KAPANDI, Ekim 1677 (ay).

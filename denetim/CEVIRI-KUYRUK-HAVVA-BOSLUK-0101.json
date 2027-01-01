@@ -1,5 +1,5 @@
 {
- "not": "HAVVABOSLUK-0101: metni, günü ya da yer alanı değişen, yeni ve silinen maddeler; polonya, polonya-halk, polonya-genel-hukumeti ve danzig-serbest-sehri künyelerinin özeti de değişti; çeviri yapılmadı",
+ "not": "HAVVABOSLUK-0101: metni, günü ya da yer alanı değişen, yeni ve silinen maddeler; belarus-halk-cumhuriyeti, polonya, polonya-halk, polonya-genel-hukumeti ve danzig-serbest-sehri künyelerinin özeti de değişti; çeviri yapılmadı",
  "maddeler": [
   {
    "kimlik": "m-008645",
@@ -154,7 +154,7 @@
   {
    "kimlik": "m-018076",
    "dosya": "data/kronoloji_sinir_lehistan_ukrayna_1028.js",
-   "t": "1939-10-06"
+   "t": "1939-10-26"
   },
   {
    "kimlik": "m-018079",
@@ -234,7 +234,7 @@
   {
    "kimlik": "m-029075",
    "dosya": "data/devletler.js",
-   "t": "1919-01-05"
+   "t": "1918-12-10"
   },
   {
    "kimlik": "m-029147",
@@ -449,6 +449,11 @@
    "b": "Haliç'te Polonya Cumhuriyeti (II. Cumhuriyet) hâkimiyeti sona erdi"
   },
   {
+   "kimlik": "m-018081",
+   "t": "1939-10-26",
+   "b": "Almanya batı Polonya topraklarını ve Danzig'i Reich'a kattı"
+  },
+  {
    "kimlik": "m-018623",
    "t": "1956-03-20",
    "b": "Tunus bağımsızlığına kavuştu (Hüseynî krallığı) — Kartaca"
@@ -645,6 +650,7 @@
   }
  ],
  "kunyeler": [
+  "belarus-halk-cumhuriyeti",
   "danzig-serbest-sehri",
   "polonya",
   "polonya-genel-hukumeti",

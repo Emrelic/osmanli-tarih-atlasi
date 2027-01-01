@@ -147,8 +147,8 @@ window.KRONOLOJI_CIN = [
 { kimlik:"m-008645", "yer": "Pekin (Hanbalık), Dandong (Andong)","toprak":true,  taraflar:["ming-hanedani"], t:"1368-09-14", b:"Ming orduları Pekin'i aldı, Yuan sarayı kuzeye çekildi", tur:"toprak-kazanc",
   onem:5, dunya:2, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri","konu-imar"],
   yer_id:"Pekin (Hanbalık)",
-  d:"Ming orduları Hanbalık'a (Pekin) girdi; son Yuan imparatoru Toghon Temür saray erkânıyla bozkıra çekilerek Kuzey Yuan hanlığını sürdürdü.",
-  kaynak:"cin--ulke" },
+  d:"Ming ordusu Tongzhou'yu alınca son Yuan imparatoru Toghon Temür Shangdu'ya çekildi. Xu Da 14 Eylül 1368'de Yuan başkenti Dadu'ya (Hanbalık, bugünkü Pekin) girdi; ambarları ve arşivleri mühürletti, askerin yağmasını yasakladı. Yuan sarayı bozkırda sürdü.",
+  kaynak:"Ming shi j.2 «Taizu 2» (okundu): 洪武元年 8. ay «克通州，元帝趨上都» · «庚午，徐達入元都，封府庫圖籍，守宮門，禁士卒侵暴» (Jülyen 14 Eylül 1368) · History of Civilizations of Central Asia V (UNESCO, Paris 2003; m-024054 kaydındaki alıntı, doğrudan görülmedi): «Toghon Temür, retired from Beijing and returned to Mongolia with his army»", gun:"14 Eylül 1368", ic_not_kaynak:"HAVVABOSLUK-0101: eski kaynak alanı «cin--ulke» iç anahtardı, kaynak değildi." },
 
 { kimlik:"m-008665","toprak":false,  odak_yer:["Nanking (Nanjing)"], taraflar:["ming-hanedani"], t:"1370-01-01", b:"İmparatorluk sınav sistemi Ming altında yeniden düzenlendi", tur:"idari",
   onem:3, dunya:1, kapsam:"ic", etiket:["idari","egitim","konu-idari","konu-egitim"],
