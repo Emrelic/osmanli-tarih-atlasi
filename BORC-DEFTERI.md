@@ -4139,3 +4139,5 @@ Not açma aracı RİTİM sınırıyla reddetti (KASA 5 not), bu yüzden burada:
 - [ ] B-AFRIKA-UMIT-3112-174: adamava 1898-01-01#1 (harita gezisi) — kuşku: Madde Almanların Güney Adamava'yı Ocak 1898'de işgal ettiğini söylüyor, harita emirliği bütün gösteriyor (veri Tibati/Ngaunder/Banyo 1901-09-02'ye dek adamava). Arandı: yayın haritası (koşu 1228) ve data/*.js; akademik kaynak aranmadı (denenmedi).
 - [ ] B-AFRIKA-UMIT-3112-175: adamava 1901-09-02#2 (harita gezisi) — kuşku: Madde İngilizlerin Yola'yı 2 Eylül 1901'de ele geçirdiğini söylüyor; veri Yola'yı 1901-01-01'den İngiliz yapıyor (yıl hassasiyeti), haritada Yola maddeden 8 ay önce el değiştiriyor. Arandı: yayın haritası (koşu 1228) ve data/*.js; akademik kaynak aranmadı (denenmedi).
 <!-- UMIT-AFRIKA-3112 son -->
+- [ ] B-GEZI-AF1912-EMRELIC-1: Afrika 1912+ gezisinde iki kare boyasız çıktı, hüküm verilemedi: tubu-tibesti 1913-01-01#1 ve yukari-volta-burkina 1960-08-05#1.
+- [ ] B-GEZI-AF1912-EMRELIC-2: denetim/GEZI-AFRIKA1912-EMRELIC-0101.tsv içindeki 33 «kuşku» satırının kaynağı okunmadı (düzeltmeden önce kaynak gerekir).
