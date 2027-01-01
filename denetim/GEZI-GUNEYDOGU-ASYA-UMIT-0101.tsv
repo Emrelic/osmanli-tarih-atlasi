@@ -39,3 +39,8 @@ G-4	palembang-sultanligi	1440-01-01#1	tabanda-duzelmis	Haritada Palembang Sultan
 G-4	palembang-sultanligi	1812-01-01#1	tabanda-duzelmis	Madde Bangka ve Belitung'un İngiltere'ye bırakıldığını anlatıyor, haritada Bangka Palembang; data: Muntok ve Tanjung Pandan 1812-01-01'de ingiltere.
 G-4	samudra-pasai	1281-01-01#1	kesin	Madde 1281'de Samudra Pasai'nin kuruluşunu anlatıyor, haritada o gün yok; data: Samudra Pasai 1292'den (madde günü ile veri çelişiyor).
 G-4	san-devletleri	1557-01-01#1	kuşku	Madde Bayinnaung'un Şan beyliklerini Toungoo'ya bağladığını anlatıyor, haritada Şan Beylikleri ayrı boyalı; data: Lashio 1281-1886 san-devletleri (tâbilik gösterimi yok).
+G-4	ternate-sultanligi	1522-01-01#1	tabanda-duzelmis	Ternate adası ve kuzey Halmahera bütünüyle PORTEKİZ boyalı (yalnız bir kale kuruldu); tabanda Ternate 1281-1663 ternate-sultanligi.
+G-4	ternate-sultanligi	1570-01-01#1	tabanda-duzelmis	Aynı: sultanlık toprağı Portekiz boyalı.
+G-4	ternate-sultanligi	1574-01-01#1	tabanda-duzelmis	Madde Portekiz kalesinin alındığını anlatıyor, haritada hâlâ Portekiz; tabanda ternate-sultanligi.
+G-4	ternate-sultanligi	1663-01-01#1	kuşku	Harita (koşu 1228) o gün İspanya; tabanda Ternate/Manado/Gorontalo 1663'ten itibaren doğrudan hollanda-dogu-hint, oysa madde sultanlığın Hollanda üstünlüğünde sürdüğünü anlatıyor (tâbilik gösterimi yok).
+G-4	tidore-sultanligi	1801-06-21#1	kuşku	Madde sultanlıkların geçici bağımsızlığını anlatıyor, haritada Ternate ve kuzey Halmahera Hollanda Doğu Hint boyalı; tabanda da aynı.

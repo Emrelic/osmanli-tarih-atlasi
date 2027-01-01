@@ -736,3 +736,13 @@ san-devletleri	1297-12-17#1	2027-01-01
 san-devletleri	1557-01-01#1	2027-01-01
 san-devletleri	1753-01-01#1	2027-01-01
 san-devletleri	1883-01-01#1	2027-01-01
+san-devletleri	1887-01-01#1	2027-01-01
+ternate-sultanligi	1486-01-01#1	2027-01-01
+ternate-sultanligi	1522-01-01#1	2027-01-01
+ternate-sultanligi	1570-01-01#1	2027-01-01
+ternate-sultanligi	1574-01-01#1	2027-01-01
+ternate-sultanligi	1663-01-01#1	2027-01-01
+tidore-sultanligi	1521-01-01#1	2027-01-01
+tidore-sultanligi	1797-01-01#1	2027-01-01
+tidore-sultanligi	1801-06-21#1	2027-01-01
+tidore-sultanligi	1805-11-14#1	2027-01-01
