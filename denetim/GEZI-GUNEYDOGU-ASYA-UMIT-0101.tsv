@@ -3,11 +3,32 @@ G-1	langkasuka	1365-01-01#1	kamera	Kamera Doğu Cava'ya bakıyor (112.84,-7.69);
 G-1	sunda-pajajaran	1522-08-21#1	kamera	Olay yeri Sunda Kelapa (Jakarta) görüş dışında; kamera Orta Cava'da (109.85,-6.89).
 G-1	lavo	1289-01-01#1	kesin	Madde bağımsız Lavo'nun Yuan'a elçiliğini anlatıyor, haritada Lopburi Sukhothai boyalı ve Lavo yok; data: Lopburi 1281-1351 d:sukhothai (yerlesimler_gdasya), Lavo künyesi 1388'e dek yaşıyor. Künye-veri çelişkisi.
 G-1	lavo	1350-01-01#1	kesin	Madde 1350'de Ayutthaya'nın kuruluşunu anlatıyor, haritada o gün Ayutthaya yok; data: Ayutthaya ve Lopburi 1351-03-04'ten. Madde günü ile veri çelişiyor.
-G-1	lavo	1388-01-01#1	kuşku	Suphan Buri ve Phetchaburi Sukhothai boyalı; data'da 1351'den Ayutthaya (düzeltme 30.12, commit 41e9cb4bba): büyük olasılıkla koşu 1228'e yetişmemiş, sonraki koşuda sınanmalı.
-G-1	tambralinga	1400-01-01#1	kuşku	Nakhon Si Thammarat, Surat Thani, Chumphon, Songkhla Sukhothai boyalı; data'da 1351'den Ayutthaya (koşu 1228'e yetişmemiş görünüyor).
+G-1	lavo	1388-01-01#1	tabanda-duzelmis	Suphan Buri ve Phetchaburi Sukhothai boyalı; data'da 1351'den Ayutthaya (düzeltme 30.12, commit 41e9cb4bba): büyük olasılıkla koşu 1228'e yetişmemiş, sonraki koşuda sınanmalı.
+G-1	tambralinga	1400-01-01#1	tabanda-duzelmis	Nakhon Si Thammarat, Surat Thani, Chumphon, Songkhla Sukhothai boyalı; data'da 1351'den Ayutthaya (koşu 1228'e yetişmemiş görünüyor).
 G-1	sunda-pajajaran	1526-01-01#1	kesin	Madde Banten Girang'ın alındığını anlatıyor, haritada Banten 1526-01-01'de hâlâ Sunda-Pajajaran; data: Banten 1527-06-22'de geçiyor (madde günü veri kırılmasından ~1,5 yıl önce).
-G-1	sunda-pajajaran	1527-06-22#1	kuşku	Madde yalnız Sunda Kelapa'nın alınışını anlatıyor, haritada Bogor dahil bütün Batı Cava Banten oluyor; data'da Pakuan Pajajaran ve Ciaruteun 1579'a dek sunda-pajajaran (koşu 1228'e yetişmemiş olabilir). Cirebon da data'da __BOSLUK__ iken Banten boyalı.
+G-1	sunda-pajajaran	1527-06-22#1	tabanda-duzelmis	Madde yalnız Sunda Kelapa'nın alınışını anlatıyor, haritada Bogor dahil bütün Batı Cava Banten oluyor; data'da Pakuan Pajajaran ve Ciaruteun 1579'a dek sunda-pajajaran (koşu 1228'e yetişmemiş olabilir). Cirebon da data'da __BOSLUK__ iken Banten boyalı.
 G-1	tondo	1571-01-01#1	kesin	Madde İspanyolların Manila'yı aldığını anlatıyor, haritada 1571-01-01'de Filipin Racalıkları; data: Manila 1571-06-24'te geçiyor (madde günü kırılmadan ~6 ay önce).
 G-2	filipin-racaliklari	1521-04-01#1	kamera	Olay Maynila-Tondo'da; kamera Borneo/Palawan üstünde (117.84,7.30), Manila görüş dışında.
 G-2	filipin-racaliklari	1565-04-27#1	kuşku	Panay ve Negros kıyı çizgisi var, dolgu yok (su rengi görünüyor); çizim gecikmesi olabilir, yeniden bakılmalı.
 G-2	sipsong-panna	1568-01-01#1	kuşku	Madde Moeng Lü'nün Burma'ya bağlandığını anlatıyor, haritada bağımsız Sipsong Panna; data: Chiang Hung 1281-1950 tek dönem (tâbilik gösterimi yok; Lan Na'da 1558'de Toungoo boyanıyor).
+G-3	arakan	1595-01-01#1	kuşku	Madde Arakan'ın Pegu'yu aldığını anlatıyor, haritada Pegu Toungoo; data (tabanda da) Pegu 1539-1740 toungoo. Madde günü (1595) ayrıca sınanmalı.
+G-3	banda-adalari	1512-01-01#1	kesin	Banda Neira boyasız ve devlet adı yok; data: Banda Neira 1281-1621 d:banda-adalari (tabanda aynı). Küçük ada boyanmıyor.
+G-3	banda-adalari	1609-01-01#1	kesin	Banda Neira boyasız (data banda-adalari).
+G-3	banda-adalari	1616-12-25#1	kesin	Banda Neira boyasız (data banda-adalari).
+G-3	banda-adalari	1621-03-08#1	kesin	Banda Neira boyasız; data: o günden hollanda-dogu-hint.
+G-3	buton	1542-01-01#1	kesin	Buton devletinin hiç yerleşimi/toprağı yok (data'da d:buton yok, tabanda da); 7 maddenin hiçbirinde haritada görünmüyor.
+G-3	buton	1542-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1); olay Güneydoğu Sulawesi'de.
+G-3	buton	1612-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
+G-3	buton	1647-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
+G-3	buton	1661-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
+G-3	buton	1669-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
+G-3	buton	1685-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
+G-3	buton	1700-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
+G-3	gova-makassar	1623-01-01#1	tabanda-duzelmis	Haritada batı Sumbawa Gova değil; data: Sumbawa 1623'ten gova-makassar.
+G-3	gova-makassar	1633-01-01#1	tabanda-duzelmis	Haritada Bima Gova değil; data: Bima 1633'ten gova-makassar.
+G-3	gova-makassar	1667-11-18#1	kuşku	Bungaya ile Makassar ve Bantaeng dahil bütün Gova Hollanda boyanıyor (data aynı, tabanda da); antlaşmadan sonra Gova krallığının sürmesi gerekir mi sınanmalı.
+G-3	luwu	1365-01-01#1	kesin	Luwu devletinin hiç yerleşimi/toprağı yok (data'da d:luwu yok, tabanda da).
+G-3	luwu	1365-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1); olay Güney Sulawesi'de.
+G-3	luwu	1470-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
+G-3	luwu	1500-01-01#1	kamera	Kamera dünya görünümünde (0,0 z1).
+G-3	luwu	1605-02-04#1	kamera	Kamera dünya görünümünde (0,0 z1).
