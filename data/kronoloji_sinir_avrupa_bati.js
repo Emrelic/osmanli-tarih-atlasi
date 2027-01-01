@@ -571,7 +571,7 @@ window.KRONOLOJI_SINIR_AVRUPA_BATI = [
   kaynak:"DBI «Carlo II di Borbone, duca di Parma» (M. L. Trebiliani, 1977) — «Il 4 ottobre firmò l'atto di cessione di Lucca alla Toscana» · Treccani «Lucca» · A. J. Reinerman, Encyclopedia of 1848 Revolutions «Parma» (sites.ohio.edu/chastain)",
   ic_not:"KASA-KIRILMA (2 Kasım 2026): t 1847-12-17 → 1847-10-04 TAŞINDI; Lucca yerleşiminin lucca-dukaligi→toskana ucu ve lucca-dukaligi künye t'si birlikte. 17 Aralık 1847 Maria Luisa'nın ölüm günüdür (Parma'nın günü), Lucca'nın değil. Toskana'nın şehri fiilen teslim aldığı gün (11 Ekim?) kaynakta okunmadı." },
 
-{ kimlik:"m-015664","toprak":true,  t:"1859-06-04", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","habsburg"], sinir_id:"",
+{ kimlik:"m-015664", yer_kon:[45.465,8.879],"toprak":true,  t:"1859-06-04", devlet:"sardinya-piyemonte", devletler:["sardinya-piyemonte","habsburg"], sinir_id:"",
   b:"Magenta Muharebesi — Lombardiya Avusturya'dan Sardinya'ya geçti", tur:"toprak-kazanc", onem:4, dunya:3, kapsam:"dis", yer_id:"Milano",
   etiket:["savas","konu-siyasi","sardinya-piyemonte","avusturya"],
   d:"İkinci İtalyan Bağımsızlık Savaşı'nda Fransız-Sardinya ordusu 4 Haziran 1859'da Magenta'da Avusturyalıları yendi; Avusturya Lombardiya'yı boşalttı; 8 Haziran'da III. Napolyon ile II. Vittorio Emanuele Milano'ya girdi ve Milano, Bergamo, Brescia ile Valtellina Sardinya Krallığı'na geçti. Hukukî devir Kasım 1859 Zürih Barışı'yladır.", ic_not_d:"LAB-3112 d’den taşındı: Atlas Lombardiya'nın el değiştirmesini bu günle gösteriyor; hukukî",

@@ -101,11 +101,6 @@ window.YER_YAMA_ITALYA = [
   yer_id:"Trento",
   kaynak:"Konsil Trento'da kapandi — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
-{ dosya:"kronoloji_italya.js", t:"1302-08-31",
-  b:"Caltabellotta Antlaşması — bölünmenin resmileşmesi",
-  eksik_nokta:{ ad:"Caltabellotta", enlem:37.577, boylam:13.216 },
-  kaynak:"Antlasmanin imza yeri Caltabellotta; metin Sicilya'yi anlatir (ikincil yer tuzagi) — standart akademik cografi referans + maddenin kendi kaynak alani" },
-
 { dosya:"kronoloji_italya.js", t:"1495-07-06",
   b:"Fornovo Savaşı — İtalyan Ligi'nin Fransızları geri püskürtmesi",
   eksik_nokta:{ ad:"Fornovo di Taro", enlem:44.693, boylam:10.1 },
@@ -325,11 +320,6 @@ window.YER_YAMA_ITALYA = [
   b:"II. Bağımsızlık Savaşı'nın başlaması",
   yer_id:"Torino",
   kaynak:"Savasin acilisi Piyemonte baskentinden ilan edildi (kapsam_genis DEGIL, ayni gerekce) — standart akademik cografi referans + maddenin kendi kaynak alani" },
-
-{ dosya:"kronoloji_italya.js", t:"1859-06-04",
-  b:"Magenta Savaşı",
-  eksik_nokta:{ ad:"Magenta", enlem:45.465, boylam:8.879 },
-  kaynak:"Muharebe Magenta kasabasinda — standart akademik cografi referans + maddenin kendi kaynak alani" },
 
 { dosya:"kronoloji_italya.js", t:"1859-06-24",
   b:"Solferino Savaşı",
