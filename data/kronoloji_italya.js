@@ -874,8 +874,8 @@ window.KRONOLOJI_COK_ITALYA = [
 
 { kimlik:"m-016805","toprak":true,  devlet:"italya", t:"1911-10-05", b:"İtalyanların Trablus'a çıkması", tur:"isgal", onem:4, dunya:3, kapsam:"dis", 
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],
-  d:"İtalyan donanmasının bombardımanının ardından deniz piyadeleri Trablus şehrine çıkarma yaptı; kısa sürede kıyı şeridi ele geçirilse de iç bölgelerdeki (Osmanlı destekli, Mustafa Kemal'in de gönüllü katıldığı) direniş yıllarca sürecekti.",
-  kaynak:"Treccani Enciclopedia Italiana «Tripoli», https://www.treccani.it/enciclopedia/tripoli_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 5 Ekim 1911 (Trablus şehri İtalyanlarca işgal edildi)", yer_id:"Trablus", ic_not:"ITALYA-0101: başlık «işgal» iken şehirde işgal taraması 9 Ekim teslimiyle başlıyor; 5 Ekim çıkarma günüdür (künye ic_not ile aynı ayrım), başlık çıkarmaya çevrildi" },
+  d:"3-4 Ekim'deki bombardımanın ardından Trablus garnizonu şehirden çekildi; 5 Ekim'de Cagni komutasındaki 1.700 denizci karaya çıkıp şehri işgal etti. Ekim sonuna kadar Tobruk, Derne, Bingazi ve Humus da alındı. Osmanlı Devleti ile barış 18 Ekim 1912'de Lozan'da imzalandı.",
+  kaynak:"Treccani Enciclopedia Italiana «Tripoli», https://www.treccani.it/enciclopedia/tripoli_(Enciclopedia-Italiana)/ (19.12.2026 okundu). Kaynağın verdiği: 5 Ekim 1911 (Trablus şehri İtalyanlarca işgal edildi) · Enciclopedia Italiana «Italo-turca, guerra» (https://www.treccani.it/enciclopedia/guerra-italo-turca_(Enciclopedia-Italiana)/)", yer_id:"Trablus", ic_not:"ITALYA-0101: başlık «işgal» iken şehirde işgal taraması 9 Ekim teslimiyle başlıyor; 5 Ekim çıkarma günüdür (künye ic_not ile aynı ayrım), başlık çıkarmaya çevrildi" },
 
 { kimlik:"m-016833","toprak":true,  devlet:"italya", t:"1912-05-04", b:"Rodos ve Oniki Ada'nın işgali", tur:"isgal", onem:4, dunya:3, kapsam:"dis", 
   etiket:["italya-birlik","askeri","kolonyalizm","konu-askeri","konu-siyasi"],

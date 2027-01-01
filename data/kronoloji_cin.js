@@ -399,8 +399,8 @@ window.KRONOLOJI_CIN = [
 { taraflar: ["dashun", "ming-hanedani"], kimlik:"m-012451","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025679 1644-04-25 «Li Zicheng'in köylü ordusu Pekin'i aldı, son imparator intihar etti (Güney Ming 1662'ye dek direndi)» (data/devletler.js)","toprak":true,  t:"1644-04-25", b:"Li Zicheng Pekin'i aldı, son Ming imparatoru intihar etti", tur:"son",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","son","konu-askeri","konu-siyasi"],
   yer_id:"Pekin (Hanbalık)",
-  d:"Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen, sarayın arkasındaki tepede kendini astı. Ming'in üç asırlık hâkimiyeti, hem iç isyan hem malî çöküşün birleşimiyle böyle sona erdi. Güneyde Ming adına direniş 1662'ye dek sürdü.",
-  kaynak:"cin--ulke" },
+  d:"Köylü isyancısı Li Zicheng'in orduları Pekin'e girdi; son Ming imparatoru Chongzhen sarayın arkasındaki tepede canına kıydı. Güneyde Ming adına direniş 1662'ye dek sürdü.",
+  kaynak:"cin--ulke · Ming shi j.24: «丁未，昧爽，內城陷。帝崩於萬歲山» · A. W. Hummel (ed.), Eminent Chinese of the Ch'ing Period I (Washington 1943)" },
 
 { taraflar: ["qing-hanedani", "dashun"], kimlik:"m-012453","ic_not_ikiz":"DOGU-ASYA-0101 (2. tur): silinen ikiz m-025680 1644-06-06 «Pekin'i alarak Çin'e hâkim oldu» (data/devletler.js)","toprak":true,  t:"1644-06-06", b:"Qing orduları Pekin'i aldı, Dorgon nâip oldu", tur:"toprak-kazanc",
   onem:5, dunya:3, kapsam:"ic", etiket:["askeri","toprak-kazanc","konu-askeri"],
