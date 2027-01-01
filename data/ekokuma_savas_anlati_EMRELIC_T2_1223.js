@@ -244,7 +244,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T2_1223 = [
 // ---- 1743 Dettingen ----
 { id:"sa-dettingen-1743-seyir", tur:"savas-hikayesi",
   baslik:"Dettingen: sabırsız Gramont kapanı bozdu",
-  olay:["1743-06-27|Dettingen — Fransız ordusu II. George'un müttefik ordusuna yenildi","1743-06-27|Dettingen Savaşı — II. George birliklerini bizzat savaşta yönetti"],
+  olay:["1743-06-27|Dettingen — Fransız ordusu II. George'un müttefik ordusuna yenildi"],
   kisa:"Noailles'in tuzağı iyi kurulmuştu; Gramont erken ileri çıktı.",
   metin:"Erzaksız kalan müttefik ordu Main kıyısında Hanau'ya çekilmeye karar verdi. Noailles nehir, orman ve derenin arkasında bekleyen Gramont arasında onu kıstırmayı planladı; Fransız topçusu karşı kıyıdan sıkışan kolonu dövdü. Ama Gramont, düşmanın çoktan geçtiğini sanarak dere yatağının ötesine ilerledi ve müttefiklere açılma fırsatı verdi. İngiliz piyadesi sıra ateşiyle karşıladı; Üçüncü Dragonlar tekrar tekrar hücum edip neredeyse eridi; sonunda süvari Fransız Saray atlılarını kırdı. Yaklaşık dört saat sonra Fransız piyadesi Main'e doğru kaçtı.",
   kesinlik:"tartismali",
@@ -254,7 +254,7 @@ window.EKOKUMA_SAVAS_ANLATI_EMRELIC_T2_1223 = [
 
 { id:"sa-dettingen-1743-rakam", tur:"savas-hikayesi",
   baslik:"Dettingen'de rakamlar: Fransız kaybı iki kat",
-  olay:["1743-06-27|Dettingen — Fransız ordusu II. George'un müttefik ordusuna yenildi","1743-06-27|Dettingen Savaşı — II. George birliklerini bizzat savaşta yönetti"],
+  olay:["1743-06-27|Dettingen — Fransız ordusu II. George'un müttefik ordusuna yenildi"],
   kisa:"Fransızlar en az 5.000, müttefikler bunun yarısı kadar kayıp verdi.",
   metin:"Fortescue'ya göre Gramont Main'i 28.000 askerle geçti; Noailles'in karşı kıyıda 20-30 bin askeri daha vardı. Fransız ölü, yaralı ve esir toplamı en az 5.000, müttefiklerinki bunun yarısı kadardı; İngiliz payı 265 ölü ve 561 yaralıydı. National Army Museum Fransız kaybını 4-5 bin, müttefik kaybını yarısı olarak verir. Zaferin stratejik getirisi az oldu: George takibe geçmedi, ordu Hanau'ya çekildi.",
   kesinlik:"tartismali",

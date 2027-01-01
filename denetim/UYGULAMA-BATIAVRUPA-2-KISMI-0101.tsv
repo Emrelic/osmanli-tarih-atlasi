@@ -52,7 +52,7 @@ ikiz	m-008219	m-008219	m-023819			bekliyor	kume K031(3) — durdurma emri; işle
 ikiz	m-009497	m-009497	m-009498			bekliyor	kume K032(3) — durdurma emri; işlenmedi
 ikiz	m-009602	m-009602	m-009603			bekliyor	kume K033(3) — durdurma emri; işlenmedi
 ikiz	m-009602	m-009602	m-009604			bekliyor	kume K033(3) — durdurma emri; işlenmedi
-ikiz	m-010123	m-010123	m-010125			bekliyor	kume K034(4) — durdurma emri; işlenmedi
+ikiz	m-010123	m-010123	m-010125			zaten-yok	kume K034(4) — durdurma emri; işlenmedi · parça 2 şartı 01.01: m-010125 W\data'da kayıt olarak yok (yalnız eski ic_not anılışı); m-010123 kalan kayıt duruyor
 ikiz	m-010123	m-010123	m-024774			bekliyor	kume K034(4) — durdurma emri; işlenmedi
 ikiz	m-008383	m-008383	m-008382			bekliyor	kume K035(4) — durdurma emri; işlenmedi
 ikiz	m-008382	m-008382	m-009757			bekliyor	kume K035(4) — durdurma emri; işlenmedi
@@ -67,7 +67,7 @@ ikiz	m-018117	m-018117	m-029636			bekliyor	kume K042(3) — durdurma emri; işle
 ikiz	m-018117	m-018117	m-029637			bekliyor	kume K042(3) — durdurma emri; işlenmedi
 ikiz	m-018639	m-018639	m-039331			bekliyor	kume K043(3) — durdurma emri; işlenmedi
 ikiz	m-039331	m-039331	m-030386			bekliyor	kume K043(3) — durdurma emri; işlenmedi
-ikiz	m-010291	m-010291	m-024841			bekliyor	kume K044(3) — durdurma emri; işlenmedi
+ikiz	m-010291	m-010291	m-024841			zaten-yok	kume K044(3) — durdurma emri; işlenmedi · parça 2 şartı 01.01: m-010291, m-024841 W\data'da kayıt olarak yok (yalnız eski ic_not anılışı)
 ikiz	m-011708	m-011708	m-025389			bekliyor	kume K045(3) — durdurma emri; işlenmedi
 ikiz	m-015276	m-015276	m-027391			bekliyor	kume K046(4) — durdurma emri; işlenmedi
 ikiz	m-016420	m-016420	m-016421			bekliyor	kume K047(3) — durdurma emri; işlenmedi
@@ -84,13 +84,13 @@ ikiz	m-015664	m-015664	m-015666			bekliyor	kume K053(3) — durdurma emri; işle
 icnot	m-007645					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-007646					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-007647					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
-icnot	m-009043					bekliyor	iç not (kimlik-yok) işlenmedi — durdurma emri
+icnot	m-009043					zaten-yok	iç not (kimlik-yok) işlenmedi — durdurma emri · parça 2 şartı 01.01: m-009043 W\data'da kayıt olarak yok (yalnız eski ic_not anılışı)
 icnot	m-009053					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-010290					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
-icnot	m-010291					bekliyor	iç not (kimlik-yok) işlenmedi — durdurma emri
+icnot	m-010291					zaten-yok	iç not (kimlik-yok) işlenmedi — durdurma emri · parça 2 şartı 01.01: m-010291 W\data'da kayıt olarak yok (yalnız eski ic_not anılışı)
 icnot	m-010341					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-010570					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
-icnot	m-010572					bekliyor	iç not (kimlik-yok) işlenmedi — durdurma emri
+icnot	m-010572					zaten-yok	iç not (kimlik-yok) işlenmedi — durdurma emri · parça 2 şartı 01.01: m-010572 W\data'da kayıt olarak yok (yalnız eski ic_not anılışı)
 icnot	m-011216					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-012063					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-012294					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
@@ -109,7 +109,7 @@ icnot	m-017407					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emr
 icnot	m-017505					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-017512					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-017513					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
-icnot	m-017612					bekliyor	iç not (kimlik-yok) işlenmedi — durdurma emri
+icnot	m-017612					zaten-yok	iç not (kimlik-yok) işlenmedi — durdurma emri · parça 2 şartı 01.01: m-017612 W\data'da kayıt olarak yok (yalnız eski ic_not anılışı)
 icnot	m-017701					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-026560					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
 icnot	m-038744					bekliyor	iç not (eski-uyusmuyor) işlenmedi — durdurma emri
